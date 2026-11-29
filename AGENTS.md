@@ -5083,3 +5083,28 @@ explanation prints the key, zero exact duplicates.
   narration; removed repeated sample key sentences.
 - All ten pages (five EN, five AS) contain 150 `qa-item` blocks and say
   "150 practice questions".
+
+## Session record — Assam Police Combo vocabulary (600 items, Nov 2026)
+
+- Built 150 bilingual items each for `spelling-correction`,
+  `synonyms-antonyms`, `idioms-phrases` and `one-word-substitution`.
+- `synonyms-antonyms` contains 75 synonym and 74 antonym generated items plus
+  the sample.
+- Generator: `tools/gen-combo-vocab-4.py`; verifier:
+  `tools/verify-combo-vocab-4.py`; renderer:
+  `tools/render-vocab-4.py`; manifest:
+  `tools/verification/assam-police-combo-vocabulary-4.md`.
+- QA: 600/600 four distinct options in both languages, 600/600 key matches,
+  600/600 explanations print the key, 0 duplicate stems inside the four combo
+  banks. Key spread per bank: 38/37/38/37.
+- Corrections: removed ambiguous British/American spelling variants and the
+  duplicate `receive` item; removed weak synonym targets; switched synonym
+  and antonym distractors to unrelated concrete nouns; added idiom
+  equivalence groups and skipped `A mare's nest`; added one-word conflict
+  pairs (herd/flock, geographer/geologist, pharmacist/chemist,
+  optician/oculist, vegetarian/vegan, myth/legend/fable, bank/vault, etc.).
+- All eight pages (four EN, four AS) contain 150 `qa-item` blocks and say
+  "150 practice questions".
+- The generated items reuse the legacy DHS vocabulary pools. Cross-exam
+  duplicates with those legacy banks are intentional; the duplicate gate is
+  scoped to the Assam Police Combo book.
