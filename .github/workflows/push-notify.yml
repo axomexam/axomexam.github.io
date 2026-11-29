@@ -1,0 +1,64 @@
+name: Send notification
+
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Notification id from data/notifications.json (blank = newest)"
+        required: false
+        type: string
+      dry_run:
+        description: "Dry run - count subscribers, send nothing"
+        required: false
+        type: boolean
+        default: false
+      lang:
+        description: "Force one language (en or as). Blank = each subscriber's own"
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: send-notification
+  cancel-in-progress: false
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install web-push
+        run: npm install --no-save --no-audit --no-fund web-push@3
+
+      - name: Send
+        env:
+          FIREBASE_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          VAPID_SUBJECT: ${{ secrets.VAPID_SUBJECT }}
+          ITEM_ID: ${{ inputs.id }}
+          FORCE_LANG: ${{ inputs.lang }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          VAPID_PUBLIC_KEY="$(node -e '
+            const fs = require("fs");
+            const m = fs.readFileSync("js/push-config.js", "utf8")
+              .match(/vapidPublicKey:\s*"([^"]+)"/);
+            if (!m) { console.error("vapidPublicKey not found in js/push-config.js"); process.exit(1); }
+            process.stdout.write(m[1]);
+          ')"
+          export VAPID_PUBLIC_KEY
+
+          args=()
+          if [ -n "$ITEM_ID" ]; then args+=(--id "$ITEM_ID"); fi
+          if [ -n "$FORCE_LANG" ]; then args+=(--lang "$FORCE_LANG"); fi
+          if [ "$DRY_RUN" = "true" ]; then args+=(--dry-run); fi
+
+          node tools/send-push.js "${args[@]}"
