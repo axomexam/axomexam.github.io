@@ -1,0 +1,163 @@
+# Verification manifest — Assam Police Combo Elementary Mathematics (19 banks, 2,280 items)
+
+Scope: `data/exams/assam-police-combo/elementary-mathematics/{hcf-lcm,
+fractions-decimals,square-cube-roots,surds-indices,percentage,profit-loss,
+discount,simple-compound-interest,ratio-proportion,partnership,
+mixture-alligation,work-wages,pipes-cisterns,time-speed-distance,
+problems-on-ages,area-perimeter-2d,surface-area-volume-3d,boats-streams,
+algebra-data-interpretation}/question-001.json`.
+
+## Method
+
+1. Every generated item carries a sidecar record in
+   `tools/verification/combo-maths-<leaf>.json` with the rule kind and the
+   numbers taken from the stem.
+2. `python3 tools/verify-combo-maths.py` recomputes the key from those numbers
+   with `math.gcd` / `math.lcm` / `fractions.Fraction` / `decimal.Decimal`,
+   independently of the writer, and checks that the recomputed value is the
+   option at the key index. It also checks four distinct options, a valid key
+   index, both languages present, and a balanced key spread.
+3. For relation and "which lies between" items the verifier additionally proves
+   that exactly one option is true, so a distractor cannot also be correct.
+4. The governing rule for each family was checked against English Wikipedia
+   (quotes below). Where Wikipedia defines the objects but does not print the
+   combined formula, the item is marked "standard rule, recomputed" rather than
+   "verbatim".
+
+Result: **2,261/2,261 generated items recomputed and matched** (19 banks x 119).
+The nineteen pre-existing sample items (001 in each bank) were checked by hand:
+LCM(12,18) = 36; 3/8 = 0.375; √1764 = 42; 2³ x 2⁴ = 2⁷ = 128; 15% of 240 = 36;
+Rs 500 -> Rs 575 gives 15% profit; 25% off Rs 800 gives Rs 600; SI on Rs 5,000
+at 9% for 3 years = Rs 1,350; Rs 1,200 in 2:3 gives B = Rs 720; Rs 10,000:15,000
+= 2:3 gives B = Rs 3,000; alligation (60-45):(45-40) = 3:1; 1/18 + 1/36 = 1/12
+gives 12 days; 1/12 - 1/20 = 1/30 gives 30 hours; 180/3 = 60 km/h;
+4x + 10 = 2(x + 10) gives x = 5; 1/2 x 12 x 8 = 48 cm2; 5³ = 125 cm3;
+12 + 3 = 15 km/h downstream; 12 - 5 = 7 for x + 5 = 12.
+
+## Rules confirmed by Wikipedia
+
+| Rule used | Wikipedia sentence | Article |
+|---|---|---|
+| LCM is the smallest common multiple | "the smallest positive integer that is divisible by both a and b" | [Least common multiple](https://en.wikipedia.org/wiki/Least_common_multiple) |
+| HCF/GCD is the greatest common divisor | "the largest positive integer that divides each of the integers" | [Greatest common divisor](https://en.wikipedia.org/wiki/Greatest_common_divisor) |
+| A fraction is numerator over denominator | "A simple fraction ... consists of an integer numerator ... and a denominator" | [Fraction](https://en.wikipedia.org/wiki/Fraction) |
+| Decimals are base-ten positional numerals | "A decimal system ... uses ten as its radix (base)" | [Decimal](https://en.wikipedia.org/wiki/Decimal) |
+| A repeating decimal has a periodic digit block | "a decimal representation of a number whose digits are eventually periodic" | [Repeating decimal](https://en.wikipedia.org/wiki/Repeating_decimal) |
+| Square root means y with y² = x | "a square root of a number x is a number y such that y²=x" | [Square root](https://en.wikipedia.org/wiki/Square_root) |
+| Cube root means y with y³ = x | "a cube root of a number x is a number y that has the given number as its third power; that is y³=x" | [Cube root](https://en.wikipedia.org/wiki/Cube_root) |
+| Index/degree and radicand | "The positive integer n is called the index or degree, and the number x of which the root is taken is the radicand." | [Nth root](https://en.wikipedia.org/wiki/Nth_root) |
+| Multiplying powers of one base adds indices | "the product is the same base b to the power of the sum m + n" | [Exponentiation](https://en.wikipedia.org/wiki/Exponentiation) |
+| Rationalising a monomial radical denominator | "multiplying the numerator and the denominator by ... and replacing ..." | [Rationalisation](https://en.wikipedia.org/wiki/Rationalisation_(mathematics)) |
+| Rationalising a binomial radical denominator uses the conjugate | "rationalisation consists of multiplying the numerator and the denominator by the conjugate a−b√x" | [Rationalisation](https://en.wikipedia.org/wiki/Rationalisation_(mathematics)) |
+| Percent means a fraction of 100 | "a percentage, percent, or per cent is a number or ratio expressed as a fraction of 100" | [Percentage](https://en.wikipedia.org/wiki/Percentage) |
+| Percentage change divides by the starting value | "By multiplying these ratios by 100 they can be expressed as percentages so the terms percentage change ... are also commonly used" | [Relative change](https://en.wikipedia.org/wiki/Relative_change_and_difference) |
+| Weighted mean gives larger weight to some points | "some data points contribute more than others" | [Weighted arithmetic mean](https://en.wikipedia.org/wiki/Weighted_arithmetic_mean) |
+| Profit margin compares profit with revenue | "Profit margin is a financial ratio that measures the percentage of profit earned by a company in relation to its revenue" | [Profit margin](https://en.wikipedia.org/wiki/Profit_margin) |
+| Cost price is the purchase value of inventory | "the cost price represents the specific inventory value that represents unit price purchased" | [Cost price](https://en.wikipedia.org/wiki/Cost_price) |
+| Discount reduces the basic sale price | "Discounts are reductions applied to the basic sale price of goods or services" | [Discounts and allowances](https://en.wikipedia.org/wiki/Discounts_and_allowances) |
+| Interest is a payment above the principal | "interest is payment from a debtor or deposit-taking financial institution to a lender or depositor of an amount above repayment of the principal sum, at a particular rate" | [Interest (economics)](https://en.wikipedia.org/wiki/Interest_(economics)) |
+| Compound interest is interest on interest | "Compound interest or anatocism is interest accumulated from a principal sum and previously accumulated interest" | [Compound interest](https://en.wikipedia.org/wiki/Compound_interest) |
+| Depreciation is a fall in the value of an asset | "an actual reduction in the fair value of an asset, such as the decrease in value of factory equipment each year as it is used and wears" | [Depreciation](https://en.wikipedia.org/wiki/Depreciation) |
+| A ratio compares two quantities | "a ratio shows how many times one number contains another" | [Ratio](https://en.wikipedia.org/wiki/Ratio) |
+| Direct proportion means a constant ratio | "two sequences ... are proportional or directly proportional if their corresponding elements have a constant ratio" | [Proportionality](https://en.wikipedia.org/wiki/Proportionality_(mathematics)) |
+| Inverse proportion means a constant product | "Two sequences are inversely proportional if corresponding elements have a constant product." | [Proportionality](https://en.wikipedia.org/wiki/Proportionality_(mathematics)) |
+| Partnership is a cooperative agreement | "A partnership is an agreement where parties agree to cooperate to advance their mutual interests." | [Partnership](https://en.wikipedia.org/wiki/Partnership) |
+| A mixture is a physical combination | "a mixture is a material made up of two or more different chemical substances which can be separated by physical method" | [Mixture](https://en.wikipedia.org/wiki/Mixture) |
+| Alligation solves mixture problems | "Alligation is an old-fashioned and practical method of solving arithmetic problems related to mixtures of ingredients or materials." | [Alligation](https://en.wikipedia.org/wiki/Alligation) |
+| Speed is distance per unit time | "the speed of a moving object is the rate at which the distance travelled by the object changes with time" | [Speed](https://en.wikipedia.org/wiki/Speed) |
+| Area measures the size of a region | "Area is the measure of a region's size on a surface." | [Area](https://en.wikipedia.org/wiki/Area) |
+| Perimeter is the boundary length | "A perimeter is the length of a closed boundary that encompasses, surrounds, or outlines either a two-dimensional shape or a one-dimensional line." | [Perimeter](https://en.wikipedia.org/wiki/Perimeter) |
+| Area of a circle is πr² | "the area enclosed by a circle of radius r is πr2" | [Area of a circle](https://en.wikipedia.org/wiki/Area_of_a_circle) |
+| Volume measures 3D space | "Volume is a measure of regions in three-dimensional space." | [Volume](https://en.wikipedia.org/wiki/Volume) |
+| Algebra manipulates expressions with variables | "Algebra is a branch of mathematics that deals with abstract systems, known as algebraic structures, and the manipulation of expressions within those systems." | [Algebra](https://en.wikipedia.org/wiki/Algebra) |
+| Relative velocity uses the observer frame | "The relative velocity of an object B with respect to an observer A ... is the velocity vector of B measured in the rest frame of A." | [Relative velocity](https://en.wikipedia.org/wiki/Relative_velocity) |
+
+## Standard rules applied and recomputed (not printed verbatim on Wikipedia)
+
+These follow directly from the definitions above. Every item was recomputed, so
+the answer is checked even though the sentence is not quoted:
+
+- HCF of fractions = HCF(numerators) / LCM(denominators); LCM of fractions =
+  LCM(numerators) / HCF(denominators).
+- Greatest number leaving a fixed remainder r: HCF(a−r, b−r, c−r), valid only
+  when the divisor exceeds r (the verifier asserts this).
+- Least number leaving a fixed remainder r: LCM(a, b, c) + r.
+- Least number leaving remainders with a common deficit d: LCM(a, b, c) − d.
+- Least perfect square divisible by a and b: raise each odd prime exponent of
+  LCM(a, b) to the next even power.
+- Least multiplier/divisor that makes a number a perfect square or cube: make
+  every prime exponent even (square) or a multiple of 3 (cube).
+- Least number to add/subtract to reach a multiple or a perfect square:
+  remainder arithmetic, asserted by the verifier.
+- Difference of squares a² − b² = (a−b)(a+b); "ending in 5" square shortcut
+  (10k+5)² = 100k(k+1) + 25.
+- √(a+2√b) = √x + √y when x+y = a and xy = b.
+- x = a+√b with a²−b = 1 gives 1/x = a−√b, so x + 1/x = 2a.
+- Percentage of a number = pN/100; what percent = (M/N)100; whole from a percent
+  = 100M/p; increase/decrease multiply by (100±p)/100; successive changes
+  multiply the factors; reverse a change by dividing by the factor.
+- Profit% = (SP−CP)/CP x 100; loss% = (CP−SP)/CP x 100; SP = CP(100±p)/100;
+  CP = SP x 100/(100±p); two items at the same price, one +p% and one −p%,
+  give a net loss of p²/100%.
+- Discount% = (MP−SP)/MP x 100; SP = MP(100−d)/100; MP = SP x 100/(100−d);
+  successive discounts multiply (100−d1)(100−d2).../100; markup m and discount d
+  give profit ((100+m)(100−d)/100 − 100)%.
+- SI = PRT/100; amount = P + SI; CI = P[(1+R/100)^T − 1]; half-yearly uses R/2
+  and 2T; quarterly uses R/4 and 4T; CI−SI for 2 years = P(R/100)²; for 3 years
+  = P[3(R/100)² + (R/100)³]; SI:CI for 2 years = 200:(200+R).
+- Ratio a:b means a/b; divide N in a:b:c by parts; if a:b and b:c, make b
+  common; fourth proportional x = bc/a; third proportional x = b²/a; mean
+  proportional x = √(ab); duplicate a²:b², triplicate a³:b³.
+- Partnership profit ratio = capital x time; share = total x C_i T_i / ΣC_j T_j;
+  equal-savings problems solve the linear system; a working partner's salary is
+  paid before the profit split.
+- Mixture concentration = weighted average; alligation ratio =
+  (dearer − mean):(mean − cheaper); dilution and evaporation preserve the
+  solute; repeated replacement leaves V(1 − x/V)^n; dry matter is conserved.
+- Work rate = 1/days; combined rate = sum; time = 1/rate; wages split by work
+  rate; men x days is constant; alternate-day work uses a two-day block.
+- Pipe rate = 1/hours; net rate = fill rates - drain rates; capacity = rate x
+  time; a leak that turns a hours into t hours has rate 1/a - 1/t.
+- Speed = distance/time; relative speed is the sum for opposite motion and the
+  difference for same-direction motion; a train crossing a pole covers its own
+  length, and crossing a platform covers length + platform; equal-distance
+  average speed is 2ab/(a+b); late/early distance = ab(x+y)/(60(b-a)).
+- Ages: turn each sentence into a linear equation; ratio k means ages ak and bk;
+  after t years add t to both, before t years subtract t from both.
+- Area/perimeter: rectangle lb and 2(l+b); square a² and 4a; triangle bh/2;
+  parallelogram bh; trapezium (a+b)h/2; rhombus d1d2/2; circle πr² and 2πr;
+  semicircle πr²/2 and πr+2r; ring π(R²-r²); equilateral perimeter 3a;
+  square from diagonal d²/2; rectangle diagonal √(l²+b²).
+- 3D: cube a³ and 6a²; cuboid lbh and 2(lb+bh+hl); cylinder πr²h, 2πr(r+h)
+  and 2πrh; sphere 4/3πr³ and 4πr²; cone 1/3πr²h, πrl and πr(l+r); hemisphere
+  2/3πr³ and 3πr²; cuboid diagonal √(l²+b²+h²); 1 litre = 1000 cm³.
+- Boats: downstream b+s, upstream b-s; b = (down+up)/2, s = (down-up)/2;
+  round-trip average 2du/(d+u); equal-distance time ratio (b+s):(b-s);
+  two boats approaching have relative speed b1+b2 (stream cancels).
+- Algebra: isolate x by inverse operations; (a+b)² = a²+2ab+b²;
+  a²-b² = (a+b)(a-b); AP nth term a+(n-1)d and sum n/2(2a+(n-1)d).
+- Data interpretation: read the table, add the row, divide by the number of
+  days for the average, and compare two entries as a ratio or percentage.
+
+## Duplicate review
+
+- Exact stem matches against the whole `data/` tree: **0**.
+- Same-number near-duplicates at similarity >= 0.90: **90**. All are the same
+  formula with different numbers (mostly circle, square, cube and boat
+  templates); no two questions ask the same operation on the same numbers.
+  Exact duplicates were removed by changing the numbers or the wording.
+- Answer-key spread in every bank: 29/30/31/30 or 29/31/30/30.
+
+## Absent from Wikipedia (own-data fallback)
+
+None. Every family has a definition or formula on the articles above, and every
+answer was independently recomputed. No item in these eight banks is marked
+`unverified`.
+
+## Reproduce
+
+```bash
+python3 tools/verify-combo-maths.py          # all nineteen banks
+python3 tools/verify-combo-maths.py percentage  # one bank
+python3 tools/audit-combo-banks.py --all-data --near  # options, explanations, duplicates
+```

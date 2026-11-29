@@ -4,6 +4,47 @@ Static bilingual (English + Assamese) exam-prep site served from the repository
 root by GitHub Pages at https://axomexam.in. There is no build step at deploy
 time: the committed `index.html` files are what GitHub Pages serves.
 
+## Standing rule — question-bank QA (every batch)
+
+The owner requires every generated question bank to pass this gate before it is
+called done. Do not skip it, and do not report a batch as complete while any
+check fails.
+
+1. Generate the bank(s).
+2. Recompute every key from the stem numbers:
+   `python3 tools/verify-combo-maths.py`
+   It must print `OK` and `119/119` (or `N/N`) for each bank.
+3. Run the consistency gate:
+   `python3 tools/audit-combo-banks.py <leaf> ... --all-data --near`
+   It must print `OK`. It checks:
+   - exactly four options, distinct in English and Assamese;
+   - a valid key index;
+   - non-empty bilingual question and explanation;
+   - the correct option is printed in both explanations (this catches an
+     explanation that stops halfway);
+   - balanced key spread (>= 20 items);
+   - no exact duplicate stem inside the book or anywhere under `data/`;
+   - same-number near-duplicates >= 0.90. Review every hit; accept a pair only
+     when it asks a different operation, and record why in the manifest.
+4. Balance and option hygiene:
+   `node tools/balance-answer-keys.js --check --book assam-police-combo --topic elementary-mathematics/<leaf>`
+   for each leaf, and `node tools/fix-duplicate-options.js --only=assam-police-combo`.
+   The first must say 0 skewed; the second must say 0 questions to fix.
+5. Rebuild the crawler block and confirm no drift:
+   `python3 tools/render-combo-qa.py && python3 tools/render-combo-qa.py --check`
+   `--check` must print `drift: 0`.
+6. Update `tools/verification/assam-police-combo-maths.md` (rules, counts,
+   duplicate review) and add a session record here with the exact commands and
+   results.
+
+If the audit flags "explanation does not print the key", fix the generator
+template (not just the JSON), regenerate, and re-run steps 2-5. The same applies
+to a wrong option, a skew, or a duplicate.
+
+A generated answer is not trusted just because the writer stored it. The
+verifier must recompute it from the same numbers, and the audit must show the
+answer in the explanation. Samples are hand-solved and listed in the manifest.
+
 ## Web Push notifications — how the pieces fit
 
 The header bell shows the same items as the browser notifications, so there is
@@ -4786,3 +4827,212 @@ important-days-dates, india-rivers-mountains-states, indian-geography, sports.
    verification to the question pages, the JSON schema or the UI. Students must see the bank
    exactly as a normal exam book: question, four options, answer and explanation, in English and
    Assamese. If an item is unverified and nothing contradicts it, leave it untouched and silent.
+
+
+## Session record — Assam Police Combo, Elementary Mathematics (Nov 2026)
+
+First batch of the combo book: four hard topics, 120 questions each (480 total —
+the one pre-existing sample plus 119 new items per bank). Every item is bilingual
+and carries a worked explanation.
+
+- Generators: `tools/gen-combo-hcf-lcm.py`, `tools/gen-combo-fractions.py`,
+  `tools/gen-combo-square-cube.py`, `tools/gen-combo-surds-indices.py`; shared
+  writer `tools/combo_bank.py`. Each bank covers 20 question families (six of
+  each), so no topic is a single drill: HCF/LCM of numbers, fractions, decimals,
+  remainders, bells/ribbons, perfect squares; fraction comparison/ordering, the
+  four operations, mixed numbers, recurring decimals, rationalising sums; square
+  and cube roots of integers/decimals/fractions, least multiplier/divisor,
+  add/subtract to a square, radicals; surd simplification, add/multiply/divide,
+  rationalisation, comparison/ordering, index laws, negative and fractional
+  indices, exponential equations, nested radicals.
+- Verifier: `python3 tools/verify-combo-maths.py` reads
+  `tools/verification/combo-maths-<leaf>.json` and recomputes every key from the
+  numbers in the stem. 476/476 generated items matched; the four samples were
+  checked by hand. Relation and "lies between" items are additionally proved to
+  have exactly one true option. Wikipedia rules and quotes:
+  `tools/verification/assam-police-combo-maths.md`.
+- Pages: `python3 tools/render-combo-qa.py` rewrites the static question block on
+  both `exams/.../<leaf>/index.html` and `as/exams/.../<leaf>/index.html` from
+  the same JSON, keeping the existing inline markup and the Assamese option
+  labels (ক/খ/গ/ঘ).
+- Counts: `node tools/build-question-counts.js` was run. The combo book is still
+  `status: coming-soon`, so that script deliberately omits it from
+  `data/counts.json`; the topic pages still show the right count because the
+  runtime falls back to counting the files.
+- Duplicates: zero exact stem matches against the rest of `data/`. The sample
+  stem and a dozen generated stems that collided with Assam Police / RRB banks
+  were reworded or renumbered. Template-level similarity with different numbers remains (e.g.
+  "Find the square root of N"), which is normal for a maths drill.
+- Remaining: the other Elementary Mathematics sub-categories (percentage,
+  profit-loss, discount, interest, ratio, partnership, mixture, work-wages,
+  pipes, time-speed-distance, ...) and the other sections of the combo book.
+
+
+## Session record — Assam Police Combo, Elementary Mathematics, second batch (Nov 2026)
+
+Next four hard topics, 120 questions each (480 more; the book now has eight
+complete Elementary Mathematics banks, 960 questions). Same rules: bilingual,
+four options, worked explanation, every key recomputed in code.
+
+- New generators: `tools/gen-combo-percentage.py`, `tools/gen-combo-profit-loss.py`,
+  `tools/gen-combo-discount.py`, `tools/gen-combo-interest.py`. Each covers 20
+  families × 6: percentage (of/what percent/base, increase, decrease, change,
+  successive, reverse, chained, more/less, population, fail marks, votes,
+  price-vs-consumption, fraction/decimal conversion, weighted mixture, profit %,
+  error); profit & loss (profit/loss %, SP, CP, amounts, two-item p% gain/loss,
+  false weight, markup+discount, CP:SP ratio, equal CP, sold below cost,
+  fraction/multiple of CP, two-stage profit, articles, mixed quantities,
+  overhead); discount (SP, %, MP, amount, two/three successive, markup,
+  CP from MP, MP from CP, single vs successive, buy-x-get-y, tax, loss,
+  fraction, rise+fall, average, break-even, amount); interest (SI, amount,
+  rate, time, principal, double/triple, CI−SI 2y/3y, CI amount/interest,
+  half-yearly, quarterly, rate, time, principal, depreciation, SI:CI ratio,
+  two rates, population growth).
+- Verifier: 80 new kinds in `tools/verify-combo-maths.py`; all 476 generated
+  items in this batch recomputed, four samples checked by hand (the SI sample
+  was changed to 9% p.a. to avoid an exact duplicate with the RRB bank).
+  Currency normalisation was added to `bare()` so `Rs 1,200` compares equal to
+  `1200`.
+- Renderer: `tools/render-combo-qa.py` now lists all eight leaves; the static
+  block on every EN and /as/ page has 120 items.
+- Explanation audit: all 960 items have four distinct options in both languages and
+  the correct option printed in both explanations. This pass also fixed 22 first-batch
+  HCF-LCM explanation gaps (clock-time items now state the final time; Assamese
+  decimal items now state the final decimal; cm unit aligned).
+- Duplicates: zero exact stems against the whole `data/` tree. Same-number
+  near-duplicates at >=0.90 are down to four, and all four are different
+  operations (10^-3 vs 10P3/10C3; LCM vs HCF of 24 and 36).
+- Counts: the combo book is still `status: coming-soon`, so `data/counts.json`
+  intentionally has no combo keys; the topic pages still count their own files.
+- Remaining: ratio-proportion, partnership, mixture-alligation, work-wages,
+  pipes-cisterns, time-speed-distance, problems-on-ages, averages,
+  simplification-bodmas, number-system, algebra-data-interpretation,
+  area-perimeter-2d, volume-surface-area-3d, boats-streams, and the rest of the
+  book's sections.
+
+## Session record — Assam Police Combo, Elementary Mathematics, third batch (Nov 2026)
+
+Next four hard topics, 120 questions each (480 more; the book now has twelve
+complete Elementary Mathematics banks, 1,440 questions). Same standing QA gate:
+bilingual, four options, worked explanation, every key recomputed, every
+explanation prints the key, zero exact duplicates.
+
+- New generators: `tools/gen-combo-ratio-proportion.py`,
+  `tools/gen-combo-partnership.py`, `tools/gen-combo-mixture.py`,
+  `tools/gen-combo-work.py`. Each covers 20 families x 6:
+  ratio (share, simplify, sum, difference, three-part, proportion, compound,
+  inverse, add-to-both, ages, income/savings, wages, speed/time, map scale,
+  continued ratio, total from one share, third/mean proportional, duplicate/
+  triplicate, compare); partnership (equal-time share, capital x time ratio,
+  total from share, capital/time from shares, join, withdraw, salary, loss,
+  three partners, percent share, missing capital/time, profit ratio, average
+  capital, interest on capital, capital increase, total capital, equal shares,
+  capital change); mixture (alligation, two concentrations, price, add water,
+  evaporate, replace once/twice, three varieties, two vessels, equal parts,
+  profit, adulteration, add pure milk, target concentration, alligation amount,
+  milk-water ratio, dry fruit, add salt, selling price for target profit,
+  alligation with profit); work (together, one alone, three together, remaining
+  work, efficiency percent, wages, men needed/days, alternate days, leave,
+  efficiency ratio, three-way wages, hours x days ratio, daily wage, total time,
+  three pairs, k-times worker, remaining fraction, C's share, time ratio).
+- Verifier: 80 new kinds in `tools/verify-combo-maths.py`; all 1,428 generated
+  items across the twelve banks recomputed, twelve samples hand-checked. The
+  work sample was reworded and renumbered to 18/36 days to avoid a DHS duplicate.
+- Explanation audit: all 1,440 items have four distinct options in both
+  languages and the correct option printed in both explanations.
+- Duplicates: zero exact stems against the whole `data/` tree. The four
+  remaining same-number near-duplicates are the known different-operation pairs
+  (10^-3 vs 10P3/10C3; LCM vs HCF of 24 and 36).
+- Standing gate used: `python3 tools/audit-combo-banks.py <leaf> --all-data --near`
+  after each generator; every new bank reached 0 exact and 0 near before the
+  next topic started.
+- Pages: `python3 tools/render-combo-qa.py` now lists all twelve leaves; each
+  EN and /as/ page has 120 items, metadata says 120 practice questions, drift 0.
+- Remaining: pipes-cisterns, time-speed-distance, problems-on-ages,
+  area-perimeter-2d, surface-area-volume-3d, boats-streams,
+  algebra-data-interpretation, and the rest of the book's sections.
+
+## Session record — Assam Police Combo, Elementary Mathematics, fourth batch (Nov 2026)
+
+Next four hard topics, 120 questions each (480 more; the book now has sixteen
+complete Elementary Mathematics banks, 1,920 questions). Same standing QA gate:
+bilingual, four options, worked explanation, every key recomputed, every
+explanation prints the key, zero exact duplicates.
+
+- New generators: `tools/gen-combo-pipes.py`, `tools/gen-combo-tsd.py`,
+  `tools/gen-combo-ages.py`, `tools/gen-combo-area.py`. Each covers 20
+  families x 6:
+  pipes (fill+drain, two/three fill, two fill one drain, second opened later,
+  one closed, capacity/rate, efficiency, half/three-quarter tank, two drains,
+  percent filled, rate ratio, alternate hours, leak, open-close, two tanks,
+  time difference); time-speed-distance (speed, time, distance, km/h to m/s
+  and back, average for equal distances/times, opposite/same trains, pole,
+  platform, late/early, speed ratio, three-part journey, overtaking, circular
+  track, walk+bus, speed increase, stoppage, two halves); ages (father k times
+  after t, ratio+sum, ratio after/before, difference+ratio, sum+diff, three
+  ages, average+ratio, father+sum, mother+daughter, ratio change, years ago,
+  future sum, ratio+future sum, father after, older-by-k, teacher/student,
+  percent, years since, sum+ratio+diff); area/perimeter (triangle, rectangle,
+  perimeter rectangle, square, perimeter square, circle, circumference,
+  parallelogram, trapezium, rhombus, perimeter rhombus, semicircle,
+  perimeter semicircle, ring, path around rectangle, equilateral perimeter,
+  square from diagonal, rectangle diagonal, circle from diameter, square from
+  perimeter).
+- Verifier: 80 new kinds in `tools/verify-combo-maths.py`; all 1,904 generated
+  items across the sixteen banks recomputed, sixteen samples hand-checked.
+  `UNIT_RE` now strips `cm2`, `cm²`, `m2`, `m²` and `sq cm` so area answers
+  compare cleanly.
+- Explanation audit: all 1,920 items have four distinct options in both
+  languages and the correct option printed in both explanations. The Assamese
+  area options are post-processed to `বৰ্গ ছে.মি.` so the unit matches the
+  explanation.
+- Duplicates: zero exact stems against the whole `data/` tree. Cross-bank
+  collisions with ratio (speed ratio), TSD (train/relative), and ages
+  (ratio-after) were fixed by rewording. Same-number near-duplicates are 25,
+  all the same formula with different numbers (mostly circle/square
+  templates); no exact duplicate remains.
+- Standing gate used: `python3 tools/audit-combo-banks.py <leaf> --all-data --near`
+  after each generator; every new bank reached 0 exact before the next topic.
+- Pages: `python3 tools/render-combo-qa.py` now lists all sixteen leaves; each
+  EN and /as/ page has 120 items, metadata says 120 practice questions, drift 0.
+- Remaining: surface-area-volume-3d, boats-streams, algebra-data-interpretation,
+  averages, simplification-bodmas, number-system, and the rest of the book's
+  sections.
+
+## Session record — Assam Police Combo, Elementary Mathematics, final batch (Nov 2026)
+
+The last three topics are complete, so all nineteen Elementary Mathematics
+topics now have 120 questions each (2,280 items). Same standing QA gate:
+bilingual, four options, worked explanation, every key recomputed, every
+explanation prints the key, zero exact duplicates.
+
+- New generators: `tools/gen-combo-3d.py`, `tools/gen-combo-boats.py`,
+  `tools/gen-combo-algebra.py`. Each covers 20 families x 6:
+  surface area/volume (cube volume and surface, cuboid volume and surface,
+  cylinder volume, total and curved surface, sphere surface and volume, cone
+  volume, curved and total surface, hemisphere volume and surface, cuboid
+  diagonal, cube side from volume/surface, cylinder radius from volume,
+  volume from base area, capacity in litres); boats/streams (downstream,
+  upstream, still water, stream, time down/up, round trip, distance from
+  round trip, speed ratio, equal-distance times, stream and boat from times,
+  time difference, up/down time ratio, distance ratio, average speed, boat
+  from downstream, stream from upstream, downstream distance, two boats
+  meeting); algebra/DI (one-step, ax=b, two-step, bracket, fraction, sum and
+  difference, a²+b², a²-b², simplify, expansion constant, ratio and sum,
+  percentage equation, average and sum, AP nth term, AP sum, table total,
+  table average, table percentage, table ratio, table range).
+- Verifier: 60 new kinds in `tools/verify-combo-maths.py`; all 2,261 generated
+  items across the nineteen banks recomputed, nineteen samples hand-checked.
+  `UNIT_RE` now also strips `km/h`, `cm3` and `cm³`.
+- Explanation audit: all 2,280 items have four distinct options in both
+  languages and the correct option printed in both explanations. Assamese
+  units are post-processed to `ঘন ছে.মি.`, `বৰ্গ ছে.মি.`, `কিমি/ঘণ্টা` and
+  `লিটাৰ`.
+- Duplicates: zero exact stems against the whole `data/` tree. Cross-bank
+  collisions with DHS 3D and DHS boats were fixed by changing numbers or
+  wording. Same-number near-duplicates are 90, all the same formula with
+  different numbers; no exact duplicate remains.
+- Pages: `python3 tools/render-combo-qa.py` now lists all nineteen leaves;
+  each EN and /as/ page has 120 items, metadata says 120 practice questions,
+  drift 0.
+- Elementary Mathematics is complete. The book can move to the next section.

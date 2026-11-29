@@ -2,21 +2,21 @@
   {
     "id": "simple-compound-interest-001",
     "q": {
-      "en": "Find the simple interest on Rs 5,000 at 8% per annum for 3 years.",
-      "as": "৫,০০০ টকাৰ ওপৰত বছৰি ৮% হাৰে ৩ বছৰৰ সৰল সুত নিৰ্ণয় কৰা।"
+      "en": "Find the simple interest on Rs 5,000 at 9% per annum for 3 years.",
+      "as": "৫,০০০ টকাৰ ওপৰত বছৰি ৯% হাৰে ৩ বছৰৰ সৰল সুত নিৰ্ণয় কৰা।"
     },
     "options": [
-      {
-        "en": "Rs 1,000",
-        "as": "১,০০০ টকা"
-      },
       {
         "en": "Rs 1,200",
         "as": "১,২০০ টকা"
       },
       {
-        "en": "Rs 1,300",
-        "as": "১,৩০০ টকা"
+        "en": "Rs 1,350",
+        "as": "১,৩৫০ টকা"
+      },
+      {
+        "en": "Rs 1,400",
+        "as": "১,৪০০ টকা"
       },
       {
         "en": "Rs 1,500",
@@ -25,8 +25,3578 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "SI = (P x R x T) / 100 = (5000 x 8 x 3) / 100 = Rs 1,200.",
-      "as": "সৰল সুত = (মূলধন x হাৰ x সময়) / ১০০ = (৫০০০ x ৮ x ৩) / ১০০ = ১,২০০ টকা।"
+      "en": "SI = (5000 x 9 x 3) / 100 = Rs 1,350.",
+      "as": "সৰল সুত = (৫০০০ x ৯ x ৩) / ১০০ = ১,৩৫০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-002",
+    "q": {
+      "en": "Find the simple interest on Rs 6000 at 10% per annum for 2 years.",
+      "as": "৬০০০ টকাৰ ওপৰত বছৰি ১০% হাৰে ২ বছৰৰ সৰল সুত নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 1320",
+        "as": "Rs ১৩২০"
+      },
+      {
+        "en": "Rs 1200",
+        "as": "Rs ১২০০"
+      },
+      {
+        "en": "Rs 1080",
+        "as": "Rs ১০৮০"
+      },
+      {
+        "en": "Rs 1440",
+        "as": "Rs ১৪৪০"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "SI = P x R x T / 100 = 6000 x 10 x 2 / 100 = Rs 1200.",
+      "as": "সৰল সুত = P x R x T / ১০০ = ৬০০০ x ১০ x ২ / ১০০ = ১২০০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-003",
+    "q": {
+      "en": "Find the simple interest on Rs 8000 at 12% per annum for 3 years.",
+      "as": "৮০০০ টকাৰ ওপৰত বছৰি ১২% হাৰে ৩ বছৰৰ সৰল সুত নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 3168",
+        "as": "Rs ৩১৬৮"
+      },
+      {
+        "en": "Rs 2592",
+        "as": "Rs ২৫৯২"
+      },
+      {
+        "en": "Rs 2880",
+        "as": "Rs ২৮৮০"
+      },
+      {
+        "en": "Rs 3456",
+        "as": "Rs ৩৪৫৬"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "SI = P x R x T / 100 = 8000 x 12 x 3 / 100 = Rs 2880.",
+      "as": "সৰল সুত = P x R x T / ১০০ = ৮০০০ x ১২ x ৩ / ১০০ = ২৮৮০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-004",
+    "q": {
+      "en": "Find the simple interest on Rs 4500 at 15% per annum for 4 years.",
+      "as": "৪৫০০ টকাৰ ওপৰত বছৰি ১৫% হাৰে ৪ বছৰৰ সৰল সুত নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 2970",
+        "as": "Rs ২৯৭০"
+      },
+      {
+        "en": "Rs 2430",
+        "as": "Rs ২৪৩০"
+      },
+      {
+        "en": "Rs 3240",
+        "as": "Rs ৩২৪০"
+      },
+      {
+        "en": "Rs 2700",
+        "as": "Rs ২৭০০"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "SI = P x R x T / 100 = 4500 x 15 x 4 / 100 = Rs 2700.",
+      "as": "সৰল সুত = P x R x T / ১০০ = ৪৫০০ x ১৫ x ৪ / ১০০ = ২৭০০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-005",
+    "q": {
+      "en": "Find the simple interest on Rs 9000 at 8% per annum for 5 years.",
+      "as": "৯০০০ টকাৰ ওপৰত বছৰি ৮% হাৰে ৫ বছৰৰ সৰল সুত নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 3960",
+        "as": "Rs ৩৯৬০"
+      },
+      {
+        "en": "Rs 3240",
+        "as": "Rs ৩২৪০"
+      },
+      {
+        "en": "Rs 3600",
+        "as": "Rs ৩৬০০"
+      },
+      {
+        "en": "Rs 4320",
+        "as": "Rs ৪৩২০"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "SI = P x R x T / 100 = 9000 x 8 x 5 / 100 = Rs 3600.",
+      "as": "সৰল সুত = P x R x T / ১০০ = ৯০০০ x ৮ x ৫ / ১০০ = ৩৬০০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-006",
+    "q": {
+      "en": "Find the simple interest on Rs 12000 at 10% per annum for 2 years.",
+      "as": "১২০০০ টকাৰ ওপৰত বছৰি ১০% হাৰে ২ বছৰৰ সৰল সুত নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 2640",
+        "as": "Rs ২৬৪০"
+      },
+      {
+        "en": "Rs 2160",
+        "as": "Rs ২১৬০"
+      },
+      {
+        "en": "Rs 2880",
+        "as": "Rs ২৮৮০"
+      },
+      {
+        "en": "Rs 2400",
+        "as": "Rs ২৪০০"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "SI = P x R x T / 100 = 12000 x 10 x 2 / 100 = Rs 2400.",
+      "as": "সৰল সুত = P x R x T / ১০০ = ১২০০০ x ১০ x ২ / ১০০ = ২৪০০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-007",
+    "q": {
+      "en": "Find the simple interest on Rs 7500 at 12% per annum for 4 years.",
+      "as": "৭৫০০ টকাৰ ওপৰত বছৰি ১২% হাৰে ৪ বছৰৰ সৰল সুত নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 3600",
+        "as": "Rs ৩৬০০"
+      },
+      {
+        "en": "Rs 3960",
+        "as": "Rs ৩৯৬০"
+      },
+      {
+        "en": "Rs 3240",
+        "as": "Rs ৩২৪০"
+      },
+      {
+        "en": "Rs 4320",
+        "as": "Rs ৪৩২০"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "SI = P x R x T / 100 = 7500 x 12 x 4 / 100 = Rs 3600.",
+      "as": "সৰল সুত = P x R x T / ১০০ = ৭৫০০ x ১২ x ৪ / ১০০ = ৩৬০০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-008",
+    "q": {
+      "en": "Find the amount on Rs 6500 at 10% per annum simple interest for 2 years.",
+      "as": "৬৫০০ টকাৰ ওপৰত বছৰি ১০% সৰল সুত হাৰে ২ বছৰৰ মুঠ ধন নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 8580",
+        "as": "Rs ৮৫৮০"
+      },
+      {
+        "en": "Rs 7800",
+        "as": "Rs ৭৮০০"
+      },
+      {
+        "en": "Rs 7020",
+        "as": "Rs ৭০২০"
+      },
+      {
+        "en": "Rs 9360",
+        "as": "Rs ৯৩৬০"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "SI = 6500 x 10 x 2 / 100 = 1300; amount = 6500 + 1300 = Rs 7800.",
+      "as": "সৰল সুত = ৬৫০০ x ১০ x ২ / ১০০ = ১৩০০; মুঠ = ৬৫০০ + ১৩০০ = ৭৮০০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-009",
+    "q": {
+      "en": "Find the amount on Rs 8000 at 12% per annum simple interest for 3 years.",
+      "as": "৮০০০ টকাৰ ওপৰত বছৰি ১২% সৰল সুত হাৰে ৩ বছৰৰ মুঠ ধন নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 11968",
+        "as": "Rs ১১৯৬৮"
+      },
+      {
+        "en": "Rs 9792",
+        "as": "Rs ৯৭৯২"
+      },
+      {
+        "en": "Rs 13056",
+        "as": "Rs ১৩০৫৬"
+      },
+      {
+        "en": "Rs 10880",
+        "as": "Rs ১০৮৮০"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "SI = 8000 x 12 x 3 / 100 = 2880; amount = 8000 + 2880 = Rs 10880.",
+      "as": "সৰল সুত = ৮০০০ x ১২ x ৩ / ১০০ = ২৮৮০; মুঠ = ৮০০০ + ২৮৮০ = ১০৮৮০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-010",
+    "q": {
+      "en": "Find the amount on Rs 4500 at 15% per annum simple interest for 4 years.",
+      "as": "৪৫০০ টকাৰ ওপৰত বছৰি ১৫% সৰল সুত হাৰে ৪ বছৰৰ মুঠ ধন নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 7200",
+        "as": "Rs ৭২০০"
+      },
+      {
+        "en": "Rs 7920",
+        "as": "Rs ৭৯২০"
+      },
+      {
+        "en": "Rs 6480",
+        "as": "Rs ৬৪৮০"
+      },
+      {
+        "en": "Rs 8640",
+        "as": "Rs ৮৬৪০"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "SI = 4500 x 15 x 4 / 100 = 2700; amount = 4500 + 2700 = Rs 7200.",
+      "as": "সৰল সুত = ৪৫০০ x ১৫ x ৪ / ১০০ = ২৭০০; মুঠ = ৪৫০০ + ২৭০০ = ৭২০০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-011",
+    "q": {
+      "en": "Find the amount on Rs 9000 at 8% per annum simple interest for 5 years.",
+      "as": "৯০০০ টকাৰ ওপৰত বছৰি ৮% সৰল সুত হাৰে ৫ বছৰৰ মুঠ ধন নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 13860",
+        "as": "Rs ১৩৮৬০"
+      },
+      {
+        "en": "Rs 12600",
+        "as": "Rs ১২৬০০"
+      },
+      {
+        "en": "Rs 11340",
+        "as": "Rs ১১৩৪০"
+      },
+      {
+        "en": "Rs 15120",
+        "as": "Rs ১৫১২০"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "SI = 9000 x 8 x 5 / 100 = 3600; amount = 9000 + 3600 = Rs 12600.",
+      "as": "সৰল সুত = ৯০০০ x ৮ x ৫ / ১০০ = ৩৬০০; মুঠ = ৯০০০ + ৩৬০০ = ১২৬০০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-012",
+    "q": {
+      "en": "Find the amount on Rs 13500 at 10% per annum simple interest for 2 years.",
+      "as": "১৩৫০০ টকাৰ ওপৰত বছৰি ১০% সৰল সুত হাৰে ২ বছৰৰ মুঠ ধন নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 17820",
+        "as": "Rs ১৭৮২০"
+      },
+      {
+        "en": "Rs 14580",
+        "as": "Rs ১৪৫৮০"
+      },
+      {
+        "en": "Rs 16200",
+        "as": "Rs ১৬২০০"
+      },
+      {
+        "en": "Rs 19440",
+        "as": "Rs ১৯৪৪০"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "SI = 13500 x 10 x 2 / 100 = 2700; amount = 13500 + 2700 = Rs 16200.",
+      "as": "সৰল সুত = ১৩৫০০ x ১০ x ২ / ১০০ = ২৭০০; মুঠ = ১৩৫০০ + ২৭০০ = ১৬২০০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-013",
+    "q": {
+      "en": "Find the amount on Rs 7500 at 12% per annum simple interest for 4 years.",
+      "as": "৭৫০০ টকাৰ ওপৰত বছৰি ১২% সৰল সুত হাৰে ৪ বছৰৰ মুঠ ধন নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 12210",
+        "as": "Rs ১২২১০"
+      },
+      {
+        "en": "Rs 11100",
+        "as": "Rs ১১১০০"
+      },
+      {
+        "en": "Rs 9990",
+        "as": "Rs ৯৯৯০"
+      },
+      {
+        "en": "Rs 13320",
+        "as": "Rs ১৩৩২০"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "SI = 7500 x 12 x 4 / 100 = 3600; amount = 7500 + 3600 = Rs 11100.",
+      "as": "সৰল সুত = ৭৫০০ x ১২ x ৪ / ১০০ = ৩৬০০; মুঠ = ৭৫০০ + ৩৬০০ = ১১১০০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-014",
+    "q": {
+      "en": "The simple interest on Rs 6000 for 2 years is Rs 1200. Find the rate per annum.",
+      "as": "৬০০০ টকাৰ ২ বছৰৰ সৰল সুত ১২০০ টকা। বছৰি হাৰ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "11%",
+        "as": "১১%"
+      },
+      {
+        "en": "9%",
+        "as": "৯%"
+      },
+      {
+        "en": "10%",
+        "as": "১০%"
+      },
+      {
+        "en": "12%",
+        "as": "১২%"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "R = SI x 100 / (P x T) = 1200 x 100 / (6000 x 2) = 10%.",
+      "as": "R = SI x ১০০ / (P x T) = ১২০০ x ১০০ / (৬০০০ x ২) = ১০%।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-015",
+    "q": {
+      "en": "The simple interest on Rs 8000 for 3 years is Rs 2880. Find the rate per annum.",
+      "as": "৮০০০ টকাৰ ৩ বছৰৰ সৰল সুত ২৮৮০ টকা। বছৰি হাৰ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "13%",
+        "as": "১৩%"
+      },
+      {
+        "en": "11%",
+        "as": "১১%"
+      },
+      {
+        "en": "14%",
+        "as": "১৪%"
+      },
+      {
+        "en": "12%",
+        "as": "১২%"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "R = SI x 100 / (P x T) = 2880 x 100 / (8000 x 3) = 12%.",
+      "as": "R = SI x ১০০ / (P x T) = ২৮৮০ x ১০০ / (৮০০০ x ৩) = ১২%।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-016",
+    "q": {
+      "en": "The simple interest on Rs 4500 for 4 years is Rs 2700. Find the rate per annum.",
+      "as": "৪৫০০ টকাৰ ৪ বছৰৰ সৰল সুত ২৭০০ টকা। বছৰি হাৰ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "15%",
+        "as": "১৫%"
+      },
+      {
+        "en": "16%",
+        "as": "১৬%"
+      },
+      {
+        "en": "14%",
+        "as": "১৪%"
+      },
+      {
+        "en": "17%",
+        "as": "১৭%"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "R = SI x 100 / (P x T) = 2700 x 100 / (4500 x 4) = 15%.",
+      "as": "R = SI x ১০০ / (P x T) = ২৭০০ x ১০০ / (৪৫০০ x ৪) = ১৫%।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-017",
+    "q": {
+      "en": "The simple interest on Rs 9000 for 5 years is Rs 3600. Find the rate per annum.",
+      "as": "৯০০০ টকাৰ ৫ বছৰৰ সৰল সুত ৩৬০০ টকা। বছৰি হাৰ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "8%",
+        "as": "৮%"
+      },
+      {
+        "en": "9%",
+        "as": "৯%"
+      },
+      {
+        "en": "7%",
+        "as": "৭%"
+      },
+      {
+        "en": "10%",
+        "as": "১০%"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "R = SI x 100 / (P x T) = 3600 x 100 / (9000 x 5) = 8%.",
+      "as": "R = SI x ১০০ / (P x T) = ৩৬০০ x ১০০ / (৯০০০ x ৫) = ৮%।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-018",
+    "q": {
+      "en": "The simple interest on Rs 12000 for 2 years is Rs 2400. Find the rate per annum.",
+      "as": "১২০০০ টকাৰ ২ বছৰৰ সৰল সুত ২৪০০ টকা। বছৰি হাৰ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "11%",
+        "as": "১১%"
+      },
+      {
+        "en": "10%",
+        "as": "১০%"
+      },
+      {
+        "en": "9%",
+        "as": "৯%"
+      },
+      {
+        "en": "12%",
+        "as": "১২%"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "R = SI x 100 / (P x T) = 2400 x 100 / (12000 x 2) = 10%.",
+      "as": "R = SI x ১০০ / (P x T) = ২৪০০ x ১০০ / (১২০০০ x ২) = ১০%।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-019",
+    "q": {
+      "en": "The simple interest on Rs 7500 for 4 years is Rs 3600. Find the rate per annum.",
+      "as": "৭৫০০ টকাৰ ৪ বছৰৰ সৰল সুত ৩৬০০ টকা। বছৰি হাৰ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "13%",
+        "as": "১৩%"
+      },
+      {
+        "en": "11%",
+        "as": "১১%"
+      },
+      {
+        "en": "12%",
+        "as": "১২%"
+      },
+      {
+        "en": "14%",
+        "as": "১৪%"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "R = SI x 100 / (P x T) = 3600 x 100 / (7500 x 4) = 12%.",
+      "as": "R = SI x ১০০ / (P x T) = ৩৬০০ x ১০০ / (৭৫০০ x ৪) = ১২%।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-020",
+    "q": {
+      "en": "The simple interest on Rs 6000 at 10% per annum is Rs 1200. Find the time.",
+      "as": "৬০০০ টকাৰ ওপৰত বছৰি ১০% হাৰে সৰল সুত ১২০০ টকা। সময় নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "3",
+        "as": "৩"
+      },
+      {
+        "en": "1",
+        "as": "১"
+      },
+      {
+        "en": "4",
+        "as": "৪"
+      },
+      {
+        "en": "2",
+        "as": "২"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "T = SI x 100 / (P x R) = 1200 x 100 / (6000 x 10) = 2 years.",
+      "as": "T = SI x ১০০ / (P x R) = ১২০০ x ১০০ / (৬০০০ x ১০) = ২ বছৰ।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-021",
+    "q": {
+      "en": "The simple interest on Rs 8000 at 12% per annum is Rs 2880. Find the time.",
+      "as": "৮০০০ টকাৰ ওপৰত বছৰি ১২% হাৰে সৰল সুত ২৮৮০ টকা। সময় নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "4",
+        "as": "৪"
+      },
+      {
+        "en": "2",
+        "as": "২"
+      },
+      {
+        "en": "3",
+        "as": "৩"
+      },
+      {
+        "en": "5",
+        "as": "৫"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "T = SI x 100 / (P x R) = 2880 x 100 / (8000 x 12) = 3 years.",
+      "as": "T = SI x ১০০ / (P x R) = ২৮৮০ x ১০০ / (৮০০০ x ১২) = ৩ বছৰ।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-022",
+    "q": {
+      "en": "The simple interest on Rs 4500 at 15% per annum is Rs 2700. Find the time.",
+      "as": "৪৫০০ টকাৰ ওপৰত বছৰি ১৫% হাৰে সৰল সুত ২৭০০ টকা। সময় নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "5",
+        "as": "৫"
+      },
+      {
+        "en": "3",
+        "as": "৩"
+      },
+      {
+        "en": "6",
+        "as": "৬"
+      },
+      {
+        "en": "4",
+        "as": "৪"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "T = SI x 100 / (P x R) = 2700 x 100 / (4500 x 15) = 4 years.",
+      "as": "T = SI x ১০০ / (P x R) = ২৭০০ x ১০০ / (৪৫০০ x ১৫) = ৪ বছৰ।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-023",
+    "q": {
+      "en": "The simple interest on Rs 9000 at 8% per annum is Rs 3600. Find the time.",
+      "as": "৯০০০ টকাৰ ওপৰত বছৰি ৮% হাৰে সৰল সুত ৩৬০০ টকা। সময় নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "5",
+        "as": "৫"
+      },
+      {
+        "en": "6",
+        "as": "৬"
+      },
+      {
+        "en": "4",
+        "as": "৪"
+      },
+      {
+        "en": "7",
+        "as": "৭"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "T = SI x 100 / (P x R) = 3600 x 100 / (9000 x 8) = 5 years.",
+      "as": "T = SI x ১০০ / (P x R) = ৩৬০০ x ১০০ / (৯০০০ x ৮) = ৫ বছৰ।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-024",
+    "q": {
+      "en": "The simple interest on Rs 12000 at 10% per annum is Rs 2400. Find the time.",
+      "as": "১২০০০ টকাৰ ওপৰত বছৰি ১০% হাৰে সৰল সুত ২৪০০ টকা। সময় নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "3",
+        "as": "৩"
+      },
+      {
+        "en": "2",
+        "as": "২"
+      },
+      {
+        "en": "1",
+        "as": "১"
+      },
+      {
+        "en": "4",
+        "as": "৪"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "T = SI x 100 / (P x R) = 2400 x 100 / (12000 x 10) = 2 years.",
+      "as": "T = SI x ১০০ / (P x R) = ২৪০০ x ১০০ / (১২০০০ x ১০) = ২ বছৰ।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-025",
+    "q": {
+      "en": "The simple interest on Rs 7500 at 12% per annum is Rs 3600. Find the time.",
+      "as": "৭৫০০ টকাৰ ওপৰত বছৰি ১২% হাৰে সৰল সুত ৩৬০০ টকা। সময় নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "5",
+        "as": "৫"
+      },
+      {
+        "en": "3",
+        "as": "৩"
+      },
+      {
+        "en": "6",
+        "as": "৬"
+      },
+      {
+        "en": "4",
+        "as": "৪"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "T = SI x 100 / (P x R) = 3600 x 100 / (7500 x 12) = 4 years.",
+      "as": "T = SI x ১০০ / (P x R) = ৩৬০০ x ১০০ / (৭৫০০ x ১২) = ৪ বছৰ।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-026",
+    "q": {
+      "en": "The simple interest at 10% per annum for 2 years is Rs 1200. Find the principal.",
+      "as": "বছৰি ১০% হাৰে ২ বছৰৰ সৰল সুত ১২০০ টকা। মূলধন নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 6000",
+        "as": "Rs ৬০০০"
+      },
+      {
+        "en": "Rs 6600",
+        "as": "Rs ৬৬০০"
+      },
+      {
+        "en": "Rs 5400",
+        "as": "Rs ৫৪০০"
+      },
+      {
+        "en": "Rs 7200",
+        "as": "Rs ৭২০০"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "P = SI x 100 / (R x T) = 1200 x 100 / (10 x 2) = Rs 6000.",
+      "as": "P = SI x ১০০ / (R x T) = ১২০০ x ১০০ / (১০ x ২) = ৬০০০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-027",
+    "q": {
+      "en": "The simple interest at 12% per annum for 3 years is Rs 2880. Find the principal.",
+      "as": "বছৰি ১২% হাৰে ৩ বছৰৰ সৰল সুত ২৮৮০ টকা। মূলধন নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 8800",
+        "as": "Rs ৮৮০০"
+      },
+      {
+        "en": "Rs 8000",
+        "as": "Rs ৮০০০"
+      },
+      {
+        "en": "Rs 7200",
+        "as": "Rs ৭২০০"
+      },
+      {
+        "en": "Rs 9600",
+        "as": "Rs ৯৬০০"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "P = SI x 100 / (R x T) = 2880 x 100 / (12 x 3) = Rs 8000.",
+      "as": "P = SI x ১০০ / (R x T) = ২৮৮০ x ১০০ / (১২ x ৩) = ৮০০০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-028",
+    "q": {
+      "en": "The simple interest at 15% per annum for 4 years is Rs 2700. Find the principal.",
+      "as": "বছৰি ১৫% হাৰে ৪ বছৰৰ সৰল সুত ২৭০০ টকা। মূলধন নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 4950",
+        "as": "Rs ৪৯৫০"
+      },
+      {
+        "en": "Rs 4050",
+        "as": "Rs ৪০৫০"
+      },
+      {
+        "en": "Rs 4500",
+        "as": "Rs ৪৫০০"
+      },
+      {
+        "en": "Rs 5400",
+        "as": "Rs ৫৪০০"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "P = SI x 100 / (R x T) = 2700 x 100 / (15 x 4) = Rs 4500.",
+      "as": "P = SI x ১০০ / (R x T) = ২৭০০ x ১০০ / (১৫ x ৪) = ৪৫০০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-029",
+    "q": {
+      "en": "The simple interest at 8% per annum for 5 years is Rs 3600. Find the principal.",
+      "as": "বছৰি ৮% হাৰে ৫ বছৰৰ সৰল সুত ৩৬০০ টকা। মূলধন নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 9900",
+        "as": "Rs ৯৯০০"
+      },
+      {
+        "en": "Rs 9000",
+        "as": "Rs ৯০০০"
+      },
+      {
+        "en": "Rs 8100",
+        "as": "Rs ৮১০০"
+      },
+      {
+        "en": "Rs 10800",
+        "as": "Rs ১০৮০০"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "P = SI x 100 / (R x T) = 3600 x 100 / (8 x 5) = Rs 9000.",
+      "as": "P = SI x ১০০ / (R x T) = ৩৬০০ x ১০০ / (৮ x ৫) = ৯০০০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-030",
+    "q": {
+      "en": "The simple interest at 10% per annum for 2 years is Rs 2400. Find the principal.",
+      "as": "বছৰি ১০% হাৰে ২ বছৰৰ সৰল সুত ২৪০০ টকা। মূলধন নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 13200",
+        "as": "Rs ১৩২০০"
+      },
+      {
+        "en": "Rs 10800",
+        "as": "Rs ১০৮০০"
+      },
+      {
+        "en": "Rs 12000",
+        "as": "Rs ১২০০০"
+      },
+      {
+        "en": "Rs 14400",
+        "as": "Rs ১৪৪০০"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "P = SI x 100 / (R x T) = 2400 x 100 / (10 x 2) = Rs 12000.",
+      "as": "P = SI x ১০০ / (R x T) = ২৪০০ x ১০০ / (১০ x ২) = ১২০০০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-031",
+    "q": {
+      "en": "The simple interest at 12% per annum for 4 years is Rs 3600. Find the principal.",
+      "as": "বছৰি ১২% হাৰে ৪ বছৰৰ সৰল সুত ৩৬০০ টকা। মূলধন নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 8250",
+        "as": "Rs ৮২৫০"
+      },
+      {
+        "en": "Rs 6750",
+        "as": "Rs ৬৭৫০"
+      },
+      {
+        "en": "Rs 9000",
+        "as": "Rs ৯০০০"
+      },
+      {
+        "en": "Rs 7500",
+        "as": "Rs ৭৫০০"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "P = SI x 100 / (R x T) = 3600 x 100 / (12 x 4) = Rs 7500.",
+      "as": "P = SI x ১০০ / (R x T) = ৩৬০০ x ১০০ / (১২ x ৪) = ৭৫০০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-032",
+    "q": {
+      "en": "At what time will a sum double itself at 5% per annum simple interest?",
+      "as": "বছৰি ৫% সৰল সুত হাৰে কিমান বছৰত এটা ধন দুগুণ হ'ব?"
+    },
+    "options": [
+      {
+        "en": "20",
+        "as": "২০"
+      },
+      {
+        "en": "22",
+        "as": "২২"
+      },
+      {
+        "en": "18",
+        "as": "১৮"
+      },
+      {
+        "en": "24",
+        "as": "২৪"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "For doubling, SI = P, so T = 100 / R = 100 / 5 = 20 years.",
+      "as": "দুগুণ হ'বলৈ SI = P, সেয়ে T = ১০০ / R = ১০০ / ৫ = ২০ বছৰ।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-033",
+    "q": {
+      "en": "At what time will a sum double itself at 8% per annum simple interest?",
+      "as": "বছৰি ৮% সৰল সুত হাৰে কিমান বছৰত এটা ধন দুগুণ হ'ব?"
+    },
+    "options": [
+      {
+        "en": "12.5",
+        "as": "১২.৫"
+      },
+      {
+        "en": "13.75",
+        "as": "১৩.৭৫"
+      },
+      {
+        "en": "11.25",
+        "as": "১১.২৫"
+      },
+      {
+        "en": "15",
+        "as": "১৫"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "For doubling, SI = P, so T = 100 / R = 100 / 8 = 12.5 years.",
+      "as": "দুগুণ হ'বলৈ SI = P, সেয়ে T = ১০০ / R = ১০০ / ৮ = ১২.৫ বছৰ।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-034",
+    "q": {
+      "en": "At what time will a sum double itself at 12% per annum simple interest?",
+      "as": "বছৰি ১২% সৰল সুত হাৰে কিমান বছৰত এটা ধন দুগুণ হ'ব?"
+    },
+    "options": [
+      {
+        "en": "28/3",
+        "as": "২৮/৩"
+      },
+      {
+        "en": "25/3",
+        "as": "২৫/৩"
+      },
+      {
+        "en": "22/3",
+        "as": "২২/৩"
+      },
+      {
+        "en": "31/3",
+        "as": "৩১/৩"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "For doubling, SI = P, so T = 100 / R = 100 / 12 = 25/3 years.",
+      "as": "দুগুণ হ'বলৈ SI = P, সেয়ে T = ১০০ / R = ১০০ / ১২ = ২৫/৩ বছৰ।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-035",
+    "q": {
+      "en": "At what time will a sum double itself at 15% per annum simple interest?",
+      "as": "বছৰি ১৫% সৰল সুত হাৰে কিমান বছৰত এটা ধন দুগুণ হ'ব?"
+    },
+    "options": [
+      {
+        "en": "23/3",
+        "as": "২৩/৩"
+      },
+      {
+        "en": "17/3",
+        "as": "১৭/৩"
+      },
+      {
+        "en": "20/3",
+        "as": "২০/৩"
+      },
+      {
+        "en": "26/3",
+        "as": "২৬/৩"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "For doubling, SI = P, so T = 100 / R = 100 / 15 = 20/3 years.",
+      "as": "দুগুণ হ'বলৈ SI = P, সেয়ে T = ১০০ / R = ১০০ / ১৫ = ২০/৩ বছৰ।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-036",
+    "q": {
+      "en": "At what time will a sum double itself at 20% per annum simple interest?",
+      "as": "বছৰি ২০% সৰল সুত হাৰে কিমান বছৰত এটা ধন দুগুণ হ'ব?"
+    },
+    "options": [
+      {
+        "en": "6",
+        "as": "৬"
+      },
+      {
+        "en": "4",
+        "as": "৪"
+      },
+      {
+        "en": "7",
+        "as": "৭"
+      },
+      {
+        "en": "5",
+        "as": "৫"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "For doubling, SI = P, so T = 100 / R = 100 / 20 = 5 years.",
+      "as": "দুগুণ হ'বলৈ SI = P, সেয়ে T = ১০০ / R = ১০০ / ২০ = ৫ বছৰ।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-037",
+    "q": {
+      "en": "At what time will a sum double itself at 25% per annum simple interest?",
+      "as": "বছৰি ২৫% সৰল সুত হাৰে কিমান বছৰত এটা ধন দুগুণ হ'ব?"
+    },
+    "options": [
+      {
+        "en": "5",
+        "as": "৫"
+      },
+      {
+        "en": "3",
+        "as": "৩"
+      },
+      {
+        "en": "4",
+        "as": "৪"
+      },
+      {
+        "en": "6",
+        "as": "৬"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "For doubling, SI = P, so T = 100 / R = 100 / 25 = 4 years.",
+      "as": "দুগুণ হ'বলৈ SI = P, সেয়ে T = ১০০ / R = ১০০ / ২৫ = ৪ বছৰ।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-038",
+    "q": {
+      "en": "At what time will a sum triple itself at 5% per annum simple interest?",
+      "as": "বছৰি ৫% সৰল সুত হাৰে কিমান বছৰত এটা ধন তিনিগুণ হ'ব?"
+    },
+    "options": [
+      {
+        "en": "44",
+        "as": "৪৪"
+      },
+      {
+        "en": "36",
+        "as": "৩৬"
+      },
+      {
+        "en": "48",
+        "as": "৪৮"
+      },
+      {
+        "en": "40",
+        "as": "৪০"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "For tripling, SI = 2P, so T = 200 / R = 200 / 5 = 40 years.",
+      "as": "তিনিগুণ হ'বলৈ SI = ২P, সেয়ে T = ২০০ / R = ২০০ / ৫ = ৪০ বছৰ।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-039",
+    "q": {
+      "en": "At what time will a sum triple itself at 8% per annum simple interest?",
+      "as": "বছৰি ৮% সৰল সুত হাৰে কিমান বছৰত এটা ধন তিনিগুণ হ'ব?"
+    },
+    "options": [
+      {
+        "en": "25",
+        "as": "২৫"
+      },
+      {
+        "en": "27",
+        "as": "২৭"
+      },
+      {
+        "en": "23",
+        "as": "২৩"
+      },
+      {
+        "en": "29",
+        "as": "২৯"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "For tripling, SI = 2P, so T = 200 / R = 200 / 8 = 25 years.",
+      "as": "তিনিগুণ হ'বলৈ SI = ২P, সেয়ে T = ২০০ / R = ২০০ / ৮ = ২৫ বছৰ।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-040",
+    "q": {
+      "en": "At what time will a sum triple itself at 10% per annum simple interest?",
+      "as": "বছৰি ১০% সৰল সুত হাৰে কিমান বছৰত এটা ধন তিনিগুণ হ'ব?"
+    },
+    "options": [
+      {
+        "en": "22",
+        "as": "২২"
+      },
+      {
+        "en": "20",
+        "as": "২০"
+      },
+      {
+        "en": "18",
+        "as": "১৮"
+      },
+      {
+        "en": "24",
+        "as": "২৪"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "For tripling, SI = 2P, so T = 200 / R = 200 / 10 = 20 years.",
+      "as": "তিনিগুণ হ'বলৈ SI = ২P, সেয়ে T = ২০০ / R = ২০০ / ১০ = ২০ বছৰ।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-041",
+    "q": {
+      "en": "At what time will a sum triple itself at 12.5% per annum simple interest?",
+      "as": "বছৰি ১২.৫% সৰল সুত হাৰে কিমান বছৰত এটা ধন তিনিগুণ হ'ব?"
+    },
+    "options": [
+      {
+        "en": "17",
+        "as": "১৭"
+      },
+      {
+        "en": "15",
+        "as": "১৫"
+      },
+      {
+        "en": "18",
+        "as": "১৮"
+      },
+      {
+        "en": "16",
+        "as": "১৬"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "For tripling, SI = 2P, so T = 200 / R = 200 / 12.5 = 16 years.",
+      "as": "তিনিগুণ হ'বলৈ SI = ২P, সেয়ে T = ২০০ / R = ২০০ / ১২.৫ = ১৬ বছৰ।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-042",
+    "q": {
+      "en": "At what time will a sum triple itself at 20% per annum simple interest?",
+      "as": "বছৰি ২০% সৰল সুত হাৰে কিমান বছৰত এটা ধন তিনিগুণ হ'ব?"
+    },
+    "options": [
+      {
+        "en": "10",
+        "as": "১০"
+      },
+      {
+        "en": "11",
+        "as": "১১"
+      },
+      {
+        "en": "9",
+        "as": "৯"
+      },
+      {
+        "en": "12",
+        "as": "১২"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "For tripling, SI = 2P, so T = 200 / R = 200 / 20 = 10 years.",
+      "as": "তিনিগুণ হ'বলৈ SI = ২P, সেয়ে T = ২০০ / R = ২০০ / ২০ = ১০ বছৰ।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-043",
+    "q": {
+      "en": "At what time will a sum triple itself at 25% per annum simple interest?",
+      "as": "বছৰি ২৫% সৰল সুত হাৰে কিমান বছৰত এটা ধন তিনিগুণ হ'ব?"
+    },
+    "options": [
+      {
+        "en": "9",
+        "as": "৯"
+      },
+      {
+        "en": "8",
+        "as": "৮"
+      },
+      {
+        "en": "7",
+        "as": "৭"
+      },
+      {
+        "en": "10",
+        "as": "১০"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "For tripling, SI = 2P, so T = 200 / R = 200 / 25 = 8 years.",
+      "as": "তিনিগুণ হ'বলৈ SI = ২P, সেয়ে T = ২০০ / R = ২০০ / ২৫ = ৮ বছৰ।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-044",
+    "q": {
+      "en": "Find the difference between compound interest and simple interest on Rs 5500 at 10% per annum for 2 years.",
+      "as": "৫৫০০ টকাৰ ওপৰত বছৰি ১০% হাৰে ২ বছৰৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 60",
+        "as": "Rs ৬০"
+      },
+      {
+        "en": "Rs 50",
+        "as": "Rs ৫০"
+      },
+      {
+        "en": "Rs 55",
+        "as": "Rs ৫৫"
+      },
+      {
+        "en": "Rs 65",
+        "as": "Rs ৬৫"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Difference = P(R/100)² = 5500 x (10/100)² = Rs 55.",
+      "as": "পাৰ্থক্য = P(R/১০০)² = ৫৫০০ x (১০/১০০)² = ৫৫ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-045",
+    "q": {
+      "en": "Find the difference between compound interest and simple interest on Rs 8000 at 12% per annum for 2 years.",
+      "as": "৮০০০ টকাৰ ওপৰত বছৰি ১২% হাৰে ২ বছৰৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 126.72",
+        "as": "Rs ১২৬.৭২"
+      },
+      {
+        "en": "Rs 115.2",
+        "as": "Rs ১১৫.২"
+      },
+      {
+        "en": "Rs 103.68",
+        "as": "Rs ১০৩.৬৮"
+      },
+      {
+        "en": "Rs 138.24",
+        "as": "Rs ১৩৮.২৪"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Difference = P(R/100)² = 8000 x (12/100)² = Rs 115.2.",
+      "as": "পাৰ্থক্য = P(R/১০০)² = ৮০০০ x (১২/১০০)² = ১১৫.২ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-046",
+    "q": {
+      "en": "Find the difference between compound interest and simple interest on Rs 10000 at 8% per annum for 2 years.",
+      "as": "১০০০০ টকাৰ ওপৰত বছৰি ৮% হাৰে ২ বছৰৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 70",
+        "as": "Rs ৭০"
+      },
+      {
+        "en": "Rs 58",
+        "as": "Rs ৫৮"
+      },
+      {
+        "en": "Rs 64",
+        "as": "Rs ৬৪"
+      },
+      {
+        "en": "Rs 76",
+        "as": "Rs ৭৬"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Difference = P(R/100)² = 10000 x (8/100)² = Rs 64.",
+      "as": "পাৰ্থক্য = P(R/১০০)² = ১০০০০ x (৮/১০০)² = ৬৪ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-047",
+    "q": {
+      "en": "Find the difference between compound interest and simple interest on Rs 6000 at 15% per annum for 2 years.",
+      "as": "৬০০০ টকাৰ ওপৰত বছৰি ১৫% হাৰে ২ বছৰৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 148",
+        "as": "Rs ১৪৮"
+      },
+      {
+        "en": "Rs 122",
+        "as": "Rs ১২২"
+      },
+      {
+        "en": "Rs 161",
+        "as": "Rs ১৬১"
+      },
+      {
+        "en": "Rs 135",
+        "as": "Rs ১৩৫"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Difference = P(R/100)² = 6000 x (15/100)² = Rs 135.",
+      "as": "পাৰ্থক্য = P(R/১০০)² = ৬০০০ x (১৫/১০০)² = ১৩৫ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-048",
+    "q": {
+      "en": "Find the difference between compound interest and simple interest on Rs 14000 at 10% per annum for 2 years.",
+      "as": "১৪০০০ টকাৰ ওপৰত বছৰি ১০% হাৰে ২ বছৰৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 140",
+        "as": "Rs ১৪০"
+      },
+      {
+        "en": "Rs 154",
+        "as": "Rs ১৫৪"
+      },
+      {
+        "en": "Rs 126",
+        "as": "Rs ১২৬"
+      },
+      {
+        "en": "Rs 168",
+        "as": "Rs ১৬৮"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Difference = P(R/100)² = 14000 x (10/100)² = Rs 140.",
+      "as": "পাৰ্থক্য = P(R/১০০)² = ১৪০০০ x (১০/১০০)² = ১৪০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-049",
+    "q": {
+      "en": "Find the difference between compound interest and simple interest on Rs 4000 at 20% per annum for 2 years.",
+      "as": "৪০০০ টকাৰ ওপৰত বছৰি ২০% হাৰে ২ বছৰৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 160",
+        "as": "Rs ১৬০"
+      },
+      {
+        "en": "Rs 176",
+        "as": "Rs ১৭৬"
+      },
+      {
+        "en": "Rs 144",
+        "as": "Rs ১৪৪"
+      },
+      {
+        "en": "Rs 192",
+        "as": "Rs ১৯২"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Difference = P(R/100)² = 4000 x (20/100)² = Rs 160.",
+      "as": "পাৰ্থক্য = P(R/১০০)² = ৪০০০ x (২০/১০০)² = ১৬০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-050",
+    "q": {
+      "en": "Find the difference between compound interest and simple interest on Rs 9000 at 10% per annum for 3 years.",
+      "as": "৯০০০ টকাৰ ওপৰত বছৰি ১০% হাৰে ৩ বছৰৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 306",
+        "as": "Rs ৩০৬"
+      },
+      {
+        "en": "Rs 279",
+        "as": "Rs ২৭৯"
+      },
+      {
+        "en": "Rs 252",
+        "as": "Rs ২৫২"
+      },
+      {
+        "en": "Rs 333",
+        "as": "Rs ৩৩৩"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Difference = P[3(R/100)² + (R/100)³] = Rs 279.",
+      "as": "পাৰ্থক্য = P[৩(R/১০০)² + (R/১০০)³] = ২৭৯ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-051",
+    "q": {
+      "en": "Find the difference between compound interest and simple interest on Rs 5000 at 20% per annum for 3 years.",
+      "as": "৫০০০ টকাৰ ওপৰত বছৰি ২০% হাৰে ৩ বছৰৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 704",
+        "as": "Rs ৭০৪"
+      },
+      {
+        "en": "Rs 576",
+        "as": "Rs ৫৭৬"
+      },
+      {
+        "en": "Rs 640",
+        "as": "Rs ৬৪০"
+      },
+      {
+        "en": "Rs 768",
+        "as": "Rs ৭৬৮"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Difference = P[3(R/100)² + (R/100)³] = Rs 640.",
+      "as": "পাৰ্থক্য = P[৩(R/১০০)² + (R/১০০)³] = ৬৪০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-052",
+    "q": {
+      "en": "Find the difference between compound interest and simple interest on Rs 8000 at 5% per annum for 3 years.",
+      "as": "৮০০০ টকাৰ ওপৰত বছৰি ৫% হাৰে ৩ বছৰৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 67",
+        "as": "Rs ৬৭"
+      },
+      {
+        "en": "Rs 55",
+        "as": "Rs ৫৫"
+      },
+      {
+        "en": "Rs 73",
+        "as": "Rs ৭৩"
+      },
+      {
+        "en": "Rs 61",
+        "as": "Rs ৬১"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Difference = P[3(R/100)² + (R/100)³] = Rs 61.",
+      "as": "পাৰ্থক্য = P[৩(R/১০০)² + (R/১০০)³] = ৬১ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-053",
+    "q": {
+      "en": "Find the difference between compound interest and simple interest on Rs 12000 at 10% per annum for 3 years.",
+      "as": "১২০০০ টকাৰ ওপৰত বছৰি ১০% হাৰে ৩ বছৰৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 409",
+        "as": "Rs ৪০৯"
+      },
+      {
+        "en": "Rs 335",
+        "as": "Rs ৩৩৫"
+      },
+      {
+        "en": "Rs 372",
+        "as": "Rs ৩৭২"
+      },
+      {
+        "en": "Rs 446",
+        "as": "Rs ৪৪৬"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Difference = P[3(R/100)² + (R/100)³] = Rs 372.",
+      "as": "পাৰ্থক্য = P[৩(R/১০০)² + (R/১০০)³] = ৩৭২ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-054",
+    "q": {
+      "en": "Find the difference between compound interest and simple interest on Rs 6000 at 15% per annum for 3 years.",
+      "as": "৬০০০ টকাৰ ওপৰত বছৰি ১৫% হাৰে ৩ বছৰৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 467.775",
+        "as": "Rs ৪৬৭.৭৭৫"
+      },
+      {
+        "en": "Rs 382.725",
+        "as": "Rs ৩৮২.৭২৫"
+      },
+      {
+        "en": "Rs 510.3",
+        "as": "Rs ৫১০.৩"
+      },
+      {
+        "en": "Rs 425.25",
+        "as": "Rs ৪২৫.২৫"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Difference = P[3(R/100)² + (R/100)³] = Rs 425.25.",
+      "as": "পাৰ্থক্য = P[৩(R/১০০)² + (R/১০০)³] = ৪২৫.২৫ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-055",
+    "q": {
+      "en": "Find the difference between compound interest and simple interest on Rs 24000 at 5% per annum for 3 years.",
+      "as": "২৪০০০ টকাৰ ওপৰত বছৰি ৫% হাৰে ৩ বছৰৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 183",
+        "as": "Rs ১৮৩"
+      },
+      {
+        "en": "Rs 201",
+        "as": "Rs ২০১"
+      },
+      {
+        "en": "Rs 165",
+        "as": "Rs ১৬৫"
+      },
+      {
+        "en": "Rs 219",
+        "as": "Rs ২১৯"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Difference = P[3(R/100)² + (R/100)³] = Rs 183.",
+      "as": "পাৰ্থক্য = P[৩(R/১০০)² + (R/১০০)³] = ১৮৩ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-056",
+    "q": {
+      "en": "Find the compound amount on Rs 5000 at 10% per annum for 2 years, compounded annually.",
+      "as": "৫০০০ টকাৰ ওপৰত বছৰি ১০% হাৰে ২ বছৰৰ চক্ৰবৃদ্ধি মুঠ ধন নিৰ্ণয় কৰা (বছৰি চক্ৰবৃদ্ধি)।"
+    },
+    "options": [
+      {
+        "en": "Rs 6655",
+        "as": "Rs ৬৬৫৫"
+      },
+      {
+        "en": "Rs 6050",
+        "as": "Rs ৬০৫০"
+      },
+      {
+        "en": "Rs 5445",
+        "as": "Rs ৫৪৪৫"
+      },
+      {
+        "en": "Rs 7260",
+        "as": "Rs ৭২৬০"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Amount = P(1 + R/100)^T = 5000(1 + 10/100)^2 = Rs 6050.",
+      "as": "মুঠ = P(১ + R/১০০)^T = ৫০০০(১ + ১০/১০০)^২ = ৬০৫০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-057",
+    "q": {
+      "en": "Find the compound amount on Rs 8000 at 5% per annum for 2 years, compounded annually.",
+      "as": "৮০০০ টকাৰ ওপৰত বছৰি ৫% হাৰে ২ বছৰৰ চক্ৰবৃদ্ধি মুঠ ধন নিৰ্ণয় কৰা (বছৰি চক্ৰবৃদ্ধি)।"
+    },
+    "options": [
+      {
+        "en": "Rs 9702",
+        "as": "Rs ৯৭০২"
+      },
+      {
+        "en": "Rs 7938",
+        "as": "Rs ৭৯৩৮"
+      },
+      {
+        "en": "Rs 10584",
+        "as": "Rs ১০৫৮৪"
+      },
+      {
+        "en": "Rs 8820",
+        "as": "Rs ৮৮২০"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Amount = P(1 + R/100)^T = 8000(1 + 5/100)^2 = Rs 8820.",
+      "as": "মুঠ = P(১ + R/১০০)^T = ৮০০০(১ + ৫/১০০)^২ = ৮৮২০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-058",
+    "q": {
+      "en": "Find the compound amount on Rs 10000 at 10% per annum for 3 years, compounded annually.",
+      "as": "১০০০০ টকাৰ ওপৰত বছৰি ১০% হাৰে ৩ বছৰৰ চক্ৰবৃদ্ধি মুঠ ধন নিৰ্ণয় কৰা (বছৰি চক্ৰবৃদ্ধি)।"
+    },
+    "options": [
+      {
+        "en": "Rs 13310",
+        "as": "Rs ১৩৩১০"
+      },
+      {
+        "en": "Rs 14641",
+        "as": "Rs ১৪৬৪১"
+      },
+      {
+        "en": "Rs 11979",
+        "as": "Rs ১১৯৭৯"
+      },
+      {
+        "en": "Rs 15972",
+        "as": "Rs ১৫৯৭২"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Amount = P(1 + R/100)^T = 10000(1 + 10/100)^3 = Rs 13310.",
+      "as": "মুঠ = P(১ + R/১০০)^T = ১০০০০(১ + ১০/১০০)^৩ = ১৩৩১০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-059",
+    "q": {
+      "en": "Find the compound amount on Rs 6000 at 10% per annum for 2 years, compounded annually.",
+      "as": "৬০০০ টকাৰ ওপৰত বছৰি ১০% হাৰে ২ বছৰৰ চক্ৰবৃদ্ধি মুঠ ধন নিৰ্ণয় কৰা (বছৰি চক্ৰবৃদ্ধি)।"
+    },
+    "options": [
+      {
+        "en": "Rs 7986",
+        "as": "Rs ৭৯৮৬"
+      },
+      {
+        "en": "Rs 7260",
+        "as": "Rs ৭২৬০"
+      },
+      {
+        "en": "Rs 6534",
+        "as": "Rs ৬৫৩৪"
+      },
+      {
+        "en": "Rs 8712",
+        "as": "Rs ৮৭১২"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Amount = P(1 + R/100)^T = 6000(1 + 10/100)^2 = Rs 7260.",
+      "as": "মুঠ = P(১ + R/১০০)^T = ৬০০০(১ + ১০/১০০)^২ = ৭২৬০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-060",
+    "q": {
+      "en": "Find the compound amount on Rs 12000 at 5% per annum for 2 years, compounded annually.",
+      "as": "১২০০০ টকাৰ ওপৰত বছৰি ৫% হাৰে ২ বছৰৰ চক্ৰবৃদ্ধি মুঠ ধন নিৰ্ণয় কৰা (বছৰি চক্ৰবৃদ্ধি)।"
+    },
+    "options": [
+      {
+        "en": "Rs 14553",
+        "as": "Rs ১৪৫৫৩"
+      },
+      {
+        "en": "Rs 11907",
+        "as": "Rs ১১৯০৭"
+      },
+      {
+        "en": "Rs 13230",
+        "as": "Rs ১৩২৩০"
+      },
+      {
+        "en": "Rs 15876",
+        "as": "Rs ১৫৮৭৬"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Amount = P(1 + R/100)^T = 12000(1 + 5/100)^2 = Rs 13230.",
+      "as": "মুঠ = P(১ + R/১০০)^T = ১২০০০(১ + ৫/১০০)^২ = ১৩২৩০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-061",
+    "q": {
+      "en": "Find the compound amount on Rs 4000 at 20% per annum for 2 years, compounded annually.",
+      "as": "৪০০০ টকাৰ ওপৰত বছৰি ২০% হাৰে ২ বছৰৰ চক্ৰবৃদ্ধি মুঠ ধন নিৰ্ণয় কৰা (বছৰি চক্ৰবৃদ্ধি)।"
+    },
+    "options": [
+      {
+        "en": "Rs 6336",
+        "as": "Rs ৬৩৩৬"
+      },
+      {
+        "en": "Rs 5760",
+        "as": "Rs ৫৭৬০"
+      },
+      {
+        "en": "Rs 5184",
+        "as": "Rs ৫১৮৪"
+      },
+      {
+        "en": "Rs 6912",
+        "as": "Rs ৬৯১২"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Amount = P(1 + R/100)^T = 4000(1 + 20/100)^2 = Rs 5760.",
+      "as": "মুঠ = P(১ + R/১০০)^T = ৪০০০(১ + ২০/১০০)^২ = ৫৭৬০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-062",
+    "q": {
+      "en": "Find the compound interest on Rs 5500 at 10% per annum for 2 years, compounded annually.",
+      "as": "৫৫০০ টকাৰ ওপৰত বছৰি ১০% হাৰে ২ বছৰৰ চক্ৰবৃদ্ধি সুত নিৰ্ণয় কৰা (বছৰি চক্ৰবৃদ্ধি)।"
+    },
+    "options": [
+      {
+        "en": "Rs 1270",
+        "as": "Rs ১২৭০"
+      },
+      {
+        "en": "Rs 1040",
+        "as": "Rs ১০৪০"
+      },
+      {
+        "en": "Rs 1155",
+        "as": "Rs ১১৫৫"
+      },
+      {
+        "en": "Rs 1385",
+        "as": "Rs ১৩৮৫"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Amount = 6655; CI = 6655 - 5500 = Rs 1155.",
+      "as": "মুঠ = ৬৬৫৫; চক্ৰবৃদ্ধি সুত = ৬৬৫৫ - ৫৫০০ = ১১৫৫ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-063",
+    "q": {
+      "en": "Find the compound interest on Rs 8500 at 5% per annum for 2 years, compounded annually.",
+      "as": "৮৫০০ টকাৰ ওপৰত বছৰি ৫% হাৰে ২ বছৰৰ চক্ৰবৃদ্ধি সুত নিৰ্ণয় কৰা (বছৰি চক্ৰবৃদ্ধি)।"
+    },
+    "options": [
+      {
+        "en": "Rs 958.375",
+        "as": "Rs ৯৫৮.৩৭৫"
+      },
+      {
+        "en": "Rs 784.125",
+        "as": "Rs ৭৮৪.১২৫"
+      },
+      {
+        "en": "Rs 1045.5",
+        "as": "Rs ১০৪৫.৫"
+      },
+      {
+        "en": "Rs 871.25",
+        "as": "Rs ৮৭১.২৫"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Amount = 9371.25; CI = 9371.25 - 8500 = Rs 871.25.",
+      "as": "মুঠ = ৯৩৭১.২৫; চক্ৰবৃদ্ধি সুত = ৯৩৭১.২৫ - ৮৫০০ = ৮৭১.২৫ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-064",
+    "q": {
+      "en": "Find the compound interest on Rs 10000 at 10% per annum for 3 years, compounded annually.",
+      "as": "১০০০০ টকাৰ ওপৰত বছৰি ১০% হাৰে ৩ বছৰৰ চক্ৰবৃদ্ধি সুত নিৰ্ণয় কৰা (বছৰি চক্ৰবৃদ্ধি)।"
+    },
+    "options": [
+      {
+        "en": "Rs 3310",
+        "as": "Rs ৩৩১০"
+      },
+      {
+        "en": "Rs 3641",
+        "as": "Rs ৩৬৪১"
+      },
+      {
+        "en": "Rs 2979",
+        "as": "Rs ২৯৭৯"
+      },
+      {
+        "en": "Rs 3972",
+        "as": "Rs ৩৯৭২"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Amount = 13310; CI = 13310 - 10000 = Rs 3310.",
+      "as": "মুঠ = ১৩৩১০; চক্ৰবৃদ্ধি সুত = ১৩৩১০ - ১০০০০ = ৩৩১০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-065",
+    "q": {
+      "en": "Find the compound interest on Rs 6000 at 10% per annum for 2 years, compounded annually.",
+      "as": "৬০০০ টকাৰ ওপৰত বছৰি ১০% হাৰে ২ বছৰৰ চক্ৰবৃদ্ধি সুত নিৰ্ণয় কৰা (বছৰি চক্ৰবৃদ্ধি)।"
+    },
+    "options": [
+      {
+        "en": "Rs 1260",
+        "as": "Rs ১২৬০"
+      },
+      {
+        "en": "Rs 1386",
+        "as": "Rs ১৩৮৬"
+      },
+      {
+        "en": "Rs 1134",
+        "as": "Rs ১১৩৪"
+      },
+      {
+        "en": "Rs 1512",
+        "as": "Rs ১৫১২"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Amount = 7260; CI = 7260 - 6000 = Rs 1260.",
+      "as": "মুঠ = ৭২৬০; চক্ৰবৃদ্ধি সুত = ৭২৬০ - ৬০০০ = ১২৬০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-066",
+    "q": {
+      "en": "Find the compound interest on Rs 12000 at 5% per annum for 2 years, compounded annually.",
+      "as": "১২০০০ টকাৰ ওপৰত বছৰি ৫% হাৰে ২ বছৰৰ চক্ৰবৃদ্ধি সুত নিৰ্ণয় কৰা (বছৰি চক্ৰবৃদ্ধি)।"
+    },
+    "options": [
+      {
+        "en": "Rs 1353",
+        "as": "Rs ১৩৫৩"
+      },
+      {
+        "en": "Rs 1230",
+        "as": "Rs ১২৩০"
+      },
+      {
+        "en": "Rs 1107",
+        "as": "Rs ১১০৭"
+      },
+      {
+        "en": "Rs 1476",
+        "as": "Rs ১৪৭৬"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Amount = 13230; CI = 13230 - 12000 = Rs 1230.",
+      "as": "মুঠ = ১৩২৩০; চক্ৰবৃদ্ধি সুত = ১৩২৩০ - ১২০০০ = ১২৩০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-067",
+    "q": {
+      "en": "Find the compound interest on Rs 4000 at 20% per annum for 2 years, compounded annually.",
+      "as": "৪০০০ টকাৰ ওপৰত বছৰি ২০% হাৰে ২ বছৰৰ চক্ৰবৃদ্ধি সুত নিৰ্ণয় কৰা (বছৰি চক্ৰবৃদ্ধি)।"
+    },
+    "options": [
+      {
+        "en": "Rs 1936",
+        "as": "Rs ১৯৩৬"
+      },
+      {
+        "en": "Rs 1584",
+        "as": "Rs ১৫৮৪"
+      },
+      {
+        "en": "Rs 1760",
+        "as": "Rs ১৭৬০"
+      },
+      {
+        "en": "Rs 2112",
+        "as": "Rs ২১১২"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Amount = 5760; CI = 5760 - 4000 = Rs 1760.",
+      "as": "মুঠ = ৫৭৬০; চক্ৰবৃদ্ধি সুত = ৫৭৬০ - ৪০০০ = ১৭৬০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-068",
+    "q": {
+      "en": "Find the amount on Rs 10000 at 20% per annum for 2 years, compounded half-yearly.",
+      "as": "১০০০০ টকাৰ ওপৰত বছৰি ২০% হাৰে ২ বছৰৰ মুঠ ধন নিৰ্ণয় কৰা (ষষ্ঠমাহীয়ে চক্ৰবৃদ্ধি)।"
+    },
+    "options": [
+      {
+        "en": "Rs 16105",
+        "as": "Rs ১৬১০৫"
+      },
+      {
+        "en": "Rs 13177",
+        "as": "Rs ১৩১৭৭"
+      },
+      {
+        "en": "Rs 17569",
+        "as": "Rs ১৭৫৬৯"
+      },
+      {
+        "en": "Rs 14641",
+        "as": "Rs ১৪৬৪১"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Amount = P(1 + R/200)^(2T) = 10000(1 + 20/200)^4 = Rs 14641.",
+      "as": "মুঠ = P(১ + R/২০০)^(২T) = ১০০০০(১ + ২০/২০০)^৪ = ১৪৬৪১ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-069",
+    "q": {
+      "en": "Find the amount on Rs 20000 at 20% per annum for 2 years, compounded half-yearly.",
+      "as": "২০০০০ টকাৰ ওপৰত বছৰি ২০% হাৰে ২ বছৰৰ মুঠ ধন নিৰ্ণয় কৰা (ষষ্ঠমাহীয়ে চক্ৰবৃদ্ধি)।"
+    },
+    "options": [
+      {
+        "en": "Rs 32210",
+        "as": "Rs ৩২২১০"
+      },
+      {
+        "en": "Rs 26354",
+        "as": "Rs ২৬৩৫৪"
+      },
+      {
+        "en": "Rs 29282",
+        "as": "Rs ২৯২৮২"
+      },
+      {
+        "en": "Rs 35138",
+        "as": "Rs ৩৫১৩৮"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Amount = P(1 + R/200)^(2T) = 20000(1 + 20/200)^4 = Rs 29282.",
+      "as": "মুঠ = P(১ + R/২০০)^(২T) = ২০০০০(১ + ২০/২০০)^৪ = ২৯২৮২ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-070",
+    "q": {
+      "en": "Find the amount on Rs 5000 at 20% per annum for 2 years, compounded half-yearly.",
+      "as": "৫০০০ টকাৰ ওপৰত বছৰি ২০% হাৰে ২ বছৰৰ মুঠ ধন নিৰ্ণয় কৰা (ষষ্ঠমাহীয়ে চক্ৰবৃদ্ধি)।"
+    },
+    "options": [
+      {
+        "en": "Rs 8052.55",
+        "as": "Rs ৮০৫২.৫৫"
+      },
+      {
+        "en": "Rs 6588.45",
+        "as": "Rs ৬৫৮৮.৪৫"
+      },
+      {
+        "en": "Rs 8784.6",
+        "as": "Rs ৮৭৮৪.৬"
+      },
+      {
+        "en": "Rs 7320.5",
+        "as": "Rs ৭৩২০.৫"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Amount = P(1 + R/200)^(2T) = 5000(1 + 20/200)^4 = Rs 7320.5.",
+      "as": "মুঠ = P(১ + R/২০০)^(২T) = ৫০০০(১ + ২০/২০০)^৪ = ৭৩২০.৫ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-071",
+    "q": {
+      "en": "Find the amount on Rs 4000 at 20% per annum for 2 years, compounded half-yearly.",
+      "as": "৪০০০ টকাৰ ওপৰত বছৰি ২০% হাৰে ২ বছৰৰ মুঠ ধন নিৰ্ণয় কৰা (ষষ্ঠমাহীয়ে চক্ৰবৃদ্ধি)।"
+    },
+    "options": [
+      {
+        "en": "Rs 5856.4",
+        "as": "Rs ৫৮৫৬.৪"
+      },
+      {
+        "en": "Rs 6442.04",
+        "as": "Rs ৬৪৪২.০৪"
+      },
+      {
+        "en": "Rs 5270.76",
+        "as": "Rs ৫২৭০.৭৬"
+      },
+      {
+        "en": "Rs 7027.68",
+        "as": "Rs ৭০২৭.৬৮"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Amount = P(1 + R/200)^(2T) = 4000(1 + 20/200)^4 = Rs 5856.4.",
+      "as": "মুঠ = P(১ + R/২০০)^(২T) = ৪০০০(১ + ২০/২০০)^৪ = ৫৮৫৬.৪ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-072",
+    "q": {
+      "en": "Find the amount on Rs 25000 at 20% per annum for 2 years, compounded half-yearly.",
+      "as": "২৫০০০ টকাৰ ওপৰত বছৰি ২০% হাৰে ২ বছৰৰ মুঠ ধন নিৰ্ণয় কৰা (ষষ্ঠমাহীয়ে চক্ৰবৃদ্ধি)।"
+    },
+    "options": [
+      {
+        "en": "Rs 40262.75",
+        "as": "Rs ৪০২৬২.৭৫"
+      },
+      {
+        "en": "Rs 36602.5",
+        "as": "Rs ৩৬৬০২.৫"
+      },
+      {
+        "en": "Rs 32942.25",
+        "as": "Rs ৩২৯৪২.২৫"
+      },
+      {
+        "en": "Rs 43923",
+        "as": "Rs ৪৩৯২৩"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Amount = P(1 + R/200)^(2T) = 25000(1 + 20/200)^4 = Rs 36602.5.",
+      "as": "মুঠ = P(১ + R/২০০)^(২T) = ২৫০০০(১ + ২০/২০০)^৪ = ৩৬৬০২.৫ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-073",
+    "q": {
+      "en": "Find the amount on Rs 16000 at 20% per annum for 2 years, compounded half-yearly.",
+      "as": "১৬০০০ টকাৰ ওপৰত বছৰি ২০% হাৰে ২ বছৰৰ মুঠ ধন নিৰ্ণয় কৰা (ষষ্ঠমাহীয়ে চক্ৰবৃদ্ধি)।"
+    },
+    "options": [
+      {
+        "en": "Rs 25768.16",
+        "as": "Rs ২৫৭৬৮.১৬"
+      },
+      {
+        "en": "Rs 21083.04",
+        "as": "Rs ২১০৮৩.০৪"
+      },
+      {
+        "en": "Rs 28110.72",
+        "as": "Rs ২৮১১০.৭২"
+      },
+      {
+        "en": "Rs 23425.6",
+        "as": "Rs ২৩৪২৫.৬"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Amount = P(1 + R/200)^(2T) = 16000(1 + 20/200)^4 = Rs 23425.6.",
+      "as": "মুঠ = P(১ + R/২০০)^(২T) = ১৬০০০(১ + ২০/২০০)^৪ = ২৩৪২৫.৬ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-074",
+    "q": {
+      "en": "Find the amount on Rs 10000 at 40% per annum for 1 year, compounded quarterly.",
+      "as": "১০০০০ টকাৰ ওপৰত বছৰি ৪০% হাৰে ১ বছৰৰ মুঠ ধন নিৰ্ণয় কৰা (ত্ৰৈমাসিকে চক্ৰবৃদ্ধি)।"
+    },
+    "options": [
+      {
+        "en": "Rs 14641",
+        "as": "Rs ১৪৬৪১"
+      },
+      {
+        "en": "Rs 16105",
+        "as": "Rs ১৬১০৫"
+      },
+      {
+        "en": "Rs 13177",
+        "as": "Rs ১৩১৭৭"
+      },
+      {
+        "en": "Rs 17569",
+        "as": "Rs ১৭৫৬৯"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Amount = P(1 + R/400)^(4T) = 10000(1 + 40/400)^4 = Rs 14641.",
+      "as": "মুঠ = P(১ + R/৪০০)^(৪T) = ১০০০০(১ + ৪০/৪০০)^৪ = ১৪৬৪১ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-075",
+    "q": {
+      "en": "Find the amount on Rs 20000 at 40% per annum for 1 year, compounded quarterly.",
+      "as": "২০০০০ টকাৰ ওপৰত বছৰি ৪০% হাৰে ১ বছৰৰ মুঠ ধন নিৰ্ণয় কৰা (ত্ৰৈমাসিকে চক্ৰবৃদ্ধি)।"
+    },
+    "options": [
+      {
+        "en": "Rs 32210",
+        "as": "Rs ৩২২১০"
+      },
+      {
+        "en": "Rs 29282",
+        "as": "Rs ২৯২৮২"
+      },
+      {
+        "en": "Rs 26354",
+        "as": "Rs ২৬৩৫৪"
+      },
+      {
+        "en": "Rs 35138",
+        "as": "Rs ৩৫১৩৮"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Amount = P(1 + R/400)^(4T) = 20000(1 + 40/400)^4 = Rs 29282.",
+      "as": "মুঠ = P(১ + R/৪০০)^(৪T) = ২০০০০(১ + ৪০/৪০০)^৪ = ২৯২৮২ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-076",
+    "q": {
+      "en": "Find the amount on Rs 5000 at 40% per annum for 1 year, compounded quarterly.",
+      "as": "৫০০০ টকাৰ ওপৰত বছৰি ৪০% হাৰে ১ বছৰৰ মুঠ ধন নিৰ্ণয় কৰা (ত্ৰৈমাসিকে চক্ৰবৃদ্ধি)।"
+    },
+    "options": [
+      {
+        "en": "Rs 8052.55",
+        "as": "Rs ৮০৫২.৫৫"
+      },
+      {
+        "en": "Rs 6588.45",
+        "as": "Rs ৬৫৮৮.৪৫"
+      },
+      {
+        "en": "Rs 7320.5",
+        "as": "Rs ৭৩২০.৫"
+      },
+      {
+        "en": "Rs 8784.6",
+        "as": "Rs ৮৭৮৪.৬"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Amount = P(1 + R/400)^(4T) = 5000(1 + 40/400)^4 = Rs 7320.5.",
+      "as": "মুঠ = P(১ + R/৪০০)^(৪T) = ৫০০০(১ + ৪০/৪০০)^৪ = ৭৩২০.৫ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-077",
+    "q": {
+      "en": "Find the amount on Rs 4000 at 40% per annum for 1 year, compounded quarterly.",
+      "as": "৪০০০ টকাৰ ওপৰত বছৰি ৪০% হাৰে ১ বছৰৰ মুঠ ধন নিৰ্ণয় কৰা (ত্ৰৈমাসিকে চক্ৰবৃদ্ধি)।"
+    },
+    "options": [
+      {
+        "en": "Rs 6442.04",
+        "as": "Rs ৬৪৪২.০৪"
+      },
+      {
+        "en": "Rs 5856.4",
+        "as": "Rs ৫৮৫৬.৪"
+      },
+      {
+        "en": "Rs 5270.76",
+        "as": "Rs ৫২৭০.৭৬"
+      },
+      {
+        "en": "Rs 7027.68",
+        "as": "Rs ৭০২৭.৬৮"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Amount = P(1 + R/400)^(4T) = 4000(1 + 40/400)^4 = Rs 5856.4.",
+      "as": "মুঠ = P(১ + R/৪০০)^(৪T) = ৪০০০(১ + ৪০/৪০০)^৪ = ৫৮৫৬.৪ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-078",
+    "q": {
+      "en": "Find the amount on Rs 25000 at 40% per annum for 1 year, compounded quarterly.",
+      "as": "২৫০০০ টকাৰ ওপৰত বছৰি ৪০% হাৰে ১ বছৰৰ মুঠ ধন নিৰ্ণয় কৰা (ত্ৰৈমাসিকে চক্ৰবৃদ্ধি)।"
+    },
+    "options": [
+      {
+        "en": "Rs 40262.75",
+        "as": "Rs ৪০২৬২.৭৫"
+      },
+      {
+        "en": "Rs 32942.25",
+        "as": "Rs ৩২৯৪২.২৫"
+      },
+      {
+        "en": "Rs 36602.5",
+        "as": "Rs ৩৬৬০২.৫"
+      },
+      {
+        "en": "Rs 43923",
+        "as": "Rs ৪৩৯২৩"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Amount = P(1 + R/400)^(4T) = 25000(1 + 40/400)^4 = Rs 36602.5.",
+      "as": "মুঠ = P(১ + R/৪০০)^(৪T) = ২৫০০০(১ + ৪০/৪০০)^৪ = ৩৬৬০২.৫ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-079",
+    "q": {
+      "en": "Find the amount on Rs 16000 at 40% per annum for 1 year, compounded quarterly.",
+      "as": "১৬০০০ টকাৰ ওপৰত বছৰি ৪০% হাৰে ১ বছৰৰ মুঠ ধন নিৰ্ণয় কৰা (ত্ৰৈমাসিকে চক্ৰবৃদ্ধি)।"
+    },
+    "options": [
+      {
+        "en": "Rs 25768.16",
+        "as": "Rs ২৫৭৬৮.১৬"
+      },
+      {
+        "en": "Rs 21083.04",
+        "as": "Rs ২১০৮৩.০৪"
+      },
+      {
+        "en": "Rs 28110.72",
+        "as": "Rs ২৮১১০.৭২"
+      },
+      {
+        "en": "Rs 23425.6",
+        "as": "Rs ২৩৪২৫.৬"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Amount = P(1 + R/400)^(4T) = 16000(1 + 40/400)^4 = Rs 23425.6.",
+      "as": "মুঠ = P(১ + R/৪০০)^(৪T) = ১৬০০০(১ + ৪০/৪০০)^৪ = ২৩৪২৫.৬ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-080",
+    "q": {
+      "en": "A sum of Rs 12000 becomes Rs 14520 in 2 years at compound interest. Find the rate per annum.",
+      "as": "১২০০০ টকা ২ বছৰত চক্ৰবৃদ্ধি সুতত ১৪৫২০ টকা হয়। বছৰি হাৰ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "10.000000000000008881784197%",
+        "as": "১০.০০০০০০০০০০০০০০৮৮৮১৭৮৪১৯৭%"
+      },
+      {
+        "en": "11.000000000000008881784197%",
+        "as": "১১.০০০০০০০০০০০০০০৮৮৮১৭৮৪১৯৭%"
+      },
+      {
+        "en": "9.000000000000008881784197001%",
+        "as": "৯.০০০০০০০০০০০০০০৮৮৮১৭৮৪১৯৭০০১%"
+      },
+      {
+        "en": "12.000000000000008881784197%",
+        "as": "১২.০০০০০০০০০০০০০০৮৮৮১৭৮৪১৯৭%"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "(1 + R/100)^2 = 14520/12000, so R = 10.000000000000008881784197%.",
+      "as": "(১ + R/১০০)^২ = ১৪৫২০/১২০০০, সেয়ে R = ১০.০০০০০০০০০০০০০০৮৮৮১৭৮৪১৯৭%।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-081",
+    "q": {
+      "en": "A sum of Rs 8000 becomes Rs 8820 in 2 years at compound interest. Find the rate per annum.",
+      "as": "৮০০০ টকা ২ বছৰত চক্ৰবৃদ্ধি সুতত ৮৮২০ টকা হয়। বছৰি হাৰ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "5.000000000000004440892098501%",
+        "as": "৫.০০০০০০০০০০০০০০৪৪৪০৮৯২০৯৮৫০১%"
+      },
+      {
+        "en": "6.000000000000004440892098501%",
+        "as": "৬.০০০০০০০০০০০০০০৪৪৪০৮৯২০৯৮৫০১%"
+      },
+      {
+        "en": "4.000000000000004440892098501%",
+        "as": "৪.০০০০০০০০০০০০০০৪৪৪০৮৯২০৯৮৫০১%"
+      },
+      {
+        "en": "7.000000000000004440892098501%",
+        "as": "৭.০০০০০০০০০০০০০০৪৪৪০৮৯২০৯৮৫০১%"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "(1 + R/100)^2 = 8820/8000, so R = 5.000000000000004440892098501%.",
+      "as": "(১ + R/১০০)^২ = ৮৮২০/৮০০০, সেয়ে R = ৫.০০০০০০০০০০০০০০৪৪৪০৮৯২০৯৮৫০১%।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-082",
+    "q": {
+      "en": "A sum of Rs 10000 becomes Rs 13310 in 3 years at compound interest. Find the rate per annum.",
+      "as": "১০০০০ টকা ৩ বছৰত চক্ৰবৃদ্ধি সুতত ১৩৩১০ টকা হয়। বছৰি হাৰ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "11.000000000000008881784197%",
+        "as": "১১.০০০০০০০০০০০০০০৮৮৮১৭৮৪১৯৭%"
+      },
+      {
+        "en": "10.000000000000008881784197%",
+        "as": "১০.০০০০০০০০০০০০০০৮৮৮১৭৮৪১৯৭%"
+      },
+      {
+        "en": "9.000000000000008881784197001%",
+        "as": "৯.০০০০০০০০০০০০০০৮৮৮১৭৮৪১৯৭০০১%"
+      },
+      {
+        "en": "12.000000000000008881784197%",
+        "as": "১২.০০০০০০০০০০০০০০৮৮৮১৭৮৪১৯৭%"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "(1 + R/100)^3 = 13310/10000, so R = 10.000000000000008881784197%.",
+      "as": "(১ + R/১০০)^৩ = ১৩৩১০/১০০০০, সেয়ে R = ১০.০০০০০০০০০০০০০০৮৮৮১৭৮৪১৯৭%।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-083",
+    "q": {
+      "en": "A sum of Rs 6000 becomes Rs 7260 in 2 years at compound interest. Find the rate per annum.",
+      "as": "৬০০০ টকা ২ বছৰত চক্ৰবৃদ্ধি সুতত ৭২৬০ টকা হয়। বছৰি হাৰ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "11.000000000000008881784197%",
+        "as": "১১.০০০০০০০০০০০০০০৮৮৮১৭৮৪১৯৭%"
+      },
+      {
+        "en": "9.000000000000008881784197001%",
+        "as": "৯.০০০০০০০০০০০০০০৮৮৮১৭৮৪১৯৭০০১%"
+      },
+      {
+        "en": "10.000000000000008881784197%",
+        "as": "১০.০০০০০০০০০০০০০০৮৮৮১৭৮৪১৯৭%"
+      },
+      {
+        "en": "12.000000000000008881784197%",
+        "as": "১২.০০০০০০০০০০০০০০৮৮৮১৭৮৪১৯৭%"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "(1 + R/100)^2 = 7260/6000, so R = 10.000000000000008881784197%.",
+      "as": "(১ + R/১০০)^২ = ৭২৬০/৬০০০, সেয়ে R = ১০.০০০০০০০০০০০০০০৮৮৮১৭৮৪১৯৭%।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-084",
+    "q": {
+      "en": "A sum of Rs 12000 becomes Rs 13230 in 2 years at compound interest. Find the rate per annum.",
+      "as": "১২০০০ টকা ২ বছৰত চক্ৰবৃদ্ধি সুতত ১৩২৩০ টকা হয়। বছৰি হাৰ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "6.000000000000004440892098501%",
+        "as": "৬.০০০০০০০০০০০০০০৪৪৪০৮৯২০৯৮৫০১%"
+      },
+      {
+        "en": "4.000000000000004440892098501%",
+        "as": "৪.০০০০০০০০০০০০০০৪৪৪০৮৯২০৯৮৫০১%"
+      },
+      {
+        "en": "7.000000000000004440892098501%",
+        "as": "৭.০০০০০০০০০০০০০০৪৪৪০৮৯২০৯৮৫০১%"
+      },
+      {
+        "en": "5.000000000000004440892098501%",
+        "as": "৫.০০০০০০০০০০০০০০৪৪৪০৮৯২০৯৮৫০১%"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "(1 + R/100)^2 = 13230/12000, so R = 5.000000000000004440892098501%.",
+      "as": "(১ + R/১০০)^২ = ১৩২৩০/১২০০০, সেয়ে R = ৫.০০০০০০০০০০০০০০৪৪৪০৮৯২০৯৮৫০১%।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-085",
+    "q": {
+      "en": "A sum of Rs 4000 becomes Rs 5760 in 2 years at compound interest. Find the rate per annum.",
+      "as": "৪০০০ টকা ২ বছৰত চক্ৰবৃদ্ধি সুতত ৫৭৬০ টকা হয়। বছৰি হাৰ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "20.9999999999999964472863212%",
+        "as": "২০.৯৯৯৯৯৯৯৯৯৯৯৯৯৯৬৪৪৭২৮৬৩২১২%"
+      },
+      {
+        "en": "18.9999999999999964472863212%",
+        "as": "১৮.৯৯৯৯৯৯৯৯৯৯৯৯৯৯৬৪৪৭২৮৬৩২১২%"
+      },
+      {
+        "en": "19.9999999999999964472863212%",
+        "as": "১৯.৯৯৯৯৯৯৯৯৯৯৯৯৯৯৬৪৪৭২৮৬৩২১২%"
+      },
+      {
+        "en": "21.9999999999999964472863212%",
+        "as": "২১.৯৯৯৯৯৯৯৯৯৯৯৯৯৯৬৪৪৭২৮৬৩২১২%"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "(1 + R/100)^2 = 5760/4000, so R = 19.9999999999999964472863212%.",
+      "as": "(১ + R/১০০)^২ = ৫৭৬০/৪০০০, সেয়ে R = ১৯.৯৯৯৯৯৯৯৯৯৯৯৯৯৯৬৪৪৭২৮৬৩২১২%।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-086",
+    "q": {
+      "en": "A sum of Rs 10000 becomes Rs 12100 at 10% per annum compound interest. Find the time.",
+      "as": "১০০০০ টকা বছৰি ১০% চক্ৰবৃদ্ধি সুতত ১২১০০ টকা হয়। সময় নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "3",
+        "as": "৩"
+      },
+      {
+        "en": "1",
+        "as": "১"
+      },
+      {
+        "en": "4",
+        "as": "৪"
+      },
+      {
+        "en": "2",
+        "as": "২"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "(1 + 10/100)^T = 12100/10000, so T = 2 years.",
+      "as": "(১ + ১০/১০০)^T = ১২১০০/১০০০০, সেয়ে T = ২ বছৰ।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-087",
+    "q": {
+      "en": "A sum of Rs 8000 becomes Rs 8820 at 5% per annum compound interest. Find the time.",
+      "as": "৮০০০ টকা বছৰি ৫% চক্ৰবৃদ্ধি সুতত ৮৮২০ টকা হয়। সময় নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "2",
+        "as": "২"
+      },
+      {
+        "en": "3",
+        "as": "৩"
+      },
+      {
+        "en": "1",
+        "as": "১"
+      },
+      {
+        "en": "4",
+        "as": "৪"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "(1 + 5/100)^T = 8820/8000, so T = 2 years.",
+      "as": "(১ + ৫/১০০)^T = ৮৮২০/৮০০০, সেয়ে T = ২ বছৰ।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-088",
+    "q": {
+      "en": "A sum of Rs 10000 becomes Rs 13310 at 10% per annum compound interest. Find the time.",
+      "as": "১০০০০ টকা বছৰি ১০% চক্ৰবৃদ্ধি সুতত ১৩৩১০ টকা হয়। সময় নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "4",
+        "as": "৪"
+      },
+      {
+        "en": "3",
+        "as": "৩"
+      },
+      {
+        "en": "2",
+        "as": "২"
+      },
+      {
+        "en": "5",
+        "as": "৫"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "(1 + 10/100)^T = 13310/10000, so T = 3 years.",
+      "as": "(১ + ১০/১০০)^T = ১৩৩১০/১০০০০, সেয়ে T = ৩ বছৰ।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-089",
+    "q": {
+      "en": "A sum of Rs 5000 becomes Rs 6655 at 10% per annum compound interest. Find the time.",
+      "as": "৫০০০ টকা বছৰি ১০% চক্ৰবৃদ্ধি সুতত ৬৬৫৫ টকা হয়। সময় নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "4",
+        "as": "৪"
+      },
+      {
+        "en": "2",
+        "as": "২"
+      },
+      {
+        "en": "5",
+        "as": "৫"
+      },
+      {
+        "en": "3",
+        "as": "৩"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "(1 + 10/100)^T = 6655/5000, so T = 3 years.",
+      "as": "(১ + ১০/১০০)^T = ৬৬৫৫/৫০০০, সেয়ে T = ৩ বছৰ।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-090",
+    "q": {
+      "en": "A sum of Rs 20000 becomes Rs 26620 at 10% per annum compound interest. Find the time.",
+      "as": "২০০০০ টকা বছৰি ১০% চক্ৰবৃদ্ধি সুতত ২৬৬২০ টকা হয়। সময় নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "3",
+        "as": "৩"
+      },
+      {
+        "en": "4",
+        "as": "৪"
+      },
+      {
+        "en": "2",
+        "as": "২"
+      },
+      {
+        "en": "5",
+        "as": "৫"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "(1 + 10/100)^T = 26620/20000, so T = 3 years.",
+      "as": "(১ + ১০/১০০)^T = ২৬৬২০/২০০০০, সেয়ে T = ৩ বছৰ।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-091",
+    "q": {
+      "en": "A sum of Rs 6000 becomes Rs 7260 at 10% per annum compound interest. Find the time.",
+      "as": "৬০০০ টকা বছৰি ১০% চক্ৰবৃদ্ধি সুতত ৭২৬০ টকা হয়। সময় নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "3",
+        "as": "৩"
+      },
+      {
+        "en": "2",
+        "as": "২"
+      },
+      {
+        "en": "1",
+        "as": "১"
+      },
+      {
+        "en": "4",
+        "as": "৪"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "(1 + 10/100)^T = 7260/6000, so T = 2 years.",
+      "as": "(১ + ১০/১০০)^T = ৭২৬০/৬০০০, সেয়ে T = ২ বছৰ।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-092",
+    "q": {
+      "en": "The compound amount after 4 years at 10% per annum is Rs 14641. Find the principal.",
+      "as": "বছৰি ১০% হাৰে ৪ বছৰৰ পিছত চক্ৰবৃদ্ধি মুঠ ধন ১৪৬৪১ টকা। মূলধন নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 11000",
+        "as": "Rs ১১০০০"
+      },
+      {
+        "en": "Rs 9000",
+        "as": "Rs ৯০০০"
+      },
+      {
+        "en": "Rs 10000",
+        "as": "Rs ১০০০০"
+      },
+      {
+        "en": "Rs 12000",
+        "as": "Rs ১২০০০"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "P = A / (1 + R/100)^T = 14641 / (1 + 10/100)^4 = Rs 10000.",
+      "as": "P = A / (১ + R/১০০)^T = ১৪৬৪১ / (১ + ১০/১০০)^৪ = ১০০০০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-093",
+    "q": {
+      "en": "The compound amount after 2 years at 5% per annum is Rs 8820. Find the principal.",
+      "as": "বছৰি ৫% হাৰে ২ বছৰৰ পিছত চক্ৰবৃদ্ধি মুঠ ধন ৮৮২০ টকা। মূলধন নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 8800",
+        "as": "Rs ৮৮০০"
+      },
+      {
+        "en": "Rs 8000",
+        "as": "Rs ৮০০০"
+      },
+      {
+        "en": "Rs 7200",
+        "as": "Rs ৭২০০"
+      },
+      {
+        "en": "Rs 9600",
+        "as": "Rs ৯৬০০"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "P = A / (1 + R/100)^T = 8820 / (1 + 5/100)^2 = Rs 8000.",
+      "as": "P = A / (১ + R/১০০)^T = ৮৮২০ / (১ + ৫/১০০)^২ = ৮০০০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-094",
+    "q": {
+      "en": "The compound amount after 3 years at 10% per annum is Rs 13310. Find the principal.",
+      "as": "বছৰি ১০% হাৰে ৩ বছৰৰ পিছত চক্ৰবৃদ্ধি মুঠ ধন ১৩৩১০ টকা। মূলধন নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 11000",
+        "as": "Rs ১১০০০"
+      },
+      {
+        "en": "Rs 9000",
+        "as": "Rs ৯০০০"
+      },
+      {
+        "en": "Rs 10000",
+        "as": "Rs ১০০০০"
+      },
+      {
+        "en": "Rs 12000",
+        "as": "Rs ১২০০০"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "P = A / (1 + R/100)^T = 13310 / (1 + 10/100)^3 = Rs 10000.",
+      "as": "P = A / (১ + R/১০০)^T = ১৩৩১০ / (১ + ১০/১০০)^৩ = ১০০০০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-095",
+    "q": {
+      "en": "The compound amount after 2 years at 10% per annum is Rs 7260. Find the principal.",
+      "as": "বছৰি ১০% হাৰে ২ বছৰৰ পিছত চক্ৰবৃদ্ধি মুঠ ধন ৭২৬০ টকা। মূলধন নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 6600",
+        "as": "Rs ৬৬০০"
+      },
+      {
+        "en": "Rs 5400",
+        "as": "Rs ৫৪০০"
+      },
+      {
+        "en": "Rs 7200",
+        "as": "Rs ৭২০০"
+      },
+      {
+        "en": "Rs 6000",
+        "as": "Rs ৬০০০"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "P = A / (1 + R/100)^T = 7260 / (1 + 10/100)^2 = Rs 6000.",
+      "as": "P = A / (১ + R/১০০)^T = ৭২৬০ / (১ + ১০/১০০)^২ = ৬০০০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-096",
+    "q": {
+      "en": "The compound amount after 2 years at 5% per annum is Rs 13230. Find the principal.",
+      "as": "বছৰি ৫% হাৰে ২ বছৰৰ পিছত চক্ৰবৃদ্ধি মুঠ ধন ১৩২৩০ টকা। মূলধন নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 12000",
+        "as": "Rs ১২০০০"
+      },
+      {
+        "en": "Rs 13200",
+        "as": "Rs ১৩২০০"
+      },
+      {
+        "en": "Rs 10800",
+        "as": "Rs ১০৮০০"
+      },
+      {
+        "en": "Rs 14400",
+        "as": "Rs ১৪৪০০"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "P = A / (1 + R/100)^T = 13230 / (1 + 5/100)^2 = Rs 12000.",
+      "as": "P = A / (১ + R/১০০)^T = ১৩২৩০ / (১ + ৫/১০০)^২ = ১২০০০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-097",
+    "q": {
+      "en": "The compound amount after 2 years at 20% per annum is Rs 5760. Find the principal.",
+      "as": "বছৰি ২০% হাৰে ২ বছৰৰ পিছত চক্ৰবৃদ্ধি মুঠ ধন ৫৭৬০ টকা। মূলধন নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 4000",
+        "as": "Rs ৪০০০"
+      },
+      {
+        "en": "Rs 4400",
+        "as": "Rs ৪৪০০"
+      },
+      {
+        "en": "Rs 3600",
+        "as": "Rs ৩৬০০"
+      },
+      {
+        "en": "Rs 4800",
+        "as": "Rs ৪৮০০"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "P = A / (1 + R/100)^T = 5760 / (1 + 20/100)^2 = Rs 4000.",
+      "as": "P = A / (১ + R/১০০)^T = ৫৭৬০ / (১ + ২০/১০০)^২ = ৪০০০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-098",
+    "q": {
+      "en": "A machine worth Rs 12000 depreciates at 10% per annum. Find its value after 2 years.",
+      "as": "১২০০০ টকা মূল্যৰ এটা যন্ত্ৰ বছৰি ১০% হাৰে অৱমূল্যন হয়। ২ বছৰৰ পিছত ইয়াৰ মূল্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 10692",
+        "as": "Rs ১০৬৯২"
+      },
+      {
+        "en": "Rs 9720",
+        "as": "Rs ৯৭২০"
+      },
+      {
+        "en": "Rs 8748",
+        "as": "Rs ৮৭৪৮"
+      },
+      {
+        "en": "Rs 11664",
+        "as": "Rs ১১৬৬৪"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Value = P(1 - R/100)^T = 12000(1 - 10/100)^2 = Rs 9720.",
+      "as": "মূল্য = P(১ - R/১০০)^T = ১২০০০(১ - ১০/১০০)^২ = ৯৭২০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-099",
+    "q": {
+      "en": "A machine worth Rs 20000 depreciates at 10% per annum. Find its value after 2 years.",
+      "as": "২০০০০ টকা মূল্যৰ এটা যন্ত্ৰ বছৰি ১০% হাৰে অৱমূল্যন হয়। ২ বছৰৰ পিছত ইয়াৰ মূল্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 17820",
+        "as": "Rs ১৭৮২০"
+      },
+      {
+        "en": "Rs 14580",
+        "as": "Rs ১৪৫৮০"
+      },
+      {
+        "en": "Rs 16200",
+        "as": "Rs ১৬২০০"
+      },
+      {
+        "en": "Rs 19440",
+        "as": "Rs ১৯৪৪০"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Value = P(1 - R/100)^T = 20000(1 - 10/100)^2 = Rs 16200.",
+      "as": "মূল্য = P(১ - R/১০০)^T = ২০০০০(১ - ১০/১০০)^২ = ১৬২০০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-100",
+    "q": {
+      "en": "A machine worth Rs 50000 depreciates at 20% per annum. Find its value after 2 years.",
+      "as": "৫০০০০ টকা মূল্যৰ এটা যন্ত্ৰ বছৰি ২০% হাৰে অৱমূল্যন হয়। ২ বছৰৰ পিছত ইয়াৰ মূল্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 35200",
+        "as": "Rs ৩৫২০০"
+      },
+      {
+        "en": "Rs 28800",
+        "as": "Rs ২৮৮০০"
+      },
+      {
+        "en": "Rs 38400",
+        "as": "Rs ৩৮৪০০"
+      },
+      {
+        "en": "Rs 32000",
+        "as": "Rs ৩২০০০"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Value = P(1 - R/100)^T = 50000(1 - 20/100)^2 = Rs 32000.",
+      "as": "মূল্য = P(১ - R/১০০)^T = ৫০০০০(১ - ২০/১০০)^২ = ৩২০০০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-101",
+    "q": {
+      "en": "A machine worth Rs 8000 depreciates at 25% per annum. Find its value after 2 years.",
+      "as": "৮০০০ টকা মূল্যৰ এটা যন্ত্ৰ বছৰি ২৫% হাৰে অৱমূল্যন হয়। ২ বছৰৰ পিছত ইয়াৰ মূল্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 4950",
+        "as": "Rs ৪৯৫০"
+      },
+      {
+        "en": "Rs 4050",
+        "as": "Rs ৪০৫০"
+      },
+      {
+        "en": "Rs 4500",
+        "as": "Rs ৪৫০০"
+      },
+      {
+        "en": "Rs 5400",
+        "as": "Rs ৫৪০০"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Value = P(1 - R/100)^T = 8000(1 - 25/100)^2 = Rs 4500.",
+      "as": "মূল্য = P(১ - R/১০০)^T = ৮০০০(১ - ২৫/১০০)^২ = ৪৫০০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-102",
+    "q": {
+      "en": "A machine worth Rs 12000 depreciates at 10% per annum. Find its value after 3 years.",
+      "as": "১২০০০ টকা মূল্যৰ এটা যন্ত্ৰ বছৰি ১০% হাৰে অৱমূল্যন হয়। ৩ বছৰৰ পিছত ইয়াৰ মূল্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 9622",
+        "as": "Rs ৯৬২২"
+      },
+      {
+        "en": "Rs 7874",
+        "as": "Rs ৭৮৭৪"
+      },
+      {
+        "en": "Rs 10496",
+        "as": "Rs ১০৪৯৬"
+      },
+      {
+        "en": "Rs 8748",
+        "as": "Rs ৮৭৪৮"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Value = P(1 - R/100)^T = 12000(1 - 10/100)^3 = Rs 8748.",
+      "as": "মূল্য = P(১ - R/১০০)^T = ১২০০০(১ - ১০/১০০)^৩ = ৮৭৪৮ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-103",
+    "q": {
+      "en": "A machine worth Rs 16000 depreciates at 25% per annum. Find its value after 2 years.",
+      "as": "১৬০০০ টকা মূল্যৰ এটা যন্ত্ৰ বছৰি ২৫% হাৰে অৱমূল্যন হয়। ২ বছৰৰ পিছত ইয়াৰ মূল্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 9000",
+        "as": "Rs ৯০০০"
+      },
+      {
+        "en": "Rs 9900",
+        "as": "Rs ৯৯০০"
+      },
+      {
+        "en": "Rs 8100",
+        "as": "Rs ৮১০০"
+      },
+      {
+        "en": "Rs 10800",
+        "as": "Rs ১০৮০০"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Value = P(1 - R/100)^T = 16000(1 - 25/100)^2 = Rs 9000.",
+      "as": "মূল্য = P(১ - R/১০০)^T = ১৬০০০(১ - ২৫/১০০)^২ = ৯০০০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-104",
+    "q": {
+      "en": "The simple interest and compound interest on a sum for 2 years at 10% per annum are in which ratio?",
+      "as": "এটা ধনৰ ওপৰত বছৰি ১০% হাৰে ২ বছৰৰ সৰল সুত আৰু চক্ৰবৃদ্ধি সুতৰ অনুপাত কিমান?"
+    },
+    "options": [
+      {
+        "en": "200:190",
+        "as": "২০০:১৯০"
+      },
+      {
+        "en": "200:210",
+        "as": "২০০:২১০"
+      },
+      {
+        "en": "210:200",
+        "as": "২১০:২০০"
+      },
+      {
+        "en": "100:110",
+        "as": "১০০:১১০"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "SI : CI = 200 : (200 + R) = 200 : 210.",
+      "as": "সৰল সুত : চক্ৰবৃদ্ধি সুত = ২০০ : (২০০ + R) = ২০০ : ২১০।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-105",
+    "q": {
+      "en": "The simple interest and compound interest on a sum for 2 years at 20% per annum are in which ratio?",
+      "as": "এটা ধনৰ ওপৰত বছৰি ২০% হাৰে ২ বছৰৰ সৰল সুত আৰু চক্ৰবৃদ্ধি সুতৰ অনুপাত কিমান?"
+    },
+    "options": [
+      {
+        "en": "200:180",
+        "as": "২০০:১৮০"
+      },
+      {
+        "en": "220:200",
+        "as": "২২০:২০০"
+      },
+      {
+        "en": "100:120",
+        "as": "১০০:১২০"
+      },
+      {
+        "en": "200:220",
+        "as": "২০০:২২০"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "SI : CI = 200 : (200 + R) = 200 : 220.",
+      "as": "সৰল সুত : চক্ৰবৃদ্ধি সুত = ২০০ : (২০০ + R) = ২০০ : ২২০।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-106",
+    "q": {
+      "en": "The simple interest and compound interest on a sum for 2 years at 25% per annum are in which ratio?",
+      "as": "এটা ধনৰ ওপৰত বছৰি ২৫% হাৰে ২ বছৰৰ সৰল সুত আৰু চক্ৰবৃদ্ধি সুতৰ অনুপাত কিমান?"
+    },
+    "options": [
+      {
+        "en": "200:225",
+        "as": "২০০:২২৫"
+      },
+      {
+        "en": "200:175",
+        "as": "২০০:১৭৫"
+      },
+      {
+        "en": "225:200",
+        "as": "২২৫:২০০"
+      },
+      {
+        "en": "100:125",
+        "as": "১০০:১২৫"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "SI : CI = 200 : (200 + R) = 200 : 225.",
+      "as": "সৰল সুত : চক্ৰবৃদ্ধি সুত = ২০০ : (২০০ + R) = ২০০ : ২২৫।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-107",
+    "q": {
+      "en": "The simple interest and compound interest on a sum for 2 years at 50% per annum are in which ratio?",
+      "as": "এটা ধনৰ ওপৰত বছৰি ৫০% হাৰে ২ বছৰৰ সৰল সুত আৰু চক্ৰবৃদ্ধি সুতৰ অনুপাত কিমান?"
+    },
+    "options": [
+      {
+        "en": "200:150",
+        "as": "২০০:১৫০"
+      },
+      {
+        "en": "200:250",
+        "as": "২০০:২৫০"
+      },
+      {
+        "en": "250:200",
+        "as": "২৫০:২০০"
+      },
+      {
+        "en": "100:150",
+        "as": "১০০:১৫০"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "SI : CI = 200 : (200 + R) = 200 : 250.",
+      "as": "সৰল সুত : চক্ৰবৃদ্ধি সুত = ২০০ : (২০০ + R) = ২০০ : ২৫০।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-108",
+    "q": {
+      "en": "The simple interest and compound interest on a sum for 2 years at 5% per annum are in which ratio?",
+      "as": "এটা ধনৰ ওপৰত বছৰি ৫% হাৰে ২ বছৰৰ সৰল সুত আৰু চক্ৰবৃদ্ধি সুতৰ অনুপাত কিমান?"
+    },
+    "options": [
+      {
+        "en": "200:195",
+        "as": "২০০:১৯৫"
+      },
+      {
+        "en": "205:200",
+        "as": "২০৫:২০০"
+      },
+      {
+        "en": "200:205",
+        "as": "২০০:২০৫"
+      },
+      {
+        "en": "100:105",
+        "as": "১০০:১০৫"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "SI : CI = 200 : (200 + R) = 200 : 205.",
+      "as": "সৰল সুত : চক্ৰবৃদ্ধি সুত = ২০০ : (২০০ + R) = ২০০ : ২০৫।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-109",
+    "q": {
+      "en": "The simple interest and compound interest on a sum for 2 years at 100% per annum are in which ratio?",
+      "as": "এটা ধনৰ ওপৰত বছৰি ১০০% হাৰে ২ বছৰৰ সৰল সুত আৰু চক্ৰবৃদ্ধি সুতৰ অনুপাত কিমান?"
+    },
+    "options": [
+      {
+        "en": "200:100",
+        "as": "২০০:১০০"
+      },
+      {
+        "en": "200:300",
+        "as": "২০০:৩০০"
+      },
+      {
+        "en": "300:200",
+        "as": "৩০০:২০০"
+      },
+      {
+        "en": "100:200",
+        "as": "১০০:২০০"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "SI : CI = 200 : (200 + R) = 200 : 300.",
+      "as": "সৰল সুত : চক্ৰবৃদ্ধি সুত = ২০০ : (২০০ + R) = ২০০ : ৩০০।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-110",
+    "q": {
+      "en": "Find the amount on Rs 10000 at 10% for the first year and 20% for the second year, compounded annually.",
+      "as": "১০০০০ টকাৰ ওপৰত প্ৰথম বছৰ ১০% আৰু দ্বিতীয় বছৰ ২০% হাৰে বছৰি চক্ৰবৃদ্ধি কৰিলে মুঠ ধন নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 14520",
+        "as": "Rs ১৪৫২০"
+      },
+      {
+        "en": "Rs 11880",
+        "as": "Rs ১১৮৮০"
+      },
+      {
+        "en": "Rs 13200",
+        "as": "Rs ১৩২০০"
+      },
+      {
+        "en": "Rs 15840",
+        "as": "Rs ১৫৮৪০"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Amount = 10000(1 + 10/100)(1 + 20/100) = Rs 13200.",
+      "as": "মুঠ = ১০০০০(১ + ১০/১০০)(১ + ২০/১০০) = ১৩২০০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-111",
+    "q": {
+      "en": "Find the amount on Rs 8000 at 10% for the first year and 25% for the second year, compounded annually.",
+      "as": "৮০০০ টকাৰ ওপৰত প্ৰথম বছৰ ১০% আৰু দ্বিতীয় বছৰ ২৫% হাৰে বছৰি চক্ৰবৃদ্ধি কৰিলে মুঠ ধন নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 12100",
+        "as": "Rs ১২১০০"
+      },
+      {
+        "en": "Rs 9900",
+        "as": "Rs ৯৯০০"
+      },
+      {
+        "en": "Rs 13200",
+        "as": "Rs ১৩২০০"
+      },
+      {
+        "en": "Rs 11000",
+        "as": "Rs ১১০০০"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Amount = 8000(1 + 10/100)(1 + 25/100) = Rs 11000.",
+      "as": "মুঠ = ৮০০০(১ + ১০/১০০)(১ + ২৫/১০০) = ১১০০০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-112",
+    "q": {
+      "en": "Find the amount on Rs 5000 at 20% for the first year and 10% for the second year, compounded annually.",
+      "as": "৫০০০ টকাৰ ওপৰত প্ৰথম বছৰ ২০% আৰু দ্বিতীয় বছৰ ১০% হাৰে বছৰি চক্ৰবৃদ্ধি কৰিলে মুঠ ধন নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 6600",
+        "as": "Rs ৬৬০০"
+      },
+      {
+        "en": "Rs 7260",
+        "as": "Rs ৭২৬০"
+      },
+      {
+        "en": "Rs 5940",
+        "as": "Rs ৫৯৪০"
+      },
+      {
+        "en": "Rs 7920",
+        "as": "Rs ৭৯২০"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Amount = 5000(1 + 20/100)(1 + 10/100) = Rs 6600.",
+      "as": "মুঠ = ৫০০০(১ + ২০/১০০)(১ + ১০/১০০) = ৬৬০০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-113",
+    "q": {
+      "en": "Find the amount on Rs 12000 at 10% for the first year and 10% for the second year, compounded annually.",
+      "as": "১২০০০ টকাৰ ওপৰত প্ৰথম বছৰ ১০% আৰু দ্বিতীয় বছৰ ১০% হাৰে বছৰি চক্ৰবৃদ্ধি কৰিলে মুঠ ধন নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 14520",
+        "as": "Rs ১৪৫২০"
+      },
+      {
+        "en": "Rs 15972",
+        "as": "Rs ১৫৯৭২"
+      },
+      {
+        "en": "Rs 13068",
+        "as": "Rs ১৩০৬৮"
+      },
+      {
+        "en": "Rs 17424",
+        "as": "Rs ১৭৪২৪"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Amount = 12000(1 + 10/100)(1 + 10/100) = Rs 14520.",
+      "as": "মুঠ = ১২০০০(১ + ১০/১০০)(১ + ১০/১০০) = ১৪৫২০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-114",
+    "q": {
+      "en": "Find the amount on Rs 6000 at 25% for the first year and 20% for the second year, compounded annually.",
+      "as": "৬০০০ টকাৰ ওপৰত প্ৰথম বছৰ ২৫% আৰু দ্বিতীয় বছৰ ২০% হাৰে বছৰি চক্ৰবৃদ্ধি কৰিলে মুঠ ধন নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 9900",
+        "as": "Rs ৯৯০০"
+      },
+      {
+        "en": "Rs 9000",
+        "as": "Rs ৯০০০"
+      },
+      {
+        "en": "Rs 8100",
+        "as": "Rs ৮১০০"
+      },
+      {
+        "en": "Rs 10800",
+        "as": "Rs ১০৮০০"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Amount = 6000(1 + 25/100)(1 + 20/100) = Rs 9000.",
+      "as": "মুঠ = ৬০০০(১ + ২৫/১০০)(১ + ২০/১০০) = ৯০০০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-115",
+    "q": {
+      "en": "Find the amount on Rs 4000 at 20% for the first year and 25% for the second year, compounded annually.",
+      "as": "৪০০০ টকাৰ ওপৰত প্ৰথম বছৰ ২০% আৰু দ্বিতীয় বছৰ ২৫% হাৰে বছৰি চক্ৰবৃদ্ধি কৰিলে মুঠ ধন নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 6600",
+        "as": "Rs ৬৬০০"
+      },
+      {
+        "en": "Rs 5400",
+        "as": "Rs ৫৪০০"
+      },
+      {
+        "en": "Rs 6000",
+        "as": "Rs ৬০০০"
+      },
+      {
+        "en": "Rs 7200",
+        "as": "Rs ৭২০০"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Amount = 4000(1 + 20/100)(1 + 25/100) = Rs 6000.",
+      "as": "মুঠ = ৪০০০(১ + ২০/১০০)(১ + ২৫/১০০) = ৬০০০ টকা।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-116",
+    "q": {
+      "en": "The population of a town is 10000. It grows at 10% per annum. Find the population after 2 years.",
+      "as": "এখন নগৰৰ জনসংখ্যা ১০০০০। বছৰি ১০% হাৰে বৃদ্ধি হয়। ২ বছৰৰ পিছত জনসংখ্যা নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "13310",
+        "as": "১৩৩১০"
+      },
+      {
+        "en": "10890",
+        "as": "১০৮৯০"
+      },
+      {
+        "en": "14520",
+        "as": "১৪৫২০"
+      },
+      {
+        "en": "12100",
+        "as": "১২১০০"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Population = 10000(1 + 10/100)^2 = 12100.",
+      "as": "জনসংখ্যা = ১০০০০(১ + ১০/১০০)^২ = ১২১০০।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-117",
+    "q": {
+      "en": "The population of a town is 20000. It grows at 5% per annum. Find the population after 2 years.",
+      "as": "এখন নগৰৰ জনসংখ্যা ২০০০০। বছৰি ৫% হাৰে বৃদ্ধি হয়। ২ বছৰৰ পিছত জনসংখ্যা নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "24255",
+        "as": "২৪২৫৫"
+      },
+      {
+        "en": "19845",
+        "as": "১৯৮৪৫"
+      },
+      {
+        "en": "22050",
+        "as": "২২০৫০"
+      },
+      {
+        "en": "26460",
+        "as": "২৬৪৬০"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Population = 20000(1 + 5/100)^2 = 22050.",
+      "as": "জনসংখ্যা = ২০০০০(১ + ৫/১০০)^২ = ২২০৫০।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-118",
+    "q": {
+      "en": "The population of a town is 50000. It grows at 20% per annum. Find the population after 2 years.",
+      "as": "এখন নগৰৰ জনসংখ্যা ৫০০০০। বছৰি ২০% হাৰে বৃদ্ধি হয়। ২ বছৰৰ পিছত জনসংখ্যা নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "79200",
+        "as": "৭৯২০০"
+      },
+      {
+        "en": "64800",
+        "as": "৬৪৮০০"
+      },
+      {
+        "en": "86400",
+        "as": "৮৬৪০০"
+      },
+      {
+        "en": "72000",
+        "as": "৭২০০০"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Population = 50000(1 + 20/100)^2 = 72000.",
+      "as": "জনসংখ্যা = ৫০০০০(১ + ২০/১০০)^২ = ৭২০০০।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-119",
+    "q": {
+      "en": "The population of a town is 8000. It grows at 25% per annum. Find the population after 2 years.",
+      "as": "এখন নগৰৰ জনসংখ্যা ৮০০০। বছৰি ২৫% হাৰে বৃদ্ধি হয়। ২ বছৰৰ পিছত জনসংখ্যা নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "12500",
+        "as": "১২৫০০"
+      },
+      {
+        "en": "13750",
+        "as": "১৩৭৫০"
+      },
+      {
+        "en": "11250",
+        "as": "১১২৫০"
+      },
+      {
+        "en": "15000",
+        "as": "১৫০০০"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Population = 8000(1 + 25/100)^2 = 12500.",
+      "as": "জনসংখ্যা = ৮০০০(১ + ২৫/১০০)^২ = ১২৫০০।"
+    }
+  },
+  {
+    "id": "simple-compound-interest-120",
+    "q": {
+      "en": "The population of a town is 12000. It grows at 10% per annum. Find the population after 3 years.",
+      "as": "এখন নগৰৰ জনসংখ্যা ১২০০০। বছৰি ১০% হাৰে বৃদ্ধি হয়। ৩ বছৰৰ পিছত জনসংখ্যা নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "17569",
+        "as": "১৭৫৬৯"
+      },
+      {
+        "en": "15972",
+        "as": "১৫৯৭২"
+      },
+      {
+        "en": "14375",
+        "as": "১৪৩৭৫"
+      },
+      {
+        "en": "19166",
+        "as": "১৯১৬৬"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Population = 12000(1 + 10/100)^3 = 15972.",
+      "as": "জনসংখ্যা = ১২০০০(১ + ১০/১০০)^৩ = ১৫৯৭২।"
     }
   }
 ]

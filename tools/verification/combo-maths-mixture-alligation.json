@@ -1,0 +1,1256 @@
+{
+ "leaf": "mixture-alligation",
+ "target": 120,
+ "items": [
+  {
+   "id": "mixture-alligation-002",
+   "kind": "mix_alligation",
+   "args": [
+    20,
+    30,
+    24
+   ],
+   "answer": "3:2"
+  },
+  {
+   "id": "mixture-alligation-003",
+   "kind": "mix_alligation",
+   "args": [
+    10,
+    40,
+    25
+   ],
+   "answer": "1:1"
+  },
+  {
+   "id": "mixture-alligation-004",
+   "kind": "mix_alligation",
+   "args": [
+    15,
+    35,
+    20
+   ],
+   "answer": "3:1"
+  },
+  {
+   "id": "mixture-alligation-005",
+   "kind": "mix_alligation",
+   "args": [
+    40,
+    60,
+    48
+   ],
+   "answer": "3:2"
+  },
+  {
+   "id": "mixture-alligation-006",
+   "kind": "mix_alligation",
+   "args": [
+    30,
+    50,
+    38
+   ],
+   "answer": "3:2"
+  },
+  {
+   "id": "mixture-alligation-007",
+   "kind": "mix_two",
+   "args": [
+    20,
+    30,
+    2,
+    3
+   ],
+   "answer": "26%"
+  },
+  {
+   "id": "mixture-alligation-008",
+   "kind": "mix_two",
+   "args": [
+    10,
+    40,
+    3,
+    2
+   ],
+   "answer": "22%"
+  },
+  {
+   "id": "mixture-alligation-009",
+   "kind": "mix_two",
+   "args": [
+    25,
+    50,
+    4,
+    1
+   ],
+   "answer": "30%"
+  },
+  {
+   "id": "mixture-alligation-010",
+   "kind": "mix_two",
+   "args": [
+    15,
+    35,
+    5,
+    3
+   ],
+   "answer": "22.5%"
+  },
+  {
+   "id": "mixture-alligation-011",
+   "kind": "mix_two",
+   "args": [
+    40,
+    60,
+    2,
+    3
+   ],
+   "answer": "52%"
+  },
+  {
+   "id": "mixture-alligation-012",
+   "kind": "mix_two",
+   "args": [
+    5,
+    25,
+    7,
+    3
+   ],
+   "answer": "11%"
+  },
+  {
+   "id": "mixture-alligation-013",
+   "kind": "mix_price",
+   "args": [
+    2,
+    3,
+    40,
+    60
+   ],
+   "answer": "Rs 52"
+  },
+  {
+   "id": "mixture-alligation-014",
+   "kind": "mix_price",
+   "args": [
+    3,
+    2,
+    30,
+    50
+   ],
+   "answer": "Rs 38"
+  },
+  {
+   "id": "mixture-alligation-015",
+   "kind": "mix_price",
+   "args": [
+    4,
+    1,
+    25,
+    50
+   ],
+   "answer": "Rs 30"
+  },
+  {
+   "id": "mixture-alligation-016",
+   "kind": "mix_price",
+   "args": [
+    5,
+    3,
+    20,
+    36
+   ],
+   "answer": "Rs 26"
+  },
+  {
+   "id": "mixture-alligation-017",
+   "kind": "mix_price",
+   "args": [
+    2,
+    3,
+    80,
+    120
+   ],
+   "answer": "Rs 104"
+  },
+  {
+   "id": "mixture-alligation-018",
+   "kind": "mix_price",
+   "args": [
+    7,
+    3,
+    15,
+    25
+   ],
+   "answer": "Rs 18"
+  },
+  {
+   "id": "mixture-alligation-019",
+   "kind": "mix_add_water",
+   "args": [
+    40,
+    20,
+    10
+   ],
+   "answer": "40"
+  },
+  {
+   "id": "mixture-alligation-020",
+   "kind": "mix_add_water",
+   "args": [
+    50,
+    25,
+    10
+   ],
+   "answer": "75"
+  },
+  {
+   "id": "mixture-alligation-021",
+   "kind": "mix_add_water",
+   "args": [
+    60,
+    30,
+    15
+   ],
+   "answer": "60"
+  },
+  {
+   "id": "mixture-alligation-022",
+   "kind": "mix_add_water",
+   "args": [
+    80,
+    40,
+    20
+   ],
+   "answer": "80"
+  },
+  {
+   "id": "mixture-alligation-023",
+   "kind": "mix_add_water",
+   "args": [
+    100,
+    50,
+    25
+   ],
+   "answer": "100"
+  },
+  {
+   "id": "mixture-alligation-024",
+   "kind": "mix_add_water",
+   "args": [
+    120,
+    60,
+    30
+   ],
+   "answer": "120"
+  },
+  {
+   "id": "mixture-alligation-025",
+   "kind": "mix_evaporate",
+   "args": [
+    40,
+    20,
+    25
+   ],
+   "answer": "8"
+  },
+  {
+   "id": "mixture-alligation-026",
+   "kind": "mix_evaporate",
+   "args": [
+    60,
+    30,
+    40
+   ],
+   "answer": "15"
+  },
+  {
+   "id": "mixture-alligation-027",
+   "kind": "mix_evaporate",
+   "args": [
+    80,
+    20,
+    40
+   ],
+   "answer": "40"
+  },
+  {
+   "id": "mixture-alligation-028",
+   "kind": "mix_evaporate",
+   "args": [
+    100,
+    25,
+    50
+   ],
+   "answer": "50"
+  },
+  {
+   "id": "mixture-alligation-029",
+   "kind": "mix_evaporate",
+   "args": [
+    120,
+    30,
+    60
+   ],
+   "answer": "60"
+  },
+  {
+   "id": "mixture-alligation-030",
+   "kind": "mix_evaporate",
+   "args": [
+    200,
+    40,
+    50
+   ],
+   "answer": "40"
+  },
+  {
+   "id": "mixture-alligation-031",
+   "kind": "mix_replace",
+   "args": [
+    40,
+    4
+   ],
+   "answer": "36"
+  },
+  {
+   "id": "mixture-alligation-032",
+   "kind": "mix_replace",
+   "args": [
+    50,
+    5
+   ],
+   "answer": "45"
+  },
+  {
+   "id": "mixture-alligation-033",
+   "kind": "mix_replace",
+   "args": [
+    60,
+    6
+   ],
+   "answer": "54"
+  },
+  {
+   "id": "mixture-alligation-034",
+   "kind": "mix_replace",
+   "args": [
+    80,
+    8
+   ],
+   "answer": "72"
+  },
+  {
+   "id": "mixture-alligation-035",
+   "kind": "mix_replace",
+   "args": [
+    100,
+    10
+   ],
+   "answer": "90"
+  },
+  {
+   "id": "mixture-alligation-036",
+   "kind": "mix_replace",
+   "args": [
+    120,
+    12
+   ],
+   "answer": "108"
+  },
+  {
+   "id": "mixture-alligation-037",
+   "kind": "mix_repeated",
+   "args": [
+    40,
+    4,
+    2
+   ],
+   "answer": "32.4"
+  },
+  {
+   "id": "mixture-alligation-038",
+   "kind": "mix_repeated",
+   "args": [
+    50,
+    5,
+    2
+   ],
+   "answer": "40.5"
+  },
+  {
+   "id": "mixture-alligation-039",
+   "kind": "mix_repeated",
+   "args": [
+    60,
+    6,
+    2
+   ],
+   "answer": "48.6"
+  },
+  {
+   "id": "mixture-alligation-040",
+   "kind": "mix_repeated",
+   "args": [
+    80,
+    8,
+    2
+   ],
+   "answer": "64.8"
+  },
+  {
+   "id": "mixture-alligation-041",
+   "kind": "mix_repeated",
+   "args": [
+    100,
+    10,
+    2
+   ],
+   "answer": "81"
+  },
+  {
+   "id": "mixture-alligation-042",
+   "kind": "mix_repeated",
+   "args": [
+    120,
+    12,
+    2
+   ],
+   "answer": "97.2"
+  },
+  {
+   "id": "mixture-alligation-043",
+   "kind": "mix_three",
+   "args": [
+    2,
+    3,
+    5,
+    10,
+    20,
+    30
+   ],
+   "answer": "Rs 23"
+  },
+  {
+   "id": "mixture-alligation-044",
+   "kind": "mix_three",
+   "args": [
+    1,
+    2,
+    3,
+    10,
+    20,
+    40
+   ],
+   "answer": "Rs 85/3"
+  },
+  {
+   "id": "mixture-alligation-045",
+   "kind": "mix_three",
+   "args": [
+    3,
+    2,
+    1,
+    20,
+    30,
+    50
+   ],
+   "answer": "Rs 85/3"
+  },
+  {
+   "id": "mixture-alligation-046",
+   "kind": "mix_three",
+   "args": [
+    2,
+    2,
+    1,
+    15,
+    25,
+    45
+   ],
+   "answer": "Rs 25"
+  },
+  {
+   "id": "mixture-alligation-047",
+   "kind": "mix_three",
+   "args": [
+    1,
+    3,
+    4,
+    12,
+    18,
+    30
+   ],
+   "answer": "Rs 23.25"
+  },
+  {
+   "id": "mixture-alligation-048",
+   "kind": "mix_three",
+   "args": [
+    4,
+    3,
+    2,
+    25,
+    30,
+    40
+   ],
+   "answer": "Rs 30"
+  },
+  {
+   "id": "mixture-alligation-049",
+   "kind": "mix_two_vessels",
+   "args": [
+    3,
+    1,
+    2,
+    3
+   ],
+   "answer": "23:17"
+  },
+  {
+   "id": "mixture-alligation-050",
+   "kind": "mix_two_vessels",
+   "args": [
+    4,
+    1,
+    1,
+    1
+   ],
+   "answer": "13:7"
+  },
+  {
+   "id": "mixture-alligation-051",
+   "kind": "mix_two_vessels",
+   "args": [
+    2,
+    1,
+    3,
+    2
+   ],
+   "answer": "19:11"
+  },
+  {
+   "id": "mixture-alligation-052",
+   "kind": "mix_two_vessels",
+   "args": [
+    5,
+    3,
+    1,
+    1
+   ],
+   "answer": "9:7"
+  },
+  {
+   "id": "mixture-alligation-053",
+   "kind": "mix_two_vessels",
+   "args": [
+    7,
+    3,
+    1,
+    4
+   ],
+   "answer": "9:11"
+  },
+  {
+   "id": "mixture-alligation-054",
+   "kind": "mix_two_vessels",
+   "args": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "answer": "19:26"
+  },
+  {
+   "id": "mixture-alligation-055",
+   "kind": "mix_equal",
+   "args": [
+    20,
+    50
+   ],
+   "answer": "35%"
+  },
+  {
+   "id": "mixture-alligation-056",
+   "kind": "mix_equal",
+   "args": [
+    25,
+    45
+   ],
+   "answer": "35%"
+  },
+  {
+   "id": "mixture-alligation-057",
+   "kind": "mix_equal",
+   "args": [
+    10,
+    30
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "mixture-alligation-058",
+   "kind": "mix_equal",
+   "args": [
+    15,
+    35
+   ],
+   "answer": "25%"
+  },
+  {
+   "id": "mixture-alligation-059",
+   "kind": "mix_equal",
+   "args": [
+    5,
+    25
+   ],
+   "answer": "15%"
+  },
+  {
+   "id": "mixture-alligation-060",
+   "kind": "mix_equal",
+   "args": [
+    40,
+    60
+   ],
+   "answer": "50%"
+  },
+  {
+   "id": "mixture-alligation-061",
+   "kind": "mix_profit",
+   "args": [
+    20,
+    30,
+    2,
+    3,
+    32.5
+   ],
+   "answer": "25%"
+  },
+  {
+   "id": "mixture-alligation-062",
+   "kind": "mix_profit",
+   "args": [
+    10,
+    20,
+    1,
+    1,
+    18
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "mixture-alligation-063",
+   "kind": "mix_profit",
+   "args": [
+    15,
+    25,
+    1,
+    1,
+    26
+   ],
+   "answer": "30%"
+  },
+  {
+   "id": "mixture-alligation-064",
+   "kind": "mix_profit",
+   "args": [
+    40,
+    60,
+    1,
+    1,
+    60
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "mixture-alligation-065",
+   "kind": "mix_profit",
+   "args": [
+    25,
+    35,
+    3,
+    1,
+    33
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "mixture-alligation-066",
+   "kind": "mix_profit",
+   "args": [
+    50,
+    70,
+    2,
+    3,
+    80.6
+   ],
+   "answer": "30%"
+  },
+  {
+   "id": "mixture-alligation-067",
+   "kind": "mix_cheat",
+   "args": [
+    4,
+    1
+   ],
+   "answer": "25%"
+  },
+  {
+   "id": "mixture-alligation-068",
+   "kind": "mix_cheat",
+   "args": [
+    5,
+    1
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "mixture-alligation-069",
+   "kind": "mix_cheat",
+   "args": [
+    10,
+    1
+   ],
+   "answer": "10%"
+  },
+  {
+   "id": "mixture-alligation-070",
+   "kind": "mix_cheat",
+   "args": [
+    20,
+    1
+   ],
+   "answer": "5%"
+  },
+  {
+   "id": "mixture-alligation-071",
+   "kind": "mix_cheat",
+   "args": [
+    8,
+    2
+   ],
+   "answer": "25%"
+  },
+  {
+   "id": "mixture-alligation-072",
+   "kind": "mix_cheat",
+   "args": [
+    4,
+    3
+   ],
+   "answer": "75%"
+  },
+  {
+   "id": "mixture-alligation-073",
+   "kind": "mix_add_pure",
+   "args": [
+    60,
+    40,
+    50
+   ],
+   "answer": "12"
+  },
+  {
+   "id": "mixture-alligation-074",
+   "kind": "mix_add_pure",
+   "args": [
+    80,
+    25,
+    50
+   ],
+   "answer": "40"
+  },
+  {
+   "id": "mixture-alligation-075",
+   "kind": "mix_add_pure",
+   "args": [
+    120,
+    25,
+    40
+   ],
+   "answer": "30"
+  },
+  {
+   "id": "mixture-alligation-076",
+   "kind": "mix_add_pure",
+   "args": [
+    50,
+    20,
+    50
+   ],
+   "answer": "30"
+  },
+  {
+   "id": "mixture-alligation-077",
+   "kind": "mix_add_pure",
+   "args": [
+    60,
+    30,
+    60
+   ],
+   "answer": "45"
+  },
+  {
+   "id": "mixture-alligation-078",
+   "kind": "mix_add_pure",
+   "args": [
+    80,
+    40,
+    60
+   ],
+   "answer": "40"
+  },
+  {
+   "id": "mixture-alligation-079",
+   "kind": "mix_concentration",
+   "args": [
+    40,
+    20,
+    50
+   ],
+   "answer": "20"
+  },
+  {
+   "id": "mixture-alligation-080",
+   "kind": "mix_concentration",
+   "args": [
+    50,
+    30,
+    50
+   ],
+   "answer": "20"
+  },
+  {
+   "id": "mixture-alligation-081",
+   "kind": "mix_concentration",
+   "args": [
+    60,
+    20,
+    40
+   ],
+   "answer": "70"
+  },
+  {
+   "id": "mixture-alligation-082",
+   "kind": "mix_concentration",
+   "args": [
+    80,
+    20,
+    50
+   ],
+   "answer": "60"
+  },
+  {
+   "id": "mixture-alligation-083",
+   "kind": "mix_concentration",
+   "args": [
+    100,
+    50,
+    50
+   ],
+   "answer": "50"
+  },
+  {
+   "id": "mixture-alligation-084",
+   "kind": "mix_concentration",
+   "args": [
+    120,
+    30,
+    40
+   ],
+   "answer": "150"
+  },
+  {
+   "id": "mixture-alligation-085",
+   "kind": "mix_alligation_amount",
+   "args": [
+    20,
+    30,
+    24,
+    100
+   ],
+   "answer": "60"
+  },
+  {
+   "id": "mixture-alligation-086",
+   "kind": "mix_alligation_amount",
+   "args": [
+    10,
+    40,
+    25,
+    90
+   ],
+   "answer": "45"
+  },
+  {
+   "id": "mixture-alligation-087",
+   "kind": "mix_alligation_amount",
+   "args": [
+    15,
+    35,
+    20,
+    120
+   ],
+   "answer": "90"
+  },
+  {
+   "id": "mixture-alligation-088",
+   "kind": "mix_alligation_amount",
+   "args": [
+    40,
+    60,
+    48,
+    75
+   ],
+   "answer": "45"
+  },
+  {
+   "id": "mixture-alligation-089",
+   "kind": "mix_alligation_amount",
+   "args": [
+    5,
+    25,
+    15,
+    80
+   ],
+   "answer": "40"
+  },
+  {
+   "id": "mixture-alligation-090",
+   "kind": "mix_alligation_amount",
+   "args": [
+    30,
+    50,
+    38,
+    125
+   ],
+   "answer": "75"
+  },
+  {
+   "id": "mixture-alligation-091",
+   "kind": "mix_milk_water_ratio",
+   "args": [
+    40,
+    3,
+    1,
+    10
+   ],
+   "answer": "3:2"
+  },
+  {
+   "id": "mixture-alligation-092",
+   "kind": "mix_milk_water_ratio",
+   "args": [
+    60,
+    2,
+    1,
+    10
+   ],
+   "answer": "4:3"
+  },
+  {
+   "id": "mixture-alligation-093",
+   "kind": "mix_milk_water_ratio",
+   "args": [
+    80,
+    4,
+    1,
+    20
+   ],
+   "answer": "16:9"
+  },
+  {
+   "id": "mixture-alligation-094",
+   "kind": "mix_milk_water_ratio",
+   "args": [
+    50,
+    3,
+    2,
+    5
+   ],
+   "answer": "6:5"
+  },
+  {
+   "id": "mixture-alligation-095",
+   "kind": "mix_milk_water_ratio",
+   "args": [
+    100,
+    7,
+    3,
+    20
+   ],
+   "answer": "7:5"
+  },
+  {
+   "id": "mixture-alligation-096",
+   "kind": "mix_milk_water_ratio",
+   "args": [
+    120,
+    5,
+    3,
+    30
+   ],
+   "answer": "1:1"
+  },
+  {
+   "id": "mixture-alligation-097",
+   "kind": "mix_dry_fruit",
+   "args": [
+    100,
+    80,
+    20
+   ],
+   "answer": "25"
+  },
+  {
+   "id": "mixture-alligation-098",
+   "kind": "mix_dry_fruit",
+   "args": [
+    150,
+    80,
+    25
+   ],
+   "answer": "40"
+  },
+  {
+   "id": "mixture-alligation-099",
+   "kind": "mix_dry_fruit",
+   "args": [
+    240,
+    75,
+    25
+   ],
+   "answer": "80"
+  },
+  {
+   "id": "mixture-alligation-100",
+   "kind": "mix_dry_fruit",
+   "args": [
+    300,
+    90,
+    40
+   ],
+   "answer": "50"
+  },
+  {
+   "id": "mixture-alligation-101",
+   "kind": "mix_dry_fruit",
+   "args": [
+    400,
+    85,
+    40
+   ],
+   "answer": "100"
+  },
+  {
+   "id": "mixture-alligation-102",
+   "kind": "mix_dry_fruit",
+   "args": [
+    500,
+    95,
+    50
+   ],
+   "answer": "50"
+  },
+  {
+   "id": "mixture-alligation-103",
+   "kind": "mix_salt_add",
+   "args": [
+    100,
+    20,
+    25
+   ],
+   "answer": "36%"
+  },
+  {
+   "id": "mixture-alligation-104",
+   "kind": "mix_salt_add",
+   "args": [
+    200,
+    10,
+    40
+   ],
+   "answer": "25%"
+  },
+  {
+   "id": "mixture-alligation-105",
+   "kind": "mix_salt_add",
+   "args": [
+    300,
+    25,
+    75
+   ],
+   "answer": "40%"
+  },
+  {
+   "id": "mixture-alligation-106",
+   "kind": "mix_salt_add",
+   "args": [
+    400,
+    25,
+    100
+   ],
+   "answer": "40%"
+  },
+  {
+   "id": "mixture-alligation-107",
+   "kind": "mix_salt_add",
+   "args": [
+    500,
+    40,
+    100
+   ],
+   "answer": "50%"
+  },
+  {
+   "id": "mixture-alligation-108",
+   "kind": "mix_salt_add",
+   "args": [
+    600,
+    40,
+    120
+   ],
+   "answer": "50%"
+  },
+  {
+   "id": "mixture-alligation-109",
+   "kind": "mix_price_profit",
+   "args": [
+    20,
+    30,
+    2,
+    3,
+    20
+   ],
+   "answer": "Rs 31.2"
+  },
+  {
+   "id": "mixture-alligation-110",
+   "kind": "mix_price_profit",
+   "args": [
+    10,
+    20,
+    1,
+    1,
+    25
+   ],
+   "answer": "Rs 18.75"
+  },
+  {
+   "id": "mixture-alligation-111",
+   "kind": "mix_price_profit",
+   "args": [
+    15,
+    25,
+    3,
+    2,
+    30
+   ],
+   "answer": "Rs 24.7"
+  },
+  {
+   "id": "mixture-alligation-112",
+   "kind": "mix_price_profit",
+   "args": [
+    40,
+    60,
+    1,
+    1,
+    20
+   ],
+   "answer": "Rs 60"
+  },
+  {
+   "id": "mixture-alligation-113",
+   "kind": "mix_price_profit",
+   "args": [
+    25,
+    35,
+    3,
+    1,
+    20
+   ],
+   "answer": "Rs 33"
+  },
+  {
+   "id": "mixture-alligation-114",
+   "kind": "mix_price_profit",
+   "args": [
+    50,
+    70,
+    2,
+    3,
+    30
+   ],
+   "answer": "Rs 80.6"
+  },
+  {
+   "id": "mixture-alligation-115",
+   "kind": "mix_alligation_profit",
+   "args": [
+    40,
+    70,
+    72,
+    20
+   ],
+   "answer": "1:2"
+  },
+  {
+   "id": "mixture-alligation-116",
+   "kind": "mix_alligation_profit",
+   "args": [
+    20,
+    50,
+    45,
+    20
+   ],
+   "answer": "5:7"
+  },
+  {
+   "id": "mixture-alligation-117",
+   "kind": "mix_alligation_profit",
+   "args": [
+    10,
+    40,
+    33,
+    10
+   ],
+   "answer": "1:2"
+  },
+  {
+   "id": "mixture-alligation-118",
+   "kind": "mix_alligation_profit",
+   "args": [
+    30,
+    60,
+    57,
+    20
+   ],
+   "answer": "5:7"
+  },
+  {
+   "id": "mixture-alligation-119",
+   "kind": "mix_alligation_profit",
+   "args": [
+    50,
+    80,
+    78,
+    20
+   ],
+   "answer": "1:1"
+  },
+  {
+   "id": "mixture-alligation-120",
+   "kind": "mix_alligation_profit",
+   "args": [
+    60,
+    90,
+    84,
+    20
+   ],
+   "answer": "2:1"
+  }
+ ]
+}

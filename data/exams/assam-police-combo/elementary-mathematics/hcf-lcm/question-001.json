@@ -2,8 +2,8 @@
   {
     "id": "hcf-lcm-001",
     "q": {
-      "en": "Find the LCM of 12 and 18.",
-      "as": "১২ আৰু ১৮ ৰ ল.সা.গু. নিৰ্ণয় কৰা।"
+      "en": "Determine the lowest common multiple of 12 and 18.",
+      "as": "১২ আৰু ১৮ ৰ লঘিষ্ঠ সাধাৰণ গুণিতক নিৰ্ণয় কৰা।"
     },
     "options": [
       {
@@ -25,8 +25,3578 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "12 = 2² x 3 and 18 = 2 x 3², so LCM = 2² x 3² = 36.",
-      "as": "১২ = ২² x ৩ আৰু ১৮ = ২ x ৩², সেয়ে ল.সা.গু. = ২² x ৩² = ৩৬।"
+      "en": "12 = 2² x 3 and 18 = 2 x 3², so the LCM is 2² x 3² = 36.",
+      "as": "১২ = ২² x ৩ আৰু ১৮ = ২ x ৩², সেয়ে ল.সা.গু. ২² x ৩² = ৩৬।"
+    }
+  },
+  {
+    "id": "hcf-lcm-002",
+    "q": {
+      "en": "Find the LCM of 24 and 36.",
+      "as": "২৪ আৰু ৩৬ ৰ ল.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "864",
+        "as": "৮৬৪"
+      },
+      {
+        "en": "72",
+        "as": "৭২"
+      },
+      {
+        "en": "36",
+        "as": "৩৬"
+      },
+      {
+        "en": "84",
+        "as": "৮৪"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "LCM(24, 36) = 72. Prime forms give the highest power of every prime.",
+      "as": "ল.সা.গু.(২৪, ৩৬) = ৭২। প্ৰতিটো মৌলিকৰ সৰ্বোচ্চ ঘাত লোৱা হয়।"
+    }
+  },
+  {
+    "id": "hcf-lcm-003",
+    "q": {
+      "en": "Find the LCM of 18 and 45.",
+      "as": "১৮ আৰু ৪৫ ৰ ল.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "810",
+        "as": "৮১০"
+      },
+      {
+        "en": "45",
+        "as": "৪৫"
+      },
+      {
+        "en": "90",
+        "as": "৯০"
+      },
+      {
+        "en": "99",
+        "as": "৯৯"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "LCM(18, 45) = 90. Prime forms give the highest power of every prime.",
+      "as": "ল.সা.গু.(১৮, ৪৫) = ৯০। প্ৰতিটো মৌলিকৰ সৰ্বোচ্চ ঘাত লোৱা হয়।"
+    }
+  },
+  {
+    "id": "hcf-lcm-004",
+    "q": {
+      "en": "Find the LCM of 32 and 48.",
+      "as": "৩২ আৰু ৪৮ ৰ ল.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "1536",
+        "as": "১৫৩৬"
+      },
+      {
+        "en": "48",
+        "as": "৪৮"
+      },
+      {
+        "en": "112",
+        "as": "১১২"
+      },
+      {
+        "en": "96",
+        "as": "৯৬"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "LCM(32, 48) = 96. Prime forms give the highest power of every prime.",
+      "as": "ল.সা.গু.(৩২, ৪৮) = ৯৬। প্ৰতিটো মৌলিকৰ সৰ্বোচ্চ ঘাত লোৱা হয়।"
+    }
+  },
+  {
+    "id": "hcf-lcm-005",
+    "q": {
+      "en": "Find the LCM of 28 and 42.",
+      "as": "২৮ আৰু ৪২ ৰ ল.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "1176",
+        "as": "১১৭৬"
+      },
+      {
+        "en": "42",
+        "as": "৪২"
+      },
+      {
+        "en": "84",
+        "as": "৮৪"
+      },
+      {
+        "en": "98",
+        "as": "৯৮"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "LCM(28, 42) = 84. Prime forms give the highest power of every prime.",
+      "as": "ল.সা.গু.(২৮, ৪২) = ৮৪। প্ৰতিটো মৌলিকৰ সৰ্বোচ্চ ঘাত লোৱা হয়।"
+    }
+  },
+  {
+    "id": "hcf-lcm-006",
+    "q": {
+      "en": "Find the LCM of 36 and 60.",
+      "as": "৩৬ আৰু ৬০ ৰ ল.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "2160",
+        "as": "২১৬০"
+      },
+      {
+        "en": "90",
+        "as": "৯০"
+      },
+      {
+        "en": "192",
+        "as": "১৯২"
+      },
+      {
+        "en": "180",
+        "as": "১৮০"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "LCM(36, 60) = 180. Prime forms give the highest power of every prime.",
+      "as": "ল.সা.গু.(৩৬, ৬০) = ১৮০। প্ৰতিটো মৌলিকৰ সৰ্বোচ্চ ঘাত লোৱা হয়।"
+    }
+  },
+  {
+    "id": "hcf-lcm-007",
+    "q": {
+      "en": "Find the LCM of 54 and 72.",
+      "as": "৫৪ আৰু ৭২ ৰ ল.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "216",
+        "as": "২১৬"
+      },
+      {
+        "en": "3888",
+        "as": "৩৮৮৮"
+      },
+      {
+        "en": "108",
+        "as": "১০৮"
+      },
+      {
+        "en": "234",
+        "as": "২৩৪"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "LCM(54, 72) = 216. Prime forms give the highest power of every prime.",
+      "as": "ল.সা.গু.(৫৪, ৭২) = ২১৬। প্ৰতিটো মৌলিকৰ সৰ্বোচ্চ ঘাত লোৱা হয়।"
+    }
+  },
+  {
+    "id": "hcf-lcm-008",
+    "q": {
+      "en": "Find the LCM of 45 and 75.",
+      "as": "৪৫ আৰু ৭৫ ৰ ল.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "3375",
+        "as": "৩৩৭৫"
+      },
+      {
+        "en": "225",
+        "as": "২২৫"
+      },
+      {
+        "en": "112",
+        "as": "১১২"
+      },
+      {
+        "en": "240",
+        "as": "২৪০"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "LCM(45, 75) = 225. Prime forms give the highest power of every prime.",
+      "as": "ল.সা.গু.(৪৫, ৭৫) = ২২৫। প্ৰতিটো মৌলিকৰ সৰ্বোচ্চ ঘাত লোৱা হয়।"
+    }
+  },
+  {
+    "id": "hcf-lcm-009",
+    "q": {
+      "en": "Find the LCM of 64 and 96.",
+      "as": "৬৪ আৰু ৯৬ ৰ ল.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "6144",
+        "as": "৬১৪৪"
+      },
+      {
+        "en": "96",
+        "as": "৯৬"
+      },
+      {
+        "en": "224",
+        "as": "২২৪"
+      },
+      {
+        "en": "192",
+        "as": "১৯২"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "LCM(64, 96) = 192. Prime forms give the highest power of every prime.",
+      "as": "ল.সা.গু.(৬৪, ৯৬) = ১৯২। প্ৰতিটো মৌলিকৰ সৰ্বোচ্চ ঘাত লোৱা হয়।"
+    }
+  },
+  {
+    "id": "hcf-lcm-010",
+    "q": {
+      "en": "Find the HCF of 88 and 132.",
+      "as": "৮৮ আৰু ১৩২ ৰ গ.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "44",
+        "as": "৪৪"
+      },
+      {
+        "en": "88",
+        "as": "৮৮"
+      },
+      {
+        "en": "132",
+        "as": "১৩২"
+      },
+      {
+        "en": "45",
+        "as": "৪৫"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "HCF(88, 132) = 44. It is the product of the common prime factors.",
+      "as": "গ.সা.গু.(৮৮, ১৩২) = ৪৪। ই সাধাৰণ মৌলিক উৎপাদকসমূহৰ গুণফল।"
+    }
+  },
+  {
+    "id": "hcf-lcm-011",
+    "q": {
+      "en": "Find the HCF of 96 and 144.",
+      "as": "৯৬ আৰু ১৪৪ ৰ গ.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "96",
+        "as": "৯৬"
+      },
+      {
+        "en": "48",
+        "as": "৪৮"
+      },
+      {
+        "en": "144",
+        "as": "১৪৪"
+      },
+      {
+        "en": "49",
+        "as": "৪৯"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "HCF(96, 144) = 48. It is the product of the common prime factors.",
+      "as": "গ.সা.গু.(৯৬, ১৪৪) = ৪৮। ই সাধাৰণ মৌলিক উৎপাদকসমূহৰ গুণফল।"
+    }
+  },
+  {
+    "id": "hcf-lcm-012",
+    "q": {
+      "en": "Find the HCF of 108 and 180.",
+      "as": "১০৮ আৰু ১৮০ ৰ গ.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "72",
+        "as": "৭২"
+      },
+      {
+        "en": "108",
+        "as": "১০৮"
+      },
+      {
+        "en": "36",
+        "as": "৩৬"
+      },
+      {
+        "en": "37",
+        "as": "৩৭"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "HCF(108, 180) = 36. It is the product of the common prime factors.",
+      "as": "গ.সা.গু.(১০৮, ১৮০) = ৩৬। ই সাধাৰণ মৌলিক উৎপাদকসমূহৰ গুণফল।"
+    }
+  },
+  {
+    "id": "hcf-lcm-013",
+    "q": {
+      "en": "Find the HCF of 135 and 225.",
+      "as": "১৩৫ আৰু ২২৫ ৰ গ.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "90",
+        "as": "৯০"
+      },
+      {
+        "en": "45",
+        "as": "৪৫"
+      },
+      {
+        "en": "135",
+        "as": "১৩৫"
+      },
+      {
+        "en": "46",
+        "as": "৪৬"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "HCF(135, 225) = 45. It is the product of the common prime factors.",
+      "as": "গ.সা.গু.(১৩৫, ২২৫) = ৪৫। ই সাধাৰণ মৌলিক উৎপাদকসমূহৰ গুণফল।"
+    }
+  },
+  {
+    "id": "hcf-lcm-014",
+    "q": {
+      "en": "Find the HCF of 168 and 252.",
+      "as": "১৬৮ আৰু ২৫২ ৰ গ.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "168",
+        "as": "১৬৮"
+      },
+      {
+        "en": "252",
+        "as": "২৫২"
+      },
+      {
+        "en": "84",
+        "as": "৮৪"
+      },
+      {
+        "en": "85",
+        "as": "৮৫"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "HCF(168, 252) = 84. It is the product of the common prime factors.",
+      "as": "গ.সা.গু.(১৬৮, ২৫২) = ৮৪। ই সাধাৰণ মৌলিক উৎপাদকসমূহৰ গুণফল।"
+    }
+  },
+  {
+    "id": "hcf-lcm-015",
+    "q": {
+      "en": "Find the HCF of 150 and 225.",
+      "as": "১৫০ আৰু ২২৫ ৰ গ.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "150",
+        "as": "১৫০"
+      },
+      {
+        "en": "225",
+        "as": "২২৫"
+      },
+      {
+        "en": "76",
+        "as": "৭৬"
+      },
+      {
+        "en": "75",
+        "as": "৭৫"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "HCF(150, 225) = 75. It is the product of the common prime factors.",
+      "as": "গ.সা.গু.(১৫০, ২২৫) = ৭৫। ই সাধাৰণ মৌলিক উৎপাদকসমূহৰ গুণফল।"
+    }
+  },
+  {
+    "id": "hcf-lcm-016",
+    "q": {
+      "en": "Find the LCM of 12, 18 and 27.",
+      "as": "১২, ১৮ আৰু ২৭ ৰ ল.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "108",
+        "as": "১০৮"
+      },
+      {
+        "en": "216",
+        "as": "২১৬"
+      },
+      {
+        "en": "54",
+        "as": "৫৪"
+      },
+      {
+        "en": "1944",
+        "as": "১৯৪৪"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "LCM(12, 18, 27) = 108.",
+      "as": "ল.সা.গু.(১২, ১৮, ২৭) = ১০৮।"
+    }
+  },
+  {
+    "id": "hcf-lcm-017",
+    "q": {
+      "en": "Find the LCM of 16, 24 and 36.",
+      "as": "১৬, ২৪ আৰু ৩৬ ৰ ল.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "144",
+        "as": "১৪৪"
+      },
+      {
+        "en": "288",
+        "as": "২৮৮"
+      },
+      {
+        "en": "72",
+        "as": "৭২"
+      },
+      {
+        "en": "3456",
+        "as": "৩৪৫৬"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "LCM(16, 24, 36) = 144.",
+      "as": "ল.সা.গু.(১৬, ২৪, ৩৬) = ১৪৪।"
+    }
+  },
+  {
+    "id": "hcf-lcm-018",
+    "q": {
+      "en": "Find the LCM of 20, 30 and 45.",
+      "as": "২০, ৩০ আৰু ৪৫ ৰ ল.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "360",
+        "as": "৩৬০"
+      },
+      {
+        "en": "180",
+        "as": "১৮০"
+      },
+      {
+        "en": "90",
+        "as": "৯০"
+      },
+      {
+        "en": "5400",
+        "as": "৫৪০০"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "LCM(20, 30, 45) = 180.",
+      "as": "ল.সা.গু.(২০, ৩০, ৪৫) = ১৮০।"
+    }
+  },
+  {
+    "id": "hcf-lcm-019",
+    "q": {
+      "en": "Find the LCM of 24, 40 and 60.",
+      "as": "২৪, ৪০ আৰু ৬০ ৰ ল.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "240",
+        "as": "২৪০"
+      },
+      {
+        "en": "60",
+        "as": "৬০"
+      },
+      {
+        "en": "120",
+        "as": "১২০"
+      },
+      {
+        "en": "14400",
+        "as": "১৪৪০০"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "LCM(24, 40, 60) = 120.",
+      "as": "ল.সা.গু.(২৪, ৪০, ৬০) = ১২০।"
+    }
+  },
+  {
+    "id": "hcf-lcm-020",
+    "q": {
+      "en": "Find the LCM of 15, 25 and 35.",
+      "as": "১৫, ২৫ আৰু ৩৫ ৰ ল.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "1050",
+        "as": "১০৫০"
+      },
+      {
+        "en": "262",
+        "as": "২৬২"
+      },
+      {
+        "en": "2625",
+        "as": "২৬২৫"
+      },
+      {
+        "en": "525",
+        "as": "৫২৫"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "LCM(15, 25, 35) = 525.",
+      "as": "ল.সা.গু.(১৫, ২৫, ৩৫) = ৫২৫।"
+    }
+  },
+  {
+    "id": "hcf-lcm-021",
+    "q": {
+      "en": "Find the LCM of 28, 42 and 63.",
+      "as": "২৮, ৪২ আৰু ৬৩ ৰ ল.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "504",
+        "as": "৫০৪"
+      },
+      {
+        "en": "126",
+        "as": "১২৬"
+      },
+      {
+        "en": "252",
+        "as": "২৫২"
+      },
+      {
+        "en": "10584",
+        "as": "১০৫৮৪"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "LCM(28, 42, 63) = 252.",
+      "as": "ল.সা.গু.(২৮, ৪২, ৬৩) = ২৫২।"
+    }
+  },
+  {
+    "id": "hcf-lcm-022",
+    "q": {
+      "en": "Find the HCF of 72, 108 and 180.",
+      "as": "৭২, ১০৮ আৰু ১৮০ ৰ গ.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "72",
+        "as": "৭২"
+      },
+      {
+        "en": "108",
+        "as": "১০৮"
+      },
+      {
+        "en": "38",
+        "as": "৩৮"
+      },
+      {
+        "en": "36",
+        "as": "৩৬"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "HCF(72, 108, 180) = 36.",
+      "as": "গ.সা.গু.(৭২, ১০৮, ১৮০) = ৩৬।"
+    }
+  },
+  {
+    "id": "hcf-lcm-023",
+    "q": {
+      "en": "Find the HCF of 90, 150 and 225.",
+      "as": "৯০, ১৫০ আৰু ২২৫ ৰ গ.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "15",
+        "as": "১৫"
+      },
+      {
+        "en": "30",
+        "as": "৩০"
+      },
+      {
+        "en": "45",
+        "as": "৪৫"
+      },
+      {
+        "en": "17",
+        "as": "১৭"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "HCF(90, 150, 225) = 15.",
+      "as": "গ.সা.গু.(৯০, ১৫০, ২২৫) = ১৫।"
+    }
+  },
+  {
+    "id": "hcf-lcm-024",
+    "q": {
+      "en": "Find the HCF of 144, 180 and 240.",
+      "as": "১৪৪, ১৮০ আৰু ২৪০ ৰ গ.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "24",
+        "as": "২৪"
+      },
+      {
+        "en": "12",
+        "as": "১২"
+      },
+      {
+        "en": "36",
+        "as": "৩৬"
+      },
+      {
+        "en": "14",
+        "as": "১৪"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "HCF(144, 180, 240) = 12.",
+      "as": "গ.সা.গু.(১৪৪, ১৮০, ২৪০) = ১২।"
+    }
+  },
+  {
+    "id": "hcf-lcm-025",
+    "q": {
+      "en": "Find the HCF of 105, 140 and 175.",
+      "as": "১০৫, ১৪০ আৰু ১৭৫ ৰ গ.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "70",
+        "as": "৭০"
+      },
+      {
+        "en": "105",
+        "as": "১০৫"
+      },
+      {
+        "en": "37",
+        "as": "৩৭"
+      },
+      {
+        "en": "35",
+        "as": "৩৫"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "HCF(105, 140, 175) = 35.",
+      "as": "গ.সা.গু.(১০৫, ১৪০, ১৭৫) = ৩৫।"
+    }
+  },
+  {
+    "id": "hcf-lcm-026",
+    "q": {
+      "en": "Find the HCF of 126, 168 and 210.",
+      "as": "১২৬, ১৬৮ আৰু ২১০ ৰ গ.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "42",
+        "as": "৪২"
+      },
+      {
+        "en": "84",
+        "as": "৮৪"
+      },
+      {
+        "en": "126",
+        "as": "১২৬"
+      },
+      {
+        "en": "44",
+        "as": "৪৪"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "HCF(126, 168, 210) = 42.",
+      "as": "গ.সা.গু.(১২৬, ১৬৮, ২১০) = ৪২।"
+    }
+  },
+  {
+    "id": "hcf-lcm-027",
+    "q": {
+      "en": "The HCF of two numbers is 8 and their LCM is 240. If one number is 16, what is the other number?",
+      "as": "দুটা সংখ্যাৰ গ.সা.গু. ৮ আৰু ল.সা.গু. ২৪০। এটা সংখ্যা ১৬ হ'লে আনটো সংখ্যা কিমান?"
+    },
+    "options": [
+      {
+        "en": "1920",
+        "as": "১৯২০"
+      },
+      {
+        "en": "120",
+        "as": "১২০"
+      },
+      {
+        "en": "30",
+        "as": "৩০"
+      },
+      {
+        "en": "128",
+        "as": "১২৮"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "First number x second number = HCF x LCM, so the other number = 8 x 240 / 16 = 120.",
+      "as": "প্ৰথম সংখ্যা x দ্বিতীয় সংখ্যা = গ.সা.গু. x ল.সা.গু., সেয়ে আনটো = ৮ x ২৪০ / ১৬ = ১২০।"
+    }
+  },
+  {
+    "id": "hcf-lcm-028",
+    "q": {
+      "en": "The HCF of two numbers is 12 and their LCM is 432. If one number is 24, what is the other number?",
+      "as": "দুটা সংখ্যাৰ গ.সা.গু. ১২ আৰু ল.সা.গু. ৪৩২। এটা সংখ্যা ২৪ হ'লে আনটো সংখ্যা কিমান?"
+    },
+    "options": [
+      {
+        "en": "5184",
+        "as": "৫১৮৪"
+      },
+      {
+        "en": "36",
+        "as": "৩৬"
+      },
+      {
+        "en": "216",
+        "as": "২১৬"
+      },
+      {
+        "en": "228",
+        "as": "২২৮"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "First number x second number = HCF x LCM, so the other number = 12 x 432 / 24 = 216.",
+      "as": "প্ৰথম সংখ্যা x দ্বিতীয় সংখ্যা = গ.সা.গু. x ল.সা.গু., সেয়ে আনটো = ১২ x ৪৩২ / ২৪ = ২১৬।"
+    }
+  },
+  {
+    "id": "hcf-lcm-029",
+    "q": {
+      "en": "The HCF of two numbers is 15 and their LCM is 900. If one number is 60, what is the other number?",
+      "as": "দুটা সংখ্যাৰ গ.সা.গু. ১৫ আৰু ল.সা.গু. ৯০০। এটা সংখ্যা ৬০ হ'লে আনটো সংখ্যা কিমান?"
+    },
+    "options": [
+      {
+        "en": "13500",
+        "as": "১৩৫০০"
+      },
+      {
+        "en": "225",
+        "as": "২২৫"
+      },
+      {
+        "en": "60",
+        "as": "৬০"
+      },
+      {
+        "en": "240",
+        "as": "২৪০"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "First number x second number = HCF x LCM, so the other number = 15 x 900 / 60 = 225.",
+      "as": "প্ৰথম সংখ্যা x দ্বিতীয় সংখ্যা = গ.সা.গু. x ল.সা.গু., সেয়ে আনটো = ১৫ x ৯০০ / ৬০ = ২২৫।"
+    }
+  },
+  {
+    "id": "hcf-lcm-030",
+    "q": {
+      "en": "The HCF of two numbers is 18 and their LCM is 1080. If one number is 36, what is the other number?",
+      "as": "দুটা সংখ্যাৰ গ.সা.গু. ১৮ আৰু ল.সা.গু. ১০৮০। এটা সংখ্যা ৩৬ হ'লে আনটো সংখ্যা কিমান?"
+    },
+    "options": [
+      {
+        "en": "19440",
+        "as": "১৯৪৪০"
+      },
+      {
+        "en": "60",
+        "as": "৬০"
+      },
+      {
+        "en": "540",
+        "as": "৫৪০"
+      },
+      {
+        "en": "558",
+        "as": "৫৫৮"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "First number x second number = HCF x LCM, so the other number = 18 x 1080 / 36 = 540.",
+      "as": "প্ৰথম সংখ্যা x দ্বিতীয় সংখ্যা = গ.সা.গু. x ল.সা.গু., সেয়ে আনটো = ১৮ x ১০৮০ / ৩৬ = ৫৪০।"
+    }
+  },
+  {
+    "id": "hcf-lcm-031",
+    "q": {
+      "en": "The HCF of two numbers is 20 and their LCM is 1260. If one number is 45, what is the other number?",
+      "as": "দুটা সংখ্যাৰ গ.সা.গু. ২০ আৰু ল.সা.গু. ১২৬০। এটা সংখ্যা ৪৫ হ'লে আনটো সংখ্যা কিমান?"
+    },
+    "options": [
+      {
+        "en": "25200",
+        "as": "২৫২০০"
+      },
+      {
+        "en": "63",
+        "as": "৬৩"
+      },
+      {
+        "en": "580",
+        "as": "৫৮০"
+      },
+      {
+        "en": "560",
+        "as": "৫৬০"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "First number x second number = HCF x LCM, so the other number = 20 x 1260 / 45 = 560.",
+      "as": "প্ৰথম সংখ্যা x দ্বিতীয় সংখ্যা = গ.সা.গু. x ল.সা.গু., সেয়ে আনটো = ২০ x ১২৬০ / ৪৫ = ৫৬০।"
+    }
+  },
+  {
+    "id": "hcf-lcm-032",
+    "q": {
+      "en": "The HCF of two numbers is 25 and their LCM is 1500. If one number is 75, what is the other number?",
+      "as": "দুটা সংখ্যাৰ গ.সা.গু. ২৫ আৰু ল.সা.গু. ১৫০০। এটা সংখ্যা ৭৫ হ'লে আনটো সংখ্যা কিমান?"
+    },
+    "options": [
+      {
+        "en": "500",
+        "as": "৫০০"
+      },
+      {
+        "en": "37500",
+        "as": "৩৭৫০০"
+      },
+      {
+        "en": "60",
+        "as": "৬০"
+      },
+      {
+        "en": "525",
+        "as": "৫২৫"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "First number x second number = HCF x LCM, so the other number = 25 x 1500 / 75 = 500.",
+      "as": "প্ৰথম সংখ্যা x দ্বিতীয় সংখ্যা = গ.সা.গু. x ল.সা.গু., সেয়ে আনটো = ২৫ x ১৫০০ / ৭৫ = ৫০০।"
+    }
+  },
+  {
+    "id": "hcf-lcm-033",
+    "q": {
+      "en": "The HCF of two numbers is 14 and their LCM is 840. If one number is 42, what is the other number?",
+      "as": "দুটা সংখ্যাৰ গ.সা.গু. ১৪ আৰু ল.সা.গু. ৮৪০। এটা সংখ্যা ৪২ হ'লে আনটো সংখ্যা কিমান?"
+    },
+    "options": [
+      {
+        "en": "280",
+        "as": "২৮০"
+      },
+      {
+        "en": "11760",
+        "as": "১১৭৬০"
+      },
+      {
+        "en": "60",
+        "as": "৬০"
+      },
+      {
+        "en": "294",
+        "as": "২৯৪"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "First number x second number = HCF x LCM, so the other number = 14 x 840 / 42 = 280.",
+      "as": "প্ৰথম সংখ্যা x দ্বিতীয় সংখ্যা = গ.সা.গু. x ল.সা.গু., সেয়ে আনটো = ১৪ x ৮৪০ / ৪২ = ২৮০।"
+    }
+  },
+  {
+    "id": "hcf-lcm-034",
+    "q": {
+      "en": "Two numbers are in the ratio 2:3 and their HCF is 12. What is their LCM?",
+      "as": "দুটা সংখ্যা ২:৩ অনুপাতত আছে আৰু সিহঁতৰ গ.সা.গু. ১২। সিহঁতৰ ল.সা.গু. কিমান?"
+    },
+    "options": [
+      {
+        "en": "144",
+        "as": "১৪৪"
+      },
+      {
+        "en": "72",
+        "as": "৭২"
+      },
+      {
+        "en": "864",
+        "as": "৮৬৪"
+      },
+      {
+        "en": "6",
+        "as": "৬"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The numbers are 24 and 36; LCM(24, 36) = 72.",
+      "as": "সংখ্যা দুটা ২৪ আৰু ৩৬; ল.সা.গু.(২৪, ৩৬) = ৭২।"
+    }
+  },
+  {
+    "id": "hcf-lcm-035",
+    "q": {
+      "en": "Two numbers are in the ratio 3:5 and their HCF is 10. What is their LCM?",
+      "as": "দুটা সংখ্যা ৩:৫ অনুপাতত আছে আৰু সিহঁতৰ গ.সা.গু. ১০। সিহঁতৰ ল.সা.গু. কিমান?"
+    },
+    "options": [
+      {
+        "en": "300",
+        "as": "৩০০"
+      },
+      {
+        "en": "1500",
+        "as": "১৫০০"
+      },
+      {
+        "en": "150",
+        "as": "১৫০"
+      },
+      {
+        "en": "15",
+        "as": "১৫"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The numbers are 30 and 50; LCM(30, 50) = 150.",
+      "as": "সংখ্যা দুটা ৩০ আৰু ৫০; ল.সা.গু.(৩০, ৫০) = ১৫০।"
+    }
+  },
+  {
+    "id": "hcf-lcm-036",
+    "q": {
+      "en": "Two numbers are in the ratio 4:5 and their HCF is 9. What is their LCM?",
+      "as": "দুটা সংখ্যা ৪:৫ অনুপাতত আছে আৰু সিহঁতৰ গ.সা.গু. ৯। সিহঁতৰ ল.সা.গু. কিমান?"
+    },
+    "options": [
+      {
+        "en": "360",
+        "as": "৩৬০"
+      },
+      {
+        "en": "1620",
+        "as": "১৬২০"
+      },
+      {
+        "en": "20",
+        "as": "২০"
+      },
+      {
+        "en": "180",
+        "as": "১৮০"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The numbers are 36 and 45; LCM(36, 45) = 180.",
+      "as": "সংখ্যা দুটা ৩৬ আৰু ৪৫; ল.সা.গু.(৩৬, ৪৫) = ১৮০।"
+    }
+  },
+  {
+    "id": "hcf-lcm-037",
+    "q": {
+      "en": "Two numbers are in the ratio 5:7 and their HCF is 6. What is their LCM?",
+      "as": "দুটা সংখ্যা ৫:৭ অনুপাতত আছে আৰু সিহঁতৰ গ.সা.গু. ৬। সিহঁতৰ ল.সা.গু. কিমান?"
+    },
+    "options": [
+      {
+        "en": "420",
+        "as": "৪২০"
+      },
+      {
+        "en": "1260",
+        "as": "১২৬০"
+      },
+      {
+        "en": "210",
+        "as": "২১০"
+      },
+      {
+        "en": "35",
+        "as": "৩৫"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The numbers are 30 and 42; LCM(30, 42) = 210.",
+      "as": "সংখ্যা দুটা ৩০ আৰু ৪২; ল.সা.গু.(৩০, ৪২) = ২১০।"
+    }
+  },
+  {
+    "id": "hcf-lcm-038",
+    "q": {
+      "en": "Two numbers are in the ratio 5:7 and their HCF is 12. What is their LCM?",
+      "as": "দুটা সংখ্যা ৫:৭ অনুপাতত আছে আৰু সিহঁতৰ গ.সা.গু. ১২। সিহঁতৰ ল.সা.গু. কিমান?"
+    },
+    "options": [
+      {
+        "en": "840",
+        "as": "৮৪০"
+      },
+      {
+        "en": "5040",
+        "as": "৫০৪০"
+      },
+      {
+        "en": "35",
+        "as": "৩৫"
+      },
+      {
+        "en": "420",
+        "as": "৪২০"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The numbers are 60 and 84; LCM(60, 84) = 420.",
+      "as": "সংখ্যা দুটা ৬০ আৰু ৮৪; ল.সা.গু.(৬০, ৮৪) = ৪২০।"
+    }
+  },
+  {
+    "id": "hcf-lcm-039",
+    "q": {
+      "en": "Two numbers are in the ratio 7:9 and their HCF is 4. What is their LCM?",
+      "as": "দুটা সংখ্যা ৭:৯ অনুপাতত আছে আৰু সিহঁতৰ গ.সা.গু. ৪। সিহঁতৰ ল.সা.গু. কিমান?"
+    },
+    "options": [
+      {
+        "en": "252",
+        "as": "২৫২"
+      },
+      {
+        "en": "504",
+        "as": "৫০৪"
+      },
+      {
+        "en": "1008",
+        "as": "১০০৮"
+      },
+      {
+        "en": "63",
+        "as": "৬৩"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The numbers are 28 and 36; LCM(28, 36) = 252.",
+      "as": "সংখ্যা দুটা ২৮ আৰু ৩৬; ল.সা.গু.(২৮, ৩৬) = ২৫২।"
+    }
+  },
+  {
+    "id": "hcf-lcm-040",
+    "q": {
+      "en": "Find the HCF of the fractions 2/3 and 4/9.",
+      "as": "২/৩ আৰু ৪/৯ ভগ্নাংশৰ গ.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "4/3",
+        "as": "৪/৩"
+      },
+      {
+        "en": "2/9",
+        "as": "২/৯"
+      },
+      {
+        "en": "4/9",
+        "as": "৪/৯"
+      },
+      {
+        "en": "2/3",
+        "as": "২/৩"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "HCF of fractions = HCF(numerators) / LCM(denominators) = 2/9.",
+      "as": "ভগ্নাংশৰ গ.সা.গু. = লবসমূহৰ গ.সা.গু. / হৰসমূহৰ ল.সা.গু. = ২/৯ = ২/৯।"
+    }
+  },
+  {
+    "id": "hcf-lcm-041",
+    "q": {
+      "en": "Find the HCF of the fractions 5/6 and 10/21.",
+      "as": "৫/৬ আৰু ১০/২১ ভগ্নাংশৰ গ.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "10/3",
+        "as": "১০/৩"
+      },
+      {
+        "en": "5/21",
+        "as": "৫/২১"
+      },
+      {
+        "en": "5/3",
+        "as": "৫/৩"
+      },
+      {
+        "en": "5/42",
+        "as": "৫/৪২"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "HCF of fractions = HCF(numerators) / LCM(denominators) = 5/42.",
+      "as": "ভগ্নাংশৰ গ.সা.গু. = লবসমূহৰ গ.সা.গু. / হৰসমূহৰ ল.সা.গু. = ৫/৪২ = ৫/৪২।"
+    }
+  },
+  {
+    "id": "hcf-lcm-042",
+    "q": {
+      "en": "Find the HCF of the fractions 8/15 and 12/25.",
+      "as": "৮/১৫ আৰু ১২/২৫ ভগ্নাংশৰ গ.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "4/75",
+        "as": "৪/৭৫"
+      },
+      {
+        "en": "24/5",
+        "as": "২৪/৫"
+      },
+      {
+        "en": "8/75",
+        "as": "৮/৭৫"
+      },
+      {
+        "en": "4/5",
+        "as": "৪/৫"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "HCF of fractions = HCF(numerators) / LCM(denominators) = 4/75.",
+      "as": "ভগ্নাংশৰ গ.সা.গু. = লবসমূহৰ গ.সা.গু. / হৰসমূহৰ ল.সা.গু. = ৪/৭৫ = ৪/৭৫।"
+    }
+  },
+  {
+    "id": "hcf-lcm-043",
+    "q": {
+      "en": "Find the HCF of the fractions 9/14 and 15/28.",
+      "as": "৯/১৪ আৰু ১৫/২৮ ভগ্নাংশৰ গ.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "45/14",
+        "as": "৪৫/১৪"
+      },
+      {
+        "en": "3/28",
+        "as": "৩/২৮"
+      },
+      {
+        "en": "3/14",
+        "as": "৩/১৪"
+      },
+      {
+        "en": "1/2",
+        "as": "১/২"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "HCF of fractions = HCF(numerators) / LCM(denominators) = 3/28.",
+      "as": "ভগ্নাংশৰ গ.সা.গু. = লবসমূহৰ গ.সা.গু. / হৰসমূহৰ ল.সা.গু. = ৩/২৮ = ৩/২৮।"
+    }
+  },
+  {
+    "id": "hcf-lcm-044",
+    "q": {
+      "en": "Find the HCF of the fractions 7/12 and 21/32.",
+      "as": "৭/১২ আৰু ২১/৩২ ভগ্নাংশৰ গ.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "21/4",
+        "as": "২১/৪"
+      },
+      {
+        "en": "7/48",
+        "as": "৭/৪৮"
+      },
+      {
+        "en": "7/96",
+        "as": "৭/৯৬"
+      },
+      {
+        "en": "7/4",
+        "as": "৭/৪"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "HCF of fractions = HCF(numerators) / LCM(denominators) = 7/96.",
+      "as": "ভগ্নাংশৰ গ.সা.গু. = লবসমূহৰ গ.সা.গু. / হৰসমূহৰ ল.সা.গু. = ৭/৯৬ = ৭/৯৬।"
+    }
+  },
+  {
+    "id": "hcf-lcm-045",
+    "q": {
+      "en": "Find the HCF of the fractions 6/7 and 9/14.",
+      "as": "৬/৭ আৰু ৯/১৪ ভগ্নাংশৰ গ.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "18/7",
+        "as": "১৮/৭"
+      },
+      {
+        "en": "3/14",
+        "as": "৩/১৪"
+      },
+      {
+        "en": "3/7",
+        "as": "৩/৭"
+      },
+      {
+        "en": "1/2",
+        "as": "১/২"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "HCF of fractions = HCF(numerators) / LCM(denominators) = 3/14.",
+      "as": "ভগ্নাংশৰ গ.সা.গু. = লবসমূহৰ গ.সা.গু. / হৰসমূহৰ ল.সা.গু. = ৩/১৪ = ৩/১৪।"
+    }
+  },
+  {
+    "id": "hcf-lcm-046",
+    "q": {
+      "en": "What is the least common multiple of the fractions 3/8 and 5/12?",
+      "as": "৩/৮ আৰু ৫/১২ ভগ্নাংশৰ লঘিষ্ঠ সাধাৰণ গুণিতক কিমান?"
+    },
+    "options": [
+      {
+        "en": "1/24",
+        "as": "১/২৪"
+      },
+      {
+        "en": "15/2",
+        "as": "১৫/২"
+      },
+      {
+        "en": "15/4",
+        "as": "১৫/৪"
+      },
+      {
+        "en": "5/8",
+        "as": "৫/৮"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "LCM of fractions = LCM(numerators) / HCF(denominators) = 15/4.",
+      "as": "ভগ্নাংশৰ ল.সা.গু. = লবসমূহৰ ল.সা.গু. / হৰসমূহৰ গ.সা.গু. = ১৫/৪ = ১৫/৪।"
+    }
+  },
+  {
+    "id": "hcf-lcm-047",
+    "q": {
+      "en": "What is the least common multiple of the fractions 3/5 and 5/8?",
+      "as": "৩/৫ আৰু ৫/৮ ভগ্নাংশৰ লঘিষ্ঠ সাধাৰণ গুণিতক কিমান?"
+    },
+    "options": [
+      {
+        "en": "1/40",
+        "as": "১/৪০"
+      },
+      {
+        "en": "30",
+        "as": "৩০"
+      },
+      {
+        "en": "3/8",
+        "as": "৩/৮"
+      },
+      {
+        "en": "15",
+        "as": "১৫"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "LCM of fractions = LCM(numerators) / HCF(denominators) = 15/1 = 15.",
+      "as": "ভগ্নাংশৰ ল.সা.গু. = লবসমূহৰ ল.সা.গু. / হৰসমূহৰ গ.সা.গু. = ১৫/১ = ১৫।"
+    }
+  },
+  {
+    "id": "hcf-lcm-048",
+    "q": {
+      "en": "What is the least common multiple of the fractions 4/9 and 6/15?",
+      "as": "৪/৯ আৰু ৬/১৫ ভগ্নাংশৰ লঘিষ্ঠ সাধাৰণ গুণিতক কিমান?"
+    },
+    "options": [
+      {
+        "en": "4",
+        "as": "৪"
+      },
+      {
+        "en": "2/45",
+        "as": "২/৪৫"
+      },
+      {
+        "en": "8",
+        "as": "৮"
+      },
+      {
+        "en": "4/15",
+        "as": "৪/১৫"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "LCM of fractions = LCM(numerators) / HCF(denominators) = 12/3 = 4.",
+      "as": "ভগ্নাংশৰ ল.সা.গু. = লবসমূহৰ ল.সা.গু. / হৰসমূহৰ গ.সা.গু. = ১২/৩ = ৪।"
+    }
+  },
+  {
+    "id": "hcf-lcm-049",
+    "q": {
+      "en": "What is the least common multiple of the fractions 5/12 and 7/18?",
+      "as": "৫/১২ আৰু ৭/১৮ ভগ্নাংশৰ লঘিষ্ঠ সাধাৰণ গুণিতক কিমান?"
+    },
+    "options": [
+      {
+        "en": "35/6",
+        "as": "৩৫/৬"
+      },
+      {
+        "en": "1/36",
+        "as": "১/৩৬"
+      },
+      {
+        "en": "35/3",
+        "as": "৩৫/৩"
+      },
+      {
+        "en": "35/36",
+        "as": "৩৫/৩৬"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "LCM of fractions = LCM(numerators) / HCF(denominators) = 35/6.",
+      "as": "ভগ্নাংশৰ ল.সা.গু. = লবসমূহৰ ল.সা.গু. / হৰসমূহৰ গ.সা.গু. = ৩৫/৬ = ৩৫/৬।"
+    }
+  },
+  {
+    "id": "hcf-lcm-050",
+    "q": {
+      "en": "What is the least common multiple of the fractions 8/21 and 10/27?",
+      "as": "৮/২১ আৰু ১০/২৭ ভগ্নাংশৰ লঘিষ্ঠ সাধাৰণ গুণিতক কিমান?"
+    },
+    "options": [
+      {
+        "en": "2/189",
+        "as": "২/১৮৯"
+      },
+      {
+        "en": "40/3",
+        "as": "৪০/৩"
+      },
+      {
+        "en": "80/3",
+        "as": "৮০/৩"
+      },
+      {
+        "en": "40/189",
+        "as": "৪০/১৮৯"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "LCM of fractions = LCM(numerators) / HCF(denominators) = 40/3.",
+      "as": "ভগ্নাংশৰ ল.সা.গু. = লবসমূহৰ ল.সা.গু. / হৰসমূহৰ গ.সা.গু. = ৪০/৩ = ৪০/৩।"
+    }
+  },
+  {
+    "id": "hcf-lcm-051",
+    "q": {
+      "en": "What is the least common multiple of the fractions 9/16 and 15/24?",
+      "as": "৯/১৬ আৰু ১৫/২৪ ভগ্নাংশৰ লঘিষ্ঠ সাধাৰণ গুণিতক কিমান?"
+    },
+    "options": [
+      {
+        "en": "1/16",
+        "as": "১/১৬"
+      },
+      {
+        "en": "45/4",
+        "as": "৪৫/৪"
+      },
+      {
+        "en": "45/8",
+        "as": "৪৫/৮"
+      },
+      {
+        "en": "15/16",
+        "as": "১৫/১৬"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "LCM of fractions = LCM(numerators) / HCF(denominators) = 45/8.",
+      "as": "ভগ্নাংশৰ ল.সা.গু. = লবসমূহৰ ল.সা.গু. / হৰসমূহৰ গ.সা.গু. = ৪৫/৮ = ৪৫/৮।"
+    }
+  },
+  {
+    "id": "hcf-lcm-052",
+    "q": {
+      "en": "Find the least number which when divided by 12, 18 and 24 leaves the same remainder 5 in each case.",
+      "as": "আটাইতকৈ সৰু সংখ্যা নিৰ্ণয় কৰা যিটো ১২, ১৮ আৰু ২৪ ৰে ভাগ কৰিলে প্ৰতিটোতে একে ভাগশেষ ৫ থাকে।"
+    },
+    "options": [
+      {
+        "en": "67",
+        "as": "৬৭"
+      },
+      {
+        "en": "72",
+        "as": "৭২"
+      },
+      {
+        "en": "78",
+        "as": "৭৮"
+      },
+      {
+        "en": "77",
+        "as": "৭৭"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Required number = LCM(12, 18, 24) + 5 = 72 + 5 = 77.",
+      "as": "প্ৰয়োজনীয় সংখ্যা = ল.সা.গু.(১২, ১৮, ২৪) + ৫ = ৭২ + ৫ = ৭৭।"
+    }
+  },
+  {
+    "id": "hcf-lcm-053",
+    "q": {
+      "en": "Find the least number which when divided by 15, 20 and 30 leaves the same remainder 7 in each case.",
+      "as": "আটাইতকৈ সৰু সংখ্যা নিৰ্ণয় কৰা যিটো ১৫, ২০ আৰু ৩০ ৰে ভাগ কৰিলে প্ৰতিটোতে একে ভাগশেষ ৭ থাকে।"
+    },
+    "options": [
+      {
+        "en": "53",
+        "as": "৫৩"
+      },
+      {
+        "en": "60",
+        "as": "৬০"
+      },
+      {
+        "en": "67",
+        "as": "৬৭"
+      },
+      {
+        "en": "68",
+        "as": "৬৮"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Required number = LCM(15, 20, 30) + 7 = 60 + 7 = 67.",
+      "as": "প্ৰয়োজনীয় সংখ্যা = ল.সা.গু.(১৫, ২০, ৩০) + ৭ = ৬০ + ৭ = ৬৭।"
+    }
+  },
+  {
+    "id": "hcf-lcm-054",
+    "q": {
+      "en": "Find the least number which when divided by 16, 24 and 36 leaves the same remainder 9 in each case.",
+      "as": "আটাইতকৈ সৰু সংখ্যা নিৰ্ণয় কৰা যিটো ১৬, ২৪ আৰু ৩৬ ৰে ভাগ কৰিলে প্ৰতিটোতে একে ভাগশেষ ৯ থাকে।"
+    },
+    "options": [
+      {
+        "en": "135",
+        "as": "১৩৫"
+      },
+      {
+        "en": "144",
+        "as": "১৪৪"
+      },
+      {
+        "en": "154",
+        "as": "১৫৪"
+      },
+      {
+        "en": "153",
+        "as": "১৫৩"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Required number = LCM(16, 24, 36) + 9 = 144 + 9 = 153.",
+      "as": "প্ৰয়োজনীয় সংখ্যা = ল.সা.গু.(১৬, ২৪, ৩৬) + ৯ = ১৪৪ + ৯ = ১৫৩।"
+    }
+  },
+  {
+    "id": "hcf-lcm-055",
+    "q": {
+      "en": "Find the least number which when divided by 10, 15 and 25 leaves the same remainder 3 in each case.",
+      "as": "আটাইতকৈ সৰু সংখ্যা নিৰ্ণয় কৰা যিটো ১০, ১৫ আৰু ২৫ ৰে ভাগ কৰিলে প্ৰতিটোতে একে ভাগশেষ ৩ থাকে।"
+    },
+    "options": [
+      {
+        "en": "153",
+        "as": "১৫৩"
+      },
+      {
+        "en": "147",
+        "as": "১৪৭"
+      },
+      {
+        "en": "150",
+        "as": "১৫০"
+      },
+      {
+        "en": "154",
+        "as": "১৫৪"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Required number = LCM(10, 15, 25) + 3 = 150 + 3 = 153.",
+      "as": "প্ৰয়োজনীয় সংখ্যা = ল.সা.গু.(১০, ১৫, ২৫) + ৩ = ১৫০ + ৩ = ১৫৩।"
+    }
+  },
+  {
+    "id": "hcf-lcm-056",
+    "q": {
+      "en": "Find the least number which when divided by 21, 28 and 35 leaves the same remainder 11 in each case.",
+      "as": "আটাইতকৈ সৰু সংখ্যা নিৰ্ণয় কৰা যিটো ২১, ২৮ আৰু ৩৫ ৰে ভাগ কৰিলে প্ৰতিটোতে একে ভাগশেষ ১১ থাকে।"
+    },
+    "options": [
+      {
+        "en": "409",
+        "as": "৪০৯"
+      },
+      {
+        "en": "431",
+        "as": "৪৩১"
+      },
+      {
+        "en": "420",
+        "as": "৪২০"
+      },
+      {
+        "en": "432",
+        "as": "৪৩২"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Required number = LCM(21, 28, 35) + 11 = 420 + 11 = 431.",
+      "as": "প্ৰয়োজনীয় সংখ্যা = ল.সা.গু.(২১, ২৮, ৩৫) + ১১ = ৪২০ + ১১ = ৪৩১।"
+    }
+  },
+  {
+    "id": "hcf-lcm-057",
+    "q": {
+      "en": "Find the least number which when divided by 18, 27 and 45 leaves the same remainder 8 in each case.",
+      "as": "আটাইতকৈ সৰু সংখ্যা নিৰ্ণয় কৰা যিটো ১৮, ২৭ আৰু ৪৫ ৰে ভাগ কৰিলে প্ৰতিটোতে একে ভাগশেষ ৮ থাকে।"
+    },
+    "options": [
+      {
+        "en": "262",
+        "as": "২৬২"
+      },
+      {
+        "en": "270",
+        "as": "২৭০"
+      },
+      {
+        "en": "279",
+        "as": "২৭৯"
+      },
+      {
+        "en": "278",
+        "as": "২৭৮"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Required number = LCM(18, 27, 45) + 8 = 270 + 8 = 278.",
+      "as": "প্ৰয়োজনীয় সংখ্যা = ল.সা.গু.(১৮, ২৭, ৪৫) + ৮ = ২৭০ + ৮ = ২৭৮।"
+    }
+  },
+  {
+    "id": "hcf-lcm-058",
+    "q": {
+      "en": "Find the greatest number that divides 76, 116 and 136, leaving the same remainder 6 in each case.",
+      "as": "আটাইতকৈ ডাঙৰ সংখ্যা নিৰ্ণয় কৰা যিটো ৭৬, ১১৬ আৰু ১৩৬ ক ভাগ কৰিলে প্ৰতিটোতে একে ভাগশেষ ৬ থাকে।"
+    },
+    "options": [
+      {
+        "en": "10",
+        "as": "১০"
+      },
+      {
+        "en": "20",
+        "as": "২০"
+      },
+      {
+        "en": "30",
+        "as": "৩০"
+      },
+      {
+        "en": "11",
+        "as": "১১"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Required number = HCF(76-6, 116-6, 136-6) = HCF(70, 110, 130) = 10.",
+      "as": "প্ৰয়োজনীয় সংখ্যা = গ.সা.গু.(৭০, ১১০, ১৩০) = ১০।"
+    }
+  },
+  {
+    "id": "hcf-lcm-059",
+    "q": {
+      "en": "Find the greatest number that divides 80, 116 and 164, leaving the same remainder 8 in each case.",
+      "as": "আটাইতকৈ ডাঙৰ সংখ্যা নিৰ্ণয় কৰা যিটো ৮০, ১১৬ আৰু ১৬৪ ক ভাগ কৰিলে প্ৰতিটোতে একে ভাগশেষ ৮ থাকে।"
+    },
+    "options": [
+      {
+        "en": "24",
+        "as": "২৪"
+      },
+      {
+        "en": "12",
+        "as": "১২"
+      },
+      {
+        "en": "36",
+        "as": "৩৬"
+      },
+      {
+        "en": "13",
+        "as": "১৩"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Required number = HCF(80-8, 116-8, 164-8) = HCF(72, 108, 156) = 12.",
+      "as": "প্ৰয়োজনীয় সংখ্যা = গ.সা.গু.(৭২, ১০৮, ১৫৬) = ১২।"
+    }
+  },
+  {
+    "id": "hcf-lcm-060",
+    "q": {
+      "en": "Find the greatest number that divides 77, 113 and 140, leaving the same remainder 5 in each case.",
+      "as": "আটাইতকৈ ডাঙৰ সংখ্যা নিৰ্ণয় কৰা যিটো ৭৭, ১১৩ আৰু ১৪০ ক ভাগ কৰিলে প্ৰতিটোতে একে ভাগশেষ ৫ থাকে।"
+    },
+    "options": [
+      {
+        "en": "18",
+        "as": "১৮"
+      },
+      {
+        "en": "27",
+        "as": "২৭"
+      },
+      {
+        "en": "9",
+        "as": "৯"
+      },
+      {
+        "en": "10",
+        "as": "১০"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Required number = HCF(77-5, 113-5, 140-5) = HCF(72, 108, 135) = 9.",
+      "as": "প্ৰয়োজনীয় সংখ্যা = গ.সা.গু.(৭২, ১০৮, ১৩৫) = ৯।"
+    }
+  },
+  {
+    "id": "hcf-lcm-061",
+    "q": {
+      "en": "Find the greatest number that divides 99, 129 and 174, leaving the same remainder 9 in each case.",
+      "as": "আটাইতকৈ ডাঙৰ সংখ্যা নিৰ্ণয় কৰা যিটো ৯৯, ১২৯ আৰু ১৭৪ ক ভাগ কৰিলে প্ৰতিটোতে একে ভাগশেষ ৯ থাকে।"
+    },
+    "options": [
+      {
+        "en": "30",
+        "as": "৩০"
+      },
+      {
+        "en": "15",
+        "as": "১৫"
+      },
+      {
+        "en": "45",
+        "as": "৪৫"
+      },
+      {
+        "en": "16",
+        "as": "১৬"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Required number = HCF(99-9, 129-9, 174-9) = HCF(90, 120, 165) = 15.",
+      "as": "প্ৰয়োজনীয় সংখ্যা = গ.সা.গু.(৯০, ১২০, ১৬৫) = ১৫।"
+    }
+  },
+  {
+    "id": "hcf-lcm-062",
+    "q": {
+      "en": "Find the greatest number that divides 74, 116 and 172, leaving the same remainder 4 in each case.",
+      "as": "আটাইতকৈ ডাঙৰ সংখ্যা নিৰ্ণয় কৰা যিটো ৭৪, ১১৬ আৰু ১৭২ ক ভাগ কৰিলে প্ৰতিটোতে একে ভাগশেষ ৪ থাকে।"
+    },
+    "options": [
+      {
+        "en": "28",
+        "as": "২৮"
+      },
+      {
+        "en": "42",
+        "as": "৪২"
+      },
+      {
+        "en": "14",
+        "as": "১৪"
+      },
+      {
+        "en": "15",
+        "as": "১৫"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Required number = HCF(74-4, 116-4, 172-4) = HCF(70, 112, 168) = 14.",
+      "as": "প্ৰয়োজনীয় সংখ্যা = গ.সা.গু.(৭০, ১১২, ১৬৮) = ১৪।"
+    }
+  },
+  {
+    "id": "hcf-lcm-063",
+    "q": {
+      "en": "Find the least number which when divided by 16, 24 and 36 leaves remainders 11, 19 and 31 respectively.",
+      "as": "আটাইতকৈ সৰু সংখ্যা নিৰ্ণয় কৰা যিটো ১৬, ২৪ আৰু ৩৬ ৰে ভাগ কৰিলে ক্ৰমে ১১, ১৯ আৰু ৩১ ভাগশেষ থাকে।"
+    },
+    "options": [
+      {
+        "en": "149",
+        "as": "১৪৯"
+      },
+      {
+        "en": "144",
+        "as": "১৪৪"
+      },
+      {
+        "en": "140",
+        "as": "১৪০"
+      },
+      {
+        "en": "139",
+        "as": "১৩৯"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Here 16-11 = 24-19 = 36-31 = 5, so the number is LCM(16, 24, 36) - 5 = 144 - 5 = 139.",
+      "as": "ইয়াত ১৬-১১ = ২৪-১৯ = ৩৬-৩১ = ৫, সেয়ে সংখ্যাটো = ল.সা.গু. - ৫ = ১৩৯।"
+    }
+  },
+  {
+    "id": "hcf-lcm-064",
+    "q": {
+      "en": "Find the least number which when divided by 12, 20 and 30 leaves remainders 5, 13 and 23 respectively.",
+      "as": "আটাইতকৈ সৰু সংখ্যা নিৰ্ণয় কৰা যিটো ১২, ২০ আৰু ৩০ ৰে ভাগ কৰিলে ক্ৰমে ৫, ১৩ আৰু ২৩ ভাগশেষ থাকে।"
+    },
+    "options": [
+      {
+        "en": "53",
+        "as": "৫৩"
+      },
+      {
+        "en": "67",
+        "as": "৬৭"
+      },
+      {
+        "en": "60",
+        "as": "৬০"
+      },
+      {
+        "en": "54",
+        "as": "৫৪"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Here 12-5 = 20-13 = 30-23 = 7, so the number is LCM(12, 20, 30) - 7 = 60 - 7 = 53.",
+      "as": "ইয়াত ১২-৫ = ২০-১৩ = ৩০-২৩ = ৭, সেয়ে সংখ্যাটো = ল.সা.গু. - ৭ = ৫৩।"
+    }
+  },
+  {
+    "id": "hcf-lcm-065",
+    "q": {
+      "en": "Find the least number which when divided by 15, 25 and 40 leaves remainders 11, 21 and 36 respectively.",
+      "as": "আটাইতকৈ সৰু সংখ্যা নিৰ্ণয় কৰা যিটো ১৫, ২৫ আৰু ৪০ ৰে ভাগ কৰিলে ক্ৰমে ১১, ২১ আৰু ৩৬ ভাগশেষ থাকে।"
+    },
+    "options": [
+      {
+        "en": "596",
+        "as": "৫৯৬"
+      },
+      {
+        "en": "604",
+        "as": "৬০৪"
+      },
+      {
+        "en": "600",
+        "as": "৬০০"
+      },
+      {
+        "en": "597",
+        "as": "৫৯৭"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Here 15-11 = 25-21 = 40-36 = 4, so the number is LCM(15, 25, 40) - 4 = 600 - 4 = 596.",
+      "as": "ইয়াত ১৫-১১ = ২৫-২১ = ৪০-৩৬ = ৪, সেয়ে সংখ্যাটো = ল.সা.গু. - ৪ = ৫৯৬।"
+    }
+  },
+  {
+    "id": "hcf-lcm-066",
+    "q": {
+      "en": "Find the least number which when divided by 18, 30 and 45 leaves remainders 10, 22 and 37 respectively.",
+      "as": "আটাইতকৈ সৰু সংখ্যা নিৰ্ণয় কৰা যিটো ১৮, ৩০ আৰু ৪৫ ৰে ভাগ কৰিলে ক্ৰমে ১০, ২২ আৰু ৩৭ ভাগশেষ থাকে।"
+    },
+    "options": [
+      {
+        "en": "98",
+        "as": "৯৮"
+      },
+      {
+        "en": "82",
+        "as": "৮২"
+      },
+      {
+        "en": "90",
+        "as": "৯০"
+      },
+      {
+        "en": "83",
+        "as": "৮৩"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Here 18-10 = 30-22 = 45-37 = 8, so the number is LCM(18, 30, 45) - 8 = 90 - 8 = 82.",
+      "as": "ইয়াত ১৮-১০ = ৩০-২২ = ৪৫-৩৭ = ৮, সেয়ে সংখ্যাটো = ল.সা.গু. - ৮ = ৮২।"
+    }
+  },
+  {
+    "id": "hcf-lcm-067",
+    "q": {
+      "en": "Find the least number which when divided by 21, 35 and 56 leaves remainders 10, 24 and 45 respectively.",
+      "as": "আটাইতকৈ সৰু সংখ্যা নিৰ্ণয় কৰা যিটো ২১, ৩৫ আৰু ৫৬ ৰে ভাগ কৰিলে ক্ৰমে ১০, ২৪ আৰু ৪৫ ভাগশেষ থাকে।"
+    },
+    "options": [
+      {
+        "en": "851",
+        "as": "৮৫১"
+      },
+      {
+        "en": "840",
+        "as": "৮৪০"
+      },
+      {
+        "en": "829",
+        "as": "৮২৯"
+      },
+      {
+        "en": "830",
+        "as": "৮৩০"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Here 21-10 = 35-24 = 56-45 = 11, so the number is LCM(21, 35, 56) - 11 = 840 - 11 = 829.",
+      "as": "ইয়াত ২১-১০ = ৩৫-২৪ = ৫৬-৪৫ = ১১, সেয়ে সংখ্যাটো = ল.সা.গু. - ১১ = ৮২৯।"
+    }
+  },
+  {
+    "id": "hcf-lcm-068",
+    "q": {
+      "en": "Find the least number which when divided by 24, 40 and 60 leaves remainders 15, 31 and 51 respectively.",
+      "as": "আটাইতকৈ সৰু সংখ্যা নিৰ্ণয় কৰা যিটো ২৪, ৪০ আৰু ৬০ ৰে ভাগ কৰিলে ক্ৰমে ১৫, ৩১ আৰু ৫১ ভাগশেষ থাকে।"
+    },
+    "options": [
+      {
+        "en": "129",
+        "as": "১২৯"
+      },
+      {
+        "en": "120",
+        "as": "১২০"
+      },
+      {
+        "en": "112",
+        "as": "১১২"
+      },
+      {
+        "en": "111",
+        "as": "১১১"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Here 24-15 = 40-31 = 60-51 = 9, so the number is LCM(24, 40, 60) - 9 = 120 - 9 = 111.",
+      "as": "ইয়াত ২৪-১৫ = ৪০-৩১ = ৬০-৫১ = ৯, সেয়ে সংখ্যাটো = ল.সা.গু. - ৯ = ১১১।"
+    }
+  },
+  {
+    "id": "hcf-lcm-069",
+    "q": {
+      "en": "What is the largest number that divides 78, 117 and 156 with no remainder?",
+      "as": "আটাইতকৈ ডাঙৰ কোনটো সংখ্যাই ৭৮, ১১৭ আৰু ১৫৬ ক ভাগশেষ নোহোৱাকৈ ভাগ কৰে?"
+    },
+    "options": [
+      {
+        "en": "78",
+        "as": "৭৮"
+      },
+      {
+        "en": "117",
+        "as": "১১৭"
+      },
+      {
+        "en": "39",
+        "as": "৩৯"
+      },
+      {
+        "en": "40",
+        "as": "৪০"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Required number = HCF(78, 117, 156) = 39.",
+      "as": "প্ৰয়োজনীয় সংখ্যা = গ.সা.গু.(৭৮, ১১৭, ১৫৬) = ৩৯।"
+    }
+  },
+  {
+    "id": "hcf-lcm-070",
+    "q": {
+      "en": "What is the largest number that divides 88, 132 and 220 with no remainder?",
+      "as": "আটাইতকৈ ডাঙৰ কোনটো সংখ্যাই ৮৮, ১৩২ আৰু ২২০ ক ভাগশেষ নোহোৱাকৈ ভাগ কৰে?"
+    },
+    "options": [
+      {
+        "en": "88",
+        "as": "৮৮"
+      },
+      {
+        "en": "132",
+        "as": "১৩২"
+      },
+      {
+        "en": "45",
+        "as": "৪৫"
+      },
+      {
+        "en": "44",
+        "as": "৪৪"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Required number = HCF(88, 132, 220) = 44.",
+      "as": "প্ৰয়োজনীয় সংখ্যা = গ.সা.গু.(৮৮, ১৩২, ২২০) = ৪৪।"
+    }
+  },
+  {
+    "id": "hcf-lcm-071",
+    "q": {
+      "en": "What is the largest number that divides 98, 147 and 196 with no remainder?",
+      "as": "আটাইতকৈ ডাঙৰ কোনটো সংখ্যাই ৯৮, ১৪৭ আৰু ১৯৬ ক ভাগশেষ নোহোৱাকৈ ভাগ কৰে?"
+    },
+    "options": [
+      {
+        "en": "49",
+        "as": "৪৯"
+      },
+      {
+        "en": "98",
+        "as": "৯৮"
+      },
+      {
+        "en": "147",
+        "as": "১৪৭"
+      },
+      {
+        "en": "50",
+        "as": "৫০"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Required number = HCF(98, 147, 196) = 49.",
+      "as": "প্ৰয়োজনীয় সংখ্যা = গ.সা.গু.(৯৮, ১৪৭, ১৯৬) = ৪৯।"
+    }
+  },
+  {
+    "id": "hcf-lcm-072",
+    "q": {
+      "en": "What is the largest number that divides 110, 165 and 275 with no remainder?",
+      "as": "আটাইতকৈ ডাঙৰ কোনটো সংখ্যাই ১১০, ১৬৫ আৰু ২৭৫ ক ভাগশেষ নোহোৱাকৈ ভাগ কৰে?"
+    },
+    "options": [
+      {
+        "en": "110",
+        "as": "১১০"
+      },
+      {
+        "en": "55",
+        "as": "৫৫"
+      },
+      {
+        "en": "165",
+        "as": "১৬৫"
+      },
+      {
+        "en": "56",
+        "as": "৫৬"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Required number = HCF(110, 165, 275) = 55.",
+      "as": "প্ৰয়োজনীয় সংখ্যা = গ.সা.গু.(১১০, ১৬৫, ২৭৫) = ৫৫।"
+    }
+  },
+  {
+    "id": "hcf-lcm-073",
+    "q": {
+      "en": "What is the largest number that divides 126, 168 and 210 with no remainder?",
+      "as": "আটাইতকৈ ডাঙৰ কোনটো সংখ্যাই ১২৬, ১৬৮ আৰু ২১০ ক ভাগশেষ নোহোৱাকৈ ভাগ কৰে?"
+    },
+    "options": [
+      {
+        "en": "84",
+        "as": "৮৪"
+      },
+      {
+        "en": "126",
+        "as": "১২৬"
+      },
+      {
+        "en": "43",
+        "as": "৪৩"
+      },
+      {
+        "en": "42",
+        "as": "৪২"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Required number = HCF(126, 168, 210) = 42.",
+      "as": "প্ৰয়োজনীয় সংখ্যা = গ.সা.গু.(১২৬, ১৬৮, ২১০) = ৪২।"
+    }
+  },
+  {
+    "id": "hcf-lcm-074",
+    "q": {
+      "en": "Three bells ring at intervals of 8, 12 and 18 minutes. If they ring together at 9:00 a.m., at what time will they next ring together?",
+      "as": "তিনিটা ঘণ্টাই ৮, ১২ আৰু ১৮ মিনিটৰ বিৰতিৰে বাজে। যদি ৯:০০ বজাত একেলগে বাজে, তেন্তে পুনৰ কেতিয়া একেলগে বাজিব?"
+    },
+    "options": [
+      {
+        "en": "10:12 a.m.",
+        "as": "১০:১২ a.m."
+      },
+      {
+        "en": "10:20 a.m.",
+        "as": "১০:২০ a.m."
+      },
+      {
+        "en": "10:24 a.m.",
+        "as": "১০:২৪ a.m."
+      },
+      {
+        "en": "10:30 a.m.",
+        "as": "১০:৩০ a.m."
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "They meet after LCM(8, 12, 18) = 72 minutes, i.e. 1 h 12 min later; the next time is 10:12 a.m..",
+      "as": "তেওঁলোক ল.সা.গু.(৮, ১২, ১৮) = ৭২ মিনিটৰ পিছত একেলগে বাজিব, অৰ্থাৎ ১ ঘণ্টা ১২ মিনিটৰ পিছত; পৰৱৰ্তী সময় ১০:১২ a.m.।"
+    }
+  },
+  {
+    "id": "hcf-lcm-075",
+    "q": {
+      "en": "Three bells ring at intervals of 10, 15 and 20 minutes. If they ring together at 9:00 a.m., at what time will they next ring together?",
+      "as": "তিনিটা ঘণ্টাই ১০, ১৫ আৰু ২০ মিনিটৰ বিৰতিৰে বাজে। যদি ৯:০০ বজাত একেলগে বাজে, তেন্তে পুনৰ কেতিয়া একেলগে বাজিব?"
+    },
+    "options": [
+      {
+        "en": "10:10 a.m.",
+        "as": "১০:১০ a.m."
+      },
+      {
+        "en": "10:00 a.m.",
+        "as": "১০:০০ a.m."
+      },
+      {
+        "en": "10:15 a.m.",
+        "as": "১০:১৫ a.m."
+      },
+      {
+        "en": "10:20 a.m.",
+        "as": "১০:২০ a.m."
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "They meet after LCM(10, 15, 20) = 60 minutes, i.e. 1 h 0 min later; the next time is 10:00 a.m..",
+      "as": "তেওঁলোক ল.সা.গু.(১০, ১৫, ২০) = ৬০ মিনিটৰ পিছত একেলগে বাজিব, অৰ্থাৎ ১ ঘণ্টা ০ মিনিটৰ পিছত; পৰৱৰ্তী সময় ১০:০০ a.m.।"
+    }
+  },
+  {
+    "id": "hcf-lcm-076",
+    "q": {
+      "en": "Three bells ring at intervals of 12, 16 and 24 minutes. If they ring together at 9:00 a.m., at what time will they next ring together?",
+      "as": "তিনিটা ঘণ্টাই ১২, ১৬ আৰু ২৪ মিনিটৰ বিৰতিৰে বাজে। যদি ৯:০০ বজাত একেলগে বাজে, তেন্তে পুনৰ কেতিয়া একেলগে বাজিব?"
+    },
+    "options": [
+      {
+        "en": "10:00 a.m.",
+        "as": "১০:০০ a.m."
+      },
+      {
+        "en": "10:04 a.m.",
+        "as": "১০:০৪ a.m."
+      },
+      {
+        "en": "9:48 a.m.",
+        "as": "৯:৪৮ a.m."
+      },
+      {
+        "en": "10:12 a.m.",
+        "as": "১০:১২ a.m."
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "They meet after LCM(12, 16, 24) = 48 minutes, i.e. 0 h 48 min later; the next time is 9:48 a.m..",
+      "as": "তেওঁলোক ল.সা.গু.(১২, ১৬, ২৪) = ৪৮ মিনিটৰ পিছত একেলগে বাজিব, অৰ্থাৎ ০ ঘণ্টা ৪৮ মিনিটৰ পিছত; পৰৱৰ্তী সময় ৯:৪৮ a.m.।"
+    }
+  },
+  {
+    "id": "hcf-lcm-077",
+    "q": {
+      "en": "Three bells ring at intervals of 9, 15 and 25 minutes. If they ring together at 9:00 a.m., at what time will they next ring together?",
+      "as": "তিনিটা ঘণ্টাই ৯, ১৫ আৰু ২৫ মিনিটৰ বিৰতিৰে বাজে। যদি ৯:০০ বজাত একেলগে বাজে, তেন্তে পুনৰ কেতিয়া একেলগে বাজিব?"
+    },
+    "options": [
+      {
+        "en": "12:54 a.m.",
+        "as": "১২:৫৪ a.m."
+      },
+      {
+        "en": "12:45 a.m.",
+        "as": "১২:৪৫ a.m."
+      },
+      {
+        "en": "13:00 a.m.",
+        "as": "১৩:০০ a.m."
+      },
+      {
+        "en": "13:10 a.m.",
+        "as": "১৩:১০ a.m."
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "They meet after LCM(9, 15, 25) = 225 minutes, i.e. 3 h 45 min later; the next time is 12:45 a.m..",
+      "as": "তেওঁলোক ল.সা.গু.(৯, ১৫, ২৫) = ২২৫ মিনিটৰ পিছত একেলগে বাজিব, অৰ্থাৎ ৩ ঘণ্টা ৪৫ মিনিটৰ পিছত; পৰৱৰ্তী সময় ১২:৪৫ a.m.।"
+    }
+  },
+  {
+    "id": "hcf-lcm-078",
+    "q": {
+      "en": "Three bells ring at intervals of 14, 21 and 35 minutes. If they ring together at 9:00 a.m., at what time will they next ring together?",
+      "as": "তিনিটা ঘণ্টাই ১৪, ২১ আৰু ৩৫ মিনিটৰ বিৰতিৰে বাজে। যদি ৯:০০ বজাত একেলগে বাজে, তেন্তে পুনৰ কেতিয়া একেলগে বাজিব?"
+    },
+    "options": [
+      {
+        "en": "12:44 a.m.",
+        "as": "১২:৪৪ a.m."
+      },
+      {
+        "en": "12:51 a.m.",
+        "as": "১২:৫১ a.m."
+      },
+      {
+        "en": "12:30 a.m.",
+        "as": "১২:৩০ a.m."
+      },
+      {
+        "en": "13:05 a.m.",
+        "as": "১৩:০৫ a.m."
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "They meet after LCM(14, 21, 35) = 210 minutes, i.e. 3 h 30 min later; the next time is 12:30 a.m..",
+      "as": "তেওঁলোক ল.সা.গু.(১৪, ২১, ৩৫) = ২১০ মিনিটৰ পিছত একেলগে বাজিব, অৰ্থাৎ ৩ ঘণ্টা ৩০ মিনিটৰ পিছত; পৰৱৰ্তী সময় ১২:৩০ a.m.।"
+    }
+  },
+  {
+    "id": "hcf-lcm-079",
+    "q": {
+      "en": "Three bells ring at intervals of 20, 24 and 30 minutes. If they ring together at 9:00 a.m., at what time will they next ring together?",
+      "as": "তিনিটা ঘণ্টাই ২০, ২৪ আৰু ৩০ মিনিটৰ বিৰতিৰে বাজে। যদি ৯:০০ বজাত একেলগে বাজে, তেন্তে পুনৰ কেতিয়া একেলগে বাজিব?"
+    },
+    "options": [
+      {
+        "en": "11:20 a.m.",
+        "as": "১১:২০ a.m."
+      },
+      {
+        "en": "11:24 a.m.",
+        "as": "১১:২৪ a.m."
+      },
+      {
+        "en": "11:30 a.m.",
+        "as": "১১:৩০ a.m."
+      },
+      {
+        "en": "11:00 a.m.",
+        "as": "১১:০০ a.m."
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "They meet after LCM(20, 24, 30) = 120 minutes, i.e. 2 h 0 min later; the next time is 11:00 a.m..",
+      "as": "তেওঁলোক ল.সা.গু.(২০, ২৪, ৩০) = ১২০ মিনিটৰ পিছত একেলগে বাজিব, অৰ্থাৎ ২ ঘণ্টা ০ মিনিটৰ পিছত; পৰৱৰ্তী সময় ১১:০০ a.m.।"
+    }
+  },
+  {
+    "id": "hcf-lcm-080",
+    "q": {
+      "en": "Three ribbons of length 42 cm, 56 cm and 70 cm are cut into equal pieces of the greatest possible length. What is the length of each piece?",
+      "as": "৪২ ছে.মি., ৫৬ ছে.মি. আৰু ৭০ ছে.মি. দীঘল তিনিখন ৰিবনক সৰ্বাধিক দীঘল সমান টুকুৰাত কাটিব লাগে। প্ৰতিটো টুকুৰাৰ দীঘ কিমান?"
+    },
+    "options": [
+      {
+        "en": "14 cm",
+        "as": "১৪ cm"
+      },
+      {
+        "en": "28 cm",
+        "as": "২৮ cm"
+      },
+      {
+        "en": "16 cm",
+        "as": "১৬ cm"
+      },
+      {
+        "en": "840 cm",
+        "as": "৮৪০ cm"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The greatest equal length is HCF(42, 56, 70) = 14 cm.",
+      "as": "সৰ্বাধিক সমান দীঘ = গ.সা.গু.(৪২, ৫৬, ৭০) = ১৪ cm।"
+    }
+  },
+  {
+    "id": "hcf-lcm-081",
+    "q": {
+      "en": "Three ribbons of length 36 cm, 60 cm and 84 cm are cut into equal pieces of the greatest possible length. What is the length of each piece?",
+      "as": "৩৬ ছে.মি., ৬০ ছে.মি. আৰু ৮৪ ছে.মি. দীঘল তিনিখন ৰিবনক সৰ্বাধিক দীঘল সমান টুকুৰাত কাটিব লাগে। প্ৰতিটো টুকুৰাৰ দীঘ কিমান?"
+    },
+    "options": [
+      {
+        "en": "12 cm",
+        "as": "১২ cm"
+      },
+      {
+        "en": "24 cm",
+        "as": "২৪ cm"
+      },
+      {
+        "en": "14 cm",
+        "as": "১৪ cm"
+      },
+      {
+        "en": "1260 cm",
+        "as": "১২৬০ cm"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The greatest equal length is HCF(36, 60, 84) = 12 cm.",
+      "as": "সৰ্বাধিক সমান দীঘ = গ.সা.গু.(৩৬, ৬০, ৮৪) = ১২ cm।"
+    }
+  },
+  {
+    "id": "hcf-lcm-082",
+    "q": {
+      "en": "Three ribbons of length 45 cm, 75 cm and 105 cm are cut into equal pieces of the greatest possible length. What is the length of each piece?",
+      "as": "৪৫ ছে.মি., ৭৫ ছে.মি. আৰু ১০৫ ছে.মি. দীঘল তিনিখন ৰিবনক সৰ্বাধিক দীঘল সমান টুকুৰাত কাটিব লাগে। প্ৰতিটো টুকুৰাৰ দীঘ কিমান?"
+    },
+    "options": [
+      {
+        "en": "30 cm",
+        "as": "৩০ cm"
+      },
+      {
+        "en": "15 cm",
+        "as": "১৫ cm"
+      },
+      {
+        "en": "17 cm",
+        "as": "১৭ cm"
+      },
+      {
+        "en": "1575 cm",
+        "as": "১৫৭৫ cm"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The greatest equal length is HCF(45, 75, 105) = 15 cm.",
+      "as": "সৰ্বাধিক সমান দীঘ = গ.সা.গু.(৪৫, ৭৫, ১০৫) = ১৫ cm।"
+    }
+  },
+  {
+    "id": "hcf-lcm-083",
+    "q": {
+      "en": "Three ribbons of length 48 cm, 64 cm and 96 cm are cut into equal pieces of the greatest possible length. What is the length of each piece?",
+      "as": "৪৮ ছে.মি., ৬৪ ছে.মি. আৰু ৯৬ ছে.মি. দীঘল তিনিখন ৰিবনক সৰ্বাধিক দীঘল সমান টুকুৰাত কাটিব লাগে। প্ৰতিটো টুকুৰাৰ দীঘ কিমান?"
+    },
+    "options": [
+      {
+        "en": "32 cm",
+        "as": "৩২ cm"
+      },
+      {
+        "en": "18 cm",
+        "as": "১৮ cm"
+      },
+      {
+        "en": "16 cm",
+        "as": "১৬ cm"
+      },
+      {
+        "en": "192 cm",
+        "as": "১৯২ cm"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The greatest equal length is HCF(48, 64, 96) = 16 cm.",
+      "as": "সৰ্বাধিক সমান দীঘ = গ.সা.গু.(৪৮, ৬৪, ৯৬) = ১৬ cm।"
+    }
+  },
+  {
+    "id": "hcf-lcm-084",
+    "q": {
+      "en": "Three ribbons of length 54 cm, 72 cm and 90 cm are cut into equal pieces of the greatest possible length. What is the length of each piece?",
+      "as": "৫৪ ছে.মি., ৭২ ছে.মি. আৰু ৯০ ছে.মি. দীঘল তিনিখন ৰিবনক সৰ্বাধিক দীঘল সমান টুকুৰাত কাটিব লাগে। প্ৰতিটো টুকুৰাৰ দীঘ কিমান?"
+    },
+    "options": [
+      {
+        "en": "36 cm",
+        "as": "৩৬ cm"
+      },
+      {
+        "en": "20 cm",
+        "as": "২০ cm"
+      },
+      {
+        "en": "1080 cm",
+        "as": "১০৮০ cm"
+      },
+      {
+        "en": "18 cm",
+        "as": "১৮ cm"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The greatest equal length is HCF(54, 72, 90) = 18 cm.",
+      "as": "সৰ্বাধিক সমান দীঘ = গ.সা.গু.(৫৪, ৭২, ৯০) = ১৮ cm।"
+    }
+  },
+  {
+    "id": "hcf-lcm-085",
+    "q": {
+      "en": "Three ribbons of length 60 cm, 90 cm and 150 cm are cut into equal pieces of the greatest possible length. What is the length of each piece?",
+      "as": "৬০ ছে.মি., ৯০ ছে.মি. আৰু ১৫০ ছে.মি. দীঘল তিনিখন ৰিবনক সৰ্বাধিক দীঘল সমান টুকুৰাত কাটিব লাগে। প্ৰতিটো টুকুৰাৰ দীঘ কিমান?"
+    },
+    "options": [
+      {
+        "en": "60 cm",
+        "as": "৬০ cm"
+      },
+      {
+        "en": "32 cm",
+        "as": "৩২ cm"
+      },
+      {
+        "en": "30 cm",
+        "as": "৩০ cm"
+      },
+      {
+        "en": "900 cm",
+        "as": "৯০০ cm"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The greatest equal length is HCF(60, 90, 150) = 30 cm.",
+      "as": "সৰ্বাধিক সমান দীঘ = গ.সা.গু.(৬০, ৯০, ১৫০) = ৩০ cm।"
+    }
+  },
+  {
+    "id": "hcf-lcm-086",
+    "q": {
+      "en": "Find the least perfect square that is exactly divisible by both 8 and 12.",
+      "as": "আটাইতকৈ সৰু পূৰ্ণবৰ্গ নিৰ্ণয় কৰা যিটো ৮ আৰু ১২ দুয়োটাই সম্পূৰ্ণৰূপে ভাগ কৰে।"
+    },
+    "options": [
+      {
+        "en": "24",
+        "as": "২৪"
+      },
+      {
+        "en": "576",
+        "as": "৫৭৬"
+      },
+      {
+        "en": "48",
+        "as": "৪৮"
+      },
+      {
+        "en": "144",
+        "as": "১৪৪"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "LCM(8, 12) = 24; multiply by the missing primes so every exponent becomes even, giving 144.",
+      "as": "ল.সা.গু.(৮, ১২) = ২৪; প্ৰতিটো ঘাত যুগ্ম কৰিবলৈ বাকী থকা মৌলিকৰে গুণিলে ১৪৪ পোৱা যায়।"
+    }
+  },
+  {
+    "id": "hcf-lcm-087",
+    "q": {
+      "en": "Find the least perfect square that is exactly divisible by both 18 and 24.",
+      "as": "আটাইতকৈ সৰু পূৰ্ণবৰ্গ নিৰ্ণয় কৰা যিটো ১৮ আৰু ২৪ দুয়োটাই সম্পূৰ্ণৰূপে ভাগ কৰে।"
+    },
+    "options": [
+      {
+        "en": "144",
+        "as": "১৪৪"
+      },
+      {
+        "en": "72",
+        "as": "৭২"
+      },
+      {
+        "en": "576",
+        "as": "৫৭৬"
+      },
+      {
+        "en": "216",
+        "as": "২১৬"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "LCM(18, 24) = 72; multiply by the missing primes so every exponent becomes even, giving 144.",
+      "as": "ল.সা.গু.(১৮, ২৪) = ৭২; প্ৰতিটো ঘাত যুগ্ম কৰিবলৈ বাকী থকা মৌলিকৰে গুণিলে ১৪৪ পোৱা যায়।"
+    }
+  },
+  {
+    "id": "hcf-lcm-088",
+    "q": {
+      "en": "Find the least perfect square that is exactly divisible by both 20 and 45.",
+      "as": "আটাইতকৈ সৰু পূৰ্ণবৰ্গ নিৰ্ণয় কৰা যিটো ২০ আৰু ৪৫ দুয়োটাই সম্পূৰ্ণৰূপে ভাগ কৰে।"
+    },
+    "options": [
+      {
+        "en": "180",
+        "as": "১৮০"
+      },
+      {
+        "en": "900",
+        "as": "৯০০"
+      },
+      {
+        "en": "3600",
+        "as": "৩৬০০"
+      },
+      {
+        "en": "360",
+        "as": "৩৬০"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "LCM(20, 45) = 180; multiply by the missing primes so every exponent becomes even, giving 900.",
+      "as": "ল.সা.গু.(২০, ৪৫) = ১৮০; প্ৰতিটো ঘাত যুগ্ম কৰিবলৈ বাকী থকা মৌলিকৰে গুণিলে ৯০০ পোৱা যায়।"
+    }
+  },
+  {
+    "id": "hcf-lcm-089",
+    "q": {
+      "en": "Find the least perfect square that is exactly divisible by both 28 and 63.",
+      "as": "আটাইতকৈ সৰু পূৰ্ণবৰ্গ নিৰ্ণয় কৰা যিটো ২৮ আৰু ৬৩ দুয়োটাই সম্পূৰ্ণৰূপে ভাগ কৰে।"
+    },
+    "options": [
+      {
+        "en": "252",
+        "as": "২৫২"
+      },
+      {
+        "en": "7056",
+        "as": "৭০৫৬"
+      },
+      {
+        "en": "504",
+        "as": "৫০৪"
+      },
+      {
+        "en": "1764",
+        "as": "১৭৬৪"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "LCM(28, 63) = 252; multiply by the missing primes so every exponent becomes even, giving 1764.",
+      "as": "ল.সা.গু.(২৮, ৬৩) = ২৫২; প্ৰতিটো ঘাত যুগ্ম কৰিবলৈ বাকী থকা মৌলিকৰে গুণিলে ১৭৬৪ পোৱা যায়।"
+    }
+  },
+  {
+    "id": "hcf-lcm-090",
+    "q": {
+      "en": "Find the least perfect square that is exactly divisible by both 50 and 75.",
+      "as": "আটাইতকৈ সৰু পূৰ্ণবৰ্গ নিৰ্ণয় কৰা যিটো ৫০ আৰু ৭৫ দুয়োটাই সম্পূৰ্ণৰূপে ভাগ কৰে।"
+    },
+    "options": [
+      {
+        "en": "900",
+        "as": "৯০০"
+      },
+      {
+        "en": "150",
+        "as": "১৫০"
+      },
+      {
+        "en": "3600",
+        "as": "৩৬০০"
+      },
+      {
+        "en": "300",
+        "as": "৩০০"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "LCM(50, 75) = 150; multiply by the missing primes so every exponent becomes even, giving 900.",
+      "as": "ল.সা.গু.(৫০, ৭৫) = ১৫০; প্ৰতিটো ঘাত যুগ্ম কৰিবলৈ বাকী থকা মৌলিকৰে গুণিলে ৯০০ পোৱা যায়।"
+    }
+  },
+  {
+    "id": "hcf-lcm-091",
+    "q": {
+      "en": "What is the least number that must be added to 1000 so that the sum is exactly divisible by both 12 and 18?",
+      "as": "১০০০ ৰ লগত আটাইতকৈ সৰু কোনটো সংখ্যা যোগ কৰিলে যোগফল ১২ আৰু ১৮ দুয়োটাই সম্পূৰ্ণৰূপে বিভাজ্য হ'ব?"
+    },
+    "options": [
+      {
+        "en": "28",
+        "as": "২৮"
+      },
+      {
+        "en": "8",
+        "as": "৮"
+      },
+      {
+        "en": "44",
+        "as": "৪৪"
+      },
+      {
+        "en": "9",
+        "as": "৯"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "LCM(12, 18) = 36; 1000 divided by 36 leaves 28, so add 36 - 28 = 8.",
+      "as": "ল.সা.গু.(১২, ১৮) = ৩৬; ১০০০ ক ৩৬ ৰে ভাগ কৰিলে ২৮ ভাগশেষ থাকে, সেয়ে ৮ যোগ কৰিব লাগে।"
+    }
+  },
+  {
+    "id": "hcf-lcm-092",
+    "q": {
+      "en": "What is the least number that must be added to 2000 so that the sum is exactly divisible by both 15 and 20?",
+      "as": "২০০০ ৰ লগত আটাইতকৈ সৰু কোনটো সংখ্যা যোগ কৰিলে যোগফল ১৫ আৰু ২০ দুয়োটাই সম্পূৰ্ণৰূপে বিভাজ্য হ'ব?"
+    },
+    "options": [
+      {
+        "en": "20",
+        "as": "২০"
+      },
+      {
+        "en": "100",
+        "as": "১০০"
+      },
+      {
+        "en": "40",
+        "as": "৪০"
+      },
+      {
+        "en": "41",
+        "as": "৪১"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "LCM(15, 20) = 60; 2000 divided by 60 leaves 20, so add 60 - 20 = 40.",
+      "as": "ল.সা.গু.(১৫, ২০) = ৬০; ২০০০ ক ৬০ ৰে ভাগ কৰিলে ২০ ভাগশেষ থাকে, সেয়ে ৪০ যোগ কৰিব লাগে।"
+    }
+  },
+  {
+    "id": "hcf-lcm-093",
+    "q": {
+      "en": "What is the least number that must be added to 1500 so that the sum is exactly divisible by both 16 and 24?",
+      "as": "১৫০০ ৰ লগত আটাইতকৈ সৰু কোনটো সংখ্যা যোগ কৰিলে যোগফল ১৬ আৰু ২৪ দুয়োটাই সম্পূৰ্ণৰূপে বিভাজ্য হ'ব?"
+    },
+    "options": [
+      {
+        "en": "12",
+        "as": "১২"
+      },
+      {
+        "en": "36",
+        "as": "৩৬"
+      },
+      {
+        "en": "84",
+        "as": "৮৪"
+      },
+      {
+        "en": "37",
+        "as": "৩৭"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "LCM(16, 24) = 48; 1500 divided by 48 leaves 12, so add 48 - 12 = 36.",
+      "as": "ল.সা.গু.(১৬, ২৪) = ৪৮; ১৫০০ ক ৪৮ ৰে ভাগ কৰিলে ১২ ভাগশেষ থাকে, সেয়ে ৩৬ যোগ কৰিব লাগে।"
+    }
+  },
+  {
+    "id": "hcf-lcm-094",
+    "q": {
+      "en": "What is the least number that must be added to 2500 so that the sum is exactly divisible by both 18 and 27?",
+      "as": "২৫০০ ৰ লগত আটাইতকৈ সৰু কোনটো সংখ্যা যোগ কৰিলে যোগফল ১৮ আৰু ২৭ দুয়োটাই সম্পূৰ্ণৰূপে বিভাজ্য হ'ব?"
+    },
+    "options": [
+      {
+        "en": "16",
+        "as": "১৬"
+      },
+      {
+        "en": "92",
+        "as": "৯২"
+      },
+      {
+        "en": "38",
+        "as": "৩৮"
+      },
+      {
+        "en": "39",
+        "as": "৩৯"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "LCM(18, 27) = 54; 2500 divided by 54 leaves 16, so add 54 - 16 = 38.",
+      "as": "ল.সা.গু.(১৮, ২৭) = ৫৪; ২৫০০ ক ৫৪ ৰে ভাগ কৰিলে ১৬ ভাগশেষ থাকে, সেয়ে ৩৮ যোগ কৰিব লাগে।"
+    }
+  },
+  {
+    "id": "hcf-lcm-095",
+    "q": {
+      "en": "What is the least number that must be added to 3200 so that the sum is exactly divisible by both 21 and 28?",
+      "as": "৩২০০ ৰ লগত আটাইতকৈ সৰু কোনটো সংখ্যা যোগ কৰিলে যোগফল ২১ আৰু ২৮ দুয়োটাই সম্পূৰ্ণৰূপে বিভাজ্য হ'ব?"
+    },
+    "options": [
+      {
+        "en": "8",
+        "as": "৮"
+      },
+      {
+        "en": "160",
+        "as": "১৬০"
+      },
+      {
+        "en": "77",
+        "as": "৭৭"
+      },
+      {
+        "en": "76",
+        "as": "৭৬"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "LCM(21, 28) = 84; 3200 divided by 84 leaves 8, so add 84 - 8 = 76.",
+      "as": "ল.সা.গু.(২১, ২৮) = ৮৪; ৩২০০ ক ৮৪ ৰে ভাগ কৰিলে ৮ ভাগশেষ থাকে, সেয়ে ৭৬ যোগ কৰিব লাগে।"
+    }
+  },
+  {
+    "id": "hcf-lcm-096",
+    "q": {
+      "en": "What is the least number that must be subtracted from 1000 so that the result is exactly divisible by both 24 and 36?",
+      "as": "১০০০ ৰ পৰা আটাইতকৈ সৰু কোনটো সংখ্যা বিয়োগ কৰিলে ফলাফল ২৪ আৰু ৩৬ দুয়োটাই সম্পূৰ্ণৰূপে বিভাজ্য হ'ব?"
+    },
+    "options": [
+      {
+        "en": "64",
+        "as": "৬৪"
+      },
+      {
+        "en": "8",
+        "as": "৮"
+      },
+      {
+        "en": "65",
+        "as": "৬৫"
+      },
+      {
+        "en": "88",
+        "as": "৮৮"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "LCM(24, 36) = 72; the remainder when 1000 is divided by 72 is 64, so subtract 64.",
+      "as": "ল.সা.গু.(২৪, ৩৬) = ৭২; ১০০০ ক ৭২ ৰে ভাগ কৰিলে ভাগশেষ ৬৪, সেয়ে ৬৪ বিয়োগ কৰিব লাগে।"
+    }
+  },
+  {
+    "id": "hcf-lcm-097",
+    "q": {
+      "en": "What is the least number that must be subtracted from 2500 so that the result is exactly divisible by both 18 and 45?",
+      "as": "২৫০০ ৰ পৰা আটাইতকৈ সৰু কোনটো সংখ্যা বিয়োগ কৰিলে ফলাফল ১৮ আৰু ৪৫ দুয়োটাই সম্পূৰ্ণৰূপে বিভাজ্য হ'ব?"
+    },
+    "options": [
+      {
+        "en": "70",
+        "as": "৭০"
+      },
+      {
+        "en": "20",
+        "as": "২০"
+      },
+      {
+        "en": "71",
+        "as": "৭১"
+      },
+      {
+        "en": "88",
+        "as": "৮৮"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "LCM(18, 45) = 90; the remainder when 2500 is divided by 90 is 70, so subtract 70.",
+      "as": "ল.সা.গু.(১৮, ৪৫) = ৯০; ২৫০০ ক ৯০ ৰে ভাগ কৰিলে ভাগশেষ ৭০, সেয়ে ৭০ বিয়োগ কৰিব লাগে।"
+    }
+  },
+  {
+    "id": "hcf-lcm-098",
+    "q": {
+      "en": "What is the least number that must be subtracted from 3200 so that the result is exactly divisible by both 28 and 42?",
+      "as": "৩২০০ ৰ পৰা আটাইতকৈ সৰু কোনটো সংখ্যা বিয়োগ কৰিলে ফলাফল ২৮ আৰু ৪২ দুয়োটাই সম্পূৰ্ণৰূপে বিভাজ্য হ'ব?"
+    },
+    "options": [
+      {
+        "en": "76",
+        "as": "৭৬"
+      },
+      {
+        "en": "8",
+        "as": "৮"
+      },
+      {
+        "en": "9",
+        "as": "৯"
+      },
+      {
+        "en": "36",
+        "as": "৩৬"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "LCM(28, 42) = 84; the remainder when 3200 is divided by 84 is 8, so subtract 8.",
+      "as": "ল.সা.গু.(২৮, ৪২) = ৮৪; ৩২০০ ক ৮৪ ৰে ভাগ কৰিলে ভাগশেষ ৮, সেয়ে ৮ বিয়োগ কৰিব লাগে।"
+    }
+  },
+  {
+    "id": "hcf-lcm-099",
+    "q": {
+      "en": "What is the least number that must be subtracted from 4500 so that the result is exactly divisible by both 32 and 48?",
+      "as": "৪৫০০ ৰ পৰা আটাইতকৈ সৰু কোনটো সংখ্যা বিয়োগ কৰিলে ফলাফল ৩২ আৰু ৪৮ দুয়োটাই সম্পূৰ্ণৰূপে বিভাজ্য হ'ব?"
+    },
+    "options": [
+      {
+        "en": "12",
+        "as": "১২"
+      },
+      {
+        "en": "85",
+        "as": "৮৫"
+      },
+      {
+        "en": "84",
+        "as": "৮৪"
+      },
+      {
+        "en": "116",
+        "as": "১১৬"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "LCM(32, 48) = 96; the remainder when 4500 is divided by 96 is 84, so subtract 84.",
+      "as": "ল.সা.গু.(৩২, ৪৮) = ৯৬; ৪৫০০ ক ৯৬ ৰে ভাগ কৰিলে ভাগশেষ ৮৪, সেয়ে ৮৪ বিয়োগ কৰিব লাগে।"
+    }
+  },
+  {
+    "id": "hcf-lcm-100",
+    "q": {
+      "en": "What is the least number that must be subtracted from 5600 so that the result is exactly divisible by both 36 and 54?",
+      "as": "৫৬০০ ৰ পৰা আটাইতকৈ সৰু কোনটো সংখ্যা বিয়োগ কৰিলে ফলাফল ৩৬ আৰু ৫৪ দুয়োটাই সম্পূৰ্ণৰূপে বিভাজ্য হ'ব?"
+    },
+    "options": [
+      {
+        "en": "16",
+        "as": "১৬"
+      },
+      {
+        "en": "93",
+        "as": "৯৩"
+      },
+      {
+        "en": "128",
+        "as": "১২৮"
+      },
+      {
+        "en": "92",
+        "as": "৯২"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "LCM(36, 54) = 108; the remainder when 5600 is divided by 108 is 92, so subtract 92.",
+      "as": "ল.সা.গু.(৩৬, ৫৪) = ১০৮; ৫৬০০ ক ১০৮ ৰে ভাগ কৰিলে ভাগশেষ ৯২, সেয়ে ৯২ বিয়োগ কৰিব লাগে।"
+    }
+  },
+  {
+    "id": "hcf-lcm-101",
+    "q": {
+      "en": "Find the LCM of the decimals 0.6, 0.9, 1.2.",
+      "as": "দশমিক সংখ্যা ০.৬, ০.৯, ১.২ ৰ ল.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "7.2",
+        "as": "৭.২"
+      },
+      {
+        "en": "1.8",
+        "as": "১.৮"
+      },
+      {
+        "en": "3.6",
+        "as": "৩.৬"
+      },
+      {
+        "en": "4.6",
+        "as": "৪.৬"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Remove the decimals (6, 9, 12), take the LCM = 36, then divide by 10; the answer is 3.6.",
+      "as": "দশমিক আঁতৰাই (৬, ৯, ১২) ল.সা.গু. লোৱা হয়, তাৰ পিছত ১০ ৰে হৰণ কৰিলে ৩.৬ হয়।"
+    }
+  },
+  {
+    "id": "hcf-lcm-102",
+    "q": {
+      "en": "Find the LCM of the decimals 0.12, 0.18, 0.24.",
+      "as": "দশমিক সংখ্যা ০.১২, ০.১৮, ০.২৪ ৰ ল.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "1.44",
+        "as": "১.৪৪"
+      },
+      {
+        "en": "0.36",
+        "as": "০.৩৬"
+      },
+      {
+        "en": "1.72",
+        "as": "১.৭২"
+      },
+      {
+        "en": "0.72",
+        "as": "০.৭২"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Remove the decimals (12, 18, 24), take the LCM = 72, then divide by 100; the answer is 0.72.",
+      "as": "দশমিক আঁতৰাই (১২, ১৮, ২৪) ল.সা.গু. লোৱা হয়, তাৰ পিছত ১০০ ৰে হৰণ কৰিলে ০.৭২ হয়।"
+    }
+  },
+  {
+    "id": "hcf-lcm-103",
+    "q": {
+      "en": "Find the HCF of the decimals 0.8, 1.2, 2.",
+      "as": "দশমিক সংখ্যা ০.৮, ১.২, ২ ৰ গ.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "0.4",
+        "as": "০.৪"
+      },
+      {
+        "en": "0.8",
+        "as": "০.৮"
+      },
+      {
+        "en": "0.2",
+        "as": "০.২"
+      },
+      {
+        "en": "1.4",
+        "as": "১.৪"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Remove the decimals (8, 12, 20), take the HCF = 4, then divide by 10; the answer is 0.4.",
+      "as": "দশমিক আঁতৰাই (৮, ১২, ২০) গ.সা.গু. লোৱা হয়, তাৰ পিছত ১০ ৰে হৰণ কৰিলে ০.৪ হয়।"
+    }
+  },
+  {
+    "id": "hcf-lcm-104",
+    "q": {
+      "en": "Find the HCF of the decimals 0.15, 0.25, 0.35.",
+      "as": "দশমিক সংখ্যা ০.১৫, ০.২৫, ০.৩৫ ৰ গ.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "0.1",
+        "as": "০.১"
+      },
+      {
+        "en": "0.05",
+        "as": "০.০৫"
+      },
+      {
+        "en": "0.025",
+        "as": "০.০২৫"
+      },
+      {
+        "en": "1.05",
+        "as": "১.০৫"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Remove the decimals (15, 25, 35), take the HCF = 5, then divide by 100; the answer is 0.05.",
+      "as": "দশমিক আঁতৰাই (১৫, ২৫, ৩৫) গ.সা.গু. লোৱা হয়, তাৰ পিছত ১০০ ৰে হৰণ কৰিলে ০.০৫ হয়।"
+    }
+  },
+  {
+    "id": "hcf-lcm-105",
+    "q": {
+      "en": "How many pairs of positive integers have HCF 6 and LCM 120?",
+      "as": "কিমান যোৰ ধনাত্মক পূৰ্ণসংখ্যাৰ গ.সা.গু. ৬ আৰু ল.সা.গু. ১২০?"
+    },
+    "options": [
+      {
+        "en": "3",
+        "as": "৩"
+      },
+      {
+        "en": "4",
+        "as": "৪"
+      },
+      {
+        "en": "1",
+        "as": "১"
+      },
+      {
+        "en": "2",
+        "as": "২"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "L/H = 20 has 2 distinct prime factors, so the number of pairs is 2^(2-1) = 2.",
+      "as": "ল.সা.গু./গ.সা.গু. = ২০ ৰ ২ টা পৃথক মৌলিক উৎপাদক আছে, সেয়ে যোৰৰ সংখ্যা = ২^(২-১) = ২।"
+    }
+  },
+  {
+    "id": "hcf-lcm-106",
+    "q": {
+      "en": "How many pairs of positive integers have HCF 10 and LCM 900?",
+      "as": "কিমান যোৰ ধনাত্মক পূৰ্ণসংখ্যাৰ গ.সা.গু. ১০ আৰু ল.সা.গু. ৯০০?"
+    },
+    "options": [
+      {
+        "en": "4",
+        "as": "৪"
+      },
+      {
+        "en": "5",
+        "as": "৫"
+      },
+      {
+        "en": "6",
+        "as": "৬"
+      },
+      {
+        "en": "8",
+        "as": "৮"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "L/H = 90 has 3 distinct prime factors, so the number of pairs is 2^(3-1) = 4.",
+      "as": "ল.সা.গু./গ.সা.গু. = ৯০ ৰ ৩ টা পৃথক মৌলিক উৎপাদক আছে, সেয়ে যোৰৰ সংখ্যা = ২^(৩-১) = ৪।"
+    }
+  },
+  {
+    "id": "hcf-lcm-107",
+    "q": {
+      "en": "How many pairs of positive integers have HCF 12 and LCM 1440?",
+      "as": "কিমান যোৰ ধনাত্মক পূৰ্ণসংখ্যাৰ গ.সা.গু. ১২ আৰু ল.সা.গু. ১৪৪০?"
+    },
+    "options": [
+      {
+        "en": "5",
+        "as": "৫"
+      },
+      {
+        "en": "4",
+        "as": "৪"
+      },
+      {
+        "en": "6",
+        "as": "৬"
+      },
+      {
+        "en": "8",
+        "as": "৮"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "L/H = 120 has 3 distinct prime factors, so the number of pairs is 2^(3-1) = 4.",
+      "as": "ল.সা.গু./গ.সা.গু. = ১২০ ৰ ৩ টা পৃথক মৌলিক উৎপাদক আছে, সেয়ে যোৰৰ সংখ্যা = ২^(৩-১) = ৪।"
+    }
+  },
+  {
+    "id": "hcf-lcm-108",
+    "q": {
+      "en": "How many pairs of positive integers have HCF 15 and LCM 450?",
+      "as": "কিমান যোৰ ধনাত্মক পূৰ্ণসংখ্যাৰ গ.সা.গু. ১৫ আৰু ল.সা.গু. ৪৫০?"
+    },
+    "options": [
+      {
+        "en": "5",
+        "as": "৫"
+      },
+      {
+        "en": "6",
+        "as": "৬"
+      },
+      {
+        "en": "4",
+        "as": "৪"
+      },
+      {
+        "en": "8",
+        "as": "৮"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "L/H = 30 has 3 distinct prime factors, so the number of pairs is 2^(3-1) = 4.",
+      "as": "ল.সা.গু./গ.সা.গু. = ৩০ ৰ ৩ টা পৃথক মৌলিক উৎপাদক আছে, সেয়ে যোৰৰ সংখ্যা = ২^(৩-১) = ৪।"
+    }
+  },
+  {
+    "id": "hcf-lcm-109",
+    "q": {
+      "en": "Use Euclid's algorithm to find the HCF of 1071 and 462.",
+      "as": "ইউক্লিডৰ পদ্ধতি ব্যৱহাৰ কৰি ১০৭১ আৰু ৪৬২ ৰ গ.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "42",
+        "as": "৪২"
+      },
+      {
+        "en": "21",
+        "as": "২১"
+      },
+      {
+        "en": "22",
+        "as": "২২"
+      },
+      {
+        "en": "20",
+        "as": "২০"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Repeated division gives the last non-zero remainder 21, so HCF(1071, 462) = 21.",
+      "as": "পুনৰাবৃত্ত ভাগৰ শেষ অশূন্য ভাগশেষ ২১, সেয়ে গ.সা.গু.(১০৭১, ৪৬২) = ২১।"
+    }
+  },
+  {
+    "id": "hcf-lcm-110",
+    "q": {
+      "en": "Use Euclid's algorithm to find the HCF of 1288 and 560.",
+      "as": "ইউক্লিডৰ পদ্ধতি ব্যৱহাৰ কৰি ১২৮৮ আৰু ৫৬০ ৰ গ.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "112",
+        "as": "১১২"
+      },
+      {
+        "en": "57",
+        "as": "৫৭"
+      },
+      {
+        "en": "56",
+        "as": "৫৬"
+      },
+      {
+        "en": "55",
+        "as": "৫৫"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Repeated division gives the last non-zero remainder 56, so HCF(1288, 560) = 56.",
+      "as": "পুনৰাবৃত্ত ভাগৰ শেষ অশূন্য ভাগশেষ ৫৬, সেয়ে গ.সা.গু.(১২৮৮, ৫৬০) = ৫৬।"
+    }
+  },
+  {
+    "id": "hcf-lcm-111",
+    "q": {
+      "en": "Use Euclid's algorithm to find the HCF of 4052 and 12576.",
+      "as": "ইউক্লিডৰ পদ্ধতি ব্যৱহাৰ কৰি ৪০৫২ আৰু ১২৫৭৬ ৰ গ.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "8",
+        "as": "৮"
+      },
+      {
+        "en": "5",
+        "as": "৫"
+      },
+      {
+        "en": "3",
+        "as": "৩"
+      },
+      {
+        "en": "4",
+        "as": "৪"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Repeated division gives the last non-zero remainder 4, so HCF(4052, 12576) = 4.",
+      "as": "পুনৰাবৃত্ত ভাগৰ শেষ অশূন্য ভাগশেষ ৪, সেয়ে গ.সা.গু.(৪০৫২, ১২৫৭৬) = ৪।"
+    }
+  },
+  {
+    "id": "hcf-lcm-112",
+    "q": {
+      "en": "Use Euclid's algorithm to find the HCF of 867 and 255.",
+      "as": "ইউক্লিডৰ পদ্ধতি ব্যৱহাৰ কৰি ৮৬৭ আৰু ২৫৫ ৰ গ.সা.গু. নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "51",
+        "as": "৫১"
+      },
+      {
+        "en": "102",
+        "as": "১০২"
+      },
+      {
+        "en": "52",
+        "as": "৫২"
+      },
+      {
+        "en": "50",
+        "as": "৫০"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Repeated division gives the last non-zero remainder 51, so HCF(867, 255) = 51.",
+      "as": "পুনৰাবৃত্ত ভাগৰ শেষ অশূন্য ভাগশেষ ৫১, সেয়ে গ.সা.গু.(৮৬৭, ২৫৫) = ৫১।"
+    }
+  },
+  {
+    "id": "hcf-lcm-113",
+    "q": {
+      "en": "The numbers 8 and 9 are co-prime. What is their LCM?",
+      "as": "৮ আৰু ৯ সহ-মৌলিক সংখ্যা। সিহঁতৰ ল.সা.গু. কিমান?"
+    },
+    "options": [
+      {
+        "en": "72",
+        "as": "৭২"
+      },
+      {
+        "en": "1",
+        "as": "১"
+      },
+      {
+        "en": "24",
+        "as": "২৪"
+      },
+      {
+        "en": "80",
+        "as": "৮০"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Co-prime numbers share no factor, so LCM = 8 x 9 = 72.",
+      "as": "সহ-মৌলিক সংখ্যাৰ সাধাৰণ উৎপাদক নাই, সেয়ে ল.সা.গু. = ৮ x ৯ = ৭২।"
+    }
+  },
+  {
+    "id": "hcf-lcm-114",
+    "q": {
+      "en": "The numbers 14 and 15 are co-prime. What is their LCM?",
+      "as": "১৪ আৰু ১৫ সহ-মৌলিক সংখ্যা। সিহঁতৰ ল.সা.গু. কিমান?"
+    },
+    "options": [
+      {
+        "en": "1",
+        "as": "১"
+      },
+      {
+        "en": "210",
+        "as": "২১০"
+      },
+      {
+        "en": "70",
+        "as": "৭০"
+      },
+      {
+        "en": "224",
+        "as": "২২৪"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Co-prime numbers share no factor, so LCM = 14 x 15 = 210.",
+      "as": "সহ-মৌলিক সংখ্যাৰ সাধাৰণ উৎপাদক নাই, সেয়ে ল.সা.গু. = ১৪ x ১৫ = ২১০।"
+    }
+  },
+  {
+    "id": "hcf-lcm-115",
+    "q": {
+      "en": "The numbers 21 and 25 are co-prime. What is their LCM?",
+      "as": "২১ আৰু ২৫ সহ-মৌলিক সংখ্যা। সিহঁতৰ ল.সা.গু. কিমান?"
+    },
+    "options": [
+      {
+        "en": "1",
+        "as": "১"
+      },
+      {
+        "en": "175",
+        "as": "১৭৫"
+      },
+      {
+        "en": "525",
+        "as": "৫২৫"
+      },
+      {
+        "en": "546",
+        "as": "৫৪৬"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Co-prime numbers share no factor, so LCM = 21 x 25 = 525.",
+      "as": "সহ-মৌলিক সংখ্যাৰ সাধাৰণ উৎপাদক নাই, সেয়ে ল.সা.গু. = ২১ x ২৫ = ৫২৫।"
+    }
+  },
+  {
+    "id": "hcf-lcm-116",
+    "q": {
+      "en": "The numbers 27 and 32 are co-prime. What is their LCM?",
+      "as": "২৭ আৰু ৩২ সহ-মৌলিক সংখ্যা। সিহঁতৰ ল.সা.গু. কিমান?"
+    },
+    "options": [
+      {
+        "en": "1",
+        "as": "১"
+      },
+      {
+        "en": "288",
+        "as": "২৮৮"
+      },
+      {
+        "en": "891",
+        "as": "৮৯১"
+      },
+      {
+        "en": "864",
+        "as": "৮৬৪"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Co-prime numbers share no factor, so LCM = 27 x 32 = 864.",
+      "as": "সহ-মৌলিক সংখ্যাৰ সাধাৰণ উৎপাদক নাই, সেয়ে ল.সা.গু. = ২৭ x ৩২ = ৮৬৪।"
+    }
+  },
+  {
+    "id": "hcf-lcm-117",
+    "q": {
+      "en": "Find the greatest number that divides 124, 162 and 213 leaving remainders 4, 6 and 9 respectively.",
+      "as": "আটাইতকৈ ডাঙৰ সংখ্যা নিৰ্ণয় কৰা যিটো ১২৪, ১৬২ আৰু ২১৩ ক ভাগ কৰিলে ক্ৰমে ৪, ৬ আৰু ৯ ভাগশেষ থাকে।"
+    },
+    "options": [
+      {
+        "en": "24",
+        "as": "২৪"
+      },
+      {
+        "en": "13",
+        "as": "১৩"
+      },
+      {
+        "en": "12",
+        "as": "১২"
+      },
+      {
+        "en": "11",
+        "as": "১১"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Required number = HCF(124-4, 162-6, 213-9) = HCF(120, 156, 204) = 12.",
+      "as": "প্ৰয়োজনীয় সংখ্যা = গ.সা.গু.(১২০, ১৫৬, ২০৪) = ১২।"
+    }
+  },
+  {
+    "id": "hcf-lcm-118",
+    "q": {
+      "en": "Find the greatest number that divides 125, 173 and 221 leaving remainders 5, 8 and 11 respectively.",
+      "as": "আটাইতকৈ ডাঙৰ সংখ্যা নিৰ্ণয় কৰা যিটো ১২৫, ১৭৩ আৰু ২২১ ক ভাগ কৰিলে ক্ৰমে ৫, ৮ আৰু ১১ ভাগশেষ থাকে।"
+    },
+    "options": [
+      {
+        "en": "30",
+        "as": "৩০"
+      },
+      {
+        "en": "16",
+        "as": "১৬"
+      },
+      {
+        "en": "14",
+        "as": "১৪"
+      },
+      {
+        "en": "15",
+        "as": "১৫"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Required number = HCF(125-5, 173-8, 221-11) = HCF(120, 165, 210) = 15.",
+      "as": "প্ৰয়োজনীয় সংখ্যা = গ.সা.গু.(১২০, ১৬৫, ২১০) = ১৫।"
+    }
+  },
+  {
+    "id": "hcf-lcm-119",
+    "q": {
+      "en": "Find the greatest number that divides 115, 172 and 229 leaving remainders 7, 10 and 13 respectively.",
+      "as": "আটাইতকৈ ডাঙৰ সংখ্যা নিৰ্ণয় কৰা যিটো ১১৫, ১৭২ আৰু ২২৯ ক ভাগ কৰিলে ক্ৰমে ৭, ১০ আৰু ১৩ ভাগশেষ থাকে।"
+    },
+    "options": [
+      {
+        "en": "54",
+        "as": "৫৪"
+      },
+      {
+        "en": "108",
+        "as": "১০৮"
+      },
+      {
+        "en": "55",
+        "as": "৫৫"
+      },
+      {
+        "en": "53",
+        "as": "৫৩"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Required number = HCF(115-7, 172-10, 229-13) = HCF(108, 162, 216) = 54.",
+      "as": "প্ৰয়োজনীয় সংখ্যা = গ.সা.গু.(১০৮, ১৬২, ২১৬) = ৫৪।"
+    }
+  },
+  {
+    "id": "hcf-lcm-120",
+    "q": {
+      "en": "Find the greatest number that divides 73, 116 and 148 leaving remainders 3, 6 and 8 respectively.",
+      "as": "আটাইতকৈ ডাঙৰ সংখ্যা নিৰ্ণয় কৰা যিটো ৭৩, ১১৬ আৰু ১৪৮ ক ভাগ কৰিলে ক্ৰমে ৩, ৬ আৰু ৮ ভাগশেষ থাকে।"
+    },
+    "options": [
+      {
+        "en": "20",
+        "as": "২০"
+      },
+      {
+        "en": "10",
+        "as": "১০"
+      },
+      {
+        "en": "11",
+        "as": "১১"
+      },
+      {
+        "en": "9",
+        "as": "৯"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Required number = HCF(73-3, 116-6, 148-8) = HCF(70, 110, 140) = 10.",
+      "as": "প্ৰয়োজনীয় সংখ্যা = গ.সা.গু.(৭০, ১১০, ১৪০) = ১০।"
     }
   }
 ]

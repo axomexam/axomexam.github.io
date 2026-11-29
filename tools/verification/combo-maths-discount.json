@@ -1,0 +1,1119 @@
+{
+ "leaf": "discount",
+ "target": 120,
+ "items": [
+  {
+   "id": "discount-002",
+   "kind": "disc_sp",
+   "args": [
+    1200,
+    20
+   ],
+   "answer": "Rs 960"
+  },
+  {
+   "id": "discount-003",
+   "kind": "disc_sp",
+   "args": [
+    1500,
+    15
+   ],
+   "answer": "Rs 1275"
+  },
+  {
+   "id": "discount-004",
+   "kind": "disc_sp",
+   "args": [
+    2000,
+    30
+   ],
+   "answer": "Rs 1400"
+  },
+  {
+   "id": "discount-005",
+   "kind": "disc_sp",
+   "args": [
+    2400,
+    25
+   ],
+   "answer": "Rs 1800"
+  },
+  {
+   "id": "discount-006",
+   "kind": "disc_sp",
+   "args": [
+    3200,
+    12.5
+   ],
+   "answer": "Rs 2800"
+  },
+  {
+   "id": "discount-007",
+   "kind": "disc_sp",
+   "args": [
+    1000,
+    40
+   ],
+   "answer": "Rs 600"
+  },
+  {
+   "id": "discount-008",
+   "kind": "disc_pct",
+   "args": [
+    1200,
+    960
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "discount-009",
+   "kind": "disc_pct",
+   "args": [
+    1500,
+    1275
+   ],
+   "answer": "15%"
+  },
+  {
+   "id": "discount-010",
+   "kind": "disc_pct",
+   "args": [
+    2000,
+    1400
+   ],
+   "answer": "30%"
+  },
+  {
+   "id": "discount-011",
+   "kind": "disc_pct",
+   "args": [
+    2500,
+    1875
+   ],
+   "answer": "25%"
+  },
+  {
+   "id": "discount-012",
+   "kind": "disc_pct",
+   "args": [
+    3200,
+    2800
+   ],
+   "answer": "12.5%"
+  },
+  {
+   "id": "discount-013",
+   "kind": "disc_pct",
+   "args": [
+    1000,
+    600
+   ],
+   "answer": "40%"
+  },
+  {
+   "id": "discount-014",
+   "kind": "disc_mp",
+   "args": [
+    960,
+    20
+   ],
+   "answer": "Rs 1200"
+  },
+  {
+   "id": "discount-015",
+   "kind": "disc_mp",
+   "args": [
+    1275,
+    15
+   ],
+   "answer": "Rs 1500"
+  },
+  {
+   "id": "discount-016",
+   "kind": "disc_mp",
+   "args": [
+    1400,
+    30
+   ],
+   "answer": "Rs 2000"
+  },
+  {
+   "id": "discount-017",
+   "kind": "disc_mp",
+   "args": [
+    1800,
+    25
+   ],
+   "answer": "Rs 2400"
+  },
+  {
+   "id": "discount-018",
+   "kind": "disc_mp",
+   "args": [
+    2800,
+    12.5
+   ],
+   "answer": "Rs 3200"
+  },
+  {
+   "id": "discount-019",
+   "kind": "disc_mp",
+   "args": [
+    600,
+    40
+   ],
+   "answer": "Rs 1000"
+  },
+  {
+   "id": "discount-020",
+   "kind": "disc_amt",
+   "args": [
+    1200,
+    20
+   ],
+   "answer": "Rs 240"
+  },
+  {
+   "id": "discount-021",
+   "kind": "disc_amt",
+   "args": [
+    1500,
+    15
+   ],
+   "answer": "Rs 225"
+  },
+  {
+   "id": "discount-022",
+   "kind": "disc_amt",
+   "args": [
+    2000,
+    30
+   ],
+   "answer": "Rs 600"
+  },
+  {
+   "id": "discount-023",
+   "kind": "disc_amt",
+   "args": [
+    2400,
+    25
+   ],
+   "answer": "Rs 600"
+  },
+  {
+   "id": "discount-024",
+   "kind": "disc_amt",
+   "args": [
+    3200,
+    12.5
+   ],
+   "answer": "Rs 400"
+  },
+  {
+   "id": "discount-025",
+   "kind": "disc_amt",
+   "args": [
+    1000,
+    40
+   ],
+   "answer": "Rs 400"
+  },
+  {
+   "id": "discount-026",
+   "kind": "disc_succ",
+   "args": [
+    20,
+    15
+   ],
+   "answer": "32%"
+  },
+  {
+   "id": "discount-027",
+   "kind": "disc_succ",
+   "args": [
+    25,
+    15
+   ],
+   "answer": "36.25%"
+  },
+  {
+   "id": "discount-028",
+   "kind": "disc_succ",
+   "args": [
+    10,
+    20
+   ],
+   "answer": "28%"
+  },
+  {
+   "id": "discount-029",
+   "kind": "disc_succ",
+   "args": [
+    30,
+    25
+   ],
+   "answer": "47.5%"
+  },
+  {
+   "id": "discount-030",
+   "kind": "disc_succ",
+   "args": [
+    15,
+    25
+   ],
+   "answer": "36.25%"
+  },
+  {
+   "id": "discount-031",
+   "kind": "disc_succ",
+   "args": [
+    40,
+    10
+   ],
+   "answer": "46%"
+  },
+  {
+   "id": "discount-032",
+   "kind": "disc_succ_sp",
+   "args": [
+    1000,
+    20,
+    10
+   ],
+   "answer": "Rs 720"
+  },
+  {
+   "id": "discount-033",
+   "kind": "disc_succ_sp",
+   "args": [
+    2000,
+    25,
+    20
+   ],
+   "answer": "Rs 1200"
+  },
+  {
+   "id": "discount-034",
+   "kind": "disc_succ_sp",
+   "args": [
+    1500,
+    10,
+    20
+   ],
+   "answer": "Rs 1080"
+  },
+  {
+   "id": "discount-035",
+   "kind": "disc_succ_sp",
+   "args": [
+    2400,
+    30,
+    20
+   ],
+   "answer": "Rs 1344"
+  },
+  {
+   "id": "discount-036",
+   "kind": "disc_succ_sp",
+   "args": [
+    800,
+    15,
+    25
+   ],
+   "answer": "Rs 510"
+  },
+  {
+   "id": "discount-037",
+   "kind": "disc_succ_sp",
+   "args": [
+    3200,
+    40,
+    10
+   ],
+   "answer": "Rs 1728"
+  },
+  {
+   "id": "discount-038",
+   "kind": "disc_markup",
+   "args": [
+    45,
+    25
+   ],
+   "answer": "8.75%"
+  },
+  {
+   "id": "discount-039",
+   "kind": "disc_markup",
+   "args": [
+    55,
+    20
+   ],
+   "answer": "24%"
+  },
+  {
+   "id": "discount-040",
+   "kind": "disc_markup",
+   "args": [
+    65,
+    25
+   ],
+   "answer": "23.75%"
+  },
+  {
+   "id": "discount-041",
+   "kind": "disc_markup",
+   "args": [
+    30,
+    10
+   ],
+   "answer": "17%"
+  },
+  {
+   "id": "discount-042",
+   "kind": "disc_markup",
+   "args": [
+    35,
+    10
+   ],
+   "answer": "21.5%"
+  },
+  {
+   "id": "discount-043",
+   "kind": "disc_markup",
+   "args": [
+    75,
+    40
+   ],
+   "answer": "5%"
+  },
+  {
+   "id": "discount-044",
+   "kind": "disc_cp",
+   "args": [
+    1200,
+    20,
+    20
+   ],
+   "answer": "Rs 800"
+  },
+  {
+   "id": "discount-045",
+   "kind": "disc_cp",
+   "args": [
+    1800,
+    25,
+    20
+   ],
+   "answer": "Rs 1125"
+  },
+  {
+   "id": "discount-046",
+   "kind": "disc_cp",
+   "args": [
+    2400,
+    20,
+    20
+   ],
+   "answer": "Rs 1600"
+  },
+  {
+   "id": "discount-047",
+   "kind": "disc_cp",
+   "args": [
+    3000,
+    25,
+    25
+   ],
+   "answer": "Rs 1800"
+  },
+  {
+   "id": "discount-048",
+   "kind": "disc_cp",
+   "args": [
+    1600,
+    25,
+    25
+   ],
+   "answer": "Rs 960"
+  },
+  {
+   "id": "discount-049",
+   "kind": "disc_cp",
+   "args": [
+    2800,
+    30,
+    40
+   ],
+   "answer": "Rs 1400"
+  },
+  {
+   "id": "discount-050",
+   "kind": "disc_mp_profit",
+   "args": [
+    500,
+    20,
+    20
+   ],
+   "answer": "Rs 75000"
+  },
+  {
+   "id": "discount-051",
+   "kind": "disc_mp_profit",
+   "args": [
+    800,
+    25,
+    20
+   ],
+   "answer": "Rs 125000"
+  },
+  {
+   "id": "discount-052",
+   "kind": "disc_mp_profit",
+   "args": [
+    1200,
+    20,
+    25
+   ],
+   "answer": "Rs 192000"
+  },
+  {
+   "id": "discount-053",
+   "kind": "disc_mp_profit",
+   "args": [
+    640,
+    25,
+    20
+   ],
+   "answer": "Rs 100000"
+  },
+  {
+   "id": "discount-054",
+   "kind": "disc_mp_profit",
+   "args": [
+    750,
+    20,
+    25
+   ],
+   "answer": "Rs 120000"
+  },
+  {
+   "id": "discount-055",
+   "kind": "disc_mp_profit",
+   "args": [
+    1000,
+    20,
+    20
+   ],
+   "answer": "Rs 150000"
+  },
+  {
+   "id": "discount-056",
+   "kind": "disc_three",
+   "args": [
+    10,
+    20,
+    25
+   ],
+   "answer": "46%"
+  },
+  {
+   "id": "discount-057",
+   "kind": "disc_three",
+   "args": [
+    20,
+    10,
+    25
+   ],
+   "answer": "46%"
+  },
+  {
+   "id": "discount-058",
+   "kind": "disc_three",
+   "args": [
+    25,
+    20,
+    10
+   ],
+   "answer": "46%"
+  },
+  {
+   "id": "discount-059",
+   "kind": "disc_three",
+   "args": [
+    30,
+    10,
+    20
+   ],
+   "answer": "49.6%"
+  },
+  {
+   "id": "discount-060",
+   "kind": "disc_three",
+   "args": [
+    20,
+    20,
+    20
+   ],
+   "answer": "48.8%"
+  },
+  {
+   "id": "discount-061",
+   "kind": "disc_three",
+   "args": [
+    40,
+    10,
+    10
+   ],
+   "answer": "51.4%"
+  },
+  {
+   "id": "discount-062",
+   "kind": "disc_succ",
+   "args": [
+    20,
+    10
+   ],
+   "answer": "28%"
+  },
+  {
+   "id": "discount-063",
+   "kind": "disc_succ",
+   "args": [
+    25,
+    20
+   ],
+   "answer": "40%"
+  },
+  {
+   "id": "discount-064",
+   "kind": "disc_succ",
+   "args": [
+    15,
+    20
+   ],
+   "answer": "32%"
+  },
+  {
+   "id": "discount-065",
+   "kind": "disc_succ",
+   "args": [
+    20,
+    15
+   ],
+   "answer": "32%"
+  },
+  {
+   "id": "discount-066",
+   "kind": "disc_succ",
+   "args": [
+    30,
+    20
+   ],
+   "answer": "44%"
+  },
+  {
+   "id": "discount-067",
+   "kind": "disc_succ",
+   "args": [
+    10,
+    15
+   ],
+   "answer": "23.5%"
+  },
+  {
+   "id": "discount-068",
+   "kind": "disc_free",
+   "args": [
+    4,
+    1
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "discount-069",
+   "kind": "disc_free",
+   "args": [
+    3,
+    1
+   ],
+   "answer": "25%"
+  },
+  {
+   "id": "discount-070",
+   "kind": "disc_free",
+   "args": [
+    9,
+    1
+   ],
+   "answer": "10%"
+  },
+  {
+   "id": "discount-071",
+   "kind": "disc_free",
+   "args": [
+    8,
+    2
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "discount-072",
+   "kind": "disc_free",
+   "args": [
+    7,
+    3
+   ],
+   "answer": "30%"
+  },
+  {
+   "id": "discount-073",
+   "kind": "disc_free",
+   "args": [
+    15,
+    5
+   ],
+   "answer": "25%"
+  },
+  {
+   "id": "discount-074",
+   "kind": "disc_tax",
+   "args": [
+    1000,
+    20,
+    10
+   ],
+   "answer": "Rs 880"
+  },
+  {
+   "id": "discount-075",
+   "kind": "disc_tax",
+   "args": [
+    2000,
+    25,
+    20
+   ],
+   "answer": "Rs 1800"
+  },
+  {
+   "id": "discount-076",
+   "kind": "disc_tax",
+   "args": [
+    1500,
+    10,
+    20
+   ],
+   "answer": "Rs 1620"
+  },
+  {
+   "id": "discount-077",
+   "kind": "disc_tax",
+   "args": [
+    2400,
+    30,
+    10
+   ],
+   "answer": "Rs 1848"
+  },
+  {
+   "id": "discount-078",
+   "kind": "disc_tax",
+   "args": [
+    800,
+    15,
+    25
+   ],
+   "answer": "Rs 850"
+  },
+  {
+   "id": "discount-079",
+   "kind": "disc_tax",
+   "args": [
+    3200,
+    40,
+    20
+   ],
+   "answer": "Rs 2304"
+  },
+  {
+   "id": "discount-080",
+   "kind": "disc_cp",
+   "args": [
+    1000,
+    20,
+    25
+   ],
+   "answer": "Rs 640"
+  },
+  {
+   "id": "discount-081",
+   "kind": "disc_cp",
+   "args": [
+    1500,
+    20,
+    25
+   ],
+   "answer": "Rs 960"
+  },
+  {
+   "id": "discount-082",
+   "kind": "disc_cp",
+   "args": [
+    2400,
+    25,
+    20
+   ],
+   "answer": "Rs 1500"
+  },
+  {
+   "id": "discount-083",
+   "kind": "disc_cp",
+   "args": [
+    3000,
+    20,
+    25
+   ],
+   "answer": "Rs 1920"
+  },
+  {
+   "id": "discount-084",
+   "kind": "disc_cp",
+   "args": [
+    800,
+    25,
+    20
+   ],
+   "answer": "Rs 500"
+  },
+  {
+   "id": "discount-085",
+   "kind": "disc_cp",
+   "args": [
+    1200,
+    10,
+    20
+   ],
+   "answer": "Rs 900"
+  },
+  {
+   "id": "discount-086",
+   "kind": "disc_cp_loss",
+   "args": [
+    1200,
+    25,
+    20
+   ],
+   "answer": "Rs 1125"
+  },
+  {
+   "id": "discount-087",
+   "kind": "disc_cp_loss",
+   "args": [
+    1600,
+    25,
+    20
+   ],
+   "answer": "Rs 1500"
+  },
+  {
+   "id": "discount-088",
+   "kind": "disc_cp_loss",
+   "args": [
+    2400,
+    30,
+    20
+   ],
+   "answer": "Rs 2100"
+  },
+  {
+   "id": "discount-089",
+   "kind": "disc_cp_loss",
+   "args": [
+    3000,
+    25,
+    20
+   ],
+   "answer": "Rs 2812.5"
+  },
+  {
+   "id": "discount-090",
+   "kind": "disc_cp_loss",
+   "args": [
+    2000,
+    30,
+    20
+   ],
+   "answer": "Rs 1750"
+  },
+  {
+   "id": "discount-091",
+   "kind": "disc_cp_loss",
+   "args": [
+    4000,
+    30,
+    20
+   ],
+   "answer": "Rs 3500"
+  },
+  {
+   "id": "discount-092",
+   "kind": "disc_fraction",
+   "args": [
+    4,
+    5
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "discount-093",
+   "kind": "disc_fraction",
+   "args": [
+    5,
+    8
+   ],
+   "answer": "37.5%"
+  },
+  {
+   "id": "discount-094",
+   "kind": "disc_fraction",
+   "args": [
+    3,
+    4
+   ],
+   "answer": "25%"
+  },
+  {
+   "id": "discount-095",
+   "kind": "disc_fraction",
+   "args": [
+    7,
+    10
+   ],
+   "answer": "30%"
+  },
+  {
+   "id": "discount-096",
+   "kind": "disc_fraction",
+   "args": [
+    9,
+    10
+   ],
+   "answer": "10%"
+  },
+  {
+   "id": "discount-097",
+   "kind": "disc_fraction",
+   "args": [
+    11,
+    20
+   ],
+   "answer": "45%"
+  },
+  {
+   "id": "discount-098",
+   "kind": "disc_rise_fall",
+   "args": [
+    20,
+    20
+   ],
+   "answer": "4%"
+  },
+  {
+   "id": "discount-099",
+   "kind": "disc_rise_fall",
+   "args": [
+    10,
+    20
+   ],
+   "answer": "12%"
+  },
+  {
+   "id": "discount-100",
+   "kind": "disc_rise_fall",
+   "args": [
+    25,
+    30
+   ],
+   "answer": "12.5%"
+  },
+  {
+   "id": "discount-101",
+   "kind": "disc_rise_fall",
+   "args": [
+    50,
+    60
+   ],
+   "answer": "40%"
+  },
+  {
+   "id": "discount-102",
+   "kind": "disc_rise_fall",
+   "args": [
+    30,
+    40
+   ],
+   "answer": "22%"
+  },
+  {
+   "id": "discount-103",
+   "kind": "disc_rise_fall",
+   "args": [
+    40,
+    50
+   ],
+   "answer": "30%"
+  },
+  {
+   "id": "discount-104",
+   "kind": "disc_two_articles",
+   "args": [
+    10,
+    20
+   ],
+   "answer": "15%"
+  },
+  {
+   "id": "discount-105",
+   "kind": "disc_two_articles",
+   "args": [
+    15,
+    25
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "discount-106",
+   "kind": "disc_two_articles",
+   "args": [
+    20,
+    30
+   ],
+   "answer": "25%"
+  },
+  {
+   "id": "discount-107",
+   "kind": "disc_two_articles",
+   "args": [
+    5,
+    15
+   ],
+   "answer": "10%"
+  },
+  {
+   "id": "discount-108",
+   "kind": "disc_two_articles",
+   "args": [
+    25,
+    35
+   ],
+   "answer": "30%"
+  },
+  {
+   "id": "discount-109",
+   "kind": "disc_two_articles",
+   "args": [
+    12,
+    18
+   ],
+   "answer": "15%"
+  },
+  {
+   "id": "discount-110",
+   "kind": "disc_break_even",
+   "args": [
+    20,
+    20
+   ],
+   "answer": "50%"
+  },
+  {
+   "id": "discount-111",
+   "kind": "disc_break_even",
+   "args": [
+    25,
+    20
+   ],
+   "answer": "60%"
+  },
+  {
+   "id": "discount-112",
+   "kind": "disc_break_even",
+   "args": [
+    20,
+    25
+   ],
+   "answer": "56.25%"
+  },
+  {
+   "id": "discount-113",
+   "kind": "disc_break_even",
+   "args": [
+    40,
+    20
+   ],
+   "answer": "100%"
+  },
+  {
+   "id": "discount-114",
+   "kind": "disc_break_even",
+   "args": [
+    50,
+    20
+   ],
+   "answer": "140%"
+  },
+  {
+   "id": "discount-115",
+   "kind": "disc_break_even",
+   "args": [
+    60,
+    25
+   ],
+   "answer": "212.5%"
+  },
+  {
+   "id": "discount-116",
+   "kind": "disc_actual",
+   "args": [
+    1200,
+    300
+   ],
+   "answer": "25%"
+  },
+  {
+   "id": "discount-117",
+   "kind": "disc_actual",
+   "args": [
+    1500,
+    300
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "discount-118",
+   "kind": "disc_actual",
+   "args": [
+    2000,
+    500
+   ],
+   "answer": "25%"
+  },
+  {
+   "id": "discount-119",
+   "kind": "disc_actual",
+   "args": [
+    2400,
+    600
+   ],
+   "answer": "25%"
+  },
+  {
+   "id": "discount-120",
+   "kind": "disc_actual",
+   "args": [
+    3200,
+    800
+   ],
+   "answer": "25%"
+  }
+ ]
+}

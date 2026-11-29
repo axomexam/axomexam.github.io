@@ -1,0 +1,1467 @@
+{
+ "leaf": "fractions-decimals",
+ "target": 120,
+ "items": [
+  {
+   "id": "fractions-decimals-002",
+   "kind": "frac_cmp",
+   "args": [
+    3,
+    4,
+    5,
+    7
+   ],
+   "answer": "3/4 > 5/7"
+  },
+  {
+   "id": "fractions-decimals-003",
+   "kind": "frac_cmp",
+   "args": [
+    7,
+    9,
+    5,
+    6
+   ],
+   "answer": "7/9 < 5/6"
+  },
+  {
+   "id": "fractions-decimals-004",
+   "kind": "frac_cmp",
+   "args": [
+    11,
+    15,
+    13,
+    18
+   ],
+   "answer": "11/15 > 13/18"
+  },
+  {
+   "id": "fractions-decimals-005",
+   "kind": "frac_cmp",
+   "args": [
+    9,
+    13,
+    7,
+    10
+   ],
+   "answer": "9/13 < 7/10"
+  },
+  {
+   "id": "fractions-decimals-006",
+   "kind": "frac_cmp",
+   "args": [
+    17,
+    20,
+    21,
+    25
+   ],
+   "answer": "17/20 > 21/25"
+  },
+  {
+   "id": "fractions-decimals-007",
+   "kind": "frac_cmp",
+   "args": [
+    8,
+    11,
+    13,
+    17
+   ],
+   "answer": "8/11 < 13/17"
+  },
+  {
+   "id": "fractions-decimals-008",
+   "kind": "order_frac",
+   "args": [
+    [
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "asc"
+   ],
+   "answer": "3/5 < 5/8 < 2/3"
+  },
+  {
+   "id": "fractions-decimals-009",
+   "kind": "order_frac",
+   "args": [
+    [
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "desc"
+   ],
+   "answer": "2/3 > 5/8 > 3/5"
+  },
+  {
+   "id": "fractions-decimals-010",
+   "kind": "order_frac",
+   "args": [
+    [
+     [
+      7,
+      10
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      11,
+      15
+     ]
+    ],
+    "asc"
+   ],
+   "answer": "2/3 < 7/10 < 11/15"
+  },
+  {
+   "id": "fractions-decimals-011",
+   "kind": "order_frac",
+   "args": [
+    [
+     [
+      7,
+      10
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      11,
+      15
+     ]
+    ],
+    "desc"
+   ],
+   "answer": "11/15 > 7/10 > 2/3"
+  },
+  {
+   "id": "fractions-decimals-012",
+   "kind": "order_frac",
+   "args": [
+    [
+     [
+      5,
+      6
+     ],
+     [
+      7,
+      9
+     ],
+     [
+      9,
+      11
+     ]
+    ],
+    "asc"
+   ],
+   "answer": "7/9 < 9/11 < 5/6"
+  },
+  {
+   "id": "fractions-decimals-013",
+   "kind": "order_frac",
+   "args": [
+    [
+     [
+      5,
+      6
+     ],
+     [
+      7,
+      9
+     ],
+     [
+      9,
+      11
+     ]
+    ],
+    "desc"
+   ],
+   "answer": "5/6 > 9/11 > 7/9"
+  },
+  {
+   "id": "fractions-decimals-014",
+   "kind": "order_frac",
+   "args": [
+    [
+     [
+      3,
+      7
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      5,
+      11
+     ]
+    ],
+    "asc"
+   ],
+   "answer": "3/7 < 4/9 < 5/11"
+  },
+  {
+   "id": "fractions-decimals-015",
+   "kind": "order_frac",
+   "args": [
+    [
+     [
+      3,
+      7
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      5,
+      11
+     ]
+    ],
+    "desc"
+   ],
+   "answer": "5/11 > 4/9 > 3/7"
+  },
+  {
+   "id": "fractions-decimals-016",
+   "kind": "order_frac",
+   "args": [
+    [
+     [
+      8,
+      15
+     ],
+     [
+      11,
+      20
+     ],
+     [
+      7,
+      12
+     ]
+    ],
+    "asc"
+   ],
+   "answer": "8/15 < 11/20 < 7/12"
+  },
+  {
+   "id": "fractions-decimals-017",
+   "kind": "order_frac",
+   "args": [
+    [
+     [
+      8,
+      15
+     ],
+     [
+      11,
+      20
+     ],
+     [
+      7,
+      12
+     ]
+    ],
+    "desc"
+   ],
+   "answer": "7/12 > 11/20 > 8/15"
+  },
+  {
+   "id": "fractions-decimals-018",
+   "kind": "order_frac",
+   "args": [
+    [
+     [
+      13,
+      18
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      11,
+      15
+     ]
+    ],
+    "asc"
+   ],
+   "answer": "7/10 < 13/18 < 11/15"
+  },
+  {
+   "id": "fractions-decimals-019",
+   "kind": "order_frac",
+   "args": [
+    [
+     [
+      13,
+      18
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      11,
+      15
+     ]
+    ],
+    "desc"
+   ],
+   "answer": "11/15 > 13/18 > 7/10"
+  },
+  {
+   "id": "fractions-decimals-020",
+   "kind": "frac_add",
+   "args": [
+    [
+     3,
+     4
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "answer": "19/12"
+  },
+  {
+   "id": "fractions-decimals-021",
+   "kind": "frac_add",
+   "args": [
+    [
+     2,
+     3
+    ],
+    [
+     7,
+     9
+    ]
+   ],
+   "answer": "13/9"
+  },
+  {
+   "id": "fractions-decimals-022",
+   "kind": "frac_add",
+   "args": [
+    [
+     5,
+     8
+    ],
+    [
+     7,
+     12
+    ]
+   ],
+   "answer": "29/24"
+  },
+  {
+   "id": "fractions-decimals-023",
+   "kind": "frac_add",
+   "args": [
+    [
+     4,
+     9
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "answer": "23/18"
+  },
+  {
+   "id": "fractions-decimals-024",
+   "kind": "frac_add",
+   "args": [
+    [
+     7,
+     10
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "answer": "13/10"
+  },
+  {
+   "id": "fractions-decimals-025",
+   "kind": "frac_add",
+   "args": [
+    [
+     5,
+     6
+    ],
+    [
+     7,
+     9
+    ]
+   ],
+   "answer": "29/18"
+  },
+  {
+   "id": "fractions-decimals-026",
+   "kind": "frac_sub",
+   "args": [
+    7,
+    8,
+    3,
+    5
+   ],
+   "answer": "11/40"
+  },
+  {
+   "id": "fractions-decimals-027",
+   "kind": "frac_sub",
+   "args": [
+    9,
+    10,
+    5,
+    6
+   ],
+   "answer": "1/15"
+  },
+  {
+   "id": "fractions-decimals-028",
+   "kind": "frac_sub",
+   "args": [
+    11,
+    12,
+    7,
+    9
+   ],
+   "answer": "5/36"
+  },
+  {
+   "id": "fractions-decimals-029",
+   "kind": "frac_sub",
+   "args": [
+    13,
+    15,
+    7,
+    10
+   ],
+   "answer": "1/6"
+  },
+  {
+   "id": "fractions-decimals-030",
+   "kind": "frac_sub",
+   "args": [
+    5,
+    6,
+    3,
+    8
+   ],
+   "answer": "11/24"
+  },
+  {
+   "id": "fractions-decimals-031",
+   "kind": "frac_sub",
+   "args": [
+    8,
+    9,
+    5,
+    12
+   ],
+   "answer": "17/36"
+  },
+  {
+   "id": "fractions-decimals-032",
+   "kind": "frac_mul",
+   "args": [
+    3,
+    5,
+    10,
+    9
+   ],
+   "answer": "2/3"
+  },
+  {
+   "id": "fractions-decimals-033",
+   "kind": "frac_mul",
+   "args": [
+    4,
+    7,
+    21,
+    8
+   ],
+   "answer": "3/2"
+  },
+  {
+   "id": "fractions-decimals-034",
+   "kind": "frac_mul",
+   "args": [
+    5,
+    12,
+    8,
+    15
+   ],
+   "answer": "2/9"
+  },
+  {
+   "id": "fractions-decimals-035",
+   "kind": "frac_mul",
+   "args": [
+    7,
+    9,
+    18,
+    35
+   ],
+   "answer": "2/5"
+  },
+  {
+   "id": "fractions-decimals-036",
+   "kind": "frac_mul",
+   "args": [
+    6,
+    11,
+    33,
+    16
+   ],
+   "answer": "9/8"
+  },
+  {
+   "id": "fractions-decimals-037",
+   "kind": "frac_mul",
+   "args": [
+    9,
+    14,
+    28,
+    27
+   ],
+   "answer": "2/3"
+  },
+  {
+   "id": "fractions-decimals-038",
+   "kind": "frac_div",
+   "args": [
+    3,
+    4,
+    9,
+    16
+   ],
+   "answer": "4/3"
+  },
+  {
+   "id": "fractions-decimals-039",
+   "kind": "frac_div",
+   "args": [
+    5,
+    6,
+    10,
+    21
+   ],
+   "answer": "7/4"
+  },
+  {
+   "id": "fractions-decimals-040",
+   "kind": "frac_div",
+   "args": [
+    7,
+    8,
+    21,
+    32
+   ],
+   "answer": "4/3"
+  },
+  {
+   "id": "fractions-decimals-041",
+   "kind": "frac_div",
+   "args": [
+    4,
+    9,
+    8,
+    27
+   ],
+   "answer": "3/2"
+  },
+  {
+   "id": "fractions-decimals-042",
+   "kind": "frac_div",
+   "args": [
+    9,
+    10,
+    27,
+    40
+   ],
+   "answer": "4/3"
+  },
+  {
+   "id": "fractions-decimals-043",
+   "kind": "frac_div",
+   "args": [
+    8,
+    15,
+    16,
+    45
+   ],
+   "answer": "3/2"
+  },
+  {
+   "id": "fractions-decimals-044",
+   "kind": "complex_frac",
+   "args": [
+    1,
+    2,
+    1,
+    3,
+    1,
+    4
+   ],
+   "answer": "10/3"
+  },
+  {
+   "id": "fractions-decimals-045",
+   "kind": "complex_frac",
+   "args": [
+    2,
+    3,
+    3,
+    4,
+    5,
+    6
+   ],
+   "answer": "17/10"
+  },
+  {
+   "id": "fractions-decimals-046",
+   "kind": "complex_frac",
+   "args": [
+    3,
+    5,
+    7,
+    10,
+    2,
+    5
+   ],
+   "answer": "13/4"
+  },
+  {
+   "id": "fractions-decimals-047",
+   "kind": "complex_frac",
+   "args": [
+    5,
+    8,
+    3,
+    4,
+    15,
+    16
+   ],
+   "answer": "22/15"
+  },
+  {
+   "id": "fractions-decimals-048",
+   "kind": "complex_frac",
+   "args": [
+    4,
+    7,
+    2,
+    5,
+    8,
+    35
+   ],
+   "answer": "17/4"
+  },
+  {
+   "id": "fractions-decimals-049",
+   "kind": "complex_frac",
+   "args": [
+    7,
+    12,
+    5,
+    6,
+    7,
+    10
+   ],
+   "answer": "85/42"
+  },
+  {
+   "id": "fractions-decimals-050",
+   "kind": "frac_of",
+   "args": [
+    3,
+    5,
+    250
+   ],
+   "answer": "150"
+  },
+  {
+   "id": "fractions-decimals-051",
+   "kind": "frac_of",
+   "args": [
+    4,
+    7,
+    420
+   ],
+   "answer": "240"
+  },
+  {
+   "id": "fractions-decimals-052",
+   "kind": "frac_of",
+   "args": [
+    5,
+    8,
+    640
+   ],
+   "answer": "400"
+  },
+  {
+   "id": "fractions-decimals-053",
+   "kind": "frac_of",
+   "args": [
+    7,
+    12,
+    720
+   ],
+   "answer": "420"
+  },
+  {
+   "id": "fractions-decimals-054",
+   "kind": "frac_of",
+   "args": [
+    9,
+    20,
+    800
+   ],
+   "answer": "360"
+  },
+  {
+   "id": "fractions-decimals-055",
+   "kind": "frac_of",
+   "args": [
+    11,
+    15,
+    900
+   ],
+   "answer": "660"
+  },
+  {
+   "id": "fractions-decimals-056",
+   "kind": "mixed_op",
+   "args": [
+    3,
+    2,
+    5,
+    2,
+    3,
+    7,
+    "+"
+   ],
+   "answer": "5 29/35"
+  },
+  {
+   "id": "fractions-decimals-057",
+   "kind": "mixed_op",
+   "args": [
+    3,
+    1,
+    3,
+    2,
+    3,
+    5,
+    "+"
+   ],
+   "answer": "5 14/15"
+  },
+  {
+   "id": "fractions-decimals-058",
+   "kind": "mixed_op",
+   "args": [
+    5,
+    2,
+    7,
+    2,
+    5,
+    7,
+    "-"
+   ],
+   "answer": "2 4/7"
+  },
+  {
+   "id": "fractions-decimals-059",
+   "kind": "mixed_op",
+   "args": [
+    4,
+    3,
+    8,
+    1,
+    5,
+    6,
+    "-"
+   ],
+   "answer": "2 13/24"
+  },
+  {
+   "id": "fractions-decimals-060",
+   "kind": "mixed_op",
+   "args": [
+    2,
+    5,
+    9,
+    3,
+    2,
+    3,
+    "+"
+   ],
+   "answer": "6 2/9"
+  },
+  {
+   "id": "fractions-decimals-061",
+   "kind": "mixed_op",
+   "args": [
+    6,
+    1,
+    4,
+    2,
+    7,
+    8,
+    "-"
+   ],
+   "answer": "3 3/8"
+  },
+  {
+   "id": "fractions-decimals-062",
+   "kind": "rec_to_frac",
+   "args": [
+    "3"
+   ],
+   "answer": "1/3"
+  },
+  {
+   "id": "fractions-decimals-063",
+   "kind": "rec_to_frac",
+   "args": [
+    "6"
+   ],
+   "answer": "2/3"
+  },
+  {
+   "id": "fractions-decimals-064",
+   "kind": "rec_to_frac",
+   "args": [
+    "27"
+   ],
+   "answer": "3/11"
+  },
+  {
+   "id": "fractions-decimals-065",
+   "kind": "rec_to_frac",
+   "args": [
+    "45"
+   ],
+   "answer": "5/11"
+  },
+  {
+   "id": "fractions-decimals-066",
+   "kind": "rec_to_frac",
+   "args": [
+    "63"
+   ],
+   "answer": "7/11"
+  },
+  {
+   "id": "fractions-decimals-067",
+   "kind": "rec_to_frac",
+   "args": [
+    "135"
+   ],
+   "answer": "5/37"
+  },
+  {
+   "id": "fractions-decimals-068",
+   "kind": "to_decimal",
+   "args": [
+    7,
+    8
+   ],
+   "answer": "0.875"
+  },
+  {
+   "id": "fractions-decimals-069",
+   "kind": "to_decimal",
+   "args": [
+    9,
+    16
+   ],
+   "answer": "0.5625"
+  },
+  {
+   "id": "fractions-decimals-070",
+   "kind": "to_decimal",
+   "args": [
+    13,
+    20
+   ],
+   "answer": "0.65"
+  },
+  {
+   "id": "fractions-decimals-071",
+   "kind": "to_decimal",
+   "args": [
+    11,
+    25
+   ],
+   "answer": "0.44"
+  },
+  {
+   "id": "fractions-decimals-072",
+   "kind": "to_decimal",
+   "args": [
+    17,
+    40
+   ],
+   "answer": "0.425"
+  },
+  {
+   "id": "fractions-decimals-073",
+   "kind": "to_decimal",
+   "args": [
+    19,
+    50
+   ],
+   "answer": "0.38"
+  },
+  {
+   "id": "fractions-decimals-074",
+   "kind": "dec_op",
+   "args": [
+    "12.45",
+    "7.8",
+    "+"
+   ],
+   "answer": "20.25"
+  },
+  {
+   "id": "fractions-decimals-075",
+   "kind": "dec_op",
+   "args": [
+    "9.06",
+    "4.7",
+    "-"
+   ],
+   "answer": "4.36"
+  },
+  {
+   "id": "fractions-decimals-076",
+   "kind": "dec_op",
+   "args": [
+    "15.375",
+    "8.25",
+    "+"
+   ],
+   "answer": "23.625"
+  },
+  {
+   "id": "fractions-decimals-077",
+   "kind": "dec_op",
+   "args": [
+    "20.5",
+    "13.75",
+    "-"
+   ],
+   "answer": "6.75"
+  },
+  {
+   "id": "fractions-decimals-078",
+   "kind": "dec_op",
+   "args": [
+    "6.125",
+    "9.5",
+    "+"
+   ],
+   "answer": "15.625"
+  },
+  {
+   "id": "fractions-decimals-079",
+   "kind": "dec_op",
+   "args": [
+    "18.04",
+    "9.86",
+    "-"
+   ],
+   "answer": "8.18"
+  },
+  {
+   "id": "fractions-decimals-080",
+   "kind": "dec_op",
+   "args": [
+    "2.5",
+    "1.6",
+    "x"
+   ],
+   "answer": "4"
+  },
+  {
+   "id": "fractions-decimals-081",
+   "kind": "dec_op",
+   "args": [
+    "0.75",
+    "0.4",
+    "x"
+   ],
+   "answer": "0.3"
+  },
+  {
+   "id": "fractions-decimals-082",
+   "kind": "dec_op",
+   "args": [
+    "4.8",
+    "1.2",
+    "/"
+   ],
+   "answer": "4"
+  },
+  {
+   "id": "fractions-decimals-083",
+   "kind": "dec_op",
+   "args": [
+    "9.6",
+    "0.8",
+    "/"
+   ],
+   "answer": "12"
+  },
+  {
+   "id": "fractions-decimals-084",
+   "kind": "dec_op",
+   "args": [
+    "3.25",
+    "4",
+    "x"
+   ],
+   "answer": "13"
+  },
+  {
+   "id": "fractions-decimals-085",
+   "kind": "dec_op",
+   "args": [
+    "12.6",
+    "0.7",
+    "/"
+   ],
+   "answer": "18"
+  },
+  {
+   "id": "fractions-decimals-086",
+   "kind": "order_dec",
+   "args": [
+    [
+     "0.3",
+     "0.29",
+     "0.301"
+    ]
+   ],
+   "answer": "0.29 < 0.3 < 0.301"
+  },
+  {
+   "id": "fractions-decimals-087",
+   "kind": "order_dec",
+   "args": [
+    [
+     "0.45",
+     "0.405",
+     "0.5"
+    ]
+   ],
+   "answer": "0.405 < 0.45 < 0.5"
+  },
+  {
+   "id": "fractions-decimals-088",
+   "kind": "order_dec",
+   "args": [
+    [
+     "1.2",
+     "1.19",
+     "1.205"
+    ]
+   ],
+   "answer": "1.19 < 1.2 < 1.205"
+  },
+  {
+   "id": "fractions-decimals-089",
+   "kind": "order_dec",
+   "args": [
+    [
+     "0.08",
+     "0.8",
+     "0.081"
+    ]
+   ],
+   "answer": "0.08 < 0.081 < 0.8"
+  },
+  {
+   "id": "fractions-decimals-090",
+   "kind": "order_dec",
+   "args": [
+    [
+     "2.35",
+     "2.305",
+     "2.4"
+    ]
+   ],
+   "answer": "2.305 < 2.35 < 2.4"
+  },
+  {
+   "id": "fractions-decimals-091",
+   "kind": "order_dec",
+   "args": [
+    [
+     "0.6",
+     "0.606",
+     "0.66"
+    ]
+   ],
+   "answer": "0.6 < 0.606 < 0.66"
+  },
+  {
+   "id": "fractions-decimals-092",
+   "kind": "between",
+   "args": [
+    2,
+    3,
+    3,
+    4,
+    5,
+    7
+   ],
+   "answer": "5/7"
+  },
+  {
+   "id": "fractions-decimals-093",
+   "kind": "between",
+   "args": [
+    3,
+    5,
+    2,
+    3,
+    5,
+    8
+   ],
+   "answer": "5/8"
+  },
+  {
+   "id": "fractions-decimals-094",
+   "kind": "between",
+   "args": [
+    5,
+    8,
+    3,
+    4,
+    11,
+    16
+   ],
+   "answer": "11/16"
+  },
+  {
+   "id": "fractions-decimals-095",
+   "kind": "between",
+   "args": [
+    4,
+    7,
+    2,
+    3,
+    13,
+    21
+   ],
+   "answer": "13/21"
+  },
+  {
+   "id": "fractions-decimals-096",
+   "kind": "between",
+   "args": [
+    7,
+    10,
+    3,
+    4,
+    5,
+    7
+   ],
+   "answer": "5/7"
+  },
+  {
+   "id": "fractions-decimals-097",
+   "kind": "between",
+   "args": [
+    8,
+    15,
+    3,
+    5,
+    5,
+    9
+   ],
+   "answer": "5/9"
+  },
+  {
+   "id": "fractions-decimals-098",
+   "kind": "expr_add_mul",
+   "args": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    19
+   ],
+   "answer": "2/3"
+  },
+  {
+   "id": "fractions-decimals-099",
+   "kind": "expr_add_mul",
+   "args": [
+    2,
+    3,
+    4,
+    5,
+    9,
+    11
+   ],
+   "answer": "6/5"
+  },
+  {
+   "id": "fractions-decimals-100",
+   "kind": "expr_add_mul",
+   "args": [
+    5,
+    6,
+    7,
+    9,
+    12,
+    29
+   ],
+   "answer": "2/3"
+  },
+  {
+   "id": "fractions-decimals-101",
+   "kind": "expr_add_mul",
+   "args": [
+    7,
+    8,
+    5,
+    12,
+    18,
+    31
+   ],
+   "answer": "3/4"
+  },
+  {
+   "id": "fractions-decimals-102",
+   "kind": "expr_add_mul",
+   "args": [
+    4,
+    5,
+    3,
+    7,
+    14,
+    43
+   ],
+   "answer": "2/5"
+  },
+  {
+   "id": "fractions-decimals-103",
+   "kind": "expr_add_mul",
+   "args": [
+    9,
+    10,
+    2,
+    3,
+    20,
+    47
+   ],
+   "answer": "2/3"
+  },
+  {
+   "id": "fractions-decimals-104",
+   "kind": "remaining",
+   "args": [
+    2,
+    5,
+    1,
+    3
+   ],
+   "answer": "2/5"
+  },
+  {
+   "id": "fractions-decimals-105",
+   "kind": "remaining",
+   "args": [
+    3,
+    7,
+    1,
+    2
+   ],
+   "answer": "2/7"
+  },
+  {
+   "id": "fractions-decimals-106",
+   "kind": "remaining",
+   "args": [
+    1,
+    4,
+    2,
+    3
+   ],
+   "answer": "1/4"
+  },
+  {
+   "id": "fractions-decimals-107",
+   "kind": "remaining",
+   "args": [
+    2,
+    3,
+    1,
+    4
+   ],
+   "answer": "1/4"
+  },
+  {
+   "id": "fractions-decimals-108",
+   "kind": "remaining",
+   "args": [
+    3,
+    8,
+    2,
+    5
+   ],
+   "answer": "3/8"
+  },
+  {
+   "id": "fractions-decimals-109",
+   "kind": "remaining",
+   "args": [
+    4,
+    9,
+    1,
+    3
+   ],
+   "answer": "10/27"
+  },
+  {
+   "id": "fractions-decimals-110",
+   "kind": "reciprocal",
+   "args": [
+    2,
+    3,
+    5
+   ],
+   "answer": "5/13"
+  },
+  {
+   "id": "fractions-decimals-111",
+   "kind": "reciprocal",
+   "args": [
+    3,
+    2,
+    7
+   ],
+   "answer": "7/23"
+  },
+  {
+   "id": "fractions-decimals-112",
+   "kind": "reciprocal",
+   "args": [
+    4,
+    5,
+    9
+   ],
+   "answer": "9/41"
+  },
+  {
+   "id": "fractions-decimals-113",
+   "kind": "reciprocal",
+   "args": [
+    5,
+    1,
+    6
+   ],
+   "answer": "6/31"
+  },
+  {
+   "id": "fractions-decimals-114",
+   "kind": "reciprocal",
+   "args": [
+    2,
+    7,
+    8
+   ],
+   "answer": "8/23"
+  },
+  {
+   "id": "fractions-decimals-115",
+   "kind": "reciprocal",
+   "args": [
+    6,
+    3,
+    11
+   ],
+   "answer": "11/69"
+  },
+  {
+   "id": "fractions-decimals-116",
+   "kind": "dec_cmp",
+   "args": [
+    "0.7",
+    "0.68"
+   ],
+   "answer": "0.7 > 0.68"
+  },
+  {
+   "id": "fractions-decimals-117",
+   "kind": "dec_cmp",
+   "args": [
+    "0.45",
+    "0.5"
+   ],
+   "answer": "0.45 < 0.5"
+  },
+  {
+   "id": "fractions-decimals-118",
+   "kind": "dec_cmp",
+   "args": [
+    "1.09",
+    "1.1"
+   ],
+   "answer": "1.09 < 1.1"
+  },
+  {
+   "id": "fractions-decimals-119",
+   "kind": "dec_cmp",
+   "args": [
+    "2.3",
+    "2.29"
+   ],
+   "answer": "2.3 > 2.29"
+  },
+  {
+   "id": "fractions-decimals-120",
+   "kind": "dec_cmp",
+   "args": [
+    "0.303",
+    "0.33"
+   ],
+   "answer": "0.303 < 0.33"
+  }
+ ]
+}

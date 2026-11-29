@@ -1,0 +1,1088 @@
+{
+ "leaf": "profit-loss",
+ "target": 120,
+ "items": [
+  {
+   "id": "profit-loss-002",
+   "kind": "pl_profit_pct",
+   "args": [
+    600,
+    750
+   ],
+   "answer": "25%"
+  },
+  {
+   "id": "profit-loss-003",
+   "kind": "pl_profit_pct",
+   "args": [
+    1000,
+    1150
+   ],
+   "answer": "15%"
+  },
+  {
+   "id": "profit-loss-004",
+   "kind": "pl_profit_pct",
+   "args": [
+    1400,
+    1750
+   ],
+   "answer": "25%"
+  },
+  {
+   "id": "profit-loss-005",
+   "kind": "pl_profit_pct",
+   "args": [
+    720,
+    900
+   ],
+   "answer": "25%"
+  },
+  {
+   "id": "profit-loss-006",
+   "kind": "pl_profit_pct",
+   "args": [
+    850,
+    1020
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "profit-loss-007",
+   "kind": "pl_profit_pct",
+   "args": [
+    950,
+    1140
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "profit-loss-008",
+   "kind": "pl_loss_pct",
+   "args": [
+    600,
+    480
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "profit-loss-009",
+   "kind": "pl_loss_pct",
+   "args": [
+    900,
+    810
+   ],
+   "answer": "10%"
+  },
+  {
+   "id": "profit-loss-010",
+   "kind": "pl_loss_pct",
+   "args": [
+    1400,
+    1120
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "profit-loss-011",
+   "kind": "pl_loss_pct",
+   "args": [
+    720,
+    630
+   ],
+   "answer": "12.5%"
+  },
+  {
+   "id": "profit-loss-012",
+   "kind": "pl_loss_pct",
+   "args": [
+    850,
+    680
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "profit-loss-013",
+   "kind": "pl_loss_pct",
+   "args": [
+    950,
+    855
+   ],
+   "answer": "10%"
+  },
+  {
+   "id": "profit-loss-014",
+   "kind": "pl_sp_profit",
+   "args": [
+    600,
+    25
+   ],
+   "answer": "Rs 750"
+  },
+  {
+   "id": "profit-loss-015",
+   "kind": "pl_sp_profit",
+   "args": [
+    1000,
+    15
+   ],
+   "answer": "Rs 1150"
+  },
+  {
+   "id": "profit-loss-016",
+   "kind": "pl_sp_profit",
+   "args": [
+    1400,
+    25
+   ],
+   "answer": "Rs 1750"
+  },
+  {
+   "id": "profit-loss-017",
+   "kind": "pl_sp_profit",
+   "args": [
+    720,
+    25
+   ],
+   "answer": "Rs 900"
+  },
+  {
+   "id": "profit-loss-018",
+   "kind": "pl_sp_profit",
+   "args": [
+    850,
+    20
+   ],
+   "answer": "Rs 1020"
+  },
+  {
+   "id": "profit-loss-019",
+   "kind": "pl_sp_profit",
+   "args": [
+    950,
+    20
+   ],
+   "answer": "Rs 1140"
+  },
+  {
+   "id": "profit-loss-020",
+   "kind": "pl_sp_loss",
+   "args": [
+    600,
+    20
+   ],
+   "answer": "Rs 480"
+  },
+  {
+   "id": "profit-loss-021",
+   "kind": "pl_sp_loss",
+   "args": [
+    900,
+    10
+   ],
+   "answer": "Rs 810"
+  },
+  {
+   "id": "profit-loss-022",
+   "kind": "pl_sp_loss",
+   "args": [
+    1400,
+    20
+   ],
+   "answer": "Rs 1120"
+  },
+  {
+   "id": "profit-loss-023",
+   "kind": "pl_sp_loss",
+   "args": [
+    720,
+    12.5
+   ],
+   "answer": "Rs 630"
+  },
+  {
+   "id": "profit-loss-024",
+   "kind": "pl_sp_loss",
+   "args": [
+    850,
+    20
+   ],
+   "answer": "Rs 680"
+  },
+  {
+   "id": "profit-loss-025",
+   "kind": "pl_sp_loss",
+   "args": [
+    950,
+    10
+   ],
+   "answer": "Rs 855"
+  },
+  {
+   "id": "profit-loss-026",
+   "kind": "pl_cp_profit",
+   "args": [
+    750,
+    25
+   ],
+   "answer": "Rs 600"
+  },
+  {
+   "id": "profit-loss-027",
+   "kind": "pl_cp_profit",
+   "args": [
+    1150,
+    15
+   ],
+   "answer": "Rs 1000"
+  },
+  {
+   "id": "profit-loss-028",
+   "kind": "pl_cp_profit",
+   "args": [
+    1750,
+    25
+   ],
+   "answer": "Rs 1400"
+  },
+  {
+   "id": "profit-loss-029",
+   "kind": "pl_cp_profit",
+   "args": [
+    900,
+    25
+   ],
+   "answer": "Rs 720"
+  },
+  {
+   "id": "profit-loss-030",
+   "kind": "pl_cp_profit",
+   "args": [
+    1020,
+    20
+   ],
+   "answer": "Rs 850"
+  },
+  {
+   "id": "profit-loss-031",
+   "kind": "pl_cp_profit",
+   "args": [
+    1140,
+    20
+   ],
+   "answer": "Rs 950"
+  },
+  {
+   "id": "profit-loss-032",
+   "kind": "pl_cp_loss",
+   "args": [
+    480,
+    20
+   ],
+   "answer": "Rs 600"
+  },
+  {
+   "id": "profit-loss-033",
+   "kind": "pl_cp_loss",
+   "args": [
+    810,
+    10
+   ],
+   "answer": "Rs 900"
+  },
+  {
+   "id": "profit-loss-034",
+   "kind": "pl_cp_loss",
+   "args": [
+    1120,
+    20
+   ],
+   "answer": "Rs 1400"
+  },
+  {
+   "id": "profit-loss-035",
+   "kind": "pl_cp_loss",
+   "args": [
+    630,
+    12.5
+   ],
+   "answer": "Rs 720"
+  },
+  {
+   "id": "profit-loss-036",
+   "kind": "pl_cp_loss",
+   "args": [
+    680,
+    20
+   ],
+   "answer": "Rs 850"
+  },
+  {
+   "id": "profit-loss-037",
+   "kind": "pl_cp_loss",
+   "args": [
+    855,
+    10
+   ],
+   "answer": "Rs 950"
+  },
+  {
+   "id": "profit-loss-038",
+   "kind": "pl_profit_amt",
+   "args": [
+    600,
+    750
+   ],
+   "answer": "Rs 150"
+  },
+  {
+   "id": "profit-loss-039",
+   "kind": "pl_profit_amt",
+   "args": [
+    1000,
+    1150
+   ],
+   "answer": "Rs 150"
+  },
+  {
+   "id": "profit-loss-040",
+   "kind": "pl_profit_amt",
+   "args": [
+    1400,
+    1750
+   ],
+   "answer": "Rs 350"
+  },
+  {
+   "id": "profit-loss-041",
+   "kind": "pl_profit_amt",
+   "args": [
+    720,
+    900
+   ],
+   "answer": "Rs 180"
+  },
+  {
+   "id": "profit-loss-042",
+   "kind": "pl_profit_amt",
+   "args": [
+    850,
+    1020
+   ],
+   "answer": "Rs 170"
+  },
+  {
+   "id": "profit-loss-043",
+   "kind": "pl_profit_amt",
+   "args": [
+    950,
+    1140
+   ],
+   "answer": "Rs 190"
+  },
+  {
+   "id": "profit-loss-044",
+   "kind": "pl_loss_amt",
+   "args": [
+    600,
+    480
+   ],
+   "answer": "Rs 120"
+  },
+  {
+   "id": "profit-loss-045",
+   "kind": "pl_loss_amt",
+   "args": [
+    900,
+    810
+   ],
+   "answer": "Rs 90"
+  },
+  {
+   "id": "profit-loss-046",
+   "kind": "pl_loss_amt",
+   "args": [
+    1400,
+    1120
+   ],
+   "answer": "Rs 280"
+  },
+  {
+   "id": "profit-loss-047",
+   "kind": "pl_loss_amt",
+   "args": [
+    720,
+    630
+   ],
+   "answer": "Rs 90"
+  },
+  {
+   "id": "profit-loss-048",
+   "kind": "pl_loss_amt",
+   "args": [
+    850,
+    680
+   ],
+   "answer": "Rs 170"
+  },
+  {
+   "id": "profit-loss-049",
+   "kind": "pl_loss_amt",
+   "args": [
+    950,
+    855
+   ],
+   "answer": "Rs 95"
+  },
+  {
+   "id": "profit-loss-050",
+   "kind": "pl_two_items",
+   "args": [
+    10
+   ],
+   "answer": "1%"
+  },
+  {
+   "id": "profit-loss-051",
+   "kind": "pl_two_items",
+   "args": [
+    20
+   ],
+   "answer": "4%"
+  },
+  {
+   "id": "profit-loss-052",
+   "kind": "pl_two_items",
+   "args": [
+    25
+   ],
+   "answer": "6.25%"
+  },
+  {
+   "id": "profit-loss-053",
+   "kind": "pl_two_items",
+   "args": [
+    30
+   ],
+   "answer": "9%"
+  },
+  {
+   "id": "profit-loss-054",
+   "kind": "pl_two_items",
+   "args": [
+    40
+   ],
+   "answer": "16%"
+  },
+  {
+   "id": "profit-loss-055",
+   "kind": "pl_two_items",
+   "args": [
+    50
+   ],
+   "answer": "25%"
+  },
+  {
+   "id": "profit-loss-056",
+   "kind": "pl_false_weight",
+   "args": [
+    1000,
+    800
+   ],
+   "answer": "25%"
+  },
+  {
+   "id": "profit-loss-057",
+   "kind": "pl_false_weight",
+   "args": [
+    900,
+    750
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "profit-loss-058",
+   "kind": "pl_false_weight",
+   "args": [
+    1200,
+    1000
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "profit-loss-059",
+   "kind": "pl_false_weight",
+   "args": [
+    1000,
+    625
+   ],
+   "answer": "60%"
+  },
+  {
+   "id": "profit-loss-060",
+   "kind": "pl_false_weight",
+   "args": [
+    1500,
+    1200
+   ],
+   "answer": "25%"
+  },
+  {
+   "id": "profit-loss-061",
+   "kind": "pl_false_weight",
+   "args": [
+    800,
+    640
+   ],
+   "answer": "25%"
+  },
+  {
+   "id": "profit-loss-062",
+   "kind": "pl_markup_discount",
+   "args": [
+    40,
+    20
+   ],
+   "answer": "12%"
+  },
+  {
+   "id": "profit-loss-063",
+   "kind": "pl_markup_discount",
+   "args": [
+    50,
+    20
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "profit-loss-064",
+   "kind": "pl_markup_discount",
+   "args": [
+    60,
+    25
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "profit-loss-065",
+   "kind": "pl_markup_discount",
+   "args": [
+    30,
+    10
+   ],
+   "answer": "17%"
+  },
+  {
+   "id": "profit-loss-066",
+   "kind": "pl_markup_discount",
+   "args": [
+    25,
+    10
+   ],
+   "answer": "12.5%"
+  },
+  {
+   "id": "profit-loss-067",
+   "kind": "pl_markup_discount",
+   "args": [
+    75,
+    40
+   ],
+   "answer": "5%"
+  },
+  {
+   "id": "profit-loss-068",
+   "kind": "pl_ratio",
+   "args": [
+    4,
+    5
+   ],
+   "answer": "25%"
+  },
+  {
+   "id": "profit-loss-069",
+   "kind": "pl_ratio",
+   "args": [
+    5,
+    6
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "profit-loss-070",
+   "kind": "pl_ratio",
+   "args": [
+    8,
+    9
+   ],
+   "answer": "12.5%"
+  },
+  {
+   "id": "profit-loss-071",
+   "kind": "pl_ratio",
+   "args": [
+    10,
+    12
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "profit-loss-072",
+   "kind": "pl_ratio",
+   "args": [
+    12,
+    15
+   ],
+   "answer": "25%"
+  },
+  {
+   "id": "profit-loss-073",
+   "kind": "pl_ratio",
+   "args": [
+    15,
+    18
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "profit-loss-074",
+   "kind": "pl_equal_cp",
+   "args": [
+    20,
+    10
+   ],
+   "answer": "5%"
+  },
+  {
+   "id": "profit-loss-075",
+   "kind": "pl_equal_cp",
+   "args": [
+    30,
+    20
+   ],
+   "answer": "5%"
+  },
+  {
+   "id": "profit-loss-076",
+   "kind": "pl_equal_cp",
+   "args": [
+    25,
+    15
+   ],
+   "answer": "5%"
+  },
+  {
+   "id": "profit-loss-077",
+   "kind": "pl_equal_cp",
+   "args": [
+    40,
+    20
+   ],
+   "answer": "10%"
+  },
+  {
+   "id": "profit-loss-078",
+   "kind": "pl_equal_cp",
+   "args": [
+    50,
+    30
+   ],
+   "answer": "10%"
+  },
+  {
+   "id": "profit-loss-079",
+   "kind": "pl_equal_cp",
+   "args": [
+    60,
+    40
+   ],
+   "answer": "10%"
+  },
+  {
+   "id": "profit-loss-080",
+   "kind": "pl_sell_to_gain",
+   "args": [
+    600,
+    540
+   ],
+   "answer": "10%"
+  },
+  {
+   "id": "profit-loss-081",
+   "kind": "pl_sell_to_gain",
+   "args": [
+    900,
+    810
+   ],
+   "answer": "10%"
+  },
+  {
+   "id": "profit-loss-082",
+   "kind": "pl_sell_to_gain",
+   "args": [
+    1400,
+    1260
+   ],
+   "answer": "10%"
+  },
+  {
+   "id": "profit-loss-083",
+   "kind": "pl_sell_to_gain",
+   "args": [
+    720,
+    630
+   ],
+   "answer": "12.5%"
+  },
+  {
+   "id": "profit-loss-084",
+   "kind": "pl_sell_to_gain",
+   "args": [
+    850,
+    765
+   ],
+   "answer": "10%"
+  },
+  {
+   "id": "profit-loss-085",
+   "kind": "pl_sell_to_gain",
+   "args": [
+    950,
+    855
+   ],
+   "answer": "10%"
+  },
+  {
+   "id": "profit-loss-086",
+   "kind": "pl_fraction",
+   "args": [
+    4,
+    5
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "profit-loss-087",
+   "kind": "pl_fraction",
+   "args": [
+    5,
+    8
+   ],
+   "answer": "37.5%"
+  },
+  {
+   "id": "profit-loss-088",
+   "kind": "pl_fraction",
+   "args": [
+    3,
+    4
+   ],
+   "answer": "25%"
+  },
+  {
+   "id": "profit-loss-089",
+   "kind": "pl_fraction",
+   "args": [
+    7,
+    10
+   ],
+   "answer": "30%"
+  },
+  {
+   "id": "profit-loss-090",
+   "kind": "pl_fraction",
+   "args": [
+    9,
+    10
+   ],
+   "answer": "10%"
+  },
+  {
+   "id": "profit-loss-091",
+   "kind": "pl_fraction",
+   "args": [
+    11,
+    20
+   ],
+   "answer": "45%"
+  },
+  {
+   "id": "profit-loss-092",
+   "kind": "pl_double",
+   "args": [
+    "2"
+   ],
+   "answer": "100%"
+  },
+  {
+   "id": "profit-loss-093",
+   "kind": "pl_double",
+   "args": [
+    "3"
+   ],
+   "answer": "200%"
+  },
+  {
+   "id": "profit-loss-094",
+   "kind": "pl_double",
+   "args": [
+    "1.5"
+   ],
+   "answer": "50%"
+  },
+  {
+   "id": "profit-loss-095",
+   "kind": "pl_double",
+   "args": [
+    "2.5"
+   ],
+   "answer": "150%"
+  },
+  {
+   "id": "profit-loss-096",
+   "kind": "pl_double",
+   "args": [
+    "4"
+   ],
+   "answer": "300%"
+  },
+  {
+   "id": "profit-loss-097",
+   "kind": "pl_double",
+   "args": [
+    "1.25"
+   ],
+   "answer": "25%"
+  },
+  {
+   "id": "profit-loss-098",
+   "kind": "pl_chain",
+   "args": [
+    10,
+    20,
+    1650
+   ],
+   "answer": "Rs 1250"
+  },
+  {
+   "id": "profit-loss-099",
+   "kind": "pl_chain",
+   "args": [
+    20,
+    10,
+    1650
+   ],
+   "answer": "Rs 1250"
+  },
+  {
+   "id": "profit-loss-100",
+   "kind": "pl_chain",
+   "args": [
+    15,
+    20,
+    2070
+   ],
+   "answer": "Rs 1500"
+  },
+  {
+   "id": "profit-loss-101",
+   "kind": "pl_chain",
+   "args": [
+    20,
+    15,
+    2070
+   ],
+   "answer": "Rs 1500"
+  },
+  {
+   "id": "profit-loss-102",
+   "kind": "pl_chain",
+   "args": [
+    25,
+    20,
+    2250
+   ],
+   "answer": "Rs 1500"
+  },
+  {
+   "id": "profit-loss-103",
+   "kind": "pl_chain",
+   "args": [
+    20,
+    25,
+    2250
+   ],
+   "answer": "Rs 1500"
+  },
+  {
+   "id": "profit-loss-104",
+   "kind": "pl_articles",
+   "args": [
+    14,
+    10
+   ],
+   "answer": "40%"
+  },
+  {
+   "id": "profit-loss-105",
+   "kind": "pl_articles",
+   "args": [
+    18,
+    12
+   ],
+   "answer": "50%"
+  },
+  {
+   "id": "profit-loss-106",
+   "kind": "pl_articles",
+   "args": [
+    21,
+    15
+   ],
+   "answer": "40%"
+  },
+  {
+   "id": "profit-loss-107",
+   "kind": "pl_articles",
+   "args": [
+    24,
+    16
+   ],
+   "answer": "50%"
+  },
+  {
+   "id": "profit-loss-108",
+   "kind": "pl_articles",
+   "args": [
+    28,
+    20
+   ],
+   "answer": "40%"
+  },
+  {
+   "id": "profit-loss-109",
+   "kind": "pl_articles",
+   "args": [
+    35,
+    25
+   ],
+   "answer": "40%"
+  },
+  {
+   "id": "profit-loss-110",
+   "kind": "pl_mix",
+   "args": [
+    2,
+    20,
+    3,
+    30
+   ],
+   "answer": "26%"
+  },
+  {
+   "id": "profit-loss-111",
+   "kind": "pl_mix",
+   "args": [
+    3,
+    10,
+    2,
+    25
+   ],
+   "answer": "16%"
+  },
+  {
+   "id": "profit-loss-112",
+   "kind": "pl_mix",
+   "args": [
+    4,
+    15,
+    1,
+    40
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "profit-loss-113",
+   "kind": "pl_mix",
+   "args": [
+    5,
+    20,
+    3,
+    40
+   ],
+   "answer": "27.5%"
+  },
+  {
+   "id": "profit-loss-114",
+   "kind": "pl_mix",
+   "args": [
+    2,
+    25,
+    3,
+    50
+   ],
+   "answer": "40%"
+  },
+  {
+   "id": "profit-loss-115",
+   "kind": "pl_mix",
+   "args": [
+    1,
+    10,
+    4,
+    30
+   ],
+   "answer": "26%"
+  },
+  {
+   "id": "profit-loss-116",
+   "kind": "pl_overall",
+   "args": [
+    4000,
+    500,
+    4950
+   ],
+   "answer": "10%"
+  },
+  {
+   "id": "profit-loss-117",
+   "kind": "pl_overall",
+   "args": [
+    5000,
+    800,
+    6380
+   ],
+   "answer": "10%"
+  },
+  {
+   "id": "profit-loss-118",
+   "kind": "pl_overall",
+   "args": [
+    6000,
+    1000,
+    7700
+   ],
+   "answer": "10%"
+  },
+  {
+   "id": "profit-loss-119",
+   "kind": "pl_overall",
+   "args": [
+    8000,
+    1200,
+    10120
+   ],
+   "answer": "10%"
+  },
+  {
+   "id": "profit-loss-120",
+   "kind": "pl_overall",
+   "args": [
+    3000,
+    600,
+    4320
+   ],
+   "answer": "20%"
+  }
+ ]
+}

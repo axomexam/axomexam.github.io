@@ -1,0 +1,1095 @@
+{
+ "leaf": "percentage",
+ "target": 120,
+ "items": [
+  {
+   "id": "percentage-002",
+   "kind": "pct_of",
+   "args": [
+    12,
+    750
+   ],
+   "answer": "90"
+  },
+  {
+   "id": "percentage-003",
+   "kind": "pct_of",
+   "args": [
+    18,
+    450
+   ],
+   "answer": "81"
+  },
+  {
+   "id": "percentage-004",
+   "kind": "pct_of",
+   "args": [
+    24,
+    1250
+   ],
+   "answer": "300"
+  },
+  {
+   "id": "percentage-005",
+   "kind": "pct_of",
+   "args": [
+    35,
+    840
+   ],
+   "answer": "294"
+  },
+  {
+   "id": "percentage-006",
+   "kind": "pct_of",
+   "args": [
+    45,
+    720
+   ],
+   "answer": "324"
+  },
+  {
+   "id": "percentage-007",
+   "kind": "pct_what",
+   "args": [
+    45,
+    180
+   ],
+   "answer": "25%"
+  },
+  {
+   "id": "percentage-008",
+   "kind": "pct_what",
+   "args": [
+    72,
+    240
+   ],
+   "answer": "30%"
+  },
+  {
+   "id": "percentage-009",
+   "kind": "pct_what",
+   "args": [
+    96,
+    320
+   ],
+   "answer": "30%"
+  },
+  {
+   "id": "percentage-010",
+   "kind": "pct_what",
+   "args": [
+    84,
+    560
+   ],
+   "answer": "15%"
+  },
+  {
+   "id": "percentage-011",
+   "kind": "pct_what",
+   "args": [
+    117,
+    900
+   ],
+   "answer": "13%"
+  },
+  {
+   "id": "percentage-012",
+   "kind": "pct_what",
+   "args": [
+    144,
+    960
+   ],
+   "answer": "15%"
+  },
+  {
+   "id": "percentage-013",
+   "kind": "pct_base",
+   "args": [
+    90,
+    15
+   ],
+   "answer": "600"
+  },
+  {
+   "id": "percentage-014",
+   "kind": "pct_base",
+   "args": [
+    84,
+    12
+   ],
+   "answer": "700"
+  },
+  {
+   "id": "percentage-015",
+   "kind": "pct_base",
+   "args": [
+    135,
+    18
+   ],
+   "answer": "750"
+  },
+  {
+   "id": "percentage-016",
+   "kind": "pct_base",
+   "args": [
+    96,
+    24
+   ],
+   "answer": "400"
+  },
+  {
+   "id": "percentage-017",
+   "kind": "pct_base",
+   "args": [
+    252,
+    35
+   ],
+   "answer": "720"
+  },
+  {
+   "id": "percentage-018",
+   "kind": "pct_base",
+   "args": [
+    360,
+    45
+   ],
+   "answer": "800"
+  },
+  {
+   "id": "percentage-019",
+   "kind": "pct_inc",
+   "args": [
+    240,
+    15
+   ],
+   "answer": "276"
+  },
+  {
+   "id": "percentage-020",
+   "kind": "pct_inc",
+   "args": [
+    450,
+    12
+   ],
+   "answer": "504"
+  },
+  {
+   "id": "percentage-021",
+   "kind": "pct_inc",
+   "args": [
+    680,
+    25
+   ],
+   "answer": "850"
+  },
+  {
+   "id": "percentage-022",
+   "kind": "pct_inc",
+   "args": [
+    1250,
+    8
+   ],
+   "answer": "1350"
+  },
+  {
+   "id": "percentage-023",
+   "kind": "pct_inc",
+   "args": [
+    840,
+    35
+   ],
+   "answer": "1134"
+  },
+  {
+   "id": "percentage-024",
+   "kind": "pct_inc",
+   "args": [
+    720,
+    45
+   ],
+   "answer": "1044"
+  },
+  {
+   "id": "percentage-025",
+   "kind": "pct_dec",
+   "args": [
+    240,
+    15
+   ],
+   "answer": "204"
+  },
+  {
+   "id": "percentage-026",
+   "kind": "pct_dec",
+   "args": [
+    450,
+    12
+   ],
+   "answer": "396"
+  },
+  {
+   "id": "percentage-027",
+   "kind": "pct_dec",
+   "args": [
+    680,
+    25
+   ],
+   "answer": "510"
+  },
+  {
+   "id": "percentage-028",
+   "kind": "pct_dec",
+   "args": [
+    1250,
+    8
+   ],
+   "answer": "1150"
+  },
+  {
+   "id": "percentage-029",
+   "kind": "pct_dec",
+   "args": [
+    840,
+    35
+   ],
+   "answer": "546"
+  },
+  {
+   "id": "percentage-030",
+   "kind": "pct_dec",
+   "args": [
+    960,
+    45
+   ],
+   "answer": "528"
+  },
+  {
+   "id": "percentage-031",
+   "kind": "pct_change",
+   "args": [
+    250,
+    300
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "percentage-032",
+   "kind": "pct_change",
+   "args": [
+    320,
+    400
+   ],
+   "answer": "25%"
+  },
+  {
+   "id": "percentage-033",
+   "kind": "pct_change",
+   "args": [
+    480,
+    540
+   ],
+   "answer": "12.5%"
+  },
+  {
+   "id": "percentage-034",
+   "kind": "pct_change",
+   "args": [
+    640,
+    720
+   ],
+   "answer": "12.5%"
+  },
+  {
+   "id": "percentage-035",
+   "kind": "pct_change",
+   "args": [
+    750,
+    900
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "percentage-036",
+   "kind": "pct_change",
+   "args": [
+    1250,
+    1500
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "percentage-037",
+   "kind": "pct_successive",
+   "args": [
+    20,
+    12
+   ],
+   "answer": "34.4%"
+  },
+  {
+   "id": "percentage-038",
+   "kind": "pct_successive",
+   "args": [
+    10,
+    30
+   ],
+   "answer": "43%"
+  },
+  {
+   "id": "percentage-039",
+   "kind": "pct_successive",
+   "args": [
+    15,
+    20
+   ],
+   "answer": "38%"
+  },
+  {
+   "id": "percentage-040",
+   "kind": "pct_successive",
+   "args": [
+    25,
+    20
+   ],
+   "answer": "50%"
+  },
+  {
+   "id": "percentage-041",
+   "kind": "pct_successive",
+   "args": [
+    12,
+    25
+   ],
+   "answer": "40%"
+  },
+  {
+   "id": "percentage-042",
+   "kind": "pct_successive",
+   "args": [
+    30,
+    10
+   ],
+   "answer": "43%"
+  },
+  {
+   "id": "percentage-043",
+   "kind": "pct_rev_inc",
+   "args": [
+    276,
+    15
+   ],
+   "answer": "240"
+  },
+  {
+   "id": "percentage-044",
+   "kind": "pct_rev_inc",
+   "args": [
+    504,
+    12
+   ],
+   "answer": "450"
+  },
+  {
+   "id": "percentage-045",
+   "kind": "pct_rev_inc",
+   "args": [
+    850,
+    25
+   ],
+   "answer": "680"
+  },
+  {
+   "id": "percentage-046",
+   "kind": "pct_rev_inc",
+   "args": [
+    1350,
+    8
+   ],
+   "answer": "1250"
+  },
+  {
+   "id": "percentage-047",
+   "kind": "pct_rev_inc",
+   "args": [
+    1134,
+    35
+   ],
+   "answer": "840"
+  },
+  {
+   "id": "percentage-048",
+   "kind": "pct_rev_inc",
+   "args": [
+    1044,
+    45
+   ],
+   "answer": "720"
+  },
+  {
+   "id": "percentage-049",
+   "kind": "pct_rev_dec",
+   "args": [
+    204,
+    15
+   ],
+   "answer": "240"
+  },
+  {
+   "id": "percentage-050",
+   "kind": "pct_rev_dec",
+   "args": [
+    396,
+    12
+   ],
+   "answer": "450"
+  },
+  {
+   "id": "percentage-051",
+   "kind": "pct_rev_dec",
+   "args": [
+    510,
+    25
+   ],
+   "answer": "680"
+  },
+  {
+   "id": "percentage-052",
+   "kind": "pct_rev_dec",
+   "args": [
+    1150,
+    8
+   ],
+   "answer": "1250"
+  },
+  {
+   "id": "percentage-053",
+   "kind": "pct_rev_dec",
+   "args": [
+    546,
+    35
+   ],
+   "answer": "840"
+  },
+  {
+   "id": "percentage-054",
+   "kind": "pct_rev_dec",
+   "args": [
+    528,
+    45
+   ],
+   "answer": "960"
+  },
+  {
+   "id": "percentage-055",
+   "kind": "pct_chain",
+   "args": [
+    40,
+    50
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "percentage-056",
+   "kind": "pct_chain",
+   "args": [
+    25,
+    80
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "percentage-057",
+   "kind": "pct_chain",
+   "args": [
+    60,
+    75
+   ],
+   "answer": "45%"
+  },
+  {
+   "id": "percentage-058",
+   "kind": "pct_chain",
+   "args": [
+    35,
+    40
+   ],
+   "answer": "14%"
+  },
+  {
+   "id": "percentage-059",
+   "kind": "pct_chain",
+   "args": [
+    15,
+    120
+   ],
+   "answer": "18%"
+  },
+  {
+   "id": "percentage-060",
+   "kind": "pct_chain",
+   "args": [
+    45,
+    60
+   ],
+   "answer": "27%"
+  },
+  {
+   "id": "percentage-061",
+   "kind": "pct_more_less",
+   "args": [
+    25
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "percentage-062",
+   "kind": "pct_more_less",
+   "args": [
+    100
+   ],
+   "answer": "50%"
+  },
+  {
+   "id": "percentage-063",
+   "kind": "pct_more_less",
+   "args": [
+    150
+   ],
+   "answer": "60%"
+  },
+  {
+   "id": "percentage-064",
+   "kind": "pct_more_less",
+   "args": [
+    300
+   ],
+   "answer": "75%"
+  },
+  {
+   "id": "percentage-065",
+   "kind": "pct_more_less",
+   "args": [
+    400
+   ],
+   "answer": "80%"
+  },
+  {
+   "id": "percentage-066",
+   "kind": "pct_more_less",
+   "args": [
+    900
+   ],
+   "answer": "90%"
+  },
+  {
+   "id": "percentage-067",
+   "kind": "pct_pop",
+   "args": [
+    5000,
+    10,
+    20
+   ],
+   "answer": "6600"
+  },
+  {
+   "id": "percentage-068",
+   "kind": "pct_pop",
+   "args": [
+    8000,
+    15,
+    10
+   ],
+   "answer": "10120"
+  },
+  {
+   "id": "percentage-069",
+   "kind": "pct_pop",
+   "args": [
+    12000,
+    25,
+    20
+   ],
+   "answer": "18000"
+  },
+  {
+   "id": "percentage-070",
+   "kind": "pct_pop",
+   "args": [
+    15000,
+    12,
+    25
+   ],
+   "answer": "21000"
+  },
+  {
+   "id": "percentage-071",
+   "kind": "pct_pop",
+   "args": [
+    20000,
+    8,
+    15
+   ],
+   "answer": "24840"
+  },
+  {
+   "id": "percentage-072",
+   "kind": "pct_pop",
+   "args": [
+    25000,
+    20,
+    10
+   ],
+   "answer": "33000"
+  },
+  {
+   "id": "percentage-073",
+   "kind": "pct_fail",
+   "args": [
+    30,
+    40,
+    20
+   ],
+   "answer": "200"
+  },
+  {
+   "id": "percentage-074",
+   "kind": "pct_fail",
+   "args": [
+    35,
+    45,
+    15
+   ],
+   "answer": "150"
+  },
+  {
+   "id": "percentage-075",
+   "kind": "pct_fail",
+   "args": [
+    25,
+    40,
+    30
+   ],
+   "answer": "200"
+  },
+  {
+   "id": "percentage-076",
+   "kind": "pct_fail",
+   "args": [
+    40,
+    50,
+    12
+   ],
+   "answer": "120"
+  },
+  {
+   "id": "percentage-077",
+   "kind": "pct_fail",
+   "args": [
+    20,
+    35,
+    45
+   ],
+   "answer": "300"
+  },
+  {
+   "id": "percentage-078",
+   "kind": "pct_fail",
+   "args": [
+    45,
+    60,
+    30
+   ],
+   "answer": "200"
+  },
+  {
+   "id": "percentage-079",
+   "kind": "pct_votes",
+   "args": [
+    55,
+    45,
+    1200
+   ],
+   "answer": "12000"
+  },
+  {
+   "id": "percentage-080",
+   "kind": "pct_votes",
+   "args": [
+    60,
+    40,
+    2500
+   ],
+   "answer": "12500"
+  },
+  {
+   "id": "percentage-081",
+   "kind": "pct_votes",
+   "args": [
+    52,
+    48,
+    800
+   ],
+   "answer": "20000"
+  },
+  {
+   "id": "percentage-082",
+   "kind": "pct_votes",
+   "args": [
+    65,
+    35,
+    4500
+   ],
+   "answer": "15000"
+  },
+  {
+   "id": "percentage-083",
+   "kind": "pct_votes",
+   "args": [
+    58,
+    42,
+    1600
+   ],
+   "answer": "10000"
+  },
+  {
+   "id": "percentage-084",
+   "kind": "pct_votes",
+   "args": [
+    54,
+    46,
+    900
+   ],
+   "answer": "11250"
+  },
+  {
+   "id": "percentage-085",
+   "kind": "pct_commodity",
+   "args": [
+    20,
+    25
+   ],
+   "answer": "10%"
+  },
+  {
+   "id": "percentage-086",
+   "kind": "pct_commodity",
+   "args": [
+    10,
+    20
+   ],
+   "answer": "12%"
+  },
+  {
+   "id": "percentage-087",
+   "kind": "pct_commodity",
+   "args": [
+    25,
+    30
+   ],
+   "answer": "12.5%"
+  },
+  {
+   "id": "percentage-088",
+   "kind": "pct_commodity",
+   "args": [
+    50,
+    60
+   ],
+   "answer": "40%"
+  },
+  {
+   "id": "percentage-089",
+   "kind": "pct_commodity",
+   "args": [
+    30,
+    40
+   ],
+   "answer": "22%"
+  },
+  {
+   "id": "percentage-090",
+   "kind": "pct_commodity",
+   "args": [
+    40,
+    50
+   ],
+   "answer": "30%"
+  },
+  {
+   "id": "percentage-091",
+   "kind": "pct_frac",
+   "args": [
+    3,
+    8
+   ],
+   "answer": "37.5%"
+  },
+  {
+   "id": "percentage-092",
+   "kind": "pct_frac",
+   "args": [
+    7,
+    20
+   ],
+   "answer": "35%"
+  },
+  {
+   "id": "percentage-093",
+   "kind": "pct_frac",
+   "args": [
+    9,
+    25
+   ],
+   "answer": "36%"
+  },
+  {
+   "id": "percentage-094",
+   "kind": "pct_frac",
+   "args": [
+    11,
+    16
+   ],
+   "answer": "68.75%"
+  },
+  {
+   "id": "percentage-095",
+   "kind": "pct_frac",
+   "args": [
+    13,
+    40
+   ],
+   "answer": "32.5%"
+  },
+  {
+   "id": "percentage-096",
+   "kind": "pct_frac",
+   "args": [
+    17,
+    50
+   ],
+   "answer": "34%"
+  },
+  {
+   "id": "percentage-097",
+   "kind": "pct_decimal",
+   "args": [
+    "0.375"
+   ],
+   "answer": "37.5%"
+  },
+  {
+   "id": "percentage-098",
+   "kind": "pct_decimal",
+   "args": [
+    "0.08"
+   ],
+   "answer": "8%"
+  },
+  {
+   "id": "percentage-099",
+   "kind": "pct_decimal",
+   "args": [
+    "0.125"
+   ],
+   "answer": "12.5%"
+  },
+  {
+   "id": "percentage-100",
+   "kind": "pct_decimal",
+   "args": [
+    "0.6"
+   ],
+   "answer": "60%"
+  },
+  {
+   "id": "percentage-101",
+   "kind": "pct_decimal",
+   "args": [
+    "0.045"
+   ],
+   "answer": "4.5%"
+  },
+  {
+   "id": "percentage-102",
+   "kind": "pct_decimal",
+   "args": [
+    "0.875"
+   ],
+   "answer": "87.5%"
+  },
+  {
+   "id": "percentage-103",
+   "kind": "pct_mix",
+   "args": [
+    20,
+    30,
+    40,
+    60
+   ],
+   "answer": "26%"
+  },
+  {
+   "id": "percentage-104",
+   "kind": "pct_mix",
+   "args": [
+    25,
+    35,
+    60,
+    40
+   ],
+   "answer": "29%"
+  },
+  {
+   "id": "percentage-105",
+   "kind": "pct_mix",
+   "args": [
+    40,
+    60,
+    50,
+    50
+   ],
+   "answer": "50%"
+  },
+  {
+   "id": "percentage-106",
+   "kind": "pct_mix",
+   "args": [
+    15,
+    25,
+    80,
+    20
+   ],
+   "answer": "17%"
+  },
+  {
+   "id": "percentage-107",
+   "kind": "pct_mix",
+   "args": [
+    10,
+    30,
+    70,
+    30
+   ],
+   "answer": "16%"
+  },
+  {
+   "id": "percentage-108",
+   "kind": "pct_mix",
+   "args": [
+    45,
+    55,
+    40,
+    60
+   ],
+   "answer": "51%"
+  },
+  {
+   "id": "percentage-109",
+   "kind": "pct_profit",
+   "args": [
+    450,
+    540
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "percentage-110",
+   "kind": "pct_profit",
+   "args": [
+    800,
+    920
+   ],
+   "answer": "15%"
+  },
+  {
+   "id": "percentage-111",
+   "kind": "pct_profit",
+   "args": [
+    1200,
+    1500
+   ],
+   "answer": "25%"
+  },
+  {
+   "id": "percentage-112",
+   "kind": "pct_profit",
+   "args": [
+    640,
+    800
+   ],
+   "answer": "25%"
+  },
+  {
+   "id": "percentage-113",
+   "kind": "pct_profit",
+   "args": [
+    750,
+    900
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "percentage-114",
+   "kind": "pct_profit",
+   "args": [
+    900,
+    1080
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "percentage-115",
+   "kind": "pct_error",
+   "args": [
+    500,
+    400
+   ],
+   "answer": "25%"
+  },
+  {
+   "id": "percentage-116",
+   "kind": "pct_error",
+   "args": [
+    720,
+    600
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "percentage-117",
+   "kind": "pct_error",
+   "args": [
+    840,
+    700
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "percentage-118",
+   "kind": "pct_error",
+   "args": [
+    960,
+    800
+   ],
+   "answer": "20%"
+  },
+  {
+   "id": "percentage-119",
+   "kind": "pct_error",
+   "args": [
+    1250,
+    1000
+   ],
+   "answer": "25%"
+  },
+  {
+   "id": "percentage-120",
+   "kind": "pct_error",
+   "args": [
+    660,
+    550
+   ],
+   "answer": "20%"
+  }
+ ]
+}
