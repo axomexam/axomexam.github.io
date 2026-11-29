@@ -4756,3 +4756,28 @@ only when folding the drawing gives the count the key states;
 `tools/fix-paper-grid-figures.py` moves a punch that the drawing placed on the
 fold line, or split across two halves, into the quarter the answer itself shows,
 and keeps the redrawn sheet only when folding it reproduces that answer.
+
+## Question-bank verification protocol (ADRE Grade 3)
+
+Follow this order for every question. Do not skip step 1.
+
+1. **Wikipedia first.** Fetch the English Wikipedia article for the entity in the question
+   (`gk/wiki.py` → `wiki.api({action:'query', prop:'revisions', rvprops...})`). Match the claimed
+   fact (person, year, district, river, award) against the article text. Quote the sentence you
+   relied on in the manifest. Pace requests: 429 means wait ~20 s and retry.
+2. **If Wikipedia has no article or does not state the fact**, fall back to general reference
+   knowledge and mark the item `unverified` in the manifest. Never change an answer on a guess.
+3. **Only correct when a source contradicts the answer.** Rewrite the answer, the English and
+   Assamese stem/options/explanation together, then rebuild the bundle.
+4. **Never leave the bundle out of step with the served JSON.** After any edit run the bank's
+   build script and compare bundle vs `data/.../question-001.json`; the diff must be zero.
+5. **Assamese is part of the fix.** Every changed field needs its Assamese counterpart changed in
+   the same commit (`q.as`, `options[].as`, `explanation.as`). The `/as/` pages read the same JSON
+   with `data-axo-lang="as"`, so nothing else needs updating.
+6. **Write `tools/verification/<bank>.md`** with three lists: confirmed (with the Wikipedia
+   sentence), absent from Wikipedia, no article at all. This is what makes "checked" honest.
+
+Current progress lives in those manifests. Banks finished: history (7), social studies (5),
+assam-national-parks, assam-natural-resources, brahmaputra-barak, assam-folk-culture,
+assamese-literature. Remaining: assam-india-current-affairs, government-schemes, awards-honours,
+important-days-dates, india-rivers-mountains-states, indian-geography, sports.
