@@ -4781,3 +4781,8 @@ Current progress lives in those manifests. Banks finished: history (7), social s
 assam-national-parks, assam-natural-resources, brahmaputra-barak, assam-folk-culture,
 assamese-literature. Remaining: assam-india-current-affairs, government-schemes, awards-honours,
 important-days-dates, india-rivers-mountains-states, indian-geography, sports.
+7. **Verification status is internal only.** The `unverified` / `confirmed` labels live in
+   `tools/verification/*.md` for maintainers. Never add a badge, tag, footnote or warning about
+   verification to the question pages, the JSON schema or the UI. Students must see the bank
+   exactly as a normal exam book: question, four options, answer and explanation, in English and
+   Assamese. If an item is unverified and nothing contradicts it, leave it untouched and silent.
