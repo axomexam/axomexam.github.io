@@ -5036,3 +5036,27 @@ explanation prints the key, zero exact duplicates.
   each EN and /as/ page has 120 items, metadata says 120 practice questions,
   drift 0.
 - Elementary Mathematics is complete. The book can move to the next section.
+
+## Session record — Assam Police Combo, Parts of Speech (410 items, Nov 2026)
+
+- Built `general-english/grammar/parts-of-speech` at 410 bilingual items:
+  one sample plus 409 generated. Source pool was the curated
+  `tools/gen-parts-of-speech.py` list; two duplicate stems were removed and
+  eight new items added. Four source corrections: `until` changed to the
+  preposition sentence "We waited until noon.", `poverty` capitalised,
+  `nowhere` changed to "They went nowhere.", and `Pacific` changed to
+  "The Pacific is the largest ocean."
+- Generator: `tools/gen-combo-parts-of-speech.py`; verifier:
+  `tools/verify-parts-of-speech.py`; renderer:
+  `tools/render-parts-of-speech.py`; manifest:
+  `tools/verification/assam-police-combo-parts-of-speech.md`.
+- QA: 410/410 four distinct options in both languages, 410/410 key matches
+  the expected label, 410/410 explanations print the key, 410/410 targets
+  occur in their sentences, 0 exact duplicate stems inside the bank and
+  0 exact duplicates anywhere under `data/`. Key spread 103/102/102/103.
+- NLTK POS-tagger soft check produced 48 warnings; all reviewed. They are
+  tagger limitations (possessive pronouns, interjections, predicate
+  adjectives, `rose` as VBD, `tomorrow` as NN), not answer errors.
+- Both pages have 410 `qa-item` blocks and metadata says 410 practice
+  questions. Wikipedia quotes for the nine part-of-speech categories are in
+  the manifest.
