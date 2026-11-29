@@ -5060,3 +5060,26 @@ explanation prints the key, zero exact duplicates.
 - Both pages have 410 `qa-item` blocks and metadata says 410 practice
   questions. Wikipedia quotes for the nine part-of-speech categories are in
   the manifest.
+
+## Session record — Assam Police Combo, five grammar topics (750 items, Nov 2026)
+
+- Built 150 bilingual items each for `articles`, `tenses`,
+  `subject-verb-agreement`, `active-passive-voice` and
+  `direct-indirect-speech`: 1 sample + 149 generated per topic.
+- Source pools: articles 185, tenses 160, agreement 160, voice 160; narration
+  used 129 DHS items plus 52 newly authored sentences.
+- Generator: `tools/gen-combo-grammar-5.py`; verifier:
+  `tools/verify-combo-grammar-5.py`; renderer:
+  `tools/render-grammar-5.py`; manifest:
+  `tools/verification/assam-police-combo-grammar-5.md`.
+- QA: 750/750 four distinct options in both languages, 750/750 key matches,
+  750/750 explanations print the key, 0 exact duplicate stems inside the
+  banks, 0 exact duplicates elsewhere under `data/`. Key spread per bank:
+  38/37/38/37.
+- Corrections: plural passive auxiliaries for `the clothes` and `the plants`
+  (`are/were/have been`); removed 80 option-letter references from narration
+  explanations after option shuffling; reworded three sample stems to avoid
+  duplicates with ADRE/Assam Police banks; stripped redundant outer quotes in
+  narration; removed repeated sample key sentences.
+- All ten pages (five EN, five AS) contain 150 `qa-item` blocks and say
+  "150 practice questions".
