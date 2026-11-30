@@ -2758,5 +2758,845 @@
       "en": "The 31st is 30 days after the 1st; 30 ÷ 7 leaves 2, so Tuesday + 2 = Thursday.",
       "as": "৩১ তাৰিখ ১ তাৰিখৰ ৩০ দিন পিছত; ৩০ ÷ ৭ ৰ ভাগশেষ ২, গতিকে মঙ্গলবাৰ + ২ = বৃহস্পতিবাৰ।"
     }
+  },
+  {
+    "id": "clock-calendar-093",
+    "q": {
+      "en": "A clock shows 3:00. The angle between hour and minute hands is?",
+      "as": "ঘড়ীত ৩:০০। ঘণ্টা আৰু মিনিটৰ কাঁটাৰ মাজৰ কোণ কিমান?"
+    },
+    "options": [
+      {
+        "en": "60°",
+        "as": "৬০°"
+      },
+      {
+        "en": "120°",
+        "as": "১২০°"
+      },
+      {
+        "en": "180°",
+        "as": "১৮০°"
+      },
+      {
+        "en": "90°",
+        "as": "৯০°"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "At 3:00 the minute hand points at 12 and the hour hand at 3, which are 3 divisions apart; each division is 30 degrees, so the angle is 3x30 = 90 degrees.",
+      "as": "৩:০০ বজাত মিনিটৰ কাঁটা ১২-ত আৰু ঘণ্টাৰ কাঁটা ৩-ত থাকে, দুয়োৰে মাজত ৩ ঘৰ; প্ৰতি ঘৰ ৩০°, সেয়ে কোণ = ৩×৩০° = ৯০°।"
+    }
+  },
+  {
+    "id": "clock-calendar-094",
+    "q": {
+      "en": "If today is Wednesday, then day after tomorrow is?",
+      "as": "যদি আজি বুধবাৰ, তেন্তে পৰহু কোনবাৰ?"
+    },
+    "options": [
+      {
+        "en": "Thursday",
+        "as": "বৃহস্পতিবাৰ"
+      },
+      {
+        "en": "Friday",
+        "as": "শুক্ৰবাৰ"
+      },
+      {
+        "en": "Saturday",
+        "as": "শনিবাৰ"
+      },
+      {
+        "en": "Sunday",
+        "as": "দেওবাৰ"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "If today is Wednesday, tomorrow is Thursday and the day after tomorrow is Friday.",
+      "as": "আজি বুধবাৰ হ'লে কাইলৈ বৃহস্পতিবাৰ আৰু পৰহু শুক্ৰবাৰ হয়।"
+    }
+  },
+  {
+    "id": "clock-calendar-095",
+    "q": {
+      "en": "If today is Tuesday, what day will it be after 45 days?",
+      "as": "যদি আজি মঙ্গলবাৰ, তেন্তে ৪৫ দিনৰ পিছত কোনবাৰ হ'ব?"
+    },
+    "options": [
+      {
+        "en": "Wednesday",
+        "as": "বুধবাৰ"
+      },
+      {
+        "en": "Thursday",
+        "as": "বৃহস্পতিবাৰ"
+      },
+      {
+        "en": "Friday",
+        "as": "শুক্ৰবাৰ"
+      },
+      {
+        "en": "Saturday",
+        "as": "শনিবাৰ"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "45 divided by 7 leaves a remainder of 3, so the day moves three days ahead of Tuesday, which is Friday.",
+      "as": "৪৫-ক ৭-ৰে হৰণ কৰিলে ভাগশেষ ৩ থাকে; মঙ্গলবাৰৰ পৰা তিনি দিন আগবঢ়ালে শুক্ৰবাৰ হয়।"
+    }
+  },
+  {
+    "id": "clock-calendar-096",
+    "q": {
+      "en": "Find the angle between the hour hand and the minute hand of a clock at 3:00.",
+      "as": "ঘড়ীত ৩:0০ বজাত ঘণ্টা কাঁড় আৰু মিনিট কাঁড়ৰ মাজৰ কোণ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "105°",
+        "as": "১০৫°"
+      },
+      {
+        "en": "90°",
+        "as": "৯০°"
+      },
+      {
+        "en": "120°",
+        "as": "১২০°"
+      },
+      {
+        "en": "135°",
+        "as": "১৩৫°"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Angle = |30×3 - 5.5×0| = 90°; taking the smaller angle gives 90°.",
+      "as": "কোণ = |৩০×৩ - ৫.৫×০| = 90°; সৰু কোণ 90°।"
+    }
+  },
+  {
+    "id": "clock-calendar-097",
+    "q": {
+      "en": "Find the angle between the hour hand and the minute hand of a clock at 6:00.",
+      "as": "ঘড়ীত ৬:0০ বজাত ঘণ্টা কাঁড় আৰু মিনিট কাঁড়ৰ মাজৰ কোণ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "195°",
+        "as": "১৯৫°"
+      },
+      {
+        "en": "210°",
+        "as": "২১০°"
+      },
+      {
+        "en": "180°",
+        "as": "১৮০°"
+      },
+      {
+        "en": "225°",
+        "as": "২২৫°"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Angle = |30×6 - 5.5×0| = 180°; taking the smaller angle gives 180°.",
+      "as": "কোণ = |৩০×৬ - ৫.৫×০| = 180°; সৰু কোণ 180°।"
+    }
+  },
+  {
+    "id": "clock-calendar-098",
+    "q": {
+      "en": "Find the angle between the hour hand and the minute hand of a clock at 9:00.",
+      "as": "ঘড়ীত ৯:0০ বজাত ঘণ্টা কাঁড় আৰু মিনিট কাঁড়ৰ মাজৰ কোণ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "105°",
+        "as": "১০৫°"
+      },
+      {
+        "en": "120°",
+        "as": "১২০°"
+      },
+      {
+        "en": "135°",
+        "as": "১৩৫°"
+      },
+      {
+        "en": "90°",
+        "as": "৯০°"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Angle = |30×9 - 5.5×0| = 270°; taking the smaller angle gives 90°.",
+      "as": "কোণ = |৩০×৯ - ৫.৫×০| = 270°; সৰু কোণ 90°।"
+    }
+  },
+  {
+    "id": "clock-calendar-099",
+    "q": {
+      "en": "Find the angle between the hour hand and the minute hand of a clock at 4:20.",
+      "as": "ঘড়ীত ৪:২০ বজাত ঘণ্টা কাঁড় আৰু মিনিট কাঁড়ৰ মাজৰ কোণ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "25°",
+        "as": "২৫°"
+      },
+      {
+        "en": "40°",
+        "as": "৪০°"
+      },
+      {
+        "en": "10°",
+        "as": "১০°"
+      },
+      {
+        "en": "55°",
+        "as": "৫৫°"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Angle = |30×4 - 5.5×20| = 10°; taking the smaller angle gives 10°.",
+      "as": "কোণ = |৩০×৪ - ৫.৫×২০| = 10°; সৰু কোণ 10°।"
+    }
+  },
+  {
+    "id": "clock-calendar-100",
+    "q": {
+      "en": "Find the angle between the hour hand and the minute hand of a clock at 5:30.",
+      "as": "ঘড়ীত ৫:৩০ বজাত ঘণ্টা কাঁড় আৰু মিনিট কাঁড়ৰ মাজৰ কোণ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "30°",
+        "as": "৩০°"
+      },
+      {
+        "en": "15°",
+        "as": "১৫°"
+      },
+      {
+        "en": "45°",
+        "as": "৪৫°"
+      },
+      {
+        "en": "60°",
+        "as": "৬০°"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Angle = |30×5 - 5.5×30| = 15°; taking the smaller angle gives 15°.",
+      "as": "কোণ = |৩০×৫ - ৫.৫×৩০| = 15°; সৰু কোণ 15°।"
+    }
+  },
+  {
+    "id": "clock-calendar-101",
+    "q": {
+      "en": "Find the angle between the hour hand and the minute hand of a clock at 7:40.",
+      "as": "ঘড়ীত ৭:৪০ বজাত ঘণ্টা কাঁড় আৰু মিনিট কাঁড়ৰ মাজৰ কোণ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "10°",
+        "as": "১০°"
+      },
+      {
+        "en": "25°",
+        "as": "২৫°"
+      },
+      {
+        "en": "40°",
+        "as": "৪০°"
+      },
+      {
+        "en": "55°",
+        "as": "৫৫°"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Angle = |30×7 - 5.5×40| = 10°; taking the smaller angle gives 10°.",
+      "as": "কোণ = |৩০×৭ - ৫.৫×৪০| = 10°; সৰু কোণ 10°।"
+    }
+  },
+  {
+    "id": "clock-calendar-102",
+    "q": {
+      "en": "Find the angle between the hour hand and the minute hand of a clock at 2:15.",
+      "as": "ঘড়ীত ২:১৫ বজাত ঘণ্টা কাঁড় আৰু মিনিট কাঁড়ৰ মাজৰ কোণ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "37.5°",
+        "as": "৩৭.৫°"
+      },
+      {
+        "en": "52.5°",
+        "as": "৫২.৫°"
+      },
+      {
+        "en": "67.5°",
+        "as": "৬৭.৫°"
+      },
+      {
+        "en": "22.5°",
+        "as": "২২.৫°"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Angle = |30×2 - 5.5×15| = 22.5°; taking the smaller angle gives 22.5°.",
+      "as": "কোণ = |৩০×২ - ৫.৫×১৫| = 22.5°; সৰু কোণ 22.5°।"
+    }
+  },
+  {
+    "id": "clock-calendar-103",
+    "q": {
+      "en": "Find the angle between the hour hand and the minute hand of a clock at 8:45.",
+      "as": "ঘড়ীত ৮:৪৫ বজাত ঘণ্টা কাঁড় আৰু মিনিট কাঁড়ৰ মাজৰ কোণ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "22.5°",
+        "as": "২২.৫°"
+      },
+      {
+        "en": "7.5°",
+        "as": "৭.৫°"
+      },
+      {
+        "en": "37.5°",
+        "as": "৩৭.৫°"
+      },
+      {
+        "en": "52.5°",
+        "as": "৫২.৫°"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Angle = |30×8 - 5.5×45| = 7.5°; taking the smaller angle gives 7.5°.",
+      "as": "কোণ = |৩০×৮ - ৫.৫×৪৫| = 7.5°; সৰু কোণ 7.5°।"
+    }
+  },
+  {
+    "id": "clock-calendar-104",
+    "q": {
+      "en": "Find the angle between the hour hand and the minute hand of a clock at 10:10.",
+      "as": "ঘড়ীত ১০:১০ বজাত ঘণ্টা কাঁড় আৰু মিনিট কাঁড়ৰ মাজৰ কোণ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "130°",
+        "as": "১৩০°"
+      },
+      {
+        "en": "145°",
+        "as": "১৪৫°"
+      },
+      {
+        "en": "115°",
+        "as": "১১৫°"
+      },
+      {
+        "en": "160°",
+        "as": "১৬০°"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Angle = |30×10 - 5.5×10| = 245°; taking the smaller angle gives 115°.",
+      "as": "কোণ = |৩০×১০ - ৫.৫×১০| = 245°; সৰু কোণ 115°।"
+    }
+  },
+  {
+    "id": "clock-calendar-105",
+    "q": {
+      "en": "Find the angle between the hour hand and the minute hand of a clock at 11:25.",
+      "as": "ঘড়ীত ১১:২৫ বজাত ঘণ্টা কাঁড় আৰু মিনিট কাঁড়ৰ মাজৰ কোণ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "182.5°",
+        "as": "১৮২.৫°"
+      },
+      {
+        "en": "197.5°",
+        "as": "১৯৭.৫°"
+      },
+      {
+        "en": "212.5°",
+        "as": "২১২.৫°"
+      },
+      {
+        "en": "167.5°",
+        "as": "১৬৭.৫°"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Angle = |30×11 - 5.5×25| = 192.5°; taking the smaller angle gives 167.5°.",
+      "as": "কোণ = |৩০×১১ - ৫.৫×২৫| = 192.5°; সৰু কোণ 167.5°।"
+    }
+  },
+  {
+    "id": "clock-calendar-106",
+    "q": {
+      "en": "Find the angle between the hour hand and the minute hand of a clock at 1:50.",
+      "as": "ঘড়ীত ১:৫০ বজাত ঘণ্টা কাঁড় আৰু মিনিট কাঁড়ৰ মাজৰ কোণ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "115°",
+        "as": "১১৫°"
+      },
+      {
+        "en": "130°",
+        "as": "১৩০°"
+      },
+      {
+        "en": "145°",
+        "as": "১৪৫°"
+      },
+      {
+        "en": "160°",
+        "as": "১৬০°"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Angle = |30×1 - 5.5×50| = 245°; taking the smaller angle gives 115°.",
+      "as": "কোণ = |৩০×১ - ৫.৫×৫০| = 245°; সৰু কোণ 115°।"
+    }
+  },
+  {
+    "id": "clock-calendar-107",
+    "q": {
+      "en": "Find the angle between the hour hand and the minute hand of a clock at 12:30.",
+      "as": "ঘড়ীত ১২:৩০ বজাত ঘণ্টা কাঁড় আৰু মিনিট কাঁড়ৰ মাজৰ কোণ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "165°",
+        "as": "১৬৫°"
+      },
+      {
+        "en": "180°",
+        "as": "১৮০°"
+      },
+      {
+        "en": "195°",
+        "as": "১৯৫°"
+      },
+      {
+        "en": "210°",
+        "as": "২১০°"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Angle = |30×12 - 5.5×30| = 165°; taking the smaller angle gives 165°.",
+      "as": "কোণ = |৩০×১২ - ৫.৫×৩০| = 165°; সৰু কোণ 165°।"
+    }
+  },
+  {
+    "id": "clock-calendar-108",
+    "q": {
+      "en": "Find the angle between the hour hand and the minute hand of a clock at 4:40.",
+      "as": "ঘড়ীত ৪:৪০ বজাত ঘণ্টা কাঁড় আৰু মিনিট কাঁড়ৰ মাজৰ কোণ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "115°",
+        "as": "১১৫°"
+      },
+      {
+        "en": "100°",
+        "as": "১০০°"
+      },
+      {
+        "en": "130°",
+        "as": "১৩০°"
+      },
+      {
+        "en": "145°",
+        "as": "১৪৫°"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Angle = |30×4 - 5.5×40| = 100°; taking the smaller angle gives 100°.",
+      "as": "কোণ = |৩০×৪ - ৫.৫×৪০| = 100°; সৰু কোণ 100°।"
+    }
+  },
+  {
+    "id": "clock-calendar-109",
+    "q": {
+      "en": "Find the angle between the hour hand and the minute hand of a clock at 6:20.",
+      "as": "ঘড়ীত ৬:২০ বজাত ঘণ্টা কাঁড় আৰু মিনিট কাঁড়ৰ মাজৰ কোণ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "85°",
+        "as": "৮৫°"
+      },
+      {
+        "en": "100°",
+        "as": "১০০°"
+      },
+      {
+        "en": "70°",
+        "as": "৭০°"
+      },
+      {
+        "en": "115°",
+        "as": "১১৫°"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Angle = |30×6 - 5.5×20| = 70°; taking the smaller angle gives 70°.",
+      "as": "কোণ = |৩০×৬ - ৫.৫×২০| = 70°; সৰু কোণ 70°।"
+    }
+  },
+  {
+    "id": "clock-calendar-110",
+    "q": {
+      "en": "Find the angle between the hour hand and the minute hand of a clock at 9:15.",
+      "as": "ঘড়ীত ৯:১৫ বজাত ঘণ্টা কাঁড় আৰু মিনিট কাঁড়ৰ মাজৰ কোণ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "187.5°",
+        "as": "১৮৭.৫°"
+      },
+      {
+        "en": "202.5°",
+        "as": "২০২.৫°"
+      },
+      {
+        "en": "217.5°",
+        "as": "২১৭.৫°"
+      },
+      {
+        "en": "172.5°",
+        "as": "১৭২.৫°"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Angle = |30×9 - 5.5×15| = 187.5°; taking the smaller angle gives 172.5°.",
+      "as": "কোণ = |৩০×৯ - ৫.৫×১৫| = 187.5°; সৰু কোণ 172.5°।"
+    }
+  },
+  {
+    "id": "clock-calendar-111",
+    "q": {
+      "en": "Find the angle between the hour hand and the minute hand of a clock at 3:45.",
+      "as": "ঘড়ীত ৩:৪৫ বজাত ঘণ্টা কাঁড় আৰু মিনিট কাঁড়ৰ মাজৰ কোণ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "172.5°",
+        "as": "১৭২.৫°"
+      },
+      {
+        "en": "187.5°",
+        "as": "১৮৭.৫°"
+      },
+      {
+        "en": "157.5°",
+        "as": "১৫৭.৫°"
+      },
+      {
+        "en": "202.5°",
+        "as": "২০২.৫°"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Angle = |30×3 - 5.5×45| = 157.5°; taking the smaller angle gives 157.5°.",
+      "as": "কোণ = |৩০×৩ - ৫.৫×৪৫| = 157.5°; সৰু কোণ 157.5°।"
+    }
+  },
+  {
+    "id": "clock-calendar-112",
+    "q": {
+      "en": "Find the angle between the hour hand and the minute hand of a clock at 5:10.",
+      "as": "ঘড়ীত ৫:১০ বজাত ঘণ্টা কাঁড় আৰু মিনিট কাঁড়ৰ মাজৰ কোণ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "110°",
+        "as": "১১০°"
+      },
+      {
+        "en": "95°",
+        "as": "৯৫°"
+      },
+      {
+        "en": "125°",
+        "as": "১২৫°"
+      },
+      {
+        "en": "140°",
+        "as": "১৪০°"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Angle = |30×5 - 5.5×10| = 95°; taking the smaller angle gives 95°.",
+      "as": "কোণ = |৩০×৫ - ৫.৫×১০| = 95°; সৰু কোণ 95°।"
+    }
+  },
+  {
+    "id": "clock-calendar-113",
+    "q": {
+      "en": "Find the angle between the hour hand and the minute hand of a clock at 7:05.",
+      "as": "ঘড়ীত ৭:0৫ বজাত ঘণ্টা কাঁড় আৰু মিনিট কাঁড়ৰ মাজৰ কোণ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "177.5°",
+        "as": "১৭৭.৫°"
+      },
+      {
+        "en": "192.5°",
+        "as": "১৯২.৫°"
+      },
+      {
+        "en": "207.5°",
+        "as": "২০৭.৫°"
+      },
+      {
+        "en": "222.5°",
+        "as": "২২২.৫°"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Angle = |30×7 - 5.5×5| = 182.5°; taking the smaller angle gives 177.5°.",
+      "as": "কোণ = |৩০×৭ - ৫.৫×৫| = 182.5°; সৰু কোণ 177.5°।"
+    }
+  },
+  {
+    "id": "clock-calendar-114",
+    "q": {
+      "en": "Find the angle between the hour hand and the minute hand of a clock at 2:40.",
+      "as": "ঘড়ীত ২:৪০ বজাত ঘণ্টা কাঁড় আৰু মিনিট কাঁড়ৰ মাজৰ কোণ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "175°",
+        "as": "১৭৫°"
+      },
+      {
+        "en": "190°",
+        "as": "১৯০°"
+      },
+      {
+        "en": "205°",
+        "as": "২০৫°"
+      },
+      {
+        "en": "160°",
+        "as": "১৬০°"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Angle = |30×2 - 5.5×40| = 160°; taking the smaller angle gives 160°.",
+      "as": "কোণ = |৩০×২ - ৫.৫×৪০| = 160°; সৰু কোণ 160°।"
+    }
+  },
+  {
+    "id": "clock-calendar-115",
+    "q": {
+      "en": "Find the angle between the hour hand and the minute hand of a clock at 8:20.",
+      "as": "ঘড়ীত ৮:২০ বজাত ঘণ্টা কাঁড় আৰু মিনিট কাঁড়ৰ মাজৰ কোণ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "145°",
+        "as": "১৪৫°"
+      },
+      {
+        "en": "130°",
+        "as": "১৩০°"
+      },
+      {
+        "en": "160°",
+        "as": "১৬০°"
+      },
+      {
+        "en": "175°",
+        "as": "১৭৫°"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Angle = |30×8 - 5.5×20| = 130°; taking the smaller angle gives 130°.",
+      "as": "কোণ = |৩০×৮ - ৫.৫×২০| = 130°; সৰু কোণ 130°।"
+    }
+  },
+  {
+    "id": "clock-calendar-116",
+    "q": {
+      "en": "Find the angle between the hour hand and the minute hand of a clock at 10:40.",
+      "as": "ঘড়ীত ১০:৪০ বজাত ঘণ্টা কাঁড় আৰু মিনিট কাঁড়ৰ মাজৰ কোণ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "95°",
+        "as": "৯৫°"
+      },
+      {
+        "en": "110°",
+        "as": "১১০°"
+      },
+      {
+        "en": "80°",
+        "as": "৮০°"
+      },
+      {
+        "en": "125°",
+        "as": "১২৫°"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Angle = |30×10 - 5.5×40| = 80°; taking the smaller angle gives 80°.",
+      "as": "কোণ = |৩০×১০ - ৫.৫×৪০| = 80°; সৰু কোণ 80°।"
+    }
+  },
+  {
+    "id": "clock-calendar-117",
+    "q": {
+      "en": "Find the angle between the hour hand and the minute hand of a clock at 11:05.",
+      "as": "ঘড়ীত ১১:0৫ বজাত ঘণ্টা কাঁড় আৰু মিনিট কাঁড়ৰ মাজৰ কোণ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "72.5°",
+        "as": "৭২.৫°"
+      },
+      {
+        "en": "87.5°",
+        "as": "৮৭.৫°"
+      },
+      {
+        "en": "102.5°",
+        "as": "১০২.৫°"
+      },
+      {
+        "en": "57.5°",
+        "as": "৫৭.৫°"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Angle = |30×11 - 5.5×5| = 302.5°; taking the smaller angle gives 57.5°.",
+      "as": "কোণ = |৩০×১১ - ৫.৫×৫| = 302.5°; সৰু কোণ 57.5°।"
+    }
+  },
+  {
+    "id": "clock-calendar-118",
+    "q": {
+      "en": "Find the angle between the hour hand and the minute hand of a clock at 1:20.",
+      "as": "ঘড়ীত ১:২০ বজাত ঘণ্টা কাঁড় আৰু মিনিট কাঁড়ৰ মাজৰ কোণ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "80°",
+        "as": "৮০°"
+      },
+      {
+        "en": "95°",
+        "as": "৯৫°"
+      },
+      {
+        "en": "110°",
+        "as": "১১০°"
+      },
+      {
+        "en": "125°",
+        "as": "১২৫°"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Angle = |30×1 - 5.5×20| = 80°; taking the smaller angle gives 80°.",
+      "as": "কোণ = |৩০×১ - ৫.৫×২০| = 80°; সৰু কোণ 80°।"
+    }
+  },
+  {
+    "id": "clock-calendar-119",
+    "q": {
+      "en": "Find the angle between the hour hand and the minute hand of a clock at 12:45.",
+      "as": "ঘড়ীত ১২:৪৫ বজাত ঘণ্টা কাঁড় আৰু মিনিট কাঁড়ৰ মাজৰ কোণ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "112.5°",
+        "as": "১১২.৫°"
+      },
+      {
+        "en": "127.5°",
+        "as": "১২৭.৫°"
+      },
+      {
+        "en": "142.5°",
+        "as": "১৪২.৫°"
+      },
+      {
+        "en": "157.5°",
+        "as": "১৫৭.৫°"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Angle = |30×12 - 5.5×45| = 247.5°; taking the smaller angle gives 112.5°.",
+      "as": "কোণ = |৩০×১২ - ৫.৫×৪৫| = 247.5°; সৰু কোণ 112.5°।"
+    }
+  },
+  {
+    "id": "clock-calendar-120",
+    "q": {
+      "en": "Find the angle between the hour hand and the minute hand of a clock at 4:05.",
+      "as": "ঘড়ীত ৪:0৫ বজাত ঘণ্টা কাঁড় আৰু মিনিট কাঁড়ৰ মাজৰ কোণ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "107.5°",
+        "as": "১০৭.৫°"
+      },
+      {
+        "en": "92.5°",
+        "as": "৯২.৫°"
+      },
+      {
+        "en": "122.5°",
+        "as": "১২২.৫°"
+      },
+      {
+        "en": "137.5°",
+        "as": "১৩৭.৫°"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Angle = |30×4 - 5.5×5| = 92.5°; taking the smaller angle gives 92.5°.",
+      "as": "কোণ = |৩০×৪ - ৫.৫×৫| = 92.5°; সৰু কোণ 92.5°।"
+    }
   }
 ]

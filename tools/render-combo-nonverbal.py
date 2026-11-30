@@ -59,13 +59,17 @@ def option_text_as(opt):
 
 def option_html(opt):
     if isinstance(opt, dict) and opt.get("fig"):
-        return f'<div style="display:inline-block; width:96px; vertical-align:middle;">{opt["fig"]}</div>'
+        caption = option_text(opt)
+        cap = f'<div style="font-size:0.82rem; color:#475569; text-align:center; margin-top:2px;">{esc(caption)}</div>' if caption else ""
+        return f'<div style="display:inline-block; width:96px; vertical-align:top;">{opt["fig"]}{cap}</div>'
     return esc(option_text(opt))
 
 
 def option_html_as(opt):
     if isinstance(opt, dict) and opt.get("fig"):
-        return f'<div style="display:inline-block; width:96px; vertical-align:middle;">{opt["fig"]}</div>'
+        caption = option_text_as(opt)
+        cap = f'<div style="font-size:0.82rem; color:#475569; text-align:center; margin-top:2px;">{esc(caption)}</div>' if caption else ""
+        return f'<div style="display:inline-block; width:96px; vertical-align:top;">{opt["fig"]}{cap}</div>'
     return esc(option_text_as(opt))
 
 

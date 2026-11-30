@@ -36,6 +36,11 @@ check fails.
 6. Update `tools/verification/assam-police-combo-maths.md` (rules, counts,
    duplicate review) and add a session record here with the exact commands and
    results.
+7. For every picture option, store a short bilingual description beside the
+   SVG (`en` and `as`). The answer line must read like `B) square + dot with
+   the dot at top-right`, never only `B`. Numeric and letter dice faces must
+   read `Number 3` / `Letter C`, and counting-figure options must read
+   `4 triangles`, not just `4`.
 
 If the audit flags "explanation does not print the key", fix the generator
 template (not just the JSON), regenerate, and re-run steps 2-5. The same applies
@@ -5339,3 +5344,48 @@ explanation prints the key, zero exact duplicates.
 - Remaining gap: the three newly added verbal leaves are 60–92 items, and
   most non-verbal leaves are 45–70, not 100. They are full topic pages but
   can be expanded to the Combo 100-item standard later.
+
+
+## Session record — Assam Police Combo, nine new reasoning topics expanded to 120 (Nov 2026)
+
+- Owner asked for 120 hard-level bilingual items on every newly added
+  reasoning topic, with no duplicates, no wrong answers, and descriptive text
+  in every picture-option answer.
+- Expanded all nine new leaves from their first-pass counts to 120:
+  `clock-calendar` 92→120, `mathematical-operations` 62→120,
+  `word-formation-dictionary` 60→120, `counting-figures` 45→120,
+  `cubes-dice` 100→120, `figure-analogy` 49→120,
+  `figure-classification` 45→120, `figure-series` 71→120,
+  `pattern-completion` 45→120.
+- Source order for the additions: the existing Combo bank first, then the
+  harder DHS/DME technical, RRB NTPC, ADRE Grade III/IV and Assam Police
+  AB & UB banks. Items were deduplicated by normalised English stem and, for
+  non-verbal items, by stem plus SVG figure.
+- `tools/expand-combo-reasoning-120.py` performs the merge, rewrites stable
+  `topic-001`…`topic-120` IDs, validates four options and a valid key, and
+  adds bilingual option descriptions to every picture option. It also enriches
+  the four older non-verbal leaves without changing their counts.
+- `tools/render-combo-verbal-reasoning.py` rebuilds the crawler/no-JS block for
+  the three verbal leaves; `tools/render-combo-nonverbal.py` now prints the
+  option description under each picture and in the answer line.
+- Independent answer checks found and fixed two wrong dictionary-order items:
+  `word-formation-dictionary-031` (Bread, Break, Breast, Breeze = 1, 2, 4, 3)
+  and `word-formation-dictionary-075` (Card comes before Care, Cart, Cat).
+- QA results:
+  - 9/9 new leaves have exactly 120 items; 0 duplicate stem+figure keys.
+  - 0 missing bilingual options or explanations; every picture option has
+    non-empty `en` and `as` text.
+  - 120/120 mathematical-operations items recomputed independently (47 symbol
+    substitutions, 6 missing-number equations, 7 custom `a # b` operations,
+    2 pattern operations, and the rest simplifications).
+  - 61/61 clock-angle items, 12/12 date items, 2/2 day-shift items and both
+    calendar-repeat items recomputed; 85/85 dictionary-order items re-sorted
+    after the two fixes; 20/20 “which word can be formed” items checked
+    against the source-word letter counts.
+  - `render-combo-nonverbal.py --check` → 0 pages would change;
+    `render-combo-verbal-reasoning.py --check` → 0 pages would change;
+    `sync-home-hero-count.js --check` → up to date.
+  - Counts rebuilt: examsTotal 70,733; hero **99,470 questions / 977 topics /
+    21 PDFs**.
+- The four older non-verbal leaves remain at 56–70 items and are outside this
+  “new topics” batch, but their picture options now also carry descriptions.
