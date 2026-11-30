@@ -28,7 +28,7 @@ DATA = os.path.join(
 DATA_ANALYTICAL = os.path.join(
     ROOT, "data", "exams", "assam-police-combo", "logical-reasoning", "analytical-reasoning"
 )
-ANALYTICAL_LEAVES = {"syllogism", "statement-conclusion", "venn-diagrams", "seating-arrangement"}
+ANALYTICAL_LEAVES = {"syllogism", "statement-conclusion", "venn-diagrams", "seating-arrangement", "puzzles", "arithmetic-reasoning"}
 VERIFY = os.path.join(ROOT, "tools", "verification")
 
 AS_DIGITS = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
@@ -61,6 +61,8 @@ SLOTS = {
     "statement-conclusion": _slots(909),
     "venn-diagrams": _slots(1010),
     "seating-arrangement": _slots(1111),
+    "puzzles": _slots(1212),
+    "arithmetic-reasoning": _slots(1313),
 }
 
 

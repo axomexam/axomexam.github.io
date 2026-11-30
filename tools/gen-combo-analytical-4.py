@@ -833,8 +833,326 @@ def gen_seating():
     return rows
 
 
+# ---------------------------------------------------------------------------
+# Puzzles: ordering puzzles over five people
+# ---------------------------------------------------------------------------
+
+PUZZLE_PEOPLE = ["A", "B", "C", "D", "E"]
+
+PUZZLE_TYPES = [
+    ("height", "tallest"), ("height", "shortest"), ("height", "second_tallest"),
+    ("weight", "heaviest"), ("weight", "lightest"),
+    ("age", "oldest"), ("age", "youngest"),
+    ("floor", "top"), ("floor", "bottom"), ("floor", "third"),
+]
+
+PUZZLE_ASK = {
+    "tallest": ("Who is the tallest?", "আটাইতকৈ ওখ কোন?", -1),
+    "shortest": ("Who is the shortest?", "আটাইতকৈ চাপ কোন?", 0),
+    "second_tallest": ("Who is the second tallest?", "দ্বিতীয় আটাইতকৈ ওখ কোন?", -2),
+    "heaviest": ("Who is the heaviest?", "আটাইতকৈ গধুৰ কোন?", -1),
+    "lightest": ("Who is the lightest?", "আটাইতকৈ লঘু কোন?", 0),
+    "oldest": ("Who is the oldest?", "আটাইতকৈ ডাঙৰ কোন?", -1),
+    "youngest": ("Who is the youngest?", "আটাইতকৈ সৰু কোন?", 0),
+    "top": ("Who lives on the top floor?", "আটাইতকৈ ওপৰৰ মজিয়াত কোন থাকে?", -1),
+    "bottom": ("Who lives on the bottom floor?", "আটাইতকৈ তলৰ মজিয়াত কোন থাকে?", 0),
+    "third": ("Who lives on the third floor?", "তৃতীয় মজিয়াত কোন থাকে?", 2),
+}
+
+
+def puzzle_clue_text(kind, a, b):
+    if kind == "height":
+        return f"{a} is shorter than {b}.", f"{a} {b} তকৈ চাপ।"
+    if kind == "weight":
+        return f"{a} is lighter than {b}.", f"{a} {b} তকৈ লঘু।"
+    if kind == "age":
+        return f"{a} is younger than {b}.", f"{a} {b} তকৈ সৰু।"
+    return f"{a} lives on a lower floor than {b}.", f"{a} {b} তকৈ তলৰ মজিয়াত থাকে।"
+
+
+def puzzle_solve(clues):
+    out = []
+    for perm in itertools.permutations(PUZZLE_PEOPLE):
+        pos = {p: i for i, p in enumerate(perm)}
+        if all(pos[a] < pos[b] for a, b in clues):
+            out.append(perm)
+    return out
+
+
+def puzzle_order(kind, rng):
+    for _ in range(400):
+        order = list(PUZZLE_PEOPLE)
+        rng.shuffle(order)
+        pairs = [(order[i], order[j]) for i in range(5) for j in range(i + 1, 5)]
+        rng.shuffle(pairs)
+        for size in range(4, 7):
+            clues = pairs[:size]
+            if len(puzzle_solve(clues)) == 1:
+                return order, clues
+    raise RuntimeError("could not build puzzle order")
+
+
+def puzzle_explanation(kind, order, answer, ask):
+    order_en = ", ".join(order)
+    if kind == "height":
+        order_line_en = f"The only order from shortest to tallest is {order_en}."
+        order_line_as = f"একমাত্ৰ ক্ৰম চাপৰৰ পৰা ওখলৈ {order_en}।"
+        answer_en = f"Therefore {answer} is the {ask.replace('_', ' ')}."
+        answer_as = f"সেয়ে {answer} আটাইতকৈ {('ওখ' if ask == 'tallest' else 'চাপ')}।" if ask in ("tallest", "shortest") else f"সেয়ে {answer} দ্বিতীয় আটাইতকৈ ওখ।"
+    elif kind == "weight":
+        order_line_en = f"The only order from lightest to heaviest is {order_en}."
+        order_line_as = f"একমাত্ৰ ক্ৰম লঘুৰ পৰা গধুৰলৈ {order_en}।"
+        answer_en = f"Therefore {answer} is the {ask}."
+        answer_as = f"সেয়ে {answer} আটাইতকৈ {('গধুৰ' if ask == 'heaviest' else 'লঘু')}।"
+    elif kind == "age":
+        order_line_en = f"The only order from youngest to oldest is {order_en}."
+        order_line_as = f"একমাত্ৰ ক্ৰম সৰুৰ পৰা ডাঙৰলৈ {order_en}।"
+        answer_en = f"Therefore {answer} is the {ask}."
+        answer_as = f"সেয়ে {answer} আটাইতকৈ {('ডাঙৰ' if ask == 'oldest' else 'সৰু')}।"
+    else:
+        order_line_en = f"The only order from floor 1 to floor 5 is {order_en}."
+        order_line_as = f"একমাত্ৰ ক্ৰম ১ম মজিয়াৰ পৰা ৫ম মজিয়ালৈ {order_en}।"
+        if ask == "top":
+            answer_en = f"Therefore {answer} lives on the top floor."
+            answer_as = f"সেয়ে আটাইতকৈ ওপৰৰ মজিয়াত {answer} থাকে।"
+        elif ask == "bottom":
+            answer_en = f"Therefore {answer} lives on the bottom floor."
+            answer_as = f"সেয়ে আটাইতকৈ তলৰ মজিয়াত {answer} থাকে।"
+        else:
+            answer_en = f"Therefore {answer} lives on the third floor."
+            answer_as = f"সেয়ে তৃতীয় মজিয়াত {answer} থাকে।"
+    return f"{order_line_en} {answer_en}", f"{order_line_as} {answer_as}"
+
+
+def gen_puzzles():
+    rows = []
+    rng = random.Random(20261130)
+    for kind, ask in PUZZLE_TYPES:
+        made = 0
+        tries = 0
+        while made < 10 and tries < 3000:
+            tries += 1
+            order, clues = puzzle_order(kind, rng)
+            q_en, q_as, idx = PUZZLE_ASK[ask]
+            ans = order[idx]
+            wrong = [p for p in PUZZLE_PEOPLE if p != ans]
+            rng.shuffle(wrong)
+            wrong = wrong[:3]
+            clue_en = " ".join(puzzle_clue_text(kind, a, b)[0] for a, b in clues)
+            clue_as = " ".join(puzzle_clue_text(kind, a, b)[1] for a, b in clues)
+            exp_en, exp_as = puzzle_explanation(kind, order, ans, ask)
+            try:
+                add(rows, f"{clue_en} {q_en}", f"{clue_as} {q_as}",
+                    word_opt(ans, ans), [word_opt(p, p) for p in wrong],
+                    exp_en, exp_as,
+                    ("puzzle", {"kind": kind, "ask": ask, "order": order, "clues": [list(c) for c in clues]}))
+            except ValueError:
+                continue
+            made += 1
+        print(f"puzzles {kind}/{ask}: {made}")
+        if made < 10:
+            raise RuntimeError(f"puzzles {kind}/{ask} only {made}")
+    return rows
+
+
+# ---------------------------------------------------------------------------
+# Arithmetic reasoning: ten everyday-arithmetic patterns
+# ---------------------------------------------------------------------------
+
+ARITH_ITEMS = [
+    ("pens", "pen", "কলম"), ("pencils", "pencil", "পেঞ্চিল"),
+    ("books", "book", "কিতাপ"), ("notebooks", "notebook", "নোটবুক"),
+    ("bananas", "banana", "কল"), ("mangoes", "mango", "আম"),
+    ("eggs", "egg", "কণী"), ("chairs", "chair", "চকী"),
+]
+
+
+def wrong_ints(ans, rng):
+    out = []
+    deltas = [1, -1, 2, -2, 3, -3, 5, -5, 10, -10, max(1, ans // 10), -max(1, ans // 10), ans, -ans]
+    for d in deltas:
+        v = ans + d
+        if v > 0 and v != ans and v not in out:
+            out.append(v)
+        if len(out) == 3:
+            return out
+    v = ans + 4
+    while len(out) < 3:
+        if v not in out and v != ans:
+            out.append(v)
+        v += 1
+    return out
+
+
+def pick_wrongs(ans, candidates):
+    out = []
+    for v in candidates:
+        if v > 0 and v != ans and v not in out:
+            out.append(v)
+        if len(out) == 3:
+            return out
+    v = ans + 1
+    while len(out) < 3:
+        if v not in out and v != ans:
+            out.append(v)
+        v += 1
+    return out
+
+
+def gen_arithmetic():
+    rows = []
+    seen = set()
+    rng = random.Random(20261131)
+    for typ in range(1, 11):
+        made = 0
+        tries = 0
+        while made < 10 and tries < 4000:
+            tries += 1
+            if typ == 1:
+                a = rng.choice([4, 5, 6, 8, 10, 12, 15, 20])
+                unit = rng.randint(3, 40)
+                c = a * unit
+                b = rng.choice([v for v in range(2, 3 * a + 1) if v != a])
+                ans = b * unit
+                plural, singular, item_as = rng.choice(ARITH_ITEMS)
+                q_en = f"If {a} {plural} cost Rs {c}, what do {b} {plural} cost?"
+                q_as = f"যদি {as_num(a)} টা {item_as}ৰ দাম {as_num(c)} টকা, তেন্তে {as_num(b)} টা {item_as}ৰ দাম কিমান?"
+                exp_en = f"One {singular} costs {c} / {a} = Rs {unit}, so {b} {plural} cost {b} x {unit} = Rs {ans}."
+                exp_as = f"এটা {item_as}ৰ দাম {as_num(c)} / {as_num(a)} = {as_num(unit)} টকা, সেয়ে {as_num(b)} টাৰ দাম {as_num(b)} x {as_num(unit)} = {as_num(ans)} টকা।"
+                correct = word_opt(f"Rs {ans}", f"{as_num(ans)} টকা")
+                wrongs = [word_opt(f"Rs {v}", f"{as_num(v)} টকা") for v in pick_wrongs(ans, [unit*(b+1), unit*(b-1), c, unit*(b+2)])]
+                params = {"a": a, "unit": unit, "c": c, "b": b}
+                unit_kind = "money"
+            elif typ == 2:
+                a, b, c = rng.sample([1, 2, 3, 4, 5], 3)
+                k = rng.randint(10, 90)
+                total = (a + b + c) * k
+                ans = a * k
+                q_en = f"Rs {total} is divided among A, B and C in the ratio {a}:{b}:{c}. What is A's share?"
+                q_as = f"{as_num(total)} টকা A, B আৰু C ৰ মাজত {as_num(a)}:{as_num(b)}:{as_num(c)} অনুপাতত ভাগ কৰা হয়। A ৰ অংশ কিমান?"
+                exp_en = f"The total ratio parts are {a}+{b}+{c} = {a+b+c}, so one part is {total}/{a+b+c} = Rs {k} and A gets {a} x {k} = Rs {ans}."
+                exp_as = f"মুঠ অনুপাতৰ অংশ {as_num(a)}+{as_num(b)}+{as_num(c)} = {as_num(a+b+c)}, সেয়ে এটা অংশ {as_num(total)}/{as_num(a+b+c)} = {as_num(k)} টকা আৰু A ৰ অংশ {as_num(a)} x {as_num(k)} = {as_num(ans)} টকা।"
+                correct = word_opt(f"Rs {ans}", f"{as_num(ans)} টকা")
+                wrongs = [word_opt(f"Rs {v}", f"{as_num(v)} টকা") for v in pick_wrongs(ans, [b*k, c*k, total, (a+b)*k])]
+                params = {"a": a, "b": b, "c": c, "k": k, "total": total}
+                unit_kind = "money"
+            elif typ == 3:
+                avg = rng.randint(25, 80)
+                nums = [avg + rng.randint(-12, 12) for _ in range(4)]
+                ans = 5 * avg - sum(nums)
+                if ans <= 0 or ans > 250:
+                    continue
+                q_en = f"The average of five numbers is {avg}. Four of them are {nums[0]}, {nums[1]}, {nums[2]} and {nums[3]}. What is the fifth number?"
+                q_as = f"পাঁচটা সংখ্যাৰ গড় {as_num(avg)}। তাৰ চাৰিটা হৈছে {as_num(nums[0])}, {as_num(nums[1])}, {as_num(nums[2])} আৰু {as_num(nums[3])}। পঞ্চমটো সংখ্যা কিমান?"
+                exp_en = f"The total of five numbers is 5 x {avg} = {5*avg}. The four given numbers add to {sum(nums)}, so the fifth is {5*avg} - {sum(nums)} = {ans}."
+                exp_as = f"পাঁচটা সংখ্যাৰ মুঠ {as_num(5)} x {as_num(avg)} = {as_num(5*avg)}। দিয়া চাৰিটা সংখ্যাৰ যোগফল {as_num(sum(nums))}, সেয়ে পঞ্চমটো {as_num(5*avg)} - {as_num(sum(nums))} = {as_num(ans)}।"
+                correct = word_opt(str(ans), as_num(ans))
+                wrongs = [word_opt(str(v), as_num(v)) for v in pick_wrongs(ans, [ans+5, ans-5, ans+10, ans-10])]
+                params = {"avg": avg, "nums": nums}
+                unit_kind = "number"
+            elif typ == 4:
+                N = rng.choice([200, 300, 400, 500, 600, 800, 1200, 1500])
+                p = rng.choice([5, 10, 12, 15, 20, 25, 30, 40])
+                ans = N * p // 100
+                q_en = f"What is {p}% of {N}?"
+                q_as = f"{as_num(N)} ৰ {as_num(p)}% কিমান?"
+                exp_en = f"{p}% of {N} = {N} x {p}/100 = {ans}."
+                exp_as = f"{as_num(N)} ৰ {as_num(p)}% = {as_num(N)} x {as_num(p)}/১০০ = {as_num(ans)}।"
+                correct = word_opt(str(ans), as_num(ans))
+                wrongs = [word_opt(str(v), as_num(v)) for v in pick_wrongs(ans, [N*p//10, N*p//1000, N*(p+5)//100, N*(p-5)//100])]
+                params = {"N": N, "p": p}
+                unit_kind = "number"
+            elif typ == 5:
+                x, y, ans = rng.choice([(6, 12, 4), (10, 15, 6), (12, 24, 8), (20, 30, 12), (8, 24, 6), (15, 10, 6), (18, 9, 6), (30, 20, 12), (40, 60, 24), (5, 20, 4)])
+                q_en = f"A can do a piece of work in {x} days and B can do it in {y} days. Working together, in how many days will they finish it?"
+                q_as = f"A এ এটা কাম {as_num(x)} দিনত আৰু B এ {as_num(y)} দিনত কৰিব পাৰে। একেলগে কাম কৰিলে কিমান দিনত শেষ কৰিব?"
+                exp_en = f"In one day A does 1/{x} and B does 1/{y} of the work. Together they do 1/{x} + 1/{y} = {x+y}/{x*y}, so the time is {x*y}/{x+y} = {ans} days."
+                exp_as = f"এদিনত A এ ১/{as_num(x)} আৰু B এ ১/{as_num(y)} অংশ কৰে। একেলগে ১/{as_num(x)} + ১/{as_num(y)} = {as_num(x+y)}/{as_num(x*y)}, সেয়ে সময় {as_num(x*y)}/{as_num(x+y)} = {as_num(ans)} দিন।"
+                correct = word_opt(f"{ans} days", f"{as_num(ans)} দিন")
+                wrongs = [word_opt(f"{v} days", f"{as_num(v)} দিন") for v in pick_wrongs(ans, [x+y, abs(x-y), x, y])]
+                params = {"x": x, "y": y}
+                unit_kind = "days"
+            elif typ == 6:
+                s = rng.choice([30, 40, 45, 50, 60, 72, 80])
+                t = rng.choice([2, 3, 4, 5, 6])
+                ans = s * t
+                q_en = f"A car travels at a speed of {s} km/h for {t} hours. What distance does it cover?"
+                q_as = f"এখন গাড়ীয়ে {as_num(s)} কিমি/ঘণ্টা বেগেৰে {as_num(t)} ঘণ্টা ভ্ৰমণ কৰে। ই কিমান দূৰত্ব অতিক্ৰম কৰে?"
+                exp_en = f"Distance = speed x time = {s} x {t} = {ans} km."
+                exp_as = f"দূৰত্ব = গতি x সময় = {as_num(s)} x {as_num(t)} = {as_num(ans)} কিমি।"
+                correct = word_opt(f"{ans} km", f"{as_num(ans)} কিমি")
+                wrongs = [word_opt(f"{v} km", f"{as_num(v)} কিমি") for v in pick_wrongs(ans, [s*(t+1), s*(t-1), (s+10)*t, (s-10)*t])]
+                params = {"s": s, "t": t}
+                unit_kind = "km"
+            elif typ == 7:
+                P = rng.choice([1000, 1200, 1500, 2000, 2500, 3000, 4000, 5000])
+                R = rng.choice([5, 6, 8, 10, 12])
+                T = rng.choice([2, 3, 4, 5])
+                ans = P * R * T // 100
+                q_en = f"Find the simple interest on Rs {P} at {R}% per annum for {T} years."
+                q_as = f"{as_num(P)} টকাৰ ওপৰত বছৰি {as_num(R)}% হাৰত {as_num(T)} বছৰৰ সৰল সুত নিৰ্ণয় কৰা।"
+                exp_en = f"Simple interest = P x R x T / 100 = {P} x {R} x {T} / 100 = Rs {ans}."
+                exp_as = f"সৰল সুত = P x R x T / ১০০ = {as_num(P)} x {as_num(R)} x {as_num(T)} / ১০০ = {as_num(ans)} টকা।"
+                correct = word_opt(f"Rs {ans}", f"{as_num(ans)} টকা")
+                wrongs = [word_opt(f"Rs {v}", f"{as_num(v)} টকা") for v in pick_wrongs(ans, [P*R*T//1000, P*R//100, P*T, P*R*T//10])]
+                params = {"P": P, "R": R, "T": T}
+                unit_kind = "money"
+            elif typ == 8:
+                CP = rng.choice([200, 400, 500, 800, 1000, 1200, 1500])
+                p = rng.choice([5, 10, 15, 20, 25])
+                ans = CP * (100 + p) // 100
+                q_en = f"An article bought for Rs {CP} is sold at a profit of {p}%. What is the selling price?"
+                q_as = f"{as_num(CP)} টকাত কিনা এটা বস্তু {as_num(p)}% লাভত বিক্ৰী কৰা হয়। বিক্ৰী মূল্য কিমান?"
+                exp_en = f"Selling price = cost price x (100 + profit%)/100 = {CP} x {100+p}/100 = Rs {ans}."
+                exp_as = f"বিক্ৰী মূল্য = ক্ৰয় মূল্য x (১০০ + লাভ%)/১০০ = {as_num(CP)} x {as_num(100+p)}/১০০ = {as_num(ans)} টকা।"
+                correct = word_opt(f"Rs {ans}", f"{as_num(ans)} টকা")
+                wrongs = [word_opt(f"Rs {v}", f"{as_num(v)} টকা") for v in pick_wrongs(ans, [CP*(100-p)//100, CP+p, CP*(100+p)//100+10, CP*(100+p)//100-10])]
+                params = {"CP": CP, "p": p}
+                unit_kind = "money"
+            elif typ == 9:
+                k, m, n = rng.choice([(3, 2, 8), (3, 2, 10), (3, 2, 12), (3, 2, 15), (3, 2, 20), (4, 3, 5), (4, 3, 8), (4, 3, 10), (5, 3, 5), (5, 3, 10)])
+                ans = n * (m - 1) // (k - m)
+                q_en = f"A father is {k} times as old as his son. After {n} years, he will be {m} times as old as his son. What is the son's present age?"
+                q_as = f"এজন পিতৃৰ বয়স তেওঁৰ পুত্ৰৰ {as_num(k)} গুণ। {as_num(n)} বছৰৰ পিছত তেওঁ পুত্ৰৰ {as_num(m)} গুণ হ'ব। পুত্ৰৰ বৰ্তমান বয়স কিমান?"
+                exp_en = f"Let the son be x. Then {k}x + {n} = {m}(x + {n}), so {k}x + {n} = {m}x + {m*n}, giving x = {ans}. The son is {ans} years old."
+                exp_as = f"পুত্ৰৰ বয়স x ধৰা হওক। তেন্তে {as_num(k)}x + {as_num(n)} = {as_num(m)}(x + {as_num(n)}), সেয়ে x = {as_num(ans)}। পুত্ৰৰ বয়স {as_num(ans)} বছৰ।"
+                correct = word_opt(f"{ans} years", f"{as_num(ans)} বছৰ")
+                wrongs = [word_opt(f"{v} years", f"{as_num(v)} বছৰ") for v in pick_wrongs(ans, [ans+2, ans-2, ans+5, ans-5])]
+                params = {"k": k, "m": m, "n": n}
+                unit_kind = "years"
+            else:
+                a, b = rng.choice([(1, 4), (1, 3), (2, 5), (3, 5), (1, 5), (2, 3), (3, 8), (5, 8)])
+                C = b * rng.choice([10, 12, 15, 20])
+                added = C * (b - a) // b
+                ans = C
+                q_en = f"A tank is {a}/{b} full. Adding {added} litres fills it completely. What is the capacity of the tank?"
+                q_as = f"এটা টেংক {as_num(a)}/{as_num(b)} অংশ পূৰ্ণ। {as_num(added)} লিটাৰ যোগ কৰিলে ই সম্পূৰ্ণৰূপে পূৰ হয়। টেংকটোৰ ধাৰণক্ষমতা কিমান?"
+                exp_en = f"The empty part is {b-a}/{b} of the capacity. So {b-a}/{b} of C = {added}, giving C = {added} x {b}/{b-a} = {ans} litres."
+                exp_as = f"খালী অংশ ধাৰণক্ষমতাৰ {as_num(b-a)}/{as_num(b)}। সেয়ে C ৰ {as_num(b-a)}/{as_num(b)} = {as_num(added)}, সেয়ে C = {as_num(added)} x {as_num(b)}/{as_num(b-a)} = {as_num(ans)} লিটাৰ।"
+                correct = word_opt(f"{ans} litres", f"{as_num(ans)} লিটাৰ")
+                wrongs = [word_opt(f"{v} litres", f"{as_num(v)} লিটাৰ") for v in pick_wrongs(ans, [added*b//a, added*b//(b-a), C+added, C-added])]
+                params = {"a": a, "b": b, "C": C, "added": added}
+                unit_kind = "litres"
+            if q_en in seen:
+                continue
+            try:
+                add(rows, q_en, q_as, correct, wrongs, exp_en, exp_as,
+                    ("arith", {"type": typ, "params": params, "answer": ans, "unit": unit_kind}))
+            except ValueError:
+                continue
+            seen.add(q_en)
+            made += 1
+        print(f"arithmetic type {typ}: {made}")
+        if made < 10:
+            raise RuntimeError(f"arithmetic type {typ} only {made}")
+    return rows
+
+
+
 if __name__ == "__main__":
     write_bank("syllogism", gen_syllogism())
     write_bank("statement-conclusion", gen_statement())
     write_bank("venn-diagrams", gen_venn())
     write_bank("seating-arrangement", gen_seating())
+    write_bank("puzzles", gen_puzzles())
+    write_bank("arithmetic-reasoning", gen_arithmetic())

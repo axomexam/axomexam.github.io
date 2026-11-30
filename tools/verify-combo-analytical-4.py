@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent checks for the four analytical-reasoning banks."""
+"""Independent checks for the six analytical-reasoning banks."""
 
 import importlib.util
 import itertools
@@ -12,7 +12,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 DATA = os.path.join(ROOT, "data", "exams", "assam-police-combo", "logical-reasoning", "analytical-reasoning")
 VERIFY = os.path.join(ROOT, "tools", "verification")
-LEAVES = ["syllogism", "statement-conclusion", "venn-diagrams", "seating-arrangement"]
+LEAVES = ["syllogism", "statement-conclusion", "venn-diagrams", "seating-arrangement", "puzzles", "arithmetic-reasoning"]
 
 spec = importlib.util.spec_from_file_location("gen_analytical", os.path.join(ROOT, "tools", "gen-combo-analytical-4.py"))
 gen = importlib.util.module_from_spec(spec)
@@ -216,6 +216,77 @@ def verify_seating(bank, manifest):
         assert q["options"][q["correct"]]["en"] == ans, (q["id"], typ, ans, q["options"][q["correct"]]["en"])
 
 
+# ---------------------------------------------------------------------------
+# Puzzles: re-solve the comparison clues and check the requested position.
+# ---------------------------------------------------------------------------
+
+def verify_puzzles(bank, manifest):
+    for q, meta in zip(bank, manifest["items"]):
+        args = meta["args"]
+        clues = [tuple(c) for c in args["clues"]]
+        sols = []
+        for perm in itertools.permutations(gen.PUZZLE_PEOPLE):
+            pos = {p: i for i, p in enumerate(perm)}
+            if all(pos[a] < pos[b] for a, b in clues):
+                sols.append(list(perm))
+        assert len(sols) == 1, (q["id"], len(sols))
+        assert sols[0] == args["order"], (q["id"], sols[0], args["order"])
+        idx = gen.PUZZLE_ASK[args["ask"]][2]
+        ans = args["order"][idx]
+        assert q["options"][q["correct"]]["en"] == ans, (q["id"], ans, q["options"][q["correct"]]["en"])
+
+
+# ---------------------------------------------------------------------------
+# Arithmetic reasoning: recompute every answer from its stored parameters.
+# ---------------------------------------------------------------------------
+
+def arith_value(typ, p):
+    if typ == 1:
+        return p["b"] * p["unit"]
+    if typ == 2:
+        return p["a"] * p["k"]
+    if typ == 3:
+        return 5 * p["avg"] - sum(p["nums"])
+    if typ == 4:
+        return p["N"] * p["p"] // 100
+    if typ == 5:
+        return p["x"] * p["y"] // (p["x"] + p["y"])
+    if typ == 6:
+        return p["s"] * p["t"]
+    if typ == 7:
+        return p["P"] * p["R"] * p["T"] // 100
+    if typ == 8:
+        return p["CP"] * (100 + p["p"]) // 100
+    if typ == 9:
+        return p["n"] * (p["m"] - 1) // (p["k"] - p["m"])
+    if typ == 10:
+        return p["C"]
+    raise ValueError(typ)
+
+
+def arith_text(unit, ans):
+    return {
+        "money": f"Rs {ans}",
+        "number": str(ans),
+        "days": f"{ans} days",
+        "km": f"{ans} km",
+        "years": f"{ans} years",
+        "litres": f"{ans} litres",
+    }[unit]
+
+
+def verify_arithmetic(bank, manifest):
+    for q, meta in zip(bank, manifest["items"]):
+        args = meta["args"]
+        typ = args["type"]
+        ans = arith_value(typ, args["params"])
+        assert ans == args["answer"], (q["id"], ans, args["answer"])
+        assert q["options"][q["correct"]]["en"] == arith_text(args["unit"], ans), (
+            q["id"], q["options"][q["correct"]]["en"], arith_text(args["unit"], ans)
+        )
+
+
+
 def main():
     for leaf in LEAVES:
         bank = load(leaf)
@@ -229,8 +300,12 @@ def main():
             verify_venn(bank, manifest)
         elif leaf == "seating-arrangement":
             verify_seating(bank, manifest)
+        elif leaf == "puzzles":
+            verify_puzzles(bank, manifest)
+        elif leaf == "arithmetic-reasoning":
+            verify_arithmetic(bank, manifest)
         print(f"OK {leaf}: 100 items")
-    print("OK: 4 analytical-reasoning banks x 100 = 400 bilingual items")
+    print("OK: 6 analytical-reasoning banks x 100 = 600 bilingual items")
 
 
 if __name__ == "__main__":

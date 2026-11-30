@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rebuild the static (crawler / no-JS) question block on the four Assam
+"""Rebuild the static (crawler / no-JS) question block on the six Assam
 Police Combo analytical-reasoning topic pages and their Assamese twins.
 
 The runtime replaces #app with its own cards, so this block is only what a
@@ -26,6 +26,8 @@ LEAVES = [
     "statement-conclusion",
     "venn-diagrams",
     "seating-arrangement",
+    "puzzles",
+    "arithmetic-reasoning",
 ]
 AS_DIGITS = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
 AS_LETTERS = ["ক", "খ", "গ", "ঘ"]

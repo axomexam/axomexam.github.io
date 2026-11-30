@@ -5281,3 +5281,31 @@ explanation prints the key, zero exact duplicates.
   **97,950 questions / 968 topics / 21 PDFs** on both `index.html` and
   `as/index.html`. Static pages: 100 `qa-item` blocks on each of the eight
   new EN/AS leaf pages.
+
+## Session record — Assam Police Combo, analytical reasoning remaining two topics (200 items, Nov 2026)
+
+- Built 100 bilingual items each for `puzzles` and `arithmetic-reasoning`,
+  completing all six analytical-reasoning leaves (600 items total).
+- Ten question types per bank, ten items each:
+  - Puzzles: height tallest/shortest/second tallest; weight heaviest/lightest;
+    age oldest/youngest; floor top/bottom/third. Every puzzle has exactly one
+    ordering consistent with its comparison clues.
+  - Arithmetic reasoning: unitary method, ratio sharing, average with a
+    missing number, percentage of a number, work rate, speed–distance–time,
+    simple interest, profit and selling price, father–son age, and tank
+    capacity from a fraction.
+- Generator: `tools/gen-combo-analytical-4.py`; verifier:
+  `tools/verify-combo-analytical-4.py`; renderer:
+  `tools/render-combo-analytical.py`; verification note:
+  `tools/verification/combo-analytical-reasoning.md`.
+- QA: 600/600 four distinct options in both languages, 600/600 key matches,
+  600/600 explanations print the key, key spread 25/25/25/25 per bank, 0
+  duplicate stems inside a bank, 0 exact duplicate stems elsewhere under
+  `data/`.
+- Arithmetic distractors were rewritten from consecutive numbers to
+  plausible mistakes (wrong decimal place, wrong ratio share, wrong time,
+  loss instead of profit, wrong fraction of capacity, and so on).
+- Counts rebuilt: `data/counts.json` examsTotal 69,411; hero updated to
+  **98,148 questions / 968 topics / 21 PDFs** on both `index.html` and
+  `as/index.html`. Static pages: 100 `qa-item` blocks on each of the twelve
+  analytical EN/AS leaf pages.

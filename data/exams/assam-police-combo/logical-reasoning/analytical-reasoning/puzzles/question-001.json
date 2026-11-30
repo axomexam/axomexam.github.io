@@ -2,8 +2,1688 @@
   {
     "id": "puzzles-001",
     "q": {
-      "en": "A is taller than B but shorter than C. D is taller than C. Who is the tallest?",
-      "as": "A হৈছে B তকৈ ওখ কিন্তু C তকৈ চাপ। D হৈছে C তকৈ ওখ। আটাইতকৈ ওখ কোন?"
+      "en": "A is shorter than B. E is shorter than C. C is shorter than D. B is shorter than E. Who is the tallest?",
+      "as": "A B তকৈ চাপ। E C তকৈ চাপ। C D তকৈ চাপ। B E তকৈ চাপ। আটাইতকৈ ওখ কোন?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order from shortest to tallest is A, B, E, C, D. Therefore D is the tallest.",
+      "as": "একমাত্ৰ ক্ৰম চাপৰৰ পৰা ওখলৈ A, B, E, C, D। সেয়ে D আটাইতকৈ ওখ।"
+    }
+  },
+  {
+    "id": "puzzles-002",
+    "q": {
+      "en": "D is shorter than E. D is shorter than B. E is shorter than B. B is shorter than A. B is shorter than C. A is shorter than C. Who is the tallest?",
+      "as": "D E তকৈ চাপ। D B তকৈ চাপ। E B তকৈ চাপ। B A তকৈ চাপ। B C তকৈ চাপ। A C তকৈ চাপ। আটাইতকৈ ওখ কোন?"
+    },
+    "options": [
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order from shortest to tallest is D, E, B, A, C. Therefore C is the tallest.",
+      "as": "একমাত্ৰ ক্ৰম চাপৰৰ পৰা ওখলৈ D, E, B, A, C। সেয়ে C আটাইতকৈ ওখ।"
+    }
+  },
+  {
+    "id": "puzzles-003",
+    "q": {
+      "en": "D is shorter than E. C is shorter than D. A is shorter than E. D is shorter than B. D is shorter than A. B is shorter than A. Who is the tallest?",
+      "as": "D E তকৈ চাপ। C D তকৈ চাপ। A E তকৈ চাপ। D B তকৈ চাপ। D A তকৈ চাপ। B A তকৈ চাপ। আটাইতকৈ ওখ কোন?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order from shortest to tallest is C, D, B, A, E. Therefore E is the tallest.",
+      "as": "একমাত্ৰ ক্ৰম চাপৰৰ পৰা ওখলৈ C, D, B, A, E। সেয়ে E আটাইতকৈ ওখ।"
+    }
+  },
+  {
+    "id": "puzzles-004",
+    "q": {
+      "en": "B is shorter than D. B is shorter than A. C is shorter than D. E is shorter than C. A is shorter than E. Who is the tallest?",
+      "as": "B D তকৈ চাপ। B A তকৈ চাপ। C D তকৈ চাপ। E C তকৈ চাপ। A E তকৈ চাপ। আটাইতকৈ ওখ কোন?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order from shortest to tallest is B, A, E, C, D. Therefore D is the tallest.",
+      "as": "একমাত্ৰ ক্ৰম চাপৰৰ পৰা ওখলৈ B, A, E, C, D। সেয়ে D আটাইতকৈ ওখ।"
+    }
+  },
+  {
+    "id": "puzzles-005",
+    "q": {
+      "en": "C is shorter than A. B is shorter than A. C is shorter than D. D is shorter than B. E is shorter than C. Who is the tallest?",
+      "as": "C A তকৈ চাপ। B A তকৈ চাপ। C D তকৈ চাপ। D B তকৈ চাপ। E C তকৈ চাপ। আটাইতকৈ ওখ কোন?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order from shortest to tallest is E, C, D, B, A. Therefore A is the tallest.",
+      "as": "একমাত্ৰ ক্ৰম চাপৰৰ পৰা ওখলৈ E, C, D, B, A। সেয়ে A আটাইতকৈ ওখ।"
+    }
+  },
+  {
+    "id": "puzzles-006",
+    "q": {
+      "en": "E is shorter than C. B is shorter than D. C is shorter than A. B is shorter than C. E is shorter than A. D is shorter than E. Who is the tallest?",
+      "as": "E C তকৈ চাপ। B D তকৈ চাপ। C A তকৈ চাপ। B C তকৈ চাপ। E A তকৈ চাপ। D E তকৈ চাপ। আটাইতকৈ ওখ কোন?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order from shortest to tallest is B, D, E, C, A. Therefore A is the tallest.",
+      "as": "একমাত্ৰ ক্ৰম চাপৰৰ পৰা ওখলৈ B, D, E, C, A। সেয়ে A আটাইতকৈ ওখ।"
+    }
+  },
+  {
+    "id": "puzzles-007",
+    "q": {
+      "en": "A is shorter than D. E is shorter than C. C is shorter than A. B is shorter than C. E is shorter than B. Who is the tallest?",
+      "as": "A D তকৈ চাপ। E C তকৈ চাপ। C A তকৈ চাপ। B C তকৈ চাপ। E B তকৈ চাপ। আটাইতকৈ ওখ কোন?"
+    },
+    "options": [
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order from shortest to tallest is E, B, C, A, D. Therefore D is the tallest.",
+      "as": "একমাত্ৰ ক্ৰম চাপৰৰ পৰা ওখলৈ E, B, C, A, D। সেয়ে D আটাইতকৈ ওখ।"
+    }
+  },
+  {
+    "id": "puzzles-008",
+    "q": {
+      "en": "E is shorter than B. B is shorter than C. A is shorter than E. D is shorter than C. D is shorter than A. Who is the tallest?",
+      "as": "E B তকৈ চাপ। B C তকৈ চাপ। A E তকৈ চাপ। D C তকৈ চাপ। D A তকৈ চাপ। আটাইতকৈ ওখ কোন?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order from shortest to tallest is D, A, E, B, C. Therefore C is the tallest.",
+      "as": "একমাত্ৰ ক্ৰম চাপৰৰ পৰা ওখলৈ D, A, E, B, C। সেয়ে C আটাইতকৈ ওখ।"
+    }
+  },
+  {
+    "id": "puzzles-009",
+    "q": {
+      "en": "C is shorter than D. C is shorter than A. D is shorter than B. A is shorter than B. A is shorter than D. B is shorter than E. Who is the tallest?",
+      "as": "C D তকৈ চাপ। C A তকৈ চাপ। D B তকৈ চাপ। A B তকৈ চাপ। A D তকৈ চাপ। B E তকৈ চাপ। আটাইতকৈ ওখ কোন?"
+    },
+    "options": [
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order from shortest to tallest is C, A, D, B, E. Therefore E is the tallest.",
+      "as": "একমাত্ৰ ক্ৰম চাপৰৰ পৰা ওখলৈ C, A, D, B, E। সেয়ে E আটাইতকৈ ওখ।"
+    }
+  },
+  {
+    "id": "puzzles-010",
+    "q": {
+      "en": "B is shorter than C. B is shorter than D. A is shorter than B. E is shorter than A. D is shorter than C. Who is the tallest?",
+      "as": "B C তকৈ চাপ। B D তকৈ চাপ। A B তকৈ চাপ। E A তকৈ চাপ। D C তকৈ চাপ। আটাইতকৈ ওখ কোন?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order from shortest to tallest is E, A, B, D, C. Therefore C is the tallest.",
+      "as": "একমাত্ৰ ক্ৰম চাপৰৰ পৰা ওখলৈ E, A, B, D, C। সেয়ে C আটাইতকৈ ওখ।"
+    }
+  },
+  {
+    "id": "puzzles-011",
+    "q": {
+      "en": "C is shorter than D. A is shorter than C. C is shorter than B. B is shorter than D. E is shorter than A. Who is the shortest?",
+      "as": "C D তকৈ চাপ। A C তকৈ চাপ। C B তকৈ চাপ। B D তকৈ চাপ। E A তকৈ চাপ। আটাইতকৈ চাপ কোন?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order from shortest to tallest is E, A, C, B, D. Therefore E is the shortest.",
+      "as": "একমাত্ৰ ক্ৰম চাপৰৰ পৰা ওখলৈ E, A, C, B, D। সেয়ে E আটাইতকৈ চাপ।"
+    }
+  },
+  {
+    "id": "puzzles-012",
+    "q": {
+      "en": "B is shorter than A. B is shorter than E. D is shorter than E. A is shorter than C. C is shorter than D. Who is the shortest?",
+      "as": "B A তকৈ চাপ। B E তকৈ চাপ। D E তকৈ চাপ। A C তকৈ চাপ। C D তকৈ চাপ। আটাইতকৈ চাপ কোন?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order from shortest to tallest is B, A, C, D, E. Therefore B is the shortest.",
+      "as": "একমাত্ৰ ক্ৰম চাপৰৰ পৰা ওখলৈ B, A, C, D, E। সেয়ে B আটাইতকৈ চাপ।"
+    }
+  },
+  {
+    "id": "puzzles-013",
+    "q": {
+      "en": "D is shorter than A. A is shorter than B. C is shorter than B. E is shorter than A. C is shorter than D. D is shorter than E. Who is the shortest?",
+      "as": "D A তকৈ চাপ। A B তকৈ চাপ। C B তকৈ চাপ। E A তকৈ চাপ। C D তকৈ চাপ। D E তকৈ চাপ। আটাইতকৈ চাপ কোন?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order from shortest to tallest is C, D, E, A, B. Therefore C is the shortest.",
+      "as": "একমাত্ৰ ক্ৰম চাপৰৰ পৰা ওখলৈ C, D, E, A, B। সেয়ে C আটাইতকৈ চাপ।"
+    }
+  },
+  {
+    "id": "puzzles-014",
+    "q": {
+      "en": "A is shorter than C. B is shorter than E. C is shorter than B. B is shorter than D. C is shorter than E. E is shorter than D. Who is the shortest?",
+      "as": "A C তকৈ চাপ। B E তকৈ চাপ। C B তকৈ চাপ। B D তকৈ চাপ। C E তকৈ চাপ। E D তকৈ চাপ। আটাইতকৈ চাপ কোন?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order from shortest to tallest is A, C, B, E, D. Therefore A is the shortest.",
+      "as": "একমাত্ৰ ক্ৰম চাপৰৰ পৰা ওখলৈ A, C, B, E, D। সেয়ে A আটাইতকৈ চাপ।"
+    }
+  },
+  {
+    "id": "puzzles-015",
+    "q": {
+      "en": "D is shorter than B. D is shorter than A. E is shorter than C. A is shorter than E. B is shorter than E. A is shorter than B. Who is the shortest?",
+      "as": "D B তকৈ চাপ। D A তকৈ চাপ। E C তকৈ চাপ। A E তকৈ চাপ। B E তকৈ চাপ। A B তকৈ চাপ। আটাইতকৈ চাপ কোন?"
+    },
+    "options": [
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order from shortest to tallest is D, A, B, E, C. Therefore D is the shortest.",
+      "as": "একমাত্ৰ ক্ৰম চাপৰৰ পৰা ওখলৈ D, A, B, E, C। সেয়ে D আটাইতকৈ চাপ।"
+    }
+  },
+  {
+    "id": "puzzles-016",
+    "q": {
+      "en": "B is shorter than C. D is shorter than E. E is shorter than C. C is shorter than A. E is shorter than B. Who is the shortest?",
+      "as": "B C তকৈ চাপ। D E তকৈ চাপ। E C তকৈ চাপ। C A তকৈ চাপ। E B তকৈ চাপ। আটাইতকৈ চাপ কোন?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order from shortest to tallest is D, E, B, C, A. Therefore D is the shortest.",
+      "as": "একমাত্ৰ ক্ৰম চাপৰৰ পৰা ওখলৈ D, E, B, C, A। সেয়ে D আটাইতকৈ চাপ।"
+    }
+  },
+  {
+    "id": "puzzles-017",
+    "q": {
+      "en": "D is shorter than B. A is shorter than D. C is shorter than B. D is shorter than C. E is shorter than C. D is shorter than E. Who is the shortest?",
+      "as": "D B তকৈ চাপ। A D তকৈ চাপ। C B তকৈ চাপ। D C তকৈ চাপ। E C তকৈ চাপ। D E তকৈ চাপ। আটাইতকৈ চাপ কোন?"
+    },
+    "options": [
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order from shortest to tallest is A, D, E, C, B. Therefore A is the shortest.",
+      "as": "একমাত্ৰ ক্ৰম চাপৰৰ পৰা ওখলৈ A, D, E, C, B। সেয়ে A আটাইতকৈ চাপ।"
+    }
+  },
+  {
+    "id": "puzzles-018",
+    "q": {
+      "en": "B is shorter than C. A is shorter than E. B is shorter than D. E is shorter than B. A is shorter than B. D is shorter than C. Who is the shortest?",
+      "as": "B C তকৈ চাপ। A E তকৈ চাপ। B D তকৈ চাপ। E B তকৈ চাপ। A B তকৈ চাপ। D C তকৈ চাপ। আটাইতকৈ চাপ কোন?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order from shortest to tallest is A, E, B, D, C. Therefore A is the shortest.",
+      "as": "একমাত্ৰ ক্ৰম চাপৰৰ পৰা ওখলৈ A, E, B, D, C। সেয়ে A আটাইতকৈ চাপ।"
+    }
+  },
+  {
+    "id": "puzzles-019",
+    "q": {
+      "en": "D is shorter than B. B is shorter than E. D is shorter than E. E is shorter than A. D is shorter than C. A is shorter than C. Who is the shortest?",
+      "as": "D B তকৈ চাপ। B E তকৈ চাপ। D E তকৈ চাপ। E A তকৈ চাপ। D C তকৈ চাপ। A C তকৈ চাপ। আটাইতকৈ চাপ কোন?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order from shortest to tallest is D, B, E, A, C. Therefore D is the shortest.",
+      "as": "একমাত্ৰ ক্ৰম চাপৰৰ পৰা ওখলৈ D, B, E, A, C। সেয়ে D আটাইতকৈ চাপ।"
+    }
+  },
+  {
+    "id": "puzzles-020",
+    "q": {
+      "en": "A is shorter than B. E is shorter than C. C is shorter than D. A is shorter than E. D is shorter than B. Who is the shortest?",
+      "as": "A B তকৈ চাপ। E C তকৈ চাপ। C D তকৈ চাপ। A E তকৈ চাপ। D B তকৈ চাপ। আটাইতকৈ চাপ কোন?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order from shortest to tallest is A, E, C, D, B. Therefore A is the shortest.",
+      "as": "একমাত্ৰ ক্ৰম চাপৰৰ পৰা ওখলৈ A, E, C, D, B। সেয়ে A আটাইতকৈ চাপ।"
+    }
+  },
+  {
+    "id": "puzzles-021",
+    "q": {
+      "en": "D is shorter than E. B is shorter than D. C is shorter than D. E is shorter than A. B is shorter than E. C is shorter than B. Who is the second tallest?",
+      "as": "D E তকৈ চাপ। B D তকৈ চাপ। C D তকৈ চাপ। E A তকৈ চাপ। B E তকৈ চাপ। C B তকৈ চাপ। দ্বিতীয় আটাইতকৈ ওখ কোন?"
+    },
+    "options": [
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order from shortest to tallest is C, B, D, E, A. Therefore E is the second tallest.",
+      "as": "একমাত্ৰ ক্ৰম চাপৰৰ পৰা ওখলৈ C, B, D, E, A। সেয়ে E দ্বিতীয় আটাইতকৈ ওখ।"
+    }
+  },
+  {
+    "id": "puzzles-022",
+    "q": {
+      "en": "B is shorter than D. E is shorter than A. C is shorter than A. B is shorter than A. D is shorter than C. E is shorter than B. Who is the second tallest?",
+      "as": "B D তকৈ চাপ। E A তকৈ চাপ। C A তকৈ চাপ। B A তকৈ চাপ। D C তকৈ চাপ। E B তকৈ চাপ। দ্বিতীয় আটাইতকৈ ওখ কোন?"
+    },
+    "options": [
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order from shortest to tallest is E, B, D, C, A. Therefore C is the second tallest.",
+      "as": "একমাত্ৰ ক্ৰম চাপৰৰ পৰা ওখলৈ E, B, D, C, A। সেয়ে C দ্বিতীয় আটাইতকৈ ওখ।"
+    }
+  },
+  {
+    "id": "puzzles-023",
+    "q": {
+      "en": "D is shorter than A. D is shorter than E. A is shorter than E. D is shorter than C. B is shorter than D. C is shorter than A. Who is the second tallest?",
+      "as": "D A তকৈ চাপ। D E তকৈ চাপ। A E তকৈ চাপ। D C তকৈ চাপ। B D তকৈ চাপ। C A তকৈ চাপ। দ্বিতীয় আটাইতকৈ ওখ কোন?"
+    },
+    "options": [
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order from shortest to tallest is B, D, C, A, E. Therefore A is the second tallest.",
+      "as": "একমাত্ৰ ক্ৰম চাপৰৰ পৰা ওখলৈ B, D, C, A, E। সেয়ে A দ্বিতীয় আটাইতকৈ ওখ।"
+    }
+  },
+  {
+    "id": "puzzles-024",
+    "q": {
+      "en": "C is shorter than B. C is shorter than A. D is shorter than E. C is shorter than D. A is shorter than B. B is shorter than D. Who is the second tallest?",
+      "as": "C B তকৈ চাপ। C A তকৈ চাপ। D E তকৈ চাপ। C D তকৈ চাপ। A B তকৈ চাপ। B D তকৈ চাপ। দ্বিতীয় আটাইতকৈ ওখ কোন?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order from shortest to tallest is C, A, B, D, E. Therefore D is the second tallest.",
+      "as": "একমাত্ৰ ক্ৰম চাপৰৰ পৰা ওখলৈ C, A, B, D, E। সেয়ে D দ্বিতীয় আটাইতকৈ ওখ।"
+    }
+  },
+  {
+    "id": "puzzles-025",
+    "q": {
+      "en": "C is shorter than A. A is shorter than D. E is shorter than C. E is shorter than B. D is shorter than B. Who is the second tallest?",
+      "as": "C A তকৈ চাপ। A D তকৈ চাপ। E C তকৈ চাপ। E B তকৈ চাপ। D B তকৈ চাপ। দ্বিতীয় আটাইতকৈ ওখ কোন?"
+    },
+    "options": [
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order from shortest to tallest is E, C, A, D, B. Therefore D is the second tallest.",
+      "as": "একমাত্ৰ ক্ৰম চাপৰৰ পৰা ওখলৈ E, C, A, D, B। সেয়ে D দ্বিতীয় আটাইতকৈ ওখ।"
+    }
+  },
+  {
+    "id": "puzzles-026",
+    "q": {
+      "en": "A is shorter than E. E is shorter than B. D is shorter than B. C is shorter than D. E is shorter than C. Who is the second tallest?",
+      "as": "A E তকৈ চাপ। E B তকৈ চাপ। D B তকৈ চাপ। C D তকৈ চাপ। E C তকৈ চাপ। দ্বিতীয় আটাইতকৈ ওখ কোন?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order from shortest to tallest is A, E, C, D, B. Therefore D is the second tallest.",
+      "as": "একমাত্ৰ ক্ৰম চাপৰৰ পৰা ওখলৈ A, E, C, D, B। সেয়ে D দ্বিতীয় আটাইতকৈ ওখ।"
+    }
+  },
+  {
+    "id": "puzzles-027",
+    "q": {
+      "en": "D is shorter than C. A is shorter than B. E is shorter than C. B is shorter than D. E is shorter than B. A is shorter than E. Who is the second tallest?",
+      "as": "D C তকৈ চাপ। A B তকৈ চাপ। E C তকৈ চাপ। B D তকৈ চাপ। E B তকৈ চাপ। A E তকৈ চাপ। দ্বিতীয় আটাইতকৈ ওখ কোন?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order from shortest to tallest is A, E, B, D, C. Therefore D is the second tallest.",
+      "as": "একমাত্ৰ ক্ৰম চাপৰৰ পৰা ওখলৈ A, E, B, D, C। সেয়ে D দ্বিতীয় আটাইতকৈ ওখ।"
+    }
+  },
+  {
+    "id": "puzzles-028",
+    "q": {
+      "en": "E is shorter than C. C is shorter than D. B is shorter than C. A is shorter than B. B is shorter than E. Who is the second tallest?",
+      "as": "E C তকৈ চাপ। C D তকৈ চাপ। B C তকৈ চাপ। A B তকৈ চাপ। B E তকৈ চাপ। দ্বিতীয় আটাইতকৈ ওখ কোন?"
+    },
+    "options": [
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order from shortest to tallest is A, B, E, C, D. Therefore C is the second tallest.",
+      "as": "একমাত্ৰ ক্ৰম চাপৰৰ পৰা ওখলৈ A, B, E, C, D। সেয়ে C দ্বিতীয় আটাইতকৈ ওখ।"
+    }
+  },
+  {
+    "id": "puzzles-029",
+    "q": {
+      "en": "B is shorter than A. C is shorter than D. D is shorter than E. E is shorter than B. Who is the second tallest?",
+      "as": "B A তকৈ চাপ। C D তকৈ চাপ। D E তকৈ চাপ। E B তকৈ চাপ। দ্বিতীয় আটাইতকৈ ওখ কোন?"
+    },
+    "options": [
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order from shortest to tallest is C, D, E, B, A. Therefore B is the second tallest.",
+      "as": "একমাত্ৰ ক্ৰম চাপৰৰ পৰা ওখলৈ C, D, E, B, A। সেয়ে B দ্বিতীয় আটাইতকৈ ওখ।"
+    }
+  },
+  {
+    "id": "puzzles-030",
+    "q": {
+      "en": "B is shorter than C. B is shorter than D. E is shorter than C. A is shorter than B. A is shorter than C. D is shorter than E. Who is the second tallest?",
+      "as": "B C তকৈ চাপ। B D তকৈ চাপ। E C তকৈ চাপ। A B তকৈ চাপ। A C তকৈ চাপ। D E তকৈ চাপ। দ্বিতীয় আটাইতকৈ ওখ কোন?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order from shortest to tallest is A, B, D, E, C. Therefore E is the second tallest.",
+      "as": "একমাত্ৰ ক্ৰম চাপৰৰ পৰা ওখলৈ A, B, D, E, C। সেয়ে E দ্বিতীয় আটাইতকৈ ওখ।"
+    }
+  },
+  {
+    "id": "puzzles-031",
+    "q": {
+      "en": "B is lighter than D. C is lighter than D. B is lighter than C. D is lighter than E. A is lighter than D. C is lighter than A. Who is the heaviest?",
+      "as": "B D তকৈ লঘু। C D তকৈ লঘু। B C তকৈ লঘু। D E তকৈ লঘু। A D তকৈ লঘু। C A তকৈ লঘু। আটাইতকৈ গধুৰ কোন?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order from lightest to heaviest is B, C, A, D, E. Therefore E is the heaviest.",
+      "as": "একমাত্ৰ ক্ৰম লঘুৰ পৰা গধুৰলৈ B, C, A, D, E। সেয়ে E আটাইতকৈ গধুৰ।"
+    }
+  },
+  {
+    "id": "puzzles-032",
+    "q": {
+      "en": "B is lighter than D. A is lighter than C. A is lighter than E. A is lighter than D. D is lighter than E. C is lighter than B. Who is the heaviest?",
+      "as": "B D তকৈ লঘু। A C তকৈ লঘু। A E তকৈ লঘু। A D তকৈ লঘু। D E তকৈ লঘু। C B তকৈ লঘু। আটাইতকৈ গধুৰ কোন?"
+    },
+    "options": [
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order from lightest to heaviest is A, C, B, D, E. Therefore E is the heaviest.",
+      "as": "একমাত্ৰ ক্ৰম লঘুৰ পৰা গধুৰলৈ A, C, B, D, E। সেয়ে E আটাইতকৈ গধুৰ।"
+    }
+  },
+  {
+    "id": "puzzles-033",
+    "q": {
+      "en": "B is lighter than D. E is lighter than C. B is lighter than A. A is lighter than D. A is lighter than E. D is lighter than E. Who is the heaviest?",
+      "as": "B D তকৈ লঘু। E C তকৈ লঘু। B A তকৈ লঘু। A D তকৈ লঘু। A E তকৈ লঘু। D E তকৈ লঘু। আটাইতকৈ গধুৰ কোন?"
+    },
+    "options": [
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order from lightest to heaviest is B, A, D, E, C. Therefore C is the heaviest.",
+      "as": "একমাত্ৰ ক্ৰম লঘুৰ পৰা গধুৰলৈ B, A, D, E, C। সেয়ে C আটাইতকৈ গধুৰ।"
+    }
+  },
+  {
+    "id": "puzzles-034",
+    "q": {
+      "en": "D is lighter than E. A is lighter than E. C is lighter than A. D is lighter than B. B is lighter than C. Who is the heaviest?",
+      "as": "D E তকৈ লঘু। A E তকৈ লঘু। C A তকৈ লঘু। D B তকৈ লঘু। B C তকৈ লঘু। আটাইতকৈ গধুৰ কোন?"
+    },
+    "options": [
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order from lightest to heaviest is D, B, C, A, E. Therefore E is the heaviest.",
+      "as": "একমাত্ৰ ক্ৰম লঘুৰ পৰা গধুৰলৈ D, B, C, A, E। সেয়ে E আটাইতকৈ গধুৰ।"
+    }
+  },
+  {
+    "id": "puzzles-035",
+    "q": {
+      "en": "A is lighter than E. E is lighter than D. A is lighter than B. D is lighter than C. B is lighter than E. Who is the heaviest?",
+      "as": "A E তকৈ লঘু। E D তকৈ লঘু। A B তকৈ লঘু। D C তকৈ লঘু। B E তকৈ লঘু। আটাইতকৈ গধুৰ কোন?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order from lightest to heaviest is A, B, E, D, C. Therefore C is the heaviest.",
+      "as": "একমাত্ৰ ক্ৰম লঘুৰ পৰা গধুৰলৈ A, B, E, D, C। সেয়ে C আটাইতকৈ গধুৰ।"
+    }
+  },
+  {
+    "id": "puzzles-036",
+    "q": {
+      "en": "B is lighter than A. D is lighter than B. B is lighter than C. D is lighter than A. A is lighter than C. C is lighter than E. Who is the heaviest?",
+      "as": "B A তকৈ লঘু। D B তকৈ লঘু। B C তকৈ লঘু। D A তকৈ লঘু। A C তকৈ লঘু। C E তকৈ লঘু। আটাইতকৈ গধুৰ কোন?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order from lightest to heaviest is D, B, A, C, E. Therefore E is the heaviest.",
+      "as": "একমাত্ৰ ক্ৰম লঘুৰ পৰা গধুৰলৈ D, B, A, C, E। সেয়ে E আটাইতকৈ গধুৰ।"
+    }
+  },
+  {
+    "id": "puzzles-037",
+    "q": {
+      "en": "B is lighter than C. A is lighter than C. B is lighter than A. C is lighter than D. E is lighter than B. Who is the heaviest?",
+      "as": "B C তকৈ লঘু। A C তকৈ লঘু। B A তকৈ লঘু। C D তকৈ লঘু। E B তকৈ লঘু। আটাইতকৈ গধুৰ কোন?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order from lightest to heaviest is E, B, A, C, D. Therefore D is the heaviest.",
+      "as": "একমাত্ৰ ক্ৰম লঘুৰ পৰা গধুৰলৈ E, B, A, C, D। সেয়ে D আটাইতকৈ গধুৰ।"
+    }
+  },
+  {
+    "id": "puzzles-038",
+    "q": {
+      "en": "A is lighter than C. D is lighter than B. E is lighter than A. C is lighter than D. Who is the heaviest?",
+      "as": "A C তকৈ লঘু। D B তকৈ লঘু। E A তকৈ লঘু। C D তকৈ লঘু। আটাইতকৈ গধুৰ কোন?"
+    },
+    "options": [
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order from lightest to heaviest is E, A, C, D, B. Therefore B is the heaviest.",
+      "as": "একমাত্ৰ ক্ৰম লঘুৰ পৰা গধুৰলৈ E, A, C, D, B। সেয়ে B আটাইতকৈ গধুৰ।"
+    }
+  },
+  {
+    "id": "puzzles-039",
+    "q": {
+      "en": "E is lighter than B. E is lighter than A. D is lighter than A. B is lighter than C. D is lighter than E. A is lighter than B. Who is the heaviest?",
+      "as": "E B তকৈ লঘু। E A তকৈ লঘু। D A তকৈ লঘু। B C তকৈ লঘু। D E তকৈ লঘু। A B তকৈ লঘু। আটাইতকৈ গধুৰ কোন?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order from lightest to heaviest is D, E, A, B, C. Therefore C is the heaviest.",
+      "as": "একমাত্ৰ ক্ৰম লঘুৰ পৰা গধুৰলৈ D, E, A, B, C। সেয়ে C আটাইতকৈ গধুৰ।"
+    }
+  },
+  {
+    "id": "puzzles-040",
+    "q": {
+      "en": "C is lighter than D. D is lighter than E. C is lighter than A. A is lighter than D. B is lighter than C. Who is the heaviest?",
+      "as": "C D তকৈ লঘু। D E তকৈ লঘু। C A তকৈ লঘু। A D তকৈ লঘু। B C তকৈ লঘু। আটাইতকৈ গধুৰ কোন?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order from lightest to heaviest is B, C, A, D, E. Therefore E is the heaviest.",
+      "as": "একমাত্ৰ ক্ৰম লঘুৰ পৰা গধুৰলৈ B, C, A, D, E। সেয়ে E আটাইতকৈ গধুৰ।"
+    }
+  },
+  {
+    "id": "puzzles-041",
+    "q": {
+      "en": "B is lighter than E. E is lighter than A. A is lighter than C. D is lighter than B. Who is the lightest?",
+      "as": "B E তকৈ লঘু। E A তকৈ লঘু। A C তকৈ লঘু। D B তকৈ লঘু। আটাইতকৈ লঘু কোন?"
+    },
+    "options": [
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order from lightest to heaviest is D, B, E, A, C. Therefore D is the lightest.",
+      "as": "একমাত্ৰ ক্ৰম লঘুৰ পৰা গধুৰলৈ D, B, E, A, C। সেয়ে D আটাইতকৈ লঘু।"
+    }
+  },
+  {
+    "id": "puzzles-042",
+    "q": {
+      "en": "B is lighter than D. D is lighter than C. A is lighter than D. A is lighter than E. E is lighter than B. Who is the lightest?",
+      "as": "B D তকৈ লঘু। D C তকৈ লঘু। A D তকৈ লঘু। A E তকৈ লঘু। E B তকৈ লঘু। আটাইতকৈ লঘু কোন?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order from lightest to heaviest is A, E, B, D, C. Therefore A is the lightest.",
+      "as": "একমাত্ৰ ক্ৰম লঘুৰ পৰা গধুৰলৈ A, E, B, D, C। সেয়ে A আটাইতকৈ লঘু।"
+    }
+  },
+  {
+    "id": "puzzles-043",
+    "q": {
+      "en": "E is lighter than A. C is lighter than A. C is lighter than B. B is lighter than D. E is lighter than C. D is lighter than A. Who is the lightest?",
+      "as": "E A তকৈ লঘু। C A তকৈ লঘু। C B তকৈ লঘু। B D তকৈ লঘু। E C তকৈ লঘু। D A তকৈ লঘু। আটাইতকৈ লঘু কোন?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order from lightest to heaviest is E, C, B, D, A. Therefore E is the lightest.",
+      "as": "একমাত্ৰ ক্ৰম লঘুৰ পৰা গধুৰলৈ E, C, B, D, A। সেয়ে E আটাইতকৈ লঘু।"
+    }
+  },
+  {
+    "id": "puzzles-044",
+    "q": {
+      "en": "B is lighter than C. A is lighter than D. C is lighter than D. A is lighter than E. C is lighter than A. D is lighter than E. Who is the lightest?",
+      "as": "B C তকৈ লঘু। A D তকৈ লঘু। C D তকৈ লঘু। A E তকৈ লঘু। C A তকৈ লঘু। D E তকৈ লঘু। আটাইতকৈ লঘু কোন?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order from lightest to heaviest is B, C, A, D, E. Therefore B is the lightest.",
+      "as": "একমাত্ৰ ক্ৰম লঘুৰ পৰা গধুৰলৈ B, C, A, D, E। সেয়ে B আটাইতকৈ লঘু।"
+    }
+  },
+  {
+    "id": "puzzles-045",
+    "q": {
+      "en": "B is lighter than E. C is lighter than D. B is lighter than C. C is lighter than A. A is lighter than E. D is lighter than A. Who is the lightest?",
+      "as": "B E তকৈ লঘু। C D তকৈ লঘু। B C তকৈ লঘু। C A তকৈ লঘু। A E তকৈ লঘু। D A তকৈ লঘু। আটাইতকৈ লঘু কোন?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order from lightest to heaviest is B, C, D, A, E. Therefore B is the lightest.",
+      "as": "একমাত্ৰ ক্ৰম লঘুৰ পৰা গধুৰলৈ B, C, D, A, E। সেয়ে B আটাইতকৈ লঘু।"
+    }
+  },
+  {
+    "id": "puzzles-046",
+    "q": {
+      "en": "A is lighter than D. C is lighter than B. A is lighter than B. B is lighter than D. A is lighter than C. D is lighter than E. Who is the lightest?",
+      "as": "A D তকৈ লঘু। C B তকৈ লঘু। A B তকৈ লঘু। B D তকৈ লঘু। A C তকৈ লঘু। D E তকৈ লঘু। আটাইতকৈ লঘু কোন?"
+    },
+    "options": [
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order from lightest to heaviest is A, C, B, D, E. Therefore A is the lightest.",
+      "as": "একমাত্ৰ ক্ৰম লঘুৰ পৰা গধুৰলৈ A, C, B, D, E। সেয়ে A আটাইতকৈ লঘু।"
+    }
+  },
+  {
+    "id": "puzzles-047",
+    "q": {
+      "en": "D is lighter than C. D is lighter than E. A is lighter than C. B is lighter than A. B is lighter than D. E is lighter than A. Who is the lightest?",
+      "as": "D C তকৈ লঘু। D E তকৈ লঘু। A C তকৈ লঘু। B A তকৈ লঘু। B D তকৈ লঘু। E A তকৈ লঘু। আটাইতকৈ লঘু কোন?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order from lightest to heaviest is B, D, E, A, C. Therefore B is the lightest.",
+      "as": "একমাত্ৰ ক্ৰম লঘুৰ পৰা গধুৰলৈ B, D, E, A, C। সেয়ে B আটাইতকৈ লঘু।"
+    }
+  },
+  {
+    "id": "puzzles-048",
+    "q": {
+      "en": "E is lighter than C. B is lighter than D. A is lighter than C. C is lighter than B. E is lighter than D. A is lighter than E. Who is the lightest?",
+      "as": "E C তকৈ লঘু। B D তকৈ লঘু। A C তকৈ লঘু। C B তকৈ লঘু। E D তকৈ লঘু। A E তকৈ লঘু। আটাইতকৈ লঘু কোন?"
+    },
+    "options": [
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order from lightest to heaviest is A, E, C, B, D. Therefore A is the lightest.",
+      "as": "একমাত্ৰ ক্ৰম লঘুৰ পৰা গধুৰলৈ A, E, C, B, D। সেয়ে A আটাইতকৈ লঘু।"
+    }
+  },
+  {
+    "id": "puzzles-049",
+    "q": {
+      "en": "D is lighter than A. C is lighter than A. E is lighter than B. C is lighter than E. B is lighter than A. D is lighter than C. Who is the lightest?",
+      "as": "D A তকৈ লঘু। C A তকৈ লঘু। E B তকৈ লঘু। C E তকৈ লঘু। B A তকৈ লঘু। D C তকৈ লঘু। আটাইতকৈ লঘু কোন?"
+    },
+    "options": [
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order from lightest to heaviest is D, C, E, B, A. Therefore D is the lightest.",
+      "as": "একমাত্ৰ ক্ৰম লঘুৰ পৰা গধুৰলৈ D, C, E, B, A। সেয়ে D আটাইতকৈ লঘু।"
+    }
+  },
+  {
+    "id": "puzzles-050",
+    "q": {
+      "en": "E is lighter than A. D is lighter than A. E is lighter than D. C is lighter than E. C is lighter than D. A is lighter than B. Who is the lightest?",
+      "as": "E A তকৈ লঘু। D A তকৈ লঘু। E D তকৈ লঘু। C E তকৈ লঘু। C D তকৈ লঘু। A B তকৈ লঘু। আটাইতকৈ লঘু কোন?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order from lightest to heaviest is C, E, D, A, B. Therefore C is the lightest.",
+      "as": "একমাত্ৰ ক্ৰম লঘুৰ পৰা গধুৰলৈ C, E, D, A, B। সেয়ে C আটাইতকৈ লঘু।"
+    }
+  },
+  {
+    "id": "puzzles-051",
+    "q": {
+      "en": "B is younger than E. A is younger than D. E is younger than D. B is younger than C. E is younger than A. D is younger than C. Who is the oldest?",
+      "as": "B E তকৈ সৰু। A D তকৈ সৰু। E D তকৈ সৰু। B C তকৈ সৰু। E A তকৈ সৰু। D C তকৈ সৰু। আটাইতকৈ ডাঙৰ কোন?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order from youngest to oldest is B, E, A, D, C. Therefore C is the oldest.",
+      "as": "একমাত্ৰ ক্ৰম সৰুৰ পৰা ডাঙৰলৈ B, E, A, D, C। সেয়ে C আটাইতকৈ ডাঙৰ।"
+    }
+  },
+  {
+    "id": "puzzles-052",
+    "q": {
+      "en": "B is younger than C. D is younger than B. A is younger than C. D is younger than A. E is younger than B. A is younger than E. Who is the oldest?",
+      "as": "B C তকৈ সৰু। D B তকৈ সৰু। A C তকৈ সৰু। D A তকৈ সৰু। E B তকৈ সৰু। A E তকৈ সৰু। আটাইতকৈ ডাঙৰ কোন?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order from youngest to oldest is D, A, E, B, C. Therefore C is the oldest.",
+      "as": "একমাত্ৰ ক্ৰম সৰুৰ পৰা ডাঙৰলৈ D, A, E, B, C। সেয়ে C আটাইতকৈ ডাঙৰ।"
+    }
+  },
+  {
+    "id": "puzzles-053",
+    "q": {
+      "en": "D is younger than C. C is younger than E. C is younger than B. E is younger than B. E is younger than A. B is younger than A. Who is the oldest?",
+      "as": "D C তকৈ সৰু। C E তকৈ সৰু। C B তকৈ সৰু। E B তকৈ সৰু। E A তকৈ সৰু। B A তকৈ সৰু। আটাইতকৈ ডাঙৰ কোন?"
+    },
+    "options": [
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order from youngest to oldest is D, C, E, B, A. Therefore A is the oldest.",
+      "as": "একমাত্ৰ ক্ৰম সৰুৰ পৰা ডাঙৰলৈ D, C, E, B, A। সেয়ে A আটাইতকৈ ডাঙৰ।"
+    }
+  },
+  {
+    "id": "puzzles-054",
+    "q": {
+      "en": "B is younger than C. B is younger than A. E is younger than D. A is younger than E. C is younger than A. Who is the oldest?",
+      "as": "B C তকৈ সৰু। B A তকৈ সৰু। E D তকৈ সৰু। A E তকৈ সৰু। C A তকৈ সৰু। আটাইতকৈ ডাঙৰ কোন?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order from youngest to oldest is B, C, A, E, D. Therefore D is the oldest.",
+      "as": "একমাত্ৰ ক্ৰম সৰুৰ পৰা ডাঙৰলৈ B, C, A, E, D। সেয়ে D আটাইতকৈ ডাঙৰ।"
+    }
+  },
+  {
+    "id": "puzzles-055",
+    "q": {
+      "en": "D is younger than C. D is younger than B. B is younger than A. C is younger than E. E is younger than B. Who is the oldest?",
+      "as": "D C তকৈ সৰু। D B তকৈ সৰু। B A তকৈ সৰু। C E তকৈ সৰু। E B তকৈ সৰু। আটাইতকৈ ডাঙৰ কোন?"
+    },
+    "options": [
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order from youngest to oldest is D, C, E, B, A. Therefore A is the oldest.",
+      "as": "একমাত্ৰ ক্ৰম সৰুৰ পৰা ডাঙৰলৈ D, C, E, B, A। সেয়ে A আটাইতকৈ ডাঙৰ।"
+    }
+  },
+  {
+    "id": "puzzles-056",
+    "q": {
+      "en": "A is younger than E. C is younger than B. C is younger than D. B is younger than A. D is younger than B. Who is the oldest?",
+      "as": "A E তকৈ সৰু। C B তকৈ সৰু। C D তকৈ সৰু। B A তকৈ সৰু। D B তকৈ সৰু। আটাইতকৈ ডাঙৰ কোন?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order from youngest to oldest is C, D, B, A, E. Therefore E is the oldest.",
+      "as": "একমাত্ৰ ক্ৰম সৰুৰ পৰা ডাঙৰলৈ C, D, B, A, E। সেয়ে E আটাইতকৈ ডাঙৰ।"
+    }
+  },
+  {
+    "id": "puzzles-057",
+    "q": {
+      "en": "E is younger than A. C is younger than A. B is younger than A. D is younger than E. C is younger than D. B is younger than C. Who is the oldest?",
+      "as": "E A তকৈ সৰু। C A তকৈ সৰু। B A তকৈ সৰু। D E তকৈ সৰু। C D তকৈ সৰু। B C তকৈ সৰু। আটাইতকৈ ডাঙৰ কোন?"
     },
     "options": [
       {
@@ -23,10 +1703,1300 @@
         "as": "D"
       }
     ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order from youngest to oldest is B, C, D, E, A. Therefore A is the oldest.",
+      "as": "একমাত্ৰ ক্ৰম সৰুৰ পৰা ডাঙৰলৈ B, C, D, E, A। সেয়ে A আটাইতকৈ ডাঙৰ।"
+    }
+  },
+  {
+    "id": "puzzles-058",
+    "q": {
+      "en": "B is younger than D. E is younger than C. D is younger than C. D is younger than A. A is younger than C. E is younger than B. Who is the oldest?",
+      "as": "B D তকৈ সৰু। E C তকৈ সৰু। D C তকৈ সৰু। D A তকৈ সৰু। A C তকৈ সৰু। E B তকৈ সৰু। আটাইতকৈ ডাঙৰ কোন?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order from youngest to oldest is E, B, D, A, C. Therefore C is the oldest.",
+      "as": "একমাত্ৰ ক্ৰম সৰুৰ পৰা ডাঙৰলৈ E, B, D, A, C। সেয়ে C আটাইতকৈ ডাঙৰ।"
+    }
+  },
+  {
+    "id": "puzzles-059",
+    "q": {
+      "en": "E is younger than A. A is younger than C. D is younger than B. C is younger than B. D is younger than A. E is younger than D. Who is the oldest?",
+      "as": "E A তকৈ সৰু। A C তকৈ সৰু। D B তকৈ সৰু। C B তকৈ সৰু। D A তকৈ সৰু। E D তকৈ সৰু। আটাইতকৈ ডাঙৰ কোন?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order from youngest to oldest is E, D, A, C, B. Therefore B is the oldest.",
+      "as": "একমাত্ৰ ক্ৰম সৰুৰ পৰা ডাঙৰলৈ E, D, A, C, B। সেয়ে B আটাইতকৈ ডাঙৰ।"
+    }
+  },
+  {
+    "id": "puzzles-060",
+    "q": {
+      "en": "C is younger than B. B is younger than A. E is younger than C. D is younger than C. E is younger than D. Who is the oldest?",
+      "as": "C B তকৈ সৰু। B A তকৈ সৰু। E C তকৈ সৰু। D C তকৈ সৰু। E D তকৈ সৰু। আটাইতকৈ ডাঙৰ কোন?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order from youngest to oldest is E, D, C, B, A. Therefore A is the oldest.",
+      "as": "একমাত্ৰ ক্ৰম সৰুৰ পৰা ডাঙৰলৈ E, D, C, B, A। সেয়ে A আটাইতকৈ ডাঙৰ।"
+    }
+  },
+  {
+    "id": "puzzles-061",
+    "q": {
+      "en": "D is younger than A. B is younger than D. E is younger than B. E is younger than C. C is younger than B. Who is the youngest?",
+      "as": "D A তকৈ সৰু। B D তকৈ সৰু। E B তকৈ সৰু। E C তকৈ সৰু। C B তকৈ সৰু। আটাইতকৈ সৰু কোন?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order from youngest to oldest is E, C, B, D, A. Therefore E is the youngest.",
+      "as": "একমাত্ৰ ক্ৰম সৰুৰ পৰা ডাঙৰলৈ E, C, B, D, A। সেয়ে E আটাইতকৈ সৰু।"
+    }
+  },
+  {
+    "id": "puzzles-062",
+    "q": {
+      "en": "E is younger than A. D is younger than B. C is younger than D. C is younger than B. E is younger than C. B is younger than A. Who is the youngest?",
+      "as": "E A তকৈ সৰু। D B তকৈ সৰু। C D তকৈ সৰু। C B তকৈ সৰু। E C তকৈ সৰু। B A তকৈ সৰু। আটাইতকৈ সৰু কোন?"
+    },
+    "options": [
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      }
+    ],
     "correct": 3,
     "explanation": {
-      "en": "Order from shortest to tallest: B, A, C, D. So D is the tallest.",
-      "as": "চাপৰৰ পৰা ওখলৈ ক্ৰম: B, A, C, D। সেয়ে D আটাইতকৈ ওখ।"
+      "en": "The only order from youngest to oldest is E, C, D, B, A. Therefore E is the youngest.",
+      "as": "একমাত্ৰ ক্ৰম সৰুৰ পৰা ডাঙৰলৈ E, C, D, B, A। সেয়ে E আটাইতকৈ সৰু।"
+    }
+  },
+  {
+    "id": "puzzles-063",
+    "q": {
+      "en": "C is younger than D. D is younger than B. E is younger than C. A is younger than D. A is younger than C. A is younger than E. Who is the youngest?",
+      "as": "C D তকৈ সৰু। D B তকৈ সৰু। E C তকৈ সৰু। A D তকৈ সৰু। A C তকৈ সৰু। A E তকৈ সৰু। আটাইতকৈ সৰু কোন?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order from youngest to oldest is A, E, C, D, B. Therefore A is the youngest.",
+      "as": "একমাত্ৰ ক্ৰম সৰুৰ পৰা ডাঙৰলৈ A, E, C, D, B। সেয়ে A আটাইতকৈ সৰু।"
+    }
+  },
+  {
+    "id": "puzzles-064",
+    "q": {
+      "en": "D is younger than B. B is younger than C. A is younger than E. C is younger than E. D is younger than C. A is younger than D. Who is the youngest?",
+      "as": "D B তকৈ সৰু। B C তকৈ সৰু। A E তকৈ সৰু। C E তকৈ সৰু। D C তকৈ সৰু। A D তকৈ সৰু। আটাইতকৈ সৰু কোন?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order from youngest to oldest is A, D, B, C, E. Therefore A is the youngest.",
+      "as": "একমাত্ৰ ক্ৰম সৰুৰ পৰা ডাঙৰলৈ A, D, B, C, E। সেয়ে A আটাইতকৈ সৰু।"
+    }
+  },
+  {
+    "id": "puzzles-065",
+    "q": {
+      "en": "D is younger than A. A is younger than B. E is younger than B. C is younger than E. E is younger than D. Who is the youngest?",
+      "as": "D A তকৈ সৰু। A B তকৈ সৰু। E B তকৈ সৰু। C E তকৈ সৰু। E D তকৈ সৰু। আটাইতকৈ সৰু কোন?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order from youngest to oldest is C, E, D, A, B. Therefore C is the youngest.",
+      "as": "একমাত্ৰ ক্ৰম সৰুৰ পৰা ডাঙৰলৈ C, E, D, A, B। সেয়ে C আটাইতকৈ সৰু।"
+    }
+  },
+  {
+    "id": "puzzles-066",
+    "q": {
+      "en": "A is younger than E. C is younger than A. E is younger than D. E is younger than B. D is younger than B. Who is the youngest?",
+      "as": "A E তকৈ সৰু। C A তকৈ সৰু। E D তকৈ সৰু। E B তকৈ সৰু। D B তকৈ সৰু। আটাইতকৈ সৰু কোন?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order from youngest to oldest is C, A, E, D, B. Therefore C is the youngest.",
+      "as": "একমাত্ৰ ক্ৰম সৰুৰ পৰা ডাঙৰলৈ C, A, E, D, B। সেয়ে C আটাইতকৈ সৰু।"
+    }
+  },
+  {
+    "id": "puzzles-067",
+    "q": {
+      "en": "C is younger than D. D is younger than E. B is younger than C. E is younger than A. Who is the youngest?",
+      "as": "C D তকৈ সৰু। D E তকৈ সৰু। B C তকৈ সৰু। E A তকৈ সৰু। আটাইতকৈ সৰু কোন?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order from youngest to oldest is B, C, D, E, A. Therefore B is the youngest.",
+      "as": "একমাত্ৰ ক্ৰম সৰুৰ পৰা ডাঙৰলৈ B, C, D, E, A। সেয়ে B আটাইতকৈ সৰু।"
+    }
+  },
+  {
+    "id": "puzzles-068",
+    "q": {
+      "en": "C is younger than A. C is younger than B. A is younger than D. E is younger than B. D is younger than E. Who is the youngest?",
+      "as": "C A তকৈ সৰু। C B তকৈ সৰু। A D তকৈ সৰু। E B তকৈ সৰু। D E তকৈ সৰু। আটাইতকৈ সৰু কোন?"
+    },
+    "options": [
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order from youngest to oldest is C, A, D, E, B. Therefore C is the youngest.",
+      "as": "একমাত্ৰ ক্ৰম সৰুৰ পৰা ডাঙৰলৈ C, A, D, E, B। সেয়ে C আটাইতকৈ সৰু।"
+    }
+  },
+  {
+    "id": "puzzles-069",
+    "q": {
+      "en": "B is younger than A. C is younger than E. B is younger than C. E is younger than D. D is younger than A. Who is the youngest?",
+      "as": "B A তকৈ সৰু। C E তকৈ সৰু। B C তকৈ সৰু। E D তকৈ সৰু। D A তকৈ সৰু। আটাইতকৈ সৰু কোন?"
+    },
+    "options": [
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order from youngest to oldest is B, C, E, D, A. Therefore B is the youngest.",
+      "as": "একমাত্ৰ ক্ৰম সৰুৰ পৰা ডাঙৰলৈ B, C, E, D, A। সেয়ে B আটাইতকৈ সৰু।"
+    }
+  },
+  {
+    "id": "puzzles-070",
+    "q": {
+      "en": "A is younger than E. E is younger than B. D is younger than B. E is younger than D. C is younger than E. C is younger than A. Who is the youngest?",
+      "as": "A E তকৈ সৰু। E B তকৈ সৰু। D B তকৈ সৰু। E D তকৈ সৰু। C E তকৈ সৰু। C A তকৈ সৰু। আটাইতকৈ সৰু কোন?"
+    },
+    "options": [
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order from youngest to oldest is C, A, E, D, B. Therefore C is the youngest.",
+      "as": "একমাত্ৰ ক্ৰম সৰুৰ পৰা ডাঙৰলৈ C, A, E, D, B। সেয়ে C আটাইতকৈ সৰু।"
+    }
+  },
+  {
+    "id": "puzzles-071",
+    "q": {
+      "en": "D lives on a lower floor than A. B lives on a lower floor than C. B lives on a lower floor than A. E lives on a lower floor than D. B lives on a lower floor than E. A lives on a lower floor than C. Who lives on the top floor?",
+      "as": "D A তকৈ তলৰ মজিয়াত থাকে। B C তকৈ তলৰ মজিয়াত থাকে। B A তকৈ তলৰ মজিয়াত থাকে। E D তকৈ তলৰ মজিয়াত থাকে। B E তকৈ তলৰ মজিয়াত থাকে। A C তকৈ তলৰ মজিয়াত থাকে। আটাইতকৈ ওপৰৰ মজিয়াত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order from floor 1 to floor 5 is B, E, D, A, C. Therefore C lives on the top floor.",
+      "as": "একমাত্ৰ ক্ৰম ১ম মজিয়াৰ পৰা ৫ম মজিয়ালৈ B, E, D, A, C। সেয়ে আটাইতকৈ ওপৰৰ মজিয়াত C থাকে।"
+    }
+  },
+  {
+    "id": "puzzles-072",
+    "q": {
+      "en": "E lives on a lower floor than A. C lives on a lower floor than B. C lives on a lower floor than D. B lives on a lower floor than E. E lives on a lower floor than D. D lives on a lower floor than A. Who lives on the top floor?",
+      "as": "E A তকৈ তলৰ মজিয়াত থাকে। C B তকৈ তলৰ মজিয়াত থাকে। C D তকৈ তলৰ মজিয়াত থাকে। B E তকৈ তলৰ মজিয়াত থাকে। E D তকৈ তলৰ মজিয়াত থাকে। D A তকৈ তলৰ মজিয়াত থাকে। আটাইতকৈ ওপৰৰ মজিয়াত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order from floor 1 to floor 5 is C, B, E, D, A. Therefore A lives on the top floor.",
+      "as": "একমাত্ৰ ক্ৰম ১ম মজিয়াৰ পৰা ৫ম মজিয়ালৈ C, B, E, D, A। সেয়ে আটাইতকৈ ওপৰৰ মজিয়াত A থাকে।"
+    }
+  },
+  {
+    "id": "puzzles-073",
+    "q": {
+      "en": "C lives on a lower floor than B. B lives on a lower floor than D. A lives on a lower floor than E. E lives on a lower floor than C. Who lives on the top floor?",
+      "as": "C B তকৈ তলৰ মজিয়াত থাকে। B D তকৈ তলৰ মজিয়াত থাকে। A E তকৈ তলৰ মজিয়াত থাকে। E C তকৈ তলৰ মজিয়াত থাকে। আটাইতকৈ ওপৰৰ মজিয়াত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order from floor 1 to floor 5 is A, E, C, B, D. Therefore D lives on the top floor.",
+      "as": "একমাত্ৰ ক্ৰম ১ম মজিয়াৰ পৰা ৫ম মজিয়ালৈ A, E, C, B, D। সেয়ে আটাইতকৈ ওপৰৰ মজিয়াত D থাকে।"
+    }
+  },
+  {
+    "id": "puzzles-074",
+    "q": {
+      "en": "C lives on a lower floor than A. A lives on a lower floor than D. B lives on a lower floor than E. B lives on a lower floor than C. C lives on a lower floor than D. D lives on a lower floor than E. Who lives on the top floor?",
+      "as": "C A তকৈ তলৰ মজিয়াত থাকে। A D তকৈ তলৰ মজিয়াত থাকে। B E তকৈ তলৰ মজিয়াত থাকে। B C তকৈ তলৰ মজিয়াত থাকে। C D তকৈ তলৰ মজিয়াত থাকে। D E তকৈ তলৰ মজিয়াত থাকে। আটাইতকৈ ওপৰৰ মজিয়াত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order from floor 1 to floor 5 is B, C, A, D, E. Therefore E lives on the top floor.",
+      "as": "একমাত্ৰ ক্ৰম ১ম মজিয়াৰ পৰা ৫ম মজিয়ালৈ B, C, A, D, E। সেয়ে আটাইতকৈ ওপৰৰ মজিয়াত E থাকে।"
+    }
+  },
+  {
+    "id": "puzzles-075",
+    "q": {
+      "en": "B lives on a lower floor than D. D lives on a lower floor than E. C lives on a lower floor than D. A lives on a lower floor than B. A lives on a lower floor than C. C lives on a lower floor than B. Who lives on the top floor?",
+      "as": "B D তকৈ তলৰ মজিয়াত থাকে। D E তকৈ তলৰ মজিয়াত থাকে। C D তকৈ তলৰ মজিয়াত থাকে। A B তকৈ তলৰ মজিয়াত থাকে। A C তকৈ তলৰ মজিয়াত থাকে। C B তকৈ তলৰ মজিয়াত থাকে। আটাইতকৈ ওপৰৰ মজিয়াত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order from floor 1 to floor 5 is A, C, B, D, E. Therefore E lives on the top floor.",
+      "as": "একমাত্ৰ ক্ৰম ১ম মজিয়াৰ পৰা ৫ম মজিয়ালৈ A, C, B, D, E। সেয়ে আটাইতকৈ ওপৰৰ মজিয়াত E থাকে।"
+    }
+  },
+  {
+    "id": "puzzles-076",
+    "q": {
+      "en": "C lives on a lower floor than B. A lives on a lower floor than B. D lives on a lower floor than E. A lives on a lower floor than C. E lives on a lower floor than B. C lives on a lower floor than D. Who lives on the top floor?",
+      "as": "C B তকৈ তলৰ মজিয়াত থাকে। A B তকৈ তলৰ মজিয়াত থাকে। D E তকৈ তলৰ মজিয়াত থাকে। A C তকৈ তলৰ মজিয়াত থাকে। E B তকৈ তলৰ মজিয়াত থাকে। C D তকৈ তলৰ মজিয়াত থাকে। আটাইতকৈ ওপৰৰ মজিয়াত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order from floor 1 to floor 5 is A, C, D, E, B. Therefore B lives on the top floor.",
+      "as": "একমাত্ৰ ক্ৰম ১ম মজিয়াৰ পৰা ৫ম মজিয়ালৈ A, C, D, E, B। সেয়ে আটাইতকৈ ওপৰৰ মজিয়াত B থাকে।"
+    }
+  },
+  {
+    "id": "puzzles-077",
+    "q": {
+      "en": "A lives on a lower floor than E. A lives on a lower floor than B. A lives on a lower floor than D. B lives on a lower floor than C. C lives on a lower floor than E. D lives on a lower floor than B. Who lives on the top floor?",
+      "as": "A E তকৈ তলৰ মজিয়াত থাকে। A B তকৈ তলৰ মজিয়াত থাকে। A D তকৈ তলৰ মজিয়াত থাকে। B C তকৈ তলৰ মজিয়াত থাকে। C E তকৈ তলৰ মজিয়াত থাকে। D B তকৈ তলৰ মজিয়াত থাকে। আটাইতকৈ ওপৰৰ মজিয়াত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order from floor 1 to floor 5 is A, D, B, C, E. Therefore E lives on the top floor.",
+      "as": "একমাত্ৰ ক্ৰম ১ম মজিয়াৰ পৰা ৫ম মজিয়ালৈ A, D, B, C, E। সেয়ে আটাইতকৈ ওপৰৰ মজিয়াত E থাকে।"
+    }
+  },
+  {
+    "id": "puzzles-078",
+    "q": {
+      "en": "C lives on a lower floor than A. B lives on a lower floor than E. E lives on a lower floor than A. E lives on a lower floor than D. E lives on a lower floor than C. D lives on a lower floor than C. Who lives on the top floor?",
+      "as": "C A তকৈ তলৰ মজিয়াত থাকে। B E তকৈ তলৰ মজিয়াত থাকে। E A তকৈ তলৰ মজিয়াত থাকে। E D তকৈ তলৰ মজিয়াত থাকে। E C তকৈ তলৰ মজিয়াত থাকে। D C তকৈ তলৰ মজিয়াত থাকে। আটাইতকৈ ওপৰৰ মজিয়াত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order from floor 1 to floor 5 is B, E, D, C, A. Therefore A lives on the top floor.",
+      "as": "একমাত্ৰ ক্ৰম ১ম মজিয়াৰ পৰা ৫ম মজিয়ালৈ B, E, D, C, A। সেয়ে আটাইতকৈ ওপৰৰ মজিয়াত A থাকে।"
+    }
+  },
+  {
+    "id": "puzzles-079",
+    "q": {
+      "en": "E lives on a lower floor than A. B lives on a lower floor than E. D lives on a lower floor than B. B lives on a lower floor than A. B lives on a lower floor than C. A lives on a lower floor than C. Who lives on the top floor?",
+      "as": "E A তকৈ তলৰ মজিয়াত থাকে। B E তকৈ তলৰ মজিয়াত থাকে। D B তকৈ তলৰ মজিয়াত থাকে। B A তকৈ তলৰ মজিয়াত থাকে। B C তকৈ তলৰ মজিয়াত থাকে। A C তকৈ তলৰ মজিয়াত থাকে। আটাইতকৈ ওপৰৰ মজিয়াত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order from floor 1 to floor 5 is D, B, E, A, C. Therefore C lives on the top floor.",
+      "as": "একমাত্ৰ ক্ৰম ১ম মজিয়াৰ পৰা ৫ম মজিয়ালৈ D, B, E, A, C। সেয়ে আটাইতকৈ ওপৰৰ মজিয়াত C থাকে।"
+    }
+  },
+  {
+    "id": "puzzles-080",
+    "q": {
+      "en": "E lives on a lower floor than A. C lives on a lower floor than E. A lives on a lower floor than B. C lives on a lower floor than A. A lives on a lower floor than D. D lives on a lower floor than B. Who lives on the top floor?",
+      "as": "E A তকৈ তলৰ মজিয়াত থাকে। C E তকৈ তলৰ মজিয়াত থাকে। A B তকৈ তলৰ মজিয়াত থাকে। C A তকৈ তলৰ মজিয়াত থাকে। A D তকৈ তলৰ মজিয়াত থাকে। D B তকৈ তলৰ মজিয়াত থাকে। আটাইতকৈ ওপৰৰ মজিয়াত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order from floor 1 to floor 5 is C, E, A, D, B. Therefore B lives on the top floor.",
+      "as": "একমাত্ৰ ক্ৰম ১ম মজিয়াৰ পৰা ৫ম মজিয়ালৈ C, E, A, D, B। সেয়ে আটাইতকৈ ওপৰৰ মজিয়াত B থাকে।"
+    }
+  },
+  {
+    "id": "puzzles-081",
+    "q": {
+      "en": "C lives on a lower floor than A. B lives on a lower floor than D. C lives on a lower floor than B. E lives on a lower floor than B. C lives on a lower floor than E. D lives on a lower floor than A. Who lives on the bottom floor?",
+      "as": "C A তকৈ তলৰ মজিয়াত থাকে। B D তকৈ তলৰ মজিয়াত থাকে। C B তকৈ তলৰ মজিয়াত থাকে। E B তকৈ তলৰ মজিয়াত থাকে। C E তকৈ তলৰ মজিয়াত থাকে। D A তকৈ তলৰ মজিয়াত থাকে। আটাইতকৈ তলৰ মজিয়াত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order from floor 1 to floor 5 is C, E, B, D, A. Therefore C lives on the bottom floor.",
+      "as": "একমাত্ৰ ক্ৰম ১ম মজিয়াৰ পৰা ৫ম মজিয়ালৈ C, E, B, D, A। সেয়ে আটাইতকৈ তলৰ মজিয়াত C থাকে।"
+    }
+  },
+  {
+    "id": "puzzles-082",
+    "q": {
+      "en": "B lives on a lower floor than A. D lives on a lower floor than E. B lives on a lower floor than C. E lives on a lower floor than C. A lives on a lower floor than E. D lives on a lower floor than B. Who lives on the bottom floor?",
+      "as": "B A তকৈ তলৰ মজিয়াত থাকে। D E তকৈ তলৰ মজিয়াত থাকে। B C তকৈ তলৰ মজিয়াত থাকে। E C তকৈ তলৰ মজিয়াত থাকে। A E তকৈ তলৰ মজিয়াত থাকে। D B তকৈ তলৰ মজিয়াত থাকে। আটাইতকৈ তলৰ মজিয়াত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order from floor 1 to floor 5 is D, B, A, E, C. Therefore D lives on the bottom floor.",
+      "as": "একমাত্ৰ ক্ৰম ১ম মজিয়াৰ পৰা ৫ম মজিয়ালৈ D, B, A, E, C। সেয়ে আটাইতকৈ তলৰ মজিয়াত D থাকে।"
+    }
+  },
+  {
+    "id": "puzzles-083",
+    "q": {
+      "en": "A lives on a lower floor than C. C lives on a lower floor than D. D lives on a lower floor than B. E lives on a lower floor than A. Who lives on the bottom floor?",
+      "as": "A C তকৈ তলৰ মজিয়াত থাকে। C D তকৈ তলৰ মজিয়াত থাকে। D B তকৈ তলৰ মজিয়াত থাকে। E A তকৈ তলৰ মজিয়াত থাকে। আটাইতকৈ তলৰ মজিয়াত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order from floor 1 to floor 5 is E, A, C, D, B. Therefore E lives on the bottom floor.",
+      "as": "একমাত্ৰ ক্ৰম ১ম মজিয়াৰ পৰা ৫ম মজিয়ালৈ E, A, C, D, B। সেয়ে আটাইতকৈ তলৰ মজিয়াত E থাকে।"
+    }
+  },
+  {
+    "id": "puzzles-084",
+    "q": {
+      "en": "C lives on a lower floor than E. B lives on a lower floor than C. A lives on a lower floor than B. E lives on a lower floor than D. Who lives on the bottom floor?",
+      "as": "C E তকৈ তলৰ মজিয়াত থাকে। B C তকৈ তলৰ মজিয়াত থাকে। A B তকৈ তলৰ মজিয়াত থাকে। E D তকৈ তলৰ মজিয়াত থাকে। আটাইতকৈ তলৰ মজিয়াত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order from floor 1 to floor 5 is A, B, C, E, D. Therefore A lives on the bottom floor.",
+      "as": "একমাত্ৰ ক্ৰম ১ম মজিয়াৰ পৰা ৫ম মজিয়ালৈ A, B, C, E, D। সেয়ে আটাইতকৈ তলৰ মজিয়াত A থাকে।"
+    }
+  },
+  {
+    "id": "puzzles-085",
+    "q": {
+      "en": "A lives on a lower floor than E. C lives on a lower floor than A. E lives on a lower floor than B. A lives on a lower floor than B. D lives on a lower floor than C. Who lives on the bottom floor?",
+      "as": "A E তকৈ তলৰ মজিয়াত থাকে। C A তকৈ তলৰ মজিয়াত থাকে। E B তকৈ তলৰ মজিয়াত থাকে। A B তকৈ তলৰ মজিয়াত থাকে। D C তকৈ তলৰ মজিয়াত থাকে। আটাইতকৈ তলৰ মজিয়াত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order from floor 1 to floor 5 is D, C, A, E, B. Therefore D lives on the bottom floor.",
+      "as": "একমাত্ৰ ক্ৰম ১ম মজিয়াৰ পৰা ৫ম মজিয়ালৈ D, C, A, E, B। সেয়ে আটাইতকৈ তলৰ মজিয়াত D থাকে।"
+    }
+  },
+  {
+    "id": "puzzles-086",
+    "q": {
+      "en": "C lives on a lower floor than E. D lives on a lower floor than C. A lives on a lower floor than B. A lives on a lower floor than D. D lives on a lower floor than E. B lives on a lower floor than D. Who lives on the bottom floor?",
+      "as": "C E তকৈ তলৰ মজিয়াত থাকে। D C তকৈ তলৰ মজিয়াত থাকে। A B তকৈ তলৰ মজিয়াত থাকে। A D তকৈ তলৰ মজিয়াত থাকে। D E তকৈ তলৰ মজিয়াত থাকে। B D তকৈ তলৰ মজিয়াত থাকে। আটাইতকৈ তলৰ মজিয়াত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order from floor 1 to floor 5 is A, B, D, C, E. Therefore A lives on the bottom floor.",
+      "as": "একমাত্ৰ ক্ৰম ১ম মজিয়াৰ পৰা ৫ম মজিয়ালৈ A, B, D, C, E। সেয়ে আটাইতকৈ তলৰ মজিয়াত A থাকে।"
+    }
+  },
+  {
+    "id": "puzzles-087",
+    "q": {
+      "en": "C lives on a lower floor than B. A lives on a lower floor than B. A lives on a lower floor than C. D lives on a lower floor than C. E lives on a lower floor than A. D lives on a lower floor than E. Who lives on the bottom floor?",
+      "as": "C B তকৈ তলৰ মজিয়াত থাকে। A B তকৈ তলৰ মজিয়াত থাকে। A C তকৈ তলৰ মজিয়াত থাকে। D C তকৈ তলৰ মজিয়াত থাকে। E A তকৈ তলৰ মজিয়াত থাকে। D E তকৈ তলৰ মজিয়াত থাকে। আটাইতকৈ তলৰ মজিয়াত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order from floor 1 to floor 5 is D, E, A, C, B. Therefore D lives on the bottom floor.",
+      "as": "একমাত্ৰ ক্ৰম ১ম মজিয়াৰ পৰা ৫ম মজিয়ালৈ D, E, A, C, B। সেয়ে আটাইতকৈ তলৰ মজিয়াত D থাকে।"
+    }
+  },
+  {
+    "id": "puzzles-088",
+    "q": {
+      "en": "B lives on a lower floor than D. B lives on a lower floor than C. E lives on a lower floor than A. E lives on a lower floor than D. A lives on a lower floor than B. C lives on a lower floor than D. Who lives on the bottom floor?",
+      "as": "B D তকৈ তলৰ মজিয়াত থাকে। B C তকৈ তলৰ মজিয়াত থাকে। E A তকৈ তলৰ মজিয়াত থাকে। E D তকৈ তলৰ মজিয়াত থাকে। A B তকৈ তলৰ মজিয়াত থাকে। C D তকৈ তলৰ মজিয়াত থাকে। আটাইতকৈ তলৰ মজিয়াত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order from floor 1 to floor 5 is E, A, B, C, D. Therefore E lives on the bottom floor.",
+      "as": "একমাত্ৰ ক্ৰম ১ম মজিয়াৰ পৰা ৫ম মজিয়ালৈ E, A, B, C, D। সেয়ে আটাইতকৈ তলৰ মজিয়াত E থাকে।"
+    }
+  },
+  {
+    "id": "puzzles-089",
+    "q": {
+      "en": "E lives on a lower floor than D. A lives on a lower floor than E. C lives on a lower floor than E. A lives on a lower floor than C. B lives on a lower floor than C. B lives on a lower floor than A. Who lives on the bottom floor?",
+      "as": "E D তকৈ তলৰ মজিয়াত থাকে। A E তকৈ তলৰ মজিয়াত থাকে। C E তকৈ তলৰ মজিয়াত থাকে। A C তকৈ তলৰ মজিয়াত থাকে। B C তকৈ তলৰ মজিয়াত থাকে। B A তকৈ তলৰ মজিয়াত থাকে। আটাইতকৈ তলৰ মজিয়াত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order from floor 1 to floor 5 is B, A, C, E, D. Therefore B lives on the bottom floor.",
+      "as": "একমাত্ৰ ক্ৰম ১ম মজিয়াৰ পৰা ৫ম মজিয়ালৈ B, A, C, E, D। সেয়ে আটাইতকৈ তলৰ মজিয়াত B থাকে।"
+    }
+  },
+  {
+    "id": "puzzles-090",
+    "q": {
+      "en": "A lives on a lower floor than C. C lives on a lower floor than D. E lives on a lower floor than A. B lives on a lower floor than D. B lives on a lower floor than E. Who lives on the bottom floor?",
+      "as": "A C তকৈ তলৰ মজিয়াত থাকে। C D তকৈ তলৰ মজিয়াত থাকে। E A তকৈ তলৰ মজিয়াত থাকে। B D তকৈ তলৰ মজিয়াত থাকে। B E তকৈ তলৰ মজিয়াত থাকে। আটাইতকৈ তলৰ মজিয়াত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order from floor 1 to floor 5 is B, E, A, C, D. Therefore B lives on the bottom floor.",
+      "as": "একমাত্ৰ ক্ৰম ১ম মজিয়াৰ পৰা ৫ম মজিয়ালৈ B, E, A, C, D। সেয়ে আটাইতকৈ তলৰ মজিয়াত B থাকে।"
+    }
+  },
+  {
+    "id": "puzzles-091",
+    "q": {
+      "en": "D lives on a lower floor than B. E lives on a lower floor than D. A lives on a lower floor than C. B lives on a lower floor than C. D lives on a lower floor than A. B lives on a lower floor than A. Who lives on the third floor?",
+      "as": "D B তকৈ তলৰ মজিয়াত থাকে। E D তকৈ তলৰ মজিয়াত থাকে। A C তকৈ তলৰ মজিয়াত থাকে। B C তকৈ তলৰ মজিয়াত থাকে। D A তকৈ তলৰ মজিয়াত থাকে। B A তকৈ তলৰ মজিয়াত থাকে। তৃতীয় মজিয়াত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order from floor 1 to floor 5 is E, D, B, A, C. Therefore B lives on the third floor.",
+      "as": "একমাত্ৰ ক্ৰম ১ম মজিয়াৰ পৰা ৫ম মজিয়ালৈ E, D, B, A, C। সেয়ে তৃতীয় মজিয়াত B থাকে।"
+    }
+  },
+  {
+    "id": "puzzles-092",
+    "q": {
+      "en": "B lives on a lower floor than C. E lives on a lower floor than C. D lives on a lower floor than C. D lives on a lower floor than A. B lives on a lower floor than D. A lives on a lower floor than E. Who lives on the third floor?",
+      "as": "B C তকৈ তলৰ মজিয়াত থাকে। E C তকৈ তলৰ মজিয়াত থাকে। D C তকৈ তলৰ মজিয়াত থাকে। D A তকৈ তলৰ মজিয়াত থাকে। B D তকৈ তলৰ মজিয়াত থাকে। A E তকৈ তলৰ মজিয়াত থাকে। তৃতীয় মজিয়াত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order from floor 1 to floor 5 is B, D, A, E, C. Therefore A lives on the third floor.",
+      "as": "একমাত্ৰ ক্ৰম ১ম মজিয়াৰ পৰা ৫ম মজিয়ালৈ B, D, A, E, C। সেয়ে তৃতীয় মজিয়াত A থাকে।"
+    }
+  },
+  {
+    "id": "puzzles-093",
+    "q": {
+      "en": "E lives on a lower floor than D. C lives on a lower floor than A. B lives on a lower floor than A. A lives on a lower floor than E. B lives on a lower floor than D. B lives on a lower floor than C. Who lives on the third floor?",
+      "as": "E D তকৈ তলৰ মজিয়াত থাকে। C A তকৈ তলৰ মজিয়াত থাকে। B A তকৈ তলৰ মজিয়াত থাকে। A E তকৈ তলৰ মজিয়াত থাকে। B D তকৈ তলৰ মজিয়াত থাকে। B C তকৈ তলৰ মজিয়াত থাকে। তৃতীয় মজিয়াত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order from floor 1 to floor 5 is B, C, A, E, D. Therefore A lives on the third floor.",
+      "as": "একমাত্ৰ ক্ৰম ১ম মজিয়াৰ পৰা ৫ম মজিয়ালৈ B, C, A, E, D। সেয়ে তৃতীয় মজিয়াত A থাকে।"
+    }
+  },
+  {
+    "id": "puzzles-094",
+    "q": {
+      "en": "B lives on a lower floor than E. D lives on a lower floor than C. D lives on a lower floor than A. B lives on a lower floor than D. C lives on a lower floor than A. E lives on a lower floor than D. Who lives on the third floor?",
+      "as": "B E তকৈ তলৰ মজিয়াত থাকে। D C তকৈ তলৰ মজিয়াত থাকে। D A তকৈ তলৰ মজিয়াত থাকে। B D তকৈ তলৰ মজিয়াত থাকে। C A তকৈ তলৰ মজিয়াত থাকে। E D তকৈ তলৰ মজিয়াত থাকে। তৃতীয় মজিয়াত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order from floor 1 to floor 5 is B, E, D, C, A. Therefore D lives on the third floor.",
+      "as": "একমাত্ৰ ক্ৰম ১ম মজিয়াৰ পৰা ৫ম মজিয়ালৈ B, E, D, C, A। সেয়ে তৃতীয় মজিয়াত D থাকে।"
+    }
+  },
+  {
+    "id": "puzzles-095",
+    "q": {
+      "en": "A lives on a lower floor than E. C lives on a lower floor than D. B lives on a lower floor than C. A lives on a lower floor than D. D lives on a lower floor than E. A lives on a lower floor than B. Who lives on the third floor?",
+      "as": "A E তকৈ তলৰ মজিয়াত থাকে। C D তকৈ তলৰ মজিয়াত থাকে। B C তকৈ তলৰ মজিয়াত থাকে। A D তকৈ তলৰ মজিয়াত থাকে। D E তকৈ তলৰ মজিয়াত থাকে। A B তকৈ তলৰ মজিয়াত থাকে। তৃতীয় মজিয়াত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order from floor 1 to floor 5 is A, B, C, D, E. Therefore C lives on the third floor.",
+      "as": "একমাত্ৰ ক্ৰম ১ম মজিয়াৰ পৰা ৫ম মজিয়ালৈ A, B, C, D, E। সেয়ে তৃতীয় মজিয়াত C থাকে।"
+    }
+  },
+  {
+    "id": "puzzles-096",
+    "q": {
+      "en": "E lives on a lower floor than B. D lives on a lower floor than C. B lives on a lower floor than D. E lives on a lower floor than D. C lives on a lower floor than A. Who lives on the third floor?",
+      "as": "E B তকৈ তলৰ মজিয়াত থাকে। D C তকৈ তলৰ মজিয়াত থাকে। B D তকৈ তলৰ মজিয়াত থাকে। E D তকৈ তলৰ মজিয়াত থাকে। C A তকৈ তলৰ মজিয়াত থাকে। তৃতীয় মজিয়াত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order from floor 1 to floor 5 is E, B, D, C, A. Therefore D lives on the third floor.",
+      "as": "একমাত্ৰ ক্ৰম ১ম মজিয়াৰ পৰা ৫ম মজিয়ালৈ E, B, D, C, A। সেয়ে তৃতীয় মজিয়াত D থাকে।"
+    }
+  },
+  {
+    "id": "puzzles-097",
+    "q": {
+      "en": "C lives on a lower floor than A. D lives on a lower floor than E. B lives on a lower floor than A. A lives on a lower floor than D. C lives on a lower floor than E. C lives on a lower floor than B. Who lives on the third floor?",
+      "as": "C A তকৈ তলৰ মজিয়াত থাকে। D E তকৈ তলৰ মজিয়াত থাকে। B A তকৈ তলৰ মজিয়াত থাকে। A D তকৈ তলৰ মজিয়াত থাকে। C E তকৈ তলৰ মজিয়াত থাকে। C B তকৈ তলৰ মজিয়াত থাকে। তৃতীয় মজিয়াত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order from floor 1 to floor 5 is C, B, A, D, E. Therefore A lives on the third floor.",
+      "as": "একমাত্ৰ ক্ৰম ১ম মজিয়াৰ পৰা ৫ম মজিয়ালৈ C, B, A, D, E। সেয়ে তৃতীয় মজিয়াত A থাকে।"
+    }
+  },
+  {
+    "id": "puzzles-098",
+    "q": {
+      "en": "D lives on a lower floor than B. E lives on a lower floor than D. C lives on a lower floor than B. D lives on a lower floor than A. A lives on a lower floor than C. Who lives on the third floor?",
+      "as": "D B তকৈ তলৰ মজিয়াত থাকে। E D তকৈ তলৰ মজিয়াত থাকে। C B তকৈ তলৰ মজিয়াত থাকে। D A তকৈ তলৰ মজিয়াত থাকে। A C তকৈ তলৰ মজিয়াত থাকে। তৃতীয় মজিয়াত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order from floor 1 to floor 5 is E, D, A, C, B. Therefore A lives on the third floor.",
+      "as": "একমাত্ৰ ক্ৰম ১ম মজিয়াৰ পৰা ৫ম মজিয়ালৈ E, D, A, C, B। সেয়ে তৃতীয় মজিয়াত A থাকে।"
+    }
+  },
+  {
+    "id": "puzzles-099",
+    "q": {
+      "en": "D lives on a lower floor than A. D lives on a lower floor than E. A lives on a lower floor than B. C lives on a lower floor than B. E lives on a lower floor than A. A lives on a lower floor than C. Who lives on the third floor?",
+      "as": "D A তকৈ তলৰ মজিয়াত থাকে। D E তকৈ তলৰ মজিয়াত থাকে। A B তকৈ তলৰ মজিয়াত থাকে। C B তকৈ তলৰ মজিয়াত থাকে। E A তকৈ তলৰ মজিয়াত থাকে। A C তকৈ তলৰ মজিয়াত থাকে। তৃতীয় মজিয়াত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order from floor 1 to floor 5 is D, E, A, C, B. Therefore A lives on the third floor.",
+      "as": "একমাত্ৰ ক্ৰম ১ম মজিয়াৰ পৰা ৫ম মজিয়ালৈ D, E, A, C, B। সেয়ে তৃতীয় মজিয়াত A থাকে।"
+    }
+  },
+  {
+    "id": "puzzles-100",
+    "q": {
+      "en": "C lives on a lower floor than E. D lives on a lower floor than E. A lives on a lower floor than B. E lives on a lower floor than B. A lives on a lower floor than D. C lives on a lower floor than A. Who lives on the third floor?",
+      "as": "C E তকৈ তলৰ মজিয়াত থাকে। D E তকৈ তলৰ মজিয়াত থাকে। A B তকৈ তলৰ মজিয়াত থাকে। E B তকৈ তলৰ মজিয়াত থাকে। A D তকৈ তলৰ মজিয়াত থাকে। C A তকৈ তলৰ মজিয়াত থাকে। তৃতীয় মজিয়াত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order from floor 1 to floor 5 is C, A, D, E, B. Therefore D lives on the third floor.",
+      "as": "একমাত্ৰ ক্ৰম ১ম মজিয়াৰ পৰা ৫ম মজিয়ালৈ C, A, D, E, B। সেয়ে তৃতীয় মজিয়াত D থাকে।"
     }
   }
 ]

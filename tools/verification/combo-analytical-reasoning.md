@@ -1,6 +1,6 @@
 # Assam Police Combo — analytical reasoning verification
 
-Four banks under
+Six banks under
 `data/exams/assam-police-combo/logical-reasoning/analytical-reasoning/`:
 
 | Leaf | Items | Types |
@@ -9,6 +9,8 @@ Four banks under
 | `statement-conclusion` | 100 | 10 statement/conclusion patterns × 10 term sets |
 | `venn-diagrams` | 100 | 10 set-relation patterns × 10 category triples |
 | `seating-arrangement` | 100 | 10 linear-row question types × 10 puzzles |
+| `puzzles` | 100 | 10 ordering-puzzle types × 10 puzzles |
+| `arithmetic-reasoning` | 100 | 10 everyday-arithmetic patterns × 10 items |
 
 Every item is bilingual (English + Assamese), has four distinct options, one
 key, and a printed explanation.
@@ -27,6 +29,12 @@ key, and a printed explanation.
 - **Seating arrangement:** the verifier independently enumerates every
   permutation of the people, applies the stored clues, requires exactly one
   solution, and recomputes the requested answer from that solution.
+- **Puzzles:** the verifier independently enumerates every ordering of the
+  five people, applies the comparison clues, requires exactly one order, and
+  checks the requested tallest/shortest/floor answer against it.
+- **Arithmetic reasoning:** every answer is recomputed from its stored
+  parameters (unitary method, ratio, average, percentage, work, speed,
+  simple interest, profit, age and tank capacity).
 
 ## Sources used for terminology
 
@@ -47,6 +55,15 @@ key, and a printed explanation.
   <https://en.wikipedia.org/wiki/Permutation>,
   <https://en.wikipedia.org/wiki/Constraint_satisfaction_problem>,
   <https://en.wikipedia.org/wiki/Total_order>
+- Arithmetic reasoning:
+  <https://en.wikipedia.org/wiki/Unitary_method>,
+  <https://en.wikipedia.org/wiki/Ratio>,
+  <https://en.wikipedia.org/wiki/Average>,
+  <https://en.wikipedia.org/wiki/Percentage>,
+  <https://en.wikipedia.org/wiki/Work_rate>,
+  <https://en.wikipedia.org/wiki/Speed>,
+  <https://en.wikipedia.org/wiki/Simple_interest>,
+  <https://en.wikipedia.org/wiki/Profit_(economics)>
 
 The reasoning content is rule-based; the sources above confirm the standard
 meaning of the terms used, not a factual claim about a particular person or
