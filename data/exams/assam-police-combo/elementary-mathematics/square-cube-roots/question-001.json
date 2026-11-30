@@ -1,191 +1,14 @@
 [
   {
-    "id": "square-cube-roots-116",
-    "q": {
-      "en": "Evaluate: √(3²/100²) + ∛(2³/10³).",
-      "as": "মান নিৰ্ণয় কৰা: √(৩²/১০০²) + ∛(২³/১০³)।"
-    },
-    "options": [
-      {
-        "en": "0.006",
-        "as": "০.০০৬"
-      },
-      {
-        "en": "-0.17",
-        "as": "-০.১৭"
-      },
-      {
-        "en": "0.05",
-        "as": "০.০৫"
-      },
-      {
-        "en": "0.23",
-        "as": "০.২৩"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "√(3²/100²) = 0.03 and ∛(2³/10³) = 0.2; their sum is 0.23.",
-      "as": "√(৩²/১০০²) = ০.০৩ আৰু ∛(২³/১০³) = ০.২, যোগফল ০.২৩।"
-    }
-  },
-  {
-    "id": "square-cube-roots-038",
     "q": {
       "en": "What is the least number by which 72 must be multiplied so that the product is a perfect square?",
       "as": "৭২ ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে গুণ কৰিলে গুণফল পূৰ্ণবৰ্গ হ'ব?"
     },
     "options": [
       {
-        "en": "3",
-        "as": "৩"
-      },
-      {
-        "en": "4",
-        "as": "৪"
-      },
-      {
-        "en": "6",
-        "as": "৬"
-      },
-      {
         "en": "2",
         "as": "২"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "72 = 2^3 x 3^2; multiplying by 2 makes every exponent even: 144 = 2^4 x 3^2 = 12².",
-      "as": "৭২ ৰ যুগ্ম নহোৱা ঘাতৰ মৌলিকসমূহৰ গুণফল ২, সেয়ে ২ ৰে গুণিলে ১৪৪ পোৱা যায়।"
-    }
-  },
-  {
-    "id": "square-cube-roots-050",
-    "q": {
-      "en": "Find the least number to add to 1500 so that the total is a perfect square.",
-      "as": "১৫০০ ৰ লগত আটাইতকৈ সৰু কোনটো সংখ্যা যোগ কৰিলে যোগফল পূৰ্ণবৰ্গ হ'ব?"
-    },
-    "options": [
-      {
-        "en": "22",
-        "as": "২২"
       },
-      {
-        "en": "21",
-        "as": "২১"
-      },
-      {
-        "en": "56",
-        "as": "৫৬"
-      },
-      {
-        "en": "23",
-        "as": "২৩"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "The next square after 1500 is 39² = 1521, so add 1521 - 1500 = 21.",
-      "as": "১৫০০ ৰ পিছৰ পূৰ্ণবৰ্গ ১৫২১, সেয়ে ১৫২১ - ১৫০০ = ২১ যোগ কৰিব লাগে।"
-    }
-  },
-  {
-    "id": "square-cube-roots-032",
-    "q": {
-      "en": "Find the cube root of the fraction -8/27.",
-      "as": "-৮/২৭ ভগ্নাংশৰ ঘনমূল নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "-2/3",
-        "as": "-২/৩"
-      },
-      {
-        "en": "2/3",
-        "as": "২/৩"
-      },
-      {
-        "en": "-2/4",
-        "as": "-২/৪"
-      },
-      {
-        "en": "-1/3",
-        "as": "-১/৩"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "∛(-8/27) = -2/3.",
-      "as": "∛(-৮/২৭) = -২/৩।"
-    }
-  },
-  {
-    "id": "square-cube-roots-014",
-    "q": {
-      "en": "Find the square root of the fraction 49/64.",
-      "as": "৪৯/৬৪ ভগ্নাংশৰ বৰ্গমূল নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "7/9",
-        "as": "৭/৯"
-      },
-      {
-        "en": "8/8",
-        "as": "৮/৮"
-      },
-      {
-        "en": "7/8",
-        "as": "৭/৮"
-      },
-      {
-        "en": "49/8",
-        "as": "৪৯/৮"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "√(49/64) = 7/8.",
-      "as": "√(৪৯/৬৪) = ৭/৮।"
-    }
-  },
-  {
-    "id": "square-cube-roots-080",
-    "q": {
-      "en": "Evaluate: √243 / √3.",
-      "as": "মান নিৰ্ণয় কৰা: √২৪৩ / √৩।"
-    },
-    "options": [
-      {
-        "en": "9",
-        "as": "৯"
-      },
-      {
-        "en": "81",
-        "as": "৮১"
-      },
-      {
-        "en": "10",
-        "as": "১০"
-      },
-      {
-        "en": "8",
-        "as": "৮"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "√243 / √3 = √(243/3) = √81 = 9.",
-      "as": "√২৪৩ / √৩ = √(২৪৩/৩) = √৮১ = ৯।"
-    }
-  },
-  {
-    "id": "square-cube-roots-086",
-    "q": {
-      "en": "How many digits are there in the square root of 1521?",
-      "as": "১৫২১ ৰ বৰ্গমূলত কিমান অংক আছে?"
-    },
-    "options": [
       {
         "en": "3",
         "as": "৩"
@@ -197,20 +20,432 @@
       {
         "en": "4",
         "as": "৪"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Multiply by 2 to make every prime exponent even. Correct answer: 2.",
+      "as": "প্ৰতিটো মৌলিক উৎপাদকৰ ঘাত যুগ্ম কৰিবলৈ ২ ৰে গুণ কৰিব লাগে। শুদ্ধ উত্তৰ: ২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "mult_square"
+    ],
+    "_kind": "mult_square",
+    "_args": [
+      72
+    ],
+    "id": "square-cube-roots-049"
+  },
+  {
+    "q": {
+      "en": "Find the least number to be added to 1500 so that the sum is a perfect square.",
+      "as": "১৫০০ ৰ লগত আটাইতকৈ সৰু কোনটো সংখ্যা যোগ কৰিলে যোগফল পূৰ্ণবৰ্গ হ'ব?"
+    },
+    "options": [
+      {
+        "en": "21",
+        "as": "২১"
       },
+      {
+        "en": "22",
+        "as": "২২"
+      },
+      {
+        "en": "20",
+        "as": "২০"
+      },
+      {
+        "en": "23",
+        "as": "২৩"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The next square is 39^2 = 1521; add 21. Correct answer: 21.",
+      "as": "পৰৱৰ্তী পূৰ্ণবৰ্গ ৩৯^২ = ১৫২১; ২১ যোগ কৰিব লাগে। শুদ্ধ উত্তৰ: ২১।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "add_square"
+    ],
+    "_kind": "add_square",
+    "_args": [
+      1500
+    ],
+    "id": "square-cube-roots-057"
+  },
+  {
+    "q": {
+      "en": "Find the cube root of 0.729 (correct to two decimal places).",
+      "as": "০.৭২৯ ৰ ঘনমূল নিৰ্ণয় কৰা (দুই দশমিক স্থানলৈ শুদ্ধ)।"
+    },
+    "options": [
+      {
+        "en": "0.9",
+        "as": "০.৯"
+      },
+      {
+        "en": "1",
+        "as": "১"
+      },
+      {
+        "en": "0.8",
+        "as": "০.৮"
+      },
+      {
+        "en": "1.8",
+        "as": "১.৮"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "∛0.729 ≈ 0.9. Correct answer: 0.9.",
+      "as": "∛০.৭২৯ ≈ ০.৯। শুদ্ধ উত্তৰ: ০.৯।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cube_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "cbrt_dec"
+    ],
+    "_kind": "cbrt_dec",
+    "_args": [
+      0.729
+    ],
+    "id": "square-cube-roots-025"
+  },
+  {
+    "q": {
+      "en": "Simplify: √(29 + 2√100).",
+      "as": "সৰল কৰা: √(২৯ + ২√১০০)।"
+    },
+    "options": [
+      {
+        "en": "7",
+        "as": "৭"
+      },
+      {
+        "en": "-3",
+        "as": "-৩"
+      },
+      {
+        "en": "29",
+        "as": "২৯"
+      },
+      {
+        "en": "100",
+        "as": "১০০"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The expression is (√4 + √25)^2, so the root is 7. Correct answer: 7.",
+      "as": "প্ৰকাশটো (√৪ + √২৫)^২, সেয়ে মূল ৭। শুদ্ধ উত্তৰ: ৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "sqrt_identity"
+    ],
+    "_kind": "sqrt_identity",
+    "_args": [
+      4,
+      25
+    ],
+    "id": "square-cube-roots-113"
+  },
+  {
+    "q": {
+      "en": "Find the square root of the fraction 49/64.",
+      "as": "৪৯/৬৪ ভগ্নাংশৰ বৰ্গমূল নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "7/8",
+        "as": "৭/৮"
+      },
+      {
+        "en": "15/8",
+        "as": "১৫/৮"
+      },
+      {
+        "en": "-1/8",
+        "as": "-১/৮"
+      },
+      {
+        "en": "7/4",
+        "as": "৭/৪"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "√49/√64 = 7/8 = 7/8. Correct answer: 7/8.",
+      "as": "√৪৯/√৬৪ = ৭/৮ = ৭/৮। শুদ্ধ উত্তৰ: ৭/৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "sqrt_frac"
+    ],
+    "_kind": "sqrt_frac",
+    "_args": [
+      49,
+      64
+    ],
+    "id": "square-cube-roots-009"
+  },
+  {
+    "q": {
+      "en": "Evaluate: √243 / √3.",
+      "as": "মান নিৰ্ণয় কৰা: √২৪৩ / √৩।"
+    },
+    "options": [
+      {
+        "en": "9",
+        "as": "৯"
+      },
+      {
+        "en": "√240",
+        "as": "√২৪০"
+      },
+      {
+        "en": "81",
+        "as": "৮১"
+      },
+      {
+        "en": "√729",
+        "as": "√৭২৯"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "√243 / √3 = √81. Correct answer: 9.",
+      "as": "√২৪৩ / √৩ = √৮১। শুদ্ধ উত্তৰ: ৯।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "div_rad"
+    ],
+    "_kind": "div_rad",
+    "_args": [
+      243,
+      3
+    ],
+    "id": "square-cube-roots-037"
+  },
+  {
+    "q": {
+      "en": "Combine the like surds: 3√2 + 5√2.",
+      "as": "সদৃশ কৰণী একত্ৰিত কৰা: ৩√২ + ৫√২।"
+    },
+    "options": [
+      {
+        "en": "8√2",
+        "as": "৮√২"
+      },
+      {
+        "en": "15√2",
+        "as": "১৫√২"
+      },
+      {
+        "en": "8√4",
+        "as": "৮√৪"
+      },
+      {
+        "en": "9√2",
+        "as": "৯√২"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Add the coefficients: (3+5)√2 = 8√2. Correct answer: 8√2.",
+      "as": "সহগ যোগ কৰা: (৩+৫)√২ = ৮√২। শুদ্ধ উত্তৰ: ৮√২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "add_like_rad"
+    ],
+    "_kind": "add_like_rad",
+    "_args": [
+      3,
+      5,
+      2
+    ],
+    "id": "square-cube-roots-041"
+  },
+  {
+    "q": {
+      "en": "How many digits are there in the square root of 1521?",
+      "as": "১৫২১ ৰ বৰ্গমূলত কিমান অংক আছে?"
+    },
+    "options": [
       {
         "en": "2",
         "as": "২"
+      },
+      {
+        "en": "3",
+        "as": "৩"
+      },
+      {
+        "en": "1",
+        "as": "১"
+      },
+      {
+        "en": "4",
+        "as": "৪"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "√1521 = 39, which has 2 digits.",
-      "as": "√১৫২১ = ৩৯, য'ত ২ টা অংক আছে।"
-    }
+      "en": "√1521 = 39, which has 2 digits. Correct answer: 2.",
+      "as": "√১৫২১ = ৩৯, য'ত ২ অংক আছে। শুদ্ধ উত্তৰ: ২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "digits_sqrt"
+    ],
+    "_kind": "digits_sqrt",
+    "_args": [
+      1521
+    ],
+    "id": "square-cube-roots-089"
   },
   {
-    "id": "square-cube-roots-074",
+    "q": {
+      "en": "Find 35^2 using the ending-in-5 shortcut.",
+      "as": "৫ ত শেষ হোৱা চুটি নিয়মেৰে ৩৫^২ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "1225",
+        "as": "১২২৫"
+      },
+      {
+        "en": "1235",
+        "as": "১২৩৫"
+      },
+      {
+        "en": "1215",
+        "as": "১২১৫"
+      },
+      {
+        "en": "1325",
+        "as": "১৩২৫"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "35^2 = 3 x 4 followed by 25 = 1225. Correct answer: 1225.",
+      "as": "৩৫^২ = ৩ x ৪ ৰ পিছত ২৫ = ১২২৫। শুদ্ধ উত্তৰ: ১২২৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "square5"
+    ],
+    "_kind": "square5",
+    "_args": [
+      35
+    ],
+    "id": "square-cube-roots-093"
+  },
+  {
+    "q": {
+      "en": "Compare √7 and √5. Which relation is correct?",
+      "as": "√৭ আৰু √৫ তুলনা কৰা। কোনটো সম্পৰ্ক শুদ্ধ?"
+    },
+    "options": [
+      {
+        "en": ">",
+        "as": ">"
+      },
+      {
+        "en": "<",
+        "as": "<"
+      },
+      {
+        "en": "=",
+        "as": "="
+      },
+      {
+        "en": "Cannot be determined",
+        "as": "Cannot be determined"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Since 7 > 5, √7 > √5. Correct answer: >.",
+      "as": "৭ > ৫ হোৱাৰ বাবে √৭ > √৫। শুদ্ধ উত্তৰ: >।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "compare_sqrt"
+    ],
+    "_kind": "compare_sqrt",
+    "_args": [
+      7,
+      5
+    ],
+    "id": "square-cube-roots-105"
+  },
+  {
+    "q": {
+      "en": "The side of a square is 12 m. Find its area.",
+      "as": "এটা বৰ্গৰ বাহু ১২ মি। তাৰ কালি নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "144 sq m",
+        "as": "১৪৪ sq m"
+      },
+      {
+        "en": "156 sq m",
+        "as": "১৫৬ sq m"
+      },
+      {
+        "en": "132 sq m",
+        "as": "১৩২ sq m"
+      },
+      {
+        "en": "48 sq m",
+        "as": "৪৮ sq m"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Area = side^2 = 12^2 = 144 sq m. Correct answer: 144 sq m.",
+      "as": "কালি = বাহু^২ = ১২^২ = ১৪৪ বৰ্গ মি। শুদ্ধ উত্তৰ: ১৪৪ sq m।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "area_square"
+    ],
+    "_kind": "area_square",
+    "_args": [
+      12
+    ],
+    "id": "square-cube-roots-117"
+  },
+  {
     "q": {
       "en": "Evaluate: √18 x √8.",
       "as": "মান নিৰ্ণয় কৰা: √১৮ x √৮।"
@@ -225,27 +460,42 @@
         "as": "১৪৪"
       },
       {
-        "en": "13",
-        "as": "১৩"
+        "en": "√26",
+        "as": "√২৬"
       },
       {
-        "en": "11",
-        "as": "১১"
+        "en": "18√8",
+        "as": "১৮√৮"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "√18 x √8 = √(18 x 8) = √144 = 12.",
-      "as": "√১৮ x √৮ = √(১৮ x ৮) = √১৪৪ = ১২।"
-    }
+      "en": "√18 x √8 = √144. Correct answer: 12.",
+      "as": "√১৮ x √৮ = √১৪৪। শুদ্ধ উত্তৰ: ১২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "mul_rad"
+    ],
+    "_kind": "mul_rad",
+    "_args": [
+      18,
+      8
+    ],
+    "id": "square-cube-roots-033"
   },
   {
-    "id": "square-cube-roots-092",
     "q": {
       "en": "What is the unit digit of the square of 123?",
-      "as": "১২৩ ৰ বৰ্গৰ একক স্থানৰ অংক কিমান?"
+      "as": "১২৩ ৰ বৰ্গৰ একক অংক কিমান?"
     },
     "options": [
+      {
+        "en": "9",
+        "as": "৯"
+      },
       {
         "en": "0",
         "as": "০"
@@ -255,174 +505,190 @@
         "as": "১"
       },
       {
-        "en": "9",
-        "as": "৯"
-      },
-      {
-        "en": "4",
-        "as": "৪"
+        "en": "2",
+        "as": "২"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "The unit digit of 123 is 3; squaring it gives 3² = 15129, whose unit digit is 9.",
-      "as": "১২৩ ৰ একক অংক ৩; ইয়াৰ বৰ্গৰ একক অংক ৯।"
-    }
+      "en": "The unit digit of 123 is 3; its square ends in 9. Correct answer: 9.",
+      "as": "১২৩ ৰ একক অংক ৩; তাৰ বৰ্গই ৯ ত শেষ হয়। শুদ্ধ উত্তৰ: ৯।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "unit_square"
+    ],
+    "_kind": "unit_square",
+    "_args": [
+      123
+    ],
+    "id": "square-cube-roots-081"
   },
   {
-    "id": "square-cube-roots-098",
     "q": {
-      "en": "Find the square of 35 using the 'ending in 5' shortcut.",
-      "as": "'৫ ত শেষ হোৱা' চমু পদ্ধতিৰে ৩৫ ৰ বৰ্গ নিৰ্ণয় কৰা।"
+      "en": "Write √72 in its simplest radical form.",
+      "as": "√৭২ ক সৰলতম কৰণী ৰূপত লিখা।"
     },
     "options": [
       {
-        "en": "1325",
-        "as": "১৩২৫"
+        "en": "6√2",
+        "as": "৬√২"
       },
       {
-        "en": "1225",
-        "as": "১২২৫"
-      },
-      {
-        "en": "1125",
-        "as": "১১২৫"
-      },
-      {
-        "en": "1250",
-        "as": "১২৫০"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "3 x 4 = 12; append 25, so 35² = 1225.",
-      "as": "৩ x ৪ = ১২; শেষত ২৫ লগালে ৩৫² = ১২২৫।"
-    }
-  },
-  {
-    "id": "square-cube-roots-110",
-    "q": {
-      "en": "Simplify the surd √72.",
-      "as": "কৰণী √৭২ সৰল কৰা।"
-    },
-    "options": [
-      {
-        "en": "6√3",
-        "as": "৬√৩"
+        "en": "√72",
+        "as": "√৭২"
       },
       {
         "en": "7√2",
         "as": "৭√২"
       },
       {
-        "en": "6√2",
-        "as": "৬√২"
-      },
-      {
-        "en": "12√2",
-        "as": "১২√২"
+        "en": "6√4",
+        "as": "৬√৪"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "√72 = √(36 x 2) = 6√2.",
-      "as": "√৭২ = √(৩৬ x ২) = ৬√২।"
-    }
+      "en": "√72 = 6√2. Correct answer: 6√2.",
+      "as": "√৭২ = ৬√২। শুদ্ধ উত্তৰ: ৬√২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "simplify_rad"
+    ],
+    "_kind": "simplify_rad",
+    "_args": [
+      72
+    ],
+    "id": "square-cube-roots-029"
   },
   {
-    "id": "square-cube-roots-001",
     "q": {
-      "en": "What is the square root of 1764?",
-      "as": "১৭৬৪ ৰ বৰ্গমূল কিমান?"
+      "en": "Find √1296 by prime factorisation.",
+      "as": "মৌলিক উৎপাদক বিশ্লেষণেৰে √১২৯৬ নিৰ্ণয় কৰা।"
     },
     "options": [
+      {
+        "en": "36",
+        "as": "৩৬"
+      },
+      {
+        "en": "37",
+        "as": "৩৭"
+      },
+      {
+        "en": "35",
+        "as": "৩৫"
+      },
       {
         "en": "38",
         "as": "৩৮"
-      },
-      {
-        "en": "42",
-        "as": "৪২"
-      },
-      {
-        "en": "44",
-        "as": "৪৪"
-      },
-      {
-        "en": "46",
-        "as": "৪৬"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "42 x 42 = 1764, so the square root of 1764 is 42.",
-      "as": "৪২ x ৪২ = ১৭৬৪, সেয়ে ১৭৬৪ ৰ বৰ্গমূল ৪২।"
-    }
+      "en": "Pairing equal prime factors gives √1296 = 36. Correct answer: 36.",
+      "as": "সমান মৌলিক উৎপাদক যোৰ কৰিলে √১২৯৬ = ৩৬। শুদ্ধ উত্তৰ: ৩৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "sqrt_prime"
+    ],
+    "_kind": "sqrt_prime",
+    "_args": [
+      1296
+    ],
+    "id": "square-cube-roots-005"
   },
   {
-    "id": "square-cube-roots-117",
     "q": {
-      "en": "Evaluate: √(4²/100²) + ∛(3³/10³).",
-      "as": "মান নিৰ্ণয় কৰা: √(৪²/১০০²) + ∛(৩³/১০³)।"
+      "en": "Find 12^3.",
+      "as": "১২^৩ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "0.012",
-        "as": "০.০১২"
+        "en": "1728",
+        "as": "১৭২৮"
       },
       {
-        "en": "-0.26",
-        "as": "-০.২৬"
+        "en": "1872",
+        "as": "১৮৭২"
       },
       {
-        "en": "0.34",
-        "as": "০.৩৪"
+        "en": "1584",
+        "as": "১৫৮৪"
       },
       {
-        "en": "0.07",
-        "as": "০.০৭"
+        "en": "1740",
+        "as": "১৭৪০"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "√(4²/100²) = 0.04 and ∛(3³/10³) = 0.3; their sum is 0.34.",
-      "as": "√(৪²/১০০²) = ০.০৪ আৰু ∛(৩³/১০³) = ০.৩, যোগফল ০.৩৪।"
-    }
+      "en": "12^3 = 12 x 12 x 12 = 1728. Correct answer: 1728.",
+      "as": "১২^৩ = ১২ x ১২ x ১২ = ১৭২৮। শুদ্ধ উত্তৰ: ১৭২৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "cube_near"
+    ],
+    "_kind": "cube_near",
+    "_args": [
+      12
+    ],
+    "id": "square-cube-roots-101"
   },
   {
-    "id": "square-cube-roots-039",
     "q": {
       "en": "What is the least number by which 108 must be multiplied so that the product is a perfect square?",
       "as": "১০৮ ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে গুণ কৰিলে গুণফল পূৰ্ণবৰ্গ হ'ব?"
     },
     "options": [
       {
-        "en": "3",
-        "as": "৩"
-      },
-      {
         "en": "4",
         "as": "৪"
       },
       {
-        "en": "5",
-        "as": "৫"
+        "en": "2",
+        "as": "২"
       },
       {
         "en": "6",
         "as": "৬"
+      },
+      {
+        "en": "3",
+        "as": "৩"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "108 = 2^2 x 3^3; multiplying by 3 makes every exponent even: 324 = 2^2 x 3^4 = 18².",
-      "as": "১০৮ ৰ যুগ্ম নহোৱা ঘাতৰ মৌলিকসমূহৰ গুণফল ৩, সেয়ে ৩ ৰে গুণিলে ৩২৪ পোৱা যায়।"
-    }
+      "en": "Multiply by 3 to make every prime exponent even. Correct answer: 3.",
+      "as": "প্ৰতিটো মৌলিক উৎপাদকৰ ঘাত যুগ্ম কৰিবলৈ ৩ ৰে গুণ কৰিব লাগে। শুদ্ধ উত্তৰ: ৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "mult_square"
+    ],
+    "_kind": "mult_square",
+    "_args": [
+      108
+    ],
+    "id": "square-cube-roots-050"
   },
   {
-    "id": "square-cube-roots-051",
     "q": {
-      "en": "Find the least number to add to 2100 so that the total is a perfect square.",
+      "en": "Find the least number to be added to 2100 so that the sum is a perfect square.",
       "as": "২১০০ ৰ লগত আটাইতকৈ সৰু কোনটো সংখ্যা যোগ কৰিলে যোগফল পূৰ্ণবৰ্গ হ'ব?"
     },
     "options": [
@@ -431,72 +697,133 @@
         "as": "১৭"
       },
       {
-        "en": "75",
-        "as": "৭৫"
-      },
-      {
-        "en": "16",
-        "as": "১৬"
+        "en": "15",
+        "as": "১৫"
       },
       {
         "en": "18",
         "as": "১৮"
+      },
+      {
+        "en": "16",
+        "as": "১৬"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "The next square after 2100 is 46² = 2116, so add 2116 - 2100 = 16.",
-      "as": "২১০০ ৰ পিছৰ পূৰ্ণবৰ্গ ২১১৬, সেয়ে ২১১৬ - ২১০০ = ১৬ যোগ কৰিব লাগে।"
-    }
+      "en": "The next square is 46^2 = 2116; add 16. Correct answer: 16.",
+      "as": "পৰৱৰ্তী পূৰ্ণবৰ্গ ৪৬^২ = ২১১৬; ১৬ যোগ কৰিব লাগে। শুদ্ধ উত্তৰ: ১৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "add_square"
+    ],
+    "_kind": "add_square",
+    "_args": [
+      2100
+    ],
+    "id": "square-cube-roots-058"
   },
   {
-    "id": "square-cube-roots-033",
     "q": {
-      "en": "Find the cube root of the fraction -64/125.",
-      "as": "-৬৪/১২৫ ভগ্নাংশৰ ঘনমূল নিৰ্ণয় কৰা।"
+      "en": "Find the cube root of 1.728 (correct to two decimal places).",
+      "as": "১.৭২৮ ৰ ঘনমূল নিৰ্ণয় কৰা (দুই দশমিক স্থানলৈ শুদ্ধ)।"
     },
     "options": [
       {
-        "en": "-4/5",
-        "as": "-৪/৫"
+        "en": "1.3",
+        "as": "১.৩"
       },
       {
-        "en": "4/5",
-        "as": "৪/৫"
+        "en": "1.1",
+        "as": "১.১"
       },
       {
-        "en": "-4/6",
-        "as": "-৪/৬"
+        "en": "2.4",
+        "as": "২.৪"
       },
       {
-        "en": "-3/5",
-        "as": "-৩/৫"
+        "en": "1.2",
+        "as": "১.২"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "∛(-64/125) = -4/5.",
-      "as": "∛(-৬৪/১২৫) = -৪/৫।"
-    }
+      "en": "∛1.728 ≈ 1.2. Correct answer: 1.2.",
+      "as": "∛১.৭২৮ ≈ ১.২। শুদ্ধ উত্তৰ: ১.২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cube_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "cbrt_dec"
+    ],
+    "_kind": "cbrt_dec",
+    "_args": [
+      1.728
+    ],
+    "id": "square-cube-roots-026"
   },
   {
-    "id": "square-cube-roots-015",
+    "q": {
+      "en": "Simplify: √(58 + 2√441).",
+      "as": "সৰল কৰা: √(৫৮ + ২√৪৪১)।"
+    },
+    "options": [
+      {
+        "en": "-4",
+        "as": "-৪"
+      },
+      {
+        "en": "58",
+        "as": "৫৮"
+      },
+      {
+        "en": "441",
+        "as": "৪৪১"
+      },
+      {
+        "en": "10",
+        "as": "১০"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The expression is (√9 + √49)^2, so the root is 10. Correct answer: 10.",
+      "as": "প্ৰকাশটো (√৯ + √৪৯)^২, সেয়ে মূল ১০। শুদ্ধ উত্তৰ: ১০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "sqrt_identity"
+    ],
+    "_kind": "sqrt_identity",
+    "_args": [
+      9,
+      49
+    ],
+    "id": "square-cube-roots-114"
+  },
+  {
     "q": {
       "en": "Find the square root of the fraction 121/144.",
       "as": "১২১/১৪৪ ভগ্নাংশৰ বৰ্গমূল নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "11/13",
-        "as": "১১/১৩"
+        "en": "23/12",
+        "as": "২৩/১২"
       },
       {
-        "en": "12/12",
-        "as": "১২/১২"
+        "en": "-1/12",
+        "as": "-১/১২"
       },
       {
-        "en": "121/12",
-        "as": "১২১/১২"
+        "en": "11/6",
+        "as": "১১/৬"
       },
       {
         "en": "11/12",
@@ -505,51 +832,111 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "√(121/144) = 11/12.",
-      "as": "√(১২১/১৪৪) = ১১/১২।"
-    }
+      "en": "√121/√144 = 11/12 = 11/12. Correct answer: 11/12.",
+      "as": "√১২১/√১৪৪ = ১১/১২ = ১১/১২। শুদ্ধ উত্তৰ: ১১/১২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "sqrt_frac"
+    ],
+    "_kind": "sqrt_frac",
+    "_args": [
+      121,
+      144
+    ],
+    "id": "square-cube-roots-010"
   },
   {
-    "id": "square-cube-roots-081",
     "q": {
       "en": "Evaluate: √175 / √7.",
       "as": "মান নিৰ্ণয় কৰা: √১৭৫ / √৭।"
     },
     "options": [
       {
-        "en": "5",
-        "as": "৫"
+        "en": "√168",
+        "as": "√১৬৮"
       },
       {
         "en": "25",
         "as": "২৫"
       },
       {
-        "en": "6",
-        "as": "৬"
+        "en": "√1225",
+        "as": "√১২২৫"
       },
       {
-        "en": "4",
-        "as": "৪"
+        "en": "5",
+        "as": "৫"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "√175 / √7 = √(175/7) = √25 = 5.",
-      "as": "√১৭৫ / √৭ = √(১৭৫/৭) = √২৫ = ৫।"
-    }
+      "en": "√175 / √7 = √25. Correct answer: 5.",
+      "as": "√১৭৫ / √৭ = √২৫। শুদ্ধ উত্তৰ: ৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "div_rad"
+    ],
+    "_kind": "div_rad",
+    "_args": [
+      175,
+      7
+    ],
+    "id": "square-cube-roots-038"
   },
   {
-    "id": "square-cube-roots-087",
+    "q": {
+      "en": "Combine the like surds: 4√3 + 6√3.",
+      "as": "সদৃশ কৰণী একত্ৰিত কৰা: ৪√৩ + ৬√৩।"
+    },
+    "options": [
+      {
+        "en": "24√3",
+        "as": "২৪√৩"
+      },
+      {
+        "en": "10√6",
+        "as": "১০√৬"
+      },
+      {
+        "en": "11√3",
+        "as": "১১√৩"
+      },
+      {
+        "en": "10√3",
+        "as": "১০√৩"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Add the coefficients: (4+6)√3 = 10√3. Correct answer: 10√3.",
+      "as": "সহগ যোগ কৰা: (৪+৬)√৩ = ১০√৩। শুদ্ধ উত্তৰ: ১০√৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "add_like_rad"
+    ],
+    "_kind": "add_like_rad",
+    "_args": [
+      4,
+      6,
+      3
+    ],
+    "id": "square-cube-roots-042"
+  },
+  {
     "q": {
       "en": "How many digits are there in the square root of 10201?",
       "as": "১০২০১ ৰ বৰ্গমূলত কিমান অংক আছে?"
     },
     "options": [
-      {
-        "en": "3",
-        "as": "৩"
-      },
       {
         "en": "4",
         "as": "৪"
@@ -561,16 +948,151 @@
       {
         "en": "5",
         "as": "৫"
+      },
+      {
+        "en": "3",
+        "as": "৩"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "√10201 = 101, which has 3 digits.",
-      "as": "√১০২০১ = ১০১, য'ত ৩ টা অংক আছে।"
-    }
+      "en": "√10201 = 101, which has 3 digits. Correct answer: 3.",
+      "as": "√১০২০১ = ১০১, য'ত ৩ অংক আছে। শুদ্ধ উত্তৰ: ৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "digits_sqrt"
+    ],
+    "_kind": "digits_sqrt",
+    "_args": [
+      10201
+    ],
+    "id": "square-cube-roots-090"
   },
   {
-    "id": "square-cube-roots-075",
+    "q": {
+      "en": "Find 45^2 using the ending-in-5 shortcut.",
+      "as": "৫ ত শেষ হোৱা চুটি নিয়মেৰে ৪৫^২ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "2035",
+        "as": "২০৩৫"
+      },
+      {
+        "en": "2015",
+        "as": "২০১৫"
+      },
+      {
+        "en": "2125",
+        "as": "২১২৫"
+      },
+      {
+        "en": "2025",
+        "as": "২০২৫"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "45^2 = 4 x 5 followed by 25 = 2025. Correct answer: 2025.",
+      "as": "৪৫^২ = ৪ x ৫ ৰ পিছত ২৫ = ২০২৫। শুদ্ধ উত্তৰ: ২০২৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "square5"
+    ],
+    "_kind": "square5",
+    "_args": [
+      45
+    ],
+    "id": "square-cube-roots-094"
+  },
+  {
+    "q": {
+      "en": "Compare √11 and √13. Which relation is correct?",
+      "as": "√১১ আৰু √১৩ তুলনা কৰা। কোনটো সম্পৰ্ক শুদ্ধ?"
+    },
+    "options": [
+      {
+        "en": ">",
+        "as": ">"
+      },
+      {
+        "en": "=",
+        "as": "="
+      },
+      {
+        "en": "Cannot be determined",
+        "as": "Cannot be determined"
+      },
+      {
+        "en": "<",
+        "as": "<"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Since 11 < 13, √11 < √13. Correct answer: <.",
+      "as": "১১ < ১৩ হোৱাৰ বাবে √১১ < √১৩। শুদ্ধ উত্তৰ: <।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "compare_sqrt"
+    ],
+    "_kind": "compare_sqrt",
+    "_args": [
+      11,
+      13
+    ],
+    "id": "square-cube-roots-106"
+  },
+  {
+    "q": {
+      "en": "The side of a square is 15 m. Find its area.",
+      "as": "এটা বৰ্গৰ বাহু ১৫ মি। তাৰ কালি নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "240 sq m",
+        "as": "২৪০ sq m"
+      },
+      {
+        "en": "210 sq m",
+        "as": "২১০ sq m"
+      },
+      {
+        "en": "60 sq m",
+        "as": "৬০ sq m"
+      },
+      {
+        "en": "225 sq m",
+        "as": "২২৫ sq m"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Area = side^2 = 15^2 = 225 sq m. Correct answer: 225 sq m.",
+      "as": "কালি = বাহু^২ = ১৫^২ = ২২৫ বৰ্গ মি। শুদ্ধ উত্তৰ: ২২৫ sq m।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "area_square"
+    ],
+    "_kind": "area_square",
+    "_args": [
+      15
+    ],
+    "id": "square-cube-roots-118"
+  },
+  {
     "q": {
       "en": "Evaluate: √12 x √27.",
       "as": "মান নিৰ্ণয় কৰা: √১২ x √২৭।"
@@ -581,29 +1103,40 @@
         "as": "৩২৪"
       },
       {
+        "en": "√39",
+        "as": "√৩৯"
+      },
+      {
+        "en": "12√27",
+        "as": "১২√২৭"
+      },
+      {
         "en": "18",
         "as": "১৮"
-      },
-      {
-        "en": "19",
-        "as": "১৯"
-      },
-      {
-        "en": "17",
-        "as": "১৭"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "√12 x √27 = √(12 x 27) = √324 = 18.",
-      "as": "√১২ x √২৭ = √(১২ x ২৭) = √৩২৪ = ১৮।"
-    }
+      "en": "√12 x √27 = √324. Correct answer: 18.",
+      "as": "√১২ x √২৭ = √৩২৪। শুদ্ধ উত্তৰ: ১৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "mul_rad"
+    ],
+    "_kind": "mul_rad",
+    "_args": [
+      12,
+      27
+    ],
+    "id": "square-cube-roots-034"
   },
   {
-    "id": "square-cube-roots-093",
     "q": {
       "en": "What is the unit digit of the square of 247?",
-      "as": "২৪৭ ৰ বৰ্গৰ একক স্থানৰ অংক কিমান?"
+      "as": "২৪৭ ৰ বৰ্গৰ একক অংক কিমান?"
     },
     "options": [
       {
@@ -611,72 +1144,52 @@
         "as": "০"
       },
       {
-        "en": "9",
-        "as": "৯"
-      },
-      {
         "en": "1",
         "as": "১"
       },
       {
-        "en": "4",
-        "as": "৪"
+        "en": "2",
+        "as": "২"
+      },
+      {
+        "en": "9",
+        "as": "৯"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "The unit digit of 247 is 7; squaring it gives 7² = 61009, whose unit digit is 9.",
-      "as": "২৪৭ ৰ একক অংক ৭; ইয়াৰ বৰ্গৰ একক অংক ৯।"
-    }
+      "en": "The unit digit of 247 is 7; its square ends in 9. Correct answer: 9.",
+      "as": "২৪৭ ৰ একক অংক ৭; তাৰ বৰ্গই ৯ ত শেষ হয়। শুদ্ধ উত্তৰ: ৯।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "unit_square"
+    ],
+    "_kind": "unit_square",
+    "_args": [
+      247
+    ],
+    "id": "square-cube-roots-082"
   },
   {
-    "id": "square-cube-roots-099",
     "q": {
-      "en": "Find the square of 45 using the 'ending in 5' shortcut.",
-      "as": "'৫ ত শেষ হোৱা' চমু পদ্ধতিৰে ৪৫ ৰ বৰ্গ নিৰ্ণয় কৰা।"
+      "en": "Write √108 in its simplest radical form.",
+      "as": "√১০৮ ক সৰলতম কৰণী ৰূপত লিখা।"
     },
     "options": [
       {
-        "en": "2125",
-        "as": "২১২৫"
-      },
-      {
-        "en": "1925",
-        "as": "১৯২৫"
-      },
-      {
-        "en": "2025",
-        "as": "২০২৫"
-      },
-      {
-        "en": "2050",
-        "as": "২০৫০"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "4 x 5 = 20; append 25, so 45² = 2025.",
-      "as": "৪ x ৫ = ২০; শেষত ২৫ লগালে ৪৫² = ২০২৫।"
-    }
-  },
-  {
-    "id": "square-cube-roots-111",
-    "q": {
-      "en": "Simplify the surd √108.",
-      "as": "কৰণী √১০৮ সৰল কৰা।"
-    },
-    "options": [
-      {
-        "en": "6√4",
-        "as": "৬√৪"
+        "en": "√108",
+        "as": "√১০৮"
       },
       {
         "en": "7√3",
         "as": "৭√৩"
       },
       {
-        "en": "18√3",
-        "as": "১৮√৩"
+        "en": "6√6",
+        "as": "৬√৬"
       },
       {
         "en": "6√3",
@@ -685,162 +1198,304 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "√108 = √(36 x 3) = 6√3.",
-      "as": "√১০৮ = √(৩৬ x ৩) = ৬√৩।"
-    }
+      "en": "√108 = 6√3. Correct answer: 6√3.",
+      "as": "√১০৮ = ৬√৩। শুদ্ধ উত্তৰ: ৬√৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "simplify_rad"
+    ],
+    "_kind": "simplify_rad",
+    "_args": [
+      108
+    ],
+    "id": "square-cube-roots-030"
   },
   {
-    "id": "square-cube-roots-118",
     "q": {
-      "en": "Evaluate: √(5²/100²) + ∛(4³/10³).",
-      "as": "মান নিৰ্ণয় কৰা: √(৫²/১০০²) + ∛(৪³/১০³)।"
+      "en": "Find √2025 by prime factorisation.",
+      "as": "মৌলিক উৎপাদক বিশ্লেষণেৰে √২০২৫ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "0.02",
-        "as": "০.০২"
+        "en": "46",
+        "as": "৪৬"
       },
       {
-        "en": "-0.35",
-        "as": "-০.৩৫"
+        "en": "44",
+        "as": "৪৪"
       },
       {
-        "en": "0.09",
-        "as": "০.০৯"
+        "en": "47",
+        "as": "৪৭"
       },
       {
-        "en": "0.45",
-        "as": "০.৪৫"
+        "en": "45",
+        "as": "৪৫"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "√(5²/100²) = 0.05 and ∛(4³/10³) = 0.4; their sum is 0.45.",
-      "as": "√(৫²/১০০²) = ০.০৫ আৰু ∛(৪³/১০³) = ০.৪, যোগফল ০.৪৫।"
-    }
+      "en": "Pairing equal prime factors gives √2025 = 45. Correct answer: 45.",
+      "as": "সমান মৌলিক উৎপাদক যোৰ কৰিলে √২০২৫ = ৪৫। শুদ্ধ উত্তৰ: ৪৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "sqrt_prime"
+    ],
+    "_kind": "sqrt_prime",
+    "_args": [
+      2025
+    ],
+    "id": "square-cube-roots-006"
   },
   {
-    "id": "square-cube-roots-040",
+    "q": {
+      "en": "Find 15^3.",
+      "as": "১৫^৩ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "3600",
+        "as": "৩৬০০"
+      },
+      {
+        "en": "3150",
+        "as": "৩১৫০"
+      },
+      {
+        "en": "3390",
+        "as": "৩৩৯০"
+      },
+      {
+        "en": "3375",
+        "as": "৩৩৭৫"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "15^3 = 15 x 15 x 15 = 3375. Correct answer: 3375.",
+      "as": "১৫^৩ = ১৫ x ১৫ x ১৫ = ৩৩৭৫। শুদ্ধ উত্তৰ: ৩৩৭৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "cube_near"
+    ],
+    "_kind": "cube_near",
+    "_args": [
+      15
+    ],
+    "id": "square-cube-roots-102"
+  },
+  {
     "q": {
       "en": "What is the least number by which 180 must be multiplied so that the product is a perfect square?",
       "as": "১৮০ ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে গুণ কৰিলে গুণফল পূৰ্ণবৰ্গ হ'ব?"
     },
     "options": [
       {
-        "en": "6",
-        "as": "৬"
+        "en": "4",
+        "as": "৪"
+      },
+      {
+        "en": "10",
+        "as": "১০"
       },
       {
         "en": "5",
         "as": "৫"
       },
       {
-        "en": "7",
-        "as": "৭"
-      },
-      {
-        "en": "10",
-        "as": "১০"
+        "en": "6",
+        "as": "৬"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "180 = 2^2 x 3^2 x 5; multiplying by 5 makes every exponent even: 900 = 2^2 x 3^2 x 5^2 = 30².",
-      "as": "১৮০ ৰ যুগ্ম নহোৱা ঘাতৰ মৌলিকসমূহৰ গুণফল ৫, সেয়ে ৫ ৰে গুণিলে ৯০০ পোৱা যায়।"
-    }
+      "en": "Multiply by 5 to make every prime exponent even. Correct answer: 5.",
+      "as": "প্ৰতিটো মৌলিক উৎপাদকৰ ঘাত যুগ্ম কৰিবলৈ ৫ ৰে গুণ কৰিব লাগে। শুদ্ধ উত্তৰ: ৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "mult_square"
+    ],
+    "_kind": "mult_square",
+    "_args": [
+      180
+    ],
+    "id": "square-cube-roots-051"
   },
   {
-    "id": "square-cube-roots-052",
     "q": {
-      "en": "Find the least number to add to 2500 so that the total is a perfect square.",
-      "as": "২৫০০ ৰ লগত আটাইতকৈ সৰু কোনটো সংখ্যা যোগ কৰিলে যোগফল পূৰ্ণবৰ্গ হ'ব?"
+      "en": "Find the least number to be added to 3200 so that the sum is a perfect square.",
+      "as": "৩২০০ ৰ লগত আটাইতকৈ সৰু কোনটো সংখ্যা যোগ কৰিলে যোগফল পূৰ্ণবৰ্গ হ'ব?"
     },
     "options": [
       {
-        "en": "102",
-        "as": "১০২"
+        "en": "48",
+        "as": "৪৮"
       },
       {
-        "en": "0",
-        "as": "০"
+        "en": "51",
+        "as": "৫১"
       },
       {
-        "en": "103",
-        "as": "১০৩"
+        "en": "49",
+        "as": "৪৯"
       },
       {
-        "en": "101",
-        "as": "১০১"
+        "en": "50",
+        "as": "৫০"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "The next square after 2500 is 51² = 2601, so add 2601 - 2500 = 101.",
-      "as": "২৫০০ ৰ পিছৰ পূৰ্ণবৰ্গ ২৬০১, সেয়ে ২৬০১ - ২৫০০ = ১০১ যোগ কৰিব লাগে।"
-    }
+      "en": "The next square is 57^2 = 3249; add 49. Correct answer: 49.",
+      "as": "পৰৱৰ্তী পূৰ্ণবৰ্গ ৫৭^২ = ৩২৪৯; ৪৯ যোগ কৰিব লাগে। শুদ্ধ উত্তৰ: ৪৯।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "add_square"
+    ],
+    "_kind": "add_square",
+    "_args": [
+      3200
+    ],
+    "id": "square-cube-roots-059"
   },
   {
-    "id": "square-cube-roots-034",
     "q": {
-      "en": "Find the cube root of the fraction -27/64.",
-      "as": "-২৭/৬৪ ভগ্নাংশৰ ঘনমূল নিৰ্ণয় কৰা।"
+      "en": "Find the cube root of 3.375 (correct to two decimal places).",
+      "as": "৩.৩৭৫ ৰ ঘনমূল নিৰ্ণয় কৰা (দুই দশমিক স্থানলৈ শুদ্ধ)।"
     },
     "options": [
       {
-        "en": "3/4",
-        "as": "৩/৪"
+        "en": "1.4",
+        "as": "১.৪"
       },
       {
-        "en": "-3/4",
-        "as": "-৩/৪"
+        "en": "3",
+        "as": "৩"
       },
       {
-        "en": "-3/5",
-        "as": "-৩/৫"
+        "en": "1.5",
+        "as": "১.৫"
       },
       {
-        "en": "-2/4",
-        "as": "-২/৪"
+        "en": "1.6",
+        "as": "১.৬"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "∛(-27/64) = -3/4.",
-      "as": "∛(-২৭/৬৪) = -৩/৪।"
-    }
+      "en": "∛3.375 ≈ 1.5. Correct answer: 1.5.",
+      "as": "∛৩.৩৭৫ ≈ ১.৫। শুদ্ধ উত্তৰ: ১.৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cube_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "cbrt_dec"
+    ],
+    "_kind": "cbrt_dec",
+    "_args": [
+      3.375
+    ],
+    "id": "square-cube-roots-027"
   },
   {
-    "id": "square-cube-roots-016",
+    "q": {
+      "en": "Simplify: √(97 + 2√1296).",
+      "as": "সৰল কৰা: √(৯৭ + ২√১২৯৬)।"
+    },
+    "options": [
+      {
+        "en": "97",
+        "as": "৯৭"
+      },
+      {
+        "en": "1296",
+        "as": "১২৯৬"
+      },
+      {
+        "en": "13",
+        "as": "১৩"
+      },
+      {
+        "en": "-5",
+        "as": "-৫"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The expression is (√16 + √81)^2, so the root is 13. Correct answer: 13.",
+      "as": "প্ৰকাশটো (√১৬ + √৮১)^২, সেয়ে মূল ১৩। শুদ্ধ উত্তৰ: ১৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "sqrt_identity"
+    ],
+    "_kind": "sqrt_identity",
+    "_args": [
+      16,
+      81
+    ],
+    "id": "square-cube-roots-115"
+  },
+  {
     "q": {
       "en": "Find the square root of the fraction 169/196.",
       "as": "১৬৯/১৯৬ ভগ্নাংশৰ বৰ্গমূল নিৰ্ণয় কৰা।"
     },
     "options": [
       {
+        "en": "-1/14",
+        "as": "-১/১৪"
+      },
+      {
+        "en": "13/7",
+        "as": "১৩/৭"
+      },
+      {
         "en": "13/14",
         "as": "১৩/১৪"
       },
       {
-        "en": "13/15",
-        "as": "১৩/১৫"
-      },
-      {
-        "en": "14/14",
-        "as": "১৪/১৪"
-      },
-      {
-        "en": "169/14",
-        "as": "১৬৯/১৪"
+        "en": "27/14",
+        "as": "২৭/১৪"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "√(169/196) = 13/14.",
-      "as": "√(১৬৯/১৯৬) = ১৩/১৪।"
-    }
+      "en": "√169/√196 = 13/14 = 13/14. Correct answer: 13/14.",
+      "as": "√১৬৯/√১৯৬ = ১৩/১৪ = ১৩/১৪। শুদ্ধ উত্তৰ: ১৩/১৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "sqrt_frac"
+    ],
+    "_kind": "sqrt_frac",
+    "_args": [
+      169,
+      196
+    ],
+    "id": "square-cube-roots-011"
   },
   {
-    "id": "square-cube-roots-082",
     "q": {
       "en": "Evaluate: √288 / √2.",
       "as": "মান নিৰ্ণয় কৰা: √২৮৮ / √২।"
@@ -851,2105 +1506,366 @@
         "as": "১৪৪"
       },
       {
+        "en": "√576",
+        "as": "√৫৭৬"
+      },
+      {
         "en": "12",
         "as": "১২"
       },
       {
-        "en": "13",
-        "as": "১৩"
-      },
-      {
-        "en": "11",
-        "as": "১১"
+        "en": "√286",
+        "as": "√২৮৬"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "√288 / √2 = √(288/2) = √144 = 12.",
-      "as": "√২৮৮ / √২ = √(২৮৮/২) = √১৪৪ = ১২।"
-    }
+      "en": "√288 / √2 = √144. Correct answer: 12.",
+      "as": "√২৮৮ / √২ = √১৪৪। শুদ্ধ উত্তৰ: ১২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "div_rad"
+    ],
+    "_kind": "div_rad",
+    "_args": [
+      288,
+      2
+    ],
+    "id": "square-cube-roots-039"
   },
   {
-    "id": "square-cube-roots-088",
+    "q": {
+      "en": "Combine the like surds: 5√5 + 7√5.",
+      "as": "সদৃশ কৰণী একত্ৰিত কৰা: ৫√৫ + ৭√৫।"
+    },
+    "options": [
+      {
+        "en": "12√10",
+        "as": "১২√১০"
+      },
+      {
+        "en": "13√5",
+        "as": "১৩√৫"
+      },
+      {
+        "en": "12√5",
+        "as": "১২√৫"
+      },
+      {
+        "en": "35√5",
+        "as": "৩৫√৫"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Add the coefficients: (5+7)√5 = 12√5. Correct answer: 12√5.",
+      "as": "সহগ যোগ কৰা: (৫+৭)√৫ = ১২√৫। শুদ্ধ উত্তৰ: ১২√৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "add_like_rad"
+    ],
+    "_kind": "add_like_rad",
+    "_args": [
+      5,
+      7,
+      5
+    ],
+    "id": "square-cube-roots-043"
+  },
+  {
     "q": {
       "en": "How many digits are there in the square root of 998001?",
       "as": "৯৯৮০০১ ৰ বৰ্গমূলত কিমান অংক আছে?"
     },
     "options": [
       {
-        "en": "4",
-        "as": "৪"
+        "en": "2",
+        "as": "২"
+      },
+      {
+        "en": "5",
+        "as": "৫"
       },
       {
         "en": "3",
         "as": "৩"
       },
       {
-        "en": "2",
-        "as": "২"
-      },
-      {
-        "en": "6",
-        "as": "৬"
+        "en": "4",
+        "as": "৪"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "√998001 = 999, which has 3 digits.",
-      "as": "√৯৯৮০০১ = ৯৯৯, য'ত ৩ টা অংক আছে।"
-    }
+      "en": "√998001 = 999, which has 3 digits. Correct answer: 3.",
+      "as": "√৯৯৮০০১ = ৯৯৯, য'ত ৩ অংক আছে। শুদ্ধ উত্তৰ: ৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "digits_sqrt"
+    ],
+    "_kind": "digits_sqrt",
+    "_args": [
+      998001
+    ],
+    "id": "square-cube-roots-091"
   },
   {
-    "id": "square-cube-roots-076",
+    "q": {
+      "en": "Find 65^2 using the ending-in-5 shortcut.",
+      "as": "৫ ত শেষ হোৱা চুটি নিয়মেৰে ৬৫^২ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "4215",
+        "as": "৪২১৫"
+      },
+      {
+        "en": "4325",
+        "as": "৪৩২৫"
+      },
+      {
+        "en": "4225",
+        "as": "৪২২৫"
+      },
+      {
+        "en": "4235",
+        "as": "৪২৩৫"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "65^2 = 6 x 7 followed by 25 = 4225. Correct answer: 4225.",
+      "as": "৬৫^২ = ৬ x ৭ ৰ পিছত ২৫ = ৪২২৫। শুদ্ধ উত্তৰ: ৪২২৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "square5"
+    ],
+    "_kind": "square5",
+    "_args": [
+      65
+    ],
+    "id": "square-cube-roots-095"
+  },
+  {
+    "q": {
+      "en": "Compare √17 and √15. Which relation is correct?",
+      "as": "√১৭ আৰু √১৫ তুলনা কৰা। কোনটো সম্পৰ্ক শুদ্ধ?"
+    },
+    "options": [
+      {
+        "en": "=",
+        "as": "="
+      },
+      {
+        "en": "Cannot be determined",
+        "as": "Cannot be determined"
+      },
+      {
+        "en": ">",
+        "as": ">"
+      },
+      {
+        "en": "<",
+        "as": "<"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Since 17 > 15, √17 > √15. Correct answer: >.",
+      "as": "১৭ > ১৫ হোৱাৰ বাবে √১৭ > √১৫। শুদ্ধ উত্তৰ: >।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "compare_sqrt"
+    ],
+    "_kind": "compare_sqrt",
+    "_args": [
+      17,
+      15
+    ],
+    "id": "square-cube-roots-107"
+  },
+  {
+    "q": {
+      "en": "The side of a square is 18 m. Find its area.",
+      "as": "এটা বৰ্গৰ বাহু ১৮ মি। তাৰ কালি নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "306 sq m",
+        "as": "৩০৬ sq m"
+      },
+      {
+        "en": "72 sq m",
+        "as": "৭২ sq m"
+      },
+      {
+        "en": "324 sq m",
+        "as": "৩২৪ sq m"
+      },
+      {
+        "en": "342 sq m",
+        "as": "৩৪২ sq m"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Area = side^2 = 18^2 = 324 sq m. Correct answer: 324 sq m.",
+      "as": "কালি = বাহু^২ = ১৮^২ = ৩২৪ বৰ্গ মি। শুদ্ধ উত্তৰ: ৩২৪ sq m।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "area_square"
+    ],
+    "_kind": "area_square",
+    "_args": [
+      18
+    ],
+    "id": "square-cube-roots-119"
+  },
+  {
     "q": {
       "en": "Evaluate: √32 x √50.",
       "as": "মান নিৰ্ণয় কৰা: √৩২ x √৫০।"
     },
     "options": [
       {
-        "en": "1600",
-        "as": "১৬০০"
+        "en": "√82",
+        "as": "√৮২"
       },
       {
-        "en": "41",
-        "as": "৪১"
+        "en": "32√50",
+        "as": "৩২√৫০"
       },
       {
         "en": "40",
         "as": "৪০"
       },
       {
-        "en": "39",
-        "as": "৩৯"
+        "en": "1600",
+        "as": "১৬০০"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "√32 x √50 = √(32 x 50) = √1600 = 40.",
-      "as": "√৩২ x √৫০ = √(৩২ x ৫০) = √১৬০০ = ৪০।"
-    }
+      "en": "√32 x √50 = √1600. Correct answer: 40.",
+      "as": "√৩২ x √৫০ = √১৬০০। শুদ্ধ উত্তৰ: ৪০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "mul_rad"
+    ],
+    "_kind": "mul_rad",
+    "_args": [
+      32,
+      50
+    ],
+    "id": "square-cube-roots-035"
   },
   {
-    "id": "square-cube-roots-094",
     "q": {
       "en": "What is the unit digit of the square of 356?",
-      "as": "৩৫৬ ৰ বৰ্গৰ একক স্থানৰ অংক কিমান?"
+      "as": "৩৫৬ ৰ বৰ্গৰ একক অংক কিমান?"
     },
     "options": [
       {
-        "en": "7",
-        "as": "৭"
-      },
-      {
         "en": "8",
         "as": "৮"
+      },
+      {
+        "en": "9",
+        "as": "৯"
       },
       {
         "en": "6",
         "as": "৬"
       },
       {
-        "en": "1",
-        "as": "১"
+        "en": "7",
+        "as": "৭"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "The unit digit of 356 is 6; squaring it gives 6² = 126736, whose unit digit is 6.",
-      "as": "৩৫৬ ৰ একক অংক ৬; ইয়াৰ বৰ্গৰ একক অংক ৬।"
-    }
-  },
-  {
-    "id": "square-cube-roots-100",
-    "q": {
-      "en": "Find the square of 65 using the 'ending in 5' shortcut.",
-      "as": "'৫ ত শেষ হোৱা' চমু পদ্ধতিৰে ৬৫ ৰ বৰ্গ নিৰ্ণয় কৰা।"
+      "en": "The unit digit of 356 is 6; its square ends in 6. Correct answer: 6.",
+      "as": "৩৫৬ ৰ একক অংক ৬; তাৰ বৰ্গই ৬ ত শেষ হয়। শুদ্ধ উত্তৰ: ৬।"
     },
-    "options": [
-      {
-        "en": "4325",
-        "as": "৪৩২৫"
-      },
-      {
-        "en": "4125",
-        "as": "৪১২৫"
-      },
-      {
-        "en": "4250",
-        "as": "৪২৫০"
-      },
-      {
-        "en": "4225",
-        "as": "৪২২৫"
-      }
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "unit_square"
     ],
-    "correct": 3,
-    "explanation": {
-      "en": "6 x 7 = 42; append 25, so 65² = 4225.",
-      "as": "৬ x ৭ = ৪২; শেষত ২৫ লগালে ৬৫² = ৪২২৫।"
-    }
+    "_kind": "unit_square",
+    "_args": [
+      356
+    ],
+    "id": "square-cube-roots-083"
   },
   {
-    "id": "square-cube-roots-112",
     "q": {
-      "en": "Simplify the surd √180.",
-      "as": "কৰণী √১৮০ সৰল কৰা।"
+      "en": "Write √180 in its simplest radical form.",
+      "as": "√১৮০ ক সৰলতম কৰণী ৰূপত লিখা।"
     },
     "options": [
-      {
-        "en": "6√5",
-        "as": "৬√৫"
-      },
-      {
-        "en": "6√6",
-        "as": "৬√৬"
-      },
       {
         "en": "7√5",
         "as": "৭√৫"
       },
       {
-        "en": "30√5",
-        "as": "৩০√৫"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "√180 = √(36 x 5) = 6√5.",
-      "as": "√১৮০ = √(৩৬ x ৫) = ৬√৫।"
-    }
-  },
-  {
-    "id": "square-cube-roots-119",
-    "q": {
-      "en": "Evaluate: √(12²/100²) + ∛(5³/10³).",
-      "as": "মান নিৰ্ণয় কৰা: √(১২²/১০০²) + ∛(৫³/১০³)।"
-    },
-    "options": [
-      {
-        "en": "0.62",
-        "as": "০.৬২"
+        "en": "6√10",
+        "as": "৬√১০"
       },
       {
-        "en": "0.06",
-        "as": "০.০৬"
+        "en": "6√5",
+        "as": "৬√৫"
       },
       {
-        "en": "-0.38",
-        "as": "-০.৩৮"
-      },
-      {
-        "en": "0.17",
-        "as": "০.১৭"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "√(12²/100²) = 0.12 and ∛(5³/10³) = 0.5; their sum is 0.62.",
-      "as": "√(১২²/১০০²) = ০.১২ আৰু ∛(৫³/১০³) = ০.৫, যোগফল ০.৬২।"
-    }
-  },
-  {
-    "id": "square-cube-roots-041",
-    "q": {
-      "en": "What is the least number by which 252 must be multiplied so that the product is a perfect square?",
-      "as": "২৫২ ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে গুণ কৰিলে গুণফল পূৰ্ণবৰ্গ হ'ব?"
-    },
-    "options": [
-      {
-        "en": "8",
-        "as": "৮"
-      },
-      {
-        "en": "9",
-        "as": "৯"
-      },
-      {
-        "en": "14",
-        "as": "১৪"
-      },
-      {
-        "en": "7",
-        "as": "৭"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "252 = 2^2 x 3^2 x 7; multiplying by 7 makes every exponent even: 1764 = 2^2 x 3^2 x 7^2 = 42².",
-      "as": "২৫২ ৰ যুগ্ম নহোৱা ঘাতৰ মৌলিকসমূহৰ গুণফল ৭, সেয়ে ৭ ৰে গুণিলে ১৭৬৪ পোৱা যায়।"
-    }
-  },
-  {
-    "id": "square-cube-roots-053",
-    "q": {
-      "en": "Find the least number to add to 3200 so that the total is a perfect square.",
-      "as": "৩২০০ ৰ লগত আটাইতকৈ সৰু কোনটো সংখ্যা যোগ কৰিলে যোগফল পূৰ্ণবৰ্গ হ'ব?"
-    },
-    "options": [
-      {
-        "en": "50",
-        "as": "৫০"
-      },
-      {
-        "en": "64",
-        "as": "৬৪"
-      },
-      {
-        "en": "49",
-        "as": "৪৯"
-      },
-      {
-        "en": "51",
-        "as": "৫১"
+        "en": "√180",
+        "as": "√১৮০"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "The next square after 3200 is 57² = 3249, so add 3249 - 3200 = 49.",
-      "as": "৩২০০ ৰ পিছৰ পূৰ্ণবৰ্গ ৩২৪৯, সেয়ে ৩২৪৯ - ৩২০০ = ৪৯ যোগ কৰিব লাগে।"
-    }
-  },
-  {
-    "id": "square-cube-roots-036",
-    "q": {
-      "en": "Find the cube root of the fraction -216/343.",
-      "as": "-২১৬/৩৪৩ ভগ্নাংশৰ ঘনমূল নিৰ্ণয় কৰা।"
+      "en": "√180 = 6√5. Correct answer: 6√5.",
+      "as": "√১৮০ = ৬√৫। শুদ্ধ উত্তৰ: ৬√৫।"
     },
-    "options": [
-      {
-        "en": "6/7",
-        "as": "৬/৭"
-      },
-      {
-        "en": "-6/8",
-        "as": "-৬/৮"
-      },
-      {
-        "en": "-5/7",
-        "as": "-৫/৭"
-      },
-      {
-        "en": "-6/7",
-        "as": "-৬/৭"
-      }
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "simplify_rad"
     ],
-    "correct": 3,
-    "explanation": {
-      "en": "∛(-216/343) = -6/7.",
-      "as": "∛(-২১৬/৩৪৩) = -৬/৭।"
-    }
-  },
-  {
-    "id": "square-cube-roots-017",
-    "q": {
-      "en": "Find the square root of the fraction 225/256.",
-      "as": "২২৫/২৫৬ ভগ্নাংশৰ বৰ্গমূল নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "15/16",
-        "as": "১৫/১৬"
-      },
-      {
-        "en": "15/17",
-        "as": "১৫/১৭"
-      },
-      {
-        "en": "16/16",
-        "as": "১৬/১৬"
-      },
-      {
-        "en": "225/16",
-        "as": "২২৫/১৬"
-      }
+    "_kind": "simplify_rad",
+    "_args": [
+      180
     ],
-    "correct": 0,
-    "explanation": {
-      "en": "√(225/256) = 15/16.",
-      "as": "√(২২৫/২৫৬) = ১৫/১৬।"
-    }
+    "id": "square-cube-roots-031"
   },
   {
-    "id": "square-cube-roots-083",
     "q": {
-      "en": "Evaluate: √392 / √8.",
-      "as": "মান নিৰ্ণয় কৰা: √৩৯২ / √৮।"
+      "en": "Find √3136 by prime factorisation.",
+      "as": "মৌলিক উৎপাদক বিশ্লেষণেৰে √৩১৩৬ নিৰ্ণয় কৰা।"
     },
     "options": [
-      {
-        "en": "49",
-        "as": "৪৯"
-      },
-      {
-        "en": "8",
-        "as": "৮"
-      },
-      {
-        "en": "7",
-        "as": "৭"
-      },
-      {
-        "en": "6",
-        "as": "৬"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "√392 / √8 = √(392/8) = √49 = 7.",
-      "as": "√৩৯২ / √৮ = √(৩৯২/৮) = √৪৯ = ৭।"
-    }
-  },
-  {
-    "id": "square-cube-roots-089",
-    "q": {
-      "en": "How many digits are there in the square root of 1002001?",
-      "as": "১০০২০০১ ৰ বৰ্গমূলত কিমান অংক আছে?"
-    },
-    "options": [
-      {
-        "en": "5",
-        "as": "৫"
-      },
-      {
-        "en": "3",
-        "as": "৩"
-      },
-      {
-        "en": "7",
-        "as": "৭"
-      },
-      {
-        "en": "4",
-        "as": "৪"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "√1002001 = 1001, which has 4 digits.",
-      "as": "√১০০২০০১ = ১০০১, য'ত ৪ টা অংক আছে।"
-    }
-  },
-  {
-    "id": "square-cube-roots-077",
-    "q": {
-      "en": "Evaluate: √45 x √20.",
-      "as": "মান নিৰ্ণয় কৰা: √৪৫ x √২০।"
-    },
-    "options": [
-      {
-        "en": "900",
-        "as": "৯০০"
-      },
-      {
-        "en": "30",
-        "as": "৩০"
-      },
-      {
-        "en": "31",
-        "as": "৩১"
-      },
-      {
-        "en": "29",
-        "as": "২৯"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "√45 x √20 = √(45 x 20) = √900 = 30.",
-      "as": "√৪৫ x √২০ = √(৪৫ x ২০) = √৯০০ = ৩০।"
-    }
-  },
-  {
-    "id": "square-cube-roots-095",
-    "q": {
-      "en": "What is the unit digit of the square of 468?",
-      "as": "৪৬৮ ৰ বৰ্গৰ একক স্থানৰ অংক কিমান?"
-    },
-    "options": [
-      {
-        "en": "5",
-        "as": "৫"
-      },
-      {
-        "en": "6",
-        "as": "৬"
-      },
-      {
-        "en": "9",
-        "as": "৯"
-      },
-      {
-        "en": "4",
-        "as": "৪"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "The unit digit of 468 is 8; squaring it gives 8² = 219024, whose unit digit is 4.",
-      "as": "৪৬৮ ৰ একক অংক ৮; ইয়াৰ বৰ্গৰ একক অংক ৪।"
-    }
-  },
-  {
-    "id": "square-cube-roots-101",
-    "q": {
-      "en": "Find the square of 75 using the 'ending in 5' shortcut.",
-      "as": "'৫ ত শেষ হোৱা' চমু পদ্ধতিৰে ৭৫ ৰ বৰ্গ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "5725",
-        "as": "৫৭২৫"
-      },
-      {
-        "en": "5525",
-        "as": "৫৫২৫"
-      },
-      {
-        "en": "5625",
-        "as": "৫৬২৫"
-      },
-      {
-        "en": "5650",
-        "as": "৫৬৫০"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "7 x 8 = 56; append 25, so 75² = 5625.",
-      "as": "৭ x ৮ = ৫৬; শেষত ২৫ লগালে ৭৫² = ৫৬২৫।"
-    }
-  },
-  {
-    "id": "square-cube-roots-113",
-    "q": {
-      "en": "Simplify the surd √252.",
-      "as": "কৰণী √২৫২ সৰল কৰা।"
-    },
-    "options": [
-      {
-        "en": "6√7",
-        "as": "৬√৭"
-      },
-      {
-        "en": "6√8",
-        "as": "৬√৮"
-      },
-      {
-        "en": "7√7",
-        "as": "৭√৭"
-      },
-      {
-        "en": "42√7",
-        "as": "৪২√৭"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "√252 = √(36 x 7) = 6√7.",
-      "as": "√২৫২ = √(৩৬ x ৭) = ৬√৭।"
-    }
-  },
-  {
-    "id": "square-cube-roots-120",
-    "q": {
-      "en": "Evaluate: √(7²/100²) + ∛(6³/10³).",
-      "as": "মান নিৰ্ণয় কৰা: √(৭²/১০০²) + ∛(৬³/১০³)।"
-    },
-    "options": [
-      {
-        "en": "0.042",
-        "as": "০.০৪২"
-      },
-      {
-        "en": "0.67",
-        "as": "০.৬৭"
-      },
-      {
-        "en": "-0.53",
-        "as": "-০.৫৩"
-      },
-      {
-        "en": "0.13",
-        "as": "০.১৩"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "√(7²/100²) = 0.07 and ∛(6³/10³) = 0.6; their sum is 0.67.",
-      "as": "√(৭²/১০০²) = ০.০৭ আৰু ∛(৬³/১০³) = ০.৬, যোগফল ০.৬৭।"
-    }
-  },
-  {
-    "id": "square-cube-roots-042",
-    "q": {
-      "en": "What is the least number by which 300 must be multiplied so that the product is a perfect square?",
-      "as": "৩০০ ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে গুণ কৰিলে গুণফল পূৰ্ণবৰ্গ হ'ব?"
-    },
-    "options": [
-      {
-        "en": "3",
-        "as": "৩"
-      },
-      {
-        "en": "4",
-        "as": "৪"
-      },
-      {
-        "en": "5",
-        "as": "৫"
-      },
-      {
-        "en": "6",
-        "as": "৬"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "300 = 2^2 x 3 x 5^2; multiplying by 3 makes every exponent even: 900 = 2^2 x 3^2 x 5^2 = 30².",
-      "as": "৩০০ ৰ যুগ্ম নহোৱা ঘাতৰ মৌলিকসমূহৰ গুণফল ৩, সেয়ে ৩ ৰে গুণিলে ৯০০ পোৱা যায়।"
-    }
-  },
-  {
-    "id": "square-cube-roots-054",
-    "q": {
-      "en": "Find the least number to add to 4000 so that the total is a perfect square.",
-      "as": "৪০০০ ৰ লগত আটাইতকৈ সৰু কোনটো সংখ্যা যোগ কৰিলে যোগফল পূৰ্ণবৰ্গ হ'ব?"
-    },
-    "options": [
-      {
-        "en": "97",
-        "as": "৯৭"
-      },
-      {
-        "en": "31",
-        "as": "৩১"
-      },
-      {
-        "en": "98",
-        "as": "৯৮"
-      },
-      {
-        "en": "96",
-        "as": "৯৬"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "The next square after 4000 is 64² = 4096, so add 4096 - 4000 = 96.",
-      "as": "৪০০০ ৰ পিছৰ পূৰ্ণবৰ্গ ৪০৯৬, সেয়ে ৪০৯৬ - ৪০০০ = ৯৬ যোগ কৰিব লাগে।"
-    }
-  },
-  {
-    "id": "square-cube-roots-035",
-    "q": {
-      "en": "Find the cube root of the fraction 125/216.",
-      "as": "১২৫/২১৬ ভগ্নাংশৰ ঘনমূল নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "-5/6",
-        "as": "-৫/৬"
-      },
-      {
-        "en": "5/7",
-        "as": "৫/৭"
-      },
-      {
-        "en": "5/6",
-        "as": "৫/৬"
-      },
-      {
-        "en": "6/6",
-        "as": "৬/৬"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "∛(125/216) = 5/6.",
-      "as": "∛(১২৫/২১৬) = ৫/৬।"
-    }
-  },
-  {
-    "id": "square-cube-roots-018",
-    "q": {
-      "en": "Find the square root of the fraction 361/400.",
-      "as": "৩৬১/৪০০ ভগ্নাংশৰ বৰ্গমূল নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "19/21",
-        "as": "১৯/২১"
-      },
-      {
-        "en": "19/20",
-        "as": "১৯/২০"
-      },
-      {
-        "en": "20/20",
-        "as": "২০/২০"
-      },
-      {
-        "en": "361/20",
-        "as": "৩৬১/২০"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "√(361/400) = 19/20.",
-      "as": "√(৩৬১/৪০০) = ১৯/২০।"
-    }
-  },
-  {
-    "id": "square-cube-roots-084",
-    "q": {
-      "en": "Evaluate: √432 / √3.",
-      "as": "মান নিৰ্ণয় কৰা: √৪৩২ / √৩।"
-    },
-    "options": [
-      {
-        "en": "144",
-        "as": "১৪৪"
-      },
-      {
-        "en": "13",
-        "as": "১৩"
-      },
-      {
-        "en": "11",
-        "as": "১১"
-      },
-      {
-        "en": "12",
-        "as": "১২"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "√432 / √3 = √(432/3) = √144 = 12.",
-      "as": "√৪৩২ / √৩ = √(৪৩২/৩) = √১৪৪ = ১২।"
-    }
-  },
-  {
-    "id": "square-cube-roots-090",
-    "q": {
-      "en": "How many digits are there in the square root of 12321?",
-      "as": "১২৩২১ ৰ বৰ্গমূলত কিমান অংক আছে?"
-    },
-    "options": [
-      {
-        "en": "3",
-        "as": "৩"
-      },
-      {
-        "en": "4",
-        "as": "৪"
-      },
-      {
-        "en": "2",
-        "as": "২"
-      },
-      {
-        "en": "5",
-        "as": "৫"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "√12321 = 111, which has 3 digits.",
-      "as": "√১২৩২১ = ১১১, য'ত ৩ টা অংক আছে।"
-    }
-  },
-  {
-    "id": "square-cube-roots-078",
-    "q": {
-      "en": "Evaluate: √75 x √12.",
-      "as": "মান নিৰ্ণয় কৰা: √৭৫ x √১২।"
-    },
-    "options": [
-      {
-        "en": "900",
-        "as": "৯০০"
-      },
-      {
-        "en": "31",
-        "as": "৩১"
-      },
-      {
-        "en": "30",
-        "as": "৩০"
-      },
-      {
-        "en": "29",
-        "as": "২৯"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "√75 x √12 = √(75 x 12) = √900 = 30.",
-      "as": "√৭৫ x √১২ = √(৭৫ x ১২) = √৯০০ = ৩০।"
-    }
-  },
-  {
-    "id": "square-cube-roots-096",
-    "q": {
-      "en": "What is the unit digit of the square of 579?",
-      "as": "৫৭৯ ৰ বৰ্গৰ একক স্থানৰ অংক কিমান?"
-    },
-    "options": [
-      {
-        "en": "1",
-        "as": "১"
-      },
-      {
-        "en": "2",
-        "as": "২"
-      },
-      {
-        "en": "3",
-        "as": "৩"
-      },
-      {
-        "en": "6",
-        "as": "৬"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "The unit digit of 579 is 9; squaring it gives 9² = 335241, whose unit digit is 1.",
-      "as": "৫৭৯ ৰ একক অংক ৯; ইয়াৰ বৰ্গৰ একক অংক ১।"
-    }
-  },
-  {
-    "id": "square-cube-roots-102",
-    "q": {
-      "en": "Find the square of 85 using the 'ending in 5' shortcut.",
-      "as": "'৫ ত শেষ হোৱা' চমু পদ্ধতিৰে ৮৫ ৰ বৰ্গ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "7325",
-        "as": "৭৩২৫"
-      },
-      {
-        "en": "7125",
-        "as": "৭১২৫"
-      },
-      {
-        "en": "7250",
-        "as": "৭২৫০"
-      },
-      {
-        "en": "7225",
-        "as": "৭২২৫"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "8 x 9 = 72; append 25, so 85² = 7225.",
-      "as": "৮ x ৯ = ৭২; শেষত ২৫ লগালে ৮৫² = ৭২২৫।"
-    }
-  },
-  {
-    "id": "square-cube-roots-114",
-    "q": {
-      "en": "Simplify the surd √300.",
-      "as": "কৰণী √৩০০ সৰল কৰা।"
-    },
-    "options": [
-      {
-        "en": "10√4",
-        "as": "১০√৪"
-      },
-      {
-        "en": "10√3",
-        "as": "১০√৩"
-      },
-      {
-        "en": "11√3",
-        "as": "১১√৩"
-      },
-      {
-        "en": "30√3",
-        "as": "৩০√৩"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "√300 = √(100 x 3) = 10√3.",
-      "as": "√৩০০ = √(১০০ x ৩) = ১০√৩।"
-    }
-  },
-  {
-    "id": "square-cube-roots-043",
-    "q": {
-      "en": "What is the least number by which 396 must be multiplied so that the product is a perfect square?",
-      "as": "৩৯৬ ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে গুণ কৰিলে গুণফল পূৰ্ণবৰ্গ হ'ব?"
-    },
-    "options": [
-      {
-        "en": "12",
-        "as": "১২"
-      },
-      {
-        "en": "11",
-        "as": "১১"
-      },
-      {
-        "en": "13",
-        "as": "১৩"
-      },
-      {
-        "en": "22",
-        "as": "২২"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "396 = 2^2 x 3^2 x 11; multiplying by 11 makes every exponent even: 4356 = 2^2 x 3^2 x 11^2 = 66².",
-      "as": "৩৯৬ ৰ যুগ্ম নহোৱা ঘাতৰ মৌলিকসমূহৰ গুণফল ১১, সেয়ে ১১ ৰে গুণিলে ৪৩৫৬ পোৱা যায়।"
-    }
-  },
-  {
-    "id": "square-cube-roots-055",
-    "q": {
-      "en": "Find the least number to add to 4500 so that the total is a perfect square.",
-      "as": "৪৫০০ ৰ লগত আটাইতকৈ সৰু কোনটো সংখ্যা যোগ কৰিলে যোগফল পূৰ্ণবৰ্গ হ'ব?"
-    },
-    "options": [
-      {
-        "en": "124",
-        "as": "১২৪"
-      },
-      {
-        "en": "125",
-        "as": "১২৫"
-      },
-      {
-        "en": "11",
-        "as": "১১"
-      },
-      {
-        "en": "126",
-        "as": "১২৬"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "The next square after 4500 is 68² = 4624, so add 4624 - 4500 = 124.",
-      "as": "৪৫০০ ৰ পিছৰ পূৰ্ণবৰ্গ ৪৬২৪, সেয়ে ৪৬২৪ - ৪৫০০ = ১২৪ যোগ কৰিব লাগে।"
-    }
-  },
-  {
-    "id": "square-cube-roots-037",
-    "q": {
-      "en": "Find the cube root of the fraction 343/512.",
-      "as": "৩৪৩/৫১২ ভগ্নাংশৰ ঘনমূল নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "-7/8",
-        "as": "-৭/৮"
-      },
-      {
-        "en": "7/9",
-        "as": "৭/৯"
-      },
-      {
-        "en": "7/8",
-        "as": "৭/৮"
-      },
-      {
-        "en": "8/8",
-        "as": "৮/৮"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "∛(343/512) = 7/8.",
-      "as": "∛(৩৪৩/৫১২) = ৭/৮।"
-    }
-  },
-  {
-    "id": "square-cube-roots-019",
-    "q": {
-      "en": "Find the square root of the fraction 441/484.",
-      "as": "৪৪১/৪৮৪ ভগ্নাংশৰ বৰ্গমূল নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "21/23",
-        "as": "২১/২৩"
-      },
-      {
-        "en": "22/22",
-        "as": "২২/২২"
-      },
-      {
-        "en": "21/22",
-        "as": "২১/২২"
-      },
-      {
-        "en": "441/22",
-        "as": "৪৪১/২২"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "√(441/484) = 21/22.",
-      "as": "√(৪৪১/৪৮৪) = ২১/২২।"
-    }
-  },
-  {
-    "id": "square-cube-roots-085",
-    "q": {
-      "en": "Evaluate: √605 / √5.",
-      "as": "মান নিৰ্ণয় কৰা: √৬০৫ / √৫।"
-    },
-    "options": [
-      {
-        "en": "121",
-        "as": "১২১"
-      },
-      {
-        "en": "12",
-        "as": "১২"
-      },
-      {
-        "en": "11",
-        "as": "১১"
-      },
-      {
-        "en": "10",
-        "as": "১০"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "√605 / √5 = √(605/5) = √121 = 11.",
-      "as": "√৬০৫ / √৫ = √(৬০৫/৫) = √১২১ = ১১।"
-    }
-  },
-  {
-    "id": "square-cube-roots-091",
-    "q": {
-      "en": "How many digits are there in the square root of 1234321?",
-      "as": "১২৩৪৩২১ ৰ বৰ্গমূলত কিমান অংক আছে?"
-    },
-    "options": [
-      {
-        "en": "5",
-        "as": "৫"
-      },
-      {
-        "en": "4",
-        "as": "৪"
-      },
-      {
-        "en": "3",
-        "as": "৩"
-      },
-      {
-        "en": "7",
-        "as": "৭"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "√1234321 = 1111, which has 4 digits.",
-      "as": "√১২৩৪৩২১ = ১১১১, য'ত ৪ টা অংক আছে।"
-    }
-  },
-  {
-    "id": "square-cube-roots-079",
-    "q": {
-      "en": "Evaluate: √98 x √18.",
-      "as": "মান নিৰ্ণয় কৰা: √৯৮ x √১৮।"
-    },
-    "options": [
-      {
-        "en": "1764",
-        "as": "১৭৬৪"
-      },
-      {
-        "en": "43",
-        "as": "৪৩"
-      },
-      {
-        "en": "41",
-        "as": "৪১"
-      },
-      {
-        "en": "42",
-        "as": "৪২"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "√98 x √18 = √(98 x 18) = √1764 = 42.",
-      "as": "√৯৮ x √১৮ = √(৯৮ x ১৮) = √১৭৬৪ = ৪২।"
-    }
-  },
-  {
-    "id": "square-cube-roots-097",
-    "q": {
-      "en": "What is the unit digit of the square of 684?",
-      "as": "৬৮৪ ৰ বৰ্গৰ একক স্থানৰ অংক কিমান?"
-    },
-    "options": [
-      {
-        "en": "6",
-        "as": "৬"
-      },
-      {
-        "en": "7",
-        "as": "৭"
-      },
-      {
-        "en": "8",
-        "as": "৮"
-      },
-      {
-        "en": "1",
-        "as": "১"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "The unit digit of 684 is 4; squaring it gives 4² = 467856, whose unit digit is 6.",
-      "as": "৬৮৪ ৰ একক অংক ৪; ইয়াৰ বৰ্গৰ একক অংক ৬।"
-    }
-  },
-  {
-    "id": "square-cube-roots-103",
-    "q": {
-      "en": "Find the square of 95 using the 'ending in 5' shortcut.",
-      "as": "'৫ ত শেষ হোৱা' চমু পদ্ধতিৰে ৯৫ ৰ বৰ্গ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "9025",
-        "as": "৯০২৫"
-      },
-      {
-        "en": "9125",
-        "as": "৯১২৫"
-      },
-      {
-        "en": "8925",
-        "as": "৮৯২৫"
-      },
-      {
-        "en": "9050",
-        "as": "৯০৫০"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "9 x 10 = 90; append 25, so 95² = 9025.",
-      "as": "৯ x ১০ = ৯০; শেষত ২৫ লগালে ৯৫² = ৯০২৫।"
-    }
-  },
-  {
-    "id": "square-cube-roots-115",
-    "q": {
-      "en": "Simplify the surd √396.",
-      "as": "কৰণী √৩৯৬ সৰল কৰা।"
-    },
-    "options": [
-      {
-        "en": "6√12",
-        "as": "৬√১২"
-      },
-      {
-        "en": "7√11",
-        "as": "৭√১১"
-      },
-      {
-        "en": "6√11",
-        "as": "৬√১১"
-      },
-      {
-        "en": "66√11",
-        "as": "৬৬√১১"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "√396 = √(36 x 11) = 6√11.",
-      "as": "√৩৯৬ = √(৩৬ x ১১) = ৬√১১।"
-    }
-  },
-  {
-    "id": "square-cube-roots-044",
-    "q": {
-      "en": "What is the least number by which 72 must be divided so that the quotient is a perfect square?",
-      "as": "৭২ ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে হৰণ কৰিলে ভাগফল পূৰ্ণবৰ্গ হ'ব?"
-    },
-    "options": [
-      {
-        "en": "3",
-        "as": "৩"
-      },
-      {
-        "en": "4",
-        "as": "৪"
-      },
-      {
-        "en": "2",
-        "as": "২"
-      },
-      {
-        "en": "6",
-        "as": "৬"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "72 = 2^3 x 3^2; dividing by 2 leaves 36 = 2^2 x 3^2 = 6².",
-      "as": "৭২ ক ২ ৰে হৰণ কৰিলে ৩৬ থাকে, যি এটা পূৰ্ণবৰ্গ।"
-    }
-  },
-  {
-    "id": "square-cube-roots-020",
-    "q": {
-      "en": "Find the cube root of 1728.",
-      "as": "১৭২৮ ৰ ঘনমূল নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "13",
-        "as": "১৩"
-      },
-      {
-        "en": "11",
-        "as": "১১"
-      },
-      {
-        "en": "14",
-        "as": "১৪"
-      },
-      {
-        "en": "12",
-        "as": "১২"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "12 x 12 x 12 = 1728, so ∛1728 = 12.",
-      "as": "১২ x ১২ x ১২ = ১৭২৮, সেয়ে ∛১৭২৮ = ১২।"
-    }
-  },
-  {
-    "id": "square-cube-roots-008",
-    "q": {
-      "en": "Find the square root of 0.0196.",
-      "as": "০.০১৯৬ ৰ বৰ্গমূল নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "1.4",
-        "as": "১.৪"
-      },
-      {
-        "en": "0.14",
-        "as": "০.১৪"
-      },
-      {
-        "en": "0.15",
-        "as": "০.১৫"
-      },
-      {
-        "en": "0.014",
-        "as": "০.০১৪"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "0.14 x 0.14 = 0.0196, so the square root is 0.14.",
-      "as": "০.১৪ x ০.১৪ = ০.০১৯৬, সেয়ে বৰ্গমূল ০.১৪।"
-    }
-  },
-  {
-    "id": "square-cube-roots-104",
-    "q": {
-      "en": "Evaluate: 87² - 13².",
-      "as": "মান নিৰ্ণয় কৰা: ৮৭² - ১৩²।"
-    },
-    "options": [
-      {
-        "en": "7738",
-        "as": "৭৭৩৮"
-      },
-      {
-        "en": "7400",
-        "as": "৭৪০০"
-      },
-      {
-        "en": "5476",
-        "as": "৫৪৭৬"
-      },
-      {
-        "en": "10000",
-        "as": "১০০০০"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "a² - b² = (a - b)(a + b) = (74)(100) = 7400.",
-      "as": "a² - b² = (a - b)(a + b) = (৭৪)(১০০) = ৭৪০০।"
-    }
-  },
-  {
-    "id": "square-cube-roots-045",
-    "q": {
-      "en": "What is the least number by which 108 must be divided so that the quotient is a perfect square?",
-      "as": "১০৮ ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে হৰণ কৰিলে ভাগফল পূৰ্ণবৰ্গ হ'ব?"
-    },
-    "options": [
-      {
-        "en": "4",
-        "as": "৪"
-      },
-      {
-        "en": "3",
-        "as": "৩"
-      },
-      {
-        "en": "5",
-        "as": "৫"
-      },
-      {
-        "en": "6",
-        "as": "৬"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "108 = 2^2 x 3^3; dividing by 3 leaves 36 = 2^2 x 3^2 = 6².",
-      "as": "১০৮ ক ৩ ৰে হৰণ কৰিলে ৩৬ থাকে, যি এটা পূৰ্ণবৰ্গ।"
-    }
-  },
-  {
-    "id": "square-cube-roots-021",
-    "q": {
-      "en": "Find the cube root of 3375.",
-      "as": "৩৩৭৫ ৰ ঘনমূল নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "16",
-        "as": "১৬"
-      },
-      {
-        "en": "14",
-        "as": "১৪"
-      },
-      {
-        "en": "15",
-        "as": "১৫"
-      },
-      {
-        "en": "17",
-        "as": "১৭"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "15 x 15 x 15 = 3375, so ∛3375 = 15.",
-      "as": "১৫ x ১৫ x ১৫ = ৩৩৭৫, সেয়ে ∛৩৩৭৫ = ১৫।"
-    }
-  },
-  {
-    "id": "square-cube-roots-009",
-    "q": {
-      "en": "Find the square root of 0.0324.",
-      "as": "০.০৩২৪ ৰ বৰ্গমূল নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "1.8",
-        "as": "১.৮"
-      },
-      {
-        "en": "0.19",
-        "as": "০.১৯"
-      },
-      {
-        "en": "0.018",
-        "as": "০.০১৮"
-      },
-      {
-        "en": "0.18",
-        "as": "০.১৮"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "0.18 x 0.18 = 0.0324, so the square root is 0.18.",
-      "as": "০.১৮ x ০.১৮ = ০.০৩২৪, সেয়ে বৰ্গমূল ০.১৮।"
-    }
-  },
-  {
-    "id": "square-cube-roots-105",
-    "q": {
-      "en": "Evaluate: 64² - 36².",
-      "as": "মান নিৰ্ণয় কৰা: ৬৪² - ৩৬²।"
-    },
-    "options": [
-      {
-        "en": "5392",
-        "as": "৫৩৯২"
-      },
-      {
-        "en": "784",
-        "as": "৭৮৪"
-      },
-      {
-        "en": "10000",
-        "as": "১০০০০"
-      },
-      {
-        "en": "2800",
-        "as": "২৮০০"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "a² - b² = (a - b)(a + b) = (28)(100) = 2800.",
-      "as": "a² - b² = (a - b)(a + b) = (২৮)(১০০) = ২৮০০।"
-    }
-  },
-  {
-    "id": "square-cube-roots-046",
-    "q": {
-      "en": "What is the least number by which 180 must be divided so that the quotient is a perfect square?",
-      "as": "১৮০ ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে হৰণ কৰিলে ভাগফল পূৰ্ণবৰ্গ হ'ব?"
-    },
-    "options": [
-      {
-        "en": "6",
-        "as": "৬"
-      },
-      {
-        "en": "7",
-        "as": "৭"
-      },
-      {
-        "en": "5",
-        "as": "৫"
-      },
-      {
-        "en": "10",
-        "as": "১০"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "180 = 2^2 x 3^2 x 5; dividing by 5 leaves 36 = 2^2 x 3^2 = 6².",
-      "as": "১৮০ ক ৫ ৰে হৰণ কৰিলে ৩৬ থাকে, যি এটা পূৰ্ণবৰ্গ।"
-    }
-  },
-  {
-    "id": "square-cube-roots-022",
-    "q": {
-      "en": "Find the cube root of 5832.",
-      "as": "৫৮৩২ ৰ ঘনমূল নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "19",
-        "as": "১৯"
-      },
-      {
-        "en": "17",
-        "as": "১৭"
-      },
-      {
-        "en": "20",
-        "as": "২০"
-      },
-      {
-        "en": "18",
-        "as": "১৮"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "18 x 18 x 18 = 5832, so ∛5832 = 18.",
-      "as": "১৮ x ১৮ x ১৮ = ৫৮৩২, সেয়ে ∛৫৮৩২ = ১৮।"
-    }
-  },
-  {
-    "id": "square-cube-roots-010",
-    "q": {
-      "en": "Find the square root of 0.0081.",
-      "as": "০.০০৮১ ৰ বৰ্গমূল নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "0.09",
-        "as": "০.০৯"
-      },
-      {
-        "en": "0.9",
-        "as": "০.৯"
-      },
-      {
-        "en": "0.1",
-        "as": "০.১"
-      },
-      {
-        "en": "0.009",
-        "as": "০.০০৯"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "0.09 x 0.09 = 0.0081, so the square root is 0.09.",
-      "as": "০.০৯ x ০.০৯ = ০.০০৮১, সেয়ে বৰ্গমূল ০.০৯।"
-    }
-  },
-  {
-    "id": "square-cube-roots-106",
-    "q": {
-      "en": "Evaluate: 105² - 95².",
-      "as": "মান নিৰ্ণয় কৰা: ১০৫² - ৯৫²।"
-    },
-    "options": [
-      {
-        "en": "2000",
-        "as": "২০০০"
-      },
-      {
-        "en": "20050",
-        "as": "২০০৫০"
-      },
-      {
-        "en": "100",
-        "as": "১০০"
-      },
-      {
-        "en": "40000",
-        "as": "৪০০০০"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "a² - b² = (a - b)(a + b) = (10)(200) = 2000.",
-      "as": "a² - b² = (a - b)(a + b) = (১০)(২০০) = ২০০০।"
-    }
-  },
-  {
-    "id": "square-cube-roots-047",
-    "q": {
-      "en": "What is the least number by which 252 must be divided so that the quotient is a perfect square?",
-      "as": "২৫২ ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে হৰণ কৰিলে ভাগফল পূৰ্ণবৰ্গ হ'ব?"
-    },
-    "options": [
-      {
-        "en": "8",
-        "as": "৮"
-      },
-      {
-        "en": "9",
-        "as": "৯"
-      },
-      {
-        "en": "14",
-        "as": "১৪"
-      },
-      {
-        "en": "7",
-        "as": "৭"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "252 = 2^2 x 3^2 x 7; dividing by 7 leaves 36 = 2^2 x 3^2 = 6².",
-      "as": "২৫২ ক ৭ ৰে হৰণ কৰিলে ৩৬ থাকে, যি এটা পূৰ্ণবৰ্গ।"
-    }
-  },
-  {
-    "id": "square-cube-roots-023",
-    "q": {
-      "en": "Find the cube root of 9261.",
-      "as": "৯২৬১ ৰ ঘনমূল নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "21",
-        "as": "২১"
-      },
-      {
-        "en": "22",
-        "as": "২২"
-      },
-      {
-        "en": "20",
-        "as": "২০"
-      },
-      {
-        "en": "23",
-        "as": "২৩"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "21 x 21 x 21 = 9261, so ∛9261 = 21.",
-      "as": "২১ x ২১ x ২১ = ৯২৬১, সেয়ে ∛৯২৬১ = ২১।"
-    }
-  },
-  {
-    "id": "square-cube-roots-011",
-    "q": {
-      "en": "Find the square root of 0.0009.",
-      "as": "০.০০০৯ ৰ বৰ্গমূল নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "0.3",
-        "as": "০.৩"
-      },
-      {
-        "en": "0.03",
-        "as": "০.০৩"
-      },
-      {
-        "en": "0.04",
-        "as": "০.০৪"
-      },
-      {
-        "en": "0.003",
-        "as": "০.০০৩"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "0.03 x 0.03 = 0.0009, so the square root is 0.03.",
-      "as": "০.০৩ x ০.০৩ = ০.০০০৯, সেয়ে বৰ্গমূল ০.০৩।"
-    }
-  },
-  {
-    "id": "square-cube-roots-107",
-    "q": {
-      "en": "Evaluate: 123² - 77².",
-      "as": "মান নিৰ্ণয় কৰা: ১২৩² - ৭৭²।"
-    },
-    "options": [
-      {
-        "en": "21058",
-        "as": "২১০৫৮"
-      },
-      {
-        "en": "9200",
-        "as": "৯২০০"
-      },
-      {
-        "en": "2116",
-        "as": "২১১৬"
-      },
-      {
-        "en": "40000",
-        "as": "৪০০০০"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "a² - b² = (a - b)(a + b) = (46)(200) = 9200.",
-      "as": "a² - b² = (a - b)(a + b) = (৪৬)(২০০) = ৯২০০।"
-    }
-  },
-  {
-    "id": "square-cube-roots-048",
-    "q": {
-      "en": "What is the least number by which 300 must be divided so that the quotient is a perfect square?",
-      "as": "৩০০ ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে হৰণ কৰিলে ভাগফল পূৰ্ণবৰ্গ হ'ব?"
-    },
-    "options": [
-      {
-        "en": "3",
-        "as": "৩"
-      },
-      {
-        "en": "4",
-        "as": "৪"
-      },
-      {
-        "en": "5",
-        "as": "৫"
-      },
-      {
-        "en": "6",
-        "as": "৬"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "300 = 2^2 x 3 x 5^2; dividing by 3 leaves 100 = 2^2 x 5^2 = 10².",
-      "as": "৩০০ ক ৩ ৰে হৰণ কৰিলে ১০০ থাকে, যি এটা পূৰ্ণবৰ্গ।"
-    }
-  },
-  {
-    "id": "square-cube-roots-024",
-    "q": {
-      "en": "Find the cube root of 13824.",
-      "as": "১৩৮২৪ ৰ ঘনমূল নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "25",
-        "as": "২৫"
-      },
-      {
-        "en": "24",
-        "as": "২৪"
-      },
-      {
-        "en": "23",
-        "as": "২৩"
-      },
-      {
-        "en": "26",
-        "as": "২৬"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "24 x 24 x 24 = 13824, so ∛13824 = 24.",
-      "as": "২৪ x ২৪ x ২৪ = ১৩৮২৪, সেয়ে ∛১৩৮২৪ = ২৪।"
-    }
-  },
-  {
-    "id": "square-cube-roots-012",
-    "q": {
-      "en": "Find the square root of 0.0576.",
-      "as": "০.০৫৭৬ ৰ বৰ্গমূল নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "2.4",
-        "as": "২.৪"
-      },
-      {
-        "en": "0.25",
-        "as": "০.২৫"
-      },
-      {
-        "en": "0.24",
-        "as": "০.২৪"
-      },
-      {
-        "en": "0.024",
-        "as": "০.০২৪"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "0.24 x 0.24 = 0.0576, so the square root is 0.24.",
-      "as": "০.২৪ x ০.২৪ = ০.০৫৭৬, সেয়ে বৰ্গমূল ০.২৪।"
-    }
-  },
-  {
-    "id": "square-cube-roots-108",
-    "q": {
-      "en": "Evaluate: 58² - 42².",
-      "as": "মান নিৰ্ণয় কৰা: ৫৮² - ৪২²।"
-    },
-    "options": [
-      {
-        "en": "5128",
-        "as": "৫১২৮"
-      },
-      {
-        "en": "256",
-        "as": "২৫৬"
-      },
-      {
-        "en": "1600",
-        "as": "১৬০০"
-      },
-      {
-        "en": "10000",
-        "as": "১০০০০"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "a² - b² = (a - b)(a + b) = (16)(100) = 1600.",
-      "as": "a² - b² = (a - b)(a + b) = (১৬)(১০০) = ১৬০০।"
-    }
-  },
-  {
-    "id": "square-cube-roots-049",
-    "q": {
-      "en": "What is the least number by which 396 must be divided so that the quotient is a perfect square?",
-      "as": "৩৯৬ ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে হৰণ কৰিলে ভাগফল পূৰ্ণবৰ্গ হ'ব?"
-    },
-    "options": [
-      {
-        "en": "11",
-        "as": "১১"
-      },
-      {
-        "en": "12",
-        "as": "১২"
-      },
-      {
-        "en": "13",
-        "as": "১৩"
-      },
-      {
-        "en": "22",
-        "as": "২২"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "396 = 2^2 x 3^2 x 11; dividing by 11 leaves 36 = 2^2 x 3^2 = 6².",
-      "as": "৩৯৬ ক ১১ ৰে হৰণ কৰিলে ৩৬ থাকে, যি এটা পূৰ্ণবৰ্গ।"
-    }
-  },
-  {
-    "id": "square-cube-roots-025",
-    "q": {
-      "en": "Find the cube root of 19683.",
-      "as": "১৯৬৮৩ ৰ ঘনমূল নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "28",
-        "as": "২৮"
-      },
-      {
-        "en": "26",
-        "as": "২৬"
-      },
-      {
-        "en": "29",
-        "as": "২৯"
-      },
-      {
-        "en": "27",
-        "as": "২৭"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "27 x 27 x 27 = 19683, so ∛19683 = 27.",
-      "as": "২৭ x ২৭ x ২৭ = ১৯৬৮৩, সেয়ে ∛১৯৬৮৩ = ২৭।"
-    }
-  },
-  {
-    "id": "square-cube-roots-013",
-    "q": {
-      "en": "Find the square root of 0.1225.",
-      "as": "০.১২২৫ ৰ বৰ্গমূল নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "3.5",
-        "as": "৩.৫"
-      },
-      {
-        "en": "0.35",
-        "as": "০.৩৫"
-      },
-      {
-        "en": "0.36",
-        "as": "০.৩৬"
-      },
-      {
-        "en": "0.035",
-        "as": "০.০৩৫"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "0.35 x 0.35 = 0.1225, so the square root is 0.35.",
-      "as": "০.৩৫ x ০.৩৫ = ০.১২২৫, সেয়ে বৰ্গমূল ০.৩৫।"
-    }
-  },
-  {
-    "id": "square-cube-roots-109",
-    "q": {
-      "en": "Evaluate: 91² - 9².",
-      "as": "মান নিৰ্ণয় কৰা: ৯১² - ৯²।"
-    },
-    "options": [
-      {
-        "en": "8362",
-        "as": "৮৩৬২"
-      },
-      {
-        "en": "8200",
-        "as": "৮২০০"
-      },
-      {
-        "en": "6724",
-        "as": "৬৭২৪"
-      },
-      {
-        "en": "10000",
-        "as": "১০০০০"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "a² - b² = (a - b)(a + b) = (82)(100) = 8200.",
-      "as": "a² - b² = (a - b)(a + b) = (৮২)(১০০) = ৮২০০।"
-    }
-  },
-  {
-    "id": "square-cube-roots-062",
-    "q": {
-      "en": "What is the least number by which 24 must be multiplied so that the product is a perfect cube?",
-      "as": "২৪ ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে গুণ কৰিলে গুণফল পূৰ্ণঘন হ'ব?"
-    },
-    "options": [
-      {
-        "en": "10",
-        "as": "১০"
-      },
-      {
-        "en": "11",
-        "as": "১১"
-      },
-      {
-        "en": "9",
-        "as": "৯"
-      },
-      {
-        "en": "18",
-        "as": "১৮"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "24 = 2^3 x 3; multiplying by 9 makes every exponent a multiple of 3: 216 = 2^3 x 3^3 = 6³.",
-      "as": "৯ ৰে গুণ কৰিলে ২১৬ ৰ প্ৰতিটো মৌলিক ঘাত ৩ ৰ গুণিতক হয়, সেয়ে ২১৬ এটা পূৰ্ণঘন।"
-    }
-  },
-  {
-    "id": "square-cube-roots-026",
-    "q": {
-      "en": "Find the cube root of 0.027.",
-      "as": "০.০২৭ ৰ ঘনমূল নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "0.3",
-        "as": "০.৩"
-      },
-      {
-        "en": "0.03",
-        "as": "০.০৩"
-      },
-      {
-        "en": "0.4",
-        "as": "০.৪"
-      },
-      {
-        "en": "3",
-        "as": "৩"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "0.3 x 0.3 x 0.3 = 0.027, so the cube root is 0.3.",
-      "as": "০.৩ ৰ ঘন = ০.০২৭, সেয়ে ঘনমূল ০.৩।"
-    }
-  },
-  {
-    "id": "square-cube-roots-002",
-    "q": {
-      "en": "Find the square root of 1444.",
-      "as": "১৪৪৪ ৰ বৰ্গমূল নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "39",
-        "as": "৩৯"
-      },
-      {
-        "en": "38",
-        "as": "৩৮"
-      },
-      {
-        "en": "37",
-        "as": "৩৭"
-      },
-      {
-        "en": "40",
-        "as": "৪০"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "38 x 38 = 1444, so √1444 = 38.",
-      "as": "৩৮ x ৩৮ = ১৪৪৪, সেয়ে √১৪৪৪ = ৩৮।"
-    }
-  },
-  {
-    "id": "square-cube-roots-063",
-    "q": {
-      "en": "What is the least number by which 40 must be multiplied so that the product is a perfect cube?",
-      "as": "৪০ ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে গুণ কৰিলে গুণফল পূৰ্ণঘন হ'ব?"
-    },
-    "options": [
-      {
-        "en": "26",
-        "as": "২৬"
-      },
-      {
-        "en": "27",
-        "as": "২৭"
-      },
-      {
-        "en": "50",
-        "as": "৫০"
-      },
-      {
-        "en": "25",
-        "as": "২৫"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "40 = 2^3 x 5; multiplying by 25 makes every exponent a multiple of 3: 1000 = 2^3 x 5^3 = 10³.",
-      "as": "২৫ ৰে গুণ কৰিলে ১০০০ ৰ প্ৰতিটো মৌলিক ঘাত ৩ ৰ গুণিতক হয়, সেয়ে ১০০০ এটা পূৰ্ণঘন।"
-    }
-  },
-  {
-    "id": "square-cube-roots-027",
-    "q": {
-      "en": "Find the cube root of 0.064.",
-      "as": "০.০৬৪ ৰ ঘনমূল নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "0.04",
-        "as": "০.০৪"
-      },
-      {
-        "en": "0.4",
-        "as": "০.৪"
-      },
-      {
-        "en": "0.5",
-        "as": "০.৫"
-      },
-      {
-        "en": "4",
-        "as": "৪"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "0.4 x 0.4 x 0.4 = 0.064, so the cube root is 0.4.",
-      "as": "০.৪ ৰ ঘন = ০.০৬৪, সেয়ে ঘনমূল ০.৪।"
-    }
-  },
-  {
-    "id": "square-cube-roots-003",
-    "q": {
-      "en": "Find the square root of 2209.",
-      "as": "২২০৯ ৰ বৰ্গমূল নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "48",
-        "as": "৪৮"
-      },
-      {
-        "en": "46",
-        "as": "৪৬"
-      },
-      {
-        "en": "47",
-        "as": "৪৭"
-      },
-      {
-        "en": "49",
-        "as": "৪৯"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "47 x 47 = 2209, so √2209 = 47.",
-      "as": "৪৭ x ৪৭ = ২২০৯, সেয়ে √২২০৯ = ৪৭।"
-    }
-  },
-  {
-    "id": "square-cube-roots-064",
-    "q": {
-      "en": "What is the least number by which 54 must be multiplied so that the product is a perfect cube?",
-      "as": "৫৪ ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে গুণ কৰিলে গুণফল পূৰ্ণঘন হ'ব?"
-    },
-    "options": [
-      {
-        "en": "4",
-        "as": "৪"
-      },
-      {
-        "en": "5",
-        "as": "৫"
-      },
-      {
-        "en": "6",
-        "as": "৬"
-      },
-      {
-        "en": "8",
-        "as": "৮"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "54 = 2 x 3^3; multiplying by 4 makes every exponent a multiple of 3: 216 = 2^3 x 3^3 = 6³.",
-      "as": "৪ ৰে গুণ কৰিলে ২১৬ ৰ প্ৰতিটো মৌলিক ঘাত ৩ ৰ গুণিতক হয়, সেয়ে ২১৬ এটা পূৰ্ণঘন।"
-    }
-  },
-  {
-    "id": "square-cube-roots-028",
-    "q": {
-      "en": "Find the cube root of 0.125.",
-      "as": "০.১২৫ ৰ ঘনমূল নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "0.05",
-        "as": "০.০৫"
-      },
-      {
-        "en": "0.6",
-        "as": "০.৬"
-      },
-      {
-        "en": "0.5",
-        "as": "০.৫"
-      },
-      {
-        "en": "5",
-        "as": "৫"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "0.5 x 0.5 x 0.5 = 0.125, so the cube root is 0.5.",
-      "as": "০.৫ ৰ ঘন = ০.১২৫, সেয়ে ঘনমূল ০.৫।"
-    }
-  },
-  {
-    "id": "square-cube-roots-004",
-    "q": {
-      "en": "Find the square root of 3136.",
-      "as": "৩১৩৬ ৰ বৰ্গমূল নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "57",
-        "as": "৫৭"
-      },
       {
         "en": "55",
         "as": "৫৫"
@@ -2961,16 +1877,1857 @@
       {
         "en": "56",
         "as": "৫৬"
+      },
+      {
+        "en": "57",
+        "as": "৫৭"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Pairing equal prime factors gives √3136 = 56. Correct answer: 56.",
+      "as": "সমান মৌলিক উৎপাদক যোৰ কৰিলে √৩১৩৬ = ৫৬। শুদ্ধ উত্তৰ: ৫৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "sqrt_prime"
+    ],
+    "_kind": "sqrt_prime",
+    "_args": [
+      3136
+    ],
+    "id": "square-cube-roots-007"
+  },
+  {
+    "q": {
+      "en": "Find 18^3.",
+      "as": "১৮^৩ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "5508",
+        "as": "৫৫০৮"
+      },
+      {
+        "en": "5850",
+        "as": "৫৮৫০"
+      },
+      {
+        "en": "5832",
+        "as": "৫৮৩২"
+      },
+      {
+        "en": "6156",
+        "as": "৬১৫৬"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "18^3 = 18 x 18 x 18 = 5832. Correct answer: 5832.",
+      "as": "১৮^৩ = ১৮ x ১৮ x ১৮ = ৫৮৩২। শুদ্ধ উত্তৰ: ৫৮৩২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "cube_near"
+    ],
+    "_kind": "cube_near",
+    "_args": [
+      18
+    ],
+    "id": "square-cube-roots-103"
+  },
+  {
+    "q": {
+      "en": "What is the least number by which 252 must be multiplied so that the product is a perfect square?",
+      "as": "২৫২ ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে গুণ কৰিলে গুণফল পূৰ্ণবৰ্গ হ'ব?"
+    },
+    "options": [
+      {
+        "en": "14",
+        "as": "১৪"
+      },
+      {
+        "en": "7",
+        "as": "৭"
+      },
+      {
+        "en": "8",
+        "as": "৮"
+      },
+      {
+        "en": "6",
+        "as": "৬"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Multiply by 7 to make every prime exponent even. Correct answer: 7.",
+      "as": "প্ৰতিটো মৌলিক উৎপাদকৰ ঘাত যুগ্ম কৰিবলৈ ৭ ৰে গুণ কৰিব লাগে। শুদ্ধ উত্তৰ: ৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "mult_square"
+    ],
+    "_kind": "mult_square",
+    "_args": [
+      252
+    ],
+    "id": "square-cube-roots-052"
+  },
+  {
+    "q": {
+      "en": "Find the least number to be added to 4500 so that the sum is a perfect square.",
+      "as": "৪৫০০ ৰ লগত আটাইতকৈ সৰু কোনটো সংখ্যা যোগ কৰিলে যোগফল পূৰ্ণবৰ্গ হ'ব?"
+    },
+    "options": [
+      {
+        "en": "126",
+        "as": "১২৬"
+      },
+      {
+        "en": "124",
+        "as": "১২৪"
+      },
+      {
+        "en": "125",
+        "as": "১২৫"
+      },
+      {
+        "en": "123",
+        "as": "১২৩"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The next square is 68^2 = 4624; add 124. Correct answer: 124.",
+      "as": "পৰৱৰ্তী পূৰ্ণবৰ্গ ৬৮^২ = ৪৬২৪; ১২৪ যোগ কৰিব লাগে। শুদ্ধ উত্তৰ: ১২৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "add_square"
+    ],
+    "_kind": "add_square",
+    "_args": [
+      4500
+    ],
+    "id": "square-cube-roots-060"
+  },
+  {
+    "q": {
+      "en": "Find the cube root of 4.913 (correct to two decimal places).",
+      "as": "৪.৯১৩ ৰ ঘনমূল নিৰ্ণয় কৰা (দুই দশমিক স্থানলৈ শুদ্ধ)।"
+    },
+    "options": [
+      {
+        "en": "3.4",
+        "as": "৩.৪"
+      },
+      {
+        "en": "1.7",
+        "as": "১.৭"
+      },
+      {
+        "en": "1.8",
+        "as": "১.৮"
+      },
+      {
+        "en": "1.6",
+        "as": "১.৬"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "∛4.913 ≈ 1.7. Correct answer: 1.7.",
+      "as": "∛৪.৯১৩ ≈ ১.৭। শুদ্ধ উত্তৰ: ১.৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cube_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "cbrt_dec"
+    ],
+    "_kind": "cbrt_dec",
+    "_args": [
+      4.913
+    ],
+    "id": "square-cube-roots-028"
+  },
+  {
+    "q": {
+      "en": "Simplify: √(146 + 2√3025).",
+      "as": "সৰল কৰা: √(১৪৬ + ২√৩০২৫)।"
+    },
+    "options": [
+      {
+        "en": "3025",
+        "as": "৩০২৫"
+      },
+      {
+        "en": "16",
+        "as": "১৬"
+      },
+      {
+        "en": "-6",
+        "as": "-৬"
+      },
+      {
+        "en": "146",
+        "as": "১৪৬"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The expression is (√25 + √121)^2, so the root is 16. Correct answer: 16.",
+      "as": "প্ৰকাশটো (√২৫ + √১২১)^২, সেয়ে মূল ১৬। শুদ্ধ উত্তৰ: ১৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "sqrt_identity"
+    ],
+    "_kind": "sqrt_identity",
+    "_args": [
+      25,
+      121
+    ],
+    "id": "square-cube-roots-116"
+  },
+  {
+    "q": {
+      "en": "Find the square root of the fraction 225/256.",
+      "as": "২২৫/২৫৬ ভগ্নাংশৰ বৰ্গমূল নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "15/8",
+        "as": "১৫/৮"
+      },
+      {
+        "en": "15/16",
+        "as": "১৫/১৬"
+      },
+      {
+        "en": "31/16",
+        "as": "৩১/১৬"
+      },
+      {
+        "en": "-1/16",
+        "as": "-১/১৬"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "√225/√256 = 15/16 = 15/16. Correct answer: 15/16.",
+      "as": "√২২৫/√২৫৬ = ১৫/১৬ = ১৫/১৬। শুদ্ধ উত্তৰ: ১৫/১৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "sqrt_frac"
+    ],
+    "_kind": "sqrt_frac",
+    "_args": [
+      225,
+      256
+    ],
+    "id": "square-cube-roots-012"
+  },
+  {
+    "q": {
+      "en": "Evaluate: √392 / √8.",
+      "as": "মান নিৰ্ণয় কৰা: √৩৯২ / √৮।"
+    },
+    "options": [
+      {
+        "en": "√3136",
+        "as": "√৩১৩৬"
+      },
+      {
+        "en": "7",
+        "as": "৭"
+      },
+      {
+        "en": "√384",
+        "as": "√৩৮৪"
+      },
+      {
+        "en": "49",
+        "as": "৪৯"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "√392 / √8 = √49. Correct answer: 7.",
+      "as": "√৩৯২ / √৮ = √৪৯। শুদ্ধ উত্তৰ: ৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "div_rad"
+    ],
+    "_kind": "div_rad",
+    "_args": [
+      392,
+      8
+    ],
+    "id": "square-cube-roots-040"
+  },
+  {
+    "q": {
+      "en": "Combine the like surds: 6√7 + 9√7.",
+      "as": "সদৃশ কৰণী একত্ৰিত কৰা: ৬√৭ + ৯√৭।"
+    },
+    "options": [
+      {
+        "en": "16√7",
+        "as": "১৬√৭"
+      },
+      {
+        "en": "15√7",
+        "as": "১৫√৭"
+      },
+      {
+        "en": "54√7",
+        "as": "৫৪√৭"
+      },
+      {
+        "en": "15√14",
+        "as": "১৫√১৪"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Add the coefficients: (6+9)√7 = 15√7. Correct answer: 15√7.",
+      "as": "সহগ যোগ কৰা: (৬+৯)√৭ = ১৫√৭। শুদ্ধ উত্তৰ: ১৫√৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "add_like_rad"
+    ],
+    "_kind": "add_like_rad",
+    "_args": [
+      6,
+      9,
+      7
+    ],
+    "id": "square-cube-roots-044"
+  },
+  {
+    "q": {
+      "en": "How many digits are there in the square root of 1234321?",
+      "as": "১২৩৪৩২১ ৰ বৰ্গমূলত কিমান অংক আছে?"
+    },
+    "options": [
+      {
+        "en": "6",
+        "as": "৬"
+      },
+      {
+        "en": "4",
+        "as": "৪"
+      },
+      {
+        "en": "5",
+        "as": "৫"
+      },
+      {
+        "en": "3",
+        "as": "৩"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "√1234321 = 1111, which has 4 digits. Correct answer: 4.",
+      "as": "√১২৩৪৩২১ = ১১১১, য'ত ৪ অংক আছে। শুদ্ধ উত্তৰ: ৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "digits_sqrt"
+    ],
+    "_kind": "digits_sqrt",
+    "_args": [
+      1234321
+    ],
+    "id": "square-cube-roots-092"
+  },
+  {
+    "q": {
+      "en": "Find 85^2 using the ending-in-5 shortcut.",
+      "as": "৫ ত শেষ হোৱা চুটি নিয়মেৰে ৮৫^২ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "7325",
+        "as": "৭৩২৫"
+      },
+      {
+        "en": "7225",
+        "as": "৭২২৫"
+      },
+      {
+        "en": "7235",
+        "as": "৭২৩৫"
+      },
+      {
+        "en": "7215",
+        "as": "৭২১৫"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "85^2 = 8 x 9 followed by 25 = 7225. Correct answer: 7225.",
+      "as": "৮৫^২ = ৮ x ৯ ৰ পিছত ২৫ = ৭২২৫। শুদ্ধ উত্তৰ: ৭২২৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "square5"
+    ],
+    "_kind": "square5",
+    "_args": [
+      85
+    ],
+    "id": "square-cube-roots-096"
+  },
+  {
+    "q": {
+      "en": "Compare √21 and √19. Which relation is correct?",
+      "as": "√২১ আৰু √১৯ তুলনা কৰা। কোনটো সম্পৰ্ক শুদ্ধ?"
+    },
+    "options": [
+      {
+        "en": "Cannot be determined",
+        "as": "Cannot be determined"
+      },
+      {
+        "en": ">",
+        "as": ">"
+      },
+      {
+        "en": "<",
+        "as": "<"
+      },
+      {
+        "en": "=",
+        "as": "="
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Since 21 > 19, √21 > √19. Correct answer: >.",
+      "as": "২১ > ১৯ হোৱাৰ বাবে √২১ > √১৯। শুদ্ধ উত্তৰ: >।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "compare_sqrt"
+    ],
+    "_kind": "compare_sqrt",
+    "_args": [
+      21,
+      19
+    ],
+    "id": "square-cube-roots-108"
+  },
+  {
+    "q": {
+      "en": "The side of a square is 21 m. Find its area.",
+      "as": "এটা বৰ্গৰ বাহু ২১ মি। তাৰ কালি নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "84 sq m",
+        "as": "৮৪ sq m"
+      },
+      {
+        "en": "441 sq m",
+        "as": "৪৪১ sq m"
+      },
+      {
+        "en": "462 sq m",
+        "as": "৪৬২ sq m"
+      },
+      {
+        "en": "420 sq m",
+        "as": "৪২০ sq m"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Area = side^2 = 21^2 = 441 sq m. Correct answer: 441 sq m.",
+      "as": "কালি = বাহু^২ = ২১^২ = ৪৪১ বৰ্গ মি। শুদ্ধ উত্তৰ: ৪৪১ sq m।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "area_square"
+    ],
+    "_kind": "area_square",
+    "_args": [
+      21
+    ],
+    "id": "square-cube-roots-120"
+  },
+  {
+    "q": {
+      "en": "Evaluate: √45 x √20.",
+      "as": "মান নিৰ্ণয় কৰা: √৪৫ x √২০।"
+    },
+    "options": [
+      {
+        "en": "45√20",
+        "as": "৪৫√২০"
+      },
+      {
+        "en": "30",
+        "as": "৩০"
+      },
+      {
+        "en": "900",
+        "as": "৯০০"
+      },
+      {
+        "en": "√65",
+        "as": "√৬৫"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "√45 x √20 = √900. Correct answer: 30.",
+      "as": "√৪৫ x √২০ = √৯০০। শুদ্ধ উত্তৰ: ৩০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "mul_rad"
+    ],
+    "_kind": "mul_rad",
+    "_args": [
+      45,
+      20
+    ],
+    "id": "square-cube-roots-036"
+  },
+  {
+    "q": {
+      "en": "What is the unit digit of the square of 489?",
+      "as": "৪৮৯ ৰ বৰ্গৰ একক অংক কিমান?"
+    },
+    "options": [
+      {
+        "en": "4",
+        "as": "৪"
+      },
+      {
+        "en": "1",
+        "as": "১"
+      },
+      {
+        "en": "2",
+        "as": "২"
+      },
+      {
+        "en": "3",
+        "as": "৩"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The unit digit of 489 is 9; its square ends in 1. Correct answer: 1.",
+      "as": "৪৮৯ ৰ একক অংক ৯; তাৰ বৰ্গই ১ ত শেষ হয়। শুদ্ধ উত্তৰ: ১।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "unit_square"
+    ],
+    "_kind": "unit_square",
+    "_args": [
+      489
+    ],
+    "id": "square-cube-roots-084"
+  },
+  {
+    "q": {
+      "en": "Write √252 in its simplest radical form.",
+      "as": "√২৫২ ক সৰলতম কৰণী ৰূপত লিখা।"
+    },
+    "options": [
+      {
+        "en": "6√14",
+        "as": "৬√১৪"
+      },
+      {
+        "en": "6√7",
+        "as": "৬√৭"
+      },
+      {
+        "en": "√252",
+        "as": "√২৫২"
+      },
+      {
+        "en": "7√7",
+        "as": "৭√৭"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "√252 = 6√7. Correct answer: 6√7.",
+      "as": "√২৫২ = ৬√৭। শুদ্ধ উত্তৰ: ৬√৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "simplify_rad"
+    ],
+    "_kind": "simplify_rad",
+    "_args": [
+      252
+    ],
+    "id": "square-cube-roots-032"
+  },
+  {
+    "q": {
+      "en": "Find √4624 by prime factorisation.",
+      "as": "মৌলিক উৎপাদক বিশ্লেষণেৰে √৪৬২৪ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "70",
+        "as": "৭০"
+      },
+      {
+        "en": "68",
+        "as": "৬৮"
+      },
+      {
+        "en": "69",
+        "as": "৬৯"
+      },
+      {
+        "en": "67",
+        "as": "৬৭"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Pairing equal prime factors gives √4624 = 68. Correct answer: 68.",
+      "as": "সমান মৌলিক উৎপাদক যোৰ কৰিলে √৪৬২৪ = ৬৮। শুদ্ধ উত্তৰ: ৬৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "sqrt_prime"
+    ],
+    "_kind": "sqrt_prime",
+    "_args": [
+      4624
+    ],
+    "id": "square-cube-roots-008"
+  },
+  {
+    "q": {
+      "en": "Find 21^3.",
+      "as": "২১^৩ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "9282",
+        "as": "৯২৮২"
+      },
+      {
+        "en": "9261",
+        "as": "৯২৬১"
+      },
+      {
+        "en": "9702",
+        "as": "৯৭০২"
+      },
+      {
+        "en": "8820",
+        "as": "৮৮২০"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "21^3 = 21 x 21 x 21 = 9261. Correct answer: 9261.",
+      "as": "২১^৩ = ২১ x ২১ x ২১ = ৯২৬১। শুদ্ধ উত্তৰ: ৯২৬১।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "cube_near"
+    ],
+    "_kind": "cube_near",
+    "_args": [
+      21
+    ],
+    "id": "square-cube-roots-104"
+  },
+  {
+    "q": {
+      "en": "What is the least number by which 72 must be divided so that the quotient is a perfect square?",
+      "as": "৭২ ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে ভাগ কৰিলে ভাগফল পূৰ্ণবৰ্গ হ'ব?"
+    },
+    "options": [
+      {
+        "en": "2",
+        "as": "২"
+      },
+      {
+        "en": "3",
+        "as": "৩"
+      },
+      {
+        "en": "1",
+        "as": "১"
+      },
+      {
+        "en": "4",
+        "as": "৪"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Divide by 2 to remove the unpaired prime factors. Correct answer: 2.",
+      "as": "অযুগ্ম মৌলিক উৎপাদক আঁতৰাবলৈ ২ ৰে ভাগ কৰিব লাগে। শুদ্ধ উত্তৰ: ২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "div_square"
+    ],
+    "_kind": "div_square",
+    "_args": [
+      72
+    ],
+    "id": "square-cube-roots-053"
+  },
+  {
+    "q": {
+      "en": "Find the least number to be subtracted from 1500 so that the result is a perfect square.",
+      "as": "১৫০০ ৰ পৰা আটাইতকৈ সৰু কোনটো সংখ্যা বিয়োগ কৰিলে ফলাফল পূৰ্ণবৰ্গ হ'ব?"
+    },
+    "options": [
+      {
+        "en": "56",
+        "as": "৫৬"
+      },
+      {
+        "en": "57",
+        "as": "৫৭"
+      },
+      {
+        "en": "55",
+        "as": "৫৫"
+      },
+      {
+        "en": "58",
+        "as": "৫৮"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The largest square below 1500 is 38^2 = 1444; subtract 56. Correct answer: 56.",
+      "as": "১৫০০ তকৈ সৰু সৰ্বাধিক পূৰ্ণবৰ্গ ৩৮^২ = ১৪৪৪; ৫৬ বিয়োগ কৰিব লাগে। শুদ্ধ উত্তৰ: ৫৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "sub_square"
+    ],
+    "_kind": "sub_square",
+    "_args": [
+      1500
+    ],
+    "id": "square-cube-roots-061"
+  },
+  {
+    "q": {
+      "en": "Find the cube root of the fraction 8/27.",
+      "as": "৮/২৭ ভগ্নাংশৰ ঘনমূল নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "2/3",
+        "as": "২/৩"
+      },
+      {
+        "en": "5/3",
+        "as": "৫/৩"
+      },
+      {
+        "en": "-1/3",
+        "as": "-১/৩"
+      },
+      {
+        "en": "4/3",
+        "as": "৪/৩"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "∛8/∛27 = 2/3 = 2/3. Correct answer: 2/3.",
+      "as": "∛৮/∛২৭ = ২/৩ = ২/৩। শুদ্ধ উত্তৰ: ২/৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cube_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "cbrt_frac"
+    ],
+    "_kind": "cbrt_frac",
+    "_args": [
+      8,
+      27
+    ],
+    "id": "square-cube-roots-021"
+  },
+  {
+    "q": {
+      "en": "Find the square root of 13 + 2√36.",
+      "as": "১৩ + ২√৩৬ ৰ বৰ্গমূল নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "5",
+        "as": "৫"
+      },
+      {
+        "en": "1",
+        "as": "১"
+      },
+      {
+        "en": "6",
+        "as": "৬"
+      },
+      {
+        "en": "4",
+        "as": "৪"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The expression is (√9 + √4)^2 = (3+2)^2, so the root is 5. Correct answer: 5.",
+      "as": "প্ৰকাশটো (√৯ + √৪)^২, সেয়ে মূল ৫। শুদ্ধ উত্তৰ: ৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "nested_sqrt"
+    ],
+    "_kind": "nested_sqrt",
+    "_args": [
+      9,
+      4
+    ],
+    "id": "square-cube-roots-109"
+  },
+  {
+    "q": {
+      "en": "Combine the like surds: 9√3 - 4√3.",
+      "as": "সদৃশ কৰণী একত্ৰিত কৰা: ৯√৩ - ৪√৩।"
+    },
+    "options": [
+      {
+        "en": "5√3",
+        "as": "৫√৩"
+      },
+      {
+        "en": "13√3",
+        "as": "১৩√৩"
+      },
+      {
+        "en": "5√6",
+        "as": "৫√৬"
+      },
+      {
+        "en": "6√3",
+        "as": "৬√৩"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Subtract the coefficients: (9-4)√3 = 5√3. Correct answer: 5√3.",
+      "as": "সহগ বিয়োগ কৰা: (৯-৪)√৩ = ৫√৩। শুদ্ধ উত্তৰ: ৫√৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "sub_like_rad"
+    ],
+    "_kind": "sub_like_rad",
+    "_args": [
+      9,
+      4,
+      3
+    ],
+    "id": "square-cube-roots-045"
+  },
+  {
+    "q": {
+      "en": "Find 98^2 using the base 100.",
+      "as": "১০০ ভিত্তি ব্যৱহাৰ কৰি ৯৮^২ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "9604",
+        "as": "৯৬০৪"
+      },
+      {
+        "en": "9704",
+        "as": "৯৭০৪"
+      },
+      {
+        "en": "9504",
+        "as": "৯৫০৪"
+      },
+      {
+        "en": "9804",
+        "as": "৯৮০৪"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "98 = 100 - 2; apply the identity to get 9604. Correct answer: 9604.",
+      "as": "৯৮ = ১০০ - ২; অভেদ প্ৰয়োগ কৰিলে ৯৬০৪ পোৱা যায়। শুদ্ধ উত্তৰ: ৯৬০৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "square_near"
+    ],
+    "_kind": "square_near",
+    "_args": [
+      98,
+      100
+    ],
+    "id": "square-cube-roots-097"
+  },
+  {
+    "q": {
+      "en": "What is the unit digit of the cube of 123?",
+      "as": "১২৩ ৰ ঘনৰ একক অংক কিমান?"
+    },
+    "options": [
+      {
+        "en": "7",
+        "as": "৭"
+      },
+      {
+        "en": "8",
+        "as": "৮"
+      },
+      {
+        "en": "9",
+        "as": "৯"
+      },
+      {
+        "en": "0",
+        "as": "০"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The unit digit of 123 is 3; its cube ends in 7. Correct answer: 7.",
+      "as": "১২৩ ৰ একক অংক ৩; তাৰ ঘনই ৭ ত শেষ হয়। শুদ্ধ উত্তৰ: ৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "unit_cube"
+    ],
+    "_kind": "unit_cube",
+    "_args": [
+      123
+    ],
+    "id": "square-cube-roots-085"
+  },
+  {
+    "q": {
+      "en": "What is the least number by which 108 must be divided so that the quotient is a perfect square?",
+      "as": "১০৮ ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে ভাগ কৰিলে ভাগফল পূৰ্ণবৰ্গ হ'ব?"
+    },
+    "options": [
+      {
+        "en": "4",
+        "as": "৪"
+      },
+      {
+        "en": "2",
+        "as": "২"
+      },
+      {
+        "en": "6",
+        "as": "৬"
+      },
+      {
+        "en": "3",
+        "as": "৩"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "56 x 56 = 3136, so √3136 = 56.",
-      "as": "৫৬ x ৫৬ = ৩১৩৬, সেয়ে √৩১৩৬ = ৫৬।"
-    }
+      "en": "Divide by 3 to remove the unpaired prime factors. Correct answer: 3.",
+      "as": "অযুগ্ম মৌলিক উৎপাদক আঁতৰাবলৈ ৩ ৰে ভাগ কৰিব লাগে। শুদ্ধ উত্তৰ: ৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "div_square"
+    ],
+    "_kind": "div_square",
+    "_args": [
+      108
+    ],
+    "id": "square-cube-roots-054"
   },
   {
-    "id": "square-cube-roots-065",
+    "q": {
+      "en": "Find the least number to be subtracted from 2100 so that the result is a perfect square.",
+      "as": "২১০০ ৰ পৰা আটাইতকৈ সৰু কোনটো সংখ্যা বিয়োগ কৰিলে ফলাফল পূৰ্ণবৰ্গ হ'ব?"
+    },
+    "options": [
+      {
+        "en": "76",
+        "as": "৭৬"
+      },
+      {
+        "en": "74",
+        "as": "৭৪"
+      },
+      {
+        "en": "77",
+        "as": "৭৭"
+      },
+      {
+        "en": "75",
+        "as": "৭৫"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The largest square below 2100 is 45^2 = 2025; subtract 75. Correct answer: 75.",
+      "as": "২১০০ তকৈ সৰু সৰ্বাধিক পূৰ্ণবৰ্গ ৪৫^২ = ২০২৫; ৭৫ বিয়োগ কৰিব লাগে। শুদ্ধ উত্তৰ: ৭৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "sub_square"
+    ],
+    "_kind": "sub_square",
+    "_args": [
+      2100
+    ],
+    "id": "square-cube-roots-062"
+  },
+  {
+    "q": {
+      "en": "Find the cube root of the fraction 64/125.",
+      "as": "৬৪/১২৫ ভগ্নাংশৰ ঘনমূল নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "9/5",
+        "as": "৯/৫"
+      },
+      {
+        "en": "-1/5",
+        "as": "-১/৫"
+      },
+      {
+        "en": "8/5",
+        "as": "৮/৫"
+      },
+      {
+        "en": "4/5",
+        "as": "৪/৫"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "∛64/∛125 = 4/5 = 4/5. Correct answer: 4/5.",
+      "as": "∛৬৪/∛১২৫ = ৪/৫ = ৪/৫। শুদ্ধ উত্তৰ: ৪/৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cube_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "cbrt_frac"
+    ],
+    "_kind": "cbrt_frac",
+    "_args": [
+      64,
+      125
+    ],
+    "id": "square-cube-roots-022"
+  },
+  {
+    "q": {
+      "en": "Find the square root of 25 + 2√144.",
+      "as": "২৫ + ২√১৪৪ ৰ বৰ্গমূল নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "1",
+        "as": "১"
+      },
+      {
+        "en": "8",
+        "as": "৮"
+      },
+      {
+        "en": "12",
+        "as": "১২"
+      },
+      {
+        "en": "7",
+        "as": "৭"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The expression is (√16 + √9)^2 = (4+3)^2, so the root is 7. Correct answer: 7.",
+      "as": "প্ৰকাশটো (√১৬ + √৯)^২, সেয়ে মূল ৭। শুদ্ধ উত্তৰ: ৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "nested_sqrt"
+    ],
+    "_kind": "nested_sqrt",
+    "_args": [
+      16,
+      9
+    ],
+    "id": "square-cube-roots-110"
+  },
+  {
+    "q": {
+      "en": "Combine the like surds: 11√2 - 5√2.",
+      "as": "সদৃশ কৰণী একত্ৰিত কৰা: ১১√২ - ৫√২।"
+    },
+    "options": [
+      {
+        "en": "16√2",
+        "as": "১৬√২"
+      },
+      {
+        "en": "6√4",
+        "as": "৬√৪"
+      },
+      {
+        "en": "7√2",
+        "as": "৭√২"
+      },
+      {
+        "en": "6√2",
+        "as": "৬√২"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Subtract the coefficients: (11-5)√2 = 6√2. Correct answer: 6√2.",
+      "as": "সহগ বিয়োগ কৰা: (১১-৫)√২ = ৬√২। শুদ্ধ উত্তৰ: ৬√২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "sub_like_rad"
+    ],
+    "_kind": "sub_like_rad",
+    "_args": [
+      11,
+      5,
+      2
+    ],
+    "id": "square-cube-roots-046"
+  },
+  {
+    "q": {
+      "en": "Find 102^2 using the base 100.",
+      "as": "১০০ ভিত্তি ব্যৱহাৰ কৰি ১০২^২ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "10504",
+        "as": "১০৫০৪"
+      },
+      {
+        "en": "10304",
+        "as": "১০৩০৪"
+      },
+      {
+        "en": "10604",
+        "as": "১০৬০৪"
+      },
+      {
+        "en": "10404",
+        "as": "১০৪০৪"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "102 = 100 + 2; apply the identity to get 10404. Correct answer: 10404.",
+      "as": "১০২ = ১০০ + ২; অভেদ প্ৰয়োগ কৰিলে ১০৪০৪ পোৱা যায়। শুদ্ধ উত্তৰ: ১০৪০৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "square_near"
+    ],
+    "_kind": "square_near",
+    "_args": [
+      102,
+      100
+    ],
+    "id": "square-cube-roots-098"
+  },
+  {
+    "q": {
+      "en": "What is the unit digit of the cube of 247?",
+      "as": "২৪৭ ৰ ঘনৰ একক অংক কিমান?"
+    },
+    "options": [
+      {
+        "en": "4",
+        "as": "৪"
+      },
+      {
+        "en": "5",
+        "as": "৫"
+      },
+      {
+        "en": "6",
+        "as": "৬"
+      },
+      {
+        "en": "3",
+        "as": "৩"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The unit digit of 247 is 7; its cube ends in 3. Correct answer: 3.",
+      "as": "২৪৭ ৰ একক অংক ৭; তাৰ ঘনই ৩ ত শেষ হয়। শুদ্ধ উত্তৰ: ৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "unit_cube"
+    ],
+    "_kind": "unit_cube",
+    "_args": [
+      247
+    ],
+    "id": "square-cube-roots-086"
+  },
+  {
+    "q": {
+      "en": "What is the least number by which 180 must be divided so that the quotient is a perfect square?",
+      "as": "১৮০ ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে ভাগ কৰিলে ভাগফল পূৰ্ণবৰ্গ হ'ব?"
+    },
+    "options": [
+      {
+        "en": "4",
+        "as": "৪"
+      },
+      {
+        "en": "10",
+        "as": "১০"
+      },
+      {
+        "en": "5",
+        "as": "৫"
+      },
+      {
+        "en": "6",
+        "as": "৬"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Divide by 5 to remove the unpaired prime factors. Correct answer: 5.",
+      "as": "অযুগ্ম মৌলিক উৎপাদক আঁতৰাবলৈ ৫ ৰে ভাগ কৰিব লাগে। শুদ্ধ উত্তৰ: ৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "div_square"
+    ],
+    "_kind": "div_square",
+    "_args": [
+      180
+    ],
+    "id": "square-cube-roots-055"
+  },
+  {
+    "q": {
+      "en": "Find the least number to be subtracted from 3200 so that the result is a perfect square.",
+      "as": "৩২০০ ৰ পৰা আটাইতকৈ সৰু কোনটো সংখ্যা বিয়োগ কৰিলে ফলাফল পূৰ্ণবৰ্গ হ'ব?"
+    },
+    "options": [
+      {
+        "en": "63",
+        "as": "৬৩"
+      },
+      {
+        "en": "66",
+        "as": "৬৬"
+      },
+      {
+        "en": "64",
+        "as": "৬৪"
+      },
+      {
+        "en": "65",
+        "as": "৬৫"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The largest square below 3200 is 56^2 = 3136; subtract 64. Correct answer: 64.",
+      "as": "৩২০০ তকৈ সৰু সৰ্বাধিক পূৰ্ণবৰ্গ ৫৬^২ = ৩১৩৬; ৬৪ বিয়োগ কৰিব লাগে। শুদ্ধ উত্তৰ: ৬৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "sub_square"
+    ],
+    "_kind": "sub_square",
+    "_args": [
+      3200
+    ],
+    "id": "square-cube-roots-063"
+  },
+  {
+    "q": {
+      "en": "Find the cube root of the fraction 216/343.",
+      "as": "২১৬/৩৪৩ ভগ্নাংশৰ ঘনমূল নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "-1/7",
+        "as": "-১/৭"
+      },
+      {
+        "en": "12/7",
+        "as": "১২/৭"
+      },
+      {
+        "en": "6/7",
+        "as": "৬/৭"
+      },
+      {
+        "en": "13/7",
+        "as": "১৩/৭"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "∛216/∛343 = 6/7 = 6/7. Correct answer: 6/7.",
+      "as": "∛২১৬/∛৩৪৩ = ৬/৭ = ৬/৭। শুদ্ধ উত্তৰ: ৬/৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cube_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "cbrt_frac"
+    ],
+    "_kind": "cbrt_frac",
+    "_args": [
+      216,
+      343
+    ],
+    "id": "square-cube-roots-023"
+  },
+  {
+    "q": {
+      "en": "Find the square root of 41 + 2√400.",
+      "as": "৪১ + ২√৪০০ ৰ বৰ্গমূল নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "10",
+        "as": "১০"
+      },
+      {
+        "en": "20",
+        "as": "২০"
+      },
+      {
+        "en": "9",
+        "as": "৯"
+      },
+      {
+        "en": "1",
+        "as": "১"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The expression is (√25 + √16)^2 = (5+4)^2, so the root is 9. Correct answer: 9.",
+      "as": "প্ৰকাশটো (√২৫ + √১৬)^২, সেয়ে মূল ৯। শুদ্ধ উত্তৰ: ৯।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "nested_sqrt"
+    ],
+    "_kind": "nested_sqrt",
+    "_args": [
+      25,
+      16
+    ],
+    "id": "square-cube-roots-111"
+  },
+  {
+    "q": {
+      "en": "Combine the like surds: 13√5 - 6√5.",
+      "as": "সদৃশ কৰণী একত্ৰিত কৰা: ১৩√৫ - ৬√৫।"
+    },
+    "options": [
+      {
+        "en": "7√10",
+        "as": "৭√১০"
+      },
+      {
+        "en": "8√5",
+        "as": "৮√৫"
+      },
+      {
+        "en": "7√5",
+        "as": "৭√৫"
+      },
+      {
+        "en": "19√5",
+        "as": "১৯√৫"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Subtract the coefficients: (13-6)√5 = 7√5. Correct answer: 7√5.",
+      "as": "সহগ বিয়োগ কৰা: (১৩-৬)√৫ = ৭√৫। শুদ্ধ উত্তৰ: ৭√৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "sub_like_rad"
+    ],
+    "_kind": "sub_like_rad",
+    "_args": [
+      13,
+      6,
+      5
+    ],
+    "id": "square-cube-roots-047"
+  },
+  {
+    "q": {
+      "en": "Find 97^2 using the base 100.",
+      "as": "১০০ ভিত্তি ব্যৱহাৰ কৰি ৯৭^২ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "9309",
+        "as": "৯৩০৯"
+      },
+      {
+        "en": "9609",
+        "as": "৯৬০৯"
+      },
+      {
+        "en": "9409",
+        "as": "৯৪০৯"
+      },
+      {
+        "en": "9509",
+        "as": "৯৫০৯"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "97 = 100 - 3; apply the identity to get 9409. Correct answer: 9409.",
+      "as": "৯৭ = ১০০ - ৩; অভেদ প্ৰয়োগ কৰিলে ৯৪০৯ পোৱা যায়। শুদ্ধ উত্তৰ: ৯৪০৯।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "square_near"
+    ],
+    "_kind": "square_near",
+    "_args": [
+      97,
+      100
+    ],
+    "id": "square-cube-roots-099"
+  },
+  {
+    "q": {
+      "en": "What is the unit digit of the cube of 356?",
+      "as": "৩৫৬ ৰ ঘনৰ একক অংক কিমান?"
+    },
+    "options": [
+      {
+        "en": "8",
+        "as": "৮"
+      },
+      {
+        "en": "9",
+        "as": "৯"
+      },
+      {
+        "en": "6",
+        "as": "৬"
+      },
+      {
+        "en": "7",
+        "as": "৭"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The unit digit of 356 is 6; its cube ends in 6. Correct answer: 6.",
+      "as": "৩৫৬ ৰ একক অংক ৬; তাৰ ঘনই ৬ ত শেষ হয়। শুদ্ধ উত্তৰ: ৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "unit_cube"
+    ],
+    "_kind": "unit_cube",
+    "_args": [
+      356
+    ],
+    "id": "square-cube-roots-087"
+  },
+  {
+    "q": {
+      "en": "What is the least number by which 252 must be divided so that the quotient is a perfect square?",
+      "as": "২৫২ ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে ভাগ কৰিলে ভাগফল পূৰ্ণবৰ্গ হ'ব?"
+    },
+    "options": [
+      {
+        "en": "14",
+        "as": "১৪"
+      },
+      {
+        "en": "7",
+        "as": "৭"
+      },
+      {
+        "en": "8",
+        "as": "৮"
+      },
+      {
+        "en": "6",
+        "as": "৬"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Divide by 7 to remove the unpaired prime factors. Correct answer: 7.",
+      "as": "অযুগ্ম মৌলিক উৎপাদক আঁতৰাবলৈ ৭ ৰে ভাগ কৰিব লাগে। শুদ্ধ উত্তৰ: ৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "div_square"
+    ],
+    "_kind": "div_square",
+    "_args": [
+      252
+    ],
+    "id": "square-cube-roots-056"
+  },
+  {
+    "q": {
+      "en": "Find the least number to be subtracted from 4500 so that the result is a perfect square.",
+      "as": "৪৫০০ ৰ পৰা আটাইতকৈ সৰু কোনটো সংখ্যা বিয়োগ কৰিলে ফলাফল পূৰ্ণবৰ্গ হ'ব?"
+    },
+    "options": [
+      {
+        "en": "13",
+        "as": "১৩"
+      },
+      {
+        "en": "11",
+        "as": "১১"
+      },
+      {
+        "en": "12",
+        "as": "১২"
+      },
+      {
+        "en": "10",
+        "as": "১০"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The largest square below 4500 is 67^2 = 4489; subtract 11. Correct answer: 11.",
+      "as": "৪৫০০ তকৈ সৰু সৰ্বাধিক পূৰ্ণবৰ্গ ৬৭^২ = ৪৪৮৯; ১১ বিয়োগ কৰিব লাগে। শুদ্ধ উত্তৰ: ১১।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "sub_square"
+    ],
+    "_kind": "sub_square",
+    "_args": [
+      4500
+    ],
+    "id": "square-cube-roots-064"
+  },
+  {
+    "q": {
+      "en": "Find the cube root of the fraction 512/729.",
+      "as": "৫১২/৭২৯ ভগ্নাংশৰ ঘনমূল নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "16/9",
+        "as": "১৬/৯"
+      },
+      {
+        "en": "8/9",
+        "as": "৮/৯"
+      },
+      {
+        "en": "17/9",
+        "as": "১৭/৯"
+      },
+      {
+        "en": "-1/9",
+        "as": "-১/৯"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "∛512/∛729 = 8/9 = 8/9. Correct answer: 8/9.",
+      "as": "∛৫১২/∛৭২৯ = ৮/৯ = ৮/৯। শুদ্ধ উত্তৰ: ৮/৯।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cube_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "cbrt_frac"
+    ],
+    "_kind": "cbrt_frac",
+    "_args": [
+      512,
+      729
+    ],
+    "id": "square-cube-roots-024"
+  },
+  {
+    "q": {
+      "en": "Find the square root of 61 + 2√900.",
+      "as": "৬১ + ২√৯০০ ৰ বৰ্গমূল নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "30",
+        "as": "৩০"
+      },
+      {
+        "en": "11",
+        "as": "১১"
+      },
+      {
+        "en": "1",
+        "as": "১"
+      },
+      {
+        "en": "12",
+        "as": "১২"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The expression is (√36 + √25)^2 = (6+5)^2, so the root is 11. Correct answer: 11.",
+      "as": "প্ৰকাশটো (√৩৬ + √২৫)^২, সেয়ে মূল ১১। শুদ্ধ উত্তৰ: ১১।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "nested_sqrt"
+    ],
+    "_kind": "nested_sqrt",
+    "_args": [
+      36,
+      25
+    ],
+    "id": "square-cube-roots-112"
+  },
+  {
+    "q": {
+      "en": "Combine the like surds: 15√6 - 7√6.",
+      "as": "সদৃশ কৰণী একত্ৰিত কৰা: ১৫√৬ - ৭√৬।"
+    },
+    "options": [
+      {
+        "en": "9√6",
+        "as": "৯√৬"
+      },
+      {
+        "en": "8√6",
+        "as": "৮√৬"
+      },
+      {
+        "en": "22√6",
+        "as": "২২√৬"
+      },
+      {
+        "en": "8√12",
+        "as": "৮√১২"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Subtract the coefficients: (15-7)√6 = 8√6. Correct answer: 8√6.",
+      "as": "সহগ বিয়োগ কৰা: (১৫-৭)√৬ = ৮√৬। শুদ্ধ উত্তৰ: ৮√৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "sub_like_rad"
+    ],
+    "_kind": "sub_like_rad",
+    "_args": [
+      15,
+      7,
+      6
+    ],
+    "id": "square-cube-roots-048"
+  },
+  {
+    "q": {
+      "en": "Find 103^2 using the base 100.",
+      "as": "১০০ ভিত্তি ব্যৱহাৰ কৰি ১০৩^২ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "10809",
+        "as": "১০৮০৯"
+      },
+      {
+        "en": "10609",
+        "as": "১০৬০৯"
+      },
+      {
+        "en": "10709",
+        "as": "১০৭০৯"
+      },
+      {
+        "en": "10509",
+        "as": "১০৫০৯"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "103 = 100 + 3; apply the identity to get 10609. Correct answer: 10609.",
+      "as": "১০৩ = ১০০ + ৩; অভেদ প্ৰয়োগ কৰিলে ১০৬০৯ পোৱা যায়। শুদ্ধ উত্তৰ: ১০৬০৯।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "square_near"
+    ],
+    "_kind": "square_near",
+    "_args": [
+      103,
+      100
+    ],
+    "id": "square-cube-roots-100"
+  },
+  {
+    "q": {
+      "en": "What is the unit digit of the cube of 489?",
+      "as": "৪৮৯ ৰ ঘনৰ একক অংক কিমান?"
+    },
+    "options": [
+      {
+        "en": "2",
+        "as": "২"
+      },
+      {
+        "en": "9",
+        "as": "৯"
+      },
+      {
+        "en": "0",
+        "as": "০"
+      },
+      {
+        "en": "1",
+        "as": "১"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The unit digit of 489 is 9; its cube ends in 9. Correct answer: 9.",
+      "as": "৪৮৯ ৰ একক অংক ৯; তাৰ ঘনই ৯ ত শেষ হয়। শুদ্ধ উত্তৰ: ৯।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "unit_cube"
+    ],
+    "_kind": "unit_cube",
+    "_args": [
+      489
+    ],
+    "id": "square-cube-roots-088"
+  },
+  {
     "q": {
       "en": "What is the least number by which 72 must be multiplied so that the product is a perfect cube?",
       "as": "৭২ ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে গুণ কৰিলে গুণফল পূৰ্ণঘন হ'ব?"
@@ -2985,8 +3742,8 @@
         "as": "৪"
       },
       {
-        "en": "5",
-        "as": "৫"
+        "en": "2",
+        "as": "২"
       },
       {
         "en": "6",
@@ -2995,72 +3752,142 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "72 = 2^3 x 3^2; multiplying by 3 makes every exponent a multiple of 3: 216 = 2^3 x 3^3 = 6³.",
-      "as": "৩ ৰে গুণ কৰিলে ২১৬ ৰ প্ৰতিটো মৌলিক ঘাত ৩ ৰ গুণিতক হয়, সেয়ে ২১৬ এটা পূৰ্ণঘন।"
-    }
+      "en": "Multiply by 3 to make every prime exponent a multiple of 3. Correct answer: 3.",
+      "as": "প্ৰতিটো মৌলিক উৎপাদকৰ ঘাত ৩ ৰ গুণিতক কৰিবলৈ ৩ ৰে গুণ কৰিব লাগে। শুদ্ধ উত্তৰ: ৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "mult_cube"
+    ],
+    "_kind": "mult_cube",
+    "_args": [
+      72
+    ],
+    "id": "square-cube-roots-065"
   },
   {
-    "id": "square-cube-roots-029",
     "q": {
-      "en": "Find the cube root of 0.216.",
-      "as": "০.২১৬ ৰ ঘনমূল নিৰ্ণয় কৰা।"
+      "en": "Find the least number to be added to 2000 so that the sum is a perfect cube.",
+      "as": "২০০০ ৰ লগত আটাইতকৈ সৰু কোনটো সংখ্যা যোগ কৰিলে যোগফল পূৰ্ণঘন হ'ব?"
     },
     "options": [
       {
-        "en": "0.06",
-        "as": "০.০৬"
+        "en": "197",
+        "as": "১৯৭"
       },
       {
-        "en": "0.6",
-        "as": "০.৬"
+        "en": "198",
+        "as": "১৯৮"
+      },
+      {
+        "en": "196",
+        "as": "১৯৬"
+      },
+      {
+        "en": "199",
+        "as": "১৯৯"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The next cube is 13^3 = 2197; add 197. Correct answer: 197.",
+      "as": "পৰৱৰ্তী পূৰ্ণঘন ১৩^৩ = ২১৯৭; ১৯৭ যোগ কৰিব লাগে। শুদ্ধ উত্তৰ: ১৯৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "add_cube"
+    ],
+    "_kind": "add_cube",
+    "_args": [
+      2000
+    ],
+    "id": "square-cube-roots-073"
+  },
+  {
+    "q": {
+      "en": "Find the cube root of 1728.",
+      "as": "১৭২৮ ৰ ঘনমূল নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "12",
+        "as": "১২"
+      },
+      {
+        "en": "13",
+        "as": "১৩"
+      },
+      {
+        "en": "11",
+        "as": "১১"
+      },
+      {
+        "en": "14",
+        "as": "১৪"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "12^3 = 1728, so ∛1728 = 12. Correct answer: 12.",
+      "as": "১২^৩ = ১৭২৮, সেয়ে ∛১৭২৮ = ১২। শুদ্ধ উত্তৰ: ১২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cube_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "cbrt_perfect"
+    ],
+    "_kind": "cbrt_perfect",
+    "_args": [
+      1728
+    ],
+    "id": "square-cube-roots-017"
+  },
+  {
+    "q": {
+      "en": "Find the square root of 0.64.",
+      "as": "০.৬৪ ৰ বৰ্গমূল নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "0.8",
+        "as": "০.৮"
+      },
+      {
+        "en": "0.9",
+        "as": "০.৯"
       },
       {
         "en": "0.7",
         "as": "০.৭"
       },
       {
-        "en": "6",
-        "as": "৬"
+        "en": "1.6",
+        "as": "১.৬"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "0.6 x 0.6 x 0.6 = 0.216, so the cube root is 0.6.",
-      "as": "০.৬ ৰ ঘন = ০.২১৬, সেয়ে ঘনমূল ০.৬।"
-    }
-  },
-  {
-    "id": "square-cube-roots-005",
-    "q": {
-      "en": "Find the square root of 3969.",
-      "as": "৩৯৬৯ ৰ বৰ্গমূল নিৰ্ণয় কৰা।"
+      "en": "√0.64 = 0.8. Correct answer: 0.8.",
+      "as": "√০.৬৪ = ০.৮। শুদ্ধ উত্তৰ: ০.৮।"
     },
-    "options": [
-      {
-        "en": "64",
-        "as": "৬৪"
-      },
-      {
-        "en": "62",
-        "as": "৬২"
-      },
-      {
-        "en": "63",
-        "as": "৬৩"
-      },
-      {
-        "en": "65",
-        "as": "৬৫"
-      }
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "sqrt_dec"
     ],
-    "correct": 2,
-    "explanation": {
-      "en": "63 x 63 = 3969, so √3969 = 63.",
-      "as": "৬৩ x ৬৩ = ৩৯৬৯, সেয়ে √৩৯৬৯ = ৬৩।"
-    }
+    "_kind": "sqrt_dec",
+    "_args": [
+      0.64
+    ],
+    "id": "square-cube-roots-013"
   },
   {
-    "id": "square-cube-roots-066",
     "q": {
       "en": "What is the least number by which 108 must be multiplied so that the product is a perfect cube?",
       "as": "১০৮ ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে গুণ কৰিলে গুণফল পূৰ্ণঘন হ'ব?"
@@ -3071,269 +3898,479 @@
         "as": "৩"
       },
       {
-        "en": "2",
-        "as": "২"
+        "en": "1",
+        "as": "১"
       },
       {
         "en": "4",
         "as": "৪"
       },
       {
-        "en": "6",
-        "as": "৬"
+        "en": "2",
+        "as": "২"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Multiply by 2 to make every prime exponent a multiple of 3. Correct answer: 2.",
+      "as": "প্ৰতিটো মৌলিক উৎপাদকৰ ঘাত ৩ ৰ গুণিতক কৰিবলৈ ২ ৰে গুণ কৰিব লাগে। শুদ্ধ উত্তৰ: ২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "mult_cube"
+    ],
+    "_kind": "mult_cube",
+    "_args": [
+      108
+    ],
+    "id": "square-cube-roots-066"
+  },
+  {
+    "q": {
+      "en": "Find the least number to be added to 3000 so that the sum is a perfect cube.",
+      "as": "৩০০০ ৰ লগত আটাইতকৈ সৰু কোনটো সংখ্যা যোগ কৰিলে যোগফল পূৰ্ণঘন হ'ব?"
+    },
+    "options": [
+      {
+        "en": "376",
+        "as": "৩৭৬"
+      },
+      {
+        "en": "374",
+        "as": "৩৭৪"
+      },
+      {
+        "en": "377",
+        "as": "৩৭৭"
+      },
+      {
+        "en": "375",
+        "as": "৩৭৫"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The next cube is 15^3 = 3375; add 375. Correct answer: 375.",
+      "as": "পৰৱৰ্তী পূৰ্ণঘন ১৫^৩ = ৩৩৭৫; ৩৭৫ যোগ কৰিব লাগে। শুদ্ধ উত্তৰ: ৩৭৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "add_cube"
+    ],
+    "_kind": "add_cube",
+    "_args": [
+      3000
+    ],
+    "id": "square-cube-roots-074"
+  },
+  {
+    "q": {
+      "en": "Find the cube root of 3375.",
+      "as": "৩৩৭৫ ৰ ঘনমূল নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "16",
+        "as": "১৬"
+      },
+      {
+        "en": "14",
+        "as": "১৪"
+      },
+      {
+        "en": "17",
+        "as": "১৭"
+      },
+      {
+        "en": "15",
+        "as": "১৫"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "15^3 = 3375, so ∛3375 = 15. Correct answer: 15.",
+      "as": "১৫^৩ = ৩৩৭৫, সেয়ে ∛৩৩৭৫ = ১৫। শুদ্ধ উত্তৰ: ১৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cube_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "cbrt_perfect"
+    ],
+    "_kind": "cbrt_perfect",
+    "_args": [
+      3375
+    ],
+    "id": "square-cube-roots-018"
+  },
+  {
+    "q": {
+      "en": "Find the square root of 1.44.",
+      "as": "১.৪৪ ৰ বৰ্গমূল নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "1.3",
+        "as": "১.৩"
+      },
+      {
+        "en": "1.1",
+        "as": "১.১"
+      },
+      {
+        "en": "2.4",
+        "as": "২.৪"
+      },
+      {
+        "en": "1.2",
+        "as": "১.২"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "√1.44 = 1.2. Correct answer: 1.2.",
+      "as": "√১.৪৪ = ১.২। শুদ্ধ উত্তৰ: ১.২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "sqrt_dec"
+    ],
+    "_kind": "sqrt_dec",
+    "_args": [
+      1.44
+    ],
+    "id": "square-cube-roots-014"
+  },
+  {
+    "q": {
+      "en": "What is the least number by which 180 must be multiplied so that the product is a perfect cube?",
+      "as": "১৮০ ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে গুণ কৰিলে গুণফল পূৰ্ণঘন হ'ব?"
+    },
+    "options": [
+      {
+        "en": "149",
+        "as": "১৪৯"
+      },
+      {
+        "en": "300",
+        "as": "৩০০"
+      },
+      {
+        "en": "150",
+        "as": "১৫০"
+      },
+      {
+        "en": "151",
+        "as": "১৫১"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Multiply by 150 to make every prime exponent a multiple of 3. Correct answer: 150.",
+      "as": "প্ৰতিটো মৌলিক উৎপাদকৰ ঘাত ৩ ৰ গুণিতক কৰিবলৈ ১৫০ ৰে গুণ কৰিব লাগে। শুদ্ধ উত্তৰ: ১৫০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "mult_cube"
+    ],
+    "_kind": "mult_cube",
+    "_args": [
+      180
+    ],
+    "id": "square-cube-roots-067"
+  },
+  {
+    "q": {
+      "en": "Find the least number to be added to 5000 so that the sum is a perfect cube.",
+      "as": "৫০০০ ৰ লগত আটাইতকৈ সৰু কোনটো সংখ্যা যোগ কৰিলে যোগফল পূৰ্ণঘন হ'ব?"
+    },
+    "options": [
+      {
+        "en": "831",
+        "as": "৮৩১"
+      },
+      {
+        "en": "834",
+        "as": "৮৩৪"
+      },
+      {
+        "en": "832",
+        "as": "৮৩২"
+      },
+      {
+        "en": "833",
+        "as": "৮৩৩"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The next cube is 18^3 = 5832; add 832. Correct answer: 832.",
+      "as": "পৰৱৰ্তী পূৰ্ণঘন ১৮^৩ = ৫৮৩২; ৮৩২ যোগ কৰিব লাগে। শুদ্ধ উত্তৰ: ৮৩২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "add_cube"
+    ],
+    "_kind": "add_cube",
+    "_args": [
+      5000
+    ],
+    "id": "square-cube-roots-075"
+  },
+  {
+    "q": {
+      "en": "Find the cube root of 5832.",
+      "as": "৫৮৩২ ৰ ঘনমূল নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "17",
+        "as": "১৭"
+      },
+      {
+        "en": "20",
+        "as": "২০"
+      },
+      {
+        "en": "18",
+        "as": "১৮"
+      },
+      {
+        "en": "19",
+        "as": "১৯"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "18^3 = 5832, so ∛5832 = 18. Correct answer: 18.",
+      "as": "১৮^৩ = ৫৮৩২, সেয়ে ∛৫৮৩২ = ১৮। শুদ্ধ উত্তৰ: ১৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cube_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "cbrt_perfect"
+    ],
+    "_kind": "cbrt_perfect",
+    "_args": [
+      5832
+    ],
+    "id": "square-cube-roots-019"
+  },
+  {
+    "q": {
+      "en": "Find the square root of 2.25.",
+      "as": "২.২৫ ৰ বৰ্গমূল নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "1.4",
+        "as": "১.৪"
+      },
+      {
+        "en": "3",
+        "as": "৩"
+      },
+      {
+        "en": "1.5",
+        "as": "১.৫"
+      },
+      {
+        "en": "1.6",
+        "as": "১.৬"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "√2.25 = 1.5. Correct answer: 1.5.",
+      "as": "√২.২৫ = ১.৫। শুদ্ধ উত্তৰ: ১.৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "sqrt_dec"
+    ],
+    "_kind": "sqrt_dec",
+    "_args": [
+      2.25
+    ],
+    "id": "square-cube-roots-015"
+  },
+  {
+    "q": {
+      "en": "What is the least number by which 252 must be multiplied so that the product is a perfect cube?",
+      "as": "২৫২ ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে গুণ কৰিলে গুণফল পূৰ্ণঘন হ'ব?"
+    },
+    "options": [
+      {
+        "en": "588",
+        "as": "৫৮৮"
+      },
+      {
+        "en": "294",
+        "as": "২৯৪"
+      },
+      {
+        "en": "295",
+        "as": "২৯৫"
+      },
+      {
+        "en": "293",
+        "as": "২৯৩"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "108 = 2^2 x 3^3; multiplying by 2 makes every exponent a multiple of 3: 216 = 2^3 x 3^3 = 6³.",
-      "as": "২ ৰে গুণ কৰিলে ২১৬ ৰ প্ৰতিটো মৌলিক ঘাত ৩ ৰ গুণিতক হয়, সেয়ে ২১৬ এটা পূৰ্ণঘন।"
-    }
+      "en": "Multiply by 294 to make every prime exponent a multiple of 3. Correct answer: 294.",
+      "as": "প্ৰতিটো মৌলিক উৎপাদকৰ ঘাত ৩ ৰ গুণিতক কৰিবলৈ ২৯৪ ৰে গুণ কৰিব লাগে। শুদ্ধ উত্তৰ: ২৯৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "mult_cube"
+    ],
+    "_kind": "mult_cube",
+    "_args": [
+      252
+    ],
+    "id": "square-cube-roots-068"
   },
   {
-    "id": "square-cube-roots-030",
     "q": {
-      "en": "Find the cube root of 0.343.",
-      "as": "০.৩৪৩ ৰ ঘনমূল নিৰ্ণয় কৰা।"
+      "en": "Find the least number to be added to 7000 so that the sum is a perfect cube.",
+      "as": "৭০০০ ৰ লগত আটাইতকৈ সৰু কোনটো সংখ্যা যোগ কৰিলে যোগফল পূৰ্ণঘন হ'ব?"
     },
     "options": [
       {
-        "en": "0.07",
-        "as": "০.০৭"
+        "en": "1002",
+        "as": "১০০২"
       },
       {
-        "en": "0.8",
-        "as": "০.৮"
+        "en": "1000",
+        "as": "১০০০"
       },
       {
-        "en": "0.7",
-        "as": "০.৭"
+        "en": "1001",
+        "as": "১০০১"
       },
       {
-        "en": "7",
-        "as": "৭"
+        "en": "999",
+        "as": "৯৯৯"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "0.7 x 0.7 x 0.7 = 0.343, so the cube root is 0.7.",
-      "as": "০.৭ ৰ ঘন = ০.৩৪৩, সেয়ে ঘনমূল ০.৭।"
-    }
+      "en": "The next cube is 20^3 = 8000; add 1000. Correct answer: 1000.",
+      "as": "পৰৱৰ্তী পূৰ্ণঘন ২০^৩ = ৮০০০; ১০০০ যোগ কৰিব লাগে। শুদ্ধ উত্তৰ: ১০০০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "add_cube"
+    ],
+    "_kind": "add_cube",
+    "_args": [
+      7000
+    ],
+    "id": "square-cube-roots-076"
   },
   {
-    "id": "square-cube-roots-006",
     "q": {
-      "en": "Find the square root of 5476.",
-      "as": "৫৪৭৬ ৰ বৰ্গমূল নিৰ্ণয় কৰা।"
+      "en": "Find the cube root of 9261.",
+      "as": "৯২৬১ ৰ ঘনমূল নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "75",
-        "as": "৭৫"
+        "en": "23",
+        "as": "২৩"
       },
       {
-        "en": "73",
-        "as": "৭৩"
+        "en": "21",
+        "as": "২১"
       },
       {
-        "en": "76",
-        "as": "৭৬"
+        "en": "22",
+        "as": "২২"
       },
       {
-        "en": "74",
-        "as": "৭৪"
+        "en": "20",
+        "as": "২০"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "74 x 74 = 5476, so √5476 = 74.",
-      "as": "৭৪ x ৭৪ = ৫৪৭৬, সেয়ে √৫৪৭৬ = ৭৪।"
-    }
-  },
-  {
-    "id": "square-cube-roots-067",
-    "q": {
-      "en": "What is the least number by which 135 must be multiplied so that the product is a perfect cube?",
-      "as": "১৩৫ ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে গুণ কৰিলে গুণফল পূৰ্ণঘন হ'ব?"
+      "en": "21^3 = 9261, so ∛9261 = 21. Correct answer: 21.",
+      "as": "২১^৩ = ৯২৬১, সেয়ে ∛৯২৬১ = ২১। শুদ্ধ উত্তৰ: ২১।"
     },
-    "options": [
-      {
-        "en": "26",
-        "as": "২৬"
-      },
-      {
-        "en": "27",
-        "as": "২৭"
-      },
-      {
-        "en": "25",
-        "as": "২৫"
-      },
-      {
-        "en": "50",
-        "as": "৫০"
-      }
+    "source": "https://en.wikipedia.org/wiki/Cube_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "cbrt_perfect"
     ],
-    "correct": 2,
-    "explanation": {
-      "en": "135 = 3^3 x 5; multiplying by 25 makes every exponent a multiple of 3: 3375 = 3^3 x 5^3 = 15³.",
-      "as": "২৫ ৰে গুণ কৰিলে ৩৩৭৫ ৰ প্ৰতিটো মৌলিক ঘাত ৩ ৰ গুণিতক হয়, সেয়ে ৩৩৭৫ এটা পূৰ্ণঘন।"
-    }
-  },
-  {
-    "id": "square-cube-roots-031",
-    "q": {
-      "en": "Find the cube root of 0.512.",
-      "as": "০.৫১২ ৰ ঘনমূল নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "0.08",
-        "as": "০.০৮"
-      },
-      {
-        "en": "0.9",
-        "as": "০.৯"
-      },
-      {
-        "en": "8",
-        "as": "৮"
-      },
-      {
-        "en": "0.8",
-        "as": "০.৮"
-      }
+    "_kind": "cbrt_perfect",
+    "_args": [
+      9261
     ],
-    "correct": 3,
-    "explanation": {
-      "en": "0.8 x 0.8 x 0.8 = 0.512, so the cube root is 0.8.",
-      "as": "০.৮ ৰ ঘন = ০.৫১২, সেয়ে ঘনমূল ০.৮।"
-    }
+    "id": "square-cube-roots-020"
   },
   {
-    "id": "square-cube-roots-007",
     "q": {
-      "en": "Find the square root of 7921.",
-      "as": "৭৯২১ ৰ বৰ্গমূল নিৰ্ণয় কৰা।"
+      "en": "Find the square root of 6.25.",
+      "as": "৬.২৫ ৰ বৰ্গমূল নিৰ্ণয় কৰা।"
     },
     "options": [
-      {
-        "en": "89",
-        "as": "৮৯"
-      },
-      {
-        "en": "90",
-        "as": "৯০"
-      },
-      {
-        "en": "88",
-        "as": "৮৮"
-      },
-      {
-        "en": "91",
-        "as": "৯১"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "89 x 89 = 7921, so √7921 = 89.",
-      "as": "৮৯ x ৮৯ = ৭৯২১, সেয়ে √৭৯২১ = ৮৯।"
-    }
-  },
-  {
-    "id": "square-cube-roots-068",
-    "q": {
-      "en": "What is the least number by which 24 must be divided so that the quotient is a perfect cube?",
-      "as": "২৪ ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে হৰণ কৰিলে ভাগফল পূৰ্ণঘন হ'ব?"
-    },
-    "options": [
-      {
-        "en": "4",
-        "as": "৪"
-      },
       {
         "en": "5",
         "as": "৫"
       },
       {
-        "en": "6",
-        "as": "৬"
+        "en": "2.5",
+        "as": "২.৫"
       },
       {
-        "en": "3",
-        "as": "৩"
+        "en": "2.6",
+        "as": "২.৬"
+      },
+      {
+        "en": "2.4",
+        "as": "২.৪"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "24 = 2^3 x 3; dividing by 3 leaves 8 = 2^3 = 2³.",
-      "as": "২৪ ক ৩ ৰে হৰণ কৰিলে ৮ থাকে, যি এটা পূৰ্ণঘন।"
-    }
-  },
-  {
-    "id": "square-cube-roots-069",
-    "q": {
-      "en": "What is the least number by which 40 must be divided so that the quotient is a perfect cube?",
-      "as": "৪০ ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে হৰণ কৰিলে ভাগফল পূৰ্ণঘন হ'ব?"
+      "en": "√6.25 = 2.5. Correct answer: 2.5.",
+      "as": "√৬.২৫ = ২.৫। শুদ্ধ উত্তৰ: ২.৫।"
     },
-    "options": [
-      {
-        "en": "6",
-        "as": "৬"
-      },
-      {
-        "en": "7",
-        "as": "৭"
-      },
-      {
-        "en": "5",
-        "as": "৫"
-      },
-      {
-        "en": "10",
-        "as": "১০"
-      }
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "sqrt_dec"
     ],
-    "correct": 2,
-    "explanation": {
-      "en": "40 = 2^3 x 5; dividing by 5 leaves 8 = 2^3 = 2³.",
-      "as": "৪০ ক ৫ ৰে হৰণ কৰিলে ৮ থাকে, যি এটা পূৰ্ণঘন।"
-    }
+    "_kind": "sqrt_dec",
+    "_args": [
+      6.25
+    ],
+    "id": "square-cube-roots-016"
   },
   {
-    "id": "square-cube-roots-070",
-    "q": {
-      "en": "What is the least number by which 54 must be divided so that the quotient is a perfect cube?",
-      "as": "৫৪ ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে হৰণ কৰিলে ভাগফল পূৰ্ণঘন হ'ব?"
-    },
-    "options": [
-      {
-        "en": "3",
-        "as": "৩"
-      },
-      {
-        "en": "4",
-        "as": "৪"
-      },
-      {
-        "en": "6",
-        "as": "৬"
-      },
-      {
-        "en": "2",
-        "as": "২"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "54 = 2 x 3^3; dividing by 2 leaves 27 = 3^3 = 3³.",
-      "as": "৫৪ ক ২ ৰে হৰণ কৰিলে ২৭ থাকে, যি এটা পূৰ্ণঘন।"
-    }
-  },
-  {
-    "id": "square-cube-roots-071",
     "q": {
       "en": "What is the least number by which 72 must be divided so that the quotient is a perfect cube?",
-      "as": "৭২ ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে হৰণ কৰিলে ভাগফল পূৰ্ণঘন হ'ব?"
+      "as": "৭২ ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে ভাগ কৰিলে ভাগফল পূৰ্ণঘন হ'ব?"
     },
     "options": [
       {
@@ -3345,8 +4382,8 @@
         "as": "১০"
       },
       {
-        "en": "11",
-        "as": "১১"
+        "en": "8",
+        "as": "৮"
       },
       {
         "en": "18",
@@ -3355,170 +4392,314 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "72 = 2^3 x 3^2; dividing by 9 leaves 8 = 2^3 = 2³.",
-      "as": "৭২ ক ৯ ৰে হৰণ কৰিলে ৮ থাকে, যি এটা পূৰ্ণঘন।"
-    }
-  },
-  {
-    "id": "square-cube-roots-072",
-    "q": {
-      "en": "What is the least number by which 108 must be divided so that the quotient is a perfect cube?",
-      "as": "১০৮ ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে হৰণ কৰিলে ভাগফল পূৰ্ণঘন হ'ব?"
+      "en": "Divide by 9 to remove the prime powers not divisible by 3. Correct answer: 9.",
+      "as": "৩ ৰে বিভাজ্য নহয় এনে মৌলিক ঘাত আঁতৰাবলৈ ৯ ৰে ভাগ কৰিব লাগে। শুদ্ধ উত্তৰ: ৯।"
     },
-    "options": [
-      {
-        "en": "5",
-        "as": "৫"
-      },
-      {
-        "en": "4",
-        "as": "৪"
-      },
-      {
-        "en": "6",
-        "as": "৬"
-      },
-      {
-        "en": "8",
-        "as": "৮"
-      }
+    "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "div_cube"
     ],
-    "correct": 1,
-    "explanation": {
-      "en": "108 = 2^2 x 3^3; dividing by 4 leaves 27 = 3^3 = 3³.",
-      "as": "১০৮ ক ৪ ৰে হৰণ কৰিলে ২৭ থাকে, যি এটা পূৰ্ণঘন।"
-    }
-  },
-  {
-    "id": "square-cube-roots-073",
-    "q": {
-      "en": "What is the least number by which 135 must be divided so that the quotient is a perfect cube?",
-      "as": "১৩৫ ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে হৰণ কৰিলে ভাগফল পূৰ্ণঘন হ'ব?"
-    },
-    "options": [
-      {
-        "en": "6",
-        "as": "৬"
-      },
-      {
-        "en": "7",
-        "as": "৭"
-      },
-      {
-        "en": "10",
-        "as": "১০"
-      },
-      {
-        "en": "5",
-        "as": "৫"
-      }
+    "_kind": "div_cube",
+    "_args": [
+      72
     ],
-    "correct": 3,
-    "explanation": {
-      "en": "135 = 3^3 x 5; dividing by 5 leaves 27 = 3^3 = 3³.",
-      "as": "১৩৫ ক ৫ ৰে হৰণ কৰিলে ২৭ থাকে, যি এটা পূৰ্ণঘন।"
-    }
+    "id": "square-cube-roots-069"
   },
   {
-    "id": "square-cube-roots-056",
     "q": {
-      "en": "What is the least number that must be subtracted from 1500 to make it a perfect square?",
-      "as": "১৫০০ ৰ পৰা আটাইতকৈ সৰু কোনটো সংখ্যা বিয়োগ কৰিলে ই পূৰ্ণবৰ্গ হ'ব?"
+      "en": "Find the least number to be subtracted from 2000 so that the result is a perfect cube.",
+      "as": "২০০০ ৰ পৰা আটাইতকৈ সৰু কোনটো সংখ্যা বিয়োগ কৰিলে ফলাফল পূৰ্ণঘন হ'ব?"
     },
     "options": [
       {
-        "en": "21",
-        "as": "২১"
+        "en": "272",
+        "as": "২৭২"
       },
       {
-        "en": "56",
-        "as": "৫৬"
+        "en": "273",
+        "as": "২৭৩"
       },
       {
-        "en": "57",
-        "as": "৫৭"
+        "en": "271",
+        "as": "২৭১"
       },
       {
-        "en": "58",
-        "as": "৫৮"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "The largest square below 1500 is 38² = 1444, so subtract 1500 - 1444 = 56.",
-      "as": "১৫০০ ৰ তলৰ সৰ্বোচ্চ পূৰ্ণবৰ্গ ১৪৪৪, সেয়ে ১৫০০ - ১৪৪৪ = ৫৬ বিয়োগ কৰিব লাগে।"
-    }
-  },
-  {
-    "id": "square-cube-roots-057",
-    "q": {
-      "en": "What is the least number that must be subtracted from 2100 to make it a perfect square?",
-      "as": "২১০০ ৰ পৰা আটাইতকৈ সৰু কোনটো সংখ্যা বিয়োগ কৰিলে ই পূৰ্ণবৰ্গ হ'ব?"
-    },
-    "options": [
-      {
-        "en": "16",
-        "as": "১৬"
-      },
-      {
-        "en": "76",
-        "as": "৭৬"
-      },
-      {
-        "en": "77",
-        "as": "৭৭"
-      },
-      {
-        "en": "75",
-        "as": "৭৫"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "The largest square below 2100 is 45² = 2025, so subtract 2100 - 2025 = 75.",
-      "as": "২১০০ ৰ তলৰ সৰ্বোচ্চ পূৰ্ণবৰ্গ ২০২৫, সেয়ে ২১০০ - ২০২৫ = ৭৫ বিয়োগ কৰিব লাগে।"
-    }
-  },
-  {
-    "id": "square-cube-roots-058",
-    "q": {
-      "en": "What is the least number that must be subtracted from 2500 to make it a perfect square?",
-      "as": "২৫০০ ৰ পৰা আটাইতকৈ সৰু কোনটো সংখ্যা বিয়োগ কৰিলে ই পূৰ্ণবৰ্গ হ'ব?"
-    },
-    "options": [
-      {
-        "en": "0",
-        "as": "০"
-      },
-      {
-        "en": "101",
-        "as": "১০১"
-      },
-      {
-        "en": "1",
-        "as": "১"
-      },
-      {
-        "en": "2",
-        "as": "২"
+        "en": "274",
+        "as": "২৭৪"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "The largest square below 2500 is 50² = 2500, so subtract 2500 - 2500 = 0.",
-      "as": "২৫০০ ৰ তলৰ সৰ্বোচ্চ পূৰ্ণবৰ্গ ২৫০০, সেয়ে ২৫০০ - ২৫০০ = ০ বিয়োগ কৰিব লাগে।"
-    }
+      "en": "The largest cube below 2000 is 12^3 = 1728; subtract 272. Correct answer: 272.",
+      "as": "২০০০ তকৈ সৰু সৰ্বাধিক পূৰ্ণঘন ১২^৩ = ১৭২৮; ২৭২ বিয়োগ কৰিব লাগে। শুদ্ধ উত্তৰ: ২৭২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "sub_cube"
+    ],
+    "_kind": "sub_cube",
+    "_args": [
+      2000
+    ],
+    "id": "square-cube-roots-077"
   },
   {
-    "id": "square-cube-roots-059",
     "q": {
-      "en": "What is the least number that must be subtracted from 3200 to make it a perfect square?",
-      "as": "৩২০০ ৰ পৰা আটাইতকৈ সৰু কোনটো সংখ্যা বিয়োগ কৰিলে ই পূৰ্ণবৰ্গ হ'ব?"
+      "en": "Find the square root of 1849.",
+      "as": "১৮৪৯ ৰ বৰ্গমূল নিৰ্ণয় কৰা।"
     },
     "options": [
       {
+        "en": "43",
+        "as": "৪৩"
+      },
+      {
+        "en": "44",
+        "as": "৪৪"
+      },
+      {
+        "en": "42",
+        "as": "৪২"
+      },
+      {
+        "en": "45",
+        "as": "৪৫"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "43^2 = 1849, so √1849 = 43. Correct answer: 43.",
+      "as": "৪৩^২ = ১৮৪৯, সেয়ে √১৮৪৯ = ৪৩। শুদ্ধ উত্তৰ: ৪৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "sqrt_perfect"
+    ],
+    "_kind": "sqrt_perfect",
+    "_args": [
+      1849
+    ],
+    "id": "square-cube-roots-001"
+  },
+  {
+    "q": {
+      "en": "What is the least number by which 108 must be divided so that the quotient is a perfect cube?",
+      "as": "১০৮ ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে ভাগ কৰিলে ভাগফল পূৰ্ণঘন হ'ব?"
+    },
+    "options": [
+      {
+        "en": "5",
+        "as": "৫"
+      },
+      {
+        "en": "3",
+        "as": "৩"
+      },
+      {
+        "en": "8",
+        "as": "৮"
+      },
+      {
+        "en": "4",
+        "as": "৪"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Divide by 4 to remove the prime powers not divisible by 3. Correct answer: 4.",
+      "as": "৩ ৰে বিভাজ্য নহয় এনে মৌলিক ঘাত আঁতৰাবলৈ ৪ ৰে ভাগ কৰিব লাগে। শুদ্ধ উত্তৰ: ৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "div_cube"
+    ],
+    "_kind": "div_cube",
+    "_args": [
+      108
+    ],
+    "id": "square-cube-roots-070"
+  },
+  {
+    "q": {
+      "en": "Find the least number to be subtracted from 3000 so that the result is a perfect cube.",
+      "as": "৩০০০ ৰ পৰা আটাইতকৈ সৰু কোনটো সংখ্যা বিয়োগ কৰিলে ফলাফল পূৰ্ণঘন হ'ব?"
+    },
+    "options": [
+      {
+        "en": "257",
+        "as": "২৫৭"
+      },
+      {
+        "en": "255",
+        "as": "২৫৫"
+      },
+      {
+        "en": "258",
+        "as": "২৫৮"
+      },
+      {
+        "en": "256",
+        "as": "২৫৬"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The largest cube below 3000 is 14^3 = 2744; subtract 256. Correct answer: 256.",
+      "as": "৩০০০ তকৈ সৰু সৰ্বাধিক পূৰ্ণঘন ১৪^৩ = ২৭৪৪; ২৫৬ বিয়োগ কৰিব লাগে। শুদ্ধ উত্তৰ: ২৫৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "sub_cube"
+    ],
+    "_kind": "sub_cube",
+    "_args": [
+      3000
+    ],
+    "id": "square-cube-roots-078"
+  },
+  {
+    "q": {
+      "en": "Find the square root of 2401.",
+      "as": "২৪০১ ৰ বৰ্গমূল নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "50",
+        "as": "৫০"
+      },
+      {
+        "en": "48",
+        "as": "৪৮"
+      },
+      {
+        "en": "51",
+        "as": "৫১"
+      },
+      {
         "en": "49",
         "as": "৪৯"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "49^2 = 2401, so √2401 = 49. Correct answer: 49.",
+      "as": "৪৯^২ = ২৪০১, সেয়ে √২৪০১ = ৪৯। শুদ্ধ উত্তৰ: ৪৯।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "sqrt_perfect"
+    ],
+    "_kind": "sqrt_perfect",
+    "_args": [
+      2401
+    ],
+    "id": "square-cube-roots-002"
+  },
+  {
+    "q": {
+      "en": "What is the least number by which 180 must be divided so that the quotient is a perfect cube?",
+      "as": "১৮০ ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে ভাগ কৰিলে ভাগফল পূৰ্ণঘন হ'ব?"
+    },
+    "options": [
+      {
+        "en": "179",
+        "as": "১৭৯"
+      },
+      {
+        "en": "360",
+        "as": "৩৬০"
+      },
+      {
+        "en": "180",
+        "as": "১৮০"
+      },
+      {
+        "en": "181",
+        "as": "১৮১"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Divide by 180 to remove the prime powers not divisible by 3. Correct answer: 180.",
+      "as": "৩ ৰে বিভাজ্য নহয় এনে মৌলিক ঘাত আঁতৰাবলৈ ১৮০ ৰে ভাগ কৰিব লাগে। শুদ্ধ উত্তৰ: ১৮০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "div_cube"
+    ],
+    "_kind": "div_cube",
+    "_args": [
+      180
+    ],
+    "id": "square-cube-roots-071"
+  },
+  {
+    "q": {
+      "en": "Find the least number to be subtracted from 5000 so that the result is a perfect cube.",
+      "as": "৫০০০ ৰ পৰা আটাইতকৈ সৰু কোনটো সংখ্যা বিয়োগ কৰিলে ফলাফল পূৰ্ণঘন হ'ব?"
+    },
+    "options": [
+      {
+        "en": "86",
+        "as": "৮৬"
+      },
+      {
+        "en": "89",
+        "as": "৮৯"
+      },
+      {
+        "en": "87",
+        "as": "৮৭"
+      },
+      {
+        "en": "88",
+        "as": "৮৮"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The largest cube below 5000 is 17^3 = 4913; subtract 87. Correct answer: 87.",
+      "as": "৫০০০ তকৈ সৰু সৰ্বাধিক পূৰ্ণঘন ১৭^৩ = ৪৯১৩; ৮৭ বিয়োগ কৰিব লাগে। শুদ্ধ উত্তৰ: ৮৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "sub_cube"
+    ],
+    "_kind": "sub_cube",
+    "_args": [
+      5000
+    ],
+    "id": "square-cube-roots-079"
+  },
+  {
+    "q": {
+      "en": "Find the square root of 4096.",
+      "as": "৪০৯৬ ৰ বৰ্গমূল নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "63",
+        "as": "৬৩"
+      },
+      {
+        "en": "66",
+        "as": "৬৬"
       },
       {
         "en": "64",
@@ -3527,76 +4708,143 @@
       {
         "en": "65",
         "as": "৬৫"
-      },
-      {
-        "en": "66",
-        "as": "৬৬"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "The largest square below 3200 is 56² = 3136, so subtract 3200 - 3136 = 64.",
-      "as": "৩২০০ ৰ তলৰ সৰ্বোচ্চ পূৰ্ণবৰ্গ ৩১৩৬, সেয়ে ৩২০০ - ৩১৩৬ = ৬৪ বিয়োগ কৰিব লাগে।"
-    }
-  },
-  {
-    "id": "square-cube-roots-060",
-    "q": {
-      "en": "What is the least number that must be subtracted from 4000 to make it a perfect square?",
-      "as": "৪০০০ ৰ পৰা আটাইতকৈ সৰু কোনটো সংখ্যা বিয়োগ কৰিলে ই পূৰ্ণবৰ্গ হ'ব?"
-    },
-    "options": [
-      {
-        "en": "96",
-        "as": "৯৬"
-      },
-      {
-        "en": "32",
-        "as": "৩২"
-      },
-      {
-        "en": "31",
-        "as": "৩১"
-      },
-      {
-        "en": "33",
-        "as": "৩৩"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "The largest square below 4000 is 63² = 3969, so subtract 4000 - 3969 = 31.",
-      "as": "৪০০০ ৰ তলৰ সৰ্বোচ্চ পূৰ্ণবৰ্গ ৩৯৬৯, সেয়ে ৪০০০ - ৩৯৬৯ = ৩১ বিয়োগ কৰিব লাগে।"
-    }
+      "en": "64^2 = 4096, so √4096 = 64. Correct answer: 64.",
+      "as": "৬৪^২ = ৪০৯৬, সেয়ে √৪০৯৬ = ৬৪। শুদ্ধ উত্তৰ: ৬৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "sqrt_perfect"
+    ],
+    "_kind": "sqrt_perfect",
+    "_args": [
+      4096
+    ],
+    "id": "square-cube-roots-003"
   },
   {
-    "id": "square-cube-roots-061",
     "q": {
-      "en": "What is the least number that must be subtracted from 4500 to make it a perfect square?",
-      "as": "৪৫০০ ৰ পৰা আটাইতকৈ সৰু কোনটো সংখ্যা বিয়োগ কৰিলে ই পূৰ্ণবৰ্গ হ'ব?"
+      "en": "What is the least number by which 252 must be divided so that the quotient is a perfect cube?",
+      "as": "২৫২ ক আটাইতকৈ সৰু কোনটো সংখ্যাৰে ভাগ কৰিলে ভাগফল পূৰ্ণঘন হ'ব?"
     },
     "options": [
       {
-        "en": "124",
-        "as": "১২৪"
+        "en": "504",
+        "as": "৫০৪"
       },
       {
-        "en": "11",
-        "as": "১১"
+        "en": "252",
+        "as": "২৫২"
       },
       {
-        "en": "12",
-        "as": "১২"
+        "en": "253",
+        "as": "২৫৩"
       },
       {
-        "en": "13",
-        "as": "১৩"
+        "en": "251",
+        "as": "২৫১"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "The largest square below 4500 is 67² = 4489, so subtract 4500 - 4489 = 11.",
-      "as": "৪৫০০ ৰ তলৰ সৰ্বোচ্চ পূৰ্ণবৰ্গ ৪৪৮৯, সেয়ে ৪৫০০ - ৪৪৮৯ = ১১ বিয়োগ কৰিব লাগে।"
-    }
+      "en": "Divide by 252 to remove the prime powers not divisible by 3. Correct answer: 252.",
+      "as": "৩ ৰে বিভাজ্য নহয় এনে মৌলিক ঘাত আঁতৰাবলৈ ২৫২ ৰে ভাগ কৰিব লাগে। শুদ্ধ উত্তৰ: ২৫২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "div_cube"
+    ],
+    "_kind": "div_cube",
+    "_args": [
+      252
+    ],
+    "id": "square-cube-roots-072"
+  },
+  {
+    "q": {
+      "en": "Find the least number to be subtracted from 7000 so that the result is a perfect cube.",
+      "as": "৭০০০ ৰ পৰা আটাইতকৈ সৰু কোনটো সংখ্যা বিয়োগ কৰিলে ফলাফল পূৰ্ণঘন হ'ব?"
+    },
+    "options": [
+      {
+        "en": "143",
+        "as": "১৪৩"
+      },
+      {
+        "en": "141",
+        "as": "১৪১"
+      },
+      {
+        "en": "142",
+        "as": "১৪২"
+      },
+      {
+        "en": "140",
+        "as": "১৪০"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The largest cube below 7000 is 19^3 = 6859; subtract 141. Correct answer: 141.",
+      "as": "৭০০০ তকৈ সৰু সৰ্বাধিক পূৰ্ণঘন ১৯^৩ = ৬৮৫৯; ১৪১ বিয়োগ কৰিব লাগে। শুদ্ধ উত্তৰ: ১৪১।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "sub_cube"
+    ],
+    "_kind": "sub_cube",
+    "_args": [
+      7000
+    ],
+    "id": "square-cube-roots-080"
+  },
+  {
+    "q": {
+      "en": "Find the square root of 5625.",
+      "as": "৫৬২৫ ৰ বৰ্গমূল নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "77",
+        "as": "৭৭"
+      },
+      {
+        "en": "75",
+        "as": "৭৫"
+      },
+      {
+        "en": "76",
+        "as": "৭৬"
+      },
+      {
+        "en": "74",
+        "as": "৭৪"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "75^2 = 5625, so √5625 = 75. Correct answer: 75.",
+      "as": "৭৫^২ = ৫৬২৫, সেয়ে √৫৬২৫ = ৭৫। শুদ্ধ উত্তৰ: ৭৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Square_root",
+    "difficulty": "hard",
+    "tags": [
+      "square-cube-roots",
+      "sqrt_perfect"
+    ],
+    "_kind": "sqrt_perfect",
+    "_args": [
+      5625
+    ],
+    "id": "square-cube-roots-004"
   }
 ]

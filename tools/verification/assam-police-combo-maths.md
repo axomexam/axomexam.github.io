@@ -12,10 +12,13 @@ algebra-data-interpretation}/question-001.json`.
 1. Every generated item carries a sidecar record in
    `tools/verification/combo-maths-<leaf>.json` with the rule kind and the
    numbers taken from the stem.
-2. `python3 tools/verify-combo-maths.py` recomputes the key from those numbers
-   with `math.gcd` / `math.lcm` / `fractions.Fraction` / `decimal.Decimal`,
-   independently of the writer, and checks that the recomputed value is the
-   option at the key index. It also checks four distinct options, a valid key
+2. The first four banks (`hcf-lcm`, `fractions-decimals`, `square-cube-roots`,
+   `surds-indices`) are now hard-level 30-type sets and use
+   `python3 tools/verify-hard-maths.py`, which rebuilds every key from the
+   manifest `kind` and `args`. The other fifteen banks use
+   `python3 tools/verify-combo-maths.py`, which recomputes the key with
+   `math.gcd` / `math.lcm` / `fractions.Fraction` / `decimal.Decimal`
+   independently of the writer. Both check four distinct options, a valid key
    index, both languages present, and a balanced key spread.
 3. For relation and "which lies between" items the verifier additionally proves
    that exactly one option is true, so a distractor cannot also be correct.
@@ -24,7 +27,9 @@ algebra-data-interpretation}/question-001.json`.
    combined formula, the item is marked "standard rule, recomputed" rather than
    "verbatim".
 
-Result: **2,261/2,261 generated items recomputed and matched** (19 banks x 119).
+Result: **2,280/2,280 items recomputed and matched** — 480 hard items in the
+first four banks by `verify-hard-maths.py`, and 1,800 items in the other fifteen
+banks by `verify-combo-maths.py`.
 The nineteen pre-existing sample items (001 in each bank) were checked by hand:
 LCM(12,18) = 36; 3/8 = 0.375; √1764 = 42; 2³ x 2⁴ = 2⁷ = 128; 15% of 240 = 36;
 Rs 500 -> Rs 575 gives 15% profit; 25% off Rs 800 gives Rs 600; SI on Rs 5,000
@@ -169,3 +174,26 @@ The four opening banks (`hcf-lcm`, `fractions-decimals`, `square-cube-roots`,
 120 items and their ids, but interleaves the hardest item from each type first
 so page 1 opens with multi-step questions. `--check` fails if the order drifts.
 The verifier, audit, key-balance and render checks were re-run after ordering.
+
+
+## Hard four banks rebuilt (30 Nov 2026)
+
+The four opening leaves were replaced with **30 question types x 4 parameter
+variants = 120 items each** (480 total). The builders are
+`tools/gen_hard_maths_four.py`, `tools/hard_maths_frac.py`,
+`tools/hard_maths_roots.py` and `tools/hard_maths_surds.py`.
+
+Each item stores `difficulty: "hard"`, topic/type tags and a Wikipedia concept
+URL in `source`. Seven concept URLs were checked and returned HTTP 200:
+`Greatest_common_divisor`, `Least_common_multiple`, `Fraction`, `Decimal`,
+`Square_root`, `Cube_root`, `Exponentiation`. Every numeric answer is
+recomputed from the stem; no item is marked unverified.
+
+Gates:
+
+- `python3 tools/verify-hard-maths.py` -> 4 x 120 checked, `OK`.
+- `python3 tools/audit-combo-banks.py --dir ... hcf-lcm fractions-decimals square-cube-roots surds-indices --near`
+  -> `checked 480 items in 4 bank(s)` / `OK`; `same-number near-duplicates >= 0.90: 0`.
+- `python3 tools/render-combo-qa.py --check` -> `drift: 0`.
+- `node tools/build-question-counts.js`, `node tools/sync-sitemap-alts.js`,
+  `node tools/seo-audit.js` all clean for the standard fields.
