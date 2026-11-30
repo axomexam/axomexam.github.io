@@ -5714,3 +5714,61 @@ question banks for the three new leaves will be written later.
   `examsTotal=74895`. The new leaves correctly show 0 questions.
 - `node tools/sync-sitemap-alts.js --check` still reports 3,022 URLs with 0
   missing twins/alts; these pages are noindex and are not sitemap entries.
+
+## Session record — 29 Nov 2026 Indian History & Polity five banks
+
+Filled the five leaves under
+`data/exams/assam-police-combo/general-awareness-gk-current-affairs/indian-history-polity/`:
+
+- `ancient-india` — 312 bilingual items
+- `medieval-india` — 312 bilingual items
+- `modern-india` — 312 bilingual items
+- `indian-constitution` — 312 bilingual items
+- `parliament-president-supreme-court` — 312 bilingual items
+
+Generator: `tools/gen-indian-history-polity.py`. It pools and classifies
+existing verified items, rejects grammar/reading/non-factual patterns, removes
+exact and near-duplicates (same-answer Jaccard >= 0.72, different-answer
+Jaccard >= 0.86, or SequenceMatcher >= 0.90), balances the key, and assigns a
+Wikipedia source to every item. Renderer:
+`tools/render-indian-history-polity.py` writes the 312-item EN and AS static
+blocks.
+
+Owner condition recorded again: **every answer and every explanation must be
+correct, and every item must be checked against Wikipedia first.** If
+Wikipedia has no usable article, use a second authoritative source and record
+that fallback; only then use our own worked data. Re-verify after every
+regeneration. This is a permanent rule for all banks, not only this batch.
+
+Verification done in this pass:
+
+- 159 unique Wikipedia source URLs; all returned HTTP 200.
+- Answer/source token-support pass plus manual review of the weakest matches.
+- Fixed source routing: Harshavardhana -> `Harsha`, Kalinga war -> `Kalinga_War`,
+  Mathura school -> `Mathura_art`, Kharavela, Rajendra Chola I, Sushruta,
+  Rudradaman I, Varahamihira, Kalidasa, Faxian, Panchatantra, Natya Shastra,
+  Manusmriti, Chanhudaro, Hunsgi and Brihat Samhita pages.
+- Split Maurya and Gupta matching so Chandragupta II no longer sources the
+  Maurya article.
+- Removed flawed items: the "Sikh prince remained loyal" item and the
+  "Speaker can be removed by a no-confidence resolution" item. The correct
+  Speaker rule is a resolution passed by a majority of all then members
+  (already covered by `parliament-president-supreme-court-096`).
+- Removed redundant duplicates (M. N. Roy Constituent Assembly pair,
+  Ambedkar drafting-committee pair, 42nd Amendment pair, Surat factory pair,
+  political-cause-of-1857 pair).
+
+Gates run:
+
+- `python3 tools/audit-combo-banks.py --dir ... ancient-india medieval-india modern-india indian-constitution parliament-president-supreme-court`
+  -> `checked 1560 items in 5 bank(s)` / `OK`.
+- `python3 tools/render-indian-history-polity.py`
+  -> 312 questions written to each EN and AS page.
+- `python3 tools/render-indian-history-polity.py --check`
+  -> `drift: 0`.
+- `node tools/build-question-counts.js`
+  -> 335 topics, 740 exam sections, `examsTotal=76453`, `topicsTotal=979`.
+- `node tools/sync-sitemap-alts.js --check`
+  -> 3,022 URLs, 0 missing twins, 0 missing alts.
+- `node tools/seo-audit.js`
+  -> 0 missing H1, description, canonical or JSON-LD; 0 duplicate descriptions.
