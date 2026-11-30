@@ -2,14 +2,370 @@
   {
     "id": "number-alphabet-series-001",
     "q": {
-      "en": "Find the next number in the series: 2, 6, 12, 20, 30, ?",
-      "as": "শৃংখলাটোৰ পৰৱৰ্তী সংখ্যা নিৰ্ণয় কৰা: ২, ৬, ১২, ২০, ৩০, ?"
+      "en": "Find the next term: 9, 15, 21, 27, 33, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৯, ১৫, ২১, ২৭, ৩৩, ?"
+    },
+    "options": [
+      {
+        "en": "38",
+        "as": "৩৮"
+      },
+      {
+        "en": "39",
+        "as": "৩৯"
+      },
+      {
+        "en": "40",
+        "as": "৪০"
+      },
+      {
+        "en": "33",
+        "as": "৩৩"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The series increases by 6 each time, so 33 + 6 = 39.",
+      "as": "শৃংখলাটো প্ৰতিবাৰ ৬ ৰে বাঢ়ে, সেয়ে ৩৩ + ৬ = ৩৯।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-002",
+    "q": {
+      "en": "Find the next term: 95, 88, 81, 74, 67, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৯৫, ৮৮, ৮১, ৭৪, ৬৭, ?"
+    },
+    "options": [
+      {
+        "en": "60",
+        "as": "৬০"
+      },
+      {
+        "en": "59",
+        "as": "৫৯"
+      },
+      {
+        "en": "61",
+        "as": "৬১"
+      },
+      {
+        "en": "53",
+        "as": "৫৩"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The series decreases by 7 each time, so 67 - 7 = 60.",
+      "as": "শৃংখলাটো প্ৰতিবাৰ ৭ ৰে কমে, সেয়ে ৬৭ - ৭ = ৬০।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-003",
+    "q": {
+      "en": "Find the next term: 3, 11, 19, 27, 35, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৩, ১১, ১৯, ২৭, ৩৫, ?"
+    },
+    "options": [
+      {
+        "en": "42",
+        "as": "৪২"
+      },
+      {
+        "en": "43",
+        "as": "৪৩"
+      },
+      {
+        "en": "44",
+        "as": "৪৪"
+      },
+      {
+        "en": "35",
+        "as": "৩৫"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The series increases by 8 each time, so 35 + 8 = 43.",
+      "as": "শৃংখলাটো প্ৰতিবাৰ ৮ ৰে বাঢ়ে, সেয়ে ৩৫ + ৮ = ৪৩।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-004",
+    "q": {
+      "en": "Find the next term: 14, 23, 32, 41, 50, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ১৪, ২৩, ৩২, ৪১, ৫০, ?"
+    },
+    "options": [
+      {
+        "en": "59",
+        "as": "৫৯"
+      },
+      {
+        "en": "58",
+        "as": "৫৮"
+      },
+      {
+        "en": "60",
+        "as": "৬০"
+      },
+      {
+        "en": "50",
+        "as": "৫০"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The series increases by 9 each time, so 50 + 9 = 59.",
+      "as": "শৃংখলাটো প্ৰতিবাৰ ৯ ৰে বাঢ়ে, সেয়ে ৫০ + ৯ = ৫৯।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-005",
+    "q": {
+      "en": "Find the next term: 105, 96, 87, 78, 69, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ১০৫, ৯৬, ৮৭, ৭৮, ৬৯, ?"
+    },
+    "options": [
+      {
+        "en": "59",
+        "as": "৫৯"
+      },
+      {
+        "en": "60",
+        "as": "৬০"
+      },
+      {
+        "en": "61",
+        "as": "৬১"
+      },
+      {
+        "en": "51",
+        "as": "৫১"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The series decreases by 9 each time, so 69 - 9 = 60.",
+      "as": "শৃংখলাটো প্ৰতিবাৰ ৯ ৰে কমে, সেয়ে ৬৯ - ৯ = ৬০।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-006",
+    "q": {
+      "en": "Find the next term: 8, 15, 22, 29, 36, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৮, ১৫, ২২, ২৯, ৩৬, ?"
+    },
+    "options": [
+      {
+        "en": "42",
+        "as": "৪২"
+      },
+      {
+        "en": "44",
+        "as": "৪৪"
+      },
+      {
+        "en": "36",
+        "as": "৩৬"
+      },
+      {
+        "en": "43",
+        "as": "৪৩"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The series increases by 7 each time, so 36 + 7 = 43.",
+      "as": "শৃংখলাটো প্ৰতিবাৰ ৭ ৰে বাঢ়ে, সেয়ে ৩৬ + ৭ = ৪৩।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-007",
+    "q": {
+      "en": "Find the next term: 21, 28, 35, 42, 49, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ২১, ২৮, ৩৫, ৪২, ৪৯, ?"
+    },
+    "options": [
+      {
+        "en": "55",
+        "as": "৫৫"
+      },
+      {
+        "en": "57",
+        "as": "৫৭"
+      },
+      {
+        "en": "56",
+        "as": "৫৬"
+      },
+      {
+        "en": "49",
+        "as": "৪৯"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The series increases by 7 each time, so 49 + 7 = 56.",
+      "as": "শৃংখলাটো প্ৰতিবাৰ ৭ ৰে বাঢ়ে, সেয়ে ৪৯ + ৭ = ৫৬।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-008",
+    "q": {
+      "en": "Find the next term: 64, 58, 52, 46, 40, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৬৪, ৫৮, ৫২, ৪৬, ৪০, ?"
+    },
+    "options": [
+      {
+        "en": "34",
+        "as": "৩৪"
+      },
+      {
+        "en": "33",
+        "as": "৩৩"
+      },
+      {
+        "en": "35",
+        "as": "৩৫"
+      },
+      {
+        "en": "28",
+        "as": "২৮"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The series decreases by 6 each time, so 40 - 6 = 34.",
+      "as": "শৃংখলাটো প্ৰতিবাৰ ৬ ৰে কমে, সেয়ে ৪০ - ৬ = ৩৪।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-009",
+    "q": {
+      "en": "Find the next term: 6, 17, 28, 39, 50, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৬, ১৭, ২৮, ৩৯, ৫০, ?"
+    },
+    "options": [
+      {
+        "en": "60",
+        "as": "৬০"
+      },
+      {
+        "en": "62",
+        "as": "৬২"
+      },
+      {
+        "en": "61",
+        "as": "৬১"
+      },
+      {
+        "en": "50",
+        "as": "৫০"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The series increases by 11 each time, so 50 + 11 = 61.",
+      "as": "শৃংখলাটো প্ৰতিবাৰ ১১ ৰে বাঢ়ে, সেয়ে ৫০ + ১১ = ৬১।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-010",
+    "q": {
+      "en": "Find the next term: 130, 119, 108, 97, 86, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ১৩০, ১১৯, ১০৮, ৯৭, ৮৬, ?"
+    },
+    "options": [
+      {
+        "en": "74",
+        "as": "৭৪"
+      },
+      {
+        "en": "75",
+        "as": "৭৫"
+      },
+      {
+        "en": "76",
+        "as": "৭৬"
+      },
+      {
+        "en": "64",
+        "as": "৬৪"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The series decreases by 11 each time, so 86 - 11 = 75.",
+      "as": "শৃংখলাটো প্ৰতিবাৰ ১১ ৰে কমে, সেয়ে ৮৬ - ১১ = ৭৫।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-011",
+    "q": {
+      "en": "Find the next term: 2, 5, 10, 17, 26, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ২, ৫, ১০, ১৭, ২৬, ?"
     },
     "options": [
       {
         "en": "36",
         "as": "৩৬"
       },
+      {
+        "en": "38",
+        "as": "৩৮"
+      },
+      {
+        "en": "37",
+        "as": "৩৭"
+      },
+      {
+        "en": "27",
+        "as": "২৭"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The differences are 3, 5, 7, 9; the next difference is 11, so 26 + 11 = 37.",
+      "as": "পাৰ্থক্যসমূহ ৩, ৫, ৭, ৯; পৰৱৰ্তী পাৰ্থক্য ১১, সেয়ে ২৬ + ১১ = ৩৭।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-012",
+    "q": {
+      "en": "Find the next term: 3, 6, 11, 18, 27, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৩, ৬, ১১, ১৮, ২৭, ?"
+    },
+    "options": [
+      {
+        "en": "37",
+        "as": "৩৭"
+      },
+      {
+        "en": "39",
+        "as": "৩৯"
+      },
+      {
+        "en": "28",
+        "as": "২৮"
+      },
+      {
+        "en": "38",
+        "as": "৩৮"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The differences are 3, 5, 7, 9; the next difference is 11, so 27 + 11 = 38.",
+      "as": "পাৰ্থক্যসমূহ ৩, ৫, ৭, ৯; পৰৱৰ্তী পাৰ্থক্য ১১, সেয়ে ২৭ + ১১ = ৩৮।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-013",
+    "q": {
+      "en": "Find the next term: 6, 9, 14, 21, 30, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৬, ৯, ১৪, ২১, ৩০, ?"
+    },
+    "options": [
       {
         "en": "40",
         "as": "৪০"
@@ -19,14 +375,2628 @@
         "as": "৪২"
       },
       {
-        "en": "45",
-        "as": "৪৫"
+        "en": "31",
+        "as": "৩১"
+      },
+      {
+        "en": "41",
+        "as": "৪১"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The differences are 3, 5, 7, 9; the next difference is 11, so 30 + 11 = 41.",
+      "as": "পাৰ্থক্যসমূহ ৩, ৫, ৭, ৯; পৰৱৰ্তী পাৰ্থক্য ১১, সেয়ে ৩০ + ১১ = ৪১।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-014",
+    "q": {
+      "en": "Find the next term: 5, 8, 13, 20, 29, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৫, ৮, ১৩, ২০, ২৯, ?"
+    },
+    "options": [
+      {
+        "en": "39",
+        "as": "৩৯"
+      },
+      {
+        "en": "41",
+        "as": "৪১"
+      },
+      {
+        "en": "40",
+        "as": "৪০"
+      },
+      {
+        "en": "30",
+        "as": "৩০"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "The differences are 4, 6, 8, 10, so the next difference is 12 and 30 + 12 = 42.",
-      "as": "পাৰ্থক্যসমূহ ৪, ৬, ৮, ১০, সেয়ে পৰৱৰ্তী পাৰ্থক্য ১২ আৰু ৩০ + ১২ = ৪২।"
+      "en": "The differences are 3, 5, 7, 9; the next difference is 11, so 29 + 11 = 40.",
+      "as": "পাৰ্থক্যসমূহ ৩, ৫, ৭, ৯; পৰৱৰ্তী পাৰ্থক্য ১১, সেয়ে ২৯ + ১১ = ৪০।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-015",
+    "q": {
+      "en": "Find the next term: 10, 13, 18, 25, 34, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ১০, ১৩, ১৮, ২৫, ৩৪, ?"
+    },
+    "options": [
+      {
+        "en": "44",
+        "as": "৪৪"
+      },
+      {
+        "en": "46",
+        "as": "৪৬"
+      },
+      {
+        "en": "35",
+        "as": "৩৫"
+      },
+      {
+        "en": "45",
+        "as": "৪৫"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The differences are 3, 5, 7, 9; the next difference is 11, so 34 + 11 = 45.",
+      "as": "পাৰ্থক্যসমূহ ৩, ৫, ৭, ৯; পৰৱৰ্তী পাৰ্থক্য ১১, সেয়ে ৩৪ + ১১ = ৪৫।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-016",
+    "q": {
+      "en": "Find the next term: 2, 4, 10, 20, 34, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ২, ৪, ১০, ২০, ৩৪, ?"
+    },
+    "options": [
+      {
+        "en": "51",
+        "as": "৫১"
+      },
+      {
+        "en": "52",
+        "as": "৫২"
+      },
+      {
+        "en": "53",
+        "as": "৫৩"
+      },
+      {
+        "en": "35",
+        "as": "৩৫"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The differences are 2, 6, 10, 14; the next difference is 18, so 34 + 18 = 52.",
+      "as": "পাৰ্থক্যসমূহ ২, ৬, ১০, ১৪; পৰৱৰ্তী পাৰ্থক্য ১৮, সেয়ে ৩৪ + ১৮ = ৫২।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-017",
+    "q": {
+      "en": "Find the next term: 3, 5, 11, 21, 35, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৩, ৫, ১১, ২১, ৩৫, ?"
+    },
+    "options": [
+      {
+        "en": "52",
+        "as": "৫২"
+      },
+      {
+        "en": "54",
+        "as": "৫৪"
+      },
+      {
+        "en": "36",
+        "as": "৩৬"
+      },
+      {
+        "en": "53",
+        "as": "৫৩"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The differences are 2, 6, 10, 14; the next difference is 18, so 35 + 18 = 53.",
+      "as": "পাৰ্থক্যসমূহ ২, ৬, ১০, ১৪; পৰৱৰ্তী পাৰ্থক্য ১৮, সেয়ে ৩৫ + ১৮ = ৫৩।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-018",
+    "q": {
+      "en": "Find the next term: 5, 7, 13, 23, 37, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৫, ৭, ১৩, ২৩, ৩৭, ?"
+    },
+    "options": [
+      {
+        "en": "55",
+        "as": "৫৫"
+      },
+      {
+        "en": "54",
+        "as": "৫৪"
+      },
+      {
+        "en": "56",
+        "as": "৫৬"
+      },
+      {
+        "en": "38",
+        "as": "৩৮"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The differences are 2, 6, 10, 14; the next difference is 18, so 37 + 18 = 55.",
+      "as": "পাৰ্থক্যসমূহ ২, ৬, ১০, ১৪; পৰৱৰ্তী পাৰ্থক্য ১৮, সেয়ে ৩৭ + ১৮ = ৫৫।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-019",
+    "q": {
+      "en": "Find the next term: 1, 3, 9, 19, 33, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ১, ৩, ৯, ১৯, ৩৩, ?"
+    },
+    "options": [
+      {
+        "en": "50",
+        "as": "৫০"
+      },
+      {
+        "en": "52",
+        "as": "৫২"
+      },
+      {
+        "en": "51",
+        "as": "৫১"
+      },
+      {
+        "en": "34",
+        "as": "৩৪"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The differences are 2, 6, 10, 14; the next difference is 18, so 33 + 18 = 51.",
+      "as": "পাৰ্থক্যসমূহ ২, ৬, ১০, ১৪; পৰৱৰ্তী পাৰ্থক্য ১৮, সেয়ে ৩৩ + ১৮ = ৫১।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-020",
+    "q": {
+      "en": "Find the next term: 4, 6, 12, 22, 36, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৪, ৬, ১২, ২২, ৩৬, ?"
+    },
+    "options": [
+      {
+        "en": "54",
+        "as": "৫৪"
+      },
+      {
+        "en": "53",
+        "as": "৫৩"
+      },
+      {
+        "en": "55",
+        "as": "৫৫"
+      },
+      {
+        "en": "37",
+        "as": "৩৭"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The differences are 2, 6, 10, 14; the next difference is 18, so 36 + 18 = 54.",
+      "as": "পাৰ্থক্যসমূহ ২, ৬, ১০, ১৪; পৰৱৰ্তী পাৰ্থক্য ১৮, সেয়ে ৩৬ + ১৮ = ৫৪।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-021",
+    "q": {
+      "en": "Find the next term: 3, 6, 12, 24, 48, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৩, ৬, ১২, ২৪, ৪৮, ?"
+    },
+    "options": [
+      {
+        "en": "96",
+        "as": "৯৬"
+      },
+      {
+        "en": "95",
+        "as": "৯৫"
+      },
+      {
+        "en": "97",
+        "as": "৯৭"
+      },
+      {
+        "en": "80",
+        "as": "৮০"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Each term is multiplied by 2: 48 x 2 = 96.",
+      "as": "প্ৰতিটো পদ ২ ৰে পূৰণ কৰা হয়: ৪৮ x ২ = ৯৬।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-022",
+    "q": {
+      "en": "Find the next term: 2, 6, 18, 54, 162, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ২, ৬, ১৮, ৫৪, ১৬২, ?"
+    },
+    "options": [
+      {
+        "en": "485",
+        "as": "৪৮৫"
+      },
+      {
+        "en": "487",
+        "as": "৪৮৭"
+      },
+      {
+        "en": "432",
+        "as": "৪৩২"
+      },
+      {
+        "en": "486",
+        "as": "৪৮৬"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Each term is multiplied by 3: 162 x 3 = 486.",
+      "as": "প্ৰতিটো পদ ৩ ৰে পূৰণ কৰা হয়: ১৬২ x ৩ = ৪৮৬।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-023",
+    "q": {
+      "en": "Find the next term: 5, 10, 20, 40, 80, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৫, ১০, ২০, ৪০, ৮০, ?"
+    },
+    "options": [
+      {
+        "en": "159",
+        "as": "১৫৯"
+      },
+      {
+        "en": "161",
+        "as": "১৬১"
+      },
+      {
+        "en": "134",
+        "as": "১৩৪"
+      },
+      {
+        "en": "160",
+        "as": "১৬০"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Each term is multiplied by 2: 80 x 2 = 160.",
+      "as": "প্ৰতিটো পদ ২ ৰে পূৰণ কৰা হয়: ৮০ x ২ = ১৬০।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-024",
+    "q": {
+      "en": "Find the next term: 4, 12, 36, 108, 324, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৪, ১২, ৩৬, ১০৮, ৩২৪, ?"
+    },
+    "options": [
+      {
+        "en": "971",
+        "as": "৯৭১"
+      },
+      {
+        "en": "973",
+        "as": "৯৭৩"
+      },
+      {
+        "en": "864",
+        "as": "৮৬৪"
+      },
+      {
+        "en": "972",
+        "as": "৯৭২"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Each term is multiplied by 3: 324 x 3 = 972.",
+      "as": "প্ৰতিটো পদ ৩ ৰে পূৰণ কৰা হয়: ৩২৪ x ৩ = ৯৭২।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-025",
+    "q": {
+      "en": "Find the next term: 7, 14, 28, 56, 112, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৭, ১৪, ২৮, ৫৬, ১১২, ?"
+    },
+    "options": [
+      {
+        "en": "223",
+        "as": "২২৩"
+      },
+      {
+        "en": "225",
+        "as": "২২৫"
+      },
+      {
+        "en": "224",
+        "as": "২২৪"
+      },
+      {
+        "en": "187",
+        "as": "১৮৭"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Each term is multiplied by 2: 112 x 2 = 224.",
+      "as": "প্ৰতিটো পদ ২ ৰে পূৰণ কৰা হয়: ১১২ x ২ = ২২৪।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-026",
+    "q": {
+      "en": "Find the next term: 9, 27, 81, 243, 729, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৯, ২৭, ৮১, ২৪৩, ৭২৯, ?"
+    },
+    "options": [
+      {
+        "en": "2187",
+        "as": "২১৮৭"
+      },
+      {
+        "en": "2186",
+        "as": "২১৮৬"
+      },
+      {
+        "en": "2188",
+        "as": "২১৮৮"
+      },
+      {
+        "en": "1944",
+        "as": "১৯৪৪"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Each term is multiplied by 3: 729 x 3 = 2187.",
+      "as": "প্ৰতিটো পদ ৩ ৰে পূৰণ কৰা হয়: ৭২৯ x ৩ = ২১৮৭।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-027",
+    "q": {
+      "en": "Find the next term: 2, 8, 32, 128, 512, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ২, ৮, ৩২, ১২৮, ৫১২, ?"
+    },
+    "options": [
+      {
+        "en": "2047",
+        "as": "২০৪৭"
+      },
+      {
+        "en": "2048",
+        "as": "২০৪৮"
+      },
+      {
+        "en": "2049",
+        "as": "২০৪৯"
+      },
+      {
+        "en": "1878",
+        "as": "১৮৭৮"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Each term is multiplied by 4: 512 x 4 = 2048.",
+      "as": "প্ৰতিটো পদ ৪ ৰে পূৰণ কৰা হয়: ৫১২ x ৪ = ২০৪৮।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-028",
+    "q": {
+      "en": "Find the next term: 6, 12, 24, 48, 96, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৬, ১২, ২৪, ৪৮, ৯৬, ?"
+    },
+    "options": [
+      {
+        "en": "191",
+        "as": "১৯১"
+      },
+      {
+        "en": "193",
+        "as": "১৯৩"
+      },
+      {
+        "en": "192",
+        "as": "১৯২"
+      },
+      {
+        "en": "160",
+        "as": "১৬০"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Each term is multiplied by 2: 96 x 2 = 192.",
+      "as": "প্ৰতিটো পদ ২ ৰে পূৰণ কৰা হয়: ৯৬ x ২ = ১৯২।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-029",
+    "q": {
+      "en": "Find the next term: 8, 24, 72, 216, 648, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৮, ২৪, ৭২, ২১৬, ৬৪৮, ?"
+    },
+    "options": [
+      {
+        "en": "1943",
+        "as": "১৯৪৩"
+      },
+      {
+        "en": "1945",
+        "as": "১৯৪৫"
+      },
+      {
+        "en": "1728",
+        "as": "১৭২৮"
+      },
+      {
+        "en": "1944",
+        "as": "১৯৪৪"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Each term is multiplied by 3: 648 x 3 = 1944.",
+      "as": "প্ৰতিটো পদ ৩ ৰে পূৰণ কৰা হয়: ৬৪৮ x ৩ = ১৯৪৪।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-030",
+    "q": {
+      "en": "Find the next term: 10, 20, 40, 80, 160, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ১০, ২০, ৪০, ৮০, ১৬০, ?"
+    },
+    "options": [
+      {
+        "en": "319",
+        "as": "৩১৯"
+      },
+      {
+        "en": "321",
+        "as": "৩২১"
+      },
+      {
+        "en": "267",
+        "as": "২৬৭"
+      },
+      {
+        "en": "320",
+        "as": "৩২০"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Each term is multiplied by 2: 160 x 2 = 320.",
+      "as": "প্ৰতিটো পদ ২ ৰে পূৰণ কৰা হয়: ১৬০ x ২ = ৩২০।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-031",
+    "q": {
+      "en": "Find the next term: 4, 9, 7, 12, 10, 15, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৪, ৯, ৭, ১২, ১০, ১৫, ?"
+    },
+    "options": [
+      {
+        "en": "13",
+        "as": "১৩"
+      },
+      {
+        "en": "12",
+        "as": "১২"
+      },
+      {
+        "en": "14",
+        "as": "১৪"
+      },
+      {
+        "en": "10",
+        "as": "১০"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "There are two alternating series. The odd-position terms 4, 7, 10 increase by 3, so the next odd-position term is 13.",
+      "as": "দুটা পৰ্যায়ক্ৰমে শৃংখলা গঠন কৰিছে। অযুগ্ম স্থানৰ পদ ৪, ৭, ১০ প্ৰতিবাৰ ৩ ৰে বাঢ়ে, সেয়ে পৰৱৰ্তী অযুগ্ম স্থানৰ পদ ১৩।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-032",
+    "q": {
+      "en": "Find the next term: 2, 5, 4, 7, 6, 9, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ২, ৫, ৪, ৭, ৬, ৯, ?"
+    },
+    "options": [
+      {
+        "en": "7",
+        "as": "৭"
+      },
+      {
+        "en": "9",
+        "as": "৯"
+      },
+      {
+        "en": "8",
+        "as": "৮"
+      },
+      {
+        "en": "6",
+        "as": "৬"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "There are two alternating series. The odd-position terms 2, 4, 6 increase by 2, so the next odd-position term is 8.",
+      "as": "দুটা পৰ্যায়ক্ৰমে শৃংখলা গঠন কৰিছে। অযুগ্ম স্থানৰ পদ ২, ৪, ৬ প্ৰতিবাৰ ২ ৰে বাঢ়ে, সেয়ে পৰৱৰ্তী অযুগ্ম স্থানৰ পদ ৮।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-033",
+    "q": {
+      "en": "Find the next term: 10, 20, 13, 23, 16, 26, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ১০, ২০, ১৩, ২৩, ১৬, ২৬, ?"
+    },
+    "options": [
+      {
+        "en": "19",
+        "as": "১৯"
+      },
+      {
+        "en": "18",
+        "as": "১৮"
+      },
+      {
+        "en": "20",
+        "as": "২০"
+      },
+      {
+        "en": "16",
+        "as": "১৬"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "There are two alternating series. The odd-position terms 10, 13, 16 increase by 3, so the next odd-position term is 19.",
+      "as": "দুটা পৰ্যায়ক্ৰমে শৃংখলা গঠন কৰিছে। অযুগ্ম স্থানৰ পদ ১০, ১৩, ১৬ প্ৰতিবাৰ ৩ ৰে বাঢ়ে, সেয়ে পৰৱৰ্তী অযুগ্ম স্থানৰ পদ ১৯।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-034",
+    "q": {
+      "en": "Find the next term: 3, 7, 6, 10, 9, 13, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৩, ৭, ৬, ১০, ৯, ১৩, ?"
+    },
+    "options": [
+      {
+        "en": "11",
+        "as": "১১"
+      },
+      {
+        "en": "13",
+        "as": "১৩"
+      },
+      {
+        "en": "9",
+        "as": "৯"
+      },
+      {
+        "en": "12",
+        "as": "১২"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "There are two alternating series. The odd-position terms 3, 6, 9 increase by 3, so the next odd-position term is 12.",
+      "as": "দুটা পৰ্যায়ক্ৰমে শৃংখলা গঠন কৰিছে। অযুগ্ম স্থানৰ পদ ৩, ৬, ৯ প্ৰতিবাৰ ৩ ৰে বাঢ়ে, সেয়ে পৰৱৰ্তী অযুগ্ম স্থানৰ পদ ১২।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-035",
+    "q": {
+      "en": "Find the next term: 12, 18, 15, 21, 18, 24, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ১২, ১৮, ১৫, ২১, ১৮, ২৪, ?"
+    },
+    "options": [
+      {
+        "en": "21",
+        "as": "২১"
+      },
+      {
+        "en": "20",
+        "as": "২০"
+      },
+      {
+        "en": "22",
+        "as": "২২"
+      },
+      {
+        "en": "18",
+        "as": "১৮"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "There are two alternating series. The odd-position terms 12, 15, 18 increase by 3, so the next odd-position term is 21.",
+      "as": "দুটা পৰ্যায়ক্ৰমে শৃংখলা গঠন কৰিছে। অযুগ্ম স্থানৰ পদ ১২, ১৫, ১৮ প্ৰতিবাৰ ৩ ৰে বাঢ়ে, সেয়ে পৰৱৰ্তী অযুগ্ম স্থানৰ পদ ২১।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-036",
+    "q": {
+      "en": "Find the next term: 5, 11, 8, 14, 11, 17, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৫, ১১, ৮, ১৪, ১১, ১৭, ?"
+    },
+    "options": [
+      {
+        "en": "13",
+        "as": "১৩"
+      },
+      {
+        "en": "14",
+        "as": "১৪"
+      },
+      {
+        "en": "15",
+        "as": "১৫"
+      },
+      {
+        "en": "11",
+        "as": "১১"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "There are two alternating series. The odd-position terms 5, 8, 11 increase by 3, so the next odd-position term is 14.",
+      "as": "দুটা পৰ্যায়ক্ৰমে শৃংখলা গঠন কৰিছে। অযুগ্ম স্থানৰ পদ ৫, ৮, ১১ প্ৰতিবাৰ ৩ ৰে বাঢ়ে, সেয়ে পৰৱৰ্তী অযুগ্ম স্থানৰ পদ ১৪।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-037",
+    "q": {
+      "en": "Find the next term: 20, 25, 18, 23, 16, 21, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ২০, ২৫, ১৮, ২৩, ১৬, ২১, ?"
+    },
+    "options": [
+      {
+        "en": "13",
+        "as": "১৩"
+      },
+      {
+        "en": "14",
+        "as": "১৪"
+      },
+      {
+        "en": "15",
+        "as": "১৫"
+      },
+      {
+        "en": "12",
+        "as": "১২"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "There are two alternating series. The odd-position terms 20, 18, 16 decrease by 2, so the next odd-position term is 14.",
+      "as": "দুটা পৰ্যায়ক্ৰমে শৃংখলা গঠন কৰিছে। অযুগ্ম স্থানৰ পদ ২০, ১৮, ১৬ প্ৰতিবাৰ ২ ৰে কমে, সেয়ে পৰৱৰ্তী অযুগ্ম স্থানৰ পদ ১৪।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-038",
+    "q": {
+      "en": "Find the next term: 7, 14, 10, 17, 13, 20, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৭, ১৪, ১০, ১৭, ১৩, ২০, ?"
+    },
+    "options": [
+      {
+        "en": "16",
+        "as": "১৬"
+      },
+      {
+        "en": "15",
+        "as": "১৫"
+      },
+      {
+        "en": "17",
+        "as": "১৭"
+      },
+      {
+        "en": "13",
+        "as": "১৩"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "There are two alternating series. The odd-position terms 7, 10, 13 increase by 3, so the next odd-position term is 16.",
+      "as": "দুটা পৰ্যায়ক্ৰমে শৃংখলা গঠন কৰিছে। অযুগ্ম স্থানৰ পদ ৭, ১০, ১৩ প্ৰতিবাৰ ৩ ৰে বাঢ়ে, সেয়ে পৰৱৰ্তী অযুগ্ম স্থানৰ পদ ১৬।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-039",
+    "q": {
+      "en": "Find the next term: 9, 15, 12, 18, 15, 21, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৯, ১৫, ১২, ১৮, ১৫, ২১, ?"
+    },
+    "options": [
+      {
+        "en": "18",
+        "as": "১৮"
+      },
+      {
+        "en": "17",
+        "as": "১৭"
+      },
+      {
+        "en": "19",
+        "as": "১৯"
+      },
+      {
+        "en": "15",
+        "as": "১৫"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "There are two alternating series. The odd-position terms 9, 12, 15 increase by 3, so the next odd-position term is 18.",
+      "as": "দুটা পৰ্যায়ক্ৰমে শৃংখলা গঠন কৰিছে। অযুগ্ম স্থানৰ পদ ৯, ১২, ১৫ প্ৰতিবাৰ ৩ ৰে বাঢ়ে, সেয়ে পৰৱৰ্তী অযুগ্ম স্থানৰ পদ ১৮।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-040",
+    "q": {
+      "en": "Find the next term: 11, 17, 14, 20, 17, 23, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ১১, ১৭, ১৪, ২০, ১৭, ২৩, ?"
+    },
+    "options": [
+      {
+        "en": "20",
+        "as": "২০"
+      },
+      {
+        "en": "19",
+        "as": "১৯"
+      },
+      {
+        "en": "21",
+        "as": "২১"
+      },
+      {
+        "en": "17",
+        "as": "১৭"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "There are two alternating series. The odd-position terms 11, 14, 17 increase by 3, so the next odd-position term is 20.",
+      "as": "দুটা পৰ্যায়ক্ৰমে শৃংখলা গঠন কৰিছে। অযুগ্ম স্থানৰ পদ ১১, ১৪, ১৭ প্ৰতিবাৰ ৩ ৰে বাঢ়ে, সেয়ে পৰৱৰ্তী অযুগ্ম স্থানৰ পদ ২০।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-041",
+    "q": {
+      "en": "Find the next term: 1, 4, 9, 16, 25, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ১, ৪, ৯, ১৬, ২৫, ?"
+    },
+    "options": [
+      {
+        "en": "35",
+        "as": "৩৫"
+      },
+      {
+        "en": "37",
+        "as": "৩৭"
+      },
+      {
+        "en": "30",
+        "as": "৩০"
+      },
+      {
+        "en": "36",
+        "as": "৩৬"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "These are 1^2, 2^2, 3^2, 4^2, 5^2 in order; the next is 6^2 = 36.",
+      "as": "এইবোৰ ক্ৰমে ১^২, ২^২, ৩^২, ৪^২, ৫^২; পৰৱৰ্তীটো ৬^২ = ৩৬।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-042",
+    "q": {
+      "en": "Find the next term: 4, 9, 16, 25, 36, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৪, ৯, ১৬, ২৫, ৩৬, ?"
+    },
+    "options": [
+      {
+        "en": "48",
+        "as": "৪৮"
+      },
+      {
+        "en": "49",
+        "as": "৪৯"
+      },
+      {
+        "en": "50",
+        "as": "৫০"
+      },
+      {
+        "en": "42",
+        "as": "৪২"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "These are 2^2, 3^2, 4^2, 5^2, 6^2 in order; the next is 7^2 = 49.",
+      "as": "এইবোৰ ক্ৰমে ২^২, ৩^২, ৪^২, ৫^২, ৬^২; পৰৱৰ্তীটো ৭^২ = ৪৯।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-043",
+    "q": {
+      "en": "Find the next term: 9, 16, 25, 36, 49, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৯, ১৬, ২৫, ৩৬, ৪৯, ?"
+    },
+    "options": [
+      {
+        "en": "64",
+        "as": "৬৪"
+      },
+      {
+        "en": "63",
+        "as": "৬৩"
+      },
+      {
+        "en": "65",
+        "as": "৬৫"
+      },
+      {
+        "en": "56",
+        "as": "৫৬"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "These are 3^2, 4^2, 5^2, 6^2, 7^2 in order; the next is 8^2 = 64.",
+      "as": "এইবোৰ ক্ৰমে ৩^২, ৪^২, ৫^২, ৬^২, ৭^২; পৰৱৰ্তীটো ৮^২ = ৬৪।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-044",
+    "q": {
+      "en": "Find the next term: 16, 25, 36, 49, 64, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ১৬, ২৫, ৩৬, ৪৯, ৬৪, ?"
+    },
+    "options": [
+      {
+        "en": "80",
+        "as": "৮০"
+      },
+      {
+        "en": "81",
+        "as": "৮১"
+      },
+      {
+        "en": "82",
+        "as": "৮২"
+      },
+      {
+        "en": "72",
+        "as": "৭২"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "These are 4^2, 5^2, 6^2, 7^2, 8^2 in order; the next is 9^2 = 81.",
+      "as": "এইবোৰ ক্ৰমে ৪^২, ৫^২, ৬^২, ৭^২, ৮^২; পৰৱৰ্তীটো ৯^২ = ৮১।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-045",
+    "q": {
+      "en": "Find the next term: 1, 8, 27, 64, 125, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ১, ৮, ২৭, ৬৪, ১২৫, ?"
+    },
+    "options": [
+      {
+        "en": "216",
+        "as": "২১৬"
+      },
+      {
+        "en": "215",
+        "as": "২১৫"
+      },
+      {
+        "en": "217",
+        "as": "২১৭"
+      },
+      {
+        "en": "180",
+        "as": "১৮০"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "These are 1^3, 2^3, 3^3, 4^3, 5^3 in order; the next is 6^3 = 216.",
+      "as": "এইবোৰ ক্ৰমে ১^৩, ২^৩, ৩^৩, ৪^৩, ৫^৩; পৰৱৰ্তীটো ৬^৩ = ২১৬।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-046",
+    "q": {
+      "en": "Find the next term: 8, 27, 64, 125, 216, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৮, ২৭, ৬৪, ১২৫, ২১৬, ?"
+    },
+    "options": [
+      {
+        "en": "342",
+        "as": "৩৪২"
+      },
+      {
+        "en": "344",
+        "as": "৩৪৪"
+      },
+      {
+        "en": "294",
+        "as": "২৯৪"
+      },
+      {
+        "en": "343",
+        "as": "৩৪৩"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "These are 2^3, 3^3, 4^3, 5^3, 6^3 in order; the next is 7^3 = 343.",
+      "as": "এইবোৰ ক্ৰমে ২^৩, ৩^৩, ৪^৩, ৫^৩, ৬^৩; পৰৱৰ্তীটো ৭^৩ = ৩৪৩।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-047",
+    "q": {
+      "en": "Find the next term: 27, 64, 125, 216, 343, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ২৭, ৬৪, ১২৫, ২১৬, ৩৪৩, ?"
+    },
+    "options": [
+      {
+        "en": "511",
+        "as": "৫১১"
+      },
+      {
+        "en": "513",
+        "as": "৫১৩"
+      },
+      {
+        "en": "512",
+        "as": "৫১২"
+      },
+      {
+        "en": "448",
+        "as": "৪৪৮"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "These are 3^3, 4^3, 5^3, 6^3, 7^3 in order; the next is 8^3 = 512.",
+      "as": "এইবোৰ ক্ৰমে ৩^৩, ৪^৩, ৫^৩, ৬^৩, ৭^৩; পৰৱৰ্তীটো ৮^৩ = ৫১২।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-048",
+    "q": {
+      "en": "Find the next term: 2, 9, 28, 65, 126, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ২, ৯, ২৮, ৬৫, ১২৬, ?"
+    },
+    "options": [
+      {
+        "en": "216",
+        "as": "২১৬"
+      },
+      {
+        "en": "217",
+        "as": "২১৭"
+      },
+      {
+        "en": "218",
+        "as": "২১৮"
+      },
+      {
+        "en": "127",
+        "as": "১২৭"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The terms follow n^3 + 1: the next value is 217.",
+      "as": "পদবোৰ n^3 + 1 ধৰণ অনুসৰি আছে: পৰৱৰ্তী মান ২১৭।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-049",
+    "q": {
+      "en": "Find the next term: 0, 7, 26, 63, 124, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ০, ৭, ২৬, ৬৩, ১২৪, ?"
+    },
+    "options": [
+      {
+        "en": "214",
+        "as": "২১৪"
+      },
+      {
+        "en": "216",
+        "as": "২১৬"
+      },
+      {
+        "en": "125",
+        "as": "১২৫"
+      },
+      {
+        "en": "215",
+        "as": "২১৫"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The terms follow n^3 - 1: the next value is 215.",
+      "as": "পদবোৰ n^3 - 1 ধৰণ অনুসৰি আছে: পৰৱৰ্তী মান ২১৫।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-050",
+    "q": {
+      "en": "Find the next term: 4, 7, 12, 19, 28, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৪, ৭, ১২, ১৯, ২৮, ?"
+    },
+    "options": [
+      {
+        "en": "39",
+        "as": "৩৯"
+      },
+      {
+        "en": "38",
+        "as": "৩৮"
+      },
+      {
+        "en": "40",
+        "as": "৪০"
+      },
+      {
+        "en": "29",
+        "as": "২৯"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The terms follow n^2 + 3: the next value is 39.",
+      "as": "পদবোৰ n^2 + 3 ধৰণ অনুসৰি আছে: পৰৱৰ্তী মান ৩৯।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-051",
+    "q": {
+      "en": "Find the next term: 2, 3, 5, 7, 11, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ২, ৩, ৫, ৭, ১১, ?"
+    },
+    "options": [
+      {
+        "en": "12",
+        "as": "১২"
+      },
+      {
+        "en": "14",
+        "as": "১৪"
+      },
+      {
+        "en": "11",
+        "as": "১১"
+      },
+      {
+        "en": "13",
+        "as": "১৩"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "These are consecutive prime numbers; the next prime after 11 is 13.",
+      "as": "এইবোৰ ক্ৰমিক মৌলিক সংখ্যা; ১১ ৰ পিছৰ মৌলিক সংখ্যা ১৩।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-052",
+    "q": {
+      "en": "Find the next term: 3, 5, 7, 11, 13, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৩, ৫, ৭, ১১, ১৩, ?"
+    },
+    "options": [
+      {
+        "en": "16",
+        "as": "১৬"
+      },
+      {
+        "en": "18",
+        "as": "১৮"
+      },
+      {
+        "en": "17",
+        "as": "১৭"
+      },
+      {
+        "en": "15",
+        "as": "১৫"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "These are consecutive prime numbers; the next prime after 13 is 17.",
+      "as": "এইবোৰ ক্ৰমিক মৌলিক সংখ্যা; ১৩ ৰ পিছৰ মৌলিক সংখ্যা ১৭।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-053",
+    "q": {
+      "en": "Find the next term: 5, 7, 11, 13, 17, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৫, ৭, ১১, ১৩, ১৭, ?"
+    },
+    "options": [
+      {
+        "en": "18",
+        "as": "১৮"
+      },
+      {
+        "en": "20",
+        "as": "২০"
+      },
+      {
+        "en": "17",
+        "as": "১৭"
+      },
+      {
+        "en": "19",
+        "as": "১৯"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "These are consecutive prime numbers; the next prime after 17 is 19.",
+      "as": "এইবোৰ ক্ৰমিক মৌলিক সংখ্যা; ১৭ ৰ পিছৰ মৌলিক সংখ্যা ১৯।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-054",
+    "q": {
+      "en": "Find the next term: 7, 11, 13, 17, 19, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৭, ১১, ১৩, ১৭, ১৯, ?"
+    },
+    "options": [
+      {
+        "en": "22",
+        "as": "২২"
+      },
+      {
+        "en": "24",
+        "as": "২৪"
+      },
+      {
+        "en": "23",
+        "as": "২৩"
+      },
+      {
+        "en": "21",
+        "as": "২১"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "These are consecutive prime numbers; the next prime after 19 is 23.",
+      "as": "এইবোৰ ক্ৰমিক মৌলিক সংখ্যা; ১৯ ৰ পিছৰ মৌলিক সংখ্যা ২৩।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-055",
+    "q": {
+      "en": "Find the next term: 11, 13, 17, 19, 23, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ১১, ১৩, ১৭, ১৯, ২৩, ?"
+    },
+    "options": [
+      {
+        "en": "28",
+        "as": "২৮"
+      },
+      {
+        "en": "29",
+        "as": "২৯"
+      },
+      {
+        "en": "30",
+        "as": "৩০"
+      },
+      {
+        "en": "27",
+        "as": "২৭"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "These are consecutive prime numbers; the next prime after 23 is 29.",
+      "as": "এইবোৰ ক্ৰমিক মৌলিক সংখ্যা; ২৩ ৰ পিছৰ মৌলিক সংখ্যা ২৯।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-056",
+    "q": {
+      "en": "Find the next term: 13, 17, 19, 23, 29, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ১৩, ১৭, ১৯, ২৩, ২৯, ?"
+    },
+    "options": [
+      {
+        "en": "31",
+        "as": "৩১"
+      },
+      {
+        "en": "30",
+        "as": "৩০"
+      },
+      {
+        "en": "32",
+        "as": "৩২"
+      },
+      {
+        "en": "29",
+        "as": "২৯"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "These are consecutive prime numbers; the next prime after 29 is 31.",
+      "as": "এইবোৰ ক্ৰমিক মৌলিক সংখ্যা; ২৯ ৰ পিছৰ মৌলিক সংখ্যা ৩১।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-057",
+    "q": {
+      "en": "Find the next term: 17, 19, 23, 29, 31, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ১৭, ১৯, ২৩, ২৯, ৩১, ?"
+    },
+    "options": [
+      {
+        "en": "36",
+        "as": "৩৬"
+      },
+      {
+        "en": "38",
+        "as": "৩৮"
+      },
+      {
+        "en": "37",
+        "as": "৩৭"
+      },
+      {
+        "en": "35",
+        "as": "৩৫"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "These are consecutive prime numbers; the next prime after 31 is 37.",
+      "as": "এইবোৰ ক্ৰমিক মৌলিক সংখ্যা; ৩১ ৰ পিছৰ মৌলিক সংখ্যা ৩৭।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-058",
+    "q": {
+      "en": "Find the next term: 19, 23, 29, 31, 37, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ১৯, ২৩, ২৯, ৩১, ৩৭, ?"
+    },
+    "options": [
+      {
+        "en": "40",
+        "as": "৪০"
+      },
+      {
+        "en": "42",
+        "as": "৪২"
+      },
+      {
+        "en": "39",
+        "as": "৩৯"
+      },
+      {
+        "en": "41",
+        "as": "৪১"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "These are consecutive prime numbers; the next prime after 37 is 41.",
+      "as": "এইবোৰ ক্ৰমিক মৌলিক সংখ্যা; ৩৭ ৰ পিছৰ মৌলিক সংখ্যা ৪১।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-059",
+    "q": {
+      "en": "Find the next term: 23, 29, 31, 37, 41, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ২৩, ২৯, ৩১, ৩৭, ৪১, ?"
+    },
+    "options": [
+      {
+        "en": "43",
+        "as": "৪৩"
+      },
+      {
+        "en": "42",
+        "as": "৪২"
+      },
+      {
+        "en": "44",
+        "as": "৪৪"
+      },
+      {
+        "en": "41",
+        "as": "৪১"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "These are consecutive prime numbers; the next prime after 41 is 43.",
+      "as": "এইবোৰ ক্ৰমিক মৌলিক সংখ্যা; ৪১ ৰ পিছৰ মৌলিক সংখ্যা ৪৩।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-060",
+    "q": {
+      "en": "Find the next term: 29, 31, 37, 41, 43, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ২৯, ৩১, ৩৭, ৪১, ৪৩, ?"
+    },
+    "options": [
+      {
+        "en": "46",
+        "as": "৪৬"
+      },
+      {
+        "en": "47",
+        "as": "৪৭"
+      },
+      {
+        "en": "48",
+        "as": "৪৮"
+      },
+      {
+        "en": "45",
+        "as": "৪৫"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "These are consecutive prime numbers; the next prime after 43 is 47.",
+      "as": "এইবোৰ ক্ৰমিক মৌলিক সংখ্যা; ৪৩ ৰ পিছৰ মৌলিক সংখ্যা ৪৭।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-061",
+    "q": {
+      "en": "Find the next term: 3, 7, 15, 31, 63, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৩, ৭, ১৫, ৩১, ৬৩, ?"
+    },
+    "options": [
+      {
+        "en": "126",
+        "as": "১২৬"
+      },
+      {
+        "en": "127",
+        "as": "১২৭"
+      },
+      {
+        "en": "128",
+        "as": "১২৮"
+      },
+      {
+        "en": "96",
+        "as": "৯৬"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Each term is multiplied by 2 and then 1 is added: 63 x 2 + 1 = 127.",
+      "as": "প্ৰতিটো পদ ২ ৰে পূৰণ কৰি ১ যোগ কৰা হয়: ৬৩ x ২ + ১ = ১২৭।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-062",
+    "q": {
+      "en": "Find the next term: 2, 5, 11, 23, 47, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ২, ৫, ১১, ২৩, ৪৭, ?"
+    },
+    "options": [
+      {
+        "en": "94",
+        "as": "৯৪"
+      },
+      {
+        "en": "96",
+        "as": "৯৬"
+      },
+      {
+        "en": "95",
+        "as": "৯৫"
+      },
+      {
+        "en": "72",
+        "as": "৭২"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Each term is multiplied by 2 and then 1 is added: 47 x 2 + 1 = 95.",
+      "as": "প্ৰতিটো পদ ২ ৰে পূৰণ কৰি ১ যোগ কৰা হয়: ৪৭ x ২ + ১ = ৯৫।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-063",
+    "q": {
+      "en": "Find the next term: 4, 9, 19, 39, 79, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৪, ৯, ১৯, ৩৯, ৭৯, ?"
+    },
+    "options": [
+      {
+        "en": "158",
+        "as": "১৫৮"
+      },
+      {
+        "en": "160",
+        "as": "১৬০"
+      },
+      {
+        "en": "159",
+        "as": "১৫৯"
+      },
+      {
+        "en": "120",
+        "as": "১২০"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Each term is multiplied by 2 and then 1 is added: 79 x 2 + 1 = 159.",
+      "as": "প্ৰতিটো পদ ২ ৰে পূৰণ কৰি ১ যোগ কৰা হয়: ৭৯ x ২ + ১ = ১৫৯।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-064",
+    "q": {
+      "en": "Find the next term: 5, 11, 23, 47, 95, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৫, ১১, ২৩, ৪৭, ৯৫, ?"
+    },
+    "options": [
+      {
+        "en": "191",
+        "as": "১৯১"
+      },
+      {
+        "en": "190",
+        "as": "১৯০"
+      },
+      {
+        "en": "192",
+        "as": "১৯২"
+      },
+      {
+        "en": "144",
+        "as": "১৪৪"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Each term is multiplied by 2 and then 1 is added: 95 x 2 + 1 = 191.",
+      "as": "প্ৰতিটো পদ ২ ৰে পূৰণ কৰি ১ যোগ কৰা হয়: ৯৫ x ২ + ১ = ১৯১।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-065",
+    "q": {
+      "en": "Find the next term: 6, 13, 27, 55, 111, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৬, ১৩, ২৭, ৫৫, ১১১, ?"
+    },
+    "options": [
+      {
+        "en": "222",
+        "as": "২২২"
+      },
+      {
+        "en": "224",
+        "as": "২২৪"
+      },
+      {
+        "en": "168",
+        "as": "১৬৮"
+      },
+      {
+        "en": "223",
+        "as": "২২৩"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Each term is multiplied by 2 and then 1 is added: 111 x 2 + 1 = 223.",
+      "as": "প্ৰতিটো পদ ২ ৰে পূৰণ কৰি ১ যোগ কৰা হয়: ১১১ x ২ + ১ = ২২৩।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-066",
+    "q": {
+      "en": "Find the next term: 3, 10, 31, 94, 283, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৩, ১০, ৩১, ৯৪, ২৮৩, ?"
+    },
+    "options": [
+      {
+        "en": "849",
+        "as": "৮৪৯"
+      },
+      {
+        "en": "850",
+        "as": "৮৫০"
+      },
+      {
+        "en": "851",
+        "as": "৮৫১"
+      },
+      {
+        "en": "709",
+        "as": "৭০৯"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Each term is multiplied by 3 and then 1 is added: 283 x 3 + 1 = 850.",
+      "as": "প্ৰতিটো পদ ৩ ৰে পূৰণ কৰি ১ যোগ কৰা হয়: ২৮৩ x ৩ + ১ = ৮৫০।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-067",
+    "q": {
+      "en": "Find the next term: 2, 7, 22, 67, 202, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ২, ৭, ২২, ৬৭, ২০২, ?"
+    },
+    "options": [
+      {
+        "en": "606",
+        "as": "৬০৬"
+      },
+      {
+        "en": "608",
+        "as": "৬০৮"
+      },
+      {
+        "en": "506",
+        "as": "৫০৬"
+      },
+      {
+        "en": "607",
+        "as": "৬০৭"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Each term is multiplied by 3 and then 1 is added: 202 x 3 + 1 = 607.",
+      "as": "প্ৰতিটো পদ ৩ ৰে পূৰণ কৰি ১ যোগ কৰা হয়: ২০২ x ৩ + ১ = ৬০৭।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-068",
+    "q": {
+      "en": "Find the next term: 4, 13, 40, 121, 364, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৪, ১৩, ৪০, ১২১, ৩৬৪, ?"
+    },
+    "options": [
+      {
+        "en": "1092",
+        "as": "১০৯২"
+      },
+      {
+        "en": "1094",
+        "as": "১০৯৪"
+      },
+      {
+        "en": "1093",
+        "as": "১০৯৩"
+      },
+      {
+        "en": "911",
+        "as": "৯১১"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Each term is multiplied by 3 and then 1 is added: 364 x 3 + 1 = 1093.",
+      "as": "প্ৰতিটো পদ ৩ ৰে পূৰণ কৰি ১ যোগ কৰা হয়: ৩৬৪ x ৩ + ১ = ১০৯৩।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-069",
+    "q": {
+      "en": "Find the next term: 5, 16, 49, 148, 445, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৫, ১৬, ৪৯, ১৪৮, ৪৪৫, ?"
+    },
+    "options": [
+      {
+        "en": "1336",
+        "as": "১৩৩৬"
+      },
+      {
+        "en": "1335",
+        "as": "১৩৩৫"
+      },
+      {
+        "en": "1337",
+        "as": "১৩৩৭"
+      },
+      {
+        "en": "1114",
+        "as": "১১১৪"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Each term is multiplied by 3 and then 1 is added: 445 x 3 + 1 = 1336.",
+      "as": "প্ৰতিটো পদ ৩ ৰে পূৰণ কৰি ১ যোগ কৰা হয়: ৪৪৫ x ৩ + ১ = ১৩৩৬।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-070",
+    "q": {
+      "en": "Find the next term: 7, 15, 31, 63, 127, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ৭, ১৫, ৩১, ৬৩, ১২৭, ?"
+    },
+    "options": [
+      {
+        "en": "254",
+        "as": "২৫৪"
+      },
+      {
+        "en": "255",
+        "as": "২৫৫"
+      },
+      {
+        "en": "256",
+        "as": "২৫৬"
+      },
+      {
+        "en": "192",
+        "as": "১৯২"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Each term is multiplied by 2 and then 1 is added: 127 x 2 + 1 = 255.",
+      "as": "প্ৰতিটো পদ ২ ৰে পূৰণ কৰি ১ যোগ কৰা হয়: ১২৭ x ২ + ১ = ২৫৫।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-071",
+    "q": {
+      "en": "Find the next letter: D, F, H, J, ?",
+      "as": "পৰৱৰ্তী আখৰ নিৰ্ণয় কৰা: D, F, H, J, ?"
+    },
+    "options": [
+      {
+        "en": "K",
+        "as": "K"
+      },
+      {
+        "en": "M",
+        "as": "M"
+      },
+      {
+        "en": "L",
+        "as": "L"
+      },
+      {
+        "en": "N",
+        "as": "N"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The letters move 2 steps forward: D, F, H, J, so the next is L.",
+      "as": "আখৰবোৰ ২ ধাপ আগুৱায়: D, F, H, J, সেয়ে পৰৱৰ্তীটো L।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-072",
+    "q": {
+      "en": "Find the next letter: F, H, J, L, ?",
+      "as": "পৰৱৰ্তী আখৰ নিৰ্ণয় কৰা: F, H, J, L, ?"
+    },
+    "options": [
+      {
+        "en": "M",
+        "as": "M"
+      },
+      {
+        "en": "O",
+        "as": "O"
+      },
+      {
+        "en": "N",
+        "as": "N"
+      },
+      {
+        "en": "P",
+        "as": "P"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The letters move 2 steps forward: F, H, J, L, so the next is N.",
+      "as": "আখৰবোৰ ২ ধাপ আগুৱায়: F, H, J, L, সেয়ে পৰৱৰ্তীটো N।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-073",
+    "q": {
+      "en": "Find the next letter: C, E, G, I, ?",
+      "as": "পৰৱৰ্তী আখৰ নিৰ্ণয় কৰা: C, E, G, I, ?"
+    },
+    "options": [
+      {
+        "en": "J",
+        "as": "J"
+      },
+      {
+        "en": "K",
+        "as": "K"
+      },
+      {
+        "en": "L",
+        "as": "L"
+      },
+      {
+        "en": "M",
+        "as": "M"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The letters move 2 steps forward: C, E, G, I, so the next is K.",
+      "as": "আখৰবোৰ ২ ধাপ আগুৱায়: C, E, G, I, সেয়ে পৰৱৰ্তীটো K।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-074",
+    "q": {
+      "en": "Find the next letter: G, J, M, P, ?",
+      "as": "পৰৱৰ্তী আখৰ নিৰ্ণয় কৰা: G, J, M, P, ?"
+    },
+    "options": [
+      {
+        "en": "R",
+        "as": "R"
+      },
+      {
+        "en": "S",
+        "as": "S"
+      },
+      {
+        "en": "T",
+        "as": "T"
+      },
+      {
+        "en": "U",
+        "as": "U"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The letters move 3 steps forward: G, J, M, P, so the next is S.",
+      "as": "আখৰবোৰ ৩ ধাপ আগুৱায়: G, J, M, P, সেয়ে পৰৱৰ্তীটো S।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-075",
+    "q": {
+      "en": "Find the next letter: I, L, O, R, ?",
+      "as": "পৰৱৰ্তী আখৰ নিৰ্ণয় কৰা: I, L, O, R, ?"
+    },
+    "options": [
+      {
+        "en": "T",
+        "as": "T"
+      },
+      {
+        "en": "V",
+        "as": "V"
+      },
+      {
+        "en": "U",
+        "as": "U"
+      },
+      {
+        "en": "W",
+        "as": "W"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The letters move 3 steps forward: I, L, O, R, so the next is U.",
+      "as": "আখৰবোৰ ৩ ধাপ আগুৱায়: I, L, O, R, সেয়ে পৰৱৰ্তীটো U।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-076",
+    "q": {
+      "en": "Find the next letter: H, K, N, Q, ?",
+      "as": "পৰৱৰ্তী আখৰ নিৰ্ণয় কৰা: H, K, N, Q, ?"
+    },
+    "options": [
+      {
+        "en": "S",
+        "as": "S"
+      },
+      {
+        "en": "U",
+        "as": "U"
+      },
+      {
+        "en": "V",
+        "as": "V"
+      },
+      {
+        "en": "T",
+        "as": "T"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The letters move 3 steps forward: H, K, N, Q, so the next is T.",
+      "as": "আখৰবোৰ ৩ ধাপ আগুৱায়: H, K, N, Q, সেয়ে পৰৱৰ্তীটো T।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-077",
+    "q": {
+      "en": "Find the next letter: D, G, J, M, ?",
+      "as": "পৰৱৰ্তী আখৰ নিৰ্ণয় কৰা: D, G, J, M, ?"
+    },
+    "options": [
+      {
+        "en": "O",
+        "as": "O"
+      },
+      {
+        "en": "P",
+        "as": "P"
+      },
+      {
+        "en": "Q",
+        "as": "Q"
+      },
+      {
+        "en": "R",
+        "as": "R"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The letters move 3 steps forward: D, G, J, M, so the next is P.",
+      "as": "আখৰবোৰ ৩ ধাপ আগুৱায়: D, G, J, M, সেয়ে পৰৱৰ্তীটো P।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-078",
+    "q": {
+      "en": "Find the next letter: E, H, K, N, ?",
+      "as": "পৰৱৰ্তী আখৰ নিৰ্ণয় কৰা: E, H, K, N, ?"
+    },
+    "options": [
+      {
+        "en": "P",
+        "as": "P"
+      },
+      {
+        "en": "R",
+        "as": "R"
+      },
+      {
+        "en": "Q",
+        "as": "Q"
+      },
+      {
+        "en": "S",
+        "as": "S"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The letters move 3 steps forward: E, H, K, N, so the next is Q.",
+      "as": "আখৰবোৰ ৩ ধাপ আগুৱায়: E, H, K, N, সেয়ে পৰৱৰ্তীটো Q।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-079",
+    "q": {
+      "en": "Find the next letter: F, I, L, O, ?",
+      "as": "পৰৱৰ্তী আখৰ নিৰ্ণয় কৰা: F, I, L, O, ?"
+    },
+    "options": [
+      {
+        "en": "Q",
+        "as": "Q"
+      },
+      {
+        "en": "S",
+        "as": "S"
+      },
+      {
+        "en": "T",
+        "as": "T"
+      },
+      {
+        "en": "R",
+        "as": "R"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The letters move 3 steps forward: F, I, L, O, so the next is R.",
+      "as": "আখৰবোৰ ৩ ধাপ আগুৱায়: F, I, L, O, সেয়ে পৰৱৰ্তীটো R।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-080",
+    "q": {
+      "en": "Find the next letter: A, E, I, M, ?",
+      "as": "পৰৱৰ্তী আখৰ নিৰ্ণয় কৰা: A, E, I, M, ?"
+    },
+    "options": [
+      {
+        "en": "Q",
+        "as": "Q"
+      },
+      {
+        "en": "P",
+        "as": "P"
+      },
+      {
+        "en": "R",
+        "as": "R"
+      },
+      {
+        "en": "S",
+        "as": "S"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The letters move 4 steps forward: A, E, I, M, so the next is Q.",
+      "as": "আখৰবোৰ ৪ ধাপ আগুৱায়: A, E, I, M, সেয়ে পৰৱৰ্তীটো Q।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-081",
+    "q": {
+      "en": "Find the next letter: Y, W, U, S, ?",
+      "as": "পৰৱৰ্তী আখৰ নিৰ্ণয় কৰা: Y, W, U, S, ?"
+    },
+    "options": [
+      {
+        "en": "Q",
+        "as": "Q"
+      },
+      {
+        "en": "P",
+        "as": "P"
+      },
+      {
+        "en": "R",
+        "as": "R"
+      },
+      {
+        "en": "S",
+        "as": "S"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The letters move 2 steps backward: Y, W, U, S, so the next is Q.",
+      "as": "আখৰবোৰ ২ ধাপ পিছুৱায়: Y, W, U, S, সেয়ে পৰৱৰ্তীটো Q।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-082",
+    "q": {
+      "en": "Find the next letter: Y, V, S, P, ?",
+      "as": "পৰৱৰ্তী আখৰ নিৰ্ণয় কৰা: Y, V, S, P, ?"
+    },
+    "options": [
+      {
+        "en": "L",
+        "as": "L"
+      },
+      {
+        "en": "N",
+        "as": "N"
+      },
+      {
+        "en": "O",
+        "as": "O"
+      },
+      {
+        "en": "M",
+        "as": "M"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The letters move 3 steps backward: Y, V, S, P, so the next is M.",
+      "as": "আখৰবোৰ ৩ ধাপ পিছুৱায়: Y, V, S, P, সেয়ে পৰৱৰ্তীটো M।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-083",
+    "q": {
+      "en": "Find the next letter: Z, W, T, Q, ?",
+      "as": "পৰৱৰ্তী আখৰ নিৰ্ণয় কৰা: Z, W, T, Q, ?"
+    },
+    "options": [
+      {
+        "en": "M",
+        "as": "M"
+      },
+      {
+        "en": "N",
+        "as": "N"
+      },
+      {
+        "en": "O",
+        "as": "O"
+      },
+      {
+        "en": "P",
+        "as": "P"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The letters move 3 steps backward: Z, W, T, Q, so the next is N.",
+      "as": "আখৰবোৰ ৩ ধাপ পিছুৱায়: Z, W, T, Q, সেয়ে পৰৱৰ্তীটো N।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-084",
+    "q": {
+      "en": "Find the next letter: X, U, R, O, ?",
+      "as": "পৰৱৰ্তী আখৰ নিৰ্ণয় কৰা: X, U, R, O, ?"
+    },
+    "options": [
+      {
+        "en": "L",
+        "as": "L"
+      },
+      {
+        "en": "K",
+        "as": "K"
+      },
+      {
+        "en": "M",
+        "as": "M"
+      },
+      {
+        "en": "N",
+        "as": "N"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The letters move 3 steps backward: X, U, R, O, so the next is L.",
+      "as": "আখৰবোৰ ৩ ধাপ পিছুৱায়: X, U, R, O, সেয়ে পৰৱৰ্তীটো L।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-085",
+    "q": {
+      "en": "Find the next letter: W, T, Q, N, ?",
+      "as": "পৰৱৰ্তী আখৰ নিৰ্ণয় কৰা: W, T, Q, N, ?"
+    },
+    "options": [
+      {
+        "en": "J",
+        "as": "J"
+      },
+      {
+        "en": "L",
+        "as": "L"
+      },
+      {
+        "en": "K",
+        "as": "K"
+      },
+      {
+        "en": "M",
+        "as": "M"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The letters move 3 steps backward: W, T, Q, N, so the next is K.",
+      "as": "আখৰবোৰ ৩ ধাপ পিছুৱায়: W, T, Q, N, সেয়ে পৰৱৰ্তীটো K।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-086",
+    "q": {
+      "en": "Find the next letter: V, S, P, M, ?",
+      "as": "পৰৱৰ্তী আখৰ নিৰ্ণয় কৰা: V, S, P, M, ?"
+    },
+    "options": [
+      {
+        "en": "I",
+        "as": "I"
+      },
+      {
+        "en": "J",
+        "as": "J"
+      },
+      {
+        "en": "K",
+        "as": "K"
+      },
+      {
+        "en": "L",
+        "as": "L"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The letters move 3 steps backward: V, S, P, M, so the next is J.",
+      "as": "আখৰবোৰ ৩ ধাপ পিছুৱায়: V, S, P, M, সেয়ে পৰৱৰ্তীটো J।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-087",
+    "q": {
+      "en": "Find the next letter: U, R, O, L, ?",
+      "as": "পৰৱৰ্তী আখৰ নিৰ্ণয় কৰা: U, R, O, L, ?"
+    },
+    "options": [
+      {
+        "en": "H",
+        "as": "H"
+      },
+      {
+        "en": "J",
+        "as": "J"
+      },
+      {
+        "en": "K",
+        "as": "K"
+      },
+      {
+        "en": "I",
+        "as": "I"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The letters move 3 steps backward: U, R, O, L, so the next is I.",
+      "as": "আখৰবোৰ ৩ ধাপ পিছুৱায়: U, R, O, L, সেয়ে পৰৱৰ্তীটো I।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-088",
+    "q": {
+      "en": "Find the next letter: T, Q, N, K, ?",
+      "as": "পৰৱৰ্তী আখৰ নিৰ্ণয় কৰা: T, Q, N, K, ?"
+    },
+    "options": [
+      {
+        "en": "G",
+        "as": "G"
+      },
+      {
+        "en": "I",
+        "as": "I"
+      },
+      {
+        "en": "H",
+        "as": "H"
+      },
+      {
+        "en": "J",
+        "as": "J"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The letters move 3 steps backward: T, Q, N, K, so the next is H.",
+      "as": "আখৰবোৰ ৩ ধাপ পিছুৱায়: T, Q, N, K, সেয়ে পৰৱৰ্তীটো H।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-089",
+    "q": {
+      "en": "Find the next letter: S, P, M, J, ?",
+      "as": "পৰৱৰ্তী আখৰ নিৰ্ণয় কৰা: S, P, M, J, ?"
+    },
+    "options": [
+      {
+        "en": "F",
+        "as": "F"
+      },
+      {
+        "en": "G",
+        "as": "G"
+      },
+      {
+        "en": "H",
+        "as": "H"
+      },
+      {
+        "en": "I",
+        "as": "I"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The letters move 3 steps backward: S, P, M, J, so the next is G.",
+      "as": "আখৰবোৰ ৩ ধাপ পিছুৱায়: S, P, M, J, সেয়ে পৰৱৰ্তীটো G।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-090",
+    "q": {
+      "en": "Find the next letter: R, O, L, I, ?",
+      "as": "পৰৱৰ্তী আখৰ নিৰ্ণয় কৰা: R, O, L, I, ?"
+    },
+    "options": [
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "F",
+        "as": "F"
+      },
+      {
+        "en": "G",
+        "as": "G"
+      },
+      {
+        "en": "H",
+        "as": "H"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The letters move 3 steps backward: R, O, L, I, so the next is F.",
+      "as": "আখৰবোৰ ৩ ধাপ পিছুৱায়: R, O, L, I, সেয়ে পৰৱৰ্তীটো F।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-091",
+    "q": {
+      "en": "Find the next term: C2, E4, G6, I8, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: C2, E4, G6, I8, ?"
+    },
+    "options": [
+      {
+        "en": "K11",
+        "as": "K11"
+      },
+      {
+        "en": "K9",
+        "as": "K9"
+      },
+      {
+        "en": "L10",
+        "as": "L10"
+      },
+      {
+        "en": "K10",
+        "as": "K10"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The letter moves 2 steps forward and the number increases by 2: C2, E4, G6, I8, so the next term is K10.",
+      "as": "আখৰ ২ ধাপ আগুৱায় আৰু সংখ্যা ২ বাঢ়ে: C2, E4, G6, I8, সেয়ে পৰৱৰ্তী পদ K10।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-092",
+    "q": {
+      "en": "Find the next term: E2, G4, I6, K8, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: E2, G4, I6, K8, ?"
+    },
+    "options": [
+      {
+        "en": "M11",
+        "as": "M11"
+      },
+      {
+        "en": "M10",
+        "as": "M10"
+      },
+      {
+        "en": "M9",
+        "as": "M9"
+      },
+      {
+        "en": "N10",
+        "as": "N10"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The letter moves 2 steps forward and the number increases by 2: E2, G4, I6, K8, so the next term is M10.",
+      "as": "আখৰ ২ ধাপ আগুৱায় আৰু সংখ্যা ২ বাঢ়ে: E2, G4, I6, K8, সেয়ে পৰৱৰ্তী পদ M10।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-093",
+    "q": {
+      "en": "Find the next term: D3, F5, H7, J9, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: D3, F5, H7, J9, ?"
+    },
+    "options": [
+      {
+        "en": "L12",
+        "as": "L12"
+      },
+      {
+        "en": "L10",
+        "as": "L10"
+      },
+      {
+        "en": "L11",
+        "as": "L11"
+      },
+      {
+        "en": "M11",
+        "as": "M11"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The letter moves 2 steps forward and the number increases by 2: D3, F5, H7, J9, so the next term is L11.",
+      "as": "আখৰ ২ ধাপ আগুৱায় আৰু সংখ্যা ২ বাঢ়ে: D3, F5, H7, J9, সেয়ে পৰৱৰ্তী পদ L11।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-094",
+    "q": {
+      "en": "Find the next term: C1, F2, I3, L4, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: C1, F2, I3, L4, ?"
+    },
+    "options": [
+      {
+        "en": "O6",
+        "as": "O6"
+      },
+      {
+        "en": "O4",
+        "as": "O4"
+      },
+      {
+        "en": "P5",
+        "as": "P5"
+      },
+      {
+        "en": "O5",
+        "as": "O5"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The letter moves 3 steps forward and the number increases by 1: C1, F2, I3, L4, so the next term is O5.",
+      "as": "আখৰ ৩ ধাপ আগুৱায় আৰু সংখ্যা ১ বাঢ়ে: C1, F2, I3, L4, সেয়ে পৰৱৰ্তী পদ O5।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-095",
+    "q": {
+      "en": "Find the next term: D4, G6, J8, M10, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: D4, G6, J8, M10, ?"
+    },
+    "options": [
+      {
+        "en": "P12",
+        "as": "P12"
+      },
+      {
+        "en": "P13",
+        "as": "P13"
+      },
+      {
+        "en": "P11",
+        "as": "P11"
+      },
+      {
+        "en": "Q12",
+        "as": "Q12"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The letter moves 3 steps forward and the number increases by 2: D4, G6, J8, M10, so the next term is P12.",
+      "as": "আখৰ ৩ ধাপ আগুৱায় আৰু সংখ্যা ২ বাঢ়ে: D4, G6, J8, M10, সেয়ে পৰৱৰ্তী পদ P12।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-096",
+    "q": {
+      "en": "Find the next term: E1, H3, K5, N7, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: E1, H3, K5, N7, ?"
+    },
+    "options": [
+      {
+        "en": "Q10",
+        "as": "Q10"
+      },
+      {
+        "en": "Q8",
+        "as": "Q8"
+      },
+      {
+        "en": "Q9",
+        "as": "Q9"
+      },
+      {
+        "en": "R9",
+        "as": "R9"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The letter moves 3 steps forward and the number increases by 2: E1, H3, K5, N7, so the next term is Q9.",
+      "as": "আখৰ ৩ ধাপ আগুৱায় আৰু সংখ্যা ২ বাঢ়ে: E1, H3, K5, N7, সেয়ে পৰৱৰ্তী পদ Q9।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-097",
+    "q": {
+      "en": "Find the next term: F2, I5, L8, O11, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: F2, I5, L8, O11, ?"
+    },
+    "options": [
+      {
+        "en": "R15",
+        "as": "R15"
+      },
+      {
+        "en": "R14",
+        "as": "R14"
+      },
+      {
+        "en": "R13",
+        "as": "R13"
+      },
+      {
+        "en": "S14",
+        "as": "S14"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The letter moves 3 steps forward and the number increases by 3: F2, I5, L8, O11, so the next term is R14.",
+      "as": "আখৰ ৩ ধাপ আগুৱায় আৰু সংখ্যা ৩ বাঢ়ে: F2, I5, L8, O11, সেয়ে পৰৱৰ্তী পদ R14।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-098",
+    "q": {
+      "en": "Find the next term: B3, E6, H9, K12, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: B3, E6, H9, K12, ?"
+    },
+    "options": [
+      {
+        "en": "N16",
+        "as": "N16"
+      },
+      {
+        "en": "N14",
+        "as": "N14"
+      },
+      {
+        "en": "N15",
+        "as": "N15"
+      },
+      {
+        "en": "O15",
+        "as": "O15"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The letter moves 3 steps forward and the number increases by 3: B3, E6, H9, K12, so the next term is N15.",
+      "as": "আখৰ ৩ ধাপ আগুৱায় আৰু সংখ্যা ৩ বাঢ়ে: B3, E6, H9, K12, সেয়ে পৰৱৰ্তী পদ N15।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-099",
+    "q": {
+      "en": "Find the next term: A5, D8, G11, J14, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: A5, D8, G11, J14, ?"
+    },
+    "options": [
+      {
+        "en": "M17",
+        "as": "M17"
+      },
+      {
+        "en": "M18",
+        "as": "M18"
+      },
+      {
+        "en": "M16",
+        "as": "M16"
+      },
+      {
+        "en": "N17",
+        "as": "N17"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The letter moves 3 steps forward and the number increases by 3: A5, D8, G11, J14, so the next term is M17.",
+      "as": "আখৰ ৩ ধাপ আগুৱায় আৰু সংখ্যা ৩ বাঢ়ে: A5, D8, G11, J14, সেয়ে পৰৱৰ্তী পদ M17।"
+    }
+  },
+  {
+    "id": "number-alphabet-series-100",
+    "q": {
+      "en": "Find the next term: Z1, X3, V5, T7, ?",
+      "as": "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: Z1, X3, V5, T7, ?"
+    },
+    "options": [
+      {
+        "en": "R10",
+        "as": "R10"
+      },
+      {
+        "en": "R8",
+        "as": "R8"
+      },
+      {
+        "en": "R9",
+        "as": "R9"
+      },
+      {
+        "en": "S9",
+        "as": "S9"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The letter moves 2 steps backward and the number increases by 2: Z1, X3, V5, T7, so the next term is R9.",
+      "as": "আখৰ ২ ধাপ পিছুৱায় আৰু সংখ্যা ২ বাঢ়ে: Z1, X3, V5, T7, সেয়ে পৰৱৰ্তী পদ R9।"
     }
   }
 ]

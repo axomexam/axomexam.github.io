@@ -5153,3 +5153,46 @@ explanation prints the key, zero exact duplicates.
 - The generated items reuse the legacy ADRE/DHS/Assam Police vocabulary
   pools. Cross-exam duplicates with those banks are intentional; the
   duplicate gate is scoped to the Assam Police Combo book.
+
+## Session record — Assam Police Combo, verbal reasoning first four topics (400 items, Nov 2026)
+
+- Built 100 bilingual items each for `number-alphabet-series`,
+  `coding-decoding`, `analogy` and `classification` under
+  `logical-reasoning/verbal-reasoning`.
+- Ten subtypes per bank, ten items each, so no topic is a single repeated
+  pattern. Number/alphabet series cover AP, second differences, GP, alternating,
+  square/cube, prime, multiply-add, alphabet forward/backward and mixed
+  letter-number series. Coding covers forward shifts, Atbash, reverse,
+  first-last, position sum, position string, symbol substitution, sentence
+  coding, number-to-letter decoding and position-shift coding. Analogy covers
+  synonym, antonym, part-whole, worker-tool,
+  animal-young, male-female, country-capital, number, letter and category.
+  Classification covers prime, square, cube, multiple, even/odd, word category,
+  letter property, units, profession/place and number relation.
+- Generator: `tools/gen-combo-verbal-4.py`; classification helper:
+  `tools/combo_verbal_classification.py`; verifier:
+  `tools/verify-combo-verbal-4.py`; renderer: `tools/render-combo-verbal.py`;
+  verification manifest: `tools/verification/combo-verbal-reasoning.md`.
+- Owner rule reasserted: every answer and explanation must be correct. Numeric
+  and coding answers are recomputed by the verifier; factual relations were
+  checked Wikipedia-first and recorded in the manifest. Where Wikipedia has no
+  article for a definitional reasoning relation, the manifest says so and the
+  item is treated as a rule-based/general-reference item.
+- QA: 400/400 four distinct options in both languages, 400/400 key matches,
+  400/400 explanations print the key, key spread 25/25/25/25 per bank, 0
+  duplicate stems inside a bank, 0 exact duplicate stems elsewhere under
+  `data/` after the final rewrite. Static pages: 100 `qa-item` blocks on each
+  of the eight EN/AS leaf pages.
+- Corrections during QA: fixed mixed-series distractors that produced strings
+  such as `K111`; fixed the alternating-series explanation that said “increase
+  by -2”; fixed square/cube explanations that hard-coded 1²–5²; replaced
+  “a kind of” with “an example of” for proper-noun categories; fixed articles
+  (“an army”, “an artist”, “an awl”, “chalk”, “scissors”, “pliers”); replaced
+  the duplicated drop/rain and grain/sand wording with a unit-of explanation;
+  removed the second valid fruit in `flower : rose :: fruit : ?` (apple) and
+  replaced the duplicate hospital profession set with dentist/pharmacist/
+  surgeon/clinic; fixed the backward mixed-series explanation (Z1, X3, V5, T7);
+  completed the truncated “the other three are multiples of k” explanation.
+- Counts rebuilt: `data/counts.json` examsTotal 68,520; hero updated to
+  **97,257+ questions / 968+ topics / 21+ PDFs** on both `index.html` and
+  `as/index.html`.

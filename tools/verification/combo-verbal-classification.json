@@ -1,0 +1,1436 @@
+{
+ "leaf": "classification",
+ "target": 100,
+ "items": [
+  {
+   "id": "classification-001",
+   "kind": "class_prime",
+   "args": {
+    "nums": [
+     3,
+     5,
+     7,
+     9
+    ],
+    "odd": 9
+   },
+   "answer": "9"
+  },
+  {
+   "id": "classification-002",
+   "kind": "class_prime",
+   "args": {
+    "nums": [
+     5,
+     7,
+     11,
+     15
+    ],
+    "odd": 15
+   },
+   "answer": "15"
+  },
+  {
+   "id": "classification-003",
+   "kind": "class_prime",
+   "args": {
+    "nums": [
+     7,
+     11,
+     13,
+     21
+    ],
+    "odd": 21
+   },
+   "answer": "21"
+  },
+  {
+   "id": "classification-004",
+   "kind": "class_prime",
+   "args": {
+    "nums": [
+     11,
+     13,
+     17,
+     25
+    ],
+    "odd": 25
+   },
+   "answer": "25"
+  },
+  {
+   "id": "classification-005",
+   "kind": "class_prime",
+   "args": {
+    "nums": [
+     13,
+     17,
+     19,
+     27
+    ],
+    "odd": 27
+   },
+   "answer": "27"
+  },
+  {
+   "id": "classification-006",
+   "kind": "class_prime",
+   "args": {
+    "nums": [
+     17,
+     19,
+     23,
+     33
+    ],
+    "odd": 33
+   },
+   "answer": "33"
+  },
+  {
+   "id": "classification-007",
+   "kind": "class_prime",
+   "args": {
+    "nums": [
+     19,
+     23,
+     29,
+     35
+    ],
+    "odd": 35
+   },
+   "answer": "35"
+  },
+  {
+   "id": "classification-008",
+   "kind": "class_prime",
+   "args": {
+    "nums": [
+     23,
+     29,
+     31,
+     39
+    ],
+    "odd": 39
+   },
+   "answer": "39"
+  },
+  {
+   "id": "classification-009",
+   "kind": "class_prime",
+   "args": {
+    "nums": [
+     29,
+     31,
+     37,
+     49
+    ],
+    "odd": 49
+   },
+   "answer": "49"
+  },
+  {
+   "id": "classification-010",
+   "kind": "class_prime",
+   "args": {
+    "nums": [
+     31,
+     37,
+     41,
+     51
+    ],
+    "odd": 51
+   },
+   "answer": "51"
+  },
+  {
+   "id": "classification-011",
+   "kind": "class_square",
+   "args": {
+    "nums": [
+     9,
+     16,
+     25,
+     32
+    ],
+    "odd": 32
+   },
+   "answer": "32"
+  },
+  {
+   "id": "classification-012",
+   "kind": "class_square",
+   "args": {
+    "nums": [
+     9,
+     16,
+     25,
+     30
+    ],
+    "odd": 30
+   },
+   "answer": "30"
+  },
+  {
+   "id": "classification-013",
+   "kind": "class_square",
+   "args": {
+    "nums": [
+     16,
+     25,
+     36,
+     42
+    ],
+    "odd": 42
+   },
+   "answer": "42"
+  },
+  {
+   "id": "classification-014",
+   "kind": "class_square",
+   "args": {
+    "nums": [
+     25,
+     36,
+     49,
+     56
+    ],
+    "odd": 56
+   },
+   "answer": "56"
+  },
+  {
+   "id": "classification-015",
+   "kind": "class_square",
+   "args": {
+    "nums": [
+     36,
+     49,
+     64,
+     72
+    ],
+    "odd": 72
+   },
+   "answer": "72"
+  },
+  {
+   "id": "classification-016",
+   "kind": "class_square",
+   "args": {
+    "nums": [
+     49,
+     64,
+     81,
+     90
+    ],
+    "odd": 90
+   },
+   "answer": "90"
+  },
+  {
+   "id": "classification-017",
+   "kind": "class_square",
+   "args": {
+    "nums": [
+     64,
+     81,
+     100,
+     110
+    ],
+    "odd": 110
+   },
+   "answer": "110"
+  },
+  {
+   "id": "classification-018",
+   "kind": "class_square",
+   "args": {
+    "nums": [
+     81,
+     100,
+     121,
+     132
+    ],
+    "odd": 132
+   },
+   "answer": "132"
+  },
+  {
+   "id": "classification-019",
+   "kind": "class_square",
+   "args": {
+    "nums": [
+     100,
+     121,
+     144,
+     156
+    ],
+    "odd": 156
+   },
+   "answer": "156"
+  },
+  {
+   "id": "classification-020",
+   "kind": "class_square",
+   "args": {
+    "nums": [
+     121,
+     144,
+     169,
+     182
+    ],
+    "odd": 182
+   },
+   "answer": "182"
+  },
+  {
+   "id": "classification-021",
+   "kind": "class_cube",
+   "args": {
+    "nums": [
+     8,
+     27,
+     64,
+     120
+    ],
+    "odd": 120
+   },
+   "answer": "120"
+  },
+  {
+   "id": "classification-022",
+   "kind": "class_cube",
+   "args": {
+    "nums": [
+     27,
+     64,
+     125,
+     150
+    ],
+    "odd": 150
+   },
+   "answer": "150"
+  },
+  {
+   "id": "classification-023",
+   "kind": "class_cube",
+   "args": {
+    "nums": [
+     64,
+     125,
+     216,
+     250
+    ],
+    "odd": 250
+   },
+   "answer": "250"
+  },
+  {
+   "id": "classification-024",
+   "kind": "class_cube",
+   "args": {
+    "nums": [
+     125,
+     216,
+     343,
+     400
+    ],
+    "odd": 400
+   },
+   "answer": "400"
+  },
+  {
+   "id": "classification-025",
+   "kind": "class_cube",
+   "args": {
+    "nums": [
+     216,
+     343,
+     512,
+     600
+    ],
+    "odd": 600
+   },
+   "answer": "600"
+  },
+  {
+   "id": "classification-026",
+   "kind": "class_cube",
+   "args": {
+    "nums": [
+     343,
+     512,
+     729,
+     800
+    ],
+    "odd": 800
+   },
+   "answer": "800"
+  },
+  {
+   "id": "classification-027",
+   "kind": "class_cube",
+   "args": {
+    "nums": [
+     512,
+     729,
+     1000,
+     1100
+    ],
+    "odd": 1100
+   },
+   "answer": "1100"
+  },
+  {
+   "id": "classification-028",
+   "kind": "class_cube",
+   "args": {
+    "nums": [
+     729,
+     1000,
+     1331,
+     1400
+    ],
+    "odd": 1400
+   },
+   "answer": "1400"
+  },
+  {
+   "id": "classification-029",
+   "kind": "class_cube",
+   "args": {
+    "nums": [
+     1000,
+     1331,
+     1728,
+     1800
+    ],
+    "odd": 1800
+   },
+   "answer": "1800"
+  },
+  {
+   "id": "classification-030",
+   "kind": "class_cube",
+   "args": {
+    "nums": [
+     1331,
+     1728,
+     2197,
+     2300
+    ],
+    "odd": 2300
+   },
+   "answer": "2300"
+  },
+  {
+   "id": "classification-031",
+   "kind": "class_multiple",
+   "args": {
+    "nums": [
+     6,
+     9,
+     12,
+     14
+    ],
+    "odd": 14,
+    "k": 3
+   },
+   "answer": "14"
+  },
+  {
+   "id": "classification-032",
+   "kind": "class_multiple",
+   "args": {
+    "nums": [
+     8,
+     12,
+     16,
+     18
+    ],
+    "odd": 18,
+    "k": 4
+   },
+   "answer": "18"
+  },
+  {
+   "id": "classification-033",
+   "kind": "class_multiple",
+   "args": {
+    "nums": [
+     10,
+     15,
+     20,
+     24
+    ],
+    "odd": 24,
+    "k": 5
+   },
+   "answer": "24"
+  },
+  {
+   "id": "classification-034",
+   "kind": "class_multiple",
+   "args": {
+    "nums": [
+     12,
+     18,
+     24,
+     28
+    ],
+    "odd": 28,
+    "k": 6
+   },
+   "answer": "28"
+  },
+  {
+   "id": "classification-035",
+   "kind": "class_multiple",
+   "args": {
+    "nums": [
+     14,
+     21,
+     28,
+     32
+    ],
+    "odd": 32,
+    "k": 7
+   },
+   "answer": "32"
+  },
+  {
+   "id": "classification-036",
+   "kind": "class_multiple",
+   "args": {
+    "nums": [
+     16,
+     24,
+     32,
+     36
+    ],
+    "odd": 36,
+    "k": 8
+   },
+   "answer": "36"
+  },
+  {
+   "id": "classification-037",
+   "kind": "class_multiple",
+   "args": {
+    "nums": [
+     18,
+     27,
+     36,
+     40
+    ],
+    "odd": 40,
+    "k": 9
+   },
+   "answer": "40"
+  },
+  {
+   "id": "classification-038",
+   "kind": "class_multiple",
+   "args": {
+    "nums": [
+     20,
+     30,
+     40,
+     45
+    ],
+    "odd": 45,
+    "k": 10
+   },
+   "answer": "45"
+  },
+  {
+   "id": "classification-039",
+   "kind": "class_multiple",
+   "args": {
+    "nums": [
+     21,
+     28,
+     35,
+     40
+    ],
+    "odd": 40,
+    "k": 7
+   },
+   "answer": "40"
+  },
+  {
+   "id": "classification-040",
+   "kind": "class_multiple",
+   "args": {
+    "nums": [
+     24,
+     32,
+     40,
+     45
+    ],
+    "odd": 45,
+    "k": 8
+   },
+   "answer": "45"
+  },
+  {
+   "id": "classification-041",
+   "kind": "class_even",
+   "args": {
+    "nums": [
+     4,
+     6,
+     8,
+     11
+    ],
+    "odd": 11
+   },
+   "answer": "11"
+  },
+  {
+   "id": "classification-042",
+   "kind": "class_even",
+   "args": {
+    "nums": [
+     8,
+     10,
+     12,
+     15
+    ],
+    "odd": 15
+   },
+   "answer": "15"
+  },
+  {
+   "id": "classification-043",
+   "kind": "class_even",
+   "args": {
+    "nums": [
+     14,
+     16,
+     18,
+     21
+    ],
+    "odd": 21
+   },
+   "answer": "21"
+  },
+  {
+   "id": "classification-044",
+   "kind": "class_even",
+   "args": {
+    "nums": [
+     20,
+     22,
+     24,
+     27
+    ],
+    "odd": 27
+   },
+   "answer": "27"
+  },
+  {
+   "id": "classification-045",
+   "kind": "class_even",
+   "args": {
+    "nums": [
+     26,
+     28,
+     30,
+     33
+    ],
+    "odd": 33
+   },
+   "answer": "33"
+  },
+  {
+   "id": "classification-046",
+   "kind": "class_even",
+   "args": {
+    "nums": [
+     32,
+     34,
+     36,
+     39
+    ],
+    "odd": 39
+   },
+   "answer": "39"
+  },
+  {
+   "id": "classification-047",
+   "kind": "class_even",
+   "args": {
+    "nums": [
+     38,
+     40,
+     42,
+     45
+    ],
+    "odd": 45
+   },
+   "answer": "45"
+  },
+  {
+   "id": "classification-048",
+   "kind": "class_even",
+   "args": {
+    "nums": [
+     44,
+     46,
+     48,
+     51
+    ],
+    "odd": 51
+   },
+   "answer": "51"
+  },
+  {
+   "id": "classification-049",
+   "kind": "class_even",
+   "args": {
+    "nums": [
+     50,
+     52,
+     54,
+     57
+    ],
+    "odd": 57
+   },
+   "answer": "57"
+  },
+  {
+   "id": "classification-050",
+   "kind": "class_even",
+   "args": {
+    "nums": [
+     56,
+     58,
+     60,
+     63
+    ],
+    "odd": 63
+   },
+   "answer": "63"
+  },
+  {
+   "id": "classification-051",
+   "kind": "class_word",
+   "args": {
+    "options": [
+     "apple",
+     "mango",
+     "banana",
+     "carrot"
+    ],
+    "odd": "carrot"
+   },
+   "answer": "carrot"
+  },
+  {
+   "id": "classification-052",
+   "kind": "class_word",
+   "args": {
+    "options": [
+     "rose",
+     "lotus",
+     "lily",
+     "neem"
+    ],
+    "odd": "neem"
+   },
+   "answer": "neem"
+  },
+  {
+   "id": "classification-053",
+   "kind": "class_word",
+   "args": {
+    "options": [
+     "sparrow",
+     "crow",
+     "parrot",
+     "tiger"
+    ],
+    "odd": "tiger"
+   },
+   "answer": "tiger"
+  },
+  {
+   "id": "classification-054",
+   "kind": "class_word",
+   "args": {
+    "options": [
+     "tiger",
+     "lion",
+     "elephant",
+     "rose"
+    ],
+    "odd": "rose"
+   },
+   "answer": "rose"
+  },
+  {
+   "id": "classification-055",
+   "kind": "class_word",
+   "args": {
+    "options": [
+     "red",
+     "blue",
+     "green",
+     "circle"
+    ],
+    "odd": "circle"
+   },
+   "answer": "circle"
+  },
+  {
+   "id": "classification-056",
+   "kind": "class_word",
+   "args": {
+    "options": [
+     "circle",
+     "square",
+     "triangle",
+     "red"
+    ],
+    "odd": "red"
+   },
+   "answer": "red"
+  },
+  {
+   "id": "classification-057",
+   "kind": "class_word",
+   "args": {
+    "options": [
+     "doctor",
+     "teacher",
+     "engineer",
+     "hospital"
+    ],
+    "odd": "hospital"
+   },
+   "answer": "hospital"
+  },
+  {
+   "id": "classification-058",
+   "kind": "class_word",
+   "args": {
+    "options": [
+     "chair",
+     "table",
+     "bed",
+     "spoon"
+    ],
+    "odd": "spoon"
+   },
+   "answer": "spoon"
+  },
+  {
+   "id": "classification-059",
+   "kind": "class_word",
+   "args": {
+    "options": [
+     "car",
+     "bus",
+     "train",
+     "kite"
+    ],
+    "odd": "kite"
+   },
+   "answer": "kite"
+  },
+  {
+   "id": "classification-060",
+   "kind": "class_word",
+   "args": {
+    "options": [
+     "pen",
+     "pencil",
+     "eraser",
+     "apple"
+    ],
+    "odd": "apple"
+   },
+   "answer": "apple"
+  },
+  {
+   "id": "classification-061",
+   "kind": "class_letter",
+   "args": {
+    "options": [
+     "A",
+     "E",
+     "I",
+     "B"
+    ],
+    "odd": "B"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "classification-062",
+   "kind": "class_letter",
+   "args": {
+    "options": [
+     "O",
+     "U",
+     "A",
+     "D"
+    ],
+    "odd": "D"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "classification-063",
+   "kind": "class_letter",
+   "args": {
+    "options": [
+     "B",
+     "C",
+     "D",
+     "E"
+    ],
+    "odd": "E"
+   },
+   "answer": "E"
+  },
+  {
+   "id": "classification-064",
+   "kind": "class_letter",
+   "args": {
+    "options": [
+     "F",
+     "G",
+     "H",
+     "I"
+    ],
+    "odd": "I"
+   },
+   "answer": "I"
+  },
+  {
+   "id": "classification-065",
+   "kind": "class_letter",
+   "args": {
+    "options": [
+     "J",
+     "K",
+     "L",
+     "O"
+    ],
+    "odd": "O"
+   },
+   "answer": "O"
+  },
+  {
+   "id": "classification-066",
+   "kind": "class_letter",
+   "args": {
+    "options": [
+     "M",
+     "N",
+     "P",
+     "U"
+    ],
+    "odd": "U"
+   },
+   "answer": "U"
+  },
+  {
+   "id": "classification-067",
+   "kind": "class_letter",
+   "args": {
+    "options": [
+     "Q",
+     "R",
+     "S",
+     "A"
+    ],
+    "odd": "A"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "classification-068",
+   "kind": "class_letter",
+   "args": {
+    "options": [
+     "T",
+     "V",
+     "W",
+     "E"
+    ],
+    "odd": "E"
+   },
+   "answer": "E"
+  },
+  {
+   "id": "classification-069",
+   "kind": "class_letter",
+   "args": {
+    "options": [
+     "X",
+     "Y",
+     "Z",
+     "I"
+    ],
+    "odd": "I"
+   },
+   "answer": "I"
+  },
+  {
+   "id": "classification-070",
+   "kind": "class_letter",
+   "args": {
+    "options": [
+     "B",
+     "D",
+     "F",
+     "O"
+    ],
+    "odd": "O"
+   },
+   "answer": "O"
+  },
+  {
+   "id": "classification-071",
+   "kind": "class_unit",
+   "args": {
+    "options": [
+     "metre",
+     "centimetre",
+     "kilometre",
+     "kilogram"
+    ],
+    "odd": "kilogram"
+   },
+   "answer": "kilogram"
+  },
+  {
+   "id": "classification-072",
+   "kind": "class_unit",
+   "args": {
+    "options": [
+     "litre",
+     "millilitre",
+     "gallon",
+     "metre"
+    ],
+    "odd": "metre"
+   },
+   "answer": "metre"
+  },
+  {
+   "id": "classification-073",
+   "kind": "class_unit",
+   "args": {
+    "options": [
+     "gram",
+     "kilogram",
+     "tonne",
+     "litre"
+    ],
+    "odd": "litre"
+   },
+   "answer": "litre"
+  },
+  {
+   "id": "classification-074",
+   "kind": "class_unit",
+   "args": {
+    "options": [
+     "second",
+     "minute",
+     "hour",
+     "metre"
+    ],
+    "odd": "metre"
+   },
+   "answer": "metre"
+  },
+  {
+   "id": "classification-075",
+   "kind": "class_unit",
+   "args": {
+    "options": [
+     "rupee",
+     "paisa",
+     "dollar",
+     "metre"
+    ],
+    "odd": "metre"
+   },
+   "answer": "metre"
+  },
+  {
+   "id": "classification-076",
+   "kind": "class_unit",
+   "args": {
+    "options": [
+     "degree",
+     "radian",
+     "gradian",
+     "kilogram"
+    ],
+    "odd": "kilogram"
+   },
+   "answer": "kilogram"
+  },
+  {
+   "id": "classification-077",
+   "kind": "class_unit",
+   "args": {
+    "options": [
+     "watt",
+     "kilowatt",
+     "horsepower",
+     "litre"
+    ],
+    "odd": "litre"
+   },
+   "answer": "litre"
+  },
+  {
+   "id": "classification-078",
+   "kind": "class_unit",
+   "args": {
+    "options": [
+     "byte",
+     "kilobyte",
+     "megabyte",
+     "second"
+    ],
+    "odd": "second"
+   },
+   "answer": "second"
+  },
+  {
+   "id": "classification-079",
+   "kind": "class_unit",
+   "args": {
+    "options": [
+     "newton",
+     "dyne",
+     "pound-force",
+     "litre"
+    ],
+    "odd": "litre"
+   },
+   "answer": "litre"
+  },
+  {
+   "id": "classification-080",
+   "kind": "class_unit",
+   "args": {
+    "options": [
+     "joule",
+     "calorie",
+     "kilowatt-hour",
+     "metre"
+    ],
+    "odd": "metre"
+   },
+   "answer": "metre"
+  },
+  {
+   "id": "classification-081",
+   "kind": "class_profession",
+   "args": {
+    "options": [
+     "dentist",
+     "pharmacist",
+     "surgeon",
+     "clinic"
+    ],
+    "odd": "clinic"
+   },
+   "answer": "clinic"
+  },
+  {
+   "id": "classification-082",
+   "kind": "class_profession",
+   "args": {
+    "options": [
+     "school",
+     "hospital",
+     "bank",
+     "teacher"
+    ],
+    "odd": "teacher"
+   },
+   "answer": "teacher"
+  },
+  {
+   "id": "classification-083",
+   "kind": "class_profession",
+   "args": {
+    "options": [
+     "carpenter",
+     "tailor",
+     "farmer",
+     "workshop"
+    ],
+    "odd": "workshop"
+   },
+   "answer": "workshop"
+  },
+  {
+   "id": "classification-084",
+   "kind": "class_profession",
+   "args": {
+    "options": [
+     "kitchen",
+     "office",
+     "factory",
+     "chef"
+    ],
+    "odd": "chef"
+   },
+   "answer": "chef"
+  },
+  {
+   "id": "classification-085",
+   "kind": "class_profession",
+   "args": {
+    "options": [
+     "pilot",
+     "sailor",
+     "driver",
+     "airport"
+    ],
+    "odd": "airport"
+   },
+   "answer": "airport"
+  },
+  {
+   "id": "classification-086",
+   "kind": "class_profession",
+   "args": {
+    "options": [
+     "court",
+     "hospital",
+     "school",
+     "judge"
+    ],
+    "odd": "judge"
+   },
+   "answer": "judge"
+  },
+  {
+   "id": "classification-087",
+   "kind": "class_profession",
+   "args": {
+    "options": [
+     "police station",
+     "post office",
+     "bank",
+     "lawyer"
+    ],
+    "odd": "lawyer"
+   },
+   "answer": "lawyer"
+  },
+  {
+   "id": "classification-088",
+   "kind": "class_profession",
+   "args": {
+    "options": [
+     "nurse",
+     "engineer",
+     "architect",
+     "hospital"
+    ],
+    "odd": "hospital"
+   },
+   "answer": "hospital"
+  },
+  {
+   "id": "classification-089",
+   "kind": "class_profession",
+   "args": {
+    "options": [
+     "library",
+     "laboratory",
+     "studio",
+     "scientist"
+    ],
+    "odd": "scientist"
+   },
+   "answer": "scientist"
+  },
+  {
+   "id": "classification-090",
+   "kind": "class_profession",
+   "args": {
+    "options": [
+     "shop",
+     "market",
+     "mall",
+     "shopkeeper"
+    ],
+    "odd": "shopkeeper"
+   },
+   "answer": "shopkeeper"
+  },
+  {
+   "id": "classification-091",
+   "kind": "class_relation",
+   "args": {
+    "nums": [
+     12,
+     18,
+     24,
+     31
+    ],
+    "odd": 31,
+    "k": 2,
+    "prop": "even"
+   },
+   "answer": "31"
+  },
+  {
+   "id": "classification-092",
+   "kind": "class_relation",
+   "args": {
+    "nums": [
+     15,
+     25,
+     35,
+     42
+    ],
+    "odd": 42,
+    "k": 5,
+    "prop": "multiple"
+   },
+   "answer": "42"
+  },
+  {
+   "id": "classification-093",
+   "kind": "class_relation",
+   "args": {
+    "nums": [
+     11,
+     13,
+     17,
+     20
+    ],
+    "odd": 20,
+    "k": "prime",
+    "prop": "prime"
+   },
+   "answer": "20"
+  },
+  {
+   "id": "classification-094",
+   "kind": "class_relation",
+   "args": {
+    "nums": [
+     21,
+     28,
+     35,
+     43
+    ],
+    "odd": 43,
+    "k": 7,
+    "prop": "multiple"
+   },
+   "answer": "43"
+  },
+  {
+   "id": "classification-095",
+   "kind": "class_relation",
+   "args": {
+    "nums": [
+     14,
+     21,
+     28,
+     34
+    ],
+    "odd": 34,
+    "k": 7,
+    "prop": "multiple"
+   },
+   "answer": "34"
+  },
+  {
+   "id": "classification-096",
+   "kind": "class_relation",
+   "args": {
+    "nums": [
+     16,
+     24,
+     32,
+     39
+    ],
+    "odd": 39,
+    "k": 8,
+    "prop": "multiple"
+   },
+   "answer": "39"
+  },
+  {
+   "id": "classification-097",
+   "kind": "class_relation",
+   "args": {
+    "nums": [
+     18,
+     27,
+     36,
+     44
+    ],
+    "odd": 44,
+    "k": 9,
+    "prop": "multiple"
+   },
+   "answer": "44"
+  },
+  {
+   "id": "classification-098",
+   "kind": "class_relation",
+   "args": {
+    "nums": [
+     45,
+     54,
+     63,
+     70
+    ],
+    "odd": 70,
+    "k": 9,
+    "prop": "multiple"
+   },
+   "answer": "70"
+  },
+  {
+   "id": "classification-099",
+   "kind": "class_relation",
+   "args": {
+    "nums": [
+     10,
+     20,
+     30,
+     36
+    ],
+    "odd": 36,
+    "k": 10,
+    "prop": "multiple"
+   },
+   "answer": "36"
+  },
+  {
+   "id": "classification-100",
+   "kind": "class_relation",
+   "args": {
+    "nums": [
+     22,
+     33,
+     44,
+     50
+    ],
+    "odd": 50,
+    "k": 11,
+    "prop": "multiple"
+   },
+   "answer": "50"
+  }
+ ]
+}
