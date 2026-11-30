@@ -10,6 +10,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 BASE = os.path.join(DATA, "exams", "assam-police-combo", "general-english", "vocabulary")
 LEAVES = ["spelling-correction", "synonyms-antonyms", "idioms-phrases", "one-word-substitution"]
+EXPECTED = {"spelling-correction": 150, "synonyms-antonyms": 401, "idioms-phrases": 401, "one-word-substitution": 401}
 
 
 def norm(s):
@@ -38,8 +39,8 @@ def main():
     for leaf in LEAVES:
         path = os.path.join(BASE, leaf, "question-001.json")
         bank = json.load(open(path, encoding="utf-8"))
-        if len(bank) != 150:
-            errors.append(f"{leaf}: expected 150 items, got {len(bank)}")
+        if len(bank) != EXPECTED[leaf]:
+            errors.append(f"{leaf}: expected {EXPECTED[leaf]} items, got {len(bank)}")
         keys = {0: 0, 1: 0, 2: 0, 3: 0}
         seen = set()
         for q in bank:
@@ -87,7 +88,7 @@ def main():
         for e in errors[:40]:
             print("  ERROR", e)
         sys.exit(1)
-    print("OK: 4 banks x 150 items; options, keys, explanations and duplicates clean")
+    print("OK: spelling 150 + three 400+ banks; options, keys, explanations and duplicates clean")
 
 
 if __name__ == "__main__":

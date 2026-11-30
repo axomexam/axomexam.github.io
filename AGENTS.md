@@ -5084,27 +5084,35 @@ explanation prints the key, zero exact duplicates.
 - All ten pages (five EN, five AS) contain 150 `qa-item` blocks and say
   "150 practice questions".
 
-## Session record — Assam Police Combo vocabulary (600 items, Nov 2026)
+## Session record — Assam Police Combo vocabulary (spelling 150 + three 400+ banks, Nov 2026)
 
-- Built 150 bilingual items each for `spelling-correction`,
-  `synonyms-antonyms`, `idioms-phrases` and `one-word-substitution`.
-- `synonyms-antonyms` contains 75 synonym and 74 antonym generated items plus
-  the sample.
-- Generator: `tools/gen-combo-vocab-4.py`; verifier:
+- `spelling-correction`: 150 bilingual items.
+- `synonyms-antonyms`: 401 items (202 synonym + 199 antonym).
+- `idioms-phrases`: 401 items.
+- `one-word-substitution`: 401 items.
+- Base generator: `tools/gen-combo-vocab-4.py`; expansion:
+  `tools/expand-combo-vocab.py`; verifier:
   `tools/verify-combo-vocab-4.py`; renderer:
   `tools/render-vocab-4.py`; manifest:
   `tools/verification/assam-police-combo-vocabulary-4.md`.
-- QA: 600/600 four distinct options in both languages, 600/600 key matches,
-  600/600 explanations print the key, 0 duplicate stems inside the four combo
-  banks. Key spread per bank: 38/37/38/37.
+- The three 400+ banks keep the original 150 QA-gated items and add 251
+  unique items each from the ADRE Grade 3, DHS DME Technical, ADRE Grade 4
+  and Assam Police vocabulary banks. Duplicates are removed by target word
+  or idiom, not just by stem.
+- QA: 1353/1353 four distinct options in both languages, 1353/1353 key
+  matches, 1353/1353 explanations print the key, 0 duplicate stems inside
+  the four combo banks. Key spread: spelling 38/37/38/37; each 400+ bank
+  101/100/100/100.
 - Corrections: removed ambiguous British/American spelling variants and the
   duplicate `receive` item; removed weak synonym targets; switched synonym
   and antonym distractors to unrelated concrete nouns; added idiom
   equivalence groups and skipped `A mare's nest`; added one-word conflict
   pairs (herd/flock, geographer/geologist, pharmacist/chemist,
   optician/oculist, vegetarian/vegan, myth/legend/fable, bank/vault, etc.).
-- All eight pages (four EN, four AS) contain 150 `qa-item` blocks and say
-  "150 practice questions".
-- The generated items reuse the legacy DHS vocabulary pools. Cross-exam
-  duplicates with those legacy banks are intentional; the duplicate gate is
-  scoped to the Assam Police Combo book.
+- All eight pages (four EN, four AS) contain 150 items for spelling and 401
+  items for each of the other three topics. Meta descriptions say
+  "150 practice questions" for spelling and "400+ practice questions" for
+  the rest.
+- The generated items reuse the legacy ADRE/DHS/Assam Police vocabulary
+  pools. Cross-exam duplicates with those banks are intentional; the
+  duplicate gate is scoped to the Assam Police Combo book.
