@@ -2,8 +2,128 @@
   {
     "id": "venn-diagrams-001",
     "q": {
-      "en": "Which relationship best represents Doctors, Men and Humans?",
-      "as": "Doctors, Men আৰু Humans ৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+      "en": "Which relationship best represents Cats, Dogs and Cows?",
+      "as": "মেকুৰী, কুকুৰ আৰু গৰুৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      },
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The groups Cats, Dogs and Cows are mutually disjoint, so they are shown as three separate circles.",
+      "as": "গোট মেকুৰী, কুকুৰ আৰু গৰু পৰস্পৰ পৃথক, সেয়ে তিনিটা পৃথক বৃত্তৰে দেখুওৱা হয়।"
+    }
+  },
+  {
+    "id": "venn-diagrams-002",
+    "q": {
+      "en": "Which relationship best represents Roses, Lotuses and Lilies?",
+      "as": "গোলাপ, পদুম আৰু লিলিৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      },
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The groups Roses, Lotuses and Lilies are mutually disjoint, so they are shown as three separate circles.",
+      "as": "গোট গোলাপ, পদুম আৰু লিলি পৰস্পৰ পৃথক, সেয়ে তিনিটা পৃথক বৃত্তৰে দেখুওৱা হয়।"
+    }
+  },
+  {
+    "id": "venn-diagrams-003",
+    "q": {
+      "en": "Which relationship best represents Cars, Buses and Trains?",
+      "as": "গাড়ী, বাছ আৰু ৰে'লৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      },
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The groups Cars, Buses and Trains are mutually disjoint, so they are shown as three separate circles.",
+      "as": "গোট গাড়ী, বাছ আৰু ৰে'ল পৰস্পৰ পৃথক, সেয়ে তিনিটা পৃথক বৃত্তৰে দেখুওৱা হয়।"
+    }
+  },
+  {
+    "id": "venn-diagrams-004",
+    "q": {
+      "en": "Which relationship best represents Pens, Pencils and Erasers?",
+      "as": "কলম, পেঞ্চিল আৰু ৰবৰৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      },
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The groups Pens, Pencils and Erasers are mutually disjoint, so they are shown as three separate circles.",
+      "as": "গোট কলম, পেঞ্চিল আৰু ৰবৰ পৰস্পৰ পৃথক, সেয়ে তিনিটা পৃথক বৃত্তৰে দেখুওৱা হয়।"
+    }
+  },
+  {
+    "id": "venn-diagrams-005",
+    "q": {
+      "en": "Which relationship best represents Mangoes, Apples and Bananas?",
+      "as": "আম, আপেল আৰু কলৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
     },
     "options": [
       {
@@ -15,8 +135,488 @@
         "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
       },
       {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The groups Mangoes, Apples and Bananas are mutually disjoint, so they are shown as three separate circles.",
+      "as": "গোট আম, আপেল আৰু কল পৰস্পৰ পৃথক, সেয়ে তিনিটা পৃথক বৃত্তৰে দেখুওৱা হয়।"
+    }
+  },
+  {
+    "id": "venn-diagrams-006",
+    "q": {
+      "en": "Which relationship best represents Tables, Chairs and Beds?",
+      "as": "মেজ, চকী আৰু খাটৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The groups Tables, Chairs and Beds are mutually disjoint, so they are shown as three separate circles.",
+      "as": "গোট মেজ, চকী আৰু খাট পৰস্পৰ পৃথক, সেয়ে তিনিটা পৃথক বৃত্তৰে দেখুওৱা হয়।"
+    }
+  },
+  {
+    "id": "venn-diagrams-007",
+    "q": {
+      "en": "Which relationship best represents Cricket, Football and Hockey?",
+      "as": "ক্ৰিকেট, ফুটবল আৰু হকীৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      },
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The groups Cricket, Football and Hockey are mutually disjoint, so they are shown as three separate circles.",
+      "as": "গোট ক্ৰিকেট, ফুটবল আৰু হকী পৰস্পৰ পৃথক, সেয়ে তিনিটা পৃথক বৃত্তৰে দেখুওৱা হয়।"
+    }
+  },
+  {
+    "id": "venn-diagrams-008",
+    "q": {
+      "en": "Which relationship best represents Assam, Bihar and Kerala?",
+      "as": "অসম, বিহাৰ আৰু কেৰালাৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      },
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The groups Assam, Bihar and Kerala are mutually disjoint, so they are shown as three separate circles.",
+      "as": "গোট অসম, বিহাৰ আৰু কেৰালা পৰস্পৰ পৃথক, সেয়ে তিনিটা পৃথক বৃত্তৰে দেখুওৱা হয়।"
+    }
+  },
+  {
+    "id": "venn-diagrams-009",
+    "q": {
+      "en": "Which relationship best represents Gold, Silver and Copper?",
+      "as": "সোণ, ৰূপ আৰু তামৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The groups Gold, Silver and Copper are mutually disjoint, so they are shown as three separate circles.",
+      "as": "গোট সোণ, ৰূপ আৰু তাম পৰস্পৰ পৃথক, সেয়ে তিনিটা পৃথক বৃত্তৰে দেখুওৱা হয়।"
+    }
+  },
+  {
+    "id": "venn-diagrams-010",
+    "q": {
+      "en": "Which relationship best represents Sparrows, Crows and Fish?",
+      "as": "চৰাই, কাউৰী আৰু মাছৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The groups Sparrows, Crows and Fish are mutually disjoint, so they are shown as three separate circles.",
+      "as": "গোট চৰাই, কাউৰী আৰু মাছ পৰস্পৰ পৃথক, সেয়ে তিনিটা পৃথক বৃত্তৰে দেখুওৱা হয়।"
+    }
+  },
+  {
+    "id": "venn-diagrams-011",
+    "q": {
+      "en": "Which relationship best represents Roses, Flowers and Plants?",
+      "as": "গোলাপ, ফুল আৰু উদ্ভিদৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
         "en": "Two overlapping circles and one separate",
-        "as": "দুটা কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The group Roses is inside Flowers, and Flowers is inside Plants, so the three circles are nested.",
+      "as": "গোট গোলাপ ফুলৰ ভিতৰত, আৰু ফুল উদ্ভিদৰ ভিতৰত, সেয়ে তিনিটা বৃত্ত এটাৰ ভিতৰত আনটো হৈ থাকে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-012",
+    "q": {
+      "en": "Which relationship best represents Cars, Vehicles and Machines?",
+      "as": "গাড়ী, বাহন আৰু যন্ত্ৰৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      },
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The group Cars is inside Vehicles, and Vehicles is inside Machines, so the three circles are nested.",
+      "as": "গোট গাড়ী বাহনৰ ভিতৰত, আৰু বাহন যন্ত্ৰৰ ভিতৰত, সেয়ে তিনিটা বৃত্ত এটাৰ ভিতৰত আনটো হৈ থাকে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-013",
+    "q": {
+      "en": "Which relationship best represents Mangoes, Fruits and Foods?",
+      "as": "আম, ফল আৰু খাদ্যৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The group Mangoes is inside Fruits, and Fruits is inside Foods, so the three circles are nested.",
+      "as": "গোট আম ফলৰ ভিতৰত, আৰু ফল খাদ্যৰ ভিতৰত, সেয়ে তিনিটা বৃত্ত এটাৰ ভিতৰত আনটো হৈ থাকে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-014",
+    "q": {
+      "en": "Which relationship best represents Squares, Rectangles and Quadrilaterals?",
+      "as": "বৰ্গ, আয়ত আৰু চতুৰ্ভুজৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      },
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The group Squares is inside Rectangles, and Rectangles is inside Quadrilaterals, so the three circles are nested.",
+      "as": "গোট বৰ্গ আয়তৰ ভিতৰত, আৰু আয়ত চতুৰ্ভুজৰ ভিতৰত, সেয়ে তিনিটা বৃত্ত এটাৰ ভিতৰত আনটো হৈ থাকে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-015",
+    "q": {
+      "en": "Which relationship best represents Sparrows, Birds and Animals?",
+      "as": "চৰাই, পক্ষী আৰু প্ৰাণীৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      },
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The group Sparrows is inside Birds, and Birds is inside Animals, so the three circles are nested.",
+      "as": "গোট চৰাই পক্ষীৰ ভিতৰত, আৰু পক্ষী প্ৰাণীৰ ভিতৰত, সেয়ে তিনিটা বৃত্ত এটাৰ ভিতৰত আনটো হৈ থাকে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-016",
+    "q": {
+      "en": "Which relationship best represents Teachers, Graduates and Humans?",
+      "as": "শিক্ষক, স্নাতক আৰু মানুহৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      },
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The group Teachers is inside Graduates, and Graduates is inside Humans, so the three circles are nested.",
+      "as": "গোট শিক্ষক স্নাতকৰ ভিতৰত, আৰু স্নাতক মানুহৰ ভিতৰত, সেয়ে তিনিটা বৃত্ত এটাৰ ভিতৰত আনটো হৈ থাকে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-017",
+    "q": {
+      "en": "Which relationship best represents Novels, Books and Printed materials?",
+      "as": "উপন্যাস, কিতাপ আৰু মুদ্ৰিত সামগ্ৰীৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      },
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The group Novels is inside Books, and Books is inside Printed materials, so the three circles are nested.",
+      "as": "গোট উপন্যাস কিতাপৰ ভিতৰত, আৰু কিতাপ মুদ্ৰিত সামগ্ৰীৰ ভিতৰত, সেয়ে তিনিটা বৃত্ত এটাৰ ভিতৰত আনটো হৈ থাকে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-018",
+    "q": {
+      "en": "Which relationship best represents Apples, Fruits and Foods?",
+      "as": "আপেল, ফল আৰু খাদ্যৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      },
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The group Apples is inside Fruits, and Fruits is inside Foods, so the three circles are nested.",
+      "as": "গোট আপেল ফলৰ ভিতৰত, আৰু ফল খাদ্যৰ ভিতৰত, সেয়ে তিনিটা বৃত্ত এটাৰ ভিতৰত আনটো হৈ থাকে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-019",
+    "q": {
+      "en": "Which relationship best represents Chairs, Furniture and Objects?",
+      "as": "চকী, আচবাব আৰু বস্তুৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The group Chairs is inside Furniture, and Furniture is inside Objects, so the three circles are nested.",
+      "as": "গোট চকী আচবাবৰ ভিতৰত, আৰু আচবাব বস্তুৰ ভিতৰত, সেয়ে তিনিটা বৃত্ত এটাৰ ভিতৰত আনটো হৈ থাকে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-020",
+    "q": {
+      "en": "Which relationship best represents Tables, Furniture and Objects?",
+      "as": "মেজ, আচবাব আৰু বস্তুৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      },
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The group Tables is inside Furniture, and Furniture is inside Objects, so the three circles are nested.",
+      "as": "গোট মেজ আচবাবৰ ভিতৰত, আৰু আচবাব বস্তুৰ ভিতৰত, সেয়ে তিনিটা বৃত্ত এটাৰ ভিতৰত আনটো হৈ থাকে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-021",
+    "q": {
+      "en": "Which relationship best represents Roses, Flowers and Cars?",
+      "as": "গোলাপ, ফুল আৰু গাড়ীৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      },
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
       },
       {
         "en": "Three mutually overlapping circles",
@@ -25,8 +625,2378 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "All doctors are humans and all men are humans, so both smaller groups sit inside the circle of humans.",
-      "as": "সকলো ডাক্তৰ মানুহ আৰু সকলো পুৰুষ মানুহ, সেয়ে দুয়োটা সৰু গোট মানুহৰ বৃত্তৰ ভিতৰত পৰে।"
+      "en": "The group Roses is inside Flowers, while Cars is separate from both, so one circle is inside another and the third is separate.",
+      "as": "গোট গোলাপ ফুলৰ ভিতৰত, আনহাতে গাড়ী দুয়োটাৰ পৰা পৃথক, সেয়ে এটা বৃত্ত আনটোৰ ভিতৰত আৰু তৃতীয়টো পৃথক।"
+    }
+  },
+  {
+    "id": "venn-diagrams-022",
+    "q": {
+      "en": "Which relationship best represents Cars, Vehicles and Buildings?",
+      "as": "গাড়ী, বাহন আৰু অট্টালিকাৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The group Cars is inside Vehicles, while Buildings is separate from both, so one circle is inside another and the third is separate.",
+      "as": "গোট গাড়ী বাহনৰ ভিতৰত, আনহাতে অট্টালিকা দুয়োটাৰ পৰা পৃথক, সেয়ে এটা বৃত্ত আনটোৰ ভিতৰত আৰু তৃতীয়টো পৃথক।"
+    }
+  },
+  {
+    "id": "venn-diagrams-023",
+    "q": {
+      "en": "Which relationship best represents Mangoes, Fruits and Stones?",
+      "as": "আম, ফল আৰু শিলৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The group Mangoes is inside Fruits, while Stones is separate from both, so one circle is inside another and the third is separate.",
+      "as": "গোট আম ফলৰ ভিতৰত, আনহাতে শিল দুয়োটাৰ পৰা পৃথক, সেয়ে এটা বৃত্ত আনটোৰ ভিতৰত আৰু তৃতীয়টো পৃথক।"
+    }
+  },
+  {
+    "id": "venn-diagrams-024",
+    "q": {
+      "en": "Which relationship best represents Squares, Rectangles and Circles?",
+      "as": "বৰ্গ, আয়ত আৰু বৃত্তৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The group Squares is inside Rectangles, while Circles is separate from both, so one circle is inside another and the third is separate.",
+      "as": "গোট বৰ্গ আয়তৰ ভিতৰত, আনহাতে বৃত্ত দুয়োটাৰ পৰা পৃথক, সেয়ে এটা বৃত্ত আনটোৰ ভিতৰত আৰু তৃতীয়টো পৃথক।"
+    }
+  },
+  {
+    "id": "venn-diagrams-025",
+    "q": {
+      "en": "Which relationship best represents Sparrows, Birds and Fish?",
+      "as": "চৰাই, পক্ষী আৰু মাছৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The group Sparrows is inside Birds, while Fish is separate from both, so one circle is inside another and the third is separate.",
+      "as": "গোট চৰাই পক্ষীৰ ভিতৰত, আনহাতে মাছ দুয়োটাৰ পৰা পৃথক, সেয়ে এটা বৃত্ত আনটোৰ ভিতৰত আৰু তৃতীয়টো পৃথক।"
+    }
+  },
+  {
+    "id": "venn-diagrams-026",
+    "q": {
+      "en": "Which relationship best represents Teachers, Graduates and Cars?",
+      "as": "শিক্ষক, স্নাতক আৰু গাড়ীৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The group Teachers is inside Graduates, while Cars is separate from both, so one circle is inside another and the third is separate.",
+      "as": "গোট শিক্ষক স্নাতকৰ ভিতৰত, আনহাতে গাড়ী দুয়োটাৰ পৰা পৃথক, সেয়ে এটা বৃত্ত আনটোৰ ভিতৰত আৰু তৃতীয়টো পৃথক।"
+    }
+  },
+  {
+    "id": "venn-diagrams-027",
+    "q": {
+      "en": "Which relationship best represents Novels, Books and Pens?",
+      "as": "উপন্যাস, কিতাপ আৰু কলমৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      },
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The group Novels is inside Books, while Pens is separate from both, so one circle is inside another and the third is separate.",
+      "as": "গোট উপন্যাস কিতাপৰ ভিতৰত, আনহাতে কলম দুয়োটাৰ পৰা পৃথক, সেয়ে এটা বৃত্ত আনটোৰ ভিতৰত আৰু তৃতীয়টো পৃথক।"
+    }
+  },
+  {
+    "id": "venn-diagrams-028",
+    "q": {
+      "en": "Which relationship best represents Apples, Fruits and Rocks?",
+      "as": "আপেল, ফল আৰু শিলাৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The group Apples is inside Fruits, while Rocks is separate from both, so one circle is inside another and the third is separate.",
+      "as": "গোট আপেল ফলৰ ভিতৰত, আনহাতে শিলা দুয়োটাৰ পৰা পৃথক, সেয়ে এটা বৃত্ত আনটোৰ ভিতৰত আৰু তৃতীয়টো পৃথক।"
+    }
+  },
+  {
+    "id": "venn-diagrams-029",
+    "q": {
+      "en": "Which relationship best represents Chairs, Furniture and Trees?",
+      "as": "চকী, আচবাব আৰু গছৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      },
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The group Chairs is inside Furniture, while Trees is separate from both, so one circle is inside another and the third is separate.",
+      "as": "গোট চকী আচবাবৰ ভিতৰত, আনহাতে গছ দুয়োটাৰ পৰা পৃথক, সেয়ে এটা বৃত্ত আনটোৰ ভিতৰত আৰু তৃতীয়টো পৃথক।"
+    }
+  },
+  {
+    "id": "venn-diagrams-030",
+    "q": {
+      "en": "Which relationship best represents Coins, Money and Trees?",
+      "as": "মুদ্ৰা, ধন আৰু গছৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The group Coins is inside Money, while Trees is separate from both, so one circle is inside another and the third is separate.",
+      "as": "গোট মুদ্ৰা ধনৰ ভিতৰত, আনহাতে গছ দুয়োটাৰ পৰা পৃথক, সেয়ে এটা বৃত্ত আনটোৰ ভিতৰত আৰু তৃতীয়টো পৃথক।"
+    }
+  },
+  {
+    "id": "venn-diagrams-031",
+    "q": {
+      "en": "Which relationship best represents Flowers, Plants and Red things?",
+      "as": "ফুল, উদ্ভিদ আৰু ৰঙা বস্তুৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The group Flowers is inside Plants; Red things overlaps Plants but is not inside it, so the third circle overlaps the outer circle.",
+      "as": "গোট ফুল উদ্ভিদৰ ভিতৰত; ৰঙা বস্তু এ উদ্ভিদৰ সৈতে কটাকটি কৰে কিন্তু তাৰ ভিতৰত নাই, সেয়ে তৃতীয় বৃত্তে বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-032",
+    "q": {
+      "en": "Which relationship best represents Cars, Vehicles and Red things?",
+      "as": "গাড়ী, বাহন আৰু ৰঙা বস্তুৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The group Cars is inside Vehicles; Red things overlaps Vehicles but is not inside it, so the third circle overlaps the outer circle.",
+      "as": "গোট গাড়ী বাহনৰ ভিতৰত; ৰঙা বস্তু এ বাহনৰ সৈতে কটাকটি কৰে কিন্তু তাৰ ভিতৰত নাই, সেয়ে তৃতীয় বৃত্তে বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-033",
+    "q": {
+      "en": "Which relationship best represents Fruits, Foods and Yellow things?",
+      "as": "ফল, খাদ্য আৰু হালধীয়া বস্তুৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The group Fruits is inside Foods; Yellow things overlaps Foods but is not inside it, so the third circle overlaps the outer circle.",
+      "as": "গোট ফল খাদ্যৰ ভিতৰত; হালধীয়া বস্তু এ খাদ্যৰ সৈতে কটাকটি কৰে কিন্তু তাৰ ভিতৰত নাই, সেয়ে তৃতীয় বৃত্তে বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-034",
+    "q": {
+      "en": "Which relationship best represents Books, Printed materials and Red things?",
+      "as": "কিতাপ, মুদ্ৰিত সামগ্ৰী আৰু ৰঙা বস্তুৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The group Books is inside Printed materials; Red things overlaps Printed materials but is not inside it, so the third circle overlaps the outer circle.",
+      "as": "গোট কিতাপ মুদ্ৰিত সামগ্ৰীৰ ভিতৰত; ৰঙা বস্তু এ মুদ্ৰিত সামগ্ৰীৰ সৈতে কটাকটি কৰে কিন্তু তাৰ ভিতৰত নাই, সেয়ে তৃতীয় বৃত্তে বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-035",
+    "q": {
+      "en": "Which relationship best represents Birds, Animals and Small things?",
+      "as": "পক্ষী, প্ৰাণী আৰু সৰু বস্তুৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The group Birds is inside Animals; Small things overlaps Animals but is not inside it, so the third circle overlaps the outer circle.",
+      "as": "গোট পক্ষী প্ৰাণীৰ ভিতৰত; সৰু বস্তু এ প্ৰাণীৰ সৈতে কটাকটি কৰে কিন্তু তাৰ ভিতৰত নাই, সেয়ে তৃতীয় বৃত্তে বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-036",
+    "q": {
+      "en": "Which relationship best represents Students, People and Women?",
+      "as": "ছাত্ৰ, মানুহ আৰু মহিলাৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The group Students is inside People; Women overlaps People but is not inside it, so the third circle overlaps the outer circle.",
+      "as": "গোট ছাত্ৰ মানুহৰ ভিতৰত; মহিলা এ মানুহৰ সৈতে কটাকটি কৰে কিন্তু তাৰ ভিতৰত নাই, সেয়ে তৃতীয় বৃত্তে বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-037",
+    "q": {
+      "en": "Which relationship best represents Chairs, Furniture and Wooden things?",
+      "as": "চকী, আচবাব আৰু কাঠৰ বস্তুৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The group Chairs is inside Furniture; Wooden things overlaps Furniture but is not inside it, so the third circle overlaps the outer circle.",
+      "as": "গোট চকী আচবাবৰ ভিতৰত; কাঠৰ বস্তু এ আচবাবৰ সৈতে কটাকটি কৰে কিন্তু তাৰ ভিতৰত নাই, সেয়ে তৃতীয় বৃত্তে বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-038",
+    "q": {
+      "en": "Which relationship best represents Rivers, Water bodies and Polluted things?",
+      "as": "নদী, জলাশয় আৰু প্ৰদূষিত বস্তুৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The group Rivers is inside Water bodies; Polluted things overlaps Water bodies but is not inside it, so the third circle overlaps the outer circle.",
+      "as": "গোট নদী জলাশয়ৰ ভিতৰত; প্ৰদূষিত বস্তু এ জলাশয়ৰ সৈতে কটাকটি কৰে কিন্তু তাৰ ভিতৰত নাই, সেয়ে তৃতীয় বৃত্তে বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-039",
+    "q": {
+      "en": "Which relationship best represents Trees, Plants and Green things?",
+      "as": "গছ, উদ্ভিদ আৰু সেউজীয়া বস্তুৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The group Trees is inside Plants; Green things overlaps Plants but is not inside it, so the third circle overlaps the outer circle.",
+      "as": "গোট গছ উদ্ভিদৰ ভিতৰত; সেউজীয়া বস্তু এ উদ্ভিদৰ সৈতে কটাকটি কৰে কিন্তু তাৰ ভিতৰত নাই, সেয়ে তৃতীয় বৃত্তে বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-040",
+    "q": {
+      "en": "Which relationship best represents Doctors, Humans and Patients?",
+      "as": "চিকিৎসক, মানুহ আৰু ৰোগীৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The group Doctors is inside Humans; Patients overlaps Humans but is not inside it, so the third circle overlaps the outer circle.",
+      "as": "গোট চিকিৎসক মানুহৰ ভিতৰত; ৰোগী এ মানুহৰ সৈতে কটাকটি কৰে কিন্তু তাৰ ভিতৰত নাই, সেয়ে তৃতীয় বৃত্তে বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-041",
+    "q": {
+      "en": "Which relationship best represents Roses, Flowers and Pink things?",
+      "as": "গোলাপ, ফুল আৰু গোলাপী বস্তুৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      },
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The group Roses is inside Flowers; Pink things overlaps Roses (the inner circle) and extends outside Flowers, so the third circle overlaps the inner circle.",
+      "as": "গোট গোলাপ ফুলৰ ভিতৰত; গোলাপী বস্তু এ গোলাপ (ভিতৰৰ বৃত্ত) ৰ সৈতে কটাকটি কৰে আৰু ফুলৰ বাহিৰলৈকে যায়, সেয়ে তৃতীয় বৃত্তে ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-042",
+    "q": {
+      "en": "Which relationship best represents Cars, Vehicles and Blue things?",
+      "as": "গাড়ী, বাহন আৰু নীলা বস্তুৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      },
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The group Cars is inside Vehicles; Blue things overlaps Cars (the inner circle) and extends outside Vehicles, so the third circle overlaps the inner circle.",
+      "as": "গোট গাড়ী বাহনৰ ভিতৰত; নীলা বস্তু এ গাড়ী (ভিতৰৰ বৃত্ত) ৰ সৈতে কটাকটি কৰে আৰু বাহনৰ বাহিৰলৈকে যায়, সেয়ে তৃতীয় বৃত্তে ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-043",
+    "q": {
+      "en": "Which relationship best represents Mangoes, Fruits and Sweet things?",
+      "as": "আম, ফল আৰু মিঠা বস্তুৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The group Mangoes is inside Fruits; Sweet things overlaps Mangoes (the inner circle) and extends outside Fruits, so the third circle overlaps the inner circle.",
+      "as": "গোট আম ফলৰ ভিতৰত; মিঠা বস্তু এ আম (ভিতৰৰ বৃত্ত) ৰ সৈতে কটাকটি কৰে আৰু ফলৰ বাহিৰলৈকে যায়, সেয়ে তৃতীয় বৃত্তে ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-044",
+    "q": {
+      "en": "Which relationship best represents Squares, Rectangles and Blue things?",
+      "as": "বৰ্গ, আয়ত আৰু নীলা বস্তুৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      },
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The group Squares is inside Rectangles; Blue things overlaps Squares (the inner circle) and extends outside Rectangles, so the third circle overlaps the inner circle.",
+      "as": "গোট বৰ্গ আয়তৰ ভিতৰত; নীলা বস্তু এ বৰ্গ (ভিতৰৰ বৃত্ত) ৰ সৈতে কটাকটি কৰে আৰু আয়তৰ বাহিৰলৈকে যায়, সেয়ে তৃতীয় বৃত্তে ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-045",
+    "q": {
+      "en": "Which relationship best represents Sparrows, Birds and Brown things?",
+      "as": "চৰাই, পক্ষী আৰু বাদামী বস্তুৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      },
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The group Sparrows is inside Birds; Brown things overlaps Sparrows (the inner circle) and extends outside Birds, so the third circle overlaps the inner circle.",
+      "as": "গোট চৰাই পক্ষীৰ ভিতৰত; বাদামী বস্তু এ চৰাই (ভিতৰৰ বৃত্ত) ৰ সৈতে কটাকটি কৰে আৰু পক্ষীৰ বাহিৰলৈকে যায়, সেয়ে তৃতীয় বৃত্তে ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-046",
+    "q": {
+      "en": "Which relationship best represents Teachers, Graduates and Women?",
+      "as": "শিক্ষক, স্নাতক আৰু মহিলাৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The group Teachers is inside Graduates; Women overlaps Teachers (the inner circle) and extends outside Graduates, so the third circle overlaps the inner circle.",
+      "as": "গোট শিক্ষক স্নাতকৰ ভিতৰত; মহিলা এ শিক্ষক (ভিতৰৰ বৃত্ত) ৰ সৈতে কটাকটি কৰে আৰু স্নাতকৰ বাহিৰলৈকে যায়, সেয়ে তৃতীয় বৃত্তে ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-047",
+    "q": {
+      "en": "Which relationship best represents Novels, Books and Long things?",
+      "as": "উপন্যাস, কিতাপ আৰু দীঘল বস্তুৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The group Novels is inside Books; Long things overlaps Novels (the inner circle) and extends outside Books, so the third circle overlaps the inner circle.",
+      "as": "গোট উপন্যাস কিতাপৰ ভিতৰত; দীঘল বস্তু এ উপন্যাস (ভিতৰৰ বৃত্ত) ৰ সৈতে কটাকটি কৰে আৰু কিতাপৰ বাহিৰলৈকে যায়, সেয়ে তৃতীয় বৃত্তে ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-048",
+    "q": {
+      "en": "Which relationship best represents Apples, Fruits and Green things?",
+      "as": "আপেল, ফল আৰু সেউজীয়া বস্তুৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      },
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The group Apples is inside Fruits; Green things overlaps Apples (the inner circle) and extends outside Fruits, so the third circle overlaps the inner circle.",
+      "as": "গোট আপেল ফলৰ ভিতৰত; সেউজীয়া বস্তু এ আপেল (ভিতৰৰ বৃত্ত) ৰ সৈতে কটাকটি কৰে আৰু ফলৰ বাহিৰলৈকে যায়, সেয়ে তৃতীয় বৃত্তে ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-049",
+    "q": {
+      "en": "Which relationship best represents Tables, Furniture and Wooden things?",
+      "as": "মেজ, আচবাব আৰু কাঠৰ বস্তুৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The group Tables is inside Furniture; Wooden things overlaps Tables (the inner circle) and extends outside Furniture, so the third circle overlaps the inner circle.",
+      "as": "গোট মেজ আচবাবৰ ভিতৰত; কাঠৰ বস্তু এ মেজ (ভিতৰৰ বৃত্ত) ৰ সৈতে কটাকটি কৰে আৰু আচবাবৰ বাহিৰলৈকে যায়, সেয়ে তৃতীয় বৃত্তে ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-050",
+    "q": {
+      "en": "Which relationship best represents Coins, Money and Metal things?",
+      "as": "মুদ্ৰা, ধন আৰু ধাতুৰ বস্তুৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The group Coins is inside Money; Metal things overlaps Coins (the inner circle) and extends outside Money, so the third circle overlaps the inner circle.",
+      "as": "গোট মুদ্ৰা ধনৰ ভিতৰত; ধাতুৰ বস্তু এ মুদ্ৰা (ভিতৰৰ বৃত্ত) ৰ সৈতে কটাকটি কৰে আৰু ধনৰ বাহিৰলৈকে যায়, সেয়ে তৃতীয় বৃত্তে ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-051",
+    "q": {
+      "en": "Which relationship best represents Cats, Dogs and Animals?",
+      "as": "মেকুৰী, কুকুৰ আৰু প্ৰাণীৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The groups Cats and Dogs are separate and both are inside Animals, so two separate circles lie inside a third circle.",
+      "as": "গোট মেকুৰী আৰু কুকুৰ পৃথক আৰু দুয়োটা প্ৰাণীৰ ভিতৰত, সেয়ে তৃতীয় বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত থাকে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-052",
+    "q": {
+      "en": "Which relationship best represents Roses, Lotuses and Flowers?",
+      "as": "গোলাপ, পদুম আৰু ফুলৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The groups Roses and Lotuses are separate and both are inside Flowers, so two separate circles lie inside a third circle.",
+      "as": "গোট গোলাপ আৰু পদুম পৃথক আৰু দুয়োটা ফুলৰ ভিতৰত, সেয়ে তৃতীয় বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত থাকে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-053",
+    "q": {
+      "en": "Which relationship best represents Cars, Buses and Vehicles?",
+      "as": "গাড়ী, বাছ আৰু বাহনৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      },
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The groups Cars and Buses are separate and both are inside Vehicles, so two separate circles lie inside a third circle.",
+      "as": "গোট গাড়ী আৰু বাছ পৃথক আৰু দুয়োটা বাহনৰ ভিতৰত, সেয়ে তৃতীয় বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত থাকে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-054",
+    "q": {
+      "en": "Which relationship best represents Pens, Pencils and Stationery?",
+      "as": "কলম, পেঞ্চিল আৰু লিখনসামগ্ৰীৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The groups Pens and Pencils are separate and both are inside Stationery, so two separate circles lie inside a third circle.",
+      "as": "গোট কলম আৰু পেঞ্চিল পৃথক আৰু দুয়োটা লিখনসামগ্ৰীৰ ভিতৰত, সেয়ে তৃতীয় বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত থাকে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-055",
+    "q": {
+      "en": "Which relationship best represents Mangoes, Apples and Fruits?",
+      "as": "আম, আপেল আৰু ফলৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The groups Mangoes and Apples are separate and both are inside Fruits, so two separate circles lie inside a third circle.",
+      "as": "গোট আম আৰু আপেল পৃথক আৰু দুয়োটা ফলৰ ভিতৰত, সেয়ে তৃতীয় বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত থাকে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-056",
+    "q": {
+      "en": "Which relationship best represents Tables, Chairs and Furniture?",
+      "as": "মেজ, চকী আৰু আচবাবৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The groups Tables and Chairs are separate and both are inside Furniture, so two separate circles lie inside a third circle.",
+      "as": "গোট মেজ আৰু চকী পৃথক আৰু দুয়োটা আচবাবৰ ভিতৰত, সেয়ে তৃতীয় বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত থাকে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-057",
+    "q": {
+      "en": "Which relationship best represents Cricket, Football and Sports?",
+      "as": "ক্ৰিকেট, ফুটবল আৰু খেলৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The groups Cricket and Football are separate and both are inside Sports, so two separate circles lie inside a third circle.",
+      "as": "গোট ক্ৰিকেট আৰু ফুটবল পৃথক আৰু দুয়োটা খেলৰ ভিতৰত, সেয়ে তৃতীয় বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত থাকে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-058",
+    "q": {
+      "en": "Which relationship best represents Assam, Bihar and Indian states?",
+      "as": "অসম, বিহাৰ আৰু ভাৰতৰ ৰাজ্যৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The groups Assam and Bihar are separate and both are inside Indian states, so two separate circles lie inside a third circle.",
+      "as": "গোট অসম আৰু বিহাৰ পৃথক আৰু দুয়োটা ভাৰতৰ ৰাজ্যৰ ভিতৰত, সেয়ে তৃতীয় বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত থাকে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-059",
+    "q": {
+      "en": "Which relationship best represents Gold, Silver and Metals?",
+      "as": "সোণ, ৰূপ আৰু ধাতুৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      },
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The groups Gold and Silver are separate and both are inside Metals, so two separate circles lie inside a third circle.",
+      "as": "গোট সোণ আৰু ৰূপ পৃথক আৰু দুয়োটা ধাতুৰ ভিতৰত, সেয়ে তৃতীয় বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত থাকে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-060",
+    "q": {
+      "en": "Which relationship best represents Sparrows, Crows and Birds?",
+      "as": "চৰাই, কাউৰী আৰু পক্ষীৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The groups Sparrows and Crows are separate and both are inside Birds, so two separate circles lie inside a third circle.",
+      "as": "গোট চৰাই আৰু কাউৰী পৃথক আৰু দুয়োটা পক্ষীৰ ভিতৰত, সেয়ে তৃতীয় বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত থাকে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-061",
+    "q": {
+      "en": "Which relationship best represents Doctors, Men and Humans?",
+      "as": "চিকিৎসক, পুৰুষ আৰু মানুহৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      },
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The groups Doctors and Men overlap and both are inside Humans, so two overlapping circles lie inside a third circle.",
+      "as": "গোট চিকিৎসক আৰু পুৰুষ কটাকটি কৰে আৰু দুয়োটা মানুহৰ ভিতৰত, সেয়ে তৃতীয় বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত থাকে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-062",
+    "q": {
+      "en": "Which relationship best represents Singers, Artists and People?",
+      "as": "গায়ক, শিল্পী আৰু মানুহৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      },
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The groups Singers and Artists overlap and both are inside People, so two overlapping circles lie inside a third circle.",
+      "as": "গোট গায়ক আৰু শিল্পী কটাকটি কৰে আৰু দুয়োটা মানুহৰ ভিতৰত, সেয়ে তৃতীয় বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত থাকে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-063",
+    "q": {
+      "en": "Which relationship best represents Engineers, Men and Graduates?",
+      "as": "অভিযন্তা, পুৰুষ আৰু স্নাতকৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      },
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The groups Engineers and Men overlap and both are inside Graduates, so two overlapping circles lie inside a third circle.",
+      "as": "গোট অভিযন্তা আৰু পুৰুষ কটাকটি কৰে আৰু দুয়োটা স্নাতকৰ ভিতৰত, সেয়ে তৃতীয় বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত থাকে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-064",
+    "q": {
+      "en": "Which relationship best represents Nurses, Women and Workers?",
+      "as": "নাৰ্ছ, মহিলা আৰু কৰ্মীৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      },
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The groups Nurses and Women overlap and both are inside Workers, so two overlapping circles lie inside a third circle.",
+      "as": "গোট নাৰ্ছ আৰু মহিলা কটাকটি কৰে আৰু দুয়োটা কৰ্মীৰ ভিতৰত, সেয়ে তৃতীয় বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত থাকে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-065",
+    "q": {
+      "en": "Which relationship best represents Players, Students and People?",
+      "as": "খেলুৱৈ, ছাত্ৰ আৰু মানুহৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      },
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The groups Players and Students overlap and both are inside People, so two overlapping circles lie inside a third circle.",
+      "as": "গোট খেলুৱৈ আৰু ছাত্ৰ কটাকটি কৰে আৰু দুয়োটা মানুহৰ ভিতৰত, সেয়ে তৃতীয় বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত থাকে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-066",
+    "q": {
+      "en": "Which relationship best represents Writers, Poets and Artists?",
+      "as": "লেখক, কবি আৰু শিল্পীৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      },
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The groups Writers and Poets overlap and both are inside Artists, so two overlapping circles lie inside a third circle.",
+      "as": "গোট লেখক আৰু কবি কটাকটি কৰে আৰু দুয়োটা শিল্পীৰ ভিতৰত, সেয়ে তৃতীয় বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত থাকে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-067",
+    "q": {
+      "en": "Which relationship best represents Farmers, Men and Workers?",
+      "as": "কৃষক, পুৰুষ আৰু কৰ্মীৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      },
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      },
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The groups Farmers and Men overlap and both are inside Workers, so two overlapping circles lie inside a third circle.",
+      "as": "গোট কৃষক আৰু পুৰুষ কটাকটি কৰে আৰু দুয়োটা কৰ্মীৰ ভিতৰত, সেয়ে তৃতীয় বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত থাকে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-068",
+    "q": {
+      "en": "Which relationship best represents Scientists, Women and Researchers?",
+      "as": "বিজ্ঞানী, মহিলা আৰু গৱেষকৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      },
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      },
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The groups Scientists and Women overlap and both are inside Researchers, so two overlapping circles lie inside a third circle.",
+      "as": "গোট বিজ্ঞানী আৰু মহিলা কটাকটি কৰে আৰু দুয়োটা গৱেষকৰ ভিতৰত, সেয়ে তৃতীয় বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত থাকে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-069",
+    "q": {
+      "en": "Which relationship best represents Lawyers, Men and Graduates?",
+      "as": "অধিবক্তা, পুৰুষ আৰু স্নাতকৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      },
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      },
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The groups Lawyers and Men overlap and both are inside Graduates, so two overlapping circles lie inside a third circle.",
+      "as": "গোট অধিবক্তা আৰু পুৰুষ কটাকটি কৰে আৰু দুয়োটা স্নাতকৰ ভিতৰত, সেয়ে তৃতীয় বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত থাকে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-070",
+    "q": {
+      "en": "Which relationship best represents Singers, Women and Artists?",
+      "as": "গায়ক, মহিলা আৰু শিল্পীৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      },
+      {
+        "en": "Two overlapping circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The groups Singers and Women overlap and both are inside Artists, so two overlapping circles lie inside a third circle.",
+      "as": "গোট গায়ক আৰু মহিলা কটাকটি কৰে আৰু দুয়োটা শিল্পীৰ ভিতৰত, সেয়ে তৃতীয় বৃত্তৰ ভিতৰত দুটা কটাকটি কৰা বৃত্ত থাকে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-071",
+    "q": {
+      "en": "Which relationship best represents Doctors, Men and Cars?",
+      "as": "চিকিৎসক, পুৰুষ আৰু গাড়ীৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The groups Doctors and Men overlap, while Cars is separate from both, so two circles overlap and the third is separate.",
+      "as": "গোট চিকিৎসক আৰু পুৰুষ কটাকটি কৰে, আনহাতে গাড়ী দুয়োটাৰ পৰা পৃথক, সেয়ে দুটা বৃত্ত কটাকটি কৰে আৰু তৃতীয়টো পৃথক।"
+    }
+  },
+  {
+    "id": "venn-diagrams-072",
+    "q": {
+      "en": "Which relationship best represents Singers, Artists and Stones?",
+      "as": "গায়ক, শিল্পী আৰু শিলৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The groups Singers and Artists overlap, while Stones is separate from both, so two circles overlap and the third is separate.",
+      "as": "গোট গায়ক আৰু শিল্পী কটাকটি কৰে, আনহাতে শিল দুয়োটাৰ পৰা পৃথক, সেয়ে দুটা বৃত্ত কটাকটি কৰে আৰু তৃতীয়টো পৃথক।"
+    }
+  },
+  {
+    "id": "venn-diagrams-073",
+    "q": {
+      "en": "Which relationship best represents Teachers, Women and Cars?",
+      "as": "শিক্ষক, মহিলা আৰু গাড়ীৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The groups Teachers and Women overlap, while Cars is separate from both, so two circles overlap and the third is separate.",
+      "as": "গোট শিক্ষক আৰু মহিলা কটাকটি কৰে, আনহাতে গাড়ী দুয়োটাৰ পৰা পৃথক, সেয়ে দুটা বৃত্ত কটাকটি কৰে আৰু তৃতীয়টো পৃথক।"
+    }
+  },
+  {
+    "id": "venn-diagrams-074",
+    "q": {
+      "en": "Which relationship best represents Engineers, Men and Trees?",
+      "as": "অভিযন্তা, পুৰুষ আৰু গছৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      },
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The groups Engineers and Men overlap, while Trees is separate from both, so two circles overlap and the third is separate.",
+      "as": "গোট অভিযন্তা আৰু পুৰুষ কটাকটি কৰে, আনহাতে গছ দুয়োটাৰ পৰা পৃথক, সেয়ে দুটা বৃত্ত কটাকটি কৰে আৰু তৃতীয়টো পৃথক।"
+    }
+  },
+  {
+    "id": "venn-diagrams-075",
+    "q": {
+      "en": "Which relationship best represents Nurses, Women and Rocks?",
+      "as": "নাৰ্ছ, মহিলা আৰু শিলাৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      },
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The groups Nurses and Women overlap, while Rocks is separate from both, so two circles overlap and the third is separate.",
+      "as": "গোট নাৰ্ছ আৰু মহিলা কটাকটি কৰে, আনহাতে শিলা দুয়োটাৰ পৰা পৃথক, সেয়ে দুটা বৃত্ত কটাকটি কৰে আৰু তৃতীয়টো পৃথক।"
+    }
+  },
+  {
+    "id": "venn-diagrams-076",
+    "q": {
+      "en": "Which relationship best represents Players, Students and Pens?",
+      "as": "খেলুৱৈ, ছাত্ৰ আৰু কলমৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The groups Players and Students overlap, while Pens is separate from both, so two circles overlap and the third is separate.",
+      "as": "গোট খেলুৱৈ আৰু ছাত্ৰ কটাকটি কৰে, আনহাতে কলম দুয়োটাৰ পৰা পৃথক, সেয়ে দুটা বৃত্ত কটাকটি কৰে আৰু তৃতীয়টো পৃথক।"
+    }
+  },
+  {
+    "id": "venn-diagrams-077",
+    "q": {
+      "en": "Which relationship best represents Writers, Poets and Buildings?",
+      "as": "লেখক, কবি আৰু অট্টালিকাৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      },
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The groups Writers and Poets overlap, while Buildings is separate from both, so two circles overlap and the third is separate.",
+      "as": "গোট লেখক আৰু কবি কটাকটি কৰে, আনহাতে অট্টালিকা দুয়োটাৰ পৰা পৃথক, সেয়ে দুটা বৃত্ত কটাকটি কৰে আৰু তৃতীয়টো পৃথক।"
+    }
+  },
+  {
+    "id": "venn-diagrams-078",
+    "q": {
+      "en": "Which relationship best represents Farmers, Men and Rivers?",
+      "as": "কৃষক, পুৰুষ আৰু নদীৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The groups Farmers and Men overlap, while Rivers is separate from both, so two circles overlap and the third is separate.",
+      "as": "গোট কৃষক আৰু পুৰুষ কটাকটি কৰে, আনহাতে নদী দুয়োটাৰ পৰা পৃথক, সেয়ে দুটা বৃত্ত কটাকটি কৰে আৰু তৃতীয়টো পৃথক।"
+    }
+  },
+  {
+    "id": "venn-diagrams-079",
+    "q": {
+      "en": "Which relationship best represents Scientists, Women and Chairs?",
+      "as": "বিজ্ঞানী, মহিলা আৰু চকীৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The groups Scientists and Women overlap, while Chairs is separate from both, so two circles overlap and the third is separate.",
+      "as": "গোট বিজ্ঞানী আৰু মহিলা কটাকটি কৰে, আনহাতে চকী দুয়োটাৰ পৰা পৃথক, সেয়ে দুটা বৃত্ত কটাকটি কৰে আৰু তৃতীয়টো পৃথক।"
+    }
+  },
+  {
+    "id": "venn-diagrams-080",
+    "q": {
+      "en": "Which relationship best represents Lawyers, Men and Buses?",
+      "as": "অধিবক্তা, পুৰুষ আৰু বাছৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "Two overlapping circles and one separate",
+        "as": "দুটো কটাকটি কৰা বৃত্ত আৰু এটা পৃথক"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the outer circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো বাহিৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The groups Lawyers and Men overlap, while Buses is separate from both, so two circles overlap and the third is separate.",
+      "as": "গোট অধিবক্তা আৰু পুৰুষ কটাকটি কৰে, আনহাতে বাছ দুয়োটাৰ পৰা পৃথক, সেয়ে দুটা বৃত্ত কটাকটি কৰে আৰু তৃতীয়টো পৃথক।"
+    }
+  },
+  {
+    "id": "venn-diagrams-081",
+    "q": {
+      "en": "Which relationship best represents Doctors, Men and Indians?",
+      "as": "চিকিৎসক, পুৰুষ আৰু ভাৰতীয়ৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Each pair among Doctors, Men and Indians can overlap, so the three circles overlap one another.",
+      "as": "চিকিৎসক, পুৰুষ আৰু ভাৰতীয়ৰ প্ৰতিটো যোৰে কটাকটি কৰিব পাৰে, সেয়ে তিনিওটা বৃত্ত পৰস্পৰ কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-082",
+    "q": {
+      "en": "Which relationship best represents Singers, Women and Performers?",
+      "as": "গায়ক, মহিলা আৰু পৰিবেশকৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      },
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Each pair among Singers, Women and Performers can overlap, so the three circles overlap one another.",
+      "as": "গায়ক, মহিলা আৰু পৰিবেশকৰ প্ৰতিটো যোৰে কটাকটি কৰিব পাৰে, সেয়ে তিনিওটা বৃত্ত পৰস্পৰ কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-083",
+    "q": {
+      "en": "Which relationship best represents Teachers, Women and Workers?",
+      "as": "শিক্ষক, মহিলা আৰু কৰ্মীৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Each pair among Teachers, Women and Workers can overlap, so the three circles overlap one another.",
+      "as": "শিক্ষক, মহিলা আৰু কৰ্মীৰ প্ৰতিটো যোৰে কটাকটি কৰিব পাৰে, সেয়ে তিনিওটা বৃত্ত পৰস্পৰ কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-084",
+    "q": {
+      "en": "Which relationship best represents Engineers, Men and Indians?",
+      "as": "অভিযন্তা, পুৰুষ আৰু ভাৰতীয়ৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Each pair among Engineers, Men and Indians can overlap, so the three circles overlap one another.",
+      "as": "অভিযন্তা, পুৰুষ আৰু ভাৰতীয়ৰ প্ৰতিটো যোৰে কটাকটি কৰিব পাৰে, সেয়ে তিনিওটা বৃত্ত পৰস্পৰ কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-085",
+    "q": {
+      "en": "Which relationship best represents Players, Students and Boys?",
+      "as": "খেলুৱৈ, ছাত্ৰ আৰু ল'ৰাৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      },
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Each pair among Players, Students and Boys can overlap, so the three circles overlap one another.",
+      "as": "খেলুৱৈ, ছাত্ৰ আৰু ল'ৰাৰ প্ৰতিটো যোৰে কটাকটি কৰিব পাৰে, সেয়ে তিনিওটা বৃত্ত পৰস্পৰ কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-086",
+    "q": {
+      "en": "Which relationship best represents Writers, Women and Artists?",
+      "as": "লেখক, মহিলা আৰু শিল্পীৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Each pair among Writers, Women and Artists can overlap, so the three circles overlap one another.",
+      "as": "লেখক, মহিলা আৰু শিল্পীৰ প্ৰতিটো যোৰে কটাকটি কৰিব পাৰে, সেয়ে তিনিওটা বৃত্ত পৰস্পৰ কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-087",
+    "q": {
+      "en": "Which relationship best represents Farmers, Men and Indians?",
+      "as": "কৃষক, পুৰুষ আৰু ভাৰতীয়ৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      },
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Each pair among Farmers, Men and Indians can overlap, so the three circles overlap one another.",
+      "as": "কৃষক, পুৰুষ আৰু ভাৰতীয়ৰ প্ৰতিটো যোৰে কটাকটি কৰিব পাৰে, সেয়ে তিনিওটা বৃত্ত পৰস্পৰ কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-088",
+    "q": {
+      "en": "Which relationship best represents Doctors, Women and Researchers?",
+      "as": "চিকিৎসক, মহিলা আৰু গৱেষকৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Each pair among Doctors, Women and Researchers can overlap, so the three circles overlap one another.",
+      "as": "চিকিৎসক, মহিলা আৰু গৱেষকৰ প্ৰতিটো যোৰে কটাকটি কৰিব পাৰে, সেয়ে তিনিওটা বৃত্ত পৰস্পৰ কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-089",
+    "q": {
+      "en": "Which relationship best represents Lawyers, Men and Indians?",
+      "as": "অধিবক্তা, পুৰুষ আৰু ভাৰতীয়ৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      },
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Each pair among Lawyers, Men and Indians can overlap, so the three circles overlap one another.",
+      "as": "অধিবক্তা, পুৰুষ আৰু ভাৰতীয়ৰ প্ৰতিটো যোৰে কটাকটি কৰিব পাৰে, সেয়ে তিনিওটা বৃত্ত পৰস্পৰ কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-090",
+    "q": {
+      "en": "Which relationship best represents Engineers, Women and Workers?",
+      "as": "অভিযন্তা, মহিলা আৰু কৰ্মীৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Three circles one inside another",
+        "as": "এটাৰ ভিতৰত আনটো এনেদৰে তিনিটা বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third overlaps the inner circle",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, তৃতীয়টো ভিতৰৰ বৃত্তটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Three mutually overlapping circles",
+        "as": "তিনিওটা পৰস্পৰ কটাকটি কৰা বৃত্ত"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Each pair among Engineers, Women and Workers can overlap, so the three circles overlap one another.",
+      "as": "অভিযন্তা, মহিলা আৰু কৰ্মীৰ প্ৰতিটো যোৰে কটাকটি কৰিব পাৰে, সেয়ে তিনিওটা বৃত্ত পৰস্পৰ কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-091",
+    "q": {
+      "en": "Which relationship best represents Doctors, Men and Women?",
+      "as": "চিকিৎসক, পুৰুষ আৰু মহিলাৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      },
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The group Doctors overlaps both Men and Women, while Men and Women are separate, so one circle overlaps each of two separate circles.",
+      "as": "গোট চিকিৎসক এ পুৰুষ আৰু মহিলা দুয়োটাৰ সৈতে কটাকটি কৰে, আনহাতে পুৰুষ আৰু মহিলা পৃথক, সেয়ে এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-092",
+    "q": {
+      "en": "Which relationship best represents Teachers, Men and Women?",
+      "as": "শিক্ষক, পুৰুষ আৰু মহিলাৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      },
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The group Teachers overlaps both Men and Women, while Men and Women are separate, so one circle overlaps each of two separate circles.",
+      "as": "গোট শিক্ষক এ পুৰুষ আৰু মহিলা দুয়োটাৰ সৈতে কটাকটি কৰে, আনহাতে পুৰুষ আৰু মহিলা পৃথক, সেয়ে এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-093",
+    "q": {
+      "en": "Which relationship best represents Engineers, Men and Women?",
+      "as": "অভিযন্তা, পুৰুষ আৰু মহিলাৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      },
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The group Engineers overlaps both Men and Women, while Men and Women are separate, so one circle overlaps each of two separate circles.",
+      "as": "গোট অভিযন্তা এ পুৰুষ আৰু মহিলা দুয়োটাৰ সৈতে কটাকটি কৰে, আনহাতে পুৰুষ আৰু মহিলা পৃথক, সেয়ে এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-094",
+    "q": {
+      "en": "Which relationship best represents Players, Boys and Girls?",
+      "as": "খেলুৱৈ, ল'ৰা আৰু ছোৱালীৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      },
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The group Players overlaps both Boys and Girls, while Boys and Girls are separate, so one circle overlaps each of two separate circles.",
+      "as": "গোট খেলুৱৈ এ ল'ৰা আৰু ছোৱালী দুয়োটাৰ সৈতে কটাকটি কৰে, আনহাতে ল'ৰা আৰু ছোৱালী পৃথক, সেয়ে এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-095",
+    "q": {
+      "en": "Which relationship best represents Writers, Men and Women?",
+      "as": "লেখক, পুৰুষ আৰু মহিলাৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      },
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The group Writers overlaps both Men and Women, while Men and Women are separate, so one circle overlaps each of two separate circles.",
+      "as": "গোট লেখক এ পুৰুষ আৰু মহিলা দুয়োটাৰ সৈতে কটাকটি কৰে, আনহাতে পুৰুষ আৰু মহিলা পৃথক, সেয়ে এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-096",
+    "q": {
+      "en": "Which relationship best represents Farmers, Men and Women?",
+      "as": "কৃষক, পুৰুষ আৰু মহিলাৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      },
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The group Farmers overlaps both Men and Women, while Men and Women are separate, so one circle overlaps each of two separate circles.",
+      "as": "গোট কৃষক এ পুৰুষ আৰু মহিলা দুয়োটাৰ সৈতে কটাকটি কৰে, আনহাতে পুৰুষ আৰু মহিলা পৃথক, সেয়ে এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-097",
+    "q": {
+      "en": "Which relationship best represents Scientists, Men and Women?",
+      "as": "বিজ্ঞানী, পুৰুষ আৰু মহিলাৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      },
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The group Scientists overlaps both Men and Women, while Men and Women are separate, so one circle overlaps each of two separate circles.",
+      "as": "গোট বিজ্ঞানী এ পুৰুষ আৰু মহিলা দুয়োটাৰ সৈতে কটাকটি কৰে, আনহাতে পুৰুষ আৰু মহিলা পৃথক, সেয়ে এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-098",
+    "q": {
+      "en": "Which relationship best represents Lawyers, Men and Women?",
+      "as": "অধিবক্তা, পুৰুষ আৰু মহিলাৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      },
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      },
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The group Lawyers overlaps both Men and Women, while Men and Women are separate, so one circle overlaps each of two separate circles.",
+      "as": "গোট অধিবক্তা এ পুৰুষ আৰু মহিলা দুয়োটাৰ সৈতে কটাকটি কৰে, আনহাতে পুৰুষ আৰু মহিলা পৃথক, সেয়ে এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-099",
+    "q": {
+      "en": "Which relationship best represents Nurses, Men and Women?",
+      "as": "নাৰ্ছ, পুৰুষ আৰু মহিলাৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      },
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The group Nurses overlaps both Men and Women, while Men and Women are separate, so one circle overlaps each of two separate circles.",
+      "as": "গোট নাৰ্ছ এ পুৰুষ আৰু মহিলা দুয়োটাৰ সৈতে কটাকটি কৰে, আনহাতে পুৰুষ আৰু মহিলা পৃথক, সেয়ে এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে।"
+    }
+  },
+  {
+    "id": "venn-diagrams-100",
+    "q": {
+      "en": "Which relationship best represents Singers, Boys and Girls?",
+      "as": "গায়ক, ল'ৰা আৰু ছোৱালীৰ মাজৰ সম্পৰ্ক কোনটোৱে সঠিকভাৱে দেখুৱায়?"
+    },
+    "options": [
+      {
+        "en": "Three separate circles",
+        "as": "তিনিটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "One circle inside another, and the third separate",
+        "as": "এটা বৃত্ত আনটোৰ ভিতৰত, আৰু তৃতীয়টো পৃথক"
+      },
+      {
+        "en": "Two separate circles inside a third circle",
+        "as": "তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত"
+      },
+      {
+        "en": "One circle overlaps each of two separate circles",
+        "as": "এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The group Singers overlaps both Boys and Girls, while Boys and Girls are separate, so one circle overlaps each of two separate circles.",
+      "as": "গোট গায়ক এ ল'ৰা আৰু ছোৱালী দুয়োটাৰ সৈতে কটাকটি কৰে, আনহাতে ল'ৰা আৰু ছোৱালী পৃথক, সেয়ে এটা বৃত্তই দুটা পৃথক বৃত্তৰ প্ৰতিটোৰ সৈতে কটাকটি কৰে।"
     }
   }
 ]

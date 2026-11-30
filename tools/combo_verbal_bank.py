@@ -25,6 +25,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(
     ROOT, "data", "exams", "assam-police-combo", "logical-reasoning", "verbal-reasoning"
 )
+DATA_ANALYTICAL = os.path.join(
+    ROOT, "data", "exams", "assam-police-combo", "logical-reasoning", "analytical-reasoning"
+)
+ANALYTICAL_LEAVES = {"syllogism", "statement-conclusion", "venn-diagrams", "seating-arrangement"}
 VERIFY = os.path.join(ROOT, "tools", "verification")
 
 AS_DIGITS = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
@@ -53,6 +57,10 @@ SLOTS = {
     "blood-relations": _slots(505),
     "direction-sense": _slots(606),
     "ranking-ordering": _slots(707),
+    "syllogism": _slots(808),
+    "statement-conclusion": _slots(909),
+    "venn-diagrams": _slots(1010),
+    "seating-arrangement": _slots(1111),
 }
 
 
@@ -122,11 +130,13 @@ def write_bank(leaf, rows, target=TARGET):
             {"id": qid, "kind": kind, "args": args, "answer": row["options"][0][0]}
         )
 
-    path = os.path.join(DATA, leaf, "question-001.json")
+    data_dir = DATA_ANALYTICAL if leaf in ANALYTICAL_LEAVES else DATA
+    path = os.path.join(data_dir, leaf, "question-001.json")
     os.makedirs(os.path.dirname(path), exist_ok=True)
     json.dump(questions, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     os.makedirs(VERIFY, exist_ok=True)
-    manifest = os.path.join(VERIFY, f"combo-verbal-{leaf}.json")
+    prefix = "combo-analytical" if leaf in ANALYTICAL_LEAVES else "combo-verbal"
+    manifest = os.path.join(VERIFY, f"{prefix}-{leaf}.json")
     json.dump(
         {"leaf": leaf, "target": target, "items": verify_items},
         open(manifest, "w", encoding="utf-8"),

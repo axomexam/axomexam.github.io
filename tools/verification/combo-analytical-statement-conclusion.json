@@ -1,0 +1,806 @@
+{
+ "leaf": "statement-conclusion",
+ "target": 100,
+ "items": [
+  {
+   "id": "statement-conclusion-001",
+   "kind": "sc",
+   "args": {
+    "t": "all_x_a"
+   },
+   "answer": "Only conclusion I follows."
+  },
+  {
+   "id": "statement-conclusion-002",
+   "kind": "sc",
+   "args": {
+    "t": "all_x_not_b"
+   },
+   "answer": "Only conclusion II follows."
+  },
+  {
+   "id": "statement-conclusion-003",
+   "kind": "sc",
+   "args": {
+    "t": "no_x_a"
+   },
+   "answer": "Only conclusion I follows."
+  },
+  {
+   "id": "statement-conclusion-004",
+   "kind": "sc",
+   "args": {
+    "t": "some_all"
+   },
+   "answer": "Both conclusions I and II follow."
+  },
+  {
+   "id": "statement-conclusion-005",
+   "kind": "sc",
+   "args": {
+    "t": "all_some"
+   },
+   "answer": "Both conclusions I and II follow."
+  },
+  {
+   "id": "statement-conclusion-006",
+   "kind": "sc",
+   "args": {
+    "t": "all_x_b"
+   },
+   "answer": "Neither conclusion I nor II follows."
+  },
+  {
+   "id": "statement-conclusion-007",
+   "kind": "sc",
+   "args": {
+    "t": "some_x_a"
+   },
+   "answer": "Neither conclusion I nor II follows."
+  },
+  {
+   "id": "statement-conclusion-008",
+   "kind": "sc",
+   "args": {
+    "t": "no_x_a_rev"
+   },
+   "answer": "Only conclusion II follows."
+  },
+  {
+   "id": "statement-conclusion-009",
+   "kind": "sc",
+   "args": {
+    "t": "all_x_a"
+   },
+   "answer": "Only conclusion I follows."
+  },
+  {
+   "id": "statement-conclusion-010",
+   "kind": "sc",
+   "args": {
+    "t": "all_x_not_b"
+   },
+   "answer": "Only conclusion II follows."
+  },
+  {
+   "id": "statement-conclusion-011",
+   "kind": "sc",
+   "args": {
+    "t": "no_x_a"
+   },
+   "answer": "Only conclusion I follows."
+  },
+  {
+   "id": "statement-conclusion-012",
+   "kind": "sc",
+   "args": {
+    "t": "some_all"
+   },
+   "answer": "Both conclusions I and II follow."
+  },
+  {
+   "id": "statement-conclusion-013",
+   "kind": "sc",
+   "args": {
+    "t": "all_some"
+   },
+   "answer": "Both conclusions I and II follow."
+  },
+  {
+   "id": "statement-conclusion-014",
+   "kind": "sc",
+   "args": {
+    "t": "all_x_b"
+   },
+   "answer": "Neither conclusion I nor II follows."
+  },
+  {
+   "id": "statement-conclusion-015",
+   "kind": "sc",
+   "args": {
+    "t": "some_x_a"
+   },
+   "answer": "Neither conclusion I nor II follows."
+  },
+  {
+   "id": "statement-conclusion-016",
+   "kind": "sc",
+   "args": {
+    "t": "no_x_a_rev"
+   },
+   "answer": "Only conclusion II follows."
+  },
+  {
+   "id": "statement-conclusion-017",
+   "kind": "sc",
+   "args": {
+    "t": "all_x_a"
+   },
+   "answer": "Only conclusion I follows."
+  },
+  {
+   "id": "statement-conclusion-018",
+   "kind": "sc",
+   "args": {
+    "t": "all_x_not_b"
+   },
+   "answer": "Only conclusion II follows."
+  },
+  {
+   "id": "statement-conclusion-019",
+   "kind": "sc",
+   "args": {
+    "t": "no_x_a"
+   },
+   "answer": "Only conclusion I follows."
+  },
+  {
+   "id": "statement-conclusion-020",
+   "kind": "sc",
+   "args": {
+    "t": "some_all"
+   },
+   "answer": "Both conclusions I and II follow."
+  },
+  {
+   "id": "statement-conclusion-021",
+   "kind": "sc",
+   "args": {
+    "t": "all_some"
+   },
+   "answer": "Both conclusions I and II follow."
+  },
+  {
+   "id": "statement-conclusion-022",
+   "kind": "sc",
+   "args": {
+    "t": "all_x_b"
+   },
+   "answer": "Neither conclusion I nor II follows."
+  },
+  {
+   "id": "statement-conclusion-023",
+   "kind": "sc",
+   "args": {
+    "t": "some_x_a"
+   },
+   "answer": "Neither conclusion I nor II follows."
+  },
+  {
+   "id": "statement-conclusion-024",
+   "kind": "sc",
+   "args": {
+    "t": "no_x_a_rev"
+   },
+   "answer": "Only conclusion II follows."
+  },
+  {
+   "id": "statement-conclusion-025",
+   "kind": "sc",
+   "args": {
+    "t": "all_x_a"
+   },
+   "answer": "Only conclusion I follows."
+  },
+  {
+   "id": "statement-conclusion-026",
+   "kind": "sc",
+   "args": {
+    "t": "all_x_not_b"
+   },
+   "answer": "Only conclusion II follows."
+  },
+  {
+   "id": "statement-conclusion-027",
+   "kind": "sc",
+   "args": {
+    "t": "no_x_a"
+   },
+   "answer": "Only conclusion I follows."
+  },
+  {
+   "id": "statement-conclusion-028",
+   "kind": "sc",
+   "args": {
+    "t": "some_all"
+   },
+   "answer": "Both conclusions I and II follow."
+  },
+  {
+   "id": "statement-conclusion-029",
+   "kind": "sc",
+   "args": {
+    "t": "all_some"
+   },
+   "answer": "Both conclusions I and II follow."
+  },
+  {
+   "id": "statement-conclusion-030",
+   "kind": "sc",
+   "args": {
+    "t": "all_x_b"
+   },
+   "answer": "Neither conclusion I nor II follows."
+  },
+  {
+   "id": "statement-conclusion-031",
+   "kind": "sc",
+   "args": {
+    "t": "some_x_a"
+   },
+   "answer": "Neither conclusion I nor II follows."
+  },
+  {
+   "id": "statement-conclusion-032",
+   "kind": "sc",
+   "args": {
+    "t": "no_x_a_rev"
+   },
+   "answer": "Only conclusion II follows."
+  },
+  {
+   "id": "statement-conclusion-033",
+   "kind": "sc",
+   "args": {
+    "t": "all_x_a"
+   },
+   "answer": "Only conclusion I follows."
+  },
+  {
+   "id": "statement-conclusion-034",
+   "kind": "sc",
+   "args": {
+    "t": "all_x_not_b"
+   },
+   "answer": "Only conclusion II follows."
+  },
+  {
+   "id": "statement-conclusion-035",
+   "kind": "sc",
+   "args": {
+    "t": "no_x_a"
+   },
+   "answer": "Only conclusion I follows."
+  },
+  {
+   "id": "statement-conclusion-036",
+   "kind": "sc",
+   "args": {
+    "t": "some_all"
+   },
+   "answer": "Both conclusions I and II follow."
+  },
+  {
+   "id": "statement-conclusion-037",
+   "kind": "sc",
+   "args": {
+    "t": "all_some"
+   },
+   "answer": "Both conclusions I and II follow."
+  },
+  {
+   "id": "statement-conclusion-038",
+   "kind": "sc",
+   "args": {
+    "t": "all_x_b"
+   },
+   "answer": "Neither conclusion I nor II follows."
+  },
+  {
+   "id": "statement-conclusion-039",
+   "kind": "sc",
+   "args": {
+    "t": "some_x_a"
+   },
+   "answer": "Neither conclusion I nor II follows."
+  },
+  {
+   "id": "statement-conclusion-040",
+   "kind": "sc",
+   "args": {
+    "t": "no_x_a_rev"
+   },
+   "answer": "Only conclusion II follows."
+  },
+  {
+   "id": "statement-conclusion-041",
+   "kind": "sc",
+   "args": {
+    "t": "all_x_a"
+   },
+   "answer": "Only conclusion I follows."
+  },
+  {
+   "id": "statement-conclusion-042",
+   "kind": "sc",
+   "args": {
+    "t": "all_x_not_b"
+   },
+   "answer": "Only conclusion II follows."
+  },
+  {
+   "id": "statement-conclusion-043",
+   "kind": "sc",
+   "args": {
+    "t": "no_x_a"
+   },
+   "answer": "Only conclusion I follows."
+  },
+  {
+   "id": "statement-conclusion-044",
+   "kind": "sc",
+   "args": {
+    "t": "some_all"
+   },
+   "answer": "Both conclusions I and II follow."
+  },
+  {
+   "id": "statement-conclusion-045",
+   "kind": "sc",
+   "args": {
+    "t": "all_some"
+   },
+   "answer": "Both conclusions I and II follow."
+  },
+  {
+   "id": "statement-conclusion-046",
+   "kind": "sc",
+   "args": {
+    "t": "all_x_b"
+   },
+   "answer": "Neither conclusion I nor II follows."
+  },
+  {
+   "id": "statement-conclusion-047",
+   "kind": "sc",
+   "args": {
+    "t": "some_x_a"
+   },
+   "answer": "Neither conclusion I nor II follows."
+  },
+  {
+   "id": "statement-conclusion-048",
+   "kind": "sc",
+   "args": {
+    "t": "no_x_a_rev"
+   },
+   "answer": "Only conclusion II follows."
+  },
+  {
+   "id": "statement-conclusion-049",
+   "kind": "sc",
+   "args": {
+    "t": "all_x_a"
+   },
+   "answer": "Only conclusion I follows."
+  },
+  {
+   "id": "statement-conclusion-050",
+   "kind": "sc",
+   "args": {
+    "t": "all_x_not_b"
+   },
+   "answer": "Only conclusion II follows."
+  },
+  {
+   "id": "statement-conclusion-051",
+   "kind": "sc",
+   "args": {
+    "t": "no_x_a"
+   },
+   "answer": "Only conclusion I follows."
+  },
+  {
+   "id": "statement-conclusion-052",
+   "kind": "sc",
+   "args": {
+    "t": "some_all"
+   },
+   "answer": "Both conclusions I and II follow."
+  },
+  {
+   "id": "statement-conclusion-053",
+   "kind": "sc",
+   "args": {
+    "t": "all_some"
+   },
+   "answer": "Both conclusions I and II follow."
+  },
+  {
+   "id": "statement-conclusion-054",
+   "kind": "sc",
+   "args": {
+    "t": "all_x_b"
+   },
+   "answer": "Neither conclusion I nor II follows."
+  },
+  {
+   "id": "statement-conclusion-055",
+   "kind": "sc",
+   "args": {
+    "t": "some_x_a"
+   },
+   "answer": "Neither conclusion I nor II follows."
+  },
+  {
+   "id": "statement-conclusion-056",
+   "kind": "sc",
+   "args": {
+    "t": "no_x_a_rev"
+   },
+   "answer": "Only conclusion II follows."
+  },
+  {
+   "id": "statement-conclusion-057",
+   "kind": "sc",
+   "args": {
+    "t": "all_x_a"
+   },
+   "answer": "Only conclusion I follows."
+  },
+  {
+   "id": "statement-conclusion-058",
+   "kind": "sc",
+   "args": {
+    "t": "all_x_not_b"
+   },
+   "answer": "Only conclusion II follows."
+  },
+  {
+   "id": "statement-conclusion-059",
+   "kind": "sc",
+   "args": {
+    "t": "no_x_a"
+   },
+   "answer": "Only conclusion I follows."
+  },
+  {
+   "id": "statement-conclusion-060",
+   "kind": "sc",
+   "args": {
+    "t": "some_all"
+   },
+   "answer": "Both conclusions I and II follow."
+  },
+  {
+   "id": "statement-conclusion-061",
+   "kind": "sc",
+   "args": {
+    "t": "all_some"
+   },
+   "answer": "Both conclusions I and II follow."
+  },
+  {
+   "id": "statement-conclusion-062",
+   "kind": "sc",
+   "args": {
+    "t": "all_x_b"
+   },
+   "answer": "Neither conclusion I nor II follows."
+  },
+  {
+   "id": "statement-conclusion-063",
+   "kind": "sc",
+   "args": {
+    "t": "some_x_a"
+   },
+   "answer": "Neither conclusion I nor II follows."
+  },
+  {
+   "id": "statement-conclusion-064",
+   "kind": "sc",
+   "args": {
+    "t": "no_x_a_rev"
+   },
+   "answer": "Only conclusion II follows."
+  },
+  {
+   "id": "statement-conclusion-065",
+   "kind": "sc",
+   "args": {
+    "t": "all_x_a"
+   },
+   "answer": "Only conclusion I follows."
+  },
+  {
+   "id": "statement-conclusion-066",
+   "kind": "sc",
+   "args": {
+    "t": "all_x_not_b"
+   },
+   "answer": "Only conclusion II follows."
+  },
+  {
+   "id": "statement-conclusion-067",
+   "kind": "sc",
+   "args": {
+    "t": "no_x_a"
+   },
+   "answer": "Only conclusion I follows."
+  },
+  {
+   "id": "statement-conclusion-068",
+   "kind": "sc",
+   "args": {
+    "t": "some_all"
+   },
+   "answer": "Both conclusions I and II follow."
+  },
+  {
+   "id": "statement-conclusion-069",
+   "kind": "sc",
+   "args": {
+    "t": "all_some"
+   },
+   "answer": "Both conclusions I and II follow."
+  },
+  {
+   "id": "statement-conclusion-070",
+   "kind": "sc",
+   "args": {
+    "t": "all_x_b"
+   },
+   "answer": "Neither conclusion I nor II follows."
+  },
+  {
+   "id": "statement-conclusion-071",
+   "kind": "sc",
+   "args": {
+    "t": "some_x_a"
+   },
+   "answer": "Neither conclusion I nor II follows."
+  },
+  {
+   "id": "statement-conclusion-072",
+   "kind": "sc",
+   "args": {
+    "t": "no_x_a_rev"
+   },
+   "answer": "Only conclusion II follows."
+  },
+  {
+   "id": "statement-conclusion-073",
+   "kind": "sc",
+   "args": {
+    "t": "all_x_a"
+   },
+   "answer": "Only conclusion I follows."
+  },
+  {
+   "id": "statement-conclusion-074",
+   "kind": "sc",
+   "args": {
+    "t": "all_x_not_b"
+   },
+   "answer": "Only conclusion II follows."
+  },
+  {
+   "id": "statement-conclusion-075",
+   "kind": "sc",
+   "args": {
+    "t": "no_x_a"
+   },
+   "answer": "Only conclusion I follows."
+  },
+  {
+   "id": "statement-conclusion-076",
+   "kind": "sc",
+   "args": {
+    "t": "some_all"
+   },
+   "answer": "Both conclusions I and II follow."
+  },
+  {
+   "id": "statement-conclusion-077",
+   "kind": "sc",
+   "args": {
+    "t": "all_some"
+   },
+   "answer": "Both conclusions I and II follow."
+  },
+  {
+   "id": "statement-conclusion-078",
+   "kind": "sc",
+   "args": {
+    "t": "all_x_b"
+   },
+   "answer": "Neither conclusion I nor II follows."
+  },
+  {
+   "id": "statement-conclusion-079",
+   "kind": "sc",
+   "args": {
+    "t": "some_x_a"
+   },
+   "answer": "Neither conclusion I nor II follows."
+  },
+  {
+   "id": "statement-conclusion-080",
+   "kind": "sc",
+   "args": {
+    "t": "no_x_a_rev"
+   },
+   "answer": "Only conclusion II follows."
+  },
+  {
+   "id": "statement-conclusion-081",
+   "kind": "sc",
+   "args": {
+    "t": "if_p_then_q_p"
+   },
+   "answer": "Only conclusion I follows."
+  },
+  {
+   "id": "statement-conclusion-082",
+   "kind": "sc",
+   "args": {
+    "t": "if_p_then_q_q"
+   },
+   "answer": "Neither conclusion I nor II follows."
+  },
+  {
+   "id": "statement-conclusion-083",
+   "kind": "sc",
+   "args": {
+    "t": "if_p_then_q_p"
+   },
+   "answer": "Only conclusion I follows."
+  },
+  {
+   "id": "statement-conclusion-084",
+   "kind": "sc",
+   "args": {
+    "t": "if_p_then_q_q"
+   },
+   "answer": "Neither conclusion I nor II follows."
+  },
+  {
+   "id": "statement-conclusion-085",
+   "kind": "sc",
+   "args": {
+    "t": "if_p_then_q_p"
+   },
+   "answer": "Only conclusion I follows."
+  },
+  {
+   "id": "statement-conclusion-086",
+   "kind": "sc",
+   "args": {
+    "t": "if_p_then_q_q"
+   },
+   "answer": "Neither conclusion I nor II follows."
+  },
+  {
+   "id": "statement-conclusion-087",
+   "kind": "sc",
+   "args": {
+    "t": "if_p_then_q_p"
+   },
+   "answer": "Only conclusion I follows."
+  },
+  {
+   "id": "statement-conclusion-088",
+   "kind": "sc",
+   "args": {
+    "t": "if_p_then_q_q"
+   },
+   "answer": "Neither conclusion I nor II follows."
+  },
+  {
+   "id": "statement-conclusion-089",
+   "kind": "sc",
+   "args": {
+    "t": "if_p_then_q_p"
+   },
+   "answer": "Only conclusion I follows."
+  },
+  {
+   "id": "statement-conclusion-090",
+   "kind": "sc",
+   "args": {
+    "t": "if_p_then_q_q"
+   },
+   "answer": "Neither conclusion I nor II follows."
+  },
+  {
+   "id": "statement-conclusion-091",
+   "kind": "sc",
+   "args": {
+    "t": "if_p_then_q_p"
+   },
+   "answer": "Only conclusion I follows."
+  },
+  {
+   "id": "statement-conclusion-092",
+   "kind": "sc",
+   "args": {
+    "t": "if_p_then_q_q"
+   },
+   "answer": "Neither conclusion I nor II follows."
+  },
+  {
+   "id": "statement-conclusion-093",
+   "kind": "sc",
+   "args": {
+    "t": "if_p_then_q_p"
+   },
+   "answer": "Only conclusion I follows."
+  },
+  {
+   "id": "statement-conclusion-094",
+   "kind": "sc",
+   "args": {
+    "t": "if_p_then_q_q"
+   },
+   "answer": "Neither conclusion I nor II follows."
+  },
+  {
+   "id": "statement-conclusion-095",
+   "kind": "sc",
+   "args": {
+    "t": "if_p_then_q_p"
+   },
+   "answer": "Only conclusion I follows."
+  },
+  {
+   "id": "statement-conclusion-096",
+   "kind": "sc",
+   "args": {
+    "t": "if_p_then_q_q"
+   },
+   "answer": "Neither conclusion I nor II follows."
+  },
+  {
+   "id": "statement-conclusion-097",
+   "kind": "sc",
+   "args": {
+    "t": "if_p_then_q_p"
+   },
+   "answer": "Only conclusion I follows."
+  },
+  {
+   "id": "statement-conclusion-098",
+   "kind": "sc",
+   "args": {
+    "t": "if_p_then_q_q"
+   },
+   "answer": "Neither conclusion I nor II follows."
+  },
+  {
+   "id": "statement-conclusion-099",
+   "kind": "sc",
+   "args": {
+    "t": "if_p_then_q_p"
+   },
+   "answer": "Only conclusion I follows."
+  },
+  {
+   "id": "statement-conclusion-100",
+   "kind": "sc",
+   "args": {
+    "t": "if_p_then_q_q"
+   },
+   "answer": "Neither conclusion I nor II follows."
+  }
+ ]
+}

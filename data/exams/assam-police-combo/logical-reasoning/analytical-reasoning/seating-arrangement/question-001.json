@@ -2,31 +2,3001 @@
   {
     "id": "seating-arrangement-001",
     "q": {
-      "en": "Five friends sit in a row. P is to the left of Q, and R is to the right of Q. Who sits in the middle if S and T take the two ends?",
-      "as": "পাঁচজন বন্ধু এশাৰীত বহে। P ৰ সোঁফালে Q, আৰু Q ৰ সোঁফালে R। S আৰু T য়ে দুয়ো মূৰ ল'লে মাজত কোন বহে?"
+      "en": "Five people sit in a row facing north. B sits somewhere between E and A. C sits somewhere between B and A. C sits to the right of E. A sits at position 5th from the left. C sits immediately to the right of B. C sits somewhere between B and D. Who sits in the middle?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। B এ E আৰু Aৰ মাজত ক'ৰবাত বহে। C এ B আৰু Aৰ মাজত ক'ৰবাত বহে। C এ Eৰ সোঁফালে বহে। A বাওঁফালৰ পৰা ৫ম স্থানত বহে। C এ Bৰ ঠিক সোঁফালে বহে। C এ B আৰু Dৰ মাজত ক'ৰবাত বহে। মাজত কোন বহে?"
     },
     "options": [
       {
-        "en": "P",
-        "as": "P"
+        "en": "C",
+        "as": "C"
       },
       {
-        "en": "Q",
-        "as": "Q"
+        "en": "A",
+        "as": "A"
       },
       {
-        "en": "R",
-        "as": "R"
+        "en": "B",
+        "as": "B"
       },
       {
-        "en": "S",
-        "as": "S"
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order satisfying all the clues is E, B, C, D, A from left to right. Therefore C sits in the middle.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ E, B, C, D, A। সেয়ে মাজত C বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-002",
+    "q": {
+      "en": "Five people sit in a row facing north. A does not sit at either end. A sits at position 3rd from the left. A sits somewhere between D and E. A sits second to the left of C. A and E are not adjacent. Who sits in the middle?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। A কোনো মূৰত বহা নাই। A বাওঁফালৰ পৰা ৩য় স্থানত বহে। A এ D আৰু Eৰ মাজত ক'ৰবাত বহে। A এ Cৰ বাওঁফালে দ্বিতীয় স্থানত বহে। A আৰু E ওচৰা-ওচৰি নহয়। মাজত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order satisfying all the clues is E, B, A, D, C from left to right. Therefore A sits in the middle.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ E, B, A, D, C। সেয়ে মাজত A বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-003",
+    "q": {
+      "en": "Five people sit in a row facing north. D sits somewhere between C and B. A and E are not adjacent. C sits immediately to the right of A. E sits immediately to the right of D. Who sits in the middle?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। D এ C আৰু Bৰ মাজত ক'ৰবাত বহে। A আৰু E ওচৰা-ওচৰি নহয়। C এ Aৰ ঠিক সোঁফালে বহে। E এ Dৰ ঠিক সোঁফালে বহে। মাজত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order satisfying all the clues is A, C, D, E, B from left to right. Therefore D sits in the middle.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ A, C, D, E, B। সেয়ে মাজত D বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-004",
+    "q": {
+      "en": "Five people sit in a row facing north. B sits somewhere between E and A. C sits to the left of A. B and D are not adjacent. A sits somewhere between D and C. C and D are not adjacent. A sits immediately to the left of B. Who sits in the middle?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। B এ E আৰু Aৰ মাজত ক'ৰবাত বহে। C এ Aৰ বাওঁফালে বহে। B আৰু D ওচৰা-ওচৰি নহয়। A এ D আৰু Cৰ মাজত ক'ৰবাত বহে। C আৰু D ওচৰা-ওচৰি নহয়। A এ Bৰ ঠিক বাওঁফালে বহে। মাজত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order satisfying all the clues is C, A, B, E, D from left to right. Therefore B sits in the middle.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ C, A, B, E, D। সেয়ে মাজত B বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-005",
+    "q": {
+      "en": "Five people sit in a row facing north. C sits second to the right of A. B sits at position 2nd from the left. E sits somewhere between C and B. Who sits in the middle?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। C এ Aৰ সোঁফালে দ্বিতীয় স্থানত বহে। B বাওঁফালৰ পৰা ২য় স্থানত বহে। E এ C আৰু Bৰ মাজত ক'ৰবাত বহে। মাজত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order satisfying all the clues is D, B, A, E, C from left to right. Therefore A sits in the middle.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ D, B, A, E, C। সেয়ে মাজত A বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-006",
+    "q": {
+      "en": "Five people sit in a row facing north. C sits to the left of D. E sits to the left of C. A sits second to the right of B. D sits to the right of B. D sits at position 5th from the left. B and C are not adjacent. Who sits in the middle?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। C এ Dৰ বাওঁফালে বহে। E এ Cৰ বাওঁফালে বহে। A এ Bৰ সোঁফালে দ্বিতীয় স্থানত বহে। D এ Bৰ সোঁফালে বহে। D বাওঁফালৰ পৰা ৫ম স্থানত বহে। B আৰু C ওচৰা-ওচৰি নহয়। মাজত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order satisfying all the clues is B, E, A, C, D from left to right. Therefore A sits in the middle.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ B, E, A, C, D। সেয়ে মাজত A বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-007",
+    "q": {
+      "en": "Five people sit in a row facing north. A and C are not adjacent. E sits to the right of D. A sits immediately to the left of D. C sits at position 1st from the left. Who sits in the middle?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। A আৰু C ওচৰা-ওচৰি নহয়। E এ Dৰ সোঁফালে বহে। A এ Dৰ ঠিক বাওঁফালে বহে। C বাওঁফালৰ পৰা ১ম স্থানত বহে। মাজত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order satisfying all the clues is C, B, A, D, E from left to right. Therefore A sits in the middle.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ C, B, A, D, E। সেয়ে মাজত A বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-008",
+    "q": {
+      "en": "Five people sit in a row facing north. C sits second to the right of E. A sits at the extreme left. C sits at the extreme right. C and A are not adjacent. B sits to the right of D. Who sits in the middle?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। C এ Eৰ সোঁফালে দ্বিতীয় স্থানত বহে। A একেবাৰে বাওঁফালে বহে। C একেবাৰে সোঁফালে বহে। C আৰু A ওচৰা-ওচৰি নহয়। B এ Dৰ সোঁফালে বহে। মাজত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order satisfying all the clues is A, D, E, B, C from left to right. Therefore E sits in the middle.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ A, D, E, B, C। সেয়ে মাজত E বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-009",
+    "q": {
+      "en": "Five people sit in a row facing north. B sits at the extreme left. A sits to the left of D. E sits somewhere between B and A. C sits to the right of B. A sits somewhere between D and E. B and E are not adjacent. Who sits in the middle?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। B একেবাৰে বাওঁফালে বহে। A এ Dৰ বাওঁফালে বহে। E এ B আৰু Aৰ মাজত ক'ৰবাত বহে। C এ Bৰ সোঁফালে বহে। A এ D আৰু Eৰ মাজত ক'ৰবাত বহে। B আৰু E ওচৰা-ওচৰি নহয়। মাজত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order satisfying all the clues is B, C, E, A, D from left to right. Therefore E sits in the middle.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ B, C, E, A, D। সেয়ে মাজত E বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-010",
+    "q": {
+      "en": "Five people sit in a row facing north. A sits to the right of B. E sits immediately to the right of C. B sits to the left of A. A sits at the extreme right. D sits somewhere between E and A. B sits immediately to the right of D. Who sits in the middle?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। A এ Bৰ সোঁফালে বহে। E এ Cৰ ঠিক সোঁফালে বহে। B এ Aৰ বাওঁফালে বহে। A একেবাৰে সোঁফালে বহে। D এ E আৰু Aৰ মাজত ক'ৰবাত বহে। B এ Dৰ ঠিক সোঁফালে বহে। মাজত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order satisfying all the clues is C, E, D, B, A from left to right. Therefore D sits in the middle.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ C, E, D, B, A। সেয়ে মাজত D বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-011",
+    "q": {
+      "en": "Five people sit in a row facing north. B sits to the right of A. E sits to the left of B. A sits at position 4th from the left. D sits immediately to the left of A. B sits at the extreme right. E sits immediately to the left of C. Who sits at the extreme left?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। B এ Aৰ সোঁফালে বহে। E এ Bৰ বাওঁফালে বহে। A বাওঁফালৰ পৰা ৪ৰ্থ স্থানত বহে। D এ Aৰ ঠিক বাওঁফালে বহে। B একেবাৰে সোঁফালে বহে। E এ Cৰ ঠিক বাওঁফালে বহে। একেবাৰে বাওঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "With S and T at the ends, the order is P, Q, R in the middle, so Q sits in the centre.",
-      "as": "S আৰু T দুয়ো মূৰত থাকিলে মাজত ক্ৰম P, Q, R হয়, সেয়ে কেন্দ্ৰত Q বহে।"
+      "en": "The only order satisfying all the clues is E, C, D, A, B from left to right. Therefore E sits at the extreme left.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ E, C, D, A, B। সেয়ে একেবাৰে বাওঁফালে E বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-012",
+    "q": {
+      "en": "Five people sit in a row facing north. B sits to the right of A. C sits second to the right of B. E sits at position 2nd from the left. Who sits at the extreme left?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। B এ Aৰ সোঁফালে বহে। C এ Bৰ সোঁফালে দ্বিতীয় স্থানত বহে। E বাওঁফালৰ পৰা ২য় স্থানত বহে। একেবাৰে বাওঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order satisfying all the clues is A, E, B, D, C from left to right. Therefore A sits at the extreme left.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ A, E, B, D, C। সেয়ে একেবাৰে বাওঁফালে A বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-013",
+    "q": {
+      "en": "Five people sit in a row facing north. B sits somewhere between D and E. C and E are not adjacent. D sits immediately to the left of C. B sits immediately to the right of A. E sits to the right of C. Who sits at the extreme left?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। B এ D আৰু Eৰ মাজত ক'ৰবাত বহে। C আৰু E ওচৰা-ওচৰি নহয়। D এ Cৰ ঠিক বাওঁফালে বহে। B এ Aৰ ঠিক সোঁফালে বহে। E এ Cৰ সোঁফালে বহে। একেবাৰে বাওঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order satisfying all the clues is D, C, A, B, E from left to right. Therefore D sits at the extreme left.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ D, C, A, B, E। সেয়ে একেবাৰে বাওঁফালে D বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-014",
+    "q": {
+      "en": "Five people sit in a row facing north. D sits second to the left of E. B sits to the right of D. E sits to the left of B. C sits second to the right of E. Who sits at the extreme left?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। D এ Eৰ বাওঁফালে দ্বিতীয় স্থানত বহে। B এ Dৰ সোঁফালে বহে। E এ Bৰ বাওঁফালে বহে। C এ Eৰ সোঁফালে দ্বিতীয় স্থানত বহে। একেবাৰে বাওঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order satisfying all the clues is D, A, E, B, C from left to right. Therefore D sits at the extreme left.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ D, A, E, B, C। সেয়ে একেবাৰে বাওঁফালে D বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-015",
+    "q": {
+      "en": "Five people sit in a row facing north. D and A are not adjacent. D sits to the left of A. E sits immediately to the left of A. E and C are not adjacent. A sits somewhere between C and E. C sits second to the right of A. Who sits at the extreme left?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। D আৰু A ওচৰা-ওচৰি নহয়। D এ Aৰ বাওঁফালে বহে। E এ Aৰ ঠিক বাওঁফালে বহে। E আৰু C ওচৰা-ওচৰি নহয়। A এ C আৰু Eৰ মাজত ক'ৰবাত বহে। C এ Aৰ সোঁফালে দ্বিতীয় স্থানত বহে। একেবাৰে বাওঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order satisfying all the clues is D, E, A, B, C from left to right. Therefore D sits at the extreme left.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ D, E, A, B, C। সেয়ে একেবাৰে বাওঁফালে D বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-016",
+    "q": {
+      "en": "Five people sit in a row facing north. D sits to the right of E. A does not sit at either end. A sits somewhere between C and D. E sits immediately to the right of B. D and B are not adjacent. A sits immediately to the right of C. A sits to the right of E. Who sits at the extreme left?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। D এ Eৰ সোঁফালে বহে। A কোনো মূৰত বহা নাই। A এ C আৰু Dৰ মাজত ক'ৰবাত বহে। E এ Bৰ ঠিক সোঁফালে বহে। D আৰু B ওচৰা-ওচৰি নহয়। A এ Cৰ ঠিক সোঁফালে বহে। A এ Eৰ সোঁফালে বহে। একেবাৰে বাওঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order satisfying all the clues is B, E, C, A, D from left to right. Therefore B sits at the extreme left.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ B, E, C, A, D। সেয়ে একেবাৰে বাওঁফালে B বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-017",
+    "q": {
+      "en": "Five people sit in a row facing north. C sits to the left of B. C sits immediately to the left of D. A sits immediately to the left of E. D sits immediately to the left of B. C sits immediately to the right of E. Who sits at the extreme left?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। C এ Bৰ বাওঁফালে বহে। C এ Dৰ ঠিক বাওঁফালে বহে। A এ Eৰ ঠিক বাওঁফালে বহে। D এ Bৰ ঠিক বাওঁফালে বহে। C এ Eৰ ঠিক সোঁফালে বহে। একেবাৰে বাওঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order satisfying all the clues is A, E, C, D, B from left to right. Therefore A sits at the extreme left.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ A, E, C, D, B। সেয়ে একেবাৰে বাওঁফালে A বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-018",
+    "q": {
+      "en": "Five people sit in a row facing north. A sits second to the left of C. B sits somewhere between E and D. B sits to the right of A. D sits at the extreme right. E and C are not adjacent. Who sits at the extreme left?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। A এ Cৰ বাওঁফালে দ্বিতীয় স্থানত বহে। B এ E আৰু Dৰ মাজত ক'ৰবাত বহে। B এ Aৰ সোঁফালে বহে। D একেবাৰে সোঁফালে বহে। E আৰু C ওচৰা-ওচৰি নহয়। একেবাৰে বাওঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order satisfying all the clues is E, A, B, C, D from left to right. Therefore E sits at the extreme left.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ E, A, B, C, D। সেয়ে একেবাৰে বাওঁফালে E বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-019",
+    "q": {
+      "en": "Five people sit in a row facing north. D sits second to the left of B. C sits somewhere between A and B. E sits to the left of B. B sits somewhere between D and C. Who sits at the extreme left?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। D এ Bৰ বাওঁফালে দ্বিতীয় স্থানত বহে। C এ A আৰু Bৰ মাজত ক'ৰবাত বহে। E এ Bৰ বাওঁফালে বহে। B এ D আৰু Cৰ মাজত ক'ৰবাত বহে। একেবাৰে বাওঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order satisfying all the clues is D, E, B, C, A from left to right. Therefore D sits at the extreme left.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ D, E, B, C, A। সেয়ে একেবাৰে বাওঁফালে D বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-020",
+    "q": {
+      "en": "Five people sit in a row facing north. A sits to the left of D. C sits at the extreme right. D sits somewhere between A and C. C sits to the right of A. D sits second to the right of A. D sits somewhere between A and B. Who sits at the extreme left?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। A এ Dৰ বাওঁফালে বহে। C একেবাৰে সোঁফালে বহে। D এ A আৰু Cৰ মাজত ক'ৰবাত বহে। C এ Aৰ সোঁফালে বহে। D এ Aৰ সোঁফালে দ্বিতীয় স্থানত বহে। D এ A আৰু Bৰ মাজত ক'ৰবাত বহে। একেবাৰে বাওঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order satisfying all the clues is A, E, D, B, C from left to right. Therefore A sits at the extreme left.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ A, E, D, B, C। সেয়ে একেবাৰে বাওঁফালে A বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-021",
+    "q": {
+      "en": "Five people sit in a row facing north. E sits somewhere between C and D. A sits second to the left of C. D sits to the left of B. C and A are not adjacent. A does not sit at either end. E sits somewhere between A and B. Who sits at the extreme right?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। E এ C আৰু Dৰ মাজত ক'ৰবাত বহে। A এ Cৰ বাওঁফালে দ্বিতীয় স্থানত বহে। D এ Bৰ বাওঁফালে বহে। C আৰু A ওচৰা-ওচৰি নহয়। A কোনো মূৰত বহা নাই। E এ A আৰু Bৰ মাজত ক'ৰবাত বহে। একেবাৰে সোঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order satisfying all the clues is D, A, E, C, B from left to right. Therefore B sits at the extreme right.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ D, A, E, C, B। সেয়ে একেবাৰে সোঁফালে B বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-022",
+    "q": {
+      "en": "Five people sit in a row facing north. C sits to the right of E. E sits at position 4th from the left. E sits second to the right of B. A sits to the left of C. B sits somewhere between E and A. Who sits at the extreme right?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। C এ Eৰ সোঁফালে বহে। E বাওঁফালৰ পৰা ৪ৰ্থ স্থানত বহে। E এ Bৰ সোঁফালে দ্বিতীয় স্থানত বহে। A এ Cৰ বাওঁফালে বহে। B এ E আৰু Aৰ মাজত ক'ৰবাত বহে। একেবাৰে সোঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order satisfying all the clues is A, B, D, E, C from left to right. Therefore C sits at the extreme right.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ A, B, D, E, C। সেয়ে একেবাৰে সোঁফালে C বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-023",
+    "q": {
+      "en": "Five people sit in a row facing north. A and E are not adjacent. D sits somewhere between E and A. A sits immediately to the right of D. D sits second to the right of E. E sits immediately to the right of B. Who sits at the extreme right?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। A আৰু E ওচৰা-ওচৰি নহয়। D এ E আৰু Aৰ মাজত ক'ৰবাত বহে। A এ Dৰ ঠিক সোঁফালে বহে। D এ Eৰ সোঁফালে দ্বিতীয় স্থানত বহে। E এ Bৰ ঠিক সোঁফালে বহে। একেবাৰে সোঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order satisfying all the clues is B, E, C, D, A from left to right. Therefore A sits at the extreme right.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ B, E, C, D, A। সেয়ে একেবাৰে সোঁফালে A বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-024",
+    "q": {
+      "en": "Five people sit in a row facing north. A sits second to the left of C. C sits to the right of D. B sits to the left of C. A sits to the left of E. A and D are not adjacent. Who sits at the extreme right?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। A এ Cৰ বাওঁফালে দ্বিতীয় স্থানত বহে। C এ Dৰ সোঁফালে বহে। B এ Cৰ বাওঁফালে বহে। A এ Eৰ বাওঁফালে বহে। A আৰু D ওচৰা-ওচৰি নহয়। একেবাৰে সোঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order satisfying all the clues is D, B, A, E, C from left to right. Therefore C sits at the extreme right.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ D, B, A, E, C। সেয়ে একেবাৰে সোঁফালে C বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-025",
+    "q": {
+      "en": "Five people sit in a row facing north. C sits somewhere between B and A. C and D are not adjacent. A sits to the left of C. E sits somewhere between D and C. B sits to the left of D. E sits to the right of B. Who sits at the extreme right?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। C এ B আৰু Aৰ মাজত ক'ৰবাত বহে। C আৰু D ওচৰা-ওচৰি নহয়। A এ Cৰ বাওঁফালে বহে। E এ D আৰু Cৰ মাজত ক'ৰবাত বহে। B এ Dৰ বাওঁফালে বহে। E এ Bৰ সোঁফালে বহে। একেবাৰে সোঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order satisfying all the clues is A, C, B, E, D from left to right. Therefore D sits at the extreme right.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ A, C, B, E, D। সেয়ে একেবাৰে সোঁফালে D বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-026",
+    "q": {
+      "en": "Five people sit in a row facing north. B sits to the left of C. D sits to the left of E. A sits immediately to the right of B. E and D are not adjacent. D sits second to the right of B. Who sits at the extreme right?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। B এ Cৰ বাওঁফালে বহে। D এ Eৰ বাওঁফালে বহে। A এ Bৰ ঠিক সোঁফালে বহে। E আৰু D ওচৰা-ওচৰি নহয়। D এ Bৰ সোঁফালে দ্বিতীয় স্থানত বহে। একেবাৰে সোঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order satisfying all the clues is B, A, D, C, E from left to right. Therefore E sits at the extreme right.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ B, A, D, C, E। সেয়ে একেবাৰে সোঁফালে E বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-027",
+    "q": {
+      "en": "Five people sit in a row facing north. D sits at position 3rd from the left. A sits to the left of C. B sits at position 5th from the left. C sits somewhere between D and A. Who sits at the extreme right?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। D বাওঁফালৰ পৰা ৩য় স্থানত বহে। A এ Cৰ বাওঁফালে বহে। B বাওঁফালৰ পৰা ৫ম স্থানত বহে। C এ D আৰু Aৰ মাজত ক'ৰবাত বহে। একেবাৰে সোঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order satisfying all the clues is A, C, D, E, B from left to right. Therefore B sits at the extreme right.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ A, C, D, E, B। সেয়ে একেবাৰে সোঁফালে B বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-028",
+    "q": {
+      "en": "Five people sit in a row facing north. D sits second to the left of E. D sits immediately to the left of C. A sits at position 5th from the left. C sits second to the left of B. Who sits at the extreme right?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। D এ Eৰ বাওঁফালে দ্বিতীয় স্থানত বহে। D এ Cৰ ঠিক বাওঁফালে বহে। A বাওঁফালৰ পৰা ৫ম স্থানত বহে। C এ Bৰ বাওঁফালে দ্বিতীয় স্থানত বহে। একেবাৰে সোঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order satisfying all the clues is D, C, E, B, A from left to right. Therefore A sits at the extreme right.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ D, C, E, B, A। সেয়ে একেবাৰে সোঁফালে A বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-029",
+    "q": {
+      "en": "Five people sit in a row facing north. C sits second to the right of E. D sits at position 1st from the left. B sits at position 2nd from the left. Who sits at the extreme right?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। C এ Eৰ সোঁফালে দ্বিতীয় স্থানত বহে। D বাওঁফালৰ পৰা ১ম স্থানত বহে। B বাওঁফালৰ পৰা ২য় স্থানত বহে। একেবাৰে সোঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order satisfying all the clues is D, B, E, A, C from left to right. Therefore C sits at the extreme right.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ D, B, E, A, C। সেয়ে একেবাৰে সোঁফালে C বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-030",
+    "q": {
+      "en": "Five people sit in a row facing north. B sits somewhere between C and A. B sits at position 3rd from the left. B sits second to the left of C. E sits somewhere between A and B. Who sits at the extreme right?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। B এ C আৰু Aৰ মাজত ক'ৰবাত বহে। B বাওঁফালৰ পৰা ৩য় স্থানত বহে। B এ Cৰ বাওঁফালে দ্বিতীয় স্থানত বহে। E এ A আৰু Bৰ মাজত ক'ৰবাত বহে। একেবাৰে সোঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order satisfying all the clues is A, E, B, D, C from left to right. Therefore C sits at the extreme right.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ A, E, B, D, C। সেয়ে একেবাৰে সোঁফালে C বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-031",
+    "q": {
+      "en": "Five people sit in a row facing north. E sits second to the left of B. E sits somewhere between C and B. B and C are not adjacent. C sits immediately to the left of D. Who sits immediately to the right of A?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। E এ Bৰ বাওঁফালে দ্বিতীয় স্থানত বহে। E এ C আৰু Bৰ মাজত ক'ৰবাত বহে। B আৰু C ওচৰা-ওচৰি নহয়। C এ Dৰ ঠিক বাওঁফালে বহে। Aৰ ঠিক সোঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order satisfying all the clues is C, D, E, A, B from left to right. Immediately to the right of A is B.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ C, D, E, A, B। Aৰ ঠিক সোঁফালে B বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-032",
+    "q": {
+      "en": "Five people sit in a row facing north. E sits somewhere between B and D. A sits somewhere between D and C. B sits at position 3rd from the left. C and E are not adjacent. A sits immediately to the right of C. Who sits immediately to the right of A?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। E এ B আৰু Dৰ মাজত ক'ৰবাত বহে। A এ D আৰু Cৰ মাজত ক'ৰবাত বহে। B বাওঁফালৰ পৰা ৩য় স্থানত বহে। C আৰু E ওচৰা-ওচৰি নহয়। A এ Cৰ ঠিক সোঁফালে বহে। Aৰ ঠিক সোঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order satisfying all the clues is C, A, B, E, D from left to right. Immediately to the right of A is B.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ C, A, B, E, D। Aৰ ঠিক সোঁফালে B বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-033",
+    "q": {
+      "en": "Five people sit in a row facing north. E sits somewhere between D and A. C sits to the left of E. A sits immediately to the right of C. A sits somewhere between C and E. B and A are not adjacent. B sits to the right of C. B sits somewhere between C and D. Who sits immediately to the right of E?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। E এ D আৰু Aৰ মাজত ক'ৰবাত বহে। C এ Eৰ বাওঁফালে বহে। A এ Cৰ ঠিক সোঁফালে বহে। A এ C আৰু Eৰ মাজত ক'ৰবাত বহে। B আৰু A ওচৰা-ওচৰি নহয়। B এ Cৰ সোঁফালে বহে। B এ C আৰু Dৰ মাজত ক'ৰবাত বহে। Eৰ ঠিক সোঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order satisfying all the clues is C, A, E, B, D from left to right. Immediately to the right of E is B.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ C, A, E, B, D। Eৰ ঠিক সোঁফালে B বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-034",
+    "q": {
+      "en": "Five people sit in a row facing north. D sits immediately to the left of A. C sits somewhere between B and E. B sits to the left of C. A sits to the right of D. B sits somewhere between D and E. Who sits immediately to the right of B?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। D এ Aৰ ঠিক বাওঁফালে বহে। C এ B আৰু Eৰ মাজত ক'ৰবাত বহে। B এ Cৰ বাওঁফালে বহে। A এ Dৰ সোঁফালে বহে। B এ D আৰু Eৰ মাজত ক'ৰবাত বহে। Bৰ ঠিক সোঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order satisfying all the clues is D, A, B, C, E from left to right. Immediately to the right of B is C.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ D, A, B, C, E। Bৰ ঠিক সোঁফালে C বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-035",
+    "q": {
+      "en": "Five people sit in a row facing north. C sits second to the left of D. B sits to the right of A. B sits at position 5th from the left. A sits to the right of E. A sits somewhere between C and B. C sits somewhere between E and A. Who sits immediately to the right of D?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। C এ Dৰ বাওঁফালে দ্বিতীয় স্থানত বহে। B এ Aৰ সোঁফালে বহে। B বাওঁফালৰ পৰা ৫ম স্থানত বহে। A এ Eৰ সোঁফালে বহে। A এ C আৰু Bৰ মাজত ক'ৰবাত বহে। C এ E আৰু Aৰ মাজত ক'ৰবাত বহে। Dৰ ঠিক সোঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order satisfying all the clues is E, C, A, D, B from left to right. Immediately to the right of D is B.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ E, C, A, D, B। Dৰ ঠিক সোঁফালে B বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-036",
+    "q": {
+      "en": "Five people sit in a row facing north. D sits somewhere between B and A. A sits at the extreme right. E sits to the right of B. C sits somewhere between A and D. A sits at position 5th from the left. C sits immediately to the left of E. Who sits immediately to the right of E?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। D এ B আৰু Aৰ মাজত ক'ৰবাত বহে। A একেবাৰে সোঁফালে বহে। E এ Bৰ সোঁফালে বহে। C এ A আৰু Dৰ মাজত ক'ৰবাত বহে। A বাওঁফালৰ পৰা ৫ম স্থানত বহে। C এ Eৰ ঠিক বাওঁফালে বহে। Eৰ ঠিক সোঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order satisfying all the clues is B, D, C, E, A from left to right. Immediately to the right of E is A.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ B, D, C, E, A। Eৰ ঠিক সোঁফালে A বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-037",
+    "q": {
+      "en": "Five people sit in a row facing north. B sits somewhere between A and C. B sits to the left of A. A sits to the right of B. A sits second to the right of B. D sits at the extreme right. Who sits immediately to the right of A?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। B এ A আৰু Cৰ মাজত ক'ৰবাত বহে। B এ Aৰ বাওঁফালে বহে। A এ Bৰ সোঁফালে বহে। A এ Bৰ সোঁফালে দ্বিতীয় স্থানত বহে। D একেবাৰে সোঁফালে বহে। Aৰ ঠিক সোঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order satisfying all the clues is C, B, E, A, D from left to right. Immediately to the right of A is D.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ C, B, E, A, D। Aৰ ঠিক সোঁফালে D বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-038",
+    "q": {
+      "en": "Five people sit in a row facing north. C and E are not adjacent. D sits to the right of B. D sits somewhere between E and C. C sits immediately to the right of B. A and B are not adjacent. C sits somewhere between A and B. D sits to the right of A. Who sits immediately to the right of A?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। C আৰু E ওচৰা-ওচৰি নহয়। D এ Bৰ সোঁফালে বহে। D এ E আৰু Cৰ মাজত ক'ৰবাত বহে। C এ Bৰ ঠিক সোঁফালে বহে। A আৰু B ওচৰা-ওচৰি নহয়। C এ A আৰু Bৰ মাজত ক'ৰবাত বহে। D এ Aৰ সোঁফালে বহে। Aৰ ঠিক সোঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order satisfying all the clues is B, C, A, D, E from left to right. Immediately to the right of A is D.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ B, C, A, D, E। Aৰ ঠিক সোঁফালে D বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-039",
+    "q": {
+      "en": "Five people sit in a row facing north. B sits immediately to the right of A. E does not sit at either end. C and D are not adjacent. B sits to the right of A. B and E are not adjacent. A sits immediately to the right of E. C sits at the extreme left. Who sits immediately to the right of A?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। B এ Aৰ ঠিক সোঁফালে বহে। E কোনো মূৰত বহা নাই। C আৰু D ওচৰা-ওচৰি নহয়। B এ Aৰ সোঁফালে বহে। B আৰু E ওচৰা-ওচৰি নহয়। A এ Eৰ ঠিক সোঁফালে বহে। C একেবাৰে বাওঁফালে বহে। Aৰ ঠিক সোঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order satisfying all the clues is C, E, A, B, D from left to right. Immediately to the right of A is B.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ C, E, A, B, D। Aৰ ঠিক সোঁফালে B বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-040",
+    "q": {
+      "en": "Five people sit in a row facing north. D sits to the right of E. C sits to the right of E. B sits somewhere between E and A. B sits somewhere between D and A. D sits somewhere between E and B. C sits to the left of B. C sits at position 3rd from the left. Who sits immediately to the right of C?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। D এ Eৰ সোঁফালে বহে। C এ Eৰ সোঁফালে বহে। B এ E আৰু Aৰ মাজত ক'ৰবাত বহে। B এ D আৰু Aৰ মাজত ক'ৰবাত বহে। D এ E আৰু Bৰ মাজত ক'ৰবাত বহে। C এ Bৰ বাওঁফালে বহে। C বাওঁফালৰ পৰা ৩য় স্থানত বহে। Cৰ ঠিক সোঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order satisfying all the clues is E, D, C, B, A from left to right. Immediately to the right of C is B.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ E, D, C, B, A। Cৰ ঠিক সোঁফালে B বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-041",
+    "q": {
+      "en": "Five people sit in a row facing north. E sits somewhere between B and D. B sits to the left of C. B sits to the left of E. D sits second to the right of C. D sits somewhere between A and B. Who sits immediately to the left of D?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। E এ B আৰু Dৰ মাজত ক'ৰবাত বহে। B এ Cৰ বাওঁফালে বহে। B এ Eৰ বাওঁফালে বহে। D এ Cৰ সোঁফালে দ্বিতীয় স্থানত বহে। D এ A আৰু Bৰ মাজত ক'ৰবাত বহে। Dৰ ঠিক বাওঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order satisfying all the clues is B, C, E, D, A from left to right. Immediately to the left of D is E.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ B, C, E, D, A। Dৰ ঠিক বাওঁফালে E বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-042",
+    "q": {
+      "en": "Five people sit in a row facing north. A sits immediately to the right of E. A sits to the right of D. D does not sit at either end. B sits somewhere between A and D. Who sits immediately to the left of B?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। A এ Eৰ ঠিক সোঁফালে বহে। A এ Dৰ সোঁফালে বহে। D কোনো মূৰত বহা নাই। B এ A আৰু Dৰ মাজত ক'ৰবাত বহে। Bৰ ঠিক বাওঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order satisfying all the clues is C, D, B, E, A from left to right. Immediately to the left of B is D.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ C, D, B, E, A। Bৰ ঠিক বাওঁফালে D বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-043",
+    "q": {
+      "en": "Five people sit in a row facing north. E sits to the left of C. B sits somewhere between E and A. A sits to the right of B. D sits to the left of B. B sits somewhere between A and C. D sits somewhere between B and C. Who sits immediately to the left of D?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। E এ Cৰ বাওঁফালে বহে। B এ E আৰু Aৰ মাজত ক'ৰবাত বহে। A এ Bৰ সোঁফালে বহে। D এ Bৰ বাওঁফালে বহে। B এ A আৰু Cৰ মাজত ক'ৰবাত বহে। D এ B আৰু Cৰ মাজত ক'ৰবাত বহে। Dৰ ঠিক বাওঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order satisfying all the clues is E, C, D, B, A from left to right. Immediately to the left of D is C.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ E, C, D, B, A। Dৰ ঠিক বাওঁফালে C বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-044",
+    "q": {
+      "en": "Five people sit in a row facing north. B sits somewhere between A and C. E sits to the right of C. B sits to the right of E. E sits somewhere between D and A. D sits immediately to the left of C. Who sits immediately to the left of B?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। B এ A আৰু Cৰ মাজত ক'ৰবাত বহে। E এ Cৰ সোঁফালে বহে। B এ Eৰ সোঁফালে বহে। E এ D আৰু Aৰ মাজত ক'ৰবাত বহে। D এ Cৰ ঠিক বাওঁফালে বহে। Bৰ ঠিক বাওঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order satisfying all the clues is D, C, E, B, A from left to right. Immediately to the left of B is E.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ D, C, E, B, A। Bৰ ঠিক বাওঁফালে E বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-045",
+    "q": {
+      "en": "Five people sit in a row facing north. A sits somewhere between E and B. E sits somewhere between D and A. E sits somewhere between C and A. A sits somewhere between D and B. C sits to the left of B. B and E are not adjacent. A sits second to the right of D. Who sits immediately to the left of A?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। A এ E আৰু Bৰ মাজত ক'ৰবাত বহে। E এ D আৰু Aৰ মাজত ক'ৰবাত বহে। E এ C আৰু Aৰ মাজত ক'ৰবাত বহে। A এ D আৰু Bৰ মাজত ক'ৰবাত বহে। C এ Bৰ বাওঁফালে বহে। B আৰু E ওচৰা-ওচৰি নহয়। A এ Dৰ সোঁফালে দ্বিতীয় স্থানত বহে। Aৰ ঠিক বাওঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order satisfying all the clues is C, D, E, A, B from left to right. Immediately to the left of A is E.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ C, D, E, A, B। Aৰ ঠিক বাওঁফালে E বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-046",
+    "q": {
+      "en": "Five people sit in a row facing north. C sits second to the left of A. B sits to the left of D. E sits to the left of D. E sits somewhere between B and D. A sits somewhere between E and B. Who sits immediately to the left of E?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। C এ Aৰ বাওঁফালে দ্বিতীয় স্থানত বহে। B এ Dৰ বাওঁফালে বহে। E এ Dৰ বাওঁফালে বহে। E এ B আৰু Dৰ মাজত ক'ৰবাত বহে। A এ E আৰু Bৰ মাজত ক'ৰবাত বহে। Eৰ ঠিক বাওঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order satisfying all the clues is C, B, A, E, D from left to right. Immediately to the left of E is A.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ C, B, A, E, D। Eৰ ঠিক বাওঁফালে A বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-047",
+    "q": {
+      "en": "Five people sit in a row facing north. B sits immediately to the right of D. B sits somewhere between C and A. A sits somewhere between E and C. E sits to the right of B. Who sits immediately to the left of D?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। B এ Dৰ ঠিক সোঁফালে বহে। B এ C আৰু Aৰ মাজত ক'ৰবাত বহে। A এ E আৰু Cৰ মাজত ক'ৰবাত বহে। E এ Bৰ সোঁফালে বহে। Dৰ ঠিক বাওঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order satisfying all the clues is C, D, B, A, E from left to right. Immediately to the left of D is C.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ C, D, B, A, E। Dৰ ঠিক বাওঁফালে C বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-048",
+    "q": {
+      "en": "Five people sit in a row facing north. E sits somewhere between B and C. D sits second to the right of A. C sits to the right of B. C sits somewhere between A and D. Who sits immediately to the left of E?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। E এ B আৰু Cৰ মাজত ক'ৰবাত বহে। D এ Aৰ সোঁফালে দ্বিতীয় স্থানত বহে। C এ Bৰ সোঁফালে বহে। C এ A আৰু Dৰ মাজত ক'ৰবাত বহে। Eৰ ঠিক বাওঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order satisfying all the clues is B, E, A, C, D from left to right. Immediately to the left of E is B.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ B, E, A, C, D। Eৰ ঠিক বাওঁফালে B বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-049",
+    "q": {
+      "en": "Five people sit in a row facing north. C and B are not adjacent. B sits somewhere between C and D. C and D are not adjacent. A sits to the left of C. C sits at position 5th from the left. A sits somewhere between C and E. D sits somewhere between E and B. Who sits immediately to the left of D?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। C আৰু B ওচৰা-ওচৰি নহয়। B এ C আৰু Dৰ মাজত ক'ৰবাত বহে। C আৰু D ওচৰা-ওচৰি নহয়। A এ Cৰ বাওঁফালে বহে। C বাওঁফালৰ পৰা ৫ম স্থানত বহে। A এ C আৰু Eৰ মাজত ক'ৰবাত বহে। D এ E আৰু Bৰ মাজত ক'ৰবাত বহে। Dৰ ঠিক বাওঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order satisfying all the clues is E, D, B, A, C from left to right. Immediately to the left of D is E.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ E, D, B, A, C। Dৰ ঠিক বাওঁফালে E বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-050",
+    "q": {
+      "en": "Five people sit in a row facing north. A sits somewhere between C and B. E sits to the right of B. B sits somewhere between D and C. A sits somewhere between E and C. A sits to the left of D. A sits second to the left of D. Who sits immediately to the left of A?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। A এ C আৰু Bৰ মাজত ক'ৰবাত বহে। E এ Bৰ সোঁফালে বহে। B এ D আৰু Cৰ মাজত ক'ৰবাত বহে। A এ E আৰু Cৰ মাজত ক'ৰবাত বহে। A এ Dৰ বাওঁফালে বহে। A এ Dৰ বাওঁফালে দ্বিতীয় স্থানত বহে। Aৰ ঠিক বাওঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order satisfying all the clues is C, A, B, D, E from left to right. Immediately to the left of A is C.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ C, A, B, D, E। Aৰ ঠিক বাওঁফালে C বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-051",
+    "q": {
+      "en": "Six people sit in a row facing north. B and A are not adjacent. F sits somewhere between E and A. D sits second to the left of A. A sits somewhere between C and E. D sits immediately to the right of E. A sits second to the right of D. B sits to the right of C. Who sits second to the right of A?",
+      "as": "ছয়জন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। B আৰু A ওচৰা-ওচৰি নহয়। F এ E আৰু Aৰ মাজত ক'ৰবাত বহে। D এ Aৰ বাওঁফালে দ্বিতীয় স্থানত বহে। A এ C আৰু Eৰ মাজত ক'ৰবাত বহে। D এ Eৰ ঠিক সোঁফালে বহে। A এ Dৰ সোঁফালে দ্বিতীয় স্থানত বহে। B এ Cৰ সোঁফালে বহে। Aৰ সোঁফালে দ্বিতীয় স্থানত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order satisfying all the clues is E, D, F, A, C, B from left to right. Second to the right of A is B.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ E, D, F, A, C, B। Aৰ সোঁফালে দ্বিতীয় স্থানত B বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-052",
+    "q": {
+      "en": "Six people sit in a row facing north. C sits somewhere between F and D. A sits somewhere between C and F. B sits immediately to the left of C. B sits immediately to the right of D. E and C are not adjacent. B sits somewhere between E and C. Who sits second to the right of B?",
+      "as": "ছয়জন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। C এ F আৰু Dৰ মাজত ক'ৰবাত বহে। A এ C আৰু Fৰ মাজত ক'ৰবাত বহে। B এ Cৰ ঠিক বাওঁফালে বহে। B এ Dৰ ঠিক সোঁফালে বহে। E আৰু C ওচৰা-ওচৰি নহয়। B এ E আৰু Cৰ মাজত ক'ৰবাত বহে। Bৰ সোঁফালে দ্বিতীয় স্থানত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order satisfying all the clues is E, D, B, C, A, F from left to right. Second to the right of B is A.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ E, D, B, C, A, F। Bৰ সোঁফালে দ্বিতীয় স্থানত A বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-053",
+    "q": {
+      "en": "Six people sit in a row facing north. F sits at position 2nd from the left. F and B are not adjacent. A sits to the right of F. C sits somewhere between A and B. B sits immediately to the left of D. Who sits second to the right of E?",
+      "as": "ছয়জন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। F বাওঁফালৰ পৰা ২য় স্থানত বহে। F আৰু B ওচৰা-ওচৰি নহয়। A এ Fৰ সোঁফালে বহে। C এ A আৰু Bৰ মাজত ক'ৰবাত বহে। B এ Dৰ ঠিক বাওঁফালে বহে। Eৰ সোঁফালে দ্বিতীয় স্থানত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order satisfying all the clues is E, F, A, C, B, D from left to right. Second to the right of E is A.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ E, F, A, C, B, D। Eৰ সোঁফালে দ্বিতীয় স্থানত A বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-054",
+    "q": {
+      "en": "Six people sit in a row facing north. F sits somewhere between E and B. C sits somewhere between B and A. F sits somewhere between B and A. D sits somewhere between C and A. D sits at position 4th from the left. F sits to the right of C. E sits immediately to the left of A. Who sits second to the right of B?",
+      "as": "ছয়জন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। F এ E আৰু Bৰ মাজত ক'ৰবাত বহে। C এ B আৰু Aৰ মাজত ক'ৰবাত বহে। F এ B আৰু Aৰ মাজত ক'ৰবাত বহে। D এ C আৰু Aৰ মাজত ক'ৰবাত বহে। D বাওঁফালৰ পৰা ৪ৰ্থ স্থানত বহে। F এ Cৰ সোঁফালে বহে। E এ Aৰ ঠিক বাওঁফালে বহে। Bৰ সোঁফালে দ্বিতীয় স্থানত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "F",
+        "as": "F"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order satisfying all the clues is B, C, F, D, E, A from left to right. Second to the right of B is F.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ B, C, F, D, E, A। Bৰ সোঁফালে দ্বিতীয় স্থানত F বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-055",
+    "q": {
+      "en": "Six people sit in a row facing north. B sits second to the left of A. D sits immediately to the right of F. E and C are not adjacent. E sits somewhere between B and F. D sits at position 2nd from the left. Who sits second to the right of D?",
+      "as": "ছয়জন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। B এ Aৰ বাওঁফালে দ্বিতীয় স্থানত বহে। D এ Fৰ ঠিক সোঁফালে বহে। E আৰু C ওচৰা-ওচৰি নহয়। E এ B আৰু Fৰ মাজত ক'ৰবাত বহে। D বাওঁফালৰ পৰা ২য় স্থানত বহে। Dৰ সোঁফালে দ্বিতীয় স্থানত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order satisfying all the clues is F, D, E, B, C, A from left to right. Second to the right of D is B.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ F, D, E, B, C, A। Dৰ সোঁফালে দ্বিতীয় স্থানত B বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-056",
+    "q": {
+      "en": "Six people sit in a row facing north. A sits to the right of D. F sits at position 4th from the left. C sits somewhere between D and F. A and F are not adjacent. B sits to the left of E. C sits to the left of B. D and C are not adjacent. Who sits second to the right of A?",
+      "as": "ছয়জন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। A এ Dৰ সোঁফালে বহে। F বাওঁফালৰ পৰা ৪ৰ্থ স্থানত বহে। C এ D আৰু Fৰ মাজত ক'ৰবাত বহে। A আৰু F ওচৰা-ওচৰি নহয়। B এ Eৰ বাওঁফালে বহে। C এ Bৰ বাওঁফালে বহে। D আৰু C ওচৰা-ওচৰি নহয়। Aৰ সোঁফালে দ্বিতীয় স্থানত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "F",
+        "as": "F"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order satisfying all the clues is D, A, C, F, B, E from left to right. Second to the right of A is F.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ D, A, C, F, B, E। Aৰ সোঁফালে দ্বিতীয় স্থানত F বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-057",
+    "q": {
+      "en": "Six people sit in a row facing north. C sits to the right of B. A and B are not adjacent. C and E are not adjacent. C sits to the left of D. E sits somewhere between B and A. B and D are not adjacent. E sits second to the right of A. Who sits second to the right of F?",
+      "as": "ছয়জন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। C এ Bৰ সোঁফালে বহে। A আৰু B ওচৰা-ওচৰি নহয়। C আৰু E ওচৰা-ওচৰি নহয়। C এ Dৰ বাওঁফালে বহে। E এ B আৰু Aৰ মাজত ক'ৰবাত বহে। B আৰু D ওচৰা-ওচৰি নহয়। E এ Aৰ সোঁফালে দ্বিতীয় স্থানত বহে। Fৰ সোঁফালে দ্বিতীয় স্থানত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order satisfying all the clues is A, F, E, B, C, D from left to right. Second to the right of F is B.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ A, F, E, B, C, D। Fৰ সোঁফালে দ্বিতীয় স্থানত B বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-058",
+    "q": {
+      "en": "Six people sit in a row facing north. F sits somewhere between D and A. C sits somewhere between F and B. C sits second to the right of A. B sits to the left of E. B sits second to the left of F. E sits somewhere between D and A. Who sits second to the right of C?",
+      "as": "ছয়জন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। F এ D আৰু Aৰ মাজত ক'ৰবাত বহে। C এ F আৰু Bৰ মাজত ক'ৰবাত বহে। C এ Aৰ সোঁফালে দ্বিতীয় স্থানত বহে। B এ Eৰ বাওঁফালে বহে। B এ Fৰ বাওঁফালে দ্বিতীয় স্থানত বহে। E এ D আৰু Aৰ মাজত ক'ৰবাত বহে। Cৰ সোঁফালে দ্বিতীয় স্থানত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order satisfying all the clues is A, B, C, F, E, D from left to right. Second to the right of C is E.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ A, B, C, F, E, D। Cৰ সোঁফালে দ্বিতীয় স্থানত E বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-059",
+    "q": {
+      "en": "Six people sit in a row facing north. C sits second to the right of D. E and B are not adjacent. A sits somewhere between F and E. F sits to the left of D. F sits at the extreme left. A sits to the right of F. D sits second to the right of B. Who sits second to the right of D?",
+      "as": "ছয়জন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। C এ Dৰ সোঁফালে দ্বিতীয় স্থানত বহে। E আৰু B ওচৰা-ওচৰি নহয়। A এ F আৰু Eৰ মাজত ক'ৰবাত বহে। F এ Dৰ বাওঁফালে বহে। F একেবাৰে বাওঁফালে বহে। A এ Fৰ সোঁফালে বহে। D এ Bৰ সোঁফালে দ্বিতীয় স্থানত বহে। Dৰ সোঁফালে দ্বিতীয় স্থানত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order satisfying all the clues is F, B, A, D, E, C from left to right. Second to the right of D is C.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ F, B, A, D, E, C। Dৰ সোঁফালে দ্বিতীয় স্থানত C বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-060",
+    "q": {
+      "en": "Six people sit in a row facing north. E sits somewhere between A and D. C sits second to the left of F. C sits to the right of E. F sits at position 5th from the left. B sits second to the left of D. Who sits second to the right of C?",
+      "as": "ছয়জন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। E এ A আৰু Dৰ মাজত ক'ৰবাত বহে। C এ Fৰ বাওঁফালে দ্বিতীয় স্থানত বহে। C এ Eৰ সোঁফালে বহে। F বাওঁফালৰ পৰা ৫ম স্থানত বহে। B এ Dৰ বাওঁফালে দ্বিতীয় স্থানত বহে। Cৰ সোঁফালে দ্বিতীয় স্থানত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "F",
+        "as": "F"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order satisfying all the clues is A, E, C, B, F, D from left to right. Second to the right of C is F.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ A, E, C, B, F, D। Cৰ সোঁফালে দ্বিতীয় স্থানত F বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-061",
+    "q": {
+      "en": "Six people sit in a row facing north. A sits second to the left of C. C and B are not adjacent. A sits somewhere between E and B. D sits somewhere between A and E. D sits second to the left of F. Who sits second to the left of F?",
+      "as": "ছয়জন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। A এ Cৰ বাওঁফালে দ্বিতীয় স্থানত বহে। C আৰু B ওচৰা-ওচৰি নহয়। A এ E আৰু Bৰ মাজত ক'ৰবাত বহে। D এ A আৰু Eৰ মাজত ক'ৰবাত বহে। D এ Fৰ বাওঁফালে দ্বিতীয় স্থানত বহে। Fৰ বাওঁফালে দ্বিতীয় স্থানত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order satisfying all the clues is B, A, D, C, F, E from left to right. Second to the left of F is D.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ B, A, D, C, F, E। Fৰ বাওঁফালে দ্বিতীয় স্থানত D বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-062",
+    "q": {
+      "en": "Six people sit in a row facing north. D sits second to the left of E. C and B are not adjacent. B sits to the left of A. E sits to the right of A. B and D are not adjacent. C sits somewhere between D and F. E sits somewhere between B and F. Who sits second to the left of D?",
+      "as": "ছয়জন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। D এ Eৰ বাওঁফালে দ্বিতীয় স্থানত বহে। C আৰু B ওচৰা-ওচৰি নহয়। B এ Aৰ বাওঁফালে বহে। E এ Aৰ সোঁফালে বহে। B আৰু D ওচৰা-ওচৰি নহয়। C এ D আৰু Fৰ মাজত ক'ৰবাত বহে। E এ B আৰু Fৰ মাজত ক'ৰবাত বহে। Dৰ বাওঁফালে দ্বিতীয় স্থানত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order satisfying all the clues is B, A, D, C, E, F from left to right. Second to the left of D is B.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ B, A, D, C, E, F। Dৰ বাওঁফালে দ্বিতীয় স্থানত B বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-063",
+    "q": {
+      "en": "Six people sit in a row facing north. E sits to the right of C. D sits second to the right of E. C sits to the left of D. B sits somewhere between C and D. A and D are not adjacent. E sits somewhere between C and B. D sits somewhere between A and E. Who sits second to the left of F?",
+      "as": "ছয়জন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। E এ Cৰ সোঁফালে বহে। D এ Eৰ সোঁফালে দ্বিতীয় স্থানত বহে। C এ Dৰ বাওঁফালে বহে। B এ C আৰু Dৰ মাজত ক'ৰবাত বহে। A আৰু D ওচৰা-ওচৰি নহয়। E এ C আৰু Bৰ মাজত ক'ৰবাত বহে। D এ A আৰু Eৰ মাজত ক'ৰবাত বহে। Fৰ বাওঁফালে দ্বিতীয় স্থানত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order satisfying all the clues is C, E, B, D, F, A from left to right. Second to the left of F is B.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ C, E, B, D, F, A। Fৰ বাওঁফালে দ্বিতীয় স্থানত B বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-064",
+    "q": {
+      "en": "Six people sit in a row facing north. F sits second to the left of A. A sits at position 6th from the left. E sits to the left of D. C sits somewhere between B and E. C sits somewhere between D and E. F sits somewhere between C and D. Who sits second to the left of F?",
+      "as": "ছয়জন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। F এ Aৰ বাওঁফালে দ্বিতীয় স্থানত বহে। A বাওঁফালৰ পৰা ৬ষ্ঠ স্থানত বহে। E এ Dৰ বাওঁফালে বহে। C এ B আৰু Eৰ মাজত ক'ৰবাত বহে। C এ D আৰু Eৰ মাজত ক'ৰবাত বহে। F এ C আৰু Dৰ মাজত ক'ৰবাত বহে। Fৰ বাওঁফালে দ্বিতীয় স্থানত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order satisfying all the clues is E, C, B, F, D, A from left to right. Second to the left of F is C.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ E, C, B, F, D, A। Fৰ বাওঁফালে দ্বিতীয় স্থানত C বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-065",
+    "q": {
+      "en": "Six people sit in a row facing north. F sits second to the left of E. E sits second to the left of B. C sits somewhere between F and A. E sits to the right of D. E sits to the left of A. F sits somewhere between D and A. Who sits second to the left of A?",
+      "as": "ছয়জন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। F এ Eৰ বাওঁফালে দ্বিতীয় স্থানত বহে। E এ Bৰ বাওঁফালে দ্বিতীয় স্থানত বহে। C এ F আৰু Aৰ মাজত ক'ৰবাত বহে। E এ Dৰ সোঁফালে বহে। E এ Aৰ বাওঁফালে বহে। F এ D আৰু Aৰ মাজত ক'ৰবাত বহে। Aৰ বাওঁফালে দ্বিতীয় স্থানত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order satisfying all the clues is D, F, C, E, A, B from left to right. Second to the left of A is C.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ D, F, C, E, A, B। Aৰ বাওঁফালে দ্বিতীয় স্থানত C বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-066",
+    "q": {
+      "en": "Six people sit in a row facing north. E sits somewhere between A and B. E sits at position 3rd from the left. B sits to the right of E. A sits somewhere between C and E. F sits second to the left of B. Who sits second to the left of B?",
+      "as": "ছয়জন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। E এ A আৰু Bৰ মাজত ক'ৰবাত বহে। E বাওঁফালৰ পৰা ৩য় স্থানত বহে। B এ Eৰ সোঁফালে বহে। A এ C আৰু Eৰ মাজত ক'ৰবাত বহে। F এ Bৰ বাওঁফালে দ্বিতীয় স্থানত বহে। Bৰ বাওঁফালে দ্বিতীয় স্থানত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "F",
+        "as": "F"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order satisfying all the clues is C, A, E, F, D, B from left to right. Second to the left of B is F.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ C, A, E, F, D, B। Bৰ বাওঁফালে দ্বিতীয় স্থানত F বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-067",
+    "q": {
+      "en": "Six people sit in a row facing north. F sits somewhere between A and C. C sits immediately to the left of F. E and A are not adjacent. A sits to the left of D. C sits somewhere between A and B. B and F are not adjacent. A sits to the left of E. Who sits second to the left of D?",
+      "as": "ছয়জন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। F এ A আৰু Cৰ মাজত ক'ৰবাত বহে। C এ Fৰ ঠিক বাওঁফালে বহে। E আৰু A ওচৰা-ওচৰি নহয়। A এ Dৰ বাওঁফালে বহে। C এ A আৰু Bৰ মাজত ক'ৰবাত বহে। B আৰু F ওচৰা-ওচৰি নহয়। A এ Eৰ বাওঁফালে বহে। Dৰ বাওঁফালে দ্বিতীয় স্থানত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "F",
+        "as": "F"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order satisfying all the clues is B, C, F, A, D, E from left to right. Second to the left of D is F.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ B, C, F, A, D, E। Dৰ বাওঁফালে দ্বিতীয় স্থানত F বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-068",
+    "q": {
+      "en": "Six people sit in a row facing north. E sits to the right of B. C sits at the extreme right. F sits immediately to the left of C. D sits somewhere between E and A. E sits somewhere between F and A. A and B are not adjacent. Who sits second to the left of B?",
+      "as": "ছয়জন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। E এ Bৰ সোঁফালে বহে। C একেবাৰে সোঁফালে বহে। F এ Cৰ ঠিক বাওঁফালে বহে। D এ E আৰু Aৰ মাজত ক'ৰবাত বহে। E এ F আৰু Aৰ মাজত ক'ৰবাত বহে। A আৰু B ওচৰা-ওচৰি নহয়। Bৰ বাওঁফালে দ্বিতীয় স্থানত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order satisfying all the clues is A, D, B, E, F, C from left to right. Second to the left of B is A.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ A, D, B, E, F, C। Bৰ বাওঁফালে দ্বিতীয় স্থানত A বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-069",
+    "q": {
+      "en": "Six people sit in a row facing north. D and C are not adjacent. A sits at position 1st from the left. D sits second to the right of C. D sits somewhere between A and E. D and B are not adjacent. C sits to the left of B. Who sits second to the left of B?",
+      "as": "ছয়জন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। D আৰু C ওচৰা-ওচৰি নহয়। A বাওঁফালৰ পৰা ১ম স্থানত বহে। D এ Cৰ সোঁফালে দ্বিতীয় স্থানত বহে। D এ A আৰু Eৰ মাজত ক'ৰবাত বহে। D আৰু B ওচৰা-ওচৰি নহয়। C এ Bৰ বাওঁফালে বহে। Bৰ বাওঁফালে দ্বিতীয় স্থানত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order satisfying all the clues is A, C, F, D, E, B from left to right. Second to the left of B is D.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ A, C, F, D, E, B। Bৰ বাওঁফালে দ্বিতীয় স্থানত D বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-070",
+    "q": {
+      "en": "Six people sit in a row facing north. B sits somewhere between F and D. C sits second to the right of F. A sits to the right of E. A sits somewhere between D and C. D and E are not adjacent. C sits somewhere between D and E. F sits at position 2nd from the left. Who sits second to the left of B?",
+      "as": "ছয়জন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। B এ F আৰু Dৰ মাজত ক'ৰবাত বহে। C এ Fৰ সোঁফালে দ্বিতীয় স্থানত বহে। A এ Eৰ সোঁফালে বহে। A এ D আৰু Cৰ মাজত ক'ৰবাত বহে। D আৰু E ওচৰা-ওচৰি নহয়। C এ D আৰু Eৰ মাজত ক'ৰবাত বহে। F বাওঁফালৰ পৰা ২য় স্থানত বহে। Bৰ বাওঁফালে দ্বিতীয় স্থানত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order satisfying all the clues is E, F, B, C, A, D from left to right. Second to the left of B is E.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ E, F, B, C, A, D। Bৰ বাওঁফালে দ্বিতীয় স্থানত E বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-071",
+    "q": {
+      "en": "Five people sit in a row facing north. E sits somewhere between A and B. E sits somewhere between D and B. B sits second to the right of D. D sits immediately to the right of A. E and C are not adjacent. B sits at position 5th from the left. Who sits between C and D?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। E এ A আৰু Bৰ মাজত ক'ৰবাত বহে। E এ D আৰু Bৰ মাজত ক'ৰবাত বহে। B এ Dৰ সোঁফালে দ্বিতীয় স্থানত বহে। D এ Aৰ ঠিক সোঁফালে বহে। E আৰু C ওচৰা-ওচৰি নহয়। B বাওঁফালৰ পৰা ৫ম স্থানত বহে। C আৰু Dৰ মাজত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order satisfying all the clues is C, A, D, E, B from left to right. Between C and D sits A.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ C, A, D, E, B। C আৰু Dৰ মাজত A বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-072",
+    "q": {
+      "en": "Five people sit in a row facing north. B sits immediately to the right of D. B sits to the left of C. C sits to the right of B. B sits immediately to the left of A. B sits somewhere between E and D. B sits second to the left of C. Who sits between D and A?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। B এ Dৰ ঠিক সোঁফালে বহে। B এ Cৰ বাওঁফালে বহে। C এ Bৰ সোঁফালে বহে। B এ Aৰ ঠিক বাওঁফালে বহে। B এ E আৰু Dৰ মাজত ক'ৰবাত বহে। B এ Cৰ বাওঁফালে দ্বিতীয় স্থানত বহে। D আৰু Aৰ মাজত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order satisfying all the clues is D, B, A, C, E from left to right. Between D and A sits B.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ D, B, A, C, E। D আৰু Aৰ মাজত B বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-073",
+    "q": {
+      "en": "Five people sit in a row facing north. E sits to the left of C. E sits second to the left of A. E sits at position 1st from the left. C sits immediately to the right of A. C sits somewhere between D and E. Who sits between B and C?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। E এ Cৰ বাওঁফালে বহে। E এ Aৰ বাওঁফালে দ্বিতীয় স্থানত বহে। E বাওঁফালৰ পৰা ১ম স্থানত বহে। C এ Aৰ ঠিক সোঁফালে বহে। C এ D আৰু Eৰ মাজত ক'ৰবাত বহে। B আৰু Cৰ মাজত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order satisfying all the clues is E, B, A, C, D from left to right. Between B and C sits A.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ E, B, A, C, D। B আৰু Cৰ মাজত A বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-074",
+    "q": {
+      "en": "Five people sit in a row facing north. A sits somewhere between E and C. D sits to the left of E. B sits immediately to the right of A. B sits somewhere between A and C. Who sits between E and B?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। A এ E আৰু Cৰ মাজত ক'ৰবাত বহে। D এ Eৰ বাওঁফালে বহে। B এ Aৰ ঠিক সোঁফালে বহে। B এ A আৰু Cৰ মাজত ক'ৰবাত বহে। E আৰু Bৰ মাজত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order satisfying all the clues is D, E, A, B, C from left to right. Between E and B sits A.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ D, E, A, B, C। E আৰু Bৰ মাজত A বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-075",
+    "q": {
+      "en": "Five people sit in a row facing north. C sits second to the right of A. D sits somewhere between E and B. D sits somewhere between A and C. A sits somewhere between B and E. D sits somewhere between B and E. D sits somewhere between B and A. Who sits between E and D?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। C এ Aৰ সোঁফালে দ্বিতীয় স্থানত বহে। D এ E আৰু Bৰ মাজত ক'ৰবাত বহে। D এ A আৰু Cৰ মাজত ক'ৰবাত বহে। A এ B আৰু Eৰ মাজত ক'ৰবাত বহে। D এ B আৰু Eৰ মাজত ক'ৰবাত বহে। D এ B আৰু Aৰ মাজত ক'ৰবাত বহে। E আৰু Dৰ মাজত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order satisfying all the clues is E, A, D, C, B from left to right. Between E and D sits A.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ E, A, D, C, B। E আৰু Dৰ মাজত A বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-076",
+    "q": {
+      "en": "Five people sit in a row facing north. C sits to the left of E. C and A are not adjacent. B sits immediately to the left of D. E sits to the left of A. B sits to the left of A. E and C are not adjacent. Who sits between C and D?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। C এ Eৰ বাওঁফালে বহে। C আৰু A ওচৰা-ওচৰি নহয়। B এ Dৰ ঠিক বাওঁফালে বহে। E এ Aৰ বাওঁফালে বহে। B এ Aৰ বাওঁফালে বহে। E আৰু C ওচৰা-ওচৰি নহয়। C আৰু Dৰ মাজত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order satisfying all the clues is C, B, D, E, A from left to right. Between C and D sits B.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ C, B, D, E, A। C আৰু Dৰ মাজত B বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-077",
+    "q": {
+      "en": "Five people sit in a row facing north. C and B are not adjacent. E sits to the left of D. A sits somewhere between B and D. C sits somewhere between D and A. A sits somewhere between B and E. E sits somewhere between B and C. Who sits between B and E?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। C আৰু B ওচৰা-ওচৰি নহয়। E এ Dৰ বাওঁফালে বহে। A এ B আৰু Dৰ মাজত ক'ৰবাত বহে। C এ D আৰু Aৰ মাজত ক'ৰবাত বহে। A এ B আৰু Eৰ মাজত ক'ৰবাত বহে। E এ B আৰু Cৰ মাজত ক'ৰবাত বহে। B আৰু Eৰ মাজত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order satisfying all the clues is B, A, E, C, D from left to right. Between B and E sits A.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ B, A, E, C, D। B আৰু Eৰ মাজত A বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-078",
+    "q": {
+      "en": "Five people sit in a row facing north. E sits to the left of C. B sits somewhere between A and E. C sits to the right of E. B sits somewhere between E and C. A sits at position 4th from the left. C does not sit at either end. Who sits between E and C?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। E এ Cৰ বাওঁফালে বহে। B এ A আৰু Eৰ মাজত ক'ৰবাত বহে। C এ Eৰ সোঁফালে বহে। B এ E আৰু Cৰ মাজত ক'ৰবাত বহে। A বাওঁফালৰ পৰা ৪ৰ্থ স্থানত বহে। C কোনো মূৰত বহা নাই। E আৰু Cৰ মাজত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order satisfying all the clues is E, B, C, A, D from left to right. Between E and C sits B.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ E, B, C, A, D। E আৰু Cৰ মাজত B বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-079",
+    "q": {
+      "en": "Five people sit in a row facing north. A sits at position 1st from the left. D sits immediately to the left of C. C sits at position 5th from the left. E sits somewhere between B and C. Who sits between B and D?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। A বাওঁফালৰ পৰা ১ম স্থানত বহে। D এ Cৰ ঠিক বাওঁফালে বহে। C বাওঁফালৰ পৰা ৫ম স্থানত বহে। E এ B আৰু Cৰ মাজত ক'ৰবাত বহে। B আৰু Dৰ মাজত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order satisfying all the clues is A, B, E, D, C from left to right. Between B and D sits E.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ A, B, E, D, C। B আৰু Dৰ মাজত E বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-080",
+    "q": {
+      "en": "Five people sit in a row facing north. A sits immediately to the left of D. B sits immediately to the right of E. A sits to the right of C. D sits at position 5th from the left. B sits somewhere between E and D. A sits immediately to the right of C. Who sits between B and A?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। A এ Dৰ ঠিক বাওঁফালে বহে। B এ Eৰ ঠিক সোঁফালে বহে। A এ Cৰ সোঁফালে বহে। D বাওঁফালৰ পৰা ৫ম স্থানত বহে। B এ E আৰু Dৰ মাজত ক'ৰবাত বহে। A এ Cৰ ঠিক সোঁফালে বহে। B আৰু Aৰ মাজত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order satisfying all the clues is E, B, C, A, D from left to right. Between B and A sits C.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ E, B, C, A, D। B আৰু Aৰ মাজত C বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-081",
+    "q": {
+      "en": "Six people sit in a row facing north. E sits immediately to the right of D. A sits at position 2nd from the left. D sits somewhere between C and F. B and D are not adjacent. F sits somewhere between B and E. E sits somewhere between C and B. F and A are not adjacent. What is A's position from the left?",
+      "as": "ছয়জন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। E এ Dৰ ঠিক সোঁফালে বহে। A বাওঁফালৰ পৰা ২য় স্থানত বহে। D এ C আৰু Fৰ মাজত ক'ৰবাত বহে। B আৰু D ওচৰা-ওচৰি নহয়। F এ B আৰু Eৰ মাজত ক'ৰবাত বহে। E এ C আৰু Bৰ মাজত ক'ৰবাত বহে। F আৰু A ওচৰা-ওচৰি নহয়। বাওঁফালৰ পৰা Aৰ স্থান কি?"
+    },
+    "options": [
+      {
+        "en": "2nd from the left",
+        "as": "বাওঁফালৰ পৰা ২য়"
+      },
+      {
+        "en": "1st from the left",
+        "as": "বাওঁফালৰ পৰা ১ম"
+      },
+      {
+        "en": "3rd from the left",
+        "as": "বাওঁফালৰ পৰা ৩য়"
+      },
+      {
+        "en": "4th from the left",
+        "as": "বাওঁফালৰ পৰা ৪ৰ্থ"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order satisfying all the clues is C, A, D, E, F, B from left to right. So A is at position 2nd from the left.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ C, A, D, E, F, B। সেয়ে বাওঁফালৰ পৰা Aৰ স্থান ২য়।"
+    }
+  },
+  {
+    "id": "seating-arrangement-082",
+    "q": {
+      "en": "Six people sit in a row facing north. A and B are not adjacent. B sits immediately to the left of C. C sits second to the right of F. E sits to the left of B. D sits to the left of A. B sits somewhere between E and D. What is F's position from the left?",
+      "as": "ছয়জন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। A আৰু B ওচৰা-ওচৰি নহয়। B এ Cৰ ঠিক বাওঁফালে বহে। C এ Fৰ সোঁফালে দ্বিতীয় স্থানত বহে। E এ Bৰ বাওঁফালে বহে। D এ Aৰ বাওঁফালে বহে। B এ E আৰু Dৰ মাজত ক'ৰবাত বহে। বাওঁফালৰ পৰা Fৰ স্থান কি?"
+    },
+    "options": [
+      {
+        "en": "1st from the left",
+        "as": "বাওঁফালৰ পৰা ১ম"
+      },
+      {
+        "en": "3rd from the left",
+        "as": "বাওঁফালৰ পৰা ৩য়"
+      },
+      {
+        "en": "2nd from the left",
+        "as": "বাওঁফালৰ পৰা ২য়"
+      },
+      {
+        "en": "4th from the left",
+        "as": "বাওঁফালৰ পৰা ৪ৰ্থ"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order satisfying all the clues is E, F, B, C, D, A from left to right. So F is at position 2nd from the left.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ E, F, B, C, D, A। সেয়ে বাওঁফালৰ পৰা Fৰ স্থান ২য়।"
+    }
+  },
+  {
+    "id": "seating-arrangement-083",
+    "q": {
+      "en": "Six people sit in a row facing north. A sits somewhere between E and C. E and D are not adjacent. A sits somewhere between D and C. F sits second to the left of D. B sits somewhere between E and A. A and B are not adjacent. B sits to the right of A. What is C's position from the left?",
+      "as": "ছয়জন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। A এ E আৰু Cৰ মাজত ক'ৰবাত বহে। E আৰু D ওচৰা-ওচৰি নহয়। A এ D আৰু Cৰ মাজত ক'ৰবাত বহে। F এ Dৰ বাওঁফালে দ্বিতীয় স্থানত বহে। B এ E আৰু Aৰ মাজত ক'ৰবাত বহে। A আৰু B ওচৰা-ওচৰি নহয়। B এ Aৰ সোঁফালে বহে। বাওঁফালৰ পৰা Cৰ স্থান কি?"
+    },
+    "options": [
+      {
+        "en": "2nd from the left",
+        "as": "বাওঁফালৰ পৰা ২য়"
+      },
+      {
+        "en": "3rd from the left",
+        "as": "বাওঁফালৰ পৰা ৩য়"
+      },
+      {
+        "en": "4th from the left",
+        "as": "বাওঁফালৰ পৰা ৪ৰ্থ"
+      },
+      {
+        "en": "1st from the left",
+        "as": "বাওঁফালৰ পৰা ১ম"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order satisfying all the clues is C, F, A, D, B, E from left to right. So C is at position 1st from the left.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ C, F, A, D, B, E। সেয়ে বাওঁফালৰ পৰা Cৰ স্থান ১ম।"
+    }
+  },
+  {
+    "id": "seating-arrangement-084",
+    "q": {
+      "en": "Six people sit in a row facing north. D sits second to the right of B. F sits somewhere between A and D. C sits at position 4th from the left. B sits somewhere between E and A. What is E's position from the left?",
+      "as": "ছয়জন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। D এ Bৰ সোঁফালে দ্বিতীয় স্থানত বহে। F এ A আৰু Dৰ মাজত ক'ৰবাত বহে। C বাওঁফালৰ পৰা ৪ৰ্থ স্থানত বহে। B এ E আৰু Aৰ মাজত ক'ৰবাত বহে। বাওঁফালৰ পৰা Eৰ স্থান কি?"
+    },
+    "options": [
+      {
+        "en": "1st from the left",
+        "as": "বাওঁফালৰ পৰা ১ম"
+      },
+      {
+        "en": "2nd from the left",
+        "as": "বাওঁফালৰ পৰা ২য়"
+      },
+      {
+        "en": "3rd from the left",
+        "as": "বাওঁফালৰ পৰা ৩য়"
+      },
+      {
+        "en": "6th from the left",
+        "as": "বাওঁফালৰ পৰা ৬ষ্ঠ"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order satisfying all the clues is A, F, B, C, D, E from left to right. So E is at position 6th from the left.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ A, F, B, C, D, E। সেয়ে বাওঁফালৰ পৰা Eৰ স্থান ৬ষ্ঠ।"
+    }
+  },
+  {
+    "id": "seating-arrangement-085",
+    "q": {
+      "en": "Six people sit in a row facing north. B sits to the left of D. F sits immediately to the right of C. E sits somewhere between B and C. E sits second to the left of F. F and D are not adjacent. F sits somewhere between A and C. D sits immediately to the right of A. What is D's position from the left?",
+      "as": "ছয়জন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। B এ Dৰ বাওঁফালে বহে। F এ Cৰ ঠিক সোঁফালে বহে। E এ B আৰু Cৰ মাজত ক'ৰবাত বহে। E এ Fৰ বাওঁফালে দ্বিতীয় স্থানত বহে। F আৰু D ওচৰা-ওচৰি নহয়। F এ A আৰু Cৰ মাজত ক'ৰবাত বহে। D এ Aৰ ঠিক সোঁফালে বহে। বাওঁফালৰ পৰা Dৰ স্থান কি?"
+    },
+    "options": [
+      {
+        "en": "1st from the left",
+        "as": "বাওঁফালৰ পৰা ১ম"
+      },
+      {
+        "en": "2nd from the left",
+        "as": "বাওঁফালৰ পৰা ২য়"
+      },
+      {
+        "en": "6th from the left",
+        "as": "বাওঁফালৰ পৰা ৬ষ্ঠ"
+      },
+      {
+        "en": "3rd from the left",
+        "as": "বাওঁফালৰ পৰা ৩য়"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order satisfying all the clues is B, E, C, F, A, D from left to right. So D is at position 6th from the left.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ B, E, C, F, A, D। সেয়ে বাওঁফালৰ পৰা Dৰ স্থান ৬ষ্ঠ।"
+    }
+  },
+  {
+    "id": "seating-arrangement-086",
+    "q": {
+      "en": "Six people sit in a row facing north. C sits somewhere between A and F. C sits somewhere between D and F. E sits second to the right of A. D sits to the left of E. E sits somewhere between C and A. A sits to the right of D. What is C's position from the left?",
+      "as": "ছয়জন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। C এ A আৰু Fৰ মাজত ক'ৰবাত বহে। C এ D আৰু Fৰ মাজত ক'ৰবাত বহে। E এ Aৰ সোঁফালে দ্বিতীয় স্থানত বহে। D এ Eৰ বাওঁফালে বহে। E এ C আৰু Aৰ মাজত ক'ৰবাত বহে। A এ Dৰ সোঁফালে বহে। বাওঁফালৰ পৰা Cৰ স্থান কি?"
+    },
+    "options": [
+      {
+        "en": "5th from the left",
+        "as": "বাওঁফালৰ পৰা ৫ম"
+      },
+      {
+        "en": "1st from the left",
+        "as": "বাওঁফালৰ পৰা ১ম"
+      },
+      {
+        "en": "2nd from the left",
+        "as": "বাওঁফালৰ পৰা ২য়"
+      },
+      {
+        "en": "3rd from the left",
+        "as": "বাওঁফালৰ পৰা ৩য়"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order satisfying all the clues is D, A, B, E, C, F from left to right. So C is at position 5th from the left.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ D, A, B, E, C, F। সেয়ে বাওঁফালৰ পৰা Cৰ স্থান ৫ম।"
+    }
+  },
+  {
+    "id": "seating-arrangement-087",
+    "q": {
+      "en": "Six people sit in a row facing north. B sits second to the left of C. B sits somewhere between D and E. A sits immediately to the left of E. D sits to the left of A. What is C's position from the left?",
+      "as": "ছয়জন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। B এ Cৰ বাওঁফালে দ্বিতীয় স্থানত বহে। B এ D আৰু Eৰ মাজত ক'ৰবাত বহে। A এ Eৰ ঠিক বাওঁফালে বহে। D এ Aৰ বাওঁফালে বহে। বাওঁফালৰ পৰা Cৰ স্থান কি?"
+    },
+    "options": [
+      {
+        "en": "1st from the left",
+        "as": "বাওঁফালৰ পৰা ১ম"
+      },
+      {
+        "en": "2nd from the left",
+        "as": "বাওঁফালৰ পৰা ২য়"
+      },
+      {
+        "en": "3rd from the left",
+        "as": "বাওঁফালৰ পৰা ৩য়"
+      },
+      {
+        "en": "4th from the left",
+        "as": "বাওঁফালৰ পৰা ৪ৰ্থ"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order satisfying all the clues is D, B, F, C, A, E from left to right. So C is at position 4th from the left.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ D, B, F, C, A, E। সেয়ে বাওঁফালৰ পৰা Cৰ স্থান ৪ৰ্থ।"
+    }
+  },
+  {
+    "id": "seating-arrangement-088",
+    "q": {
+      "en": "Six people sit in a row facing north. A sits second to the left of E. B sits somewhere between A and C. F sits somewhere between D and C. C sits immediately to the right of E. B does not sit at either end. C sits to the left of F. What is A's position from the left?",
+      "as": "ছয়জন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। A এ Eৰ বাওঁফালে দ্বিতীয় স্থানত বহে। B এ A আৰু Cৰ মাজত ক'ৰবাত বহে। F এ D আৰু Cৰ মাজত ক'ৰবাত বহে। C এ Eৰ ঠিক সোঁফালে বহে। B কোনো মূৰত বহা নাই। C এ Fৰ বাওঁফালে বহে। বাওঁফালৰ পৰা Aৰ স্থান কি?"
+    },
+    "options": [
+      {
+        "en": "2nd from the left",
+        "as": "বাওঁফালৰ পৰা ২য়"
+      },
+      {
+        "en": "1st from the left",
+        "as": "বাওঁফালৰ পৰা ১ম"
+      },
+      {
+        "en": "3rd from the left",
+        "as": "বাওঁফালৰ পৰা ৩য়"
+      },
+      {
+        "en": "4th from the left",
+        "as": "বাওঁফালৰ পৰা ৪ৰ্থ"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order satisfying all the clues is A, B, E, C, F, D from left to right. So A is at position 1st from the left.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ A, B, E, C, F, D। সেয়ে বাওঁফালৰ পৰা Aৰ স্থান ১ম।"
+    }
+  },
+  {
+    "id": "seating-arrangement-089",
+    "q": {
+      "en": "Six people sit in a row facing north. F sits somewhere between A and E. E sits somewhere between A and B. D sits second to the left of C. E sits to the right of B. A sits at the extreme right. E sits somewhere between B and C. E sits to the right of D. What is D's position from the left?",
+      "as": "ছয়জন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। F এ A আৰু Eৰ মাজত ক'ৰবাত বহে। E এ A আৰু Bৰ মাজত ক'ৰবাত বহে। D এ Cৰ বাওঁফালে দ্বিতীয় স্থানত বহে। E এ Bৰ সোঁফালে বহে। A একেবাৰে সোঁফালে বহে। E এ B আৰু Cৰ মাজত ক'ৰবাত বহে। E এ Dৰ সোঁফালে বহে। বাওঁফালৰ পৰা Dৰ স্থান কি?"
+    },
+    "options": [
+      {
+        "en": "1st from the left",
+        "as": "বাওঁফালৰ পৰা ১ম"
+      },
+      {
+        "en": "3rd from the left",
+        "as": "বাওঁফালৰ পৰা ৩য়"
+      },
+      {
+        "en": "4th from the left",
+        "as": "বাওঁফালৰ পৰা ৪ৰ্থ"
+      },
+      {
+        "en": "2nd from the left",
+        "as": "বাওঁফালৰ পৰা ২য়"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order satisfying all the clues is B, D, E, C, F, A from left to right. So D is at position 2nd from the left.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ B, D, E, C, F, A। সেয়ে বাওঁফালৰ পৰা Dৰ স্থান ২য়।"
+    }
+  },
+  {
+    "id": "seating-arrangement-090",
+    "q": {
+      "en": "Six people sit in a row facing north. C and E are not adjacent. C sits somewhere between D and F. E sits immediately to the right of B. D sits to the left of F. B sits immediately to the right of F. F sits somewhere between B and C. D sits immediately to the right of A. What is A's position from the left?",
+      "as": "ছয়জন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। C আৰু E ওচৰা-ওচৰি নহয়। C এ D আৰু Fৰ মাজত ক'ৰবাত বহে। E এ Bৰ ঠিক সোঁফালে বহে। D এ Fৰ বাওঁফালে বহে। B এ Fৰ ঠিক সোঁফালে বহে। F এ B আৰু Cৰ মাজত ক'ৰবাত বহে। D এ Aৰ ঠিক সোঁফালে বহে। বাওঁফালৰ পৰা Aৰ স্থান কি?"
+    },
+    "options": [
+      {
+        "en": "1st from the left",
+        "as": "বাওঁফালৰ পৰা ১ম"
+      },
+      {
+        "en": "2nd from the left",
+        "as": "বাওঁফালৰ পৰা ২য়"
+      },
+      {
+        "en": "3rd from the left",
+        "as": "বাওঁফালৰ পৰা ৩য়"
+      },
+      {
+        "en": "4th from the left",
+        "as": "বাওঁফালৰ পৰা ৪ৰ্থ"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order satisfying all the clues is A, D, C, F, B, E from left to right. So A is at position 1st from the left.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ A, D, C, F, B, E। সেয়ে বাওঁফালৰ পৰা Aৰ স্থান ১ম।"
+    }
+  },
+  {
+    "id": "seating-arrangement-091",
+    "q": {
+      "en": "Five people sit in a row facing north. C sits second to the right of A. C does not sit at either end. C sits somewhere between A and B. C sits to the left of B. B sits second to the right of C. B and A are not adjacent. D sits second to the right of E. Which pair sits at the two ends?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। C এ Aৰ সোঁফালে দ্বিতীয় স্থানত বহে। C কোনো মূৰত বহা নাই। C এ A আৰু Bৰ মাজত ক'ৰবাত বহে। C এ Bৰ বাওঁফালে বহে। B এ Cৰ সোঁফালে দ্বিতীয় স্থানত বহে। B আৰু A ওচৰা-ওচৰি নহয়। D এ Eৰ সোঁফালে দ্বিতীয় স্থানত বহে। দুয়ো মূৰত কোন দুজন বহে?"
+    },
+    "options": [
+      {
+        "en": "A and B",
+        "as": "A আৰু B"
+      },
+      {
+        "en": "A and C",
+        "as": "A আৰু C"
+      },
+      {
+        "en": "A and D",
+        "as": "A আৰু D"
+      },
+      {
+        "en": "A and E",
+        "as": "A আৰু E"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order satisfying all the clues is A, E, C, D, B from left to right. The two ends are A and B.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ A, E, C, D, B। দুয়ো মূৰত A আৰু B বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-092",
+    "q": {
+      "en": "Five people sit in a row facing north. A sits second to the left of B. E sits to the left of B. E sits at position 3rd from the left. C sits to the right of B. Which pair sits at the two ends?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। A এ Bৰ বাওঁফালে দ্বিতীয় স্থানত বহে। E এ Bৰ বাওঁফালে বহে। E বাওঁফালৰ পৰা ৩য় স্থানত বহে। C এ Bৰ সোঁফালে বহে। দুয়ো মূৰত কোন দুজন বহে?"
+    },
+    "options": [
+      {
+        "en": "A and B",
+        "as": "A আৰু B"
+      },
+      {
+        "en": "A and C",
+        "as": "A আৰু C"
+      },
+      {
+        "en": "D and C",
+        "as": "D আৰু C"
+      },
+      {
+        "en": "A and D",
+        "as": "A আৰু D"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order satisfying all the clues is D, A, E, B, C from left to right. The two ends are D and C.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ D, A, E, B, C। দুয়ো মূৰত D আৰু C বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-093",
+    "q": {
+      "en": "Five people sit in a row facing north. A sits second to the left of C. B sits to the right of E. D and C are not adjacent. B does not sit at either end. A sits second to the right of D. Which pair sits at the two ends?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। A এ Cৰ বাওঁফালে দ্বিতীয় স্থানত বহে। B এ Eৰ সোঁফালে বহে। D আৰু C ওচৰা-ওচৰি নহয়। B কোনো মূৰত বহা নাই। A এ Dৰ সোঁফালে দ্বিতীয় স্থানত বহে। দুয়ো মূৰত কোন দুজন বহে?"
+    },
+    "options": [
+      {
+        "en": "D and C",
+        "as": "D আৰু C"
+      },
+      {
+        "en": "A and B",
+        "as": "A আৰু B"
+      },
+      {
+        "en": "A and C",
+        "as": "A আৰু C"
+      },
+      {
+        "en": "A and D",
+        "as": "A আৰু D"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order satisfying all the clues is D, E, A, B, C from left to right. The two ends are D and C.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ D, E, A, B, C। দুয়ো মূৰত D আৰু C বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-094",
+    "q": {
+      "en": "Five people sit in a row facing north. C sits somewhere between B and A. A sits at the extreme right. C sits somewhere between A and B. E and A are not adjacent. B sits somewhere between C and E. D sits second to the left of B. Which pair sits at the two ends?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। C এ B আৰু Aৰ মাজত ক'ৰবাত বহে। A একেবাৰে সোঁফালে বহে। C এ A আৰু Bৰ মাজত ক'ৰবাত বহে। E আৰু A ওচৰা-ওচৰি নহয়। B এ C আৰু Eৰ মাজত ক'ৰবাত বহে। D এ Bৰ বাওঁফালে দ্বিতীয় স্থানত বহে। দুয়ো মূৰত কোন দুজন বহে?"
+    },
+    "options": [
+      {
+        "en": "A and B",
+        "as": "A আৰু B"
+      },
+      {
+        "en": "A and C",
+        "as": "A আৰু C"
+      },
+      {
+        "en": "D and A",
+        "as": "D আৰু A"
+      },
+      {
+        "en": "A and E",
+        "as": "A আৰু E"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order satisfying all the clues is D, E, B, C, A from left to right. The two ends are D and A.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ D, E, B, C, A। দুয়ো মূৰত D আৰু A বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-095",
+    "q": {
+      "en": "Five people sit in a row facing north. B sits somewhere between A and D. A sits somewhere between C and E. D sits to the left of B. E sits at position 5th from the left. D and E are not adjacent. D sits at the extreme left. B sits at position 3rd from the left. Which pair sits at the two ends?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। B এ A আৰু Dৰ মাজত ক'ৰবাত বহে। A এ C আৰু Eৰ মাজত ক'ৰবাত বহে। D এ Bৰ বাওঁফালে বহে। E বাওঁফালৰ পৰা ৫ম স্থানত বহে। D আৰু E ওচৰা-ওচৰি নহয়। D একেবাৰে বাওঁফালে বহে। B বাওঁফালৰ পৰা ৩য় স্থানত বহে। দুয়ো মূৰত কোন দুজন বহে?"
+    },
+    "options": [
+      {
+        "en": "A and B",
+        "as": "A আৰু B"
+      },
+      {
+        "en": "D and E",
+        "as": "D আৰু E"
+      },
+      {
+        "en": "A and C",
+        "as": "A আৰু C"
+      },
+      {
+        "en": "A and D",
+        "as": "A আৰু D"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order satisfying all the clues is D, C, B, A, E from left to right. The two ends are D and E.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ D, C, B, A, E। দুয়ো মূৰত D আৰু E বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-096",
+    "q": {
+      "en": "Five people sit in a row facing north. E sits second to the left of C. D does not sit at either end. E sits somewhere between A and D. D sits immediately to the right of E. E sits somewhere between A and C. B sits immediately to the left of E. Which pair sits at the two ends?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। E এ Cৰ বাওঁফালে দ্বিতীয় স্থানত বহে। D কোনো মূৰত বহা নাই। E এ A আৰু Dৰ মাজত ক'ৰবাত বহে। D এ Eৰ ঠিক সোঁফালে বহে। E এ A আৰু Cৰ মাজত ক'ৰবাত বহে। B এ Eৰ ঠিক বাওঁফালে বহে। দুয়ো মূৰত কোন দুজন বহে?"
+    },
+    "options": [
+      {
+        "en": "A and C",
+        "as": "A আৰু C"
+      },
+      {
+        "en": "A and B",
+        "as": "A আৰু B"
+      },
+      {
+        "en": "A and D",
+        "as": "A আৰু D"
+      },
+      {
+        "en": "A and E",
+        "as": "A আৰু E"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order satisfying all the clues is A, B, E, D, C from left to right. The two ends are A and C.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ A, B, E, D, C। দুয়ো মূৰত A আৰু C বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-097",
+    "q": {
+      "en": "Five people sit in a row facing north. A and D are not adjacent. B sits second to the right of A. C and D are not adjacent. B sits somewhere between A and D. A sits to the left of C. B and D are not adjacent. Which pair sits at the two ends?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। A আৰু D ওচৰা-ওচৰি নহয়। B এ Aৰ সোঁফালে দ্বিতীয় স্থানত বহে। C আৰু D ওচৰা-ওচৰি নহয়। B এ A আৰু Dৰ মাজত ক'ৰবাত বহে। A এ Cৰ বাওঁফালে বহে। B আৰু D ওচৰা-ওচৰি নহয়। দুয়ো মূৰত কোন দুজন বহে?"
+    },
+    "options": [
+      {
+        "en": "A and B",
+        "as": "A আৰু B"
+      },
+      {
+        "en": "A and C",
+        "as": "A আৰু C"
+      },
+      {
+        "en": "A and E",
+        "as": "A আৰু E"
+      },
+      {
+        "en": "A and D",
+        "as": "A আৰু D"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order satisfying all the clues is A, C, B, E, D from left to right. The two ends are A and D.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ A, C, B, E, D। দুয়ো মূৰত A আৰু D বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-098",
+    "q": {
+      "en": "Five people sit in a row facing north. A sits to the left of C. D sits second to the left of E. D sits somewhere between B and A. D sits at position 2nd from the left. B sits immediately to the right of D. Which pair sits at the two ends?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। A এ Cৰ বাওঁফালে বহে। D এ Eৰ বাওঁফালে দ্বিতীয় স্থানত বহে। D এ B আৰু Aৰ মাজত ক'ৰবাত বহে। D বাওঁফালৰ পৰা ২য় স্থানত বহে। B এ Dৰ ঠিক সোঁফালে বহে। দুয়ো মূৰত কোন দুজন বহে?"
+    },
+    "options": [
+      {
+        "en": "A and B",
+        "as": "A আৰু B"
+      },
+      {
+        "en": "A and C",
+        "as": "A আৰু C"
+      },
+      {
+        "en": "A and D",
+        "as": "A আৰু D"
+      },
+      {
+        "en": "A and E",
+        "as": "A আৰু E"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order satisfying all the clues is A, D, B, E, C from left to right. The two ends are A and C.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ A, D, B, E, C। দুয়ো মূৰত A আৰু C বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-099",
+    "q": {
+      "en": "Five people sit in a row facing north. B does not sit at either end. A sits somewhere between D and B. B sits immediately to the right of E. A sits immediately to the left of D. E sits at position 2nd from the left. Which pair sits at the two ends?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। B কোনো মূৰত বহা নাই। A এ D আৰু Bৰ মাজত ক'ৰবাত বহে। B এ Eৰ ঠিক সোঁফালে বহে। A এ Dৰ ঠিক বাওঁফালে বহে। E বাওঁফালৰ পৰা ২য় স্থানত বহে। দুয়ো মূৰত কোন দুজন বহে?"
+    },
+    "options": [
+      {
+        "en": "A and B",
+        "as": "A আৰু B"
+      },
+      {
+        "en": "C and D",
+        "as": "C আৰু D"
+      },
+      {
+        "en": "A and C",
+        "as": "A আৰু C"
+      },
+      {
+        "en": "A and D",
+        "as": "A আৰু D"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order satisfying all the clues is C, E, B, A, D from left to right. The two ends are C and D.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ C, E, B, A, D। দুয়ো মূৰত C আৰু D বহে।"
+    }
+  },
+  {
+    "id": "seating-arrangement-100",
+    "q": {
+      "en": "Five people sit in a row facing north. C sits to the left of A. C sits somewhere between E and D. D sits immediately to the left of C. A sits immediately to the right of E. B sits to the right of D. A and B are not adjacent. Which pair sits at the two ends?",
+      "as": "পাঁচজন লোকে উত্তৰমুখী হৈ এশাৰীত বহে। C এ Aৰ বাওঁফালে বহে। C এ E আৰু Dৰ মাজত ক'ৰবাত বহে। D এ Cৰ ঠিক বাওঁফালে বহে। A এ Eৰ ঠিক সোঁফালে বহে। B এ Dৰ সোঁফালে বহে। A আৰু B ওচৰা-ওচৰি নহয়। দুয়ো মূৰত কোন দুজন বহে?"
+    },
+    "options": [
+      {
+        "en": "A and B",
+        "as": "A আৰু B"
+      },
+      {
+        "en": "D and A",
+        "as": "D আৰু A"
+      },
+      {
+        "en": "A and C",
+        "as": "A আৰু C"
+      },
+      {
+        "en": "A and E",
+        "as": "A আৰু E"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order satisfying all the clues is D, C, B, E, A from left to right. The two ends are D and A.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ D, C, B, E, A। দুয়ো মূৰত D আৰু A বহে।"
     }
   }
 ]

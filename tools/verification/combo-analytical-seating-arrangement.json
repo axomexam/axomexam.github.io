@@ -1,0 +1,4763 @@
+{
+ "leaf": "seating-arrangement",
+ "target": 100,
+ "items": [
+  {
+   "id": "seating-arrangement-001",
+   "kind": "seat",
+   "args": {
+    "type": 1,
+    "n": 5,
+    "clues": [
+     [
+      "between",
+      "B",
+      "E",
+      "A"
+     ],
+     [
+      "between",
+      "C",
+      "B",
+      "A"
+     ],
+     [
+      "rightOf",
+      "C",
+      "E"
+     ],
+     [
+      "position",
+      "A",
+      5
+     ],
+     [
+      "immR",
+      "C",
+      "B"
+     ],
+     [
+      "between",
+      "C",
+      "B",
+      "D"
+     ]
+    ],
+    "perm": [
+     "E",
+     "B",
+     "C",
+     "D",
+     "A"
+    ]
+   },
+   "answer": "C"
+  },
+  {
+   "id": "seating-arrangement-002",
+   "kind": "seat",
+   "args": {
+    "type": 1,
+    "n": 5,
+    "clues": [
+     [
+      "notEnd",
+      "A"
+     ],
+     [
+      "position",
+      "A",
+      3
+     ],
+     [
+      "between",
+      "A",
+      "D",
+      "E"
+     ],
+     [
+      "secL",
+      "A",
+      "C"
+     ],
+     [
+      "notAdj",
+      "A",
+      "E"
+     ]
+    ],
+    "perm": [
+     "E",
+     "B",
+     "A",
+     "D",
+     "C"
+    ]
+   },
+   "answer": "A"
+  },
+  {
+   "id": "seating-arrangement-003",
+   "kind": "seat",
+   "args": {
+    "type": 1,
+    "n": 5,
+    "clues": [
+     [
+      "between",
+      "D",
+      "C",
+      "B"
+     ],
+     [
+      "notAdj",
+      "A",
+      "E"
+     ],
+     [
+      "immR",
+      "C",
+      "A"
+     ],
+     [
+      "immR",
+      "E",
+      "D"
+     ]
+    ],
+    "perm": [
+     "A",
+     "C",
+     "D",
+     "E",
+     "B"
+    ]
+   },
+   "answer": "D"
+  },
+  {
+   "id": "seating-arrangement-004",
+   "kind": "seat",
+   "args": {
+    "type": 1,
+    "n": 5,
+    "clues": [
+     [
+      "between",
+      "B",
+      "E",
+      "A"
+     ],
+     [
+      "leftOf",
+      "C",
+      "A"
+     ],
+     [
+      "notAdj",
+      "B",
+      "D"
+     ],
+     [
+      "between",
+      "A",
+      "D",
+      "C"
+     ],
+     [
+      "notAdj",
+      "C",
+      "D"
+     ],
+     [
+      "immL",
+      "A",
+      "B"
+     ]
+    ],
+    "perm": [
+     "C",
+     "A",
+     "B",
+     "E",
+     "D"
+    ]
+   },
+   "answer": "B"
+  },
+  {
+   "id": "seating-arrangement-005",
+   "kind": "seat",
+   "args": {
+    "type": 1,
+    "n": 5,
+    "clues": [
+     [
+      "secR",
+      "C",
+      "A"
+     ],
+     [
+      "position",
+      "B",
+      2
+     ],
+     [
+      "between",
+      "E",
+      "C",
+      "B"
+     ]
+    ],
+    "perm": [
+     "D",
+     "B",
+     "A",
+     "E",
+     "C"
+    ]
+   },
+   "answer": "A"
+  },
+  {
+   "id": "seating-arrangement-006",
+   "kind": "seat",
+   "args": {
+    "type": 1,
+    "n": 5,
+    "clues": [
+     [
+      "leftOf",
+      "C",
+      "D"
+     ],
+     [
+      "leftOf",
+      "E",
+      "C"
+     ],
+     [
+      "secR",
+      "A",
+      "B"
+     ],
+     [
+      "rightOf",
+      "D",
+      "B"
+     ],
+     [
+      "position",
+      "D",
+      5
+     ],
+     [
+      "notAdj",
+      "B",
+      "C"
+     ]
+    ],
+    "perm": [
+     "B",
+     "E",
+     "A",
+     "C",
+     "D"
+    ]
+   },
+   "answer": "A"
+  },
+  {
+   "id": "seating-arrangement-007",
+   "kind": "seat",
+   "args": {
+    "type": 1,
+    "n": 5,
+    "clues": [
+     [
+      "notAdj",
+      "A",
+      "C"
+     ],
+     [
+      "rightOf",
+      "E",
+      "D"
+     ],
+     [
+      "immL",
+      "A",
+      "D"
+     ],
+     [
+      "position",
+      "C",
+      1
+     ]
+    ],
+    "perm": [
+     "C",
+     "B",
+     "A",
+     "D",
+     "E"
+    ]
+   },
+   "answer": "A"
+  },
+  {
+   "id": "seating-arrangement-008",
+   "kind": "seat",
+   "args": {
+    "type": 1,
+    "n": 5,
+    "clues": [
+     [
+      "secR",
+      "C",
+      "E"
+     ],
+     [
+      "endL",
+      "A"
+     ],
+     [
+      "endR",
+      "C"
+     ],
+     [
+      "notAdj",
+      "C",
+      "A"
+     ],
+     [
+      "rightOf",
+      "B",
+      "D"
+     ]
+    ],
+    "perm": [
+     "A",
+     "D",
+     "E",
+     "B",
+     "C"
+    ]
+   },
+   "answer": "E"
+  },
+  {
+   "id": "seating-arrangement-009",
+   "kind": "seat",
+   "args": {
+    "type": 1,
+    "n": 5,
+    "clues": [
+     [
+      "endL",
+      "B"
+     ],
+     [
+      "leftOf",
+      "A",
+      "D"
+     ],
+     [
+      "between",
+      "E",
+      "B",
+      "A"
+     ],
+     [
+      "rightOf",
+      "C",
+      "B"
+     ],
+     [
+      "between",
+      "A",
+      "D",
+      "E"
+     ],
+     [
+      "notAdj",
+      "B",
+      "E"
+     ]
+    ],
+    "perm": [
+     "B",
+     "C",
+     "E",
+     "A",
+     "D"
+    ]
+   },
+   "answer": "E"
+  },
+  {
+   "id": "seating-arrangement-010",
+   "kind": "seat",
+   "args": {
+    "type": 1,
+    "n": 5,
+    "clues": [
+     [
+      "rightOf",
+      "A",
+      "B"
+     ],
+     [
+      "immR",
+      "E",
+      "C"
+     ],
+     [
+      "leftOf",
+      "B",
+      "A"
+     ],
+     [
+      "endR",
+      "A"
+     ],
+     [
+      "between",
+      "D",
+      "E",
+      "A"
+     ],
+     [
+      "immR",
+      "B",
+      "D"
+     ]
+    ],
+    "perm": [
+     "C",
+     "E",
+     "D",
+     "B",
+     "A"
+    ]
+   },
+   "answer": "D"
+  },
+  {
+   "id": "seating-arrangement-011",
+   "kind": "seat",
+   "args": {
+    "type": 2,
+    "n": 5,
+    "clues": [
+     [
+      "rightOf",
+      "B",
+      "A"
+     ],
+     [
+      "leftOf",
+      "E",
+      "B"
+     ],
+     [
+      "position",
+      "A",
+      4
+     ],
+     [
+      "immL",
+      "D",
+      "A"
+     ],
+     [
+      "endR",
+      "B"
+     ],
+     [
+      "immL",
+      "E",
+      "C"
+     ]
+    ],
+    "perm": [
+     "E",
+     "C",
+     "D",
+     "A",
+     "B"
+    ]
+   },
+   "answer": "E"
+  },
+  {
+   "id": "seating-arrangement-012",
+   "kind": "seat",
+   "args": {
+    "type": 2,
+    "n": 5,
+    "clues": [
+     [
+      "rightOf",
+      "B",
+      "A"
+     ],
+     [
+      "secR",
+      "C",
+      "B"
+     ],
+     [
+      "position",
+      "E",
+      2
+     ]
+    ],
+    "perm": [
+     "A",
+     "E",
+     "B",
+     "D",
+     "C"
+    ]
+   },
+   "answer": "A"
+  },
+  {
+   "id": "seating-arrangement-013",
+   "kind": "seat",
+   "args": {
+    "type": 2,
+    "n": 5,
+    "clues": [
+     [
+      "between",
+      "B",
+      "D",
+      "E"
+     ],
+     [
+      "notAdj",
+      "C",
+      "E"
+     ],
+     [
+      "immL",
+      "D",
+      "C"
+     ],
+     [
+      "immR",
+      "B",
+      "A"
+     ],
+     [
+      "rightOf",
+      "E",
+      "C"
+     ]
+    ],
+    "perm": [
+     "D",
+     "C",
+     "A",
+     "B",
+     "E"
+    ]
+   },
+   "answer": "D"
+  },
+  {
+   "id": "seating-arrangement-014",
+   "kind": "seat",
+   "args": {
+    "type": 2,
+    "n": 5,
+    "clues": [
+     [
+      "secL",
+      "D",
+      "E"
+     ],
+     [
+      "rightOf",
+      "B",
+      "D"
+     ],
+     [
+      "leftOf",
+      "E",
+      "B"
+     ],
+     [
+      "secR",
+      "C",
+      "E"
+     ]
+    ],
+    "perm": [
+     "D",
+     "A",
+     "E",
+     "B",
+     "C"
+    ]
+   },
+   "answer": "D"
+  },
+  {
+   "id": "seating-arrangement-015",
+   "kind": "seat",
+   "args": {
+    "type": 2,
+    "n": 5,
+    "clues": [
+     [
+      "notAdj",
+      "D",
+      "A"
+     ],
+     [
+      "leftOf",
+      "D",
+      "A"
+     ],
+     [
+      "immL",
+      "E",
+      "A"
+     ],
+     [
+      "notAdj",
+      "E",
+      "C"
+     ],
+     [
+      "between",
+      "A",
+      "C",
+      "E"
+     ],
+     [
+      "secR",
+      "C",
+      "A"
+     ]
+    ],
+    "perm": [
+     "D",
+     "E",
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   "answer": "D"
+  },
+  {
+   "id": "seating-arrangement-016",
+   "kind": "seat",
+   "args": {
+    "type": 2,
+    "n": 5,
+    "clues": [
+     [
+      "rightOf",
+      "D",
+      "E"
+     ],
+     [
+      "notEnd",
+      "A"
+     ],
+     [
+      "between",
+      "A",
+      "C",
+      "D"
+     ],
+     [
+      "immR",
+      "E",
+      "B"
+     ],
+     [
+      "notAdj",
+      "D",
+      "B"
+     ],
+     [
+      "immR",
+      "A",
+      "C"
+     ],
+     [
+      "rightOf",
+      "A",
+      "E"
+     ]
+    ],
+    "perm": [
+     "B",
+     "E",
+     "C",
+     "A",
+     "D"
+    ]
+   },
+   "answer": "B"
+  },
+  {
+   "id": "seating-arrangement-017",
+   "kind": "seat",
+   "args": {
+    "type": 2,
+    "n": 5,
+    "clues": [
+     [
+      "leftOf",
+      "C",
+      "B"
+     ],
+     [
+      "immL",
+      "C",
+      "D"
+     ],
+     [
+      "immL",
+      "A",
+      "E"
+     ],
+     [
+      "immL",
+      "D",
+      "B"
+     ],
+     [
+      "immR",
+      "C",
+      "E"
+     ]
+    ],
+    "perm": [
+     "A",
+     "E",
+     "C",
+     "D",
+     "B"
+    ]
+   },
+   "answer": "A"
+  },
+  {
+   "id": "seating-arrangement-018",
+   "kind": "seat",
+   "args": {
+    "type": 2,
+    "n": 5,
+    "clues": [
+     [
+      "secL",
+      "A",
+      "C"
+     ],
+     [
+      "between",
+      "B",
+      "E",
+      "D"
+     ],
+     [
+      "rightOf",
+      "B",
+      "A"
+     ],
+     [
+      "endR",
+      "D"
+     ],
+     [
+      "notAdj",
+      "E",
+      "C"
+     ]
+    ],
+    "perm": [
+     "E",
+     "A",
+     "B",
+     "C",
+     "D"
+    ]
+   },
+   "answer": "E"
+  },
+  {
+   "id": "seating-arrangement-019",
+   "kind": "seat",
+   "args": {
+    "type": 2,
+    "n": 5,
+    "clues": [
+     [
+      "secL",
+      "D",
+      "B"
+     ],
+     [
+      "between",
+      "C",
+      "A",
+      "B"
+     ],
+     [
+      "leftOf",
+      "E",
+      "B"
+     ],
+     [
+      "between",
+      "B",
+      "D",
+      "C"
+     ]
+    ],
+    "perm": [
+     "D",
+     "E",
+     "B",
+     "C",
+     "A"
+    ]
+   },
+   "answer": "D"
+  },
+  {
+   "id": "seating-arrangement-020",
+   "kind": "seat",
+   "args": {
+    "type": 2,
+    "n": 5,
+    "clues": [
+     [
+      "leftOf",
+      "A",
+      "D"
+     ],
+     [
+      "endR",
+      "C"
+     ],
+     [
+      "between",
+      "D",
+      "A",
+      "C"
+     ],
+     [
+      "rightOf",
+      "C",
+      "A"
+     ],
+     [
+      "secR",
+      "D",
+      "A"
+     ],
+     [
+      "between",
+      "D",
+      "A",
+      "B"
+     ]
+    ],
+    "perm": [
+     "A",
+     "E",
+     "D",
+     "B",
+     "C"
+    ]
+   },
+   "answer": "A"
+  },
+  {
+   "id": "seating-arrangement-021",
+   "kind": "seat",
+   "args": {
+    "type": 3,
+    "n": 5,
+    "clues": [
+     [
+      "between",
+      "E",
+      "C",
+      "D"
+     ],
+     [
+      "secL",
+      "A",
+      "C"
+     ],
+     [
+      "leftOf",
+      "D",
+      "B"
+     ],
+     [
+      "notAdj",
+      "C",
+      "A"
+     ],
+     [
+      "notEnd",
+      "A"
+     ],
+     [
+      "between",
+      "E",
+      "A",
+      "B"
+     ]
+    ],
+    "perm": [
+     "D",
+     "A",
+     "E",
+     "C",
+     "B"
+    ]
+   },
+   "answer": "B"
+  },
+  {
+   "id": "seating-arrangement-022",
+   "kind": "seat",
+   "args": {
+    "type": 3,
+    "n": 5,
+    "clues": [
+     [
+      "rightOf",
+      "C",
+      "E"
+     ],
+     [
+      "position",
+      "E",
+      4
+     ],
+     [
+      "secR",
+      "E",
+      "B"
+     ],
+     [
+      "leftOf",
+      "A",
+      "C"
+     ],
+     [
+      "between",
+      "B",
+      "E",
+      "A"
+     ]
+    ],
+    "perm": [
+     "A",
+     "B",
+     "D",
+     "E",
+     "C"
+    ]
+   },
+   "answer": "C"
+  },
+  {
+   "id": "seating-arrangement-023",
+   "kind": "seat",
+   "args": {
+    "type": 3,
+    "n": 5,
+    "clues": [
+     [
+      "notAdj",
+      "A",
+      "E"
+     ],
+     [
+      "between",
+      "D",
+      "E",
+      "A"
+     ],
+     [
+      "immR",
+      "A",
+      "D"
+     ],
+     [
+      "secR",
+      "D",
+      "E"
+     ],
+     [
+      "immR",
+      "E",
+      "B"
+     ]
+    ],
+    "perm": [
+     "B",
+     "E",
+     "C",
+     "D",
+     "A"
+    ]
+   },
+   "answer": "A"
+  },
+  {
+   "id": "seating-arrangement-024",
+   "kind": "seat",
+   "args": {
+    "type": 3,
+    "n": 5,
+    "clues": [
+     [
+      "secL",
+      "A",
+      "C"
+     ],
+     [
+      "rightOf",
+      "C",
+      "D"
+     ],
+     [
+      "leftOf",
+      "B",
+      "C"
+     ],
+     [
+      "leftOf",
+      "A",
+      "E"
+     ],
+     [
+      "notAdj",
+      "A",
+      "D"
+     ]
+    ],
+    "perm": [
+     "D",
+     "B",
+     "A",
+     "E",
+     "C"
+    ]
+   },
+   "answer": "C"
+  },
+  {
+   "id": "seating-arrangement-025",
+   "kind": "seat",
+   "args": {
+    "type": 3,
+    "n": 5,
+    "clues": [
+     [
+      "between",
+      "C",
+      "B",
+      "A"
+     ],
+     [
+      "notAdj",
+      "C",
+      "D"
+     ],
+     [
+      "leftOf",
+      "A",
+      "C"
+     ],
+     [
+      "between",
+      "E",
+      "D",
+      "C"
+     ],
+     [
+      "leftOf",
+      "B",
+      "D"
+     ],
+     [
+      "rightOf",
+      "E",
+      "B"
+     ]
+    ],
+    "perm": [
+     "A",
+     "C",
+     "B",
+     "E",
+     "D"
+    ]
+   },
+   "answer": "D"
+  },
+  {
+   "id": "seating-arrangement-026",
+   "kind": "seat",
+   "args": {
+    "type": 3,
+    "n": 5,
+    "clues": [
+     [
+      "leftOf",
+      "B",
+      "C"
+     ],
+     [
+      "leftOf",
+      "D",
+      "E"
+     ],
+     [
+      "immR",
+      "A",
+      "B"
+     ],
+     [
+      "notAdj",
+      "E",
+      "D"
+     ],
+     [
+      "secR",
+      "D",
+      "B"
+     ]
+    ],
+    "perm": [
+     "B",
+     "A",
+     "D",
+     "C",
+     "E"
+    ]
+   },
+   "answer": "E"
+  },
+  {
+   "id": "seating-arrangement-027",
+   "kind": "seat",
+   "args": {
+    "type": 3,
+    "n": 5,
+    "clues": [
+     [
+      "position",
+      "D",
+      3
+     ],
+     [
+      "leftOf",
+      "A",
+      "C"
+     ],
+     [
+      "position",
+      "B",
+      5
+     ],
+     [
+      "between",
+      "C",
+      "D",
+      "A"
+     ]
+    ],
+    "perm": [
+     "A",
+     "C",
+     "D",
+     "E",
+     "B"
+    ]
+   },
+   "answer": "B"
+  },
+  {
+   "id": "seating-arrangement-028",
+   "kind": "seat",
+   "args": {
+    "type": 3,
+    "n": 5,
+    "clues": [
+     [
+      "secL",
+      "D",
+      "E"
+     ],
+     [
+      "immL",
+      "D",
+      "C"
+     ],
+     [
+      "position",
+      "A",
+      5
+     ],
+     [
+      "secL",
+      "C",
+      "B"
+     ]
+    ],
+    "perm": [
+     "D",
+     "C",
+     "E",
+     "B",
+     "A"
+    ]
+   },
+   "answer": "A"
+  },
+  {
+   "id": "seating-arrangement-029",
+   "kind": "seat",
+   "args": {
+    "type": 3,
+    "n": 5,
+    "clues": [
+     [
+      "secR",
+      "C",
+      "E"
+     ],
+     [
+      "position",
+      "D",
+      1
+     ],
+     [
+      "position",
+      "B",
+      2
+     ]
+    ],
+    "perm": [
+     "D",
+     "B",
+     "E",
+     "A",
+     "C"
+    ]
+   },
+   "answer": "C"
+  },
+  {
+   "id": "seating-arrangement-030",
+   "kind": "seat",
+   "args": {
+    "type": 3,
+    "n": 5,
+    "clues": [
+     [
+      "between",
+      "B",
+      "C",
+      "A"
+     ],
+     [
+      "position",
+      "B",
+      3
+     ],
+     [
+      "secL",
+      "B",
+      "C"
+     ],
+     [
+      "between",
+      "E",
+      "A",
+      "B"
+     ]
+    ],
+    "perm": [
+     "A",
+     "E",
+     "B",
+     "D",
+     "C"
+    ]
+   },
+   "answer": "C"
+  },
+  {
+   "id": "seating-arrangement-031",
+   "kind": "seat",
+   "args": {
+    "type": 4,
+    "n": 5,
+    "clues": [
+     [
+      "secL",
+      "E",
+      "B"
+     ],
+     [
+      "between",
+      "E",
+      "C",
+      "B"
+     ],
+     [
+      "notAdj",
+      "B",
+      "C"
+     ],
+     [
+      "immL",
+      "C",
+      "D"
+     ]
+    ],
+    "perm": [
+     "C",
+     "D",
+     "E",
+     "A",
+     "B"
+    ]
+   },
+   "answer": "B"
+  },
+  {
+   "id": "seating-arrangement-032",
+   "kind": "seat",
+   "args": {
+    "type": 4,
+    "n": 5,
+    "clues": [
+     [
+      "between",
+      "E",
+      "B",
+      "D"
+     ],
+     [
+      "between",
+      "A",
+      "D",
+      "C"
+     ],
+     [
+      "position",
+      "B",
+      3
+     ],
+     [
+      "notAdj",
+      "C",
+      "E"
+     ],
+     [
+      "immR",
+      "A",
+      "C"
+     ]
+    ],
+    "perm": [
+     "C",
+     "A",
+     "B",
+     "E",
+     "D"
+    ]
+   },
+   "answer": "B"
+  },
+  {
+   "id": "seating-arrangement-033",
+   "kind": "seat",
+   "args": {
+    "type": 4,
+    "n": 5,
+    "clues": [
+     [
+      "between",
+      "E",
+      "D",
+      "A"
+     ],
+     [
+      "leftOf",
+      "C",
+      "E"
+     ],
+     [
+      "immR",
+      "A",
+      "C"
+     ],
+     [
+      "between",
+      "A",
+      "C",
+      "E"
+     ],
+     [
+      "notAdj",
+      "B",
+      "A"
+     ],
+     [
+      "rightOf",
+      "B",
+      "C"
+     ],
+     [
+      "between",
+      "B",
+      "C",
+      "D"
+     ]
+    ],
+    "perm": [
+     "C",
+     "A",
+     "E",
+     "B",
+     "D"
+    ]
+   },
+   "answer": "B"
+  },
+  {
+   "id": "seating-arrangement-034",
+   "kind": "seat",
+   "args": {
+    "type": 4,
+    "n": 5,
+    "clues": [
+     [
+      "immL",
+      "D",
+      "A"
+     ],
+     [
+      "between",
+      "C",
+      "B",
+      "E"
+     ],
+     [
+      "leftOf",
+      "B",
+      "C"
+     ],
+     [
+      "rightOf",
+      "A",
+      "D"
+     ],
+     [
+      "between",
+      "B",
+      "D",
+      "E"
+     ]
+    ],
+    "perm": [
+     "D",
+     "A",
+     "B",
+     "C",
+     "E"
+    ]
+   },
+   "answer": "C"
+  },
+  {
+   "id": "seating-arrangement-035",
+   "kind": "seat",
+   "args": {
+    "type": 4,
+    "n": 5,
+    "clues": [
+     [
+      "secL",
+      "C",
+      "D"
+     ],
+     [
+      "rightOf",
+      "B",
+      "A"
+     ],
+     [
+      "position",
+      "B",
+      5
+     ],
+     [
+      "rightOf",
+      "A",
+      "E"
+     ],
+     [
+      "between",
+      "A",
+      "C",
+      "B"
+     ],
+     [
+      "between",
+      "C",
+      "E",
+      "A"
+     ]
+    ],
+    "perm": [
+     "E",
+     "C",
+     "A",
+     "D",
+     "B"
+    ]
+   },
+   "answer": "B"
+  },
+  {
+   "id": "seating-arrangement-036",
+   "kind": "seat",
+   "args": {
+    "type": 4,
+    "n": 5,
+    "clues": [
+     [
+      "between",
+      "D",
+      "B",
+      "A"
+     ],
+     [
+      "endR",
+      "A"
+     ],
+     [
+      "rightOf",
+      "E",
+      "B"
+     ],
+     [
+      "between",
+      "C",
+      "A",
+      "D"
+     ],
+     [
+      "position",
+      "A",
+      5
+     ],
+     [
+      "immL",
+      "C",
+      "E"
+     ]
+    ],
+    "perm": [
+     "B",
+     "D",
+     "C",
+     "E",
+     "A"
+    ]
+   },
+   "answer": "A"
+  },
+  {
+   "id": "seating-arrangement-037",
+   "kind": "seat",
+   "args": {
+    "type": 4,
+    "n": 5,
+    "clues": [
+     [
+      "between",
+      "B",
+      "A",
+      "C"
+     ],
+     [
+      "leftOf",
+      "B",
+      "A"
+     ],
+     [
+      "rightOf",
+      "A",
+      "B"
+     ],
+     [
+      "secR",
+      "A",
+      "B"
+     ],
+     [
+      "endR",
+      "D"
+     ]
+    ],
+    "perm": [
+     "C",
+     "B",
+     "E",
+     "A",
+     "D"
+    ]
+   },
+   "answer": "D"
+  },
+  {
+   "id": "seating-arrangement-038",
+   "kind": "seat",
+   "args": {
+    "type": 4,
+    "n": 5,
+    "clues": [
+     [
+      "notAdj",
+      "C",
+      "E"
+     ],
+     [
+      "rightOf",
+      "D",
+      "B"
+     ],
+     [
+      "between",
+      "D",
+      "E",
+      "C"
+     ],
+     [
+      "immR",
+      "C",
+      "B"
+     ],
+     [
+      "notAdj",
+      "A",
+      "B"
+     ],
+     [
+      "between",
+      "C",
+      "A",
+      "B"
+     ],
+     [
+      "rightOf",
+      "D",
+      "A"
+     ]
+    ],
+    "perm": [
+     "B",
+     "C",
+     "A",
+     "D",
+     "E"
+    ]
+   },
+   "answer": "D"
+  },
+  {
+   "id": "seating-arrangement-039",
+   "kind": "seat",
+   "args": {
+    "type": 4,
+    "n": 5,
+    "clues": [
+     [
+      "immR",
+      "B",
+      "A"
+     ],
+     [
+      "notEnd",
+      "E"
+     ],
+     [
+      "notAdj",
+      "C",
+      "D"
+     ],
+     [
+      "rightOf",
+      "B",
+      "A"
+     ],
+     [
+      "notAdj",
+      "B",
+      "E"
+     ],
+     [
+      "immR",
+      "A",
+      "E"
+     ],
+     [
+      "endL",
+      "C"
+     ]
+    ],
+    "perm": [
+     "C",
+     "E",
+     "A",
+     "B",
+     "D"
+    ]
+   },
+   "answer": "B"
+  },
+  {
+   "id": "seating-arrangement-040",
+   "kind": "seat",
+   "args": {
+    "type": 4,
+    "n": 5,
+    "clues": [
+     [
+      "rightOf",
+      "D",
+      "E"
+     ],
+     [
+      "rightOf",
+      "C",
+      "E"
+     ],
+     [
+      "between",
+      "B",
+      "E",
+      "A"
+     ],
+     [
+      "between",
+      "B",
+      "D",
+      "A"
+     ],
+     [
+      "between",
+      "D",
+      "E",
+      "B"
+     ],
+     [
+      "leftOf",
+      "C",
+      "B"
+     ],
+     [
+      "position",
+      "C",
+      3
+     ]
+    ],
+    "perm": [
+     "E",
+     "D",
+     "C",
+     "B",
+     "A"
+    ]
+   },
+   "answer": "B"
+  },
+  {
+   "id": "seating-arrangement-041",
+   "kind": "seat",
+   "args": {
+    "type": 5,
+    "n": 5,
+    "clues": [
+     [
+      "between",
+      "E",
+      "B",
+      "D"
+     ],
+     [
+      "leftOf",
+      "B",
+      "C"
+     ],
+     [
+      "leftOf",
+      "B",
+      "E"
+     ],
+     [
+      "secR",
+      "D",
+      "C"
+     ],
+     [
+      "between",
+      "D",
+      "A",
+      "B"
+     ]
+    ],
+    "perm": [
+     "B",
+     "C",
+     "E",
+     "D",
+     "A"
+    ]
+   },
+   "answer": "E"
+  },
+  {
+   "id": "seating-arrangement-042",
+   "kind": "seat",
+   "args": {
+    "type": 5,
+    "n": 5,
+    "clues": [
+     [
+      "immR",
+      "A",
+      "E"
+     ],
+     [
+      "rightOf",
+      "A",
+      "D"
+     ],
+     [
+      "notEnd",
+      "D"
+     ],
+     [
+      "between",
+      "B",
+      "A",
+      "D"
+     ]
+    ],
+    "perm": [
+     "C",
+     "D",
+     "B",
+     "E",
+     "A"
+    ]
+   },
+   "answer": "D"
+  },
+  {
+   "id": "seating-arrangement-043",
+   "kind": "seat",
+   "args": {
+    "type": 5,
+    "n": 5,
+    "clues": [
+     [
+      "leftOf",
+      "E",
+      "C"
+     ],
+     [
+      "between",
+      "B",
+      "E",
+      "A"
+     ],
+     [
+      "rightOf",
+      "A",
+      "B"
+     ],
+     [
+      "leftOf",
+      "D",
+      "B"
+     ],
+     [
+      "between",
+      "B",
+      "A",
+      "C"
+     ],
+     [
+      "between",
+      "D",
+      "B",
+      "C"
+     ]
+    ],
+    "perm": [
+     "E",
+     "C",
+     "D",
+     "B",
+     "A"
+    ]
+   },
+   "answer": "C"
+  },
+  {
+   "id": "seating-arrangement-044",
+   "kind": "seat",
+   "args": {
+    "type": 5,
+    "n": 5,
+    "clues": [
+     [
+      "between",
+      "B",
+      "A",
+      "C"
+     ],
+     [
+      "rightOf",
+      "E",
+      "C"
+     ],
+     [
+      "rightOf",
+      "B",
+      "E"
+     ],
+     [
+      "between",
+      "E",
+      "D",
+      "A"
+     ],
+     [
+      "immL",
+      "D",
+      "C"
+     ]
+    ],
+    "perm": [
+     "D",
+     "C",
+     "E",
+     "B",
+     "A"
+    ]
+   },
+   "answer": "E"
+  },
+  {
+   "id": "seating-arrangement-045",
+   "kind": "seat",
+   "args": {
+    "type": 5,
+    "n": 5,
+    "clues": [
+     [
+      "between",
+      "A",
+      "E",
+      "B"
+     ],
+     [
+      "between",
+      "E",
+      "D",
+      "A"
+     ],
+     [
+      "between",
+      "E",
+      "C",
+      "A"
+     ],
+     [
+      "between",
+      "A",
+      "D",
+      "B"
+     ],
+     [
+      "leftOf",
+      "C",
+      "B"
+     ],
+     [
+      "notAdj",
+      "B",
+      "E"
+     ],
+     [
+      "secR",
+      "A",
+      "D"
+     ]
+    ],
+    "perm": [
+     "C",
+     "D",
+     "E",
+     "A",
+     "B"
+    ]
+   },
+   "answer": "E"
+  },
+  {
+   "id": "seating-arrangement-046",
+   "kind": "seat",
+   "args": {
+    "type": 5,
+    "n": 5,
+    "clues": [
+     [
+      "secL",
+      "C",
+      "A"
+     ],
+     [
+      "leftOf",
+      "B",
+      "D"
+     ],
+     [
+      "leftOf",
+      "E",
+      "D"
+     ],
+     [
+      "between",
+      "E",
+      "B",
+      "D"
+     ],
+     [
+      "between",
+      "A",
+      "E",
+      "B"
+     ]
+    ],
+    "perm": [
+     "C",
+     "B",
+     "A",
+     "E",
+     "D"
+    ]
+   },
+   "answer": "A"
+  },
+  {
+   "id": "seating-arrangement-047",
+   "kind": "seat",
+   "args": {
+    "type": 5,
+    "n": 5,
+    "clues": [
+     [
+      "immR",
+      "B",
+      "D"
+     ],
+     [
+      "between",
+      "B",
+      "C",
+      "A"
+     ],
+     [
+      "between",
+      "A",
+      "E",
+      "C"
+     ],
+     [
+      "rightOf",
+      "E",
+      "B"
+     ]
+    ],
+    "perm": [
+     "C",
+     "D",
+     "B",
+     "A",
+     "E"
+    ]
+   },
+   "answer": "C"
+  },
+  {
+   "id": "seating-arrangement-048",
+   "kind": "seat",
+   "args": {
+    "type": 5,
+    "n": 5,
+    "clues": [
+     [
+      "between",
+      "E",
+      "B",
+      "C"
+     ],
+     [
+      "secR",
+      "D",
+      "A"
+     ],
+     [
+      "rightOf",
+      "C",
+      "B"
+     ],
+     [
+      "between",
+      "C",
+      "A",
+      "D"
+     ]
+    ],
+    "perm": [
+     "B",
+     "E",
+     "A",
+     "C",
+     "D"
+    ]
+   },
+   "answer": "B"
+  },
+  {
+   "id": "seating-arrangement-049",
+   "kind": "seat",
+   "args": {
+    "type": 5,
+    "n": 5,
+    "clues": [
+     [
+      "notAdj",
+      "C",
+      "B"
+     ],
+     [
+      "between",
+      "B",
+      "C",
+      "D"
+     ],
+     [
+      "notAdj",
+      "C",
+      "D"
+     ],
+     [
+      "leftOf",
+      "A",
+      "C"
+     ],
+     [
+      "position",
+      "C",
+      5
+     ],
+     [
+      "between",
+      "A",
+      "C",
+      "E"
+     ],
+     [
+      "between",
+      "D",
+      "E",
+      "B"
+     ]
+    ],
+    "perm": [
+     "E",
+     "D",
+     "B",
+     "A",
+     "C"
+    ]
+   },
+   "answer": "E"
+  },
+  {
+   "id": "seating-arrangement-050",
+   "kind": "seat",
+   "args": {
+    "type": 5,
+    "n": 5,
+    "clues": [
+     [
+      "between",
+      "A",
+      "C",
+      "B"
+     ],
+     [
+      "rightOf",
+      "E",
+      "B"
+     ],
+     [
+      "between",
+      "B",
+      "D",
+      "C"
+     ],
+     [
+      "between",
+      "A",
+      "E",
+      "C"
+     ],
+     [
+      "leftOf",
+      "A",
+      "D"
+     ],
+     [
+      "secL",
+      "A",
+      "D"
+     ]
+    ],
+    "perm": [
+     "C",
+     "A",
+     "B",
+     "D",
+     "E"
+    ]
+   },
+   "answer": "C"
+  },
+  {
+   "id": "seating-arrangement-051",
+   "kind": "seat",
+   "args": {
+    "type": 6,
+    "n": 6,
+    "clues": [
+     [
+      "notAdj",
+      "B",
+      "A"
+     ],
+     [
+      "between",
+      "F",
+      "E",
+      "A"
+     ],
+     [
+      "secL",
+      "D",
+      "A"
+     ],
+     [
+      "between",
+      "A",
+      "C",
+      "E"
+     ],
+     [
+      "immR",
+      "D",
+      "E"
+     ],
+     [
+      "secR",
+      "A",
+      "D"
+     ],
+     [
+      "rightOf",
+      "B",
+      "C"
+     ]
+    ],
+    "perm": [
+     "E",
+     "D",
+     "F",
+     "A",
+     "C",
+     "B"
+    ]
+   },
+   "answer": "B"
+  },
+  {
+   "id": "seating-arrangement-052",
+   "kind": "seat",
+   "args": {
+    "type": 6,
+    "n": 6,
+    "clues": [
+     [
+      "between",
+      "C",
+      "F",
+      "D"
+     ],
+     [
+      "between",
+      "A",
+      "C",
+      "F"
+     ],
+     [
+      "immL",
+      "B",
+      "C"
+     ],
+     [
+      "immR",
+      "B",
+      "D"
+     ],
+     [
+      "notAdj",
+      "E",
+      "C"
+     ],
+     [
+      "between",
+      "B",
+      "E",
+      "C"
+     ]
+    ],
+    "perm": [
+     "E",
+     "D",
+     "B",
+     "C",
+     "A",
+     "F"
+    ]
+   },
+   "answer": "A"
+  },
+  {
+   "id": "seating-arrangement-053",
+   "kind": "seat",
+   "args": {
+    "type": 6,
+    "n": 6,
+    "clues": [
+     [
+      "position",
+      "F",
+      2
+     ],
+     [
+      "notAdj",
+      "F",
+      "B"
+     ],
+     [
+      "rightOf",
+      "A",
+      "F"
+     ],
+     [
+      "between",
+      "C",
+      "A",
+      "B"
+     ],
+     [
+      "immL",
+      "B",
+      "D"
+     ]
+    ],
+    "perm": [
+     "E",
+     "F",
+     "A",
+     "C",
+     "B",
+     "D"
+    ]
+   },
+   "answer": "A"
+  },
+  {
+   "id": "seating-arrangement-054",
+   "kind": "seat",
+   "args": {
+    "type": 6,
+    "n": 6,
+    "clues": [
+     [
+      "between",
+      "F",
+      "E",
+      "B"
+     ],
+     [
+      "between",
+      "C",
+      "B",
+      "A"
+     ],
+     [
+      "between",
+      "F",
+      "B",
+      "A"
+     ],
+     [
+      "between",
+      "D",
+      "C",
+      "A"
+     ],
+     [
+      "position",
+      "D",
+      4
+     ],
+     [
+      "rightOf",
+      "F",
+      "C"
+     ],
+     [
+      "immL",
+      "E",
+      "A"
+     ]
+    ],
+    "perm": [
+     "B",
+     "C",
+     "F",
+     "D",
+     "E",
+     "A"
+    ]
+   },
+   "answer": "F"
+  },
+  {
+   "id": "seating-arrangement-055",
+   "kind": "seat",
+   "args": {
+    "type": 6,
+    "n": 6,
+    "clues": [
+     [
+      "secL",
+      "B",
+      "A"
+     ],
+     [
+      "immR",
+      "D",
+      "F"
+     ],
+     [
+      "notAdj",
+      "E",
+      "C"
+     ],
+     [
+      "between",
+      "E",
+      "B",
+      "F"
+     ],
+     [
+      "position",
+      "D",
+      2
+     ]
+    ],
+    "perm": [
+     "F",
+     "D",
+     "E",
+     "B",
+     "C",
+     "A"
+    ]
+   },
+   "answer": "B"
+  },
+  {
+   "id": "seating-arrangement-056",
+   "kind": "seat",
+   "args": {
+    "type": 6,
+    "n": 6,
+    "clues": [
+     [
+      "rightOf",
+      "A",
+      "D"
+     ],
+     [
+      "position",
+      "F",
+      4
+     ],
+     [
+      "between",
+      "C",
+      "D",
+      "F"
+     ],
+     [
+      "notAdj",
+      "A",
+      "F"
+     ],
+     [
+      "leftOf",
+      "B",
+      "E"
+     ],
+     [
+      "leftOf",
+      "C",
+      "B"
+     ],
+     [
+      "notAdj",
+      "D",
+      "C"
+     ]
+    ],
+    "perm": [
+     "D",
+     "A",
+     "C",
+     "F",
+     "B",
+     "E"
+    ]
+   },
+   "answer": "F"
+  },
+  {
+   "id": "seating-arrangement-057",
+   "kind": "seat",
+   "args": {
+    "type": 6,
+    "n": 6,
+    "clues": [
+     [
+      "rightOf",
+      "C",
+      "B"
+     ],
+     [
+      "notAdj",
+      "A",
+      "B"
+     ],
+     [
+      "notAdj",
+      "C",
+      "E"
+     ],
+     [
+      "leftOf",
+      "C",
+      "D"
+     ],
+     [
+      "between",
+      "E",
+      "B",
+      "A"
+     ],
+     [
+      "notAdj",
+      "B",
+      "D"
+     ],
+     [
+      "secR",
+      "E",
+      "A"
+     ]
+    ],
+    "perm": [
+     "A",
+     "F",
+     "E",
+     "B",
+     "C",
+     "D"
+    ]
+   },
+   "answer": "B"
+  },
+  {
+   "id": "seating-arrangement-058",
+   "kind": "seat",
+   "args": {
+    "type": 6,
+    "n": 6,
+    "clues": [
+     [
+      "between",
+      "F",
+      "D",
+      "A"
+     ],
+     [
+      "between",
+      "C",
+      "F",
+      "B"
+     ],
+     [
+      "secR",
+      "C",
+      "A"
+     ],
+     [
+      "leftOf",
+      "B",
+      "E"
+     ],
+     [
+      "secL",
+      "B",
+      "F"
+     ],
+     [
+      "between",
+      "E",
+      "D",
+      "A"
+     ]
+    ],
+    "perm": [
+     "A",
+     "B",
+     "C",
+     "F",
+     "E",
+     "D"
+    ]
+   },
+   "answer": "E"
+  },
+  {
+   "id": "seating-arrangement-059",
+   "kind": "seat",
+   "args": {
+    "type": 6,
+    "n": 6,
+    "clues": [
+     [
+      "secR",
+      "C",
+      "D"
+     ],
+     [
+      "notAdj",
+      "E",
+      "B"
+     ],
+     [
+      "between",
+      "A",
+      "F",
+      "E"
+     ],
+     [
+      "leftOf",
+      "F",
+      "D"
+     ],
+     [
+      "endL",
+      "F"
+     ],
+     [
+      "rightOf",
+      "A",
+      "F"
+     ],
+     [
+      "secR",
+      "D",
+      "B"
+     ]
+    ],
+    "perm": [
+     "F",
+     "B",
+     "A",
+     "D",
+     "E",
+     "C"
+    ]
+   },
+   "answer": "C"
+  },
+  {
+   "id": "seating-arrangement-060",
+   "kind": "seat",
+   "args": {
+    "type": 6,
+    "n": 6,
+    "clues": [
+     [
+      "between",
+      "E",
+      "A",
+      "D"
+     ],
+     [
+      "secL",
+      "C",
+      "F"
+     ],
+     [
+      "rightOf",
+      "C",
+      "E"
+     ],
+     [
+      "position",
+      "F",
+      5
+     ],
+     [
+      "secL",
+      "B",
+      "D"
+     ]
+    ],
+    "perm": [
+     "A",
+     "E",
+     "C",
+     "B",
+     "F",
+     "D"
+    ]
+   },
+   "answer": "F"
+  },
+  {
+   "id": "seating-arrangement-061",
+   "kind": "seat",
+   "args": {
+    "type": 7,
+    "n": 6,
+    "clues": [
+     [
+      "secL",
+      "A",
+      "C"
+     ],
+     [
+      "notAdj",
+      "C",
+      "B"
+     ],
+     [
+      "between",
+      "A",
+      "E",
+      "B"
+     ],
+     [
+      "between",
+      "D",
+      "A",
+      "E"
+     ],
+     [
+      "secL",
+      "D",
+      "F"
+     ]
+    ],
+    "perm": [
+     "B",
+     "A",
+     "D",
+     "C",
+     "F",
+     "E"
+    ]
+   },
+   "answer": "D"
+  },
+  {
+   "id": "seating-arrangement-062",
+   "kind": "seat",
+   "args": {
+    "type": 7,
+    "n": 6,
+    "clues": [
+     [
+      "secL",
+      "D",
+      "E"
+     ],
+     [
+      "notAdj",
+      "C",
+      "B"
+     ],
+     [
+      "leftOf",
+      "B",
+      "A"
+     ],
+     [
+      "rightOf",
+      "E",
+      "A"
+     ],
+     [
+      "notAdj",
+      "B",
+      "D"
+     ],
+     [
+      "between",
+      "C",
+      "D",
+      "F"
+     ],
+     [
+      "between",
+      "E",
+      "B",
+      "F"
+     ]
+    ],
+    "perm": [
+     "B",
+     "A",
+     "D",
+     "C",
+     "E",
+     "F"
+    ]
+   },
+   "answer": "B"
+  },
+  {
+   "id": "seating-arrangement-063",
+   "kind": "seat",
+   "args": {
+    "type": 7,
+    "n": 6,
+    "clues": [
+     [
+      "rightOf",
+      "E",
+      "C"
+     ],
+     [
+      "secR",
+      "D",
+      "E"
+     ],
+     [
+      "leftOf",
+      "C",
+      "D"
+     ],
+     [
+      "between",
+      "B",
+      "C",
+      "D"
+     ],
+     [
+      "notAdj",
+      "A",
+      "D"
+     ],
+     [
+      "between",
+      "E",
+      "C",
+      "B"
+     ],
+     [
+      "between",
+      "D",
+      "A",
+      "E"
+     ]
+    ],
+    "perm": [
+     "C",
+     "E",
+     "B",
+     "D",
+     "F",
+     "A"
+    ]
+   },
+   "answer": "B"
+  },
+  {
+   "id": "seating-arrangement-064",
+   "kind": "seat",
+   "args": {
+    "type": 7,
+    "n": 6,
+    "clues": [
+     [
+      "secL",
+      "F",
+      "A"
+     ],
+     [
+      "position",
+      "A",
+      6
+     ],
+     [
+      "leftOf",
+      "E",
+      "D"
+     ],
+     [
+      "between",
+      "C",
+      "B",
+      "E"
+     ],
+     [
+      "between",
+      "C",
+      "D",
+      "E"
+     ],
+     [
+      "between",
+      "F",
+      "C",
+      "D"
+     ]
+    ],
+    "perm": [
+     "E",
+     "C",
+     "B",
+     "F",
+     "D",
+     "A"
+    ]
+   },
+   "answer": "C"
+  },
+  {
+   "id": "seating-arrangement-065",
+   "kind": "seat",
+   "args": {
+    "type": 7,
+    "n": 6,
+    "clues": [
+     [
+      "secL",
+      "F",
+      "E"
+     ],
+     [
+      "secL",
+      "E",
+      "B"
+     ],
+     [
+      "between",
+      "C",
+      "F",
+      "A"
+     ],
+     [
+      "rightOf",
+      "E",
+      "D"
+     ],
+     [
+      "leftOf",
+      "E",
+      "A"
+     ],
+     [
+      "between",
+      "F",
+      "D",
+      "A"
+     ]
+    ],
+    "perm": [
+     "D",
+     "F",
+     "C",
+     "E",
+     "A",
+     "B"
+    ]
+   },
+   "answer": "C"
+  },
+  {
+   "id": "seating-arrangement-066",
+   "kind": "seat",
+   "args": {
+    "type": 7,
+    "n": 6,
+    "clues": [
+     [
+      "between",
+      "E",
+      "A",
+      "B"
+     ],
+     [
+      "position",
+      "E",
+      3
+     ],
+     [
+      "rightOf",
+      "B",
+      "E"
+     ],
+     [
+      "between",
+      "A",
+      "C",
+      "E"
+     ],
+     [
+      "secL",
+      "F",
+      "B"
+     ]
+    ],
+    "perm": [
+     "C",
+     "A",
+     "E",
+     "F",
+     "D",
+     "B"
+    ]
+   },
+   "answer": "F"
+  },
+  {
+   "id": "seating-arrangement-067",
+   "kind": "seat",
+   "args": {
+    "type": 7,
+    "n": 6,
+    "clues": [
+     [
+      "between",
+      "F",
+      "A",
+      "C"
+     ],
+     [
+      "immL",
+      "C",
+      "F"
+     ],
+     [
+      "notAdj",
+      "E",
+      "A"
+     ],
+     [
+      "leftOf",
+      "A",
+      "D"
+     ],
+     [
+      "between",
+      "C",
+      "A",
+      "B"
+     ],
+     [
+      "notAdj",
+      "B",
+      "F"
+     ],
+     [
+      "leftOf",
+      "A",
+      "E"
+     ]
+    ],
+    "perm": [
+     "B",
+     "C",
+     "F",
+     "A",
+     "D",
+     "E"
+    ]
+   },
+   "answer": "F"
+  },
+  {
+   "id": "seating-arrangement-068",
+   "kind": "seat",
+   "args": {
+    "type": 7,
+    "n": 6,
+    "clues": [
+     [
+      "rightOf",
+      "E",
+      "B"
+     ],
+     [
+      "endR",
+      "C"
+     ],
+     [
+      "immL",
+      "F",
+      "C"
+     ],
+     [
+      "between",
+      "D",
+      "E",
+      "A"
+     ],
+     [
+      "between",
+      "E",
+      "F",
+      "A"
+     ],
+     [
+      "notAdj",
+      "A",
+      "B"
+     ]
+    ],
+    "perm": [
+     "A",
+     "D",
+     "B",
+     "E",
+     "F",
+     "C"
+    ]
+   },
+   "answer": "A"
+  },
+  {
+   "id": "seating-arrangement-069",
+   "kind": "seat",
+   "args": {
+    "type": 7,
+    "n": 6,
+    "clues": [
+     [
+      "notAdj",
+      "D",
+      "C"
+     ],
+     [
+      "position",
+      "A",
+      1
+     ],
+     [
+      "secR",
+      "D",
+      "C"
+     ],
+     [
+      "between",
+      "D",
+      "A",
+      "E"
+     ],
+     [
+      "notAdj",
+      "D",
+      "B"
+     ],
+     [
+      "leftOf",
+      "C",
+      "B"
+     ]
+    ],
+    "perm": [
+     "A",
+     "C",
+     "F",
+     "D",
+     "E",
+     "B"
+    ]
+   },
+   "answer": "D"
+  },
+  {
+   "id": "seating-arrangement-070",
+   "kind": "seat",
+   "args": {
+    "type": 7,
+    "n": 6,
+    "clues": [
+     [
+      "between",
+      "B",
+      "F",
+      "D"
+     ],
+     [
+      "secR",
+      "C",
+      "F"
+     ],
+     [
+      "rightOf",
+      "A",
+      "E"
+     ],
+     [
+      "between",
+      "A",
+      "D",
+      "C"
+     ],
+     [
+      "notAdj",
+      "D",
+      "E"
+     ],
+     [
+      "between",
+      "C",
+      "D",
+      "E"
+     ],
+     [
+      "position",
+      "F",
+      2
+     ]
+    ],
+    "perm": [
+     "E",
+     "F",
+     "B",
+     "C",
+     "A",
+     "D"
+    ]
+   },
+   "answer": "E"
+  },
+  {
+   "id": "seating-arrangement-071",
+   "kind": "seat",
+   "args": {
+    "type": 8,
+    "n": 5,
+    "clues": [
+     [
+      "between",
+      "E",
+      "A",
+      "B"
+     ],
+     [
+      "between",
+      "E",
+      "D",
+      "B"
+     ],
+     [
+      "secR",
+      "B",
+      "D"
+     ],
+     [
+      "immR",
+      "D",
+      "A"
+     ],
+     [
+      "notAdj",
+      "E",
+      "C"
+     ],
+     [
+      "position",
+      "B",
+      5
+     ]
+    ],
+    "perm": [
+     "C",
+     "A",
+     "D",
+     "E",
+     "B"
+    ]
+   },
+   "answer": "A"
+  },
+  {
+   "id": "seating-arrangement-072",
+   "kind": "seat",
+   "args": {
+    "type": 8,
+    "n": 5,
+    "clues": [
+     [
+      "immR",
+      "B",
+      "D"
+     ],
+     [
+      "leftOf",
+      "B",
+      "C"
+     ],
+     [
+      "rightOf",
+      "C",
+      "B"
+     ],
+     [
+      "immL",
+      "B",
+      "A"
+     ],
+     [
+      "between",
+      "B",
+      "E",
+      "D"
+     ],
+     [
+      "secL",
+      "B",
+      "C"
+     ]
+    ],
+    "perm": [
+     "D",
+     "B",
+     "A",
+     "C",
+     "E"
+    ]
+   },
+   "answer": "B"
+  },
+  {
+   "id": "seating-arrangement-073",
+   "kind": "seat",
+   "args": {
+    "type": 8,
+    "n": 5,
+    "clues": [
+     [
+      "leftOf",
+      "E",
+      "C"
+     ],
+     [
+      "secL",
+      "E",
+      "A"
+     ],
+     [
+      "position",
+      "E",
+      1
+     ],
+     [
+      "immR",
+      "C",
+      "A"
+     ],
+     [
+      "between",
+      "C",
+      "D",
+      "E"
+     ]
+    ],
+    "perm": [
+     "E",
+     "B",
+     "A",
+     "C",
+     "D"
+    ]
+   },
+   "answer": "A"
+  },
+  {
+   "id": "seating-arrangement-074",
+   "kind": "seat",
+   "args": {
+    "type": 8,
+    "n": 5,
+    "clues": [
+     [
+      "between",
+      "A",
+      "E",
+      "C"
+     ],
+     [
+      "leftOf",
+      "D",
+      "E"
+     ],
+     [
+      "immR",
+      "B",
+      "A"
+     ],
+     [
+      "between",
+      "B",
+      "A",
+      "C"
+     ]
+    ],
+    "perm": [
+     "D",
+     "E",
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   "answer": "A"
+  },
+  {
+   "id": "seating-arrangement-075",
+   "kind": "seat",
+   "args": {
+    "type": 8,
+    "n": 5,
+    "clues": [
+     [
+      "secR",
+      "C",
+      "A"
+     ],
+     [
+      "between",
+      "D",
+      "E",
+      "B"
+     ],
+     [
+      "between",
+      "D",
+      "A",
+      "C"
+     ],
+     [
+      "between",
+      "A",
+      "B",
+      "E"
+     ],
+     [
+      "between",
+      "D",
+      "B",
+      "E"
+     ],
+     [
+      "between",
+      "D",
+      "B",
+      "A"
+     ]
+    ],
+    "perm": [
+     "E",
+     "A",
+     "D",
+     "C",
+     "B"
+    ]
+   },
+   "answer": "A"
+  },
+  {
+   "id": "seating-arrangement-076",
+   "kind": "seat",
+   "args": {
+    "type": 8,
+    "n": 5,
+    "clues": [
+     [
+      "leftOf",
+      "C",
+      "E"
+     ],
+     [
+      "notAdj",
+      "C",
+      "A"
+     ],
+     [
+      "immL",
+      "B",
+      "D"
+     ],
+     [
+      "leftOf",
+      "E",
+      "A"
+     ],
+     [
+      "leftOf",
+      "B",
+      "A"
+     ],
+     [
+      "notAdj",
+      "E",
+      "C"
+     ]
+    ],
+    "perm": [
+     "C",
+     "B",
+     "D",
+     "E",
+     "A"
+    ]
+   },
+   "answer": "B"
+  },
+  {
+   "id": "seating-arrangement-077",
+   "kind": "seat",
+   "args": {
+    "type": 8,
+    "n": 5,
+    "clues": [
+     [
+      "notAdj",
+      "C",
+      "B"
+     ],
+     [
+      "leftOf",
+      "E",
+      "D"
+     ],
+     [
+      "between",
+      "A",
+      "B",
+      "D"
+     ],
+     [
+      "between",
+      "C",
+      "D",
+      "A"
+     ],
+     [
+      "between",
+      "A",
+      "B",
+      "E"
+     ],
+     [
+      "between",
+      "E",
+      "B",
+      "C"
+     ]
+    ],
+    "perm": [
+     "B",
+     "A",
+     "E",
+     "C",
+     "D"
+    ]
+   },
+   "answer": "A"
+  },
+  {
+   "id": "seating-arrangement-078",
+   "kind": "seat",
+   "args": {
+    "type": 8,
+    "n": 5,
+    "clues": [
+     [
+      "leftOf",
+      "E",
+      "C"
+     ],
+     [
+      "between",
+      "B",
+      "A",
+      "E"
+     ],
+     [
+      "rightOf",
+      "C",
+      "E"
+     ],
+     [
+      "between",
+      "B",
+      "E",
+      "C"
+     ],
+     [
+      "position",
+      "A",
+      4
+     ],
+     [
+      "notEnd",
+      "C"
+     ]
+    ],
+    "perm": [
+     "E",
+     "B",
+     "C",
+     "A",
+     "D"
+    ]
+   },
+   "answer": "B"
+  },
+  {
+   "id": "seating-arrangement-079",
+   "kind": "seat",
+   "args": {
+    "type": 8,
+    "n": 5,
+    "clues": [
+     [
+      "position",
+      "A",
+      1
+     ],
+     [
+      "immL",
+      "D",
+      "C"
+     ],
+     [
+      "position",
+      "C",
+      5
+     ],
+     [
+      "between",
+      "E",
+      "B",
+      "C"
+     ]
+    ],
+    "perm": [
+     "A",
+     "B",
+     "E",
+     "D",
+     "C"
+    ]
+   },
+   "answer": "E"
+  },
+  {
+   "id": "seating-arrangement-080",
+   "kind": "seat",
+   "args": {
+    "type": 8,
+    "n": 5,
+    "clues": [
+     [
+      "immL",
+      "A",
+      "D"
+     ],
+     [
+      "immR",
+      "B",
+      "E"
+     ],
+     [
+      "rightOf",
+      "A",
+      "C"
+     ],
+     [
+      "position",
+      "D",
+      5
+     ],
+     [
+      "between",
+      "B",
+      "E",
+      "D"
+     ],
+     [
+      "immR",
+      "A",
+      "C"
+     ]
+    ],
+    "perm": [
+     "E",
+     "B",
+     "C",
+     "A",
+     "D"
+    ]
+   },
+   "answer": "C"
+  },
+  {
+   "id": "seating-arrangement-081",
+   "kind": "seat",
+   "args": {
+    "type": 9,
+    "n": 6,
+    "clues": [
+     [
+      "immR",
+      "E",
+      "D"
+     ],
+     [
+      "position",
+      "A",
+      2
+     ],
+     [
+      "between",
+      "D",
+      "C",
+      "F"
+     ],
+     [
+      "notAdj",
+      "B",
+      "D"
+     ],
+     [
+      "between",
+      "F",
+      "B",
+      "E"
+     ],
+     [
+      "between",
+      "E",
+      "C",
+      "B"
+     ],
+     [
+      "notAdj",
+      "F",
+      "A"
+     ]
+    ],
+    "perm": [
+     "C",
+     "A",
+     "D",
+     "E",
+     "F",
+     "B"
+    ]
+   },
+   "answer": "2nd from the left"
+  },
+  {
+   "id": "seating-arrangement-082",
+   "kind": "seat",
+   "args": {
+    "type": 9,
+    "n": 6,
+    "clues": [
+     [
+      "notAdj",
+      "A",
+      "B"
+     ],
+     [
+      "immL",
+      "B",
+      "C"
+     ],
+     [
+      "secR",
+      "C",
+      "F"
+     ],
+     [
+      "leftOf",
+      "E",
+      "B"
+     ],
+     [
+      "leftOf",
+      "D",
+      "A"
+     ],
+     [
+      "between",
+      "B",
+      "E",
+      "D"
+     ]
+    ],
+    "perm": [
+     "E",
+     "F",
+     "B",
+     "C",
+     "D",
+     "A"
+    ]
+   },
+   "answer": "2nd from the left"
+  },
+  {
+   "id": "seating-arrangement-083",
+   "kind": "seat",
+   "args": {
+    "type": 9,
+    "n": 6,
+    "clues": [
+     [
+      "between",
+      "A",
+      "E",
+      "C"
+     ],
+     [
+      "notAdj",
+      "E",
+      "D"
+     ],
+     [
+      "between",
+      "A",
+      "D",
+      "C"
+     ],
+     [
+      "secL",
+      "F",
+      "D"
+     ],
+     [
+      "between",
+      "B",
+      "E",
+      "A"
+     ],
+     [
+      "notAdj",
+      "A",
+      "B"
+     ],
+     [
+      "rightOf",
+      "B",
+      "A"
+     ]
+    ],
+    "perm": [
+     "C",
+     "F",
+     "A",
+     "D",
+     "B",
+     "E"
+    ]
+   },
+   "answer": "1st from the left"
+  },
+  {
+   "id": "seating-arrangement-084",
+   "kind": "seat",
+   "args": {
+    "type": 9,
+    "n": 6,
+    "clues": [
+     [
+      "secR",
+      "D",
+      "B"
+     ],
+     [
+      "between",
+      "F",
+      "A",
+      "D"
+     ],
+     [
+      "position",
+      "C",
+      4
+     ],
+     [
+      "between",
+      "B",
+      "E",
+      "A"
+     ]
+    ],
+    "perm": [
+     "A",
+     "F",
+     "B",
+     "C",
+     "D",
+     "E"
+    ]
+   },
+   "answer": "6th from the left"
+  },
+  {
+   "id": "seating-arrangement-085",
+   "kind": "seat",
+   "args": {
+    "type": 9,
+    "n": 6,
+    "clues": [
+     [
+      "leftOf",
+      "B",
+      "D"
+     ],
+     [
+      "immR",
+      "F",
+      "C"
+     ],
+     [
+      "between",
+      "E",
+      "B",
+      "C"
+     ],
+     [
+      "secL",
+      "E",
+      "F"
+     ],
+     [
+      "notAdj",
+      "F",
+      "D"
+     ],
+     [
+      "between",
+      "F",
+      "A",
+      "C"
+     ],
+     [
+      "immR",
+      "D",
+      "A"
+     ]
+    ],
+    "perm": [
+     "B",
+     "E",
+     "C",
+     "F",
+     "A",
+     "D"
+    ]
+   },
+   "answer": "6th from the left"
+  },
+  {
+   "id": "seating-arrangement-086",
+   "kind": "seat",
+   "args": {
+    "type": 9,
+    "n": 6,
+    "clues": [
+     [
+      "between",
+      "C",
+      "A",
+      "F"
+     ],
+     [
+      "between",
+      "C",
+      "D",
+      "F"
+     ],
+     [
+      "secR",
+      "E",
+      "A"
+     ],
+     [
+      "leftOf",
+      "D",
+      "E"
+     ],
+     [
+      "between",
+      "E",
+      "C",
+      "A"
+     ],
+     [
+      "rightOf",
+      "A",
+      "D"
+     ]
+    ],
+    "perm": [
+     "D",
+     "A",
+     "B",
+     "E",
+     "C",
+     "F"
+    ]
+   },
+   "answer": "5th from the left"
+  },
+  {
+   "id": "seating-arrangement-087",
+   "kind": "seat",
+   "args": {
+    "type": 9,
+    "n": 6,
+    "clues": [
+     [
+      "secL",
+      "B",
+      "C"
+     ],
+     [
+      "between",
+      "B",
+      "D",
+      "E"
+     ],
+     [
+      "immL",
+      "A",
+      "E"
+     ],
+     [
+      "leftOf",
+      "D",
+      "A"
+     ]
+    ],
+    "perm": [
+     "D",
+     "B",
+     "F",
+     "C",
+     "A",
+     "E"
+    ]
+   },
+   "answer": "4th from the left"
+  },
+  {
+   "id": "seating-arrangement-088",
+   "kind": "seat",
+   "args": {
+    "type": 9,
+    "n": 6,
+    "clues": [
+     [
+      "secL",
+      "A",
+      "E"
+     ],
+     [
+      "between",
+      "B",
+      "A",
+      "C"
+     ],
+     [
+      "between",
+      "F",
+      "D",
+      "C"
+     ],
+     [
+      "immR",
+      "C",
+      "E"
+     ],
+     [
+      "notEnd",
+      "B"
+     ],
+     [
+      "leftOf",
+      "C",
+      "F"
+     ]
+    ],
+    "perm": [
+     "A",
+     "B",
+     "E",
+     "C",
+     "F",
+     "D"
+    ]
+   },
+   "answer": "1st from the left"
+  },
+  {
+   "id": "seating-arrangement-089",
+   "kind": "seat",
+   "args": {
+    "type": 9,
+    "n": 6,
+    "clues": [
+     [
+      "between",
+      "F",
+      "A",
+      "E"
+     ],
+     [
+      "between",
+      "E",
+      "A",
+      "B"
+     ],
+     [
+      "secL",
+      "D",
+      "C"
+     ],
+     [
+      "rightOf",
+      "E",
+      "B"
+     ],
+     [
+      "endR",
+      "A"
+     ],
+     [
+      "between",
+      "E",
+      "B",
+      "C"
+     ],
+     [
+      "rightOf",
+      "E",
+      "D"
+     ]
+    ],
+    "perm": [
+     "B",
+     "D",
+     "E",
+     "C",
+     "F",
+     "A"
+    ]
+   },
+   "answer": "2nd from the left"
+  },
+  {
+   "id": "seating-arrangement-090",
+   "kind": "seat",
+   "args": {
+    "type": 9,
+    "n": 6,
+    "clues": [
+     [
+      "notAdj",
+      "C",
+      "E"
+     ],
+     [
+      "between",
+      "C",
+      "D",
+      "F"
+     ],
+     [
+      "immR",
+      "E",
+      "B"
+     ],
+     [
+      "leftOf",
+      "D",
+      "F"
+     ],
+     [
+      "immR",
+      "B",
+      "F"
+     ],
+     [
+      "between",
+      "F",
+      "B",
+      "C"
+     ],
+     [
+      "immR",
+      "D",
+      "A"
+     ]
+    ],
+    "perm": [
+     "A",
+     "D",
+     "C",
+     "F",
+     "B",
+     "E"
+    ]
+   },
+   "answer": "1st from the left"
+  },
+  {
+   "id": "seating-arrangement-091",
+   "kind": "seat",
+   "args": {
+    "type": 10,
+    "n": 5,
+    "clues": [
+     [
+      "secR",
+      "C",
+      "A"
+     ],
+     [
+      "notEnd",
+      "C"
+     ],
+     [
+      "between",
+      "C",
+      "A",
+      "B"
+     ],
+     [
+      "leftOf",
+      "C",
+      "B"
+     ],
+     [
+      "secR",
+      "B",
+      "C"
+     ],
+     [
+      "notAdj",
+      "B",
+      "A"
+     ],
+     [
+      "secR",
+      "D",
+      "E"
+     ]
+    ],
+    "perm": [
+     "A",
+     "E",
+     "C",
+     "D",
+     "B"
+    ]
+   },
+   "answer": "A and B"
+  },
+  {
+   "id": "seating-arrangement-092",
+   "kind": "seat",
+   "args": {
+    "type": 10,
+    "n": 5,
+    "clues": [
+     [
+      "secL",
+      "A",
+      "B"
+     ],
+     [
+      "leftOf",
+      "E",
+      "B"
+     ],
+     [
+      "position",
+      "E",
+      3
+     ],
+     [
+      "rightOf",
+      "C",
+      "B"
+     ]
+    ],
+    "perm": [
+     "D",
+     "A",
+     "E",
+     "B",
+     "C"
+    ]
+   },
+   "answer": "D and C"
+  },
+  {
+   "id": "seating-arrangement-093",
+   "kind": "seat",
+   "args": {
+    "type": 10,
+    "n": 5,
+    "clues": [
+     [
+      "secL",
+      "A",
+      "C"
+     ],
+     [
+      "rightOf",
+      "B",
+      "E"
+     ],
+     [
+      "notAdj",
+      "D",
+      "C"
+     ],
+     [
+      "notEnd",
+      "B"
+     ],
+     [
+      "secR",
+      "A",
+      "D"
+     ]
+    ],
+    "perm": [
+     "D",
+     "E",
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   "answer": "D and C"
+  },
+  {
+   "id": "seating-arrangement-094",
+   "kind": "seat",
+   "args": {
+    "type": 10,
+    "n": 5,
+    "clues": [
+     [
+      "between",
+      "C",
+      "B",
+      "A"
+     ],
+     [
+      "endR",
+      "A"
+     ],
+     [
+      "between",
+      "C",
+      "A",
+      "B"
+     ],
+     [
+      "notAdj",
+      "E",
+      "A"
+     ],
+     [
+      "between",
+      "B",
+      "C",
+      "E"
+     ],
+     [
+      "secL",
+      "D",
+      "B"
+     ]
+    ],
+    "perm": [
+     "D",
+     "E",
+     "B",
+     "C",
+     "A"
+    ]
+   },
+   "answer": "D and A"
+  },
+  {
+   "id": "seating-arrangement-095",
+   "kind": "seat",
+   "args": {
+    "type": 10,
+    "n": 5,
+    "clues": [
+     [
+      "between",
+      "B",
+      "A",
+      "D"
+     ],
+     [
+      "between",
+      "A",
+      "C",
+      "E"
+     ],
+     [
+      "leftOf",
+      "D",
+      "B"
+     ],
+     [
+      "position",
+      "E",
+      5
+     ],
+     [
+      "notAdj",
+      "D",
+      "E"
+     ],
+     [
+      "endL",
+      "D"
+     ],
+     [
+      "position",
+      "B",
+      3
+     ]
+    ],
+    "perm": [
+     "D",
+     "C",
+     "B",
+     "A",
+     "E"
+    ]
+   },
+   "answer": "D and E"
+  },
+  {
+   "id": "seating-arrangement-096",
+   "kind": "seat",
+   "args": {
+    "type": 10,
+    "n": 5,
+    "clues": [
+     [
+      "secL",
+      "E",
+      "C"
+     ],
+     [
+      "notEnd",
+      "D"
+     ],
+     [
+      "between",
+      "E",
+      "A",
+      "D"
+     ],
+     [
+      "immR",
+      "D",
+      "E"
+     ],
+     [
+      "between",
+      "E",
+      "A",
+      "C"
+     ],
+     [
+      "immL",
+      "B",
+      "E"
+     ]
+    ],
+    "perm": [
+     "A",
+     "B",
+     "E",
+     "D",
+     "C"
+    ]
+   },
+   "answer": "A and C"
+  },
+  {
+   "id": "seating-arrangement-097",
+   "kind": "seat",
+   "args": {
+    "type": 10,
+    "n": 5,
+    "clues": [
+     [
+      "notAdj",
+      "A",
+      "D"
+     ],
+     [
+      "secR",
+      "B",
+      "A"
+     ],
+     [
+      "notAdj",
+      "C",
+      "D"
+     ],
+     [
+      "between",
+      "B",
+      "A",
+      "D"
+     ],
+     [
+      "leftOf",
+      "A",
+      "C"
+     ],
+     [
+      "notAdj",
+      "B",
+      "D"
+     ]
+    ],
+    "perm": [
+     "A",
+     "C",
+     "B",
+     "E",
+     "D"
+    ]
+   },
+   "answer": "A and D"
+  },
+  {
+   "id": "seating-arrangement-098",
+   "kind": "seat",
+   "args": {
+    "type": 10,
+    "n": 5,
+    "clues": [
+     [
+      "leftOf",
+      "A",
+      "C"
+     ],
+     [
+      "secL",
+      "D",
+      "E"
+     ],
+     [
+      "between",
+      "D",
+      "B",
+      "A"
+     ],
+     [
+      "position",
+      "D",
+      2
+     ],
+     [
+      "immR",
+      "B",
+      "D"
+     ]
+    ],
+    "perm": [
+     "A",
+     "D",
+     "B",
+     "E",
+     "C"
+    ]
+   },
+   "answer": "A and C"
+  },
+  {
+   "id": "seating-arrangement-099",
+   "kind": "seat",
+   "args": {
+    "type": 10,
+    "n": 5,
+    "clues": [
+     [
+      "notEnd",
+      "B"
+     ],
+     [
+      "between",
+      "A",
+      "D",
+      "B"
+     ],
+     [
+      "immR",
+      "B",
+      "E"
+     ],
+     [
+      "immL",
+      "A",
+      "D"
+     ],
+     [
+      "position",
+      "E",
+      2
+     ]
+    ],
+    "perm": [
+     "C",
+     "E",
+     "B",
+     "A",
+     "D"
+    ]
+   },
+   "answer": "C and D"
+  },
+  {
+   "id": "seating-arrangement-100",
+   "kind": "seat",
+   "args": {
+    "type": 10,
+    "n": 5,
+    "clues": [
+     [
+      "leftOf",
+      "C",
+      "A"
+     ],
+     [
+      "between",
+      "C",
+      "E",
+      "D"
+     ],
+     [
+      "immL",
+      "D",
+      "C"
+     ],
+     [
+      "immR",
+      "A",
+      "E"
+     ],
+     [
+      "rightOf",
+      "B",
+      "D"
+     ],
+     [
+      "notAdj",
+      "A",
+      "B"
+     ]
+    ],
+    "perm": [
+     "D",
+     "C",
+     "B",
+     "E",
+     "A"
+    ]
+   },
+   "answer": "D and A"
+  }
+ ]
+}

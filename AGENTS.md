@@ -5237,3 +5237,47 @@ explanation prints the key, zero exact duplicates.
 - Counts rebuilt: `data/counts.json` examsTotal 68,817; hero updated to
   **97,554 questions / 968 topics / 21 PDFs** on both `index.html` and
   `as/index.html`.
+
+## Session record — Assam Police Combo, analytical reasoning first four topics (400 items, Nov 2026)
+
+- Built 100 bilingual items each for `syllogism`, `statement-conclusion`,
+  `venn-diagrams` and `seating-arrangement` under
+  `logical-reasoning/analytical-reasoning`.
+- Ten question types per bank, ten items each:
+  - Syllogism: ten standard categorical moods (Barbara, Celarent, Darii,
+    Ferio, Cesare, Camestres, Disamis, Datisi, Bocardo, Ferison), each over
+    ten different term triples.
+  - Statement–conclusion: all, no and some statements; named-person
+    membership; conditional *modus ponens* and affirming-the-consequent
+    patterns; all four answer choices (only I, only II, both, neither).
+  - Venn diagrams: three separate; nested chain; containment plus separate;
+    containment plus outer overlap; containment plus inner overlap; two
+    separate inside a third; two overlapping inside a third; two overlapping
+    plus separate; three mutually overlapping; one circle overlapping two
+    separate circles.
+  - Seating arrangement: middle seat, extreme left, extreme right, immediate
+    right/left, second right/left, between two people, position from the
+    left, and the pair at the two ends. All puzzles are linear rows facing
+    north, with five or six people.
+- Generator: `tools/gen-combo-analytical-4.py`; verifier:
+  `tools/verify-combo-analytical-4.py`; renderer:
+  `tools/render-combo-analytical.py`; verification note:
+  `tools/verification/combo-analytical-reasoning.md`.
+- Owner rule reasserted: every answer and explanation must be correct. The
+  syllogism bank is checked by a finite set model; the seating bank is
+  independently re-solved from its clues; Venn keys are checked against the
+  stored relationship pattern; statement–conclusion keys are checked against
+  their fixed logical template.
+- QA: 400/400 four distinct options in both languages, 400/400 key matches,
+  400/400 explanations print the key, key spread 25/25/25/25 per bank, 0
+  duplicate stems inside a bank, 0 exact duplicate stems elsewhere under
+  `data/` after prefixing statement–conclusion questions with “Read the
+  following statements carefully.”.
+- Corrections during QA: fixed tuple rendering in syllogism premises,
+  replaced substring replacement of A/B/C in explanations with placeholders,
+  removed “an roses / a flowers” grammar, fixed Venn option/stem duplicates,
+  and fixed seating answer parsing in the verifier.
+- Counts rebuilt: `data/counts.json` examsTotal 69,213; hero updated to
+  **97,950 questions / 968 topics / 21 PDFs** on both `index.html` and
+  `as/index.html`. Static pages: 100 `qa-item` blocks on each of the eight
+  new EN/AS leaf pages.

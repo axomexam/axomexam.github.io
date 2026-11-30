@@ -2,13 +2,913 @@
   {
     "id": "syllogism-001",
     "q": {
-      "en": "All roses are flowers. All flowers are plants. Which conclusion follows?",
-      "as": "সকলো গোলাপ ফুল। সকলো ফুল উদ্ভিদ। কোনটো সিদ্ধান্ত সত্য?"
+      "en": "Statements: All roses are flowers. All flowers are plants. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো গোলাপ ফুল। সকলো ফুল উদ্ভিদ। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
     },
     "options": [
       {
+        "en": "All flowers are roses.",
+        "as": "সকলো ফুল গোলাপ।"
+      },
+      {
         "en": "All plants are roses.",
         "as": "সকলো উদ্ভিদ গোলাপ।"
+      },
+      {
+        "en": "All plants are flowers.",
+        "as": "সকলো উদ্ভিদ ফুল।"
+      },
+      {
+        "en": "All roses are plants.",
+        "as": "সকলো গোলাপ উদ্ভিদ।"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "All roses are flowers and all flowers are plants, so the group of roses is inside the group of plants.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “সকলো গোলাপ উদ্ভিদ।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-002",
+    "q": {
+      "en": "Statements: All dogs are mammals. All mammals are animals. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো কুকুৰ স্তন্যপায়ী। সকলো স্তন্যপায়ী প্ৰাণী। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All mammals are dogs.",
+        "as": "সকলো স্তন্যপায়ী কুকুৰ।"
+      },
+      {
+        "en": "All dogs are animals.",
+        "as": "সকলো কুকুৰ প্ৰাণী।"
+      },
+      {
+        "en": "All animals are dogs.",
+        "as": "সকলো প্ৰাণী কুকুৰ।"
+      },
+      {
+        "en": "All animals are mammals.",
+        "as": "সকলো প্ৰাণী স্তন্যপায়ী।"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "All dogs are mammals and all mammals are animals, so the group of dogs is inside the group of animals.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “সকলো কুকুৰ প্ৰাণী।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-003",
+    "q": {
+      "en": "Statements: All cars are vehicles. All vehicles are machines. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো গাড়ী বাহন। সকলো বাহন যন্ত্ৰ। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All cars are machines.",
+        "as": "সকলো গাড়ী যন্ত্ৰ।"
+      },
+      {
+        "en": "All vehicles are cars.",
+        "as": "সকলো বাহন গাড়ী।"
+      },
+      {
+        "en": "All machines are cars.",
+        "as": "সকলো যন্ত্ৰ গাড়ী।"
+      },
+      {
+        "en": "All machines are vehicles.",
+        "as": "সকলো যন্ত্ৰ বাহন।"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "All cars are vehicles and all vehicles are machines, so the group of cars is inside the group of machines.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “সকলো গাড়ী যন্ত্ৰ।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-004",
+    "q": {
+      "en": "Statements: All teachers are graduates. All graduates are professionals. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো শিক্ষক স্নাতক। সকলো স্নাতক পেছাদাৰী। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All graduates are teachers.",
+        "as": "সকলো স্নাতক শিক্ষক।"
+      },
+      {
+        "en": "All professionals are teachers.",
+        "as": "সকলো পেছাদাৰী শিক্ষক।"
+      },
+      {
+        "en": "All teachers are professionals.",
+        "as": "সকলো শিক্ষক পেছাদাৰী।"
+      },
+      {
+        "en": "All professionals are graduates.",
+        "as": "সকলো পেছাদাৰী স্নাতক।"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "All teachers are graduates and all graduates are professionals, so the group of teachers is inside the group of professionals.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “সকলো শিক্ষক পেছাদাৰী।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-005",
+    "q": {
+      "en": "Statements: All doctors are men. All men are humans. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো চিকিৎসক পুৰুষ। সকলো পুৰুষ মানুহ। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All men are doctors.",
+        "as": "সকলো পুৰুষ চিকিৎসক।"
+      },
+      {
+        "en": "All humans are doctors.",
+        "as": "সকলো মানুহ চিকিৎসক।"
+      },
+      {
+        "en": "All doctors are humans.",
+        "as": "সকলো চিকিৎসক মানুহ।"
+      },
+      {
+        "en": "All humans are men.",
+        "as": "সকলো মানুহ পুৰুষ।"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "All doctors are men and all men are humans, so the group of doctors is inside the group of humans.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “সকলো চিকিৎসক মানুহ।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-006",
+    "q": {
+      "en": "Statements: All pens are stationery. All stationery are objects. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো কলম লিখনসামগ্ৰী। সকলো লিখনসামগ্ৰী বস্তু। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All stationery are pens.",
+        "as": "সকলো লিখনসামগ্ৰী কলম।"
+      },
+      {
+        "en": "All pens are objects.",
+        "as": "সকলো কলম বস্তু।"
+      },
+      {
+        "en": "All objects are pens.",
+        "as": "সকলো বস্তু কলম।"
+      },
+      {
+        "en": "All objects are stationery.",
+        "as": "সকলো বস্তু লিখনসামগ্ৰী।"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "All pens are stationery and all stationery are objects, so the group of pens is inside the group of objects.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “সকলো কলম বস্তু।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-007",
+    "q": {
+      "en": "Statements: All mangoes are fruits. All fruits are foods. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো আম ফল। সকলো ফল খাদ্য। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All fruits are mangoes.",
+        "as": "সকলো ফল আম।"
+      },
+      {
+        "en": "All foods are mangoes.",
+        "as": "সকলো খাদ্য আম।"
+      },
+      {
+        "en": "All foods are fruits.",
+        "as": "সকলো খাদ্য ফল।"
+      },
+      {
+        "en": "All mangoes are foods.",
+        "as": "সকলো আম খাদ্য।"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "All mangoes are fruits and all fruits are foods, so the group of mangoes is inside the group of foods.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “সকলো আম খাদ্য।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-008",
+    "q": {
+      "en": "Statements: All singers are artists. All artists are performers. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো গায়ক শিল্পী। সকলো শিল্পী পৰিবেশক। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All artists are singers.",
+        "as": "সকলো শিল্পী গায়ক।"
+      },
+      {
+        "en": "All singers are performers.",
+        "as": "সকলো গায়ক পৰিবেশক।"
+      },
+      {
+        "en": "All performers are singers.",
+        "as": "সকলো পৰিবেশক গায়ক।"
+      },
+      {
+        "en": "All performers are artists.",
+        "as": "সকলো পৰিবেশক শিল্পী।"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "All singers are artists and all artists are performers, so the group of singers is inside the group of performers.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “সকলো গায়ক পৰিবেশক।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-009",
+    "q": {
+      "en": "Statements: All lawyers are graduates. All graduates are citizens. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো অধিবক্তা স্নাতক। সকলো স্নাতক নাগৰিক। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All graduates are lawyers.",
+        "as": "সকলো স্নাতক অধিবক্তা।"
+      },
+      {
+        "en": "All citizens are lawyers.",
+        "as": "সকলো নাগৰিক অধিবক্তা।"
+      },
+      {
+        "en": "All lawyers are citizens.",
+        "as": "সকলো অধিবক্তা নাগৰিক।"
+      },
+      {
+        "en": "All citizens are graduates.",
+        "as": "সকলো নাগৰিক স্নাতক।"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "All lawyers are graduates and all graduates are citizens, so the group of lawyers is inside the group of citizens.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “সকলো অধিবক্তা নাগৰিক।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-010",
+    "q": {
+      "en": "Statements: All sparrows are birds. All birds are animals. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো চৰাই পক্ষী। সকলো পক্ষী প্ৰাণী। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All sparrows are animals.",
+        "as": "সকলো চৰাই প্ৰাণী।"
+      },
+      {
+        "en": "All birds are sparrows.",
+        "as": "সকলো পক্ষী চৰাই।"
+      },
+      {
+        "en": "All animals are sparrows.",
+        "as": "সকলো প্ৰাণী চৰাই।"
+      },
+      {
+        "en": "All animals are birds.",
+        "as": "সকলো প্ৰাণী পক্ষী।"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "All sparrows are birds and all birds are animals, so the group of sparrows is inside the group of animals.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “সকলো চৰাই প্ৰাণী।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-011",
+    "q": {
+      "en": "Statements: No roses are flowers. All plants are roses. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো গোলাপ ফুল নহয়। সকলো উদ্ভিদ গোলাপ। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All roses are flowers.",
+        "as": "সকলো গোলাপ ফুল।"
+      },
+      {
+        "en": "All roses are plants.",
+        "as": "সকলো গোলাপ উদ্ভিদ।"
+      },
+      {
+        "en": "All flowers are roses.",
+        "as": "সকলো ফুল গোলাপ।"
+      },
+      {
+        "en": "No plants are flowers.",
+        "as": "কোনো উদ্ভিদ ফুল নহয়।"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "No roses are flowers and all plants are roses, so the group of plants is inside roses, which is separate from flowers.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কোনো উদ্ভিদ ফুল নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-012",
+    "q": {
+      "en": "Statements: No dogs are mammals. All animals are dogs. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো কুকুৰ স্তন্যপায়ী নহয়। সকলো প্ৰাণী কুকুৰ। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All dogs are mammals.",
+        "as": "সকলো কুকুৰ স্তন্যপায়ী।"
+      },
+      {
+        "en": "All dogs are animals.",
+        "as": "সকলো কুকুৰ প্ৰাণী।"
+      },
+      {
+        "en": "All mammals are dogs.",
+        "as": "সকলো স্তন্যপায়ী কুকুৰ।"
+      },
+      {
+        "en": "No animals are mammals.",
+        "as": "কোনো প্ৰাণী স্তন্যপায়ী নহয়।"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "No dogs are mammals and all animals are dogs, so the group of animals is inside dogs, which is separate from mammals.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কোনো প্ৰাণী স্তন্যপায়ী নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-013",
+    "q": {
+      "en": "Statements: No cars are vehicles. All machines are cars. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো গাড়ী বাহন নহয়। সকলো যন্ত্ৰ গাড়ী। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "No machines are vehicles.",
+        "as": "কোনো যন্ত্ৰ বাহন নহয়।"
+      },
+      {
+        "en": "All cars are vehicles.",
+        "as": "সকলো গাড়ী বাহন।"
+      },
+      {
+        "en": "All cars are machines.",
+        "as": "সকলো গাড়ী যন্ত্ৰ।"
+      },
+      {
+        "en": "All vehicles are cars.",
+        "as": "সকলো বাহন গাড়ী।"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "No cars are vehicles and all machines are cars, so the group of machines is inside cars, which is separate from vehicles.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কোনো যন্ত্ৰ বাহন নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-014",
+    "q": {
+      "en": "Statements: No teachers are graduates. All professionals are teachers. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো শিক্ষক স্নাতক নহয়। সকলো পেছাদাৰী শিক্ষক। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All teachers are graduates.",
+        "as": "সকলো শিক্ষক স্নাতক।"
+      },
+      {
+        "en": "All teachers are professionals.",
+        "as": "সকলো শিক্ষক পেছাদাৰী।"
+      },
+      {
+        "en": "All graduates are teachers.",
+        "as": "সকলো স্নাতক শিক্ষক।"
+      },
+      {
+        "en": "No professionals are graduates.",
+        "as": "কোনো পেছাদাৰী স্নাতক নহয়।"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "No teachers are graduates and all professionals are teachers, so the group of professionals is inside teachers, which is separate from graduates.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কোনো পেছাদাৰী স্নাতক নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-015",
+    "q": {
+      "en": "Statements: No doctors are men. All humans are doctors. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো চিকিৎসক পুৰুষ নহয়। সকলো মানুহ চিকিৎসক। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All doctors are men.",
+        "as": "সকলো চিকিৎসক পুৰুষ।"
+      },
+      {
+        "en": "All doctors are humans.",
+        "as": "সকলো চিকিৎসক মানুহ।"
+      },
+      {
+        "en": "No humans are men.",
+        "as": "কোনো মানুহ পুৰুষ নহয়।"
+      },
+      {
+        "en": "All men are doctors.",
+        "as": "সকলো পুৰুষ চিকিৎসক।"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "No doctors are men and all humans are doctors, so the group of humans is inside doctors, which is separate from men.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কোনো মানুহ পুৰুষ নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-016",
+    "q": {
+      "en": "Statements: No pens are stationery. All objects are pens. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো কলম লিখনসামগ্ৰী নহয়। সকলো বস্তু কলম। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "No objects are stationery.",
+        "as": "কোনো বস্তু লিখনসামগ্ৰী নহয়।"
+      },
+      {
+        "en": "All pens are stationery.",
+        "as": "সকলো কলম লিখনসামগ্ৰী।"
+      },
+      {
+        "en": "All pens are objects.",
+        "as": "সকলো কলম বস্তু।"
+      },
+      {
+        "en": "All stationery are pens.",
+        "as": "সকলো লিখনসামগ্ৰী কলম।"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "No pens are stationery and all objects are pens, so the group of objects is inside pens, which is separate from stationery.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কোনো বস্তু লিখনসামগ্ৰী নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-017",
+    "q": {
+      "en": "Statements: No mangoes are fruits. All foods are mangoes. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো আম ফল নহয়। সকলো খাদ্য আম। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All mangoes are fruits.",
+        "as": "সকলো আম ফল।"
+      },
+      {
+        "en": "No foods are fruits.",
+        "as": "কোনো খাদ্য ফল নহয়।"
+      },
+      {
+        "en": "All mangoes are foods.",
+        "as": "সকলো আম খাদ্য।"
+      },
+      {
+        "en": "All fruits are mangoes.",
+        "as": "সকলো ফল আম।"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "No mangoes are fruits and all foods are mangoes, so the group of foods is inside mangoes, which is separate from fruits.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কোনো খাদ্য ফল নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-018",
+    "q": {
+      "en": "Statements: No singers are artists. All performers are singers. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো গায়ক শিল্পী নহয়। সকলো পৰিবেশক গায়ক। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All singers are artists.",
+        "as": "সকলো গায়ক শিল্পী।"
+      },
+      {
+        "en": "No performers are artists.",
+        "as": "কোনো পৰিবেশক শিল্পী নহয়।"
+      },
+      {
+        "en": "All singers are performers.",
+        "as": "সকলো গায়ক পৰিবেশক।"
+      },
+      {
+        "en": "All artists are singers.",
+        "as": "সকলো শিল্পী গায়ক।"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "No singers are artists and all performers are singers, so the group of performers is inside singers, which is separate from artists.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কোনো পৰিবেশক শিল্পী নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-019",
+    "q": {
+      "en": "Statements: No lawyers are graduates. All citizens are lawyers. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো অধিবক্তা স্নাতক নহয়। সকলো নাগৰিক অধিবক্তা। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All lawyers are graduates.",
+        "as": "সকলো অধিবক্তা স্নাতক।"
+      },
+      {
+        "en": "All lawyers are citizens.",
+        "as": "সকলো অধিবক্তা নাগৰিক।"
+      },
+      {
+        "en": "No citizens are graduates.",
+        "as": "কোনো নাগৰিক স্নাতক নহয়।"
+      },
+      {
+        "en": "All graduates are lawyers.",
+        "as": "সকলো স্নাতক অধিবক্তা।"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "No lawyers are graduates and all citizens are lawyers, so the group of citizens is inside lawyers, which is separate from graduates.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কোনো নাগৰিক স্নাতক নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-020",
+    "q": {
+      "en": "Statements: No sparrows are birds. All animals are sparrows. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো চৰাই পক্ষী নহয়। সকলো প্ৰাণী চৰাই। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "No animals are birds.",
+        "as": "কোনো প্ৰাণী পক্ষী নহয়।"
+      },
+      {
+        "en": "All sparrows are birds.",
+        "as": "সকলো চৰাই পক্ষী।"
+      },
+      {
+        "en": "All sparrows are animals.",
+        "as": "সকলো চৰাই প্ৰাণী।"
+      },
+      {
+        "en": "All birds are sparrows.",
+        "as": "সকলো পক্ষী চৰাই।"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "No sparrows are birds and all animals are sparrows, so the group of animals is inside sparrows, which is separate from birds.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কোনো প্ৰাণী পক্ষী নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-021",
+    "q": {
+      "en": "Statements: All roses are flowers. Some plants are roses. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো গোলাপ ফুল। কিছু উদ্ভিদ গোলাপ। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "Some plants are flowers.",
+        "as": "কিছু উদ্ভিদ ফুল।"
+      },
+      {
+        "en": "All roses are plants.",
+        "as": "সকলো গোলাপ উদ্ভিদ।"
+      },
+      {
+        "en": "All flowers are roses.",
+        "as": "সকলো ফুল গোলাপ।"
+      },
+      {
+        "en": "All flowers are plants.",
+        "as": "সকলো ফুল উদ্ভিদ।"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "All roses are flowers and some plants are roses, so the members of plants that are roses are also flowers.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু উদ্ভিদ ফুল।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-022",
+    "q": {
+      "en": "Statements: All dogs are mammals. Some animals are dogs. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো কুকুৰ স্তন্যপায়ী। কিছু প্ৰাণী কুকুৰ। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All dogs are animals.",
+        "as": "সকলো কুকুৰ প্ৰাণী।"
+      },
+      {
+        "en": "Some animals are mammals.",
+        "as": "কিছু প্ৰাণী স্তন্যপায়ী।"
+      },
+      {
+        "en": "All mammals are dogs.",
+        "as": "সকলো স্তন্যপায়ী কুকুৰ।"
+      },
+      {
+        "en": "All mammals are animals.",
+        "as": "সকলো স্তন্যপায়ী প্ৰাণী।"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "All dogs are mammals and some animals are dogs, so the members of animals that are dogs are also mammals.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু প্ৰাণী স্তন্যপায়ী।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-023",
+    "q": {
+      "en": "Statements: All cars are vehicles. Some machines are cars. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো গাড়ী বাহন। কিছু যন্ত্ৰ গাড়ী। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All cars are machines.",
+        "as": "সকলো গাড়ী যন্ত্ৰ।"
+      },
+      {
+        "en": "All vehicles are cars.",
+        "as": "সকলো বাহন গাড়ী।"
+      },
+      {
+        "en": "Some machines are vehicles.",
+        "as": "কিছু যন্ত্ৰ বাহন।"
+      },
+      {
+        "en": "All vehicles are machines.",
+        "as": "সকলো বাহন যন্ত্ৰ।"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "All cars are vehicles and some machines are cars, so the members of machines that are cars are also vehicles.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু যন্ত্ৰ বাহন।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-024",
+    "q": {
+      "en": "Statements: All teachers are graduates. Some professionals are teachers. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো শিক্ষক স্নাতক। কিছু পেছাদাৰী শিক্ষক। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All teachers are professionals.",
+        "as": "সকলো শিক্ষক পেছাদাৰী।"
+      },
+      {
+        "en": "Some professionals are graduates.",
+        "as": "কিছু পেছাদাৰী স্নাতক।"
+      },
+      {
+        "en": "All graduates are teachers.",
+        "as": "সকলো স্নাতক শিক্ষক।"
+      },
+      {
+        "en": "All graduates are professionals.",
+        "as": "সকলো স্নাতক পেছাদাৰী।"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "All teachers are graduates and some professionals are teachers, so the members of professionals that are teachers are also graduates.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু পেছাদাৰী স্নাতক।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-025",
+    "q": {
+      "en": "Statements: All doctors are men. Some humans are doctors. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো চিকিৎসক পুৰুষ। কিছু মানুহ চিকিৎসক। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All doctors are humans.",
+        "as": "সকলো চিকিৎসক মানুহ।"
+      },
+      {
+        "en": "All men are doctors.",
+        "as": "সকলো পুৰুষ চিকিৎসক।"
+      },
+      {
+        "en": "Some humans are men.",
+        "as": "কিছু মানুহ পুৰুষ।"
+      },
+      {
+        "en": "All men are humans.",
+        "as": "সকলো পুৰুষ মানুহ।"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "All doctors are men and some humans are doctors, so the members of humans that are doctors are also men.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু মানুহ পুৰুষ।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-026",
+    "q": {
+      "en": "Statements: All pens are stationery. Some objects are pens. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো কলম লিখনসামগ্ৰী। কিছু বস্তু কলম। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All pens are objects.",
+        "as": "সকলো কলম বস্তু।"
+      },
+      {
+        "en": "All stationery are pens.",
+        "as": "সকলো লিখনসামগ্ৰী কলম।"
+      },
+      {
+        "en": "All stationery are objects.",
+        "as": "সকলো লিখনসামগ্ৰী বস্তু।"
+      },
+      {
+        "en": "Some objects are stationery.",
+        "as": "কিছু বস্তু লিখনসামগ্ৰী।"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "All pens are stationery and some objects are pens, so the members of objects that are pens are also stationery.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু বস্তু লিখনসামগ্ৰী।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-027",
+    "q": {
+      "en": "Statements: All mangoes are fruits. Some foods are mangoes. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো আম ফল। কিছু খাদ্য আম। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "Some foods are fruits.",
+        "as": "কিছু খাদ্য ফল।"
+      },
+      {
+        "en": "All mangoes are foods.",
+        "as": "সকলো আম খাদ্য।"
+      },
+      {
+        "en": "All fruits are mangoes.",
+        "as": "সকলো ফল আম।"
+      },
+      {
+        "en": "All fruits are foods.",
+        "as": "সকলো ফল খাদ্য।"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "All mangoes are fruits and some foods are mangoes, so the members of foods that are mangoes are also fruits.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু খাদ্য ফল।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-028",
+    "q": {
+      "en": "Statements: All singers are artists. Some performers are singers. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো গায়ক শিল্পী। কিছু পৰিবেশক গায়ক। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "Some performers are artists.",
+        "as": "কিছু পৰিবেশক শিল্পী।"
+      },
+      {
+        "en": "All singers are performers.",
+        "as": "সকলো গায়ক পৰিবেশক।"
+      },
+      {
+        "en": "All artists are singers.",
+        "as": "সকলো শিল্পী গায়ক।"
+      },
+      {
+        "en": "All artists are performers.",
+        "as": "সকলো শিল্পী পৰিবেশক।"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "All singers are artists and some performers are singers, so the members of performers that are singers are also artists.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু পৰিবেশক শিল্পী।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-029",
+    "q": {
+      "en": "Statements: All lawyers are graduates. Some citizens are lawyers. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো অধিবক্তা স্নাতক। কিছু নাগৰিক অধিবক্তা। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All lawyers are citizens.",
+        "as": "সকলো অধিবক্তা নাগৰিক।"
+      },
+      {
+        "en": "All graduates are lawyers.",
+        "as": "সকলো স্নাতক অধিবক্তা।"
+      },
+      {
+        "en": "All graduates are citizens.",
+        "as": "সকলো স্নাতক নাগৰিক।"
+      },
+      {
+        "en": "Some citizens are graduates.",
+        "as": "কিছু নাগৰিক স্নাতক।"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "All lawyers are graduates and some citizens are lawyers, so the members of citizens that are lawyers are also graduates.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু নাগৰিক স্নাতক।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-030",
+    "q": {
+      "en": "Statements: All sparrows are birds. Some animals are sparrows. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো চৰাই পক্ষী। কিছু প্ৰাণী চৰাই। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All sparrows are animals.",
+        "as": "সকলো চৰাই প্ৰাণী।"
+      },
+      {
+        "en": "All birds are sparrows.",
+        "as": "সকলো পক্ষী চৰাই।"
+      },
+      {
+        "en": "Some animals are birds.",
+        "as": "কিছু প্ৰাণী পক্ষী।"
+      },
+      {
+        "en": "All birds are animals.",
+        "as": "সকলো পক্ষী প্ৰাণী।"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "All sparrows are birds and some animals are sparrows, so the members of animals that are sparrows are also birds.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু প্ৰাণী পক্ষী।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-031",
+    "q": {
+      "en": "Statements: No roses are flowers. Some plants are roses. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো গোলাপ ফুল নহয়। কিছু উদ্ভিদ গোলাপ। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All roses are flowers.",
+        "as": "সকলো গোলাপ ফুল।"
       },
       {
         "en": "All roses are plants.",
@@ -19,14 +919,2084 @@
         "as": "কিছু উদ্ভিদ ফুল নহয়।"
       },
       {
-        "en": "No rose is a plant.",
-        "as": "কোনো গোলাপ উদ্ভিদ নহয়।"
+        "en": "All flowers are roses.",
+        "as": "সকলো ফুল গোলাপ।"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "No roses are flowers and some plants are roses, so the members of plants that are roses are not flowers.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু উদ্ভিদ ফুল নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-032",
+    "q": {
+      "en": "Statements: No dogs are mammals. Some animals are dogs. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো কুকুৰ স্তন্যপায়ী নহয়। কিছু প্ৰাণী কুকুৰ। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All dogs are mammals.",
+        "as": "সকলো কুকুৰ স্তন্যপায়ী।"
+      },
+      {
+        "en": "All dogs are animals.",
+        "as": "সকলো কুকুৰ প্ৰাণী।"
+      },
+      {
+        "en": "Some animals are not mammals.",
+        "as": "কিছু প্ৰাণী স্তন্যপায়ী নহয়।"
+      },
+      {
+        "en": "All mammals are dogs.",
+        "as": "সকলো স্তন্যপায়ী কুকুৰ।"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "No dogs are mammals and some animals are dogs, so the members of animals that are dogs are not mammals.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু প্ৰাণী স্তন্যপায়ী নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-033",
+    "q": {
+      "en": "Statements: No cars are vehicles. Some machines are cars. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো গাড়ী বাহন নহয়। কিছু যন্ত্ৰ গাড়ী। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All cars are vehicles.",
+        "as": "সকলো গাড়ী বাহন।"
+      },
+      {
+        "en": "All cars are machines.",
+        "as": "সকলো গাড়ী যন্ত্ৰ।"
+      },
+      {
+        "en": "All vehicles are cars.",
+        "as": "সকলো বাহন গাড়ী।"
+      },
+      {
+        "en": "Some machines are not vehicles.",
+        "as": "কিছু যন্ত্ৰ বাহন নহয়।"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "No cars are vehicles and some machines are cars, so the members of machines that are cars are not vehicles.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু যন্ত্ৰ বাহন নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-034",
+    "q": {
+      "en": "Statements: No teachers are graduates. Some professionals are teachers. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো শিক্ষক স্নাতক নহয়। কিছু পেছাদাৰী শিক্ষক। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All teachers are graduates.",
+        "as": "সকলো শিক্ষক স্নাতক।"
+      },
+      {
+        "en": "Some professionals are not graduates.",
+        "as": "কিছু পেছাদাৰী স্নাতক নহয়।"
+      },
+      {
+        "en": "All teachers are professionals.",
+        "as": "সকলো শিক্ষক পেছাদাৰী।"
+      },
+      {
+        "en": "All graduates are teachers.",
+        "as": "সকলো স্নাতক শিক্ষক।"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "If all roses are flowers and all flowers are plants, then all roses must be plants.",
-      "as": "যদি সকলো গোলাপ ফুল আৰু সকলো ফুল উদ্ভিদ, তেন্তে সকলো গোলাপ উদ্ভিদ হ'বই।"
+      "en": "No teachers are graduates and some professionals are teachers, so the members of professionals that are teachers are not graduates.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু পেছাদাৰী স্নাতক নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-035",
+    "q": {
+      "en": "Statements: No doctors are men. Some humans are doctors. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো চিকিৎসক পুৰুষ নহয়। কিছু মানুহ চিকিৎসক। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "Some humans are not men.",
+        "as": "কিছু মানুহ পুৰুষ নহয়।"
+      },
+      {
+        "en": "All doctors are men.",
+        "as": "সকলো চিকিৎসক পুৰুষ।"
+      },
+      {
+        "en": "All doctors are humans.",
+        "as": "সকলো চিকিৎসক মানুহ।"
+      },
+      {
+        "en": "All men are doctors.",
+        "as": "সকলো পুৰুষ চিকিৎসক।"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "No doctors are men and some humans are doctors, so the members of humans that are doctors are not men.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু মানুহ পুৰুষ নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-036",
+    "q": {
+      "en": "Statements: No pens are stationery. Some objects are pens. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো কলম লিখনসামগ্ৰী নহয়। কিছু বস্তু কলম। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All pens are stationery.",
+        "as": "সকলো কলম লিখনসামগ্ৰী।"
+      },
+      {
+        "en": "All pens are objects.",
+        "as": "সকলো কলম বস্তু।"
+      },
+      {
+        "en": "All stationery are pens.",
+        "as": "সকলো লিখনসামগ্ৰী কলম।"
+      },
+      {
+        "en": "Some objects are not stationery.",
+        "as": "কিছু বস্তু লিখনসামগ্ৰী নহয়।"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "No pens are stationery and some objects are pens, so the members of objects that are pens are not stationery.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু বস্তু লিখনসামগ্ৰী নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-037",
+    "q": {
+      "en": "Statements: No mangoes are fruits. Some foods are mangoes. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো আম ফল নহয়। কিছু খাদ্য আম। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All mangoes are fruits.",
+        "as": "সকলো আম ফল।"
+      },
+      {
+        "en": "All mangoes are foods.",
+        "as": "সকলো আম খাদ্য।"
+      },
+      {
+        "en": "All fruits are mangoes.",
+        "as": "সকলো ফল আম।"
+      },
+      {
+        "en": "Some foods are not fruits.",
+        "as": "কিছু খাদ্য ফল নহয়।"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "No mangoes are fruits and some foods are mangoes, so the members of foods that are mangoes are not fruits.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু খাদ্য ফল নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-038",
+    "q": {
+      "en": "Statements: No singers are artists. Some performers are singers. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো গায়ক শিল্পী নহয়। কিছু পৰিবেশক গায়ক। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All singers are artists.",
+        "as": "সকলো গায়ক শিল্পী।"
+      },
+      {
+        "en": "All singers are performers.",
+        "as": "সকলো গায়ক পৰিবেশক।"
+      },
+      {
+        "en": "Some performers are not artists.",
+        "as": "কিছু পৰিবেশক শিল্পী নহয়।"
+      },
+      {
+        "en": "All artists are singers.",
+        "as": "সকলো শিল্পী গায়ক।"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "No singers are artists and some performers are singers, so the members of performers that are singers are not artists.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু পৰিবেশক শিল্পী নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-039",
+    "q": {
+      "en": "Statements: No lawyers are graduates. Some citizens are lawyers. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো অধিবক্তা স্নাতক নহয়। কিছু নাগৰিক অধিবক্তা। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "Some citizens are not graduates.",
+        "as": "কিছু নাগৰিক স্নাতক নহয়।"
+      },
+      {
+        "en": "All lawyers are graduates.",
+        "as": "সকলো অধিবক্তা স্নাতক।"
+      },
+      {
+        "en": "All lawyers are citizens.",
+        "as": "সকলো অধিবক্তা নাগৰিক।"
+      },
+      {
+        "en": "All graduates are lawyers.",
+        "as": "সকলো স্নাতক অধিবক্তা।"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "No lawyers are graduates and some citizens are lawyers, so the members of citizens that are lawyers are not graduates.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু নাগৰিক স্নাতক নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-040",
+    "q": {
+      "en": "Statements: No sparrows are birds. Some animals are sparrows. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো চৰাই পক্ষী নহয়। কিছু প্ৰাণী চৰাই। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All sparrows are birds.",
+        "as": "সকলো চৰাই পক্ষী।"
+      },
+      {
+        "en": "All sparrows are animals.",
+        "as": "সকলো চৰাই প্ৰাণী।"
+      },
+      {
+        "en": "All birds are sparrows.",
+        "as": "সকলো পক্ষী চৰাই।"
+      },
+      {
+        "en": "Some animals are not birds.",
+        "as": "কিছু প্ৰাণী পক্ষী নহয়।"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "No sparrows are birds and some animals are sparrows, so the members of animals that are sparrows are not birds.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু প্ৰাণী পক্ষী নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-041",
+    "q": {
+      "en": "Statements: No roses are flowers. All plants are flowers. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো গোলাপ ফুল নহয়। সকলো উদ্ভিদ ফুল। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All roses are flowers.",
+        "as": "সকলো গোলাপ ফুল।"
+      },
+      {
+        "en": "No plants are roses.",
+        "as": "কোনো উদ্ভিদ গোলাপ নহয়।"
+      },
+      {
+        "en": "All roses are plants.",
+        "as": "সকলো গোলাপ উদ্ভিদ।"
+      },
+      {
+        "en": "All flowers are roses.",
+        "as": "সকলো ফুল গোলাপ।"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "No roses are flowers and all plants are flowers, so the group of plants is separate from roses.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কোনো উদ্ভিদ গোলাপ নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-042",
+    "q": {
+      "en": "Statements: No dogs are mammals. All animals are mammals. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো কুকুৰ স্তন্যপায়ী নহয়। সকলো প্ৰাণী স্তন্যপায়ী। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All dogs are mammals.",
+        "as": "সকলো কুকুৰ স্তন্যপায়ী।"
+      },
+      {
+        "en": "No animals are dogs.",
+        "as": "কোনো প্ৰাণী কুকুৰ নহয়।"
+      },
+      {
+        "en": "All dogs are animals.",
+        "as": "সকলো কুকুৰ প্ৰাণী।"
+      },
+      {
+        "en": "All mammals are dogs.",
+        "as": "সকলো স্তন্যপায়ী কুকুৰ।"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "No dogs are mammals and all animals are mammals, so the group of animals is separate from dogs.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কোনো প্ৰাণী কুকুৰ নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-043",
+    "q": {
+      "en": "Statements: No cars are vehicles. All machines are vehicles. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো গাড়ী বাহন নহয়। সকলো যন্ত্ৰ বাহন। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All cars are vehicles.",
+        "as": "সকলো গাড়ী বাহন।"
+      },
+      {
+        "en": "All cars are machines.",
+        "as": "সকলো গাড়ী যন্ত্ৰ।"
+      },
+      {
+        "en": "All vehicles are cars.",
+        "as": "সকলো বাহন গাড়ী।"
+      },
+      {
+        "en": "No machines are cars.",
+        "as": "কোনো যন্ত্ৰ গাড়ী নহয়।"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "No cars are vehicles and all machines are vehicles, so the group of machines is separate from cars.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কোনো যন্ত্ৰ গাড়ী নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-044",
+    "q": {
+      "en": "Statements: No teachers are graduates. All professionals are graduates. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো শিক্ষক স্নাতক নহয়। সকলো পেছাদাৰী স্নাতক। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All teachers are graduates.",
+        "as": "সকলো শিক্ষক স্নাতক।"
+      },
+      {
+        "en": "No professionals are teachers.",
+        "as": "কোনো পেছাদাৰী শিক্ষক নহয়।"
+      },
+      {
+        "en": "All teachers are professionals.",
+        "as": "সকলো শিক্ষক পেছাদাৰী।"
+      },
+      {
+        "en": "All graduates are teachers.",
+        "as": "সকলো স্নাতক শিক্ষক।"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "No teachers are graduates and all professionals are graduates, so the group of professionals is separate from teachers.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কোনো পেছাদাৰী শিক্ষক নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-045",
+    "q": {
+      "en": "Statements: No doctors are men. All humans are men. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো চিকিৎসক পুৰুষ নহয়। সকলো মানুহ পুৰুষ। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All doctors are men.",
+        "as": "সকলো চিকিৎসক পুৰুষ।"
+      },
+      {
+        "en": "All doctors are humans.",
+        "as": "সকলো চিকিৎসক মানুহ।"
+      },
+      {
+        "en": "All men are doctors.",
+        "as": "সকলো পুৰুষ চিকিৎসক।"
+      },
+      {
+        "en": "No humans are doctors.",
+        "as": "কোনো মানুহ চিকিৎসক নহয়।"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "No doctors are men and all humans are men, so the group of humans is separate from doctors.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কোনো মানুহ চিকিৎসক নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-046",
+    "q": {
+      "en": "Statements: No pens are stationery. All objects are stationery. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো কলম লিখনসামগ্ৰী নহয়। সকলো বস্তু লিখনসামগ্ৰী। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All pens are stationery.",
+        "as": "সকলো কলম লিখনসামগ্ৰী।"
+      },
+      {
+        "en": "No objects are pens.",
+        "as": "কোনো বস্তু কলম নহয়।"
+      },
+      {
+        "en": "All pens are objects.",
+        "as": "সকলো কলম বস্তু।"
+      },
+      {
+        "en": "All stationery are pens.",
+        "as": "সকলো লিখনসামগ্ৰী কলম।"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "No pens are stationery and all objects are stationery, so the group of objects is separate from pens.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কোনো বস্তু কলম নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-047",
+    "q": {
+      "en": "Statements: No mangoes are fruits. All foods are fruits. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো আম ফল নহয়। সকলো খাদ্য ফল। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All mangoes are fruits.",
+        "as": "সকলো আম ফল।"
+      },
+      {
+        "en": "All mangoes are foods.",
+        "as": "সকলো আম খাদ্য।"
+      },
+      {
+        "en": "All fruits are mangoes.",
+        "as": "সকলো ফল আম।"
+      },
+      {
+        "en": "No foods are mangoes.",
+        "as": "কোনো খাদ্য আম নহয়।"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "No mangoes are fruits and all foods are fruits, so the group of foods is separate from mangoes.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কোনো খাদ্য আম নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-048",
+    "q": {
+      "en": "Statements: No singers are artists. All performers are artists. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো গায়ক শিল্পী নহয়। সকলো পৰিবেশক শিল্পী। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All singers are artists.",
+        "as": "সকলো গায়ক শিল্পী।"
+      },
+      {
+        "en": "All singers are performers.",
+        "as": "সকলো গায়ক পৰিবেশক।"
+      },
+      {
+        "en": "All artists are singers.",
+        "as": "সকলো শিল্পী গায়ক।"
+      },
+      {
+        "en": "No performers are singers.",
+        "as": "কোনো পৰিবেশক গায়ক নহয়।"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "No singers are artists and all performers are artists, so the group of performers is separate from singers.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কোনো পৰিবেশক গায়ক নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-049",
+    "q": {
+      "en": "Statements: No lawyers are graduates. All citizens are graduates. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো অধিবক্তা স্নাতক নহয়। সকলো নাগৰিক স্নাতক। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "No citizens are lawyers.",
+        "as": "কোনো নাগৰিক অধিবক্তা নহয়।"
+      },
+      {
+        "en": "All lawyers are graduates.",
+        "as": "সকলো অধিবক্তা স্নাতক।"
+      },
+      {
+        "en": "All lawyers are citizens.",
+        "as": "সকলো অধিবক্তা নাগৰিক।"
+      },
+      {
+        "en": "All graduates are lawyers.",
+        "as": "সকলো স্নাতক অধিবক্তা।"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "No lawyers are graduates and all citizens are graduates, so the group of citizens is separate from lawyers.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কোনো নাগৰিক অধিবক্তা নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-050",
+    "q": {
+      "en": "Statements: No sparrows are birds. All animals are birds. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো চৰাই পক্ষী নহয়। সকলো প্ৰাণী পক্ষী। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All sparrows are birds.",
+        "as": "সকলো চৰাই পক্ষী।"
+      },
+      {
+        "en": "All sparrows are animals.",
+        "as": "সকলো চৰাই প্ৰাণী।"
+      },
+      {
+        "en": "No animals are sparrows.",
+        "as": "কোনো প্ৰাণী চৰাই নহয়।"
+      },
+      {
+        "en": "All birds are sparrows.",
+        "as": "সকলো পক্ষী চৰাই।"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "No sparrows are birds and all animals are birds, so the group of animals is separate from sparrows.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কোনো প্ৰাণী চৰাই নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-051",
+    "q": {
+      "en": "Statements: All roses are flowers. No plants are flowers. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো গোলাপ ফুল। কোনো উদ্ভিদ ফুল নহয়। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "No plants are roses.",
+        "as": "কোনো উদ্ভিদ গোলাপ নহয়।"
+      },
+      {
+        "en": "All roses are plants.",
+        "as": "সকলো গোলাপ উদ্ভিদ।"
+      },
+      {
+        "en": "All flowers are roses.",
+        "as": "সকলো ফুল গোলাপ।"
+      },
+      {
+        "en": "All flowers are plants.",
+        "as": "সকলো ফুল উদ্ভিদ।"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "All roses are flowers and no plants are flowers, so the group of plants is separate from roses.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কোনো উদ্ভিদ গোলাপ নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-052",
+    "q": {
+      "en": "Statements: All dogs are mammals. No animals are mammals. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো কুকুৰ স্তন্যপায়ী। কোনো প্ৰাণী স্তন্যপায়ী নহয়। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "No animals are dogs.",
+        "as": "কোনো প্ৰাণী কুকুৰ নহয়।"
+      },
+      {
+        "en": "All dogs are animals.",
+        "as": "সকলো কুকুৰ প্ৰাণী।"
+      },
+      {
+        "en": "All mammals are dogs.",
+        "as": "সকলো স্তন্যপায়ী কুকুৰ।"
+      },
+      {
+        "en": "All mammals are animals.",
+        "as": "সকলো স্তন্যপায়ী প্ৰাণী।"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "All dogs are mammals and no animals are mammals, so the group of animals is separate from dogs.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কোনো প্ৰাণী কুকুৰ নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-053",
+    "q": {
+      "en": "Statements: All cars are vehicles. No machines are vehicles. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো গাড়ী বাহন। কোনো যন্ত্ৰ বাহন নহয়। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All cars are machines.",
+        "as": "সকলো গাড়ী যন্ত্ৰ।"
+      },
+      {
+        "en": "No machines are cars.",
+        "as": "কোনো যন্ত্ৰ গাড়ী নহয়।"
+      },
+      {
+        "en": "All vehicles are cars.",
+        "as": "সকলো বাহন গাড়ী।"
+      },
+      {
+        "en": "All vehicles are machines.",
+        "as": "সকলো বাহন যন্ত্ৰ।"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "All cars are vehicles and no machines are vehicles, so the group of machines is separate from cars.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কোনো যন্ত্ৰ গাড়ী নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-054",
+    "q": {
+      "en": "Statements: All teachers are graduates. No professionals are graduates. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো শিক্ষক স্নাতক। কোনো পেছাদাৰী স্নাতক নহয়। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All teachers are professionals.",
+        "as": "সকলো শিক্ষক পেছাদাৰী।"
+      },
+      {
+        "en": "No professionals are teachers.",
+        "as": "কোনো পেছাদাৰী শিক্ষক নহয়।"
+      },
+      {
+        "en": "All graduates are teachers.",
+        "as": "সকলো স্নাতক শিক্ষক।"
+      },
+      {
+        "en": "All graduates are professionals.",
+        "as": "সকলো স্নাতক পেছাদাৰী।"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "All teachers are graduates and no professionals are graduates, so the group of professionals is separate from teachers.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কোনো পেছাদাৰী শিক্ষক নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-055",
+    "q": {
+      "en": "Statements: All doctors are men. No humans are men. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো চিকিৎসক পুৰুষ। কোনো মানুহ পুৰুষ নহয়। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All doctors are humans.",
+        "as": "সকলো চিকিৎসক মানুহ।"
+      },
+      {
+        "en": "All men are doctors.",
+        "as": "সকলো পুৰুষ চিকিৎসক।"
+      },
+      {
+        "en": "All men are humans.",
+        "as": "সকলো পুৰুষ মানুহ।"
+      },
+      {
+        "en": "No humans are doctors.",
+        "as": "কোনো মানুহ চিকিৎসক নহয়।"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "All doctors are men and no humans are men, so the group of humans is separate from doctors.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কোনো মানুহ চিকিৎসক নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-056",
+    "q": {
+      "en": "Statements: All pens are stationery. No objects are stationery. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো কলম লিখনসামগ্ৰী। কোনো বস্তু লিখনসামগ্ৰী নহয়। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All pens are objects.",
+        "as": "সকলো কলম বস্তু।"
+      },
+      {
+        "en": "No objects are pens.",
+        "as": "কোনো বস্তু কলম নহয়।"
+      },
+      {
+        "en": "All stationery are pens.",
+        "as": "সকলো লিখনসামগ্ৰী কলম।"
+      },
+      {
+        "en": "All stationery are objects.",
+        "as": "সকলো লিখনসামগ্ৰী বস্তু।"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "All pens are stationery and no objects are stationery, so the group of objects is separate from pens.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কোনো বস্তু কলম নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-057",
+    "q": {
+      "en": "Statements: All mangoes are fruits. No foods are fruits. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো আম ফল। কোনো খাদ্য ফল নহয়। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "No foods are mangoes.",
+        "as": "কোনো খাদ্য আম নহয়।"
+      },
+      {
+        "en": "All mangoes are foods.",
+        "as": "সকলো আম খাদ্য।"
+      },
+      {
+        "en": "All fruits are mangoes.",
+        "as": "সকলো ফল আম।"
+      },
+      {
+        "en": "All fruits are foods.",
+        "as": "সকলো ফল খাদ্য।"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "All mangoes are fruits and no foods are fruits, so the group of foods is separate from mangoes.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কোনো খাদ্য আম নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-058",
+    "q": {
+      "en": "Statements: All singers are artists. No performers are artists. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো গায়ক শিল্পী। কোনো পৰিবেশক শিল্পী নহয়। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All singers are performers.",
+        "as": "সকলো গায়ক পৰিবেশক।"
+      },
+      {
+        "en": "No performers are singers.",
+        "as": "কোনো পৰিবেশক গায়ক নহয়।"
+      },
+      {
+        "en": "All artists are singers.",
+        "as": "সকলো শিল্পী গায়ক।"
+      },
+      {
+        "en": "All artists are performers.",
+        "as": "সকলো শিল্পী পৰিবেশক।"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "All singers are artists and no performers are artists, so the group of performers is separate from singers.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কোনো পৰিবেশক গায়ক নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-059",
+    "q": {
+      "en": "Statements: All lawyers are graduates. No citizens are graduates. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো অধিবক্তা স্নাতক। কোনো নাগৰিক স্নাতক নহয়। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All lawyers are citizens.",
+        "as": "সকলো অধিবক্তা নাগৰিক।"
+      },
+      {
+        "en": "All graduates are lawyers.",
+        "as": "সকলো স্নাতক অধিবক্তা।"
+      },
+      {
+        "en": "No citizens are lawyers.",
+        "as": "কোনো নাগৰিক অধিবক্তা নহয়।"
+      },
+      {
+        "en": "All graduates are citizens.",
+        "as": "সকলো স্নাতক নাগৰিক।"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "All lawyers are graduates and no citizens are graduates, so the group of citizens is separate from lawyers.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কোনো নাগৰিক অধিবক্তা নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-060",
+    "q": {
+      "en": "Statements: All sparrows are birds. No animals are birds. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো চৰাই পক্ষী। কোনো প্ৰাণী পক্ষী নহয়। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All sparrows are animals.",
+        "as": "সকলো চৰাই প্ৰাণী।"
+      },
+      {
+        "en": "All birds are sparrows.",
+        "as": "সকলো পক্ষী চৰাই।"
+      },
+      {
+        "en": "No animals are sparrows.",
+        "as": "কোনো প্ৰাণী চৰাই নহয়।"
+      },
+      {
+        "en": "All birds are animals.",
+        "as": "সকলো পক্ষী প্ৰাণী।"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "All sparrows are birds and no animals are birds, so the group of animals is separate from sparrows.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কোনো প্ৰাণী চৰাই নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-061",
+    "q": {
+      "en": "Statements: Some roses are flowers. All roses are plants. Which conclusion follows?",
+      "as": "বিবৃতি: কিছু গোলাপ ফুল। সকলো গোলাপ উদ্ভিদ। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All roses are flowers.",
+        "as": "সকলো গোলাপ ফুল।"
+      },
+      {
+        "en": "All flowers are roses.",
+        "as": "সকলো ফুল গোলাপ।"
+      },
+      {
+        "en": "All flowers are plants.",
+        "as": "সকলো ফুল উদ্ভিদ।"
+      },
+      {
+        "en": "Some plants are flowers.",
+        "as": "কিছু উদ্ভিদ ফুল।"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Some roses are flowers and all roses are plants, so the members of roses are in both plants and flowers; hence some plants are flowers.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু উদ্ভিদ ফুল।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-062",
+    "q": {
+      "en": "Statements: Some dogs are mammals. All dogs are animals. Which conclusion follows?",
+      "as": "বিবৃতি: কিছু কুকুৰ স্তন্যপায়ী। সকলো কুকুৰ প্ৰাণী। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "Some animals are mammals.",
+        "as": "কিছু প্ৰাণী স্তন্যপায়ী।"
+      },
+      {
+        "en": "All dogs are mammals.",
+        "as": "সকলো কুকুৰ স্তন্যপায়ী।"
+      },
+      {
+        "en": "All mammals are dogs.",
+        "as": "সকলো স্তন্যপায়ী কুকুৰ।"
+      },
+      {
+        "en": "All mammals are animals.",
+        "as": "সকলো স্তন্যপায়ী প্ৰাণী।"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Some dogs are mammals and all dogs are animals, so the members of dogs are in both animals and mammals; hence some animals are mammals.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু প্ৰাণী স্তন্যপায়ী।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-063",
+    "q": {
+      "en": "Statements: Some cars are vehicles. All cars are machines. Which conclusion follows?",
+      "as": "বিবৃতি: কিছু গাড়ী বাহন। সকলো গাড়ী যন্ত্ৰ। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All cars are vehicles.",
+        "as": "সকলো গাড়ী বাহন।"
+      },
+      {
+        "en": "All vehicles are cars.",
+        "as": "সকলো বাহন গাড়ী।"
+      },
+      {
+        "en": "Some machines are vehicles.",
+        "as": "কিছু যন্ত্ৰ বাহন।"
+      },
+      {
+        "en": "All vehicles are machines.",
+        "as": "সকলো বাহন যন্ত্ৰ।"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Some cars are vehicles and all cars are machines, so the members of cars are in both machines and vehicles; hence some machines are vehicles.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু যন্ত্ৰ বাহন।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-064",
+    "q": {
+      "en": "Statements: Some teachers are graduates. All teachers are professionals. Which conclusion follows?",
+      "as": "বিবৃতি: কিছু শিক্ষক স্নাতক। সকলো শিক্ষক পেছাদাৰী। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All teachers are graduates.",
+        "as": "সকলো শিক্ষক স্নাতক।"
+      },
+      {
+        "en": "All graduates are teachers.",
+        "as": "সকলো স্নাতক শিক্ষক।"
+      },
+      {
+        "en": "All graduates are professionals.",
+        "as": "সকলো স্নাতক পেছাদাৰী।"
+      },
+      {
+        "en": "Some professionals are graduates.",
+        "as": "কিছু পেছাদাৰী স্নাতক।"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Some teachers are graduates and all teachers are professionals, so the members of teachers are in both professionals and graduates; hence some professionals are graduates.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু পেছাদাৰী স্নাতক।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-065",
+    "q": {
+      "en": "Statements: Some doctors are men. All doctors are humans. Which conclusion follows?",
+      "as": "বিবৃতি: কিছু চিকিৎসক পুৰুষ। সকলো চিকিৎসক মানুহ। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All doctors are men.",
+        "as": "সকলো চিকিৎসক পুৰুষ।"
+      },
+      {
+        "en": "All men are doctors.",
+        "as": "সকলো পুৰুষ চিকিৎসক।"
+      },
+      {
+        "en": "All men are humans.",
+        "as": "সকলো পুৰুষ মানুহ।"
+      },
+      {
+        "en": "Some humans are men.",
+        "as": "কিছু মানুহ পুৰুষ।"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Some doctors are men and all doctors are humans, so the members of doctors are in both humans and men; hence some humans are men.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু মানুহ পুৰুষ।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-066",
+    "q": {
+      "en": "Statements: Some pens are stationery. All pens are objects. Which conclusion follows?",
+      "as": "বিবৃতি: কিছু কলম লিখনসামগ্ৰী। সকলো কলম বস্তু। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "Some objects are stationery.",
+        "as": "কিছু বস্তু লিখনসামগ্ৰী।"
+      },
+      {
+        "en": "All pens are stationery.",
+        "as": "সকলো কলম লিখনসামগ্ৰী।"
+      },
+      {
+        "en": "All stationery are pens.",
+        "as": "সকলো লিখনসামগ্ৰী কলম।"
+      },
+      {
+        "en": "All stationery are objects.",
+        "as": "সকলো লিখনসামগ্ৰী বস্তু।"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Some pens are stationery and all pens are objects, so the members of pens are in both objects and stationery; hence some objects are stationery.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু বস্তু লিখনসামগ্ৰী।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-067",
+    "q": {
+      "en": "Statements: Some mangoes are fruits. All mangoes are foods. Which conclusion follows?",
+      "as": "বিবৃতি: কিছু আম ফল। সকলো আম খাদ্য। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All mangoes are fruits.",
+        "as": "সকলো আম ফল।"
+      },
+      {
+        "en": "All fruits are mangoes.",
+        "as": "সকলো ফল আম।"
+      },
+      {
+        "en": "Some foods are fruits.",
+        "as": "কিছু খাদ্য ফল।"
+      },
+      {
+        "en": "All fruits are foods.",
+        "as": "সকলো ফল খাদ্য।"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Some mangoes are fruits and all mangoes are foods, so the members of mangoes are in both foods and fruits; hence some foods are fruits.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু খাদ্য ফল।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-068",
+    "q": {
+      "en": "Statements: Some singers are artists. All singers are performers. Which conclusion follows?",
+      "as": "বিবৃতি: কিছু গায়ক শিল্পী। সকলো গায়ক পৰিবেশক। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All singers are artists.",
+        "as": "সকলো গায়ক শিল্পী।"
+      },
+      {
+        "en": "All artists are singers.",
+        "as": "সকলো শিল্পী গায়ক।"
+      },
+      {
+        "en": "All artists are performers.",
+        "as": "সকলো শিল্পী পৰিবেশক।"
+      },
+      {
+        "en": "Some performers are artists.",
+        "as": "কিছু পৰিবেশক শিল্পী।"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Some singers are artists and all singers are performers, so the members of singers are in both performers and artists; hence some performers are artists.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু পৰিবেশক শিল্পী।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-069",
+    "q": {
+      "en": "Statements: Some lawyers are graduates. All lawyers are citizens. Which conclusion follows?",
+      "as": "বিবৃতি: কিছু অধিবক্তা স্নাতক। সকলো অধিবক্তা নাগৰিক। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "Some citizens are graduates.",
+        "as": "কিছু নাগৰিক স্নাতক।"
+      },
+      {
+        "en": "All lawyers are graduates.",
+        "as": "সকলো অধিবক্তা স্নাতক।"
+      },
+      {
+        "en": "All graduates are lawyers.",
+        "as": "সকলো স্নাতক অধিবক্তা।"
+      },
+      {
+        "en": "All graduates are citizens.",
+        "as": "সকলো স্নাতক নাগৰিক।"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Some lawyers are graduates and all lawyers are citizens, so the members of lawyers are in both citizens and graduates; hence some citizens are graduates.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু নাগৰিক স্নাতক।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-070",
+    "q": {
+      "en": "Statements: Some sparrows are birds. All sparrows are animals. Which conclusion follows?",
+      "as": "বিবৃতি: কিছু চৰাই পক্ষী। সকলো চৰাই প্ৰাণী। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All sparrows are birds.",
+        "as": "সকলো চৰাই পক্ষী।"
+      },
+      {
+        "en": "All birds are sparrows.",
+        "as": "সকলো পক্ষী চৰাই।"
+      },
+      {
+        "en": "Some animals are birds.",
+        "as": "কিছু প্ৰাণী পক্ষী।"
+      },
+      {
+        "en": "All birds are animals.",
+        "as": "সকলো পক্ষী প্ৰাণী।"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Some sparrows are birds and all sparrows are animals, so the members of sparrows are in both animals and birds; hence some animals are birds.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু প্ৰাণী পক্ষী।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-071",
+    "q": {
+      "en": "Statements: All roses are flowers. Some roses are plants. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো গোলাপ ফুল। কিছু গোলাপ উদ্ভিদ। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "Some plants are flowers.",
+        "as": "কিছু উদ্ভিদ ফুল।"
+      },
+      {
+        "en": "All roses are plants.",
+        "as": "সকলো গোলাপ উদ্ভিদ।"
+      },
+      {
+        "en": "All flowers are roses.",
+        "as": "সকলো ফুল গোলাপ।"
+      },
+      {
+        "en": "All flowers are plants.",
+        "as": "সকলো ফুল উদ্ভিদ।"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "All roses are flowers and some roses are plants, so the members of roses that are plants are also flowers; hence some plants are flowers.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু উদ্ভিদ ফুল।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-072",
+    "q": {
+      "en": "Statements: All dogs are mammals. Some dogs are animals. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো কুকুৰ স্তন্যপায়ী। কিছু কুকুৰ প্ৰাণী। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All dogs are animals.",
+        "as": "সকলো কুকুৰ প্ৰাণী।"
+      },
+      {
+        "en": "All mammals are dogs.",
+        "as": "সকলো স্তন্যপায়ী কুকুৰ।"
+      },
+      {
+        "en": "Some animals are mammals.",
+        "as": "কিছু প্ৰাণী স্তন্যপায়ী।"
+      },
+      {
+        "en": "All mammals are animals.",
+        "as": "সকলো স্তন্যপায়ী প্ৰাণী।"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "All dogs are mammals and some dogs are animals, so the members of dogs that are animals are also mammals; hence some animals are mammals.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু প্ৰাণী স্তন্যপায়ী।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-073",
+    "q": {
+      "en": "Statements: All cars are vehicles. Some cars are machines. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো গাড়ী বাহন। কিছু গাড়ী যন্ত্ৰ। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "Some machines are vehicles.",
+        "as": "কিছু যন্ত্ৰ বাহন।"
+      },
+      {
+        "en": "All cars are machines.",
+        "as": "সকলো গাড়ী যন্ত্ৰ।"
+      },
+      {
+        "en": "All vehicles are cars.",
+        "as": "সকলো বাহন গাড়ী।"
+      },
+      {
+        "en": "All vehicles are machines.",
+        "as": "সকলো বাহন যন্ত্ৰ।"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "All cars are vehicles and some cars are machines, so the members of cars that are machines are also vehicles; hence some machines are vehicles.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু যন্ত্ৰ বাহন।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-074",
+    "q": {
+      "en": "Statements: All teachers are graduates. Some teachers are professionals. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো শিক্ষক স্নাতক। কিছু শিক্ষক পেছাদাৰী। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All teachers are professionals.",
+        "as": "সকলো শিক্ষক পেছাদাৰী।"
+      },
+      {
+        "en": "All graduates are teachers.",
+        "as": "সকলো স্নাতক শিক্ষক।"
+      },
+      {
+        "en": "Some professionals are graduates.",
+        "as": "কিছু পেছাদাৰী স্নাতক।"
+      },
+      {
+        "en": "All graduates are professionals.",
+        "as": "সকলো স্নাতক পেছাদাৰী।"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "All teachers are graduates and some teachers are professionals, so the members of teachers that are professionals are also graduates; hence some professionals are graduates.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু পেছাদাৰী স্নাতক।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-075",
+    "q": {
+      "en": "Statements: All doctors are men. Some doctors are humans. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো চিকিৎসক পুৰুষ। কিছু চিকিৎসক মানুহ। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All doctors are humans.",
+        "as": "সকলো চিকিৎসক মানুহ।"
+      },
+      {
+        "en": "All men are doctors.",
+        "as": "সকলো পুৰুষ চিকিৎসক।"
+      },
+      {
+        "en": "All men are humans.",
+        "as": "সকলো পুৰুষ মানুহ।"
+      },
+      {
+        "en": "Some humans are men.",
+        "as": "কিছু মানুহ পুৰুষ।"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "All doctors are men and some doctors are humans, so the members of doctors that are humans are also men; hence some humans are men.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু মানুহ পুৰুষ।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-076",
+    "q": {
+      "en": "Statements: All pens are stationery. Some pens are objects. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো কলম লিখনসামগ্ৰী। কিছু কলম বস্তু। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All pens are objects.",
+        "as": "সকলো কলম বস্তু।"
+      },
+      {
+        "en": "All stationery are pens.",
+        "as": "সকলো লিখনসামগ্ৰী কলম।"
+      },
+      {
+        "en": "Some objects are stationery.",
+        "as": "কিছু বস্তু লিখনসামগ্ৰী।"
+      },
+      {
+        "en": "All stationery are objects.",
+        "as": "সকলো লিখনসামগ্ৰী বস্তু।"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "All pens are stationery and some pens are objects, so the members of pens that are objects are also stationery; hence some objects are stationery.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু বস্তু লিখনসামগ্ৰী।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-077",
+    "q": {
+      "en": "Statements: All mangoes are fruits. Some mangoes are foods. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো আম ফল। কিছু আম খাদ্য। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All mangoes are foods.",
+        "as": "সকলো আম খাদ্য।"
+      },
+      {
+        "en": "Some foods are fruits.",
+        "as": "কিছু খাদ্য ফল।"
+      },
+      {
+        "en": "All fruits are mangoes.",
+        "as": "সকলো ফল আম।"
+      },
+      {
+        "en": "All fruits are foods.",
+        "as": "সকলো ফল খাদ্য।"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "All mangoes are fruits and some mangoes are foods, so the members of mangoes that are foods are also fruits; hence some foods are fruits.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু খাদ্য ফল।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-078",
+    "q": {
+      "en": "Statements: All singers are artists. Some singers are performers. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো গায়ক শিল্পী। কিছু গায়ক পৰিবেশক। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All singers are performers.",
+        "as": "সকলো গায়ক পৰিবেশক।"
+      },
+      {
+        "en": "All artists are singers.",
+        "as": "সকলো শিল্পী গায়ক।"
+      },
+      {
+        "en": "All artists are performers.",
+        "as": "সকলো শিল্পী পৰিবেশক।"
+      },
+      {
+        "en": "Some performers are artists.",
+        "as": "কিছু পৰিবেশক শিল্পী।"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "All singers are artists and some singers are performers, so the members of singers that are performers are also artists; hence some performers are artists.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু পৰিবেশক শিল্পী।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-079",
+    "q": {
+      "en": "Statements: All lawyers are graduates. Some lawyers are citizens. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো অধিবক্তা স্নাতক। কিছু অধিবক্তা নাগৰিক। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "Some citizens are graduates.",
+        "as": "কিছু নাগৰিক স্নাতক।"
+      },
+      {
+        "en": "All lawyers are citizens.",
+        "as": "সকলো অধিবক্তা নাগৰিক।"
+      },
+      {
+        "en": "All graduates are lawyers.",
+        "as": "সকলো স্নাতক অধিবক্তা।"
+      },
+      {
+        "en": "All graduates are citizens.",
+        "as": "সকলো স্নাতক নাগৰিক।"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "All lawyers are graduates and some lawyers are citizens, so the members of lawyers that are citizens are also graduates; hence some citizens are graduates.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু নাগৰিক স্নাতক।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-080",
+    "q": {
+      "en": "Statements: All sparrows are birds. Some sparrows are animals. Which conclusion follows?",
+      "as": "বিবৃতি: সকলো চৰাই পক্ষী। কিছু চৰাই প্ৰাণী। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All sparrows are animals.",
+        "as": "সকলো চৰাই প্ৰাণী।"
+      },
+      {
+        "en": "All birds are sparrows.",
+        "as": "সকলো পক্ষী চৰাই।"
+      },
+      {
+        "en": "Some animals are birds.",
+        "as": "কিছু প্ৰাণী পক্ষী।"
+      },
+      {
+        "en": "All birds are animals.",
+        "as": "সকলো পক্ষী প্ৰাণী।"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "All sparrows are birds and some sparrows are animals, so the members of sparrows that are animals are also birds; hence some animals are birds.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু প্ৰাণী পক্ষী।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-081",
+    "q": {
+      "en": "Statements: Some roses are not flowers. All roses are plants. Which conclusion follows?",
+      "as": "বিবৃতি: কিছু গোলাপ ফুল নহয়। সকলো গোলাপ উদ্ভিদ। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "Some plants are not flowers.",
+        "as": "কিছু উদ্ভিদ ফুল নহয়।"
+      },
+      {
+        "en": "All roses are flowers.",
+        "as": "সকলো গোলাপ ফুল।"
+      },
+      {
+        "en": "All flowers are roses.",
+        "as": "সকলো ফুল গোলাপ।"
+      },
+      {
+        "en": "All flowers are plants.",
+        "as": "সকলো ফুল উদ্ভিদ।"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Some roses are not flowers and all roses are plants, so the members of roses that are not flowers are in plants.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু উদ্ভিদ ফুল নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-082",
+    "q": {
+      "en": "Statements: Some dogs are not mammals. All dogs are animals. Which conclusion follows?",
+      "as": "বিবৃতি: কিছু কুকুৰ স্তন্যপায়ী নহয়। সকলো কুকুৰ প্ৰাণী। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All dogs are mammals.",
+        "as": "সকলো কুকুৰ স্তন্যপায়ী।"
+      },
+      {
+        "en": "Some animals are not mammals.",
+        "as": "কিছু প্ৰাণী স্তন্যপায়ী নহয়।"
+      },
+      {
+        "en": "All mammals are dogs.",
+        "as": "সকলো স্তন্যপায়ী কুকুৰ।"
+      },
+      {
+        "en": "All mammals are animals.",
+        "as": "সকলো স্তন্যপায়ী প্ৰাণী।"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Some dogs are not mammals and all dogs are animals, so the members of dogs that are not mammals are in animals.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু প্ৰাণী স্তন্যপায়ী নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-083",
+    "q": {
+      "en": "Statements: Some cars are not vehicles. All cars are machines. Which conclusion follows?",
+      "as": "বিবৃতি: কিছু গাড়ী বাহন নহয়। সকলো গাড়ী যন্ত্ৰ। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "Some machines are not vehicles.",
+        "as": "কিছু যন্ত্ৰ বাহন নহয়।"
+      },
+      {
+        "en": "All cars are vehicles.",
+        "as": "সকলো গাড়ী বাহন।"
+      },
+      {
+        "en": "All vehicles are cars.",
+        "as": "সকলো বাহন গাড়ী।"
+      },
+      {
+        "en": "All vehicles are machines.",
+        "as": "সকলো বাহন যন্ত্ৰ।"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Some cars are not vehicles and all cars are machines, so the members of cars that are not vehicles are in machines.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু যন্ত্ৰ বাহন নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-084",
+    "q": {
+      "en": "Statements: Some teachers are not graduates. All teachers are professionals. Which conclusion follows?",
+      "as": "বিবৃতি: কিছু শিক্ষক স্নাতক নহয়। সকলো শিক্ষক পেছাদাৰী। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All teachers are graduates.",
+        "as": "সকলো শিক্ষক স্নাতক।"
+      },
+      {
+        "en": "Some professionals are not graduates.",
+        "as": "কিছু পেছাদাৰী স্নাতক নহয়।"
+      },
+      {
+        "en": "All graduates are teachers.",
+        "as": "সকলো স্নাতক শিক্ষক।"
+      },
+      {
+        "en": "All graduates are professionals.",
+        "as": "সকলো স্নাতক পেছাদাৰী।"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Some teachers are not graduates and all teachers are professionals, so the members of teachers that are not graduates are in professionals.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু পেছাদাৰী স্নাতক নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-085",
+    "q": {
+      "en": "Statements: Some doctors are not men. All doctors are humans. Which conclusion follows?",
+      "as": "বিবৃতি: কিছু চিকিৎসক পুৰুষ নহয়। সকলো চিকিৎসক মানুহ। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "Some humans are not men.",
+        "as": "কিছু মানুহ পুৰুষ নহয়।"
+      },
+      {
+        "en": "All doctors are men.",
+        "as": "সকলো চিকিৎসক পুৰুষ।"
+      },
+      {
+        "en": "All men are doctors.",
+        "as": "সকলো পুৰুষ চিকিৎসক।"
+      },
+      {
+        "en": "All men are humans.",
+        "as": "সকলো পুৰুষ মানুহ।"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Some doctors are not men and all doctors are humans, so the members of doctors that are not men are in humans.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু মানুহ পুৰুষ নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-086",
+    "q": {
+      "en": "Statements: Some pens are not stationery. All pens are objects. Which conclusion follows?",
+      "as": "বিবৃতি: কিছু কলম লিখনসামগ্ৰী নহয়। সকলো কলম বস্তু। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "Some objects are not stationery.",
+        "as": "কিছু বস্তু লিখনসামগ্ৰী নহয়।"
+      },
+      {
+        "en": "All pens are stationery.",
+        "as": "সকলো কলম লিখনসামগ্ৰী।"
+      },
+      {
+        "en": "All stationery are pens.",
+        "as": "সকলো লিখনসামগ্ৰী কলম।"
+      },
+      {
+        "en": "All stationery are objects.",
+        "as": "সকলো লিখনসামগ্ৰী বস্তু।"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Some pens are not stationery and all pens are objects, so the members of pens that are not stationery are in objects.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু বস্তু লিখনসামগ্ৰী নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-087",
+    "q": {
+      "en": "Statements: Some mangoes are not fruits. All mangoes are foods. Which conclusion follows?",
+      "as": "বিবৃতি: কিছু আম ফল নহয়। সকলো আম খাদ্য। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All mangoes are fruits.",
+        "as": "সকলো আম ফল।"
+      },
+      {
+        "en": "All fruits are mangoes.",
+        "as": "সকলো ফল আম।"
+      },
+      {
+        "en": "All fruits are foods.",
+        "as": "সকলো ফল খাদ্য।"
+      },
+      {
+        "en": "Some foods are not fruits.",
+        "as": "কিছু খাদ্য ফল নহয়।"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Some mangoes are not fruits and all mangoes are foods, so the members of mangoes that are not fruits are in foods.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু খাদ্য ফল নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-088",
+    "q": {
+      "en": "Statements: Some singers are not artists. All singers are performers. Which conclusion follows?",
+      "as": "বিবৃতি: কিছু গায়ক শিল্পী নহয়। সকলো গায়ক পৰিবেশক। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All singers are artists.",
+        "as": "সকলো গায়ক শিল্পী।"
+      },
+      {
+        "en": "All artists are singers.",
+        "as": "সকলো শিল্পী গায়ক।"
+      },
+      {
+        "en": "Some performers are not artists.",
+        "as": "কিছু পৰিবেশক শিল্পী নহয়।"
+      },
+      {
+        "en": "All artists are performers.",
+        "as": "সকলো শিল্পী পৰিবেশক।"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Some singers are not artists and all singers are performers, so the members of singers that are not artists are in performers.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু পৰিবেশক শিল্পী নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-089",
+    "q": {
+      "en": "Statements: Some lawyers are not graduates. All lawyers are citizens. Which conclusion follows?",
+      "as": "বিবৃতি: কিছু অধিবক্তা স্নাতক নহয়। সকলো অধিবক্তা নাগৰিক। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All lawyers are graduates.",
+        "as": "সকলো অধিবক্তা স্নাতক।"
+      },
+      {
+        "en": "Some citizens are not graduates.",
+        "as": "কিছু নাগৰিক স্নাতক নহয়।"
+      },
+      {
+        "en": "All graduates are lawyers.",
+        "as": "সকলো স্নাতক অধিবক্তা।"
+      },
+      {
+        "en": "All graduates are citizens.",
+        "as": "সকলো স্নাতক নাগৰিক।"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Some lawyers are not graduates and all lawyers are citizens, so the members of lawyers that are not graduates are in citizens.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু নাগৰিক স্নাতক নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-090",
+    "q": {
+      "en": "Statements: Some sparrows are not birds. All sparrows are animals. Which conclusion follows?",
+      "as": "বিবৃতি: কিছু চৰাই পক্ষী নহয়। সকলো চৰাই প্ৰাণী। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All sparrows are birds.",
+        "as": "সকলো চৰাই পক্ষী।"
+      },
+      {
+        "en": "All birds are sparrows.",
+        "as": "সকলো পক্ষী চৰাই।"
+      },
+      {
+        "en": "Some animals are not birds.",
+        "as": "কিছু প্ৰাণী পক্ষী নহয়।"
+      },
+      {
+        "en": "All birds are animals.",
+        "as": "সকলো পক্ষী প্ৰাণী।"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Some sparrows are not birds and all sparrows are animals, so the members of sparrows that are not birds are in animals.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু প্ৰাণী পক্ষী নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-091",
+    "q": {
+      "en": "Statements: No roses are flowers. Some roses are plants. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো গোলাপ ফুল নহয়। কিছু গোলাপ উদ্ভিদ। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All roses are flowers.",
+        "as": "সকলো গোলাপ ফুল।"
+      },
+      {
+        "en": "Some plants are not flowers.",
+        "as": "কিছু উদ্ভিদ ফুল নহয়।"
+      },
+      {
+        "en": "All roses are plants.",
+        "as": "সকলো গোলাপ উদ্ভিদ।"
+      },
+      {
+        "en": "All flowers are roses.",
+        "as": "সকলো ফুল গোলাপ।"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "No roses are flowers and some roses are plants, so the members of plants that are roses are not flowers.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু উদ্ভিদ ফুল নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-092",
+    "q": {
+      "en": "Statements: No dogs are mammals. Some dogs are animals. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো কুকুৰ স্তন্যপায়ী নহয়। কিছু কুকুৰ প্ৰাণী। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All dogs are mammals.",
+        "as": "সকলো কুকুৰ স্তন্যপায়ী।"
+      },
+      {
+        "en": "Some animals are not mammals.",
+        "as": "কিছু প্ৰাণী স্তন্যপায়ী নহয়।"
+      },
+      {
+        "en": "All dogs are animals.",
+        "as": "সকলো কুকুৰ প্ৰাণী।"
+      },
+      {
+        "en": "All mammals are dogs.",
+        "as": "সকলো স্তন্যপায়ী কুকুৰ।"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "No dogs are mammals and some dogs are animals, so the members of animals that are dogs are not mammals.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু প্ৰাণী স্তন্যপায়ী নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-093",
+    "q": {
+      "en": "Statements: No cars are vehicles. Some cars are machines. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো গাড়ী বাহন নহয়। কিছু গাড়ী যন্ত্ৰ। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All cars are vehicles.",
+        "as": "সকলো গাড়ী বাহন।"
+      },
+      {
+        "en": "Some machines are not vehicles.",
+        "as": "কিছু যন্ত্ৰ বাহন নহয়।"
+      },
+      {
+        "en": "All cars are machines.",
+        "as": "সকলো গাড়ী যন্ত্ৰ।"
+      },
+      {
+        "en": "All vehicles are cars.",
+        "as": "সকলো বাহন গাড়ী।"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "No cars are vehicles and some cars are machines, so the members of machines that are cars are not vehicles.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু যন্ত্ৰ বাহন নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-094",
+    "q": {
+      "en": "Statements: No teachers are graduates. Some teachers are professionals. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো শিক্ষক স্নাতক নহয়। কিছু শিক্ষক পেছাদাৰী। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All teachers are graduates.",
+        "as": "সকলো শিক্ষক স্নাতক।"
+      },
+      {
+        "en": "All teachers are professionals.",
+        "as": "সকলো শিক্ষক পেছাদাৰী।"
+      },
+      {
+        "en": "Some professionals are not graduates.",
+        "as": "কিছু পেছাদাৰী স্নাতক নহয়।"
+      },
+      {
+        "en": "All graduates are teachers.",
+        "as": "সকলো স্নাতক শিক্ষক।"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "No teachers are graduates and some teachers are professionals, so the members of professionals that are teachers are not graduates.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু পেছাদাৰী স্নাতক নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-095",
+    "q": {
+      "en": "Statements: No doctors are men. Some doctors are humans. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো চিকিৎসক পুৰুষ নহয়। কিছু চিকিৎসক মানুহ। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "Some humans are not men.",
+        "as": "কিছু মানুহ পুৰুষ নহয়।"
+      },
+      {
+        "en": "All doctors are men.",
+        "as": "সকলো চিকিৎসক পুৰুষ।"
+      },
+      {
+        "en": "All doctors are humans.",
+        "as": "সকলো চিকিৎসক মানুহ।"
+      },
+      {
+        "en": "All men are doctors.",
+        "as": "সকলো পুৰুষ চিকিৎসক।"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "No doctors are men and some doctors are humans, so the members of humans that are doctors are not men.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু মানুহ পুৰুষ নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-096",
+    "q": {
+      "en": "Statements: No pens are stationery. Some pens are objects. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো কলম লিখনসামগ্ৰী নহয়। কিছু কলম বস্তু। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All pens are stationery.",
+        "as": "সকলো কলম লিখনসামগ্ৰী।"
+      },
+      {
+        "en": "All pens are objects.",
+        "as": "সকলো কলম বস্তু।"
+      },
+      {
+        "en": "All stationery are pens.",
+        "as": "সকলো লিখনসামগ্ৰী কলম।"
+      },
+      {
+        "en": "Some objects are not stationery.",
+        "as": "কিছু বস্তু লিখনসামগ্ৰী নহয়।"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "No pens are stationery and some pens are objects, so the members of objects that are pens are not stationery.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু বস্তু লিখনসামগ্ৰী নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-097",
+    "q": {
+      "en": "Statements: No mangoes are fruits. Some mangoes are foods. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো আম ফল নহয়। কিছু আম খাদ্য। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All mangoes are fruits.",
+        "as": "সকলো আম ফল।"
+      },
+      {
+        "en": "Some foods are not fruits.",
+        "as": "কিছু খাদ্য ফল নহয়।"
+      },
+      {
+        "en": "All mangoes are foods.",
+        "as": "সকলো আম খাদ্য।"
+      },
+      {
+        "en": "All fruits are mangoes.",
+        "as": "সকলো ফল আম।"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "No mangoes are fruits and some mangoes are foods, so the members of foods that are mangoes are not fruits.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু খাদ্য ফল নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-098",
+    "q": {
+      "en": "Statements: No singers are artists. Some singers are performers. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো গায়ক শিল্পী নহয়। কিছু গায়ক পৰিবেশক। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All singers are artists.",
+        "as": "সকলো গায়ক শিল্পী।"
+      },
+      {
+        "en": "All singers are performers.",
+        "as": "সকলো গায়ক পৰিবেশক।"
+      },
+      {
+        "en": "All artists are singers.",
+        "as": "সকলো শিল্পী গায়ক।"
+      },
+      {
+        "en": "Some performers are not artists.",
+        "as": "কিছু পৰিবেশক শিল্পী নহয়।"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "No singers are artists and some singers are performers, so the members of performers that are singers are not artists.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু পৰিবেশক শিল্পী নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-099",
+    "q": {
+      "en": "Statements: No lawyers are graduates. Some lawyers are citizens. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো অধিবক্তা স্নাতক নহয়। কিছু অধিবক্তা নাগৰিক। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All lawyers are graduates.",
+        "as": "সকলো অধিবক্তা স্নাতক।"
+      },
+      {
+        "en": "All lawyers are citizens.",
+        "as": "সকলো অধিবক্তা নাগৰিক।"
+      },
+      {
+        "en": "Some citizens are not graduates.",
+        "as": "কিছু নাগৰিক স্নাতক নহয়।"
+      },
+      {
+        "en": "All graduates are lawyers.",
+        "as": "সকলো স্নাতক অধিবক্তা।"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "No lawyers are graduates and some lawyers are citizens, so the members of citizens that are lawyers are not graduates.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু নাগৰিক স্নাতক নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
+    }
+  },
+  {
+    "id": "syllogism-100",
+    "q": {
+      "en": "Statements: No sparrows are birds. Some sparrows are animals. Which conclusion follows?",
+      "as": "বিবৃতি: কোনো চৰাই পক্ষী নহয়। কিছু চৰাই প্ৰাণী। কোনটো সিদ্ধান্ত অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "All sparrows are birds.",
+        "as": "সকলো চৰাই পক্ষী।"
+      },
+      {
+        "en": "Some animals are not birds.",
+        "as": "কিছু প্ৰাণী পক্ষী নহয়।"
+      },
+      {
+        "en": "All sparrows are animals.",
+        "as": "সকলো চৰাই প্ৰাণী।"
+      },
+      {
+        "en": "All birds are sparrows.",
+        "as": "সকলো পক্ষী চৰাই।"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "No sparrows are birds and some sparrows are animals, so the members of animals that are sparrows are not birds.",
+      "as": "প্ৰদত্ত বিবৃতিবোৰৰ পৰা “কিছু প্ৰাণী পক্ষী নহয়।” নিশ্চিতভাৱে অনুসৰণ কৰে; আনবোৰ নিশ্চিত নহয়।"
     }
   }
 ]

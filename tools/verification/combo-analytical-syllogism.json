@@ -1,0 +1,806 @@
+{
+ "leaf": "syllogism",
+ "target": 100,
+ "items": [
+  {
+   "id": "syllogism-001",
+   "kind": "syl",
+   "args": {
+    "mood": 0
+   },
+   "answer": "All roses are plants."
+  },
+  {
+   "id": "syllogism-002",
+   "kind": "syl",
+   "args": {
+    "mood": 0
+   },
+   "answer": "All dogs are animals."
+  },
+  {
+   "id": "syllogism-003",
+   "kind": "syl",
+   "args": {
+    "mood": 0
+   },
+   "answer": "All cars are machines."
+  },
+  {
+   "id": "syllogism-004",
+   "kind": "syl",
+   "args": {
+    "mood": 0
+   },
+   "answer": "All teachers are professionals."
+  },
+  {
+   "id": "syllogism-005",
+   "kind": "syl",
+   "args": {
+    "mood": 0
+   },
+   "answer": "All doctors are humans."
+  },
+  {
+   "id": "syllogism-006",
+   "kind": "syl",
+   "args": {
+    "mood": 0
+   },
+   "answer": "All pens are objects."
+  },
+  {
+   "id": "syllogism-007",
+   "kind": "syl",
+   "args": {
+    "mood": 0
+   },
+   "answer": "All mangoes are foods."
+  },
+  {
+   "id": "syllogism-008",
+   "kind": "syl",
+   "args": {
+    "mood": 0
+   },
+   "answer": "All singers are performers."
+  },
+  {
+   "id": "syllogism-009",
+   "kind": "syl",
+   "args": {
+    "mood": 0
+   },
+   "answer": "All lawyers are citizens."
+  },
+  {
+   "id": "syllogism-010",
+   "kind": "syl",
+   "args": {
+    "mood": 0
+   },
+   "answer": "All sparrows are animals."
+  },
+  {
+   "id": "syllogism-011",
+   "kind": "syl",
+   "args": {
+    "mood": 1
+   },
+   "answer": "No plants are flowers."
+  },
+  {
+   "id": "syllogism-012",
+   "kind": "syl",
+   "args": {
+    "mood": 1
+   },
+   "answer": "No animals are mammals."
+  },
+  {
+   "id": "syllogism-013",
+   "kind": "syl",
+   "args": {
+    "mood": 1
+   },
+   "answer": "No machines are vehicles."
+  },
+  {
+   "id": "syllogism-014",
+   "kind": "syl",
+   "args": {
+    "mood": 1
+   },
+   "answer": "No professionals are graduates."
+  },
+  {
+   "id": "syllogism-015",
+   "kind": "syl",
+   "args": {
+    "mood": 1
+   },
+   "answer": "No humans are men."
+  },
+  {
+   "id": "syllogism-016",
+   "kind": "syl",
+   "args": {
+    "mood": 1
+   },
+   "answer": "No objects are stationery."
+  },
+  {
+   "id": "syllogism-017",
+   "kind": "syl",
+   "args": {
+    "mood": 1
+   },
+   "answer": "No foods are fruits."
+  },
+  {
+   "id": "syllogism-018",
+   "kind": "syl",
+   "args": {
+    "mood": 1
+   },
+   "answer": "No performers are artists."
+  },
+  {
+   "id": "syllogism-019",
+   "kind": "syl",
+   "args": {
+    "mood": 1
+   },
+   "answer": "No citizens are graduates."
+  },
+  {
+   "id": "syllogism-020",
+   "kind": "syl",
+   "args": {
+    "mood": 1
+   },
+   "answer": "No animals are birds."
+  },
+  {
+   "id": "syllogism-021",
+   "kind": "syl",
+   "args": {
+    "mood": 2
+   },
+   "answer": "Some plants are flowers."
+  },
+  {
+   "id": "syllogism-022",
+   "kind": "syl",
+   "args": {
+    "mood": 2
+   },
+   "answer": "Some animals are mammals."
+  },
+  {
+   "id": "syllogism-023",
+   "kind": "syl",
+   "args": {
+    "mood": 2
+   },
+   "answer": "Some machines are vehicles."
+  },
+  {
+   "id": "syllogism-024",
+   "kind": "syl",
+   "args": {
+    "mood": 2
+   },
+   "answer": "Some professionals are graduates."
+  },
+  {
+   "id": "syllogism-025",
+   "kind": "syl",
+   "args": {
+    "mood": 2
+   },
+   "answer": "Some humans are men."
+  },
+  {
+   "id": "syllogism-026",
+   "kind": "syl",
+   "args": {
+    "mood": 2
+   },
+   "answer": "Some objects are stationery."
+  },
+  {
+   "id": "syllogism-027",
+   "kind": "syl",
+   "args": {
+    "mood": 2
+   },
+   "answer": "Some foods are fruits."
+  },
+  {
+   "id": "syllogism-028",
+   "kind": "syl",
+   "args": {
+    "mood": 2
+   },
+   "answer": "Some performers are artists."
+  },
+  {
+   "id": "syllogism-029",
+   "kind": "syl",
+   "args": {
+    "mood": 2
+   },
+   "answer": "Some citizens are graduates."
+  },
+  {
+   "id": "syllogism-030",
+   "kind": "syl",
+   "args": {
+    "mood": 2
+   },
+   "answer": "Some animals are birds."
+  },
+  {
+   "id": "syllogism-031",
+   "kind": "syl",
+   "args": {
+    "mood": 3
+   },
+   "answer": "Some plants are not flowers."
+  },
+  {
+   "id": "syllogism-032",
+   "kind": "syl",
+   "args": {
+    "mood": 3
+   },
+   "answer": "Some animals are not mammals."
+  },
+  {
+   "id": "syllogism-033",
+   "kind": "syl",
+   "args": {
+    "mood": 3
+   },
+   "answer": "Some machines are not vehicles."
+  },
+  {
+   "id": "syllogism-034",
+   "kind": "syl",
+   "args": {
+    "mood": 3
+   },
+   "answer": "Some professionals are not graduates."
+  },
+  {
+   "id": "syllogism-035",
+   "kind": "syl",
+   "args": {
+    "mood": 3
+   },
+   "answer": "Some humans are not men."
+  },
+  {
+   "id": "syllogism-036",
+   "kind": "syl",
+   "args": {
+    "mood": 3
+   },
+   "answer": "Some objects are not stationery."
+  },
+  {
+   "id": "syllogism-037",
+   "kind": "syl",
+   "args": {
+    "mood": 3
+   },
+   "answer": "Some foods are not fruits."
+  },
+  {
+   "id": "syllogism-038",
+   "kind": "syl",
+   "args": {
+    "mood": 3
+   },
+   "answer": "Some performers are not artists."
+  },
+  {
+   "id": "syllogism-039",
+   "kind": "syl",
+   "args": {
+    "mood": 3
+   },
+   "answer": "Some citizens are not graduates."
+  },
+  {
+   "id": "syllogism-040",
+   "kind": "syl",
+   "args": {
+    "mood": 3
+   },
+   "answer": "Some animals are not birds."
+  },
+  {
+   "id": "syllogism-041",
+   "kind": "syl",
+   "args": {
+    "mood": 4
+   },
+   "answer": "No plants are roses."
+  },
+  {
+   "id": "syllogism-042",
+   "kind": "syl",
+   "args": {
+    "mood": 4
+   },
+   "answer": "No animals are dogs."
+  },
+  {
+   "id": "syllogism-043",
+   "kind": "syl",
+   "args": {
+    "mood": 4
+   },
+   "answer": "No machines are cars."
+  },
+  {
+   "id": "syllogism-044",
+   "kind": "syl",
+   "args": {
+    "mood": 4
+   },
+   "answer": "No professionals are teachers."
+  },
+  {
+   "id": "syllogism-045",
+   "kind": "syl",
+   "args": {
+    "mood": 4
+   },
+   "answer": "No humans are doctors."
+  },
+  {
+   "id": "syllogism-046",
+   "kind": "syl",
+   "args": {
+    "mood": 4
+   },
+   "answer": "No objects are pens."
+  },
+  {
+   "id": "syllogism-047",
+   "kind": "syl",
+   "args": {
+    "mood": 4
+   },
+   "answer": "No foods are mangoes."
+  },
+  {
+   "id": "syllogism-048",
+   "kind": "syl",
+   "args": {
+    "mood": 4
+   },
+   "answer": "No performers are singers."
+  },
+  {
+   "id": "syllogism-049",
+   "kind": "syl",
+   "args": {
+    "mood": 4
+   },
+   "answer": "No citizens are lawyers."
+  },
+  {
+   "id": "syllogism-050",
+   "kind": "syl",
+   "args": {
+    "mood": 4
+   },
+   "answer": "No animals are sparrows."
+  },
+  {
+   "id": "syllogism-051",
+   "kind": "syl",
+   "args": {
+    "mood": 5
+   },
+   "answer": "No plants are roses."
+  },
+  {
+   "id": "syllogism-052",
+   "kind": "syl",
+   "args": {
+    "mood": 5
+   },
+   "answer": "No animals are dogs."
+  },
+  {
+   "id": "syllogism-053",
+   "kind": "syl",
+   "args": {
+    "mood": 5
+   },
+   "answer": "No machines are cars."
+  },
+  {
+   "id": "syllogism-054",
+   "kind": "syl",
+   "args": {
+    "mood": 5
+   },
+   "answer": "No professionals are teachers."
+  },
+  {
+   "id": "syllogism-055",
+   "kind": "syl",
+   "args": {
+    "mood": 5
+   },
+   "answer": "No humans are doctors."
+  },
+  {
+   "id": "syllogism-056",
+   "kind": "syl",
+   "args": {
+    "mood": 5
+   },
+   "answer": "No objects are pens."
+  },
+  {
+   "id": "syllogism-057",
+   "kind": "syl",
+   "args": {
+    "mood": 5
+   },
+   "answer": "No foods are mangoes."
+  },
+  {
+   "id": "syllogism-058",
+   "kind": "syl",
+   "args": {
+    "mood": 5
+   },
+   "answer": "No performers are singers."
+  },
+  {
+   "id": "syllogism-059",
+   "kind": "syl",
+   "args": {
+    "mood": 5
+   },
+   "answer": "No citizens are lawyers."
+  },
+  {
+   "id": "syllogism-060",
+   "kind": "syl",
+   "args": {
+    "mood": 5
+   },
+   "answer": "No animals are sparrows."
+  },
+  {
+   "id": "syllogism-061",
+   "kind": "syl",
+   "args": {
+    "mood": 6
+   },
+   "answer": "Some plants are flowers."
+  },
+  {
+   "id": "syllogism-062",
+   "kind": "syl",
+   "args": {
+    "mood": 6
+   },
+   "answer": "Some animals are mammals."
+  },
+  {
+   "id": "syllogism-063",
+   "kind": "syl",
+   "args": {
+    "mood": 6
+   },
+   "answer": "Some machines are vehicles."
+  },
+  {
+   "id": "syllogism-064",
+   "kind": "syl",
+   "args": {
+    "mood": 6
+   },
+   "answer": "Some professionals are graduates."
+  },
+  {
+   "id": "syllogism-065",
+   "kind": "syl",
+   "args": {
+    "mood": 6
+   },
+   "answer": "Some humans are men."
+  },
+  {
+   "id": "syllogism-066",
+   "kind": "syl",
+   "args": {
+    "mood": 6
+   },
+   "answer": "Some objects are stationery."
+  },
+  {
+   "id": "syllogism-067",
+   "kind": "syl",
+   "args": {
+    "mood": 6
+   },
+   "answer": "Some foods are fruits."
+  },
+  {
+   "id": "syllogism-068",
+   "kind": "syl",
+   "args": {
+    "mood": 6
+   },
+   "answer": "Some performers are artists."
+  },
+  {
+   "id": "syllogism-069",
+   "kind": "syl",
+   "args": {
+    "mood": 6
+   },
+   "answer": "Some citizens are graduates."
+  },
+  {
+   "id": "syllogism-070",
+   "kind": "syl",
+   "args": {
+    "mood": 6
+   },
+   "answer": "Some animals are birds."
+  },
+  {
+   "id": "syllogism-071",
+   "kind": "syl",
+   "args": {
+    "mood": 7
+   },
+   "answer": "Some plants are flowers."
+  },
+  {
+   "id": "syllogism-072",
+   "kind": "syl",
+   "args": {
+    "mood": 7
+   },
+   "answer": "Some animals are mammals."
+  },
+  {
+   "id": "syllogism-073",
+   "kind": "syl",
+   "args": {
+    "mood": 7
+   },
+   "answer": "Some machines are vehicles."
+  },
+  {
+   "id": "syllogism-074",
+   "kind": "syl",
+   "args": {
+    "mood": 7
+   },
+   "answer": "Some professionals are graduates."
+  },
+  {
+   "id": "syllogism-075",
+   "kind": "syl",
+   "args": {
+    "mood": 7
+   },
+   "answer": "Some humans are men."
+  },
+  {
+   "id": "syllogism-076",
+   "kind": "syl",
+   "args": {
+    "mood": 7
+   },
+   "answer": "Some objects are stationery."
+  },
+  {
+   "id": "syllogism-077",
+   "kind": "syl",
+   "args": {
+    "mood": 7
+   },
+   "answer": "Some foods are fruits."
+  },
+  {
+   "id": "syllogism-078",
+   "kind": "syl",
+   "args": {
+    "mood": 7
+   },
+   "answer": "Some performers are artists."
+  },
+  {
+   "id": "syllogism-079",
+   "kind": "syl",
+   "args": {
+    "mood": 7
+   },
+   "answer": "Some citizens are graduates."
+  },
+  {
+   "id": "syllogism-080",
+   "kind": "syl",
+   "args": {
+    "mood": 7
+   },
+   "answer": "Some animals are birds."
+  },
+  {
+   "id": "syllogism-081",
+   "kind": "syl",
+   "args": {
+    "mood": 8
+   },
+   "answer": "Some plants are not flowers."
+  },
+  {
+   "id": "syllogism-082",
+   "kind": "syl",
+   "args": {
+    "mood": 8
+   },
+   "answer": "Some animals are not mammals."
+  },
+  {
+   "id": "syllogism-083",
+   "kind": "syl",
+   "args": {
+    "mood": 8
+   },
+   "answer": "Some machines are not vehicles."
+  },
+  {
+   "id": "syllogism-084",
+   "kind": "syl",
+   "args": {
+    "mood": 8
+   },
+   "answer": "Some professionals are not graduates."
+  },
+  {
+   "id": "syllogism-085",
+   "kind": "syl",
+   "args": {
+    "mood": 8
+   },
+   "answer": "Some humans are not men."
+  },
+  {
+   "id": "syllogism-086",
+   "kind": "syl",
+   "args": {
+    "mood": 8
+   },
+   "answer": "Some objects are not stationery."
+  },
+  {
+   "id": "syllogism-087",
+   "kind": "syl",
+   "args": {
+    "mood": 8
+   },
+   "answer": "Some foods are not fruits."
+  },
+  {
+   "id": "syllogism-088",
+   "kind": "syl",
+   "args": {
+    "mood": 8
+   },
+   "answer": "Some performers are not artists."
+  },
+  {
+   "id": "syllogism-089",
+   "kind": "syl",
+   "args": {
+    "mood": 8
+   },
+   "answer": "Some citizens are not graduates."
+  },
+  {
+   "id": "syllogism-090",
+   "kind": "syl",
+   "args": {
+    "mood": 8
+   },
+   "answer": "Some animals are not birds."
+  },
+  {
+   "id": "syllogism-091",
+   "kind": "syl",
+   "args": {
+    "mood": 9
+   },
+   "answer": "Some plants are not flowers."
+  },
+  {
+   "id": "syllogism-092",
+   "kind": "syl",
+   "args": {
+    "mood": 9
+   },
+   "answer": "Some animals are not mammals."
+  },
+  {
+   "id": "syllogism-093",
+   "kind": "syl",
+   "args": {
+    "mood": 9
+   },
+   "answer": "Some machines are not vehicles."
+  },
+  {
+   "id": "syllogism-094",
+   "kind": "syl",
+   "args": {
+    "mood": 9
+   },
+   "answer": "Some professionals are not graduates."
+  },
+  {
+   "id": "syllogism-095",
+   "kind": "syl",
+   "args": {
+    "mood": 9
+   },
+   "answer": "Some humans are not men."
+  },
+  {
+   "id": "syllogism-096",
+   "kind": "syl",
+   "args": {
+    "mood": 9
+   },
+   "answer": "Some objects are not stationery."
+  },
+  {
+   "id": "syllogism-097",
+   "kind": "syl",
+   "args": {
+    "mood": 9
+   },
+   "answer": "Some foods are not fruits."
+  },
+  {
+   "id": "syllogism-098",
+   "kind": "syl",
+   "args": {
+    "mood": 9
+   },
+   "answer": "Some performers are not artists."
+  },
+  {
+   "id": "syllogism-099",
+   "kind": "syl",
+   "args": {
+    "mood": 9
+   },
+   "answer": "Some citizens are not graduates."
+  },
+  {
+   "id": "syllogism-100",
+   "kind": "syl",
+   "args": {
+    "mood": 9
+   },
+   "answer": "Some animals are not birds."
+  }
+ ]
+}
