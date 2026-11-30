@@ -48,15 +48,15 @@ def stems(obj):
             yield obj["question_en"]
 
 
-def leaves_on_disk():
+def leaves_on_disk(base):
     return sorted(
-        d for d in os.listdir(D)
-        if os.path.isfile(os.path.join(D, d, "question-001.json"))
+        d for d in os.listdir(base)
+        if os.path.isfile(os.path.join(base, d, "question-001.json"))
     )
 
 
-def check_bank(leaf):
-    path = os.path.join(D, leaf, "question-001.json")
+def check_bank(leaf, base):
+    path = os.path.join(base, leaf, "question-001.json")
     bank = json.load(open(path, encoding="utf-8"))
     issues = []
     slots = defaultdict(int)
@@ -95,15 +95,17 @@ def main():
     ap.add_argument("leaves", nargs="*", help="leaf names; default is every bank on disk")
     ap.add_argument("--all-data", action="store_true", help="also scan the whole data/ tree for exact duplicate stems")
     ap.add_argument("--near", action="store_true", help="also report same-number near-duplicates >= 0.90")
+    ap.add_argument("--dir", default=D, help="bank directory (default: elementary-mathematics)")
     args = ap.parse_args()
+    base = os.path.abspath(args.dir)
 
-    leaves = args.leaves or leaves_on_disk()
+    leaves = args.leaves or leaves_on_disk(base)
     total_items = 0
     all_issues = []
     book = []
 
     for leaf in leaves:
-        bank, issues, slots = check_bank(leaf)
+        bank, issues, slots = check_bank(leaf, base)
         total_items += len(bank)
         all_issues += [f"{leaf}: {e}" for e in issues]
         book += [(leaf, q) for q in bank]

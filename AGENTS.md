@@ -5426,7 +5426,7 @@ explanation prints the key, zero exact duplicates.
   21 PDFs**. `render-combo-nonverbal.py --check` and
   `render-combo-verbal-reasoning.py --check` both report 0 pages to change.
 
-## Session record — Assam History hub expanded to 211 bilingual questions (29 Nov 2026)
+## Session record — Assam History hub expanded to 211 bilingual questions (29 Nov 2026) — SUPERSEDED
 
 - Owner asked for 200+ hard-level questions on the Assam History parent page
   (`/exams/assam-police-combo/assam-history-geography-polity-economy/assam-history/`)
@@ -5482,3 +5482,36 @@ topics, 120 hard bilingual questions each, covering every question type.
   - `node tools/sync-sitemap-alts.js --check` -> OK, 2,986 URLs.
 - Re-run `python3 tools/order-combo-hard-first.py --check` after regenerating
   these four banks; it exits non-zero if the hard-first order drifted.
+
+
+## Session record — Assam History split into six 200-question child banks (29 Nov 2026)
+
+- Owner rejected the single 211-question hub bank and asked for the hub to stay
+  a navigation page. The six children now carry their own 200-question banks:
+  `ancient-kamarupa`, `ahom-kingdom`, `koch-kachari-kingdoms`,
+  `treaty-of-yandabo`, `peasant-uprisings`, `assam-freedom-movement`.
+- Each bank is 200 bilingual items, every item has four distinct options in
+  both languages, a valid key, a `source` Wikipedia URL, and an explanation
+  that names the correct option. Stems are unique across all 1,200 items.
+- Generator: `tools/gen-assam-history-six.py`. The old
+  `tools/gen-assam-history-210.py` is now a deprecation wrapper that runs the
+  six-bank generator, so it can no longer recreate a hub-level bank.
+- Hub data: `data/exams/assam-police-combo/assam-history-geography-polity-economy/assam-history/question-001.json`
+  is deleted and the hub `index.json` is `{"subcategory":"assam-history","files":[]}`.
+- Hub pages: the legacy `axo-static-qa` block and the 211-question JS injector
+  are removed. `tools/render-assam-history.py --check` reports both hub pages
+  clean. The JS cache version is `20261130d` across all 230 HTML pages.
+- Child pages: `tools/render-assam-history-children.py` writes the 200-item
+  crawler/no-JS block into all six EN and AS pages; `--check` reports drift 0.
+  Child pages are now `index, follow` instead of `noindex, follow`.
+- Verification: `tools/audit-combo-banks.py ... --dir .../assam-history`
+  reports OK for 1,200 items; a separate check found 0 duplicate stems,
+  0 duplicate options, 0 missing explanations, 0 bad source URLs.
+- Counts: `node tools/build-question-counts.js` -> 335 topics, 738 exam
+  sections, `examsTotal=72161`, `topicsTotal=977`; Assam History section count
+  is 1,200. Sitemap now has 2,998 URLs (the 12 child EN/AS pages were added) with 0 missing twins/alts.
+
+> **Owner reminder, 29 November 2026 (repeated).** Every question's answer and
+> explanation must be correct. Check against Wikipedia first. If Wikipedia has
+> no usable article, check a second authoritative source, and only then use our
+> own data. Never ship a guessed answer. Re-verify after every regeneration.
