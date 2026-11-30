@@ -70,6 +70,10 @@ audit alone.
   confirm that the explanation names the correct option.
 - A batch is not complete until every item has passed this check. Do not ship
   guessed or unverified answers.
+- This rule applies to every Assam History / general-studies hub page as well
+  as to maths and language leaves. Each question object must carry a `source`
+  field with the exact Wikipedia URL used for the answer check; a page without
+  that field is not finished.
 
 ## Session record — 29 Nov 2026 combo hero count
 
@@ -5416,3 +5420,36 @@ explanation prints the key, zero exact duplicates.
 - Counts rebuilt: examsTotal 70,967; hero **99,704 questions / 977 topics /
   21 PDFs**. `render-combo-nonverbal.py --check` and
   `render-combo-verbal-reasoning.py --check` both report 0 pages to change.
+
+## Session record — Assam History hub expanded to 211 bilingual questions (29 Nov 2026)
+
+- Owner asked for 200+ hard-level questions on the Assam History parent page
+  (`/exams/assam-police-combo/assam-history-geography-polity-economy/assam-history/`)
+  in the same English + Assamese format as the rest of the book, with every
+  answer and explanation correct and Wikipedia-verified.
+- The page now carries **211** bilingual MCQs spanning ancient Kamarupa, the
+  Ahom kingdom, Koch and Kachari kingdoms, the Treaty of Yandabo and Burmese
+  invasions, the Phulaguri and Patharighat peasant uprisings, the freedom
+  movement, and colonial Assam.
+- Data: `data/exams/assam-police-combo/assam-history-geography-polity-economy/assam-history/question-001.json`
+  (211 objects, each with `q`, four bilingual `options`, `correct`,
+  bilingual `explanation`, and a Wikipedia `source` URL).
+- Generator: `tools/gen-assam-history-210.py` (name retained from the first
+  draft; it now writes 211). Renderer: `tools/render-assam-history.py`, which
+  inserts the static crawler block into both the English and Assamese parent
+  pages and removes the old `noindex` robots tag.
+- Wikipedia verification: 211/211 items carry a Wikipedia URL. Obscure or
+  ambiguous source-bank facts (Harsha campaign, Pala chancery, Nidhanpur
+  flood, Charaideo→Garhgaon capital order) were replaced with facts directly
+  supported by the Kamarupa, Bhaskaravarman, Nidhanpur, Moidam/Charaideo,
+  Ahom, Koch, Dimasa, Yandabo, Phulaguri, Patharighat, Kanaklata, Kushal,
+  Bordoloi, Maniram and Gomdhar articles.
+- QA: 211 items, 0 duplicate stems inside the bank, 0 duplicate English or
+  Assamese options, 0 invalid keys, key spread 53/53/53/52, and every
+  explanation names the correct option in substance.
+- Counts: `tools/build-question-counts.js` now counts a hub page's own
+  `question-*.json` bank when its `index.json` sets
+  `"countOwnQuestions": true`. Other hub pages keep their old counts.
+  `examsTotal` 71,178; hero **99,915 questions / 977 topics / 21 PDFs**.
+- Sitemap: added the EN and AS Assam History URLs with hreflang alternates.
+- `python3 tools/render-assam-history.py --check` reports both pages clean.

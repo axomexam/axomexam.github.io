@@ -154,6 +154,18 @@ function countSubtree(examId, sectionId, subPath, node) {
     for (const child of children) {
       total += countSubtree(examId, sectionId, subPath.concat(child.id), child);
     }
+    /* A hub page can opt in to carrying its own question bank by putting
+       "countOwnQuestions": true in its index.json. Without the flag the hub
+       stays a pure folder, so older books keep their old counts. */
+    let ownQuestions = false;
+    try {
+      const meta = JSON.parse(fs.readFileSync(
+        path.join(EXAMS_DIR, examId, sectionId, ...subPath, "index.json"), "utf8"));
+      ownQuestions = meta.countOwnQuestions === true;
+    } catch (e) {}
+    if (ownQuestions) {
+      total += countLeafQuestions(examId, sectionId, subPath);
+    }
   } else {
     total = countLeafQuestions(examId, sectionId, subPath);
   }
