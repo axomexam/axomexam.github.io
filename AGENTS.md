@@ -66,6 +66,22 @@ audit alone.
 - A batch is not complete until every item has passed this check. Do not ship
   guessed or unverified answers.
 
+## Session record — 29 Nov 2026 combo hero count
+
+The Assam Police Combo book is still `status: "coming-soon"` in
+`data/exams/index.json`, but its topic pages are live. The old
+`tools/build-question-counts.js` skipped every coming-soon exam, so adding
+combo questions never moved the homepage hero count even after a rebuild.
+
+- `tools/build-question-counts.js` now counts every exam that has question
+  files, not only exams whose listing status is `available`. The combo book is
+  the only coming-soon book with content today, so this adds its live questions
+  without changing the listing badge.
+- Rebuild the manifest and the static hero after any content change:
+  `node tools/build-question-counts.js && node tools/sync-home-hero-count.js`
+- Result on 29 Nov 2026: hero `96,861` questions / `968` topics / `21` PDFs.
+  `node tools/sync-home-hero-count.js --check` reports no drift.
+
 ## Web Push notifications — how the pieces fit
 
 The header bell shows the same items as the browser notifications, so there is

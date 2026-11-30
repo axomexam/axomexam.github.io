@@ -121,8 +121,10 @@ function walkCategory(cat) {
 /* ------------------------------------------------------------------
    "Your Exams" library → examSectionCounts + examsTotal
    Mirrors examSectionQuestionCount() / examSubtreeQuestionCount() in
-   js/app.js (only exams with status "available" are counted; syllabus
-   sections are ignored, exactly like the runtime hero counter).
+   js/app.js. Every exam with question files is counted, including a book
+   whose listing still says "coming-soon" but whose topic pages are live
+   (the Assam Police Combo book is the current example). Syllabus sections
+   are ignored, exactly like the runtime hero counter.
    ------------------------------------------------------------------ */
 const examsIndexData = readJSON(path.join(EXAMS_DIR, "index.json")) || { exams: [] };
 const exams = Array.isArray(examsIndexData) ? examsIndexData : (examsIndexData.exams || []);
@@ -161,7 +163,7 @@ function countSubtree(examId, sectionId, subPath, node) {
 
 let examsTotal = 0;
 for (const exam of exams) {
-  if (!exam || exam.status !== "available") continue;
+  if (!exam) continue;
   const sections = Array.isArray(exam.sections) ? exam.sections : [];
   for (const sec of sections) {
     if (!sec || sec.type === "syllabus") continue;

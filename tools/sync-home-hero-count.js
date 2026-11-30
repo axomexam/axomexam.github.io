@@ -26,7 +26,12 @@ const path = require("path");
 
 const ROOT = path.resolve(__dirname, "..");
 const HOME = path.join(ROOT, "index.html");
+const HOME_AS = path.join(ROOT, "as", "index.html");
 const CHECK = process.argv.includes("--check");
+const HOMES = [
+  { file: HOME, lang: "en" },
+  { file: HOME_AS, lang: "as" },
+];
 
 /* Same constant as tools/prerender.js and js/app.src.js. */
 const PDF_NOTE_COUNT = 21;
@@ -111,49 +116,62 @@ function fmt(n) {
 
 /* Rebuild the block with the indentation it already has, so the edit is a
    pure number swap and never shifts the surrounding markup. */
-function buildBlock(t, indent) {
+function buildBlock(t, indent, lang) {
   const i = indent;
+  const labels = lang === "as"
+    ? { questions: "প্ৰশ্ন", topics: "বিষয়", pdfs: "PDF" }
+    : { questions: "Questions", topics: "Topics", pdfs: "PDFs" };
   return `${i}<div class="hero-stats">
-${i}  <div class="stat"><b>${fmt(t.questions)}+</b><span>Questions</span></div>
-${i}  <div class="stat"><b>${fmt(t.topics)}+</b><span>Topics</span></div>
-${i}  <div class="stat"><b>${fmt(t.pdfs)}+</b><span>PDFs</span></div>
+${i}  <div class="stat"><b>${fmt(t.questions)}+</b><span>${labels.questions}</span></div>
+${i}  <div class="stat"><b>${fmt(t.topics)}+</b><span>${labels.topics}</span></div>
+${i}  <div class="stat"><b>${fmt(t.pdfs)}+</b><span>${labels.pdfs}</span></div>
 ${i}</div>`;
 }
 
 function main() {
   const totals = homepageTotals();
-  const html = fs.readFileSync(HOME, "utf8");
+  const summary =
+    `${fmt(totals.questions)} questions, ${fmt(totals.topics)} topics, ` +
+    `${fmt(totals.pdfs)} PDFs`;
+  let drift = false;
 
-  const re = /(^[ \t]*)<div class="hero-stats">[\s\S]*?<\/div>\s*<\/div>/m;
-  const match = html.match(re);
-  if (!match) {
-    console.error("sync-home-hero-count: hero-stats block not found in index.html");
-    process.exit(1);
+  for (const { file, lang } of HOMES) {
+    let html;
+    try {
+      html = fs.readFileSync(file, "utf8");
+    } catch (e) {
+      console.error(`sync-home-hero-count: cannot read ${file}`);
+      process.exit(1);
+    }
+
+    const re = /(^[ \t]*)<div class="hero-stats">[\s\S]*?<\/div>\s*<\/div>/m;
+    const match = html.match(re);
+    if (!match) {
+      console.error(`sync-home-hero-count: hero-stats block not found in ${file}`);
+      process.exit(1);
+    }
+
+    const current = match[0];
+    const desired = buildBlock(totals, match[1], lang);
+
+    if (current === desired) {
+      console.log(`sync-home-hero-count: ${file} up to date (${summary})`);
+      continue;
+    }
+
+    if (CHECK) {
+      console.error(`sync-home-hero-count: DRIFT in ${file}`);
+      console.error("  current:\n" + current);
+      console.error("  desired:\n" + desired);
+      drift = true;
+      continue;
+    }
+
+    fs.writeFileSync(file, html.replace(re, desired), "utf8");
+    console.log(`sync-home-hero-count: updated ${file} to ${summary}`);
   }
 
-  const current = match[0];
-  const desired = buildBlock(totals, match[1]);
-
-  if (current === desired) {
-    console.log(
-      `sync-home-hero-count: up to date (${fmt(totals.questions)} questions, ` +
-      `${fmt(totals.topics)} topics, ${fmt(totals.pdfs)} PDFs)`
-    );
-    return;
-  }
-
-  if (CHECK) {
-    console.error("sync-home-hero-count: DRIFT");
-    console.error("  current:\n" + current);
-    console.error("  desired:\n" + desired);
-    process.exit(1);
-  }
-
-  fs.writeFileSync(HOME, html.replace(re, desired), "utf8");
-  console.log(
-    `sync-home-hero-count: updated index.html hero to ` +
-    `${fmt(totals.questions)} questions, ${fmt(totals.topics)} topics, ${fmt(totals.pdfs)} PDFs`
-  );
+  if (CHECK && drift) process.exit(1);
 }
 
 main();
