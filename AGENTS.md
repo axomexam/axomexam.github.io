@@ -80,6 +80,32 @@ audit alone.
 > article, check a second authoritative source, and only then use our own worked
 > data. Never ship a guessed answer. Re-verify after every regeneration.
 
+### Hard correctness gate (owner rule, repeated 29 November 2026)
+
+This is a blocking gate for every leaf, not a suggestion.
+
+1. **Answer and explanation must both be correct.** A correct key with a wrong,
+   vague or contradictory explanation still fails. The explanation must name
+   the correct option and explain why it is right.
+2. **Verify every item against Wikipedia first.** Do not verify only a sample.
+   Store the exact Wikipedia URL in the item's `source` field and check that
+   the URL returns HTTP 200. The article must actually support the answer.
+3. **If Wikipedia has no usable article**, verify against an official
+   government notification, government portal or standard textbook, and record
+   that fallback. Only after that may our own worked data be used.
+4. **Never guess.** If a fact cannot be verified, delete the item and replace it
+   with another verified item. Do not keep a doubtful question because the bank
+   needs to reach a target count.
+5. **Re-verify after every regeneration.** Regeneration, dedupe, option
+   reordering and hard-first sorting must not change the answer text. Re-run
+   the Wikipedia/source check and the structural audit before rendering.
+6. **Cross-check repeated facts.** When two items answer the same fact
+   differently (for example two different "largest tea district" answers),
+   treat both as wrong until one is verified, then remove or correct the other.
+7. **Do not ship current-affairs speculation.** Election predictions, "who will
+   be appointed" items and unconfirmed 2026 events are not allowed. Only
+   confirmed facts with a source may ship.
+
 ## Session record — 29 Nov 2026 combo hero count
 
 The Assam Police Combo book is still `status: "coming-soon"` in
@@ -5581,3 +5607,32 @@ This applies to every subject, every exam, every batch and every future edit.
   `python3 tools/order-combo-hard-first.py --check` -> 0 banks changed;
   `python3 tools/render-combo-qa.py --check` -> drift 0;
   `node tools/sync-sitemap-alts.js --check` -> OK, 3,012 URLs.
+
+## Session record — 29 Nov 2026 Assam Polity & Economy four banks
+
+Built the four child banks under
+`data/exams/assam-police-combo/assam-history-geography-polity-economy/assam-polity-economy/`:
+
+- `legislature-executive` — 200 bilingual items
+- `panchayati-raj-autonomous-councils` — 200 bilingual items
+- `government-schemes-budget` — 200 bilingual items
+- `tea-oil-silk` — 200 bilingual items
+
+Generator: `tools/gen-assam-polity-economy-four.py`. It pulls from the existing
+Assam/ADRE/DHS/RRB banks, rejects grammar, history, other-state, geography,
+culture, reading-comprehension and speculative current-affairs items, caps
+repeated answers, balances the key 50/50/50/50, and applies a hard-first order.
+Every item carries a Wikipedia `source` URL; all 60 unique URLs returned HTTP
+200 at build time. The renderer wrote 200 EN + 200 AS blocks per leaf, the hub
+stayed navigation-only, `data/counts.json` shows 800 for the section, and the
+sitemap grew by five URL pairs to 3,022 URLs with zero missing twins/alts.
+
+Removed or corrected during the audit: Bishnuram Medhi "Governor of Assam"
+(wrong), the 2026 CM election prediction, the Siddique Ahmed 2026 death item,
+the NMP 2.0 February 2026 item, "fifty five hundred" and "fiftheen" wording,
+Madhya Pradesh "first under 73rd" (unverified), L.M. Singhvi "coined Gram
+Sabha" (unverified), "head of a Gram Panchayat = Sarpanch/Gaon Bura" (wrong for
+Assam), Tex-Ramps November 2025 (unverified), "most similar tea state",
+Sivasagar "largest tea district" (conflicts with Dibrugarh), and Jungpana
+"largest tea garden" (not in Assam). Barak Valley crop and colonial plantation
+economy items were also excluded from the tea leaf.
