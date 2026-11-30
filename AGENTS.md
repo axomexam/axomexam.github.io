@@ -5515,3 +5515,69 @@ topics, 120 hard bilingual questions each, covering every question type.
 > explanation must be correct. Check against Wikipedia first. If Wikipedia has
 > no usable article, check a second authoritative source, and only then use our
 > own data. Never ship a guessed answer. Re-verify after every regeneration.
+
+## Mandatory rule — every answer and explanation must be verified (29 Nov 2026)
+
+The owner repeated this rule in strong terms. Treat it as a release gate for
+every question bank, not as a one-time task:
+
+1. Generate the question, four options, the key and the explanation.
+2. Verify the key and every factual claim in the explanation against Wikipedia
+   first. Use the `source` URL stored on the item.
+3. If Wikipedia has no usable coverage, verify against a second authoritative
+   source. Only then use our own data.
+4. Do not publish a question whose answer or explanation is uncertain. Remove
+   it or rewrite it.
+5. Re-run the verification after every regeneration, not only once.
+6. No wrong answers, no ambiguous keys, and no category-mismatched answers
+   (for example, a "which place" question answered with a crop name).
+
+This applies to every subject, every exam, every batch and every future edit.
+
+## Session record — Assam Geography six 200-question child banks (29 Nov 2026)
+
+- Built the six Assam Geography children under
+  `data/exams/assam-police-combo/assam-history-geography-polity-economy/assam-geography/`:
+  `physiography`, `brahmaputra-barak`, `climate-soil-vegetation`,
+  `national-parks-sanctuaries`, `minerals-natural-resources`,
+  `transport-demography`. Each has exactly 200 bilingual items; 1,200 total.
+- Generator: `tools/gen-assam-geography-six.py`. It selects Assam-specific
+  items from the existing Assam banks, deduplicates, assigns a Wikipedia
+  `source`, repairs stems to end with `?`, enriches explanations so they name
+  the correct option, and balances answer keys. The climate and physiography
+  banks are topped up with revision forms where the source banks do not have
+  200 distinct Assam-specific items.
+- Removed known wrong or category-mismatched items during generation, including
+  the "highest peak of Assam" answer `Hempeupet` (Wikipedia lists an unnamed
+  1,960 m peak), the conflicting largest/smallest district answers, the false
+  "Brahmaputra is the Assam-Meghalaya boundary" item, "which place" questions
+  answered with crop or product names, and history/grammar contamination.
+- Hub is navigation-only (six child links, no question blocks or JS injectors).
+  `tools/render-assam-history-children.py` was generalised with `--base`,
+  `--page-base` and `--leaves`, and writes the 200-item crawler/no-JS block into
+  all 12 EN/AS child pages. `--check` reports drift 0.
+- Verification: `tools/audit-combo-banks.py ... --dir .../assam-geography`
+  reports OK for 1,200 items; custom checks found 0 duplicate stems, 0 duplicate
+  options, 0 missing explanations, 2,400/2,400 stems ending with `?`, and every
+  source URL returns HTTP 200.
+- Counts: `node tools/build-question-counts.js` -> 335 topics, 738 exam
+  sections, `examsTotal=73355`, `topicsTotal=977`; Assam Geography section
+  count is 1,200. Sitemap has 3,012 URLs with 0 missing twins/alts, including
+  the hub and all 12 child EN/AS pages.
+
+## Session record — first four maths topics rechecked (29 Nov 2026)
+
+- The four requested Elementary Mathematics topics are `hcf-lcm`,
+  `fractions-decimals`, `square-cube-roots` and `surds-indices`. Each has 120
+  bilingual items, a 29-31 key spread and a hard-first order.
+- Type coverage is complete: `hcf-lcm` 23 types, `fractions-decimals` 20,
+  `square-cube-roots` 20 and `surds-indices` 20.
+- Found and fixed one real defect in `surds-indices-104`: the options `√3` and
+  `1√3` were mathematically identical. Replaced `√3` with `√3/2`, kept `1√3`
+  as the key, and updated the explanation.
+- Gates: `python3 tools/verify-combo-maths.py` -> 119/119 recomputed for each of
+  the four banks; `python3 tools/audit-combo-banks.py ... --dir
+  data/exams/assam-police-combo/elementary-mathematics` -> OK, 480 items;
+  `python3 tools/order-combo-hard-first.py --check` -> 0 banks changed;
+  `python3 tools/render-combo-qa.py --check` -> drift 0;
+  `node tools/sync-sitemap-alts.js --check` -> OK, 3,012 URLs.

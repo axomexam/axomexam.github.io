@@ -6,6 +6,7 @@ script writes the crawler/no-JS block for those items.  Run with --check to
 report drift without writing.
 """
 
+import argparse
 import html
 import json
 import re
@@ -103,11 +104,20 @@ def rewrite(path, block):
 
 
 def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--base", default=str(BASE))
+    ap.add_argument("--page-base", default="exams/assam-police-combo/assam-history-geography-polity-economy/assam-history")
+    ap.add_argument("--leaves", default=",".join(LEAVES))
+    ap.add_argument("--check", action="store_true")
+    args = ap.parse_args()
+    base = Path(args.base)
+    page_base = ROOT / args.page_base
+    leaves = [x for x in args.leaves.split(",") if x]
     changed = 0
-    for leaf in LEAVES:
-        bank = json.loads((BASE / leaf / "question-001.json").read_text(encoding="utf-8"))
-        en_page = ROOT / "exams/assam-police-combo/assam-history-geography-polity-economy/assam-history" / leaf / "index.html"
-        as_page = ROOT / "as/exams/assam-police-combo/assam-history-geography-polity-economy/assam-history" / leaf / "index.html"
+    for leaf in leaves:
+        bank = json.loads((base / leaf / "question-001.json").read_text(encoding="utf-8"))
+        en_page = page_base / leaf / "index.html"
+        as_page = ROOT / "as" / args.page_base / leaf / "index.html"
         c1 = rewrite(en_page, en_block(bank))
         c2 = rewrite(as_page, as_block(bank))
         changed += int(c1) + int(c2)

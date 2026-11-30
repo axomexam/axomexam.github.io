@@ -2,13 +2,667 @@
   {
     "id": "national-parks-sanctuaries-001",
     "q": {
-      "en": "Which national park of Assam is famous for the one-horned rhinoceros?",
-      "as": "অসমৰ কোন ৰাষ্ট্ৰীয় উদ্যান এশিঙীয়া গঁড়ৰ বাবে বিখ্যাত?"
+      "en": "Which of the following correctly lists national parks of Assam?",
+      "as": "তলৰ কোনটোৱে অসমৰ ৰাষ্ট্ৰীয় উদ্যানসমূহ শুদ্ধভাৱে তালিকাভুক্ত কৰে?"
+    },
+    "options": [
+      {
+        "en": "Kaziranga, Manas, Nameri, Orang, Dibru-Saikhowa, Raimona, Dehing Patkai",
+        "as": "কাজিৰঙা, মানস, নামেৰী, ওৰাং, ডিব্ৰু-চৈখোৱা, ৰাইমনা, ডিহিং পাটকাই"
+      },
+      {
+        "en": "Kaziranga, Gir, Sundarbans, Manas",
+        "as": "কাজিৰঙা, গিৰ, সুন্দৰবন, মানস"
+      },
+      {
+        "en": "Manas, Bandipur, Nagarhole, Nameri",
+        "as": "মানস, বন্ধিপুৰ, নাগাৰহোলে, নামেৰী"
+      },
+      {
+        "en": "Orang, Periyar, Ranthambore, Dehing Patkai",
+        "as": "ওৰাং, পেৰিয়াৰ, ৰণথম্বোৰ, ডিহিং পাটকাই"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Assam's seven national parks are Kaziranga, Manas, Nameri, Orang, Dibru-Saikhowa, Raimona and Dehing Patkai. The correct answer is Kaziranga, Manas, Nameri, Orang, Dibru-Saikhowa, Raimona, Dehing Patkai.",
+      "as": "অসমৰ সাতখন ৰাষ্ট্ৰীয় উদ্যান হৈছে কাজিৰঙা, মানস, নামেৰী, ওৰাং, ডিব্ৰু-চৈখোৱা, ৰাইমনা আৰু ডিহিং পাটকাই। শুদ্ধ উত্তৰ কাজিৰঙা, মানস, নামেৰী, ওৰাং, ডিব্ৰু-চৈখোৱা, ৰাইমনা, ডিহিং পাটকাই।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Raimona_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-002",
+    "q": {
+      "en": "Which of the following statements about Assam's national parks is correct?",
+      "as": "অসমৰ ৰাষ্ট্ৰীয় উদ্যানৰ বিষয়ে তলৰ কোনটো উক্তি শুদ্ধ?"
+    },
+    "options": [
+      {
+        "en": "Assam has only two national parks",
+        "as": "অসমত কেৱল দুখন ৰাষ্ট্ৰীয় উদ্যান আছে"
+      },
+      {
+        "en": "Assam has seven national parks including Kaziranga, Manas, Nameri, Orang, Dibru-Saikhowa, Raimona and Dehing Patkai",
+        "as": "অসমত সাতখন ৰাষ্ট্ৰীয় উদ্যান আছে, য'ত কাজিৰঙা, মানস, নামেৰী, ওৰাং, ডিব্ৰু-চৈখোৱা, ৰাইমনা আৰু ডিহিং পাটকাই অন্তৰ্ভুক্ত"
+      },
+      {
+        "en": "All national parks of Assam are in the Barak Valley",
+        "as": "অসমৰ সকলো ৰাষ্ট্ৰীয় উদ্যান বৰাক উপত্যকাত"
+      },
+      {
+        "en": "Assam has no national park",
+        "as": "অসমত কোনো ৰাষ্ট্ৰীয় উদ্যান নাই"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Assam has seven national parks: Kaziranga, Manas, Nameri, Orang, Dibru-Saikhowa, Raimona and Dehing Patkai. The correct answer is Assam has seven national parks including Kaziranga, Manas, Nameri, Orang, Dibru-Saikhowa, Raimona and Dehing Patkai.",
+      "as": "অসমত সাতখন ৰাষ্ট্ৰীয় উদ্যান আছে: কাজিৰঙা, মানস, নামেৰী, ওৰাং, ডিব্ৰু-চৈখোৱা, ৰাইমনা আৰু ডিহিং পাটকাই। শুদ্ধ উত্তৰ অসমত সাতখন ৰাষ্ট্ৰীয় উদ্যান আছে, য'ত কাজিৰঙা, মানস, নামেৰী, ওৰাং, ডিব্ৰু-চৈখোৱা, ৰাইমনা আৰু ডিহিং পাটকাই অন্তৰ্ভুক্ত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Raimona_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-003",
+    "leaf": "assam-geography",
+    "q": {
+      "en": "Assam's main tourist circuit besides Kaziranga includes what?",
+      "as": "কাজিৰঙাৰ বাহিৰে অসমৰ প্ৰধান পৰ্যটন বৃত্তত অন্তৰ্ভুক্ত?"
+    },
+    "options": [
+      {
+        "en": "ski slopes",
+        "as": "স্কি ঢাল"
+      },
+      {
+        "en": "coral reefs",
+        "as": "প্ৰবাল প্ৰাচীৰ"
+      },
+      {
+        "en": "Guwahati temples, Majuli and Sivasagar monuments",
+        "as": "গুৱাহাটীৰ মন্দিৰ, মাজুলী আৰু শিৱসাগৰৰ স্মৃতিচিহ্ন"
+      },
+      {
+        "en": "desert forts",
+        "as": "মৰুভূমি দুৰ্গ"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Temples, the island and Ahom monuments draw visitors, which is why they form a circuit. Desert, ski and coral tourism do not fit. The correct answer is Guwahati temples, Majuli and Sivasagar monuments.",
+      "as": "মন্দিৰ, দ্বীপ আৰু আহোম স্মৃতিচিহ্নই পৰ্যটক আকৰ্ষণ কৰে, সেয়ে সেয়া বৃত্ত গঠন কৰে। মৰুভূমি, স্কি আৰু প্ৰবাল পৰ্যটন নিমিলে। শুদ্ধ উত্তৰ গুৱাহাটীৰ মন্দিৰ, মাজুলী আৰু শিৱসাগৰৰ স্মৃতিচিহ্ন।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Sivasagar"
+  },
+  {
+    "id": "national-parks-sanctuaries-004",
+    "leaf": "assam-geography",
+    "q": {
+      "en": "Assam's rhino population is now concentrated mainly in what?",
+      "as": "অসমৰ গঁড়ৰ সংখ্যা এতিয়া মূলতঃ কেন্দ্ৰীভূত?"
+    },
+    "options": [
+      {
+        "en": "Majuli only",
+        "as": "কেৱল মাজুলী"
+      },
+      {
+        "en": "the Barak valley",
+        "as": "বৰাক উপত্যকা"
+      },
+      {
+        "en": "Kaziranga with smaller groups in Orang and Pobitora",
+        "as": "কাজিৰঙা, আৰু ওৰাং তথা পবিতৰাত সৰু গোট"
+      },
+      {
+        "en": "Manas only",
+        "as": "কেৱল মনাহ"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Most animals are in Kaziranga, which is why it is the stronghold. Manas, Majuli and the Barak valley hold few or none. The correct answer is Kaziranga with smaller groups in Orang and Pobitora.",
+      "as": "বেছি জন্তু কাজিৰঙাত, সেয়ে ই মূল দুৰ্গ। মনাহ, মাজুলী আৰু বৰাক উপত্যকাত কম বা নাই। শুদ্ধ উত্তৰ কাজিৰঙা, আৰু ওৰাং তথা পবিতৰাত সৰু গোট।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-005",
+    "q": {
+      "en": "Dehing Patkai in Assam is notable because of which of the following?",
+      "as": "অসমত দিহিং পাটকাই তলৰ কোনটোৰ বাবে উল্লেখযোগ্য?"
+    },
+    "options": [
+      {
+        "en": "it is called the Amazon of the East",
+        "as": "ই পূবৰ আমাজন নামেৰে জনাজাত"
+      },
+      {
+        "en": "it is a specialty rice variety of Assam",
+        "as": "ই অসমৰ এটা বিশেষ চাউল জাত"
+      },
+      {
+        "en": "it is the principal commercial crop of Assam",
+        "as": "ই অসমৰ প্ৰধান ব্যৱসায়িক শস্য"
+      },
+      {
+        "en": "it is a historic tank of Assam",
+        "as": "ই অসমৰ এটা ঐতিহাসিক পুখুৰী"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Dehing Patkai is notable because it is called the Amazon of the East.",
+      "as": "দিহিং পাটকাই উল্লেখযোগ্য কাৰণ ই পূবৰ আমাজন নামেৰে জনাজাত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Patkai_Range"
+  },
+  {
+    "id": "national-parks-sanctuaries-006",
+    "q": {
+      "en": "Dehing Patkai National Park is located in which districts of Assam?",
+      "as": "ডিহিং পাটকাই ৰাষ্ট্ৰীয় উদ্যান অসমৰ কোনবোৰ জিলাত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Barpeta and Nalbari",
+        "as": "বৰপেটা আৰু নলবাৰী"
+      },
+      {
+        "en": "Dibrugarh and Tinsukia",
+        "as": "ডিব্ৰুগড় আৰু তিনিচুকীয়া"
+      },
+      {
+        "en": "Goalpara and Bongaigaon",
+        "as": "গোৱালপাৰা আৰু বঙাইগাঁও"
+      },
+      {
+        "en": "Sivasagar and Jorhat",
+        "as": "শিৱসাগৰ আৰু যোৰহাট"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Dehing Patkai is located in Dibrugarh and Tinsukia districts.",
+      "as": "ডিহিং পাটকাই ডিব্ৰুগড় আৰু তিনিচুকীয়া জিলাত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Dibrugarh"
+  },
+  {
+    "id": "national-parks-sanctuaries-007",
+    "q": {
+      "en": "Hollongapar Gibbon Sanctuary in Assam is notable because of which of the following?",
+      "as": "অসমত হলৌপাৰ গিবন অভয়াৰণ্য তলৰ কোনটোৰ বাবে উল্লেখযোগ্য?"
+    },
+    "options": [
+      {
+        "en": "it is a biosphere reserve of Assam",
+        "as": "ই অসমৰ এটা জীৱমণ্ডল সংৰক্ষিত অঞ্চল"
+      },
+      {
+        "en": "it protects the hoolock gibbon",
+        "as": "ই হলৌ গিবনক সুৰক্ষা দিয়ে"
+      },
+      {
+        "en": "it is widely grown in Assam",
+        "as": "ই অসমত বহুলভাৱে খেতি কৰা হয়"
+      },
+      {
+        "en": "it hosts the Tocklai Tea Research Institute",
+        "as": "ই টকলাই চাহ গৱেষণা প্ৰতিষ্ঠানৰ আয়োজক"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Hollongapar Gibbon Sanctuary is notable because it protects the hoolock gibbon.",
+      "as": "হলৌপাৰ গিবন অভয়াৰণ্য উল্লেখযোগ্য কাৰণ ই হলৌ গিবনক সুৰক্ষা দিয়ে।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Gibbon_Wildlife_Sanctuary"
+  },
+  {
+    "id": "national-parks-sanctuaries-008",
+    "q": {
+      "en": "Kaziranga National Park is spread across which districts of Assam?",
+      "as": "কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যান অসমৰ কোনবোৰ জিলাত বিস্তৃত?"
+    },
+    "options": [
+      {
+        "en": "Dibrugarh and Tinsukia",
+        "as": "ডিব্ৰুগড় আৰু তিনিচুকীয়া"
+      },
+      {
+        "en": "Kokrajhar and Chirang",
+        "as": "কোকৰাঝাৰ আৰু চিৰাং"
+      },
+      {
+        "en": "Golaghat, Nagaon and Sonitpur",
+        "as": "গোলাঘাট, নগাঁও আৰু শোণিতপুৰ"
+      },
+      {
+        "en": "Kamrup and Goalpara",
+        "as": "কামৰূপ আৰু গোৱালপাৰা"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Kaziranga spans Golaghat, Nagaon and Sonitpur districts.",
+      "as": "কাজিৰঙা গোলাঘাট, নগাঁও আৰু শোণিতপুৰ জিলাত বিস্তৃত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Golaghat"
+  },
+  {
+    "id": "national-parks-sanctuaries-009",
+    "q": {
+      "en": "Manas Biosphere Reserve in Assam is notable because of which of the following?",
+      "as": "অসমত মানস জীৱমণ্ডল সংৰক্ষিত অঞ্চল তলৰ কোনটোৰ বাবে উল্লেখযোগ্য?"
+    },
+    "options": [
+      {
+        "en": "it is called the Manchester of Assam",
+        "as": "ই অসমৰ মাঞ্চেষ্টাৰ নামেৰে জনাজাত"
+      },
+      {
+        "en": "it is a major oilfield of Assam",
+        "as": "ই অসমৰ এটা প্ৰধান তেলক্ষেত্ৰ"
+      },
+      {
+        "en": "it manages the state's tea gardens",
+        "as": "ই ৰাজ্যৰ চাহ বাগিচাসমূহ পৰিচালনা কৰে"
+      },
+      {
+        "en": "it is a biosphere reserve of Assam",
+        "as": "ই অসমৰ এটা জীৱমণ্ডল সংৰক্ষিত অঞ্চল"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Manas Biosphere Reserve is notable because it is a biosphere reserve of Assam.",
+      "as": "মানস জীৱমণ্ডল সংৰক্ষিত অঞ্চল উল্লেখযোগ্য কাৰণ ই অসমৰ এটা জীৱমণ্ডল সংৰক্ষিত অঞ্চল।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Assam"
+  },
+  {
+    "id": "national-parks-sanctuaries-010",
+    "q": {
+      "en": "Manas National Park is mainly located in which districts of Assam?",
+      "as": "মানস ৰাষ্ট্ৰীয় উদ্যান মূলতঃ অসমৰ কোন জিলাসমূহত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Chirang and Baksa (Bodoland)",
+        "as": "চিৰাং আৰু বাক্সা (বড়োলেণ্ড)"
+      },
+      {
+        "en": "Nagaon and Golaghat",
+        "as": "নগাঁও আৰু গোলাঘাট"
+      },
+      {
+        "en": "Dibrugarh and Tinsukia",
+        "as": "ডিব্ৰুগড় আৰু তিনিচুকীয়া"
+      },
+      {
+        "en": "Cachar and Karimganj",
+        "as": "কাছাৰ আৰু কৰিমগঞ্জ"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Manas National Park lies in the Bodoland region, mainly in Chirang and Baksa districts. The correct answer is Chirang and Baksa (Bodoland).",
+      "as": "মানস ৰাষ্ট্ৰীয় উদ্যান বড়োলেণ্ড অঞ্চলত, মূলত চিৰাং আৰু বাক্সা জিলাত অৱস্থিত। শুদ্ধ উত্তৰ চিৰাং আৰু বাক্সা (বড়োলেণ্ড)।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Baksa"
+  },
+  {
+    "id": "national-parks-sanctuaries-011",
+    "q": {
+      "en": "Orang National Park is located in which districts of Assam?",
+      "as": "ওৰাং ৰাষ্ট্ৰীয় উদ্যান অসমৰ কোনবোৰ জিলাত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Darrang and Sonitpur",
+        "as": "দৰং আৰু শোণিতপুৰ"
+      },
+      {
+        "en": "Dibrugarh and Tinsukia",
+        "as": "ডিব্ৰুগড় আৰু তিনিচুকীয়া"
+      },
+      {
+        "en": "Kokrajhar and Chirang",
+        "as": "কোকৰাঝাৰ আৰু চিৰাং"
+      },
+      {
+        "en": "Morigaon and Nagaon",
+        "as": "মৰিগাঁও আৰু নগাঁও"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Orang National Park is located in Darrang and Sonitpur districts.",
+      "as": "ওৰাং ৰাষ্ট্ৰীয় উদ্যান দৰং আৰু শোণিতপুৰ জিলাত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Orang_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-012",
+    "leaf": "assam-geography",
+    "q": {
+      "en": "The hoolock gibbon, India's only ape, is found in Assam mainly in what?",
+      "as": "ভাৰতৰ একমাত্ৰ বানৰ হুলক গিবন অসমত মূলতঃ পোৱা যায়?"
+    },
+    "options": [
+      {
+        "en": "the hill forests of the south and east",
+        "as": "দক্ষিণ আৰু পূবৰ পাহাৰীয়া অৰণ্যত"
+      },
+      {
+        "en": "the Brahmaputra sandbars",
+        "as": "ব্ৰহ্মপুত্ৰৰ বালিচৰত"
+      },
+      {
+        "en": "the tea gardens",
+        "as": "চাহ বাগিচাত"
+      },
+      {
+        "en": "the paddy fields",
+        "as": "ধাননি খেতিত"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Hill forests hold gibbons, which is why they need canopy cover. Sandbars, tea gardens and paddy fields do not support them. The correct answer is the hill forests of the south and east.",
+      "as": "পাহাৰীয়া অৰণ্যত গিবন থাকে, সেয়ে সেয়া বন আৱৰণ বিচাৰে। বালিচৰ, চাহ বাগিচা আৰু ধাননি সেয়া ধৰি ৰাখিব নোৱাৰে। শুদ্ধ উত্তৰ দক্ষিণ আৰু পূবৰ পাহাৰীয়া অৰণ্যত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Gibbon_Wildlife_Sanctuary"
+  },
+  {
+    "id": "national-parks-sanctuaries-013",
+    "q": {
+      "en": "Which national park of Assam has the Raimona and Manas as part of the same elephant reserve landscape?",
+      "as": "অসমৰ কোনখন ৰাষ্ট্ৰীয় উদ্যান ৰাইমনা আৰু মানস একেটা হাতী সংৰক্ষিত ভূদৃশ্যৰ অংশ হিচাপে আছে?"
+    },
+    "options": [
+      {
+        "en": "Kaziranga",
+        "as": "কাজিৰঙা"
+      },
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      },
+      {
+        "en": "Orang",
+        "as": "ওৰাং"
+      },
+      {
+        "en": "Manas",
+        "as": "মানস"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Manas and Raimona together form part of the Manas elephant reserve landscape.",
+      "as": "মানস আৰু ৰাইমনা একেলগে মানস হাতী সংৰক্ষিত ভূদৃশ্যৰ অংশ গঠন কৰে।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-014",
+    "q": {
+      "en": "Which national park of Assam is a habitat of the tiger and has the largest tiger reserve area in the state?",
+      "as": "অসমৰ কোনখন ৰাষ্ট্ৰীয় উদ্যান বাঘৰ বাসস্থান আৰু ৰাজ্যত সৰ্ববৃহৎ বাঘ সংৰক্ষিত অঞ্চল হিচাপে আছে?"
+    },
+    "options": [
+      {
+        "en": "Kaziranga",
+        "as": "কাজিৰঙা"
+      },
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      },
+      {
+        "en": "Orang",
+        "as": "ওৰাং"
+      },
+      {
+        "en": "Manas",
+        "as": "মানস"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Manas Tiger Reserve covers the largest tiger reserve area in Assam.",
+      "as": "মানস বাঘ সংৰক্ষিত অঞ্চলে অসমত সৰ্ববৃহৎ বাঘ সংৰক্ষিত এলেকা আৱৰে।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-015",
+    "q": {
+      "en": "Which national park of Assam is associated with the transboundary Manas conservation area with Bhutan?",
+      "as": "অসমৰ কোনখন ৰাষ্ট্ৰীয় উদ্যান ভূটানৰ সৈতে সীমান্ত-পাৰ মানস সংৰক্ষণ অঞ্চলৰ সৈতে জড়িত?"
+    },
+    "options": [
+      {
+        "en": "Raimona",
+        "as": "ৰাইমনা"
+      },
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      },
+      {
+        "en": "Orang",
+        "as": "ওৰাং"
+      },
+      {
+        "en": "Manas",
+        "as": "মানস"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Manas forms a transboundary conservation area with Bhutan's Royal Manas National Park.",
+      "as": "মানস ভূটানৰ ৰয়েল মানস ৰাষ্ট্ৰীয় উদ্যানৰ সৈতে সীমান্ত-পাৰ সংৰক্ষণ অঞ্চল গঠন কৰে।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-016",
+    "q": {
+      "en": "Which national park of Assam is famous for its conservation of the one-horned rhino and is a World Heritage Site?",
+      "as": "অসমৰ কোনখন ৰাষ্ট্ৰীয় উদ্যান এশিঙীয়া গঁড় সংৰক্ষণৰ বাবে বিখ্যাত আৰু বিশ্ব ঐতিহ্য স্থান?"
     },
     "options": [
       {
         "en": "Manas",
-        "as": "মಾನস"
+        "as": "মানস"
+      },
+      {
+        "en": "Kaziranga",
+        "as": "কাজিৰঙা"
+      },
+      {
+        "en": "Orang",
+        "as": "ওৰাং"
+      },
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Kaziranga is celebrated for rhino conservation and is a World Heritage Site.",
+      "as": "কাজিৰঙা গঁড় সংৰক্ষণৰ বাবে প্ৰসিদ্ধ আৰু ই এটা বিশ্ব ঐতিহ্য স্থান।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-017",
+    "q": {
+      "en": "Which national park of Assam is famous for its large population of elephants and is part of an elephant reserve?",
+      "as": "অসমৰ কোনখন ৰাষ্ট্ৰীয় উদ্যান হাতীৰ বৃহৎ জনসংখ্যাৰ বাবে বিখ্যাত আৰু এটা হাতী সংৰক্ষিত অঞ্চলৰ অংশ?"
+    },
+    "options": [
+      {
+        "en": "Orang",
+        "as": "ওৰাং"
+      },
+      {
+        "en": "Raimona",
+        "as": "ৰাইমনা"
+      },
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      },
+      {
+        "en": "Pobitora",
+        "as": "পবিতৰা"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Nameri is part of the Kameng elephant reserve and is known for elephants.",
+      "as": "নামেৰী কামেং হাতী সংৰক্ষিত অঞ্চলৰ অংশ আৰু হাতীৰ বাবে জনা যায়।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Nameri_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-018",
+    "q": {
+      "en": "Which national park of Assam is famous for its population of hoolock gibbons along with other primates?",
+      "as": "অসমৰ কোনখন ৰাষ্ট্ৰীয় উদ্যান অন্য বনমানুহৰ লগতে হলৌ বান্দৰৰ জনসংখ্যাৰ বাবে বিখ্যাত?"
+    },
+    "options": [
+      {
+        "en": "Orang",
+        "as": "ওৰাং"
+      },
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      },
+      {
+        "en": "Pobitora",
+        "as": "পবিতৰা"
+      },
+      {
+        "en": "Deepor Beel",
+        "as": "দীপৰ বিল"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Nameri is known for hoolock gibbons and other primates.",
+      "as": "নামেৰী হলৌ বান্দৰ আৰু অন্য বনমানুহৰ বাবে জনা যায়।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Nameri_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-019",
+    "q": {
+      "en": "Which national park of Assam is known for its population of elephants and tigers in the Himalayan foothills?",
+      "as": "অসমৰ কোনখন ৰাষ্ট্ৰীয় উদ্যান হিমালয়ৰ পাদদেশত হাতী আৰু বাঘৰ জনসংখ্যাৰ বাবে জনা যায়?"
+    },
+    "options": [
+      {
+        "en": "Orang",
+        "as": "ওৰাং"
+      },
+      {
+        "en": "Raimona",
+        "as": "ৰাইমনা"
+      },
+      {
+        "en": "Dibru-Saikhowa",
+        "as": "ডিব্ৰু-চৈখোৱা"
+      },
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Nameri is known for elephants and tigers in the Himalayan foothills.",
+      "as": "নামেৰী হিমালয়ৰ পাদদেশত হাতী আৰু বাঘৰ বাবে জনা যায়।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Nameri_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-020",
+    "q": {
+      "en": "Which national park of Assam is located in the Dibrugarh and Tinsukia districts on the Brahmaputra floodplain?",
+      "as": "অসমৰ কোনখন ৰাষ্ট্ৰীয় উদ্যান ব্ৰহ্মপুত্ৰ বানপানী সমভূমিত ডিব্ৰুগড় আৰু তিনিচুকীয়া জিলাত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Manas",
+        "as": "মানস"
+      },
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      },
+      {
+        "en": "Dibru-Saikhowa",
+        "as": "ডিব্ৰু-চৈখোৱা"
+      },
+      {
+        "en": "Orang",
+        "as": "ওৰাং"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Dibru-Saikhowa lies on the Brahmaputra floodplain in Dibrugarh and Tinsukia.",
+      "as": "ডিব্ৰু-চৈখোৱা ডিব্ৰুগড় আৰু তিনিচুকীয়াৰ ব্ৰহ্মপুত্ৰ বানপানী সমভূমিত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Dibru-Saikhowa_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-021",
+    "q": {
+      "en": "Which national park of Assam is located in the foothills of the Eastern Himalayas and is rich in birdlife?",
+      "as": "অসমৰ কোনখন ৰাষ্ট্ৰীয় উদ্যান পূব হিমালয়ৰ পাদদেশত অৱস্থিত আৰু পক্ষীজীৱনেৰে সমৃদ্ধ?"
+    },
+    "options": [
+      {
+        "en": "Orang",
+        "as": "ওৰাং"
+      },
+      {
+        "en": "Pobitora",
+        "as": "পবিতৰা"
+      },
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      },
+      {
+        "en": "Deepor Beel",
+        "as": "দীপৰ বিল"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Nameri is rich in birdlife and lies in the Eastern Himalayan foothills.",
+      "as": "নামেৰী পক্ষীজীৱনত সমৃদ্ধ আৰু পূব হিমালয়ৰ পাদদেশত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Nameri_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-022",
+    "q": {
+      "en": "Which national park of Assam is located on the north bank of the Brahmaputra and shares a border with Bhutan?",
+      "as": "অসমৰ কোনখন ৰাষ্ট্ৰীয় উদ্যান ব্ৰহ্মপুত্ৰৰ উত্তৰ পাৰত অৱস্থিত আৰু ভূটানৰ সৈতে সীমা ভাগ কৰে?"
+    },
+    "options": [
+      {
+        "en": "Manas",
+        "as": "মানস"
       },
       {
         "en": "Kaziranga",
@@ -20,13 +674,5546 @@
       },
       {
         "en": "Orang",
-        "as": "অৰণ্য"
+        "as": "ওৰাং"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Manas is on the north bank of the Brahmaputra and shares a border with Bhutan.",
+      "as": "মানস ব্ৰহ্মপুত্ৰৰ উত্তৰ পাৰত অৱস্থিত আৰু ভূটানৰ সৈতে সীমা ভাগ কৰে।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-023",
+    "q": {
+      "en": "Which national parks of Assam are part of the World Heritage list?",
+      "as": "অসমৰ কোনবোৰ ৰাষ্ট্ৰীয় উদ্যান বিশ্ব ঐতিহ্য তালিকাৰ অংশ?"
+    },
+    "options": [
+      {
+        "en": "Kaziranga and Manas",
+        "as": "কাজিৰঙা আৰু মানস"
+      },
+      {
+        "en": "Nameri and Orang",
+        "as": "নামেৰী আৰু ওৰাং"
+      },
+      {
+        "en": "Raimona and Dehing Patkai",
+        "as": "ৰাইমনা আৰু ডিহিং পাটকাই"
+      },
+      {
+        "en": "Pobitora and Chakrashila",
+        "as": "পবিতৰা আৰু চক্ৰশীলা"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Kaziranga and Manas are the two UNESCO World Heritage Sites in Assam.",
+      "as": "কাজিৰঙা আৰু মানস অসমৰ দুটা ইউনেস্ক' বিশ্ব ঐতিহ্য স্থান।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-024",
+    "q": {
+      "en": "Which of the following is a national park of Assam known for its grassland ecosystem on the Brahmaputra floodplain?",
+      "as": "ব্ৰহ্মপুত্ৰ বানপানী সমভূমিত তৃণভূমি পৰিৱেশ তন্ত্ৰৰ বাবে জনাজাত অসমৰ ৰাষ্ট্ৰীয় উদ্যান কোনখন?"
+    },
+    "options": [
+      {
+        "en": "Dehing Patkai",
+        "as": "ডিহিং পাটকাই"
+      },
+      {
+        "en": "Kaziranga",
+        "as": "কাজিৰঙা"
+      },
+      {
+        "en": "Raimona",
+        "as": "ৰাইমনা"
+      },
+      {
+        "en": "Manas",
+        "as": "মানস"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Kaziranga National Park, a UNESCO World Heritage Site, holds the largest population of the one-horned rhinoceros.",
-      "as": "কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যান, এটা ইউনেস্কো বিশ্ব ঐতিহ্য ক্ষেত্ৰ, এশিঙীয়া গঁড়ৰ আটাইতকৈ ডাঙৰ জনসংখ্যা ৰাখে।"
-    }
+      "en": "Kaziranga's tall grasslands on the Brahmaputra floodplain support rhinos and other wildlife.",
+      "as": "ব্ৰহ্মপুত্ৰ বানপানী সমভূমিত কাজিৰঙাৰ ওখ তৃণভূমিয়ে গঁড় আৰু অন্য বন্যপ্ৰাণীক আশ্ৰয় দিয়ে।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-025",
+    "q": {
+      "en": "Which protected area of Assam is known for elephants and tigers?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল হাতী আৰু বাঘৰ বাবে জনাজাত?"
+    },
+    "options": [
+      {
+        "en": "Manas National Park",
+        "as": "মানস ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Nameri National Park",
+        "as": "নামেৰি ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Kaziranga National Park",
+        "as": "কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Nambor Wildlife Sanctuary",
+        "as": "নামবৰ অভয়াৰণ্য"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Nameri National Park is known for elephants and tigers.",
+      "as": "নামেৰি ৰাষ্ট্ৰীয় উদ্যান হাতী আৰু বাঘৰ বাবে জনাজাত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Nameri_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-026",
+    "q": {
+      "en": "Which protected area of Assam is known for feral horses?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল বনৰীয়া ঘোঁৰাৰ বাবে জনাজাত?"
+    },
+    "options": [
+      {
+        "en": "Chakrashila Wildlife Sanctuary",
+        "as": "চক্ৰশিলা অভয়াৰণ্য"
+      },
+      {
+        "en": "Dibru-Saikhowa National Park",
+        "as": "ডিব্ৰু-ছৈখোৱা ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Borail Wildlife Sanctuary",
+        "as": "বৰাইল অভয়াৰণ্য"
+      },
+      {
+        "en": "Garampani Wildlife Sanctuary",
+        "as": "গৰমপানী অভয়াৰণ্য"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Dibru-Saikhowa National Park is known for feral horses.",
+      "as": "ডিব্ৰু-ছৈখোৱা ৰাষ্ট্ৰীয় উদ্যান বনৰীয়া ঘোঁৰাৰ বাবে জনাজাত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Dibru-Saikhowa_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-027",
+    "q": {
+      "en": "Which protected area of Assam is known for its grasslands and rhinoceros?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল ইয়াৰ তৃণভূমি আৰু গঁড়ৰ বাবে জনাজাত?"
+    },
+    "options": [
+      {
+        "en": "Borail Wildlife Sanctuary",
+        "as": "বৰাইল অভয়াৰণ্য"
+      },
+      {
+        "en": "Orang National Park",
+        "as": "ওৰাং ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Bherjan-Borajan-Padumoni Wildlife Sanctuary",
+        "as": "ভেৰজন-বৰজন-পদুমণি অভয়াৰণ্য"
+      },
+      {
+        "en": "Burachapori Wildlife Sanctuary",
+        "as": "বুঢ়াচাপৰি অভয়াৰণ্য"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Burachapori Wildlife Sanctuary is known for its grasslands and rhinoceros.",
+      "as": "বুঢ়াচাপৰি অভয়াৰণ্য ইয়াৰ তৃণভূমি আৰু গঁড়ৰ বাবে জনাজাত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Assam"
+  },
+  {
+    "id": "national-parks-sanctuaries-028",
+    "q": {
+      "en": "Which protected area of Assam is known for its hills and forests?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল ইয়াৰ পাহাৰ আৰু বনাঞ্চলৰ বাবে জনাজাত?"
+    },
+    "options": [
+      {
+        "en": "Bherjan-Borajan-Padumoni Wildlife Sanctuary",
+        "as": "ভেৰজন-বৰজন-পদুমণি অভয়াৰণ্য"
+      },
+      {
+        "en": "Dehing Patkai National Park",
+        "as": "দিহিং পাটকাই ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "East Karbi Anglong Wildlife Sanctuary",
+        "as": "পূব কাৰ্বি আংলং অভয়াৰণ্য"
+      },
+      {
+        "en": "Burachapori Wildlife Sanctuary",
+        "as": "বুঢ়াচাপৰি অভয়াৰণ্য"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "East Karbi Anglong Wildlife Sanctuary is known for its hills and forests.",
+      "as": "পূব কাৰ্বি আংলং অভয়াৰণ্য ইয়াৰ পাহাৰ আৰু বনাঞ্চলৰ বাবে জনাজাত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Karbi_Anglong_district"
+  },
+  {
+    "id": "national-parks-sanctuaries-029",
+    "q": {
+      "en": "Which protected area of Assam is known for its hills and wildlife?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল ইয়াৰ পাহাৰ আৰু বন্যপ্ৰাণীৰ বাবে জনাজাত?"
+    },
+    "options": [
+      {
+        "en": "Marat Longri Wildlife Sanctuary",
+        "as": "মাৰাট লংৰি অভয়াৰণ্য"
+      },
+      {
+        "en": "Pobitora Wildlife Sanctuary",
+        "as": "পবিতৰা অভয়াৰণ্য"
+      },
+      {
+        "en": "Chakrashila Wildlife Sanctuary",
+        "as": "চক্ৰশিলা অভয়াৰণ্য"
+      },
+      {
+        "en": "Orang National Park",
+        "as": "ওৰাং ৰাষ্ট্ৰীয় উদ্যান"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Marat Longri Wildlife Sanctuary is known for its hills and wildlife.",
+      "as": "মাৰাট লংৰি অভয়াৰণ্য ইয়াৰ পাহাৰ আৰু বন্যপ্ৰাণীৰ বাবে জনাজাত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Assam"
+  },
+  {
+    "id": "national-parks-sanctuaries-030",
+    "q": {
+      "en": "Which protected area of Assam is known for its hot springs?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল ইয়াৰ উষ্ণ প্ৰস্ৰৱনৰ বাবে জনাজাত?"
+    },
+    "options": [
+      {
+        "en": "East Karbi Anglong Wildlife Sanctuary",
+        "as": "পূব কাৰ্বি আংলং অভয়াৰণ্য"
+      },
+      {
+        "en": "Raimona National Park",
+        "as": "ৰাইমনা ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Garampani Wildlife Sanctuary",
+        "as": "গৰমপানী অভয়াৰণ্য"
+      },
+      {
+        "en": "Nameri National Park",
+        "as": "নামেৰি ৰাষ্ট্ৰীয় উদ্যান"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Garampani Wildlife Sanctuary is known for its hot springs.",
+      "as": "গৰমপানী অভয়াৰণ্য ইয়াৰ উষ্ণ প্ৰস্ৰৱনৰ বাবে জনাজাত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Assam"
+  },
+  {
+    "id": "national-parks-sanctuaries-031",
+    "q": {
+      "en": "Which protected area of Assam is known for its primates and birds?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল ইয়াৰ প্ৰাইমেট আৰু চৰাইৰ বাবে জনাজাত?"
+    },
+    "options": [
+      {
+        "en": "Sonai-Rupai Wildlife Sanctuary",
+        "as": "চোনাই-ৰূপাই অভয়াৰণ্য"
+      },
+      {
+        "en": "Bherjan-Borajan-Padumoni Wildlife Sanctuary",
+        "as": "ভেৰজন-বৰজন-পদুমণি অভয়াৰণ্য"
+      },
+      {
+        "en": "Raimona National Park",
+        "as": "ৰাইমনা ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Dehing Patkai National Park",
+        "as": "দিহিং পাটকাই ৰাষ্ট্ৰীয় উদ্যান"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Bherjan-Borajan-Padumoni Wildlife Sanctuary is known for its primates and birds.",
+      "as": "ভেৰজন-বৰজন-পদুমণি অভয়াৰণ্য ইয়াৰ প্ৰাইমেট আৰু চৰাইৰ বাবে জনাজাত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Bherjan-Borajan-Padumoni_Wildlife_Sanctuary"
+  },
+  {
+    "id": "national-parks-sanctuaries-032",
+    "q": {
+      "en": "Which protected area of Assam is known for its rainforest?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল ইয়াৰ বৰ্ষাৰণ্যৰ বাবে জনাজাত?"
+    },
+    "options": [
+      {
+        "en": "Dehing Patkai National Park",
+        "as": "দিহিং পাটকাই ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Laokhowa Wildlife Sanctuary",
+        "as": "লাওখোৱা অভয়াৰণ্য"
+      },
+      {
+        "en": "Gibbon Wildlife Sanctuary",
+        "as": "গিবন অভয়াৰণ্য"
+      },
+      {
+        "en": "Bornadi Wildlife Sanctuary",
+        "as": "বৰনদী অভয়াৰণ্য"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Dehing Patkai National Park is known for its rainforest.",
+      "as": "দিহিং পাটকাই ৰাষ্ট্ৰীয় উদ্যান ইয়াৰ বৰ্ষাৰণ্যৰ বাবে জনাজাত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Patkai_Range"
+  },
+  {
+    "id": "national-parks-sanctuaries-033",
+    "q": {
+      "en": "Which protected area of Assam is known for its rich forest cover?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল ইয়াৰ সমৃদ্ধ বনাঞ্চলৰ বাবে জনাজাত?"
+    },
+    "options": [
+      {
+        "en": "Nambor Wildlife Sanctuary",
+        "as": "নামবৰ অভয়াৰণ্য"
+      },
+      {
+        "en": "Raimona National Park",
+        "as": "ৰাইমনা ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "East Karbi Anglong Wildlife Sanctuary",
+        "as": "পূব কাৰ্বি আংলং অভয়াৰণ্য"
+      },
+      {
+        "en": "Pobitora Wildlife Sanctuary",
+        "as": "পবিতৰা অভয়াৰণ্য"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Nambor Wildlife Sanctuary is known for its rich forest cover.",
+      "as": "নামবৰ অভয়াৰণ্য ইয়াৰ সমৃদ্ধ বনাঞ্চলৰ বাবে জনাজাত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Nambor_Wildlife_Sanctuary"
+  },
+  {
+    "id": "national-parks-sanctuaries-034",
+    "q": {
+      "en": "Which protected area of Assam is known for migratory birds?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল পৰিভ্ৰমী চৰাইৰ বাবে জনাজাত?"
+    },
+    "options": [
+      {
+        "en": "Nameri National Park",
+        "as": "নামেৰি ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Panidihing Wildlife Sanctuary",
+        "as": "পানীদিহিং অভয়াৰণ্য"
+      },
+      {
+        "en": "Marat Longri Wildlife Sanctuary",
+        "as": "মাৰাট লংৰি অভয়াৰণ্য"
+      },
+      {
+        "en": "Bornadi Wildlife Sanctuary",
+        "as": "বৰনদী অভয়াৰণ্য"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Panidihing Wildlife Sanctuary is known for migratory birds.",
+      "as": "পানীদিহিং অভয়াৰণ্য পৰিভ্ৰমী চৰাইৰ বাবে জনাজাত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Assam"
+  },
+  {
+    "id": "national-parks-sanctuaries-035",
+    "q": {
+      "en": "Which protected area of Assam is known for the golden langur?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল সোণালী বান্দৰৰ বাবে জনাজাত?"
+    },
+    "options": [
+      {
+        "en": "Bordoibam-Bilmukh Wildlife Sanctuary",
+        "as": "বৰদৈবাম-বিলমুখ অভয়াৰণ্য"
+      },
+      {
+        "en": "Raimona National Park",
+        "as": "ৰাইমনা ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Bornadi Wildlife Sanctuary",
+        "as": "বৰনদী অভয়াৰণ্য"
+      },
+      {
+        "en": "Dibru-Saikhowa National Park",
+        "as": "ডিব্ৰু-ছৈখোৱা ৰাষ্ট্ৰীয় উদ্যান"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Raimona National Park is known for the golden langur.",
+      "as": "ৰাইমনা ৰাষ্ট্ৰীয় উদ্যান সোণালী বান্দৰৰ বাবে জনাজাত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Raimona_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-036",
+    "q": {
+      "en": "Which protected area of Assam is known for the hispid hare?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল হিস্পিড হেৰৰ বাবে জনাজাত?"
+    },
+    "options": [
+      {
+        "en": "Bornadi Wildlife Sanctuary",
+        "as": "বৰনদী অভয়াৰণ্য"
+      },
+      {
+        "en": "Marat Longri Wildlife Sanctuary",
+        "as": "মাৰাট লংৰি অভয়াৰণ্য"
+      },
+      {
+        "en": "Chakrashila Wildlife Sanctuary",
+        "as": "চক্ৰশিলা অভয়াৰণ্য"
+      },
+      {
+        "en": "East Karbi Anglong Wildlife Sanctuary",
+        "as": "পূব কাৰ্বি আংলং অভয়াৰণ্য"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Bornadi Wildlife Sanctuary is known for the hispid hare.",
+      "as": "বৰনদী অভয়াৰণ্য হিস্পিড হেৰৰ বাবে জনাজাত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Bornadi_Wildlife_Sanctuary"
+  },
+  {
+    "id": "national-parks-sanctuaries-037",
+    "q": {
+      "en": "Which protected area of Assam is known for the hoolock gibbon?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল হলৌ গিবনৰ বাবে জনাজাত?"
+    },
+    "options": [
+      {
+        "en": "Manas National Park",
+        "as": "মানস ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Raimona National Park",
+        "as": "ৰাইমনা ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "East Karbi Anglong Wildlife Sanctuary",
+        "as": "পূব কাৰ্বি আংলং অভয়াৰণ্য"
+      },
+      {
+        "en": "Gibbon Wildlife Sanctuary",
+        "as": "গিবন অভয়াৰণ্য"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Gibbon Wildlife Sanctuary is known for the hoolock gibbon.",
+      "as": "গিবন অভয়াৰণ্য হলৌ গিবনৰ বাবে জনাজাত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Gibbon_Wildlife_Sanctuary"
+  },
+  {
+    "id": "national-parks-sanctuaries-038",
+    "q": {
+      "en": "Which protected area of Assam is known for the one-horned rhinoceros?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল এশিঙীয়া গঁড়ৰ বাবে জনাজাত?"
+    },
+    "options": [
+      {
+        "en": "Deepor Beel Wildlife Sanctuary",
+        "as": "দীপৰ বিল অভয়াৰণ্য"
+      },
+      {
+        "en": "Marat Longri Wildlife Sanctuary",
+        "as": "মাৰাট লংৰি অভয়াৰণ্য"
+      },
+      {
+        "en": "Nameri National Park",
+        "as": "নামেৰি ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Kaziranga National Park",
+        "as": "কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যান"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Kaziranga National Park is known for the one-horned rhinoceros.",
+      "as": "কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যান এশিঙীয়া গঁড়ৰ বাবে জনাজাত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-039",
+    "q": {
+      "en": "Which protected area of Assam is known for the pygmy hog?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল পিগমি হগৰ বাবে জনাজাত?"
+    },
+    "options": [
+      {
+        "en": "Manas National Park",
+        "as": "মানস ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Burachapori Wildlife Sanctuary",
+        "as": "বুঢ়াচাপৰি অভয়াৰণ্য"
+      },
+      {
+        "en": "Bherjan-Borajan-Padumoni Wildlife Sanctuary",
+        "as": "ভেৰজন-বৰজন-পদুমণি অভয়াৰণ্য"
+      },
+      {
+        "en": "Bornadi Wildlife Sanctuary",
+        "as": "বৰনদী অভয়াৰণ্য"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Manas National Park is known for the pygmy hog.",
+      "as": "মানস ৰাষ্ট্ৰীয় উদ্যান পিগমি হগৰ বাবে জনাজাত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-040",
+    "q": {
+      "en": "Which protected area of Assam is located in Chirang and Baksa?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল চিৰাং আৰু বাক্সা জিলাত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Burachapori Wildlife Sanctuary",
+        "as": "বুঢ়াচাপৰি অভয়াৰণ্য"
+      },
+      {
+        "en": "Bherjan-Borajan-Padumoni Wildlife Sanctuary",
+        "as": "ভেৰজন-বৰজন-পদুমণি অভয়াৰণ্য"
+      },
+      {
+        "en": "Bornadi Wildlife Sanctuary",
+        "as": "বৰনদী অভয়াৰণ্য"
+      },
+      {
+        "en": "Manas National Park",
+        "as": "মানস ৰাষ্ট্ৰীয় উদ্যান"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Manas National Park is located in Chirang and Baksa.",
+      "as": "মানস ৰাষ্ট্ৰীয় উদ্যান চিৰাং আৰু বাক্সা জিলাত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-041",
+    "q": {
+      "en": "Which protected area of Assam is located in Darrang and Sonitpur?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল দৰং আৰু শোণিতপুৰ জিলাত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Kaziranga National Park",
+        "as": "কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Orang National Park",
+        "as": "ওৰাং ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Bordoibam-Bilmukh Wildlife Sanctuary",
+        "as": "বৰদৈবাম-বিলমুখ অভয়াৰণ্য"
+      },
+      {
+        "en": "Chakrashila Wildlife Sanctuary",
+        "as": "চক্ৰশিলা অভয়াৰণ্য"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Orang National Park is located in Darrang and Sonitpur.",
+      "as": "ওৰাং ৰাষ্ট্ৰীয় উদ্যান দৰং আৰু শোণিতপুৰ জিলাত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Orang_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-042",
+    "q": {
+      "en": "Which protected area of Assam is located in Darrang and Udalguri?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল দৰং আৰু ওদালগুৰি জিলাত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Marat Longri Wildlife Sanctuary",
+        "as": "মাৰাট লংৰি অভয়াৰণ্য"
+      },
+      {
+        "en": "Chakrashila Wildlife Sanctuary",
+        "as": "চক্ৰশিলা অভয়াৰণ্য"
+      },
+      {
+        "en": "East Karbi Anglong Wildlife Sanctuary",
+        "as": "পূব কাৰ্বি আংলং অভয়াৰণ্য"
+      },
+      {
+        "en": "Bornadi Wildlife Sanctuary",
+        "as": "বৰনদী অভয়াৰণ্য"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Bornadi Wildlife Sanctuary is located in Darrang and Udalguri.",
+      "as": "বৰনদী অভয়াৰণ্য দৰং আৰু ওদালগুৰি জিলাত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Bornadi_Wildlife_Sanctuary"
+  },
+  {
+    "id": "national-parks-sanctuaries-043",
+    "q": {
+      "en": "Which protected area of Assam is located in Dhemaji and Lakhimpur?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল ধেমাজি আৰু লখিমপুৰ জিলাত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Garampani Wildlife Sanctuary",
+        "as": "গৰমপানী অভয়াৰণ্য"
+      },
+      {
+        "en": "Dehing Patkai National Park",
+        "as": "দিহিং পাটকাই ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Bordoibam-Bilmukh Wildlife Sanctuary",
+        "as": "বৰদৈবাম-বিলমুখ অভয়াৰণ্য"
+      },
+      {
+        "en": "Raimona National Park",
+        "as": "ৰাইমনা ৰাষ্ট্ৰীয় উদ্যান"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Bordoibam-Bilmukh Wildlife Sanctuary is located in Dhemaji and Lakhimpur.",
+      "as": "বৰদৈবাম-বিলমুখ অভয়াৰণ্য ধেমাজি আৰু লখিমপুৰ জিলাত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Lakhimpur"
+  },
+  {
+    "id": "national-parks-sanctuaries-044",
+    "q": {
+      "en": "Which protected area of Assam is located in Golaghat and Karbi Anglong?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল গোলাঘাট আৰু কাৰ্বি আংলং জিলাত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Raimona National Park",
+        "as": "ৰাইমনা ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "East Karbi Anglong Wildlife Sanctuary",
+        "as": "পূব কাৰ্বি আংলং অভয়াৰণ্য"
+      },
+      {
+        "en": "Pobitora Wildlife Sanctuary",
+        "as": "পবিতৰা অভয়াৰণ্য"
+      },
+      {
+        "en": "Nambor Wildlife Sanctuary",
+        "as": "নামবৰ অভয়াৰণ্য"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Nambor Wildlife Sanctuary is located in Golaghat and Karbi Anglong.",
+      "as": "নামবৰ অভয়াৰণ্য গোলাঘাট আৰু কাৰ্বি আংলং জিলাত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Nambor_Wildlife_Sanctuary"
+  },
+  {
+    "id": "national-parks-sanctuaries-045",
+    "q": {
+      "en": "Which protected area of Assam is located in Golaghat and Nagaon?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল গোলাঘাট আৰু নগাঁও জিলাত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Marat Longri Wildlife Sanctuary",
+        "as": "মাৰাট লংৰি অভয়াৰণ্য"
+      },
+      {
+        "en": "Nameri National Park",
+        "as": "নামেৰি ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Kaziranga National Park",
+        "as": "কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Deepor Beel Wildlife Sanctuary",
+        "as": "দীপৰ বিল অভয়াৰণ্য"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Kaziranga National Park is located in Golaghat and Nagaon.",
+      "as": "কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যান গোলাঘাট আৰু নগাঁও জিলাত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-046",
+    "q": {
+      "en": "Which protected area of Assam is located in Jorhat?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল যোৰহাট জিলাত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Raimona National Park",
+        "as": "ৰাইমনা ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "East Karbi Anglong Wildlife Sanctuary",
+        "as": "পূব কাৰ্বি আংলং অভয়াৰণ্য"
+      },
+      {
+        "en": "Gibbon Wildlife Sanctuary",
+        "as": "গিবন অভয়াৰণ্য"
+      },
+      {
+        "en": "Manas National Park",
+        "as": "মানস ৰাষ্ট্ৰীয় উদ্যান"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Gibbon Wildlife Sanctuary is located in Jorhat.",
+      "as": "গিবন অভয়াৰণ্য যোৰহাট জিলাত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Gibbon_Wildlife_Sanctuary"
+  },
+  {
+    "id": "national-parks-sanctuaries-047",
+    "q": {
+      "en": "Which protected area of Assam is located in Karbi Anglong?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল কাৰ্বি আংলং জিলাত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Dehing Patkai National Park",
+        "as": "দিহিং পাটকাই ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "East Karbi Anglong Wildlife Sanctuary",
+        "as": "পূব কাৰ্বি আংলং অভয়াৰণ্য"
+      },
+      {
+        "en": "Burachapori Wildlife Sanctuary",
+        "as": "বুঢ়াচাপৰি অভয়াৰণ্য"
+      },
+      {
+        "en": "Bherjan-Borajan-Padumoni Wildlife Sanctuary",
+        "as": "ভেৰজন-বৰজন-পদুমণি অভয়াৰণ্য"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "East Karbi Anglong Wildlife Sanctuary is located in Karbi Anglong.",
+      "as": "পূব কাৰ্বি আংলং অভয়াৰণ্য কাৰ্বি আংলং জিলাত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Karbi_Anglong_district"
+  },
+  {
+    "id": "national-parks-sanctuaries-048",
+    "q": {
+      "en": "Which protected area of Assam is located in Kokrajhar?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল কোকৰাঝাৰ জিলাত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Raimona National Park",
+        "as": "ৰাইমনা ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Bornadi Wildlife Sanctuary",
+        "as": "বৰনদী অভয়াৰণ্য"
+      },
+      {
+        "en": "Dibru-Saikhowa National Park",
+        "as": "ডিব্ৰু-ছৈখোৱা ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Bordoibam-Bilmukh Wildlife Sanctuary",
+        "as": "বৰদৈবাম-বিলমুখ অভয়াৰণ্য"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Raimona National Park is located in Kokrajhar.",
+      "as": "ৰাইমনা ৰাষ্ট্ৰীয় উদ্যান কোকৰাঝাৰ জিলাত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Raimona_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-049",
+    "q": {
+      "en": "Which protected area of Assam is located in Kokrajhar and Dhubri?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল কোকৰাঝাৰ আৰু ধুবুৰী জিলাত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Chakrashila Wildlife Sanctuary",
+        "as": "চক্ৰশিলা অভয়াৰণ্য"
+      },
+      {
+        "en": "Gibbon Wildlife Sanctuary",
+        "as": "গিবন অভয়াৰণ্য"
+      },
+      {
+        "en": "Manas National Park",
+        "as": "মানস ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Dibru-Saikhowa National Park",
+        "as": "ডিব্ৰু-ছৈখোৱা ৰাষ্ট্ৰীয় উদ্যান"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Chakrashila Wildlife Sanctuary is located in Kokrajhar and Dhubri.",
+      "as": "চক্ৰশিলা অভয়াৰণ্য কোকৰাঝাৰ আৰু ধুবুৰী জিলাত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Dhubri"
+  },
+  {
+    "id": "national-parks-sanctuaries-050",
+    "q": {
+      "en": "Which protected area of Assam is located in Morigaon?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল মৰিগাঁও জিলাত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Manas National Park",
+        "as": "মানস ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Pobitora Wildlife Sanctuary",
+        "as": "পবিতৰা অভয়াৰণ্য"
+      },
+      {
+        "en": "Marat Longri Wildlife Sanctuary",
+        "as": "মাৰাট লংৰি অভয়াৰণ্য"
+      },
+      {
+        "en": "Laokhowa Wildlife Sanctuary",
+        "as": "লাওখোৱা অভয়াৰণ্য"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Pobitora Wildlife Sanctuary is located in Morigaon.",
+      "as": "পবিতৰা অভয়াৰণ্য মৰিগাঁও জিলাত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Pobitora_Wildlife_Sanctuary"
+  },
+  {
+    "id": "national-parks-sanctuaries-051",
+    "q": {
+      "en": "Which protected area of Assam is located in Sivasagar?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল শিৱসাগৰ জিলাত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Panidihing Wildlife Sanctuary",
+        "as": "পানীদিহিং অভয়াৰণ্য"
+      },
+      {
+        "en": "Marat Longri Wildlife Sanctuary",
+        "as": "মাৰাট লংৰি অভয়াৰণ্য"
+      },
+      {
+        "en": "Bornadi Wildlife Sanctuary",
+        "as": "বৰনদী অভয়াৰণ্য"
+      },
+      {
+        "en": "Nameri National Park",
+        "as": "নামেৰি ৰাষ্ট্ৰীয় উদ্যান"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Panidihing Wildlife Sanctuary is located in Sivasagar.",
+      "as": "পানীদিহিং অভয়াৰণ্য শিৱসাগৰ জিলাত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Sivasagar"
+  },
+  {
+    "id": "national-parks-sanctuaries-052",
+    "q": {
+      "en": "Which protected area of Assam is located in Sonitpur?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল শোণিতপুৰ জিলাত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Nameri National Park",
+        "as": "নামেৰি ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Kaziranga National Park",
+        "as": "কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Nambor Wildlife Sanctuary",
+        "as": "নামবৰ অভয়াৰণ্য"
+      },
+      {
+        "en": "Manas National Park",
+        "as": "মানস ৰাষ্ট্ৰীয় উদ্যান"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Nameri National Park is located in Sonitpur.",
+      "as": "নামেৰি ৰাষ্ট্ৰীয় উদ্যান শোণিতপুৰ জিলাত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Nameri_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-053",
+    "q": {
+      "en": "Which protected area of Assam is located in Tinsukia?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল তিনিচুকীয়া জিলাত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Bherjan-Borajan-Padumoni Wildlife Sanctuary",
+        "as": "ভেৰজন-বৰজন-পদুমণি অভয়াৰণ্য"
+      },
+      {
+        "en": "Raimona National Park",
+        "as": "ৰাইমনা ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Dehing Patkai National Park",
+        "as": "দিহিং পাটকাই ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Sonai-Rupai Wildlife Sanctuary",
+        "as": "চোনাই-ৰূপাই অভয়াৰণ্য"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Bherjan-Borajan-Padumoni Wildlife Sanctuary is located in Tinsukia.",
+      "as": "ভেৰজন-বৰজন-পদুমণি অভয়াৰণ্য তিনিচুকীয়া জিলাত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Bherjan-Borajan-Padumoni_Wildlife_Sanctuary"
+  },
+  {
+    "id": "national-parks-sanctuaries-054",
+    "q": {
+      "en": "Which protected area of Assam is located in Tinsukia and Dibrugarh?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল তিনিচুকীয়া আৰু ডিব্ৰুগড় জিলাত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Dibru-Saikhowa National Park",
+        "as": "ডিব্ৰু-ছৈখোৱা ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Borail Wildlife Sanctuary",
+        "as": "বৰাইল অভয়াৰণ্য"
+      },
+      {
+        "en": "Garampani Wildlife Sanctuary",
+        "as": "গৰমপানী অভয়াৰণ্য"
+      },
+      {
+        "en": "Chakrashila Wildlife Sanctuary",
+        "as": "চক্ৰশিলা অভয়াৰণ্য"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Dibru-Saikhowa National Park is located in Tinsukia and Dibrugarh.",
+      "as": "ডিব্ৰু-ছৈখোৱা ৰাষ্ট্ৰীয় উদ্যান তিনিচুকীয়া আৰু ডিব্ৰুগড় জিলাত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Dibru-Saikhowa_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-055",
+    "q": {
+      "en": "Which protected area of Assam lies along the Brahmaputra river?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল ব্ৰহ্মপুত্ৰ নদীৰ কাষত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Burachapori Wildlife Sanctuary",
+        "as": "বুঢ়াচাপৰি অভয়াৰণ্য"
+      },
+      {
+        "en": "Kaziranga National Park",
+        "as": "কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Orang National Park",
+        "as": "ওৰাং ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Raimona National Park",
+        "as": "ৰাইমনা ৰাষ্ট্ৰীয় উদ্যান"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Kaziranga National Park lies along the Brahmaputra river.",
+      "as": "কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যান ব্ৰহ্মপুত্ৰ নদীৰ কাষত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-056",
+    "q": {
+      "en": "Which protected area of Assam lies along the Dihing river?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল দিহিং নদীৰ কাষত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Nameri National Park",
+        "as": "নামেৰি ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Burachapori Wildlife Sanctuary",
+        "as": "বুঢ়াচাপৰি অভয়াৰণ্য"
+      },
+      {
+        "en": "Dehing Patkai National Park",
+        "as": "দিহিং পাটকাই ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Laokhowa Wildlife Sanctuary",
+        "as": "লাওখোৱা অভয়াৰণ্য"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Dehing Patkai National Park lies along the Dihing river.",
+      "as": "দিহিং পাটকাই ৰাষ্ট্ৰীয় উদ্যান দিহিং নদীৰ কাষত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Patkai_Range"
+  },
+  {
+    "id": "national-parks-sanctuaries-057",
+    "q": {
+      "en": "Which protected area of Assam lies along the Jia Bharali river?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল জিয়া ভৰলী নদীৰ কাষত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Orang National Park",
+        "as": "ওৰাং ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Dibru-Saikhowa National Park",
+        "as": "ডিব্ৰু-ছৈখোৱা ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Pobitora Wildlife Sanctuary",
+        "as": "পবিতৰা অভয়াৰণ্য"
+      },
+      {
+        "en": "Nameri National Park",
+        "as": "নামেৰি ৰাষ্ট্ৰীয় উদ্যান"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Nameri National Park lies along the Jia Bharali river.",
+      "as": "নামেৰি ৰাষ্ট্ৰীয় উদ্যান জিয়া ভৰলী নদীৰ কাষত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Nameri_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-058",
+    "q": {
+      "en": "Which protected area of Assam lies along the Manas river?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল মানস নদীৰ কাষত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Burachapori Wildlife Sanctuary",
+        "as": "বুঢ়াচাপৰি অভয়াৰণ্য"
+      },
+      {
+        "en": "Laokhowa Wildlife Sanctuary",
+        "as": "লাওখোৱা অভয়াৰণ্য"
+      },
+      {
+        "en": "Manas National Park",
+        "as": "মানস ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Dibru-Saikhowa National Park",
+        "as": "ডিব্ৰু-ছৈখোৱা ৰাষ্ট্ৰীয় উদ্যান"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Manas National Park lies along the Manas river.",
+      "as": "মানস ৰাষ্ট্ৰীয় উদ্যান মানস নদীৰ কাষত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-059",
+    "q": {
+      "en": "Which protected area of Assam lies along the Sankosh river?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল শোণকোষ নদীৰ কাষত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Dehing Patkai National Park",
+        "as": "দিহিং পাটকাই ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Pobitora Wildlife Sanctuary",
+        "as": "পবিতৰা অভয়াৰণ্য"
+      },
+      {
+        "en": "Laokhowa Wildlife Sanctuary",
+        "as": "লাওখোৱা অভয়াৰণ্য"
+      },
+      {
+        "en": "Raimona National Park",
+        "as": "ৰাইমনা ৰাষ্ট্ৰীয় উদ্যান"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Raimona National Park lies along the Sankosh river.",
+      "as": "ৰাইমনা ৰাষ্ট্ৰীয় উদ্যান শোণকোষ নদীৰ কাষত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Raimona_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-060",
+    "leaf": "assam-geography",
+    "q": {
+      "en": "Assam's main national park for the white winged wood duck is which of the following?",
+      "as": "শ্বেত-পক্ষ বনৰীয়া হাঁহৰ বাবে অসমৰ প্ৰধান ৰাষ্ট্ৰীয় উদ্যান?"
+    },
+    "options": [
+      {
+        "en": "Kaziranga",
+        "as": "কাজিৰঙা"
+      },
+      {
+        "en": "Manas",
+        "as": "মনাহ"
+      },
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      },
+      {
+        "en": "Dibru-Saikhowa",
+        "as": "দিব্ৰু-শৈখোৱা"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Dibru-Saikhowa is known for the duck, which is why the park is a wetland forest. Kaziranga and Manas are known for rhino and a mix of species.",
+      "as": "দিব্ৰু-শৈখোৱা হাঁহটোৰ বাবে জনাজাত, সেয়ে উদ্যানখন জলাশয় অৰণ্য। কাজিৰঙা আৰু মনাহ গঁড় আৰু মিশ্ৰ প্ৰজাতিৰ বাবে জনাজাত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Dibru-Saikhowa_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-061",
+    "leaf": "assam-geography",
+    "q": {
+      "en": "Assam's main protected area for the Asian elephant is which of the following?",
+      "as": "এছিয়াৰ হাতীৰ বাবে অসমৰ প্ৰধান সংৰক্ষিত অঞ্চল?"
+    },
+    "options": [
+      {
+        "en": "Majuli island",
+        "as": "মাজুলী দ্বীপ"
+      },
+      {
+        "en": "the Kaziranga and Nameri landscape",
+        "as": "কাজিৰঙা আৰু নামেৰী ভূ-দৃশ্য"
+      },
+      {
+        "en": "Deepor Beel only",
+        "as": "কেৱল দীপৰ বিল"
+      },
+      {
+        "en": "Son Beel only",
+        "as": "কেৱল সোণ বিল"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Those forests and grasslands hold elephants, which is why corridors matter. Wetlands and the island are not elephant habitat. The correct answer is the Kaziranga and Nameri landscape.",
+      "as": "সেই অৰণ্য আৰু তৃণভূমিত হাতী থাকে, সেয়ে কৰিড'ৰ গুৰুত্বপূৰ্ণ। জলাশয় আৰু দ্বীপ হাতীৰ বাসস্থান নহয়। শুদ্ধ উত্তৰ কাজিৰঙা আৰু নামেৰী ভূ-দৃশ্য।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-062",
+    "leaf": "assam-geography",
+    "q": {
+      "en": "Assam's main wildlife sanctuary for the Bengal florican is which of the following?",
+      "as": "বেংগল ফ্ল'ৰিকানৰ বাবে অসমৰ প্ৰধান বন্যপ্ৰাণী অভয়াৰণ্য?"
+    },
+    "options": [
+      {
+        "en": "Majuli",
+        "as": "মাজুলী"
+      },
+      {
+        "en": "Manas and Kaziranga grasslands",
+        "as": "মনাহ আৰু কাজিৰঙাৰ তৃণভূমি"
+      },
+      {
+        "en": "Deepor Beel",
+        "as": "দীপৰ বিল"
+      },
+      {
+        "en": "Son Beel",
+        "as": "সোণ বিল"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Grassland parks hold the florican, which is why grassland management matters. Wetlands and the island are not its main habitat. The correct answer is Manas and Kaziranga grasslands.",
+      "as": "তৃণভূমি উদ্যানত ফ্ল'ৰিকান থাকে, সেয়ে তৃণভূমি ব্যৱস্থাপনা গুৰুত্বপূৰ্ণ। জলাশয় আৰু দ্বীপ ইয়াৰ প্ৰধান বাসস্থান নহয়। শুদ্ধ উত্তৰ মনাহ আৰু কাজিৰঙাৰ তৃণভূমি।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-063",
+    "q": {
+      "en": "Chakrashila Wildlife Sanctuary is located in which district(s) of Assam?",
+      "as": "চক্ৰশীলা বন্যপ্ৰাণী অভয়াৰণ্য অসমৰ কোনটো জিলাত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Jorhat and Sivasagar",
+        "as": "যোৰহাট আৰু শিৱসাগৰ"
+      },
+      {
+        "en": "Nagaon and Morigaon",
+        "as": "নগাঁও আৰু মৰিগাঁও"
+      },
+      {
+        "en": "Cachar and Karimganj",
+        "as": "কাছাৰ আৰু কৰিমগঞ্জ"
+      },
+      {
+        "en": "Dhubri and Kokrajhar",
+        "as": "ধুবুৰী আৰু কোকৰাঝাৰ"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Chakrashila Wildlife Sanctuary lies in Dhubri and Kokrajhar districts.",
+      "as": "চক্ৰশীলা বন্যপ্ৰাণী অভয়াৰণ্য ধুবুৰী আৰু কোকৰাঝাৰ জিলাত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Dhubri"
+  },
+  {
+    "id": "national-parks-sanctuaries-064",
+    "q": {
+      "en": "Chakrashila Wildlife Sanctuary is located in which part of Assam?",
+      "as": "চক্ৰশিলা বন্যপ্ৰাণী অভয়াৰণ্য অসমৰ কোন অংশত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Western Assam",
+        "as": "পশ্চিম অসম"
+      },
+      {
+        "en": "Central Assam",
+        "as": "মধ্য অসম"
+      },
+      {
+        "en": "Eastern Assam",
+        "as": "পূৱ অসম"
+      },
+      {
+        "en": "Barak valley",
+        "as": "বৰাক উপত্যকা"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Chakrashila is in western Assam, near Kokrajhar and Dhubri. The correct answer is Western Assam.",
+      "as": "চক্ৰশিলা পশ্চিম অসমত, কোকৰাঝাৰ আৰু ধুবুৰীৰ ওচৰত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Assam"
+  },
+  {
+    "id": "national-parks-sanctuaries-065",
+    "q": {
+      "en": "Dehing Patkai Wildlife Sanctuary is located in which part of Assam?",
+      "as": "দিহিং পাটকাই অভয়াৰণ্য অসমৰ কোন অংশত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Upper (eastern) Assam",
+        "as": "উজনি (পূব) অসম"
+      },
+      {
+        "en": "Central Assam hills",
+        "as": "মধ্য অসমৰ পাহাৰ"
+      },
+      {
+        "en": "Barak valley",
+        "as": "বৰাক উপত্যকা"
+      },
+      {
+        "en": "Lower (western) Assam",
+        "as": "ভটিয়াই (পশ্চিম) অসম"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Dehing Patkai Wildlife Sanctuary is located in Upper (eastern) Assam.",
+      "as": "দিহিং পাটকাই অভয়াৰণ্য উজনি (পূব) অসমত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Assam"
+  },
+  {
+    "id": "national-parks-sanctuaries-066",
+    "q": {
+      "en": "Dibru-Saikhowa National Park is located in which districts of Assam?",
+      "as": "ডিব্ৰু-চৈখোৱা ৰাষ্ট্ৰীয় উদ্যান অসমৰ কোনবোৰ জিলাত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Nagaon and Morigaon",
+        "as": "নগাঁও আৰু মৰিগাঁও"
+      },
+      {
+        "en": "Kamrup and Nalbari",
+        "as": "কামৰূপ আৰু নলবাৰী"
+      },
+      {
+        "en": "Dibrugarh and Tinsukia",
+        "as": "ডিব্ৰুগড় আৰু তিনিচুকীয়া"
+      },
+      {
+        "en": "Sivasagar and Jorhat",
+        "as": "শিৱসাগৰ আৰু যোৰহাট"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Dibru-Saikhowa National Park is located in Dibrugarh and Tinsukia districts.",
+      "as": "ডিব্ৰু-চৈখোৱা ৰাষ্ট্ৰীয় উদ্যান ডিব্ৰুগড় আৰু তিনিচুকীয়া জিলাত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Dibrugarh"
+  },
+  {
+    "id": "national-parks-sanctuaries-067",
+    "q": {
+      "en": "Garampani Wildlife Sanctuary is located in which district of Assam?",
+      "as": "গৰমপানী বন্যপ্ৰাণী অভয়াৰণ্য অসমৰ কোনটো জিলাত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Nagaon",
+        "as": "নগাঁও"
+      },
+      {
+        "en": "Karbi Anglong",
+        "as": "কাৰ্বি আংলং"
+      },
+      {
+        "en": "Dhubri",
+        "as": "ধুবুৰী"
+      },
+      {
+        "en": "Barpeta",
+        "as": "বৰপেটা"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Garampani Wildlife Sanctuary is located in Karbi Anglong district.",
+      "as": "গৰমপানী বন্যপ্ৰাণী অভয়াৰণ্য কাৰ্বি আংলং জিলাত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Karbi_Anglong_district"
+  },
+  {
+    "id": "national-parks-sanctuaries-068",
+    "q": {
+      "en": "Hollongapar Gibbon Sanctuary in Assam is located at which place?",
+      "as": "অসমত হলৌপাৰ গিবন অভয়াৰণ্য কোন ঠাইত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Jorhat",
+        "as": "যোৰহাট"
+      },
+      {
+        "en": "Assam",
+        "as": "অসম"
+      },
+      {
+        "en": "Kamrup",
+        "as": "কামৰূপ"
+      },
+      {
+        "en": "Guwahati",
+        "as": "গুৱাহাটী"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Hollongapar Gibbon Sanctuary is located at Jorhat.",
+      "as": "হলৌপাৰ গিবন অভয়াৰণ্য যোৰহাট ত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Jorhat"
+  },
+  {
+    "id": "national-parks-sanctuaries-069",
+    "q": {
+      "en": "Hoollongapar Gibbon Sanctuary is located in which district of Assam?",
+      "as": "হুলুংপাৰ গিবন অভয়াৰণ্য অসমৰ কোনটো জিলাত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Dhubri",
+        "as": "ধুবুৰী"
+      },
+      {
+        "en": "Jorhat",
+        "as": "যোৰহাট"
+      },
+      {
+        "en": "Nagaon",
+        "as": "নগাঁও"
+      },
+      {
+        "en": "Tinsukia",
+        "as": "তিনিচুকীয়া"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Hoollongapar Gibbon Sanctuary is located in Jorhat district.",
+      "as": "হুলুংপাৰ গিবন অভয়াৰণ্য যোৰহাট জিলাত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Jorhat"
+  },
+  {
+    "id": "national-parks-sanctuaries-070",
+    "q": {
+      "en": "Manas Biosphere Reserve in Assam is located at which place?",
+      "as": "অসমত মানস জীৱমণ্ডল সংৰক্ষিত অঞ্চল কোন ঠাইত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Assam",
+        "as": "অসম"
+      },
+      {
+        "en": "Panchgram",
+        "as": "পঞ্চগ্ৰাম"
+      },
+      {
+        "en": "Chirang",
+        "as": "চিৰাং"
+      },
+      {
+        "en": "Dibrugarh",
+        "as": "ডিব্ৰুগড়"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Manas Biosphere Reserve is located at Chirang.",
+      "as": "মানস জীৱমণ্ডল সংৰক্ষিত অঞ্চল চিৰাং ত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Chirang"
+  },
+  {
+    "id": "national-parks-sanctuaries-071",
+    "q": {
+      "en": "Manas National Park is located in which region of Assam?",
+      "as": "মানস ৰাষ্ট্ৰীয় উদ্যান অসমৰ কোনটো অঞ্চলত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Bodoland Territorial Region",
+        "as": "বড়োলেণ্ড প্ৰাদেশিক অঞ্চল"
+      },
+      {
+        "en": "Barak Valley",
+        "as": "বৰাক উপত্যকা"
+      },
+      {
+        "en": "Karbi Anglong",
+        "as": "কাৰ্বি আংলং"
+      },
+      {
+        "en": "Dima Hasao",
+        "as": "ডিমা হাছাও"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Manas National Park lies in the Bodoland Territorial Region of Assam.",
+      "as": "মানস ৰাষ্ট্ৰীয় উদ্যান অসমৰ বড়োলেণ্ড প্ৰাদেশিক অঞ্চলত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-072",
+    "q": {
+      "en": "Nameri National Park is located in which district of Assam?",
+      "as": "নামেৰী ৰাষ্ট্ৰীয় উদ্যান অসমৰ কোনটো জিলাত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Sonitpur",
+        "as": "শোণিতপুৰ"
+      },
+      {
+        "en": "Jorhat",
+        "as": "যোৰহাট"
+      },
+      {
+        "en": "Nagaon",
+        "as": "নগাঁও"
+      },
+      {
+        "en": "Dhubri",
+        "as": "ধুবুৰী"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Nameri National Park is located in Sonitpur district.",
+      "as": "নামেৰী ৰাষ্ট্ৰীয় উদ্যান শোণিতপুৰ জিলাত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Nameri_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-073",
+    "q": {
+      "en": "Panidihing Bird Sanctuary is located in which district of Assam?",
+      "as": "পানীদিহিং পক্ষী অভয়াৰণ্য অসমৰ কোনটো জিলাত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Sivasagar",
+        "as": "শিৱসাগৰ"
+      },
+      {
+        "en": "Dhubri",
+        "as": "ধুবুৰী"
+      },
+      {
+        "en": "Cachar",
+        "as": "কাছাৰ"
+      },
+      {
+        "en": "Kamrup",
+        "as": "কামৰূপ"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Panidihing Bird Sanctuary is located in Sivasagar district.",
+      "as": "পানীদিহিং পক্ষী অভয়াৰণ্য শিৱসাগৰ জিলাত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Sivasagar"
+  },
+  {
+    "id": "national-parks-sanctuaries-074",
+    "q": {
+      "en": "Pobitora Wildlife Sanctuary is located in which district of Assam?",
+      "as": "পবিতৰা বন্যপ্ৰাণী অভয়াৰণ্য অসমৰ কোনটো জিলাত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Morigaon",
+        "as": "মৰিগাঁও"
+      },
+      {
+        "en": "Dibrugarh",
+        "as": "ডিব্ৰুগড়"
+      },
+      {
+        "en": "Kokrajhar",
+        "as": "কোকৰাঝাৰ"
+      },
+      {
+        "en": "Cachar",
+        "as": "কাছাৰ"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Pobitora Wildlife Sanctuary is located in Morigaon district.",
+      "as": "পবিতৰা বন্যপ্ৰাণী অভয়াৰণ্য মৰিগাঁও জিলাত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Morigaon"
+  },
+  {
+    "id": "national-parks-sanctuaries-075",
+    "q": {
+      "en": "Raimona National Park is located in which district of Assam?",
+      "as": "ৰাইমনা ৰাষ্ট্ৰীয় উদ্যান অসমৰ কোনটো জিলাত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Jorhat",
+        "as": "যোৰহাট"
+      },
+      {
+        "en": "Cachar",
+        "as": "কাছাৰ"
+      },
+      {
+        "en": "Kokrajhar",
+        "as": "কোকৰাঝাৰ"
+      },
+      {
+        "en": "Nagaon",
+        "as": "নগাঁও"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Raimona National Park is located in Kokrajhar district.",
+      "as": "ৰাইমনা ৰাষ্ট্ৰীয় উদ্যান কোকৰাঝাৰ জিলাত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Kokrajhar"
+  },
+  {
+    "id": "national-parks-sanctuaries-076",
+    "q": {
+      "en": "Raimona, the newest national park of Assam (2021), is located in which district?",
+      "as": "অসমৰ নবীনতম ৰাষ্ট্ৰীয় উদ্যান ৰাইমোনা (২০২১) কোন জিলাত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Karbi Anglong",
+        "as": "কাৰ্বি আংলং"
+      },
+      {
+        "en": "Tinsukia",
+        "as": "তিনিচুকীয়া"
+      },
+      {
+        "en": "Kokrajhar",
+        "as": "কোকৰাঝাৰ"
+      },
+      {
+        "en": "Sonitpur",
+        "as": "শোণিতপুৰ"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Raimona, the newest national park of Assam (declared 2021), is located in Kokrajhar district.",
+      "as": "অসমৰ আটাইতকৈ নতুন ৰাষ্ট্ৰীয় উদ্যান ৰাইমনা (২০২১ চনত ঘোষিত) কোকৰাঝাৰ জিলাত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Kokrajhar"
+  },
+  {
+    "id": "national-parks-sanctuaries-077",
+    "q": {
+      "en": "Sonai Rupai Wildlife Sanctuary is located in which district of Assam?",
+      "as": "সোণাই ৰূপাই বন্যপ্ৰাণী অভয়াৰণ্য অসমৰ কোনটো জিলাত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Sonitpur",
+        "as": "শোণিতপুৰ"
+      },
+      {
+        "en": "Dhubri",
+        "as": "ধুবুৰী"
+      },
+      {
+        "en": "Cachar",
+        "as": "কাছাৰ"
+      },
+      {
+        "en": "Jorhat",
+        "as": "যোৰহাট"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Sonai Rupai Wildlife Sanctuary is located in Sonitpur district.",
+      "as": "সোণাই ৰূপাই বন্যপ্ৰাণী অভয়াৰণ্য শোণিতপুৰ জিলাত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Assam"
+  },
+  {
+    "id": "national-parks-sanctuaries-078",
+    "q": {
+      "en": "The 'Amazon of the East' refers to which protected area of Assam?",
+      "as": "'পূবৰ আমাজন' য়ে অসমৰ কোনটো সংৰক্ষিত অঞ্চলক সূচায়?"
+    },
+    "options": [
+      {
+        "en": "Kaziranga",
+        "as": "কাজিৰঙা"
+      },
+      {
+        "en": "Orang",
+        "as": "ওৰাং"
+      },
+      {
+        "en": "Dehing Patkai",
+        "as": "ডিহিং পাটকাই"
+      },
+      {
+        "en": "Pobitora",
+        "as": "পবিতৰা"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Dehing Patkai rainforest is known as the Amazon of the East.",
+      "as": "ডিহিং পাটকাই বৰ্ষাৰণ্যক পূবৰ আমাজন নামেৰে জনা যায়।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Patkai_Range"
+  },
+  {
+    "id": "national-parks-sanctuaries-079",
+    "q": {
+      "en": "The Ganges river dolphin is found in which river flowing through Assam?",
+      "as": "গংগা নদীৰ ডলফিন অসমৰ মাজেৰে বৈ যোৱা কোনটো নদীত পোৱা যায়?"
+    },
+    "options": [
+      {
+        "en": "Ganga",
+        "as": "গংগা"
+      },
+      {
+        "en": "Yamuna",
+        "as": "যমুনা"
+      },
+      {
+        "en": "Brahmaputra",
+        "as": "ব্ৰহ্মপুত্ৰ"
+      },
+      {
+        "en": "Godavari",
+        "as": "গোদাৱৰী"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The Ganges river dolphin is found in the Brahmaputra river system.",
+      "as": "গংগা নদীৰ ডলফিন ব্ৰহ্মপুত্ৰ নদী ব্যৱস্থাত পোৱা যায়।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Brahmaputra_River"
+  },
+  {
+    "id": "national-parks-sanctuaries-080",
+    "leaf": "assam-geography",
+    "q": {
+      "en": "The Gangetic dolphin is found in Assam mainly in which of the following?",
+      "as": "গংগাৰ শুশুক অসমত মূলতঃ ক'ত পোৱা যায়?"
+    },
+    "options": [
+      {
+        "en": "Brahmaputra and the Kulsi river",
+        "as": "ব্ৰহ্মপুত্ৰ আৰু কুলশী নদীত"
+      },
+      {
+        "en": "Barak only",
+        "as": "কেৱল বৰাকত"
+      },
+      {
+        "en": "Dhansiri only",
+        "as": "কেৱল ধনশিৰিত"
+      },
+      {
+        "en": "Kopili only",
+        "as": "কেৱল কপিলীত"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The Brahmaputra and Kulsi hold dolphins, which is why both are protected. The Barak, Dhansiri and Kopili have far fewer. The correct answer is Brahmaputra and the Kulsi river.",
+      "as": "ব্ৰহ্মপুত্ৰ আৰু কুলশীত শুশুক আছে, সেয়ে দুয়ো সুৰক্ষিত। বৰাক, ধনশিৰি আৰু কপিলীত বহু কম। শুদ্ধ উত্তৰ ব্ৰহ্মপুত্ৰ আৰু কুলশী নদীত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Brahmaputra_River"
+  },
+  {
+    "id": "national-parks-sanctuaries-081",
+    "q": {
+      "en": "Which districts of Assam does Amchang Wildlife Sanctuary span?",
+      "as": "আমচাং অভয়াৰণ্য অসমৰ কোন জিলাসমূহত বিস্তৃত?"
+    },
+    "options": [
+      {
+        "en": "Sonitpur",
+        "as": "শোণিতপুৰ"
+      },
+      {
+        "en": "Kamrup Metropolitan",
+        "as": "কামৰূপ মহানগৰ"
+      },
+      {
+        "en": "Karbi Anglong",
+        "as": "কাৰ্বি আংলং"
+      },
+      {
+        "en": "Cachar and Dima Hasao",
+        "as": "কাছাৰ আৰু ডিমা হাছাও"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Amchang Wildlife Sanctuary spans Kamrup Metropolitan.",
+      "as": "আমচাং অভয়াৰণ্য কামৰূপ মহানগৰ জিলাত বিস্তৃত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Kamrup"
+  },
+  {
+    "id": "national-parks-sanctuaries-082",
+    "q": {
+      "en": "Which districts of Assam does Bherjan-Borajan-Padumoni Wildlife Sanctuary span?",
+      "as": "ভেৰজন-বৰজন-পদুমণি অভয়াৰণ্য অসমৰ কোন জিলাসমূহত বিস্তৃত?"
+    },
+    "options": [
+      {
+        "en": "Karbi Anglong",
+        "as": "কাৰ্বি আংলং"
+      },
+      {
+        "en": "Sonitpur",
+        "as": "শোণিতপুৰ"
+      },
+      {
+        "en": "Tinsukia",
+        "as": "তিনিচুকীয়া"
+      },
+      {
+        "en": "Chirang and Baksa",
+        "as": "চিৰাং আৰু বাক্সা"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Bherjan-Borajan-Padumoni Wildlife Sanctuary spans Tinsukia.",
+      "as": "ভেৰজন-বৰজন-পদুমণি অভয়াৰণ্য তিনিচুকীয়া জিলাত বিস্তৃত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Tinsukia"
+  },
+  {
+    "id": "national-parks-sanctuaries-083",
+    "q": {
+      "en": "Which districts of Assam does Borail Wildlife Sanctuary span?",
+      "as": "বৰাইল অভয়াৰণ্য অসমৰ কোন জিলাসমূহত বিস্তৃত?"
+    },
+    "options": [
+      {
+        "en": "Darrang and Udalguri",
+        "as": "দৰং আৰু ওদালগুৰি"
+      },
+      {
+        "en": "Nagaon",
+        "as": "নগাঁও"
+      },
+      {
+        "en": "Cachar and Dima Hasao",
+        "as": "কাছাৰ আৰু ডিমা হাছাও"
+      },
+      {
+        "en": "Kamrup Metropolitan",
+        "as": "কামৰূপ মহানগৰ"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Borail Wildlife Sanctuary spans Cachar and Dima Hasao.",
+      "as": "বৰাইল অভয়াৰণ্য কাছাৰ আৰু ডিমা হাছাও জিলাত বিস্তৃত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Dima_Hasao_district"
+  },
+  {
+    "id": "national-parks-sanctuaries-084",
+    "q": {
+      "en": "Which districts of Assam does Bordoibam-Bilmukh Wildlife Sanctuary span?",
+      "as": "বৰদৈবাম-বিলমুখ অভয়াৰণ্য অসমৰ কোন জিলাসমূহত বিস্তৃত?"
+    },
+    "options": [
+      {
+        "en": "Dhemaji and Lakhimpur",
+        "as": "ধেমাজি আৰু লখিমপুৰ"
+      },
+      {
+        "en": "Tinsukia and Dibrugarh",
+        "as": "তিনিচুকীয়া আৰু ডিব্ৰুগড়"
+      },
+      {
+        "en": "Golaghat",
+        "as": "গোলাঘাট"
+      },
+      {
+        "en": "Sivasagar",
+        "as": "শিৱসাগৰ"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Bordoibam-Bilmukh Wildlife Sanctuary spans Dhemaji and Lakhimpur.",
+      "as": "বৰদৈবাম-বিলমুখ অভয়াৰণ্য ধেমাজি আৰু লখিমপুৰ জিলাত বিস্তৃত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Lakhimpur"
+  },
+  {
+    "id": "national-parks-sanctuaries-085",
+    "q": {
+      "en": "Which districts of Assam does Burachapori Wildlife Sanctuary span?",
+      "as": "বুঢ়াচাপৰি অভয়াৰণ্য অসমৰ কোন জিলাসমূহত বিস্তৃত?"
+    },
+    "options": [
+      {
+        "en": "Darrang and Sonitpur",
+        "as": "দৰং আৰু শোণিতপুৰ"
+      },
+      {
+        "en": "Sonitpur",
+        "as": "শোণিতপুৰ"
+      },
+      {
+        "en": "Jorhat",
+        "as": "যোৰহাট"
+      },
+      {
+        "en": "Cachar and Dima Hasao",
+        "as": "কাছাৰ আৰু ডিমা হাছাও"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Burachapori Wildlife Sanctuary spans Sonitpur.",
+      "as": "বুঢ়াচাপৰি অভয়াৰণ্য শোণিতপুৰ জিলাত বিস্তৃত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Assam"
+  },
+  {
+    "id": "national-parks-sanctuaries-086",
+    "q": {
+      "en": "Which districts of Assam does Chakrashila Wildlife Sanctuary span?",
+      "as": "চক্ৰশিলা অভয়াৰণ্য অসমৰ কোন জিলাসমূহত বিস্তৃত?"
+    },
+    "options": [
+      {
+        "en": "Golaghat",
+        "as": "গোলাঘাট"
+      },
+      {
+        "en": "Darrang and Udalguri",
+        "as": "দৰং আৰু ওদালগুৰি"
+      },
+      {
+        "en": "Kokrajhar and Dhubri",
+        "as": "কোকৰাঝাৰ আৰু ধুবুৰী"
+      },
+      {
+        "en": "Karbi Anglong",
+        "as": "কাৰ্বি আংলং"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Chakrashila Wildlife Sanctuary spans Kokrajhar and Dhubri.",
+      "as": "চক্ৰশিলা অভয়াৰণ্য কোকৰাঝাৰ আৰু ধুবুৰী জিলাত বিস্তৃত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Dhubri"
+  },
+  {
+    "id": "national-parks-sanctuaries-087",
+    "q": {
+      "en": "Which districts of Assam does Deepor Beel Wildlife Sanctuary span?",
+      "as": "দীপৰ বিল অভয়াৰণ্য অসমৰ কোন জিলাসমূহত বিস্তৃত?"
+    },
+    "options": [
+      {
+        "en": "Nagaon",
+        "as": "নগাঁও"
+      },
+      {
+        "en": "Darrang and Sonitpur",
+        "as": "দৰং আৰু শোণিতপুৰ"
+      },
+      {
+        "en": "Darrang and Udalguri",
+        "as": "দৰং আৰু ওদালগুৰি"
+      },
+      {
+        "en": "Kamrup Metropolitan",
+        "as": "কামৰূপ মহানগৰ"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Deepor Beel Wildlife Sanctuary spans Kamrup Metropolitan.",
+      "as": "দীপৰ বিল অভয়াৰণ্য কামৰূপ মহানগৰ জিলাত বিস্তৃত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Kamrup"
+  },
+  {
+    "id": "national-parks-sanctuaries-088",
+    "q": {
+      "en": "Which districts of Assam does Dehing Patkai National Park span?",
+      "as": "দিহিং পাটকাই ৰাষ্ট্ৰীয় উদ্যান অসমৰ কোন জিলাসমূহত বিস্তৃত?"
+    },
+    "options": [
+      {
+        "en": "Jorhat",
+        "as": "যোৰহাট"
+      },
+      {
+        "en": "Nagaon",
+        "as": "নগাঁও"
+      },
+      {
+        "en": "Tinsukia and Dibrugarh",
+        "as": "তিনিচুকীয়া আৰু ডিব্ৰুগড়"
+      },
+      {
+        "en": "Kokrajhar and Dhubri",
+        "as": "কোকৰাঝাৰ আৰু ধুবুৰী"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Dehing Patkai National Park spans Tinsukia and Dibrugarh.",
+      "as": "দিহিং পাটকাই ৰাষ্ট্ৰীয় উদ্যান তিনিচুকীয়া আৰু ডিব্ৰুগড় জিলাত বিস্তৃত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Dibrugarh"
+  },
+  {
+    "id": "national-parks-sanctuaries-089",
+    "q": {
+      "en": "Which districts of Assam does Dibru-Saikhowa National Park span?",
+      "as": "ডিব্ৰু-ছৈখোৱা ৰাষ্ট্ৰীয় উদ্যান অসমৰ কোন জিলাসমূহত বিস্তৃত?"
+    },
+    "options": [
+      {
+        "en": "Sonitpur",
+        "as": "শোণিতপুৰ"
+      },
+      {
+        "en": "Karbi Anglong",
+        "as": "কাৰ্বি আংলং"
+      },
+      {
+        "en": "Tinsukia and Dibrugarh",
+        "as": "তিনিচুকীয়া আৰু ডিব্ৰুগড়"
+      },
+      {
+        "en": "Golaghat and Karbi Anglong",
+        "as": "গোলাঘাট আৰু কাৰ্বি আংলং"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Dibru-Saikhowa National Park spans Tinsukia and Dibrugarh.",
+      "as": "ডিব্ৰু-ছৈখোৱা ৰাষ্ট্ৰীয় উদ্যান তিনিচুকীয়া আৰু ডিব্ৰুগড় জিলাত বিস্তৃত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Dibrugarh"
+  },
+  {
+    "id": "national-parks-sanctuaries-090",
+    "q": {
+      "en": "Which districts of Assam does East Karbi Anglong Wildlife Sanctuary span?",
+      "as": "পূব কাৰ্বি আংলং অভয়াৰণ্য অসমৰ কোন জিলাসমূহত বিস্তৃত?"
+    },
+    "options": [
+      {
+        "en": "Darrang and Udalguri",
+        "as": "দৰং আৰু ওদালগুৰি"
+      },
+      {
+        "en": "Sonitpur",
+        "as": "শোণিতপুৰ"
+      },
+      {
+        "en": "Darrang and Sonitpur",
+        "as": "দৰং আৰু শোণিতপুৰ"
+      },
+      {
+        "en": "Karbi Anglong",
+        "as": "কাৰ্বি আংলং"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "East Karbi Anglong Wildlife Sanctuary spans Karbi Anglong.",
+      "as": "পূব কাৰ্বি আংলং অভয়াৰণ্য কাৰ্বি আংলং জিলাত বিস্তৃত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Karbi_Anglong_district"
+  },
+  {
+    "id": "national-parks-sanctuaries-091",
+    "q": {
+      "en": "Which districts of Assam does Garampani Wildlife Sanctuary span?",
+      "as": "গৰমপানী অভয়াৰণ্য অসমৰ কোন জিলাসমূহত বিস্তৃত?"
+    },
+    "options": [
+      {
+        "en": "Karbi Anglong",
+        "as": "কাৰ্বি আংলং"
+      },
+      {
+        "en": "Kamrup Metropolitan",
+        "as": "কামৰূপ মহানগৰ"
+      },
+      {
+        "en": "Jorhat",
+        "as": "যোৰহাট"
+      },
+      {
+        "en": "Kokrajhar and Dhubri",
+        "as": "কোকৰাঝাৰ আৰু ধুবুৰী"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Garampani Wildlife Sanctuary spans Karbi Anglong.",
+      "as": "গৰমপানী অভয়াৰণ্য কাৰ্বি আংলং জিলাত বিস্তৃত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Karbi_Anglong_district"
+  },
+  {
+    "id": "national-parks-sanctuaries-092",
+    "q": {
+      "en": "Which districts of Assam does Gibbon Wildlife Sanctuary span?",
+      "as": "গিবন অভয়াৰণ্য অসমৰ কোন জিলাসমূহত বিস্তৃত?"
+    },
+    "options": [
+      {
+        "en": "Jorhat",
+        "as": "যোৰহাট"
+      },
+      {
+        "en": "Sonitpur",
+        "as": "শোণিতপুৰ"
+      },
+      {
+        "en": "Golaghat",
+        "as": "গোলাঘাট"
+      },
+      {
+        "en": "Chirang and Baksa",
+        "as": "চিৰাং আৰু বাক্সা"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Gibbon Wildlife Sanctuary spans Jorhat.",
+      "as": "গিবন অভয়াৰণ্য যোৰহাট জিলাত বিস্তৃত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Jorhat"
+  },
+  {
+    "id": "national-parks-sanctuaries-093",
+    "q": {
+      "en": "Which districts of Assam does Kaziranga National Park span?",
+      "as": "কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যান অসমৰ কোন জিলাসমূহত বিস্তৃত?"
+    },
+    "options": [
+      {
+        "en": "Tinsukia and Dibrugarh",
+        "as": "তিনিচুকীয়া আৰু ডিব্ৰুগড়"
+      },
+      {
+        "en": "Golaghat and Nagaon",
+        "as": "গোলাঘাট আৰু নগাঁও"
+      },
+      {
+        "en": "Sonitpur",
+        "as": "শোণিতপুৰ"
+      },
+      {
+        "en": "Morigaon",
+        "as": "মৰিগাঁও"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Kaziranga National Park spans Golaghat and Nagaon.",
+      "as": "কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যান গোলাঘাট আৰু নগাঁও জিলাত বিস্তৃত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Golaghat"
+  },
+  {
+    "id": "national-parks-sanctuaries-094",
+    "q": {
+      "en": "Which districts of Assam does Laokhowa Wildlife Sanctuary span?",
+      "as": "লাওখোৱা অভয়াৰণ্য অসমৰ কোন জিলাসমূহত বিস্তৃত?"
+    },
+    "options": [
+      {
+        "en": "Dhemaji and Lakhimpur",
+        "as": "ধেমাজি আৰু লখিমপুৰ"
+      },
+      {
+        "en": "Karbi Anglong",
+        "as": "কাৰ্বি আংলং"
+      },
+      {
+        "en": "Nagaon",
+        "as": "নগাঁও"
+      },
+      {
+        "en": "Tinsukia",
+        "as": "তিনিচুকীয়া"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Laokhowa Wildlife Sanctuary spans Nagaon.",
+      "as": "লাওখোৱা অভয়াৰণ্য নগাঁও জিলাত বিস্তৃত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Nagaon"
+  },
+  {
+    "id": "national-parks-sanctuaries-095",
+    "q": {
+      "en": "Which districts of Assam does Manas National Park span?",
+      "as": "মানস ৰাষ্ট্ৰীয় উদ্যান অসমৰ কোন জিলাসমূহত বিস্তৃত?"
+    },
+    "options": [
+      {
+        "en": "Sonitpur",
+        "as": "শোণিতপুৰ"
+      },
+      {
+        "en": "Chirang and Baksa",
+        "as": "চিৰাং আৰু বাক্সা"
+      },
+      {
+        "en": "Tinsukia and Dibrugarh",
+        "as": "তিনিচুকীয়া আৰু ডিব্ৰুগড়"
+      },
+      {
+        "en": "Darrang and Udalguri",
+        "as": "দৰং আৰু ওদালগুৰি"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Manas National Park spans Chirang and Baksa.",
+      "as": "মানস ৰাষ্ট্ৰীয় উদ্যান চিৰাং আৰু বাক্সা জিলাত বিস্তৃত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Baksa"
+  },
+  {
+    "id": "national-parks-sanctuaries-096",
+    "q": {
+      "en": "Which districts of Assam does Marat Longri Wildlife Sanctuary span?",
+      "as": "মাৰাট লংৰি অভয়াৰণ্য অসমৰ কোন জিলাসমূহত বিস্তৃত?"
+    },
+    "options": [
+      {
+        "en": "Tinsukia and Dibrugarh",
+        "as": "তিনিচুকীয়া আৰু ডিব্ৰুগড়"
+      },
+      {
+        "en": "Darrang and Udalguri",
+        "as": "দৰং আৰু ওদালগুৰি"
+      },
+      {
+        "en": "Karbi Anglong",
+        "as": "কাৰ্বি আংলং"
+      },
+      {
+        "en": "Sonitpur",
+        "as": "শোণিতপুৰ"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Marat Longri Wildlife Sanctuary spans Karbi Anglong.",
+      "as": "মাৰাট লংৰি অভয়াৰণ্য কাৰ্বি আংলং জিলাত বিস্তৃত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Karbi_Anglong_district"
+  },
+  {
+    "id": "national-parks-sanctuaries-097",
+    "q": {
+      "en": "Which districts of Assam does Nambor-Doigrung Wildlife Sanctuary span?",
+      "as": "নামবৰ-দৈগ্ৰুং অভয়াৰণ্য অসমৰ কোন জিলাসমূহত বিস্তৃত?"
+    },
+    "options": [
+      {
+        "en": "Golaghat",
+        "as": "গোলাঘাট"
+      },
+      {
+        "en": "Darrang and Sonitpur",
+        "as": "দৰং আৰু শোণিতপুৰ"
+      },
+      {
+        "en": "Tinsukia and Dibrugarh",
+        "as": "তিনিচুকীয়া আৰু ডিব্ৰুগড়"
+      },
+      {
+        "en": "Dhemaji and Lakhimpur",
+        "as": "ধেমাজি আৰু লখিমপুৰ"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Nambor-Doigrung Wildlife Sanctuary spans Golaghat.",
+      "as": "নামবৰ-দৈগ্ৰুং অভয়াৰণ্য গোলাঘাট জিলাত বিস্তৃত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Golaghat"
+  },
+  {
+    "id": "national-parks-sanctuaries-098",
+    "q": {
+      "en": "Which districts of Assam does Nambor Wildlife Sanctuary span?",
+      "as": "নামবৰ অভয়াৰণ্য অসমৰ কোন জিলাসমূহত বিস্তৃত?"
+    },
+    "options": [
+      {
+        "en": "Golaghat",
+        "as": "গোলাঘাট"
+      },
+      {
+        "en": "Golaghat and Karbi Anglong",
+        "as": "গোলাঘাট আৰু কাৰ্বি আংলং"
+      },
+      {
+        "en": "Darrang and Sonitpur",
+        "as": "দৰং আৰু শোণিতপুৰ"
+      },
+      {
+        "en": "Karbi Anglong",
+        "as": "কাৰ্বি আংলং"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Nambor Wildlife Sanctuary lies in Karbi Anglong district.",
+      "as": "নামবৰ অভয়াৰণ্য কাৰ্বি আংলং জিলাত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Karbi_Anglong_district"
+  },
+  {
+    "id": "national-parks-sanctuaries-099",
+    "q": {
+      "en": "Which districts of Assam does Nameri National Park span?",
+      "as": "নামেৰি ৰাষ্ট্ৰীয় উদ্যান অসমৰ কোন জিলাসমূহত বিস্তৃত?"
+    },
+    "options": [
+      {
+        "en": "Karbi Anglong",
+        "as": "কাৰ্বি আংলং"
+      },
+      {
+        "en": "Jorhat",
+        "as": "যোৰহাট"
+      },
+      {
+        "en": "Sonitpur",
+        "as": "শোণিতপুৰ"
+      },
+      {
+        "en": "Golaghat",
+        "as": "গোলাঘাট"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Nameri National Park spans Sonitpur.",
+      "as": "নামেৰি ৰাষ্ট্ৰীয় উদ্যান শোণিতপুৰ জিলাত বিস্তৃত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Nameri_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-100",
+    "q": {
+      "en": "Which districts of Assam does Orang National Park span?",
+      "as": "ওৰাং ৰাষ্ট্ৰীয় উদ্যান অসমৰ কোন জিলাসমূহত বিস্তৃত?"
+    },
+    "options": [
+      {
+        "en": "Sonitpur",
+        "as": "শোণিতপুৰ"
+      },
+      {
+        "en": "Tinsukia",
+        "as": "তিনিচুকীয়া"
+      },
+      {
+        "en": "Kokrajhar and Dhubri",
+        "as": "কোকৰাঝাৰ আৰু ধুবুৰী"
+      },
+      {
+        "en": "Darrang and Sonitpur",
+        "as": "দৰং আৰু শোণিতপুৰ"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Orang National Park spans Darrang and Sonitpur.",
+      "as": "ওৰাং ৰাষ্ট্ৰীয় উদ্যান দৰং আৰু শোণিতপুৰ জিলাত বিস্তৃত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Orang_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-101",
+    "q": {
+      "en": "Which districts of Assam does Panidihing Wildlife Sanctuary span?",
+      "as": "পানীদিহিং অভয়াৰণ্য অসমৰ কোন জিলাসমূহত বিস্তৃত?"
+    },
+    "options": [
+      {
+        "en": "Karbi Anglong",
+        "as": "কাৰ্বি আংলং"
+      },
+      {
+        "en": "Chirang and Baksa",
+        "as": "চিৰাং আৰু বাক্সা"
+      },
+      {
+        "en": "Sivasagar",
+        "as": "শিৱসাগৰ"
+      },
+      {
+        "en": "Jorhat",
+        "as": "যোৰহাট"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Panidihing Wildlife Sanctuary spans Sivasagar.",
+      "as": "পানীদিহিং অভয়াৰণ্য শিৱসাগৰ জিলাত বিস্তৃত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Sivasagar"
+  },
+  {
+    "id": "national-parks-sanctuaries-102",
+    "q": {
+      "en": "Which districts of Assam does Pobitora Wildlife Sanctuary span?",
+      "as": "পবিতৰা অভয়াৰণ্য অসমৰ কোন জিলাসমূহত বিস্তৃত?"
+    },
+    "options": [
+      {
+        "en": "Chirang and Baksa",
+        "as": "চিৰাং আৰু বাক্সা"
+      },
+      {
+        "en": "Sonitpur",
+        "as": "শোণিতপুৰ"
+      },
+      {
+        "en": "Kamrup Metropolitan",
+        "as": "কামৰূপ মহানগৰ"
+      },
+      {
+        "en": "Morigaon",
+        "as": "মৰিগাঁও"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Pobitora Wildlife Sanctuary spans Morigaon.",
+      "as": "পবিতৰা অভয়াৰণ্য মৰিগাঁও জিলাত বিস্তৃত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Morigaon"
+  },
+  {
+    "id": "national-parks-sanctuaries-103",
+    "q": {
+      "en": "Which districts of Assam does Raimona National Park span?",
+      "as": "ৰাইমনা ৰাষ্ট্ৰীয় উদ্যান অসমৰ কোন জিলাসমূহত বিস্তৃত?"
+    },
+    "options": [
+      {
+        "en": "Jorhat",
+        "as": "যোৰহাট"
+      },
+      {
+        "en": "Darrang and Udalguri",
+        "as": "দৰং আৰু ওদালগুৰি"
+      },
+      {
+        "en": "Kokrajhar",
+        "as": "কোকৰাঝাৰ"
+      },
+      {
+        "en": "Darrang and Sonitpur",
+        "as": "দৰং আৰু শোণিতপুৰ"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Raimona National Park spans Kokrajhar.",
+      "as": "ৰাইমনা ৰাষ্ট্ৰীয় উদ্যান কোকৰাঝাৰ জিলাত বিস্তৃত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Kokrajhar"
+  },
+  {
+    "id": "national-parks-sanctuaries-104",
+    "q": {
+      "en": "Which districts of Assam does Sonai-Rupai Wildlife Sanctuary span?",
+      "as": "চোনাই-ৰূপাই অভয়াৰণ্য অসমৰ কোন জিলাসমূহত বিস্তৃত?"
+    },
+    "options": [
+      {
+        "en": "Sonitpur",
+        "as": "শোণিতপুৰ"
+      },
+      {
+        "en": "Kamrup Metropolitan",
+        "as": "কামৰূপ মহানগৰ"
+      },
+      {
+        "en": "Karbi Anglong",
+        "as": "কাৰ্বি আংলং"
+      },
+      {
+        "en": "Cachar and Dima Hasao",
+        "as": "কাছাৰ আৰু ডিমা হাছাও"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Sonai-Rupai Wildlife Sanctuary spans Sonitpur.",
+      "as": "চোনাই-ৰূপাই অভয়াৰণ্য শোণিতপুৰ জিলাত বিস্তৃত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Assam"
+  },
+  {
+    "id": "national-parks-sanctuaries-105",
+    "q": {
+      "en": "Which is the first national park established in Assam?",
+      "as": "অসমত প্ৰতিষ্ঠা হোৱা প্ৰথমখন ৰাষ্ট্ৰীয় উদ্যান কোনখন?"
+    },
+    "options": [
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      },
+      {
+        "en": "Orang",
+        "as": "ওৰাং"
+      },
+      {
+        "en": "Kaziranga",
+        "as": "কাজিৰঙা"
+      },
+      {
+        "en": "Manas",
+        "as": "মানস"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Kaziranga, declared a national park in 1974, is the first national park of Assam.",
+      "as": "১৯৭৪ চনত ৰাষ্ট্ৰীয় উদ্যান ঘোষণা কৰা কাজিৰঙা অসমৰ প্ৰথম ৰাষ্ট্ৰীয় উদ্যান।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-106",
+    "q": {
+      "en": "Which is the largest National Park of Assam by area?",
+      "as": "মাটিকালিৰে অসমৰ আটাইতকৈ বৃহৎ ৰাষ্ট্ৰীয় উদ্যান কোনটো?"
+    },
+    "options": [
+      {
+        "en": "Manas",
+        "as": "মানাহ"
+      },
+      {
+        "en": "Kaziranga",
+        "as": "কাজিৰঙা"
+      },
+      {
+        "en": "Orang",
+        "as": "ওৰাং"
+      },
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Kaziranga is the largest National Park of Assam by area.",
+      "as": "মাটিকালিৰে কাজিৰঙা অসমৰ আটাইতকৈ বৃহৎ ৰাষ্ট্ৰীয় উদ্যান।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-107",
+    "q": {
+      "en": "Which is the smallest National Park of Assam by area?",
+      "as": "মাটিকালিৰে অসমৰ আটাইতকৈ সৰু ৰাষ্ট্ৰীয় উদ্যান কোনটো?"
+    },
+    "options": [
+      {
+        "en": "Orang",
+        "as": "ওৰাং"
+      },
+      {
+        "en": "Manas",
+        "as": "মানাহ"
+      },
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      },
+      {
+        "en": "Kaziranga",
+        "as": "কাজিৰঙা"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Orang is the smallest National Park of Assam by area.",
+      "as": "মাটিকালিৰে ওৰাং অসমৰ আটাইতকৈ সৰু ৰাষ্ট্ৰীয় উদ্যান।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Orang_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-108",
+    "q": {
+      "en": "Which national park and biosphere reserve of Assam is a major natural heritage resource?",
+      "as": "অসমৰ কোনখন ৰাষ্ট্ৰীয় উদ্যান আৰু জীৱমণ্ডল সংচিতি এটা প্ৰধান প্ৰাকৃতিক ঐতিহ্য সম্পদ?"
+    },
+    "options": [
+      {
+        "en": "Pobitora",
+        "as": "পবিতৰা"
+      },
+      {
+        "en": "Manas",
+        "as": "মানস"
+      },
+      {
+        "en": "Deepor Beel",
+        "as": "দীপৰ বিল"
+      },
+      {
+        "en": "Amchang",
+        "as": "আমচাং"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Manas is a national park, tiger reserve, biosphere reserve and World Heritage Site.",
+      "as": "মানস এটা ৰাষ্ট্ৰীয় উদ্যান, বাঘ সংৰক্ষিত অঞ্চল, জীৱমণ্ডল সংচিতি আৰু বিশ্ব ঐতিহ্য স্থান।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-109",
+    "q": {
+      "en": "Which national park of Assam hosts the Bengal florican, a critically endangered bird?",
+      "as": "অসমৰ কোনখন ৰাষ্ট্ৰীয় উদ্যান সংকটপন্ন বেংগল ফ্ল'ৰিকান চৰাইক আশ্ৰয় দিয়ে?"
+    },
+    "options": [
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      },
+      {
+        "en": "Raimona",
+        "as": "ৰাইমনা"
+      },
+      {
+        "en": "Manas",
+        "as": "মানস"
+      },
+      {
+        "en": "Dehing Patkai",
+        "as": "ডিহিং পাটকাই"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The Bengal florican is found in the grasslands of Manas and Kaziranga.",
+      "as": "বেংগল ফ্ল'ৰিকান মানস আৰু কাজিৰঙাৰ তৃণভূমিত পোৱা যায়।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-110",
+    "q": {
+      "en": "Which national park of Assam is also a UNESCO World Heritage Site along with Kaziranga?",
+      "as": "কাজিৰঙাৰ লগতে অসমৰ কোনখন ৰাষ্ট্ৰীয় উদ্যানো ইউনেস্ক' বিশ্ব ঐতিহ্য স্থান?"
+    },
+    "options": [
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      },
+      {
+        "en": "Orang",
+        "as": "ওৰাং"
+      },
+      {
+        "en": "Manas",
+        "as": "মানস"
+      },
+      {
+        "en": "Dibru-Saikhowa",
+        "as": "ডিব্ৰু-চৈখোৱা"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Manas National Park is a UNESCO World Heritage Site, a tiger reserve and a biosphere reserve.",
+      "as": "মানস ৰাষ্ট্ৰীয় উদ্যান এটা ইউনেস্ক' বিশ্ব ঐতিহ্য স্থান, বাঘ সংৰক্ষিত অঞ্চল আৰু জীৱমণ্ডল সংচিতি।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-111",
+    "q": {
+      "en": "Which national park of Assam is associated with the successful conservation of the rhino?",
+      "as": "অসমৰ কোনখন ৰাষ্ট্ৰীয় উদ্যান গঁড়ৰ সফল সংৰক্ষণৰ সৈতে জড়িত?"
+    },
+    "options": [
+      {
+        "en": "Raimona",
+        "as": "ৰাইমনা"
+      },
+      {
+        "en": "Kaziranga",
+        "as": "কাজিৰঙা"
+      },
+      {
+        "en": "Dehing Patkai",
+        "as": "ডিহিং পাটকাই"
+      },
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Kaziranga's anti-poaching efforts brought the rhino back from near extinction.",
+      "as": "কাজিৰঙাৰ চোৰাং চিকাৰ বিৰোধী প্ৰচেষ্টাই গঁড়ক বিলুপ্তিৰ পৰা ৰক্ষা কৰিছিল।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-112",
+    "q": {
+      "en": "Which national park of Assam is closest to the capital city, Dispur?",
+      "as": "অসমৰ কোনখন ৰাষ্ট্ৰীয় উদ্যান ৰাজধানী দিছপুৰৰ আটাইতকৈ ওচৰ?"
+    },
+    "options": [
+      {
+        "en": "Dibru-Saikhowa",
+        "as": "ডিব্ৰু-চৈখোৱা"
+      },
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      },
+      {
+        "en": "Manas",
+        "as": "মানস"
+      },
+      {
+        "en": "Dehing Patkai",
+        "as": "ডিহিং পাটকাই"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Nameri, in Sonitpur, is the closest national park to Dispur among the options.",
+      "as": "শোণিতপুৰৰ নামেৰী বিকল্পসমূহৰ ভিতৰত দিছপুৰৰ আটাইতকৈ ওচৰৰ ৰাষ্ট্ৰীয় উদ্যান।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Nameri_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-113",
+    "q": {
+      "en": "Which national park of Assam is famous for its population of feral horses that roam freely?",
+      "as": "অসমৰ কোনখন ৰাষ্ট্ৰীয় উদ্যান মুক্তভাৱে ঘূৰি ফুৰা বনৰীয়া ঘোঁৰাৰ জনসংখ্যাৰ বাবে বিখ্যাত?"
+    },
+    "options": [
+      {
+        "en": "Kaziranga",
+        "as": "কাজিৰঙা"
+      },
+      {
+        "en": "Dibru-Saikhowa",
+        "as": "ডিব্ৰু-চৈখোৱা"
+      },
+      {
+        "en": "Manas",
+        "as": "মানস"
+      },
+      {
+        "en": "Orang",
+        "as": "ওৰাং"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Dibru-Saikhowa is famous for its feral horses.",
+      "as": "ডিব্ৰু-চৈখোৱা ইয়াৰ বনৰীয়া ঘোঁৰাৰ বাবে বিখ্যাত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Dibru-Saikhowa_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-114",
+    "q": {
+      "en": "Which national park of Assam is famous for the Critically Endangered Bengal florican?",
+      "as": "অসমৰ কোনখন ৰাষ্ট্ৰীয় উদ্যান সংকটপন্ন বেংগল ফ্ল'ৰিকানৰ বাবে বিখ্যাত?"
+    },
+    "options": [
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      },
+      {
+        "en": "Dehing Patkai",
+        "as": "ডিহিং পাটকাই"
+      },
+      {
+        "en": "Manas",
+        "as": "মানস"
+      },
+      {
+        "en": "Raimona",
+        "as": "ৰাইমনা"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Manas, along with Kaziranga and Orang, supports the Bengal florican.",
+      "as": "কাজিৰঙা আৰু ওৰাঙৰ লগতে মানসে বেংগল ফ্ল'ৰিকানক আশ্ৰয় দিয়ে।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-115",
+    "q": {
+      "en": "Which national park of Assam is famous for the one-horned rhinoceros?",
+      "as": "এশিঙীয়া গঁড়ৰ বাবে বিখ্যাত অসমৰ ৰাষ্ট্ৰীয় উদ্যান কোনখন?"
+    },
+    "options": [
+      {
+        "en": "Manas",
+        "as": "মানস"
+      },
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      },
+      {
+        "en": "Kaziranga",
+        "as": "কাজিৰঙা"
+      },
+      {
+        "en": "Dibru-Saikhowa",
+        "as": "ডিব্ৰু-চৈখোৱা"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Kaziranga National Park is world-famous for the greater one-horned rhinoceros.",
+      "as": "কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যান এশিঙীয়া গঁড়ৰ বাবে বিশ্ববিখ্যাত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-116",
+    "q": {
+      "en": "Which national park of Assam is famous for the one-horned rhinoceros, a key wildlife resource?",
+      "as": "অসমৰ কোনখন ৰাষ্ট্ৰীয় উদ্যান এশিঙীয়া গঁড়, এটা প্ৰধান বন্যপ্ৰাণী সম্পদৰ বাবে বিখ্যাত?"
+    },
+    "options": [
+      {
+        "en": "Kaziranga",
+        "as": "কাজিৰঙা"
+      },
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      },
+      {
+        "en": "Orang",
+        "as": "ওৰাং"
+      },
+      {
+        "en": "Manas",
+        "as": "মানস"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Kaziranga is world-famous for the one-horned rhinoceros.",
+      "as": "কাজিৰঙা এশিঙীয়া গঁড়ৰ বাবে বিশ্ববিখ্যাত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-117",
+    "q": {
+      "en": "Which national park of Assam is famous for the pygmy hog, hispid hare and Bengal florican?",
+      "as": "অসমৰ কোনখন ৰাষ্ট্ৰীয় উদ্যান পিগমী গাহৰি, হিস্পিড খৰগৌ আৰু বেংগল ফ্ল'ৰিকানৰ বাবে বিখ্যাত?"
+    },
+    "options": [
+      {
+        "en": "Manas",
+        "as": "মানস"
+      },
+      {
+        "en": "Dehing Patkai",
+        "as": "ডিহিং পাটকাই"
+      },
+      {
+        "en": "Raimona",
+        "as": "ৰাইমনা"
+      },
+      {
+        "en": "Orang",
+        "as": "ওৰাং"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Manas is famous for the pygmy hog, hispid hare and Bengal florican.",
+      "as": "মানস পিগমী গাহৰি, হিস্পিড খৰগৌ আৰু বেংগল ফ্ল'ৰিকানৰ বাবে বিখ্যাত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-118",
+    "q": {
+      "en": "Which national park of Assam is famous for the swamp deer (barasingha)?",
+      "as": "অসমৰ কোনখন ৰাষ্ট্ৰীয় উদ্যান দল-হৰিণ (বৰাশিঙা) ৰ বাবে বিখ্যাত?"
+    },
+    "options": [
+      {
+        "en": "Dehing Patkai",
+        "as": "ডিহিং পাটকাই"
+      },
+      {
+        "en": "Kaziranga",
+        "as": "কাজিৰঙা"
+      },
+      {
+        "en": "Raimona",
+        "as": "ৰাইমনা"
+      },
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Kaziranga has a significant population of swamp deer.",
+      "as": "কাজিৰঙাত দল-হৰিণৰ উল্লেখযোগ্য জনসংখ্যা আছে।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-119",
+    "q": {
+      "en": "Which national park of Assam is home to the golden langur?",
+      "as": "অসমৰ কোনখন ৰাষ্ট্ৰীয় উদ্যান সোণালী বান্দৰৰ বাসস্থান?"
+    },
+    "options": [
+      {
+        "en": "Kaziranga",
+        "as": "কাজিৰঙা"
+      },
+      {
+        "en": "Orang",
+        "as": "ওৰাং"
+      },
+      {
+        "en": "Raimona",
+        "as": "ৰাইমনা"
+      },
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Raimona National Park is a habitat of the golden langur.",
+      "as": "ৰাইমনা ৰাষ্ট্ৰীয় উদ্যান সোণালী বান্দৰৰ বাসস্থান।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Raimona_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-120",
+    "q": {
+      "en": "Which national park of Assam is home to the world's largest population of wild water buffalo?",
+      "as": "অসমৰ কোনখন ৰাষ্ট্ৰীয় উদ্যানত বিশ্বৰ সৰ্বাধিক বনৰীয়া ম’হৰ জনসংখ্যা আছে?"
+    },
+    "options": [
+      {
+        "en": "Orang",
+        "as": "ওৰাং"
+      },
+      {
+        "en": "Kaziranga",
+        "as": "কাজিৰঙা"
+      },
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      },
+      {
+        "en": "Raimona",
+        "as": "ৰাইমনা"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Kaziranga holds the largest population of wild water buffalo.",
+      "as": "কাজিৰঙাত সৰ্বাধিক বনৰীয়া ম’হৰ জনসংখ্যা আছে।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-121",
+    "q": {
+      "en": "Which national park of Assam is known as a rainforest and is important for orchids and butterflies?",
+      "as": "অসমৰ কোনখন ৰাষ্ট্ৰীয় উদ্যান বৰ্ষাৰণ্য হিচাপে জনা যায় আৰু অৰ্কিড আৰু পখিলাৰ বাবে গুৰুত্বপূৰ্ণ?"
+    },
+    "options": [
+      {
+        "en": "Dehing Patkai",
+        "as": "ডিহিং পাটকাই"
+      },
+      {
+        "en": "Orang",
+        "as": "ওৰাং"
+      },
+      {
+        "en": "Pobitora",
+        "as": "পবিতৰা"
+      },
+      {
+        "en": "Kaziranga",
+        "as": "কাজিৰঙা"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Dehing Patkai rainforest is rich in orchids, butterflies and other biodiversity.",
+      "as": "ডিহিং পাটকাই বৰ্ষাৰণ্য অৰ্কিড, পখিলা আৰু অন্য জৈৱ-বৈচিত্ৰ্যত সমৃদ্ধ।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Patkai_Range"
+  },
+  {
+    "id": "national-parks-sanctuaries-122",
+    "q": {
+      "en": "Which National Park of Assam is known as 'Mini Kaziranga'?",
+      "as": "অসমৰ কোন ৰাষ্ট্ৰীয় উদ্যানক 'মিনি কাজিৰঙা' বুলি জনা যায়?"
+    },
+    "options": [
+      {
+        "en": "Dibru-Saikhowa",
+        "as": "ডিব্ৰু-শইকোৱা"
+      },
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      },
+      {
+        "en": "Raimona",
+        "as": "ৰাইমনা"
+      },
+      {
+        "en": "Orang",
+        "as": "ওৰাং"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Orang National Park is called Mini Kaziranga.",
+      "as": "ওৰাং ৰাষ্ট্ৰীয় উদ্যানক মিনি কাজিৰঙা বোলা হয়।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Orang_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-123",
+    "q": {
+      "en": "Which national park of Assam is known for both rhinos and tigers and is a tiger reserve?",
+      "as": "অসমৰ কোনখন ৰাষ্ট্ৰীয় উদ্যান গঁড় আৰু বাঘ দুয়োটাৰ বাবে জনা যায় আৰু ই বাঘ সংৰক্ষিত অঞ্চল?"
+    },
+    "options": [
+      {
+        "en": "Kaziranga",
+        "as": "কাজিৰঙা"
+      },
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      },
+      {
+        "en": "Dibru-Saikhowa",
+        "as": "ডিব্ৰু-চৈখোৱা"
+      },
+      {
+        "en": "Raimona",
+        "as": "ৰাইমনা"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Kaziranga is both a rhino habitat and a tiger reserve.",
+      "as": "কাজিৰঙা গঁড়ৰ বাসস্থান আৰু বাঘ সংৰক্ষিত অঞ্চল দুয়োটা।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-124",
+    "q": {
+      "en": "Which National Park of Assam is known for its rainforest?",
+      "as": "অসমৰ কোন ৰাষ্ট্ৰীয় উদ্যান বৰ্ষাৰণ্যৰ বাবে জনাজাত?"
+    },
+    "options": [
+      {
+        "en": "Orang",
+        "as": "ওৰাং"
+      },
+      {
+        "en": "Dehing Patkai",
+        "as": "ডিহিং পাটকাই"
+      },
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      },
+      {
+        "en": "Raimona",
+        "as": "ৰাইমনা"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Dehing Patkai is called the Amazon of the East for its rainforest.",
+      "as": "ডিহিং পাটকাইক বৰ্ষাৰণ্যৰ বাবে পূৱৰ আমাজন বোলা হয়।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Patkai_Range"
+  },
+  {
+    "id": "national-parks-sanctuaries-125",
+    "q": {
+      "en": "Which national park of Assam is known for its tropical rainforest ecosystem?",
+      "as": "অসমৰ কোনখন ৰাষ্ট্ৰীয় উদ্যান তাৰ গ্ৰীষ্মমণ্ডলীয় বৰ্ষাৰণ্য পৰিৱেশ তন্ত্ৰৰ বাবে জনা যায়?"
+    },
+    "options": [
+      {
+        "en": "Orang",
+        "as": "ওৰাং"
+      },
+      {
+        "en": "Pobitora",
+        "as": "পবিতৰা"
+      },
+      {
+        "en": "Dehing Patkai",
+        "as": "ডিহিং পাটকাই"
+      },
+      {
+        "en": "Manas",
+        "as": "মানস"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Dehing Patkai is a rainforest ecosystem, unique in Assam.",
+      "as": "ডিহিং পাটকাই এটা বৰ্ষাৰণ্য পৰিৱেশ তন্ত্ৰ, যি অসমত অনন্য।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Patkai_Range"
+  },
+  {
+    "id": "national-parks-sanctuaries-126",
+    "q": {
+      "en": "Which national park of Assam is known for the pygmy hog, the world's smallest wild pig?",
+      "as": "অসমৰ কোনখন ৰাষ্ট্ৰীয় উদ্যান পিগমী গাহৰি, বিশ্বৰ সৰ্ববৃহৎ ক্ষুদ্ৰ বনৰীয়া গাহৰিৰ বাবে জনা যায়?"
+    },
+    "options": [
+      {
+        "en": "Kaziranga",
+        "as": "কাজিৰঙা"
+      },
+      {
+        "en": "Orang",
+        "as": "ওৰাং"
+      },
+      {
+        "en": "Dehing Patkai",
+        "as": "ডিহিং পাটকাই"
+      },
+      {
+        "en": "Manas",
+        "as": "মানস"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Manas is the main stronghold of the critically endangered pygmy hog.",
+      "as": "মানস অতি সংকটপন্ন পিগমী গাহৰিৰ প্ৰধান আশ্ৰয়স্থল।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-127",
+    "q": {
+      "en": "Which national park of Assam is located in the Bodoland Territorial Region?",
+      "as": "অসমৰ কোনখন ৰাষ্ট্ৰীয় উদ্যান বড়োলেণ্ড প্ৰাদেশিক অঞ্চলত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Orang",
+        "as": "ওৰাং"
+      },
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      },
+      {
+        "en": "Dehing Patkai",
+        "as": "ডিহিং পাটকাই"
+      },
+      {
+        "en": "Manas",
+        "as": "মানস"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Manas and Raimona are located in the Bodoland Territorial Region.",
+      "as": "মানস আৰু ৰাইমনা বড়োলেণ্ড প্ৰাদেশিক অঞ্চলত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-128",
+    "q": {
+      "en": "Which national park of Assam is located in the Eastern Himalayan foothills?",
+      "as": "অসমৰ কোনখন ৰাষ্ট্ৰীয় উদ্যান পূব হিমালয়ৰ পাদদেশত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      },
+      {
+        "en": "Orang",
+        "as": "ওৰাং"
+      },
+      {
+        "en": "Pobitora",
+        "as": "পবিতৰা"
+      },
+      {
+        "en": "Deepor Beel",
+        "as": "দীপৰ বিল"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Nameri lies in the Eastern Himalayan foothills of Assam.",
+      "as": "নামেৰী অসমৰ পূব হিমালয়ৰ পাদদেশত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Nameri_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-129",
+    "q": {
+      "en": "Which national park of Assam is located near the town of Tezpur?",
+      "as": "অসমৰ কোনখন ৰাষ্ট্ৰীয় উদ্যান তেজপুৰ চহৰৰ ওচৰত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Manas",
+        "as": "মানস"
+      },
+      {
+        "en": "Orang",
+        "as": "ওৰাং"
+      },
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      },
+      {
+        "en": "Dibru-Saikhowa",
+        "as": "ডিব্ৰু-চৈখোৱা"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Nameri National Park is located near Tezpur in Sonitpur district.",
+      "as": "নামেৰী ৰাষ্ট্ৰীয় উদ্যান শোণিতপুৰ জিলাৰ তেজপুৰৰ ওচৰত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Nameri_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-130",
+    "q": {
+      "en": "Which national park of Assam is named after a local river in Kokrajhar?",
+      "as": "অসমৰ কোনখন ৰাষ্ট্ৰীয় উদ্যান কোকৰাঝাৰৰ এটা স্থানীয় নদীৰ নামেৰে নামাকৰণ কৰা?"
+    },
+    "options": [
+      {
+        "en": "Raimona",
+        "as": "ৰাইমনা"
+      },
+      {
+        "en": "Orang",
+        "as": "ওৰাং"
+      },
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      },
+      {
+        "en": "Dehing Patkai",
+        "as": "ডিহিং পাটকাই"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Raimona National Park in Kokrajhar is associated with the local Raimona area.",
+      "as": "কোকৰাঝাৰৰ ৰাইমনা ৰাষ্ট্ৰীয় উদ্যান স্থানীয় ৰাইমনা অঞ্চলৰ সৈতে জড়িত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Raimona_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-131",
+    "q": {
+      "en": "Which national park of Assam is situated on the north bank of the Brahmaputra?",
+      "as": "অসমৰ কোনখন ৰাষ্ট্ৰীয় উদ্যান ব্ৰহ্মপুত্ৰৰ উত্তৰ পাৰত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Kaziranga",
+        "as": "কাজিৰঙা"
+      },
+      {
+        "en": "Dibru-Saikhowa",
+        "as": "ডিব্ৰু-চৈখোৱা"
+      },
+      {
+        "en": "Orang",
+        "as": "ওৰাং"
+      },
+      {
+        "en": "Manas",
+        "as": "মানস"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Manas National Park lies on the north bank of the Brahmaputra.",
+      "as": "মানস ৰাষ্ট্ৰীয় উদ্যান ব্ৰহ্মপুত্ৰৰ উত্তৰ পাৰত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-132",
+    "q": {
+      "en": "Which national park of Assam is the largest by area?",
+      "as": "কালিৰ ফালৰ পৰা অসমৰ সৰ্ববৃহৎ ৰাষ্ট্ৰীয় উদ্যান কোনখন?"
+    },
+    "options": [
+      {
+        "en": "Kaziranga",
+        "as": "কাজিৰঙা"
+      },
+      {
+        "en": "Manas",
+        "as": "মানস"
+      },
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      },
+      {
+        "en": "Orang",
+        "as": "ওৰাং"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Kaziranga, at about 1090 square kilometres, is the largest national park of Assam.",
+      "as": "কাজিৰঙা, প্ৰায় ১০৯০ বৰ্গ কিলোমিটাৰ, অসমৰ সৰ্ববৃহৎ ৰাষ্ট্ৰীয় উদ্যান।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-133",
+    "q": {
+      "en": "Which National Park of Assam was created in 2021 in Kokrajhar district?",
+      "as": "কোকৰাঝাৰ জিলাত ২০২১ চনত কোন ৰাষ্ট্ৰীয় উদ্যান সৃষ্টি কৰা হৈছিল?"
+    },
+    "options": [
+      {
+        "en": "Dehing Patkai",
+        "as": "ডিহিং পাটকাই"
+      },
+      {
+        "en": "Orang",
+        "as": "ওৰাং"
+      },
+      {
+        "en": "Raimona",
+        "as": "ৰাইমনা"
+      },
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Raimona National Park was created in Kokrajhar in 2021.",
+      "as": "২০২১ চনত কোকৰাঝাৰত ৰাইমনা ৰাষ্ট্ৰীয় উদ্যান সৃষ্টি কৰা হৈছিল।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Raimona_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-134",
+    "q": {
+      "en": "Which national park of Assam was declared in 2021 along with Dehing Patkai?",
+      "as": "ডিহিং পাটকাইৰ লগতে ২০২১ চনত অসমৰ কোনখন ৰাষ্ট্ৰীয় উদ্যান ঘোষণা কৰা হৈছিল?"
+    },
+    "options": [
+      {
+        "en": "Orang",
+        "as": "ওৰাং"
+      },
+      {
+        "en": "Manas",
+        "as": "মানস"
+      },
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      },
+      {
+        "en": "Raimona",
+        "as": "ৰাইমনা"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Raimona and Dehing Patkai were both declared national parks in 2021.",
+      "as": "ৰাইমনা আৰু ডিহিং পাটকাই দুয়োখন ২০২১ চনত ৰাষ্ট্ৰীয় উদ্যান হিচাপে ঘোষণা কৰা হৈছিল।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Raimona_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-135",
+    "q": {
+      "en": "Which national park of Assam was the first to be declared in the Bodoland region?",
+      "as": "বড়োলেণ্ড অঞ্চলত প্ৰথমে কোনখন ৰাষ্ট্ৰীয় উদ্যান ঘোষণা কৰা হৈছিল?"
+    },
+    "options": [
+      {
+        "en": "Raimona",
+        "as": "ৰাইমনা"
+      },
+      {
+        "en": "Manas",
+        "as": "মানস"
+      },
+      {
+        "en": "Orang",
+        "as": "ওৰাং"
+      },
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Manas was declared a national park in 1990, the first in the Bodoland region.",
+      "as": "মানস ১৯৯০ চনত ৰাষ্ট্ৰীয় উদ্যান ঘোষিত হয়, যি বড়োলেণ্ড অঞ্চলৰ প্ৰথম।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-136",
+    "q": {
+      "en": "Which of the following is a biosphere reserve in Assam?",
+      "as": "তলৰ কোনটো অসমৰ জীৱমণ্ডল সংচিতি?"
+    },
+    "options": [
+      {
+        "en": "Manas",
+        "as": "মানস"
+      },
+      {
+        "en": "Pobitora",
+        "as": "পবিতৰা"
+      },
+      {
+        "en": "Panidihing",
+        "as": "পানীদিহিং"
+      },
+      {
+        "en": "Amchang",
+        "as": "আমচাং"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Manas is a biosphere reserve along with Dibru-Saikhowa.",
+      "as": "ডিব্ৰু-চৈখোৱাৰ লগতে মানস এটা জীৱমণ্ডল সংচিতি।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-137",
+    "q": {
+      "en": "Which of the following is a tiger reserve of Assam?",
+      "as": "তলৰ কোনটো অসমৰ বাঘ সংৰক্ষিত অঞ্চল?"
+    },
+    "options": [
+      {
+        "en": "Deepor Beel",
+        "as": "দীপৰ বিল"
+      },
+      {
+        "en": "Kaziranga",
+        "as": "কাজিৰঙা"
+      },
+      {
+        "en": "Pobitora",
+        "as": "পবিতৰা"
+      },
+      {
+        "en": "Panidihing",
+        "as": "পানীদিহিং"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Kaziranga is one of Assam's four tiger reserves.",
+      "as": "কাজিৰঙা অসমৰ চাৰিটা বাঘ সংৰক্ষিত অঞ্চলৰ এটা।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-138",
+    "q": {
+      "en": "Which protected area of Assam is famous for the one-horned rhino and is called Mini Kaziranga?",
+      "as": "অসমৰ কোনটো সংৰক্ষিত অঞ্চল এশিঙীয়া গঁড়ৰ বাবে বিখ্যাত আৰু ইয়াক মিনি কাজিৰঙা বোলা হয়?"
+    },
+    "options": [
+      {
+        "en": "Pobitora",
+        "as": "পবিতৰা"
+      },
+      {
+        "en": "Orang",
+        "as": "ওৰাং"
+      },
+      {
+        "en": "Manas",
+        "as": "মানস"
+      },
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Orang National Park is known as Mini Kaziranga.",
+      "as": "ওৰাং ৰাষ্ট্ৰীয় উদ্যানক মিনি কাজিৰঙা বোলা হয়।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Orang_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-139",
+    "q": {
+      "en": "Which protected area of Assam is famous for white-winged wood ducks?",
+      "as": "অসমৰ কোনটো সংৰক্ষিত অঞ্চল বগা-পাখি বনৰীয়া হাঁহৰ বাবে বিখ্যাত?"
+    },
+    "options": [
+      {
+        "en": "Pobitora",
+        "as": "পবিতৰা"
+      },
+      {
+        "en": "Chakrashila",
+        "as": "চক্ৰশীলা"
+      },
+      {
+        "en": "Dibru-Saikhowa",
+        "as": "ডিব্ৰু-চৈখোৱা"
+      },
+      {
+        "en": "Deepor Beel",
+        "as": "দীপৰ বিল"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Dibru-Saikhowa is an important habitat of the white-winged wood duck.",
+      "as": "ডিব্ৰু-চৈখোৱা বগা-পাখি বনৰীয়া হাঁহৰ এটা গুৰুত্বপূৰ্ণ বাসস্থান।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Dibru-Saikhowa_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-140",
+    "q": {
+      "en": "Which river is the natural habitat of the Ganges River Dolphin in Assam?",
+      "as": "অসমত গংগা নদী ডলফিনৰ প্ৰাকৃতিক বাসস্থান কোন নদী?"
+    },
+    "options": [
+      {
+        "en": "Dhansiri",
+        "as": "ধনশিৰি"
+      },
+      {
+        "en": "Brahmaputra",
+        "as": "ব্ৰহ্মপুত্ৰ"
+      },
+      {
+        "en": "Subansiri",
+        "as": "সুবনশিৰি"
+      },
+      {
+        "en": "Barak",
+        "as": "বৰাক"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The Brahmaputra is a major habitat of the Ganges River Dolphin.",
+      "as": "ব্ৰহ্মপুত্ৰ গংগা নদী ডলফিনৰ প্ৰধান বাসস্থান।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Brahmaputra_River"
+  },
+  {
+    "id": "national-parks-sanctuaries-141",
+    "q": {
+      "en": "Which sanctuary is associated with the pygmy hog in Assam?",
+      "as": "অসমত পিগমি হগৰ সৈতে কোন অভয়াৰণ্য জড়িত?"
+    },
+    "options": [
+      {
+        "en": "Manas National Park",
+        "as": "মানাহ ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Orang National Park",
+        "as": "ওৰাং ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Nameri National Park",
+        "as": "নামেৰী ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Raimona National Park",
+        "as": "ৰাইমনা ৰাষ্ট্ৰীয় উদ্যান"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Manas is the main habitat of the pygmy hog in Assam. The correct answer is Manas National Park.",
+      "as": "মানাহ অসমত পিগমি হগৰ প্ৰধান বাসস্থান। শুদ্ধ উত্তৰ মানাহ ৰাষ্ট্ৰীয় উদ্যান।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-142",
+    "q": {
+      "en": "Which two National Parks of Assam are UNESCO World Heritage Sites?",
+      "as": "অসমৰ কোন দুটা ৰাষ্ট্ৰীয় উদ্যান ইউনেস্কো বিশ্ব ঐতিহ্য স্থান?"
+    },
+    "options": [
+      {
+        "en": "Nameri and Orang",
+        "as": "নামেৰী আৰু ওৰাং"
+      },
+      {
+        "en": "Dibru-Saikhowa and Raimona",
+        "as": "ডিব্ৰু-শইকোৱা আৰু ৰাইমনা"
+      },
+      {
+        "en": "Orang and Pobitora",
+        "as": "ওৰাং আৰু পবিতৰা"
+      },
+      {
+        "en": "Kaziranga and Manas",
+        "as": "কাজিৰঙা আৰু মানাহ"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Kaziranga and Manas are both UNESCO World Heritage Sites.",
+      "as": "কাজিৰঙা আৰু মানাহ দুয়োটা ইউনেস্কো বিশ্ব ঐতিহ্য স্থান।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-143",
+    "leaf": "assam-geography",
+    "q": {
+      "en": "Assam's main tiger reserve is which of the following?",
+      "as": "অসমৰ প্ৰধান বাঘ সংৰক্ষণ?"
+    },
+    "options": [
+      {
+        "en": "Pobitora",
+        "as": "পবিতৰা"
+      },
+      {
+        "en": "Deepor Beel",
+        "as": "দীপৰ বিল"
+      },
+      {
+        "en": "Son Beel",
+        "as": "সোণ বিল"
+      },
+      {
+        "en": "Manas",
+        "as": "মনাহ"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Manas is a designated tiger reserve, which is why it has core and buffer zones. Pobitora is a rhino sanctuary, and Deepor Beel and Son Beel are wetlands.",
+      "as": "মনাহ নিৰ্ধাৰিত বাঘ সংৰক্ষণ, সেয়ে ইয়াৰ মূল আৰু বাফাৰ অঞ্চল আছে। পবিতৰা গঁড় অভয়াৰণ্য, আৰু দীপৰ বিল তথা সোণ বিল জলাশয়।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-144",
+    "leaf": "assam-geography",
+    "q": {
+      "en": "Assam's Orang National Park is also known as which of the following?",
+      "as": "অসমৰ ওৰাং ৰাষ্ট্ৰীয় উদ্যানক এই নামেৰেও জনা যায়?"
+    },
+    "options": [
+      {
+        "en": "hill park",
+        "as": "পাহাৰ উদ্যান"
+      },
+      {
+        "en": "mini Kaziranga",
+        "as": "ক্ষুদ্ৰ কাজিৰঙা"
+      },
+      {
+        "en": "eastern Manas",
+        "as": "পূব মনাহ"
+      },
+      {
+        "en": "river park",
+        "as": "নদী উদ্যান"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Orang is called mini Kaziranga for its rhino, which is why the nickname is used. The other names do not exist.",
+      "as": "ওৰাঙক গঁড়ৰ বাবে ক্ষুদ্ৰ কাজিৰঙা বোলা হয়, সেয়ে ডাকনামটো ব্যৱহৃত। বাকী নাম নাই।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-145",
+    "leaf": "assam-geography",
+    "q": {
+      "en": "Assam's tiger population estimate is highest in what?",
+      "as": "অসমৰ বাঘৰ সংখ্যাৰ অনুমান আটাইতকৈ বেছি?"
+    },
+    "options": [
+      {
+        "en": "Majuli",
+        "as": "মাজুলীত"
+      },
+      {
+        "en": "Kaziranga and Manas",
+        "as": "কাজিৰঙা আৰু মনাহত"
+      },
+      {
+        "en": "Pobitora only",
+        "as": "কেৱল পবিতৰাত"
+      },
+      {
+        "en": "Deepor Beel",
+        "as": "দীপৰ বিলত"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Those large habitats hold most tigers, which is why they are reserves. The smaller sites hold few. The correct answer is Kaziranga and Manas.",
+      "as": "সেই বৃহৎ বাসস্থানত বেছি বাঘ, সেয়ে সেয়া সংৰক্ষণ। সৰু স্থানত কম। শুদ্ধ উত্তৰ কাজিৰঙা আৰু মনাহত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-146",
+    "q": {
+      "en": "Dehing Patkai in Assam is located at which place?",
+      "as": "অসমত দিহিং পাটকাই কোন ঠাইত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Sivasagar",
+        "as": "শিৱসাগৰ"
+      },
+      {
+        "en": "Guwahati",
+        "as": "গুৱাহাটী"
+      },
+      {
+        "en": "Assam",
+        "as": "অসম"
+      },
+      {
+        "en": "Dibrugarh",
+        "as": "ডিব্ৰুগড়"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Dehing Patkai is located at Dibrugarh.",
+      "as": "দিহিং পাটকাই ডিব্ৰুগড় ত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Dibrugarh"
+  },
+  {
+    "id": "national-parks-sanctuaries-147",
+    "q": {
+      "en": "Which is the oldest national park of Assam?",
+      "as": "অসমৰ আটাইতকৈ পুৰণি ৰাষ্ট্ৰীয় উদ্যান কোনখন?"
+    },
+    "options": [
+      {
+        "en": "Manas",
+        "as": "মানস"
+      },
+      {
+        "en": "Kaziranga",
+        "as": "কাজিৰঙা"
+      },
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      },
+      {
+        "en": "Orang",
+        "as": "ওৰাং"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Kaziranga, declared a national park in 1974, is the oldest in Assam.",
+      "as": "১৯৭৪ চনত ৰাষ্ট্ৰীয় উদ্যান ঘোষিত কাজিৰঙা অসমৰ আটাইতকৈ পুৰণি।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-148",
+    "q": {
+      "en": "Which of the following is a Ramsar site in Assam?",
+      "as": "তলৰ কোনটো অসমৰ ৰামচাৰ স্থান?"
+    },
+    "options": [
+      {
+        "en": "Pobitora",
+        "as": "পবিতৰা"
+      },
+      {
+        "en": "Chakrashila",
+        "as": "চক্ৰশীলা"
+      },
+      {
+        "en": "Panidihing",
+        "as": "পানীদিহিং"
+      },
+      {
+        "en": "Deepor Beel",
+        "as": "দীপৰ বিল"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Deepor Beel is Assam's well-known Ramsar wetland site.",
+      "as": "দীপৰ বিল অসমৰ সুপৰিচিত ৰামচাৰ জলাশয় স্থান।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Deepor_Beel"
+  },
+  {
+    "id": "national-parks-sanctuaries-149",
+    "q": {
+      "en": "Which was the first biosphere reserve of Assam?",
+      "as": "অসমৰ প্ৰথম জীৱমণ্ডল সংৰক্ষিত অঞ্চল কোনটো আছিল?"
+    },
+    "options": [
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      },
+      {
+        "en": "Kaziranga",
+        "as": "কাজিৰঙা"
+      },
+      {
+        "en": "Manas",
+        "as": "মানাহ"
+      },
+      {
+        "en": "Dibru-Saikhowa",
+        "as": "ডিব্ৰু-শইকোৱা"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Manas was declared a biosphere reserve in 1989.",
+      "as": "মানাহক ১৯৮৯ চনত জীৱমণ্ডল সংৰক্ষিত অঞ্চল ঘোষণা কৰা হৈছিল।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-150",
+    "q": {
+      "en": "Which was the first National Park of Assam?",
+      "as": "অসমৰ প্ৰথম ৰাষ্ট্ৰীয় উদ্যান কোনটো?"
+    },
+    "options": [
+      {
+        "en": "Kaziranga",
+        "as": "কাজিৰঙা"
+      },
+      {
+        "en": "Orang",
+        "as": "ওৰাং"
+      },
+      {
+        "en": "Nameri",
+        "as": "নামেৰী"
+      },
+      {
+        "en": "Manas",
+        "as": "মানাহ"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Kaziranga was declared a National Park in 1974.",
+      "as": "কাজিৰঙাক ১৯৭৪ চনত ৰাষ্ট্ৰীয় উদ্যান ঘোষণা কৰা হৈছিল।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
+  },
+  {
+    "q": {
+      "en": "Read the passage: Kaziranga National Park lies in Assam and is famous for the one-horned rhinoceros. The park is a UNESCO World Heritage Site. It also shelters elephants, tigers and many species of birds. Question: Kaziranga is located in what?",
+      "as": "অনুচ্ছেদ পঢ়া: Kaziranga National Park lies in Assam and is famous for the one-horned rhinoceros. The park is a UNESCO World Heritage Site. It also shelters elephants, tigers and many species of birds. প্ৰশ্ন: Kaziranga is located in?"
+    },
+    "options": [
+      {
+        "en": "Bihar",
+        "as": "Bihar"
+      },
+      {
+        "en": "Kerala",
+        "as": "Kerala"
+      },
+      {
+        "en": "Assam",
+        "as": "Assam"
+      },
+      {
+        "en": "Punjab",
+        "as": "Punjab"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The passage says \"Kaziranga National Park lies in Assam and is famous for the one-horned rhinoceros.\", which is what the question asks for; the other options are not supported by the text. The correct answer is \"Assam\".",
+      "as": "অনুচ্ছেদত কোৱা হৈছে — \"Kaziranga National Park lies in Assam and is famous for the one-horned rhinoceros.\" — যিটো প্ৰশ্নই সোধা কথাটোৰ উত্তৰ; বাকী বিকল্পবোৰ অনুচ্ছেদত নাই। শুদ্ধ উত্তৰ \"Assam\"।"
+    },
+    "id": "national-parks-sanctuaries-151",
+    "source": "https://en.wikipedia.org/wiki/Assam"
+  },
+  {
+    "q": {
+      "en": "Read the passage: Kaziranga National Park lies in Assam and is famous for the one-horned rhinoceros. The park is a UNESCO World Heritage Site. It also shelters elephants, tigers and many species of birds. Question: The passage is mainly concerned with what?",
+      "as": "Read the passage: Kaziranga National Park lies in Assam and is famous for the one-horned rhinoceros. The park is a UNESCO World Heritage Site. It also shelters elephants, tigers and many species of birds. প্ৰশ্ন: The passage is mainly concerned with?"
+    },
+    "options": [
+      {
+        "en": "Kaziranga National Park",
+        "as": "Kaziranga National Park"
+      },
+      {
+        "en": "Internet and Learning",
+        "as": "Internet and Learning"
+      },
+      {
+        "en": "Trees and Environment",
+        "as": "Trees and Environment"
+      },
+      {
+        "en": "Good Hygiene",
+        "as": "Good Hygiene"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The passage supports: Kaziranga National Park. The correct answer is \"Kaziranga National Park\".",
+      "as": "অনুচ্ছেদে সমৰ্থন কৰে: Kaziranga National Park। শুদ্ধ উত্তৰ \"Kaziranga National Park\"।"
+    },
+    "id": "national-parks-sanctuaries-152",
+    "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
+  },
+  {
+    "q": {
+      "en": "Read the passage: Kaziranga National Park lies in Assam and is famous for the one-horned rhinoceros. The park is a UNESCO World Heritage Site. It also shelters elephants, tigers and many species of birds. Question: Which title best fits the passage?",
+      "as": "Read the passage: Kaziranga National Park lies in Assam and is famous for the one-horned rhinoceros. The park is a UNESCO World Heritage Site. It also shelters elephants, tigers and many species of birds. প্ৰশ্ন: Which title best fits the passage?"
+    },
+    "options": [
+      {
+        "en": "Bihu Festival",
+        "as": "Bihu Festival"
+      },
+      {
+        "en": "Solar Energy",
+        "as": "Solar Energy"
+      },
+      {
+        "en": "Water Conservation",
+        "as": "Water Conservation"
+      },
+      {
+        "en": "Kaziranga National Park",
+        "as": "Kaziranga National Park"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The passage supports: Kaziranga National Park. The correct answer is \"Kaziranga National Park\".",
+      "as": "অনুচ্ছেদে সমৰ্থন কৰে: Kaziranga National Park। শুদ্ধ উত্তৰ \"Kaziranga National Park\"।"
+    },
+    "id": "national-parks-sanctuaries-153",
+    "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-154",
+    "leaf": "assam-geography",
+    "q": {
+      "en": "Assam's elephant population is significant because the state?",
+      "as": "অসমৰ হাতীৰ সংখ্যা গুৰুত্বপূৰ্ণ কাৰণ ৰাজ্যই?"
+    },
+    "options": [
+      {
+        "en": "holds one of the largest elephant populations in India",
+        "as": "ভাৰতৰ আটাইতকৈ বেছি হাতীৰ সংখ্যাৰ এটা ৰাখে"
+      },
+      {
+        "en": "has no elephants",
+        "as": "কোনো হাতী নাই"
+      },
+      {
+        "en": "exports elephants",
+        "as": "হাতী ৰপ্তানি কৰে"
+      },
+      {
+        "en": "keeps elephants only in zoos",
+        "as": "কেৱল চিৰিয়াখানাত হাতী ৰাখে"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Wild herds are large, which is why corridors and conflict both matter. No elephants, export and zoo only are wrong. The correct answer is holds one of the largest elephant populations in India.",
+      "as": "বনৰীয়া জাক ডাঙৰ, সেয়ে কৰিড'ৰ আৰু সংঘাত দুয়ো গুৰুত্বপূৰ্ণ। হাতীহীনতা, ৰপ্তানি আৰু কেৱল চিৰিয়াখানা ভুল। শুদ্ধ উত্তৰ ভাৰতৰ আটাইতকৈ বেছি হাতীৰ সংখ্যাৰ এটা ৰাখে।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Assam"
+  },
+  {
+    "id": "national-parks-sanctuaries-155",
+    "leaf": "assam-geography",
+    "q": {
+      "en": "Assam's main environmental issue in its protected areas is which of the following?",
+      "as": "অসমৰ সুৰক্ষিত অঞ্চলত প্ৰধান পৰিৱেশ সমস্যা?"
+    },
+    "options": [
+      {
+        "en": "volcanic eruptions",
+        "as": "আগ্নেয়গিৰিৰ উদ্গিৰণ"
+      },
+      {
+        "en": "coral bleaching",
+        "as": "প্ৰবাল বিৰঙা হোৱা"
+      },
+      {
+        "en": "human wildlife conflict and encroachment",
+        "as": "মানুহ-বন্যপ্ৰাণী সংঘাত আৰু অধিগ্ৰহণ"
+      },
+      {
+        "en": "excess snowfall",
+        "as": "অতিরিক্ত তুষাৰপাত"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Conflict and encroachment threaten parks, which is why relocation and corridors are debated. Snowfall, volcanoes and coral bleaching do not apply. The correct answer is human wildlife conflict and encroachment.",
+      "as": "সংঘাত আৰু অধিগ্ৰহণে উদ্যানক ভাবি সকীয়ায়, সেয়ে স্থানান্তৰ আৰু কৰিড'ৰ আলোচিত। তুষাৰপাত, আগ্নেয়গিৰি আৰু প্ৰবাল বিৰঙা প্ৰযোজ্য নহয়। শুদ্ধ উত্তৰ মানুহ-বন্যপ্ৰাণী সংঘাত আৰু অধিগ্ৰহণ।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Assam"
+  },
+  {
+    "id": "national-parks-sanctuaries-156",
+    "leaf": "assam-geography",
+    "q": {
+      "en": "Assam's main human wildlife conflict issue involves?",
+      "as": "অসমৰ প্ৰধান মানুহ-বন্যপ্ৰাণী সংঘাতৰ বিষয় জড়িত?"
+    },
+    "options": [
+      {
+        "en": "coral reefs",
+        "as": "প্ৰবাল প্ৰাচীৰ"
+      },
+      {
+        "en": "polar bears",
+        "as": "ধ্ৰুৱীয় ভালুক"
+      },
+      {
+        "en": "kangaroos",
+        "as": "কেংগাৰু"
+      },
+      {
+        "en": "elephants raiding crops and tigers near settlements",
+        "as": "হাতীয়ে শস্য নষ্ট কৰা আৰু বসতিৰ ওচৰত বাঘ"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Crop raiding and predation cause conflict, which is why corridors and compensation exist. Coral, polar bears and kangaroos do not occur. The correct answer is elephants raiding crops and tigers near settlements.",
+      "as": "শস্য নষ্ট আৰু চিকাৰে সংঘাত ঘটায়, সেয়ে কৰিড'ৰ আৰু ক্ষতিপূৰণ আছে। প্ৰবাল, ধ্ৰুৱীয় ভালুক আৰু কেংগাৰু নাই। শুদ্ধ উত্তৰ হাতীয়ে শস্য নষ্ট কৰা আৰু বসতিৰ ওচৰত বাঘ।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Assam"
+  },
+  {
+    "id": "national-parks-sanctuaries-157",
+    "leaf": "assam-geography",
+    "q": {
+      "en": "Assam's main reason for the rhino's earlier decline was which of the following?",
+      "as": "গঁড়ৰ আগৰ অৱনতিৰ অসমৰ প্ৰধান কাৰণ?"
+    },
+    "options": [
+      {
+        "en": "excessive snowfall",
+        "as": "অতিরিক্ত তুষাৰপাত"
+      },
+      {
+        "en": "volcanic eruptions",
+        "as": "আগ্নেয়গিৰিৰ উদ্গিৰণ"
+      },
+      {
+        "en": "coral bleaching",
+        "as": "প্ৰবাল বিৰঙা হোৱা"
+      },
+      {
+        "en": "poaching for horn and habitat loss",
+        "as": "শিংৰ বাবে চোৰাং চিকাৰ আৰু বাসস্থান হ্ৰাস"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Poaching and lost habitat reduced numbers, which is why protection was strengthened. Snow, volcanoes and coral bleaching are wrong. The correct answer is poaching for horn and habitat loss.",
+      "as": "চোৰাং চিকাৰ আৰু বাসস্থান হ্ৰাসে সংখ্যা কমাইছিল, সেয়ে সুৰক্ষা সবল কৰা হৈছিল। তুষাৰ, আগ্নেয়গিৰি আৰু প্ৰবাল বিৰঙা ভুল। শুদ্ধ উত্তৰ শিংৰ বাবে চোৰাং চিকাৰ আৰু বাসস্থান হ্ৰাস।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Assam"
+  },
+  {
+    "id": "national-parks-sanctuaries-158",
+    "leaf": "assam-geography",
+    "q": {
+      "en": "Assam's main wildlife disease concern in rhino areas is which of the following?",
+      "as": "গঁড় অঞ্চলত অসমৰ প্ৰধান বন্যপ্ৰাণী ৰোগৰ চিন্তা?"
+    },
+    "options": [
+      {
+        "en": "anthrax and other infections during floods",
+        "as": "বানৰ সময়ত এন্থ্ৰাক্স আৰু আন সংক্ৰমণ"
+      },
+      {
+        "en": "snow blindness",
+        "as": "তুষাৰ অন্ধতা"
+      },
+      {
+        "en": "altitude sickness",
+        "as": "উচ্চতাৰ ৰোগ"
+      },
+      {
+        "en": "dehydration in deserts",
+        "as": "মৰুভূমিত নিৰ্জলতা"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Floods concentrate animals and spread disease, which is why vaccination is used. Snow, altitude and desert conditions do not fit. The correct answer is anthrax and other infections during floods.",
+      "as": "বানে জন্তু ঘন কৰি ৰোগ বিয়পায়, সেয়ে টীকাকৰণ ব্যৱহৃত। তুষাৰ, উচ্চতা আৰু মৰুভূমি অৱস্থা নিমিলে। শুদ্ধ উত্তৰ বানৰ সময়ত এন্থ্ৰাক্স আৰু আন সংক্ৰমণ।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Assam"
+  },
+  {
+    "id": "national-parks-sanctuaries-159",
+    "leaf": "assam-geography",
+    "q": {
+      "en": "Assam's Pobitora Wildlife Sanctuary is notable for having?",
+      "as": "অসমৰ পবিতৰা বন্যপ্ৰাণী অভয়াৰণ্য কাৰ বাবে উল্লেখযোগ্য?"
+    },
+    "options": [
+      {
+        "en": "no wildlife at all",
+        "as": "কোনো বন্যপ্ৰাণী নাই"
+      },
+      {
+        "en": "only marine species",
+        "as": "কেৱল সামুদ্ৰিক প্ৰজাতি"
+      },
+      {
+        "en": "a coral reef",
+        "as": "এটা প্ৰবাল প্ৰাচীৰ"
+      },
+      {
+        "en": "the highest density of rhinoceros in the world",
+        "as": "পৃথিবীত গঁড়ৰ আটাইতকৈ উচ্চ ঘনত্ব"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Its small area and rhino numbers give the highest density, which is why it is cited. No wildlife, marine only and coral are wrong. The correct answer is the highest density of rhinoceros in the world.",
+      "as": "ইয়াৰ সৰু কালি আৰু গঁড়ৰ সংখ্যাই আটাইতকৈ উচ্চ ঘনত্ব দিয়ে, সেয়ে ইয়াক উদ্ধৃত কৰা হয়। বন্যপ্ৰাণীহীনতা, কেৱল সামুদ্ৰিক আৰু প্ৰবাল ভুল। শুদ্ধ উত্তৰ পৃথিবীত গঁড়ৰ আটাইতকৈ উচ্চ ঘনত্ব।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Pobitora_Wildlife_Sanctuary"
+  },
+  {
+    "id": "national-parks-sanctuaries-160",
+    "q": {
+      "en": "Is Amchang Wildlife Sanctuary a wildlife sanctuary of Assam?",
+      "as": "আমচাং অভয়াৰণ্য অসমৰ অভয়াৰণ্য হয়নে?"
+    },
+    "options": [
+      {
+        "en": "No, it is a reserve forest",
+        "as": "নহয়, ই এটা সংৰক্ষিত বন"
+      },
+      {
+        "en": "No, it is a biosphere reserve",
+        "as": "নহয়, ই এটা জীৱমণ্ডল সংৰক্ষিত অঞ্চল"
+      },
+      {
+        "en": "No, it is a national park",
+        "as": "নহয়, ই এটা ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Yes, it is a wildlife sanctuary",
+        "as": "হয়, ই এটা অভয়াৰণ্য"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Yes, Amchang Wildlife Sanctuary is a wildlife sanctuary of Assam. The correct answer is Yes, it is a wildlife sanctuary.",
+      "as": "হয়, আমচাং অভয়াৰণ্য অসমৰ এটা অভয়াৰণ্য। শুদ্ধ উত্তৰ হয়, ই এটা অভয়াৰণ্য।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Assam"
+  },
+  {
+    "id": "national-parks-sanctuaries-161",
+    "q": {
+      "en": "Is Bherjan-Borajan-Padumoni Wildlife Sanctuary a wildlife sanctuary of Assam?",
+      "as": "ভেৰজন-বৰজন-পদুমণি অভয়াৰণ্য অসমৰ অভয়াৰণ্য হয়নে?"
+    },
+    "options": [
+      {
+        "en": "No, it is a biosphere reserve",
+        "as": "নহয়, ই এটা জীৱমণ্ডল সংৰক্ষিত অঞ্চল"
+      },
+      {
+        "en": "No, it is a reserve forest",
+        "as": "নহয়, ই এটা সংৰক্ষিত বন"
+      },
+      {
+        "en": "Yes, it is a wildlife sanctuary",
+        "as": "হয়, ই এটা অভয়াৰণ্য"
+      },
+      {
+        "en": "No, it is a national park",
+        "as": "নহয়, ই এটা ৰাষ্ট্ৰীয় উদ্যান"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Yes, Bherjan-Borajan-Padumoni Wildlife Sanctuary is a wildlife sanctuary of Assam. The correct answer is Yes, it is a wildlife sanctuary.",
+      "as": "হয়, ভেৰজন-বৰজন-পদুমণি অভয়াৰণ্য অসমৰ এটা অভয়াৰণ্য। শুদ্ধ উত্তৰ হয়, ই এটা অভয়াৰণ্য।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Bherjan-Borajan-Padumoni_Wildlife_Sanctuary"
+  },
+  {
+    "id": "national-parks-sanctuaries-162",
+    "q": {
+      "en": "Is Borail Wildlife Sanctuary a wildlife sanctuary of Assam?",
+      "as": "বৰাইল অভয়াৰণ্য অসমৰ অভয়াৰণ্য হয়নে?"
+    },
+    "options": [
+      {
+        "en": "No, it is a biosphere reserve",
+        "as": "নহয়, ই এটা জীৱমণ্ডল সংৰক্ষিত অঞ্চল"
+      },
+      {
+        "en": "No, it is a reserve forest",
+        "as": "নহয়, ই এটা সংৰক্ষিত বন"
+      },
+      {
+        "en": "Yes, it is a wildlife sanctuary",
+        "as": "হয়, ই এটা অভয়াৰণ্য"
+      },
+      {
+        "en": "No, it is a national park",
+        "as": "নহয়, ই এটা ৰাষ্ট্ৰীয় উদ্যান"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Yes, Borail Wildlife Sanctuary is a wildlife sanctuary of Assam. The correct answer is Yes, it is a wildlife sanctuary.",
+      "as": "হয়, বৰাইল অভয়াৰণ্য অসমৰ এটা অভয়াৰণ্য। শুদ্ধ উত্তৰ হয়, ই এটা অভয়াৰণ্য।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Assam"
+  },
+  {
+    "id": "national-parks-sanctuaries-163",
+    "q": {
+      "en": "Is Bordoibam-Bilmukh Wildlife Sanctuary a wildlife sanctuary of Assam?",
+      "as": "বৰদৈবাম-বিলমুখ অভয়াৰণ্য অসমৰ অভয়াৰণ্য হয়নে?"
+    },
+    "options": [
+      {
+        "en": "No, it is a reserve forest",
+        "as": "নহয়, ই এটা সংৰক্ষিত বন"
+      },
+      {
+        "en": "No, it is a biosphere reserve",
+        "as": "নহয়, ই এটা জীৱমণ্ডল সংৰক্ষিত অঞ্চল"
+      },
+      {
+        "en": "No, it is a national park",
+        "as": "নহয়, ই এটা ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Yes, it is a wildlife sanctuary",
+        "as": "হয়, ই এটা অভয়াৰণ্য"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Yes, Bordoibam-Bilmukh Wildlife Sanctuary is a wildlife sanctuary of Assam. The correct answer is Yes, it is a wildlife sanctuary.",
+      "as": "হয়, বৰদৈবাম-বিলমুখ অভয়াৰণ্য অসমৰ এটা অভয়াৰণ্য। শুদ্ধ উত্তৰ হয়, ই এটা অভয়াৰণ্য।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Assam"
+  },
+  {
+    "id": "national-parks-sanctuaries-164",
+    "q": {
+      "en": "Is Burachapori Wildlife Sanctuary a wildlife sanctuary of Assam?",
+      "as": "বুঢ়াচাপৰি অভয়াৰণ্য অসমৰ অভয়াৰণ্য হয়নে?"
+    },
+    "options": [
+      {
+        "en": "No, it is a national park",
+        "as": "নহয়, ই এটা ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Yes, it is a wildlife sanctuary",
+        "as": "হয়, ই এটা অভয়াৰণ্য"
+      },
+      {
+        "en": "No, it is a reserve forest",
+        "as": "নহয়, ই এটা সংৰক্ষিত বন"
+      },
+      {
+        "en": "No, it is a biosphere reserve",
+        "as": "নহয়, ই এটা জীৱমণ্ডল সংৰক্ষিত অঞ্চল"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Yes, Burachapori Wildlife Sanctuary is a wildlife sanctuary of Assam. The correct answer is Yes, it is a wildlife sanctuary.",
+      "as": "হয়, বুঢ়াচাপৰি অভয়াৰণ্য অসমৰ এটা অভয়াৰণ্য। শুদ্ধ উত্তৰ হয়, ই এটা অভয়াৰণ্য।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Assam"
+  },
+  {
+    "id": "national-parks-sanctuaries-165",
+    "q": {
+      "en": "Is Chakrashila Wildlife Sanctuary a wildlife sanctuary of Assam?",
+      "as": "চক্ৰশিলা অভয়াৰণ্য অসমৰ অভয়াৰণ্য হয়নে?"
+    },
+    "options": [
+      {
+        "en": "No, it is a reserve forest",
+        "as": "নহয়, ই এটা সংৰক্ষিত বন"
+      },
+      {
+        "en": "Yes, it is a wildlife sanctuary",
+        "as": "হয়, ই এটা অভয়াৰণ্য"
+      },
+      {
+        "en": "No, it is a biosphere reserve",
+        "as": "নহয়, ই এটা জীৱমণ্ডল সংৰক্ষিত অঞ্চল"
+      },
+      {
+        "en": "No, it is a national park",
+        "as": "নহয়, ই এটা ৰাষ্ট্ৰীয় উদ্যান"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Yes, Chakrashila Wildlife Sanctuary is a wildlife sanctuary of Assam. The correct answer is Yes, it is a wildlife sanctuary.",
+      "as": "হয়, চক্ৰশিলা অভয়াৰণ্য অসমৰ এটা অভয়াৰণ্য। শুদ্ধ উত্তৰ হয়, ই এটা অভয়াৰণ্য।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Assam"
+  },
+  {
+    "id": "national-parks-sanctuaries-166",
+    "q": {
+      "en": "Is Deepor Beel Wildlife Sanctuary a wildlife sanctuary of Assam?",
+      "as": "দীপৰ বিল অভয়াৰণ্য অসমৰ অভয়াৰণ্য হয়নে?"
+    },
+    "options": [
+      {
+        "en": "No, it is a national park",
+        "as": "নহয়, ই এটা ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "No, it is a biosphere reserve",
+        "as": "নহয়, ই এটা জীৱমণ্ডল সংৰক্ষিত অঞ্চল"
+      },
+      {
+        "en": "No, it is a reserve forest",
+        "as": "নহয়, ই এটা সংৰক্ষিত বন"
+      },
+      {
+        "en": "Yes, it is a wildlife sanctuary",
+        "as": "হয়, ই এটা অভয়াৰণ্য"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Yes, Deepor Beel Wildlife Sanctuary is a wildlife sanctuary of Assam. The correct answer is Yes, it is a wildlife sanctuary.",
+      "as": "হয়, দীপৰ বিল অভয়াৰণ্য অসমৰ এটা অভয়াৰণ্য। শুদ্ধ উত্তৰ হয়, ই এটা অভয়াৰণ্য।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Deepor_Beel"
+  },
+  {
+    "id": "national-parks-sanctuaries-167",
+    "q": {
+      "en": "Is Dehing Patkai National Park a national park of Assam?",
+      "as": "দিহিং পাটকাই ৰাষ্ট্ৰীয় উদ্যান অসমৰ ৰাষ্ট্ৰীয় উদ্যান হয়নে?"
+    },
+    "options": [
+      {
+        "en": "No, it is a wildlife sanctuary",
+        "as": "নহয়, ই এটা অভয়াৰণ্য"
+      },
+      {
+        "en": "No, it is a biosphere reserve",
+        "as": "নহয়, ই এটা জীৱমণ্ডল সংৰক্ষিত অঞ্চল"
+      },
+      {
+        "en": "No, it is a reserve forest",
+        "as": "নহয়, ই এটা সংৰক্ষিত বন"
+      },
+      {
+        "en": "Yes, it is a national park",
+        "as": "হয়, ই এটা ৰাষ্ট্ৰীয় উদ্যান"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Yes, Dehing Patkai National Park is a national park of Assam. The correct answer is Yes, it is a national park.",
+      "as": "হয়, দিহিং পাটকাই ৰাষ্ট্ৰীয় উদ্যান অসমৰ এটা ৰাষ্ট্ৰীয় উদ্যান। শুদ্ধ উত্তৰ হয়, ই এটা ৰাষ্ট্ৰীয় উদ্যান।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Patkai_Range"
+  },
+  {
+    "id": "national-parks-sanctuaries-168",
+    "q": {
+      "en": "Is Dibru-Saikhowa National Park a national park of Assam?",
+      "as": "ডিব্ৰু-ছৈখোৱা ৰাষ্ট্ৰীয় উদ্যান অসমৰ ৰাষ্ট্ৰীয় উদ্যান হয়নে?"
+    },
+    "options": [
+      {
+        "en": "No, it is a biosphere reserve",
+        "as": "নহয়, ই এটা জীৱমণ্ডল সংৰক্ষিত অঞ্চল"
+      },
+      {
+        "en": "No, it is a reserve forest",
+        "as": "নহয়, ই এটা সংৰক্ষিত বন"
+      },
+      {
+        "en": "No, it is a wildlife sanctuary",
+        "as": "নহয়, ই এটা অভয়াৰণ্য"
+      },
+      {
+        "en": "Yes, it is a national park",
+        "as": "হয়, ই এটা ৰাষ্ট্ৰীয় উদ্যান"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Yes, Dibru-Saikhowa National Park is a national park of Assam. The correct answer is Yes, it is a national park.",
+      "as": "হয়, ডিব্ৰু-ছৈখোৱা ৰাষ্ট্ৰীয় উদ্যান অসমৰ এটা ৰাষ্ট্ৰীয় উদ্যান। শুদ্ধ উত্তৰ হয়, ই এটা ৰাষ্ট্ৰীয় উদ্যান।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Dibru-Saikhowa_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-169",
+    "q": {
+      "en": "Is East Karbi Anglong Wildlife Sanctuary a wildlife sanctuary of Assam?",
+      "as": "পূব কাৰ্বি আংলং অভয়াৰণ্য অসমৰ অভয়াৰণ্য হয়নে?"
+    },
+    "options": [
+      {
+        "en": "No, it is a biosphere reserve",
+        "as": "নহয়, ই এটা জীৱমণ্ডল সংৰক্ষিত অঞ্চল"
+      },
+      {
+        "en": "No, it is a reserve forest",
+        "as": "নহয়, ই এটা সংৰক্ষিত বন"
+      },
+      {
+        "en": "No, it is a national park",
+        "as": "নহয়, ই এটা ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Yes, it is a wildlife sanctuary",
+        "as": "হয়, ই এটা অভয়াৰণ্য"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Yes, East Karbi Anglong Wildlife Sanctuary is a wildlife sanctuary of Assam. The correct answer is Yes, it is a wildlife sanctuary.",
+      "as": "হয়, পূব কাৰ্বি আংলং অভয়াৰণ্য অসমৰ এটা অভয়াৰণ্য। শুদ্ধ উত্তৰ হয়, ই এটা অভয়াৰণ্য।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Karbi_Anglong_district"
+  },
+  {
+    "id": "national-parks-sanctuaries-170",
+    "q": {
+      "en": "Is Garampani Wildlife Sanctuary a wildlife sanctuary of Assam?",
+      "as": "গৰমপানী অভয়াৰণ্য অসমৰ অভয়াৰণ্য হয়নে?"
+    },
+    "options": [
+      {
+        "en": "No, it is a biosphere reserve",
+        "as": "নহয়, ই এটা জীৱমণ্ডল সংৰক্ষিত অঞ্চল"
+      },
+      {
+        "en": "No, it is a national park",
+        "as": "নহয়, ই এটা ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "No, it is a reserve forest",
+        "as": "নহয়, ই এটা সংৰক্ষিত বন"
+      },
+      {
+        "en": "Yes, it is a wildlife sanctuary",
+        "as": "হয়, ই এটা অভয়াৰণ্য"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Yes, Garampani Wildlife Sanctuary is a wildlife sanctuary of Assam. The correct answer is Yes, it is a wildlife sanctuary.",
+      "as": "হয়, গৰমপানী অভয়াৰণ্য অসমৰ এটা অভয়াৰণ্য। শুদ্ধ উত্তৰ হয়, ই এটা অভয়াৰণ্য।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Assam"
+  },
+  {
+    "id": "national-parks-sanctuaries-171",
+    "q": {
+      "en": "Is Gibbon Wildlife Sanctuary a wildlife sanctuary of Assam?",
+      "as": "গিবন অভয়াৰণ্য অসমৰ অভয়াৰণ্য হয়নে?"
+    },
+    "options": [
+      {
+        "en": "Yes, it is a wildlife sanctuary",
+        "as": "হয়, ই এটা অভয়াৰণ্য"
+      },
+      {
+        "en": "No, it is a reserve forest",
+        "as": "নহয়, ই এটা সংৰক্ষিত বন"
+      },
+      {
+        "en": "No, it is a biosphere reserve",
+        "as": "নহয়, ই এটা জীৱমণ্ডল সংৰক্ষিত অঞ্চল"
+      },
+      {
+        "en": "No, it is a national park",
+        "as": "নহয়, ই এটা ৰাষ্ট্ৰীয় উদ্যান"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Yes, Gibbon Wildlife Sanctuary is a wildlife sanctuary of Assam. The correct answer is Yes, it is a wildlife sanctuary.",
+      "as": "হয়, গিবন অভয়াৰণ্য অসমৰ এটা অভয়াৰণ্য। শুদ্ধ উত্তৰ হয়, ই এটা অভয়াৰণ্য।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Gibbon_Wildlife_Sanctuary"
+  },
+  {
+    "id": "national-parks-sanctuaries-172",
+    "q": {
+      "en": "Is Kaziranga National Park a national park of Assam?",
+      "as": "কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যান অসমৰ ৰাষ্ট্ৰীয় উদ্যান হয়নে?"
+    },
+    "options": [
+      {
+        "en": "No, it is a biosphere reserve",
+        "as": "নহয়, ই এটা জীৱমণ্ডল সংৰক্ষিত অঞ্চল"
+      },
+      {
+        "en": "No, it is a reserve forest",
+        "as": "নহয়, ই এটা সংৰক্ষিত বন"
+      },
+      {
+        "en": "Yes, it is a national park",
+        "as": "হয়, ই এটা ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "No, it is a wildlife sanctuary",
+        "as": "নহয়, ই এটা অভয়াৰণ্য"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Yes, Kaziranga National Park is a national park of Assam. The correct answer is Yes, it is a national park.",
+      "as": "হয়, কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যান অসমৰ এটা ৰাষ্ট্ৰীয় উদ্যান। শুদ্ধ উত্তৰ হয়, ই এটা ৰাষ্ট্ৰীয় উদ্যান।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-173",
+    "q": {
+      "en": "Is Laokhowa Wildlife Sanctuary a wildlife sanctuary of Assam?",
+      "as": "লাওখোৱা অভয়াৰণ্য অসমৰ অভয়াৰণ্য হয়নে?"
+    },
+    "options": [
+      {
+        "en": "No, it is a reserve forest",
+        "as": "নহয়, ই এটা সংৰক্ষিত বন"
+      },
+      {
+        "en": "No, it is a national park",
+        "as": "নহয়, ই এটা ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Yes, it is a wildlife sanctuary",
+        "as": "হয়, ই এটা অভয়াৰণ্য"
+      },
+      {
+        "en": "No, it is a biosphere reserve",
+        "as": "নহয়, ই এটা জীৱমণ্ডল সংৰক্ষিত অঞ্চল"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Yes, Laokhowa Wildlife Sanctuary is a wildlife sanctuary of Assam. The correct answer is Yes, it is a wildlife sanctuary.",
+      "as": "হয়, লাওখোৱা অভয়াৰণ্য অসমৰ এটা অভয়াৰণ্য। শুদ্ধ উত্তৰ হয়, ই এটা অভয়াৰণ্য।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Assam"
+  },
+  {
+    "id": "national-parks-sanctuaries-174",
+    "q": {
+      "en": "Is Marat Longri Wildlife Sanctuary a wildlife sanctuary of Assam?",
+      "as": "মাৰাট লংৰি অভয়াৰণ্য অসমৰ অভয়াৰণ্য হয়নে?"
+    },
+    "options": [
+      {
+        "en": "No, it is a national park",
+        "as": "নহয়, ই এটা ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Yes, it is a wildlife sanctuary",
+        "as": "হয়, ই এটা অভয়াৰণ্য"
+      },
+      {
+        "en": "No, it is a biosphere reserve",
+        "as": "নহয়, ই এটা জীৱমণ্ডল সংৰক্ষিত অঞ্চল"
+      },
+      {
+        "en": "No, it is a reserve forest",
+        "as": "নহয়, ই এটা সংৰক্ষিত বন"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Yes, Marat Longri Wildlife Sanctuary is a wildlife sanctuary of Assam. The correct answer is Yes, it is a wildlife sanctuary.",
+      "as": "হয়, মাৰাট লংৰি অভয়াৰণ্য অসমৰ এটা অভয়াৰণ্য। শুদ্ধ উত্তৰ হয়, ই এটা অভয়াৰণ্য।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Assam"
+  },
+  {
+    "id": "national-parks-sanctuaries-175",
+    "q": {
+      "en": "Is Nambor-Doigrung Wildlife Sanctuary a wildlife sanctuary of Assam?",
+      "as": "নামবৰ-দৈগ্ৰুং অভয়াৰণ্য অসমৰ অভয়াৰণ্য হয়নে?"
+    },
+    "options": [
+      {
+        "en": "Yes, it is a wildlife sanctuary",
+        "as": "হয়, ই এটা অভয়াৰণ্য"
+      },
+      {
+        "en": "No, it is a biosphere reserve",
+        "as": "নহয়, ই এটা জীৱমণ্ডল সংৰক্ষিত অঞ্চল"
+      },
+      {
+        "en": "No, it is a reserve forest",
+        "as": "নহয়, ই এটা সংৰক্ষিত বন"
+      },
+      {
+        "en": "No, it is a national park",
+        "as": "নহয়, ই এটা ৰাষ্ট্ৰীয় উদ্যান"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Yes, Nambor-Doigrung Wildlife Sanctuary is a wildlife sanctuary of Assam. The correct answer is Yes, it is a wildlife sanctuary.",
+      "as": "হয়, নামবৰ-দৈগ্ৰুং অভয়াৰণ্য অসমৰ এটা অভয়াৰণ্য। শুদ্ধ উত্তৰ হয়, ই এটা অভয়াৰণ্য।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Nambor_Wildlife_Sanctuary"
+  },
+  {
+    "id": "national-parks-sanctuaries-176",
+    "q": {
+      "en": "Is Nambor Wildlife Sanctuary a wildlife sanctuary of Assam?",
+      "as": "নামবৰ অভয়াৰণ্য অসমৰ অভয়াৰণ্য হয়নে?"
+    },
+    "options": [
+      {
+        "en": "No, it is a reserve forest",
+        "as": "নহয়, ই এটা সংৰক্ষিত বন"
+      },
+      {
+        "en": "Yes, it is a wildlife sanctuary",
+        "as": "হয়, ই এটা অভয়াৰণ্য"
+      },
+      {
+        "en": "No, it is a national park",
+        "as": "নহয়, ই এটা ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "No, it is a biosphere reserve",
+        "as": "নহয়, ই এটা জীৱমণ্ডল সংৰক্ষিত অঞ্চল"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Yes, Nambor Wildlife Sanctuary is a wildlife sanctuary of Assam. The correct answer is Yes, it is a wildlife sanctuary.",
+      "as": "হয়, নামবৰ অভয়াৰণ্য অসমৰ এটা অভয়াৰণ্য। শুদ্ধ উত্তৰ হয়, ই এটা অভয়াৰণ্য।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Nambor_Wildlife_Sanctuary"
+  },
+  {
+    "id": "national-parks-sanctuaries-177",
+    "q": {
+      "en": "Is Panidihing Wildlife Sanctuary a wildlife sanctuary of Assam?",
+      "as": "পানীদিহিং অভয়াৰণ্য অসমৰ অভয়াৰণ্য হয়নে?"
+    },
+    "options": [
+      {
+        "en": "No, it is a reserve forest",
+        "as": "নহয়, ই এটা সংৰক্ষিত বন"
+      },
+      {
+        "en": "No, it is a national park",
+        "as": "নহয়, ই এটা ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Yes, it is a wildlife sanctuary",
+        "as": "হয়, ই এটা অভয়াৰণ্য"
+      },
+      {
+        "en": "No, it is a biosphere reserve",
+        "as": "নহয়, ই এটা জীৱমণ্ডল সংৰক্ষিত অঞ্চল"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Yes, Panidihing Wildlife Sanctuary is a wildlife sanctuary of Assam. The correct answer is Yes, it is a wildlife sanctuary.",
+      "as": "হয়, পানীদিহিং অভয়াৰণ্য অসমৰ এটা অভয়াৰণ্য। শুদ্ধ উত্তৰ হয়, ই এটা অভয়াৰণ্য।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Assam"
+  },
+  {
+    "id": "national-parks-sanctuaries-178",
+    "q": {
+      "en": "Is Pobitora Wildlife Sanctuary a wildlife sanctuary of Assam?",
+      "as": "পবিতৰা অভয়াৰণ্য অসমৰ অভয়াৰণ্য হয়নে?"
+    },
+    "options": [
+      {
+        "en": "No, it is a biosphere reserve",
+        "as": "নহয়, ই এটা জীৱমণ্ডল সংৰক্ষিত অঞ্চল"
+      },
+      {
+        "en": "No, it is a reserve forest",
+        "as": "নহয়, ই এটা সংৰক্ষিত বন"
+      },
+      {
+        "en": "No, it is a national park",
+        "as": "নহয়, ই এটা ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Yes, it is a wildlife sanctuary",
+        "as": "হয়, ই এটা অভয়াৰণ্য"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Yes, Pobitora Wildlife Sanctuary is a wildlife sanctuary of Assam. The correct answer is Yes, it is a wildlife sanctuary.",
+      "as": "হয়, পবিতৰা অভয়াৰণ্য অসমৰ এটা অভয়াৰণ্য। শুদ্ধ উত্তৰ হয়, ই এটা অভয়াৰণ্য।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Pobitora_Wildlife_Sanctuary"
+  },
+  {
+    "id": "national-parks-sanctuaries-179",
+    "q": {
+      "en": "Is Raimona National Park a national park of Assam?",
+      "as": "ৰাইমনা ৰাষ্ট্ৰীয় উদ্যান অসমৰ ৰাষ্ট্ৰীয় উদ্যান হয়নে?"
+    },
+    "options": [
+      {
+        "en": "Yes, it is a national park",
+        "as": "হয়, ই এটা ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "No, it is a reserve forest",
+        "as": "নহয়, ই এটা সংৰক্ষিত বন"
+      },
+      {
+        "en": "No, it is a biosphere reserve",
+        "as": "নহয়, ই এটা জীৱমণ্ডল সংৰক্ষিত অঞ্চল"
+      },
+      {
+        "en": "No, it is a wildlife sanctuary",
+        "as": "নহয়, ই এটা অভয়াৰণ্য"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Yes, Raimona National Park is a national park of Assam. The correct answer is Yes, it is a national park.",
+      "as": "হয়, ৰাইমনা ৰাষ্ট্ৰীয় উদ্যান অসমৰ এটা ৰাষ্ট্ৰীয় উদ্যান। শুদ্ধ উত্তৰ হয়, ই এটা ৰাষ্ট্ৰীয় উদ্যান।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Raimona_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-180",
+    "q": {
+      "en": "Is Sonai-Rupai Wildlife Sanctuary a wildlife sanctuary of Assam?",
+      "as": "চোনাই-ৰূপাই অভয়াৰণ্য অসমৰ অভয়াৰণ্য হয়নে?"
+    },
+    "options": [
+      {
+        "en": "No, it is a national park",
+        "as": "নহয়, ই এটা ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "No, it is a biosphere reserve",
+        "as": "নহয়, ই এটা জীৱমণ্ডল সংৰক্ষিত অঞ্চল"
+      },
+      {
+        "en": "No, it is a reserve forest",
+        "as": "নহয়, ই এটা সংৰক্ষিত বন"
+      },
+      {
+        "en": "Yes, it is a wildlife sanctuary",
+        "as": "হয়, ই এটা অভয়াৰণ্য"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Yes, Sonai-Rupai Wildlife Sanctuary is a wildlife sanctuary of Assam. The correct answer is Yes, it is a wildlife sanctuary.",
+      "as": "হয়, চোনাই-ৰূপাই অভয়াৰণ্য অসমৰ এটা অভয়াৰণ্য। শুদ্ধ উত্তৰ হয়, ই এটা অভয়াৰণ্য।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Assam"
+  },
+  {
+    "id": "national-parks-sanctuaries-181",
+    "q": {
+      "en": "Pobitora Wildlife Sanctuary of Assam is famous for which record?",
+      "as": "অসমৰ পবিতৰা অভয়াৰণ্য কোন অভিলেখৰ বাবে বিখ্যাত?"
+    },
+    "options": [
+      {
+        "en": "Highest density of one-horned rhino in the world",
+        "as": "বিশ্বৰ ভিতৰতে এশিংগী গঁড়ৰ আটাইতকৈ বেছি ঘনত্ব"
+      },
+      {
+        "en": "Only white tigers",
+        "as": "কেৱল বগা বাঘ"
+      },
+      {
+        "en": "Most number of elephants",
+        "as": "আটাইতকৈ বেছি হাতী"
+      },
+      {
+        "en": "Largest population of tigers",
+        "as": "আটাইতকৈ বেছি বাঘৰ সংখ্যা"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Pobitora Wildlife Sanctuary of Assam has the highest density of one-horned rhinoceros in the world. The correct answer is Highest density of one-horned rhino in the world.",
+      "as": "অসমৰ পবিতৰা অভয়াৰণ্যত বিশ্বৰ সৰ্বাধিক ঘনত্বত এশিংগা গঁড় আছে। শুদ্ধ উত্তৰ বিশ্বৰ ভিতৰতে এশিংগী গঁড়ৰ আটাইতকৈ বেছি ঘনত্ব।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Pobitora_Wildlife_Sanctuary"
+  },
+  {
+    "id": "national-parks-sanctuaries-182",
+    "leaf": "assam-geography",
+    "q": {
+      "en": "The elephant corridors of Assam are important because they are what?",
+      "as": "অসমৰ হাতী কৰিড'ৰ গুৰুত্বপূৰ্ণ কাৰণ সেয়া?"
+    },
+    "options": [
+      {
+        "en": "allow movement between fragmented habitats",
+        "as": "খণ্ডিত বাসস্থানৰ মাজত চলাচলত সহায় কৰে"
+      },
+      {
+        "en": "block all animal movement",
+        "as": "সকলো জন্তুৰ চলাচল বন্ধ কৰে"
+      },
+      {
+        "en": "are built roads",
+        "as": "নিৰ্মিত পথ"
+      },
+      {
+        "en": "are river channels",
+        "as": "নদীৰ খাল"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Corridors connect patches, which is why conflict reduces when they are open. Blocking movement, built roads and river channels are wrong. The correct answer is allow movement between fragmented habitats.",
+      "as": "কৰিড'ৰে খণ্ডবোৰ জুৰে, সেয়ে খোলা থাকিলে সংঘাত কমে। চলাচল বন্ধ, নিৰ্মিত পথ আৰু নদী খাল ভুল। শুদ্ধ উত্তৰ খণ্ডিত বাসস্থানৰ মাজত চলাচলত সহায় কৰে।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Assam"
+  },
+  {
+    "id": "national-parks-sanctuaries-183",
+    "q": {
+      "en": "Which protected area of Assam is known for elephants?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল হাতীৰ বাবে জনাজাত?"
+    },
+    "options": [
+      {
+        "en": "Deepor Beel Wildlife Sanctuary",
+        "as": "দীপৰ বিল অভয়াৰণ্য"
+      },
+      {
+        "en": "Nambor Wildlife Sanctuary",
+        "as": "নামবৰ অভয়াৰণ্য"
+      },
+      {
+        "en": "Sonai-Rupai Wildlife Sanctuary",
+        "as": "চোনাই-ৰূপাই অভয়াৰণ্য"
+      },
+      {
+        "en": "Burachapori Wildlife Sanctuary",
+        "as": "বুঢ়াচাপৰি অভয়াৰণ্য"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Sonai-Rupai Wildlife Sanctuary is known for elephants.",
+      "as": "চোনাই-ৰূপাই অভয়াৰণ্য হাতীৰ বাবে জনাজাত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Assam"
+  },
+  {
+    "id": "national-parks-sanctuaries-184",
+    "q": {
+      "en": "Which protected area of Assam is known for its forests and wildlife?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল ইয়াৰ বনাঞ্চল আৰু বন্যপ্ৰাণীৰ বাবে জনাজাত?"
+    },
+    "options": [
+      {
+        "en": "Raimona National Park",
+        "as": "ৰাইমনা ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "Marat Longri Wildlife Sanctuary",
+        "as": "মাৰাট লংৰি অভয়াৰণ্য"
+      },
+      {
+        "en": "Amchang Wildlife Sanctuary",
+        "as": "আমচাং অভয়াৰণ্য"
+      },
+      {
+        "en": "Nambor-Doigrung Wildlife Sanctuary",
+        "as": "নামবৰ-দৈগ্ৰুং অভয়াৰণ্য"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Nambor-Doigrung Wildlife Sanctuary is known for its forests and wildlife.",
+      "as": "নামবৰ-দৈগ্ৰুং অভয়াৰণ্য ইয়াৰ বনাঞ্চল আৰু বন্যপ্ৰাণীৰ বাবে জনাজাত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Nambor_Wildlife_Sanctuary"
+  },
+  {
+    "id": "national-parks-sanctuaries-185",
+    "q": {
+      "en": "Which protected area of Assam is known for its hilly forests?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল ইয়াৰ পাহাৰীয়া বনাঞ্চলৰ বাবে জনাজাত?"
+    },
+    "options": [
+      {
+        "en": "Marat Longri Wildlife Sanctuary",
+        "as": "মাৰাট লংৰি অভয়াৰণ্য"
+      },
+      {
+        "en": "Borail Wildlife Sanctuary",
+        "as": "বৰাইল অভয়াৰণ্য"
+      },
+      {
+        "en": "Sonai-Rupai Wildlife Sanctuary",
+        "as": "চোনাই-ৰূপাই অভয়াৰণ্য"
+      },
+      {
+        "en": "Panidihing Wildlife Sanctuary",
+        "as": "পানীদিহিং অভয়াৰণ্য"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Borail Wildlife Sanctuary is known for its hilly forests.",
+      "as": "বৰাইল অভয়াৰণ্য ইয়াৰ পাহাৰীয়া বনাঞ্চলৰ বাবে জনাজাত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Assam"
+  },
+  {
+    "id": "national-parks-sanctuaries-186",
+    "q": {
+      "en": "Which protected area of Assam is known for its wetland birds?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল ইয়াৰ জলচৰ চৰাইৰ বাবে জনাজাত?"
+    },
+    "options": [
+      {
+        "en": "Chakrashila Wildlife Sanctuary",
+        "as": "চক্ৰশিলা অভয়াৰণ্য"
+      },
+      {
+        "en": "Amchang Wildlife Sanctuary",
+        "as": "আমচাং অভয়াৰণ্য"
+      },
+      {
+        "en": "Deepor Beel Wildlife Sanctuary",
+        "as": "দীপৰ বিল অভয়াৰণ্য"
+      },
+      {
+        "en": "Bornadi Wildlife Sanctuary",
+        "as": "বৰনদী অভয়াৰণ্য"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Deepor Beel Wildlife Sanctuary is known for its wetland birds.",
+      "as": "দীপৰ বিল অভয়াৰণ্য ইয়াৰ জলচৰ চৰাইৰ বাবে জনাজাত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Deepor_Beel"
+  },
+  {
+    "id": "national-parks-sanctuaries-187",
+    "q": {
+      "en": "Which protected area of Assam is located in Cachar and Dima Hasao?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল কাছাৰ আৰু ডিমা হাছাও জিলাত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Borail Wildlife Sanctuary",
+        "as": "বৰাইল অভয়াৰণ্য"
+      },
+      {
+        "en": "Sonai-Rupai Wildlife Sanctuary",
+        "as": "চোনাই-ৰূপাই অভয়াৰণ্য"
+      },
+      {
+        "en": "Panidihing Wildlife Sanctuary",
+        "as": "পানীদিহিং অভয়াৰণ্য"
+      },
+      {
+        "en": "Marat Longri Wildlife Sanctuary",
+        "as": "মাৰাট লংৰি অভয়াৰণ্য"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Borail Wildlife Sanctuary is located in Cachar and Dima Hasao.",
+      "as": "বৰাইল অভয়াৰণ্য কাছাৰ আৰু ডিমা হাছাও জিলাত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Dima_Hasao_district"
+  },
+  {
+    "id": "national-parks-sanctuaries-188",
+    "q": {
+      "en": "Which protected area of Assam is located in Golaghat?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল গোলাঘাট জিলাত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Marat Longri Wildlife Sanctuary",
+        "as": "মাৰাট লংৰি অভয়াৰণ্য"
+      },
+      {
+        "en": "Amchang Wildlife Sanctuary",
+        "as": "আমচাং অভয়াৰণ্য"
+      },
+      {
+        "en": "Nambor-Doigrung Wildlife Sanctuary",
+        "as": "নামবৰ-দৈগ্ৰুং অভয়াৰণ্য"
+      },
+      {
+        "en": "Raimona National Park",
+        "as": "ৰাইমনা ৰাষ্ট্ৰীয় উদ্যান"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Nambor-Doigrung Wildlife Sanctuary is located in Golaghat.",
+      "as": "নামবৰ-দৈগ্ৰুং অভয়াৰণ্য গোলাঘাট জিলাত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Nambor_Wildlife_Sanctuary"
+  },
+  {
+    "id": "national-parks-sanctuaries-189",
+    "q": {
+      "en": "Which protected area of Assam is located in Kamrup Metropolitan?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল কামৰূপ মহানগৰ জিলাত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Amchang Wildlife Sanctuary",
+        "as": "আমচাং অভয়াৰণ্য"
+      },
+      {
+        "en": "Deepor Beel Wildlife Sanctuary",
+        "as": "দীপৰ বিল অভয়াৰণ্য"
+      },
+      {
+        "en": "Bornadi Wildlife Sanctuary",
+        "as": "বৰনদী অভয়াৰণ্য"
+      },
+      {
+        "en": "Chakrashila Wildlife Sanctuary",
+        "as": "চক্ৰশিলা অভয়াৰণ্য"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Deepor Beel Wildlife Sanctuary is located in Kamrup Metropolitan.",
+      "as": "দীপৰ বিল অভয়াৰণ্য কামৰূপ মহানগৰ জিলাত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Deepor_Beel"
+  },
+  {
+    "id": "national-parks-sanctuaries-190",
+    "q": {
+      "en": "Which protected area of Assam is located in Nagaon?",
+      "as": "অসমৰ কোন সংৰক্ষিত অঞ্চল নগাঁও জিলাত অৱস্থিত?"
+    },
+    "options": [
+      {
+        "en": "Laokhowa Wildlife Sanctuary",
+        "as": "লাওখোৱা অভয়াৰণ্য"
+      },
+      {
+        "en": "Chakrashila Wildlife Sanctuary",
+        "as": "চক্ৰশিলা অভয়াৰণ্য"
+      },
+      {
+        "en": "Panidihing Wildlife Sanctuary",
+        "as": "পানীদিহিং অভয়াৰণ্য"
+      },
+      {
+        "en": "Garampani Wildlife Sanctuary",
+        "as": "গৰমপানী অভয়াৰণ্য"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Laokhowa Wildlife Sanctuary is located in Nagaon.",
+      "as": "লাওখোৱা অভয়াৰণ্য নগাঁও জিলাত অৱস্থিত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Nagaon"
+  },
+  {
+    "id": "national-parks-sanctuaries-191",
+    "q": {
+      "en": "Bherjan-Borajan-Padumoni Wildlife Sanctuary is a ___ of Assam?",
+      "as": "ভেৰজন-বৰজন-পদুমণি অভয়াৰণ্য অসমৰ এটা ___?"
+    },
+    "options": [
+      {
+        "en": "reserve forest",
+        "as": "সংৰক্ষিত বন"
+      },
+      {
+        "en": "biosphere reserve",
+        "as": "জীৱমণ্ডল সংৰক্ষিত অঞ্চল"
+      },
+      {
+        "en": "national park",
+        "as": "ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "wildlife sanctuary",
+        "as": "অভয়াৰণ্য"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Bherjan-Borajan-Padumoni Wildlife Sanctuary is a wildlife sanctuary of Assam.",
+      "as": "ভেৰজন-বৰজন-পদুমণি অভয়াৰণ্য অসমৰ এটা অভয়াৰণ্য।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Bherjan-Borajan-Padumoni_Wildlife_Sanctuary"
+  },
+  {
+    "id": "national-parks-sanctuaries-192",
+    "q": {
+      "en": "Bordoibam-Bilmukh Wildlife Sanctuary is a ___ of Assam?",
+      "as": "বৰদৈবাম-বিলমুখ অভয়াৰণ্য অসমৰ এটা ___?"
+    },
+    "options": [
+      {
+        "en": "national park",
+        "as": "ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "wildlife sanctuary",
+        "as": "অভয়াৰণ্য"
+      },
+      {
+        "en": "biosphere reserve",
+        "as": "জীৱমণ্ডল সংৰক্ষিত অঞ্চল"
+      },
+      {
+        "en": "reserve forest",
+        "as": "সংৰক্ষিত বন"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Bordoibam-Bilmukh Wildlife Sanctuary is a wildlife sanctuary of Assam.",
+      "as": "বৰদৈবাম-বিলমুখ অভয়াৰণ্য অসমৰ এটা অভয়াৰণ্য।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Assam"
+  },
+  {
+    "id": "national-parks-sanctuaries-193",
+    "q": {
+      "en": "Dibru-Saikhowa National Park of Assam is famous for which unique feature?",
+      "as": "অসমৰ ডিব্ৰু-ছৈখোৱা ৰাষ্ট্ৰীয় উদ্যান কোন বিশেষ বৈশিষ্ট্যৰ বাবে বিখ্যাত?"
+    },
+    "options": [
+      {
+        "en": "One-horned rhinos",
+        "as": "এশিংগী গঁড়"
+      },
+      {
+        "en": "Crocodiles",
+        "as": "কুম্ভীৰ"
+      },
+      {
+        "en": "Feral (wild) horses",
+        "as": "বনৰীয়া ঘোঁৰা"
+      },
+      {
+        "en": "Royal Bengal tigers",
+        "as": "ৰয়েল বেংগল বাঘ"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Dibru-Saikhowa National Park of Assam is famous for its feral (wild) horses, along with its wetlands and biodiversity. The correct answer is Feral (wild) horses.",
+      "as": "অসমৰ ডিব্ৰু-ছৈখোৱা ৰাষ্ট্ৰীয় উদ্যান ইয়াৰ বনৰীয়া ঘোঁৰা , জলাশয় আৰু জৈৱবৈচিত্ৰ্যৰ বাবে বিখ্যাত।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Dibru-Saikhowa_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-194",
+    "q": {
+      "en": "East Karbi Anglong Wildlife Sanctuary is a ___ of Assam?",
+      "as": "পূব কাৰ্বি আংলং অভয়াৰণ্য অসমৰ এটা ___?"
+    },
+    "options": [
+      {
+        "en": "wildlife sanctuary",
+        "as": "অভয়াৰণ্য"
+      },
+      {
+        "en": "biosphere reserve",
+        "as": "জীৱমণ্ডল সংৰক্ষিত অঞ্চল"
+      },
+      {
+        "en": "national park",
+        "as": "ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "reserve forest",
+        "as": "সংৰক্ষিত বন"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "East Karbi Anglong Wildlife Sanctuary is a wildlife sanctuary of Assam.",
+      "as": "পূব কাৰ্বি আংলং অভয়াৰণ্য অসমৰ এটা অভয়াৰণ্য।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Karbi_Anglong_district"
+  },
+  {
+    "id": "national-parks-sanctuaries-195",
+    "q": {
+      "en": "Hollongapar Gibbon Sanctuary in Assam is known as what?",
+      "as": "অসমত হলৌপাৰ গিবন অভয়াৰণ্য কি হিচাপে জনা যায়?"
+    },
+    "options": [
+      {
+        "en": "hydroelectric project",
+        "as": "জলবিদ্যুৎ প্ৰকল্প"
+      },
+      {
+        "en": "oil town",
+        "as": "তেল নগৰ"
+      },
+      {
+        "en": "timber tree",
+        "as": "কাঠৰ গছ"
+      },
+      {
+        "en": "forest reserve",
+        "as": "বন সংৰক্ষিত অঞ্চল"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Hollongapar Gibbon Sanctuary is a forest reserve in Assam.",
+      "as": "হলৌপাৰ গিবন অভয়াৰণ্য অসমত এটা বন সংৰক্ষিত অঞ্চল।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Gibbon_Wildlife_Sanctuary"
+  },
+  {
+    "id": "national-parks-sanctuaries-196",
+    "q": {
+      "en": "How many National Parks are there in Assam at present?",
+      "as": "বৰ্তমান অসমত কিমানটা ৰাষ্ট্ৰীয় উদ্যান আছে?"
+    },
+    "options": [
+      {
+        "en": "Five",
+        "as": "পাঁচটা"
+      },
+      {
+        "en": "Eight",
+        "as": "আঠটা"
+      },
+      {
+        "en": "Six",
+        "as": "ছয়টা"
+      },
+      {
+        "en": "Seven",
+        "as": "সাতটা"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Assam has seven National Parks. The correct answer is Seven.",
+      "as": "অসমত সাতটা ৰাষ্ট্ৰীয় উদ্যান আছে।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Assam"
+  },
+  {
+    "id": "national-parks-sanctuaries-197",
+    "q": {
+      "en": "Is Manas National Park a national park of Assam?",
+      "as": "মানস ৰাষ্ট্ৰীয় উদ্যান অসমৰ ৰাষ্ট্ৰীয় উদ্যান হয়নে?"
+    },
+    "options": [
+      {
+        "en": "No, it is a biosphere reserve",
+        "as": "নহয়, ই এটা জীৱমণ্ডল সংৰক্ষিত অঞ্চল"
+      },
+      {
+        "en": "No, it is a reserve forest",
+        "as": "নহয়, ই এটা সংৰক্ষিত বন"
+      },
+      {
+        "en": "No, it is a wildlife sanctuary",
+        "as": "নহয়, ই এটা অভয়াৰণ্য"
+      },
+      {
+        "en": "Yes, it is a national park",
+        "as": "হয়, ই এটা ৰাষ্ট্ৰীয় উদ্যান"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Yes, Manas National Park is a national park of Assam. The correct answer is Yes, it is a national park.",
+      "as": "হয়, মানস ৰাষ্ট্ৰীয় উদ্যান অসমৰ এটা ৰাষ্ট্ৰীয় উদ্যান। শুদ্ধ উত্তৰ হয়, ই এটা ৰাষ্ট্ৰীয় উদ্যান।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-198",
+    "q": {
+      "en": "Is Nameri National Park a national park of Assam?",
+      "as": "নামেৰি ৰাষ্ট্ৰীয় উদ্যান অসমৰ ৰাষ্ট্ৰীয় উদ্যান হয়নে?"
+    },
+    "options": [
+      {
+        "en": "Yes, it is a national park",
+        "as": "হয়, ই এটা ৰাষ্ট্ৰীয় উদ্যান"
+      },
+      {
+        "en": "No, it is a wildlife sanctuary",
+        "as": "নহয়, ই এটা অভয়াৰণ্য"
+      },
+      {
+        "en": "No, it is a biosphere reserve",
+        "as": "নহয়, ই এটা জীৱমণ্ডল সংৰক্ষিত অঞ্চল"
+      },
+      {
+        "en": "No, it is a reserve forest",
+        "as": "নহয়, ই এটা সংৰক্ষিত বন"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Yes, Nameri National Park is a national park of Assam. The correct answer is Yes, it is a national park.",
+      "as": "হয়, নামেৰি ৰাষ্ট্ৰীয় উদ্যান অসমৰ এটা ৰাষ্ট্ৰীয় উদ্যান। শুদ্ধ উত্তৰ হয়, ই এটা ৰাষ্ট্ৰীয় উদ্যান।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Nameri_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-199",
+    "q": {
+      "en": "Is Orang National Park a national park of Assam?",
+      "as": "ওৰাং ৰাষ্ট্ৰীয় উদ্যান অসমৰ ৰাষ্ট্ৰীয় উদ্যান হয়নে?"
+    },
+    "options": [
+      {
+        "en": "No, it is a reserve forest",
+        "as": "নহয়, ই এটা সংৰক্ষিত বন"
+      },
+      {
+        "en": "No, it is a biosphere reserve",
+        "as": "নহয়, ই এটা জীৱমণ্ডল সংৰক্ষিত অঞ্চল"
+      },
+      {
+        "en": "No, it is a wildlife sanctuary",
+        "as": "নহয়, ই এটা অভয়াৰণ্য"
+      },
+      {
+        "en": "Yes, it is a national park",
+        "as": "হয়, ই এটা ৰাষ্ট্ৰীয় উদ্যান"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Yes, Orang National Park is a national park of Assam. The correct answer is Yes, it is a national park.",
+      "as": "হয়, ওৰাং ৰাষ্ট্ৰীয় উদ্যান অসমৰ এটা ৰাষ্ট্ৰীয় উদ্যান। শুদ্ধ উত্তৰ হয়, ই এটা ৰাষ্ট্ৰীয় উদ্যান।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Orang_National_Park"
+  },
+  {
+    "id": "national-parks-sanctuaries-200",
+    "q": {
+      "en": "Kaziranga is the first national park of Assam, declared in 1974. Before that it was a what?",
+      "as": "কাজিৰঙা অসমৰ প্ৰথম ৰাষ্ট্ৰীয় উদ্যান, ১৯৭৪ চনত ঘোষিত। তাৰ আগতে ই আছিল এটা what?"
+    },
+    "options": [
+      {
+        "en": "Reserve Forest",
+        "as": "সংৰক্ষিত বনাঞ্চল"
+      },
+      {
+        "en": "Biosphere Reserve",
+        "as": "জীৱমণ্ডল সংচিতি"
+      },
+      {
+        "en": "Tiger Reserve",
+        "as": "বাঘ সংৰক্ষিত অঞ্চল"
+      },
+      {
+        "en": "Bird Sanctuary",
+        "as": "পক্ষী অভয়াৰণ্য"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Kaziranga was declared a Reserve Forest in 1905 before becoming a national park.",
+      "as": "ৰাষ্ট্ৰীয় উদ্যান হোৱাৰ আগতে কাজিৰঙাক ১৯০৫ চনত সংৰক্ষিত বনাঞ্চল ঘোষণা কৰা হৈছিল।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
   }
 ]
