@@ -5309,3 +5309,33 @@ explanation prints the key, zero exact duplicates.
   **98,148 questions / 968 topics / 21 PDFs** on both `index.html` and
   `as/index.html`. Static pages: 100 `qa-item` blocks on each of the twelve
   analytical EN/AS leaf pages.
+
+## Session record — Assam Police Combo, reasoning topic parity (Nov 2026)
+
+- Owner pointed out that verbal and non-verbal reasoning looked short of
+  topics. Compared the Combo topic tree with the Assam Police AB & UB book,
+  which is the closest existing syllabus model.
+- Added the missing verbal topics: `clock-calendar` (92 items),
+  `mathematical-operations` (62), `word-formation-dictionary` (60).
+- Added the missing non-verbal topics: `counting-figures` (45),
+  `cubes-dice` (100), `figure-analogy` (49), `figure-classification` (45),
+  `figure-series` (71), `pattern-completion` (45).
+- Source banks and static pages were taken from `assam-police` and
+  `rrb-ntpc`, then rewritten to the Combo canonical path and book name.
+  `tools/render-combo-nonverbal.py` rebuilds the crawler/no-JS block for all
+  ten non-verbal leaves, including inline SVG figures and picture options.
+- Updated `data/exams/index.json`, both reasoning hub pages, both syllabus
+  pages, `data/counts.json`, and the home hero counts.
+- The four pre-existing non-verbal leaves were also topped up from the
+  existing `assam-police` / `rrb-ntpc` / `adre-grade-3` banks:
+  `mirror-water-images` 56, `paper-folding-cutting` 54,
+  `embedded-figures` 70, `figure-matrix` 66.
+- Counts after the addition: examsTotal 70,222; hero **98,959 questions /
+  977 topics / 21 PDFs**. Topic count is now verbal 10, analytical 6,
+  non-verbal 10.
+- QA: all new and topped-up banks have four options, valid keys, bilingual
+  stems and explanations; 0 duplicate stems across the Combo data tree; all
+  EN and AS page URLs and data JSON URLs return 200 locally.
+- Remaining gap: the three newly added verbal leaves are 60–92 items, and
+  most non-verbal leaves are 45–70, not 100. They are full topic pages but
+  can be expanded to the Combo 100-item standard later.
