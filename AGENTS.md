@@ -5689,3 +5689,28 @@ reports 335 topics, 738 exam sections, `examsTotal=74896`; `node
 tools/sync-sitemap-alts.js --check` reports 3,022 URLs with 0 missing twins or
 alts; `node tools/seo-audit.js` reports 0 missing H1/description/canonical/
 JSON-LD and no duplicate H1 or description.
+
+## Session record — 29 Nov 2026 Indian History split into three categories
+
+The owner asked for Indian History under `indian-history-polity` to be split
+into Ancient, Medieval and Modern categories. This pass adds categories only;
+question banks for the three new leaves will be written later.
+
+- `data/exams/index.json`: replaced the single
+  `indus-valley-to-independence` sub-category with `ancient-india`,
+  `medieval-india` and `modern-india`, keeping `indian-constitution` and
+  `parliament-president-supreme-court`.
+- Created empty manifests at
+  `data/exams/assam-police-combo/general-awareness-gk-current-affairs/indian-history-polity/<leaf>/index.json`
+  (`files: []`), plus EN and AS placeholder pages.
+- Placeholder pages are `noindex, follow`, carry a bilingual "questions are
+  being added" note, and keep the normal breadcrumb/back-link shell.
+- Removed the old one-question `indus-valley-to-independence` data and pages,
+  because the three new leaves replace that combined topic.
+- Updated the combo syllabus text from "Indus Valley to Independence" to
+  "Ancient, Medieval and Modern India" in `data/exams/assam-police-combo/syllabus.json`
+  and both syllabus HTML pages.
+- Rebuilt `data/counts.json`: 335 topics, 740 exam sections,
+  `examsTotal=74895`. The new leaves correctly show 0 questions.
+- `node tools/sync-sitemap-alts.js --check` still reports 3,022 URLs with 0
+  missing twins/alts; these pages are noindex and are not sitemap entries.
