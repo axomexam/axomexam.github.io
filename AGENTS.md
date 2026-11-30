@@ -5772,3 +5772,50 @@ Gates run:
   -> 3,022 URLs, 0 missing twins, 0 missing alts.
 - `node tools/seo-audit.js`
   -> 0 missing H1, description, canonical or JSON-LD; 0 duplicate descriptions.
+
+## Session record — first four maths topics rebuilt hard (30 Nov 2026)
+
+Owner request: the first four Elementary Mathematics leaves must each carry 120
+hard-level bilingual questions, cover every type in the topic, and not repeat a
+single template. The earlier 120-item banks were pattern-generated with about
+six near-identical variants per type, so they were replaced rather than patched.
+
+What changed:
+
+- Rebuilt `hcf-lcm`, `fractions-decimals`, `square-cube-roots` and
+  `surds-indices` with **30 question types x 4 parameter variants = 120 items
+  per leaf** (480 items total).
+- Added `tools/gen_hard_maths_four.py` plus `tools/hard_maths_frac.py`,
+  `tools/hard_maths_roots.py` and `tools/hard_maths_surds.py`.
+- Added `tools/verify-hard-maths.py`, which rebuilds every key from the
+  manifest `kind` and `args` and compares it with the stored option.
+- Every item now carries `difficulty: "hard"`, topic/type tags and a Wikipedia
+  concept URL in `source`.
+- Applied `tools/order-combo-hard-first.py` so page 1 opens with multi-step
+  questions.
+- Removed cross-book near-duplicates found against the DHS, RRB and Assam
+  Police banks by changing the parameters of the colliding variants.
+
+Owner condition recorded again: **every answer and every explanation must be
+correct.** After creating an item, verify it against Wikipedia first. If
+Wikipedia has no usable article, verify with an independent calculation or a
+second authoritative source, and only then use our own worked data. Never ship
+an unverified item, and re-verify after every regeneration.
+
+Gates run:
+
+- `python3 tools/verify-hard-maths.py`
+  -> `hcf-lcm: 120 items checked`, `fractions-decimals: 120`, `square-cube-roots: 120`, `surds-indices: 120`, `OK`.
+- `python3 tools/audit-combo-banks.py --dir data/exams/assam-police-combo/elementary-mathematics hcf-lcm fractions-decimals square-cube-roots surds-indices --near`
+  -> `checked 480 items in 4 bank(s)` / `OK`, `same-number near-duplicates >= 0.90: 0`.
+- `python3 tools/render-combo-qa.py --check`
+  -> `drift: 0`.
+- `node tools/build-question-counts.js`
+  -> 335 topics, 740 exam sections, `examsTotal=76453`, `topicsTotal=979`.
+- `node tools/sync-sitemap-alts.js`
+  -> 3,022 URLs in / 3,022 out, 0 missing twins, 0 missing alts.
+- `node tools/seo-audit.js`
+  -> 0 missing H1, description, canonical or JSON-LD; 0 duplicate descriptions.
+- Seven Wikipedia concept URLs checked, all HTTP 200:
+  `Greatest_common_divisor`, `Least_common_multiple`, `Fraction`, `Decimal`,
+  `Square_root`, `Cube_root`, `Exponentiation`.

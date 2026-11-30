@@ -3,327 +3,431 @@
  "target": 120,
  "items": [
   {
-   "id": "square-cube-roots-002",
-   "kind": "sqrt_int",
+   "id": "square-cube-roots-001",
+   "kind": "sqrt_perfect",
    "args": [
-    38
+    1849
    ],
-   "answer": "38"
+   "answer": "43"
+  },
+  {
+   "id": "square-cube-roots-002",
+   "kind": "sqrt_perfect",
+   "args": [
+    2401
+   ],
+   "answer": "49"
   },
   {
    "id": "square-cube-roots-003",
-   "kind": "sqrt_int",
+   "kind": "sqrt_perfect",
    "args": [
-    47
+    4096
    ],
-   "answer": "47"
+   "answer": "64"
   },
   {
    "id": "square-cube-roots-004",
-   "kind": "sqrt_int",
+   "kind": "sqrt_perfect",
    "args": [
-    56
+    5625
+   ],
+   "answer": "75"
+  },
+  {
+   "id": "square-cube-roots-005",
+   "kind": "sqrt_prime",
+   "args": [
+    1296
+   ],
+   "answer": "36"
+  },
+  {
+   "id": "square-cube-roots-006",
+   "kind": "sqrt_prime",
+   "args": [
+    2025
+   ],
+   "answer": "45"
+  },
+  {
+   "id": "square-cube-roots-007",
+   "kind": "sqrt_prime",
+   "args": [
+    3136
    ],
    "answer": "56"
   },
   {
-   "id": "square-cube-roots-005",
-   "kind": "sqrt_int",
-   "args": [
-    63
-   ],
-   "answer": "63"
-  },
-  {
-   "id": "square-cube-roots-006",
-   "kind": "sqrt_int",
-   "args": [
-    74
-   ],
-   "answer": "74"
-  },
-  {
-   "id": "square-cube-roots-007",
-   "kind": "sqrt_int",
-   "args": [
-    89
-   ],
-   "answer": "89"
-  },
-  {
    "id": "square-cube-roots-008",
-   "kind": "sqrt_dec",
+   "kind": "sqrt_prime",
    "args": [
-    14,
-    100
+    4624
    ],
-   "answer": "0.14"
+   "answer": "68"
   },
   {
    "id": "square-cube-roots-009",
-   "kind": "sqrt_dec",
+   "kind": "sqrt_frac",
    "args": [
-    18,
-    100
+    49,
+    64
    ],
-   "answer": "0.18"
+   "answer": "7/8"
   },
   {
    "id": "square-cube-roots-010",
-   "kind": "sqrt_dec",
+   "kind": "sqrt_frac",
    "args": [
-    9,
-    100
+    121,
+    144
    ],
-   "answer": "0.09"
+   "answer": "11/12"
   },
   {
    "id": "square-cube-roots-011",
-   "kind": "sqrt_dec",
+   "kind": "sqrt_frac",
    "args": [
-    3,
-    100
+    169,
+    196
    ],
-   "answer": "0.03"
+   "answer": "13/14"
   },
   {
    "id": "square-cube-roots-012",
-   "kind": "sqrt_dec",
+   "kind": "sqrt_frac",
    "args": [
-    24,
-    100
+    225,
+    256
    ],
-   "answer": "0.24"
+   "answer": "15/16"
   },
   {
    "id": "square-cube-roots-013",
    "kind": "sqrt_dec",
    "args": [
-    35,
-    100
+    0.64
    ],
-   "answer": "0.35"
+   "answer": "0.8"
   },
   {
    "id": "square-cube-roots-014",
-   "kind": "sqrt_frac",
+   "kind": "sqrt_dec",
    "args": [
-    7,
-    8
+    1.44
    ],
-   "answer": "7/8"
+   "answer": "1.2"
   },
   {
    "id": "square-cube-roots-015",
-   "kind": "sqrt_frac",
+   "kind": "sqrt_dec",
    "args": [
-    11,
-    12
+    2.25
    ],
-   "answer": "11/12"
+   "answer": "1.5"
   },
   {
    "id": "square-cube-roots-016",
-   "kind": "sqrt_frac",
+   "kind": "sqrt_dec",
    "args": [
-    13,
-    14
+    6.25
    ],
-   "answer": "13/14"
+   "answer": "2.5"
   },
   {
    "id": "square-cube-roots-017",
-   "kind": "sqrt_frac",
+   "kind": "cbrt_perfect",
    "args": [
-    15,
-    16
-   ],
-   "answer": "15/16"
-  },
-  {
-   "id": "square-cube-roots-018",
-   "kind": "sqrt_frac",
-   "args": [
-    19,
-    20
-   ],
-   "answer": "19/20"
-  },
-  {
-   "id": "square-cube-roots-019",
-   "kind": "sqrt_frac",
-   "args": [
-    21,
-    22
-   ],
-   "answer": "21/22"
-  },
-  {
-   "id": "square-cube-roots-020",
-   "kind": "cbrt_int",
-   "args": [
-    12
+    1728
    ],
    "answer": "12"
   },
   {
-   "id": "square-cube-roots-021",
-   "kind": "cbrt_int",
+   "id": "square-cube-roots-018",
+   "kind": "cbrt_perfect",
    "args": [
-    15
+    3375
    ],
    "answer": "15"
   },
   {
-   "id": "square-cube-roots-022",
-   "kind": "cbrt_int",
+   "id": "square-cube-roots-019",
+   "kind": "cbrt_perfect",
    "args": [
-    18
+    5832
    ],
    "answer": "18"
   },
   {
-   "id": "square-cube-roots-023",
-   "kind": "cbrt_int",
+   "id": "square-cube-roots-020",
+   "kind": "cbrt_perfect",
    "args": [
-    21
+    9261
    ],
    "answer": "21"
   },
   {
-   "id": "square-cube-roots-024",
-   "kind": "cbrt_int",
+   "id": "square-cube-roots-021",
+   "kind": "cbrt_frac",
    "args": [
-    24
+    8,
+    27
    ],
-   "answer": "24"
+   "answer": "2/3"
+  },
+  {
+   "id": "square-cube-roots-022",
+   "kind": "cbrt_frac",
+   "args": [
+    64,
+    125
+   ],
+   "answer": "4/5"
+  },
+  {
+   "id": "square-cube-roots-023",
+   "kind": "cbrt_frac",
+   "args": [
+    216,
+    343
+   ],
+   "answer": "6/7"
+  },
+  {
+   "id": "square-cube-roots-024",
+   "kind": "cbrt_frac",
+   "args": [
+    512,
+    729
+   ],
+   "answer": "8/9"
   },
   {
    "id": "square-cube-roots-025",
-   "kind": "cbrt_int",
+   "kind": "cbrt_dec",
    "args": [
-    27
+    0.729
    ],
-   "answer": "27"
+   "answer": "0.9"
   },
   {
    "id": "square-cube-roots-026",
    "kind": "cbrt_dec",
    "args": [
-    3,
-    10
+    1.728
    ],
-   "answer": "0.3"
+   "answer": "1.2"
   },
   {
    "id": "square-cube-roots-027",
    "kind": "cbrt_dec",
    "args": [
-    4,
-    10
+    3.375
    ],
-   "answer": "0.4"
+   "answer": "1.5"
   },
   {
    "id": "square-cube-roots-028",
    "kind": "cbrt_dec",
    "args": [
-    5,
-    10
+    4.913
    ],
-   "answer": "0.5"
+   "answer": "1.7"
   },
   {
    "id": "square-cube-roots-029",
-   "kind": "cbrt_dec",
+   "kind": "simplify_rad",
    "args": [
-    6,
-    10
+    72
    ],
-   "answer": "0.6"
+   "answer": "6√2"
   },
   {
    "id": "square-cube-roots-030",
-   "kind": "cbrt_dec",
+   "kind": "simplify_rad",
    "args": [
-    7,
-    10
+    108
    ],
-   "answer": "0.7"
+   "answer": "6√3"
   },
   {
    "id": "square-cube-roots-031",
-   "kind": "cbrt_dec",
+   "kind": "simplify_rad",
    "args": [
-    8,
-    10
+    180
    ],
-   "answer": "0.8"
+   "answer": "6√5"
   },
   {
    "id": "square-cube-roots-032",
-   "kind": "cbrt_frac",
+   "kind": "simplify_rad",
    "args": [
-    -2,
-    3
+    252
    ],
-   "answer": "-2/3"
+   "answer": "6√7"
   },
   {
    "id": "square-cube-roots-033",
-   "kind": "cbrt_frac",
+   "kind": "mul_rad",
    "args": [
-    -4,
-    5
+    18,
+    8
    ],
-   "answer": "-4/5"
+   "answer": "12"
   },
   {
    "id": "square-cube-roots-034",
-   "kind": "cbrt_frac",
+   "kind": "mul_rad",
    "args": [
-    -3,
-    4
+    12,
+    27
    ],
-   "answer": "-3/4"
+   "answer": "18"
   },
   {
    "id": "square-cube-roots-035",
-   "kind": "cbrt_frac",
+   "kind": "mul_rad",
    "args": [
-    5,
-    6
+    32,
+    50
    ],
-   "answer": "5/6"
+   "answer": "40"
   },
   {
    "id": "square-cube-roots-036",
-   "kind": "cbrt_frac",
+   "kind": "mul_rad",
    "args": [
-    -6,
-    7
+    45,
+    20
    ],
-   "answer": "-6/7"
+   "answer": "30"
   },
   {
    "id": "square-cube-roots-037",
-   "kind": "cbrt_frac",
+   "kind": "div_rad",
    "args": [
-    7,
-    8
+    243,
+    3
    ],
-   "answer": "7/8"
+   "answer": "9"
   },
   {
    "id": "square-cube-roots-038",
-   "kind": "mult_square",
+   "kind": "div_rad",
    "args": [
-    72
+    175,
+    7
    ],
-   "answer": "2"
+   "answer": "5"
   },
   {
    "id": "square-cube-roots-039",
+   "kind": "div_rad",
+   "args": [
+    288,
+    2
+   ],
+   "answer": "12"
+  },
+  {
+   "id": "square-cube-roots-040",
+   "kind": "div_rad",
+   "args": [
+    392,
+    8
+   ],
+   "answer": "7"
+  },
+  {
+   "id": "square-cube-roots-041",
+   "kind": "add_like_rad",
+   "args": [
+    3,
+    5,
+    2
+   ],
+   "answer": "8√2"
+  },
+  {
+   "id": "square-cube-roots-042",
+   "kind": "add_like_rad",
+   "args": [
+    4,
+    6,
+    3
+   ],
+   "answer": "10√3"
+  },
+  {
+   "id": "square-cube-roots-043",
+   "kind": "add_like_rad",
+   "args": [
+    5,
+    7,
+    5
+   ],
+   "answer": "12√5"
+  },
+  {
+   "id": "square-cube-roots-044",
+   "kind": "add_like_rad",
+   "args": [
+    6,
+    9,
+    7
+   ],
+   "answer": "15√7"
+  },
+  {
+   "id": "square-cube-roots-045",
+   "kind": "sub_like_rad",
+   "args": [
+    9,
+    4,
+    3
+   ],
+   "answer": "5√3"
+  },
+  {
+   "id": "square-cube-roots-046",
+   "kind": "sub_like_rad",
+   "args": [
+    11,
+    5,
+    2
+   ],
+   "answer": "6√2"
+  },
+  {
+   "id": "square-cube-roots-047",
+   "kind": "sub_like_rad",
+   "args": [
+    13,
+    6,
+    5
+   ],
+   "answer": "7√5"
+  },
+  {
+   "id": "square-cube-roots-048",
+   "kind": "sub_like_rad",
+   "args": [
+    15,
+    7,
+    6
+   ],
+   "answer": "8√6"
+  },
+  {
+   "id": "square-cube-roots-049",
+   "kind": "mult_square",
+   "args": [
+    72
+   ],
+   "answer": "2"
+  },
+  {
+   "id": "square-cube-roots-050",
    "kind": "mult_square",
    "args": [
     108
@@ -331,7 +435,7 @@
    "answer": "3"
   },
   {
-   "id": "square-cube-roots-040",
+   "id": "square-cube-roots-051",
    "kind": "mult_square",
    "args": [
     180
@@ -339,7 +443,7 @@
    "answer": "5"
   },
   {
-   "id": "square-cube-roots-041",
+   "id": "square-cube-roots-052",
    "kind": "mult_square",
    "args": [
     252
@@ -347,23 +451,7 @@
    "answer": "7"
   },
   {
-   "id": "square-cube-roots-042",
-   "kind": "mult_square",
-   "args": [
-    300
-   ],
-   "answer": "3"
-  },
-  {
-   "id": "square-cube-roots-043",
-   "kind": "mult_square",
-   "args": [
-    396
-   ],
-   "answer": "11"
-  },
-  {
-   "id": "square-cube-roots-044",
+   "id": "square-cube-roots-053",
    "kind": "div_square",
    "args": [
     72
@@ -371,7 +459,7 @@
    "answer": "2"
   },
   {
-   "id": "square-cube-roots-045",
+   "id": "square-cube-roots-054",
    "kind": "div_square",
    "args": [
     108
@@ -379,7 +467,7 @@
    "answer": "3"
   },
   {
-   "id": "square-cube-roots-046",
+   "id": "square-cube-roots-055",
    "kind": "div_square",
    "args": [
     180
@@ -387,7 +475,7 @@
    "answer": "5"
   },
   {
-   "id": "square-cube-roots-047",
+   "id": "square-cube-roots-056",
    "kind": "div_square",
    "args": [
     252
@@ -395,23 +483,7 @@
    "answer": "7"
   },
   {
-   "id": "square-cube-roots-048",
-   "kind": "div_square",
-   "args": [
-    300
-   ],
-   "answer": "3"
-  },
-  {
-   "id": "square-cube-roots-049",
-   "kind": "div_square",
-   "args": [
-    396
-   ],
-   "answer": "11"
-  },
-  {
-   "id": "square-cube-roots-050",
+   "id": "square-cube-roots-057",
    "kind": "add_square",
    "args": [
     1500
@@ -419,7 +491,7 @@
    "answer": "21"
   },
   {
-   "id": "square-cube-roots-051",
+   "id": "square-cube-roots-058",
    "kind": "add_square",
    "args": [
     2100
@@ -427,15 +499,7 @@
    "answer": "16"
   },
   {
-   "id": "square-cube-roots-052",
-   "kind": "add_square",
-   "args": [
-    2500
-   ],
-   "answer": "101"
-  },
-  {
-   "id": "square-cube-roots-053",
+   "id": "square-cube-roots-059",
    "kind": "add_square",
    "args": [
     3200
@@ -443,15 +507,7 @@
    "answer": "49"
   },
   {
-   "id": "square-cube-roots-054",
-   "kind": "add_square",
-   "args": [
-    4000
-   ],
-   "answer": "96"
-  },
-  {
-   "id": "square-cube-roots-055",
+   "id": "square-cube-roots-060",
    "kind": "add_square",
    "args": [
     4500
@@ -459,7 +515,7 @@
    "answer": "124"
   },
   {
-   "id": "square-cube-roots-056",
+   "id": "square-cube-roots-061",
    "kind": "sub_square",
    "args": [
     1500
@@ -467,7 +523,7 @@
    "answer": "56"
   },
   {
-   "id": "square-cube-roots-057",
+   "id": "square-cube-roots-062",
    "kind": "sub_square",
    "args": [
     2100
@@ -475,15 +531,7 @@
    "answer": "75"
   },
   {
-   "id": "square-cube-roots-058",
-   "kind": "sub_square",
-   "args": [
-    2500
-   ],
-   "answer": "0"
-  },
-  {
-   "id": "square-cube-roots-059",
+   "id": "square-cube-roots-063",
    "kind": "sub_square",
    "args": [
     3200
@@ -491,44 +539,12 @@
    "answer": "64"
   },
   {
-   "id": "square-cube-roots-060",
-   "kind": "sub_square",
-   "args": [
-    4000
-   ],
-   "answer": "31"
-  },
-  {
-   "id": "square-cube-roots-061",
+   "id": "square-cube-roots-064",
    "kind": "sub_square",
    "args": [
     4500
    ],
    "answer": "11"
-  },
-  {
-   "id": "square-cube-roots-062",
-   "kind": "mult_cube",
-   "args": [
-    24
-   ],
-   "answer": "9"
-  },
-  {
-   "id": "square-cube-roots-063",
-   "kind": "mult_cube",
-   "args": [
-    40
-   ],
-   "answer": "25"
-  },
-  {
-   "id": "square-cube-roots-064",
-   "kind": "mult_cube",
-   "args": [
-    54
-   ],
-   "answer": "4"
   },
   {
    "id": "square-cube-roots-065",
@@ -550,36 +566,20 @@
    "id": "square-cube-roots-067",
    "kind": "mult_cube",
    "args": [
-    135
+    180
    ],
-   "answer": "25"
+   "answer": "150"
   },
   {
    "id": "square-cube-roots-068",
-   "kind": "div_cube",
+   "kind": "mult_cube",
    "args": [
-    24
+    252
    ],
-   "answer": "3"
+   "answer": "294"
   },
   {
    "id": "square-cube-roots-069",
-   "kind": "div_cube",
-   "args": [
-    40
-   ],
-   "answer": "5"
-  },
-  {
-   "id": "square-cube-roots-070",
-   "kind": "div_cube",
-   "args": [
-    54
-   ],
-   "answer": "2"
-  },
-  {
-   "id": "square-cube-roots-071",
    "kind": "div_cube",
    "args": [
     72
@@ -587,7 +587,7 @@
    "answer": "9"
   },
   {
-   "id": "square-cube-roots-072",
+   "id": "square-cube-roots-070",
    "kind": "div_cube",
    "args": [
     108
@@ -595,171 +595,87 @@
    "answer": "4"
   },
   {
-   "id": "square-cube-roots-073",
+   "id": "square-cube-roots-071",
    "kind": "div_cube",
    "args": [
-    135
+    180
    ],
-   "answer": "5"
+   "answer": "180"
+  },
+  {
+   "id": "square-cube-roots-072",
+   "kind": "div_cube",
+   "args": [
+    252
+   ],
+   "answer": "252"
+  },
+  {
+   "id": "square-cube-roots-073",
+   "kind": "add_cube",
+   "args": [
+    2000
+   ],
+   "answer": "197"
   },
   {
    "id": "square-cube-roots-074",
-   "kind": "sqrt_prod",
+   "kind": "add_cube",
    "args": [
-    18,
-    8
+    3000
    ],
-   "answer": "12"
+   "answer": "375"
   },
   {
    "id": "square-cube-roots-075",
-   "kind": "sqrt_prod",
+   "kind": "add_cube",
    "args": [
-    12,
-    27
+    5000
    ],
-   "answer": "18"
+   "answer": "832"
   },
   {
    "id": "square-cube-roots-076",
-   "kind": "sqrt_prod",
+   "kind": "add_cube",
    "args": [
-    32,
-    50
+    7000
    ],
-   "answer": "40"
+   "answer": "1000"
   },
   {
    "id": "square-cube-roots-077",
-   "kind": "sqrt_prod",
+   "kind": "sub_cube",
    "args": [
-    45,
-    20
+    2000
    ],
-   "answer": "30"
+   "answer": "272"
   },
   {
    "id": "square-cube-roots-078",
-   "kind": "sqrt_prod",
+   "kind": "sub_cube",
    "args": [
-    75,
-    12
+    3000
    ],
-   "answer": "30"
+   "answer": "256"
   },
   {
    "id": "square-cube-roots-079",
-   "kind": "sqrt_prod",
+   "kind": "sub_cube",
    "args": [
-    98,
-    18
+    5000
    ],
-   "answer": "42"
+   "answer": "87"
   },
   {
    "id": "square-cube-roots-080",
-   "kind": "sqrt_quot",
+   "kind": "sub_cube",
    "args": [
-    243,
-    3
+    7000
    ],
-   "answer": "9"
+   "answer": "141"
   },
   {
    "id": "square-cube-roots-081",
-   "kind": "sqrt_quot",
-   "args": [
-    175,
-    7
-   ],
-   "answer": "5"
-  },
-  {
-   "id": "square-cube-roots-082",
-   "kind": "sqrt_quot",
-   "args": [
-    288,
-    2
-   ],
-   "answer": "12"
-  },
-  {
-   "id": "square-cube-roots-083",
-   "kind": "sqrt_quot",
-   "args": [
-    392,
-    8
-   ],
-   "answer": "7"
-  },
-  {
-   "id": "square-cube-roots-084",
-   "kind": "sqrt_quot",
-   "args": [
-    432,
-    3
-   ],
-   "answer": "12"
-  },
-  {
-   "id": "square-cube-roots-085",
-   "kind": "sqrt_quot",
-   "args": [
-    605,
-    5
-   ],
-   "answer": "11"
-  },
-  {
-   "id": "square-cube-roots-086",
-   "kind": "digits_sqrt",
-   "args": [
-    1521
-   ],
-   "answer": "2"
-  },
-  {
-   "id": "square-cube-roots-087",
-   "kind": "digits_sqrt",
-   "args": [
-    10201
-   ],
-   "answer": "3"
-  },
-  {
-   "id": "square-cube-roots-088",
-   "kind": "digits_sqrt",
-   "args": [
-    998001
-   ],
-   "answer": "3"
-  },
-  {
-   "id": "square-cube-roots-089",
-   "kind": "digits_sqrt",
-   "args": [
-    1002001
-   ],
-   "answer": "4"
-  },
-  {
-   "id": "square-cube-roots-090",
-   "kind": "digits_sqrt",
-   "args": [
-    12321
-   ],
-   "answer": "3"
-  },
-  {
-   "id": "square-cube-roots-091",
-   "kind": "digits_sqrt",
-   "args": [
-    1234321
-   ],
-   "answer": "4"
-  },
-  {
-   "id": "square-cube-roots-092",
    "kind": "unit_square",
    "args": [
     123
@@ -767,7 +683,7 @@
    "answer": "9"
   },
   {
-   "id": "square-cube-roots-093",
+   "id": "square-cube-roots-082",
    "kind": "unit_square",
    "args": [
     247
@@ -775,7 +691,7 @@
    "answer": "9"
   },
   {
-   "id": "square-cube-roots-094",
+   "id": "square-cube-roots-083",
    "kind": "unit_square",
    "args": [
     356
@@ -783,233 +699,316 @@
    "answer": "6"
   },
   {
-   "id": "square-cube-roots-095",
+   "id": "square-cube-roots-084",
    "kind": "unit_square",
    "args": [
-    468
-   ],
-   "answer": "4"
-  },
-  {
-   "id": "square-cube-roots-096",
-   "kind": "unit_square",
-   "args": [
-    579
+    489
    ],
    "answer": "1"
   },
   {
-   "id": "square-cube-roots-097",
-   "kind": "unit_square",
+   "id": "square-cube-roots-085",
+   "kind": "unit_cube",
    "args": [
-    684
+    123
+   ],
+   "answer": "7"
+  },
+  {
+   "id": "square-cube-roots-086",
+   "kind": "unit_cube",
+   "args": [
+    247
+   ],
+   "answer": "3"
+  },
+  {
+   "id": "square-cube-roots-087",
+   "kind": "unit_cube",
+   "args": [
+    356
    ],
    "answer": "6"
   },
   {
-   "id": "square-cube-roots-098",
+   "id": "square-cube-roots-088",
+   "kind": "unit_cube",
+   "args": [
+    489
+   ],
+   "answer": "9"
+  },
+  {
+   "id": "square-cube-roots-089",
+   "kind": "digits_sqrt",
+   "args": [
+    1521
+   ],
+   "answer": "2"
+  },
+  {
+   "id": "square-cube-roots-090",
+   "kind": "digits_sqrt",
+   "args": [
+    10201
+   ],
+   "answer": "3"
+  },
+  {
+   "id": "square-cube-roots-091",
+   "kind": "digits_sqrt",
+   "args": [
+    998001
+   ],
+   "answer": "3"
+  },
+  {
+   "id": "square-cube-roots-092",
+   "kind": "digits_sqrt",
+   "args": [
+    1234321
+   ],
+   "answer": "4"
+  },
+  {
+   "id": "square-cube-roots-093",
    "kind": "square5",
    "args": [
-    3
+    35
    ],
    "answer": "1225"
   },
   {
-   "id": "square-cube-roots-099",
+   "id": "square-cube-roots-094",
    "kind": "square5",
    "args": [
-    4
+    45
    ],
    "answer": "2025"
   },
   {
-   "id": "square-cube-roots-100",
+   "id": "square-cube-roots-095",
    "kind": "square5",
    "args": [
-    6
+    65
    ],
    "answer": "4225"
   },
   {
-   "id": "square-cube-roots-101",
+   "id": "square-cube-roots-096",
    "kind": "square5",
    "args": [
-    7
-   ],
-   "answer": "5625"
-  },
-  {
-   "id": "square-cube-roots-102",
-   "kind": "square5",
-   "args": [
-    8
+    85
    ],
    "answer": "7225"
   },
   {
-   "id": "square-cube-roots-103",
-   "kind": "square5",
+   "id": "square-cube-roots-097",
+   "kind": "square_near",
    "args": [
-    9
+    98,
+    100
    ],
-   "answer": "9025"
+   "answer": "9604"
+  },
+  {
+   "id": "square-cube-roots-098",
+   "kind": "square_near",
+   "args": [
+    102,
+    100
+   ],
+   "answer": "10404"
+  },
+  {
+   "id": "square-cube-roots-099",
+   "kind": "square_near",
+   "args": [
+    97,
+    100
+   ],
+   "answer": "9409"
+  },
+  {
+   "id": "square-cube-roots-100",
+   "kind": "square_near",
+   "args": [
+    103,
+    100
+   ],
+   "answer": "10609"
+  },
+  {
+   "id": "square-cube-roots-101",
+   "kind": "cube_near",
+   "args": [
+    12
+   ],
+   "answer": "1728"
+  },
+  {
+   "id": "square-cube-roots-102",
+   "kind": "cube_near",
+   "args": [
+    15
+   ],
+   "answer": "3375"
+  },
+  {
+   "id": "square-cube-roots-103",
+   "kind": "cube_near",
+   "args": [
+    18
+   ],
+   "answer": "5832"
   },
   {
    "id": "square-cube-roots-104",
-   "kind": "diff_sq",
+   "kind": "cube_near",
    "args": [
-    87,
-    13
+    21
    ],
-   "answer": "7400"
+   "answer": "9261"
   },
   {
    "id": "square-cube-roots-105",
-   "kind": "diff_sq",
+   "kind": "compare_sqrt",
    "args": [
-    64,
-    36
+    7,
+    5
    ],
-   "answer": "2800"
+   "answer": ">"
   },
   {
    "id": "square-cube-roots-106",
-   "kind": "diff_sq",
+   "kind": "compare_sqrt",
    "args": [
-    105,
-    95
+    11,
+    13
    ],
-   "answer": "2000"
+   "answer": "<"
   },
   {
    "id": "square-cube-roots-107",
-   "kind": "diff_sq",
+   "kind": "compare_sqrt",
    "args": [
-    123,
-    77
+    17,
+    15
    ],
-   "answer": "9200"
+   "answer": ">"
   },
   {
    "id": "square-cube-roots-108",
-   "kind": "diff_sq",
+   "kind": "compare_sqrt",
    "args": [
-    58,
-    42
+    21,
+    19
    ],
-   "answer": "1600"
+   "answer": ">"
   },
   {
    "id": "square-cube-roots-109",
-   "kind": "diff_sq",
+   "kind": "nested_sqrt",
    "args": [
-    91,
-    9
+    9,
+    4
    ],
-   "answer": "8200"
+   "answer": "5"
   },
   {
    "id": "square-cube-roots-110",
-   "kind": "simplify_rad",
+   "kind": "nested_sqrt",
    "args": [
-    72
+    16,
+    9
    ],
-   "answer": "6√2"
+   "answer": "7"
   },
   {
    "id": "square-cube-roots-111",
-   "kind": "simplify_rad",
+   "kind": "nested_sqrt",
    "args": [
-    108
+    25,
+    16
    ],
-   "answer": "6√3"
+   "answer": "9"
   },
   {
    "id": "square-cube-roots-112",
-   "kind": "simplify_rad",
+   "kind": "nested_sqrt",
    "args": [
-    180
+    36,
+    25
    ],
-   "answer": "6√5"
+   "answer": "11"
   },
   {
    "id": "square-cube-roots-113",
-   "kind": "simplify_rad",
+   "kind": "sqrt_identity",
    "args": [
-    252
+    4,
+    25
    ],
-   "answer": "6√7"
+   "answer": "7"
   },
   {
    "id": "square-cube-roots-114",
-   "kind": "simplify_rad",
+   "kind": "sqrt_identity",
    "args": [
-    300
+    9,
+    49
    ],
-   "answer": "10√3"
+   "answer": "10"
   },
   {
    "id": "square-cube-roots-115",
-   "kind": "simplify_rad",
+   "kind": "sqrt_identity",
    "args": [
-    396
+    16,
+    81
    ],
-   "answer": "6√11"
+   "answer": "13"
   },
   {
    "id": "square-cube-roots-116",
-   "kind": "combined_root",
+   "kind": "sqrt_identity",
    "args": [
-    3,
-    100,
-    2,
-    10
+    25,
+    121
    ],
-   "answer": "0.23"
+   "answer": "16"
   },
   {
    "id": "square-cube-roots-117",
-   "kind": "combined_root",
+   "kind": "area_square",
    "args": [
-    4,
-    100,
-    3,
-    10
+    12
    ],
-   "answer": "0.34"
+   "answer": "144 sq m"
   },
   {
    "id": "square-cube-roots-118",
-   "kind": "combined_root",
+   "kind": "area_square",
    "args": [
-    5,
-    100,
-    4,
-    10
+    15
    ],
-   "answer": "0.45"
+   "answer": "225 sq m"
   },
   {
    "id": "square-cube-roots-119",
-   "kind": "combined_root",
+   "kind": "area_square",
    "args": [
-    12,
-    100,
-    5,
-    10
+    18
    ],
-   "answer": "0.62"
+   "answer": "324 sq m"
   },
   {
    "id": "square-cube-roots-120",
-   "kind": "combined_root",
+   "kind": "area_square",
    "args": [
-    7,
-    100,
-    6,
-    10
+    21
    ],
-   "answer": "0.67"
+   "answer": "441 sq m"
   }
  ]
 }
