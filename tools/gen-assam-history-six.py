@@ -548,6 +548,41 @@ NO_YEAR = (
 )
 
 
+EN_REPLACE = {
+    "the": "which of the following",
+    "a": "what",
+    "an": "what",
+}
+EN_APPEND = {
+    "by": "whom", "of": "whom", "in": "what", "on": "what", "to": "what",
+    "from": "where", "with": "what", "at": "what", "for": "what",
+    "about": "what", "between": "whom", "among": "whom",
+    "it": "did what", "they": "did what", "he": "did what", "she": "did what",
+    "record": "what", "meant": "what", "called": "what",
+    "rulers": "did what", "ruler": "did what", "denoted": "what",
+    "was": "which of the following", "were": "which of the following",
+    "is": "which of the following", "are": "which of the following",
+}
+
+
+def ensure_qmark(text, lang):
+    text = str(text).strip()
+    if not text or text.endswith("?"):
+        return text
+    if text.endswith(".") or text.endswith("।"):
+        text = text[:-1].rstrip()
+    if lang == "en":
+        if text.endswith("in the year"):
+            return text[:-len("the year")].rstrip() + " which year?"
+        words = text.split()
+        last = words[-1].lower() if words else ""
+        if last in EN_REPLACE:
+            return " ".join(words[:-1]) + " " + EN_REPLACE[last] + "?"
+        if last in EN_APPEND:
+            return text + " " + EN_APPEND[last] + "?"
+    return text + "?"
+
+
 def cap(x):
     return x[:1].upper() + x[1:] if x else x
 
@@ -775,6 +810,8 @@ def build_topic(topic, hub_items, seen_global):
     seen = set()
 
     def add(q):
+        q["q"]["en"] = ensure_qmark(q["q"]["en"], "en")
+        q["q"]["as"] = ensure_qmark(q["q"]["as"], "as")
         key = norm(q["q"]["en"])
         if not key or key in seen or key in seen_global:
             return False
