@@ -45,6 +45,27 @@ A generated answer is not trusted just because the writer stored it. The
 verifier must recompute it from the same numbers, and the audit must show the
 answer in the explanation. Samples are hand-solved and listed in the manifest.
 
+### Wikipedia-first answer verification (owner rule, 29 November 2026)
+
+This is a permanent condition for every question bank, including maths and
+language banks. It is not optional and it is not satisfied by a structural
+audit alone.
+
+- Every answer and every explanation must be factually correct, not merely
+  consistent with the stored key.
+- After drafting an item, verify the fact, rule or answer against Wikipedia
+  (English or Assamese) whenever a relevant article exists. Record the article
+  title and URL in the batch notes or verification manifest.
+- If Wikipedia has no relevant article, or the article does not settle the
+  point, verify against a second authoritative source (official notification,
+  government portal, standard textbook). Only then may you rely on your own
+  worked solution or data, and you must record that Wikipedia had no article.
+- For maths, recompute every numeric answer independently from the stem. For
+  language and general-studies items, confirm the grammatical rule or fact and
+  confirm that the explanation names the correct option.
+- A batch is not complete until every item has passed this check. Do not ship
+  guessed or unverified answers.
+
 ## Web Push notifications — how the pieces fit
 
 The header bell shows the same items as the browser notifications, so there is
