@@ -1,0 +1,956 @@
+{
+ "leaf": "direction-sense",
+ "target": 100,
+ "items": [
+  {
+   "id": "direction-sense-001",
+   "kind": "dir_sum",
+   "args": {
+    "x": 3,
+    "y": 4
+   },
+   "answer": "7 km"
+  },
+  {
+   "id": "direction-sense-002",
+   "kind": "dir_sum",
+   "args": {
+    "x": 5,
+    "y": 7
+   },
+   "answer": "12 km"
+  },
+  {
+   "id": "direction-sense-003",
+   "kind": "dir_sum",
+   "args": {
+    "x": 6,
+    "y": 9
+   },
+   "answer": "15 km"
+  },
+  {
+   "id": "direction-sense-004",
+   "kind": "dir_sum",
+   "args": {
+    "x": 8,
+    "y": 5
+   },
+   "answer": "13 km"
+  },
+  {
+   "id": "direction-sense-005",
+   "kind": "dir_sum",
+   "args": {
+    "x": 4,
+    "y": 11
+   },
+   "answer": "15 km"
+  },
+  {
+   "id": "direction-sense-006",
+   "kind": "dir_sum",
+   "args": {
+    "x": 7,
+    "y": 8
+   },
+   "answer": "15 km"
+  },
+  {
+   "id": "direction-sense-007",
+   "kind": "dir_sum",
+   "args": {
+    "x": 9,
+    "y": 6
+   },
+   "answer": "15 km"
+  },
+  {
+   "id": "direction-sense-008",
+   "kind": "dir_sum",
+   "args": {
+    "x": 12,
+    "y": 5
+   },
+   "answer": "17 km"
+  },
+  {
+   "id": "direction-sense-009",
+   "kind": "dir_sum",
+   "args": {
+    "x": 10,
+    "y": 7
+   },
+   "answer": "17 km"
+  },
+  {
+   "id": "direction-sense-010",
+   "kind": "dir_sum",
+   "args": {
+    "x": 13,
+    "y": 8
+   },
+   "answer": "21 km"
+  },
+  {
+   "id": "direction-sense-011",
+   "kind": "dir_diff",
+   "args": {
+    "x": 12,
+    "y": 5
+   },
+   "answer": "7 km"
+  },
+  {
+   "id": "direction-sense-012",
+   "kind": "dir_diff",
+   "args": {
+    "x": 15,
+    "y": 6
+   },
+   "answer": "9 km"
+  },
+  {
+   "id": "direction-sense-013",
+   "kind": "dir_diff",
+   "args": {
+    "x": 18,
+    "y": 7
+   },
+   "answer": "11 km"
+  },
+  {
+   "id": "direction-sense-014",
+   "kind": "dir_diff",
+   "args": {
+    "x": 20,
+    "y": 9
+   },
+   "answer": "11 km"
+  },
+  {
+   "id": "direction-sense-015",
+   "kind": "dir_diff",
+   "args": {
+    "x": 14,
+    "y": 8
+   },
+   "answer": "6 km"
+  },
+  {
+   "id": "direction-sense-016",
+   "kind": "dir_diff",
+   "args": {
+    "x": 16,
+    "y": 9
+   },
+   "answer": "7 km"
+  },
+  {
+   "id": "direction-sense-017",
+   "kind": "dir_diff",
+   "args": {
+    "x": 22,
+    "y": 7
+   },
+   "answer": "15 km"
+  },
+  {
+   "id": "direction-sense-018",
+   "kind": "dir_diff",
+   "args": {
+    "x": 25,
+    "y": 10
+   },
+   "answer": "15 km"
+  },
+  {
+   "id": "direction-sense-019",
+   "kind": "dir_diff",
+   "args": {
+    "x": 19,
+    "y": 6
+   },
+   "answer": "13 km"
+  },
+  {
+   "id": "direction-sense-020",
+   "kind": "dir_diff",
+   "args": {
+    "x": 24,
+    "y": 11
+   },
+   "answer": "13 km"
+  },
+  {
+   "id": "direction-sense-021",
+   "kind": "dir_pyth",
+   "args": {
+    "x": 3,
+    "y": 4
+   },
+   "answer": "5 km"
+  },
+  {
+   "id": "direction-sense-022",
+   "kind": "dir_pyth",
+   "args": {
+    "x": 6,
+    "y": 8
+   },
+   "answer": "10 km"
+  },
+  {
+   "id": "direction-sense-023",
+   "kind": "dir_pyth",
+   "args": {
+    "x": 5,
+    "y": 12
+   },
+   "answer": "13 km"
+  },
+  {
+   "id": "direction-sense-024",
+   "kind": "dir_pyth",
+   "args": {
+    "x": 9,
+    "y": 12
+   },
+   "answer": "15 km"
+  },
+  {
+   "id": "direction-sense-025",
+   "kind": "dir_pyth",
+   "args": {
+    "x": 8,
+    "y": 15
+   },
+   "answer": "17 km"
+  },
+  {
+   "id": "direction-sense-026",
+   "kind": "dir_pyth",
+   "args": {
+    "x": 7,
+    "y": 24
+   },
+   "answer": "25 km"
+  },
+  {
+   "id": "direction-sense-027",
+   "kind": "dir_pyth",
+   "args": {
+    "x": 12,
+    "y": 16
+   },
+   "answer": "20 km"
+  },
+  {
+   "id": "direction-sense-028",
+   "kind": "dir_pyth",
+   "args": {
+    "x": 10,
+    "y": 24
+   },
+   "answer": "26 km"
+  },
+  {
+   "id": "direction-sense-029",
+   "kind": "dir_pyth",
+   "args": {
+    "x": 20,
+    "y": 21
+   },
+   "answer": "29 km"
+  },
+  {
+   "id": "direction-sense-030",
+   "kind": "dir_pyth",
+   "args": {
+    "x": 9,
+    "y": 40
+   },
+   "answer": "41 km"
+  },
+  {
+   "id": "direction-sense-031",
+   "kind": "dir_turn",
+   "args": {
+    "d": "north",
+    "side": "right"
+   },
+   "answer": "east"
+  },
+  {
+   "id": "direction-sense-032",
+   "kind": "dir_turn",
+   "args": {
+    "d": "east",
+    "side": "left"
+   },
+   "answer": "north"
+  },
+  {
+   "id": "direction-sense-033",
+   "kind": "dir_turn",
+   "args": {
+    "d": "south",
+    "side": "right"
+   },
+   "answer": "west"
+  },
+  {
+   "id": "direction-sense-034",
+   "kind": "dir_turn",
+   "args": {
+    "d": "west",
+    "side": "left"
+   },
+   "answer": "south"
+  },
+  {
+   "id": "direction-sense-035",
+   "kind": "dir_turn",
+   "args": {
+    "d": "north",
+    "side": "left"
+   },
+   "answer": "west"
+  },
+  {
+   "id": "direction-sense-036",
+   "kind": "dir_turn",
+   "args": {
+    "d": "south",
+    "side": "right"
+   },
+   "answer": "west"
+  },
+  {
+   "id": "direction-sense-037",
+   "kind": "dir_turn",
+   "args": {
+    "d": "east",
+    "side": "left"
+   },
+   "answer": "north"
+  },
+  {
+   "id": "direction-sense-038",
+   "kind": "dir_turn",
+   "args": {
+    "d": "west",
+    "side": "right"
+   },
+   "answer": "north"
+  },
+  {
+   "id": "direction-sense-039",
+   "kind": "dir_turn",
+   "args": {
+    "d": "north",
+    "side": "right"
+   },
+   "answer": "east"
+  },
+  {
+   "id": "direction-sense-040",
+   "kind": "dir_turn",
+   "args": {
+    "d": "east",
+    "side": "left"
+   },
+   "answer": "north"
+  },
+  {
+   "id": "direction-sense-041",
+   "kind": "dir_three_dist",
+   "args": {
+    "x": 3,
+    "y": 4,
+    "d": "north"
+   },
+   "answer": "4 km"
+  },
+  {
+   "id": "direction-sense-042",
+   "kind": "dir_three_dist",
+   "args": {
+    "x": 5,
+    "y": 8,
+    "d": "south"
+   },
+   "answer": "8 km"
+  },
+  {
+   "id": "direction-sense-043",
+   "kind": "dir_three_dist",
+   "args": {
+    "x": 6,
+    "y": 9,
+    "d": "east"
+   },
+   "answer": "9 km"
+  },
+  {
+   "id": "direction-sense-044",
+   "kind": "dir_three_dist",
+   "args": {
+    "x": 7,
+    "y": 10,
+    "d": "west"
+   },
+   "answer": "10 km"
+  },
+  {
+   "id": "direction-sense-045",
+   "kind": "dir_three_dist",
+   "args": {
+    "x": 4,
+    "y": 12,
+    "d": "north"
+   },
+   "answer": "12 km"
+  },
+  {
+   "id": "direction-sense-046",
+   "kind": "dir_three_dist",
+   "args": {
+    "x": 8,
+    "y": 5,
+    "d": "south"
+   },
+   "answer": "5 km"
+  },
+  {
+   "id": "direction-sense-047",
+   "kind": "dir_three_dist",
+   "args": {
+    "x": 9,
+    "y": 6,
+    "d": "east"
+   },
+   "answer": "6 km"
+  },
+  {
+   "id": "direction-sense-048",
+   "kind": "dir_three_dist",
+   "args": {
+    "x": 10,
+    "y": 7,
+    "d": "west"
+   },
+   "answer": "7 km"
+  },
+  {
+   "id": "direction-sense-049",
+   "kind": "dir_three_dist",
+   "args": {
+    "x": 12,
+    "y": 4,
+    "d": "north"
+   },
+   "answer": "4 km"
+  },
+  {
+   "id": "direction-sense-050",
+   "kind": "dir_three_dist",
+   "args": {
+    "x": 11,
+    "y": 8,
+    "d": "east"
+   },
+   "answer": "8 km"
+  },
+  {
+   "id": "direction-sense-051",
+   "kind": "dir_three_dir",
+   "args": {
+    "x": 4,
+    "y": 6,
+    "d": "north"
+   },
+   "answer": "east"
+  },
+  {
+   "id": "direction-sense-052",
+   "kind": "dir_three_dir",
+   "args": {
+    "x": 6,
+    "y": 9,
+    "d": "south"
+   },
+   "answer": "west"
+  },
+  {
+   "id": "direction-sense-053",
+   "kind": "dir_three_dir",
+   "args": {
+    "x": 5,
+    "y": 12,
+    "d": "east"
+   },
+   "answer": "south"
+  },
+  {
+   "id": "direction-sense-054",
+   "kind": "dir_three_dir",
+   "args": {
+    "x": 8,
+    "y": 7,
+    "d": "west"
+   },
+   "answer": "north"
+  },
+  {
+   "id": "direction-sense-055",
+   "kind": "dir_three_dir",
+   "args": {
+    "x": 9,
+    "y": 5,
+    "d": "north"
+   },
+   "answer": "east"
+  },
+  {
+   "id": "direction-sense-056",
+   "kind": "dir_three_dir",
+   "args": {
+    "x": 7,
+    "y": 10,
+    "d": "south"
+   },
+   "answer": "west"
+  },
+  {
+   "id": "direction-sense-057",
+   "kind": "dir_three_dir",
+   "args": {
+    "x": 10,
+    "y": 4,
+    "d": "east"
+   },
+   "answer": "south"
+  },
+  {
+   "id": "direction-sense-058",
+   "kind": "dir_three_dir",
+   "args": {
+    "x": 12,
+    "y": 8,
+    "d": "west"
+   },
+   "answer": "north"
+  },
+  {
+   "id": "direction-sense-059",
+   "kind": "dir_three_dir",
+   "args": {
+    "x": 6,
+    "y": 11,
+    "d": "north"
+   },
+   "answer": "east"
+  },
+  {
+   "id": "direction-sense-060",
+   "kind": "dir_three_dir",
+   "args": {
+    "x": 11,
+    "y": 6,
+    "d": "east"
+   },
+   "answer": "south"
+  },
+  {
+   "id": "direction-sense-061",
+   "kind": "dir_pyth",
+   "args": {
+    "x": 3,
+    "y": 4
+   },
+   "answer": "5 km"
+  },
+  {
+   "id": "direction-sense-062",
+   "kind": "dir_pyth",
+   "args": {
+    "x": 6,
+    "y": 8
+   },
+   "answer": "10 km"
+  },
+  {
+   "id": "direction-sense-063",
+   "kind": "dir_pyth",
+   "args": {
+    "x": 5,
+    "y": 12
+   },
+   "answer": "13 km"
+  },
+  {
+   "id": "direction-sense-064",
+   "kind": "dir_pyth",
+   "args": {
+    "x": 8,
+    "y": 15
+   },
+   "answer": "17 km"
+  },
+  {
+   "id": "direction-sense-065",
+   "kind": "dir_pyth",
+   "args": {
+    "x": 7,
+    "y": 24
+   },
+   "answer": "25 km"
+  },
+  {
+   "id": "direction-sense-066",
+   "kind": "dir_pyth",
+   "args": {
+    "x": 9,
+    "y": 12
+   },
+   "answer": "15 km"
+  },
+  {
+   "id": "direction-sense-067",
+   "kind": "dir_pyth",
+   "args": {
+    "x": 12,
+    "y": 16
+   },
+   "answer": "20 km"
+  },
+  {
+   "id": "direction-sense-068",
+   "kind": "dir_pyth",
+   "args": {
+    "x": 10,
+    "y": 24
+   },
+   "answer": "26 km"
+  },
+  {
+   "id": "direction-sense-069",
+   "kind": "dir_pyth",
+   "args": {
+    "x": 20,
+    "y": 21
+   },
+   "answer": "29 km"
+  },
+  {
+   "id": "direction-sense-070",
+   "kind": "dir_pyth",
+   "args": {
+    "x": 9,
+    "y": 40
+   },
+   "answer": "41 km"
+  },
+  {
+   "id": "direction-sense-071",
+   "kind": "dir_shadow",
+   "args": {
+    "sunrise": true
+   },
+   "answer": "west"
+  },
+  {
+   "id": "direction-sense-072",
+   "kind": "dir_shadow",
+   "args": {
+    "sunrise": false
+   },
+   "answer": "east"
+  },
+  {
+   "id": "direction-sense-073",
+   "kind": "dir_shadow",
+   "args": {
+    "sunrise": true
+   },
+   "answer": "west"
+  },
+  {
+   "id": "direction-sense-074",
+   "kind": "dir_shadow",
+   "args": {
+    "sunrise": false
+   },
+   "answer": "east"
+  },
+  {
+   "id": "direction-sense-075",
+   "kind": "dir_shadow",
+   "args": {
+    "sunrise": true
+   },
+   "answer": "west"
+  },
+  {
+   "id": "direction-sense-076",
+   "kind": "dir_shadow",
+   "args": {
+    "sunrise": false
+   },
+   "answer": "east"
+  },
+  {
+   "id": "direction-sense-077",
+   "kind": "dir_shadow",
+   "args": {
+    "sunrise": true
+   },
+   "answer": "west"
+  },
+  {
+   "id": "direction-sense-078",
+   "kind": "dir_shadow",
+   "args": {
+    "sunrise": false
+   },
+   "answer": "east"
+  },
+  {
+   "id": "direction-sense-079",
+   "kind": "dir_shadow",
+   "args": {
+    "sunrise": true
+   },
+   "answer": "west"
+  },
+  {
+   "id": "direction-sense-080",
+   "kind": "dir_shadow",
+   "args": {
+    "sunrise": false
+   },
+   "answer": "east"
+  },
+  {
+   "id": "direction-sense-081",
+   "kind": "dir_turns",
+   "args": {
+    "d": "north",
+    "a1": 90,
+    "cw1": true,
+    "a2": 180,
+    "cw2": false
+   },
+   "answer": "west"
+  },
+  {
+   "id": "direction-sense-082",
+   "kind": "dir_turns",
+   "args": {
+    "d": "east",
+    "a1": 90,
+    "cw1": false,
+    "a2": 90,
+    "cw2": false
+   },
+   "answer": "west"
+  },
+  {
+   "id": "direction-sense-083",
+   "kind": "dir_turns",
+   "args": {
+    "d": "south",
+    "a1": 180,
+    "cw1": true,
+    "a2": 90,
+    "cw2": true
+   },
+   "answer": "east"
+  },
+  {
+   "id": "direction-sense-084",
+   "kind": "dir_turns",
+   "args": {
+    "d": "west",
+    "a1": 90,
+    "cw1": true,
+    "a2": 90,
+    "cw2": true
+   },
+   "answer": "east"
+  },
+  {
+   "id": "direction-sense-085",
+   "kind": "dir_turns",
+   "args": {
+    "d": "north",
+    "a1": 270,
+    "cw1": true,
+    "a2": 90,
+    "cw2": false
+   },
+   "answer": "south"
+  },
+  {
+   "id": "direction-sense-086",
+   "kind": "dir_turns",
+   "args": {
+    "d": "south",
+    "a1": 180,
+    "cw1": false,
+    "a2": 90,
+    "cw2": true
+   },
+   "answer": "east"
+  },
+  {
+   "id": "direction-sense-087",
+   "kind": "dir_turns",
+   "args": {
+    "d": "east",
+    "a1": 90,
+    "cw1": false,
+    "a2": 180,
+    "cw2": true
+   },
+   "answer": "south"
+  },
+  {
+   "id": "direction-sense-088",
+   "kind": "dir_turns",
+   "args": {
+    "d": "west",
+    "a1": 270,
+    "cw1": false,
+    "a2": 90,
+    "cw2": true
+   },
+   "answer": "east"
+  },
+  {
+   "id": "direction-sense-089",
+   "kind": "dir_turns",
+   "args": {
+    "d": "north",
+    "a1": 180,
+    "cw1": true,
+    "a2": 270,
+    "cw2": false
+   },
+   "answer": "west"
+  },
+  {
+   "id": "direction-sense-090",
+   "kind": "dir_turns",
+   "args": {
+    "d": "east",
+    "a1": 90,
+    "cw1": true,
+    "a2": 270,
+    "cw2": true
+   },
+   "answer": "east"
+  },
+  {
+   "id": "direction-sense-091",
+   "kind": "dir_net",
+   "args": {
+    "x": 4,
+    "y": 3,
+    "mode": "closed"
+   },
+   "answer": "0 km"
+  },
+  {
+   "id": "direction-sense-092",
+   "kind": "dir_net",
+   "args": {
+    "x": 6,
+    "y": 5,
+    "mode": "open"
+   },
+   "answer": "1 km"
+  },
+  {
+   "id": "direction-sense-093",
+   "kind": "dir_net",
+   "args": {
+    "x": 8,
+    "y": 7,
+    "mode": "closed"
+   },
+   "answer": "0 km"
+  },
+  {
+   "id": "direction-sense-094",
+   "kind": "dir_net",
+   "args": {
+    "x": 5,
+    "y": 9,
+    "mode": "open"
+   },
+   "answer": "4 km"
+  },
+  {
+   "id": "direction-sense-095",
+   "kind": "dir_net",
+   "args": {
+    "x": 7,
+    "y": 4,
+    "mode": "closed"
+   },
+   "answer": "0 km"
+  },
+  {
+   "id": "direction-sense-096",
+   "kind": "dir_net",
+   "args": {
+    "x": 9,
+    "y": 8,
+    "mode": "open"
+   },
+   "answer": "1 km"
+  },
+  {
+   "id": "direction-sense-097",
+   "kind": "dir_net",
+   "args": {
+    "x": 10,
+    "y": 6,
+    "mode": "closed"
+   },
+   "answer": "0 km"
+  },
+  {
+   "id": "direction-sense-098",
+   "kind": "dir_net",
+   "args": {
+    "x": 12,
+    "y": 5,
+    "mode": "open"
+   },
+   "answer": "7 km"
+  },
+  {
+   "id": "direction-sense-099",
+   "kind": "dir_net",
+   "args": {
+    "x": 6,
+    "y": 11,
+    "mode": "closed"
+   },
+   "answer": "0 km"
+  },
+  {
+   "id": "direction-sense-100",
+   "kind": "dir_net",
+   "args": {
+    "x": 8,
+    "y": 13,
+    "mode": "open"
+   },
+   "answer": "5 km"
+  }
+ ]
+}

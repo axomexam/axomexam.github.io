@@ -1,14 +1,16 @@
 # Assam Police Combo — Verbal Reasoning verification (Nov 2026)
 
 Banks verified: `number-alphabet-series`, `coding-decoding`, `analogy`,
-`classification` — 100 bilingual items each (400 total).
+`classification`, `blood-relations`, `direction-sense`, `ranking-ordering` —
+100 bilingual items each (700 total).
 
 ## Method
 
 1. **Rule-based items are recomputed, not trusted.** `tools/verify-combo-verbal-4.py`
    rebuilds every series, coding, number-analogy and letter-analogy answer from
-   the rule stored in the manifest. It also checks that exactly one classification
-   option breaks the stated property.
+   the rule stored in the manifest. `tools/verify-combo-verbal-3.py` does the
+   same for blood relations, direction sense and ranking. Both check that exactly
+   one option satisfies the stated rule.
 2. **Factual relations are checked against Wikipedia.** The tables below record
    the article used and the sentence that settles the fact.
 3. **No Wikipedia article?** The item is either a definitional reasoning rule
@@ -31,6 +33,37 @@ Banks verified: `number-alphabet-series`, `coding-decoding`, `analogy`,
 - **Multiple** — <https://en.wikipedia.org/wiki/Multiple_(mathematics)>
   > “a multiple is the product of any quantity and an integer.”
   Used for `class_multiple` and `class_relation` multiple items.
+
+### Kinship terms (blood relations)
+
+- **Sibling** — <https://en.wikipedia.org/wiki/Sibling>
+  > “A sibling is a relative that shares at least one parent with the other person. A male sibling is a brother, and a female sibling is a sister.”
+- **Grandparent** — <https://en.wikipedia.org/wiki/Grandparent>
+  > “Grandparents … are the parents of a person's father or mother.”
+- **Uncle** — <https://en.wikipedia.org/wiki/Uncle>
+  > “An uncle is usually defined as a male relative who is a sibling of a parent.”
+- **Aunt** — <https://en.wikipedia.org/wiki/Aunt>
+  > “An aunt is a female individual who is a sibling of a parent or married to a sibling of a parent.”
+- **Niece / nephew** — <https://en.wikipedia.org/wiki/Niece_and_nephew>
+  > “a niece or nephew is a child of an individual's sibling or sibling-in-law. A niece is female and a nephew is male.”
+- **Cousin** — <https://en.wikipedia.org/wiki/Cousin>
+  > “A cousin is a relative who is the child of a parent's sibling.”
+- **In-laws** — <https://en.wikipedia.org/wiki/Affinity_(law)>
+  > “affinity is the kinship relationship created or that exists between two people as a result of someone's marriage.”
+- Every blood-relation item now states the gender of the person asked about
+  (for example, “C is the son of B”), so “nephew” and “niece” are not guessed.
+
+### Direction and geometry
+
+- **Cardinal directions** — <https://en.wikipedia.org/wiki/Cardinal_direction>
+  > “The four cardinal directions or cardinal points are the four main compass directions: north (N), east (E), south (S), and west (W).”
+- **Pythagorean theorem** — <https://en.wikipedia.org/wiki/Pythagorean_theorem>
+  > “the area of the square whose side is the hypotenuse is equal to the sum of the areas of the squares on the other two sides.”
+- **Clockwise / anticlockwise** — <https://en.wikipedia.org/wiki/Clockwise>
+  > “Clockwise motion proceeds in the same direction as a clock's hands relative to the observer … The opposite sense … is anticlockwise (ACW) or counterclockwise (CCW).”
+- Shadow items use the standard sunrise/sunset fact: the sun rises in the east and
+  sets in the west, so a morning shadow falls west and an evening shadow falls east.
+  The direction the person faces does not change the shadow direction.
 
 ### Country : capital (analogy 061–070)
 
@@ -117,13 +150,23 @@ Banks verified: `number-alphabet-series`, `coding-decoding`, `analogy`,
 - Classification word/letter/profession/unit items: exactly one option differs
   from the other three by the stated category; the verifier recomputes the
   majority category and rejects a second valid answer.
+- All `blood-relations` chains: every answer is rebuilt from the stored relation
+  tag; the wording states each relevant gender, so one relation is exact.
+- All `direction-sense` items: coordinates, Pythagoras, turns and shadows are
+  recomputed; all Pythagorean distances use integer triples.
+- All `ranking-ordering` items: totals, between-counts, interchange ranks and
+  middle positions are recomputed with the standard row/rank formulas.
 
 ## QA results
 
-- 400/400 items have four distinct options in both languages.
-- 400/400 keys are balanced: 25 A, 25 B, 25 C, 25 D per bank.
-- 400/400 explanations print the correct option in English and Assamese.
+- 700/700 items have four distinct options in both languages.
+- 700/700 keys are balanced: 25 A, 25 B, 25 C, 25 D per bank.
+- 700/700 explanations print the correct option in English and Assamese.
 - 0 duplicate stems inside each bank; 0 exact duplicate stems elsewhere under
   `data/` after the final rewrite.
 - 0 items where a second option also satisfies the stated relation/property.
-- Static pages: 100 `qa-item` blocks on each of the eight EN/AS leaf pages.
+- Static pages: 100 `qa-item` blocks on each of the fourteen EN/AS leaf pages.
+- Final audit corrections: nephew/niece questions now state the child's gender;
+  direction turn explanations name the net clockwise/anticlockwise rotation;
+  ranking ordinals use 1st/2nd/3rd/… rather than “1th/2th/3th”; Assamese
+  possessives and “বৰ্গমূল” replace raw English forms.

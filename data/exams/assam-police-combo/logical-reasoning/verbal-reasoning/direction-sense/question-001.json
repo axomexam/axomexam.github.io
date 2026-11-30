@@ -2,21 +2,21 @@
   {
     "id": "direction-sense-001",
     "q": {
-      "en": "A man walks 5 km north and then 5 km east. How far is he from his starting point?",
-      "as": "এজন মানুহে ৫ কিমি উত্তৰলৈ আৰু তাৰ পিছত ৫ কিমি পূৱলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+      "en": "A man walks 3 km north and then 4 km north. How far is he from the starting point?",
+      "as": "এজন মানুহে ৩ কিমি উত্তৰলৈ আৰু তাৰ পিছত ৪ কিমি উত্তৰলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
     },
     "options": [
       {
+        "en": "9 km",
+        "as": "৯ কিমি"
+      },
+      {
+        "en": "7 km",
+        "as": "৭ কিমি"
+      },
+      {
         "en": "5 km",
         "as": "৫ কিমি"
-      },
-      {
-        "en": "7.07 km",
-        "as": "৭.০৭ কিমি"
-      },
-      {
-        "en": "10 km",
-        "as": "১০ কিমি"
       },
       {
         "en": "12 km",
@@ -25,8 +25,2978 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The two paths form a right angle, so distance = square root of (5² + 5²) = square root of 50 = 7.07 km.",
-      "as": "দুয়োটা পথে সমকোণ গঠন কৰে, সেয়ে দূৰত্ব = (৫² + ৫²) ৰ বৰ্গমূল = ৫০ ৰ বৰ্গমূল = ৭.০৭ কিমি।"
+      "en": "Both legs are in the same direction, so the distance is 3 + 4 = 7 km.",
+      "as": "দুয়োটা পদক্ষেপ একে দিশত, সেয়ে দূৰত্ব ৩ + ৪ = ৭ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-002",
+    "q": {
+      "en": "A man walks 5 km south and then 7 km south. How far is he from the starting point?",
+      "as": "এজন মানুহে ৫ কিমি দক্ষিণলৈ আৰু তাৰ পিছত ৭ কিমি দক্ষিণলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "14 km",
+        "as": "১৪ কিমি"
+      },
+      {
+        "en": "12 km",
+        "as": "১২ কিমি"
+      },
+      {
+        "en": "10 km",
+        "as": "১০ কিমি"
+      },
+      {
+        "en": "17 km",
+        "as": "১৭ কিমি"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Both legs are in the same direction, so the distance is 5 + 7 = 12 km.",
+      "as": "দুয়োটা পদক্ষেপ একে দিশত, সেয়ে দূৰত্ব ৫ + ৭ = ১২ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-003",
+    "q": {
+      "en": "A man walks 6 km east and then 9 km east. How far is he from the starting point?",
+      "as": "এজন মানুহে ৬ কিমি পূৱলৈ আৰু তাৰ পিছত ৯ কিমি পূৱলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "17 km",
+        "as": "১৭ কিমি"
+      },
+      {
+        "en": "13 km",
+        "as": "১৩ কিমি"
+      },
+      {
+        "en": "20 km",
+        "as": "২০ কিমি"
+      },
+      {
+        "en": "15 km",
+        "as": "১৫ কিমি"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Both legs are in the same direction, so the distance is 6 + 9 = 15 km.",
+      "as": "দুয়োটা পদক্ষেপ একে দিশত, সেয়ে দূৰত্ব ৬ + ৯ = ১৫ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-004",
+    "q": {
+      "en": "A man walks 8 km west and then 5 km west. How far is he from the starting point?",
+      "as": "এজন মানুহে ৮ কিমি পশ্চিমলৈ আৰু তাৰ পিছত ৫ কিমি পশ্চিমলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "15 km",
+        "as": "১৫ কিমি"
+      },
+      {
+        "en": "11 km",
+        "as": "১১ কিমি"
+      },
+      {
+        "en": "13 km",
+        "as": "১৩ কিমি"
+      },
+      {
+        "en": "18 km",
+        "as": "১৮ কিমি"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Both legs are in the same direction, so the distance is 8 + 5 = 13 km.",
+      "as": "দুয়োটা পদক্ষেপ একে দিশত, সেয়ে দূৰত্ব ৮ + ৫ = ১৩ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-005",
+    "q": {
+      "en": "A man walks 4 km north and then 11 km north. How far is he from the starting point?",
+      "as": "এজন মানুহে ৪ কিমি উত্তৰলৈ আৰু তাৰ পিছত ১১ কিমি উত্তৰলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "17 km",
+        "as": "১৭ কিমি"
+      },
+      {
+        "en": "15 km",
+        "as": "১৫ কিমি"
+      },
+      {
+        "en": "13 km",
+        "as": "১৩ কিমি"
+      },
+      {
+        "en": "20 km",
+        "as": "২০ কিমি"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Both legs are in the same direction, so the distance is 4 + 11 = 15 km.",
+      "as": "দুয়োটা পদক্ষেপ একে দিশত, সেয়ে দূৰত্ব ৪ + ১১ = ১৫ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-006",
+    "q": {
+      "en": "A man walks 7 km east and then 8 km east. How far is he from the starting point?",
+      "as": "এজন মানুহে ৭ কিমি পূৱলৈ আৰু তাৰ পিছত ৮ কিমি পূৱলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "15 km",
+        "as": "১৫ কিমি"
+      },
+      {
+        "en": "17 km",
+        "as": "১৭ কিমি"
+      },
+      {
+        "en": "13 km",
+        "as": "১৩ কিমি"
+      },
+      {
+        "en": "20 km",
+        "as": "২০ কিমি"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Both legs are in the same direction, so the distance is 7 + 8 = 15 km.",
+      "as": "দুয়োটা পদক্ষেপ একে দিশত, সেয়ে দূৰত্ব ৭ + ৮ = ১৫ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-007",
+    "q": {
+      "en": "A man walks 9 km south and then 6 km south. How far is he from the starting point?",
+      "as": "এজন মানুহে ৯ কিমি দক্ষিণলৈ আৰু তাৰ পিছত ৬ কিমি দক্ষিণলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "17 km",
+        "as": "১৭ কিমি"
+      },
+      {
+        "en": "13 km",
+        "as": "১৩ কিমি"
+      },
+      {
+        "en": "15 km",
+        "as": "১৫ কিমি"
+      },
+      {
+        "en": "20 km",
+        "as": "২০ কিমি"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Both legs are in the same direction, so the distance is 9 + 6 = 15 km.",
+      "as": "দুয়োটা পদক্ষেপ একে দিশত, সেয়ে দূৰত্ব ৯ + ৬ = ১৫ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-008",
+    "q": {
+      "en": "A man walks 12 km west and then 5 km west. How far is he from the starting point?",
+      "as": "এজন মানুহে ১২ কিমি পশ্চিমলৈ আৰু তাৰ পিছত ৫ কিমি পশ্চিমলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "19 km",
+        "as": "১৯ কিমি"
+      },
+      {
+        "en": "15 km",
+        "as": "১৫ কিমি"
+      },
+      {
+        "en": "22 km",
+        "as": "২২ কিমি"
+      },
+      {
+        "en": "17 km",
+        "as": "১৭ কিমি"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Both legs are in the same direction, so the distance is 12 + 5 = 17 km.",
+      "as": "দুয়োটা পদক্ষেপ একে দিশত, সেয়ে দূৰত্ব ১২ + ৫ = ১৭ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-009",
+    "q": {
+      "en": "A man walks 10 km north and then 7 km north. How far is he from the starting point?",
+      "as": "এজন মানুহে ১০ কিমি উত্তৰলৈ আৰু তাৰ পিছত ৭ কিমি উত্তৰলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "19 km",
+        "as": "১৯ কিমি"
+      },
+      {
+        "en": "17 km",
+        "as": "১৭ কিমি"
+      },
+      {
+        "en": "15 km",
+        "as": "১৫ কিমি"
+      },
+      {
+        "en": "22 km",
+        "as": "২২ কিমি"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Both legs are in the same direction, so the distance is 10 + 7 = 17 km.",
+      "as": "দুয়োটা পদক্ষেপ একে দিশত, সেয়ে দূৰত্ব ১০ + ৭ = ১৭ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-010",
+    "q": {
+      "en": "A man walks 13 km east and then 8 km east. How far is he from the starting point?",
+      "as": "এজন মানুহে ১৩ কিমি পূৱলৈ আৰু তাৰ পিছত ৮ কিমি পূৱলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "23 km",
+        "as": "২৩ কিমি"
+      },
+      {
+        "en": "19 km",
+        "as": "১৯ কিমি"
+      },
+      {
+        "en": "26 km",
+        "as": "২৬ কিমি"
+      },
+      {
+        "en": "21 km",
+        "as": "২১ কিমি"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Both legs are in the same direction, so the distance is 13 + 8 = 21 km.",
+      "as": "দুয়োটা পদক্ষেপ একে দিশত, সেয়ে দূৰত্ব ১৩ + ৮ = ২১ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-011",
+    "q": {
+      "en": "A man walks 12 km north and then 5 km south. How far is he from the starting point?",
+      "as": "এজন মানুহে ১২ কিমি উত্তৰলৈ আৰু তাৰ পিছত ৫ কিমি দক্ষিণলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "17 km",
+        "as": "১৭ কিমি"
+      },
+      {
+        "en": "10 km",
+        "as": "১০ কিমি"
+      },
+      {
+        "en": "5 km",
+        "as": "৫ কিমি"
+      },
+      {
+        "en": "7 km",
+        "as": "৭ কিমি"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The second leg is opposite to the first, so the distance is 12 - 5 = 7 km.",
+      "as": "দ্বিতীয় পদক্ষেপ প্ৰথমটোৰ বিপৰীত দিশত, সেয়ে দূৰত্ব ১২ - ৫ = ৭ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-012",
+    "q": {
+      "en": "A man walks 15 km south and then 6 km north. How far is he from the starting point?",
+      "as": "এজন মানুহে ১৫ কিমি দক্ষিণলৈ আৰু তাৰ পিছত ৬ কিমি উত্তৰলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "21 km",
+        "as": "২১ কিমি"
+      },
+      {
+        "en": "12 km",
+        "as": "১২ কিমি"
+      },
+      {
+        "en": "7 km",
+        "as": "৭ কিমি"
+      },
+      {
+        "en": "9 km",
+        "as": "৯ কিমি"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The second leg is opposite to the first, so the distance is 15 - 6 = 9 km.",
+      "as": "দ্বিতীয় পদক্ষেপ প্ৰথমটোৰ বিপৰীত দিশত, সেয়ে দূৰত্ব ১৫ - ৬ = ৯ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-013",
+    "q": {
+      "en": "A man walks 18 km east and then 7 km west. How far is he from the starting point?",
+      "as": "এজন মানুহে ১৮ কিমি পূৱলৈ আৰু তাৰ পিছত ৭ কিমি পশ্চিমলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "25 km",
+        "as": "২৫ কিমি"
+      },
+      {
+        "en": "11 km",
+        "as": "১১ কিমি"
+      },
+      {
+        "en": "14 km",
+        "as": "১৪ কিমি"
+      },
+      {
+        "en": "9 km",
+        "as": "৯ কিমি"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The second leg is opposite to the first, so the distance is 18 - 7 = 11 km.",
+      "as": "দ্বিতীয় পদক্ষেপ প্ৰথমটোৰ বিপৰীত দিশত, সেয়ে দূৰত্ব ১৮ - ৭ = ১১ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-014",
+    "q": {
+      "en": "A man walks 20 km west and then 9 km east. How far is he from the starting point?",
+      "as": "এজন মানুহে ২০ কিমি পশ্চিমলৈ আৰু তাৰ পিছত ৯ কিমি পূৱলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "29 km",
+        "as": "২৯ কিমি"
+      },
+      {
+        "en": "14 km",
+        "as": "১৪ কিমি"
+      },
+      {
+        "en": "11 km",
+        "as": "১১ কিমি"
+      },
+      {
+        "en": "9 km",
+        "as": "৯ কিমি"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The second leg is opposite to the first, so the distance is 20 - 9 = 11 km.",
+      "as": "দ্বিতীয় পদক্ষেপ প্ৰথমটোৰ বিপৰীত দিশত, সেয়ে দূৰত্ব ২০ - ৯ = ১১ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-015",
+    "q": {
+      "en": "A man walks 14 km north and then 8 km south. How far is he from the starting point?",
+      "as": "এজন মানুহে ১৪ কিমি উত্তৰলৈ আৰু তাৰ পিছত ৮ কিমি দক্ষিণলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "6 km",
+        "as": "৬ কিমি"
+      },
+      {
+        "en": "22 km",
+        "as": "২২ কিমি"
+      },
+      {
+        "en": "9 km",
+        "as": "৯ কিমি"
+      },
+      {
+        "en": "4 km",
+        "as": "৪ কিমি"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The second leg is opposite to the first, so the distance is 14 - 8 = 6 km.",
+      "as": "দ্বিতীয় পদক্ষেপ প্ৰথমটোৰ বিপৰীত দিশত, সেয়ে দূৰত্ব ১৪ - ৮ = ৬ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-016",
+    "q": {
+      "en": "A man walks 16 km east and then 9 km west. How far is he from the starting point?",
+      "as": "এজন মানুহে ১৬ কিমি পূৱলৈ আৰু তাৰ পিছত ৯ কিমি পশ্চিমলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "25 km",
+        "as": "২৫ কিমি"
+      },
+      {
+        "en": "10 km",
+        "as": "১০ কিমি"
+      },
+      {
+        "en": "7 km",
+        "as": "৭ কিমি"
+      },
+      {
+        "en": "5 km",
+        "as": "৫ কিমি"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The second leg is opposite to the first, so the distance is 16 - 9 = 7 km.",
+      "as": "দ্বিতীয় পদক্ষেপ প্ৰথমটোৰ বিপৰীত দিশত, সেয়ে দূৰত্ব ১৬ - ৯ = ৭ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-017",
+    "q": {
+      "en": "A man walks 22 km south and then 7 km north. How far is he from the starting point?",
+      "as": "এজন মানুহে ২২ কিমি দক্ষিণলৈ আৰু তাৰ পিছত ৭ কিমি উত্তৰলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "29 km",
+        "as": "২৯ কিমি"
+      },
+      {
+        "en": "18 km",
+        "as": "১৮ কিমি"
+      },
+      {
+        "en": "15 km",
+        "as": "১৫ কিমি"
+      },
+      {
+        "en": "13 km",
+        "as": "১৩ কিমি"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The second leg is opposite to the first, so the distance is 22 - 7 = 15 km.",
+      "as": "দ্বিতীয় পদক্ষেপ প্ৰথমটোৰ বিপৰীত দিশত, সেয়ে দূৰত্ব ২২ - ৭ = ১৫ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-018",
+    "q": {
+      "en": "A man walks 25 km west and then 10 km east. How far is he from the starting point?",
+      "as": "এজন মানুহে ২৫ কিমি পশ্চিমলৈ আৰু তাৰ পিছত ১০ কিমি পূৱলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "35 km",
+        "as": "৩৫ কিমি"
+      },
+      {
+        "en": "18 km",
+        "as": "১৮ কিমি"
+      },
+      {
+        "en": "15 km",
+        "as": "১৫ কিমি"
+      },
+      {
+        "en": "13 km",
+        "as": "১৩ কিমি"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The second leg is opposite to the first, so the distance is 25 - 10 = 15 km.",
+      "as": "দ্বিতীয় পদক্ষেপ প্ৰথমটোৰ বিপৰীত দিশত, সেয়ে দূৰত্ব ২৫ - ১০ = ১৫ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-019",
+    "q": {
+      "en": "A man walks 19 km north and then 6 km south. How far is he from the starting point?",
+      "as": "এজন মানুহে ১৯ কিমি উত্তৰলৈ আৰু তাৰ পিছত ৬ কিমি দক্ষিণলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "25 km",
+        "as": "২৫ কিমি"
+      },
+      {
+        "en": "16 km",
+        "as": "১৬ কিমি"
+      },
+      {
+        "en": "11 km",
+        "as": "১১ কিমি"
+      },
+      {
+        "en": "13 km",
+        "as": "১৩ কিমি"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The second leg is opposite to the first, so the distance is 19 - 6 = 13 km.",
+      "as": "দ্বিতীয় পদক্ষেপ প্ৰথমটোৰ বিপৰীত দিশত, সেয়ে দূৰত্ব ১৯ - ৬ = ১৩ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-020",
+    "q": {
+      "en": "A man walks 24 km east and then 11 km west. How far is he from the starting point?",
+      "as": "এজন মানুহে ২৪ কিমি পূৱলৈ আৰু তাৰ পিছত ১১ কিমি পশ্চিমলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "35 km",
+        "as": "৩৫ কিমি"
+      },
+      {
+        "en": "16 km",
+        "as": "১৬ কিমি"
+      },
+      {
+        "en": "11 km",
+        "as": "১১ কিমি"
+      },
+      {
+        "en": "13 km",
+        "as": "১৩ কিমি"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The second leg is opposite to the first, so the distance is 24 - 11 = 13 km.",
+      "as": "দ্বিতীয় পদক্ষেপ প্ৰথমটোৰ বিপৰীত দিশত, সেয়ে দূৰত্ব ২৪ - ১১ = ১৩ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-021",
+    "q": {
+      "en": "A man walks 3 km north and then 4 km east. How far is he from the starting point?",
+      "as": "এজন মানুহে ৩ কিমি উত্তৰলৈ আৰু তাৰ পিছত ৪ কিমি পূৱলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "5 km",
+        "as": "৫ কিমি"
+      },
+      {
+        "en": "6 km",
+        "as": "৬ কিমি"
+      },
+      {
+        "en": "4 km",
+        "as": "৪ কিমি"
+      },
+      {
+        "en": "7 km",
+        "as": "৭ কিমি"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The two legs are perpendicular, so distance = sqrt(3² + 4²) = sqrt(25) = 5 km.",
+      "as": "দুয়োটা পদক্ষেপ লম্ব, সেয়ে দূৰত্ব = বৰ্গমূল(৩² + ৪²) = বৰ্গমূল(২৫) = ৫ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-022",
+    "q": {
+      "en": "A man walks 6 km east and then 8 km south. How far is he from the starting point?",
+      "as": "এজন মানুহে ৬ কিমি পূৱলৈ আৰু তাৰ পিছত ৮ কিমি দক্ষিণলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "11 km",
+        "as": "১১ কিমি"
+      },
+      {
+        "en": "9 km",
+        "as": "৯ কিমি"
+      },
+      {
+        "en": "14 km",
+        "as": "১৪ কিমি"
+      },
+      {
+        "en": "10 km",
+        "as": "১০ কিমি"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The two legs are perpendicular, so distance = sqrt(6² + 8²) = sqrt(100) = 10 km.",
+      "as": "দুয়োটা পদক্ষেপ লম্ব, সেয়ে দূৰত্ব = বৰ্গমূল(৬² + ৮²) = বৰ্গমূল(১০০) = ১০ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-023",
+    "q": {
+      "en": "A man walks 5 km south and then 12 km west. How far is he from the starting point?",
+      "as": "এজন মানুহে ৫ কিমি দক্ষিণলৈ আৰু তাৰ পিছত ১২ কিমি পশ্চিমলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "14 km",
+        "as": "১৪ কিমি"
+      },
+      {
+        "en": "13 km",
+        "as": "১৩ কিমি"
+      },
+      {
+        "en": "12 km",
+        "as": "১২ কিমি"
+      },
+      {
+        "en": "17 km",
+        "as": "১৭ কিমি"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The two legs are perpendicular, so distance = sqrt(5² + 12²) = sqrt(169) = 13 km.",
+      "as": "দুয়োটা পদক্ষেপ লম্ব, সেয়ে দূৰত্ব = বৰ্গমূল(৫² + ১২²) = বৰ্গমূল(১৬৯) = ১৩ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-024",
+    "q": {
+      "en": "A man walks 9 km west and then 12 km north. How far is he from the starting point?",
+      "as": "এজন মানুহে ৯ কিমি পশ্চিমলৈ আৰু তাৰ পিছত ১২ কিমি উত্তৰলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "15 km",
+        "as": "১৫ কিমি"
+      },
+      {
+        "en": "16 km",
+        "as": "১৬ কিমি"
+      },
+      {
+        "en": "14 km",
+        "as": "১৪ কিমি"
+      },
+      {
+        "en": "21 km",
+        "as": "২১ কিমি"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The two legs are perpendicular, so distance = sqrt(9² + 12²) = sqrt(225) = 15 km.",
+      "as": "দুয়োটা পদক্ষেপ লম্ব, সেয়ে দূৰত্ব = বৰ্গমূল(৯² + ১২²) = বৰ্গমূল(২২৫) = ১৫ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-025",
+    "q": {
+      "en": "A man walks 8 km north and then 15 km east. How far is he from the starting point?",
+      "as": "এজন মানুহে ৮ কিমি উত্তৰলৈ আৰু তাৰ পিছত ১৫ কিমি পূৱলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "17 km",
+        "as": "১৭ কিমি"
+      },
+      {
+        "en": "18 km",
+        "as": "১৮ কিমি"
+      },
+      {
+        "en": "16 km",
+        "as": "১৬ কিমি"
+      },
+      {
+        "en": "23 km",
+        "as": "২৩ কিমি"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The two legs are perpendicular, so distance = sqrt(8² + 15²) = sqrt(289) = 17 km.",
+      "as": "দুয়োটা পদক্ষেপ লম্ব, সেয়ে দূৰত্ব = বৰ্গমূল(৮² + ১৫²) = বৰ্গমূল(২৮৯) = ১৭ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-026",
+    "q": {
+      "en": "A man walks 7 km east and then 24 km south. How far is he from the starting point?",
+      "as": "এজন মানুহে ৭ কিমি পূৱলৈ আৰু তাৰ পিছত ২৪ কিমি দক্ষিণলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "26 km",
+        "as": "২৬ কিমি"
+      },
+      {
+        "en": "24 km",
+        "as": "২৪ কিমি"
+      },
+      {
+        "en": "25 km",
+        "as": "২৫ কিমি"
+      },
+      {
+        "en": "31 km",
+        "as": "৩১ কিমি"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The two legs are perpendicular, so distance = sqrt(7² + 24²) = sqrt(625) = 25 km.",
+      "as": "দুয়োটা পদক্ষেপ লম্ব, সেয়ে দূৰত্ব = বৰ্গমূল(৭² + ২৪²) = বৰ্গমূল(৬২৫) = ২৫ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-027",
+    "q": {
+      "en": "A man walks 12 km south and then 16 km west. How far is he from the starting point?",
+      "as": "এজন মানুহে ১২ কিমি দক্ষিণলৈ আৰু তাৰ পিছত ১৬ কিমি পশ্চিমলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "21 km",
+        "as": "২১ কিমি"
+      },
+      {
+        "en": "19 km",
+        "as": "১৯ কিমি"
+      },
+      {
+        "en": "28 km",
+        "as": "২৮ কিমি"
+      },
+      {
+        "en": "20 km",
+        "as": "২০ কিমি"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The two legs are perpendicular, so distance = sqrt(12² + 16²) = sqrt(400) = 20 km.",
+      "as": "দুয়োটা পদক্ষেপ লম্ব, সেয়ে দূৰত্ব = বৰ্গমূল(১২² + ১৬²) = বৰ্গমূল(৪০০) = ২০ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-028",
+    "q": {
+      "en": "A man walks 10 km west and then 24 km north. How far is he from the starting point?",
+      "as": "এজন মানুহে ১০ কিমি পশ্চিমলৈ আৰু তাৰ পিছত ২৪ কিমি উত্তৰলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "27 km",
+        "as": "২৭ কিমি"
+      },
+      {
+        "en": "26 km",
+        "as": "২৬ কিমি"
+      },
+      {
+        "en": "25 km",
+        "as": "২৫ কিমি"
+      },
+      {
+        "en": "34 km",
+        "as": "৩৪ কিমি"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The two legs are perpendicular, so distance = sqrt(10² + 24²) = sqrt(676) = 26 km.",
+      "as": "দুয়োটা পদক্ষেপ লম্ব, সেয়ে দূৰত্ব = বৰ্গমূল(১০² + ২৪²) = বৰ্গমূল(৬৭৬) = ২৬ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-029",
+    "q": {
+      "en": "A man walks 20 km north and then 21 km east. How far is he from the starting point?",
+      "as": "এজন মানুহে ২০ কিমি উত্তৰলৈ আৰু তাৰ পিছত ২১ কিমি পূৱলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "30 km",
+        "as": "৩০ কিমি"
+      },
+      {
+        "en": "28 km",
+        "as": "২৮ কিমি"
+      },
+      {
+        "en": "29 km",
+        "as": "২৯ কিমি"
+      },
+      {
+        "en": "41 km",
+        "as": "৪১ কিমি"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The two legs are perpendicular, so distance = sqrt(20² + 21²) = sqrt(841) = 29 km.",
+      "as": "দুয়োটা পদক্ষেপ লম্ব, সেয়ে দূৰত্ব = বৰ্গমূল(২০² + ২১²) = বৰ্গমূল(৮৪১) = ২৯ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-030",
+    "q": {
+      "en": "A man walks 9 km east and then 40 km south. How far is he from the starting point?",
+      "as": "এজন মানুহে ৯ কিমি পূৱলৈ আৰু তাৰ পিছত ৪০ কিমি দক্ষিণলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "42 km",
+        "as": "৪২ কিমি"
+      },
+      {
+        "en": "40 km",
+        "as": "৪০ কিমি"
+      },
+      {
+        "en": "41 km",
+        "as": "৪১ কিমি"
+      },
+      {
+        "en": "49 km",
+        "as": "৪৯ কিমি"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The two legs are perpendicular, so distance = sqrt(9² + 40²) = sqrt(1681) = 41 km.",
+      "as": "দুয়োটা পদক্ষেপ লম্ব, সেয়ে দূৰত্ব = বৰ্গমূল(৯² + ৪০²) = বৰ্গমূল(১৬৮১) = ৪১ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-031",
+    "q": {
+      "en": "A man walks 4 km north, then turns right and walks 3 km. Which direction is he walking now?",
+      "as": "এজন মানুহে ৪ কিমি উত্তৰলৈ খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰি ৩ কিমি খোজ কাঢ়ে। এতিয়া তেওঁ কোন দিশলৈ আগবাঢ়িছে?"
+    },
+    "options": [
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      },
+      {
+        "en": "east",
+        "as": "পূৱ"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Facing north, a right turn takes him to east.",
+      "as": "উত্তৰলৈ মুখ কৰি থাকোঁতে সোঁফালে ঘূৰিলে তেওঁ পূৱলৈ যায়।"
+    }
+  },
+  {
+    "id": "direction-sense-032",
+    "q": {
+      "en": "A man walks 5 km east, then turns left and walks 4 km. Which direction is he walking now?",
+      "as": "এজন মানুহে ৫ কিমি পূৱলৈ খোজ কাঢ়ে, তাৰ পিছত বাওঁফালে ঘূৰি ৪ কিমি খোজ কাঢ়ে। এতিয়া তেওঁ কোন দিশলৈ আগবাঢ়িছে?"
+    },
+    "options": [
+      {
+        "en": "east",
+        "as": "পূৱ"
+      },
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Facing east, a left turn takes him to north.",
+      "as": "পূৱলৈ মুখ কৰি থাকোঁতে বাওঁফালে ঘূৰিলে তেওঁ উত্তৰলৈ যায়।"
+    }
+  },
+  {
+    "id": "direction-sense-033",
+    "q": {
+      "en": "A man walks 6 km south, then turns right and walks 5 km. Which direction is he walking now?",
+      "as": "এজন মানুহে ৬ কিমি দক্ষিণলৈ খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰি ৫ কিমি খোজ কাঢ়ে। এতিয়া তেওঁ কোন দিশলৈ আগবাঢ়িছে?"
+    },
+    "options": [
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      },
+      {
+        "en": "east",
+        "as": "পূৱ"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Facing south, a right turn takes him to west.",
+      "as": "দক্ষিণলৈ মুখ কৰি থাকোঁতে সোঁফালে ঘূৰিলে তেওঁ পশ্চিমলৈ যায়।"
+    }
+  },
+  {
+    "id": "direction-sense-034",
+    "q": {
+      "en": "A man walks 7 km west, then turns left and walks 6 km. Which direction is he walking now?",
+      "as": "এজন মানুহে ৭ কিমি পশ্চিমলৈ খোজ কাঢ়ে, তাৰ পিছত বাওঁফালে ঘূৰি ৬ কিমি খোজ কাঢ়ে। এতিয়া তেওঁ কোন দিশলৈ আগবাঢ়িছে?"
+    },
+    "options": [
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "east",
+        "as": "পূৱ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Facing west, a left turn takes him to south.",
+      "as": "পশ্চিমলৈ মুখ কৰি থাকোঁতে বাওঁফালে ঘূৰিলে তেওঁ দক্ষিণলৈ যায়।"
+    }
+  },
+  {
+    "id": "direction-sense-035",
+    "q": {
+      "en": "A man walks 8 km north, then turns left and walks 7 km. Which direction is he walking now?",
+      "as": "এজন মানুহে ৮ কিমি উত্তৰলৈ খোজ কাঢ়ে, তাৰ পিছত বাওঁফালে ঘূৰি ৭ কিমি খোজ কাঢ়ে। এতিয়া তেওঁ কোন দিশলৈ আগবাঢ়িছে?"
+    },
+    "options": [
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      },
+      {
+        "en": "east",
+        "as": "পূৱ"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Facing north, a left turn takes him to west.",
+      "as": "উত্তৰলৈ মুখ কৰি থাকোঁতে বাওঁফালে ঘূৰিলে তেওঁ পশ্চিমলৈ যায়।"
+    }
+  },
+  {
+    "id": "direction-sense-036",
+    "q": {
+      "en": "A man walks 9 km south, then turns right and walks 3 km. Which direction is he walking now?",
+      "as": "এজন মানুহে ৯ কিমি দক্ষিণলৈ খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰি ৩ কিমি খোজ কাঢ়ে। এতিয়া তেওঁ কোন দিশলৈ আগবাঢ়িছে?"
+    },
+    "options": [
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      },
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "east",
+        "as": "পূৱ"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Facing south, a right turn takes him to west.",
+      "as": "দক্ষিণলৈ মুখ কৰি থাকোঁতে সোঁফালে ঘূৰিলে তেওঁ পশ্চিমলৈ যায়।"
+    }
+  },
+  {
+    "id": "direction-sense-037",
+    "q": {
+      "en": "A man walks 10 km east, then turns left and walks 4 km. Which direction is he walking now?",
+      "as": "এজন মানুহে ১০ কিমি পূৱলৈ খোজ কাঢ়ে, তাৰ পিছত বাওঁফালে ঘূৰি ৪ কিমি খোজ কাঢ়ে। এতিয়া তেওঁ কোন দিশলৈ আগবাঢ়িছে?"
+    },
+    "options": [
+      {
+        "en": "east",
+        "as": "পূৱ"
+      },
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Facing east, a left turn takes him to north.",
+      "as": "পূৱলৈ মুখ কৰি থাকোঁতে বাওঁফালে ঘূৰিলে তেওঁ উত্তৰলৈ যায়।"
+    }
+  },
+  {
+    "id": "direction-sense-038",
+    "q": {
+      "en": "A man walks 11 km west, then turns right and walks 5 km. Which direction is he walking now?",
+      "as": "এজন মানুহে ১১ কিমি পশ্চিমলৈ খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰি ৫ কিমি খোজ কাঢ়ে। এতিয়া তেওঁ কোন দিশলৈ আগবাঢ়িছে?"
+    },
+    "options": [
+      {
+        "en": "east",
+        "as": "পূৱ"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      },
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Facing west, a right turn takes him to north.",
+      "as": "পশ্চিমলৈ মুখ কৰি থাকোঁতে সোঁফালে ঘূৰিলে তেওঁ উত্তৰলৈ যায়।"
+    }
+  },
+  {
+    "id": "direction-sense-039",
+    "q": {
+      "en": "A man walks 12 km north, then turns right and walks 6 km. Which direction is he walking now?",
+      "as": "এজন মানুহে ১২ কিমি উত্তৰলৈ খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰি ৬ কিমি খোজ কাঢ়ে। এতিয়া তেওঁ কোন দিশলৈ আগবাঢ়িছে?"
+    },
+    "options": [
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "east",
+        "as": "পূৱ"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Facing north, a right turn takes him to east.",
+      "as": "উত্তৰলৈ মুখ কৰি থাকোঁতে সোঁফালে ঘূৰিলে তেওঁ পূৱলৈ যায়।"
+    }
+  },
+  {
+    "id": "direction-sense-040",
+    "q": {
+      "en": "A man walks 13 km east, then turns left and walks 7 km. Which direction is he walking now?",
+      "as": "এজন মানুহে ১৩ কিমি পূৱলৈ খোজ কাঢ়ে, তাৰ পিছত বাওঁফালে ঘূৰি ৭ কিমি খোজ কাঢ়ে। এতিয়া তেওঁ কোন দিশলৈ আগবাঢ়িছে?"
+    },
+    "options": [
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "east",
+        "as": "পূৱ"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Facing east, a left turn takes him to north.",
+      "as": "পূৱলৈ মুখ কৰি থাকোঁতে বাওঁফালে ঘূৰিলে তেওঁ উত্তৰলৈ যায়।"
+    }
+  },
+  {
+    "id": "direction-sense-041",
+    "q": {
+      "en": "A man walks 3 km north, then 4 km east, and then 3 km south. How far is he from the starting point?",
+      "as": "এজন মানুহে ৩ কিমি উত্তৰলৈ, তাৰ পিছত ৪ কিমি পূৱলৈ, আৰু তাৰ পিছত ৩ কিমি দক্ষিণলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "3 km",
+        "as": "৩ কিমি"
+      },
+      {
+        "en": "4 km",
+        "as": "৪ কিমি"
+      },
+      {
+        "en": "7 km",
+        "as": "৭ কিমি"
+      },
+      {
+        "en": "6 km",
+        "as": "৬ কিমি"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The first and third legs cancel, so the net displacement is 4 km east.",
+      "as": "প্ৰথম আৰু তৃতীয় পদক্ষেপে এটা আনটো বাতিল কৰে, সেয়ে মুঠ সৰণ ৪ কিমি পূৱ।"
+    }
+  },
+  {
+    "id": "direction-sense-042",
+    "q": {
+      "en": "A man walks 5 km south, then 8 km west, and then 5 km north. How far is he from the starting point?",
+      "as": "এজন মানুহে ৫ কিমি দক্ষিণলৈ, তাৰ পিছত ৮ কিমি পশ্চিমলৈ, আৰু তাৰ পিছত ৫ কিমি উত্তৰলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "5 km",
+        "as": "৫ কিমি"
+      },
+      {
+        "en": "13 km",
+        "as": "১৩ কিমি"
+      },
+      {
+        "en": "10 km",
+        "as": "১০ কিমি"
+      },
+      {
+        "en": "8 km",
+        "as": "৮ কিমি"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The first and third legs cancel, so the net displacement is 8 km west.",
+      "as": "প্ৰথম আৰু তৃতীয় পদক্ষেপে এটা আনটো বাতিল কৰে, সেয়ে মুঠ সৰণ ৮ কিমি পশ্চিম।"
+    }
+  },
+  {
+    "id": "direction-sense-043",
+    "q": {
+      "en": "A man walks 6 km east, then 9 km south, and then 6 km west. How far is he from the starting point?",
+      "as": "এজন মানুহে ৬ কিমি পূৱলৈ, তাৰ পিছত ৯ কিমি দক্ষিণলৈ, আৰু তাৰ পিছত ৬ কিমি পশ্চিমলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "6 km",
+        "as": "৬ কিমি"
+      },
+      {
+        "en": "9 km",
+        "as": "৯ কিমি"
+      },
+      {
+        "en": "15 km",
+        "as": "১৫ কিমি"
+      },
+      {
+        "en": "11 km",
+        "as": "১১ কিমি"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The first and third legs cancel, so the net displacement is 9 km south.",
+      "as": "প্ৰথম আৰু তৃতীয় পদক্ষেপে এটা আনটো বাতিল কৰে, সেয়ে মুঠ সৰণ ৯ কিমি দক্ষিণ।"
+    }
+  },
+  {
+    "id": "direction-sense-044",
+    "q": {
+      "en": "A man walks 7 km west, then 10 km north, and then 7 km east. How far is he from the starting point?",
+      "as": "এজন মানুহে ৭ কিমি পশ্চিমলৈ, তাৰ পিছত ১০ কিমি উত্তৰলৈ, আৰু তাৰ পিছত ৭ কিমি পূৱলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "7 km",
+        "as": "৭ কিমি"
+      },
+      {
+        "en": "17 km",
+        "as": "১৭ কিমি"
+      },
+      {
+        "en": "12 km",
+        "as": "১২ কিমি"
+      },
+      {
+        "en": "10 km",
+        "as": "১০ কিমি"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The first and third legs cancel, so the net displacement is 10 km north.",
+      "as": "প্ৰথম আৰু তৃতীয় পদক্ষেপে এটা আনটো বাতিল কৰে, সেয়ে মুঠ সৰণ ১০ কিমি উত্তৰ।"
+    }
+  },
+  {
+    "id": "direction-sense-045",
+    "q": {
+      "en": "A man walks 4 km north, then 12 km east, and then 4 km south. How far is he from the starting point?",
+      "as": "এজন মানুহে ৪ কিমি উত্তৰলৈ, তাৰ পিছত ১২ কিমি পূৱলৈ, আৰু তাৰ পিছত ৪ কিমি দক্ষিণলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "12 km",
+        "as": "১২ কিমি"
+      },
+      {
+        "en": "4 km",
+        "as": "৪ কিমি"
+      },
+      {
+        "en": "16 km",
+        "as": "১৬ কিমি"
+      },
+      {
+        "en": "14 km",
+        "as": "১৪ কিমি"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The first and third legs cancel, so the net displacement is 12 km east.",
+      "as": "প্ৰথম আৰু তৃতীয় পদক্ষেপে এটা আনটো বাতিল কৰে, সেয়ে মুঠ সৰণ ১২ কিমি পূৱ।"
+    }
+  },
+  {
+    "id": "direction-sense-046",
+    "q": {
+      "en": "A man walks 8 km south, then 5 km west, and then 8 km north. How far is he from the starting point?",
+      "as": "এজন মানুহে ৮ কিমি দক্ষিণলৈ, তাৰ পিছত ৫ কিমি পশ্চিমলৈ, আৰু তাৰ পিছত ৮ কিমি উত্তৰলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "8 km",
+        "as": "৮ কিমি"
+      },
+      {
+        "en": "5 km",
+        "as": "৫ কিমি"
+      },
+      {
+        "en": "13 km",
+        "as": "১৩ কিমি"
+      },
+      {
+        "en": "7 km",
+        "as": "৭ কিমি"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The first and third legs cancel, so the net displacement is 5 km west.",
+      "as": "প্ৰথম আৰু তৃতীয় পদক্ষেপে এটা আনটো বাতিল কৰে, সেয়ে মুঠ সৰণ ৫ কিমি পশ্চিম।"
+    }
+  },
+  {
+    "id": "direction-sense-047",
+    "q": {
+      "en": "A man walks 9 km east, then 6 km south, and then 9 km west. How far is he from the starting point?",
+      "as": "এজন মানুহে ৯ কিমি পূৱলৈ, তাৰ পিছত ৬ কিমি দক্ষিণলৈ, আৰু তাৰ পিছত ৯ কিমি পশ্চিমলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "6 km",
+        "as": "৬ কিমি"
+      },
+      {
+        "en": "9 km",
+        "as": "৯ কিমি"
+      },
+      {
+        "en": "15 km",
+        "as": "১৫ কিমি"
+      },
+      {
+        "en": "8 km",
+        "as": "৮ কিমি"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The first and third legs cancel, so the net displacement is 6 km south.",
+      "as": "প্ৰথম আৰু তৃতীয় পদক্ষেপে এটা আনটো বাতিল কৰে, সেয়ে মুঠ সৰণ ৬ কিমি দক্ষিণ।"
+    }
+  },
+  {
+    "id": "direction-sense-048",
+    "q": {
+      "en": "A man walks 10 km west, then 7 km north, and then 10 km east. How far is he from the starting point?",
+      "as": "এজন মানুহে ১০ কিমি পশ্চিমলৈ, তাৰ পিছত ৭ কিমি উত্তৰলৈ, আৰু তাৰ পিছত ১০ কিমি পূৱলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "7 km",
+        "as": "৭ কিমি"
+      },
+      {
+        "en": "10 km",
+        "as": "১০ কিমি"
+      },
+      {
+        "en": "17 km",
+        "as": "১৭ কিমি"
+      },
+      {
+        "en": "9 km",
+        "as": "৯ কিমি"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The first and third legs cancel, so the net displacement is 7 km north.",
+      "as": "প্ৰথম আৰু তৃতীয় পদক্ষেপে এটা আনটো বাতিল কৰে, সেয়ে মুঠ সৰণ ৭ কিমি উত্তৰ।"
+    }
+  },
+  {
+    "id": "direction-sense-049",
+    "q": {
+      "en": "A man walks 12 km north, then 4 km east, and then 12 km south. How far is he from the starting point?",
+      "as": "এজন মানুহে ১২ কিমি উত্তৰলৈ, তাৰ পিছত ৪ কিমি পূৱলৈ, আৰু তাৰ পিছত ১২ কিমি দক্ষিণলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "12 km",
+        "as": "১২ কিমি"
+      },
+      {
+        "en": "16 km",
+        "as": "১৬ কিমি"
+      },
+      {
+        "en": "6 km",
+        "as": "৬ কিমি"
+      },
+      {
+        "en": "4 km",
+        "as": "৪ কিমি"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The first and third legs cancel, so the net displacement is 4 km east.",
+      "as": "প্ৰথম আৰু তৃতীয় পদক্ষেপে এটা আনটো বাতিল কৰে, সেয়ে মুঠ সৰণ ৪ কিমি পূৱ।"
+    }
+  },
+  {
+    "id": "direction-sense-050",
+    "q": {
+      "en": "A man walks 11 km east, then 8 km south, and then 11 km west. How far is he from the starting point?",
+      "as": "এজন মানুহে ১১ কিমি পূৱলৈ, তাৰ পিছত ৮ কিমি দক্ষিণলৈ, আৰু তাৰ পিছত ১১ কিমি পশ্চিমলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "8 km",
+        "as": "৮ কিমি"
+      },
+      {
+        "en": "11 km",
+        "as": "১১ কিমি"
+      },
+      {
+        "en": "19 km",
+        "as": "১৯ কিমি"
+      },
+      {
+        "en": "10 km",
+        "as": "১০ কিমি"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The first and third legs cancel, so the net displacement is 8 km south.",
+      "as": "প্ৰথম আৰু তৃতীয় পদক্ষেপে এটা আনটো বাতিল কৰে, সেয়ে মুঠ সৰণ ৮ কিমি দক্ষিণ।"
+    }
+  },
+  {
+    "id": "direction-sense-051",
+    "q": {
+      "en": "A man walks 4 km north, then 6 km east, and then 4 km south. In which direction is he from the starting point?",
+      "as": "এজন মানুহে ৪ কিমি উত্তৰলৈ, তাৰ পিছত ৬ কিমি পূৱলৈ, আৰু তাৰ পিছত ৪ কিমি দক্ষিণলৈ খোজ কাঢ়ে। আৰম্ভণি স্থানৰ পৰা তেওঁ কোন দিশত?"
+    },
+    "options": [
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      },
+      {
+        "en": "east",
+        "as": "পূৱ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The first and third legs cancel, leaving a displacement of 6 km towards east.",
+      "as": "প্ৰথম আৰু তৃতীয় পদক্ষেপ বাতিল হয়, বাকী থাকে ৬ কিমি পূৱলৈ সৰণ।"
+    }
+  },
+  {
+    "id": "direction-sense-052",
+    "q": {
+      "en": "A man walks 6 km south, then 9 km west, and then 6 km north. In which direction is he from the starting point?",
+      "as": "এজন মানুহে ৬ কিমি দক্ষিণলৈ, তাৰ পিছত ৯ কিমি পশ্চিমলৈ, আৰু তাৰ পিছত ৬ কিমি উত্তৰলৈ খোজ কাঢ়ে। আৰম্ভণি স্থানৰ পৰা তেওঁ কোন দিশত?"
+    },
+    "options": [
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "east",
+        "as": "পূৱ"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The first and third legs cancel, leaving a displacement of 9 km towards west.",
+      "as": "প্ৰথম আৰু তৃতীয় পদক্ষেপ বাতিল হয়, বাকী থাকে ৯ কিমি পশ্চিমলৈ সৰণ।"
+    }
+  },
+  {
+    "id": "direction-sense-053",
+    "q": {
+      "en": "A man walks 5 km east, then 12 km south, and then 5 km west. In which direction is he from the starting point?",
+      "as": "এজন মানুহে ৫ কিমি পূৱলৈ, তাৰ পিছত ১২ কিমি দক্ষিণলৈ, আৰু তাৰ পিছত ৫ কিমি পশ্চিমলৈ খোজ কাঢ়ে। আৰম্ভণি স্থানৰ পৰা তেওঁ কোন দিশত?"
+    },
+    "options": [
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      },
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "east",
+        "as": "পূৱ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The first and third legs cancel, leaving a displacement of 12 km towards south.",
+      "as": "প্ৰথম আৰু তৃতীয় পদক্ষেপ বাতিল হয়, বাকী থাকে ১২ কিমি দক্ষিণলৈ সৰণ।"
+    }
+  },
+  {
+    "id": "direction-sense-054",
+    "q": {
+      "en": "A man walks 8 km west, then 7 km north, and then 8 km east. In which direction is he from the starting point?",
+      "as": "এজন মানুহে ৮ কিমি পশ্চিমলৈ, তাৰ পিছত ৭ কিমি উত্তৰলৈ, আৰু তাৰ পিছত ৮ কিমি পূৱলৈ খোজ কাঢ়ে। আৰম্ভণি স্থানৰ পৰা তেওঁ কোন দিশত?"
+    },
+    "options": [
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "east",
+        "as": "পূৱ"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The first and third legs cancel, leaving a displacement of 7 km towards north.",
+      "as": "প্ৰথম আৰু তৃতীয় পদক্ষেপ বাতিল হয়, বাকী থাকে ৭ কিমি উত্তৰলৈ সৰণ।"
+    }
+  },
+  {
+    "id": "direction-sense-055",
+    "q": {
+      "en": "A man walks 9 km north, then 5 km east, and then 9 km south. In which direction is he from the starting point?",
+      "as": "এজন মানুহে ৯ কিমি উত্তৰলৈ, তাৰ পিছত ৫ কিমি পূৱলৈ, আৰু তাৰ পিছত ৯ কিমি দক্ষিণলৈ খোজ কাঢ়ে। আৰম্ভণি স্থানৰ পৰা তেওঁ কোন দিশত?"
+    },
+    "options": [
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      },
+      {
+        "en": "east",
+        "as": "পূৱ"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The first and third legs cancel, leaving a displacement of 5 km towards east.",
+      "as": "প্ৰথম আৰু তৃতীয় পদক্ষেপ বাতিল হয়, বাকী থাকে ৫ কিমি পূৱলৈ সৰণ।"
+    }
+  },
+  {
+    "id": "direction-sense-056",
+    "q": {
+      "en": "A man walks 7 km south, then 10 km west, and then 7 km north. In which direction is he from the starting point?",
+      "as": "এজন মানুহে ৭ কিমি দক্ষিণলৈ, তাৰ পিছত ১০ কিমি পশ্চিমলৈ, আৰু তাৰ পিছত ৭ কিমি উত্তৰলৈ খোজ কাঢ়ে। আৰম্ভণি স্থানৰ পৰা তেওঁ কোন দিশত?"
+    },
+    "options": [
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "east",
+        "as": "পূৱ"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The first and third legs cancel, leaving a displacement of 10 km towards west.",
+      "as": "প্ৰথম আৰু তৃতীয় পদক্ষেপ বাতিল হয়, বাকী থাকে ১০ কিমি পশ্চিমলৈ সৰণ।"
+    }
+  },
+  {
+    "id": "direction-sense-057",
+    "q": {
+      "en": "A man walks 10 km east, then 4 km south, and then 10 km west. In which direction is he from the starting point?",
+      "as": "এজন মানুহে ১০ কিমি পূৱলৈ, তাৰ পিছত ৪ কিমি দক্ষিণলৈ, আৰু তাৰ পিছত ১০ কিমি পশ্চিমলৈ খোজ কাঢ়ে। আৰম্ভণি স্থানৰ পৰা তেওঁ কোন দিশত?"
+    },
+    "options": [
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "east",
+        "as": "পূৱ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The first and third legs cancel, leaving a displacement of 4 km towards south.",
+      "as": "প্ৰথম আৰু তৃতীয় পদক্ষেপ বাতিল হয়, বাকী থাকে ৪ কিমি দক্ষিণলৈ সৰণ।"
+    }
+  },
+  {
+    "id": "direction-sense-058",
+    "q": {
+      "en": "A man walks 12 km west, then 8 km north, and then 12 km east. In which direction is he from the starting point?",
+      "as": "এজন মানুহে ১২ কিমি পশ্চিমলৈ, তাৰ পিছত ৮ কিমি উত্তৰলৈ, আৰু তাৰ পিছত ১২ কিমি পূৱলৈ খোজ কাঢ়ে। আৰম্ভণি স্থানৰ পৰা তেওঁ কোন দিশত?"
+    },
+    "options": [
+      {
+        "en": "east",
+        "as": "পূৱ"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      },
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The first and third legs cancel, leaving a displacement of 8 km towards north.",
+      "as": "প্ৰথম আৰু তৃতীয় পদক্ষেপ বাতিল হয়, বাকী থাকে ৮ কিমি উত্তৰলৈ সৰণ।"
+    }
+  },
+  {
+    "id": "direction-sense-059",
+    "q": {
+      "en": "A man walks 6 km north, then 11 km east, and then 6 km south. In which direction is he from the starting point?",
+      "as": "এজন মানুহে ৬ কিমি উত্তৰলৈ, তাৰ পিছত ১১ কিমি পূৱলৈ, আৰু তাৰ পিছত ৬ কিমি দক্ষিণলৈ খোজ কাঢ়ে। আৰম্ভণি স্থানৰ পৰা তেওঁ কোন দিশত?"
+    },
+    "options": [
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "east",
+        "as": "পূৱ"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The first and third legs cancel, leaving a displacement of 11 km towards east.",
+      "as": "প্ৰথম আৰু তৃতীয় পদক্ষেপ বাতিল হয়, বাকী থাকে ১১ কিমি পূৱলৈ সৰণ।"
+    }
+  },
+  {
+    "id": "direction-sense-060",
+    "q": {
+      "en": "A man walks 11 km east, then 6 km south, and then 11 km west. In which direction is he from the starting point?",
+      "as": "এজন মানুহে ১১ কিমি পূৱলৈ, তাৰ পিছত ৬ কিমি দক্ষিণলৈ, আৰু তাৰ পিছত ১১ কিমি পশ্চিমলৈ খোজ কাঢ়ে। আৰম্ভণি স্থানৰ পৰা তেওঁ কোন দিশত?"
+    },
+    "options": [
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "east",
+        "as": "পূৱ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The first and third legs cancel, leaving a displacement of 6 km towards south.",
+      "as": "প্ৰথম আৰু তৃতীয় পদক্ষেপ বাতিল হয়, বাকী থাকে ৬ কিমি দক্ষিণলৈ সৰণ।"
+    }
+  },
+  {
+    "id": "direction-sense-061",
+    "q": {
+      "en": "A man walks 3 km north. Another man walks 4 km east from the same point. What is the distance between them?",
+      "as": "এজন মানুহে ৩ কিমি উত্তৰলৈ খোজ কাঢ়ে। আন এজনে একে স্থানৰ পৰা ৪ কিমি পূৱলৈ খোজ কাঢ়ে। তেওঁলোকৰ মাজত দূৰত্ব কিমান?"
+    },
+    "options": [
+      {
+        "en": "6 km",
+        "as": "৬ কিমি"
+      },
+      {
+        "en": "4 km",
+        "as": "৪ কিমি"
+      },
+      {
+        "en": "5 km",
+        "as": "৫ কিমি"
+      },
+      {
+        "en": "7 km",
+        "as": "৭ কিমি"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Their paths are perpendicular, so distance = sqrt(3² + 4²) = 5 km.",
+      "as": "তেওঁলোকৰ পথ লম্ব, সেয়ে দূৰত্ব = বৰ্গমূল(৩² + ৪²) = ৫ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-062",
+    "q": {
+      "en": "A man walks 6 km east. Another man walks 8 km south from the same point. What is the distance between them?",
+      "as": "এজন মানুহে ৬ কিমি পূৱলৈ খোজ কাঢ়ে। আন এজনে একে স্থানৰ পৰা ৮ কিমি দক্ষিণলৈ খোজ কাঢ়ে। তেওঁলোকৰ মাজত দূৰত্ব কিমান?"
+    },
+    "options": [
+      {
+        "en": "10 km",
+        "as": "১০ কিমি"
+      },
+      {
+        "en": "11 km",
+        "as": "১১ কিমি"
+      },
+      {
+        "en": "9 km",
+        "as": "৯ কিমি"
+      },
+      {
+        "en": "14 km",
+        "as": "১৪ কিমি"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Their paths are perpendicular, so distance = sqrt(6² + 8²) = 10 km.",
+      "as": "তেওঁলোকৰ পথ লম্ব, সেয়ে দূৰত্ব = বৰ্গমূল(৬² + ৮²) = ১০ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-063",
+    "q": {
+      "en": "A man walks 5 km south. Another man walks 12 km west from the same point. What is the distance between them?",
+      "as": "এজন মানুহে ৫ কিমি দক্ষিণলৈ খোজ কাঢ়ে। আন এজনে একে স্থানৰ পৰা ১২ কিমি পশ্চিমলৈ খোজ কাঢ়ে। তেওঁলোকৰ মাজত দূৰত্ব কিমান?"
+    },
+    "options": [
+      {
+        "en": "14 km",
+        "as": "১৪ কিমি"
+      },
+      {
+        "en": "13 km",
+        "as": "১৩ কিমি"
+      },
+      {
+        "en": "12 km",
+        "as": "১২ কিমি"
+      },
+      {
+        "en": "17 km",
+        "as": "১৭ কিমি"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Their paths are perpendicular, so distance = sqrt(5² + 12²) = 13 km.",
+      "as": "তেওঁলোকৰ পথ লম্ব, সেয়ে দূৰত্ব = বৰ্গমূল(৫² + ১২²) = ১৩ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-064",
+    "q": {
+      "en": "A man walks 8 km west. Another man walks 15 km north from the same point. What is the distance between them?",
+      "as": "এজন মানুহে ৮ কিমি পশ্চিমলৈ খোজ কাঢ়ে। আন এজনে একে স্থানৰ পৰা ১৫ কিমি উত্তৰলৈ খোজ কাঢ়ে। তেওঁলোকৰ মাজত দূৰত্ব কিমান?"
+    },
+    "options": [
+      {
+        "en": "18 km",
+        "as": "১৮ কিমি"
+      },
+      {
+        "en": "16 km",
+        "as": "১৬ কিমি"
+      },
+      {
+        "en": "17 km",
+        "as": "১৭ কিমি"
+      },
+      {
+        "en": "23 km",
+        "as": "২৩ কিমি"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Their paths are perpendicular, so distance = sqrt(8² + 15²) = 17 km.",
+      "as": "তেওঁলোকৰ পথ লম্ব, সেয়ে দূৰত্ব = বৰ্গমূল(৮² + ১৫²) = ১৭ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-065",
+    "q": {
+      "en": "A man walks 7 km north. Another man walks 24 km east from the same point. What is the distance between them?",
+      "as": "এজন মানুহে ৭ কিমি উত্তৰলৈ খোজ কাঢ়ে। আন এজনে একে স্থানৰ পৰা ২৪ কিমি পূৱলৈ খোজ কাঢ়ে। তেওঁলোকৰ মাজত দূৰত্ব কিমান?"
+    },
+    "options": [
+      {
+        "en": "25 km",
+        "as": "২৫ কিমি"
+      },
+      {
+        "en": "26 km",
+        "as": "২৬ কিমি"
+      },
+      {
+        "en": "24 km",
+        "as": "২৪ কিমি"
+      },
+      {
+        "en": "31 km",
+        "as": "৩১ কিমি"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Their paths are perpendicular, so distance = sqrt(7² + 24²) = 25 km.",
+      "as": "তেওঁলোকৰ পথ লম্ব, সেয়ে দূৰত্ব = বৰ্গমূল(৭² + ২৪²) = ২৫ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-066",
+    "q": {
+      "en": "A man walks 9 km east. Another man walks 12 km south from the same point. What is the distance between them?",
+      "as": "এজন মানুহে ৯ কিমি পূৱলৈ খোজ কাঢ়ে। আন এজনে একে স্থানৰ পৰা ১২ কিমি দক্ষিণলৈ খোজ কাঢ়ে। তেওঁলোকৰ মাজত দূৰত্ব কিমান?"
+    },
+    "options": [
+      {
+        "en": "16 km",
+        "as": "১৬ কিমি"
+      },
+      {
+        "en": "15 km",
+        "as": "১৫ কিমি"
+      },
+      {
+        "en": "14 km",
+        "as": "১৪ কিমি"
+      },
+      {
+        "en": "21 km",
+        "as": "২১ কিমি"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Their paths are perpendicular, so distance = sqrt(9² + 12²) = 15 km.",
+      "as": "তেওঁলোকৰ পথ লম্ব, সেয়ে দূৰত্ব = বৰ্গমূল(৯² + ১২²) = ১৫ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-067",
+    "q": {
+      "en": "A man walks 12 km south. Another man walks 16 km west from the same point. What is the distance between them?",
+      "as": "এজন মানুহে ১২ কিমি দক্ষিণলৈ খোজ কাঢ়ে। আন এজনে একে স্থানৰ পৰা ১৬ কিমি পশ্চিমলৈ খোজ কাঢ়ে। তেওঁলোকৰ মাজত দূৰত্ব কিমান?"
+    },
+    "options": [
+      {
+        "en": "21 km",
+        "as": "২১ কিমি"
+      },
+      {
+        "en": "19 km",
+        "as": "১৯ কিমি"
+      },
+      {
+        "en": "20 km",
+        "as": "২০ কিমি"
+      },
+      {
+        "en": "28 km",
+        "as": "২৮ কিমি"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Their paths are perpendicular, so distance = sqrt(12² + 16²) = 20 km.",
+      "as": "তেওঁলোকৰ পথ লম্ব, সেয়ে দূৰত্ব = বৰ্গমূল(১২² + ১৬²) = ২০ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-068",
+    "q": {
+      "en": "A man walks 10 km west. Another man walks 24 km north from the same point. What is the distance between them?",
+      "as": "এজন মানুহে ১০ কিমি পশ্চিমলৈ খোজ কাঢ়ে। আন এজনে একে স্থানৰ পৰা ২৪ কিমি উত্তৰলৈ খোজ কাঢ়ে। তেওঁলোকৰ মাজত দূৰত্ব কিমান?"
+    },
+    "options": [
+      {
+        "en": "27 km",
+        "as": "২৭ কিমি"
+      },
+      {
+        "en": "25 km",
+        "as": "২৫ কিমি"
+      },
+      {
+        "en": "26 km",
+        "as": "২৬ কিমি"
+      },
+      {
+        "en": "34 km",
+        "as": "৩৪ কিমি"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Their paths are perpendicular, so distance = sqrt(10² + 24²) = 26 km.",
+      "as": "তেওঁলোকৰ পথ লম্ব, সেয়ে দূৰত্ব = বৰ্গমূল(১০² + ২৪²) = ২৬ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-069",
+    "q": {
+      "en": "A man walks 20 km north. Another man walks 21 km east from the same point. What is the distance between them?",
+      "as": "এজন মানুহে ২০ কিমি উত্তৰলৈ খোজ কাঢ়ে। আন এজনে একে স্থানৰ পৰা ২১ কিমি পূৱলৈ খোজ কাঢ়ে। তেওঁলোকৰ মাজত দূৰত্ব কিমান?"
+    },
+    "options": [
+      {
+        "en": "29 km",
+        "as": "২৯ কিমি"
+      },
+      {
+        "en": "30 km",
+        "as": "৩০ কিমি"
+      },
+      {
+        "en": "28 km",
+        "as": "২৮ কিমি"
+      },
+      {
+        "en": "41 km",
+        "as": "৪১ কিমি"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Their paths are perpendicular, so distance = sqrt(20² + 21²) = 29 km.",
+      "as": "তেওঁলোকৰ পথ লম্ব, সেয়ে দূৰত্ব = বৰ্গমূল(২০² + ২১²) = ২৯ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-070",
+    "q": {
+      "en": "A man walks 9 km east. Another man walks 40 km south from the same point. What is the distance between them?",
+      "as": "এজন মানুহে ৯ কিমি পূৱলৈ খোজ কাঢ়ে। আন এজনে একে স্থানৰ পৰা ৪০ কিমি দক্ষিণলৈ খোজ কাঢ়ে। তেওঁলোকৰ মাজত দূৰত্ব কিমান?"
+    },
+    "options": [
+      {
+        "en": "42 km",
+        "as": "৪২ কিমি"
+      },
+      {
+        "en": "40 km",
+        "as": "৪০ কিমি"
+      },
+      {
+        "en": "41 km",
+        "as": "৪১ কিমি"
+      },
+      {
+        "en": "49 km",
+        "as": "৪৯ কিমি"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Their paths are perpendicular, so distance = sqrt(9² + 40²) = 41 km.",
+      "as": "তেওঁলোকৰ পথ লম্ব, সেয়ে দূৰত্ব = বৰ্গমূল(৯² + ৪০²) = ৪১ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-071",
+    "q": {
+      "en": "At sunrise, a man is facing north. Which direction is his shadow?",
+      "as": "সূৰ্যোদয়ৰ সময়ত এজন মানুহে উত্তৰলৈ মুখ কৰি আছে। তেওঁৰ ছাঁ কোন দিশত পৰিব?"
+    },
+    "options": [
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      },
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "east",
+        "as": "পূৱ"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "At sunrise the sun is in the east, so the shadow falls towards the west.",
+      "as": "সূৰ্যোদয়ৰ সময়ত সূৰ্য পূৱত থাকে, সেয়ে ছাঁ পশ্চিমলৈ পৰে।"
+    }
+  },
+  {
+    "id": "direction-sense-072",
+    "q": {
+      "en": "At sunset, a man is facing east. Which direction is his shadow?",
+      "as": "সূৰ্যাস্তৰ সময়ত এজন মানুহে পূৱলৈ মুখ কৰি আছে। তেওঁৰ ছাঁ কোন দিশত পৰিব?"
+    },
+    "options": [
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      },
+      {
+        "en": "east",
+        "as": "পূৱ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "At sunset the sun is in the west, so the shadow falls towards the east.",
+      "as": "সূৰ্যাস্তৰ সময়ত সূৰ্য পশ্চিমত থাকে, সেয়ে ছাঁ পূৱলৈ পৰে।"
+    }
+  },
+  {
+    "id": "direction-sense-073",
+    "q": {
+      "en": "At dawn, a man is facing south. Which direction is his shadow?",
+      "as": "ভোৰৰ সময়ত এজন মানুহে দক্ষিণলৈ মুখ কৰি আছে। তেওঁৰ ছাঁ কোন দিশত পৰিব?"
+    },
+    "options": [
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      },
+      {
+        "en": "east",
+        "as": "পূৱ"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "At dawn the sun is in the east, so the shadow falls towards the west.",
+      "as": "ভোৰৰ সময়ত সূৰ্য পূৱত থাকে, সেয়ে ছাঁ পশ্চিমলৈ পৰে।"
+    }
+  },
+  {
+    "id": "direction-sense-074",
+    "q": {
+      "en": "At dusk, a man is facing west. Which direction is his shadow?",
+      "as": "গধূলিৰ সময়ত এজন মানুহে পশ্চিমলৈ মুখ কৰি আছে। তেওঁৰ ছাঁ কোন দিশত পৰিব?"
+    },
+    "options": [
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      },
+      {
+        "en": "east",
+        "as": "পূৱ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "At dusk the sun is in the west, so the shadow falls towards the east.",
+      "as": "গধূলিৰ সময়ত সূৰ্য পশ্চিমত থাকে, সেয়ে ছাঁ পূৱলৈ পৰে।"
+    }
+  },
+  {
+    "id": "direction-sense-075",
+    "q": {
+      "en": "At sunrise, a man is facing east. Which direction is his shadow?",
+      "as": "সূৰ্যোদয়ৰ সময়ত এজন মানুহে পূৱলৈ মুখ কৰি আছে। তেওঁৰ ছাঁ কোন দিশত পৰিব?"
+    },
+    "options": [
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      },
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "east",
+        "as": "পূৱ"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "At sunrise the sun is in the east, so the shadow falls towards the west.",
+      "as": "সূৰ্যোদয়ৰ সময়ত সূৰ্য পূৱত থাকে, সেয়ে ছাঁ পশ্চিমলৈ পৰে।"
+    }
+  },
+  {
+    "id": "direction-sense-076",
+    "q": {
+      "en": "At sunset, a man is facing north. Which direction is his shadow?",
+      "as": "সূৰ্যাস্তৰ সময়ত এজন মানুহে উত্তৰলৈ মুখ কৰি আছে। তেওঁৰ ছাঁ কোন দিশত পৰিব?"
+    },
+    "options": [
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      },
+      {
+        "en": "east",
+        "as": "পূৱ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "At sunset the sun is in the west, so the shadow falls towards the east.",
+      "as": "সূৰ্যাস্তৰ সময়ত সূৰ্য পশ্চিমত থাকে, সেয়ে ছাঁ পূৱলৈ পৰে।"
+    }
+  },
+  {
+    "id": "direction-sense-077",
+    "q": {
+      "en": "At dawn, a man is facing west. Which direction is his shadow?",
+      "as": "ভোৰৰ সময়ত এজন মানুহে পশ্চিমলৈ মুখ কৰি আছে। তেওঁৰ ছাঁ কোন দিশত পৰিব?"
+    },
+    "options": [
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "east",
+        "as": "পূৱ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "At dawn the sun is in the east, so the shadow falls towards the west.",
+      "as": "ভোৰৰ সময়ত সূৰ্য পূৱত থাকে, সেয়ে ছাঁ পশ্চিমলৈ পৰে।"
+    }
+  },
+  {
+    "id": "direction-sense-078",
+    "q": {
+      "en": "At dusk, a man is facing south. Which direction is his shadow?",
+      "as": "গধূলিৰ সময়ত এজন মানুহে দক্ষিণলৈ মুখ কৰি আছে। তেওঁৰ ছাঁ কোন দিশত পৰিব?"
+    },
+    "options": [
+      {
+        "en": "east",
+        "as": "পূৱ"
+      },
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "At dusk the sun is in the west, so the shadow falls towards the east.",
+      "as": "গধূলিৰ সময়ত সূৰ্য পশ্চিমত থাকে, সেয়ে ছাঁ পূৱলৈ পৰে।"
+    }
+  },
+  {
+    "id": "direction-sense-079",
+    "q": {
+      "en": "At sunrise, a man is facing south. Which direction is his shadow?",
+      "as": "সূৰ্যোদয়ৰ সময়ত এজন মানুহে দক্ষিণলৈ মুখ কৰি আছে। তেওঁৰ ছাঁ কোন দিশত পৰিব?"
+    },
+    "options": [
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      },
+      {
+        "en": "east",
+        "as": "পূৱ"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "At sunrise the sun is in the east, so the shadow falls towards the west.",
+      "as": "সূৰ্যোদয়ৰ সময়ত সূৰ্য পূৱত থাকে, সেয়ে ছাঁ পশ্চিমলৈ পৰে।"
+    }
+  },
+  {
+    "id": "direction-sense-080",
+    "q": {
+      "en": "At sunset, a man is facing west. Which direction is his shadow?",
+      "as": "সূৰ্যাস্তৰ সময়ত এজন মানুহে পশ্চিমলৈ মুখ কৰি আছে। তেওঁৰ ছাঁ কোন দিশত পৰিব?"
+    },
+    "options": [
+      {
+        "en": "east",
+        "as": "পূৱ"
+      },
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "At sunset the sun is in the west, so the shadow falls towards the east.",
+      "as": "সূৰ্যাস্তৰ সময়ত সূৰ্য পশ্চিমত থাকে, সেয়ে ছাঁ পূৱলৈ পৰে।"
+    }
+  },
+  {
+    "id": "direction-sense-081",
+    "q": {
+      "en": "A man is facing north. He turns 90° clockwise and then 180° anticlockwise. Which direction is he facing now?",
+      "as": "এজন মানুহে উত্তৰলৈ মুখ কৰি আছে। তেওঁ ৯০° ঘড়ীৰ দিশে ঘূৰে আৰু তাৰ পিছত ১৮০° ঘড়ীৰ বিপৰীত দিশে ঘূৰে। এতিয়া তেওঁ কোন দিশলৈ মুখ কৰি আছে?"
+    },
+    "options": [
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      },
+      {
+        "en": "east",
+        "as": "পূৱ"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Starting from north, the two turns give a net rotation of 90° anticlockwise, so he faces west.",
+      "as": "উত্তৰৰ পৰা দুয়োটা ঘূৰণৰ মুঠ ঘূৰণ ৯০° ঘড়ীৰ বিপৰীত দিশে, সেয়ে তেওঁ পশ্চিমলৈ মুখ কৰি আছে।"
+    }
+  },
+  {
+    "id": "direction-sense-082",
+    "q": {
+      "en": "A man is facing east. He turns 90° anticlockwise and then 90° anticlockwise. Which direction is he facing now?",
+      "as": "এজন মানুহে পূৱলৈ মুখ কৰি আছে। তেওঁ ৯০° ঘড়ীৰ বিপৰীত দিশে ঘূৰে আৰু তাৰ পিছত ৯০° ঘড়ীৰ বিপৰীত দিশে ঘূৰে। এতিয়া তেওঁ কোন দিশলৈ মুখ কৰি আছে?"
+    },
+    "options": [
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "east",
+        "as": "পূৱ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Starting from east, the two turns give a net rotation of 180° clockwise, so he faces west.",
+      "as": "পূৱৰ পৰা দুয়োটা ঘূৰণৰ মুঠ ঘূৰণ ১৮০° ঘড়ীৰ দিশে, সেয়ে তেওঁ পশ্চিমলৈ মুখ কৰি আছে।"
+    }
+  },
+  {
+    "id": "direction-sense-083",
+    "q": {
+      "en": "A man is facing south. He turns 180° clockwise and then 90° clockwise. Which direction is he facing now?",
+      "as": "এজন মানুহে দক্ষিণলৈ মুখ কৰি আছে। তেওঁ ১৮০° ঘড়ীৰ দিশে ঘূৰে আৰু তাৰ পিছত ৯০° ঘড়ীৰ দিশে ঘূৰে। এতিয়া তেওঁ কোন দিশলৈ মুখ কৰি আছে?"
+    },
+    "options": [
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "east",
+        "as": "পূৱ"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Starting from south, the two turns give a net rotation of 90° anticlockwise, so he faces east.",
+      "as": "দক্ষিণৰ পৰা দুয়োটা ঘূৰণৰ মুঠ ঘূৰণ ৯০° ঘড়ীৰ বিপৰীত দিশে, সেয়ে তেওঁ পূৱলৈ মুখ কৰি আছে।"
+    }
+  },
+  {
+    "id": "direction-sense-084",
+    "q": {
+      "en": "A man is facing west. He turns 90° clockwise and then 90° clockwise. Which direction is he facing now?",
+      "as": "এজন মানুহে পশ্চিমলৈ মুখ কৰি আছে। তেওঁ ৯০° ঘড়ীৰ দিশে ঘূৰে আৰু তাৰ পিছত ৯০° ঘড়ীৰ দিশে ঘূৰে। এতিয়া তেওঁ কোন দিশলৈ মুখ কৰি আছে?"
+    },
+    "options": [
+      {
+        "en": "east",
+        "as": "পূৱ"
+      },
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Starting from west, the two turns give a net rotation of 180° clockwise, so he faces east.",
+      "as": "পশ্চিমৰ পৰা দুয়োটা ঘূৰণৰ মুঠ ঘূৰণ ১৮০° ঘড়ীৰ দিশে, সেয়ে তেওঁ পূৱলৈ মুখ কৰি আছে।"
+    }
+  },
+  {
+    "id": "direction-sense-085",
+    "q": {
+      "en": "A man is facing north. He turns 270° clockwise and then 90° anticlockwise. Which direction is he facing now?",
+      "as": "এজন মানুহে উত্তৰলৈ মুখ কৰি আছে। তেওঁ ২৭০° ঘড়ীৰ দিশে ঘূৰে আৰু তাৰ পিছত ৯০° ঘড়ীৰ বিপৰীত দিশে ঘূৰে। এতিয়া তেওঁ কোন দিশলৈ মুখ কৰি আছে?"
+    },
+    "options": [
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      },
+      {
+        "en": "east",
+        "as": "পূৱ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Starting from north, the two turns give a net rotation of 180° clockwise, so he faces south.",
+      "as": "উত্তৰৰ পৰা দুয়োটা ঘূৰণৰ মুঠ ঘূৰণ ১৮০° ঘড়ীৰ দিশে, সেয়ে তেওঁ দক্ষিণলৈ মুখ কৰি আছে।"
+    }
+  },
+  {
+    "id": "direction-sense-086",
+    "q": {
+      "en": "A man is facing south. He turns 180° anticlockwise and then 90° clockwise. Which direction is he facing now?",
+      "as": "এজন মানুহে দক্ষিণলৈ মুখ কৰি আছে। তেওঁ ১৮০° ঘড়ীৰ বিপৰীত দিশে ঘূৰে আৰু তাৰ পিছত ৯০° ঘড়ীৰ দিশে ঘূৰে। এতিয়া তেওঁ কোন দিশলৈ মুখ কৰি আছে?"
+    },
+    "options": [
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      },
+      {
+        "en": "east",
+        "as": "পূৱ"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Starting from south, the two turns give a net rotation of 90° anticlockwise, so he faces east.",
+      "as": "দক্ষিণৰ পৰা দুয়োটা ঘূৰণৰ মুঠ ঘূৰণ ৯০° ঘড়ীৰ বিপৰীত দিশে, সেয়ে তেওঁ পূৱলৈ মুখ কৰি আছে।"
+    }
+  },
+  {
+    "id": "direction-sense-087",
+    "q": {
+      "en": "A man is facing east. He turns 90° anticlockwise and then 180° clockwise. Which direction is he facing now?",
+      "as": "এজন মানুহে পূৱলৈ মুখ কৰি আছে। তেওঁ ৯০° ঘড়ীৰ বিপৰীত দিশে ঘূৰে আৰু তাৰ পিছত ১৮০° ঘড়ীৰ দিশে ঘূৰে। এতিয়া তেওঁ কোন দিশলৈ মুখ কৰি আছে?"
+    },
+    "options": [
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      },
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "east",
+        "as": "পূৱ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Starting from east, the two turns give a net rotation of 90° clockwise, so he faces south.",
+      "as": "পূৱৰ পৰা দুয়োটা ঘূৰণৰ মুঠ ঘূৰণ ৯০° ঘড়ীৰ দিশে, সেয়ে তেওঁ দক্ষিণলৈ মুখ কৰি আছে।"
+    }
+  },
+  {
+    "id": "direction-sense-088",
+    "q": {
+      "en": "A man is facing west. He turns 270° anticlockwise and then 90° clockwise. Which direction is he facing now?",
+      "as": "এজন মানুহে পশ্চিমলৈ মুখ কৰি আছে। তেওঁ ২৭০° ঘড়ীৰ বিপৰীত দিশে ঘূৰে আৰু তাৰ পিছত ৯০° ঘড়ীৰ দিশে ঘূৰে। এতিয়া তেওঁ কোন দিশলৈ মুখ কৰি আছে?"
+    },
+    "options": [
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      },
+      {
+        "en": "east",
+        "as": "পূৱ"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Starting from west, the two turns give a net rotation of 180° clockwise, so he faces east.",
+      "as": "পশ্চিমৰ পৰা দুয়োটা ঘূৰণৰ মুঠ ঘূৰণ ১৮০° ঘড়ীৰ দিশে, সেয়ে তেওঁ পূৱলৈ মুখ কৰি আছে।"
+    }
+  },
+  {
+    "id": "direction-sense-089",
+    "q": {
+      "en": "A man is facing north. He turns 180° clockwise and then 270° anticlockwise. Which direction is he facing now?",
+      "as": "এজন মানুহে উত্তৰলৈ মুখ কৰি আছে। তেওঁ ১৮০° ঘড়ীৰ দিশে ঘূৰে আৰু তাৰ পিছত ২৭০° ঘড়ীৰ বিপৰীত দিশে ঘূৰে। এতিয়া তেওঁ কোন দিশলৈ মুখ কৰি আছে?"
+    },
+    "options": [
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      },
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "east",
+        "as": "পূৱ"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Starting from north, the two turns give a net rotation of 90° anticlockwise, so he faces west.",
+      "as": "উত্তৰৰ পৰা দুয়োটা ঘূৰণৰ মুঠ ঘূৰণ ৯০° ঘড়ীৰ বিপৰীত দিশে, সেয়ে তেওঁ পশ্চিমলৈ মুখ কৰি আছে।"
+    }
+  },
+  {
+    "id": "direction-sense-090",
+    "q": {
+      "en": "A man is facing east. He turns 90° clockwise and then 270° clockwise. Which direction is he facing now?",
+      "as": "এজন মানুহে পূৱলৈ মুখ কৰি আছে। তেওঁ ৯০° ঘড়ীৰ দিশে ঘূৰে আৰু তাৰ পিছত ২৭০° ঘড়ীৰ দিশে ঘূৰে। এতিয়া তেওঁ কোন দিশলৈ মুখ কৰি আছে?"
+    },
+    "options": [
+      {
+        "en": "north",
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
+      },
+      {
+        "en": "east",
+        "as": "পূৱ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Starting from east, the two turns cancel, so he still faces east.",
+      "as": "পূৱৰ পৰা দুয়োটা ঘূৰণে এটা আনটো বাতিল কৰে, সেয়ে তেওঁ এতিয়াও পূৱলৈ মুখ কৰি আছে।"
+    }
+  },
+  {
+    "id": "direction-sense-091",
+    "q": {
+      "en": "A man walks 4 km north, 3 km east, 4 km south and 3 km west. How far is he from the starting point?",
+      "as": "এজন মানুহে ৪ কিমি উত্তৰলৈ, ৩ কিমি পূৱলৈ, ৪ কিমি দক্ষিণলৈ আৰু ৩ কিমি পশ্চিমলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "2 km",
+        "as": "২ কিমি"
+      },
+      {
+        "en": "4 km",
+        "as": "৪ কিমি"
+      },
+      {
+        "en": "0 km",
+        "as": "০ কিমি"
+      },
+      {
+        "en": "7 km",
+        "as": "৭ কিমি"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The four legs form a closed rectangle, so he returns to the starting point: 0 km.",
+      "as": "চাৰিওটা পদক্ষেপে এটা বন্ধ আয়ত গঠন কৰে, সেয়ে তেওঁ আৰম্ভণি স্থানলৈ ঘূৰি আহে: ০ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-092",
+    "q": {
+      "en": "A man walks 6 km south, 5 km west, 6 km north and 6 km east. How far is he from the starting point?",
+      "as": "এজন মানুহে ৬ কিমি দক্ষিণলৈ, ৫ কিমি পশ্চিমলৈ, ৬ কিমি উত্তৰলৈ আৰু ৬ কিমি পূৱলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "3 km",
+        "as": "৩ কিমি"
+      },
+      {
+        "en": "5 km",
+        "as": "৫ কিমি"
+      },
+      {
+        "en": "1 km",
+        "as": "১ কিমি"
+      },
+      {
+        "en": "11 km",
+        "as": "১১ কিমি"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The vertical legs cancel; the net horizontal displacement is |5 - 6| = 1 km.",
+      "as": "উলম্ব পদক্ষেপবোৰ বাতিল হয়; অনুভূমিক মুঠ সৰণ |৫ - ৬| = ১ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-093",
+    "q": {
+      "en": "A man walks 8 km east, 7 km south, 8 km west and 7 km north. How far is he from the starting point?",
+      "as": "এজন মানুহে ৮ কিমি পূৱলৈ, ৭ কিমি দক্ষিণলৈ, ৮ কিমি পশ্চিমলৈ আৰু ৭ কিমি উত্তৰলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "0 km",
+        "as": "০ কিমি"
+      },
+      {
+        "en": "2 km",
+        "as": "২ কিমি"
+      },
+      {
+        "en": "4 km",
+        "as": "৪ কিমি"
+      },
+      {
+        "en": "15 km",
+        "as": "১৫ কিমি"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The four legs form a closed rectangle, so he returns to the starting point: 0 km.",
+      "as": "চাৰিওটা পদক্ষেপে এটা বন্ধ আয়ত গঠন কৰে, সেয়ে তেওঁ আৰম্ভণি স্থানলৈ ঘূৰি আহে: ০ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-094",
+    "q": {
+      "en": "A man walks 5 km west, 9 km north, 5 km east and 5 km south. How far is he from the starting point?",
+      "as": "এজন মানুহে ৫ কিমি পশ্চিমলৈ, ৯ কিমি উত্তৰলৈ, ৫ কিমি পূৱলৈ আৰু ৫ কিমি দক্ষিণলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "6 km",
+        "as": "৬ কিমি"
+      },
+      {
+        "en": "4 km",
+        "as": "৪ কিমি"
+      },
+      {
+        "en": "8 km",
+        "as": "৮ কিমি"
+      },
+      {
+        "en": "14 km",
+        "as": "১৪ কিমি"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The vertical legs cancel; the net horizontal displacement is |9 - 5| = 4 km.",
+      "as": "উলম্ব পদক্ষেপবোৰ বাতিল হয়; অনুভূমিক মুঠ সৰণ |৯ - ৫| = ৪ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-095",
+    "q": {
+      "en": "A man walks 7 km north, 4 km east, 7 km south and 4 km west. How far is he from the starting point?",
+      "as": "এজন মানুহে ৭ কিমি উত্তৰলৈ, ৪ কিমি পূৱলৈ, ৭ কিমি দক্ষিণলৈ আৰু ৪ কিমি পশ্চিমলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "2 km",
+        "as": "২ কিমি"
+      },
+      {
+        "en": "4 km",
+        "as": "৪ কিমি"
+      },
+      {
+        "en": "11 km",
+        "as": "১১ কিমি"
+      },
+      {
+        "en": "0 km",
+        "as": "০ কিমি"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The four legs form a closed rectangle, so he returns to the starting point: 0 km.",
+      "as": "চাৰিওটা পদক্ষেপে এটা বন্ধ আয়ত গঠন কৰে, সেয়ে তেওঁ আৰম্ভণি স্থানলৈ ঘূৰি আহে: ০ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-096",
+    "q": {
+      "en": "A man walks 9 km south, 8 km west, 9 km north and 9 km east. How far is he from the starting point?",
+      "as": "এজন মানুহে ৯ কিমি দক্ষিণলৈ, ৮ কিমি পশ্চিমলৈ, ৯ কিমি উত্তৰলৈ আৰু ৯ কিমি পূৱলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "3 km",
+        "as": "৩ কিমি"
+      },
+      {
+        "en": "5 km",
+        "as": "৫ কিমি"
+      },
+      {
+        "en": "1 km",
+        "as": "১ কিমি"
+      },
+      {
+        "en": "17 km",
+        "as": "১৭ কিমি"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The vertical legs cancel; the net horizontal displacement is |8 - 9| = 1 km.",
+      "as": "উলম্ব পদক্ষেপবোৰ বাতিল হয়; অনুভূমিক মুঠ সৰণ |৮ - ৯| = ১ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-097",
+    "q": {
+      "en": "A man walks 10 km east, 6 km south, 10 km west and 6 km north. How far is he from the starting point?",
+      "as": "এজন মানুহে ১০ কিমি পূৱলৈ, ৬ কিমি দক্ষিণলৈ, ১০ কিমি পশ্চিমলৈ আৰু ৬ কিমি উত্তৰলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "2 km",
+        "as": "২ কিমি"
+      },
+      {
+        "en": "4 km",
+        "as": "৪ কিমি"
+      },
+      {
+        "en": "16 km",
+        "as": "১৬ কিমি"
+      },
+      {
+        "en": "0 km",
+        "as": "০ কিমি"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The four legs form a closed rectangle, so he returns to the starting point: 0 km.",
+      "as": "চাৰিওটা পদক্ষেপে এটা বন্ধ আয়ত গঠন কৰে, সেয়ে তেওঁ আৰম্ভণি স্থানলৈ ঘূৰি আহে: ০ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-098",
+    "q": {
+      "en": "A man walks 12 km west, 5 km north, 12 km east and 12 km south. How far is he from the starting point?",
+      "as": "এজন মানুহে ১২ কিমি পশ্চিমলৈ, ৫ কিমি উত্তৰলৈ, ১২ কিমি পূৱলৈ আৰু ১২ কিমি দক্ষিণলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "9 km",
+        "as": "৯ কিমি"
+      },
+      {
+        "en": "7 km",
+        "as": "৭ কিমি"
+      },
+      {
+        "en": "11 km",
+        "as": "১১ কিমি"
+      },
+      {
+        "en": "17 km",
+        "as": "১৭ কিমি"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The vertical legs cancel; the net horizontal displacement is |5 - 12| = 7 km.",
+      "as": "উলম্ব পদক্ষেপবোৰ বাতিল হয়; অনুভূমিক মুঠ সৰণ |৫ - ১২| = ৭ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-099",
+    "q": {
+      "en": "A man walks 6 km north, 11 km east, 6 km south and 11 km west. How far is he from the starting point?",
+      "as": "এজন মানুহে ৬ কিমি উত্তৰলৈ, ১১ কিমি পূৱলৈ, ৬ কিমি দক্ষিণলৈ আৰু ১১ কিমি পশ্চিমলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "0 km",
+        "as": "০ কিমি"
+      },
+      {
+        "en": "2 km",
+        "as": "২ কিমি"
+      },
+      {
+        "en": "4 km",
+        "as": "৪ কিমি"
+      },
+      {
+        "en": "17 km",
+        "as": "১৭ কিমি"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The four legs form a closed rectangle, so he returns to the starting point: 0 km.",
+      "as": "চাৰিওটা পদক্ষেপে এটা বন্ধ আয়ত গঠন কৰে, সেয়ে তেওঁ আৰম্ভণি স্থানলৈ ঘূৰি আহে: ০ কিমি।"
+    }
+  },
+  {
+    "id": "direction-sense-100",
+    "q": {
+      "en": "A man walks 8 km east, 13 km south, 8 km west and 8 km north. How far is he from the starting point?",
+      "as": "এজন মানুহে ৮ কিমি পূৱলৈ, ১৩ কিমি দক্ষিণলৈ, ৮ কিমি পশ্চিমলৈ আৰু ৮ কিমি উত্তৰলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
+    },
+    "options": [
+      {
+        "en": "7 km",
+        "as": "৭ কিমি"
+      },
+      {
+        "en": "9 km",
+        "as": "৯ কিমি"
+      },
+      {
+        "en": "21 km",
+        "as": "২১ কিমি"
+      },
+      {
+        "en": "5 km",
+        "as": "৫ কিমি"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The vertical legs cancel; the net horizontal displacement is |13 - 8| = 5 km.",
+      "as": "উলম্ব পদক্ষেপবোৰ বাতিল হয়; অনুভূমিক মুঠ সৰণ |১৩ - ৮| = ৫ কিমি।"
     }
   }
 ]

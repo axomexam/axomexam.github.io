@@ -5196,3 +5196,44 @@ explanation prints the key, zero exact duplicates.
 - Counts rebuilt: `data/counts.json` examsTotal 68,520; hero updated to
   **97,257+ questions / 968+ topics / 21+ PDFs** on both `index.html` and
   `as/index.html`.
+
+## Session record — Assam Police Combo, verbal reasoning last three topics (300 items, Nov 2026)
+
+- Built 100 bilingual items each for `blood-relations`, `direction-sense` and
+  `ranking-ordering` under `logical-reasoning/verbal-reasoning`, completing all
+  seven verbal-reasoning leaves (700 items total).
+- Ten subtypes per bank, ten items each:
+  - Blood relations: parent, grandparent, sibling, uncle/aunt, nephew/niece,
+    cousin, grandchild, in-laws, three-generation parent chain, uncle/cousin
+    chain. Every question that asks for nephew/niece states the child's gender.
+  - Direction sense: same direction, opposite direction, Pythagorean distance,
+    final direction after a turn, three-leg cancellation (distance and
+    direction), distance between two perpendicular walkers, sunrise/sunset
+    shadow, two successive turns, closed/open four-leg displacement.
+  - Ranking: total from top+bottom, top from total+bottom, bottom from
+    total+top, between-count, interchange top rank, rank after students leave,
+    rank below another, middle position, row total from left+right, interchange
+    bottom rank.
+- Generator: `tools/gen-combo-verbal-3.py`; verifier:
+  `tools/verify-combo-verbal-3.py`; renderer extended to all seven leaves in
+  `tools/render-combo-verbal.py`; manifest extended in
+  `tools/verification/combo-verbal-reasoning.md`.
+- Owner rule reasserted: every answer and explanation must be correct. All
+  arithmetic/direction/rank answers are recomputed from rule tags. Kinship
+  terms were checked against Wikipedia (`Sibling`, `Grandparent`, `Uncle`,
+  `Aunt`, `Niece_and_nephew`, `Cousin`, `Affinity_(law)`); direction/geometry
+  against `Cardinal_direction`, `Pythagorean_theorem` and `Clockwise`.
+- QA: 300/300 four distinct options in both languages, 300/300 key matches,
+  300/300 explanations print the key, key spread 25/25/25/25 per bank, 0
+  duplicate stems inside a bank, 0 exact duplicate stems elsewhere under
+  `data/` after prefixing blood items with “In a family,”. Static pages: 100
+  `qa-item` blocks on each of the six new EN/AS leaf pages.
+- Corrections during QA: added the child's gender to nephew/niece questions;
+  replaced ambiguous/duplicate distance options; varied turn-question
+  distances and shadow times so no stems repeat; fixed “1th/2th/3th” to
+  proper ordinals; made direction-turn explanations name the net
+  clockwise/anticlockwise rotation; changed Assamese “sqrt” to “বৰ্গমূল” and
+  attached possessive “ৰ” to ranking names.
+- Counts rebuilt: `data/counts.json` examsTotal 68,817; hero updated to
+  **97,554 questions / 968 topics / 21 PDFs** on both `index.html` and
+  `as/index.html`.

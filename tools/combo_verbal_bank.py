@@ -50,6 +50,9 @@ SLOTS = {
     "coding-decoding": _slots(202),
     "analogy": _slots(303),
     "classification": _slots(404),
+    "blood-relations": _slots(505),
+    "direction-sense": _slots(606),
+    "ranking-ordering": _slots(707),
 }
 
 

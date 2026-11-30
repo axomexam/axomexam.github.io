@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rebuild the static (crawler / no-JS) question block on the four Assam
+"""Rebuild the static (crawler / no-JS) question block on the seven Assam
 Police Combo verbal-reasoning topic pages and their Assamese twins.
 
 The runtime replaces #app with its own cards, so this block is only what a
@@ -21,7 +21,15 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data", "exams", "assam-police-combo", "logical-reasoning", "verbal-reasoning")
 CHECK = "--check" in sys.argv
-LEAVES = ["number-alphabet-series", "coding-decoding", "analogy", "classification"]
+LEAVES = [
+    "number-alphabet-series",
+    "coding-decoding",
+    "analogy",
+    "classification",
+    "blood-relations",
+    "direction-sense",
+    "ranking-ordering",
+]
 AS_DIGITS = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
 AS_LETTERS = ["ক", "খ", "গ", "ঘ"]
 EN_LETTERS = ["A", "B", "C", "D"]

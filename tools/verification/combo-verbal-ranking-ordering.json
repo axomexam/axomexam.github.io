@@ -1,0 +1,906 @@
+{
+ "leaf": "ranking-ordering",
+ "target": 100,
+ "items": [
+  {
+   "id": "ranking-ordering-001",
+   "kind": "rank_total",
+   "args": {
+    "top": 6,
+    "bottom": 14
+   },
+   "answer": "19"
+  },
+  {
+   "id": "ranking-ordering-002",
+   "kind": "rank_total",
+   "args": {
+    "top": 7,
+    "bottom": 16
+   },
+   "answer": "22"
+  },
+  {
+   "id": "ranking-ordering-003",
+   "kind": "rank_total",
+   "args": {
+    "top": 8,
+    "bottom": 18
+   },
+   "answer": "25"
+  },
+  {
+   "id": "ranking-ordering-004",
+   "kind": "rank_total",
+   "args": {
+    "top": 9,
+    "bottom": 20
+   },
+   "answer": "28"
+  },
+  {
+   "id": "ranking-ordering-005",
+   "kind": "rank_total",
+   "args": {
+    "top": 10,
+    "bottom": 22
+   },
+   "answer": "31"
+  },
+  {
+   "id": "ranking-ordering-006",
+   "kind": "rank_total",
+   "args": {
+    "top": 11,
+    "bottom": 24
+   },
+   "answer": "34"
+  },
+  {
+   "id": "ranking-ordering-007",
+   "kind": "rank_total",
+   "args": {
+    "top": 12,
+    "bottom": 26
+   },
+   "answer": "37"
+  },
+  {
+   "id": "ranking-ordering-008",
+   "kind": "rank_total",
+   "args": {
+    "top": 13,
+    "bottom": 28
+   },
+   "answer": "40"
+  },
+  {
+   "id": "ranking-ordering-009",
+   "kind": "rank_total",
+   "args": {
+    "top": 14,
+    "bottom": 30
+   },
+   "answer": "43"
+  },
+  {
+   "id": "ranking-ordering-010",
+   "kind": "rank_total",
+   "args": {
+    "top": 15,
+    "bottom": 32
+   },
+   "answer": "46"
+  },
+  {
+   "id": "ranking-ordering-011",
+   "kind": "rank_top",
+   "args": {
+    "total": 30,
+    "bottom": 5
+   },
+   "answer": "26"
+  },
+  {
+   "id": "ranking-ordering-012",
+   "kind": "rank_top",
+   "args": {
+    "total": 33,
+    "bottom": 6
+   },
+   "answer": "28"
+  },
+  {
+   "id": "ranking-ordering-013",
+   "kind": "rank_top",
+   "args": {
+    "total": 36,
+    "bottom": 7
+   },
+   "answer": "30"
+  },
+  {
+   "id": "ranking-ordering-014",
+   "kind": "rank_top",
+   "args": {
+    "total": 39,
+    "bottom": 8
+   },
+   "answer": "32"
+  },
+  {
+   "id": "ranking-ordering-015",
+   "kind": "rank_top",
+   "args": {
+    "total": 42,
+    "bottom": 9
+   },
+   "answer": "34"
+  },
+  {
+   "id": "ranking-ordering-016",
+   "kind": "rank_top",
+   "args": {
+    "total": 45,
+    "bottom": 10
+   },
+   "answer": "36"
+  },
+  {
+   "id": "ranking-ordering-017",
+   "kind": "rank_top",
+   "args": {
+    "total": 48,
+    "bottom": 11
+   },
+   "answer": "38"
+  },
+  {
+   "id": "ranking-ordering-018",
+   "kind": "rank_top",
+   "args": {
+    "total": 51,
+    "bottom": 12
+   },
+   "answer": "40"
+  },
+  {
+   "id": "ranking-ordering-019",
+   "kind": "rank_top",
+   "args": {
+    "total": 54,
+    "bottom": 13
+   },
+   "answer": "42"
+  },
+  {
+   "id": "ranking-ordering-020",
+   "kind": "rank_top",
+   "args": {
+    "total": 57,
+    "bottom": 14
+   },
+   "answer": "44"
+  },
+  {
+   "id": "ranking-ordering-021",
+   "kind": "rank_bottom",
+   "args": {
+    "total": 35,
+    "top": 6
+   },
+   "answer": "30"
+  },
+  {
+   "id": "ranking-ordering-022",
+   "kind": "rank_bottom",
+   "args": {
+    "total": 37,
+    "top": 7
+   },
+   "answer": "31"
+  },
+  {
+   "id": "ranking-ordering-023",
+   "kind": "rank_bottom",
+   "args": {
+    "total": 39,
+    "top": 8
+   },
+   "answer": "32"
+  },
+  {
+   "id": "ranking-ordering-024",
+   "kind": "rank_bottom",
+   "args": {
+    "total": 41,
+    "top": 9
+   },
+   "answer": "33"
+  },
+  {
+   "id": "ranking-ordering-025",
+   "kind": "rank_bottom",
+   "args": {
+    "total": 43,
+    "top": 10
+   },
+   "answer": "34"
+  },
+  {
+   "id": "ranking-ordering-026",
+   "kind": "rank_bottom",
+   "args": {
+    "total": 45,
+    "top": 11
+   },
+   "answer": "35"
+  },
+  {
+   "id": "ranking-ordering-027",
+   "kind": "rank_bottom",
+   "args": {
+    "total": 47,
+    "top": 12
+   },
+   "answer": "36"
+  },
+  {
+   "id": "ranking-ordering-028",
+   "kind": "rank_bottom",
+   "args": {
+    "total": 49,
+    "top": 13
+   },
+   "answer": "37"
+  },
+  {
+   "id": "ranking-ordering-029",
+   "kind": "rank_bottom",
+   "args": {
+    "total": 51,
+    "top": 14
+   },
+   "answer": "38"
+  },
+  {
+   "id": "ranking-ordering-030",
+   "kind": "rank_bottom",
+   "args": {
+    "total": 53,
+    "top": 15
+   },
+   "answer": "39"
+  },
+  {
+   "id": "ranking-ordering-031",
+   "kind": "rank_between",
+   "args": {
+    "t1": 4,
+    "t2": 7
+   },
+   "answer": "2"
+  },
+  {
+   "id": "ranking-ordering-032",
+   "kind": "rank_between",
+   "args": {
+    "t1": 5,
+    "t2": 9
+   },
+   "answer": "3"
+  },
+  {
+   "id": "ranking-ordering-033",
+   "kind": "rank_between",
+   "args": {
+    "t1": 6,
+    "t2": 11
+   },
+   "answer": "4"
+  },
+  {
+   "id": "ranking-ordering-034",
+   "kind": "rank_between",
+   "args": {
+    "t1": 7,
+    "t2": 13
+   },
+   "answer": "5"
+  },
+  {
+   "id": "ranking-ordering-035",
+   "kind": "rank_between",
+   "args": {
+    "t1": 8,
+    "t2": 15
+   },
+   "answer": "6"
+  },
+  {
+   "id": "ranking-ordering-036",
+   "kind": "rank_between",
+   "args": {
+    "t1": 9,
+    "t2": 17
+   },
+   "answer": "7"
+  },
+  {
+   "id": "ranking-ordering-037",
+   "kind": "rank_between",
+   "args": {
+    "t1": 10,
+    "t2": 19
+   },
+   "answer": "8"
+  },
+  {
+   "id": "ranking-ordering-038",
+   "kind": "rank_between",
+   "args": {
+    "t1": 11,
+    "t2": 21
+   },
+   "answer": "9"
+  },
+  {
+   "id": "ranking-ordering-039",
+   "kind": "rank_between",
+   "args": {
+    "t1": 12,
+    "t2": 23
+   },
+   "answer": "10"
+  },
+  {
+   "id": "ranking-ordering-040",
+   "kind": "rank_between",
+   "args": {
+    "t1": 13,
+    "t2": 25
+   },
+   "answer": "11"
+  },
+  {
+   "id": "ranking-ordering-041",
+   "kind": "rank_swap_top",
+   "args": {
+    "t1": 5,
+    "t2": 8
+   },
+   "answer": "8"
+  },
+  {
+   "id": "ranking-ordering-042",
+   "kind": "rank_swap_top",
+   "args": {
+    "t1": 6,
+    "t2": 9
+   },
+   "answer": "9"
+  },
+  {
+   "id": "ranking-ordering-043",
+   "kind": "rank_swap_top",
+   "args": {
+    "t1": 7,
+    "t2": 10
+   },
+   "answer": "10"
+  },
+  {
+   "id": "ranking-ordering-044",
+   "kind": "rank_swap_top",
+   "args": {
+    "t1": 8,
+    "t2": 11
+   },
+   "answer": "11"
+  },
+  {
+   "id": "ranking-ordering-045",
+   "kind": "rank_swap_top",
+   "args": {
+    "t1": 9,
+    "t2": 12
+   },
+   "answer": "12"
+  },
+  {
+   "id": "ranking-ordering-046",
+   "kind": "rank_swap_top",
+   "args": {
+    "t1": 10,
+    "t2": 13
+   },
+   "answer": "13"
+  },
+  {
+   "id": "ranking-ordering-047",
+   "kind": "rank_swap_top",
+   "args": {
+    "t1": 11,
+    "t2": 14
+   },
+   "answer": "14"
+  },
+  {
+   "id": "ranking-ordering-048",
+   "kind": "rank_swap_top",
+   "args": {
+    "t1": 12,
+    "t2": 15
+   },
+   "answer": "15"
+  },
+  {
+   "id": "ranking-ordering-049",
+   "kind": "rank_swap_top",
+   "args": {
+    "t1": 13,
+    "t2": 16
+   },
+   "answer": "16"
+  },
+  {
+   "id": "ranking-ordering-050",
+   "kind": "rank_swap_top",
+   "args": {
+    "t1": 14,
+    "t2": 17
+   },
+   "answer": "17"
+  },
+  {
+   "id": "ranking-ordering-051",
+   "kind": "rank_leave",
+   "args": {
+    "top": 10,
+    "k": 2
+   },
+   "answer": "8"
+  },
+  {
+   "id": "ranking-ordering-052",
+   "kind": "rank_leave",
+   "args": {
+    "top": 11,
+    "k": 3
+   },
+   "answer": "8"
+  },
+  {
+   "id": "ranking-ordering-053",
+   "kind": "rank_leave",
+   "args": {
+    "top": 12,
+    "k": 4
+   },
+   "answer": "8"
+  },
+  {
+   "id": "ranking-ordering-054",
+   "kind": "rank_leave",
+   "args": {
+    "top": 13,
+    "k": 5
+   },
+   "answer": "8"
+  },
+  {
+   "id": "ranking-ordering-055",
+   "kind": "rank_leave",
+   "args": {
+    "top": 14,
+    "k": 2
+   },
+   "answer": "12"
+  },
+  {
+   "id": "ranking-ordering-056",
+   "kind": "rank_leave",
+   "args": {
+    "top": 15,
+    "k": 3
+   },
+   "answer": "12"
+  },
+  {
+   "id": "ranking-ordering-057",
+   "kind": "rank_leave",
+   "args": {
+    "top": 16,
+    "k": 4
+   },
+   "answer": "12"
+  },
+  {
+   "id": "ranking-ordering-058",
+   "kind": "rank_leave",
+   "args": {
+    "top": 17,
+    "k": 5
+   },
+   "answer": "12"
+  },
+  {
+   "id": "ranking-ordering-059",
+   "kind": "rank_leave",
+   "args": {
+    "top": 18,
+    "k": 2
+   },
+   "answer": "16"
+  },
+  {
+   "id": "ranking-ordering-060",
+   "kind": "rank_leave",
+   "args": {
+    "top": 19,
+    "k": 3
+   },
+   "answer": "16"
+  },
+  {
+   "id": "ranking-ordering-061",
+   "kind": "rank_below",
+   "args": {
+    "top": 6,
+    "k": 2
+   },
+   "answer": "8"
+  },
+  {
+   "id": "ranking-ordering-062",
+   "kind": "rank_below",
+   "args": {
+    "top": 7,
+    "k": 3
+   },
+   "answer": "10"
+  },
+  {
+   "id": "ranking-ordering-063",
+   "kind": "rank_below",
+   "args": {
+    "top": 8,
+    "k": 4
+   },
+   "answer": "12"
+  },
+  {
+   "id": "ranking-ordering-064",
+   "kind": "rank_below",
+   "args": {
+    "top": 9,
+    "k": 5
+   },
+   "answer": "14"
+  },
+  {
+   "id": "ranking-ordering-065",
+   "kind": "rank_below",
+   "args": {
+    "top": 10,
+    "k": 6
+   },
+   "answer": "16"
+  },
+  {
+   "id": "ranking-ordering-066",
+   "kind": "rank_below",
+   "args": {
+    "top": 11,
+    "k": 2
+   },
+   "answer": "13"
+  },
+  {
+   "id": "ranking-ordering-067",
+   "kind": "rank_below",
+   "args": {
+    "top": 12,
+    "k": 3
+   },
+   "answer": "15"
+  },
+  {
+   "id": "ranking-ordering-068",
+   "kind": "rank_below",
+   "args": {
+    "top": 13,
+    "k": 4
+   },
+   "answer": "17"
+  },
+  {
+   "id": "ranking-ordering-069",
+   "kind": "rank_below",
+   "args": {
+    "top": 14,
+    "k": 5
+   },
+   "answer": "19"
+  },
+  {
+   "id": "ranking-ordering-070",
+   "kind": "rank_below",
+   "args": {
+    "top": 15,
+    "k": 6
+   },
+   "answer": "21"
+  },
+  {
+   "id": "ranking-ordering-071",
+   "kind": "rank_middle",
+   "args": {
+    "total": 21
+   },
+   "answer": "11"
+  },
+  {
+   "id": "ranking-ordering-072",
+   "kind": "rank_middle",
+   "args": {
+    "total": 23
+   },
+   "answer": "12"
+  },
+  {
+   "id": "ranking-ordering-073",
+   "kind": "rank_middle",
+   "args": {
+    "total": 25
+   },
+   "answer": "13"
+  },
+  {
+   "id": "ranking-ordering-074",
+   "kind": "rank_middle",
+   "args": {
+    "total": 27
+   },
+   "answer": "14"
+  },
+  {
+   "id": "ranking-ordering-075",
+   "kind": "rank_middle",
+   "args": {
+    "total": 29
+   },
+   "answer": "15"
+  },
+  {
+   "id": "ranking-ordering-076",
+   "kind": "rank_middle",
+   "args": {
+    "total": 31
+   },
+   "answer": "16"
+  },
+  {
+   "id": "ranking-ordering-077",
+   "kind": "rank_middle",
+   "args": {
+    "total": 33
+   },
+   "answer": "17"
+  },
+  {
+   "id": "ranking-ordering-078",
+   "kind": "rank_middle",
+   "args": {
+    "total": 35
+   },
+   "answer": "18"
+  },
+  {
+   "id": "ranking-ordering-079",
+   "kind": "rank_middle",
+   "args": {
+    "total": 37
+   },
+   "answer": "19"
+  },
+  {
+   "id": "ranking-ordering-080",
+   "kind": "rank_middle",
+   "args": {
+    "total": 39
+   },
+   "answer": "20"
+  },
+  {
+   "id": "ranking-ordering-081",
+   "kind": "rank_row_total",
+   "args": {
+    "left": 4,
+    "right": 9
+   },
+   "answer": "12"
+  },
+  {
+   "id": "ranking-ordering-082",
+   "kind": "rank_row_total",
+   "args": {
+    "left": 5,
+    "right": 10
+   },
+   "answer": "14"
+  },
+  {
+   "id": "ranking-ordering-083",
+   "kind": "rank_row_total",
+   "args": {
+    "left": 6,
+    "right": 11
+   },
+   "answer": "16"
+  },
+  {
+   "id": "ranking-ordering-084",
+   "kind": "rank_row_total",
+   "args": {
+    "left": 7,
+    "right": 12
+   },
+   "answer": "18"
+  },
+  {
+   "id": "ranking-ordering-085",
+   "kind": "rank_row_total",
+   "args": {
+    "left": 8,
+    "right": 13
+   },
+   "answer": "20"
+  },
+  {
+   "id": "ranking-ordering-086",
+   "kind": "rank_row_total",
+   "args": {
+    "left": 9,
+    "right": 14
+   },
+   "answer": "22"
+  },
+  {
+   "id": "ranking-ordering-087",
+   "kind": "rank_row_total",
+   "args": {
+    "left": 10,
+    "right": 15
+   },
+   "answer": "24"
+  },
+  {
+   "id": "ranking-ordering-088",
+   "kind": "rank_row_total",
+   "args": {
+    "left": 11,
+    "right": 16
+   },
+   "answer": "26"
+  },
+  {
+   "id": "ranking-ordering-089",
+   "kind": "rank_row_total",
+   "args": {
+    "left": 12,
+    "right": 17
+   },
+   "answer": "28"
+  },
+  {
+   "id": "ranking-ordering-090",
+   "kind": "rank_row_total",
+   "args": {
+    "left": 13,
+    "right": 18
+   },
+   "answer": "30"
+  },
+  {
+   "id": "ranking-ordering-091",
+   "kind": "rank_swap_bottom",
+   "args": {
+    "total": 30,
+    "t1": 5,
+    "t2": 8
+   },
+   "answer": "23"
+  },
+  {
+   "id": "ranking-ordering-092",
+   "kind": "rank_swap_bottom",
+   "args": {
+    "total": 32,
+    "t1": 6,
+    "t2": 9
+   },
+   "answer": "24"
+  },
+  {
+   "id": "ranking-ordering-093",
+   "kind": "rank_swap_bottom",
+   "args": {
+    "total": 34,
+    "t1": 7,
+    "t2": 10
+   },
+   "answer": "25"
+  },
+  {
+   "id": "ranking-ordering-094",
+   "kind": "rank_swap_bottom",
+   "args": {
+    "total": 36,
+    "t1": 8,
+    "t2": 11
+   },
+   "answer": "26"
+  },
+  {
+   "id": "ranking-ordering-095",
+   "kind": "rank_swap_bottom",
+   "args": {
+    "total": 38,
+    "t1": 9,
+    "t2": 12
+   },
+   "answer": "27"
+  },
+  {
+   "id": "ranking-ordering-096",
+   "kind": "rank_swap_bottom",
+   "args": {
+    "total": 40,
+    "t1": 10,
+    "t2": 13
+   },
+   "answer": "28"
+  },
+  {
+   "id": "ranking-ordering-097",
+   "kind": "rank_swap_bottom",
+   "args": {
+    "total": 42,
+    "t1": 11,
+    "t2": 14
+   },
+   "answer": "29"
+  },
+  {
+   "id": "ranking-ordering-098",
+   "kind": "rank_swap_bottom",
+   "args": {
+    "total": 44,
+    "t1": 12,
+    "t2": 15
+   },
+   "answer": "30"
+  },
+  {
+   "id": "ranking-ordering-099",
+   "kind": "rank_swap_bottom",
+   "args": {
+    "total": 46,
+    "t1": 13,
+    "t2": 16
+   },
+   "answer": "31"
+  },
+  {
+   "id": "ranking-ordering-100",
+   "kind": "rank_swap_bottom",
+   "args": {
+    "total": 48,
+    "t1": 14,
+    "t2": 17
+   },
+   "answer": "32"
+  }
+ ]
+}

@@ -2,31 +2,3001 @@
   {
     "id": "blood-relations-001",
     "q": {
-      "en": "A is the father of B. B is the sister of C. How is A related to C?",
-      "as": "A হৈছে B ৰ পিতৃ। B হৈছে C ৰ ভগ্নী। A ৰ সৈতে C ৰ সম্পৰ্ক কি?"
+      "en": "In a family, A is the father of B. B is the sister of C. How is A related to C?",
+      "as": "এখন পৰিয়ালত, A হৈছে B ৰ পিতৃ। B হৈছে C ৰ ভগ্নী। A ৰ সৈতে C ৰ সম্পৰ্ক কি?"
     },
     "options": [
       {
-        "en": "Brother",
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      },
+      {
+        "en": "brother",
         "as": "ভাই"
       },
       {
-        "en": "Uncle",
-        "as": "মামা/খুৰা"
+        "en": "grandfather",
+        "as": "ককা"
       },
       {
-        "en": "Father",
+        "en": "father",
+        "as": "পিতৃ"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "B is C's sister, so both are children of A. Therefore A is C's father.",
+      "as": "B হৈছে C ৰ ভগ্নী, সেয়ে দুয়ো A ৰ সন্তান। সেয়ে A হৈছে C ৰ পিতৃ।"
+    }
+  },
+  {
+    "id": "blood-relations-002",
+    "q": {
+      "en": "In a family, P is the mother of Q. Q is the sister of R. How is P related to R?",
+      "as": "এখন পৰিয়ালত, P হৈছে Q ৰ মাতৃ। Q হৈছে R ৰ ভগ্নী। P ৰ সৈতে R ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "mother",
+        "as": "মাতৃ"
+      },
+      {
+        "en": "aunt",
+        "as": "পেহী/মাহী"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "grandmother",
+        "as": "আইতা"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Q is R's sister, so both are children of P. Therefore P is R's mother.",
+      "as": "Q হৈছে R ৰ ভগ্নী, সেয়ে দুয়ো P ৰ সন্তান। সেয়ে P হৈছে R ৰ মাতৃ।"
+    }
+  },
+  {
+    "id": "blood-relations-003",
+    "q": {
+      "en": "In a family, X is the father of Y. Y is the brother of Z. How is X related to Z?",
+      "as": "এখন পৰিয়ালত, X হৈছে Y ৰ পিতৃ। Y হৈছে Z ৰ ভাই। X ৰ সৈতে Z ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      },
+      {
+        "en": "father",
         "as": "পিতৃ"
       },
       {
-        "en": "Grandfather",
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "grandfather",
         "as": "ককা"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Y is Z's brother, so both are children of X. Therefore X is Z's father.",
+      "as": "Y হৈছে Z ৰ ভাই, সেয়ে দুয়ো X ৰ সন্তান। সেয়ে X হৈছে Z ৰ পিতৃ।"
+    }
+  },
+  {
+    "id": "blood-relations-004",
+    "q": {
+      "en": "In a family, M is the mother of N. N is the brother of O. How is M related to O?",
+      "as": "এখন পৰিয়ালত, M হৈছে N ৰ মাতৃ। N হৈছে O ৰ ভাই। M ৰ সৈতে O ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "aunt",
+        "as": "পেহী/মাহী"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "grandmother",
+        "as": "আইতা"
+      },
+      {
+        "en": "mother",
+        "as": "মাতৃ"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "N is O's brother, so both are children of M. Therefore M is O's mother.",
+      "as": "N হৈছে O ৰ ভাই, সেয়ে দুয়ো M ৰ সন্তান। সেয়ে M হৈছে O ৰ মাতৃ।"
+    }
+  },
+  {
+    "id": "blood-relations-005",
+    "q": {
+      "en": "In a family, D is the father of E. E is the sister of F. How is D related to F?",
+      "as": "এখন পৰিয়ালত, D হৈছে E ৰ পিতৃ। E হৈছে F ৰ ভগ্নী। D ৰ সৈতে F ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "father",
+        "as": "পিতৃ"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "grandfather",
+        "as": "ককা"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "E is F's sister, so both are children of D. Therefore D is F's father.",
+      "as": "E হৈছে F ৰ ভগ্নী, সেয়ে দুয়ো D ৰ সন্তান। সেয়ে D হৈছে F ৰ পিতৃ।"
+    }
+  },
+  {
+    "id": "blood-relations-006",
+    "q": {
+      "en": "In a family, J is the mother of K. K is the sister of L. How is J related to L?",
+      "as": "এখন পৰিয়ালত, J হৈছে K ৰ মাতৃ। K হৈছে L ৰ ভগ্নী। J ৰ সৈতে L ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "aunt",
+        "as": "পেহী/মাহী"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "mother",
+        "as": "মাতৃ"
+      },
+      {
+        "en": "grandmother",
+        "as": "আইতা"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "B is the sister of C, so both are children of A. Therefore A is C's father.",
-      "as": "B হৈছে C ৰ ভগ্নী, সেয়ে দুয়ো A ৰ সন্তান। সেয়ে A হৈছে C ৰ পিতৃ।"
+      "en": "K is L's sister, so both are children of J. Therefore J is L's mother.",
+      "as": "K হৈছে L ৰ ভগ্নী, সেয়ে দুয়ো J ৰ সন্তান। সেয়ে J হৈছে L ৰ মাতৃ।"
+    }
+  },
+  {
+    "id": "blood-relations-007",
+    "q": {
+      "en": "In a family, S is the father of T. T is the brother of U. How is S related to U?",
+      "as": "এখন পৰিয়ালত, S হৈছে T ৰ পিতৃ। T হৈছে U ৰ ভাই। S ৰ সৈতে U ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      },
+      {
+        "en": "father",
+        "as": "পিতৃ"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "grandfather",
+        "as": "ককা"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "T is U's brother, so both are children of S. Therefore S is U's father.",
+      "as": "T হৈছে U ৰ ভাই, সেয়ে দুয়ো S ৰ সন্তান। সেয়ে S হৈছে U ৰ পিতৃ।"
+    }
+  },
+  {
+    "id": "blood-relations-008",
+    "q": {
+      "en": "In a family, G is the mother of H. H is the brother of I. How is G related to I?",
+      "as": "এখন পৰিয়ালত, G হৈছে H ৰ মাতৃ। H হৈছে I ৰ ভাই। G ৰ সৈতে I ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "mother",
+        "as": "মাতৃ"
+      },
+      {
+        "en": "aunt",
+        "as": "পেহী/মাহী"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "grandmother",
+        "as": "আইতা"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "H is I's brother, so both are children of G. Therefore G is I's mother.",
+      "as": "H হৈছে I ৰ ভাই, সেয়ে দুয়ো G ৰ সন্তান। সেয়ে G হৈছে I ৰ মাতৃ।"
+    }
+  },
+  {
+    "id": "blood-relations-009",
+    "q": {
+      "en": "In a family, V is the father of W. W is the sister of X. How is V related to X?",
+      "as": "এখন পৰিয়ালত, V হৈছে W ৰ পিতৃ। W হৈছে X ৰ ভগ্নী। V ৰ সৈতে X ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "father",
+        "as": "পিতৃ"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "grandfather",
+        "as": "ককা"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "W is X's sister, so both are children of V. Therefore V is X's father.",
+      "as": "W হৈছে X ৰ ভগ্নী, সেয়ে দুয়ো V ৰ সন্তান। সেয়ে V হৈছে X ৰ পিতৃ।"
+    }
+  },
+  {
+    "id": "blood-relations-010",
+    "q": {
+      "en": "In a family, B is the mother of C. C is the sister of D. How is B related to D?",
+      "as": "এখন পৰিয়ালত, B হৈছে C ৰ মাতৃ। C হৈছে D ৰ ভগ্নী। B ৰ সৈতে D ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "aunt",
+        "as": "পেহী/মাহী"
+      },
+      {
+        "en": "mother",
+        "as": "মাতৃ"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "grandmother",
+        "as": "আইতা"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "C is D's sister, so both are children of B. Therefore B is D's mother.",
+      "as": "C হৈছে D ৰ ভগ্নী, সেয়ে দুয়ো B ৰ সন্তান। সেয়ে B হৈছে D ৰ মাতৃ।"
+    }
+  },
+  {
+    "id": "blood-relations-011",
+    "q": {
+      "en": "In a family, A is the father of B. B is the father of C. How is A related to C?",
+      "as": "এখন পৰিয়ালত, A হৈছে B ৰ পিতৃ। B হৈছে C ৰ পিতৃ। A ৰ সৈতে C ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "father",
+        "as": "পিতৃ"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      },
+      {
+        "en": "grandfather",
+        "as": "ককা"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "A is B's father and B is C's father, so A is C's grandfather.",
+      "as": "A হৈছে B ৰ পিতৃ আৰু B হৈছে C ৰ পিতৃ, সেয়ে A হৈছে C ৰ ককা।"
+    }
+  },
+  {
+    "id": "blood-relations-012",
+    "q": {
+      "en": "In a family, P is the mother of Q. Q is the father of R. How is P related to R?",
+      "as": "এখন পৰিয়ালত, P হৈছে Q ৰ মাতৃ। Q হৈছে R ৰ পিতৃ। P ৰ সৈতে R ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "mother",
+        "as": "মাতৃ"
+      },
+      {
+        "en": "aunt",
+        "as": "পেহী/মাহী"
+      },
+      {
+        "en": "grandmother",
+        "as": "আইতা"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "P is Q's mother and Q is R's father, so P is R's grandmother.",
+      "as": "P হৈছে Q ৰ মাতৃ আৰু Q হৈছে R ৰ পিতৃ, সেয়ে P হৈছে R ৰ আইতা।"
+    }
+  },
+  {
+    "id": "blood-relations-013",
+    "q": {
+      "en": "In a family, X is the father of Y. Y is the mother of Z. How is X related to Z?",
+      "as": "এখন পৰিয়ালত, X হৈছে Y ৰ পিতৃ। Y হৈছে Z ৰ মাতৃ। X ৰ সৈতে Z ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "father",
+        "as": "পিতৃ"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      },
+      {
+        "en": "grandfather",
+        "as": "ককা"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "X is Y's father and Y is Z's mother, so X is Z's grandfather.",
+      "as": "X হৈছে Y ৰ পিতৃ আৰু Y হৈছে Z ৰ মাতৃ, সেয়ে X হৈছে Z ৰ ককা।"
+    }
+  },
+  {
+    "id": "blood-relations-014",
+    "q": {
+      "en": "In a family, M is the mother of N. N is the mother of O. How is M related to O?",
+      "as": "এখন পৰিয়ালত, M হৈছে N ৰ মাতৃ। N হৈছে O ৰ মাতৃ। M ৰ সৈতে O ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "mother",
+        "as": "মাতৃ"
+      },
+      {
+        "en": "aunt",
+        "as": "পেহী/মাহী"
+      },
+      {
+        "en": "grandmother",
+        "as": "আইতা"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "M is N's mother and N is O's mother, so M is O's grandmother.",
+      "as": "M হৈছে N ৰ মাতৃ আৰু N হৈছে O ৰ মাতৃ, সেয়ে M হৈছে O ৰ আইতা।"
+    }
+  },
+  {
+    "id": "blood-relations-015",
+    "q": {
+      "en": "In a family, D is the father of E. E is the father of F. How is D related to F?",
+      "as": "এখন পৰিয়ালত, D হৈছে E ৰ পিতৃ। E হৈছে F ৰ পিতৃ। D ৰ সৈতে F ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "father",
+        "as": "পিতৃ"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      },
+      {
+        "en": "grandfather",
+        "as": "ককা"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "D is E's father and E is F's father, so D is F's grandfather.",
+      "as": "D হৈছে E ৰ পিতৃ আৰু E হৈছে F ৰ পিতৃ, সেয়ে D হৈছে F ৰ ককা।"
+    }
+  },
+  {
+    "id": "blood-relations-016",
+    "q": {
+      "en": "In a family, J is the mother of K. K is the father of L. How is J related to L?",
+      "as": "এখন পৰিয়ালত, J হৈছে K ৰ মাতৃ। K হৈছে L ৰ পিতৃ। J ৰ সৈতে L ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "grandmother",
+        "as": "আইতা"
+      },
+      {
+        "en": "mother",
+        "as": "মাতৃ"
+      },
+      {
+        "en": "aunt",
+        "as": "পেহী/মাহী"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "J is K's mother and K is L's father, so J is L's grandmother.",
+      "as": "J হৈছে K ৰ মাতৃ আৰু K হৈছে L ৰ পিতৃ, সেয়ে J হৈছে L ৰ আইতা।"
+    }
+  },
+  {
+    "id": "blood-relations-017",
+    "q": {
+      "en": "In a family, S is the father of T. T is the mother of U. How is S related to U?",
+      "as": "এখন পৰিয়ালত, S হৈছে T ৰ পিতৃ। T হৈছে U ৰ মাতৃ। S ৰ সৈতে U ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "father",
+        "as": "পিতৃ"
+      },
+      {
+        "en": "grandfather",
+        "as": "ককা"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "S is T's father and T is U's mother, so S is U's grandfather.",
+      "as": "S হৈছে T ৰ পিতৃ আৰু T হৈছে U ৰ মাতৃ, সেয়ে S হৈছে U ৰ ককা।"
+    }
+  },
+  {
+    "id": "blood-relations-018",
+    "q": {
+      "en": "In a family, G is the mother of H. H is the mother of I. How is G related to I?",
+      "as": "এখন পৰিয়ালত, G হৈছে H ৰ মাতৃ। H হৈছে I ৰ মাতৃ। G ৰ সৈতে I ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "grandmother",
+        "as": "আইতা"
+      },
+      {
+        "en": "mother",
+        "as": "মাতৃ"
+      },
+      {
+        "en": "aunt",
+        "as": "পেহী/মাহী"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "G is H's mother and H is I's mother, so G is I's grandmother.",
+      "as": "G হৈছে H ৰ মাতৃ আৰু H হৈছে I ৰ মাতৃ, সেয়ে G হৈছে I ৰ আইতা।"
+    }
+  },
+  {
+    "id": "blood-relations-019",
+    "q": {
+      "en": "In a family, V is the father of W. W is the father of X. How is V related to X?",
+      "as": "এখন পৰিয়ালত, V হৈছে W ৰ পিতৃ। W হৈছে X ৰ পিতৃ। V ৰ সৈতে X ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "father",
+        "as": "পিতৃ"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "grandfather",
+        "as": "ককা"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "V is W's father and W is X's father, so V is X's grandfather.",
+      "as": "V হৈছে W ৰ পিতৃ আৰু W হৈছে X ৰ পিতৃ, সেয়ে V হৈছে X ৰ ককা।"
+    }
+  },
+  {
+    "id": "blood-relations-020",
+    "q": {
+      "en": "In a family, B is the mother of C. C is the father of D. How is B related to D?",
+      "as": "এখন পৰিয়ালত, B হৈছে C ৰ মাতৃ। C হৈছে D ৰ পিতৃ। B ৰ সৈতে D ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "mother",
+        "as": "মাতৃ"
+      },
+      {
+        "en": "aunt",
+        "as": "পেহী/মাহী"
+      },
+      {
+        "en": "grandmother",
+        "as": "আইতা"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "B is C's mother and C is D's father, so B is D's grandmother.",
+      "as": "B হৈছে C ৰ মাতৃ আৰু C হৈছে D ৰ পিতৃ, সেয়ে B হৈছে D ৰ আইতা।"
+    }
+  },
+  {
+    "id": "blood-relations-021",
+    "q": {
+      "en": "In a family, A is the son of B. B is the mother of C. C is the daughter of B. How is A related to C?",
+      "as": "এখন পৰিয়ালত, A হৈছে B ৰ পুত্ৰ। B হৈছে C ৰ মাতৃ। C হৈছে B ৰ কন্যা। A ৰ সৈতে C ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "father",
+        "as": "পিতৃ"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "A and C are both children of B, so A is C's brother.",
+      "as": "A আৰু C দুয়ো B ৰ সন্তান, সেয়ে A হৈছে C ৰ ভাই।"
+    }
+  },
+  {
+    "id": "blood-relations-022",
+    "q": {
+      "en": "In a family, P is the daughter of Q. Q is the father of R. R is the son of Q. How is P related to R?",
+      "as": "এখন পৰিয়ালত, P হৈছে Q ৰ কন্যা। Q হৈছে R ৰ পিতৃ। R হৈছে Q ৰ পুত্ৰ। P ৰ সৈতে R ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      },
+      {
+        "en": "aunt",
+        "as": "পেহী/মাহী"
+      },
+      {
+        "en": "mother",
+        "as": "মাতৃ"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "P and R are both children of Q, so P is R's sister.",
+      "as": "P আৰু R দুয়ো Q ৰ সন্তান, সেয়ে P হৈছে R ৰ ভগ্নী।"
+    }
+  },
+  {
+    "id": "blood-relations-023",
+    "q": {
+      "en": "In a family, X is the son of Y. Y is the father of Z. Z is the daughter of Y. How is X related to Z?",
+      "as": "এখন পৰিয়ালত, X হৈছে Y ৰ পুত্ৰ। Y হৈছে Z ৰ পিতৃ। Z হৈছে Y ৰ কন্যা। X ৰ সৈতে Z ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      },
+      {
+        "en": "father",
+        "as": "পিতৃ"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "X and Z are both children of Y, so X is Z's brother.",
+      "as": "X আৰু Z দুয়ো Y ৰ সন্তান, সেয়ে X হৈছে Z ৰ ভাই।"
+    }
+  },
+  {
+    "id": "blood-relations-024",
+    "q": {
+      "en": "In a family, M is the daughter of N. N is the mother of O. O is the son of N. How is M related to O?",
+      "as": "এখন পৰিয়ালত, M হৈছে N ৰ কন্যা। N হৈছে O ৰ মাতৃ। O হৈছে N ৰ পুত্ৰ। M ৰ সৈতে O ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      },
+      {
+        "en": "aunt",
+        "as": "পেহী/মাহী"
+      },
+      {
+        "en": "mother",
+        "as": "মাতৃ"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "M and O are both children of N, so M is O's sister.",
+      "as": "M আৰু O দুয়ো N ৰ সন্তান, সেয়ে M হৈছে O ৰ ভগ্নী।"
+    }
+  },
+  {
+    "id": "blood-relations-025",
+    "q": {
+      "en": "In a family, D is the son of E. E is the father of F. F is the daughter of E. How is D related to F?",
+      "as": "এখন পৰিয়ালত, D হৈছে E ৰ পুত্ৰ। E হৈছে F ৰ পিতৃ। F হৈছে E ৰ কন্যা। D ৰ সৈতে F ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      },
+      {
+        "en": "father",
+        "as": "পিতৃ"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "D and F are both children of E, so D is F's brother.",
+      "as": "D আৰু F দুয়ো E ৰ সন্তান, সেয়ে D হৈছে F ৰ ভাই।"
+    }
+  },
+  {
+    "id": "blood-relations-026",
+    "q": {
+      "en": "In a family, J is the daughter of K. K is the father of L. L is the son of K. How is J related to L?",
+      "as": "এখন পৰিয়ালত, J হৈছে K ৰ কন্যা। K হৈছে L ৰ পিতৃ। L হৈছে K ৰ পুত্ৰ। J ৰ সৈতে L ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      },
+      {
+        "en": "aunt",
+        "as": "পেহী/মাহী"
+      },
+      {
+        "en": "mother",
+        "as": "মাতৃ"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "J and L are both children of K, so J is L's sister.",
+      "as": "J আৰু L দুয়ো K ৰ সন্তান, সেয়ে J হৈছে L ৰ ভগ্নী।"
+    }
+  },
+  {
+    "id": "blood-relations-027",
+    "q": {
+      "en": "In a family, S is the son of T. T is the mother of U. U is the daughter of T. How is S related to U?",
+      "as": "এখন পৰিয়ালত, S হৈছে T ৰ পুত্ৰ। T হৈছে U ৰ মাতৃ। U হৈছে T ৰ কন্যা। S ৰ সৈতে U ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      },
+      {
+        "en": "father",
+        "as": "পিতৃ"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "S and U are both children of T, so S is U's brother.",
+      "as": "S আৰু U দুয়ো T ৰ সন্তান, সেয়ে S হৈছে U ৰ ভাই।"
+    }
+  },
+  {
+    "id": "blood-relations-028",
+    "q": {
+      "en": "In a family, G is the daughter of H. H is the father of I. I is the son of H. How is G related to I?",
+      "as": "এখন পৰিয়ালত, G হৈছে H ৰ কন্যা। H হৈছে I ৰ পিতৃ। I হৈছে H ৰ পুত্ৰ। G ৰ সৈতে I ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "aunt",
+        "as": "পেহী/মাহী"
+      },
+      {
+        "en": "mother",
+        "as": "মাতৃ"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "G and I are both children of H, so G is I's sister.",
+      "as": "G আৰু I দুয়ো H ৰ সন্তান, সেয়ে G হৈছে I ৰ ভগ্নী।"
+    }
+  },
+  {
+    "id": "blood-relations-029",
+    "q": {
+      "en": "In a family, V is the son of W. W is the father of X. X is the daughter of W. How is V related to X?",
+      "as": "এখন পৰিয়ালত, V হৈছে W ৰ পুত্ৰ। W হৈছে X ৰ পিতৃ। X হৈছে W ৰ কন্যা। V ৰ সৈতে X ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      },
+      {
+        "en": "father",
+        "as": "পিতৃ"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "V and X are both children of W, so V is X's brother.",
+      "as": "V আৰু X দুয়ো W ৰ সন্তান, সেয়ে V হৈছে X ৰ ভাই।"
+    }
+  },
+  {
+    "id": "blood-relations-030",
+    "q": {
+      "en": "In a family, B is the daughter of C. C is the mother of D. D is the son of C. How is B related to D?",
+      "as": "এখন পৰিয়ালত, B হৈছে C ৰ কন্যা। C হৈছে D ৰ মাতৃ। D হৈছে C ৰ পুত্ৰ। B ৰ সৈতে D ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      },
+      {
+        "en": "aunt",
+        "as": "পেহী/মাহী"
+      },
+      {
+        "en": "mother",
+        "as": "মাতৃ"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "B and D are both children of C, so B is D's sister.",
+      "as": "B আৰু D দুয়ো C ৰ সন্তান, সেয়ে B হৈছে D ৰ ভগ্নী।"
+    }
+  },
+  {
+    "id": "blood-relations-031",
+    "q": {
+      "en": "In a family, A is the brother of B. B is the father of C. How is A related to C?",
+      "as": "এখন পৰিয়ালত, A হৈছে B ৰ ভাই। B হৈছে C ৰ পিতৃ। A ৰ সৈতে C ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      },
+      {
+        "en": "father",
+        "as": "পিতৃ"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "A is B's brother and B is C's father, so A is C's uncle.",
+      "as": "A হৈছে B ৰ ভাই আৰু B হৈছে C ৰ পিতৃ, সেয়ে A হৈছে C ৰ খুৰা/মামা।"
+    }
+  },
+  {
+    "id": "blood-relations-032",
+    "q": {
+      "en": "In a family, P is the sister of Q. Q is the mother of R. How is P related to R?",
+      "as": "এখন পৰিয়ালত, P হৈছে Q ৰ ভগ্নী। Q হৈছে R ৰ মাতৃ। P ৰ সৈতে R ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "mother",
+        "as": "মাতৃ"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      },
+      {
+        "en": "aunt",
+        "as": "পেহী/মাহী"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "P is Q's sister and Q is R's mother, so P is R's aunt.",
+      "as": "P হৈছে Q ৰ ভগ্নী আৰু Q হৈছে R ৰ মাতৃ, সেয়ে P হৈছে R ৰ পেহী/মাহী।"
+    }
+  },
+  {
+    "id": "blood-relations-033",
+    "q": {
+      "en": "In a family, X is the brother of Y. Y is the mother of Z. How is X related to Z?",
+      "as": "এখন পৰিয়ালত, X হৈছে Y ৰ ভাই। Y হৈছে Z ৰ মাতৃ। X ৰ সৈতে Z ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "father",
+        "as": "পিতৃ"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "X is Y's brother and Y is Z's mother, so X is Z's uncle.",
+      "as": "X হৈছে Y ৰ ভাই আৰু Y হৈছে Z ৰ মাতৃ, সেয়ে X হৈছে Z ৰ খুৰা/মামা।"
+    }
+  },
+  {
+    "id": "blood-relations-034",
+    "q": {
+      "en": "In a family, M is the sister of N. N is the father of O. How is M related to O?",
+      "as": "এখন পৰিয়ালত, M হৈছে N ৰ ভগ্নী। N হৈছে O ৰ পিতৃ। M ৰ সৈতে O ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "mother",
+        "as": "মাতৃ"
+      },
+      {
+        "en": "aunt",
+        "as": "পেহী/মাহী"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "M is N's sister and N is O's father, so M is O's aunt.",
+      "as": "M হৈছে N ৰ ভগ্নী আৰু N হৈছে O ৰ পিতৃ, সেয়ে M হৈছে O ৰ পেহী/মাহী।"
+    }
+  },
+  {
+    "id": "blood-relations-035",
+    "q": {
+      "en": "In a family, D is the brother of E. E is the mother of F. How is D related to F?",
+      "as": "এখন পৰিয়ালত, D হৈছে E ৰ ভাই। E হৈছে F ৰ মাতৃ। D ৰ সৈতে F ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "father",
+        "as": "পিতৃ"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "D is E's brother and E is F's mother, so D is F's uncle.",
+      "as": "D হৈছে E ৰ ভাই আৰু E হৈছে F ৰ মাতৃ, সেয়ে D হৈছে F ৰ খুৰা/মামা।"
+    }
+  },
+  {
+    "id": "blood-relations-036",
+    "q": {
+      "en": "In a family, J is the sister of K. K is the mother of L. How is J related to L?",
+      "as": "এখন পৰিয়ালত, J হৈছে K ৰ ভগ্নী। K হৈছে L ৰ মাতৃ। J ৰ সৈতে L ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "mother",
+        "as": "মাতৃ"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "aunt",
+        "as": "পেহী/মাহী"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "J is K's sister and K is L's mother, so J is L's aunt.",
+      "as": "J হৈছে K ৰ ভগ্নী আৰু K হৈছে L ৰ মাতৃ, সেয়ে J হৈছে L ৰ পেহী/মাহী।"
+    }
+  },
+  {
+    "id": "blood-relations-037",
+    "q": {
+      "en": "In a family, S is the brother of T. T is the father of U. How is S related to U?",
+      "as": "এখন পৰিয়ালত, S হৈছে T ৰ ভাই। T হৈছে U ৰ পিতৃ। S ৰ সৈতে U ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      },
+      {
+        "en": "father",
+        "as": "পিতৃ"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "S is T's brother and T is U's father, so S is U's uncle.",
+      "as": "S হৈছে T ৰ ভাই আৰু T হৈছে U ৰ পিতৃ, সেয়ে S হৈছে U ৰ খুৰা/মামা।"
+    }
+  },
+  {
+    "id": "blood-relations-038",
+    "q": {
+      "en": "In a family, G is the sister of H. H is the mother of I. How is G related to I?",
+      "as": "এখন পৰিয়ালত, G হৈছে H ৰ ভগ্নী। H হৈছে I ৰ মাতৃ। G ৰ সৈতে I ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "mother",
+        "as": "মাতৃ"
+      },
+      {
+        "en": "aunt",
+        "as": "পেহী/মাহী"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "G is H's sister and H is I's mother, so G is I's aunt.",
+      "as": "G হৈছে H ৰ ভগ্নী আৰু H হৈছে I ৰ মাতৃ, সেয়ে G হৈছে I ৰ পেহী/মাহী।"
+    }
+  },
+  {
+    "id": "blood-relations-039",
+    "q": {
+      "en": "In a family, V is the brother of W. W is the mother of X. How is V related to X?",
+      "as": "এখন পৰিয়ালত, V হৈছে W ৰ ভাই। W হৈছে X ৰ মাতৃ। V ৰ সৈতে X ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "father",
+        "as": "পিতৃ"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "V is W's brother and W is X's mother, so V is X's uncle.",
+      "as": "V হৈছে W ৰ ভাই আৰু W হৈছে X ৰ মাতৃ, সেয়ে V হৈছে X ৰ খুৰা/মামা।"
+    }
+  },
+  {
+    "id": "blood-relations-040",
+    "q": {
+      "en": "In a family, B is the sister of C. C is the father of D. How is B related to D?",
+      "as": "এখন পৰিয়ালত, B হৈছে C ৰ ভগ্নী। C হৈছে D ৰ পিতৃ। B ৰ সৈতে D ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "mother",
+        "as": "মাতৃ"
+      },
+      {
+        "en": "aunt",
+        "as": "পেহী/মাহী"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "B is C's sister and C is D's father, so B is D's aunt.",
+      "as": "B হৈছে C ৰ ভগ্নী আৰু C হৈছে D ৰ পিতৃ, সেয়ে B হৈছে D ৰ পেহী/মাহী।"
+    }
+  },
+  {
+    "id": "blood-relations-041",
+    "q": {
+      "en": "In a family, A is the brother of B. B is the father of C. C is the son of B. How is C related to A?",
+      "as": "এখন পৰিয়ালত, A হৈছে B ৰ ভাই। B হৈছে C ৰ পিতৃ। C হৈছে B ৰ পুত্ৰ। C ৰ সৈতে A ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "nephew",
+        "as": "ভতিজা/ভাগিনা"
+      },
+      {
+        "en": "son",
+        "as": "পুত্ৰ"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "A is B's brother and B is C's father, so C is A's nephew.",
+      "as": "A হৈছে B ৰ ভাই আৰু B হৈছে C ৰ পিতৃ, সেয়ে C হৈছে A ৰ ভতিজা/ভাগিনা।"
+    }
+  },
+  {
+    "id": "blood-relations-042",
+    "q": {
+      "en": "In a family, P is the sister of Q. Q is the mother of R. R is the daughter of Q. How is R related to P?",
+      "as": "এখন পৰিয়ালত, P হৈছে Q ৰ ভগ্নী। Q হৈছে R ৰ মাতৃ। R হৈছে Q ৰ কন্যা। R ৰ সৈতে P ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "daughter",
+        "as": "কন্যা"
+      },
+      {
+        "en": "niece",
+        "as": "ভতিজী/ভাগিনী"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "P is Q's sister and Q is R's mother, so R is P's niece.",
+      "as": "P হৈছে Q ৰ ভগ্নী আৰু Q হৈছে R ৰ মাতৃ, সেয়ে R হৈছে P ৰ ভতিজী/ভাগিনী।"
+    }
+  },
+  {
+    "id": "blood-relations-043",
+    "q": {
+      "en": "In a family, X is the brother of Y. Y is the mother of Z. Z is the son of Y. How is Z related to X?",
+      "as": "এখন পৰিয়ালত, X হৈছে Y ৰ ভাই। Y হৈছে Z ৰ মাতৃ। Z হৈছে Y ৰ পুত্ৰ। Z ৰ সৈতে X ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "son",
+        "as": "পুত্ৰ"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      },
+      {
+        "en": "nephew",
+        "as": "ভতিজা/ভাগিনা"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "X is Y's brother and Y is Z's mother, so Z is X's nephew.",
+      "as": "X হৈছে Y ৰ ভাই আৰু Y হৈছে Z ৰ মাতৃ, সেয়ে Z হৈছে X ৰ ভতিজা/ভাগিনা।"
+    }
+  },
+  {
+    "id": "blood-relations-044",
+    "q": {
+      "en": "In a family, M is the sister of N. N is the father of O. O is the daughter of N. How is O related to M?",
+      "as": "এখন পৰিয়ালত, M হৈছে N ৰ ভগ্নী। N হৈছে O ৰ পিতৃ। O হৈছে N ৰ কন্যা। O ৰ সৈতে M ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "niece",
+        "as": "ভতিজী/ভাগিনী"
+      },
+      {
+        "en": "daughter",
+        "as": "কন্যা"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "M is N's sister and N is O's father, so O is M's niece.",
+      "as": "M হৈছে N ৰ ভগ্নী আৰু N হৈছে O ৰ পিতৃ, সেয়ে O হৈছে M ৰ ভতিজী/ভাগিনী।"
+    }
+  },
+  {
+    "id": "blood-relations-045",
+    "q": {
+      "en": "In a family, D is the brother of E. E is the mother of F. F is the son of E. How is F related to D?",
+      "as": "এখন পৰিয়ালত, D হৈছে E ৰ ভাই। E হৈছে F ৰ মাতৃ। F হৈছে E ৰ পুত্ৰ। F ৰ সৈতে D ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "nephew",
+        "as": "ভতিজা/ভাগিনা"
+      },
+      {
+        "en": "son",
+        "as": "পুত্ৰ"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "D is E's brother and E is F's mother, so F is D's nephew.",
+      "as": "D হৈছে E ৰ ভাই আৰু E হৈছে F ৰ মাতৃ, সেয়ে F হৈছে D ৰ ভতিজা/ভাগিনা।"
+    }
+  },
+  {
+    "id": "blood-relations-046",
+    "q": {
+      "en": "In a family, J is the sister of K. K is the mother of L. L is the daughter of K. How is L related to J?",
+      "as": "এখন পৰিয়ালত, J হৈছে K ৰ ভগ্নী। K হৈছে L ৰ মাতৃ। L হৈছে K ৰ কন্যা। L ৰ সৈতে J ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "niece",
+        "as": "ভতিজী/ভাগিনী"
+      },
+      {
+        "en": "daughter",
+        "as": "কন্যা"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "J is K's sister and K is L's mother, so L is J's niece.",
+      "as": "J হৈছে K ৰ ভগ্নী আৰু K হৈছে L ৰ মাতৃ, সেয়ে L হৈছে J ৰ ভতিজী/ভাগিনী।"
+    }
+  },
+  {
+    "id": "blood-relations-047",
+    "q": {
+      "en": "In a family, S is the brother of T. T is the father of U. U is the son of T. How is U related to S?",
+      "as": "এখন পৰিয়ালত, S হৈছে T ৰ ভাই। T হৈছে U ৰ পিতৃ। U হৈছে T ৰ পুত্ৰ। U ৰ সৈতে S ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "son",
+        "as": "পুত্ৰ"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "nephew",
+        "as": "ভতিজা/ভাগিনা"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "S is T's brother and T is U's father, so U is S's nephew.",
+      "as": "S হৈছে T ৰ ভাই আৰু T হৈছে U ৰ পিতৃ, সেয়ে U হৈছে S ৰ ভতিজা/ভাগিনা।"
+    }
+  },
+  {
+    "id": "blood-relations-048",
+    "q": {
+      "en": "In a family, G is the sister of H. H is the mother of I. I is the daughter of H. How is I related to G?",
+      "as": "এখন পৰিয়ালত, G হৈছে H ৰ ভগ্নী। H হৈছে I ৰ মাতৃ। I হৈছে H ৰ কন্যা। I ৰ সৈতে G ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "daughter",
+        "as": "কন্যা"
+      },
+      {
+        "en": "niece",
+        "as": "ভতিজী/ভাগিনী"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "G is H's sister and H is I's mother, so I is G's niece.",
+      "as": "G হৈছে H ৰ ভগ্নী আৰু H হৈছে I ৰ মাতৃ, সেয়ে I হৈছে G ৰ ভতিজী/ভাগিনী।"
+    }
+  },
+  {
+    "id": "blood-relations-049",
+    "q": {
+      "en": "In a family, V is the brother of W. W is the mother of X. X is the son of W. How is X related to V?",
+      "as": "এখন পৰিয়ালত, V হৈছে W ৰ ভাই। W হৈছে X ৰ মাতৃ। X হৈছে W ৰ পুত্ৰ। X ৰ সৈতে V ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "son",
+        "as": "পুত্ৰ"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "nephew",
+        "as": "ভতিজা/ভাগিনা"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "V is W's brother and W is X's mother, so X is V's nephew.",
+      "as": "V হৈছে W ৰ ভাই আৰু W হৈছে X ৰ মাতৃ, সেয়ে X হৈছে V ৰ ভতিজা/ভাগিনা।"
+    }
+  },
+  {
+    "id": "blood-relations-050",
+    "q": {
+      "en": "In a family, B is the sister of C. C is the father of D. D is the daughter of C. How is D related to B?",
+      "as": "এখন পৰিয়ালত, B হৈছে C ৰ ভগ্নী। C হৈছে D ৰ পিতৃ। D হৈছে C ৰ কন্যা। D ৰ সৈতে B ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "daughter",
+        "as": "কন্যা"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "niece",
+        "as": "ভতিজী/ভাগিনী"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "B is C's sister and C is D's father, so D is B's niece.",
+      "as": "B হৈছে C ৰ ভগ্নী আৰু C হৈছে D ৰ পিতৃ, সেয়ে D হৈছে B ৰ ভতিজী/ভাগিনী।"
+    }
+  },
+  {
+    "id": "blood-relations-051",
+    "q": {
+      "en": "In a family, A is the son of B. B is the brother of C. C is the father of D. How is A related to D?",
+      "as": "এখন পৰিয়ালত, A হৈছে B ৰ পুত্ৰ। B হৈছে C ৰ ভাই। C হৈছে D ৰ পিতৃ। A ৰ সৈতে D ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "A is B's child; B and C are siblings; D is C's child. Therefore A and D are cousins.",
+      "as": "A হৈছে B ৰ সন্তান; B আৰু C ভাই-ভগ্নী; D হৈছে C ৰ সন্তান। সেয়ে A আৰু D সম্পৰ্কীয় ভাই-ভগ্নী।"
+    }
+  },
+  {
+    "id": "blood-relations-052",
+    "q": {
+      "en": "In a family, P is the daughter of Q. Q is the sister of R. R is the father of S. How is P related to S?",
+      "as": "এখন পৰিয়ালত, P হৈছে Q ৰ কন্যা। Q হৈছে R ৰ ভগ্নী। R হৈছে S ৰ পিতৃ। P ৰ সৈতে S ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "P is Q's child; Q and R are siblings; S is R's child. Therefore P and S are cousins.",
+      "as": "P হৈছে Q ৰ সন্তান; Q আৰু R ভাই-ভগ্নী; S হৈছে R ৰ সন্তান। সেয়ে P আৰু S সম্পৰ্কীয় ভাই-ভগ্নী।"
+    }
+  },
+  {
+    "id": "blood-relations-053",
+    "q": {
+      "en": "In a family, X is the son of Y. Y is the sister of Z. Z is the mother of W. How is X related to W?",
+      "as": "এখন পৰিয়ালত, X হৈছে Y ৰ পুত্ৰ। Y হৈছে Z ৰ ভগ্নী। Z হৈছে W ৰ মাতৃ। X ৰ সৈতে W ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "X is Y's child; Y and Z are siblings; W is Z's child. Therefore X and W are cousins.",
+      "as": "X হৈছে Y ৰ সন্তান; Y আৰু Z ভাই-ভগ্নী; W হৈছে Z ৰ সন্তান। সেয়ে X আৰু W সম্পৰ্কীয় ভাই-ভগ্নী।"
+    }
+  },
+  {
+    "id": "blood-relations-054",
+    "q": {
+      "en": "In a family, M is the daughter of N. N is the brother of O. O is the mother of K. How is M related to K?",
+      "as": "এখন পৰিয়ালত, M হৈছে N ৰ কন্যা। N হৈছে O ৰ ভাই। O হৈছে K ৰ মাতৃ। M ৰ সৈতে K ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "M is N's child; N and O are siblings; K is O's child. Therefore M and K are cousins.",
+      "as": "M হৈছে N ৰ সন্তান; N আৰু O ভাই-ভগ্নী; K হৈছে O ৰ সন্তান। সেয়ে M আৰু K সম্পৰ্কীয় ভাই-ভগ্নী।"
+    }
+  },
+  {
+    "id": "blood-relations-055",
+    "q": {
+      "en": "In a family, D is the son of E. E is the sister of F. F is the father of G. How is D related to G?",
+      "as": "এখন পৰিয়ালত, D হৈছে E ৰ পুত্ৰ। E হৈছে F ৰ ভগ্নী। F হৈছে G ৰ পিতৃ। D ৰ সৈতে G ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "D is E's child; E and F are siblings; G is F's child. Therefore D and G are cousins.",
+      "as": "D হৈছে E ৰ সন্তান; E আৰু F ভাই-ভগ্নী; G হৈছে F ৰ সন্তান। সেয়ে D আৰু G সম্পৰ্কীয় ভাই-ভগ্নী।"
+    }
+  },
+  {
+    "id": "blood-relations-056",
+    "q": {
+      "en": "In a family, J is the daughter of K. K is the sister of L. L is the father of H. How is J related to H?",
+      "as": "এখন পৰিয়ালত, J হৈছে K ৰ কন্যা। K হৈছে L ৰ ভগ্নী। L হৈছে H ৰ পিতৃ। J ৰ সৈতে H ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "J is K's child; K and L are siblings; H is L's child. Therefore J and H are cousins.",
+      "as": "J হৈছে K ৰ সন্তান; K আৰু L ভাই-ভগ্নী; H হৈছে L ৰ সন্তান। সেয়ে J আৰু H সম্পৰ্কীয় ভাই-ভগ্নী।"
+    }
+  },
+  {
+    "id": "blood-relations-057",
+    "q": {
+      "en": "In a family, S is the son of T. T is the brother of U. U is the mother of V. How is S related to V?",
+      "as": "এখন পৰিয়ালত, S হৈছে T ৰ পুত্ৰ। T হৈছে U ৰ ভাই। U হৈছে V ৰ মাতৃ। S ৰ সৈতে V ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "S is T's child; T and U are siblings; V is U's child. Therefore S and V are cousins.",
+      "as": "S হৈছে T ৰ সন্তান; T আৰু U ভাই-ভগ্নী; V হৈছে U ৰ সন্তান। সেয়ে S আৰু V সম্পৰ্কীয় ভাই-ভগ্নী।"
+    }
+  },
+  {
+    "id": "blood-relations-058",
+    "q": {
+      "en": "In a family, G is the daughter of H. H is the sister of I. I is the mother of J. How is G related to J?",
+      "as": "এখন পৰিয়ালত, G হৈছে H ৰ কন্যা। H হৈছে I ৰ ভগ্নী। I হৈছে J ৰ মাতৃ। G ৰ সৈতে J ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "G is H's child; H and I are siblings; J is I's child. Therefore G and J are cousins.",
+      "as": "G হৈছে H ৰ সন্তান; H আৰু I ভাই-ভগ্নী; J হৈছে I ৰ সন্তান। সেয়ে G আৰু J সম্পৰ্কীয় ভাই-ভগ্নী।"
+    }
+  },
+  {
+    "id": "blood-relations-059",
+    "q": {
+      "en": "In a family, V is the son of W. W is the sister of X. X is the father of Y. How is V related to Y?",
+      "as": "এখন পৰিয়ালত, V হৈছে W ৰ পুত্ৰ। W হৈছে X ৰ ভগ্নী। X হৈছে Y ৰ পিতৃ। V ৰ সৈতে Y ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "V is W's child; W and X are siblings; Y is X's child. Therefore V and Y are cousins.",
+      "as": "V হৈছে W ৰ সন্তান; W আৰু X ভাই-ভগ্নী; Y হৈছে X ৰ সন্তান। সেয়ে V আৰু Y সম্পৰ্কীয় ভাই-ভগ্নী।"
+    }
+  },
+  {
+    "id": "blood-relations-060",
+    "q": {
+      "en": "In a family, B is the daughter of C. C is the brother of D. D is the father of E. How is B related to E?",
+      "as": "এখন পৰিয়ালত, B হৈছে C ৰ কন্যা। C হৈছে D ৰ ভাই। D হৈছে E ৰ পিতৃ। B ৰ সৈতে E ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "B is C's child; C and D are siblings; E is D's child. Therefore B and E are cousins.",
+      "as": "B হৈছে C ৰ সন্তান; C আৰু D ভাই-ভগ্নী; E হৈছে D ৰ সন্তান। সেয়ে B আৰু E সম্পৰ্কীয় ভাই-ভগ্নী।"
+    }
+  },
+  {
+    "id": "blood-relations-061",
+    "q": {
+      "en": "In a family, A is the son of B. B is the daughter of C. How is A related to C?",
+      "as": "এখন পৰিয়ালত, A হৈছে B ৰ পুত্ৰ। B হৈছে C ৰ কন্যা। A ৰ সৈতে C ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "son",
+        "as": "পুত্ৰ"
+      },
+      {
+        "en": "nephew",
+        "as": "ভতিজা/ভাগিনা"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "grandson",
+        "as": "নাতি"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "A is B's son and B is C's daughter, so A is C's grandson.",
+      "as": "A হৈছে B ৰ পুত্ৰ আৰু B হৈছে C ৰ কন্যা, সেয়ে A হৈছে C ৰ নাতি।"
+    }
+  },
+  {
+    "id": "blood-relations-062",
+    "q": {
+      "en": "In a family, P is the daughter of Q. Q is the son of R. How is P related to R?",
+      "as": "এখন পৰিয়ালত, P হৈছে Q ৰ কন্যা। Q হৈছে R ৰ পুত্ৰ। P ৰ সৈতে R ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "daughter",
+        "as": "কন্যা"
+      },
+      {
+        "en": "niece",
+        "as": "ভতিজী/ভাগিনী"
+      },
+      {
+        "en": "granddaughter",
+        "as": "নাতিনী"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "P is Q's daughter and Q is R's son, so P is R's granddaughter.",
+      "as": "P হৈছে Q ৰ কন্যা আৰু Q হৈছে R ৰ পুত্ৰ, সেয়ে P হৈছে R ৰ নাতিনী।"
+    }
+  },
+  {
+    "id": "blood-relations-063",
+    "q": {
+      "en": "In a family, X is the son of Y. Y is the son of Z. How is X related to Z?",
+      "as": "এখন পৰিয়ালত, X হৈছে Y ৰ পুত্ৰ। Y হৈছে Z ৰ পুত্ৰ। X ৰ সৈতে Z ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "son",
+        "as": "পুত্ৰ"
+      },
+      {
+        "en": "nephew",
+        "as": "ভতিজা/ভাগিনা"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "grandson",
+        "as": "নাতি"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "X is Y's son and Y is Z's son, so X is Z's grandson.",
+      "as": "X হৈছে Y ৰ পুত্ৰ আৰু Y হৈছে Z ৰ পুত্ৰ, সেয়ে X হৈছে Z ৰ নাতি।"
+    }
+  },
+  {
+    "id": "blood-relations-064",
+    "q": {
+      "en": "In a family, M is the daughter of N. N is the daughter of O. How is M related to O?",
+      "as": "এখন পৰিয়ালত, M হৈছে N ৰ কন্যা। N হৈছে O ৰ কন্যা। M ৰ সৈতে O ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "daughter",
+        "as": "কন্যা"
+      },
+      {
+        "en": "niece",
+        "as": "ভতিজী/ভাগিনী"
+      },
+      {
+        "en": "granddaughter",
+        "as": "নাতিনী"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "M is N's daughter and N is O's daughter, so M is O's granddaughter.",
+      "as": "M হৈছে N ৰ কন্যা আৰু N হৈছে O ৰ কন্যা, সেয়ে M হৈছে O ৰ নাতিনী।"
+    }
+  },
+  {
+    "id": "blood-relations-065",
+    "q": {
+      "en": "In a family, D is the son of E. E is the son of F. How is D related to F?",
+      "as": "এখন পৰিয়ালত, D হৈছে E ৰ পুত্ৰ। E হৈছে F ৰ পুত্ৰ। D ৰ সৈতে F ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "son",
+        "as": "পুত্ৰ"
+      },
+      {
+        "en": "nephew",
+        "as": "ভতিজা/ভাগিনা"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "grandson",
+        "as": "নাতি"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "D is E's son and E is F's son, so D is F's grandson.",
+      "as": "D হৈছে E ৰ পুত্ৰ আৰু E হৈছে F ৰ পুত্ৰ, সেয়ে D হৈছে F ৰ নাতি।"
+    }
+  },
+  {
+    "id": "blood-relations-066",
+    "q": {
+      "en": "In a family, J is the daughter of K. K is the son of L. How is J related to L?",
+      "as": "এখন পৰিয়ালত, J হৈছে K ৰ কন্যা। K হৈছে L ৰ পুত্ৰ। J ৰ সৈতে L ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "daughter",
+        "as": "কন্যা"
+      },
+      {
+        "en": "granddaughter",
+        "as": "নাতিনী"
+      },
+      {
+        "en": "niece",
+        "as": "ভতিজী/ভাগিনী"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "J is K's daughter and K is L's son, so J is L's granddaughter.",
+      "as": "J হৈছে K ৰ কন্যা আৰু K হৈছে L ৰ পুত্ৰ, সেয়ে J হৈছে L ৰ নাতিনী।"
+    }
+  },
+  {
+    "id": "blood-relations-067",
+    "q": {
+      "en": "In a family, S is the son of T. T is the daughter of U. How is S related to U?",
+      "as": "এখন পৰিয়ালত, S হৈছে T ৰ পুত্ৰ। T হৈছে U ৰ কন্যা। S ৰ সৈতে U ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "grandson",
+        "as": "নাতি"
+      },
+      {
+        "en": "son",
+        "as": "পুত্ৰ"
+      },
+      {
+        "en": "nephew",
+        "as": "ভতিজা/ভাগিনা"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "S is T's son and T is U's daughter, so S is U's grandson.",
+      "as": "S হৈছে T ৰ পুত্ৰ আৰু T হৈছে U ৰ কন্যা, সেয়ে S হৈছে U ৰ নাতি।"
+    }
+  },
+  {
+    "id": "blood-relations-068",
+    "q": {
+      "en": "In a family, G is the daughter of H. H is the son of I. How is G related to I?",
+      "as": "এখন পৰিয়ালত, G হৈছে H ৰ কন্যা। H হৈছে I ৰ পুত্ৰ। G ৰ সৈতে I ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "daughter",
+        "as": "কন্যা"
+      },
+      {
+        "en": "granddaughter",
+        "as": "নাতিনী"
+      },
+      {
+        "en": "niece",
+        "as": "ভতিজী/ভাগিনী"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "G is H's daughter and H is I's son, so G is I's granddaughter.",
+      "as": "G হৈছে H ৰ কন্যা আৰু H হৈছে I ৰ পুত্ৰ, সেয়ে G হৈছে I ৰ নাতিনী।"
+    }
+  },
+  {
+    "id": "blood-relations-069",
+    "q": {
+      "en": "In a family, V is the son of W. W is the son of X. How is V related to X?",
+      "as": "এখন পৰিয়ালত, V হৈছে W ৰ পুত্ৰ। W হৈছে X ৰ পুত্ৰ। V ৰ সৈতে X ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "son",
+        "as": "পুত্ৰ"
+      },
+      {
+        "en": "nephew",
+        "as": "ভতিজা/ভাগিনা"
+      },
+      {
+        "en": "grandson",
+        "as": "নাতি"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "V is W's son and W is X's son, so V is X's grandson.",
+      "as": "V হৈছে W ৰ পুত্ৰ আৰু W হৈছে X ৰ পুত্ৰ, সেয়ে V হৈছে X ৰ নাতি।"
+    }
+  },
+  {
+    "id": "blood-relations-070",
+    "q": {
+      "en": "In a family, B is the daughter of C. C is the daughter of D. How is B related to D?",
+      "as": "এখন পৰিয়ালত, B হৈছে C ৰ কন্যা। C হৈছে D ৰ কন্যা। B ৰ সৈতে D ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "daughter",
+        "as": "কন্যা"
+      },
+      {
+        "en": "niece",
+        "as": "ভতিজী/ভাগিনী"
+      },
+      {
+        "en": "granddaughter",
+        "as": "নাতিনী"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "B is C's daughter and C is D's daughter, so B is D's granddaughter.",
+      "as": "B হৈছে C ৰ কন্যা আৰু C হৈছে D ৰ কন্যা, সেয়ে B হৈছে D ৰ নাতিনী।"
+    }
+  },
+  {
+    "id": "blood-relations-071",
+    "q": {
+      "en": "In a family, A is the husband of B. B is the daughter of C. How is A related to C?",
+      "as": "এখন পৰিয়ালত, A হৈছে B ৰ স্বামী। B হৈছে C ৰ কন্যা। A ৰ সৈতে C ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "father-in-law",
+        "as": "শহুৰ"
+      },
+      {
+        "en": "nephew",
+        "as": "ভতিজা/ভাগিনা"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "son-in-law",
+        "as": "জোঁৱাই"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "A is B's husband and B is C's daughter, so A is C's son-in-law.",
+      "as": "A হৈছে B ৰ স্বামী আৰু B হৈছে C ৰ কন্যা, সেয়ে A হৈছে C ৰ জোঁৱাই।"
+    }
+  },
+  {
+    "id": "blood-relations-072",
+    "q": {
+      "en": "In a family, P is the husband of Q. Q is the daughter of R. How is P related to R?",
+      "as": "এখন পৰিয়ালত, P হৈছে Q ৰ স্বামী। Q হৈছে R ৰ কন্যা। P ৰ সৈতে R ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "father-in-law",
+        "as": "শহুৰ"
+      },
+      {
+        "en": "son-in-law",
+        "as": "জোঁৱাই"
+      },
+      {
+        "en": "nephew",
+        "as": "ভতিজা/ভাগিনা"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "P is Q's husband and Q is R's daughter, so P is R's son-in-law.",
+      "as": "P হৈছে Q ৰ স্বামী আৰু Q হৈছে R ৰ কন্যা, সেয়ে P হৈছে R ৰ জোঁৱাই।"
+    }
+  },
+  {
+    "id": "blood-relations-073",
+    "q": {
+      "en": "In a family, X is the husband of Y. Y is the daughter of Z. How is X related to Z?",
+      "as": "এখন পৰিয়ালত, X হৈছে Y ৰ স্বামী। Y হৈছে Z ৰ কন্যা। X ৰ সৈতে Z ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "son-in-law",
+        "as": "জোঁৱাই"
+      },
+      {
+        "en": "father-in-law",
+        "as": "শহুৰ"
+      },
+      {
+        "en": "nephew",
+        "as": "ভতিজা/ভাগিনা"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "X is Y's husband and Y is Z's daughter, so X is Z's son-in-law.",
+      "as": "X হৈছে Y ৰ স্বামী আৰু Y হৈছে Z ৰ কন্যা, সেয়ে X হৈছে Z ৰ জোঁৱাই।"
+    }
+  },
+  {
+    "id": "blood-relations-074",
+    "q": {
+      "en": "In a family, M is the wife of N. N is the son of O. How is M related to O?",
+      "as": "এখন পৰিয়ালত, M হৈছে N ৰ পত্নী। N হৈছে O ৰ পুত্ৰ। M ৰ সৈতে O ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "mother-in-law",
+        "as": "শাহু"
+      },
+      {
+        "en": "niece",
+        "as": "ভতিজী/ভাগিনী"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "daughter-in-law",
+        "as": "বোৱাৰী"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "M is N's wife and N is O's son, so M is O's daughter-in-law.",
+      "as": "M হৈছে N ৰ পত্নী আৰু N হৈছে O ৰ পুত্ৰ, সেয়ে M হৈছে O ৰ বোৱাৰী।"
+    }
+  },
+  {
+    "id": "blood-relations-075",
+    "q": {
+      "en": "In a family, D is the wife of E. E is the son of F. How is D related to F?",
+      "as": "এখন পৰিয়ালত, D হৈছে E ৰ পত্নী। E হৈছে F ৰ পুত্ৰ। D ৰ সৈতে F ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "mother-in-law",
+        "as": "শাহু"
+      },
+      {
+        "en": "niece",
+        "as": "ভতিজী/ভাগিনী"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "daughter-in-law",
+        "as": "বোৱাৰী"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "D is E's wife and E is F's son, so D is F's daughter-in-law.",
+      "as": "D হৈছে E ৰ পত্নী আৰু E হৈছে F ৰ পুত্ৰ, সেয়ে D হৈছে F ৰ বোৱাৰী।"
+    }
+  },
+  {
+    "id": "blood-relations-076",
+    "q": {
+      "en": "In a family, J is the wife of K. K is the son of L. How is J related to L?",
+      "as": "এখন পৰিয়ালত, J হৈছে K ৰ পত্নী। K হৈছে L ৰ পুত্ৰ। J ৰ সৈতে L ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "daughter-in-law",
+        "as": "বোৱাৰী"
+      },
+      {
+        "en": "mother-in-law",
+        "as": "শাহু"
+      },
+      {
+        "en": "niece",
+        "as": "ভতিজী/ভাগিনী"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "J is K's wife and K is L's son, so J is L's daughter-in-law.",
+      "as": "J হৈছে K ৰ পত্নী আৰু K হৈছে L ৰ পুত্ৰ, সেয়ে J হৈছে L ৰ বোৱাৰী।"
+    }
+  },
+  {
+    "id": "blood-relations-077",
+    "q": {
+      "en": "In a family, S is the father of T. T is the husband of U. How is S related to U?",
+      "as": "এখন পৰিয়ালত, S হৈছে T ৰ পিতৃ। T হৈছে U ৰ স্বামী। S ৰ সৈতে U ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "father-in-law",
+        "as": "শহুৰ"
+      },
+      {
+        "en": "father",
+        "as": "পিতৃ"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "S is T's father and T is U's husband, so S is U's father-in-law.",
+      "as": "S হৈছে T ৰ পিতৃ আৰু T হৈছে U ৰ স্বামী, সেয়ে S হৈছে U ৰ শহুৰ।"
+    }
+  },
+  {
+    "id": "blood-relations-078",
+    "q": {
+      "en": "In a family, G is the father of H. H is the husband of I. How is G related to I?",
+      "as": "এখন পৰিয়ালত, G হৈছে H ৰ পিতৃ। H হৈছে I ৰ স্বামী। G ৰ সৈতে I ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "father",
+        "as": "পিতৃ"
+      },
+      {
+        "en": "father-in-law",
+        "as": "শহুৰ"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "G is H's father and H is I's husband, so G is I's father-in-law.",
+      "as": "G হৈছে H ৰ পিতৃ আৰু H হৈছে I ৰ স্বামী, সেয়ে G হৈছে I ৰ শহুৰ।"
+    }
+  },
+  {
+    "id": "blood-relations-079",
+    "q": {
+      "en": "In a family, V is the mother of W. W is the wife of X. How is V related to X?",
+      "as": "এখন পৰিয়ালত, V হৈছে W ৰ মাতৃ। W হৈছে X ৰ পত্নী। V ৰ সৈতে X ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "mother",
+        "as": "মাতৃ"
+      },
+      {
+        "en": "aunt",
+        "as": "পেহী/মাহী"
+      },
+      {
+        "en": "mother-in-law",
+        "as": "শাহু"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "V is W's mother and W is X's wife, so V is X's mother-in-law.",
+      "as": "V হৈছে W ৰ মাতৃ আৰু W হৈছে X ৰ পত্নী, সেয়ে V হৈছে X ৰ শাহু।"
+    }
+  },
+  {
+    "id": "blood-relations-080",
+    "q": {
+      "en": "In a family, B is the mother of C. C is the wife of D. How is B related to D?",
+      "as": "এখন পৰিয়ালত, B হৈছে C ৰ মাতৃ। C হৈছে D ৰ পত্নী। B ৰ সৈতে D ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "mother",
+        "as": "মাতৃ"
+      },
+      {
+        "en": "aunt",
+        "as": "পেহী/মাহী"
+      },
+      {
+        "en": "mother-in-law",
+        "as": "শাহু"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "B is C's mother and C is D's wife, so B is D's mother-in-law.",
+      "as": "B হৈছে C ৰ মাতৃ আৰু C হৈছে D ৰ পত্নী, সেয়ে B হৈছে D ৰ শাহু।"
+    }
+  },
+  {
+    "id": "blood-relations-081",
+    "q": {
+      "en": "In a family, A is the brother of B. B is the daughter of C. C is the wife of D. How is D related to A?",
+      "as": "এখন পৰিয়ালত, A হৈছে B ৰ ভাই। B হৈছে C ৰ কন্যা। C হৈছে D ৰ পত্নী। A ৰ সৈতে D ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      },
+      {
+        "en": "father",
+        "as": "পিতৃ"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "grandfather",
+        "as": "ককা"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "B is C's daughter and C is D's wife, so D is B's father. Since A is B's brother, D is also A's father.",
+      "as": "B হৈছে C ৰ কন্যা আৰু C হৈছে D ৰ পত্নী, সেয়ে D হৈছে B ৰ পিতৃ। A হৈছে B ৰ ভাই, সেয়ে D হৈছে A ৰো পিতৃ।"
+    }
+  },
+  {
+    "id": "blood-relations-082",
+    "q": {
+      "en": "In a family, P is the sister of Q. Q is the son of R. R is the husband of S. How is S related to P?",
+      "as": "এখন পৰিয়ালত, P হৈছে Q ৰ ভগ্নী। Q হৈছে R ৰ পুত্ৰ। R হৈছে S ৰ স্বামী। P ৰ সৈতে S ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "mother",
+        "as": "মাতৃ"
+      },
+      {
+        "en": "aunt",
+        "as": "পেহী/মাহী"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "grandmother",
+        "as": "আইতা"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Q is R's son and R is S's husband, so S is Q's mother. Since P is Q's sister, S is also P's mother.",
+      "as": "Q হৈছে R ৰ পুত্ৰ আৰু R হৈছে S ৰ স্বামী, সেয়ে S হৈছে Q ৰ মাতৃ। P হৈছে Q ৰ ভগ্নী, সেয়ে S হৈছে P ৰো মাতৃ।"
+    }
+  },
+  {
+    "id": "blood-relations-083",
+    "q": {
+      "en": "In a family, X is the brother of Y. Y is the daughter of Z. Z is the wife of W. How is W related to X?",
+      "as": "এখন পৰিয়ালত, X হৈছে Y ৰ ভাই। Y হৈছে Z ৰ কন্যা। Z হৈছে W ৰ পত্নী। X ৰ সৈতে W ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "grandfather",
+        "as": "ককা"
+      },
+      {
+        "en": "father",
+        "as": "পিতৃ"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Y is Z's daughter and Z is W's wife, so W is Y's father. Since X is Y's brother, W is also X's father.",
+      "as": "Y হৈছে Z ৰ কন্যা আৰু Z হৈছে W ৰ পত্নী, সেয়ে W হৈছে Y ৰ পিতৃ। X হৈছে Y ৰ ভাই, সেয়ে W হৈছে X ৰো পিতৃ।"
+    }
+  },
+  {
+    "id": "blood-relations-084",
+    "q": {
+      "en": "In a family, M is the sister of N. N is the son of O. O is the husband of K. How is K related to M?",
+      "as": "এখন পৰিয়ালত, M হৈছে N ৰ ভগ্নী। N হৈছে O ৰ পুত্ৰ। O হৈছে K ৰ স্বামী। M ৰ সৈতে K ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "aunt",
+        "as": "পেহী/মাহী"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "grandmother",
+        "as": "আইতা"
+      },
+      {
+        "en": "mother",
+        "as": "মাতৃ"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "N is O's son and O is K's husband, so K is N's mother. Since M is N's sister, K is also M's mother.",
+      "as": "N হৈছে O ৰ পুত্ৰ আৰু O হৈছে K ৰ স্বামী, সেয়ে K হৈছে N ৰ মাতৃ। M হৈছে N ৰ ভগ্নী, সেয়ে K হৈছে M ৰো মাতৃ।"
+    }
+  },
+  {
+    "id": "blood-relations-085",
+    "q": {
+      "en": "In a family, D is the son of E. E is the brother of F. F is the son of G. How is G related to D?",
+      "as": "এখন পৰিয়ালত, D হৈছে E ৰ পুত্ৰ। E হৈছে F ৰ ভাই। F হৈছে G ৰ পুত্ৰ। D ৰ সৈতে G ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "father",
+        "as": "পিতৃ"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      },
+      {
+        "en": "grandfather",
+        "as": "ককা"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "E and F are siblings; F is G's child, so G is E's parent. Since D is E's child, G is D's grandfather.",
+      "as": "E আৰু F ভাই-ভগ্নী; F হৈছে G ৰ সন্তান, সেয়ে G হৈছে E ৰ পিতৃ-মাতৃ। D হৈছে E ৰ সন্তান, সেয়ে G হৈছে D ৰ ককা।"
+    }
+  },
+  {
+    "id": "blood-relations-086",
+    "q": {
+      "en": "In a family, J is the daughter of K. K is the sister of L. L is the daughter of H. How is H related to J?",
+      "as": "এখন পৰিয়ালত, J হৈছে K ৰ কন্যা। K হৈছে L ৰ ভগ্নী। L হৈছে H ৰ কন্যা। J ৰ সৈতে H ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "mother",
+        "as": "মাতৃ"
+      },
+      {
+        "en": "aunt",
+        "as": "পেহী/মাহী"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "grandmother",
+        "as": "আইতা"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "K and L are siblings; L is H's child, so H is K's parent. Since J is K's child, H is J's grandmother.",
+      "as": "K আৰু L ভাই-ভগ্নী; L হৈছে H ৰ সন্তান, সেয়ে H হৈছে K ৰ পিতৃ-মাতৃ। J হৈছে K ৰ সন্তান, সেয়ে H হৈছে J ৰ আইতা।"
+    }
+  },
+  {
+    "id": "blood-relations-087",
+    "q": {
+      "en": "In a family, S is the son of T. T is the brother of U. U is the son of V. How is V related to S?",
+      "as": "এখন পৰিয়ালত, S হৈছে T ৰ পুত্ৰ। T হৈছে U ৰ ভাই। U হৈছে V ৰ পুত্ৰ। S ৰ সৈতে V ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "father",
+        "as": "পিতৃ"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      },
+      {
+        "en": "grandfather",
+        "as": "ককা"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "T and U are siblings; U is V's child, so V is T's parent. Since S is T's child, V is S's grandfather.",
+      "as": "T আৰু U ভাই-ভগ্নী; U হৈছে V ৰ সন্তান, সেয়ে V হৈছে T ৰ পিতৃ-মাতৃ। S হৈছে T ৰ সন্তান, সেয়ে V হৈছে S ৰ ককা।"
+    }
+  },
+  {
+    "id": "blood-relations-088",
+    "q": {
+      "en": "In a family, G is the daughter of H. H is the sister of I. I is the daughter of J. How is J related to G?",
+      "as": "এখন পৰিয়ালত, G হৈছে H ৰ কন্যা। H হৈছে I ৰ ভগ্নী। I হৈছে J ৰ কন্যা। G ৰ সৈতে J ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "grandmother",
+        "as": "আইতা"
+      },
+      {
+        "en": "mother",
+        "as": "মাতৃ"
+      },
+      {
+        "en": "aunt",
+        "as": "পেহী/মাহী"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "H and I are siblings; I is J's child, so J is H's parent. Since G is H's child, J is G's grandmother.",
+      "as": "H আৰু I ভাই-ভগ্নী; I হৈছে J ৰ সন্তান, সেয়ে J হৈছে H ৰ পিতৃ-মাতৃ। G হৈছে H ৰ সন্তান, সেয়ে J হৈছে G ৰ আইতা।"
+    }
+  },
+  {
+    "id": "blood-relations-089",
+    "q": {
+      "en": "In a family, V is the brother of W. W is the daughter of X. X is the wife of Y. How is Y related to V?",
+      "as": "এখন পৰিয়ালত, V হৈছে W ৰ ভাই। W হৈছে X ৰ কন্যা। X হৈছে Y ৰ পত্নী। V ৰ সৈতে Y ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      },
+      {
+        "en": "father",
+        "as": "পিতৃ"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "grandfather",
+        "as": "ককা"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "W is X's daughter and X is Y's wife, so Y is W's father. Since V is W's brother, Y is also V's father.",
+      "as": "W হৈছে X ৰ কন্যা আৰু X হৈছে Y ৰ পত্নী, সেয়ে Y হৈছে W ৰ পিতৃ। V হৈছে W ৰ ভাই, সেয়ে Y হৈছে V ৰো পিতৃ।"
+    }
+  },
+  {
+    "id": "blood-relations-090",
+    "q": {
+      "en": "In a family, B is the sister of C. C is the son of D. D is the husband of E. How is E related to B?",
+      "as": "এখন পৰিয়ালত, B হৈছে C ৰ ভগ্নী। C হৈছে D ৰ পুত্ৰ। D হৈছে E ৰ স্বামী। B ৰ সৈতে E ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "aunt",
+        "as": "পেহী/মাহী"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "grandmother",
+        "as": "আইতা"
+      },
+      {
+        "en": "mother",
+        "as": "মাতৃ"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "C is D's son and D is E's husband, so E is C's mother. Since B is C's sister, E is also B's mother.",
+      "as": "C হৈছে D ৰ পুত্ৰ আৰু D হৈছে E ৰ স্বামী, সেয়ে E হৈছে C ৰ মাতৃ। B হৈছে C ৰ ভগ্নী, সেয়ে E হৈছে B ৰো মাতৃ।"
+    }
+  },
+  {
+    "id": "blood-relations-091",
+    "q": {
+      "en": "In a family, A is the son of B. B is the sister of C. C is the father of D. How is C related to A?",
+      "as": "এখন পৰিয়ালত, A হৈছে B ৰ পুত্ৰ। B হৈছে C ৰ ভগ্নী। C হৈছে D ৰ পিতৃ। A ৰ সৈতে C ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "father",
+        "as": "পিতৃ"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "A is B's child; B and C are siblings; therefore C is A's uncle.",
+      "as": "A হৈছে B ৰ সন্তান; B আৰু C ভাই-ভগ্নী; সেয়ে C হৈছে A ৰ খুৰা/মামা।"
+    }
+  },
+  {
+    "id": "blood-relations-092",
+    "q": {
+      "en": "In a family, P is the daughter of Q. Q is the brother of R. R is the mother of S. How is R related to P?",
+      "as": "এখন পৰিয়ালত, P হৈছে Q ৰ কন্যা। Q হৈছে R ৰ ভাই। R হৈছে S ৰ মাতৃ। P ৰ সৈতে R ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "mother",
+        "as": "মাতৃ"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "aunt",
+        "as": "পেহী/মাহী"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "P is Q's child; Q and R are siblings; therefore R is P's aunt.",
+      "as": "P হৈছে Q ৰ সন্তান; Q আৰু R ভাই-ভগ্নী; সেয়ে R হৈছে P ৰ পেহী/মাহী।"
+    }
+  },
+  {
+    "id": "blood-relations-093",
+    "q": {
+      "en": "In a family, X is the son of Y. Y is the sister of Z. Z is the father of W. How is Z related to X?",
+      "as": "এখন পৰিয়ালত, X হৈছে Y ৰ পুত্ৰ। Y হৈছে Z ৰ ভগ্নী। Z হৈছে W ৰ পিতৃ। X ৰ সৈতে Z ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "father",
+        "as": "পিতৃ"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "X is Y's child; Y and Z are siblings; therefore Z is X's uncle.",
+      "as": "X হৈছে Y ৰ সন্তান; Y আৰু Z ভাই-ভগ্নী; সেয়ে Z হৈছে X ৰ খুৰা/মামা।"
+    }
+  },
+  {
+    "id": "blood-relations-094",
+    "q": {
+      "en": "In a family, M is the daughter of N. N is the brother of O. O is the mother of K. How is O related to M?",
+      "as": "এখন পৰিয়ালত, M হৈছে N ৰ কন্যা। N হৈছে O ৰ ভাই। O হৈছে K ৰ মাতৃ। M ৰ সৈতে O ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "mother",
+        "as": "মাতৃ"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "aunt",
+        "as": "পেহী/মাহী"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "M is N's child; N and O are siblings; therefore O is M's aunt.",
+      "as": "M হৈছে N ৰ সন্তান; N আৰু O ভাই-ভগ্নী; সেয়ে O হৈছে M ৰ পেহী/মাহী।"
+    }
+  },
+  {
+    "id": "blood-relations-095",
+    "q": {
+      "en": "In a family, D is the son of E. E is the sister of F. F is the father of G. How is F related to D?",
+      "as": "এখন পৰিয়ালত, D হৈছে E ৰ পুত্ৰ। E হৈছে F ৰ ভগ্নী। F হৈছে G ৰ পিতৃ। D ৰ সৈতে F ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "father",
+        "as": "পিতৃ"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "D is E's child; E and F are siblings; therefore F is D's uncle.",
+      "as": "D হৈছে E ৰ সন্তান; E আৰু F ভাই-ভগ্নী; সেয়ে F হৈছে D ৰ খুৰা/মামা।"
+    }
+  },
+  {
+    "id": "blood-relations-096",
+    "q": {
+      "en": "In a family, J is the daughter of K. K is the brother of L. L is the mother of H. How is H related to J?",
+      "as": "এখন পৰিয়ালত, J হৈছে K ৰ কন্যা। K হৈছে L ৰ ভাই। L হৈছে H ৰ মাতৃ। J ৰ সৈতে H ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "J is K's child; K and L are siblings; H is L's child. Therefore J and H are cousins.",
+      "as": "J হৈছে K ৰ সন্তান; K আৰু L ভাই-ভগ্নী; H হৈছে L ৰ সন্তান। সেয়ে J আৰু H সম্পৰ্কীয় ভাই-ভগ্নী।"
+    }
+  },
+  {
+    "id": "blood-relations-097",
+    "q": {
+      "en": "In a family, S is the son of T. T is the sister of U. U is the father of V. How is V related to S?",
+      "as": "এখন পৰিয়ালত, S হৈছে T ৰ পুত্ৰ। T হৈছে U ৰ ভগ্নী। U হৈছে V ৰ পিতৃ। S ৰ সৈতে V ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "S is T's child; T and U are siblings; V is U's child. Therefore S and V are cousins.",
+      "as": "S হৈছে T ৰ সন্তান; T আৰু U ভাই-ভগ্নী; V হৈছে U ৰ সন্তান। সেয়ে S আৰু V সম্পৰ্কীয় ভাই-ভগ্নী।"
+    }
+  },
+  {
+    "id": "blood-relations-098",
+    "q": {
+      "en": "In a family, G is the daughter of H. H is the brother of I. I is the mother of J. How is J related to G?",
+      "as": "এখন পৰিয়ালত, G হৈছে H ৰ কন্যা। H হৈছে I ৰ ভাই। I হৈছে J ৰ মাতৃ। G ৰ সৈতে J ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "G is H's child; H and I are siblings; J is I's child. Therefore G and J are cousins.",
+      "as": "G হৈছে H ৰ সন্তান; H আৰু I ভাই-ভগ্নী; J হৈছে I ৰ সন্তান। সেয়ে G আৰু J সম্পৰ্কীয় ভাই-ভগ্নী।"
+    }
+  },
+  {
+    "id": "blood-relations-099",
+    "q": {
+      "en": "In a family, V is the son of W. W is the sister of X. X is the father of Y. How is Y related to V?",
+      "as": "এখন পৰিয়ালত, V হৈছে W ৰ পুত্ৰ। W হৈছে X ৰ ভগ্নী। X হৈছে Y ৰ পিতৃ। V ৰ সৈতে Y ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "V is W's child; W and X are siblings; Y is X's child. Therefore V and Y are cousins.",
+      "as": "V হৈছে W ৰ সন্তান; W আৰু X ভাই-ভগ্নী; Y হৈছে X ৰ সন্তান। সেয়ে V আৰু Y সম্পৰ্কীয় ভাই-ভগ্নী।"
+    }
+  },
+  {
+    "id": "blood-relations-100",
+    "q": {
+      "en": "In a family, B is the daughter of C. C is the brother of D. D is the mother of E. How is E related to B?",
+      "as": "এখন পৰিয়ালত, B হৈছে C ৰ কন্যা। C হৈছে D ৰ ভাই। D হৈছে E ৰ মাতৃ। B ৰ সৈতে E ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "cousin",
+        "as": "সম্পৰ্কীয় ভাই/ভগ্নী"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "sister",
+        "as": "ভগ্নী"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা/মামা"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "B is C's child; C and D are siblings; E is D's child. Therefore B and E are cousins.",
+      "as": "B হৈছে C ৰ সন্তান; C আৰু D ভাই-ভগ্নী; E হৈছে D ৰ সন্তান। সেয়ে B আৰু E সম্পৰ্কীয় ভাই-ভগ্নী।"
     }
   }
 ]
