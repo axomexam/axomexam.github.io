@@ -308,6 +308,85 @@ def describe(svg, lang="en"):
     return ("ছায়াযুক্ত " + out) if shaded else out
 
 
+def transform_tag(svg):
+    """Name the reflection/rotation an option picture uses, if any."""
+    text = str(svg)
+    if re.search(r"scale\(\s*-1(?:\.0+)?\s*[, ]\s*-1", text):
+        return ("rotated 180 degrees (both axes reversed)", "১৮০° ঘূৰোৱা (দুয়োটা অক্ষ ওলোটা)")
+    if re.search(r"scale\(\s*-1(?:\.0+)?\s*[, ]\s*1(?:\.0+)?\s*\)", text):
+        return ("mirror image (left-right reversed)", "দাপোণ প্ৰতিবিম্ব (বাওঁ-সোঁ ওলোটা)")
+    if re.search(r"scale\(\s*1(?:\.0+)?\s*[, ]\s*-1(?:\.0+)?\s*\)", text):
+        return ("water image (top-bottom reversed)", "পানী প্ৰতিবিম্ব (ওপৰ-তল ওলোটা)")
+    if re.search(r"rotate\(\s*180", text):
+        return ("rotated 180 degrees", "১৮০° ঘূৰোৱা")
+    if re.search(r"rotate\(\s*270|rotate\(\s*-90", text):
+        return ("rotated 90 degrees anticlockwise", "৯০° ঘড়ীৰ বিপৰীত দিশে ঘূৰোৱা")
+    if re.search(r"rotate\(\s*90", text):
+        return ("rotated 90 degrees clockwise", "৯০° ঘড়ীৰ দিশে ঘূৰোৱা")
+    return ("same orientation as the given figure", "দিয়া চিত্ৰৰ দৰেই একে অৱস্থান")
+
+
+def paper_hole_label(cx, cy, lang):
+    dx, dy = cx - 50, cy - 50
+    if abs(dx) <= 5 and abs(dy) <= 5:
+        return "centre" if lang == "en" else "কেন্দ্ৰত"
+    if abs(dx) <= 5:
+        if lang == "en":
+            return "below centre" if dy > 0 else "above centre"
+        return "কেন্দ্ৰৰ তলত" if dy > 0 else "কেন্দ্ৰৰ ওপৰত"
+    if abs(dy) <= 5:
+        if lang == "en":
+            return "right of centre" if dx > 0 else "left of centre"
+        return "কেন্দ্ৰৰ সোঁফালে" if dx > 0 else "কেন্দ্ৰৰ বাওঁফালে"
+    vertical = "top" if dy < 0 else "bottom"
+    horizontal = "left" if dx < 0 else "right"
+    if lang == "en":
+        return f"{vertical}-{horizontal}"
+    return {
+        "top-left": "ওপৰ-বাওঁফালে", "top-right": "ওপৰ-সোঁফালে",
+        "bottom-left": "তল-বাওঁফালে", "bottom-right": "তল-সোঁফালে",
+    }[f"{vertical}-{horizontal}"]
+
+
+def describe_paper_holes(svg, lang="en"):
+    n = len(re.findall(r'<circle\b', str(svg)))
+    if not n:
+        return describe(svg, lang)
+    if lang == "en":
+        return f"{n} hole{'' if n == 1 else 's'}"
+    return f"{as_num(n)} টা ফুটা"
+
+
+def paper_square(svg):
+    for attrs in re.findall(r"<rect\b([^>]*)>", str(svg)):
+        if "rx=" in attrs:
+            continue
+        m = re.search(r'x="([-\d.]+)"[^>]*y="([-\d.]+)"[^>]*width="([-\d.]+)"[^>]*height="([-\d.]+)"', attrs)
+        if not m:
+            continue
+        x, y, w, h = map(float, m.groups())
+        if w >= 40 and h >= 40:
+            return x, y, w, h
+    return 0.0, 0.0, 100.0, 100.0
+
+
+def describe_paper_holes_detail(svg, lang="en"):
+    x0, y0, w, h = paper_square(svg)
+    coords = []
+    for cx, cy in re.findall(r'<circle[^>]*cx="([-\d.]+)"[^>]*cy="([-\d.]+)"', str(svg)):
+        cx, cy = float(cx), float(cy)
+        coords.append((round((cx - x0) / w * 100), round((cy - y0) / h * 100)))
+    if not coords:
+        return describe_paper_holes(svg, lang)
+    coords.sort(key=lambda p: (p[1], p[0]))
+    n = len(coords)
+    if lang == "en":
+        places = "; ".join(f"{x}% across, {y}% down" for x, y in coords)
+        return f"{n} hole{'' if n == 1 else 's'} — {places}"
+    places = "; ".join(f"{as_num(x)}% আগুৱাই, {as_num(y)}% তলত" for x, y in coords)
+    return f"{as_num(n)} টা ফুটা — {places}"
+
+
 def enrich_options(q, leaf):
     stem = q.get("q", {}).get("en", "").lower()
     unit = next((u for u in ("triangle", "square", "rectangle", "circle") if u in stem), "figure")
@@ -319,8 +398,12 @@ def enrich_options(q, leaf):
             opts[i] = opt
         opt.setdefault("option", EN_LETTERS[i])
         if opt.get("fig"):
-            en = describe(opt["fig"], "en")
-            as_ = describe(opt["fig"], "as")
+            if leaf == "paper-folding-cutting":
+                en = describe_paper_holes(opt["fig"], "en")
+                as_ = describe_paper_holes(opt["fig"], "as")
+            else:
+                en = describe(opt["fig"], "en")
+                as_ = describe(opt["fig"], "as")
             if leaf == "counting-figures" and en.isdigit():
                 n = int(en)
                 en = f"{n} {unit}{'' if n == 1 else 's'}"
@@ -330,7 +413,42 @@ def enrich_options(q, leaf):
                     en, as_ = f"Number {en}", f"সংখ্যা {as_num(en)}"
                 elif len(en) == 1 and en.isalpha():
                     en, as_ = f"Letter {en}", f"আখৰ {en}"
+            elif leaf == "figure-matrix":
+                if " + dot with the dot at " in en:
+                    en = en.split(" + dot with the dot at ")[0] + " + 1 dot"
+                if " আৰু বিন্দু (বিন্দু " in as_:
+                    as_ = as_.split(" আৰু বিন্দু (বিন্দু ")[0] + " আৰু ১ টা বিন্দু"
+            if leaf == "mirror-water-images" and en:
+                tag_en, tag_as = transform_tag(opt["fig"])
+                if not tag_en.startswith("same orientation"):
+                    en = f"{en} — {tag_en}"
+                    as_ = f"{as_} — {tag_as}"
+                elif re.fullmatch(r"[A-Za-z0-9]", en.strip()):
+                    en = f"{en} upright"
+                    as_ = f"{as_} পোন"
             opt["en"], opt["as"] = en, as_
+    if leaf == "paper-folding-cutting":
+        vals = [o.get("en", "") for o in opts]
+        for opt in opts:
+            if vals.count(opt.get("en", "")) > 1:
+                opt["en"] = describe_paper_holes_detail(opt["fig"], "en")
+                opt["as"] = describe_paper_holes_detail(opt["fig"], "as")
+    if leaf == "embedded-figures" and opts:
+        correct_en = opts[q["correct"]]["en"]
+        correct_as = opts[q["correct"]]["as"]
+        exp = q.setdefault("explanation", {})
+        exp["en"] = re.sub(
+            r"\b(square|triangle|rectangle|pentagon|hexagon|heptagon|octagon|nonagon|decagon|rhombus|parallelogram|trapezium|diamond|star|\d+-sided (?:figure|polygon))\b",
+            correct_en, exp.get("en", ""), count=1,
+        )
+        exp["as"] = re.sub(
+            r"(বৰ্গ|ত্ৰিভুজ|আয়ত|পঞ্চভুজ|ষড়ভুজ|ৰম্বাছ|সামান্তৰিক|ট্ৰেপিজিয়াম|হীৰা|তাৰকা)",
+            correct_as, exp.get("as", ""), count=1,
+        )
+        exp["as"] = re.sub(
+            r"\b(square|triangle|rectangle|pentagon|hexagon|heptagon|octagon|nonagon|decagon|rhombus|parallelogram|trapezium|diamond|star|\d+-sided (?:figure|polygon))\b",
+            correct_as, exp["as"], count=1,
+        )
 
 
 def validate(leaf, items):

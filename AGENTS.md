@@ -5389,3 +5389,30 @@ explanation prints the key, zero exact duplicates.
     21 PDFs**.
 - The four older non-verbal leaves remain at 56–70 items and are outside this
   “new topics” batch, but their picture options now also carry descriptions.
+
+## Session record — every Combo reasoning topic raised above 100 (Nov 2026)
+
+- Owner asked for every reasoning topic with fewer than 100 questions to be
+  raised above 100. The only four were `mirror-water-images` 56,
+  `paper-folding-cutting` 54, `embedded-figures` 70 and `figure-matrix` 66.
+- All four now carry exactly 120 bilingual items, matching the Combo hard-level
+  standard used by the nine topics expanded earlier.
+- `tools/expand-combo-thin-nonverbal.py` merges the current Combo bank with the
+  Assam Police, ADRE Grade III/IV, RRB NTPC and DHS/DME banks, deduplicating by
+  normalised stem plus SVG figure. `figure-matrix` is generated fresh because
+  no published bank had enough unique items.
+- Picture-option text is now precise enough to identify the answer without the
+  letter:
+  - mirror/water options name the reflection (`mirror image`, `water image`,
+    `rotated 180 degrees`);
+  - paper-folding options give the hole count and, where two options share a
+    count, the exact percentage position of every hole;
+  - embedded-figure explanations repeat the exact answer-shape text;
+  - generated matrix options name the outer shape, inner shape, dot count or
+    shading that distinguishes them.
+- QA on the four leaves: 120/120 items each, 0 duplicate stem+figure keys,
+  0 ambiguous correct-option descriptions, 0 duplicate option descriptions,
+  0 bare `A/B/C/D` picture answers, 0 explanation-letter mismatches.
+- Counts rebuilt: examsTotal 70,967; hero **99,704 questions / 977 topics /
+  21 PDFs**. `render-combo-nonverbal.py --check` and
+  `render-combo-verbal-reasoning.py --check` both report 0 pages to change.
