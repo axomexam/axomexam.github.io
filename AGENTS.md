@@ -5636,3 +5636,56 @@ Assam), Tex-Ramps November 2025 (unverified), "most similar tea state",
 Sivasagar "largest tea district" (conflicts with Dibrugarh), and Jungpana
 "largest tea garden" (not in Assam). Barak Valley crop and colonial plantation
 economy items were also excluded from the tea leaf.
+
+## Session record — 29 Nov 2026 Assam Art & Culture five banks
+
+Built the five child banks under
+`data/exams/assam-police-combo/assam-history-geography-polity-economy/assam-art-culture/`:
+
+- `bihu-ethnic-festivals` — 150 bilingual items
+- `folk-dances` — 150 bilingual items
+- `literature-awardees` — 150 bilingual items
+- `sankardeva-madhabdeva` — 150 bilingual items
+- `satriya-culture` — 150 bilingual items
+
+Generator: `tools/gen-assam-art-culture.py`; manual top-up source:
+`tools/art-culture-manual.json` (built by `tools/_manual_art.py`). The
+generator harvests and dedupes existing Assam/ADRE/DHS/RRB items, rejects
+grammar, reading-comprehension, sentence-arrangement, "none of these",
+assertion and other non-factual patterns, assigns a Wikipedia source to every
+item, balances the key 38/38/37/37, and applies a hard-first order. All five
+banks reached 150 without a weak fallback.
+
+All 43 unique Wikipedia source URLs returned HTTP 200 at build time. Structural
+audit: 750 items, exactly four options, 1,500/1,500 stems ending with `?`,
+non-empty bilingual explanations, zero duplicate stems, zero duplicate options,
+and no item missing a source.
+
+Corrections made during the Wikipedia/quality audit:
+
+- Removed a sentence-arrangement item that the keyword filter had pulled into
+  `bihu-ethnic-festivals`.
+- Removed "the Assamese month that begins after Bhogali Bihu = Magh"; Bhogali
+  Bihu itself opens Magh, so the "after" wording was wrong.
+- Removed "the Bhogali community feast is held in a temporary thatched
+  structure = meji"; the hut is `Bhelaghar`, `Meji` is the bonfire.
+- Removed "father of Assamese literature = Srimanta Sankardeva"; the title is
+  ambiguous without "medieval" and conflicts with the usual modern-literature
+  attribution.
+- Removed "head of a Namghar = Dekagiri"; not settled by the Namghar article.
+- Removed "240 Borgeets attributed to Sankardeva and Madhavdeva"; Wikipedia
+  says Sankardeva alone composed about 240 (only about 34 survived), while
+  Madhavdeva composed more than 200. Replaced with three separate verified
+  items.
+- Corrected Madhavdeva's birthplace district from Nagaon to Lakhimpur.
+- Removed the Srimanta Sankaradeva University of Health Sciences item; the
+  keyword match was not about art or culture.
+- Normalised Assamese spellings `ভোৰতাল` -> `ভৰতাল` and `দেৱদানী` ->
+  `দেওধনী` across stems, options and explanations.
+
+Gates run: `render-assam-history-children.py` wrote 150 EN + 150 AS blocks per
+leaf and `--check` reports drift 0; `node tools/build-question-counts.js`
+reports 335 topics, 738 exam sections, `examsTotal=74896`; `node
+tools/sync-sitemap-alts.js --check` reports 3,022 URLs with 0 missing twins or
+alts; `node tools/seo-audit.js` reports 0 missing H1/description/canonical/
+JSON-LD and no duplicate H1 or description.
