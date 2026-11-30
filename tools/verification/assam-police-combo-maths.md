@@ -161,3 +161,11 @@ python3 tools/verify-combo-maths.py          # all nineteen banks
 python3 tools/verify-combo-maths.py percentage  # one bank
 python3 tools/audit-combo-banks.py --all-data --near  # options, explanations, duplicates
 ```
+
+## Hard-first ordering (29 Nov 2026)
+
+The four opening banks (`hcf-lcm`, `fractions-decimals`, `square-cube-roots`,
+`surds-indices`) are ordered by `tools/order-combo-hard-first.py`. It keeps all
+120 items and their ids, but interleaves the hardest item from each type first
+so page 1 opens with multi-step questions. `--check` fails if the order drifts.
+The verifier, audit, key-balance and render checks were re-run after ordering.

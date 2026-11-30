@@ -75,6 +75,11 @@ audit alone.
   field with the exact Wikipedia URL used for the answer check; a page without
   that field is not finished.
 
+> **Owner reminder, 29 November 2026.** Every question's answer and explanation
+> must be correct. Check against Wikipedia first. If Wikipedia has no usable
+> article, check a second authoritative source, and only then use our own worked
+> data. Never ship a guessed answer. Re-verify after every regeneration.
+
 ## Session record — 29 Nov 2026 combo hero count
 
 The Assam Police Combo book is still `status: "coming-soon"` in
@@ -5453,3 +5458,27 @@ explanation prints the key, zero exact duplicates.
   `examsTotal` 71,178; hero **99,915 questions / 977 topics / 21 PDFs**.
 - Sitemap: added the EN and AS Assam History URLs with hreflang alternates.
 - `python3 tools/render-assam-history.py --check` reports both pages clean.
+
+## Session record — first four maths banks reviewed hard-first (29 Nov 2026)
+
+The owner asked to start the Assam Police Combo maths book with the first four
+topics, 120 hard bilingual questions each, covering every question type.
+
+- The four leaves already had 120 verified items each:
+  `hcf-lcm` (23 types), `fractions-decimals` (20), `square-cube-roots` (20),
+  `surds-indices` (20). No extra items were needed to reach the 120 target.
+- The generators build type by type, so page 1 used to open with the easiest
+  direct drills (LCM of two numbers, square root of a perfect square, and so
+  on). Added `tools/order-combo-hard-first.py`, which keeps every id and every
+  item but interleaves the hardest item from each type first. Page 1 now opens
+  with multi-step word problems and mixed expressions.
+- Re-ran the gate after reordering:
+  - `python3 tools/verify-combo-maths.py` -> 119/119 recomputed for each of the
+    four banks, key spread 29-31 per slot.
+  - `python3 tools/audit-combo-banks.py hcf-lcm fractions-decimals
+    square-cube-roots surds-indices --all-data --near` -> OK, 480 items.
+  - `node tools/balance-answer-keys.js --check` -> 0 skewed topics.
+  - `python3 tools/render-combo-qa.py --check` -> drift 0.
+  - `node tools/sync-sitemap-alts.js --check` -> OK, 2,986 URLs.
+- Re-run `python3 tools/order-combo-hard-first.py --check` after regenerating
+  these four banks; it exits non-zero if the hard-first order drifted.
