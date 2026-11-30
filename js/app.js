@@ -1882,7 +1882,7 @@ Email: `+o+`
             ${r("ebooks.backToLib")}
           </a>
         </div>
-      </div>`;const f=g("#ebk-body");f&&(f.innerHTML=["en","as"].map(v=>`<div data-axo-lang="${v}">${En(s,v,v==="en"?"ebk-ch":"ebk-ch-as")}</div>`).join("")),ue(m),S(".lang-btn",e).forEach(v=>{v.addEventListener("click",()=>{const b=v.dataset.ebklang;i!==b&&(i=b,p.lang=i,document.body.setAttribute("data-lang",i),S(".lang-btn",e).forEach(y=>y.classList.toggle("active",y.dataset.ebklang===i)),J())})})}const me={syllabus:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13"/><path d="M8 12h13"/><path d="M8 18h13"/><path d="M3.5 6h.01"/><path d="M3.5 12h.01"/><path d="M3.5 18h.01"/></svg>',"elementary-mathematics":'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8"/><path d="M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01M8 18h4"/></svg>',"general-english":'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M9 7h6"/><path d="M9 11h6"/></svg>',"logical-reasoning":'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.8.7 1.1 1.5 1.1 2.7h5c0-1.2.3-2 1.1-2.7A6 6 0 0 0 12 3z"/></svg>',"assam-history-geography-culture":'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V10l7-5 7 5v11"/><path d="M9.5 21v-6h5v6"/></svg>',"general-knowledge-current-affairs":'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18z"/></svg>',default:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/></svg>'};function St(e){const t=e&&e.id||"";return me[t]?me[t]:e&&e.type==="syllabus"?me.syllabus:me.default}function F(e,t){const a=t&&t.color||e&&e.color;return/^#[0-9a-fA-F]{3,8}$/.test(a||"")?a:"#4f46e5"}async function oe(){if(Array.isArray(p.exams))return p.exams;let e=[];try{e=await API.listExams()}catch{e=[]}return p.exams=Array.isArray(e)?e:[],p.exams}function Re(e){return(p.exams||[]).find(t=>t.id===e)||null}function $e(e){return!!(e&&e.status==="available"&&(e.sections||[]).length)}const Pn=["assam-police","assam-police-combo","rrb-ntpc","adre-grade-3","adre-grade-4","dhs-dme-technical"];function he(e){return!!(e&&Pn.indexOf(e.id)!==-1&&(e.sections||[]).length)}const Pa=["adre-grade-3","adre-grade-4","assam-police","assam-police-combo","rrb-ntpc","dhs-dme-technical"];function Ta(e){const t=e?Pa.indexOf(e.id):-1;return t===-1?Pa.length:t}const La={"assam-police-combo":{titleKey:"exams.wipTitle",msgKey:"exams.comboPreparingMsg",okKey:"book.close"}};function ot(e){return!!(e&&Object.prototype.hasOwnProperty.call(La,e.id))}function Ia(){return`<div class="info-panel" data-content-preparing="1" style="max-width:760px; margin:0 auto; background:var(--bg,#ffffff); border:1px solid var(--border,#e2e8f0); border-radius:16px; padding:22px 24px; line-height:1.8; color:var(--ink-soft,#475569); text-align:left;">
+      </div>`;const f=g("#ebk-body");f&&(f.innerHTML=["en","as"].map(v=>`<div data-axo-lang="${v}">${En(s,v,v==="en"?"ebk-ch":"ebk-ch-as")}</div>`).join("")),ue(m),S(".lang-btn",e).forEach(v=>{v.addEventListener("click",()=>{const b=v.dataset.ebklang;i!==b&&(i=b,p.lang=i,document.body.setAttribute("data-lang",i),S(".lang-btn",e).forEach(y=>y.classList.toggle("active",y.dataset.ebklang===i)),J())})})}const me={syllabus:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13"/><path d="M8 12h13"/><path d="M8 18h13"/><path d="M3.5 6h.01"/><path d="M3.5 12h.01"/><path d="M3.5 18h.01"/></svg>',"elementary-mathematics":'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8"/><path d="M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01M8 18h4"/></svg>',"general-english":'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M9 7h6"/><path d="M9 11h6"/></svg>',"logical-reasoning":'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.8.7 1.1 1.5 1.1 2.7h5c0-1.2.3-2 1.1-2.7A6 6 0 0 0 12 3z"/></svg>',"assam-history-geography-culture":'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V10l7-5 7 5v11"/><path d="M9.5 21v-6h5v6"/></svg>',"general-knowledge-current-affairs":'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18z"/></svg>',default:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/></svg>'};function St(e){const t=e&&e.id||"";return me[t]?me[t]:e&&e.type==="syllabus"?me.syllabus:me.default}function F(e,t){const a=t&&t.color||e&&e.color;return/^#[0-9a-fA-F]{3,8}$/.test(a||"")?a:"#4f46e5"}async function oe(){if(Array.isArray(p.exams))return p.exams;let e=[];try{e=await API.listExams()}catch{e=[]}return p.exams=Array.isArray(e)?e:[],p.exams}function Re(e){return(p.exams||[]).find(t=>t.id===e)||null}function $e(e){return!!(e&&e.status==="available"&&(e.sections||[]).length)}const Pn=["assam-police","assam-police-combo","rrb-ntpc","adre-grade-3","adre-grade-4","dhs-dme-technical"];function he(e){return!!(e&&Pn.indexOf(e.id)!==-1&&(e.sections||[]).length)}const Pa=["adre-grade-3","adre-grade-4","assam-police","assam-police-combo","rrb-ntpc","dhs-dme-technical"];function Ta(e){const t=e?Pa.indexOf(e.id):-1;return t===-1?Pa.length:t}const La={};function ot(e){return!!(e&&Object.prototype.hasOwnProperty.call(La,e.id))}function Ia(){return`<div class="info-panel" data-content-preparing="1" style="max-width:760px; margin:0 auto; background:var(--bg,#ffffff); border:1px solid var(--border,#e2e8f0); border-radius:16px; padding:22px 24px; line-height:1.8; color:var(--ink-soft,#475569); text-align:left;">
       <p style="margin:0 0 10px; font-weight:800; color:var(--ink,#0f172a); font-size:1.05rem;">${l(r("exams.topicPreparingTitle"))}</p>
       <p style="margin:0;">${l(r("exams.topicPreparingMsg"))}</p>
     </div>`}const Ra={};function it(e){if(!e||Ra[e.id])return;Ra[e.id]=!0;const t=La[e.id]||{},a=t.titleKey||"exams.preparingTitle",s=t.msgKey||"exams.preparingMsg",n=t.okKey||"exams.preparingOk",i=g("#exam-preparing-modal");i&&i.remove();const o=document.createElement("div");o.id="exam-preparing-modal",o.className="read-modal",o.innerHTML=`
@@ -3298,3 +3298,94 @@ Sent to: support@axomexam.in`};try{const A=await(await fetch("https://api.static
         </div>
         <div class="notif-foot" id="notif-foot"></div>
       </div>`,e.insertAdjacentElement("afterend",t);const a=t.querySelector("#notif-toggle"),s=t.querySelector("#notif-panel"),n=t.querySelector("#notif-list"),i=t.querySelector("#notif-mark-all");window.addEventListener("axo:push-ready",ge);const o=()=>{s.hidden=!0,a.setAttribute("aria-expanded","false")},c=()=>{s.hidden=!1,a.setAttribute("aria-expanded","true"),ge()};a.addEventListener("click",d=>{d.stopPropagation(),s.hidden?c():o()}),n.addEventListener("click",d=>{const u=d.target.closest(".notif-item");u&&(u.dataset.key&&gi(u.dataset.key),o())}),i.addEventListener("click",d=>{d.stopPropagation(),bi()}),document.addEventListener("click",d=>{s.hidden||t.contains(d.target)||o()}),document.addEventListener("keydown",d=>{d.key==="Escape"&&!s.hidden&&o()}),window.addEventListener("popstate",o),ge(),xi()}function wi(){const e=document.documentElement;let t="light";try{t=localStorage.getItem("axomexam-theme")||"light"}catch{}t==="dark"?e.setAttribute("data-theme","dark"):e.removeAttribute("data-theme"),fs(t);const a=s=>{s==="dark"?e.setAttribute("data-theme","dark"):e.removeAttribute("data-theme");try{localStorage.setItem("axomexam-theme",s)}catch{}fs(s)};S(".theme-toggle").forEach(s=>{s.dataset.themeBound||(s.dataset.themeBound="1",s.addEventListener("click",()=>{const n=e.getAttribute("data-theme")==="dark";a(n?"light":"dark")}))})}document.addEventListener("DOMContentLoaded",()=>{di(),ui(),wi(),ci(),li()})})();
+
+/* Assam History hub: the runtime replaces <main>, so append the 211-question
+   bank after the sub-category cards. Kept as a small standalone tail so the
+   minified bundle does not need regenerating. */
+(function () {
+  "use strict";
+  var DATA = "/data/exams/assam-police-combo/assam-history-geography-polity-economy/assam-history/question-001.json";
+  var PATHS = [
+    "/exams/assam-police-combo/assam-history-geography-polity-economy/assam-history",
+    "/as/exams/assam-police-combo/assam-history-geography-polity-economy/assam-history"
+  ];
+  var AS_DIGITS = "০১২৩৪৫৬৭৮৯";
+  var AS_LETTERS = ["ক", "খ", "গ", "ঘ"];
+  var data = null;
+  var loading = false;
+
+  function norm(p) { return String(p || "").replace(/\/+$/, ""); }
+  function onHub() {
+    var p = norm(location.pathname);
+    return PATHS.some(function (x) { return norm(x) === p; });
+  }
+  function esc(v) {
+    return String(v == null ? "" : v).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function asNum(n) {
+    return String(n).replace(/[0-9]/g, function (d) { return AS_DIGITS[+d]; });
+  }
+  function card(q, i, lang) {
+    var L = lang === "as" ? "as" : "en";
+    var opts = Array.isArray(q.options) ? q.options : [];
+    var c = Number(q.correct);
+    if (!(c >= 0 && c < opts.length)) c = 0;
+    var letters = L === "as" ? AS_LETTERS : ["A", "B", "C", "D"];
+    var ans = opts[c] && opts[c][L] ? opts[c][L] : "";
+    var optHTML = opts.map(function (o, j) {
+      return '<div style="font-size:.88rem;color:var(--ink-soft,#334155);background:var(--bg-subtle,#f8fafc);padding:8px 12px;border-radius:8px;border:1px solid var(--border,#e2e8f0);margin:6px 0;">(' +
+        (letters[j] || String.fromCharCode(65 + j)) + ") " + esc(o && o[L]) + "</div>";
+    }).join("");
+    return '<article class="qa-card" style="box-sizing:border-box;width:100%;background:var(--card-bg,#fff);border:1px solid var(--border,#e2e8f0);border-radius:14px;padding:18px 20px;margin-bottom:14px;box-shadow:0 2px 6px rgba(0,0,0,.03);text-align:left;">' +
+      '<div class="qa-q" style="font-weight:700;font-size:1rem;line-height:1.55;color:var(--ink,#0f172a);margin:0 0 10px;">' + (i + 1) + ". " + esc(q.q && q.q[L]) + "</div>" +
+      optHTML +
+      '<div style="margin-top:10px;font-size:.92rem;color:var(--ink,#0f172a);"><b>' + (L === "as" ? "উত্তৰ" : "Answer") + ":</b> " + (letters[c] || String.fromCharCode(65 + c)) + ") " + esc(ans) + "</div>" +
+      '<div style="margin-top:6px;font-size:.88rem;line-height:1.65;color:var(--ink-muted,#64748b);"><b>' + (L === "as" ? "ব্যাখ্যা" : "Explanation") + ":</b> " + esc(q.explanation && q.explanation[L]) + "</div>" +
+      (q.source ? '<div style="margin-top:6px;font-size:.76rem;"><a href="' + esc(q.source) + '" target="_blank" rel="noopener" style="color:#64748b;">' + (L === "as" ? "ৱিকিপিডিয়া উৎস" : "Wikipedia source") + "</a></div>" : "") +
+      "</article>";
+  }
+  function panel(list, lang) {
+    var L = lang === "as" ? "as" : "en";
+    var title = L === "as" ? "উত্তৰসহ " + asNum(list.length) + " টা প্ৰশ্ন" : list.length + " Questions with Answers";
+    return '<div data-axo-lang="' + L + '" style="max-width:860px;margin:0 auto;padding:10px 0 30px;' + (L === "as" ? 'font-family:var(--font-as);' : '') + '">' +
+      '<h2 style="font-size:1.15rem;margin:0 0 18px;">' + title + "</h2>" +
+      '<div class="qa-list">' + list.map(function (q, i) { return card(q, i, L); }).join("") + "</div></div>";
+  }
+  function inject() {
+    var main = document.querySelector("main") || document.getElementById("app");
+    var existing = document.getElementById("axo-hub-qa");
+    if (!main) return;
+    if (!onHub()) { if (existing) existing.remove(); return; }
+    if (existing && main.contains(existing)) return;
+    if (existing) existing.remove();
+    if (!Array.isArray(data)) return;
+    var sec = document.createElement("section");
+    sec.id = "axo-hub-qa";
+    sec.className = "section";
+    sec.style.paddingBottom = "40px";
+    sec.innerHTML = panel(data, "en") + panel(data, "as");
+    var credit = main.querySelector("[data-axo-editorial-credit]");
+    if (credit && credit.parentNode) credit.parentNode.insertBefore(sec, credit);
+    else main.appendChild(sec);
+  }
+  function load() {
+    if (Array.isArray(data) || loading) return;
+    loading = true;
+    fetch(DATA, { cache: "no-store" })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) { data = Array.isArray(d) ? d : []; loading = false; inject(); })
+      .catch(function () { loading = false; });
+  }
+  function tick() { if (onHub()) { load(); inject(); } }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", tick);
+  else tick();
+  window.addEventListener("popstate", tick);
+  document.addEventListener("click", function (e) {
+    var a = e.target && e.target.closest ? e.target.closest("a") : null;
+    if (a && a.href && norm(a.pathname) === norm(location.pathname)) setTimeout(tick, 50);
+  }, true);
+  if (window.MutationObserver) new MutationObserver(tick).observe(document.documentElement, { childList: true, subtree: true });
+  setInterval(tick, 1200);
+})();

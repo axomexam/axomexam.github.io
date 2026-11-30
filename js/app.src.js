@@ -4996,13 +4996,7 @@
      written. Opening one shows a work-in-progress popup over the book, so a
      reader knows the empty sections are pending rather than broken. Each entry
      carries its own message keys; the popup is dismissible. */
-  const EXAM_BOOKS_PREPARING = {
-    "assam-police-combo": {
-      titleKey: "exams.wipTitle",
-      msgKey: "exams.comboPreparingMsg",
-      okKey: "book.close",
-    },
-  };
+  const EXAM_BOOKS_PREPARING = {};
   function examBookIsPreparing(exam) {
     return !!(exam && Object.prototype.hasOwnProperty.call(EXAM_BOOKS_PREPARING, exam.id));
   }
@@ -10200,4 +10194,95 @@
     initDescEnhancer();
     boot();
   });
+})();
+
+/* Assam History hub: the runtime replaces <main>, so append the 211-question
+   bank after the sub-category cards. Kept as a small standalone tail so the
+   minified bundle does not need regenerating. */
+(function () {
+  "use strict";
+  var DATA = "/data/exams/assam-police-combo/assam-history-geography-polity-economy/assam-history/question-001.json";
+  var PATHS = [
+    "/exams/assam-police-combo/assam-history-geography-polity-economy/assam-history",
+    "/as/exams/assam-police-combo/assam-history-geography-polity-economy/assam-history"
+  ];
+  var AS_DIGITS = "০১২৩৪৫৬৭৮৯";
+  var AS_LETTERS = ["ক", "খ", "গ", "ঘ"];
+  var data = null;
+  var loading = false;
+
+  function norm(p) { return String(p || "").replace(/\/+$/, ""); }
+  function onHub() {
+    var p = norm(location.pathname);
+    return PATHS.some(function (x) { return norm(x) === p; });
+  }
+  function esc(v) {
+    return String(v == null ? "" : v).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function asNum(n) {
+    return String(n).replace(/[0-9]/g, function (d) { return AS_DIGITS[+d]; });
+  }
+  function card(q, i, lang) {
+    var L = lang === "as" ? "as" : "en";
+    var opts = Array.isArray(q.options) ? q.options : [];
+    var c = Number(q.correct);
+    if (!(c >= 0 && c < opts.length)) c = 0;
+    var letters = L === "as" ? AS_LETTERS : ["A", "B", "C", "D"];
+    var ans = opts[c] && opts[c][L] ? opts[c][L] : "";
+    var optHTML = opts.map(function (o, j) {
+      return '<div style="font-size:.88rem;color:var(--ink-soft,#334155);background:var(--bg-subtle,#f8fafc);padding:8px 12px;border-radius:8px;border:1px solid var(--border,#e2e8f0);margin:6px 0;">(' +
+        (letters[j] || String.fromCharCode(65 + j)) + ") " + esc(o && o[L]) + "</div>";
+    }).join("");
+    return '<article class="qa-card" style="box-sizing:border-box;width:100%;background:var(--card-bg,#fff);border:1px solid var(--border,#e2e8f0);border-radius:14px;padding:18px 20px;margin-bottom:14px;box-shadow:0 2px 6px rgba(0,0,0,.03);text-align:left;">' +
+      '<div class="qa-q" style="font-weight:700;font-size:1rem;line-height:1.55;color:var(--ink,#0f172a);margin:0 0 10px;">' + (i + 1) + ". " + esc(q.q && q.q[L]) + "</div>" +
+      optHTML +
+      '<div style="margin-top:10px;font-size:.92rem;color:var(--ink,#0f172a);"><b>' + (L === "as" ? "উত্তৰ" : "Answer") + ":</b> " + (letters[c] || String.fromCharCode(65 + c)) + ") " + esc(ans) + "</div>" +
+      '<div style="margin-top:6px;font-size:.88rem;line-height:1.65;color:var(--ink-muted,#64748b);"><b>' + (L === "as" ? "ব্যাখ্যা" : "Explanation") + ":</b> " + esc(q.explanation && q.explanation[L]) + "</div>" +
+      (q.source ? '<div style="margin-top:6px;font-size:.76rem;"><a href="' + esc(q.source) + '" target="_blank" rel="noopener" style="color:#64748b;">' + (L === "as" ? "ৱিকিপিডিয়া উৎস" : "Wikipedia source") + "</a></div>" : "") +
+      "</article>";
+  }
+  function panel(list, lang) {
+    var L = lang === "as" ? "as" : "en";
+    var title = L === "as" ? "উত্তৰসহ " + asNum(list.length) + " টা প্ৰশ্ন" : list.length + " Questions with Answers";
+    return '<div data-axo-lang="' + L + '" style="max-width:860px;margin:0 auto;padding:10px 0 30px;' + (L === "as" ? 'font-family:var(--font-as);' : '') + '">' +
+      '<h2 style="font-size:1.15rem;margin:0 0 18px;">' + title + "</h2>" +
+      '<div class="qa-list">' + list.map(function (q, i) { return card(q, i, L); }).join("") + "</div></div>";
+  }
+  function inject() {
+    var main = document.querySelector("main") || document.getElementById("app");
+    var existing = document.getElementById("axo-hub-qa");
+    if (!main) return;
+    if (!onHub()) { if (existing) existing.remove(); return; }
+    if (existing && main.contains(existing)) return;
+    if (existing) existing.remove();
+    if (!Array.isArray(data)) return;
+    var sec = document.createElement("section");
+    sec.id = "axo-hub-qa";
+    sec.className = "section";
+    sec.style.paddingBottom = "40px";
+    sec.innerHTML = panel(data, "en") + panel(data, "as");
+    var credit = main.querySelector("[data-axo-editorial-credit]");
+    if (credit && credit.parentNode) credit.parentNode.insertBefore(sec, credit);
+    else main.appendChild(sec);
+  }
+  function load() {
+    if (Array.isArray(data) || loading) return;
+    loading = true;
+    fetch(DATA, { cache: "no-store" })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) { data = Array.isArray(d) ? d : []; loading = false; inject(); })
+      .catch(function () { loading = false; });
+  }
+  function tick() { if (onHub()) { load(); inject(); } }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", tick);
+  else tick();
+  window.addEventListener("popstate", tick);
+  document.addEventListener("click", function (e) {
+    var a = e.target && e.target.closest ? e.target.closest("a") : null;
+    if (a && a.href && norm(a.pathname) === norm(location.pathname)) setTimeout(tick, 50);
+  }, true);
+  if (window.MutationObserver) new MutationObserver(tick).observe(document.documentElement, { childList: true, subtree: true });
+  setInterval(tick, 1200);
 })();
