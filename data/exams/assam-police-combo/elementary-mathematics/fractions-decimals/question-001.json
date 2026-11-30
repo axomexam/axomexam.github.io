@@ -1,341 +1,617 @@
 [
   {
-    "id": "fractions-decimals-104",
     "q": {
-      "en": "A man spends 2/5 of his money and then 1/3 of the remainder. What fraction of the original money is left?",
-      "as": "এজন মানুহে তেওঁৰ ধনৰ ২/৫ খৰচ কৰি তাৰ পিছত বাকী থকা ধনৰ ১/৩ খৰচ কৰে। মূল ধনৰ কিমান অংশ বাকী থাকিল?"
+      "en": "A man spends 2/5 of Rs 1200 and then 1/3 of the remainder. How much money is left?",
+      "as": "এজন মানুহে ১২০০ টকাৰ ২/৫ খৰচ কৰি বাকী থকা ধনৰ ১/৩ খৰচ কৰে। তেওঁৰ ওচৰত কিমান ধন বাকী থাকিব?"
     },
     "options": [
       {
-        "en": "2/15",
-        "as": "২/১৫"
+        "en": "Rs 480",
+        "as": "Rs ৪৮০"
       },
       {
-        "en": "2/5",
-        "as": "২/৫"
+        "en": "Rs 481",
+        "as": "Rs ৪৮১"
       },
       {
-        "en": "1/15",
-        "as": "১/১৫"
+        "en": "Rs 479",
+        "as": "Rs ৪৭৯"
+      },
+      {
+        "en": "Rs 960",
+        "as": "Rs ৯৬০"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Remaining = 1200 x (1 - 2/5) x (1 - 1/3) = Rs 480. Correct answer: Rs 480.",
+      "as": "বাকী = ১২০০ x (১ - ২/৫) x (১ - ১/৩) = ৪৮০ টকা। শুদ্ধ উত্তৰ: Rs ৪৮০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "remaining_frac"
+    ],
+    "_kind": "remaining_frac",
+    "_args": [
+      2,
+      5,
+      1,
+      3,
+      1200
+    ],
+    "id": "fractions-decimals-061"
+  },
+  {
+    "q": {
+      "en": "Simplify: (3/4) / (9/16) / (2/3).",
+      "as": "সৰল কৰা: (৩/৪) / (৯/১৬) / (২/৩)।"
+    },
+    "options": [
+      {
+        "en": "2",
+        "as": "২"
+      },
+      {
+        "en": "4",
+        "as": "৪"
+      },
+      {
+        "en": "1",
+        "as": "১"
       },
       {
         "en": "1/2",
         "as": "১/২"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Remainder after the first spend = 3/5; after spending 1/3 of it, left = 3/5 x 2/3 = 2/5.",
-      "as": "প্ৰথম খৰচৰ পিছত বাকী = ৩/৫; তাৰ ১/৩ খৰচ কৰাৰ পিছত বাকী = ২/৫।"
-    }
+      "en": "Invert the divisors and multiply: 2. Correct answer: 2.",
+      "as": "ভাজকবোৰ ওলোটা কৰি গুণ কৰিলে ২ পোৱা যায়। শুদ্ধ উত্তৰ: ২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "frac_div"
+    ],
+    "_kind": "frac_div",
+    "_args": [
+      3,
+      4,
+      9,
+      16,
+      2,
+      3
+    ],
+    "id": "fractions-decimals-013"
   },
   {
-    "id": "fractions-decimals-044",
     "q": {
-      "en": "Simplify: (1/2 + 1/3) / (1/4).",
-      "as": "সৰল কৰা: (১/২ + ১/৩) / (১/৪)।"
+      "en": "Simplify: (3/5) x (10/9) x (2/3).",
+      "as": "সৰল কৰা: (৩/৫) x (১০/৯) x (২/৩)।"
     },
     "options": [
       {
-        "en": "4",
-        "as": "৪"
+        "en": "4/9",
+        "as": "৪/৯"
       },
       {
-        "en": "20/3",
-        "as": "২০/৩"
+        "en": "8/9",
+        "as": "৮/৯"
       },
       {
-        "en": "10/3",
-        "as": "১০/৩"
+        "en": "2/9",
+        "as": "২/৯"
       },
       {
-        "en": "7/3",
-        "as": "৭/৩"
+        "en": "13/9",
+        "as": "১৩/৯"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "First add the numerator to get 5/6, then multiply by 4/1: the result is 10/3.",
-      "as": "প্ৰথমে লব যোগ কৰিলে ৫/৬ পোৱা যায়, তাৰ পিছত ৪/১ ৰে গুণিলে ১০/৩।"
-    }
+      "en": "Multiply numerators and denominators, then cancel: 4/9. Correct answer: 4/9.",
+      "as": "লব আৰু হৰ গুণ কৰি কাটি দিলে ৪/৯ পোৱা যায়। শুদ্ধ উত্তৰ: ৪/৯।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "frac_mul"
+    ],
+    "_kind": "frac_mul",
+    "_args": [
+      3,
+      5,
+      10,
+      9,
+      2,
+      3
+    ],
+    "id": "fractions-decimals-009"
   },
   {
-    "id": "fractions-decimals-062",
     "q": {
-      "en": "Express the recurring decimal 0.3‾ (i.e. 0.333...) as a fraction in lowest terms.",
-      "as": "পৌনঃপুনিক দশমিক ০.৩‾ (অৰ্থাৎ ০.৩৩৩...) ক লঘিষ্ঠ ৰূপত ভগ্নাংশ হিচাপে প্ৰকাশ কৰা।"
+      "en": "A sum of Rs 1200 is divided between A and B in the ratio 2:3. What is B's share?",
+      "as": "১২০০ টকা A আৰু B ৰ মাজত ২:৩ অনুপাতত ভাগ কৰা হ'ল। B ৰ অংশ কিমান?"
     },
     "options": [
       {
-        "en": "3/10",
-        "as": "৩/১০"
+        "en": "Rs 720",
+        "as": "Rs ৭২০"
       },
+      {
+        "en": "Rs 480",
+        "as": "Rs ৪৮০"
+      },
+      {
+        "en": "Rs 0",
+        "as": "Rs ০"
+      },
+      {
+        "en": "Rs 820",
+        "as": "Rs ৮২০"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "B's share = 1200 x 3/(2+3) = Rs 720. Correct answer: Rs 720.",
+      "as": "B ৰ অংশ = ১২০০ x ৩/(২+৩) = ৭২০ টকা। শুদ্ধ উত্তৰ: Rs ৭২০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "word_share"
+    ],
+    "_kind": "word_share",
+    "_args": [
+      1200,
+      2,
+      5,
+      3,
+      5
+    ],
+    "id": "fractions-decimals-117"
+  },
+  {
+    "q": {
+      "en": "Which of these fractions has a terminating decimal: 3/8, 5/12, 7/15, 2/9?",
+      "as": "এই ভগ্নাংশবোৰৰ কোনটোৰ দশমিক প্ৰকাশ সমাপ্ত হয়: ৩/৮, ৫/১২, ৭/১৫, ২/৯?"
+    },
+    "options": [
       {
         "en": "3/8",
         "as": "৩/৮"
       },
       {
-        "en": "1/3",
-        "as": "১/৩"
+        "en": "5/12",
+        "as": "৫/১২"
       },
       {
-        "en": "4/9",
-        "as": "৪/৯"
+        "en": "7/15",
+        "as": "৭/১৫"
+      },
+      {
+        "en": "2/9",
+        "as": "২/৯"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "For a pure repetend of 1 digits, 0.3‾ = 3/(10^1 - 1) = 3/9 = 1/3.",
-      "as": "১ অংকৰ বিশুদ্ধ পৌনঃপুনিকৰ বাবে ০.৩‾ = ৩/(১০^১ - ১) = ১/৩।"
-    }
+      "en": "3/8 has a denominator with only 2 and 5 as prime factors, so it terminates. Correct answer: 3/8.",
+      "as": "৩/৮ ৰ হৰত কেৱল ২ আৰু ৫ মৌলিক উৎপাদক আছে, সেয়ে দশমিক সমাপ্ত হয়। শুদ্ধ উত্তৰ: ৩/৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "terminating"
+    ],
+    "_kind": "terminating",
+    "_args": [
+      3,
+      8,
+      5,
+      12,
+      7,
+      15,
+      2,
+      9
+    ],
+    "id": "fractions-decimals-093"
   },
   {
-    "id": "fractions-decimals-092",
     "q": {
       "en": "Which of the following fractions lies between 2/3 and 3/4?",
-      "as": "তলৰ কোনটো ভগ্নাংশ ২/৩ আৰু ৩/৪ ৰ মাজত অৱস্থিত?"
+      "as": "তলৰ কোনটো ভগ্নাংশ ২/৩ আৰু ৩/৪ ৰ মাজত আছে?"
     },
     "options": [
       {
-        "en": "1/3",
-        "as": "১/৩"
+        "en": "17/24",
+        "as": "১৭/২৪"
+      },
+      {
+        "en": "17/30",
+        "as": "১৭/৩০"
       },
       {
         "en": "17/20",
         "as": "১৭/২০"
       },
       {
-        "en": "5/7",
-        "as": "৫/৭"
-      },
-      {
-        "en": "2/3",
-        "as": "২/৩"
+        "en": "17/6",
+        "as": "১৭/৬"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "5/7 = 0.7143, which lies between 0.6667 and 0.7500.",
-      "as": "৫/৭ = ০.৭১৪৩, যি ০.৬৬৬৭ আৰু ০.৭৫০০ ৰ মাজত আছে।"
-    }
+      "en": "The midpoint is (2/3 + 3/4)/2 = 17/24. Correct answer: 17/24.",
+      "as": "মধ্যবিন্দু = (২/৩ + ৩/৪)/২ = ১৭/২৪। শুদ্ধ উত্তৰ: ১৭/২৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "between_frac"
+    ],
+    "_kind": "between_frac",
+    "_args": [
+      2,
+      3,
+      3,
+      4
+    ],
+    "id": "fractions-decimals-049"
   },
   {
-    "id": "fractions-decimals-110",
     "q": {
-      "en": "What is the reciprocal of the mixed number 2 3/5?",
-      "as": "মিশ্ৰ সংখ্যা ২ ৩/৫ ৰ প্ৰতিক্ৰম কিমান?"
+      "en": "Express the recurring decimal 0.3... as a fraction in lowest terms.",
+      "as": "পুনৰাবৃত্তি দশমিক ০.৩... ক ন্যূনতম ৰূপত ভগ্নাংশলৈ ৰূপান্তৰ কৰা।"
     },
     "options": [
       {
-        "en": "13/5",
-        "as": "১৩/৫"
+        "en": "1/3",
+        "as": "১/৩"
       },
       {
-        "en": "6/13",
-        "as": "৬/১৩"
+        "en": "3/10",
+        "as": "৩/১০"
       },
+      {
+        "en": "1/30",
+        "as": "১/৩০"
+      },
+      {
+        "en": "4/3",
+        "as": "৪/৩"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Let x = 0.3...; then 10^1x - x gives 1/3. Correct answer: 1/3.",
+      "as": "x = ০.৩... ধৰি ১০^১x - x কৰিলে ১/৩ পোৱা যায়। শুদ্ধ উত্তৰ: ১/৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "rec_to_frac"
+    ],
+    "_kind": "rec_to_frac",
+    "_args": [
+      "3"
+    ],
+    "id": "fractions-decimals-025"
+  },
+  {
+    "q": {
+      "en": "What is the reciprocal of the mixed number 2 3/5?",
+      "as": "২ ৩/৫ মিশ্ৰ সংখ্যাৰ প্ৰতিলোম কিমান?"
+    },
+    "options": [
       {
         "en": "5/13",
         "as": "৫/১৩"
       },
       {
-        "en": "2/3",
-        "as": "২/৩"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "2 3/5 = 13/5, so its reciprocal is 5/13.",
-      "as": "২ ৩/৫ = ১৩/৫, সেয়ে প্ৰতিক্ৰম ৫/১৩।"
-    }
-  },
-  {
-    "id": "fractions-decimals-038",
-    "q": {
-      "en": "Divide: (3/4) / (9/16).",
-      "as": "হৰণ কৰা: (৩/৪) / (৯/১৬)।"
-    },
-    "options": [
-      {
-        "en": "27/64",
-        "as": "২৭/৬৪"
+        "en": "13/5",
+        "as": "১৩/৫"
       },
       {
-        "en": "8/3",
-        "as": "৮/৩"
+        "en": "-13/5",
+        "as": "-১৩/৫"
       },
       {
-        "en": "7/3",
-        "as": "৭/৩"
-      },
-      {
-        "en": "4/3",
-        "as": "৪/৩"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Multiply by the reciprocal: 3/4 x 16/9 = 4/3.",
-      "as": "প্ৰতিক্ৰমেৰে গুণ কৰা: ৩/৪ x ১৬/৯ = ৪/৩।"
-    }
-  },
-  {
-    "id": "fractions-decimals-032",
-    "q": {
-      "en": "Multiply: (3/5) x (10/9).",
-      "as": "গুণ কৰা: (৩/৫) x (১০/৯)।"
-    },
-    "options": [
-      {
-        "en": "2/3",
-        "as": "২/৩"
-      },
-      {
-        "en": "15/23",
-        "as": "১৫/২৩"
-      },
-      {
-        "en": "4/3",
-        "as": "৪/৩"
-      },
-      {
-        "en": "30/47",
-        "as": "৩০/৪৭"
+        "en": "18/13",
+        "as": "১৮/১৩"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Multiply numerators and denominators and cancel: (3 x 10)/(5 x 9) = 2/3.",
-      "as": "লব আৰু হৰ গুণি কটা: (৩ x ১০)/(৫ x ৯) = ২/৩।"
-    }
+      "en": "2 3/5 = 13/5; reciprocal = 5/13. Correct answer: 5/13.",
+      "as": "২ ৩/৫ = ১৩/৫; প্ৰতিলোম = ৫/১৩। শুদ্ধ উত্তৰ: ৫/১৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "reciprocal_mixed"
+    ],
+    "_kind": "reciprocal_mixed",
+    "_args": [
+      2,
+      3,
+      5
+    ],
+    "id": "fractions-decimals-053"
   },
   {
-    "id": "fractions-decimals-026",
     "q": {
-      "en": "Find the difference: 7/8 - 3/5.",
-      "as": "পাৰ্থক্য নিৰ্ণয় কৰা: ৭/৮ - ৩/৫।"
+      "en": "Express the fraction 1/3 as a recurring decimal.",
+      "as": "১/৩ ভগ্নাংশক পুনৰাবৃত্তি দশমিকত প্ৰকাশ কৰা।"
     },
     "options": [
       {
-        "en": "11/40",
-        "as": "১১/৪০"
+        "en": "0.3...",
+        "as": "০.৩..."
       },
       {
-        "en": "4/3",
-        "as": "৪/৩"
+        "en": "0.33...",
+        "as": "০.৩৩..."
       },
       {
-        "en": "11/20",
-        "as": "১১/২০"
+        "en": "0.4...",
+        "as": "০.৪..."
       },
       {
-        "en": "51/40",
-        "as": "৫১/৪০"
+        "en": "0.35...",
+        "as": "০.৩৫..."
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "With a common denominator, 7/8 - 3/5 = 11/40.",
-      "as": "একে হৰত লিখিলে ৭/৮ - ৩/৫ = ১১/৪০।"
-    }
-  },
-  {
-    "id": "fractions-decimals-068",
-    "q": {
-      "en": "Express the fraction 7/8 as a decimal.",
-      "as": "৭/৮ ভগ্নাংশক দশমিকত প্ৰকাশ কৰা।"
+      "en": "Long division repeats the digit 3, so the decimal is 0.3.... Correct answer: 0.3....",
+      "as": "দীঘল বিভাজনত ৩ পুনৰাবৃত্তি হয়, সেয়ে দশমিক ০.৩...। শুদ্ধ উত্তৰ: ০.৩...।"
     },
-    "options": [
-      {
-        "en": "0.885",
-        "as": "০.৮৮৫"
-      },
-      {
-        "en": "0.865",
-        "as": "০.৮৬৫"
-      },
-      {
-        "en": "0.975",
-        "as": "০.৯৭৫"
-      },
-      {
-        "en": "0.875",
-        "as": "০.৮৭৫"
-      }
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "frac_to_rec_decimal"
     ],
-    "correct": 3,
-    "explanation": {
-      "en": "Divide the numerator by the denominator: 7 / 8 = 0.875.",
-      "as": "লবক হৰেৰে হৰণ কৰিলে ৭ / ৮ = ০.৮৭৫।"
-    }
-  },
-  {
-    "id": "fractions-decimals-020",
-    "q": {
-      "en": "Find the sum: 3/4 + 5/6.",
-      "as": "যোগফল নিৰ্ণয় কৰা: ৩/৪ + ৫/৬।"
-    },
-    "options": [
-      {
-        "en": "4/5",
-        "as": "৪/৫"
-      },
-      {
-        "en": "19/6",
-        "as": "১৯/৬"
-      },
-      {
-        "en": "7/12",
-        "as": "৭/১২"
-      },
-      {
-        "en": "19/12",
-        "as": "১৯/১২"
-      }
+    "_kind": "frac_to_rec_decimal",
+    "_args": [
+      1,
+      3,
+      "3"
     ],
-    "correct": 3,
-    "explanation": {
-      "en": "With a common denominator the two fractions add to 19/12.",
-      "as": "৪ আৰু ৬ ৰ ল.সা.গু. লৈ দুয়োটা ভগ্নাংশ একে হৰত লিখি যোগ কৰিলে ৩/৪ + ৫/৬ = ১৯/১২।"
-    }
+    "id": "fractions-decimals-037"
   },
   {
-    "id": "fractions-decimals-074",
     "q": {
-      "en": "Evaluate: 12.45 + 7.8.",
-      "as": "মান নিৰ্ণয় কৰা: ১২.৪৫ + ৭.৮।"
+      "en": "Express the decimal 0.375 as a fraction in lowest terms.",
+      "as": "০.৩৭৫ দশমিকক ন্যূনতম ৰূপত ভগ্নাংশলৈ ৰূপান্তৰ কৰা।"
     },
     "options": [
       {
-        "en": "20.25",
-        "as": "২০.২৫"
+        "en": "3/8",
+        "as": "৩/৮"
       },
       {
-        "en": "4.65",
-        "as": "৪.৬৫"
+        "en": "19/50",
+        "as": "১৯/৫০"
       },
       {
-        "en": "20.35",
-        "as": "২০.৩৫"
+        "en": "11/8",
+        "as": "১১/৮"
       },
       {
-        "en": "20.24",
-        "as": "২০.২৪"
+        "en": "-5/8",
+        "as": "-৫/৮"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Line up the decimal points: 12.45 + 7.8 = 20.25.",
-      "as": "দশমিক বিন্দু একে শাৰীত ৰাখি ১২.৪৫ + ৭.৮ = ২০.২৫।"
-    }
+      "en": "Write over 10^3 and cancel: 3/8. Correct answer: 3/8.",
+      "as": "১০^৩ ৰ ওপৰত লিখি কাটি দিলে ৩/৮ পোৱা যায়। শুদ্ধ উত্তৰ: ৩/৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "dec_to_frac"
+    ],
+    "_kind": "dec_to_frac",
+    "_args": [
+      0.375
+    ],
+    "id": "fractions-decimals-077"
   },
   {
-    "id": "fractions-decimals-086",
     "q": {
-      "en": "Arrange the decimals 0.3, 0.29, 0.301 in ascending order.",
-      "as": "০.৩, ০.২৯, ০.৩০১ দশমিক সংখ্যাসমূহ আৰোহী ক্ৰমত সজোৱা।"
+      "en": "Find x if 2/3 : x = 4/5.",
+      "as": "২/৩ : x = ৪/৫ হ'লে x নিৰ্ণয় কৰা।"
     },
     "options": [
+      {
+        "en": "5/6",
+        "as": "৫/৬"
+      },
+      {
+        "en": "11/6",
+        "as": "১১/৬"
+      },
+      {
+        "en": "-1/6",
+        "as": "-১/৬"
+      },
+      {
+        "en": "8/15",
+        "as": "৮/১৫"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Cross-multiply: x = (2/3) x (5/4) = 5/6. Correct answer: 5/6.",
+      "as": "ক্ৰছ-গুণ কৰিলে x = (২/৩) x (৫/৪) = ৫/৬। শুদ্ধ উত্তৰ: ৫/৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "proportion_frac"
+    ],
+    "_kind": "proportion_frac",
+    "_args": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "id": "fractions-decimals-101"
+  },
+  {
+    "q": {
+      "en": "Solve for x: x + 2/3 = 7/8.",
+      "as": "x ৰ বাবে সমাধান কৰা: x + ২/৩ = ৭/৮।"
+    },
+    "options": [
+      {
+        "en": "5/24",
+        "as": "৫/২৪"
+      },
+      {
+        "en": "29/24",
+        "as": "২৯/২৪"
+      },
+      {
+        "en": "-19/24",
+        "as": "-১৯/২৪"
+      },
+      {
+        "en": "9/11",
+        "as": "৯/১১"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "x = 7/8 - 2/3 = 5/24. Correct answer: 5/24.",
+      "as": "x = ৭/৮ - ২/৩ = ৫/২৪। শুদ্ধ উত্তৰ: ৫/২৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "frac_equation"
+    ],
+    "_kind": "frac_equation",
+    "_args": [
+      2,
+      3,
+      7,
+      8
+    ],
+    "id": "fractions-decimals-097"
+  },
+  {
+    "q": {
+      "en": "Evaluate: 12.45 + 7.8 - 3.25.",
+      "as": "মান নিৰ্ণয় কৰা: ১২.৪৫ + ৭.৮ - ৩.২৫।"
+    },
+    "options": [
+      {
+        "en": "17",
+        "as": "১৭"
+      },
+      {
+        "en": "23.5",
+        "as": "২৩.৫"
+      },
+      {
+        "en": "1.4",
+        "as": "১.৪"
+      },
+      {
+        "en": "17.1",
+        "as": "১৭.১"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Align the decimal points and compute: 17. Correct answer: 17.",
+      "as": "দশমিক বিন্দু মিলাই হিচাপ কৰিলে ১৭ পোৱা যায়। শুদ্ধ উত্তৰ: ১৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Decimal",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "dec_add_sub"
+    ],
+    "_kind": "dec_add_sub",
+    "_args": [
+      12.45,
+      7.8,
+      3.25
+    ],
+    "id": "fractions-decimals-065"
+  },
+  {
+    "q": {
+      "en": "What is 2/3 of 3/4?",
+      "as": "৩/৪ ৰ ২/৩ কিমান?"
+    },
+    "options": [
+      {
+        "en": "1/2",
+        "as": "১/২"
+      },
+      {
+        "en": "3/2",
+        "as": "৩/২"
+      },
+      {
+        "en": "-1/2",
+        "as": "-১/২"
+      },
+      {
+        "en": "5/7",
+        "as": "৫/৭"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Multiply the two fractions: 1/2. Correct answer: 1/2.",
+      "as": "দুয়োটা ভগ্নাংশ গুণ কৰিলে ১/২ পোৱা যায়। শুদ্ধ উত্তৰ: ১/২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "frac_of_frac"
+    ],
+    "_kind": "frac_of_frac",
+    "_args": [
+      2,
+      3,
+      3,
+      4
+    ],
+    "id": "fractions-decimals-105"
+  },
+  {
+    "q": {
+      "en": "Arrange the decimals 0.3, 0.29 and 0.301 in ascending order.",
+      "as": "০.৩, ০.২৯ আৰু ০.৩০১ দশমিকক ঊৰ্ধ্বক্ৰমত সজাই লিখা।"
+    },
+    "options": [
+      {
+        "en": "0.29 < 0.3 < 0.301",
+        "as": "০.২৯ < ০.৩ < ০.৩০১"
+      },
       {
         "en": "0.3 < 0.29 < 0.301",
         "as": "০.৩ < ০.২৯ < ০.৩০১"
@@ -347,50 +623,111 @@
       {
         "en": "0.29 < 0.301 < 0.3",
         "as": "০.২৯ < ০.৩০১ < ০.৩"
-      },
-      {
-        "en": "0.29 < 0.3 < 0.301",
-        "as": "০.২৯ < ০.৩ < ০.৩০১"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Comparing place by place: 0.29 < 0.3 < 0.301.",
-      "as": "স্থান অনুসৰি তুলনা কৰিলে: ০.২৯ < ০.৩ < ০.৩০১।"
-    }
+      "en": "Compare place values; ascending order is 0.29 < 0.3 < 0.301. Correct answer: 0.29 < 0.3 < 0.301.",
+      "as": "স্থানীয় মান তুলনা কৰিলে ঊৰ্ধ্বক্ৰম ০.২৯ < ০.৩ < ০.৩০১। শুদ্ধ উত্তৰ: ০.২৯ < ০.৩ < ০.৩০১।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Decimal",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "order_dec"
+    ],
+    "_kind": "order_dec",
+    "_args": [
+      0.3,
+      0.29,
+      0.301
+    ],
+    "id": "fractions-decimals-085"
   },
   {
-    "id": "fractions-decimals-050",
     "q": {
-      "en": "What is 3/5 of 250?",
-      "as": "২৫০ ৰ ৩/৫ কিমান?"
+      "en": "Evaluate: 1.5 x 2.4 + 0.6.",
+      "as": "মান নিৰ্ণয় কৰা: ১.৫ x ২.৪ + ০.৬।"
     },
     "options": [
       {
-        "en": "100",
-        "as": "১০০"
+        "en": "4.2",
+        "as": "৪.২"
       },
       {
-        "en": "150",
-        "as": "১৫০"
+        "en": "3",
+        "as": "৩"
       },
       {
-        "en": "153",
-        "as": "১৫৩"
+        "en": "4.5",
+        "as": "৪.৫"
       },
       {
-        "en": "145",
-        "as": "১৪৫"
+        "en": "4.3",
+        "as": "৪.৩"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "3/5 of 250 = (3 x 250) / 5 = 150.",
-      "as": "২৫০ ৰ ৩/৫ = (৩ x ২৫০) / ৫ = ১৫০।"
-    }
+      "en": "Multiply first, then add: 4.2. Correct answer: 4.2.",
+      "as": "প্ৰথম গুণ কৰি তাৰ পিছত যোগ কৰিলে ৪.২ পোৱা যায়। শুদ্ধ উত্তৰ: ৪.২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Decimal",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "decimal_expression"
+    ],
+    "_kind": "decimal_expression",
+    "_args": [
+      1.5,
+      2.4,
+      0.6
+    ],
+    "id": "fractions-decimals-113"
   },
   {
-    "id": "fractions-decimals-080",
+    "q": {
+      "en": "Evaluate: 4.5 / 0.9.",
+      "as": "মান নিৰ্ণয় কৰা: ৪.৫ / ০.৯।"
+    },
+    "options": [
+      {
+        "en": "5",
+        "as": "৫"
+      },
+      {
+        "en": "4.05",
+        "as": "৪.০৫"
+      },
+      {
+        "en": "0.2",
+        "as": "০.২"
+      },
+      {
+        "en": "5.1",
+        "as": "৫.১"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Shift the decimal point in both numbers and divide: 5. Correct answer: 5.",
+      "as": "দুয়োটা সংখ্যাত দশমিক বিন্দু স্থানান্তৰ কৰি ভাগ কৰিলে ৫ পোৱা যায়। শুদ্ধ উত্তৰ: ৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Decimal",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "dec_div"
+    ],
+    "_kind": "dec_div",
+    "_args": [
+      4.5,
+      0.9
+    ],
+    "id": "fractions-decimals-073"
+  },
+  {
     "q": {
       "en": "Evaluate: 2.5 x 1.6.",
       "as": "মান নিৰ্ণয় কৰা: ২.৫ x ১.৬।"
@@ -401,68 +738,49 @@
         "as": "৪"
       },
       {
-        "en": "1.5625",
-        "as": "১.৫৬২৫"
+        "en": "40",
+        "as": "৪০"
       },
       {
-        "en": "5",
-        "as": "৫"
+        "en": "0.4",
+        "as": "০.৪"
       },
       {
-        "en": "3.9",
-        "as": "৩.৯"
+        "en": "4.1",
+        "as": "৪.১"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "2.5 x 1.6 = 4.",
-      "as": "২.৫ x ১.৬ = ৪।"
-    }
-  },
-  {
-    "id": "fractions-decimals-002",
-    "q": {
-      "en": "Compare the fractions 3/4 and 5/7. Which relation is correct?",
-      "as": "৩/৪ আৰু ৫/৭ ভগ্নাংশ দুটা তুলনা কৰা। কোনটো সম্পৰ্ক শুদ্ধ?"
+      "en": "Multiply ignoring the decimal, then place the decimal point: 4. Correct answer: 4.",
+      "as": "দশমিক নধৰি গুণ কৰি পিছত দশমিক বিন্দু স্থাপন কৰিলে ৪ পোৱা যায়। শুদ্ধ উত্তৰ: ৪।"
     },
-    "options": [
-      {
-        "en": "3/4 < 5/7",
-        "as": "৩/৪ < ৫/৭"
-      },
-      {
-        "en": "3/4 > 5/7",
-        "as": "৩/৪ > ৫/৭"
-      },
-      {
-        "en": "3/4 = 5/7",
-        "as": "৩/৪ = ৫/৭"
-      },
-      {
-        "en": "5/7 > 3/4",
-        "as": "৫/৭ > ৩/৪"
-      }
+    "source": "https://en.wikipedia.org/wiki/Decimal",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "dec_mul"
     ],
-    "correct": 1,
-    "explanation": {
-      "en": "Cross-multiply: 3 x 7 = 21 and 5 x 4 = 20; so 3/4 > 5/7.",
-      "as": "ক্ৰছ-গুণ কৰিলে ৩ x ৭ = ২১ আৰু ৫ x ৪ = ২০; সেয়ে ৩/৪ > ৫/৭।"
-    }
+    "_kind": "dec_mul",
+    "_args": [
+      2.5,
+      1.6
+    ],
+    "id": "fractions-decimals-069"
   },
   {
-    "id": "fractions-decimals-008",
     "q": {
-      "en": "Arrange the fractions 2/3, 3/5, 5/8 in ascending order.",
-      "as": "২/৩, ৩/৫, ৫/৮ ভগ্নাংশসমূহ আৰোহী ক্ৰমত সজোৱা।"
+      "en": "Arrange the fractions 2/3, 3/5 and 5/8 in ascending order.",
+      "as": "২/৩, ৩/৫ আৰু ৫/৮ ভগ্নাংশক ঊৰ্ধ্বক্ৰমত সজাই লিখা।"
     },
     "options": [
-      {
-        "en": "2/3 < 3/5 < 5/8",
-        "as": "২/৩ < ৩/৫ < ৫/৮"
-      },
       {
         "en": "3/5 < 5/8 < 2/3",
         "as": "৩/৫ < ৫/৮ < ২/৩"
+      },
+      {
+        "en": "2/3 < 3/5 < 5/8",
+        "as": "২/৩ < ৩/৫ < ৫/৮"
       },
       {
         "en": "2/3 < 5/8 < 3/5",
@@ -473,150 +791,397 @@
         "as": "৩/৫ < ২/৩ < ৫/৮"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Converting to decimals gives 3/5 < 5/8 < 2/3.",
-      "as": "দশমিকলৈ ৰূপান্তৰ কৰিলে ৩/৫ < ৫/৮ < ২/৩ পোৱা যায়।"
-    }
+      "en": "Convert to decimals or like fractions; ascending order is 3/5 < 5/8 < 2/3. Correct answer: 3/5 < 5/8 < 2/3.",
+      "as": "দশমিক বা সমান হৰলৈ ৰূপান্তৰ কৰিলে ঊৰ্ধ্বক্ৰম ৩/৫ < ৫/৮ < ২/৩। শুদ্ধ উত্তৰ: ৩/৫ < ৫/৮ < ২/৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "order_frac"
+    ],
+    "_kind": "order_frac",
+    "_args": [
+      2,
+      3,
+      3,
+      5,
+      5,
+      8
+    ],
+    "id": "fractions-decimals-045"
   },
   {
-    "id": "fractions-decimals-001",
     "q": {
-      "en": "Convert the fraction 3/8 into a decimal.",
-      "as": "৩/৮ ভগ্নাংশক দশমিকত প্ৰকাশ কৰা।"
+      "en": "Compare the fractions 3/4 and 5/7. Which relation is correct?",
+      "as": "৩/৪ আৰু ৫/৭ ভগ্নাংশ দুটা তুলনা কৰা। কোনটো সম্পৰ্ক শুদ্ধ?"
     },
     "options": [
       {
-        "en": "0.38",
-        "as": "০.৩৮"
+        "en": ">",
+        "as": ">"
       },
       {
-        "en": "0.375",
-        "as": "০.৩৭৫"
+        "en": "<",
+        "as": "<"
       },
       {
-        "en": "0.35",
-        "as": "০.৩৫"
+        "en": "=",
+        "as": "="
       },
       {
-        "en": "0.3",
-        "as": "০.৩"
+        "en": "Cannot be determined",
+        "as": "Cannot be determined"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "3 / 8 = 0.375.",
-      "as": "৩ / ৮ = ০.৩৭৫।"
-    }
+      "en": "Cross-multiply: 3 x 7 > 5 x 4, so >. Correct answer: >.",
+      "as": "ক্ৰছ-গুণ কৰিলে ৩ x ৭ > ৫ x ৪, সেয়ে >। শুদ্ধ উত্তৰ: >।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "compare_frac"
+    ],
+    "_kind": "compare_frac",
+    "_args": [
+      3,
+      4,
+      5,
+      7
+    ],
+    "id": "fractions-decimals-041"
   },
   {
-    "id": "fractions-decimals-116",
     "q": {
       "en": "Compare the decimals 0.7 and 0.68. Which relation is correct?",
-      "as": "০.৭ আৰু ০.৬৮ দশমিক দুটা তুলনা কৰা। কোনটো সম্পৰ্ক শুদ্ধ?"
+      "as": "০.৭ আৰু ০.৬৮ দশমিক তুলনা কৰা। কোনটো সম্পৰ্ক শুদ্ধ?"
     },
     "options": [
       {
-        "en": "0.7 < 0.68",
-        "as": "০.৭ < ০.৬৮"
+        "en": ">",
+        "as": ">"
       },
       {
-        "en": "0.7 = 0.68",
-        "as": "০.৭ = ০.৬৮"
+        "en": "<",
+        "as": "<"
       },
       {
-        "en": "0.68 > 0.7",
-        "as": "০.৬৮ > ০.৭"
+        "en": "=",
+        "as": "="
       },
       {
-        "en": "0.7 > 0.68",
-        "as": "০.৭ > ০.৬৮"
+        "en": "Cannot be determined",
+        "as": "Cannot be determined"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Compare digit by digit; the correct relation is >. Correct answer: >.",
+      "as": "অংক অনুসৰি তুলনা কৰিলে শুদ্ধ সম্পৰ্ক >। শুদ্ধ উত্তৰ: >।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Decimal",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "dec_cmp"
+    ],
+    "_kind": "dec_cmp",
+    "_args": [
+      0.7,
+      0.68
+    ],
+    "id": "fractions-decimals-089"
+  },
+  {
+    "q": {
+      "en": "A man spends 3/7 of Rs 2100 and then 1/2 of the remainder. How much money is left?",
+      "as": "এজন মানুহে ২১০০ টকাৰ ৩/৭ খৰচ কৰি বাকী থকা ধনৰ ১/২ খৰচ কৰে। তেওঁৰ ওচৰত কিমান ধন বাকী থাকিব?"
+    },
+    "options": [
+      {
+        "en": "Rs 601",
+        "as": "Rs ৬০১"
+      },
+      {
+        "en": "Rs 599",
+        "as": "Rs ৫৯৯"
+      },
+      {
+        "en": "Rs 1200",
+        "as": "Rs ১২০০"
+      },
+      {
+        "en": "Rs 600",
+        "as": "Rs ৬০০"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Writing both with the same number of decimal places, 0.7 > 0.68.",
-      "as": "দুয়োটাক একে দশমিক স্থানলৈ লিখিলে ০.৭ > ০.৬৮।"
-    }
+      "en": "Remaining = 2100 x (1 - 3/7) x (1 - 1/2) = Rs 600. Correct answer: Rs 600.",
+      "as": "বাকী = ২১০০ x (১ - ৩/৭) x (১ - ১/২) = ৬০০ টকা। শুদ্ধ উত্তৰ: Rs ৬০০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "remaining_frac"
+    ],
+    "_kind": "remaining_frac",
+    "_args": [
+      3,
+      7,
+      1,
+      2,
+      2100
+    ],
+    "id": "fractions-decimals-062"
   },
   {
-    "id": "fractions-decimals-105",
     "q": {
-      "en": "A man spends 3/7 of his money and then 1/2 of the remainder. What fraction of the original money is left?",
-      "as": "এজন মানুহে তেওঁৰ ধনৰ ৩/৭ খৰচ কৰি তাৰ পিছত বাকী থকা ধনৰ ১/২ খৰচ কৰে। মূল ধনৰ কিমান অংশ বাকী থাকিল?"
+      "en": "Simplify: (5/6) / (10/21) / (7/9).",
+      "as": "সৰল কৰা: (৫/৬) / (১০/২১) / (৭/৯)।"
     },
     "options": [
       {
-        "en": "3/14",
-        "as": "৩/১৪"
+        "en": "9/2",
+        "as": "৯/২"
       },
       {
-        "en": "1/14",
-        "as": "১/১৪"
+        "en": "9/8",
+        "as": "৯/৮"
       },
       {
-        "en": "3/7",
-        "as": "৩/৭"
+        "en": "4/9",
+        "as": "৪/৯"
       },
       {
-        "en": "2/7",
-        "as": "২/৭"
+        "en": "9/4",
+        "as": "৯/৪"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Remainder after the first spend = 4/7; after spending 1/2 of it, left = 4/7 x 1/2 = 2/7.",
-      "as": "প্ৰথম খৰচৰ পিছত বাকী = ৪/৭; তাৰ ১/২ খৰচ কৰাৰ পিছত বাকী = ২/৭।"
-    }
+      "en": "Invert the divisors and multiply: 9/4. Correct answer: 9/4.",
+      "as": "ভাজকবোৰ ওলোটা কৰি গুণ কৰিলে ৯/৪ পোৱা যায়। শুদ্ধ উত্তৰ: ৯/৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "frac_div"
+    ],
+    "_kind": "frac_div",
+    "_args": [
+      5,
+      6,
+      10,
+      21,
+      7,
+      9
+    ],
+    "id": "fractions-decimals-014"
   },
   {
-    "id": "fractions-decimals-045",
     "q": {
-      "en": "Simplify: (2/3 + 3/4) / (5/6).",
-      "as": "সৰল কৰা: (২/৩ + ৩/৪) / (৫/৬)।"
+      "en": "Simplify: (4/7) x (21/8) x (5/6).",
+      "as": "সৰল কৰা: (৪/৭) x (২১/৮) x (৫/৬)।"
     },
     "options": [
       {
-        "en": "2",
-        "as": "২"
+        "en": "5/2",
+        "as": "৫/২"
       },
       {
-        "en": "17/10",
-        "as": "১৭/১০"
+        "en": "5/8",
+        "as": "৫/৮"
       },
       {
-        "en": "17/5",
-        "as": "১৭/৫"
+        "en": "9/4",
+        "as": "৯/৪"
       },
       {
-        "en": "7/10",
-        "as": "৭/১০"
+        "en": "5/4",
+        "as": "৫/৪"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "First add the numerator to get 17/12, then multiply by 6/5: the result is 17/10.",
-      "as": "প্ৰথমে লব যোগ কৰিলে ১৭/১২ পোৱা যায়, তাৰ পিছত ৬/৫ ৰে গুণিলে ১৭/১০।"
-    }
+      "en": "Multiply numerators and denominators, then cancel: 5/4. Correct answer: 5/4.",
+      "as": "লব আৰু হৰ গুণ কৰি কাটি দিলে ৫/৪ পোৱা যায়। শুদ্ধ উত্তৰ: ৫/৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "frac_mul"
+    ],
+    "_kind": "frac_mul",
+    "_args": [
+      4,
+      7,
+      21,
+      8,
+      5,
+      6
+    ],
+    "id": "fractions-decimals-010"
   },
   {
-    "id": "fractions-decimals-063",
     "q": {
-      "en": "Express the recurring decimal 0.6‾ (i.e. 0.666...) as a fraction in lowest terms.",
-      "as": "পৌনঃপুনিক দশমিক ০.৬‾ (অৰ্থাৎ ০.৬৬৬...) ক লঘিষ্ঠ ৰূপত ভগ্নাংশ হিচাপে প্ৰকাশ কৰা।"
+      "en": "A sum of Rs 2100 is divided between A and B in the ratio 3:4. What is B's share?",
+      "as": "২১০০ টকা A আৰু B ৰ মাজত ৩:৪ অনুপাতত ভাগ কৰা হ'ল। B ৰ অংশ কিমান?"
     },
     "options": [
       {
-        "en": "6/10",
-        "as": "৬/১০"
+        "en": "Rs 900",
+        "as": "Rs ৯০০"
       },
       {
-        "en": "6/8",
-        "as": "৬/৮"
+        "en": "Rs 0",
+        "as": "Rs ০"
       },
       {
-        "en": "7/9",
-        "as": "৭/৯"
+        "en": "Rs 1300",
+        "as": "Rs ১৩০০"
+      },
+      {
+        "en": "Rs 1200",
+        "as": "Rs ১২০০"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "B's share = 2100 x 4/(3+4) = Rs 1200. Correct answer: Rs 1200.",
+      "as": "B ৰ অংশ = ২১০০ x ৪/(৩+৪) = ১২০০ টকা। শুদ্ধ উত্তৰ: Rs ১২০০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "word_share"
+    ],
+    "_kind": "word_share",
+    "_args": [
+      2100,
+      3,
+      7,
+      4,
+      7
+    ],
+    "id": "fractions-decimals-118"
+  },
+  {
+    "q": {
+      "en": "Which of these fractions has a terminating decimal: 7/16, 5/6, 4/9, 11/15?",
+      "as": "এই ভগ্নাংশবোৰৰ কোনটোৰ দশমিক প্ৰকাশ সমাপ্ত হয়: ৭/১৬, ৫/৬, ৪/৯, ১১/১৫?"
+    },
+    "options": [
+      {
+        "en": "5/6",
+        "as": "৫/৬"
+      },
+      {
+        "en": "4/9",
+        "as": "৪/৯"
+      },
+      {
+        "en": "11/15",
+        "as": "১১/১৫"
+      },
+      {
+        "en": "7/16",
+        "as": "৭/১৬"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "7/16 has a denominator with only 2 and 5 as prime factors, so it terminates. Correct answer: 7/16.",
+      "as": "৭/১৬ ৰ হৰত কেৱল ২ আৰু ৫ মৌলিক উৎপাদক আছে, সেয়ে দশমিক সমাপ্ত হয়। শুদ্ধ উত্তৰ: ৭/১৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "terminating"
+    ],
+    "_kind": "terminating",
+    "_args": [
+      7,
+      16,
+      5,
+      6,
+      4,
+      9,
+      11,
+      15
+    ],
+    "id": "fractions-decimals-094"
+  },
+  {
+    "q": {
+      "en": "Which of the following fractions lies between 3/5 and 2/3?",
+      "as": "তলৰ কোনটো ভগ্নাংশ ৩/৫ আৰু ২/৩ ৰ মাজত আছে?"
+    },
+    "options": [
+      {
+        "en": "1/2",
+        "as": "১/২"
+      },
+      {
+        "en": "23/30",
+        "as": "২৩/৩০"
+      },
+      {
+        "en": "38/15",
+        "as": "৩৮/১৫"
+      },
+      {
+        "en": "19/30",
+        "as": "১৯/৩০"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The midpoint is (3/5 + 2/3)/2 = 19/30. Correct answer: 19/30.",
+      "as": "মধ্যবিন্দু = (৩/৫ + ২/৩)/২ = ১৯/৩০। শুদ্ধ উত্তৰ: ১৯/৩০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "between_frac"
+    ],
+    "_kind": "between_frac",
+    "_args": [
+      3,
+      5,
+      2,
+      3
+    ],
+    "id": "fractions-decimals-050"
+  },
+  {
+    "q": {
+      "en": "Express the recurring decimal 0.6... as a fraction in lowest terms.",
+      "as": "পুনৰাবৃত্তি দশমিক ০.৬... ক ন্যূনতম ৰূপত ভগ্নাংশলৈ ৰূপান্তৰ কৰা।"
+    },
+    "options": [
+      {
+        "en": "3/5",
+        "as": "৩/৫"
+      },
+      {
+        "en": "1/15",
+        "as": "১/১৫"
+      },
+      {
+        "en": "5/3",
+        "as": "৫/৩"
       },
       {
         "en": "2/3",
@@ -625,45 +1190,25 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "For a pure repetend of 1 digits, 0.6‾ = 6/(10^1 - 1) = 6/9 = 2/3.",
-      "as": "১ অংকৰ বিশুদ্ধ পৌনঃপুনিকৰ বাবে ০.৬‾ = ৬/(১০^১ - ১) = ২/৩।"
-    }
-  },
-  {
-    "id": "fractions-decimals-093",
-    "q": {
-      "en": "Which of the following fractions lies between 3/5 and 2/3?",
-      "as": "তলৰ কোনটো ভগ্নাংশ ৩/৫ আৰু ২/৩ ৰ মাজত অৱস্থিত?"
+      "en": "Let x = 0.6...; then 10^1x - x gives 2/3. Correct answer: 2/3.",
+      "as": "x = ০.৬... ধৰি ১০^১x - x কৰিলে ২/৩ পোৱা যায়। শুদ্ধ উত্তৰ: ২/৩।"
     },
-    "options": [
-      {
-        "en": "3/10",
-        "as": "৩/১০"
-      },
-      {
-        "en": "5/8",
-        "as": "৫/৮"
-      },
-      {
-        "en": "23/30",
-        "as": "২৩/৩০"
-      },
-      {
-        "en": "3/5",
-        "as": "৩/৫"
-      }
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "rec_to_frac"
     ],
-    "correct": 1,
-    "explanation": {
-      "en": "5/8 = 0.6250, which lies between 0.6000 and 0.6667.",
-      "as": "৫/৮ = ০.৬২৫০, যি ০.৬০০০ আৰু ০.৬৬৬৭ ৰ মাজত আছে।"
-    }
+    "_kind": "rec_to_frac",
+    "_args": [
+      "6"
+    ],
+    "id": "fractions-decimals-026"
   },
   {
-    "id": "fractions-decimals-111",
     "q": {
       "en": "What is the reciprocal of the mixed number 3 2/7?",
-      "as": "মিশ্ৰ সংখ্যা ৩ ২/৭ ৰ প্ৰতিক্ৰম কিমান?"
+      "as": "৩ ২/৭ মিশ্ৰ সংখ্যাৰ প্ৰতিলোম কিমান?"
     },
     "options": [
       {
@@ -671,12 +1216,12 @@
         "as": "২৩/৭"
       },
       {
-        "en": "8/23",
-        "as": "৮/২৩"
+        "en": "-23/7",
+        "as": "-২৩/৭"
       },
       {
-        "en": "3/2",
-        "as": "৩/২"
+        "en": "30/23",
+        "as": "৩০/২৩"
       },
       {
         "en": "7/23",
@@ -685,45 +1230,237 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "3 2/7 = 23/7, so its reciprocal is 7/23.",
-      "as": "৩ ২/৭ = ২৩/৭, সেয়ে প্ৰতিক্ৰম ৭/২৩।"
-    }
+      "en": "3 2/7 = 23/7; reciprocal = 7/23. Correct answer: 7/23.",
+      "as": "৩ ২/৭ = ২৩/৭; প্ৰতিলোম = ৭/২৩। শুদ্ধ উত্তৰ: ৭/২৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "reciprocal_mixed"
+    ],
+    "_kind": "reciprocal_mixed",
+    "_args": [
+      3,
+      2,
+      7
+    ],
+    "id": "fractions-decimals-054"
   },
   {
-    "id": "fractions-decimals-039",
     "q": {
-      "en": "Divide: (5/6) / (10/21).",
-      "as": "হৰণ কৰা: (৫/৬) / (১০/২১)।"
+      "en": "Express the fraction 2/3 as a recurring decimal.",
+      "as": "২/৩ ভগ্নাংশক পুনৰাবৃত্তি দশমিকত প্ৰকাশ কৰা।"
     },
     "options": [
       {
-        "en": "7/4",
-        "as": "৭/৪"
+        "en": "0.66...",
+        "as": "০.৬৬..."
       },
       {
-        "en": "25/63",
-        "as": "২৫/৬৩"
+        "en": "0.7...",
+        "as": "০.৭..."
       },
       {
-        "en": "7/2",
-        "as": "৭/২"
+        "en": "0.65...",
+        "as": "০.৬৫..."
       },
       {
-        "en": "11/4",
-        "as": "১১/৪"
+        "en": "0.6...",
+        "as": "০.৬..."
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Multiply by the reciprocal: 5/6 x 21/10 = 7/4.",
-      "as": "প্ৰতিক্ৰমেৰে গুণ কৰা: ৫/৬ x ২১/১০ = ৭/৪।"
-    }
+      "en": "Long division repeats the digit 6, so the decimal is 0.6.... Correct answer: 0.6....",
+      "as": "দীঘল বিভাজনত ৬ পুনৰাবৃত্তি হয়, সেয়ে দশমিক ০.৬...। শুদ্ধ উত্তৰ: ০.৬...।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "frac_to_rec_decimal"
+    ],
+    "_kind": "frac_to_rec_decimal",
+    "_args": [
+      2,
+      3,
+      "6"
+    ],
+    "id": "fractions-decimals-038"
   },
   {
-    "id": "fractions-decimals-033",
     "q": {
-      "en": "Multiply: (4/7) x (21/8).",
-      "as": "গুণ কৰা: (৪/৭) x (২১/৮)।"
+      "en": "Express the decimal 0.625 as a fraction in lowest terms.",
+      "as": "০.৬২৫ দশমিকক ন্যূনতম ৰূপত ভগ্নাংশলৈ ৰূপান্তৰ কৰা।"
+    },
+    "options": [
+      {
+        "en": "31/50",
+        "as": "৩১/৫০"
+      },
+      {
+        "en": "13/8",
+        "as": "১৩/৮"
+      },
+      {
+        "en": "-3/8",
+        "as": "-৩/৮"
+      },
+      {
+        "en": "5/8",
+        "as": "৫/৮"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Write over 10^3 and cancel: 5/8. Correct answer: 5/8.",
+      "as": "১০^৩ ৰ ওপৰত লিখি কাটি দিলে ৫/৮ পোৱা যায়। শুদ্ধ উত্তৰ: ৫/৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "dec_to_frac"
+    ],
+    "_kind": "dec_to_frac",
+    "_args": [
+      0.625
+    ],
+    "id": "fractions-decimals-078"
+  },
+  {
+    "q": {
+      "en": "Find x if 3/5 : x = 6/7.",
+      "as": "৩/৫ : x = ৬/৭ হ'লে x নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "17/10",
+        "as": "১৭/১০"
+      },
+      {
+        "en": "-3/10",
+        "as": "-৩/১০"
+      },
+      {
+        "en": "18/35",
+        "as": "১৮/৩৫"
+      },
+      {
+        "en": "7/10",
+        "as": "৭/১০"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Cross-multiply: x = (3/5) x (7/6) = 7/10. Correct answer: 7/10.",
+      "as": "ক্ৰছ-গুণ কৰিলে x = (৩/৫) x (৭/৬) = ৭/১০। শুদ্ধ উত্তৰ: ৭/১০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "proportion_frac"
+    ],
+    "_kind": "proportion_frac",
+    "_args": [
+      3,
+      5,
+      6,
+      7
+    ],
+    "id": "fractions-decimals-102"
+  },
+  {
+    "q": {
+      "en": "Solve for x: x + 3/5 = 9/10.",
+      "as": "x ৰ বাবে সমাধান কৰা: x + ৩/৫ = ৯/১০।"
+    },
+    "options": [
+      {
+        "en": "13/10",
+        "as": "১৩/১০"
+      },
+      {
+        "en": "-7/10",
+        "as": "-৭/১০"
+      },
+      {
+        "en": "4/5",
+        "as": "৪/৫"
+      },
+      {
+        "en": "3/10",
+        "as": "৩/১০"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "x = 9/10 - 3/5 = 3/10. Correct answer: 3/10.",
+      "as": "x = ৯/১০ - ৩/৫ = ৩/১০। শুদ্ধ উত্তৰ: ৩/১০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "frac_equation"
+    ],
+    "_kind": "frac_equation",
+    "_args": [
+      3,
+      5,
+      9,
+      10
+    ],
+    "id": "fractions-decimals-098"
+  },
+  {
+    "q": {
+      "en": "Evaluate: 9.06 + 4.7 - 2.16.",
+      "as": "মান নিৰ্ণয় কৰা: ৯.০৬ + ৪.৭ - ২.১৬।"
+    },
+    "options": [
+      {
+        "en": "15.92",
+        "as": "১৫.৯২"
+      },
+      {
+        "en": "2.2",
+        "as": "২.২"
+      },
+      {
+        "en": "11.7",
+        "as": "১১.৭"
+      },
+      {
+        "en": "11.6",
+        "as": "১১.৬"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Align the decimal points and compute: 11.6. Correct answer: 11.6.",
+      "as": "দশমিক বিন্দু মিলাই হিচাপ কৰিলে ১১.৬ পোৱা যায়। শুদ্ধ উত্তৰ: ১১.৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Decimal",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "dec_add_sub"
+    ],
+    "_kind": "dec_add_sub",
+    "_args": [
+      9.06,
+      4.7,
+      2.16
+    ],
+    "id": "fractions-decimals-066"
+  },
+  {
+    "q": {
+      "en": "What is 3/5 of 5/6?",
+      "as": "৫/৬ ৰ ৩/৫ কিমান?"
     },
     "options": [
       {
@@ -731,155 +1468,44 @@
         "as": "৩/২"
       },
       {
-        "en": "28/19",
-        "as": "২৮/১৯"
+        "en": "-1/2",
+        "as": "-১/২"
       },
       {
-        "en": "3/1",
-        "as": "৩/১"
+        "en": "8/11",
+        "as": "৮/১১"
       },
       {
-        "en": "84/58",
-        "as": "৮৪/৫৮"
+        "en": "1/2",
+        "as": "১/২"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Multiply numerators and denominators and cancel: (4 x 21)/(7 x 8) = 3/2.",
-      "as": "লব আৰু হৰ গুণি কটা: (৪ x ২১)/(৭ x ৮) = ৩/২।"
-    }
-  },
-  {
-    "id": "fractions-decimals-027",
-    "q": {
-      "en": "Find the difference: 9/10 - 5/6.",
-      "as": "পাৰ্থক্য নিৰ্ণয় কৰা: ৯/১০ - ৫/৬।"
+      "en": "Multiply the two fractions: 1/2. Correct answer: 1/2.",
+      "as": "দুয়োটা ভগ্নাংশ গুণ কৰিলে ১/২ পোৱা যায়। শুদ্ধ উত্তৰ: ১/২।"
     },
-    "options": [
-      {
-        "en": "1",
-        "as": "১"
-      },
-      {
-        "en": "1/15",
-        "as": "১/১৫"
-      },
-      {
-        "en": "2/15",
-        "as": "২/১৫"
-      },
-      {
-        "en": "16/15",
-        "as": "১৬/১৫"
-      }
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "frac_of_frac"
     ],
-    "correct": 1,
-    "explanation": {
-      "en": "With a common denominator, 9/10 - 5/6 = 1/15.",
-      "as": "একে হৰত লিখিলে ৯/১০ - ৫/৬ = ১/১৫।"
-    }
-  },
-  {
-    "id": "fractions-decimals-069",
-    "q": {
-      "en": "Express the fraction 9/16 as a decimal.",
-      "as": "৯/১৬ ভগ্নাংশক দশমিকত প্ৰকাশ কৰা।"
-    },
-    "options": [
-      {
-        "en": "0.5725",
-        "as": "০.৫৭২৫"
-      },
-      {
-        "en": "0.5525",
-        "as": "০.৫৫২৫"
-      },
-      {
-        "en": "0.5625",
-        "as": "০.৫৬২৫"
-      },
-      {
-        "en": "0.6625",
-        "as": "০.৬৬২৫"
-      }
+    "_kind": "frac_of_frac",
+    "_args": [
+      3,
+      5,
+      5,
+      6
     ],
-    "correct": 2,
-    "explanation": {
-      "en": "Divide the numerator by the denominator: 9 / 16 = 0.5625.",
-      "as": "লবক হৰেৰে হৰণ কৰিলে ৯ / ১৬ = ০.৫৬২৫।"
-    }
+    "id": "fractions-decimals-106"
   },
   {
-    "id": "fractions-decimals-021",
     "q": {
-      "en": "Find the sum: 2/3 + 7/9.",
-      "as": "যোগফল নিৰ্ণয় কৰা: ২/৩ + ৭/৯।"
+      "en": "Arrange the decimals 0.45, 0.405 and 0.5 in ascending order.",
+      "as": "০.৪৫, ০.৪০৫ আৰু ০.৫ দশমিকক ঊৰ্ধ্বক্ৰমত সজাই লিখা।"
     },
     "options": [
-      {
-        "en": "3/4",
-        "as": "৩/৪"
-      },
-      {
-        "en": "26/9",
-        "as": "২৬/৯"
-      },
-      {
-        "en": "13/9",
-        "as": "১৩/৯"
-      },
-      {
-        "en": "4/9",
-        "as": "৪/৯"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "With a common denominator the two fractions add to 13/9.",
-      "as": "৩ আৰু ৯ ৰ ল.সা.গু. লৈ দুয়োটা ভগ্নাংশ একে হৰত লিখি যোগ কৰিলে ২/৩ + ৭/৯ = ১৩/৯।"
-    }
-  },
-  {
-    "id": "fractions-decimals-075",
-    "q": {
-      "en": "Evaluate: 9.06 - 4.7.",
-      "as": "মান নিৰ্ণয় কৰা: ৯.০৬ - ৪.৭।"
-    },
-    "options": [
-      {
-        "en": "13.76",
-        "as": "১৩.৭৬"
-      },
-      {
-        "en": "4.36",
-        "as": "৪.৩৬"
-      },
-      {
-        "en": "4.46",
-        "as": "৪.৪৬"
-      },
-      {
-        "en": "4.35",
-        "as": "৪.৩৫"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Line up the decimal points: 9.06 - 4.7 = 4.36.",
-      "as": "দশমিক বিন্দু একে শাৰীত ৰাখি ৯.০৬ - ৪.৭ = ৪.৩৬।"
-    }
-  },
-  {
-    "id": "fractions-decimals-087",
-    "q": {
-      "en": "Arrange the decimals 0.45, 0.405, 0.5 in ascending order.",
-      "as": "০.৪৫, ০.৪০৫, ০.৫ দশমিক সংখ্যাসমূহ আৰোহী ক্ৰমত সজোৱা।"
-    },
-    "options": [
-      {
-        "en": "0.405 < 0.45 < 0.5",
-        "as": "০.৪০৫ < ০.৪৫ < ০.৫"
-      },
       {
         "en": "0.45 < 0.405 < 0.5",
         "as": "০.৪৫ < ০.৪০৫ < ০.৫"
@@ -891,231 +1517,566 @@
       {
         "en": "0.405 < 0.5 < 0.45",
         "as": "০.৪০৫ < ০.৫ < ০.৪৫"
+      },
+      {
+        "en": "0.405 < 0.45 < 0.5",
+        "as": "০.৪০৫ < ০.৪৫ < ০.৫"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Comparing place by place: 0.405 < 0.45 < 0.5.",
-      "as": "স্থান অনুসৰি তুলনা কৰিলে: ০.৪০৫ < ০.৪৫ < ০.৫।"
-    }
+      "en": "Compare place values; ascending order is 0.405 < 0.45 < 0.5. Correct answer: 0.405 < 0.45 < 0.5.",
+      "as": "স্থানীয় মান তুলনা কৰিলে ঊৰ্ধ্বক্ৰম ০.৪০৫ < ০.৪৫ < ০.৫। শুদ্ধ উত্তৰ: ০.৪০৫ < ০.৪৫ < ০.৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Decimal",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "order_dec"
+    ],
+    "_kind": "order_dec",
+    "_args": [
+      0.45,
+      0.405,
+      0.5
+    ],
+    "id": "fractions-decimals-086"
   },
   {
-    "id": "fractions-decimals-051",
     "q": {
-      "en": "What is 4/7 of 420?",
-      "as": "৪২০ ৰ ৪/৭ কিমান?"
+      "en": "Evaluate: 2.25 x 1.6 + 0.8.",
+      "as": "মান নিৰ্ণয় কৰা: ২.২৫ x ১.৬ + ০.৮।"
     },
     "options": [
       {
-        "en": "180",
-        "as": "১৮০"
+        "en": "2.8",
+        "as": "২.৮"
       },
       {
-        "en": "244",
-        "as": "২৪৪"
+        "en": "4.65",
+        "as": "৪.৬৫"
       },
       {
-        "en": "240",
-        "as": "২৪০"
+        "en": "4.5",
+        "as": "৪.৫"
       },
       {
-        "en": "233",
-        "as": "২৩৩"
+        "en": "4.4",
+        "as": "৪.৪"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "4/7 of 420 = (4 x 420) / 7 = 240.",
-      "as": "৪২০ ৰ ৪/৭ = (৪ x ৪২০) / ৭ = ২৪০।"
-    }
+      "en": "Multiply first, then add: 4.4. Correct answer: 4.4.",
+      "as": "প্ৰথম গুণ কৰি তাৰ পিছত যোগ কৰিলে ৪.৪ পোৱা যায়। শুদ্ধ উত্তৰ: ৪.৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Decimal",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "decimal_expression"
+    ],
+    "_kind": "decimal_expression",
+    "_args": [
+      2.25,
+      1.6,
+      0.8
+    ],
+    "id": "fractions-decimals-114"
   },
   {
-    "id": "fractions-decimals-081",
+    "q": {
+      "en": "Evaluate: 7.2 / 0.8.",
+      "as": "মান নিৰ্ণয় কৰা: ৭.২ / ০.৮।"
+    },
+    "options": [
+      {
+        "en": "5.76",
+        "as": "৫.৭৬"
+      },
+      {
+        "en": "0.1111111111",
+        "as": "০.১১১১১১১১১১"
+      },
+      {
+        "en": "9.1",
+        "as": "৯.১"
+      },
+      {
+        "en": "9",
+        "as": "৯"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Shift the decimal point in both numbers and divide: 9. Correct answer: 9.",
+      "as": "দুয়োটা সংখ্যাত দশমিক বিন্দু স্থানান্তৰ কৰি ভাগ কৰিলে ৯ পোৱা যায়। শুদ্ধ উত্তৰ: ৯।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Decimal",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "dec_div"
+    ],
+    "_kind": "dec_div",
+    "_args": [
+      7.2,
+      0.8
+    ],
+    "id": "fractions-decimals-074"
+  },
+  {
     "q": {
       "en": "Evaluate: 0.75 x 0.4.",
       "as": "মান নিৰ্ণয় কৰা: ০.৭৫ x ০.৪।"
     },
     "options": [
       {
+        "en": "3",
+        "as": "৩"
+      },
+      {
+        "en": "0.03",
+        "as": "০.০৩"
+      },
+      {
+        "en": "1.15",
+        "as": "১.১৫"
+      },
+      {
         "en": "0.3",
         "as": "০.৩"
-      },
-      {
-        "en": "1.875",
-        "as": "১.৮৭৫"
-      },
-      {
-        "en": "1.3",
-        "as": "১.৩"
-      },
-      {
-        "en": "0.2",
-        "as": "০.২"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "0.75 x 0.4 = 0.3.",
-      "as": "০.৭৫ x ০.৪ = ০.৩।"
-    }
+      "en": "Multiply ignoring the decimal, then place the decimal point: 0.3. Correct answer: 0.3.",
+      "as": "দশমিক নধৰি গুণ কৰি পিছত দশমিক বিন্দু স্থাপন কৰিলে ০.৩ পোৱা যায়। শুদ্ধ উত্তৰ: ০.৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Decimal",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "dec_mul"
+    ],
+    "_kind": "dec_mul",
+    "_args": [
+      0.75,
+      0.4
+    ],
+    "id": "fractions-decimals-070"
   },
   {
-    "id": "fractions-decimals-003",
+    "q": {
+      "en": "Arrange the fractions 3/4, 4/5 and 7/9 in ascending order.",
+      "as": "৩/৪, ৪/৫ আৰু ৭/৯ ভগ্নাংশক ঊৰ্ধ্বক্ৰমত সজাই লিখা।"
+    },
+    "options": [
+      {
+        "en": "3/4 < 4/5 < 7/9",
+        "as": "৩/৪ < ৪/৫ < ৭/৯"
+      },
+      {
+        "en": "4/5 < 3/4 < 7/9",
+        "as": "৪/৫ < ৩/৪ < ৭/৯"
+      },
+      {
+        "en": "4/5 < 7/9 < 3/4",
+        "as": "৪/৫ < ৭/৯ < ৩/৪"
+      },
+      {
+        "en": "3/4 < 7/9 < 4/5",
+        "as": "৩/৪ < ৭/৯ < ৪/৫"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Convert to decimals or like fractions; ascending order is 3/4 < 7/9 < 4/5. Correct answer: 3/4 < 7/9 < 4/5.",
+      "as": "দশমিক বা সমান হৰলৈ ৰূপান্তৰ কৰিলে ঊৰ্ধ্বক্ৰম ৩/৪ < ৭/৯ < ৪/৫। শুদ্ধ উত্তৰ: ৩/৪ < ৭/৯ < ৪/৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "order_frac"
+    ],
+    "_kind": "order_frac",
+    "_args": [
+      3,
+      4,
+      4,
+      5,
+      7,
+      9
+    ],
+    "id": "fractions-decimals-046"
+  },
+  {
     "q": {
       "en": "Compare the fractions 7/9 and 5/6. Which relation is correct?",
       "as": "৭/৯ আৰু ৫/৬ ভগ্নাংশ দুটা তুলনা কৰা। কোনটো সম্পৰ্ক শুদ্ধ?"
     },
     "options": [
       {
-        "en": "7/9 > 5/6",
-        "as": "৭/৯ > ৫/৬"
+        "en": ">",
+        "as": ">"
       },
       {
-        "en": "7/9 = 5/6",
-        "as": "৭/৯ = ৫/৬"
+        "en": "=",
+        "as": "="
       },
       {
-        "en": "7/9 < 5/6",
-        "as": "৭/৯ < ৫/৬"
+        "en": "Cannot be determined",
+        "as": "Cannot be determined"
       },
       {
-        "en": "5/6 < 7/9",
-        "as": "৫/৬ < ৭/৯"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Cross-multiply: 7 x 6 = 42 and 5 x 9 = 45; so 7/9 < 5/6.",
-      "as": "ক্ৰছ-গুণ কৰিলে ৭ x ৬ = ৪২ আৰু ৫ x ৯ = ৪৫; সেয়ে ৭/৯ < ৫/৬।"
-    }
-  },
-  {
-    "id": "fractions-decimals-009",
-    "q": {
-      "en": "Arrange the fractions 2/3, 3/5, 5/8 in descending order.",
-      "as": "২/৩, ৩/৫, ৫/৮ ভগ্নাংশসমূহ অৱৰোহী ক্ৰমত সজোৱা।"
-    },
-    "options": [
-      {
-        "en": "2/3 > 3/5 > 5/8",
-        "as": "২/৩ > ৩/৫ > ৫/৮"
-      },
-      {
-        "en": "3/5 > 2/3 > 5/8",
-        "as": "৩/৫ > ২/৩ > ৫/৮"
-      },
-      {
-        "en": "3/5 > 5/8 > 2/3",
-        "as": "৩/৫ > ৫/৮ > ২/৩"
-      },
-      {
-        "en": "2/3 > 5/8 > 3/5",
-        "as": "২/৩ > ৫/৮ > ৩/৫"
+        "en": "<",
+        "as": "<"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Converting to decimals gives 2/3 > 5/8 > 3/5.",
-      "as": "দশমিকলৈ ৰূপান্তৰ কৰিলে ২/৩ > ৫/৮ > ৩/৫ পোৱা যায়।"
-    }
+      "en": "Cross-multiply: 7 x 6 < 5 x 9, so <. Correct answer: <.",
+      "as": "ক্ৰছ-গুণ কৰিলে ৭ x ৬ < ৫ x ৯, সেয়ে <। শুদ্ধ উত্তৰ: <।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "compare_frac"
+    ],
+    "_kind": "compare_frac",
+    "_args": [
+      7,
+      9,
+      5,
+      6
+    ],
+    "id": "fractions-decimals-042"
   },
   {
-    "id": "fractions-decimals-117",
     "q": {
       "en": "Compare the decimals 0.45 and 0.5. Which relation is correct?",
-      "as": "০.৪৫ আৰু ০.৫ দশমিক দুটা তুলনা কৰা। কোনটো সম্পৰ্ক শুদ্ধ?"
+      "as": "০.৪৫ আৰু ০.৫ দশমিক তুলনা কৰা। কোনটো সম্পৰ্ক শুদ্ধ?"
     },
     "options": [
       {
-        "en": "0.45 > 0.5",
-        "as": "০.৪৫ > ০.৫"
+        "en": ">",
+        "as": ">"
       },
       {
-        "en": "0.45 = 0.5",
-        "as": "০.৪৫ = ০.৫"
+        "en": "=",
+        "as": "="
       },
       {
-        "en": "0.45 < 0.5",
-        "as": "০.৪৫ < ০.৫"
+        "en": "Cannot be determined",
+        "as": "Cannot be determined"
       },
       {
-        "en": "0.5 < 0.45",
-        "as": "০.৫ < ০.৪৫"
+        "en": "<",
+        "as": "<"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Compare digit by digit; the correct relation is <. Correct answer: <.",
+      "as": "অংক অনুসৰি তুলনা কৰিলে শুদ্ধ সম্পৰ্ক <। শুদ্ধ উত্তৰ: <।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Decimal",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "dec_cmp"
+    ],
+    "_kind": "dec_cmp",
+    "_args": [
+      0.45,
+      0.5
+    ],
+    "id": "fractions-decimals-090"
+  },
+  {
+    "q": {
+      "en": "A man spends 1/4 of Rs 1800 and then 2/3 of the remainder. How much money is left?",
+      "as": "এজন মানুহে ১৮০০ টকাৰ ১/৪ খৰচ কৰি বাকী থকা ধনৰ ২/৩ খৰচ কৰে। তেওঁৰ ওচৰত কিমান ধন বাকী থাকিব?"
+    },
+    "options": [
+      {
+        "en": "Rs 449",
+        "as": "Rs ৪৪৯"
+      },
+      {
+        "en": "Rs 900",
+        "as": "Rs ৯০০"
+      },
+      {
+        "en": "Rs 450",
+        "as": "Rs ৪৫০"
+      },
+      {
+        "en": "Rs 451",
+        "as": "Rs ৪৫১"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Writing both with the same number of decimal places, 0.45 < 0.5.",
-      "as": "দুয়োটাক একে দশমিক স্থানলৈ লিখিলে ০.৪৫ < ০.৫।"
-    }
-  },
-  {
-    "id": "fractions-decimals-106",
-    "q": {
-      "en": "A man spends 1/4 of his money and then 2/3 of the remainder. What fraction of the original money is left?",
-      "as": "এজন মানুহে তেওঁৰ ধনৰ ১/৪ খৰচ কৰি তাৰ পিছত বাকী থকা ধনৰ ২/৩ খৰচ কৰে। মূল ধনৰ কিমান অংশ বাকী থাকিল?"
+      "en": "Remaining = 1800 x (1 - 1/4) x (1 - 2/3) = Rs 450. Correct answer: Rs 450.",
+      "as": "বাকী = ১৮০০ x (১ - ১/৪) x (১ - ২/৩) = ৪৫০ টকা। শুদ্ধ উত্তৰ: Rs ৪৫০।"
     },
-    "options": [
-      {
-        "en": "1/4",
-        "as": "১/৪"
-      },
-      {
-        "en": "1/6",
-        "as": "১/৬"
-      },
-      {
-        "en": "1/12",
-        "as": "১/১২"
-      },
-      {
-        "en": "7/20",
-        "as": "৭/২০"
-      }
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "remaining_frac"
     ],
-    "correct": 0,
-    "explanation": {
-      "en": "Remainder after the first spend = 3/4; after spending 2/3 of it, left = 3/4 x 1/3 = 1/4.",
-      "as": "প্ৰথম খৰচৰ পিছত বাকী = ৩/৪; তাৰ ২/৩ খৰচ কৰাৰ পিছত বাকী = ১/৪।"
-    }
+    "_kind": "remaining_frac",
+    "_args": [
+      1,
+      4,
+      2,
+      3,
+      1800
+    ],
+    "id": "fractions-decimals-063"
   },
   {
-    "id": "fractions-decimals-046",
     "q": {
-      "en": "Simplify: (3/5 + 7/10) / (2/5).",
-      "as": "সৰল কৰা: (৩/৫ + ৭/১০) / (২/৫)।"
+      "en": "Simplify: (2/3) / (4/5) / (8/15).",
+      "as": "সৰল কৰা: (২/৩) / (৪/৫) / (৮/১৫)।"
     },
     "options": [
       {
-        "en": "5",
-        "as": "৫"
+        "en": "25/32",
+        "as": "২৫/৩২"
       },
       {
-        "en": "13/2",
-        "as": "১৩/২"
+        "en": "16/25",
+        "as": "১৬/২৫"
       },
       {
-        "en": "13/4",
-        "as": "১৩/৪"
+        "en": "25/16",
+        "as": "২৫/১৬"
       },
       {
-        "en": "9/4",
-        "as": "৯/৪"
+        "en": "25/8",
+        "as": "২৫/৮"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "First add the numerator to get 13/10, then multiply by 5/2: the result is 13/4.",
-      "as": "প্ৰথমে লব যোগ কৰিলে ১৩/১০ পোৱা যায়, তাৰ পিছত ৫/২ ৰে গুণিলে ১৩/৪।"
-    }
+      "en": "Invert the divisors and multiply: 25/16. Correct answer: 25/16.",
+      "as": "ভাজকবোৰ ওলোটা কৰি গুণ কৰিলে ২৫/১৬ পোৱা যায়। শুদ্ধ উত্তৰ: ২৫/১৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "frac_div"
+    ],
+    "_kind": "frac_div",
+    "_args": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      15
+    ],
+    "id": "fractions-decimals-015"
   },
   {
-    "id": "fractions-decimals-064",
     "q": {
-      "en": "Express the recurring decimal 0.27‾ (i.e. 0.272727...) as a fraction in lowest terms.",
-      "as": "পৌনঃপুনিক দশমিক ০.২৭‾ (অৰ্থাৎ ০.২৭২৭২৭...) ক লঘিষ্ঠ ৰূপত ভগ্নাংশ হিচাপে প্ৰকাশ কৰা।"
+      "en": "Simplify: (5/8) x (12/15) x (3/4).",
+      "as": "সৰল কৰা: (৫/৮) x (১২/১৫) x (৩/৪)।"
     },
     "options": [
+      {
+        "en": "3/16",
+        "as": "৩/১৬"
+      },
+      {
+        "en": "11/8",
+        "as": "১১/৮"
+      },
+      {
+        "en": "3/8",
+        "as": "৩/৮"
+      },
+      {
+        "en": "3/4",
+        "as": "৩/৪"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Multiply numerators and denominators, then cancel: 3/8. Correct answer: 3/8.",
+      "as": "লব আৰু হৰ গুণ কৰি কাটি দিলে ৩/৮ পোৱা যায়। শুদ্ধ উত্তৰ: ৩/৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "frac_mul"
+    ],
+    "_kind": "frac_mul",
+    "_args": [
+      5,
+      8,
+      12,
+      15,
+      3,
+      4
+    ],
+    "id": "fractions-decimals-011"
+  },
+  {
+    "q": {
+      "en": "A sum of Rs 1800 is divided between A and B in the ratio 1:3. What is B's share?",
+      "as": "১৮০০ টকা A আৰু B ৰ মাজত ১:৩ অনুপাতত ভাগ কৰা হ'ল। B ৰ অংশ কিমান?"
+    },
+    "options": [
+      {
+        "en": "Rs 0",
+        "as": "Rs ০"
+      },
+      {
+        "en": "Rs 1450",
+        "as": "Rs ১৪৫০"
+      },
+      {
+        "en": "Rs 1350",
+        "as": "Rs ১৩৫০"
+      },
+      {
+        "en": "Rs 450",
+        "as": "Rs ৪৫০"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "B's share = 1800 x 3/(1+3) = Rs 1350. Correct answer: Rs 1350.",
+      "as": "B ৰ অংশ = ১৮০০ x ৩/(১+৩) = ১৩৫০ টকা। শুদ্ধ উত্তৰ: Rs ১৩৫০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "word_share"
+    ],
+    "_kind": "word_share",
+    "_args": [
+      1800,
+      1,
+      4,
+      3,
+      4
+    ],
+    "id": "fractions-decimals-119"
+  },
+  {
+    "q": {
+      "en": "Which of these fractions has a terminating decimal: 3/20, 2/7, 5/9, 7/12?",
+      "as": "এই ভগ্নাংশবোৰৰ কোনটোৰ দশমিক প্ৰকাশ সমাপ্ত হয়: ৩/২০, ২/৭, ৫/৯, ৭/১২?"
+    },
+    "options": [
+      {
+        "en": "5/9",
+        "as": "৫/৯"
+      },
+      {
+        "en": "7/12",
+        "as": "৭/১২"
+      },
+      {
+        "en": "3/20",
+        "as": "৩/২০"
+      },
+      {
+        "en": "2/7",
+        "as": "২/৭"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "3/20 has a denominator with only 2 and 5 as prime factors, so it terminates. Correct answer: 3/20.",
+      "as": "৩/২০ ৰ হৰত কেৱল ২ আৰু ৫ মৌলিক উৎপাদক আছে, সেয়ে দশমিক সমাপ্ত হয়। শুদ্ধ উত্তৰ: ৩/২০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "terminating"
+    ],
+    "_kind": "terminating",
+    "_args": [
+      3,
+      20,
+      2,
+      7,
+      5,
+      9,
+      7,
+      12
+    ],
+    "id": "fractions-decimals-095"
+  },
+  {
+    "q": {
+      "en": "Which of the following fractions lies between 5/8 and 3/4?",
+      "as": "তলৰ কোনটো ভগ্নাংশ ৫/৮ আৰু ৩/৪ ৰ মাজত আছে?"
+    },
+    "options": [
+      {
+        "en": "17/20",
+        "as": "১৭/২০"
+      },
+      {
+        "en": "11/4",
+        "as": "১১/৪"
+      },
+      {
+        "en": "11/16",
+        "as": "১১/১৬"
+      },
+      {
+        "en": "21/40",
+        "as": "২১/৪০"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The midpoint is (5/8 + 3/4)/2 = 11/16. Correct answer: 11/16.",
+      "as": "মধ্যবিন্দু = (৫/৮ + ৩/৪)/২ = ১১/১৬। শুদ্ধ উত্তৰ: ১১/১৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "between_frac"
+    ],
+    "_kind": "between_frac",
+    "_args": [
+      5,
+      8,
+      3,
+      4
+    ],
+    "id": "fractions-decimals-051"
+  },
+  {
+    "q": {
+      "en": "Express the recurring decimal 0.27... as a fraction in lowest terms.",
+      "as": "পুনৰাবৃত্তি দশমিক ০.২৭... ক ন্যূনতম ৰূপত ভগ্নাংশলৈ ৰূপান্তৰ কৰা।"
+    },
+    "options": [
+      {
+        "en": "3/100",
+        "as": "৩/১০০"
+      },
+      {
+        "en": "14/11",
+        "as": "১৪/১১"
+      },
       {
         "en": "3/11",
         "as": "৩/১১"
@@ -1123,59 +2084,39 @@
       {
         "en": "27/100",
         "as": "২৭/১০০"
-      },
-      {
-        "en": "27/98",
-        "as": "২৭/৯৮"
-      },
-      {
-        "en": "28/99",
-        "as": "২৮/৯৯"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "For a pure repetend of 2 digits, 0.27‾ = 27/(10^2 - 1) = 27/99 = 3/11.",
-      "as": "২ অংকৰ বিশুদ্ধ পৌনঃপুনিকৰ বাবে ০.২৭‾ = ২৭/(১০^২ - ১) = ৩/১১।"
-    }
-  },
-  {
-    "id": "fractions-decimals-094",
-    "q": {
-      "en": "Which of the following fractions lies between 5/8 and 3/4?",
-      "as": "তলৰ কোনটো ভগ্নাংশ ৫/৮ আৰু ৩/৪ ৰ মাজত অৱস্থিত?"
-    },
-    "options": [
-      {
-        "en": "5/16",
-        "as": "৫/১৬"
-      },
-      {
-        "en": "17/20",
-        "as": "১৭/২০"
-      },
-      {
-        "en": "11/16",
-        "as": "১১/১৬"
-      },
-      {
-        "en": "5/8",
-        "as": "৫/৮"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "11/16 = 0.6875, which lies between 0.6250 and 0.7500.",
-      "as": "১১/১৬ = ০.৬৮৭৫, যি ০.৬২৫০ আৰু ০.৭৫০০ ৰ মাজত আছে।"
-    }
+      "en": "Let x = 0.27...; then 10^2x - x gives 3/11. Correct answer: 3/11.",
+      "as": "x = ০.২৭... ধৰি ১০^২x - x কৰিলে ৩/১১ পোৱা যায়। শুদ্ধ উত্তৰ: ৩/১১।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "rec_to_frac"
+    ],
+    "_kind": "rec_to_frac",
+    "_args": [
+      "27"
+    ],
+    "id": "fractions-decimals-027"
   },
   {
-    "id": "fractions-decimals-112",
     "q": {
       "en": "What is the reciprocal of the mixed number 4 5/9?",
-      "as": "মিশ্ৰ সংখ্যা ৪ ৫/৯ ৰ প্ৰতিক্ৰম কিমান?"
+      "as": "৪ ৫/৯ মিশ্ৰ সংখ্যাৰ প্ৰতিলোম কিমান?"
     },
     "options": [
+      {
+        "en": "-41/9",
+        "as": "-৪১/৯"
+      },
+      {
+        "en": "50/41",
+        "as": "৫০/৪১"
+      },
       {
         "en": "9/41",
         "as": "৯/৪১"
@@ -1183,96 +2124,2592 @@
       {
         "en": "41/9",
         "as": "৪১/৯"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "4 5/9 = 41/9; reciprocal = 9/41. Correct answer: 9/41.",
+      "as": "৪ ৫/৯ = ৪১/৯; প্ৰতিলোম = ৯/৪১। শুদ্ধ উত্তৰ: ৯/৪১।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "reciprocal_mixed"
+    ],
+    "_kind": "reciprocal_mixed",
+    "_args": [
+      4,
+      5,
+      9
+    ],
+    "id": "fractions-decimals-055"
+  },
+  {
+    "q": {
+      "en": "Express the fraction 1/7 as a recurring decimal.",
+      "as": "১/৭ ভগ্নাংশক পুনৰাবৃত্তি দশমিকত প্ৰকাশ কৰা।"
+    },
+    "options": [
+      {
+        "en": "0.142858...",
+        "as": "০.১৪২৮৫৮..."
       },
       {
-        "en": "10/41",
-        "as": "১০/৪১"
+        "en": "0.1428575...",
+        "as": "০.১৪২৮৫৭৫..."
       },
+      {
+        "en": "0.142857...",
+        "as": "০.১৪২৮৫৭..."
+      },
+      {
+        "en": "0.142857142857...",
+        "as": "০.১৪২৮৫৭১৪২৮৫৭..."
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Long division repeats the digit 142857, so the decimal is 0.142857.... Correct answer: 0.142857....",
+      "as": "দীঘল বিভাজনত ১৪২৮৫৭ পুনৰাবৃত্তি হয়, সেয়ে দশমিক ০.১৪২৮৫৭...। শুদ্ধ উত্তৰ: ০.১৪২৮৫৭...।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "frac_to_rec_decimal"
+    ],
+    "_kind": "frac_to_rec_decimal",
+    "_args": [
+      1,
+      7,
+      "142857"
+    ],
+    "id": "fractions-decimals-039"
+  },
+  {
+    "q": {
+      "en": "Express the decimal 0.1875 as a fraction in lowest terms.",
+      "as": "০.১৮৭৫ দশমিকক ন্যূনতম ৰূপত ভগ্নাংশলৈ ৰূপান্তৰ কৰা।"
+    },
+    "options": [
+      {
+        "en": "19/16",
+        "as": "১৯/১৬"
+      },
+      {
+        "en": "-13/16",
+        "as": "-১৩/১৬"
+      },
+      {
+        "en": "3/16",
+        "as": "৩/১৬"
+      },
+      {
+        "en": "19/100",
+        "as": "১৯/১০০"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Write over 10^4 and cancel: 3/16. Correct answer: 3/16.",
+      "as": "১০^৪ ৰ ওপৰত লিখি কাটি দিলে ৩/১৬ পোৱা যায়। শুদ্ধ উত্তৰ: ৩/১৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "dec_to_frac"
+    ],
+    "_kind": "dec_to_frac",
+    "_args": [
+      0.1875
+    ],
+    "id": "fractions-decimals-079"
+  },
+  {
+    "q": {
+      "en": "Find x if 5/8 : x = 10/9.",
+      "as": "৫/৮ : x = ১০/৯ হ'লে x নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "-7/16",
+        "as": "-৭/১৬"
+      },
+      {
+        "en": "25/36",
+        "as": "২৫/৩৬"
+      },
+      {
+        "en": "9/16",
+        "as": "৯/১৬"
+      },
+      {
+        "en": "25/16",
+        "as": "২৫/১৬"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Cross-multiply: x = (5/8) x (9/10) = 9/16. Correct answer: 9/16.",
+      "as": "ক্ৰছ-গুণ কৰিলে x = (৫/৮) x (৯/১০) = ৯/১৬। শুদ্ধ উত্তৰ: ৯/১৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "proportion_frac"
+    ],
+    "_kind": "proportion_frac",
+    "_args": [
+      5,
+      8,
+      10,
+      9
+    ],
+    "id": "fractions-decimals-103"
+  },
+  {
+    "q": {
+      "en": "Solve for x: x + 5/6 = 11/12.",
+      "as": "x ৰ বাবে সমাধান কৰা: x + ৫/৬ = ১১/১২।"
+    },
+    "options": [
+      {
+        "en": "-11/12",
+        "as": "-১১/১২"
+      },
+      {
+        "en": "8/9",
+        "as": "৮/৯"
+      },
+      {
+        "en": "1/12",
+        "as": "১/১২"
+      },
+      {
+        "en": "13/12",
+        "as": "১৩/১২"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "x = 11/12 - 5/6 = 1/12. Correct answer: 1/12.",
+      "as": "x = ১১/১২ - ৫/৬ = ১/১২। শুদ্ধ উত্তৰ: ১/১২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "frac_equation"
+    ],
+    "_kind": "frac_equation",
+    "_args": [
+      5,
+      6,
+      11,
+      12
+    ],
+    "id": "fractions-decimals-099"
+  },
+  {
+    "q": {
+      "en": "Evaluate: 15.75 + 8.9 - 4.65.",
+      "as": "মান নিৰ্ণয় কৰা: ১৫.৭৫ + ৮.৯ - ৪.৬৫।"
+    },
+    "options": [
+      {
+        "en": "2.2",
+        "as": "২.২"
+      },
+      {
+        "en": "20.1",
+        "as": "২০.১"
+      },
+      {
+        "en": "20",
+        "as": "২০"
+      },
+      {
+        "en": "29.3",
+        "as": "২৯.৩"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Align the decimal points and compute: 20. Correct answer: 20.",
+      "as": "দশমিক বিন্দু মিলাই হিচাপ কৰিলে ২০ পোৱা যায়। শুদ্ধ উত্তৰ: ২০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Decimal",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "dec_add_sub"
+    ],
+    "_kind": "dec_add_sub",
+    "_args": [
+      15.75,
+      8.9,
+      4.65
+    ],
+    "id": "fractions-decimals-067"
+  },
+  {
+    "q": {
+      "en": "What is 4/7 of 7/8?",
+      "as": "৭/৮ ৰ ৪/৭ কিমান?"
+    },
+    "options": [
+      {
+        "en": "-1/2",
+        "as": "-১/২"
+      },
+      {
+        "en": "11/15",
+        "as": "১১/১৫"
+      },
+      {
+        "en": "1/2",
+        "as": "১/২"
+      },
+      {
+        "en": "3/2",
+        "as": "৩/২"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Multiply the two fractions: 1/2. Correct answer: 1/2.",
+      "as": "দুয়োটা ভগ্নাংশ গুণ কৰিলে ১/২ পোৱা যায়। শুদ্ধ উত্তৰ: ১/২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "frac_of_frac"
+    ],
+    "_kind": "frac_of_frac",
+    "_args": [
+      4,
+      7,
+      7,
+      8
+    ],
+    "id": "fractions-decimals-107"
+  },
+  {
+    "q": {
+      "en": "Arrange the decimals 1.2, 1.19 and 1.201 in ascending order.",
+      "as": "১.২, ১.১৯ আৰু ১.২০১ দশমিকক ঊৰ্ধ্বক্ৰমত সজাই লিখা।"
+    },
+    "options": [
+      {
+        "en": "1.2 < 1.201 < 1.19",
+        "as": "১.২ < ১.২০১ < ১.১৯"
+      },
+      {
+        "en": "1.19 < 1.201 < 1.2",
+        "as": "১.১৯ < ১.২০১ < ১.২"
+      },
+      {
+        "en": "1.19 < 1.2 < 1.201",
+        "as": "১.১৯ < ১.২ < ১.২০১"
+      },
+      {
+        "en": "1.2 < 1.19 < 1.201",
+        "as": "১.২ < ১.১৯ < ১.২০১"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Compare place values; ascending order is 1.19 < 1.2 < 1.201. Correct answer: 1.19 < 1.2 < 1.201.",
+      "as": "স্থানীয় মান তুলনা কৰিলে ঊৰ্ধ্বক্ৰম ১.১৯ < ১.২ < ১.২০১। শুদ্ধ উত্তৰ: ১.১৯ < ১.২ < ১.২০১।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Decimal",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "order_dec"
+    ],
+    "_kind": "order_dec",
+    "_args": [
+      1.2,
+      1.19,
+      1.201
+    ],
+    "id": "fractions-decimals-087"
+  },
+  {
+    "q": {
+      "en": "Evaluate: 3.2 x 0.75 + 1.4.",
+      "as": "মান নিৰ্ণয় কৰা: ৩.২ x ০.৭৫ + ১.৪।"
+    },
+    "options": [
+      {
+        "en": "5.35",
+        "as": "৫.৩৫"
+      },
+      {
+        "en": "3.9",
+        "as": "৩.৯"
+      },
+      {
+        "en": "3.8",
+        "as": "৩.৮"
+      },
+      {
+        "en": "1",
+        "as": "১"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Multiply first, then add: 3.8. Correct answer: 3.8.",
+      "as": "প্ৰথম গুণ কৰি তাৰ পিছত যোগ কৰিলে ৩.৮ পোৱা যায়। শুদ্ধ উত্তৰ: ৩.৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Decimal",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "decimal_expression"
+    ],
+    "_kind": "decimal_expression",
+    "_args": [
+      3.2,
+      0.75,
+      1.4
+    ],
+    "id": "fractions-decimals-115"
+  },
+  {
+    "q": {
+      "en": "Evaluate: 6.25 / 2.5.",
+      "as": "মান নিৰ্ণয় কৰা: ৬.২৫ / ২.৫।"
+    },
+    "options": [
+      {
+        "en": "0.4",
+        "as": "০.৪"
+      },
+      {
+        "en": "2.6",
+        "as": "২.৬"
+      },
+      {
+        "en": "2.5",
+        "as": "২.৫"
+      },
+      {
+        "en": "15.625",
+        "as": "১৫.৬২৫"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Shift the decimal point in both numbers and divide: 2.5. Correct answer: 2.5.",
+      "as": "দুয়োটা সংখ্যাত দশমিক বিন্দু স্থানান্তৰ কৰি ভাগ কৰিলে ২.৫ পোৱা যায়। শুদ্ধ উত্তৰ: ২.৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Decimal",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "dec_div"
+    ],
+    "_kind": "dec_div",
+    "_args": [
+      6.25,
+      2.5
+    ],
+    "id": "fractions-decimals-075"
+  },
+  {
+    "q": {
+      "en": "Evaluate: 3.2 x 2.25.",
+      "as": "মান নিৰ্ণয় কৰা: ৩.২ x ২.২৫।"
+    },
+    "options": [
+      {
+        "en": "0.72",
+        "as": "০.৭২"
+      },
+      {
+        "en": "5.45",
+        "as": "৫.৪৫"
+      },
+      {
+        "en": "7.2",
+        "as": "৭.২"
+      },
+      {
+        "en": "72",
+        "as": "৭২"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Multiply ignoring the decimal, then place the decimal point: 7.2. Correct answer: 7.2.",
+      "as": "দশমিক নধৰি গুণ কৰি পিছত দশমিক বিন্দু স্থাপন কৰিলে ৭.২ পোৱা যায়। শুদ্ধ উত্তৰ: ৭.২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Decimal",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "dec_mul"
+    ],
+    "_kind": "dec_mul",
+    "_args": [
+      3.2,
+      2.25
+    ],
+    "id": "fractions-decimals-071"
+  },
+  {
+    "q": {
+      "en": "Arrange the fractions 5/6, 7/9 and 8/11 in ascending order.",
+      "as": "৫/৬, ৭/৯ আৰু ৮/১১ ভগ্নাংশক ঊৰ্ধ্বক্ৰমত সজাই লিখা।"
+    },
+    "options": [
+      {
+        "en": "5/6 < 8/11 < 7/9",
+        "as": "৫/৬ < ৮/১১ < ৭/৯"
+      },
+      {
+        "en": "7/9 < 5/6 < 8/11",
+        "as": "৭/৯ < ৫/৬ < ৮/১১"
+      },
+      {
+        "en": "8/11 < 7/9 < 5/6",
+        "as": "৮/১১ < ৭/৯ < ৫/৬"
+      },
+      {
+        "en": "5/6 < 7/9 < 8/11",
+        "as": "৫/৬ < ৭/৯ < ৮/১১"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Convert to decimals or like fractions; ascending order is 8/11 < 7/9 < 5/6. Correct answer: 8/11 < 7/9 < 5/6.",
+      "as": "দশমিক বা সমান হৰলৈ ৰূপান্তৰ কৰিলে ঊৰ্ধ্বক্ৰম ৮/১১ < ৭/৯ < ৫/৬। শুদ্ধ উত্তৰ: ৮/১১ < ৭/৯ < ৫/৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "order_frac"
+    ],
+    "_kind": "order_frac",
+    "_args": [
+      5,
+      6,
+      7,
+      9,
+      8,
+      11
+    ],
+    "id": "fractions-decimals-047"
+  },
+  {
+    "q": {
+      "en": "Compare the fractions 8/11 and 7/10. Which relation is correct?",
+      "as": "৮/১১ আৰু ৭/১০ ভগ্নাংশ দুটা তুলনা কৰা। কোনটো সম্পৰ্ক শুদ্ধ?"
+    },
+    "options": [
+      {
+        "en": "=",
+        "as": "="
+      },
+      {
+        "en": "Cannot be determined",
+        "as": "Cannot be determined"
+      },
+      {
+        "en": ">",
+        "as": ">"
+      },
+      {
+        "en": "<",
+        "as": "<"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Cross-multiply: 8 x 10 > 7 x 11, so >. Correct answer: >.",
+      "as": "ক্ৰছ-গুণ কৰিলে ৮ x ১০ > ৭ x ১১, সেয়ে >। শুদ্ধ উত্তৰ: >।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "compare_frac"
+    ],
+    "_kind": "compare_frac",
+    "_args": [
+      8,
+      11,
+      7,
+      10
+    ],
+    "id": "fractions-decimals-043"
+  },
+  {
+    "q": {
+      "en": "Compare the decimals 1.09 and 1.1. Which relation is correct?",
+      "as": "১.০৯ আৰু ১.১ দশমিক তুলনা কৰা। কোনটো সম্পৰ্ক শুদ্ধ?"
+    },
+    "options": [
+      {
+        "en": "=",
+        "as": "="
+      },
+      {
+        "en": "Cannot be determined",
+        "as": "Cannot be determined"
+      },
+      {
+        "en": "<",
+        "as": "<"
+      },
+      {
+        "en": ">",
+        "as": ">"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Compare digit by digit; the correct relation is <. Correct answer: <.",
+      "as": "অংক অনুসৰি তুলনা কৰিলে শুদ্ধ সম্পৰ্ক <। শুদ্ধ উত্তৰ: <।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Decimal",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "dec_cmp"
+    ],
+    "_kind": "dec_cmp",
+    "_args": [
+      1.09,
+      1.1
+    ],
+    "id": "fractions-decimals-091"
+  },
+  {
+    "q": {
+      "en": "A man spends 2/3 of Rs 2400 and then 1/4 of the remainder. How much money is left?",
+      "as": "এজন মানুহে ২৪০০ টকাৰ ২/৩ খৰচ কৰি বাকী থকা ধনৰ ১/৪ খৰচ কৰে। তেওঁৰ ওচৰত কিমান ধন বাকী থাকিব?"
+    },
+    "options": [
+      {
+        "en": "Rs 1200",
+        "as": "Rs ১২০০"
+      },
+      {
+        "en": "Rs 600",
+        "as": "Rs ৬০০"
+      },
+      {
+        "en": "Rs 601",
+        "as": "Rs ৬০১"
+      },
+      {
+        "en": "Rs 599",
+        "as": "Rs ৫৯৯"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Remaining = 2400 x (1 - 2/3) x (1 - 1/4) = Rs 600. Correct answer: Rs 600.",
+      "as": "বাকী = ২৪০০ x (১ - ২/৩) x (১ - ১/৪) = ৬০০ টকা। শুদ্ধ উত্তৰ: Rs ৬০০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "remaining_frac"
+    ],
+    "_kind": "remaining_frac",
+    "_args": [
+      2,
+      3,
+      1,
+      4,
+      2400
+    ],
+    "id": "fractions-decimals-064"
+  },
+  {
+    "q": {
+      "en": "Simplify: (7/8) / (14/15) / (3/4).",
+      "as": "সৰল কৰা: (৭/৮) / (১৪/১৫) / (৩/৪)।"
+    },
+    "options": [
       {
         "en": "4/5",
         "as": "৪/৫"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "4 5/9 = 41/9, so its reciprocal is 9/41.",
-      "as": "৪ ৫/৯ = ৪১/৯, সেয়ে প্ৰতিক্ৰম ৯/৪১।"
-    }
-  },
-  {
-    "id": "fractions-decimals-040",
-    "q": {
-      "en": "Divide: (7/8) / (21/32).",
-      "as": "হৰণ কৰা: (৭/৮) / (২১/৩২)।"
-    },
-    "options": [
-      {
-        "en": "147/256",
-        "as": "১৪৭/২৫৬"
       },
       {
-        "en": "4/3",
-        "as": "৪/৩"
+        "en": "5/4",
+        "as": "৫/৪"
       },
       {
-        "en": "8/3",
-        "as": "৮/৩"
+        "en": "5/2",
+        "as": "৫/২"
       },
       {
-        "en": "7/3",
-        "as": "৭/৩"
+        "en": "5/8",
+        "as": "৫/৮"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Multiply by the reciprocal: 7/8 x 32/21 = 4/3.",
-      "as": "প্ৰতিক্ৰমেৰে গুণ কৰা: ৭/৮ x ৩২/২১ = ৪/৩।"
-    }
+      "en": "Invert the divisors and multiply: 5/4. Correct answer: 5/4.",
+      "as": "ভাজকবোৰ ওলোটা কৰি গুণ কৰিলে ৫/৪ পোৱা যায়। শুদ্ধ উত্তৰ: ৫/৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "frac_div"
+    ],
+    "_kind": "frac_div",
+    "_args": [
+      7,
+      8,
+      14,
+      15,
+      3,
+      4
+    ],
+    "id": "fractions-decimals-016"
   },
   {
-    "id": "fractions-decimals-034",
     "q": {
-      "en": "Multiply: (5/12) x (8/15).",
-      "as": "গুণ কৰা: (৫/১২) x (৮/১৫)।"
+      "en": "Simplify: (7/9) x (18/21) x (2/5).",
+      "as": "সৰল কৰা: (৭/৯) x (১৮/২১) x (২/৫)।"
     },
     "options": [
       {
-        "en": "40/181",
-        "as": "৪০/১৮১"
+        "en": "19/15",
+        "as": "১৯/১৫"
       },
       {
-        "en": "2/9",
-        "as": "২/৯"
+        "en": "4/15",
+        "as": "৪/১৫"
       },
       {
-        "en": "4/9",
-        "as": "৪/৯"
+        "en": "8/15",
+        "as": "৮/১৫"
       },
       {
-        "en": "40/182",
-        "as": "৪০/১৮২"
+        "en": "2/15",
+        "as": "২/১৫"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Multiply numerators and denominators and cancel: (5 x 8)/(12 x 15) = 2/9.",
-      "as": "লব আৰু হৰ গুণি কটা: (৫ x ৮)/(১২ x ১৫) = ২/৯।"
-    }
+      "en": "Multiply numerators and denominators, then cancel: 4/15. Correct answer: 4/15.",
+      "as": "লব আৰু হৰ গুণ কৰি কাটি দিলে ৪/১৫ পোৱা যায়। শুদ্ধ উত্তৰ: ৪/১৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "frac_mul"
+    ],
+    "_kind": "frac_mul",
+    "_args": [
+      7,
+      9,
+      18,
+      21,
+      2,
+      5
+    ],
+    "id": "fractions-decimals-012"
   },
   {
-    "id": "fractions-decimals-028",
     "q": {
-      "en": "Find the difference: 11/12 - 7/9.",
-      "as": "পাৰ্থক্য নিৰ্ণয় কৰা: ১১/১২ - ৭/৯।"
+      "en": "A sum of Rs 2400 is divided between A and B in the ratio 5:7. What is B's share?",
+      "as": "২৪০০ টকা A আৰু B ৰ মাজত ৫:৭ অনুপাতত ভাগ কৰা হ'ল। B ৰ অংশ কিমান?"
     },
     "options": [
       {
-        "en": "4/3",
-        "as": "৪/৩"
+        "en": "Rs 1500",
+        "as": "Rs ১৫০০"
+      },
+      {
+        "en": "Rs 1400",
+        "as": "Rs ১৪০০"
+      },
+      {
+        "en": "Rs 1000",
+        "as": "Rs ১০০০"
+      },
+      {
+        "en": "Rs 0",
+        "as": "Rs ০"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "B's share = 2400 x 7/(5+7) = Rs 1400. Correct answer: Rs 1400.",
+      "as": "B ৰ অংশ = ২৪০০ x ৭/(৫+৭) = ১৪০০ টকা। শুদ্ধ উত্তৰ: Rs ১৪০০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "word_share"
+    ],
+    "_kind": "word_share",
+    "_args": [
+      2400,
+      5,
+      12,
+      7,
+      12
+    ],
+    "id": "fractions-decimals-120"
+  },
+  {
+    "q": {
+      "en": "Which of these fractions has a terminating decimal: 9/25, 5/18, 3/14, 7/15?",
+      "as": "এই ভগ্নাংশবোৰৰ কোনটোৰ দশমিক প্ৰকাশ সমাপ্ত হয়: ৯/২৫, ৫/১৮, ৩/১৪, ৭/১৫?"
+    },
+    "options": [
+      {
+        "en": "7/15",
+        "as": "৭/১৫"
+      },
+      {
+        "en": "9/25",
+        "as": "৯/২৫"
       },
       {
         "en": "5/18",
         "as": "৫/১৮"
+      },
+      {
+        "en": "3/14",
+        "as": "৩/১৪"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "9/25 has a denominator with only 2 and 5 as prime factors, so it terminates. Correct answer: 9/25.",
+      "as": "৯/২৫ ৰ হৰত কেৱল ২ আৰু ৫ মৌলিক উৎপাদক আছে, সেয়ে দশমিক সমাপ্ত হয়। শুদ্ধ উত্তৰ: ৯/২৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "terminating"
+    ],
+    "_kind": "terminating",
+    "_args": [
+      9,
+      25,
+      5,
+      18,
+      3,
+      14,
+      7,
+      15
+    ],
+    "id": "fractions-decimals-096"
+  },
+  {
+    "q": {
+      "en": "Which of the following fractions lies between 7/10 and 4/5?",
+      "as": "তলৰ কোনটো ভগ্নাংশ ৭/১০ আৰু ৪/৫ ৰ মাজত আছে?"
+    },
+    "options": [
+      {
+        "en": "3",
+        "as": "৩"
+      },
+      {
+        "en": "3/4",
+        "as": "৩/৪"
+      },
+      {
+        "en": "3/5",
+        "as": "৩/৫"
+      },
+      {
+        "en": "9/10",
+        "as": "৯/১০"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The midpoint is (7/10 + 4/5)/2 = 3/4. Correct answer: 3/4.",
+      "as": "মধ্যবিন্দু = (৭/১০ + ৪/৫)/২ = ৩/৪। শুদ্ধ উত্তৰ: ৩/৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "between_frac"
+    ],
+    "_kind": "between_frac",
+    "_args": [
+      7,
+      10,
+      4,
+      5
+    ],
+    "id": "fractions-decimals-052"
+  },
+  {
+    "q": {
+      "en": "Express the recurring decimal 0.45... as a fraction in lowest terms.",
+      "as": "পুনৰাবৃত্তি দশমিক ০.৪৫... ক ন্যূনতম ৰূপত ভগ্নাংশলৈ ৰূপান্তৰ কৰা।"
+    },
+    "options": [
+      {
+        "en": "16/11",
+        "as": "১৬/১১"
+      },
+      {
+        "en": "5/11",
+        "as": "৫/১১"
+      },
+      {
+        "en": "9/20",
+        "as": "৯/২০"
+      },
+      {
+        "en": "1/20",
+        "as": "১/২০"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Let x = 0.45...; then 10^2x - x gives 5/11. Correct answer: 5/11.",
+      "as": "x = ০.৪৫... ধৰি ১০^২x - x কৰিলে ৫/১১ পোৱা যায়। শুদ্ধ উত্তৰ: ৫/১১।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "rec_to_frac"
+    ],
+    "_kind": "rec_to_frac",
+    "_args": [
+      "45"
+    ],
+    "id": "fractions-decimals-028"
+  },
+  {
+    "q": {
+      "en": "What is the reciprocal of the mixed number 5 1/6?",
+      "as": "৫ ১/৬ মিশ্ৰ সংখ্যাৰ প্ৰতিলোম কিমান?"
+    },
+    "options": [
+      {
+        "en": "37/31",
+        "as": "৩৭/৩১"
+      },
+      {
+        "en": "6/31",
+        "as": "৬/৩১"
+      },
+      {
+        "en": "31/6",
+        "as": "৩১/৬"
+      },
+      {
+        "en": "-31/6",
+        "as": "-৩১/৬"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "5 1/6 = 31/6; reciprocal = 6/31. Correct answer: 6/31.",
+      "as": "৫ ১/৬ = ৩১/৬; প্ৰতিলোম = ৬/৩১। শুদ্ধ উত্তৰ: ৬/৩১।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "reciprocal_mixed"
+    ],
+    "_kind": "reciprocal_mixed",
+    "_args": [
+      5,
+      1,
+      6
+    ],
+    "id": "fractions-decimals-056"
+  },
+  {
+    "q": {
+      "en": "Express the fraction 5/11 as a recurring decimal.",
+      "as": "৫/১১ ভগ্নাংশক পুনৰাবৃত্তি দশমিকত প্ৰকাশ কৰা।"
+    },
+    "options": [
+      {
+        "en": "0.455...",
+        "as": "০.৪৫৫..."
+      },
+      {
+        "en": "0.45...",
+        "as": "০.৪৫..."
+      },
+      {
+        "en": "0.4545...",
+        "as": "০.৪৫৪৫..."
+      },
+      {
+        "en": "0.46...",
+        "as": "০.৪৬..."
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Long division repeats the digit 45, so the decimal is 0.45.... Correct answer: 0.45....",
+      "as": "দীঘল বিভাজনত ৪৫ পুনৰাবৃত্তি হয়, সেয়ে দশমিক ০.৪৫...। শুদ্ধ উত্তৰ: ০.৪৫...।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "frac_to_rec_decimal"
+    ],
+    "_kind": "frac_to_rec_decimal",
+    "_args": [
+      5,
+      11,
+      "45"
+    ],
+    "id": "fractions-decimals-040"
+  },
+  {
+    "q": {
+      "en": "Express the decimal 2.75 as a fraction in lowest terms.",
+      "as": "২.৭৫ দশমিকক ন্যূনতম ৰূপত ভগ্নাংশলৈ ৰূপান্তৰ কৰা।"
+    },
+    "options": [
+      {
+        "en": "11/2",
+        "as": "১১/২"
+      },
+      {
+        "en": "11/4",
+        "as": "১১/৪"
+      },
+      {
+        "en": "15/4",
+        "as": "১৫/৪"
+      },
+      {
+        "en": "7/4",
+        "as": "৭/৪"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Write over 10^2 and cancel: 11/4. Correct answer: 11/4.",
+      "as": "১০^২ ৰ ওপৰত লিখি কাটি দিলে ১১/৪ পোৱা যায়। শুদ্ধ উত্তৰ: ১১/৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "dec_to_frac"
+    ],
+    "_kind": "dec_to_frac",
+    "_args": [
+      2.75
+    ],
+    "id": "fractions-decimals-080"
+  },
+  {
+    "q": {
+      "en": "Find x if 7/9 : x = 14/15.",
+      "as": "৭/৯ : x = ১৪/১৫ হ'লে x নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "98/135",
+        "as": "৯৮/১৩৫"
+      },
+      {
+        "en": "5/6",
+        "as": "৫/৬"
+      },
+      {
+        "en": "11/6",
+        "as": "১১/৬"
+      },
+      {
+        "en": "-1/6",
+        "as": "-১/৬"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Cross-multiply: x = (7/9) x (15/14) = 5/6. Correct answer: 5/6.",
+      "as": "ক্ৰছ-গুণ কৰিলে x = (৭/৯) x (১৫/১৪) = ৫/৬। শুদ্ধ উত্তৰ: ৫/৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "proportion_frac"
+    ],
+    "_kind": "proportion_frac",
+    "_args": [
+      7,
+      9,
+      14,
+      15
+    ],
+    "id": "fractions-decimals-104"
+  },
+  {
+    "q": {
+      "en": "Solve for x: x + 7/9 = 13/15.",
+      "as": "x ৰ বাবে সমাধান কৰা: x + ৭/৯ = ১৩/১৫।"
+    },
+    "options": [
+      {
+        "en": "5/6",
+        "as": "৫/৬"
+      },
+      {
+        "en": "4/45",
+        "as": "৪/৪৫"
+      },
+      {
+        "en": "49/45",
+        "as": "৪৯/৪৫"
+      },
+      {
+        "en": "-41/45",
+        "as": "-৪১/৪৫"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "x = 13/15 - 7/9 = 4/45. Correct answer: 4/45.",
+      "as": "x = ১৩/১৫ - ৭/৯ = ৪/৪৫। শুদ্ধ উত্তৰ: ৪/৪৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "frac_equation"
+    ],
+    "_kind": "frac_equation",
+    "_args": [
+      7,
+      9,
+      13,
+      15
+    ],
+    "id": "fractions-decimals-100"
+  },
+  {
+    "q": {
+      "en": "Evaluate: 21.3 + 14.85 - 6.45.",
+      "as": "মান নিৰ্ণয় কৰা: ২১.৩ + ১৪.৮৫ - ৬.৪৫।"
+    },
+    "options": [
+      {
+        "en": "29.8",
+        "as": "২৯.৮"
+      },
+      {
+        "en": "29.7",
+        "as": "২৯.৭"
+      },
+      {
+        "en": "42.6",
+        "as": "৪২.৬"
+      },
+      {
+        "en": "0",
+        "as": "০"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Align the decimal points and compute: 29.7. Correct answer: 29.7.",
+      "as": "দশমিক বিন্দু মিলাই হিচাপ কৰিলে ২৯.৭ পোৱা যায়। শুদ্ধ উত্তৰ: ২৯.৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Decimal",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "dec_add_sub"
+    ],
+    "_kind": "dec_add_sub",
+    "_args": [
+      21.3,
+      14.85,
+      6.45
+    ],
+    "id": "fractions-decimals-068"
+  },
+  {
+    "q": {
+      "en": "What is 5/9 of 9/10?",
+      "as": "৯/১০ ৰ ৫/৯ কিমান?"
+    },
+    "options": [
+      {
+        "en": "14/19",
+        "as": "১৪/১৯"
+      },
+      {
+        "en": "1/2",
+        "as": "১/২"
+      },
+      {
+        "en": "3/2",
+        "as": "৩/২"
+      },
+      {
+        "en": "-1/2",
+        "as": "-১/২"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Multiply the two fractions: 1/2. Correct answer: 1/2.",
+      "as": "দুয়োটা ভগ্নাংশ গুণ কৰিলে ১/২ পোৱা যায়। শুদ্ধ উত্তৰ: ১/২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "frac_of_frac"
+    ],
+    "_kind": "frac_of_frac",
+    "_args": [
+      5,
+      9,
+      9,
+      10
+    ],
+    "id": "fractions-decimals-108"
+  },
+  {
+    "q": {
+      "en": "Arrange the decimals 0.07, 0.007 and 0.7 in ascending order.",
+      "as": "০.০৭, ০.০০৭ আৰু ০.৭ দশমিকক ঊৰ্ধ্বক্ৰমত সজাই লিখা।"
+    },
+    "options": [
+      {
+        "en": "0.007 < 0.7 < 0.07",
+        "as": "০.০০৭ < ০.৭ < ০.০৭"
+      },
+      {
+        "en": "0.007 < 0.07 < 0.7",
+        "as": "০.০০৭ < ০.০৭ < ০.৭"
+      },
+      {
+        "en": "0.07 < 0.007 < 0.7",
+        "as": "০.০৭ < ০.০০৭ < ০.৭"
+      },
+      {
+        "en": "0.07 < 0.7 < 0.007",
+        "as": "০.০৭ < ০.৭ < ০.০০৭"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Compare place values; ascending order is 0.007 < 0.07 < 0.7. Correct answer: 0.007 < 0.07 < 0.7.",
+      "as": "স্থানীয় মান তুলনা কৰিলে ঊৰ্ধ্বক্ৰম ০.০০৭ < ০.০৭ < ০.৭। শুদ্ধ উত্তৰ: ০.০০৭ < ০.০৭ < ০.৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Decimal",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "order_dec"
+    ],
+    "_kind": "order_dec",
+    "_args": [
+      0.07,
+      0.007,
+      0.7
+    ],
+    "id": "fractions-decimals-088"
+  },
+  {
+    "q": {
+      "en": "Evaluate: 4.5 x 1.2 + 2.7.",
+      "as": "মান নিৰ্ণয় কৰা: ৪.৫ x ১.২ + ২.৭।"
+    },
+    "options": [
+      {
+        "en": "8.2",
+        "as": "৮.২"
+      },
+      {
+        "en": "8.1",
+        "as": "৮.১"
+      },
+      {
+        "en": "2.7",
+        "as": "২.৭"
+      },
+      {
+        "en": "8.4",
+        "as": "৮.৪"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Multiply first, then add: 8.1. Correct answer: 8.1.",
+      "as": "প্ৰথম গুণ কৰি তাৰ পিছত যোগ কৰিলে ৮.১ পোৱা যায়। শুদ্ধ উত্তৰ: ৮.১।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Decimal",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "decimal_expression"
+    ],
+    "_kind": "decimal_expression",
+    "_args": [
+      4.5,
+      1.2,
+      2.7
+    ],
+    "id": "fractions-decimals-116"
+  },
+  {
+    "q": {
+      "en": "Evaluate: 9.6 / 1.2.",
+      "as": "মান নিৰ্ণয় কৰা: ৯.৬ / ১.২।"
+    },
+    "options": [
+      {
+        "en": "8.1",
+        "as": "৮.১"
+      },
+      {
+        "en": "8",
+        "as": "৮"
+      },
+      {
+        "en": "11.52",
+        "as": "১১.৫২"
+      },
+      {
+        "en": "0.125",
+        "as": "০.১২৫"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Shift the decimal point in both numbers and divide: 8. Correct answer: 8.",
+      "as": "দুয়োটা সংখ্যাত দশমিক বিন্দু স্থানান্তৰ কৰি ভাগ কৰিলে ৮ পোৱা যায়। শুদ্ধ উত্তৰ: ৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Decimal",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "dec_div"
+    ],
+    "_kind": "dec_div",
+    "_args": [
+      9.6,
+      1.2
+    ],
+    "id": "fractions-decimals-076"
+  },
+  {
+    "q": {
+      "en": "Evaluate: 1.25 x 0.08.",
+      "as": "মান নিৰ্ণয় কৰা: ১.২৫ x ০.০৮।"
+    },
+    "options": [
+      {
+        "en": "1.33",
+        "as": "১.৩৩"
+      },
+      {
+        "en": "0.1",
+        "as": "০.১"
+      },
+      {
+        "en": "1",
+        "as": "১"
+      },
+      {
+        "en": "0.01",
+        "as": "০.০১"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Multiply ignoring the decimal, then place the decimal point: 0.1. Correct answer: 0.1.",
+      "as": "দশমিক নধৰি গুণ কৰি পিছত দশমিক বিন্দু স্থাপন কৰিলে ০.১ পোৱা যায়। শুদ্ধ উত্তৰ: ০.১।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Decimal",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "dec_mul"
+    ],
+    "_kind": "dec_mul",
+    "_args": [
+      1.25,
+      0.08
+    ],
+    "id": "fractions-decimals-072"
+  },
+  {
+    "q": {
+      "en": "Arrange the fractions 7/8, 9/10 and 11/13 in ascending order.",
+      "as": "৭/৮, ৯/১০ আৰু ১১/১৩ ভগ্নাংশক ঊৰ্ধ্বক্ৰমত সজাই লিখা।"
+    },
+    "options": [
+      {
+        "en": "9/10 < 7/8 < 11/13",
+        "as": "৯/১০ < ৭/৮ < ১১/১৩"
+      },
+      {
+        "en": "11/13 < 7/8 < 9/10",
+        "as": "১১/১৩ < ৭/৮ < ৯/১০"
+      },
+      {
+        "en": "7/8 < 9/10 < 11/13",
+        "as": "৭/৮ < ৯/১০ < ১১/১৩"
+      },
+      {
+        "en": "7/8 < 11/13 < 9/10",
+        "as": "৭/৮ < ১১/১৩ < ৯/১০"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Convert to decimals or like fractions; ascending order is 11/13 < 7/8 < 9/10. Correct answer: 11/13 < 7/8 < 9/10.",
+      "as": "দশমিক বা সমান হৰলৈ ৰূপান্তৰ কৰিলে ঊৰ্ধ্বক্ৰম ১১/১৩ < ৭/৮ < ৯/১০। শুদ্ধ উত্তৰ: ১১/১৩ < ৭/৮ < ৯/১০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "order_frac"
+    ],
+    "_kind": "order_frac",
+    "_args": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      13
+    ],
+    "id": "fractions-decimals-048"
+  },
+  {
+    "q": {
+      "en": "Compare the fractions 11/13 and 9/11. Which relation is correct?",
+      "as": "১১/১৩ আৰু ৯/১১ ভগ্নাংশ দুটা তুলনা কৰা। কোনটো সম্পৰ্ক শুদ্ধ?"
+    },
+    "options": [
+      {
+        "en": "Cannot be determined",
+        "as": "Cannot be determined"
+      },
+      {
+        "en": ">",
+        "as": ">"
+      },
+      {
+        "en": "<",
+        "as": "<"
+      },
+      {
+        "en": "=",
+        "as": "="
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Cross-multiply: 11 x 11 > 9 x 13, so >. Correct answer: >.",
+      "as": "ক্ৰছ-গুণ কৰিলে ১১ x ১১ > ৯ x ১৩, সেয়ে >। শুদ্ধ উত্তৰ: >।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "compare_frac"
+    ],
+    "_kind": "compare_frac",
+    "_args": [
+      11,
+      13,
+      9,
+      11
+    ],
+    "id": "fractions-decimals-044"
+  },
+  {
+    "q": {
+      "en": "Compare the decimals 0.303 and 0.33. Which relation is correct?",
+      "as": "০.৩০৩ আৰু ০.৩৩ দশমিক তুলনা কৰা। কোনটো সম্পৰ্ক শুদ্ধ?"
+    },
+    "options": [
+      {
+        "en": "Cannot be determined",
+        "as": "Cannot be determined"
+      },
+      {
+        "en": "<",
+        "as": "<"
+      },
+      {
+        "en": ">",
+        "as": ">"
+      },
+      {
+        "en": "=",
+        "as": "="
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Compare digit by digit; the correct relation is <. Correct answer: <.",
+      "as": "অংক অনুসৰি তুলনা কৰিলে শুদ্ধ সম্পৰ্ক <। শুদ্ধ উত্তৰ: <।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Decimal",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "dec_cmp"
+    ],
+    "_kind": "dec_cmp",
+    "_args": [
+      0.303,
+      0.33
+    ],
+    "id": "fractions-decimals-092"
+  },
+  {
+    "q": {
+      "en": "Simplify: (1/2 + 1/3) / (1/4).",
+      "as": "সৰল কৰা: (১/২ + ১/৩) / (১/৪)।"
+    },
+    "options": [
+      {
+        "en": "10/3",
+        "as": "১০/৩"
+      },
+      {
+        "en": "20/3",
+        "as": "২০/৩"
+      },
+      {
+        "en": "5/3",
+        "as": "৫/৩"
+      },
+      {
+        "en": "13/3",
+        "as": "১৩/৩"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "First add the numerator, then multiply by the reciprocal: 10/3. Correct answer: 10/3.",
+      "as": "প্ৰথম লব যোগ কৰি তাৰ পিছত ওলোটা হৰৰে গুণ কৰিলে ১০/৩ পোৱা যায়। শুদ্ধ উত্তৰ: ১০/৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "complex_frac"
+    ],
+    "_kind": "complex_frac",
+    "_args": [
+      1,
+      2,
+      1,
+      3,
+      1,
+      4
+    ],
+    "id": "fractions-decimals-017"
+  },
+  {
+    "q": {
+      "en": "Express the recurring decimal 0.16... as a fraction in lowest terms.",
+      "as": "পুনৰাবৃত্তি দশমিক ০.১৬... ক ন্যূনতম ৰূপত ভগ্নাংশলৈ ৰূপান্তৰ কৰা।"
+    },
+    "options": [
+      {
+        "en": "1/6",
+        "as": "১/৬"
+      },
+      {
+        "en": "4/25",
+        "as": "৪/২৫"
+      },
+      {
+        "en": "7/6",
+        "as": "৭/৬"
+      },
+      {
+        "en": "-5/6",
+        "as": "-৫/৬"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Subtract the non-repeating part and divide by 9s and 0s: 1/6. Correct answer: 1/6.",
+      "as": "অপুনৰাবৃত্তি অংশ বিয়োগ কৰি ৯ আৰু ০ ৰে হৰ কৰিলে ১/৬ পোৱা যায়। শুদ্ধ উত্তৰ: ১/৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "mixed_rec_to_frac"
+    ],
+    "_kind": "mixed_rec_to_frac",
+    "_args": [
+      "1",
+      "6"
+    ],
+    "id": "fractions-decimals-029"
+  },
+  {
+    "q": {
+      "en": "Express the fraction 3/8 as a decimal.",
+      "as": "৩/৮ ভগ্নাংশক দশমিকত প্ৰকাশ কৰা।"
+    },
+    "options": [
+      {
+        "en": "0.375",
+        "as": "০.৩৭৫"
+      },
+      {
+        "en": "0.475",
+        "as": "০.৪৭৫"
+      },
+      {
+        "en": "0.275",
+        "as": "০.২৭৫"
+      },
+      {
+        "en": "0.75",
+        "as": "০.৭৫"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Divide 3 by 8 to get 0.375. Correct answer: 0.375.",
+      "as": "৩ ক ৮ ৰে ভাগ কৰিলে ০.৩৭৫ পোৱা যায়। শুদ্ধ উত্তৰ: ০.৩৭৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Decimal",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "to_decimal"
+    ],
+    "_kind": "to_decimal",
+    "_args": [
+      3,
+      8
+    ],
+    "id": "fractions-decimals-033"
+  },
+  {
+    "q": {
+      "en": "What is 3/5 of 250?",
+      "as": "২৫০ ৰ ৩/৫ কিমান?"
+    },
+    "options": [
+      {
+        "en": "150",
+        "as": "১৫০"
+      },
+      {
+        "en": "151",
+        "as": "১৫১"
+      },
+      {
+        "en": "149",
+        "as": "১৪৯"
+      },
+      {
+        "en": "50/3",
+        "as": "৫০/৩"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "(3/5) x 250 = 150. Correct answer: 150.",
+      "as": "(৩/৫) x ২৫০ = ১৫০। শুদ্ধ উত্তৰ: ১৫০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "frac_of"
+    ],
+    "_kind": "frac_of",
+    "_args": [
+      3,
+      5,
+      250
+    ],
+    "id": "fractions-decimals-057"
+  },
+  {
+    "q": {
+      "en": "Simplify: (2/3 + 3/4) / (5/6).",
+      "as": "সৰল কৰা: (২/৩ + ৩/৪) / (৫/৬)।"
+    },
+    "options": [
+      {
+        "en": "17/5",
+        "as": "১৭/৫"
+      },
+      {
+        "en": "17/20",
+        "as": "১৭/২০"
+      },
+      {
+        "en": "27/10",
+        "as": "২৭/১০"
+      },
+      {
+        "en": "17/10",
+        "as": "১৭/১০"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "First add the numerator, then multiply by the reciprocal: 17/10. Correct answer: 17/10.",
+      "as": "প্ৰথম লব যোগ কৰি তাৰ পিছত ওলোটা হৰৰে গুণ কৰিলে ১৭/১০ পোৱা যায়। শুদ্ধ উত্তৰ: ১৭/১০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "complex_frac"
+    ],
+    "_kind": "complex_frac",
+    "_args": [
+      2,
+      3,
+      3,
+      4,
+      5,
+      6
+    ],
+    "id": "fractions-decimals-018"
+  },
+  {
+    "q": {
+      "en": "Express the recurring decimal 0.23... as a fraction in lowest terms.",
+      "as": "পুনৰাবৃত্তি দশমিক ০.২৩... ক ন্যূনতম ৰূপত ভগ্নাংশলৈ ৰূপান্তৰ কৰা।"
+    },
+    "options": [
+      {
+        "en": "23/100",
+        "as": "২৩/১০০"
+      },
+      {
+        "en": "37/30",
+        "as": "৩৭/৩০"
+      },
+      {
+        "en": "-23/30",
+        "as": "-২৩/৩০"
+      },
+      {
+        "en": "7/30",
+        "as": "৭/৩০"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Subtract the non-repeating part and divide by 9s and 0s: 7/30. Correct answer: 7/30.",
+      "as": "অপুনৰাবৃত্তি অংশ বিয়োগ কৰি ৯ আৰু ০ ৰে হৰ কৰিলে ৭/৩০ পোৱা যায়। শুদ্ধ উত্তৰ: ৭/৩০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "mixed_rec_to_frac"
+    ],
+    "_kind": "mixed_rec_to_frac",
+    "_args": [
+      "2",
+      "3"
+    ],
+    "id": "fractions-decimals-030"
+  },
+  {
+    "q": {
+      "en": "Express the fraction 9/16 as a decimal.",
+      "as": "৯/১৬ ভগ্নাংশক দশমিকত প্ৰকাশ কৰা।"
+    },
+    "options": [
+      {
+        "en": "0.6625",
+        "as": "০.৬৬২৫"
+      },
+      {
+        "en": "0.4625",
+        "as": "০.৪৬২৫"
+      },
+      {
+        "en": "1.125",
+        "as": "১.১২৫"
+      },
+      {
+        "en": "0.5625",
+        "as": "০.৫৬২৫"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Divide 9 by 16 to get 0.5625. Correct answer: 0.5625.",
+      "as": "৯ ক ১৬ ৰে ভাগ কৰিলে ০.৫৬২৫ পোৱা যায়। শুদ্ধ উত্তৰ: ০.৫৬২৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Decimal",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "to_decimal"
+    ],
+    "_kind": "to_decimal",
+    "_args": [
+      9,
+      16
+    ],
+    "id": "fractions-decimals-034"
+  },
+  {
+    "q": {
+      "en": "What is 4/7 of 420?",
+      "as": "৪২০ ৰ ৪/৭ কিমান?"
+    },
+    "options": [
+      {
+        "en": "241",
+        "as": "২৪১"
+      },
+      {
+        "en": "239",
+        "as": "২৩৯"
+      },
+      {
+        "en": "15",
+        "as": "১৫"
+      },
+      {
+        "en": "240",
+        "as": "২৪০"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "(4/7) x 420 = 240. Correct answer: 240.",
+      "as": "(৪/৭) x ৪২০ = ২৪০। শুদ্ধ উত্তৰ: ২৪০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "frac_of"
+    ],
+    "_kind": "frac_of",
+    "_args": [
+      4,
+      7,
+      420
+    ],
+    "id": "fractions-decimals-058"
+  },
+  {
+    "q": {
+      "en": "Simplify: (3/5 + 7/10) / (2/5).",
+      "as": "সৰল কৰা: (৩/৫ + ৭/১০) / (২/৫)।"
+    },
+    "options": [
+      {
+        "en": "13/8",
+        "as": "১৩/৮"
+      },
+      {
+        "en": "17/4",
+        "as": "১৭/৪"
+      },
+      {
+        "en": "13/4",
+        "as": "১৩/৪"
+      },
+      {
+        "en": "13/2",
+        "as": "১৩/২"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "First add the numerator, then multiply by the reciprocal: 13/4. Correct answer: 13/4.",
+      "as": "প্ৰথম লব যোগ কৰি তাৰ পিছত ওলোটা হৰৰে গুণ কৰিলে ১৩/৪ পোৱা যায়। শুদ্ধ উত্তৰ: ১৩/৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "complex_frac"
+    ],
+    "_kind": "complex_frac",
+    "_args": [
+      3,
+      5,
+      7,
+      10,
+      2,
+      5
+    ],
+    "id": "fractions-decimals-019"
+  },
+  {
+    "q": {
+      "en": "Express the recurring decimal 0.027... as a fraction in lowest terms.",
+      "as": "পুনৰাবৃত্তি দশমিক ০.০২৭... ক ন্যূনতম ৰূপত ভগ্নাংশলৈ ৰূপান্তৰ কৰা।"
+    },
+    "options": [
+      {
+        "en": "113/110",
+        "as": "১১৩/১১০"
+      },
+      {
+        "en": "-107/110",
+        "as": "-১০৭/১১০"
+      },
+      {
+        "en": "3/110",
+        "as": "৩/১১০"
+      },
+      {
+        "en": "27/1000",
+        "as": "২৭/১০০০"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Subtract the non-repeating part and divide by 9s and 0s: 3/110. Correct answer: 3/110.",
+      "as": "অপুনৰাবৃত্তি অংশ বিয়োগ কৰি ৯ আৰু ০ ৰে হৰ কৰিলে ৩/১১০ পোৱা যায়। শুদ্ধ উত্তৰ: ৩/১১০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "mixed_rec_to_frac"
+    ],
+    "_kind": "mixed_rec_to_frac",
+    "_args": [
+      "0",
+      "27"
+    ],
+    "id": "fractions-decimals-031"
+  },
+  {
+    "q": {
+      "en": "Express the fraction 7/20 as a decimal.",
+      "as": "৭/২০ ভগ্নাংশক দশমিকত প্ৰকাশ কৰা।"
+    },
+    "options": [
+      {
+        "en": "0.25",
+        "as": "০.২৫"
+      },
+      {
+        "en": "0.7",
+        "as": "০.৭"
+      },
+      {
+        "en": "0.35",
+        "as": "০.৩৫"
+      },
+      {
+        "en": "0.45",
+        "as": "০.৪৫"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Divide 7 by 20 to get 0.35. Correct answer: 0.35.",
+      "as": "৭ ক ২০ ৰে ভাগ কৰিলে ০.৩৫ পোৱা যায়। শুদ্ধ উত্তৰ: ০.৩৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Decimal",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "to_decimal"
+    ],
+    "_kind": "to_decimal",
+    "_args": [
+      7,
+      20
+    ],
+    "id": "fractions-decimals-035"
+  },
+  {
+    "q": {
+      "en": "What is 5/8 of 640?",
+      "as": "৬৪০ ৰ ৫/৮ কিমান?"
+    },
+    "options": [
+      {
+        "en": "399",
+        "as": "৩৯৯"
+      },
+      {
+        "en": "16",
+        "as": "১৬"
+      },
+      {
+        "en": "400",
+        "as": "৪০০"
+      },
+      {
+        "en": "401",
+        "as": "৪০১"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "(5/8) x 640 = 400. Correct answer: 400.",
+      "as": "(৫/৮) x ৬৪০ = ৪০০। শুদ্ধ উত্তৰ: ৪০০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "frac_of"
+    ],
+    "_kind": "frac_of",
+    "_args": [
+      5,
+      8,
+      640
+    ],
+    "id": "fractions-decimals-059"
+  },
+  {
+    "q": {
+      "en": "Simplify: (5/6 + 7/12) / (3/4).",
+      "as": "সৰল কৰা: (৫/৬ + ৭/১২) / (৩/৪)।"
+    },
+    "options": [
+      {
+        "en": "26/9",
+        "as": "২৬/৯"
+      },
+      {
+        "en": "17/9",
+        "as": "১৭/৯"
+      },
+      {
+        "en": "34/9",
+        "as": "৩৪/৯"
+      },
+      {
+        "en": "17/18",
+        "as": "১৭/১৮"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "First add the numerator, then multiply by the reciprocal: 17/9. Correct answer: 17/9.",
+      "as": "প্ৰথম লব যোগ কৰি তাৰ পিছত ওলোটা হৰৰে গুণ কৰিলে ১৭/৯ পোৱা যায়। শুদ্ধ উত্তৰ: ১৭/৯।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "complex_frac"
+    ],
+    "_kind": "complex_frac",
+    "_args": [
+      5,
+      6,
+      7,
+      12,
+      3,
+      4
+    ],
+    "id": "fractions-decimals-020"
+  },
+  {
+    "q": {
+      "en": "Express the recurring decimal 0.145... as a fraction in lowest terms.",
+      "as": "পুনৰাবৃত্তি দশমিক ০.১৪৫... ক ন্যূনতম ৰূপত ভগ্নাংশলৈ ৰূপান্তৰ কৰা।"
+    },
+    "options": [
+      {
+        "en": "-47/55",
+        "as": "-৪৭/৫৫"
+      },
+      {
+        "en": "8/55",
+        "as": "৮/৫৫"
+      },
+      {
+        "en": "29/200",
+        "as": "২৯/২০০"
+      },
+      {
+        "en": "63/55",
+        "as": "৬৩/৫৫"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Subtract the non-repeating part and divide by 9s and 0s: 8/55. Correct answer: 8/55.",
+      "as": "অপুনৰাবৃত্তি অংশ বিয়োগ কৰি ৯ আৰু ০ ৰে হৰ কৰিলে ৮/৫৫ পোৱা যায়। শুদ্ধ উত্তৰ: ৮/৫৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "mixed_rec_to_frac"
+    ],
+    "_kind": "mixed_rec_to_frac",
+    "_args": [
+      "1",
+      "45"
+    ],
+    "id": "fractions-decimals-032"
+  },
+  {
+    "q": {
+      "en": "Express the fraction 11/25 as a decimal.",
+      "as": "১১/২৫ ভগ্নাংশক দশমিকত প্ৰকাশ কৰা।"
+    },
+    "options": [
+      {
+        "en": "0.88",
+        "as": "০.৮৮"
+      },
+      {
+        "en": "0.44",
+        "as": "০.৪৪"
+      },
+      {
+        "en": "0.54",
+        "as": "০.৫৪"
+      },
+      {
+        "en": "0.34",
+        "as": "০.৩৪"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Divide 11 by 25 to get 0.44. Correct answer: 0.44.",
+      "as": "১১ ক ২৫ ৰে ভাগ কৰিলে ০.৪৪ পোৱা যায়। শুদ্ধ উত্তৰ: ০.৪৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Decimal",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "to_decimal"
+    ],
+    "_kind": "to_decimal",
+    "_args": [
+      11,
+      25
+    ],
+    "id": "fractions-decimals-036"
+  },
+  {
+    "q": {
+      "en": "What is 7/12 of 720?",
+      "as": "৭২০ ৰ ৭/১২ কিমান?"
+    },
+    "options": [
+      {
+        "en": "60/7",
+        "as": "৬০/৭"
+      },
+      {
+        "en": "420",
+        "as": "৪২০"
+      },
+      {
+        "en": "421",
+        "as": "৪২১"
+      },
+      {
+        "en": "419",
+        "as": "৪১৯"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "(7/12) x 720 = 420. Correct answer: 420.",
+      "as": "(৭/১২) x ৭২০ = ৪২০। শুদ্ধ উত্তৰ: ৪২০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "frac_of"
+    ],
+    "_kind": "frac_of",
+    "_args": [
+      7,
+      12,
+      720
+    ],
+    "id": "fractions-decimals-060"
+  },
+  {
+    "q": {
+      "en": "Simplify: 1/2 + 2/3 + 3/4.",
+      "as": "সৰল কৰা: ১/২ + ২/৩ + ৩/৪।"
+    },
+    "options": [
+      {
+        "en": "23/12",
+        "as": "২৩/১২"
+      },
+      {
+        "en": "35/12",
+        "as": "৩৫/১২"
+      },
+      {
+        "en": "11/12",
+        "as": "১১/১২"
+      },
+      {
+        "en": "23/6",
+        "as": "২৩/৬"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Take the LCM of the denominators and add: 23/12. Correct answer: 23/12.",
+      "as": "হৰসমূহৰ ল.সা.গু. লৈ যোগ কৰিলে ২৩/১২ পোৱা যায়। শুদ্ধ উত্তৰ: ২৩/১২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "frac_add"
+    ],
+    "_kind": "frac_add",
+    "_args": [
+      1,
+      2,
+      2,
+      3,
+      3,
+      4
+    ],
+    "id": "fractions-decimals-001"
+  },
+  {
+    "q": {
+      "en": "Express the fraction 7/8 as a decimal.",
+      "as": "৭/৮ ভগ্নাংশক দশমিকত প্ৰকাশ কৰা।"
+    },
+    "options": [
+      {
+        "en": "0.875",
+        "as": "০.৮৭৫"
+      },
+      {
+        "en": "0.975",
+        "as": "০.৯৭৫"
+      },
+      {
+        "en": "0.775",
+        "as": "০.৭৭৫"
+      },
+      {
+        "en": "1.75",
+        "as": "১.৭৫"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Divide 7 by 8 to get 0.875. Correct answer: 0.875.",
+      "as": "৭ ক ৮ ৰে ভাগ কৰিলে ০.৮৭৫ পোৱা যায়। শুদ্ধ উত্তৰ: ০.৮৭৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "frac_to_dec"
+    ],
+    "_kind": "frac_to_dec",
+    "_args": [
+      7,
+      8
+    ],
+    "id": "fractions-decimals-081"
+  },
+  {
+    "q": {
+      "en": "Simplify: 3/4 + 5/6 + 7/8.",
+      "as": "সৰল কৰা: ৩/৪ + ৫/৬ + ৭/৮।"
+    },
+    "options": [
+      {
+        "en": "83/24",
+        "as": "৮৩/২৪"
+      },
+      {
+        "en": "35/24",
+        "as": "৩৫/২৪"
+      },
+      {
+        "en": "59/12",
+        "as": "৫৯/১২"
+      },
+      {
+        "en": "59/24",
+        "as": "৫৯/২৪"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Take the LCM of the denominators and add: 59/24. Correct answer: 59/24.",
+      "as": "হৰসমূহৰ ল.সা.গু. লৈ যোগ কৰিলে ৫৯/২৪ পোৱা যায়। শুদ্ধ উত্তৰ: ৫৯/২৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "frac_add"
+    ],
+    "_kind": "frac_add",
+    "_args": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "id": "fractions-decimals-002"
+  },
+  {
+    "q": {
+      "en": "Express the fraction 13/16 as a decimal.",
+      "as": "১৩/১৬ ভগ্নাংশক দশমিকত প্ৰকাশ কৰা।"
+    },
+    "options": [
+      {
+        "en": "0.9125",
+        "as": "০.৯১২৫"
+      },
+      {
+        "en": "0.7125",
+        "as": "০.৭১২৫"
+      },
+      {
+        "en": "1.625",
+        "as": "১.৬২৫"
+      },
+      {
+        "en": "0.8125",
+        "as": "০.৮১২৫"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Divide 13 by 16 to get 0.8125. Correct answer: 0.8125.",
+      "as": "১৩ ক ১৬ ৰে ভাগ কৰিলে ০.৮১২৫ পোৱা যায়। শুদ্ধ উত্তৰ: ০.৮১২৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "frac_to_dec"
+    ],
+    "_kind": "frac_to_dec",
+    "_args": [
+      13,
+      16
+    ],
+    "id": "fractions-decimals-082"
+  },
+  {
+    "q": {
+      "en": "Simplify: 2/3 + 4/5 + 5/6.",
+      "as": "সৰল কৰা: ২/৩ + ৪/৫ + ৫/৬।"
+    },
+    "options": [
+      {
+        "en": "13/10",
+        "as": "১৩/১০"
+      },
+      {
+        "en": "23/5",
+        "as": "২৩/৫"
+      },
+      {
+        "en": "23/10",
+        "as": "২৩/১০"
+      },
+      {
+        "en": "33/10",
+        "as": "৩৩/১০"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Take the LCM of the denominators and add: 23/10. Correct answer: 23/10.",
+      "as": "হৰসমূহৰ ল.সা.গু. লৈ যোগ কৰিলে ২৩/১০ পোৱা যায়। শুদ্ধ উত্তৰ: ২৩/১০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "frac_add"
+    ],
+    "_kind": "frac_add",
+    "_args": [
+      2,
+      3,
+      4,
+      5,
+      5,
+      6
+    ],
+    "id": "fractions-decimals-003"
+  },
+  {
+    "q": {
+      "en": "Express the fraction 9/40 as a decimal.",
+      "as": "৯/৪০ ভগ্নাংশক দশমিকত প্ৰকাশ কৰা।"
+    },
+    "options": [
+      {
+        "en": "0.125",
+        "as": "০.১২৫"
+      },
+      {
+        "en": "0.45",
+        "as": "০.৪৫"
+      },
+      {
+        "en": "0.225",
+        "as": "০.২২৫"
+      },
+      {
+        "en": "0.325",
+        "as": "০.৩২৫"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Divide 9 by 40 to get 0.225. Correct answer: 0.225.",
+      "as": "৯ ক ৪০ ৰে ভাগ কৰিলে ০.২২৫ পোৱা যায়। শুদ্ধ উত্তৰ: ০.২২৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "frac_to_dec"
+    ],
+    "_kind": "frac_to_dec",
+    "_args": [
+      9,
+      40
+    ],
+    "id": "fractions-decimals-083"
+  },
+  {
+    "q": {
+      "en": "Simplify: 5/6 + 7/9 + 11/18.",
+      "as": "সৰল কৰা: ৫/৬ + ৭/৯ + ১১/১৮।"
+    },
+    "options": [
+      {
+        "en": "40/9",
+        "as": "৪০/৯"
+      },
+      {
+        "en": "20/9",
+        "as": "২০/৯"
+      },
+      {
+        "en": "29/9",
+        "as": "২৯/৯"
+      },
+      {
+        "en": "11/9",
+        "as": "১১/৯"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Take the LCM of the denominators and add: 20/9. Correct answer: 20/9.",
+      "as": "হৰসমূহৰ ল.সা.গু. লৈ যোগ কৰিলে ২০/৯ পোৱা যায়। শুদ্ধ উত্তৰ: ২০/৯।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "frac_add"
+    ],
+    "_kind": "frac_add",
+    "_args": [
+      5,
+      6,
+      7,
+      9,
+      11,
+      18
+    ],
+    "id": "fractions-decimals-004"
+  },
+  {
+    "q": {
+      "en": "Express the fraction 17/25 as a decimal.",
+      "as": "১৭/২৫ ভগ্নাংশক দশমিকত প্ৰকাশ কৰা।"
+    },
+    "options": [
+      {
+        "en": "1.36",
+        "as": "১.৩৬"
+      },
+      {
+        "en": "0.68",
+        "as": "০.৬৮"
+      },
+      {
+        "en": "0.78",
+        "as": "০.৭৮"
+      },
+      {
+        "en": "0.58",
+        "as": "০.৫৮"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Divide 17 by 25 to get 0.68. Correct answer: 0.68.",
+      "as": "১৭ ক ২৫ ৰে ভাগ কৰিলে ০.৬৮ পোৱা যায়। শুদ্ধ উত্তৰ: ০.৬৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "frac_to_dec"
+    ],
+    "_kind": "frac_to_dec",
+    "_args": [
+      17,
+      25
+    ],
+    "id": "fractions-decimals-084"
+  },
+  {
+    "q": {
+      "en": "Simplify: 7/8 - 3/5.",
+      "as": "সৰল কৰা: ৭/৮ - ৩/৫।"
+    },
+    "options": [
+      {
+        "en": "11/40",
+        "as": "১১/৪০"
+      },
+      {
+        "en": "51/40",
+        "as": "৫১/৪০"
+      },
+      {
+        "en": "-29/40",
+        "as": "-২৯/৪০"
+      },
+      {
+        "en": "-11/40",
+        "as": "-১১/৪০"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Take the LCM of the denominators and subtract: 11/40. Correct answer: 11/40.",
+      "as": "হৰসমূহৰ ল.সা.গু. লৈ বিয়োগ কৰিলে ১১/৪০ পোৱা যায়। শুদ্ধ উত্তৰ: ১১/৪০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "frac_sub"
+    ],
+    "_kind": "frac_sub",
+    "_args": [
+      7,
+      8,
+      3,
+      5
+    ],
+    "id": "fractions-decimals-005"
+  },
+  {
+    "q": {
+      "en": "Simplify: 9/10 - 5/6.",
+      "as": "সৰল কৰা: ৯/১০ - ৫/৬।"
+    },
+    "options": [
+      {
+        "en": "16/15",
+        "as": "১৬/১৫"
+      },
+      {
+        "en": "-14/15",
+        "as": "-১৪/১৫"
+      },
+      {
+        "en": "-1/15",
+        "as": "-১/১৫"
+      },
+      {
+        "en": "1/15",
+        "as": "১/১৫"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Take the LCM of the denominators and subtract: 1/15. Correct answer: 1/15.",
+      "as": "হৰসমূহৰ ল.সা.গু. লৈ বিয়োগ কৰিলে ১/১৫ পোৱা যায়। শুদ্ধ উত্তৰ: ১/১৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "frac_sub"
+    ],
+    "_kind": "frac_sub",
+    "_args": [
+      9,
+      10,
+      5,
+      6
+    ],
+    "id": "fractions-decimals-006"
+  },
+  {
+    "q": {
+      "en": "Simplify: 11/12 - 7/9.",
+      "as": "সৰল কৰা: ১১/১২ - ৭/৯।"
+    },
+    "options": [
+      {
+        "en": "-31/36",
+        "as": "-৩১/৩৬"
+      },
+      {
+        "en": "-5/36",
+        "as": "-৫/৩৬"
       },
       {
         "en": "5/36",
@@ -1285,2318 +4722,425 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "With a common denominator, 11/12 - 7/9 = 5/36.",
-      "as": "একে হৰত লিখিলে ১১/১২ - ৭/৯ = ৫/৩৬।"
-    }
+      "en": "Take the LCM of the denominators and subtract: 5/36. Correct answer: 5/36.",
+      "as": "হৰসমূহৰ ল.সা.গু. লৈ বিয়োগ কৰিলে ৫/৩৬ পোৱা যায়। শুদ্ধ উত্তৰ: ৫/৩৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "frac_sub"
+    ],
+    "_kind": "frac_sub",
+    "_args": [
+      11,
+      12,
+      7,
+      9
+    ],
+    "id": "fractions-decimals-007"
   },
   {
-    "id": "fractions-decimals-070",
     "q": {
-      "en": "Express the fraction 13/20 as a decimal.",
-      "as": "১৩/২০ ভগ্নাংশক দশমিকত প্ৰকাশ কৰা।"
+      "en": "Simplify: 13/15 - 5/7.",
+      "as": "সৰল কৰা: ১৩/১৫ - ৫/৭।"
     },
     "options": [
       {
-        "en": "0.66",
-        "as": "০.৬৬"
+        "en": "-16/105",
+        "as": "-১৬/১০৫"
       },
       {
-        "en": "0.64",
-        "as": "০.৬৪"
+        "en": "16/105",
+        "as": "১৬/১০৫"
       },
       {
-        "en": "0.75",
-        "as": "০.৭৫"
+        "en": "121/105",
+        "as": "১২১/১০৫"
       },
       {
-        "en": "0.65",
-        "as": "০.৬৫"
+        "en": "-89/105",
+        "as": "-৮৯/১০৫"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Take the LCM of the denominators and subtract: 16/105. Correct answer: 16/105.",
+      "as": "হৰসমূহৰ ল.সা.গু. লৈ বিয়োগ কৰিলে ১৬/১০৫ পোৱা যায়। শুদ্ধ উত্তৰ: ১৬/১০৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Fraction",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "frac_sub"
+    ],
+    "_kind": "frac_sub",
+    "_args": [
+      13,
+      15,
+      5,
+      7
+    ],
+    "id": "fractions-decimals-008"
+  },
+  {
+    "q": {
+      "en": "Simplify: 2 3/1 + 5 1/2.",
+      "as": "সৰল কৰা: ২ ৩/১ + ৫ ১/২।"
+    },
+    "options": [
+      {
+        "en": "21/2",
+        "as": "২১/২"
+      },
+      {
+        "en": "23/2",
+        "as": "২৩/২"
+      },
+      {
+        "en": "19/2",
+        "as": "১৯/২"
+      },
+      {
+        "en": "21",
+        "as": "২১"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Convert to improper fractions and add: 21/2. Correct answer: 21/2.",
+      "as": "অশুদ্ধ ভগ্নাংশলৈ ৰূপান্তৰ কৰি যোগ কৰিলে ২১/২ পোৱা যায়। শুদ্ধ উত্তৰ: ২১/২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "mixed_op"
+    ],
+    "_kind": "mixed_op",
+    "_args": [
+      2,
+      3,
+      5,
+      1,
+      1,
+      2
+    ],
+    "id": "fractions-decimals-021"
+  },
+  {
+    "q": {
+      "en": "Simplify: 3 2/2 + 7 3/4.",
+      "as": "সৰল কৰা: ৩ ২/২ + ৭ ৩/৪।"
+    },
+    "options": [
+      {
+        "en": "51/4",
+        "as": "৫১/৪"
+      },
+      {
+        "en": "43/4",
+        "as": "৪৩/৪"
+      },
+      {
+        "en": "47/2",
+        "as": "৪৭/২"
+      },
+      {
+        "en": "47/4",
+        "as": "৪৭/৪"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Divide the numerator by the denominator: 13 / 20 = 0.65.",
-      "as": "লবক হৰেৰে হৰণ কৰিলে ১৩ / ২০ = ০.৬৫।"
-    }
+      "en": "Convert to improper fractions and add: 47/4. Correct answer: 47/4.",
+      "as": "অশুদ্ধ ভগ্নাংশলৈ ৰূপান্তৰ কৰি যোগ কৰিলে ৪৭/৪ পোৱা যায়। শুদ্ধ উত্তৰ: ৪৭/৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "mixed_op"
+    ],
+    "_kind": "mixed_op",
+    "_args": [
+      3,
+      2,
+      7,
+      2,
+      3,
+      4
+    ],
+    "id": "fractions-decimals-022"
   },
   {
-    "id": "fractions-decimals-022",
     "q": {
-      "en": "Find the sum: 5/8 + 7/12.",
-      "as": "যোগফল নিৰ্ণয় কৰা: ৫/৮ + ৭/১২।"
+      "en": "Simplify: 4 5/3 + 9 1/3.",
+      "as": "সৰল কৰা: ৪ ৫/৩ + ৯ ১/৩।"
     },
     "options": [
       {
-        "en": "3/5",
-        "as": "৩/৫"
+        "en": "14",
+        "as": "১৪"
+      },
+      {
+        "en": "30",
+        "as": "৩০"
+      },
+      {
+        "en": "15",
+        "as": "১৫"
+      },
+      {
+        "en": "16",
+        "as": "১৬"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Convert to improper fractions and add: 15. Correct answer: 15.",
+      "as": "অশুদ্ধ ভগ্নাংশলৈ ৰূপান্তৰ কৰি যোগ কৰিলে ১৫ পোৱা যায়। শুদ্ধ উত্তৰ: ১৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "mixed_op"
+    ],
+    "_kind": "mixed_op",
+    "_args": [
+      4,
+      5,
+      9,
+      3,
+      1,
+      3
+    ],
+    "id": "fractions-decimals-023"
+  },
+  {
+    "q": {
+      "en": "Simplify: 5 1/2 + 6 5/8.",
+      "as": "সৰল কৰা: ৫ ১/২ + ৬ ৫/৮।"
+    },
+    "options": [
+      {
+        "en": "97/4",
+        "as": "৯৭/৪"
+      },
+      {
+        "en": "97/8",
+        "as": "৯৭/৮"
+      },
+      {
+        "en": "105/8",
+        "as": "১০৫/৮"
+      },
+      {
+        "en": "89/8",
+        "as": "৮৯/৮"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Convert to improper fractions and add: 97/8. Correct answer: 97/8.",
+      "as": "অশুদ্ধ ভগ্নাংশলৈ ৰূপান্তৰ কৰি যোগ কৰিলে ৯৭/৮ পোৱা যায়। শুদ্ধ উত্তৰ: ৯৭/৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "mixed_op"
+    ],
+    "_kind": "mixed_op",
+    "_args": [
+      5,
+      1,
+      6,
+      2,
+      5,
+      8
+    ],
+    "id": "fractions-decimals-024"
+  },
+  {
+    "q": {
+      "en": "Simplify: 5 2/3 - 2 1/4.",
+      "as": "সৰল কৰা: ৫ ২/৩ - ২ ১/৪।"
+    },
+    "options": [
+      {
+        "en": "41/12",
+        "as": "৪১/১২"
+      },
+      {
+        "en": "53/12",
+        "as": "৫৩/১২"
       },
       {
         "en": "29/12",
         "as": "২৯/১২"
       },
       {
-        "en": "5/24",
-        "as": "৫/২৪"
-      },
-      {
-        "en": "29/24",
-        "as": "২৯/২৪"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "With a common denominator the two fractions add to 29/24.",
-      "as": "৮ আৰু ১২ ৰ ল.সা.গু. লৈ দুয়োটা ভগ্নাংশ একে হৰত লিখি যোগ কৰিলে ৫/৮ + ৭/১২ = ২৯/২৪।"
-    }
-  },
-  {
-    "id": "fractions-decimals-076",
-    "q": {
-      "en": "Evaluate: 15.375 + 8.25.",
-      "as": "মান নিৰ্ণয় কৰা: ১৫.৩৭৫ + ৮.২৫।"
-    },
-    "options": [
-      {
-        "en": "7.125",
-        "as": "৭.১২৫"
-      },
-      {
-        "en": "23.725",
-        "as": "২৩.৭২৫"
-      },
-      {
-        "en": "23.625",
-        "as": "২৩.৬২৫"
-      },
-      {
-        "en": "23.615",
-        "as": "২৩.৬১৫"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Line up the decimal points: 15.375 + 8.25 = 23.625.",
-      "as": "দশমিক বিন্দু একে শাৰীত ৰাখি ১৫.৩৭৫ + ৮.২৫ = ২৩.৬২৫।"
-    }
-  },
-  {
-    "id": "fractions-decimals-088",
-    "q": {
-      "en": "Arrange the decimals 1.2, 1.19, 1.205 in ascending order.",
-      "as": "১.২, ১.১৯, ১.২০৫ দশমিক সংখ্যাসমূহ আৰোহী ক্ৰমত সজোৱা।"
-    },
-    "options": [
-      {
-        "en": "1.2 < 1.19 < 1.205",
-        "as": "১.২ < ১.১৯ < ১.২০৫"
-      },
-      {
-        "en": "1.19 < 1.2 < 1.205",
-        "as": "১.১৯ < ১.২ < ১.২০৫"
-      },
-      {
-        "en": "1.2 < 1.205 < 1.19",
-        "as": "১.২ < ১.২০৫ < ১.১৯"
-      },
-      {
-        "en": "1.19 < 1.205 < 1.2",
-        "as": "১.১৯ < ১.২০৫ < ১.২"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Comparing place by place: 1.19 < 1.2 < 1.205.",
-      "as": "স্থান অনুসৰি তুলনা কৰিলে: ১.১৯ < ১.২ < ১.২০৫।"
-    }
-  },
-  {
-    "id": "fractions-decimals-052",
-    "q": {
-      "en": "What is 5/8 of 640?",
-      "as": "৬৪০ ৰ ৫/৮ কিমান?"
-    },
-    "options": [
-      {
-        "en": "240",
-        "as": "২৪০"
-      },
-      {
-        "en": "405",
-        "as": "৪০৫"
-      },
-      {
-        "en": "392",
-        "as": "৩৯২"
-      },
-      {
-        "en": "400",
-        "as": "৪০০"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "5/8 of 640 = (5 x 640) / 8 = 400.",
-      "as": "৬৪০ ৰ ৫/৮ = (৫ x ৬৪০) / ৮ = ৪০০।"
-    }
-  },
-  {
-    "id": "fractions-decimals-084",
-    "q": {
-      "en": "Evaluate: 3.25 x 4.",
-      "as": "মান নিৰ্ণয় কৰা: ৩.২৫ x ৪।"
-    },
-    "options": [
-      {
-        "en": "0.8125",
-        "as": "০.৮১২৫"
-      },
-      {
-        "en": "14",
-        "as": "১৪"
-      },
-      {
-        "en": "12.9",
-        "as": "১২.৯"
-      },
-      {
-        "en": "13",
-        "as": "১৩"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "3.25 x 4 = 13.",
-      "as": "৩.২৫ x ৪ = ১৩।"
-    }
-  },
-  {
-    "id": "fractions-decimals-004",
-    "q": {
-      "en": "Compare the fractions 11/15 and 13/18. Which relation is correct?",
-      "as": "১১/১৫ আৰু ১৩/১৮ ভগ্নাংশ দুটা তুলনা কৰা। কোনটো সম্পৰ্ক শুদ্ধ?"
-    },
-    "options": [
-      {
-        "en": "11/15 < 13/18",
-        "as": "১১/১৫ < ১৩/১৮"
-      },
-      {
-        "en": "11/15 = 13/18",
-        "as": "১১/১৫ = ১৩/১৮"
-      },
-      {
-        "en": "13/18 > 11/15",
-        "as": "১৩/১৮ > ১১/১৫"
-      },
-      {
-        "en": "11/15 > 13/18",
-        "as": "১১/১৫ > ১৩/১৮"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Cross-multiply: 11 x 18 = 198 and 13 x 15 = 195; so 11/15 > 13/18.",
-      "as": "ক্ৰছ-গুণ কৰিলে ১১ x ১৮ = ১৯৮ আৰু ১৩ x ১৫ = ১৯৫; সেয়ে ১১/১৫ > ১৩/১৮।"
-    }
-  },
-  {
-    "id": "fractions-decimals-010",
-    "q": {
-      "en": "Arrange the fractions 7/10, 2/3, 11/15 in ascending order.",
-      "as": "৭/১০, ২/৩, ১১/১৫ ভগ্নাংশসমূহ আৰোহী ক্ৰমত সজোৱা।"
-    },
-    "options": [
-      {
-        "en": "2/3 < 7/10 < 11/15",
-        "as": "২/৩ < ৭/১০ < ১১/১৫"
-      },
-      {
-        "en": "7/10 < 2/3 < 11/15",
-        "as": "৭/১০ < ২/৩ < ১১/১৫"
-      },
-      {
-        "en": "7/10 < 11/15 < 2/3",
-        "as": "৭/১০ < ১১/১৫ < ২/৩"
-      },
-      {
-        "en": "2/3 < 11/15 < 7/10",
-        "as": "২/৩ < ১১/১৫ < ৭/১০"
+        "en": "41/6",
+        "as": "৪১/৬"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Converting to decimals gives 2/3 < 7/10 < 11/15.",
-      "as": "দশমিকলৈ ৰূপান্তৰ কৰিলে ২/৩ < ৭/১০ < ১১/১৫ পোৱা যায়।"
-    }
+      "en": "Convert to improper fractions and subtract: 41/12. Correct answer: 41/12.",
+      "as": "অশুদ্ধ ভগ্নাংশলৈ ৰূপান্তৰ কৰি বিয়োগ কৰিলে ৪১/১২ পোৱা যায়। শুদ্ধ উত্তৰ: ৪১/১২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "mixed_number_ops"
+    ],
+    "_kind": "mixed_number_ops",
+    "_args": [
+      5,
+      2,
+      3,
+      2,
+      1,
+      4
+    ],
+    "id": "fractions-decimals-109"
   },
   {
-    "id": "fractions-decimals-118",
     "q": {
-      "en": "Compare the decimals 1.09 and 1.1. Which relation is correct?",
-      "as": "১.০৯ আৰু ১.১ দশমিক দুটা তুলনা কৰা। কোনটো সম্পৰ্ক শুদ্ধ?"
+      "en": "Simplify: 7 3/5 - 3 1/2.",
+      "as": "সৰল কৰা: ৭ ৩/৫ - ৩ ১/২।"
     },
     "options": [
       {
-        "en": "1.09 > 1.1",
-        "as": "১.০৯ > ১.১"
+        "en": "51/10",
+        "as": "৫১/১০"
       },
       {
-        "en": "1.09 = 1.1",
-        "as": "১.০৯ = ১.১"
+        "en": "31/10",
+        "as": "৩১/১০"
       },
       {
-        "en": "1.1 < 1.09",
-        "as": "১.১ < ১.০৯"
+        "en": "41/5",
+        "as": "৪১/৫"
       },
       {
-        "en": "1.09 < 1.1",
-        "as": "১.০৯ < ১.১"
+        "en": "41/10",
+        "as": "৪১/১০"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Writing both with the same number of decimal places, 1.09 < 1.1.",
-      "as": "দুয়োটাক একে দশমিক স্থানলৈ লিখিলে ১.০৯ < ১.১।"
-    }
-  },
-  {
-    "id": "fractions-decimals-107",
-    "q": {
-      "en": "A man spends 2/3 of his money and then 1/4 of the remainder. What fraction of the original money is left?",
-      "as": "এজন মানুহে তেওঁৰ ধনৰ ২/৩ খৰচ কৰি তাৰ পিছত বাকী থকা ধনৰ ১/৪ খৰচ কৰে। মূল ধনৰ কিমান অংশ বাকী থাকিল?"
+      "en": "Convert to improper fractions and subtract: 41/10. Correct answer: 41/10.",
+      "as": "অশুদ্ধ ভগ্নাংশলৈ ৰূপান্তৰ কৰি বিয়োগ কৰিলে ৪১/১০ পোৱা যায়। শুদ্ধ উত্তৰ: ৪১/১০।"
     },
-    "options": [
-      {
-        "en": "1/6",
-        "as": "১/৬"
-      },
-      {
-        "en": "1/4",
-        "as": "১/৪"
-      },
-      {
-        "en": "1/12",
-        "as": "১/১২"
-      },
-      {
-        "en": "2/3",
-        "as": "২/৩"
-      }
+    "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "mixed_number_ops"
     ],
-    "correct": 1,
-    "explanation": {
-      "en": "Remainder after the first spend = 1/3; after spending 1/4 of it, left = 1/3 x 3/4 = 1/4.",
-      "as": "প্ৰথম খৰচৰ পিছত বাকী = ১/৩; তাৰ ১/৪ খৰচ কৰাৰ পিছত বাকী = ১/৪।"
-    }
-  },
-  {
-    "id": "fractions-decimals-047",
-    "q": {
-      "en": "Simplify: (5/8 + 3/4) / (15/16).",
-      "as": "সৰল কৰা: (৫/৮ + ৩/৪) / (১৫/১৬)।"
-    },
-    "options": [
-      {
-        "en": "16/15",
-        "as": "১৬/১৫"
-      },
-      {
-        "en": "44/15",
-        "as": "৪৪/১৫"
-      },
-      {
-        "en": "7/15",
-        "as": "৭/১৫"
-      },
-      {
-        "en": "22/15",
-        "as": "২২/১৫"
-      }
+    "_kind": "mixed_number_ops",
+    "_args": [
+      7,
+      3,
+      5,
+      3,
+      1,
+      2
     ],
-    "correct": 3,
-    "explanation": {
-      "en": "First add the numerator to get 11/8, then multiply by 16/15: the result is 22/15.",
-      "as": "প্ৰথমে লব যোগ কৰিলে ১১/৮ পোৱা যায়, তাৰ পিছত ১৬/১৫ ৰে গুণিলে ২২/১৫।"
-    }
+    "id": "fractions-decimals-110"
   },
   {
-    "id": "fractions-decimals-065",
     "q": {
-      "en": "Express the recurring decimal 0.45‾ (i.e. 0.454545...) as a fraction in lowest terms.",
-      "as": "পৌনঃপুনিক দশমিক ০.৪৫‾ (অৰ্থাৎ ০.৪৫৪৫৪৫...) ক লঘিষ্ঠ ৰূপত ভগ্নাংশ হিচাপে প্ৰকাশ কৰা।"
+      "en": "Simplify: 8 5/6 - 4 2/3.",
+      "as": "সৰল কৰা: ৮ ৫/৬ - ৪ ২/৩।"
     },
     "options": [
       {
-        "en": "5/11",
-        "as": "৫/১১"
+        "en": "19/6",
+        "as": "১৯/৬"
       },
       {
-        "en": "45/100",
-        "as": "৪৫/১০০"
+        "en": "25/3",
+        "as": "২৫/৩"
       },
       {
-        "en": "45/98",
-        "as": "৪৫/৯৮"
-      },
-      {
-        "en": "46/99",
-        "as": "৪৬/৯৯"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "For a pure repetend of 2 digits, 0.45‾ = 45/(10^2 - 1) = 45/99 = 5/11.",
-      "as": "২ অংকৰ বিশুদ্ধ পৌনঃপুনিকৰ বাবে ০.৪৫‾ = ৪৫/(১০^২ - ১) = ৫/১১।"
-    }
-  },
-  {
-    "id": "fractions-decimals-095",
-    "q": {
-      "en": "Which of the following fractions lies between 4/7 and 2/3?",
-      "as": "তলৰ কোনটো ভগ্নাংশ ৪/৭ আৰু ২/৩ ৰ মাজত অৱস্থিত?"
-    },
-    "options": [
-      {
-        "en": "2/7",
-        "as": "২/৭"
-      },
-      {
-        "en": "23/30",
-        "as": "২৩/৩০"
-      },
-      {
-        "en": "4/7",
-        "as": "৪/৭"
-      },
-      {
-        "en": "13/21",
-        "as": "১৩/২১"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "13/21 = 0.6190, which lies between 0.5714 and 0.6667.",
-      "as": "১৩/২১ = ০.৬১৯০, যি ০.৫৭১৪ আৰু ০.৬৬৬৭ ৰ মাজত আছে।"
-    }
-  },
-  {
-    "id": "fractions-decimals-113",
-    "q": {
-      "en": "What is the reciprocal of the mixed number 5 1/6?",
-      "as": "মিশ্ৰ সংখ্যা ৫ ১/৬ ৰ প্ৰতিক্ৰম কিমান?"
-    },
-    "options": [
-      {
-        "en": "6/31",
-        "as": "৬/৩১"
+        "en": "25/6",
+        "as": "২৫/৬"
       },
       {
         "en": "31/6",
         "as": "৩১/৬"
-      },
-      {
-        "en": "7/31",
-        "as": "৭/৩১"
-      },
-      {
-        "en": "5/1",
-        "as": "৫/১"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "5 1/6 = 31/6, so its reciprocal is 6/31.",
-      "as": "৫ ১/৬ = ৩১/৬, সেয়ে প্ৰতিক্ৰম ৬/৩১।"
-    }
-  },
-  {
-    "id": "fractions-decimals-041",
-    "q": {
-      "en": "Divide: (4/9) / (8/27).",
-      "as": "হৰণ কৰা: (৪/৯) / (৮/২৭)।"
-    },
-    "options": [
-      {
-        "en": "32/243",
-        "as": "৩২/২৪৩"
-      },
-      {
-        "en": "3/1",
-        "as": "৩/১"
-      },
-      {
-        "en": "5/2",
-        "as": "৫/২"
-      },
-      {
-        "en": "3/2",
-        "as": "৩/২"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Multiply by the reciprocal: 4/9 x 27/8 = 3/2.",
-      "as": "প্ৰতিক্ৰমেৰে গুণ কৰা: ৪/৯ x ২৭/৮ = ৩/২।"
-    }
-  },
-  {
-    "id": "fractions-decimals-035",
-    "q": {
-      "en": "Multiply: (7/9) x (18/35).",
-      "as": "গুণ কৰা: (৭/৯) x (১৮/৩৫)।"
-    },
-    "options": [
-      {
-        "en": "63/158",
-        "as": "৬৩/১৫৮"
-      },
-      {
-        "en": "4/5",
-        "as": "৪/৫"
-      },
-      {
-        "en": "2/5",
-        "as": "২/৫"
-      },
-      {
-        "en": "126/317",
-        "as": "১২৬/৩১৭"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Multiply numerators and denominators and cancel: (7 x 18)/(9 x 35) = 2/5.",
-      "as": "লব আৰু হৰ গুণি কটা: (৭ x ১৮)/(৯ x ৩৫) = ২/৫।"
-    }
-  },
-  {
-    "id": "fractions-decimals-029",
-    "q": {
-      "en": "Find the difference: 13/15 - 7/10.",
-      "as": "পাৰ্থক্য নিৰ্ণয় কৰা: ১৩/১৫ - ৭/১০।"
+      "en": "Convert to improper fractions and subtract: 25/6. Correct answer: 25/6.",
+      "as": "অশুদ্ধ ভগ্নাংশলৈ ৰূপান্তৰ কৰি বিয়োগ কৰিলে ২৫/৬ পোৱা যায়। শুদ্ধ উত্তৰ: ২৫/৬।"
     },
-    "options": [
-      {
-        "en": "6/5",
-        "as": "৬/৫"
-      },
-      {
-        "en": "1/6",
-        "as": "১/৬"
-      },
-      {
-        "en": "1/3",
-        "as": "১/৩"
-      },
-      {
-        "en": "7/6",
-        "as": "৭/৬"
-      }
+    "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "mixed_number_ops"
     ],
-    "correct": 1,
-    "explanation": {
-      "en": "With a common denominator, 13/15 - 7/10 = 1/6.",
-      "as": "একে হৰত লিখিলে ১৩/১৫ - ৭/১০ = ১/৬।"
-    }
-  },
-  {
-    "id": "fractions-decimals-071",
-    "q": {
-      "en": "Express the fraction 11/25 as a decimal.",
-      "as": "১১/২৫ ভগ্নাংশক দশমিকত প্ৰকাশ কৰা।"
-    },
-    "options": [
-      {
-        "en": "0.44",
-        "as": "০.৪৪"
-      },
-      {
-        "en": "0.45",
-        "as": "০.৪৫"
-      },
-      {
-        "en": "0.43",
-        "as": "০.৪৩"
-      },
-      {
-        "en": "0.54",
-        "as": "০.৫৪"
-      }
+    "_kind": "mixed_number_ops",
+    "_args": [
+      8,
+      5,
+      6,
+      4,
+      2,
+      3
     ],
-    "correct": 0,
-    "explanation": {
-      "en": "Divide the numerator by the denominator: 11 / 25 = 0.44.",
-      "as": "লবক হৰেৰে হৰণ কৰিলে ১১ / ২৫ = ০.৪৪।"
-    }
+    "id": "fractions-decimals-111"
   },
   {
-    "id": "fractions-decimals-023",
     "q": {
-      "en": "Find the sum: 4/9 + 5/6.",
-      "as": "যোগফল নিৰ্ণয় কৰা: ৪/৯ + ৫/৬।"
+      "en": "Simplify: 9 1/4 - 5 3/8.",
+      "as": "সৰল কৰা: ৯ ১/৪ - ৫ ৩/৮।"
     },
     "options": [
       {
-        "en": "23/18",
-        "as": "২৩/১৮"
+        "en": "31/4",
+        "as": "৩১/৪"
       },
       {
-        "en": "3/5",
-        "as": "৩/৫"
+        "en": "31/8",
+        "as": "৩১/৮"
       },
       {
-        "en": "23/9",
-        "as": "২৩/৯"
+        "en": "39/8",
+        "as": "৩৯/৮"
       },
-      {
-        "en": "5/18",
-        "as": "৫/১৮"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "With a common denominator the two fractions add to 23/18.",
-      "as": "৯ আৰু ৬ ৰ ল.সা.গু. লৈ দুয়োটা ভগ্নাংশ একে হৰত লিখি যোগ কৰিলে ৪/৯ + ৫/৬ = ২৩/১৮।"
-    }
-  },
-  {
-    "id": "fractions-decimals-077",
-    "q": {
-      "en": "Evaluate: 20.5 - 13.75.",
-      "as": "মান নিৰ্ণয় কৰা: ২০.৫ - ১৩.৭৫।"
-    },
-    "options": [
-      {
-        "en": "34.25",
-        "as": "৩৪.২৫"
-      },
-      {
-        "en": "6.75",
-        "as": "৬.৭৫"
-      },
-      {
-        "en": "6.85",
-        "as": "৬.৮৫"
-      },
-      {
-        "en": "6.74",
-        "as": "৬.৭৪"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Line up the decimal points: 20.5 - 13.75 = 6.75.",
-      "as": "দশমিক বিন্দু একে শাৰীত ৰাখি ২০.৫ - ১৩.৭৫ = ৬.৭৫।"
-    }
-  },
-  {
-    "id": "fractions-decimals-089",
-    "q": {
-      "en": "Arrange the decimals 0.08, 0.8, 0.081 in ascending order.",
-      "as": "০.০৮, ০.৮, ০.০৮১ দশমিক সংখ্যাসমূহ আৰোহী ক্ৰমত সজোৱা।"
-    },
-    "options": [
-      {
-        "en": "0.08 < 0.8 < 0.081",
-        "as": "০.০৮ < ০.৮ < ০.০৮১"
-      },
-      {
-        "en": "0.8 < 0.08 < 0.081",
-        "as": "০.৮ < ০.০৮ < ০.০৮১"
-      },
-      {
-        "en": "0.8 < 0.081 < 0.08",
-        "as": "০.৮ < ০.০৮১ < ০.০৮"
-      },
-      {
-        "en": "0.08 < 0.081 < 0.8",
-        "as": "০.০৮ < ০.০৮১ < ০.৮"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Comparing place by place: 0.08 < 0.081 < 0.8.",
-      "as": "স্থান অনুসৰি তুলনা কৰিলে: ০.০৮ < ০.০৮১ < ০.৮।"
-    }
-  },
-  {
-    "id": "fractions-decimals-053",
-    "q": {
-      "en": "What is 7/12 of 720?",
-      "as": "৭২০ ৰ ৭/১২ কিমান?"
-    },
-    "options": [
-      {
-        "en": "300",
-        "as": "৩০০"
-      },
-      {
-        "en": "427",
-        "as": "৪২৭"
-      },
-      {
-        "en": "420",
-        "as": "৪২০"
-      },
-      {
-        "en": "408",
-        "as": "৪০৮"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "7/12 of 720 = (7 x 720) / 12 = 420.",
-      "as": "৭২০ ৰ ৭/১২ = (৭ x ৭২০) / ১২ = ৪২০।"
-    }
-  },
-  {
-    "id": "fractions-decimals-005",
-    "q": {
-      "en": "Compare the fractions 9/13 and 7/10. Which relation is correct?",
-      "as": "৯/১৩ আৰু ৭/১০ ভগ্নাংশ দুটা তুলনা কৰা। কোনটো সম্পৰ্ক শুদ্ধ?"
-    },
-    "options": [
-      {
-        "en": "9/13 > 7/10",
-        "as": "৯/১৩ > ৭/১০"
-      },
-      {
-        "en": "9/13 = 7/10",
-        "as": "৯/১৩ = ৭/১০"
-      },
-      {
-        "en": "9/13 < 7/10",
-        "as": "৯/১৩ < ৭/১০"
-      },
-      {
-        "en": "7/10 < 9/13",
-        "as": "৭/১০ < ৯/১৩"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Cross-multiply: 9 x 10 = 90 and 7 x 13 = 91; so 9/13 < 7/10.",
-      "as": "ক্ৰছ-গুণ কৰিলে ৯ x ১০ = ৯০ আৰু ৭ x ১৩ = ৯১; সেয়ে ৯/১৩ < ৭/১০।"
-    }
-  },
-  {
-    "id": "fractions-decimals-011",
-    "q": {
-      "en": "Arrange the fractions 7/10, 2/3, 11/15 in descending order.",
-      "as": "৭/১০, ২/৩, ১১/১৫ ভগ্নাংশসমূহ অৱৰোহী ক্ৰমত সজোৱা।"
-    },
-    "options": [
-      {
-        "en": "7/10 > 2/3 > 11/15",
-        "as": "৭/১০ > ২/৩ > ১১/১৫"
-      },
-      {
-        "en": "11/15 > 7/10 > 2/3",
-        "as": "১১/১৫ > ৭/১০ > ২/৩"
-      },
-      {
-        "en": "7/10 > 11/15 > 2/3",
-        "as": "৭/১০ > ১১/১৫ > ২/৩"
-      },
-      {
-        "en": "2/3 > 7/10 > 11/15",
-        "as": "২/৩ > ৭/১০ > ১১/১৫"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Converting to decimals gives 11/15 > 7/10 > 2/3.",
-      "as": "দশমিকলৈ ৰূপান্তৰ কৰিলে ১১/১৫ > ৭/১০ > ২/৩ পোৱা যায়।"
-    }
-  },
-  {
-    "id": "fractions-decimals-119",
-    "q": {
-      "en": "Compare the decimals 2.3 and 2.29. Which relation is correct?",
-      "as": "২.৩ আৰু ২.২৯ দশমিক দুটা তুলনা কৰা। কোনটো সম্পৰ্ক শুদ্ধ?"
-    },
-    "options": [
-      {
-        "en": "2.3 > 2.29",
-        "as": "২.৩ > ২.২৯"
-      },
-      {
-        "en": "2.3 < 2.29",
-        "as": "২.৩ < ২.২৯"
-      },
-      {
-        "en": "2.3 = 2.29",
-        "as": "২.৩ = ২.২৯"
-      },
-      {
-        "en": "2.29 > 2.3",
-        "as": "২.২৯ > ২.৩"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Writing both with the same number of decimal places, 2.3 > 2.29.",
-      "as": "দুয়োটাক একে দশমিক স্থানলৈ লিখিলে ২.৩ > ২.২৯।"
-    }
-  },
-  {
-    "id": "fractions-decimals-108",
-    "q": {
-      "en": "A man spends 3/8 of his money and then 2/5 of the remainder. What fraction of the original money is left?",
-      "as": "এজন মানুহে তেওঁৰ ধনৰ ৩/৮ খৰচ কৰি তাৰ পিছত বাকী থকা ধনৰ ২/৫ খৰচ কৰে। মূল ধনৰ কিমান অংশ বাকী থাকিল?"
-    },
-    "options": [
-      {
-        "en": "3/20",
-        "as": "৩/২০"
-      },
-      {
-        "en": "1/40",
-        "as": "১/৪০"
-      },
-      {
-        "en": "3/8",
-        "as": "৩/৮"
-      },
-      {
-        "en": "19/40",
-        "as": "১৯/৪০"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Remainder after the first spend = 5/8; after spending 2/5 of it, left = 5/8 x 3/5 = 3/8.",
-      "as": "প্ৰথম খৰচৰ পিছত বাকী = ৫/৮; তাৰ ২/৫ খৰচ কৰাৰ পিছত বাকী = ৩/৮।"
-    }
-  },
-  {
-    "id": "fractions-decimals-048",
-    "q": {
-      "en": "Simplify: (4/7 + 2/5) / (8/35).",
-      "as": "সৰল কৰা: (৪/৭ + ২/৫) / (৮/৩৫)।"
-    },
-    "options": [
-      {
-        "en": "17/4",
-        "as": "১৭/৪"
-      },
-      {
-        "en": "15/4",
-        "as": "১৫/৪"
-      },
-      {
-        "en": "17/2",
-        "as": "১৭/২"
-      },
-      {
-        "en": "13/4",
-        "as": "১৩/৪"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "First add the numerator to get 34/35, then multiply by 35/8: the result is 17/4.",
-      "as": "প্ৰথমে লব যোগ কৰিলে ৩৪/৩৫ পোৱা যায়, তাৰ পিছত ৩৫/৮ ৰে গুণিলে ১৭/৪।"
-    }
-  },
-  {
-    "id": "fractions-decimals-066",
-    "q": {
-      "en": "Express the recurring decimal 0.63‾ (i.e. 0.636363...) as a fraction in lowest terms.",
-      "as": "পৌনঃপুনিক দশমিক ০.৬৩‾ (অৰ্থাৎ ০.৬৩৬৩৬৩...) ক লঘিষ্ঠ ৰূপত ভগ্নাংশ হিচাপে প্ৰকাশ কৰা।"
-    },
-    "options": [
-      {
-        "en": "63/100",
-        "as": "৬৩/১০০"
-      },
-      {
-        "en": "7/11",
-        "as": "৭/১১"
-      },
-      {
-        "en": "63/98",
-        "as": "৬৩/৯৮"
-      },
-      {
-        "en": "64/99",
-        "as": "৬৪/৯৯"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "For a pure repetend of 2 digits, 0.63‾ = 63/(10^2 - 1) = 63/99 = 7/11.",
-      "as": "২ অংকৰ বিশুদ্ধ পৌনঃপুনিকৰ বাবে ০.৬৩‾ = ৬৩/(১০^২ - ১) = ৭/১১।"
-    }
-  },
-  {
-    "id": "fractions-decimals-096",
-    "q": {
-      "en": "Which of the following fractions lies between 7/10 and 3/4?",
-      "as": "তলৰ কোনটো ভগ্নাংশ ৭/১০ আৰু ৩/৪ ৰ মাজত অৱস্থিত?"
-    },
-    "options": [
-      {
-        "en": "5/7",
-        "as": "৫/৭"
-      },
-      {
-        "en": "7/20",
-        "as": "৭/২০"
-      },
-      {
-        "en": "17/20",
-        "as": "১৭/২০"
-      },
-      {
-        "en": "7/10",
-        "as": "৭/১০"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "5/7 = 0.7143, which lies between 0.7000 and 0.7500.",
-      "as": "৫/৭ = ০.৭১৪৩, যি ০.৭০০০ আৰু ০.৭৫০০ ৰ মাজত আছে।"
-    }
-  },
-  {
-    "id": "fractions-decimals-114",
-    "q": {
-      "en": "What is the reciprocal of the mixed number 2 7/8?",
-      "as": "মিশ্ৰ সংখ্যা ২ ৭/৮ ৰ প্ৰতিক্ৰম কিমান?"
-    },
-    "options": [
       {
         "en": "23/8",
         "as": "২৩/৮"
-      },
-      {
-        "en": "8/23",
-        "as": "৮/২৩"
-      },
-      {
-        "en": "9/23",
-        "as": "৯/২৩"
-      },
-      {
-        "en": "2/7",
-        "as": "২/৭"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "2 7/8 = 23/8, so its reciprocal is 8/23.",
-      "as": "২ ৭/৮ = ২৩/৮, সেয়ে প্ৰতিক্ৰম ৮/২৩।"
-    }
-  },
-  {
-    "id": "fractions-decimals-042",
-    "q": {
-      "en": "Divide: (9/10) / (27/40).",
-      "as": "হৰণ কৰা: (৯/১০) / (২৭/৪০)।"
+      "en": "Convert to improper fractions and subtract: 31/8. Correct answer: 31/8.",
+      "as": "অশুদ্ধ ভগ্নাংশলৈ ৰূপান্তৰ কৰি বিয়োগ কৰিলে ৩১/৮ পোৱা যায়। শুদ্ধ উত্তৰ: ৩১/৮।"
     },
-    "options": [
-      {
-        "en": "4/3",
-        "as": "৪/৩"
-      },
-      {
-        "en": "243/400",
-        "as": "২৪৩/৪০০"
-      },
-      {
-        "en": "8/3",
-        "as": "৮/৩"
-      },
-      {
-        "en": "7/3",
-        "as": "৭/৩"
-      }
+    "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "difficulty": "hard",
+    "tags": [
+      "fractions-decimals",
+      "mixed_number_ops"
     ],
-    "correct": 0,
-    "explanation": {
-      "en": "Multiply by the reciprocal: 9/10 x 40/27 = 4/3.",
-      "as": "প্ৰতিক্ৰমেৰে গুণ কৰা: ৯/১০ x ৪০/২৭ = ৪/৩।"
-    }
-  },
-  {
-    "id": "fractions-decimals-036",
-    "q": {
-      "en": "Multiply: (6/11) x (33/16).",
-      "as": "গুণ কৰা: (৬/১১) x (৩৩/১৬)।"
-    },
-    "options": [
-      {
-        "en": "66/59",
-        "as": "৬৬/৫৯"
-      },
-      {
-        "en": "9/4",
-        "as": "৯/৪"
-      },
-      {
-        "en": "198/178",
-        "as": "১৯৮/১৭৮"
-      },
-      {
-        "en": "9/8",
-        "as": "৯/৮"
-      }
+    "_kind": "mixed_number_ops",
+    "_args": [
+      9,
+      1,
+      4,
+      5,
+      3,
+      8
     ],
-    "correct": 3,
-    "explanation": {
-      "en": "Multiply numerators and denominators and cancel: (6 x 33)/(11 x 16) = 9/8.",
-      "as": "লব আৰু হৰ গুণি কটা: (৬ x ৩৩)/(১১ x ১৬) = ৯/৮।"
-    }
-  },
-  {
-    "id": "fractions-decimals-030",
-    "q": {
-      "en": "Find the difference: 5/6 - 3/8.",
-      "as": "পাৰ্থক্য নিৰ্ণয় কৰা: ৫/৬ - ৩/৮।"
-    },
-    "options": [
-      {
-        "en": "-1",
-        "as": "-১"
-      },
-      {
-        "en": "11/12",
-        "as": "১১/১২"
-      },
-      {
-        "en": "11/24",
-        "as": "১১/২৪"
-      },
-      {
-        "en": "35/24",
-        "as": "৩৫/২৪"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "With a common denominator, 5/6 - 3/8 = 11/24.",
-      "as": "একে হৰত লিখিলে ৫/৬ - ৩/৮ = ১১/২৪।"
-    }
-  },
-  {
-    "id": "fractions-decimals-072",
-    "q": {
-      "en": "Express the fraction 17/40 as a decimal.",
-      "as": "১৭/৪০ ভগ্নাংশক দশমিকত প্ৰকাশ কৰা।"
-    },
-    "options": [
-      {
-        "en": "0.435",
-        "as": "০.৪৩৫"
-      },
-      {
-        "en": "0.425",
-        "as": "০.৪২৫"
-      },
-      {
-        "en": "0.415",
-        "as": "০.৪১৫"
-      },
-      {
-        "en": "0.525",
-        "as": "০.৫২৫"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Divide the numerator by the denominator: 17 / 40 = 0.425.",
-      "as": "লবক হৰেৰে হৰণ কৰিলে ১৭ / ৪০ = ০.৪২৫।"
-    }
-  },
-  {
-    "id": "fractions-decimals-024",
-    "q": {
-      "en": "Find the sum: 7/10 + 3/5.",
-      "as": "যোগফল নিৰ্ণয় কৰা: ৭/১০ + ৩/৫।"
-    },
-    "options": [
-      {
-        "en": "2/3",
-        "as": "২/৩"
-      },
-      {
-        "en": "13/10",
-        "as": "১৩/১০"
-      },
-      {
-        "en": "13/5",
-        "as": "১৩/৫"
-      },
-      {
-        "en": "3/10",
-        "as": "৩/১০"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "With a common denominator the two fractions add to 13/10.",
-      "as": "১০ আৰু ৫ ৰ ল.সা.গু. লৈ দুয়োটা ভগ্নাংশ একে হৰত লিখি যোগ কৰিলে ৭/১০ + ৩/৫ = ১৩/১০।"
-    }
-  },
-  {
-    "id": "fractions-decimals-078",
-    "q": {
-      "en": "Evaluate: 6.125 + 9.5.",
-      "as": "মান নিৰ্ণয় কৰা: ৬.১২৫ + ৯.৫।"
-    },
-    "options": [
-      {
-        "en": "-3.375",
-        "as": "-৩.৩৭৫"
-      },
-      {
-        "en": "15.725",
-        "as": "১৫.৭২৫"
-      },
-      {
-        "en": "15.625",
-        "as": "১৫.৬২৫"
-      },
-      {
-        "en": "15.615",
-        "as": "১৫.৬১৫"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Line up the decimal points: 6.125 + 9.5 = 15.625.",
-      "as": "দশমিক বিন্দু একে শাৰীত ৰাখি ৬.১২৫ + ৯.৫ = ১৫.৬২৫।"
-    }
-  },
-  {
-    "id": "fractions-decimals-090",
-    "q": {
-      "en": "Arrange the decimals 2.35, 2.305, 2.4 in ascending order.",
-      "as": "২.৩৫, ২.৩০৫, ২.৪ দশমিক সংখ্যাসমূহ আৰোহী ক্ৰমত সজোৱা।"
-    },
-    "options": [
-      {
-        "en": "2.305 < 2.35 < 2.4",
-        "as": "২.৩০৫ < ২.৩৫ < ২.৪"
-      },
-      {
-        "en": "2.35 < 2.305 < 2.4",
-        "as": "২.৩৫ < ২.৩০৫ < ২.৪"
-      },
-      {
-        "en": "2.35 < 2.4 < 2.305",
-        "as": "২.৩৫ < ২.৪ < ২.৩০৫"
-      },
-      {
-        "en": "2.305 < 2.4 < 2.35",
-        "as": "২.৩০৫ < ২.৪ < ২.৩৫"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Comparing place by place: 2.305 < 2.35 < 2.4.",
-      "as": "স্থান অনুসৰি তুলনা কৰিলে: ২.৩০৫ < ২.৩৫ < ২.৪।"
-    }
-  },
-  {
-    "id": "fractions-decimals-054",
-    "q": {
-      "en": "What is 9/20 of 800?",
-      "as": "৮০০ ৰ ৯/২০ কিমান?"
-    },
-    "options": [
-      {
-        "en": "440",
-        "as": "৪৪০"
-      },
-      {
-        "en": "369",
-        "as": "৩৬৯"
-      },
-      {
-        "en": "340",
-        "as": "৩৪০"
-      },
-      {
-        "en": "360",
-        "as": "৩৬০"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "9/20 of 800 = (9 x 800) / 20 = 360.",
-      "as": "৮০০ ৰ ৯/২০ = (৯ x ৮০০) / ২০ = ৩৬০।"
-    }
-  },
-  {
-    "id": "fractions-decimals-006",
-    "q": {
-      "en": "Compare the fractions 17/20 and 21/25. Which relation is correct?",
-      "as": "১৭/২০ আৰু ২১/২৫ ভগ্নাংশ দুটা তুলনা কৰা। কোনটো সম্পৰ্ক শুদ্ধ?"
-    },
-    "options": [
-      {
-        "en": "17/20 < 21/25",
-        "as": "১৭/২০ < ২১/২৫"
-      },
-      {
-        "en": "17/20 = 21/25",
-        "as": "১৭/২০ = ২১/২৫"
-      },
-      {
-        "en": "21/25 > 17/20",
-        "as": "২১/২৫ > ১৭/২০"
-      },
-      {
-        "en": "17/20 > 21/25",
-        "as": "১৭/২০ > ২১/২৫"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Cross-multiply: 17 x 25 = 425 and 21 x 20 = 420; so 17/20 > 21/25.",
-      "as": "ক্ৰছ-গুণ কৰিলে ১৭ x ২৫ = ৪২৫ আৰু ২১ x ২০ = ৪২০; সেয়ে ১৭/২০ > ২১/২৫।"
-    }
-  },
-  {
-    "id": "fractions-decimals-012",
-    "q": {
-      "en": "Arrange the fractions 5/6, 7/9, 9/11 in ascending order.",
-      "as": "৫/৬, ৭/৯, ৯/১১ ভগ্নাংশসমূহ আৰোহী ক্ৰমত সজোৱা।"
-    },
-    "options": [
-      {
-        "en": "5/6 < 7/9 < 9/11",
-        "as": "৫/৬ < ৭/৯ < ৯/১১"
-      },
-      {
-        "en": "5/6 < 9/11 < 7/9",
-        "as": "৫/৬ < ৯/১১ < ৭/৯"
-      },
-      {
-        "en": "7/9 < 9/11 < 5/6",
-        "as": "৭/৯ < ৯/১১ < ৫/৬"
-      },
-      {
-        "en": "7/9 < 5/6 < 9/11",
-        "as": "৭/৯ < ৫/৬ < ৯/১১"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Converting to decimals gives 7/9 < 9/11 < 5/6.",
-      "as": "দশমিকলৈ ৰূপান্তৰ কৰিলে ৭/৯ < ৯/১১ < ৫/৬ পোৱা যায়।"
-    }
-  },
-  {
-    "id": "fractions-decimals-120",
-    "q": {
-      "en": "Compare the decimals 0.303 and 0.33. Which relation is correct?",
-      "as": "০.৩০৩ আৰু ০.৩৩ দশমিক দুটা তুলনা কৰা। কোনটো সম্পৰ্ক শুদ্ধ?"
-    },
-    "options": [
-      {
-        "en": "0.303 > 0.33",
-        "as": "০.৩০৩ > ০.৩৩"
-      },
-      {
-        "en": "0.303 < 0.33",
-        "as": "০.৩০৩ < ০.৩৩"
-      },
-      {
-        "en": "0.303 = 0.33",
-        "as": "০.৩০৩ = ০.৩৩"
-      },
-      {
-        "en": "0.33 < 0.303",
-        "as": "০.৩৩ < ০.৩০৩"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Writing both with the same number of decimal places, 0.303 < 0.33.",
-      "as": "দুয়োটাক একে দশমিক স্থানলৈ লিখিলে ০.৩০৩ < ০.৩৩।"
-    }
-  },
-  {
-    "id": "fractions-decimals-109",
-    "q": {
-      "en": "A man spends 4/9 of his money and then 1/3 of the remainder. What fraction of the original money is left?",
-      "as": "এজন মানুহে তেওঁৰ ধনৰ ৪/৯ খৰচ কৰি তাৰ পিছত বাকী থকা ধনৰ ১/৩ খৰচ কৰে। মূল ধনৰ কিমান অংশ বাকী থাকিল?"
-    },
-    "options": [
-      {
-        "en": "4/27",
-        "as": "৪/২৭"
-      },
-      {
-        "en": "10/27",
-        "as": "১০/২৭"
-      },
-      {
-        "en": "1/27",
-        "as": "১/২৭"
-      },
-      {
-        "en": "4/9",
-        "as": "৪/৯"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Remainder after the first spend = 5/9; after spending 1/3 of it, left = 5/9 x 2/3 = 10/27.",
-      "as": "প্ৰথম খৰচৰ পিছত বাকী = ৫/৯; তাৰ ১/৩ খৰচ কৰাৰ পিছত বাকী = ১০/২৭।"
-    }
-  },
-  {
-    "id": "fractions-decimals-049",
-    "q": {
-      "en": "Simplify: (7/12 + 5/6) / (7/10).",
-      "as": "সৰল কৰা: (৭/১২ + ৫/৬) / (৭/১০)।"
-    },
-    "options": [
-      {
-        "en": "85/42",
-        "as": "৮৫/৪২"
-      },
-      {
-        "en": "10/7",
-        "as": "১০/৭"
-      },
-      {
-        "en": "85/21",
-        "as": "৮৫/২১"
-      },
-      {
-        "en": "43/42",
-        "as": "৪৩/৪২"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "First add the numerator to get 17/12, then multiply by 10/7: the result is 85/42.",
-      "as": "প্ৰথমে লব যোগ কৰিলে ১৭/১২ পোৱা যায়, তাৰ পিছত ১০/৭ ৰে গুণিলে ৮৫/৪২।"
-    }
-  },
-  {
-    "id": "fractions-decimals-067",
-    "q": {
-      "en": "Express the recurring decimal 0.135‾ (i.e. 0.135135135...) as a fraction in lowest terms.",
-      "as": "পৌনঃপুনিক দশমিক ০.১৩৫‾ (অৰ্থাৎ ০.১৩৫১৩৫১৩৫...) ক লঘিষ্ঠ ৰূপত ভগ্নাংশ হিচাপে প্ৰকাশ কৰা।"
-    },
-    "options": [
-      {
-        "en": "135/1000",
-        "as": "১৩৫/১০০০"
-      },
-      {
-        "en": "135/998",
-        "as": "১৩৫/৯৯৮"
-      },
-      {
-        "en": "5/37",
-        "as": "৫/৩৭"
-      },
-      {
-        "en": "136/999",
-        "as": "১৩৬/৯৯৯"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "For a pure repetend of 3 digits, 0.135‾ = 135/(10^3 - 1) = 135/999 = 5/37.",
-      "as": "৩ অংকৰ বিশুদ্ধ পৌনঃপুনিকৰ বাবে ০.১৩৫‾ = ১৩৫/(১০^৩ - ১) = ৫/৩৭।"
-    }
-  },
-  {
-    "id": "fractions-decimals-097",
-    "q": {
-      "en": "Which of the following fractions lies between 8/15 and 3/5?",
-      "as": "তলৰ কোনটো ভগ্নাংশ ৮/১৫ আৰু ৩/৫ ৰ মাজত অৱস্থিত?"
-    },
-    "options": [
-      {
-        "en": "5/9",
-        "as": "৫/৯"
-      },
-      {
-        "en": "4/15",
-        "as": "৪/১৫"
-      },
-      {
-        "en": "7/10",
-        "as": "৭/১০"
-      },
-      {
-        "en": "8/15",
-        "as": "৮/১৫"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "5/9 = 0.5556, which lies between 0.5333 and 0.6000.",
-      "as": "৫/৯ = ০.৫৫৫৬, যি ০.৫৩৩৩ আৰু ০.৬০০০ ৰ মাজত আছে।"
-    }
-  },
-  {
-    "id": "fractions-decimals-115",
-    "q": {
-      "en": "What is the reciprocal of the mixed number 6 3/11?",
-      "as": "মিশ্ৰ সংখ্যা ৬ ৩/১১ ৰ প্ৰতিক্ৰম কিমান?"
-    },
-    "options": [
-      {
-        "en": "69/11",
-        "as": "৬৯/১১"
-      },
-      {
-        "en": "12/69",
-        "as": "১২/৬৯"
-      },
-      {
-        "en": "11/69",
-        "as": "১১/৬৯"
-      },
-      {
-        "en": "6/3",
-        "as": "৬/৩"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "6 3/11 = 69/11, so its reciprocal is 11/69.",
-      "as": "৬ ৩/১১ = ৬৯/১১, সেয়ে প্ৰতিক্ৰম ১১/৬৯।"
-    }
-  },
-  {
-    "id": "fractions-decimals-043",
-    "q": {
-      "en": "Divide: (8/15) / (16/45).",
-      "as": "হৰণ কৰা: (৮/১৫) / (১৬/৪৫)।"
-    },
-    "options": [
-      {
-        "en": "128/675",
-        "as": "১২৮/৬৭৫"
-      },
-      {
-        "en": "3/2",
-        "as": "৩/২"
-      },
-      {
-        "en": "3/1",
-        "as": "৩/১"
-      },
-      {
-        "en": "5/2",
-        "as": "৫/২"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Multiply by the reciprocal: 8/15 x 45/16 = 3/2.",
-      "as": "প্ৰতিক্ৰমেৰে গুণ কৰা: ৮/১৫ x ৪৫/১৬ = ৩/২।"
-    }
-  },
-  {
-    "id": "fractions-decimals-037",
-    "q": {
-      "en": "Multiply: (9/14) x (28/27).",
-      "as": "গুণ কৰা: (৯/১৪) x (২৮/২৭)।"
-    },
-    "options": [
-      {
-        "en": "252/379",
-        "as": "২৫২/৩৭৯"
-      },
-      {
-        "en": "4/3",
-        "as": "৪/৩"
-      },
-      {
-        "en": "2/3",
-        "as": "২/৩"
-      },
-      {
-        "en": "252/380",
-        "as": "২৫২/৩৮০"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Multiply numerators and denominators and cancel: (9 x 28)/(14 x 27) = 2/3.",
-      "as": "লব আৰু হৰ গুণি কটা: (৯ x ২৮)/(১৪ x ২৭) = ২/৩।"
-    }
-  },
-  {
-    "id": "fractions-decimals-031",
-    "q": {
-      "en": "Find the difference: 8/9 - 5/12.",
-      "as": "পাৰ্থক্য নিৰ্ণয় কৰা: ৮/৯ - ৫/১২।"
-    },
-    "options": [
-      {
-        "en": "-1",
-        "as": "-১"
-      },
-      {
-        "en": "17/18",
-        "as": "১৭/১৮"
-      },
-      {
-        "en": "53/36",
-        "as": "৫৩/৩৬"
-      },
-      {
-        "en": "17/36",
-        "as": "১৭/৩৬"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "With a common denominator, 8/9 - 5/12 = 17/36.",
-      "as": "একে হৰত লিখিলে ৮/৯ - ৫/১২ = ১৭/৩৬।"
-    }
-  },
-  {
-    "id": "fractions-decimals-073",
-    "q": {
-      "en": "Express the fraction 19/50 as a decimal.",
-      "as": "১৯/৫০ ভগ্নাংশক দশমিকত প্ৰকাশ কৰা।"
-    },
-    "options": [
-      {
-        "en": "0.39",
-        "as": "০.৩৯"
-      },
-      {
-        "en": "0.37",
-        "as": "০.৩৭"
-      },
-      {
-        "en": "0.48",
-        "as": "০.৪৮"
-      },
-      {
-        "en": "0.38",
-        "as": "০.৩৮"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Divide the numerator by the denominator: 19 / 50 = 0.38.",
-      "as": "লবক হৰেৰে হৰণ কৰিলে ১৯ / ৫০ = ০.৩৮।"
-    }
-  },
-  {
-    "id": "fractions-decimals-025",
-    "q": {
-      "en": "Find the sum: 5/6 + 7/9.",
-      "as": "যোগফল নিৰ্ণয় কৰা: ৫/৬ + ৭/৯।"
-    },
-    "options": [
-      {
-        "en": "4/5",
-        "as": "৪/৫"
-      },
-      {
-        "en": "29/9",
-        "as": "২৯/৯"
-      },
-      {
-        "en": "11/18",
-        "as": "১১/১৮"
-      },
-      {
-        "en": "29/18",
-        "as": "২৯/১৮"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "With a common denominator the two fractions add to 29/18.",
-      "as": "৬ আৰু ৯ ৰ ল.সা.গু. লৈ দুয়োটা ভগ্নাংশ একে হৰত লিখি যোগ কৰিলে ৫/৬ + ৭/৯ = ২৯/১৮।"
-    }
-  },
-  {
-    "id": "fractions-decimals-079",
-    "q": {
-      "en": "Evaluate: 18.04 - 9.86.",
-      "as": "মান নিৰ্ণয় কৰা: ১৮.০৪ - ৯.৮৬।"
-    },
-    "options": [
-      {
-        "en": "27.9",
-        "as": "২৭.৯"
-      },
-      {
-        "en": "8.28",
-        "as": "৮.২৮"
-      },
-      {
-        "en": "8.17",
-        "as": "৮.১৭"
-      },
-      {
-        "en": "8.18",
-        "as": "৮.১৮"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Line up the decimal points: 18.04 - 9.86 = 8.18.",
-      "as": "দশমিক বিন্দু একে শাৰীত ৰাখি ১৮.০৪ - ৯.৮৬ = ৮.১৮।"
-    }
-  },
-  {
-    "id": "fractions-decimals-091",
-    "q": {
-      "en": "Arrange the decimals 0.6, 0.606, 0.66 in ascending order.",
-      "as": "০.৬, ০.৬০৬, ০.৬৬ দশমিক সংখ্যাসমূহ আৰোহী ক্ৰমত সজোৱা।"
-    },
-    "options": [
-      {
-        "en": "0.6 < 0.66 < 0.606",
-        "as": "০.৬ < ০.৬৬ < ০.৬০৬"
-      },
-      {
-        "en": "0.6 < 0.606 < 0.66",
-        "as": "০.৬ < ০.৬০৬ < ০.৬৬"
-      },
-      {
-        "en": "0.606 < 0.6 < 0.66",
-        "as": "০.৬০৬ < ০.৬ < ০.৬৬"
-      },
-      {
-        "en": "0.606 < 0.66 < 0.6",
-        "as": "০.৬০৬ < ০.৬৬ < ০.৬"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Comparing place by place: 0.6 < 0.606 < 0.66.",
-      "as": "স্থান অনুসৰি তুলনা কৰিলে: ০.৬ < ০.৬০৬ < ০.৬৬।"
-    }
-  },
-  {
-    "id": "fractions-decimals-055",
-    "q": {
-      "en": "What is 11/15 of 900?",
-      "as": "৯০০ ৰ ১১/১৫ কিমান?"
-    },
-    "options": [
-      {
-        "en": "660",
-        "as": "৬৬০"
-      },
-      {
-        "en": "240",
-        "as": "২৪০"
-      },
-      {
-        "en": "671",
-        "as": "৬৭১"
-      },
-      {
-        "en": "645",
-        "as": "৬৪৫"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "11/15 of 900 = (11 x 900) / 15 = 660.",
-      "as": "৯০০ ৰ ১১/১৫ = (১১ x ৯০০) / ১৫ = ৬৬০।"
-    }
-  },
-  {
-    "id": "fractions-decimals-007",
-    "q": {
-      "en": "Compare the fractions 8/11 and 13/17. Which relation is correct?",
-      "as": "৮/১১ আৰু ১৩/১৭ ভগ্নাংশ দুটা তুলনা কৰা। কোনটো সম্পৰ্ক শুদ্ধ?"
-    },
-    "options": [
-      {
-        "en": "8/11 < 13/17",
-        "as": "৮/১১ < ১৩/১৭"
-      },
-      {
-        "en": "8/11 > 13/17",
-        "as": "৮/১১ > ১৩/১৭"
-      },
-      {
-        "en": "8/11 = 13/17",
-        "as": "৮/১১ = ১৩/১৭"
-      },
-      {
-        "en": "13/17 < 8/11",
-        "as": "১৩/১৭ < ৮/১১"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Cross-multiply: 8 x 17 = 136 and 13 x 11 = 143; so 8/11 < 13/17.",
-      "as": "ক্ৰছ-গুণ কৰিলে ৮ x ১৭ = ১৩৬ আৰু ১৩ x ১১ = ১৪৩; সেয়ে ৮/১১ < ১৩/১৭।"
-    }
-  },
-  {
-    "id": "fractions-decimals-013",
-    "q": {
-      "en": "Arrange the fractions 5/6, 7/9, 9/11 in descending order.",
-      "as": "৫/৬, ৭/৯, ৯/১১ ভগ্নাংশসমূহ অৱৰোহী ক্ৰমত সজোৱা।"
-    },
-    "options": [
-      {
-        "en": "5/6 > 7/9 > 9/11",
-        "as": "৫/৬ > ৭/৯ > ৯/১১"
-      },
-      {
-        "en": "5/6 > 9/11 > 7/9",
-        "as": "৫/৬ > ৯/১১ > ৭/৯"
-      },
-      {
-        "en": "7/9 > 5/6 > 9/11",
-        "as": "৭/৯ > ৫/৬ > ৯/১১"
-      },
-      {
-        "en": "7/9 > 9/11 > 5/6",
-        "as": "৭/৯ > ৯/১১ > ৫/৬"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Converting to decimals gives 5/6 > 9/11 > 7/9.",
-      "as": "দশমিকলৈ ৰূপান্তৰ কৰিলে ৫/৬ > ৯/১১ > ৭/৯ পোৱা যায়।"
-    }
-  },
-  {
-    "id": "fractions-decimals-098",
-    "q": {
-      "en": "Simplify: (3/4 + 5/6) x 8/19.",
-      "as": "সৰল কৰা: (৩/৪ + ৫/৬) x ৮/১৯।"
-    },
-    "options": [
-      {
-        "en": "4/5",
-        "as": "৪/৫"
-      },
-      {
-        "en": "2/3",
-        "as": "২/৩"
-      },
-      {
-        "en": "4/3",
-        "as": "৪/৩"
-      },
-      {
-        "en": "5/3",
-        "as": "৫/৩"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "The bracket is 19/12, and multiplying by 8/19 gives 2/3.",
-      "as": "বন্ধনীত ১৯/১২ পোৱা যায়, ৮/১৯ ৰে গুণিলে ২/৩।"
-    }
-  },
-  {
-    "id": "fractions-decimals-082",
-    "q": {
-      "en": "Evaluate: 4.8 / 1.2.",
-      "as": "মান নিৰ্ণয় কৰা: ৪.৮ / ১.২।"
-    },
-    "options": [
-      {
-        "en": "5.76",
-        "as": "৫.৭৬"
-      },
-      {
-        "en": "4",
-        "as": "৪"
-      },
-      {
-        "en": "5",
-        "as": "৫"
-      },
-      {
-        "en": "3.9",
-        "as": "৩.৯"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "4.8 / 1.2 = 4.",
-      "as": "৪.৮ / ১.২ = ৪।"
-    }
-  },
-  {
-    "id": "fractions-decimals-014",
-    "q": {
-      "en": "Arrange the fractions 3/7, 4/9, 5/11 in ascending order.",
-      "as": "৩/৭, ৪/৯, ৫/১১ ভগ্নাংশসমূহ আৰোহী ক্ৰমত সজোৱা।"
-    },
-    "options": [
-      {
-        "en": "3/7 < 5/11 < 4/9",
-        "as": "৩/৭ < ৫/১১ < ৪/৯"
-      },
-      {
-        "en": "4/9 < 3/7 < 5/11",
-        "as": "৪/৯ < ৩/৭ < ৫/১১"
-      },
-      {
-        "en": "3/7 < 4/9 < 5/11",
-        "as": "৩/৭ < ৪/৯ < ৫/১১"
-      },
-      {
-        "en": "4/9 < 5/11 < 3/7",
-        "as": "৪/৯ < ৫/১১ < ৩/৭"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Converting to decimals gives 3/7 < 4/9 < 5/11.",
-      "as": "দশমিকলৈ ৰূপান্তৰ কৰিলে ৩/৭ < ৪/৯ < ৫/১১ পোৱা যায়।"
-    }
-  },
-  {
-    "id": "fractions-decimals-099",
-    "q": {
-      "en": "Simplify: (2/3 + 4/5) x 9/11.",
-      "as": "সৰল কৰা: (২/৩ + ৪/৫) x ৯/১১।"
-    },
-    "options": [
-      {
-        "en": "3/4",
-        "as": "৩/৪"
-      },
-      {
-        "en": "12/5",
-        "as": "১২/৫"
-      },
-      {
-        "en": "6/5",
-        "as": "৬/৫"
-      },
-      {
-        "en": "11/5",
-        "as": "১১/৫"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "The bracket is 22/15, and multiplying by 9/11 gives 6/5.",
-      "as": "বন্ধনীত ২২/১৫ পোৱা যায়, ৯/১১ ৰে গুণিলে ৬/৫।"
-    }
-  },
-  {
-    "id": "fractions-decimals-083",
-    "q": {
-      "en": "Evaluate: 9.6 / 0.8.",
-      "as": "মান নিৰ্ণয় কৰা: ৯.৬ / ০.৮।"
-    },
-    "options": [
-      {
-        "en": "7.68",
-        "as": "৭.৬৮"
-      },
-      {
-        "en": "13",
-        "as": "১৩"
-      },
-      {
-        "en": "12",
-        "as": "১২"
-      },
-      {
-        "en": "11.9",
-        "as": "১১.৯"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "9.6 / 0.8 = 12.",
-      "as": "৯.৬ / ০.৮ = ১২।"
-    }
-  },
-  {
-    "id": "fractions-decimals-015",
-    "q": {
-      "en": "Arrange the fractions 3/7, 4/9, 5/11 in descending order.",
-      "as": "৩/৭, ৪/৯, ৫/১১ ভগ্নাংশসমূহ অৱৰোহী ক্ৰমত সজোৱা।"
-    },
-    "options": [
-      {
-        "en": "3/7 > 4/9 > 5/11",
-        "as": "৩/৭ > ৪/৯ > ৫/১১"
-      },
-      {
-        "en": "3/7 > 5/11 > 4/9",
-        "as": "৩/৭ > ৫/১১ > ৪/৯"
-      },
-      {
-        "en": "4/9 > 3/7 > 5/11",
-        "as": "৪/৯ > ৩/৭ > ৫/১১"
-      },
-      {
-        "en": "5/11 > 4/9 > 3/7",
-        "as": "৫/১১ > ৪/৯ > ৩/৭"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Converting to decimals gives 5/11 > 4/9 > 3/7.",
-      "as": "দশমিকলৈ ৰূপান্তৰ কৰিলে ৫/১১ > ৪/৯ > ৩/৭ পোৱা যায়।"
-    }
-  },
-  {
-    "id": "fractions-decimals-100",
-    "q": {
-      "en": "Simplify: (5/6 + 7/9) x 12/29.",
-      "as": "সৰল কৰা: (৫/৬ + ৭/৯) x ১২/২৯।"
-    },
-    "options": [
-      {
-        "en": "4/5",
-        "as": "৪/৫"
-      },
-      {
-        "en": "4/3",
-        "as": "৪/৩"
-      },
-      {
-        "en": "5/3",
-        "as": "৫/৩"
-      },
-      {
-        "en": "2/3",
-        "as": "২/৩"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "The bracket is 29/18, and multiplying by 12/29 gives 2/3.",
-      "as": "বন্ধনীত ২৯/১৮ পোৱা যায়, ১২/২৯ ৰে গুণিলে ২/৩।"
-    }
-  },
-  {
-    "id": "fractions-decimals-085",
-    "q": {
-      "en": "Evaluate: 12.6 / 0.7.",
-      "as": "মান নিৰ্ণয় কৰা: ১২.৬ / ০.৭।"
-    },
-    "options": [
-      {
-        "en": "8.82",
-        "as": "৮.৮২"
-      },
-      {
-        "en": "19",
-        "as": "১৯"
-      },
-      {
-        "en": "18",
-        "as": "১৮"
-      },
-      {
-        "en": "17.9",
-        "as": "১৭.৯"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "12.6 / 0.7 = 18.",
-      "as": "১২.৬ / ০.৭ = ১৮।"
-    }
-  },
-  {
-    "id": "fractions-decimals-016",
-    "q": {
-      "en": "Arrange the fractions 8/15, 11/20, 7/12 in ascending order.",
-      "as": "৮/১৫, ১১/২০, ৭/১২ ভগ্নাংশসমূহ আৰোহী ক্ৰমত সজোৱা।"
-    },
-    "options": [
-      {
-        "en": "8/15 < 11/20 < 7/12",
-        "as": "৮/১৫ < ১১/২০ < ৭/১২"
-      },
-      {
-        "en": "8/15 < 7/12 < 11/20",
-        "as": "৮/১৫ < ৭/১২ < ১১/২০"
-      },
-      {
-        "en": "11/20 < 8/15 < 7/12",
-        "as": "১১/২০ < ৮/১৫ < ৭/১২"
-      },
-      {
-        "en": "11/20 < 7/12 < 8/15",
-        "as": "১১/২০ < ৭/১২ < ৮/১৫"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Converting to decimals gives 8/15 < 11/20 < 7/12.",
-      "as": "দশমিকলৈ ৰূপান্তৰ কৰিলে ৮/১৫ < ১১/২০ < ৭/১২ পোৱা যায়।"
-    }
-  },
-  {
-    "id": "fractions-decimals-101",
-    "q": {
-      "en": "Simplify: (7/8 + 5/12) x 18/31.",
-      "as": "সৰল কৰা: (৭/৮ + ৫/১২) x ১৮/৩১।"
-    },
-    "options": [
-      {
-        "en": "3/5",
-        "as": "৩/৫"
-      },
-      {
-        "en": "3/2",
-        "as": "৩/২"
-      },
-      {
-        "en": "3/4",
-        "as": "৩/৪"
-      },
-      {
-        "en": "7/4",
-        "as": "৭/৪"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "The bracket is 31/24, and multiplying by 18/31 gives 3/4.",
-      "as": "বন্ধনীত ৩১/২৪ পোৱা যায়, ১৮/৩১ ৰে গুণিলে ৩/৪।"
-    }
-  },
-  {
-    "id": "fractions-decimals-017",
-    "q": {
-      "en": "Arrange the fractions 8/15, 11/20, 7/12 in descending order.",
-      "as": "৮/১৫, ১১/২০, ৭/১২ ভগ্নাংশসমূহ অৱৰোহী ক্ৰমত সজোৱা।"
-    },
-    "options": [
-      {
-        "en": "7/12 > 11/20 > 8/15",
-        "as": "৭/১২ > ১১/২০ > ৮/১৫"
-      },
-      {
-        "en": "8/15 > 11/20 > 7/12",
-        "as": "৮/১৫ > ১১/২০ > ৭/১২"
-      },
-      {
-        "en": "8/15 > 7/12 > 11/20",
-        "as": "৮/১৫ > ৭/১২ > ১১/২০"
-      },
-      {
-        "en": "11/20 > 8/15 > 7/12",
-        "as": "১১/২০ > ৮/১৫ > ৭/১২"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Converting to decimals gives 7/12 > 11/20 > 8/15.",
-      "as": "দশমিকলৈ ৰূপান্তৰ কৰিলে ৭/১২ > ১১/২০ > ৮/১৫ পোৱা যায়।"
-    }
-  },
-  {
-    "id": "fractions-decimals-102",
-    "q": {
-      "en": "Simplify: (4/5 + 3/7) x 14/43.",
-      "as": "সৰল কৰা: (৪/৫ + ৩/৭) x ১৪/৪৩।"
-    },
-    "options": [
-      {
-        "en": "7/12",
-        "as": "৭/১২"
-      },
-      {
-        "en": "4/5",
-        "as": "৪/৫"
-      },
-      {
-        "en": "7/5",
-        "as": "৭/৫"
-      },
-      {
-        "en": "2/5",
-        "as": "২/৫"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "The bracket is 43/35, and multiplying by 14/43 gives 2/5.",
-      "as": "বন্ধনীত ৪৩/৩৫ পোৱা যায়, ১৪/৪৩ ৰে গুণিলে ২/৫।"
-    }
-  },
-  {
-    "id": "fractions-decimals-018",
-    "q": {
-      "en": "Arrange the fractions 13/18, 7/10, 11/15 in ascending order.",
-      "as": "১৩/১৮, ৭/১০, ১১/১৫ ভগ্নাংশসমূহ আৰোহী ক্ৰমত সজোৱা।"
-    },
-    "options": [
-      {
-        "en": "13/18 < 7/10 < 11/15",
-        "as": "১৩/১৮ < ৭/১০ < ১১/১৫"
-      },
-      {
-        "en": "7/10 < 13/18 < 11/15",
-        "as": "৭/১০ < ১৩/১৮ < ১১/১৫"
-      },
-      {
-        "en": "13/18 < 11/15 < 7/10",
-        "as": "১৩/১৮ < ১১/১৫ < ৭/১০"
-      },
-      {
-        "en": "7/10 < 11/15 < 13/18",
-        "as": "৭/১০ < ১১/১৫ < ১৩/১৮"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Converting to decimals gives 7/10 < 13/18 < 11/15.",
-      "as": "দশমিকলৈ ৰূপান্তৰ কৰিলে ৭/১০ < ১৩/১৮ < ১১/১৫ পোৱা যায়।"
-    }
-  },
-  {
-    "id": "fractions-decimals-103",
-    "q": {
-      "en": "Simplify: (9/10 + 2/3) x 20/47.",
-      "as": "সৰল কৰা: (৯/১০ + ২/৩) x ২০/৪৭।"
-    },
-    "options": [
-      {
-        "en": "2/3",
-        "as": "২/৩"
-      },
-      {
-        "en": "11/13",
-        "as": "১১/১৩"
-      },
-      {
-        "en": "4/3",
-        "as": "৪/৩"
-      },
-      {
-        "en": "5/3",
-        "as": "৫/৩"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "The bracket is 47/30, and multiplying by 20/47 gives 2/3.",
-      "as": "বন্ধনীত ৪৭/৩০ পোৱা যায়, ২০/৪৭ ৰে গুণিলে ২/৩।"
-    }
-  },
-  {
-    "id": "fractions-decimals-019",
-    "q": {
-      "en": "Arrange the fractions 13/18, 7/10, 11/15 in descending order.",
-      "as": "১৩/১৮, ৭/১০, ১১/১৫ ভগ্নাংশসমূহ অৱৰোহী ক্ৰমত সজোৱা।"
-    },
-    "options": [
-      {
-        "en": "13/18 > 7/10 > 11/15",
-        "as": "১৩/১৮ > ৭/১০ > ১১/১৫"
-      },
-      {
-        "en": "13/18 > 11/15 > 7/10",
-        "as": "১৩/১৮ > ১১/১৫ > ৭/১০"
-      },
-      {
-        "en": "11/15 > 13/18 > 7/10",
-        "as": "১১/১৫ > ১৩/১৮ > ৭/১০"
-      },
-      {
-        "en": "7/10 > 13/18 > 11/15",
-        "as": "৭/১০ > ১৩/১৮ > ১১/১৫"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Converting to decimals gives 11/15 > 13/18 > 7/10.",
-      "as": "দশমিকলৈ ৰূপান্তৰ কৰিলে ১১/১৫ > ১৩/১৮ > ৭/১০ পোৱা যায়।"
-    }
-  },
-  {
-    "id": "fractions-decimals-056",
-    "q": {
-      "en": "Simplify: 3 2/5 + 2 3/7.",
-      "as": "সৰল কৰা: ৩ ২/৫ + ২ ৩/৭।"
-    },
-    "options": [
-      {
-        "en": "34/35",
-        "as": "৩৪/৩৫"
-      },
-      {
-        "en": "5 29/35",
-        "as": "৫ ২৯/৩৫"
-      },
-      {
-        "en": "6 29/35",
-        "as": "৬ ২৯/৩৫"
-      },
-      {
-        "en": "5 23/70",
-        "as": "৫ ২৩/৭০"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Convert to improper fractions: 17/5 + 17/7 = 204/35 = 5 29/35.",
-      "as": "অশুদ্ধ ভগ্নাংশলৈ ৰূপান্তৰ কৰিলে ১৭/৫ + ১৭/৭ = ৫ ২৯/৩৫।"
-    }
-  },
-  {
-    "id": "fractions-decimals-057",
-    "q": {
-      "en": "Simplify: 3 1/3 + 2 3/5.",
-      "as": "সৰল কৰা: ৩ ১/৩ + ২ ৩/৫।"
-    },
-    "options": [
-      {
-        "en": "11/15",
-        "as": "১১/১৫"
-      },
-      {
-        "en": "6 14/15",
-        "as": "৬ ১৪/১৫"
-      },
-      {
-        "en": "5 13/30",
-        "as": "৫ ১৩/৩০"
-      },
-      {
-        "en": "5 14/15",
-        "as": "৫ ১৪/১৫"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Convert to improper fractions: 10/3 + 13/5 = 89/15 = 5 14/15.",
-      "as": "অশুদ্ধ ভগ্নাংশলৈ ৰূপান্তৰ কৰিলে ১০/৩ + ১৩/৫ = ৫ ১৪/১৫।"
-    }
-  },
-  {
-    "id": "fractions-decimals-058",
-    "q": {
-      "en": "Simplify: 5 2/7 - 2 5/7.",
-      "as": "সৰল কৰা: ৫ ২/৭ - ২ ৫/৭।"
-    },
-    "options": [
-      {
-        "en": "2 4/7",
-        "as": "২ ৪/৭"
-      },
-      {
-        "en": "8",
-        "as": "৮"
-      },
-      {
-        "en": "3 4/7",
-        "as": "৩ ৪/৭"
-      },
-      {
-        "en": "2 1/14",
-        "as": "২ ১/১৪"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Convert to improper fractions: 37/7 - 19/7 = 18/7 = 2 4/7.",
-      "as": "অশুদ্ধ ভগ্নাংশলৈ ৰূপান্তৰ কৰিলে ৩৭/৭ - ১৯/৭ = ২ ৪/৭।"
-    }
-  },
-  {
-    "id": "fractions-decimals-059",
-    "q": {
-      "en": "Simplify: 4 3/8 - 1 5/6.",
-      "as": "সৰল কৰা: ৪ ৩/৮ - ১ ৫/৬।"
-    },
-    "options": [
-      {
-        "en": "6 5/24",
-        "as": "৬ ৫/২৪"
-      },
-      {
-        "en": "2 13/24",
-        "as": "২ ১৩/২৪"
-      },
-      {
-        "en": "3 13/24",
-        "as": "৩ ১৩/২৪"
-      },
-      {
-        "en": "2 1/24",
-        "as": "২ ১/২৪"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Convert to improper fractions: 35/8 - 11/6 = 61/24 = 2 13/24.",
-      "as": "অশুদ্ধ ভগ্নাংশলৈ ৰূপান্তৰ কৰিলে ৩৫/৮ - ১১/৬ = ২ ১৩/২৪।"
-    }
-  },
-  {
-    "id": "fractions-decimals-060",
-    "q": {
-      "en": "Simplify: 2 5/9 + 3 2/3.",
-      "as": "সৰল কৰা: ২ ৫/৯ + ৩ ২/৩।"
-    },
-    "options": [
-      {
-        "en": "-2 8/9",
-        "as": "-২ ৮/৯"
-      },
-      {
-        "en": "7 2/9",
-        "as": "৭ ২/৯"
-      },
-      {
-        "en": "6 2/9",
-        "as": "৬ ২/৯"
-      },
-      {
-        "en": "5 13/18",
-        "as": "৫ ১৩/১৮"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Convert to improper fractions: 23/9 + 11/3 = 56/9 = 6 2/9.",
-      "as": "অশুদ্ধ ভগ্নাংশলৈ ৰূপান্তৰ কৰিলে ২৩/৯ + ১১/৩ = ৬ ২/৯।"
-    }
-  },
-  {
-    "id": "fractions-decimals-061",
-    "q": {
-      "en": "Simplify: 6 1/4 - 2 7/8.",
-      "as": "সৰল কৰা: ৬ ১/৪ - ২ ৭/৮।"
-    },
-    "options": [
-      {
-        "en": "9 1/8",
-        "as": "৯ ১/৮"
-      },
-      {
-        "en": "3 3/8",
-        "as": "৩ ৩/৮"
-      },
-      {
-        "en": "4 3/8",
-        "as": "৪ ৩/৮"
-      },
-      {
-        "en": "2 7/8",
-        "as": "২ ৭/৮"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Convert to improper fractions: 25/4 - 23/8 = 27/8 = 3 3/8.",
-      "as": "অশুদ্ধ ভগ্নাংশলৈ ৰূপান্তৰ কৰিলে ২৫/৪ - ২৩/৮ = ৩ ৩/৮।"
-    }
+    "id": "fractions-decimals-112"
   }
 ]
