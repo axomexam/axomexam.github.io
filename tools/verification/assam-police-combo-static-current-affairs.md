@@ -52,7 +52,8 @@ bilingual explanation and a source.
    date-to-day / day-to-date reverse pairs). Assam-specific days include Asom
    Divas, Lachit Diwas, three Bihus, Baishagu, Ali-Aye-Ligang and
    Me-Dam-Me-Phi, alongside the national and international days most often
-   asked in Assam exams. Books & Authors now covers 30 Assamese books/authors and 20
+   asked in Assam exams. Books & Authors now covers **150 different books, one question per book**
+   (no book repeated): 130 Assamese books, 2 Assam-history classics and 18
    Indian classics. Sports now covers Indian teams and athletes, Asian Games
    2026, Commonwealth Games 2026, IPL, BWF, hockey, kabaddi and the major
    tennis finals; F1 and Tour de France were removed as low-yield for this exam.

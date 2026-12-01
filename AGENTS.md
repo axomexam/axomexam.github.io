@@ -5914,10 +5914,12 @@ competitive exams actually ask:
   Me-Dam-Me-Phi and Assam Statehood Day, plus high-yield national and
   international days. Important Days is annual static GK, so it is exempt from the
   1 April–29 November 2026 window; the other four banks stay inside it.
-- **Books & Authors = 150 items**, now 30 Assamese books/authors (Burhi Aair
-  Sadhu, Miri Jiyori, Hemkosh, Pita Putra, Srinkhal, Makam, Mamore Dhora
-  Tarowal, etc.) and 20 Indian classics. Questions ask author, original
-  language and title-by-author.
+- **Books & Authors = 150 items**, now **150 different books, one question per
+  book** (no book asked twice). It covers 130 Assamese books, 2 Assam-history
+  classics and 18 Indian classics. The earlier 50-books × 3 format was removed
+  because it repeated the same book. Questions alternate between "Who is the
+  author of ...?" and, for authors with a single entry, "Which book was written
+  by ...?" so no title/author pair is ambiguous.
 - **Sports = 150 items**, now exam-focused: Asian Games 2026, Commonwealth
   Games 2026, Indian cricket/hockey/kabaddi, IPL, BWF, Durand Cup, hockey and
   basketball World Cups, and the four tennis majors. F1 and Tour de France were
