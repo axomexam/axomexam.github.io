@@ -61,6 +61,9 @@ for (const dir of pages) {
   const file = dir === ROOT ? path.join(ROOT, "index.html") : path.join(dir, "index.html");
   const url = "/" + path.relative(ROOT, dir).split(path.sep).join("/") + (dir === ROOT ? "" : "/");
   const h = fs.readFileSync(file, "utf8");
+  /* A duplicated self-close (`/> />`) leaves stray text in the head, which the
+     HTML parser moves into <body> and renders at the top of the page. */
+  const straySelfClose = /\/>\s*\/>/.test(h);
   const robots = (one(h, /<meta name="robots" content="([^"]*)"/i) || "").toLowerCase();
   const noindex = robots.includes("noindex");
   const title = one(h, /<title>([\s\S]*?)<\/title>/i);
@@ -77,7 +80,7 @@ for (const dir of pages) {
   const ld = /application\/ld\+json/.test(h);
   const hlAs = one(h, /<link rel="alternate" hreflang="as" href="([^"]*)"/i);
 
-  const rec = { url, noindex, title, desc, canonical, h1, words, ld, hreflangAs: hlAs };
+  const rec = { url, noindex, title, desc, canonical, h1, words, ld, hreflangAs: hlAs, straySelfClose };
   rows.push(rec);
 
   if (!noindex) {
@@ -127,6 +130,7 @@ const thin = indexable.filter((r) => r.words < 300);
 const longTitle = indexable.filter((r) => r.title && r.title.length > 60);
 const longDesc = indexable.filter((r) => r.desc && r.desc.length > 160);
 const shortTitle = indexable.filter((r) => r.title && r.title.length < 30);
+const straySelfClose = rows.filter((r) => r.straySelfClose);
 
 const tLen = indexable.filter((r) => r.title).map((r) => r.title.length);
 const dLen = indexable.filter((r) => r.desc).map((r) => r.desc.length);
@@ -180,6 +184,7 @@ const report = {
   longTitle: longTitle.length,
   longDesc: longDesc.length,
   shortTitle: shortTitle.length,
+  straySelfClose: straySelfClose.length,
   dupTitles: groups(titles).length,
   dupH1: groups(h1s).length,
   dupDescs: groups(descs).length,
@@ -207,6 +212,7 @@ console.log(`  thin (<300w)     : ${report.thin}`);
 console.log(`  title >60 chars  : ${report.longTitle}`);
 console.log(`  desc >160 chars  : ${report.longDesc}`);
 console.log(`  title <30 chars  : ${report.shortTitle}`);
+console.log(`  stray '/>' text  : ${report.straySelfClose}`);
 console.log(`  dup titles       : ${report.dupTitles} groups`);
 console.log(`  dup H1           : ${report.dupH1} groups`);
 console.log(`  dup descriptions : ${report.dupDescs} groups`);
@@ -237,6 +243,7 @@ if (LIST) {
   show("missing canonical", noCanon);
   show("missing JSON-LD", noLD);
   show("title >60 chars", longTitle, (r) => `${r.title.length}c`);
+  show("stray '/>' text", straySelfClose);
   show("desc >160 chars", longDesc, (r) => `${r.desc.length}c`);
   for (const [k, v] of groups(titles).slice(0, 8)) {
     console.log(`\ndup title (${v.length}): ${k}`);
