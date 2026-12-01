@@ -15,7 +15,7 @@
    assets by scripts/stamp-assets.js, so it only changes (and only then
    purges the old cache) when an asset's bytes actually change.
    ============================================================ */
-const CACHE_VERSION = "63424cd1";
+const CACHE_VERSION = "7c198cd9";
 const CACHE_NAME = "axomexam-static-" + CACHE_VERSION;
 
 /* Warm the cache on install with the current asset versions. */
@@ -30,7 +30,7 @@ const PRECACHE = [
   "/js/push.js?v=771a1cdd",
   "/js/install.js?v=a9e84cbb",
   "/js/copy-guard.js?v=98bd0293",
-  "/js/consent.js?v=aae2efba",
+  "/js/consent.js?v=7de5c9ab",
   "/app/axomexam-icon.png",
   "/android-chrome-192x192.png",
   "/notification-badge.png",

@@ -6108,3 +6108,18 @@ looks European, 600ms otherwise) and hides this banner only when the CMP
 reports `gdprApplies === true`. Every other case — no CMP, `gdprApplies`
 false, or a CMP that never answers — still shows this banner, so the DPDP
 prompt for Indian visitors cannot disappear by accident.
+
+Two timing details matter with the real Google CMP. Its first `__tcfapi` is a
+queueing stub, so the answer can lag the script by more than a second: `askCmp`
+waits 2.5s for it before falling back. And because the CMP script is async, a
+banner that already rendered is withdrawn by `watchForLateCmp()` if the CMP
+turns up within 6s and reports `gdprApplies === true` — never after the visitor
+has made a choice.
+
+Verified with mock CMPs in a browser: no CMP / `gdprApplies:false` keep the
+banner for 7s, `gdprApplies:true` suppresses it, a CMP answering at 1.5s still
+suppresses it, and a CMP appearing at 3s removes an already-visible banner.
+Google only serves the message to GDPR regions, so the EEA path itself needs a
+VPN check from the owner; `fundingchoicesmessages.google.com/i/pub-<id>` is a
+generic loader and returns identical bytes for a fake publisher ID, so it
+proves nothing.

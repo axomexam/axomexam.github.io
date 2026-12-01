@@ -284,10 +284,12 @@
       settled = true;
       cb(applies === true);
     }
-    /* A CMP that never answers must not swallow the prompt. */
+    /* A CMP that never answers must not swallow the prompt. The first
+       __tcfapi is a queueing stub, so the real answer can arrive well after
+       the script itself: give it room before giving up. */
     var guard = setTimeout(function () {
       finish(false);
-    }, 800);
+    }, 2500);
     try {
       if (typeof window.__tcfapi === "function") {
         window.__tcfapi("getTCData", 2, function (data) {
@@ -325,6 +327,28 @@
     })();
   }
 
+  /* The CMP script is async, so in a GDPR region it can show up after the
+     banner already rendered. Keep watching for a few seconds and stand down
+     if it turns out to own consent. Never fires once the visitor has chosen. */
+  function watchForLateCmp() {
+    var waited = 0;
+    var timer = setInterval(function () {
+      if (read() || !document.getElementById(BANNER_ID)) {
+        clearInterval(timer);
+        return;
+      }
+      if (cmpPresent()) {
+        clearInterval(timer);
+        askCmp(function (owned) {
+          if (owned) remove();
+        });
+        return;
+      }
+      waited += 500;
+      if (waited >= 6000) clearInterval(timer);
+    }, 500);
+  }
+
   window.AXOConsent = {
     open: open,
     get: read,
@@ -341,7 +365,9 @@
     document.addEventListener("click", onDocumentClick, false);
     if (stored) return;
     certifiedCmpOwnsConsent(function (owned) {
-      if (!owned) open();
+      if (owned) return;
+      open();
+      watchForLateCmp();
     });
   }
 
