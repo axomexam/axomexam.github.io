@@ -249,7 +249,7 @@ def row_to_item(row):
     return {
         "q": {"en": row["stem"], "as": row["stem_as"]},
         "fig": row["fig"],
-        "options": [{"fig": fig} for fig in row["options"]],
+        "options": [{"fig": fig if str(fig).lstrip().lower().startswith("<svg") else S.svg(fig)} for fig in row["options"]],
         "correct": row["correct"],
         "explanation": {"en": row["exp_en"], "as": row["exp_as"]},
     }
