@@ -12,6 +12,7 @@ Usage:
     python3 tools/render-combo-qa.py --check    # report drift only
 """
 
+import argparse
 import html
 import json
 import os
@@ -96,11 +97,19 @@ def rewrite(path, block):
 
 
 def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dir", default=DATA)
+    ap.add_argument("--page-base", default="exams/assam-police-combo/elementary-mathematics")
+    ap.add_argument("--leaves", nargs="*", default=LEAVES)
+    ap.add_argument("--check", action="store_true")
+    args = ap.parse_args()
+    global CHECK
+    CHECK = args.check
     changed = 0
-    for leaf in LEAVES:
-        bank = json.load(open(os.path.join(DATA, leaf, "question-001.json"), encoding="utf-8"))
-        en_page = os.path.join(ROOT, "exams", "assam-police-combo", "elementary-mathematics", leaf, "index.html")
-        as_page = os.path.join(ROOT, "as", "exams", "assam-police-combo", "elementary-mathematics", leaf, "index.html")
+    for leaf in args.leaves:
+        bank = json.load(open(os.path.join(args.dir, leaf, "question-001.json"), encoding="utf-8"))
+        en_page = os.path.join(ROOT, args.page_base, leaf, "index.html")
+        as_page = os.path.join(ROOT, "as", args.page_base, leaf, "index.html")
         c1 = rewrite(en_page, en_block(bank))
         c2 = rewrite(as_page, as_block(bank))
         changed += int(c1) + int(c2)
