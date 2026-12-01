@@ -3039,6 +3039,7 @@
           <li><strong>বিজ্ঞাপন কুকি:</strong> Google আৰু অন্য বিজ্ঞাপন অংশীদাৰসকলে বিজ্ঞাপন দেখুৱাব আৰু জোখ ল'বলৈ, লগতে ব্যক্তিগতকৃত বিজ্ঞাপনৰ বাবেও।</li>
         </ul>
         <p>ব্ৰাউজাৰৰ সেটিঙৰ জৰিয়তে আপুনি কুকি নিয়ন্ত্ৰণ বা মচিব পাৰে। কুকি অক্ষম কৰিলে ৱেবছাইটৰ কিছুমান অংশ (যেনে থীম আৰু ভাষাৰ স্মৃতি) ইচ্ছামতে কাম নকৰিব পাৰে।</p>
+        <p><button type="button" class="btn btn-primary" data-axo-consent-open>কুকি পছন্দ সলনি কৰক</button></p>
 
         <h3>৩. Google AdSense আৰু তৃতীয় পক্ষৰ বিজ্ঞাপন</h3>
         <p>অধ্যয়ন সামগ্ৰী বিনামূলীয়া ৰাখিবলৈ axomexam.in বিজ্ঞাপনেৰে চলি থাকে। আমি <strong>Google AdSense</strong> ব্যৱহাৰ কৰোঁ আৰু অন্য তৃতীয় পক্ষৰ বিজ্ঞাপন নেটৱৰ্কৰ সৈতেও কাম কৰিব পাৰোঁ।</p>
@@ -3129,6 +3130,7 @@
           <li><strong>Advertising cookies:</strong> set by Google and other advertising partners to display and measure advertisements, including personalised advertising.</li>
         </ul>
         <p>You can control or delete cookies through your browser settings. If you disable cookies, some parts of the website (for example theme and language memory) may not work as intended.</p>
+        <p><button type="button" class="btn btn-primary" data-axo-consent-open>Change cookie preferences</button></p>
 
         <h3>3. Google AdSense and Third-Party Advertising</h3>
         <p>axomexam.in is supported by advertising so that the study material can remain free. We use <strong>Google AdSense</strong> and may also work with other third-party advertising networks and vendors.</p>
@@ -3768,7 +3770,7 @@
           <h2>${isAs ? "ইমেইল সহায়" : "Email Support"}</h2>
           <p>${isAs ? "যোগাযোগৰ আটাইতকৈ দ্ৰুত উপায় হ'ল" : "The fastest way to contact us is by email at"} <a href="mailto:support@axomexam.in" class="axo-email">support@axomexam.in</a>${isAs ? " লৈ ইমেইল। আমাক উত্তৰ দিবলৈ অনুগ্ৰহ কৰি এটা বৈধ ইমেইল ঠিকনাৰ পৰা লিখক। আমি সাধাৰণতে" : ". Please write from a valid email address so that we can reply. We usually respond within"} <strong>${isAs ? "দুৰৰ পৰা তিনি কৰ্মদিৱসৰ" : "two to three working days"}</strong>${isAs ? " ভিতৰত উত্তৰ দিওঁ।" : "."}</p>
 
-          <form id="contact-form" action="mailto:support@axomexam.in" method="post" enctype="text/plain" style="margin:22px 0 10px; padding:22px; border:1px solid var(--border,#e2e8f0); border-radius:16px; background:var(--card-bg,#fff);">
+          <form id="contact-form" style="margin:22px 0 10px; padding:22px; border:1px solid var(--border,#e2e8f0); border-radius:16px; background:var(--card-bg,#fff);">
             <h3 style="margin-top:0; color:var(--ink,#0f172a);">${isAs ? "আমাক এটা বাৰ্তা পঠিয়াওক" : "Send us a message"}</h3>
             <div style="margin-bottom:12px;">
               <label for="c-name" style="display:block; font-weight:700; margin-bottom:6px; color:var(--ink,#0f172a);">${isAs ? "আপোনাৰ নাম" : "Your name"}</label>
@@ -3788,8 +3790,10 @@
               <label for="c-message" style="display:block; font-weight:700; margin-bottom:6px; color:var(--ink,#0f172a);">${isAs ? "বাৰ্তা" : "Message"}</label>
               <textarea id="c-message" name="message" rows="5" required style="width:100%; padding:10px 12px; border:1px solid var(--border,#cbd5e1); border-radius:10px; font:inherit; box-sizing:border-box;"></textarea>
             </div>
+            <input type="text" id="c-website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute; left:-9999px; top:auto; width:1px; height:1px; overflow:hidden;" />
             <button type="submit" class="btn btn-primary">${isAs ? "বাৰ্তা পঠিয়াওক" : "Send message"}</button>
-            <p style="font-size:0.82rem; color:#64748b; margin:10px 0 0;">${isAs ? "ই আপোনাৰ ইমেইল এপটো তথ্য ভৰাই খুলিব। যদি নুখুলে, তেন্তে পোনপটীয়াকৈ" : "This opens your email app with the details filled in. If it does not open, simply email us directly at"} <a href="mailto:support@axomexam.in" class="axo-email">support@axomexam.in</a>${isAs ? " লৈ ইমেইল কৰক।" : "."}</p>
+            <p id="contact-status" role="status" aria-live="polite" style="display:none; font-size:0.86rem; font-weight:700; margin:10px 0 0;"></p>
+            <p style="font-size:0.82rem; color:#64748b; margin:10px 0 0;">${isAs ? "আপোনাৰ বাৰ্তা পোনপটীয়াকৈ আমাৰ ছাপোৰ্ট ইনবক্সলৈ যায়। আপুনি তলৰ ঠিকনাতো ইমেইল কৰিব পাৰে:" : "Your message goes straight to our support inbox. You can also email us directly at"} <a href="mailto:support@axomexam.in" class="axo-email">support@axomexam.in</a>${isAs ? "।" : "."}</p>
           </form>
 
           <h2>${isAs ? "আপোনাৰ বাৰ্তাত কি অন্তৰ্ভুক্ত কৰিব" : "What to Include in Your Message"}</h2>
@@ -3818,15 +3822,82 @@
     `;
 
     const form = document.getElementById("contact-form");
-    if (form) {
-      form.addEventListener("submit", function (e) {
+    if (form && form.dataset.bound !== "1") {
+      form.dataset.bound = "1";
+      form.addEventListener("submit", async function (e) {
         e.preventDefault();
+        const statusEl = document.getElementById("contact-status");
+        const trap = document.getElementById("c-website");
+        const button = form.querySelector('button[type="submit"]');
+        const isAsForm = state.lang === "as";
+        const labels = isAsForm
+          ? {
+              sending: "প্ৰেৰণ হৈ আছে...",
+              ok: "ধন্যবাদ! আপোনাৰ বাৰ্তা লাভ কৰা হৈছে। আমি দুৰৰ পৰা তিনি কৰ্মদিৱসৰ ভিতৰত উত্তৰ দিম।",
+              fail: "প্ৰেৰণ কৰিব পৰা নগ'ল। অনুগ্ৰহ কৰি পুনৰ চেষ্টা কৰক বা support@axomexam.in লৈ ইমেইল কৰক।",
+              net: "নেটৱৰ্ক সমস্যা। সংযোগ পৰীক্ষা কৰি পুনৰ চেষ্টা কৰক।"
+            }
+          : {
+              sending: "Sending...",
+              ok: "Thank you! Your message has been received. We usually reply within two to three working days.",
+              fail: "Could not send. Please try again or email support@axomexam.in.",
+              net: "Network error. Please check your connection and try again."
+            };
+
+        const showStatus = function (msg, ok) {
+          if (!statusEl) return;
+          statusEl.textContent = msg;
+          statusEl.style.display = "block";
+          statusEl.style.color = ok ? "#15803d" : "#dc2626";
+        };
+
         const name = (document.getElementById("c-name") || {}).value || "";
         const email = (document.getElementById("c-email") || {}).value || "";
         const subject = (document.getElementById("c-subject") || {}).value || "Website enquiry";
         const message = (document.getElementById("c-message") || {}).value || "";
-        const body = "Name: " + name + "\nEmail: " + email + "\n\n" + message;
-        window.location.href = "mailto:support@axomexam.in?subject=" + encodeURIComponent("[axomexam] " + subject) + "&body=" + encodeURIComponent(body);
+
+        /* Hidden field: only a bot fills it, so report success and drop it. */
+        if (trap && trap.value) {
+          form.reset();
+          showStatus(labels.ok, true);
+          return;
+        }
+
+        const originalLabel = button ? button.innerHTML : "";
+        if (button) {
+          button.disabled = true;
+          button.textContent = labels.sending;
+        }
+
+        try {
+          const response = await fetch("https://api.staticforms.dev/submit", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              apiKey: "sf_304846a9720d7354070bd57c",
+              replyTo: "support@axomexam.in",
+              name: name.trim(),
+              email: email.trim(),
+              subject: "[axomexam Contact] " + subject,
+              message:
+                "Name: " + name + "\nEmail: " + email + "\nSubject: " + subject + "\n\n" + message
+            })
+          });
+          const data = await response.json();
+          if (data && data.success) {
+            form.reset();
+            showStatus(labels.ok, true);
+          } else {
+            showStatus((data && data.message) || labels.fail, false);
+          }
+        } catch (err) {
+          showStatus(labels.net, false);
+        } finally {
+          if (button) {
+            button.disabled = false;
+            button.innerHTML = originalLabel;
+          }
+        }
       });
     }
 

@@ -1,0 +1,276 @@
+/* ============================================================
+   axomexam — cookie consent banner
+
+   Google Consent Mode v2 defaults are set to "denied" inline in every
+   page head (scripts/inject-consent.js), so GA4 and AdSense start in
+   cookieless / non-personalised mode. This file renders the banner,
+   stores the visitor's choice and flips the consent state.
+
+   Storage: localStorage["axomexam-consent"]
+            = { v: 1, analytics: bool, ads: bool, ts: ISO string }
+
+   Re-open the banner from anywhere with an element carrying
+   [data-axo-consent-open] — used by the "Cookie settings" button on
+   the privacy page, so consent can be withdrawn as easily as given.
+   ============================================================ */
+(function () {
+  "use strict";
+
+  if (window.AXOConsent) return;
+
+  var KEY = "axomexam-consent";
+  var VERSION = 1;
+  var STYLE_ID = "axo-consent-style";
+  var BANNER_ID = "axo-consent";
+
+  var STRINGS = {
+    en: {
+      title: "We use cookies",
+      text:
+        "Analytics cookies help us see which pages are useful, and advertising cookies keep axomexam free. You can accept both, or continue with essential cookies only.",
+      accept: "Accept all",
+      reject: "Essential only",
+      policy: "Privacy policy"
+    },
+    as: {
+      title: "আমি কুকি ব্যৱহাৰ কৰোঁ",
+      text:
+        "কোন পৃষ্ঠা উপযোগী সেইটো জানিবলৈ বিশ্লেষণ কুকি আৰু axomexam বিনামূলীয়া ৰাখিবলৈ বিজ্ঞাপন কুকি ব্যৱহাৰ হয়। আপুনি দুয়োটাই স্বীকাৰ কৰিব পাৰে, বা কেৱল প্ৰয়োজনীয় কুকিৰ সৈতে আগবাঢ়িব পাৰে।",
+      accept: "সকলো স্বীকাৰ কৰক",
+      reject: "কেৱল প্ৰয়োজনীয়",
+      policy: "গোপনীয়তা নীতি"
+    }
+  };
+
+  var CSS = [
+    "#axo-consent{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));",
+    "z-index:950;display:flex;justify-content:center;pointer-events:none}",
+    "#axo-consent:focus{outline:none}",
+    "#axo-consent .axo-consent-card{pointer-events:auto;width:100%;max-width:760px;box-sizing:border-box;",
+    "padding:16px 18px;border:1px solid var(--border,#e2e8f0);border-radius:16px;",
+    "background:var(--card-bg,#fff);color:var(--ink,#0f172a);",
+    "box-shadow:0 24px 55px -18px rgba(15,23,42,.38),0 4px 14px -6px rgba(15,23,42,.18);",
+    "display:flex;flex-wrap: wrap; gap:12px 18px;align-items:center;",
+    "font-family:var(--font-en,inherit);font-size:.86rem;line-height:1.5}",
+    "#axo-consent .axo-consent-body{flex:1 1 320px;min-width:0}",
+    "#axo-consent .axo-consent-title{display:block;font-weight:800;font-size:.95rem;margin-bottom:3px}",
+    "#axo-consent .axo-consent-text{display:block;color:var(--ink-soft,#475569)}",
+    "#axo-consent .axo-consent-policy{color:var(--primary,#4f46e5);font-weight:700;text-decoration:underline;",
+    "text-decoration-thickness:1px;text-underline-offset:2px}",
+    "#axo-consent .axo-consent-actions{display:flex;gap:8px;flex-shrink:0;flex-wrap:wrap}",
+    "#axo-consent .axo-consent-btn{font:inherit;font-weight:700;padding:10px 18px;border-radius:999px;",
+    "border:1.5px solid var(--border,#e2e8f0);background:var(--bg,#fff);color:var(--ink-soft,#475569);",
+    "cursor:pointer;transition:background .15s,border-color .15s,color .15s;min-height:44px}",
+    "#axo-consent .axo-consent-btn:hover{border-color:var(--primary,#4f46e5);color:var(--primary,#4f46e5)}",
+    "#axo-consent .axo-consent-btn[data-consent-choice=all]{background:var(--grad,linear-gradient(135deg,#4f46e5,#7c3aed));",
+    "border-color:transparent;color:#fff}",
+    "#axo-consent .axo-consent-btn[data-consent-choice=all]:hover{filter:brightness(1.06);color:#fff}",
+    "#axo-consent .axo-consent-btn:focus-visible{outline:2px solid var(--primary,#4f46e5);outline-offset:2px}",
+    "body[data-lang=as] #axo-consent .axo-consent-card{font-family:var(--font-as,'Noto Sans Bengali',sans-serif)}",
+    "@media (max-width:560px){#axo-consent{left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom,0px))}",
+    "#axo-consent .axo-consent-card{padding:14px;gap:10px;font-size:.83rem}",
+    "#axo-consent .axo-consent-actions{width:100%}",
+    "#axo-consent .axo-consent-btn{flex:1 1 0;padding:11px 12px;font-size:.84rem}}",
+    "@media (prefers-reduced-motion:reduce){#axo-consent .axo-consent-btn{transition:none}}"
+  ].join("");
+
+  function lang() {
+    var tag = (document.documentElement.getAttribute("lang") || "en").toLowerCase();
+    return tag.indexOf("as") === 0 ? "as" : "en";
+  }
+
+  function strings() {
+    return STRINGS[lang()] || STRINGS.en;
+  }
+
+  function read() {
+    try {
+      var raw = localStorage.getItem(KEY);
+      if (!raw) return null;
+      var stored = JSON.parse(raw);
+      if (!stored || stored.v !== VERSION) return null;
+      return stored;
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function write(choice) {
+    var record = {
+      v: VERSION,
+      analytics: !!choice.analytics,
+      ads: !!choice.ads,
+      ts: new Date().toISOString()
+    };
+    try {
+      localStorage.setItem(KEY, JSON.stringify(record));
+    } catch (e) {
+      /* Private mode or a full quota: the banner still applies the choice
+         for this page view, it just cannot be remembered. */
+    }
+    return record;
+  }
+
+  function applyConsent(choice) {
+    var ads = choice.ads ? "granted" : "denied";
+    var analytics = choice.analytics ? "granted" : "denied";
+    var payload = {
+      ad_storage: ads,
+      ad_user_data: ads,
+      ad_personalization: ads,
+      analytics_storage: analytics
+    };
+    if (typeof window.gtag === "function") {
+      try {
+        window.gtag("consent", "update", payload);
+        return;
+      } catch (e) {
+        /* fall through to the raw dataLayer push */
+      }
+    }
+    try {
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push(["consent", "update", payload]);
+    } catch (e) {
+      /* no dataLayer: nothing to update */
+    }
+  }
+
+  function ensureStyle() {
+    if (document.getElementById(STYLE_ID)) return;
+    var style = document.createElement("style");
+    style.id = STYLE_ID;
+    style.textContent = CSS;
+    document.head.appendChild(style);
+  }
+
+  function remove() {
+    var banner = document.getElementById(BANNER_ID);
+    if (banner && banner.parentNode) banner.parentNode.removeChild(banner);
+    document.removeEventListener("keydown", onKeydown);
+  }
+
+  function onKeydown(event) {
+    if (event.key === "Escape") remove();
+  }
+
+  function decide(choice) {
+    applyConsent(write(choice));
+    remove();
+  }
+
+  function build() {
+    ensureStyle();
+    var copy = strings();
+    var isAs = lang() === "as";
+
+    var banner = document.createElement("div");
+    banner.id = BANNER_ID;
+    banner.setAttribute("role", "region");
+    banner.setAttribute("aria-label", copy.title);
+    /* Focus the region itself, not a button: screen readers announce the
+       choice without a stray Enter press accepting cookies by accident. */
+    banner.tabIndex = -1;
+
+    var card = document.createElement("div");
+    card.className = "axo-consent-card";
+
+    var body = document.createElement("div");
+    body.className = "axo-consent-body";
+
+    var title = document.createElement("strong");
+    title.className = "axo-consent-title";
+    title.textContent = copy.title;
+
+    var text = document.createElement("span");
+    text.className = "axo-consent-text";
+    text.textContent = copy.text + " ";
+
+    var policy = document.createElement("a");
+    policy.className = "axo-consent-policy";
+    policy.href = isAs ? "/as/privacy/" : "/privacy/";
+    policy.textContent = copy.policy;
+
+    text.appendChild(policy);
+    body.appendChild(title);
+    body.appendChild(text);
+
+    var actions = document.createElement("div");
+    actions.className = "axo-consent-actions";
+
+    var rejectBtn = document.createElement("button");
+    rejectBtn.type = "button";
+    rejectBtn.className = "axo-consent-btn";
+    rejectBtn.setAttribute("data-consent-choice", "essential");
+    rejectBtn.textContent = copy.reject;
+    rejectBtn.addEventListener("click", function () {
+      decide({ analytics: false, ads: false });
+    });
+
+    var acceptBtn = document.createElement("button");
+    acceptBtn.type = "button";
+    acceptBtn.className = "axo-consent-btn";
+    acceptBtn.setAttribute("data-consent-choice", "all");
+    acceptBtn.textContent = copy.accept;
+    acceptBtn.addEventListener("click", function () {
+      decide({ analytics: true, ads: true });
+    });
+
+    actions.appendChild(rejectBtn);
+    actions.appendChild(acceptBtn);
+    card.appendChild(body);
+    card.appendChild(actions);
+    banner.appendChild(card);
+
+    document.body.appendChild(banner);
+    document.addEventListener("keydown", onKeydown);
+    banner.focus({ preventScroll: true });
+  }
+
+  function open() {
+    if (document.getElementById(BANNER_ID)) return;
+    if (!document.body) {
+      document.addEventListener("DOMContentLoaded", open, { once: true });
+      return;
+    }
+    build();
+  }
+
+  function onDocumentClick(event) {
+    var node = event.target;
+    while (node && node !== document) {
+      if (node.getAttribute && node.getAttribute("data-axo-consent-open") !== null) {
+        event.preventDefault();
+        open();
+        return;
+      }
+      node = node.parentNode;
+    }
+  }
+
+  window.AXOConsent = {
+    open: open,
+    get: read,
+    set: function (choice) {
+      applyConsent(write(choice));
+    }
+  };
+
+  function boot() {
+    var stored = read();
+    if (stored) {
+      applyConsent(stored);
+    } else {
+      open();
+    }
+    /* Delegated so the privacy page's button keeps working even though the
+       SPA re-renders that content after DOMContentLoaded. */
+    document.addEventListener("click", onDocumentClick, false);
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", boot, { once: true });
+  } else {
+    boot();
+  }
+})();

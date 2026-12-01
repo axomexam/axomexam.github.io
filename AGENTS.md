@@ -6049,3 +6049,40 @@ Fixes:
 
 Only the two alias pages in the Combo book remain noindex by design. The
 previous 3,046-URL number was incomplete; use 3,224 as the current baseline.
+
+## Session record — Dec 2026 cookie consent + contact form transport
+
+Two owner-requested P1 fixes. Both are additive: no existing copy, layout or
+CSS class changed, apart from the one contact-page sentence that claimed the
+form opens a mail client (it no longer does).
+
+### Cookie consent (DPDP Act 2023 / GDPR)
+
+- `js/consent.src.js` → `js/consent.js` (esbuild). Bilingual banner, stores
+  `localStorage["axomexam-consent"] = {v, analytics, ads, ts}` and flips
+  Google Consent Mode v2 with `gtag("consent", "update", …)`.
+- `scripts/inject-consent.js` adds two tags to every page carrying the GA4 tag
+  (3,255 of 3,258): an inline `consent default = denied` snippet and
+  `<script src="/js/consent.js" defer>`. The default has to stay *before*
+  `gtag/js`, otherwise GA4 writes `_ga` on the first hit. Idempotent.
+- Banner styles are emitted from the JS, not `css/style.src.css`, so the global
+  stylesheet and its `?v=` hash stayed untouched.
+- Re-open control: any element with `[data-axo-consent-open]`. Both privacy
+  pages carry a "Change cookie preferences" button. The click is delegated in
+  `consent.js` because the SPA re-renders that content after load.
+- `js/consent.js` is registered in `scripts/stamp-assets.js` (ASSETS),
+  `scripts/minify-assets.js` (JS_ASSETS) and the `sw.js` precache list, so the
+  normal order still applies: minify-assets → stamp-assets.
+
+### Contact form
+
+- `/contact/` and `/as/contact/` posted through `action="mailto:"`, which does
+  nothing on most mobile browsers and leaves no record. Both the SPA render
+  (`renderContactPage` in `js/app.src.js`) and the two static copies now post
+  JSON to StaticForms with the same key the `/submit/` page already uses, and
+  print an inline `role="status"` result. Hidden `#c-website` honeypot.
+- Keep the static markup and `renderContactPage` in step: the runtime replaces
+  the static copy on load, the same rule as the book-details card.
+
+Verified in a browser against a local echo endpoint: success message, server
+error message, form reset, and no mailto navigation.
