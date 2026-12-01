@@ -315,3 +315,32 @@ Gates:
 Study notes were added on all eight EN/AS pages. Word counts (EN/AS):
 pipes-cisterns 1967/1415, time-speed-distance 2327/1762,
 boats-streams 1874/1444, problems-on-ages 1821/1432.
+
+## Algebra, 2D mensuration and 3D mensuration rebuilt hard (2 Dec 2026)
+
+Final three Elementary Mathematics banks: `algebra-data-interpretation`,
+`area-perimeter-2d`, `surface-area-volume-3d`. Each has 120 items
+(20 types x 6 variants), all `difficulty: "hard"`, bilingual, with a live
+Wikipedia `source`. All 19 elementary topics are now at 120 hard items.
+
+Sources checked live: Elementary algebra, Arithmetic progression, Average,
+Table (information), Area, Perimeter, Triangle, Rectangle, Square, Circle,
+Parallelogram, Trapezoid, Rhombus, Cube, Cuboid, Cylinder, Sphere, Cone,
+Hemisphere, Volume and Surface area.
+
+Gates:
+
+- `python3 tools/verify-combo-maths.py <leaf>` for the three leaves:
+  120/120 recomputed, key spread 30/30/30/30, `OK`.
+- `python3 tools/audit-combo-banks.py algebra-data-interpretation
+  area-perimeter-2d surface-area-volume-3d --all-data --near`: 360 items,
+  `OK`, same-number near-duplicates >= 0.90: 0.
+- `python3 tools/render-combo-qa.py --check`: `drift: 0`.
+- `node tools/seo-audit.js`: thin 0, missing canonical/JSON-LD 0, sitemap alt
+  drift 0.
+- `node tools/sync-home-hero-count.js --check`: 107,721 questions / 981 topics /
+  21 PDFs, no drift.
+
+Study notes were added on all six EN/AS pages. Word counts (EN/AS):
+algebra-data-interpretation 2456/1870, area-perimeter-2d 1954/1440,
+surface-area-volume-3d 1986/1333.

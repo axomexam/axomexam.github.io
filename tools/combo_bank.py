@@ -163,6 +163,47 @@ def source_for(leaf, kind):
         return "https://en.wikipedia.org/wiki/Boat"
     if leaf == "problems-on-ages":
         return "https://en.wikipedia.org/wiki/Elementary_algebra"
+    if leaf == "algebra-data-interpretation":
+        if kind in {"alg_sequence", "alg_sum_sequence"}:
+            return "https://en.wikipedia.org/wiki/Arithmetic_progression"
+        if kind == "alg_avg":
+            return "https://en.wikipedia.org/wiki/Average"
+        if kind.startswith("di_"):
+            return "https://en.wikipedia.org/wiki/Table_(information)"
+        return "https://en.wikipedia.org/wiki/Elementary_algebra"
+    if leaf == "area-perimeter-2d":
+        if kind in {"area_triangle", "perimeter_equilateral"}:
+            return "https://en.wikipedia.org/wiki/Triangle"
+        if kind in {"area_rectangle", "perimeter_rectangle", "rectangle_diagonal",
+                    "area_rectangle_path"}:
+            return "https://en.wikipedia.org/wiki/Rectangle"
+        if kind in {"area_square", "perimeter_square", "area_square_diagonal",
+                    "area_square_perimeter"}:
+            return "https://en.wikipedia.org/wiki/Square"
+        if kind in {"area_circle", "circumference_circle", "area_circle_diameter",
+                    "area_semicircle", "perimeter_semicircle", "area_ring"}:
+            return "https://en.wikipedia.org/wiki/Circle"
+        if kind == "area_parallelogram":
+            return "https://en.wikipedia.org/wiki/Parallelogram"
+        if kind == "area_trapezium":
+            return "https://en.wikipedia.org/wiki/Trapezoid"
+        if kind in {"area_rhombus", "perimeter_rhombus"}:
+            return "https://en.wikipedia.org/wiki/Rhombus"
+        return "https://en.wikipedia.org/wiki/Area"
+    if leaf == "surface-area-volume-3d":
+        if kind.startswith("cube_"):
+            return "https://en.wikipedia.org/wiki/Cube"
+        if kind.startswith("cuboid_"):
+            return "https://en.wikipedia.org/wiki/Cuboid"
+        if kind.startswith("cylinder_"):
+            return "https://en.wikipedia.org/wiki/Cylinder"
+        if kind.startswith("sphere_"):
+            return "https://en.wikipedia.org/wiki/Sphere"
+        if kind.startswith("cone_"):
+            return "https://en.wikipedia.org/wiki/Cone"
+        if kind.startswith("hemisphere_"):
+            return "https://en.wikipedia.org/wiki/Hemisphere"
+        return "https://en.wikipedia.org/wiki/Volume"
     return SOURCE_BY_LEAF.get(leaf, "https://en.wikipedia.org/wiki/Percentage")
 
 

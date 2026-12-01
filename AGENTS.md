@@ -6332,3 +6332,35 @@ Each bank has **120 items from 20 question types x 6 variants**, all
   the combo book. Word counts (EN/AS): pipes-cisterns 1967/1415,
   time-speed-distance 2327/1762, boats-streams 1874/1444,
   problems-on-ages 1821/1432.
+
+## Session record — 2 Dec 2026 hard rebuild, algebra/area/3D (final maths batch)
+
+Final three Elementary Mathematics topics rebuilt at hard level:
+`algebra-data-interpretation`, `area-perimeter-2d`, `surface-area-volume-3d`.
+Each bank has **120 items from 20 question types x 6 variants**, all
+`difficulty: "hard"`, bilingual, with a Wikipedia `source` URL. This completes
+all **19 Elementary Mathematics topics** in the combo book at 120 items each.
+
+- Builders: `tools/gen-combo-algebra.py`, `tools/gen-combo-area.py`,
+  `tools/gen-combo-3d.py`.
+- Sources: `Elementary_algebra`, `Arithmetic_progression`, `Average`,
+  `Table_(information)`, `Area`, `Perimeter`, `Triangle`, `Rectangle`,
+  `Square`, `Circle`, `Parallelogram`, `Trapezoid`, `Rhombus`, `Cube`,
+  `Cuboid`, `Cylinder`, `Sphere`, `Cone`, `Hemisphere`, `Volume`,
+  `Surface_area`. All checked and live.
+- Hard-level values raised. Solid volumes use radii that keep the answer a
+  whole number, so options no longer mix fractions and decimals.
+- Standard DHS-DME circle/sphere/cylinder values and wording caused 22
+  near-duplicates. Radius sets and cone dimensions were moved to uncommon
+  values, and the cylinder volume set was replaced. Final:
+  `audit-combo-banks.py ... --all-data --near` -> 360 items, `OK`,
+  same-number near-duplicates >= 0.90: **0**.
+- Gates:
+  - every leaf: 120/120 recomputed, key spread 30/30/30/30, `OK`.
+  - `render-combo-qa.py --check` -> `drift: 0`.
+  - `seo-audit.js` -> thin 0, missing canonical/JSON-LD 0, sitemap alt drift 0.
+  - `sync-home-hero-count.js --check` -> 107,721 questions / 981 topics /
+    21 PDFs, no drift.
+- Study notes inserted from the older ADRE Grade III pages and relabelled.
+  Word counts (EN/AS): algebra-data-interpretation 2456/1870,
+  area-perimeter-2d 1954/1440, surface-area-volume-3d 1986/1333.

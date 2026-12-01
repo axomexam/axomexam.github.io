@@ -13,7 +13,7 @@ def put(en, as_, v, verify, exp_en, exp_as, unit=""):
 
 
 # 1. Volume of a cube (sample family)
-for a in [5, 3, 4, 6, 7, 8]:
+for a in [12, 15, 18, 21, 24, 27]:
     v = a ** 3
     put(f"Find the volume of a cube whose side is {a} cm.",
         f"যি ঘনকৰ বাহু {a} ছে.মি., তাৰ আয়তন নিৰ্ণয় কৰা।",
@@ -22,7 +22,7 @@ for a in [5, 3, 4, 6, 7, 8]:
         f"আয়তন = {a} x {a} x {a} = {v} ঘন ছে.মি.।", unit=" cm3")
 
 # 2. Surface area of a cube
-for a in [3, 4, 5, 6, 7, 8]:
+for a in [12, 15, 18, 21, 24, 27]:
     v = 6 * a * a
     put(f"Find the surface area of a cube whose side is {a} cm.",
         f"যি ঘনকৰ বাহু {a} ছে.মি., তাৰ পৃষ্ঠকালি নিৰ্ণয় কৰা।",
@@ -30,7 +30,7 @@ for a in [3, 4, 5, 6, 7, 8]:
         f"Surface area = 6 x {a}² = {v} cm2.", f"পৃষ্ঠকালি = ৬ x {a}² = {v} বৰ্গ ছে.মি.।", unit=" cm2")
 
 # 3. Volume of a cuboid
-for l, b, h in [(5, 4, 3), (6, 5, 2), (8, 4, 3), (10, 6, 5), (12, 8, 5), (15, 10, 4)]:
+for l, b, h in [(12, 9, 7), (15, 11, 8), (18, 13, 10), (21, 15, 12), (24, 17, 14), (27, 19, 16)]:
     v = l * b * h
     put(f"Find the volume of a cuboid of length {l} cm, breadth {b} cm and height {h} cm.",
         f"{l} ছে.মি. দীঘ, {b} ছে.মি. প্ৰস্থ আৰু {h} ছে.মি. উচ্চতাৰ ঘনকৰ আয়তন নিৰ্ণয় কৰা।",
@@ -38,7 +38,7 @@ for l, b, h in [(5, 4, 3), (6, 5, 2), (8, 4, 3), (10, 6, 5), (12, 8, 5), (15, 10
         f"Volume = {l} x {b} x {h} = {v} cm3.", f"আয়তন = {l} x {b} x {h} = {v} ঘন ছে.মি.।", unit=" cm3")
 
 # 4. Surface area of a cuboid
-for l, b, h in [(5, 4, 3), (6, 5, 2), (8, 4, 3), (10, 6, 5), (12, 8, 5), (15, 10, 4)]:
+for l, b, h in [(12, 9, 7), (15, 11, 8), (18, 13, 10), (21, 15, 12), (24, 17, 14), (27, 19, 16)]:
     v = 2 * (l * b + b * h + h * l)
     put(f"Find the total surface area of a cuboid of length {l} cm, breadth {b} cm and height {h} cm.",
         f"{l} ছে.মি. দীঘ, {b} ছে.মি. প্ৰস্থ আৰু {h} ছে.মি. উচ্চতাৰ ঘনকৰ মুঠ পৃষ্ঠকালি নিৰ্ণয় কৰা।",
@@ -47,7 +47,7 @@ for l, b, h in [(5, 4, 3), (6, 5, 2), (8, 4, 3), (10, 6, 5), (12, 8, 5), (15, 10
         f"পৃষ্ঠকালি = ২({l}x{b} + {b}x{h} + {h}x{l}) = {v} বৰ্গ ছে.মি.।", unit=" cm2")
 
 # 5. Volume of a cylinder
-for r, h in [(7, 10), (14, 5), (21, 4), (28, 2), (35, 2), (42, 3)]:
+for r, h in [(28, 15), (35, 12), (42, 10), (49, 8), (56, 6), (63, 5)]:
     v = Fraction(22 * r * r * h, 7)
     put(f"Find the volume of a cylinder of radius {r} cm and height {h} cm. (Use pi = 22/7)",
         f"{r} ছে.মি. ব্যাসাৰ্ধ আৰু {h} ছে.মি. উচ্চতাৰ চুঙাৰ আয়তন নিৰ্ণয় কৰা। (pi = 22/7 লোৱা)",
@@ -56,7 +56,7 @@ for r, h in [(7, 10), (14, 5), (21, 4), (28, 2), (35, 2), (42, 3)]:
         f"আয়তন = ২২/৭ x {r}² x {h} = {num_str(v)} ঘন ছে.মি.।", unit=" cm3")
 
 # 6. Total surface area of a cylinder
-for r, h in [(7, 3), (14, 6), (21, 9), (7, 10), (14, 3), (21, 2)]:
+for r, h in [(14, 20), (21, 15), (28, 10), (35, 8), (42, 6), (49, 4)]:
     v = Fraction(44 * r * (r + h), 7)
     put(f"Find the total surface area of a cylinder of radius {r} cm and height {h} cm. (Use pi = 22/7)",
         f"{r} ছে.মি. ব্যাসাৰ্ধ আৰু {h} ছে.মি. উচ্চতাৰ চুঙাৰ মুঠ পৃষ্ঠকালি নিৰ্ণয় কৰা। (pi = 22/7 লোৱা)",
@@ -65,7 +65,7 @@ for r, h in [(7, 3), (14, 6), (21, 9), (7, 10), (14, 3), (21, 2)]:
         f"পৃষ্ঠকালি = ২ x ২২/৭ x {r} x ({r}+{h}) = {num_str(v)} বৰ্গ ছে.মি.।", unit=" cm2")
 
 # 7. Curved surface area of a cylinder
-for r, h in [(7, 10), (14, 5), (21, 4), (28, 2), (35, 3), (42, 1)]:
+for r, h in [(14, 25), (21, 18), (28, 15), (35, 12), (42, 9), (49, 6)]:
     v = Fraction(44 * r * h, 7)
     put(f"Find the curved surface area of a cylinder of radius {r} cm and height {h} cm. (Use pi = 22/7)",
         f"{r} ছে.মি. ব্যাসাৰ্ধ আৰু {h} ছে.মি. উচ্চতাৰ চুঙাৰ বক্ৰ পৃষ্ঠকালি নিৰ্ণয় কৰা। (pi = 22/7 লোৱা)",
@@ -74,7 +74,7 @@ for r, h in [(7, 10), (14, 5), (21, 4), (28, 2), (35, 3), (42, 1)]:
         f"বক্ৰ পৃষ্ঠকালি = ২ x ২২/৭ x {r} x {h} = {num_str(v)} বৰ্গ ছে.মি.।", unit=" cm2")
 
 # 8. Surface area of a sphere
-for r in [7, 14, 21, 28, 35, 42]:
+for r in [56, 63, 70, 77, 84, 91]:
     v = Fraction(88 * r * r, 7)
     put(f"Find the surface area of a sphere of radius {r} cm. (Use pi = 22/7)",
         f"{r} ছে.মি. ব্যাসাৰ্ধৰ গোলকৰ পৃষ্ঠকালি নিৰ্ণয় কৰা। (pi = 22/7 লোৱা)",
@@ -83,7 +83,7 @@ for r in [7, 14, 21, 28, 35, 42]:
         f"পৃষ্ঠকালি = ৪ x ২২/৭ x {r}² = {num_str(v)} বৰ্গ ছে.মি.।", unit=" cm2")
 
 # 9. Volume of a sphere
-for r in [3, 6, 9, 12, 15, 18]:
+for r in [63, 84, 105, 126, 147, 168]:
     v = Fraction(88 * r ** 3, 21)
     put(f"Find the volume of a sphere of radius {r} cm. (Use pi = 22/7)",
         f"{r} ছে.মি. ব্যাসাৰ্ধৰ গোলকৰ আয়তন নিৰ্ণয় কৰা। (pi = 22/7 লোৱা)",
@@ -92,7 +92,7 @@ for r in [3, 6, 9, 12, 15, 18]:
         f"আয়তন = ৪/৩ x ২২/৭ x {r}³ = {num_str(v)} ঘন ছে.মি.।", unit=" cm3")
 
 # 10. Volume of a cone
-for r, h in [(7, 3), (14, 6), (21, 9), (7, 6), (14, 3), (21, 3)]:
+for r, h in [(21, 12), (28, 9), (35, 15), (42, 8), (49, 6), (56, 3)]:
     v = Fraction(22 * r * r * h, 21)
     put(f"Find the volume of a cone of radius {r} cm and height {h} cm. (Use pi = 22/7)",
         f"{r} ছে.মি. ব্যাসাৰ্ধ আৰু {h} ছে.মি. উচ্চতাৰ শংকুৰ আয়তন নিৰ্ণয় কৰা। (pi = 22/7 লোৱা)",
@@ -101,7 +101,7 @@ for r, h in [(7, 3), (14, 6), (21, 9), (7, 6), (14, 3), (21, 3)]:
         f"আয়তন = ১/৩ x ২২/৭ x {r}² x {h} = {num_str(v)} ঘন ছে.মি.।", unit=" cm3")
 
 # 11. Curved surface area of a cone
-for r, h in [(3, 4), (6, 8), (5, 12), (8, 15), (7, 24), (9, 40)]:
+for r, h in [(28, 45), (35, 12), (42, 56), (56, 33), (63, 16), (70, 24)]:
     l = isqrt(r * r + h * h)
     v = Fraction(22 * r * l, 7)
     put(f"Find the curved surface area of a cone of radius {r} cm and height {h} cm. (Use pi = 22/7)",
@@ -111,7 +111,7 @@ for r, h in [(3, 4), (6, 8), (5, 12), (8, 15), (7, 24), (9, 40)]:
         f"তির্যক উচ্চতা = {l} ছে.মি.; বক্ৰ পৃষ্ঠকালি = ২২/৭ x {r} x {l} = {num_str(v)} বৰ্গ ছে.মি.।", unit=" cm2")
 
 # 12. Total surface area of a cone
-for r, h in [(3, 4), (6, 8), (5, 12), (8, 15), (7, 24), (9, 40)]:
+for r, h in [(28, 45), (35, 12), (42, 56), (56, 33), (63, 16), (70, 24)]:
     l = isqrt(r * r + h * h)
     v = Fraction(22 * r * (l + r), 7)
     put(f"Find the total surface area of a cone of radius {r} cm and height {h} cm. (Use pi = 22/7)",
@@ -121,7 +121,7 @@ for r, h in [(3, 4), (6, 8), (5, 12), (8, 15), (7, 24), (9, 40)]:
         f"তির্যক উচ্চতা = {l} ছে.মি.; মুঠ পৃষ্ঠকালি = ২২/৭ x {r} x ({l}+{r}) = {num_str(v)} বৰ্গ ছে.মি.।", unit=" cm2")
 
 # 13. Volume of a hemisphere
-for r in [7, 14, 21, 3, 6, 9]:
+for r in [63, 84, 105, 126, 147, 168]:
     v = Fraction(44 * r ** 3, 21)
     put(f"Find the volume of a hemisphere of radius {r} cm. (Use pi = 22/7)",
         f"{r} ছে.মি. ব্যাসাৰ্ধৰ অৰ্ধগোলকৰ আয়তন নিৰ্ণয় কৰা। (pi = 22/7 লোৱা)",
@@ -130,7 +130,7 @@ for r in [7, 14, 21, 3, 6, 9]:
         f"আয়তন = ২/৩ x ২২/৭ x {r}³ = {num_str(v)} ঘন ছে.মি.।", unit=" cm3")
 
 # 14. Surface area of a hemisphere
-for r in [7, 14, 21, 28, 35, 42]:
+for r in [56, 63, 70, 77, 84, 91]:
     v = Fraction(66 * r * r, 7)
     put(f"Find the total surface area of a hemisphere of radius {r} cm. (Use pi = 22/7)",
         f"{r} ছে.মি. ব্যাসাৰ্ধৰ অৰ্ধগোলকৰ মুঠ পৃষ্ঠকালি নিৰ্ণয় কৰা। (pi = 22/7 লোৱা)",
@@ -139,7 +139,7 @@ for r in [7, 14, 21, 28, 35, 42]:
         f"পৃষ্ঠকালি = ৩ x ২২/৭ x {r}² = {num_str(v)} বৰ্গ ছে.মি.।", unit=" cm2")
 
 # 15. Diagonal of a cuboid
-for l, b, h in [(1, 2, 2), (2, 3, 6), (3, 4, 12), (4, 4, 7), (2, 6, 9), (6, 6, 7)]:
+for l, b, h in [(12, 16, 21), (24, 32, 42), (36, 48, 63), (48, 64, 84), (60, 80, 105), (72, 96, 126)]:
     v = isqrt(l * l + b * b + h * h)
     assert v * v == l * l + b * b + h * h
     put(f"Find the diagonal of a cuboid of length {l} cm, breadth {b} cm and height {h} cm.",
@@ -149,7 +149,7 @@ for l, b, h in [(1, 2, 2), (2, 3, 6), (3, 4, 12), (4, 4, 7), (2, 6, 9), (6, 6, 7
         f"কৰ্ণ = sqrt({l}² + {b}² + {h}²) = {v} ছে.মি.।", unit=" cm")
 
 # 16. Cube side from volume
-for V in [27, 64, 125, 216, 343, 512]:
+for V in [1728, 3375, 5832, 9261, 13824, 19683]:
     a = round(V ** (1 / 3))
     assert a ** 3 == V
     put(f"The volume of a cube is {V} cm3. Find its side.",
@@ -158,7 +158,7 @@ for V in [27, 64, 125, 216, 343, 512]:
         f"Side = cube root of {V} = {a} cm.", f"বাহু = {V} ৰ ঘনমূল = {a} ছে.মি.।", unit=" cm")
 
 # 17. Cube side from surface area
-for S in [54, 96, 150, 216, 294, 384]:
+for S in [864, 1350, 1944, 2646, 3456, 4374]:
     a = isqrt(S // 6)
     assert 6 * a * a == S
     put(f"The total surface area of a cube is {S} cm2. Find its side.",
@@ -167,7 +167,7 @@ for S in [54, 96, 150, 216, 294, 384]:
         f"6a² = {S}, so a = {a} cm.", f"৬a² = {S}, সেয়ে a = {a} ছে.মি.।", unit=" cm")
 
 # 18. Cylinder radius from volume
-for V, h in [(1540, 10), (3080, 5), (5544, 4), (6160, 10), (2772, 2), (12320, 5)]:
+for V, h in [(9240, 15), (11088, 8), (12320, 5), (15400, 4), (16632, 3), (15092, 2)]:
     r = isqrt(7 * V // (22 * h))
     assert 22 * r * r * h == 7 * V
     put(f"The volume of a cylinder is {V} cm3 and its height is {h} cm. Find its radius. (Use pi = 22/7)",
@@ -177,7 +177,7 @@ for V, h in [(1540, 10), (3080, 5), (5544, 4), (6160, 10), (2772, 2), (12320, 5)
         f"২২/৭ x r² x {h} = {V}, সেয়ে r = {r} ছে.মি.।", unit=" cm")
 
 # 19. Cuboid volume from base area
-for A, h in [(20, 5), (30, 4), (45, 6), (60, 5), (80, 3), (100, 7)]:
+for A, h in [(84, 15), (120, 11), (165, 9), (240, 8), (315, 7), (420, 6)]:
     v = A * h
     put(f"The base area of a cuboid is {A} cm2 and its height is {h} cm. Find its volume.",
         f"এটা ঘনকৰ ভূমি কালি {A} বৰ্গ ছে.মি. আৰু উচ্চতা {h} ছে.মি.। ইয়াৰ আয়তন নিৰ্ণয় কৰা।",
@@ -186,7 +186,7 @@ for A, h in [(20, 5), (30, 4), (45, 6), (60, 5), (80, 3), (100, 7)]:
         f"আয়তন = ভূমি কালি x উচ্চতা = {A} x {h} = {v} ঘন ছে.মি.।", unit=" cm3")
 
 # 20. Cylinder capacity in litres
-for V in [1540, 3080, 5544, 7700, 12320, 16632]:
+for V in [9240, 11088, 12320, 15400, 16632, 15092]:
     v = Fraction(V, 1000)
     put(f"A cylindrical tank has a volume of {V} cm3. Find its capacity in litres.",
         f"এটা চুঙাকৃতি টেংকিৰ আয়তন {V} ঘন ছে.মি.। ইয়াৰ ধাৰণক্ষমতা লিটাৰত নিৰ্ণয় কৰা।",
