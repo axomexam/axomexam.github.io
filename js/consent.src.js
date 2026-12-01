@@ -66,13 +66,14 @@
     "#axo-consent .axo-consent-policy{color:var(--primary,#4f46e5);font-weight:700;text-decoration:underline;",
     "text-decoration-thickness:1px;text-underline-offset:2px}",
     "#axo-consent .axo-consent-actions{display:flex;gap:8px;flex-shrink:0;flex-wrap:wrap}",
+    /* Refusing has to look exactly as attractive as accepting: the EDPB and
+       the CNIL treat a highlighted "Accept" next to a plain "Reject" as
+       invalid consent. Both buttons share one rule, and refuse comes first. */
     "#axo-consent .axo-consent-btn{font:inherit;font-weight:700;padding:10px 18px;border-radius:999px;",
-    "border:1.5px solid var(--border,#e2e8f0);background:var(--bg,#fff);color:var(--ink-soft,#475569);",
+    "border:1.5px solid var(--primary,#4f46e5);background:var(--bg,#fff);color:var(--primary,#4f46e5);",
     "cursor:pointer;transition:background .15s,border-color .15s,color .15s;min-height:44px}",
-    "#axo-consent .axo-consent-btn:hover{border-color:var(--primary,#4f46e5);color:var(--primary,#4f46e5)}",
-    "#axo-consent .axo-consent-btn[data-consent-choice=all]{background:var(--grad,linear-gradient(135deg,#4f46e5,#7c3aed));",
-    "border-color:transparent;color:#fff}",
-    "#axo-consent .axo-consent-btn[data-consent-choice=all]:hover{filter:brightness(1.06);color:#fff}",
+    "#axo-consent .axo-consent-btn:hover,#axo-consent .axo-consent-btn:focus-visible{",
+    "background:var(--primary,#4f46e5);border-color:var(--primary,#4f46e5);color:#fff}",
     "#axo-consent .axo-consent-btn:focus-visible{outline:2px solid var(--primary,#4f46e5);outline-offset:2px}",
     "body[data-lang=as] #axo-consent .axo-consent-card{font-family:var(--font-as,'Noto Sans Bengali',sans-serif)}",
     "@media (max-width:560px){#axo-consent{left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom,0px))}",

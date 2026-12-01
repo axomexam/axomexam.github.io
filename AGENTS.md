@@ -6136,6 +6136,12 @@ owns consent for that visitor, and our code must not speak for them:
 - `watchForLateCmp()` runs even when a record exists, so a CMP arriving late
   can still claim ownership.
 
+Banner buttons carry one shared rule — same border, colour, weight, padding
+and 44px height for "Essential only" and "Accept all", with refuse first. The
+EDPB and the CNIL read a highlighted accept next to a plain reject as invalid
+consent, so the old gradient on the accept button is gone. On narrow screens
+both are `flex:1 1 0`, so their widths match too.
+
 The inline snippet in `scripts/inject-consent.js` also sets
 `gtag("set","ads_data_redaction",true)` and `gtag("set","url_passthrough",true)`
 per Google's Consent Mode guidance. Pages written before this carry the old
