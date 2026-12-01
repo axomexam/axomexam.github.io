@@ -5926,6 +5926,11 @@ competitive exams actually ask:
   removed as low-yield for this exam.
 - **Awards & Honours** content is unchanged; only Assamese digits were
   normalised.
+- **Explanations were lengthened** after the first version shipped with
+  one-line answers. Every bank now has 34–59 English words and 29–56 Assamese
+  words per explanation. Books & Authors and Important Days use dedicated
+  long-form templates; Current Affairs, Awards and Sports append a
+  bank-specific exam-context sentence.
 
 Verification gate run in order: `gen-static-current-affairs.py` → `verify` →
 `audit` → `render` → `render --check` → `sync-sitemap-alts --check` →

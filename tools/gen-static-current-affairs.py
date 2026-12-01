@@ -668,6 +668,33 @@ def build_sports():
     return finalise(items, 150, "sports", 59)
 
 
+ENRICH_TAILS = {
+    "national-international-current-affairs": (
+        " This is part of the 2026 national and international current-affairs record. For Assam exams, remember the event, date, place and the person or organisation associated with it.",
+        " এই ঘটনাটো ২০২৬ চনৰ ৰাষ্ট্ৰীয় আৰু আন্তৰ্জাতিক চলিত ঘটনাৰ অংশ। অসম প্ৰতিযোগিতামূলক পৰীক্ষাৰ বাবে ঘটনা, তাৰিখ, স্থান আৰু সংশ্লিষ্ট ব্যক্তি বা সংস্থাৰ নাম মনত ৰখা উচিত।",
+    ),
+    "awards-honours": (
+        " The award is a major honour in its field, so the winner, the work and the awarding body are important for current-affairs questions. For Assam exams, remember all three.",
+        " এই বঁটা সংশ্লিষ্ট ক্ষেত্ৰৰ অন্যতম সৰ্বোচ্চ সন্মান; সেয়ে বিজেতা, কৰ্ম আৰু বঁটা প্ৰদানকাৰী সংস্থাৰ নাম চলিত ঘটনাৰ প্ৰশ্নৰ বাবে গুৰুত্বপূৰ্ণ। অসম প্ৰতিযোগিতামূলক পৰীক্ষাৰ বাবে তিনিওটা মনত ৰখা উচিত।",
+    ),
+    "sports": (
+        " This result is part of the 2026 sports current-affairs record. For exams, remember the winner, runner-up, venue and date of the event.",
+        " এই ফলাফলটো ২০২৬ চনৰ ক্ৰীড়া চলিত ঘটনাৰ অংশ। পৰীক্ষাৰ বাবে বিজেতা, ৰানাৰ্ছ-আপ, স্থান আৰু তাৰিখ মনত ৰখা উচিত।",
+    ),
+}
+
+
+def enrich_explanations(bank, leaf):
+    tail = ENRICH_TAILS.get(leaf)
+    if not tail:
+        return
+    for item in bank:
+        if tail[0].strip() not in item["explanation"]["en"]:
+            item["explanation"]["en"] = item["explanation"]["en"].rstrip() + tail[0]
+        if tail[1].strip() not in item["explanation"]["as"]:
+            item["explanation"]["as"] = item["explanation"]["as"].rstrip() + tail[1]
+
+
 def main():
     banks = {
         "national-international-current-affairs": build_national(),
@@ -677,6 +704,7 @@ def main():
         "sports": build_sports(),
     }
     for leaf, bank in banks.items():
+        enrich_explanations(bank, leaf)
         for item in bank:
             item["q"]["as"] = str(item["q"]["as"]).translate(AS_DIGITS)
             item["explanation"]["as"] = str(item["explanation"]["as"]).translate(AS_DIGITS)
@@ -1003,7 +1031,7 @@ DAYS = [
 
 
 def build_days():
-    assam = ("Bihu", "Asom", "Lachit", "Me-Dam", "Baishagu", "Ali-Aye-Ligang")
+    assam = ("Bihu", "Asom", "Lachit", "Me-Dam", "Baishagu", "Ali-Aye-Ligang", "Assam Statehood")
     indian = ("National", "Assam", "Independence", "Republic", "Gandhi", "Constitution",
               "Army", "Navy", "Air Force", "Coast Guard", "CRPF", "BSF", "CISF",
               "ITBP", "NSG", "Police", "Hindi", "Pravasi", "Teachers'", "Children's",
@@ -1020,8 +1048,15 @@ def build_days():
         wrong_dates = [(x[1], as_date(x[1])) for x in others]
         q1 = f"On which date is {day} observed?"
         q1a = f"{day} কোন তাৰিখে পালন কৰা হয়?"
-        e1 = f"{day} is observed on {date}."
-        a1 = f"{day} {as_date(date)}ত পালন কৰা হয়।"
+        if any(marker in day for marker in assam):
+            kind, kind_as = "Assam-focused", "অসম-কেন্দ্ৰিক"
+        elif day.startswith("National") or day in ("Independence Day", "Republic Day", "Gandhi Jayanti", "Constitution Day", "National Unity Day", "Janjatiya Gaurav Divas", "Hindi Diwas", "Pravasi Bharatiya Divas", "Kargil Vijay Diwas", "Police Commemoration Day", "Army Day", "Navy Day", "Air Force Day", "Coast Guard Day", "CRPF Raising Day", "BSF Raising Day", "CISF Raising Day", "ITBP Raising Day", "NSG Raising Day"):
+            kind, kind_as = "Indian national", "ভাৰতীয় ৰাষ্ট্ৰীয়"
+        else:
+            kind, kind_as = "international", "আন্তৰ্জাতিক"
+        kind_article = "an" if kind[0].lower() in "aeiou" else "a"
+        e1 = f"{day} is observed on {date} every year. It is {kind_article} {kind} observance and is part of the important-days list for Assam competitive exams. Remember the exact date and the purpose of the day."
+        a1 = f"{day} প্ৰতি বছৰে {as_date(date)}ত পালন কৰা হয়। এইটো {kind_as} দিৱস আৰু অসম প্ৰতিযোগিতামূলক পৰীক্ষাৰ গুৰুত্বপূৰ্ণ দিৱসৰ তালিকাত অন্তর্ভুক্ত। পৰীক্ষাত সঠিক তাৰিখ আৰু দিৱসটো পালনৰ উদ্দেশ্য মনত ৰখা উচিত।"
         items.append(make_item(q1, q1a, date, as_date(date), wrong_dates, e1, a1, source, i))
     return finalise(items, 150, "important-days", 53)
 
@@ -1187,6 +1222,7 @@ def build_books():
     for _, author, _, _ in BOOKS:
         author_counts[author] = author_counts.get(author, 0) + 1
     for i, (title, author, lang, source) in enumerate(BOOKS):
+        article = "an" if lang[0].lower() in "aeiou" else "a"
         others = [x for x in BOOKS if x[0] != title]
         if author_counts[author] == 1 and i % 2 == 1:
             wrong_titles = [(x[0], x[0]) for x in others]
@@ -1194,8 +1230,8 @@ def build_books():
                 f"Which book was written by {author}?",
                 f"{author}এ কোনখন গ্ৰন্থ লিখিছিল?",
                 title, title, wrong_titles,
-                f"{author} wrote '{title}'.",
-                f"{author}এ '{title}' লিখিছিল।",
+                f"'{title}' is {article} {lang} book written by {author}. {author} is a noted writer, and this title is part of the Assam-exam books-and-authors list. Exams usually ask directly for the author, the book or the original language, so remember all three.",
+                f"'{title}' {author}ৰ দ্বাৰা লিখিত এখন {lang} গ্ৰন্থ। {author} এজন প্ৰখ্যাত লেখক; এই গ্ৰন্থখন অসম প্ৰতিযোগিতামূলক পৰীক্ষাৰ গ্ৰন্থ-লেখক তালিকাত অন্তর্ভুক্ত। পৰীক্ষাত সাধাৰণতে লেখক, গ্ৰন্থ বা মূল ভাষা সোধা হয়, সেয়ে তিনিওটা মনত ৰখা উচিত।",
                 source, i,
             ))
         else:
@@ -1204,8 +1240,8 @@ def build_books():
                 f"Who is the author of '{title}'?",
                 f"'{title}' ৰ লেখক কোন?",
                 author, author, wrong_authors,
-                f"'{title}' was written by {author}.",
-                f"'{title}' {author}এ লিখিছিল।",
+                f"'{title}' is {article} {lang} book written by {author}. {author} is a noted writer, and this title is part of the Assam-exam books-and-authors list. Exams usually ask directly for the author, the book or the original language, so remember all three.",
+                f"'{title}' {author}ৰ দ্বাৰা লিখিত এখন {lang} গ্ৰন্থ। {author} এজন প্ৰখ্যাত লেখক; এই গ্ৰন্থখন অসম প্ৰতিযোগিতামূলক পৰীক্ষাৰ গ্ৰন্থ-লেখক তালিকাত অন্তৰ্ভুক্ত। পৰীক্ষাত সাধাৰণতে লেখক, গ্ৰন্থ বা মূল ভাষা সোধা হয়, সেয়ে তিনিওটা মনত ৰখা উচিত।",
                 source, i,
             ))
     return finalise(items, 150, "books-authors", 47)
@@ -1299,6 +1335,7 @@ def main():
         "sports": build_sports(),
     }
     for leaf, bank in banks.items():
+        enrich_explanations(bank, leaf)
         for item in bank:
             item["q"]["as"] = str(item["q"]["as"]).translate(AS_DIGITS)
             item["explanation"]["as"] = str(item["explanation"]["as"]).translate(AS_DIGITS)

@@ -39,6 +39,15 @@ the Assamese question/explanation where that is the standard exam usage. Every
 item has both an English and an Assamese question, four bilingual options, a
 bilingual explanation and a source.
 
+## Explanation length
+
+Explanations are no longer one-line answers. The generator now writes 34–59
+English words per item (average 37–47 depending on the bank) and 29–56
+Assamese words. Books & Authors and Important Days have their own longer
+templates; Current Affairs, Awards and Sports get a bank-specific closing
+context sentence so the explanation states why the fact matters and what to
+remember for the exam.
+
 ## Verification performed
 
 1. **Scope check** — National Current Affairs and International Current Affairs
