@@ -6086,3 +6086,25 @@ form opens a mail client (it no longer does).
 
 Verified in a browser against a local echo endpoint: success message, server
 error message, form reset, and no mailto navigation.
+
+### AdSense readiness (P2)
+
+Checked against the live site:
+
+- `ads.txt` was already correct and served right — `google.com,
+  pub-4574824794620382, DIRECT, f08c47fec0942fa0`, HTTP 200, `text/plain`.
+- `robots.txt` lists `Mediapartners-Google` with the same Allow/Disallow set as
+  `*`, so the AdSense crawler can reach the pages.
+- `404.html` carries no AdSense tag, so no ads land on an error page.
+- Consent Mode v2 signals (`ad_storage`, `ad_user_data`, `ad_personalization`,
+  `analytics_storage`) are set from the banner.
+
+The one real gap is EEA/UK/CH: Google only personalises ads there behind a
+Google-certified CMP, and this banner is not certified. Fix is a dashboard
+step, not code — AdSense → Privacy & messaging → GDPR message → publish.
+`certifiedCmpOwnsConsent()` in `js/consent.src.js` already handles the
+aftermath: it polls for `__tcfapi`/`__gpp`/`googlefc` (2s when the timezone
+looks European, 600ms otherwise) and hides this banner only when the CMP
+reports `gdprApplies === true`. Every other case — no CMP, `gdprApplies`
+false, or a CMP that never answers — still shows this banner, so the DPDP
+prompt for Indian visitors cannot disappear by accident.

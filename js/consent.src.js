@@ -12,6 +12,10 @@
    Re-open the banner from anywhere with an element carrying
    [data-axo-consent-open] — used by the "Cookie settings" button on
    the privacy page, so consent can be withdrawn as easily as given.
+
+   If a Google-certified CMP (AdSense → Privacy & messaging) is running and
+   reports that GDPR applies to this visitor, that CMP owns consent and this
+   banner stays hidden. See certifiedCmpOwnsConsent below.
    ============================================================ */
 (function () {
   "use strict";
@@ -248,6 +252,79 @@
     }
   }
 
+  /* ---- certified CMP handoff ------------------------------------------
+     Google only serves personalised ads to EEA/UK/CH visitors through a
+     Google-certified CMP. Once one is configured (AdSense → Privacy &
+     messaging) it owns consent for those visitors, so this banner has to
+     stay out of the way or the visitor gets two dialogs that disagree.
+     Everywhere else — India included, where the DPDP Act applies — this
+     banner remains the only prompt, so the handoff only fires when the CMP
+     itself reports gdprApplies === true. */
+  var CMP_WAIT_EEA = 2000;
+  var CMP_WAIT_OTHER = 600;
+  var CMP_POLL = 200;
+
+  function looksEuropean() {
+    try {
+      var tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
+      return /^(Europe\/|Atlantic\/(Canary|Madeira|Reykjavik|Faroe)|Asia\/(Nicosia|Famagusta)|America\/(Godthab|Nuuk|Thule))/.test(tz);
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function cmpPresent() {
+    return typeof window.__tcfapi === "function" || typeof window.__gpp === "function" || !!window.googlefc;
+  }
+
+  function askCmp(cb) {
+    var settled = false;
+    function finish(applies) {
+      if (settled) return;
+      settled = true;
+      cb(applies === true);
+    }
+    /* A CMP that never answers must not swallow the prompt. */
+    var guard = setTimeout(function () {
+      finish(false);
+    }, 800);
+    try {
+      if (typeof window.__tcfapi === "function") {
+        window.__tcfapi("getTCData", 2, function (data) {
+          clearTimeout(guard);
+          finish(!!(data && data.gdprApplies === true));
+        });
+        return;
+      }
+      if (window.googlefc && typeof window.googlefc.getConsentData === "function") {
+        clearTimeout(guard);
+        finish(!!(window.googlefc.getConsentData() || {}).gdprApplies);
+        return;
+      }
+    } catch (e) {
+      /* fall through */
+    }
+    clearTimeout(guard);
+    finish(false);
+  }
+
+  function certifiedCmpOwnsConsent(cb) {
+    var limit = looksEuropean() ? CMP_WAIT_EEA : CMP_WAIT_OTHER;
+    var waited = 0;
+    (function poll() {
+      if (cmpPresent()) {
+        askCmp(cb);
+        return;
+      }
+      if (waited >= limit) {
+        cb(false);
+        return;
+      }
+      waited += CMP_POLL;
+      setTimeout(poll, CMP_POLL);
+    })();
+  }
+
   window.AXOConsent = {
     open: open,
     get: read,
@@ -258,14 +335,14 @@
 
   function boot() {
     var stored = read();
-    if (stored) {
-      applyConsent(stored);
-    } else {
-      open();
-    }
+    if (stored) applyConsent(stored);
     /* Delegated so the privacy page's button keeps working even though the
        SPA re-renders that content after DOMContentLoaded. */
     document.addEventListener("click", onDocumentClick, false);
+    if (stored) return;
+    certifiedCmpOwnsConsent(function (owned) {
+      if (!owned) open();
+    });
   }
 
   if (document.readyState === "loading") {
