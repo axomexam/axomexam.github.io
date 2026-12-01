@@ -5942,3 +5942,37 @@ render drift 0, sitemap 3,022 URLs with 0 missing twins/alternates, counts
 `examsTotal=78693`. All 56 source URLs returned HTTP 200 after replacing four
 blocked/404 links. Verification notes:
 `tools/verification/assam-police-combo-static-current-affairs.md`.
+
+## Session record — 29 Nov 2026 World Geography section (300 items)
+
+Added a top-level **World Geography** section to the Assam Police Combo book,
+with two 150-item hard banks:
+
+- `world-geography/world-physical-geography` — 150 items
+- `world-geography/world-political-economic-geography` — 150 items
+
+Paths are `data/exams/assam-police-combo/world-geography/...`,
+`exams/assam-police-combo/world-geography/...` and the `as/` twin. The section
+was moved out of `general-awareness-gk-current-affairs` so it appears as its own
+subject on the combo exam page.
+
+Quality work done in this session:
+
+- Replaced the first-draft meta-template explanations ("the question tests a
+  standard fact...") with the source bank's factual sentence for every item.
+  Every explanation now names the correct option and is at least 32 words in
+  English and Assamese.
+- Fixed reversed capital explanations such as "The capital city of Beijing is
+  China" to "Beijing is the capital city of China."
+- Repaired Assamese machine-translation errors where `কিয়` (why) had replaced
+  `কোনটো` / `কাৰ` (which / whose) in canal, strait, waterfall, Ring of Fire,
+  Dead Sea, lowest-point and longest-river questions.
+- Removed stale "sample question" copy and updated canonical/hreflang pairs for
+  the new EN and AS pages.
+
+Verification gate run in order: `gen-combo-world-geography.py` → structural
+audit → all 255 source URLs HTTP 200 + answer-token check → `render-combo-qa.py`
+→ `render-combo-qa.py --check` → `sync-sitemap-alts.js --check` →
+`build-question-counts.js`. Results: 300 items, audit `OK`, render drift `0`,
+sitemap 3,028 URLs in sync, key spread `38/38/37/37` in each bank. Notes:
+`tools/verification/assam-police-combo-world-geography.md`.
