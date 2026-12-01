@@ -6049,3 +6049,26 @@ Fixes:
 
 Only the two alias pages in the Combo book remain noindex by design. The
 previous 3,046-URL number was incomplete; use 3,224 as the current baseline.
+
+## Session record — Combo 1300+ word study notes, batch 1 (29 Nov 2026)
+
+Owner asked for 1300+ words of rich, natural, non-duplicate study content below
+every question-answer page in the Assam Police Combo book, for both the English
+and Assamese editions.
+
+- Q&A pages counted: **98 English + 98 Assamese = 196**; none had 1300+ words
+  below the Q&A (only the 37-72 word editorial credit).
+- Batch 1 covers the first four Elementary Mathematics topics, 8 pages:
+  `hcf-lcm`, `fractions-decimals`, `square-cube-roots`, `surds-indices`
+  (one English page and one Assamese page each).
+- Each page has `#study-notes` after the static Q&A and before the editorial
+  credit: `section.qs17 > article.qs21`, an `h2`, a lead `p.qs28`, topic
+  `h3.qs15` headings and `p.qs11` prose.
+- English pages carry English notes; Assamese twins carry Assamese notes, so
+  the twins do not duplicate each other. Section word counts: EN 1378-1449,
+  AS 1329-1340.
+- No 8-gram overlap above 5% between any two new articles (shingle check).
+- QA: `node tools/seo-audit.js --as` clean for thin pages, titles,
+  descriptions, canonicals and JSON-LD; `node tools/sync-sitemap-alts.js
+  --check` OK.
+- Next batches: four topics (8 pages) at a time; 196 pages total, 25 batches.
