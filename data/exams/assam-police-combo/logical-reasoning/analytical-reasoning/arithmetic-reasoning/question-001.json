@@ -1,3002 +1,5090 @@
 [
-  {
-    "id": "arithmetic-reasoning-001",
-    "q": {
-      "en": "If 15 notebooks cost Rs 585, what do 34 notebooks cost?",
-      "as": "যদি ১৫ টা নোটবুকৰ দাম ৫৮৫ টকা, তেন্তে ৩৪ টা নোটবুকৰ দাম কিমান?"
-    },
-    "options": [
-      {
-        "en": "Rs 1326",
-        "as": "১৩২৬ টকা"
-      },
-      {
-        "en": "Rs 1365",
-        "as": "১৩৬৫ টকা"
-      },
-      {
-        "en": "Rs 1287",
-        "as": "১২৮৭ টকা"
-      },
-      {
-        "en": "Rs 585",
-        "as": "৫৮৫ টকা"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "One notebook costs 585 / 15 = Rs 39, so 34 notebooks cost 34 x 39 = Rs 1326.",
-      "as": "এটা নোটবুকৰ দাম ৫৮৫ / ১৫ = ৩৯ টকা, সেয়ে ৩৪ টাৰ দাম ৩৪ x ৩৯ = ১৩২৬ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-002",
-    "q": {
-      "en": "If 6 chairs cost Rs 90, what do 7 chairs cost?",
-      "as": "যদি ৬ টা চকীৰ দাম ৯০ টকা, তেন্তে ৭ টা চকীৰ দাম কিমান?"
-    },
-    "options": [
-      {
-        "en": "Rs 105",
-        "as": "১০৫ টকা"
-      },
-      {
-        "en": "Rs 120",
-        "as": "১২০ টকা"
-      },
-      {
-        "en": "Rs 90",
-        "as": "৯০ টকা"
-      },
-      {
-        "en": "Rs 135",
-        "as": "১৩৫ টকা"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "One chair costs 90 / 6 = Rs 15, so 7 chairs cost 7 x 15 = Rs 105.",
-      "as": "এটা চকীৰ দাম ৯০ / ৬ = ১৫ টকা, সেয়ে ৭ টাৰ দাম ৭ x ১৫ = ১০৫ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-003",
-    "q": {
-      "en": "If 20 chairs cost Rs 400, what do 8 chairs cost?",
-      "as": "যদি ২০ টা চকীৰ দাম ৪০০ টকা, তেন্তে ৮ টা চকীৰ দাম কিমান?"
-    },
-    "options": [
-      {
-        "en": "Rs 160",
-        "as": "১৬০ টকা"
-      },
-      {
-        "en": "Rs 180",
-        "as": "১৮০ টকা"
-      },
-      {
-        "en": "Rs 140",
-        "as": "১৪০ টকা"
-      },
-      {
-        "en": "Rs 400",
-        "as": "৪০০ টকা"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "One chair costs 400 / 20 = Rs 20, so 8 chairs cost 8 x 20 = Rs 160.",
-      "as": "এটা চকীৰ দাম ৪০০ / ২০ = ২০ টকা, সেয়ে ৮ টাৰ দাম ৮ x ২০ = ১৬০ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-004",
-    "q": {
-      "en": "If 15 pens cost Rs 570, what do 17 pens cost?",
-      "as": "যদি ১৫ টা কলমৰ দাম ৫৭০ টকা, তেন্তে ১৭ টা কলমৰ দাম কিমান?"
-    },
-    "options": [
-      {
-        "en": "Rs 684",
-        "as": "৬৮৪ টকা"
-      },
-      {
-        "en": "Rs 608",
-        "as": "৬০৮ টকা"
-      },
-      {
-        "en": "Rs 570",
-        "as": "৫৭০ টকা"
-      },
-      {
-        "en": "Rs 646",
-        "as": "৬৪৬ টকা"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "One pen costs 570 / 15 = Rs 38, so 17 pens cost 17 x 38 = Rs 646.",
-      "as": "এটা কলমৰ দাম ৫৭০ / ১৫ = ৩৮ টকা, সেয়ে ১৭ টাৰ দাম ১৭ x ৩৮ = ৬৪৬ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-005",
-    "q": {
-      "en": "If 12 eggs cost Rs 60, what do 33 eggs cost?",
-      "as": "যদি ১২ টা কণীৰ দাম ৬০ টকা, তেন্তে ৩৩ টা কণীৰ দাম কিমান?"
-    },
-    "options": [
-      {
-        "en": "Rs 170",
-        "as": "১৭০ টকা"
-      },
-      {
-        "en": "Rs 160",
-        "as": "১৬০ টকা"
-      },
-      {
-        "en": "Rs 60",
-        "as": "৬০ টকা"
-      },
-      {
-        "en": "Rs 165",
-        "as": "১৬৫ টকা"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "One egg costs 60 / 12 = Rs 5, so 33 eggs cost 33 x 5 = Rs 165.",
-      "as": "এটা কণীৰ দাম ৬০ / ১২ = ৫ টকা, সেয়ে ৩৩ টাৰ দাম ৩৩ x ৫ = ১৬৫ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-006",
-    "q": {
-      "en": "If 8 books cost Rs 80, what do 5 books cost?",
-      "as": "যদি ৮ টা কিতাপৰ দাম ৮০ টকা, তেন্তে ৫ টা কিতাপৰ দাম কিমান?"
-    },
-    "options": [
-      {
-        "en": "Rs 60",
-        "as": "৬০ টকা"
-      },
-      {
-        "en": "Rs 50",
-        "as": "৫০ টকা"
-      },
-      {
-        "en": "Rs 40",
-        "as": "৪০ টকা"
-      },
-      {
-        "en": "Rs 80",
-        "as": "৮০ টকা"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "One book costs 80 / 8 = Rs 10, so 5 books cost 5 x 10 = Rs 50.",
-      "as": "এটা কিতাপৰ দাম ৮০ / ৮ = ১০ টকা, সেয়ে ৫ টাৰ দাম ৫ x ১০ = ৫০ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-007",
-    "q": {
-      "en": "If 15 mangoes cost Rs 165, what do 13 mangoes cost?",
-      "as": "যদি ১৫ টা আমৰ দাম ১৬৫ টকা, তেন্তে ১৩ টা আমৰ দাম কিমান?"
-    },
-    "options": [
-      {
-        "en": "Rs 154",
-        "as": "১৫৪ টকা"
-      },
-      {
-        "en": "Rs 132",
-        "as": "১৩২ টকা"
-      },
-      {
-        "en": "Rs 143",
-        "as": "১৪৩ টকা"
-      },
-      {
-        "en": "Rs 165",
-        "as": "১৬৫ টকা"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "One mango costs 165 / 15 = Rs 11, so 13 mangoes cost 13 x 11 = Rs 143.",
-      "as": "এটা আমৰ দাম ১৬৫ / ১৫ = ১১ টকা, সেয়ে ১৩ টাৰ দাম ১৩ x ১১ = ১৪৩ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-008",
-    "q": {
-      "en": "If 15 notebooks cost Rs 120, what do 25 notebooks cost?",
-      "as": "যদি ১৫ টা নোটবুকৰ দাম ১২০ টকা, তেন্তে ২৫ টা নোটবুকৰ দাম কিমান?"
-    },
-    "options": [
-      {
-        "en": "Rs 208",
-        "as": "২০৮ টকা"
-      },
-      {
-        "en": "Rs 192",
-        "as": "১৯২ টকা"
-      },
-      {
-        "en": "Rs 200",
-        "as": "২০০ টকা"
-      },
-      {
-        "en": "Rs 120",
-        "as": "১২০ টকা"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "One notebook costs 120 / 15 = Rs 8, so 25 notebooks cost 25 x 8 = Rs 200.",
-      "as": "এটা নোটবুকৰ দাম ১২০ / ১৫ = ৮ টকা, সেয়ে ২৫ টাৰ দাম ২৫ x ৮ = ২০০ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-009",
-    "q": {
-      "en": "If 5 notebooks cost Rs 55, what do 9 notebooks cost?",
-      "as": "যদি ৫ টা নোটবুকৰ দাম ৫৫ টকা, তেন্তে ৯ টা নোটবুকৰ দাম কিমান?"
-    },
-    "options": [
-      {
-        "en": "Rs 110",
-        "as": "১১০ টকা"
-      },
-      {
-        "en": "Rs 88",
-        "as": "৮৮ টকা"
-      },
-      {
-        "en": "Rs 99",
-        "as": "৯৯ টকা"
-      },
-      {
-        "en": "Rs 55",
-        "as": "৫৫ টকা"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "One notebook costs 55 / 5 = Rs 11, so 9 notebooks cost 9 x 11 = Rs 99.",
-      "as": "এটা নোটবুকৰ দাম ৫৫ / ৫ = ১১ টকা, সেয়ে ৯ টাৰ দাম ৯ x ১১ = ৯৯ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-010",
-    "q": {
-      "en": "If 6 pencils cost Rs 180, what do 8 pencils cost?",
-      "as": "যদি ৬ টা পেঞ্চিলৰ দাম ১৮০ টকা, তেন্তে ৮ টা পেঞ্চিলৰ দাম কিমান?"
-    },
-    "options": [
-      {
-        "en": "Rs 270",
-        "as": "২৭০ টকা"
-      },
-      {
-        "en": "Rs 210",
-        "as": "২১০ টকা"
-      },
-      {
-        "en": "Rs 180",
-        "as": "১৮০ টকা"
-      },
-      {
-        "en": "Rs 240",
-        "as": "২৪০ টকা"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "One pencil costs 180 / 6 = Rs 30, so 8 pencils cost 8 x 30 = Rs 240.",
-      "as": "এটা পেঞ্চিলৰ দাম ১৮০ / ৬ = ৩০ টকা, সেয়ে ৮ টাৰ দাম ৮ x ৩০ = ২৪০ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-011",
-    "q": {
-      "en": "Rs 153 is divided among A, B and C in the ratio 2:3:4. What is A's share?",
-      "as": "১৫৩ টকা A, B আৰু Cৰ মাজত ২:৩:৪ অনুপাতত ভাগ কৰা হয়। Aৰ অংশ কিমান?"
-    },
-    "options": [
-      {
-        "en": "Rs 34",
-        "as": "৩৪ টকা"
-      },
-      {
-        "en": "Rs 51",
-        "as": "৫১ টকা"
-      },
-      {
-        "en": "Rs 68",
-        "as": "৬৮ টকা"
-      },
-      {
-        "en": "Rs 153",
-        "as": "১৫৩ টকা"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "The total ratio parts are 2+3+4 = 9, so one part is 153/9 = Rs 17 and A gets 2 x 17 = Rs 34.",
-      "as": "মুঠ অনুপাতৰ অংশ ২+৩+৪ = ৯, সেয়ে এটা অংশ ১৫৩/৯ = ১৭ টকা আৰু Aৰ অংশ ২ x ১৭ = ৩৪ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-012",
-    "q": {
-      "en": "Rs 560 is divided among A, B and C in the ratio 4:1:2. What is A's share?",
-      "as": "৫৬০ টকা A, B আৰু Cৰ মাজত ৪:১:২ অনুপাতত ভাগ কৰা হয়। Aৰ অংশ কিমান?"
-    },
-    "options": [
-      {
-        "en": "Rs 320",
-        "as": "৩২০ টকা"
-      },
-      {
-        "en": "Rs 80",
-        "as": "৮০ টকা"
-      },
-      {
-        "en": "Rs 160",
-        "as": "১৬০ টকা"
-      },
-      {
-        "en": "Rs 560",
-        "as": "৫৬০ টকা"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "The total ratio parts are 4+1+2 = 7, so one part is 560/7 = Rs 80 and A gets 4 x 80 = Rs 320.",
-      "as": "মুঠ অনুপাতৰ অংশ ৪+১+২ = ৭, সেয়ে এটা অংশ ৫৬০/৭ = ৮০ টকা আৰু Aৰ অংশ ৪ x ৮০ = ৩২০ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-013",
-    "q": {
-      "en": "Rs 112 is divided among A, B and C in the ratio 4:1:3. What is A's share?",
-      "as": "১১২ টকা A, B আৰু Cৰ মাজত ৪:১:৩ অনুপাতত ভাগ কৰা হয়। Aৰ অংশ কিমান?"
-    },
-    "options": [
-      {
-        "en": "Rs 14",
-        "as": "১৪ টকা"
-      },
-      {
-        "en": "Rs 42",
-        "as": "৪২ টকা"
-      },
-      {
-        "en": "Rs 56",
-        "as": "৫৬ টকা"
-      },
-      {
-        "en": "Rs 112",
-        "as": "১১২ টকা"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "The total ratio parts are 4+1+3 = 8, so one part is 112/8 = Rs 14 and A gets 4 x 14 = Rs 56.",
-      "as": "মুঠ অনুপাতৰ অংশ ৪+১+৩ = ৮, সেয়ে এটা অংশ ১১২/৮ = ১৪ টকা আৰু Aৰ অংশ ৪ x ১৪ = ৫৬ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-014",
-    "q": {
-      "en": "Rs 590 is divided among A, B and C in the ratio 1:5:4. What is A's share?",
-      "as": "৫৯০ টকা A, B আৰু Cৰ মাজত ১:৫:৪ অনুপাতত ভাগ কৰা হয়। Aৰ অংশ কিমান?"
-    },
-    "options": [
-      {
-        "en": "Rs 59",
-        "as": "৫৯ টকা"
-      },
-      {
-        "en": "Rs 295",
-        "as": "২৯৫ টকা"
-      },
-      {
-        "en": "Rs 236",
-        "as": "২৩৬ টকা"
-      },
-      {
-        "en": "Rs 590",
-        "as": "৫৯০ টকা"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "The total ratio parts are 1+5+4 = 10, so one part is 590/10 = Rs 59 and A gets 1 x 59 = Rs 59.",
-      "as": "মুঠ অনুপাতৰ অংশ ১+৫+৪ = ১০, সেয়ে এটা অংশ ৫৯০/১০ = ৫৯ টকা আৰু Aৰ অংশ ১ x ৫৯ = ৫৯ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-015",
-    "q": {
-      "en": "Rs 576 is divided among A, B and C in the ratio 3:5:4. What is A's share?",
-      "as": "৫৭৬ টকা A, B আৰু Cৰ মাজত ৩:৫:৪ অনুপাতত ভাগ কৰা হয়। Aৰ অংশ কিমান?"
-    },
-    "options": [
-      {
-        "en": "Rs 240",
-        "as": "২৪০ টকা"
-      },
-      {
-        "en": "Rs 192",
-        "as": "১৯২ টকা"
-      },
-      {
-        "en": "Rs 576",
-        "as": "৫৭৬ টকা"
-      },
-      {
-        "en": "Rs 144",
-        "as": "১৪৪ টকা"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "The total ratio parts are 3+5+4 = 12, so one part is 576/12 = Rs 48 and A gets 3 x 48 = Rs 144.",
-      "as": "মুঠ অনুপাতৰ অংশ ৩+৫+৪ = ১২, সেয়ে এটা অংশ ৫৭৬/১২ = ৪৮ টকা আৰু Aৰ অংশ ৩ x ৪৮ = ১৪৪ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-016",
-    "q": {
-      "en": "Rs 80 is divided among A, B and C in the ratio 1:4:3. What is A's share?",
-      "as": "৮০ টকা A, B আৰু Cৰ মাজত ১:৪:৩ অনুপাতত ভাগ কৰা হয়। Aৰ অংশ কিমান?"
-    },
-    "options": [
-      {
-        "en": "Rs 40",
-        "as": "৪০ টকা"
-      },
-      {
-        "en": "Rs 10",
-        "as": "১০ টকা"
-      },
-      {
-        "en": "Rs 30",
-        "as": "৩০ টকা"
-      },
-      {
-        "en": "Rs 80",
-        "as": "৮০ টকা"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "The total ratio parts are 1+4+3 = 8, so one part is 80/8 = Rs 10 and A gets 1 x 10 = Rs 10.",
-      "as": "মুঠ অনুপাতৰ অংশ ১+৪+৩ = ৮, সেয়ে এটা অংশ ৮০/৮ = ১০ টকা আৰু Aৰ অংশ ১ x ১০ = ১০ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-017",
-    "q": {
-      "en": "Rs 126 is divided among A, B and C in the ratio 4:1:2. What is A's share?",
-      "as": "১২৬ টকা A, B আৰু Cৰ মাজত ৪:১:২ অনুপাতত ভাগ কৰা হয়। Aৰ অংশ কিমান?"
-    },
-    "options": [
-      {
-        "en": "Rs 18",
-        "as": "১৮ টকা"
-      },
-      {
-        "en": "Rs 36",
-        "as": "৩৬ টকা"
-      },
-      {
-        "en": "Rs 126",
-        "as": "১২৬ টকা"
-      },
-      {
-        "en": "Rs 72",
-        "as": "৭২ টকা"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "The total ratio parts are 4+1+2 = 7, so one part is 126/7 = Rs 18 and A gets 4 x 18 = Rs 72.",
-      "as": "মুঠ অনুপাতৰ অংশ ৪+১+২ = ৭, সেয়ে এটা অংশ ১২৬/৭ = ১৮ টকা আৰু Aৰ অংশ ৪ x ১৮ = ৭২ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-018",
-    "q": {
-      "en": "Rs 171 is divided among A, B and C in the ratio 3:5:1. What is A's share?",
-      "as": "১৭১ টকা A, B আৰু Cৰ মাজত ৩:৫:১ অনুপাতত ভাগ কৰা হয়। Aৰ অংশ কিমান?"
-    },
-    "options": [
-      {
-        "en": "Rs 95",
-        "as": "৯৫ টকা"
-      },
-      {
-        "en": "Rs 57",
-        "as": "৫৭ টকা"
-      },
-      {
-        "en": "Rs 19",
-        "as": "১৯ টকা"
-      },
-      {
-        "en": "Rs 171",
-        "as": "১৭১ টকা"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "The total ratio parts are 3+5+1 = 9, so one part is 171/9 = Rs 19 and A gets 3 x 19 = Rs 57.",
-      "as": "মুঠ অনুপাতৰ অংশ ৩+৫+১ = ৯, সেয়ে এটা অংশ ১৭১/৯ = ১৯ টকা আৰু Aৰ অংশ ৩ x ১৯ = ৫৭ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-019",
-    "q": {
-      "en": "Rs 924 is divided among A, B and C in the ratio 4:5:3. What is A's share?",
-      "as": "৯২৪ টকা A, B আৰু Cৰ মাজত ৪:৫:৩ অনুপাতত ভাগ কৰা হয়। Aৰ অংশ কিমান?"
-    },
-    "options": [
-      {
-        "en": "Rs 385",
-        "as": "৩৮৫ টকা"
-      },
-      {
-        "en": "Rs 231",
-        "as": "২৩১ টকা"
-      },
-      {
-        "en": "Rs 308",
-        "as": "৩০৮ টকা"
-      },
-      {
-        "en": "Rs 924",
-        "as": "৯২৪ টকা"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "The total ratio parts are 4+5+3 = 12, so one part is 924/12 = Rs 77 and A gets 4 x 77 = Rs 308.",
-      "as": "মুঠ অনুপাতৰ অংশ ৪+৫+৩ = ১২, সেয়ে এটা অংশ ৯২৪/১২ = ৭৭ টকা আৰু Aৰ অংশ ৪ x ৭৭ = ৩০৮ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-020",
-    "q": {
-      "en": "Rs 657 is divided among A, B and C in the ratio 5:3:1. What is A's share?",
-      "as": "৬৫৭ টকা A, B আৰু Cৰ মাজত ৫:৩:১ অনুপাতত ভাগ কৰা হয়। Aৰ অংশ কিমান?"
-    },
-    "options": [
-      {
-        "en": "Rs 219",
-        "as": "২১৯ টকা"
-      },
-      {
-        "en": "Rs 73",
-        "as": "৭৩ টকা"
-      },
-      {
-        "en": "Rs 657",
-        "as": "৬৫৭ টকা"
-      },
-      {
-        "en": "Rs 365",
-        "as": "৩৬৫ টকা"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "The total ratio parts are 5+3+1 = 9, so one part is 657/9 = Rs 73 and A gets 5 x 73 = Rs 365.",
-      "as": "মুঠ অনুপাতৰ অংশ ৫+৩+১ = ৯, সেয়ে এটা অংশ ৬৫৭/৯ = ৭৩ টকা আৰু Aৰ অংশ ৫ x ৭৩ = ৩৬৫ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-021",
-    "q": {
-      "en": "The average of five numbers is 35. Four of them are 30, 44, 24 and 45. What is the fifth number?",
-      "as": "পাঁচটা সংখ্যাৰ গড় ৩৫। তাৰ চাৰিটা হৈছে ৩০, ৪৪, ২৪ আৰু ৪৫। পঞ্চমটো সংখ্যা কিমান?"
-    },
-    "options": [
-      {
-        "en": "37",
-        "as": "৩৭"
-      },
-      {
-        "en": "27",
-        "as": "২৭"
-      },
-      {
-        "en": "42",
-        "as": "৪২"
-      },
-      {
-        "en": "32",
-        "as": "৩২"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "The total of five numbers is 5 x 35 = 175. The four given numbers add to 143, so the fifth is 175 - 143 = 32.",
-      "as": "পাঁচটা সংখ্যাৰ মুঠ ৫ x ৩৫ = ১৭৫। দিয়া চাৰিটা সংখ্যাৰ যোগফল ১৪৩, সেয়ে পঞ্চমটো ১৭৫ - ১৪৩ = ৩২।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-022",
-    "q": {
-      "en": "The average of five numbers is 63. Four of them are 72, 60, 56 and 54. What is the fifth number?",
-      "as": "পাঁচটা সংখ্যাৰ গড় ৬৩। তাৰ চাৰিটা হৈছে ৭২, ৬০, ৫৬ আৰু ৫৪। পঞ্চমটো সংখ্যা কিমান?"
-    },
-    "options": [
-      {
-        "en": "73",
-        "as": "৭৩"
-      },
-      {
-        "en": "78",
-        "as": "৭৮"
-      },
-      {
-        "en": "68",
-        "as": "৬৮"
-      },
-      {
-        "en": "83",
-        "as": "৮৩"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "The total of five numbers is 5 x 63 = 315. The four given numbers add to 242, so the fifth is 315 - 242 = 73.",
-      "as": "পাঁচটা সংখ্যাৰ মুঠ ৫ x ৬৩ = ৩১৫। দিয়া চাৰিটা সংখ্যাৰ যোগফল ২৪২, সেয়ে পঞ্চমটো ৩১৫ - ২৪২ = ৭৩।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-023",
-    "q": {
-      "en": "The average of five numbers is 66. Four of them are 76, 57, 78 and 67. What is the fifth number?",
-      "as": "পাঁচটা সংখ্যাৰ গড় ৬৬। তাৰ চাৰিটা হৈছে ৭৬, ৫৭, ৭৮ আৰু ৬৭। পঞ্চমটো সংখ্যা কিমান?"
-    },
-    "options": [
-      {
-        "en": "52",
-        "as": "৫২"
-      },
-      {
-        "en": "57",
-        "as": "৫৭"
-      },
-      {
-        "en": "47",
-        "as": "৪৭"
-      },
-      {
-        "en": "62",
-        "as": "৬২"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "The total of five numbers is 5 x 66 = 330. The four given numbers add to 278, so the fifth is 330 - 278 = 52.",
-      "as": "পাঁচটা সংখ্যাৰ মুঠ ৫ x ৬৬ = ৩৩০। দিয়া চাৰিটা সংখ্যাৰ যোগফল ২৭৮, সেয়ে পঞ্চমটো ৩৩০ - ২৭৮ = ৫২।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-024",
-    "q": {
-      "en": "The average of five numbers is 26. Four of them are 23, 29, 20 and 34. What is the fifth number?",
-      "as": "পাঁচটা সংখ্যাৰ গড় ২৬। তাৰ চাৰিটা হৈছে ২৩, ২৯, ২০ আৰু ৩৪। পঞ্চমটো সংখ্যা কিমান?"
-    },
-    "options": [
-      {
-        "en": "24",
-        "as": "২৪"
-      },
-      {
-        "en": "29",
-        "as": "২৯"
-      },
-      {
-        "en": "19",
-        "as": "১৯"
-      },
-      {
-        "en": "34",
-        "as": "৩৪"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "The total of five numbers is 5 x 26 = 130. The four given numbers add to 106, so the fifth is 130 - 106 = 24.",
-      "as": "পাঁচটা সংখ্যাৰ মুঠ ৫ x ২৬ = ১৩০। দিয়া চাৰিটা সংখ্যাৰ যোগফল ১০৬, সেয়ে পঞ্চমটো ১৩০ - ১০৬ = ২৪।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-025",
-    "q": {
-      "en": "The average of five numbers is 63. Four of them are 64, 73, 60 and 67. What is the fifth number?",
-      "as": "পাঁচটা সংখ্যাৰ গড় ৬৩। তাৰ চাৰিটা হৈছে ৬৪, ৭৩, ৬০ আৰু ৬৭। পঞ্চমটো সংখ্যা কিমান?"
-    },
-    "options": [
-      {
-        "en": "56",
-        "as": "৫৬"
-      },
-      {
-        "en": "51",
-        "as": "৫১"
-      },
-      {
-        "en": "46",
-        "as": "৪৬"
-      },
-      {
-        "en": "61",
-        "as": "৬১"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "The total of five numbers is 5 x 63 = 315. The four given numbers add to 264, so the fifth is 315 - 264 = 51.",
-      "as": "পাঁচটা সংখ্যাৰ মুঠ ৫ x ৬৩ = ৩১৫। দিয়া চাৰিটা সংখ্যাৰ যোগফল ২৬৪, সেয়ে পঞ্চমটো ৩১৫ - ২৬৪ = ৫১।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-026",
-    "q": {
-      "en": "The average of five numbers is 48. Four of them are 37, 44, 41 and 39. What is the fifth number?",
-      "as": "পাঁচটা সংখ্যাৰ গড় ৪৮। তাৰ চাৰিটা হৈছে ৩৭, ৪৪, ৪১ আৰু ৩৯। পঞ্চমটো সংখ্যা কিমান?"
-    },
-    "options": [
-      {
-        "en": "84",
-        "as": "৮৪"
-      },
-      {
-        "en": "79",
-        "as": "৭৯"
-      },
-      {
-        "en": "74",
-        "as": "৭৪"
-      },
-      {
-        "en": "89",
-        "as": "৮৯"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "The total of five numbers is 5 x 48 = 240. The four given numbers add to 161, so the fifth is 240 - 161 = 79.",
-      "as": "পাঁচটা সংখ্যাৰ মুঠ ৫ x ৪৮ = ২৪০। দিয়া চাৰিটা সংখ্যাৰ যোগফল ১৬১, সেয়ে পঞ্চমটো ২৪০ - ১৬১ = ৭৯।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-027",
-    "q": {
-      "en": "The average of five numbers is 53. Four of them are 51, 61, 48 and 43. What is the fifth number?",
-      "as": "পাঁচটা সংখ্যাৰ গড় ৫৩। তাৰ চাৰিটা হৈছে ৫১, ৬১, ৪৮ আৰু ৪৩। পঞ্চমটো সংখ্যা কিমান?"
-    },
-    "options": [
-      {
-        "en": "67",
-        "as": "৬৭"
-      },
-      {
-        "en": "62",
-        "as": "৬২"
-      },
-      {
-        "en": "57",
-        "as": "৫৭"
-      },
-      {
-        "en": "72",
-        "as": "৭২"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "The total of five numbers is 5 x 53 = 265. The four given numbers add to 203, so the fifth is 265 - 203 = 62.",
-      "as": "পাঁচটা সংখ্যাৰ মুঠ ৫ x ৫৩ = ২৬৫। দিয়া চাৰিটা সংখ্যাৰ যোগফল ২০৩, সেয়ে পঞ্চমটো ২৬৫ - ২০৩ = ৬২।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-028",
-    "q": {
-      "en": "The average of five numbers is 69. Four of them are 76, 80, 79 and 76. What is the fifth number?",
-      "as": "পাঁচটা সংখ্যাৰ গড় ৬৯। তাৰ চাৰিটা হৈছে ৭৬, ৮০, ৭৯ আৰু ৭৬। পঞ্চমটো সংখ্যা কিমান?"
-    },
-    "options": [
-      {
-        "en": "39",
-        "as": "৩৯"
-      },
-      {
-        "en": "29",
-        "as": "২৯"
-      },
-      {
-        "en": "34",
-        "as": "৩৪"
-      },
-      {
-        "en": "44",
-        "as": "৪৪"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "The total of five numbers is 5 x 69 = 345. The four given numbers add to 311, so the fifth is 345 - 311 = 34.",
-      "as": "পাঁচটা সংখ্যাৰ মুঠ ৫ x ৬৯ = ৩৪৫। দিয়া চাৰিটা সংখ্যাৰ যোগফল ৩১১, সেয়ে পঞ্চমটো ৩৪৫ - ৩১১ = ৩৪।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-029",
-    "q": {
-      "en": "The average of five numbers is 53. Four of them are 57, 54, 61 and 46. What is the fifth number?",
-      "as": "পাঁচটা সংখ্যাৰ গড় ৫৩। তাৰ চাৰিটা হৈছে ৫৭, ৫৪, ৬১ আৰু ৪৬। পঞ্চমটো সংখ্যা কিমান?"
-    },
-    "options": [
-      {
-        "en": "52",
-        "as": "৫২"
-      },
-      {
-        "en": "42",
-        "as": "৪২"
-      },
-      {
-        "en": "57",
-        "as": "৫৭"
-      },
-      {
-        "en": "47",
-        "as": "৪৭"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "The total of five numbers is 5 x 53 = 265. The four given numbers add to 218, so the fifth is 265 - 218 = 47.",
-      "as": "পাঁচটা সংখ্যাৰ মুঠ ৫ x ৫৩ = ২৬৫। দিয়া চাৰিটা সংখ্যাৰ যোগফল ২১৮, সেয়ে পঞ্চমটো ২৬৫ - ২১৮ = ৪৭।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-030",
-    "q": {
-      "en": "The average of five numbers is 31. Four of them are 25, 42, 21 and 42. What is the fifth number?",
-      "as": "পাঁচটা সংখ্যাৰ গড় ৩১। তাৰ চাৰিটা হৈছে ২৫, ৪২, ২১ আৰু ৪২। পঞ্চমটো সংখ্যা কিমান?"
-    },
-    "options": [
-      {
-        "en": "25",
-        "as": "২৫"
-      },
-      {
-        "en": "30",
-        "as": "৩০"
-      },
-      {
-        "en": "20",
-        "as": "২০"
-      },
-      {
-        "en": "35",
-        "as": "৩৫"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "The total of five numbers is 5 x 31 = 155. The four given numbers add to 130, so the fifth is 155 - 130 = 25.",
-      "as": "পাঁচটা সংখ্যাৰ মুঠ ৫ x ৩১ = ১৫৫। দিয়া চাৰিটা সংখ্যাৰ যোগফল ১৩০, সেয়ে পঞ্চমটো ১৫৫ - ১৩০ = ২৫।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-031",
-    "q": {
-      "en": "What is 15% of 1500?",
-      "as": "১৫০০ৰ ১৫% কিমান?"
-    },
-    "options": [
-      {
-        "en": "225",
-        "as": "২২৫"
-      },
-      {
-        "en": "2250",
-        "as": "২২৫০"
-      },
-      {
-        "en": "22",
-        "as": "২২"
-      },
-      {
-        "en": "300",
-        "as": "৩০০"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "15% of 1500 = 1500 x 15/100 = 225.",
-      "as": "১৫০০ৰ ১৫% = ১৫০০ x ১৫/১০০ = ২২৫।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-032",
-    "q": {
-      "en": "What is 5% of 400?",
-      "as": "৪০০ৰ ৫% কিমান?"
-    },
-    "options": [
-      {
-        "en": "200",
-        "as": "২০০"
-      },
-      {
-        "en": "2",
-        "as": "২"
-      },
-      {
-        "en": "40",
-        "as": "৪০"
-      },
-      {
-        "en": "20",
-        "as": "২০"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "5% of 400 = 400 x 5/100 = 20.",
-      "as": "৪০০ৰ ৫% = ৪০০ x ৫/১০০ = ২০।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-033",
-    "q": {
-      "en": "What is 10% of 300?",
-      "as": "৩০০ৰ ১০% কিমান?"
-    },
-    "options": [
-      {
-        "en": "30",
-        "as": "৩০"
-      },
-      {
-        "en": "300",
-        "as": "৩০০"
-      },
-      {
-        "en": "3",
-        "as": "৩"
-      },
-      {
-        "en": "45",
-        "as": "৪৫"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "10% of 300 = 300 x 10/100 = 30.",
-      "as": "৩০০ৰ ১০% = ৩০০ x ১০/১০০ = ৩০।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-034",
-    "q": {
-      "en": "What is 10% of 400?",
-      "as": "৪০০ৰ ১০% কিমান?"
-    },
-    "options": [
-      {
-        "en": "400",
-        "as": "৪০০"
-      },
-      {
-        "en": "4",
-        "as": "৪"
-      },
-      {
-        "en": "60",
-        "as": "৬০"
-      },
-      {
-        "en": "40",
-        "as": "৪০"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "10% of 400 = 400 x 10/100 = 40.",
-      "as": "৪০০ৰ ১০% = ৪০০ x ১০/১০০ = ৪০।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-035",
-    "q": {
-      "en": "What is 40% of 1200?",
-      "as": "১২০০ৰ ৪০% কিমান?"
-    },
-    "options": [
-      {
-        "en": "4800",
-        "as": "৪৮০০"
-      },
-      {
-        "en": "48",
-        "as": "৪৮"
-      },
-      {
-        "en": "540",
-        "as": "৫৪০"
-      },
-      {
-        "en": "480",
-        "as": "৪৮০"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "40% of 1200 = 1200 x 40/100 = 480.",
-      "as": "১২০০ৰ ৪০% = ১২০০ x ৪০/১০০ = ৪৮০।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-036",
-    "q": {
-      "en": "What is 20% of 500?",
-      "as": "৫০০ৰ ২০% কিমান?"
-    },
-    "options": [
-      {
-        "en": "1000",
-        "as": "১০০০"
-      },
-      {
-        "en": "10",
-        "as": "১০"
-      },
-      {
-        "en": "125",
-        "as": "১২৫"
-      },
-      {
-        "en": "100",
-        "as": "১০০"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "20% of 500 = 500 x 20/100 = 100.",
-      "as": "৫০০ৰ ২০% = ৫০০ x ২০/১০০ = ১০০।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-037",
-    "q": {
-      "en": "What is 12% of 400?",
-      "as": "৪০০ৰ ১২% কিমান?"
-    },
-    "options": [
-      {
-        "en": "480",
-        "as": "৪৮০"
-      },
-      {
-        "en": "48",
-        "as": "৪৮"
-      },
-      {
-        "en": "4",
-        "as": "৪"
-      },
-      {
-        "en": "68",
-        "as": "৬৮"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "12% of 400 = 400 x 12/100 = 48.",
-      "as": "৪০০ৰ ১২% = ৪০০ x ১২/১০০ = ৪৮।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-038",
-    "q": {
-      "en": "What is 15% of 1200?",
-      "as": "১২০০ৰ ১৫% কিমান?"
-    },
-    "options": [
-      {
-        "en": "1800",
-        "as": "১৮০০"
-      },
-      {
-        "en": "18",
-        "as": "১৮"
-      },
-      {
-        "en": "180",
-        "as": "১৮০"
-      },
-      {
-        "en": "240",
-        "as": "২৪০"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "15% of 1200 = 1200 x 15/100 = 180.",
-      "as": "১২০০ৰ ১৫% = ১২০০ x ১৫/১০০ = ১৮০।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-039",
-    "q": {
-      "en": "What is 15% of 300?",
-      "as": "৩০০ৰ ১৫% কিমান?"
-    },
-    "options": [
-      {
-        "en": "45",
-        "as": "৪৫"
-      },
-      {
-        "en": "450",
-        "as": "৪৫০"
-      },
-      {
-        "en": "4",
-        "as": "৪"
-      },
-      {
-        "en": "60",
-        "as": "৬০"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "15% of 300 = 300 x 15/100 = 45.",
-      "as": "৩০০ৰ ১৫% = ৩০০ x ১৫/১০০ = ৪৫।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-040",
-    "q": {
-      "en": "What is 20% of 800?",
-      "as": "৮০০ৰ ২০% কিমান?"
-    },
-    "options": [
-      {
-        "en": "1600",
-        "as": "১৬০০"
-      },
-      {
-        "en": "160",
-        "as": "১৬০"
-      },
-      {
-        "en": "16",
-        "as": "১৬"
-      },
-      {
-        "en": "200",
-        "as": "২০০"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "20% of 800 = 800 x 20/100 = 160.",
-      "as": "৮০০ৰ ২০% = ৮০০ x ২০/১০০ = ১৬০।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-041",
-    "q": {
-      "en": "A can do a piece of work in 18 days and B can do it in 9 days. Working together, in how many days will they finish it?",
-      "as": "A এ এটা কাম ১৮ দিনত আৰু B এ ৯ দিনত কৰিব পাৰে। একেলগে কাম কৰিলে কিমান দিনত শেষ কৰিব?"
-    },
-    "options": [
-      {
-        "en": "27 days",
-        "as": "২৭ দিন"
-      },
-      {
-        "en": "6 days",
-        "as": "৬ দিন"
-      },
-      {
-        "en": "9 days",
-        "as": "৯ দিন"
-      },
-      {
-        "en": "18 days",
-        "as": "১৮ দিন"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "In one day A does 1/18 and B does 1/9 of the work. Together they do 1/18 + 1/9 = 27/162, so the time is 162/27 = 6 days.",
-      "as": "এদিনত A এ ১/১৮ আৰু B এ ১/৯ অংশ কৰে। একেলগে ১/১৮ + ১/৯ = ২৭/১৬২, সেয়ে সময় ১৬২/২৭ = ৬ দিন।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-042",
-    "q": {
-      "en": "A can do a piece of work in 15 days and B can do it in 10 days. Working together, in how many days will they finish it?",
-      "as": "A এ এটা কাম ১৫ দিনত আৰু B এ ১০ দিনত কৰিব পাৰে। একেলগে কাম কৰিলে কিমান দিনত শেষ কৰিব?"
-    },
-    "options": [
-      {
-        "en": "25 days",
-        "as": "২৫ দিন"
-      },
-      {
-        "en": "5 days",
-        "as": "৫ দিন"
-      },
-      {
-        "en": "6 days",
-        "as": "৬ দিন"
-      },
-      {
-        "en": "15 days",
-        "as": "১৫ দিন"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "In one day A does 1/15 and B does 1/10 of the work. Together they do 1/15 + 1/10 = 25/150, so the time is 150/25 = 6 days.",
-      "as": "এদিনত A এ ১/১৫ আৰু B এ ১/১০ অংশ কৰে। একেলগে ১/১৫ + ১/১০ = ২৫/১৫০, সেয়ে সময় ১৫০/২৫ = ৬ দিন।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-043",
-    "q": {
-      "en": "A can do a piece of work in 5 days and B can do it in 20 days. Working together, in how many days will they finish it?",
-      "as": "A এ এটা কাম ৫ দিনত আৰু B এ ২০ দিনত কৰিব পাৰে। একেলগে কাম কৰিলে কিমান দিনত শেষ কৰিব?"
-    },
-    "options": [
-      {
-        "en": "4 days",
-        "as": "৪ দিন"
-      },
-      {
-        "en": "25 days",
-        "as": "২৫ দিন"
-      },
-      {
-        "en": "15 days",
-        "as": "১৫ দিন"
-      },
-      {
-        "en": "5 days",
-        "as": "৫ দিন"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "In one day A does 1/5 and B does 1/20 of the work. Together they do 1/5 + 1/20 = 25/100, so the time is 100/25 = 4 days.",
-      "as": "এদিনত A এ ১/৫ আৰু B এ ১/২০ অংশ কৰে। একেলগে ১/৫ + ১/২০ = ২৫/১০০, সেয়ে সময় ১০০/২৫ = ৪ দিন।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-044",
-    "q": {
-      "en": "A can do a piece of work in 8 days and B can do it in 24 days. Working together, in how many days will they finish it?",
-      "as": "A এ এটা কাম ৮ দিনত আৰু B এ ২৪ দিনত কৰিব পাৰে। একেলগে কাম কৰিলে কিমান দিনত শেষ কৰিব?"
-    },
-    "options": [
-      {
-        "en": "32 days",
-        "as": "৩২ দিন"
-      },
-      {
-        "en": "6 days",
-        "as": "৬ দিন"
-      },
-      {
-        "en": "16 days",
-        "as": "১৬ দিন"
-      },
-      {
-        "en": "8 days",
-        "as": "৮ দিন"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "In one day A does 1/8 and B does 1/24 of the work. Together they do 1/8 + 1/24 = 32/192, so the time is 192/32 = 6 days.",
-      "as": "এদিনত A এ ১/৮ আৰু B এ ১/২৪ অংশ কৰে। একেলগে ১/৮ + ১/২৪ = ৩২/১৯২, সেয়ে সময় ১৯২/৩২ = ৬ দিন।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-045",
-    "q": {
-      "en": "A can do a piece of work in 10 days and B can do it in 15 days. Working together, in how many days will they finish it?",
-      "as": "A এ এটা কাম ১০ দিনত আৰু B এ ১৫ দিনত কৰিব পাৰে। একেলগে কাম কৰিলে কিমান দিনত শেষ কৰিব?"
-    },
-    "options": [
-      {
-        "en": "25 days",
-        "as": "২৫ দিন"
-      },
-      {
-        "en": "5 days",
-        "as": "৫ দিন"
-      },
-      {
-        "en": "6 days",
-        "as": "৬ দিন"
-      },
-      {
-        "en": "10 days",
-        "as": "১০ দিন"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "In one day A does 1/10 and B does 1/15 of the work. Together they do 1/10 + 1/15 = 25/150, so the time is 150/25 = 6 days.",
-      "as": "এদিনত A এ ১/১০ আৰু B এ ১/১৫ অংশ কৰে। একেলগে ১/১০ + ১/১৫ = ২৫/১৫০, সেয়ে সময় ১৫০/২৫ = ৬ দিন।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-046",
-    "q": {
-      "en": "A can do a piece of work in 40 days and B can do it in 60 days. Working together, in how many days will they finish it?",
-      "as": "A এ এটা কাম ৪০ দিনত আৰু B এ ৬০ দিনত কৰিব পাৰে। একেলগে কাম কৰিলে কিমান দিনত শেষ কৰিব?"
-    },
-    "options": [
-      {
-        "en": "24 days",
-        "as": "২৪ দিন"
-      },
-      {
-        "en": "100 days",
-        "as": "১০০ দিন"
-      },
-      {
-        "en": "20 days",
-        "as": "২০ দিন"
-      },
-      {
-        "en": "40 days",
-        "as": "৪০ দিন"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "In one day A does 1/40 and B does 1/60 of the work. Together they do 1/40 + 1/60 = 100/2400, so the time is 2400/100 = 24 days.",
-      "as": "এদিনত A এ ১/৪০ আৰু B এ ১/৬০ অংশ কৰে। একেলগে ১/৪০ + ১/৬০ = ১০০/২৪০০, সেয়ে সময় ২৪০০/১০০ = ২৪ দিন।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-047",
-    "q": {
-      "en": "A can do a piece of work in 30 days and B can do it in 20 days. Working together, in how many days will they finish it?",
-      "as": "A এ এটা কাম ৩০ দিনত আৰু B এ ২০ দিনত কৰিব পাৰে। একেলগে কাম কৰিলে কিমান দিনত শেষ কৰিব?"
-    },
-    "options": [
-      {
-        "en": "50 days",
-        "as": "৫০ দিন"
-      },
-      {
-        "en": "12 days",
-        "as": "১২ দিন"
-      },
-      {
-        "en": "10 days",
-        "as": "১০ দিন"
-      },
-      {
-        "en": "30 days",
-        "as": "৩০ দিন"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "In one day A does 1/30 and B does 1/20 of the work. Together they do 1/30 + 1/20 = 50/600, so the time is 600/50 = 12 days.",
-      "as": "এদিনত A এ ১/৩০ আৰু B এ ১/২০ অংশ কৰে। একেলগে ১/৩০ + ১/২০ = ৫০/৬০০, সেয়ে সময় ৬০০/৫০ = ১২ দিন।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-048",
-    "q": {
-      "en": "A can do a piece of work in 12 days and B can do it in 24 days. Working together, in how many days will they finish it?",
-      "as": "A এ এটা কাম ১২ দিনত আৰু B এ ২৪ দিনত কৰিব পাৰে। একেলগে কাম কৰিলে কিমান দিনত শেষ কৰিব?"
-    },
-    "options": [
-      {
-        "en": "36 days",
-        "as": "৩৬ দিন"
-      },
-      {
-        "en": "12 days",
-        "as": "১২ দিন"
-      },
-      {
-        "en": "24 days",
-        "as": "২৪ দিন"
-      },
-      {
-        "en": "8 days",
-        "as": "৮ দিন"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "In one day A does 1/12 and B does 1/24 of the work. Together they do 1/12 + 1/24 = 36/288, so the time is 288/36 = 8 days.",
-      "as": "এদিনত A এ ১/১২ আৰু B এ ১/২৪ অংশ কৰে। একেলগে ১/১২ + ১/২৪ = ৩৬/২৮৮, সেয়ে সময় ২৮৮/৩৬ = ৮ দিন।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-049",
-    "q": {
-      "en": "A can do a piece of work in 20 days and B can do it in 30 days. Working together, in how many days will they finish it?",
-      "as": "A এ এটা কাম ২০ দিনত আৰু B এ ৩০ দিনত কৰিব পাৰে। একেলগে কাম কৰিলে কিমান দিনত শেষ কৰিব?"
-    },
-    "options": [
-      {
-        "en": "50 days",
-        "as": "৫০ দিন"
-      },
-      {
-        "en": "10 days",
-        "as": "১০ দিন"
-      },
-      {
-        "en": "20 days",
-        "as": "২০ দিন"
-      },
-      {
-        "en": "12 days",
-        "as": "১২ দিন"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "In one day A does 1/20 and B does 1/30 of the work. Together they do 1/20 + 1/30 = 50/600, so the time is 600/50 = 12 days.",
-      "as": "এদিনত A এ ১/২০ আৰু B এ ১/৩০ অংশ কৰে। একেলগে ১/২০ + ১/৩০ = ৫০/৬০০, সেয়ে সময় ৬০০/৫০ = ১২ দিন।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-050",
-    "q": {
-      "en": "A can do a piece of work in 6 days and B can do it in 12 days. Working together, in how many days will they finish it?",
-      "as": "A এ এটা কাম ৬ দিনত আৰু B এ ১২ দিনত কৰিব পাৰে। একেলগে কাম কৰিলে কিমান দিনত শেষ কৰিব?"
-    },
-    "options": [
-      {
-        "en": "18 days",
-        "as": "১৮ দিন"
-      },
-      {
-        "en": "6 days",
-        "as": "৬ দিন"
-      },
-      {
-        "en": "12 days",
-        "as": "১২ দিন"
-      },
-      {
-        "en": "4 days",
-        "as": "৪ দিন"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "In one day A does 1/6 and B does 1/12 of the work. Together they do 1/6 + 1/12 = 18/72, so the time is 72/18 = 4 days.",
-      "as": "এদিনত A এ ১/৬ আৰু B এ ১/১২ অংশ কৰে। একেলগে ১/৬ + ১/১২ = ১৮/৭২, সেয়ে সময় ৭২/১৮ = ৪ দিন।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-051",
-    "q": {
-      "en": "A car travels at a speed of 40 km/h for 2 hours. What distance does it cover?",
-      "as": "এখন গাড়ীয়ে ৪০ কিমি/ঘণ্টা বেগেৰে ২ ঘণ্টা ভ্ৰমণ কৰে। ই কিমান দূৰত্ব অতিক্ৰম কৰে?"
-    },
-    "options": [
-      {
-        "en": "120 km",
-        "as": "১২০ কিমি"
-      },
-      {
-        "en": "40 km",
-        "as": "৪০ কিমি"
-      },
-      {
-        "en": "80 km",
-        "as": "৮০ কিমি"
-      },
-      {
-        "en": "100 km",
-        "as": "১০০ কিমি"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Distance = speed x time = 40 x 2 = 80 km.",
-      "as": "দূৰত্ব = গতি x সময় = ৪০ x ২ = ৮০ কিমি।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-052",
-    "q": {
-      "en": "A car travels at a speed of 60 km/h for 6 hours. What distance does it cover?",
-      "as": "এখন গাড়ীয়ে ৬০ কিমি/ঘণ্টা বেগেৰে ৬ ঘণ্টা ভ্ৰমণ কৰে। ই কিমান দূৰত্ব অতিক্ৰম কৰে?"
-    },
-    "options": [
-      {
-        "en": "360 km",
-        "as": "৩৬০ কিমি"
-      },
-      {
-        "en": "420 km",
-        "as": "৪২০ কিমি"
-      },
-      {
-        "en": "300 km",
-        "as": "৩০০ কিমি"
-      },
-      {
-        "en": "361 km",
-        "as": "৩৬১ কিমি"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Distance = speed x time = 60 x 6 = 360 km.",
-      "as": "দূৰত্ব = গতি x সময় = ৬০ x ৬ = ৩৬০ কিমি।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-053",
-    "q": {
-      "en": "A car travels at a speed of 45 km/h for 6 hours. What distance does it cover?",
-      "as": "এখন গাড়ীয়ে ৪৫ কিমি/ঘণ্টা বেগেৰে ৬ ঘণ্টা ভ্ৰমণ কৰে। ই কিমান দূৰত্ব অতিক্ৰম কৰে?"
-    },
-    "options": [
-      {
-        "en": "315 km",
-        "as": "৩১৫ কিমি"
-      },
-      {
-        "en": "270 km",
-        "as": "২৭০ কিমি"
-      },
-      {
-        "en": "225 km",
-        "as": "২২৫ কিমি"
-      },
-      {
-        "en": "330 km",
-        "as": "৩৩০ কিমি"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Distance = speed x time = 45 x 6 = 270 km.",
-      "as": "দূৰত্ব = গতি x সময় = ৪৫ x ৬ = ২৭০ কিমি।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-054",
-    "q": {
-      "en": "A car travels at a speed of 60 km/h for 4 hours. What distance does it cover?",
-      "as": "এখন গাড়ীয়ে ৬০ কিমি/ঘণ্টা বেগেৰে ৪ ঘণ্টা ভ্ৰমণ কৰে। ই কিমান দূৰত্ব অতিক্ৰম কৰে?"
-    },
-    "options": [
-      {
-        "en": "300 km",
-        "as": "৩০০ কিমি"
-      },
-      {
-        "en": "240 km",
-        "as": "২৪০ কিমি"
-      },
-      {
-        "en": "180 km",
-        "as": "১৮০ কিমি"
-      },
-      {
-        "en": "280 km",
-        "as": "২৮০ কিমি"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Distance = speed x time = 60 x 4 = 240 km.",
-      "as": "দূৰত্ব = গতি x সময় = ৬০ x ৪ = ২৪০ কিমি।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-055",
-    "q": {
-      "en": "A car travels at a speed of 45 km/h for 3 hours. What distance does it cover?",
-      "as": "এখন গাড়ীয়ে ৪৫ কিমি/ঘণ্টা বেগেৰে ৩ ঘণ্টা ভ্ৰমণ কৰে। ই কিমান দূৰত্ব অতিক্ৰম কৰে?"
-    },
-    "options": [
-      {
-        "en": "180 km",
-        "as": "১৮০ কিমি"
-      },
-      {
-        "en": "90 km",
-        "as": "৯০ কিমি"
-      },
-      {
-        "en": "135 km",
-        "as": "১৩৫ কিমি"
-      },
-      {
-        "en": "165 km",
-        "as": "১৬৫ কিমি"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Distance = speed x time = 45 x 3 = 135 km.",
-      "as": "দূৰত্ব = গতি x সময় = ৪৫ x ৩ = ১৩৫ কিমি।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-056",
-    "q": {
-      "en": "A car travels at a speed of 45 km/h for 4 hours. What distance does it cover?",
-      "as": "এখন গাড়ীয়ে ৪৫ কিমি/ঘণ্টা বেগেৰে ৪ ঘণ্টা ভ্ৰমণ কৰে। ই কিমান দূৰত্ব অতিক্ৰম কৰে?"
-    },
-    "options": [
-      {
-        "en": "225 km",
-        "as": "২২৫ কিমি"
-      },
-      {
-        "en": "135 km",
-        "as": "১৩৫ কিমি"
-      },
-      {
-        "en": "220 km",
-        "as": "২২০ কিমি"
-      },
-      {
-        "en": "180 km",
-        "as": "১৮০ কিমি"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Distance = speed x time = 45 x 4 = 180 km.",
-      "as": "দূৰত্ব = গতি x সময় = ৪৫ x ৪ = ১৮০ কিমি।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-057",
-    "q": {
-      "en": "A car travels at a speed of 50 km/h for 6 hours. What distance does it cover?",
-      "as": "এখন গাড়ীয়ে ৫০ কিমি/ঘণ্টা বেগেৰে ৬ ঘণ্টা ভ্ৰমণ কৰে। ই কিমান দূৰত্ব অতিক্ৰম কৰে?"
-    },
-    "options": [
-      {
-        "en": "350 km",
-        "as": "৩৫০ কিমি"
-      },
-      {
-        "en": "300 km",
-        "as": "৩০০ কিমি"
-      },
-      {
-        "en": "250 km",
-        "as": "২৫০ কিমি"
-      },
-      {
-        "en": "360 km",
-        "as": "৩৬০ কিমি"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Distance = speed x time = 50 x 6 = 300 km.",
-      "as": "দূৰত্ব = গতি x সময় = ৫০ x ৬ = ৩০০ কিমি।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-058",
-    "q": {
-      "en": "A car travels at a speed of 30 km/h for 5 hours. What distance does it cover?",
-      "as": "এখন গাড়ীয়ে ৩০ কিমি/ঘণ্টা বেগেৰে ৫ ঘণ্টা ভ্ৰমণ কৰে। ই কিমান দূৰত্ব অতিক্ৰম কৰে?"
-    },
-    "options": [
-      {
-        "en": "180 km",
-        "as": "১৮০ কিমি"
-      },
-      {
-        "en": "120 km",
-        "as": "১২০ কিমি"
-      },
-      {
-        "en": "150 km",
-        "as": "১৫০ কিমি"
-      },
-      {
-        "en": "200 km",
-        "as": "২০০ কিমি"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Distance = speed x time = 30 x 5 = 150 km.",
-      "as": "দূৰত্ব = গতি x সময় = ৩০ x ৫ = ১৫০ কিমি।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-059",
-    "q": {
-      "en": "A car travels at a speed of 45 km/h for 5 hours. What distance does it cover?",
-      "as": "এখন গাড়ীয়ে ৪৫ কিমি/ঘণ্টা বেগেৰে ৫ ঘণ্টা ভ্ৰমণ কৰে। ই কিমান দূৰত্ব অতিক্ৰম কৰে?"
-    },
-    "options": [
-      {
-        "en": "225 km",
-        "as": "২২৫ কিমি"
-      },
-      {
-        "en": "270 km",
-        "as": "২৭০ কিমি"
-      },
-      {
-        "en": "180 km",
-        "as": "১৮০ কিমি"
-      },
-      {
-        "en": "275 km",
-        "as": "২৭৫ কিমি"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Distance = speed x time = 45 x 5 = 225 km.",
-      "as": "দূৰত্ব = গতি x সময় = ৪৫ x ৫ = ২২৫ কিমি।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-060",
-    "q": {
-      "en": "A car travels at a speed of 45 km/h for 2 hours. What distance does it cover?",
-      "as": "এখন গাড়ীয়ে ৪৫ কিমি/ঘণ্টা বেগেৰে ২ ঘণ্টা ভ্ৰমণ কৰে। ই কিমান দূৰত্ব অতিক্ৰম কৰে?"
-    },
-    "options": [
-      {
-        "en": "90 km",
-        "as": "৯০ কিমি"
-      },
-      {
-        "en": "135 km",
-        "as": "১৩৫ কিমি"
-      },
-      {
-        "en": "45 km",
-        "as": "৪৫ কিমি"
-      },
-      {
-        "en": "110 km",
-        "as": "১১০ কিমি"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Distance = speed x time = 45 x 2 = 90 km.",
-      "as": "দূৰত্ব = গতি x সময় = ৪৫ x ২ = ৯০ কিমি।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-061",
-    "q": {
-      "en": "Find the simple interest on Rs 2500 at 12% per annum for 5 years.",
-      "as": "২৫০০ টকাৰ ওপৰত বছৰি ১২% হাৰত ৫ বছৰৰ সৰল সুত নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 150",
-        "as": "১৫০ টকা"
-      },
-      {
-        "en": "Rs 300",
-        "as": "৩০০ টকা"
-      },
-      {
-        "en": "Rs 1500",
-        "as": "১৫০০ টকা"
-      },
-      {
-        "en": "Rs 12500",
-        "as": "১২৫০০ টকা"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Simple interest = P x R x T / 100 = 2500 x 12 x 5 / 100 = Rs 1500.",
-      "as": "সৰল সুত = P x R x T / ১০০ = ২৫০০ x ১২ x ৫ / ১০০ = ১৫০০ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-062",
-    "q": {
-      "en": "Find the simple interest on Rs 3000 at 8% per annum for 5 years.",
-      "as": "৩০০০ টকাৰ ওপৰত বছৰি ৮% হাৰত ৫ বছৰৰ সৰল সুত নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 120",
-        "as": "১২০ টকা"
-      },
-      {
-        "en": "Rs 240",
-        "as": "২৪০ টকা"
-      },
-      {
-        "en": "Rs 1200",
-        "as": "১২০০ টকা"
-      },
-      {
-        "en": "Rs 15000",
-        "as": "১৫০০০ টকা"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Simple interest = P x R x T / 100 = 3000 x 8 x 5 / 100 = Rs 1200.",
-      "as": "সৰল সুত = P x R x T / ১০০ = ৩০০০ x ৮ x ৫ / ১০০ = ১২০০ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-063",
-    "q": {
-      "en": "Find the simple interest on Rs 4000 at 8% per annum for 3 years.",
-      "as": "৪০০০ টকাৰ ওপৰত বছৰি ৮% হাৰত ৩ বছৰৰ সৰল সুত নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 96",
-        "as": "৯৬ টকা"
-      },
-      {
-        "en": "Rs 320",
-        "as": "৩২০ টকা"
-      },
-      {
-        "en": "Rs 960",
-        "as": "৯৬০ টকা"
-      },
-      {
-        "en": "Rs 12000",
-        "as": "১২০০০ টকা"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Simple interest = P x R x T / 100 = 4000 x 8 x 3 / 100 = Rs 960.",
-      "as": "সৰল সুত = P x R x T / ১০০ = ৪০০০ x ৮ x ৩ / ১০০ = ৯৬০ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-064",
-    "q": {
-      "en": "Find the simple interest on Rs 1200 at 5% per annum for 5 years.",
-      "as": "১২০০ টকাৰ ওপৰত বছৰি ৫% হাৰত ৫ বছৰৰ সৰল সুত নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 300",
-        "as": "৩০০ টকা"
-      },
-      {
-        "en": "Rs 30",
-        "as": "৩০ টকা"
-      },
-      {
-        "en": "Rs 60",
-        "as": "৬০ টকা"
-      },
-      {
-        "en": "Rs 6000",
-        "as": "৬০০০ টকা"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Simple interest = P x R x T / 100 = 1200 x 5 x 5 / 100 = Rs 300.",
-      "as": "সৰল সুত = P x R x T / ১০০ = ১২০০ x ৫ x ৫ / ১০০ = ৩০০ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-065",
-    "q": {
-      "en": "Find the simple interest on Rs 2500 at 5% per annum for 2 years.",
-      "as": "২৫০০ টকাৰ ওপৰত বছৰি ৫% হাৰত ২ বছৰৰ সৰল সুত নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 25",
-        "as": "২৫ টকা"
-      },
-      {
-        "en": "Rs 125",
-        "as": "১২৫ টকা"
-      },
-      {
-        "en": "Rs 250",
-        "as": "২৫০ টকা"
-      },
-      {
-        "en": "Rs 5000",
-        "as": "৫০০০ টকা"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Simple interest = P x R x T / 100 = 2500 x 5 x 2 / 100 = Rs 250.",
-      "as": "সৰল সুত = P x R x T / ১০০ = ২৫০০ x ৫ x ২ / ১০০ = ২৫০ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-066",
-    "q": {
-      "en": "Find the simple interest on Rs 1200 at 10% per annum for 3 years.",
-      "as": "১২০০ টকাৰ ওপৰত বছৰি ১০% হাৰত ৩ বছৰৰ সৰল সুত নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 36",
-        "as": "৩৬ টকা"
-      },
-      {
-        "en": "Rs 120",
-        "as": "১২০ টকা"
-      },
-      {
-        "en": "Rs 3600",
-        "as": "৩৬০০ টকা"
-      },
-      {
-        "en": "Rs 360",
-        "as": "৩৬০ টকা"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Simple interest = P x R x T / 100 = 1200 x 10 x 3 / 100 = Rs 360.",
-      "as": "সৰল সুত = P x R x T / ১০০ = ১২০০ x ১০ x ৩ / ১০০ = ৩৬০ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-067",
-    "q": {
-      "en": "Find the simple interest on Rs 1000 at 12% per annum for 2 years.",
-      "as": "১০০০ টকাৰ ওপৰত বছৰি ১২% হাৰত ২ বছৰৰ সৰল সুত নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 24",
-        "as": "২৪ টকা"
-      },
-      {
-        "en": "Rs 120",
-        "as": "১২০ টকা"
-      },
-      {
-        "en": "Rs 240",
-        "as": "২৪০ টকা"
-      },
-      {
-        "en": "Rs 2000",
-        "as": "২০০০ টকা"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Simple interest = P x R x T / 100 = 1000 x 12 x 2 / 100 = Rs 240.",
-      "as": "সৰল সুত = P x R x T / ১০০ = ১০০০ x ১২ x ২ / ১০০ = ২৪০ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-068",
-    "q": {
-      "en": "Find the simple interest on Rs 5000 at 5% per annum for 2 years.",
-      "as": "৫০০০ টকাৰ ওপৰত বছৰি ৫% হাৰত ২ বছৰৰ সৰল সুত নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 50",
-        "as": "৫০ টকা"
-      },
-      {
-        "en": "Rs 500",
-        "as": "৫০০ টকা"
-      },
-      {
-        "en": "Rs 250",
-        "as": "২৫০ টকা"
-      },
-      {
-        "en": "Rs 10000",
-        "as": "১০০০০ টকা"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Simple interest = P x R x T / 100 = 5000 x 5 x 2 / 100 = Rs 500.",
-      "as": "সৰল সুত = P x R x T / ১০০ = ৫০০০ x ৫ x ২ / ১০০ = ৫০০ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-069",
-    "q": {
-      "en": "Find the simple interest on Rs 1200 at 6% per annum for 3 years.",
-      "as": "১২০০ টকাৰ ওপৰত বছৰি ৬% হাৰত ৩ বছৰৰ সৰল সুত নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 21",
-        "as": "২১ টকা"
-      },
-      {
-        "en": "Rs 216",
-        "as": "২১৬ টকা"
-      },
-      {
-        "en": "Rs 72",
-        "as": "৭২ টকা"
-      },
-      {
-        "en": "Rs 3600",
-        "as": "৩৬০০ টকা"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Simple interest = P x R x T / 100 = 1200 x 6 x 3 / 100 = Rs 216.",
-      "as": "সৰল সুত = P x R x T / ১০০ = ১২০০ x ৬ x ৩ / ১০০ = ২১৬ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-070",
-    "q": {
-      "en": "Find the simple interest on Rs 5000 at 8% per annum for 4 years.",
-      "as": "৫০০০ টকাৰ ওপৰত বছৰি ৮% হাৰত ৪ বছৰৰ সৰল সুত নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 160",
-        "as": "১৬০ টকা"
-      },
-      {
-        "en": "Rs 400",
-        "as": "৪০০ টকা"
-      },
-      {
-        "en": "Rs 20000",
-        "as": "২০০০০ টকা"
-      },
-      {
-        "en": "Rs 1600",
-        "as": "১৬০০ টকা"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Simple interest = P x R x T / 100 = 5000 x 8 x 4 / 100 = Rs 1600.",
-      "as": "সৰল সুত = P x R x T / ১০০ = ৫০০০ x ৮ x ৪ / ১০০ = ১৬০০ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-071",
-    "q": {
-      "en": "An article bought for Rs 1200 is sold at a profit of 15%. What is the selling price?",
-      "as": "১২০০ টকাত কিনা এটা বস্তু ১৫% লাভত বিক্ৰী কৰা হয়। বিক্ৰী মূল্য কিমান?"
-    },
-    "options": [
-      {
-        "en": "Rs 1380",
-        "as": "১৩৮০ টকা"
-      },
-      {
-        "en": "Rs 1020",
-        "as": "১০২০ টকা"
-      },
-      {
-        "en": "Rs 1215",
-        "as": "১২১৫ টকা"
-      },
-      {
-        "en": "Rs 1390",
-        "as": "১৩৯০ টকা"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Selling price = cost price x (100 + profit%)/100 = 1200 x 115/100 = Rs 1380.",
-      "as": "বিক্ৰী মূল্য = ক্ৰয় মূল্য x (১০০ + লাভ%)/১০০ = ১২০০ x ১১৫/১০০ = ১৩৮০ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-072",
-    "q": {
-      "en": "An article bought for Rs 1000 is sold at a profit of 25%. What is the selling price?",
-      "as": "১০০০ টকাত কিনা এটা বস্তু ২৫% লাভত বিক্ৰী কৰা হয়। বিক্ৰী মূল্য কিমান?"
-    },
-    "options": [
-      {
-        "en": "Rs 750",
-        "as": "৭৫০ টকা"
-      },
-      {
-        "en": "Rs 1025",
-        "as": "১০২৫ টকা"
-      },
-      {
-        "en": "Rs 1260",
-        "as": "১২৬০ টকা"
-      },
-      {
-        "en": "Rs 1250",
-        "as": "১২৫০ টকা"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Selling price = cost price x (100 + profit%)/100 = 1000 x 125/100 = Rs 1250.",
-      "as": "বিক্ৰী মূল্য = ক্ৰয় মূল্য x (১০০ + লাভ%)/১০০ = ১০০০ x ১২৫/১০০ = ১২৫০ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-073",
-    "q": {
-      "en": "An article bought for Rs 1500 is sold at a profit of 10%. What is the selling price?",
-      "as": "১৫০০ টকাত কিনা এটা বস্তু ১০% লাভত বিক্ৰী কৰা হয়। বিক্ৰী মূল্য কিমান?"
-    },
-    "options": [
-      {
-        "en": "Rs 1650",
-        "as": "১৬৫০ টকা"
-      },
-      {
-        "en": "Rs 1350",
-        "as": "১৩৫০ টকা"
-      },
-      {
-        "en": "Rs 1510",
-        "as": "১৫১০ টকা"
-      },
-      {
-        "en": "Rs 1660",
-        "as": "১৬৬০ টকা"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Selling price = cost price x (100 + profit%)/100 = 1500 x 110/100 = Rs 1650.",
-      "as": "বিক্ৰী মূল্য = ক্ৰয় মূল্য x (১০০ + লাভ%)/১০০ = ১৫০০ x ১১০/১০০ = ১৬৫০ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-074",
-    "q": {
-      "en": "An article bought for Rs 500 is sold at a profit of 10%. What is the selling price?",
-      "as": "৫০০ টকাত কিনা এটা বস্তু ১০% লাভত বিক্ৰী কৰা হয়। বিক্ৰী মূল্য কিমান?"
-    },
-    "options": [
-      {
-        "en": "Rs 450",
-        "as": "৪৫০ টকা"
-      },
-      {
-        "en": "Rs 510",
-        "as": "৫১০ টকা"
-      },
-      {
-        "en": "Rs 550",
-        "as": "৫৫০ টকা"
-      },
-      {
-        "en": "Rs 560",
-        "as": "৫৬০ টকা"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Selling price = cost price x (100 + profit%)/100 = 500 x 110/100 = Rs 550.",
-      "as": "বিক্ৰী মূল্য = ক্ৰয় মূল্য x (১০০ + লাভ%)/১০০ = ৫০০ x ১১০/১০০ = ৫৫০ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-075",
-    "q": {
-      "en": "An article bought for Rs 400 is sold at a profit of 10%. What is the selling price?",
-      "as": "৪০০ টকাত কিনা এটা বস্তু ১০% লাভত বিক্ৰী কৰা হয়। বিক্ৰী মূল্য কিমান?"
-    },
-    "options": [
-      {
-        "en": "Rs 440",
-        "as": "৪৪০ টকা"
-      },
-      {
-        "en": "Rs 360",
-        "as": "৩৬০ টকা"
-      },
-      {
-        "en": "Rs 410",
-        "as": "৪১০ টকা"
-      },
-      {
-        "en": "Rs 450",
-        "as": "৪৫০ টকা"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Selling price = cost price x (100 + profit%)/100 = 400 x 110/100 = Rs 440.",
-      "as": "বিক্ৰী মূল্য = ক্ৰয় মূল্য x (১০০ + লাভ%)/১০০ = ৪০০ x ১১০/১০০ = ৪৪০ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-076",
-    "q": {
-      "en": "An article bought for Rs 1000 is sold at a profit of 5%. What is the selling price?",
-      "as": "১০০০ টকাত কিনা এটা বস্তু ৫% লাভত বিক্ৰী কৰা হয়। বিক্ৰী মূল্য কিমান?"
-    },
-    "options": [
-      {
-        "en": "Rs 950",
-        "as": "৯৫০ টকা"
-      },
-      {
-        "en": "Rs 1005",
-        "as": "১০০৫ টকা"
-      },
-      {
-        "en": "Rs 1050",
-        "as": "১০৫০ টকা"
-      },
-      {
-        "en": "Rs 1060",
-        "as": "১০৬০ টকা"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Selling price = cost price x (100 + profit%)/100 = 1000 x 105/100 = Rs 1050.",
-      "as": "বিক্ৰী মূল্য = ক্ৰয় মূল্য x (১০০ + লাভ%)/১০০ = ১০০০ x ১০৫/১০০ = ১০৫০ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-077",
-    "q": {
-      "en": "An article bought for Rs 200 is sold at a profit of 25%. What is the selling price?",
-      "as": "২০০ টকাত কিনা এটা বস্তু ২৫% লাভত বিক্ৰী কৰা হয়। বিক্ৰী মূল্য কিমান?"
-    },
-    "options": [
-      {
-        "en": "Rs 150",
-        "as": "১৫০ টকা"
-      },
-      {
-        "en": "Rs 250",
-        "as": "২৫০ টকা"
-      },
-      {
-        "en": "Rs 225",
-        "as": "২২৫ টকা"
-      },
-      {
-        "en": "Rs 260",
-        "as": "২৬০ টকা"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Selling price = cost price x (100 + profit%)/100 = 200 x 125/100 = Rs 250.",
-      "as": "বিক্ৰী মূল্য = ক্ৰয় মূল্য x (১০০ + লাভ%)/১০০ = ২০০ x ১২৫/১০০ = ২৫০ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-078",
-    "q": {
-      "en": "An article bought for Rs 500 is sold at a profit of 25%. What is the selling price?",
-      "as": "৫০০ টকাত কিনা এটা বস্তু ২৫% লাভত বিক্ৰী কৰা হয়। বিক্ৰী মূল্য কিমান?"
-    },
-    "options": [
-      {
-        "en": "Rs 375",
-        "as": "৩৭৫ টকা"
-      },
-      {
-        "en": "Rs 525",
-        "as": "৫২৫ টকা"
-      },
-      {
-        "en": "Rs 625",
-        "as": "৬২৫ টকা"
-      },
-      {
-        "en": "Rs 635",
-        "as": "৬৩৫ টকা"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Selling price = cost price x (100 + profit%)/100 = 500 x 125/100 = Rs 625.",
-      "as": "বিক্ৰী মূল্য = ক্ৰয় মূল্য x (১০০ + লাভ%)/১০০ = ৫০০ x ১২৫/১০০ = ৬২৫ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-079",
-    "q": {
-      "en": "An article bought for Rs 1500 is sold at a profit of 15%. What is the selling price?",
-      "as": "১৫০০ টকাত কিনা এটা বস্তু ১৫% লাভত বিক্ৰী কৰা হয়। বিক্ৰী মূল্য কিমান?"
-    },
-    "options": [
-      {
-        "en": "Rs 1275",
-        "as": "১২৭৫ টকা"
-      },
-      {
-        "en": "Rs 1515",
-        "as": "১৫১৫ টকা"
-      },
-      {
-        "en": "Rs 1725",
-        "as": "১৭২৫ টকা"
-      },
-      {
-        "en": "Rs 1735",
-        "as": "১৭৩৫ টকা"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Selling price = cost price x (100 + profit%)/100 = 1500 x 115/100 = Rs 1725.",
-      "as": "বিক্ৰী মূল্য = ক্ৰয় মূল্য x (১০০ + লাভ%)/১০০ = ১৫০০ x ১১৫/১০০ = ১৭২৫ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-080",
-    "q": {
-      "en": "An article bought for Rs 1000 is sold at a profit of 15%. What is the selling price?",
-      "as": "১০০০ টকাত কিনা এটা বস্তু ১৫% লাভত বিক্ৰী কৰা হয়। বিক্ৰী মূল্য কিমান?"
-    },
-    "options": [
-      {
-        "en": "Rs 850",
-        "as": "৮৫০ টকা"
-      },
-      {
-        "en": "Rs 1150",
-        "as": "১১৫০ টকা"
-      },
-      {
-        "en": "Rs 1015",
-        "as": "১০১৫ টকা"
-      },
-      {
-        "en": "Rs 1160",
-        "as": "১১৬০ টকা"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Selling price = cost price x (100 + profit%)/100 = 1000 x 115/100 = Rs 1150.",
-      "as": "বিক্ৰী মূল্য = ক্ৰয় মূল্য x (১০০ + লাভ%)/১০০ = ১০০০ x ১১৫/১০০ = ১১৫০ টকা।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-081",
-    "q": {
-      "en": "A father is 3 times as old as his son. After 10 years, he will be 2 times as old as his son. What is the son's present age?",
-      "as": "এজন পিতৃৰ বয়স তেওঁৰ পুত্ৰৰ ৩ গুণ। ১০ বছৰৰ পিছত তেওঁ পুত্ৰৰ ২ গুণ হ'ব। পুত্ৰৰ বৰ্তমান বয়স কিমান?"
-    },
-    "options": [
-      {
-        "en": "12 years",
-        "as": "১২ বছৰ"
-      },
-      {
-        "en": "10 years",
-        "as": "১০ বছৰ"
-      },
-      {
-        "en": "8 years",
-        "as": "৮ বছৰ"
-      },
-      {
-        "en": "15 years",
-        "as": "১৫ বছৰ"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Let the son be x. Then 3x + 10 = 2(x + 10), so 3x + 10 = 2x + 20, giving x = 10. The son is 10 years old.",
-      "as": "পুত্ৰৰ বয়স x ধৰা হওক। তেন্তে ৩x + ১০ = ২(x + ১০), সেয়ে x = ১০। পুত্ৰৰ বয়স ১০ বছৰ।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-082",
-    "q": {
-      "en": "A father is 4 times as old as his son. After 5 years, he will be 3 times as old as his son. What is the son's present age?",
-      "as": "এজন পিতৃৰ বয়স তেওঁৰ পুত্ৰৰ ৪ গুণ। ৫ বছৰৰ পিছত তেওঁ পুত্ৰৰ ৩ গুণ হ'ব। পুত্ৰৰ বৰ্তমান বয়স কিমান?"
-    },
-    "options": [
-      {
-        "en": "12 years",
-        "as": "১২ বছৰ"
-      },
-      {
-        "en": "8 years",
-        "as": "৮ বছৰ"
-      },
-      {
-        "en": "15 years",
-        "as": "১৫ বছৰ"
-      },
-      {
-        "en": "10 years",
-        "as": "১০ বছৰ"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Let the son be x. Then 4x + 5 = 3(x + 5), so 4x + 5 = 3x + 15, giving x = 10. The son is 10 years old.",
-      "as": "পুত্ৰৰ বয়স x ধৰা হওক। তেন্তে ৪x + ৫ = ৩(x + ৫), সেয়ে x = ১০। পুত্ৰৰ বয়স ১০ বছৰ।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-083",
-    "q": {
-      "en": "A father is 5 times as old as his son. After 10 years, he will be 3 times as old as his son. What is the son's present age?",
-      "as": "এজন পিতৃৰ বয়স তেওঁৰ পুত্ৰৰ ৫ গুণ। ১০ বছৰৰ পিছত তেওঁ পুত্ৰৰ ৩ গুণ হ'ব। পুত্ৰৰ বৰ্তমান বয়স কিমান?"
-    },
-    "options": [
-      {
-        "en": "12 years",
-        "as": "১২ বছৰ"
-      },
-      {
-        "en": "10 years",
-        "as": "১০ বছৰ"
-      },
-      {
-        "en": "8 years",
-        "as": "৮ বছৰ"
-      },
-      {
-        "en": "15 years",
-        "as": "১৫ বছৰ"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Let the son be x. Then 5x + 10 = 3(x + 10), so 5x + 10 = 3x + 30, giving x = 10. The son is 10 years old.",
-      "as": "পুত্ৰৰ বয়স x ধৰা হওক। তেন্তে ৫x + ১০ = ৩(x + ১০), সেয়ে x = ১০। পুত্ৰৰ বয়স ১০ বছৰ।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-084",
-    "q": {
-      "en": "A father is 3 times as old as his son. After 20 years, he will be 2 times as old as his son. What is the son's present age?",
-      "as": "এজন পিতৃৰ বয়স তেওঁৰ পুত্ৰৰ ৩ গুণ। ২০ বছৰৰ পিছত তেওঁ পুত্ৰৰ ২ গুণ হ'ব। পুত্ৰৰ বৰ্তমান বয়স কিমান?"
-    },
-    "options": [
-      {
-        "en": "20 years",
-        "as": "২০ বছৰ"
-      },
-      {
-        "en": "22 years",
-        "as": "২২ বছৰ"
-      },
-      {
-        "en": "18 years",
-        "as": "১৮ বছৰ"
-      },
-      {
-        "en": "25 years",
-        "as": "২৫ বছৰ"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Let the son be x. Then 3x + 20 = 2(x + 20), so 3x + 20 = 2x + 40, giving x = 20. The son is 20 years old.",
-      "as": "পুত্ৰৰ বয়স x ধৰা হওক। তেন্তে ৩x + ২০ = ২(x + ২০), সেয়ে x = ২০। পুত্ৰৰ বয়স ২০ বছৰ।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-085",
-    "q": {
-      "en": "A father is 4 times as old as his son. After 10 years, he will be 3 times as old as his son. What is the son's present age?",
-      "as": "এজন পিতৃৰ বয়স তেওঁৰ পুত্ৰৰ ৪ গুণ। ১০ বছৰৰ পিছত তেওঁ পুত্ৰৰ ৩ গুণ হ'ব। পুত্ৰৰ বৰ্তমান বয়স কিমান?"
-    },
-    "options": [
-      {
-        "en": "20 years",
-        "as": "২০ বছৰ"
-      },
-      {
-        "en": "22 years",
-        "as": "২২ বছৰ"
-      },
-      {
-        "en": "18 years",
-        "as": "১৮ বছৰ"
-      },
-      {
-        "en": "25 years",
-        "as": "২৫ বছৰ"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Let the son be x. Then 4x + 10 = 3(x + 10), so 4x + 10 = 3x + 30, giving x = 20. The son is 20 years old.",
-      "as": "পুত্ৰৰ বয়স x ধৰা হওক। তেন্তে ৪x + ১০ = ৩(x + ১০), সেয়ে x = ২০। পুত্ৰৰ বয়স ২০ বছৰ।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-086",
-    "q": {
-      "en": "A father is 3 times as old as his son. After 8 years, he will be 2 times as old as his son. What is the son's present age?",
-      "as": "এজন পিতৃৰ বয়স তেওঁৰ পুত্ৰৰ ৩ গুণ। ৮ বছৰৰ পিছত তেওঁ পুত্ৰৰ ২ গুণ হ'ব। পুত্ৰৰ বৰ্তমান বয়স কিমান?"
-    },
-    "options": [
-      {
-        "en": "10 years",
-        "as": "১০ বছৰ"
-      },
-      {
-        "en": "6 years",
-        "as": "৬ বছৰ"
-      },
-      {
-        "en": "8 years",
-        "as": "৮ বছৰ"
-      },
-      {
-        "en": "13 years",
-        "as": "১৩ বছৰ"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Let the son be x. Then 3x + 8 = 2(x + 8), so 3x + 8 = 2x + 16, giving x = 8. The son is 8 years old.",
-      "as": "পুত্ৰৰ বয়স x ধৰা হওক। তেন্তে ৩x + ৮ = ২(x + ৮), সেয়ে x = ৮। পুত্ৰৰ বয়স ৮ বছৰ।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-087",
-    "q": {
-      "en": "A father is 4 times as old as his son. After 8 years, he will be 3 times as old as his son. What is the son's present age?",
-      "as": "এজন পিতৃৰ বয়স তেওঁৰ পুত্ৰৰ ৪ গুণ। ৮ বছৰৰ পিছত তেওঁ পুত্ৰৰ ৩ গুণ হ'ব। পুত্ৰৰ বৰ্তমান বয়স কিমান?"
-    },
-    "options": [
-      {
-        "en": "18 years",
-        "as": "১৮ বছৰ"
-      },
-      {
-        "en": "14 years",
-        "as": "১৪ বছৰ"
-      },
-      {
-        "en": "21 years",
-        "as": "২১ বছৰ"
-      },
-      {
-        "en": "16 years",
-        "as": "১৬ বছৰ"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Let the son be x. Then 4x + 8 = 3(x + 8), so 4x + 8 = 3x + 24, giving x = 16. The son is 16 years old.",
-      "as": "পুত্ৰৰ বয়স x ধৰা হওক। তেন্তে ৪x + ৮ = ৩(x + ৮), সেয়ে x = ১৬। পুত্ৰৰ বয়স ১৬ বছৰ।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-088",
-    "q": {
-      "en": "A father is 3 times as old as his son. After 15 years, he will be 2 times as old as his son. What is the son's present age?",
-      "as": "এজন পিতৃৰ বয়স তেওঁৰ পুত্ৰৰ ৩ গুণ। ১৫ বছৰৰ পিছত তেওঁ পুত্ৰৰ ২ গুণ হ'ব। পুত্ৰৰ বৰ্তমান বয়স কিমান?"
-    },
-    "options": [
-      {
-        "en": "15 years",
-        "as": "১৫ বছৰ"
-      },
-      {
-        "en": "17 years",
-        "as": "১৭ বছৰ"
-      },
-      {
-        "en": "13 years",
-        "as": "১৩ বছৰ"
-      },
-      {
-        "en": "20 years",
-        "as": "২০ বছৰ"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Let the son be x. Then 3x + 15 = 2(x + 15), so 3x + 15 = 2x + 30, giving x = 15. The son is 15 years old.",
-      "as": "পুত্ৰৰ বয়স x ধৰা হওক। তেন্তে ৩x + ১৫ = ২(x + ১৫), সেয়ে x = ১৫। পুত্ৰৰ বয়স ১৫ বছৰ।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-089",
-    "q": {
-      "en": "A father is 5 times as old as his son. After 5 years, he will be 3 times as old as his son. What is the son's present age?",
-      "as": "এজন পিতৃৰ বয়স তেওঁৰ পুত্ৰৰ ৫ গুণ। ৫ বছৰৰ পিছত তেওঁ পুত্ৰৰ ৩ গুণ হ'ব। পুত্ৰৰ বৰ্তমান বয়স কিমান?"
-    },
-    "options": [
-      {
-        "en": "7 years",
-        "as": "৭ বছৰ"
-      },
-      {
-        "en": "5 years",
-        "as": "৫ বছৰ"
-      },
-      {
-        "en": "3 years",
-        "as": "৩ বছৰ"
-      },
-      {
-        "en": "10 years",
-        "as": "১০ বছৰ"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Let the son be x. Then 5x + 5 = 3(x + 5), so 5x + 5 = 3x + 15, giving x = 5. The son is 5 years old.",
-      "as": "পুত্ৰৰ বয়স x ধৰা হওক। তেন্তে ৫x + ৫ = ৩(x + ৫), সেয়ে x = ৫। পুত্ৰৰ বয়স ৫ বছৰ।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-090",
-    "q": {
-      "en": "A father is 3 times as old as his son. After 12 years, he will be 2 times as old as his son. What is the son's present age?",
-      "as": "এজন পিতৃৰ বয়স তেওঁৰ পুত্ৰৰ ৩ গুণ। ১২ বছৰৰ পিছত তেওঁ পুত্ৰৰ ২ গুণ হ'ব। পুত্ৰৰ বৰ্তমান বয়স কিমান?"
-    },
-    "options": [
-      {
-        "en": "14 years",
-        "as": "১৪ বছৰ"
-      },
-      {
-        "en": "10 years",
-        "as": "১০ বছৰ"
-      },
-      {
-        "en": "17 years",
-        "as": "১৭ বছৰ"
-      },
-      {
-        "en": "12 years",
-        "as": "১২ বছৰ"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Let the son be x. Then 3x + 12 = 2(x + 12), so 3x + 12 = 2x + 24, giving x = 12. The son is 12 years old.",
-      "as": "পুত্ৰৰ বয়স x ধৰা হওক। তেন্তে ৩x + ১২ = ২(x + ১২), সেয়ে x = ১২। পুত্ৰৰ বয়স ১২ বছৰ।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-091",
-    "q": {
-      "en": "A tank is 5/8 full. Adding 45 litres fills it completely. What is the capacity of the tank?",
-      "as": "এটা টেংক ৫/৮ অংশ পূৰ্ণ। ৪৫ লিটাৰ যোগ কৰিলে ই সম্পূৰ্ণৰূপে পূৰ হয়। টেংকটোৰ ধাৰণক্ষমতা কিমান?"
-    },
-    "options": [
-      {
-        "en": "72 litres",
-        "as": "৭২ লিটাৰ"
-      },
-      {
-        "en": "165 litres",
-        "as": "১৬৫ লিটাৰ"
-      },
-      {
-        "en": "120 litres",
-        "as": "১২০ লিটাৰ"
-      },
-      {
-        "en": "75 litres",
-        "as": "৭৫ লিটাৰ"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "The empty part is 3/8 of the capacity. So 3/8 of C = 45, giving C = 45 x 8/3 = 120 litres.",
-      "as": "খালী অংশ ধাৰণক্ষমতাৰ ৩/৮। সেয়ে Cৰ ৩/৮ = ৪৫, সেয়ে C = ৪৫ x ৮/৩ = ১২০ লিটাৰ।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-092",
-    "q": {
-      "en": "A tank is 1/4 full. Adding 30 litres fills it completely. What is the capacity of the tank?",
-      "as": "এটা টেংক ১/৪ অংশ পূৰ্ণ। ৩০ লিটাৰ যোগ কৰিলে ই সম্পূৰ্ণৰূপে পূৰ হয়। টেংকটোৰ ধাৰণক্ষমতা কিমান?"
-    },
-    "options": [
-      {
-        "en": "120 litres",
-        "as": "১২০ লিটাৰ"
-      },
-      {
-        "en": "70 litres",
-        "as": "৭০ লিটাৰ"
-      },
-      {
-        "en": "40 litres",
-        "as": "৪০ লিটাৰ"
-      },
-      {
-        "en": "10 litres",
-        "as": "১০ লিটাৰ"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "The empty part is 3/4 of the capacity. So 3/4 of C = 30, giving C = 30 x 4/3 = 40 litres.",
-      "as": "খালী অংশ ধাৰণক্ষমতাৰ ৩/৪। সেয়ে Cৰ ৩/৪ = ৩০, সেয়ে C = ৩০ x ৪/৩ = ৪০ লিটাৰ।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-093",
-    "q": {
-      "en": "A tank is 1/5 full. Adding 48 litres fills it completely. What is the capacity of the tank?",
-      "as": "এটা টেংক ১/৫ অংশ পূৰ্ণ। ৪৮ লিটাৰ যোগ কৰিলে ই সম্পূৰ্ণৰূপে পূৰ হয়। টেংকটোৰ ধাৰণক্ষমতা কিমান?"
-    },
-    "options": [
-      {
-        "en": "240 litres",
-        "as": "২৪০ লিটাৰ"
-      },
-      {
-        "en": "60 litres",
-        "as": "৬০ লিটাৰ"
-      },
-      {
-        "en": "108 litres",
-        "as": "১০৮ লিটাৰ"
-      },
-      {
-        "en": "12 litres",
-        "as": "১২ লিটাৰ"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "The empty part is 4/5 of the capacity. So 4/5 of C = 48, giving C = 48 x 5/4 = 60 litres.",
-      "as": "খালী অংশ ধাৰণক্ষমতাৰ ৪/৫। সেয়ে Cৰ ৪/৫ = ৪৮, সেয়ে C = ৪৮ x ৫/৪ = ৬০ লিটাৰ।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-094",
-    "q": {
-      "en": "A tank is 3/8 full. Adding 60 litres fills it completely. What is the capacity of the tank?",
-      "as": "এটা টেংক ৩/৮ অংশ পূৰ্ণ। ৬০ লিটাৰ যোগ কৰিলে ই সম্পূৰ্ণৰূপে পূৰ হয়। টেংকটোৰ ধাৰণক্ষমতা কিমান?"
-    },
-    "options": [
-      {
-        "en": "160 litres",
-        "as": "১৬০ লিটাৰ"
-      },
-      {
-        "en": "96 litres",
-        "as": "৯৬ লিটাৰ"
-      },
-      {
-        "en": "156 litres",
-        "as": "১৫৬ লিটাৰ"
-      },
-      {
-        "en": "36 litres",
-        "as": "৩৬ লিটাৰ"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "The empty part is 5/8 of the capacity. So 5/8 of C = 60, giving C = 60 x 8/5 = 96 litres.",
-      "as": "খালী অংশ ধাৰণক্ষমতাৰ ৫/৮। সেয়ে Cৰ ৫/৮ = ৬০, সেয়ে C = ৬০ x ৮/৫ = ৯৬ লিটাৰ।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-095",
-    "q": {
-      "en": "A tank is 1/5 full. Adding 40 litres fills it completely. What is the capacity of the tank?",
-      "as": "এটা টেংক ১/৫ অংশ পূৰ্ণ। ৪০ লিটাৰ যোগ কৰিলে ই সম্পূৰ্ণৰূপে পূৰ হয়। টেংকটোৰ ধাৰণক্ষমতা কিমান?"
-    },
-    "options": [
-      {
-        "en": "200 litres",
-        "as": "২০০ লিটাৰ"
-      },
-      {
-        "en": "50 litres",
-        "as": "৫০ লিটাৰ"
-      },
-      {
-        "en": "90 litres",
-        "as": "৯০ লিটাৰ"
-      },
-      {
-        "en": "10 litres",
-        "as": "১০ লিটাৰ"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "The empty part is 4/5 of the capacity. So 4/5 of C = 40, giving C = 40 x 5/4 = 50 litres.",
-      "as": "খালী অংশ ধাৰণক্ষমতাৰ ৪/৫। সেয়ে Cৰ ৪/৫ = ৪০, সেয়ে C = ৪০ x ৫/৪ = ৫০ লিটাৰ।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-096",
-    "q": {
-      "en": "A tank is 3/8 full. Adding 50 litres fills it completely. What is the capacity of the tank?",
-      "as": "এটা টেংক ৩/৮ অংশ পূৰ্ণ। ৫০ লিটাৰ যোগ কৰিলে ই সম্পূৰ্ণৰূপে পূৰ হয়। টেংকটোৰ ধাৰণক্ষমতা কিমান?"
-    },
-    "options": [
-      {
-        "en": "133 litres",
-        "as": "১৩৩ লিটাৰ"
-      },
-      {
-        "en": "130 litres",
-        "as": "১৩০ লিটাৰ"
-      },
-      {
-        "en": "30 litres",
-        "as": "৩০ লিটাৰ"
-      },
-      {
-        "en": "80 litres",
-        "as": "৮০ লিটাৰ"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "The empty part is 5/8 of the capacity. So 5/8 of C = 50, giving C = 50 x 8/5 = 80 litres.",
-      "as": "খালী অংশ ধাৰণক্ষমতাৰ ৫/৮। সেয়ে Cৰ ৫/৮ = ৫০, সেয়ে C = ৫০ x ৮/৫ = ৮০ লিটাৰ।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-097",
-    "q": {
-      "en": "A tank is 1/3 full. Adding 20 litres fills it completely. What is the capacity of the tank?",
-      "as": "এটা টেংক ১/৩ অংশ পূৰ্ণ। ২০ লিটাৰ যোগ কৰিলে ই সম্পূৰ্ণৰূপে পূৰ হয়। টেংকটোৰ ধাৰণক্ষমতা কিমান?"
-    },
-    "options": [
-      {
-        "en": "60 litres",
-        "as": "৬০ লিটাৰ"
-      },
-      {
-        "en": "50 litres",
-        "as": "৫০ লিটাৰ"
-      },
-      {
-        "en": "10 litres",
-        "as": "১০ লিটাৰ"
-      },
-      {
-        "en": "30 litres",
-        "as": "৩০ লিটাৰ"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "The empty part is 2/3 of the capacity. So 2/3 of C = 20, giving C = 20 x 3/2 = 30 litres.",
-      "as": "খালী অংশ ধাৰণক্ষমতাৰ ২/৩। সেয়ে Cৰ ২/৩ = ২০, সেয়ে C = ২০ x ৩/২ = ৩০ লিটাৰ।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-098",
-    "q": {
-      "en": "A tank is 3/5 full. Adding 20 litres fills it completely. What is the capacity of the tank?",
-      "as": "এটা টেংক ৩/৫ অংশ পূৰ্ণ। ২০ লিটাৰ যোগ কৰিলে ই সম্পূৰ্ণৰূপে পূৰ হয়। টেংকটোৰ ধাৰণক্ষমতা কিমান?"
-    },
-    "options": [
-      {
-        "en": "33 litres",
-        "as": "৩৩ লিটাৰ"
-      },
-      {
-        "en": "50 litres",
-        "as": "৫০ লিটাৰ"
-      },
-      {
-        "en": "70 litres",
-        "as": "৭০ লিটাৰ"
-      },
-      {
-        "en": "30 litres",
-        "as": "৩০ লিটাৰ"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "The empty part is 2/5 of the capacity. So 2/5 of C = 20, giving C = 20 x 5/2 = 50 litres.",
-      "as": "খালী অংশ ধাৰণক্ষমতাৰ ২/৫। সেয়ে Cৰ ২/৫ = ২০, সেয়ে C = ২০ x ৫/২ = ৫০ লিটাৰ।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-099",
-    "q": {
-      "en": "A tank is 5/8 full. Adding 30 litres fills it completely. What is the capacity of the tank?",
-      "as": "এটা টেংক ৫/৮ অংশ পূৰ্ণ। ৩০ লিটাৰ যোগ কৰিলে ই সম্পূৰ্ণৰূপে পূৰ হয়। টেংকটোৰ ধাৰণক্ষমতা কিমান?"
-    },
-    "options": [
-      {
-        "en": "48 litres",
-        "as": "৪৮ লিটাৰ"
-      },
-      {
-        "en": "110 litres",
-        "as": "১১০ লিটাৰ"
-      },
-      {
-        "en": "80 litres",
-        "as": "৮০ লিটাৰ"
-      },
-      {
-        "en": "50 litres",
-        "as": "৫০ লিটাৰ"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "The empty part is 3/8 of the capacity. So 3/8 of C = 30, giving C = 30 x 8/3 = 80 litres.",
-      "as": "খালী অংশ ধাৰণক্ষমতাৰ ৩/৮। সেয়ে Cৰ ৩/৮ = ৩০, সেয়ে C = ৩০ x ৮/৩ = ৮০ লিটাৰ।"
-    }
-  },
-  {
-    "id": "arithmetic-reasoning-100",
-    "q": {
-      "en": "A tank is 2/3 full. Adding 12 litres fills it completely. What is the capacity of the tank?",
-      "as": "এটা টেংক ২/৩ অংশ পূৰ্ণ। ১২ লিটাৰ যোগ কৰিলে ই সম্পূৰ্ণৰূপে পূৰ হয়। টেংকটোৰ ধাৰণক্ষমতা কিমান?"
-    },
-    "options": [
-      {
-        "en": "18 litres",
-        "as": "১৮ লিটাৰ"
-      },
-      {
-        "en": "48 litres",
-        "as": "৪৮ লিটাৰ"
-      },
-      {
-        "en": "24 litres",
-        "as": "২৪ লিটাৰ"
-      },
-      {
-        "en": "36 litres",
-        "as": "৩৬ লিটাৰ"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "The empty part is 1/3 of the capacity. So 1/3 of C = 12, giving C = 12 x 3/1 = 36 litres.",
-      "as": "খালী অংশ ধাৰণক্ষমতাৰ ১/৩। সেয়ে Cৰ ১/৩ = ১২, সেয়ে C = ১২ x ৩/১ = ৩৬ লিটাৰ।"
-    }
-  }
+ {
+  "q": {
+   "en": "If 12 notebooks cost Rs 144, what do 25 notebooks cost?",
+   "as": "১২ টা খাতাৰ মূল্য Rs ১৪৪ হ'লে ২৫ টা খাতাৰ মূল্য কিমান?"
+  },
+  "options": [
+   {
+    "en": "300",
+    "as": "৩০০"
+   },
+   {
+    "en": "288",
+    "as": "২৮৮"
+   },
+   {
+    "en": "312",
+    "as": "৩১২"
+   },
+   {
+    "en": "324",
+    "as": "৩২৪"
+   }
+  ],
+  "correct": 0,
+  "explanation": {
+   "en": "One notebook costs 144 ÷ 12 = Rs 12; 25 notebooks cost 12 × 25 = Rs 300.",
+   "as": "এটা খাতাৰ মূল্য ১৪৪ ÷ ১২ = Rs ১২; ২৫ টা খাতাৰ মূল্য ১২ × ২৫ = Rs ৩০০।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Unitary_method",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_cost"
+  ],
+  "_kind": "arith_cost",
+  "_args": [
+   12,
+   144,
+   25
+  ],
+  "id": "arithmetic-reasoning-001"
+ },
+ {
+  "q": {
+   "en": "If 15 notebooks cost Rs 585, what do 34 notebooks cost?",
+   "as": "১৫ টা খাতাৰ মূল্য Rs ৫৮৫ হ'লে ৩৪ টা খাতাৰ মূল্য কিমান?"
+  },
+  "options": [
+   {
+    "en": "1287",
+    "as": "১২৮৭"
+   },
+   {
+    "en": "1326",
+    "as": "১৩২৬"
+   },
+   {
+    "en": "1365",
+    "as": "১৩৬৫"
+   },
+   {
+    "en": "1404",
+    "as": "১৪০৪"
+   }
+  ],
+  "correct": 1,
+  "explanation": {
+   "en": "One notebook costs 585 ÷ 15 = Rs 39; 34 notebooks cost 39 × 34 = Rs 1326.",
+   "as": "এটা খাতাৰ মূল্য ৫৮৫ ÷ ১৫ = Rs ৩৯; ৩৪ টা খাতাৰ মূল্য ৩৯ × ৩৪ = Rs ১৩২৬।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Unitary_method",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_cost"
+  ],
+  "_kind": "arith_cost",
+  "_args": [
+   15,
+   585,
+   34
+  ],
+  "id": "arithmetic-reasoning-002"
+ },
+ {
+  "q": {
+   "en": "If 8 notebooks cost Rs 96, what do 21 notebooks cost?",
+   "as": "৮ টা খাতাৰ মূল্য Rs ৯৬ হ'লে ২১ টা খাতাৰ মূল্য কিমান?"
+  },
+  "options": [
+   {
+    "en": "240",
+    "as": "২৪০"
+   },
+   {
+    "en": "264",
+    "as": "২৬৪"
+   },
+   {
+    "en": "252",
+    "as": "২৫২"
+   },
+   {
+    "en": "276",
+    "as": "২৭৬"
+   }
+  ],
+  "correct": 2,
+  "explanation": {
+   "en": "One notebook costs 96 ÷ 8 = Rs 12; 21 notebooks cost 12 × 21 = Rs 252.",
+   "as": "এটা খাতাৰ মূল্য ৯৬ ÷ ৮ = Rs ১২; ২১ টা খাতাৰ মূল্য ১২ × ২১ = Rs ২৫২।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Unitary_method",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_cost"
+  ],
+  "_kind": "arith_cost",
+  "_args": [
+   8,
+   96,
+   21
+  ],
+  "id": "arithmetic-reasoning-003"
+ },
+ {
+  "q": {
+   "en": "If 20 notebooks cost Rs 340, what do 17 notebooks cost?",
+   "as": "২০ টা খাতাৰ মূল্য Rs ৩৪০ হ'লে ১৭ টা খাতাৰ মূল্য কিমান?"
+  },
+  "options": [
+   {
+    "en": "272",
+    "as": "২৭২"
+   },
+   {
+    "en": "306",
+    "as": "৩০৬"
+   },
+   {
+    "en": "323",
+    "as": "৩২৩"
+   },
+   {
+    "en": "289",
+    "as": "২৮৯"
+   }
+  ],
+  "correct": 3,
+  "explanation": {
+   "en": "One notebook costs 340 ÷ 20 = Rs 17; 17 notebooks cost 17 × 17 = Rs 289.",
+   "as": "এটা খাতাৰ মূল্য ৩৪০ ÷ ২০ = Rs ১৭; ১৭ টা খাতাৰ মূল্য ১৭ × ১৭ = Rs ২৮৯।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Unitary_method",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_cost"
+  ],
+  "_kind": "arith_cost",
+  "_args": [
+   20,
+   340,
+   17
+  ],
+  "id": "arithmetic-reasoning-004"
+ },
+ {
+  "q": {
+   "en": "If 6 notebooks cost Rs 90, what do 13 notebooks cost?",
+   "as": "৬ টা খাতাৰ মূল্য Rs ৯০ হ'লে ১৩ টা খাতাৰ মূল্য কিমান?"
+  },
+  "options": [
+   {
+    "en": "195",
+    "as": "১৯৫"
+   },
+   {
+    "en": "180",
+    "as": "১৮০"
+   },
+   {
+    "en": "210",
+    "as": "২১০"
+   },
+   {
+    "en": "225",
+    "as": "২২৫"
+   }
+  ],
+  "correct": 0,
+  "explanation": {
+   "en": "One notebook costs 90 ÷ 6 = Rs 15; 13 notebooks cost 15 × 13 = Rs 195.",
+   "as": "এটা খাতাৰ মূল্য ৯০ ÷ ৬ = Rs ১৫; ১৩ টা খাতাৰ মূল্য ১৫ × ১৩ = Rs ১৯৫।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Unitary_method",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_cost"
+  ],
+  "_kind": "arith_cost",
+  "_args": [
+   6,
+   90,
+   13
+  ],
+  "id": "arithmetic-reasoning-005"
+ },
+ {
+  "q": {
+   "en": "If 18 notebooks cost Rs 630, what do 25 notebooks cost?",
+   "as": "১৮ টা খাতাৰ মূল্য Rs ৬৩০ হ'লে ২৫ টা খাতাৰ মূল্য কিমান?"
+  },
+  "options": [
+   {
+    "en": "840",
+    "as": "৮৪০"
+   },
+   {
+    "en": "875",
+    "as": "৮৭৫"
+   },
+   {
+    "en": "910",
+    "as": "৯১০"
+   },
+   {
+    "en": "945",
+    "as": "৯৪৫"
+   }
+  ],
+  "correct": 1,
+  "explanation": {
+   "en": "One notebook costs 630 ÷ 18 = Rs 35; 25 notebooks cost 35 × 25 = Rs 875.",
+   "as": "এটা খাতাৰ মূল্য ৬৩০ ÷ ১৮ = Rs ৩৫; ২৫ টা খাতাৰ মূল্য ৩৫ × ২৫ = Rs ৮৭৫।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Unitary_method",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_cost"
+  ],
+  "_kind": "arith_cost",
+  "_args": [
+   18,
+   630,
+   25
+  ],
+  "id": "arithmetic-reasoning-006"
+ },
+ {
+  "q": {
+   "en": "Rs 153 is divided among A, B and C in the ratio 2:3:4. What is A's share?",
+   "as": "Rs ১৫৩ ক A, B আৰু C ৰ মাজত ২:৩:৪ অনুপাতত ভাগ কৰা হ'ল। A ৰ অংশ কিমান?"
+  },
+  "options": [
+   {
+    "en": "51",
+    "as": "৫১"
+   },
+   {
+    "en": "68",
+    "as": "৬৮"
+   },
+   {
+    "en": "34",
+    "as": "৩৪"
+   },
+   {
+    "en": "153",
+    "as": "১৫৩"
+   }
+  ],
+  "correct": 2,
+  "explanation": {
+   "en": "Total parts = 2+3+4 = 9; one part = 153 ÷ 9 = 17; A's share = 2 × 17 = Rs 34.",
+   "as": "মুঠ অংশ = ২+৩+৪ = ৯; এটা অংশ = ১৫৩ ÷ ৯ = ১৭; A ৰ অংশ = ২ × ১৭ = Rs ৩৪।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Ratio",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_ratio"
+  ],
+  "_kind": "arith_ratio",
+  "_args": [
+   153,
+   2,
+   3,
+   4
+  ],
+  "id": "arithmetic-reasoning-007"
+ },
+ {
+  "q": {
+   "en": "Rs 560 is divided among A, B and C in the ratio 4:1:2. What is A's share?",
+   "as": "Rs ৫৬০ ক A, B আৰু C ৰ মাজত ৪:১:২ অনুপাতত ভাগ কৰা হ'ল। A ৰ অংশ কিমান?"
+  },
+  "options": [
+   {
+    "en": "80",
+    "as": "৮০"
+   },
+   {
+    "en": "160",
+    "as": "১৬০"
+   },
+   {
+    "en": "560",
+    "as": "৫৬০"
+   },
+   {
+    "en": "320",
+    "as": "৩২০"
+   }
+  ],
+  "correct": 3,
+  "explanation": {
+   "en": "Total parts = 4+1+2 = 7; one part = 560 ÷ 7 = 80; A's share = 4 × 80 = Rs 320.",
+   "as": "মুঠ অংশ = ৪+১+২ = ৭; এটা অংশ = ৫৬০ ÷ ৭ = ৮০; A ৰ অংশ = ৪ × ৮০ = Rs ৩২০।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Ratio",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_ratio"
+  ],
+  "_kind": "arith_ratio",
+  "_args": [
+   560,
+   4,
+   1,
+   2
+  ],
+  "id": "arithmetic-reasoning-008"
+ },
+ {
+  "q": {
+   "en": "Rs 112 is divided among A, B and C in the ratio 4:1:3. What is A's share?",
+   "as": "Rs ১১২ ক A, B আৰু C ৰ মাজত ৪:১:৩ অনুপাতত ভাগ কৰা হ'ল। A ৰ অংশ কিমান?"
+  },
+  "options": [
+   {
+    "en": "56",
+    "as": "৫৬"
+   },
+   {
+    "en": "14",
+    "as": "১৪"
+   },
+   {
+    "en": "42",
+    "as": "৪২"
+   },
+   {
+    "en": "112",
+    "as": "১১২"
+   }
+  ],
+  "correct": 0,
+  "explanation": {
+   "en": "Total parts = 4+1+3 = 8; one part = 112 ÷ 8 = 14; A's share = 4 × 14 = Rs 56.",
+   "as": "মুঠ অংশ = ৪+১+৩ = ৮; এটা অংশ = ১১২ ÷ ৮ = ১৪; A ৰ অংশ = ৪ × ১৪ = Rs ৫৬।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Ratio",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_ratio"
+  ],
+  "_kind": "arith_ratio",
+  "_args": [
+   112,
+   4,
+   1,
+   3
+  ],
+  "id": "arithmetic-reasoning-009"
+ },
+ {
+  "q": {
+   "en": "Rs 590 is divided among A, B and C in the ratio 1:5:4. What is A's share?",
+   "as": "Rs ৫৯০ ক A, B আৰু C ৰ মাজত ১:৫:৪ অনুপাতত ভাগ কৰা হ'ল। A ৰ অংশ কিমান?"
+  },
+  "options": [
+   {
+    "en": "295",
+    "as": "২৯৫"
+   },
+   {
+    "en": "59",
+    "as": "৫৯"
+   },
+   {
+    "en": "236",
+    "as": "২৩৬"
+   },
+   {
+    "en": "590",
+    "as": "৫৯০"
+   }
+  ],
+  "correct": 1,
+  "explanation": {
+   "en": "Total parts = 1+5+4 = 10; one part = 590 ÷ 10 = 59; A's share = 1 × 59 = Rs 59.",
+   "as": "মুঠ অংশ = ১+৫+৪ = ১০; এটা অংশ = ৫৯০ ÷ ১০ = ৫৯; A ৰ অংশ = ১ × ৫৯ = Rs ৫৯।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Ratio",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_ratio"
+  ],
+  "_kind": "arith_ratio",
+  "_args": [
+   590,
+   1,
+   5,
+   4
+  ],
+  "id": "arithmetic-reasoning-010"
+ },
+ {
+  "q": {
+   "en": "Rs 576 is divided among A, B and C in the ratio 3:5:4. What is A's share?",
+   "as": "Rs ৫৭৬ ক A, B আৰু C ৰ মাজত ৩:৫:৪ অনুপাতত ভাগ কৰা হ'ল। A ৰ অংশ কিমান?"
+  },
+  "options": [
+   {
+    "en": "240",
+    "as": "২৪০"
+   },
+   {
+    "en": "192",
+    "as": "১৯২"
+   },
+   {
+    "en": "144",
+    "as": "১৪৪"
+   },
+   {
+    "en": "576",
+    "as": "৫৭৬"
+   }
+  ],
+  "correct": 2,
+  "explanation": {
+   "en": "Total parts = 3+5+4 = 12; one part = 576 ÷ 12 = 48; A's share = 3 × 48 = Rs 144.",
+   "as": "মুঠ অংশ = ৩+৫+৪ = ১২; এটা অংশ = ৫৭৬ ÷ ১২ = ৪৮; A ৰ অংশ = ৩ × ৪৮ = Rs ১৪৪।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Ratio",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_ratio"
+  ],
+  "_kind": "arith_ratio",
+  "_args": [
+   576,
+   3,
+   5,
+   4
+  ],
+  "id": "arithmetic-reasoning-011"
+ },
+ {
+  "q": {
+   "en": "Rs 720 is divided among A, B and C in the ratio 2:3:5. What is A's share?",
+   "as": "Rs ৭২০ ক A, B আৰু C ৰ মাজত ২:৩:৫ অনুপাতত ভাগ কৰা হ'ল। A ৰ অংশ কিমান?"
+  },
+  "options": [
+   {
+    "en": "216",
+    "as": "২১৬"
+   },
+   {
+    "en": "360",
+    "as": "৩৬০"
+   },
+   {
+    "en": "720",
+    "as": "৭২০"
+   },
+   {
+    "en": "144",
+    "as": "১৪৪"
+   }
+  ],
+  "correct": 3,
+  "explanation": {
+   "en": "Total parts = 2+3+5 = 10; one part = 720 ÷ 10 = 72; A's share = 2 × 72 = Rs 144.",
+   "as": "মুঠ অংশ = ২+৩+৫ = ১০; এটা অংশ = ৭২০ ÷ ১০ = ৭২; A ৰ অংশ = ২ × ৭২ = Rs ১৪৪।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Ratio",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_ratio"
+  ],
+  "_kind": "arith_ratio",
+  "_args": [
+   720,
+   2,
+   3,
+   5
+  ],
+  "id": "arithmetic-reasoning-012"
+ },
+ {
+  "q": {
+   "en": "The average of five numbers is 35. Four of them are 30, 44, 24 and 45. What is the fifth number?",
+   "as": "পাঁচটা সংখ্যাৰ গড় ৩৫। তাৰ চাৰিটা ৩০, ৪৪, ২৪ আৰু ৪৫। পঞ্চম সংখ্যাটো কিমান?"
+  },
+  "options": [
+   {
+    "en": "32",
+    "as": "৩২"
+   },
+   {
+    "en": "42",
+    "as": "৪২"
+   },
+   {
+    "en": "22",
+    "as": "২২"
+   },
+   {
+    "en": "37",
+    "as": "৩৭"
+   }
+  ],
+  "correct": 0,
+  "explanation": {
+   "en": "Sum of five numbers = 5 × 35 = 175; given sum = 143; fifth = 175 − 143 = 32.",
+   "as": "পাঁচটা সংখ্যাৰ যোগফল = ৫ × ৩৫ = ১৭৫; দিয়া সংখ্যাৰ যোগফল = ১৪৩; পঞ্চম = ১৭৫ − ১৪৩ = ৩২।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Average",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_average"
+  ],
+  "_kind": "arith_average",
+  "_args": [
+   30,
+   44,
+   24,
+   45,
+   35
+  ],
+  "id": "arithmetic-reasoning-013"
+ },
+ {
+  "q": {
+   "en": "The average of five numbers is 20. Four of them are 12, 18, 20 and 30. What is the fifth number?",
+   "as": "পাঁচটা সংখ্যাৰ গড় ২০। তাৰ চাৰিটা ১২, ১৮, ২০ আৰু ৩০। পঞ্চম সংখ্যাটো কিমান?"
+  },
+  "options": [
+   {
+    "en": "30",
+    "as": "৩০"
+   },
+   {
+    "en": "20",
+    "as": "২০"
+   },
+   {
+    "en": "10",
+    "as": "১০"
+   },
+   {
+    "en": "25",
+    "as": "২৫"
+   }
+  ],
+  "correct": 1,
+  "explanation": {
+   "en": "Sum of five numbers = 5 × 20 = 100; given sum = 80; fifth = 100 − 80 = 20.",
+   "as": "পাঁচটা সংখ্যাৰ যোগফল = ৫ × ২০ = ১০০; দিয়া সংখ্যাৰ যোগফল = ৮০; পঞ্চম = ১০০ − ৮০ = ২০।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Average",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_average"
+  ],
+  "_kind": "arith_average",
+  "_args": [
+   12,
+   18,
+   20,
+   30,
+   20
+  ],
+  "id": "arithmetic-reasoning-014"
+ },
+ {
+  "q": {
+   "en": "The average of five numbers is 40. Four of them are 25, 35, 45 and 55. What is the fifth number?",
+   "as": "পাঁচটা সংখ্যাৰ গড় ৪০। তাৰ চাৰিটা ২৫, ৩৫, ৪৫ আৰু ৫৫। পঞ্চম সংখ্যাটো কিমান?"
+  },
+  "options": [
+   {
+    "en": "50",
+    "as": "৫০"
+   },
+   {
+    "en": "30",
+    "as": "৩০"
+   },
+   {
+    "en": "40",
+    "as": "৪০"
+   },
+   {
+    "en": "45",
+    "as": "৪৫"
+   }
+  ],
+  "correct": 2,
+  "explanation": {
+   "en": "Sum of five numbers = 5 × 40 = 200; given sum = 160; fifth = 200 − 160 = 40.",
+   "as": "পাঁচটা সংখ্যাৰ যোগফল = ৫ × ৪০ = ২০০; দিয়া সংখ্যাৰ যোগফল = ১৬০; পঞ্চম = ২০০ − ১৬০ = ৪০।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Average",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_average"
+  ],
+  "_kind": "arith_average",
+  "_args": [
+   25,
+   35,
+   45,
+   55,
+   40
+  ],
+  "id": "arithmetic-reasoning-015"
+ },
+ {
+  "q": {
+   "en": "The average of five numbers is 18. Four of them are 8, 14, 22 and 26. What is the fifth number?",
+   "as": "পাঁচটা সংখ্যাৰ গড় ১৮। তাৰ চাৰিটা ৮, ১৪, ২২ আৰু ২৬। পঞ্চম সংখ্যাটো কিমান?"
+  },
+  "options": [
+   {
+    "en": "30",
+    "as": "৩০"
+   },
+   {
+    "en": "10",
+    "as": "১০"
+   },
+   {
+    "en": "25",
+    "as": "২৫"
+   },
+   {
+    "en": "20",
+    "as": "২০"
+   }
+  ],
+  "correct": 3,
+  "explanation": {
+   "en": "Sum of five numbers = 5 × 18 = 90; given sum = 70; fifth = 90 − 70 = 20.",
+   "as": "পাঁচটা সংখ্যাৰ যোগফল = ৫ × ১৮ = ৯০; দিয়া সংখ্যাৰ যোগফল = ৭০; পঞ্চম = ৯০ − ৭০ = ২০।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Average",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_average"
+  ],
+  "_kind": "arith_average",
+  "_args": [
+   8,
+   14,
+   22,
+   26,
+   18
+  ],
+  "id": "arithmetic-reasoning-016"
+ },
+ {
+  "q": {
+   "en": "The average of five numbers is 56. Four of them are 40, 50, 60 and 70. What is the fifth number?",
+   "as": "পাঁচটা সংখ্যাৰ গড় ৫৬। তাৰ চাৰিটা ৪০, ৫০, ৬০ আৰু ৭০। পঞ্চম সংখ্যাটো কিমান?"
+  },
+  "options": [
+   {
+    "en": "60",
+    "as": "৬০"
+   },
+   {
+    "en": "70",
+    "as": "৭০"
+   },
+   {
+    "en": "50",
+    "as": "৫০"
+   },
+   {
+    "en": "65",
+    "as": "৬৫"
+   }
+  ],
+  "correct": 0,
+  "explanation": {
+   "en": "Sum of five numbers = 5 × 56 = 280; given sum = 220; fifth = 280 − 220 = 60.",
+   "as": "পাঁচটা সংখ্যাৰ যোগফল = ৫ × ৫৬ = ২৮০; দিয়া সংখ্যাৰ যোগফল = ২২০; পঞ্চম = ২৮০ − ২২০ = ৬০।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Average",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_average"
+  ],
+  "_kind": "arith_average",
+  "_args": [
+   40,
+   50,
+   60,
+   70,
+   56
+  ],
+  "id": "arithmetic-reasoning-017"
+ },
+ {
+  "q": {
+   "en": "The average of five numbers is 30. Four of them are 15, 25, 35 and 45. What is the fifth number?",
+   "as": "পাঁচটা সংখ্যাৰ গড় ৩০। তাৰ চাৰিটা ১৫, ২৫, ৩৫ আৰু ৪৫। পঞ্চম সংখ্যাটো কিমান?"
+  },
+  "options": [
+   {
+    "en": "40",
+    "as": "৪০"
+   },
+   {
+    "en": "30",
+    "as": "৩০"
+   },
+   {
+    "en": "20",
+    "as": "২০"
+   },
+   {
+    "en": "35",
+    "as": "৩৫"
+   }
+  ],
+  "correct": 1,
+  "explanation": {
+   "en": "Sum of five numbers = 5 × 30 = 150; given sum = 120; fifth = 150 − 120 = 30.",
+   "as": "পাঁচটা সংখ্যাৰ যোগফল = ৫ × ৩০ = ১৫০; দিয়া সংখ্যাৰ যোগফল = ১২০; পঞ্চম = ১৫০ − ১২০ = ৩০।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Average",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_average"
+  ],
+  "_kind": "arith_average",
+  "_args": [
+   15,
+   25,
+   35,
+   45,
+   30
+  ],
+  "id": "arithmetic-reasoning-018"
+ },
+ {
+  "q": {
+   "en": "What is 15% of 1500?",
+   "as": "১৫০০ ৰ ১৫% কিমান?"
+  },
+  "options": [
+   {
+    "en": "375",
+    "as": "৩৭৫"
+   },
+   {
+    "en": "150",
+    "as": "১৫০"
+   },
+   {
+    "en": "225",
+    "as": "২২৫"
+   },
+   {
+    "en": "240",
+    "as": "২৪০"
+   }
+  ],
+  "correct": 2,
+  "explanation": {
+   "en": "15% of 1500 = (15 ÷ 100) × 1500 = 225.",
+   "as": "১৫০০ ৰ ১৫% = (১৫ ÷ ১০০) × ১৫০০ = ২২৫।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Percentage",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_percent"
+  ],
+  "_kind": "arith_percent",
+  "_args": [
+   15,
+   1500
+  ],
+  "id": "arithmetic-reasoning-019"
+ },
+ {
+  "q": {
+   "en": "What is 24% of 850?",
+   "as": "৮৫০ ৰ ২৪% কিমান?"
+  },
+  "options": [
+   {
+    "en": "289",
+    "as": "২৮৯"
+   },
+   {
+    "en": "161.5",
+    "as": "১৬১.৫"
+   },
+   {
+    "en": "212.5",
+    "as": "২১২.৫"
+   },
+   {
+    "en": "204",
+    "as": "২০৪"
+   }
+  ],
+  "correct": 3,
+  "explanation": {
+   "en": "24% of 850 = (24 ÷ 100) × 850 = 204.",
+   "as": "৮৫০ ৰ ২৪% = (২৪ ÷ ১০০) × ৮৫০ = ২০৪।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Percentage",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_percent"
+  ],
+  "_kind": "arith_percent",
+  "_args": [
+   24,
+   850
+  ],
+  "id": "arithmetic-reasoning-020"
+ },
+ {
+  "q": {
+   "en": "What is 12.5% of 640?",
+   "as": "৬৪০ ৰ ১২.৫% কিমান?"
+  },
+  "options": [
+   {
+    "en": "80",
+    "as": "৮০"
+   },
+   {
+    "en": "144",
+    "as": "১৪৪"
+   },
+   {
+    "en": "48",
+    "as": "৪৮"
+   },
+   {
+    "en": "86.4",
+    "as": "৮৬.৪"
+   }
+  ],
+  "correct": 0,
+  "explanation": {
+   "en": "12.5% of 640 = (12.5 ÷ 100) × 640 = 80.",
+   "as": "৬৪০ ৰ ১২.৫% = (১২.৫ ÷ ১০০) × ৬৪০ = ৮০।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Percentage",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_percent"
+  ],
+  "_kind": "arith_percent",
+  "_args": [
+   12.5,
+   640
+  ],
+  "id": "arithmetic-reasoning-021"
+ },
+ {
+  "q": {
+   "en": "What is 35% of 240?",
+   "as": "২৪০ ৰ ৩৫% কিমান?"
+  },
+  "options": [
+   {
+    "en": "108",
+    "as": "১০৮"
+   },
+   {
+    "en": "84",
+    "as": "৮৪"
+   },
+   {
+    "en": "72",
+    "as": "৭২"
+   },
+   {
+    "en": "86.4",
+    "as": "৮৬.৪"
+   }
+  ],
+  "correct": 1,
+  "explanation": {
+   "en": "35% of 240 = (35 ÷ 100) × 240 = 84.",
+   "as": "২৪০ ৰ ৩৫% = (৩৫ ÷ ১০০) × ২৪০ = ৮৪।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Percentage",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_percent"
+  ],
+  "_kind": "arith_percent",
+  "_args": [
+   35,
+   240
+  ],
+  "id": "arithmetic-reasoning-022"
+ },
+ {
+  "q": {
+   "en": "What is 18% of 1250?",
+   "as": "১২৫০ ৰ ১৮% কিমান?"
+  },
+  "options": [
+   {
+    "en": "350",
+    "as": "৩৫০"
+   },
+   {
+    "en": "162.5",
+    "as": "১৬২.৫"
+   },
+   {
+    "en": "225",
+    "as": "২২৫"
+   },
+   {
+    "en": "237.5",
+    "as": "২৩৭.৫"
+   }
+  ],
+  "correct": 2,
+  "explanation": {
+   "en": "18% of 1250 = (18 ÷ 100) × 1250 = 225.",
+   "as": "১২৫০ ৰ ১৮% = (১৮ ÷ ১০০) × ১২৫০ = ২২৫।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Percentage",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_percent"
+  ],
+  "_kind": "arith_percent",
+  "_args": [
+   18,
+   1250
+  ],
+  "id": "arithmetic-reasoning-023"
+ },
+ {
+  "q": {
+   "en": "What is 45% of 720?",
+   "as": "৭২০ ৰ ৪৫% কিমান?"
+  },
+  "options": [
+   {
+    "en": "396",
+    "as": "৩৯৬"
+   },
+   {
+    "en": "288",
+    "as": "২৮৮"
+   },
+   {
+    "en": "331.2",
+    "as": "৩৩১.২"
+   },
+   {
+    "en": "324",
+    "as": "৩২৪"
+   }
+  ],
+  "correct": 3,
+  "explanation": {
+   "en": "45% of 720 = (45 ÷ 100) × 720 = 324.",
+   "as": "৭২০ ৰ ৪৫% = (৪৫ ÷ ১০০) × ৭২০ = ৩২৪।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Percentage",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_percent"
+  ],
+  "_kind": "arith_percent",
+  "_args": [
+   45,
+   720
+  ],
+  "id": "arithmetic-reasoning-024"
+ },
+ {
+  "q": {
+   "en": "A can do a piece of work in 18 days and B can do it in 9 days. Working together, in how many days will they finish it?",
+   "as": "A এ এটা কাম ১৮ দিনত আৰু B এ ৯ দিনত কৰিব পাৰে। দুয়ো একেলগে কাম কৰিলে কিমান দিনত শেষ কৰিব?"
+  },
+  "options": [
+   {
+    "en": "6",
+    "as": "৬"
+   },
+   {
+    "en": "7",
+    "as": "৭"
+   },
+   {
+    "en": "5",
+    "as": "৫"
+   },
+   {
+    "en": "8",
+    "as": "৮"
+   }
+  ],
+  "correct": 0,
+  "explanation": {
+   "en": "One day's work = 1/18 + 1/9 = (9+18)/162; time = 162/27 = 6 days.",
+   "as": "এদিনৰ কাম = ১/১৮ + ১/৯ = (৯+১৮)/১৬২; সময় = ১৬২/২৭ = ৬ দিন।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Work_rate",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_work"
+  ],
+  "_kind": "arith_work",
+  "_args": [
+   18,
+   9
+  ],
+  "id": "arithmetic-reasoning-025"
+ },
+ {
+  "q": {
+   "en": "A can do a piece of work in 12 days and B can do it in 6 days. Working together, in how many days will they finish it?",
+   "as": "A এ এটা কাম ১২ দিনত আৰু B এ ৬ দিনত কৰিব পাৰে। দুয়ো একেলগে কাম কৰিলে কিমান দিনত শেষ কৰিব?"
+  },
+  "options": [
+   {
+    "en": "5",
+    "as": "৫"
+   },
+   {
+    "en": "4",
+    "as": "৪"
+   },
+   {
+    "en": "3",
+    "as": "৩"
+   },
+   {
+    "en": "6",
+    "as": "৬"
+   }
+  ],
+  "correct": 1,
+  "explanation": {
+   "en": "One day's work = 1/12 + 1/6 = (6+12)/72; time = 72/18 = 4 days.",
+   "as": "এদিনৰ কাম = ১/১২ + ১/৬ = (৬+১২)/৭২; সময় = ৭২/১৮ = ৪ দিন।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Work_rate",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_work"
+  ],
+  "_kind": "arith_work",
+  "_args": [
+   12,
+   6
+  ],
+  "id": "arithmetic-reasoning-026"
+ },
+ {
+  "q": {
+   "en": "A can do a piece of work in 10 days and B can do it in 15 days. Working together, in how many days will they finish it?",
+   "as": "A এ এটা কাম ১০ দিনত আৰু B এ ১৫ দিনত কৰিব পাৰে। দুয়ো একেলগে কাম কৰিলে কিমান দিনত শেষ কৰিব?"
+  },
+  "options": [
+   {
+    "en": "7",
+    "as": "৭"
+   },
+   {
+    "en": "5",
+    "as": "৫"
+   },
+   {
+    "en": "6",
+    "as": "৬"
+   },
+   {
+    "en": "8",
+    "as": "৮"
+   }
+  ],
+  "correct": 2,
+  "explanation": {
+   "en": "One day's work = 1/10 + 1/15 = (15+10)/150; time = 150/25 = 6 days.",
+   "as": "এদিনৰ কাম = ১/১০ + ১/১৫ = (১৫+১০)/১৫০; সময় = ১৫০/২৫ = ৬ দিন।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Work_rate",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_work"
+  ],
+  "_kind": "arith_work",
+  "_args": [
+   10,
+   15
+  ],
+  "id": "arithmetic-reasoning-027"
+ },
+ {
+  "q": {
+   "en": "A can do a piece of work in 20 days and B can do it in 30 days. Working together, in how many days will they finish it?",
+   "as": "A এ এটা কাম ২০ দিনত আৰু B এ ৩০ দিনত কৰিব পাৰে। দুয়ো একেলগে কাম কৰিলে কিমান দিনত শেষ কৰিব?"
+  },
+  "options": [
+   {
+    "en": "13",
+    "as": "১৩"
+   },
+   {
+    "en": "11",
+    "as": "১১"
+   },
+   {
+    "en": "14",
+    "as": "১৪"
+   },
+   {
+    "en": "12",
+    "as": "১২"
+   }
+  ],
+  "correct": 3,
+  "explanation": {
+   "en": "One day's work = 1/20 + 1/30 = (30+20)/600; time = 600/50 = 12 days.",
+   "as": "এদিনৰ কাম = ১/২০ + ১/৩০ = (৩০+২০)/৬০০; সময় = ৬০০/৫০ = ১২ দিন।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Work_rate",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_work"
+  ],
+  "_kind": "arith_work",
+  "_args": [
+   20,
+   30
+  ],
+  "id": "arithmetic-reasoning-028"
+ },
+ {
+  "q": {
+   "en": "A can do a piece of work in 8 days and B can do it in 24 days. Working together, in how many days will they finish it?",
+   "as": "A এ এটা কাম ৮ দিনত আৰু B এ ২৪ দিনত কৰিব পাৰে। দুয়ো একেলগে কাম কৰিলে কিমান দিনত শেষ কৰিব?"
+  },
+  "options": [
+   {
+    "en": "6",
+    "as": "৬"
+   },
+   {
+    "en": "7",
+    "as": "৭"
+   },
+   {
+    "en": "5",
+    "as": "৫"
+   },
+   {
+    "en": "8",
+    "as": "৮"
+   }
+  ],
+  "correct": 0,
+  "explanation": {
+   "en": "One day's work = 1/8 + 1/24 = (24+8)/192; time = 192/32 = 6 days.",
+   "as": "এদিনৰ কাম = ১/৮ + ১/২৪ = (২৪+৮)/১৯২; সময় = ১৯২/৩২ = ৬ দিন।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Work_rate",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_work"
+  ],
+  "_kind": "arith_work",
+  "_args": [
+   8,
+   24
+  ],
+  "id": "arithmetic-reasoning-029"
+ },
+ {
+  "q": {
+   "en": "A can do a piece of work in 16 days and B can do it in 48 days. Working together, in how many days will they finish it?",
+   "as": "A এ এটা কাম ১৬ দিনত আৰু B এ ৪৮ দিনত কৰিব পাৰে। দুয়ো একেলগে কাম কৰিলে কিমান দিনত শেষ কৰিব?"
+  },
+  "options": [
+   {
+    "en": "13",
+    "as": "১৩"
+   },
+   {
+    "en": "12",
+    "as": "১২"
+   },
+   {
+    "en": "11",
+    "as": "১১"
+   },
+   {
+    "en": "14",
+    "as": "১৪"
+   }
+  ],
+  "correct": 1,
+  "explanation": {
+   "en": "One day's work = 1/16 + 1/48 = (48+16)/768; time = 768/64 = 12 days.",
+   "as": "এদিনৰ কাম = ১/১৬ + ১/৪৮ = (৪৮+১৬)/৭৬৮; সময় = ৭৬৮/৬৪ = ১২ দিন।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Work_rate",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_work"
+  ],
+  "_kind": "arith_work",
+  "_args": [
+   16,
+   48
+  ],
+  "id": "arithmetic-reasoning-030"
+ },
+ {
+  "q": {
+   "en": "A car travels at a speed of 40 km/h for 2 hours. What distance does it cover?",
+   "as": "এখন গাড়ীয়ে ৪০ km/h বেগেৰে ২ ঘণ্টা ভ্ৰমণ কৰে। ই কিমান দূৰত্ব অতিক্ৰম কৰে?"
+  },
+  "options": [
+   {
+    "en": "120",
+    "as": "১২০"
+   },
+   {
+    "en": "60",
+    "as": "৬০"
+   },
+   {
+    "en": "80",
+    "as": "৮০"
+   },
+   {
+    "en": "90",
+    "as": "৯০"
+   }
+  ],
+  "correct": 2,
+  "explanation": {
+   "en": "Distance = speed × time = 40 × 2 = 80 km.",
+   "as": "দূৰত্ব = বেগ × সময় = ৪০ × ২ = ৮০ km।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Speed",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_speed"
+  ],
+  "_kind": "arith_speed",
+  "_args": [
+   40,
+   2
+  ],
+  "id": "arithmetic-reasoning-031"
+ },
+ {
+  "q": {
+   "en": "A car travels at a speed of 55 km/h for 3 hours. What distance does it cover?",
+   "as": "এখন গাড়ীয়ে ৫৫ km/h বেগেৰে ৩ ঘণ্টা ভ্ৰমণ কৰে। ই কিমান দূৰত্ব অতিক্ৰম কৰে?"
+  },
+  "options": [
+   {
+    "en": "220",
+    "as": "২২০"
+   },
+   {
+    "en": "137.5",
+    "as": "১৩৭.৫"
+   },
+   {
+    "en": "175",
+    "as": "১৭৫"
+   },
+   {
+    "en": "165",
+    "as": "১৬৫"
+   }
+  ],
+  "correct": 3,
+  "explanation": {
+   "en": "Distance = speed × time = 55 × 3 = 165 km.",
+   "as": "দূৰত্ব = বেগ × সময় = ৫৫ × ৩ = ১৬৫ km।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Speed",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_speed"
+  ],
+  "_kind": "arith_speed",
+  "_args": [
+   55,
+   3
+  ],
+  "id": "arithmetic-reasoning-032"
+ },
+ {
+  "q": {
+   "en": "A car travels at a speed of 72 km/h for 2.5 hours. What distance does it cover?",
+   "as": "এখন গাড়ীয়ে ৭২ km/h বেগেৰে ২.৫ ঘণ্টা ভ্ৰমণ কৰে। ই কিমান দূৰত্ব অতিক্ৰম কৰে?"
+  },
+  "options": [
+   {
+    "en": "180",
+    "as": "১৮০"
+   },
+   {
+    "en": "252",
+    "as": "২৫২"
+   },
+   {
+    "en": "144",
+    "as": "১৪৪"
+   },
+   {
+    "en": "190",
+    "as": "১৯০"
+   }
+  ],
+  "correct": 0,
+  "explanation": {
+   "en": "Distance = speed × time = 72 × 2.5 = 180 km.",
+   "as": "দূৰত্ব = বেগ × সময় = ৭২ × ২.৫ = ১৮০ km।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Speed",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_speed"
+  ],
+  "_kind": "arith_speed",
+  "_args": [
+   72,
+   2.5
+  ],
+  "id": "arithmetic-reasoning-033"
+ },
+ {
+  "q": {
+   "en": "A car travels at a speed of 60 km/h for 1.5 hours. What distance does it cover?",
+   "as": "এখন গাড়ীয়ে ৬০ km/h বেগেৰে ১.৫ ঘণ্টা ভ্ৰমণ কৰে। ই কিমান দূৰত্ব অতিক্ৰম কৰে?"
+  },
+  "options": [
+   {
+    "en": "150",
+    "as": "১৫০"
+   },
+   {
+    "en": "90",
+    "as": "৯০"
+   },
+   {
+    "en": "60",
+    "as": "৬০"
+   },
+   {
+    "en": "100",
+    "as": "১০০"
+   }
+  ],
+  "correct": 1,
+  "explanation": {
+   "en": "Distance = speed × time = 60 × 1.5 = 90 km.",
+   "as": "দূৰত্ব = বেগ × সময় = ৬০ × ১.৫ = ৯০ km।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Speed",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_speed"
+  ],
+  "_kind": "arith_speed",
+  "_args": [
+   60,
+   1.5
+  ],
+  "id": "arithmetic-reasoning-034"
+ },
+ {
+  "q": {
+   "en": "A car travels at a speed of 45 km/h for 4 hours. What distance does it cover?",
+   "as": "এখন গাড়ীয়ে ৪৫ km/h বেগেৰে ৪ ঘণ্টা ভ্ৰমণ কৰে। ই কিমান দূৰত্ব অতিক্ৰম কৰে?"
+  },
+  "options": [
+   {
+    "en": "225",
+    "as": "২২৫"
+   },
+   {
+    "en": "157.5",
+    "as": "১৫৭.৫"
+   },
+   {
+    "en": "180",
+    "as": "১৮০"
+   },
+   {
+    "en": "190",
+    "as": "১৯০"
+   }
+  ],
+  "correct": 2,
+  "explanation": {
+   "en": "Distance = speed × time = 45 × 4 = 180 km.",
+   "as": "দূৰত্ব = বেগ × সময় = ৪৫ × ৪ = ১৮০ km।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Speed",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_speed"
+  ],
+  "_kind": "arith_speed",
+  "_args": [
+   45,
+   4
+  ],
+  "id": "arithmetic-reasoning-035"
+ },
+ {
+  "q": {
+   "en": "A car travels at a speed of 80 km/h for 0.75 hours. What distance does it cover?",
+   "as": "এখন গাড়ীয়ে ৮০ km/h বেগেৰে ০.৭৫ ঘণ্টা ভ্ৰমণ কৰে। ই কিমান দূৰত্ব অতিক্ৰম কৰে?"
+  },
+  "options": [
+   {
+    "en": "140",
+    "as": "১৪০"
+   },
+   {
+    "en": "20",
+    "as": "২০"
+   },
+   {
+    "en": "70",
+    "as": "৭০"
+   },
+   {
+    "en": "60",
+    "as": "৬০"
+   }
+  ],
+  "correct": 3,
+  "explanation": {
+   "en": "Distance = speed × time = 80 × 0.75 = 60 km.",
+   "as": "দূৰত্ব = বেগ × সময় = ৮০ × ০.৭৫ = ৬০ km।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Speed",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_speed"
+  ],
+  "_kind": "arith_speed",
+  "_args": [
+   80,
+   0.75
+  ],
+  "id": "arithmetic-reasoning-036"
+ },
+ {
+  "q": {
+   "en": "Find the simple interest on Rs 2500 at 12% per annum for 5 years.",
+   "as": "Rs ২৫০০ ৰ ওপৰত বছৰি ১২% হাৰে ৫ বছৰৰ সৰল সুত নিৰ্ণয় কৰা।"
+  },
+  "options": [
+   {
+    "en": "1500",
+    "as": "১৫০০"
+   },
+   {
+    "en": "1750",
+    "as": "১৭৫০"
+   },
+   {
+    "en": "1375",
+    "as": "১৩৭৫"
+   },
+   {
+    "en": "1600",
+    "as": "১৬০০"
+   }
+  ],
+  "correct": 0,
+  "explanation": {
+   "en": "SI = P × R × T ÷ 100 = 2500 × 12 × 5 ÷ 100 = Rs 1500.",
+   "as": "সৰল সুত = P × R × T ÷ ১০০ = ২৫০০ × ১২ × ৫ ÷ ১০০ = Rs ১৫০০।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Interest",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_si"
+  ],
+  "_kind": "arith_si",
+  "_args": [
+   2500,
+   12,
+   5
+  ],
+  "id": "arithmetic-reasoning-037"
+ },
+ {
+  "q": {
+   "en": "Find the simple interest on Rs 4800 at 8% per annum for 3 years.",
+   "as": "Rs ৪৮০০ ৰ ওপৰত বছৰি ৮% হাৰে ৩ বছৰৰ সৰল সুত নিৰ্ণয় কৰা।"
+  },
+  "options": [
+   {
+    "en": "1632",
+    "as": "১৬৩২"
+   },
+   {
+    "en": "1152",
+    "as": "১১৫২"
+   },
+   {
+    "en": "912",
+    "as": "৯১২"
+   },
+   {
+    "en": "1252",
+    "as": "১২৫২"
+   }
+  ],
+  "correct": 1,
+  "explanation": {
+   "en": "SI = P × R × T ÷ 100 = 4800 × 8 × 3 ÷ 100 = Rs 1152.",
+   "as": "সৰল সুত = P × R × T ÷ ১০০ = ৪৮০০ × ৮ × ৩ ÷ ১০০ = Rs ১১৫২।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Interest",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_si"
+  ],
+  "_kind": "arith_si",
+  "_args": [
+   4800,
+   8,
+   3
+  ],
+  "id": "arithmetic-reasoning-038"
+ },
+ {
+  "q": {
+   "en": "Find the simple interest on Rs 7200 at 10% per annum for 2.5 years.",
+   "as": "Rs ৭২০০ ৰ ওপৰত বছৰি ১০% হাৰে ২.৫ বছৰৰ সৰল সুত নিৰ্ণয় কৰা।"
+  },
+  "options": [
+   {
+    "en": "2520",
+    "as": "২৫২০"
+   },
+   {
+    "en": "1440",
+    "as": "১৪৪০"
+   },
+   {
+    "en": "1800",
+    "as": "১৮০০"
+   },
+   {
+    "en": "1900",
+    "as": "১৯০০"
+   }
+  ],
+  "correct": 2,
+  "explanation": {
+   "en": "SI = P × R × T ÷ 100 = 7200 × 10 × 2.5 ÷ 100 = Rs 1800.",
+   "as": "সৰল সুত = P × R × T ÷ ১০০ = ৭২০০ × ১০ × ২.৫ ÷ ১০০ = Rs ১৮০০।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Interest",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_si"
+  ],
+  "_kind": "arith_si",
+  "_args": [
+   7200,
+   10,
+   2.5
+  ],
+  "id": "arithmetic-reasoning-039"
+ },
+ {
+  "q": {
+   "en": "Find the simple interest on Rs 15000 at 6% per annum for 4 years.",
+   "as": "Rs ১৫০০০ ৰ ওপৰত বছৰি ৬% হাৰে ৪ বছৰৰ সৰল সুত নিৰ্ণয় কৰা।"
+  },
+  "options": [
+   {
+    "en": "5100",
+    "as": "৫১০০"
+   },
+   {
+    "en": "2850",
+    "as": "২৮৫০"
+   },
+   {
+    "en": "3700",
+    "as": "৩৭০০"
+   },
+   {
+    "en": "3600",
+    "as": "৩৬০০"
+   }
+  ],
+  "correct": 3,
+  "explanation": {
+   "en": "SI = P × R × T ÷ 100 = 15000 × 6 × 4 ÷ 100 = Rs 3600.",
+   "as": "সৰল সুত = P × R × T ÷ ১০০ = ১৫০০০ × ৬ × ৪ ÷ ১০০ = Rs ৩৬০০।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Interest",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_si"
+  ],
+  "_kind": "arith_si",
+  "_args": [
+   15000,
+   6,
+   4
+  ],
+  "id": "arithmetic-reasoning-040"
+ },
+ {
+  "q": {
+   "en": "Find the simple interest on Rs 9000 at 9% per annum for 5 years.",
+   "as": "Rs ৯০০০ ৰ ওপৰত বছৰি ৯% হাৰে ৫ বছৰৰ সৰল সুত নিৰ্ণয় কৰা।"
+  },
+  "options": [
+   {
+    "en": "4050",
+    "as": "৪০৫০"
+   },
+   {
+    "en": "4950",
+    "as": "৪৯৫০"
+   },
+   {
+    "en": "3600",
+    "as": "৩৬০০"
+   },
+   {
+    "en": "4150",
+    "as": "৪১৫০"
+   }
+  ],
+  "correct": 0,
+  "explanation": {
+   "en": "SI = P × R × T ÷ 100 = 9000 × 9 × 5 ÷ 100 = Rs 4050.",
+   "as": "সৰল সুত = P × R × T ÷ ১০০ = ৯০০০ × ৯ × ৫ ÷ ১০০ = Rs ৪০৫০।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Interest",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_si"
+  ],
+  "_kind": "arith_si",
+  "_args": [
+   9000,
+   9,
+   5
+  ],
+  "id": "arithmetic-reasoning-041"
+ },
+ {
+  "q": {
+   "en": "Find the simple interest on Rs 12000 at 7.5% per annum for 2 years.",
+   "as": "Rs ১২০০০ ৰ ওপৰত বছৰি ৭.৫% হাৰে ২ বছৰৰ সৰল সুত নিৰ্ণয় কৰা।"
+  },
+  "options": [
+   {
+    "en": "3000",
+    "as": "৩০০০"
+   },
+   {
+    "en": "1800",
+    "as": "১৮০০"
+   },
+   {
+    "en": "1200",
+    "as": "১২০০"
+   },
+   {
+    "en": "1900",
+    "as": "১৯০০"
+   }
+  ],
+  "correct": 1,
+  "explanation": {
+   "en": "SI = P × R × T ÷ 100 = 12000 × 7.5 × 2 ÷ 100 = Rs 1800.",
+   "as": "সৰল সুত = P × R × T ÷ ১০০ = ১২০০০ × ৭.৫ × ২ ÷ ১০০ = Rs ১৮০০।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Interest",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_si"
+  ],
+  "_kind": "arith_si",
+  "_args": [
+   12000,
+   7.5,
+   2
+  ],
+  "id": "arithmetic-reasoning-042"
+ },
+ {
+  "q": {
+   "en": "An article bought for Rs 1200 is sold at a profit of 15%. What is the selling price?",
+   "as": "Rs ১২০০ ত কিনা এটা বস্তু ১৫% লাভত বিক্ৰী কৰা হ'ল। বিক্ৰী মূল্য কিমান?"
+  },
+  "options": [
+   {
+    "en": "1560",
+    "as": "১৫৬০"
+   },
+   {
+    "en": "1290",
+    "as": "১২৯০"
+   },
+   {
+    "en": "1380",
+    "as": "১৩৮০"
+   },
+   {
+    "en": "1430",
+    "as": "১৪৩০"
+   }
+  ],
+  "correct": 2,
+  "explanation": {
+   "en": "SP = CP × (100 + profit%) ÷ 100 = 1200 × 115 ÷ 100 = Rs 1380.",
+   "as": "বিক্ৰী মূল্য = ক্ৰয় মূল্য × (১০০ + লাভ%) ÷ ১০০ = ১২০০ × ১১৫ ÷ ১০০ = Rs ১৩৮০।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Profit_(economics)",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_profit"
+  ],
+  "_kind": "arith_profit",
+  "_args": [
+   1200,
+   15
+  ],
+  "id": "arithmetic-reasoning-043"
+ },
+ {
+  "q": {
+   "en": "An article bought for Rs 800 is sold at a profit of 25%. What is the selling price?",
+   "as": "Rs ৮০০ ত কিনা এটা বস্তু ২৫% লাভত বিক্ৰী কৰা হ'ল। বিক্ৰী মূল্য কিমান?"
+  },
+  "options": [
+   {
+    "en": "1200",
+    "as": "১২০০"
+   },
+   {
+    "en": "900",
+    "as": "৯০০"
+   },
+   {
+    "en": "1050",
+    "as": "১০৫০"
+   },
+   {
+    "en": "1000",
+    "as": "১০০০"
+   }
+  ],
+  "correct": 3,
+  "explanation": {
+   "en": "SP = CP × (100 + profit%) ÷ 100 = 800 × 125 ÷ 100 = Rs 1000.",
+   "as": "বিক্ৰী মূল্য = ক্ৰয় মূল্য × (১০০ + লাভ%) ÷ ১০০ = ৮০০ × ১২৫ ÷ ১০০ = Rs ১০০০।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Profit_(economics)",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_profit"
+  ],
+  "_kind": "arith_profit",
+  "_args": [
+   800,
+   25
+  ],
+  "id": "arithmetic-reasoning-044"
+ },
+ {
+  "q": {
+   "en": "An article bought for Rs 1500 is sold at a profit of 12%. What is the selling price?",
+   "as": "Rs ১৫০০ ত কিনা এটা বস্তু ১২% লাভত বিক্ৰী কৰা হ'ল। বিক্ৰী মূল্য কিমান?"
+  },
+  "options": [
+   {
+    "en": "1680",
+    "as": "১৬৮০"
+   },
+   {
+    "en": "1860",
+    "as": "১৮৬০"
+   },
+   {
+    "en": "1590",
+    "as": "১৫৯০"
+   },
+   {
+    "en": "1730",
+    "as": "১৭৩০"
+   }
+  ],
+  "correct": 0,
+  "explanation": {
+   "en": "SP = CP × (100 + profit%) ÷ 100 = 1500 × 112 ÷ 100 = Rs 1680.",
+   "as": "বিক্ৰী মূল্য = ক্ৰয় মূল্য × (১০০ + লাভ%) ÷ ১০০ = ১৫০০ × ১১২ ÷ ১০০ = Rs ১৬৮০।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Profit_(economics)",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_profit"
+  ],
+  "_kind": "arith_profit",
+  "_args": [
+   1500,
+   12
+  ],
+  "id": "arithmetic-reasoning-045"
+ },
+ {
+  "q": {
+   "en": "An article bought for Rs 2400 is sold at a profit of 8%. What is the selling price?",
+   "as": "Rs ২৪০০ ত কিনা এটা বস্তু ৮% লাভত বিক্ৰী কৰা হ'ল। বিক্ৰী মূল্য কিমান?"
+  },
+  "options": [
+   {
+    "en": "2784",
+    "as": "২৭৮৪"
+   },
+   {
+    "en": "2592",
+    "as": "২৫৯২"
+   },
+   {
+    "en": "2496",
+    "as": "২৪৯৬"
+   },
+   {
+    "en": "2642",
+    "as": "২৬৪২"
+   }
+  ],
+  "correct": 1,
+  "explanation": {
+   "en": "SP = CP × (100 + profit%) ÷ 100 = 2400 × 108 ÷ 100 = Rs 2592.",
+   "as": "বিক্ৰী মূল্য = ক্ৰয় মূল্য × (১০০ + লাভ%) ÷ ১০০ = ২৪০০ × ১০৮ ÷ ১০০ = Rs ২৫৯২।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Profit_(economics)",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_profit"
+  ],
+  "_kind": "arith_profit",
+  "_args": [
+   2400,
+   8
+  ],
+  "id": "arithmetic-reasoning-046"
+ },
+ {
+  "q": {
+   "en": "An article bought for Rs 960 is sold at a profit of 20%. What is the selling price?",
+   "as": "Rs ৯৬০ ত কিনা এটা বস্তু ২০% লাভত বিক্ৰী কৰা হ'ল। বিক্ৰী মূল্য কিমান?"
+  },
+  "options": [
+   {
+    "en": "1344",
+    "as": "১৩৪৪"
+   },
+   {
+    "en": "1056",
+    "as": "১০৫৬"
+   },
+   {
+    "en": "1152",
+    "as": "১১৫২"
+   },
+   {
+    "en": "1202",
+    "as": "১২০২"
+   }
+  ],
+  "correct": 2,
+  "explanation": {
+   "en": "SP = CP × (100 + profit%) ÷ 100 = 960 × 120 ÷ 100 = Rs 1152.",
+   "as": "বিক্ৰী মূল্য = ক্ৰয় মূল্য × (১০০ + লাভ%) ÷ ১০০ = ৯৬০ × ১২০ ÷ ১০০ = Rs ১১৫২।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Profit_(economics)",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_profit"
+  ],
+  "_kind": "arith_profit",
+  "_args": [
+   960,
+   20
+  ],
+  "id": "arithmetic-reasoning-047"
+ },
+ {
+  "q": {
+   "en": "An article bought for Rs 1800 is sold at a profit of 10%. What is the selling price?",
+   "as": "Rs ১৮০০ ত কিনা এটা বস্তু ১০% লাভত বিক্ৰী কৰা হ'ল। বিক্ৰী মূল্য কিমান?"
+  },
+  "options": [
+   {
+    "en": "2160",
+    "as": "২১৬০"
+   },
+   {
+    "en": "1890",
+    "as": "১৮৯০"
+   },
+   {
+    "en": "2030",
+    "as": "২০৩০"
+   },
+   {
+    "en": "1980",
+    "as": "১৯৮০"
+   }
+  ],
+  "correct": 3,
+  "explanation": {
+   "en": "SP = CP × (100 + profit%) ÷ 100 = 1800 × 110 ÷ 100 = Rs 1980.",
+   "as": "বিক্ৰী মূল্য = ক্ৰয় মূল্য × (১০০ + লাভ%) ÷ ১০০ = ১৮০০ × ১১০ ÷ ১০০ = Rs ১৯৮০।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Profit_(economics)",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_profit"
+  ],
+  "_kind": "arith_profit",
+  "_args": [
+   1800,
+   10
+  ],
+  "id": "arithmetic-reasoning-048"
+ },
+ {
+  "q": {
+   "en": "A father is 3 times as old as his son. After 10 years, he will be 2 times as old as his son. What is the son's present age?",
+   "as": "এজন পিতাৰ বয়স তেওঁৰ পুত্ৰৰ বয়সৰ ৩ গুণ। ১০ বছৰৰ পিছত তেওঁ পুত্ৰৰ বয়সৰ ২ গুণ হ'ব। পুত্ৰৰ বৰ্তমান বয়স কিমান?"
+  },
+  "options": [
+   {
+    "en": "10",
+    "as": "১০"
+   },
+   {
+    "en": "12",
+    "as": "১২"
+   },
+   {
+    "en": "8",
+    "as": "৮"
+   },
+   {
+    "en": "14",
+    "as": "১৪"
+   }
+  ],
+  "correct": 0,
+  "explanation": {
+   "en": "Let son = x, father = 3x. Then 3x + 10 = 2(x + 10); x = 10 years.",
+   "as": "পুত্ৰৰ বয়স x, পিতাৰ ৩x। তেন্তে ৩x + ১০ = ২(x + ১০); x = ১০ বছৰ।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Linear_equation",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_age"
+  ],
+  "_kind": "arith_age",
+  "_args": [
+   3,
+   2,
+   10
+  ],
+  "id": "arithmetic-reasoning-049"
+ },
+ {
+  "q": {
+   "en": "A father is 4 times as old as his son. After 12 years, he will be 3 times as old as his son. What is the son's present age?",
+   "as": "এজন পিতাৰ বয়স তেওঁৰ পুত্ৰৰ বয়সৰ ৪ গুণ। ১২ বছৰৰ পিছত তেওঁ পুত্ৰৰ বয়সৰ ৩ গুণ হ'ব। পুত্ৰৰ বৰ্তমান বয়স কিমান?"
+  },
+  "options": [
+   {
+    "en": "26",
+    "as": "২৬"
+   },
+   {
+    "en": "24",
+    "as": "২৪"
+   },
+   {
+    "en": "22",
+    "as": "২২"
+   },
+   {
+    "en": "28",
+    "as": "২৮"
+   }
+  ],
+  "correct": 1,
+  "explanation": {
+   "en": "Let son = x, father = 4x. Then 4x + 12 = 3(x + 12); x = 24 years.",
+   "as": "পুত্ৰৰ বয়স x, পিতাৰ ৪x। তেন্তে ৪x + ১২ = ৩(x + ১২); x = ২৪ বছৰ।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Linear_equation",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_age"
+  ],
+  "_kind": "arith_age",
+  "_args": [
+   4,
+   3,
+   12
+  ],
+  "id": "arithmetic-reasoning-050"
+ },
+ {
+  "q": {
+   "en": "A father is 5 times as old as his son. After 16 years, he will be 3 times as old as his son. What is the son's present age?",
+   "as": "এজন পিতাৰ বয়স তেওঁৰ পুত্ৰৰ বয়সৰ ৫ গুণ। ১৬ বছৰৰ পিছত তেওঁ পুত্ৰৰ বয়সৰ ৩ গুণ হ'ব। পুত্ৰৰ বৰ্তমান বয়স কিমান?"
+  },
+  "options": [
+   {
+    "en": "18",
+    "as": "১৮"
+   },
+   {
+    "en": "14",
+    "as": "১৪"
+   },
+   {
+    "en": "16",
+    "as": "১৬"
+   },
+   {
+    "en": "20",
+    "as": "২০"
+   }
+  ],
+  "correct": 2,
+  "explanation": {
+   "en": "Let son = x, father = 5x. Then 5x + 16 = 3(x + 16); x = 16 years.",
+   "as": "পুত্ৰৰ বয়স x, পিতাৰ ৫x। তেন্তে ৫x + ১৬ = ৩(x + ১৬); x = ১৬ বছৰ।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Linear_equation",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_age"
+  ],
+  "_kind": "arith_age",
+  "_args": [
+   5,
+   3,
+   16
+  ],
+  "id": "arithmetic-reasoning-051"
+ },
+ {
+  "q": {
+   "en": "A father is 3 times as old as his son. After 12 years, he will be 2 times as old as his son. What is the son's present age?",
+   "as": "এজন পিতাৰ বয়স তেওঁৰ পুত্ৰৰ বয়সৰ ৩ গুণ। ১২ বছৰৰ পিছত তেওঁ পুত্ৰৰ বয়সৰ ২ গুণ হ'ব। পুত্ৰৰ বৰ্তমান বয়স কিমান?"
+  },
+  "options": [
+   {
+    "en": "14",
+    "as": "১৪"
+   },
+   {
+    "en": "10",
+    "as": "১০"
+   },
+   {
+    "en": "16",
+    "as": "১৬"
+   },
+   {
+    "en": "12",
+    "as": "১২"
+   }
+  ],
+  "correct": 3,
+  "explanation": {
+   "en": "Let son = x, father = 3x. Then 3x + 12 = 2(x + 12); x = 12 years.",
+   "as": "পুত্ৰৰ বয়স x, পিতাৰ ৩x। তেন্তে ৩x + ১২ = ২(x + ১২); x = ১২ বছৰ।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Linear_equation",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_age"
+  ],
+  "_kind": "arith_age",
+  "_args": [
+   3,
+   2,
+   12
+  ],
+  "id": "arithmetic-reasoning-052"
+ },
+ {
+  "q": {
+   "en": "A father is 4 times as old as his son. After 12 years, he will be 2 times as old as his son. What is the son's present age?",
+   "as": "এজন পিতাৰ বয়স তেওঁৰ পুত্ৰৰ বয়সৰ ৪ গুণ। ১২ বছৰৰ পিছত তেওঁ পুত্ৰৰ বয়সৰ ২ গুণ হ'ব। পুত্ৰৰ বৰ্তমান বয়স কিমান?"
+  },
+  "options": [
+   {
+    "en": "6",
+    "as": "৬"
+   },
+   {
+    "en": "8",
+    "as": "৮"
+   },
+   {
+    "en": "4",
+    "as": "৪"
+   },
+   {
+    "en": "10",
+    "as": "১০"
+   }
+  ],
+  "correct": 0,
+  "explanation": {
+   "en": "Let son = x, father = 4x. Then 4x + 12 = 2(x + 12); x = 6 years.",
+   "as": "পুত্ৰৰ বয়স x, পিতাৰ ৪x। তেন্তে ৪x + ১২ = ২(x + ১২); x = ৬ বছৰ।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Linear_equation",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_age"
+  ],
+  "_kind": "arith_age",
+  "_args": [
+   4,
+   2,
+   12
+  ],
+  "id": "arithmetic-reasoning-053"
+ },
+ {
+  "q": {
+   "en": "A father is 5 times as old as his son. After 12 years, he will be 2 times as old as his son. What is the son's present age?",
+   "as": "এজন পিতাৰ বয়স তেওঁৰ পুত্ৰৰ বয়সৰ ৫ গুণ। ১২ বছৰৰ পিছত তেওঁ পুত্ৰৰ বয়সৰ ২ গুণ হ'ব। পুত্ৰৰ বৰ্তমান বয়স কিমান?"
+  },
+  "options": [
+   {
+    "en": "6",
+    "as": "৬"
+   },
+   {
+    "en": "4",
+    "as": "৪"
+   },
+   {
+    "en": "2",
+    "as": "২"
+   },
+   {
+    "en": "8",
+    "as": "৮"
+   }
+  ],
+  "correct": 1,
+  "explanation": {
+   "en": "Let son = x, father = 5x. Then 5x + 12 = 2(x + 12); x = 4 years.",
+   "as": "পুত্ৰৰ বয়স x, পিতাৰ ৫x। তেন্তে ৫x + ১২ = ২(x + ১২); x = ৪ বছৰ।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Linear_equation",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_age"
+  ],
+  "_kind": "arith_age",
+  "_args": [
+   5,
+   2,
+   12
+  ],
+  "id": "arithmetic-reasoning-054"
+ },
+ {
+  "q": {
+   "en": "A tank is 5/8 full. Adding 45 litres fills it completely. What is the capacity of the tank?",
+   "as": "এটা টেংকী ৫/৮ ভৰ্তি। ৪৫ লিটাৰ যোগ কৰিলে ই সম্পূৰ্ণৰূপে ভৰে। টেংকীৰ ধাৰণক্ষমতা কিমান?"
+  },
+  "options": [
+   {
+    "en": "165",
+    "as": "১৬৫"
+   },
+   {
+    "en": "97.5",
+    "as": "৯৭.৫"
+   },
+   {
+    "en": "120",
+    "as": "১২০"
+   },
+   {
+    "en": "140",
+    "as": "১৪০"
+   }
+  ],
+  "correct": 2,
+  "explanation": {
+   "en": "Empty part = 1 − 5/8 = 3/8; capacity = 45 × 8/3 = 120 litres.",
+   "as": "খালী অংশ = ১ − ৫/৮ = ৩/৮; ধাৰণক্ষমতা = ৪৫ × ৮/৩ = ১২০ লিটাৰ।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Fraction",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_tank"
+  ],
+  "_kind": "arith_tank",
+  "_args": [
+   5,
+   8,
+   45
+  ],
+  "id": "arithmetic-reasoning-055"
+ },
+ {
+  "q": {
+   "en": "A tank is 2/5 full. Adding 60 litres fills it completely. What is the capacity of the tank?",
+   "as": "এটা টেংকী ২/৫ ভৰ্তি। ৬০ লিটাৰ যোগ কৰিলে ই সম্পূৰ্ণৰূপে ভৰে। টেংকীৰ ধাৰণক্ষমতা কিমান?"
+  },
+  "options": [
+   {
+    "en": "160",
+    "as": "১৬০"
+   },
+   {
+    "en": "70",
+    "as": "৭০"
+   },
+   {
+    "en": "120",
+    "as": "১২০"
+   },
+   {
+    "en": "100",
+    "as": "১০০"
+   }
+  ],
+  "correct": 3,
+  "explanation": {
+   "en": "Empty part = 1 − 2/5 = 3/5; capacity = 60 × 5/3 = 100 litres.",
+   "as": "খালী অংশ = ১ − ২/৫ = ৩/৫; ধাৰণক্ষমতা = ৬০ × ৫/৩ = ১০০ লিটাৰ।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Fraction",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_tank"
+  ],
+  "_kind": "arith_tank",
+  "_args": [
+   2,
+   5,
+   60
+  ],
+  "id": "arithmetic-reasoning-056"
+ },
+ {
+  "q": {
+   "en": "A tank is 3/4 full. Adding 30 litres fills it completely. What is the capacity of the tank?",
+   "as": "এটা টেংকী ৩/৪ ভৰ্তি। ৩০ লিটাৰ যোগ কৰিলে ই সম্পূৰ্ণৰূপে ভৰে। টেংকীৰ ধাৰণক্ষমতা কিমান?"
+  },
+  "options": [
+   {
+    "en": "120",
+    "as": "১২০"
+   },
+   {
+    "en": "150",
+    "as": "১৫০"
+   },
+   {
+    "en": "105",
+    "as": "১০৫"
+   },
+   {
+    "en": "140",
+    "as": "১৪০"
+   }
+  ],
+  "correct": 0,
+  "explanation": {
+   "en": "Empty part = 1 − 3/4 = 1/4; capacity = 30 × 4/1 = 120 litres.",
+   "as": "খালী অংশ = ১ − ৩/৪ = ১/৪; ধাৰণক্ষমতা = ৩০ × ৪/১ = ১২০ লিটাৰ।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Fraction",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_tank"
+  ],
+  "_kind": "arith_tank",
+  "_args": [
+   3,
+   4,
+   30
+  ],
+  "id": "arithmetic-reasoning-057"
+ },
+ {
+  "q": {
+   "en": "A tank is 1/3 full. Adding 80 litres fills it completely. What is the capacity of the tank?",
+   "as": "এটা টেংকী ১/৩ ভৰ্তি। ৮০ লিটাৰ যোগ কৰিলে ই সম্পূৰ্ণৰূপে ভৰে। টেংকীৰ ধাৰণক্ষমতা কিমান?"
+  },
+  "options": [
+   {
+    "en": "200",
+    "as": "২০০"
+   },
+   {
+    "en": "120",
+    "as": "১২০"
+   },
+   {
+    "en": "80",
+    "as": "৮০"
+   },
+   {
+    "en": "140",
+    "as": "১৪০"
+   }
+  ],
+  "correct": 1,
+  "explanation": {
+   "en": "Empty part = 1 − 1/3 = 2/3; capacity = 80 × 3/2 = 120 litres.",
+   "as": "খালী অংশ = ১ − ১/৩ = ২/৩; ধাৰণক্ষমতা = ৮০ × ৩/২ = ১২০ লিটাৰ।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Fraction",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_tank"
+  ],
+  "_kind": "arith_tank",
+  "_args": [
+   1,
+   3,
+   80
+  ],
+  "id": "arithmetic-reasoning-058"
+ },
+ {
+  "q": {
+   "en": "A tank is 7/10 full. Adding 36 litres fills it completely. What is the capacity of the tank?",
+   "as": "এটা টেংকী ৭/১০ ভৰ্তি। ৩৬ লিটাৰ যোগ কৰিলে ই সম্পূৰ্ণৰূপে ভৰে। টেংকীৰ ধাৰণক্ষমতা কিমান?"
+  },
+  "options": [
+   {
+    "en": "156",
+    "as": "১৫৬"
+   },
+   {
+    "en": "102",
+    "as": "১০২"
+   },
+   {
+    "en": "120",
+    "as": "১২০"
+   },
+   {
+    "en": "140",
+    "as": "১৪০"
+   }
+  ],
+  "correct": 2,
+  "explanation": {
+   "en": "Empty part = 1 − 7/10 = 3/10; capacity = 36 × 10/3 = 120 litres.",
+   "as": "খালী অংশ = ১ − ৭/১০ = ৩/১০; ধাৰণক্ষমতা = ৩৬ × ১০/৩ = ১২০ লিটাৰ।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Fraction",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_tank"
+  ],
+  "_kind": "arith_tank",
+  "_args": [
+   7,
+   10,
+   36
+  ],
+  "id": "arithmetic-reasoning-059"
+ },
+ {
+  "q": {
+   "en": "A tank is 5/6 full. Adding 25 litres fills it completely. What is the capacity of the tank?",
+   "as": "এটা টেংকী ৫/৬ ভৰ্তি। ২৫ লিটাৰ যোগ কৰিলে ই সম্পূৰ্ণৰূপে ভৰে। টেংকীৰ ধাৰণক্ষমতা কিমান?"
+  },
+  "options": [
+   {
+    "en": "175",
+    "as": "১৭৫"
+   },
+   {
+    "en": "137.5",
+    "as": "১৩৭.৫"
+   },
+   {
+    "en": "170",
+    "as": "১৭০"
+   },
+   {
+    "en": "150",
+    "as": "১৫০"
+   }
+  ],
+  "correct": 3,
+  "explanation": {
+   "en": "Empty part = 1 − 5/6 = 1/6; capacity = 25 × 6/1 = 150 litres.",
+   "as": "খালী অংশ = ১ − ৫/৬ = ১/৬; ধাৰণক্ষমতা = ২৫ × ৬/১ = ১৫০ লিটাৰ।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Fraction",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_tank"
+  ],
+  "_kind": "arith_tank",
+  "_args": [
+   5,
+   6,
+   25
+  ],
+  "id": "arithmetic-reasoning-060"
+ },
+ {
+  "q": {
+   "en": "Find the next number in the series: 2, 6, 12, 20, 30, ?",
+   "as": "শ্ৰেণীটোত পৰৱৰ্তী সংখ্যাটো নিৰ্ণয় কৰা: ২, ৬, ১২, ২০, ৩০, ?"
+  },
+  "options": [
+   {
+    "en": "42",
+    "as": "৪২"
+   },
+   {
+    "en": "52",
+    "as": "৫২"
+   },
+   {
+    "en": "32",
+    "as": "৩২"
+   },
+   {
+    "en": "44",
+    "as": "৪৪"
+   }
+  ],
+  "correct": 0,
+  "explanation": {
+   "en": "The pattern is n(n+1); the next term is 42.",
+   "as": "শৃংখলাটো n(n+১); পৰৱৰ্তী পদ ৪২।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Sequence",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_series"
+  ],
+  "_kind": "arith_series",
+  "_args": [
+   [
+    2,
+    6,
+    12,
+    20,
+    30
+   ],
+   42
+  ],
+  "id": "arithmetic-reasoning-061"
+ },
+ {
+  "q": {
+   "en": "Find the next number in the series: 3, 8, 15, 24, 35, ?",
+   "as": "শ্ৰেণীটোত পৰৱৰ্তী সংখ্যাটো নিৰ্ণয় কৰা: ৩, ৮, ১৫, ২৪, ৩৫, ?"
+  },
+  "options": [
+   {
+    "en": "59",
+    "as": "৫৯"
+   },
+   {
+    "en": "48",
+    "as": "৪৮"
+   },
+   {
+    "en": "37",
+    "as": "৩৭"
+   },
+   {
+    "en": "50",
+    "as": "৫০"
+   }
+  ],
+  "correct": 1,
+  "explanation": {
+   "en": "The pattern is n² − 1; the next term is 48.",
+   "as": "শৃংখলাটো n² − ১; পৰৱৰ্তী পদ ৪৮।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Sequence",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_series"
+  ],
+  "_kind": "arith_series",
+  "_args": [
+   [
+    3,
+    8,
+    15,
+    24,
+    35
+   ],
+   48
+  ],
+  "id": "arithmetic-reasoning-062"
+ },
+ {
+  "q": {
+   "en": "Find the next number in the series: 5, 10, 20, 40, 80, ?",
+   "as": "শ্ৰেণীটোত পৰৱৰ্তী সংখ্যাটো নিৰ্ণয় কৰা: ৫, ১০, ২০, ৪০, ৮০, ?"
+  },
+  "options": [
+   {
+    "en": "200",
+    "as": "২০০"
+   },
+   {
+    "en": "120",
+    "as": "১২০"
+   },
+   {
+    "en": "160",
+    "as": "১৬০"
+   },
+   {
+    "en": "162",
+    "as": "১৬২"
+   }
+  ],
+  "correct": 2,
+  "explanation": {
+   "en": "The pattern is each term doubles; the next term is 160.",
+   "as": "শৃংখলাটো each term doubles; পৰৱৰ্তী পদ ১৬০।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Sequence",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_series"
+  ],
+  "_kind": "arith_series",
+  "_args": [
+   [
+    5,
+    10,
+    20,
+    40,
+    80
+   ],
+   160
+  ],
+  "id": "arithmetic-reasoning-063"
+ },
+ {
+  "q": {
+   "en": "Find the next number in the series: 1, 4, 9, 16, 25, ?",
+   "as": "শ্ৰেণীটোত পৰৱৰ্তী সংখ্যাটো নিৰ্ণয় কৰা: ১, ৪, ৯, ১৬, ২৫, ?"
+  },
+  "options": [
+   {
+    "en": "45",
+    "as": "৪৫"
+   },
+   {
+    "en": "27",
+    "as": "২৭"
+   },
+   {
+    "en": "38",
+    "as": "৩৮"
+   },
+   {
+    "en": "36",
+    "as": "৩৬"
+   }
+  ],
+  "correct": 3,
+  "explanation": {
+   "en": "The pattern is perfect squares; the next term is 36.",
+   "as": "শৃংখলাটো perfect squares; পৰৱৰ্তী পদ ৩৬।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Sequence",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_series"
+  ],
+  "_kind": "arith_series",
+  "_args": [
+   [
+    1,
+    4,
+    9,
+    16,
+    25
+   ],
+   36
+  ],
+  "id": "arithmetic-reasoning-064"
+ },
+ {
+  "q": {
+   "en": "Find the next number in the series: 2, 3, 5, 8, 12, ?",
+   "as": "শ্ৰেণীটোত পৰৱৰ্তী সংখ্যাটো নিৰ্ণয় কৰা: ২, ৩, ৫, ৮, ১২, ?"
+  },
+  "options": [
+   {
+    "en": "17",
+    "as": "১৭"
+   },
+   {
+    "en": "21",
+    "as": "২১"
+   },
+   {
+    "en": "13",
+    "as": "১৩"
+   },
+   {
+    "en": "19",
+    "as": "১৯"
+   }
+  ],
+  "correct": 0,
+  "explanation": {
+   "en": "The pattern is differences 1, 2, 3, 4, 5; the next term is 17.",
+   "as": "শৃংখলাটো differences ১, ২, ৩, ৪, ৫; পৰৱৰ্তী পদ ১৭।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Sequence",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_series"
+  ],
+  "_kind": "arith_series",
+  "_args": [
+   [
+    2,
+    3,
+    5,
+    8,
+    12
+   ],
+   17
+  ],
+  "id": "arithmetic-reasoning-065"
+ },
+ {
+  "q": {
+   "en": "Find the next number in the series: 7, 14, 28, 56, 112, ?",
+   "as": "শ্ৰেণীটোত পৰৱৰ্তী সংখ্যাটো নিৰ্ণয় কৰা: ৭, ১৪, ২৮, ৫৬, ১১২, ?"
+  },
+  "options": [
+   {
+    "en": "280",
+    "as": "২৮০"
+   },
+   {
+    "en": "224",
+    "as": "২২৪"
+   },
+   {
+    "en": "168",
+    "as": "১৬৮"
+   },
+   {
+    "en": "226",
+    "as": "২২৬"
+   }
+  ],
+  "correct": 1,
+  "explanation": {
+   "en": "The pattern is each term doubles; the next term is 224.",
+   "as": "শৃংখলাটো each term doubles; পৰৱৰ্তী পদ ২২৪।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Sequence",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_series"
+  ],
+  "_kind": "arith_series",
+  "_args": [
+   [
+    7,
+    14,
+    28,
+    56,
+    112
+   ],
+   224
+  ],
+  "id": "arithmetic-reasoning-066"
+ },
+ {
+  "q": {
+   "en": "In a class of 40 students, Ritu is 12th from the top. What is her rank from the bottom?",
+   "as": "৪০ জন ছাত্ৰ-ছাত্ৰীৰ শ্ৰেণীত ৰিতু ওপৰৰ পৰা ১২ তম। তলৰ পৰা তেওঁৰ স্থান কিমান?"
+  },
+  "options": [
+   {
+    "en": "31",
+    "as": "৩১"
+   },
+   {
+    "en": "27",
+    "as": "২৭"
+   },
+   {
+    "en": "29",
+    "as": "২৯"
+   },
+   {
+    "en": "30",
+    "as": "৩০"
+   }
+  ],
+  "correct": 2,
+  "explanation": {
+   "en": "Rank from bottom = total − rank from top + 1 = 40 − 12 + 1 = 29.",
+   "as": "তলৰ পৰা স্থান = মুঠ − ওপৰৰ পৰা স্থান + ১ = ৪০ − ১২ + ১ = ২৯।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Ranking",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_rank"
+  ],
+  "_kind": "arith_rank",
+  "_args": [
+   40,
+   12
+  ],
+  "id": "arithmetic-reasoning-067"
+ },
+ {
+  "q": {
+   "en": "In a class of 35 students, Ritu is 8th from the top. What is her rank from the bottom?",
+   "as": "৩৫ জন ছাত্ৰ-ছাত্ৰীৰ শ্ৰেণীত ৰিতু ওপৰৰ পৰা ৮ তম। তলৰ পৰা তেওঁৰ স্থান কিমান?"
+  },
+  "options": [
+   {
+    "en": "30",
+    "as": "৩০"
+   },
+   {
+    "en": "26",
+    "as": "২৬"
+   },
+   {
+    "en": "29",
+    "as": "২৯"
+   },
+   {
+    "en": "28",
+    "as": "২৮"
+   }
+  ],
+  "correct": 3,
+  "explanation": {
+   "en": "Rank from bottom = total − rank from top + 1 = 35 − 8 + 1 = 28.",
+   "as": "তলৰ পৰা স্থান = মুঠ − ওপৰৰ পৰা স্থান + ১ = ৩৫ − ৮ + ১ = ২৮।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Ranking",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_rank"
+  ],
+  "_kind": "arith_rank",
+  "_args": [
+   35,
+   8
+  ],
+  "id": "arithmetic-reasoning-068"
+ },
+ {
+  "q": {
+   "en": "In a class of 50 students, Ritu is 27th from the top. What is her rank from the bottom?",
+   "as": "৫০ জন ছাত্ৰ-ছাত্ৰীৰ শ্ৰেণীত ৰিতু ওপৰৰ পৰা ২৭ তম। তলৰ পৰা তেওঁৰ স্থান কিমান?"
+  },
+  "options": [
+   {
+    "en": "24",
+    "as": "২৪"
+   },
+   {
+    "en": "26",
+    "as": "২৬"
+   },
+   {
+    "en": "22",
+    "as": "২২"
+   },
+   {
+    "en": "25",
+    "as": "২৫"
+   }
+  ],
+  "correct": 0,
+  "explanation": {
+   "en": "Rank from bottom = total − rank from top + 1 = 50 − 27 + 1 = 24.",
+   "as": "তলৰ পৰা স্থান = মুঠ − ওপৰৰ পৰা স্থান + ১ = ৫০ − ২৭ + ১ = ২৪।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Ranking",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_rank"
+  ],
+  "_kind": "arith_rank",
+  "_args": [
+   50,
+   27
+  ],
+  "id": "arithmetic-reasoning-069"
+ },
+ {
+  "q": {
+   "en": "In a class of 60 students, Ritu is 45th from the top. What is her rank from the bottom?",
+   "as": "৬০ জন ছাত্ৰ-ছাত্ৰীৰ শ্ৰেণীত ৰিতু ওপৰৰ পৰা ৪৫ তম। তলৰ পৰা তেওঁৰ স্থান কিমান?"
+  },
+  "options": [
+   {
+    "en": "18",
+    "as": "১৮"
+   },
+   {
+    "en": "16",
+    "as": "১৬"
+   },
+   {
+    "en": "14",
+    "as": "১৪"
+   },
+   {
+    "en": "17",
+    "as": "১৭"
+   }
+  ],
+  "correct": 1,
+  "explanation": {
+   "en": "Rank from bottom = total − rank from top + 1 = 60 − 45 + 1 = 16.",
+   "as": "তলৰ পৰা স্থান = মুঠ − ওপৰৰ পৰা স্থান + ১ = ৬০ − ৪৫ + ১ = ১৬।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Ranking",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_rank"
+  ],
+  "_kind": "arith_rank",
+  "_args": [
+   60,
+   45
+  ],
+  "id": "arithmetic-reasoning-070"
+ },
+ {
+  "q": {
+   "en": "In a class of 25 students, Ritu is 7th from the top. What is her rank from the bottom?",
+   "as": "২৫ জন ছাত্ৰ-ছাত্ৰীৰ শ্ৰেণীত ৰিতু ওপৰৰ পৰা ৭ তম। তলৰ পৰা তেওঁৰ স্থান কিমান?"
+  },
+  "options": [
+   {
+    "en": "21",
+    "as": "২১"
+   },
+   {
+    "en": "17",
+    "as": "১৭"
+   },
+   {
+    "en": "19",
+    "as": "১৯"
+   },
+   {
+    "en": "20",
+    "as": "২০"
+   }
+  ],
+  "correct": 2,
+  "explanation": {
+   "en": "Rank from bottom = total − rank from top + 1 = 25 − 7 + 1 = 19.",
+   "as": "তলৰ পৰা স্থান = মুঠ − ওপৰৰ পৰা স্থান + ১ = ২৫ − ৭ + ১ = ১৯।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Ranking",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_rank"
+  ],
+  "_kind": "arith_rank",
+  "_args": [
+   25,
+   7
+  ],
+  "id": "arithmetic-reasoning-071"
+ },
+ {
+  "q": {
+   "en": "In a class of 48 students, Ritu is 33rd from the top. What is her rank from the bottom?",
+   "as": "৪৮ জন ছাত্ৰ-ছাত্ৰীৰ শ্ৰেণীত ৰিতু ওপৰৰ পৰা ৩৩ তম। তলৰ পৰা তেওঁৰ স্থান কিমান?"
+  },
+  "options": [
+   {
+    "en": "18",
+    "as": "১৮"
+   },
+   {
+    "en": "14",
+    "as": "১৪"
+   },
+   {
+    "en": "17",
+    "as": "১৭"
+   },
+   {
+    "en": "16",
+    "as": "১৬"
+   }
+  ],
+  "correct": 3,
+  "explanation": {
+   "en": "Rank from bottom = total − rank from top + 1 = 48 − 33 + 1 = 16.",
+   "as": "তলৰ পৰা স্থান = মুঠ − ওপৰৰ পৰা স্থান + ১ = ৪৮ − ৩৩ + ১ = ১৬।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Ranking",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_rank"
+  ],
+  "_kind": "arith_rank",
+  "_args": [
+   48,
+   33
+  ],
+  "id": "arithmetic-reasoning-072"
+ },
+ {
+  "q": {
+   "en": "A and B invest Rs 6000 and Rs 4000 for the same period and earn a profit of Rs 5000. What is A's share?",
+   "as": "A আৰু B এ একে সময়ৰ বাবে Rs ৬০০০ আৰু Rs ৪০০০ বিনিয়োগ কৰি Rs ৫০০০ লাভ কৰে। A ৰ অংশ কিমান?"
+  },
+  "options": [
+   {
+    "en": "3000",
+    "as": "৩০০০"
+   },
+   {
+    "en": "2000",
+    "as": "২০০০"
+   },
+   {
+    "en": "3100",
+    "as": "৩১০০"
+   },
+   {
+    "en": "2900",
+    "as": "২৯০০"
+   }
+  ],
+  "correct": 0,
+  "explanation": {
+   "en": "Profit is shared in the investment ratio 6000:4000; A's share = 5000 × 6000/10000 = Rs 3000.",
+   "as": "লাভ ৬০০০:৪০০০ অনুপাতত ভাগ হয়; A ৰ অংশ = ৫০০০ × ৬০০০/১০০০০ = Rs ৩০০০।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Partnership",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_partnership"
+  ],
+  "_kind": "arith_partnership",
+  "_args": [
+   6000,
+   4000,
+   5000
+  ],
+  "id": "arithmetic-reasoning-073"
+ },
+ {
+  "q": {
+   "en": "A and B invest Rs 8000 and Rs 12000 for the same period and earn a profit of Rs 10000. What is A's share?",
+   "as": "A আৰু B এ একে সময়ৰ বাবে Rs ৮০০০ আৰু Rs ১২০০০ বিনিয়োগ কৰি Rs ১০০০০ লাভ কৰে। A ৰ অংশ কিমান?"
+  },
+  "options": [
+   {
+    "en": "6000",
+    "as": "৬০০০"
+   },
+   {
+    "en": "4000",
+    "as": "৪০০০"
+   },
+   {
+    "en": "4100",
+    "as": "৪১০০"
+   },
+   {
+    "en": "3900",
+    "as": "৩৯০০"
+   }
+  ],
+  "correct": 1,
+  "explanation": {
+   "en": "Profit is shared in the investment ratio 8000:12000; A's share = 10000 × 8000/20000 = Rs 4000.",
+   "as": "লাভ ৮০০০:১২০০০ অনুপাতত ভাগ হয়; A ৰ অংশ = ১০০০০ × ৮০০০/২০০০০ = Rs ৪০০০।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Partnership",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_partnership"
+  ],
+  "_kind": "arith_partnership",
+  "_args": [
+   8000,
+   12000,
+   10000
+  ],
+  "id": "arithmetic-reasoning-074"
+ },
+ {
+  "q": {
+   "en": "A and B invest Rs 15000 and Rs 10000 for the same period and earn a profit of Rs 12500. What is A's share?",
+   "as": "A আৰু B এ একে সময়ৰ বাবে Rs ১৫০০০ আৰু Rs ১০০০০ বিনিয়োগ কৰি Rs ১২৫০০ লাভ কৰে। A ৰ অংশ কিমান?"
+  },
+  "options": [
+   {
+    "en": "5000",
+    "as": "৫০০০"
+   },
+   {
+    "en": "7600",
+    "as": "৭৬০০"
+   },
+   {
+    "en": "7500",
+    "as": "৭৫০০"
+   },
+   {
+    "en": "7400",
+    "as": "৭৪০০"
+   }
+  ],
+  "correct": 2,
+  "explanation": {
+   "en": "Profit is shared in the investment ratio 15000:10000; A's share = 12500 × 15000/25000 = Rs 7500.",
+   "as": "লাভ ১৫০০০:১০০০০ অনুপাতত ভাগ হয়; A ৰ অংশ = ১২৫০০ × ১৫০০০/২৫০০০ = Rs ৭৫০০।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Partnership",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_partnership"
+  ],
+  "_kind": "arith_partnership",
+  "_args": [
+   15000,
+   10000,
+   12500
+  ],
+  "id": "arithmetic-reasoning-075"
+ },
+ {
+  "q": {
+   "en": "A and B invest Rs 9000 and Rs 6000 for the same period and earn a profit of Rs 7500. What is A's share?",
+   "as": "A আৰু B এ একে সময়ৰ বাবে Rs ৯০০০ আৰু Rs ৬০০০ বিনিয়োগ কৰি Rs ৭৫০০ লাভ কৰে। A ৰ অংশ কিমান?"
+  },
+  "options": [
+   {
+    "en": "3000",
+    "as": "৩০০০"
+   },
+   {
+    "en": "4600",
+    "as": "৪৬০০"
+   },
+   {
+    "en": "4400",
+    "as": "৪৪০০"
+   },
+   {
+    "en": "4500",
+    "as": "৪৫০০"
+   }
+  ],
+  "correct": 3,
+  "explanation": {
+   "en": "Profit is shared in the investment ratio 9000:6000; A's share = 7500 × 9000/15000 = Rs 4500.",
+   "as": "লাভ ৯০০০:৬০০০ অনুপাতত ভাগ হয়; A ৰ অংশ = ৭৫০০ × ৯০০০/১৫০০০ = Rs ৪৫০০।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Partnership",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_partnership"
+  ],
+  "_kind": "arith_partnership",
+  "_args": [
+   9000,
+   6000,
+   7500
+  ],
+  "id": "arithmetic-reasoning-076"
+ },
+ {
+  "q": {
+   "en": "A and B invest Rs 12000 and Rs 18000 for the same period and earn a profit of Rs 15000. What is A's share?",
+   "as": "A আৰু B এ একে সময়ৰ বাবে Rs ১২০০০ আৰু Rs ১৮০০০ বিনিয়োগ কৰি Rs ১৫০০০ লাভ কৰে। A ৰ অংশ কিমান?"
+  },
+  "options": [
+   {
+    "en": "6000",
+    "as": "৬০০০"
+   },
+   {
+    "en": "9000",
+    "as": "৯০০০"
+   },
+   {
+    "en": "6100",
+    "as": "৬১০০"
+   },
+   {
+    "en": "5900",
+    "as": "৫৯০০"
+   }
+  ],
+  "correct": 0,
+  "explanation": {
+   "en": "Profit is shared in the investment ratio 12000:18000; A's share = 15000 × 12000/30000 = Rs 6000.",
+   "as": "লাভ ১২০০০:১৮০০০ অনুপাতত ভাগ হয়; A ৰ অংশ = ১৫০০০ × ১২০০০/৩০০০০ = Rs ৬০০০।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Partnership",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_partnership"
+  ],
+  "_kind": "arith_partnership",
+  "_args": [
+   12000,
+   18000,
+   15000
+  ],
+  "id": "arithmetic-reasoning-077"
+ },
+ {
+  "q": {
+   "en": "A and B invest Rs 5000 and Rs 7000 for the same period and earn a profit of Rs 6000. What is A's share?",
+   "as": "A আৰু B এ একে সময়ৰ বাবে Rs ৫০০০ আৰু Rs ৭০০০ বিনিয়োগ কৰি Rs ৬০০০ লাভ কৰে। A ৰ অংশ কিমান?"
+  },
+  "options": [
+   {
+    "en": "3500",
+    "as": "৩৫০০"
+   },
+   {
+    "en": "2500",
+    "as": "২৫০০"
+   },
+   {
+    "en": "2600",
+    "as": "২৬০০"
+   },
+   {
+    "en": "2400",
+    "as": "২৪০০"
+   }
+  ],
+  "correct": 1,
+  "explanation": {
+   "en": "Profit is shared in the investment ratio 5000:7000; A's share = 6000 × 5000/12000 = Rs 2500.",
+   "as": "লাভ ৫০০০:৭০০০ অনুপাতত ভাগ হয়; A ৰ অংশ = ৬০০০ × ৫০০০/১২০০০ = Rs ২৫০০।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Partnership",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_partnership"
+  ],
+  "_kind": "arith_partnership",
+  "_args": [
+   5000,
+   7000,
+   6000
+  ],
+  "id": "arithmetic-reasoning-078"
+ },
+ {
+  "q": {
+   "en": "A vessel contains 60 litres of a milk-water mixture in the ratio 3:2. How much milk is in it?",
+   "as": "এটা পাত্ৰত ৬০ লিটাৰ দুধ-পানীৰ মিশ্ৰণ ৩:২ অনুপাতত আছে। তাত কিমান দুধ আছে?"
+  },
+  "options": [
+   {
+    "en": "24",
+    "as": "২৪"
+   },
+   {
+    "en": "31",
+    "as": "৩১"
+   },
+   {
+    "en": "36",
+    "as": "৩৬"
+   },
+   {
+    "en": "46",
+    "as": "৪৬"
+   }
+  ],
+  "correct": 2,
+  "explanation": {
+   "en": "Milk = total × 3/5 = 60 × 3/5 = 36 litres.",
+   "as": "দুধ = মুঠ × ৩/৫ = ৬০ × ৩/৫ = ৩৬ লিটাৰ।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Mixture",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_mixture"
+  ],
+  "_kind": "arith_mixture",
+  "_args": [
+   3,
+   2,
+   60
+  ],
+  "id": "arithmetic-reasoning-079"
+ },
+ {
+  "q": {
+   "en": "A vessel contains 80 litres of a milk-water mixture in the ratio 5:3. How much milk is in it?",
+   "as": "এটা পাত্ৰত ৮০ লিটাৰ দুধ-পানীৰ মিশ্ৰণ ৫:৩ অনুপাতত আছে। তাত কিমান দুধ আছে?"
+  },
+  "options": [
+   {
+    "en": "30",
+    "as": "৩০"
+   },
+   {
+    "en": "45",
+    "as": "৪৫"
+   },
+   {
+    "en": "60",
+    "as": "৬০"
+   },
+   {
+    "en": "50",
+    "as": "৫০"
+   }
+  ],
+  "correct": 3,
+  "explanation": {
+   "en": "Milk = total × 5/8 = 80 × 5/8 = 50 litres.",
+   "as": "দুধ = মুঠ × ৫/৮ = ৮০ × ৫/৮ = ৫০ লিটাৰ।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Mixture",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_mixture"
+  ],
+  "_kind": "arith_mixture",
+  "_args": [
+   5,
+   3,
+   80
+  ],
+  "id": "arithmetic-reasoning-080"
+ },
+ {
+  "q": {
+   "en": "A vessel contains 88 litres of a milk-water mixture in the ratio 7:4. How much milk is in it?",
+   "as": "এটা পাত্ৰত ৮৮ লিটাৰ দুধ-পানীৰ মিশ্ৰণ ৭:৪ অনুপাতত আছে। তাত কিমান দুধ আছে?"
+  },
+  "options": [
+   {
+    "en": "56",
+    "as": "৫৬"
+   },
+   {
+    "en": "32",
+    "as": "৩২"
+   },
+   {
+    "en": "51",
+    "as": "৫১"
+   },
+   {
+    "en": "66",
+    "as": "৬৬"
+   }
+  ],
+  "correct": 0,
+  "explanation": {
+   "en": "Milk = total × 7/11 = 88 × 7/11 = 56 litres.",
+   "as": "দুধ = মুঠ × ৭/১১ = ৮৮ × ৭/১১ = ৫৬ লিটাৰ।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Mixture",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_mixture"
+  ],
+  "_kind": "arith_mixture",
+  "_args": [
+   7,
+   4,
+   88
+  ],
+  "id": "arithmetic-reasoning-081"
+ },
+ {
+  "q": {
+   "en": "A vessel contains 63 litres of a milk-water mixture in the ratio 2:5. How much milk is in it?",
+   "as": "এটা পাত্ৰত ৬৩ লিটাৰ দুধ-পানীৰ মিশ্ৰণ ২:৫ অনুপাতত আছে। তাত কিমান দুধ আছে?"
+  },
+  "options": [
+   {
+    "en": "45",
+    "as": "৪৫"
+   },
+   {
+    "en": "18",
+    "as": "১৮"
+   },
+   {
+    "en": "13",
+    "as": "১৩"
+   },
+   {
+    "en": "28",
+    "as": "২৮"
+   }
+  ],
+  "correct": 1,
+  "explanation": {
+   "en": "Milk = total × 2/7 = 63 × 2/7 = 18 litres.",
+   "as": "দুধ = মুঠ × ২/৭ = ৬৩ × ২/৭ = ১৮ লিটাৰ।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Mixture",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_mixture"
+  ],
+  "_kind": "arith_mixture",
+  "_args": [
+   2,
+   5,
+   63
+  ],
+  "id": "arithmetic-reasoning-082"
+ },
+ {
+  "q": {
+   "en": "A vessel contains 75 litres of a milk-water mixture in the ratio 4:1. How much milk is in it?",
+   "as": "এটা পাত্ৰত ৭৫ লিটাৰ দুধ-পানীৰ মিশ্ৰণ ৪:১ অনুপাতত আছে। তাত কিমান দুধ আছে?"
+  },
+  "options": [
+   {
+    "en": "15",
+    "as": "১৫"
+   },
+   {
+    "en": "55",
+    "as": "৫৫"
+   },
+   {
+    "en": "60",
+    "as": "৬০"
+   },
+   {
+    "en": "70",
+    "as": "৭০"
+   }
+  ],
+  "correct": 2,
+  "explanation": {
+   "en": "Milk = total × 4/5 = 75 × 4/5 = 60 litres.",
+   "as": "দুধ = মুঠ × ৪/৫ = ৭৫ × ৪/৫ = ৬০ লিটাৰ।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Mixture",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_mixture"
+  ],
+  "_kind": "arith_mixture",
+  "_args": [
+   4,
+   1,
+   75
+  ],
+  "id": "arithmetic-reasoning-083"
+ },
+ {
+  "q": {
+   "en": "A vessel contains 96 litres of a milk-water mixture in the ratio 5:7. How much milk is in it?",
+   "as": "এটা পাত্ৰত ৯৬ লিটাৰ দুধ-পানীৰ মিশ্ৰণ ৫:৭ অনুপাতত আছে। তাত কিমান দুধ আছে?"
+  },
+  "options": [
+   {
+    "en": "56",
+    "as": "৫৬"
+   },
+   {
+    "en": "35",
+    "as": "৩৫"
+   },
+   {
+    "en": "50",
+    "as": "৫০"
+   },
+   {
+    "en": "40",
+    "as": "৪০"
+   }
+  ],
+  "correct": 3,
+  "explanation": {
+   "en": "Milk = total × 5/12 = 96 × 5/12 = 40 litres.",
+   "as": "দুধ = মুঠ × ৫/১২ = ৯৬ × ৫/১২ = ৪০ লিটাৰ।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Mixture",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_mixture"
+  ],
+  "_kind": "arith_mixture",
+  "_args": [
+   5,
+   7,
+   96
+  ],
+  "id": "arithmetic-reasoning-084"
+ },
+ {
+  "q": {
+   "en": "A pipe fills a tank in 6 hours and a drain empties it in 12 hours. If both are opened together, in how many hours will the tank be full?",
+   "as": "এটা নলে ৬ ঘণ্টাত টেংকী ভৰ্তি কৰে আৰু এটা নিগৰি নলে ১২ ঘণ্টাত খালী কৰে। দুয়ো একেলগে খুলিলে কিমান ঘণ্টাত টেংকী ভৰিব?"
+  },
+  "options": [
+   {
+    "en": "12",
+    "as": "১২"
+   },
+   {
+    "en": "13",
+    "as": "১৩"
+   },
+   {
+    "en": "11",
+    "as": "১১"
+   },
+   {
+    "en": "14",
+    "as": "১৪"
+   }
+  ],
+  "correct": 0,
+  "explanation": {
+   "en": "Net filling in 1 hour = 1/6 − 1/12 = 6/72; time = 72/6 = 12 hours.",
+   "as": "১ ঘণ্টাত নেট ভৰা = ১/৬ − ১/১২ = ৬/৭২; সময় = ৭২/৬ = ১২ ঘণ্টা।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Rate_(mathematics)",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_pipes"
+  ],
+  "_kind": "arith_pipes",
+  "_args": [
+   6,
+   12
+  ],
+  "id": "arithmetic-reasoning-085"
+ },
+ {
+  "q": {
+   "en": "A pipe fills a tank in 8 hours and a drain empties it in 24 hours. If both are opened together, in how many hours will the tank be full?",
+   "as": "এটা নলে ৮ ঘণ্টাত টেংকী ভৰ্তি কৰে আৰু এটা নিগৰি নলে ২৪ ঘণ্টাত খালী কৰে। দুয়ো একেলগে খুলিলে কিমান ঘণ্টাত টেংকী ভৰিব?"
+  },
+  "options": [
+   {
+    "en": "13",
+    "as": "১৩"
+   },
+   {
+    "en": "12",
+    "as": "১২"
+   },
+   {
+    "en": "11",
+    "as": "১১"
+   },
+   {
+    "en": "14",
+    "as": "১৪"
+   }
+  ],
+  "correct": 1,
+  "explanation": {
+   "en": "Net filling in 1 hour = 1/8 − 1/24 = 16/192; time = 192/16 = 12 hours.",
+   "as": "১ ঘণ্টাত নেট ভৰা = ১/৮ − ১/২৪ = ১৬/১৯২; সময় = ১৯২/১৬ = ১২ ঘণ্টা।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Rate_(mathematics)",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_pipes"
+  ],
+  "_kind": "arith_pipes",
+  "_args": [
+   8,
+   24
+  ],
+  "id": "arithmetic-reasoning-086"
+ },
+ {
+  "q": {
+   "en": "A pipe fills a tank in 10 hours and a drain empties it in 15 hours. If both are opened together, in how many hours will the tank be full?",
+   "as": "এটা নলে ১০ ঘণ্টাত টেংকী ভৰ্তি কৰে আৰু এটা নিগৰি নলে ১৫ ঘণ্টাত খালী কৰে। দুয়ো একেলগে খুলিলে কিমান ঘণ্টাত টেংকী ভৰিব?"
+  },
+  "options": [
+   {
+    "en": "31",
+    "as": "৩১"
+   },
+   {
+    "en": "29",
+    "as": "২৯"
+   },
+   {
+    "en": "30",
+    "as": "৩০"
+   },
+   {
+    "en": "32",
+    "as": "৩২"
+   }
+  ],
+  "correct": 2,
+  "explanation": {
+   "en": "Net filling in 1 hour = 1/10 − 1/15 = 5/150; time = 150/5 = 30 hours.",
+   "as": "১ ঘণ্টাত নেট ভৰা = ১/১০ − ১/১৫ = ৫/১৫০; সময় = ১৫০/৫ = ৩০ ঘণ্টা।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Rate_(mathematics)",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_pipes"
+  ],
+  "_kind": "arith_pipes",
+  "_args": [
+   10,
+   15
+  ],
+  "id": "arithmetic-reasoning-087"
+ },
+ {
+  "q": {
+   "en": "A pipe fills a tank in 4 hours and a drain empties it in 12 hours. If both are opened together, in how many hours will the tank be full?",
+   "as": "এটা নলে ৪ ঘণ্টাত টেংকী ভৰ্তি কৰে আৰু এটা নিগৰি নলে ১২ ঘণ্টাত খালী কৰে। দুয়ো একেলগে খুলিলে কিমান ঘণ্টাত টেংকী ভৰিব?"
+  },
+  "options": [
+   {
+    "en": "7",
+    "as": "৭"
+   },
+   {
+    "en": "5",
+    "as": "৫"
+   },
+   {
+    "en": "8",
+    "as": "৮"
+   },
+   {
+    "en": "6",
+    "as": "৬"
+   }
+  ],
+  "correct": 3,
+  "explanation": {
+   "en": "Net filling in 1 hour = 1/4 − 1/12 = 8/48; time = 48/8 = 6 hours.",
+   "as": "১ ঘণ্টাত নেট ভৰা = ১/৪ − ১/১২ = ৮/৪৮; সময় = ৪৮/৮ = ৬ ঘণ্টা।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Rate_(mathematics)",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_pipes"
+  ],
+  "_kind": "arith_pipes",
+  "_args": [
+   4,
+   12
+  ],
+  "id": "arithmetic-reasoning-088"
+ },
+ {
+  "q": {
+   "en": "A pipe fills a tank in 9 hours and a drain empties it in 12 hours. If both are opened together, in how many hours will the tank be full?",
+   "as": "এটা নলে ৯ ঘণ্টাত টেংকী ভৰ্তি কৰে আৰু এটা নিগৰি নলে ১২ ঘণ্টাত খালী কৰে। দুয়ো একেলগে খুলিলে কিমান ঘণ্টাত টেংকী ভৰিব?"
+  },
+  "options": [
+   {
+    "en": "36",
+    "as": "৩৬"
+   },
+   {
+    "en": "37",
+    "as": "৩৭"
+   },
+   {
+    "en": "35",
+    "as": "৩৫"
+   },
+   {
+    "en": "38",
+    "as": "৩৮"
+   }
+  ],
+  "correct": 0,
+  "explanation": {
+   "en": "Net filling in 1 hour = 1/9 − 1/12 = 3/108; time = 108/3 = 36 hours.",
+   "as": "১ ঘণ্টাত নেট ভৰা = ১/৯ − ১/১২ = ৩/১০৮; সময় = ১০৮/৩ = ৩৬ ঘণ্টা।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Rate_(mathematics)",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_pipes"
+  ],
+  "_kind": "arith_pipes",
+  "_args": [
+   9,
+   12
+  ],
+  "id": "arithmetic-reasoning-089"
+ },
+ {
+  "q": {
+   "en": "A pipe fills a tank in 12 hours and a drain empties it in 18 hours. If both are opened together, in how many hours will the tank be full?",
+   "as": "এটা নলে ১২ ঘণ্টাত টেংকী ভৰ্তি কৰে আৰু এটা নিগৰি নলে ১৮ ঘণ্টাত খালী কৰে। দুয়ো একেলগে খুলিলে কিমান ঘণ্টাত টেংকী ভৰিব?"
+  },
+  "options": [
+   {
+    "en": "37",
+    "as": "৩৭"
+   },
+   {
+    "en": "36",
+    "as": "৩৬"
+   },
+   {
+    "en": "35",
+    "as": "৩৫"
+   },
+   {
+    "en": "38",
+    "as": "৩৮"
+   }
+  ],
+  "correct": 1,
+  "explanation": {
+   "en": "Net filling in 1 hour = 1/12 − 1/18 = 6/216; time = 216/6 = 36 hours.",
+   "as": "১ ঘণ্টাত নেট ভৰা = ১/১২ − ১/১৮ = ৬/২১৬; সময় = ২১৬/৬ = ৩৬ ঘণ্টা।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Rate_(mathematics)",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_pipes"
+  ],
+  "_kind": "arith_pipes",
+  "_args": [
+   12,
+   18
+  ],
+  "id": "arithmetic-reasoning-090"
+ },
+ {
+  "q": {
+   "en": "A boat goes 18 km/h downstream and 12 km/h upstream. What is its speed in still water?",
+   "as": "এখন নাওৱে সোঁতৰ সৈতে ১৮ km/h আৰু সোঁতৰ বিৰুদ্ধে ১২ km/h গতি কৰে। স্থিৰ পানীত তাৰ গতি কিমান?"
+  },
+  "options": [
+   {
+    "en": "17",
+    "as": "১৭"
+   },
+   {
+    "en": "13",
+    "as": "১৩"
+   },
+   {
+    "en": "15",
+    "as": "১৫"
+   },
+   {
+    "en": "16",
+    "as": "১৬"
+   }
+  ],
+  "correct": 2,
+  "explanation": {
+   "en": "Speed in still water = (downstream + upstream) ÷ 2 = (18+12) ÷ 2 = 15 km/h.",
+   "as": "স্থিৰ পানীত গতি = (সোঁতৰ সৈতে + সোঁতৰ বিৰুদ্ধে) ÷ ২ = (১৮+১২) ÷ ২ = ১৫ km/h।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Relative_velocity",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_boat"
+  ],
+  "_kind": "arith_boat",
+  "_args": [
+   18,
+   12
+  ],
+  "id": "arithmetic-reasoning-091"
+ },
+ {
+  "q": {
+   "en": "A boat goes 20 km/h downstream and 10 km/h upstream. What is its speed in still water?",
+   "as": "এখন নাওৱে সোঁতৰ সৈতে ২০ km/h আৰু সোঁতৰ বিৰুদ্ধে ১০ km/h গতি কৰে। স্থিৰ পানীত তাৰ গতি কিমান?"
+  },
+  "options": [
+   {
+    "en": "17",
+    "as": "১৭"
+   },
+   {
+    "en": "13",
+    "as": "১৩"
+   },
+   {
+    "en": "16",
+    "as": "১৬"
+   },
+   {
+    "en": "15",
+    "as": "১৫"
+   }
+  ],
+  "correct": 3,
+  "explanation": {
+   "en": "Speed in still water = (downstream + upstream) ÷ 2 = (20+10) ÷ 2 = 15 km/h.",
+   "as": "স্থিৰ পানীত গতি = (সোঁতৰ সৈতে + সোঁতৰ বিৰুদ্ধে) ÷ ২ = (২০+১০) ÷ ২ = ১৫ km/h।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Relative_velocity",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_boat"
+  ],
+  "_kind": "arith_boat",
+  "_args": [
+   20,
+   10
+  ],
+  "id": "arithmetic-reasoning-092"
+ },
+ {
+  "q": {
+   "en": "A boat goes 24 km/h downstream and 16 km/h upstream. What is its speed in still water?",
+   "as": "এখন নাওৱে সোঁতৰ সৈতে ২৪ km/h আৰু সোঁতৰ বিৰুদ্ধে ১৬ km/h গতি কৰে। স্থিৰ পানীত তাৰ গতি কিমান?"
+  },
+  "options": [
+   {
+    "en": "20",
+    "as": "২০"
+   },
+   {
+    "en": "22",
+    "as": "২২"
+   },
+   {
+    "en": "18",
+    "as": "১৮"
+   },
+   {
+    "en": "21",
+    "as": "২১"
+   }
+  ],
+  "correct": 0,
+  "explanation": {
+   "en": "Speed in still water = (downstream + upstream) ÷ 2 = (24+16) ÷ 2 = 20 km/h.",
+   "as": "স্থিৰ পানীত গতি = (সোঁতৰ সৈতে + সোঁতৰ বিৰুদ্ধে) ÷ ২ = (২৪+১৬) ÷ ২ = ২০ km/h।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Relative_velocity",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_boat"
+  ],
+  "_kind": "arith_boat",
+  "_args": [
+   24,
+   16
+  ],
+  "id": "arithmetic-reasoning-093"
+ },
+ {
+  "q": {
+   "en": "A boat goes 15 km/h downstream and 9 km/h upstream. What is its speed in still water?",
+   "as": "এখন নাওৱে সোঁতৰ সৈতে ১৫ km/h আৰু সোঁতৰ বিৰুদ্ধে ৯ km/h গতি কৰে। স্থিৰ পানীত তাৰ গতি কিমান?"
+  },
+  "options": [
+   {
+    "en": "14",
+    "as": "১৪"
+   },
+   {
+    "en": "12",
+    "as": "১২"
+   },
+   {
+    "en": "10",
+    "as": "১০"
+   },
+   {
+    "en": "13",
+    "as": "১৩"
+   }
+  ],
+  "correct": 1,
+  "explanation": {
+   "en": "Speed in still water = (downstream + upstream) ÷ 2 = (15+9) ÷ 2 = 12 km/h.",
+   "as": "স্থিৰ পানীত গতি = (সোঁতৰ সৈতে + সোঁতৰ বিৰুদ্ধে) ÷ ২ = (১৫+৯) ÷ ২ = ১২ km/h।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Relative_velocity",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_boat"
+  ],
+  "_kind": "arith_boat",
+  "_args": [
+   15,
+   9
+  ],
+  "id": "arithmetic-reasoning-094"
+ },
+ {
+  "q": {
+   "en": "A boat goes 22 km/h downstream and 14 km/h upstream. What is its speed in still water?",
+   "as": "এখন নাওৱে সোঁতৰ সৈতে ২২ km/h আৰু সোঁতৰ বিৰুদ্ধে ১৪ km/h গতি কৰে। স্থিৰ পানীত তাৰ গতি কিমান?"
+  },
+  "options": [
+   {
+    "en": "20",
+    "as": "২০"
+   },
+   {
+    "en": "16",
+    "as": "১৬"
+   },
+   {
+    "en": "18",
+    "as": "১৮"
+   },
+   {
+    "en": "19",
+    "as": "১৯"
+   }
+  ],
+  "correct": 2,
+  "explanation": {
+   "en": "Speed in still water = (downstream + upstream) ÷ 2 = (22+14) ÷ 2 = 18 km/h.",
+   "as": "স্থিৰ পানীত গতি = (সোঁতৰ সৈতে + সোঁতৰ বিৰুদ্ধে) ÷ ২ = (২২+১৪) ÷ ২ = ১৮ km/h।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Relative_velocity",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_boat"
+  ],
+  "_kind": "arith_boat",
+  "_args": [
+   22,
+   14
+  ],
+  "id": "arithmetic-reasoning-095"
+ },
+ {
+  "q": {
+   "en": "A boat goes 16 km/h downstream and 8 km/h upstream. What is its speed in still water?",
+   "as": "এখন নাওৱে সোঁতৰ সৈতে ১৬ km/h আৰু সোঁতৰ বিৰুদ্ধে ৮ km/h গতি কৰে। স্থিৰ পানীত তাৰ গতি কিমান?"
+  },
+  "options": [
+   {
+    "en": "14",
+    "as": "১৪"
+   },
+   {
+    "en": "10",
+    "as": "১০"
+   },
+   {
+    "en": "13",
+    "as": "১৩"
+   },
+   {
+    "en": "12",
+    "as": "১২"
+   }
+  ],
+  "correct": 3,
+  "explanation": {
+   "en": "Speed in still water = (downstream + upstream) ÷ 2 = (16+8) ÷ 2 = 12 km/h.",
+   "as": "স্থিৰ পানীত গতি = (সোঁতৰ সৈতে + সোঁতৰ বিৰুদ্ধে) ÷ ২ = (১৬+৮) ÷ ২ = ১২ km/h।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Relative_velocity",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_boat"
+  ],
+  "_kind": "arith_boat",
+  "_args": [
+   16,
+   8
+  ],
+  "id": "arithmetic-reasoning-096"
+ },
+ {
+  "q": {
+   "en": "Which is the largest fraction: 1/2, 2/3, 3/5 or 5/8?",
+   "as": "কোনটো আটাইতকৈ ডাঙৰ ভগ্নাংশ: ১/২, ২/৩, ৩/৫ নে ৫/৮?"
+  },
+  "options": [
+   {
+    "en": "2/3",
+    "as": "২/৩"
+   },
+   {
+    "en": "1/2",
+    "as": "১/২"
+   },
+   {
+    "en": "3/5",
+    "as": "৩/৫"
+   },
+   {
+    "en": "5/8",
+    "as": "৫/৮"
+   }
+  ],
+  "correct": 0,
+  "explanation": {
+   "en": "Converting to decimals gives 1/2≈0.500, 2/3≈0.667, 3/5≈0.600, 5/8≈0.625; the largest is 2/3.",
+   "as": "দশমিকলৈ ৰূপান্তৰ কৰিলে ১/২≈০.৫০০, ২/৩≈০.৬৬৭, ৩/৫≈০.৬০০, ৫/৮≈০.৬২৫; আটাইতকৈ ডাঙৰ ২/৩।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Fraction",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_fraction"
+  ],
+  "_kind": "arith_fraction",
+  "_args": [
+   "1/2",
+   "2/3",
+   "3/5",
+   "5/8"
+  ],
+  "id": "arithmetic-reasoning-097"
+ },
+ {
+  "q": {
+   "en": "Which is the largest fraction: 3/4, 5/6, 7/12 or 2/3?",
+   "as": "কোনটো আটাইতকৈ ডাঙৰ ভগ্নাংশ: ৩/৪, ৫/৬, ৭/১২ নে ২/৩?"
+  },
+  "options": [
+   {
+    "en": "3/4",
+    "as": "৩/৪"
+   },
+   {
+    "en": "5/6",
+    "as": "৫/৬"
+   },
+   {
+    "en": "7/12",
+    "as": "৭/১২"
+   },
+   {
+    "en": "2/3",
+    "as": "২/৩"
+   }
+  ],
+  "correct": 1,
+  "explanation": {
+   "en": "Converting to decimals gives 3/4≈0.750, 5/6≈0.833, 7/12≈0.583, 2/3≈0.667; the largest is 5/6.",
+   "as": "দশমিকলৈ ৰূপান্তৰ কৰিলে ৩/৪≈০.৭৫০, ৫/৬≈০.৮৩৩, ৭/১২≈০.৫৮৩, ২/৩≈০.৬৬৭; আটাইতকৈ ডাঙৰ ৫/৬।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Fraction",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_fraction"
+  ],
+  "_kind": "arith_fraction",
+  "_args": [
+   "3/4",
+   "5/6",
+   "7/12",
+   "2/3"
+  ],
+  "id": "arithmetic-reasoning-098"
+ },
+ {
+  "q": {
+   "en": "Which is the largest fraction: 4/5, 7/10, 9/20 or 3/4?",
+   "as": "কোনটো আটাইতকৈ ডাঙৰ ভগ্নাংশ: ৪/৫, ৭/১০, ৯/২০ নে ৩/৪?"
+  },
+  "options": [
+   {
+    "en": "7/10",
+    "as": "৭/১০"
+   },
+   {
+    "en": "9/20",
+    "as": "৯/২০"
+   },
+   {
+    "en": "4/5",
+    "as": "৪/৫"
+   },
+   {
+    "en": "3/4",
+    "as": "৩/৪"
+   }
+  ],
+  "correct": 2,
+  "explanation": {
+   "en": "Converting to decimals gives 4/5≈0.800, 7/10≈0.700, 9/20≈0.450, 3/4≈0.750; the largest is 4/5.",
+   "as": "দশমিকলৈ ৰূপান্তৰ কৰিলে ৪/৫≈০.৮০০, ৭/১০≈০.৭০০, ৯/২০≈০.৪৫০, ৩/৪≈০.৭৫০; আটাইতকৈ ডাঙৰ ৪/৫।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Fraction",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_fraction"
+  ],
+  "_kind": "arith_fraction",
+  "_args": [
+   "4/5",
+   "7/10",
+   "9/20",
+   "3/4"
+  ],
+  "id": "arithmetic-reasoning-099"
+ },
+ {
+  "q": {
+   "en": "Which is the largest fraction: 5/8, 3/4, 7/12 or 2/3?",
+   "as": "কোনটো আটাইতকৈ ডাঙৰ ভগ্নাংশ: ৫/৮, ৩/৪, ৭/১২ নে ২/৩?"
+  },
+  "options": [
+   {
+    "en": "5/8",
+    "as": "৫/৮"
+   },
+   {
+    "en": "7/12",
+    "as": "৭/১২"
+   },
+   {
+    "en": "2/3",
+    "as": "২/৩"
+   },
+   {
+    "en": "3/4",
+    "as": "৩/৪"
+   }
+  ],
+  "correct": 3,
+  "explanation": {
+   "en": "Converting to decimals gives 5/8≈0.625, 3/4≈0.750, 7/12≈0.583, 2/3≈0.667; the largest is 3/4.",
+   "as": "দশমিকলৈ ৰূপান্তৰ কৰিলে ৫/৮≈০.৬২৫, ৩/৪≈০.৭৫০, ৭/১২≈০.৫৮৩, ২/৩≈০.৬৬৭; আটাইতকৈ ডাঙৰ ৩/৪।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Fraction",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_fraction"
+  ],
+  "_kind": "arith_fraction",
+  "_args": [
+   "5/8",
+   "3/4",
+   "7/12",
+   "2/3"
+  ],
+  "id": "arithmetic-reasoning-100"
+ },
+ {
+  "q": {
+   "en": "Which is the largest fraction: 2/5, 3/7, 4/9 or 5/11?",
+   "as": "কোনটো আটাইতকৈ ডাঙৰ ভগ্নাংশ: ২/৫, ৩/৭, ৪/৯ নে ৫/১১?"
+  },
+  "options": [
+   {
+    "en": "5/11",
+    "as": "৫/১১"
+   },
+   {
+    "en": "2/5",
+    "as": "২/৫"
+   },
+   {
+    "en": "3/7",
+    "as": "৩/৭"
+   },
+   {
+    "en": "4/9",
+    "as": "৪/৯"
+   }
+  ],
+  "correct": 0,
+  "explanation": {
+   "en": "Converting to decimals gives 2/5≈0.400, 3/7≈0.429, 4/9≈0.444, 5/11≈0.455; the largest is 5/11.",
+   "as": "দশমিকলৈ ৰূপান্তৰ কৰিলে ২/৫≈০.৪০০, ৩/৭≈০.৪২৯, ৪/৯≈০.৪৪৪, ৫/১১≈০.৪৫৫; আটাইতকৈ ডাঙৰ ৫/১১।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Fraction",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_fraction"
+  ],
+  "_kind": "arith_fraction",
+  "_args": [
+   "2/5",
+   "3/7",
+   "4/9",
+   "5/11"
+  ],
+  "id": "arithmetic-reasoning-101"
+ },
+ {
+  "q": {
+   "en": "Which is the largest fraction: 7/9, 5/6, 11/12 or 3/4?",
+   "as": "কোনটো আটাইতকৈ ডাঙৰ ভগ্নাংশ: ৭/৯, ৫/৬, ১১/১২ নে ৩/৪?"
+  },
+  "options": [
+   {
+    "en": "7/9",
+    "as": "৭/৯"
+   },
+   {
+    "en": "11/12",
+    "as": "১১/১২"
+   },
+   {
+    "en": "5/6",
+    "as": "৫/৬"
+   },
+   {
+    "en": "3/4",
+    "as": "৩/৪"
+   }
+  ],
+  "correct": 1,
+  "explanation": {
+   "en": "Converting to decimals gives 7/9≈0.778, 5/6≈0.833, 11/12≈0.917, 3/4≈0.750; the largest is 11/12.",
+   "as": "দশমিকলৈ ৰূপান্তৰ কৰিলে ৭/৯≈০.৭৭৮, ৫/৬≈০.৮৩৩, ১১/১২≈০.৯১৭, ৩/৪≈০.৭৫০; আটাইতকৈ ডাঙৰ ১১/১২।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Fraction",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_fraction"
+  ],
+  "_kind": "arith_fraction",
+  "_args": [
+   "7/9",
+   "5/6",
+   "11/12",
+   "3/4"
+  ],
+  "id": "arithmetic-reasoning-102"
+ },
+ {
+  "q": {
+   "en": "Find the missing number: 4 : 20 :: 7 : ?",
+   "as": "অনুপস্থিত সংখ্যাটো নিৰ্ণয় কৰা: ৪ : ২০ :: ৭ : ?"
+  },
+  "options": [
+   {
+    "en": "39",
+    "as": "৩৯"
+   },
+   {
+    "en": "31",
+    "as": "৩১"
+   },
+   {
+    "en": "35",
+    "as": "৩৫"
+   },
+   {
+    "en": "42",
+    "as": "৪২"
+   }
+  ],
+  "correct": 2,
+  "explanation": {
+   "en": "The relation is ×5; so 7 × 5 = 35.",
+   "as": "সম্পৰ্ক ×৫; গতিকে ৭ × ৫ = ৩৫।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Analogy",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_analogy"
+  ],
+  "_kind": "arith_analogy",
+  "_args": [
+   4,
+   20,
+   7
+  ],
+  "id": "arithmetic-reasoning-103"
+ },
+ {
+  "q": {
+   "en": "Find the missing number: 6 : 42 :: 9 : ?",
+   "as": "অনুপস্থিত সংখ্যাটো নিৰ্ণয় কৰা: ৬ : ৪২ :: ৯ : ?"
+  },
+  "options": [
+   {
+    "en": "69",
+    "as": "৬৯"
+   },
+   {
+    "en": "57",
+    "as": "৫৭"
+   },
+   {
+    "en": "72",
+    "as": "৭২"
+   },
+   {
+    "en": "63",
+    "as": "৬৩"
+   }
+  ],
+  "correct": 3,
+  "explanation": {
+   "en": "The relation is ×7; so 9 × 7 = 63.",
+   "as": "সম্পৰ্ক ×৭; গতিকে ৯ × ৭ = ৬৩।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Analogy",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_analogy"
+  ],
+  "_kind": "arith_analogy",
+  "_args": [
+   6,
+   42,
+   9
+  ],
+  "id": "arithmetic-reasoning-104"
+ },
+ {
+  "q": {
+   "en": "Find the missing number: 5 : 35 :: 8 : ?",
+   "as": "অনুপস্থিত সংখ্যাটো নিৰ্ণয় কৰা: ৫ : ৩৫ :: ৮ : ?"
+  },
+  "options": [
+   {
+    "en": "56",
+    "as": "৫৬"
+   },
+   {
+    "en": "61",
+    "as": "৬১"
+   },
+   {
+    "en": "51",
+    "as": "৫১"
+   },
+   {
+    "en": "64",
+    "as": "৬৪"
+   }
+  ],
+  "correct": 0,
+  "explanation": {
+   "en": "The relation is ×7; so 8 × 7 = 56.",
+   "as": "সম্পৰ্ক ×৭; গতিকে ৮ × ৭ = ৫৬।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Analogy",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_analogy"
+  ],
+  "_kind": "arith_analogy",
+  "_args": [
+   5,
+   35,
+   8
+  ],
+  "id": "arithmetic-reasoning-105"
+ },
+ {
+  "q": {
+   "en": "Find the missing number: 9 : 72 :: 11 : ?",
+   "as": "অনুপস্থিত সংখ্যাটো নিৰ্ণয় কৰা: ৯ : ৭২ :: ১১ : ?"
+  },
+  "options": [
+   {
+    "en": "97",
+    "as": "৯৭"
+   },
+   {
+    "en": "88",
+    "as": "৮৮"
+   },
+   {
+    "en": "79",
+    "as": "৭৯"
+   },
+   {
+    "en": "99",
+    "as": "৯৯"
+   }
+  ],
+  "correct": 1,
+  "explanation": {
+   "en": "The relation is ×8; so 11 × 8 = 88.",
+   "as": "সম্পৰ্ক ×৮; গতিকে ১১ × ৮ = ৮৮।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Analogy",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_analogy"
+  ],
+  "_kind": "arith_analogy",
+  "_args": [
+   9,
+   72,
+   11
+  ],
+  "id": "arithmetic-reasoning-106"
+ },
+ {
+  "q": {
+   "en": "Find the missing number: 3 : 21 :: 6 : ?",
+   "as": "অনুপস্থিত সংখ্যাটো নিৰ্ণয় কৰা: ৩ : ২১ :: ৬ : ?"
+  },
+  "options": [
+   {
+    "en": "45",
+    "as": "৪৫"
+   },
+   {
+    "en": "39",
+    "as": "৩৯"
+   },
+   {
+    "en": "42",
+    "as": "৪২"
+   },
+   {
+    "en": "48",
+    "as": "৪৮"
+   }
+  ],
+  "correct": 2,
+  "explanation": {
+   "en": "The relation is ×7; so 6 × 7 = 42.",
+   "as": "সম্পৰ্ক ×৭; গতিকে ৬ × ৭ = ৪২।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Analogy",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_analogy"
+  ],
+  "_kind": "arith_analogy",
+  "_args": [
+   3,
+   21,
+   6
+  ],
+  "id": "arithmetic-reasoning-107"
+ },
+ {
+  "q": {
+   "en": "Find the missing number: 8 : 64 :: 12 : ?",
+   "as": "অনুপস্থিত সংখ্যাটো নিৰ্ণয় কৰা: ৮ : ৬৪ :: ১২ : ?"
+  },
+  "options": [
+   {
+    "en": "104",
+    "as": "১০৪"
+   },
+   {
+    "en": "88",
+    "as": "৮৮"
+   },
+   {
+    "en": "108",
+    "as": "১০৮"
+   },
+   {
+    "en": "96",
+    "as": "৯৬"
+   }
+  ],
+  "correct": 3,
+  "explanation": {
+   "en": "The relation is ×8; so 12 × 8 = 96.",
+   "as": "সম্পৰ্ক ×৮; গতিকে ১২ × ৮ = ৯৬।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Analogy",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_analogy"
+  ],
+  "_kind": "arith_analogy",
+  "_args": [
+   8,
+   64,
+   12
+  ],
+  "id": "arithmetic-reasoning-108"
+ },
+ {
+  "q": {
+   "en": "Find the next letter in the series: A, C, E, G, ?",
+   "as": "শৃংখলাটোত পৰৱৰ্তী আখৰটো নিৰ্ণয় কৰা: A, C, E, G, ?"
+  },
+  "options": [
+   {
+    "en": "I",
+    "as": "I"
+   },
+   {
+    "en": "J",
+    "as": "J"
+   },
+   {
+    "en": "H",
+    "as": "H"
+   },
+   {
+    "en": "K",
+    "as": "K"
+   }
+  ],
+  "correct": 0,
+  "explanation": {
+   "en": "Each letter moves +2 place(s); after G the next letter is I.",
+   "as": "প্ৰতিটো আখৰ +২ ঠাই আগবাঢ়ে; G ৰ পিছত পৰৱৰ্তী আখৰ I।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Alphabet",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_alpha"
+  ],
+  "_kind": "arith_alpha",
+  "_args": [
+   [
+    "A",
+    "C",
+    "E",
+    "G"
+   ],
+   "I"
+  ],
+  "id": "arithmetic-reasoning-109"
+ },
+ {
+  "q": {
+   "en": "Find the next letter in the series: B, D, F, H, ?",
+   "as": "শৃংখলাটোত পৰৱৰ্তী আখৰটো নিৰ্ণয় কৰা: B, D, F, H, ?"
+  },
+  "options": [
+   {
+    "en": "K",
+    "as": "K"
+   },
+   {
+    "en": "J",
+    "as": "J"
+   },
+   {
+    "en": "I",
+    "as": "I"
+   },
+   {
+    "en": "L",
+    "as": "L"
+   }
+  ],
+  "correct": 1,
+  "explanation": {
+   "en": "Each letter moves +2 place(s); after H the next letter is J.",
+   "as": "প্ৰতিটো আখৰ +২ ঠাই আগবাঢ়ে; H ৰ পিছত পৰৱৰ্তী আখৰ J।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Alphabet",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_alpha"
+  ],
+  "_kind": "arith_alpha",
+  "_args": [
+   [
+    "B",
+    "D",
+    "F",
+    "H"
+   ],
+   "J"
+  ],
+  "id": "arithmetic-reasoning-110"
+ },
+ {
+  "q": {
+   "en": "Find the next letter in the series: C, F, I, L, ?",
+   "as": "শৃংখলাটোত পৰৱৰ্তী আখৰটো নিৰ্ণয় কৰা: C, F, I, L, ?"
+  },
+  "options": [
+   {
+    "en": "P",
+    "as": "P"
+   },
+   {
+    "en": "N",
+    "as": "N"
+   },
+   {
+    "en": "O",
+    "as": "O"
+   },
+   {
+    "en": "Q",
+    "as": "Q"
+   }
+  ],
+  "correct": 2,
+  "explanation": {
+   "en": "Each letter moves +3 place(s); after L the next letter is O.",
+   "as": "প্ৰতিটো আখৰ +৩ ঠাই আগবাঢ়ে; L ৰ পিছত পৰৱৰ্তী আখৰ O।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Alphabet",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_alpha"
+  ],
+  "_kind": "arith_alpha",
+  "_args": [
+   [
+    "C",
+    "F",
+    "I",
+    "L"
+   ],
+   "O"
+  ],
+  "id": "arithmetic-reasoning-111"
+ },
+ {
+  "q": {
+   "en": "Find the next letter in the series: A, D, G, J, ?",
+   "as": "শৃংখলাটোত পৰৱৰ্তী আখৰটো নিৰ্ণয় কৰা: A, D, G, J, ?"
+  },
+  "options": [
+   {
+    "en": "N",
+    "as": "N"
+   },
+   {
+    "en": "L",
+    "as": "L"
+   },
+   {
+    "en": "O",
+    "as": "O"
+   },
+   {
+    "en": "M",
+    "as": "M"
+   }
+  ],
+  "correct": 3,
+  "explanation": {
+   "en": "Each letter moves +3 place(s); after J the next letter is M.",
+   "as": "প্ৰতিটো আখৰ +৩ ঠাই আগবাঢ়ে; J ৰ পিছত পৰৱৰ্তী আখৰ M।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Alphabet",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_alpha"
+  ],
+  "_kind": "arith_alpha",
+  "_args": [
+   [
+    "A",
+    "D",
+    "G",
+    "J"
+   ],
+   "M"
+  ],
+  "id": "arithmetic-reasoning-112"
+ },
+ {
+  "q": {
+   "en": "Find the next letter in the series: Z, X, V, T, ?",
+   "as": "শৃংখলাটোত পৰৱৰ্তী আখৰটো নিৰ্ণয় কৰা: Z, X, V, T, ?"
+  },
+  "options": [
+   {
+    "en": "R",
+    "as": "R"
+   },
+   {
+    "en": "S",
+    "as": "S"
+   },
+   {
+    "en": "Q",
+    "as": "Q"
+   },
+   {
+    "en": "T",
+    "as": "T"
+   }
+  ],
+  "correct": 0,
+  "explanation": {
+   "en": "Each letter moves -2 place(s); after T the next letter is R.",
+   "as": "প্ৰতিটো আখৰ -২ ঠাই আগবাঢ়ে; T ৰ পিছত পৰৱৰ্তী আখৰ R।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Alphabet",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_alpha"
+  ],
+  "_kind": "arith_alpha",
+  "_args": [
+   [
+    "Z",
+    "X",
+    "V",
+    "T"
+   ],
+   "R"
+  ],
+  "id": "arithmetic-reasoning-113"
+ },
+ {
+  "q": {
+   "en": "Find the next letter in the series: B, E, H, K, ?",
+   "as": "শৃংখলাটোত পৰৱৰ্তী আখৰটো নিৰ্ণয় কৰা: B, E, H, K, ?"
+  },
+  "options": [
+   {
+    "en": "O",
+    "as": "O"
+   },
+   {
+    "en": "N",
+    "as": "N"
+   },
+   {
+    "en": "M",
+    "as": "M"
+   },
+   {
+    "en": "P",
+    "as": "P"
+   }
+  ],
+  "correct": 1,
+  "explanation": {
+   "en": "Each letter moves +3 place(s); after K the next letter is N.",
+   "as": "প্ৰতিটো আখৰ +৩ ঠাই আগবাঢ়ে; K ৰ পিছত পৰৱৰ্তী আখৰ N।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Alphabet",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_alpha"
+  ],
+  "_kind": "arith_alpha",
+  "_args": [
+   [
+    "B",
+    "E",
+    "H",
+    "K"
+   ],
+   "N"
+  ],
+  "id": "arithmetic-reasoning-114"
+ },
+ {
+  "q": {
+   "en": "The daily sales of a shop for five days were 12, 18, 24, 30 and 36. What was the average daily sale?",
+   "as": "এখন দোকানৰ পাঁচ দিনৰ দৈনিক বিক্ৰী ১২, ১৮, ২৪, ৩০ আৰু ৩৬ আছিল। দৈনিক গড় বিক্ৰী কিমান আছিল?"
+  },
+  "options": [
+   {
+    "en": "29",
+    "as": "২৯"
+   },
+   {
+    "en": "19",
+    "as": "১৯"
+   },
+   {
+    "en": "24",
+    "as": "২৪"
+   },
+   {
+    "en": "34",
+    "as": "৩৪"
+   }
+  ],
+  "correct": 2,
+  "explanation": {
+   "en": "Average = total ÷ 5 = 120 ÷ 5 = 24.",
+   "as": "গড় = মুঠ ÷ ৫ = ১২০ ÷ ৫ = ২৪।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Average",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_data"
+  ],
+  "_kind": "arith_data",
+  "_args": [
+   12,
+   18,
+   24,
+   30,
+   36
+  ],
+  "id": "arithmetic-reasoning-115"
+ },
+ {
+  "q": {
+   "en": "The daily sales of a shop for five days were 45, 50, 55, 60 and 65. What was the average daily sale?",
+   "as": "এখন দোকানৰ পাঁচ দিনৰ দৈনিক বিক্ৰী ৪৫, ৫০, ৫৫, ৬০ আৰু ৬৫ আছিল। দৈনিক গড় বিক্ৰী কিমান আছিল?"
+  },
+  "options": [
+   {
+    "en": "60",
+    "as": "৬০"
+   },
+   {
+    "en": "50",
+    "as": "৫০"
+   },
+   {
+    "en": "65",
+    "as": "৬৫"
+   },
+   {
+    "en": "55",
+    "as": "৫৫"
+   }
+  ],
+  "correct": 3,
+  "explanation": {
+   "en": "Average = total ÷ 5 = 275 ÷ 5 = 55.",
+   "as": "গড় = মুঠ ÷ ৫ = ২৭৫ ÷ ৫ = ৫৫।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Average",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_data"
+  ],
+  "_kind": "arith_data",
+  "_args": [
+   45,
+   50,
+   55,
+   60,
+   65
+  ],
+  "id": "arithmetic-reasoning-116"
+ },
+ {
+  "q": {
+   "en": "The daily sales of a shop for five days were 8, 12, 16, 20 and 24. What was the average daily sale?",
+   "as": "এখন দোকানৰ পাঁচ দিনৰ দৈনিক বিক্ৰী ৮, ১২, ১৬, ২০ আৰু ২৪ আছিল। দৈনিক গড় বিক্ৰী কিমান আছিল?"
+  },
+  "options": [
+   {
+    "en": "16",
+    "as": "১৬"
+   },
+   {
+    "en": "21",
+    "as": "২১"
+   },
+   {
+    "en": "11",
+    "as": "১১"
+   },
+   {
+    "en": "26",
+    "as": "২৬"
+   }
+  ],
+  "correct": 0,
+  "explanation": {
+   "en": "Average = total ÷ 5 = 80 ÷ 5 = 16.",
+   "as": "গড় = মুঠ ÷ ৫ = ৮০ ÷ ৫ = ১৬।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Average",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_data"
+  ],
+  "_kind": "arith_data",
+  "_args": [
+   8,
+   12,
+   16,
+   20,
+   24
+  ],
+  "id": "arithmetic-reasoning-117"
+ },
+ {
+  "q": {
+   "en": "The daily sales of a shop for five days were 70, 75, 80, 85 and 90. What was the average daily sale?",
+   "as": "এখন দোকানৰ পাঁচ দিনৰ দৈনিক বিক্ৰী ৭০, ৭৫, ৮০, ৮৫ আৰু ৯০ আছিল। দৈনিক গড় বিক্ৰী কিমান আছিল?"
+  },
+  "options": [
+   {
+    "en": "85",
+    "as": "৮৫"
+   },
+   {
+    "en": "80",
+    "as": "৮০"
+   },
+   {
+    "en": "75",
+    "as": "৭৫"
+   },
+   {
+    "en": "90",
+    "as": "৯০"
+   }
+  ],
+  "correct": 1,
+  "explanation": {
+   "en": "Average = total ÷ 5 = 400 ÷ 5 = 80.",
+   "as": "গড় = মুঠ ÷ ৫ = ৪০০ ÷ ৫ = ৮০।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Average",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_data"
+  ],
+  "_kind": "arith_data",
+  "_args": [
+   70,
+   75,
+   80,
+   85,
+   90
+  ],
+  "id": "arithmetic-reasoning-118"
+ },
+ {
+  "q": {
+   "en": "The daily sales of a shop for five days were 15, 25, 35, 45 and 55. What was the average daily sale?",
+   "as": "এখন দোকানৰ পাঁচ দিনৰ দৈনিক বিক্ৰী ১৫, ২৫, ৩৫, ৪৫ আৰু ৫৫ আছিল। দৈনিক গড় বিক্ৰী কিমান আছিল?"
+  },
+  "options": [
+   {
+    "en": "40",
+    "as": "৪০"
+   },
+   {
+    "en": "30",
+    "as": "৩০"
+   },
+   {
+    "en": "35",
+    "as": "৩৫"
+   },
+   {
+    "en": "45",
+    "as": "৪৫"
+   }
+  ],
+  "correct": 2,
+  "explanation": {
+   "en": "Average = total ÷ 5 = 175 ÷ 5 = 35.",
+   "as": "গড় = মুঠ ÷ ৫ = ১৭৫ ÷ ৫ = ৩৫।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Average",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_data"
+  ],
+  "_kind": "arith_data",
+  "_args": [
+   15,
+   25,
+   35,
+   45,
+   55
+  ],
+  "id": "arithmetic-reasoning-119"
+ },
+ {
+  "q": {
+   "en": "The daily sales of a shop for five days were 22, 28, 34, 40 and 46. What was the average daily sale?",
+   "as": "এখন দোকানৰ পাঁচ দিনৰ দৈনিক বিক্ৰী ২২, ২৮, ৩৪, ৪০ আৰু ৪৬ আছিল। দৈনিক গড় বিক্ৰী কিমান আছিল?"
+  },
+  "options": [
+   {
+    "en": "39",
+    "as": "৩৯"
+   },
+   {
+    "en": "29",
+    "as": "২৯"
+   },
+   {
+    "en": "44",
+    "as": "৪৪"
+   },
+   {
+    "en": "34",
+    "as": "৩৪"
+   }
+  ],
+  "correct": 3,
+  "explanation": {
+   "en": "Average = total ÷ 5 = 170 ÷ 5 = 34.",
+   "as": "গড় = মুঠ ÷ ৫ = ১৭০ ÷ ৫ = ৩৪।"
+  },
+  "source": "https://en.wikipedia.org/wiki/Average",
+  "difficulty": "hard",
+  "tags": [
+   "analytical-reasoning",
+   "arith_data"
+  ],
+  "_kind": "arith_data",
+  "_args": [
+   22,
+   28,
+   34,
+   40,
+   46
+  ],
+  "id": "arithmetic-reasoning-120"
+ }
 ]

@@ -1,806 +1,1446 @@
 {
  "leaf": "statement-conclusion",
- "target": 100,
+ "target": 120,
  "items": [
   {
    "id": "statement-conclusion-001",
-   "kind": "sc",
-   "args": {
-    "t": "all_x_a"
-   },
-   "answer": "Only conclusion I follows."
+   "kind": "sc_all_all_only_i",
+   "args": [
+    "All roses are flowers. All flowers are plants.",
+    "All roses are plants.",
+    "No roses are plants."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-002",
-   "kind": "sc",
-   "args": {
-    "t": "all_x_not_b"
-   },
-   "answer": "Only conclusion II follows."
+   "kind": "sc_all_all_only_i",
+   "args": [
+    "All dogs are mammals. All mammals are animals.",
+    "All dogs are animals.",
+    "No dogs are animals."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-003",
-   "kind": "sc",
-   "args": {
-    "t": "no_x_a"
-   },
-   "answer": "Only conclusion I follows."
+   "kind": "sc_all_all_only_i",
+   "args": [
+    "All cars are vehicles. All vehicles are machines.",
+    "All cars are machines.",
+    "No cars are machines."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-004",
-   "kind": "sc",
-   "args": {
-    "t": "some_all"
-   },
-   "answer": "Both conclusions I and II follow."
+   "kind": "sc_all_all_only_i",
+   "args": [
+    "All teachers are graduates. All graduates are citizens.",
+    "All teachers are citizens.",
+    "No teachers are citizens."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-005",
-   "kind": "sc",
-   "args": {
-    "t": "all_some"
-   },
-   "answer": "Both conclusions I and II follow."
+   "kind": "sc_all_all_only_i",
+   "args": [
+    "All pens are stationery. All stationery are tools.",
+    "All pens are tools.",
+    "No pens are tools."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-006",
-   "kind": "sc",
-   "args": {
-    "t": "all_x_b"
-   },
-   "answer": "Neither conclusion I nor II follows."
+   "kind": "sc_all_all_only_i",
+   "args": [
+    "All mangoes are fruits. All fruits are foods.",
+    "All mangoes are foods.",
+    "No mangoes are foods."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-007",
-   "kind": "sc",
-   "args": {
-    "t": "some_x_a"
-   },
-   "answer": "Neither conclusion I nor II follows."
+   "kind": "sc_all_all_only_ii",
+   "args": [
+    "All teachers are graduates. All graduates are citizens.",
+    "No citizens are teachers.",
+    "All teachers are citizens."
+   ],
+   "answer": "Only conclusion II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-008",
-   "kind": "sc",
-   "args": {
-    "t": "no_x_a_rev"
-   },
-   "answer": "Only conclusion II follows."
+   "kind": "sc_all_all_only_ii",
+   "args": [
+    "All pens are stationery. All stationery are tools.",
+    "No tools are pens.",
+    "All pens are tools."
+   ],
+   "answer": "Only conclusion II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-009",
-   "kind": "sc",
-   "args": {
-    "t": "all_x_a"
-   },
-   "answer": "Only conclusion I follows."
+   "kind": "sc_all_all_only_ii",
+   "args": [
+    "All mangoes are fruits. All fruits are foods.",
+    "No foods are mangoes.",
+    "All mangoes are foods."
+   ],
+   "answer": "Only conclusion II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-010",
-   "kind": "sc",
-   "args": {
-    "t": "all_x_not_b"
-   },
-   "answer": "Only conclusion II follows."
+   "kind": "sc_all_all_only_ii",
+   "args": [
+    "All singers are artists. All artists are performers.",
+    "No performers are singers.",
+    "All singers are performers."
+   ],
+   "answer": "Only conclusion II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-011",
-   "kind": "sc",
-   "args": {
-    "t": "no_x_a"
-   },
-   "answer": "Only conclusion I follows."
+   "kind": "sc_all_all_only_ii",
+   "args": [
+    "All lawyers are graduates. All graduates are professionals.",
+    "No professionals are lawyers.",
+    "All lawyers are professionals."
+   ],
+   "answer": "Only conclusion II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-012",
-   "kind": "sc",
-   "args": {
-    "t": "some_all"
-   },
-   "answer": "Both conclusions I and II follow."
+   "kind": "sc_all_all_only_ii",
+   "args": [
+    "All doctors are graduates. All graduates are professionals.",
+    "No professionals are doctors.",
+    "All doctors are professionals."
+   ],
+   "answer": "Only conclusion II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-013",
-   "kind": "sc",
-   "args": {
-    "t": "all_some"
-   },
-   "answer": "Both conclusions I and II follow."
+   "kind": "sc_all_no_only_i",
+   "args": [
+    "All singers are artists. No artists are performers.",
+    "No singers are performers.",
+    "Some singers are performers."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-014",
-   "kind": "sc",
-   "args": {
-    "t": "all_x_b"
-   },
-   "answer": "Neither conclusion I nor II follows."
+   "kind": "sc_all_no_only_i",
+   "args": [
+    "All lawyers are graduates. No graduates are professionals.",
+    "No lawyers are professionals.",
+    "Some lawyers are professionals."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-015",
-   "kind": "sc",
-   "args": {
-    "t": "some_x_a"
-   },
-   "answer": "Neither conclusion I nor II follows."
+   "kind": "sc_all_no_only_i",
+   "args": [
+    "All doctors are graduates. No graduates are professionals.",
+    "No doctors are professionals.",
+    "Some doctors are professionals."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-016",
-   "kind": "sc",
-   "args": {
-    "t": "no_x_a_rev"
-   },
-   "answer": "Only conclusion II follows."
+   "kind": "sc_all_no_only_i",
+   "args": [
+    "All engineers are graduates. No graduates are citizens.",
+    "No engineers are citizens.",
+    "Some engineers are citizens."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-017",
-   "kind": "sc",
-   "args": {
-    "t": "all_x_a"
-   },
-   "answer": "Only conclusion I follows."
+   "kind": "sc_all_no_only_i",
+   "args": [
+    "All birds are animals. No animals are living beings.",
+    "No birds are living beings.",
+    "Some birds are living beings."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-018",
-   "kind": "sc",
-   "args": {
-    "t": "all_x_not_b"
-   },
-   "answer": "Only conclusion II follows."
+   "kind": "sc_all_no_only_i",
+   "args": [
+    "All chairs are furniture. No furniture are household items.",
+    "No chairs are household items.",
+    "Some chairs are household items."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-019",
-   "kind": "sc",
-   "args": {
-    "t": "no_x_a"
-   },
-   "answer": "Only conclusion I follows."
+   "kind": "sc_all_no_only_ii",
+   "args": [
+    "All engineers are graduates. No graduates are citizens.",
+    "Some engineers are citizens.",
+    "No engineers are citizens."
+   ],
+   "answer": "Only conclusion II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-020",
-   "kind": "sc",
-   "args": {
-    "t": "some_all"
-   },
-   "answer": "Both conclusions I and II follow."
+   "kind": "sc_all_no_only_ii",
+   "args": [
+    "All birds are animals. No animals are living beings.",
+    "Some birds are living beings.",
+    "No birds are living beings."
+   ],
+   "answer": "Only conclusion II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-021",
-   "kind": "sc",
-   "args": {
-    "t": "all_some"
-   },
-   "answer": "Both conclusions I and II follow."
+   "kind": "sc_all_no_only_ii",
+   "args": [
+    "All chairs are furniture. No furniture are household items.",
+    "Some chairs are household items.",
+    "No chairs are household items."
+   ],
+   "answer": "Only conclusion II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-022",
-   "kind": "sc",
-   "args": {
-    "t": "all_x_b"
-   },
-   "answer": "Neither conclusion I nor II follows."
+   "kind": "sc_all_no_only_ii",
+   "args": [
+    "All novels are books. No books are printed works.",
+    "Some novels are printed works.",
+    "No novels are printed works."
+   ],
+   "answer": "Only conclusion II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-023",
-   "kind": "sc",
-   "args": {
-    "t": "some_x_a"
-   },
-   "answer": "Neither conclusion I nor II follows."
+   "kind": "sc_all_no_only_ii",
+   "args": [
+    "All rivers are water bodies. No water bodies are natural resources.",
+    "Some rivers are natural resources.",
+    "No rivers are natural resources."
+   ],
+   "answer": "Only conclusion II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-024",
-   "kind": "sc",
-   "args": {
-    "t": "no_x_a_rev"
-   },
-   "answer": "Only conclusion II follows."
+   "kind": "sc_all_no_only_ii",
+   "args": [
+    "All gold ornaments are metal objects. No metal objects are valuable items.",
+    "Some gold ornaments are valuable items.",
+    "No gold ornaments are valuable items."
+   ],
+   "answer": "Only conclusion II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-025",
-   "kind": "sc",
-   "args": {
-    "t": "all_x_a"
-   },
-   "answer": "Only conclusion I follows."
+   "kind": "sc_no_all_only_i",
+   "args": [
+    "No novels are books. All printed works are novels.",
+    "No printed works are books.",
+    "Some printed works are books."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-026",
-   "kind": "sc",
-   "args": {
-    "t": "all_x_not_b"
-   },
-   "answer": "Only conclusion II follows."
+   "kind": "sc_no_all_only_i",
+   "args": [
+    "No rivers are water bodies. All natural resources are rivers.",
+    "No natural resources are water bodies.",
+    "Some natural resources are water bodies."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-027",
-   "kind": "sc",
-   "args": {
-    "t": "no_x_a"
-   },
-   "answer": "Only conclusion I follows."
+   "kind": "sc_no_all_only_i",
+   "args": [
+    "No gold ornaments are metal objects. All valuable items are gold ornaments.",
+    "No valuable items are metal objects.",
+    "Some valuable items are metal objects."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-028",
-   "kind": "sc",
-   "args": {
-    "t": "some_all"
-   },
-   "answer": "Both conclusions I and II follow."
+   "kind": "sc_no_all_only_i",
+   "args": [
+    "No rice plants are cereals. All crops are rice plants.",
+    "No crops are cereals.",
+    "Some crops are cereals."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-029",
-   "kind": "sc",
-   "args": {
-    "t": "all_some"
-   },
-   "answer": "Both conclusions I and II follow."
+   "kind": "sc_no_all_only_i",
+   "args": [
+    "No tigers are animals. All predators are tigers.",
+    "No predators are animals.",
+    "Some predators are animals."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-030",
-   "kind": "sc",
-   "args": {
-    "t": "all_x_b"
-   },
-   "answer": "Neither conclusion I nor II follows."
+   "kind": "sc_no_all_only_i",
+   "args": [
+    "No clouds are vapours. All formations are clouds.",
+    "No formations are vapours.",
+    "Some formations are vapours."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-031",
-   "kind": "sc",
-   "args": {
-    "t": "some_x_a"
-   },
-   "answer": "Neither conclusion I nor II follows."
+   "kind": "sc_no_all_only_ii",
+   "args": [
+    "No rice plants are cereals. All crops are rice plants.",
+    "Some crops are cereals.",
+    "No crops are cereals."
+   ],
+   "answer": "Only conclusion II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-032",
-   "kind": "sc",
-   "args": {
-    "t": "no_x_a_rev"
-   },
-   "answer": "Only conclusion II follows."
+   "kind": "sc_no_all_only_ii",
+   "args": [
+    "No tigers are animals. All predators are tigers.",
+    "Some predators are animals.",
+    "No predators are animals."
+   ],
+   "answer": "Only conclusion II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-033",
-   "kind": "sc",
-   "args": {
-    "t": "all_x_a"
-   },
-   "answer": "Only conclusion I follows."
+   "kind": "sc_no_all_only_ii",
+   "args": [
+    "No clouds are vapours. All formations are clouds.",
+    "Some formations are vapours.",
+    "No formations are vapours."
+   ],
+   "answer": "Only conclusion II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-034",
-   "kind": "sc",
-   "args": {
-    "t": "all_x_not_b"
-   },
-   "answer": "Only conclusion II follows."
+   "kind": "sc_no_all_only_ii",
+   "args": [
+    "No stars are celestial bodies. All objects are stars.",
+    "Some objects are celestial bodies.",
+    "No objects are celestial bodies."
+   ],
+   "answer": "Only conclusion II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-035",
-   "kind": "sc",
-   "args": {
-    "t": "no_x_a"
-   },
-   "answer": "Only conclusion I follows."
+   "kind": "sc_no_all_only_ii",
+   "args": [
+    "No islands are land masses. All geographical features are islands.",
+    "Some geographical features are land masses.",
+    "No geographical features are land masses."
+   ],
+   "answer": "Only conclusion II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-036",
-   "kind": "sc",
-   "args": {
-    "t": "some_all"
-   },
-   "answer": "Both conclusions I and II follow."
+   "kind": "sc_no_all_only_ii",
+   "args": [
+    "No roses are flowers. All plants are roses.",
+    "Some plants are flowers.",
+    "No plants are flowers."
+   ],
+   "answer": "Only conclusion II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-037",
-   "kind": "sc",
-   "args": {
-    "t": "all_some"
-   },
-   "answer": "Both conclusions I and II follow."
+   "kind": "sc_some_all_only_i",
+   "args": [
+    "Some stars are celestial bodies. All celestial bodies are objects.",
+    "Some stars are objects.",
+    "All stars are objects."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-038",
-   "kind": "sc",
-   "args": {
-    "t": "all_x_b"
-   },
-   "answer": "Neither conclusion I nor II follows."
+   "kind": "sc_some_all_only_i",
+   "args": [
+    "Some islands are land masses. All land masses are geographical features.",
+    "Some islands are geographical features.",
+    "All islands are geographical features."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-039",
-   "kind": "sc",
-   "args": {
-    "t": "some_x_a"
-   },
-   "answer": "Neither conclusion I nor II follows."
+   "kind": "sc_some_all_only_i",
+   "args": [
+    "Some roses are flowers. All flowers are plants.",
+    "Some roses are plants.",
+    "All roses are plants."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-040",
-   "kind": "sc",
-   "args": {
-    "t": "no_x_a_rev"
-   },
-   "answer": "Only conclusion II follows."
+   "kind": "sc_some_all_only_i",
+   "args": [
+    "Some dogs are mammals. All mammals are animals.",
+    "Some dogs are animals.",
+    "All dogs are animals."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-041",
-   "kind": "sc",
-   "args": {
-    "t": "all_x_a"
-   },
-   "answer": "Only conclusion I follows."
+   "kind": "sc_some_all_only_i",
+   "args": [
+    "Some cars are vehicles. All vehicles are machines.",
+    "Some cars are machines.",
+    "All cars are machines."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-042",
-   "kind": "sc",
-   "args": {
-    "t": "all_x_not_b"
-   },
-   "answer": "Only conclusion II follows."
+   "kind": "sc_some_all_only_i",
+   "args": [
+    "Some teachers are graduates. All graduates are citizens.",
+    "Some teachers are citizens.",
+    "All teachers are citizens."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-043",
-   "kind": "sc",
-   "args": {
-    "t": "no_x_a"
-   },
-   "answer": "Only conclusion I follows."
+   "kind": "sc_some_all_only_ii",
+   "args": [
+    "Some dogs are mammals. All mammals are animals.",
+    "All dogs are animals.",
+    "Some dogs are animals."
+   ],
+   "answer": "Only conclusion II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-044",
-   "kind": "sc",
-   "args": {
-    "t": "some_all"
-   },
-   "answer": "Both conclusions I and II follow."
+   "kind": "sc_some_all_only_ii",
+   "args": [
+    "Some cars are vehicles. All vehicles are machines.",
+    "All cars are machines.",
+    "Some cars are machines."
+   ],
+   "answer": "Only conclusion II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-045",
-   "kind": "sc",
-   "args": {
-    "t": "all_some"
-   },
-   "answer": "Both conclusions I and II follow."
+   "kind": "sc_some_all_only_ii",
+   "args": [
+    "Some teachers are graduates. All graduates are citizens.",
+    "All teachers are citizens.",
+    "Some teachers are citizens."
+   ],
+   "answer": "Only conclusion II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-046",
-   "kind": "sc",
-   "args": {
-    "t": "all_x_b"
-   },
-   "answer": "Neither conclusion I nor II follows."
+   "kind": "sc_some_all_only_ii",
+   "args": [
+    "Some pens are stationery. All stationery are tools.",
+    "All pens are tools.",
+    "Some pens are tools."
+   ],
+   "answer": "Only conclusion II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-047",
-   "kind": "sc",
-   "args": {
-    "t": "some_x_a"
-   },
-   "answer": "Neither conclusion I nor II follows."
+   "kind": "sc_some_all_only_ii",
+   "args": [
+    "Some mangoes are fruits. All fruits are foods.",
+    "All mangoes are foods.",
+    "Some mangoes are foods."
+   ],
+   "answer": "Only conclusion II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-048",
-   "kind": "sc",
-   "args": {
-    "t": "no_x_a_rev"
-   },
-   "answer": "Only conclusion II follows."
+   "kind": "sc_some_all_only_ii",
+   "args": [
+    "Some singers are artists. All artists are performers.",
+    "All singers are performers.",
+    "Some singers are performers."
+   ],
+   "answer": "Only conclusion II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-049",
-   "kind": "sc",
-   "args": {
-    "t": "all_x_a"
-   },
-   "answer": "Only conclusion I follows."
+   "kind": "sc_all_some_only_i",
+   "args": [
+    "All pens are stationery. Some tools are pens.",
+    "Some tools are stationery.",
+    "All tools are stationery."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-050",
-   "kind": "sc",
-   "args": {
-    "t": "all_x_not_b"
-   },
-   "answer": "Only conclusion II follows."
+   "kind": "sc_all_some_only_i",
+   "args": [
+    "All mangoes are fruits. Some foods are mangoes.",
+    "Some foods are fruits.",
+    "All foods are fruits."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-051",
-   "kind": "sc",
-   "args": {
-    "t": "no_x_a"
-   },
-   "answer": "Only conclusion I follows."
+   "kind": "sc_all_some_only_i",
+   "args": [
+    "All singers are artists. Some performers are singers.",
+    "Some performers are artists.",
+    "All performers are artists."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-052",
-   "kind": "sc",
-   "args": {
-    "t": "some_all"
-   },
-   "answer": "Both conclusions I and II follow."
+   "kind": "sc_all_some_only_i",
+   "args": [
+    "All lawyers are graduates. Some professionals are lawyers.",
+    "Some professionals are graduates.",
+    "All professionals are graduates."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-053",
-   "kind": "sc",
-   "args": {
-    "t": "all_some"
-   },
-   "answer": "Both conclusions I and II follow."
+   "kind": "sc_all_some_only_i",
+   "args": [
+    "All doctors are graduates. Some professionals are doctors.",
+    "Some professionals are graduates.",
+    "All professionals are graduates."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-054",
-   "kind": "sc",
-   "args": {
-    "t": "all_x_b"
-   },
-   "answer": "Neither conclusion I nor II follows."
+   "kind": "sc_all_some_only_i",
+   "args": [
+    "All engineers are graduates. Some citizens are engineers.",
+    "Some citizens are graduates.",
+    "All citizens are graduates."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-055",
-   "kind": "sc",
-   "args": {
-    "t": "some_x_a"
-   },
-   "answer": "Neither conclusion I nor II follows."
+   "kind": "sc_all_some_only_ii",
+   "args": [
+    "All lawyers are graduates. Some professionals are lawyers.",
+    "All professionals are graduates.",
+    "Some professionals are graduates."
+   ],
+   "answer": "Only conclusion II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-056",
-   "kind": "sc",
-   "args": {
-    "t": "no_x_a_rev"
-   },
-   "answer": "Only conclusion II follows."
+   "kind": "sc_all_some_only_ii",
+   "args": [
+    "All doctors are graduates. Some professionals are doctors.",
+    "All professionals are graduates.",
+    "Some professionals are graduates."
+   ],
+   "answer": "Only conclusion II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-057",
-   "kind": "sc",
-   "args": {
-    "t": "all_x_a"
-   },
-   "answer": "Only conclusion I follows."
+   "kind": "sc_all_some_only_ii",
+   "args": [
+    "All engineers are graduates. Some citizens are engineers.",
+    "All citizens are graduates.",
+    "Some citizens are graduates."
+   ],
+   "answer": "Only conclusion II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-058",
-   "kind": "sc",
-   "args": {
-    "t": "all_x_not_b"
-   },
-   "answer": "Only conclusion II follows."
+   "kind": "sc_all_some_only_ii",
+   "args": [
+    "All birds are animals. Some living beings are birds.",
+    "All living beings are animals.",
+    "Some living beings are animals."
+   ],
+   "answer": "Only conclusion II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-059",
-   "kind": "sc",
-   "args": {
-    "t": "no_x_a"
-   },
-   "answer": "Only conclusion I follows."
+   "kind": "sc_all_some_only_ii",
+   "args": [
+    "All chairs are furniture. Some household items are chairs.",
+    "All household items are furniture.",
+    "Some household items are furniture."
+   ],
+   "answer": "Only conclusion II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-060",
-   "kind": "sc",
-   "args": {
-    "t": "some_all"
-   },
-   "answer": "Both conclusions I and II follow."
+   "kind": "sc_all_some_only_ii",
+   "args": [
+    "All novels are books. Some printed works are novels.",
+    "All printed works are books.",
+    "Some printed works are books."
+   ],
+   "answer": "Only conclusion II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-061",
-   "kind": "sc",
-   "args": {
-    "t": "all_some"
-   },
-   "answer": "Both conclusions I and II follow."
+   "kind": "sc_some_not_only_i",
+   "args": [
+    "Some birds are not animals. All birds are living beings.",
+    "Some living beings are not animals.",
+    "No living beings are animals."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-062",
-   "kind": "sc",
-   "args": {
-    "t": "all_x_b"
-   },
-   "answer": "Neither conclusion I nor II follows."
+   "kind": "sc_some_not_only_i",
+   "args": [
+    "Some chairs are not furniture. All chairs are household items.",
+    "Some household items are not furniture.",
+    "No household items are furniture."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-063",
-   "kind": "sc",
-   "args": {
-    "t": "some_x_a"
-   },
-   "answer": "Neither conclusion I nor II follows."
+   "kind": "sc_some_not_only_i",
+   "args": [
+    "Some novels are not books. All novels are printed works.",
+    "Some printed works are not books.",
+    "No printed works are books."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-064",
-   "kind": "sc",
-   "args": {
-    "t": "no_x_a_rev"
-   },
-   "answer": "Only conclusion II follows."
+   "kind": "sc_some_not_only_i",
+   "args": [
+    "Some rivers are not water bodies. All rivers are natural resources.",
+    "Some natural resources are not water bodies.",
+    "No natural resources are water bodies."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-065",
-   "kind": "sc",
-   "args": {
-    "t": "all_x_a"
-   },
-   "answer": "Only conclusion I follows."
+   "kind": "sc_some_not_only_i",
+   "args": [
+    "Some gold ornaments are not metal objects. All gold ornaments are valuable items.",
+    "Some valuable items are not metal objects.",
+    "No valuable items are metal objects."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-066",
-   "kind": "sc",
-   "args": {
-    "t": "all_x_not_b"
-   },
-   "answer": "Only conclusion II follows."
+   "kind": "sc_some_not_only_i",
+   "args": [
+    "Some rice plants are not cereals. All rice plants are crops.",
+    "Some crops are not cereals.",
+    "No crops are cereals."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-067",
-   "kind": "sc",
-   "args": {
-    "t": "no_x_a"
-   },
-   "answer": "Only conclusion I follows."
+   "kind": "sc_some_not_only_ii",
+   "args": [
+    "Some rivers are not water bodies. All rivers are natural resources.",
+    "No natural resources are water bodies.",
+    "Some natural resources are not water bodies."
+   ],
+   "answer": "Only conclusion II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-068",
-   "kind": "sc",
-   "args": {
-    "t": "some_all"
-   },
-   "answer": "Both conclusions I and II follow."
+   "kind": "sc_some_not_only_ii",
+   "args": [
+    "Some gold ornaments are not metal objects. All gold ornaments are valuable items.",
+    "No valuable items are metal objects.",
+    "Some valuable items are not metal objects."
+   ],
+   "answer": "Only conclusion II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-069",
-   "kind": "sc",
-   "args": {
-    "t": "all_some"
-   },
-   "answer": "Both conclusions I and II follow."
+   "kind": "sc_some_not_only_ii",
+   "args": [
+    "Some rice plants are not cereals. All rice plants are crops.",
+    "No crops are cereals.",
+    "Some crops are not cereals."
+   ],
+   "answer": "Only conclusion II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-070",
-   "kind": "sc",
-   "args": {
-    "t": "all_x_b"
-   },
-   "answer": "Neither conclusion I nor II follows."
+   "kind": "sc_some_not_only_ii",
+   "args": [
+    "Some tigers are not animals. All tigers are predators.",
+    "No predators are animals.",
+    "Some predators are not animals."
+   ],
+   "answer": "Only conclusion II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-071",
-   "kind": "sc",
-   "args": {
-    "t": "some_x_a"
-   },
-   "answer": "Neither conclusion I nor II follows."
+   "kind": "sc_some_not_only_ii",
+   "args": [
+    "Some clouds are not vapours. All clouds are formations.",
+    "No formations are vapours.",
+    "Some formations are not vapours."
+   ],
+   "answer": "Only conclusion II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-072",
-   "kind": "sc",
-   "args": {
-    "t": "no_x_a_rev"
-   },
-   "answer": "Only conclusion II follows."
+   "kind": "sc_some_not_only_ii",
+   "args": [
+    "Some stars are not celestial bodies. All stars are objects.",
+    "No objects are celestial bodies.",
+    "Some objects are not celestial bodies."
+   ],
+   "answer": "Only conclusion II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-073",
-   "kind": "sc",
-   "args": {
-    "t": "all_x_a"
-   },
-   "answer": "Only conclusion I follows."
+   "kind": "sc_no_converse_only_i",
+   "args": [
+    "No tigers are animals.",
+    "No animals are tigers.",
+    "Some animals are tigers."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-074",
-   "kind": "sc",
-   "args": {
-    "t": "all_x_not_b"
-   },
-   "answer": "Only conclusion II follows."
+   "kind": "sc_no_converse_only_i",
+   "args": [
+    "No clouds are vapours.",
+    "No vapours are clouds.",
+    "Some vapours are clouds."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-075",
-   "kind": "sc",
-   "args": {
-    "t": "no_x_a"
-   },
-   "answer": "Only conclusion I follows."
+   "kind": "sc_no_converse_only_i",
+   "args": [
+    "No stars are celestial bodies.",
+    "No celestial bodies are stars.",
+    "Some celestial bodies are stars."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-076",
-   "kind": "sc",
-   "args": {
-    "t": "some_all"
-   },
-   "answer": "Both conclusions I and II follow."
+   "kind": "sc_no_converse_only_i",
+   "args": [
+    "No islands are land masses.",
+    "No land masses are islands.",
+    "Some land masses are islands."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-077",
-   "kind": "sc",
-   "args": {
-    "t": "all_some"
-   },
-   "answer": "Both conclusions I and II follow."
+   "kind": "sc_no_converse_only_i",
+   "args": [
+    "No roses are flowers.",
+    "No flowers are roses.",
+    "Some flowers are roses."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-078",
-   "kind": "sc",
-   "args": {
-    "t": "all_x_b"
-   },
-   "answer": "Neither conclusion I nor II follows."
+   "kind": "sc_no_converse_only_i",
+   "args": [
+    "No dogs are mammals.",
+    "No mammals are dogs.",
+    "Some mammals are dogs."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-079",
-   "kind": "sc",
-   "args": {
-    "t": "some_x_a"
-   },
-   "answer": "Neither conclusion I nor II follows."
+   "kind": "sc_conditional_mt",
+   "args": [
+    "If it rains, then the ground gets wet. It is not true that the ground gets wet.",
+    "It is not true that it rains.",
+    "It rains."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Modus_tollens"
   },
   {
    "id": "statement-conclusion-080",
-   "kind": "sc",
-   "args": {
-    "t": "no_x_a_rev"
-   },
-   "answer": "Only conclusion II follows."
+   "kind": "sc_conditional_mt",
+   "args": [
+    "If water is heated to 100°C, then it boils. It is not true that it boils.",
+    "It is not true that water is heated to 100°C.",
+    "Water is heated to 100°C."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Modus_tollens"
   },
   {
    "id": "statement-conclusion-081",
-   "kind": "sc",
-   "args": {
-    "t": "if_p_then_q_p"
-   },
-   "answer": "Only conclusion I follows."
+   "kind": "sc_conditional_mt",
+   "args": [
+    "If a number is divisible by 6, then it is divisible by 3. It is not true that it is divisible by 3.",
+    "It is not true that a number is divisible by 6.",
+    "A number is divisible by 6."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Modus_tollens"
   },
   {
    "id": "statement-conclusion-082",
-   "kind": "sc",
-   "args": {
-    "t": "if_p_then_q_q"
-   },
-   "answer": "Neither conclusion I nor II follows."
+   "kind": "sc_conditional_mt",
+   "args": [
+    "If a figure is a square, then it has four equal sides. It is not true that it has four equal sides.",
+    "It is not true that a figure is a square.",
+    "A figure is a square."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Modus_tollens"
   },
   {
    "id": "statement-conclusion-083",
-   "kind": "sc",
-   "args": {
-    "t": "if_p_then_q_p"
-   },
-   "answer": "Only conclusion I follows."
+   "kind": "sc_conditional_mt",
+   "args": [
+    "If a student studies regularly, then the student passes. It is not true that the student passes.",
+    "It is not true that a student studies regularly.",
+    "A student studies regularly."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Modus_tollens"
   },
   {
    "id": "statement-conclusion-084",
-   "kind": "sc",
-   "args": {
-    "t": "if_p_then_q_q"
-   },
-   "answer": "Neither conclusion I nor II follows."
+   "kind": "sc_conditional_mt",
+   "args": [
+    "If the switch is on, then the lamp glows. It is not true that the lamp glows.",
+    "It is not true that the switch is on.",
+    "The switch is on."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Modus_tollens"
   },
   {
    "id": "statement-conclusion-085",
-   "kind": "sc",
-   "args": {
-    "t": "if_p_then_q_p"
-   },
-   "answer": "Only conclusion I follows."
+   "kind": "sc_some_neither",
+   "args": [
+    "Some cars are vehicles.",
+    "All vehicles are cars.",
+    "No vehicles are cars."
+   ],
+   "answer": "Neither conclusion I nor II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-086",
-   "kind": "sc",
-   "args": {
-    "t": "if_p_then_q_q"
-   },
-   "answer": "Neither conclusion I nor II follows."
+   "kind": "sc_some_neither",
+   "args": [
+    "Some teachers are graduates.",
+    "All graduates are teachers.",
+    "No graduates are teachers."
+   ],
+   "answer": "Neither conclusion I nor II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-087",
-   "kind": "sc",
-   "args": {
-    "t": "if_p_then_q_p"
-   },
-   "answer": "Only conclusion I follows."
+   "kind": "sc_some_neither",
+   "args": [
+    "Some pens are stationery.",
+    "All stationery are pens.",
+    "No stationery are pens."
+   ],
+   "answer": "Neither conclusion I nor II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-088",
-   "kind": "sc",
-   "args": {
-    "t": "if_p_then_q_q"
-   },
-   "answer": "Neither conclusion I nor II follows."
+   "kind": "sc_some_neither",
+   "args": [
+    "Some mangoes are fruits.",
+    "All fruits are mangoes.",
+    "No fruits are mangoes."
+   ],
+   "answer": "Neither conclusion I nor II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-089",
-   "kind": "sc",
-   "args": {
-    "t": "if_p_then_q_p"
-   },
-   "answer": "Only conclusion I follows."
+   "kind": "sc_some_neither",
+   "args": [
+    "Some singers are artists.",
+    "All artists are singers.",
+    "No artists are singers."
+   ],
+   "answer": "Neither conclusion I nor II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-090",
-   "kind": "sc",
-   "args": {
-    "t": "if_p_then_q_q"
-   },
-   "answer": "Neither conclusion I nor II follows."
+   "kind": "sc_some_neither",
+   "args": [
+    "Some lawyers are graduates.",
+    "All graduates are lawyers.",
+    "No graduates are lawyers."
+   ],
+   "answer": "Neither conclusion I nor II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-091",
-   "kind": "sc",
-   "args": {
-    "t": "if_p_then_q_p"
-   },
-   "answer": "Only conclusion I follows."
+   "kind": "sc_both",
+   "args": [
+    "All mangoes are fruits. No fruits are foods.",
+    "No mangoes are foods.",
+    "No foods are mangoes."
+   ],
+   "answer": "Both conclusions I and II follow.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-092",
-   "kind": "sc",
-   "args": {
-    "t": "if_p_then_q_q"
-   },
-   "answer": "Neither conclusion I nor II follows."
+   "kind": "sc_both",
+   "args": [
+    "All singers are artists. No artists are performers.",
+    "No singers are performers.",
+    "No performers are singers."
+   ],
+   "answer": "Both conclusions I and II follow.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-093",
-   "kind": "sc",
-   "args": {
-    "t": "if_p_then_q_p"
-   },
-   "answer": "Only conclusion I follows."
+   "kind": "sc_both",
+   "args": [
+    "All lawyers are graduates. No graduates are professionals.",
+    "No lawyers are professionals.",
+    "No professionals are lawyers."
+   ],
+   "answer": "Both conclusions I and II follow.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-094",
-   "kind": "sc",
-   "args": {
-    "t": "if_p_then_q_q"
-   },
-   "answer": "Neither conclusion I nor II follows."
+   "kind": "sc_both",
+   "args": [
+    "All doctors are graduates. No graduates are professionals.",
+    "No doctors are professionals.",
+    "No professionals are doctors."
+   ],
+   "answer": "Both conclusions I and II follow.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-095",
-   "kind": "sc",
-   "args": {
-    "t": "if_p_then_q_p"
-   },
-   "answer": "Only conclusion I follows."
+   "kind": "sc_both",
+   "args": [
+    "All engineers are graduates. No graduates are citizens.",
+    "No engineers are citizens.",
+    "No citizens are engineers."
+   ],
+   "answer": "Both conclusions I and II follow.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-096",
-   "kind": "sc",
-   "args": {
-    "t": "if_p_then_q_q"
-   },
-   "answer": "Neither conclusion I nor II follows."
+   "kind": "sc_both",
+   "args": [
+    "All birds are animals. No animals are living beings.",
+    "No birds are living beings.",
+    "No living beings are birds."
+   ],
+   "answer": "Both conclusions I and II follow.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-097",
-   "kind": "sc",
-   "args": {
-    "t": "if_p_then_q_p"
-   },
-   "answer": "Only conclusion I follows."
+   "kind": "sc_neither",
+   "args": [
+    "All doctors are graduates. Some professionals are graduates.",
+    "Some professionals are doctors.",
+    "No professionals are doctors."
+   ],
+   "answer": "Neither conclusion I nor II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-098",
-   "kind": "sc",
-   "args": {
-    "t": "if_p_then_q_q"
-   },
-   "answer": "Neither conclusion I nor II follows."
+   "kind": "sc_neither",
+   "args": [
+    "All engineers are graduates. Some citizens are graduates.",
+    "Some citizens are engineers.",
+    "No citizens are engineers."
+   ],
+   "answer": "Neither conclusion I nor II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-099",
-   "kind": "sc",
-   "args": {
-    "t": "if_p_then_q_p"
-   },
-   "answer": "Only conclusion I follows."
+   "kind": "sc_neither",
+   "args": [
+    "All birds are animals. Some living beings are animals.",
+    "Some living beings are birds.",
+    "No living beings are birds."
+   ],
+   "answer": "Neither conclusion I nor II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
   },
   {
    "id": "statement-conclusion-100",
-   "kind": "sc",
-   "args": {
-    "t": "if_p_then_q_q"
-   },
-   "answer": "Neither conclusion I nor II follows."
+   "kind": "sc_neither",
+   "args": [
+    "All chairs are furniture. Some household items are furniture.",
+    "Some household items are chairs.",
+    "No household items are chairs."
+   ],
+   "answer": "Neither conclusion I nor II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
+  },
+  {
+   "id": "statement-conclusion-101",
+   "kind": "sc_neither",
+   "args": [
+    "All novels are books. Some printed works are books.",
+    "Some printed works are novels.",
+    "No printed works are novels."
+   ],
+   "answer": "Neither conclusion I nor II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
+  },
+  {
+   "id": "statement-conclusion-102",
+   "kind": "sc_neither",
+   "args": [
+    "All rivers are water bodies. Some natural resources are water bodies.",
+    "Some natural resources are rivers.",
+    "No natural resources are rivers."
+   ],
+   "answer": "Neither conclusion I nor II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
+  },
+  {
+   "id": "statement-conclusion-103",
+   "kind": "sc_person_mp",
+   "args": [
+    "All chairs are furniture. Ravi is in the group of chairs.",
+    "Ravi is in the group of furniture.",
+    "Ravi is not in the group of furniture."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
+  },
+  {
+   "id": "statement-conclusion-104",
+   "kind": "sc_person_mp",
+   "args": [
+    "All novels are books. Sita is in the group of novels.",
+    "Sita is in the group of books.",
+    "Sita is not in the group of books."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
+  },
+  {
+   "id": "statement-conclusion-105",
+   "kind": "sc_person_mp",
+   "args": [
+    "All rivers are water bodies. Meena is in the group of rivers.",
+    "Meena is in the group of water bodies.",
+    "Meena is not in the group of water bodies."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
+  },
+  {
+   "id": "statement-conclusion-106",
+   "kind": "sc_person_mp",
+   "args": [
+    "All gold ornaments are metal objects. Vikram is in the group of gold ornaments.",
+    "Vikram is in the group of metal objects.",
+    "Vikram is not in the group of metal objects."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
+  },
+  {
+   "id": "statement-conclusion-107",
+   "kind": "sc_person_mp",
+   "args": [
+    "All rice plants are cereals. Rahul is in the group of rice plants.",
+    "Rahul is in the group of cereals.",
+    "Rahul is not in the group of cereals."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
+  },
+  {
+   "id": "statement-conclusion-108",
+   "kind": "sc_person_mp",
+   "args": [
+    "All tigers are animals. Anjali is in the group of tigers.",
+    "Anjali is in the group of animals.",
+    "Anjali is not in the group of animals."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Syllogism"
+  },
+  {
+   "id": "statement-conclusion-109",
+   "kind": "sc_conditional_mp",
+   "args": [
+    "If it rains, then the ground gets wet. It rains.",
+    "The ground gets wet.",
+    "It is not true that the ground gets wet."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Modus_ponens"
+  },
+  {
+   "id": "statement-conclusion-110",
+   "kind": "sc_conditional_mp",
+   "args": [
+    "If water is heated to 100°C, then it boils. Water is heated to 100°C.",
+    "It boils.",
+    "It is not true that it boils."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Modus_ponens"
+  },
+  {
+   "id": "statement-conclusion-111",
+   "kind": "sc_conditional_mp",
+   "args": [
+    "If a number is divisible by 6, then it is divisible by 3. A number is divisible by 6.",
+    "It is divisible by 3.",
+    "It is not true that it is divisible by 3."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Modus_ponens"
+  },
+  {
+   "id": "statement-conclusion-112",
+   "kind": "sc_conditional_mp",
+   "args": [
+    "If a figure is a square, then it has four equal sides. A figure is a square.",
+    "It has four equal sides.",
+    "It is not true that it has four equal sides."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Modus_ponens"
+  },
+  {
+   "id": "statement-conclusion-113",
+   "kind": "sc_conditional_mp",
+   "args": [
+    "If a student studies regularly, then the student passes. A student studies regularly.",
+    "The student passes.",
+    "It is not true that the student passes."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Modus_ponens"
+  },
+  {
+   "id": "statement-conclusion-114",
+   "kind": "sc_conditional_mp",
+   "args": [
+    "If the switch is on, then the lamp glows. The switch is on.",
+    "The lamp glows.",
+    "It is not true that the lamp glows."
+   ],
+   "answer": "Only conclusion I follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Modus_ponens"
+  },
+  {
+   "id": "statement-conclusion-115",
+   "kind": "sc_conditional_inverse",
+   "args": [
+    "If it rains, then the ground gets wet. It is not true that it rains.",
+    "It is not true that the ground gets wet.",
+    "The ground gets wet."
+   ],
+   "answer": "Neither conclusion I nor II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Denying_the_antecedent"
+  },
+  {
+   "id": "statement-conclusion-116",
+   "kind": "sc_conditional_inverse",
+   "args": [
+    "If water is heated to 100°C, then it boils. It is not true that water is heated to 100°C.",
+    "It is not true that it boils.",
+    "It boils."
+   ],
+   "answer": "Neither conclusion I nor II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Denying_the_antecedent"
+  },
+  {
+   "id": "statement-conclusion-117",
+   "kind": "sc_conditional_inverse",
+   "args": [
+    "If a number is divisible by 6, then it is divisible by 3. It is not true that a number is divisible by 6.",
+    "It is not true that it is divisible by 3.",
+    "It is divisible by 3."
+   ],
+   "answer": "Neither conclusion I nor II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Denying_the_antecedent"
+  },
+  {
+   "id": "statement-conclusion-118",
+   "kind": "sc_conditional_inverse",
+   "args": [
+    "If a figure is a square, then it has four equal sides. It is not true that a figure is a square.",
+    "It is not true that it has four equal sides.",
+    "It has four equal sides."
+   ],
+   "answer": "Neither conclusion I nor II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Denying_the_antecedent"
+  },
+  {
+   "id": "statement-conclusion-119",
+   "kind": "sc_conditional_inverse",
+   "args": [
+    "If a student studies regularly, then the student passes. It is not true that a student studies regularly.",
+    "It is not true that the student passes.",
+    "The student passes."
+   ],
+   "answer": "Neither conclusion I nor II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Denying_the_antecedent"
+  },
+  {
+   "id": "statement-conclusion-120",
+   "kind": "sc_conditional_inverse",
+   "args": [
+    "If the switch is on, then the lamp glows. It is not true that the switch is on.",
+    "It is not true that the lamp glows.",
+    "The lamp glows."
+   ],
+   "answer": "Neither conclusion I nor II follows.",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Denying_the_antecedent"
   }
  ]
 }

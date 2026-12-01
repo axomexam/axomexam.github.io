@@ -1,1546 +1,1494 @@
 {
  "leaf": "arithmetic-reasoning",
- "target": 100,
+ "target": 120,
  "items": [
   {
    "id": "arithmetic-reasoning-001",
-   "kind": "arith",
-   "args": {
-    "type": 1,
-    "params": {
-     "a": 15,
-     "unit": 39,
-     "c": 585,
-     "b": 34
-    },
-    "answer": 1326,
-    "unit": "money"
-   },
-   "answer": "Rs 1326"
+   "kind": "arith_cost",
+   "args": [
+    12,
+    144,
+    25
+   ],
+   "answer": "300",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Unitary_method"
   },
   {
    "id": "arithmetic-reasoning-002",
-   "kind": "arith",
-   "args": {
-    "type": 1,
-    "params": {
-     "a": 6,
-     "unit": 15,
-     "c": 90,
-     "b": 7
-    },
-    "answer": 105,
-    "unit": "money"
-   },
-   "answer": "Rs 105"
+   "kind": "arith_cost",
+   "args": [
+    15,
+    585,
+    34
+   ],
+   "answer": "1326",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Unitary_method"
   },
   {
    "id": "arithmetic-reasoning-003",
-   "kind": "arith",
-   "args": {
-    "type": 1,
-    "params": {
-     "a": 20,
-     "unit": 20,
-     "c": 400,
-     "b": 8
-    },
-    "answer": 160,
-    "unit": "money"
-   },
-   "answer": "Rs 160"
+   "kind": "arith_cost",
+   "args": [
+    8,
+    96,
+    21
+   ],
+   "answer": "252",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Unitary_method"
   },
   {
    "id": "arithmetic-reasoning-004",
-   "kind": "arith",
-   "args": {
-    "type": 1,
-    "params": {
-     "a": 15,
-     "unit": 38,
-     "c": 570,
-     "b": 17
-    },
-    "answer": 646,
-    "unit": "money"
-   },
-   "answer": "Rs 646"
+   "kind": "arith_cost",
+   "args": [
+    20,
+    340,
+    17
+   ],
+   "answer": "289",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Unitary_method"
   },
   {
    "id": "arithmetic-reasoning-005",
-   "kind": "arith",
-   "args": {
-    "type": 1,
-    "params": {
-     "a": 12,
-     "unit": 5,
-     "c": 60,
-     "b": 33
-    },
-    "answer": 165,
-    "unit": "money"
-   },
-   "answer": "Rs 165"
+   "kind": "arith_cost",
+   "args": [
+    6,
+    90,
+    13
+   ],
+   "answer": "195",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Unitary_method"
   },
   {
    "id": "arithmetic-reasoning-006",
-   "kind": "arith",
-   "args": {
-    "type": 1,
-    "params": {
-     "a": 8,
-     "unit": 10,
-     "c": 80,
-     "b": 5
-    },
-    "answer": 50,
-    "unit": "money"
-   },
-   "answer": "Rs 50"
+   "kind": "arith_cost",
+   "args": [
+    18,
+    630,
+    25
+   ],
+   "answer": "875",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Unitary_method"
   },
   {
    "id": "arithmetic-reasoning-007",
-   "kind": "arith",
-   "args": {
-    "type": 1,
-    "params": {
-     "a": 15,
-     "unit": 11,
-     "c": 165,
-     "b": 13
-    },
-    "answer": 143,
-    "unit": "money"
-   },
-   "answer": "Rs 143"
+   "kind": "arith_ratio",
+   "args": [
+    153,
+    2,
+    3,
+    4
+   ],
+   "answer": "34",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Ratio"
   },
   {
    "id": "arithmetic-reasoning-008",
-   "kind": "arith",
-   "args": {
-    "type": 1,
-    "params": {
-     "a": 15,
-     "unit": 8,
-     "c": 120,
-     "b": 25
-    },
-    "answer": 200,
-    "unit": "money"
-   },
-   "answer": "Rs 200"
+   "kind": "arith_ratio",
+   "args": [
+    560,
+    4,
+    1,
+    2
+   ],
+   "answer": "320",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Ratio"
   },
   {
    "id": "arithmetic-reasoning-009",
-   "kind": "arith",
-   "args": {
-    "type": 1,
-    "params": {
-     "a": 5,
-     "unit": 11,
-     "c": 55,
-     "b": 9
-    },
-    "answer": 99,
-    "unit": "money"
-   },
-   "answer": "Rs 99"
+   "kind": "arith_ratio",
+   "args": [
+    112,
+    4,
+    1,
+    3
+   ],
+   "answer": "56",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Ratio"
   },
   {
    "id": "arithmetic-reasoning-010",
-   "kind": "arith",
-   "args": {
-    "type": 1,
-    "params": {
-     "a": 6,
-     "unit": 30,
-     "c": 180,
-     "b": 8
-    },
-    "answer": 240,
-    "unit": "money"
-   },
-   "answer": "Rs 240"
+   "kind": "arith_ratio",
+   "args": [
+    590,
+    1,
+    5,
+    4
+   ],
+   "answer": "59",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Ratio"
   },
   {
    "id": "arithmetic-reasoning-011",
-   "kind": "arith",
-   "args": {
-    "type": 2,
-    "params": {
-     "a": 2,
-     "b": 3,
-     "c": 4,
-     "k": 17,
-     "total": 153
-    },
-    "answer": 34,
-    "unit": "money"
-   },
-   "answer": "Rs 34"
+   "kind": "arith_ratio",
+   "args": [
+    576,
+    3,
+    5,
+    4
+   ],
+   "answer": "144",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Ratio"
   },
   {
    "id": "arithmetic-reasoning-012",
-   "kind": "arith",
-   "args": {
-    "type": 2,
-    "params": {
-     "a": 4,
-     "b": 1,
-     "c": 2,
-     "k": 80,
-     "total": 560
-    },
-    "answer": 320,
-    "unit": "money"
-   },
-   "answer": "Rs 320"
+   "kind": "arith_ratio",
+   "args": [
+    720,
+    2,
+    3,
+    5
+   ],
+   "answer": "144",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Ratio"
   },
   {
    "id": "arithmetic-reasoning-013",
-   "kind": "arith",
-   "args": {
-    "type": 2,
-    "params": {
-     "a": 4,
-     "b": 1,
-     "c": 3,
-     "k": 14,
-     "total": 112
-    },
-    "answer": 56,
-    "unit": "money"
-   },
-   "answer": "Rs 56"
+   "kind": "arith_average",
+   "args": [
+    30,
+    44,
+    24,
+    45,
+    35
+   ],
+   "answer": "32",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Average"
   },
   {
    "id": "arithmetic-reasoning-014",
-   "kind": "arith",
-   "args": {
-    "type": 2,
-    "params": {
-     "a": 1,
-     "b": 5,
-     "c": 4,
-     "k": 59,
-     "total": 590
-    },
-    "answer": 59,
-    "unit": "money"
-   },
-   "answer": "Rs 59"
+   "kind": "arith_average",
+   "args": [
+    12,
+    18,
+    20,
+    30,
+    20
+   ],
+   "answer": "20",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Average"
   },
   {
    "id": "arithmetic-reasoning-015",
-   "kind": "arith",
-   "args": {
-    "type": 2,
-    "params": {
-     "a": 3,
-     "b": 5,
-     "c": 4,
-     "k": 48,
-     "total": 576
-    },
-    "answer": 144,
-    "unit": "money"
-   },
-   "answer": "Rs 144"
+   "kind": "arith_average",
+   "args": [
+    25,
+    35,
+    45,
+    55,
+    40
+   ],
+   "answer": "40",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Average"
   },
   {
    "id": "arithmetic-reasoning-016",
-   "kind": "arith",
-   "args": {
-    "type": 2,
-    "params": {
-     "a": 1,
-     "b": 4,
-     "c": 3,
-     "k": 10,
-     "total": 80
-    },
-    "answer": 10,
-    "unit": "money"
-   },
-   "answer": "Rs 10"
+   "kind": "arith_average",
+   "args": [
+    8,
+    14,
+    22,
+    26,
+    18
+   ],
+   "answer": "20",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Average"
   },
   {
    "id": "arithmetic-reasoning-017",
-   "kind": "arith",
-   "args": {
-    "type": 2,
-    "params": {
-     "a": 4,
-     "b": 1,
-     "c": 2,
-     "k": 18,
-     "total": 126
-    },
-    "answer": 72,
-    "unit": "money"
-   },
-   "answer": "Rs 72"
+   "kind": "arith_average",
+   "args": [
+    40,
+    50,
+    60,
+    70,
+    56
+   ],
+   "answer": "60",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Average"
   },
   {
    "id": "arithmetic-reasoning-018",
-   "kind": "arith",
-   "args": {
-    "type": 2,
-    "params": {
-     "a": 3,
-     "b": 5,
-     "c": 1,
-     "k": 19,
-     "total": 171
-    },
-    "answer": 57,
-    "unit": "money"
-   },
-   "answer": "Rs 57"
+   "kind": "arith_average",
+   "args": [
+    15,
+    25,
+    35,
+    45,
+    30
+   ],
+   "answer": "30",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Average"
   },
   {
    "id": "arithmetic-reasoning-019",
-   "kind": "arith",
-   "args": {
-    "type": 2,
-    "params": {
-     "a": 4,
-     "b": 5,
-     "c": 3,
-     "k": 77,
-     "total": 924
-    },
-    "answer": 308,
-    "unit": "money"
-   },
-   "answer": "Rs 308"
+   "kind": "arith_percent",
+   "args": [
+    15,
+    1500
+   ],
+   "answer": "225",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Percentage"
   },
   {
    "id": "arithmetic-reasoning-020",
-   "kind": "arith",
-   "args": {
-    "type": 2,
-    "params": {
-     "a": 5,
-     "b": 3,
-     "c": 1,
-     "k": 73,
-     "total": 657
-    },
-    "answer": 365,
-    "unit": "money"
-   },
-   "answer": "Rs 365"
+   "kind": "arith_percent",
+   "args": [
+    24,
+    850
+   ],
+   "answer": "204",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Percentage"
   },
   {
    "id": "arithmetic-reasoning-021",
-   "kind": "arith",
-   "args": {
-    "type": 3,
-    "params": {
-     "avg": 35,
-     "nums": [
-      30,
-      44,
-      24,
-      45
-     ]
-    },
-    "answer": 32,
-    "unit": "number"
-   },
-   "answer": "32"
+   "kind": "arith_percent",
+   "args": [
+    12.5,
+    640
+   ],
+   "answer": "80",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Percentage"
   },
   {
    "id": "arithmetic-reasoning-022",
-   "kind": "arith",
-   "args": {
-    "type": 3,
-    "params": {
-     "avg": 63,
-     "nums": [
-      72,
-      60,
-      56,
-      54
-     ]
-    },
-    "answer": 73,
-    "unit": "number"
-   },
-   "answer": "73"
+   "kind": "arith_percent",
+   "args": [
+    35,
+    240
+   ],
+   "answer": "84",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Percentage"
   },
   {
    "id": "arithmetic-reasoning-023",
-   "kind": "arith",
-   "args": {
-    "type": 3,
-    "params": {
-     "avg": 66,
-     "nums": [
-      76,
-      57,
-      78,
-      67
-     ]
-    },
-    "answer": 52,
-    "unit": "number"
-   },
-   "answer": "52"
+   "kind": "arith_percent",
+   "args": [
+    18,
+    1250
+   ],
+   "answer": "225",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Percentage"
   },
   {
    "id": "arithmetic-reasoning-024",
-   "kind": "arith",
-   "args": {
-    "type": 3,
-    "params": {
-     "avg": 26,
-     "nums": [
-      23,
-      29,
-      20,
-      34
-     ]
-    },
-    "answer": 24,
-    "unit": "number"
-   },
-   "answer": "24"
+   "kind": "arith_percent",
+   "args": [
+    45,
+    720
+   ],
+   "answer": "324",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Percentage"
   },
   {
    "id": "arithmetic-reasoning-025",
-   "kind": "arith",
-   "args": {
-    "type": 3,
-    "params": {
-     "avg": 63,
-     "nums": [
-      64,
-      73,
-      60,
-      67
-     ]
-    },
-    "answer": 51,
-    "unit": "number"
-   },
-   "answer": "51"
+   "kind": "arith_work",
+   "args": [
+    18,
+    9
+   ],
+   "answer": "6",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Work_rate"
   },
   {
    "id": "arithmetic-reasoning-026",
-   "kind": "arith",
-   "args": {
-    "type": 3,
-    "params": {
-     "avg": 48,
-     "nums": [
-      37,
-      44,
-      41,
-      39
-     ]
-    },
-    "answer": 79,
-    "unit": "number"
-   },
-   "answer": "79"
+   "kind": "arith_work",
+   "args": [
+    12,
+    6
+   ],
+   "answer": "4",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Work_rate"
   },
   {
    "id": "arithmetic-reasoning-027",
-   "kind": "arith",
-   "args": {
-    "type": 3,
-    "params": {
-     "avg": 53,
-     "nums": [
-      51,
-      61,
-      48,
-      43
-     ]
-    },
-    "answer": 62,
-    "unit": "number"
-   },
-   "answer": "62"
+   "kind": "arith_work",
+   "args": [
+    10,
+    15
+   ],
+   "answer": "6",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Work_rate"
   },
   {
    "id": "arithmetic-reasoning-028",
-   "kind": "arith",
-   "args": {
-    "type": 3,
-    "params": {
-     "avg": 69,
-     "nums": [
-      76,
-      80,
-      79,
-      76
-     ]
-    },
-    "answer": 34,
-    "unit": "number"
-   },
-   "answer": "34"
+   "kind": "arith_work",
+   "args": [
+    20,
+    30
+   ],
+   "answer": "12",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Work_rate"
   },
   {
    "id": "arithmetic-reasoning-029",
-   "kind": "arith",
-   "args": {
-    "type": 3,
-    "params": {
-     "avg": 53,
-     "nums": [
-      57,
-      54,
-      61,
-      46
-     ]
-    },
-    "answer": 47,
-    "unit": "number"
-   },
-   "answer": "47"
+   "kind": "arith_work",
+   "args": [
+    8,
+    24
+   ],
+   "answer": "6",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Work_rate"
   },
   {
    "id": "arithmetic-reasoning-030",
-   "kind": "arith",
-   "args": {
-    "type": 3,
-    "params": {
-     "avg": 31,
-     "nums": [
-      25,
-      42,
-      21,
-      42
-     ]
-    },
-    "answer": 25,
-    "unit": "number"
-   },
-   "answer": "25"
+   "kind": "arith_work",
+   "args": [
+    16,
+    48
+   ],
+   "answer": "12",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Work_rate"
   },
   {
    "id": "arithmetic-reasoning-031",
-   "kind": "arith",
-   "args": {
-    "type": 4,
-    "params": {
-     "N": 1500,
-     "p": 15
-    },
-    "answer": 225,
-    "unit": "number"
-   },
-   "answer": "225"
+   "kind": "arith_speed",
+   "args": [
+    40,
+    2
+   ],
+   "answer": "80",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Speed"
   },
   {
    "id": "arithmetic-reasoning-032",
-   "kind": "arith",
-   "args": {
-    "type": 4,
-    "params": {
-     "N": 400,
-     "p": 5
-    },
-    "answer": 20,
-    "unit": "number"
-   },
-   "answer": "20"
+   "kind": "arith_speed",
+   "args": [
+    55,
+    3
+   ],
+   "answer": "165",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Speed"
   },
   {
    "id": "arithmetic-reasoning-033",
-   "kind": "arith",
-   "args": {
-    "type": 4,
-    "params": {
-     "N": 300,
-     "p": 10
-    },
-    "answer": 30,
-    "unit": "number"
-   },
-   "answer": "30"
+   "kind": "arith_speed",
+   "args": [
+    72,
+    2.5
+   ],
+   "answer": "180",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Speed"
   },
   {
    "id": "arithmetic-reasoning-034",
-   "kind": "arith",
-   "args": {
-    "type": 4,
-    "params": {
-     "N": 400,
-     "p": 10
-    },
-    "answer": 40,
-    "unit": "number"
-   },
-   "answer": "40"
+   "kind": "arith_speed",
+   "args": [
+    60,
+    1.5
+   ],
+   "answer": "90",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Speed"
   },
   {
    "id": "arithmetic-reasoning-035",
-   "kind": "arith",
-   "args": {
-    "type": 4,
-    "params": {
-     "N": 1200,
-     "p": 40
-    },
-    "answer": 480,
-    "unit": "number"
-   },
-   "answer": "480"
+   "kind": "arith_speed",
+   "args": [
+    45,
+    4
+   ],
+   "answer": "180",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Speed"
   },
   {
    "id": "arithmetic-reasoning-036",
-   "kind": "arith",
-   "args": {
-    "type": 4,
-    "params": {
-     "N": 500,
-     "p": 20
-    },
-    "answer": 100,
-    "unit": "number"
-   },
-   "answer": "100"
+   "kind": "arith_speed",
+   "args": [
+    80,
+    0.75
+   ],
+   "answer": "60",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Speed"
   },
   {
    "id": "arithmetic-reasoning-037",
-   "kind": "arith",
-   "args": {
-    "type": 4,
-    "params": {
-     "N": 400,
-     "p": 12
-    },
-    "answer": 48,
-    "unit": "number"
-   },
-   "answer": "48"
+   "kind": "arith_si",
+   "args": [
+    2500,
+    12,
+    5
+   ],
+   "answer": "1500",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Interest"
   },
   {
    "id": "arithmetic-reasoning-038",
-   "kind": "arith",
-   "args": {
-    "type": 4,
-    "params": {
-     "N": 1200,
-     "p": 15
-    },
-    "answer": 180,
-    "unit": "number"
-   },
-   "answer": "180"
+   "kind": "arith_si",
+   "args": [
+    4800,
+    8,
+    3
+   ],
+   "answer": "1152",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Interest"
   },
   {
    "id": "arithmetic-reasoning-039",
-   "kind": "arith",
-   "args": {
-    "type": 4,
-    "params": {
-     "N": 300,
-     "p": 15
-    },
-    "answer": 45,
-    "unit": "number"
-   },
-   "answer": "45"
+   "kind": "arith_si",
+   "args": [
+    7200,
+    10,
+    2.5
+   ],
+   "answer": "1800",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Interest"
   },
   {
    "id": "arithmetic-reasoning-040",
-   "kind": "arith",
-   "args": {
-    "type": 4,
-    "params": {
-     "N": 800,
-     "p": 20
-    },
-    "answer": 160,
-    "unit": "number"
-   },
-   "answer": "160"
+   "kind": "arith_si",
+   "args": [
+    15000,
+    6,
+    4
+   ],
+   "answer": "3600",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Interest"
   },
   {
    "id": "arithmetic-reasoning-041",
-   "kind": "arith",
-   "args": {
-    "type": 5,
-    "params": {
-     "x": 18,
-     "y": 9
-    },
-    "answer": 6,
-    "unit": "days"
-   },
-   "answer": "6 days"
+   "kind": "arith_si",
+   "args": [
+    9000,
+    9,
+    5
+   ],
+   "answer": "4050",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Interest"
   },
   {
    "id": "arithmetic-reasoning-042",
-   "kind": "arith",
-   "args": {
-    "type": 5,
-    "params": {
-     "x": 15,
-     "y": 10
-    },
-    "answer": 6,
-    "unit": "days"
-   },
-   "answer": "6 days"
+   "kind": "arith_si",
+   "args": [
+    12000,
+    7.5,
+    2
+   ],
+   "answer": "1800",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Interest"
   },
   {
    "id": "arithmetic-reasoning-043",
-   "kind": "arith",
-   "args": {
-    "type": 5,
-    "params": {
-     "x": 5,
-     "y": 20
-    },
-    "answer": 4,
-    "unit": "days"
-   },
-   "answer": "4 days"
+   "kind": "arith_profit",
+   "args": [
+    1200,
+    15
+   ],
+   "answer": "1380",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Profit_(economics)"
   },
   {
    "id": "arithmetic-reasoning-044",
-   "kind": "arith",
-   "args": {
-    "type": 5,
-    "params": {
-     "x": 8,
-     "y": 24
-    },
-    "answer": 6,
-    "unit": "days"
-   },
-   "answer": "6 days"
+   "kind": "arith_profit",
+   "args": [
+    800,
+    25
+   ],
+   "answer": "1000",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Profit_(economics)"
   },
   {
    "id": "arithmetic-reasoning-045",
-   "kind": "arith",
-   "args": {
-    "type": 5,
-    "params": {
-     "x": 10,
-     "y": 15
-    },
-    "answer": 6,
-    "unit": "days"
-   },
-   "answer": "6 days"
+   "kind": "arith_profit",
+   "args": [
+    1500,
+    12
+   ],
+   "answer": "1680",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Profit_(economics)"
   },
   {
    "id": "arithmetic-reasoning-046",
-   "kind": "arith",
-   "args": {
-    "type": 5,
-    "params": {
-     "x": 40,
-     "y": 60
-    },
-    "answer": 24,
-    "unit": "days"
-   },
-   "answer": "24 days"
+   "kind": "arith_profit",
+   "args": [
+    2400,
+    8
+   ],
+   "answer": "2592",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Profit_(economics)"
   },
   {
    "id": "arithmetic-reasoning-047",
-   "kind": "arith",
-   "args": {
-    "type": 5,
-    "params": {
-     "x": 30,
-     "y": 20
-    },
-    "answer": 12,
-    "unit": "days"
-   },
-   "answer": "12 days"
+   "kind": "arith_profit",
+   "args": [
+    960,
+    20
+   ],
+   "answer": "1152",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Profit_(economics)"
   },
   {
    "id": "arithmetic-reasoning-048",
-   "kind": "arith",
-   "args": {
-    "type": 5,
-    "params": {
-     "x": 12,
-     "y": 24
-    },
-    "answer": 8,
-    "unit": "days"
-   },
-   "answer": "8 days"
+   "kind": "arith_profit",
+   "args": [
+    1800,
+    10
+   ],
+   "answer": "1980",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Profit_(economics)"
   },
   {
    "id": "arithmetic-reasoning-049",
-   "kind": "arith",
-   "args": {
-    "type": 5,
-    "params": {
-     "x": 20,
-     "y": 30
-    },
-    "answer": 12,
-    "unit": "days"
-   },
-   "answer": "12 days"
+   "kind": "arith_age",
+   "args": [
+    3,
+    2,
+    10
+   ],
+   "answer": "10",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Linear_equation"
   },
   {
    "id": "arithmetic-reasoning-050",
-   "kind": "arith",
-   "args": {
-    "type": 5,
-    "params": {
-     "x": 6,
-     "y": 12
-    },
-    "answer": 4,
-    "unit": "days"
-   },
-   "answer": "4 days"
+   "kind": "arith_age",
+   "args": [
+    4,
+    3,
+    12
+   ],
+   "answer": "24",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Linear_equation"
   },
   {
    "id": "arithmetic-reasoning-051",
-   "kind": "arith",
-   "args": {
-    "type": 6,
-    "params": {
-     "s": 40,
-     "t": 2
-    },
-    "answer": 80,
-    "unit": "km"
-   },
-   "answer": "80 km"
+   "kind": "arith_age",
+   "args": [
+    5,
+    3,
+    16
+   ],
+   "answer": "16",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Linear_equation"
   },
   {
    "id": "arithmetic-reasoning-052",
-   "kind": "arith",
-   "args": {
-    "type": 6,
-    "params": {
-     "s": 60,
-     "t": 6
-    },
-    "answer": 360,
-    "unit": "km"
-   },
-   "answer": "360 km"
+   "kind": "arith_age",
+   "args": [
+    3,
+    2,
+    12
+   ],
+   "answer": "12",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Linear_equation"
   },
   {
    "id": "arithmetic-reasoning-053",
-   "kind": "arith",
-   "args": {
-    "type": 6,
-    "params": {
-     "s": 45,
-     "t": 6
-    },
-    "answer": 270,
-    "unit": "km"
-   },
-   "answer": "270 km"
+   "kind": "arith_age",
+   "args": [
+    4,
+    2,
+    12
+   ],
+   "answer": "6",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Linear_equation"
   },
   {
    "id": "arithmetic-reasoning-054",
-   "kind": "arith",
-   "args": {
-    "type": 6,
-    "params": {
-     "s": 60,
-     "t": 4
-    },
-    "answer": 240,
-    "unit": "km"
-   },
-   "answer": "240 km"
+   "kind": "arith_age",
+   "args": [
+    5,
+    2,
+    12
+   ],
+   "answer": "4",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Linear_equation"
   },
   {
    "id": "arithmetic-reasoning-055",
-   "kind": "arith",
-   "args": {
-    "type": 6,
-    "params": {
-     "s": 45,
-     "t": 3
-    },
-    "answer": 135,
-    "unit": "km"
-   },
-   "answer": "135 km"
+   "kind": "arith_tank",
+   "args": [
+    5,
+    8,
+    45
+   ],
+   "answer": "120",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Fraction"
   },
   {
    "id": "arithmetic-reasoning-056",
-   "kind": "arith",
-   "args": {
-    "type": 6,
-    "params": {
-     "s": 45,
-     "t": 4
-    },
-    "answer": 180,
-    "unit": "km"
-   },
-   "answer": "180 km"
+   "kind": "arith_tank",
+   "args": [
+    2,
+    5,
+    60
+   ],
+   "answer": "100",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Fraction"
   },
   {
    "id": "arithmetic-reasoning-057",
-   "kind": "arith",
-   "args": {
-    "type": 6,
-    "params": {
-     "s": 50,
-     "t": 6
-    },
-    "answer": 300,
-    "unit": "km"
-   },
-   "answer": "300 km"
+   "kind": "arith_tank",
+   "args": [
+    3,
+    4,
+    30
+   ],
+   "answer": "120",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Fraction"
   },
   {
    "id": "arithmetic-reasoning-058",
-   "kind": "arith",
-   "args": {
-    "type": 6,
-    "params": {
-     "s": 30,
-     "t": 5
-    },
-    "answer": 150,
-    "unit": "km"
-   },
-   "answer": "150 km"
+   "kind": "arith_tank",
+   "args": [
+    1,
+    3,
+    80
+   ],
+   "answer": "120",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Fraction"
   },
   {
    "id": "arithmetic-reasoning-059",
-   "kind": "arith",
-   "args": {
-    "type": 6,
-    "params": {
-     "s": 45,
-     "t": 5
-    },
-    "answer": 225,
-    "unit": "km"
-   },
-   "answer": "225 km"
+   "kind": "arith_tank",
+   "args": [
+    7,
+    10,
+    36
+   ],
+   "answer": "120",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Fraction"
   },
   {
    "id": "arithmetic-reasoning-060",
-   "kind": "arith",
-   "args": {
-    "type": 6,
-    "params": {
-     "s": 45,
-     "t": 2
-    },
-    "answer": 90,
-    "unit": "km"
-   },
-   "answer": "90 km"
+   "kind": "arith_tank",
+   "args": [
+    5,
+    6,
+    25
+   ],
+   "answer": "150",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Fraction"
   },
   {
    "id": "arithmetic-reasoning-061",
-   "kind": "arith",
-   "args": {
-    "type": 7,
-    "params": {
-     "P": 2500,
-     "R": 12,
-     "T": 5
-    },
-    "answer": 1500,
-    "unit": "money"
-   },
-   "answer": "Rs 1500"
+   "kind": "arith_series",
+   "args": [
+    [
+     2,
+     6,
+     12,
+     20,
+     30
+    ],
+    42
+   ],
+   "answer": "42",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Sequence"
   },
   {
    "id": "arithmetic-reasoning-062",
-   "kind": "arith",
-   "args": {
-    "type": 7,
-    "params": {
-     "P": 3000,
-     "R": 8,
-     "T": 5
-    },
-    "answer": 1200,
-    "unit": "money"
-   },
-   "answer": "Rs 1200"
+   "kind": "arith_series",
+   "args": [
+    [
+     3,
+     8,
+     15,
+     24,
+     35
+    ],
+    48
+   ],
+   "answer": "48",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Sequence"
   },
   {
    "id": "arithmetic-reasoning-063",
-   "kind": "arith",
-   "args": {
-    "type": 7,
-    "params": {
-     "P": 4000,
-     "R": 8,
-     "T": 3
-    },
-    "answer": 960,
-    "unit": "money"
-   },
-   "answer": "Rs 960"
+   "kind": "arith_series",
+   "args": [
+    [
+     5,
+     10,
+     20,
+     40,
+     80
+    ],
+    160
+   ],
+   "answer": "160",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Sequence"
   },
   {
    "id": "arithmetic-reasoning-064",
-   "kind": "arith",
-   "args": {
-    "type": 7,
-    "params": {
-     "P": 1200,
-     "R": 5,
-     "T": 5
-    },
-    "answer": 300,
-    "unit": "money"
-   },
-   "answer": "Rs 300"
+   "kind": "arith_series",
+   "args": [
+    [
+     1,
+     4,
+     9,
+     16,
+     25
+    ],
+    36
+   ],
+   "answer": "36",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Sequence"
   },
   {
    "id": "arithmetic-reasoning-065",
-   "kind": "arith",
-   "args": {
-    "type": 7,
-    "params": {
-     "P": 2500,
-     "R": 5,
-     "T": 2
-    },
-    "answer": 250,
-    "unit": "money"
-   },
-   "answer": "Rs 250"
+   "kind": "arith_series",
+   "args": [
+    [
+     2,
+     3,
+     5,
+     8,
+     12
+    ],
+    17
+   ],
+   "answer": "17",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Sequence"
   },
   {
    "id": "arithmetic-reasoning-066",
-   "kind": "arith",
-   "args": {
-    "type": 7,
-    "params": {
-     "P": 1200,
-     "R": 10,
-     "T": 3
-    },
-    "answer": 360,
-    "unit": "money"
-   },
-   "answer": "Rs 360"
+   "kind": "arith_series",
+   "args": [
+    [
+     7,
+     14,
+     28,
+     56,
+     112
+    ],
+    224
+   ],
+   "answer": "224",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Sequence"
   },
   {
    "id": "arithmetic-reasoning-067",
-   "kind": "arith",
-   "args": {
-    "type": 7,
-    "params": {
-     "P": 1000,
-     "R": 12,
-     "T": 2
-    },
-    "answer": 240,
-    "unit": "money"
-   },
-   "answer": "Rs 240"
+   "kind": "arith_rank",
+   "args": [
+    40,
+    12
+   ],
+   "answer": "29",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Ranking"
   },
   {
    "id": "arithmetic-reasoning-068",
-   "kind": "arith",
-   "args": {
-    "type": 7,
-    "params": {
-     "P": 5000,
-     "R": 5,
-     "T": 2
-    },
-    "answer": 500,
-    "unit": "money"
-   },
-   "answer": "Rs 500"
+   "kind": "arith_rank",
+   "args": [
+    35,
+    8
+   ],
+   "answer": "28",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Ranking"
   },
   {
    "id": "arithmetic-reasoning-069",
-   "kind": "arith",
-   "args": {
-    "type": 7,
-    "params": {
-     "P": 1200,
-     "R": 6,
-     "T": 3
-    },
-    "answer": 216,
-    "unit": "money"
-   },
-   "answer": "Rs 216"
+   "kind": "arith_rank",
+   "args": [
+    50,
+    27
+   ],
+   "answer": "24",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Ranking"
   },
   {
    "id": "arithmetic-reasoning-070",
-   "kind": "arith",
-   "args": {
-    "type": 7,
-    "params": {
-     "P": 5000,
-     "R": 8,
-     "T": 4
-    },
-    "answer": 1600,
-    "unit": "money"
-   },
-   "answer": "Rs 1600"
+   "kind": "arith_rank",
+   "args": [
+    60,
+    45
+   ],
+   "answer": "16",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Ranking"
   },
   {
    "id": "arithmetic-reasoning-071",
-   "kind": "arith",
-   "args": {
-    "type": 8,
-    "params": {
-     "CP": 1200,
-     "p": 15
-    },
-    "answer": 1380,
-    "unit": "money"
-   },
-   "answer": "Rs 1380"
+   "kind": "arith_rank",
+   "args": [
+    25,
+    7
+   ],
+   "answer": "19",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Ranking"
   },
   {
    "id": "arithmetic-reasoning-072",
-   "kind": "arith",
-   "args": {
-    "type": 8,
-    "params": {
-     "CP": 1000,
-     "p": 25
-    },
-    "answer": 1250,
-    "unit": "money"
-   },
-   "answer": "Rs 1250"
+   "kind": "arith_rank",
+   "args": [
+    48,
+    33
+   ],
+   "answer": "16",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Ranking"
   },
   {
    "id": "arithmetic-reasoning-073",
-   "kind": "arith",
-   "args": {
-    "type": 8,
-    "params": {
-     "CP": 1500,
-     "p": 10
-    },
-    "answer": 1650,
-    "unit": "money"
-   },
-   "answer": "Rs 1650"
+   "kind": "arith_partnership",
+   "args": [
+    6000,
+    4000,
+    5000
+   ],
+   "answer": "3000",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Partnership"
   },
   {
    "id": "arithmetic-reasoning-074",
-   "kind": "arith",
-   "args": {
-    "type": 8,
-    "params": {
-     "CP": 500,
-     "p": 10
-    },
-    "answer": 550,
-    "unit": "money"
-   },
-   "answer": "Rs 550"
+   "kind": "arith_partnership",
+   "args": [
+    8000,
+    12000,
+    10000
+   ],
+   "answer": "4000",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Partnership"
   },
   {
    "id": "arithmetic-reasoning-075",
-   "kind": "arith",
-   "args": {
-    "type": 8,
-    "params": {
-     "CP": 400,
-     "p": 10
-    },
-    "answer": 440,
-    "unit": "money"
-   },
-   "answer": "Rs 440"
+   "kind": "arith_partnership",
+   "args": [
+    15000,
+    10000,
+    12500
+   ],
+   "answer": "7500",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Partnership"
   },
   {
    "id": "arithmetic-reasoning-076",
-   "kind": "arith",
-   "args": {
-    "type": 8,
-    "params": {
-     "CP": 1000,
-     "p": 5
-    },
-    "answer": 1050,
-    "unit": "money"
-   },
-   "answer": "Rs 1050"
+   "kind": "arith_partnership",
+   "args": [
+    9000,
+    6000,
+    7500
+   ],
+   "answer": "4500",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Partnership"
   },
   {
    "id": "arithmetic-reasoning-077",
-   "kind": "arith",
-   "args": {
-    "type": 8,
-    "params": {
-     "CP": 200,
-     "p": 25
-    },
-    "answer": 250,
-    "unit": "money"
-   },
-   "answer": "Rs 250"
+   "kind": "arith_partnership",
+   "args": [
+    12000,
+    18000,
+    15000
+   ],
+   "answer": "6000",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Partnership"
   },
   {
    "id": "arithmetic-reasoning-078",
-   "kind": "arith",
-   "args": {
-    "type": 8,
-    "params": {
-     "CP": 500,
-     "p": 25
-    },
-    "answer": 625,
-    "unit": "money"
-   },
-   "answer": "Rs 625"
+   "kind": "arith_partnership",
+   "args": [
+    5000,
+    7000,
+    6000
+   ],
+   "answer": "2500",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Partnership"
   },
   {
    "id": "arithmetic-reasoning-079",
-   "kind": "arith",
-   "args": {
-    "type": 8,
-    "params": {
-     "CP": 1500,
-     "p": 15
-    },
-    "answer": 1725,
-    "unit": "money"
-   },
-   "answer": "Rs 1725"
+   "kind": "arith_mixture",
+   "args": [
+    3,
+    2,
+    60
+   ],
+   "answer": "36",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Mixture"
   },
   {
    "id": "arithmetic-reasoning-080",
-   "kind": "arith",
-   "args": {
-    "type": 8,
-    "params": {
-     "CP": 1000,
-     "p": 15
-    },
-    "answer": 1150,
-    "unit": "money"
-   },
-   "answer": "Rs 1150"
+   "kind": "arith_mixture",
+   "args": [
+    5,
+    3,
+    80
+   ],
+   "answer": "50",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Mixture"
   },
   {
    "id": "arithmetic-reasoning-081",
-   "kind": "arith",
-   "args": {
-    "type": 9,
-    "params": {
-     "k": 3,
-     "m": 2,
-     "n": 10
-    },
-    "answer": 10,
-    "unit": "years"
-   },
-   "answer": "10 years"
+   "kind": "arith_mixture",
+   "args": [
+    7,
+    4,
+    88
+   ],
+   "answer": "56",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Mixture"
   },
   {
    "id": "arithmetic-reasoning-082",
-   "kind": "arith",
-   "args": {
-    "type": 9,
-    "params": {
-     "k": 4,
-     "m": 3,
-     "n": 5
-    },
-    "answer": 10,
-    "unit": "years"
-   },
-   "answer": "10 years"
+   "kind": "arith_mixture",
+   "args": [
+    2,
+    5,
+    63
+   ],
+   "answer": "18",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Mixture"
   },
   {
    "id": "arithmetic-reasoning-083",
-   "kind": "arith",
-   "args": {
-    "type": 9,
-    "params": {
-     "k": 5,
-     "m": 3,
-     "n": 10
-    },
-    "answer": 10,
-    "unit": "years"
-   },
-   "answer": "10 years"
+   "kind": "arith_mixture",
+   "args": [
+    4,
+    1,
+    75
+   ],
+   "answer": "60",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Mixture"
   },
   {
    "id": "arithmetic-reasoning-084",
-   "kind": "arith",
-   "args": {
-    "type": 9,
-    "params": {
-     "k": 3,
-     "m": 2,
-     "n": 20
-    },
-    "answer": 20,
-    "unit": "years"
-   },
-   "answer": "20 years"
+   "kind": "arith_mixture",
+   "args": [
+    5,
+    7,
+    96
+   ],
+   "answer": "40",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Mixture"
   },
   {
    "id": "arithmetic-reasoning-085",
-   "kind": "arith",
-   "args": {
-    "type": 9,
-    "params": {
-     "k": 4,
-     "m": 3,
-     "n": 10
-    },
-    "answer": 20,
-    "unit": "years"
-   },
-   "answer": "20 years"
+   "kind": "arith_pipes",
+   "args": [
+    6,
+    12
+   ],
+   "answer": "12",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Rate_(mathematics)"
   },
   {
    "id": "arithmetic-reasoning-086",
-   "kind": "arith",
-   "args": {
-    "type": 9,
-    "params": {
-     "k": 3,
-     "m": 2,
-     "n": 8
-    },
-    "answer": 8,
-    "unit": "years"
-   },
-   "answer": "8 years"
+   "kind": "arith_pipes",
+   "args": [
+    8,
+    24
+   ],
+   "answer": "12",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Rate_(mathematics)"
   },
   {
    "id": "arithmetic-reasoning-087",
-   "kind": "arith",
-   "args": {
-    "type": 9,
-    "params": {
-     "k": 4,
-     "m": 3,
-     "n": 8
-    },
-    "answer": 16,
-    "unit": "years"
-   },
-   "answer": "16 years"
+   "kind": "arith_pipes",
+   "args": [
+    10,
+    15
+   ],
+   "answer": "30",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Rate_(mathematics)"
   },
   {
    "id": "arithmetic-reasoning-088",
-   "kind": "arith",
-   "args": {
-    "type": 9,
-    "params": {
-     "k": 3,
-     "m": 2,
-     "n": 15
-    },
-    "answer": 15,
-    "unit": "years"
-   },
-   "answer": "15 years"
+   "kind": "arith_pipes",
+   "args": [
+    4,
+    12
+   ],
+   "answer": "6",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Rate_(mathematics)"
   },
   {
    "id": "arithmetic-reasoning-089",
-   "kind": "arith",
-   "args": {
-    "type": 9,
-    "params": {
-     "k": 5,
-     "m": 3,
-     "n": 5
-    },
-    "answer": 5,
-    "unit": "years"
-   },
-   "answer": "5 years"
+   "kind": "arith_pipes",
+   "args": [
+    9,
+    12
+   ],
+   "answer": "36",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Rate_(mathematics)"
   },
   {
    "id": "arithmetic-reasoning-090",
-   "kind": "arith",
-   "args": {
-    "type": 9,
-    "params": {
-     "k": 3,
-     "m": 2,
-     "n": 12
-    },
-    "answer": 12,
-    "unit": "years"
-   },
-   "answer": "12 years"
+   "kind": "arith_pipes",
+   "args": [
+    12,
+    18
+   ],
+   "answer": "36",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Rate_(mathematics)"
   },
   {
    "id": "arithmetic-reasoning-091",
-   "kind": "arith",
-   "args": {
-    "type": 10,
-    "params": {
-     "a": 5,
-     "b": 8,
-     "C": 120,
-     "added": 45
-    },
-    "answer": 120,
-    "unit": "litres"
-   },
-   "answer": "120 litres"
+   "kind": "arith_boat",
+   "args": [
+    18,
+    12
+   ],
+   "answer": "15",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Relative_velocity"
   },
   {
    "id": "arithmetic-reasoning-092",
-   "kind": "arith",
-   "args": {
-    "type": 10,
-    "params": {
-     "a": 1,
-     "b": 4,
-     "C": 40,
-     "added": 30
-    },
-    "answer": 40,
-    "unit": "litres"
-   },
-   "answer": "40 litres"
+   "kind": "arith_boat",
+   "args": [
+    20,
+    10
+   ],
+   "answer": "15",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Relative_velocity"
   },
   {
    "id": "arithmetic-reasoning-093",
-   "kind": "arith",
-   "args": {
-    "type": 10,
-    "params": {
-     "a": 1,
-     "b": 5,
-     "C": 60,
-     "added": 48
-    },
-    "answer": 60,
-    "unit": "litres"
-   },
-   "answer": "60 litres"
+   "kind": "arith_boat",
+   "args": [
+    24,
+    16
+   ],
+   "answer": "20",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Relative_velocity"
   },
   {
    "id": "arithmetic-reasoning-094",
-   "kind": "arith",
-   "args": {
-    "type": 10,
-    "params": {
-     "a": 3,
-     "b": 8,
-     "C": 96,
-     "added": 60
-    },
-    "answer": 96,
-    "unit": "litres"
-   },
-   "answer": "96 litres"
+   "kind": "arith_boat",
+   "args": [
+    15,
+    9
+   ],
+   "answer": "12",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Relative_velocity"
   },
   {
    "id": "arithmetic-reasoning-095",
-   "kind": "arith",
-   "args": {
-    "type": 10,
-    "params": {
-     "a": 1,
-     "b": 5,
-     "C": 50,
-     "added": 40
-    },
-    "answer": 50,
-    "unit": "litres"
-   },
-   "answer": "50 litres"
+   "kind": "arith_boat",
+   "args": [
+    22,
+    14
+   ],
+   "answer": "18",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Relative_velocity"
   },
   {
    "id": "arithmetic-reasoning-096",
-   "kind": "arith",
-   "args": {
-    "type": 10,
-    "params": {
-     "a": 3,
-     "b": 8,
-     "C": 80,
-     "added": 50
-    },
-    "answer": 80,
-    "unit": "litres"
-   },
-   "answer": "80 litres"
+   "kind": "arith_boat",
+   "args": [
+    16,
+    8
+   ],
+   "answer": "12",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Relative_velocity"
   },
   {
    "id": "arithmetic-reasoning-097",
-   "kind": "arith",
-   "args": {
-    "type": 10,
-    "params": {
-     "a": 1,
-     "b": 3,
-     "C": 30,
-     "added": 20
-    },
-    "answer": 30,
-    "unit": "litres"
-   },
-   "answer": "30 litres"
+   "kind": "arith_fraction",
+   "args": [
+    "1/2",
+    "2/3",
+    "3/5",
+    "5/8"
+   ],
+   "answer": "2/3",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Fraction"
   },
   {
    "id": "arithmetic-reasoning-098",
-   "kind": "arith",
-   "args": {
-    "type": 10,
-    "params": {
-     "a": 3,
-     "b": 5,
-     "C": 50,
-     "added": 20
-    },
-    "answer": 50,
-    "unit": "litres"
-   },
-   "answer": "50 litres"
+   "kind": "arith_fraction",
+   "args": [
+    "3/4",
+    "5/6",
+    "7/12",
+    "2/3"
+   ],
+   "answer": "5/6",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Fraction"
   },
   {
    "id": "arithmetic-reasoning-099",
-   "kind": "arith",
-   "args": {
-    "type": 10,
-    "params": {
-     "a": 5,
-     "b": 8,
-     "C": 80,
-     "added": 30
-    },
-    "answer": 80,
-    "unit": "litres"
-   },
-   "answer": "80 litres"
+   "kind": "arith_fraction",
+   "args": [
+    "4/5",
+    "7/10",
+    "9/20",
+    "3/4"
+   ],
+   "answer": "4/5",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Fraction"
   },
   {
    "id": "arithmetic-reasoning-100",
-   "kind": "arith",
-   "args": {
-    "type": 10,
-    "params": {
-     "a": 2,
-     "b": 3,
-     "C": 36,
-     "added": 12
-    },
-    "answer": 36,
-    "unit": "litres"
-   },
-   "answer": "36 litres"
+   "kind": "arith_fraction",
+   "args": [
+    "5/8",
+    "3/4",
+    "7/12",
+    "2/3"
+   ],
+   "answer": "3/4",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Fraction"
+  },
+  {
+   "id": "arithmetic-reasoning-101",
+   "kind": "arith_fraction",
+   "args": [
+    "2/5",
+    "3/7",
+    "4/9",
+    "5/11"
+   ],
+   "answer": "5/11",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Fraction"
+  },
+  {
+   "id": "arithmetic-reasoning-102",
+   "kind": "arith_fraction",
+   "args": [
+    "7/9",
+    "5/6",
+    "11/12",
+    "3/4"
+   ],
+   "answer": "11/12",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Fraction"
+  },
+  {
+   "id": "arithmetic-reasoning-103",
+   "kind": "arith_analogy",
+   "args": [
+    4,
+    20,
+    7
+   ],
+   "answer": "35",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Analogy"
+  },
+  {
+   "id": "arithmetic-reasoning-104",
+   "kind": "arith_analogy",
+   "args": [
+    6,
+    42,
+    9
+   ],
+   "answer": "63",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Analogy"
+  },
+  {
+   "id": "arithmetic-reasoning-105",
+   "kind": "arith_analogy",
+   "args": [
+    5,
+    35,
+    8
+   ],
+   "answer": "56",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Analogy"
+  },
+  {
+   "id": "arithmetic-reasoning-106",
+   "kind": "arith_analogy",
+   "args": [
+    9,
+    72,
+    11
+   ],
+   "answer": "88",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Analogy"
+  },
+  {
+   "id": "arithmetic-reasoning-107",
+   "kind": "arith_analogy",
+   "args": [
+    3,
+    21,
+    6
+   ],
+   "answer": "42",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Analogy"
+  },
+  {
+   "id": "arithmetic-reasoning-108",
+   "kind": "arith_analogy",
+   "args": [
+    8,
+    64,
+    12
+   ],
+   "answer": "96",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Analogy"
+  },
+  {
+   "id": "arithmetic-reasoning-109",
+   "kind": "arith_alpha",
+   "args": [
+    [
+     "A",
+     "C",
+     "E",
+     "G"
+    ],
+    "I"
+   ],
+   "answer": "I",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Alphabet"
+  },
+  {
+   "id": "arithmetic-reasoning-110",
+   "kind": "arith_alpha",
+   "args": [
+    [
+     "B",
+     "D",
+     "F",
+     "H"
+    ],
+    "J"
+   ],
+   "answer": "J",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Alphabet"
+  },
+  {
+   "id": "arithmetic-reasoning-111",
+   "kind": "arith_alpha",
+   "args": [
+    [
+     "C",
+     "F",
+     "I",
+     "L"
+    ],
+    "O"
+   ],
+   "answer": "O",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Alphabet"
+  },
+  {
+   "id": "arithmetic-reasoning-112",
+   "kind": "arith_alpha",
+   "args": [
+    [
+     "A",
+     "D",
+     "G",
+     "J"
+    ],
+    "M"
+   ],
+   "answer": "M",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Alphabet"
+  },
+  {
+   "id": "arithmetic-reasoning-113",
+   "kind": "arith_alpha",
+   "args": [
+    [
+     "Z",
+     "X",
+     "V",
+     "T"
+    ],
+    "R"
+   ],
+   "answer": "R",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Alphabet"
+  },
+  {
+   "id": "arithmetic-reasoning-114",
+   "kind": "arith_alpha",
+   "args": [
+    [
+     "B",
+     "E",
+     "H",
+     "K"
+    ],
+    "N"
+   ],
+   "answer": "N",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Alphabet"
+  },
+  {
+   "id": "arithmetic-reasoning-115",
+   "kind": "arith_data",
+   "args": [
+    12,
+    18,
+    24,
+    30,
+    36
+   ],
+   "answer": "24",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Average"
+  },
+  {
+   "id": "arithmetic-reasoning-116",
+   "kind": "arith_data",
+   "args": [
+    45,
+    50,
+    55,
+    60,
+    65
+   ],
+   "answer": "55",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Average"
+  },
+  {
+   "id": "arithmetic-reasoning-117",
+   "kind": "arith_data",
+   "args": [
+    8,
+    12,
+    16,
+    20,
+    24
+   ],
+   "answer": "16",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Average"
+  },
+  {
+   "id": "arithmetic-reasoning-118",
+   "kind": "arith_data",
+   "args": [
+    70,
+    75,
+    80,
+    85,
+    90
+   ],
+   "answer": "80",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Average"
+  },
+  {
+   "id": "arithmetic-reasoning-119",
+   "kind": "arith_data",
+   "args": [
+    15,
+    25,
+    35,
+    45,
+    55
+   ],
+   "answer": "35",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Average"
+  },
+  {
+   "id": "arithmetic-reasoning-120",
+   "kind": "arith_data",
+   "args": [
+    22,
+    28,
+    34,
+    40,
+    46
+   ],
+   "answer": "34",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Average"
   }
  ]
 }

@@ -1,4022 +1,1926 @@
 {
  "leaf": "puzzles",
- "target": 100,
+ "target": 120,
  "items": [
   {
    "id": "puzzles-001",
-   "kind": "puzzle",
-   "args": {
-    "kind": "height",
-    "ask": "tallest",
-    "order": [
+   "kind": "puz_height_tallest",
+   "args": [
+    [
      "A",
      "B",
-     "E",
      "C",
-     "D"
-    ],
-    "clues": [
-     [
-      "A",
-      "B"
-     ],
-     [
-      "E",
-      "C"
-     ],
-     [
-      "C",
-      "D"
-     ],
-     [
-      "B",
-      "E"
-     ]
+     "D",
+     "E"
     ]
-   },
-   "answer": "D"
+   ],
+   "answer": "E",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-002",
-   "kind": "puzzle",
-   "args": {
-    "kind": "height",
-    "ask": "tallest",
-    "order": [
-     "D",
-     "E",
-     "B",
+   "kind": "puz_height_tallest",
+   "args": [
+    [
      "A",
-     "C"
-    ],
-    "clues": [
-     [
-      "D",
-      "E"
-     ],
-     [
-      "D",
-      "B"
-     ],
-     [
-      "E",
-      "B"
-     ],
-     [
-      "B",
-      "A"
-     ],
-     [
-      "B",
-      "C"
-     ],
-     [
-      "A",
-      "C"
-     ]
+     "B",
+     "C",
+     "E",
+     "D"
     ]
-   },
-   "answer": "C"
+   ],
+   "answer": "D",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-003",
-   "kind": "puzzle",
-   "args": {
-    "kind": "height",
-    "ask": "tallest",
-    "order": [
-     "C",
-     "D",
-     "B",
+   "kind": "puz_height_tallest",
+   "args": [
+    [
      "A",
+     "B",
+     "D",
+     "C",
      "E"
-    ],
-    "clues": [
-     [
-      "D",
-      "E"
-     ],
-     [
-      "C",
-      "D"
-     ],
-     [
-      "A",
-      "E"
-     ],
-     [
-      "D",
-      "B"
-     ],
-     [
-      "D",
-      "A"
-     ],
-     [
-      "B",
-      "A"
-     ]
     ]
-   },
-   "answer": "E"
+   ],
+   "answer": "E",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-004",
-   "kind": "puzzle",
-   "args": {
-    "kind": "height",
-    "ask": "tallest",
-    "order": [
-     "B",
+   "kind": "puz_height_tallest",
+   "args": [
+    [
      "A",
+     "B",
+     "D",
      "E",
-     "C",
-     "D"
-    ],
-    "clues": [
-     [
-      "B",
-      "D"
-     ],
-     [
-      "B",
-      "A"
-     ],
-     [
-      "C",
-      "D"
-     ],
-     [
-      "E",
-      "C"
-     ],
-     [
-      "A",
-      "E"
-     ]
+     "C"
     ]
-   },
-   "answer": "D"
+   ],
+   "answer": "C",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-005",
-   "kind": "puzzle",
-   "args": {
-    "kind": "height",
-    "ask": "tallest",
-    "order": [
+   "kind": "puz_height_tallest",
+   "args": [
+    [
+     "A",
+     "B",
      "E",
      "C",
-     "D",
-     "B",
-     "A"
-    ],
-    "clues": [
-     [
-      "C",
-      "A"
-     ],
-     [
-      "B",
-      "A"
-     ],
-     [
-      "C",
-      "D"
-     ],
-     [
-      "D",
-      "B"
-     ],
-     [
-      "E",
-      "C"
-     ]
+     "D"
     ]
-   },
-   "answer": "A"
+   ],
+   "answer": "D",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-006",
-   "kind": "puzzle",
-   "args": {
-    "kind": "height",
-    "ask": "tallest",
-    "order": [
+   "kind": "puz_height_tallest",
+   "args": [
+    [
+     "A",
      "B",
-     "D",
      "E",
-     "C",
-     "A"
-    ],
-    "clues": [
-     [
-      "E",
-      "C"
-     ],
-     [
-      "B",
-      "D"
-     ],
-     [
-      "C",
-      "A"
-     ],
-     [
-      "B",
-      "C"
-     ],
-     [
-      "E",
-      "A"
-     ],
-     [
-      "D",
-      "E"
-     ]
+     "D",
+     "C"
     ]
-   },
-   "answer": "A"
+   ],
+   "answer": "C",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-007",
-   "kind": "puzzle",
-   "args": {
-    "kind": "height",
-    "ask": "tallest",
-    "order": [
-     "E",
-     "B",
-     "C",
+   "kind": "puz_height_shortest",
+   "args": [
+    [
      "A",
-     "D"
-    ],
-    "clues": [
-     [
-      "A",
-      "D"
-     ],
-     [
-      "E",
-      "C"
-     ],
-     [
-      "C",
-      "A"
-     ],
-     [
-      "B",
-      "C"
-     ],
-     [
-      "E",
-      "B"
-     ]
+     "C",
+     "B",
+     "D",
+     "E"
     ]
-   },
-   "answer": "D"
+   ],
+   "answer": "A",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-008",
-   "kind": "puzzle",
-   "args": {
-    "kind": "height",
-    "ask": "tallest",
-    "order": [
-     "D",
+   "kind": "puz_height_shortest",
+   "args": [
+    [
      "A",
-     "E",
+     "C",
      "B",
-     "C"
-    ],
-    "clues": [
-     [
-      "E",
-      "B"
-     ],
-     [
-      "B",
-      "C"
-     ],
-     [
-      "A",
-      "E"
-     ],
-     [
-      "D",
-      "C"
-     ],
-     [
-      "D",
-      "A"
-     ]
+     "E",
+     "D"
     ]
-   },
-   "answer": "C"
+   ],
+   "answer": "A",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-009",
-   "kind": "puzzle",
-   "args": {
-    "kind": "height",
-    "ask": "tallest",
-    "order": [
-     "C",
+   "kind": "puz_height_shortest",
+   "args": [
+    [
      "A",
+     "C",
      "D",
      "B",
      "E"
-    ],
-    "clues": [
-     [
-      "C",
-      "D"
-     ],
-     [
-      "C",
-      "A"
-     ],
-     [
-      "D",
-      "B"
-     ],
-     [
-      "A",
-      "B"
-     ],
-     [
-      "A",
-      "D"
-     ],
-     [
-      "B",
-      "E"
-     ]
     ]
-   },
-   "answer": "E"
+   ],
+   "answer": "A",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-010",
-   "kind": "puzzle",
-   "args": {
-    "kind": "height",
-    "ask": "tallest",
-    "order": [
-     "E",
+   "kind": "puz_height_shortest",
+   "args": [
+    [
      "A",
-     "B",
+     "C",
      "D",
-     "C"
-    ],
-    "clues": [
-     [
-      "B",
-      "C"
-     ],
-     [
-      "B",
-      "D"
-     ],
-     [
-      "A",
-      "B"
-     ],
-     [
-      "E",
-      "A"
-     ],
-     [
-      "D",
-      "C"
-     ]
+     "E",
+     "B"
     ]
-   },
-   "answer": "C"
+   ],
+   "answer": "A",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-011",
-   "kind": "puzzle",
-   "args": {
-    "kind": "height",
-    "ask": "shortest",
-    "order": [
-     "E",
+   "kind": "puz_height_shortest",
+   "args": [
+    [
      "A",
      "C",
+     "E",
      "B",
      "D"
-    ],
-    "clues": [
-     [
-      "C",
-      "D"
-     ],
-     [
-      "A",
-      "C"
-     ],
-     [
-      "C",
-      "B"
-     ],
-     [
-      "B",
-      "D"
-     ],
-     [
-      "E",
-      "A"
-     ]
     ]
-   },
-   "answer": "E"
+   ],
+   "answer": "A",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-012",
-   "kind": "puzzle",
-   "args": {
-    "kind": "height",
-    "ask": "shortest",
-    "order": [
-     "B",
+   "kind": "puz_height_shortest",
+   "args": [
+    [
      "A",
      "C",
+     "E",
      "D",
-     "E"
-    ],
-    "clues": [
-     [
-      "B",
-      "A"
-     ],
-     [
-      "B",
-      "E"
-     ],
-     [
-      "D",
-      "E"
-     ],
-     [
-      "A",
-      "C"
-     ],
-     [
-      "C",
-      "D"
-     ]
+     "B"
     ]
-   },
-   "answer": "B"
+   ],
+   "answer": "A",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-013",
-   "kind": "puzzle",
-   "args": {
-    "kind": "height",
-    "ask": "shortest",
-    "order": [
-     "C",
-     "D",
-     "E",
+   "kind": "puz_weight_heaviest",
+   "args": [
+    [
      "A",
-     "B"
-    ],
-    "clues": [
-     [
-      "D",
-      "A"
-     ],
-     [
-      "A",
-      "B"
-     ],
-     [
-      "C",
-      "B"
-     ],
-     [
-      "E",
-      "A"
-     ],
-     [
-      "C",
-      "D"
-     ],
-     [
-      "D",
-      "E"
-     ]
+     "D",
+     "B",
+     "C",
+     "E"
     ]
-   },
-   "answer": "C"
+   ],
+   "answer": "E",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-014",
-   "kind": "puzzle",
-   "args": {
-    "kind": "height",
-    "ask": "shortest",
-    "order": [
+   "kind": "puz_weight_heaviest",
+   "args": [
+    [
      "A",
-     "C",
+     "D",
      "B",
      "E",
-     "D"
-    ],
-    "clues": [
-     [
-      "A",
-      "C"
-     ],
-     [
-      "B",
-      "E"
-     ],
-     [
-      "C",
-      "B"
-     ],
-     [
-      "B",
-      "D"
-     ],
-     [
-      "C",
-      "E"
-     ],
-     [
-      "E",
-      "D"
-     ]
+     "C"
     ]
-   },
-   "answer": "A"
+   ],
+   "answer": "C",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-015",
-   "kind": "puzzle",
-   "args": {
-    "kind": "height",
-    "ask": "shortest",
-    "order": [
-     "D",
+   "kind": "puz_weight_heaviest",
+   "args": [
+    [
      "A",
+     "D",
+     "C",
      "B",
-     "E",
-     "C"
-    ],
-    "clues": [
-     [
-      "D",
-      "B"
-     ],
-     [
-      "D",
-      "A"
-     ],
-     [
-      "E",
-      "C"
-     ],
-     [
-      "A",
-      "E"
-     ],
-     [
-      "B",
-      "E"
-     ],
-     [
-      "A",
-      "B"
-     ]
+     "E"
     ]
-   },
-   "answer": "D"
+   ],
+   "answer": "E",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-016",
-   "kind": "puzzle",
-   "args": {
-    "kind": "height",
-    "ask": "shortest",
-    "order": [
+   "kind": "puz_weight_heaviest",
+   "args": [
+    [
+     "A",
      "D",
-     "E",
-     "B",
      "C",
-     "A"
-    ],
-    "clues": [
-     [
-      "B",
-      "C"
-     ],
-     [
-      "D",
-      "E"
-     ],
-     [
-      "E",
-      "C"
-     ],
-     [
-      "C",
-      "A"
-     ],
-     [
-      "E",
-      "B"
-     ]
+     "E",
+     "B"
     ]
-   },
-   "answer": "D"
+   ],
+   "answer": "B",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-017",
-   "kind": "puzzle",
-   "args": {
-    "kind": "height",
-    "ask": "shortest",
-    "order": [
+   "kind": "puz_weight_heaviest",
+   "args": [
+    [
      "A",
      "D",
      "E",
-     "C",
-     "B"
-    ],
-    "clues": [
-     [
-      "D",
-      "B"
-     ],
-     [
-      "A",
-      "D"
-     ],
-     [
-      "C",
-      "B"
-     ],
-     [
-      "D",
-      "C"
-     ],
-     [
-      "E",
-      "C"
-     ],
-     [
-      "D",
-      "E"
-     ]
+     "B",
+     "C"
     ]
-   },
-   "answer": "A"
+   ],
+   "answer": "C",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-018",
-   "kind": "puzzle",
-   "args": {
-    "kind": "height",
-    "ask": "shortest",
-    "order": [
+   "kind": "puz_weight_heaviest",
+   "args": [
+    [
      "A",
-     "E",
-     "B",
      "D",
-     "C"
-    ],
-    "clues": [
-     [
-      "B",
-      "C"
-     ],
-     [
-      "A",
-      "E"
-     ],
-     [
-      "B",
-      "D"
-     ],
-     [
-      "E",
-      "B"
-     ],
-     [
-      "A",
-      "B"
-     ],
-     [
-      "D",
-      "C"
-     ]
+     "E",
+     "C",
+     "B"
     ]
-   },
-   "answer": "A"
+   ],
+   "answer": "B",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-019",
-   "kind": "puzzle",
-   "args": {
-    "kind": "height",
-    "ask": "shortest",
-    "order": [
-     "D",
-     "B",
-     "E",
+   "kind": "puz_weight_lightest",
+   "args": [
+    [
      "A",
-     "C"
-    ],
-    "clues": [
-     [
-      "D",
-      "B"
-     ],
-     [
-      "B",
-      "E"
-     ],
-     [
-      "D",
-      "E"
-     ],
-     [
-      "E",
-      "A"
-     ],
-     [
-      "D",
-      "C"
-     ],
-     [
-      "A",
-      "C"
-     ]
+     "E",
+     "B",
+     "C",
+     "D"
     ]
-   },
-   "answer": "D"
+   ],
+   "answer": "A",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-020",
-   "kind": "puzzle",
-   "args": {
-    "kind": "height",
-    "ask": "shortest",
-    "order": [
+   "kind": "puz_weight_lightest",
+   "args": [
+    [
      "A",
      "E",
-     "C",
+     "B",
      "D",
-     "B"
-    ],
-    "clues": [
-     [
-      "A",
-      "B"
-     ],
-     [
-      "E",
-      "C"
-     ],
-     [
-      "C",
-      "D"
-     ],
-     [
-      "A",
-      "E"
-     ],
-     [
-      "D",
-      "B"
-     ]
+     "C"
     ]
-   },
-   "answer": "A"
+   ],
+   "answer": "A",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-021",
-   "kind": "puzzle",
-   "args": {
-    "kind": "height",
-    "ask": "second_tallest",
-    "order": [
+   "kind": "puz_weight_lightest",
+   "args": [
+    [
+     "A",
+     "E",
      "C",
      "B",
-     "D",
-     "E",
-     "A"
-    ],
-    "clues": [
-     [
-      "D",
-      "E"
-     ],
-     [
-      "B",
-      "D"
-     ],
-     [
-      "C",
-      "D"
-     ],
-     [
-      "E",
-      "A"
-     ],
-     [
-      "B",
-      "E"
-     ],
-     [
-      "C",
-      "B"
-     ]
+     "D"
     ]
-   },
-   "answer": "E"
+   ],
+   "answer": "A",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-022",
-   "kind": "puzzle",
-   "args": {
-    "kind": "height",
-    "ask": "second_tallest",
-    "order": [
+   "kind": "puz_weight_lightest",
+   "args": [
+    [
+     "A",
      "E",
-     "B",
-     "D",
      "C",
-     "A"
-    ],
-    "clues": [
-     [
-      "B",
-      "D"
-     ],
-     [
-      "E",
-      "A"
-     ],
-     [
-      "C",
-      "A"
-     ],
-     [
-      "B",
-      "A"
-     ],
-     [
-      "D",
-      "C"
-     ],
-     [
-      "E",
-      "B"
-     ]
+     "D",
+     "B"
     ]
-   },
-   "answer": "C"
+   ],
+   "answer": "A",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-023",
-   "kind": "puzzle",
-   "args": {
-    "kind": "height",
-    "ask": "second_tallest",
-    "order": [
-     "B",
-     "D",
-     "C",
+   "kind": "puz_weight_lightest",
+   "args": [
+    [
      "A",
-     "E"
-    ],
-    "clues": [
-     [
-      "D",
-      "A"
-     ],
-     [
-      "D",
-      "E"
-     ],
-     [
-      "A",
-      "E"
-     ],
-     [
-      "D",
-      "C"
-     ],
-     [
-      "B",
-      "D"
-     ],
-     [
-      "C",
-      "A"
-     ]
+     "E",
+     "D",
+     "B",
+     "C"
     ]
-   },
-   "answer": "A"
+   ],
+   "answer": "A",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-024",
-   "kind": "puzzle",
-   "args": {
-    "kind": "height",
-    "ask": "second_tallest",
-    "order": [
-     "C",
+   "kind": "puz_weight_lightest",
+   "args": [
+    [
      "A",
-     "B",
+     "E",
      "D",
-     "E"
-    ],
-    "clues": [
-     [
-      "C",
-      "B"
-     ],
-     [
-      "C",
-      "A"
-     ],
-     [
-      "D",
-      "E"
-     ],
-     [
-      "C",
-      "D"
-     ],
-     [
-      "A",
-      "B"
-     ],
-     [
-      "B",
-      "D"
-     ]
+     "C",
+     "B"
     ]
-   },
-   "answer": "D"
+   ],
+   "answer": "A",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-025",
-   "kind": "puzzle",
-   "args": {
-    "kind": "height",
-    "ask": "second_tallest",
-    "order": [
-     "E",
-     "C",
+   "kind": "puz_age_oldest",
+   "args": [
+    [
+     "B",
      "A",
+     "C",
      "D",
-     "B"
-    ],
-    "clues": [
-     [
-      "C",
-      "A"
-     ],
-     [
-      "A",
-      "D"
-     ],
-     [
-      "E",
-      "C"
-     ],
-     [
-      "E",
-      "B"
-     ],
-     [
-      "D",
-      "B"
-     ]
+     "E"
     ]
-   },
-   "answer": "D"
+   ],
+   "answer": "E",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-026",
-   "kind": "puzzle",
-   "args": {
-    "kind": "height",
-    "ask": "second_tallest",
-    "order": [
+   "kind": "puz_age_oldest",
+   "args": [
+    [
+     "B",
      "A",
-     "E",
      "C",
-     "D",
-     "B"
-    ],
-    "clues": [
-     [
-      "A",
-      "E"
-     ],
-     [
-      "E",
-      "B"
-     ],
-     [
-      "D",
-      "B"
-     ],
-     [
-      "C",
-      "D"
-     ],
-     [
-      "E",
-      "C"
-     ]
+     "E",
+     "D"
     ]
-   },
-   "answer": "D"
+   ],
+   "answer": "D",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-027",
-   "kind": "puzzle",
-   "args": {
-    "kind": "height",
-    "ask": "second_tallest",
-    "order": [
-     "A",
-     "E",
+   "kind": "puz_age_oldest",
+   "args": [
+    [
      "B",
+     "A",
      "D",
-     "C"
-    ],
-    "clues": [
-     [
-      "D",
-      "C"
-     ],
-     [
-      "A",
-      "B"
-     ],
-     [
-      "E",
-      "C"
-     ],
-     [
-      "B",
-      "D"
-     ],
-     [
-      "E",
-      "B"
-     ],
-     [
-      "A",
-      "E"
-     ]
+     "C",
+     "E"
     ]
-   },
-   "answer": "D"
+   ],
+   "answer": "E",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-028",
-   "kind": "puzzle",
-   "args": {
-    "kind": "height",
-    "ask": "second_tallest",
-    "order": [
-     "A",
+   "kind": "puz_age_oldest",
+   "args": [
+    [
      "B",
+     "A",
+     "D",
      "E",
-     "C",
-     "D"
-    ],
-    "clues": [
-     [
-      "E",
-      "C"
-     ],
-     [
-      "C",
-      "D"
-     ],
-     [
-      "B",
-      "C"
-     ],
-     [
-      "A",
-      "B"
-     ],
-     [
-      "B",
-      "E"
-     ]
+     "C"
     ]
-   },
-   "answer": "C"
+   ],
+   "answer": "C",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-029",
-   "kind": "puzzle",
-   "args": {
-    "kind": "height",
-    "ask": "second_tallest",
-    "order": [
-     "C",
-     "D",
-     "E",
+   "kind": "puz_age_oldest",
+   "args": [
+    [
      "B",
-     "A"
-    ],
-    "clues": [
-     [
-      "B",
-      "A"
-     ],
-     [
-      "C",
-      "D"
-     ],
-     [
-      "D",
-      "E"
-     ],
-     [
-      "E",
-      "B"
-     ]
+     "A",
+     "E",
+     "C",
+     "D"
     ]
-   },
-   "answer": "B"
+   ],
+   "answer": "D",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-030",
-   "kind": "puzzle",
-   "args": {
-    "kind": "height",
-    "ask": "second_tallest",
-    "order": [
-     "A",
+   "kind": "puz_age_oldest",
+   "args": [
+    [
      "B",
-     "D",
+     "A",
      "E",
+     "D",
      "C"
-    ],
-    "clues": [
-     [
-      "B",
-      "C"
-     ],
-     [
-      "B",
-      "D"
-     ],
-     [
-      "E",
-      "C"
-     ],
-     [
-      "A",
-      "B"
-     ],
-     [
-      "A",
-      "C"
-     ],
-     [
-      "D",
-      "E"
-     ]
     ]
-   },
-   "answer": "E"
+   ],
+   "answer": "C",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-031",
-   "kind": "puzzle",
-   "args": {
-    "kind": "weight",
-    "ask": "heaviest",
-    "order": [
+   "kind": "puz_age_youngest",
+   "args": [
+    [
      "B",
      "C",
      "A",
      "D",
      "E"
-    ],
-    "clues": [
-     [
-      "B",
-      "D"
-     ],
-     [
-      "C",
-      "D"
-     ],
-     [
-      "B",
-      "C"
-     ],
-     [
-      "D",
-      "E"
-     ],
-     [
-      "A",
-      "D"
-     ],
-     [
-      "C",
-      "A"
-     ]
     ]
-   },
-   "answer": "E"
+   ],
+   "answer": "B",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-032",
-   "kind": "puzzle",
-   "args": {
-    "kind": "weight",
-    "ask": "heaviest",
-    "order": [
-     "A",
-     "C",
+   "kind": "puz_age_youngest",
+   "args": [
+    [
      "B",
-     "D",
-     "E"
-    ],
-    "clues": [
-     [
-      "B",
-      "D"
-     ],
-     [
-      "A",
-      "C"
-     ],
-     [
-      "A",
-      "E"
-     ],
-     [
-      "A",
-      "D"
-     ],
-     [
-      "D",
-      "E"
-     ],
-     [
-      "C",
-      "B"
-     ]
+     "C",
+     "A",
+     "E",
+     "D"
     ]
-   },
-   "answer": "E"
+   ],
+   "answer": "B",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-033",
-   "kind": "puzzle",
-   "args": {
-    "kind": "weight",
-    "ask": "heaviest",
-    "order": [
+   "kind": "puz_age_youngest",
+   "args": [
+    [
      "B",
-     "A",
+     "C",
      "D",
-     "E",
-     "C"
-    ],
-    "clues": [
-     [
-      "B",
-      "D"
-     ],
-     [
-      "E",
-      "C"
-     ],
-     [
-      "B",
-      "A"
-     ],
-     [
-      "A",
-      "D"
-     ],
-     [
-      "A",
-      "E"
-     ],
-     [
-      "D",
-      "E"
-     ]
+     "A",
+     "E"
     ]
-   },
-   "answer": "C"
+   ],
+   "answer": "B",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-034",
-   "kind": "puzzle",
-   "args": {
-    "kind": "weight",
-    "ask": "heaviest",
-    "order": [
-     "D",
+   "kind": "puz_age_youngest",
+   "args": [
+    [
      "B",
      "C",
-     "A",
-     "E"
-    ],
-    "clues": [
-     [
-      "D",
-      "E"
-     ],
-     [
-      "A",
-      "E"
-     ],
-     [
-      "C",
-      "A"
-     ],
-     [
-      "D",
-      "B"
-     ],
-     [
-      "B",
-      "C"
-     ]
+     "D",
+     "E",
+     "A"
     ]
-   },
-   "answer": "E"
+   ],
+   "answer": "B",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-035",
-   "kind": "puzzle",
-   "args": {
-    "kind": "weight",
-    "ask": "heaviest",
-    "order": [
-     "A",
+   "kind": "puz_age_youngest",
+   "args": [
+    [
      "B",
+     "C",
      "E",
-     "D",
-     "C"
-    ],
-    "clues": [
-     [
-      "A",
-      "E"
-     ],
-     [
-      "E",
-      "D"
-     ],
-     [
-      "A",
-      "B"
-     ],
-     [
-      "D",
-      "C"
-     ],
-     [
-      "B",
-      "E"
-     ]
+     "A",
+     "D"
     ]
-   },
-   "answer": "C"
+   ],
+   "answer": "B",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-036",
-   "kind": "puzzle",
-   "args": {
-    "kind": "weight",
-    "ask": "heaviest",
-    "order": [
-     "D",
+   "kind": "puz_age_youngest",
+   "args": [
+    [
      "B",
-     "A",
      "C",
-     "E"
-    ],
-    "clues": [
-     [
-      "B",
-      "A"
-     ],
-     [
-      "D",
-      "B"
-     ],
-     [
-      "B",
-      "C"
-     ],
-     [
-      "D",
-      "A"
-     ],
-     [
-      "A",
-      "C"
-     ],
-     [
-      "C",
-      "E"
-     ]
+     "E",
+     "D",
+     "A"
     ]
-   },
-   "answer": "E"
+   ],
+   "answer": "B",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-037",
-   "kind": "puzzle",
-   "args": {
-    "kind": "weight",
-    "ask": "heaviest",
-    "order": [
-     "E",
+   "kind": "puz_floor_top",
+   "args": [
+    [
      "B",
+     "D",
      "A",
      "C",
-     "D"
-    ],
-    "clues": [
-     [
-      "B",
-      "C"
-     ],
-     [
-      "A",
-      "C"
-     ],
-     [
-      "B",
-      "A"
-     ],
-     [
-      "C",
-      "D"
-     ],
-     [
-      "E",
-      "B"
-     ]
+     "E"
     ]
-   },
-   "answer": "D"
+   ],
+   "answer": "E",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-038",
-   "kind": "puzzle",
-   "args": {
-    "kind": "weight",
-    "ask": "heaviest",
-    "order": [
-     "E",
-     "A",
-     "C",
+   "kind": "puz_floor_top",
+   "args": [
+    [
+     "B",
      "D",
-     "B"
-    ],
-    "clues": [
-     [
-      "A",
-      "C"
-     ],
-     [
-      "D",
-      "B"
-     ],
-     [
-      "E",
-      "A"
-     ],
-     [
-      "C",
-      "D"
-     ]
+     "A",
+     "E",
+     "C"
     ]
-   },
-   "answer": "B"
+   ],
+   "answer": "C",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-039",
-   "kind": "puzzle",
-   "args": {
-    "kind": "weight",
-    "ask": "heaviest",
-    "order": [
-     "D",
-     "E",
-     "A",
+   "kind": "puz_floor_top",
+   "args": [
+    [
      "B",
-     "C"
-    ],
-    "clues": [
-     [
-      "E",
-      "B"
-     ],
-     [
-      "E",
-      "A"
-     ],
-     [
-      "D",
-      "A"
-     ],
-     [
-      "B",
-      "C"
-     ],
-     [
-      "D",
-      "E"
-     ],
-     [
-      "A",
-      "B"
-     ]
+     "D",
+     "C",
+     "A",
+     "E"
     ]
-   },
-   "answer": "C"
+   ],
+   "answer": "E",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-040",
-   "kind": "puzzle",
-   "args": {
-    "kind": "weight",
-    "ask": "heaviest",
-    "order": [
+   "kind": "puz_floor_top",
+   "args": [
+    [
      "B",
-     "C",
-     "A",
      "D",
-     "E"
-    ],
-    "clues": [
-     [
-      "C",
-      "D"
-     ],
-     [
-      "D",
-      "E"
-     ],
-     [
-      "C",
-      "A"
-     ],
-     [
-      "A",
-      "D"
-     ],
-     [
-      "B",
-      "C"
-     ]
+     "C",
+     "E",
+     "A"
     ]
-   },
-   "answer": "E"
+   ],
+   "answer": "A",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-041",
-   "kind": "puzzle",
-   "args": {
-    "kind": "weight",
-    "ask": "lightest",
-    "order": [
-     "D",
+   "kind": "puz_floor_top",
+   "args": [
+    [
      "B",
+     "D",
      "E",
      "A",
      "C"
-    ],
-    "clues": [
-     [
-      "B",
-      "E"
-     ],
-     [
-      "E",
-      "A"
-     ],
-     [
-      "A",
-      "C"
-     ],
-     [
-      "D",
-      "B"
-     ]
     ]
-   },
-   "answer": "D"
+   ],
+   "answer": "C",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-042",
-   "kind": "puzzle",
-   "args": {
-    "kind": "weight",
-    "ask": "lightest",
-    "order": [
-     "A",
-     "E",
+   "kind": "puz_floor_top",
+   "args": [
+    [
      "B",
      "D",
-     "C"
-    ],
-    "clues": [
-     [
-      "B",
-      "D"
-     ],
-     [
-      "D",
-      "C"
-     ],
-     [
-      "A",
-      "D"
-     ],
-     [
-      "A",
-      "E"
-     ],
-     [
-      "E",
-      "B"
-     ]
+     "E",
+     "C",
+     "A"
     ]
-   },
-   "answer": "A"
+   ],
+   "answer": "A",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-043",
-   "kind": "puzzle",
-   "args": {
-    "kind": "weight",
-    "ask": "lightest",
-    "order": [
-     "E",
-     "C",
+   "kind": "puz_floor_bottom",
+   "args": [
+    [
      "B",
-     "D",
-     "A"
-    ],
-    "clues": [
-     [
-      "E",
-      "A"
-     ],
-     [
-      "C",
-      "A"
-     ],
-     [
-      "C",
-      "B"
-     ],
-     [
-      "B",
-      "D"
-     ],
-     [
-      "E",
-      "C"
-     ],
-     [
-      "D",
-      "A"
-     ]
+     "E",
+     "A",
+     "C",
+     "D"
     ]
-   },
-   "answer": "E"
+   ],
+   "answer": "B",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-044",
-   "kind": "puzzle",
-   "args": {
-    "kind": "weight",
-    "ask": "lightest",
-    "order": [
+   "kind": "puz_floor_bottom",
+   "args": [
+    [
      "B",
-     "C",
+     "E",
      "A",
      "D",
-     "E"
-    ],
-    "clues": [
-     [
-      "B",
-      "C"
-     ],
-     [
-      "A",
-      "D"
-     ],
-     [
-      "C",
-      "D"
-     ],
-     [
-      "A",
-      "E"
-     ],
-     [
-      "C",
-      "A"
-     ],
-     [
-      "D",
-      "E"
-     ]
+     "C"
     ]
-   },
-   "answer": "B"
+   ],
+   "answer": "B",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-045",
-   "kind": "puzzle",
-   "args": {
-    "kind": "weight",
-    "ask": "lightest",
-    "order": [
+   "kind": "puz_floor_bottom",
+   "args": [
+    [
      "B",
+     "E",
      "C",
-     "D",
      "A",
-     "E"
-    ],
-    "clues": [
-     [
-      "B",
-      "E"
-     ],
-     [
-      "C",
-      "D"
-     ],
-     [
-      "B",
-      "C"
-     ],
-     [
-      "C",
-      "A"
-     ],
-     [
-      "A",
-      "E"
-     ],
-     [
-      "D",
-      "A"
-     ]
+     "D"
     ]
-   },
-   "answer": "B"
+   ],
+   "answer": "B",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-046",
-   "kind": "puzzle",
-   "args": {
-    "kind": "weight",
-    "ask": "lightest",
-    "order": [
-     "A",
-     "C",
+   "kind": "puz_floor_bottom",
+   "args": [
+    [
      "B",
+     "E",
+     "C",
      "D",
-     "E"
-    ],
-    "clues": [
-     [
-      "A",
-      "D"
-     ],
-     [
-      "C",
-      "B"
-     ],
-     [
-      "A",
-      "B"
-     ],
-     [
-      "B",
-      "D"
-     ],
-     [
-      "A",
-      "C"
-     ],
-     [
-      "D",
-      "E"
-     ]
+     "A"
     ]
-   },
-   "answer": "A"
+   ],
+   "answer": "B",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-047",
-   "kind": "puzzle",
-   "args": {
-    "kind": "weight",
-    "ask": "lightest",
-    "order": [
+   "kind": "puz_floor_bottom",
+   "args": [
+    [
      "B",
-     "D",
      "E",
+     "D",
      "A",
      "C"
-    ],
-    "clues": [
-     [
-      "D",
-      "C"
-     ],
-     [
-      "D",
-      "E"
-     ],
-     [
-      "A",
-      "C"
-     ],
-     [
-      "B",
-      "A"
-     ],
-     [
-      "B",
-      "D"
-     ],
-     [
-      "E",
-      "A"
-     ]
     ]
-   },
-   "answer": "B"
+   ],
+   "answer": "B",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-048",
-   "kind": "puzzle",
-   "args": {
-    "kind": "weight",
-    "ask": "lightest",
-    "order": [
-     "A",
-     "E",
-     "C",
+   "kind": "puz_floor_bottom",
+   "args": [
+    [
      "B",
-     "D"
-    ],
-    "clues": [
-     [
-      "E",
-      "C"
-     ],
-     [
-      "B",
-      "D"
-     ],
-     [
-      "A",
-      "C"
-     ],
-     [
-      "C",
-      "B"
-     ],
-     [
-      "E",
-      "D"
-     ],
-     [
-      "A",
-      "E"
-     ]
+     "E",
+     "D",
+     "C",
+     "A"
     ]
-   },
-   "answer": "A"
+   ],
+   "answer": "B",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-049",
-   "kind": "puzzle",
-   "args": {
-    "kind": "weight",
-    "ask": "lightest",
-    "order": [
-     "D",
+   "kind": "puz_floor_position",
+   "args": [
+    [
      "C",
-     "E",
+     "A",
      "B",
-     "A"
-    ],
-    "clues": [
-     [
-      "D",
-      "A"
-     ],
-     [
-      "C",
-      "A"
-     ],
-     [
-      "E",
-      "B"
-     ],
-     [
-      "C",
-      "E"
-     ],
-     [
-      "B",
-      "A"
-     ],
-     [
-      "D",
-      "C"
-     ]
+     "D",
+     "E"
     ]
-   },
-   "answer": "D"
+   ],
+   "answer": "B",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-050",
-   "kind": "puzzle",
-   "args": {
-    "kind": "weight",
-    "ask": "lightest",
-    "order": [
+   "kind": "puz_floor_position",
+   "args": [
+    [
      "C",
-     "E",
-     "D",
      "A",
-     "B"
-    ],
-    "clues": [
-     [
-      "E",
-      "A"
-     ],
-     [
-      "D",
-      "A"
-     ],
-     [
-      "E",
-      "D"
-     ],
-     [
-      "C",
-      "E"
-     ],
-     [
-      "C",
-      "D"
-     ],
-     [
-      "A",
-      "B"
-     ]
+     "B",
+     "E",
+     "D"
     ]
-   },
-   "answer": "C"
+   ],
+   "answer": "B",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-051",
-   "kind": "puzzle",
-   "args": {
-    "kind": "age",
-    "ask": "oldest",
-    "order": [
-     "B",
-     "E",
+   "kind": "puz_floor_position",
+   "args": [
+    [
+     "C",
      "A",
      "D",
-     "C"
-    ],
-    "clues": [
-     [
-      "B",
-      "E"
-     ],
-     [
-      "A",
-      "D"
-     ],
-     [
-      "E",
-      "D"
-     ],
-     [
-      "B",
-      "C"
-     ],
-     [
-      "E",
-      "A"
-     ],
-     [
-      "D",
-      "C"
-     ]
+     "B",
+     "E"
     ]
-   },
-   "answer": "C"
+   ],
+   "answer": "D",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-052",
-   "kind": "puzzle",
-   "args": {
-    "kind": "age",
-    "ask": "oldest",
-    "order": [
-     "D",
+   "kind": "puz_floor_position",
+   "args": [
+    [
+     "C",
      "A",
+     "D",
      "E",
-     "B",
-     "C"
-    ],
-    "clues": [
-     [
-      "B",
-      "C"
-     ],
-     [
-      "D",
-      "B"
-     ],
-     [
-      "A",
-      "C"
-     ],
-     [
-      "D",
-      "A"
-     ],
-     [
-      "E",
-      "B"
-     ],
-     [
-      "A",
-      "E"
-     ]
+     "B"
     ]
-   },
-   "answer": "C"
+   ],
+   "answer": "D",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-053",
-   "kind": "puzzle",
-   "args": {
-    "kind": "age",
-    "ask": "oldest",
-    "order": [
-     "D",
+   "kind": "puz_floor_position",
+   "args": [
+    [
      "C",
+     "A",
      "E",
      "B",
-     "A"
-    ],
-    "clues": [
-     [
-      "D",
-      "C"
-     ],
-     [
-      "C",
-      "E"
-     ],
-     [
-      "C",
-      "B"
-     ],
-     [
-      "E",
-      "B"
-     ],
-     [
-      "E",
-      "A"
-     ],
-     [
-      "B",
-      "A"
-     ]
+     "D"
     ]
-   },
-   "answer": "A"
+   ],
+   "answer": "E",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-054",
-   "kind": "puzzle",
-   "args": {
-    "kind": "age",
-    "ask": "oldest",
-    "order": [
-     "B",
+   "kind": "puz_floor_position",
+   "args": [
+    [
      "C",
      "A",
      "E",
-     "D"
-    ],
-    "clues": [
-     [
-      "B",
-      "C"
-     ],
-     [
-      "B",
-      "A"
-     ],
-     [
-      "E",
-      "D"
-     ],
-     [
-      "A",
-      "E"
-     ],
-     [
-      "C",
-      "A"
-     ]
+     "D",
+     "B"
     ]
-   },
-   "answer": "D"
+   ],
+   "answer": "E",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-055",
-   "kind": "puzzle",
-   "args": {
-    "kind": "age",
-    "ask": "oldest",
-    "order": [
-     "D",
+   "kind": "puz_floor_between",
+   "args": [
+    [
      "C",
-     "E",
      "B",
-     "A"
-    ],
-    "clues": [
-     [
-      "D",
-      "C"
-     ],
-     [
-      "D",
-      "B"
-     ],
-     [
-      "B",
-      "A"
-     ],
-     [
-      "C",
-      "E"
-     ],
-     [
-      "E",
-      "B"
-     ]
+     "A",
+     "D",
+     "E"
     ]
-   },
-   "answer": "A"
+   ],
+   "answer": "1",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-056",
-   "kind": "puzzle",
-   "args": {
-    "kind": "age",
-    "ask": "oldest",
-    "order": [
+   "kind": "puz_floor_between",
+   "args": [
+    [
      "C",
-     "D",
      "B",
      "A",
-     "E"
-    ],
-    "clues": [
-     [
-      "A",
-      "E"
-     ],
-     [
-      "C",
-      "B"
-     ],
-     [
-      "C",
-      "D"
-     ],
-     [
-      "B",
-      "A"
-     ],
-     [
-      "D",
-      "B"
-     ]
+     "E",
+     "D"
     ]
-   },
-   "answer": "E"
+   ],
+   "answer": "1",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-057",
-   "kind": "puzzle",
-   "args": {
-    "kind": "age",
-    "ask": "oldest",
-    "order": [
-     "B",
+   "kind": "puz_floor_between",
+   "args": [
+    [
      "C",
+     "B",
      "D",
-     "E",
-     "A"
-    ],
-    "clues": [
-     [
-      "E",
-      "A"
-     ],
-     [
-      "C",
-      "A"
-     ],
-     [
-      "B",
-      "A"
-     ],
-     [
-      "D",
-      "E"
-     ],
-     [
-      "C",
-      "D"
-     ],
-     [
-      "B",
-      "C"
-     ]
+     "A",
+     "E"
     ]
-   },
-   "answer": "A"
+   ],
+   "answer": "1",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-058",
-   "kind": "puzzle",
-   "args": {
-    "kind": "age",
-    "ask": "oldest",
-    "order": [
-     "E",
+   "kind": "puz_floor_between",
+   "args": [
+    [
+     "C",
      "B",
      "D",
-     "A",
-     "C"
-    ],
-    "clues": [
-     [
-      "B",
-      "D"
-     ],
-     [
-      "E",
-      "C"
-     ],
-     [
-      "D",
-      "C"
-     ],
-     [
-      "D",
-      "A"
-     ],
-     [
-      "A",
-      "C"
-     ],
-     [
-      "E",
-      "B"
-     ]
+     "E",
+     "A"
     ]
-   },
-   "answer": "C"
+   ],
+   "answer": "1",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-059",
-   "kind": "puzzle",
-   "args": {
-    "kind": "age",
-    "ask": "oldest",
-    "order": [
-     "E",
-     "D",
-     "A",
+   "kind": "puz_floor_between",
+   "args": [
+    [
      "C",
-     "B"
-    ],
-    "clues": [
-     [
-      "E",
-      "A"
-     ],
-     [
-      "A",
-      "C"
-     ],
-     [
-      "D",
-      "B"
-     ],
-     [
-      "C",
-      "B"
-     ],
-     [
-      "D",
-      "A"
-     ],
-     [
-      "E",
-      "D"
-     ]
+     "B",
+     "E",
+     "A",
+     "D"
     ]
-   },
-   "answer": "B"
+   ],
+   "answer": "1",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-060",
-   "kind": "puzzle",
-   "args": {
-    "kind": "age",
-    "ask": "oldest",
-    "order": [
-     "E",
-     "D",
+   "kind": "puz_floor_between",
+   "args": [
+    [
      "C",
      "B",
+     "E",
+     "D",
      "A"
-    ],
-    "clues": [
-     [
-      "C",
-      "B"
-     ],
-     [
-      "B",
-      "A"
-     ],
-     [
-      "E",
-      "C"
-     ],
-     [
-      "D",
-      "C"
-     ],
-     [
-      "E",
-      "D"
-     ]
     ]
-   },
-   "answer": "A"
+   ],
+   "answer": "1",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-061",
-   "kind": "puzzle",
-   "args": {
-    "kind": "age",
-    "ask": "youngest",
-    "order": [
-     "E",
+   "kind": "puz_rank_top",
+   "args": [
+    [
      "C",
-     "B",
      "D",
-     "A"
-    ],
-    "clues": [
-     [
-      "D",
-      "A"
-     ],
-     [
-      "B",
-      "D"
-     ],
-     [
-      "E",
-      "B"
-     ],
-     [
-      "E",
-      "C"
-     ],
-     [
-      "C",
-      "B"
-     ]
+     "A",
+     "B",
+     "E"
     ]
-   },
-   "answer": "E"
+   ],
+   "answer": "E",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-062",
-   "kind": "puzzle",
-   "args": {
-    "kind": "age",
-    "ask": "youngest",
-    "order": [
-     "E",
+   "kind": "puz_rank_top",
+   "args": [
+    [
      "C",
      "D",
-     "B",
-     "A"
-    ],
-    "clues": [
-     [
-      "E",
-      "A"
-     ],
-     [
-      "D",
-      "B"
-     ],
-     [
-      "C",
-      "D"
-     ],
-     [
-      "C",
-      "B"
-     ],
-     [
-      "E",
-      "C"
-     ],
-     [
-      "B",
-      "A"
-     ]
+     "A",
+     "E",
+     "B"
     ]
-   },
-   "answer": "E"
+   ],
+   "answer": "B",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-063",
-   "kind": "puzzle",
-   "args": {
-    "kind": "age",
-    "ask": "youngest",
-    "order": [
-     "A",
-     "E",
+   "kind": "puz_rank_top",
+   "args": [
+    [
      "C",
      "D",
-     "B"
-    ],
-    "clues": [
-     [
-      "C",
-      "D"
-     ],
-     [
-      "D",
-      "B"
-     ],
-     [
-      "E",
-      "C"
-     ],
-     [
-      "A",
-      "D"
-     ],
-     [
-      "A",
-      "C"
-     ],
-     [
-      "A",
-      "E"
-     ]
+     "B",
+     "A",
+     "E"
     ]
-   },
-   "answer": "A"
+   ],
+   "answer": "E",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-064",
-   "kind": "puzzle",
-   "args": {
-    "kind": "age",
-    "ask": "youngest",
-    "order": [
-     "A",
+   "kind": "puz_rank_top",
+   "args": [
+    [
+     "C",
      "D",
      "B",
-     "C",
-     "E"
-    ],
-    "clues": [
-     [
-      "D",
-      "B"
-     ],
-     [
-      "B",
-      "C"
-     ],
-     [
-      "A",
-      "E"
-     ],
-     [
-      "C",
-      "E"
-     ],
-     [
-      "D",
-      "C"
-     ],
-     [
-      "A",
-      "D"
-     ]
+     "E",
+     "A"
     ]
-   },
-   "answer": "A"
+   ],
+   "answer": "A",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-065",
-   "kind": "puzzle",
-   "args": {
-    "kind": "age",
-    "ask": "youngest",
-    "order": [
+   "kind": "puz_rank_top",
+   "args": [
+    [
      "C",
-     "E",
      "D",
+     "E",
      "A",
      "B"
-    ],
-    "clues": [
-     [
-      "D",
-      "A"
-     ],
-     [
-      "A",
-      "B"
-     ],
-     [
-      "E",
-      "B"
-     ],
-     [
-      "C",
-      "E"
-     ],
-     [
-      "E",
-      "D"
-     ]
     ]
-   },
-   "answer": "C"
+   ],
+   "answer": "B",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-066",
-   "kind": "puzzle",
-   "args": {
-    "kind": "age",
-    "ask": "youngest",
-    "order": [
+   "kind": "puz_rank_top",
+   "args": [
+    [
      "C",
-     "A",
-     "E",
      "D",
-     "B"
-    ],
-    "clues": [
-     [
-      "A",
-      "E"
-     ],
-     [
-      "C",
-      "A"
-     ],
-     [
-      "E",
-      "D"
-     ],
-     [
-      "E",
-      "B"
-     ],
-     [
-      "D",
-      "B"
-     ]
+     "E",
+     "B",
+     "A"
     ]
-   },
-   "answer": "C"
+   ],
+   "answer": "A",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-067",
-   "kind": "puzzle",
-   "args": {
-    "kind": "age",
-    "ask": "youngest",
-    "order": [
-     "B",
+   "kind": "puz_rank_bottom",
+   "args": [
+    [
      "C",
-     "D",
      "E",
-     "A"
-    ],
-    "clues": [
-     [
-      "C",
-      "D"
-     ],
-     [
-      "D",
-      "E"
-     ],
-     [
-      "B",
-      "C"
-     ],
-     [
-      "E",
-      "A"
-     ]
+     "A",
+     "B",
+     "D"
     ]
-   },
-   "answer": "B"
+   ],
+   "answer": "C",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-068",
-   "kind": "puzzle",
-   "args": {
-    "kind": "age",
-    "ask": "youngest",
-    "order": [
+   "kind": "puz_rank_bottom",
+   "args": [
+    [
      "C",
+     "E",
      "A",
      "D",
-     "E",
      "B"
-    ],
-    "clues": [
-     [
-      "C",
-      "A"
-     ],
-     [
-      "C",
-      "B"
-     ],
-     [
-      "A",
-      "D"
-     ],
-     [
-      "E",
-      "B"
-     ],
-     [
-      "D",
-      "E"
-     ]
     ]
-   },
-   "answer": "C"
+   ],
+   "answer": "C",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-069",
-   "kind": "puzzle",
-   "args": {
-    "kind": "age",
-    "ask": "youngest",
-    "order": [
-     "B",
+   "kind": "puz_rank_bottom",
+   "args": [
+    [
      "C",
      "E",
-     "D",
-     "A"
-    ],
-    "clues": [
-     [
-      "B",
-      "A"
-     ],
-     [
-      "C",
-      "E"
-     ],
-     [
-      "B",
-      "C"
-     ],
-     [
-      "E",
-      "D"
-     ],
-     [
-      "D",
-      "A"
-     ]
+     "B",
+     "A",
+     "D"
     ]
-   },
-   "answer": "B"
+   ],
+   "answer": "C",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-070",
-   "kind": "puzzle",
-   "args": {
-    "kind": "age",
-    "ask": "youngest",
-    "order": [
+   "kind": "puz_rank_bottom",
+   "args": [
+    [
      "C",
-     "A",
      "E",
+     "B",
      "D",
-     "B"
-    ],
-    "clues": [
-     [
-      "A",
-      "E"
-     ],
-     [
-      "E",
-      "B"
-     ],
-     [
-      "D",
-      "B"
-     ],
-     [
-      "E",
-      "D"
-     ],
-     [
-      "C",
-      "E"
-     ],
-     [
-      "C",
-      "A"
-     ]
+     "A"
     ]
-   },
-   "answer": "C"
+   ],
+   "answer": "C",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-071",
-   "kind": "puzzle",
-   "args": {
-    "kind": "floor",
-    "ask": "top",
-    "order": [
-     "B",
+   "kind": "puz_rank_bottom",
+   "args": [
+    [
+     "C",
      "E",
      "D",
      "A",
-     "C"
-    ],
-    "clues": [
-     [
-      "D",
-      "A"
-     ],
-     [
-      "B",
-      "C"
-     ],
-     [
-      "B",
-      "A"
-     ],
-     [
-      "E",
-      "D"
-     ],
-     [
-      "B",
-      "E"
-     ],
-     [
-      "A",
-      "C"
-     ]
+     "B"
     ]
-   },
-   "answer": "C"
+   ],
+   "answer": "C",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-072",
-   "kind": "puzzle",
-   "args": {
-    "kind": "floor",
-    "ask": "top",
-    "order": [
+   "kind": "puz_rank_bottom",
+   "args": [
+    [
      "C",
-     "B",
      "E",
      "D",
+     "B",
      "A"
-    ],
-    "clues": [
-     [
-      "E",
-      "A"
-     ],
-     [
-      "C",
-      "B"
-     ],
-     [
-      "C",
-      "D"
-     ],
-     [
-      "B",
-      "E"
-     ],
-     [
-      "E",
-      "D"
-     ],
-     [
-      "D",
-      "A"
-     ]
     ]
-   },
-   "answer": "A"
+   ],
+   "answer": "C",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-073",
-   "kind": "puzzle",
-   "args": {
-    "kind": "floor",
-    "ask": "top",
-    "order": [
+   "kind": "puz_rank_position",
+   "args": [
+    [
+     "D",
      "A",
-     "E",
-     "C",
      "B",
-     "D"
-    ],
-    "clues": [
-     [
-      "C",
-      "B"
-     ],
-     [
-      "B",
-      "D"
-     ],
-     [
-      "A",
-      "E"
-     ],
-     [
-      "E",
-      "C"
-     ]
+     "C",
+     "E"
     ]
-   },
-   "answer": "D"
+   ],
+   "answer": "B",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-074",
-   "kind": "puzzle",
-   "args": {
-    "kind": "floor",
-    "ask": "top",
-    "order": [
-     "B",
-     "C",
-     "A",
+   "kind": "puz_rank_position",
+   "args": [
+    [
      "D",
-     "E"
-    ],
-    "clues": [
-     [
-      "C",
-      "A"
-     ],
-     [
-      "A",
-      "D"
-     ],
-     [
-      "B",
-      "E"
-     ],
-     [
-      "B",
-      "C"
-     ],
-     [
-      "C",
-      "D"
-     ],
-     [
-      "D",
-      "E"
-     ]
+     "A",
+     "B",
+     "E",
+     "C"
     ]
-   },
-   "answer": "E"
+   ],
+   "answer": "B",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-075",
-   "kind": "puzzle",
-   "args": {
-    "kind": "floor",
-    "ask": "top",
-    "order": [
+   "kind": "puz_rank_position",
+   "args": [
+    [
+     "D",
      "A",
      "C",
      "B",
-     "D",
      "E"
-    ],
-    "clues": [
-     [
-      "B",
-      "D"
-     ],
-     [
-      "D",
-      "E"
-     ],
-     [
-      "C",
-      "D"
-     ],
-     [
-      "A",
-      "B"
-     ],
-     [
-      "A",
-      "C"
-     ],
-     [
-      "C",
-      "B"
-     ]
     ]
-   },
-   "answer": "E"
+   ],
+   "answer": "C",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-076",
-   "kind": "puzzle",
-   "args": {
-    "kind": "floor",
-    "ask": "top",
-    "order": [
+   "kind": "puz_rank_position",
+   "args": [
+    [
+     "D",
      "A",
      "C",
-     "D",
      "E",
      "B"
-    ],
-    "clues": [
-     [
-      "C",
-      "B"
-     ],
-     [
-      "A",
-      "B"
-     ],
-     [
-      "D",
-      "E"
-     ],
-     [
-      "A",
-      "C"
-     ],
-     [
-      "E",
-      "B"
-     ],
-     [
-      "C",
-      "D"
-     ]
     ]
-   },
-   "answer": "B"
+   ],
+   "answer": "C",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-077",
-   "kind": "puzzle",
-   "args": {
-    "kind": "floor",
-    "ask": "top",
-    "order": [
-     "A",
+   "kind": "puz_rank_position",
+   "args": [
+    [
      "D",
+     "A",
+     "E",
      "B",
-     "C",
-     "E"
-    ],
-    "clues": [
-     [
-      "A",
-      "E"
-     ],
-     [
-      "A",
-      "B"
-     ],
-     [
-      "A",
-      "D"
-     ],
-     [
-      "B",
-      "C"
-     ],
-     [
-      "C",
-      "E"
-     ],
-     [
-      "D",
-      "B"
-     ]
+     "C"
     ]
-   },
-   "answer": "E"
+   ],
+   "answer": "E",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-078",
-   "kind": "puzzle",
-   "args": {
-    "kind": "floor",
-    "ask": "top",
-    "order": [
-     "B",
-     "E",
+   "kind": "puz_rank_position",
+   "args": [
+    [
      "D",
+     "A",
+     "E",
      "C",
-     "A"
-    ],
-    "clues": [
-     [
-      "C",
-      "A"
-     ],
-     [
-      "B",
-      "E"
-     ],
-     [
-      "E",
-      "A"
-     ],
-     [
-      "E",
-      "D"
-     ],
-     [
-      "E",
-      "C"
-     ],
-     [
-      "D",
-      "C"
-     ]
+     "B"
     ]
-   },
-   "answer": "A"
+   ],
+   "answer": "E",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-079",
-   "kind": "puzzle",
-   "args": {
-    "kind": "floor",
-    "ask": "top",
-    "order": [
+   "kind": "puz_rank_between",
+   "args": [
+    [
      "D",
      "B",
-     "E",
      "A",
-     "C"
-    ],
-    "clues": [
-     [
-      "E",
-      "A"
-     ],
-     [
-      "B",
-      "E"
-     ],
-     [
-      "D",
-      "B"
-     ],
-     [
-      "B",
-      "A"
-     ],
-     [
-      "B",
-      "C"
-     ],
-     [
-      "A",
-      "C"
-     ]
+     "C",
+     "E"
     ]
-   },
-   "answer": "C"
+   ],
+   "answer": "2",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-080",
-   "kind": "puzzle",
-   "args": {
-    "kind": "floor",
-    "ask": "top",
-    "order": [
-     "C",
-     "E",
-     "A",
+   "kind": "puz_rank_between",
+   "args": [
+    [
      "D",
-     "B"
-    ],
-    "clues": [
-     [
-      "E",
-      "A"
-     ],
-     [
-      "C",
-      "E"
-     ],
-     [
-      "A",
-      "B"
-     ],
-     [
-      "C",
-      "A"
-     ],
-     [
-      "A",
-      "D"
-     ],
-     [
-      "D",
-      "B"
-     ]
+     "B",
+     "A",
+     "E",
+     "C"
     ]
-   },
-   "answer": "B"
+   ],
+   "answer": "2",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-081",
-   "kind": "puzzle",
-   "args": {
-    "kind": "floor",
-    "ask": "bottom",
-    "order": [
-     "C",
-     "E",
-     "B",
+   "kind": "puz_rank_between",
+   "args": [
+    [
      "D",
-     "A"
-    ],
-    "clues": [
-     [
-      "C",
-      "A"
-     ],
-     [
-      "B",
-      "D"
-     ],
-     [
-      "C",
-      "B"
-     ],
-     [
-      "E",
-      "B"
-     ],
-     [
-      "C",
-      "E"
-     ],
-     [
-      "D",
-      "A"
-     ]
+     "B",
+     "C",
+     "A",
+     "E"
     ]
-   },
-   "answer": "C"
+   ],
+   "answer": "2",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-082",
-   "kind": "puzzle",
-   "args": {
-    "kind": "floor",
-    "ask": "bottom",
-    "order": [
+   "kind": "puz_rank_between",
+   "args": [
+    [
      "D",
      "B",
-     "A",
+     "C",
      "E",
-     "C"
-    ],
-    "clues": [
-     [
-      "B",
-      "A"
-     ],
-     [
-      "D",
-      "E"
-     ],
-     [
-      "B",
-      "C"
-     ],
-     [
-      "E",
-      "C"
-     ],
-     [
-      "A",
-      "E"
-     ],
-     [
-      "D",
-      "B"
-     ]
+     "A"
     ]
-   },
-   "answer": "D"
+   ],
+   "answer": "2",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-083",
-   "kind": "puzzle",
-   "args": {
-    "kind": "floor",
-    "ask": "bottom",
-    "order": [
+   "kind": "puz_rank_between",
+   "args": [
+    [
+     "D",
+     "B",
      "E",
      "A",
-     "C",
-     "D",
-     "B"
-    ],
-    "clues": [
-     [
-      "A",
-      "C"
-     ],
-     [
-      "C",
-      "D"
-     ],
-     [
-      "D",
-      "B"
-     ],
-     [
-      "E",
-      "A"
-     ]
+     "C"
     ]
-   },
-   "answer": "E"
+   ],
+   "answer": "2",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-084",
-   "kind": "puzzle",
-   "args": {
-    "kind": "floor",
-    "ask": "bottom",
-    "order": [
-     "A",
+   "kind": "puz_rank_between",
+   "args": [
+    [
+     "D",
      "B",
-     "C",
      "E",
-     "D"
-    ],
-    "clues": [
-     [
-      "C",
-      "E"
-     ],
-     [
-      "B",
-      "C"
-     ],
-     [
-      "A",
-      "B"
-     ],
-     [
-      "E",
-      "D"
-     ]
+     "C",
+     "A"
     ]
-   },
-   "answer": "A"
+   ],
+   "answer": "2",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-085",
-   "kind": "puzzle",
-   "args": {
-    "kind": "floor",
-    "ask": "bottom",
-    "order": [
-     "D",
-     "C",
+   "kind": "puz_day_order",
+   "args": [
+    [
      "A",
-     "E",
-     "B"
-    ],
-    "clues": [
-     [
-      "A",
-      "E"
-     ],
-     [
-      "C",
-      "A"
-     ],
-     [
-      "E",
-      "B"
-     ],
-     [
-      "A",
-      "B"
-     ],
-     [
-      "D",
-      "C"
-     ]
+     "B",
+     "C",
+     "D",
+     "E"
     ]
-   },
-   "answer": "D"
+   ],
+   "answer": "A",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-086",
-   "kind": "puzzle",
-   "args": {
-    "kind": "floor",
-    "ask": "bottom",
-    "order": [
-     "A",
+   "kind": "puz_day_order",
+   "args": [
+    [
      "B",
      "D",
-     "C",
-     "E"
-    ],
-    "clues": [
-     [
-      "C",
-      "E"
-     ],
-     [
-      "D",
-      "C"
-     ],
-     [
-      "A",
-      "B"
-     ],
-     [
-      "A",
-      "D"
-     ],
-     [
-      "D",
-      "E"
-     ],
-     [
-      "B",
-      "D"
-     ]
+     "A",
+     "E",
+     "C"
     ]
-   },
-   "answer": "A"
+   ],
+   "answer": "C",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-087",
-   "kind": "puzzle",
-   "args": {
-    "kind": "floor",
-    "ask": "bottom",
-    "order": [
-     "D",
-     "E",
-     "A",
+   "kind": "puz_day_order",
+   "args": [
+    [
      "C",
-     "B"
-    ],
-    "clues": [
-     [
-      "C",
-      "B"
-     ],
-     [
-      "A",
-      "B"
-     ],
-     [
-      "A",
-      "C"
-     ],
-     [
-      "D",
-      "C"
-     ],
-     [
-      "E",
-      "A"
-     ],
-     [
-      "D",
-      "E"
-     ]
+     "A",
+     "E",
+     "B",
+     "D"
     ]
-   },
-   "answer": "D"
+   ],
+   "answer": "E",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-088",
-   "kind": "puzzle",
-   "args": {
-    "kind": "floor",
-    "ask": "bottom",
-    "order": [
+   "kind": "puz_day_order",
+   "args": [
+    [
+     "D",
      "E",
-     "A",
      "B",
      "C",
-     "D"
-    ],
-    "clues": [
-     [
-      "B",
-      "D"
-     ],
-     [
-      "B",
-      "C"
-     ],
-     [
-      "E",
-      "A"
-     ],
-     [
-      "E",
-      "D"
-     ],
-     [
-      "A",
-      "B"
-     ],
-     [
-      "C",
-      "D"
-     ]
+     "A"
     ]
-   },
-   "answer": "E"
+   ],
+   "answer": "E",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-089",
-   "kind": "puzzle",
-   "args": {
-    "kind": "floor",
-    "ask": "bottom",
-    "order": [
-     "B",
-     "A",
-     "C",
+   "kind": "puz_day_order",
+   "args": [
+    [
      "E",
-     "D"
-    ],
-    "clues": [
-     [
-      "E",
-      "D"
-     ],
-     [
-      "A",
-      "E"
-     ],
-     [
-      "C",
-      "E"
-     ],
-     [
-      "A",
-      "C"
-     ],
-     [
-      "B",
-      "C"
-     ],
-     [
-      "B",
-      "A"
-     ]
+     "C",
+     "D",
+     "A",
+     "B"
     ]
-   },
-   "answer": "B"
+   ],
+   "answer": "A",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-090",
-   "kind": "puzzle",
-   "args": {
-    "kind": "floor",
-    "ask": "bottom",
-    "order": [
-     "B",
-     "E",
+   "kind": "puz_day_order",
+   "args": [
+    [
      "A",
+     "D",
      "C",
-     "D"
-    ],
-    "clues": [
-     [
-      "A",
-      "C"
-     ],
-     [
-      "C",
-      "D"
-     ],
-     [
-      "E",
-      "A"
-     ],
-     [
-      "B",
-      "D"
-     ],
-     [
-      "B",
-      "E"
-     ]
+     "E",
+     "B"
     ]
-   },
-   "answer": "B"
+   ],
+   "answer": "B",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-091",
-   "kind": "puzzle",
-   "args": {
-    "kind": "floor",
-    "ask": "third",
-    "order": [
-     "E",
-     "D",
-     "B",
+   "kind": "puz_month_order",
+   "args": [
+    [
      "A",
-     "C"
-    ],
-    "clues": [
-     [
-      "D",
-      "B"
-     ],
-     [
-      "E",
-      "D"
-     ],
-     [
-      "A",
-      "C"
-     ],
-     [
-      "B",
-      "C"
-     ],
-     [
-      "D",
-      "A"
-     ],
-     [
-      "B",
-      "A"
-     ]
+     "B",
+     "C",
+     "D",
+     "E"
     ]
-   },
-   "answer": "B"
+   ],
+   "answer": "A",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-092",
-   "kind": "puzzle",
-   "args": {
-    "kind": "floor",
-    "ask": "third",
-    "order": [
+   "kind": "puz_month_order",
+   "args": [
+    [
      "B",
      "D",
      "A",
      "E",
      "C"
-    ],
-    "clues": [
-     [
-      "B",
-      "C"
-     ],
-     [
-      "E",
-      "C"
-     ],
-     [
-      "D",
-      "C"
-     ],
-     [
-      "D",
-      "A"
-     ],
-     [
-      "B",
-      "D"
-     ],
-     [
-      "A",
-      "E"
-     ]
     ]
-   },
-   "answer": "A"
+   ],
+   "answer": "C",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-093",
-   "kind": "puzzle",
-   "args": {
-    "kind": "floor",
-    "ask": "third",
-    "order": [
-     "B",
+   "kind": "puz_month_order",
+   "args": [
+    [
      "C",
      "A",
      "E",
+     "B",
      "D"
-    ],
-    "clues": [
-     [
-      "E",
-      "D"
-     ],
-     [
-      "C",
-      "A"
-     ],
-     [
-      "B",
-      "A"
-     ],
-     [
-      "A",
-      "E"
-     ],
-     [
-      "B",
-      "D"
-     ],
-     [
-      "B",
-      "C"
-     ]
     ]
-   },
-   "answer": "A"
+   ],
+   "answer": "E",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-094",
-   "kind": "puzzle",
-   "args": {
-    "kind": "floor",
-    "ask": "third",
-    "order": [
-     "B",
-     "E",
+   "kind": "puz_month_order",
+   "args": [
+    [
      "D",
+     "E",
+     "B",
      "C",
      "A"
-    ],
-    "clues": [
-     [
-      "B",
-      "E"
-     ],
-     [
-      "D",
-      "C"
-     ],
-     [
-      "D",
-      "A"
-     ],
-     [
-      "B",
-      "D"
-     ],
-     [
-      "C",
-      "A"
-     ],
-     [
-      "E",
-      "D"
-     ]
     ]
-   },
-   "answer": "D"
+   ],
+   "answer": "E",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-095",
-   "kind": "puzzle",
-   "args": {
-    "kind": "floor",
-    "ask": "third",
-    "order": [
-     "A",
-     "B",
+   "kind": "puz_month_order",
+   "args": [
+    [
+     "E",
      "C",
      "D",
-     "E"
-    ],
-    "clues": [
-     [
-      "A",
-      "E"
-     ],
-     [
-      "C",
-      "D"
-     ],
-     [
-      "B",
-      "C"
-     ],
-     [
-      "A",
-      "D"
-     ],
-     [
-      "D",
-      "E"
-     ],
-     [
-      "A",
-      "B"
-     ]
+     "A",
+     "B"
     ]
-   },
-   "answer": "C"
+   ],
+   "answer": "A",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   },
   {
    "id": "puzzles-096",
-   "kind": "puzzle",
-   "args": {
-    "kind": "floor",
-    "ask": "third",
-    "order": [
+   "kind": "puz_month_order",
+   "args": [
+    [
+     "A",
+     "D",
+     "C",
+     "E",
+     "B"
+    ]
+   ],
+   "answer": "B",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
+  },
+  {
+   "id": "puzzles-097",
+   "kind": "puz_race_finish",
+   "args": [
+    [
+     "D",
+     "C",
+     "A",
+     "B",
+     "E"
+    ]
+   ],
+   "answer": "D",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
+  },
+  {
+   "id": "puzzles-098",
+   "kind": "puz_race_finish",
+   "args": [
+    [
+     "D",
+     "C",
+     "A",
+     "E",
+     "B"
+    ]
+   ],
+   "answer": "D",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
+  },
+  {
+   "id": "puzzles-099",
+   "kind": "puz_race_finish",
+   "args": [
+    [
+     "D",
+     "C",
+     "B",
+     "A",
+     "E"
+    ]
+   ],
+   "answer": "D",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
+  },
+  {
+   "id": "puzzles-100",
+   "kind": "puz_race_finish",
+   "args": [
+    [
+     "D",
+     "C",
+     "B",
+     "E",
+     "A"
+    ]
+   ],
+   "answer": "D",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
+  },
+  {
+   "id": "puzzles-101",
+   "kind": "puz_race_finish",
+   "args": [
+    [
+     "D",
+     "C",
+     "E",
+     "A",
+     "B"
+    ]
+   ],
+   "answer": "D",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
+  },
+  {
+   "id": "puzzles-102",
+   "kind": "puz_race_finish",
+   "args": [
+    [
+     "D",
+     "C",
+     "E",
+     "B",
+     "A"
+    ]
+   ],
+   "answer": "D",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
+  },
+  {
+   "id": "puzzles-103",
+   "kind": "puz_queue_front",
+   "args": [
+    [
+     "D",
+     "E",
+     "A",
+     "B",
+     "C"
+    ]
+   ],
+   "answer": "D",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
+  },
+  {
+   "id": "puzzles-104",
+   "kind": "puz_queue_front",
+   "args": [
+    [
+     "D",
+     "E",
+     "A",
+     "C",
+     "B"
+    ]
+   ],
+   "answer": "D",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
+  },
+  {
+   "id": "puzzles-105",
+   "kind": "puz_queue_front",
+   "args": [
+    [
+     "D",
+     "E",
+     "B",
+     "A",
+     "C"
+    ]
+   ],
+   "answer": "D",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
+  },
+  {
+   "id": "puzzles-106",
+   "kind": "puz_queue_front",
+   "args": [
+    [
+     "D",
+     "E",
+     "B",
+     "C",
+     "A"
+    ]
+   ],
+   "answer": "D",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
+  },
+  {
+   "id": "puzzles-107",
+   "kind": "puz_queue_front",
+   "args": [
+    [
+     "D",
+     "E",
+     "C",
+     "A",
+     "B"
+    ]
+   ],
+   "answer": "D",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
+  },
+  {
+   "id": "puzzles-108",
+   "kind": "puz_queue_front",
+   "args": [
+    [
+     "D",
+     "E",
+     "C",
+     "B",
+     "A"
+    ]
+   ],
+   "answer": "D",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
+  },
+  {
+   "id": "puzzles-109",
+   "kind": "puz_shelf_top",
+   "args": [
+    [
+     "E",
+     "A",
+     "B",
+     "C",
+     "D"
+    ]
+   ],
+   "answer": "D",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
+  },
+  {
+   "id": "puzzles-110",
+   "kind": "puz_shelf_top",
+   "args": [
+    [
+     "E",
+     "A",
+     "B",
+     "D",
+     "C"
+    ]
+   ],
+   "answer": "C",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
+  },
+  {
+   "id": "puzzles-111",
+   "kind": "puz_shelf_top",
+   "args": [
+    [
+     "E",
+     "A",
+     "C",
+     "B",
+     "D"
+    ]
+   ],
+   "answer": "D",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
+  },
+  {
+   "id": "puzzles-112",
+   "kind": "puz_shelf_top",
+   "args": [
+    [
+     "E",
+     "A",
+     "C",
+     "D",
+     "B"
+    ]
+   ],
+   "answer": "B",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
+  },
+  {
+   "id": "puzzles-113",
+   "kind": "puz_shelf_top",
+   "args": [
+    [
+     "E",
+     "A",
+     "D",
+     "B",
+     "C"
+    ]
+   ],
+   "answer": "C",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
+  },
+  {
+   "id": "puzzles-114",
+   "kind": "puz_shelf_top",
+   "args": [
+    [
+     "E",
+     "A",
+     "D",
+     "C",
+     "B"
+    ]
+   ],
+   "answer": "B",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
+  },
+  {
+   "id": "puzzles-115",
+   "kind": "puz_shelf_position",
+   "args": [
+    [
+     "E",
+     "B",
+     "A",
+     "C",
+     "D"
+    ]
+   ],
+   "answer": "C",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
+  },
+  {
+   "id": "puzzles-116",
+   "kind": "puz_shelf_position",
+   "args": [
+    [
+     "E",
+     "B",
+     "A",
+     "D",
+     "C"
+    ]
+   ],
+   "answer": "D",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
+  },
+  {
+   "id": "puzzles-117",
+   "kind": "puz_shelf_position",
+   "args": [
+    [
+     "E",
+     "B",
+     "C",
+     "A",
+     "D"
+    ]
+   ],
+   "answer": "A",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
+  },
+  {
+   "id": "puzzles-118",
+   "kind": "puz_shelf_position",
+   "args": [
+    [
+     "E",
+     "B",
+     "C",
+     "D",
+     "A"
+    ]
+   ],
+   "answer": "D",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
+  },
+  {
+   "id": "puzzles-119",
+   "kind": "puz_shelf_position",
+   "args": [
+    [
+     "E",
+     "B",
+     "D",
+     "A",
+     "C"
+    ]
+   ],
+   "answer": "A",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
+  },
+  {
+   "id": "puzzles-120",
+   "kind": "puz_shelf_position",
+   "args": [
+    [
      "E",
      "B",
      "D",
      "C",
      "A"
-    ],
-    "clues": [
-     [
-      "E",
-      "B"
-     ],
-     [
-      "D",
-      "C"
-     ],
-     [
-      "B",
-      "D"
-     ],
-     [
-      "E",
-      "D"
-     ],
-     [
-      "C",
-      "A"
-     ]
     ]
-   },
-   "answer": "D"
-  },
-  {
-   "id": "puzzles-097",
-   "kind": "puzzle",
-   "args": {
-    "kind": "floor",
-    "ask": "third",
-    "order": [
-     "C",
-     "B",
-     "A",
-     "D",
-     "E"
-    ],
-    "clues": [
-     [
-      "C",
-      "A"
-     ],
-     [
-      "D",
-      "E"
-     ],
-     [
-      "B",
-      "A"
-     ],
-     [
-      "A",
-      "D"
-     ],
-     [
-      "C",
-      "E"
-     ],
-     [
-      "C",
-      "B"
-     ]
-    ]
-   },
-   "answer": "A"
-  },
-  {
-   "id": "puzzles-098",
-   "kind": "puzzle",
-   "args": {
-    "kind": "floor",
-    "ask": "third",
-    "order": [
-     "E",
-     "D",
-     "A",
-     "C",
-     "B"
-    ],
-    "clues": [
-     [
-      "D",
-      "B"
-     ],
-     [
-      "E",
-      "D"
-     ],
-     [
-      "C",
-      "B"
-     ],
-     [
-      "D",
-      "A"
-     ],
-     [
-      "A",
-      "C"
-     ]
-    ]
-   },
-   "answer": "A"
-  },
-  {
-   "id": "puzzles-099",
-   "kind": "puzzle",
-   "args": {
-    "kind": "floor",
-    "ask": "third",
-    "order": [
-     "D",
-     "E",
-     "A",
-     "C",
-     "B"
-    ],
-    "clues": [
-     [
-      "D",
-      "A"
-     ],
-     [
-      "D",
-      "E"
-     ],
-     [
-      "A",
-      "B"
-     ],
-     [
-      "C",
-      "B"
-     ],
-     [
-      "E",
-      "A"
-     ],
-     [
-      "A",
-      "C"
-     ]
-    ]
-   },
-   "answer": "A"
-  },
-  {
-   "id": "puzzles-100",
-   "kind": "puzzle",
-   "args": {
-    "kind": "floor",
-    "ask": "third",
-    "order": [
-     "C",
-     "A",
-     "D",
-     "E",
-     "B"
-    ],
-    "clues": [
-     [
-      "C",
-      "E"
-     ],
-     [
-      "D",
-      "E"
-     ],
-     [
-      "A",
-      "B"
-     ],
-     [
-      "E",
-      "B"
-     ],
-     [
-      "A",
-      "D"
-     ],
-     [
-      "C",
-      "A"
-     ]
-    ]
-   },
-   "answer": "D"
+   ],
+   "answer": "C",
+   "difficulty": "hard",
+   "source": "https://en.wikipedia.org/wiki/Order_theory"
   }
  ]
 }

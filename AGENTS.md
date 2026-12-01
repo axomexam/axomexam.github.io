@@ -6495,3 +6495,33 @@ bilingual items each (480 total, 20 question types x 6 items per topic).
   21 PDFs**. Sitemap unchanged at 3,224 URLs.
 - SEO audit: thin 0, missing canonical/JSON-LD 0, duplicate
   titles/H1/descriptions 0, stray `/>` 0.
+
+## Session record — 29 Nov 2026 analytical-reasoning hard batch
+
+Owner asked for the next four analytical-reasoning topics at hard level, 120
+items each, with every answer and explanation verified. Completed:
+
+- `arithmetic-reasoning` — 120
+- `puzzles` — 120
+- `seating-arrangement` — 120
+- `statement-conclusion` — 120
+- Total **480** hard/bilingual items, **20 question types x 6 variants** per bank.
+- Every item stores `difficulty: "hard"`, `tags`, `_kind`, `_args`, and a
+  Wikipedia `source` URL. All 24 source URLs return HTTP 200.
+- Seating and puzzle banks use unique permutations per item, so no two items
+  share the same underlying arrangement.
+- Generators: `tools/gen-combo-arith-reasoning.py`, `tools/gen-combo-puzzles.py`,
+  `tools/gen-combo-seating.py`, `tools/gen-combo-statement-conclusion.py`.
+- Shared writer: `tools/combo_reasoning_bank.py`; it now writes
+  `tools/verification/combo-analytical-<leaf>.json` manifests with 120 items.
+- Gate results:
+  - `python3 tools/verify-combo-reasoning.py` -> 480/480, `OK`.
+  - `python3 tools/audit-combo-banks.py --dir "$PWD/data/exams/assam-police-combo/logical-reasoning/analytical-reasoning" arithmetic-reasoning puzzles seating-arrangement statement-conclusion` -> `OK`; key spread 30/30/30/30 in each bank.
+  - Near-duplicate check at >=0.95: 74 pairs, all template overlaps with
+    different values/orders; no repeated underlying arrangement.
+  - `python3 tools/render-combo-analytical.py --check` -> `drift: 0`.
+  - `node tools/build-question-counts.js` -> `examsTotal=78473`,
+    `topicsTotal=981`; hero `107,201` questions.
+  - `node tools/seo-audit.js` -> thin 0, missing H1/description/canonical/JSON-LD 0,
+    sitemap alt drift 0.
+- Static page prose and JSON-LD descriptions updated from 100 to 120 questions.
