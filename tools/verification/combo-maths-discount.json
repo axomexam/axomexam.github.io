@@ -3,88 +3,88 @@
  "target": 120,
  "items": [
   {
+   "id": "discount-001",
+   "kind": "disc_sp",
+   "args": [
+    1240,
+    17
+   ],
+   "answer": "Rs 1029.2"
+  },
+  {
    "id": "discount-002",
    "kind": "disc_sp",
    "args": [
-    1200,
-    20
+    1850,
+    23
    ],
-   "answer": "Rs 960"
+   "answer": "Rs 1424.5"
   },
   {
    "id": "discount-003",
    "kind": "disc_sp",
    "args": [
-    1500,
-    15
+    2460,
+    28
    ],
-   "answer": "Rs 1275"
+   "answer": "Rs 1771.2"
   },
   {
    "id": "discount-004",
    "kind": "disc_sp",
    "args": [
-    2000,
-    30
+    1720,
+    12.5
    ],
-   "answer": "Rs 1400"
+   "answer": "Rs 1505"
   },
   {
    "id": "discount-005",
    "kind": "disc_sp",
    "args": [
-    2400,
-    25
+    2850,
+    42
    ],
-   "answer": "Rs 1800"
+   "answer": "Rs 1653"
   },
   {
    "id": "discount-006",
    "kind": "disc_sp",
    "args": [
-    3200,
-    12.5
+    3950,
+    56
    ],
-   "answer": "Rs 2800"
+   "answer": "Rs 1738"
   },
   {
    "id": "discount-007",
-   "kind": "disc_sp",
+   "kind": "disc_pct",
    "args": [
-    1000,
-    40
+    1240,
+    1029
    ],
-   "answer": "Rs 600"
+   "answer": "1055/62%"
   },
   {
    "id": "discount-008",
    "kind": "disc_pct",
    "args": [
-    1200,
-    960
+    1850,
+    1425
    ],
-   "answer": "20%"
+   "answer": "850/37%"
   },
   {
    "id": "discount-009",
    "kind": "disc_pct",
    "args": [
-    1500,
-    1275
+    2460,
+    1771
    ],
-   "answer": "15%"
+   "answer": "3445/123%"
   },
   {
    "id": "discount-010",
-   "kind": "disc_pct",
-   "args": [
-    2000,
-    1400
-   ],
-   "answer": "30%"
-  },
-  {
-   "id": "discount-011",
    "kind": "disc_pct",
    "args": [
     2500,
@@ -93,61 +93,61 @@
    "answer": "25%"
   },
   {
-   "id": "discount-012",
+   "id": "discount-011",
    "kind": "disc_pct",
    "args": [
     3200,
-    2800
+    2560
    ],
-   "answer": "12.5%"
+   "answer": "20%"
   },
   {
-   "id": "discount-013",
+   "id": "discount-012",
    "kind": "disc_pct",
    "args": [
     1000,
-    600
+    625
    ],
-   "answer": "40%"
+   "answer": "37.5%"
+  },
+  {
+   "id": "discount-013",
+   "kind": "disc_mp",
+   "args": [
+    1029,
+    17
+   ],
+   "answer": "Rs 102900/83"
   },
   {
    "id": "discount-014",
    "kind": "disc_mp",
    "args": [
-    960,
-    20
+    1425,
+    23
    ],
-   "answer": "Rs 1200"
+   "answer": "Rs 142500/77"
   },
   {
    "id": "discount-015",
    "kind": "disc_mp",
    "args": [
-    1275,
-    15
+    1772,
+    28
    ],
-   "answer": "Rs 1500"
+   "answer": "Rs 22150/9"
   },
   {
    "id": "discount-016",
    "kind": "disc_mp",
    "args": [
-    1400,
-    30
+    1875,
+    25
    ],
-   "answer": "Rs 2000"
+   "answer": "Rs 2500"
   },
   {
    "id": "discount-017",
-   "kind": "disc_mp",
-   "args": [
-    1800,
-    25
-   ],
-   "answer": "Rs 2400"
-  },
-  {
-   "id": "discount-018",
    "kind": "disc_mp",
    "args": [
     2800,
@@ -156,472 +156,472 @@
    "answer": "Rs 3200"
   },
   {
-   "id": "discount-019",
+   "id": "discount-018",
    "kind": "disc_mp",
    "args": [
-    600,
-    40
+    625,
+    37.5
    ],
    "answer": "Rs 1000"
+  },
+  {
+   "id": "discount-019",
+   "kind": "disc_amt",
+   "args": [
+    1240,
+    17
+   ],
+   "answer": "Rs 210.8"
   },
   {
    "id": "discount-020",
    "kind": "disc_amt",
    "args": [
-    1200,
-    20
+    1850,
+    23
    ],
-   "answer": "Rs 240"
+   "answer": "Rs 425.5"
   },
   {
    "id": "discount-021",
    "kind": "disc_amt",
    "args": [
-    1500,
-    15
+    2460,
+    28
    ],
-   "answer": "Rs 225"
+   "answer": "Rs 688.8"
   },
   {
    "id": "discount-022",
    "kind": "disc_amt",
    "args": [
-    2000,
-    30
+    1720,
+    12.5
    ],
-   "answer": "Rs 600"
+   "answer": "Rs 215"
   },
   {
    "id": "discount-023",
    "kind": "disc_amt",
    "args": [
-    2400,
-    25
+    2850,
+    42
    ],
-   "answer": "Rs 600"
+   "answer": "Rs 1197"
   },
   {
    "id": "discount-024",
    "kind": "disc_amt",
    "args": [
-    3200,
-    12.5
+    3950,
+    56
    ],
-   "answer": "Rs 400"
+   "answer": "Rs 2212"
   },
   {
    "id": "discount-025",
-   "kind": "disc_amt",
+   "kind": "disc_succ",
    "args": [
-    1000,
-    40
+    17,
+    23
    ],
-   "answer": "Rs 400"
+   "answer": "36.09%"
   },
   {
    "id": "discount-026",
    "kind": "disc_succ",
    "args": [
-    20,
-    15
+    23,
+    17
    ],
-   "answer": "32%"
+   "answer": "36.09%"
   },
   {
    "id": "discount-027",
    "kind": "disc_succ",
    "args": [
-    25,
-    15
+    28,
+    19
    ],
-   "answer": "36.25%"
+   "answer": "41.68%"
   },
   {
    "id": "discount-028",
    "kind": "disc_succ",
    "args": [
-    10,
-    20
+    19,
+    28
    ],
-   "answer": "28%"
+   "answer": "41.68%"
   },
   {
    "id": "discount-029",
    "kind": "disc_succ",
    "args": [
-    30,
-    25
+    37,
+    14
    ],
-   "answer": "47.5%"
+   "answer": "45.82%"
   },
   {
    "id": "discount-030",
    "kind": "disc_succ",
    "args": [
-    15,
-    25
+    42,
+    16
    ],
-   "answer": "36.25%"
+   "answer": "51.28%"
   },
   {
    "id": "discount-031",
-   "kind": "disc_succ",
+   "kind": "disc_succ_sp",
    "args": [
-    40,
-    10
+    1240,
+    17,
+    23
    ],
-   "answer": "46%"
+   "answer": "Rs 792.484"
   },
   {
    "id": "discount-032",
    "kind": "disc_succ_sp",
    "args": [
-    1000,
-    20,
-    10
+    1850,
+    23,
+    17
    ],
-   "answer": "Rs 720"
+   "answer": "Rs 1182.335"
   },
   {
    "id": "discount-033",
    "kind": "disc_succ_sp",
    "args": [
-    2000,
-    25,
-    20
+    2460,
+    28,
+    19
    ],
-   "answer": "Rs 1200"
+   "answer": "Rs 1434.672"
   },
   {
    "id": "discount-034",
    "kind": "disc_succ_sp",
    "args": [
-    1500,
-    10,
-    20
+    1720,
+    19,
+    28
    ],
-   "answer": "Rs 1080"
+   "answer": "Rs 1003.104"
   },
   {
    "id": "discount-035",
    "kind": "disc_succ_sp",
    "args": [
-    2400,
-    30,
-    20
+    2850,
+    37,
+    14
    ],
-   "answer": "Rs 1344"
+   "answer": "Rs 1544.13"
   },
   {
    "id": "discount-036",
    "kind": "disc_succ_sp",
    "args": [
-    800,
-    15,
-    25
+    3950,
+    42,
+    16
    ],
-   "answer": "Rs 510"
+   "answer": "Rs 1924.44"
   },
   {
    "id": "discount-037",
-   "kind": "disc_succ_sp",
+   "kind": "disc_markup",
    "args": [
-    3200,
-    40,
-    10
+    42,
+    17
    ],
-   "answer": "Rs 1728"
+   "answer": "17.86%"
   },
   {
    "id": "discount-038",
    "kind": "disc_markup",
    "args": [
-    45,
-    25
+    56,
+    23
    ],
-   "answer": "8.75%"
+   "answer": "20.12%"
   },
   {
    "id": "discount-039",
    "kind": "disc_markup",
    "args": [
-    55,
-    20
+    37,
+    23
    ],
-   "answer": "24%"
+   "answer": "5.49%"
   },
   {
    "id": "discount-040",
    "kind": "disc_markup",
    "args": [
-    65,
-    25
+    63,
+    37
    ],
-   "answer": "23.75%"
+   "answer": "2.69%"
   },
   {
    "id": "discount-041",
    "kind": "disc_markup",
    "args": [
-    30,
-    10
+    28,
+    17
    ],
-   "answer": "17%"
+   "answer": "6.24%"
   },
   {
    "id": "discount-042",
    "kind": "disc_markup",
    "args": [
-    35,
-    10
+    75,
+    42
    ],
-   "answer": "21.5%"
+   "answer": "1.5%"
   },
   {
    "id": "discount-043",
-   "kind": "disc_markup",
+   "kind": "disc_cp",
    "args": [
-    75,
-    40
+    1240,
+    17,
+    23
    ],
-   "answer": "5%"
+   "answer": "Rs 102920/123"
   },
   {
    "id": "discount-044",
    "kind": "disc_cp",
    "args": [
-    1200,
-    20,
-    20
+    1850,
+    23,
+    17
    ],
-   "answer": "Rs 800"
+   "answer": "Rs 142450/117"
   },
   {
    "id": "discount-045",
    "kind": "disc_cp",
    "args": [
-    1800,
-    25,
-    20
+    2460,
+    28,
+    19
    ],
-   "answer": "Rs 1125"
+   "answer": "Rs 177120/119"
   },
   {
    "id": "discount-046",
    "kind": "disc_cp",
    "args": [
-    2400,
-    20,
-    20
+    1720,
+    19,
+    28
    ],
-   "answer": "Rs 1600"
+   "answer": "Rs 1088.4375"
   },
   {
    "id": "discount-047",
    "kind": "disc_cp",
    "args": [
-    3000,
-    25,
-    25
+    2850,
+    37,
+    14
    ],
-   "answer": "Rs 1800"
+   "answer": "Rs 1575"
   },
   {
    "id": "discount-048",
    "kind": "disc_cp",
    "args": [
-    1600,
-    25,
-    25
+    3950,
+    42,
+    16
    ],
-   "answer": "Rs 960"
+   "answer": "Rs 1975"
   },
   {
    "id": "discount-049",
-   "kind": "disc_cp",
+   "kind": "disc_mp_profit",
    "args": [
-    2800,
-    30,
-    40
+    520,
+    23,
+    17
    ],
-   "answer": "Rs 1400"
+   "answer": "Rs 6396000/83"
   },
   {
    "id": "discount-050",
    "kind": "disc_mp_profit",
    "args": [
-    500,
-    20,
-    20
+    780,
+    17,
+    23
    ],
-   "answer": "Rs 75000"
+   "answer": "Rs 9126000/77"
   },
   {
    "id": "discount-051",
    "kind": "disc_mp_profit",
    "args": [
-    800,
-    25,
-    20
+    960,
+    28,
+    19
    ],
-   "answer": "Rs 125000"
+   "answer": "Rs 4096000/27"
   },
   {
    "id": "discount-052",
    "kind": "disc_mp_profit",
    "args": [
-    1200,
-    20,
-    25
+    1120,
+    19,
+    28
    ],
-   "answer": "Rs 192000"
+   "answer": "Rs 1666000/9"
   },
   {
    "id": "discount-053",
    "kind": "disc_mp_profit",
    "args": [
     640,
-    25,
-    20
+    42,
+    37
    ],
-   "answer": "Rs 100000"
+   "answer": "Rs 9088000/63"
   },
   {
    "id": "discount-054",
    "kind": "disc_mp_profit",
    "args": [
-    750,
-    20,
-    25
+    880,
+    56,
+    42
    ],
-   "answer": "Rs 120000"
+   "answer": "Rs 6864000/29"
   },
   {
    "id": "discount-055",
-   "kind": "disc_mp_profit",
+   "kind": "disc_three",
    "args": [
-    1000,
-    20,
-    20
+    17,
+    23,
+    19
    ],
-   "answer": "Rs 150000"
+   "answer": "48.2329%"
   },
   {
    "id": "discount-056",
    "kind": "disc_three",
    "args": [
-    10,
-    20,
-    25
+    23,
+    17,
+    28
    ],
-   "answer": "46%"
+   "answer": "53.9848%"
   },
   {
    "id": "discount-057",
    "kind": "disc_three",
    "args": [
-    20,
-    10,
-    25
+    28,
+    19,
+    17
    ],
-   "answer": "46%"
+   "answer": "51.5944%"
   },
   {
    "id": "discount-058",
    "kind": "disc_three",
    "args": [
-    25,
-    20,
-    10
+    37,
+    14,
+    23
    ],
-   "answer": "46%"
+   "answer": "58.2814%"
   },
   {
    "id": "discount-059",
    "kind": "disc_three",
    "args": [
-    30,
-    10,
-    20
+    42,
+    16,
+    19
    ],
-   "answer": "49.6%"
+   "answer": "60.5368%"
   },
   {
    "id": "discount-060",
    "kind": "disc_three",
    "args": [
-    20,
-    20,
-    20
+    19,
+    28,
+    37
    ],
-   "answer": "48.8%"
+   "answer": "63.2584%"
   },
   {
    "id": "discount-061",
-   "kind": "disc_three",
+   "kind": "disc_succ",
    "args": [
-    40,
-    10,
-    10
+    23,
+    17
    ],
-   "answer": "51.4%"
+   "answer": "36.09%"
   },
   {
    "id": "discount-062",
    "kind": "disc_succ",
    "args": [
-    20,
-    10
+    28,
+    19
    ],
-   "answer": "28%"
+   "answer": "41.68%"
   },
   {
    "id": "discount-063",
    "kind": "disc_succ",
    "args": [
-    25,
-    20
+    17,
+    23
    ],
-   "answer": "40%"
+   "answer": "36.09%"
   },
   {
    "id": "discount-064",
    "kind": "disc_succ",
    "args": [
-    15,
-    20
+    19,
+    28
    ],
-   "answer": "32%"
+   "answer": "41.68%"
   },
   {
    "id": "discount-065",
    "kind": "disc_succ",
    "args": [
-    20,
-    15
+    37,
+    14
    ],
-   "answer": "32%"
+   "answer": "45.82%"
   },
   {
    "id": "discount-066",
    "kind": "disc_succ",
    "args": [
-    30,
-    20
+    19,
+    17
    ],
-   "answer": "44%"
+   "answer": "32.77%"
   },
   {
    "id": "discount-067",
-   "kind": "disc_succ",
-   "args": [
-    10,
-    15
-   ],
-   "answer": "23.5%"
-  },
-  {
-   "id": "discount-068",
    "kind": "disc_free",
    "args": [
     4,
@@ -630,7 +630,7 @@
    "answer": "20%"
   },
   {
-   "id": "discount-069",
+   "id": "discount-068",
    "kind": "disc_free",
    "args": [
     3,
@@ -639,7 +639,7 @@
    "answer": "25%"
   },
   {
-   "id": "discount-070",
+   "id": "discount-069",
    "kind": "disc_free",
    "args": [
     9,
@@ -648,7 +648,7 @@
    "answer": "10%"
   },
   {
-   "id": "discount-071",
+   "id": "discount-070",
    "kind": "disc_free",
    "args": [
     8,
@@ -657,7 +657,7 @@
    "answer": "20%"
   },
   {
-   "id": "discount-072",
+   "id": "discount-071",
    "kind": "disc_free",
    "args": [
     7,
@@ -666,7 +666,7 @@
    "answer": "30%"
   },
   {
-   "id": "discount-073",
+   "id": "discount-072",
    "kind": "disc_free",
    "args": [
     15,
@@ -675,214 +675,187 @@
    "answer": "25%"
   },
   {
+   "id": "discount-073",
+   "kind": "disc_tax",
+   "args": [
+    1240,
+    17,
+    23
+   ],
+   "answer": "Rs 1265.916"
+  },
+  {
    "id": "discount-074",
    "kind": "disc_tax",
    "args": [
-    1000,
-    20,
-    10
+    1850,
+    23,
+    17
    ],
-   "answer": "Rs 880"
+   "answer": "Rs 1666.665"
   },
   {
    "id": "discount-075",
    "kind": "disc_tax",
    "args": [
-    2000,
-    25,
-    20
+    2460,
+    28,
+    19
    ],
-   "answer": "Rs 1800"
+   "answer": "Rs 2107.728"
   },
   {
    "id": "discount-076",
    "kind": "disc_tax",
    "args": [
-    1500,
-    10,
-    20
+    1720,
+    19,
+    28
    ],
-   "answer": "Rs 1620"
+   "answer": "Rs 1783.296"
   },
   {
    "id": "discount-077",
    "kind": "disc_tax",
    "args": [
-    2400,
-    30,
-    10
+    2850,
+    37,
+    14
    ],
-   "answer": "Rs 1848"
+   "answer": "Rs 2046.87"
   },
   {
    "id": "discount-078",
    "kind": "disc_tax",
    "args": [
-    800,
-    15,
-    25
+    3950,
+    42,
+    16
    ],
-   "answer": "Rs 850"
+   "answer": "Rs 2657.56"
   },
   {
    "id": "discount-079",
-   "kind": "disc_tax",
+   "kind": "disc_cp",
    "args": [
-    3200,
-    40,
-    20
+    1240,
+    17,
+    23
    ],
-   "answer": "Rs 2304"
+   "answer": "Rs 102920/123"
   },
   {
    "id": "discount-080",
    "kind": "disc_cp",
    "args": [
-    1000,
-    20,
-    25
+    1850,
+    23,
+    17
    ],
-   "answer": "Rs 640"
+   "answer": "Rs 142450/117"
   },
   {
    "id": "discount-081",
    "kind": "disc_cp",
    "args": [
-    1500,
-    20,
-    25
+    2460,
+    28,
+    19
    ],
-   "answer": "Rs 960"
+   "answer": "Rs 177120/119"
   },
   {
    "id": "discount-082",
    "kind": "disc_cp",
    "args": [
-    2400,
-    25,
-    20
+    1720,
+    19,
+    28
    ],
-   "answer": "Rs 1500"
+   "answer": "Rs 1088.4375"
   },
   {
    "id": "discount-083",
    "kind": "disc_cp",
    "args": [
-    3000,
-    20,
-    25
+    2850,
+    37,
+    14
    ],
-   "answer": "Rs 1920"
+   "answer": "Rs 1575"
   },
   {
    "id": "discount-084",
    "kind": "disc_cp",
    "args": [
-    800,
-    25,
-    20
+    3950,
+    42,
+    16
    ],
-   "answer": "Rs 500"
+   "answer": "Rs 1975"
   },
   {
    "id": "discount-085",
-   "kind": "disc_cp",
+   "kind": "disc_cp_loss",
    "args": [
-    1200,
-    10,
-    20
+    1240,
+    17,
+    23
    ],
-   "answer": "Rs 900"
+   "answer": "Rs 102920/77"
   },
   {
    "id": "discount-086",
    "kind": "disc_cp_loss",
    "args": [
-    1200,
-    25,
-    20
+    1850,
+    23,
+    17
    ],
-   "answer": "Rs 1125"
+   "answer": "Rs 142450/83"
   },
   {
    "id": "discount-087",
    "kind": "disc_cp_loss",
    "args": [
-    1600,
-    25,
-    20
+    2460,
+    28,
+    19
    ],
-   "answer": "Rs 1500"
+   "answer": "Rs 6560/3"
   },
   {
    "id": "discount-088",
    "kind": "disc_cp_loss",
    "args": [
-    2400,
-    30,
-    20
+    1720,
+    19,
+    28
    ],
-   "answer": "Rs 2100"
+   "answer": "Rs 1935"
   },
   {
    "id": "discount-089",
    "kind": "disc_cp_loss",
    "args": [
-    3000,
-    25,
-    20
+    2850,
+    37,
+    14
    ],
-   "answer": "Rs 2812.5"
+   "answer": "Rs 89775/43"
   },
   {
    "id": "discount-090",
    "kind": "disc_cp_loss",
    "args": [
-    2000,
-    30,
-    20
+    3950,
+    42,
+    16
    ],
-   "answer": "Rs 1750"
+   "answer": "Rs 57275/21"
   },
   {
    "id": "discount-091",
-   "kind": "disc_cp_loss",
-   "args": [
-    4000,
-    30,
-    20
-   ],
-   "answer": "Rs 3500"
-  },
-  {
-   "id": "discount-092",
-   "kind": "disc_fraction",
-   "args": [
-    4,
-    5
-   ],
-   "answer": "20%"
-  },
-  {
-   "id": "discount-093",
-   "kind": "disc_fraction",
-   "args": [
-    5,
-    8
-   ],
-   "answer": "37.5%"
-  },
-  {
-   "id": "discount-094",
-   "kind": "disc_fraction",
-   "args": [
-    3,
-    4
-   ],
-   "answer": "25%"
-  },
-  {
-   "id": "discount-095",
    "kind": "disc_fraction",
    "args": [
     7,
@@ -891,214 +864,241 @@
    "answer": "30%"
   },
   {
-   "id": "discount-096",
-   "kind": "disc_fraction",
-   "args": [
-    9,
-    10
-   ],
-   "answer": "10%"
-  },
-  {
-   "id": "discount-097",
+   "id": "discount-092",
    "kind": "disc_fraction",
    "args": [
     11,
+    15
+   ],
+   "answer": "80/3%"
+  },
+  {
+   "id": "discount-093",
+   "kind": "disc_fraction",
+   "args": [
+    13,
     20
    ],
-   "answer": "45%"
+   "answer": "35%"
+  },
+  {
+   "id": "discount-094",
+   "kind": "disc_fraction",
+   "args": [
+    17,
+    25
+   ],
+   "answer": "32%"
+  },
+  {
+   "id": "discount-095",
+   "kind": "disc_fraction",
+   "args": [
+    19,
+    30
+   ],
+   "answer": "110/3%"
+  },
+  {
+   "id": "discount-096",
+   "kind": "disc_fraction",
+   "args": [
+    23,
+    40
+   ],
+   "answer": "42.5%"
+  },
+  {
+   "id": "discount-097",
+   "kind": "disc_rise_fall",
+   "args": [
+    28,
+    35
+   ],
+   "answer": "16.8%"
   },
   {
    "id": "discount-098",
    "kind": "disc_rise_fall",
    "args": [
-    20,
-    20
+    37,
+    42
    ],
-   "answer": "4%"
+   "answer": "20.54%"
   },
   {
    "id": "discount-099",
    "kind": "disc_rise_fall",
    "args": [
-    10,
-    20
+    42,
+    47
    ],
-   "answer": "12%"
+   "answer": "24.74%"
   },
   {
    "id": "discount-100",
    "kind": "disc_rise_fall",
    "args": [
-    25,
-    30
+    56,
+    60
    ],
-   "answer": "12.5%"
+   "answer": "37.6%"
   },
   {
    "id": "discount-101",
    "kind": "disc_rise_fall",
    "args": [
-    50,
-    60
+    63,
+    68
    ],
-   "answer": "40%"
+   "answer": "47.84%"
   },
   {
    "id": "discount-102",
    "kind": "disc_rise_fall",
    "args": [
-    30,
-    40
+    75,
+    80
    ],
-   "answer": "22%"
+   "answer": "65%"
   },
   {
    "id": "discount-103",
-   "kind": "disc_rise_fall",
+   "kind": "disc_two_articles",
    "args": [
-    40,
-    50
+    17,
+    23
    ],
-   "answer": "30%"
+   "answer": "20%"
   },
   {
    "id": "discount-104",
    "kind": "disc_two_articles",
    "args": [
-    10,
-    20
+    23,
+    17
    ],
-   "answer": "15%"
+   "answer": "20%"
   },
   {
    "id": "discount-105",
    "kind": "disc_two_articles",
    "args": [
-    15,
-    25
+    28,
+    19
    ],
-   "answer": "20%"
+   "answer": "23.5%"
   },
   {
    "id": "discount-106",
    "kind": "disc_two_articles",
    "args": [
-    20,
-    30
+    19,
+    28
    ],
-   "answer": "25%"
+   "answer": "23.5%"
   },
   {
    "id": "discount-107",
    "kind": "disc_two_articles",
    "args": [
-    5,
-    15
+    37,
+    14
    ],
-   "answer": "10%"
+   "answer": "25.5%"
   },
   {
    "id": "discount-108",
    "kind": "disc_two_articles",
    "args": [
-    25,
-    35
+    42,
+    16
    ],
-   "answer": "30%"
+   "answer": "29%"
   },
   {
    "id": "discount-109",
-   "kind": "disc_two_articles",
+   "kind": "disc_break_even",
    "args": [
-    12,
-    18
+    23,
+    17
    ],
-   "answer": "15%"
+   "answer": "4000/77%"
   },
   {
    "id": "discount-110",
    "kind": "disc_break_even",
    "args": [
-    20,
-    20
+    17,
+    23
    ],
-   "answer": "50%"
+   "answer": "4000/83%"
   },
   {
    "id": "discount-111",
    "kind": "disc_break_even",
    "args": [
-    25,
-    20
+    28,
+    19
    ],
-   "answer": "60%"
+   "answer": "1175/18%"
   },
   {
    "id": "discount-112",
    "kind": "disc_break_even",
    "args": [
-    20,
-    25
+    19,
+    28
    ],
-   "answer": "56.25%"
+   "answer": "4700/81%"
   },
   {
    "id": "discount-113",
    "kind": "disc_break_even",
    "args": [
-    40,
-    20
+    42,
+    37
    ],
-   "answer": "100%"
+   "answer": "3950/29%"
   },
   {
    "id": "discount-114",
    "kind": "disc_break_even",
    "args": [
-    50,
-    20
+    56,
+    42
    ],
-   "answer": "140%"
+   "answer": "2450/11%"
   },
   {
    "id": "discount-115",
-   "kind": "disc_break_even",
+   "kind": "disc_actual",
    "args": [
-    60,
-    25
+    1240,
+    217
    ],
-   "answer": "212.5%"
+   "answer": "17.5%"
   },
   {
    "id": "discount-116",
    "kind": "disc_actual",
    "args": [
-    1200,
-    300
+    1850,
+    323
    ],
-   "answer": "25%"
+   "answer": "646/37%"
   },
   {
    "id": "discount-117",
    "kind": "disc_actual",
    "args": [
-    1500,
-    300
+    2460,
+    428
    ],
-   "answer": "20%"
+   "answer": "2140/123%"
   },
   {
    "id": "discount-118",
-   "kind": "disc_actual",
-   "args": [
-    2000,
-    500
-   ],
-   "answer": "25%"
-  },
-  {
-   "id": "discount-119",
    "kind": "disc_actual",
    "args": [
     2400,
@@ -1107,13 +1107,22 @@
    "answer": "25%"
   },
   {
-   "id": "discount-120",
+   "id": "discount-119",
    "kind": "disc_actual",
    "args": [
     3200,
     800
    ],
    "answer": "25%"
+  },
+  {
+   "id": "discount-120",
+   "kind": "disc_actual",
+   "args": [
+    1000,
+    150
+   ],
+   "answer": "15%"
   }
  ]
 }

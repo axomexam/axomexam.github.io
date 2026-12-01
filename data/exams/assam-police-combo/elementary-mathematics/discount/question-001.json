@@ -2,218 +2,418 @@
   {
     "id": "discount-001",
     "q": {
-      "en": "The marked price of a shirt is Rs 800 and the discount is 25%. Find the selling price.",
-      "as": "এখন চাৰ্টৰ লিখা দাম ৮০০ টকা আৰু ৰেহাই ২৫%। বিক্ৰী মূল্য নিৰ্ণয় কৰা।"
+      "en": "The marked price of an article is Rs 1240 and the discount is 17%. Find the selling price.",
+      "as": "এটা বস্তুৰ লিখা মূল্য ১২৪০ টকা আৰু ৰেহাই ১৭%। বিক্ৰী মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 560",
-        "as": "৫৬০ টকা"
+        "en": "Rs 1029.2",
+        "as": "Rs ১০২৯.২"
       },
       {
-        "en": "Rs 600",
-        "as": "৬০০ টকা"
+        "en": "Rs 1132.12",
+        "as": "Rs ১১৩২.১২"
       },
       {
-        "en": "Rs 640",
-        "as": "৬৪০ টকা"
+        "en": "Rs 926.28",
+        "as": "Rs ৯২৬.২৮"
       },
       {
-        "en": "Rs 700",
-        "as": "৭০০ টকা"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Discount = 25% of 800 = Rs 200. Selling price = 800 - 200 = Rs 600.",
-      "as": "ৰেহাই = ৮০০ ৰ ২৫% = ২০০ টকা। বিক্ৰী মূল্য = ৮০০ - ২০০ = ৬০০ টকা।"
-    }
-  },
-  {
-    "id": "discount-002",
-    "q": {
-      "en": "The marked price of an article is Rs 1200 and the discount is 20%. Find the selling price.",
-      "as": "এটা বস্তুৰ লিখা মূল্য ১২০০ টকা আৰু ৰেহাই ২০%। বিক্ৰী মূল্য নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 1056",
-        "as": "Rs ১০৫৬"
-      },
-      {
-        "en": "Rs 960",
-        "as": "Rs ৯৬০"
-      },
-      {
-        "en": "Rs 864",
-        "as": "Rs ৮৬৪"
-      },
-      {
-        "en": "Rs 1152",
-        "as": "Rs ১১৫২"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Selling price = 1200 x (100 - 20) / 100 = Rs 960.",
-      "as": "বিক্ৰী মূল্য = ১২০০ x (১০০ - ২০) / ১০০ = ৯৬০ টকা।"
-    }
-  },
-  {
-    "id": "discount-003",
-    "q": {
-      "en": "The marked price of an article is Rs 1500 and the discount is 15%. Find the selling price.",
-      "as": "এটা বস্তুৰ লিখা মূল্য ১৫০০ টকা আৰু ৰেহাই ১৫%। বিক্ৰী মূল্য নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 1402",
-        "as": "Rs ১৪০২"
-      },
-      {
-        "en": "Rs 1148",
-        "as": "Rs ১১৪৮"
-      },
-      {
-        "en": "Rs 1275",
-        "as": "Rs ১২৭৫"
-      },
-      {
-        "en": "Rs 1529",
-        "as": "Rs ১৫২৯"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Selling price = 1500 x (100 - 15) / 100 = Rs 1275.",
-      "as": "বিক্ৰী মূল্য = ১৫০০ x (১০০ - ১৫) / ১০০ = ১২৭৫ টকা।"
-    }
-  },
-  {
-    "id": "discount-004",
-    "q": {
-      "en": "The marked price of an article is Rs 2000 and the discount is 30%. Find the selling price.",
-      "as": "এটা বস্তুৰ লিখা মূল্য ২০০০ টকা আৰু ৰেহাই ৩০%। বিক্ৰী মূল্য নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 1540",
-        "as": "Rs ১৫৪০"
-      },
-      {
-        "en": "Rs 1260",
-        "as": "Rs ১২৬০"
-      },
-      {
-        "en": "Rs 1680",
-        "as": "Rs ১৬৮০"
-      },
-      {
-        "en": "Rs 1400",
-        "as": "Rs ১৪০০"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Selling price = 2000 x (100 - 30) / 100 = Rs 1400.",
-      "as": "বিক্ৰী মূল্য = ২০০০ x (১০০ - ৩০) / ১০০ = ১৪০০ টকা।"
-    }
-  },
-  {
-    "id": "discount-005",
-    "q": {
-      "en": "The marked price of an article is Rs 2400 and the discount is 25%. Find the selling price.",
-      "as": "এটা বস্তুৰ লিখা মূল্য ২৪০০ টকা আৰু ৰেহাই ২৫%। বিক্ৰী মূল্য নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 1980",
-        "as": "Rs ১৯৮০"
-      },
-      {
-        "en": "Rs 1620",
-        "as": "Rs ১৬২০"
-      },
-      {
-        "en": "Rs 1800",
-        "as": "Rs ১৮০০"
-      },
-      {
-        "en": "Rs 2160",
-        "as": "Rs ২১৬০"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Selling price = 2400 x (100 - 25) / 100 = Rs 1800.",
-      "as": "বিক্ৰী মূল্য = ২৪০০ x (১০০ - ২৫) / ১০০ = ১৮০০ টকা।"
-    }
-  },
-  {
-    "id": "discount-006",
-    "q": {
-      "en": "The marked price of an article is Rs 3200 and the discount is 12.5%. Find the selling price.",
-      "as": "এটা বস্তুৰ লিখা মূল্য ৩২০০ টকা আৰু ৰেহাই ১২.৫%। বিক্ৰী মূল্য নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 3080",
-        "as": "Rs ৩০৮০"
-      },
-      {
-        "en": "Rs 2520",
-        "as": "Rs ২৫২০"
-      },
-      {
-        "en": "Rs 3360",
-        "as": "Rs ৩৩৬০"
-      },
-      {
-        "en": "Rs 2800",
-        "as": "Rs ২৮০০"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Selling price = 3200 x (100 - 12.5) / 100 = Rs 2800.",
-      "as": "বিক্ৰী মূল্য = ৩২০০ x (১০০ - ১২.৫) / ১০০ = ২৮০০ টকা।"
-    }
-  },
-  {
-    "id": "discount-007",
-    "q": {
-      "en": "The marked price of an article is Rs 1000 and the discount is 40%. Find the selling price.",
-      "as": "এটা বস্তুৰ লিখা মূল্য ১০০০ টকা আৰু ৰেহাই ৪০%। বিক্ৰী মূল্য নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 600",
-        "as": "Rs ৬০০"
-      },
-      {
-        "en": "Rs 660",
-        "as": "Rs ৬৬০"
-      },
-      {
-        "en": "Rs 540",
-        "as": "Rs ৫৪০"
-      },
-      {
-        "en": "Rs 720",
-        "as": "Rs ৭২০"
+        "en": "Rs 1235.04",
+        "as": "Rs ১২৩৫.০৪"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Selling price = 1000 x (100 - 40) / 100 = Rs 600.",
-      "as": "বিক্ৰী মূল্য = ১০০০ x (১০০ - ৪০) / ১০০ = ৬০০ টকা।"
-    }
+      "en": "Selling price = 1240 x (100 - 17) / 100 = Rs 1029.2.",
+      "as": "বিক্ৰী মূল্য = ১২৪০ x (১০০ - ১৭) / ১০০ = ১০২৯.২ টকা। শুদ্ধ উত্তৰ: Rs ১০২৯.২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_sp"
+    ],
+    "_kind": "disc_sp",
+    "_args": [
+      1240,
+      17
+    ]
+  },
+  {
+    "id": "discount-002",
+    "q": {
+      "en": "The marked price of an article is Rs 1850 and the discount is 23%. Find the selling price.",
+      "as": "এটা বস্তুৰ লিখা মূল্য ১৮৫০ টকা আৰু ৰেহাই ২৩%। বিক্ৰী মূল্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 1566.95",
+        "as": "Rs ১৫৬৬.৯৫"
+      },
+      {
+        "en": "Rs 1424.5",
+        "as": "Rs ১৪২৪.৫"
+      },
+      {
+        "en": "Rs 1282.05",
+        "as": "Rs ১২৮২.০৫"
+      },
+      {
+        "en": "Rs 1709.4",
+        "as": "Rs ১৭০৯.৪"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Selling price = 1850 x (100 - 23) / 100 = Rs 1424.5.",
+      "as": "বিক্ৰী মূল্য = ১৮৫০ x (১০০ - ২৩) / ১০০ = ১৪২৪.৫ টকা। শুদ্ধ উত্তৰ: Rs ১৪২৪.৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_sp"
+    ],
+    "_kind": "disc_sp",
+    "_args": [
+      1850,
+      23
+    ]
+  },
+  {
+    "id": "discount-003",
+    "q": {
+      "en": "The marked price of an article is Rs 2460 and the discount is 28%. Find the selling price.",
+      "as": "এটা বস্তুৰ লিখা মূল্য ২৪৬০ টকা আৰু ৰেহাই ২৮%। বিক্ৰী মূল্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 1948.32",
+        "as": "Rs ১৯৪৮.৩২"
+      },
+      {
+        "en": "Rs 1594.08",
+        "as": "Rs ১৫৯৪.০৮"
+      },
+      {
+        "en": "Rs 1771.2",
+        "as": "Rs ১৭৭১.২"
+      },
+      {
+        "en": "Rs 2125.44",
+        "as": "Rs ২১২৫.৪৪"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Selling price = 2460 x (100 - 28) / 100 = Rs 1771.2.",
+      "as": "বিক্ৰী মূল্য = ২৪৬০ x (১০০ - ২৮) / ১০০ = ১৭৭১.২ টকা। শুদ্ধ উত্তৰ: Rs ১৭৭১.২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_sp"
+    ],
+    "_kind": "disc_sp",
+    "_args": [
+      2460,
+      28
+    ]
+  },
+  {
+    "id": "discount-004",
+    "q": {
+      "en": "The marked price of an article is Rs 1720 and the discount is 12.5%. Find the selling price.",
+      "as": "এটা বস্তুৰ লিখা মূল্য ১৭২০ টকা আৰু ৰেহাই ১২.৫%। বিক্ৰী মূল্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 1655",
+        "as": "Rs ১৬৫৫"
+      },
+      {
+        "en": "Rs 1355",
+        "as": "Rs ১৩৫৫"
+      },
+      {
+        "en": "Rs 1805",
+        "as": "Rs ১৮০৫"
+      },
+      {
+        "en": "Rs 1505",
+        "as": "Rs ১৫০৫"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Selling price = 1720 x (100 - 12.5) / 100 = Rs 1505.",
+      "as": "বিক্ৰী মূল্য = ১৭২০ x (১০০ - ১২.৫) / ১০০ = ১৫০৫ টকা। শুদ্ধ উত্তৰ: Rs ১৫০৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_sp"
+    ],
+    "_kind": "disc_sp",
+    "_args": [
+      1720,
+      12.5
+    ]
+  },
+  {
+    "id": "discount-005",
+    "q": {
+      "en": "The marked price of an article is Rs 2850 and the discount is 42%. Find the selling price.",
+      "as": "এটা বস্তুৰ লিখা মূল্য ২৮৫০ টকা আৰু ৰেহাই ৪২%। বিক্ৰী মূল্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 1818",
+        "as": "Rs ১৮১৮"
+      },
+      {
+        "en": "Rs 1488",
+        "as": "Rs ১৪৮৮"
+      },
+      {
+        "en": "Rs 1653",
+        "as": "Rs ১৬৫৩"
+      },
+      {
+        "en": "Rs 1983",
+        "as": "Rs ১৯৮৩"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Selling price = 2850 x (100 - 42) / 100 = Rs 1653.",
+      "as": "বিক্ৰী মূল্য = ২৮৫০ x (১০০ - ৪২) / ১০০ = ১৬৫৩ টকা। শুদ্ধ উত্তৰ: Rs ১৬৫৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_sp"
+    ],
+    "_kind": "disc_sp",
+    "_args": [
+      2850,
+      42
+    ]
+  },
+  {
+    "id": "discount-006",
+    "q": {
+      "en": "The marked price of an article is Rs 3950 and the discount is 56%. Find the selling price.",
+      "as": "এটা বস্তুৰ লিখা মূল্য ৩৯৫০ টকা আৰু ৰেহাই ৫৬%। বিক্ৰী মূল্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 1911",
+        "as": "Rs ১৯১১"
+      },
+      {
+        "en": "Rs 1565",
+        "as": "Rs ১৫৬৫"
+      },
+      {
+        "en": "Rs 2084",
+        "as": "Rs ২০৮৪"
+      },
+      {
+        "en": "Rs 1738",
+        "as": "Rs ১৭৩৮"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Selling price = 3950 x (100 - 56) / 100 = Rs 1738.",
+      "as": "বিক্ৰী মূল্য = ৩৯৫০ x (১০০ - ৫৬) / ১০০ = ১৭৩৮ টকা। শুদ্ধ উত্তৰ: Rs ১৭৩৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_sp"
+    ],
+    "_kind": "disc_sp",
+    "_args": [
+      3950,
+      56
+    ]
+  },
+  {
+    "id": "discount-007",
+    "q": {
+      "en": "The marked price of an article is Rs 1240 and it is sold for Rs 1029. Find the discount percentage.",
+      "as": "এটা বস্তুৰ লিখা মূল্য ১২৪০ টকা আৰু ১০২৯ টকাত বিক্ৰী কৰা হয়। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "1055/62%",
+        "as": "১০৫৫/৬২%"
+      },
+      {
+        "en": "1117/62%",
+        "as": "১১১৭/৬২%"
+      },
+      {
+        "en": "993/62%",
+        "as": "৯৯৩/৬২%"
+      },
+      {
+        "en": "1179/62%",
+        "as": "১১৭৯/৬২%"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Discount = 1240 - 1029 = 211; discount % = (211 / 1240) x 100 = 1055/62%.",
+      "as": "ৰেহাই = ১২৪০ - ১০২৯ = ২১১; ৰেহাই % = (২১১ / ১২৪০) x ১০০ = ১০৫৫/৬২%। শুদ্ধ উত্তৰ: ১০৫৫/৬২%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_pct"
+    ],
+    "_kind": "disc_pct",
+    "_args": [
+      1240,
+      1029
+    ]
   },
   {
     "id": "discount-008",
     "q": {
-      "en": "The marked price of an article is Rs 1200 and it is sold for Rs 960. Find the discount percentage.",
-      "as": "এটা বস্তুৰ লিখা মূল্য ১২০০ টকা আৰু ৯৬০ টকাত বিক্ৰী কৰা হয়। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "The marked price of an article is Rs 1850 and it is sold for Rs 1425. Find the discount percentage.",
+      "as": "এটা বস্তুৰ লিখা মূল্য ১৮৫০ টকা আৰু ১৪২৫ টকাত বিক্ৰী কৰা হয়। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "887/37%",
+        "as": "৮৮৭/৩৭%"
+      },
+      {
+        "en": "850/37%",
+        "as": "৮৫০/৩৭%"
+      },
+      {
+        "en": "813/37%",
+        "as": "৮১৩/৩৭%"
+      },
+      {
+        "en": "924/37%",
+        "as": "৯২৪/৩৭%"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Discount = 1850 - 1425 = 425; discount % = (425 / 1850) x 100 = 850/37%.",
+      "as": "ৰেহাই = ১৮৫০ - ১৪২৫ = ৪২৫; ৰেহাই % = (৪২৫ / ১৮৫০) x ১০০ = ৮৫০/৩৭%। শুদ্ধ উত্তৰ: ৮৫০/৩৭%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_pct"
+    ],
+    "_kind": "disc_pct",
+    "_args": [
+      1850,
+      1425
+    ]
+  },
+  {
+    "id": "discount-009",
+    "q": {
+      "en": "The marked price of an article is Rs 2460 and it is sold for Rs 1771. Find the discount percentage.",
+      "as": "এটা বস্তুৰ লিখা মূল্য ২৪৬০ টকা আৰু ১৭৭১ টকাত বিক্ৰী কৰা হয়। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "3568/123%",
+        "as": "৩৫৬৮/১২৩%"
+      },
+      {
+        "en": "3322/123%",
+        "as": "৩৩২২/১২৩%"
+      },
+      {
+        "en": "3691/123%",
+        "as": "৩৬৯১/১২৩%"
+      },
+      {
+        "en": "3445/123%",
+        "as": "৩৪৪৫/১২৩%"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Discount = 2460 - 1771 = 689; discount % = (689 / 2460) x 100 = 3445/123%.",
+      "as": "ৰেহাই = ২৪৬০ - ১৭৭১ = ৬৮৯; ৰেহাই % = (৬৮৯ / ২৪৬০) x ১০০ = ৩৪৪৫/১২৩%। শুদ্ধ উত্তৰ: ৩৪৪৫/১২৩%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_pct"
+    ],
+    "_kind": "disc_pct",
+    "_args": [
+      2460,
+      1771
+    ]
+  },
+  {
+    "id": "discount-010",
+    "q": {
+      "en": "The marked price of an article is Rs 2500 and it is sold for Rs 1875. Find the discount percentage.",
+      "as": "এটা বস্তুৰ লিখা মূল্য ২৫০০ টকা আৰু ১৮৭৫ টকাত বিক্ৰী কৰা হয়। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "25%",
+        "as": "২৫%"
+      },
+      {
+        "en": "26%",
+        "as": "২৬%"
+      },
+      {
+        "en": "24%",
+        "as": "২৪%"
+      },
+      {
+        "en": "27%",
+        "as": "২৭%"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Discount = 2500 - 1875 = 625; discount % = (625 / 2500) x 100 = 25%.",
+      "as": "ৰেহাই = ২৫০০ - ১৮৭৫ = ৬২৫; ৰেহাই % = (৬২৫ / ২৫০০) x ১০০ = ২৫%। শুদ্ধ উত্তৰ: ২৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_pct"
+    ],
+    "_kind": "disc_pct",
+    "_args": [
+      2500,
+      1875
+    ]
+  },
+  {
+    "id": "discount-011",
+    "q": {
+      "en": "The marked price of an article is Rs 3200 and it is sold for Rs 2560. Find the discount percentage.",
+      "as": "এটা বস্তুৰ লিখা মূল্য ৩২০০ টকা আৰু ২৫৬০ টকাত বিক্ৰী কৰা হয়। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
@@ -235,294 +435,240 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Discount = 1200 - 960 = 240; discount % = (240 / 1200) x 100 = 20%.",
-      "as": "ৰেহাই = ১২০০ - ৯৬০ = ২৪০; ৰেহাই % = (২৪০ / ১২০০) x ১০০ = ২০%।"
-    }
-  },
-  {
-    "id": "discount-009",
-    "q": {
-      "en": "The marked price of an article is Rs 1500 and it is sold for Rs 1275. Find the discount percentage.",
-      "as": "এটা বস্তুৰ লিখা মূল্য ১৫০০ টকা আৰু ১২৭৫ টকাত বিক্ৰী কৰা হয়। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "Discount = 3200 - 2560 = 640; discount % = (640 / 3200) x 100 = 20%.",
+      "as": "ৰেহাই = ৩২০০ - ২৫৬০ = ৬৪০; ৰেহাই % = (৬৪০ / ৩২০০) x ১০০ = ২০%। শুদ্ধ উত্তৰ: ২০%।"
     },
-    "options": [
-      {
-        "en": "16%",
-        "as": "১৬%"
-      },
-      {
-        "en": "14%",
-        "as": "১৪%"
-      },
-      {
-        "en": "17%",
-        "as": "১৭%"
-      },
-      {
-        "en": "15%",
-        "as": "১৫%"
-      }
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_pct"
     ],
-    "correct": 3,
-    "explanation": {
-      "en": "Discount = 1500 - 1275 = 225; discount % = (225 / 1500) x 100 = 15%.",
-      "as": "ৰেহাই = ১৫০০ - ১২৭৫ = ২২৫; ৰেহাই % = (২২৫ / ১৫০০) x ১০০ = ১৫%।"
-    }
-  },
-  {
-    "id": "discount-010",
-    "q": {
-      "en": "The marked price of an article is Rs 2000 and it is sold for Rs 1400. Find the discount percentage.",
-      "as": "এটা বস্তুৰ লিখা মূল্য ২০০০ টকা আৰু ১৪০০ টকাত বিক্ৰী কৰা হয়। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "30%",
-        "as": "৩০%"
-      },
-      {
-        "en": "31%",
-        "as": "৩১%"
-      },
-      {
-        "en": "29%",
-        "as": "২৯%"
-      },
-      {
-        "en": "32%",
-        "as": "৩২%"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Discount = 2000 - 1400 = 600; discount % = (600 / 2000) x 100 = 30%.",
-      "as": "ৰেহাই = ২০০০ - ১৪০০ = ৬০০; ৰেহাই % = (৬০০ / ২০০০) x ১০০ = ৩০%।"
-    }
-  },
-  {
-    "id": "discount-011",
-    "q": {
-      "en": "The marked price of an article is Rs 2500 and it is sold for Rs 1875. Find the discount percentage.",
-      "as": "এটা বস্তুৰ লিখা মূল্য ২৫০০ টকা আৰু ১৮৭৫ টকাত বিক্ৰী কৰা হয়। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "26%",
-        "as": "২৬%"
-      },
-      {
-        "en": "25%",
-        "as": "২৫%"
-      },
-      {
-        "en": "24%",
-        "as": "২৪%"
-      },
-      {
-        "en": "27%",
-        "as": "২৭%"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Discount = 2500 - 1875 = 625; discount % = (625 / 2500) x 100 = 25%.",
-      "as": "ৰেহাই = ২৫০০ - ১৮৭৫ = ৬২৫; ৰেহাই % = (৬২৫ / ২৫০০) x ১০০ = ২৫%।"
-    }
+    "_kind": "disc_pct",
+    "_args": [
+      3200,
+      2560
+    ]
   },
   {
     "id": "discount-012",
     "q": {
-      "en": "The marked price of an article is Rs 3200 and it is sold for Rs 2800. Find the discount percentage.",
-      "as": "এটা বস্তুৰ লিখা মূল্য ৩২০০ টকা আৰু ২৮০০ টকাত বিক্ৰী কৰা হয়। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "The marked price of an article is Rs 1000 and it is sold for Rs 625. Find the discount percentage.",
+      "as": "এটা বস্তুৰ লিখা মূল্য ১০০০ টকা আৰু ৬২৫ টকাত বিক্ৰী কৰা হয়। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "13.5%",
-        "as": "১৩.৫%"
+        "en": "38.5%",
+        "as": "৩৮.৫%"
       },
       {
-        "en": "11.5%",
-        "as": "১১.৫%"
+        "en": "36.5%",
+        "as": "৩৬.৫%"
       },
       {
-        "en": "12.5%",
-        "as": "১২.৫%"
+        "en": "37.5%",
+        "as": "৩৭.৫%"
       },
       {
-        "en": "14.5%",
-        "as": "১৪.৫%"
+        "en": "39.5%",
+        "as": "৩৯.৫%"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Discount = 3200 - 2800 = 400; discount % = (400 / 3200) x 100 = 12.5%.",
-      "as": "ৰেহাই = ৩২০০ - ২৮০০ = ৪০০; ৰেহাই % = (৪০০ / ৩২০০) x ১০০ = ১২.৫%।"
-    }
+      "en": "Discount = 1000 - 625 = 375; discount % = (375 / 1000) x 100 = 37.5%.",
+      "as": "ৰেহাই = ১০০০ - ৬২৫ = ৩৭৫; ৰেহাই % = (৩৭৫ / ১০০০) x ১০০ = ৩৭.৫%। শুদ্ধ উত্তৰ: ৩৭.৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_pct"
+    ],
+    "_kind": "disc_pct",
+    "_args": [
+      1000,
+      625
+    ]
   },
   {
     "id": "discount-013",
     "q": {
-      "en": "The marked price of an article is Rs 1000 and it is sold for Rs 600. Find the discount percentage.",
-      "as": "এটা বস্তুৰ লিখা মূল্য ১০০০ টকা আৰু ৬০০ টকাত বিক্ৰী কৰা হয়। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "After a discount of 17%, an article is sold for Rs 1029. Find its marked price.",
+      "as": "১৭% ৰেহাইৰ পিছত এটা বস্তু ১০২৯ টকাত বিক্ৰী কৰা হয়। ইয়াৰ লিখা মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "41%",
-        "as": "৪১%"
+        "en": "Rs 113190/83",
+        "as": "Rs ১১৩১৯০/৮৩"
       },
       {
-        "en": "40%",
-        "as": "৪০%"
+        "en": "Rs 102900/83",
+        "as": "Rs ১০২৯০০/৮৩"
       },
       {
-        "en": "39%",
-        "as": "৩৯%"
+        "en": "Rs 92610/83",
+        "as": "Rs ৯২৬১০/৮৩"
       },
       {
-        "en": "42%",
-        "as": "৪২%"
+        "en": "Rs 123480/83",
+        "as": "Rs ১২৩৪৮০/৮৩"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Discount = 1000 - 600 = 400; discount % = (400 / 1000) x 100 = 40%.",
-      "as": "ৰেহাই = ১০০০ - ৬০০ = ৪০০; ৰেহাই % = (৪০০ / ১০০০) x ১০০ = ৪০%।"
-    }
+      "en": "Marked price = 1029 x 100 / (100 - 17) = Rs 102900/83.",
+      "as": "লিখা মূল্য = ১০২৯ x ১০০ / (১০০ - ১৭) = ১০২৯০০/৮৩ টকা। শুদ্ধ উত্তৰ: Rs ১০২৯০০/৮৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_mp"
+    ],
+    "_kind": "disc_mp",
+    "_args": [
+      1029,
+      17
+    ]
   },
   {
     "id": "discount-014",
     "q": {
-      "en": "After a discount of 20%, an article is sold for Rs 960. Find its marked price.",
-      "as": "২০% ৰেহাইৰ পিছত এটা বস্তু ৯৬০ টকাত বিক্ৰী কৰা হয়। ইয়াৰ লিখা মূল্য নিৰ্ণয় কৰা।"
+      "en": "After a discount of 23%, an article is sold for Rs 1425. Find its marked price.",
+      "as": "২৩% ৰেহাইৰ পিছত এটা বস্তু ১৪২৫ টকাত বিক্ৰী কৰা হয়। ইয়াৰ লিখা মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 1320",
-        "as": "Rs ১৩২০"
+        "en": "Rs 14250/7",
+        "as": "Rs ১৪২৫০/৭"
       },
       {
-        "en": "Rs 1080",
-        "as": "Rs ১০৮০"
+        "en": "Rs 128250/77",
+        "as": "Rs ১২৮২৫০/৭৭"
       },
       {
-        "en": "Rs 1200",
-        "as": "Rs ১২০০"
+        "en": "Rs 142500/77",
+        "as": "Rs ১৪২৫০০/৭৭"
       },
       {
-        "en": "Rs 1440",
-        "as": "Rs ১৪৪০"
+        "en": "Rs 171000/77",
+        "as": "Rs ১৭১০০০/৭৭"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Marked price = 960 x 100 / (100 - 20) = Rs 1200.",
-      "as": "লিখা মূল্য = ৯৬০ x ১০০ / (১০০ - ২০) = ১২০০ টকা।"
-    }
+      "en": "Marked price = 1425 x 100 / (100 - 23) = Rs 142500/77.",
+      "as": "লিখা মূল্য = ১৪২৫ x ১০০ / (১০০ - ২৩) = ১৪২৫০০/৭৭ টকা। শুদ্ধ উত্তৰ: Rs ১৪২৫০০/৭৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_mp"
+    ],
+    "_kind": "disc_mp",
+    "_args": [
+      1425,
+      23
+    ]
   },
   {
     "id": "discount-015",
     "q": {
-      "en": "After a discount of 15%, an article is sold for Rs 1275. Find its marked price.",
-      "as": "১৫% ৰেহাইৰ পিছত এটা বস্তু ১২৭৫ টকাত বিক্ৰী কৰা হয়। ইয়াৰ লিখা মূল্য নিৰ্ণয় কৰা।"
+      "en": "After a discount of 28%, an article is sold for Rs 1772. Find its marked price.",
+      "as": "২৮% ৰেহাইৰ পিছত এটা বস্তু ১৭৭২ টকাত বিক্ৰী কৰা হয়। ইয়াৰ লিখা মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 1650",
-        "as": "Rs ১৬৫০"
+        "en": "Rs 24365/9",
+        "as": "Rs ২৪৩৬৫/৯"
       },
       {
-        "en": "Rs 1350",
-        "as": "Rs ১৩৫০"
+        "en": "Rs 2215",
+        "as": "Rs ২২১৫"
       },
       {
-        "en": "Rs 1800",
-        "as": "Rs ১৮০০"
+        "en": "Rs 8860/3",
+        "as": "Rs ৮৮৬০/৩"
       },
       {
-        "en": "Rs 1500",
-        "as": "Rs ১৫০০"
+        "en": "Rs 22150/9",
+        "as": "Rs ২২১৫০/৯"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Marked price = 1275 x 100 / (100 - 15) = Rs 1500.",
-      "as": "লিখা মূল্য = ১২৭৫ x ১০০ / (১০০ - ১৫) = ১৫০০ টকা।"
-    }
+      "en": "Marked price = 1772 x 100 / (100 - 28) = Rs 22150/9.",
+      "as": "লিখা মূল্য = ১৭৭২ x ১০০ / (১০০ - ২৮) = ২২১৫০/৯ টকা। শুদ্ধ উত্তৰ: Rs ২২১৫০/৯।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_mp"
+    ],
+    "_kind": "disc_mp",
+    "_args": [
+      1772,
+      28
+    ]
   },
   {
     "id": "discount-016",
     "q": {
-      "en": "After a discount of 30%, an article is sold for Rs 1400. Find its marked price.",
-      "as": "৩০% ৰেহাইৰ পিছত এটা বস্তু ১৪০০ টকাত বিক্ৰী কৰা হয়। ইয়াৰ লিখা মূল্য নিৰ্ণয় কৰা।"
+      "en": "After a discount of 25%, an article is sold for Rs 1875. Find its marked price.",
+      "as": "২৫% ৰেহাইৰ পিছত এটা বস্তু ১৮৭৫ টকাত বিক্ৰী কৰা হয়। ইয়াৰ লিখা মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 2000",
-        "as": "Rs ২০০০"
+        "en": "Rs 2500",
+        "as": "Rs ২৫০০"
       },
       {
-        "en": "Rs 2200",
-        "as": "Rs ২২০০"
+        "en": "Rs 2750",
+        "as": "Rs ২৭৫০"
       },
       {
-        "en": "Rs 1800",
-        "as": "Rs ১৮০০"
+        "en": "Rs 2250",
+        "as": "Rs ২২৫০"
       },
       {
-        "en": "Rs 2400",
-        "as": "Rs ২৪০০"
+        "en": "Rs 3000",
+        "as": "Rs ৩০০০"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Marked price = 1400 x 100 / (100 - 30) = Rs 2000.",
-      "as": "লিখা মূল্য = ১৪০০ x ১০০ / (১০০ - ৩০) = ২০০০ টকা।"
-    }
+      "en": "Marked price = 1875 x 100 / (100 - 25) = Rs 2500.",
+      "as": "লিখা মূল্য = ১৮৭৫ x ১০০ / (১০০ - ২৫) = ২৫০০ টকা। শুদ্ধ উত্তৰ: Rs ২৫০০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_mp"
+    ],
+    "_kind": "disc_mp",
+    "_args": [
+      1875,
+      25
+    ]
   },
   {
     "id": "discount-017",
-    "q": {
-      "en": "After a discount of 25%, an article is sold for Rs 1800. Find its marked price.",
-      "as": "২৫% ৰেহাইৰ পিছত এটা বস্তু ১৮০০ টকাত বিক্ৰী কৰা হয়। ইয়াৰ লিখা মূল্য নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 2400",
-        "as": "Rs ২৪০০"
-      },
-      {
-        "en": "Rs 2640",
-        "as": "Rs ২৬৪০"
-      },
-      {
-        "en": "Rs 2160",
-        "as": "Rs ২১৬০"
-      },
-      {
-        "en": "Rs 2880",
-        "as": "Rs ২৮৮০"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Marked price = 1800 x 100 / (100 - 25) = Rs 2400.",
-      "as": "লিখা মূল্য = ১৮০০ x ১০০ / (১০০ - ২৫) = ২৪০০ টকা।"
-    }
-  },
-  {
-    "id": "discount-018",
     "q": {
       "en": "After a discount of 12.5%, an article is sold for Rs 2800. Find its marked price.",
       "as": "১২.৫% ৰেহাইৰ পিছত এটা বস্তু ২৮০০ টকাত বিক্ৰী কৰা হয়। ইয়াৰ লিখা মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 3520",
-        "as": "Rs ৩৫২০"
-      },
-      {
         "en": "Rs 3200",
         "as": "Rs ৩২০০"
+      },
+      {
+        "en": "Rs 3520",
+        "as": "Rs ৩৫২০"
       },
       {
         "en": "Rs 2880",
@@ -533,17 +679,28 @@
         "as": "Rs ৩৮৪০"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
       "en": "Marked price = 2800 x 100 / (100 - 12.5) = Rs 3200.",
-      "as": "লিখা মূল্য = ২৮০০ x ১০০ / (১০০ - ১২.৫) = ৩২০০ টকা।"
-    }
+      "as": "লিখা মূল্য = ২৮০০ x ১০০ / (১০০ - ১২.৫) = ৩২০০ টকা। শুদ্ধ উত্তৰ: Rs ৩২০০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_mp"
+    ],
+    "_kind": "disc_mp",
+    "_args": [
+      2800,
+      12.5
+    ]
   },
   {
-    "id": "discount-019",
+    "id": "discount-018",
     "q": {
-      "en": "After a discount of 40%, an article is sold for Rs 600. Find its marked price.",
-      "as": "৪০% ৰেহাইৰ পিছত এটা বস্তু ৬০০ টকাত বিক্ৰী কৰা হয়। ইয়াৰ লিখা মূল্য নিৰ্ণয় কৰা।"
+      "en": "After a discount of 37.5%, an article is sold for Rs 625. Find its marked price.",
+      "as": "৩৭.৫% ৰেহাইৰ পিছত এটা বস্তু ৬২৫ টকাত বিক্ৰী কৰা হয়। ইয়াৰ লিখা মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
@@ -551,1466 +708,2029 @@
         "as": "Rs ১১০০"
       },
       {
-        "en": "Rs 900",
-        "as": "Rs ৯০০"
-      },
-      {
         "en": "Rs 1000",
         "as": "Rs ১০০০"
       },
       {
+        "en": "Rs 900",
+        "as": "Rs ৯০০"
+      },
+      {
         "en": "Rs 1200",
         "as": "Rs ১২০০"
       }
     ],
+    "correct": 1,
+    "explanation": {
+      "en": "Marked price = 625 x 100 / (100 - 37.5) = Rs 1000.",
+      "as": "লিখা মূল্য = ৬২৫ x ১০০ / (১০০ - ৩৭.৫) = ১০০০ টকা। শুদ্ধ উত্তৰ: Rs ১০০০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_mp"
+    ],
+    "_kind": "disc_mp",
+    "_args": [
+      625,
+      37.5
+    ]
+  },
+  {
+    "id": "discount-019",
+    "q": {
+      "en": "The marked price of an article is Rs 1240. A discount of 17% is allowed. Find the discount amount.",
+      "as": "এটা বস্তুৰ লিখা মূল্য ১২৪০ টকা। ১৭% ৰেহাই দিয়া হয়। ৰেহাইৰ পৰিমাণ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 231.88",
+        "as": "Rs ২৩১.৮৮"
+      },
+      {
+        "en": "Rs 189.72",
+        "as": "Rs ১৮৯.৭২"
+      },
+      {
+        "en": "Rs 210.8",
+        "as": "Rs ২১০.৮"
+      },
+      {
+        "en": "Rs 252.96",
+        "as": "Rs ২৫২.৯৬"
+      }
+    ],
     "correct": 2,
     "explanation": {
-      "en": "Marked price = 600 x 100 / (100 - 40) = Rs 1000.",
-      "as": "লিখা মূল্য = ৬০০ x ১০০ / (১০০ - ৪০) = ১০০০ টকা।"
-    }
+      "en": "Discount = 1240 x 17 / 100 = Rs 210.8.",
+      "as": "ৰেহাই = ১২৪০ x ১৭ / ১০০ = ২১০.৮ টকা। শুদ্ধ উত্তৰ: Rs ২১০.৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_amt"
+    ],
+    "_kind": "disc_amt",
+    "_args": [
+      1240,
+      17
+    ]
   },
   {
     "id": "discount-020",
     "q": {
-      "en": "The marked price of an article is Rs 1200. A discount of 20% is allowed. Find the discount amount.",
-      "as": "এটা বস্তুৰ লিখা মূল্য ১২০০ টকা। ২০% ৰেহাই দিয়া হয়। ৰেহাইৰ পৰিমাণ নিৰ্ণয় কৰা।"
+      "en": "The marked price of an article is Rs 1850. A discount of 23% is allowed. Find the discount amount.",
+      "as": "এটা বস্তুৰ লিখা মূল্য ১৮৫০ টকা। ২৩% ৰেহাই দিয়া হয়। ৰেহাইৰ পৰিমাণ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 264",
-        "as": "Rs ২৬৪"
+        "en": "Rs 468.05",
+        "as": "Rs ৪৬৮.০৫"
       },
       {
-        "en": "Rs 216",
-        "as": "Rs ২১৬"
+        "en": "Rs 382.95",
+        "as": "Rs ৩৮২.৯৫"
       },
       {
-        "en": "Rs 288",
-        "as": "Rs ২৮৮"
+        "en": "Rs 510.6",
+        "as": "Rs ৫১০.৬"
       },
       {
-        "en": "Rs 240",
-        "as": "Rs ২৪০"
+        "en": "Rs 425.5",
+        "as": "Rs ৪২৫.৫"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Discount = 1200 x 20 / 100 = Rs 240.",
-      "as": "ৰেহাই = ১২০০ x ২০ / ১০০ = ২৪০ টকা।"
-    }
+      "en": "Discount = 1850 x 23 / 100 = Rs 425.5.",
+      "as": "ৰেহাই = ১৮৫০ x ২৩ / ১০০ = ৪২৫.৫ টকা। শুদ্ধ উত্তৰ: Rs ৪২৫.৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_amt"
+    ],
+    "_kind": "disc_amt",
+    "_args": [
+      1850,
+      23
+    ]
   },
   {
     "id": "discount-021",
     "q": {
-      "en": "The marked price of an article is Rs 1500. A discount of 15% is allowed. Find the discount amount.",
-      "as": "এটা বস্তুৰ লিখা মূল্য ১৫০০ টকা। ১৫% ৰেহাই দিয়া হয়। ৰেহাইৰ পৰিমাণ নিৰ্ণয় কৰা।"
+      "en": "The marked price of an article is Rs 2460. A discount of 28% is allowed. Find the discount amount.",
+      "as": "এটা বস্তুৰ লিখা মূল্য ২৪৬০ টকা। ২৮% ৰেহাই দিয়া হয়। ৰেহাইৰ পৰিমাণ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 247",
-        "as": "Rs ২৪৭"
+        "en": "Rs 757.68",
+        "as": "Rs ৭৫৭.৬৮"
       },
       {
-        "en": "Rs 203",
-        "as": "Rs ২০৩"
+        "en": "Rs 619.92",
+        "as": "Rs ৬১৯.৯২"
       },
       {
-        "en": "Rs 225",
-        "as": "Rs ২২৫"
+        "en": "Rs 688.8",
+        "as": "Rs ৬৮৮.৮"
       },
       {
-        "en": "Rs 269",
-        "as": "Rs ২৬৯"
+        "en": "Rs 826.56",
+        "as": "Rs ৮২৬.৫৬"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Discount = 1500 x 15 / 100 = Rs 225.",
-      "as": "ৰেহাই = ১৫০০ x ১৫ / ১০০ = ২২৫ টকা।"
-    }
+      "en": "Discount = 2460 x 28 / 100 = Rs 688.8.",
+      "as": "ৰেহাই = ২৪৬০ x ২৮ / ১০০ = ৬৮৮.৮ টকা। শুদ্ধ উত্তৰ: Rs ৬৮৮.৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_amt"
+    ],
+    "_kind": "disc_amt",
+    "_args": [
+      2460,
+      28
+    ]
   },
   {
     "id": "discount-022",
     "q": {
-      "en": "The marked price of an article is Rs 2000. A discount of 30% is allowed. Find the discount amount.",
-      "as": "এটা বস্তুৰ লিখা মূল্য ২০০০ টকা। ৩০% ৰেহাই দিয়া হয়। ৰেহাইৰ পৰিমাণ নিৰ্ণয় কৰা।"
+      "en": "The marked price of an article is Rs 1720. A discount of 12.5% is allowed. Find the discount amount.",
+      "as": "এটা বস্তুৰ লিখা মূল্য ১৭২০ টকা। ১২.৫% ৰেহাই দিয়া হয়। ৰেহাইৰ পৰিমাণ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 660",
-        "as": "Rs ৬৬০"
+        "en": "Rs 236",
+        "as": "Rs ২৩৬"
       },
       {
-        "en": "Rs 540",
-        "as": "Rs ৫৪০"
+        "en": "Rs 194",
+        "as": "Rs ১৯৪"
       },
       {
-        "en": "Rs 720",
-        "as": "Rs ৭২০"
+        "en": "Rs 257",
+        "as": "Rs ২৫৭"
       },
       {
-        "en": "Rs 600",
-        "as": "Rs ৬০০"
+        "en": "Rs 215",
+        "as": "Rs ২১৫"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Discount = 2000 x 30 / 100 = Rs 600.",
-      "as": "ৰেহাই = ২০০০ x ৩০ / ১০০ = ৬০০ টকা।"
-    }
+      "en": "Discount = 1720 x 12.5 / 100 = Rs 215.",
+      "as": "ৰেহাই = ১৭২০ x ১২.৫ / ১০০ = ২১৫ টকা। শুদ্ধ উত্তৰ: Rs ২১৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_amt"
+    ],
+    "_kind": "disc_amt",
+    "_args": [
+      1720,
+      12.5
+    ]
   },
   {
     "id": "discount-023",
     "q": {
-      "en": "The marked price of an article is Rs 2400. A discount of 25% is allowed. Find the discount amount.",
-      "as": "এটা বস্তুৰ লিখা মূল্য ২৪০০ টকা। ২৫% ৰেহাই দিয়া হয়। ৰেহাইৰ পৰিমাণ নিৰ্ণয় কৰা।"
+      "en": "The marked price of an article is Rs 2850. A discount of 42% is allowed. Find the discount amount.",
+      "as": "এটা বস্তুৰ লিখা মূল্য ২৮৫০ টকা। ৪২% ৰেহাই দিয়া হয়। ৰেহাইৰ পৰিমাণ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 600",
-        "as": "Rs ৬০০"
+        "en": "Rs 1197",
+        "as": "Rs ১১৯৭"
       },
       {
-        "en": "Rs 660",
-        "as": "Rs ৬৬০"
+        "en": "Rs 1316",
+        "as": "Rs ১৩১৬"
       },
       {
-        "en": "Rs 540",
-        "as": "Rs ৫৪০"
+        "en": "Rs 1078",
+        "as": "Rs ১০৭৮"
       },
       {
-        "en": "Rs 720",
-        "as": "Rs ৭২০"
+        "en": "Rs 1435",
+        "as": "Rs ১৪৩৫"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Discount = 2400 x 25 / 100 = Rs 600.",
-      "as": "ৰেহাই = ২৪০০ x ২৫ / ১০০ = ৬০০ টকা।"
-    }
+      "en": "Discount = 2850 x 42 / 100 = Rs 1197.",
+      "as": "ৰেহাই = ২৮৫০ x ৪২ / ১০০ = ১১৯৭ টকা। শুদ্ধ উত্তৰ: Rs ১১৯৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_amt"
+    ],
+    "_kind": "disc_amt",
+    "_args": [
+      2850,
+      42
+    ]
   },
   {
     "id": "discount-024",
     "q": {
-      "en": "The marked price of an article is Rs 3200. A discount of 12.5% is allowed. Find the discount amount.",
-      "as": "এটা বস্তুৰ লিখা মূল্য ৩২০০ টকা। ১২.৫% ৰেহাই দিয়া হয়। ৰেহাইৰ পৰিমাণ নিৰ্ণয় কৰা।"
+      "en": "The marked price of an article is Rs 3950. A discount of 56% is allowed. Find the discount amount.",
+      "as": "এটা বস্তুৰ লিখা মূল্য ৩৯৫০ টকা। ৫৬% ৰেহাই দিয়া হয়। ৰেহাইৰ পৰিমাণ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 440",
-        "as": "Rs ৪৪০"
+        "en": "Rs 2433",
+        "as": "Rs ২৪৩৩"
       },
       {
-        "en": "Rs 400",
-        "as": "Rs ৪০০"
+        "en": "Rs 2212",
+        "as": "Rs ২২১২"
       },
       {
-        "en": "Rs 360",
-        "as": "Rs ৩৬০"
+        "en": "Rs 1991",
+        "as": "Rs ১৯৯১"
       },
       {
-        "en": "Rs 480",
-        "as": "Rs ৪৮০"
+        "en": "Rs 2654",
+        "as": "Rs ২৬৫৪"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Discount = 3200 x 12.5 / 100 = Rs 400.",
-      "as": "ৰেহাই = ৩২০০ x ১২.৫ / ১০০ = ৪০০ টকা।"
-    }
+      "en": "Discount = 3950 x 56 / 100 = Rs 2212.",
+      "as": "ৰেহাই = ৩৯৫০ x ৫৬ / ১০০ = ২২১২ টকা। শুদ্ধ উত্তৰ: Rs ২২১২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_amt"
+    ],
+    "_kind": "disc_amt",
+    "_args": [
+      3950,
+      56
+    ]
   },
   {
     "id": "discount-025",
     "q": {
-      "en": "The marked price of an article is Rs 1000. A discount of 40% is allowed. Find the discount amount.",
-      "as": "এটা বস্তুৰ লিখা মূল্য ১০০০ টকা। ৪০% ৰেহাই দিয়া হয়। ৰেহাইৰ পৰিমাণ নিৰ্ণয় কৰা।"
+      "en": "Two successive discounts of 17% and 23% are allowed. Find the net discount percentage.",
+      "as": "১৭% আৰু ২৩% ৰ দুটা ক্ৰমিক ৰেহাই দিয়া হয়। মুঠ ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 440",
-        "as": "Rs ৪৪০"
+        "en": "37.09%",
+        "as": "৩৭.০৯%"
       },
       {
-        "en": "Rs 360",
-        "as": "Rs ৩৬০"
+        "en": "35.09%",
+        "as": "৩৫.০৯%"
       },
       {
-        "en": "Rs 480",
-        "as": "Rs ৪৮০"
+        "en": "38.09%",
+        "as": "৩৮.০৯%"
       },
       {
-        "en": "Rs 400",
-        "as": "Rs ৪০০"
+        "en": "36.09%",
+        "as": "৩৬.০৯%"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Discount = 1000 x 40 / 100 = Rs 400.",
-      "as": "ৰেহাই = ১০০০ x ৪০ / ১০০ = ৪০০ টকা।"
-    }
+      "en": "Net discount = 100 - (100 - 17)(100 - 23)/100 = 36.09%.",
+      "as": "মুঠ ৰেহাই = ১০০ - (১০০ - ১৭)(১০০ - ২৩)/১০০ = ৩৬.০৯%। শুদ্ধ উত্তৰ: ৩৬.০৯%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_succ"
+    ],
+    "_kind": "disc_succ",
+    "_args": [
+      17,
+      23
+    ]
   },
   {
     "id": "discount-026",
     "q": {
-      "en": "Two successive discounts of 20% and 15% are allowed. Find the net discount percentage.",
-      "as": "২০% আৰু ১৫% ৰ দুটা ক্ৰমিক ৰেহাই দিয়া হয়। মুঠ ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "Two successive discounts of 23% and 17% are allowed. Find the net discount percentage.",
+      "as": "২৩% আৰু ১৭% ৰ দুটা ক্ৰমিক ৰেহাই দিয়া হয়। মুঠ ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "32%",
-        "as": "৩২%"
+        "en": "36.09%",
+        "as": "৩৬.০৯%"
       },
       {
-        "en": "33%",
-        "as": "৩৩%"
+        "en": "37.09%",
+        "as": "৩৭.০৯%"
       },
       {
-        "en": "31%",
-        "as": "৩১%"
+        "en": "35.09%",
+        "as": "৩৫.০৯%"
       },
       {
-        "en": "34%",
-        "as": "৩৪%"
+        "en": "38.09%",
+        "as": "৩৮.০৯%"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Net discount = 100 - (100 - 20)(100 - 15)/100 = 32%.",
-      "as": "মুঠ ৰেহাই = ১০০ - (১০০ - ২০)(১০০ - ১৫)/১০০ = ৩২%।"
-    }
+      "en": "Net discount = 100 - (100 - 23)(100 - 17)/100 = 36.09%.",
+      "as": "মুঠ ৰেহাই = ১০০ - (১০০ - ২৩)(১০০ - ১৭)/১০০ = ৩৬.০৯%। শুদ্ধ উত্তৰ: ৩৬.০৯%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_succ"
+    ],
+    "_kind": "disc_succ",
+    "_args": [
+      23,
+      17
+    ]
   },
   {
     "id": "discount-027",
     "q": {
-      "en": "Two successive discounts of 25% and 15% are allowed. Find the net discount percentage.",
-      "as": "২৫% আৰু ১৫% ৰ দুটা ক্ৰমিক ৰেহাই দিয়া হয়। মুঠ ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "Two successive discounts of 28% and 19% are allowed. Find the net discount percentage.",
+      "as": "২৮% আৰু ১৯% ৰ দুটা ক্ৰমিক ৰেহাই দিয়া হয়। মুঠ ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "37.25%",
-        "as": "৩৭.২৫%"
+        "en": "42.68%",
+        "as": "৪২.৬৮%"
       },
       {
-        "en": "36.25%",
-        "as": "৩৬.২৫%"
+        "en": "41.68%",
+        "as": "৪১.৬৮%"
       },
       {
-        "en": "35.25%",
-        "as": "৩৫.২৫%"
+        "en": "40.68%",
+        "as": "৪০.৬৮%"
       },
       {
-        "en": "38.25%",
-        "as": "৩৮.২৫%"
+        "en": "43.68%",
+        "as": "৪৩.৬৮%"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Net discount = 100 - (100 - 25)(100 - 15)/100 = 36.25%.",
-      "as": "মুঠ ৰেহাই = ১০০ - (১০০ - ২৫)(১০০ - ১৫)/১০০ = ৩৬.২৫%।"
-    }
+      "en": "Net discount = 100 - (100 - 28)(100 - 19)/100 = 41.68%.",
+      "as": "মুঠ ৰেহাই = ১০০ - (১০০ - ২৮)(১০০ - ১৯)/১০০ = ৪১.৬৮%। শুদ্ধ উত্তৰ: ৪১.৬৮%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_succ"
+    ],
+    "_kind": "disc_succ",
+    "_args": [
+      28,
+      19
+    ]
   },
   {
     "id": "discount-028",
     "q": {
-      "en": "Two successive discounts of 10% and 20% are allowed. Find the net discount percentage.",
-      "as": "১০% আৰু ২০% ৰ দুটা ক্ৰমিক ৰেহাই দিয়া হয়। মুঠ ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "Two successive discounts of 19% and 28% are allowed. Find the net discount percentage.",
+      "as": "১৯% আৰু ২৮% ৰ দুটা ক্ৰমিক ৰেহাই দিয়া হয়। মুঠ ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "29%",
-        "as": "২৯%"
+        "en": "42.68%",
+        "as": "৪২.৬৮%"
       },
       {
-        "en": "27%",
-        "as": "২৭%"
+        "en": "40.68%",
+        "as": "৪০.৬৮%"
       },
       {
-        "en": "28%",
-        "as": "২৮%"
+        "en": "41.68%",
+        "as": "৪১.৬৮%"
       },
       {
-        "en": "30%",
-        "as": "৩০%"
+        "en": "43.68%",
+        "as": "৪৩.৬৮%"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Net discount = 100 - (100 - 10)(100 - 20)/100 = 28%.",
-      "as": "মুঠ ৰেহাই = ১০০ - (১০০ - ১০)(১০০ - ২০)/১০০ = ২৮%।"
-    }
+      "en": "Net discount = 100 - (100 - 19)(100 - 28)/100 = 41.68%.",
+      "as": "মুঠ ৰেহাই = ১০০ - (১০০ - ১৯)(১০০ - ২৮)/১০০ = ৪১.৬৮%। শুদ্ধ উত্তৰ: ৪১.৬৮%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_succ"
+    ],
+    "_kind": "disc_succ",
+    "_args": [
+      19,
+      28
+    ]
   },
   {
     "id": "discount-029",
     "q": {
-      "en": "Two successive discounts of 30% and 25% are allowed. Find the net discount percentage.",
-      "as": "৩০% আৰু ২৫% ৰ দুটা ক্ৰমিক ৰেহাই দিয়া হয়। মুঠ ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "Two successive discounts of 37% and 14% are allowed. Find the net discount percentage.",
+      "as": "৩৭% আৰু ১৪% ৰ দুটা ক্ৰমিক ৰেহাই দিয়া হয়। মুঠ ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "48.5%",
-        "as": "৪৮.৫%"
+        "en": "46.82%",
+        "as": "৪৬.৮২%"
       },
       {
-        "en": "47.5%",
-        "as": "৪৭.৫%"
+        "en": "45.82%",
+        "as": "৪৫.৮২%"
       },
       {
-        "en": "46.5%",
-        "as": "৪৬.৫%"
+        "en": "44.82%",
+        "as": "৪৪.৮২%"
       },
       {
-        "en": "49.5%",
-        "as": "৪৯.৫%"
+        "en": "47.82%",
+        "as": "৪৭.৮২%"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Net discount = 100 - (100 - 30)(100 - 25)/100 = 47.5%.",
-      "as": "মুঠ ৰেহাই = ১০০ - (১০০ - ৩০)(১০০ - ২৫)/১০০ = ৪৭.৫%।"
-    }
+      "en": "Net discount = 100 - (100 - 37)(100 - 14)/100 = 45.82%.",
+      "as": "মুঠ ৰেহাই = ১০০ - (১০০ - ৩৭)(১০০ - ১৪)/১০০ = ৪৫.৮২%। শুদ্ধ উত্তৰ: ৪৫.৮২%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_succ"
+    ],
+    "_kind": "disc_succ",
+    "_args": [
+      37,
+      14
+    ]
   },
   {
     "id": "discount-030",
     "q": {
-      "en": "Two successive discounts of 15% and 25% are allowed. Find the net discount percentage.",
-      "as": "১৫% আৰু ২৫% ৰ দুটা ক্ৰমিক ৰেহাই দিয়া হয়। মুঠ ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "Two successive discounts of 42% and 16% are allowed. Find the net discount percentage.",
+      "as": "৪২% আৰু ১৬% ৰ দুটা ক্ৰমিক ৰেহাই দিয়া হয়। মুঠ ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "37.25%",
-        "as": "৩৭.২৫%"
+        "en": "52.28%",
+        "as": "৫২.২৮%"
       },
       {
-        "en": "35.25%",
-        "as": "৩৫.২৫%"
+        "en": "50.28%",
+        "as": "৫০.২৮%"
       },
       {
-        "en": "36.25%",
-        "as": "৩৬.২৫%"
+        "en": "51.28%",
+        "as": "৫১.২৮%"
       },
       {
-        "en": "38.25%",
-        "as": "৩৮.২৫%"
+        "en": "53.28%",
+        "as": "৫৩.২৮%"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Net discount = 100 - (100 - 15)(100 - 25)/100 = 36.25%.",
-      "as": "মুঠ ৰেহাই = ১০০ - (১০০ - ১৫)(১০০ - ২৫)/১০০ = ৩৬.২৫%।"
-    }
+      "en": "Net discount = 100 - (100 - 42)(100 - 16)/100 = 51.28%.",
+      "as": "মুঠ ৰেহাই = ১০০ - (১০০ - ৪২)(১০০ - ১৬)/১০০ = ৫১.২৮%। শুদ্ধ উত্তৰ: ৫১.২৮%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_succ"
+    ],
+    "_kind": "disc_succ",
+    "_args": [
+      42,
+      16
+    ]
   },
   {
     "id": "discount-031",
     "q": {
-      "en": "Two successive discounts of 40% and 10% are allowed. Find the net discount percentage.",
-      "as": "৪০% আৰু ১০% ৰ দুটা ক্ৰমিক ৰেহাই দিয়া হয়। মুঠ ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "The marked price is Rs 1240. Two successive discounts of 17% and 23% are given. Find the final selling price.",
+      "as": "লিখা মূল্য ১২৪০ টকা। ১৭% আৰু ২৩% ৰ দুটা ক্ৰমিক ৰেহাই দিয়া হয়। চূড়ান্ত বিক্ৰী মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "47%",
-        "as": "৪৭%"
+        "en": "Rs 871.7324",
+        "as": "Rs ৮৭১.৭৩২৪"
       },
       {
-        "en": "45%",
-        "as": "৪৫%"
+        "en": "Rs 713.2356",
+        "as": "Rs ৭১৩.২৩৫৬"
       },
       {
-        "en": "48%",
-        "as": "৪৮%"
+        "en": "Rs 950.9808",
+        "as": "Rs ৯৫০.৯৮০৮"
       },
       {
-        "en": "46%",
-        "as": "৪৬%"
+        "en": "Rs 792.484",
+        "as": "Rs ৭৯২.৪৮৪"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Net discount = 100 - (100 - 40)(100 - 10)/100 = 46%.",
-      "as": "মুঠ ৰেহাই = ১০০ - (১০০ - ৪০)(১০০ - ১০)/১০০ = ৪৬%।"
-    }
+      "en": "Selling price = 1240 x (100 - 17)/100 x (100 - 23)/100 = Rs 792.484.",
+      "as": "বিক্ৰী মূল্য = ১২৪০ x (১০০ - ১৭)/১০০ x (১০০ - ২৩)/১০০ = ৭৯২.৪৮৪ টকা। শুদ্ধ উত্তৰ: Rs ৭৯২.৪৮৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_succ_sp"
+    ],
+    "_kind": "disc_succ_sp",
+    "_args": [
+      1240,
+      17,
+      23
+    ]
   },
   {
     "id": "discount-032",
     "q": {
-      "en": "The marked price is Rs 1000. Two successive discounts of 20% and 10% are given. Find the final selling price.",
-      "as": "লিখা মূল্য ১০০০ টকা। ২০% আৰু ১০% ৰ দুটা ক্ৰমিক ৰেহাই দিয়া হয়। চূড়ান্ত বিক্ৰী মূল্য নিৰ্ণয় কৰা।"
+      "en": "The marked price is Rs 1850. Two successive discounts of 23% and 17% are given. Find the final selling price.",
+      "as": "লিখা মূল্য ১৮৫০ টকা। ২৩% আৰু ১৭% ৰ দুটা ক্ৰমিক ৰেহাই দিয়া হয়। চূড়ান্ত বিক্ৰী মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 720",
-        "as": "Rs ৭২০"
+        "en": "Rs 1182.335",
+        "as": "Rs ১১৮২.৩৩৫"
       },
       {
-        "en": "Rs 792",
-        "as": "Rs ৭৯২"
+        "en": "Rs 1300.5685",
+        "as": "Rs ১৩০০.৫৬৮৫"
       },
       {
-        "en": "Rs 648",
-        "as": "Rs ৬৪৮"
+        "en": "Rs 1064.1015",
+        "as": "Rs ১০৬৪.১০১৫"
       },
       {
-        "en": "Rs 864",
-        "as": "Rs ৮৬৪"
+        "en": "Rs 1418.802",
+        "as": "Rs ১৪১৮.৮০২"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Selling price = 1000 x (100 - 20)/100 x (100 - 10)/100 = Rs 720.",
-      "as": "বিক্ৰী মূল্য = ১০০০ x (১০০ - ২০)/১০০ x (১০০ - ১০)/১০০ = ৭২০ টকা।"
-    }
+      "en": "Selling price = 1850 x (100 - 23)/100 x (100 - 17)/100 = Rs 1182.335.",
+      "as": "বিক্ৰী মূল্য = ১৮৫০ x (১০০ - ২৩)/১০০ x (১০০ - ১৭)/১০০ = ১১৮২.৩৩৫ টকা। শুদ্ধ উত্তৰ: Rs ১১৮২.৩৩৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_succ_sp"
+    ],
+    "_kind": "disc_succ_sp",
+    "_args": [
+      1850,
+      23,
+      17
+    ]
   },
   {
     "id": "discount-033",
     "q": {
-      "en": "The marked price is Rs 2000. Two successive discounts of 25% and 20% are given. Find the final selling price.",
-      "as": "লিখা মূল্য ২০০০ টকা। ২৫% আৰু ২০% ৰ দুটা ক্ৰমিক ৰেহাই দিয়া হয়। চূড়ান্ত বিক্ৰী মূল্য নিৰ্ণয় কৰা।"
+      "en": "The marked price is Rs 2460. Two successive discounts of 28% and 19% are given. Find the final selling price.",
+      "as": "লিখা মূল্য ২৪৬০ টকা। ২৮% আৰু ১৯% ৰ দুটা ক্ৰমিক ৰেহাই দিয়া হয়। চূড়ান্ত বিক্ৰী মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 1200",
-        "as": "Rs ১২০০"
+        "en": "Rs 1434.672",
+        "as": "Rs ১৪৩৪.৬৭২"
       },
       {
-        "en": "Rs 1320",
-        "as": "Rs ১৩২০"
+        "en": "Rs 1578.1392",
+        "as": "Rs ১৫৭৮.১৩৯২"
       },
       {
-        "en": "Rs 1080",
-        "as": "Rs ১০৮০"
+        "en": "Rs 1291.2048",
+        "as": "Rs ১২৯১.২০৪৮"
       },
       {
-        "en": "Rs 1440",
-        "as": "Rs ১৪৪০"
+        "en": "Rs 1721.6064",
+        "as": "Rs ১৭২১.৬০৬৪"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Selling price = 2000 x (100 - 25)/100 x (100 - 20)/100 = Rs 1200.",
-      "as": "বিক্ৰী মূল্য = ২০০০ x (১০০ - ২৫)/১০০ x (১০০ - ২০)/১০০ = ১২০০ টকা।"
-    }
+      "en": "Selling price = 2460 x (100 - 28)/100 x (100 - 19)/100 = Rs 1434.672.",
+      "as": "বিক্ৰী মূল্য = ২৪৬০ x (১০০ - ২৮)/১০০ x (১০০ - ১৯)/১০০ = ১৪৩৪.৬৭২ টকা। শুদ্ধ উত্তৰ: Rs ১৪৩৪.৬৭২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_succ_sp"
+    ],
+    "_kind": "disc_succ_sp",
+    "_args": [
+      2460,
+      28,
+      19
+    ]
   },
   {
     "id": "discount-034",
     "q": {
-      "en": "The marked price is Rs 1500. Two successive discounts of 10% and 20% are given. Find the final selling price.",
-      "as": "লিখা মূল্য ১৫০০ টকা। ১০% আৰু ২০% ৰ দুটা ক্ৰমিক ৰেহাই দিয়া হয়। চূড়ান্ত বিক্ৰী মূল্য নিৰ্ণয় কৰা।"
+      "en": "The marked price is Rs 1720. Two successive discounts of 19% and 28% are given. Find the final selling price.",
+      "as": "লিখা মূল্য ১৭২০ টকা। ১৯% আৰু ২৮% ৰ দুটা ক্ৰমিক ৰেহাই দিয়া হয়। চূড়ান্ত বিক্ৰী মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 1188",
-        "as": "Rs ১১৮৮"
+        "en": "Rs 1103.4144",
+        "as": "Rs ১১০৩.৪১৪৪"
       },
       {
-        "en": "Rs 1080",
-        "as": "Rs ১০৮০"
+        "en": "Rs 1003.104",
+        "as": "Rs ১০০৩.১০৪"
       },
       {
-        "en": "Rs 972",
-        "as": "Rs ৯৭২"
+        "en": "Rs 902.7936",
+        "as": "Rs ৯০২.৭৯৩৬"
       },
       {
-        "en": "Rs 1296",
-        "as": "Rs ১২৯৬"
+        "en": "Rs 1203.7248",
+        "as": "Rs ১২০৩.৭২৪৮"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Selling price = 1500 x (100 - 10)/100 x (100 - 20)/100 = Rs 1080.",
-      "as": "বিক্ৰী মূল্য = ১৫০০ x (১০০ - ১০)/১০০ x (১০০ - ২০)/১০০ = ১০৮০ টকা।"
-    }
+      "en": "Selling price = 1720 x (100 - 19)/100 x (100 - 28)/100 = Rs 1003.104.",
+      "as": "বিক্ৰী মূল্য = ১৭২০ x (১০০ - ১৯)/১০০ x (১০০ - ২৮)/১০০ = ১০০৩.১০৪ টকা। শুদ্ধ উত্তৰ: Rs ১০০৩.১০৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_succ_sp"
+    ],
+    "_kind": "disc_succ_sp",
+    "_args": [
+      1720,
+      19,
+      28
+    ]
   },
   {
     "id": "discount-035",
     "q": {
-      "en": "The marked price is Rs 2400. Two successive discounts of 30% and 20% are given. Find the final selling price.",
-      "as": "লিখা মূল্য ২৪০০ টকা। ৩০% আৰু ২০% ৰ দুটা ক্ৰমিক ৰেহাই দিয়া হয়। চূড়ান্ত বিক্ৰী মূল্য নিৰ্ণয় কৰা।"
+      "en": "The marked price is Rs 2850. Two successive discounts of 37% and 14% are given. Find the final selling price.",
+      "as": "লিখা মূল্য ২৮৫০ টকা। ৩৭% আৰু ১৪% ৰ দুটা ক্ৰমিক ৰেহাই দিয়া হয়। চূড়ান্ত বিক্ৰী মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 1478",
-        "as": "Rs ১৪৭৮"
+        "en": "Rs 1698.543",
+        "as": "Rs ১৬৯৮.৫৪৩"
       },
       {
-        "en": "Rs 1210",
-        "as": "Rs ১২১০"
+        "en": "Rs 1389.717",
+        "as": "Rs ১৩৮৯.৭১৭"
       },
       {
-        "en": "Rs 1344",
-        "as": "Rs ১৩৪৪"
+        "en": "Rs 1544.13",
+        "as": "Rs ১৫৪৪.১৩"
       },
       {
-        "en": "Rs 1612",
-        "as": "Rs ১৬১২"
+        "en": "Rs 1852.956",
+        "as": "Rs ১৮৫২.৯৫৬"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Selling price = 2400 x (100 - 30)/100 x (100 - 20)/100 = Rs 1344.",
-      "as": "বিক্ৰী মূল্য = ২৪০০ x (১০০ - ৩০)/১০০ x (১০০ - ২০)/১০০ = ১৩৪৪ টকা।"
-    }
+      "en": "Selling price = 2850 x (100 - 37)/100 x (100 - 14)/100 = Rs 1544.13.",
+      "as": "বিক্ৰী মূল্য = ২৮৫০ x (১০০ - ৩৭)/১০০ x (১০০ - ১৪)/১০০ = ১৫৪৪.১৩ টকা। শুদ্ধ উত্তৰ: Rs ১৫৪৪.১৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_succ_sp"
+    ],
+    "_kind": "disc_succ_sp",
+    "_args": [
+      2850,
+      37,
+      14
+    ]
   },
   {
     "id": "discount-036",
     "q": {
-      "en": "The marked price is Rs 800. Two successive discounts of 15% and 25% are given. Find the final selling price.",
-      "as": "লিখা মূল্য ৮০০ টকা। ১৫% আৰু ২৫% ৰ দুটা ক্ৰমিক ৰেহাই দিয়া হয়। চূড়ান্ত বিক্ৰী মূল্য নিৰ্ণয় কৰা।"
+      "en": "The marked price is Rs 3950. Two successive discounts of 42% and 16% are given. Find the final selling price.",
+      "as": "লিখা মূল্য ৩৯৫০ টকা। ৪২% আৰু ১৬% ৰ দুটা ক্ৰমিক ৰেহাই দিয়া হয়। চূড়ান্ত বিক্ৰী মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 561",
-        "as": "Rs ৫৬১"
+        "en": "Rs 2116.884",
+        "as": "Rs ২১১৬.৮৮৪"
       },
       {
-        "en": "Rs 459",
-        "as": "Rs ৪৫৯"
+        "en": "Rs 1731.996",
+        "as": "Rs ১৭৩১.৯৯৬"
       },
       {
-        "en": "Rs 612",
-        "as": "Rs ৬১২"
+        "en": "Rs 2309.328",
+        "as": "Rs ২৩০৯.৩২৮"
       },
       {
-        "en": "Rs 510",
-        "as": "Rs ৫১০"
+        "en": "Rs 1924.44",
+        "as": "Rs ১৯২৪.৪৪"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Selling price = 800 x (100 - 15)/100 x (100 - 25)/100 = Rs 510.",
-      "as": "বিক্ৰী মূল্য = ৮০০ x (১০০ - ১৫)/১০০ x (১০০ - ২৫)/১০০ = ৫১০ টকা।"
-    }
+      "en": "Selling price = 3950 x (100 - 42)/100 x (100 - 16)/100 = Rs 1924.44.",
+      "as": "বিক্ৰী মূল্য = ৩৯৫০ x (১০০ - ৪২)/১০০ x (১০০ - ১৬)/১০০ = ১৯২৪.৪৪ টকা। শুদ্ধ উত্তৰ: Rs ১৯২৪.৪৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_succ_sp"
+    ],
+    "_kind": "disc_succ_sp",
+    "_args": [
+      3950,
+      42,
+      16
+    ]
   },
   {
     "id": "discount-037",
     "q": {
-      "en": "The marked price is Rs 3200. Two successive discounts of 40% and 10% are given. Find the final selling price.",
-      "as": "লিখা মূল্য ৩২০০ টকা। ৪০% আৰু ১০% ৰ দুটা ক্ৰমিক ৰেহাই দিয়া হয়। চূড়ান্ত বিক্ৰী মূল্য নিৰ্ণয় কৰা।"
+      "en": "A trader marks his goods 42% above cost and gives a discount of 17%. Find his profit percentage.",
+      "as": "এজন ব্যৱসায়ীয়ে বস্তুৰ মূল্য ক্ৰয় মূল্যতকৈ ৪২% বেছি লিখি ১৭% ৰেহাই দিয়ে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 1900",
-        "as": "Rs ১৯০০"
+        "en": "18.86%",
+        "as": "১৮.৮৬%"
       },
       {
-        "en": "Rs 1556",
-        "as": "Rs ১৫৫৬"
+        "en": "16.86%",
+        "as": "১৬.৮৬%"
       },
       {
-        "en": "Rs 1728",
-        "as": "Rs ১৭২৮"
+        "en": "17.86%",
+        "as": "১৭.৮৬%"
       },
       {
-        "en": "Rs 2072",
-        "as": "Rs ২০৭২"
+        "en": "19.86%",
+        "as": "১৯.৮৬%"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Selling price = 3200 x (100 - 40)/100 x (100 - 10)/100 = Rs 1728.",
-      "as": "বিক্ৰী মূল্য = ৩২০০ x (১০০ - ৪০)/১০০ x (১০০ - ১০)/১০০ = ১৭২৮ টকা।"
-    }
+      "en": "Profit % = (100 + 42)(100 - 17)/100 - 100 = 17.86%.",
+      "as": "লাভ % = (১০০ + ৪২)(১০০ - ১৭)/১০০ - ১০০ = ১৭.৮৬%। শুদ্ধ উত্তৰ: ১৭.৮৬%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_markup"
+    ],
+    "_kind": "disc_markup",
+    "_args": [
+      42,
+      17
+    ]
   },
   {
     "id": "discount-038",
     "q": {
-      "en": "A trader marks his goods 45% above cost and gives a discount of 25%. Find his profit percentage.",
-      "as": "এজন ব্যৱসায়ীয়ে বস্তুৰ মূল্য ক্ৰয় মূল্যতকৈ ৪৫% বেছি লিখি ২৫% ৰেহাই দিয়ে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "A trader marks his goods 56% above cost and gives a discount of 23%. Find his profit percentage.",
+      "as": "এজন ব্যৱসায়ীয়ে বস্তুৰ মূল্য ক্ৰয় মূল্যতকৈ ৫৬% বেছি লিখি ২৩% ৰেহাই দিয়ে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "9.75%",
-        "as": "৯.৭৫%"
+        "en": "21.12%",
+        "as": "২১.১২%"
       },
       {
-        "en": "7.75%",
-        "as": "৭.৭৫%"
+        "en": "19.12%",
+        "as": "১৯.১২%"
       },
       {
-        "en": "10.75%",
-        "as": "১০.৭৫%"
+        "en": "22.12%",
+        "as": "২২.১২%"
       },
       {
-        "en": "8.75%",
-        "as": "৮.৭৫%"
+        "en": "20.12%",
+        "as": "২০.১২%"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Profit % = (100 + 45)(100 - 25)/100 - 100 = 8.75%.",
-      "as": "লাভ % = (১০০ + ৪৫)(১০০ - ২৫)/১০০ - ১০০ = ৮.৭৫%।"
-    }
+      "en": "Profit % = (100 + 56)(100 - 23)/100 - 100 = 20.12%.",
+      "as": "লাভ % = (১০০ + ৫৬)(১০০ - ২৩)/১০০ - ১০০ = ২০.১২%। শুদ্ধ উত্তৰ: ২০.১২%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_markup"
+    ],
+    "_kind": "disc_markup",
+    "_args": [
+      56,
+      23
+    ]
   },
   {
     "id": "discount-039",
     "q": {
-      "en": "A trader marks his goods 55% above cost and gives a discount of 20%. Find his profit percentage.",
-      "as": "এজন ব্যৱসায়ীয়ে বস্তুৰ মূল্য ক্ৰয় মূল্যতকৈ ৫৫% বেছি লিখি ২০% ৰেহাই দিয়ে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "A trader marks his goods 37% above cost and gives a discount of 23%. Find his profit percentage.",
+      "as": "এজন ব্যৱসায়ীয়ে বস্তুৰ মূল্য ক্ৰয় মূল্যতকৈ ৩৭% বেছি লিখি ২৩% ৰেহাই দিয়ে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "24%",
-        "as": "২৪%"
+        "en": "5.49%",
+        "as": "৫.৪৯%"
       },
       {
-        "en": "25%",
-        "as": "২৫%"
+        "en": "6.49%",
+        "as": "৬.৪৯%"
       },
       {
-        "en": "23%",
-        "as": "২৩%"
+        "en": "4.49%",
+        "as": "৪.৪৯%"
       },
       {
-        "en": "26%",
-        "as": "২৬%"
+        "en": "7.49%",
+        "as": "৭.৪৯%"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Profit % = (100 + 55)(100 - 20)/100 - 100 = 24%.",
-      "as": "লাভ % = (১০০ + ৫৫)(১০০ - ২০)/১০০ - ১০০ = ২৪%।"
-    }
+      "en": "Profit % = (100 + 37)(100 - 23)/100 - 100 = 5.49%.",
+      "as": "লাভ % = (১০০ + ৩৭)(১০০ - ২৩)/১০০ - ১০০ = ৫.৪৯%। শুদ্ধ উত্তৰ: ৫.৪৯%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_markup"
+    ],
+    "_kind": "disc_markup",
+    "_args": [
+      37,
+      23
+    ]
   },
   {
     "id": "discount-040",
     "q": {
-      "en": "A trader marks his goods 65% above cost and gives a discount of 25%. Find his profit percentage.",
-      "as": "এজন ব্যৱসায়ীয়ে বস্তুৰ মূল্য ক্ৰয় মূল্যতকৈ ৬৫% বেছি লিখি ২৫% ৰেহাই দিয়ে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "A trader marks his goods 63% above cost and gives a discount of 37%. Find his profit percentage.",
+      "as": "এজন ব্যৱসায়ীয়ে বস্তুৰ মূল্য ক্ৰয় মূল্যতকৈ ৬৩% বেছি লিখি ৩৭% ৰেহাই দিয়ে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "24.75%",
-        "as": "২৪.৭৫%"
+        "en": "3.69%",
+        "as": "৩.৬৯%"
       },
       {
-        "en": "23.75%",
-        "as": "২৩.৭৫%"
+        "en": "2.69%",
+        "as": "২.৬৯%"
       },
       {
-        "en": "22.75%",
-        "as": "২২.৭৫%"
+        "en": "1.69%",
+        "as": "১.৬৯%"
       },
       {
-        "en": "25.75%",
-        "as": "২৫.৭৫%"
+        "en": "4.69%",
+        "as": "৪.৬৯%"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Profit % = (100 + 65)(100 - 25)/100 - 100 = 23.75%.",
-      "as": "লাভ % = (১০০ + ৬৫)(১০০ - ২৫)/১০০ - ১০০ = ২৩.৭৫%।"
-    }
+      "en": "Profit % = (100 + 63)(100 - 37)/100 - 100 = 2.69%.",
+      "as": "লাভ % = (১০০ + ৬৩)(১০০ - ৩৭)/১০০ - ১০০ = ২.৬৯%। শুদ্ধ উত্তৰ: ২.৬৯%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_markup"
+    ],
+    "_kind": "disc_markup",
+    "_args": [
+      63,
+      37
+    ]
   },
   {
     "id": "discount-041",
     "q": {
-      "en": "A trader marks his goods 30% above cost and gives a discount of 10%. Find his profit percentage.",
-      "as": "এজন ব্যৱসায়ীয়ে বস্তুৰ মূল্য ক্ৰয় মূল্যতকৈ ৩০% বেছি লিখি ১০% ৰেহাই দিয়ে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "A trader marks his goods 28% above cost and gives a discount of 17%. Find his profit percentage.",
+      "as": "এজন ব্যৱসায়ীয়ে বস্তুৰ মূল্য ক্ৰয় মূল্যতকৈ ২৮% বেছি লিখি ১৭% ৰেহাই দিয়ে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "18%",
-        "as": "১৮%"
+        "en": "7.24%",
+        "as": "৭.২৪%"
       },
       {
-        "en": "16%",
-        "as": "১৬%"
+        "en": "5.24%",
+        "as": "৫.২৪%"
       },
       {
-        "en": "19%",
-        "as": "১৯%"
+        "en": "8.24%",
+        "as": "৮.২৪%"
       },
       {
-        "en": "17%",
-        "as": "১৭%"
+        "en": "6.24%",
+        "as": "৬.২৪%"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Profit % = (100 + 30)(100 - 10)/100 - 100 = 17%.",
-      "as": "লাভ % = (১০০ + ৩০)(১০০ - ১০)/১০০ - ১০০ = ১৭%।"
-    }
+      "en": "Profit % = (100 + 28)(100 - 17)/100 - 100 = 6.24%.",
+      "as": "লাভ % = (১০০ + ২৮)(১০০ - ১৭)/১০০ - ১০০ = ৬.২৪%। শুদ্ধ উত্তৰ: ৬.২৪%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_markup"
+    ],
+    "_kind": "disc_markup",
+    "_args": [
+      28,
+      17
+    ]
   },
   {
     "id": "discount-042",
     "q": {
-      "en": "A trader marks his goods 35% above cost and gives a discount of 10%. Find his profit percentage.",
-      "as": "এজন ব্যৱসায়ীয়ে বস্তুৰ মূল্য ক্ৰয় মূল্যতকৈ ৩৫% বেছি লিখি ১০% ৰেহাই দিয়ে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "A trader marks his goods 75% above cost and gives a discount of 42%. Find his profit percentage.",
+      "as": "এজন ব্যৱসায়ীয়ে বস্তুৰ মূল্য ক্ৰয় মূল্যতকৈ ৭৫% বেছি লিখি ৪২% ৰেহাই দিয়ে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "21.5%",
-        "as": "২১.৫%"
+        "en": "1.5%",
+        "as": "১.৫%"
       },
       {
-        "en": "22.5%",
-        "as": "২২.৫%"
+        "en": "2.5%",
+        "as": "২.৫%"
       },
       {
-        "en": "20.5%",
-        "as": "২০.৫%"
+        "en": "0.5%",
+        "as": "০.৫%"
       },
       {
-        "en": "23.5%",
-        "as": "২৩.৫%"
+        "en": "3.5%",
+        "as": "৩.৫%"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Profit % = (100 + 35)(100 - 10)/100 - 100 = 21.5%.",
-      "as": "লাভ % = (১০০ + ৩৫)(১০০ - ১০)/১০০ - ১০০ = ২১.৫%।"
-    }
+      "en": "Profit % = (100 + 75)(100 - 42)/100 - 100 = 1.5%.",
+      "as": "লাভ % = (১০০ + ৭৫)(১০০ - ৪২)/১০০ - ১০০ = ১.৫%। শুদ্ধ উত্তৰ: ১.৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_markup"
+    ],
+    "_kind": "disc_markup",
+    "_args": [
+      75,
+      42
+    ]
   },
   {
     "id": "discount-043",
     "q": {
-      "en": "A trader marks his goods 75% above cost and gives a discount of 40%. Find his profit percentage.",
-      "as": "এজন ব্যৱসায়ীয়ে বস্তুৰ মূল্য ক্ৰয় মূল্যতকৈ ৭৫% বেছি লিখি ৪০% ৰেহাই দিয়ে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "The marked price of an article is Rs 1240. After a discount of 17%, it is sold at a profit of 23%. Find the cost price.",
+      "as": "এটা বস্তুৰ লিখা মূল্য ১২৪০ টকা। ১৭% ৰেহাইৰ পিছত ২৩% লাভত বিক্ৰী কৰা হয়। ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "6%",
-        "as": "৬%"
+        "en": "Rs 113212/123",
+        "as": "Rs ১১৩২১২/১২৩"
       },
       {
-        "en": "5%",
-        "as": "৫%"
+        "en": "Rs 102920/123",
+        "as": "Rs ১০২৯২০/১২৩"
       },
       {
-        "en": "4%",
-        "as": "৪%"
+        "en": "Rs 30876/41",
+        "as": "Rs ৩০৮৭৬/৪১"
       },
       {
-        "en": "7%",
-        "as": "৭%"
+        "en": "Rs 41168/41",
+        "as": "Rs ৪১১৬৮/৪১"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Profit % = (100 + 75)(100 - 40)/100 - 100 = 5%.",
-      "as": "লাভ % = (১০০ + ৭৫)(১০০ - ৪০)/১০০ - ১০০ = ৫%।"
-    }
+      "en": "Cost price = 1240 x (100 - 17) / (100 + 23) = Rs 102920/123.",
+      "as": "ক্ৰয় মূল্য = ১২৪০ x (১০০ - ১৭) / (১০০ + ২৩) = ১০২৯২০/১২৩ টকা। শুদ্ধ উত্তৰ: Rs ১০২৯২০/১২৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_cp"
+    ],
+    "_kind": "disc_cp",
+    "_args": [
+      1240,
+      17,
+      23
+    ]
   },
   {
     "id": "discount-044",
     "q": {
-      "en": "The marked price of an article is Rs 1200. After a discount of 20%, it is sold at a profit of 20%. Find the cost price.",
-      "as": "এটা বস্তুৰ লিখা মূল্য ১২০০ টকা। ২০% ৰেহাইৰ পিছত ২০% লাভত বিক্ৰী কৰা হয়। ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
+      "en": "The marked price of an article is Rs 1850. After a discount of 23%, it is sold at a profit of 17%. Find the cost price.",
+      "as": "এটা বস্তুৰ লিখা মূল্য ১৮৫০ টকা। ২৩% ৰেহাইৰ পিছত ১৭% লাভত বিক্ৰী কৰা হয়। ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 880",
-        "as": "Rs ৮৮০"
+        "en": "Rs 156695/117",
+        "as": "Rs ১৫৬৬৯৫/১১৭"
       },
       {
-        "en": "Rs 720",
-        "as": "Rs ৭২০"
+        "en": "Rs 14245/13",
+        "as": "Rs ১৪২৪৫/১৩"
       },
       {
-        "en": "Rs 800",
-        "as": "Rs ৮০০"
+        "en": "Rs 142450/117",
+        "as": "Rs ১৪২৪৫০/১১৭"
       },
       {
-        "en": "Rs 960",
-        "as": "Rs ৯৬০"
+        "en": "Rs 56980/39",
+        "as": "Rs ৫৬৯৮০/৩৯"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Cost price = 1200 x (100 - 20) / (100 + 20) = Rs 800.",
-      "as": "ক্ৰয় মূল্য = ১২০০ x (১০০ - ২০) / (১০০ + ২০) = ৮০০ টকা।"
-    }
+      "en": "Cost price = 1850 x (100 - 23) / (100 + 17) = Rs 142450/117.",
+      "as": "ক্ৰয় মূল্য = ১৮৫০ x (১০০ - ২৩) / (১০০ + ১৭) = ১৪২৪৫০/১১৭ টকা। শুদ্ধ উত্তৰ: Rs ১৪২৪৫০/১১৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_cp"
+    ],
+    "_kind": "disc_cp",
+    "_args": [
+      1850,
+      23,
+      17
+    ]
   },
   {
     "id": "discount-045",
     "q": {
-      "en": "The marked price of an article is Rs 1800. After a discount of 25%, it is sold at a profit of 20%. Find the cost price.",
-      "as": "এটা বস্তুৰ লিখা মূল্য ১৮০০ টকা। ২৫% ৰেহাইৰ পিছত ২০% লাভত বিক্ৰী কৰা হয়। ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
+      "en": "The marked price of an article is Rs 2460. After a discount of 28%, it is sold at a profit of 19%. Find the cost price.",
+      "as": "এটা বস্তুৰ লিখা মূল্য ২৪৬০ টকা। ২৮% ৰেহাইৰ পিছত ১৯% লাভত বিক্ৰী কৰা হয়। ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 1237",
-        "as": "Rs ১২৩৭"
+        "en": "Rs 194832/119",
+        "as": "Rs ১৯৪৮৩২/১১৯"
       },
       {
-        "en": "Rs 1125",
-        "as": "Rs ১১২৫"
+        "en": "Rs 177120/119",
+        "as": "Rs ১৭৭১২০/১১৯"
       },
       {
-        "en": "Rs 1013",
-        "as": "Rs ১০১৩"
+        "en": "Rs 159408/119",
+        "as": "Rs ১৫৯৪০৮/১১৯"
       },
       {
-        "en": "Rs 1349",
-        "as": "Rs ১৩৪৯"
+        "en": "Rs 212544/119",
+        "as": "Rs ২১২৫৪৪/১১৯"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Cost price = 1800 x (100 - 25) / (100 + 20) = Rs 1125.",
-      "as": "ক্ৰয় মূল্য = ১৮০০ x (১০০ - ২৫) / (১০০ + ২০) = ১১২৫ টকা।"
-    }
+      "en": "Cost price = 2460 x (100 - 28) / (100 + 19) = Rs 177120/119.",
+      "as": "ক্ৰয় মূল্য = ২৪৬০ x (১০০ - ২৮) / (১০০ + ১৯) = ১৭৭১২০/১১৯ টকা। শুদ্ধ উত্তৰ: Rs ১৭৭১২০/১১৯।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_cp"
+    ],
+    "_kind": "disc_cp",
+    "_args": [
+      2460,
+      28,
+      19
+    ]
   },
   {
     "id": "discount-046",
     "q": {
-      "en": "The marked price of an article is Rs 2400. After a discount of 20%, it is sold at a profit of 20%. Find the cost price.",
-      "as": "এটা বস্তুৰ লিখা মূল্য ২৪০০ টকা। ২০% ৰেহাইৰ পিছত ২০% লাভত বিক্ৰী কৰা হয়। ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
+      "en": "The marked price of an article is Rs 1720. After a discount of 19%, it is sold at a profit of 28%. Find the cost price.",
+      "as": "এটা বস্তুৰ লিখা মূল্য ১৭২০ টকা। ১৯% ৰেহাইৰ পিছত ২৮% লাভত বিক্ৰী কৰা হয়। ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 1760",
-        "as": "Rs ১৭৬০"
+        "en": "Rs 1197.28125",
+        "as": "Rs ১১৯৭.২৮১২৫"
       },
       {
-        "en": "Rs 1440",
-        "as": "Rs ১৪৪০"
+        "en": "Rs 979.59375",
+        "as": "Rs ৯৭৯.৫৯৩৭৫"
       },
       {
-        "en": "Rs 1600",
-        "as": "Rs ১৬০০"
+        "en": "Rs 1088.4375",
+        "as": "Rs ১০৮৮.৪৩৭৫"
       },
       {
-        "en": "Rs 1920",
-        "as": "Rs ১৯২০"
+        "en": "Rs 1306.125",
+        "as": "Rs ১৩০৬.১২৫"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Cost price = 2400 x (100 - 20) / (100 + 20) = Rs 1600.",
-      "as": "ক্ৰয় মূল্য = ২৪০০ x (১০০ - ২০) / (১০০ + ২০) = ১৬০০ টকা।"
-    }
+      "en": "Cost price = 1720 x (100 - 19) / (100 + 28) = Rs 1088.4375.",
+      "as": "ক্ৰয় মূল্য = ১৭২০ x (১০০ - ১৯) / (১০০ + ২৮) = ১০৮৮.৪৩৭৫ টকা। শুদ্ধ উত্তৰ: Rs ১০৮৮.৪৩৭৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_cp"
+    ],
+    "_kind": "disc_cp",
+    "_args": [
+      1720,
+      19,
+      28
+    ]
   },
   {
     "id": "discount-047",
     "q": {
-      "en": "The marked price of an article is Rs 3000. After a discount of 25%, it is sold at a profit of 25%. Find the cost price.",
-      "as": "এটা বস্তুৰ লিখা মূল্য ৩০০০ টকা। ২৫% ৰেহাইৰ পিছত ২৫% লাভত বিক্ৰী কৰা হয়। ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
+      "en": "The marked price of an article is Rs 2850. After a discount of 37%, it is sold at a profit of 14%. Find the cost price.",
+      "as": "এটা বস্তুৰ লিখা মূল্য ২৮৫০ টকা। ৩৭% ৰেহাইৰ পিছত ১৪% লাভত বিক্ৰী কৰা হয়। ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 1980",
-        "as": "Rs ১৯৮০"
+        "en": "Rs 1732",
+        "as": "Rs ১৭৩২"
       },
       {
-        "en": "Rs 1620",
-        "as": "Rs ১৬২০"
+        "en": "Rs 1418",
+        "as": "Rs ১৪১৮"
       },
       {
-        "en": "Rs 2160",
-        "as": "Rs ২১৬০"
+        "en": "Rs 1889",
+        "as": "Rs ১৮৮৯"
       },
       {
-        "en": "Rs 1800",
-        "as": "Rs ১৮০০"
+        "en": "Rs 1575",
+        "as": "Rs ১৫৭৫"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Cost price = 3000 x (100 - 25) / (100 + 25) = Rs 1800.",
-      "as": "ক্ৰয় মূল্য = ৩০০০ x (১০০ - ২৫) / (১০০ + ২৫) = ১৮০০ টকা।"
-    }
+      "en": "Cost price = 2850 x (100 - 37) / (100 + 14) = Rs 1575.",
+      "as": "ক্ৰয় মূল্য = ২৮৫০ x (১০০ - ৩৭) / (১০০ + ১৪) = ১৫৭৫ টকা। শুদ্ধ উত্তৰ: Rs ১৫৭৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_cp"
+    ],
+    "_kind": "disc_cp",
+    "_args": [
+      2850,
+      37,
+      14
+    ]
   },
   {
     "id": "discount-048",
     "q": {
-      "en": "The marked price of an article is Rs 1600. After a discount of 25%, it is sold at a profit of 25%. Find the cost price.",
-      "as": "এটা বস্তুৰ লিখা মূল্য ১৬০০ টকা। ২৫% ৰেহাইৰ পিছত ২৫% লাভত বিক্ৰী কৰা হয়। ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
+      "en": "The marked price of an article is Rs 3950. After a discount of 42%, it is sold at a profit of 16%. Find the cost price.",
+      "as": "এটা বস্তুৰ লিখা মূল্য ৩৯৫০ টকা। ৪২% ৰেহাইৰ পিছত ১৬% লাভত বিক্ৰী কৰা হয়। ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 960",
-        "as": "Rs ৯৬০"
+        "en": "Rs 1975",
+        "as": "Rs ১৯৭৫"
       },
       {
-        "en": "Rs 1056",
-        "as": "Rs ১০৫৬"
+        "en": "Rs 2172",
+        "as": "Rs ২১৭২"
       },
       {
-        "en": "Rs 864",
-        "as": "Rs ৮৬৪"
+        "en": "Rs 1778",
+        "as": "Rs ১৭৭৮"
       },
       {
-        "en": "Rs 1152",
-        "as": "Rs ১১৫২"
+        "en": "Rs 2369",
+        "as": "Rs ২৩৬৯"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Cost price = 1600 x (100 - 25) / (100 + 25) = Rs 960.",
-      "as": "ক্ৰয় মূল্য = ১৬০০ x (১০০ - ২৫) / (১০০ + ২৫) = ৯৬০ টকা।"
-    }
+      "en": "Cost price = 3950 x (100 - 42) / (100 + 16) = Rs 1975.",
+      "as": "ক্ৰয় মূল্য = ৩৯৫০ x (১০০ - ৪২) / (১০০ + ১৬) = ১৯৭৫ টকা। শুদ্ধ উত্তৰ: Rs ১৯৭৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_cp"
+    ],
+    "_kind": "disc_cp",
+    "_args": [
+      3950,
+      42,
+      16
+    ]
   },
   {
     "id": "discount-049",
     "q": {
-      "en": "The marked price of an article is Rs 2800. After a discount of 30%, it is sold at a profit of 40%. Find the cost price.",
-      "as": "এটা বস্তুৰ লিখা মূল্য ২৮০০ টকা। ৩০% ৰেহাইৰ পিছত ৪০% লাভত বিক্ৰী কৰা হয়। ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
+      "en": "An article costing Rs 520 is marked so that after a discount of 17% the trader still gains 23%. Find the marked price.",
+      "as": "৫২০ টকাৰ বস্তু এনেকৈ লিখা হয় যে ১৭% ৰেহাইৰ পিছতো ২৩% লাভ হয়। লিখা মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 1400",
-        "as": "Rs ১৪০০"
+        "en": "Rs 6396000/83",
+        "as": "Rs ৬৩৯৬০০০/৮৩"
       },
       {
-        "en": "Rs 1540",
-        "as": "Rs ১৫৪০"
+        "en": "Rs 7035600/83",
+        "as": "Rs ৭০৩৫৬০০/৮৩"
       },
       {
-        "en": "Rs 1260",
-        "as": "Rs ১২৬০"
+        "en": "Rs 5756400/83",
+        "as": "Rs ৫৭৫৬৪০০/৮৩"
       },
       {
-        "en": "Rs 1680",
-        "as": "Rs ১৬৮০"
+        "en": "Rs 7675200/83",
+        "as": "Rs ৭৬৭৫২০০/৮৩"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Cost price = 2800 x (100 - 30) / (100 + 40) = Rs 1400.",
-      "as": "ক্ৰয় মূল্য = ২৮০০ x (১০০ - ৩০) / (১০০ + ৪০) = ১৪০০ টকা।"
-    }
+      "en": "Marked price = 520 x (100 + 23) x 100 / (100 - 17) = Rs 6396000/83.",
+      "as": "লিখা মূল্য = ৫২০ x (১০০ + ২৩) x ১০০ / (১০০ - ১৭) = ৬৩৯৬০০০/৮৩ টকা। শুদ্ধ উত্তৰ: Rs ৬৩৯৬০০০/৮৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_mp_profit"
+    ],
+    "_kind": "disc_mp_profit",
+    "_args": [
+      520,
+      23,
+      17
+    ]
   },
   {
     "id": "discount-050",
     "q": {
-      "en": "An article costing Rs 500 is marked so that after a discount of 20% the trader still gains 20%. Find the marked price.",
-      "as": "৫০০ টকাৰ বস্তু এনেকৈ লিখা হয় যে ২০% ৰেহাইৰ পিছতো ২০% লাভ হয়। লিখা মূল্য নিৰ্ণয় কৰা।"
+      "en": "An article costing Rs 780 is marked so that after a discount of 23% the trader still gains 17%. Find the marked price.",
+      "as": "৭৮০ টকাৰ বস্তু এনেকৈ লিখা হয় যে ২৩% ৰেহাইৰ পিছতো ১৭% লাভ হয়। লিখা মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 82500",
-        "as": "Rs ৮২৫০০"
+        "en": "Rs 912600/7",
+        "as": "Rs ৯১২৬০০/৭"
       },
       {
-        "en": "Rs 75000",
-        "as": "Rs ৭৫০০০"
+        "en": "Rs 9126000/77",
+        "as": "Rs ৯১২৬০০০/৭৭"
       },
       {
-        "en": "Rs 67500",
-        "as": "Rs ৬৭৫০০"
+        "en": "Rs 8213400/77",
+        "as": "Rs ৮২১৩৪০০/৭৭"
       },
       {
-        "en": "Rs 90000",
-        "as": "Rs ৯০০০০"
+        "en": "Rs 10951200/77",
+        "as": "Rs ১০৯৫১২০০/৭৭"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Marked price = 500 x (100 + 20) x 100 / (100 - 20) = Rs 75000.",
-      "as": "লিখা মূল্য = ৫০০ x (১০০ + ২০) x ১০০ / (১০০ - ২০) = ৭৫০০০ টকা।"
-    }
+      "en": "Marked price = 780 x (100 + 17) x 100 / (100 - 23) = Rs 9126000/77.",
+      "as": "লিখা মূল্য = ৭৮০ x (১০০ + ১৭) x ১০০ / (১০০ - ২৩) = ৯১২৬০০০/৭৭ টকা। শুদ্ধ উত্তৰ: Rs ৯১২৬০০০/৭৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_mp_profit"
+    ],
+    "_kind": "disc_mp_profit",
+    "_args": [
+      780,
+      17,
+      23
+    ]
   },
   {
     "id": "discount-051",
     "q": {
-      "en": "An article costing Rs 800 is marked so that after a discount of 20% the trader still gains 25%. Find the marked price.",
-      "as": "৮০০ টকাৰ বস্তু এনেকৈ লিখা হয় যে ২০% ৰেহাইৰ পিছতো ২৫% লাভ হয়। লিখা মূল্য নিৰ্ণয় কৰা।"
+      "en": "An article costing Rs 960 is marked so that after a discount of 19% the trader still gains 28%. Find the marked price.",
+      "as": "৯৬০ টকাৰ বস্তু এনেকৈ লিখা হয় যে ১৯% ৰেহাইৰ পিছতো ২৮% লাভ হয়। লিখা মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 137500",
-        "as": "Rs ১৩৭৫০০"
+        "en": "Rs 4505600/27",
+        "as": "Rs ৪৫০৫৬০০/২৭"
       },
       {
-        "en": "Rs 112500",
-        "as": "Rs ১১২৫০০"
+        "en": "Rs 409600/3",
+        "as": "Rs ৪০৯৬০০/৩"
       },
       {
-        "en": "Rs 125000",
-        "as": "Rs ১২৫০০০"
+        "en": "Rs 4096000/27",
+        "as": "Rs ৪০৯৬০০০/২৭"
       },
       {
-        "en": "Rs 150000",
-        "as": "Rs ১৫০০০০"
+        "en": "Rs 1638400/9",
+        "as": "Rs ১৬৩৮৪০০/৯"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Marked price = 800 x (100 + 25) x 100 / (100 - 20) = Rs 125000.",
-      "as": "লিখা মূল্য = ৮০০ x (১০০ + ২৫) x ১০০ / (১০০ - ২০) = ১২৫০০০ টকা।"
-    }
+      "en": "Marked price = 960 x (100 + 28) x 100 / (100 - 19) = Rs 4096000/27.",
+      "as": "লিখা মূল্য = ৯৬০ x (১০০ + ২৮) x ১০০ / (১০০ - ১৯) = ৪০৯৬০০০/২৭ টকা। শুদ্ধ উত্তৰ: Rs ৪০৯৬০০০/২৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_mp_profit"
+    ],
+    "_kind": "disc_mp_profit",
+    "_args": [
+      960,
+      28,
+      19
+    ]
   },
   {
     "id": "discount-052",
     "q": {
-      "en": "An article costing Rs 1200 is marked so that after a discount of 25% the trader still gains 20%. Find the marked price.",
-      "as": "১২০০ টকাৰ বস্তু এনেকৈ লিখা হয় যে ২৫% ৰেহাইৰ পিছতো ২০% লাভ হয়। লিখা মূল্য নিৰ্ণয় কৰা।"
+      "en": "An article costing Rs 1120 is marked so that after a discount of 28% the trader still gains 19%. Find the marked price.",
+      "as": "১১২০ টকাৰ বস্তু এনেকৈ লিখা হয় যে ২৮% ৰেহাইৰ পিছতো ১৯% লাভ হয়। লিখা মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 211200",
-        "as": "Rs ২১১২০০"
+        "en": "Rs 1832600/9",
+        "as": "Rs ১৮৩২৬০০/৯"
       },
       {
-        "en": "Rs 172800",
-        "as": "Rs ১৭২৮০০"
+        "en": "Rs 166600",
+        "as": "Rs ১৬৬৬০০"
       },
       {
-        "en": "Rs 230400",
-        "as": "Rs ২৩০৪০০"
+        "en": "Rs 666400/3",
+        "as": "Rs ৬৬৬৪০০/৩"
       },
       {
-        "en": "Rs 192000",
-        "as": "Rs ১৯২০০০"
+        "en": "Rs 1666000/9",
+        "as": "Rs ১৬৬৬০০০/৯"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Marked price = 1200 x (100 + 20) x 100 / (100 - 25) = Rs 192000.",
-      "as": "লিখা মূল্য = ১২০০ x (১০০ + ২০) x ১০০ / (১০০ - ২৫) = ১৯২০০০ টকা।"
-    }
+      "en": "Marked price = 1120 x (100 + 19) x 100 / (100 - 28) = Rs 1666000/9.",
+      "as": "লিখা মূল্য = ১১২০ x (১০০ + ১৯) x ১০০ / (১০০ - ২৮) = ১৬৬৬০০০/৯ টকা। শুদ্ধ উত্তৰ: Rs ১৬৬৬০০০/৯।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_mp_profit"
+    ],
+    "_kind": "disc_mp_profit",
+    "_args": [
+      1120,
+      19,
+      28
+    ]
   },
   {
     "id": "discount-053",
     "q": {
-      "en": "An article costing Rs 640 is marked so that after a discount of 20% the trader still gains 25%. Find the marked price.",
-      "as": "৬৪০ টকাৰ বস্তু এনেকৈ লিখা হয় যে ২০% ৰেহাইৰ পিছতো ২৫% লাভ হয়। লিখা মূল্য নিৰ্ণয় কৰা।"
+      "en": "An article costing Rs 640 is marked so that after a discount of 37% the trader still gains 42%. Find the marked price.",
+      "as": "৬৪০ টকাৰ বস্তু এনেকৈ লিখা হয় যে ৩৭% ৰেহাইৰ পিছতো ৪২% লাভ হয়। লিখা মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 110000",
-        "as": "Rs ১১০০০০"
+        "en": "Rs 9996800/63",
+        "as": "Rs ৯৯৯৬৮০০/৬৩"
       },
       {
-        "en": "Rs 90000",
-        "as": "Rs ৯০০০০"
+        "en": "Rs 908800/7",
+        "as": "Rs ৯০৮৮০০/৭"
       },
       {
-        "en": "Rs 100000",
-        "as": "Rs ১০০০০০"
+        "en": "Rs 9088000/63",
+        "as": "Rs ৯০৮৮০০০/৬৩"
       },
       {
-        "en": "Rs 120000",
-        "as": "Rs ১২০০০০"
+        "en": "Rs 3635200/21",
+        "as": "Rs ৩৬৩৫২০০/২১"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Marked price = 640 x (100 + 25) x 100 / (100 - 20) = Rs 100000.",
-      "as": "লিখা মূল্য = ৬৪০ x (১০০ + ২৫) x ১০০ / (১০০ - ২০) = ১০০০০০ টকা।"
-    }
+      "en": "Marked price = 640 x (100 + 42) x 100 / (100 - 37) = Rs 9088000/63.",
+      "as": "লিখা মূল্য = ৬৪০ x (১০০ + ৪২) x ১০০ / (১০০ - ৩৭) = ৯০৮৮০০০/৬৩ টকা। শুদ্ধ উত্তৰ: Rs ৯০৮৮০০০/৬৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_mp_profit"
+    ],
+    "_kind": "disc_mp_profit",
+    "_args": [
+      640,
+      42,
+      37
+    ]
   },
   {
     "id": "discount-054",
     "q": {
-      "en": "An article costing Rs 750 is marked so that after a discount of 25% the trader still gains 20%. Find the marked price.",
-      "as": "৭৫০ টকাৰ বস্তু এনেকৈ লিখা হয় যে ২৫% ৰেহাইৰ পিছতো ২০% লাভ হয়। লিখা মূল্য নিৰ্ণয় কৰা।"
+      "en": "An article costing Rs 880 is marked so that after a discount of 42% the trader still gains 56%. Find the marked price.",
+      "as": "৮৮০ টকাৰ বস্তু এনেকৈ লিখা হয় যে ৪২% ৰেহাইৰ পিছতো ৫৬% লাভ হয়। লিখা মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 132000",
-        "as": "Rs ১৩২০০০"
+        "en": "Rs 7550400/29",
+        "as": "Rs ৭৫৫০৪০০/২৯"
       },
       {
-        "en": "Rs 108000",
-        "as": "Rs ১০৮০০০"
+        "en": "Rs 6177600/29",
+        "as": "Rs ৬১৭৭৬০০/২৯"
       },
       {
-        "en": "Rs 144000",
-        "as": "Rs ১৪৪০০০"
+        "en": "Rs 8236800/29",
+        "as": "Rs ৮২৩৬৮০০/২৯"
       },
       {
-        "en": "Rs 120000",
-        "as": "Rs ১২০০০০"
+        "en": "Rs 6864000/29",
+        "as": "Rs ৬৮৬৪০০০/২৯"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Marked price = 750 x (100 + 20) x 100 / (100 - 25) = Rs 120000.",
-      "as": "লিখা মূল্য = ৭৫০ x (১০০ + ২০) x ১০০ / (১০০ - ২৫) = ১২০০০০ টকা।"
-    }
+      "en": "Marked price = 880 x (100 + 56) x 100 / (100 - 42) = Rs 6864000/29.",
+      "as": "লিখা মূল্য = ৮৮০ x (১০০ + ৫৬) x ১০০ / (১০০ - ৪২) = ৬৮৬৪০০০/২৯ টকা। শুদ্ধ উত্তৰ: Rs ৬৮৬৪০০০/২৯।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_mp_profit"
+    ],
+    "_kind": "disc_mp_profit",
+    "_args": [
+      880,
+      56,
+      42
+    ]
   },
   {
     "id": "discount-055",
     "q": {
-      "en": "An article costing Rs 1000 is marked so that after a discount of 20% the trader still gains 20%. Find the marked price.",
-      "as": "১০০০ টকাৰ বস্তু এনেকৈ লিখা হয় যে ২০% ৰেহাইৰ পিছতো ২০% লাভ হয়। লিখা মূল্য নিৰ্ণয় কৰা।"
+      "en": "Three successive discounts of 17%, 23% and 19% are allowed. Find the net discount percentage.",
+      "as": "১৭%, ২৩% আৰু ১৯% ৰ তিনিটা ক্ৰমিক ৰেহাই দিয়া হয়। মুঠ ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 150000",
-        "as": "Rs ১৫০০০০"
+        "en": "48.2329%",
+        "as": "৪৮.২৩২৯%"
       },
       {
-        "en": "Rs 165000",
-        "as": "Rs ১৬৫০০০"
+        "en": "49.2329%",
+        "as": "৪৯.২৩২৯%"
       },
       {
-        "en": "Rs 135000",
-        "as": "Rs ১৩৫০০০"
+        "en": "47.2329%",
+        "as": "৪৭.২৩২৯%"
       },
       {
-        "en": "Rs 180000",
-        "as": "Rs ১৮০০০০"
+        "en": "50.2329%",
+        "as": "৫০.২৩২৯%"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Marked price = 1000 x (100 + 20) x 100 / (100 - 20) = Rs 150000.",
-      "as": "লিখা মূল্য = ১০০০ x (১০০ + ২০) x ১০০ / (১০০ - ২০) = ১৫০০০০ টকা।"
-    }
+      "en": "Net discount = 100 - (100 - 17)(100 - 23)(100 - 19)/10000 = 48.2329%.",
+      "as": "মুঠ ৰেহাই = ১০০ - (১০০ - ১৭)(১০০ - ২৩)(১০০ - ১৯)/১০০০০ = ৪৮.২৩২৯%। শুদ্ধ উত্তৰ: ৪৮.২৩২৯%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_three"
+    ],
+    "_kind": "disc_three",
+    "_args": [
+      17,
+      23,
+      19
+    ]
   },
   {
     "id": "discount-056",
     "q": {
-      "en": "Three successive discounts of 10%, 20% and 25% are allowed. Find the net discount percentage.",
-      "as": "১০%, ২০% আৰু ২৫% ৰ তিনিটা ক্ৰমিক ৰেহাই দিয়া হয়। মুঠ ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "Three successive discounts of 23%, 17% and 28% are allowed. Find the net discount percentage.",
+      "as": "২৩%, ১৭% আৰু ২৮% ৰ তিনিটা ক্ৰমিক ৰেহাই দিয়া হয়। মুঠ ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "47%",
-        "as": "৪৭%"
+        "en": "54.9848%",
+        "as": "৫৪.৯৮৪৮%"
       },
       {
-        "en": "46%",
-        "as": "৪৬%"
+        "en": "53.9848%",
+        "as": "৫৩.৯৮৪৮%"
       },
       {
-        "en": "45%",
-        "as": "৪৫%"
+        "en": "52.9848%",
+        "as": "৫২.৯৮৪৮%"
       },
       {
-        "en": "48%",
-        "as": "৪৮%"
+        "en": "55.9848%",
+        "as": "৫৫.৯৮৪৮%"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Net discount = 100 - (100 - 10)(100 - 20)(100 - 25)/10000 = 46%.",
-      "as": "মুঠ ৰেহাই = ১০০ - (১০০ - ১০)(১০০ - ২০)(১০০ - ২৫)/১০০০০ = ৪৬%।"
-    }
+      "en": "Net discount = 100 - (100 - 23)(100 - 17)(100 - 28)/10000 = 53.9848%.",
+      "as": "মুঠ ৰেহাই = ১০০ - (১০০ - ২৩)(১০০ - ১৭)(১০০ - ২৮)/১০০০০ = ৫৩.৯৮৪৮%। শুদ্ধ উত্তৰ: ৫৩.৯৮৪৮%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_three"
+    ],
+    "_kind": "disc_three",
+    "_args": [
+      23,
+      17,
+      28
+    ]
   },
   {
     "id": "discount-057",
     "q": {
-      "en": "Three successive discounts of 20%, 10% and 25% are allowed. Find the net discount percentage.",
-      "as": "২০%, ১০% আৰু ২৫% ৰ তিনিটা ক্ৰমিক ৰেহাই দিয়া হয়। মুঠ ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "Three successive discounts of 28%, 19% and 17% are allowed. Find the net discount percentage.",
+      "as": "২৮%, ১৯% আৰু ১৭% ৰ তিনিটা ক্ৰমিক ৰেহাই দিয়া হয়। মুঠ ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "47%",
-        "as": "৪৭%"
+        "en": "52.5944%",
+        "as": "৫২.৫৯৪৪%"
       },
       {
-        "en": "45%",
-        "as": "৪৫%"
+        "en": "50.5944%",
+        "as": "৫০.৫৯৪৪%"
       },
       {
-        "en": "48%",
-        "as": "৪৮%"
+        "en": "53.5944%",
+        "as": "৫৩.৫৯৪৪%"
       },
       {
-        "en": "46%",
-        "as": "৪৬%"
+        "en": "51.5944%",
+        "as": "৫১.৫৯৪৪%"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Net discount = 100 - (100 - 20)(100 - 10)(100 - 25)/10000 = 46%.",
-      "as": "মুঠ ৰেহাই = ১০০ - (১০০ - ২০)(১০০ - ১০)(১০০ - ২৫)/১০০০০ = ৪৬%।"
-    }
+      "en": "Net discount = 100 - (100 - 28)(100 - 19)(100 - 17)/10000 = 51.5944%.",
+      "as": "মুঠ ৰেহাই = ১০০ - (১০০ - ২৮)(১০০ - ১৯)(১০০ - ১৭)/১০০০০ = ৫১.৫৯৪৪%। শুদ্ধ উত্তৰ: ৫১.৫৯৪৪%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_three"
+    ],
+    "_kind": "disc_three",
+    "_args": [
+      28,
+      19,
+      17
+    ]
   },
   {
     "id": "discount-058",
     "q": {
-      "en": "Three successive discounts of 25%, 20% and 10% are allowed. Find the net discount percentage.",
-      "as": "২৫%, ২০% আৰু ১০% ৰ তিনিটা ক্ৰমিক ৰেহাই দিয়া হয়। মুঠ ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "Three successive discounts of 37%, 14% and 23% are allowed. Find the net discount percentage.",
+      "as": "৩৭%, ১৪% আৰু ২৩% ৰ তিনিটা ক্ৰমিক ৰেহাই দিয়া হয়। মুঠ ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "46%",
-        "as": "৪৬%"
+        "en": "58.2814%",
+        "as": "৫৮.২৮১৪%"
       },
       {
-        "en": "47%",
-        "as": "৪৭%"
+        "en": "59.2814%",
+        "as": "৫৯.২৮১৪%"
       },
       {
-        "en": "45%",
-        "as": "৪৫%"
+        "en": "57.2814%",
+        "as": "৫৭.২৮১৪%"
       },
       {
-        "en": "48%",
-        "as": "৪৮%"
+        "en": "60.2814%",
+        "as": "৬০.২৮১৪%"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Net discount = 100 - (100 - 25)(100 - 20)(100 - 10)/10000 = 46%.",
-      "as": "মুঠ ৰেহাই = ১০০ - (১০০ - ২৫)(১০০ - ২০)(১০০ - ১০)/১০০০০ = ৪৬%।"
-    }
+      "en": "Net discount = 100 - (100 - 37)(100 - 14)(100 - 23)/10000 = 58.2814%.",
+      "as": "মুঠ ৰেহাই = ১০০ - (১০০ - ৩৭)(১০০ - ১৪)(১০০ - ২৩)/১০০০০ = ৫৮.২৮১৪%। শুদ্ধ উত্তৰ: ৫৮.২৮১৪%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_three"
+    ],
+    "_kind": "disc_three",
+    "_args": [
+      37,
+      14,
+      23
+    ]
   },
   {
     "id": "discount-059",
     "q": {
-      "en": "Three successive discounts of 30%, 10% and 20% are allowed. Find the net discount percentage.",
-      "as": "৩০%, ১০% আৰু ২০% ৰ তিনিটা ক্ৰমিক ৰেহাই দিয়া হয়। মুঠ ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "Three successive discounts of 42%, 16% and 19% are allowed. Find the net discount percentage.",
+      "as": "৪২%, ১৬% আৰু ১৯% ৰ তিনিটা ক্ৰমিক ৰেহাই দিয়া হয়। মুঠ ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "50.6%",
-        "as": "৫০.৬%"
+        "en": "61.5368%",
+        "as": "৬১.৫৩৬৮%"
       },
       {
-        "en": "49.6%",
-        "as": "৪৯.৬%"
+        "en": "60.5368%",
+        "as": "৬০.৫৩৬৮%"
       },
       {
-        "en": "48.6%",
-        "as": "৪৮.৬%"
+        "en": "59.5368%",
+        "as": "৫৯.৫৩৬৮%"
       },
       {
-        "en": "51.6%",
-        "as": "৫১.৬%"
+        "en": "62.5368%",
+        "as": "৬২.৫৩৬৮%"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Net discount = 100 - (100 - 30)(100 - 10)(100 - 20)/10000 = 49.6%.",
-      "as": "মুঠ ৰেহাই = ১০০ - (১০০ - ৩০)(১০০ - ১০)(১০০ - ২০)/১০০০০ = ৪৯.৬%।"
-    }
+      "en": "Net discount = 100 - (100 - 42)(100 - 16)(100 - 19)/10000 = 60.5368%.",
+      "as": "মুঠ ৰেহাই = ১০০ - (১০০ - ৪২)(১০০ - ১৬)(১০০ - ১৯)/১০০০০ = ৬০.৫৩৬৮%। শুদ্ধ উত্তৰ: ৬০.৫৩৬৮%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_three"
+    ],
+    "_kind": "disc_three",
+    "_args": [
+      42,
+      16,
+      19
+    ]
   },
   {
     "id": "discount-060",
     "q": {
-      "en": "Three successive discounts of 20%, 20% and 20% are allowed. Find the net discount percentage.",
-      "as": "২০%, ২০% আৰু ২০% ৰ তিনিটা ক্ৰমিক ৰেহাই দিয়া হয়। মুঠ ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "Three successive discounts of 19%, 28% and 37% are allowed. Find the net discount percentage.",
+      "as": "১৯%, ২৮% আৰু ৩৭% ৰ তিনিটা ক্ৰমিক ৰেহাই দিয়া হয়। মুঠ ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "49.8%",
-        "as": "৪৯.৮%"
+        "en": "64.2584%",
+        "as": "৬৪.২৫৮৪%"
       },
       {
-        "en": "47.8%",
-        "as": "৪৭.৮%"
+        "en": "62.2584%",
+        "as": "৬২.২৫৮৪%"
       },
       {
-        "en": "48.8%",
-        "as": "৪৮.৮%"
+        "en": "63.2584%",
+        "as": "৬৩.২৫৮৪%"
       },
       {
-        "en": "50.8%",
-        "as": "৫০.৮%"
+        "en": "65.2584%",
+        "as": "৬৫.২৫৮৪%"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Net discount = 100 - (100 - 20)(100 - 20)(100 - 20)/10000 = 48.8%.",
-      "as": "মুঠ ৰেহাই = ১০০ - (১০০ - ২০)(১০০ - ২০)(১০০ - ২০)/১০০০০ = ৪৮.৮%।"
-    }
+      "en": "Net discount = 100 - (100 - 19)(100 - 28)(100 - 37)/10000 = 63.2584%.",
+      "as": "মুঠ ৰেহাই = ১০০ - (১০০ - ১৯)(১০০ - ২৮)(১০০ - ৩৭)/১০০০০ = ৬৩.২৫৮৪%। শুদ্ধ উত্তৰ: ৬৩.২৫৮৪%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_three"
+    ],
+    "_kind": "disc_three",
+    "_args": [
+      19,
+      28,
+      37
+    ]
   },
   {
     "id": "discount-061",
     "q": {
-      "en": "Three successive discounts of 40%, 10% and 10% are allowed. Find the net discount percentage.",
-      "as": "৪০%, ১০% আৰু ১০% ৰ তিনিটা ক্ৰমিক ৰেহাই দিয়া হয়। মুঠ ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "A shop offers either a single discount of 37% or two successive discounts of 23% and 17%. Find the net discount in the successive scheme.",
+      "as": "এখন দোকানে ৩৭% এটা ৰেহাই বা ২৩% আৰু ১৭% ৰ দুটা ক্ৰমিক ৰেহাইৰ ভিতৰত এটা দিয়ে। ক্ৰমিক আঁচনিত মুঠ ৰেহাই নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "52.4%",
-        "as": "৫২.৪%"
+        "en": "37.09%",
+        "as": "৩৭.০৯%"
       },
       {
-        "en": "51.4%",
-        "as": "৫১.৪%"
+        "en": "36.09%",
+        "as": "৩৬.০৯%"
       },
       {
-        "en": "50.4%",
-        "as": "৫০.৪%"
+        "en": "35.09%",
+        "as": "৩৫.০৯%"
       },
       {
-        "en": "53.4%",
-        "as": "৫৩.৪%"
+        "en": "38.09%",
+        "as": "৩৮.০৯%"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Net discount = 100 - (100 - 40)(100 - 10)(100 - 10)/10000 = 51.4%.",
-      "as": "মুঠ ৰেহাই = ১০০ - (১০০ - ৪০)(১০০ - ১০)(১০০ - ১০)/১০০০০ = ৫১.৪%।"
-    }
+      "en": "Successive net = 100 - (100 - 23)(100 - 17)/100 = 36.09%.",
+      "as": "ক্ৰমিক মুঠ = ১০০ - (১০০ - ২৩)(১০০ - ১৭)/১০০ = ৩৬.০৯%। শুদ্ধ উত্তৰ: ৩৬.০৯%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_succ"
+    ],
+    "_kind": "disc_succ",
+    "_args": [
+      23,
+      17
+    ]
   },
   {
     "id": "discount-062",
     "q": {
-      "en": "A shop offers either a single discount of 30% or two successive discounts of 20% and 10%. Find the net discount in the successive scheme.",
-      "as": "এখন দোকানে ৩০% এটা ৰেহাই বা ২০% আৰু ১০% ৰ দুটা ক্ৰমিক ৰেহাইৰ ভিতৰত এটা দিয়ে। ক্ৰমিক আঁচনিত মুঠ ৰেহাই নিৰ্ণয় কৰা।"
+      "en": "A shop offers either a single discount of 42% or two successive discounts of 28% and 19%. Find the net discount in the successive scheme.",
+      "as": "এখন দোকানে ৪২% এটা ৰেহাই বা ২৮% আৰু ১৯% ৰ দুটা ক্ৰমিক ৰেহাইৰ ভিতৰত এটা দিয়ে। ক্ৰমিক আঁচনিত মুঠ ৰেহাই নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "29%",
-        "as": "২৯%"
+        "en": "42.68%",
+        "as": "৪২.৬৮%"
       },
       {
-        "en": "27%",
-        "as": "২৭%"
+        "en": "40.68%",
+        "as": "৪০.৬৮%"
       },
       {
-        "en": "28%",
-        "as": "২৮%"
+        "en": "41.68%",
+        "as": "৪১.৬৮%"
       },
       {
-        "en": "30%",
-        "as": "৩০%"
+        "en": "43.68%",
+        "as": "৪৩.৬৮%"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Successive net = 100 - (100 - 20)(100 - 10)/100 = 28%.",
-      "as": "ক্ৰমিক মুঠ = ১০০ - (১০০ - ২০)(১০০ - ১০)/১০০ = ২৮%।"
-    }
+      "en": "Successive net = 100 - (100 - 28)(100 - 19)/100 = 41.68%.",
+      "as": "ক্ৰমিক মুঠ = ১০০ - (১০০ - ২৮)(১০০ - ১৯)/১০০ = ৪১.৬৮%। শুদ্ধ উত্তৰ: ৪১.৬৮%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_succ"
+    ],
+    "_kind": "disc_succ",
+    "_args": [
+      28,
+      19
+    ]
   },
   {
     "id": "discount-063",
     "q": {
-      "en": "A shop offers either a single discount of 40% or two successive discounts of 25% and 20%. Find the net discount in the successive scheme.",
-      "as": "এখন দোকানে ৪০% এটা ৰেহাই বা ২৫% আৰু ২০% ৰ দুটা ক্ৰমিক ৰেহাইৰ ভিতৰত এটা দিয়ে। ক্ৰমিক আঁচনিত মুঠ ৰেহাই নিৰ্ণয় কৰা।"
+      "en": "A shop offers either a single discount of 28% or two successive discounts of 17% and 23%. Find the net discount in the successive scheme.",
+      "as": "এখন দোকানে ২৮% এটা ৰেহাই বা ১৭% আৰু ২৩% ৰ দুটা ক্ৰমিক ৰেহাইৰ ভিতৰত এটা দিয়ে। ক্ৰমিক আঁচনিত মুঠ ৰেহাই নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "41%",
-        "as": "৪১%"
+        "en": "37.09%",
+        "as": "৩৭.০৯%"
       },
       {
-        "en": "39%",
-        "as": "৩৯%"
+        "en": "35.09%",
+        "as": "৩৫.০৯%"
       },
       {
-        "en": "42%",
-        "as": "৪২%"
+        "en": "38.09%",
+        "as": "৩৮.০৯%"
       },
       {
-        "en": "40%",
-        "as": "৪০%"
+        "en": "36.09%",
+        "as": "৩৬.০৯%"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Successive net = 100 - (100 - 25)(100 - 20)/100 = 40%.",
-      "as": "ক্ৰমিক মুঠ = ১০০ - (১০০ - ২৫)(১০০ - ২০)/১০০ = ৪০%।"
-    }
+      "en": "Successive net = 100 - (100 - 17)(100 - 23)/100 = 36.09%.",
+      "as": "ক্ৰমিক মুঠ = ১০০ - (১০০ - ১৭)(১০০ - ২৩)/১০০ = ৩৬.০৯%। শুদ্ধ উত্তৰ: ৩৬.০৯%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_succ"
+    ],
+    "_kind": "disc_succ",
+    "_args": [
+      17,
+      23
+    ]
   },
   {
     "id": "discount-064",
     "q": {
-      "en": "A shop offers either a single discount of 25% or two successive discounts of 15% and 20%. Find the net discount in the successive scheme.",
-      "as": "এখন দোকানে ২৫% এটা ৰেহাই বা ১৫% আৰু ২০% ৰ দুটা ক্ৰমিক ৰেহাইৰ ভিতৰত এটা দিয়ে। ক্ৰমিক আঁচনিত মুঠ ৰেহাই নিৰ্ণয় কৰা।"
+      "en": "A shop offers either a single discount of 35% or two successive discounts of 19% and 28%. Find the net discount in the successive scheme.",
+      "as": "এখন দোকানে ৩৫% এটা ৰেহাই বা ১৯% আৰু ২৮% ৰ দুটা ক্ৰমিক ৰেহাইৰ ভিতৰত এটা দিয়ে। ক্ৰমিক আঁচনিত মুঠ ৰেহাই নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "32%",
-        "as": "৩২%"
+        "en": "41.68%",
+        "as": "৪১.৬৮%"
       },
       {
-        "en": "33%",
-        "as": "৩৩%"
+        "en": "42.68%",
+        "as": "৪২.৬৮%"
       },
       {
-        "en": "31%",
-        "as": "৩১%"
+        "en": "40.68%",
+        "as": "৪০.৬৮%"
       },
       {
-        "en": "34%",
-        "as": "৩৪%"
+        "en": "43.68%",
+        "as": "৪৩.৬৮%"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Successive net = 100 - (100 - 15)(100 - 20)/100 = 32%.",
-      "as": "ক্ৰমিক মুঠ = ১০০ - (১০০ - ১৫)(১০০ - ২০)/১০০ = ৩২%।"
-    }
+      "en": "Successive net = 100 - (100 - 19)(100 - 28)/100 = 41.68%.",
+      "as": "ক্ৰমিক মুঠ = ১০০ - (১০০ - ১৯)(১০০ - ২৮)/১০০ = ৪১.৬৮%। শুদ্ধ উত্তৰ: ৪১.৬৮%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_succ"
+    ],
+    "_kind": "disc_succ",
+    "_args": [
+      19,
+      28
+    ]
   },
   {
     "id": "discount-065",
     "q": {
-      "en": "A shop offers either a single discount of 35% or two successive discounts of 20% and 15%. Find the net discount in the successive scheme.",
-      "as": "এখন দোকানে ৩৫% এটা ৰেহাই বা ২০% আৰু ১৫% ৰ দুটা ক্ৰমিক ৰেহাইৰ ভিতৰত এটা দিয়ে। ক্ৰমিক আঁচনিত মুঠ ৰেহাই নিৰ্ণয় কৰা।"
+      "en": "A shop offers either a single discount of 50% or two successive discounts of 37% and 14%. Find the net discount in the successive scheme.",
+      "as": "এখন দোকানে ৫০% এটা ৰেহাই বা ৩৭% আৰু ১৪% ৰ দুটা ক্ৰমিক ৰেহাইৰ ভিতৰত এটা দিয়ে। ক্ৰমিক আঁচনিত মুঠ ৰেহাই নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "32%",
-        "as": "৩২%"
+        "en": "45.82%",
+        "as": "৪৫.৮২%"
       },
       {
-        "en": "33%",
-        "as": "৩৩%"
+        "en": "46.82%",
+        "as": "৪৬.৮২%"
       },
       {
-        "en": "31%",
-        "as": "৩১%"
+        "en": "44.82%",
+        "as": "৪৪.৮২%"
       },
       {
-        "en": "34%",
-        "as": "৩৪%"
+        "en": "47.82%",
+        "as": "৪৭.৮২%"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Successive net = 100 - (100 - 20)(100 - 15)/100 = 32%.",
-      "as": "ক্ৰমিক মুঠ = ১০০ - (১০০ - ২০)(১০০ - ১৫)/১০০ = ৩২%।"
-    }
+      "en": "Successive net = 100 - (100 - 37)(100 - 14)/100 = 45.82%.",
+      "as": "ক্ৰমিক মুঠ = ১০০ - (১০০ - ৩৭)(১০০ - ১৪)/১০০ = ৪৫.৮২%। শুদ্ধ উত্তৰ: ৪৫.৮২%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_succ"
+    ],
+    "_kind": "disc_succ",
+    "_args": [
+      37,
+      14
+    ]
   },
   {
     "id": "discount-066",
     "q": {
-      "en": "A shop offers either a single discount of 50% or two successive discounts of 30% and 20%. Find the net discount in the successive scheme.",
-      "as": "এখন দোকানে ৫০% এটা ৰেহাই বা ৩০% আৰু ২০% ৰ দুটা ক্ৰমিক ৰেহাইৰ ভিতৰত এটা দিয়ে। ক্ৰমিক আঁচনিত মুঠ ৰেহাই নিৰ্ণয় কৰা।"
+      "en": "A shop offers either a single discount of 23% or two successive discounts of 19% and 17%. Find the net discount in the successive scheme.",
+      "as": "এখন দোকানে ২৩% এটা ৰেহাই বা ১৯% আৰু ১৭% ৰ দুটা ক্ৰমিক ৰেহাইৰ ভিতৰত এটা দিয়ে। ক্ৰমিক আঁচনিত মুঠ ৰেহাই নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "45%",
-        "as": "৪৫%"
+        "en": "33.77%",
+        "as": "৩৩.৭৭%"
       },
       {
-        "en": "44%",
-        "as": "৪৪%"
+        "en": "32.77%",
+        "as": "৩২.৭৭%"
       },
       {
-        "en": "43%",
-        "as": "৪৩%"
+        "en": "31.77%",
+        "as": "৩১.৭৭%"
       },
       {
-        "en": "46%",
-        "as": "৪৬%"
+        "en": "34.77%",
+        "as": "৩৪.৭৭%"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Successive net = 100 - (100 - 30)(100 - 20)/100 = 44%.",
-      "as": "ক্ৰমিক মুঠ = ১০০ - (১০০ - ৩০)(১০০ - ২০)/১০০ = ৪৪%।"
-    }
+      "en": "Successive net = 100 - (100 - 19)(100 - 17)/100 = 32.77%.",
+      "as": "ক্ৰমিক মুঠ = ১০০ - (১০০ - ১৯)(১০০ - ১৭)/১০০ = ৩২.৭৭%। শুদ্ধ উত্তৰ: ৩২.৭৭%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_succ"
+    ],
+    "_kind": "disc_succ",
+    "_args": [
+      19,
+      17
+    ]
   },
   {
     "id": "discount-067",
-    "q": {
-      "en": "A shop offers either a single discount of 20% or two successive discounts of 10% and 15%. Find the net discount in the successive scheme.",
-      "as": "এখন দোকানে ২০% এটা ৰেহাই বা ১০% আৰু ১৫% ৰ দুটা ক্ৰমিক ৰেহাইৰ ভিতৰত এটা দিয়ে। ক্ৰমিক আঁচনিত মুঠ ৰেহাই নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "24.5%",
-        "as": "২৪.৫%"
-      },
-      {
-        "en": "22.5%",
-        "as": "২২.৫%"
-      },
-      {
-        "en": "23.5%",
-        "as": "২৩.৫%"
-      },
-      {
-        "en": "25.5%",
-        "as": "২৫.৫%"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Successive net = 100 - (100 - 10)(100 - 15)/100 = 23.5%.",
-      "as": "ক্ৰমিক মুঠ = ১০০ - (১০০ - ১০)(১০০ - ১৫)/১০০ = ২৩.৫%।"
-    }
-  },
-  {
-    "id": "discount-068",
     "q": {
       "en": "A shopkeeper offers 1 articles free with every 4 articles bought. Find the discount percentage.",
       "as": "এজন দোকানীয়ে ৪ টা বস্তু কিনিলে ১ টা বিনামূলীয়া দিয়ে। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
@@ -2025,22 +2745,33 @@
         "as": "১৯%"
       },
       {
-        "en": "22%",
-        "as": "২২%"
-      },
-      {
         "en": "20%",
         "as": "২০%"
+      },
+      {
+        "en": "22%",
+        "as": "২২%"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
       "en": "Discount % = 1 / (4 + 1) x 100 = 20%.",
-      "as": "ৰেহাই % = ১ / (৪ + ১) x ১০০ = ২০%।"
-    }
+      "as": "ৰেহাই % = ১ / (৪ + ১) x ১০০ = ২০%। শুদ্ধ উত্তৰ: ২০%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_free"
+    ],
+    "_kind": "disc_free",
+    "_args": [
+      4,
+      1
+    ]
   },
   {
-    "id": "discount-069",
+    "id": "discount-068",
     "q": {
       "en": "A shopkeeper offers 1 articles free with every 3 articles bought. Find the discount percentage.",
       "as": "এজন দোকানীয়ে ৩ টা বস্তু কিনিলে ১ টা বিনামূলীয়া দিয়ে। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
@@ -2055,22 +2786,33 @@
         "as": "২৪%"
       },
       {
-        "en": "25%",
-        "as": "২৫%"
-      },
-      {
         "en": "27%",
         "as": "২৭%"
+      },
+      {
+        "en": "25%",
+        "as": "২৫%"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
       "en": "Discount % = 1 / (3 + 1) x 100 = 25%.",
-      "as": "ৰেহাই % = ১ / (৩ + ১) x ১০০ = ২৫%।"
-    }
+      "as": "ৰেহাই % = ১ / (৩ + ১) x ১০০ = ২৫%। শুদ্ধ উত্তৰ: ২৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_free"
+    ],
+    "_kind": "disc_free",
+    "_args": [
+      3,
+      1
+    ]
   },
   {
-    "id": "discount-070",
+    "id": "discount-069",
     "q": {
       "en": "A shopkeeper offers 1 articles free with every 9 articles bought. Find the discount percentage.",
       "as": "এজন দোকানীয়ে ৯ টা বস্তু কিনিলে ১ টা বিনামূলীয়া দিয়ে। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
@@ -2085,31 +2827,38 @@
         "as": "৯%"
       },
       {
-        "en": "12%",
-        "as": "১২%"
-      },
-      {
         "en": "10%",
         "as": "১০%"
+      },
+      {
+        "en": "12%",
+        "as": "১২%"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
       "en": "Discount % = 1 / (9 + 1) x 100 = 10%.",
-      "as": "ৰেহাই % = ১ / (৯ + ১) x ১০০ = ১০%।"
-    }
+      "as": "ৰেহাই % = ১ / (৯ + ১) x ১০০ = ১০%। শুদ্ধ উত্তৰ: ১০%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_free"
+    ],
+    "_kind": "disc_free",
+    "_args": [
+      9,
+      1
+    ]
   },
   {
-    "id": "discount-071",
+    "id": "discount-070",
     "q": {
       "en": "A shopkeeper offers 2 articles free with every 8 articles bought. Find the discount percentage.",
       "as": "এজন দোকানীয়ে ৮ টা বস্তু কিনিলে ২ টা বিনামূলীয়া দিয়ে। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
-      {
-        "en": "20%",
-        "as": "২০%"
-      },
       {
         "en": "21%",
         "as": "২১%"
@@ -2121,28 +2870,43 @@
       {
         "en": "22%",
         "as": "২২%"
+      },
+      {
+        "en": "20%",
+        "as": "২০%"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
       "en": "Discount % = 2 / (8 + 2) x 100 = 20%.",
-      "as": "ৰেহাই % = ২ / (৮ + ২) x ১০০ = ২০%।"
-    }
+      "as": "ৰেহাই % = ২ / (৮ + ২) x ১০০ = ২০%। শুদ্ধ উত্তৰ: ২০%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_free"
+    ],
+    "_kind": "disc_free",
+    "_args": [
+      8,
+      2
+    ]
   },
   {
-    "id": "discount-072",
+    "id": "discount-071",
     "q": {
       "en": "A shopkeeper offers 3 articles free with every 7 articles bought. Find the discount percentage.",
       "as": "এজন দোকানীয়ে ৭ টা বস্তু কিনিলে ৩ টা বিনামূলীয়া দিয়ে। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "31%",
-        "as": "৩১%"
-      },
-      {
         "en": "30%",
         "as": "৩০%"
+      },
+      {
+        "en": "31%",
+        "as": "৩১%"
       },
       {
         "en": "29%",
@@ -2153,14 +2917,25 @@
         "as": "৩২%"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
       "en": "Discount % = 3 / (7 + 3) x 100 = 30%.",
-      "as": "ৰেহাই % = ৩ / (৭ + ৩) x ১০০ = ৩০%।"
-    }
+      "as": "ৰেহাই % = ৩ / (৭ + ৩) x ১০০ = ৩০%। শুদ্ধ উত্তৰ: ৩০%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_free"
+    ],
+    "_kind": "disc_free",
+    "_args": [
+      7,
+      3
+    ]
   },
   {
-    "id": "discount-073",
+    "id": "discount-072",
     "q": {
       "en": "A shopkeeper offers 5 articles free with every 15 articles bought. Find the discount percentage.",
       "as": "এজন দোকানীয়ে ১৫ টা বস্তু কিনিলে ৫ টা বিনামূলীয়া দিয়ে। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
@@ -2171,656 +2946,793 @@
         "as": "২৬%"
       },
       {
+        "en": "25%",
+        "as": "২৫%"
+      },
+      {
         "en": "24%",
         "as": "২৪%"
       },
       {
         "en": "27%",
         "as": "২৭%"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Discount % = 5 / (15 + 5) x 100 = 25%.",
+      "as": "ৰেহাই % = ৫ / (১৫ + ৫) x ১০০ = ২৫%। শুদ্ধ উত্তৰ: ২৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_free"
+    ],
+    "_kind": "disc_free",
+    "_args": [
+      15,
+      5
+    ]
+  },
+  {
+    "id": "discount-073",
+    "q": {
+      "en": "The marked price is Rs 1240. A discount of 17% is given, then 23% tax is added. Find the final price.",
+      "as": "লিখা মূল্য ১২৪০ টকা। ১৭% ৰেহাইৰ পিছত ২৩% কৰ যোগ হয়। চূড়ান্ত মূল্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 1392.5076",
+        "as": "Rs ১৩৯২.৫০৭৬"
       },
       {
-        "en": "25%",
-        "as": "২৫%"
+        "en": "Rs 1139.3244",
+        "as": "Rs ১১৩৯.৩২৪৪"
+      },
+      {
+        "en": "Rs 1519.0992",
+        "as": "Rs ১৫১৯.০৯৯২"
+      },
+      {
+        "en": "Rs 1265.916",
+        "as": "Rs ১২৬৫.৯১৬"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Discount % = 5 / (15 + 5) x 100 = 25%.",
-      "as": "ৰেহাই % = ৫ / (১৫ + ৫) x ১০০ = ২৫%।"
-    }
+      "en": "Final price = 1240 x (100 - 17)/100 x (100 + 23)/100 = Rs 1265.916.",
+      "as": "চূড়ান্ত মূল্য = ১২৪০ x (১০০ - ১৭)/১০০ x (১০০ + ২৩)/১০০ = ১২৬৫.৯১৬ টকা। শুদ্ধ উত্তৰ: Rs ১২৬৫.৯১৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_tax"
+    ],
+    "_kind": "disc_tax",
+    "_args": [
+      1240,
+      17,
+      23
+    ]
   },
   {
     "id": "discount-074",
     "q": {
-      "en": "The marked price is Rs 1000. A discount of 20% is given, then 10% tax is added. Find the final price.",
-      "as": "লিখা মূল্য ১০০০ টকা। ২০% ৰেহাইৰ পিছত ১০% কৰ যোগ হয়। চূড়ান্ত মূল্য নিৰ্ণয় কৰা।"
+      "en": "The marked price is Rs 1850. A discount of 23% is given, then 17% tax is added. Find the final price.",
+      "as": "লিখা মূল্য ১৮৫০ টকা। ২৩% ৰেহাইৰ পিছত ১৭% কৰ যোগ হয়। চূড়ান্ত মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 880",
-        "as": "Rs ৮৮০"
+        "en": "Rs 1666.665",
+        "as": "Rs ১৬৬৬.৬৬৫"
       },
       {
-        "en": "Rs 968",
-        "as": "Rs ৯৬৮"
+        "en": "Rs 1833.3315",
+        "as": "Rs ১৮৩৩.৩৩১৫"
       },
       {
-        "en": "Rs 792",
-        "as": "Rs ৭৯২"
+        "en": "Rs 1499.9985",
+        "as": "Rs ১৪৯৯.৯৯৮৫"
       },
       {
-        "en": "Rs 1056",
-        "as": "Rs ১০৫৬"
+        "en": "Rs 1999.998",
+        "as": "Rs ১৯৯৯.৯৯৮"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Final price = 1000 x (100 - 20)/100 x (100 + 10)/100 = Rs 880.",
-      "as": "চূড়ান্ত মূল্য = ১০০০ x (১০০ - ২০)/১০০ x (১০০ + ১০)/১০০ = ৮৮০ টকা।"
-    }
+      "en": "Final price = 1850 x (100 - 23)/100 x (100 + 17)/100 = Rs 1666.665.",
+      "as": "চূড়ান্ত মূল্য = ১৮৫০ x (১০০ - ২৩)/১০০ x (১০০ + ১৭)/১০০ = ১৬৬৬.৬৬৫ টকা। শুদ্ধ উত্তৰ: Rs ১৬৬৬.৬৬৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_tax"
+    ],
+    "_kind": "disc_tax",
+    "_args": [
+      1850,
+      23,
+      17
+    ]
   },
   {
     "id": "discount-075",
     "q": {
-      "en": "The marked price is Rs 2000. A discount of 25% is given, then 20% tax is added. Find the final price.",
-      "as": "লিখা মূল্য ২০০০ টকা। ২৫% ৰেহাইৰ পিছত ২০% কৰ যোগ হয়। চূড়ান্ত মূল্য নিৰ্ণয় কৰা।"
+      "en": "The marked price is Rs 2460. A discount of 28% is given, then 19% tax is added. Find the final price.",
+      "as": "লিখা মূল্য ২৪৬০ টকা। ২৮% ৰেহাইৰ পিছত ১৯% কৰ যোগ হয়। চূড়ান্ত মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 1980",
-        "as": "Rs ১৯৮০"
+        "en": "Rs 2318.5008",
+        "as": "Rs ২৩১৮.৫০০৮"
       },
       {
-        "en": "Rs 1800",
-        "as": "Rs ১৮০০"
+        "en": "Rs 2107.728",
+        "as": "Rs ২১০৭.৭২৮"
       },
       {
-        "en": "Rs 1620",
-        "as": "Rs ১৬২০"
+        "en": "Rs 1896.9552",
+        "as": "Rs ১৮৯৬.৯৫৫২"
       },
       {
-        "en": "Rs 2160",
-        "as": "Rs ২১৬০"
+        "en": "Rs 2529.2736",
+        "as": "Rs ২৫২৯.২৭৩৬"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Final price = 2000 x (100 - 25)/100 x (100 + 20)/100 = Rs 1800.",
-      "as": "চূড়ান্ত মূল্য = ২০০০ x (১০০ - ২৫)/১০০ x (১০০ + ২০)/১০০ = ১৮০০ টকা।"
-    }
+      "en": "Final price = 2460 x (100 - 28)/100 x (100 + 19)/100 = Rs 2107.728.",
+      "as": "চূড়ান্ত মূল্য = ২৪৬০ x (১০০ - ২৮)/১০০ x (১০০ + ১৯)/১০০ = ২১০৭.৭২৮ টকা। শুদ্ধ উত্তৰ: Rs ২১০৭.৭২৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_tax"
+    ],
+    "_kind": "disc_tax",
+    "_args": [
+      2460,
+      28,
+      19
+    ]
   },
   {
     "id": "discount-076",
     "q": {
-      "en": "The marked price is Rs 1500. A discount of 10% is given, then 20% tax is added. Find the final price.",
-      "as": "লিখা মূল্য ১৫০০ টকা। ১০% ৰেহাইৰ পিছত ২০% কৰ যোগ হয়। চূড়ান্ত মূল্য নিৰ্ণয় কৰা।"
+      "en": "The marked price is Rs 1720. A discount of 19% is given, then 28% tax is added. Find the final price.",
+      "as": "লিখা মূল্য ১৭২০ টকা। ১৯% ৰেহাইৰ পিছত ২৮% কৰ যোগ হয়। চূড়ান্ত মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 1782",
-        "as": "Rs ১৭৮২"
+        "en": "Rs 1961.6256",
+        "as": "Rs ১৯৬১.৬২৫৬"
       },
       {
-        "en": "Rs 1458",
-        "as": "Rs ১৪৫৮"
+        "en": "Rs 1604.9664",
+        "as": "Rs ১৬০৪.৯৬৬৪"
       },
       {
-        "en": "Rs 1620",
-        "as": "Rs ১৬২০"
+        "en": "Rs 1783.296",
+        "as": "Rs ১৭৮৩.২৯৬"
       },
       {
-        "en": "Rs 1944",
-        "as": "Rs ১৯৪৪"
+        "en": "Rs 2139.9552",
+        "as": "Rs ২১৩৯.৯৫৫২"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Final price = 1500 x (100 - 10)/100 x (100 + 20)/100 = Rs 1620.",
-      "as": "চূড়ান্ত মূল্য = ১৫০০ x (১০০ - ১০)/১০০ x (১০০ + ২০)/১০০ = ১৬২০ টকা।"
-    }
+      "en": "Final price = 1720 x (100 - 19)/100 x (100 + 28)/100 = Rs 1783.296.",
+      "as": "চূড়ান্ত মূল্য = ১৭২০ x (১০০ - ১৯)/১০০ x (১০০ + ২৮)/১০০ = ১৭৮৩.২৯৬ টকা। শুদ্ধ উত্তৰ: Rs ১৭৮৩.২৯৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_tax"
+    ],
+    "_kind": "disc_tax",
+    "_args": [
+      1720,
+      19,
+      28
+    ]
   },
   {
     "id": "discount-077",
     "q": {
-      "en": "The marked price is Rs 2400. A discount of 30% is given, then 10% tax is added. Find the final price.",
-      "as": "লিখা মূল্য ২৪০০ টকা। ৩০% ৰেহাইৰ পিছত ১০% কৰ যোগ হয়। চূড়ান্ত মূল্য নিৰ্ণয় কৰা।"
+      "en": "The marked price is Rs 2850. A discount of 37% is given, then 14% tax is added. Find the final price.",
+      "as": "লিখা মূল্য ২৮৫০ টকা। ৩৭% ৰেহাইৰ পিছত ১৪% কৰ যোগ হয়। চূড়ান্ত মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 2032",
-        "as": "Rs ২০৩২"
+        "en": "Rs 2251.557",
+        "as": "Rs ২২৫১.৫৫৭"
       },
       {
-        "en": "Rs 1848",
-        "as": "Rs ১৮৪৮"
+        "en": "Rs 2046.87",
+        "as": "Rs ২০৪৬.৮৭"
       },
       {
-        "en": "Rs 1664",
-        "as": "Rs ১৬৬৪"
+        "en": "Rs 1842.183",
+        "as": "Rs ১৮৪২.১৮৩"
       },
       {
-        "en": "Rs 2216",
-        "as": "Rs ২২১৬"
+        "en": "Rs 2456.244",
+        "as": "Rs ২৪৫৬.২৪৪"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Final price = 2400 x (100 - 30)/100 x (100 + 10)/100 = Rs 1848.",
-      "as": "চূড়ান্ত মূল্য = ২৪০০ x (১০০ - ৩০)/১০০ x (১০০ + ১০)/১০০ = ১৮৪৮ টকা।"
-    }
+      "en": "Final price = 2850 x (100 - 37)/100 x (100 + 14)/100 = Rs 2046.87.",
+      "as": "চূড়ান্ত মূল্য = ২৮৫০ x (১০০ - ৩৭)/১০০ x (১০০ + ১৪)/১০০ = ২০৪৬.৮৭ টকা। শুদ্ধ উত্তৰ: Rs ২০৪৬.৮৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_tax"
+    ],
+    "_kind": "disc_tax",
+    "_args": [
+      2850,
+      37,
+      14
+    ]
   },
   {
     "id": "discount-078",
     "q": {
-      "en": "The marked price is Rs 800. A discount of 15% is given, then 25% tax is added. Find the final price.",
-      "as": "লিখা মূল্য ৮০০ টকা। ১৫% ৰেহাইৰ পিছত ২৫% কৰ যোগ হয়। চূড়ান্ত মূল্য নিৰ্ণয় কৰা।"
+      "en": "The marked price is Rs 3950. A discount of 42% is given, then 16% tax is added. Find the final price.",
+      "as": "লিখা মূল্য ৩৯৫০ টকা। ৪২% ৰেহাইৰ পিছত ১৬% কৰ যোগ হয়। চূড়ান্ত মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 935",
-        "as": "Rs ৯৩৫"
+        "en": "Rs 2923.316",
+        "as": "Rs ২৯২৩.৩১৬"
       },
       {
-        "en": "Rs 765",
-        "as": "Rs ৭৬৫"
+        "en": "Rs 2391.804",
+        "as": "Rs ২৩৯১.৮০৪"
       },
       {
-        "en": "Rs 850",
-        "as": "Rs ৮৫০"
+        "en": "Rs 2657.56",
+        "as": "Rs ২৬৫৭.৫৬"
       },
       {
-        "en": "Rs 1020",
-        "as": "Rs ১০২০"
+        "en": "Rs 3189.072",
+        "as": "Rs ৩১৮৯.০৭২"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Final price = 800 x (100 - 15)/100 x (100 + 25)/100 = Rs 850.",
-      "as": "চূড়ান্ত মূল্য = ৮০০ x (১০০ - ১৫)/১০০ x (১০০ + ২৫)/১০০ = ৮৫০ টকা।"
-    }
+      "en": "Final price = 3950 x (100 - 42)/100 x (100 + 16)/100 = Rs 2657.56.",
+      "as": "চূড়ান্ত মূল্য = ৩৯৫০ x (১০০ - ৪২)/১০০ x (১০০ + ১৬)/১০০ = ২৬৫৭.৫৬ টকা। শুদ্ধ উত্তৰ: Rs ২৬৫৭.৫৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_tax"
+    ],
+    "_kind": "disc_tax",
+    "_args": [
+      3950,
+      42,
+      16
+    ]
   },
   {
     "id": "discount-079",
     "q": {
-      "en": "The marked price is Rs 3200. A discount of 40% is given, then 20% tax is added. Find the final price.",
-      "as": "লিখা মূল্য ৩২০০ টকা। ৪০% ৰেহাইৰ পিছত ২০% কৰ যোগ হয়। চূড়ান্ত মূল্য নিৰ্ণয় কৰা।"
+      "en": "After a discount of 17% on the marked price of Rs 1240, a shopkeeper gains 23%. Find the cost price.",
+      "as": "১২৪০ টকা লিখা মূল্যত ১৭% ৰেহাই দি এজন দোকানীয়ে ২৩% লাভ কৰে। ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 2534",
-        "as": "Rs ২৫৩৪"
+        "en": "Rs 113212/123",
+        "as": "Rs ১১৩২১২/১২৩"
       },
       {
-        "en": "Rs 2074",
-        "as": "Rs ২০৭৪"
+        "en": "Rs 30876/41",
+        "as": "Rs ৩০৮৭৬/৪১"
       },
       {
-        "en": "Rs 2764",
-        "as": "Rs ২৭৬৪"
+        "en": "Rs 41168/41",
+        "as": "Rs ৪১১৬৮/৪১"
       },
       {
-        "en": "Rs 2304",
-        "as": "Rs ২৩০৪"
+        "en": "Rs 102920/123",
+        "as": "Rs ১০২৯২০/১২৩"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Final price = 3200 x (100 - 40)/100 x (100 + 20)/100 = Rs 2304.",
-      "as": "চূড়ান্ত মূল্য = ৩২০০ x (১০০ - ৪০)/১০০ x (১০০ + ২০)/১০০ = ২৩০৪ টকা।"
-    }
+      "en": "Cost price = 1240 x (100 - 17) / (100 + 23) = Rs 102920/123.",
+      "as": "ক্ৰয় মূল্য = ১২৪০ x (১০০ - ১৭) / (১০০ + ২৩) = ১০২৯২০/১২৩ টকা। শুদ্ধ উত্তৰ: Rs ১০২৯২০/১২৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_cp"
+    ],
+    "_kind": "disc_cp",
+    "_args": [
+      1240,
+      17,
+      23
+    ]
   },
   {
     "id": "discount-080",
     "q": {
-      "en": "After a discount of 20% on the marked price of Rs 1000, a shopkeeper gains 25%. Find the cost price.",
-      "as": "১০০০ টকা লিখা মূল্যত ২০% ৰেহাই দি এজন দোকানীয়ে ২৫% লাভ কৰে। ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
+      "en": "After a discount of 23% on the marked price of Rs 1850, a shopkeeper gains 17%. Find the cost price.",
+      "as": "১৮৫০ টকা লিখা মূল্যত ২৩% ৰেহাই দি এজন দোকানীয়ে ১৭% লাভ কৰে। ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 640",
-        "as": "Rs ৬৪০"
+        "en": "Rs 142450/117",
+        "as": "Rs ১৪২৪৫০/১১৭"
       },
       {
-        "en": "Rs 704",
-        "as": "Rs ৭০৪"
+        "en": "Rs 156695/117",
+        "as": "Rs ১৫৬৬৯৫/১১৭"
       },
       {
-        "en": "Rs 576",
-        "as": "Rs ৫৭৬"
+        "en": "Rs 14245/13",
+        "as": "Rs ১৪২৪৫/১৩"
       },
       {
-        "en": "Rs 768",
-        "as": "Rs ৭৬৮"
+        "en": "Rs 56980/39",
+        "as": "Rs ৫৬৯৮০/৩৯"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Cost price = 1000 x (100 - 20) / (100 + 25) = Rs 640.",
-      "as": "ক্ৰয় মূল্য = ১০০০ x (১০০ - ২০) / (১০০ + ২৫) = ৬৪০ টকা।"
-    }
+      "en": "Cost price = 1850 x (100 - 23) / (100 + 17) = Rs 142450/117.",
+      "as": "ক্ৰয় মূল্য = ১৮৫০ x (১০০ - ২৩) / (১০০ + ১৭) = ১৪২৪৫০/১১৭ টকা। শুদ্ধ উত্তৰ: Rs ১৪২৪৫০/১১৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_cp"
+    ],
+    "_kind": "disc_cp",
+    "_args": [
+      1850,
+      23,
+      17
+    ]
   },
   {
     "id": "discount-081",
     "q": {
-      "en": "After a discount of 20% on the marked price of Rs 1500, a shopkeeper gains 25%. Find the cost price.",
-      "as": "১৫০০ টকা লিখা মূল্যত ২০% ৰেহাই দি এজন দোকানীয়ে ২৫% লাভ কৰে। ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
+      "en": "After a discount of 28% on the marked price of Rs 2460, a shopkeeper gains 19%. Find the cost price.",
+      "as": "২৪৬০ টকা লিখা মূল্যত ২৮% ৰেহাই দি এজন দোকানীয়ে ১৯% লাভ কৰে। ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 960",
-        "as": "Rs ৯৬০"
+        "en": "Rs 177120/119",
+        "as": "Rs ১৭৭১২০/১১৯"
       },
       {
-        "en": "Rs 1056",
-        "as": "Rs ১০৫৬"
+        "en": "Rs 194832/119",
+        "as": "Rs ১৯৪৮৩২/১১৯"
       },
       {
-        "en": "Rs 864",
-        "as": "Rs ৮৬৪"
+        "en": "Rs 159408/119",
+        "as": "Rs ১৫৯৪০৮/১১৯"
       },
       {
-        "en": "Rs 1152",
-        "as": "Rs ১১৫২"
+        "en": "Rs 212544/119",
+        "as": "Rs ২১২৫৪৪/১১৯"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Cost price = 1500 x (100 - 20) / (100 + 25) = Rs 960.",
-      "as": "ক্ৰয় মূল্য = ১৫০০ x (১০০ - ২০) / (১০০ + ২৫) = ৯৬০ টকা।"
-    }
+      "en": "Cost price = 2460 x (100 - 28) / (100 + 19) = Rs 177120/119.",
+      "as": "ক্ৰয় মূল্য = ২৪৬০ x (১০০ - ২৮) / (১০০ + ১৯) = ১৭৭১২০/১১৯ টকা। শুদ্ধ উত্তৰ: Rs ১৭৭১২০/১১৯।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_cp"
+    ],
+    "_kind": "disc_cp",
+    "_args": [
+      2460,
+      28,
+      19
+    ]
   },
   {
     "id": "discount-082",
     "q": {
-      "en": "After a discount of 25% on the marked price of Rs 2400, a shopkeeper gains 20%. Find the cost price.",
-      "as": "২৪০০ টকা লিখা মূল্যত ২৫% ৰেহাই দি এজন দোকানীয়ে ২০% লাভ কৰে। ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
+      "en": "After a discount of 19% on the marked price of Rs 1720, a shopkeeper gains 28%. Find the cost price.",
+      "as": "১৭২০ টকা লিখা মূল্যত ১৯% ৰেহাই দি এজন দোকানীয়ে ২৮% লাভ কৰে। ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 1650",
-        "as": "Rs ১৬৫০"
+        "en": "Rs 1197.28125",
+        "as": "Rs ১১৯৭.২৮১২৫"
       },
       {
-        "en": "Rs 1500",
-        "as": "Rs ১৫০০"
+        "en": "Rs 1088.4375",
+        "as": "Rs ১০৮৮.৪৩৭৫"
       },
       {
-        "en": "Rs 1350",
-        "as": "Rs ১৩৫০"
+        "en": "Rs 979.59375",
+        "as": "Rs ৯৭৯.৫৯৩৭৫"
       },
       {
-        "en": "Rs 1800",
-        "as": "Rs ১৮০০"
+        "en": "Rs 1306.125",
+        "as": "Rs ১৩০৬.১২৫"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Cost price = 2400 x (100 - 25) / (100 + 20) = Rs 1500.",
-      "as": "ক্ৰয় মূল্য = ২৪০০ x (১০০ - ২৫) / (১০০ + ২০) = ১৫০০ টকা।"
-    }
+      "en": "Cost price = 1720 x (100 - 19) / (100 + 28) = Rs 1088.4375.",
+      "as": "ক্ৰয় মূল্য = ১৭২০ x (১০০ - ১৯) / (১০০ + ২৮) = ১০৮৮.৪৩৭৫ টকা। শুদ্ধ উত্তৰ: Rs ১০৮৮.৪৩৭৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_cp"
+    ],
+    "_kind": "disc_cp",
+    "_args": [
+      1720,
+      19,
+      28
+    ]
   },
   {
     "id": "discount-083",
     "q": {
-      "en": "After a discount of 20% on the marked price of Rs 3000, a shopkeeper gains 25%. Find the cost price.",
-      "as": "৩০০০ টকা লিখা মূল্যত ২০% ৰেহাই দি এজন দোকানীয়ে ২৫% লাভ কৰে। ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
+      "en": "After a discount of 37% on the marked price of Rs 2850, a shopkeeper gains 14%. Find the cost price.",
+      "as": "২৮৫০ টকা লিখা মূল্যত ৩৭% ৰেহাই দি এজন দোকানীয়ে ১৪% লাভ কৰে। ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 2112",
-        "as": "Rs ২১১২"
+        "en": "Rs 1732",
+        "as": "Rs ১৭৩২"
       },
       {
-        "en": "Rs 1728",
-        "as": "Rs ১৭২৮"
-      },
-      {
-        "en": "Rs 1920",
-        "as": "Rs ১৯২০"
-      },
-      {
-        "en": "Rs 2304",
-        "as": "Rs ২৩০৪"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Cost price = 3000 x (100 - 20) / (100 + 25) = Rs 1920.",
-      "as": "ক্ৰয় মূল্য = ৩০০০ x (১০০ - ২০) / (১০০ + ২৫) = ১৯২০ টকা।"
-    }
-  },
-  {
-    "id": "discount-084",
-    "q": {
-      "en": "After a discount of 25% on the marked price of Rs 800, a shopkeeper gains 20%. Find the cost price.",
-      "as": "৮০০ টকা লিখা মূল্যত ২৫% ৰেহাই দি এজন দোকানীয়ে ২০% লাভ কৰে। ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 550",
-        "as": "Rs ৫৫০"
-      },
-      {
-        "en": "Rs 450",
-        "as": "Rs ৪৫০"
-      },
-      {
-        "en": "Rs 600",
-        "as": "Rs ৬০০"
-      },
-      {
-        "en": "Rs 500",
-        "as": "Rs ৫০০"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Cost price = 800 x (100 - 25) / (100 + 20) = Rs 500.",
-      "as": "ক্ৰয় মূল্য = ৮০০ x (১০০ - ২৫) / (১০০ + ২০) = ৫০০ টকা।"
-    }
-  },
-  {
-    "id": "discount-085",
-    "q": {
-      "en": "After a discount of 10% on the marked price of Rs 1200, a shopkeeper gains 20%. Find the cost price.",
-      "as": "১২০০ টকা লিখা মূল্যত ১০% ৰেহাই দি এজন দোকানীয়ে ২০% লাভ কৰে। ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 990",
-        "as": "Rs ৯৯০"
-      },
-      {
-        "en": "Rs 810",
-        "as": "Rs ৮১০"
-      },
-      {
-        "en": "Rs 900",
-        "as": "Rs ৯০০"
-      },
-      {
-        "en": "Rs 1080",
-        "as": "Rs ১০৮০"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Cost price = 1200 x (100 - 10) / (100 + 20) = Rs 900.",
-      "as": "ক্ৰয় মূল্য = ১২০০ x (১০০ - ১০) / (১০০ + ২০) = ৯০০ টকা।"
-    }
-  },
-  {
-    "id": "discount-086",
-    "q": {
-      "en": "After a discount of 25% on the marked price of Rs 1200, a shopkeeper loses 20%. Find the cost price.",
-      "as": "১২০০ টকা লিখা মূল্যত ২৫% ৰেহাই দি এজন দোকানীয়ে ২০% লোকচান কৰে। ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 1237",
-        "as": "Rs ১২৩৭"
-      },
-      {
-        "en": "Rs 1013",
-        "as": "Rs ১০১৩"
-      },
-      {
-        "en": "Rs 1349",
-        "as": "Rs ১৩৪৯"
-      },
-      {
-        "en": "Rs 1125",
-        "as": "Rs ১১২৫"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Cost price = 1200 x (100 - 25) / (100 - 20) = Rs 1125.",
-      "as": "ক্ৰয় মূল্য = ১২০০ x (১০০ - ২৫) / (১০০ - ২০) = ১১২৫ টকা।"
-    }
-  },
-  {
-    "id": "discount-087",
-    "q": {
-      "en": "After a discount of 25% on the marked price of Rs 1600, a shopkeeper loses 20%. Find the cost price.",
-      "as": "১৬০০ টকা লিখা মূল্যত ২৫% ৰেহাই দি এজন দোকানীয়ে ২০% লোকচান কৰে। ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 1500",
-        "as": "Rs ১৫০০"
-      },
-      {
-        "en": "Rs 1650",
-        "as": "Rs ১৬৫০"
-      },
-      {
-        "en": "Rs 1350",
-        "as": "Rs ১৩৫০"
-      },
-      {
-        "en": "Rs 1800",
-        "as": "Rs ১৮০০"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Cost price = 1600 x (100 - 25) / (100 - 20) = Rs 1500.",
-      "as": "ক্ৰয় মূল্য = ১৬০০ x (১০০ - ২৫) / (১০০ - ২০) = ১৫০০ টকা।"
-    }
-  },
-  {
-    "id": "discount-088",
-    "q": {
-      "en": "After a discount of 30% on the marked price of Rs 2400, a shopkeeper loses 20%. Find the cost price.",
-      "as": "২৪০০ টকা লিখা মূল্যত ৩০% ৰেহাই দি এজন দোকানীয়ে ২০% লোকচান কৰে। ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 2310",
-        "as": "Rs ২৩১০"
-      },
-      {
-        "en": "Rs 2100",
-        "as": "Rs ২১০০"
-      },
-      {
-        "en": "Rs 1890",
-        "as": "Rs ১৮৯০"
-      },
-      {
-        "en": "Rs 2520",
-        "as": "Rs ২৫২০"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Cost price = 2400 x (100 - 30) / (100 - 20) = Rs 2100.",
-      "as": "ক্ৰয় মূল্য = ২৪০০ x (১০০ - ৩০) / (১০০ - ২০) = ২১০০ টকা।"
-    }
-  },
-  {
-    "id": "discount-089",
-    "q": {
-      "en": "After a discount of 25% on the marked price of Rs 3000, a shopkeeper loses 20%. Find the cost price.",
-      "as": "৩০০০ টকা লিখা মূল্যত ২৫% ৰেহাই দি এজন দোকানীয়ে ২০% লোকচান কৰে। ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 3093.75",
-        "as": "Rs ৩০৯৩.৭৫"
-      },
-      {
-        "en": "Rs 2531.25",
-        "as": "Rs ২৫৩১.২৫"
-      },
-      {
-        "en": "Rs 3375",
-        "as": "Rs ৩৩৭৫"
-      },
-      {
-        "en": "Rs 2812.5",
-        "as": "Rs ২৮১২.৫"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Cost price = 3000 x (100 - 25) / (100 - 20) = Rs 2812.5.",
-      "as": "ক্ৰয় মূল্য = ৩০০০ x (১০০ - ২৫) / (১০০ - ২০) = ২৮১২.৫ টকা।"
-    }
-  },
-  {
-    "id": "discount-090",
-    "q": {
-      "en": "After a discount of 30% on the marked price of Rs 2000, a shopkeeper loses 20%. Find the cost price.",
-      "as": "২০০০ টকা লিখা মূল্যত ৩০% ৰেহাই দি এজন দোকানীয়ে ২০% লোকচান কৰে। ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 1750",
-        "as": "Rs ১৭৫০"
-      },
-      {
-        "en": "Rs 1925",
-        "as": "Rs ১৯২৫"
+        "en": "Rs 1418",
+        "as": "Rs ১৪১৮"
       },
       {
         "en": "Rs 1575",
         "as": "Rs ১৫৭৫"
       },
       {
-        "en": "Rs 2100",
-        "as": "Rs ২১০০"
+        "en": "Rs 1889",
+        "as": "Rs ১৮৮৯"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Cost price = 2850 x (100 - 37) / (100 + 14) = Rs 1575.",
+      "as": "ক্ৰয় মূল্য = ২৮৫০ x (১০০ - ৩৭) / (১০০ + ১৪) = ১৫৭৫ টকা। শুদ্ধ উত্তৰ: Rs ১৫৭৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_cp"
+    ],
+    "_kind": "disc_cp",
+    "_args": [
+      2850,
+      37,
+      14
+    ]
+  },
+  {
+    "id": "discount-084",
+    "q": {
+      "en": "After a discount of 42% on the marked price of Rs 3950, a shopkeeper gains 16%. Find the cost price.",
+      "as": "৩৯৫০ টকা লিখা মূল্যত ৪২% ৰেহাই দি এজন দোকানীয়ে ১৬% লাভ কৰে। ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 2172",
+        "as": "Rs ২১৭২"
+      },
+      {
+        "en": "Rs 1778",
+        "as": "Rs ১৭৭৮"
+      },
+      {
+        "en": "Rs 2369",
+        "as": "Rs ২৩৬৯"
+      },
+      {
+        "en": "Rs 1975",
+        "as": "Rs ১৯৭৫"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Cost price = 3950 x (100 - 42) / (100 + 16) = Rs 1975.",
+      "as": "ক্ৰয় মূল্য = ৩৯৫০ x (১০০ - ৪২) / (১০০ + ১৬) = ১৯৭৫ টকা। শুদ্ধ উত্তৰ: Rs ১৯৭৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_cp"
+    ],
+    "_kind": "disc_cp",
+    "_args": [
+      3950,
+      42,
+      16
+    ]
+  },
+  {
+    "id": "discount-085",
+    "q": {
+      "en": "After a discount of 17% on the marked price of Rs 1240, a shopkeeper loses 23%. Find the cost price.",
+      "as": "১২৪০ টকা লিখা মূল্যত ১৭% ৰেহাই দি এজন দোকানীয়ে ২৩% লোকচান কৰে। ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 10292/7",
+        "as": "Rs ১০২৯২/৭"
+      },
+      {
+        "en": "Rs 92628/77",
+        "as": "Rs ৯২৬২৮/৭৭"
+      },
+      {
+        "en": "Rs 102920/77",
+        "as": "Rs ১০২৯২০/৭৭"
+      },
+      {
+        "en": "Rs 123504/77",
+        "as": "Rs ১২৩৫০৪/৭৭"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Cost price = 1240 x (100 - 17) / (100 - 23) = Rs 102920/77.",
+      "as": "ক্ৰয় মূল্য = ১২৪০ x (১০০ - ১৭) / (১০০ - ২৩) = ১০২৯২০/৭৭ টকা। শুদ্ধ উত্তৰ: Rs ১০২৯২০/৭৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_cp_loss"
+    ],
+    "_kind": "disc_cp_loss",
+    "_args": [
+      1240,
+      17,
+      23
+    ]
+  },
+  {
+    "id": "discount-086",
+    "q": {
+      "en": "After a discount of 23% on the marked price of Rs 1850, a shopkeeper loses 17%. Find the cost price.",
+      "as": "১৮৫০ টকা লিখা মূল্যত ২৩% ৰেহাই দি এজন দোকানীয়ে ১৭% লোকচান কৰে। ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 156695/83",
+        "as": "Rs ১৫৬৬৯৫/৮৩"
+      },
+      {
+        "en": "Rs 128205/83",
+        "as": "Rs ১২৮২০৫/৮৩"
+      },
+      {
+        "en": "Rs 170940/83",
+        "as": "Rs ১৭০৯৪০/৮৩"
+      },
+      {
+        "en": "Rs 142450/83",
+        "as": "Rs ১৪২৪৫০/৮৩"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Cost price = 1850 x (100 - 23) / (100 - 17) = Rs 142450/83.",
+      "as": "ক্ৰয় মূল্য = ১৮৫০ x (১০০ - ২৩) / (১০০ - ১৭) = ১৪২৪৫০/৮৩ টকা। শুদ্ধ উত্তৰ: Rs ১৪২৪৫০/৮৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_cp_loss"
+    ],
+    "_kind": "disc_cp_loss",
+    "_args": [
+      1850,
+      23,
+      17
+    ]
+  },
+  {
+    "id": "discount-087",
+    "q": {
+      "en": "After a discount of 28% on the marked price of Rs 2460, a shopkeeper loses 19%. Find the cost price.",
+      "as": "২৪৬০ টকা লিখা মূল্যত ২৮% ৰেহাই দি এজন দোকানীয়ে ১৯% লোকচান কৰে। ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 6560/3",
+        "as": "Rs ৬৫৬০/৩"
+      },
+      {
+        "en": "Rs 7216/3",
+        "as": "Rs ৭২১৬/৩"
+      },
+      {
+        "en": "Rs 1968",
+        "as": "Rs ১৯৬৮"
+      },
+      {
+        "en": "Rs 2624",
+        "as": "Rs ২৬২৪"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Cost price = 2000 x (100 - 30) / (100 - 20) = Rs 1750.",
-      "as": "ক্ৰয় মূল্য = ২০০০ x (১০০ - ৩০) / (১০০ - ২০) = ১৭৫০ টকা।"
-    }
+      "en": "Cost price = 2460 x (100 - 28) / (100 - 19) = Rs 6560/3.",
+      "as": "ক্ৰয় মূল্য = ২৪৬০ x (১০০ - ২৮) / (১০০ - ১৯) = ৬৫৬০/৩ টকা। শুদ্ধ উত্তৰ: Rs ৬৫৬০/৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_cp_loss"
+    ],
+    "_kind": "disc_cp_loss",
+    "_args": [
+      2460,
+      28,
+      19
+    ]
+  },
+  {
+    "id": "discount-088",
+    "q": {
+      "en": "After a discount of 19% on the marked price of Rs 1720, a shopkeeper loses 28%. Find the cost price.",
+      "as": "১৭২০ টকা লিখা মূল্যত ১৯% ৰেহাই দি এজন দোকানীয়ে ২৮% লোকচান কৰে। ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 2128",
+        "as": "Rs ২১২৮"
+      },
+      {
+        "en": "Rs 1935",
+        "as": "Rs ১৯৩৫"
+      },
+      {
+        "en": "Rs 1742",
+        "as": "Rs ১৭৪২"
+      },
+      {
+        "en": "Rs 2321",
+        "as": "Rs ২৩২১"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Cost price = 1720 x (100 - 19) / (100 - 28) = Rs 1935.",
+      "as": "ক্ৰয় মূল্য = ১৭২০ x (১০০ - ১৯) / (১০০ - ২৮) = ১৯৩৫ টকা। শুদ্ধ উত্তৰ: Rs ১৯৩৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_cp_loss"
+    ],
+    "_kind": "disc_cp_loss",
+    "_args": [
+      1720,
+      19,
+      28
+    ]
+  },
+  {
+    "id": "discount-089",
+    "q": {
+      "en": "After a discount of 37% on the marked price of Rs 2850, a shopkeeper loses 14%. Find the cost price.",
+      "as": "২৮৫০ টকা লিখা মূল্যত ৩৭% ৰেহাই দি এজন দোকানীয়ে ১৪% লোকচান কৰে। ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 197505/86",
+        "as": "Rs ১৯৭৫০৫/৮৬"
+      },
+      {
+        "en": "Rs 161595/86",
+        "as": "Rs ১৬১৫৯৫/৮৬"
+      },
+      {
+        "en": "Rs 107730/43",
+        "as": "Rs ১০৭৭৩০/৪৩"
+      },
+      {
+        "en": "Rs 89775/43",
+        "as": "Rs ৮৯৭৭৫/৪৩"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Cost price = 2850 x (100 - 37) / (100 - 14) = Rs 89775/43.",
+      "as": "ক্ৰয় মূল্য = ২৮৫০ x (১০০ - ৩৭) / (১০০ - ১৪) = ৮৯৭৭৫/৪৩ টকা। শুদ্ধ উত্তৰ: Rs ৮৯৭৭৫/৪৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_cp_loss"
+    ],
+    "_kind": "disc_cp_loss",
+    "_args": [
+      2850,
+      37,
+      14
+    ]
+  },
+  {
+    "id": "discount-090",
+    "q": {
+      "en": "After a discount of 42% on the marked price of Rs 3950, a shopkeeper loses 16%. Find the cost price.",
+      "as": "৩৯৫০ টকা লিখা মূল্যত ৪২% ৰেহাই দি এজন দোকানীয়ে ১৬% লোকচান কৰে। ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 57275/21",
+        "as": "Rs ৫৭২৭৫/২১"
+      },
+      {
+        "en": "Rs 126005/42",
+        "as": "Rs ১২৬০০৫/৪২"
+      },
+      {
+        "en": "Rs 34365/14",
+        "as": "Rs ৩৪৩৬৫/১৪"
+      },
+      {
+        "en": "Rs 22910/7",
+        "as": "Rs ২২৯১০/৭"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Cost price = 3950 x (100 - 42) / (100 - 16) = Rs 57275/21.",
+      "as": "ক্ৰয় মূল্য = ৩৯৫০ x (১০০ - ৪২) / (১০০ - ১৬) = ৫৭২৭৫/২১ টকা। শুদ্ধ উত্তৰ: Rs ৫৭২৭৫/২১।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_cp_loss"
+    ],
+    "_kind": "disc_cp_loss",
+    "_args": [
+      3950,
+      42,
+      16
+    ]
   },
   {
     "id": "discount-091",
-    "q": {
-      "en": "After a discount of 30% on the marked price of Rs 4000, a shopkeeper loses 20%. Find the cost price.",
-      "as": "৪০০০ টকা লিখা মূল্যত ৩০% ৰেহাই দি এজন দোকানীয়ে ২০% লোকচান কৰে। ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 3850",
-        "as": "Rs ৩৮৫০"
-      },
-      {
-        "en": "Rs 3500",
-        "as": "Rs ৩৫০০"
-      },
-      {
-        "en": "Rs 3150",
-        "as": "Rs ৩১৫০"
-      },
-      {
-        "en": "Rs 4200",
-        "as": "Rs ৪২০০"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Cost price = 4000 x (100 - 30) / (100 - 20) = Rs 3500.",
-      "as": "ক্ৰয় মূল্য = ৪০০০ x (১০০ - ৩০) / (১০০ - ২০) = ৩৫০০ টকা।"
-    }
-  },
-  {
-    "id": "discount-092",
-    "q": {
-      "en": "An article is sold at 4/5 of its marked price. Find the discount percentage.",
-      "as": "এটা বস্তু লিখা মূল্যৰ ৪/৫ অংশত বিক্ৰী কৰা হয়। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "21%",
-        "as": "২১%"
-      },
-      {
-        "en": "19%",
-        "as": "১৯%"
-      },
-      {
-        "en": "20%",
-        "as": "২০%"
-      },
-      {
-        "en": "22%",
-        "as": "২২%"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Discount % = (1 - 4/5) x 100 = 20%.",
-      "as": "ৰেহাই % = (১ - ৪/৫) x ১০০ = ২০%।"
-    }
-  },
-  {
-    "id": "discount-093",
-    "q": {
-      "en": "An article is sold at 5/8 of its marked price. Find the discount percentage.",
-      "as": "এটা বস্তু লিখা মূল্যৰ ৫/৮ অংশত বিক্ৰী কৰা হয়। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "38.5%",
-        "as": "৩৮.৫%"
-      },
-      {
-        "en": "37.5%",
-        "as": "৩৭.৫%"
-      },
-      {
-        "en": "36.5%",
-        "as": "৩৬.৫%"
-      },
-      {
-        "en": "39.5%",
-        "as": "৩৯.৫%"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Discount % = (1 - 5/8) x 100 = 37.5%.",
-      "as": "ৰেহাই % = (১ - ৫/৮) x ১০০ = ৩৭.৫%।"
-    }
-  },
-  {
-    "id": "discount-094",
-    "q": {
-      "en": "An article is sold at 3/4 of its marked price. Find the discount percentage.",
-      "as": "এটা বস্তু লিখা মূল্যৰ ৩/৪ অংশত বিক্ৰী কৰা হয়। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "26%",
-        "as": "২৬%"
-      },
-      {
-        "en": "24%",
-        "as": "২৪%"
-      },
-      {
-        "en": "25%",
-        "as": "২৫%"
-      },
-      {
-        "en": "27%",
-        "as": "২৭%"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Discount % = (1 - 3/4) x 100 = 25%.",
-      "as": "ৰেহাই % = (১ - ৩/৪) x ১০০ = ২৫%।"
-    }
-  },
-  {
-    "id": "discount-095",
     "q": {
       "en": "An article is sold at 7/10 of its marked price. Find the discount percentage.",
       "as": "এটা বস্তু লিখা মূল্যৰ ৭/১০ অংশত বিক্ৰী কৰা হয়। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
@@ -2831,304 +3743,541 @@
         "as": "৩১%"
       },
       {
+        "en": "30%",
+        "as": "৩০%"
+      },
+      {
         "en": "29%",
         "as": "২৯%"
       },
       {
         "en": "32%",
         "as": "৩২%"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Discount % = (1 - 7/10) x 100 = 30%.",
+      "as": "ৰেহাই % = (১ - ৭/১০) x ১০০ = ৩০%। শুদ্ধ উত্তৰ: ৩০%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_fraction"
+    ],
+    "_kind": "disc_fraction",
+    "_args": [
+      7,
+      10
+    ]
+  },
+  {
+    "id": "discount-092",
+    "q": {
+      "en": "An article is sold at 11/15 of its marked price. Find the discount percentage.",
+      "as": "এটা বস্তু লিখা মূল্যৰ ১১/১৫ অংশত বিক্ৰী কৰা হয়। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "83/3%",
+        "as": "৮৩/৩%"
       },
       {
-        "en": "30%",
-        "as": "৩০%"
+        "en": "77/3%",
+        "as": "৭৭/৩%"
+      },
+      {
+        "en": "80/3%",
+        "as": "৮০/৩%"
+      },
+      {
+        "en": "86/3%",
+        "as": "৮৬/৩%"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Discount % = (1 - 11/15) x 100 = 80/3%.",
+      "as": "ৰেহাই % = (১ - ১১/১৫) x ১০০ = ৮০/৩%। শুদ্ধ উত্তৰ: ৮০/৩%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_fraction"
+    ],
+    "_kind": "disc_fraction",
+    "_args": [
+      11,
+      15
+    ]
+  },
+  {
+    "id": "discount-093",
+    "q": {
+      "en": "An article is sold at 13/20 of its marked price. Find the discount percentage.",
+      "as": "এটা বস্তু লিখা মূল্যৰ ১৩/২০ অংশত বিক্ৰী কৰা হয়। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "36%",
+        "as": "৩৬%"
+      },
+      {
+        "en": "35%",
+        "as": "৩৫%"
+      },
+      {
+        "en": "34%",
+        "as": "৩৪%"
+      },
+      {
+        "en": "37%",
+        "as": "৩৭%"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Discount % = (1 - 13/20) x 100 = 35%.",
+      "as": "ৰেহাই % = (১ - ১৩/২০) x ১০০ = ৩৫%। শুদ্ধ উত্তৰ: ৩৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_fraction"
+    ],
+    "_kind": "disc_fraction",
+    "_args": [
+      13,
+      20
+    ]
+  },
+  {
+    "id": "discount-094",
+    "q": {
+      "en": "An article is sold at 17/25 of its marked price. Find the discount percentage.",
+      "as": "এটা বস্তু লিখা মূল্যৰ ১৭/২৫ অংশত বিক্ৰী কৰা হয়। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "33%",
+        "as": "৩৩%"
+      },
+      {
+        "en": "31%",
+        "as": "৩১%"
+      },
+      {
+        "en": "32%",
+        "as": "৩২%"
+      },
+      {
+        "en": "34%",
+        "as": "৩৪%"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Discount % = (1 - 17/25) x 100 = 32%.",
+      "as": "ৰেহাই % = (১ - ১৭/২৫) x ১০০ = ৩২%। শুদ্ধ উত্তৰ: ৩২%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_fraction"
+    ],
+    "_kind": "disc_fraction",
+    "_args": [
+      17,
+      25
+    ]
+  },
+  {
+    "id": "discount-095",
+    "q": {
+      "en": "An article is sold at 19/30 of its marked price. Find the discount percentage.",
+      "as": "এটা বস্তু লিখা মূল্যৰ ১৯/৩০ অংশত বিক্ৰী কৰা হয়। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "113/3%",
+        "as": "১১৩/৩%"
+      },
+      {
+        "en": "107/3%",
+        "as": "১০৭/৩%"
+      },
+      {
+        "en": "116/3%",
+        "as": "১১৬/৩%"
+      },
+      {
+        "en": "110/3%",
+        "as": "১১০/৩%"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Discount % = (1 - 7/10) x 100 = 30%.",
-      "as": "ৰেহাই % = (১ - ৭/১০) x ১০০ = ৩০%।"
-    }
+      "en": "Discount % = (1 - 19/30) x 100 = 110/3%.",
+      "as": "ৰেহাই % = (১ - ১৯/৩০) x ১০০ = ১১০/৩%। শুদ্ধ উত্তৰ: ১১০/৩%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_fraction"
+    ],
+    "_kind": "disc_fraction",
+    "_args": [
+      19,
+      30
+    ]
   },
   {
     "id": "discount-096",
     "q": {
-      "en": "An article is sold at 9/10 of its marked price. Find the discount percentage.",
-      "as": "এটা বস্তু লিখা মূল্যৰ ৯/১০ অংশত বিক্ৰী কৰা হয়। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "An article is sold at 23/40 of its marked price. Find the discount percentage.",
+      "as": "এটা বস্তু লিখা মূল্যৰ ২৩/৪০ অংশত বিক্ৰী কৰা হয়। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "10%",
-        "as": "১০%"
+        "en": "42.5%",
+        "as": "৪২.৫%"
       },
       {
-        "en": "11%",
-        "as": "১১%"
+        "en": "43.5%",
+        "as": "৪৩.৫%"
       },
       {
-        "en": "9%",
-        "as": "৯%"
+        "en": "41.5%",
+        "as": "৪১.৫%"
       },
       {
-        "en": "12%",
-        "as": "১২%"
+        "en": "44.5%",
+        "as": "৪৪.৫%"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Discount % = (1 - 9/10) x 100 = 10%.",
-      "as": "ৰেহাই % = (১ - ৯/১০) x ১০০ = ১০%।"
-    }
+      "en": "Discount % = (1 - 23/40) x 100 = 42.5%.",
+      "as": "ৰেহাই % = (১ - ২৩/৪০) x ১০০ = ৪২.৫%। শুদ্ধ উত্তৰ: ৪২.৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_fraction"
+    ],
+    "_kind": "disc_fraction",
+    "_args": [
+      23,
+      40
+    ]
   },
   {
     "id": "discount-097",
     "q": {
-      "en": "An article is sold at 11/20 of its marked price. Find the discount percentage.",
-      "as": "এটা বস্তু লিখা মূল্যৰ ১১/২০ অংশত বিক্ৰী কৰা হয়। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "The marked price is increased by 28% and then a discount of 35% is allowed. Find the net percentage decrease in the selling price.",
+      "as": "লিখা মূল্য ২৮% বৃদ্ধি কৰি তাৰ পিছত ৩৫% ৰেহাই দিয়া হয়। বিক্ৰী মূল্যৰ মুঠ শতাংশ হ্ৰাস নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "45%",
-        "as": "৪৫%"
+        "en": "16.8%",
+        "as": "১৬.৮%"
       },
       {
-        "en": "46%",
-        "as": "৪৬%"
+        "en": "17.8%",
+        "as": "১৭.৮%"
       },
       {
-        "en": "44%",
-        "as": "৪৪%"
+        "en": "15.8%",
+        "as": "১৫.৮%"
       },
       {
-        "en": "47%",
-        "as": "৪৭%"
+        "en": "18.8%",
+        "as": "১৮.৮%"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Discount % = (1 - 11/20) x 100 = 45%.",
-      "as": "ৰেহাই % = (১ - ১১/২০) x ১০০ = ৪৫%।"
-    }
+      "en": "Net factor = (100 + 28)(100 - 35)/10000, so decrease = 16.8%.",
+      "as": "মুঠ গুণক = (১০০ + ২৮)(১০০ - ৩৫)/১০০০০, সেয়ে হ্ৰাস = ১৬.৮%। শুদ্ধ উত্তৰ: ১৬.৮%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_rise_fall"
+    ],
+    "_kind": "disc_rise_fall",
+    "_args": [
+      28,
+      35
+    ]
   },
   {
     "id": "discount-098",
     "q": {
-      "en": "The marked price is increased by 20% and then a discount of 20% is allowed. Find the net percentage decrease in the selling price.",
-      "as": "লিখা মূল্য ২০% বৃদ্ধি কৰি তাৰ পিছত ২০% ৰেহাই দিয়া হয়। বিক্ৰী মূল্যৰ মুঠ শতাংশ হ্ৰাস নিৰ্ণয় কৰা।"
+      "en": "The marked price is increased by 37% and then a discount of 42% is allowed. Find the net percentage decrease in the selling price.",
+      "as": "লিখা মূল্য ৩৭% বৃদ্ধি কৰি তাৰ পিছত ৪২% ৰেহাই দিয়া হয়। বিক্ৰী মূল্যৰ মুঠ শতাংশ হ্ৰাস নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "5%",
-        "as": "৫%"
+        "en": "21.54%",
+        "as": "২১.৫৪%"
       },
       {
-        "en": "4%",
-        "as": "৪%"
+        "en": "20.54%",
+        "as": "২০.৫৪%"
       },
       {
-        "en": "3%",
-        "as": "৩%"
+        "en": "19.54%",
+        "as": "১৯.৫৪%"
       },
       {
-        "en": "6%",
-        "as": "৬%"
+        "en": "22.54%",
+        "as": "২২.৫৪%"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Net factor = (100 + 20)(100 - 20)/10000, so decrease = 4%.",
-      "as": "মুঠ গুণক = (১০০ + ২০)(১০০ - ২০)/১০০০০, সেয়ে হ্ৰাস = ৪%।"
-    }
+      "en": "Net factor = (100 + 37)(100 - 42)/10000, so decrease = 20.54%.",
+      "as": "মুঠ গুণক = (১০০ + ৩৭)(১০০ - ৪২)/১০০০০, সেয়ে হ্ৰাস = ২০.৫৪%। শুদ্ধ উত্তৰ: ২০.৫৪%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_rise_fall"
+    ],
+    "_kind": "disc_rise_fall",
+    "_args": [
+      37,
+      42
+    ]
   },
   {
     "id": "discount-099",
     "q": {
-      "en": "The marked price is increased by 10% and then a discount of 20% is allowed. Find the net percentage decrease in the selling price.",
-      "as": "লিখা মূল্য ১০% বৃদ্ধি কৰি তাৰ পিছত ২০% ৰেহাই দিয়া হয়। বিক্ৰী মূল্যৰ মুঠ শতাংশ হ্ৰাস নিৰ্ণয় কৰা।"
+      "en": "The marked price is increased by 42% and then a discount of 47% is allowed. Find the net percentage decrease in the selling price.",
+      "as": "লিখা মূল্য ৪২% বৃদ্ধি কৰি তাৰ পিছত ৪৭% ৰেহাই দিয়া হয়। বিক্ৰী মূল্যৰ মুঠ শতাংশ হ্ৰাস নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "13%",
-        "as": "১৩%"
+        "en": "25.74%",
+        "as": "২৫.৭৪%"
       },
       {
-        "en": "11%",
-        "as": "১১%"
+        "en": "23.74%",
+        "as": "২৩.৭৪%"
       },
       {
-        "en": "12%",
-        "as": "১২%"
+        "en": "24.74%",
+        "as": "২৪.৭৪%"
       },
       {
-        "en": "14%",
-        "as": "১৪%"
+        "en": "26.74%",
+        "as": "২৬.৭৪%"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Net factor = (100 + 10)(100 - 20)/10000, so decrease = 12%.",
-      "as": "মুঠ গুণক = (১০০ + ১০)(১০০ - ২০)/১০০০০, সেয়ে হ্ৰাস = ১২%।"
-    }
+      "en": "Net factor = (100 + 42)(100 - 47)/10000, so decrease = 24.74%.",
+      "as": "মুঠ গুণক = (১০০ + ৪২)(১০০ - ৪৭)/১০০০০, সেয়ে হ্ৰাস = ২৪.৭৪%। শুদ্ধ উত্তৰ: ২৪.৭৪%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_rise_fall"
+    ],
+    "_kind": "disc_rise_fall",
+    "_args": [
+      42,
+      47
+    ]
   },
   {
     "id": "discount-100",
     "q": {
-      "en": "The marked price is increased by 25% and then a discount of 30% is allowed. Find the net percentage decrease in the selling price.",
-      "as": "লিখা মূল্য ২৫% বৃদ্ধি কৰি তাৰ পিছত ৩০% ৰেহাই দিয়া হয়। বিক্ৰী মূল্যৰ মুঠ শতাংশ হ্ৰাস নিৰ্ণয় কৰা।"
+      "en": "The marked price is increased by 56% and then a discount of 60% is allowed. Find the net percentage decrease in the selling price.",
+      "as": "লিখা মূল্য ৫৬% বৃদ্ধি কৰি তাৰ পিছত ৬০% ৰেহাই দিয়া হয়। বিক্ৰী মূল্যৰ মুঠ শতাংশ হ্ৰাস নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "13.5%",
-        "as": "১৩.৫%"
+        "en": "38.6%",
+        "as": "৩৮.৬%"
       },
       {
-        "en": "11.5%",
-        "as": "১১.৫%"
+        "en": "36.6%",
+        "as": "৩৬.৬%"
       },
       {
-        "en": "14.5%",
-        "as": "১৪.৫%"
+        "en": "39.6%",
+        "as": "৩৯.৬%"
       },
       {
-        "en": "12.5%",
-        "as": "১২.৫%"
+        "en": "37.6%",
+        "as": "৩৭.৬%"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Net factor = (100 + 25)(100 - 30)/10000, so decrease = 12.5%.",
-      "as": "মুঠ গুণক = (১০০ + ২৫)(১০০ - ৩০)/১০০০০, সেয়ে হ্ৰাস = ১২.৫%।"
-    }
+      "en": "Net factor = (100 + 56)(100 - 60)/10000, so decrease = 37.6%.",
+      "as": "মুঠ গুণক = (১০০ + ৫৬)(১০০ - ৬০)/১০০০০, সেয়ে হ্ৰাস = ৩৭.৬%। শুদ্ধ উত্তৰ: ৩৭.৬%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_rise_fall"
+    ],
+    "_kind": "disc_rise_fall",
+    "_args": [
+      56,
+      60
+    ]
   },
   {
     "id": "discount-101",
     "q": {
-      "en": "The marked price is increased by 50% and then a discount of 60% is allowed. Find the net percentage decrease in the selling price.",
-      "as": "লিখা মূল্য ৫০% বৃদ্ধি কৰি তাৰ পিছত ৬০% ৰেহাই দিয়া হয়। বিক্ৰী মূল্যৰ মুঠ শতাংশ হ্ৰাস নিৰ্ণয় কৰা।"
+      "en": "The marked price is increased by 63% and then a discount of 68% is allowed. Find the net percentage decrease in the selling price.",
+      "as": "লিখা মূল্য ৬৩% বৃদ্ধি কৰি তাৰ পিছত ৬৮% ৰেহাই দিয়া হয়। বিক্ৰী মূল্যৰ মুঠ শতাংশ হ্ৰাস নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "41%",
-        "as": "৪১%"
+        "en": "48.84%",
+        "as": "৪৮.৮৪%"
       },
       {
-        "en": "39%",
-        "as": "৩৯%"
+        "en": "46.84%",
+        "as": "৪৬.৮৪%"
       },
       {
-        "en": "40%",
-        "as": "৪০%"
+        "en": "47.84%",
+        "as": "৪৭.৮৪%"
       },
       {
-        "en": "42%",
-        "as": "৪২%"
+        "en": "49.84%",
+        "as": "৪৯.৮৪%"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Net factor = (100 + 50)(100 - 60)/10000, so decrease = 40%.",
-      "as": "মুঠ গুণক = (১০০ + ৫০)(১০০ - ৬০)/১০০০০, সেয়ে হ্ৰাস = ৪০%।"
-    }
+      "en": "Net factor = (100 + 63)(100 - 68)/10000, so decrease = 47.84%.",
+      "as": "মুঠ গুণক = (১০০ + ৬৩)(১০০ - ৬৮)/১০০০০, সেয়ে হ্ৰাস = ৪৭.৮৪%। শুদ্ধ উত্তৰ: ৪৭.৮৪%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_rise_fall"
+    ],
+    "_kind": "disc_rise_fall",
+    "_args": [
+      63,
+      68
+    ]
   },
   {
     "id": "discount-102",
     "q": {
-      "en": "The marked price is increased by 30% and then a discount of 40% is allowed. Find the net percentage decrease in the selling price.",
-      "as": "লিখা মূল্য ৩০% বৃদ্ধি কৰি তাৰ পিছত ৪০% ৰেহাই দিয়া হয়। বিক্ৰী মূল্যৰ মুঠ শতাংশ হ্ৰাস নিৰ্ণয় কৰা।"
+      "en": "The marked price is increased by 75% and then a discount of 80% is allowed. Find the net percentage decrease in the selling price.",
+      "as": "লিখা মূল্য ৭৫% বৃদ্ধি কৰি তাৰ পিছত ৮০% ৰেহাই দিয়া হয়। বিক্ৰী মূল্যৰ মুঠ শতাংশ হ্ৰাস নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "23%",
-        "as": "২৩%"
+        "en": "66%",
+        "as": "৬৬%"
       },
       {
-        "en": "21%",
-        "as": "২১%"
+        "en": "64%",
+        "as": "৬৪%"
       },
       {
-        "en": "24%",
-        "as": "২৪%"
+        "en": "67%",
+        "as": "৬৭%"
       },
       {
-        "en": "22%",
-        "as": "২২%"
+        "en": "65%",
+        "as": "৬৫%"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Net factor = (100 + 30)(100 - 40)/10000, so decrease = 22%.",
-      "as": "মুঠ গুণক = (১০০ + ৩০)(১০০ - ৪০)/১০০০০, সেয়ে হ্ৰাস = ২২%।"
-    }
+      "en": "Net factor = (100 + 75)(100 - 80)/10000, so decrease = 65%.",
+      "as": "মুঠ গুণক = (১০০ + ৭৫)(১০০ - ৮০)/১০০০০, সেয়ে হ্ৰাস = ৬৫%। শুদ্ধ উত্তৰ: ৬৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_rise_fall"
+    ],
+    "_kind": "disc_rise_fall",
+    "_args": [
+      75,
+      80
+    ]
   },
   {
     "id": "discount-103",
     "q": {
-      "en": "The marked price is increased by 40% and then a discount of 50% is allowed. Find the net percentage decrease in the selling price.",
-      "as": "লিখা মূল্য ৪০% বৃদ্ধি কৰি তাৰ পিছত ৫০% ৰেহাই দিয়া হয়। বিক্ৰী মূল্যৰ মুঠ শতাংশ হ্ৰাস নিৰ্ণয় কৰা।"
+      "en": "Two articles have the same marked price. One is sold at a discount of 17% and the other at 23%. Find the average discount percentage.",
+      "as": "দুটা বস্তুৰ লিখা মূল্য সমান। এটা ১৭% আৰু আনটো ২৩% ৰেহাইত বিক্ৰী কৰা হয়। গড় ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "30%",
-        "as": "৩০%"
+        "en": "20%",
+        "as": "২০%"
       },
       {
-        "en": "31%",
-        "as": "৩১%"
+        "en": "21%",
+        "as": "২১%"
       },
       {
-        "en": "29%",
-        "as": "২৯%"
+        "en": "19%",
+        "as": "১৯%"
       },
       {
-        "en": "32%",
-        "as": "৩২%"
+        "en": "22%",
+        "as": "২২%"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Net factor = (100 + 40)(100 - 50)/10000, so decrease = 30%.",
-      "as": "মুঠ গুণক = (১০০ + ৪০)(১০০ - ৫০)/১০০০০, সেয়ে হ্ৰাস = ৩০%।"
-    }
+      "en": "Average discount = (17 + 23) / 2 = 20%.",
+      "as": "গড় ৰেহাই = (১৭ + ২৩) / ২ = ২০%। শুদ্ধ উত্তৰ: ২০%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_two_articles"
+    ],
+    "_kind": "disc_two_articles",
+    "_args": [
+      17,
+      23
+    ]
   },
   {
     "id": "discount-104",
     "q": {
-      "en": "Two articles have the same marked price. One is sold at a discount of 10% and the other at 20%. Find the average discount percentage.",
-      "as": "দুটা বস্তুৰ লিখা মূল্য সমান। এটা ১০% আৰু আনটো ২০% ৰেহাইত বিক্ৰী কৰা হয়। গড় ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "16%",
-        "as": "১৬%"
-      },
-      {
-        "en": "15%",
-        "as": "১৫%"
-      },
-      {
-        "en": "14%",
-        "as": "১৪%"
-      },
-      {
-        "en": "17%",
-        "as": "১৭%"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Average discount = (10 + 20) / 2 = 15%.",
-      "as": "গড় ৰেহাই = (১০ + ২০) / ২ = ১৫%।"
-    }
-  },
-  {
-    "id": "discount-105",
-    "q": {
-      "en": "Two articles have the same marked price. One is sold at a discount of 15% and the other at 25%. Find the average discount percentage.",
-      "as": "দুটা বস্তুৰ লিখা মূল্য সমান। এটা ১৫% আৰু আনটো ২৫% ৰেহাইত বিক্ৰী কৰা হয়। গড় ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "Two articles have the same marked price. One is sold at a discount of 23% and the other at 17%. Find the average discount percentage.",
+      "as": "দুটা বস্তুৰ লিখা মূল্য সমান। এটা ২৩% আৰু আনটো ১৭% ৰেহাইত বিক্ৰী কৰা হয়। গড় ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "21%",
         "as": "২১%"
+      },
+      {
+        "en": "20%",
+        "as": "২০%"
       },
       {
         "en": "19%",
@@ -3137,416 +4286,607 @@
       {
         "en": "22%",
         "as": "২২%"
-      },
-      {
-        "en": "20%",
-        "as": "২০%"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Average discount = (15 + 25) / 2 = 20%.",
-      "as": "গড় ৰেহাই = (১৫ + ২৫) / ২ = ২০%।"
-    }
-  },
-  {
-    "id": "discount-106",
-    "q": {
-      "en": "Two articles have the same marked price. One is sold at a discount of 20% and the other at 30%. Find the average discount percentage.",
-      "as": "দুটা বস্তুৰ লিখা মূল্য সমান। এটা ২০% আৰু আনটো ৩০% ৰেহাইত বিক্ৰী কৰা হয়। গড় ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "25%",
-        "as": "২৫%"
-      },
-      {
-        "en": "26%",
-        "as": "২৬%"
-      },
-      {
-        "en": "24%",
-        "as": "২৪%"
-      },
-      {
-        "en": "27%",
-        "as": "২৭%"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Average discount = (20 + 30) / 2 = 25%.",
-      "as": "গড় ৰেহাই = (২০ + ৩০) / ২ = ২৫%।"
-    }
-  },
-  {
-    "id": "discount-107",
-    "q": {
-      "en": "Two articles have the same marked price. One is sold at a discount of 5% and the other at 15%. Find the average discount percentage.",
-      "as": "দুটা বস্তুৰ লিখা মূল্য সমান। এটা ৫% আৰু আনটো ১৫% ৰেহাইত বিক্ৰী কৰা হয়। গড় ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "11%",
-        "as": "১১%"
-      },
-      {
-        "en": "10%",
-        "as": "১০%"
-      },
-      {
-        "en": "9%",
-        "as": "৯%"
-      },
-      {
-        "en": "12%",
-        "as": "১২%"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Average discount = (5 + 15) / 2 = 10%.",
-      "as": "গড় ৰেহাই = (৫ + ১৫) / ২ = ১০%।"
-    }
+      "en": "Average discount = (23 + 17) / 2 = 20%.",
+      "as": "গড় ৰেহাই = (২৩ + ১৭) / ২ = ২০%। শুদ্ধ উত্তৰ: ২০%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_two_articles"
+    ],
+    "_kind": "disc_two_articles",
+    "_args": [
+      23,
+      17
+    ]
+  },
+  {
+    "id": "discount-105",
+    "q": {
+      "en": "Two articles have the same marked price. One is sold at a discount of 28% and the other at 19%. Find the average discount percentage.",
+      "as": "দুটা বস্তুৰ লিখা মূল্য সমান। এটা ২৮% আৰু আনটো ১৯% ৰেহাইত বিক্ৰী কৰা হয়। গড় ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "24.5%",
+        "as": "২৪.৫%"
+      },
+      {
+        "en": "22.5%",
+        "as": "২২.৫%"
+      },
+      {
+        "en": "25.5%",
+        "as": "২৫.৫%"
+      },
+      {
+        "en": "23.5%",
+        "as": "২৩.৫%"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Average discount = (28 + 19) / 2 = 23.5%.",
+      "as": "গড় ৰেহাই = (২৮ + ১৯) / ২ = ২৩.৫%। শুদ্ধ উত্তৰ: ২৩.৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_two_articles"
+    ],
+    "_kind": "disc_two_articles",
+    "_args": [
+      28,
+      19
+    ]
+  },
+  {
+    "id": "discount-106",
+    "q": {
+      "en": "Two articles have the same marked price. One is sold at a discount of 19% and the other at 28%. Find the average discount percentage.",
+      "as": "দুটা বস্তুৰ লিখা মূল্য সমান। এটা ১৯% আৰু আনটো ২৮% ৰেহাইত বিক্ৰী কৰা হয়। গড় ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "23.5%",
+        "as": "২৩.৫%"
+      },
+      {
+        "en": "24.5%",
+        "as": "২৪.৫%"
+      },
+      {
+        "en": "22.5%",
+        "as": "২২.৫%"
+      },
+      {
+        "en": "25.5%",
+        "as": "২৫.৫%"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Average discount = (19 + 28) / 2 = 23.5%.",
+      "as": "গড় ৰেহাই = (১৯ + ২৮) / ২ = ২৩.৫%। শুদ্ধ উত্তৰ: ২৩.৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_two_articles"
+    ],
+    "_kind": "disc_two_articles",
+    "_args": [
+      19,
+      28
+    ]
+  },
+  {
+    "id": "discount-107",
+    "q": {
+      "en": "Two articles have the same marked price. One is sold at a discount of 37% and the other at 14%. Find the average discount percentage.",
+      "as": "দুটা বস্তুৰ লিখা মূল্য সমান। এটা ৩৭% আৰু আনটো ১৪% ৰেহাইত বিক্ৰী কৰা হয়। গড় ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "26.5%",
+        "as": "২৬.৫%"
+      },
+      {
+        "en": "25.5%",
+        "as": "২৫.৫%"
+      },
+      {
+        "en": "24.5%",
+        "as": "২৪.৫%"
+      },
+      {
+        "en": "27.5%",
+        "as": "২৭.৫%"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Average discount = (37 + 14) / 2 = 25.5%.",
+      "as": "গড় ৰেহাই = (৩৭ + ১৪) / ২ = ২৫.৫%। শুদ্ধ উত্তৰ: ২৫.৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_two_articles"
+    ],
+    "_kind": "disc_two_articles",
+    "_args": [
+      37,
+      14
+    ]
   },
   {
     "id": "discount-108",
     "q": {
-      "en": "Two articles have the same marked price. One is sold at a discount of 25% and the other at 35%. Find the average discount percentage.",
-      "as": "দুটা বস্তুৰ লিখা মূল্য সমান। এটা ২৫% আৰু আনটো ৩৫% ৰেহাইত বিক্ৰী কৰা হয়। গড় ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "Two articles have the same marked price. One is sold at a discount of 42% and the other at 16%. Find the average discount percentage.",
+      "as": "দুটা বস্তুৰ লিখা মূল্য সমান। এটা ৪২% আৰু আনটো ১৬% ৰেহাইত বিক্ৰী কৰা হয়। গড় ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "31%",
-        "as": "৩১%"
+        "en": "30%",
+        "as": "৩০%"
+      },
+      {
+        "en": "28%",
+        "as": "২৮%"
       },
       {
         "en": "29%",
         "as": "২৯%"
       },
       {
-        "en": "30%",
-        "as": "৩০%"
-      },
-      {
-        "en": "32%",
-        "as": "৩২%"
+        "en": "31%",
+        "as": "৩১%"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Average discount = (25 + 35) / 2 = 30%.",
-      "as": "গড় ৰেহাই = (২৫ + ৩৫) / ২ = ৩০%।"
-    }
+      "en": "Average discount = (42 + 16) / 2 = 29%.",
+      "as": "গড় ৰেহাই = (৪২ + ১৬) / ২ = ২৯%। শুদ্ধ উত্তৰ: ২৯%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_two_articles"
+    ],
+    "_kind": "disc_two_articles",
+    "_args": [
+      42,
+      16
+    ]
   },
   {
     "id": "discount-109",
     "q": {
-      "en": "Two articles have the same marked price. One is sold at a discount of 12% and the other at 18%. Find the average discount percentage.",
-      "as": "দুটা বস্তুৰ লিখা মূল্য সমান। এটা ১২% আৰু আনটো ১৮% ৰেহাইত বিক্ৰী কৰা হয়। গড় ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "After allowing a discount of 23%, a trader still gains 17%. Find the percentage by which the marked price is above the cost price.",
+      "as": "২৩% ৰেহাই দিয়েও এজন ব্যৱসায়ীয়ে ১৭% লাভ কৰে। লিখা মূল্য ক্ৰয় মূল্যতকৈ কিমান শতাংশ বেছি?"
     },
     "options": [
       {
-        "en": "16%",
-        "as": "১৬%"
+        "en": "4077/77%",
+        "as": "৪০৭৭/৭৭%"
       },
       {
-        "en": "15%",
-        "as": "১৫%"
+        "en": "4000/77%",
+        "as": "৪০০০/৭৭%"
       },
       {
-        "en": "14%",
-        "as": "১৪%"
+        "en": "3923/77%",
+        "as": "৩৯২৩/৭৭%"
       },
       {
-        "en": "17%",
-        "as": "১৭%"
+        "en": "4154/77%",
+        "as": "৪১৫৪/৭৭%"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Average discount = (12 + 18) / 2 = 15%.",
-      "as": "গড় ৰেহাই = (১২ + ১৮) / ২ = ১৫%।"
-    }
+      "en": "Markup % = (100 + 17)/(100 - 23) x 100 - 100 = 4000/77%.",
+      "as": "বৰ্ধিত % = (১০০ + ১৭)/(১০০ - ২৩) x ১০০ - ১০০ = ৪০০০/৭৭%। শুদ্ধ উত্তৰ: ৪০০০/৭৭%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_break_even"
+    ],
+    "_kind": "disc_break_even",
+    "_args": [
+      23,
+      17
+    ]
   },
   {
     "id": "discount-110",
     "q": {
-      "en": "After allowing a discount of 20%, a trader still gains 20%. Find the percentage by which the marked price is above the cost price.",
-      "as": "২০% ৰেহাই দিয়েও এজন ব্যৱসায়ীয়ে ২০% লাভ কৰে। লিখা মূল্য ক্ৰয় মূল্যতকৈ কিমান শতাংশ বেছি?"
+      "en": "After allowing a discount of 17%, a trader still gains 23%. Find the percentage by which the marked price is above the cost price.",
+      "as": "১৭% ৰেহাই দিয়েও এজন ব্যৱসায়ীয়ে ২৩% লাভ কৰে। লিখা মূল্য ক্ৰয় মূল্যতকৈ কিমান শতাংশ বেছি?"
     },
     "options": [
       {
-        "en": "51%",
-        "as": "৫১%"
+        "en": "4083/83%",
+        "as": "৪০৮৩/৮৩%"
       },
       {
-        "en": "49%",
-        "as": "৪৯%"
+        "en": "3917/83%",
+        "as": "৩৯১৭/৮৩%"
       },
       {
-        "en": "50%",
-        "as": "৫০%"
+        "en": "4000/83%",
+        "as": "৪০০০/৮৩%"
       },
       {
-        "en": "52%",
-        "as": "৫২%"
+        "en": "4166/83%",
+        "as": "৪১৬৬/৮৩%"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Markup % = (100 + 20)/(100 - 20) x 100 - 100 = 50%.",
-      "as": "বৰ্ধিত % = (১০০ + ২০)/(১০০ - ২০) x ১০০ - ১০০ = ৫০%।"
-    }
+      "en": "Markup % = (100 + 23)/(100 - 17) x 100 - 100 = 4000/83%.",
+      "as": "বৰ্ধিত % = (১০০ + ২৩)/(১০০ - ১৭) x ১০০ - ১০০ = ৪০০০/৮৩%। শুদ্ধ উত্তৰ: ৪০০০/৮৩%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_break_even"
+    ],
+    "_kind": "disc_break_even",
+    "_args": [
+      17,
+      23
+    ]
   },
   {
     "id": "discount-111",
     "q": {
-      "en": "After allowing a discount of 25%, a trader still gains 20%. Find the percentage by which the marked price is above the cost price.",
-      "as": "২৫% ৰেহাই দিয়েও এজন ব্যৱসায়ীয়ে ২০% লাভ কৰে। লিখা মূল্য ক্ৰয় মূল্যতকৈ কিমান শতাংশ বেছি?"
+      "en": "After allowing a discount of 28%, a trader still gains 19%. Find the percentage by which the marked price is above the cost price.",
+      "as": "২৮% ৰেহাই দিয়েও এজন ব্যৱসায়ীয়ে ১৯% লাভ কৰে। লিখা মূল্য ক্ৰয় মূল্যতকৈ কিমান শতাংশ বেছি?"
     },
     "options": [
       {
-        "en": "61%",
-        "as": "৬১%"
+        "en": "1193/18%",
+        "as": "১১৯৩/১৮%"
       },
       {
-        "en": "59%",
-        "as": "৫৯%"
+        "en": "1157/18%",
+        "as": "১১৫৭/১৮%"
       },
       {
-        "en": "62%",
-        "as": "৬২%"
+        "en": "1211/18%",
+        "as": "১২১১/১৮%"
       },
       {
-        "en": "60%",
-        "as": "৬০%"
+        "en": "1175/18%",
+        "as": "১১৭৫/১৮%"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Markup % = (100 + 20)/(100 - 25) x 100 - 100 = 60%.",
-      "as": "বৰ্ধিত % = (১০০ + ২০)/(১০০ - ২৫) x ১০০ - ১০০ = ৬০%।"
-    }
+      "en": "Markup % = (100 + 19)/(100 - 28) x 100 - 100 = 1175/18%.",
+      "as": "বৰ্ধিত % = (১০০ + ১৯)/(১০০ - ২৮) x ১০০ - ১০০ = ১১৭৫/১৮%। শুদ্ধ উত্তৰ: ১১৭৫/১৮%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_break_even"
+    ],
+    "_kind": "disc_break_even",
+    "_args": [
+      28,
+      19
+    ]
   },
   {
     "id": "discount-112",
     "q": {
-      "en": "After allowing a discount of 20%, a trader still gains 25%. Find the percentage by which the marked price is above the cost price.",
-      "as": "২০% ৰেহাই দিয়েও এজন ব্যৱসায়ীয়ে ২৫% লাভ কৰে। লিখা মূল্য ক্ৰয় মূল্যতকৈ কিমান শতাংশ বেছি?"
+      "en": "After allowing a discount of 19%, a trader still gains 28%. Find the percentage by which the marked price is above the cost price.",
+      "as": "১৯% ৰেহাই দিয়েও এজন ব্যৱসায়ীয়ে ২৮% লাভ কৰে। লিখা মূল্য ক্ৰয় মূল্যতকৈ কিমান শতাংশ বেছি?"
     },
     "options": [
       {
-        "en": "56.25%",
-        "as": "৫৬.২৫%"
+        "en": "4700/81%",
+        "as": "৪৭০০/৮১%"
       },
       {
-        "en": "57.25%",
-        "as": "৫৭.২৫%"
+        "en": "4781/81%",
+        "as": "৪৭৮১/৮১%"
       },
       {
-        "en": "55.25%",
-        "as": "৫৫.২৫%"
+        "en": "4619/81%",
+        "as": "৪৬১৯/৮১%"
       },
       {
-        "en": "58.25%",
-        "as": "৫৮.২৫%"
+        "en": "4862/81%",
+        "as": "৪৮৬২/৮১%"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Markup % = (100 + 25)/(100 - 20) x 100 - 100 = 56.25%.",
-      "as": "বৰ্ধিত % = (১০০ + ২৫)/(১০০ - ২০) x ১০০ - ১০০ = ৫৬.২৫%।"
-    }
+      "en": "Markup % = (100 + 28)/(100 - 19) x 100 - 100 = 4700/81%.",
+      "as": "বৰ্ধিত % = (১০০ + ২৮)/(১০০ - ১৯) x ১০০ - ১০০ = ৪৭০০/৮১%। শুদ্ধ উত্তৰ: ৪৭০০/৮১%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_break_even"
+    ],
+    "_kind": "disc_break_even",
+    "_args": [
+      19,
+      28
+    ]
   },
   {
     "id": "discount-113",
     "q": {
-      "en": "After allowing a discount of 40%, a trader still gains 20%. Find the percentage by which the marked price is above the cost price.",
-      "as": "৪০% ৰেহাই দিয়েও এজন ব্যৱসায়ীয়ে ২০% লাভ কৰে। লিখা মূল্য ক্ৰয় মূল্যতকৈ কিমান শতাংশ বেছি?"
+      "en": "After allowing a discount of 42%, a trader still gains 37%. Find the percentage by which the marked price is above the cost price.",
+      "as": "৪২% ৰেহাই দিয়েও এজন ব্যৱসায়ীয়ে ৩৭% লাভ কৰে। লিখা মূল্য ক্ৰয় মূল্যতকৈ কিমান শতাংশ বেছি?"
     },
     "options": [
       {
-        "en": "100%",
-        "as": "১০০%"
+        "en": "3950/29%",
+        "as": "৩৯৫০/২৯%"
       },
       {
-        "en": "101%",
-        "as": "১০১%"
+        "en": "3979/29%",
+        "as": "৩৯৭৯/২৯%"
       },
       {
-        "en": "99%",
-        "as": "৯৯%"
+        "en": "3921/29%",
+        "as": "৩৯২১/২৯%"
       },
       {
-        "en": "102%",
-        "as": "১০২%"
+        "en": "4008/29%",
+        "as": "৪০০৮/২৯%"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Markup % = (100 + 20)/(100 - 40) x 100 - 100 = 100%.",
-      "as": "বৰ্ধিত % = (১০০ + ২০)/(১০০ - ৪০) x ১০০ - ১০০ = ১০০%।"
-    }
+      "en": "Markup % = (100 + 37)/(100 - 42) x 100 - 100 = 3950/29%.",
+      "as": "বৰ্ধিত % = (১০০ + ৩৭)/(১০০ - ৪২) x ১০০ - ১০০ = ৩৯৫০/২৯%। শুদ্ধ উত্তৰ: ৩৯৫০/২৯%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_break_even"
+    ],
+    "_kind": "disc_break_even",
+    "_args": [
+      42,
+      37
+    ]
   },
   {
     "id": "discount-114",
     "q": {
-      "en": "After allowing a discount of 50%, a trader still gains 20%. Find the percentage by which the marked price is above the cost price.",
-      "as": "৫০% ৰেহাই দিয়েও এজন ব্যৱসায়ীয়ে ২০% লাভ কৰে। লিখা মূল্য ক্ৰয় মূল্যতকৈ কিমান শতাংশ বেছি?"
+      "en": "After allowing a discount of 56%, a trader still gains 42%. Find the percentage by which the marked price is above the cost price.",
+      "as": "৫৬% ৰেহাই দিয়েও এজন ব্যৱসায়ীয়ে ৪২% লাভ কৰে। লিখা মূল্য ক্ৰয় মূল্যতকৈ কিমান শতাংশ বেছি?"
     },
     "options": [
       {
-        "en": "141%",
-        "as": "১৪১%"
+        "en": "2461/11%",
+        "as": "২৪৬১/১১%"
       },
       {
-        "en": "140%",
-        "as": "১৪০%"
+        "en": "2450/11%",
+        "as": "২৪৫০/১১%"
       },
       {
-        "en": "139%",
-        "as": "১৩৯%"
+        "en": "2439/11%",
+        "as": "২৪৩৯/১১%"
       },
       {
-        "en": "142%",
-        "as": "১৪২%"
+        "en": "2472/11%",
+        "as": "২৪৭২/১১%"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Markup % = (100 + 20)/(100 - 50) x 100 - 100 = 140%.",
-      "as": "বৰ্ধিত % = (১০০ + ২০)/(১০০ - ৫০) x ১০০ - ১০০ = ১৪০%।"
-    }
+      "en": "Markup % = (100 + 42)/(100 - 56) x 100 - 100 = 2450/11%.",
+      "as": "বৰ্ধিত % = (১০০ + ৪২)/(১০০ - ৫৬) x ১০০ - ১০০ = ২৪৫০/১১%। শুদ্ধ উত্তৰ: ২৪৫০/১১%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_break_even"
+    ],
+    "_kind": "disc_break_even",
+    "_args": [
+      56,
+      42
+    ]
   },
   {
     "id": "discount-115",
     "q": {
-      "en": "After allowing a discount of 60%, a trader still gains 25%. Find the percentage by which the marked price is above the cost price.",
-      "as": "৬০% ৰেহাই দিয়েও এজন ব্যৱসায়ীয়ে ২৫% লাভ কৰে। লিখা মূল্য ক্ৰয় মূল্যতকৈ কিমান শতাংশ বেছি?"
+      "en": "The marked price of an article is Rs 1240 and the discount amount is Rs 217. Find the discount percentage.",
+      "as": "এটা বস্তুৰ লিখা মূল্য ১২৪০ টকা আৰু ৰেহাইৰ পৰিমাণ ২১৭ টকা। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "213.5%",
-        "as": "২১৩.৫%"
+        "en": "18.5%",
+        "as": "১৮.৫%"
       },
       {
-        "en": "211.5%",
-        "as": "২১১.৫%"
+        "en": "16.5%",
+        "as": "১৬.৫%"
       },
       {
-        "en": "212.5%",
-        "as": "২১২.৫%"
+        "en": "17.5%",
+        "as": "১৭.৫%"
       },
       {
-        "en": "214.5%",
-        "as": "২১৪.৫%"
+        "en": "19.5%",
+        "as": "১৯.৫%"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Markup % = (100 + 25)/(100 - 60) x 100 - 100 = 212.5%.",
-      "as": "বৰ্ধিত % = (১০০ + ২৫)/(১০০ - ৬০) x ১০০ - ১০০ = ২১২.৫%।"
-    }
+      "en": "Discount % = 217 / 1240 x 100 = 17.5%.",
+      "as": "ৰেহাই % = ২১৭ / ১২৪০ x ১০০ = ১৭.৫%। শুদ্ধ উত্তৰ: ১৭.৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_actual"
+    ],
+    "_kind": "disc_actual",
+    "_args": [
+      1240,
+      217
+    ]
   },
   {
     "id": "discount-116",
     "q": {
-      "en": "The marked price of an article is Rs 1200 and the discount amount is Rs 300. Find the discount percentage.",
-      "as": "এটা বস্তুৰ লিখা মূল্য ১২০০ টকা আৰু ৰেহাইৰ পৰিমাণ ৩০০ টকা। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "The marked price of an article is Rs 1850 and the discount amount is Rs 323. Find the discount percentage.",
+      "as": "এটা বস্তুৰ লিখা মূল্য ১৮৫০ টকা আৰু ৰেহাইৰ পৰিমাণ ৩২৩ টকা। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "26%",
-        "as": "২৬%"
+        "en": "683/37%",
+        "as": "৬৮৩/৩৭%"
       },
       {
-        "en": "24%",
-        "as": "২৪%"
+        "en": "609/37%",
+        "as": "৬০৯/৩৭%"
       },
       {
-        "en": "27%",
-        "as": "২৭%"
+        "en": "720/37%",
+        "as": "৭২০/৩৭%"
       },
       {
-        "en": "25%",
-        "as": "২৫%"
+        "en": "646/37%",
+        "as": "৬৪৬/৩৭%"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Discount % = 300 / 1200 x 100 = 25%.",
-      "as": "ৰেহাই % = ৩০০ / ১২০০ x ১০০ = ২৫%।"
-    }
+      "en": "Discount % = 323 / 1850 x 100 = 646/37%.",
+      "as": "ৰেহাই % = ৩২৩ / ১৮৫০ x ১০০ = ৬৪৬/৩৭%। শুদ্ধ উত্তৰ: ৬৪৬/৩৭%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_actual"
+    ],
+    "_kind": "disc_actual",
+    "_args": [
+      1850,
+      323
+    ]
   },
   {
     "id": "discount-117",
     "q": {
-      "en": "The marked price of an article is Rs 1500 and the discount amount is Rs 300. Find the discount percentage.",
-      "as": "এটা বস্তুৰ লিখা মূল্য ১৫০০ টকা আৰু ৰেহাইৰ পৰিমাণ ৩০০ টকা। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "The marked price of an article is Rs 2460 and the discount amount is Rs 428. Find the discount percentage.",
+      "as": "এটা বস্তুৰ লিখা মূল্য ২৪৬০ টকা আৰু ৰেহাইৰ পৰিমাণ ৪২৮ টকা। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "21%",
-        "as": "২১%"
+        "en": "2263/123%",
+        "as": "২২৬৩/১২৩%"
       },
       {
-        "en": "19%",
-        "as": "১৯%"
+        "en": "2017/123%",
+        "as": "২০১৭/১২৩%"
       },
       {
-        "en": "20%",
-        "as": "২০%"
+        "en": "2140/123%",
+        "as": "২১৪০/১২৩%"
       },
       {
-        "en": "22%",
-        "as": "২২%"
+        "en": "2386/123%",
+        "as": "২৩৮৬/১২৩%"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Discount % = 300 / 1500 x 100 = 20%.",
-      "as": "ৰেহাই % = ৩০০ / ১৫০০ x ১০০ = ২০%।"
-    }
+      "en": "Discount % = 428 / 2460 x 100 = 2140/123%.",
+      "as": "ৰেহাই % = ৪২৮ / ২৪৬০ x ১০০ = ২১৪০/১২৩%। শুদ্ধ উত্তৰ: ২১৪০/১২৩%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_actual"
+    ],
+    "_kind": "disc_actual",
+    "_args": [
+      2460,
+      428
+    ]
   },
   {
     "id": "discount-118",
-    "q": {
-      "en": "The marked price of an article is Rs 2000 and the discount amount is Rs 500. Find the discount percentage.",
-      "as": "এটা বস্তুৰ লিখা মূল্য ২০০০ টকা আৰু ৰেহাইৰ পৰিমাণ ৫০০ টকা। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "26%",
-        "as": "২৬%"
-      },
-      {
-        "en": "24%",
-        "as": "২৪%"
-      },
-      {
-        "en": "27%",
-        "as": "২৭%"
-      },
-      {
-        "en": "25%",
-        "as": "২৫%"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Discount % = 500 / 2000 x 100 = 25%.",
-      "as": "ৰেহাই % = ৫০০ / ২০০০ x ১০০ = ২৫%।"
-    }
-  },
-  {
-    "id": "discount-119",
     "q": {
       "en": "The marked price of an article is Rs 2400 and the discount amount is Rs 600. Find the discount percentage.",
       "as": "এটা বস্তুৰ লিখা মূল্য ২৪০০ টকা আৰু ৰেহাইৰ পৰিমাণ ৬০০ টকা। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
+        "en": "26%",
+        "as": "২৬%"
+      },
+      {
+        "en": "24%",
+        "as": "২৪%"
+      },
+      {
+        "en": "27%",
+        "as": "২৭%"
+      },
+      {
+        "en": "25%",
+        "as": "২৫%"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Discount % = 600 / 2400 x 100 = 25%.",
+      "as": "ৰেহাই % = ৬০০ / ২৪০০ x ১০০ = ২৫%। শুদ্ধ উত্তৰ: ২৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_actual"
+    ],
+    "_kind": "disc_actual",
+    "_args": [
+      2400,
+      600
+    ]
+  },
+  {
+    "id": "discount-119",
+    "q": {
+      "en": "The marked price of an article is Rs 3200 and the discount amount is Rs 800. Find the discount percentage.",
+      "as": "এটা বস্তুৰ লিখা মূল্য ৩২০০ টকা আৰু ৰেহাইৰ পৰিমাণ ৮০০ টকা। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
         "en": "25%",
         "as": "২৫%"
       },
@@ -3565,38 +4905,60 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Discount % = 600 / 2400 x 100 = 25%.",
-      "as": "ৰেহাই % = ৬০০ / ২৪০০ x ১০০ = ২৫%।"
-    }
+      "en": "Discount % = 800 / 3200 x 100 = 25%.",
+      "as": "ৰেহাই % = ৮০০ / ৩২০০ x ১০০ = ২৫%। শুদ্ধ উত্তৰ: ২৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_actual"
+    ],
+    "_kind": "disc_actual",
+    "_args": [
+      3200,
+      800
+    ]
   },
   {
     "id": "discount-120",
     "q": {
-      "en": "The marked price of an article is Rs 3200 and the discount amount is Rs 800. Find the discount percentage.",
-      "as": "এটা বস্তুৰ লিখা মূল্য ৩২০০ টকা আৰু ৰেহাইৰ পৰিমাণ ৮০০ টকা। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "The marked price of an article is Rs 1000 and the discount amount is Rs 150. Find the discount percentage.",
+      "as": "এটা বস্তুৰ লিখা মূল্য ১০০০ টকা আৰু ৰেহাইৰ পৰিমাণ ১৫০ টকা। ৰেহাইৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "26%",
-        "as": "২৬%"
+        "en": "16%",
+        "as": "১৬%"
       },
       {
-        "en": "25%",
-        "as": "২৫%"
+        "en": "15%",
+        "as": "১৫%"
       },
       {
-        "en": "24%",
-        "as": "২৪%"
+        "en": "14%",
+        "as": "১৪%"
       },
       {
-        "en": "27%",
-        "as": "২৭%"
+        "en": "17%",
+        "as": "১৭%"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Discount % = 800 / 3200 x 100 = 25%.",
-      "as": "ৰেহাই % = ৮০০ / ৩২০০ x ১০০ = ২৫%।"
-    }
+      "en": "Discount % = 150 / 1000 x 100 = 15%.",
+      "as": "ৰেহাই % = ১৫০ / ১০০০ x ১০০ = ১৫%। শুদ্ধ উত্তৰ: ১৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Discounting",
+    "difficulty": "hard",
+    "tags": [
+      "discount",
+      "disc_actual"
+    ],
+    "_kind": "disc_actual",
+    "_args": [
+      1000,
+      150
+    ]
   }
 ]

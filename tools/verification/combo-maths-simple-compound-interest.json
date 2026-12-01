@@ -3,315 +3,315 @@
  "target": 120,
  "items": [
   {
+   "id": "simple-compound-interest-001",
+   "kind": "si",
+   "args": [
+    6400,
+    9,
+    3
+   ],
+   "answer": "Rs 1728"
+  },
+  {
    "id": "simple-compound-interest-002",
    "kind": "si",
    "args": [
-    6000,
-    10,
-    2
+    7800,
+    7,
+    4
    ],
-   "answer": "Rs 1200"
+   "answer": "Rs 2184"
   },
   {
    "id": "simple-compound-interest-003",
    "kind": "si",
    "args": [
-    8000,
-    12,
-    3
+    9600,
+    11,
+    2
    ],
-   "answer": "Rs 2880"
+   "answer": "Rs 2112"
   },
   {
    "id": "simple-compound-interest-004",
    "kind": "si",
    "args": [
-    4500,
-    15,
-    4
+    12500,
+    8,
+    5
    ],
-   "answer": "Rs 2700"
+   "answer": "Rs 5000"
   },
   {
    "id": "simple-compound-interest-005",
    "kind": "si",
    "args": [
-    9000,
-    8,
-    5
+    8400,
+    13,
+    3
    ],
-   "answer": "Rs 3600"
+   "answer": "Rs 3276"
   },
   {
    "id": "simple-compound-interest-006",
    "kind": "si",
    "args": [
-    12000,
-    10,
-    2
-   ],
-   "answer": "Rs 2400"
-  },
-  {
-   "id": "simple-compound-interest-007",
-   "kind": "si",
-   "args": [
-    7500,
+    7200,
     12,
     4
    ],
-   "answer": "Rs 3600"
+   "answer": "Rs 3456"
+  },
+  {
+   "id": "simple-compound-interest-007",
+   "kind": "si_amount",
+   "args": [
+    6400,
+    9,
+    3
+   ],
+   "answer": "Rs 8128"
   },
   {
    "id": "simple-compound-interest-008",
    "kind": "si_amount",
    "args": [
-    6500,
-    10,
-    2
+    7800,
+    7,
+    4
    ],
-   "answer": "Rs 7800"
+   "answer": "Rs 9984"
   },
   {
    "id": "simple-compound-interest-009",
    "kind": "si_amount",
    "args": [
-    8000,
-    12,
-    3
+    9600,
+    11,
+    2
    ],
-   "answer": "Rs 10880"
+   "answer": "Rs 11712"
   },
   {
    "id": "simple-compound-interest-010",
    "kind": "si_amount",
    "args": [
-    4500,
-    15,
-    4
+    12500,
+    8,
+    5
    ],
-   "answer": "Rs 7200"
+   "answer": "Rs 17500"
   },
   {
    "id": "simple-compound-interest-011",
    "kind": "si_amount",
    "args": [
-    9000,
-    8,
-    5
+    8400,
+    13,
+    3
    ],
-   "answer": "Rs 12600"
+   "answer": "Rs 11676"
   },
   {
    "id": "simple-compound-interest-012",
    "kind": "si_amount",
    "args": [
-    13500,
-    10,
-    2
-   ],
-   "answer": "Rs 16200"
-  },
-  {
-   "id": "simple-compound-interest-013",
-   "kind": "si_amount",
-   "args": [
-    7500,
+    7200,
     12,
     4
    ],
-   "answer": "Rs 11100"
+   "answer": "Rs 10656"
+  },
+  {
+   "id": "simple-compound-interest-013",
+   "kind": "si_rate",
+   "args": [
+    1728,
+    6400,
+    3
+   ],
+   "answer": "9%"
   },
   {
    "id": "simple-compound-interest-014",
    "kind": "si_rate",
    "args": [
-    1200,
-    6000,
-    2
+    2184,
+    7800,
+    4
    ],
-   "answer": "10%"
+   "answer": "7%"
   },
   {
    "id": "simple-compound-interest-015",
    "kind": "si_rate",
    "args": [
-    2880,
-    8000,
-    3
+    2112,
+    9600,
+    2
    ],
-   "answer": "12%"
+   "answer": "11%"
   },
   {
    "id": "simple-compound-interest-016",
    "kind": "si_rate",
    "args": [
-    2700,
-    4500,
-    4
-   ],
-   "answer": "15%"
-  },
-  {
-   "id": "simple-compound-interest-017",
-   "kind": "si_rate",
-   "args": [
-    3600,
-    9000,
+    5000,
+    12500,
     5
    ],
    "answer": "8%"
   },
   {
+   "id": "simple-compound-interest-017",
+   "kind": "si_rate",
+   "args": [
+    3276,
+    8400,
+    3
+   ],
+   "answer": "13%"
+  },
+  {
    "id": "simple-compound-interest-018",
    "kind": "si_rate",
    "args": [
-    2400,
-    12000,
-    2
-   ],
-   "answer": "10%"
-  },
-  {
-   "id": "simple-compound-interest-019",
-   "kind": "si_rate",
-   "args": [
-    3600,
-    7500,
+    3456,
+    7200,
     4
    ],
    "answer": "12%"
   },
   {
+   "id": "simple-compound-interest-019",
+   "kind": "si_time",
+   "args": [
+    1728,
+    6400,
+    9
+   ],
+   "answer": "3"
+  },
+  {
    "id": "simple-compound-interest-020",
    "kind": "si_time",
    "args": [
-    1200,
-    6000,
-    10
+    2184,
+    7800,
+    7
    ],
-   "answer": "2"
+   "answer": "4"
   },
   {
    "id": "simple-compound-interest-021",
    "kind": "si_time",
    "args": [
-    2880,
-    8000,
-    12
+    2112,
+    9600,
+    11
    ],
-   "answer": "3"
+   "answer": "2"
   },
   {
    "id": "simple-compound-interest-022",
    "kind": "si_time",
    "args": [
-    2700,
-    4500,
-    15
-   ],
-   "answer": "4"
-  },
-  {
-   "id": "simple-compound-interest-023",
-   "kind": "si_time",
-   "args": [
-    3600,
-    9000,
+    5000,
+    12500,
     8
    ],
    "answer": "5"
   },
   {
+   "id": "simple-compound-interest-023",
+   "kind": "si_time",
+   "args": [
+    3276,
+    8400,
+    13
+   ],
+   "answer": "3"
+  },
+  {
    "id": "simple-compound-interest-024",
    "kind": "si_time",
    "args": [
-    2400,
-    12000,
-    10
-   ],
-   "answer": "2"
-  },
-  {
-   "id": "simple-compound-interest-025",
-   "kind": "si_time",
-   "args": [
-    3600,
-    7500,
+    3456,
+    7200,
     12
    ],
    "answer": "4"
   },
   {
+   "id": "simple-compound-interest-025",
+   "kind": "si_principal",
+   "args": [
+    1728,
+    9,
+    3
+   ],
+   "answer": "Rs 6400"
+  },
+  {
    "id": "simple-compound-interest-026",
    "kind": "si_principal",
    "args": [
-    1200,
-    10,
-    2
+    2184,
+    7,
+    4
    ],
-   "answer": "Rs 6000"
+   "answer": "Rs 7800"
   },
   {
    "id": "simple-compound-interest-027",
    "kind": "si_principal",
    "args": [
-    2880,
-    12,
-    3
+    2112,
+    11,
+    2
    ],
-   "answer": "Rs 8000"
+   "answer": "Rs 9600"
   },
   {
    "id": "simple-compound-interest-028",
    "kind": "si_principal",
    "args": [
-    2700,
-    15,
-    4
+    5000,
+    8,
+    5
    ],
-   "answer": "Rs 4500"
+   "answer": "Rs 12500"
   },
   {
    "id": "simple-compound-interest-029",
    "kind": "si_principal",
    "args": [
-    3600,
-    8,
-    5
+    3276,
+    13,
+    3
    ],
-   "answer": "Rs 9000"
+   "answer": "Rs 8400"
   },
   {
    "id": "simple-compound-interest-030",
    "kind": "si_principal",
    "args": [
-    2400,
-    10,
-    2
-   ],
-   "answer": "Rs 12000"
-  },
-  {
-   "id": "simple-compound-interest-031",
-   "kind": "si_principal",
-   "args": [
-    3600,
+    3456,
     12,
     4
    ],
-   "answer": "Rs 7500"
+   "answer": "Rs 7200"
+  },
+  {
+   "id": "simple-compound-interest-031",
+   "kind": "si_double",
+   "args": [
+    6
+   ],
+   "answer": "50/3"
   },
   {
    "id": "simple-compound-interest-032",
-   "kind": "si_double",
-   "args": [
-    5
-   ],
-   "answer": "20"
-  },
-  {
-   "id": "simple-compound-interest-033",
    "kind": "si_double",
    "args": [
     8
@@ -319,47 +319,47 @@
    "answer": "12.5"
   },
   {
+   "id": "simple-compound-interest-033",
+   "kind": "si_double",
+   "args": [
+    11
+   ],
+   "answer": "100/11"
+  },
+  {
    "id": "simple-compound-interest-034",
    "kind": "si_double",
    "args": [
-    12
+    14
    ],
-   "answer": "25/3"
+   "answer": "50/7"
   },
   {
    "id": "simple-compound-interest-035",
    "kind": "si_double",
    "args": [
-    15
+    18
    ],
-   "answer": "20/3"
+   "answer": "50/9"
   },
   {
    "id": "simple-compound-interest-036",
    "kind": "si_double",
    "args": [
-    20
+    22
    ],
-   "answer": "5"
+   "answer": "50/11"
   },
   {
    "id": "simple-compound-interest-037",
-   "kind": "si_double",
+   "kind": "si_triple",
    "args": [
-    25
+    6
    ],
-   "answer": "4"
+   "answer": "100/3"
   },
   {
    "id": "simple-compound-interest-038",
-   "kind": "si_triple",
-   "args": [
-    5
-   ],
-   "answer": "40"
-  },
-  {
-   "id": "simple-compound-interest-039",
    "kind": "si_triple",
    "args": [
     8
@@ -367,392 +367,402 @@
    "answer": "25"
   },
   {
+   "id": "simple-compound-interest-039",
+   "kind": "si_triple",
+   "args": [
+    11
+   ],
+   "answer": "200/11"
+  },
+  {
    "id": "simple-compound-interest-040",
    "kind": "si_triple",
    "args": [
-    10
+    14
    ],
-   "answer": "20"
+   "answer": "100/7"
   },
   {
    "id": "simple-compound-interest-041",
    "kind": "si_triple",
    "args": [
-    12.5
+    18
    ],
-   "answer": "16"
+   "answer": "100/9"
   },
   {
    "id": "simple-compound-interest-042",
    "kind": "si_triple",
    "args": [
-    20
+    22
    ],
-   "answer": "10"
+   "answer": "100/11"
   },
   {
    "id": "simple-compound-interest-043",
-   "kind": "si_triple",
+   "kind": "si_ci_diff2",
    "args": [
-    25
+    6400,
+    9
    ],
-   "answer": "8"
+   "answer": "Rs 51.84"
   },
   {
    "id": "simple-compound-interest-044",
    "kind": "si_ci_diff2",
    "args": [
-    5500,
-    10
+    7800,
+    7
    ],
-   "answer": "Rs 55"
+   "answer": "Rs 38.22"
   },
   {
    "id": "simple-compound-interest-045",
    "kind": "si_ci_diff2",
    "args": [
-    8000,
-    12
+    9600,
+    11
    ],
-   "answer": "Rs 115.2"
+   "answer": "Rs 116.16"
   },
   {
    "id": "simple-compound-interest-046",
    "kind": "si_ci_diff2",
    "args": [
-    10000,
+    12500,
     8
    ],
-   "answer": "Rs 64"
+   "answer": "Rs 80"
   },
   {
    "id": "simple-compound-interest-047",
    "kind": "si_ci_diff2",
    "args": [
-    6000,
-    15
+    8400,
+    13
    ],
-   "answer": "Rs 135"
+   "answer": "Rs 141.96"
   },
   {
    "id": "simple-compound-interest-048",
    "kind": "si_ci_diff2",
    "args": [
-    14000,
-    10
+    7200,
+    12
    ],
-   "answer": "Rs 140"
+   "answer": "Rs 103.68"
   },
   {
    "id": "simple-compound-interest-049",
-   "kind": "si_ci_diff2",
+   "kind": "si_ci_diff3",
    "args": [
-    4000,
-    20
+    9600,
+    9
    ],
-   "answer": "Rs 160"
+   "answer": "Rs 240.2784"
   },
   {
    "id": "simple-compound-interest-050",
    "kind": "si_ci_diff3",
    "args": [
-    9000,
-    10
+    7800,
+    7
    ],
-   "answer": "Rs 279"
+   "answer": "Rs 117.3354"
   },
   {
    "id": "simple-compound-interest-051",
    "kind": "si_ci_diff3",
    "args": [
-    5000,
-    20
+    12500,
+    11
    ],
-   "answer": "Rs 640"
+   "answer": "Rs 470.3875"
   },
   {
    "id": "simple-compound-interest-052",
    "kind": "si_ci_diff3",
    "args": [
-    8000,
-    5
+    6400,
+    8
    ],
-   "answer": "Rs 61"
+   "answer": "Rs 126.1568"
   },
   {
    "id": "simple-compound-interest-053",
    "kind": "si_ci_diff3",
    "args": [
-    12000,
-    10
+    8400,
+    13
    ],
-   "answer": "Rs 372"
+   "answer": "Rs 444.3348"
   },
   {
    "id": "simple-compound-interest-054",
    "kind": "si_ci_diff3",
    "args": [
-    6000,
-    15
+    7200,
+    12
    ],
-   "answer": "Rs 425.25"
+   "answer": "Rs 323.4816"
   },
   {
    "id": "simple-compound-interest-055",
-   "kind": "si_ci_diff3",
+   "kind": "ci_amount",
    "args": [
-    24000,
-    5
+    6400,
+    9,
+    2
    ],
-   "answer": "Rs 183"
+   "answer": "Rs 7603.84"
   },
   {
    "id": "simple-compound-interest-056",
    "kind": "ci_amount",
    "args": [
-    5000,
-    10,
+    7800,
+    7,
     2
    ],
-   "answer": "Rs 6050"
+   "answer": "Rs 8930.22"
   },
   {
    "id": "simple-compound-interest-057",
    "kind": "ci_amount",
    "args": [
-    8000,
-    5,
-    2
+    9600,
+    11,
+    3
    ],
-   "answer": "Rs 8820"
+   "answer": "Rs 13129.2576"
   },
   {
    "id": "simple-compound-interest-058",
    "kind": "ci_amount",
    "args": [
-    10000,
-    10,
-    3
+    12500,
+    8,
+    2
    ],
-   "answer": "Rs 13310"
+   "answer": "Rs 14580"
   },
   {
    "id": "simple-compound-interest-059",
    "kind": "ci_amount",
    "args": [
-    6000,
-    10,
+    8400,
+    13,
     2
    ],
-   "answer": "Rs 7260"
+   "answer": "Rs 10725.96"
   },
   {
    "id": "simple-compound-interest-060",
    "kind": "ci_amount",
    "args": [
-    12000,
-    5,
+    7200,
+    12,
     2
    ],
-   "answer": "Rs 13230"
+   "answer": "Rs 9031.68"
   },
   {
    "id": "simple-compound-interest-061",
-   "kind": "ci_amount",
+   "kind": "ci_interest",
    "args": [
-    4000,
-    20,
+    6400,
+    9,
     2
    ],
-   "answer": "Rs 5760"
+   "answer": "Rs 1203.84"
   },
   {
    "id": "simple-compound-interest-062",
    "kind": "ci_interest",
    "args": [
-    5500,
-    10,
+    7800,
+    7,
     2
    ],
-   "answer": "Rs 1155"
+   "answer": "Rs 1130.22"
   },
   {
    "id": "simple-compound-interest-063",
    "kind": "ci_interest",
    "args": [
-    8500,
-    5,
-    2
+    9600,
+    11,
+    3
    ],
-   "answer": "Rs 871.25"
+   "answer": "Rs 3529.2576"
   },
   {
    "id": "simple-compound-interest-064",
    "kind": "ci_interest",
    "args": [
-    10000,
-    10,
-    3
+    12500,
+    8,
+    2
    ],
-   "answer": "Rs 3310"
+   "answer": "Rs 2080"
   },
   {
    "id": "simple-compound-interest-065",
    "kind": "ci_interest",
    "args": [
-    6000,
-    10,
+    8400,
+    13,
     2
    ],
-   "answer": "Rs 1260"
+   "answer": "Rs 2325.96"
   },
   {
    "id": "simple-compound-interest-066",
    "kind": "ci_interest",
    "args": [
-    12000,
-    5,
+    7200,
+    12,
     2
    ],
-   "answer": "Rs 1230"
+   "answer": "Rs 1831.68"
   },
   {
    "id": "simple-compound-interest-067",
-   "kind": "ci_interest",
+   "kind": "ci_half",
    "args": [
-    4000,
-    20,
+    6400,
+    9,
     2
    ],
-   "answer": "Rs 1760"
+   "answer": "Rs 7632.119044"
   },
   {
    "id": "simple-compound-interest-068",
    "kind": "ci_half",
    "args": [
-    10000,
-    20,
+    7800,
+    7,
     2
    ],
-   "answer": "Rs 14641"
+   "answer": "Rs 8950.679404875"
   },
   {
    "id": "simple-compound-interest-069",
    "kind": "ci_half",
    "args": [
-    20000,
-    20,
+    9600,
+    11,
     2
    ],
-   "answer": "Rs 29282"
+   "answer": "Rs 11892.716646"
   },
   {
    "id": "simple-compound-interest-070",
    "kind": "ci_half",
    "args": [
-    5000,
-    20,
+    12500,
+    8,
     2
    ],
-   "answer": "Rs 7320.5"
+   "answer": "Rs 14623.232"
   },
   {
    "id": "simple-compound-interest-071",
    "kind": "ci_half",
    "args": [
-    4000,
-    20,
+    8400,
+    13,
     2
    ],
-   "answer": "Rs 5856.4"
+   "answer": "Rs 10806.31734525"
   },
   {
    "id": "simple-compound-interest-072",
    "kind": "ci_half",
    "args": [
-    25000,
-    20,
+    7200,
+    12,
     2
    ],
-   "answer": "Rs 36602.5"
+   "answer": "Rs 9089.834112"
   },
   {
    "id": "simple-compound-interest-073",
-   "kind": "ci_half",
+   "kind": "ci_quarter",
    "args": [
-    16000,
-    20,
-    2
+    6400,
+    8,
+    1
    ],
-   "answer": "Rs 23425.6"
+   "answer": "Rs 6927.565824"
   },
   {
    "id": "simple-compound-interest-074",
    "kind": "ci_quarter",
    "args": [
-    10000,
-    40,
+    7800,
+    12,
     1
    ],
-   "answer": "Rs 14641"
+   "answer": "Rs 8778.968718"
   },
   {
    "id": "simple-compound-interest-075",
    "kind": "ci_quarter",
    "args": [
-    20000,
-    40,
+    9600,
+    16,
     1
    ],
-   "answer": "Rs 29282"
+   "answer": "Rs 11230.642176"
   },
   {
    "id": "simple-compound-interest-076",
    "kind": "ci_quarter",
    "args": [
-    5000,
-    40,
+    12500,
+    20,
     1
    ],
-   "answer": "Rs 7320.5"
+   "answer": "Rs 15193.828125"
   },
   {
    "id": "simple-compound-interest-077",
    "kind": "ci_quarter",
    "args": [
-    4000,
-    40,
+    8400,
+    24,
     1
    ],
-   "answer": "Rs 5856.4"
+   "answer": "Rs 10604.806464"
   },
   {
    "id": "simple-compound-interest-078",
    "kind": "ci_quarter",
    "args": [
-    25000,
-    40,
+    7200,
+    28,
     1
    ],
-   "answer": "Rs 36602.5"
+   "answer": "Rs 9437.731272"
   },
   {
    "id": "simple-compound-interest-079",
-   "kind": "ci_quarter",
+   "kind": "ci_rate",
    "args": [
-    16000,
-    40,
-    1
+    8000,
+    9680,
+    2
    ],
-   "answer": "Rs 23425.6"
+   "answer": "10.000000000000008881784197%"
   },
   {
    "id": "simple-compound-interest-080",
    "kind": "ci_rate",
    "args": [
-    12000,
-    14520,
-    2
+    10000,
+    13310,
+    3
    ],
    "answer": "10.000000000000008881784197%"
   },
@@ -760,69 +770,69 @@
    "id": "simple-compound-interest-081",
    "kind": "ci_rate",
    "args": [
-    8000,
-    8820,
+    5000,
+    7200,
     2
    ],
-   "answer": "5.000000000000004440892098501%"
+   "answer": "19.9999999999999964472863212%"
   },
   {
    "id": "simple-compound-interest-082",
    "kind": "ci_rate",
    "args": [
-    10000,
-    13310,
-    3
+    12800,
+    20000,
+    2
    ],
-   "answer": "10.000000000000008881784197%"
+   "answer": "25%"
   },
   {
    "id": "simple-compound-interest-083",
    "kind": "ci_rate",
    "args": [
-    6000,
-    7260,
+    10000,
+    12544,
     2
    ],
-   "answer": "10.000000000000008881784197%"
+   "answer": "11.9999999999999893418589636%"
   },
   {
    "id": "simple-compound-interest-084",
    "kind": "ci_rate",
    "args": [
-    12000,
-    13230,
+    6250,
+    7290,
     2
    ],
-   "answer": "5.000000000000004440892098501%"
+   "answer": "8.000000000000007105427357601%"
   },
   {
    "id": "simple-compound-interest-085",
-   "kind": "ci_rate",
+   "kind": "ci_time",
    "args": [
-    4000,
-    5760,
-    2
+    8000,
+    9680,
+    10
    ],
-   "answer": "19.9999999999999964472863212%"
+   "answer": "2"
   },
   {
    "id": "simple-compound-interest-086",
    "kind": "ci_time",
    "args": [
     10000,
-    12100,
+    13310,
     10
    ],
-   "answer": "2"
+   "answer": "3"
   },
   {
    "id": "simple-compound-interest-087",
    "kind": "ci_time",
    "args": [
-    8000,
-    8820,
-    5
+    6250,
+    7290,
+    8
    ],
    "answer": "2"
   },
@@ -830,49 +840,49 @@
    "id": "simple-compound-interest-088",
    "kind": "ci_time",
    "args": [
-    10000,
-    13310,
-    10
+    5000,
+    7200,
+    20
    ],
-   "answer": "3"
+   "answer": "2"
   },
   {
    "id": "simple-compound-interest-089",
    "kind": "ci_time",
    "args": [
-    5000,
-    6655,
-    10
+    12800,
+    20000,
+    25
    ],
-   "answer": "3"
+   "answer": "2"
   },
   {
    "id": "simple-compound-interest-090",
    "kind": "ci_time",
    "args": [
-    20000,
-    26620,
-    10
+    10000,
+    12544,
+    12
    ],
-   "answer": "3"
+   "answer": "2"
   },
   {
    "id": "simple-compound-interest-091",
-   "kind": "ci_time",
+   "kind": "ci_principal",
    "args": [
-    6000,
-    7260,
-    10
+    9680,
+    10,
+    2
    ],
-   "answer": "2"
+   "answer": "Rs 8000"
   },
   {
    "id": "simple-compound-interest-092",
    "kind": "ci_principal",
    "args": [
-    14641,
+    13310,
     10,
-    4
+    3
    ],
    "answer": "Rs 10000"
   },
@@ -880,104 +890,94 @@
    "id": "simple-compound-interest-093",
    "kind": "ci_principal",
    "args": [
-    8820,
-    5,
+    7290,
+    8,
     2
    ],
-   "answer": "Rs 8000"
+   "answer": "Rs 6250"
   },
   {
    "id": "simple-compound-interest-094",
    "kind": "ci_principal",
    "args": [
-    13310,
-    10,
-    3
+    7200,
+    20,
+    2
    ],
-   "answer": "Rs 10000"
+   "answer": "Rs 5000"
   },
   {
    "id": "simple-compound-interest-095",
    "kind": "ci_principal",
    "args": [
-    7260,
-    10,
+    20000,
+    25,
     2
    ],
-   "answer": "Rs 6000"
+   "answer": "Rs 12800"
   },
   {
    "id": "simple-compound-interest-096",
    "kind": "ci_principal",
    "args": [
-    13230,
-    5,
+    12544,
+    12,
     2
    ],
-   "answer": "Rs 12000"
+   "answer": "Rs 10000"
   },
   {
    "id": "simple-compound-interest-097",
-   "kind": "ci_principal",
+   "kind": "ci_depreciate",
    "args": [
-    5760,
-    20,
+    12000,
+    11,
     2
    ],
-   "answer": "Rs 4000"
+   "answer": "Rs 9505.2"
   },
   {
    "id": "simple-compound-interest-098",
    "kind": "ci_depreciate",
    "args": [
-    12000,
-    10,
+    20000,
+    9,
     2
    ],
-   "answer": "Rs 9720"
+   "answer": "Rs 16562"
   },
   {
    "id": "simple-compound-interest-099",
    "kind": "ci_depreciate",
    "args": [
-    20000,
-    10,
+    50000,
+    15,
     2
    ],
-   "answer": "Rs 16200"
+   "answer": "Rs 36125"
   },
   {
    "id": "simple-compound-interest-100",
    "kind": "ci_depreciate",
    "args": [
-    50000,
+    8000,
     20,
     2
    ],
-   "answer": "Rs 32000"
+   "answer": "Rs 5120"
   },
   {
    "id": "simple-compound-interest-101",
    "kind": "ci_depreciate",
    "args": [
-    8000,
-    25,
-    2
+    12000,
+    13,
+    3
    ],
-   "answer": "Rs 4500"
+   "answer": "Rs 7902.036"
   },
   {
    "id": "simple-compound-interest-102",
-   "kind": "ci_depreciate",
-   "args": [
-    12000,
-    10,
-    3
-   ],
-   "answer": "Rs 8748"
-  },
-  {
-   "id": "simple-compound-interest-103",
    "kind": "ci_depreciate",
    "args": [
     16000,
@@ -987,162 +987,172 @@
    "answer": "Rs 9000"
   },
   {
+   "id": "simple-compound-interest-103",
+   "kind": "si_ci_ratio",
+   "args": [
+    8
+   ],
+   "answer": "200:208"
+  },
+  {
    "id": "simple-compound-interest-104",
    "kind": "si_ci_ratio",
    "args": [
-    10
+    12
    ],
-   "answer": "200:210"
+   "answer": "200:212"
   },
   {
    "id": "simple-compound-interest-105",
    "kind": "si_ci_ratio",
    "args": [
-    20
+    18
    ],
-   "answer": "200:220"
+   "answer": "200:218"
   },
   {
    "id": "simple-compound-interest-106",
    "kind": "si_ci_ratio",
    "args": [
-    25
+    24
    ],
-   "answer": "200:225"
+   "answer": "200:224"
   },
   {
    "id": "simple-compound-interest-107",
    "kind": "si_ci_ratio",
    "args": [
-    50
+    32
    ],
-   "answer": "200:250"
+   "answer": "200:232"
   },
   {
    "id": "simple-compound-interest-108",
    "kind": "si_ci_ratio",
    "args": [
-    5
+    40
    ],
-   "answer": "200:205"
+   "answer": "200:240"
   },
   {
    "id": "simple-compound-interest-109",
-   "kind": "si_ci_ratio",
+   "kind": "ci_two_rates",
    "args": [
-    100
+    10000,
+    9,
+    11
    ],
-   "answer": "200:300"
+   "answer": "Rs 12099"
   },
   {
    "id": "simple-compound-interest-110",
    "kind": "ci_two_rates",
    "args": [
-    10000,
-    10,
-    20
+    8000,
+    11,
+    13
    ],
-   "answer": "Rs 13200"
+   "answer": "Rs 10034.4"
   },
   {
    "id": "simple-compound-interest-111",
    "kind": "ci_two_rates",
    "args": [
-    8000,
-    10,
-    25
+    5000,
+    12,
+    15
    ],
-   "answer": "Rs 11000"
+   "answer": "Rs 6440"
   },
   {
    "id": "simple-compound-interest-112",
    "kind": "ci_two_rates",
    "args": [
-    5000,
-    20,
+    12000,
+    8,
     10
    ],
-   "answer": "Rs 6600"
+   "answer": "Rs 14256"
   },
   {
    "id": "simple-compound-interest-113",
    "kind": "ci_two_rates",
    "args": [
-    12000,
-    10,
-    10
+    6000,
+    15,
+    12
    ],
-   "answer": "Rs 14520"
+   "answer": "Rs 7728"
   },
   {
    "id": "simple-compound-interest-114",
    "kind": "ci_two_rates",
    "args": [
-    6000,
-    25,
-    20
+    4000,
+    13,
+    17
    ],
-   "answer": "Rs 9000"
+   "answer": "Rs 5288.4"
   },
   {
    "id": "simple-compound-interest-115",
-   "kind": "ci_two_rates",
+   "kind": "ci_growth",
    "args": [
-    4000,
-    20,
-    25
+    12500,
+    9,
+    2
    ],
-   "answer": "Rs 6000"
+   "answer": "14851.25"
   },
   {
    "id": "simple-compound-interest-116",
    "kind": "ci_growth",
    "args": [
-    10000,
-    10,
-    2
+    18000,
+    7,
+    3
    ],
-   "answer": "12100"
+   "answer": "22050.774"
   },
   {
    "id": "simple-compound-interest-117",
    "kind": "ci_growth",
    "args": [
-    20000,
-    5,
+    24000,
+    11,
     2
    ],
-   "answer": "22050"
+   "answer": "29570.4"
   },
   {
    "id": "simple-compound-interest-118",
    "kind": "ci_growth",
    "args": [
-    50000,
-    20,
+    32000,
+    8,
     2
    ],
-   "answer": "72000"
+   "answer": "37324.8"
   },
   {
    "id": "simple-compound-interest-119",
    "kind": "ci_growth",
    "args": [
-    8000,
-    25,
+    45000,
+    13,
     2
    ],
-   "answer": "12500"
+   "answer": "57460.5"
   },
   {
    "id": "simple-compound-interest-120",
    "kind": "ci_growth",
    "args": [
-    12000,
-    10,
-    3
+    56000,
+    12,
+    2
    ],
-   "answer": "15972"
+   "answer": "70246.4"
   }
  ]
 }

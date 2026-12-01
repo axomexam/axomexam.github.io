@@ -2,728 +2,1648 @@
   {
     "id": "profit-loss-001",
     "q": {
-      "en": "A shopkeeper buys an article for Rs 500 and sells it for Rs 575. Find the profit percentage.",
-      "as": "এজন দোকানীয়ে ৫০০ টকাত এটা বস্তু কিনি ৫৭৫ টকাত বিক্ৰী কৰে। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "A shopkeeper buys an article for Rs 1240 and sells it for Rs 1513. Find the profit percentage.",
+      "as": "এজন দোকানীয়ে ১২৪০ টকাত বস্তু কিনি ১৫১৩ টকাত বিক্ৰী কৰে। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "10%",
-        "as": "১০%"
+        "en": "1365/62%",
+        "as": "১৩৬৫/৬২%"
       },
       {
-        "en": "15%",
-        "as": "১৫%"
+        "en": "1427/62%",
+        "as": "১৪২৭/৬২%"
       },
       {
-        "en": "20%",
-        "as": "২০%"
+        "en": "1303/62%",
+        "as": "১৩০৩/৬২%"
       },
       {
-        "en": "25%",
-        "as": "২৫%"
+        "en": "1489/62%",
+        "as": "১৪৮৯/৬২%"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Profit = 575 - 500 = Rs 75. Profit % = (75 / 500) x 100 = 15%.",
-      "as": "লাভ = ৫৭৫ - ৫০০ = ৭৫ টকা। লাভ % = (৭৫ / ৫০০) x ১০০ = ১৫%।"
-    }
+      "en": "Profit = 1513 - 1240 = 273; profit % = (273 / 1240) x 100 = 1365/62%.",
+      "as": "লাভ = ১৫১৩ - ১২৪০ = ২৭৩; লাভ % = (২৭৩ / ১২৪০) x ১০০ = ১৩৬৫/৬২%। শুদ্ধ উত্তৰ: ১৩৬৫/৬২%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_profit_pct"
+    ],
+    "_kind": "pl_profit_pct",
+    "_args": [
+      1240,
+      1513
+    ]
   },
   {
     "id": "profit-loss-002",
     "q": {
-      "en": "A shopkeeper buys an article for Rs 600 and sells it for Rs 750. Find the profit percentage.",
-      "as": "এজন দোকানীয়ে ৬০০ টকাত বস্তু কিনি ৭৫০ টকাত বিক্ৰী কৰে। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "A shopkeeper buys an article for Rs 1850 and sells it for Rs 2257. Find the profit percentage.",
+      "as": "এজন দোকানীয়ে ১৮৫০ টকাত বস্তু কিনি ২২৫৭ টকাত বিক্ৰী কৰে। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "26%",
-        "as": "২৬%"
+        "en": "23%",
+        "as": "২৩%"
       },
       {
-        "en": "25%",
-        "as": "২৫%"
+        "en": "22%",
+        "as": "২২%"
+      },
+      {
+        "en": "21%",
+        "as": "২১%"
       },
       {
         "en": "24%",
         "as": "২৪%"
-      },
-      {
-        "en": "27%",
-        "as": "২৭%"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Profit = 750 - 600 = 150; profit % = (150 / 600) x 100 = 25%.",
-      "as": "লাভ = ৭৫০ - ৬০০ = ১৫০; লাভ % = (১৫০ / ৬০০) x ১০০ = ২৫%।"
-    }
+      "en": "Profit = 2257 - 1850 = 407; profit % = (407 / 1850) x 100 = 22%.",
+      "as": "লাভ = ২২৫৭ - ১৮৫০ = ৪০৭; লাভ % = (৪০৭ / ১৮৫০) x ১০০ = ২২%। শুদ্ধ উত্তৰ: ২২%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_profit_pct"
+    ],
+    "_kind": "pl_profit_pct",
+    "_args": [
+      1850,
+      2257
+    ]
   },
   {
     "id": "profit-loss-003",
     "q": {
-      "en": "A shopkeeper buys an article for Rs 1000 and sells it for Rs 1150. Find the profit percentage.",
-      "as": "এজন দোকানীয়ে ১০০০ টকাত বস্তু কিনি ১১৫০ টকাত বিক্ৰী কৰে। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "A shopkeeper buys an article for Rs 2460 and sells it for Rs 3075. Find the profit percentage.",
+      "as": "এজন দোকানীয়ে ২৪৬০ টকাত বস্তু কিনি ৩০৭৫ টকাত বিক্ৰী কৰে। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "16%",
-        "as": "১৬%"
+        "en": "26%",
+        "as": "২৬%"
       },
       {
-        "en": "14%",
-        "as": "১৪%"
+        "en": "24%",
+        "as": "২৪%"
       },
       {
-        "en": "15%",
-        "as": "১৫%"
+        "en": "25%",
+        "as": "২৫%"
       },
       {
-        "en": "17%",
-        "as": "১৭%"
+        "en": "27%",
+        "as": "২৭%"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Profit = 1150 - 1000 = 150; profit % = (150 / 1000) x 100 = 15%.",
-      "as": "লাভ = ১১৫০ - ১০০০ = ১৫০; লাভ % = (১৫০ / ১০০০) x ১০০ = ১৫%।"
-    }
+      "en": "Profit = 3075 - 2460 = 615; profit % = (615 / 2460) x 100 = 25%.",
+      "as": "লাভ = ৩০৭৫ - ২৪৬০ = ৬১৫; লাভ % = (৬১৫ / ২৪৬০) x ১০০ = ২৫%। শুদ্ধ উত্তৰ: ২৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_profit_pct"
+    ],
+    "_kind": "pl_profit_pct",
+    "_args": [
+      2460,
+      3075
+    ]
   },
   {
     "id": "profit-loss-004",
     "q": {
-      "en": "A shopkeeper buys an article for Rs 1400 and sells it for Rs 1750. Find the profit percentage.",
-      "as": "এজন দোকানীয়ে ১৪০০ টকাত বস্তু কিনি ১৭৫০ টকাত বিক্ৰী কৰে। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "A shopkeeper buys an article for Rs 1720 and sells it for Rs 2107. Find the profit percentage.",
+      "as": "এজন দোকানীয়ে ১৭২০ টকাত বস্তু কিনি ২১০৭ টকাত বিক্ৰী কৰে। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "26%",
-        "as": "২৬%"
+        "en": "23.5%",
+        "as": "২৩.৫%"
       },
       {
-        "en": "24%",
-        "as": "২৪%"
+        "en": "21.5%",
+        "as": "২১.৫%"
       },
       {
-        "en": "27%",
-        "as": "২৭%"
+        "en": "24.5%",
+        "as": "২৪.৫%"
       },
       {
-        "en": "25%",
-        "as": "২৫%"
+        "en": "22.5%",
+        "as": "২২.৫%"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Profit = 1750 - 1400 = 350; profit % = (350 / 1400) x 100 = 25%.",
-      "as": "লাভ = ১৭৫০ - ১৪০০ = ৩৫০; লাভ % = (৩৫০ / ১৪০০) x ১০০ = ২৫%।"
-    }
+      "en": "Profit = 2107 - 1720 = 387; profit % = (387 / 1720) x 100 = 22.5%.",
+      "as": "লাভ = ২১০৭ - ১৭২০ = ৩৮৭; লাভ % = (৩৮৭ / ১৭২০) x ১০০ = ২২.৫%। শুদ্ধ উত্তৰ: ২২.৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_profit_pct"
+    ],
+    "_kind": "pl_profit_pct",
+    "_args": [
+      1720,
+      2107
+    ]
   },
   {
     "id": "profit-loss-005",
     "q": {
-      "en": "A shopkeeper buys an article for Rs 720 and sells it for Rs 900. Find the profit percentage.",
-      "as": "এজন দোকানীয়ে ৭২০ টকাত বস্তু কিনি ৯০০ টকাত বিক্ৰী কৰে। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "A shopkeeper buys an article for Rs 2850 and sells it for Rs 3705. Find the profit percentage.",
+      "as": "এজন দোকানীয়ে ২৮৫০ টকাত বস্তু কিনি ৩৭০৫ টকাত বিক্ৰী কৰে। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "26%",
-        "as": "২৬%"
+        "en": "31%",
+        "as": "৩১%"
       },
       {
-        "en": "24%",
-        "as": "২৪%"
+        "en": "29%",
+        "as": "২৯%"
+      },
+      {
+        "en": "30%",
+        "as": "৩০%"
+      },
+      {
+        "en": "32%",
+        "as": "৩২%"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Profit = 3705 - 2850 = 855; profit % = (855 / 2850) x 100 = 30%.",
+      "as": "লাভ = ৩৭০৫ - ২৮৫০ = ৮৫৫; লাভ % = (৮৫৫ / ২৮৫০) x ১০০ = ৩০%। শুদ্ধ উত্তৰ: ৩০%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_profit_pct"
+    ],
+    "_kind": "pl_profit_pct",
+    "_args": [
+      2850,
+      3705
+    ]
+  },
+  {
+    "id": "profit-loss-006",
+    "q": {
+      "en": "A shopkeeper buys an article for Rs 3950 and sells it for Rs 4977. Find the profit percentage.",
+      "as": "এজন দোকানীয়ে ৩৯৫০ টকাত বস্তু কিনি ৪৯৭৭ টকাত বিক্ৰী কৰে। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "27%",
+        "as": "২৭%"
       },
       {
         "en": "25%",
         "as": "২৫%"
       },
       {
-        "en": "27%",
-        "as": "২৭%"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Profit = 900 - 720 = 180; profit % = (180 / 720) x 100 = 25%.",
-      "as": "লাভ = ৯০০ - ৭২০ = ১৮০; লাভ % = (১৮০ / ৭২০) x ১০০ = ২৫%।"
-    }
-  },
-  {
-    "id": "profit-loss-006",
-    "q": {
-      "en": "A shopkeeper buys an article for Rs 850 and sells it for Rs 1020. Find the profit percentage.",
-      "as": "এজন দোকানীয়ে ৮৫০ টকাত বস্তু কিনি ১০২০ টকাত বিক্ৰী কৰে। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "21%",
-        "as": "২১%"
+        "en": "28%",
+        "as": "২৮%"
       },
       {
-        "en": "19%",
-        "as": "১৯%"
-      },
-      {
-        "en": "22%",
-        "as": "২২%"
-      },
-      {
-        "en": "20%",
-        "as": "২০%"
+        "en": "26%",
+        "as": "২৬%"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Profit = 1020 - 850 = 170; profit % = (170 / 850) x 100 = 20%.",
-      "as": "লাভ = ১০২০ - ৮৫০ = ১৭০; লাভ % = (১৭০ / ৮৫০) x ১০০ = ২০%।"
-    }
+      "en": "Profit = 4977 - 3950 = 1027; profit % = (1027 / 3950) x 100 = 26%.",
+      "as": "লাভ = ৪৯৭৭ - ৩৯৫০ = ১০২৭; লাভ % = (১০২৭ / ৩৯৫০) x ১০০ = ২৬%। শুদ্ধ উত্তৰ: ২৬%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_profit_pct"
+    ],
+    "_kind": "pl_profit_pct",
+    "_args": [
+      3950,
+      4977
+    ]
   },
   {
     "id": "profit-loss-007",
     "q": {
-      "en": "A shopkeeper buys an article for Rs 950 and sells it for Rs 1140. Find the profit percentage.",
-      "as": "এজন দোকানীয়ে ৯৫০ টকাত বস্তু কিনি ১১৪০ টকাত বিক্ৰী কৰে। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "A shopkeeper buys an article for Rs 1240 and sells it for Rs 987. Find the loss percentage.",
+      "as": "এজন দোকানীয়ে ১২৪০ টকাত বস্তু কিনি ৯৮৭ টকাত বিক্ৰী কৰে। লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "20%",
-        "as": "২০%"
+        "en": "1265/62%",
+        "as": "১২৬৫/৬২%"
       },
       {
-        "en": "21%",
-        "as": "২১%"
+        "en": "1327/62%",
+        "as": "১৩২৭/৬২%"
       },
       {
-        "en": "19%",
-        "as": "১৯%"
+        "en": "1203/62%",
+        "as": "১২০৩/৬২%"
       },
       {
-        "en": "22%",
-        "as": "২২%"
+        "en": "1389/62%",
+        "as": "১৩৮৯/৬২%"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Profit = 1140 - 950 = 190; profit % = (190 / 950) x 100 = 20%.",
-      "as": "লাভ = ১১৪০ - ৯৫০ = ১৯০; লাভ % = (১৯০ / ৯৫০) x ১০০ = ২০%।"
-    }
+      "en": "Loss = 1240 - 987 = 253; loss % = (253 / 1240) x 100 = 1265/62%.",
+      "as": "লোকচান = ১২৪০ - ৯৮৭ = ২৫৩; লোকচান % = (২৫৩ / ১২৪০) x ১০০ = ১২৬৫/৬২%। শুদ্ধ উত্তৰ: ১২৬৫/৬২%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_loss_pct"
+    ],
+    "_kind": "pl_loss_pct",
+    "_args": [
+      1240,
+      987
+    ]
   },
   {
     "id": "profit-loss-008",
     "q": {
-      "en": "A shopkeeper buys an article for Rs 600 and sells it for Rs 480. Find the loss percentage.",
-      "as": "এজন দোকানীয়ে ৬০০ টকাত বস্তু কিনি ৪৮০ টকাত বিক্ৰী কৰে। লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "A shopkeeper buys an article for Rs 1850 and sells it for Rs 1489. Find the loss percentage.",
+      "as": "এজন দোকানীয়ে ১৮৫০ টকাত বস্তু কিনি ১৪৮৯ টকাত বিক্ৰী কৰে। লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "21%",
-        "as": "২১%"
+        "en": "759/37%",
+        "as": "৭৫৯/৩৭%"
       },
       {
-        "en": "20%",
-        "as": "২০%"
+        "en": "722/37%",
+        "as": "৭২২/৩৭%"
       },
       {
-        "en": "19%",
-        "as": "১৯%"
+        "en": "685/37%",
+        "as": "৬৮৫/৩৭%"
       },
       {
-        "en": "22%",
-        "as": "২২%"
+        "en": "796/37%",
+        "as": "৭৯৬/৩৭%"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Loss = 600 - 480 = 120; loss % = (120 / 600) x 100 = 20%.",
-      "as": "লোকচান = ৬০০ - ৪৮০ = ১২০; লোকচান % = (১২০ / ৬০০) x ১০০ = ২০%।"
-    }
+      "en": "Loss = 1850 - 1489 = 361; loss % = (361 / 1850) x 100 = 722/37%.",
+      "as": "লোকচান = ১৮৫০ - ১৪৮৯ = ৩৬১; লোকচান % = (৩৬১ / ১৮৫০) x ১০০ = ৭২২/৩৭%। শুদ্ধ উত্তৰ: ৭২২/৩৭%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_loss_pct"
+    ],
+    "_kind": "pl_loss_pct",
+    "_args": [
+      1850,
+      1489
+    ]
   },
   {
     "id": "profit-loss-009",
     "q": {
-      "en": "A shopkeeper buys an article for Rs 900 and sells it for Rs 810. Find the loss percentage.",
-      "as": "এজন দোকানীয়ে ৯০০ টকাত বস্তু কিনি ৮১০ টকাত বিক্ৰী কৰে। লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "A shopkeeper buys an article for Rs 2460 and sells it for Rs 1907. Find the loss percentage.",
+      "as": "এজন দোকানীয়ে ২৪৬০ টকাত বস্তু কিনি ১৯০৭ টকাত বিক্ৰী কৰে। লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "11%",
-        "as": "১১%"
+        "en": "2888/123%",
+        "as": "২৮৮৮/১২৩%"
       },
       {
-        "en": "9%",
-        "as": "৯%"
+        "en": "2642/123%",
+        "as": "২৬৪২/১২৩%"
       },
       {
-        "en": "12%",
-        "as": "১২%"
+        "en": "3011/123%",
+        "as": "৩০১১/১২৩%"
       },
       {
-        "en": "10%",
-        "as": "১০%"
+        "en": "2765/123%",
+        "as": "২৭৬৫/১২৩%"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Loss = 900 - 810 = 90; loss % = (90 / 900) x 100 = 10%.",
-      "as": "লোকচান = ৯০০ - ৮১০ = ৯০; লোকচান % = (৯০ / ৯০০) x ১০০ = ১০%।"
-    }
+      "en": "Loss = 2460 - 1907 = 553; loss % = (553 / 2460) x 100 = 2765/123%.",
+      "as": "লোকচান = ২৪৬০ - ১৯০৭ = ৫৫৩; লোকচান % = (৫৫৩ / ২৪৬০) x ১০০ = ২৭৬৫/১২৩%। শুদ্ধ উত্তৰ: ২৭৬৫/১২৩%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_loss_pct"
+    ],
+    "_kind": "pl_loss_pct",
+    "_args": [
+      2460,
+      1907
+    ]
   },
   {
     "id": "profit-loss-010",
     "q": {
-      "en": "A shopkeeper buys an article for Rs 1400 and sells it for Rs 1120. Find the loss percentage.",
-      "as": "এজন দোকানীয়ে ১৪০০ টকাত বস্তু কিনি ১১২০ টকাত বিক্ৰী কৰে। লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "A shopkeeper buys an article for Rs 1720 and sells it for Rs 1359. Find the loss percentage.",
+      "as": "এজন দোকানীয়ে ১৭২০ টকাত বস্তু কিনি ১৩৫৯ টকাত বিক্ৰী কৰে। লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "20%",
-        "as": "২০%"
+        "en": "1805/86%",
+        "as": "১৮০৫/৮৬%"
       },
       {
-        "en": "21%",
-        "as": "২১%"
+        "en": "1891/86%",
+        "as": "১৮৯১/৮৬%"
       },
       {
-        "en": "19%",
-        "as": "১৯%"
+        "en": "1719/86%",
+        "as": "১৭১৯/৮৬%"
       },
       {
-        "en": "22%",
-        "as": "২২%"
+        "en": "1977/86%",
+        "as": "১৯৭৭/৮৬%"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Loss = 1400 - 1120 = 280; loss % = (280 / 1400) x 100 = 20%.",
-      "as": "লোকচান = ১৪০০ - ১১২০ = ২৮০; লোকচান % = (২৮০ / ১৪০০) x ১০০ = ২০%।"
-    }
+      "en": "Loss = 1720 - 1359 = 361; loss % = (361 / 1720) x 100 = 1805/86%.",
+      "as": "লোকচান = ১৭২০ - ১৩৫৯ = ৩৬১; লোকচান % = (৩৬১ / ১৭২০) x ১০০ = ১৮০৫/৮৬%। শুদ্ধ উত্তৰ: ১৮০৫/৮৬%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_loss_pct"
+    ],
+    "_kind": "pl_loss_pct",
+    "_args": [
+      1720,
+      1359
+    ]
   },
   {
     "id": "profit-loss-011",
     "q": {
-      "en": "A shopkeeper buys an article for Rs 720 and sells it for Rs 630. Find the loss percentage.",
-      "as": "এজন দোকানীয়ে ৭২০ টকাত বস্তু কিনি ৬৩০ টকাত বিক্ৰী কৰে। লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "A shopkeeper buys an article for Rs 2850 and sells it for Rs 2138. Find the loss percentage.",
+      "as": "এজন দোকানীয়ে ২৮৫০ টকাত বস্তু কিনি ২১৩৮ টকাত বিক্ৰী কৰে। লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "13.5%",
-        "as": "১৩.৫%"
+        "en": "1481/57%",
+        "as": "১৪৮১/৫৭%"
       },
       {
-        "en": "12.5%",
-        "as": "১২.৫%"
+        "en": "1424/57%",
+        "as": "১৪২৪/৫৭%"
       },
       {
-        "en": "11.5%",
-        "as": "১১.৫%"
+        "en": "1367/57%",
+        "as": "১৩৬৭/৫৭%"
       },
       {
-        "en": "14.5%",
-        "as": "১৪.৫%"
+        "en": "1538/57%",
+        "as": "১৫৩৮/৫৭%"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Loss = 720 - 630 = 90; loss % = (90 / 720) x 100 = 12.5%.",
-      "as": "লোকচান = ৭২০ - ৬৩০ = ৯০; লোকচান % = (৯০ / ৭২০) x ১০০ = ১২.৫%।"
-    }
+      "en": "Loss = 2850 - 2138 = 712; loss % = (712 / 2850) x 100 = 1424/57%.",
+      "as": "লোকচান = ২৮৫০ - ২১৩৮ = ৭১২; লোকচান % = (৭১২ / ২৮৫০) x ১০০ = ১৪২৪/৫৭%। শুদ্ধ উত্তৰ: ১৪২৪/৫৭%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_loss_pct"
+    ],
+    "_kind": "pl_loss_pct",
+    "_args": [
+      2850,
+      2138
+    ]
   },
   {
     "id": "profit-loss-012",
     "q": {
-      "en": "A shopkeeper buys an article for Rs 850 and sells it for Rs 680. Find the loss percentage.",
-      "as": "এজন দোকানীয়ে ৮৫০ টকাত বস্তু কিনি ৬৮০ টকাত বিক্ৰী কৰে। লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "A shopkeeper buys an article for Rs 3950 and sells it for Rs 2923. Find the loss percentage.",
+      "as": "এজন দোকানীয়ে ৩৯৫০ টকাত বস্তু কিনি ২৯২৩ টকাত বিক্ৰী কৰে। লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "21%",
-        "as": "২১%"
+        "en": "27%",
+        "as": "২৭%"
       },
       {
-        "en": "19%",
-        "as": "১৯%"
+        "en": "25%",
+        "as": "২৫%"
       },
       {
-        "en": "20%",
-        "as": "২০%"
+        "en": "26%",
+        "as": "২৬%"
       },
       {
-        "en": "22%",
-        "as": "২২%"
+        "en": "28%",
+        "as": "২৮%"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Loss = 850 - 680 = 170; loss % = (170 / 850) x 100 = 20%.",
-      "as": "লোকচান = ৮৫০ - ৬৮০ = ১৭০; লোকচান % = (১৭০ / ৮৫০) x ১০০ = ২০%।"
-    }
+      "en": "Loss = 3950 - 2923 = 1027; loss % = (1027 / 3950) x 100 = 26%.",
+      "as": "লোকচান = ৩৯৫০ - ২৯২৩ = ১০২৭; লোকচান % = (১০২৭ / ৩৯৫০) x ১০০ = ২৬%। শুদ্ধ উত্তৰ: ২৬%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_loss_pct"
+    ],
+    "_kind": "pl_loss_pct",
+    "_args": [
+      3950,
+      2923
+    ]
   },
   {
     "id": "profit-loss-013",
     "q": {
-      "en": "A shopkeeper buys an article for Rs 950 and sells it for Rs 855. Find the loss percentage.",
-      "as": "এজন দোকানীয়ে ৯৫০ টকাত বস্তু কিনি ৮৫৫ টকাত বিক্ৰী কৰে। লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "An article costs Rs 1240. At what price should it be sold to gain 17%?",
+      "as": "এটা বস্তুৰ ক্ৰয় মূল্য ১২৪০ টকা। ১৭% লাভ কৰিবলৈ কিমান টকাত বিক্ৰী কৰিব?"
     },
     "options": [
       {
-        "en": "11%",
-        "as": "১১%"
+        "en": "Rs 1595.88",
+        "as": "Rs ১৫৯৫.৮৮"
       },
       {
-        "en": "10%",
-        "as": "১০%"
+        "en": "Rs 1450.8",
+        "as": "Rs ১৪৫০.৮"
       },
       {
-        "en": "9%",
-        "as": "৯%"
+        "en": "Rs 1305.72",
+        "as": "Rs ১৩০৫.৭২"
       },
       {
-        "en": "12%",
-        "as": "১২%"
+        "en": "Rs 1740.96",
+        "as": "Rs ১৭৪০.৯৬"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Loss = 950 - 855 = 95; loss % = (95 / 950) x 100 = 10%.",
-      "as": "লোকচান = ৯৫০ - ৮৫৫ = ৯৫; লোকচান % = (৯৫ / ৯৫০) x ১০০ = ১০%।"
-    }
+      "en": "Selling price = 1240 x (100 + 17) / 100 = Rs 1450.8.",
+      "as": "বিক্ৰী মূল্য = ১২৪০ x (১০০ + ১৭) / ১০০ = ১৪৫০.৮ টকা। শুদ্ধ উত্তৰ: Rs ১৪৫০.৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_sp_profit"
+    ],
+    "_kind": "pl_sp_profit",
+    "_args": [
+      1240,
+      17
+    ]
   },
   {
     "id": "profit-loss-014",
     "q": {
-      "en": "An article costs Rs 600. At what price should it be sold to gain 25%?",
-      "as": "এটা বস্তুৰ ক্ৰয় মূল্য ৬০০ টকা। ২৫% লাভ কৰিবলৈ কিমান টকাত বিক্ৰী কৰিব?"
+      "en": "An article costs Rs 1850. At what price should it be sold to gain 23%?",
+      "as": "এটা বস্তুৰ ক্ৰয় মূল্য ১৮৫০ টকা। ২৩% লাভ কৰিবলৈ কিমান টকাত বিক্ৰী কৰিব?"
     },
     "options": [
       {
-        "en": "Rs 825",
-        "as": "Rs ৮২৫"
+        "en": "Rs 2503.05",
+        "as": "Rs ২৫০৩.০৫"
       },
       {
-        "en": "Rs 675",
-        "as": "Rs ৬৭৫"
+        "en": "Rs 2047.95",
+        "as": "Rs ২০৪৭.৯৫"
       },
       {
-        "en": "Rs 750",
-        "as": "Rs ৭৫০"
+        "en": "Rs 2275.5",
+        "as": "Rs ২২৭৫.৫"
       },
       {
-        "en": "Rs 900",
-        "as": "Rs ৯০০"
+        "en": "Rs 2730.6",
+        "as": "Rs ২৭৩০.৬"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Selling price = 600 x (100 + 25) / 100 = Rs 750.",
-      "as": "বিক্ৰী মূল্য = ৬০০ x (১০০ + ২৫) / ১০০ = ৭৫০ টকা।"
-    }
+      "en": "Selling price = 1850 x (100 + 23) / 100 = Rs 2275.5.",
+      "as": "বিক্ৰী মূল্য = ১৮৫০ x (১০০ + ২৩) / ১০০ = ২২৭৫.৫ টকা। শুদ্ধ উত্তৰ: Rs ২২৭৫.৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_sp_profit"
+    ],
+    "_kind": "pl_sp_profit",
+    "_args": [
+      1850,
+      23
+    ]
   },
   {
     "id": "profit-loss-015",
     "q": {
-      "en": "An article costs Rs 1000. At what price should it be sold to gain 15%?",
-      "as": "এটা বস্তুৰ ক্ৰয় মূল্য ১০০০ টকা। ১৫% লাভ কৰিবলৈ কিমান টকাত বিক্ৰী কৰিব?"
+      "en": "An article costs Rs 2460. At what price should it be sold to gain 28%?",
+      "as": "এটা বস্তুৰ ক্ৰয় মূল্য ২৪৬০ টকা। ২৮% লাভ কৰিবলৈ কিমান টকাত বিক্ৰী কৰিব?"
     },
     "options": [
       {
-        "en": "Rs 1265",
-        "as": "Rs ১২৬৫"
+        "en": "Rs 3463.68",
+        "as": "Rs ৩৪৬৩.৬৮"
       },
       {
-        "en": "Rs 1035",
-        "as": "Rs ১০৩৫"
+        "en": "Rs 2833.92",
+        "as": "Rs ২৮৩৩.৯২"
       },
       {
-        "en": "Rs 1380",
-        "as": "Rs ১৩৮০"
+        "en": "Rs 3778.56",
+        "as": "Rs ৩৭৭৮.৫৬"
       },
       {
-        "en": "Rs 1150",
-        "as": "Rs ১১৫০"
+        "en": "Rs 3148.8",
+        "as": "Rs ৩১৪৮.৮"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Selling price = 1000 x (100 + 15) / 100 = Rs 1150.",
-      "as": "বিক্ৰী মূল্য = ১০০০ x (১০০ + ১৫) / ১০০ = ১১৫০ টকা।"
-    }
+      "en": "Selling price = 2460 x (100 + 28) / 100 = Rs 3148.8.",
+      "as": "বিক্ৰী মূল্য = ২৪৬০ x (১০০ + ২৮) / ১০০ = ৩১৪৮.৮ টকা। শুদ্ধ উত্তৰ: Rs ৩১৪৮.৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_sp_profit"
+    ],
+    "_kind": "pl_sp_profit",
+    "_args": [
+      2460,
+      28
+    ]
   },
   {
     "id": "profit-loss-016",
     "q": {
-      "en": "An article costs Rs 1400. At what price should it be sold to gain 25%?",
-      "as": "এটা বস্তুৰ ক্ৰয় মূল্য ১৪০০ টকা। ২৫% লাভ কৰিবলৈ কিমান টকাত বিক্ৰী কৰিব?"
+      "en": "An article costs Rs 1720. At what price should it be sold to gain 37%?",
+      "as": "এটা বস্তুৰ ক্ৰয় মূল্য ১৭২০ টকা। ৩৭% লাভ কৰিবলৈ কিমান টকাত বিক্ৰী কৰিব?"
     },
     "options": [
       {
-        "en": "Rs 1750",
-        "as": "Rs ১৭৫০"
+        "en": "Rs 2356.4",
+        "as": "Rs ২৩৫৬.৪"
       },
       {
-        "en": "Rs 1925",
-        "as": "Rs ১৯২৫"
+        "en": "Rs 2592.04",
+        "as": "Rs ২৫৯২.০৪"
       },
       {
-        "en": "Rs 1575",
-        "as": "Rs ১৫৭৫"
+        "en": "Rs 2120.76",
+        "as": "Rs ২১২০.৭৬"
       },
       {
-        "en": "Rs 2100",
-        "as": "Rs ২১০০"
+        "en": "Rs 2827.68",
+        "as": "Rs ২৮২৭.৬৮"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Selling price = 1400 x (100 + 25) / 100 = Rs 1750.",
-      "as": "বিক্ৰী মূল্য = ১৪০০ x (১০০ + ২৫) / ১০০ = ১৭৫০ টকা।"
-    }
+      "en": "Selling price = 1720 x (100 + 37) / 100 = Rs 2356.4.",
+      "as": "বিক্ৰী মূল্য = ১৭২০ x (১০০ + ৩৭) / ১০০ = ২৩৫৬.৪ টকা। শুদ্ধ উত্তৰ: Rs ২৩৫৬.৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_sp_profit"
+    ],
+    "_kind": "pl_sp_profit",
+    "_args": [
+      1720,
+      37
+    ]
   },
   {
     "id": "profit-loss-017",
     "q": {
-      "en": "An article costs Rs 720. At what price should it be sold to gain 25%?",
-      "as": "এটা বস্তুৰ ক্ৰয় মূল্য ৭২০ টকা। ২৫% লাভ কৰিবলৈ কিমান টকাত বিক্ৰী কৰিব?"
+      "en": "An article costs Rs 2850. At what price should it be sold to gain 42%?",
+      "as": "এটা বস্তুৰ ক্ৰয় মূল্য ২৮৫০ টকা। ৪২% লাভ কৰিবলৈ কিমান টকাত বিক্ৰী কৰিব?"
     },
     "options": [
       {
-        "en": "Rs 900",
-        "as": "Rs ৯০০"
+        "en": "Rs 4047",
+        "as": "Rs ৪০৪৭"
       },
       {
-        "en": "Rs 990",
-        "as": "Rs ৯৯০"
+        "en": "Rs 4451",
+        "as": "Rs ৪৪৫১"
       },
       {
-        "en": "Rs 810",
-        "as": "Rs ৮১০"
+        "en": "Rs 3643",
+        "as": "Rs ৩৬৪৩"
       },
       {
-        "en": "Rs 1080",
-        "as": "Rs ১০৮০"
+        "en": "Rs 4855",
+        "as": "Rs ৪৮৫৫"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Selling price = 720 x (100 + 25) / 100 = Rs 900.",
-      "as": "বিক্ৰী মূল্য = ৭২০ x (১০০ + ২৫) / ১০০ = ৯০০ টকা।"
-    }
+      "en": "Selling price = 2850 x (100 + 42) / 100 = Rs 4047.",
+      "as": "বিক্ৰী মূল্য = ২৮৫০ x (১০০ + ৪২) / ১০০ = ৪০৪৭ টকা। শুদ্ধ উত্তৰ: Rs ৪০৪৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_sp_profit"
+    ],
+    "_kind": "pl_sp_profit",
+    "_args": [
+      2850,
+      42
+    ]
   },
   {
     "id": "profit-loss-018",
     "q": {
-      "en": "An article costs Rs 850. At what price should it be sold to gain 20%?",
-      "as": "এটা বস্তুৰ ক্ৰয় মূল্য ৮৫০ টকা। ২০% লাভ কৰিবলৈ কিমান টকাত বিক্ৰী কৰিব?"
+      "en": "An article costs Rs 3950. At what price should it be sold to gain 56%?",
+      "as": "এটা বস্তুৰ ক্ৰয় মূল্য ৩৯৫০ টকা। ৫৬% লাভ কৰিবলৈ কিমান টকাত বিক্ৰী কৰিব?"
     },
     "options": [
       {
-        "en": "Rs 1122",
-        "as": "Rs ১১২২"
+        "en": "Rs 6778",
+        "as": "Rs ৬৭৭৮"
       },
       {
-        "en": "Rs 1020",
-        "as": "Rs ১০২০"
+        "en": "Rs 6162",
+        "as": "Rs ৬১৬২"
       },
       {
-        "en": "Rs 918",
-        "as": "Rs ৯১৮"
+        "en": "Rs 5546",
+        "as": "Rs ৫৫৪৬"
       },
       {
-        "en": "Rs 1224",
-        "as": "Rs ১২২৪"
+        "en": "Rs 7394",
+        "as": "Rs ৭৩৯৪"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Selling price = 850 x (100 + 20) / 100 = Rs 1020.",
-      "as": "বিক্ৰী মূল্য = ৮৫০ x (১০০ + ২০) / ১০০ = ১০২০ টকা।"
-    }
+      "en": "Selling price = 3950 x (100 + 56) / 100 = Rs 6162.",
+      "as": "বিক্ৰী মূল্য = ৩৯৫০ x (১০০ + ৫৬) / ১০০ = ৬১৬২ টকা। শুদ্ধ উত্তৰ: Rs ৬১৬২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_sp_profit"
+    ],
+    "_kind": "pl_sp_profit",
+    "_args": [
+      3950,
+      56
+    ]
   },
   {
     "id": "profit-loss-019",
     "q": {
-      "en": "An article costs Rs 950. At what price should it be sold to gain 20%?",
-      "as": "এটা বস্তুৰ ক্ৰয় মূল্য ৯৫০ টকা। ২০% লাভ কৰিবলৈ কিমান টকাত বিক্ৰী কৰিব?"
+      "en": "An article costs Rs 1240. At what price should it be sold to lose 17%?",
+      "as": "এটা বস্তুৰ ক্ৰয় মূল্য ১২৪০ টকা। ১৭% লোকচান কৰিবলৈ কিমান টকাত বিক্ৰী কৰিব?"
     },
     "options": [
       {
-        "en": "Rs 1254",
-        "as": "Rs ১২৫৪"
+        "en": "Rs 1132.12",
+        "as": "Rs ১১৩২.১২"
       },
       {
-        "en": "Rs 1026",
-        "as": "Rs ১০২৬"
+        "en": "Rs 926.28",
+        "as": "Rs ৯২৬.২৮"
       },
       {
-        "en": "Rs 1140",
-        "as": "Rs ১১৪০"
+        "en": "Rs 1029.2",
+        "as": "Rs ১০২৯.২"
       },
       {
-        "en": "Rs 1368",
-        "as": "Rs ১৩৬৮"
+        "en": "Rs 1235.04",
+        "as": "Rs ১২৩৫.০৪"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Selling price = 950 x (100 + 20) / 100 = Rs 1140.",
-      "as": "বিক্ৰী মূল্য = ৯৫০ x (১০০ + ২০) / ১০০ = ১১৪০ টকা।"
-    }
+      "en": "Selling price = 1240 x (100 - 17) / 100 = Rs 1029.2.",
+      "as": "বিক্ৰী মূল্য = ১২৪০ x (১০০ - ১৭) / ১০০ = ১০২৯.২ টকা। শুদ্ধ উত্তৰ: Rs ১০২৯.২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_sp_loss"
+    ],
+    "_kind": "pl_sp_loss",
+    "_args": [
+      1240,
+      17
+    ]
   },
   {
     "id": "profit-loss-020",
     "q": {
-      "en": "An article costs Rs 600. At what price should it be sold to lose 20%?",
-      "as": "এটা বস্তুৰ ক্ৰয় মূল্য ৬০০ টকা। ২০% লোকচান কৰিবলৈ কিমান টকাত বিক্ৰী কৰিব?"
+      "en": "An article costs Rs 1850. At what price should it be sold to lose 23%?",
+      "as": "এটা বস্তুৰ ক্ৰয় মূল্য ১৮৫০ টকা। ২৩% লোকচান কৰিবলৈ কিমান টকাত বিক্ৰী কৰিব?"
     },
     "options": [
       {
-        "en": "Rs 528",
-        "as": "Rs ৫২৮"
+        "en": "Rs 1566.95",
+        "as": "Rs ১৫৬৬.৯৫"
       },
       {
-        "en": "Rs 432",
-        "as": "Rs ৪৩২"
+        "en": "Rs 1282.05",
+        "as": "Rs ১২৮২.০৫"
       },
       {
-        "en": "Rs 576",
-        "as": "Rs ৫৭৬"
+        "en": "Rs 1709.4",
+        "as": "Rs ১৭০৯.৪"
       },
       {
-        "en": "Rs 480",
-        "as": "Rs ৪৮০"
+        "en": "Rs 1424.5",
+        "as": "Rs ১৪২৪.৫"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Selling price = 600 x (100 - 20) / 100 = Rs 480.",
-      "as": "বিক্ৰী মূল্য = ৬০০ x (১০০ - ২০) / ১০০ = ৪৮০ টকা।"
-    }
+      "en": "Selling price = 1850 x (100 - 23) / 100 = Rs 1424.5.",
+      "as": "বিক্ৰী মূল্য = ১৮৫০ x (১০০ - ২৩) / ১০০ = ১৪২৪.৫ টকা। শুদ্ধ উত্তৰ: Rs ১৪২৪.৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_sp_loss"
+    ],
+    "_kind": "pl_sp_loss",
+    "_args": [
+      1850,
+      23
+    ]
   },
   {
     "id": "profit-loss-021",
     "q": {
-      "en": "An article costs Rs 900. At what price should it be sold to lose 10%?",
-      "as": "এটা বস্তুৰ ক্ৰয় মূল্য ৯০০ টকা। ১০% লোকচান কৰিবলৈ কিমান টকাত বিক্ৰী কৰিব?"
+      "en": "An article costs Rs 2460. At what price should it be sold to lose 28%?",
+      "as": "এটা বস্তুৰ ক্ৰয় মূল্য ২৪৬০ টকা। ২৮% লোকচান কৰিবলৈ কিমান টকাত বিক্ৰী কৰিব?"
     },
     "options": [
       {
-        "en": "Rs 891",
-        "as": "Rs ৮৯১"
+        "en": "Rs 1948.32",
+        "as": "Rs ১৯৪৮.৩২"
       },
       {
-        "en": "Rs 729",
-        "as": "Rs ৭২৯"
+        "en": "Rs 1594.08",
+        "as": "Rs ১৫৯৪.০৮"
       },
       {
-        "en": "Rs 810",
-        "as": "Rs ৮১০"
+        "en": "Rs 1771.2",
+        "as": "Rs ১৭৭১.২"
       },
       {
-        "en": "Rs 972",
-        "as": "Rs ৯৭২"
+        "en": "Rs 2125.44",
+        "as": "Rs ২১২৫.৪৪"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Selling price = 900 x (100 - 10) / 100 = Rs 810.",
-      "as": "বিক্ৰী মূল্য = ৯০০ x (১০০ - ১০) / ১০০ = ৮১০ টকা।"
-    }
+      "en": "Selling price = 2460 x (100 - 28) / 100 = Rs 1771.2.",
+      "as": "বিক্ৰী মূল্য = ২৪৬০ x (১০০ - ২৮) / ১০০ = ১৭৭১.২ টকা। শুদ্ধ উত্তৰ: Rs ১৭৭১.২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_sp_loss"
+    ],
+    "_kind": "pl_sp_loss",
+    "_args": [
+      2460,
+      28
+    ]
   },
   {
     "id": "profit-loss-022",
     "q": {
-      "en": "An article costs Rs 1400. At what price should it be sold to lose 20%?",
-      "as": "এটা বস্তুৰ ক্ৰয় মূল্য ১৪০০ টকা। ২০% লোকচান কৰিবলৈ কিমান টকাত বিক্ৰী কৰিব?"
+      "en": "An article costs Rs 1720. At what price should it be sold to lose 12.5%?",
+      "as": "এটা বস্তুৰ ক্ৰয় মূল্য ১৭২০ টকা। ১২.৫% লোকচান কৰিবলৈ কিমান টকাত বিক্ৰী কৰিব?"
     },
     "options": [
       {
-        "en": "Rs 1232",
-        "as": "Rs ১২৩২"
+        "en": "Rs 1655",
+        "as": "Rs ১৬৫৫"
       },
       {
-        "en": "Rs 1008",
-        "as": "Rs ১০০৮"
+        "en": "Rs 1355",
+        "as": "Rs ১৩৫৫"
       },
       {
-        "en": "Rs 1344",
-        "as": "Rs ১৩৪৪"
+        "en": "Rs 1805",
+        "as": "Rs ১৮০৫"
       },
       {
-        "en": "Rs 1120",
-        "as": "Rs ১১২০"
+        "en": "Rs 1505",
+        "as": "Rs ১৫০৫"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Selling price = 1400 x (100 - 20) / 100 = Rs 1120.",
-      "as": "বিক্ৰী মূল্য = ১৪০০ x (১০০ - ২০) / ১০০ = ১১২০ টকা।"
-    }
+      "en": "Selling price = 1720 x (100 - 12.5) / 100 = Rs 1505.",
+      "as": "বিক্ৰী মূল্য = ১৭২০ x (১০০ - ১২.৫) / ১০০ = ১৫০৫ টকা। শুদ্ধ উত্তৰ: Rs ১৫০৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_sp_loss"
+    ],
+    "_kind": "pl_sp_loss",
+    "_args": [
+      1720,
+      12.5
+    ]
   },
   {
     "id": "profit-loss-023",
     "q": {
-      "en": "An article costs Rs 720. At what price should it be sold to lose 12.5%?",
-      "as": "এটা বস্তুৰ ক্ৰয় মূল্য ৭২০ টকা। ১২.৫% লোকচান কৰিবলৈ কিমান টকাত বিক্ৰী কৰিব?"
+      "en": "An article costs Rs 2850. At what price should it be sold to lose 42%?",
+      "as": "এটা বস্তুৰ ক্ৰয় মূল্য ২৮৫০ টকা। ৪২% লোকচান কৰিবলৈ কিমান টকাত বিক্ৰী কৰিব?"
     },
     "options": [
       {
-        "en": "Rs 630",
-        "as": "Rs ৬৩০"
+        "en": "Rs 1653",
+        "as": "Rs ১৬৫৩"
       },
       {
-        "en": "Rs 693",
-        "as": "Rs ৬৯৩"
+        "en": "Rs 1818",
+        "as": "Rs ১৮১৮"
       },
       {
-        "en": "Rs 567",
-        "as": "Rs ৫৬৭"
+        "en": "Rs 1488",
+        "as": "Rs ১৪৮৮"
       },
       {
-        "en": "Rs 756",
-        "as": "Rs ৭৫৬"
+        "en": "Rs 1983",
+        "as": "Rs ১৯৮৩"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Selling price = 720 x (100 - 12.5) / 100 = Rs 630.",
-      "as": "বিক্ৰী মূল্য = ৭২০ x (১০০ - ১২.৫) / ১০০ = ৬৩০ টকা।"
-    }
+      "en": "Selling price = 2850 x (100 - 42) / 100 = Rs 1653.",
+      "as": "বিক্ৰী মূল্য = ২৮৫০ x (১০০ - ৪২) / ১০০ = ১৬৫৩ টকা। শুদ্ধ উত্তৰ: Rs ১৬৫৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_sp_loss"
+    ],
+    "_kind": "pl_sp_loss",
+    "_args": [
+      2850,
+      42
+    ]
   },
   {
     "id": "profit-loss-024",
     "q": {
-      "en": "An article costs Rs 850. At what price should it be sold to lose 20%?",
-      "as": "এটা বস্তুৰ ক্ৰয় মূল্য ৮৫০ টকা। ২০% লোকচান কৰিবলৈ কিমান টকাত বিক্ৰী কৰিব?"
+      "en": "An article costs Rs 3950. At what price should it be sold to lose 56%?",
+      "as": "এটা বস্তুৰ ক্ৰয় মূল্য ৩৯৫০ টকা। ৫৬% লোকচান কৰিবলৈ কিমান টকাত বিক্ৰী কৰিব?"
     },
     "options": [
       {
-        "en": "Rs 748",
-        "as": "Rs ৭৪৮"
+        "en": "Rs 1911",
+        "as": "Rs ১৯১১"
       },
       {
-        "en": "Rs 680",
-        "as": "Rs ৬৮০"
+        "en": "Rs 1738",
+        "as": "Rs ১৭৩৮"
       },
       {
-        "en": "Rs 612",
-        "as": "Rs ৬১২"
+        "en": "Rs 1565",
+        "as": "Rs ১৫৬৫"
       },
       {
-        "en": "Rs 816",
-        "as": "Rs ৮১৬"
+        "en": "Rs 2084",
+        "as": "Rs ২০৮৪"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Selling price = 850 x (100 - 20) / 100 = Rs 680.",
-      "as": "বিক্ৰী মূল্য = ৮৫০ x (১০০ - ২০) / ১০০ = ৬৮০ টকা।"
-    }
+      "en": "Selling price = 3950 x (100 - 56) / 100 = Rs 1738.",
+      "as": "বিক্ৰী মূল্য = ৩৯৫০ x (১০০ - ৫৬) / ১০০ = ১৭৩৮ টকা। শুদ্ধ উত্তৰ: Rs ১৭৩৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_sp_loss"
+    ],
+    "_kind": "pl_sp_loss",
+    "_args": [
+      3950,
+      56
+    ]
   },
   {
     "id": "profit-loss-025",
     "q": {
-      "en": "An article costs Rs 950. At what price should it be sold to lose 10%?",
-      "as": "এটা বস্তুৰ ক্ৰয় মূল্য ৯৫০ টকা। ১০% লোকচান কৰিবলৈ কিমান টকাত বিক্ৰী কৰিব?"
+      "en": "An article is sold for Rs 1513 at a profit of 17%. Find its cost price.",
+      "as": "এটা বস্তু ১৭% লাভত ১৫১৩ টকাত বিক্ৰী কৰা হয়। ইয়াৰ ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 166430/117",
+        "as": "Rs ১৬৬৪৩০/১১৭"
+      },
+      {
+        "en": "Rs 15130/13",
+        "as": "Rs ১৫১৩০/১৩"
+      },
+      {
+        "en": "Rs 60520/39",
+        "as": "Rs ৬০৫২০/৩৯"
+      },
+      {
+        "en": "Rs 151300/117",
+        "as": "Rs ১৫১৩০০/১১৭"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Cost price = 1513 x 100 / (100 + 17) = Rs 151300/117.",
+      "as": "ক্ৰয় মূল্য = ১৫১৩ x ১০০ / (১০০ + ১৭) = ১৫১৩০০/১১৭ টকা। শুদ্ধ উত্তৰ: Rs ১৫১৩০০/১১৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_cp_profit"
+    ],
+    "_kind": "pl_cp_profit",
+    "_args": [
+      1513,
+      17
+    ]
+  },
+  {
+    "id": "profit-loss-026",
+    "q": {
+      "en": "An article is sold for Rs 2257 at a profit of 23%. Find its cost price.",
+      "as": "এটা বস্তু ২৩% লাভত ২২৫৭ টকাত বিক্ৰী কৰা হয়। ইয়াৰ ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 225700/123",
+        "as": "Rs ২২৫৭০০/১২৩"
+      },
+      {
+        "en": "Rs 248270/123",
+        "as": "Rs ২৪৮২৭০/১২৩"
+      },
+      {
+        "en": "Rs 67710/41",
+        "as": "Rs ৬৭৭১০/৪১"
+      },
+      {
+        "en": "Rs 90280/41",
+        "as": "Rs ৯০২৮০/৪১"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Cost price = 2257 x 100 / (100 + 23) = Rs 225700/123.",
+      "as": "ক্ৰয় মূল্য = ২২৫৭ x ১০০ / (১০০ + ২৩) = ২২৫৭০০/১২৩ টকা। শুদ্ধ উত্তৰ: Rs ২২৫৭০০/১২৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_cp_profit"
+    ],
+    "_kind": "pl_cp_profit",
+    "_args": [
+      2257,
+      23
+    ]
+  },
+  {
+    "id": "profit-loss-027",
+    "q": {
+      "en": "An article is sold for Rs 3075 at a profit of 28%. Find its cost price.",
+      "as": "এটা বস্তু ২৮% লাভত ৩০৭৫ টকাত বিক্ৰী কৰা হয়। ইয়াৰ ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 2642.578125",
+        "as": "Rs ২৬৪২.৫৭৮১২৫"
+      },
+      {
+        "en": "Rs 2402.34375",
+        "as": "Rs ২৪০২.৩৪৩৭৫"
+      },
+      {
+        "en": "Rs 2162.109375",
+        "as": "Rs ২১৬২.১০৯৩৭৫"
+      },
+      {
+        "en": "Rs 2882.8125",
+        "as": "Rs ২৮৮২.৮১২৫"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Cost price = 3075 x 100 / (100 + 28) = Rs 2402.34375.",
+      "as": "ক্ৰয় মূল্য = ৩০৭৫ x ১০০ / (১০০ + ২৮) = ২৪০২.৩৪৩৭৫ টকা। শুদ্ধ উত্তৰ: Rs ২৪০২.৩৪৩৭৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_cp_profit"
+    ],
+    "_kind": "pl_cp_profit",
+    "_args": [
+      3075,
+      28
+    ]
+  },
+  {
+    "id": "profit-loss-028",
+    "q": {
+      "en": "An article is sold for Rs 2107 at a profit of 37%. Find its cost price.",
+      "as": "এটা বস্তু ৩৭% লাভত ২১০৭ টকাত বিক্ৰী কৰা হয়। ইয়াৰ ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 231770/137",
+        "as": "Rs ২৩১৭৭০/১৩৭"
+      },
+      {
+        "en": "Rs 189630/137",
+        "as": "Rs ১৮৯৬৩০/১৩৭"
+      },
+      {
+        "en": "Rs 210700/137",
+        "as": "Rs ২১০৭০০/১৩৭"
+      },
+      {
+        "en": "Rs 252840/137",
+        "as": "Rs ২৫২৮৪০/১৩৭"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Cost price = 2107 x 100 / (100 + 37) = Rs 210700/137.",
+      "as": "ক্ৰয় মূল্য = ২১০৭ x ১০০ / (১০০ + ৩৭) = ২১০৭০০/১৩৭ টকা। শুদ্ধ উত্তৰ: Rs ২১০৭০০/১৩৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_cp_profit"
+    ],
+    "_kind": "pl_cp_profit",
+    "_args": [
+      2107,
+      37
+    ]
+  },
+  {
+    "id": "profit-loss-029",
+    "q": {
+      "en": "An article is sold for Rs 3705 at a profit of 42%. Find its cost price.",
+      "as": "এটা বস্তু ৪২% লাভত ৩৭০৫ টকাত বিক্ৰী কৰা হয়। ইয়াৰ ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 203775/71",
+        "as": "Rs ২০৩৭৭৫/৭১"
+      },
+      {
+        "en": "Rs 185250/71",
+        "as": "Rs ১৮৫২৫০/৭১"
+      },
+      {
+        "en": "Rs 166725/71",
+        "as": "Rs ১৬৬৭২৫/৭১"
+      },
+      {
+        "en": "Rs 222300/71",
+        "as": "Rs ২২২৩০০/৭১"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Cost price = 3705 x 100 / (100 + 42) = Rs 185250/71.",
+      "as": "ক্ৰয় মূল্য = ৩৭০৫ x ১০০ / (১০০ + ৪২) = ১৮৫২৫০/৭১ টকা। শুদ্ধ উত্তৰ: Rs ১৮৫২৫০/৭১।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_cp_profit"
+    ],
+    "_kind": "pl_cp_profit",
+    "_args": [
+      3705,
+      42
+    ]
+  },
+  {
+    "id": "profit-loss-030",
+    "q": {
+      "en": "An article is sold for Rs 4977 at a profit of 56%. Find its cost price.",
+      "as": "এটা বস্তু ৫৬% লাভত ৪৯৭৭ টকাত বিক্ৰী কৰা হয়। ইয়াৰ ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 91245/26",
+        "as": "Rs ৯১২৪৫/২৬"
+      },
+      {
+        "en": "Rs 74655/26",
+        "as": "Rs ৭৪৬৫৫/২৬"
+      },
+      {
+        "en": "Rs 41475/13",
+        "as": "Rs ৪১৪৭৫/১৩"
+      },
+      {
+        "en": "Rs 49770/13",
+        "as": "Rs ৪৯৭৭০/১৩"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Cost price = 4977 x 100 / (100 + 56) = Rs 41475/13.",
+      "as": "ক্ৰয় মূল্য = ৪৯৭৭ x ১০০ / (১০০ + ৫৬) = ৪১৪৭৫/১৩ টকা। শুদ্ধ উত্তৰ: Rs ৪১৪৭৫/১৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_cp_profit"
+    ],
+    "_kind": "pl_cp_profit",
+    "_args": [
+      4977,
+      56
+    ]
+  },
+  {
+    "id": "profit-loss-031",
+    "q": {
+      "en": "An article is sold for Rs 987 at a loss of 17%. Find its cost price.",
+      "as": "এটা বস্তু ১৭% লোকচানত ৯৮৭ টকাত বিক্ৰী কৰা হয়। ইয়াৰ ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 108570/83",
+        "as": "Rs ১০৮৫৭০/৮৩"
+      },
+      {
+        "en": "Rs 88830/83",
+        "as": "Rs ৮৮৮৩০/৮৩"
+      },
+      {
+        "en": "Rs 118440/83",
+        "as": "Rs ১১৮৪৪০/৮৩"
+      },
+      {
+        "en": "Rs 98700/83",
+        "as": "Rs ৯৮৭০০/৮৩"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Cost price = 987 x 100 / (100 - 17) = Rs 98700/83.",
+      "as": "ক্ৰয় মূল্য = ৯৮৭ x ১০০ / (১০০ - ১৭) = ৯৮৭০০/৮৩ টকা। শুদ্ধ উত্তৰ: Rs ৯৮৭০০/৮৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_cp_loss"
+    ],
+    "_kind": "pl_cp_loss",
+    "_args": [
+      987,
+      17
+    ]
+  },
+  {
+    "id": "profit-loss-032",
+    "q": {
+      "en": "An article is sold for Rs 1489 at a loss of 23%. Find its cost price.",
+      "as": "এটা বস্তু ২৩% লোকচানত ১৪৮৯ টকাত বিক্ৰী কৰা হয়। ইয়াৰ ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 148900/77",
+        "as": "Rs ১৪৮৯০০/৭৭"
+      },
+      {
+        "en": "Rs 14890/7",
+        "as": "Rs ১৪৮৯০/৭"
+      },
+      {
+        "en": "Rs 134010/77",
+        "as": "Rs ১৩৪০১০/৭৭"
+      },
+      {
+        "en": "Rs 178680/77",
+        "as": "Rs ১৭৮৬৮০/৭৭"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Cost price = 1489 x 100 / (100 - 23) = Rs 148900/77.",
+      "as": "ক্ৰয় মূল্য = ১৪৮৯ x ১০০ / (১০০ - ২৩) = ১৪৮৯০০/৭৭ টকা। শুদ্ধ উত্তৰ: Rs ১৪৮৯০০/৭৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_cp_loss"
+    ],
+    "_kind": "pl_cp_loss",
+    "_args": [
+      1489,
+      23
+    ]
+  },
+  {
+    "id": "profit-loss-033",
+    "q": {
+      "en": "An article is sold for Rs 1907 at a loss of 28%. Find its cost price.",
+      "as": "এটা বস্তু ২৮% লোকচানত ১৯০৭ টকাত বিক্ৰী কৰা হয়। ইয়াৰ ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 47675/18",
+        "as": "Rs ৪৭৬৭৫/১৮"
+      },
+      {
+        "en": "Rs 104885/36",
+        "as": "Rs ১০৪৮৮৫/৩৬"
+      },
+      {
+        "en": "Rs 2383.75",
+        "as": "Rs ২৩৮৩.৭৫"
+      },
+      {
+        "en": "Rs 9535/3",
+        "as": "Rs ৯৫৩৫/৩"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Cost price = 1907 x 100 / (100 - 28) = Rs 47675/18.",
+      "as": "ক্ৰয় মূল্য = ১৯০৭ x ১০০ / (১০০ - ২৮) = ৪৭৬৭৫/১৮ টকা। শুদ্ধ উত্তৰ: Rs ৪৭৬৭৫/১৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_cp_loss"
+    ],
+    "_kind": "pl_cp_loss",
+    "_args": [
+      1907,
+      28
+    ]
+  },
+  {
+    "id": "profit-loss-034",
+    "q": {
+      "en": "An article is sold for Rs 1359 at a loss of 12.5%. Find its cost price.",
+      "as": "এটা বস্তু ১২.৫% লোকচানত ১৩৫৯ টকাত বিক্ৰী কৰা হয়। ইয়াৰ ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 59796/35",
+        "as": "Rs ৫৯৭৯৬/৩৫"
+      },
+      {
+        "en": "Rs 10872/7",
+        "as": "Rs ১০৮৭২/৭"
+      },
+      {
+        "en": "Rs 48924/35",
+        "as": "Rs ৪৮৯২৪/৩৫"
+      },
+      {
+        "en": "Rs 65232/35",
+        "as": "Rs ৬৫২৩২/৩৫"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Cost price = 1359 x 100 / (100 - 12.5) = Rs 10872/7.",
+      "as": "ক্ৰয় মূল্য = ১৩৫৯ x ১০০ / (১০০ - ১২.৫) = ১০৮৭২/৭ টকা। শুদ্ধ উত্তৰ: Rs ১০৮৭২/৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_cp_loss"
+    ],
+    "_kind": "pl_cp_loss",
+    "_args": [
+      1359,
+      12.5
+    ]
+  },
+  {
+    "id": "profit-loss-035",
+    "q": {
+      "en": "An article is sold for Rs 2138 at a loss of 42%. Find its cost price.",
+      "as": "এটা বস্তু ৪২% লোকচানত ২১৩৮ টকাত বিক্ৰী কৰা হয়। ইয়াৰ ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 117590/29",
+        "as": "Rs ১১৭৫৯০/২৯"
+      },
+      {
+        "en": "Rs 96210/29",
+        "as": "Rs ৯৬২১০/২৯"
+      },
+      {
+        "en": "Rs 106900/29",
+        "as": "Rs ১০৬৯০০/২৯"
+      },
+      {
+        "en": "Rs 128280/29",
+        "as": "Rs ১২৮২৮০/২৯"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Cost price = 2138 x 100 / (100 - 42) = Rs 106900/29.",
+      "as": "ক্ৰয় মূল্য = ২১৩৮ x ১০০ / (১০০ - ৪২) = ১০৬৯০০/২৯ টকা। শুদ্ধ উত্তৰ: Rs ১০৬৯০০/২৯।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_cp_loss"
+    ],
+    "_kind": "pl_cp_loss",
+    "_args": [
+      2138,
+      42
+    ]
+  },
+  {
+    "id": "profit-loss-036",
+    "q": {
+      "en": "An article is sold for Rs 2923 at a loss of 56%. Find its cost price.",
+      "as": "এটা বস্তু ৫৬% লোকচানত ২৯২৩ টকাত বিক্ৰী কৰা হয়। ইয়াৰ ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 7307.5",
+        "as": "Rs ৭৩০৭.৫"
+      },
+      {
+        "en": "Rs 131535/22",
+        "as": "Rs ১৩১৫৩৫/২২"
+      },
+      {
+        "en": "Rs 87690/11",
+        "as": "Rs ৮৭৬৯০/১১"
+      },
+      {
+        "en": "Rs 73075/11",
+        "as": "Rs ৭৩০৭৫/১১"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Cost price = 2923 x 100 / (100 - 56) = Rs 73075/11.",
+      "as": "ক্ৰয় মূল্য = ২৯২৩ x ১০০ / (১০০ - ৫৬) = ৭৩০৭৫/১১ টকা। শুদ্ধ উত্তৰ: Rs ৭৩০৭৫/১১।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_cp_loss"
+    ],
+    "_kind": "pl_cp_loss",
+    "_args": [
+      2923,
+      56
+    ]
+  },
+  {
+    "id": "profit-loss-037",
+    "q": {
+      "en": "An article bought for Rs 1240 is sold for Rs 1513. Find the profit amount.",
+      "as": "১২৪০ টকাত কিনা বস্তু ১৫১৩ টকাত বিক্ৰী কৰা হয়। লাভৰ পৰিমাণ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 300",
+        "as": "Rs ৩০০"
+      },
+      {
+        "en": "Rs 246",
+        "as": "Rs ২৪৬"
+      },
+      {
+        "en": "Rs 273",
+        "as": "Rs ২৭৩"
+      },
+      {
+        "en": "Rs 327",
+        "as": "Rs ৩২৭"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Profit = 1513 - 1240 = Rs 273.",
+      "as": "লাভ = ১৫১৩ - ১২৪০ = ২৭৩ টকা। শুদ্ধ উত্তৰ: Rs ২৭৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_profit_amt"
+    ],
+    "_kind": "pl_profit_amt",
+    "_args": [
+      1240,
+      1513
+    ]
+  },
+  {
+    "id": "profit-loss-038",
+    "q": {
+      "en": "An article bought for Rs 1850 is sold for Rs 2257. Find the profit amount.",
+      "as": "১৮৫০ টকাত কিনা বস্তু ২২৫৭ টকাত বিক্ৰী কৰা হয়। লাভৰ পৰিমাণ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 447",
+        "as": "Rs ৪৪৭"
+      },
+      {
+        "en": "Rs 367",
+        "as": "Rs ৩৬৭"
+      },
+      {
+        "en": "Rs 487",
+        "as": "Rs ৪৮৭"
+      },
+      {
+        "en": "Rs 407",
+        "as": "Rs ৪০৭"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Profit = 2257 - 1850 = Rs 407.",
+      "as": "লাভ = ২২৫৭ - ১৮৫০ = ৪০৭ টকা। শুদ্ধ উত্তৰ: Rs ৪০৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_profit_amt"
+    ],
+    "_kind": "pl_profit_amt",
+    "_args": [
+      1850,
+      2257
+    ]
+  },
+  {
+    "id": "profit-loss-039",
+    "q": {
+      "en": "An article bought for Rs 2460 is sold for Rs 3075. Find the profit amount.",
+      "as": "২৪৬০ টকাত কিনা বস্তু ৩০৭৫ টকাত বিক্ৰী কৰা হয়। লাভৰ পৰিমাণ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 615",
+        "as": "Rs ৬১৫"
+      },
+      {
+        "en": "Rs 676",
+        "as": "Rs ৬৭৬"
+      },
+      {
+        "en": "Rs 554",
+        "as": "Rs ৫৫৪"
+      },
+      {
+        "en": "Rs 737",
+        "as": "Rs ৭৩৭"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Profit = 3075 - 2460 = Rs 615.",
+      "as": "লাভ = ৩০৭৫ - ২৪৬০ = ৬১৫ টকা। শুদ্ধ উত্তৰ: Rs ৬১৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_profit_amt"
+    ],
+    "_kind": "pl_profit_amt",
+    "_args": [
+      2460,
+      3075
+    ]
+  },
+  {
+    "id": "profit-loss-040",
+    "q": {
+      "en": "An article bought for Rs 1720 is sold for Rs 2107. Find the profit amount.",
+      "as": "১৭২০ টকাত কিনা বস্তু ২১০৭ টকাত বিক্ৰী কৰা হয়। লাভৰ পৰিমাণ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 425",
+        "as": "Rs ৪২৫"
+      },
+      {
+        "en": "Rs 387",
+        "as": "Rs ৩৮৭"
+      },
+      {
+        "en": "Rs 349",
+        "as": "Rs ৩৪৯"
+      },
+      {
+        "en": "Rs 463",
+        "as": "Rs ৪৬৩"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Profit = 2107 - 1720 = Rs 387.",
+      "as": "লাভ = ২১০৭ - ১৭২০ = ৩৮৭ টকা। শুদ্ধ উত্তৰ: Rs ৩৮৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_profit_amt"
+    ],
+    "_kind": "pl_profit_amt",
+    "_args": [
+      1720,
+      2107
+    ]
+  },
+  {
+    "id": "profit-loss-041",
+    "q": {
+      "en": "An article bought for Rs 2850 is sold for Rs 3705. Find the profit amount.",
+      "as": "২৮৫০ টকাত কিনা বস্তু ৩৭০৫ টকাত বিক্ৰী কৰা হয়। লাভৰ পৰিমাণ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
@@ -745,891 +1665,637 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Selling price = 950 x (100 - 10) / 100 = Rs 855.",
-      "as": "বিক্ৰী মূল্য = ৯৫০ x (১০০ - ১০) / ১০০ = ৮৫৫ টকা।"
-    }
-  },
-  {
-    "id": "profit-loss-026",
-    "q": {
-      "en": "An article is sold for Rs 750 at a profit of 25%. Find its cost price.",
-      "as": "এটা বস্তু ২৫% লাভত ৭৫০ টকাত বিক্ৰী কৰা হয়। ইয়াৰ ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
+      "en": "Profit = 3705 - 2850 = Rs 855.",
+      "as": "লাভ = ৩৭০৫ - ২৮৫০ = ৮৫৫ টকা। শুদ্ধ উত্তৰ: Rs ৮৫৫।"
     },
-    "options": [
-      {
-        "en": "Rs 600",
-        "as": "Rs ৬০০"
-      },
-      {
-        "en": "Rs 660",
-        "as": "Rs ৬৬০"
-      },
-      {
-        "en": "Rs 540",
-        "as": "Rs ৫৪০"
-      },
-      {
-        "en": "Rs 720",
-        "as": "Rs ৭২০"
-      }
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_profit_amt"
     ],
-    "correct": 0,
-    "explanation": {
-      "en": "Cost price = 750 x 100 / (100 + 25) = Rs 600.",
-      "as": "ক্ৰয় মূল্য = ৭৫০ x ১০০ / (১০০ + ২৫) = ৬০০ টকা।"
-    }
-  },
-  {
-    "id": "profit-loss-027",
-    "q": {
-      "en": "An article is sold for Rs 1150 at a profit of 15%. Find its cost price.",
-      "as": "এটা বস্তু ১৫% লাভত ১১৫০ টকাত বিক্ৰী কৰা হয়। ইয়াৰ ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 1100",
-        "as": "Rs ১১০০"
-      },
-      {
-        "en": "Rs 1000",
-        "as": "Rs ১০০০"
-      },
-      {
-        "en": "Rs 900",
-        "as": "Rs ৯০০"
-      },
-      {
-        "en": "Rs 1200",
-        "as": "Rs ১২০০"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Cost price = 1150 x 100 / (100 + 15) = Rs 1000.",
-      "as": "ক্ৰয় মূল্য = ১১৫০ x ১০০ / (১০০ + ১৫) = ১০০০ টকা।"
-    }
-  },
-  {
-    "id": "profit-loss-028",
-    "q": {
-      "en": "An article is sold for Rs 1750 at a profit of 25%. Find its cost price.",
-      "as": "এটা বস্তু ২৫% লাভত ১৭৫০ টকাত বিক্ৰী কৰা হয়। ইয়াৰ ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 1540",
-        "as": "Rs ১৫৪০"
-      },
-      {
-        "en": "Rs 1260",
-        "as": "Rs ১২৬০"
-      },
-      {
-        "en": "Rs 1400",
-        "as": "Rs ১৪০০"
-      },
-      {
-        "en": "Rs 1680",
-        "as": "Rs ১৬৮০"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Cost price = 1750 x 100 / (100 + 25) = Rs 1400.",
-      "as": "ক্ৰয় মূল্য = ১৭৫০ x ১০০ / (১০০ + ২৫) = ১৪০০ টকা।"
-    }
-  },
-  {
-    "id": "profit-loss-029",
-    "q": {
-      "en": "An article is sold for Rs 900 at a profit of 25%. Find its cost price.",
-      "as": "এটা বস্তু ২৫% লাভত ৯০০ টকাত বিক্ৰী কৰা হয়। ইয়াৰ ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 792",
-        "as": "Rs ৭৯২"
-      },
-      {
-        "en": "Rs 720",
-        "as": "Rs ৭২০"
-      },
-      {
-        "en": "Rs 648",
-        "as": "Rs ৬৪৮"
-      },
-      {
-        "en": "Rs 864",
-        "as": "Rs ৮৬৪"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Cost price = 900 x 100 / (100 + 25) = Rs 720.",
-      "as": "ক্ৰয় মূল্য = ৯০০ x ১০০ / (১০০ + ২৫) = ৭২০ টকা।"
-    }
-  },
-  {
-    "id": "profit-loss-030",
-    "q": {
-      "en": "An article is sold for Rs 1020 at a profit of 20%. Find its cost price.",
-      "as": "এটা বস্তু ২০% লাভত ১০২০ টকাত বিক্ৰী কৰা হয়। ইয়াৰ ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 935",
-        "as": "Rs ৯৩৫"
-      },
-      {
-        "en": "Rs 765",
-        "as": "Rs ৭৬৫"
-      },
-      {
-        "en": "Rs 850",
-        "as": "Rs ৮৫০"
-      },
-      {
-        "en": "Rs 1020",
-        "as": "Rs ১০২০"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Cost price = 1020 x 100 / (100 + 20) = Rs 850.",
-      "as": "ক্ৰয় মূল্য = ১০২০ x ১০০ / (১০০ + ২০) = ৮৫০ টকা।"
-    }
-  },
-  {
-    "id": "profit-loss-031",
-    "q": {
-      "en": "An article is sold for Rs 1140 at a profit of 20%. Find its cost price.",
-      "as": "এটা বস্তু ২০% লাভত ১১৪০ টকাত বিক্ৰী কৰা হয়। ইয়াৰ ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 1045",
-        "as": "Rs ১০৪৫"
-      },
-      {
-        "en": "Rs 855",
-        "as": "Rs ৮৫৫"
-      },
-      {
-        "en": "Rs 1140",
-        "as": "Rs ১১৪০"
-      },
-      {
-        "en": "Rs 950",
-        "as": "Rs ৯৫০"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Cost price = 1140 x 100 / (100 + 20) = Rs 950.",
-      "as": "ক্ৰয় মূল্য = ১১৪০ x ১০০ / (১০০ + ২০) = ৯৫০ টকা।"
-    }
-  },
-  {
-    "id": "profit-loss-032",
-    "q": {
-      "en": "An article is sold for Rs 480 at a loss of 20%. Find its cost price.",
-      "as": "এটা বস্তু ২০% লোকচানত ৪৮০ টকাত বিক্ৰী কৰা হয়। ইয়াৰ ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 600",
-        "as": "Rs ৬০০"
-      },
-      {
-        "en": "Rs 660",
-        "as": "Rs ৬৬০"
-      },
-      {
-        "en": "Rs 540",
-        "as": "Rs ৫৪০"
-      },
-      {
-        "en": "Rs 720",
-        "as": "Rs ৭২০"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Cost price = 480 x 100 / (100 - 20) = Rs 600.",
-      "as": "ক্ৰয় মূল্য = ৪৮০ x ১০০ / (১০০ - ২০) = ৬০০ টকা।"
-    }
-  },
-  {
-    "id": "profit-loss-033",
-    "q": {
-      "en": "An article is sold for Rs 810 at a loss of 10%. Find its cost price.",
-      "as": "এটা বস্তু ১০% লোকচানত ৮১০ টকাত বিক্ৰী কৰা হয়। ইয়াৰ ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 900",
-        "as": "Rs ৯০০"
-      },
-      {
-        "en": "Rs 990",
-        "as": "Rs ৯৯০"
-      },
-      {
-        "en": "Rs 810",
-        "as": "Rs ৮১০"
-      },
-      {
-        "en": "Rs 1080",
-        "as": "Rs ১০৮০"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Cost price = 810 x 100 / (100 - 10) = Rs 900.",
-      "as": "ক্ৰয় মূল্য = ৮১০ x ১০০ / (১০০ - ১০) = ৯০০ টকা।"
-    }
-  },
-  {
-    "id": "profit-loss-034",
-    "q": {
-      "en": "An article is sold for Rs 1120 at a loss of 20%. Find its cost price.",
-      "as": "এটা বস্তু ২০% লোকচানত ১১২০ টকাত বিক্ৰী কৰা হয়। ইয়াৰ ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 1540",
-        "as": "Rs ১৫৪০"
-      },
-      {
-        "en": "Rs 1400",
-        "as": "Rs ১৪০০"
-      },
-      {
-        "en": "Rs 1260",
-        "as": "Rs ১২৬০"
-      },
-      {
-        "en": "Rs 1680",
-        "as": "Rs ১৬৮০"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Cost price = 1120 x 100 / (100 - 20) = Rs 1400.",
-      "as": "ক্ৰয় মূল্য = ১১২০ x ১০০ / (১০০ - ২০) = ১৪০০ টকা।"
-    }
-  },
-  {
-    "id": "profit-loss-035",
-    "q": {
-      "en": "An article is sold for Rs 630 at a loss of 12.5%. Find its cost price.",
-      "as": "এটা বস্তু ১২.৫% লোকচানত ৬৩০ টকাত বিক্ৰী কৰা হয়। ইয়াৰ ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 792",
-        "as": "Rs ৭৯২"
-      },
-      {
-        "en": "Rs 648",
-        "as": "Rs ৬৪৮"
-      },
-      {
-        "en": "Rs 720",
-        "as": "Rs ৭২০"
-      },
-      {
-        "en": "Rs 864",
-        "as": "Rs ৮৬৪"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Cost price = 630 x 100 / (100 - 12.5) = Rs 720.",
-      "as": "ক্ৰয় মূল্য = ৬৩০ x ১০০ / (১০০ - ১২.৫) = ৭২০ টকা।"
-    }
-  },
-  {
-    "id": "profit-loss-036",
-    "q": {
-      "en": "An article is sold for Rs 680 at a loss of 20%. Find its cost price.",
-      "as": "এটা বস্তু ২০% লোকচানত ৬৮০ টকাত বিক্ৰী কৰা হয়। ইয়াৰ ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 935",
-        "as": "Rs ৯৩৫"
-      },
-      {
-        "en": "Rs 765",
-        "as": "Rs ৭৬৫"
-      },
-      {
-        "en": "Rs 1020",
-        "as": "Rs ১০২০"
-      },
-      {
-        "en": "Rs 850",
-        "as": "Rs ৮৫০"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Cost price = 680 x 100 / (100 - 20) = Rs 850.",
-      "as": "ক্ৰয় মূল্য = ৬৮০ x ১০০ / (১০০ - ২০) = ৮৫০ টকা।"
-    }
-  },
-  {
-    "id": "profit-loss-037",
-    "q": {
-      "en": "An article is sold for Rs 855 at a loss of 10%. Find its cost price.",
-      "as": "এটা বস্তু ১০% লোকচানত ৮৫৫ টকাত বিক্ৰী কৰা হয়। ইয়াৰ ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 1045",
-        "as": "Rs ১০৪৫"
-      },
-      {
-        "en": "Rs 855",
-        "as": "Rs ৮৫৫"
-      },
-      {
-        "en": "Rs 950",
-        "as": "Rs ৯৫০"
-      },
-      {
-        "en": "Rs 1140",
-        "as": "Rs ১১৪০"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Cost price = 855 x 100 / (100 - 10) = Rs 950.",
-      "as": "ক্ৰয় মূল্য = ৮৫৫ x ১০০ / (১০০ - ১০) = ৯৫০ টকা।"
-    }
-  },
-  {
-    "id": "profit-loss-038",
-    "q": {
-      "en": "An article bought for Rs 600 is sold for Rs 750. Find the profit amount.",
-      "as": "৬০০ টকাত কিনা বস্তু ৭৫০ টকাত বিক্ৰী কৰা হয়। লাভৰ পৰিমাণ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 165",
-        "as": "Rs ১৬৫"
-      },
-      {
-        "en": "Rs 135",
-        "as": "Rs ১৩৫"
-      },
-      {
-        "en": "Rs 180",
-        "as": "Rs ১৮০"
-      },
-      {
-        "en": "Rs 150",
-        "as": "Rs ১৫০"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Profit = 750 - 600 = Rs 150.",
-      "as": "লাভ = ৭৫০ - ৬০০ = ১৫০ টকা।"
-    }
-  },
-  {
-    "id": "profit-loss-039",
-    "q": {
-      "en": "An article bought for Rs 1000 is sold for Rs 1150. Find the profit amount.",
-      "as": "১০০০ টকাত কিনা বস্তু ১১৫০ টকাত বিক্ৰী কৰা হয়। লাভৰ পৰিমাণ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 150",
-        "as": "Rs ১৫০"
-      },
-      {
-        "en": "Rs 165",
-        "as": "Rs ১৬৫"
-      },
-      {
-        "en": "Rs 135",
-        "as": "Rs ১৩৫"
-      },
-      {
-        "en": "Rs 180",
-        "as": "Rs ১৮০"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Profit = 1150 - 1000 = Rs 150.",
-      "as": "লাভ = ১১৫০ - ১০০০ = ১৫০ টকা।"
-    }
-  },
-  {
-    "id": "profit-loss-040",
-    "q": {
-      "en": "An article bought for Rs 1400 is sold for Rs 1750. Find the profit amount.",
-      "as": "১৪০০ টকাত কিনা বস্তু ১৭৫০ টকাত বিক্ৰী কৰা হয়। লাভৰ পৰিমাণ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 385",
-        "as": "Rs ৩৮৫"
-      },
-      {
-        "en": "Rs 350",
-        "as": "Rs ৩৫০"
-      },
-      {
-        "en": "Rs 315",
-        "as": "Rs ৩১৫"
-      },
-      {
-        "en": "Rs 420",
-        "as": "Rs ৪২০"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Profit = 1750 - 1400 = Rs 350.",
-      "as": "লাভ = ১৭৫০ - ১৪০০ = ৩৫০ টকা।"
-    }
-  },
-  {
-    "id": "profit-loss-041",
-    "q": {
-      "en": "An article bought for Rs 720 is sold for Rs 900. Find the profit amount.",
-      "as": "৭২০ টকাত কিনা বস্তু ৯০০ টকাত বিক্ৰী কৰা হয়। লাভৰ পৰিমাণ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 198",
-        "as": "Rs ১৯৮"
-      },
-      {
-        "en": "Rs 162",
-        "as": "Rs ১৬২"
-      },
-      {
-        "en": "Rs 216",
-        "as": "Rs ২১৬"
-      },
-      {
-        "en": "Rs 180",
-        "as": "Rs ১৮০"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Profit = 900 - 720 = Rs 180.",
-      "as": "লাভ = ৯০০ - ৭২০ = ১৮০ টকা।"
-    }
+    "_kind": "pl_profit_amt",
+    "_args": [
+      2850,
+      3705
+    ]
   },
   {
     "id": "profit-loss-042",
     "q": {
-      "en": "An article bought for Rs 850 is sold for Rs 1020. Find the profit amount.",
-      "as": "৮৫০ টকাত কিনা বস্তু ১০২০ টকাত বিক্ৰী কৰা হয়। লাভৰ পৰিমাণ নিৰ্ণয় কৰা।"
+      "en": "An article bought for Rs 3950 is sold for Rs 4977. Find the profit amount.",
+      "as": "৩৯৫০ টকাত কিনা বস্তু ৪৯৭৭ টকাত বিক্ৰী কৰা হয়। লাভৰ পৰিমাণ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 170",
-        "as": "Rs ১৭০"
+        "en": "Rs 1027",
+        "as": "Rs ১০২৭"
       },
       {
-        "en": "Rs 187",
-        "as": "Rs ১৮৭"
+        "en": "Rs 1129",
+        "as": "Rs ১১২৯"
       },
       {
-        "en": "Rs 153",
-        "as": "Rs ১৫৩"
+        "en": "Rs 925",
+        "as": "Rs ৯২৫"
       },
       {
-        "en": "Rs 204",
-        "as": "Rs ২০৪"
+        "en": "Rs 1231",
+        "as": "Rs ১২৩১"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Profit = 1020 - 850 = Rs 170.",
-      "as": "লাভ = ১০২০ - ৮৫০ = ১৭০ টকা।"
-    }
+      "en": "Profit = 4977 - 3950 = Rs 1027.",
+      "as": "লাভ = ৪৯৭৭ - ৩৯৫০ = ১০২৭ টকা। শুদ্ধ উত্তৰ: Rs ১০২৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_profit_amt"
+    ],
+    "_kind": "pl_profit_amt",
+    "_args": [
+      3950,
+      4977
+    ]
   },
   {
     "id": "profit-loss-043",
     "q": {
-      "en": "An article bought for Rs 950 is sold for Rs 1140. Find the profit amount.",
-      "as": "৯৫০ টকাত কিনা বস্তু ১১৪০ টকাত বিক্ৰী কৰা হয়। লাভৰ পৰিমাণ নিৰ্ণয় কৰা।"
+      "en": "An article bought for Rs 1240 is sold for Rs 987. Find the loss amount.",
+      "as": "১২৪০ টকাত কিনা বস্তু ৯৮৭ টকাত বিক্ৰী কৰা হয়। লোকচানৰ পৰিমাণ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 209",
-        "as": "Rs ২০৯"
+        "en": "Rs 278",
+        "as": "Rs ২৭৮"
       },
       {
-        "en": "Rs 190",
-        "as": "Rs ১৯০"
-      },
-      {
-        "en": "Rs 171",
-        "as": "Rs ১৭১"
+        "en": "Rs 253",
+        "as": "Rs ২৫৩"
       },
       {
         "en": "Rs 228",
         "as": "Rs ২২৮"
+      },
+      {
+        "en": "Rs 303",
+        "as": "Rs ৩০৩"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Profit = 1140 - 950 = Rs 190.",
-      "as": "লাভ = ১১৪০ - ৯৫০ = ১৯০ টকা।"
-    }
+      "en": "Loss = 1240 - 987 = Rs 253.",
+      "as": "লোকচান = ১২৪০ - ৯৮৭ = ২৫৩ টকা। শুদ্ধ উত্তৰ: Rs ২৫৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_loss_amt"
+    ],
+    "_kind": "pl_loss_amt",
+    "_args": [
+      1240,
+      987
+    ]
   },
   {
     "id": "profit-loss-044",
     "q": {
-      "en": "An article bought for Rs 600 is sold for Rs 480. Find the loss amount.",
-      "as": "৬০০ টকাত কিনা বস্তু ৪৮০ টকাত বিক্ৰী কৰা হয়। লোকচানৰ পৰিমাণ নিৰ্ণয় কৰা।"
+      "en": "An article bought for Rs 1850 is sold for Rs 1489. Find the loss amount.",
+      "as": "১৮৫০ টকাত কিনা বস্তু ১৪৮৯ টকাত বিক্ৰী কৰা হয়। লোকচানৰ পৰিমাণ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 132",
-        "as": "Rs ১৩২"
+        "en": "Rs 397",
+        "as": "Rs ৩৯৭"
       },
       {
-        "en": "Rs 108",
-        "as": "Rs ১০৮"
+        "en": "Rs 325",
+        "as": "Rs ৩২৫"
       },
       {
-        "en": "Rs 120",
-        "as": "Rs ১২০"
+        "en": "Rs 361",
+        "as": "Rs ৩৬১"
       },
       {
-        "en": "Rs 144",
-        "as": "Rs ১৪৪"
+        "en": "Rs 433",
+        "as": "Rs ৪৩৩"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Loss = 600 - 480 = Rs 120.",
-      "as": "লোকচান = ৬০০ - ৪৮০ = ১২০ টকা।"
-    }
+      "en": "Loss = 1850 - 1489 = Rs 361.",
+      "as": "লোকচান = ১৮৫০ - ১৪৮৯ = ৩৬১ টকা। শুদ্ধ উত্তৰ: Rs ৩৬১।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_loss_amt"
+    ],
+    "_kind": "pl_loss_amt",
+    "_args": [
+      1850,
+      1489
+    ]
   },
   {
     "id": "profit-loss-045",
     "q": {
-      "en": "An article bought for Rs 900 is sold for Rs 810. Find the loss amount.",
-      "as": "৯০০ টকাত কিনা বস্তু ৮১০ টকাত বিক্ৰী কৰা হয়। লোকচানৰ পৰিমাণ নিৰ্ণয় কৰা।"
+      "en": "An article bought for Rs 2460 is sold for Rs 1907. Find the loss amount.",
+      "as": "২৪৬০ টকাত কিনা বস্তু ১৯০৭ টকাত বিক্ৰী কৰা হয়। লোকচানৰ পৰিমাণ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 99",
-        "as": "Rs ৯৯"
+        "en": "Rs 608",
+        "as": "Rs ৬০৮"
       },
       {
-        "en": "Rs 90",
-        "as": "Rs ৯০"
+        "en": "Rs 553",
+        "as": "Rs ৫৫৩"
       },
       {
-        "en": "Rs 81",
-        "as": "Rs ৮১"
+        "en": "Rs 498",
+        "as": "Rs ৪৯৮"
       },
       {
-        "en": "Rs 108",
-        "as": "Rs ১০৮"
+        "en": "Rs 663",
+        "as": "Rs ৬৬৩"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Loss = 900 - 810 = Rs 90.",
-      "as": "লোকচান = ৯০০ - ৮১০ = ৯০ টকা।"
-    }
+      "en": "Loss = 2460 - 1907 = Rs 553.",
+      "as": "লোকচান = ২৪৬০ - ১৯০৭ = ৫৫৩ টকা। শুদ্ধ উত্তৰ: Rs ৫৫৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_loss_amt"
+    ],
+    "_kind": "pl_loss_amt",
+    "_args": [
+      2460,
+      1907
+    ]
   },
   {
     "id": "profit-loss-046",
     "q": {
-      "en": "An article bought for Rs 1400 is sold for Rs 1120. Find the loss amount.",
-      "as": "১৪০০ টকাত কিনা বস্তু ১১২০ টকাত বিক্ৰী কৰা হয়। লোকচানৰ পৰিমাণ নিৰ্ণয় কৰা।"
+      "en": "An article bought for Rs 1720 is sold for Rs 1359. Find the loss amount.",
+      "as": "১৭২০ টকাত কিনা বস্তু ১৩৫৯ টকাত বিক্ৰী কৰা হয়। লোকচানৰ পৰিমাণ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 308",
-        "as": "Rs ৩০৮"
+        "en": "Rs 397",
+        "as": "Rs ৩৯৭"
       },
       {
-        "en": "Rs 252",
-        "as": "Rs ২৫২"
+        "en": "Rs 325",
+        "as": "Rs ৩২৫"
       },
       {
-        "en": "Rs 280",
-        "as": "Rs ২৮০"
+        "en": "Rs 361",
+        "as": "Rs ৩৬১"
       },
       {
-        "en": "Rs 336",
-        "as": "Rs ৩৩৬"
+        "en": "Rs 433",
+        "as": "Rs ৪৩৩"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Loss = 1400 - 1120 = Rs 280.",
-      "as": "লোকচান = ১৪০০ - ১১২০ = ২৮০ টকা।"
-    }
+      "en": "Loss = 1720 - 1359 = Rs 361.",
+      "as": "লোকচান = ১৭২০ - ১৩৫৯ = ৩৬১ টকা। শুদ্ধ উত্তৰ: Rs ৩৬১।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_loss_amt"
+    ],
+    "_kind": "pl_loss_amt",
+    "_args": [
+      1720,
+      1359
+    ]
   },
   {
     "id": "profit-loss-047",
     "q": {
-      "en": "An article bought for Rs 720 is sold for Rs 630. Find the loss amount.",
-      "as": "৭২০ টকাত কিনা বস্তু ৬৩০ টকাত বিক্ৰী কৰা হয়। লোকচানৰ পৰিমাণ নিৰ্ণয় কৰা।"
+      "en": "An article bought for Rs 2850 is sold for Rs 2138. Find the loss amount.",
+      "as": "২৮৫০ টকাত কিনা বস্তু ২১৩৮ টকাত বিক্ৰী কৰা হয়। লোকচানৰ পৰিমাণ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 99",
-        "as": "Rs ৯৯"
+        "en": "Rs 783",
+        "as": "Rs ৭৮৩"
       },
       {
-        "en": "Rs 81",
-        "as": "Rs ৮১"
+        "en": "Rs 641",
+        "as": "Rs ৬৪১"
       },
       {
-        "en": "Rs 108",
-        "as": "Rs ১০৮"
+        "en": "Rs 854",
+        "as": "Rs ৮৫৪"
       },
       {
-        "en": "Rs 90",
-        "as": "Rs ৯০"
+        "en": "Rs 712",
+        "as": "Rs ৭১২"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Loss = 720 - 630 = Rs 90.",
-      "as": "লোকচান = ৭২০ - ৬৩০ = ৯০ টকা।"
-    }
+      "en": "Loss = 2850 - 2138 = Rs 712.",
+      "as": "লোকচান = ২৮৫০ - ২১৩৮ = ৭১২ টকা। শুদ্ধ উত্তৰ: Rs ৭১২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_loss_amt"
+    ],
+    "_kind": "pl_loss_amt",
+    "_args": [
+      2850,
+      2138
+    ]
   },
   {
     "id": "profit-loss-048",
     "q": {
-      "en": "An article bought for Rs 850 is sold for Rs 680. Find the loss amount.",
-      "as": "৮৫০ টকাত কিনা বস্তু ৬৮০ টকাত বিক্ৰী কৰা হয়। লোকচানৰ পৰিমাণ নিৰ্ণয় কৰা।"
+      "en": "An article bought for Rs 3950 is sold for Rs 2923. Find the loss amount.",
+      "as": "৩৯৫০ টকাত কিনা বস্তু ২৯২৩ টকাত বিক্ৰী কৰা হয়। লোকচানৰ পৰিমাণ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 170",
-        "as": "Rs ১৭০"
+        "en": "Rs 1027",
+        "as": "Rs ১০২৭"
       },
       {
-        "en": "Rs 187",
-        "as": "Rs ১৮৭"
+        "en": "Rs 1129",
+        "as": "Rs ১১২৯"
       },
       {
-        "en": "Rs 153",
-        "as": "Rs ১৫৩"
+        "en": "Rs 925",
+        "as": "Rs ৯২৫"
       },
       {
-        "en": "Rs 204",
-        "as": "Rs ২০৪"
+        "en": "Rs 1231",
+        "as": "Rs ১২৩১"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Loss = 850 - 680 = Rs 170.",
-      "as": "লোকচান = ৮৫০ - ৬৮০ = ১৭০ টকা।"
-    }
+      "en": "Loss = 3950 - 2923 = Rs 1027.",
+      "as": "লোকচান = ৩৯৫০ - ২৯২৩ = ১০২৭ টকা। শুদ্ধ উত্তৰ: Rs ১০২৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_loss_amt"
+    ],
+    "_kind": "pl_loss_amt",
+    "_args": [
+      3950,
+      2923
+    ]
   },
   {
     "id": "profit-loss-049",
     "q": {
-      "en": "An article bought for Rs 950 is sold for Rs 855. Find the loss amount.",
-      "as": "৯৫০ টকাত কিনা বস্তু ৮৫৫ টকাত বিক্ৰী কৰা হয়। লোকচানৰ পৰিমাণ নিৰ্ণয় কৰা।"
+      "en": "Two articles are sold at Rs 1000 each, one at 17% profit and the other at 17% loss. Find the net loss percentage.",
+      "as": "দুটা বস্তু প্ৰতিটো ১০০০ টকাত বিক্ৰী কৰা হয়, এটা ১৭% লাভত আৰু আনটো ১৭% লোকচানত। মুঠ লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 95",
-        "as": "Rs ৯৫"
+        "en": "2.89%",
+        "as": "২.৮৯%"
       },
       {
-        "en": "Rs 104",
-        "as": "Rs ১০৪"
+        "en": "3.89%",
+        "as": "৩.৮৯%"
       },
       {
-        "en": "Rs 86",
-        "as": "Rs ৮৬"
+        "en": "1.89%",
+        "as": "১.৮৯%"
       },
       {
-        "en": "Rs 113",
-        "as": "Rs ১১৩"
+        "en": "4.89%",
+        "as": "৪.৮৯%"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Loss = 950 - 855 = Rs 95.",
-      "as": "লোকচান = ৯৫০ - ৮৫৫ = ৯৫ টকা।"
-    }
+      "en": "Net loss % = p²/100 = 17²/100 = 2.89%.",
+      "as": "মুঠ লোকচান % = p²/১০০ = ১৭²/১০০ = ২.৮৯%। শুদ্ধ উত্তৰ: ২.৮৯%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_two_items"
+    ],
+    "_kind": "pl_two_items",
+    "_args": [
+      17
+    ]
   },
   {
     "id": "profit-loss-050",
     "q": {
-      "en": "Two articles are sold at Rs 1000 each, one at 10% profit and the other at 10% loss. Find the net loss percentage.",
-      "as": "দুটা বস্তু প্ৰতিটো ১০০০ টকাত বিক্ৰী কৰা হয়, এটা ১০% লাভত আৰু আনটো ১০% লোকচানত। মুঠ লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "Two articles are sold at Rs 1000 each, one at 23% profit and the other at 23% loss. Find the net loss percentage.",
+      "as": "দুটা বস্তু প্ৰতিটো ১০০০ টকাত বিক্ৰী কৰা হয়, এটা ২৩% লাভত আৰু আনটো ২৩% লোকচানত। মুঠ লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "2%",
-        "as": "২%"
+        "en": "6.29%",
+        "as": "৬.২৯%"
       },
       {
-        "en": "1%",
-        "as": "১%"
+        "en": "5.29%",
+        "as": "৫.২৯%"
       },
       {
-        "en": "3%",
-        "as": "৩%"
+        "en": "4.29%",
+        "as": "৪.২৯%"
       },
       {
-        "en": "6%",
-        "as": "৬%"
+        "en": "7.29%",
+        "as": "৭.২৯%"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Net loss % = p²/100 = 10²/100 = 1%.",
-      "as": "মুঠ লোকচান % = p²/১০০ = ১০²/১০০ = ১%।"
-    }
+      "en": "Net loss % = p²/100 = 23²/100 = 5.29%.",
+      "as": "মুঠ লোকচান % = p²/১০০ = ২৩²/১০০ = ৫.২৯%। শুদ্ধ উত্তৰ: ৫.২৯%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_two_items"
+    ],
+    "_kind": "pl_two_items",
+    "_args": [
+      23
+    ]
   },
   {
     "id": "profit-loss-051",
     "q": {
-      "en": "Two articles are sold at Rs 1000 each, one at 20% profit and the other at 20% loss. Find the net loss percentage.",
-      "as": "দুটা বস্তু প্ৰতিটো ১০০০ টকাত বিক্ৰী কৰা হয়, এটা ২০% লাভত আৰু আনটো ২০% লোকচানত। মুঠ লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "Two articles are sold at Rs 1000 each, one at 28% profit and the other at 28% loss. Find the net loss percentage.",
+      "as": "দুটা বস্তু প্ৰতিটো ১০০০ টকাত বিক্ৰী কৰা হয়, এটা ২৮% লাভত আৰু আনটো ২৮% লোকচানত। মুঠ লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "5%",
-        "as": "৫%"
+        "en": "8.84%",
+        "as": "৮.৮৪%"
       },
       {
-        "en": "3%",
-        "as": "৩%"
+        "en": "6.84%",
+        "as": "৬.৮৪%"
       },
       {
-        "en": "4%",
-        "as": "৪%"
+        "en": "7.84%",
+        "as": "৭.৮৪%"
       },
       {
-        "en": "6%",
-        "as": "৬%"
+        "en": "9.84%",
+        "as": "৯.৮৪%"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Net loss % = p²/100 = 20²/100 = 4%.",
-      "as": "মুঠ লোকচান % = p²/১০০ = ২০²/১০০ = ৪%।"
-    }
+      "en": "Net loss % = p²/100 = 28²/100 = 7.84%.",
+      "as": "মুঠ লোকচান % = p²/১০০ = ২৮²/১০০ = ৭.৮৪%। শুদ্ধ উত্তৰ: ৭.৮৪%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_two_items"
+    ],
+    "_kind": "pl_two_items",
+    "_args": [
+      28
+    ]
   },
   {
     "id": "profit-loss-052",
     "q": {
-      "en": "Two articles are sold at Rs 1000 each, one at 25% profit and the other at 25% loss. Find the net loss percentage.",
-      "as": "দুটা বস্তু প্ৰতিটো ১০০০ টকাত বিক্ৰী কৰা হয়, এটা ২৫% লাভত আৰু আনটো ২৫% লোকচানত। মুঠ লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "Two articles are sold at Rs 1000 each, one at 37% profit and the other at 37% loss. Find the net loss percentage.",
+      "as": "দুটা বস্তু প্ৰতিটো ১০০০ টকাত বিক্ৰী কৰা হয়, এটা ৩৭% লাভত আৰু আনটো ৩৭% লোকচানত। মুঠ লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "7.25%",
-        "as": "৭.২৫%"
+        "en": "14.69%",
+        "as": "১৪.৬৯%"
       },
       {
-        "en": "5.25%",
-        "as": "৫.২৫%"
+        "en": "12.69%",
+        "as": "১২.৬৯%"
       },
       {
-        "en": "8.25%",
-        "as": "৮.২৫%"
+        "en": "15.69%",
+        "as": "১৫.৬৯%"
       },
       {
-        "en": "6.25%",
-        "as": "৬.২৫%"
+        "en": "13.69%",
+        "as": "১৩.৬৯%"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Net loss % = p²/100 = 25²/100 = 6.25%.",
-      "as": "মুঠ লোকচান % = p²/১০০ = ২৫²/১০০ = ৬.২৫%।"
-    }
+      "en": "Net loss % = p²/100 = 37²/100 = 13.69%.",
+      "as": "মুঠ লোকচান % = p²/১০০ = ৩৭²/১০০ = ১৩.৬৯%। শুদ্ধ উত্তৰ: ১৩.৬৯%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_two_items"
+    ],
+    "_kind": "pl_two_items",
+    "_args": [
+      37
+    ]
   },
   {
     "id": "profit-loss-053",
     "q": {
-      "en": "Two articles are sold at Rs 1000 each, one at 30% profit and the other at 30% loss. Find the net loss percentage.",
-      "as": "দুটা বস্তু প্ৰতিটো ১০০০ টকাত বিক্ৰী কৰা হয়, এটা ৩০% লাভত আৰু আনটো ৩০% লোকচানত। মুঠ লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "Two articles are sold at Rs 1000 each, one at 42% profit and the other at 42% loss. Find the net loss percentage.",
+      "as": "দুটা বস্তু প্ৰতিটো ১০০০ টকাত বিক্ৰী কৰা হয়, এটা ৪২% লাভত আৰু আনটো ৪২% লোকচানত। মুঠ লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "10%",
-        "as": "১০%"
+        "en": "18.64%",
+        "as": "১৮.৬৪%"
       },
       {
-        "en": "8%",
-        "as": "৮%"
+        "en": "16.64%",
+        "as": "১৬.৬৪%"
       },
       {
-        "en": "9%",
-        "as": "৯%"
+        "en": "17.64%",
+        "as": "১৭.৬৪%"
       },
       {
-        "en": "11%",
-        "as": "১১%"
+        "en": "19.64%",
+        "as": "১৯.৬৪%"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Net loss % = p²/100 = 30²/100 = 9%.",
-      "as": "মুঠ লোকচান % = p²/১০০ = ৩০²/১০০ = ৯%।"
-    }
+      "en": "Net loss % = p²/100 = 42²/100 = 17.64%.",
+      "as": "মুঠ লোকচান % = p²/১০০ = ৪২²/১০০ = ১৭.৬৪%। শুদ্ধ উত্তৰ: ১৭.৬৪%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_two_items"
+    ],
+    "_kind": "pl_two_items",
+    "_args": [
+      42
+    ]
   },
   {
     "id": "profit-loss-054",
     "q": {
-      "en": "Two articles are sold at Rs 1000 each, one at 40% profit and the other at 40% loss. Find the net loss percentage.",
-      "as": "দুটা বস্তু প্ৰতিটো ১০০০ টকাত বিক্ৰী কৰা হয়, এটা ৪০% লাভত আৰু আনটো ৪০% লোকচানত। মুঠ লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "Two articles are sold at Rs 1000 each, one at 56% profit and the other at 56% loss. Find the net loss percentage.",
+      "as": "দুটা বস্তু প্ৰতিটো ১০০০ টকাত বিক্ৰী কৰা হয়, এটা ৫৬% লাভত আৰু আনটো ৫৬% লোকচানত। মুঠ লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "17%",
-        "as": "১৭%"
+        "en": "32.36%",
+        "as": "৩২.৩৬%"
       },
       {
-        "en": "15%",
-        "as": "১৫%"
+        "en": "30.36%",
+        "as": "৩০.৩৬%"
       },
       {
-        "en": "18%",
-        "as": "১৮%"
+        "en": "33.36%",
+        "as": "৩৩.৩৬%"
       },
       {
-        "en": "16%",
-        "as": "১৬%"
+        "en": "31.36%",
+        "as": "৩১.৩৬%"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Net loss % = p²/100 = 40²/100 = 16%.",
-      "as": "মুঠ লোকচান % = p²/১০০ = ৪০²/১০০ = ১৬%।"
-    }
+      "en": "Net loss % = p²/100 = 56²/100 = 31.36%.",
+      "as": "মুঠ লোকচান % = p²/১০০ = ৫৬²/১০০ = ৩১.৩৬%। শুদ্ধ উত্তৰ: ৩১.৩৬%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_two_items"
+    ],
+    "_kind": "pl_two_items",
+    "_args": [
+      56
+    ]
   },
   {
     "id": "profit-loss-055",
     "q": {
-      "en": "Two articles are sold at Rs 1000 each, one at 50% profit and the other at 50% loss. Find the net loss percentage.",
-      "as": "দুটা বস্তু প্ৰতিটো ১০০০ টকাত বিক্ৰী কৰা হয়, এটা ৫০% লাভত আৰু আনটো ৫০% লোকচানত। মুঠ লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "A shopkeeper uses a 850 g weight instead of 1 kg. Find his profit percentage.",
+      "as": "এজন দোকানীয়ে ১ কিলোগ্ৰামৰ সলনি ৮৫০ গ্ৰাম ওজন ব্যৱহাৰ কৰে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "25%",
-        "as": "২৫%"
+        "en": "300/17%",
+        "as": "৩০০/১৭%"
       },
+      {
+        "en": "317/17%",
+        "as": "৩১৭/১৭%"
+      },
+      {
+        "en": "283/17%",
+        "as": "২৮৩/১৭%"
+      },
+      {
+        "en": "334/17%",
+        "as": "৩৩৪/১৭%"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Profit % = (1000 - 850) / 850 x 100 = 300/17%.",
+      "as": "লাভ % = (১০০০ - ৮৫০) / ৮৫০ x ১০০ = ৩০০/১৭%। শুদ্ধ উত্তৰ: ৩০০/১৭%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_false_weight"
+    ],
+    "_kind": "pl_false_weight",
+    "_args": [
+      1000,
+      850
+    ]
+  },
+  {
+    "id": "profit-loss-056",
+    "q": {
+      "en": "A shopkeeper uses a 875 g weight instead of 1 kg. Find his profit percentage.",
+      "as": "এজন দোকানীয়ে ১ কিলোগ্ৰামৰ সলনি ৮৭৫ গ্ৰাম ওজন ব্যৱহাৰ কৰে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "107/7%",
+        "as": "১০৭/৭%"
+      },
+      {
+        "en": "100/7%",
+        "as": "১০০/৭%"
+      },
+      {
+        "en": "93/7%",
+        "as": "৯৩/৭%"
+      },
+      {
+        "en": "114/7%",
+        "as": "১১৪/৭%"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Profit % = (1000 - 875) / 875 x 100 = 100/7%.",
+      "as": "লাভ % = (১০০০ - ৮৭৫) / ৮৭৫ x ১০০ = ১০০/৭%। শুদ্ধ উত্তৰ: ১০০/৭%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_false_weight"
+    ],
+    "_kind": "pl_false_weight",
+    "_args": [
+      1000,
+      875
+    ]
+  },
+  {
+    "id": "profit-loss-057",
+    "q": {
+      "en": "A shopkeeper uses a 960 g weight instead of 1 kg. Find his profit percentage.",
+      "as": "এজন দোকানীয়ে ১ কিলোগ্ৰামৰ সলনি ৯৬০ গ্ৰাম ওজন ব্যৱহাৰ কৰে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+    },
+    "options": [
       {
         "en": "26%",
         "as": "২৬%"
@@ -1641,19 +2307,75 @@
       {
         "en": "27%",
         "as": "২৭%"
+      },
+      {
+        "en": "25%",
+        "as": "২৫%"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Profit % = (1200 - 960) / 960 x 100 = 25%.",
+      "as": "লাভ % = (১২০০ - ৯৬০) / ৯৬০ x ১০০ = ২৫%। শুদ্ধ উত্তৰ: ২৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_false_weight"
+    ],
+    "_kind": "pl_false_weight",
+    "_args": [
+      1200,
+      960
+    ]
+  },
+  {
+    "id": "profit-loss-058",
+    "q": {
+      "en": "A shopkeeper uses a 1125 g weight instead of 1 kg. Find his profit percentage.",
+      "as": "এজন দোকানীয়ে ১ কিলোগ্ৰামৰ সলনি ১১২৫ গ্ৰাম ওজন ব্যৱহাৰ কৰে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "100/3%",
+        "as": "১০০/৩%"
+      },
+      {
+        "en": "103/3%",
+        "as": "১০৩/৩%"
+      },
+      {
+        "en": "97/3%",
+        "as": "৯৭/৩%"
+      },
+      {
+        "en": "106/3%",
+        "as": "১০৬/৩%"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Net loss % = p²/100 = 50²/100 = 25%.",
-      "as": "মুঠ লোকচান % = p²/১০০ = ৫০²/১০০ = ২৫%।"
-    }
+      "en": "Profit % = (1500 - 1125) / 1125 x 100 = 100/3%.",
+      "as": "লাভ % = (১৫০০ - ১১২৫) / ১১২৫ x ১০০ = ১০০/৩%। শুদ্ধ উত্তৰ: ১০০/৩%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_false_weight"
+    ],
+    "_kind": "pl_false_weight",
+    "_args": [
+      1500,
+      1125
+    ]
   },
   {
-    "id": "profit-loss-056",
+    "id": "profit-loss-059",
     "q": {
-      "en": "A shopkeeper uses a 800 g weight instead of 1 kg. Find his profit percentage.",
-      "as": "এজন দোকানীয়ে ১ কিলোগ্ৰামৰ সলনি ৮০০ গ্ৰাম ওজন ব্যৱহাৰ কৰে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "A shopkeeper uses a 720 g weight instead of 1 kg. Find his profit percentage.",
+      "as": "এজন দোকানীয়ে ১ কিলোগ্ৰামৰ সলনি ৭২০ গ্ৰাম ওজন ব্যৱহাৰ কৰে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
@@ -1675,972 +2397,1048 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Profit % = (1000 - 800) / 800 x 100 = 25%.",
-      "as": "লাভ % = (১০০০ - ৮০০) / ৮০০ x ১০০ = ২৫%।"
-    }
-  },
-  {
-    "id": "profit-loss-057",
-    "q": {
-      "en": "A shopkeeper uses a 750 g weight instead of 1 kg. Find his profit percentage.",
-      "as": "এজন দোকানীয়ে ১ কিলোগ্ৰামৰ সলনি ৭৫০ গ্ৰাম ওজন ব্যৱহাৰ কৰে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "Profit % = (900 - 720) / 720 x 100 = 25%.",
+      "as": "লাভ % = (৯০০ - ৭২০) / ৭২০ x ১০০ = ২৫%। শুদ্ধ উত্তৰ: ২৫%।"
     },
-    "options": [
-      {
-        "en": "21%",
-        "as": "২১%"
-      },
-      {
-        "en": "19%",
-        "as": "১৯%"
-      },
-      {
-        "en": "22%",
-        "as": "২২%"
-      },
-      {
-        "en": "20%",
-        "as": "২০%"
-      }
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_false_weight"
     ],
-    "correct": 3,
-    "explanation": {
-      "en": "Profit % = (900 - 750) / 750 x 100 = 20%.",
-      "as": "লাভ % = (৯০০ - ৭৫০) / ৭৫০ x ১০০ = ২০%।"
-    }
+    "_kind": "pl_false_weight",
+    "_args": [
+      900,
+      720
+    ]
   },
   {
-    "id": "profit-loss-058",
-    "q": {
-      "en": "A shopkeeper uses a 1000 g weight instead of 1 kg. Find his profit percentage.",
-      "as": "এজন দোকানীয়ে ১ কিলোগ্ৰামৰ সলনি ১০০০ গ্ৰাম ওজন ব্যৱহাৰ কৰে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "20%",
-        "as": "২০%"
-      },
-      {
-        "en": "21%",
-        "as": "২১%"
-      },
-      {
-        "en": "19%",
-        "as": "১৯%"
-      },
-      {
-        "en": "22%",
-        "as": "২২%"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Profit % = (1200 - 1000) / 1000 x 100 = 20%.",
-      "as": "লাভ % = (১২০০ - ১০০০) / ১০০০ x ১০০ = ২০%।"
-    }
-  },
-  {
-    "id": "profit-loss-059",
+    "id": "profit-loss-060",
     "q": {
       "en": "A shopkeeper uses a 625 g weight instead of 1 kg. Find his profit percentage.",
       "as": "এজন দোকানীয়ে ১ কিলোগ্ৰামৰ সলনি ৬২৫ গ্ৰাম ওজন ব্যৱহাৰ কৰে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "61%",
-        "as": "৬১%"
-      },
-      {
-        "en": "60%",
-        "as": "৬০%"
-      },
-      {
-        "en": "59%",
-        "as": "৫৯%"
-      },
-      {
-        "en": "62%",
-        "as": "৬২%"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Profit % = (1000 - 625) / 625 x 100 = 60%.",
-      "as": "লাভ % = (১০০০ - ৬২৫) / ৬২৫ x ১০০ = ৬০%।"
-    }
-  },
-  {
-    "id": "profit-loss-060",
-    "q": {
-      "en": "A shopkeeper uses a 1200 g weight instead of 1 kg. Find his profit percentage.",
-      "as": "এজন দোকানীয়ে ১ কিলোগ্ৰামৰ সলনি ১২০০ গ্ৰাম ওজন ব্যৱহাৰ কৰে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "26%",
-        "as": "২৬%"
-      },
-      {
-        "en": "24%",
-        "as": "২৪%"
-      },
-      {
-        "en": "25%",
-        "as": "২৫%"
+        "en": "29%",
+        "as": "২৯%"
       },
       {
         "en": "27%",
         "as": "২৭%"
+      },
+      {
+        "en": "28%",
+        "as": "২৮%"
+      },
+      {
+        "en": "30%",
+        "as": "৩০%"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Profit % = (1500 - 1200) / 1200 x 100 = 25%.",
-      "as": "লাভ % = (১৫০০ - ১২০০) / ১২০০ x ১০০ = ২৫%।"
-    }
+      "en": "Profit % = (800 - 625) / 625 x 100 = 28%.",
+      "as": "লাভ % = (৮০০ - ৬২৫) / ৬২৫ x ১০০ = ২৮%। শুদ্ধ উত্তৰ: ২৮%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_false_weight"
+    ],
+    "_kind": "pl_false_weight",
+    "_args": [
+      800,
+      625
+    ]
   },
   {
     "id": "profit-loss-061",
     "q": {
-      "en": "A shopkeeper uses a 640 g weight instead of 1 kg. Find his profit percentage.",
-      "as": "এজন দোকানীয়ে ১ কিলোগ্ৰামৰ সলনি ৬৪০ গ্ৰাম ওজন ব্যৱহাৰ কৰে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "A trader marks his goods 42% above cost and allows a discount of 17%. Find his profit percentage.",
+      "as": "এজন ব্যৱসায়ীয়ে বস্তুৰ মূল্য ক্ৰয় মূল্যতকৈ ৪২% বেছি লিখি ১৭% ৰেহাই দিয়ে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "26%",
-        "as": "২৬%"
+        "en": "18.86%",
+        "as": "১৮.৮৬%"
       },
       {
-        "en": "25%",
-        "as": "২৫%"
+        "en": "17.86%",
+        "as": "১৭.৮৬%"
       },
       {
-        "en": "24%",
-        "as": "২৪%"
+        "en": "16.86%",
+        "as": "১৬.৮৬%"
       },
       {
-        "en": "27%",
-        "as": "২৭%"
+        "en": "19.86%",
+        "as": "১৯.৮৬%"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Profit % = (800 - 640) / 640 x 100 = 25%.",
-      "as": "লাভ % = (৮০০ - ৬৪০) / ৬৪০ x ১০০ = ২৫%।"
-    }
+      "en": "Profit % = (100 + 42)(100 - 17)/100 - 100 = 17.86%.",
+      "as": "লাভ % = (১০০ + ৪২)(১০০ - ১৭)/১০০ - ১০০ = ১৭.৮৬%। শুদ্ধ উত্তৰ: ১৭.৮৬%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_markup_discount"
+    ],
+    "_kind": "pl_markup_discount",
+    "_args": [
+      42,
+      17
+    ]
   },
   {
     "id": "profit-loss-062",
     "q": {
-      "en": "A trader marks his goods 40% above cost and allows a discount of 20%. Find his profit percentage.",
-      "as": "এজন ব্যৱসায়ীয়ে বস্তুৰ মূল্য ক্ৰয় মূল্যতকৈ ৪০% বেছি লিখি ২০% ৰেহাই দিয়ে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "A trader marks his goods 56% above cost and allows a discount of 23%. Find his profit percentage.",
+      "as": "এজন ব্যৱসায়ীয়ে বস্তুৰ মূল্য ক্ৰয় মূল্যতকৈ ৫৬% বেছি লিখি ২৩% ৰেহাই দিয়ে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "13%",
-        "as": "১৩%"
+        "en": "21.12%",
+        "as": "২১.১২%"
       },
       {
-        "en": "11%",
-        "as": "১১%"
+        "en": "19.12%",
+        "as": "১৯.১২%"
       },
       {
-        "en": "12%",
-        "as": "১২%"
+        "en": "20.12%",
+        "as": "২০.১২%"
       },
       {
-        "en": "14%",
-        "as": "১৪%"
+        "en": "22.12%",
+        "as": "২২.১২%"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Profit % = (100 + 40)(100 - 20)/100 - 100 = 12%.",
-      "as": "লাভ % = (১০০ + ৪০)(১০০ - ২০)/১০০ - ১০০ = ১২%।"
-    }
+      "en": "Profit % = (100 + 56)(100 - 23)/100 - 100 = 20.12%.",
+      "as": "লাভ % = (১০০ + ৫৬)(১০০ - ২৩)/১০০ - ১০০ = ২০.১২%। শুদ্ধ উত্তৰ: ২০.১২%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_markup_discount"
+    ],
+    "_kind": "pl_markup_discount",
+    "_args": [
+      56,
+      23
+    ]
   },
   {
     "id": "profit-loss-063",
     "q": {
-      "en": "A trader marks his goods 50% above cost and allows a discount of 20%. Find his profit percentage.",
-      "as": "এজন ব্যৱসায়ীয়ে বস্তুৰ মূল্য ক্ৰয় মূল্যতকৈ ৫০% বেছি লিখি ২০% ৰেহাই দিয়ে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "A trader marks his goods 37% above cost and allows a discount of 23%. Find his profit percentage.",
+      "as": "এজন ব্যৱসায়ীয়ে বস্তুৰ মূল্য ক্ৰয় মূল্যতকৈ ৩৭% বেছি লিখি ২৩% ৰেহাই দিয়ে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "21%",
-        "as": "২১%"
+        "en": "6.49%",
+        "as": "৬.৪৯%"
       },
       {
-        "en": "19%",
-        "as": "১৯%"
+        "en": "4.49%",
+        "as": "৪.৪৯%"
       },
       {
-        "en": "22%",
-        "as": "২২%"
+        "en": "7.49%",
+        "as": "৭.৪৯%"
       },
       {
-        "en": "20%",
-        "as": "২০%"
+        "en": "5.49%",
+        "as": "৫.৪৯%"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Profit % = (100 + 50)(100 - 20)/100 - 100 = 20%.",
-      "as": "লাভ % = (১০০ + ৫০)(১০০ - ২০)/১০০ - ১০০ = ২০%।"
-    }
+      "en": "Profit % = (100 + 37)(100 - 23)/100 - 100 = 5.49%.",
+      "as": "লাভ % = (১০০ + ৩৭)(১০০ - ২৩)/১০০ - ১০০ = ৫.৪৯%। শুদ্ধ উত্তৰ: ৫.৪৯%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_markup_discount"
+    ],
+    "_kind": "pl_markup_discount",
+    "_args": [
+      37,
+      23
+    ]
   },
   {
     "id": "profit-loss-064",
     "q": {
-      "en": "A trader marks his goods 60% above cost and allows a discount of 25%. Find his profit percentage.",
-      "as": "এজন ব্যৱসায়ীয়ে বস্তুৰ মূল্য ক্ৰয় মূল্যতকৈ ৬০% বেছি লিখি ২৫% ৰেহাই দিয়ে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "A trader marks his goods 63% above cost and allows a discount of 37%. Find his profit percentage.",
+      "as": "এজন ব্যৱসায়ীয়ে বস্তুৰ মূল্য ক্ৰয় মূল্যতকৈ ৬৩% বেছি লিখি ৩৭% ৰেহাই দিয়ে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "20%",
-        "as": "২০%"
+        "en": "2.69%",
+        "as": "২.৬৯%"
       },
       {
-        "en": "21%",
-        "as": "২১%"
+        "en": "3.69%",
+        "as": "৩.৬৯%"
       },
       {
-        "en": "19%",
-        "as": "১৯%"
+        "en": "1.69%",
+        "as": "১.৬৯%"
       },
       {
-        "en": "22%",
-        "as": "২২%"
+        "en": "4.69%",
+        "as": "৪.৬৯%"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Profit % = (100 + 60)(100 - 25)/100 - 100 = 20%.",
-      "as": "লাভ % = (১০০ + ৬০)(১০০ - ২৫)/১০০ - ১০০ = ২০%।"
-    }
+      "en": "Profit % = (100 + 63)(100 - 37)/100 - 100 = 2.69%.",
+      "as": "লাভ % = (১০০ + ৬৩)(১০০ - ৩৭)/১০০ - ১০০ = ২.৬৯%। শুদ্ধ উত্তৰ: ২.৬৯%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_markup_discount"
+    ],
+    "_kind": "pl_markup_discount",
+    "_args": [
+      63,
+      37
+    ]
   },
   {
     "id": "profit-loss-065",
     "q": {
-      "en": "A trader marks his goods 30% above cost and allows a discount of 10%. Find his profit percentage.",
-      "as": "এজন ব্যৱসায়ীয়ে বস্তুৰ মূল্য ক্ৰয় মূল্যতকৈ ৩০% বেছি লিখি ১০% ৰেহাই দিয়ে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "A trader marks his goods 28% above cost and allows a discount of 17%. Find his profit percentage.",
+      "as": "এজন ব্যৱসায়ীয়ে বস্তুৰ মূল্য ক্ৰয় মূল্যতকৈ ২৮% বেছি লিখি ১৭% ৰেহাই দিয়ে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "17%",
-        "as": "১৭%"
+        "en": "6.24%",
+        "as": "৬.২৪%"
       },
       {
-        "en": "18%",
-        "as": "১৮%"
+        "en": "7.24%",
+        "as": "৭.২৪%"
       },
       {
-        "en": "16%",
-        "as": "১৬%"
+        "en": "5.24%",
+        "as": "৫.২৪%"
       },
       {
-        "en": "19%",
-        "as": "১৯%"
+        "en": "8.24%",
+        "as": "৮.২৪%"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Profit % = (100 + 30)(100 - 10)/100 - 100 = 17%.",
-      "as": "লাভ % = (১০০ + ৩০)(১০০ - ১০)/১০০ - ১০০ = ১৭%।"
-    }
+      "en": "Profit % = (100 + 28)(100 - 17)/100 - 100 = 6.24%.",
+      "as": "লাভ % = (১০০ + ২৮)(১০০ - ১৭)/১০০ - ১০০ = ৬.২৪%। শুদ্ধ উত্তৰ: ৬.২৪%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_markup_discount"
+    ],
+    "_kind": "pl_markup_discount",
+    "_args": [
+      28,
+      17
+    ]
   },
   {
     "id": "profit-loss-066",
     "q": {
-      "en": "A trader marks his goods 25% above cost and allows a discount of 10%. Find his profit percentage.",
-      "as": "এজন ব্যৱসায়ীয়ে বস্তুৰ মূল্য ক্ৰয় মূল্যতকৈ ২৫% বেছি লিখি ১০% ৰেহাই দিয়ে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "A trader marks his goods 75% above cost and allows a discount of 42%. Find his profit percentage.",
+      "as": "এজন ব্যৱসায়ীয়ে বস্তুৰ মূল্য ক্ৰয় মূল্যতকৈ ৭৫% বেছি লিখি ৪২% ৰেহাই দিয়ে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "13.5%",
-        "as": "১৩.৫%"
+        "en": "2.5%",
+        "as": "২.৫%"
       },
       {
-        "en": "12.5%",
-        "as": "১২.৫%"
+        "en": "1.5%",
+        "as": "১.৫%"
       },
       {
-        "en": "11.5%",
-        "as": "১১.৫%"
+        "en": "0.5%",
+        "as": "০.৫%"
       },
       {
-        "en": "14.5%",
-        "as": "১৪.৫%"
+        "en": "3.5%",
+        "as": "৩.৫%"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Profit % = (100 + 25)(100 - 10)/100 - 100 = 12.5%.",
-      "as": "লাভ % = (১০০ + ২৫)(১০০ - ১০)/১০০ - ১০০ = ১২.৫%।"
-    }
+      "en": "Profit % = (100 + 75)(100 - 42)/100 - 100 = 1.5%.",
+      "as": "লাভ % = (১০০ + ৭৫)(১০০ - ৪২)/১০০ - ১০০ = ১.৫%। শুদ্ধ উত্তৰ: ১.৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_markup_discount"
+    ],
+    "_kind": "pl_markup_discount",
+    "_args": [
+      75,
+      42
+    ]
   },
   {
     "id": "profit-loss-067",
     "q": {
-      "en": "A trader marks his goods 75% above cost and allows a discount of 40%. Find his profit percentage.",
-      "as": "এজন ব্যৱসায়ীয়ে বস্তুৰ মূল্য ক্ৰয় মূল্যতকৈ ৭৫% বেছি লিখি ৪০% ৰেহাই দিয়ে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "The cost price and selling price of an article are in the ratio 13:17. Find the profit percentage.",
+      "as": "এটা বস্তুৰ ক্ৰয় মূল্য আৰু বিক্ৰী মূল্যৰ অনুপাত ১৩:১৭। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "6%",
-        "as": "৬%"
+        "en": "413/13%",
+        "as": "৪১৩/১৩%"
       },
       {
-        "en": "4%",
-        "as": "৪%"
+        "en": "387/13%",
+        "as": "৩৮৭/১৩%"
       },
       {
-        "en": "5%",
-        "as": "৫%"
+        "en": "400/13%",
+        "as": "৪০০/১৩%"
       },
       {
-        "en": "7%",
-        "as": "৭%"
+        "en": "426/13%",
+        "as": "৪২৬/১৩%"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Profit % = (100 + 75)(100 - 40)/100 - 100 = 5%.",
-      "as": "লাভ % = (১০০ + ৭৫)(১০০ - ৪০)/১০০ - ১০০ = ৫%।"
-    }
+      "en": "Profit % = (17 - 13) / 13 x 100 = 400/13%.",
+      "as": "লাভ % = (১৭ - ১৩) / ১৩ x ১০০ = ৪০০/১৩%। শুদ্ধ উত্তৰ: ৪০০/১৩%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_ratio"
+    ],
+    "_kind": "pl_ratio",
+    "_args": [
+      13,
+      17
+    ]
   },
   {
     "id": "profit-loss-068",
     "q": {
-      "en": "The cost price and selling price of an article are in the ratio 4:5. Find the profit percentage.",
-      "as": "এটা বস্তুৰ ক্ৰয় মূল্য আৰু বিক্ৰী মূল্যৰ অনুপাত ৪:৫। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "The cost price and selling price of an article are in the ratio 17:23. Find the profit percentage.",
+      "as": "এটা বস্তুৰ ক্ৰয় মূল্য আৰু বিক্ৰী মূল্যৰ অনুপাত ১৭:২৩। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "26%",
-        "as": "২৬%"
+        "en": "617/17%",
+        "as": "৬১৭/১৭%"
       },
       {
-        "en": "24%",
-        "as": "২৪%"
+        "en": "583/17%",
+        "as": "৫৮৩/১৭%"
       },
       {
-        "en": "27%",
-        "as": "২৭%"
+        "en": "634/17%",
+        "as": "৬৩৪/১৭%"
       },
       {
-        "en": "25%",
-        "as": "২৫%"
+        "en": "600/17%",
+        "as": "৬০০/১৭%"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Profit % = (5 - 4) / 4 x 100 = 25%.",
-      "as": "লাভ % = (৫ - ৪) / ৪ x ১০০ = ২৫%।"
-    }
+      "en": "Profit % = (23 - 17) / 17 x 100 = 600/17%.",
+      "as": "লাভ % = (২৩ - ১৭) / ১৭ x ১০০ = ৬০০/১৭%। শুদ্ধ উত্তৰ: ৬০০/১৭%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_ratio"
+    ],
+    "_kind": "pl_ratio",
+    "_args": [
+      17,
+      23
+    ]
   },
   {
     "id": "profit-loss-069",
     "q": {
-      "en": "The cost price and selling price of an article are in the ratio 5:6. Find the profit percentage.",
-      "as": "এটা বস্তুৰ ক্ৰয় মূল্য আৰু বিক্ৰী মূল্যৰ অনুপাত ৫:৬। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "The cost price and selling price of an article are in the ratio 23:28. Find the profit percentage.",
+      "as": "এটা বস্তুৰ ক্ৰয় মূল্য আৰু বিক্ৰী মূল্যৰ অনুপাত ২৩:২৮। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "21%",
-        "as": "২১%"
+        "en": "523/23%",
+        "as": "৫২৩/২৩%"
       },
       {
-        "en": "19%",
-        "as": "১৯%"
+        "en": "477/23%",
+        "as": "৪৭৭/২৩%"
       },
       {
-        "en": "20%",
-        "as": "২০%"
+        "en": "500/23%",
+        "as": "৫০০/২৩%"
       },
       {
-        "en": "22%",
-        "as": "২২%"
+        "en": "546/23%",
+        "as": "৫৪৬/২৩%"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Profit % = (6 - 5) / 5 x 100 = 20%.",
-      "as": "লাভ % = (৬ - ৫) / ৫ x ১০০ = ২০%।"
-    }
+      "en": "Profit % = (28 - 23) / 23 x 100 = 500/23%.",
+      "as": "লাভ % = (২৮ - ২৩) / ২৩ x ১০০ = ৫০০/২৩%। শুদ্ধ উত্তৰ: ৫০০/২৩%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_ratio"
+    ],
+    "_kind": "pl_ratio",
+    "_args": [
+      23,
+      28
+    ]
   },
   {
     "id": "profit-loss-070",
     "q": {
-      "en": "The cost price and selling price of an article are in the ratio 8:9. Find the profit percentage.",
-      "as": "এটা বস্তুৰ ক্ৰয় মূল্য আৰু বিক্ৰী মূল্যৰ অনুপাত ৮:৯। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "The cost price and selling price of an article are in the ratio 28:37. Find the profit percentage.",
+      "as": "এটা বস্তুৰ ক্ৰয় মূল্য আৰু বিক্ৰী মূল্যৰ অনুপাত ২৮:৩৭। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "13.5%",
-        "as": "১৩.৫%"
+        "en": "232/7%",
+        "as": "২৩২/৭%"
       },
       {
-        "en": "11.5%",
-        "as": "১১.৫%"
+        "en": "218/7%",
+        "as": "২১৮/৭%"
       },
       {
-        "en": "14.5%",
-        "as": "১৪.৫%"
+        "en": "239/7%",
+        "as": "২৩৯/৭%"
       },
       {
-        "en": "12.5%",
-        "as": "১২.৫%"
+        "en": "225/7%",
+        "as": "২২৫/৭%"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Profit % = (9 - 8) / 8 x 100 = 12.5%.",
-      "as": "লাভ % = (৯ - ৮) / ৮ x ১০০ = ১২.৫%।"
-    }
+      "en": "Profit % = (37 - 28) / 28 x 100 = 225/7%.",
+      "as": "লাভ % = (৩৭ - ২৮) / ২৮ x ১০০ = ২২৫/৭%। শুদ্ধ উত্তৰ: ২২৫/৭%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_ratio"
+    ],
+    "_kind": "pl_ratio",
+    "_args": [
+      28,
+      37
+    ]
   },
   {
     "id": "profit-loss-071",
     "q": {
-      "en": "The cost price and selling price of an article are in the ratio 10:12. Find the profit percentage.",
-      "as": "এটা বস্তুৰ ক্ৰয় মূল্য আৰু বিক্ৰী মূল্যৰ অনুপাত ১০:১২। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "The cost price and selling price of an article are in the ratio 37:42. Find the profit percentage.",
+      "as": "এটা বস্তুৰ ক্ৰয় মূল্য আৰু বিক্ৰী মূল্যৰ অনুপাত ৩৭:৪২। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "20%",
-        "as": "২০%"
+        "en": "500/37%",
+        "as": "৫০০/৩৭%"
       },
       {
-        "en": "21%",
-        "as": "২১%"
+        "en": "537/37%",
+        "as": "৫৩৭/৩৭%"
       },
       {
-        "en": "19%",
-        "as": "১৯%"
+        "en": "463/37%",
+        "as": "৪৬৩/৩৭%"
       },
       {
-        "en": "22%",
-        "as": "২২%"
+        "en": "574/37%",
+        "as": "৫৭৪/৩৭%"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Profit % = (12 - 10) / 10 x 100 = 20%.",
-      "as": "লাভ % = (১২ - ১০) / ১০ x ১০০ = ২০%।"
-    }
+      "en": "Profit % = (42 - 37) / 37 x 100 = 500/37%.",
+      "as": "লাভ % = (৪২ - ৩৭) / ৩৭ x ১০০ = ৫০০/৩৭%। শুদ্ধ উত্তৰ: ৫০০/৩৭%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_ratio"
+    ],
+    "_kind": "pl_ratio",
+    "_args": [
+      37,
+      42
+    ]
   },
   {
     "id": "profit-loss-072",
     "q": {
-      "en": "The cost price and selling price of an article are in the ratio 12:15. Find the profit percentage.",
-      "as": "এটা বস্তুৰ ক্ৰয় মূল্য আৰু বিক্ৰী মূল্যৰ অনুপাত ১২:১৫। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "The cost price and selling price of an article are in the ratio 42:56. Find the profit percentage.",
+      "as": "এটা বস্তুৰ ক্ৰয় মূল্য আৰু বিক্ৰী মূল্যৰ অনুপাত ৪২:৫৬। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "26%",
-        "as": "২৬%"
+        "en": "103/3%",
+        "as": "১০৩/৩%"
       },
       {
-        "en": "25%",
-        "as": "২৫%"
+        "en": "100/3%",
+        "as": "১০০/৩%"
       },
       {
-        "en": "24%",
-        "as": "২৪%"
+        "en": "97/3%",
+        "as": "৯৭/৩%"
       },
       {
-        "en": "27%",
-        "as": "২৭%"
+        "en": "106/3%",
+        "as": "১০৬/৩%"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Profit % = (15 - 12) / 12 x 100 = 25%.",
-      "as": "লাভ % = (১৫ - ১২) / ১২ x ১০০ = ২৫%।"
-    }
+      "en": "Profit % = (56 - 42) / 42 x 100 = 100/3%.",
+      "as": "লাভ % = (৫৬ - ৪২) / ৪২ x ১০০ = ১০০/৩%। শুদ্ধ উত্তৰ: ১০০/৩%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_ratio"
+    ],
+    "_kind": "pl_ratio",
+    "_args": [
+      42,
+      56
+    ]
   },
   {
     "id": "profit-loss-073",
     "q": {
-      "en": "The cost price and selling price of an article are in the ratio 15:18. Find the profit percentage.",
-      "as": "এটা বস্তুৰ ক্ৰয় মূল্য আৰু বিক্ৰী মূল্যৰ অনুপাত ১৫:১৮। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "Two articles have the same cost price. One is sold at 28% profit and the other at 17% loss. Find the overall profit percentage.",
+      "as": "দুটা বস্তুৰ ক্ৰয় মূল্য সমান। এটা ২৮% লাভত আৰু আনটো ১৭% লোকচানত বিক্ৰী কৰা হয়। মুঠ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "21%",
-        "as": "২১%"
+        "en": "6.5%",
+        "as": "৬.৫%"
       },
       {
-        "en": "19%",
-        "as": "১৯%"
+        "en": "4.5%",
+        "as": "৪.৫%"
       },
       {
-        "en": "22%",
-        "as": "২২%"
+        "en": "7.5%",
+        "as": "৭.৫%"
       },
       {
-        "en": "20%",
-        "as": "২০%"
+        "en": "5.5%",
+        "as": "৫.৫%"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Profit % = (18 - 15) / 15 x 100 = 20%.",
-      "as": "লাভ % = (১৮ - ১৫) / ১৫ x ১০০ = ২০%।"
-    }
+      "en": "Overall % = (28 - 17) / 2 = 5.5%.",
+      "as": "মুঠ % = (২৮ - ১৭) / ২ = ৫.৫%। শুদ্ধ উত্তৰ: ৫.৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_equal_cp"
+    ],
+    "_kind": "pl_equal_cp",
+    "_args": [
+      28,
+      17
+    ]
   },
   {
     "id": "profit-loss-074",
     "q": {
-      "en": "Two articles have the same cost price. One is sold at 20% profit and the other at 10% loss. Find the overall profit percentage.",
-      "as": "দুটা বস্তুৰ ক্ৰয় মূল্য সমান। এটা ২০% লাভত আৰু আনটো ১০% লোকচানত বিক্ৰী কৰা হয়। মুঠ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "Two articles have the same cost price. One is sold at 37% profit and the other at 23% loss. Find the overall profit percentage.",
+      "as": "দুটা বস্তুৰ ক্ৰয় মূল্য সমান। এটা ৩৭% লাভত আৰু আনটো ২৩% লোকচানত বিক্ৰী কৰা হয়। মুঠ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "5%",
-        "as": "৫%"
+        "en": "7%",
+        "as": "৭%"
+      },
+      {
+        "en": "8%",
+        "as": "৮%"
       },
       {
         "en": "6%",
         "as": "৬%"
       },
       {
-        "en": "4%",
-        "as": "৪%"
-      },
-      {
-        "en": "7%",
-        "as": "৭%"
+        "en": "9%",
+        "as": "৯%"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Overall % = (20 - 10) / 2 = 5%.",
-      "as": "মুঠ % = (২০ - ১০) / ২ = ৫%।"
-    }
+      "en": "Overall % = (37 - 23) / 2 = 7%.",
+      "as": "মুঠ % = (৩৭ - ২৩) / ২ = ৭%। শুদ্ধ উত্তৰ: ৭%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_equal_cp"
+    ],
+    "_kind": "pl_equal_cp",
+    "_args": [
+      37,
+      23
+    ]
   },
   {
     "id": "profit-loss-075",
     "q": {
-      "en": "Two articles have the same cost price. One is sold at 30% profit and the other at 20% loss. Find the overall profit percentage.",
-      "as": "দুটা বস্তুৰ ক্ৰয় মূল্য সমান। এটা ৩০% লাভত আৰু আনটো ২০% লোকচানত বিক্ৰী কৰা হয়। মুঠ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "Two articles have the same cost price. One is sold at 42% profit and the other at 28% loss. Find the overall profit percentage.",
+      "as": "দুটা বস্তুৰ ক্ৰয় মূল্য সমান। এটা ৪২% লাভত আৰু আনটো ২৮% লোকচানত বিক্ৰী কৰা হয়। মুঠ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
+      {
+        "en": "8%",
+        "as": "৮%"
+      },
+      {
+        "en": "7%",
+        "as": "৭%"
+      },
       {
         "en": "6%",
         "as": "৬%"
       },
       {
-        "en": "5%",
-        "as": "৫%"
-      },
-      {
-        "en": "4%",
-        "as": "৪%"
-      },
-      {
-        "en": "7%",
-        "as": "৭%"
+        "en": "9%",
+        "as": "৯%"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Overall % = (30 - 20) / 2 = 5%.",
-      "as": "মুঠ % = (৩০ - ২০) / ২ = ৫%।"
-    }
+      "en": "Overall % = (42 - 28) / 2 = 7%.",
+      "as": "মুঠ % = (৪২ - ২৮) / ২ = ৭%। শুদ্ধ উত্তৰ: ৭%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_equal_cp"
+    ],
+    "_kind": "pl_equal_cp",
+    "_args": [
+      42,
+      28
+    ]
   },
   {
     "id": "profit-loss-076",
     "q": {
-      "en": "Two articles have the same cost price. One is sold at 25% profit and the other at 15% loss. Find the overall profit percentage.",
-      "as": "দুটা বস্তুৰ ক্ৰয় মূল্য সমান। এটা ২৫% লাভত আৰু আনটো ১৫% লোকচানত বিক্ৰী কৰা হয়। মুঠ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "Two articles have the same cost price. One is sold at 56% profit and the other at 37% loss. Find the overall profit percentage.",
+      "as": "দুটা বস্তুৰ ক্ৰয় মূল্য সমান। এটা ৫৬% লাভত আৰু আনটো ৩৭% লোকচানত বিক্ৰী কৰা হয়। মুঠ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "6%",
-        "as": "৬%"
+        "en": "10.5%",
+        "as": "১০.৫%"
       },
       {
-        "en": "4%",
-        "as": "৪%"
+        "en": "8.5%",
+        "as": "৮.৫%"
       },
       {
-        "en": "5%",
-        "as": "৫%"
+        "en": "9.5%",
+        "as": "৯.৫%"
       },
       {
-        "en": "7%",
-        "as": "৭%"
+        "en": "11.5%",
+        "as": "১১.৫%"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Overall % = (25 - 15) / 2 = 5%.",
-      "as": "মুঠ % = (২৫ - ১৫) / ২ = ৫%।"
-    }
+      "en": "Overall % = (56 - 37) / 2 = 9.5%.",
+      "as": "মুঠ % = (৫৬ - ৩৭) / ২ = ৯.৫%। শুদ্ধ উত্তৰ: ৯.৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_equal_cp"
+    ],
+    "_kind": "pl_equal_cp",
+    "_args": [
+      56,
+      37
+    ]
   },
   {
     "id": "profit-loss-077",
     "q": {
-      "en": "Two articles have the same cost price. One is sold at 40% profit and the other at 20% loss. Find the overall profit percentage.",
-      "as": "দুটা বস্তুৰ ক্ৰয় মূল্য সমান। এটা ৪০% লাভত আৰু আনটো ২০% লোকচানত বিক্ৰী কৰা হয়। মুঠ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "Two articles have the same cost price. One is sold at 63% profit and the other at 42% loss. Find the overall profit percentage.",
+      "as": "দুটা বস্তুৰ ক্ৰয় মূল্য সমান। এটা ৬৩% লাভত আৰু আনটো ৪২% লোকচানত বিক্ৰী কৰা হয়। মুঠ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
-      {
-        "en": "11%",
-        "as": "১১%"
-      },
-      {
-        "en": "10%",
-        "as": "১০%"
-      },
-      {
-        "en": "9%",
-        "as": "৯%"
-      },
-      {
-        "en": "12%",
-        "as": "১২%"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Overall % = (40 - 20) / 2 = 10%.",
-      "as": "মুঠ % = (৪০ - ২০) / ২ = ১০%।"
-    }
-  },
-  {
-    "id": "profit-loss-078",
-    "q": {
-      "en": "Two articles have the same cost price. One is sold at 50% profit and the other at 30% loss. Find the overall profit percentage.",
-      "as": "দুটা বস্তুৰ ক্ৰয় মূল্য সমান। এটা ৫০% লাভত আৰু আনটো ৩০% লোকচানত বিক্ৰী কৰা হয়। মুঠ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "11%",
-        "as": "১১%"
-      },
-      {
-        "en": "9%",
-        "as": "৯%"
-      },
-      {
-        "en": "10%",
-        "as": "১০%"
-      },
-      {
-        "en": "12%",
-        "as": "১২%"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Overall % = (50 - 30) / 2 = 10%.",
-      "as": "মুঠ % = (৫০ - ৩০) / ২ = ১০%।"
-    }
-  },
-  {
-    "id": "profit-loss-079",
-    "q": {
-      "en": "Two articles have the same cost price. One is sold at 60% profit and the other at 40% loss. Find the overall profit percentage.",
-      "as": "দুটা বস্তুৰ ক্ৰয় মূল্য সমান। এটা ৬০% লাভত আৰু আনটো ৪০% লোকচানত বিক্ৰী কৰা হয়। মুঠ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "11%",
-        "as": "১১%"
-      },
-      {
-        "en": "9%",
-        "as": "৯%"
-      },
-      {
-        "en": "12%",
-        "as": "১২%"
-      },
-      {
-        "en": "10%",
-        "as": "১০%"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Overall % = (60 - 40) / 2 = 10%.",
-      "as": "মুঠ % = (৬০ - ৪০) / ২ = ১০%।"
-    }
-  },
-  {
-    "id": "profit-loss-080",
-    "q": {
-      "en": "To gain 20%, an article costing Rs 600 should be sold for Rs 720. If it is sold for Rs 540, find the loss percentage.",
-      "as": "২০% লাভ কৰিবলৈ ৬০০ টকাৰ বস্তু ৭২০ টকাত বিক্ৰী কৰিব লাগে। যদি ৫৪০ টকাত বিক্ৰী কৰা হয়, লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "10%",
-        "as": "১০%"
-      },
-      {
-        "en": "11%",
-        "as": "১১%"
-      },
-      {
-        "en": "9%",
-        "as": "৯%"
-      },
-      {
-        "en": "12%",
-        "as": "১২%"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Loss = 600 - 540 = 60; loss % = (60 / 600) x 100 = 10%.",
-      "as": "লোকচান = ৬০০ - ৫৪০ = ৬০; লোকচান % = (৬০ / ৬০০) x ১০০ = ১০%।"
-    }
-  },
-  {
-    "id": "profit-loss-081",
-    "q": {
-      "en": "To gain 25%, an article costing Rs 900 should be sold for Rs 1125. If it is sold for Rs 810, find the loss percentage.",
-      "as": "২৫% লাভ কৰিবলৈ ৯০০ টকাৰ বস্তু ১১২৫ টকাত বিক্ৰী কৰিব লাগে। যদি ৮১০ টকাত বিক্ৰী কৰা হয়, লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "10%",
-        "as": "১০%"
-      },
-      {
-        "en": "11%",
-        "as": "১১%"
-      },
-      {
-        "en": "9%",
-        "as": "৯%"
-      },
-      {
-        "en": "12%",
-        "as": "১২%"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Loss = 900 - 810 = 90; loss % = (90 / 900) x 100 = 10%.",
-      "as": "লোকচান = ৯০০ - ৮১০ = ৯০; লোকচান % = (৯০ / ৯০০) x ১০০ = ১০%।"
-    }
-  },
-  {
-    "id": "profit-loss-082",
-    "q": {
-      "en": "To gain 20%, an article costing Rs 1400 should be sold for Rs 1680. If it is sold for Rs 1260, find the loss percentage.",
-      "as": "২০% লাভ কৰিবলৈ ১৪০০ টকাৰ বস্তু ১৬৮০ টকাত বিক্ৰী কৰিব লাগে। যদি ১২৬০ টকাত বিক্ৰী কৰা হয়, লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "11%",
-        "as": "১১%"
-      },
-      {
-        "en": "10%",
-        "as": "১০%"
-      },
-      {
-        "en": "9%",
-        "as": "৯%"
-      },
-      {
-        "en": "12%",
-        "as": "১২%"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Loss = 1400 - 1260 = 140; loss % = (140 / 1400) x 100 = 10%.",
-      "as": "লোকচান = ১৪০০ - ১২৬০ = ১৪০; লোকচান % = (১৪০ / ১৪০০) x ১০০ = ১০%।"
-    }
-  },
-  {
-    "id": "profit-loss-083",
-    "q": {
-      "en": "To gain 25%, an article costing Rs 720 should be sold for Rs 900. If it is sold for Rs 630, find the loss percentage.",
-      "as": "২৫% লাভ কৰিবলৈ ৭২০ টকাৰ বস্তু ৯০০ টকাত বিক্ৰী কৰিব লাগে। যদি ৬৩০ টকাত বিক্ৰী কৰা হয়, লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "13.5%",
-        "as": "১৩.৫%"
-      },
       {
         "en": "11.5%",
         "as": "১১.৫%"
       },
       {
+        "en": "10.5%",
+        "as": "১০.৫%"
+      },
+      {
+        "en": "9.5%",
+        "as": "৯.৫%"
+      },
+      {
         "en": "12.5%",
         "as": "১২.৫%"
-      },
-      {
-        "en": "14.5%",
-        "as": "১৪.৫%"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Loss = 720 - 630 = 90; loss % = (90 / 720) x 100 = 12.5%.",
-      "as": "লোকচান = ৭২০ - ৬৩০ = ৯০; লোকচান % = (৯০ / ৭২০) x ১০০ = ১২.৫%।"
-    }
-  },
-  {
-    "id": "profit-loss-084",
-    "q": {
-      "en": "To gain 20%, an article costing Rs 850 should be sold for Rs 1020. If it is sold for Rs 765, find the loss percentage.",
-      "as": "২০% লাভ কৰিবলৈ ৮৫০ টকাৰ বস্তু ১০২০ টকাত বিক্ৰী কৰিব লাগে। যদি ৭৬৫ টকাত বিক্ৰী কৰা হয়, লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "11%",
-        "as": "১১%"
-      },
-      {
-        "en": "9%",
-        "as": "৯%"
-      },
-      {
-        "en": "12%",
-        "as": "১২%"
-      },
-      {
-        "en": "10%",
-        "as": "১০%"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Loss = 850 - 765 = 85; loss % = (85 / 850) x 100 = 10%.",
-      "as": "লোকচান = ৮৫০ - ৭৬৫ = ৮৫; লোকচান % = (৮৫ / ৮৫০) x ১০০ = ১০%।"
-    }
-  },
-  {
-    "id": "profit-loss-085",
-    "q": {
-      "en": "To gain 25%, an article costing Rs 950 should be sold for Rs 1187.5. If it is sold for Rs 855, find the loss percentage.",
-      "as": "২৫% লাভ কৰিবলৈ ৯৫০ টকাৰ বস্তু ১১৮৭.৫ টকাত বিক্ৰী কৰিব লাগে। যদি ৮৫৫ টকাত বিক্ৰী কৰা হয়, লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "11%",
-        "as": "১১%"
-      },
-      {
-        "en": "9%",
-        "as": "৯%"
-      },
-      {
-        "en": "10%",
-        "as": "১০%"
-      },
-      {
-        "en": "12%",
-        "as": "১২%"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Loss = 950 - 855 = 95; loss % = (95 / 950) x 100 = 10%.",
-      "as": "লোকচান = ৯৫০ - ৮৫৫ = ৯৫; লোকচান % = (৯৫ / ৯৫০) x ১০০ = ১০%।"
-    }
-  },
-  {
-    "id": "profit-loss-086",
-    "q": {
-      "en": "An article is sold at 4/5 of its cost price. Find the loss percentage.",
-      "as": "এটা বস্তু ক্ৰয় মূল্যৰ ৪/৫ অংশত বিক্ৰী কৰা হয়। লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "21%",
-        "as": "২১%"
-      },
-      {
-        "en": "19%",
-        "as": "১৯%"
-      },
-      {
-        "en": "22%",
-        "as": "২২%"
-      },
-      {
-        "en": "20%",
-        "as": "২০%"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Loss % = (1 - 4/5) x 100 = 20%.",
-      "as": "লোকচান % = (১ - ৪/৫) x ১০০ = ২০%।"
-    }
-  },
-  {
-    "id": "profit-loss-087",
-    "q": {
-      "en": "An article is sold at 5/8 of its cost price. Find the loss percentage.",
-      "as": "এটা বস্তু ক্ৰয় মূল্যৰ ৫/৮ অংশত বিক্ৰী কৰা হয়। লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "37.5%",
-        "as": "৩৭.৫%"
-      },
-      {
-        "en": "38.5%",
-        "as": "৩৮.৫%"
-      },
-      {
-        "en": "36.5%",
-        "as": "৩৬.৫%"
-      },
-      {
-        "en": "39.5%",
-        "as": "৩৯.৫%"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Loss % = (1 - 5/8) x 100 = 37.5%.",
-      "as": "লোকচান % = (১ - ৫/৮) x ১০০ = ৩৭.৫%।"
-    }
-  },
-  {
-    "id": "profit-loss-088",
-    "q": {
-      "en": "An article is sold at 3/4 of its cost price. Find the loss percentage.",
-      "as": "এটা বস্তু ক্ৰয় মূল্যৰ ৩/৪ অংশত বিক্ৰী কৰা হয়। লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "26%",
-        "as": "২৬%"
-      },
-      {
-        "en": "25%",
-        "as": "২৫%"
-      },
-      {
-        "en": "24%",
-        "as": "২৪%"
-      },
-      {
-        "en": "27%",
-        "as": "২৭%"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Loss % = (1 - 3/4) x 100 = 25%.",
-      "as": "লোকচান % = (১ - ৩/৪) x ১০০ = ২৫%।"
-    }
+      "en": "Overall % = (63 - 42) / 2 = 10.5%.",
+      "as": "মুঠ % = (৬৩ - ৪২) / ২ = ১০.৫%। শুদ্ধ উত্তৰ: ১০.৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_equal_cp"
+    ],
+    "_kind": "pl_equal_cp",
+    "_args": [
+      63,
+      42
+    ]
   },
   {
-    "id": "profit-loss-089",
+    "id": "profit-loss-078",
+    "q": {
+      "en": "Two articles have the same cost price. One is sold at 75% profit and the other at 56% loss. Find the overall profit percentage.",
+      "as": "দুটা বস্তুৰ ক্ৰয় মূল্য সমান। এটা ৭৫% লাভত আৰু আনটো ৫৬% লোকচানত বিক্ৰী কৰা হয়। মুঠ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "10.5%",
+        "as": "১০.৫%"
+      },
+      {
+        "en": "8.5%",
+        "as": "৮.৫%"
+      },
+      {
+        "en": "9.5%",
+        "as": "৯.৫%"
+      },
+      {
+        "en": "11.5%",
+        "as": "১১.৫%"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Overall % = (75 - 56) / 2 = 9.5%.",
+      "as": "মুঠ % = (৭৫ - ৫৬) / ২ = ৯.৫%। শুদ্ধ উত্তৰ: ৯.৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_equal_cp"
+    ],
+    "_kind": "pl_equal_cp",
+    "_args": [
+      75,
+      56
+    ]
+  },
+  {
+    "id": "profit-loss-079",
+    "q": {
+      "en": "To gain 17%, an article costing Rs 1240 should be sold for Rs 1450.8. If it is sold for Rs 1100, find the loss percentage.",
+      "as": "১৭% লাভ কৰিবলৈ ১২৪০ টকাৰ বস্তু ১৪৫০.৮ টকাত বিক্ৰী কৰিব লাগে। যদি ১১০০ টকাত বিক্ৰী কৰা হয়, লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "381/31%",
+        "as": "৩৮১/৩১%"
+      },
+      {
+        "en": "319/31%",
+        "as": "৩১৯/৩১%"
+      },
+      {
+        "en": "412/31%",
+        "as": "৪১২/৩১%"
+      },
+      {
+        "en": "350/31%",
+        "as": "৩৫০/৩১%"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Loss = 1240 - 1100 = 140; loss % = (140 / 1240) x 100 = 350/31%.",
+      "as": "লোকচান = ১২৪০ - ১১০০ = ১৪০; লোকচান % = (১৪০ / ১২৪০) x ১০০ = ৩৫০/৩১%। শুদ্ধ উত্তৰ: ৩৫০/৩১%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_sell_to_gain"
+    ],
+    "_kind": "pl_sell_to_gain",
+    "_args": [
+      1240,
+      1100
+    ]
+  },
+  {
+    "id": "profit-loss-080",
+    "q": {
+      "en": "To gain 23%, an article costing Rs 1850 should be sold for Rs 2275.5. If it is sold for Rs 1600, find the loss percentage.",
+      "as": "২৩% লাভ কৰিবলৈ ১৮৫০ টকাৰ বস্তু ২২৭৫.৫ টকাত বিক্ৰী কৰিব লাগে। যদি ১৬০০ টকাত বিক্ৰী কৰা হয়, লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "500/37%",
+        "as": "৫০০/৩৭%"
+      },
+      {
+        "en": "537/37%",
+        "as": "৫৩৭/৩৭%"
+      },
+      {
+        "en": "463/37%",
+        "as": "৪৬৩/৩৭%"
+      },
+      {
+        "en": "574/37%",
+        "as": "৫৭৪/৩৭%"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Loss = 1850 - 1600 = 250; loss % = (250 / 1850) x 100 = 500/37%.",
+      "as": "লোকচান = ১৮৫০ - ১৬০০ = ২৫০; লোকচান % = (২৫০ / ১৮৫০) x ১০০ = ৫০০/৩৭%। শুদ্ধ উত্তৰ: ৫০০/৩৭%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_sell_to_gain"
+    ],
+    "_kind": "pl_sell_to_gain",
+    "_args": [
+      1850,
+      1600
+    ]
+  },
+  {
+    "id": "profit-loss-081",
+    "q": {
+      "en": "To gain 28%, an article costing Rs 2460 should be sold for Rs 3148.8. If it is sold for Rs 2100, find the loss percentage.",
+      "as": "২৮% লাভ কৰিবলৈ ২৪৬০ টকাৰ বস্তু ৩১৪৮.৮ টকাত বিক্ৰী কৰিব লাগে। যদি ২১০০ টকাত বিক্ৰী কৰা হয়, লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "600/41%",
+        "as": "৬০০/৪১%"
+      },
+      {
+        "en": "641/41%",
+        "as": "৬৪১/৪১%"
+      },
+      {
+        "en": "559/41%",
+        "as": "৫৫৯/৪১%"
+      },
+      {
+        "en": "682/41%",
+        "as": "৬৮২/৪১%"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Loss = 2460 - 2100 = 360; loss % = (360 / 2460) x 100 = 600/41%.",
+      "as": "লোকচান = ২৪৬০ - ২১০০ = ৩৬০; লোকচান % = (৩৬০ / ২৪৬০) x ১০০ = ৬০০/৪১%। শুদ্ধ উত্তৰ: ৬০০/৪১%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_sell_to_gain"
+    ],
+    "_kind": "pl_sell_to_gain",
+    "_args": [
+      2460,
+      2100
+    ]
+  },
+  {
+    "id": "profit-loss-082",
+    "q": {
+      "en": "To gain 15%, an article costing Rs 1720 should be sold for Rs 1978. If it is sold for Rs 1500, find the loss percentage.",
+      "as": "১৫% লাভ কৰিবলৈ ১৭২০ টকাৰ বস্তু ১৯৭৮ টকাত বিক্ৰী কৰিব লাগে। যদি ১৫০০ টকাত বিক্ৰী কৰা হয়, লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "593/43%",
+        "as": "৫৯৩/৪৩%"
+      },
+      {
+        "en": "550/43%",
+        "as": "৫৫০/৪৩%"
+      },
+      {
+        "en": "507/43%",
+        "as": "৫০৭/৪৩%"
+      },
+      {
+        "en": "636/43%",
+        "as": "৬৩৬/৪৩%"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Loss = 1720 - 1500 = 220; loss % = (220 / 1720) x 100 = 550/43%.",
+      "as": "লোকচান = ১৭২০ - ১৫০০ = ২২০; লোকচান % = (২২০ / ১৭২০) x ১০০ = ৫৫০/৪৩%। শুদ্ধ উত্তৰ: ৫৫০/৪৩%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_sell_to_gain"
+    ],
+    "_kind": "pl_sell_to_gain",
+    "_args": [
+      1720,
+      1500
+    ]
+  },
+  {
+    "id": "profit-loss-083",
+    "q": {
+      "en": "To gain 42%, an article costing Rs 2850 should be sold for Rs 4047. If it is sold for Rs 2400, find the loss percentage.",
+      "as": "৪২% লাভ কৰিবলৈ ২৮৫০ টকাৰ বস্তু ৪০৪৭ টকাত বিক্ৰী কৰিব লাগে। যদি ২৪০০ টকাত বিক্ৰী কৰা হয়, লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "319/19%",
+        "as": "৩১৯/১৯%"
+      },
+      {
+        "en": "281/19%",
+        "as": "২৮১/১৯%"
+      },
+      {
+        "en": "300/19%",
+        "as": "৩০০/১৯%"
+      },
+      {
+        "en": "338/19%",
+        "as": "৩৩৮/১৯%"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Loss = 2850 - 2400 = 450; loss % = (450 / 2850) x 100 = 300/19%.",
+      "as": "লোকচান = ২৮৫০ - ২৪০০ = ৪৫০; লোকচান % = (৪৫০ / ২৮৫০) x ১০০ = ৩০০/১৯%। শুদ্ধ উত্তৰ: ৩০০/১৯%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_sell_to_gain"
+    ],
+    "_kind": "pl_sell_to_gain",
+    "_args": [
+      2850,
+      2400
+    ]
+  },
+  {
+    "id": "profit-loss-084",
+    "q": {
+      "en": "To gain 56%, an article costing Rs 3950 should be sold for Rs 6162. If it is sold for Rs 3300, find the loss percentage.",
+      "as": "৫৬% লাভ কৰিবলৈ ৩৯৫০ টকাৰ বস্তু ৬১৬২ টকাত বিক্ৰী কৰিব লাগে। যদি ৩৩০০ টকাত বিক্ৰী কৰা হয়, লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "1379/79%",
+        "as": "১৩৭৯/৭৯%"
+      },
+      {
+        "en": "1221/79%",
+        "as": "১২২১/৭৯%"
+      },
+      {
+        "en": "1458/79%",
+        "as": "১৪৫৮/৭৯%"
+      },
+      {
+        "en": "1300/79%",
+        "as": "১৩০০/৭৯%"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Loss = 3950 - 3300 = 650; loss % = (650 / 3950) x 100 = 1300/79%.",
+      "as": "লোকচান = ৩৯৫০ - ৩৩০০ = ৬৫০; লোকচান % = (৬৫০ / ৩৯৫০) x ১০০ = ১৩০০/৭৯%। শুদ্ধ উত্তৰ: ১৩০০/৭৯%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_sell_to_gain"
+    ],
+    "_kind": "pl_sell_to_gain",
+    "_args": [
+      3950,
+      3300
+    ]
+  },
+  {
+    "id": "profit-loss-085",
     "q": {
       "en": "An article is sold at 7/10 of its cost price. Find the loss percentage.",
       "as": "এটা বস্তু ক্ৰয় মূল্যৰ ৭/১০ অংশত বিক্ৰী কৰা হয়। লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
@@ -2655,562 +3453,812 @@
         "as": "২৯%"
       },
       {
+        "en": "30%",
+        "as": "৩০%"
+      },
+      {
+        "en": "32%",
+        "as": "৩২%"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Loss % = (1 - 7/10) x 100 = 30%.",
+      "as": "লোকচান % = (১ - ৭/১০) x ১০০ = ৩০%। শুদ্ধ উত্তৰ: ৩০%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_fraction"
+    ],
+    "_kind": "pl_fraction",
+    "_args": [
+      7,
+      10
+    ]
+  },
+  {
+    "id": "profit-loss-086",
+    "q": {
+      "en": "An article is sold at 11/15 of its cost price. Find the loss percentage.",
+      "as": "এটা বস্তু ক্ৰয় মূল্যৰ ১১/১৫ অংশত বিক্ৰী কৰা হয়। লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "83/3%",
+        "as": "৮৩/৩%"
+      },
+      {
+        "en": "77/3%",
+        "as": "৭৭/৩%"
+      },
+      {
+        "en": "86/3%",
+        "as": "৮৬/৩%"
+      },
+      {
+        "en": "80/3%",
+        "as": "৮০/৩%"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Loss % = (1 - 11/15) x 100 = 80/3%.",
+      "as": "লোকচান % = (১ - ১১/১৫) x ১০০ = ৮০/৩%। শুদ্ধ উত্তৰ: ৮০/৩%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_fraction"
+    ],
+    "_kind": "pl_fraction",
+    "_args": [
+      11,
+      15
+    ]
+  },
+  {
+    "id": "profit-loss-087",
+    "q": {
+      "en": "An article is sold at 13/20 of its cost price. Find the loss percentage.",
+      "as": "এটা বস্তু ক্ৰয় মূল্যৰ ১৩/২০ অংশত বিক্ৰী কৰা হয়। লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "35%",
+        "as": "৩৫%"
+      },
+      {
+        "en": "36%",
+        "as": "৩৬%"
+      },
+      {
+        "en": "34%",
+        "as": "৩৪%"
+      },
+      {
+        "en": "37%",
+        "as": "৩৭%"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Loss % = (1 - 13/20) x 100 = 35%.",
+      "as": "লোকচান % = (১ - ১৩/২০) x ১০০ = ৩৫%। শুদ্ধ উত্তৰ: ৩৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_fraction"
+    ],
+    "_kind": "pl_fraction",
+    "_args": [
+      13,
+      20
+    ]
+  },
+  {
+    "id": "profit-loss-088",
+    "q": {
+      "en": "An article is sold at 17/25 of its cost price. Find the loss percentage.",
+      "as": "এটা বস্তু ক্ৰয় মূল্যৰ ১৭/২৫ অংশত বিক্ৰী কৰা হয়। লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "33%",
+        "as": "৩৩%"
+      },
+      {
         "en": "32%",
         "as": "৩২%"
       },
       {
-        "en": "30%",
-        "as": "৩০%"
+        "en": "31%",
+        "as": "৩১%"
+      },
+      {
+        "en": "34%",
+        "as": "৩৪%"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Loss % = (1 - 17/25) x 100 = 32%.",
+      "as": "লোকচান % = (১ - ১৭/২৫) x ১০০ = ৩২%। শুদ্ধ উত্তৰ: ৩২%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_fraction"
+    ],
+    "_kind": "pl_fraction",
+    "_args": [
+      17,
+      25
+    ]
+  },
+  {
+    "id": "profit-loss-089",
+    "q": {
+      "en": "An article is sold at 19/30 of its cost price. Find the loss percentage.",
+      "as": "এটা বস্তু ক্ৰয় মূল্যৰ ১৯/৩০ অংশত বিক্ৰী কৰা হয়। লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "113/3%",
+        "as": "১১৩/৩%"
+      },
+      {
+        "en": "107/3%",
+        "as": "১০৭/৩%"
+      },
+      {
+        "en": "116/3%",
+        "as": "১১৬/৩%"
+      },
+      {
+        "en": "110/3%",
+        "as": "১১০/৩%"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Loss % = (1 - 7/10) x 100 = 30%.",
-      "as": "লোকচান % = (১ - ৭/১০) x ১০০ = ৩০%।"
-    }
+      "en": "Loss % = (1 - 19/30) x 100 = 110/3%.",
+      "as": "লোকচান % = (১ - ১৯/৩০) x ১০০ = ১১০/৩%। শুদ্ধ উত্তৰ: ১১০/৩%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_fraction"
+    ],
+    "_kind": "pl_fraction",
+    "_args": [
+      19,
+      30
+    ]
   },
   {
     "id": "profit-loss-090",
     "q": {
-      "en": "An article is sold at 9/10 of its cost price. Find the loss percentage.",
-      "as": "এটা বস্তু ক্ৰয় মূল্যৰ ৯/১০ অংশত বিক্ৰী কৰা হয়। লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "An article is sold at 23/40 of its cost price. Find the loss percentage.",
+      "as": "এটা বস্তু ক্ৰয় মূল্যৰ ২৩/৪০ অংশত বিক্ৰী কৰা হয়। লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "10%",
-        "as": "১০%"
+        "en": "42.5%",
+        "as": "৪২.৫%"
       },
       {
-        "en": "11%",
-        "as": "১১%"
+        "en": "43.5%",
+        "as": "৪৩.৫%"
       },
       {
-        "en": "9%",
-        "as": "৯%"
+        "en": "41.5%",
+        "as": "৪১.৫%"
       },
       {
-        "en": "12%",
-        "as": "১২%"
+        "en": "44.5%",
+        "as": "৪৪.৫%"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Loss % = (1 - 9/10) x 100 = 10%.",
-      "as": "লোকচান % = (১ - ৯/১০) x ১০০ = ১০%।"
-    }
+      "en": "Loss % = (1 - 23/40) x 100 = 42.5%.",
+      "as": "লোকচান % = (১ - ২৩/৪০) x ১০০ = ৪২.৫%। শুদ্ধ উত্তৰ: ৪২.৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_fraction"
+    ],
+    "_kind": "pl_fraction",
+    "_args": [
+      23,
+      40
+    ]
   },
   {
     "id": "profit-loss-091",
     "q": {
-      "en": "An article is sold at 11/20 of its cost price. Find the loss percentage.",
-      "as": "এটা বস্তু ক্ৰয় মূল্যৰ ১১/২০ অংশত বিক্ৰী কৰা হয়। লোকচানৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "An article is sold at 1.75 times its cost price. Find the profit percentage.",
+      "as": "এটা বস্তু ক্ৰয় মূল্যৰ ১.৭৫ গুণত বিক্ৰী কৰা হয়। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "46%",
-        "as": "৪৬%"
+        "en": "76%",
+        "as": "৭৬%"
       },
       {
-        "en": "45%",
-        "as": "৪৫%"
+        "en": "75%",
+        "as": "৭৫%"
       },
       {
-        "en": "44%",
-        "as": "৪৪%"
+        "en": "74%",
+        "as": "৭৪%"
       },
       {
-        "en": "47%",
-        "as": "৪৭%"
+        "en": "77%",
+        "as": "৭৭%"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Loss % = (1 - 11/20) x 100 = 45%.",
-      "as": "লোকচান % = (১ - ১১/২০) x ১০০ = ৪৫%।"
-    }
+      "en": "Profit % = (1.75 - 1) x 100 = 75%.",
+      "as": "লাভ % = (১.৭৫ - ১) x ১০০ = ৭৫%। শুদ্ধ উত্তৰ: ৭৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_double"
+    ],
+    "_kind": "pl_double",
+    "_args": [
+      "1.75"
+    ]
   },
   {
     "id": "profit-loss-092",
     "q": {
-      "en": "An article is sold at 2 times its cost price. Find the profit percentage.",
-      "as": "এটা বস্তু ক্ৰয় মূল্যৰ ২ গুণত বিক্ৰী কৰা হয়। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "An article is sold at 2.25 times its cost price. Find the profit percentage.",
+      "as": "এটা বস্তু ক্ৰয় মূল্যৰ ২.২৫ গুণত বিক্ৰী কৰা হয়। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "101%",
-        "as": "১০১%"
+        "en": "126%",
+        "as": "১২৬%"
       },
       {
-        "en": "99%",
-        "as": "৯৯%"
+        "en": "124%",
+        "as": "১২৪%"
       },
       {
-        "en": "100%",
-        "as": "১০০%"
+        "en": "125%",
+        "as": "১২৫%"
       },
       {
-        "en": "102%",
-        "as": "১০২%"
+        "en": "127%",
+        "as": "১২৭%"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Profit % = (2 - 1) x 100 = 100%.",
-      "as": "লাভ % = (২ - ১) x ১০০ = ১০০%।"
-    }
+      "en": "Profit % = (2.25 - 1) x 100 = 125%.",
+      "as": "লাভ % = (২.২৫ - ১) x ১০০ = ১২৫%। শুদ্ধ উত্তৰ: ১২৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_double"
+    ],
+    "_kind": "pl_double",
+    "_args": [
+      "2.25"
+    ]
   },
   {
     "id": "profit-loss-093",
     "q": {
-      "en": "An article is sold at 3 times its cost price. Find the profit percentage.",
-      "as": "এটা বস্তু ক্ৰয় মূল্যৰ ৩ গুণত বিক্ৰী কৰা হয়। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "An article is sold at 2.75 times its cost price. Find the profit percentage.",
+      "as": "এটা বস্তু ক্ৰয় মূল্যৰ ২.৭৫ গুণত বিক্ৰী কৰা হয়। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "201%",
-        "as": "২০১%"
+        "en": "176%",
+        "as": "১৭৬%"
       },
       {
-        "en": "200%",
-        "as": "২০০%"
+        "en": "175%",
+        "as": "১৭৫%"
       },
       {
-        "en": "199%",
-        "as": "১৯৯%"
+        "en": "174%",
+        "as": "১৭৪%"
       },
       {
-        "en": "202%",
-        "as": "২০২%"
+        "en": "177%",
+        "as": "১৭৭%"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Profit % = (3 - 1) x 100 = 200%.",
-      "as": "লাভ % = (৩ - ১) x ১০০ = ২০০%।"
-    }
+      "en": "Profit % = (2.75 - 1) x 100 = 175%.",
+      "as": "লাভ % = (২.৭৫ - ১) x ১০০ = ১৭৫%। শুদ্ধ উত্তৰ: ১৭৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_double"
+    ],
+    "_kind": "pl_double",
+    "_args": [
+      "2.75"
+    ]
   },
   {
     "id": "profit-loss-094",
     "q": {
-      "en": "An article is sold at 1.5 times its cost price. Find the profit percentage.",
-      "as": "এটা বস্তু ক্ৰয় মূল্যৰ ১.৫ গুণত বিক্ৰী কৰা হয়। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "An article is sold at 3.25 times its cost price. Find the profit percentage.",
+      "as": "এটা বস্তু ক্ৰয় মূল্যৰ ৩.২৫ গুণত বিক্ৰী কৰা হয়। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "51%",
-        "as": "৫১%"
+        "en": "226%",
+        "as": "২২৬%"
       },
       {
-        "en": "49%",
-        "as": "৪৯%"
+        "en": "224%",
+        "as": "২২৪%"
       },
       {
-        "en": "50%",
-        "as": "৫০%"
+        "en": "225%",
+        "as": "২২৫%"
       },
       {
-        "en": "52%",
-        "as": "৫২%"
+        "en": "227%",
+        "as": "২২৭%"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Profit % = (1.5 - 1) x 100 = 50%.",
-      "as": "লাভ % = (১.৫ - ১) x ১০০ = ৫০%।"
-    }
+      "en": "Profit % = (3.25 - 1) x 100 = 225%.",
+      "as": "লাভ % = (৩.২৫ - ১) x ১০০ = ২২৫%। শুদ্ধ উত্তৰ: ২২৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_double"
+    ],
+    "_kind": "pl_double",
+    "_args": [
+      "3.25"
+    ]
   },
   {
     "id": "profit-loss-095",
     "q": {
-      "en": "An article is sold at 2.5 times its cost price. Find the profit percentage.",
-      "as": "এটা বস্তু ক্ৰয় মূল্যৰ ২.৫ গুণত বিক্ৰী কৰা হয়। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "An article is sold at 3.75 times its cost price. Find the profit percentage.",
+      "as": "এটা বস্তু ক্ৰয় মূল্যৰ ৩.৭৫ গুণত বিক্ৰী কৰা হয়। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "151%",
-        "as": "১৫১%"
+        "en": "276%",
+        "as": "২৭৬%"
       },
       {
-        "en": "149%",
-        "as": "১৪৯%"
+        "en": "274%",
+        "as": "২৭৪%"
       },
       {
-        "en": "152%",
-        "as": "১৫২%"
+        "en": "277%",
+        "as": "২৭৭%"
       },
       {
-        "en": "150%",
-        "as": "১৫০%"
+        "en": "275%",
+        "as": "২৭৫%"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Profit % = (2.5 - 1) x 100 = 150%.",
-      "as": "লাভ % = (২.৫ - ১) x ১০০ = ১৫০%।"
-    }
+      "en": "Profit % = (3.75 - 1) x 100 = 275%.",
+      "as": "লাভ % = (৩.৭৫ - ১) x ১০০ = ২৭৫%। শুদ্ধ উত্তৰ: ২৭৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_double"
+    ],
+    "_kind": "pl_double",
+    "_args": [
+      "3.75"
+    ]
   },
   {
     "id": "profit-loss-096",
     "q": {
-      "en": "An article is sold at 4 times its cost price. Find the profit percentage.",
-      "as": "এটা বস্তু ক্ৰয় মূল্যৰ ৪ গুণত বিক্ৰী কৰা হয়। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "An article is sold at 4.5 times its cost price. Find the profit percentage.",
+      "as": "এটা বস্তু ক্ৰয় মূল্যৰ ৪.৫ গুণত বিক্ৰী কৰা হয়। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "300%",
-        "as": "৩০০%"
+        "en": "350%",
+        "as": "৩৫০%"
       },
       {
-        "en": "301%",
-        "as": "৩০১%"
+        "en": "351%",
+        "as": "৩৫১%"
       },
       {
-        "en": "299%",
-        "as": "২৯৯%"
+        "en": "349%",
+        "as": "৩৪৯%"
       },
       {
-        "en": "302%",
-        "as": "৩০২%"
+        "en": "352%",
+        "as": "৩৫২%"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Profit % = (4 - 1) x 100 = 300%.",
-      "as": "লাভ % = (৪ - ১) x ১০০ = ৩০০%।"
-    }
+      "en": "Profit % = (4.5 - 1) x 100 = 350%.",
+      "as": "লাভ % = (৪.৫ - ১) x ১০০ = ৩৫০%। শুদ্ধ উত্তৰ: ৩৫০%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_double"
+    ],
+    "_kind": "pl_double",
+    "_args": [
+      "4.5"
+    ]
   },
   {
     "id": "profit-loss-097",
     "q": {
-      "en": "An article is sold at 1.25 times its cost price. Find the profit percentage.",
-      "as": "এটা বস্তু ক্ৰয় মূল্যৰ ১.২৫ গুণত বিক্ৰী কৰা হয়। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "A sells an article to B at 17% profit, and B sells it to C at 23% profit. If C pays Rs 2255, find A's cost price.",
+      "as": "A এ B ক ১৭% লাভত বস্তু বিক্ৰী কৰে, B এ C ক ২৩% লাভত বিক্ৰী কৰে। C এ ২২৫৫ টকা দিলে A ৰ ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "25%",
-        "as": "২৫%"
+        "en": "Rs 550000/351",
+        "as": "Rs ৫৫০০০০/৩৫১"
       },
       {
-        "en": "26%",
-        "as": "২৬%"
+        "en": "Rs 605000/351",
+        "as": "Rs ৬০৫০০০/৩৫১"
       },
       {
-        "en": "24%",
-        "as": "২৪%"
+        "en": "Rs 55000/39",
+        "as": "Rs ৫৫০০০/৩৯"
       },
       {
-        "en": "27%",
-        "as": "২৭%"
+        "en": "Rs 220000/117",
+        "as": "Rs ২২০০০০/১১৭"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Profit % = (1.25 - 1) x 100 = 25%.",
-      "as": "লাভ % = (১.২৫ - ১) x ১০০ = ২৫%।"
-    }
+      "en": "A's cost = 2255 x 10000 / ((100 + 17)(100 + 23)) = Rs 550000/351.",
+      "as": "A ৰ ক্ৰয় = ২২৫৫ x ১০০০০ / ((১০০ + ১৭)(১০০ + ২৩)) = ৫৫০০০০/৩৫১ টকা। শুদ্ধ উত্তৰ: Rs ৫৫০০০০/৩৫১।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_chain"
+    ],
+    "_kind": "pl_chain",
+    "_args": [
+      17,
+      23,
+      2255
+    ]
   },
   {
     "id": "profit-loss-098",
     "q": {
-      "en": "A sells an article to B at 10% profit, and B sells it to C at 20% profit. If C pays Rs 1650, find A's cost price.",
-      "as": "A এ B ক ১০% লাভত বস্তু বিক্ৰী কৰে, B এ C ক ২০% লাভত বিক্ৰী কৰে। C এ ১৬৫০ টকা দিলে A ৰ ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
+      "en": "A sells an article to B at 23% profit, and B sells it to C at 17% profit. If C pays Rs 2255, find A's cost price.",
+      "as": "A এ B ক ২৩% লাভত বস্তু বিক্ৰী কৰে, B এ C ক ১৭% লাভত বিক্ৰী কৰে। C এ ২২৫৫ টকা দিলে A ৰ ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 1375",
-        "as": "Rs ১৩৭৫"
+        "en": "Rs 605000/351",
+        "as": "Rs ৬০৫০০০/৩৫১"
       },
       {
-        "en": "Rs 1250",
-        "as": "Rs ১২৫০"
+        "en": "Rs 550000/351",
+        "as": "Rs ৫৫০০০০/৩৫১"
       },
       {
-        "en": "Rs 1125",
-        "as": "Rs ১১২৫"
+        "en": "Rs 55000/39",
+        "as": "Rs ৫৫০০০/৩৯"
       },
       {
-        "en": "Rs 1500",
-        "as": "Rs ১৫০০"
+        "en": "Rs 220000/117",
+        "as": "Rs ২২০০০০/১১৭"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "A's cost = 1650 x 10000 / ((100 + 10)(100 + 20)) = Rs 1250.",
-      "as": "A ৰ ক্ৰয় = ১৬৫০ x ১০০০০ / ((১০০ + ১০)(১০০ + ২০)) = ১২৫০ টকা।"
-    }
+      "en": "A's cost = 2255 x 10000 / ((100 + 23)(100 + 17)) = Rs 550000/351.",
+      "as": "A ৰ ক্ৰয় = ২২৫৫ x ১০০০০ / ((১০০ + ২৩)(১০০ + ১৭)) = ৫৫০০০০/৩৫১ টকা। শুদ্ধ উত্তৰ: Rs ৫৫০০০০/৩৫১।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_chain"
+    ],
+    "_kind": "pl_chain",
+    "_args": [
+      23,
+      17,
+      2255
+    ]
   },
   {
     "id": "profit-loss-099",
     "q": {
-      "en": "A sells an article to B at 20% profit, and B sells it to C at 10% profit. If C pays Rs 1650, find A's cost price.",
-      "as": "A এ B ক ২০% লাভত বস্তু বিক্ৰী কৰে, B এ C ক ১০% লাভত বিক্ৰী কৰে। C এ ১৬৫০ টকা দিলে A ৰ ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
+      "en": "A sells an article to B at 28% profit, and B sells it to C at 19% profit. If C pays Rs 3192, find A's cost price.",
+      "as": "A এ B ক ২৮% লাভত বস্তু বিক্ৰী কৰে, B এ C ক ১৯% লাভত বিক্ৰী কৰে। C এ ৩১৯২ টকা দিলে A ৰ ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 1375",
-        "as": "Rs ১৩৭৫"
+        "en": "Rs 78375/34",
+        "as": "Rs ৭৮৩৭৫/৩৪"
       },
       {
-        "en": "Rs 1125",
-        "as": "Rs ১১২৫"
+        "en": "Rs 64125/34",
+        "as": "Rs ৬৪১২৫/৩৪"
       },
       {
-        "en": "Rs 1250",
-        "as": "Rs ১২৫০"
+        "en": "Rs 35625/17",
+        "as": "Rs ৩৫৬২৫/১৭"
       },
       {
-        "en": "Rs 1500",
-        "as": "Rs ১৫০০"
+        "en": "Rs 42750/17",
+        "as": "Rs ৪২৭৫০/১৭"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "A's cost = 1650 x 10000 / ((100 + 20)(100 + 10)) = Rs 1250.",
-      "as": "A ৰ ক্ৰয় = ১৬৫০ x ১০০০০ / ((১০০ + ২০)(১০০ + ১০)) = ১২৫০ টকা।"
-    }
+      "en": "A's cost = 3192 x 10000 / ((100 + 28)(100 + 19)) = Rs 35625/17.",
+      "as": "A ৰ ক্ৰয় = ৩১৯২ x ১০০০০ / ((১০০ + ২৮)(১০০ + ১৯)) = ৩৫৬২৫/১৭ টকা। শুদ্ধ উত্তৰ: Rs ৩৫৬২৫/১৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_chain"
+    ],
+    "_kind": "pl_chain",
+    "_args": [
+      28,
+      19,
+      3192
+    ]
   },
   {
     "id": "profit-loss-100",
     "q": {
-      "en": "A sells an article to B at 15% profit, and B sells it to C at 20% profit. If C pays Rs 2070, find A's cost price.",
-      "as": "A এ B ক ১৫% লাভত বস্তু বিক্ৰী কৰে, B এ C ক ২০% লাভত বিক্ৰী কৰে। C এ ২০৭০ টকা দিলে A ৰ ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
+      "en": "A sells an article to B at 19% profit, and B sells it to C at 28% profit. If C pays Rs 3192, find A's cost price.",
+      "as": "A এ B ক ১৯% লাভত বস্তু বিক্ৰী কৰে, B এ C ক ২৮% লাভত বিক্ৰী কৰে। C এ ৩১৯২ টকা দিলে A ৰ ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 1650",
-        "as": "Rs ১৬৫০"
+        "en": "Rs 78375/34",
+        "as": "Rs ৭৮৩৭৫/৩৪"
       },
       {
-        "en": "Rs 1350",
-        "as": "Rs ১৩৫০"
+        "en": "Rs 64125/34",
+        "as": "Rs ৬৪১২৫/৩৪"
       },
       {
-        "en": "Rs 1800",
-        "as": "Rs ১৮০০"
+        "en": "Rs 42750/17",
+        "as": "Rs ৪২৭৫০/১৭"
       },
       {
-        "en": "Rs 1500",
-        "as": "Rs ১৫০০"
+        "en": "Rs 35625/17",
+        "as": "Rs ৩৫৬২৫/১৭"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "A's cost = 2070 x 10000 / ((100 + 15)(100 + 20)) = Rs 1500.",
-      "as": "A ৰ ক্ৰয় = ২০৭০ x ১০০০০ / ((১০০ + ১৫)(১০০ + ২০)) = ১৫০০ টকা।"
-    }
+      "en": "A's cost = 3192 x 10000 / ((100 + 19)(100 + 28)) = Rs 35625/17.",
+      "as": "A ৰ ক্ৰয় = ৩১৯২ x ১০০০০ / ((১০০ + ১৯)(১০০ + ২৮)) = ৩৫৬২৫/১৭ টকা। শুদ্ধ উত্তৰ: Rs ৩৫৬২৫/১৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_chain"
+    ],
+    "_kind": "pl_chain",
+    "_args": [
+      19,
+      28,
+      3192
+    ]
   },
   {
     "id": "profit-loss-101",
     "q": {
-      "en": "A sells an article to B at 20% profit, and B sells it to C at 15% profit. If C pays Rs 2070, find A's cost price.",
-      "as": "A এ B ক ২০% লাভত বস্তু বিক্ৰী কৰে, B এ C ক ১৫% লাভত বিক্ৰী কৰে। C এ ২০৭০ টকা দিলে A ৰ ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
+      "en": "A sells an article to B at 37% profit, and B sells it to C at 14% profit. If C pays Rs 4431, find A's cost price.",
+      "as": "A এ B ক ৩৭% লাভত বস্তু বিক্ৰী কৰে, B এ C ক ১৪% লাভত বিক্ৰী কৰে। C এ ৪৪৩১ টকা দিলে A ৰ ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 1650",
-        "as": "Rs ১৬৫০"
+        "en": "Rs 8123500/2603",
+        "as": "Rs ৮১২৩৫০০/২৬০৩"
       },
       {
-        "en": "Rs 1350",
-        "as": "Rs ১৩৫০"
+        "en": "Rs 6646500/2603",
+        "as": "Rs ৬৬৪৬৫০০/২৬০৩"
       },
       {
-        "en": "Rs 1500",
-        "as": "Rs ১৫০০"
+        "en": "Rs 7385000/2603",
+        "as": "Rs ৭৩৮৫০০০/২৬০৩"
       },
       {
-        "en": "Rs 1800",
-        "as": "Rs ১৮০০"
+        "en": "Rs 8862000/2603",
+        "as": "Rs ৮৮৬২০০০/২৬০৩"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "A's cost = 2070 x 10000 / ((100 + 20)(100 + 15)) = Rs 1500.",
-      "as": "A ৰ ক্ৰয় = ২০৭০ x ১০০০০ / ((১০০ + ২০)(১০০ + ১৫)) = ১৫০০ টকা।"
-    }
+      "en": "A's cost = 4431 x 10000 / ((100 + 37)(100 + 14)) = Rs 7385000/2603.",
+      "as": "A ৰ ক্ৰয় = ৪৪৩১ x ১০০০০ / ((১০০ + ৩৭)(১০০ + ১৪)) = ৭৩৮৫০০০/২৬০৩ টকা। শুদ্ধ উত্তৰ: Rs ৭৩৮৫০০০/২৬০৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_chain"
+    ],
+    "_kind": "pl_chain",
+    "_args": [
+      37,
+      14,
+      4431
+    ]
   },
   {
     "id": "profit-loss-102",
     "q": {
-      "en": "A sells an article to B at 25% profit, and B sells it to C at 20% profit. If C pays Rs 2250, find A's cost price.",
-      "as": "A এ B ক ২৫% লাভত বস্তু বিক্ৰী কৰে, B এ C ক ২০% লাভত বিক্ৰী কৰে। C এ ২২৫০ টকা দিলে A ৰ ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
+      "en": "A sells an article to B at 14% profit, and B sells it to C at 37% profit. If C pays Rs 4431, find A's cost price.",
+      "as": "A এ B ক ১৪% লাভত বস্তু বিক্ৰী কৰে, B এ C ক ৩৭% লাভত বিক্ৰী কৰে। C এ ৪৪৩১ টকা দিলে A ৰ ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 1650",
-        "as": "Rs ১৬৫০"
+        "en": "Rs 8123500/2603",
+        "as": "Rs ৮১২৩৫০০/২৬০৩"
       },
       {
-        "en": "Rs 1350",
-        "as": "Rs ১৩৫০"
+        "en": "Rs 6646500/2603",
+        "as": "Rs ৬৬৪৬৫০০/২৬০৩"
       },
       {
-        "en": "Rs 1800",
-        "as": "Rs ১৮০০"
+        "en": "Rs 8862000/2603",
+        "as": "Rs ৮৮৬২০০০/২৬০৩"
       },
       {
-        "en": "Rs 1500",
-        "as": "Rs ১৫০০"
+        "en": "Rs 7385000/2603",
+        "as": "Rs ৭৩৮৫০০০/২৬০৩"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "A's cost = 2250 x 10000 / ((100 + 25)(100 + 20)) = Rs 1500.",
-      "as": "A ৰ ক্ৰয় = ২২৫০ x ১০০০০ / ((১০০ + ২৫)(১০০ + ২০)) = ১৫০০ টকা।"
-    }
+      "en": "A's cost = 4431 x 10000 / ((100 + 14)(100 + 37)) = Rs 7385000/2603.",
+      "as": "A ৰ ক্ৰয় = ৪৪৩১ x ১০০০০ / ((১০০ + ১৪)(১০০ + ৩৭)) = ৭৩৮৫০০০/২৬০৩ টকা। শুদ্ধ উত্তৰ: Rs ৭৩৮৫০০০/২৬০৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_chain"
+    ],
+    "_kind": "pl_chain",
+    "_args": [
+      14,
+      37,
+      4431
+    ]
   },
   {
     "id": "profit-loss-103",
     "q": {
-      "en": "A sells an article to B at 20% profit, and B sells it to C at 25% profit. If C pays Rs 2250, find A's cost price.",
-      "as": "A এ B ক ২০% লাভত বস্তু বিক্ৰী কৰে, B এ C ক ২৫% লাভত বিক্ৰী কৰে। C এ ২২৫০ টকা দিলে A ৰ ক্ৰয় মূল্য নিৰ্ণয় কৰা।"
+      "en": "The cost price of 17 articles equals the selling price of 12 articles. Find the profit percentage.",
+      "as": "১৭ টা বস্তুৰ ক্ৰয় মূল্য ১২ টা বস্তুৰ বিক্ৰী মূল্যৰ সমান। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 1500",
-        "as": "Rs ১৫০০"
+        "en": "125/3%",
+        "as": "১২৫/৩%"
       },
       {
-        "en": "Rs 1650",
-        "as": "Rs ১৬৫০"
+        "en": "128/3%",
+        "as": "১২৮/৩%"
       },
       {
-        "en": "Rs 1350",
-        "as": "Rs ১৩৫০"
+        "en": "122/3%",
+        "as": "১২২/৩%"
       },
       {
-        "en": "Rs 1800",
-        "as": "Rs ১৮০০"
+        "en": "131/3%",
+        "as": "১৩১/৩%"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "A's cost = 2250 x 10000 / ((100 + 20)(100 + 25)) = Rs 1500.",
-      "as": "A ৰ ক্ৰয় = ২২৫০ x ১০০০০ / ((১০০ + ২০)(১০০ + ২৫)) = ১৫০০ টকা।"
-    }
+      "en": "Profit % = (17 - 12) / 12 x 100 = 125/3%.",
+      "as": "লাভ % = (১৭ - ১২) / ১২ x ১০০ = ১২৫/৩%। শুদ্ধ উত্তৰ: ১২৫/৩%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_articles"
+    ],
+    "_kind": "pl_articles",
+    "_args": [
+      17,
+      12
+    ]
   },
   {
     "id": "profit-loss-104",
     "q": {
-      "en": "The cost price of 14 articles equals the selling price of 10 articles. Find the profit percentage.",
-      "as": "১৪ টা বস্তুৰ ক্ৰয় মূল্য ১০ টা বস্তুৰ বিক্ৰী মূল্যৰ সমান। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "The cost price of 23 articles equals the selling price of 16 articles. Find the profit percentage.",
+      "as": "২৩ টা বস্তুৰ ক্ৰয় মূল্য ১৬ টা বস্তুৰ বিক্ৰী মূল্যৰ সমান। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "41%",
-        "as": "৪১%"
+        "en": "44.75%",
+        "as": "৪৪.৭৫%"
       },
       {
-        "en": "40%",
-        "as": "৪০%"
+        "en": "43.75%",
+        "as": "৪৩.৭৫%"
       },
       {
-        "en": "39%",
-        "as": "৩৯%"
+        "en": "42.75%",
+        "as": "৪২.৭৫%"
       },
       {
-        "en": "42%",
-        "as": "৪২%"
+        "en": "45.75%",
+        "as": "৪৫.৭৫%"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Profit % = (14 - 10) / 10 x 100 = 40%.",
-      "as": "লাভ % = (১৪ - ১০) / ১০ x ১০০ = ৪০%।"
-    }
+      "en": "Profit % = (23 - 16) / 16 x 100 = 43.75%.",
+      "as": "লাভ % = (২৩ - ১৬) / ১৬ x ১০০ = ৪৩.৭৫%। শুদ্ধ উত্তৰ: ৪৩.৭৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_articles"
+    ],
+    "_kind": "pl_articles",
+    "_args": [
+      23,
+      16
+    ]
   },
   {
     "id": "profit-loss-105",
-    "q": {
-      "en": "The cost price of 18 articles equals the selling price of 12 articles. Find the profit percentage.",
-      "as": "১৮ টা বস্তুৰ ক্ৰয় মূল্য ১২ টা বস্তুৰ বিক্ৰী মূল্যৰ সমান। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "51%",
-        "as": "৫১%"
-      },
-      {
-        "en": "49%",
-        "as": "৪৯%"
-      },
-      {
-        "en": "52%",
-        "as": "৫২%"
-      },
-      {
-        "en": "50%",
-        "as": "৫০%"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Profit % = (18 - 12) / 12 x 100 = 50%.",
-      "as": "লাভ % = (১৮ - ১২) / ১২ x ১০০ = ৫০%।"
-    }
-  },
-  {
-    "id": "profit-loss-106",
-    "q": {
-      "en": "The cost price of 21 articles equals the selling price of 15 articles. Find the profit percentage.",
-      "as": "২১ টা বস্তুৰ ক্ৰয় মূল্য ১৫ টা বস্তুৰ বিক্ৰী মূল্যৰ সমান। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "40%",
-        "as": "৪০%"
-      },
-      {
-        "en": "41%",
-        "as": "৪১%"
-      },
-      {
-        "en": "39%",
-        "as": "৩৯%"
-      },
-      {
-        "en": "42%",
-        "as": "৪২%"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Profit % = (21 - 15) / 15 x 100 = 40%.",
-      "as": "লাভ % = (২১ - ১৫) / ১৫ x ১০০ = ৪০%।"
-    }
-  },
-  {
-    "id": "profit-loss-107",
-    "q": {
-      "en": "The cost price of 24 articles equals the selling price of 16 articles. Find the profit percentage.",
-      "as": "২৪ টা বস্তুৰ ক্ৰয় মূল্য ১৬ টা বস্তুৰ বিক্ৰী মূল্যৰ সমান। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "51%",
-        "as": "৫১%"
-      },
-      {
-        "en": "50%",
-        "as": "৫০%"
-      },
-      {
-        "en": "49%",
-        "as": "৪৯%"
-      },
-      {
-        "en": "52%",
-        "as": "৫২%"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Profit % = (24 - 16) / 16 x 100 = 50%.",
-      "as": "লাভ % = (২৪ - ১৬) / ১৬ x ১০০ = ৫০%।"
-    }
-  },
-  {
-    "id": "profit-loss-108",
     "q": {
       "en": "The cost price of 28 articles equals the selling price of 20 articles. Find the profit percentage.",
       "as": "২৮ টা বস্তুৰ ক্ৰয় মূল্য ২০ টা বস্তুৰ বিক্ৰী মূল্যৰ সমান। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
@@ -3225,6 +4273,129 @@
         "as": "৩৯%"
       },
       {
+        "en": "42%",
+        "as": "৪২%"
+      },
+      {
+        "en": "40%",
+        "as": "৪০%"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Profit % = (28 - 20) / 20 x 100 = 40%.",
+      "as": "লাভ % = (২৮ - ২০) / ২০ x ১০০ = ৪০%। শুদ্ধ উত্তৰ: ৪০%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_articles"
+    ],
+    "_kind": "pl_articles",
+    "_args": [
+      28,
+      20
+    ]
+  },
+  {
+    "id": "profit-loss-106",
+    "q": {
+      "en": "The cost price of 37 articles equals the selling price of 25 articles. Find the profit percentage.",
+      "as": "৩৭ টা বস্তুৰ ক্ৰয় মূল্য ২৫ টা বস্তুৰ বিক্ৰী মূল্যৰ সমান। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "48%",
+        "as": "৪৮%"
+      },
+      {
+        "en": "49%",
+        "as": "৪৯%"
+      },
+      {
+        "en": "47%",
+        "as": "৪৭%"
+      },
+      {
+        "en": "50%",
+        "as": "৫০%"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Profit % = (37 - 25) / 25 x 100 = 48%.",
+      "as": "লাভ % = (৩৭ - ২৫) / ২৫ x ১০০ = ৪৮%। শুদ্ধ উত্তৰ: ৪৮%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_articles"
+    ],
+    "_kind": "pl_articles",
+    "_args": [
+      37,
+      25
+    ]
+  },
+  {
+    "id": "profit-loss-107",
+    "q": {
+      "en": "The cost price of 42 articles equals the selling price of 30 articles. Find the profit percentage.",
+      "as": "৪২ টা বস্তুৰ ক্ৰয় মূল্য ৩০ টা বস্তুৰ বিক্ৰী মূল্যৰ সমান। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "41%",
+        "as": "৪১%"
+      },
+      {
+        "en": "40%",
+        "as": "৪০%"
+      },
+      {
+        "en": "39%",
+        "as": "৩৯%"
+      },
+      {
+        "en": "42%",
+        "as": "৪২%"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Profit % = (42 - 30) / 30 x 100 = 40%.",
+      "as": "লাভ % = (৪২ - ৩০) / ৩০ x ১০০ = ৪০%। শুদ্ধ উত্তৰ: ৪০%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_articles"
+    ],
+    "_kind": "pl_articles",
+    "_args": [
+      42,
+      30
+    ]
+  },
+  {
+    "id": "profit-loss-108",
+    "q": {
+      "en": "The cost price of 56 articles equals the selling price of 40 articles. Find the profit percentage.",
+      "as": "৫৬ টা বস্তুৰ ক্ৰয় মূল্য ৪০ টা বস্তুৰ বিক্ৰী মূল্যৰ সমান। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "41%",
+        "as": "৪১%"
+      },
+      {
+        "en": "39%",
+        "as": "৩৯%"
+      },
+      {
         "en": "40%",
         "as": "৪০%"
       },
@@ -3235,368 +4406,529 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Profit % = (28 - 20) / 20 x 100 = 40%.",
-      "as": "লাভ % = (২৮ - ২০) / ২০ x ১০০ = ৪০%।"
-    }
+      "en": "Profit % = (56 - 40) / 40 x 100 = 40%.",
+      "as": "লাভ % = (৫৬ - ৪০) / ৪০ x ১০০ = ৪০%। শুদ্ধ উত্তৰ: ৪০%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_articles"
+    ],
+    "_kind": "pl_articles",
+    "_args": [
+      56,
+      40
+    ]
   },
   {
     "id": "profit-loss-109",
     "q": {
-      "en": "The cost price of 35 articles equals the selling price of 25 articles. Find the profit percentage.",
-      "as": "৩৫ টা বস্তুৰ ক্ৰয় মূল্য ২৫ টা বস্তুৰ বিক্ৰী মূল্যৰ সমান। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "3 kg of goods bought at 17% profit is mixed with 4 kg bought at 23% profit. Find the overall profit percentage.",
+      "as": "১৭% লাভত কিনা ৩ কিলোগ্ৰাম সামগ্ৰী ২৩% লাভত কিনা ৪ কিলোগ্ৰামৰ সৈতে মিহলালে মুঠ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "41%",
-        "as": "৪১%"
+        "en": "150/7%",
+        "as": "১৫০/৭%"
       },
       {
-        "en": "40%",
-        "as": "৪০%"
+        "en": "143/7%",
+        "as": "১৪৩/৭%"
       },
       {
-        "en": "39%",
-        "as": "৩৯%"
+        "en": "136/7%",
+        "as": "১৩৬/৭%"
       },
       {
-        "en": "42%",
-        "as": "৪২%"
+        "en": "157/7%",
+        "as": "১৫৭/৭%"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Profit % = (35 - 25) / 25 x 100 = 40%.",
-      "as": "লাভ % = (৩৫ - ২৫) / ২৫ x ১০০ = ৪০%।"
-    }
+      "en": "Overall % = (3 x 17 + 4 x 23) / (3 + 4) = 143/7%.",
+      "as": "মুঠ % = (৩ x ১৭ + ৪ x ২৩) / (৩ + ৪) = ১৪৩/৭%। শুদ্ধ উত্তৰ: ১৪৩/৭%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_mix"
+    ],
+    "_kind": "pl_mix",
+    "_args": [
+      3,
+      17,
+      4,
+      23
+    ]
   },
   {
     "id": "profit-loss-110",
     "q": {
-      "en": "2 kg of goods bought at 20% profit is mixed with 3 kg bought at 30% profit. Find the overall profit percentage.",
-      "as": "২০% লাভত কিনা ২ কিলোগ্ৰাম সামগ্ৰী ৩০% লাভত কিনা ৩ কিলোগ্ৰামৰ সৈতে মিহলালে মুঠ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "5 kg of goods bought at 23% profit is mixed with 3 kg bought at 17% profit. Find the overall profit percentage.",
+      "as": "২৩% লাভত কিনা ৫ কিলোগ্ৰাম সামগ্ৰী ১৭% লাভত কিনা ৩ কিলোগ্ৰামৰ সৈতে মিহলালে মুঠ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "27%",
-        "as": "২৭%"
+        "en": "21.75%",
+        "as": "২১.৭৫%"
       },
       {
-        "en": "25%",
-        "as": "২৫%"
+        "en": "19.75%",
+        "as": "১৯.৭৫%"
       },
       {
-        "en": "26%",
-        "as": "২৬%"
+        "en": "20.75%",
+        "as": "২০.৭৫%"
       },
       {
-        "en": "28%",
-        "as": "২৮%"
+        "en": "22.75%",
+        "as": "২২.৭৫%"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Overall % = (2 x 20 + 3 x 30) / (2 + 3) = 26%.",
-      "as": "মুঠ % = (২ x ২০ + ৩ x ৩০) / (২ + ৩) = ২৬%।"
-    }
+      "en": "Overall % = (5 x 23 + 3 x 17) / (5 + 3) = 20.75%.",
+      "as": "মুঠ % = (৫ x ২৩ + ৩ x ১৭) / (৫ + ৩) = ২০.৭৫%। শুদ্ধ উত্তৰ: ২০.৭৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_mix"
+    ],
+    "_kind": "pl_mix",
+    "_args": [
+      5,
+      23,
+      3,
+      17
+    ]
   },
   {
     "id": "profit-loss-111",
     "q": {
-      "en": "3 kg of goods bought at 10% profit is mixed with 2 kg bought at 25% profit. Find the overall profit percentage.",
-      "as": "১০% লাভত কিনা ৩ কিলোগ্ৰাম সামগ্ৰী ২৫% লাভত কিনা ২ কিলোগ্ৰামৰ সৈতে মিহলালে মুঠ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "4 kg of goods bought at 28% profit is mixed with 5 kg bought at 37% profit. Find the overall profit percentage.",
+      "as": "২৮% লাভত কিনা ৪ কিলোগ্ৰাম সামগ্ৰী ৩৭% লাভত কিনা ৫ কিলোগ্ৰামৰ সৈতে মিহলালে মুঠ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "17%",
-        "as": "১৭%"
+        "en": "34%",
+        "as": "৩৪%"
       },
       {
-        "en": "15%",
-        "as": "১৫%"
+        "en": "32%",
+        "as": "৩২%"
       },
       {
-        "en": "18%",
-        "as": "১৮%"
+        "en": "35%",
+        "as": "৩৫%"
       },
       {
-        "en": "16%",
-        "as": "১৬%"
+        "en": "33%",
+        "as": "৩৩%"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Overall % = (3 x 10 + 2 x 25) / (3 + 2) = 16%.",
-      "as": "মুঠ % = (৩ x ১০ + ২ x ২৫) / (৩ + ২) = ১৬%।"
-    }
+      "en": "Overall % = (4 x 28 + 5 x 37) / (4 + 5) = 33%.",
+      "as": "মুঠ % = (৪ x ২৮ + ৫ x ৩৭) / (৪ + ৫) = ৩৩%। শুদ্ধ উত্তৰ: ৩৩%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_mix"
+    ],
+    "_kind": "pl_mix",
+    "_args": [
+      4,
+      28,
+      5,
+      37
+    ]
   },
   {
     "id": "profit-loss-112",
     "q": {
-      "en": "4 kg of goods bought at 15% profit is mixed with 1 kg bought at 40% profit. Find the overall profit percentage.",
-      "as": "১৫% লাভত কিনা ৪ কিলোগ্ৰাম সামগ্ৰী ৪০% লাভত কিনা ১ কিলোগ্ৰামৰ সৈতে মিহলালে মুঠ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "7 kg of goods bought at 37% profit is mixed with 2 kg bought at 28% profit. Find the overall profit percentage.",
+      "as": "৩৭% লাভত কিনা ৭ কিলোগ্ৰাম সামগ্ৰী ২৮% লাভত কিনা ২ কিলোগ্ৰামৰ সৈতে মিহলালে মুঠ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "20%",
-        "as": "২০%"
+        "en": "35%",
+        "as": "৩৫%"
       },
       {
-        "en": "21%",
-        "as": "২১%"
+        "en": "36%",
+        "as": "৩৬%"
       },
       {
-        "en": "19%",
-        "as": "১৯%"
+        "en": "34%",
+        "as": "৩৪%"
       },
       {
-        "en": "22%",
-        "as": "২২%"
+        "en": "37%",
+        "as": "৩৭%"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Overall % = (4 x 15 + 1 x 40) / (4 + 1) = 20%.",
-      "as": "মুঠ % = (৪ x ১৫ + ১ x ৪০) / (৪ + ১) = ২০%।"
-    }
+      "en": "Overall % = (7 x 37 + 2 x 28) / (7 + 2) = 35%.",
+      "as": "মুঠ % = (৭ x ৩৭ + ২ x ২৮) / (৭ + ২) = ৩৫%। শুদ্ধ উত্তৰ: ৩৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_mix"
+    ],
+    "_kind": "pl_mix",
+    "_args": [
+      7,
+      37,
+      2,
+      28
+    ]
   },
   {
     "id": "profit-loss-113",
     "q": {
-      "en": "5 kg of goods bought at 20% profit is mixed with 3 kg bought at 40% profit. Find the overall profit percentage.",
-      "as": "২০% লাভত কিনা ৫ কিলোগ্ৰাম সামগ্ৰী ৪০% লাভত কিনা ৩ কিলোগ্ৰামৰ সৈতে মিহলালে মুঠ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "3 kg of goods bought at 42% profit is mixed with 2 kg bought at 56% profit. Find the overall profit percentage.",
+      "as": "৪২% লাভত কিনা ৩ কিলোগ্ৰাম সামগ্ৰী ৫৬% লাভত কিনা ২ কিলোগ্ৰামৰ সৈতে মিহলালে মুঠ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "27.5%",
-        "as": "২৭.৫%"
+        "en": "47.6%",
+        "as": "৪৭.৬%"
       },
       {
-        "en": "28.5%",
-        "as": "২৮.৫%"
+        "en": "48.6%",
+        "as": "৪৮.৬%"
       },
       {
-        "en": "26.5%",
-        "as": "২৬.৫%"
+        "en": "46.6%",
+        "as": "৪৬.৬%"
       },
       {
-        "en": "29.5%",
-        "as": "২৯.৫%"
+        "en": "49.6%",
+        "as": "৪৯.৬%"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Overall % = (5 x 20 + 3 x 40) / (5 + 3) = 27.5%.",
-      "as": "মুঠ % = (৫ x ২০ + ৩ x ৪০) / (৫ + ৩) = ২৭.৫%।"
-    }
+      "en": "Overall % = (3 x 42 + 2 x 56) / (3 + 2) = 47.6%.",
+      "as": "মুঠ % = (৩ x ৪২ + ২ x ৫৬) / (৩ + ২) = ৪৭.৬%। শুদ্ধ উত্তৰ: ৪৭.৬%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_mix"
+    ],
+    "_kind": "pl_mix",
+    "_args": [
+      3,
+      42,
+      2,
+      56
+    ]
   },
   {
     "id": "profit-loss-114",
     "q": {
-      "en": "2 kg of goods bought at 25% profit is mixed with 3 kg bought at 50% profit. Find the overall profit percentage.",
-      "as": "২৫% লাভত কিনা ২ কিলোগ্ৰাম সামগ্ৰী ৫০% লাভত কিনা ৩ কিলোগ্ৰামৰ সৈতে মিহলালে মুঠ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "5 kg of goods bought at 56% profit is mixed with 4 kg bought at 42% profit. Find the overall profit percentage.",
+      "as": "৫৬% লাভত কিনা ৫ কিলোগ্ৰাম সামগ্ৰী ৪২% লাভত কিনা ৪ কিলোগ্ৰামৰ সৈতে মিহলালে মুঠ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "41%",
-        "as": "৪১%"
+        "en": "457/9%",
+        "as": "৪৫৭/৯%"
       },
       {
-        "en": "40%",
-        "as": "৪০%"
+        "en": "448/9%",
+        "as": "৪৪৮/৯%"
       },
       {
-        "en": "39%",
-        "as": "৩৯%"
+        "en": "439/9%",
+        "as": "৪৩৯/৯%"
       },
       {
-        "en": "42%",
-        "as": "৪২%"
+        "en": "466/9%",
+        "as": "৪৬৬/৯%"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Overall % = (2 x 25 + 3 x 50) / (2 + 3) = 40%.",
-      "as": "মুঠ % = (২ x ২৫ + ৩ x ৫০) / (২ + ৩) = ৪০%।"
-    }
+      "en": "Overall % = (5 x 56 + 4 x 42) / (5 + 4) = 448/9%.",
+      "as": "মুঠ % = (৫ x ৫৬ + ৪ x ৪২) / (৫ + ৪) = ৪৪৮/৯%। শুদ্ধ উত্তৰ: ৪৪৮/৯%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_mix"
+    ],
+    "_kind": "pl_mix",
+    "_args": [
+      5,
+      56,
+      4,
+      42
+    ]
   },
   {
     "id": "profit-loss-115",
     "q": {
-      "en": "1 kg of goods bought at 10% profit is mixed with 4 kg bought at 30% profit. Find the overall profit percentage.",
-      "as": "১০% লাভত কিনা ১ কিলোগ্ৰাম সামগ্ৰী ৩০% লাভত কিনা ৪ কিলোগ্ৰামৰ সৈতে মিহলালে মুঠ লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "A trader buys goods for Rs 5200, spends Rs 650 on transport, and sells them for Rs 6600. Find the profit percentage.",
+      "as": "এজন ব্যৱসায়ীয়ে ৫২০০ টকাত সামগ্ৰী কিনি পৰিবহনত ৬৫০ টকা খৰচ কৰি ৬৬০০ টকাত বিক্ৰী কৰে। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "27%",
-        "as": "২৭%"
+        "en": "539/39%",
+        "as": "৫৩৯/৩৯%"
       },
       {
-        "en": "25%",
-        "as": "২৫%"
+        "en": "461/39%",
+        "as": "৪৬১/৩৯%"
       },
       {
-        "en": "26%",
-        "as": "২৬%"
+        "en": "500/39%",
+        "as": "৫০০/৩৯%"
       },
       {
-        "en": "28%",
-        "as": "২৮%"
+        "en": "578/39%",
+        "as": "৫৭৮/৩৯%"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Overall % = (1 x 10 + 4 x 30) / (1 + 4) = 26%.",
-      "as": "মুঠ % = (১ x ১০ + ৪ x ৩০) / (১ + ৪) = ২৬%।"
-    }
+      "en": "Total cost = 5200 + 650 = 5850; profit = 6600 - 5850 = 750; profit % = 500/39%.",
+      "as": "মুঠ খৰচ = ৫২০০ + ৬৫০ = ৫৮৫০; লাভ = ৬৬০০ - ৫৮৫০ = ৭৫০; লাভ % = ৫০০/৩৯%। শুদ্ধ উত্তৰ: ৫০০/৩৯%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_overall"
+    ],
+    "_kind": "pl_overall",
+    "_args": [
+      5200,
+      650,
+      6600
+    ]
   },
   {
     "id": "profit-loss-116",
     "q": {
-      "en": "A trader buys goods for Rs 4000, spends Rs 500 on transport, and sells them for Rs 4950. Find the profit percentage.",
-      "as": "এজন ব্যৱসায়ীয়ে ৪০০০ টকাত সামগ্ৰী কিনি পৰিবহনত ৫০০ টকা খৰচ কৰি ৪৯৫০ টকাত বিক্ৰী কৰে। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "A trader buys goods for Rs 7800, spends Rs 975 on transport, and sells them for Rs 10300. Find the profit percentage.",
+      "as": "এজন ব্যৱসায়ীয়ে ৭৮০০ টকাত সামগ্ৰী কিনি পৰিবহনত ৯৭৫ টকা খৰচ কৰি ১০৩০০ টকাত বিক্ৰী কৰে। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "11%",
-        "as": "১১%"
+        "en": "6451/351%",
+        "as": "৬৪৫১/৩৫১%"
       },
       {
-        "en": "9%",
-        "as": "৯%"
+        "en": "5749/351%",
+        "as": "৫৭৪৯/৩৫১%"
       },
       {
-        "en": "12%",
-        "as": "১২%"
+        "en": "6802/351%",
+        "as": "৬৮০২/৩৫১%"
       },
       {
-        "en": "10%",
-        "as": "১০%"
+        "en": "6100/351%",
+        "as": "৬১০০/৩৫১%"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Total cost = 4000 + 500 = 4500; profit = 4950 - 4500 = 450; profit % = 10%.",
-      "as": "মুঠ খৰচ = ৪০০০ + ৫০০ = ৪৫০০; লাভ = ৪৯৫০ - ৪৫০০ = ৪৫০; লাভ % = ১০%।"
-    }
+      "en": "Total cost = 7800 + 975 = 8775; profit = 10300 - 8775 = 1525; profit % = 6100/351%.",
+      "as": "মুঠ খৰচ = ৭৮০০ + ৯৭৫ = ৮৭৭৫; লাভ = ১০৩০০ - ৮৭৭৫ = ১৫২৫; লাভ % = ৬১০০/৩৫১%। শুদ্ধ উত্তৰ: ৬১০০/৩৫১%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_overall"
+    ],
+    "_kind": "pl_overall",
+    "_args": [
+      7800,
+      975,
+      10300
+    ]
   },
   {
     "id": "profit-loss-117",
     "q": {
-      "en": "A trader buys goods for Rs 5000, spends Rs 800 on transport, and sells them for Rs 6380. Find the profit percentage.",
-      "as": "এজন ব্যৱসায়ীয়ে ৫০০০ টকাত সামগ্ৰী কিনি পৰিবহনত ৮০০ টকা খৰচ কৰি ৬৩৮০ টকাত বিক্ৰী কৰে। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "A trader buys goods for Rs 9600, spends Rs 1200 on transport, and sells them for Rs 12900. Find the profit percentage.",
+      "as": "এজন ব্যৱসায়ীয়ে ৯৬০০ টকাত সামগ্ৰী কিনি পৰিবহনত ১২০০ টকা খৰচ কৰি ১২৯০০ টকাত বিক্ৰী কৰে। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "11%",
-        "as": "১১%"
+        "en": "184/9%",
+        "as": "১৮৪/৯%"
       },
       {
-        "en": "9%",
-        "as": "৯%"
+        "en": "166/9%",
+        "as": "১৬৬/৯%"
       },
       {
-        "en": "10%",
-        "as": "১০%"
+        "en": "175/9%",
+        "as": "১৭৫/৯%"
       },
       {
-        "en": "12%",
-        "as": "১২%"
+        "en": "193/9%",
+        "as": "১৯৩/৯%"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Total cost = 5000 + 800 = 5800; profit = 6380 - 5800 = 580; profit % = 10%.",
-      "as": "মুঠ খৰচ = ৫০০০ + ৮০০ = ৫৮০০; লাভ = ৬৩৮০ - ৫৮০০ = ৫৮০; লাভ % = ১০%।"
-    }
+      "en": "Total cost = 9600 + 1200 = 10800; profit = 12900 - 10800 = 2100; profit % = 175/9%.",
+      "as": "মুঠ খৰচ = ৯৬০০ + ১২০০ = ১০৮০০; লাভ = ১২৯০০ - ১০৮০০ = ২১০০; লাভ % = ১৭৫/৯%। শুদ্ধ উত্তৰ: ১৭৫/৯%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_overall"
+    ],
+    "_kind": "pl_overall",
+    "_args": [
+      9600,
+      1200,
+      12900
+    ]
   },
   {
     "id": "profit-loss-118",
     "q": {
-      "en": "A trader buys goods for Rs 6000, spends Rs 1000 on transport, and sells them for Rs 7700. Find the profit percentage.",
-      "as": "এজন ব্যৱসায়ীয়ে ৬০০০ টকাত সামগ্ৰী কিনি পৰিবহনত ১০০০ টকা খৰচ কৰি ৭৭০০ টকাত বিক্ৰী কৰে। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "A trader buys goods for Rs 11200, spends Rs 1400 on transport, and sells them for Rs 15100. Find the profit percentage.",
+      "as": "এজন ব্যৱসায়ীয়ে ১১২০০ টকাত সামগ্ৰী কিনি পৰিবহনত ১৪০০ টকা খৰচ কৰি ১৫১০০ টকাত বিক্ৰী কৰে। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "11%",
-        "as": "১১%"
+        "en": "1313/63%",
+        "as": "১৩১৩/৬৩%"
       },
       {
-        "en": "9%",
-        "as": "৯%"
+        "en": "1187/63%",
+        "as": "১১৮৭/৬৩%"
       },
       {
-        "en": "12%",
-        "as": "১২%"
+        "en": "1376/63%",
+        "as": "১৩৭৬/৬৩%"
       },
       {
-        "en": "10%",
-        "as": "১০%"
+        "en": "1250/63%",
+        "as": "১২৫০/৬৩%"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Total cost = 6000 + 1000 = 7000; profit = 7700 - 7000 = 700; profit % = 10%.",
-      "as": "মুঠ খৰচ = ৬০০০ + ১০০০ = ৭০০০; লাভ = ৭৭০০ - ৭০০০ = ৭০০; লাভ % = ১০%।"
-    }
+      "en": "Total cost = 11200 + 1400 = 12600; profit = 15100 - 12600 = 2500; profit % = 1250/63%.",
+      "as": "মুঠ খৰচ = ১১২০০ + ১৪০০ = ১২৬০০; লাভ = ১৫১০০ - ১২৬০০ = ২৫০০; লাভ % = ১২৫০/৬৩%। শুদ্ধ উত্তৰ: ১২৫০/৬৩%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_overall"
+    ],
+    "_kind": "pl_overall",
+    "_args": [
+      11200,
+      1400,
+      15100
+    ]
   },
   {
     "id": "profit-loss-119",
     "q": {
-      "en": "A trader buys goods for Rs 8000, spends Rs 1200 on transport, and sells them for Rs 10120. Find the profit percentage.",
-      "as": "এজন ব্যৱসায়ীয়ে ৮০০০ টকাত সামগ্ৰী কিনি পৰিবহনত ১২০০ টকা খৰচ কৰি ১০১২০ টকাত বিক্ৰী কৰে। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "A trader buys goods for Rs 6400, spends Rs 800 on transport, and sells them for Rs 8500. Find the profit percentage.",
+      "as": "এজন ব্যৱসায়ীয়ে ৬৪০০ টকাত সামগ্ৰী কিনি পৰিবহনত ৮০০ টকা খৰচ কৰি ৮৫০০ টকাত বিক্ৰী কৰে। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "10%",
-        "as": "১০%"
+        "en": "325/18%",
+        "as": "৩২৫/১৮%"
       },
       {
-        "en": "11%",
-        "as": "১১%"
+        "en": "343/18%",
+        "as": "৩৪৩/১৮%"
       },
       {
-        "en": "9%",
-        "as": "৯%"
+        "en": "307/18%",
+        "as": "৩০৭/১৮%"
       },
       {
-        "en": "12%",
-        "as": "১২%"
+        "en": "361/18%",
+        "as": "৩৬১/১৮%"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Total cost = 8000 + 1200 = 9200; profit = 10120 - 9200 = 920; profit % = 10%.",
-      "as": "মুঠ খৰচ = ৮০০০ + ১২০০ = ৯২০০; লাভ = ১০১২০ - ৯২০০ = ৯২০; লাভ % = ১০%।"
-    }
+      "en": "Total cost = 6400 + 800 = 7200; profit = 8500 - 7200 = 1300; profit % = 325/18%.",
+      "as": "মুঠ খৰচ = ৬৪০০ + ৮০০ = ৭২০০; লাভ = ৮৫০০ - ৭২০০ = ১৩০০; লাভ % = ৩২৫/১৮%। শুদ্ধ উত্তৰ: ৩২৫/১৮%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_overall"
+    ],
+    "_kind": "pl_overall",
+    "_args": [
+      6400,
+      800,
+      8500
+    ]
   },
   {
     "id": "profit-loss-120",
     "q": {
-      "en": "A trader buys goods for Rs 3000, spends Rs 600 on transport, and sells them for Rs 4320. Find the profit percentage.",
-      "as": "এজন ব্যৱসায়ীয়ে ৩০০০ টকাত সামগ্ৰী কিনি পৰিবহনত ৬০০ টকা খৰচ কৰি ৪৩২০ টকাত বিক্ৰী কৰে। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
+      "en": "A trader buys goods for Rs 8800, spends Rs 1100 on transport, and sells them for Rs 11600. Find the profit percentage.",
+      "as": "এজন ব্যৱসায়ীয়ে ৮৮০০ টকাত সামগ্ৰী কিনি পৰিবহনত ১১০০ টকা খৰচ কৰি ১১৬০০ টকাত বিক্ৰী কৰে। লাভৰ শতাংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "21%",
-        "as": "২১%"
+        "en": "1799/99%",
+        "as": "১৭৯৯/৯৯%"
       },
       {
-        "en": "20%",
-        "as": "২০%"
+        "en": "1700/99%",
+        "as": "১৭০০/৯৯%"
       },
       {
-        "en": "19%",
-        "as": "১৯%"
+        "en": "1601/99%",
+        "as": "১৬০১/৯৯%"
       },
       {
-        "en": "22%",
-        "as": "২২%"
+        "en": "1898/99%",
+        "as": "১৮৯৮/৯৯%"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Total cost = 3000 + 600 = 3600; profit = 4320 - 3600 = 720; profit % = 20%.",
-      "as": "মুঠ খৰচ = ৩০০০ + ৬০০ = ৩৬০০; লাভ = ৪৩২০ - ৩৬০০ = ৭২০; লাভ % = ২০%।"
-    }
+      "en": "Total cost = 8800 + 1100 = 9900; profit = 11600 - 9900 = 1700; profit % = 1700/99%.",
+      "as": "মুঠ খৰচ = ৮৮০০ + ১১০০ = ৯৯০০; লাভ = ১১৬০০ - ৯৯০০ = ১৭০০; লাভ % = ১৭০০/৯৯%। শুদ্ধ উত্তৰ: ১৭০০/৯৯%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "difficulty": "hard",
+    "tags": [
+      "profit-loss",
+      "pl_overall"
+    ],
+    "_kind": "pl_overall",
+    "_args": [
+      8800,
+      1100,
+      11600
+    ]
   }
 ]

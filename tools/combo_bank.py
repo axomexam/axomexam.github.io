@@ -111,9 +111,26 @@ def add(rows, en, as_, correct, dists, exp_en, exp_as, verify):
     })
 
 
+SOURCE_BY_LEAF = {
+    "percentage": "https://en.wikipedia.org/wiki/Percentage",
+    "profit-loss": "https://en.wikipedia.org/wiki/Profit_and_loss",
+    "discount": "https://en.wikipedia.org/wiki/Discounting",
+}
+
+
+def source_for(leaf, kind):
+    if leaf == "simple-compound-interest":
+        if kind.startswith("si_"):
+            return "https://en.wikipedia.org/wiki/Simple_interest"
+        if kind.startswith("ci_"):
+            return "https://en.wikipedia.org/wiki/Compound_interest"
+        return "https://en.wikipedia.org/wiki/Interest"
+    return SOURCE_BY_LEAF.get(leaf, "https://en.wikipedia.org/wiki/Percentage")
+
+
 def write_bank(leaf, rows, target=120):
     path = os.path.join(DATA, leaf, "question-001.json")
-    existing = json.load(open(path, encoding="utf-8"))
+    existing = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else []
     sample = existing[0] if existing else None
 
     questions = []
@@ -137,14 +154,25 @@ def write_bank(leaf, rows, target=120):
         ordered.insert(slot, r["correct"])
         options = [{"en": o, "as": as_num(o)} for o in ordered]
         qid = f"{leaf}-{n:03d}"
+        kind, args = r["verify"]
+        exp_en = r["exp_en"].rstrip()
+        if r["correct"] not in exp_en:
+            exp_en += f" Correct answer: {r['correct']}."
+        exp_as = r["exp_as"].rstrip()
+        if as_num(r["correct"]) not in exp_as:
+            exp_as += f" শুদ্ধ উত্তৰ: {r['correct']}।"
         questions.append({
             "id": qid,
             "q": {"en": r["en"], "as": as_num(r["as"])},
             "options": options,
             "correct": slot,
-            "explanation": {"en": r["exp_en"], "as": as_num(r["exp_as"])},
+            "explanation": {"en": exp_en, "as": as_num(exp_as)},
+            "source": source_for(leaf, kind),
+            "difficulty": "hard",
+            "tags": [leaf, kind],
+            "_kind": kind,
+            "_args": list(args),
         })
-        kind, args = r["verify"]
         verify_items.append({"id": qid, "kind": kind, "args": args, "answer": r["correct"]})
 
     if len(questions) < target:

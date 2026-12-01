@@ -122,6 +122,49 @@ combo questions never moved the homepage hero count even after a rebuild.
 - Result on 29 Nov 2026: hero `96,861` questions / `968` topics / `21` PDFs.
   `node tools/sync-home-hero-count.js --check` reports no drift.
 
+## Session record — 1 Dec 2026 hard rebuild, next four maths topics
+
+Owner asked for the next four Elementary Mathematics topics at hard level:
+`percentage`, `profit-loss`, `discount`, `simple-compound-interest`. Each bank
+now has **120 items covering 20 question types x 6 parameter variants**, at
+least one variant per type, so a single template cannot dominate a topic.
+
+- Builders: `tools/gen-combo-percentage.py`, `tools/gen-combo-profit-loss.py`,
+  `tools/gen-combo-discount.py`, `tools/gen-combo-interest.py`.
+- Each item stores `difficulty: "hard"`, `tags: [leaf, kind]`, `_kind`,
+  `_args`, and a Wikipedia `source` URL. Source coverage is 120/120 in every
+  bank: Percentage, Profit and loss, Discounting, Interest, Simple interest and
+  Compound interest. All six URLs return HTTP 200 on a GET request.
+- `tools/combo_bank.py` now writes the source, difficulty and tags, and tolerates
+  a missing bank file when a topic is generated for the first time.
+- Gate results on 1 Dec 2026:
+  - `python3 tools/verify-combo-maths.py percentage` -> 120/120, `OK`
+  - `python3 tools/verify-combo-maths.py profit-loss` -> 120/120, `OK`
+  - `python3 tools/verify-combo-maths.py discount` -> 120/120, `OK`
+  - `python3 tools/verify-combo-maths.py simple-compound-interest` -> 120/120, `OK`
+  - `python3 tools/audit-combo-banks.py percentage profit-loss discount
+    simple-compound-interest --all-data --near` -> `checked 480 items in 4
+    bank(s)` / `OK`; same-number near-duplicates >= 0.90: 0.
+  - `node tools/balance-answer-keys.js --check` -> 0 skewed topics;
+    key spread 30/30/30/30 in each bank.
+  - `python3 tools/render-combo-qa.py --check` -> `drift: 0`.
+  - `node tools/check-topic-notes.js` -> 176 topics, 0 problems.
+  - `node tools/seo-audit.js` -> thin 0, sitemap alt drift 0, sitemap alt miss 0.
+- Study notes were added to all eight pages (EN + `/as/`). Each language clears
+  the 1300-word floor: percentage 1571/1327, profit-loss 1517/1328, discount
+  1511/1314, simple-compound-interest 1619/1344.
+- First items were hand-solved: 17% of 1360 = 231.2; Rs 1240 -> Rs 1513 gives
+  profit 1365/62%; 17% off Rs 1240 gives Rs 1029.20; SI on Rs 6400 at 9% for
+  3 years is Rs 1728.
+
+### Owner rule reaffirmed 1 Dec 2026
+
+Every question's answer and explanation must be correct. Check Wikipedia first
+and store the exact article URL in the item's `source` field. If Wikipedia has
+no usable article, check a second authoritative source; only then use our own
+worked data. Never ship a guessed answer. Re-run the verification and audit
+after every regeneration, option shuffle or hard-level rewrite.
+
 ## Web Push notifications — how the pieces fit
 
 The header bell shows the same items as the browser notifications, so there is

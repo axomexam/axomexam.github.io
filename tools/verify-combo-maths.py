@@ -509,6 +509,11 @@ def v_pct_successive(a):
     return pct_str(Fraction((100 + p) * (100 + q) - 10000, 100))
 
 
+def v_pct_successive_dec(a):
+    p, q = a
+    return pct_str(Fraction(10000 - (100 - p) * (100 - q), 100))
+
+
 def v_pct_rev_inc(a):
     v, p = a
     return num_str(Fraction(v * 100, 100 + p))
@@ -2295,6 +2300,7 @@ REGISTRY = {
     "pct_dec": v_pct_dec,
     "pct_change": v_pct_change,
     "pct_successive": v_pct_successive,
+    "pct_successive_dec": v_pct_successive_dec,
     "pct_rev_inc": v_pct_rev_inc,
     "pct_rev_dec": v_pct_rev_dec,
     "pct_chain": v_pct_chain,

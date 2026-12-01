@@ -30,7 +30,9 @@ algebra-data-interpretation}/question-001.json`.
 Result: **2,280/2,280 items recomputed and matched** — 480 hard items in the
 first four banks by `verify-hard-maths.py`, and 1,800 items in the other fifteen
 banks by `verify-combo-maths.py`.
-The nineteen pre-existing sample items (001 in each bank) were checked by hand:
+The original nineteen sample items were checked by hand before the hard
+rebuilds; the first items of the rebuilt banks are re-checked in the session
+records below. Values included:
 LCM(12,18) = 36; 3/8 = 0.375; √1764 = 42; 2³ x 2⁴ = 2⁷ = 128; 15% of 240 = 36;
 Rs 500 -> Rs 575 gives 15% profit; 25% off Rs 800 gives Rs 600; SI on Rs 5,000
 at 9% for 3 years = Rs 1,350; Rs 1,200 in 2:3 gives B = Rs 720; Rs 10,000:15,000
@@ -166,6 +168,51 @@ python3 tools/verify-combo-maths.py          # all nineteen banks
 python3 tools/verify-combo-maths.py percentage  # one bank
 python3 tools/audit-combo-banks.py --all-data --near  # options, explanations, duplicates
 ```
+
+## Hard rebuild — percentage, profit-loss, discount, simple-compound-interest (1 Dec 2026)
+
+The owner asked for the next four Elementary Mathematics topics at hard level.
+Each now has **20 question types x 6 parameter variants = 120 items**. This is
+deliberately broader than one template per topic: the banks cover direct
+percentage, reverse percentage, successive change, commodity consumption,
+mixture percentages, exam pass marks and population; cost/selling price,
+markup, false weight, two-article loss, dishonest dealer and overheads; marked
+price, successive discounts, buy-x-get-y, tax, break-even and equivalent
+discount; simple interest, amount, rate, time, doubling/tripling, CI-SI
+difference for two and three years, half-yearly and quarterly compounding,
+depreciation, growth, two-rate compounding and principal/rate/time from amount.
+
+- Builders: `tools/gen-combo-percentage.py`,
+  `tools/gen-combo-profit-loss.py`, `tools/gen-combo-discount.py`,
+  `tools/gen-combo-interest.py`.
+- Each item has `difficulty: "hard"`, `tags: [leaf, kind]`, `_kind`, `_args`,
+  and a Wikipedia `source` URL.
+- Source coverage: 120/120 in each bank. URLs used:
+  `Percentage`, `Profit_and_loss`, `Discounting`, `Interest`,
+  `Simple_interest`, `Compound_interest`. All six returned HTTP 200.
+- Wikipedia defines the concepts and the governing rules. For each item the
+  numeric key was recomputed independently from the stem by
+  `tools/verify-combo-maths.py`; the article supports the rule, while the
+  arithmetic is checked by the verifier, not copied from Wikipedia.
+- Gate results:
+  - `python3 tools/verify-combo-maths.py percentage` -> 120/120, `OK`
+  - `python3 tools/verify-combo-maths.py profit-loss` -> 120/120, `OK`
+  - `python3 tools/verify-combo-maths.py discount` -> 120/120, `OK`
+  - `python3 tools/verify-combo-maths.py simple-compound-interest` -> 120/120, `OK`
+  - `python3 tools/audit-combo-banks.py percentage profit-loss discount
+    simple-compound-interest --all-data --near` -> `checked 480 items in 4
+    bank(s)` / `OK`; same-number near-duplicates >= 0.90: 0.
+  - `node tools/balance-answer-keys.js --check` -> 0 skewed topics; key spread
+    30/30/30/30 in each bank.
+  - `python3 tools/render-combo-qa.py --check` -> `drift: 0`.
+  - `node tools/check-topic-notes.js` -> 176 topics, 0 problems.
+  - `node tools/seo-audit.js` -> thin 0, sitemap alt drift 0, sitemap alt miss 0.
+- Study notes added to EN and `/as/` pages. Word counts EN/AS: percentage
+  1571/1327; profit-loss 1517/1328; discount 1511/1314;
+  simple-compound-interest 1619/1344.
+- Sample hand-checks: 17% of 1360 = 231.2; Rs 1240 -> Rs 1513 gives profit
+  1365/62% (about 22.02%); 17% off Rs 1240 gives Rs 1029.20; SI on Rs 6400 at
+  9% for 3 years is Rs 1728.
 
 ## Hard-first ordering (29 Nov 2026)
 
