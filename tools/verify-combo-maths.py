@@ -1627,7 +1627,7 @@ def v_age_percent(a):
 
 def v_age_years_since(a):
     k, m, son = a
-    return num_str(Fraction(son * (k - m), m - 1))
+    return num_str(Fraction(son * (m - k), m - 1))
 
 
 def v_age_sum_ratio_diff(a):

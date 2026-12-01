@@ -150,6 +150,19 @@ def source_for(leaf, kind):
                     "work_wages_daily", "work_wages_three", "work_wages_three_c"}:
             return "https://en.wikipedia.org/wiki/Wage"
         return "https://en.wikipedia.org/wiki/Work_(human_activity)"
+    if leaf == "pipes-cisterns":
+        return "https://en.wikipedia.org/wiki/Cistern"
+    if leaf == "time-speed-distance":
+        if kind in {"tsd_opposite", "tsd_same", "tsd_speed_ratio",
+                    "tsd_overtake", "tsd_circular"}:
+            return "https://en.wikipedia.org/wiki/Relative_velocity"
+        return "https://en.wikipedia.org/wiki/Speed"
+    if leaf == "boats-streams":
+        if kind in {"boat_time_ratio", "boat_distance_ratio"}:
+            return "https://en.wikipedia.org/wiki/Relative_velocity"
+        return "https://en.wikipedia.org/wiki/Boat"
+    if leaf == "problems-on-ages":
+        return "https://en.wikipedia.org/wiki/Elementary_algebra"
     return SOURCE_BY_LEAF.get(leaf, "https://en.wikipedia.org/wiki/Percentage")
 
 

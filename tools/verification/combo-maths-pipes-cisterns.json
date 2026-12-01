@@ -3,494 +3,487 @@
  "target": 120,
  "items": [
   {
+   "id": "pipes-cisterns-001",
+   "kind": "pipe_empty",
+   "args": [
+    18,
+    30
+   ],
+   "answer": "45"
+  },
+  {
    "id": "pipes-cisterns-002",
    "kind": "pipe_empty",
    "args": [
-    10,
-    15
+    24,
+    40
    ],
-   "answer": "30"
+   "answer": "60"
   },
   {
    "id": "pipes-cisterns-003",
    "kind": "pipe_empty",
    "args": [
-    8,
-    12
+    30,
+    50
    ],
-   "answer": "24"
+   "answer": "75"
   },
   {
    "id": "pipes-cisterns-004",
    "kind": "pipe_empty",
    "args": [
-    6,
-    10
+    36,
+    54
    ],
-   "answer": "15"
+   "answer": "108"
   },
   {
    "id": "pipes-cisterns-005",
    "kind": "pipe_empty",
    "args": [
-    15,
-    25
+    40,
+    72
    ],
-   "answer": "37.5"
+   "answer": "90"
   },
   {
    "id": "pipes-cisterns-006",
    "kind": "pipe_empty",
    "args": [
-    9,
-    12
+    45,
+    90
    ],
-   "answer": "36"
+   "answer": "90"
   },
   {
    "id": "pipes-cisterns-007",
    "kind": "pipe_fill_together",
    "args": [
-    6,
-    12
+    28,
+    42
    ],
-   "answer": "4"
+   "answer": "16.8"
   },
   {
    "id": "pipes-cisterns-008",
    "kind": "pipe_fill_together",
    "args": [
-    10,
-    15
+    36,
+    45
    ],
-   "answer": "6"
+   "answer": "20"
   },
   {
    "id": "pipes-cisterns-009",
    "kind": "pipe_fill_together",
    "args": [
-    12,
-    18
+    48,
+    80
    ],
-   "answer": "7.2"
+   "answer": "30"
   },
   {
    "id": "pipes-cisterns-010",
    "kind": "pipe_fill_together",
    "args": [
-    8,
-    24
+    54,
+    90
    ],
-   "answer": "6"
+   "answer": "33.75"
   },
   {
    "id": "pipes-cisterns-011",
    "kind": "pipe_fill_together",
    "args": [
-    15,
-    20
+    60,
+    120
    ],
-   "answer": "60/7"
+   "answer": "40"
   },
   {
    "id": "pipes-cisterns-012",
    "kind": "pipe_fill_together",
    "args": [
-    9,
-    18
+    72,
+    120
    ],
-   "answer": "6"
+   "answer": "45"
   },
   {
    "id": "pipes-cisterns-013",
    "kind": "pipe_three_fill",
    "args": [
-    10,
-    15,
-    30
+    24,
+    36,
+    72
    ],
-   "answer": "5"
+   "answer": "12"
   },
   {
    "id": "pipes-cisterns-014",
    "kind": "pipe_three_fill",
    "args": [
-    12,
-    18,
-    36
+    30,
+    45,
+    90
    ],
-   "answer": "6"
+   "answer": "15"
   },
   {
    "id": "pipes-cisterns-015",
    "kind": "pipe_three_fill",
    "args": [
-    20,
-    30,
-    60
+    36,
+    54,
+    108
    ],
-   "answer": "10"
+   "answer": "18"
   },
   {
    "id": "pipes-cisterns-016",
    "kind": "pipe_three_fill",
    "args": [
-    12,
-    24,
-    24
+    28,
+    42,
+    84
    ],
-   "answer": "6"
+   "answer": "14"
   },
   {
    "id": "pipes-cisterns-017",
    "kind": "pipe_three_fill",
    "args": [
-    18,
-    36,
-    36
+    40,
+    60,
+    120
    ],
-   "answer": "9"
+   "answer": "20"
   },
   {
    "id": "pipes-cisterns-018",
    "kind": "pipe_three_fill",
    "args": [
-    15,
-    30,
-    30
+    45,
+    60,
+    180
    ],
-   "answer": "7.5"
+   "answer": "22.5"
   },
   {
    "id": "pipes-cisterns-019",
    "kind": "pipe_two_fill_one_drain",
    "args": [
-    10,
-    15,
-    30
+    20,
+    30,
+    60
    ],
-   "answer": "7.5"
+   "answer": "15"
   },
   {
    "id": "pipes-cisterns-020",
    "kind": "pipe_two_fill_one_drain",
    "args": [
-    12,
-    18,
-    36
+    24,
+    36,
+    72
    ],
-   "answer": "9"
+   "answer": "18"
   },
   {
    "id": "pipes-cisterns-021",
    "kind": "pipe_two_fill_one_drain",
    "args": [
-    8,
-    24,
-    12
+    30,
+    45,
+    90
    ],
-   "answer": "12"
+   "answer": "22.5"
   },
   {
    "id": "pipes-cisterns-022",
    "kind": "pipe_two_fill_one_drain",
    "args": [
-    6,
-    12,
-    24
+    36,
+    54,
+    108
    ],
-   "answer": "4.8"
+   "answer": "27"
   },
   {
    "id": "pipes-cisterns-023",
    "kind": "pipe_two_fill_one_drain",
    "args": [
-    15,
-    20,
-    60
+    40,
+    60,
+    120
    ],
-   "answer": "10"
+   "answer": "30"
   },
   {
    "id": "pipes-cisterns-024",
    "kind": "pipe_two_fill_one_drain",
    "args": [
-    9,
-    18,
-    36
+    45,
+    60,
+    180
    ],
-   "answer": "7.2"
+   "answer": "30"
   },
   {
    "id": "pipes-cisterns-025",
    "kind": "pipe_remaining",
    "args": [
-    10,
-    15,
-    2
+    20,
+    30,
+    5
    ],
-   "answer": "6.8"
+   "answer": "14"
   },
   {
    "id": "pipes-cisterns-026",
    "kind": "pipe_remaining",
    "args": [
-    12,
-    18,
-    3
+    24,
+    36,
+    6
    ],
-   "answer": "8.4"
+   "answer": "16.8"
   },
   {
    "id": "pipes-cisterns-027",
    "kind": "pipe_remaining",
    "args": [
-    8,
-    12,
-    2
+    30,
+    45,
+    10
    ],
-   "answer": "5.6"
+   "answer": "22"
   },
   {
    "id": "pipes-cisterns-028",
    "kind": "pipe_remaining",
    "args": [
-    15,
-    20,
-    5
+    36,
+    54,
+    9
    ],
-   "answer": "75/7"
+   "answer": "25.2"
   },
   {
    "id": "pipes-cisterns-029",
    "kind": "pipe_remaining",
    "args": [
-    6,
-    9,
-    2
+    40,
+    60,
+    10
    ],
-   "answer": "4.4"
+   "answer": "28"
   },
   {
    "id": "pipes-cisterns-030",
    "kind": "pipe_remaining",
    "args": [
-    20,
-    30,
-    4
+    45,
+    90,
+    15
    ],
-   "answer": "13.6"
+   "answer": "35"
   },
   {
    "id": "pipes-cisterns-031",
    "kind": "pipe_leave",
    "args": [
-    10,
-    15,
-    3
+    20,
+    30,
+    8
    ],
-   "answer": "10.5"
+   "answer": "18"
   },
   {
    "id": "pipes-cisterns-032",
    "kind": "pipe_leave",
    "args": [
-    12,
-    18,
-    4
+    24,
+    36,
+    9
    ],
-   "answer": "12"
+   "answer": "22.5"
   },
   {
    "id": "pipes-cisterns-033",
    "kind": "pipe_leave",
    "args": [
-    8,
-    12,
-    2
+    30,
+    45,
+    12
    ],
-   "answer": "9"
+   "answer": "27"
   },
   {
    "id": "pipes-cisterns-034",
    "kind": "pipe_leave",
    "args": [
-    15,
-    20,
-    5
+    36,
+    54,
+    12
    ],
-   "answer": "40/3"
+   "answer": "36"
   },
   {
    "id": "pipes-cisterns-035",
    "kind": "pipe_leave",
    "args": [
-    6,
-    9,
-    2
+    40,
+    60,
+    15
    ],
-   "answer": "6"
+   "answer": "37.5"
   },
   {
    "id": "pipes-cisterns-036",
    "kind": "pipe_leave",
    "args": [
-    20,
-    30,
-    6
+    45,
+    90,
+    18
    ],
-   "answer": "21"
+   "answer": "54"
   },
   {
    "id": "pipes-cisterns-037",
    "kind": "pipe_capacity",
    "args": [
-    120,
-    15
+    500,
+    30
    ],
-   "answer": "8"
+   "answer": "50/3"
   },
   {
    "id": "pipes-cisterns-038",
    "kind": "pipe_capacity",
    "args": [
-    200,
-    25
+    720,
+    45
    ],
-   "answer": "8"
+   "answer": "16"
   },
   {
    "id": "pipes-cisterns-039",
    "kind": "pipe_capacity",
    "args": [
-    360,
-    18
+    840,
+    48
    ],
-   "answer": "20"
+   "answer": "17.5"
   },
   {
    "id": "pipes-cisterns-040",
    "kind": "pipe_capacity",
    "args": [
-    500,
-    20
+    960,
+    54
    ],
-   "answer": "25"
+   "answer": "160/9"
   },
   {
    "id": "pipes-cisterns-041",
    "kind": "pipe_capacity",
    "args": [
-    750,
-    30
+    1080,
+    60
    ],
-   "answer": "25"
+   "answer": "18"
   },
   {
    "id": "pipes-cisterns-042",
    "kind": "pipe_capacity",
    "args": [
-    900,
-    45
+    1200,
+    75
    ],
-   "answer": "20"
+   "answer": "16"
   },
   {
    "id": "pipes-cisterns-043",
    "kind": "pipe_efficiency",
    "args": [
     2,
-    6
+    18
    ],
-   "answer": "9"
+   "answer": "27"
   },
   {
    "id": "pipes-cisterns-044",
    "kind": "pipe_efficiency",
    "args": [
     3,
-    12
+    24
    ],
-   "answer": "16"
+   "answer": "32"
   },
   {
    "id": "pipes-cisterns-045",
    "kind": "pipe_efficiency",
    "args": [
     4,
-    10
+    30
    ],
-   "answer": "12.5"
+   "answer": "37.5"
   },
   {
    "id": "pipes-cisterns-046",
    "kind": "pipe_efficiency",
    "args": [
     5,
-    12
+    36
    ],
-   "answer": "14.4"
+   "answer": "43.2"
   },
   {
    "id": "pipes-cisterns-047",
    "kind": "pipe_efficiency",
    "args": [
-    2,
-    15
+    6,
+    42
    ],
-   "answer": "22.5"
+   "answer": "49"
   },
   {
    "id": "pipes-cisterns-048",
    "kind": "pipe_efficiency",
    "args": [
-    5,
-    15
+    8,
+    45
    ],
-   "answer": "18"
+   "answer": "50.625"
   },
   {
    "id": "pipes-cisterns-049",
    "kind": "pipe_half",
    "args": [
-    8
+    18
    ],
-   "answer": "4"
+   "answer": "9"
   },
   {
    "id": "pipes-cisterns-050",
    "kind": "pipe_half",
    "args": [
-    10
+    22
    ],
-   "answer": "5"
+   "answer": "11"
   },
   {
    "id": "pipes-cisterns-051",
    "kind": "pipe_half",
    "args": [
-    12
+    26
    ],
-   "answer": "6"
+   "answer": "13"
   },
   {
    "id": "pipes-cisterns-052",
-   "kind": "pipe_half",
-   "args": [
-    15
-   ],
-   "answer": "7.5"
-  },
-  {
-   "id": "pipes-cisterns-053",
-   "kind": "pipe_half",
-   "args": [
-    20
-   ],
-   "answer": "10"
-  },
-  {
-   "id": "pipes-cisterns-054",
    "kind": "pipe_half",
    "args": [
     30
@@ -498,80 +491,96 @@
    "answer": "15"
   },
   {
+   "id": "pipes-cisterns-053",
+   "kind": "pipe_half",
+   "args": [
+    34
+   ],
+   "answer": "17"
+  },
+  {
+   "id": "pipes-cisterns-054",
+   "kind": "pipe_half",
+   "args": [
+    38
+   ],
+   "answer": "19"
+  },
+  {
    "id": "pipes-cisterns-055",
    "kind": "pipe_two_drains",
    "args": [
-    10,
-    30,
-    60
+    12,
+    36,
+    72
    ],
-   "answer": "20"
+   "answer": "24"
   },
   {
    "id": "pipes-cisterns-056",
    "kind": "pipe_two_drains",
    "args": [
-    12,
-    24,
-    48
+    15,
+    45,
+    90
    ],
-   "answer": "48"
+   "answer": "30"
   },
   {
    "id": "pipes-cisterns-057",
    "kind": "pipe_two_drains",
    "args": [
-    8,
-    24,
-    24
+    18,
+    54,
+    108
    ],
-   "answer": "24"
+   "answer": "36"
   },
   {
    "id": "pipes-cisterns-058",
    "kind": "pipe_two_drains",
    "args": [
-    6,
-    12,
-    24
+    20,
+    60,
+    120
    ],
-   "answer": "24"
+   "answer": "40"
   },
   {
    "id": "pipes-cisterns-059",
    "kind": "pipe_two_drains",
    "args": [
-    9,
-    18,
-    36
+    24,
+    72,
+    144
    ],
-   "answer": "36"
+   "answer": "48"
   },
   {
    "id": "pipes-cisterns-060",
    "kind": "pipe_two_drains",
    "args": [
-    15,
-    60,
-    60
+    30,
+    90,
+    180
    ],
-   "answer": "30"
+   "answer": "60"
   },
   {
    "id": "pipes-cisterns-061",
    "kind": "pipe_percent",
    "args": [
-    10,
-    4
+    20,
+    5
    ],
-   "answer": "40%"
+   "answer": "25%"
   },
   {
    "id": "pipes-cisterns-062",
    "kind": "pipe_percent",
    "args": [
-    12,
-    3
+    24,
+    6
    ],
    "answer": "25%"
   },
@@ -579,17 +588,17 @@
    "id": "pipes-cisterns-063",
    "kind": "pipe_percent",
    "args": [
-    15,
-    6
+    30,
+    8
    ],
-   "answer": "40%"
+   "answer": "80/3%"
   },
   {
    "id": "pipes-cisterns-064",
    "kind": "pipe_percent",
    "args": [
-    20,
-    5
+    36,
+    9
    ],
    "answer": "25%"
   },
@@ -597,367 +606,367 @@
    "id": "pipes-cisterns-065",
    "kind": "pipe_percent",
    "args": [
-    8,
-    2
+    40,
+    15
    ],
-   "answer": "25%"
+   "answer": "37.5%"
   },
   {
    "id": "pipes-cisterns-066",
    "kind": "pipe_percent",
    "args": [
-    30,
-    6
+    45,
+    18
    ],
-   "answer": "20%"
+   "answer": "40%"
   },
   {
    "id": "pipes-cisterns-067",
    "kind": "pipe_ratio",
    "args": [
-    12,
-    20
+    28,
+    42
    ],
-   "answer": "5:3"
+   "answer": "3:2"
   },
   {
    "id": "pipes-cisterns-068",
    "kind": "pipe_ratio",
    "args": [
-    8,
-    14
+    30,
+    50
    ],
-   "answer": "7:4"
+   "answer": "5:3"
   },
   {
    "id": "pipes-cisterns-069",
    "kind": "pipe_ratio",
    "args": [
-    6,
-    15
+    36,
+    45
    ],
-   "answer": "5:2"
+   "answer": "5:4"
   },
   {
    "id": "pipes-cisterns-070",
    "kind": "pipe_ratio",
    "args": [
-    15,
-    25
+    40,
+    72
    ],
-   "answer": "5:3"
+   "answer": "9:5"
   },
   {
    "id": "pipes-cisterns-071",
    "kind": "pipe_ratio",
    "args": [
-    20,
-    36
+    48,
+    84
    ],
-   "answer": "9:5"
+   "answer": "7:4"
   },
   {
    "id": "pipes-cisterns-072",
    "kind": "pipe_ratio",
    "args": [
-    10,
-    25
+    54,
+    90
    ],
-   "answer": "5:2"
+   "answer": "5:3"
   },
   {
    "id": "pipes-cisterns-073",
    "kind": "pipe_alternate",
    "args": [
-    10,
-    15
+    20,
+    60
    ],
-   "answer": "12"
+   "answer": "30"
   },
   {
    "id": "pipes-cisterns-074",
    "kind": "pipe_alternate",
    "args": [
-    12,
-    24
+    24,
+    72
    ],
-   "answer": "16"
+   "answer": "36"
   },
   {
    "id": "pipes-cisterns-075",
    "kind": "pipe_alternate",
    "args": [
-    6,
-    12
+    30,
+    90
    ],
-   "answer": "8"
+   "answer": "45"
   },
   {
    "id": "pipes-cisterns-076",
    "kind": "pipe_alternate",
    "args": [
-    8,
-    24
+    21,
+    42
    ],
-   "answer": "12"
+   "answer": "28"
   },
   {
    "id": "pipes-cisterns-077",
    "kind": "pipe_alternate",
    "args": [
-    9,
-    18
+    27,
+    54
    ],
-   "answer": "12"
+   "answer": "36"
   },
   {
    "id": "pipes-cisterns-078",
    "kind": "pipe_alternate",
    "args": [
-    15,
-    30
+    33,
+    66
    ],
-   "answer": "20"
+   "answer": "44"
   },
   {
    "id": "pipes-cisterns-079",
    "kind": "pipe_waste",
    "args": [
-    10,
-    15
+    20,
+    30
    ],
-   "answer": "30"
+   "answer": "60"
   },
   {
    "id": "pipes-cisterns-080",
    "kind": "pipe_waste",
    "args": [
-    12,
-    18
+    24,
+    36
    ],
-   "answer": "36"
+   "answer": "72"
   },
   {
    "id": "pipes-cisterns-081",
    "kind": "pipe_waste",
    "args": [
-    8,
-    12
+    30,
+    45
    ],
-   "answer": "24"
+   "answer": "90"
   },
   {
    "id": "pipes-cisterns-082",
    "kind": "pipe_waste",
    "args": [
-    15,
-    20
+    36,
+    60
    ],
-   "answer": "60"
+   "answer": "90"
   },
   {
    "id": "pipes-cisterns-083",
    "kind": "pipe_waste",
    "args": [
-    9,
-    12
+    40,
+    60
    ],
-   "answer": "36"
+   "answer": "120"
   },
   {
    "id": "pipes-cisterns-084",
    "kind": "pipe_waste",
    "args": [
-    20,
-    30
+    45,
+    72
    ],
-   "answer": "60"
+   "answer": "120"
   },
   {
    "id": "pipes-cisterns-085",
    "kind": "pipe_open_close",
    "args": [
-    10,
     20,
-    4
+    40,
+    6
    ],
-   "answer": "12"
+   "answer": "23"
   },
   {
    "id": "pipes-cisterns-086",
    "kind": "pipe_open_close",
    "args": [
-    12,
     24,
-    6
+    48,
+    8
    ],
-   "answer": "15"
+   "answer": "28"
   },
   {
    "id": "pipes-cisterns-087",
    "kind": "pipe_open_close",
    "args": [
-    8,
-    16,
-    2
+    30,
+    60,
+    10
    ],
-   "answer": "9"
+   "answer": "35"
   },
   {
    "id": "pipes-cisterns-088",
    "kind": "pipe_open_close",
    "args": [
-    15,
-    30,
-    5
+    36,
+    72,
+    12
    ],
-   "answer": "17.5"
+   "answer": "42"
   },
   {
    "id": "pipes-cisterns-089",
    "kind": "pipe_open_close",
    "args": [
-    6,
-    12,
-    3
+    40,
+    80,
+    10
    ],
-   "answer": "7.5"
+   "answer": "45"
   },
   {
    "id": "pipes-cisterns-090",
    "kind": "pipe_open_close",
    "args": [
-    20,
-    40,
-    8
+    45,
+    90,
+    15
    ],
-   "answer": "24"
+   "answer": "52.5"
   },
   {
    "id": "pipes-cisterns-091",
    "kind": "pipe_three_half",
    "args": [
-    10,
-    15,
-    30
+    24,
+    36,
+    72
    ],
-   "answer": "2.5"
+   "answer": "6"
   },
   {
    "id": "pipes-cisterns-092",
    "kind": "pipe_three_half",
    "args": [
-    12,
-    18,
-    36
+    30,
+    45,
+    90
    ],
-   "answer": "3"
+   "answer": "7.5"
   },
   {
    "id": "pipes-cisterns-093",
    "kind": "pipe_three_half",
    "args": [
-    20,
-    30,
-    60
+    36,
+    54,
+    108
    ],
-   "answer": "5"
+   "answer": "9"
   },
   {
    "id": "pipes-cisterns-094",
    "kind": "pipe_three_half",
    "args": [
-    12,
-    24,
-    24
+    28,
+    42,
+    84
    ],
-   "answer": "3"
+   "answer": "7"
   },
   {
    "id": "pipes-cisterns-095",
    "kind": "pipe_three_half",
    "args": [
-    18,
-    36,
-    36
+    40,
+    60,
+    120
    ],
-   "answer": "4.5"
+   "answer": "10"
   },
   {
    "id": "pipes-cisterns-096",
    "kind": "pipe_three_half",
    "args": [
-    15,
-    30,
-    30
+    45,
+    60,
+    180
    ],
-   "answer": "3.75"
+   "answer": "11.25"
   },
   {
    "id": "pipes-cisterns-097",
    "kind": "pipe_two_tanks",
    "args": [
-    100,
-    200,
-    10,
-    20
+    600,
+    900,
+    25,
+    50
    ],
-   "answer": "10"
+   "answer": "20"
   },
   {
    "id": "pipes-cisterns-098",
    "kind": "pipe_two_tanks",
    "args": [
-    150,
-    250,
-    15,
-    35
+    720,
+    1080,
+    30,
+    60
    ],
-   "answer": "8"
+   "answer": "20"
   },
   {
    "id": "pipes-cisterns-099",
    "kind": "pipe_two_tanks",
    "args": [
-    200,
-    300,
-    20,
-    40
+    800,
+    1200,
+    35,
+    65
    ],
-   "answer": "25/3"
+   "answer": "20"
   },
   {
    "id": "pipes-cisterns-100",
    "kind": "pipe_two_tanks",
    "args": [
-    120,
-    180,
-    12,
-    48
+    900,
+    1500,
+    40,
+    85
    ],
-   "answer": "5"
+   "answer": "19.2"
   },
   {
    "id": "pipes-cisterns-101",
    "kind": "pipe_two_tanks",
    "args": [
-    240,
-    360,
-    24,
-    36
+    1000,
+    1600,
+    45,
+    75
    ],
-   "answer": "10"
+   "answer": "65/3"
   },
   {
    "id": "pipes-cisterns-102",
    "kind": "pipe_two_tanks",
    "args": [
-    300,
-    450,
-    30,
-    20
+    1200,
+    1800,
+    50,
+    70
    ],
-   "answer": "15"
+   "answer": "25"
   },
   {
    "id": "pipes-cisterns-103",
@@ -1017,90 +1026,58 @@
    "id": "pipes-cisterns-109",
    "kind": "pipe_rate",
    "args": [
-    120,
+    480,
     8
    ],
-   "answer": "15"
+   "answer": "60"
   },
   {
    "id": "pipes-cisterns-110",
    "kind": "pipe_rate",
    "args": [
-    200,
-    10
+    600,
+    12
    ],
-   "answer": "20"
+   "answer": "50"
   },
   {
    "id": "pipes-cisterns-111",
    "kind": "pipe_rate",
    "args": [
-    360,
-    12
+    720,
+    9
    ],
-   "answer": "30"
+   "answer": "80"
   },
   {
    "id": "pipes-cisterns-112",
    "kind": "pipe_rate",
    "args": [
-    500,
-    20
+    900,
+    15
    ],
-   "answer": "25"
+   "answer": "60"
   },
   {
    "id": "pipes-cisterns-113",
    "kind": "pipe_rate",
    "args": [
-    750,
-    25
+    1080,
+    18
    ],
-   "answer": "30"
+   "answer": "60"
   },
   {
    "id": "pipes-cisterns-114",
    "kind": "pipe_rate",
    "args": [
-    900,
-    30
+    1260,
+    21
    ],
-   "answer": "30"
+   "answer": "60"
   },
   {
    "id": "pipes-cisterns-115",
-   "kind": "pipe_three_quarter",
-   "args": [
-    8
-   ],
-   "answer": "6"
-  },
-  {
-   "id": "pipes-cisterns-116",
-   "kind": "pipe_three_quarter",
-   "args": [
-    12
-   ],
-   "answer": "9"
-  },
-  {
-   "id": "pipes-cisterns-117",
-   "kind": "pipe_three_quarter",
-   "args": [
-    16
-   ],
-   "answer": "12"
-  },
-  {
-   "id": "pipes-cisterns-118",
-   "kind": "pipe_three_quarter",
-   "args": [
-    20
-   ],
-   "answer": "15"
-  },
-  {
-   "id": "pipes-cisterns-119",
    "kind": "pipe_three_quarter",
    "args": [
     24
@@ -1108,12 +1085,44 @@
    "answer": "18"
   },
   {
-   "id": "pipes-cisterns-120",
+   "id": "pipes-cisterns-116",
    "kind": "pipe_three_quarter",
    "args": [
     28
    ],
    "answer": "21"
+  },
+  {
+   "id": "pipes-cisterns-117",
+   "kind": "pipe_three_quarter",
+   "args": [
+    32
+   ],
+   "answer": "24"
+  },
+  {
+   "id": "pipes-cisterns-118",
+   "kind": "pipe_three_quarter",
+   "args": [
+    36
+   ],
+   "answer": "27"
+  },
+  {
+   "id": "pipes-cisterns-119",
+   "kind": "pipe_three_quarter",
+   "args": [
+    40
+   ],
+   "answer": "30"
+  },
+  {
+   "id": "pipes-cisterns-120",
+   "kind": "pipe_three_quarter",
+   "args": [
+    44
+   ],
+   "answer": "33"
   }
  ]
 }

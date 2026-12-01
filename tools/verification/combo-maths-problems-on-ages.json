@@ -3,258 +3,268 @@
  "target": 120,
  "items": [
   {
-   "id": "problems-on-ages-002",
+   "id": "problems-on-ages-001",
    "kind": "age_father_twice",
    "args": [
     5,
     2,
-    12
+    36
    ],
-   "answer": "4 years"
+   "answer": "12 years"
+  },
+  {
+   "id": "problems-on-ages-002",
+   "kind": "age_father_twice",
+   "args": [
+    6,
+    2,
+    40
+   ],
+   "answer": "10 years"
   },
   {
    "id": "problems-on-ages-003",
    "kind": "age_father_twice",
    "args": [
+    7,
     3,
-    2,
-    8
+    24
    ],
-   "answer": "8 years"
+   "answer": "12 years"
   },
   {
    "id": "problems-on-ages-004",
    "kind": "age_father_twice",
    "args": [
-    4,
+    8,
     3,
-    10
+    30
    ],
-   "answer": "20 years"
+   "answer": "12 years"
   },
   {
    "id": "problems-on-ages-005",
    "kind": "age_father_twice",
    "args": [
     6,
-    2,
-    20
+    3,
+    24
    ],
-   "answer": "5 years"
+   "answer": "16 years"
   },
   {
    "id": "problems-on-ages-006",
    "kind": "age_father_twice",
    "args": [
-    5,
-    3,
-    12
+    4,
+    2,
+    18
    ],
-   "answer": "12 years"
+   "answer": "9 years"
   },
   {
    "id": "problems-on-ages-007",
    "kind": "age_ratio_sum",
    "args": [
     3,
-    5,
-    40
+    4,
+    70
    ],
-   "answer": "15 years"
+   "answer": "30 years"
   },
   {
    "id": "problems-on-ages-008",
    "kind": "age_ratio_sum",
    "args": [
     4,
-    7,
-    55
+    5,
+    90
    ],
-   "answer": "20 years"
+   "answer": "40 years"
   },
   {
    "id": "problems-on-ages-009",
    "kind": "age_ratio_sum",
    "args": [
     5,
-    9,
-    70
+    7,
+    96
    ],
-   "answer": "25 years"
+   "answer": "40 years"
   },
   {
    "id": "problems-on-ages-010",
    "kind": "age_ratio_sum",
    "args": [
     7,
-    11,
-    90
+    9,
+    128
    ],
-   "answer": "35 years"
+   "answer": "56 years"
   },
   {
    "id": "problems-on-ages-011",
    "kind": "age_ratio_sum",
    "args": [
     8,
-    13,
-    105
+    11,
+    152
    ],
-   "answer": "40 years"
+   "answer": "64 years"
   },
   {
    "id": "problems-on-ages-012",
    "kind": "age_ratio_sum",
    "args": [
     9,
-    16,
-    125
+    13,
+    176
    ],
-   "answer": "45 years"
+   "answer": "72 years"
   },
   {
    "id": "problems-on-ages-013",
-   "kind": "age_ratio_after",
-   "args": [
-    3,
-    4,
-    4,
-    5,
-    6
-   ],
-   "answer": "24 years"
-  },
-  {
-   "id": "problems-on-ages-014",
    "kind": "age_ratio_after",
    "args": [
     5,
     7,
     7,
     9,
-    4
+    12
    ],
-   "answer": "14 years"
+   "answer": "42 years"
   },
   {
-   "id": "problems-on-ages-015",
-   "kind": "age_ratio_after",
-   "args": [
-    4,
-    5,
-    7,
-    8,
-    9
-   ],
-   "answer": "15 years"
-  },
-  {
-   "id": "problems-on-ages-016",
+   "id": "problems-on-ages-014",
    "kind": "age_ratio_after",
    "args": [
     7,
     9,
     9,
     11,
-    6
+    18
    ],
-   "answer": "27 years"
+   "answer": "81 years"
   },
   {
-   "id": "problems-on-ages-017",
+   "id": "problems-on-ages-015",
    "kind": "age_ratio_after",
    "args": [
     8,
     11,
     10,
     13,
-    8
+    12
    ],
-   "answer": "44 years"
+   "answer": "66 years"
+  },
+  {
+   "id": "problems-on-ages-016",
+   "kind": "age_ratio_after",
+   "args": [
+    5,
+    6,
+    6,
+    7,
+    12
+   ],
+   "answer": "72 years"
+  },
+  {
+   "id": "problems-on-ages-017",
+   "kind": "age_ratio_after",
+   "args": [
+    4,
+    5,
+    7,
+    8,
+    18
+   ],
+   "answer": "30 years"
   },
   {
    "id": "problems-on-ages-018",
    "kind": "age_ratio_after",
    "args": [
+    6,
+    7,
     9,
-    13,
-    12,
-    17,
-    3
+    10,
+    24
    ],
-   "answer": "65 years"
+   "answer": "56 years"
   },
   {
    "id": "problems-on-ages-019",
    "kind": "age_ratio_before",
    "args": [
-    3,
-    4,
+    5,
+    7,
     2,
     3,
-    6
+    14
    ],
-   "answer": "24 years"
+   "answer": "98 years"
   },
   {
    "id": "problems-on-ages-020",
    "kind": "age_ratio_before",
    "args": [
-    5,
     7,
-    2,
+    9,
     3,
-    4
+    4,
+    10
    ],
-   "answer": "28 years"
+   "answer": "90 years"
   },
   {
    "id": "problems-on-ages-021",
    "kind": "age_ratio_before",
    "args": [
+    6,
+    8,
+    5,
     7,
-    9,
-    3,
-    4,
-    6
+    12
    ],
-   "answer": "54 years"
+   "answer": "96 years"
   },
   {
    "id": "problems-on-ages-022",
    "kind": "age_ratio_before",
    "args": [
-    4,
+    10,
+    13,
     5,
-    3,
-    4,
-    8
+    7,
+    15
    ],
-   "answer": "40 years"
+   "answer": "78 years"
   },
   {
    "id": "problems-on-ages-023",
    "kind": "age_ratio_before",
    "args": [
-    2,
-    3,
-    1,
-    2,
-    5
+    6,
+    7,
+    4,
+    5,
+    12
    ],
-   "answer": "15 years"
+   "answer": "42 years"
   },
   {
    "id": "problems-on-ages-024",
    "kind": "age_ratio_before",
    "args": [
-    9,
-    13,
-    4,
-    6,
-    9
+    8,
+    11,
+    5,
+    7,
+    4
    ],
-   "answer": "117 years"
+   "answer": "88 years"
   },
   {
    "id": "problems-on-ages-025",
@@ -262,9 +272,9 @@
    "args": [
     3,
     5,
-    10
+    20
    ],
-   "answer": "25 years"
+   "answer": "50 years"
   },
   {
    "id": "problems-on-ages-026",
@@ -272,9 +282,9 @@
    "args": [
     4,
     7,
-    12
+    24
    ],
-   "answer": "28 years"
+   "answer": "56 years"
   },
   {
    "id": "problems-on-ages-027",
@@ -282,9 +292,9 @@
    "args": [
     5,
     9,
-    16
+    32
    ],
-   "answer": "36 years"
+   "answer": "72 years"
   },
   {
    "id": "problems-on-ages-028",
@@ -292,9 +302,9 @@
    "args": [
     7,
     11,
-    16
+    36
    ],
-   "answer": "44 years"
+   "answer": "99 years"
   },
   {
    "id": "problems-on-ages-029",
@@ -302,9 +312,9 @@
    "args": [
     8,
     13,
-    25
+    30
    ],
-   "answer": "65 years"
+   "answer": "78 years"
   },
   {
    "id": "problems-on-ages-030",
@@ -320,55 +330,55 @@
    "id": "problems-on-ages-031",
    "kind": "age_sum_diff",
    "args": [
-    40,
-    10
+    62,
+    12
    ],
-   "answer": "25 years"
+   "answer": "37 years"
   },
   {
    "id": "problems-on-ages-032",
    "kind": "age_sum_diff",
    "args": [
-    50,
+    70,
     14
    ],
-   "answer": "32 years"
+   "answer": "42 years"
   },
   {
    "id": "problems-on-ages-033",
    "kind": "age_sum_diff",
    "args": [
-    60,
-    18
+    80,
+    20
    ],
-   "answer": "39 years"
+   "answer": "50 years"
   },
   {
    "id": "problems-on-ages-034",
    "kind": "age_sum_diff",
    "args": [
-    70,
-    20
+    90,
+    26
    ],
-   "answer": "45 years"
+   "answer": "58 years"
   },
   {
    "id": "problems-on-ages-035",
    "kind": "age_sum_diff",
    "args": [
-    80,
-    24
+    100,
+    30
    ],
-   "answer": "52 years"
+   "answer": "65 years"
   },
   {
    "id": "problems-on-ages-036",
    "kind": "age_sum_diff",
    "args": [
-    90,
-    30
+    120,
+    40
    ],
-   "answer": "60 years"
+   "answer": "80 years"
   },
   {
    "id": "problems-on-ages-037",
@@ -377,9 +387,9 @@
     2,
     3,
     5,
-    50
+    100
    ],
-   "answer": "15 years"
+   "answer": "30 years"
   },
   {
    "id": "problems-on-ages-038",
@@ -388,9 +398,9 @@
     3,
     4,
     5,
-    60
+    120
    ],
-   "answer": "20 years"
+   "answer": "40 years"
   },
   {
    "id": "problems-on-ages-039",
@@ -399,9 +409,9 @@
     4,
     5,
     7,
-    80
+    160
    ],
-   "answer": "25 years"
+   "answer": "50 years"
   },
   {
    "id": "problems-on-ages-040",
@@ -410,9 +420,9 @@
     5,
     7,
     9,
-    105
+    210
    ],
-   "answer": "35 years"
+   "answer": "70 years"
   },
   {
    "id": "problems-on-ages-041",
@@ -421,9 +431,9 @@
     6,
     7,
     11,
-    120
+    240
    ],
-   "answer": "35 years"
+   "answer": "70 years"
   },
   {
    "id": "problems-on-ages-042",
@@ -432,49 +442,49 @@
     7,
     9,
     13,
-    145
+    290
    ],
-   "answer": "45 years"
+   "answer": "90 years"
   },
   {
    "id": "problems-on-ages-043",
    "kind": "age_average",
    "args": [
-    20,
+    32,
     3,
     5
    ],
-   "answer": "15 years"
+   "answer": "24 years"
   },
   {
    "id": "problems-on-ages-044",
    "kind": "age_average",
    "args": [
-    22,
+    33,
     4,
     7
    ],
-   "answer": "16 years"
+   "answer": "24 years"
   },
   {
    "id": "problems-on-ages-045",
    "kind": "age_average",
    "args": [
-    30,
+    36,
     5,
     7
    ],
-   "answer": "25 years"
+   "answer": "30 years"
   },
   {
    "id": "problems-on-ages-046",
    "kind": "age_average",
    "args": [
-    32,
+    40,
     7,
     9
    ],
-   "answer": "28 years"
+   "answer": "35 years"
   },
   {
    "id": "problems-on-ages-047",
@@ -501,18 +511,18 @@
    "kind": "age_father_sum",
    "args": [
     4,
-    50
+    60
    ],
-   "answer": "10 years"
+   "answer": "12 years"
   },
   {
    "id": "problems-on-ages-050",
    "kind": "age_father_sum",
    "args": [
     3,
-    60
+    80
    ],
-   "answer": "15 years"
+   "answer": "20 years"
   },
   {
    "id": "problems-on-ages-051",
@@ -546,9 +556,9 @@
    "kind": "age_father_sum",
    "args": [
     2,
-    60
+    90
    ],
-   "answer": "20 years"
+   "answer": "30 years"
   },
   {
    "id": "problems-on-ages-055",
@@ -565,10 +575,10 @@
    "kind": "age_mother_daughter",
    "args": [
     3,
-    70,
+    80,
     10
    ],
-   "answer": "12.5 years"
+   "answer": "15 years"
   },
   {
    "id": "problems-on-ages-057",
@@ -595,10 +605,10 @@
    "kind": "age_mother_daughter",
    "args": [
     2,
-    50,
+    70,
     5
    ],
-   "answer": "40/3 years"
+   "answer": "20 years"
   },
   {
    "id": "problems-on-ages-060",
@@ -614,81 +624,81 @@
    "id": "problems-on-ages-061",
    "kind": "age_ratio_change",
    "args": [
-    3,
-    4,
     4,
     5,
-    6
+    5,
+    6,
+    10
    ],
-   "answer": "42 years"
+   "answer": "90 years"
   },
   {
    "id": "problems-on-ages-062",
    "kind": "age_ratio_change",
    "args": [
     5,
-    7,
-    7,
+    8,
+    6,
     9,
-    4
+    5
    ],
-   "answer": "24 years"
+   "answer": "65 years"
   },
   {
    "id": "problems-on-ages-063",
    "kind": "age_ratio_change",
    "args": [
-    4,
-    5,
-    7,
+    6,
+    9,
     8,
-    9
+    11,
+    20
    ],
-   "answer": "27 years"
+   "answer": "150 years"
   },
   {
    "id": "problems-on-ages-064",
    "kind": "age_ratio_change",
    "args": [
     7,
+    10,
     9,
-    9,
-    11,
-    6
+    12,
+    12
    ],
-   "answer": "48 years"
+   "answer": "102 years"
   },
   {
    "id": "problems-on-ages-065",
    "kind": "age_ratio_change",
    "args": [
     8,
-    11,
-    10,
     13,
-    8
+    10,
+    15,
+    10
    ],
-   "answer": "76 years"
+   "answer": "105 years"
   },
   {
    "id": "problems-on-ages-066",
    "kind": "age_ratio_change",
    "args": [
     9,
-    13,
-    12,
-    17,
-    3
+    14,
+    11,
+    16,
+    8
    ],
-   "answer": "110 years"
+   "answer": "92 years"
   },
   {
    "id": "problems-on-ages-067",
    "kind": "age_years_ago",
    "args": [
-    4,
-    5,
-    10
+    2,
+    3,
+    20
    ],
    "answer": "40 years"
   },
@@ -697,518 +707,518 @@
    "kind": "age_years_ago",
    "args": [
     3,
-    4,
-    12
+    5,
+    10
    ],
-   "answer": "36 years"
+   "answer": "20 years"
   },
   {
    "id": "problems-on-ages-069",
    "kind": "age_years_ago",
    "args": [
-    5,
+    4,
     6,
-    20
+    10
    ],
-   "answer": "100 years"
+   "answer": "25 years"
   },
   {
    "id": "problems-on-ages-070",
    "kind": "age_years_ago",
    "args": [
     2,
-    3,
-    10
+    4,
+    12
    ],
-   "answer": "20 years"
+   "answer": "18 years"
   },
   {
    "id": "problems-on-ages-071",
    "kind": "age_years_ago",
    "args": [
+    3,
     6,
-    7,
-    30
+    15
    ],
-   "answer": "180 years"
+   "answer": "25 years"
   },
   {
    "id": "problems-on-ages-072",
    "kind": "age_years_ago",
    "args": [
+    3,
     4,
-    6,
-    10
+    9
    ],
-   "answer": "25 years"
+   "answer": "27 years"
   },
   {
    "id": "problems-on-ages-073",
    "kind": "age_future_sum",
    "args": [
-    40,
+    60,
     5
    ],
-   "answer": "50 years"
+   "answer": "70 years"
   },
   {
    "id": "problems-on-ages-074",
    "kind": "age_future_sum",
    "args": [
-    50,
+    70,
     10
    ],
-   "answer": "70 years"
+   "answer": "90 years"
   },
   {
    "id": "problems-on-ages-075",
    "kind": "age_future_sum",
    "args": [
-    60,
+    80,
     15
    ],
-   "answer": "90 years"
+   "answer": "110 years"
   },
   {
    "id": "problems-on-ages-076",
    "kind": "age_future_sum",
    "args": [
-    70,
+    90,
     20
    ],
-   "answer": "110 years"
+   "answer": "130 years"
   },
   {
    "id": "problems-on-ages-077",
    "kind": "age_future_sum",
    "args": [
-    80,
+    100,
     25
    ],
-   "answer": "130 years"
+   "answer": "150 years"
   },
   {
    "id": "problems-on-ages-078",
    "kind": "age_future_sum",
    "args": [
-    90,
+    120,
     30
    ],
-   "answer": "150 years"
+   "answer": "180 years"
   },
   {
    "id": "problems-on-ages-079",
    "kind": "age_ratio_after_sum",
    "args": [
-    2,
     3,
-    50,
+    5,
+    84,
     10
    ],
-   "answer": "12 years"
+   "answer": "24 years"
   },
   {
    "id": "problems-on-ages-080",
    "kind": "age_ratio_after_sum",
    "args": [
-    3,
     5,
-    48,
-    8
+    7,
+    102,
+    15
    ],
-   "answer": "12 years"
+   "answer": "30 years"
   },
   {
    "id": "problems-on-ages-081",
    "kind": "age_ratio_after_sum",
    "args": [
-    4,
-    5,
-    54,
-    9
+    7,
+    9,
+    136,
+    20
    ],
-   "answer": "16 years"
+   "answer": "42 years"
   },
   {
    "id": "problems-on-ages-082",
    "kind": "age_ratio_after_sum",
    "args": [
-    5,
-    7,
-    60,
-    12
+    8,
+    11,
+    154,
+    20
    ],
-   "answer": "15 years"
+   "answer": "48 years"
   },
   {
    "id": "problems-on-ages-083",
    "kind": "age_ratio_after_sum",
    "args": [
-    7,
     9,
-    80,
-    16
+    13,
+    182,
+    25
    ],
-   "answer": "21 years"
+   "answer": "54 years"
   },
   {
    "id": "problems-on-ages-084",
    "kind": "age_ratio_after_sum",
    "args": [
-    3,
-    4,
-    49,
-    7
+    11,
+    15,
+    216,
+    30
    ],
-   "answer": "15 years"
+   "answer": "66 years"
   },
   {
    "id": "problems-on-ages-085",
    "kind": "age_father_after",
    "args": [
     4,
-    50,
+    90,
     10
    ],
-   "answer": "10 years"
+   "answer": "20 years"
   },
   {
    "id": "problems-on-ages-086",
    "kind": "age_father_after",
    "args": [
     3,
-    60,
+    120,
     15
    ],
-   "answer": "15 years"
+   "answer": "35 years"
   },
   {
    "id": "problems-on-ages-087",
    "kind": "age_father_after",
    "args": [
     5,
-    70,
+    150,
     10
    ],
-   "answer": "12 years"
+   "answer": "28 years"
   },
   {
    "id": "problems-on-ages-088",
    "kind": "age_father_after",
    "args": [
     6,
-    80,
-    20
+    186,
+    18
    ],
-   "answer": "10 years"
+   "answer": "28 years"
   },
   {
    "id": "problems-on-ages-089",
    "kind": "age_father_after",
    "args": [
     2,
-    40,
+    80,
     10
    ],
-   "answer": "15 years"
+   "answer": "35 years"
   },
   {
    "id": "problems-on-ages-090",
    "kind": "age_father_after",
    "args": [
     7,
-    90,
-    20
+    196,
+    14
    ],
-   "answer": "10 years"
+   "answer": "26 years"
   },
   {
    "id": "problems-on-ages-091",
    "kind": "age_reverse",
    "args": [
-    10,
+    18,
     2,
-    5
+    6
    ],
-   "answer": "5 years"
+   "answer": "12 years"
   },
   {
    "id": "problems-on-ages-092",
    "kind": "age_reverse",
    "args": [
-    20,
+    24,
     3,
-    5
+    6
    ],
-   "answer": "5 years"
+   "answer": "6 years"
   },
   {
    "id": "problems-on-ages-093",
    "kind": "age_reverse",
    "args": [
-    12,
-    2,
-    4
+    30,
+    4,
+    5
    ],
-   "answer": "8 years"
+   "answer": "5 years"
   },
   {
    "id": "problems-on-ages-094",
    "kind": "age_reverse",
    "args": [
-    18,
-    4,
-    4
+    42,
+    3,
+    6
    ],
-   "answer": "2 years"
+   "answer": "15 years"
   },
   {
    "id": "problems-on-ages-095",
    "kind": "age_reverse",
    "args": [
-    25,
+    20,
     2,
     10
    ],
-   "answer": "15 years"
+   "answer": "10 years"
   },
   {
    "id": "problems-on-ages-096",
    "kind": "age_reverse",
    "args": [
-    30,
+    48,
     3,
-    5
+    12
    ],
-   "answer": "10 years"
+   "answer": "12 years"
   },
   {
    "id": "problems-on-ages-097",
    "kind": "age_teacher_student",
    "args": [
     4,
-    30
+    45
    ],
-   "answer": "10 years"
+   "answer": "15 years"
   },
   {
    "id": "problems-on-ages-098",
    "kind": "age_teacher_student",
    "args": [
     3,
-    30
+    60
    ],
-   "answer": "15 years"
+   "answer": "30 years"
   },
   {
    "id": "problems-on-ages-099",
    "kind": "age_teacher_student",
    "args": [
     5,
-    40
+    60
    ],
-   "answer": "10 years"
+   "answer": "15 years"
   },
   {
    "id": "problems-on-ages-100",
    "kind": "age_teacher_student",
    "args": [
     6,
-    50
+    75
    ],
-   "answer": "10 years"
+   "answer": "15 years"
   },
   {
    "id": "problems-on-ages-101",
    "kind": "age_teacher_student",
    "args": [
     2,
-    20
+    30
    ],
-   "answer": "20 years"
+   "answer": "30 years"
   },
   {
    "id": "problems-on-ages-102",
    "kind": "age_teacher_student",
    "args": [
     7,
-    60
+    90
    ],
-   "answer": "10 years"
+   "answer": "15 years"
   },
   {
    "id": "problems-on-ages-103",
    "kind": "age_percent",
    "args": [
-    25,
-    50
+    30,
+    65
    ],
-   "answer": "10 years"
+   "answer": "15 years"
   },
   {
    "id": "problems-on-ages-104",
    "kind": "age_percent",
    "args": [
-    50,
-    60
+    45,
+    87
    ],
-   "answer": "20 years"
+   "answer": "27 years"
   },
   {
    "id": "problems-on-ages-105",
    "kind": "age_percent",
    "args": [
-    20,
-    60
+    55,
+    93
    ],
-   "answer": "10 years"
+   "answer": "33 years"
   },
   {
    "id": "problems-on-ages-106",
    "kind": "age_percent",
    "args": [
-    40,
-    70
+    65,
+    99
    ],
-   "answer": "20 years"
+   "answer": "39 years"
   },
   {
    "id": "problems-on-ages-107",
    "kind": "age_percent",
    "args": [
-    60,
-    80
+    70,
+    102
    ],
-   "answer": "30 years"
+   "answer": "42 years"
   },
   {
    "id": "problems-on-ages-108",
    "kind": "age_percent",
    "args": [
-    80,
-    90
+    85,
+    111
    ],
-   "answer": "40 years"
+   "answer": "51 years"
   },
   {
    "id": "problems-on-ages-109",
    "kind": "age_years_since",
    "args": [
-    4,
     2,
-    10
+    3,
+    18
    ],
-   "answer": "20 years"
+   "answer": "9 years"
   },
   {
    "id": "problems-on-ages-110",
    "kind": "age_years_since",
    "args": [
-    5,
     3,
-    10
+    4,
+    24
    ],
-   "answer": "10 years"
+   "answer": "8 years"
   },
   {
    "id": "problems-on-ages-111",
    "kind": "age_years_since",
    "args": [
-    3,
-    2,
-    15
+    4,
+    5,
+    24
    ],
-   "answer": "15 years"
+   "answer": "6 years"
   },
   {
    "id": "problems-on-ages-112",
    "kind": "age_years_since",
    "args": [
-    6,
     3,
-    10
+    5,
+    24
    ],
-   "answer": "15 years"
+   "answer": "12 years"
   },
   {
    "id": "problems-on-ages-113",
    "kind": "age_years_since",
    "args": [
-    7,
-    5,
-    12
+    4,
+    6,
+    30
    ],
-   "answer": "6 years"
+   "answer": "12 years"
   },
   {
    "id": "problems-on-ages-114",
    "kind": "age_years_since",
    "args": [
+    2,
     4,
-    3,
-    20
+    18
    ],
-   "answer": "10 years"
+   "answer": "12 years"
   },
   {
    "id": "problems-on-ages-115",
    "kind": "age_sum_ratio_diff",
    "args": [
-    40,
-    3,
-    5
+    60,
+    2,
+    3
    ],
-   "answer": "10 years"
+   "answer": "12 years"
   },
   {
    "id": "problems-on-ages-116",
    "kind": "age_sum_ratio_diff",
    "args": [
-    55,
-    4,
-    7
+    70,
+    3,
+    4
    ],
-   "answer": "15 years"
+   "answer": "10 years"
   },
   {
    "id": "problems-on-ages-117",
    "kind": "age_sum_ratio_diff",
    "args": [
-    70,
-    5,
-    9
+    90,
+    4,
+    5
    ],
-   "answer": "20 years"
+   "answer": "10 years"
   },
   {
    "id": "problems-on-ages-118",
    "kind": "age_sum_ratio_diff",
    "args": [
-    90,
-    7,
-    11
+    96,
+    5,
+    7
    ],
-   "answer": "20 years"
+   "answer": "16 years"
   },
   {
    "id": "problems-on-ages-119",
    "kind": "age_sum_ratio_diff",
    "args": [
-    105,
-    8,
-    13
+    128,
+    7,
+    9
    ],
-   "answer": "25 years"
+   "answer": "16 years"
   },
   {
    "id": "problems-on-ages-120",
    "kind": "age_sum_ratio_diff",
    "args": [
-    125,
-    9,
-    16
+    152,
+    8,
+    11
    ],
-   "answer": "35 years"
+   "answer": "24 years"
   }
  ]
 }

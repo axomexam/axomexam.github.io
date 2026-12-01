@@ -2,38 +2,962 @@
   {
     "id": "pipes-cisterns-001",
     "q": {
-      "en": "Pipe A fills a tank in 12 hours and pipe B empties it in 20 hours. If both are opened together, how long will the tank take to fill?",
-      "as": "নল A এ এটা টেঙ্ক ১২ ঘণ্টাত ভৰায় আৰু নল B এ ২০ ঘণ্টাত খালী কৰে। দুয়ো একেলগে খুলিলে টেঙ্কটো ভৰিবলৈ কিমান সময় লাগিব?"
+      "en": "Pipe A fills a tank in 18 hours and pipe B empties it in 30 hours. If both are opened together, how long will the tank take to fill?",
+      "as": "A নলে ১৮ ঘণ্টাত টেংকি ভৰে আৰু B নলে ৩০ ঘণ্টাত খালী কৰে। দুয়ো একেলগে খুলিলে টেংকি ভৰিবলৈ কিমান সময় লাগিব?"
     },
     "options": [
       {
-        "en": "20 hours",
-        "as": "২০ ঘণ্টা"
+        "en": "45",
+        "as": "৪৫"
       },
       {
-        "en": "24 hours",
-        "as": "২৪ ঘণ্টা"
+        "en": "49",
+        "as": "৪৯"
       },
       {
-        "en": "30 hours",
-        "as": "৩০ ঘণ্টা"
+        "en": "41",
+        "as": "৪১"
       },
       {
-        "en": "32 hours",
-        "as": "৩২ ঘণ্টা"
+        "en": "53",
+        "as": "৫৩"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Net filling per hour = 1/12 - 1/20 = 2/60 = 1/30, so it takes 30 hours.",
-      "as": "প্ৰতি ঘণ্টাত নিট ভৰণ = ১/১২ - ১/২০ = ২/৬০ = ১/৩০, সেয়ে ৩০ ঘণ্টা লাগিব।"
-    }
+      "en": "Net filling per hour = 1/18 - 1/30 = 1/45; time = 45 hours.",
+      "as": "ঘণ্টাত নিট ভৰণ = ১/১৮ - ১/৩০ = ১/৪৫; সময় = ৪৫ ঘণ্টা। শুদ্ধ উত্তৰ: ৪৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_empty"
+    ],
+    "_kind": "pipe_empty",
+    "_args": [
+      18,
+      30
+    ]
   },
   {
     "id": "pipes-cisterns-002",
     "q": {
-      "en": "Pipe A fills a tank in 10 hours and pipe B empties it in 15 hours. If both are opened together, how long will the tank take to fill?",
-      "as": "A নলে ১০ ঘণ্টাত টেংকি ভৰে আৰু B নলে ১৫ ঘণ্টাত খালী কৰে। দুয়ো একেলগে খুলিলে টেংকি ভৰিবলৈ কিমান সময় লাগিব?"
+      "en": "Pipe A fills a tank in 24 hours and pipe B empties it in 40 hours. If both are opened together, how long will the tank take to fill?",
+      "as": "A নলে ২৪ ঘণ্টাত টেংকি ভৰে আৰু B নলে ৪০ ঘণ্টাত খালী কৰে। দুয়ো একেলগে খুলিলে টেংকি ভৰিবলৈ কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "66",
+        "as": "৬৬"
+      },
+      {
+        "en": "60",
+        "as": "৬০"
+      },
+      {
+        "en": "54",
+        "as": "৫৪"
+      },
+      {
+        "en": "72",
+        "as": "৭২"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Net filling per hour = 1/24 - 1/40 = 1/60; time = 60 hours.",
+      "as": "ঘণ্টাত নিট ভৰণ = ১/২৪ - ১/৪০ = ১/৬০; সময় = ৬০ ঘণ্টা। শুদ্ধ উত্তৰ: ৬০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_empty"
+    ],
+    "_kind": "pipe_empty",
+    "_args": [
+      24,
+      40
+    ]
+  },
+  {
+    "id": "pipes-cisterns-003",
+    "q": {
+      "en": "Pipe A fills a tank in 30 hours and pipe B empties it in 50 hours. If both are opened together, how long will the tank take to fill?",
+      "as": "A নলে ৩০ ঘণ্টাত টেংকি ভৰে আৰু B নলে ৫০ ঘণ্টাত খালী কৰে। দুয়ো একেলগে খুলিলে টেংকি ভৰিবলৈ কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "82",
+        "as": "৮২"
+      },
+      {
+        "en": "68",
+        "as": "৬৮"
+      },
+      {
+        "en": "75",
+        "as": "৭৫"
+      },
+      {
+        "en": "89",
+        "as": "৮৯"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Net filling per hour = 1/30 - 1/50 = 1/75; time = 75 hours.",
+      "as": "ঘণ্টাত নিট ভৰণ = ১/৩০ - ১/৫০ = ১/৭৫; সময় = ৭৫ ঘণ্টা। শুদ্ধ উত্তৰ: ৭৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_empty"
+    ],
+    "_kind": "pipe_empty",
+    "_args": [
+      30,
+      50
+    ]
+  },
+  {
+    "id": "pipes-cisterns-004",
+    "q": {
+      "en": "Pipe A fills a tank in 36 hours and pipe B empties it in 54 hours. If both are opened together, how long will the tank take to fill?",
+      "as": "A নলে ৩৬ ঘণ্টাত টেংকি ভৰে আৰু B নলে ৫৪ ঘণ্টাত খালী কৰে। দুয়ো একেলগে খুলিলে টেংকি ভৰিবলৈ কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "118",
+        "as": "১১৮"
+      },
+      {
+        "en": "98",
+        "as": "৯৮"
+      },
+      {
+        "en": "128",
+        "as": "১২৮"
+      },
+      {
+        "en": "108",
+        "as": "১০৮"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Net filling per hour = 1/36 - 1/54 = 1/108; time = 108 hours.",
+      "as": "ঘণ্টাত নিট ভৰণ = ১/৩৬ - ১/৫৪ = ১/১০৮; সময় = ১০৮ ঘণ্টা। শুদ্ধ উত্তৰ: ১০৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_empty"
+    ],
+    "_kind": "pipe_empty",
+    "_args": [
+      36,
+      54
+    ]
+  },
+  {
+    "id": "pipes-cisterns-005",
+    "q": {
+      "en": "Pipe A fills a tank in 40 hours and pipe B empties it in 72 hours. If both are opened together, how long will the tank take to fill?",
+      "as": "A নলে ৪০ ঘণ্টাত টেংকি ভৰে আৰু B নলে ৭২ ঘণ্টাত খালী কৰে। দুয়ো একেলগে খুলিলে টেংকি ভৰিবলৈ কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "99",
+        "as": "৯৯"
+      },
+      {
+        "en": "81",
+        "as": "৮১"
+      },
+      {
+        "en": "90",
+        "as": "৯০"
+      },
+      {
+        "en": "108",
+        "as": "১০৮"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Net filling per hour = 1/40 - 1/72 = 1/90; time = 90 hours.",
+      "as": "ঘণ্টাত নিট ভৰণ = ১/৪০ - ১/৭২ = ১/৯০; সময় = ৯০ ঘণ্টা। শুদ্ধ উত্তৰ: ৯০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_empty"
+    ],
+    "_kind": "pipe_empty",
+    "_args": [
+      40,
+      72
+    ]
+  },
+  {
+    "id": "pipes-cisterns-006",
+    "q": {
+      "en": "Pipe A fills a tank in 45 hours and pipe B empties it in 90 hours. If both are opened together, how long will the tank take to fill?",
+      "as": "A নলে ৪৫ ঘণ্টাত টেংকি ভৰে আৰু B নলে ৯০ ঘণ্টাত খালী কৰে। দুয়ো একেলগে খুলিলে টেংকি ভৰিবলৈ কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "99",
+        "as": "৯৯"
+      },
+      {
+        "en": "81",
+        "as": "৮১"
+      },
+      {
+        "en": "108",
+        "as": "১০৮"
+      },
+      {
+        "en": "90",
+        "as": "৯০"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Net filling per hour = 1/45 - 1/90 = 1/90; time = 90 hours.",
+      "as": "ঘণ্টাত নিট ভৰণ = ১/৪৫ - ১/৯০ = ১/৯০; সময় = ৯০ ঘণ্টা। শুদ্ধ উত্তৰ: ৯০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_empty"
+    ],
+    "_kind": "pipe_empty",
+    "_args": [
+      45,
+      90
+    ]
+  },
+  {
+    "id": "pipes-cisterns-007",
+    "q": {
+      "en": "Pipe A fills a tank in 28 hours and pipe B in 42 hours. If both are opened together, how long will the tank take to fill?",
+      "as": "A নলে ২৮ ঘণ্টাত আৰু B নলে ৪২ ঘণ্টাত টেংকি ভৰে। দুয়ো একেলগে খুলিলে কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "16.8",
+        "as": "১৬.৮"
+      },
+      {
+        "en": "18.48",
+        "as": "১৮.৪৮"
+      },
+      {
+        "en": "15.12",
+        "as": "১৫.১২"
+      },
+      {
+        "en": "20.16",
+        "as": "২০.১৬"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "One hour's filling = 1/28 + 1/42 = 5/84; time = 16.8 hours.",
+      "as": "এঘণ্টাত ভৰণ = ১/২৮ + ১/৪২ = ৫/৮৪; সময় = ১৬.৮ ঘণ্টা। শুদ্ধ উত্তৰ: ১৬.৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_fill_together"
+    ],
+    "_kind": "pipe_fill_together",
+    "_args": [
+      28,
+      42
+    ]
+  },
+  {
+    "id": "pipes-cisterns-008",
+    "q": {
+      "en": "Pipe A fills a tank in 36 hours and pipe B in 45 hours. If both are opened together, how long will the tank take to fill?",
+      "as": "A নলে ৩৬ ঘণ্টাত আৰু B নলে ৪৫ ঘণ্টাত টেংকি ভৰে। দুয়ো একেলগে খুলিলে কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "22",
+        "as": "২২"
+      },
+      {
+        "en": "20",
+        "as": "২০"
+      },
+      {
+        "en": "18",
+        "as": "১৮"
+      },
+      {
+        "en": "24",
+        "as": "২৪"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "One hour's filling = 1/36 + 1/45 = 0.05; time = 20 hours.",
+      "as": "এঘণ্টাত ভৰণ = ১/৩৬ + ১/৪৫ = ০.০৫; সময় = ২০ ঘণ্টা। শুদ্ধ উত্তৰ: ২০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_fill_together"
+    ],
+    "_kind": "pipe_fill_together",
+    "_args": [
+      36,
+      45
+    ]
+  },
+  {
+    "id": "pipes-cisterns-009",
+    "q": {
+      "en": "Pipe A fills a tank in 48 hours and pipe B in 80 hours. If both are opened together, how long will the tank take to fill?",
+      "as": "A নলে ৪৮ ঘণ্টাত আৰু B নলে ৮০ ঘণ্টাত টেংকি ভৰে। দুয়ো একেলগে খুলিলে কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "33",
+        "as": "৩৩"
+      },
+      {
+        "en": "27",
+        "as": "২৭"
+      },
+      {
+        "en": "36",
+        "as": "৩৬"
+      },
+      {
+        "en": "30",
+        "as": "৩০"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "One hour's filling = 1/48 + 1/80 = 1/30; time = 30 hours.",
+      "as": "এঘণ্টাত ভৰণ = ১/৪৮ + ১/৮০ = ১/৩০; সময় = ৩০ ঘণ্টা। শুদ্ধ উত্তৰ: ৩০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_fill_together"
+    ],
+    "_kind": "pipe_fill_together",
+    "_args": [
+      48,
+      80
+    ]
+  },
+  {
+    "id": "pipes-cisterns-010",
+    "q": {
+      "en": "Pipe A fills a tank in 54 hours and pipe B in 90 hours. If both are opened together, how long will the tank take to fill?",
+      "as": "A নলে ৫৪ ঘণ্টাত আৰু B নলে ৯০ ঘণ্টাত টেংকি ভৰে। দুয়ো একেলগে খুলিলে কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "33.75",
+        "as": "৩৩.৭৫"
+      },
+      {
+        "en": "37.125",
+        "as": "৩৭.১২৫"
+      },
+      {
+        "en": "30.375",
+        "as": "৩০.৩৭৫"
+      },
+      {
+        "en": "40.5",
+        "as": "৪০.৫"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "One hour's filling = 1/54 + 1/90 = 4/135; time = 33.75 hours.",
+      "as": "এঘণ্টাত ভৰণ = ১/৫৪ + ১/৯০ = ৪/১৩৫; সময় = ৩৩.৭৫ ঘণ্টা। শুদ্ধ উত্তৰ: ৩৩.৭৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_fill_together"
+    ],
+    "_kind": "pipe_fill_together",
+    "_args": [
+      54,
+      90
+    ]
+  },
+  {
+    "id": "pipes-cisterns-011",
+    "q": {
+      "en": "Pipe A fills a tank in 60 hours and pipe B in 120 hours. If both are opened together, how long will the tank take to fill?",
+      "as": "A নলে ৬০ ঘণ্টাত আৰু B নলে ১২০ ঘণ্টাত টেংকি ভৰে। দুয়ো একেলগে খুলিলে কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "44",
+        "as": "৪৪"
+      },
+      {
+        "en": "40",
+        "as": "৪০"
+      },
+      {
+        "en": "36",
+        "as": "৩৬"
+      },
+      {
+        "en": "48",
+        "as": "৪৮"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "One hour's filling = 1/60 + 1/120 = 0.025; time = 40 hours.",
+      "as": "এঘণ্টাত ভৰণ = ১/৬০ + ১/১২০ = ০.০২৫; সময় = ৪০ ঘণ্টা। শুদ্ধ উত্তৰ: ৪০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_fill_together"
+    ],
+    "_kind": "pipe_fill_together",
+    "_args": [
+      60,
+      120
+    ]
+  },
+  {
+    "id": "pipes-cisterns-012",
+    "q": {
+      "en": "Pipe A fills a tank in 72 hours and pipe B in 120 hours. If both are opened together, how long will the tank take to fill?",
+      "as": "A নলে ৭২ ঘণ্টাত আৰু B নলে ১২০ ঘণ্টাত টেংকি ভৰে। দুয়ো একেলগে খুলিলে কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "49",
+        "as": "৪৯"
+      },
+      {
+        "en": "41",
+        "as": "৪১"
+      },
+      {
+        "en": "45",
+        "as": "৪৫"
+      },
+      {
+        "en": "53",
+        "as": "৫৩"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "One hour's filling = 1/72 + 1/120 = 1/45; time = 45 hours.",
+      "as": "এঘণ্টাত ভৰণ = ১/৭২ + ১/১২০ = ১/৪৫; সময় = ৪৫ ঘণ্টা। শুদ্ধ উত্তৰ: ৪৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_fill_together"
+    ],
+    "_kind": "pipe_fill_together",
+    "_args": [
+      72,
+      120
+    ]
+  },
+  {
+    "id": "pipes-cisterns-013",
+    "q": {
+      "en": "Three pipes fill a tank in 24, 36 and 72 hours respectively. Working together, how long will they take?",
+      "as": "তিনিটা নলে ক্ৰমে ২৪, ৩৬ আৰু ৭২ ঘণ্টাত টেংকি ভৰে। একেলগে কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "13",
+        "as": "১৩"
+      },
+      {
+        "en": "12",
+        "as": "১২"
+      },
+      {
+        "en": "11",
+        "as": "১১"
+      },
+      {
+        "en": "14",
+        "as": "১৪"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "One hour's filling = 1/24 + 1/36 + 1/72; time = 12 hours.",
+      "as": "এঘণ্টাত ভৰণ = ১/২৪ + ১/৩৬ + ১/৭২; সময় = ১২ ঘণ্টা। শুদ্ধ উত্তৰ: ১২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_three_fill"
+    ],
+    "_kind": "pipe_three_fill",
+    "_args": [
+      24,
+      36,
+      72
+    ]
+  },
+  {
+    "id": "pipes-cisterns-014",
+    "q": {
+      "en": "Three pipes fill a tank in 30, 45 and 90 hours respectively. Working together, how long will they take?",
+      "as": "তিনিটা নলে ক্ৰমে ৩০, ৪৫ আৰু ৯০ ঘণ্টাত টেংকি ভৰে। একেলগে কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "16",
+        "as": "১৬"
+      },
+      {
+        "en": "14",
+        "as": "১৪"
+      },
+      {
+        "en": "15",
+        "as": "১৫"
+      },
+      {
+        "en": "17",
+        "as": "১৭"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "One hour's filling = 1/30 + 1/45 + 1/90; time = 15 hours.",
+      "as": "এঘণ্টাত ভৰণ = ১/৩০ + ১/৪৫ + ১/৯০; সময় = ১৫ ঘণ্টা। শুদ্ধ উত্তৰ: ১৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_three_fill"
+    ],
+    "_kind": "pipe_three_fill",
+    "_args": [
+      30,
+      45,
+      90
+    ]
+  },
+  {
+    "id": "pipes-cisterns-015",
+    "q": {
+      "en": "Three pipes fill a tank in 36, 54 and 108 hours respectively. Working together, how long will they take?",
+      "as": "তিনিটা নলে ক্ৰমে ৩৬, ৫৪ আৰু ১০৮ ঘণ্টাত টেংকি ভৰে। একেলগে কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "19",
+        "as": "১৯"
+      },
+      {
+        "en": "17",
+        "as": "১৭"
+      },
+      {
+        "en": "20",
+        "as": "২০"
+      },
+      {
+        "en": "18",
+        "as": "১৮"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "One hour's filling = 1/36 + 1/54 + 1/108; time = 18 hours.",
+      "as": "এঘণ্টাত ভৰণ = ১/৩৬ + ১/৫৪ + ১/১০৮; সময় = ১৮ ঘণ্টা। শুদ্ধ উত্তৰ: ১৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_three_fill"
+    ],
+    "_kind": "pipe_three_fill",
+    "_args": [
+      36,
+      54,
+      108
+    ]
+  },
+  {
+    "id": "pipes-cisterns-016",
+    "q": {
+      "en": "Three pipes fill a tank in 28, 42 and 84 hours respectively. Working together, how long will they take?",
+      "as": "তিনিটা নলে ক্ৰমে ২৮, ৪২ আৰু ৮৪ ঘণ্টাত টেংকি ভৰে। একেলগে কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "14",
+        "as": "১৪"
+      },
+      {
+        "en": "15",
+        "as": "১৫"
+      },
+      {
+        "en": "13",
+        "as": "১৩"
+      },
+      {
+        "en": "16",
+        "as": "১৬"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "One hour's filling = 1/28 + 1/42 + 1/84; time = 14 hours.",
+      "as": "এঘণ্টাত ভৰণ = ১/২৮ + ১/৪২ + ১/৮৪; সময় = ১৪ ঘণ্টা। শুদ্ধ উত্তৰ: ১৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_three_fill"
+    ],
+    "_kind": "pipe_three_fill",
+    "_args": [
+      28,
+      42,
+      84
+    ]
+  },
+  {
+    "id": "pipes-cisterns-017",
+    "q": {
+      "en": "Three pipes fill a tank in 40, 60 and 120 hours respectively. Working together, how long will they take?",
+      "as": "তিনিটা নলে ক্ৰমে ৪০, ৬০ আৰু ১২০ ঘণ্টাত টেংকি ভৰে। একেলগে কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "20",
+        "as": "২০"
+      },
+      {
+        "en": "22",
+        "as": "২২"
+      },
+      {
+        "en": "18",
+        "as": "১৮"
+      },
+      {
+        "en": "24",
+        "as": "২৪"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "One hour's filling = 1/40 + 1/60 + 1/120; time = 20 hours.",
+      "as": "এঘণ্টাত ভৰণ = ১/৪০ + ১/৬০ + ১/১২০; সময় = ২০ ঘণ্টা। শুদ্ধ উত্তৰ: ২০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_three_fill"
+    ],
+    "_kind": "pipe_three_fill",
+    "_args": [
+      40,
+      60,
+      120
+    ]
+  },
+  {
+    "id": "pipes-cisterns-018",
+    "q": {
+      "en": "Three pipes fill a tank in 45, 60 and 180 hours respectively. Working together, how long will they take?",
+      "as": "তিনিটা নলে ক্ৰমে ৪৫, ৬০ আৰু ১৮০ ঘণ্টাত টেংকি ভৰে। একেলগে কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "24.75",
+        "as": "২৪.৭৫"
+      },
+      {
+        "en": "22.5",
+        "as": "২২.৫"
+      },
+      {
+        "en": "20.25",
+        "as": "২০.২৫"
+      },
+      {
+        "en": "27",
+        "as": "২৭"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "One hour's filling = 1/45 + 1/60 + 1/180; time = 22.5 hours.",
+      "as": "এঘণ্টাত ভৰণ = ১/৪৫ + ১/৬০ + ১/১৮০; সময় = ২২.৫ ঘণ্টা। শুদ্ধ উত্তৰ: ২২.৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_three_fill"
+    ],
+    "_kind": "pipe_three_fill",
+    "_args": [
+      45,
+      60,
+      180
+    ]
+  },
+  {
+    "id": "pipes-cisterns-019",
+    "q": {
+      "en": "Pipes A and B fill a tank in 20 and 30 hours, while pipe C empties it in 60 hours. If all three are opened, how long will the tank take to fill?",
+      "as": "A আৰু B নলে ২০ আৰু ৩০ ঘণ্টাত টেংকি ভৰে, C নলে ৬০ ঘণ্টাত খালী কৰে। তিনিও খুলিলে কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "16",
+        "as": "১৬"
+      },
+      {
+        "en": "14",
+        "as": "১৪"
+      },
+      {
+        "en": "15",
+        "as": "১৫"
+      },
+      {
+        "en": "17",
+        "as": "১৭"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Net rate = 1/20 + 1/30 - 1/60; time = 15 hours.",
+      "as": "নিট হাৰ = ১/২০ + ১/৩০ - ১/৬০; সময় = ১৫ ঘণ্টা। শুদ্ধ উত্তৰ: ১৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_two_fill_one_drain"
+    ],
+    "_kind": "pipe_two_fill_one_drain",
+    "_args": [
+      20,
+      30,
+      60
+    ]
+  },
+  {
+    "id": "pipes-cisterns-020",
+    "q": {
+      "en": "Pipes A and B fill a tank in 24 and 36 hours, while pipe C empties it in 72 hours. If all three are opened, how long will the tank take to fill?",
+      "as": "A আৰু B নলে ২৪ আৰু ৩৬ ঘণ্টাত টেংকি ভৰে, C নলে ৭২ ঘণ্টাত খালী কৰে। তিনিও খুলিলে কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "19",
+        "as": "১৯"
+      },
+      {
+        "en": "17",
+        "as": "১৭"
+      },
+      {
+        "en": "20",
+        "as": "২০"
+      },
+      {
+        "en": "18",
+        "as": "১৮"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Net rate = 1/24 + 1/36 - 1/72; time = 18 hours.",
+      "as": "নিট হাৰ = ১/২৪ + ১/৩৬ - ১/৭২; সময় = ১৮ ঘণ্টা। শুদ্ধ উত্তৰ: ১৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_two_fill_one_drain"
+    ],
+    "_kind": "pipe_two_fill_one_drain",
+    "_args": [
+      24,
+      36,
+      72
+    ]
+  },
+  {
+    "id": "pipes-cisterns-021",
+    "q": {
+      "en": "Pipes A and B fill a tank in 30 and 45 hours, while pipe C empties it in 90 hours. If all three are opened, how long will the tank take to fill?",
+      "as": "A আৰু B নলে ৩০ আৰু ৪৫ ঘণ্টাত টেংকি ভৰে, C নলে ৯০ ঘণ্টাত খালী কৰে। তিনিও খুলিলে কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "24.75",
+        "as": "২৪.৭৫"
+      },
+      {
+        "en": "20.25",
+        "as": "২০.২৫"
+      },
+      {
+        "en": "22.5",
+        "as": "২২.৫"
+      },
+      {
+        "en": "27",
+        "as": "২৭"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Net rate = 1/30 + 1/45 - 1/90; time = 22.5 hours.",
+      "as": "নিট হাৰ = ১/৩০ + ১/৪৫ - ১/৯০; সময় = ২২.৫ ঘণ্টা। শুদ্ধ উত্তৰ: ২২.৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_two_fill_one_drain"
+    ],
+    "_kind": "pipe_two_fill_one_drain",
+    "_args": [
+      30,
+      45,
+      90
+    ]
+  },
+  {
+    "id": "pipes-cisterns-022",
+    "q": {
+      "en": "Pipes A and B fill a tank in 36 and 54 hours, while pipe C empties it in 108 hours. If all three are opened, how long will the tank take to fill?",
+      "as": "A আৰু B নলে ৩৬ আৰু ৫৪ ঘণ্টাত টেংকি ভৰে, C নলে ১০৮ ঘণ্টাত খালী কৰে। তিনিও খুলিলে কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "29",
+        "as": "২৯"
+      },
+      {
+        "en": "25",
+        "as": "২৫"
+      },
+      {
+        "en": "31",
+        "as": "৩১"
+      },
+      {
+        "en": "27",
+        "as": "২৭"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Net rate = 1/36 + 1/54 - 1/108; time = 27 hours.",
+      "as": "নিট হাৰ = ১/৩৬ + ১/৫৪ - ১/১০৮; সময় = ২৭ ঘণ্টা। শুদ্ধ উত্তৰ: ২৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_two_fill_one_drain"
+    ],
+    "_kind": "pipe_two_fill_one_drain",
+    "_args": [
+      36,
+      54,
+      108
+    ]
+  },
+  {
+    "id": "pipes-cisterns-023",
+    "q": {
+      "en": "Pipes A and B fill a tank in 40 and 60 hours, while pipe C empties it in 120 hours. If all three are opened, how long will the tank take to fill?",
+      "as": "A আৰু B নলে ৪০ আৰু ৬০ ঘণ্টাত টেংকি ভৰে, C নলে ১২০ ঘণ্টাত খালী কৰে। তিনিও খুলিলে কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "30",
+        "as": "৩০"
+      },
+      {
+        "en": "33",
+        "as": "৩৩"
+      },
+      {
+        "en": "27",
+        "as": "২৭"
+      },
+      {
+        "en": "36",
+        "as": "৩৬"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Net rate = 1/40 + 1/60 - 1/120; time = 30 hours.",
+      "as": "নিট হাৰ = ১/৪০ + ১/৬০ - ১/১২০; সময় = ৩০ ঘণ্টা। শুদ্ধ উত্তৰ: ৩০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_two_fill_one_drain"
+    ],
+    "_kind": "pipe_two_fill_one_drain",
+    "_args": [
+      40,
+      60,
+      120
+    ]
+  },
+  {
+    "id": "pipes-cisterns-024",
+    "q": {
+      "en": "Pipes A and B fill a tank in 45 and 60 hours, while pipe C empties it in 180 hours. If all three are opened, how long will the tank take to fill?",
+      "as": "A আৰু B নলে ৪৫ আৰু ৬০ ঘণ্টাত টেংকি ভৰে, C নলে ১৮০ ঘণ্টাত খালী কৰে। তিনিও খুলিলে কিমান সময় লাগিব?"
     },
     "options": [
       {
@@ -55,47 +979,37 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Net filling per hour = 1/10 - 1/15 = 1/30; time = 30 hours.",
-      "as": "ঘণ্টাত নিট ভৰণ = ১/১০ - ১/১৫ = ১/৩০; সময় = ৩০ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-003",
-    "q": {
-      "en": "Pipe A fills a tank in 8 hours and pipe B empties it in 12 hours. If both are opened together, how long will the tank take to fill?",
-      "as": "A নলে ৮ ঘণ্টাত টেংকি ভৰে আৰু B নলে ১২ ঘণ্টাত খালী কৰে। দুয়ো একেলগে খুলিলে টেংকি ভৰিবলৈ কিমান সময় লাগিব?"
+      "en": "Net rate = 1/45 + 1/60 - 1/180; time = 30 hours.",
+      "as": "নিট হাৰ = ১/৪৫ + ১/৬০ - ১/১৮০; সময় = ৩০ ঘণ্টা। শুদ্ধ উত্তৰ: ৩০।"
     },
-    "options": [
-      {
-        "en": "26",
-        "as": "২৬"
-      },
-      {
-        "en": "22",
-        "as": "২২"
-      },
-      {
-        "en": "24",
-        "as": "২৪"
-      },
-      {
-        "en": "28",
-        "as": "২৮"
-      }
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_two_fill_one_drain"
     ],
-    "correct": 2,
-    "explanation": {
-      "en": "Net filling per hour = 1/8 - 1/12 = 1/24; time = 24 hours.",
-      "as": "ঘণ্টাত নিট ভৰণ = ১/৮ - ১/১২ = ১/২৪; সময় = ২৪ ঘণ্টা।"
-    }
+    "_kind": "pipe_two_fill_one_drain",
+    "_args": [
+      45,
+      60,
+      180
+    ]
   },
   {
-    "id": "pipes-cisterns-004",
+    "id": "pipes-cisterns-025",
     "q": {
-      "en": "Pipe A fills a tank in 6 hours and pipe B empties it in 10 hours. If both are opened together, how long will the tank take to fill?",
-      "as": "A নলে ৬ ঘণ্টাত টেংকি ভৰে আৰু B নলে ১০ ঘণ্টাত খালী কৰে। দুয়ো একেলগে খুলিলে টেংকি ভৰিবলৈ কিমান সময় লাগিব?"
+      "en": "Pipe A fills a tank in 20 hours. It is opened alone for 5 hours, then pipe B (which alone takes 30 hours) is also opened. Find the total time to fill the tank.",
+      "as": "A নলে ২০ ঘণ্টাত টেংকি ভৰে। ৫ ঘণ্টা অকলে চলাৰ পিছত আৰু B নল (অকলে ৩০ ঘণ্টা লয়) খোলা হয়। টেংকি ভৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।"
     },
     "options": [
+      {
+        "en": "15",
+        "as": "১৫"
+      },
+      {
+        "en": "13",
+        "as": "১৩"
+      },
       {
         "en": "16",
         "as": "১৬"
@@ -103,27 +1017,409 @@
       {
         "en": "14",
         "as": "১৪"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Work in 5 h = 5/20; remaining = 1 - 5/20; combined rate = 1/20 + 1/30; total = 14 hours.",
+      "as": "৫ ঘণ্টাৰ কাম = ৫/২০; বাকী = ১ - ৫/২০; মুঠ হাৰ = ১/২০ + ১/৩০; মুঠ = ১৪ ঘণ্টা। শুদ্ধ উত্তৰ: ১৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_remaining"
+    ],
+    "_kind": "pipe_remaining",
+    "_args": [
+      20,
+      30,
+      5
+    ]
+  },
+  {
+    "id": "pipes-cisterns-026",
+    "q": {
+      "en": "Pipe A fills a tank in 24 hours. It is opened alone for 6 hours, then pipe B (which alone takes 36 hours) is also opened. Find the total time to fill the tank.",
+      "as": "A নলে ২৪ ঘণ্টাত টেংকি ভৰে। ৬ ঘণ্টা অকলে চলাৰ পিছত আৰু B নল (অকলে ৩৬ ঘণ্টা লয়) খোলা হয়। টেংকি ভৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "16.8",
+        "as": "১৬.৮"
+      },
+      {
+        "en": "18.48",
+        "as": "১৮.৪৮"
+      },
+      {
+        "en": "15.12",
+        "as": "১৫.১২"
+      },
+      {
+        "en": "20.16",
+        "as": "২০.১৬"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Work in 6 h = 6/24; remaining = 1 - 6/24; combined rate = 1/24 + 1/36; total = 16.8 hours.",
+      "as": "৬ ঘণ্টাৰ কাম = ৬/২৪; বাকী = ১ - ৬/২৪; মুঠ হাৰ = ১/২৪ + ১/৩৬; মুঠ = ১৬.৮ ঘণ্টা। শুদ্ধ উত্তৰ: ১৬.৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_remaining"
+    ],
+    "_kind": "pipe_remaining",
+    "_args": [
+      24,
+      36,
+      6
+    ]
+  },
+  {
+    "id": "pipes-cisterns-027",
+    "q": {
+      "en": "Pipe A fills a tank in 30 hours. It is opened alone for 10 hours, then pipe B (which alone takes 45 hours) is also opened. Find the total time to fill the tank.",
+      "as": "A নলে ৩০ ঘণ্টাত টেংকি ভৰে। ১০ ঘণ্টা অকলে চলাৰ পিছত আৰু B নল (অকলে ৪৫ ঘণ্টা লয়) খোলা হয়। টেংকি ভৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "24",
+        "as": "২৪"
+      },
+      {
+        "en": "22",
+        "as": "২২"
+      },
+      {
+        "en": "20",
+        "as": "২০"
+      },
+      {
+        "en": "26",
+        "as": "২৬"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Work in 10 h = 10/30; remaining = 1 - 10/30; combined rate = 1/30 + 1/45; total = 22 hours.",
+      "as": "১০ ঘণ্টাৰ কাম = ১০/৩০; বাকী = ১ - ১০/৩০; মুঠ হাৰ = ১/৩০ + ১/৪৫; মুঠ = ২২ ঘণ্টা। শুদ্ধ উত্তৰ: ২২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_remaining"
+    ],
+    "_kind": "pipe_remaining",
+    "_args": [
+      30,
+      45,
+      10
+    ]
+  },
+  {
+    "id": "pipes-cisterns-028",
+    "q": {
+      "en": "Pipe A fills a tank in 36 hours. It is opened alone for 9 hours, then pipe B (which alone takes 54 hours) is also opened. Find the total time to fill the tank.",
+      "as": "A নলে ৩৬ ঘণ্টাত টেংকি ভৰে। ৯ ঘণ্টা অকলে চলাৰ পিছত আৰু B নল (অকলে ৫৪ ঘণ্টা লয়) খোলা হয়। টেংকি ভৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "27.72",
+        "as": "২৭.৭২"
+      },
+      {
+        "en": "22.68",
+        "as": "২২.৬৮"
+      },
+      {
+        "en": "25.2",
+        "as": "২৫.২"
+      },
+      {
+        "en": "30.24",
+        "as": "৩০.২৪"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Work in 9 h = 9/36; remaining = 1 - 9/36; combined rate = 1/36 + 1/54; total = 25.2 hours.",
+      "as": "৯ ঘণ্টাৰ কাম = ৯/৩৬; বাকী = ১ - ৯/৩৬; মুঠ হাৰ = ১/৩৬ + ১/৫৪; মুঠ = ২৫.২ ঘণ্টা। শুদ্ধ উত্তৰ: ২৫.২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_remaining"
+    ],
+    "_kind": "pipe_remaining",
+    "_args": [
+      36,
+      54,
+      9
+    ]
+  },
+  {
+    "id": "pipes-cisterns-029",
+    "q": {
+      "en": "Pipe A fills a tank in 40 hours. It is opened alone for 10 hours, then pipe B (which alone takes 60 hours) is also opened. Find the total time to fill the tank.",
+      "as": "A নলে ৪০ ঘণ্টাত টেংকি ভৰে। ১০ ঘণ্টা অকলে চলাৰ পিছত আৰু B নল (অকলে ৬০ ঘণ্টা লয়) খোলা হয়। টেংকি ভৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "30",
+        "as": "৩০"
+      },
+      {
+        "en": "28",
+        "as": "২৮"
+      },
+      {
+        "en": "26",
+        "as": "২৬"
+      },
+      {
+        "en": "32",
+        "as": "৩২"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Work in 10 h = 10/40; remaining = 1 - 10/40; combined rate = 1/40 + 1/60; total = 28 hours.",
+      "as": "১০ ঘণ্টাৰ কাম = ১০/৪০; বাকী = ১ - ১০/৪০; মুঠ হাৰ = ১/৪০ + ১/৬০; মুঠ = ২৮ ঘণ্টা। শুদ্ধ উত্তৰ: ২৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_remaining"
+    ],
+    "_kind": "pipe_remaining",
+    "_args": [
+      40,
+      60,
+      10
+    ]
+  },
+  {
+    "id": "pipes-cisterns-030",
+    "q": {
+      "en": "Pipe A fills a tank in 45 hours. It is opened alone for 15 hours, then pipe B (which alone takes 90 hours) is also opened. Find the total time to fill the tank.",
+      "as": "A নলে ৪৫ ঘণ্টাত টেংকি ভৰে। ১৫ ঘণ্টা অকলে চলাৰ পিছত আৰু B নল (অকলে ৯০ ঘণ্টা লয়) খোলা হয়। টেংকি ভৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "38",
+        "as": "৩৮"
+      },
+      {
+        "en": "32",
+        "as": "৩২"
+      },
+      {
+        "en": "35",
+        "as": "৩৫"
+      },
+      {
+        "en": "41",
+        "as": "৪১"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Work in 15 h = 15/45; remaining = 1 - 15/45; combined rate = 1/45 + 1/90; total = 35 hours.",
+      "as": "১৫ ঘণ্টাৰ কাম = ১৫/৪৫; বাকী = ১ - ১৫/৪৫; মুঠ হাৰ = ১/৪৫ + ১/৯০; মুঠ = ৩৫ ঘণ্টা। শুদ্ধ উত্তৰ: ৩৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_remaining"
+    ],
+    "_kind": "pipe_remaining",
+    "_args": [
+      45,
+      90,
+      15
+    ]
+  },
+  {
+    "id": "pipes-cisterns-031",
+    "q": {
+      "en": "Pipes A and B fill a tank in 20 and 30 hours. Both are opened for 8 hours, then A is closed. How long in total will the tank take to fill?",
+      "as": "A আৰু B নলে ২০ আৰু ৩০ ঘণ্টাত টেংকি ভৰে। ৮ ঘণ্টা দুয়ো খোলাৰ পিছত A বন্ধ কৰা হয়। মুঠতে কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "19",
+        "as": "১৯"
       },
       {
         "en": "17",
         "as": "১৭"
       },
       {
-        "en": "15",
-        "as": "১৫"
+        "en": "20",
+        "as": "২০"
+      },
+      {
+        "en": "18",
+        "as": "১৮"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Net filling per hour = 1/6 - 1/10 = 1/15; time = 15 hours.",
-      "as": "ঘণ্টাত নিট ভৰণ = ১/৬ - ১/১০ = ১/১৫; সময় = ১৫ ঘণ্টা।"
-    }
+      "en": "Work in 8 h = 2/3; remaining is filled by B; total = 18 hours.",
+      "as": "৮ ঘণ্টাৰ কাম = ২/৩; বাকী B য়ে ভৰায়; মুঠ = ১৮ ঘণ্টা। শুদ্ধ উত্তৰ: ১৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_leave"
+    ],
+    "_kind": "pipe_leave",
+    "_args": [
+      20,
+      30,
+      8
+    ]
   },
   {
-    "id": "pipes-cisterns-005",
+    "id": "pipes-cisterns-032",
     "q": {
-      "en": "Pipe A fills a tank in 15 hours and pipe B empties it in 25 hours. If both are opened together, how long will the tank take to fill?",
-      "as": "A নলে ১৫ ঘণ্টাত টেংকি ভৰে আৰু B নলে ২৫ ঘণ্টাত খালী কৰে। দুয়ো একেলগে খুলিলে টেংকি ভৰিবলৈ কিমান সময় লাগিব?"
+      "en": "Pipes A and B fill a tank in 24 and 36 hours. Both are opened for 9 hours, then A is closed. How long in total will the tank take to fill?",
+      "as": "A আৰু B নলে ২৪ আৰু ৩৬ ঘণ্টাত টেংকি ভৰে। ৯ ঘণ্টা দুয়ো খোলাৰ পিছত A বন্ধ কৰা হয়। মুঠতে কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "22.5",
+        "as": "২২.৫"
+      },
+      {
+        "en": "24.75",
+        "as": "২৪.৭৫"
+      },
+      {
+        "en": "20.25",
+        "as": "২০.২৫"
+      },
+      {
+        "en": "27",
+        "as": "২৭"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Work in 9 h = 0.625; remaining is filled by B; total = 22.5 hours.",
+      "as": "৯ ঘণ্টাৰ কাম = ০.৬২৫; বাকী B য়ে ভৰায়; মুঠ = ২২.৫ ঘণ্টা। শুদ্ধ উত্তৰ: ২২.৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_leave"
+    ],
+    "_kind": "pipe_leave",
+    "_args": [
+      24,
+      36,
+      9
+    ]
+  },
+  {
+    "id": "pipes-cisterns-033",
+    "q": {
+      "en": "Pipes A and B fill a tank in 30 and 45 hours. Both are opened for 12 hours, then A is closed. How long in total will the tank take to fill?",
+      "as": "A আৰু B নলে ৩০ আৰু ৪৫ ঘণ্টাত টেংকি ভৰে। ১২ ঘণ্টা দুয়ো খোলাৰ পিছত A বন্ধ কৰা হয়। মুঠতে কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "27",
+        "as": "২৭"
+      },
+      {
+        "en": "29",
+        "as": "২৯"
+      },
+      {
+        "en": "25",
+        "as": "২৫"
+      },
+      {
+        "en": "31",
+        "as": "৩১"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Work in 12 h = 2/3; remaining is filled by B; total = 27 hours.",
+      "as": "১২ ঘণ্টাৰ কাম = ২/৩; বাকী B য়ে ভৰায়; মুঠ = ২৭ ঘণ্টা। শুদ্ধ উত্তৰ: ২৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_leave"
+    ],
+    "_kind": "pipe_leave",
+    "_args": [
+      30,
+      45,
+      12
+    ]
+  },
+  {
+    "id": "pipes-cisterns-034",
+    "q": {
+      "en": "Pipes A and B fill a tank in 36 and 54 hours. Both are opened for 12 hours, then A is closed. How long in total will the tank take to fill?",
+      "as": "A আৰু B নলে ৩৬ আৰু ৫৪ ঘণ্টাত টেংকি ভৰে। ১২ ঘণ্টা দুয়ো খোলাৰ পিছত A বন্ধ কৰা হয়। মুঠতে কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "39",
+        "as": "৩৯"
+      },
+      {
+        "en": "36",
+        "as": "৩৬"
+      },
+      {
+        "en": "33",
+        "as": "৩৩"
+      },
+      {
+        "en": "42",
+        "as": "৪২"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Work in 12 h = 5/9; remaining is filled by B; total = 36 hours.",
+      "as": "১২ ঘণ্টাৰ কাম = ৫/৯; বাকী B য়ে ভৰায়; মুঠ = ৩৬ ঘণ্টা। শুদ্ধ উত্তৰ: ৩৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_leave"
+    ],
+    "_kind": "pipe_leave",
+    "_args": [
+      36,
+      54,
+      12
+    ]
+  },
+  {
+    "id": "pipes-cisterns-035",
+    "q": {
+      "en": "Pipes A and B fill a tank in 40 and 60 hours. Both are opened for 15 hours, then A is closed. How long in total will the tank take to fill?",
+      "as": "A আৰু B নলে ৪০ আৰু ৬০ ঘণ্টাত টেংকি ভৰে। ১৫ ঘণ্টা দুয়ো খোলাৰ পিছত A বন্ধ কৰা হয়। মুঠতে কিমান সময় লাগিব?"
     },
     "options": [
       {
@@ -145,1281 +1441,235 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Net filling per hour = 1/15 - 1/25 = 2/75; time = 37.5 hours.",
-      "as": "ঘণ্টাত নিট ভৰণ = ১/১৫ - ১/২৫ = ২/৭৫; সময় = ৩৭.৫ ঘণ্টা।"
-    }
+      "en": "Work in 15 h = 0.625; remaining is filled by B; total = 37.5 hours.",
+      "as": "১৫ ঘণ্টাৰ কাম = ০.৬২৫; বাকী B য়ে ভৰায়; মুঠ = ৩৭.৫ ঘণ্টা। শুদ্ধ উত্তৰ: ৩৭.৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_leave"
+    ],
+    "_kind": "pipe_leave",
+    "_args": [
+      40,
+      60,
+      15
+    ]
   },
   {
-    "id": "pipes-cisterns-006",
+    "id": "pipes-cisterns-036",
     "q": {
-      "en": "Pipe A fills a tank in 9 hours and pipe B empties it in 12 hours. If both are opened together, how long will the tank take to fill?",
-      "as": "A নলে ৯ ঘণ্টাত টেংকি ভৰে আৰু B নলে ১২ ঘণ্টাত খালী কৰে। দুয়ো একেলগে খুলিলে টেংকি ভৰিবলৈ কিমান সময় লাগিব?"
+      "en": "Pipes A and B fill a tank in 45 and 90 hours. Both are opened for 18 hours, then A is closed. How long in total will the tank take to fill?",
+      "as": "A আৰু B নলে ৪৫ আৰু ৯০ ঘণ্টাত টেংকি ভৰে। ১৮ ঘণ্টা দুয়ো খোলাৰ পিছত A বন্ধ কৰা হয়। মুঠতে কিমান সময় লাগিব?"
     },
     "options": [
       {
-        "en": "39",
-        "as": "৩৯"
+        "en": "59",
+        "as": "৫৯"
       },
       {
-        "en": "33",
-        "as": "৩৩"
+        "en": "49",
+        "as": "৪৯"
       },
       {
-        "en": "42",
-        "as": "৪২"
+        "en": "64",
+        "as": "৬৪"
       },
       {
-        "en": "36",
-        "as": "৩৬"
+        "en": "54",
+        "as": "৫৪"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Net filling per hour = 1/9 - 1/12 = 1/36; time = 36 hours.",
-      "as": "ঘণ্টাত নিট ভৰণ = ১/৯ - ১/১২ = ১/৩৬; সময় = ৩৬ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-007",
-    "q": {
-      "en": "Pipe A fills a tank in 6 hours and pipe B in 12 hours. If both are opened together, how long will the tank take to fill?",
-      "as": "A নলে ৬ ঘণ্টাত আৰু B নলে ১২ ঘণ্টাত টেংকি ভৰে। দুয়ো একেলগে খুলিলে কিমান সময় লাগিব?"
+      "en": "Work in 18 h = 0.6; remaining is filled by B; total = 54 hours.",
+      "as": "১৮ ঘণ্টাৰ কাম = ০.৬; বাকী B য়ে ভৰায়; মুঠ = ৫৪ ঘণ্টা। শুদ্ধ উত্তৰ: ৫৪।"
     },
-    "options": [
-      {
-        "en": "4",
-        "as": "৪"
-      },
-      {
-        "en": "5",
-        "as": "৫"
-      },
-      {
-        "en": "3",
-        "as": "৩"
-      },
-      {
-        "en": "6",
-        "as": "৬"
-      }
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_leave"
     ],
-    "correct": 0,
-    "explanation": {
-      "en": "One hour's filling = 1/6 + 1/12 = 0.25; time = 4 hours.",
-      "as": "এঘণ্টাত ভৰণ = ১/৬ + ১/১২ = ০.২৫; সময় = ৪ ঘণ্টা।"
-    }
+    "_kind": "pipe_leave",
+    "_args": [
+      45,
+      90,
+      18
+    ]
   },
   {
-    "id": "pipes-cisterns-008",
+    "id": "pipes-cisterns-037",
     "q": {
-      "en": "Pipe A fills a tank in 10 hours and pipe B in 15 hours. If both are opened together, how long will the tank take to fill?",
-      "as": "A নলে ১০ ঘণ্টাত আৰু B নলে ১৫ ঘণ্টাত টেংকি ভৰে। দুয়ো একেলগে খুলিলে কিমান সময় লাগিব?"
+      "en": "A pipe fills 30 litres per minute. How long will it take to fill a tank of 500 litres?",
+      "as": "এটা নলে মিনিটত ৩০ লিটাৰ ভৰায়। ৫০০ লিটাৰৰ টেংকি ভৰিবলৈ কিমান মিনিট লাগিব?"
     },
     "options": [
       {
-        "en": "7",
-        "as": "৭"
+        "en": "55/3",
+        "as": "৫৫/৩"
       },
       {
-        "en": "6",
-        "as": "৬"
+        "en": "15",
+        "as": "১৫"
       },
       {
-        "en": "5",
-        "as": "৫"
+        "en": "50/3",
+        "as": "৫০/৩"
       },
       {
-        "en": "8",
-        "as": "৮"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "One hour's filling = 1/10 + 1/15 = 1/6; time = 6 hours.",
-      "as": "এঘণ্টাত ভৰণ = ১/১০ + ১/১৫ = ১/৬; সময় = ৬ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-009",
-    "q": {
-      "en": "Pipe A fills a tank in 12 hours and pipe B in 18 hours. If both are opened together, how long will the tank take to fill?",
-      "as": "A নলে ১২ ঘণ্টাত আৰু B নলে ১৮ ঘণ্টাত টেংকি ভৰে। দুয়ো একেলগে খুলিলে কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "8.2",
-        "as": "৮.২"
-      },
-      {
-        "en": "6.2",
-        "as": "৬.২"
-      },
-      {
-        "en": "9.2",
-        "as": "৯.২"
-      },
-      {
-        "en": "7.2",
-        "as": "৭.২"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "One hour's filling = 1/12 + 1/18 = 5/36; time = 7.2 hours.",
-      "as": "এঘণ্টাত ভৰণ = ১/১২ + ১/১৮ = ৫/৩৬; সময় = ৭.২ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-010",
-    "q": {
-      "en": "Pipe A fills a tank in 8 hours and pipe B in 24 hours. If both are opened together, how long will the tank take to fill?",
-      "as": "A নলে ৮ ঘণ্টাত আৰু B নলে ২৪ ঘণ্টাত টেংকি ভৰে। দুয়ো একেলগে খুলিলে কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "6",
-        "as": "৬"
-      },
-      {
-        "en": "7",
-        "as": "৭"
-      },
-      {
-        "en": "5",
-        "as": "৫"
-      },
-      {
-        "en": "8",
-        "as": "৮"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "One hour's filling = 1/8 + 1/24 = 1/6; time = 6 hours.",
-      "as": "এঘণ্টাত ভৰণ = ১/৮ + ১/২৪ = ১/৬; সময় = ৬ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-011",
-    "q": {
-      "en": "Pipe A fills a tank in 15 hours and pipe B in 20 hours. If both are opened together, how long will the tank take to fill?",
-      "as": "A নলে ১৫ ঘণ্টাত আৰু B নলে ২০ ঘণ্টাত টেংকি ভৰে। দুয়ো একেলগে খুলিলে কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "67/7",
-        "as": "৬৭/৭"
-      },
-      {
-        "en": "60/7",
-        "as": "৬০/৭"
-      },
-      {
-        "en": "53/7",
-        "as": "৫৩/৭"
-      },
-      {
-        "en": "74/7",
-        "as": "৭৪/৭"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "One hour's filling = 1/15 + 1/20 = 7/60; time = 60/7 hours.",
-      "as": "এঘণ্টাত ভৰণ = ১/১৫ + ১/২০ = ৭/৬০; সময় = ৬০/৭ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-012",
-    "q": {
-      "en": "Pipe A fills a tank in 9 hours and pipe B in 18 hours. If both are opened together, how long will the tank take to fill?",
-      "as": "A নলে ৯ ঘণ্টাত আৰু B নলে ১৮ ঘণ্টাত টেংকি ভৰে। দুয়ো একেলগে খুলিলে কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "7",
-        "as": "৭"
-      },
-      {
-        "en": "5",
-        "as": "৫"
-      },
-      {
-        "en": "6",
-        "as": "৬"
-      },
-      {
-        "en": "8",
-        "as": "৮"
+        "en": "20",
+        "as": "২০"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "One hour's filling = 1/9 + 1/18 = 1/6; time = 6 hours.",
-      "as": "এঘণ্টাত ভৰণ = ১/৯ + ১/১৮ = ১/৬; সময় = ৬ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-013",
-    "q": {
-      "en": "Three pipes fill a tank in 10, 15 and 30 hours respectively. Working together, how long will they take?",
-      "as": "তিনিটা নলে ক্ৰমে ১০, ১৫ আৰু ৩০ ঘণ্টাত টেংকি ভৰে। একেলগে কিমান সময় লাগিব?"
+      "en": "Time = 500 / 30 = 50/3 minutes.",
+      "as": "সময় = ৫০০ / ৩০ = ৫০/৩ মিনিট। শুদ্ধ উত্তৰ: ৫০/৩।"
     },
-    "options": [
-      {
-        "en": "6",
-        "as": "৬"
-      },
-      {
-        "en": "5",
-        "as": "৫"
-      },
-      {
-        "en": "4",
-        "as": "৪"
-      },
-      {
-        "en": "7",
-        "as": "৭"
-      }
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_capacity"
     ],
-    "correct": 1,
-    "explanation": {
-      "en": "One hour's filling = 1/10 + 1/15 + 1/30; time = 5 hours.",
-      "as": "এঘণ্টাত ভৰণ = ১/১০ + ১/১৫ + ১/৩০; সময় = ৫ ঘণ্টা।"
-    }
+    "_kind": "pipe_capacity",
+    "_args": [
+      500,
+      30
+    ]
   },
   {
-    "id": "pipes-cisterns-014",
+    "id": "pipes-cisterns-038",
     "q": {
-      "en": "Three pipes fill a tank in 12, 18 and 36 hours respectively. Working together, how long will they take?",
-      "as": "তিনিটা নলে ক্ৰমে ১২, ১৮ আৰু ৩৬ ঘণ্টাত টেংকি ভৰে। একেলগে কিমান সময় লাগিব?"
+      "en": "A pipe fills 45 litres per minute. How long will it take to fill a tank of 720 litres?",
+      "as": "এটা নলে মিনিটত ৪৫ লিটাৰ ভৰায়। ৭২০ লিটাৰৰ টেংকি ভৰিবলৈ কিমান মিনিট লাগিব?"
     },
     "options": [
       {
-        "en": "7",
-        "as": "৭"
+        "en": "17",
+        "as": "১৭"
       },
       {
-        "en": "5",
-        "as": "৫"
+        "en": "15",
+        "as": "১৫"
       },
       {
-        "en": "6",
-        "as": "৬"
-      },
-      {
-        "en": "8",
-        "as": "৮"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "One hour's filling = 1/12 + 1/18 + 1/36; time = 6 hours.",
-      "as": "এঘণ্টাত ভৰণ = ১/১২ + ১/১৮ + ১/৩৬; সময় = ৬ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-015",
-    "q": {
-      "en": "Three pipes fill a tank in 20, 30 and 60 hours respectively. Working together, how long will they take?",
-      "as": "তিনিটা নলে ক্ৰমে ২০, ৩০ আৰু ৬০ ঘণ্টাত টেংকি ভৰে। একেলগে কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "11",
-        "as": "১১"
-      },
-      {
-        "en": "9",
-        "as": "৯"
-      },
-      {
-        "en": "12",
-        "as": "১২"
-      },
-      {
-        "en": "10",
-        "as": "১০"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "One hour's filling = 1/20 + 1/30 + 1/60; time = 10 hours.",
-      "as": "এঘণ্টাত ভৰণ = ১/২০ + ১/৩০ + ১/৬০; সময় = ১০ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-016",
-    "q": {
-      "en": "Three pipes fill a tank in 12, 24 and 24 hours respectively. Working together, how long will they take?",
-      "as": "তিনিটা নলে ক্ৰমে ১২, ২৪ আৰু ২৪ ঘণ্টাত টেংকি ভৰে। একেলগে কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "6",
-        "as": "৬"
-      },
-      {
-        "en": "7",
-        "as": "৭"
-      },
-      {
-        "en": "5",
-        "as": "৫"
-      },
-      {
-        "en": "8",
-        "as": "৮"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "One hour's filling = 1/12 + 1/24 + 1/24; time = 6 hours.",
-      "as": "এঘণ্টাত ভৰণ = ১/১২ + ১/২৪ + ১/২৪; সময় = ৬ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-017",
-    "q": {
-      "en": "Three pipes fill a tank in 18, 36 and 36 hours respectively. Working together, how long will they take?",
-      "as": "তিনিটা নলে ক্ৰমে ১৮, ৩৬ আৰু ৩৬ ঘণ্টাত টেংকি ভৰে। একেলগে কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "9",
-        "as": "৯"
-      },
-      {
-        "en": "10",
-        "as": "১০"
-      },
-      {
-        "en": "8",
-        "as": "৮"
-      },
-      {
-        "en": "11",
-        "as": "১১"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "One hour's filling = 1/18 + 1/36 + 1/36; time = 9 hours.",
-      "as": "এঘণ্টাত ভৰণ = ১/১৮ + ১/৩৬ + ১/৩৬; সময় = ৯ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-018",
-    "q": {
-      "en": "Three pipes fill a tank in 15, 30 and 30 hours respectively. Working together, how long will they take?",
-      "as": "তিনিটা নলে ক্ৰমে ১৫, ৩০ আৰু ৩০ ঘণ্টাত টেংকি ভৰে। একেলগে কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "8.5",
-        "as": "৮.৫"
-      },
-      {
-        "en": "7.5",
-        "as": "৭.৫"
-      },
-      {
-        "en": "6.5",
-        "as": "৬.৫"
-      },
-      {
-        "en": "9.5",
-        "as": "৯.৫"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "One hour's filling = 1/15 + 1/30 + 1/30; time = 7.5 hours.",
-      "as": "এঘণ্টাত ভৰণ = ১/১৫ + ১/৩০ + ১/৩০; সময় = ৭.৫ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-019",
-    "q": {
-      "en": "Pipes A and B fill a tank in 10 and 15 hours, while pipe C empties it in 30 hours. If all three are opened, how long will the tank take to fill?",
-      "as": "A আৰু B নলে ১০ আৰু ১৫ ঘণ্টাত টেংকি ভৰে, C নলে ৩০ ঘণ্টাত খালী কৰে। তিনিও খুলিলে কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "8.5",
-        "as": "৮.৫"
-      },
-      {
-        "en": "6.5",
-        "as": "৬.৫"
-      },
-      {
-        "en": "7.5",
-        "as": "৭.৫"
-      },
-      {
-        "en": "9.5",
-        "as": "৯.৫"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Net rate = 1/10 + 1/15 - 1/30; time = 7.5 hours.",
-      "as": "নিট হাৰ = ১/১০ + ১/১৫ - ১/৩০; সময় = ৭.৫ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-020",
-    "q": {
-      "en": "Pipes A and B fill a tank in 12 and 18 hours, while pipe C empties it in 36 hours. If all three are opened, how long will the tank take to fill?",
-      "as": "A আৰু B নলে ১২ আৰু ১৮ ঘণ্টাত টেংকি ভৰে, C নলে ৩৬ ঘণ্টাত খালী কৰে। তিনিও খুলিলে কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "10",
-        "as": "১০"
-      },
-      {
-        "en": "8",
-        "as": "৮"
-      },
-      {
-        "en": "11",
-        "as": "১১"
-      },
-      {
-        "en": "9",
-        "as": "৯"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Net rate = 1/12 + 1/18 - 1/36; time = 9 hours.",
-      "as": "নিট হাৰ = ১/১২ + ১/১৮ - ১/৩৬; সময় = ৯ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-021",
-    "q": {
-      "en": "Pipes A and B fill a tank in 8 and 24 hours, while pipe C empties it in 12 hours. If all three are opened, how long will the tank take to fill?",
-      "as": "A আৰু B নলে ৮ আৰু ২৪ ঘণ্টাত টেংকি ভৰে, C নলে ১২ ঘণ্টাত খালী কৰে। তিনিও খুলিলে কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "13",
-        "as": "১৩"
-      },
-      {
-        "en": "11",
-        "as": "১১"
-      },
-      {
-        "en": "12",
-        "as": "১২"
-      },
-      {
-        "en": "14",
-        "as": "১৪"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Net rate = 1/8 + 1/24 - 1/12; time = 12 hours.",
-      "as": "নিট হাৰ = ১/৮ + ১/২৪ - ১/১২; সময় = ১২ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-022",
-    "q": {
-      "en": "Pipes A and B fill a tank in 6 and 12 hours, while pipe C empties it in 24 hours. If all three are opened, how long will the tank take to fill?",
-      "as": "A আৰু B নলে ৬ আৰু ১২ ঘণ্টাত টেংকি ভৰে, C নলে ২৪ ঘণ্টাত খালী কৰে। তিনিও খুলিলে কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "5.8",
-        "as": "৫.৮"
-      },
-      {
-        "en": "3.8",
-        "as": "৩.৮"
-      },
-      {
-        "en": "6.8",
-        "as": "৬.৮"
-      },
-      {
-        "en": "4.8",
-        "as": "৪.৮"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Net rate = 1/6 + 1/12 - 1/24; time = 4.8 hours.",
-      "as": "নিট হাৰ = ১/৬ + ১/১২ - ১/২৪; সময় = ৪.৮ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-023",
-    "q": {
-      "en": "Pipes A and B fill a tank in 15 and 20 hours, while pipe C empties it in 60 hours. If all three are opened, how long will the tank take to fill?",
-      "as": "A আৰু B নলে ১৫ আৰু ২০ ঘণ্টাত টেংকি ভৰে, C নলে ৬০ ঘণ্টাত খালী কৰে। তিনিও খুলিলে কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "10",
-        "as": "১০"
-      },
-      {
-        "en": "11",
-        "as": "১১"
-      },
-      {
-        "en": "9",
-        "as": "৯"
-      },
-      {
-        "en": "12",
-        "as": "১২"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Net rate = 1/15 + 1/20 - 1/60; time = 10 hours.",
-      "as": "নিট হাৰ = ১/১৫ + ১/২০ - ১/৬০; সময় = ১০ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-024",
-    "q": {
-      "en": "Pipes A and B fill a tank in 9 and 18 hours, while pipe C empties it in 36 hours. If all three are opened, how long will the tank take to fill?",
-      "as": "A আৰু B নলে ৯ আৰু ১৮ ঘণ্টাত টেংকি ভৰে, C নলে ৩৬ ঘণ্টাত খালী কৰে। তিনিও খুলিলে কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "8.2",
-        "as": "৮.২"
-      },
-      {
-        "en": "7.2",
-        "as": "৭.২"
-      },
-      {
-        "en": "6.2",
-        "as": "৬.২"
-      },
-      {
-        "en": "9.2",
-        "as": "৯.২"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Net rate = 1/9 + 1/18 - 1/36; time = 7.2 hours.",
-      "as": "নিট হাৰ = ১/৯ + ১/১৮ - ১/৩৬; সময় = ৭.২ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-025",
-    "q": {
-      "en": "Pipe A fills a tank in 10 hours. It is opened alone for 2 hours, then pipe B (which alone takes 15 hours) is also opened. Find the total time to fill the tank.",
-      "as": "A নলে ১০ ঘণ্টাত টেংকি ভৰে। ২ ঘণ্টা অকলে চলাৰ পিছত আৰু B নল (অকলে ১৫ ঘণ্টা লয়) খোলা হয়। টেংকি ভৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "7.8",
-        "as": "৭.৮"
-      },
-      {
-        "en": "5.8",
-        "as": "৫.৮"
-      },
-      {
-        "en": "8.8",
-        "as": "৮.৮"
-      },
-      {
-        "en": "6.8",
-        "as": "৬.৮"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Work in 2 h = 2/10; remaining = 1 - 2/10; combined rate = 1/10 + 1/15; total = 6.8 hours.",
-      "as": "২ ঘণ্টাৰ কাম = ২/১০; বাকী = ১ - ২/১০; মুঠ হাৰ = ১/১০ + ১/১৫; মুঠ = ৬.৮ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-026",
-    "q": {
-      "en": "Pipe A fills a tank in 12 hours. It is opened alone for 3 hours, then pipe B (which alone takes 18 hours) is also opened. Find the total time to fill the tank.",
-      "as": "A নলে ১২ ঘণ্টাত টেংকি ভৰে। ৩ ঘণ্টা অকলে চলাৰ পিছত আৰু B নল (অকলে ১৮ ঘণ্টা লয়) খোলা হয়। টেংকি ভৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "8.4",
-        "as": "৮.৪"
-      },
-      {
-        "en": "9.4",
-        "as": "৯.৪"
-      },
-      {
-        "en": "7.4",
-        "as": "৭.৪"
-      },
-      {
-        "en": "10.4",
-        "as": "১০.৪"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Work in 3 h = 3/12; remaining = 1 - 3/12; combined rate = 1/12 + 1/18; total = 8.4 hours.",
-      "as": "৩ ঘণ্টাৰ কাম = ৩/১২; বাকী = ১ - ৩/১২; মুঠ হাৰ = ১/১২ + ১/১৮; মুঠ = ৮.৪ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-027",
-    "q": {
-      "en": "Pipe A fills a tank in 8 hours. It is opened alone for 2 hours, then pipe B (which alone takes 12 hours) is also opened. Find the total time to fill the tank.",
-      "as": "A নলে ৮ ঘণ্টাত টেংকি ভৰে। ২ ঘণ্টা অকলে চলাৰ পিছত আৰু B নল (অকলে ১২ ঘণ্টা লয়) খোলা হয়। টেংকি ভৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "6.6",
-        "as": "৬.৬"
-      },
-      {
-        "en": "5.6",
-        "as": "৫.৬"
-      },
-      {
-        "en": "4.6",
-        "as": "৪.৬"
-      },
-      {
-        "en": "7.6",
-        "as": "৭.৬"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Work in 2 h = 2/8; remaining = 1 - 2/8; combined rate = 1/8 + 1/12; total = 5.6 hours.",
-      "as": "২ ঘণ্টাৰ কাম = ২/৮; বাকী = ১ - ২/৮; মুঠ হাৰ = ১/৮ + ১/১২; মুঠ = ৫.৬ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-028",
-    "q": {
-      "en": "Pipe A fills a tank in 15 hours. It is opened alone for 5 hours, then pipe B (which alone takes 20 hours) is also opened. Find the total time to fill the tank.",
-      "as": "A নলে ১৫ ঘণ্টাত টেংকি ভৰে। ৫ ঘণ্টা অকলে চলাৰ পিছত আৰু B নল (অকলে ২০ ঘণ্টা লয়) খোলা হয়। টেংকি ভৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "165/14",
-        "as": "১৬৫/১৪"
-      },
-      {
-        "en": "135/14",
-        "as": "১৩৫/১৪"
-      },
-      {
-        "en": "75/7",
-        "as": "৭৫/৭"
-      },
-      {
-        "en": "90/7",
-        "as": "৯০/৭"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Work in 5 h = 5/15; remaining = 1 - 5/15; combined rate = 1/15 + 1/20; total = 75/7 hours.",
-      "as": "৫ ঘণ্টাৰ কাম = ৫/১৫; বাকী = ১ - ৫/১৫; মুঠ হাৰ = ১/১৫ + ১/২০; মুঠ = ৭৫/৭ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-029",
-    "q": {
-      "en": "Pipe A fills a tank in 6 hours. It is opened alone for 2 hours, then pipe B (which alone takes 9 hours) is also opened. Find the total time to fill the tank.",
-      "as": "A নলে ৬ ঘণ্টাত টেংকি ভৰে। ২ ঘণ্টা অকলে চলাৰ পিছত আৰু B নল (অকলে ৯ ঘণ্টা লয়) খোলা হয়। টেংকি ভৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "5.4",
-        "as": "৫.৪"
-      },
-      {
-        "en": "4.4",
-        "as": "৪.৪"
-      },
-      {
-        "en": "3.4",
-        "as": "৩.৪"
-      },
-      {
-        "en": "6.4",
-        "as": "৬.৪"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Work in 2 h = 2/6; remaining = 1 - 2/6; combined rate = 1/6 + 1/9; total = 4.4 hours.",
-      "as": "২ ঘণ্টাৰ কাম = ২/৬; বাকী = ১ - ২/৬; মুঠ হাৰ = ১/৬ + ১/৯; মুঠ = ৪.৪ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-030",
-    "q": {
-      "en": "Pipe A fills a tank in 20 hours. It is opened alone for 4 hours, then pipe B (which alone takes 30 hours) is also opened. Find the total time to fill the tank.",
-      "as": "A নলে ২০ ঘণ্টাত টেংকি ভৰে। ৪ ঘণ্টা অকলে চলাৰ পিছত আৰু B নল (অকলে ৩০ ঘণ্টা লয়) খোলা হয়। টেংকি ভৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "14.96",
-        "as": "১৪.৯৬"
-      },
-      {
-        "en": "12.24",
-        "as": "১২.২৪"
-      },
-      {
-        "en": "13.6",
-        "as": "১৩.৬"
-      },
-      {
-        "en": "16.32",
-        "as": "১৬.৩২"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Work in 4 h = 4/20; remaining = 1 - 4/20; combined rate = 1/20 + 1/30; total = 13.6 hours.",
-      "as": "৪ ঘণ্টাৰ কাম = ৪/২০; বাকী = ১ - ৪/২০; মুঠ হাৰ = ১/২০ + ১/৩০; মুঠ = ১৩.৬ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-031",
-    "q": {
-      "en": "Pipes A and B fill a tank in 10 and 15 hours. Both are opened for 3 hours, then A is closed. How long in total will the tank take to fill?",
-      "as": "A আৰু B নলে ১০ আৰু ১৫ ঘণ্টাত টেংকি ভৰে। ৩ ঘণ্টা দুয়ো খোলাৰ পিছত A বন্ধ কৰা হয়। মুঠতে কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "11.55",
-        "as": "১১.৫৫"
-      },
-      {
-        "en": "9.45",
-        "as": "৯.৪৫"
-      },
-      {
-        "en": "12.6",
-        "as": "১২.৬"
-      },
-      {
-        "en": "10.5",
-        "as": "১০.৫"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Work in 3 h = 0.5; remaining is filled by B; total = 10.5 hours.",
-      "as": "৩ ঘণ্টাৰ কাম = ০.৫; বাকী B য়ে ভৰায়; মুঠ = ১০.৫ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-032",
-    "q": {
-      "en": "Pipes A and B fill a tank in 12 and 18 hours. Both are opened for 4 hours, then A is closed. How long in total will the tank take to fill?",
-      "as": "A আৰু B নলে ১২ আৰু ১৮ ঘণ্টাত টেংকি ভৰে। ৪ ঘণ্টা দুয়ো খোলাৰ পিছত A বন্ধ কৰা হয়। মুঠতে কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "12",
-        "as": "১২"
-      },
-      {
-        "en": "13",
-        "as": "১৩"
-      },
-      {
-        "en": "11",
-        "as": "১১"
-      },
-      {
-        "en": "14",
-        "as": "১৪"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Work in 4 h = 5/9; remaining is filled by B; total = 12 hours.",
-      "as": "৪ ঘণ্টাৰ কাম = ৫/৯; বাকী B য়ে ভৰায়; মুঠ = ১২ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-033",
-    "q": {
-      "en": "Pipes A and B fill a tank in 8 and 12 hours. Both are opened for 2 hours, then A is closed. How long in total will the tank take to fill?",
-      "as": "A আৰু B নলে ৮ আৰু ১২ ঘণ্টাত টেংকি ভৰে। ২ ঘণ্টা দুয়ো খোলাৰ পিছত A বন্ধ কৰা হয়। মুঠতে কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "9",
-        "as": "৯"
-      },
-      {
-        "en": "10",
-        "as": "১০"
-      },
-      {
-        "en": "8",
-        "as": "৮"
-      },
-      {
-        "en": "11",
-        "as": "১১"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Work in 2 h = 5/12; remaining is filled by B; total = 9 hours.",
-      "as": "২ ঘণ্টাৰ কাম = ৫/১২; বাকী B য়ে ভৰায়; মুঠ = ৯ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-034",
-    "q": {
-      "en": "Pipes A and B fill a tank in 15 and 20 hours. Both are opened for 5 hours, then A is closed. How long in total will the tank take to fill?",
-      "as": "A আৰু B নলে ১৫ আৰু ২০ ঘণ্টাত টেংকি ভৰে। ৫ ঘণ্টা দুয়ো খোলাৰ পিছত A বন্ধ কৰা হয়। মুঠতে কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "44/3",
-        "as": "৪৪/৩"
-      },
-      {
-        "en": "40/3",
-        "as": "৪০/৩"
-      },
-      {
-        "en": "12",
-        "as": "১২"
+        "en": "18",
+        "as": "১৮"
       },
       {
         "en": "16",
         "as": "১৬"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Work in 5 h = 7/12; remaining is filled by B; total = 40/3 hours.",
-      "as": "৫ ঘণ্টাৰ কাম = ৭/১২; বাকী B য়ে ভৰায়; মুঠ = ৪০/৩ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-035",
-    "q": {
-      "en": "Pipes A and B fill a tank in 6 and 9 hours. Both are opened for 2 hours, then A is closed. How long in total will the tank take to fill?",
-      "as": "A আৰু B নলে ৬ আৰু ৯ ঘণ্টাত টেংকি ভৰে। ২ ঘণ্টা দুয়ো খোলাৰ পিছত A বন্ধ কৰা হয়। মুঠতে কিমান সময় লাগিব?"
+      "en": "Time = 720 / 45 = 16 minutes.",
+      "as": "সময় = ৭২০ / ৪৫ = ১৬ মিনিট। শুদ্ধ উত্তৰ: ১৬।"
     },
-    "options": [
-      {
-        "en": "7",
-        "as": "৭"
-      },
-      {
-        "en": "5",
-        "as": "৫"
-      },
-      {
-        "en": "6",
-        "as": "৬"
-      },
-      {
-        "en": "8",
-        "as": "৮"
-      }
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_capacity"
     ],
-    "correct": 2,
-    "explanation": {
-      "en": "Work in 2 h = 5/9; remaining is filled by B; total = 6 hours.",
-      "as": "২ ঘণ্টাৰ কাম = ৫/৯; বাকী B য়ে ভৰায়; মুঠ = ৬ ঘণ্টা।"
-    }
+    "_kind": "pipe_capacity",
+    "_args": [
+      720,
+      45
+    ]
   },
   {
-    "id": "pipes-cisterns-036",
+    "id": "pipes-cisterns-039",
     "q": {
-      "en": "Pipes A and B fill a tank in 20 and 30 hours. Both are opened for 6 hours, then A is closed. How long in total will the tank take to fill?",
-      "as": "A আৰু B নলে ২০ আৰু ৩০ ঘণ্টাত টেংকি ভৰে। ৬ ঘণ্টা দুয়ো খোলাৰ পিছত A বন্ধ কৰা হয়। মুঠতে কিমান সময় লাগিব?"
+      "en": "A pipe fills 48 litres per minute. How long will it take to fill a tank of 840 litres?",
+      "as": "এটা নলে মিনিটত ৪৮ লিটাৰ ভৰায়। ৮৪০ লিটাৰৰ টেংকি ভৰিবলৈ কিমান মিনিট লাগিব?"
     },
     "options": [
       {
-        "en": "23",
-        "as": "২৩"
+        "en": "17.5",
+        "as": "১৭.৫"
       },
       {
-        "en": "19",
-        "as": "১৯"
+        "en": "19.25",
+        "as": "১৯.২৫"
       },
       {
-        "en": "25",
-        "as": "২৫"
+        "en": "15.75",
+        "as": "১৫.৭৫"
       },
       {
         "en": "21",
         "as": "২১"
       }
     ],
-    "correct": 3,
-    "explanation": {
-      "en": "Work in 6 h = 0.5; remaining is filled by B; total = 21 hours.",
-      "as": "৬ ঘণ্টাৰ কাম = ০.৫; বাকী B য়ে ভৰায়; মুঠ = ২১ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-037",
-    "q": {
-      "en": "A pipe fills 15 litres per minute. How long will it take to fill a tank of 120 litres?",
-      "as": "এটা নলে মিনিটত ১৫ লিটাৰ ভৰায়। ১২০ লিটাৰৰ টেংকি ভৰিবলৈ কিমান মিনিট লাগিব?"
-    },
-    "options": [
-      {
-        "en": "9",
-        "as": "৯"
-      },
-      {
-        "en": "7",
-        "as": "৭"
-      },
-      {
-        "en": "8",
-        "as": "৮"
-      },
-      {
-        "en": "10",
-        "as": "১০"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Time = 120 / 15 = 8 minutes.",
-      "as": "সময় = ১২০ / ১৫ = ৮ মিনিট।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-038",
-    "q": {
-      "en": "A pipe fills 25 litres per minute. How long will it take to fill a tank of 200 litres?",
-      "as": "এটা নলে মিনিটত ২৫ লিটাৰ ভৰায়। ২০০ লিটাৰৰ টেংকি ভৰিবলৈ কিমান মিনিট লাগিব?"
-    },
-    "options": [
-      {
-        "en": "9",
-        "as": "৯"
-      },
-      {
-        "en": "7",
-        "as": "৭"
-      },
-      {
-        "en": "10",
-        "as": "১০"
-      },
-      {
-        "en": "8",
-        "as": "৮"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Time = 200 / 25 = 8 minutes.",
-      "as": "সময় = ২০০ / ২৫ = ৮ মিনিট।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-039",
-    "q": {
-      "en": "A pipe fills 18 litres per minute. How long will it take to fill a tank of 360 litres?",
-      "as": "এটা নলে মিনিটত ১৮ লিটাৰ ভৰায়। ৩৬০ লিটাৰৰ টেংকি ভৰিবলৈ কিমান মিনিট লাগিব?"
-    },
-    "options": [
-      {
-        "en": "20",
-        "as": "২০"
-      },
-      {
-        "en": "22",
-        "as": "২২"
-      },
-      {
-        "en": "18",
-        "as": "১৮"
-      },
-      {
-        "en": "24",
-        "as": "২৪"
-      }
-    ],
     "correct": 0,
     "explanation": {
-      "en": "Time = 360 / 18 = 20 minutes.",
-      "as": "সময় = ৩৬০ / ১৮ = ২০ মিনিট।"
-    }
+      "en": "Time = 840 / 48 = 17.5 minutes.",
+      "as": "সময় = ৮৪০ / ৪৮ = ১৭.৫ মিনিট। শুদ্ধ উত্তৰ: ১৭.৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_capacity"
+    ],
+    "_kind": "pipe_capacity",
+    "_args": [
+      840,
+      48
+    ]
   },
   {
     "id": "pipes-cisterns-040",
     "q": {
-      "en": "A pipe fills 20 litres per minute. How long will it take to fill a tank of 500 litres?",
-      "as": "এটা নলে মিনিটত ২০ লিটাৰ ভৰায়। ৫০০ লিটাৰৰ টেংকি ভৰিবলৈ কিমান মিনিট লাগিব?"
+      "en": "A pipe fills 54 litres per minute. How long will it take to fill a tank of 960 litres?",
+      "as": "এটা নলে মিনিটত ৫৪ লিটাৰ ভৰায়। ৯৬০ লিটাৰৰ টেংকি ভৰিবলৈ কিমান মিনিট লাগিব?"
     },
     "options": [
       {
-        "en": "27",
-        "as": "২৭"
+        "en": "176/9",
+        "as": "১৭৬/৯"
       },
       {
-        "en": "25",
-        "as": "২৫"
-      },
-      {
-        "en": "23",
-        "as": "২৩"
-      },
-      {
-        "en": "29",
-        "as": "২৯"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Time = 500 / 20 = 25 minutes.",
-      "as": "সময় = ৫০০ / ২০ = ২৫ মিনিট।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-041",
-    "q": {
-      "en": "A pipe fills 30 litres per minute. How long will it take to fill a tank of 750 litres?",
-      "as": "এটা নলে মিনিটত ৩০ লিটাৰ ভৰায়। ৭৫০ লিটাৰৰ টেংকি ভৰিবলৈ কিমান মিনিট লাগিব?"
-    },
-    "options": [
-      {
-        "en": "27",
-        "as": "২৭"
-      },
-      {
-        "en": "23",
-        "as": "২৩"
-      },
-      {
-        "en": "29",
-        "as": "২৯"
-      },
-      {
-        "en": "25",
-        "as": "২৫"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Time = 750 / 30 = 25 minutes.",
-      "as": "সময় = ৭৫০ / ৩০ = ২৫ মিনিট।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-042",
-    "q": {
-      "en": "A pipe fills 45 litres per minute. How long will it take to fill a tank of 900 litres?",
-      "as": "এটা নলে মিনিটত ৪৫ লিটাৰ ভৰায়। ৯০০ লিটাৰৰ টেংকি ভৰিবলৈ কিমান মিনিট লাগিব?"
-    },
-    "options": [
-      {
-        "en": "20",
-        "as": "২০"
-      },
-      {
-        "en": "22",
-        "as": "২২"
-      },
-      {
-        "en": "18",
-        "as": "১৮"
-      },
-      {
-        "en": "24",
-        "as": "২৪"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Time = 900 / 45 = 20 minutes.",
-      "as": "সময় = ৯০০ / ৪৫ = ২০ মিনিট।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-043",
-    "q": {
-      "en": "Pipe A is 2 times as fast as pipe B. Together they fill a tank in 6 hours. How long would A alone take?",
-      "as": "A নল B নলতকৈ ২ গুণ বেগী। একেলগে ৬ ঘণ্টাত টেংকি ভৰে। A অকলে কিমান সময় ল'ব?"
-    },
-    "options": [
-      {
-        "en": "10",
-        "as": "১০"
-      },
-      {
-        "en": "9",
-        "as": "৯"
-      },
-      {
-        "en": "8",
-        "as": "৮"
-      },
-      {
-        "en": "11",
-        "as": "১১"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Together = 3 parts in 6 h; A's 2 parts take 6 x (2+1)/2 = 9 hours.",
-      "as": "একেলগে ৬ ঘণ্টাত ৩ অংশ; A ৰ ২ অংশই ৬ x (২+১)/২ = ৯ ঘণ্টা ল'ব।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-044",
-    "q": {
-      "en": "Pipe A is 3 times as fast as pipe B. Together they fill a tank in 12 hours. How long would A alone take?",
-      "as": "A নল B নলতকৈ ৩ গুণ বেগী। একেলগে ১২ ঘণ্টাত টেংকি ভৰে। A অকলে কিমান সময় ল'ব?"
-    },
-    "options": [
-      {
-        "en": "17",
-        "as": "১৭"
-      },
-      {
-        "en": "15",
-        "as": "১৫"
+        "en": "160/9",
+        "as": "১৬০/৯"
       },
       {
         "en": "16",
         "as": "১৬"
       },
       {
-        "en": "18",
-        "as": "১৮"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Together = 4 parts in 12 h; A's 3 parts take 12 x (3+1)/3 = 16 hours.",
-      "as": "একেলগে ১২ ঘণ্টাত ৪ অংশ; A ৰ ৩ অংশই ১২ x (৩+১)/৩ = ১৬ ঘণ্টা ল'ব।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-045",
-    "q": {
-      "en": "Pipe A is 4 times as fast as pipe B. Together they fill a tank in 10 hours. How long would A alone take?",
-      "as": "A নল B নলতকৈ ৪ গুণ বেগী। একেলগে ১০ ঘণ্টাত টেংকি ভৰে। A অকলে কিমান সময় ল'ব?"
-    },
-    "options": [
-      {
-        "en": "13.75",
-        "as": "১৩.৭৫"
-      },
-      {
-        "en": "12.5",
-        "as": "১২.৫"
-      },
-      {
-        "en": "11.25",
-        "as": "১১.২৫"
-      },
-      {
-        "en": "15",
-        "as": "১৫"
+        "en": "64/3",
+        "as": "৬৪/৩"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Together = 5 parts in 10 h; A's 4 parts take 10 x (4+1)/4 = 12.5 hours.",
-      "as": "একেলগে ১০ ঘণ্টাত ৫ অংশ; A ৰ ৪ অংশই ১০ x (৪+১)/৪ = ১২.৫ ঘণ্টা ল'ব।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-046",
-    "q": {
-      "en": "Pipe A is 5 times as fast as pipe B. Together they fill a tank in 12 hours. How long would A alone take?",
-      "as": "A নল B নলতকৈ ৫ গুণ বেগী। একেলগে ১২ ঘণ্টাত টেংকি ভৰে। A অকলে কিমান সময় ল'ব?"
+      "en": "Time = 960 / 54 = 160/9 minutes.",
+      "as": "সময় = ৯৬০ / ৫৪ = ১৬০/৯ মিনিট। শুদ্ধ উত্তৰ: ১৬০/৯।"
     },
-    "options": [
-      {
-        "en": "15.84",
-        "as": "১৫.৮৪"
-      },
-      {
-        "en": "12.96",
-        "as": "১২.৯৬"
-      },
-      {
-        "en": "14.4",
-        "as": "১৪.৪"
-      },
-      {
-        "en": "17.28",
-        "as": "১৭.২৮"
-      }
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_capacity"
     ],
-    "correct": 2,
-    "explanation": {
-      "en": "Together = 6 parts in 12 h; A's 5 parts take 12 x (5+1)/5 = 14.4 hours.",
-      "as": "একেলগে ১২ ঘণ্টাত ৬ অংশ; A ৰ ৫ অংশই ১২ x (৫+১)/৫ = ১৪.৪ ঘণ্টা ল'ব।"
-    }
+    "_kind": "pipe_capacity",
+    "_args": [
+      960,
+      54
+    ]
   },
   {
-    "id": "pipes-cisterns-047",
+    "id": "pipes-cisterns-041",
     "q": {
-      "en": "Pipe A is 2 times as fast as pipe B. Together they fill a tank in 15 hours. How long would A alone take?",
-      "as": "A নল B নলতকৈ ২ গুণ বেগী। একেলগে ১৫ ঘণ্টাত টেংকি ভৰে। A অকলে কিমান সময় ল'ব?"
+      "en": "A pipe fills 60 litres per minute. How long will it take to fill a tank of 1080 litres?",
+      "as": "এটা নলে মিনিটত ৬০ লিটাৰ ভৰায়। ১০৮০ লিটাৰৰ টেংকি ভৰিবলৈ কিমান মিনিট লাগিব?"
     },
     "options": [
-      {
-        "en": "24.75",
-        "as": "২৪.৭৫"
-      },
-      {
-        "en": "20.25",
-        "as": "২০.২৫"
-      },
-      {
-        "en": "27",
-        "as": "২৭"
-      },
-      {
-        "en": "22.5",
-        "as": "২২.৫"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Together = 3 parts in 15 h; A's 2 parts take 15 x (2+1)/2 = 22.5 hours.",
-      "as": "একেলগে ১৫ ঘণ্টাত ৩ অংশ; A ৰ ২ অংশই ১৫ x (২+১)/২ = ২২.৫ ঘণ্টা ল'ব।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-048",
-    "q": {
-      "en": "Pipe A is 5 times as fast as pipe B. Together they fill a tank in 15 hours. How long would A alone take?",
-      "as": "A নল B নলতকৈ ৫ গুণ বেগী। একেলগে ১৫ ঘণ্টাত টেংকি ভৰে। A অকলে কিমান সময় ল'ব?"
-    },
-    "options": [
-      {
-        "en": "18",
-        "as": "১৮"
-      },
       {
         "en": "19",
         "as": "১৯"
@@ -1431,145 +1681,323 @@
       {
         "en": "20",
         "as": "২০"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Together = 6 parts in 15 h; A's 5 parts take 15 x (5+1)/5 = 18 hours.",
-      "as": "একেলগে ১৫ ঘণ্টাত ৬ অংশ; A ৰ ৫ অংশই ১৫ x (৫+১)/৫ = ১৮ ঘণ্টা ল'ব।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-049",
-    "q": {
-      "en": "A pipe fills a tank in 8 hours. How long will it take to fill half the tank?",
-      "as": "এটা নলে ৮ ঘণ্টাত টেংকি ভৰায়। আধা টেংকি ভৰিবলৈ কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "4",
-        "as": "৪"
       },
       {
-        "en": "5",
-        "as": "৫"
-      },
-      {
-        "en": "3",
-        "as": "৩"
-      },
-      {
-        "en": "6",
-        "as": "৬"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Half tank time = 8 / 2 = 4 hours.",
-      "as": "আধা টেংকিৰ সময় = ৮ / ২ = ৪ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-050",
-    "q": {
-      "en": "A pipe fills a tank in 10 hours. How long will it take to fill half the tank?",
-      "as": "এটা নলে ১০ ঘণ্টাত টেংকি ভৰায়। আধা টেংকি ভৰিবলৈ কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "6",
-        "as": "৬"
-      },
-      {
-        "en": "5",
-        "as": "৫"
-      },
-      {
-        "en": "4",
-        "as": "৪"
-      },
-      {
-        "en": "7",
-        "as": "৭"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Half tank time = 10 / 2 = 5 hours.",
-      "as": "আধা টেংকিৰ সময় = ১০ / ২ = ৫ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-051",
-    "q": {
-      "en": "A pipe fills a tank in 12 hours. How long will it take to fill half the tank?",
-      "as": "এটা নলে ১২ ঘণ্টাত টেংকি ভৰায়। আধা টেংকি ভৰিবলৈ কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "7",
-        "as": "৭"
-      },
-      {
-        "en": "5",
-        "as": "৫"
-      },
-      {
-        "en": "6",
-        "as": "৬"
-      },
-      {
-        "en": "8",
-        "as": "৮"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Half tank time = 12 / 2 = 6 hours.",
-      "as": "আধা টেংকিৰ সময় = ১২ / ২ = ৬ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-052",
-    "q": {
-      "en": "A pipe fills a tank in 15 hours. How long will it take to fill half the tank?",
-      "as": "এটা নলে ১৫ ঘণ্টাত টেংকি ভৰায়। আধা টেংকি ভৰিবলৈ কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "8.5",
-        "as": "৮.৫"
-      },
-      {
-        "en": "6.5",
-        "as": "৬.৫"
-      },
-      {
-        "en": "9.5",
-        "as": "৯.৫"
-      },
-      {
-        "en": "7.5",
-        "as": "৭.৫"
+        "en": "18",
+        "as": "১৮"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Half tank time = 15 / 2 = 7.5 hours.",
-      "as": "আধা টেংকিৰ সময় = ১৫ / ২ = ৭.৫ ঘণ্টা।"
-    }
+      "en": "Time = 1080 / 60 = 18 minutes.",
+      "as": "সময় = ১০৮০ / ৬০ = ১৮ মিনিট। শুদ্ধ উত্তৰ: ১৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_capacity"
+    ],
+    "_kind": "pipe_capacity",
+    "_args": [
+      1080,
+      60
+    ]
   },
   {
-    "id": "pipes-cisterns-053",
+    "id": "pipes-cisterns-042",
     "q": {
-      "en": "A pipe fills a tank in 20 hours. How long will it take to fill half the tank?",
-      "as": "এটা নলে ২০ ঘণ্টাত টেংকি ভৰায়। আধা টেংকি ভৰিবলৈ কিমান সময় লাগিব?"
+      "en": "A pipe fills 75 litres per minute. How long will it take to fill a tank of 1200 litres?",
+      "as": "এটা নলে মিনিটত ৭৫ লিটাৰ ভৰায়। ১২০০ লিটাৰৰ টেংকি ভৰিবলৈ কিমান মিনিট লাগিব?"
     },
     "options": [
       {
-        "en": "11",
-        "as": "১১"
+        "en": "16",
+        "as": "১৬"
       },
+      {
+        "en": "17",
+        "as": "১৭"
+      },
+      {
+        "en": "15",
+        "as": "১৫"
+      },
+      {
+        "en": "18",
+        "as": "১৮"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Time = 1200 / 75 = 16 minutes.",
+      "as": "সময় = ১২০০ / ৭৫ = ১৬ মিনিট। শুদ্ধ উত্তৰ: ১৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_capacity"
+    ],
+    "_kind": "pipe_capacity",
+    "_args": [
+      1200,
+      75
+    ]
+  },
+  {
+    "id": "pipes-cisterns-043",
+    "q": {
+      "en": "Pipe A is 2 times as fast as pipe B. Together they fill a tank in 18 hours. How long would A alone take?",
+      "as": "A নল B নলতকৈ ২ গুণ বেগী। একেলগে ১৮ ঘণ্টাত টেংকি ভৰে। A অকলে কিমান সময় ল'ব?"
+    },
+    "options": [
+      {
+        "en": "29",
+        "as": "২৯"
+      },
+      {
+        "en": "27",
+        "as": "২৭"
+      },
+      {
+        "en": "25",
+        "as": "২৫"
+      },
+      {
+        "en": "31",
+        "as": "৩১"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Together = 3 parts in 18 h; A's 2 parts take 18 x (2+1)/2 = 27 hours.",
+      "as": "একেলগে ১৮ ঘণ্টাত ৩ অংশ; A ৰ ২ অংশই ১৮ x (২+১)/২ = ২৭ ঘণ্টা ল'ব। শুদ্ধ উত্তৰ: ২৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_efficiency"
+    ],
+    "_kind": "pipe_efficiency",
+    "_args": [
+      2,
+      18
+    ]
+  },
+  {
+    "id": "pipes-cisterns-044",
+    "q": {
+      "en": "Pipe A is 3 times as fast as pipe B. Together they fill a tank in 24 hours. How long would A alone take?",
+      "as": "A নল B নলতকৈ ৩ গুণ বেগী। একেলগে ২৪ ঘণ্টাত টেংকি ভৰে। A অকলে কিমান সময় ল'ব?"
+    },
+    "options": [
+      {
+        "en": "35",
+        "as": "৩৫"
+      },
+      {
+        "en": "29",
+        "as": "২৯"
+      },
+      {
+        "en": "32",
+        "as": "৩২"
+      },
+      {
+        "en": "38",
+        "as": "৩৮"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Together = 4 parts in 24 h; A's 3 parts take 24 x (3+1)/3 = 32 hours.",
+      "as": "একেলগে ২৪ ঘণ্টাত ৪ অংশ; A ৰ ৩ অংশই ২৪ x (৩+১)/৩ = ৩২ ঘণ্টা ল'ব। শুদ্ধ উত্তৰ: ৩২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_efficiency"
+    ],
+    "_kind": "pipe_efficiency",
+    "_args": [
+      3,
+      24
+    ]
+  },
+  {
+    "id": "pipes-cisterns-045",
+    "q": {
+      "en": "Pipe A is 4 times as fast as pipe B. Together they fill a tank in 30 hours. How long would A alone take?",
+      "as": "A নল B নলতকৈ ৪ গুণ বেগী। একেলগে ৩০ ঘণ্টাত টেংকি ভৰে। A অকলে কিমান সময় ল'ব?"
+    },
+    "options": [
+      {
+        "en": "41.25",
+        "as": "৪১.২৫"
+      },
+      {
+        "en": "37.5",
+        "as": "৩৭.৫"
+      },
+      {
+        "en": "33.75",
+        "as": "৩৩.৭৫"
+      },
+      {
+        "en": "45",
+        "as": "৪৫"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Together = 5 parts in 30 h; A's 4 parts take 30 x (4+1)/4 = 37.5 hours.",
+      "as": "একেলগে ৩০ ঘণ্টাত ৫ অংশ; A ৰ ৪ অংশই ৩০ x (৪+১)/৪ = ৩৭.৫ ঘণ্টা ল'ব। শুদ্ধ উত্তৰ: ৩৭.৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_efficiency"
+    ],
+    "_kind": "pipe_efficiency",
+    "_args": [
+      4,
+      30
+    ]
+  },
+  {
+    "id": "pipes-cisterns-046",
+    "q": {
+      "en": "Pipe A is 5 times as fast as pipe B. Together they fill a tank in 36 hours. How long would A alone take?",
+      "as": "A নল B নলতকৈ ৫ গুণ বেগী। একেলগে ৩৬ ঘণ্টাত টেংকি ভৰে। A অকলে কিমান সময় ল'ব?"
+    },
+    "options": [
+      {
+        "en": "47.52",
+        "as": "৪৭.৫২"
+      },
+      {
+        "en": "38.88",
+        "as": "৩৮.৮৮"
+      },
+      {
+        "en": "43.2",
+        "as": "৪৩.২"
+      },
+      {
+        "en": "51.84",
+        "as": "৫১.৮৪"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Together = 6 parts in 36 h; A's 5 parts take 36 x (5+1)/5 = 43.2 hours.",
+      "as": "একেলগে ৩৬ ঘণ্টাত ৬ অংশ; A ৰ ৫ অংশই ৩৬ x (৫+১)/৫ = ৪৩.২ ঘণ্টা ল'ব। শুদ্ধ উত্তৰ: ৪৩.২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_efficiency"
+    ],
+    "_kind": "pipe_efficiency",
+    "_args": [
+      5,
+      36
+    ]
+  },
+  {
+    "id": "pipes-cisterns-047",
+    "q": {
+      "en": "Pipe A is 6 times as fast as pipe B. Together they fill a tank in 42 hours. How long would A alone take?",
+      "as": "A নল B নলতকৈ ৬ গুণ বেগী। একেলগে ৪২ ঘণ্টাত টেংকি ভৰে। A অকলে কিমান সময় ল'ব?"
+    },
+    "options": [
+      {
+        "en": "53",
+        "as": "৫৩"
+      },
+      {
+        "en": "45",
+        "as": "৪৫"
+      },
+      {
+        "en": "57",
+        "as": "৫৭"
+      },
+      {
+        "en": "49",
+        "as": "৪৯"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Together = 7 parts in 42 h; A's 6 parts take 42 x (6+1)/6 = 49 hours.",
+      "as": "একেলগে ৪২ ঘণ্টাত ৭ অংশ; A ৰ ৬ অংশই ৪২ x (৬+১)/৬ = ৪৯ ঘণ্টা ল'ব। শুদ্ধ উত্তৰ: ৪৯।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_efficiency"
+    ],
+    "_kind": "pipe_efficiency",
+    "_args": [
+      6,
+      42
+    ]
+  },
+  {
+    "id": "pipes-cisterns-048",
+    "q": {
+      "en": "Pipe A is 8 times as fast as pipe B. Together they fill a tank in 45 hours. How long would A alone take?",
+      "as": "A নল B নলতকৈ ৮ গুণ বেগী। একেলগে ৪৫ ঘণ্টাত টেংকি ভৰে। A অকলে কিমান সময় ল'ব?"
+    },
+    "options": [
+      {
+        "en": "50.625",
+        "as": "৫০.৬২৫"
+      },
+      {
+        "en": "55.6875",
+        "as": "৫৫.৬৮৭৫"
+      },
+      {
+        "en": "45.5625",
+        "as": "৪৫.৫৬২৫"
+      },
+      {
+        "en": "60.75",
+        "as": "৬০.৭৫"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Together = 9 parts in 45 h; A's 8 parts take 45 x (8+1)/8 = 50.625 hours.",
+      "as": "একেলগে ৪৫ ঘণ্টাত ৯ অংশ; A ৰ ৮ অংশই ৪৫ x (৮+১)/৮ = ৫০.৬২৫ ঘণ্টা ল'ব। শুদ্ধ উত্তৰ: ৫০.৬২৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_efficiency"
+    ],
+    "_kind": "pipe_efficiency",
+    "_args": [
+      8,
+      45
+    ]
+  },
+  {
+    "id": "pipes-cisterns-049",
+    "q": {
+      "en": "A pipe fills a tank in 18 hours. How long will it take to fill half the tank?",
+      "as": "এটা নলে ১৮ ঘণ্টাত টেংকি ভৰায়। আধা টেংকি ভৰিবলৈ কিমান সময় লাগিব?"
+    },
+    "options": [
       {
         "en": "9",
         "as": "৯"
@@ -1579,18 +2007,112 @@
         "as": "১০"
       },
       {
+        "en": "8",
+        "as": "৮"
+      },
+      {
+        "en": "11",
+        "as": "১১"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Half tank time = 18 / 2 = 9 hours.",
+      "as": "আধা টেংকিৰ সময় = ১৮ / ২ = ৯ ঘণ্টা। শুদ্ধ উত্তৰ: ৯।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_half"
+    ],
+    "_kind": "pipe_half",
+    "_args": [
+      18
+    ]
+  },
+  {
+    "id": "pipes-cisterns-050",
+    "q": {
+      "en": "A pipe fills a tank in 22 hours. How long will it take to fill half the tank?",
+      "as": "এটা নলে ২২ ঘণ্টাত টেংকি ভৰায়। আধা টেংকি ভৰিবলৈ কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
         "en": "12",
         "as": "১২"
+      },
+      {
+        "en": "11",
+        "as": "১১"
+      },
+      {
+        "en": "10",
+        "as": "১০"
+      },
+      {
+        "en": "13",
+        "as": "১৩"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Half tank time = 22 / 2 = 11 hours.",
+      "as": "আধা টেংকিৰ সময় = ২২ / ২ = ১১ ঘণ্টা। শুদ্ধ উত্তৰ: ১১।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_half"
+    ],
+    "_kind": "pipe_half",
+    "_args": [
+      22
+    ]
+  },
+  {
+    "id": "pipes-cisterns-051",
+    "q": {
+      "en": "A pipe fills a tank in 26 hours. How long will it take to fill half the tank?",
+      "as": "এটা নলে ২৬ ঘণ্টাত টেংকি ভৰায়। আধা টেংকি ভৰিবলৈ কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "14",
+        "as": "১৪"
+      },
+      {
+        "en": "12",
+        "as": "১২"
+      },
+      {
+        "en": "13",
+        "as": "১৩"
+      },
+      {
+        "en": "15",
+        "as": "১৫"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Half tank time = 20 / 2 = 10 hours.",
-      "as": "আধা টেংকিৰ সময় = ২০ / ২ = ১০ ঘণ্টা।"
-    }
+      "en": "Half tank time = 26 / 2 = 13 hours.",
+      "as": "আধা টেংকিৰ সময় = ২৬ / ২ = ১৩ ঘণ্টা। শুদ্ধ উত্তৰ: ১৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_half"
+    ],
+    "_kind": "pipe_half",
+    "_args": [
+      26
+    ]
   },
   {
-    "id": "pipes-cisterns-054",
+    "id": "pipes-cisterns-052",
     "q": {
       "en": "A pipe fills a tank in 30 hours. How long will it take to fill half the tank?",
       "as": "এটা নলে ৩০ ঘণ্টাত টেংকি ভৰায়। আধা টেংকি ভৰিবলৈ কিমান সময় লাগিব?"
@@ -1616,14 +2138,64 @@
     "correct": 3,
     "explanation": {
       "en": "Half tank time = 30 / 2 = 15 hours.",
-      "as": "আধা টেংকিৰ সময় = ৩০ / ২ = ১৫ ঘণ্টা।"
-    }
+      "as": "আধা টেংকিৰ সময় = ৩০ / ২ = ১৫ ঘণ্টা। শুদ্ধ উত্তৰ: ১৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_half"
+    ],
+    "_kind": "pipe_half",
+    "_args": [
+      30
+    ]
   },
   {
-    "id": "pipes-cisterns-055",
+    "id": "pipes-cisterns-053",
     "q": {
-      "en": "Pipe A fills a tank in 10 hours, while pipes B and C empty it in 30 and 60 hours. If all three are opened, how long will the tank take to fill?",
-      "as": "A নলে ১০ ঘণ্টাত টেংকি ভৰে, B আৰু C নলে ৩০ আৰু ৬০ ঘণ্টাত খালী কৰে। তিনিও খুলিলে কিমান সময় লাগিব?"
+      "en": "A pipe fills a tank in 34 hours. How long will it take to fill half the tank?",
+      "as": "এটা নলে ৩৪ ঘণ্টাত টেংকি ভৰায়। আধা টেংকি ভৰিবলৈ কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "18",
+        "as": "১৮"
+      },
+      {
+        "en": "16",
+        "as": "১৬"
+      },
+      {
+        "en": "17",
+        "as": "১৭"
+      },
+      {
+        "en": "19",
+        "as": "১৯"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Half tank time = 34 / 2 = 17 hours.",
+      "as": "আধা টেংকিৰ সময় = ৩৪ / ২ = ১৭ ঘণ্টা। শুদ্ধ উত্তৰ: ১৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_half"
+    ],
+    "_kind": "pipe_half",
+    "_args": [
+      34
+    ]
+  },
+  {
+    "id": "pipes-cisterns-054",
+    "q": {
+      "en": "A pipe fills a tank in 38 hours. How long will it take to fill half the tank?",
+      "as": "এটা নলে ৩৮ ঘণ্টাত টেংকি ভৰায়। আধা টেংকি ভৰিবলৈ কিমান সময় লাগিব?"
     },
     "options": [
       {
@@ -1631,29 +2203,207 @@
         "as": "২০"
       },
       {
-        "en": "22",
-        "as": "২২"
-      },
-      {
         "en": "18",
         "as": "১৮"
       },
       {
+        "en": "21",
+        "as": "২১"
+      },
+      {
+        "en": "19",
+        "as": "১৯"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Half tank time = 38 / 2 = 19 hours.",
+      "as": "আধা টেংকিৰ সময় = ৩৮ / ২ = ১৯ ঘণ্টা। শুদ্ধ উত্তৰ: ১৯।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_half"
+    ],
+    "_kind": "pipe_half",
+    "_args": [
+      38
+    ]
+  },
+  {
+    "id": "pipes-cisterns-055",
+    "q": {
+      "en": "Pipe A fills a tank in 12 hours, while pipes B and C empty it in 36 and 72 hours. If all three are opened, how long will the tank take to fill?",
+      "as": "A নলে ১২ ঘণ্টাত টেংকি ভৰে, B আৰু C নলে ৩৬ আৰু ৭২ ঘণ্টাত খালী কৰে। তিনিও খুলিলে কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
         "en": "24",
         "as": "২৪"
+      },
+      {
+        "en": "26",
+        "as": "২৬"
+      },
+      {
+        "en": "22",
+        "as": "২২"
+      },
+      {
+        "en": "28",
+        "as": "২৮"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Net rate = 1/10 - 1/30 - 1/60; time = 20 hours.",
-      "as": "নিট হাৰ = ১/১০ - ১/৩০ - ১/৬০; সময় = ২০ ঘণ্টা।"
-    }
+      "en": "Net rate = 1/12 - 1/36 - 1/72; time = 24 hours.",
+      "as": "নিট হাৰ = ১/১২ - ১/৩৬ - ১/৭২; সময় = ২৪ ঘণ্টা। শুদ্ধ উত্তৰ: ২৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_two_drains"
+    ],
+    "_kind": "pipe_two_drains",
+    "_args": [
+      12,
+      36,
+      72
+    ]
   },
   {
     "id": "pipes-cisterns-056",
     "q": {
-      "en": "Pipe A fills a tank in 12 hours, while pipes B and C empty it in 24 and 48 hours. If all three are opened, how long will the tank take to fill?",
-      "as": "A নলে ১২ ঘণ্টাত টেংকি ভৰে, B আৰু C নলে ২৪ আৰু ৪৮ ঘণ্টাত খালী কৰে। তিনিও খুলিলে কিমান সময় লাগিব?"
+      "en": "Pipe A fills a tank in 15 hours, while pipes B and C empty it in 45 and 90 hours. If all three are opened, how long will the tank take to fill?",
+      "as": "A নলে ১৫ ঘণ্টাত টেংকি ভৰে, B আৰু C নলে ৪৫ আৰু ৯০ ঘণ্টাত খালী কৰে। তিনিও খুলিলে কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "33",
+        "as": "৩৩"
+      },
+      {
+        "en": "30",
+        "as": "৩০"
+      },
+      {
+        "en": "27",
+        "as": "২৭"
+      },
+      {
+        "en": "36",
+        "as": "৩৬"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Net rate = 1/15 - 1/45 - 1/90; time = 30 hours.",
+      "as": "নিট হাৰ = ১/১৫ - ১/৪৫ - ১/৯০; সময় = ৩০ ঘণ্টা। শুদ্ধ উত্তৰ: ৩০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_two_drains"
+    ],
+    "_kind": "pipe_two_drains",
+    "_args": [
+      15,
+      45,
+      90
+    ]
+  },
+  {
+    "id": "pipes-cisterns-057",
+    "q": {
+      "en": "Pipe A fills a tank in 18 hours, while pipes B and C empty it in 54 and 108 hours. If all three are opened, how long will the tank take to fill?",
+      "as": "A নলে ১৮ ঘণ্টাত টেংকি ভৰে, B আৰু C নলে ৫৪ আৰু ১০৮ ঘণ্টাত খালী কৰে। তিনিও খুলিলে কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "39",
+        "as": "৩৯"
+      },
+      {
+        "en": "33",
+        "as": "৩৩"
+      },
+      {
+        "en": "42",
+        "as": "৪২"
+      },
+      {
+        "en": "36",
+        "as": "৩৬"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Net rate = 1/18 - 1/54 - 1/108; time = 36 hours.",
+      "as": "নিট হাৰ = ১/১৮ - ১/৫৪ - ১/১০৮; সময় = ৩৬ ঘণ্টা। শুদ্ধ উত্তৰ: ৩৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_two_drains"
+    ],
+    "_kind": "pipe_two_drains",
+    "_args": [
+      18,
+      54,
+      108
+    ]
+  },
+  {
+    "id": "pipes-cisterns-058",
+    "q": {
+      "en": "Pipe A fills a tank in 20 hours, while pipes B and C empty it in 60 and 120 hours. If all three are opened, how long will the tank take to fill?",
+      "as": "A নলে ২০ ঘণ্টাত টেংকি ভৰে, B আৰু C নলে ৬০ আৰু ১২০ ঘণ্টাত খালী কৰে। তিনিও খুলিলে কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "40",
+        "as": "৪০"
+      },
+      {
+        "en": "44",
+        "as": "৪৪"
+      },
+      {
+        "en": "36",
+        "as": "৩৬"
+      },
+      {
+        "en": "48",
+        "as": "৪৮"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Net rate = 1/20 - 1/60 - 1/120; time = 40 hours.",
+      "as": "নিট হাৰ = ১/২০ - ১/৬০ - ১/১২০; সময় = ৪০ ঘণ্টা। শুদ্ধ উত্তৰ: ৪০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_two_drains"
+    ],
+    "_kind": "pipe_two_drains",
+    "_args": [
+      20,
+      60,
+      120
+    ]
+  },
+  {
+    "id": "pipes-cisterns-059",
+    "q": {
+      "en": "Pipe A fills a tank in 24 hours, while pipes B and C empty it in 72 and 144 hours. If all three are opened, how long will the tank take to fill?",
+      "as": "A নলে ২৪ ঘণ্টাত টেংকি ভৰে, B আৰু C নলে ৭২ আৰু ১৪৪ ঘণ্টাত খালী কৰে। তিনিও খুলিলে কিমান সময় লাগিব?"
     },
     "options": [
       {
@@ -1675,765 +2425,27 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Net rate = 1/12 - 1/24 - 1/48; time = 48 hours.",
-      "as": "নিট হাৰ = ১/১২ - ১/২৪ - ১/৪৮; সময় = ৪৮ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-057",
-    "q": {
-      "en": "Pipe A fills a tank in 8 hours, while pipes B and C empty it in 24 and 24 hours. If all three are opened, how long will the tank take to fill?",
-      "as": "A নলে ৮ ঘণ্টাত টেংকি ভৰে, B আৰু C নলে ২৪ আৰু ২৪ ঘণ্টাত খালী কৰে। তিনিও খুলিলে কিমান সময় লাগিব?"
+      "en": "Net rate = 1/24 - 1/72 - 1/144; time = 48 hours.",
+      "as": "নিট হাৰ = ১/২৪ - ১/৭২ - ১/১৪৪; সময় = ৪৮ ঘণ্টা। শুদ্ধ উত্তৰ: ৪৮।"
     },
-    "options": [
-      {
-        "en": "26",
-        "as": "২৬"
-      },
-      {
-        "en": "22",
-        "as": "২২"
-      },
-      {
-        "en": "28",
-        "as": "২৮"
-      },
-      {
-        "en": "24",
-        "as": "২৪"
-      }
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_two_drains"
     ],
-    "correct": 3,
-    "explanation": {
-      "en": "Net rate = 1/8 - 1/24 - 1/24; time = 24 hours.",
-      "as": "নিট হাৰ = ১/৮ - ১/২৪ - ১/২৪; সময় = ২৪ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-058",
-    "q": {
-      "en": "Pipe A fills a tank in 6 hours, while pipes B and C empty it in 12 and 24 hours. If all three are opened, how long will the tank take to fill?",
-      "as": "A নলে ৬ ঘণ্টাত টেংকি ভৰে, B আৰু C নলে ১২ আৰু ২৪ ঘণ্টাত খালী কৰে। তিনিও খুলিলে কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "24",
-        "as": "২৪"
-      },
-      {
-        "en": "26",
-        "as": "২৬"
-      },
-      {
-        "en": "22",
-        "as": "২২"
-      },
-      {
-        "en": "28",
-        "as": "২৮"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Net rate = 1/6 - 1/12 - 1/24; time = 24 hours.",
-      "as": "নিট হাৰ = ১/৬ - ১/১২ - ১/২৪; সময় = ২৪ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-059",
-    "q": {
-      "en": "Pipe A fills a tank in 9 hours, while pipes B and C empty it in 18 and 36 hours. If all three are opened, how long will the tank take to fill?",
-      "as": "A নলে ৯ ঘণ্টাত টেংকি ভৰে, B আৰু C নলে ১৮ আৰু ৩৬ ঘণ্টাত খালী কৰে। তিনিও খুলিলে কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "39",
-        "as": "৩৯"
-      },
-      {
-        "en": "36",
-        "as": "৩৬"
-      },
-      {
-        "en": "33",
-        "as": "৩৩"
-      },
-      {
-        "en": "42",
-        "as": "৪২"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Net rate = 1/9 - 1/18 - 1/36; time = 36 hours.",
-      "as": "নিট হাৰ = ১/৯ - ১/১৮ - ১/৩৬; সময় = ৩৬ ঘণ্টা।"
-    }
+    "_kind": "pipe_two_drains",
+    "_args": [
+      24,
+      72,
+      144
+    ]
   },
   {
     "id": "pipes-cisterns-060",
     "q": {
-      "en": "Pipe A fills a tank in 15 hours, while pipes B and C empty it in 60 and 60 hours. If all three are opened, how long will the tank take to fill?",
-      "as": "A নলে ১৫ ঘণ্টাত টেংকি ভৰে, B আৰু C নলে ৬০ আৰু ৬০ ঘণ্টাত খালী কৰে। তিনিও খুলিলে কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "33",
-        "as": "৩৩"
-      },
-      {
-        "en": "27",
-        "as": "২৭"
-      },
-      {
-        "en": "30",
-        "as": "৩০"
-      },
-      {
-        "en": "36",
-        "as": "৩৬"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Net rate = 1/15 - 1/60 - 1/60; time = 30 hours.",
-      "as": "নিট হাৰ = ১/১৫ - ১/৬০ - ১/৬০; সময় = ৩০ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-061",
-    "q": {
-      "en": "A pipe fills a tank in 10 hours. What percentage of the tank is filled in 4 hours?",
-      "as": "এটা নলে ১০ ঘণ্টাত টেংকি ভৰায়। ৪ ঘণ্টাত টেংকিৰ কিমান শতাংশ ভৰিব?"
-    },
-    "options": [
-      {
-        "en": "41%",
-        "as": "৪১%"
-      },
-      {
-        "en": "40%",
-        "as": "৪০%"
-      },
-      {
-        "en": "39%",
-        "as": "৩৯%"
-      },
-      {
-        "en": "42%",
-        "as": "৪২%"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Fraction filled = 4/10; percentage = 40%.",
-      "as": "ভৰা অংশ = ৪/১০; শতাংশ = ৪০%।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-062",
-    "q": {
-      "en": "A pipe fills a tank in 12 hours. What percentage of the tank is filled in 3 hours?",
-      "as": "এটা নলে ১২ ঘণ্টাত টেংকি ভৰায়। ৩ ঘণ্টাত টেংকিৰ কিমান শতাংশ ভৰিব?"
-    },
-    "options": [
-      {
-        "en": "26%",
-        "as": "২৬%"
-      },
-      {
-        "en": "24%",
-        "as": "২৪%"
-      },
-      {
-        "en": "25%",
-        "as": "২৫%"
-      },
-      {
-        "en": "27%",
-        "as": "২৭%"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Fraction filled = 3/12; percentage = 25%.",
-      "as": "ভৰা অংশ = ৩/১২; শতাংশ = ২৫%।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-063",
-    "q": {
-      "en": "A pipe fills a tank in 15 hours. What percentage of the tank is filled in 6 hours?",
-      "as": "এটা নলে ১৫ ঘণ্টাত টেংকি ভৰায়। ৬ ঘণ্টাত টেংকিৰ কিমান শতাংশ ভৰিব?"
-    },
-    "options": [
-      {
-        "en": "41%",
-        "as": "৪১%"
-      },
-      {
-        "en": "39%",
-        "as": "৩৯%"
-      },
-      {
-        "en": "42%",
-        "as": "৪২%"
-      },
-      {
-        "en": "40%",
-        "as": "৪০%"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Fraction filled = 6/15; percentage = 40%.",
-      "as": "ভৰা অংশ = ৬/১৫; শতাংশ = ৪০%।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-064",
-    "q": {
-      "en": "A pipe fills a tank in 20 hours. What percentage of the tank is filled in 5 hours?",
-      "as": "এটা নলে ২০ ঘণ্টাত টেংকি ভৰায়। ৫ ঘণ্টাত টেংকিৰ কিমান শতাংশ ভৰিব?"
-    },
-    "options": [
-      {
-        "en": "25%",
-        "as": "২৫%"
-      },
-      {
-        "en": "26%",
-        "as": "২৬%"
-      },
-      {
-        "en": "24%",
-        "as": "২৪%"
-      },
-      {
-        "en": "27%",
-        "as": "২৭%"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Fraction filled = 5/20; percentage = 25%.",
-      "as": "ভৰা অংশ = ৫/২০; শতাংশ = ২৫%।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-065",
-    "q": {
-      "en": "A pipe fills a tank in 8 hours. What percentage of the tank is filled in 2 hours?",
-      "as": "এটা নলে ৮ ঘণ্টাত টেংকি ভৰায়। ২ ঘণ্টাত টেংকিৰ কিমান শতাংশ ভৰিব?"
-    },
-    "options": [
-      {
-        "en": "25%",
-        "as": "২৫%"
-      },
-      {
-        "en": "26%",
-        "as": "২৬%"
-      },
-      {
-        "en": "24%",
-        "as": "২৪%"
-      },
-      {
-        "en": "27%",
-        "as": "২৭%"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Fraction filled = 2/8; percentage = 25%.",
-      "as": "ভৰা অংশ = ২/৮; শতাংশ = ২৫%।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-066",
-    "q": {
-      "en": "A pipe fills a tank in 30 hours. What percentage of the tank is filled in 6 hours?",
-      "as": "এটা নলে ৩০ ঘণ্টাত টেংকি ভৰায়। ৬ ঘণ্টাত টেংকিৰ কিমান শতাংশ ভৰিব?"
-    },
-    "options": [
-      {
-        "en": "21%",
-        "as": "২১%"
-      },
-      {
-        "en": "20%",
-        "as": "২০%"
-      },
-      {
-        "en": "19%",
-        "as": "১৯%"
-      },
-      {
-        "en": "22%",
-        "as": "২২%"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Fraction filled = 6/30; percentage = 20%.",
-      "as": "ভৰা অংশ = ৬/৩০; শতাংশ = ২০%।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-067",
-    "q": {
-      "en": "Pipe A fills a tank in 12 hours and pipe B in 20 hours. Find the ratio of their filling rates.",
-      "as": "A নলে ১২ ঘণ্টাত আৰু B নলে ২০ ঘণ্টাত টেংকি ভৰায়। সিহঁতৰ ভৰণ হাৰৰ অনুপাত নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "3:5",
-        "as": "৩:৫"
-      },
-      {
-        "en": "20:13",
-        "as": "২০:১৩"
-      },
-      {
-        "en": "5:3",
-        "as": "৫:৩"
-      },
-      {
-        "en": "7:4",
-        "as": "৭:৪"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Rate ratio = 1/12 : 1/20 = 20 : 12 = 5:3.",
-      "as": "হাৰৰ অনুপাত = ১/১২ : ১/২০ = ২০ : ১২ = ৫:৩।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-068",
-    "q": {
-      "en": "Pipe A fills a tank in 8 hours and pipe B in 14 hours. Find the ratio of their filling rates.",
-      "as": "A নলে ৮ ঘণ্টাত আৰু B নলে ১৪ ঘণ্টাত টেংকি ভৰায়। সিহঁতৰ ভৰণ হাৰৰ অনুপাত নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "4:7",
-        "as": "৪:৭"
-      },
-      {
-        "en": "14:9",
-        "as": "১৪:৯"
-      },
-      {
-        "en": "15:8",
-        "as": "১৫:৮"
-      },
-      {
-        "en": "7:4",
-        "as": "৭:৪"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Rate ratio = 1/8 : 1/14 = 14 : 8 = 7:4.",
-      "as": "হাৰৰ অনুপাত = ১/৮ : ১/১৪ = ১৪ : ৮ = ৭:৪।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-069",
-    "q": {
-      "en": "Pipe A fills a tank in 6 hours and pipe B in 15 hours. Find the ratio of their filling rates.",
-      "as": "A নলে ৬ ঘণ্টাত আৰু B নলে ১৫ ঘণ্টাত টেংকি ভৰায়। সিহঁতৰ ভৰণ হাৰৰ অনুপাত নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "2:5",
-        "as": "২:৫"
-      },
-      {
-        "en": "15:7",
-        "as": "১৫:৭"
-      },
-      {
-        "en": "5:2",
-        "as": "৫:২"
-      },
-      {
-        "en": "8:3",
-        "as": "৮:৩"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Rate ratio = 1/6 : 1/15 = 15 : 6 = 5:2.",
-      "as": "হাৰৰ অনুপাত = ১/৬ : ১/১৫ = ১৫ : ৬ = ৫:২।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-070",
-    "q": {
-      "en": "Pipe A fills a tank in 15 hours and pipe B in 25 hours. Find the ratio of their filling rates.",
-      "as": "A নলে ১৫ ঘণ্টাত আৰু B নলে ২৫ ঘণ্টাত টেংকি ভৰায়। সিহঁতৰ ভৰণ হাৰৰ অনুপাত নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "3:5",
-        "as": "৩:৫"
-      },
-      {
-        "en": "25:16",
-        "as": "২৫:১৬"
-      },
-      {
-        "en": "26:15",
-        "as": "২৬:১৫"
-      },
-      {
-        "en": "5:3",
-        "as": "৫:৩"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Rate ratio = 1/15 : 1/25 = 25 : 15 = 5:3.",
-      "as": "হাৰৰ অনুপাত = ১/১৫ : ১/২৫ = ২৫ : ১৫ = ৫:৩।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-071",
-    "q": {
-      "en": "Pipe A fills a tank in 20 hours and pipe B in 36 hours. Find the ratio of their filling rates.",
-      "as": "A নলে ২০ ঘণ্টাত আৰু B নলে ৩৬ ঘণ্টাত টেংকি ভৰায়। সিহঁতৰ ভৰণ হাৰৰ অনুপাত নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "9:5",
-        "as": "৯:৫"
-      },
-      {
-        "en": "5:9",
-        "as": "৫:৯"
-      },
-      {
-        "en": "12:7",
-        "as": "১২:৭"
-      },
-      {
-        "en": "37:20",
-        "as": "৩৭:২০"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Rate ratio = 1/20 : 1/36 = 36 : 20 = 9:5.",
-      "as": "হাৰৰ অনুপাত = ১/২০ : ১/৩৬ = ৩৬ : ২০ = ৯:৫।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-072",
-    "q": {
-      "en": "Pipe A fills a tank in 10 hours and pipe B in 25 hours. Find the ratio of their filling rates.",
-      "as": "A নলে ১০ ঘণ্টাত আৰু B নলে ২৫ ঘণ্টাত টেংকি ভৰায়। সিহঁতৰ ভৰণ হাৰৰ অনুপাত নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "2:5",
-        "as": "২:৫"
-      },
-      {
-        "en": "5:2",
-        "as": "৫:২"
-      },
-      {
-        "en": "25:11",
-        "as": "২৫:১১"
-      },
-      {
-        "en": "13:5",
-        "as": "১৩:৫"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Rate ratio = 1/10 : 1/25 = 25 : 10 = 5:2.",
-      "as": "হাৰৰ অনুপাত = ১/১০ : ১/২৫ = ২৫ : ১০ = ৫:২।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-073",
-    "q": {
-      "en": "Pipe A fills a tank in 10 hours and pipe B in 15 hours. They are opened alternately for one hour each, starting with A. How long will the tank take to fill?",
-      "as": "A নলে ১০ ঘণ্টাত আৰু B নলে ১৫ ঘণ্টাত টেংকি ভৰায়। A ৰ পৰা আৰম্ভ কৰি এঘণ্টা এঘণ্টাকৈ পাল পাতি খুলিলে কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "13",
-        "as": "১৩"
-      },
-      {
-        "en": "11",
-        "as": "১১"
-      },
-      {
-        "en": "14",
-        "as": "১৪"
-      },
-      {
-        "en": "12",
-        "as": "১২"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Two hours' filling = 1/10 + 1/15; time = 2 / (1/10 + 1/15) = 12 hours.",
-      "as": "দুঘণ্টাৰ ভৰণ = ১/১০ + ১/১৫; সময় = ২ / (১/১০ + ১/১৫) = ১২ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-074",
-    "q": {
-      "en": "Pipe A fills a tank in 12 hours and pipe B in 24 hours. They are opened alternately for one hour each, starting with A. How long will the tank take to fill?",
-      "as": "A নলে ১২ ঘণ্টাত আৰু B নলে ২৪ ঘণ্টাত টেংকি ভৰায়। A ৰ পৰা আৰম্ভ কৰি এঘণ্টা এঘণ্টাকৈ পাল পাতি খুলিলে কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "16",
-        "as": "১৬"
-      },
-      {
-        "en": "17",
-        "as": "১৭"
-      },
-      {
-        "en": "15",
-        "as": "১৫"
-      },
-      {
-        "en": "18",
-        "as": "১৮"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Two hours' filling = 1/12 + 1/24; time = 2 / (1/12 + 1/24) = 16 hours.",
-      "as": "দুঘণ্টাৰ ভৰণ = ১/১২ + ১/২৪; সময় = ২ / (১/১২ + ১/২৪) = ১৬ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-075",
-    "q": {
-      "en": "Pipe A fills a tank in 6 hours and pipe B in 12 hours. They are opened alternately for one hour each, starting with A. How long will the tank take to fill?",
-      "as": "A নলে ৬ ঘণ্টাত আৰু B নলে ১২ ঘণ্টাত টেংকি ভৰায়। A ৰ পৰা আৰম্ভ কৰি এঘণ্টা এঘণ্টাকৈ পাল পাতি খুলিলে কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "9",
-        "as": "৯"
-      },
-      {
-        "en": "8",
-        "as": "৮"
-      },
-      {
-        "en": "7",
-        "as": "৭"
-      },
-      {
-        "en": "10",
-        "as": "১০"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Two hours' filling = 1/6 + 1/12; time = 2 / (1/6 + 1/12) = 8 hours.",
-      "as": "দুঘণ্টাৰ ভৰণ = ১/৬ + ১/১২; সময় = ২ / (১/৬ + ১/১২) = ৮ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-076",
-    "q": {
-      "en": "Pipe A fills a tank in 8 hours and pipe B in 24 hours. They are opened alternately for one hour each, starting with A. How long will the tank take to fill?",
-      "as": "A নলে ৮ ঘণ্টাত আৰু B নলে ২৪ ঘণ্টাত টেংকি ভৰায়। A ৰ পৰা আৰম্ভ কৰি এঘণ্টা এঘণ্টাকৈ পাল পাতি খুলিলে কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "13",
-        "as": "১৩"
-      },
-      {
-        "en": "11",
-        "as": "১১"
-      },
-      {
-        "en": "12",
-        "as": "১২"
-      },
-      {
-        "en": "14",
-        "as": "১৪"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Two hours' filling = 1/8 + 1/24; time = 2 / (1/8 + 1/24) = 12 hours.",
-      "as": "দুঘণ্টাৰ ভৰণ = ১/৮ + ১/২৪; সময় = ২ / (১/৮ + ১/২৪) = ১২ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-077",
-    "q": {
-      "en": "Pipe A fills a tank in 9 hours and pipe B in 18 hours. They are opened alternately for one hour each, starting with A. How long will the tank take to fill?",
-      "as": "A নলে ৯ ঘণ্টাত আৰু B নলে ১৮ ঘণ্টাত টেংকি ভৰায়। A ৰ পৰা আৰম্ভ কৰি এঘণ্টা এঘণ্টাকৈ পাল পাতি খুলিলে কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "13",
-        "as": "১৩"
-      },
-      {
-        "en": "12",
-        "as": "১২"
-      },
-      {
-        "en": "11",
-        "as": "১১"
-      },
-      {
-        "en": "14",
-        "as": "১৪"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Two hours' filling = 1/9 + 1/18; time = 2 / (1/9 + 1/18) = 12 hours.",
-      "as": "দুঘণ্টাৰ ভৰণ = ১/৯ + ১/১৮; সময় = ২ / (১/৯ + ১/১৮) = ১২ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-078",
-    "q": {
-      "en": "Pipe A fills a tank in 15 hours and pipe B in 30 hours. They are opened alternately for one hour each, starting with A. How long will the tank take to fill?",
-      "as": "A নলে ১৫ ঘণ্টাত আৰু B নলে ৩০ ঘণ্টাত টেংকি ভৰায়। A ৰ পৰা আৰম্ভ কৰি এঘণ্টা এঘণ্টাকৈ পাল পাতি খুলিলে কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "22",
-        "as": "২২"
-      },
-      {
-        "en": "18",
-        "as": "১৮"
-      },
-      {
-        "en": "20",
-        "as": "২০"
-      },
-      {
-        "en": "24",
-        "as": "২৪"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Two hours' filling = 1/15 + 1/30; time = 2 / (1/15 + 1/30) = 20 hours.",
-      "as": "দুঘণ্টাৰ ভৰণ = ১/১৫ + ১/৩০; সময় = ২ / (১/১৫ + ১/৩০) = ২০ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-079",
-    "q": {
-      "en": "A pipe fills a tank in 10 hours, but due to a leak it takes 15 hours. How long would the leak alone take to empty the full tank?",
-      "as": "এটা নলে ১০ ঘণ্টাত টেংকি ভৰায়, কিন্তু লিকৰ বাবে ১৫ ঘণ্টা লাগে। লিকে অকলে ভৰা টেংকি কিমান সময়ত খালী কৰিব?"
-    },
-    "options": [
-      {
-        "en": "33",
-        "as": "৩৩"
-      },
-      {
-        "en": "27",
-        "as": "২৭"
-      },
-      {
-        "en": "36",
-        "as": "৩৬"
-      },
-      {
-        "en": "30",
-        "as": "৩০"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Leak rate = 1/10 - 1/15; leak alone = 30 hours.",
-      "as": "লিকৰ হাৰ = ১/১০ - ১/১৫; লিক অকলে = ৩০ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-080",
-    "q": {
-      "en": "A pipe fills a tank in 12 hours, but due to a leak it takes 18 hours. How long would the leak alone take to empty the full tank?",
-      "as": "এটা নলে ১২ ঘণ্টাত টেংকি ভৰায়, কিন্তু লিকৰ বাবে ১৮ ঘণ্টা লাগে। লিকে অকলে ভৰা টেংকি কিমান সময়ত খালী কৰিব?"
-    },
-    "options": [
-      {
-        "en": "36",
-        "as": "৩৬"
-      },
-      {
-        "en": "39",
-        "as": "৩৯"
-      },
-      {
-        "en": "33",
-        "as": "৩৩"
-      },
-      {
-        "en": "42",
-        "as": "৪২"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Leak rate = 1/12 - 1/18; leak alone = 36 hours.",
-      "as": "লিকৰ হাৰ = ১/১২ - ১/১৮; লিক অকলে = ৩৬ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-081",
-    "q": {
-      "en": "A pipe fills a tank in 8 hours, but due to a leak it takes 12 hours. How long would the leak alone take to empty the full tank?",
-      "as": "এটা নলে ৮ ঘণ্টাত টেংকি ভৰায়, কিন্তু লিকৰ বাবে ১২ ঘণ্টা লাগে। লিকে অকলে ভৰা টেংকি কিমান সময়ত খালী কৰিব?"
-    },
-    "options": [
-      {
-        "en": "24",
-        "as": "২৪"
-      },
-      {
-        "en": "26",
-        "as": "২৬"
-      },
-      {
-        "en": "22",
-        "as": "২২"
-      },
-      {
-        "en": "28",
-        "as": "২৮"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Leak rate = 1/8 - 1/12; leak alone = 24 hours.",
-      "as": "লিকৰ হাৰ = ১/৮ - ১/১২; লিক অকলে = ২৪ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-082",
-    "q": {
-      "en": "A pipe fills a tank in 15 hours, but due to a leak it takes 20 hours. How long would the leak alone take to empty the full tank?",
-      "as": "এটা নলে ১৫ ঘণ্টাত টেংকি ভৰায়, কিন্তু লিকৰ বাবে ২০ ঘণ্টা লাগে। লিকে অকলে ভৰা টেংকি কিমান সময়ত খালী কৰিব?"
+      "en": "Pipe A fills a tank in 30 hours, while pipes B and C empty it in 90 and 180 hours. If all three are opened, how long will the tank take to fill?",
+      "as": "A নলে ৩০ ঘণ্টাত টেংকি ভৰে, B আৰু C নলে ৯০ আৰু ১৮০ ঘণ্টাত খালী কৰে। তিনিও খুলিলে কিমান সময় লাগিব?"
     },
     "options": [
       {
@@ -2441,31 +2453,580 @@
         "as": "৬৬"
       },
       {
-        "en": "60",
-        "as": "৬০"
-      },
-      {
         "en": "54",
         "as": "৫৪"
+      },
+      {
+        "en": "60",
+        "as": "৬০"
       },
       {
         "en": "72",
         "as": "৭২"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Leak rate = 1/15 - 1/20; leak alone = 60 hours.",
-      "as": "লিকৰ হাৰ = ১/১৫ - ১/২০; লিক অকলে = ৬০ ঘণ্টা।"
-    }
+      "en": "Net rate = 1/30 - 1/90 - 1/180; time = 60 hours.",
+      "as": "নিট হাৰ = ১/৩০ - ১/৯০ - ১/১৮০; সময় = ৬০ ঘণ্টা। শুদ্ধ উত্তৰ: ৬০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_two_drains"
+    ],
+    "_kind": "pipe_two_drains",
+    "_args": [
+      30,
+      90,
+      180
+    ]
   },
   {
-    "id": "pipes-cisterns-083",
+    "id": "pipes-cisterns-061",
     "q": {
-      "en": "A pipe fills a tank in 9 hours, but due to a leak it takes 12 hours. How long would the leak alone take to empty the full tank?",
-      "as": "এটা নলে ৯ ঘণ্টাত টেংকি ভৰায়, কিন্তু লিকৰ বাবে ১২ ঘণ্টা লাগে। লিকে অকলে ভৰা টেংকি কিমান সময়ত খালী কৰিব?"
+      "en": "A pipe fills a tank in 20 hours. What percentage of the tank is filled in 5 hours?",
+      "as": "এটা নলে ২০ ঘণ্টাত টেংকি ভৰায়। ৫ ঘণ্টাত টেংকিৰ কিমান শতাংশ ভৰিব?"
     },
     "options": [
+      {
+        "en": "26%",
+        "as": "২৬%"
+      },
+      {
+        "en": "25%",
+        "as": "২৫%"
+      },
+      {
+        "en": "24%",
+        "as": "২৪%"
+      },
+      {
+        "en": "27%",
+        "as": "২৭%"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Fraction filled = 5/20; percentage = 25%.",
+      "as": "ভৰা অংশ = ৫/২০; শতাংশ = ২৫%। শুদ্ধ উত্তৰ: ২৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_percent"
+    ],
+    "_kind": "pipe_percent",
+    "_args": [
+      20,
+      5
+    ]
+  },
+  {
+    "id": "pipes-cisterns-062",
+    "q": {
+      "en": "A pipe fills a tank in 24 hours. What percentage of the tank is filled in 6 hours?",
+      "as": "এটা নলে ২৪ ঘণ্টাত টেংকি ভৰায়। ৬ ঘণ্টাত টেংকিৰ কিমান শতাংশ ভৰিব?"
+    },
+    "options": [
+      {
+        "en": "26%",
+        "as": "২৬%"
+      },
+      {
+        "en": "24%",
+        "as": "২৪%"
+      },
+      {
+        "en": "25%",
+        "as": "২৫%"
+      },
+      {
+        "en": "27%",
+        "as": "২৭%"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Fraction filled = 6/24; percentage = 25%.",
+      "as": "ভৰা অংশ = ৬/২৪; শতাংশ = ২৫%। শুদ্ধ উত্তৰ: ২৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_percent"
+    ],
+    "_kind": "pipe_percent",
+    "_args": [
+      24,
+      6
+    ]
+  },
+  {
+    "id": "pipes-cisterns-063",
+    "q": {
+      "en": "A pipe fills a tank in 30 hours. What percentage of the tank is filled in 8 hours?",
+      "as": "এটা নলে ৩০ ঘণ্টাত টেংকি ভৰায়। ৮ ঘণ্টাত টেংকিৰ কিমান শতাংশ ভৰিব?"
+    },
+    "options": [
+      {
+        "en": "83/3%",
+        "as": "৮৩/৩%"
+      },
+      {
+        "en": "77/3%",
+        "as": "৭৭/৩%"
+      },
+      {
+        "en": "86/3%",
+        "as": "৮৬/৩%"
+      },
+      {
+        "en": "80/3%",
+        "as": "৮০/৩%"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Fraction filled = 8/30; percentage = 80/3%.",
+      "as": "ভৰা অংশ = ৮/৩০; শতাংশ = ৮০/৩%। শুদ্ধ উত্তৰ: ৮০/৩%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_percent"
+    ],
+    "_kind": "pipe_percent",
+    "_args": [
+      30,
+      8
+    ]
+  },
+  {
+    "id": "pipes-cisterns-064",
+    "q": {
+      "en": "A pipe fills a tank in 36 hours. What percentage of the tank is filled in 9 hours?",
+      "as": "এটা নলে ৩৬ ঘণ্টাত টেংকি ভৰায়। ৯ ঘণ্টাত টেংকিৰ কিমান শতাংশ ভৰিব?"
+    },
+    "options": [
+      {
+        "en": "25%",
+        "as": "২৫%"
+      },
+      {
+        "en": "26%",
+        "as": "২৬%"
+      },
+      {
+        "en": "24%",
+        "as": "২৪%"
+      },
+      {
+        "en": "27%",
+        "as": "২৭%"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Fraction filled = 9/36; percentage = 25%.",
+      "as": "ভৰা অংশ = ৯/৩৬; শতাংশ = ২৫%। শুদ্ধ উত্তৰ: ২৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_percent"
+    ],
+    "_kind": "pipe_percent",
+    "_args": [
+      36,
+      9
+    ]
+  },
+  {
+    "id": "pipes-cisterns-065",
+    "q": {
+      "en": "A pipe fills a tank in 40 hours. What percentage of the tank is filled in 15 hours?",
+      "as": "এটা নলে ৪০ ঘণ্টাত টেংকি ভৰায়। ১৫ ঘণ্টাত টেংকিৰ কিমান শতাংশ ভৰিব?"
+    },
+    "options": [
+      {
+        "en": "37.5%",
+        "as": "৩৭.৫%"
+      },
+      {
+        "en": "38.5%",
+        "as": "৩৮.৫%"
+      },
+      {
+        "en": "36.5%",
+        "as": "৩৬.৫%"
+      },
+      {
+        "en": "39.5%",
+        "as": "৩৯.৫%"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Fraction filled = 15/40; percentage = 37.5%.",
+      "as": "ভৰা অংশ = ১৫/৪০; শতাংশ = ৩৭.৫%। শুদ্ধ উত্তৰ: ৩৭.৫%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_percent"
+    ],
+    "_kind": "pipe_percent",
+    "_args": [
+      40,
+      15
+    ]
+  },
+  {
+    "id": "pipes-cisterns-066",
+    "q": {
+      "en": "A pipe fills a tank in 45 hours. What percentage of the tank is filled in 18 hours?",
+      "as": "এটা নলে ৪৫ ঘণ্টাত টেংকি ভৰায়। ১৮ ঘণ্টাত টেংকিৰ কিমান শতাংশ ভৰিব?"
+    },
+    "options": [
+      {
+        "en": "41%",
+        "as": "৪১%"
+      },
+      {
+        "en": "40%",
+        "as": "৪০%"
+      },
+      {
+        "en": "39%",
+        "as": "৩৯%"
+      },
+      {
+        "en": "42%",
+        "as": "৪২%"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Fraction filled = 18/45; percentage = 40%.",
+      "as": "ভৰা অংশ = ১৮/৪৫; শতাংশ = ৪০%। শুদ্ধ উত্তৰ: ৪০%।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_percent"
+    ],
+    "_kind": "pipe_percent",
+    "_args": [
+      45,
+      18
+    ]
+  },
+  {
+    "id": "pipes-cisterns-067",
+    "q": {
+      "en": "Pipe A fills a tank in 28 hours and pipe B in 42 hours. Find the ratio of their filling rates.",
+      "as": "A নলে ২৮ ঘণ্টাত আৰু B নলে ৪২ ঘণ্টাত টেংকি ভৰায়। সিহঁতৰ ভৰণ হাৰৰ অনুপাত নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "2:3",
+        "as": "২:৩"
+      },
+      {
+        "en": "42:29",
+        "as": "৪২:২৯"
+      },
+      {
+        "en": "3:2",
+        "as": "৩:২"
+      },
+      {
+        "en": "43:28",
+        "as": "৪৩:২৮"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Rate ratio = 1/28 : 1/42 = 42 : 28 = 3:2.",
+      "as": "হাৰৰ অনুপাত = ১/২৮ : ১/৪২ = ৪২ : ২৮ = ৩:২। শুদ্ধ উত্তৰ: ৩:২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_ratio"
+    ],
+    "_kind": "pipe_ratio",
+    "_args": [
+      28,
+      42
+    ]
+  },
+  {
+    "id": "pipes-cisterns-068",
+    "q": {
+      "en": "Pipe A fills a tank in 30 hours and pipe B in 50 hours. Find the ratio of their filling rates.",
+      "as": "A নলে ৩০ ঘণ্টাত আৰু B নলে ৫০ ঘণ্টাত টেংকি ভৰায়। সিহঁতৰ ভৰণ হাৰৰ অনুপাত নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "3:5",
+        "as": "৩:৫"
+      },
+      {
+        "en": "50:31",
+        "as": "৫০:৩১"
+      },
+      {
+        "en": "17:10",
+        "as": "১৭:১০"
+      },
+      {
+        "en": "5:3",
+        "as": "৫:৩"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Rate ratio = 1/30 : 1/50 = 50 : 30 = 5:3.",
+      "as": "হাৰৰ অনুপাত = ১/৩০ : ১/৫০ = ৫০ : ৩০ = ৫:৩। শুদ্ধ উত্তৰ: ৫:৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_ratio"
+    ],
+    "_kind": "pipe_ratio",
+    "_args": [
+      30,
+      50
+    ]
+  },
+  {
+    "id": "pipes-cisterns-069",
+    "q": {
+      "en": "Pipe A fills a tank in 36 hours and pipe B in 45 hours. Find the ratio of their filling rates.",
+      "as": "A নলে ৩৬ ঘণ্টাত আৰু B নলে ৪৫ ঘণ্টাত টেংকি ভৰায়। সিহঁতৰ ভৰণ হাৰৰ অনুপাত নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "4:5",
+        "as": "৪:৫"
+      },
+      {
+        "en": "45:37",
+        "as": "৪৫:৩৭"
+      },
+      {
+        "en": "5:4",
+        "as": "৫:৪"
+      },
+      {
+        "en": "23:18",
+        "as": "২৩:১৮"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Rate ratio = 1/36 : 1/45 = 45 : 36 = 5:4.",
+      "as": "হাৰৰ অনুপাত = ১/৩৬ : ১/৪৫ = ৪৫ : ৩৬ = ৫:৪। শুদ্ধ উত্তৰ: ৫:৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_ratio"
+    ],
+    "_kind": "pipe_ratio",
+    "_args": [
+      36,
+      45
+    ]
+  },
+  {
+    "id": "pipes-cisterns-070",
+    "q": {
+      "en": "Pipe A fills a tank in 40 hours and pipe B in 72 hours. Find the ratio of their filling rates.",
+      "as": "A নলে ৪০ ঘণ্টাত আৰু B নলে ৭২ ঘণ্টাত টেংকি ভৰায়। সিহঁতৰ ভৰণ হাৰৰ অনুপাত নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "5:9",
+        "as": "৫:৯"
+      },
+      {
+        "en": "72:41",
+        "as": "৭২:৪১"
+      },
+      {
+        "en": "73:40",
+        "as": "৭৩:৪০"
+      },
+      {
+        "en": "9:5",
+        "as": "৯:৫"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Rate ratio = 1/40 : 1/72 = 72 : 40 = 9:5.",
+      "as": "হাৰৰ অনুপাত = ১/৪০ : ১/৭২ = ৭২ : ৪০ = ৯:৫। শুদ্ধ উত্তৰ: ৯:৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_ratio"
+    ],
+    "_kind": "pipe_ratio",
+    "_args": [
+      40,
+      72
+    ]
+  },
+  {
+    "id": "pipes-cisterns-071",
+    "q": {
+      "en": "Pipe A fills a tank in 48 hours and pipe B in 84 hours. Find the ratio of their filling rates.",
+      "as": "A নলে ৪৮ ঘণ্টাত আৰু B নলে ৮৪ ঘণ্টাত টেংকি ভৰায়। সিহঁতৰ ভৰণ হাৰৰ অনুপাত নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "7:4",
+        "as": "৭:৪"
+      },
+      {
+        "en": "4:7",
+        "as": "৪:৭"
+      },
+      {
+        "en": "12:7",
+        "as": "১২:৭"
+      },
+      {
+        "en": "85:48",
+        "as": "৮৫:৪৮"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Rate ratio = 1/48 : 1/84 = 84 : 48 = 7:4.",
+      "as": "হাৰৰ অনুপাত = ১/৪৮ : ১/৮৪ = ৮৪ : ৪৮ = ৭:৪। শুদ্ধ উত্তৰ: ৭:৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_ratio"
+    ],
+    "_kind": "pipe_ratio",
+    "_args": [
+      48,
+      84
+    ]
+  },
+  {
+    "id": "pipes-cisterns-072",
+    "q": {
+      "en": "Pipe A fills a tank in 54 hours and pipe B in 90 hours. Find the ratio of their filling rates.",
+      "as": "A নলে ৫৪ ঘণ্টাত আৰু B নলে ৯০ ঘণ্টাত টেংকি ভৰায়। সিহঁতৰ ভৰণ হাৰৰ অনুপাত নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "3:5",
+        "as": "৩:৫"
+      },
+      {
+        "en": "5:3",
+        "as": "৫:৩"
+      },
+      {
+        "en": "18:11",
+        "as": "১৮:১১"
+      },
+      {
+        "en": "91:54",
+        "as": "৯১:৫৪"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Rate ratio = 1/54 : 1/90 = 90 : 54 = 5:3.",
+      "as": "হাৰৰ অনুপাত = ১/৫৪ : ১/৯০ = ৯০ : ৫৪ = ৫:৩। শুদ্ধ উত্তৰ: ৫:৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_ratio"
+    ],
+    "_kind": "pipe_ratio",
+    "_args": [
+      54,
+      90
+    ]
+  },
+  {
+    "id": "pipes-cisterns-073",
+    "q": {
+      "en": "Pipe A fills a tank in 20 hours and pipe B in 60 hours. They are opened alternately for one hour each, starting with A. How long will the tank take to fill?",
+      "as": "A নলে ২০ ঘণ্টাত আৰু B নলে ৬০ ঘণ্টাত টেংকি ভৰায়। A ৰ পৰা আৰম্ভ কৰি এঘণ্টা এঘণ্টাকৈ পাল পাতি খুলিলে কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "33",
+        "as": "৩৩"
+      },
+      {
+        "en": "27",
+        "as": "২৭"
+      },
+      {
+        "en": "36",
+        "as": "৩৬"
+      },
+      {
+        "en": "30",
+        "as": "৩০"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Two hours' filling = 1/20 + 1/60; time = 2 / (1/20 + 1/60) = 30 hours.",
+      "as": "দুঘণ্টাৰ ভৰণ = ১/২০ + ১/৬০; সময় = ২ / (১/২০ + ১/৬০) = ৩০ ঘণ্টা। শুদ্ধ উত্তৰ: ৩০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_alternate"
+    ],
+    "_kind": "pipe_alternate",
+    "_args": [
+      20,
+      60
+    ]
+  },
+  {
+    "id": "pipes-cisterns-074",
+    "q": {
+      "en": "Pipe A fills a tank in 24 hours and pipe B in 72 hours. They are opened alternately for one hour each, starting with A. How long will the tank take to fill?",
+      "as": "A নলে ২৪ ঘণ্টাত আৰু B নলে ৭২ ঘণ্টাত টেংকি ভৰায়। A ৰ পৰা আৰম্ভ কৰি এঘণ্টা এঘণ্টাকৈ পাল পাতি খুলিলে কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "36",
+        "as": "৩৬"
+      },
       {
         "en": "39",
         "as": "৩৯"
@@ -2475,22 +3036,193 @@
         "as": "৩৩"
       },
       {
+        "en": "42",
+        "as": "৪২"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Two hours' filling = 1/24 + 1/72; time = 2 / (1/24 + 1/72) = 36 hours.",
+      "as": "দুঘণ্টাৰ ভৰণ = ১/২৪ + ১/৭২; সময় = ২ / (১/২৪ + ১/৭২) = ৩৬ ঘণ্টা। শুদ্ধ উত্তৰ: ৩৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_alternate"
+    ],
+    "_kind": "pipe_alternate",
+    "_args": [
+      24,
+      72
+    ]
+  },
+  {
+    "id": "pipes-cisterns-075",
+    "q": {
+      "en": "Pipe A fills a tank in 30 hours and pipe B in 90 hours. They are opened alternately for one hour each, starting with A. How long will the tank take to fill?",
+      "as": "A নলে ৩০ ঘণ্টাত আৰু B নলে ৯০ ঘণ্টাত টেংকি ভৰায়। A ৰ পৰা আৰম্ভ কৰি এঘণ্টা এঘণ্টাকৈ পাল পাতি খুলিলে কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "49",
+        "as": "৪৯"
+      },
+      {
+        "en": "45",
+        "as": "৪৫"
+      },
+      {
+        "en": "41",
+        "as": "৪১"
+      },
+      {
+        "en": "53",
+        "as": "৫৩"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Two hours' filling = 1/30 + 1/90; time = 2 / (1/30 + 1/90) = 45 hours.",
+      "as": "দুঘণ্টাৰ ভৰণ = ১/৩০ + ১/৯০; সময় = ২ / (১/৩০ + ১/৯০) = ৪৫ ঘণ্টা। শুদ্ধ উত্তৰ: ৪৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_alternate"
+    ],
+    "_kind": "pipe_alternate",
+    "_args": [
+      30,
+      90
+    ]
+  },
+  {
+    "id": "pipes-cisterns-076",
+    "q": {
+      "en": "Pipe A fills a tank in 21 hours and pipe B in 42 hours. They are opened alternately for one hour each, starting with A. How long will the tank take to fill?",
+      "as": "A নলে ২১ ঘণ্টাত আৰু B নলে ৪২ ঘণ্টাত টেংকি ভৰায়। A ৰ পৰা আৰম্ভ কৰি এঘণ্টা এঘণ্টাকৈ পাল পাতি খুলিলে কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "30",
+        "as": "৩০"
+      },
+      {
+        "en": "26",
+        "as": "২৬"
+      },
+      {
+        "en": "28",
+        "as": "২৮"
+      },
+      {
+        "en": "32",
+        "as": "৩২"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Two hours' filling = 1/21 + 1/42; time = 2 / (1/21 + 1/42) = 28 hours.",
+      "as": "দুঘণ্টাৰ ভৰণ = ১/২১ + ১/৪২; সময় = ২ / (১/২১ + ১/৪২) = ২৮ ঘণ্টা। শুদ্ধ উত্তৰ: ২৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_alternate"
+    ],
+    "_kind": "pipe_alternate",
+    "_args": [
+      21,
+      42
+    ]
+  },
+  {
+    "id": "pipes-cisterns-077",
+    "q": {
+      "en": "Pipe A fills a tank in 27 hours and pipe B in 54 hours. They are opened alternately for one hour each, starting with A. How long will the tank take to fill?",
+      "as": "A নলে ২৭ ঘণ্টাত আৰু B নলে ৫৪ ঘণ্টাত টেংকি ভৰায়। A ৰ পৰা আৰম্ভ কৰি এঘণ্টা এঘণ্টাকৈ পাল পাতি খুলিলে কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "39",
+        "as": "৩৯"
+      },
+      {
         "en": "36",
         "as": "৩৬"
+      },
+      {
+        "en": "33",
+        "as": "৩৩"
       },
       {
         "en": "42",
         "as": "৪২"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Leak rate = 1/9 - 1/12; leak alone = 36 hours.",
-      "as": "লিকৰ হাৰ = ১/৯ - ১/১২; লিক অকলে = ৩৬ ঘণ্টা।"
-    }
+      "en": "Two hours' filling = 1/27 + 1/54; time = 2 / (1/27 + 1/54) = 36 hours.",
+      "as": "দুঘণ্টাৰ ভৰণ = ১/২৭ + ১/৫৪; সময় = ২ / (১/২৭ + ১/৫৪) = ৩৬ ঘণ্টা। শুদ্ধ উত্তৰ: ৩৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_alternate"
+    ],
+    "_kind": "pipe_alternate",
+    "_args": [
+      27,
+      54
+    ]
   },
   {
-    "id": "pipes-cisterns-084",
+    "id": "pipes-cisterns-078",
+    "q": {
+      "en": "Pipe A fills a tank in 33 hours and pipe B in 66 hours. They are opened alternately for one hour each, starting with A. How long will the tank take to fill?",
+      "as": "A নলে ৩৩ ঘণ্টাত আৰু B নলে ৬৬ ঘণ্টাত টেংকি ভৰায়। A ৰ পৰা আৰম্ভ কৰি এঘণ্টা এঘণ্টাকৈ পাল পাতি খুলিলে কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "48",
+        "as": "৪৮"
+      },
+      {
+        "en": "40",
+        "as": "৪০"
+      },
+      {
+        "en": "44",
+        "as": "৪৪"
+      },
+      {
+        "en": "52",
+        "as": "৫২"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Two hours' filling = 1/33 + 1/66; time = 2 / (1/33 + 1/66) = 44 hours.",
+      "as": "দুঘণ্টাৰ ভৰণ = ১/৩৩ + ১/৬৬; সময় = ২ / (১/৩৩ + ১/৬৬) = ৪৪ ঘণ্টা। শুদ্ধ উত্তৰ: ৪৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_alternate"
+    ],
+    "_kind": "pipe_alternate",
+    "_args": [
+      33,
+      66
+    ]
+  },
+  {
+    "id": "pipes-cisterns-079",
     "q": {
       "en": "A pipe fills a tank in 20 hours, but due to a leak it takes 30 hours. How long would the leak alone take to empty the full tank?",
       "as": "এটা নলে ২০ ঘণ্টাত টেংকি ভৰায়, কিন্তু লিকৰ বাবে ৩০ ঘণ্টা লাগে। লিকে অকলে ভৰা টেংকি কিমান সময়ত খালী কৰিব?"
@@ -2516,134 +3248,524 @@
     "correct": 3,
     "explanation": {
       "en": "Leak rate = 1/20 - 1/30; leak alone = 60 hours.",
-      "as": "লিকৰ হাৰ = ১/২০ - ১/৩০; লিক অকলে = ৬০ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-085",
-    "q": {
-      "en": "Pipe A fills a tank in 10 hours and pipe B empties it in 20 hours. Both are opened for 4 hours, then B is closed. Find the total time to fill the tank.",
-      "as": "A নলে ১০ ঘণ্টাত টেংকি ভৰে আৰু B নলে ২০ ঘণ্টাত খালী কৰে। ৪ ঘণ্টা দুয়ো খোলাৰ পিছত B বন্ধ কৰা হয়। টেংকি ভৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।"
+      "as": "লিকৰ হাৰ = ১/২০ - ১/৩০; লিক অকলে = ৬০ ঘণ্টা। শুদ্ধ উত্তৰ: ৬০।"
     },
-    "options": [
-      {
-        "en": "13",
-        "as": "১৩"
-      },
-      {
-        "en": "11",
-        "as": "১১"
-      },
-      {
-        "en": "12",
-        "as": "১২"
-      },
-      {
-        "en": "14",
-        "as": "১৪"
-      }
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_waste"
     ],
-    "correct": 2,
-    "explanation": {
-      "en": "Net work in 4 h = 0.2; remaining is filled by A; total = 12 hours.",
-      "as": "৪ ঘণ্টাৰ নিট কাম = ০.২; বাকী A য়ে ভৰায়; মুঠ = ১২ ঘণ্টা।"
-    }
+    "_kind": "pipe_waste",
+    "_args": [
+      20,
+      30
+    ]
   },
   {
-    "id": "pipes-cisterns-086",
+    "id": "pipes-cisterns-080",
     "q": {
-      "en": "Pipe A fills a tank in 12 hours and pipe B empties it in 24 hours. Both are opened for 6 hours, then B is closed. Find the total time to fill the tank.",
-      "as": "A নলে ১২ ঘণ্টাত টেংকি ভৰে আৰু B নলে ২৪ ঘণ্টাত খালী কৰে। ৬ ঘণ্টা দুয়ো খোলাৰ পিছত B বন্ধ কৰা হয়। টেংকি ভৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।"
+      "en": "A pipe fills a tank in 24 hours, but due to a leak it takes 36 hours. How long would the leak alone take to empty the full tank?",
+      "as": "এটা নলে ২৪ ঘণ্টাত টেংকি ভৰায়, কিন্তু লিকৰ বাবে ৩৬ ঘণ্টা লাগে। লিকে অকলে ভৰা টেংকি কিমান সময়ত খালী কৰিব?"
     },
     "options": [
       {
-        "en": "16",
-        "as": "১৬"
+        "en": "72",
+        "as": "৭২"
       },
       {
-        "en": "14",
-        "as": "১৪"
+        "en": "79",
+        "as": "৭৯"
       },
       {
-        "en": "17",
-        "as": "১৭"
+        "en": "65",
+        "as": "৬৫"
       },
       {
-        "en": "15",
-        "as": "১৫"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Net work in 6 h = 0.25; remaining is filled by A; total = 15 hours.",
-      "as": "৬ ঘণ্টাৰ নিট কাম = ০.২৫; বাকী A য়ে ভৰায়; মুঠ = ১৫ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-087",
-    "q": {
-      "en": "Pipe A fills a tank in 8 hours and pipe B empties it in 16 hours. Both are opened for 2 hours, then B is closed. Find the total time to fill the tank.",
-      "as": "A নলে ৮ ঘণ্টাত টেংকি ভৰে আৰু B নলে ১৬ ঘণ্টাত খালী কৰে। ২ ঘণ্টা দুয়ো খোলাৰ পিছত B বন্ধ কৰা হয়। টেংকি ভৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "9",
-        "as": "৯"
-      },
-      {
-        "en": "10",
-        "as": "১০"
-      },
-      {
-        "en": "8",
-        "as": "৮"
-      },
-      {
-        "en": "11",
-        "as": "১১"
+        "en": "86",
+        "as": "৮৬"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Net work in 2 h = 0.125; remaining is filled by A; total = 9 hours.",
-      "as": "২ ঘণ্টাৰ নিট কাম = ০.১২৫; বাকী A য়ে ভৰায়; মুঠ = ৯ ঘণ্টা।"
-    }
+      "en": "Leak rate = 1/24 - 1/36; leak alone = 72 hours.",
+      "as": "লিকৰ হাৰ = ১/২৪ - ১/৩৬; লিক অকলে = ৭২ ঘণ্টা। শুদ্ধ উত্তৰ: ৭২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_waste"
+    ],
+    "_kind": "pipe_waste",
+    "_args": [
+      24,
+      36
+    ]
   },
   {
-    "id": "pipes-cisterns-088",
+    "id": "pipes-cisterns-081",
     "q": {
-      "en": "Pipe A fills a tank in 15 hours and pipe B empties it in 30 hours. Both are opened for 5 hours, then B is closed. Find the total time to fill the tank.",
-      "as": "A নলে ১৫ ঘণ্টাত টেংকি ভৰে আৰু B নলে ৩০ ঘণ্টাত খালী কৰে। ৫ ঘণ্টা দুয়ো খোলাৰ পিছত B বন্ধ কৰা হয়। টেংকি ভৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।"
+      "en": "A pipe fills a tank in 30 hours, but due to a leak it takes 45 hours. How long would the leak alone take to empty the full tank?",
+      "as": "এটা নলে ৩০ ঘণ্টাত টেংকি ভৰায়, কিন্তু লিকৰ বাবে ৪৫ ঘণ্টা লাগে। লিকে অকলে ভৰা টেংকি কিমান সময়ত খালী কৰিব?"
     },
     "options": [
       {
-        "en": "19.25",
-        "as": "১৯.২৫"
+        "en": "90",
+        "as": "৯০"
       },
       {
-        "en": "17.5",
-        "as": "১৭.৫"
+        "en": "99",
+        "as": "৯৯"
       },
       {
-        "en": "15.75",
-        "as": "১৫.৭৫"
+        "en": "81",
+        "as": "৮১"
       },
       {
-        "en": "21",
-        "as": "২১"
+        "en": "108",
+        "as": "১০৮"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Leak rate = 1/30 - 1/45; leak alone = 90 hours.",
+      "as": "লিকৰ হাৰ = ১/৩০ - ১/৪৫; লিক অকলে = ৯০ ঘণ্টা। শুদ্ধ উত্তৰ: ৯০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_waste"
+    ],
+    "_kind": "pipe_waste",
+    "_args": [
+      30,
+      45
+    ]
+  },
+  {
+    "id": "pipes-cisterns-082",
+    "q": {
+      "en": "A pipe fills a tank in 36 hours, but due to a leak it takes 60 hours. How long would the leak alone take to empty the full tank?",
+      "as": "এটা নলে ৩৬ ঘণ্টাত টেংকি ভৰায়, কিন্তু লিকৰ বাবে ৬০ ঘণ্টা লাগে। লিকে অকলে ভৰা টেংকি কিমান সময়ত খালী কৰিব?"
+    },
+    "options": [
+      {
+        "en": "99",
+        "as": "৯৯"
+      },
+      {
+        "en": "90",
+        "as": "৯০"
+      },
+      {
+        "en": "81",
+        "as": "৮১"
+      },
+      {
+        "en": "108",
+        "as": "১০৮"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Net work in 5 h = 1/6; remaining is filled by A; total = 17.5 hours.",
-      "as": "৫ ঘণ্টাৰ নিট কাম = ১/৬; বাকী A য়ে ভৰায়; মুঠ = ১৭.৫ ঘণ্টা।"
-    }
+      "en": "Leak rate = 1/36 - 1/60; leak alone = 90 hours.",
+      "as": "লিকৰ হাৰ = ১/৩৬ - ১/৬০; লিক অকলে = ৯০ ঘণ্টা। শুদ্ধ উত্তৰ: ৯০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_waste"
+    ],
+    "_kind": "pipe_waste",
+    "_args": [
+      36,
+      60
+    ]
+  },
+  {
+    "id": "pipes-cisterns-083",
+    "q": {
+      "en": "A pipe fills a tank in 40 hours, but due to a leak it takes 60 hours. How long would the leak alone take to empty the full tank?",
+      "as": "এটা নলে ৪০ ঘণ্টাত টেংকি ভৰায়, কিন্তু লিকৰ বাবে ৬০ ঘণ্টা লাগে। লিকে অকলে ভৰা টেংকি কিমান সময়ত খালী কৰিব?"
+    },
+    "options": [
+      {
+        "en": "132",
+        "as": "১৩২"
+      },
+      {
+        "en": "108",
+        "as": "১০৮"
+      },
+      {
+        "en": "120",
+        "as": "১২০"
+      },
+      {
+        "en": "144",
+        "as": "১৪৪"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Leak rate = 1/40 - 1/60; leak alone = 120 hours.",
+      "as": "লিকৰ হাৰ = ১/৪০ - ১/৬০; লিক অকলে = ১২০ ঘণ্টা। শুদ্ধ উত্তৰ: ১২০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_waste"
+    ],
+    "_kind": "pipe_waste",
+    "_args": [
+      40,
+      60
+    ]
+  },
+  {
+    "id": "pipes-cisterns-084",
+    "q": {
+      "en": "A pipe fills a tank in 45 hours, but due to a leak it takes 72 hours. How long would the leak alone take to empty the full tank?",
+      "as": "এটা নলে ৪৫ ঘণ্টাত টেংকি ভৰায়, কিন্তু লিকৰ বাবে ৭২ ঘণ্টা লাগে। লিকে অকলে ভৰা টেংকি কিমান সময়ত খালী কৰিব?"
+    },
+    "options": [
+      {
+        "en": "132",
+        "as": "১৩২"
+      },
+      {
+        "en": "108",
+        "as": "১০৮"
+      },
+      {
+        "en": "144",
+        "as": "১৪৪"
+      },
+      {
+        "en": "120",
+        "as": "১২০"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Leak rate = 1/45 - 1/72; leak alone = 120 hours.",
+      "as": "লিকৰ হাৰ = ১/৪৫ - ১/৭২; লিক অকলে = ১২০ ঘণ্টা। শুদ্ধ উত্তৰ: ১২০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_waste"
+    ],
+    "_kind": "pipe_waste",
+    "_args": [
+      45,
+      72
+    ]
+  },
+  {
+    "id": "pipes-cisterns-085",
+    "q": {
+      "en": "Pipe A fills a tank in 20 hours and pipe B empties it in 40 hours. Both are opened for 6 hours, then B is closed. Find the total time to fill the tank.",
+      "as": "A নলে ২০ ঘণ্টাত টেংকি ভৰে আৰু B নলে ৪০ ঘণ্টাত খালী কৰে। ৬ ঘণ্টা দুয়ো খোলাৰ পিছত B বন্ধ কৰা হয়। টেংকি ভৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "25",
+        "as": "২৫"
+      },
+      {
+        "en": "21",
+        "as": "২১"
+      },
+      {
+        "en": "23",
+        "as": "২৩"
+      },
+      {
+        "en": "27",
+        "as": "২৭"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Net work in 6 h = 0.15; remaining is filled by A; total = 23 hours.",
+      "as": "৬ ঘণ্টাৰ নিট কাম = ০.১৫; বাকী A য়ে ভৰায়; মুঠ = ২৩ ঘণ্টা। শুদ্ধ উত্তৰ: ২৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_open_close"
+    ],
+    "_kind": "pipe_open_close",
+    "_args": [
+      20,
+      40,
+      6
+    ]
+  },
+  {
+    "id": "pipes-cisterns-086",
+    "q": {
+      "en": "Pipe A fills a tank in 24 hours and pipe B empties it in 48 hours. Both are opened for 8 hours, then B is closed. Find the total time to fill the tank.",
+      "as": "A নলে ২৪ ঘণ্টাত টেংকি ভৰে আৰু B নলে ৪৮ ঘণ্টাত খালী কৰে। ৮ ঘণ্টা দুয়ো খোলাৰ পিছত B বন্ধ কৰা হয়। টেংকি ভৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "30",
+        "as": "৩০"
+      },
+      {
+        "en": "26",
+        "as": "২৬"
+      },
+      {
+        "en": "32",
+        "as": "৩২"
+      },
+      {
+        "en": "28",
+        "as": "২৮"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Net work in 8 h = 1/6; remaining is filled by A; total = 28 hours.",
+      "as": "৮ ঘণ্টাৰ নিট কাম = ১/৬; বাকী A য়ে ভৰায়; মুঠ = ২৮ ঘণ্টা। শুদ্ধ উত্তৰ: ২৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_open_close"
+    ],
+    "_kind": "pipe_open_close",
+    "_args": [
+      24,
+      48,
+      8
+    ]
+  },
+  {
+    "id": "pipes-cisterns-087",
+    "q": {
+      "en": "Pipe A fills a tank in 30 hours and pipe B empties it in 60 hours. Both are opened for 10 hours, then B is closed. Find the total time to fill the tank.",
+      "as": "A নলে ৩০ ঘণ্টাত টেংকি ভৰে আৰু B নলে ৬০ ঘণ্টাত খালী কৰে। ১০ ঘণ্টা দুয়ো খোলাৰ পিছত B বন্ধ কৰা হয়। টেংকি ভৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "35",
+        "as": "৩৫"
+      },
+      {
+        "en": "38",
+        "as": "৩৮"
+      },
+      {
+        "en": "32",
+        "as": "৩২"
+      },
+      {
+        "en": "41",
+        "as": "৪১"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Net work in 10 h = 1/6; remaining is filled by A; total = 35 hours.",
+      "as": "১০ ঘণ্টাৰ নিট কাম = ১/৬; বাকী A য়ে ভৰায়; মুঠ = ৩৫ ঘণ্টা। শুদ্ধ উত্তৰ: ৩৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_open_close"
+    ],
+    "_kind": "pipe_open_close",
+    "_args": [
+      30,
+      60,
+      10
+    ]
+  },
+  {
+    "id": "pipes-cisterns-088",
+    "q": {
+      "en": "Pipe A fills a tank in 36 hours and pipe B empties it in 72 hours. Both are opened for 12 hours, then B is closed. Find the total time to fill the tank.",
+      "as": "A নলে ৩৬ ঘণ্টাত টেংকি ভৰে আৰু B নলে ৭২ ঘণ্টাত খালী কৰে। ১২ ঘণ্টা দুয়ো খোলাৰ পিছত B বন্ধ কৰা হয়। টেংকি ভৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "46",
+        "as": "৪৬"
+      },
+      {
+        "en": "42",
+        "as": "৪২"
+      },
+      {
+        "en": "38",
+        "as": "৩৮"
+      },
+      {
+        "en": "50",
+        "as": "৫০"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Net work in 12 h = 1/6; remaining is filled by A; total = 42 hours.",
+      "as": "১২ ঘণ্টাৰ নিট কাম = ১/৬; বাকী A য়ে ভৰায়; মুঠ = ৪২ ঘণ্টা। শুদ্ধ উত্তৰ: ৪২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_open_close"
+    ],
+    "_kind": "pipe_open_close",
+    "_args": [
+      36,
+      72,
+      12
+    ]
   },
   {
     "id": "pipes-cisterns-089",
     "q": {
-      "en": "Pipe A fills a tank in 6 hours and pipe B empties it in 12 hours. Both are opened for 3 hours, then B is closed. Find the total time to fill the tank.",
-      "as": "A নলে ৬ ঘণ্টাত টেংকি ভৰে আৰু B নলে ১২ ঘণ্টাত খালী কৰে। ৩ ঘণ্টা দুয়ো খোলাৰ পিছত B বন্ধ কৰা হয়। টেংকি ভৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।"
+      "en": "Pipe A fills a tank in 40 hours and pipe B empties it in 80 hours. Both are opened for 10 hours, then B is closed. Find the total time to fill the tank.",
+      "as": "A নলে ৪০ ঘণ্টাত টেংকি ভৰে আৰু B নলে ৮০ ঘণ্টাত খালী কৰে। ১০ ঘণ্টা দুয়ো খোলাৰ পিছত B বন্ধ কৰা হয়। টেংকি ভৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "49",
+        "as": "৪৯"
+      },
+      {
+        "en": "41",
+        "as": "৪১"
+      },
+      {
+        "en": "53",
+        "as": "৫৩"
+      },
+      {
+        "en": "45",
+        "as": "৪৫"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Net work in 10 h = 0.125; remaining is filled by A; total = 45 hours.",
+      "as": "১০ ঘণ্টাৰ নিট কাম = ০.১২৫; বাকী A য়ে ভৰায়; মুঠ = ৪৫ ঘণ্টা। শুদ্ধ উত্তৰ: ৪৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_open_close"
+    ],
+    "_kind": "pipe_open_close",
+    "_args": [
+      40,
+      80,
+      10
+    ]
+  },
+  {
+    "id": "pipes-cisterns-090",
+    "q": {
+      "en": "Pipe A fills a tank in 45 hours and pipe B empties it in 90 hours. Both are opened for 15 hours, then B is closed. Find the total time to fill the tank.",
+      "as": "A নলে ৪৫ ঘণ্টাত টেংকি ভৰে আৰু B নলে ৯০ ঘণ্টাত খালী কৰে। ১৫ ঘণ্টা দুয়ো খোলাৰ পিছত B বন্ধ কৰা হয়। টেংকি ভৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "52.5",
+        "as": "৫২.৫"
+      },
+      {
+        "en": "57.75",
+        "as": "৫৭.৭৫"
+      },
+      {
+        "en": "47.25",
+        "as": "৪৭.২৫"
+      },
+      {
+        "en": "63",
+        "as": "৬৩"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Net work in 15 h = 1/6; remaining is filled by A; total = 52.5 hours.",
+      "as": "১৫ ঘণ্টাৰ নিট কাম = ১/৬; বাকী A য়ে ভৰায়; মুঠ = ৫২.৫ ঘণ্টা। শুদ্ধ উত্তৰ: ৫২.৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_open_close"
+    ],
+    "_kind": "pipe_open_close",
+    "_args": [
+      45,
+      90,
+      15
+    ]
+  },
+  {
+    "id": "pipes-cisterns-091",
+    "q": {
+      "en": "Three pipes fill a tank in 24, 36 and 72 hours. Working together, how long will they take to fill half the tank?",
+      "as": "তিনিটা নলে ২৪, ৩৬ আৰু ৭২ ঘণ্টাত টেংকি ভৰায়। একেলগে আধা টেংকি ভৰিবলৈ কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "7",
+        "as": "৭"
+      },
+      {
+        "en": "6",
+        "as": "৬"
+      },
+      {
+        "en": "5",
+        "as": "৫"
+      },
+      {
+        "en": "8",
+        "as": "৮"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Full time = 12 hours; half = 6 hours.",
+      "as": "পূৰ্ণ সময় = ১২ ঘণ্টা; আধা = ৬ ঘণ্টা। শুদ্ধ উত্তৰ: ৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_three_half"
+    ],
+    "_kind": "pipe_three_half",
+    "_args": [
+      24,
+      36,
+      72
+    ]
+  },
+  {
+    "id": "pipes-cisterns-092",
+    "q": {
+      "en": "Three pipes fill a tank in 30, 45 and 90 hours. Working together, how long will they take to fill half the tank?",
+      "as": "তিনিটা নলে ৩০, ৪৫ আৰু ৯০ ঘণ্টাত টেংকি ভৰায়। একেলগে আধা টেংকি ভৰিবলৈ কিমান সময় লাগিব?"
     },
     "options": [
       {
@@ -2655,267 +3777,43 @@
         "as": "৬.৫"
       },
       {
-        "en": "9.5",
-        "as": "৯.৫"
-      },
-      {
         "en": "7.5",
         "as": "৭.৫"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Net work in 3 h = 0.25; remaining is filled by A; total = 7.5 hours.",
-      "as": "৩ ঘণ্টাৰ নিট কাম = ০.২৫; বাকী A য়ে ভৰায়; মুঠ = ৭.৫ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-090",
-    "q": {
-      "en": "Pipe A fills a tank in 20 hours and pipe B empties it in 40 hours. Both are opened for 8 hours, then B is closed. Find the total time to fill the tank.",
-      "as": "A নলে ২০ ঘণ্টাত টেংকি ভৰে আৰু B নলে ৪০ ঘণ্টাত খালী কৰে। ৮ ঘণ্টা দুয়ো খোলাৰ পিছত B বন্ধ কৰা হয়। টেংকি ভৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "24",
-        "as": "২৪"
       },
       {
-        "en": "26",
-        "as": "২৬"
-      },
-      {
-        "en": "22",
-        "as": "২২"
-      },
-      {
-        "en": "28",
-        "as": "২৮"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Net work in 8 h = 0.2; remaining is filled by A; total = 24 hours.",
-      "as": "৮ ঘণ্টাৰ নিট কাম = ০.২; বাকী A য়ে ভৰায়; মুঠ = ২৪ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-091",
-    "q": {
-      "en": "Three pipes fill a tank in 10, 15 and 30 hours. Working together, how long will they take to fill half the tank?",
-      "as": "তিনিটা নলে ১০, ১৫ আৰু ৩০ ঘণ্টাত টেংকি ভৰায়। একেলগে আধা টেংকি ভৰিবলৈ কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "3.5",
-        "as": "৩.৫"
-      },
-      {
-        "en": "2.5",
-        "as": "২.৫"
-      },
-      {
-        "en": "1.5",
-        "as": "১.৫"
-      },
-      {
-        "en": "4.5",
-        "as": "৪.৫"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Full time = 5 hours; half = 2.5 hours.",
-      "as": "পূৰ্ণ সময় = ৫ ঘণ্টা; আধা = ২.৫ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-092",
-    "q": {
-      "en": "Three pipes fill a tank in 12, 18 and 36 hours. Working together, how long will they take to fill half the tank?",
-      "as": "তিনিটা নলে ১২, ১৮ আৰু ৩৬ ঘণ্টাত টেংকি ভৰায়। একেলগে আধা টেংকি ভৰিবলৈ কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "4",
-        "as": "৪"
-      },
-      {
-        "en": "2",
-        "as": "২"
-      },
-      {
-        "en": "3",
-        "as": "৩"
-      },
-      {
-        "en": "5",
-        "as": "৫"
+        "en": "9.5",
+        "as": "৯.৫"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Full time = 6 hours; half = 3 hours.",
-      "as": "পূৰ্ণ সময় = ৬ ঘণ্টা; আধা = ৩ ঘণ্টা।"
-    }
+      "en": "Full time = 15 hours; half = 7.5 hours.",
+      "as": "পূৰ্ণ সময় = ১৫ ঘণ্টা; আধা = ৭.৫ ঘণ্টা। শুদ্ধ উত্তৰ: ৭.৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_three_half"
+    ],
+    "_kind": "pipe_three_half",
+    "_args": [
+      30,
+      45,
+      90
+    ]
   },
   {
     "id": "pipes-cisterns-093",
     "q": {
-      "en": "Three pipes fill a tank in 20, 30 and 60 hours. Working together, how long will they take to fill half the tank?",
-      "as": "তিনিটা নলে ২০, ৩০ আৰু ৬০ ঘণ্টাত টেংকি ভৰায়। একেলগে আধা টেংকি ভৰিবলৈ কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "6",
-        "as": "৬"
-      },
-      {
-        "en": "5",
-        "as": "৫"
-      },
-      {
-        "en": "4",
-        "as": "৪"
-      },
-      {
-        "en": "7",
-        "as": "৭"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Full time = 10 hours; half = 5 hours.",
-      "as": "পূৰ্ণ সময় = ১০ ঘণ্টা; আধা = ৫ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-094",
-    "q": {
-      "en": "Three pipes fill a tank in 12, 24 and 24 hours. Working together, how long will they take to fill half the tank?",
-      "as": "তিনিটা নলে ১২, ২৪ আৰু ২৪ ঘণ্টাত টেংকি ভৰায়। একেলগে আধা টেংকি ভৰিবলৈ কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "4",
-        "as": "৪"
-      },
-      {
-        "en": "2",
-        "as": "২"
-      },
-      {
-        "en": "3",
-        "as": "৩"
-      },
-      {
-        "en": "5",
-        "as": "৫"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Full time = 6 hours; half = 3 hours.",
-      "as": "পূৰ্ণ সময় = ৬ ঘণ্টা; আধা = ৩ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-095",
-    "q": {
-      "en": "Three pipes fill a tank in 18, 36 and 36 hours. Working together, how long will they take to fill half the tank?",
-      "as": "তিনিটা নলে ১৮, ৩৬ আৰু ৩৬ ঘণ্টাত টেংকি ভৰায়। একেলগে আধা টেংকি ভৰিবলৈ কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "5.5",
-        "as": "৫.৫"
-      },
-      {
-        "en": "3.5",
-        "as": "৩.৫"
-      },
-      {
-        "en": "6.5",
-        "as": "৬.৫"
-      },
-      {
-        "en": "4.5",
-        "as": "৪.৫"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Full time = 9 hours; half = 4.5 hours.",
-      "as": "পূৰ্ণ সময় = ৯ ঘণ্টা; আধা = ৪.৫ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-096",
-    "q": {
-      "en": "Three pipes fill a tank in 15, 30 and 30 hours. Working together, how long will they take to fill half the tank?",
-      "as": "তিনিটা নলে ১৫, ৩০ আৰু ৩০ ঘণ্টাত টেংকি ভৰায়। একেলগে আধা টেংকি ভৰিবলৈ কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "3.75",
-        "as": "৩.৭৫"
-      },
-      {
-        "en": "4.75",
-        "as": "৪.৭৫"
-      },
-      {
-        "en": "2.75",
-        "as": "২.৭৫"
-      },
-      {
-        "en": "5.75",
-        "as": "৫.৭৫"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Full time = 7.5 hours; half = 3.75 hours.",
-      "as": "পূৰ্ণ সময় = ৭.৫ ঘণ্টা; আধা = ৩.৭৫ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-097",
-    "q": {
-      "en": "Pipe A fills a 100-litre tank at 10 litres per minute, and pipe B fills a 200-litre tank at 20 litres per minute. If both start together, in how many minutes will both tanks be full?",
-      "as": "A নলে মিনিটত ১০ লিটাৰ হাৰে ১০০ লিটাৰৰ টেংকি ভৰায়, B নলে মিনিটত ২০ লিটাৰ হাৰে ২০০ লিটাৰৰ টেংকি ভৰায়। দুয়ো একেলগে আৰম্ভ কৰিলে কিমান মিনিটত দুয়ো টেংকি ভৰিব?"
+      "en": "Three pipes fill a tank in 36, 54 and 108 hours. Working together, how long will they take to fill half the tank?",
+      "as": "তিনিটা নলে ৩৬, ৫৪ আৰু ১০৮ ঘণ্টাত টেংকি ভৰায়। একেলগে আধা টেংকি ভৰিবলৈ কিমান সময় লাগিব?"
     },
     "options": [
       {
         "en": "10",
         "as": "১০"
       },
-      {
-        "en": "11",
-        "as": "১১"
-      },
-      {
-        "en": "9",
-        "as": "৯"
-      },
-      {
-        "en": "12",
-        "as": "১২"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Total water = 300 L; total rate = 30 L/min; time = 10 minutes.",
-      "as": "মুঠ পানী = ৩০০ লিটাৰ; মুঠ হাৰ = ৩০ লিটাৰ/মিনিট; সময় = ১০ মিনিট।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-098",
-    "q": {
-      "en": "Pipe A fills a 150-litre tank at 15 litres per minute, and pipe B fills a 250-litre tank at 35 litres per minute. If both start together, in how many minutes will both tanks be full?",
-      "as": "A নলে মিনিটত ১৫ লিটাৰ হাৰে ১৫০ লিটাৰৰ টেংকি ভৰায়, B নলে মিনিটত ৩৫ লিটাৰ হাৰে ২৫০ লিটাৰৰ টেংকি ভৰায়। দুয়ো একেলগে আৰম্ভ কৰিলে কিমান মিনিটত দুয়ো টেংকি ভৰিব?"
-    },
-    "options": [
       {
         "en": "9",
         "as": "৯"
@@ -2925,85 +3823,75 @@
         "as": "৮"
       },
       {
-        "en": "7",
-        "as": "৭"
-      },
-      {
-        "en": "10",
-        "as": "১০"
+        "en": "11",
+        "as": "১১"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Total water = 400 L; total rate = 50 L/min; time = 8 minutes.",
-      "as": "মুঠ পানী = ৪০০ লিটাৰ; মুঠ হাৰ = ৫০ লিটাৰ/মিনিট; সময় = ৮ মিনিট।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-099",
-    "q": {
-      "en": "Pipe A fills a 200-litre tank at 20 litres per minute, and pipe B fills a 300-litre tank at 40 litres per minute. If both start together, in how many minutes will both tanks be full?",
-      "as": "A নলে মিনিটত ২০ লিটাৰ হাৰে ২০০ লিটাৰৰ টেংকি ভৰায়, B নলে মিনিটত ৪০ লিটাৰ হাৰে ৩০০ লিটাৰৰ টেংকি ভৰায়। দুয়ো একেলগে আৰম্ভ কৰিলে কিমান মিনিটত দুয়ো টেংকি ভৰিব?"
+      "en": "Full time = 18 hours; half = 9 hours.",
+      "as": "পূৰ্ণ সময় = ১৮ ঘণ্টা; আধা = ৯ ঘণ্টা। শুদ্ধ উত্তৰ: ৯।"
     },
-    "options": [
-      {
-        "en": "28/3",
-        "as": "২৮/৩"
-      },
-      {
-        "en": "22/3",
-        "as": "২২/৩"
-      },
-      {
-        "en": "25/3",
-        "as": "২৫/৩"
-      },
-      {
-        "en": "31/3",
-        "as": "৩১/৩"
-      }
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_three_half"
     ],
-    "correct": 2,
-    "explanation": {
-      "en": "Total water = 500 L; total rate = 60 L/min; time = 25/3 minutes.",
-      "as": "মুঠ পানী = ৫০০ লিটাৰ; মুঠ হাৰ = ৬০ লিটাৰ/মিনিট; সময় = ২৫/৩ মিনিট।"
-    }
+    "_kind": "pipe_three_half",
+    "_args": [
+      36,
+      54,
+      108
+    ]
   },
   {
-    "id": "pipes-cisterns-100",
+    "id": "pipes-cisterns-094",
     "q": {
-      "en": "Pipe A fills a 120-litre tank at 12 litres per minute, and pipe B fills a 180-litre tank at 48 litres per minute. If both start together, in how many minutes will both tanks be full?",
-      "as": "A নলে মিনিটত ১২ লিটাৰ হাৰে ১২০ লিটাৰৰ টেংকি ভৰায়, B নলে মিনিটত ৪৮ লিটাৰ হাৰে ১৮০ লিটাৰৰ টেংকি ভৰায়। দুয়ো একেলগে আৰম্ভ কৰিলে কিমান মিনিটত দুয়ো টেংকি ভৰিব?"
+      "en": "Three pipes fill a tank in 28, 42 and 84 hours. Working together, how long will they take to fill half the tank?",
+      "as": "তিনিটা নলে ২৮, ৪২ আৰু ৮৪ ঘণ্টাত টেংকি ভৰায়। একেলগে আধা টেংকি ভৰিবলৈ কিমান সময় লাগিব?"
     },
     "options": [
+      {
+        "en": "8",
+        "as": "৮"
+      },
       {
         "en": "6",
         "as": "৬"
       },
       {
-        "en": "4",
-        "as": "৪"
-      },
-      {
         "en": "7",
         "as": "৭"
       },
       {
-        "en": "5",
-        "as": "৫"
+        "en": "9",
+        "as": "৯"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Total water = 300 L; total rate = 60 L/min; time = 5 minutes.",
-      "as": "মুঠ পানী = ৩০০ লিটাৰ; মুঠ হাৰ = ৬০ লিটাৰ/মিনিট; সময় = ৫ মিনিট।"
-    }
+      "en": "Full time = 14 hours; half = 7 hours.",
+      "as": "পূৰ্ণ সময় = ১৪ ঘণ্টা; আধা = ৭ ঘণ্টা। শুদ্ধ উত্তৰ: ৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_three_half"
+    ],
+    "_kind": "pipe_three_half",
+    "_args": [
+      28,
+      42,
+      84
+    ]
   },
   {
-    "id": "pipes-cisterns-101",
+    "id": "pipes-cisterns-095",
     "q": {
-      "en": "Pipe A fills a 240-litre tank at 24 litres per minute, and pipe B fills a 360-litre tank at 36 litres per minute. If both start together, in how many minutes will both tanks be full?",
-      "as": "A নলে মিনিটত ২৪ লিটাৰ হাৰে ২৪০ লিটাৰৰ টেংকি ভৰায়, B নলে মিনিটত ৩৬ লিটাৰ হাৰে ৩৬০ লিটাৰৰ টেংকি ভৰায়। দুয়ো একেলগে আৰম্ভ কৰিলে কিমান মিনিটত দুয়ো টেংকি ভৰিব?"
+      "en": "Three pipes fill a tank in 40, 60 and 120 hours. Working together, how long will they take to fill half the tank?",
+      "as": "তিনিটা নলে ৪০, ৬০ আৰু ১২০ ঘণ্টাত টেংকি ভৰায়। একেলগে আধা টেংকি ভৰিবলৈ কিমান সময় লাগিব?"
     },
     "options": [
       {
@@ -3015,49 +3903,331 @@
         "as": "৯"
       },
       {
-        "en": "10",
-        "as": "১০"
-      },
-      {
         "en": "12",
         "as": "১২"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Total water = 600 L; total rate = 60 L/min; time = 10 minutes.",
-      "as": "মুঠ পানী = ৬০০ লিটাৰ; মুঠ হাৰ = ৬০ লিটাৰ/মিনিট; সময় = ১০ মিনিট।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-102",
-    "q": {
-      "en": "Pipe A fills a 300-litre tank at 30 litres per minute, and pipe B fills a 450-litre tank at 20 litres per minute. If both start together, in how many minutes will both tanks be full?",
-      "as": "A নলে মিনিটত ৩০ লিটাৰ হাৰে ৩০০ লিটাৰৰ টেংকি ভৰায়, B নলে মিনিটত ২০ লিটাৰ হাৰে ৪৫০ লিটাৰৰ টেংকি ভৰায়। দুয়ো একেলগে আৰম্ভ কৰিলে কিমান মিনিটত দুয়ো টেংকি ভৰিব?"
-    },
-    "options": [
-      {
-        "en": "16",
-        "as": "১৬"
       },
       {
-        "en": "14",
-        "as": "১৪"
-      },
-      {
-        "en": "17",
-        "as": "১৭"
-      },
-      {
-        "en": "15",
-        "as": "১৫"
+        "en": "10",
+        "as": "১০"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Total water = 750 L; total rate = 50 L/min; time = 15 minutes.",
-      "as": "মুঠ পানী = ৭৫০ লিটাৰ; মুঠ হাৰ = ৫০ লিটাৰ/মিনিট; সময় = ১৫ মিনিট।"
-    }
+      "en": "Full time = 20 hours; half = 10 hours.",
+      "as": "পূৰ্ণ সময় = ২০ ঘণ্টা; আধা = ১০ ঘণ্টা। শুদ্ধ উত্তৰ: ১০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_three_half"
+    ],
+    "_kind": "pipe_three_half",
+    "_args": [
+      40,
+      60,
+      120
+    ]
+  },
+  {
+    "id": "pipes-cisterns-096",
+    "q": {
+      "en": "Three pipes fill a tank in 45, 60 and 180 hours. Working together, how long will they take to fill half the tank?",
+      "as": "তিনিটা নলে ৪৫, ৬০ আৰু ১৮০ ঘণ্টাত টেংকি ভৰায়। একেলগে আধা টেংকি ভৰিবলৈ কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "11.25",
+        "as": "১১.২৫"
+      },
+      {
+        "en": "12.375",
+        "as": "১২.৩৭৫"
+      },
+      {
+        "en": "10.125",
+        "as": "১০.১২৫"
+      },
+      {
+        "en": "13.5",
+        "as": "১৩.৫"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Full time = 22.5 hours; half = 11.25 hours.",
+      "as": "পূৰ্ণ সময় = ২২.৫ ঘণ্টা; আধা = ১১.২৫ ঘণ্টা। শুদ্ধ উত্তৰ: ১১.২৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_three_half"
+    ],
+    "_kind": "pipe_three_half",
+    "_args": [
+      45,
+      60,
+      180
+    ]
+  },
+  {
+    "id": "pipes-cisterns-097",
+    "q": {
+      "en": "Pipe A fills a 600-litre tank at 25 litres per minute, and pipe B fills a 900-litre tank at 50 litres per minute. If both start together, in how many minutes will both tanks be full?",
+      "as": "A নলে মিনিটত ২৫ লিটাৰ হাৰে ৬০০ লিটাৰৰ টেংকি ভৰায়, B নলে মিনিটত ৫০ লিটাৰ হাৰে ৯০০ লিটাৰৰ টেংকি ভৰায়। দুয়ো একেলগে আৰম্ভ কৰিলে কিমান মিনিটত দুয়ো টেংকি ভৰিব?"
+    },
+    "options": [
+      {
+        "en": "20",
+        "as": "২০"
+      },
+      {
+        "en": "22",
+        "as": "২২"
+      },
+      {
+        "en": "18",
+        "as": "১৮"
+      },
+      {
+        "en": "24",
+        "as": "২৪"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Total water = 1500 L; total rate = 75 L/min; time = 20 minutes.",
+      "as": "মুঠ পানী = ১৫০০ লিটাৰ; মুঠ হাৰ = ৭৫ লিটাৰ/মিনিট; সময় = ২০ মিনিট। শুদ্ধ উত্তৰ: ২০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_two_tanks"
+    ],
+    "_kind": "pipe_two_tanks",
+    "_args": [
+      600,
+      900,
+      25,
+      50
+    ]
+  },
+  {
+    "id": "pipes-cisterns-098",
+    "q": {
+      "en": "Pipe A fills a 720-litre tank at 30 litres per minute, and pipe B fills a 1080-litre tank at 60 litres per minute. If both start together, in how many minutes will both tanks be full?",
+      "as": "A নলে মিনিটত ৩০ লিটাৰ হাৰে ৭২০ লিটাৰৰ টেংকি ভৰায়, B নলে মিনিটত ৬০ লিটাৰ হাৰে ১০৮০ লিটাৰৰ টেংকি ভৰায়। দুয়ো একেলগে আৰম্ভ কৰিলে কিমান মিনিটত দুয়ো টেংকি ভৰিব?"
+    },
+    "options": [
+      {
+        "en": "22",
+        "as": "২২"
+      },
+      {
+        "en": "20",
+        "as": "২০"
+      },
+      {
+        "en": "18",
+        "as": "১৮"
+      },
+      {
+        "en": "24",
+        "as": "২৪"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Total water = 1800 L; total rate = 90 L/min; time = 20 minutes.",
+      "as": "মুঠ পানী = ১৮০০ লিটাৰ; মুঠ হাৰ = ৯০ লিটাৰ/মিনিট; সময় = ২০ মিনিট। শুদ্ধ উত্তৰ: ২০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_two_tanks"
+    ],
+    "_kind": "pipe_two_tanks",
+    "_args": [
+      720,
+      1080,
+      30,
+      60
+    ]
+  },
+  {
+    "id": "pipes-cisterns-099",
+    "q": {
+      "en": "Pipe A fills a 800-litre tank at 35 litres per minute, and pipe B fills a 1200-litre tank at 65 litres per minute. If both start together, in how many minutes will both tanks be full?",
+      "as": "A নলে মিনিটত ৩৫ লিটাৰ হাৰে ৮০০ লিটাৰৰ টেংকি ভৰায়, B নলে মিনিটত ৬৫ লিটাৰ হাৰে ১২০০ লিটাৰৰ টেংকি ভৰায়। দুয়ো একেলগে আৰম্ভ কৰিলে কিমান মিনিটত দুয়ো টেংকি ভৰিব?"
+    },
+    "options": [
+      {
+        "en": "22",
+        "as": "২২"
+      },
+      {
+        "en": "18",
+        "as": "১৮"
+      },
+      {
+        "en": "20",
+        "as": "২০"
+      },
+      {
+        "en": "24",
+        "as": "২৪"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Total water = 2000 L; total rate = 100 L/min; time = 20 minutes.",
+      "as": "মুঠ পানী = ২০০০ লিটাৰ; মুঠ হাৰ = ১০০ লিটাৰ/মিনিট; সময় = ২০ মিনিট। শুদ্ধ উত্তৰ: ২০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_two_tanks"
+    ],
+    "_kind": "pipe_two_tanks",
+    "_args": [
+      800,
+      1200,
+      35,
+      65
+    ]
+  },
+  {
+    "id": "pipes-cisterns-100",
+    "q": {
+      "en": "Pipe A fills a 900-litre tank at 40 litres per minute, and pipe B fills a 1500-litre tank at 85 litres per minute. If both start together, in how many minutes will both tanks be full?",
+      "as": "A নলে মিনিটত ৪০ লিটাৰ হাৰে ৯০০ লিটাৰৰ টেংকি ভৰায়, B নলে মিনিটত ৮৫ লিটাৰ হাৰে ১৫০০ লিটাৰৰ টেংকি ভৰায়। দুয়ো একেলগে আৰম্ভ কৰিলে কিমান মিনিটত দুয়ো টেংকি ভৰিব?"
+    },
+    "options": [
+      {
+        "en": "21.12",
+        "as": "২১.১২"
+      },
+      {
+        "en": "17.28",
+        "as": "১৭.২৮"
+      },
+      {
+        "en": "23.04",
+        "as": "২৩.০৪"
+      },
+      {
+        "en": "19.2",
+        "as": "১৯.২"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Total water = 2400 L; total rate = 125 L/min; time = 19.2 minutes.",
+      "as": "মুঠ পানী = ২৪০০ লিটাৰ; মুঠ হাৰ = ১২৫ লিটাৰ/মিনিট; সময় = ১৯.২ মিনিট। শুদ্ধ উত্তৰ: ১৯.২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_two_tanks"
+    ],
+    "_kind": "pipe_two_tanks",
+    "_args": [
+      900,
+      1500,
+      40,
+      85
+    ]
+  },
+  {
+    "id": "pipes-cisterns-101",
+    "q": {
+      "en": "Pipe A fills a 1000-litre tank at 45 litres per minute, and pipe B fills a 1600-litre tank at 75 litres per minute. If both start together, in how many minutes will both tanks be full?",
+      "as": "A নলে মিনিটত ৪৫ লিটাৰ হাৰে ১০০০ লিটাৰৰ টেংকি ভৰায়, B নলে মিনিটত ৭৫ লিটাৰ হাৰে ১৬০০ লিটাৰৰ টেংকি ভৰায়। দুয়ো একেলগে আৰম্ভ কৰিলে কিমান মিনিটত দুয়ো টেংকি ভৰিব?"
+    },
+    "options": [
+      {
+        "en": "143/6",
+        "as": "১৪৩/৬"
+      },
+      {
+        "en": "19.5",
+        "as": "১৯.৫"
+      },
+      {
+        "en": "65/3",
+        "as": "৬৫/৩"
+      },
+      {
+        "en": "26",
+        "as": "২৬"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Total water = 2600 L; total rate = 120 L/min; time = 65/3 minutes.",
+      "as": "মুঠ পানী = ২৬০০ লিটাৰ; মুঠ হাৰ = ১২০ লিটাৰ/মিনিট; সময় = ৬৫/৩ মিনিট। শুদ্ধ উত্তৰ: ৬৫/৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_two_tanks"
+    ],
+    "_kind": "pipe_two_tanks",
+    "_args": [
+      1000,
+      1600,
+      45,
+      75
+    ]
+  },
+  {
+    "id": "pipes-cisterns-102",
+    "q": {
+      "en": "Pipe A fills a 1200-litre tank at 50 litres per minute, and pipe B fills a 1800-litre tank at 70 litres per minute. If both start together, in how many minutes will both tanks be full?",
+      "as": "A নলে মিনিটত ৫০ লিটাৰ হাৰে ১২০০ লিটাৰৰ টেংকি ভৰায়, B নলে মিনিটত ৭০ লিটাৰ হাৰে ১৮০০ লিটাৰৰ টেংকি ভৰায়। দুয়ো একেলগে আৰম্ভ কৰিলে কিমান মিনিটত দুয়ো টেংকি ভৰিব?"
+    },
+    "options": [
+      {
+        "en": "27",
+        "as": "২৭"
+      },
+      {
+        "en": "23",
+        "as": "২৩"
+      },
+      {
+        "en": "29",
+        "as": "২৯"
+      },
+      {
+        "en": "25",
+        "as": "২৫"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Total water = 3000 L; total rate = 120 L/min; time = 25 minutes.",
+      "as": "মুঠ পানী = ৩০০০ লিটাৰ; মুঠ হাৰ = ১২০ লিটাৰ/মিনিট; সময় = ২৫ মিনিট। শুদ্ধ উত্তৰ: ২৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_two_tanks"
+    ],
+    "_kind": "pipe_two_tanks",
+    "_args": [
+      1200,
+      1800,
+      50,
+      70
+    ]
   },
   {
     "id": "pipes-cisterns-103",
@@ -3086,8 +4256,19 @@
     "correct": 0,
     "explanation": {
       "en": "Let B take b hours; 1/(b-5) + 1/b = 1/6; solving gives b = 15 hours.",
-      "as": "B য়ে b ঘণ্টা লয় ধৰা হওক; ১/(b-৫) + ১/b = ১/৬; সমাধান b = ১৫ ঘণ্টা।"
-    }
+      "as": "B য়ে b ঘণ্টা লয় ধৰা হওক; ১/(b-৫) + ১/b = ১/৬; সমাধান b = ১৫ ঘণ্টা। শুদ্ধ উত্তৰ: ১৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_time_diff"
+    ],
+    "_kind": "pipe_time_diff",
+    "_args": [
+      5,
+      6
+    ]
   },
   {
     "id": "pipes-cisterns-104",
@@ -3116,8 +4297,19 @@
     "correct": 1,
     "explanation": {
       "en": "Let B take b hours; 1/(b-8) + 1/b = 1/7.5; solving gives b = 20 hours.",
-      "as": "B য়ে b ঘণ্টা লয় ধৰা হওক; ১/(b-৮) + ১/b = ১/৭.৫; সমাধান b = ২০ ঘণ্টা।"
-    }
+      "as": "B য়ে b ঘণ্টা লয় ধৰা হওক; ১/(b-৮) + ১/b = ১/৭.৫; সমাধান b = ২০ ঘণ্টা। শুদ্ধ উত্তৰ: ২০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_time_diff"
+    ],
+    "_kind": "pipe_time_diff",
+    "_args": [
+      8,
+      7.5
+    ]
   },
   {
     "id": "pipes-cisterns-105",
@@ -3146,8 +4338,19 @@
     "correct": 3,
     "explanation": {
       "en": "Let B take b hours; 1/(b-4) + 1/b = 1/3.75; solving gives b = 10 hours.",
-      "as": "B য়ে b ঘণ্টা লয় ধৰা হওক; ১/(b-৪) + ১/b = ১/৩.৭৫; সমাধান b = ১০ ঘণ্টা।"
-    }
+      "as": "B য়ে b ঘণ্টা লয় ধৰা হওক; ১/(b-৪) + ১/b = ১/৩.৭৫; সমাধান b = ১০ ঘণ্টা। শুদ্ধ উত্তৰ: ১০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_time_diff"
+    ],
+    "_kind": "pipe_time_diff",
+    "_args": [
+      4,
+      3.75
+    ]
   },
   {
     "id": "pipes-cisterns-106",
@@ -3176,8 +4379,19 @@
     "correct": 0,
     "explanation": {
       "en": "Let B take b hours; 1/(b-4) + 1/b = 1/4.8; solving gives b = 12 hours.",
-      "as": "B য়ে b ঘণ্টা লয় ধৰা হওক; ১/(b-৪) + ১/b = ১/৪.৮; সমাধান b = ১২ ঘণ্টা।"
-    }
+      "as": "B য়ে b ঘণ্টা লয় ধৰা হওক; ১/(b-৪) + ১/b = ১/৪.৮; সমাধান b = ১২ ঘণ্টা। শুদ্ধ উত্তৰ: ১২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_time_diff"
+    ],
+    "_kind": "pipe_time_diff",
+    "_args": [
+      4,
+      4.8
+    ]
   },
   {
     "id": "pipes-cisterns-107",
@@ -3206,8 +4420,19 @@
     "correct": 1,
     "explanation": {
       "en": "Let B take b hours; 1/(b-9) + 1/b = 1/6; solving gives b = 18 hours.",
-      "as": "B য়ে b ঘণ্টা লয় ধৰা হওক; ১/(b-৯) + ১/b = ১/৬; সমাধান b = ১৮ ঘণ্টা।"
-    }
+      "as": "B য়ে b ঘণ্টা লয় ধৰা হওক; ১/(b-৯) + ১/b = ১/৬; সমাধান b = ১৮ ঘণ্টা। শুদ্ধ উত্তৰ: ১৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_time_diff"
+    ],
+    "_kind": "pipe_time_diff",
+    "_args": [
+      9,
+      6
+    ]
   },
   {
     "id": "pipes-cisterns-108",
@@ -3236,320 +4461,273 @@
     "correct": 2,
     "explanation": {
       "en": "Let B take b hours; 1/(b-20) + 1/b = 1/7.5; solving gives b = 30 hours.",
-      "as": "B য়ে b ঘণ্টা লয় ধৰা হওক; ১/(b-২০) + ১/b = ১/৭.৫; সমাধান b = ৩০ ঘণ্টা।"
-    }
+      "as": "B য়ে b ঘণ্টা লয় ধৰা হওক; ১/(b-২০) + ১/b = ১/৭.৫; সমাধান b = ৩০ ঘণ্টা। শুদ্ধ উত্তৰ: ৩০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_time_diff"
+    ],
+    "_kind": "pipe_time_diff",
+    "_args": [
+      20,
+      7.5
+    ]
   },
   {
     "id": "pipes-cisterns-109",
     "q": {
-      "en": "A pipe fills a 120-litre tank in 8 minutes. Find its rate in litres per minute.",
-      "as": "এটা নলে ৮ মিনিটত ১২০ লিটাৰৰ টেংকি ভৰায়। ইয়াৰ হাৰ প্ৰতি মিনিটত কিমান লিটাৰ নিৰ্ণয় কৰা।"
+      "en": "A pipe fills a 480-litre tank in 8 minutes. Find its rate in litres per minute.",
+      "as": "এটা নলে ৮ মিনিটত ৪৮০ লিটাৰৰ টেংকি ভৰায়। ইয়াৰ হাৰ প্ৰতি মিনিটত কিমান লিটাৰ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "16",
-        "as": "১৬"
+        "en": "66",
+        "as": "৬৬"
       },
       {
-        "en": "15",
-        "as": "১৫"
+        "en": "60",
+        "as": "৬০"
       },
       {
-        "en": "14",
-        "as": "১৪"
+        "en": "54",
+        "as": "৫৪"
       },
       {
-        "en": "17",
-        "as": "১৭"
+        "en": "72",
+        "as": "৭২"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Rate = 120 / 8 = 15 litres per minute.",
-      "as": "হাৰ = ১২০ / ৮ = ১৫ লিটাৰ প্ৰতি মিনিট।"
-    }
+      "en": "Rate = 480 / 8 = 60 litres per minute.",
+      "as": "হাৰ = ৪৮০ / ৮ = ৬০ লিটাৰ প্ৰতি মিনিট। শুদ্ধ উত্তৰ: ৬০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_rate"
+    ],
+    "_kind": "pipe_rate",
+    "_args": [
+      480,
+      8
+    ]
   },
   {
     "id": "pipes-cisterns-110",
     "q": {
-      "en": "A pipe fills a 200-litre tank in 10 minutes. Find its rate in litres per minute.",
-      "as": "এটা নলে ১০ মিনিটত ২০০ লিটাৰৰ টেংকি ভৰায়। ইয়াৰ হাৰ প্ৰতি মিনিটত কিমান লিটাৰ নিৰ্ণয় কৰা।"
+      "en": "A pipe fills a 600-litre tank in 12 minutes. Find its rate in litres per minute.",
+      "as": "এটা নলে ১২ মিনিটত ৬০০ লিটাৰৰ টেংকি ভৰায়। ইয়াৰ হাৰ প্ৰতি মিনিটত কিমান লিটাৰ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "22",
-        "as": "২২"
+        "en": "55",
+        "as": "৫৫"
       },
       {
-        "en": "18",
-        "as": "১৮"
+        "en": "45",
+        "as": "৪৫"
       },
       {
-        "en": "20",
-        "as": "২০"
+        "en": "50",
+        "as": "৫০"
       },
       {
-        "en": "24",
-        "as": "২৪"
+        "en": "60",
+        "as": "৬০"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Rate = 200 / 10 = 20 litres per minute.",
-      "as": "হাৰ = ২০০ / ১০ = ২০ লিটাৰ প্ৰতি মিনিট।"
-    }
+      "en": "Rate = 600 / 12 = 50 litres per minute.",
+      "as": "হাৰ = ৬০০ / ১২ = ৫০ লিটাৰ প্ৰতি মিনিট। শুদ্ধ উত্তৰ: ৫০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_rate"
+    ],
+    "_kind": "pipe_rate",
+    "_args": [
+      600,
+      12
+    ]
   },
   {
     "id": "pipes-cisterns-111",
     "q": {
-      "en": "A pipe fills a 360-litre tank in 12 minutes. Find its rate in litres per minute.",
-      "as": "এটা নলে ১২ মিনিটত ৩৬০ লিটাৰৰ টেংকি ভৰায়। ইয়াৰ হাৰ প্ৰতি মিনিটত কিমান লিটাৰ নিৰ্ণয় কৰা।"
+      "en": "A pipe fills a 720-litre tank in 9 minutes. Find its rate in litres per minute.",
+      "as": "এটা নলে ৯ মিনিটত ৭২০ লিটাৰৰ টেংকি ভৰায়। ইয়াৰ হাৰ প্ৰতি মিনিটত কিমান লিটাৰ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "33",
-        "as": "৩৩"
+        "en": "88",
+        "as": "৮৮"
       },
       {
-        "en": "27",
-        "as": "২৭"
+        "en": "72",
+        "as": "৭২"
       },
       {
-        "en": "36",
-        "as": "৩৬"
+        "en": "96",
+        "as": "৯৬"
       },
       {
-        "en": "30",
-        "as": "৩০"
+        "en": "80",
+        "as": "৮০"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Rate = 360 / 12 = 30 litres per minute.",
-      "as": "হাৰ = ৩৬০ / ১২ = ৩০ লিটাৰ প্ৰতি মিনিট।"
-    }
+      "en": "Rate = 720 / 9 = 80 litres per minute.",
+      "as": "হাৰ = ৭২০ / ৯ = ৮০ লিটাৰ প্ৰতি মিনিট। শুদ্ধ উত্তৰ: ৮০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_rate"
+    ],
+    "_kind": "pipe_rate",
+    "_args": [
+      720,
+      9
+    ]
   },
   {
     "id": "pipes-cisterns-112",
     "q": {
-      "en": "A pipe fills a 500-litre tank in 20 minutes. Find its rate in litres per minute.",
-      "as": "এটা নলে ২০ মিনিটত ৫০০ লিটাৰৰ টেংকি ভৰায়। ইয়াৰ হাৰ প্ৰতি মিনিটত কিমান লিটাৰ নিৰ্ণয় কৰা।"
+      "en": "A pipe fills a 900-litre tank in 15 minutes. Find its rate in litres per minute.",
+      "as": "এটা নলে ১৫ মিনিটত ৯০০ লিটাৰৰ টেংকি ভৰায়। ইয়াৰ হাৰ প্ৰতি মিনিটত কিমান লিটাৰ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "25",
-        "as": "২৫"
+        "en": "60",
+        "as": "৬০"
       },
       {
-        "en": "27",
-        "as": "২৭"
+        "en": "66",
+        "as": "৬৬"
       },
       {
-        "en": "23",
-        "as": "২৩"
+        "en": "54",
+        "as": "৫৪"
       },
       {
-        "en": "29",
-        "as": "২৯"
+        "en": "72",
+        "as": "৭২"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Rate = 500 / 20 = 25 litres per minute.",
-      "as": "হাৰ = ৫০০ / ২০ = ২৫ লিটাৰ প্ৰতি মিনিট।"
-    }
+      "en": "Rate = 900 / 15 = 60 litres per minute.",
+      "as": "হাৰ = ৯০০ / ১৫ = ৬০ লিটাৰ প্ৰতি মিনিট। শুদ্ধ উত্তৰ: ৬০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_rate"
+    ],
+    "_kind": "pipe_rate",
+    "_args": [
+      900,
+      15
+    ]
   },
   {
     "id": "pipes-cisterns-113",
     "q": {
-      "en": "A pipe fills a 750-litre tank in 25 minutes. Find its rate in litres per minute.",
-      "as": "এটা নলে ২৫ মিনিটত ৭৫০ লিটাৰৰ টেংকি ভৰায়। ইয়াৰ হাৰ প্ৰতি মিনিটত কিমান লিটাৰ নিৰ্ণয় কৰা।"
+      "en": "A pipe fills a 1080-litre tank in 18 minutes. Find its rate in litres per minute.",
+      "as": "এটা নলে ১৮ মিনিটত ১০৮০ লিটাৰৰ টেংকি ভৰায়। ইয়াৰ হাৰ প্ৰতি মিনিটত কিমান লিটাৰ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "30",
-        "as": "৩০"
+        "en": "60",
+        "as": "৬০"
       },
       {
-        "en": "33",
-        "as": "৩৩"
+        "en": "66",
+        "as": "৬৬"
       },
       {
-        "en": "27",
-        "as": "২৭"
+        "en": "54",
+        "as": "৫৪"
       },
       {
-        "en": "36",
-        "as": "৩৬"
+        "en": "72",
+        "as": "৭২"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Rate = 750 / 25 = 30 litres per minute.",
-      "as": "হাৰ = ৭৫০ / ২৫ = ৩০ লিটাৰ প্ৰতি মিনিট।"
-    }
+      "en": "Rate = 1080 / 18 = 60 litres per minute.",
+      "as": "হাৰ = ১০৮০ / ১৮ = ৬০ লিটাৰ প্ৰতি মিনিট। শুদ্ধ উত্তৰ: ৬০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_rate"
+    ],
+    "_kind": "pipe_rate",
+    "_args": [
+      1080,
+      18
+    ]
   },
   {
     "id": "pipes-cisterns-114",
     "q": {
-      "en": "A pipe fills a 900-litre tank in 30 minutes. Find its rate in litres per minute.",
-      "as": "এটা নলে ৩০ মিনিটত ৯০০ লিটাৰৰ টেংকি ভৰায়। ইয়াৰ হাৰ প্ৰতি মিনিটত কিমান লিটাৰ নিৰ্ণয় কৰা।"
+      "en": "A pipe fills a 1260-litre tank in 21 minutes. Find its rate in litres per minute.",
+      "as": "এটা নলে ২১ মিনিটত ১২৬০ লিটাৰৰ টেংকি ভৰায়। ইয়াৰ হাৰ প্ৰতি মিনিটত কিমান লিটাৰ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "33",
-        "as": "৩৩"
+        "en": "66",
+        "as": "৬৬"
       },
       {
-        "en": "30",
-        "as": "৩০"
+        "en": "60",
+        "as": "৬০"
       },
       {
-        "en": "27",
-        "as": "২৭"
+        "en": "54",
+        "as": "৫৪"
       },
       {
-        "en": "36",
-        "as": "৩৬"
+        "en": "72",
+        "as": "৭২"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Rate = 900 / 30 = 30 litres per minute.",
-      "as": "হাৰ = ৯০০ / ৩০ = ৩০ লিটাৰ প্ৰতি মিনিট।"
-    }
+      "en": "Rate = 1260 / 21 = 60 litres per minute.",
+      "as": "হাৰ = ১২৬০ / ২১ = ৬০ লিটাৰ প্ৰতি মিনিট। শুদ্ধ উত্তৰ: ৬০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_rate"
+    ],
+    "_kind": "pipe_rate",
+    "_args": [
+      1260,
+      21
+    ]
   },
   {
     "id": "pipes-cisterns-115",
-    "q": {
-      "en": "A pipe fills a tank in 8 hours. How long will it take to fill three-quarters of the tank?",
-      "as": "এটা নলে ৮ ঘণ্টাত টেংকি ভৰায়। টেংকিৰ তিনি-চতুৰ্থাংশ ভৰিবলৈ কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "7",
-        "as": "৭"
-      },
-      {
-        "en": "5",
-        "as": "৫"
-      },
-      {
-        "en": "6",
-        "as": "৬"
-      },
-      {
-        "en": "8",
-        "as": "৮"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Three-quarter time = 3 x 8 / 4 = 6 hours.",
-      "as": "তিনি-চতুৰ্থাংশ সময় = ৩ x ৮ / ৪ = ৬ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-116",
-    "q": {
-      "en": "A pipe fills a tank in 12 hours. How long will it take to fill three-quarters of the tank?",
-      "as": "এটা নলে ১২ ঘণ্টাত টেংকি ভৰায়। টেংকিৰ তিনি-চতুৰ্থাংশ ভৰিবলৈ কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "10",
-        "as": "১০"
-      },
-      {
-        "en": "8",
-        "as": "৮"
-      },
-      {
-        "en": "11",
-        "as": "১১"
-      },
-      {
-        "en": "9",
-        "as": "৯"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Three-quarter time = 3 x 12 / 4 = 9 hours.",
-      "as": "তিনি-চতুৰ্থাংশ সময় = ৩ x ১২ / ৪ = ৯ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-117",
-    "q": {
-      "en": "A pipe fills a tank in 16 hours. How long will it take to fill three-quarters of the tank?",
-      "as": "এটা নলে ১৬ ঘণ্টাত টেংকি ভৰায়। টেংকিৰ তিনি-চতুৰ্থাংশ ভৰিবলৈ কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "13",
-        "as": "১৩"
-      },
-      {
-        "en": "11",
-        "as": "১১"
-      },
-      {
-        "en": "12",
-        "as": "১২"
-      },
-      {
-        "en": "14",
-        "as": "১৪"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Three-quarter time = 3 x 16 / 4 = 12 hours.",
-      "as": "তিনি-চতুৰ্থাংশ সময় = ৩ x ১৬ / ৪ = ১২ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-118",
-    "q": {
-      "en": "A pipe fills a tank in 20 hours. How long will it take to fill three-quarters of the tank?",
-      "as": "এটা নলে ২০ ঘণ্টাত টেংকি ভৰায়। টেংকিৰ তিনি-চতুৰ্থাংশ ভৰিবলৈ কিমান সময় লাগিব?"
-    },
-    "options": [
-      {
-        "en": "16",
-        "as": "১৬"
-      },
-      {
-        "en": "14",
-        "as": "১৪"
-      },
-      {
-        "en": "17",
-        "as": "১৭"
-      },
-      {
-        "en": "15",
-        "as": "১৫"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Three-quarter time = 3 x 20 / 4 = 15 hours.",
-      "as": "তিনি-চতুৰ্থাংশ সময় = ৩ x ২০ / ৪ = ১৫ ঘণ্টা।"
-    }
-  },
-  {
-    "id": "pipes-cisterns-119",
     "q": {
       "en": "A pipe fills a tank in 24 hours. How long will it take to fill three-quarters of the tank?",
       "as": "এটা নলে ২৪ ঘণ্টাত টেংকি ভৰায়। টেংকিৰ তিনি-চতুৰ্থাংশ ভৰিবলৈ কিমান সময় লাগিব?"
     },
     "options": [
-      {
-        "en": "18",
-        "as": "১৮"
-      },
       {
         "en": "19",
         "as": "১৯"
@@ -3559,18 +4737,32 @@
         "as": "১৭"
       },
       {
+        "en": "18",
+        "as": "১৮"
+      },
+      {
         "en": "20",
         "as": "২০"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
       "en": "Three-quarter time = 3 x 24 / 4 = 18 hours.",
-      "as": "তিনি-চতুৰ্থাংশ সময় = ৩ x ২৪ / ৪ = ১৮ ঘণ্টা।"
-    }
+      "as": "তিনি-চতুৰ্থাংশ সময় = ৩ x ২৪ / ৪ = ১৮ ঘণ্টা। শুদ্ধ উত্তৰ: ১৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_three_quarter"
+    ],
+    "_kind": "pipe_three_quarter",
+    "_args": [
+      24
+    ]
   },
   {
-    "id": "pipes-cisterns-120",
+    "id": "pipes-cisterns-116",
     "q": {
       "en": "A pipe fills a tank in 28 hours. How long will it take to fill three-quarters of the tank?",
       "as": "এটা নলে ২৮ ঘণ্টাত টেংকি ভৰায়। টেংকিৰ তিনি-চতুৰ্থাংশ ভৰিবলৈ কিমান সময় লাগিব?"
@@ -3581,22 +4773,192 @@
         "as": "২৩"
       },
       {
-        "en": "21",
-        "as": "২১"
-      },
-      {
         "en": "19",
         "as": "১৯"
       },
       {
         "en": "25",
         "as": "২৫"
+      },
+      {
+        "en": "21",
+        "as": "২১"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Three-quarter time = 3 x 28 / 4 = 21 hours.",
+      "as": "তিনি-চতুৰ্থাংশ সময় = ৩ x ২৮ / ৪ = ২১ ঘণ্টা। শুদ্ধ উত্তৰ: ২১।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_three_quarter"
+    ],
+    "_kind": "pipe_three_quarter",
+    "_args": [
+      28
+    ]
+  },
+  {
+    "id": "pipes-cisterns-117",
+    "q": {
+      "en": "A pipe fills a tank in 32 hours. How long will it take to fill three-quarters of the tank?",
+      "as": "এটা নলে ৩২ ঘণ্টাত টেংকি ভৰায়। টেংকিৰ তিনি-চতুৰ্থাংশ ভৰিবলৈ কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "26",
+        "as": "২৬"
+      },
+      {
+        "en": "22",
+        "as": "২২"
+      },
+      {
+        "en": "24",
+        "as": "২৪"
+      },
+      {
+        "en": "28",
+        "as": "২৮"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Three-quarter time = 3 x 32 / 4 = 24 hours.",
+      "as": "তিনি-চতুৰ্থাংশ সময় = ৩ x ৩২ / ৪ = ২৪ ঘণ্টা। শুদ্ধ উত্তৰ: ২৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_three_quarter"
+    ],
+    "_kind": "pipe_three_quarter",
+    "_args": [
+      32
+    ]
+  },
+  {
+    "id": "pipes-cisterns-118",
+    "q": {
+      "en": "A pipe fills a tank in 36 hours. How long will it take to fill three-quarters of the tank?",
+      "as": "এটা নলে ৩৬ ঘণ্টাত টেংকি ভৰায়। টেংকিৰ তিনি-চতুৰ্থাংশ ভৰিবলৈ কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "29",
+        "as": "২৯"
+      },
+      {
+        "en": "25",
+        "as": "২৫"
+      },
+      {
+        "en": "31",
+        "as": "৩১"
+      },
+      {
+        "en": "27",
+        "as": "২৭"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Three-quarter time = 3 x 36 / 4 = 27 hours.",
+      "as": "তিনি-চতুৰ্থাংশ সময় = ৩ x ৩৬ / ৪ = ২৭ ঘণ্টা। শুদ্ধ উত্তৰ: ২৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_three_quarter"
+    ],
+    "_kind": "pipe_three_quarter",
+    "_args": [
+      36
+    ]
+  },
+  {
+    "id": "pipes-cisterns-119",
+    "q": {
+      "en": "A pipe fills a tank in 40 hours. How long will it take to fill three-quarters of the tank?",
+      "as": "এটা নলে ৪০ ঘণ্টাত টেংকি ভৰায়। টেংকিৰ তিনি-চতুৰ্থাংশ ভৰিবলৈ কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "30",
+        "as": "৩০"
+      },
+      {
+        "en": "33",
+        "as": "৩৩"
+      },
+      {
+        "en": "27",
+        "as": "২৭"
+      },
+      {
+        "en": "36",
+        "as": "৩৬"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Three-quarter time = 3 x 40 / 4 = 30 hours.",
+      "as": "তিনি-চতুৰ্থাংশ সময় = ৩ x ৪০ / ৪ = ৩০ ঘণ্টা। শুদ্ধ উত্তৰ: ৩০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_three_quarter"
+    ],
+    "_kind": "pipe_three_quarter",
+    "_args": [
+      40
+    ]
+  },
+  {
+    "id": "pipes-cisterns-120",
+    "q": {
+      "en": "A pipe fills a tank in 44 hours. How long will it take to fill three-quarters of the tank?",
+      "as": "এটা নলে ৪৪ ঘণ্টাত টেংকি ভৰায়। টেংকিৰ তিনি-চতুৰ্থাংশ ভৰিবলৈ কিমান সময় লাগিব?"
+    },
+    "options": [
+      {
+        "en": "36",
+        "as": "৩৬"
+      },
+      {
+        "en": "33",
+        "as": "৩৩"
+      },
+      {
+        "en": "30",
+        "as": "৩০"
+      },
+      {
+        "en": "39",
+        "as": "৩৯"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Three-quarter time = 3 x 28 / 4 = 21 hours.",
-      "as": "তিনি-চতুৰ্থাংশ সময় = ৩ x ২৮ / ৪ = ২১ ঘণ্টা।"
-    }
+      "en": "Three-quarter time = 3 x 44 / 4 = 33 hours.",
+      "as": "তিনি-চতুৰ্থাংশ সময় = ৩ x ৪৪ / ৪ = ৩৩ ঘণ্টা। শুদ্ধ উত্তৰ: ৩৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Cistern",
+    "difficulty": "hard",
+    "tags": [
+      "pipes-cisterns",
+      "pipe_three_quarter"
+    ],
+    "_kind": "pipe_three_quarter",
+    "_args": [
+      44
+    ]
   }
 ]

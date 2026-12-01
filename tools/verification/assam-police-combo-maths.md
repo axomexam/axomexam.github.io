@@ -282,3 +282,36 @@ Gate results:
 Study notes were added on all eight EN/AS pages, adapted from the older Assam
 Police and ADRE pages. Word counts (EN/AS): ratio-proportion 1493/1416,
 partnership 1885/1411, mixture-alligation 1861/1445, work-wages 1572/1450.
+
+## Pipes, TSD, boats and ages rebuilt hard (2 Dec 2026)
+
+Banks: `pipes-cisterns`, `time-speed-distance`, `boats-streams`,
+`problems-on-ages`. Each has 120 items (20 types x 6 variants), all
+`difficulty: "hard"`, bilingual, with a live Wikipedia `source`.
+
+Sources, all HTTP 200:
+
+- Pipes: `https://en.wikipedia.org/wiki/Cistern`
+- Speed/distance: `https://en.wikipedia.org/wiki/Speed`
+- Relative motion: `https://en.wikipedia.org/wiki/Relative_velocity`
+- Boats: `https://en.wikipedia.org/wiki/Boat`
+- Ages: `https://en.wikipedia.org/wiki/Elementary_algebra`
+
+`v_age_years_since` was corrected to `son x (m-k)/(m-1)`, because the father
+was a larger multiple in the past. Age answers are whole numbers.
+
+Gates:
+
+- `python3 tools/verify-combo-maths.py <leaf>` for the four leaves:
+  120/120 recomputed, key spread 30/30/30/30, `OK`.
+- `python3 tools/audit-combo-banks.py pipes-cisterns time-speed-distance
+  boats-streams problems-on-ages --all-data --near`: 480 items, `OK`,
+  same-number near-duplicates >= 0.90: 0.
+- `python3 tools/render-combo-qa.py --check`: `drift: 0`.
+- `node tools/seo-audit.js`: thin 0, sitemap alt drift 0.
+- `node tools/sync-home-hero-count.js --check`: 107,721 questions / 981 topics /
+  21 PDFs, no drift.
+
+Study notes were added on all eight EN/AS pages. Word counts (EN/AS):
+pipes-cisterns 1967/1415, time-speed-distance 2327/1762,
+boats-streams 1874/1444, problems-on-ages 1821/1432.

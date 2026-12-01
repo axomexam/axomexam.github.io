@@ -30,7 +30,7 @@ def ratio(a, b):
 
 
 # 1. Fill pipe and drain pipe (sample family)
-for a, b in [(12, 20), (10, 15), (8, 12), (6, 10), (15, 25), (9, 12)]:
+for a, b in [(18, 30), (24, 40), (30, 50), (36, 54), (40, 72), (45, 90)]:
     v = Fraction(a * b, b - a)
     put(f"Pipe A fills a tank in {a} hours and pipe B empties it in {b} hours. If both are opened together, how long will the tank take to fill?",
         f"A নলে {a} ঘণ্টাত টেংকি ভৰে আৰু B নলে {b} ঘণ্টাত খালী কৰে। দুয়ো একেলগে খুলিলে টেংকি ভৰিবলৈ কিমান সময় লাগিব?",
@@ -39,7 +39,7 @@ for a, b in [(12, 20), (10, 15), (8, 12), (6, 10), (15, 25), (9, 12)]:
         f"ঘণ্টাত নিট ভৰণ = 1/{a} - 1/{b} = {num_str(Fraction(1,a)-Fraction(1,b))}; সময় = {num_str(v)} ঘণ্টা।")
 
 # 2. Two fill pipes
-for a, b in [(6, 12), (10, 15), (12, 18), (8, 24), (15, 20), (9, 18)]:
+for a, b in [(28, 42), (36, 45), (48, 80), (54, 90), (60, 120), (72, 120)]:
     v = Fraction(a * b, a + b)
     put(f"Pipe A fills a tank in {a} hours and pipe B in {b} hours. If both are opened together, how long will the tank take to fill?",
         f"A নলে {a} ঘণ্টাত আৰু B নলে {b} ঘণ্টাত টেংকি ভৰে। দুয়ো একেলগে খুলিলে কিমান সময় লাগিব?",
@@ -48,7 +48,7 @@ for a, b in [(6, 12), (10, 15), (12, 18), (8, 24), (15, 20), (9, 18)]:
         f"এঘণ্টাত ভৰণ = 1/{a} + 1/{b} = {num_str(Fraction(1,a)+Fraction(1,b))}; সময় = {num_str(v)} ঘণ্টা।")
 
 # 3. Three fill pipes
-for a, b, c in [(10, 15, 30), (12, 18, 36), (20, 30, 60), (12, 24, 24), (18, 36, 36), (15, 30, 30)]:
+for a, b, c in [(24, 36, 72), (30, 45, 90), (36, 54, 108), (28, 42, 84), (40, 60, 120), (45, 60, 180)]:
     v = Fraction(a * b * c, a * b + a * c + b * c)
     put(f"Three pipes fill a tank in {a}, {b} and {c} hours respectively. Working together, how long will they take?",
         f"তিনিটা নলে ক্ৰমে {a}, {b} আৰু {c} ঘণ্টাত টেংকি ভৰে। একেলগে কিমান সময় লাগিব?",
@@ -57,7 +57,7 @@ for a, b, c in [(10, 15, 30), (12, 18, 36), (20, 30, 60), (12, 24, 24), (18, 36,
         f"এঘণ্টাত ভৰণ = 1/{a} + 1/{b} + 1/{c}; সময় = {num_str(v)} ঘণ্টা।")
 
 # 4. Two fill, one drain
-for a, b, c in [(10, 15, 30), (12, 18, 36), (8, 24, 12), (6, 12, 24), (15, 20, 60), (9, 18, 36)]:
+for a, b, c in [(20, 30, 60), (24, 36, 72), (30, 45, 90), (36, 54, 108), (40, 60, 120), (45, 60, 180)]:
     v = 1 / (Fraction(1, a) + Fraction(1, b) - Fraction(1, c))
     put(f"Pipes A and B fill a tank in {a} and {b} hours, while pipe C empties it in {c} hours. If all three are opened, how long will the tank take to fill?",
         f"A আৰু B নলে {a} আৰু {b} ঘণ্টাত টেংকি ভৰে, C নলে {c} ঘণ্টাত খালী কৰে। তিনিও খুলিলে কিমান সময় লাগিব?",
@@ -66,7 +66,7 @@ for a, b, c in [(10, 15, 30), (12, 18, 36), (8, 24, 12), (6, 12, 24), (15, 20, 6
         f"নিট হাৰ = 1/{a} + 1/{b} - 1/{c}; সময় = {num_str(v)} ঘণ্টা।")
 
 # 5. Second pipe opened later
-for a, b, x in [(10, 15, 2), (12, 18, 3), (8, 12, 2), (15, 20, 5), (6, 9, 2), (20, 30, 4)]:
+for a, b, x in [(20, 30, 5), (24, 36, 6), (30, 45, 10), (36, 54, 9), (40, 60, 10), (45, 90, 15)]:
     v = Fraction(x) + (1 - Fraction(x, a)) / (Fraction(1, a) + Fraction(1, b))
     put(f"Pipe A fills a tank in {a} hours. It is opened alone for {x} hours, then pipe B (which alone takes {b} hours) is also opened. Find the total time to fill the tank.",
         f"A নলে {a} ঘণ্টাত টেংকি ভৰে। {x} ঘণ্টা অকলে চলাৰ পিছত আৰু B নল (অকলে {b} ঘণ্টা লয়) খোলা হয়। টেংকি ভৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।",
@@ -75,7 +75,7 @@ for a, b, x in [(10, 15, 2), (12, 18, 3), (8, 12, 2), (15, 20, 5), (6, 9, 2), (2
         f"{x} ঘণ্টাৰ কাম = {x}/{a}; বাকী = 1 - {x}/{a}; মুঠ হাৰ = 1/{a} + 1/{b}; মুঠ = {num_str(v)} ঘণ্টা।")
 
 # 6. One pipe closed
-for a, b, x in [(10, 15, 3), (12, 18, 4), (8, 12, 2), (15, 20, 5), (6, 9, 2), (20, 30, 6)]:
+for a, b, x in [(20, 30, 8), (24, 36, 9), (30, 45, 12), (36, 54, 12), (40, 60, 15), (45, 90, 18)]:
     v = Fraction(x) + (1 - Fraction(x) * (Fraction(1, a) + Fraction(1, b))) / Fraction(1, b)
     put(f"Pipes A and B fill a tank in {a} and {b} hours. Both are opened for {x} hours, then A is closed. How long in total will the tank take to fill?",
         f"A আৰু B নলে {a} আৰু {b} ঘণ্টাত টেংকি ভৰে। {x} ঘণ্টা দুয়ো খোলাৰ পিছত A বন্ধ কৰা হয়। মুঠতে কিমান সময় লাগিব?",
@@ -84,7 +84,7 @@ for a, b, x in [(10, 15, 3), (12, 18, 4), (8, 12, 2), (15, 20, 5), (6, 9, 2), (2
         f"{x} ঘণ্টাৰ কাম = {num_str(Fraction(x)*(Fraction(1,a)+Fraction(1,b)))}; বাকী B য়ে ভৰায়; মুঠ = {num_str(v)} ঘণ্টা।")
 
 # 7. Capacity and rate
-for V, R in [(120, 15), (200, 25), (360, 18), (500, 20), (750, 30), (900, 45)]:
+for V, R in [(500, 30), (720, 45), (840, 48), (960, 54), (1080, 60), (1200, 75)]:
     v = Fraction(V, R)
     put(f"A pipe fills {R} litres per minute. How long will it take to fill a tank of {V} litres?",
         f"এটা নলে মিনিটত {R} লিটাৰ ভৰায়। {V} লিটাৰৰ টেংকি ভৰিবলৈ কিমান মিনিট লাগিব?",
@@ -93,7 +93,7 @@ for V, R in [(120, 15), (200, 25), (360, 18), (500, 20), (750, 30), (900, 45)]:
         f"সময় = {V} / {R} = {num_str(v)} মিনিট।")
 
 # 8. Efficiency multiple
-for k, t in [(2, 6), (3, 12), (4, 10), (5, 12), (2, 15), (5, 15)]:
+for k, t in [(2, 18), (3, 24), (4, 30), (5, 36), (6, 42), (8, 45)]:
     v = Fraction(t * (k + 1), k)
     put(f"Pipe A is {k} times as fast as pipe B. Together they fill a tank in {t} hours. How long would A alone take?",
         f"A নল B নলতকৈ {k} গুণ বেগী। একেলগে {t} ঘণ্টাত টেংকি ভৰে। A অকলে কিমান সময় ল'ব?",
@@ -102,7 +102,7 @@ for k, t in [(2, 6), (3, 12), (4, 10), (5, 12), (2, 15), (5, 15)]:
         f"একেলগে {t} ঘণ্টাত {k+1} অংশ; A ৰ {k} অংশই {t} x ({k}+1)/{k} = {num_str(v)} ঘণ্টা ল'ব।")
 
 # 9. Half tank
-for a in [8, 10, 12, 15, 20, 30]:
+for a in [18, 22, 26, 30, 34, 38]:
     v = Fraction(a, 2)
     put(f"A pipe fills a tank in {a} hours. How long will it take to fill half the tank?",
         f"এটা নলে {a} ঘণ্টাত টেংকি ভৰায়। আধা টেংকি ভৰিবলৈ কিমান সময় লাগিব?",
@@ -111,7 +111,7 @@ for a in [8, 10, 12, 15, 20, 30]:
         f"আধা টেংকিৰ সময় = {a} / 2 = {num_str(v)} ঘণ্টা।")
 
 # 10. One fill, two drains
-for a, b, c in [(10, 30, 60), (12, 24, 48), (8, 24, 24), (6, 12, 24), (9, 18, 36), (15, 60, 60)]:
+for a, b, c in [(12, 36, 72), (15, 45, 90), (18, 54, 108), (20, 60, 120), (24, 72, 144), (30, 90, 180)]:
     v = 1 / (Fraction(1, a) - Fraction(1, b) - Fraction(1, c))
     put(f"Pipe A fills a tank in {a} hours, while pipes B and C empty it in {b} and {c} hours. If all three are opened, how long will the tank take to fill?",
         f"A নলে {a} ঘণ্টাত টেংকি ভৰে, B আৰু C নলে {b} আৰু {c} ঘণ্টাত খালী কৰে। তিনিও খুলিলে কিমান সময় লাগিব?",
@@ -120,7 +120,7 @@ for a, b, c in [(10, 30, 60), (12, 24, 48), (8, 24, 24), (6, 12, 24), (9, 18, 36
         f"নিট হাৰ = 1/{a} - 1/{b} - 1/{c}; সময় = {num_str(v)} ঘণ্টা।")
 
 # 11. Percent filled
-for a, x in [(10, 4), (12, 3), (15, 6), (20, 5), (8, 2), (30, 6)]:
+for a, x in [(20, 5), (24, 6), (30, 8), (36, 9), (40, 15), (45, 18)]:
     v = Fraction(x * 100, a)
     put(f"A pipe fills a tank in {a} hours. What percentage of the tank is filled in {x} hours?",
         f"এটা নলে {a} ঘণ্টাত টেংকি ভৰায়। {x} ঘণ্টাত টেংকিৰ কিমান শতাংশ ভৰিব?",
@@ -129,7 +129,7 @@ for a, x in [(10, 4), (12, 3), (15, 6), (20, 5), (8, 2), (30, 6)]:
         f"ভৰা অংশ = {x}/{a}; শতাংশ = {num_str(v)}%।", pct=True)
 
 # 12. Rate ratio
-for a, b in [(12, 20), (8, 14), (6, 15), (15, 25), (20, 36), (10, 25)]:
+for a, b in [(28, 42), (30, 50), (36, 45), (40, 72), (48, 84), (54, 90)]:
     ans = ratio(b, a)
     rput(f"Pipe A fills a tank in {a} hours and pipe B in {b} hours. Find the ratio of their filling rates.",
          f"A নলে {a} ঘণ্টাত আৰু B নলে {b} ঘণ্টাত টেংকি ভৰায়। সিহঁতৰ ভৰণ হাৰৰ অনুপাত নিৰ্ণয় কৰা।",
@@ -138,7 +138,7 @@ for a, b in [(12, 20), (8, 14), (6, 15), (15, 25), (20, 36), (10, 25)]:
          f"হাৰৰ অনুপাত = 1/{a} : 1/{b} = {b} : {a} = {ans}।")
 
 # 13. Alternate hours
-for a, b in [(10, 15), (12, 24), (6, 12), (8, 24), (9, 18), (15, 30)]:
+for a, b in [(20, 60), (24, 72), (30, 90), (21, 42), (27, 54), (33, 66)]:
     v = Fraction(2 * a * b, a + b)
     put(f"Pipe A fills a tank in {a} hours and pipe B in {b} hours. They are opened alternately for one hour each, starting with A. How long will the tank take to fill?",
         f"A নলে {a} ঘণ্টাত আৰু B নলে {b} ঘণ্টাত টেংকি ভৰায়। A ৰ পৰা আৰম্ভ কৰি এঘণ্টা এঘণ্টাকৈ পাল পাতি খুলিলে কিমান সময় লাগিব?",
@@ -147,7 +147,7 @@ for a, b in [(10, 15), (12, 24), (6, 12), (8, 24), (9, 18), (15, 30)]:
         f"দুঘণ্টাৰ ভৰণ = 1/{a} + 1/{b}; সময় = 2 / (1/{a} + 1/{b}) = {num_str(v)} ঘণ্টা।")
 
 # 14. Leak / waste
-for a, t in [(10, 15), (12, 18), (8, 12), (15, 20), (9, 12), (20, 30)]:
+for a, t in [(20, 30), (24, 36), (30, 45), (36, 60), (40, 60), (45, 72)]:
     v = Fraction(a * t, t - a)
     put(f"A pipe fills a tank in {a} hours, but due to a leak it takes {t} hours. How long would the leak alone take to empty the full tank?",
         f"এটা নলে {a} ঘণ্টাত টেংকি ভৰায়, কিন্তু লিকৰ বাবে {t} ঘণ্টা লাগে। লিকে অকলে ভৰা টেংকি কিমান সময়ত খালী কৰিব?",
@@ -156,7 +156,7 @@ for a, t in [(10, 15), (12, 18), (8, 12), (15, 20), (9, 12), (20, 30)]:
         f"লিকৰ হাৰ = 1/{a} - 1/{t}; লিক অকলে = {num_str(v)} ঘণ্টা।")
 
 # 15. Open together, then drain closed
-for a, b, x in [(10, 20, 4), (12, 24, 6), (8, 16, 2), (15, 30, 5), (6, 12, 3), (20, 40, 8)]:
+for a, b, x in [(20, 40, 6), (24, 48, 8), (30, 60, 10), (36, 72, 12), (40, 80, 10), (45, 90, 15)]:
     v = Fraction(x) + (1 - Fraction(x) * (Fraction(1, a) - Fraction(1, b))) / Fraction(1, a)
     put(f"Pipe A fills a tank in {a} hours and pipe B empties it in {b} hours. Both are opened for {x} hours, then B is closed. Find the total time to fill the tank.",
         f"A নলে {a} ঘণ্টাত টেংকি ভৰে আৰু B নলে {b} ঘণ্টাত খালী কৰে। {x} ঘণ্টা দুয়ো খোলাৰ পিছত B বন্ধ কৰা হয়। টেংকি ভৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।",
@@ -165,7 +165,7 @@ for a, b, x in [(10, 20, 4), (12, 24, 6), (8, 16, 2), (15, 30, 5), (6, 12, 3), (
         f"{x} ঘণ্টাৰ নিট কাম = {num_str(Fraction(x)*(Fraction(1,a)-Fraction(1,b)))}; বাকী A য়ে ভৰায়; মুঠ = {num_str(v)} ঘণ্টা।")
 
 # 16. Three pipes, half tank
-for a, b, c in [(10, 15, 30), (12, 18, 36), (20, 30, 60), (12, 24, 24), (18, 36, 36), (15, 30, 30)]:
+for a, b, c in [(24, 36, 72), (30, 45, 90), (36, 54, 108), (28, 42, 84), (40, 60, 120), (45, 60, 180)]:
     full = Fraction(a * b * c, a * b + a * c + b * c)
     v = full / 2
     put(f"Three pipes fill a tank in {a}, {b} and {c} hours. Working together, how long will they take to fill half the tank?",
@@ -175,7 +175,7 @@ for a, b, c in [(10, 15, 30), (12, 18, 36), (20, 30, 60), (12, 24, 24), (18, 36,
         f"পূৰ্ণ সময় = {num_str(full)} ঘণ্টা; আধা = {num_str(v)} ঘণ্টা।")
 
 # 17. Two tanks
-for V1, V2, R1, R2 in [(100, 200, 10, 20), (150, 250, 15, 35), (200, 300, 20, 40), (120, 180, 12, 48), (240, 360, 24, 36), (300, 450, 30, 20)]:
+for V1, V2, R1, R2 in [(600, 900, 25, 50), (720, 1080, 30, 60), (800, 1200, 35, 65), (900, 1500, 40, 85), (1000, 1600, 45, 75), (1200, 1800, 50, 70)]:
     v = Fraction(V1 + V2, R1 + R2)
     put(f"Pipe A fills a {V1}-litre tank at {R1} litres per minute, and pipe B fills a {V2}-litre tank at {R2} litres per minute. If both start together, in how many minutes will both tanks be full?",
         f"A নলে মিনিটত {R1} লিটাৰ হাৰে {V1} লিটাৰৰ টেংকি ভৰায়, B নলে মিনিটত {R2} লিটাৰ হাৰে {V2} লিটাৰৰ টেংকি ভৰায়। দুয়ো একেলগে আৰম্ভ কৰিলে কিমান মিনিটত দুয়ো টেংকি ভৰিব?",
@@ -199,7 +199,7 @@ for x, t in [(5, 6), (8, 7.5), (4, 3.75), (4, 4.8), (9, 6), (20, 7.5)]:
         f"B য়ে b ঘণ্টা লয় ধৰা হওক; 1/(b-{x}) + 1/b = 1/{t}; সমাধান b = {num_str(v)} ঘণ্টা।")
 
 # 19. Rate from capacity and time
-for V, t in [(120, 8), (200, 10), (360, 12), (500, 20), (750, 25), (900, 30)]:
+for V, t in [(480, 8), (600, 12), (720, 9), (900, 15), (1080, 18), (1260, 21)]:
     v = Fraction(V, t)
     put(f"A pipe fills a {V}-litre tank in {t} minutes. Find its rate in litres per minute.",
         f"এটা নলে {t} মিনিটত {V} লিটাৰৰ টেংকি ভৰায়। ইয়াৰ হাৰ প্ৰতি মিনিটত কিমান লিটাৰ নিৰ্ণয় কৰা।",
@@ -208,7 +208,7 @@ for V, t in [(120, 8), (200, 10), (360, 12), (500, 20), (750, 25), (900, 30)]:
         f"হাৰ = {V} / {t} = {num_str(v)} লিটাৰ প্ৰতি মিনিট।")
 
 # 20. Three-quarter tank
-for a in [8, 12, 16, 20, 24, 28]:
+for a in [24, 28, 32, 36, 40, 44]:
     v = Fraction(3 * a, 4)
     put(f"A pipe fills a tank in {a} hours. How long will it take to fill three-quarters of the tank?",
         f"এটা নলে {a} ঘণ্টাত টেংকি ভৰায়। টেংকিৰ তিনি-চতুৰ্থাংশ ভৰিবলৈ কিমান সময় লাগিব?",

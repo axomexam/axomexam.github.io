@@ -6299,3 +6299,36 @@ Wikipedia `source` URL.
 - Owner rule repeated: every answer and explanation must be correct. Verify
   against Wikipedia first, store the exact article URL, and never ship a
   guessed answer or a dead source link.
+
+## Session record — 2 Dec 2026 hard rebuild, pipes/TSD/boats/ages
+
+Next four Elementary Mathematics topics rebuilt at hard level:
+`pipes-cisterns`, `time-speed-distance`, `boats-streams`, `problems-on-ages`.
+Each bank has **120 items from 20 question types x 6 variants**, all
+`difficulty: "hard"`, bilingual, with a Wikipedia `source` URL.
+
+- Builders: `tools/gen-combo-pipes.py`, `tools/gen-combo-tsd.py`,
+  `tools/gen-combo-boats.py`, `tools/gen-combo-ages.py`.
+- Sources: `Cistern`, `Speed`, `Relative_velocity`, `Boat`,
+  `Elementary_algebra`. All returned **HTTP 200**.
+- `tools/verify-combo-maths.py` was corrected for `age_years_since`: the father
+  must have been a *larger* multiple in the past, so the formula is
+  `son x (m-k)/(m-1)`, not `(k-m)`. The old direction produced impossible
+  negative or zero times.
+- Age parameters were tightened so every answer is a whole number and stays in
+  a realistic range; no `660/19 years` style answers.
+- Cross-bank duplicate audit found exact duplicates for the common
+  `km/h -> m/s`, `m/s -> km/h`, `40/60` average-speed and `24/6` boat items.
+  Values and one age stem were rewritten. Final:
+  `audit-combo-banks.py ... --all-data --near` -> 480 items, `OK`,
+  same-number near-duplicates >= 0.90: **0**.
+- Gates:
+  - every leaf: 120/120 recomputed, key spread 30/30/30/30, `OK`.
+  - `render-combo-qa.py --check` -> `drift: 0`.
+  - `seo-audit.js` -> thin 0, missing canonical/JSON-LD 0, sitemap alt drift 0.
+  - `sync-home-hero-count.js --check` -> 107,721 questions / 981 topics /
+    21 PDFs, no drift.
+- Study notes inserted from the older ADRE Grade III pages and relabelled for
+  the combo book. Word counts (EN/AS): pipes-cisterns 1967/1415,
+  time-speed-distance 2327/1762, boats-streams 1874/1444,
+  problems-on-ages 1821/1432.
