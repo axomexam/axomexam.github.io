@@ -5898,3 +5898,35 @@ literature` timelines are the first check. Where Wikipedia has no article yet
 official award body, federation, PIB-linked release or a major news report.
 That fallback is recorded in the item's `source` field; it is never a guessed
 answer. Re-run both the verifier and the audit after any regeneration.
+
+## Session record — 29 Nov 2026 static current affairs revision (900 items)
+
+Corrected the five static current-affairs banks so they match what Assam
+competitive exams actually ask:
+
+- **National + International Current Affairs = 300 items**, split exactly
+  **150 national + 150 international**. Each item carries `scope: national` or
+  `scope: international`; key spread is 75/75/75/75.
+- **Important Days = 150 items**, rebuilt around Assam-exam days: Asom Divas,
+  Lachit Diwas, Bohag/Magh/Kati Bihu, Baishagu, Ali-Aye-Ligang,
+  Me-Dam-Me-Phi, Assam Statehood Day, plus the national and international days
+  most often asked. Important Days is annual static GK, so it is exempt from the
+  1 April–29 November 2026 window; the other four banks stay inside it.
+- **Books & Authors = 150 items**, now 30 Assamese books/authors (Burhi Aair
+  Sadhu, Miri Jiyori, Hemkosh, Pita Putra, Srinkhal, Makam, Mamore Dhora
+  Tarowal, etc.) and 20 Indian classics. Questions ask author, original
+  language and title-by-author.
+- **Sports = 150 items**, now exam-focused: Asian Games 2026, Commonwealth
+  Games 2026, Indian cricket/hockey/kabaddi, IPL, BWF, Durand Cup, hockey and
+  basketball World Cups, and the four tennis majors. F1 and Tour de France were
+  removed as low-yield for this exam.
+- **Awards & Honours** content is unchanged; only Assamese digits were
+  normalised.
+
+Verification gate run in order: `gen-static-current-affairs.py` → `verify` →
+`audit` → `render` → `render --check` → `sync-sitemap-alts --check` →
+`build-question-counts` → `seo-audit`. Results: 900 items, verify OK, audit OK,
+render drift 0, sitemap 3,022 URLs with 0 missing twins/alternates, counts
+`examsTotal=78693`. All 56 source URLs returned HTTP 200 after replacing four
+blocked/404 links. Verification notes:
+`tools/verification/assam-police-combo-static-current-affairs.md`.

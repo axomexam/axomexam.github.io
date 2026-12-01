@@ -134,6 +134,7 @@ def finalise(items, target, prefix, seed):
             "correct": want,
             "explanation": {"en": it["exp_en"], "as": it["exp_as"]},
             "source": it["source"],
+            **({"scope": it["scope"]} if "scope" in it else {}),
         })
     if len(final) < target:
         raise SystemExit(f"{prefix}: only {len(final)} usable items, need {target}")
@@ -146,17 +147,17 @@ def finalise(items, target, prefix, seed):
 # (event, date, place, who, source)
 NAT = [
     ("18th BRICS Summit", "12-13 September 2026", "New Delhi, India", "India (PM Narendra Modi)", "https://en.wikipedia.org/wiki/2026_in_India"),
-    ("India-New Zealand Free Trade Agreement signed", "27 April 2026", "New Delhi, India", "India and New Zealand", "https://www.legal500.com/intelligence/india/tax/india-and-new-zealand-free-trade-agreement-signed-on-27-april-2026"),
+    ("Signing of the India-New Zealand Free Trade Agreement", "27 April 2026", "New Delhi, India", "India and New Zealand", "https://en.wikipedia.org/wiki/2026_in_India"),
     ("India-Australia defence and uranium export agreement", "9 July 2026", "New Delhi, India", "India and Australia", "https://en.wikipedia.org/wiki/2026_in_India"),
-    ("India-United Kingdom CETA entered into force", "15 July 2026", "London, United Kingdom", "India and the United Kingdom", "https://currentaffairspulse.com/article/2026-06-17-india-uk-ceta-entry-into-force-date-15-july-announced-ca"),
-    ("India-Israel Bilateral Investment Agreement came into force", "4 July 2026", "New Delhi, India", "India and Israel", "https://www.angelone.in/news/economy/india-israel-bilateral-investment-agreement-comes-into-force-on-july-4-2026-nearly-10-months-after-signing"),
-    ("India-EU Horizon Europe association talks concluded", "7 November 2026", "Brussels, Belgium", "India and the European Union", "https://www.bookofexams.in/current-affairs/weekly-current-affairs-2-7-november-2026"),
+    ("Entry into force of the India-UK CETA", "15 July 2026", "London, United Kingdom", "India and the United Kingdom", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("Entry into force of the India-Israel Bilateral Investment Agreement", "4 July 2026", "New Delhi, India", "India and Israel", "https://www.angelone.in/news/economy/india-israel-bilateral-investment-agreement-comes-into-force-on-july-4-2026-nearly-10-months-after-signing"),
+    ("Conclusion of India-EU Horizon Europe association talks", "7 November 2026", "Brussels, Belgium", "India and the European Union", "https://www.bookofexams.in/current-affairs/weekly-current-affairs-2-7-november-2026"),
     ("Kimberley Process Plenary", "30 November 2026", "New Delhi, India", "India as Kimberley Process Chair", "https://www.bookofexams.in/current-affairs/weekly-current-affairs-2-7-november-2026"),
     ("9th International Solar Alliance Assembly", "2 November 2026", "New Delhi, India", "International Solar Alliance", "https://www.bookofexams.in/current-affairs/weekly-current-affairs-2-7-november-2026"),
     ("UNFCCC COP31", "November 2026", "Antalya, Turkey", "UNFCCC", "https://en.wikipedia.org/wiki/2026"),
-    ("UN ends MINURSO peacekeeping mission", "November 2026", "Western Sahara", "United Nations", "https://en.wikipedia.org/wiki/2026"),
-    ("81st session of the UN General Assembly opens", "8 September 2026", "New York, USA", "United Nations", "https://en.wikipedia.org/wiki/2026"),
-    ("G7 emergency meeting on global diesel supplies", "2 October 2026", "Virtual meeting", "G7 leaders", "https://en.wikipedia.org/wiki/2026"),
+    ("End of the MINURSO peacekeeping mission", "November 2026", "Western Sahara", "United Nations", "https://en.wikipedia.org/wiki/2026"),
+    ("Opening of the 81st UN General Assembly session", "8 September 2026", "New York, USA", "United Nations", "https://en.wikipedia.org/wiki/2026"),
+    ("G7 emergency meeting on global diesel supplies", "2 October 2026", "Online", "G7 leaders", "https://en.wikipedia.org/wiki/2026"),
     ("NATO Summit", "7-8 July 2026", "Ankara, Turkey", "NATO", "https://en.wikipedia.org/wiki/2026"),
     ("United States midterm elections", "3 November 2026", "United States", "US voters", "https://en.wikipedia.org/wiki/2026"),
     ("Brazilian presidential election", "25 October 2026", "Brazil", "Luiz Inacio Lula da Silva", "https://en.wikipedia.org/wiki/2026"),
@@ -172,10 +173,10 @@ NAT = [
     ("Armenian parliamentary election", "7 June 2026", "Armenia", "Nikol Pashinyan", "https://en.wikipedia.org/wiki/2026"),
     ("Ethiopian general election", "1 June 2026", "Ethiopia", "Abiy Ahmed", "https://en.wikipedia.org/wiki/2026"),
     ("Iceland EU membership referendum", "29 August 2026", "Iceland", "Voters rejected the proposal", "https://en.wikipedia.org/wiki/2026"),
-    ("Nauru renamed the Republic of Naoero", "30 July 2026", "Nauru", "Government of Nauru", "https://en.wikipedia.org/wiki/2026"),
-    ("United States removes Syria from terror list", "24 August 2026", "Washington, USA", "US government", "https://en.wikipedia.org/wiki/2026"),
-    ("Mecca Defence Alliance signed", "7 August 2026", "Mecca, Saudi Arabia", "Saudi Arabia, Pakistan and Turkey", "https://en.wikipedia.org/wiki/2026"),
-    ("Islamabad Memorandum signed", "15-17 June 2026", "Islamabad, Pakistan", "United States and Iran", "https://en.wikipedia.org/wiki/2026"),
+    ("Renaming of Nauru as the Republic of Naoero", "30 July 2026", "Nauru", "Government of Nauru", "https://en.wikipedia.org/wiki/2026"),
+    ("US removal of Syria from its terror list", "24 August 2026", "Washington, USA", "US government", "https://en.wikipedia.org/wiki/2026"),
+    ("Signing of the Mecca Defence Alliance", "7 August 2026", "Mecca, Saudi Arabia", "Saudi Arabia, Pakistan and Turkey", "https://en.wikipedia.org/wiki/2026"),
+    ("Signing of the Islamabad Memorandum", "15-17 June 2026", "Islamabad, Pakistan", "United States and Iran", "https://en.wikipedia.org/wiki/2026"),
     ("European heatwave and wildfires", "22-30 July 2026", "Spain, France and Portugal", "European authorities", "https://en.wikipedia.org/wiki/2026"),
     ("Nepal-Tibet floods", "26 August 2026", "Nepal-Tibet border", "Nepal and China", "https://en.wikipedia.org/wiki/2026"),
     ("Colombia earthquake", "10 August 2026", "Colombia", "Colombian relief agencies", "https://en.wikipedia.org/wiki/2026"),
@@ -191,9 +192,9 @@ NAT = [
     ("New feline species Leopardus tilcayo reported", "17 September 2026", "Bolivia", "Scientists", "https://en.wikipedia.org/wiki/2026"),
     ("Sagrada Familia central tower consecrated", "10 June 2026", "Barcelona, Spain", "Pope Leo XIV", "https://en.wikipedia.org/wiki/2026"),
     ("King Harald V of Norway dies", "28 August 2026", "Norway", "King Haakon VIII", "https://en.wikipedia.org/wiki/2026"),
-    ("VB-G RAM-G law comes into effect", "1 July 2026", "India", "Government of India", "https://en.wikipedia.org/wiki/2026_in_India"),
-    ("Anti Paper Leak Bill passed", "30 July 2026", "New Delhi, India", "Parliament of India", "https://en.wikipedia.org/wiki/2026_in_India"),
-    ("Sarnath designated a UNESCO World Heritage Site", "25 July 2026", "Sarnath, India", "UNESCO", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("Coming into effect of the VB-G RAM-G law", "1 July 2026", "India", "Government of India", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("Passing of the Anti Paper Leak Bill", "30 July 2026", "New Delhi, India", "Parliament of India", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("Designation of Sarnath as a UNESCO World Heritage Site", "25 July 2026", "Sarnath, India", "UNESCO", "https://en.wikipedia.org/wiki/2026_in_India"),
     ("Assam Assembly election result", "9 April 2026", "Assam, India", "Bharatiya Janata Party", "https://en.wikipedia.org/wiki/2026_in_India"),
     ("Kerala Assembly election result", "9 April 2026", "Kerala, India", "United Democratic Front", "https://en.wikipedia.org/wiki/2026_in_India"),
     ("West Bengal Assembly election result", "29 April 2026", "West Bengal, India", "Bharatiya Janata Party", "https://en.wikipedia.org/wiki/2026_in_India"),
@@ -206,16 +207,16 @@ NAT = [
     ("N. S. Raja Subramani becomes Chief of Defence Staff", "31 May 2026", "New Delhi, India", "N. S. Raja Subramani", "https://en.wikipedia.org/wiki/2026_in_India"),
     ("General Dhiraj Seth becomes Chief of the Army Staff", "30 June 2026", "New Delhi, India", "General Dhiraj Seth", "https://en.wikipedia.org/wiki/2026_in_India"),
     ("Varsha Aglawe becomes Director General of the Geological Survey of India", "31 July 2026", "Kolkata, India", "Varsha Ashok Aglawe", "https://en.wikipedia.org/wiki/2026_in_India"),
-    ("ISRO announces it will stop making launch vehicles", "21 August 2026", "India", "Pawan Goenka", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("ISRO announcement to stop making launch vehicles", "21 August 2026", "India", "Pawan Goenka", "https://en.wikipedia.org/wiki/2026_in_India"),
     ("DRDO flight-tests the Long Range Land Attack Cruise Missile", "15 June 2026", "Abdul Kalam Island, Odisha", "DRDO", "https://en.wikipedia.org/wiki/2026_in_India"),
-    ("Pralay quasi-ballistic missile tested", "November 2026", "India", "DRDO", "https://finologylegal.in/blog/recent-updates/november-current-affairs-2026"),
+    ("Test of the Pralay quasi-ballistic missile", "November 2026", "India", "DRDO", "https://finologylegal.in/blog/recent-updates/november-current-affairs-2026"),
     ("Tiger Triumph 2026 exercise", "November 2026", "Visakhapatnam, India", "India and the United States", "https://finologylegal.in/blog/recent-updates/november-current-affairs-2026"),
     ("Sea Vigil 2026 exercise", "November 2026", "India", "Indian Navy", "https://finologylegal.in/blog/recent-updates/november-current-affairs-2026"),
     ("KAZIND 2026 exercise", "28 September-11 October 2026", "Oskemen, Kazakhstan", "India and Kazakhstan", "https://www.freejobalert.com/articles/daily-current-affairs-30-september-2026-10451"),
-    ("INS Sahyadri visits Yokosuka", "4 November 2026", "Yokosuka, Japan", "Indian Navy", "https://www.bookofexams.in/current-affairs/weekly-current-affairs-2-7-november-2026"),
-    ("Cyclone Arnab makes landfall", "28 October 2026", "Andhra Pradesh, India", "India Meteorological Department", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("Visit of INS Sahyadri to Yokosuka", "4 November 2026", "Yokosuka, Japan", "Indian Navy", "https://www.bookofexams.in/current-affairs/weekly-current-affairs-2-7-november-2026"),
+    ("Landfall of Cyclone Arnab", "28 October 2026", "Andhra Pradesh, India", "India Meteorological Department", "https://en.wikipedia.org/wiki/2026_in_India"),
     ("Assam floods", "19 July 2026", "Assam, India", "Assam relief agencies", "https://en.wikipedia.org/wiki/2026_in_India"),
-    ("NSE receives RBI approval for corporate bond index futures", "November 2026", "Mumbai, India", "NSE and RBI", "https://affairscloud.com/current-affairs-28-29-30-november-2026"),
+    ("RBI approval for NSE corporate bond index futures", "November 2026", "Mumbai, India", "NSE and RBI", "https://affairscloud.com/current-affairs-28-29-30-november-2026"),
     ("NSE becomes world's third largest listed stock exchange", "November 2026", "Mumbai, India", "NSE", "https://affairscloud.com/current-affairs-28-29-30-november-2026"),
     ("India's first Blue Bond issued", "30 September 2026", "India", "Sagarmala Finance Corporation", "https://www.freejobalert.com/articles/daily-current-affairs-30-september-2026-10451"),
     ("Pashudhan Bima Portal launched", "30 September 2026", "New Delhi, India", "Rajiv Ranjan Singh", "https://www.freejobalert.com/articles/daily-current-affairs-30-september-2026-10451"),
@@ -600,8 +601,8 @@ SPORTS = [
     ("Asian Games 2026 medal table", "China", "Japan", "Aichi-Nagoya, Japan", "4 October 2026", "https://khelgossip.com/asian-games-2026-medal-tally"),
     ("Wimbledon men's singles 2026", "Jannik Sinner", "Alexander Zverev", "All England Club, London", "12 July 2026", "https://sportstralia.com.au/tennis/wimbledon-2026"),
     ("Wimbledon women's singles 2026", "Linda Noskova", "Karolina Muchova", "All England Club, London", "11 July 2026", "https://sportstralia.com.au/tennis/wimbledon-2026"),
-    ("French Open men's singles 2026", "Alexander Zverev", "Flavio Cobolli", "Roland-Garros, Paris", "7 June 2026", "https://www.espn.co.uk/tennis/story/_/id/40269330/french-open-winners-mens-womens-singles-champions"),
-    ("French Open women's singles 2026", "Mirra Andreeva", "Maja Chwalinska", "Roland-Garros, Paris", "6 June 2026", "https://www.espn.co.uk/tennis/story/_/id/40269330/french-open-winners-mens-womens-singles-champions"),
+    ("French Open men's singles 2026", "Alexander Zverev", "Flavio Cobolli", "Roland-Garros, Paris", "7 June 2026", "https://en.wikipedia.org/wiki/2026_French_Open"),
+    ("French Open women's singles 2026", "Mirra Andreeva", "Maja Chwalinska", "Roland-Garros, Paris", "6 June 2026", "https://en.wikipedia.org/wiki/2026_French_Open"),
     ("US Open men's singles 2026", "Alexander Zverev", "Ben Shelton", "USTA Billie Jean King National Tennis Center, New York", "13 September 2026", "https://sportsorbitx.com/us-open-tennis-2026"),
     ("US Open women's singles 2026", "Elena Rybakina", "Aryna Sabalenka", "USTA Billie Jean King National Tennis Center, New York", "12 September 2026", "https://sportsorbitx.com/us-open-tennis-2026"),
     ("Tour de France 2026", "Tadej Pogacar", "Remco Evenepoel", "France", "26 July 2026", "https://edukatesg.com/2026/11/27/what-happened-2026-tour-de-france-pogacar-vollering-winners-final-standings"),
@@ -619,8 +620,8 @@ SPORTS = [
     ("FIBA Women's Basketball World Cup 2026", "United States", "France", "Berlin Arena, Berlin", "13 September 2026", "https://en.wikipedia.org/wiki/2026_FIBA_Women%27s_Basketball_World_Cup"),
     ("FIFA U-20 Women's World Cup 2026", "Spain", "North Korea", "Lodz, Poland", "27 September 2026", "https://en.wikipedia.org/wiki/2026_FIFA_U-20_Women%27s_World_Cup"),
     ("FIVB Men's Volleyball Nations League 2026", "Poland", "United States", "Ningbo, China", "2 August 2026", "https://en.wikipedia.org/wiki/2026"),
-    ("Asian Games 2026: men's cricket", "India", "Pakistan", "Korogi Athletic Park, Aichi", "3 October 2026", "https://www.olympics.com/en/news/asian-games-2026-cricket-matches-results-scores-medal-winners"),
-    ("Asian Games 2026: women's cricket", "India", "Sri Lanka", "Korogi Athletic Park, Aichi", "22 September 2026", "https://www.olympics.com/en/news/asian-games-2026-cricket-matches-results-scores-medal-winners"),
+    ("Asian Games 2026: men's cricket", "India", "Pakistan", "Korogi Athletic Park, Aichi", "3 October 2026", "https://en.wikipedia.org/wiki/Cricket_at_the_2026_Asian_Games"),
+    ("Asian Games 2026: women's cricket", "India", "Sri Lanka", "Korogi Athletic Park, Aichi", "22 September 2026", "https://en.wikipedia.org/wiki/Cricket_at_the_2026_Asian_Games"),
     ("Asian Games 2026: men's hockey", "India", "Malaysia", "Kakamigahara, Japan", "3 October 2026", "https://www.indiatoday.in/amp/sports/asian-games/story/asian-games-2026-india-men-hockey-gold-malaysia-double-sweep-harmanpreet-singh-3008855-2026-10-03"),
     ("Asian Games 2026: women's hockey", "India", "China", "Kakamigahara, Japan", "2 October 2026", "https://www.indiatoday.in/amp/sports/asian-games/story/asian-games-2026-india-men-hockey-gold-malaysia-double-sweep-harmanpreet-singh-3008855-2026-10-03"),
     ("US Open 2026: men's doubles", "Christian Harrison and Neal Skupski", "Tim Puetz and Kevin Krawietz", "USTA Billie Jean King National Tennis Center, New York", "13 September 2026", "https://ca.scoreclever.com/current-affairs/us-open-2026-tennis-results-winners-venue-prize-money"),
@@ -644,7 +645,8 @@ def build_sports():
         exp1_en = f"{winner} won the {event}; the runner-up was {runner}. The event was held in {venue} on {date}."
         exp1_as = f"{event} {winner}এ জিকিছিল; ৰানাৰ-আপ আছিল {runner}। ই {as_date(date)}ত {venue}ত অনুষ্ঠিত হৈছিল।"
         items.append(make_item(q1_en, q1_as, winner, winner, wrong_winners, exp1_en, exp1_as, source, i))
-        wrong_runner = [(x[2], x[2]) for x in others]
+        wrong_runner = [(x[2], x[2]) for x in others if same_kind(runner, x[2])]
+        wrong_runner += [(x[1], x[1]) for x in others if same_kind(runner, x[1]) and x[1] != runner]
         q2_en = f"Who was the runner-up of the {event}?"
         q2_as = f"{event}ৰ ৰানাৰ-আপ কোন আছিল?"
         exp2_en = f"{runner} finished second in the {event}; the winner was {winner}."
@@ -675,6 +677,455 @@ def main():
         "sports": build_sports(),
     }
     for leaf, bank in banks.items():
+        for item in bank:
+            item["q"]["as"] = str(item["q"]["as"]).translate(AS_DIGITS)
+            item["explanation"]["as"] = str(item["explanation"]["as"]).translate(AS_DIGITS)
+            for opt in item["options"]:
+                opt["as"] = str(opt["as"]).translate(AS_DIGITS)
+        out_dir = os.path.join(BASE, leaf)
+        os.makedirs(out_dir, exist_ok=True)
+        path = os.path.join(out_dir, "question-001.json")
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(bank, f, ensure_ascii=False, indent=2)
+            f.write("\n")
+        keys = {k: sum(1 for x in bank if x["correct"] == k) for k in range(4)}
+        print(f"{leaf}: {len(bank)} items, keys={keys}")
+
+
+
+
+
+
+
+
+
+# ===========================================================================
+# v2 data and builders (29 Nov 2026 exam-focused revision)
+# ===========================================================================
+
+NATIONAL = [
+    ("Assam Assembly election result", "9 April 2026", "Assam, India", "Bharatiya Janata Party", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("Kerala Assembly election result", "9 April 2026", "Kerala, India", "United Democratic Front", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("Tamil Nadu Assembly election result", "23 April 2026", "Tamil Nadu, India", "Tamilaga Vettri Kazhagam", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("West Bengal Assembly election result", "29 April 2026", "West Bengal, India", "Bharatiya Janata Party", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("Samrat Choudhary becomes Bihar Chief Minister", "14 April 2026", "Patna, India", "Samrat Choudhary", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("Delimitation Bill 2026 fails in the Lok Sabha", "17 April 2026", "New Delhi, India", "Parliament of India", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("Sathankulam custodial death case verdict", "6 April 2026", "Madurai, India", "Madurai special court", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("Telangana makes cancer a notifiable disease", "6 April 2026", "Telangana, India", "Government of Telangana", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("Suvendu Adhikari sworn in as West Bengal Chief Minister", "9 May 2026", "Kolkata, India", "Suvendu Adhikari", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("Vijay sworn in as Tamil Nadu Chief Minister", "10 May 2026", "Chennai, India", "Vijay", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("V. D. Satheesan elected Kerala Chief Minister", "14 May 2026", "Thiruvananthapuram, India", "V. D. Satheesan", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("NTA cancels NEET UG 2026 examination", "12 May 2026", "New Delhi, India", "National Testing Agency", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("CBSE on-screen marking controversy", "13 May 2026", "New Delhi, India", "Central Board of Secondary Education", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("Rainstorms kill 96 people in Uttar Pradesh", "13 May 2026", "Uttar Pradesh, India", "Uttar Pradesh government", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("D. K. Shivakumar selected Karnataka Chief Minister", "28 May 2026", "Bengaluru, India", "D. K. Shivakumar", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("Supreme Court upholds Special Intensive Revision", "27 May 2026", "New Delhi, India", "Supreme Court of India", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("N. S. Raja Subramani becomes Chief of Defence Staff", "31 May 2026", "New Delhi, India", "N. S. Raja Subramani", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("Hotel fire in New Delhi kills 21 people", "3 June 2026", "New Delhi, India", "Delhi Fire Service", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("DRDO tests the Long Range Land Attack Cruise Missile", "15 June 2026", "Abdul Kalam Island, Odisha", "DRDO", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("Ammonia gas leak in Tiruvallur", "21 June 2026", "Tiruvallur, Tamil Nadu", "Tamil Nadu relief agencies", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("Coaching centre fire in Lucknow", "22 June 2026", "Lucknow, India", "Uttar Pradesh government", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("General Dhiraj Seth becomes Chief of the Army Staff", "30 June 2026", "New Delhi, India", "General Dhiraj Seth", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("Coming into effect of the VB-G RAM-G law", "1 July 2026", "India", "Government of India", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("India designation of 23 Pakistan-backed operatives as terrorists", "4 July 2026", "South Block, New Delhi", "Government of India", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("Madhya Pradesh reconstitutes its Waqf Board", "6 July 2026", "Bhopal, India", "Madhya Pradesh government", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("India-Australia defence and uranium export agreement", "9 July 2026", "New Delhi, India", "India and Australia", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("Assam floods", "19 July 2026", "Assam, India", "Assam relief agencies", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("Sikkim hydroelectric tunnel collapse", "20 July 2026", "Sikkim, India", "Rescue agencies", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("PM Modi announcement of fast-track courts for paper leaks", "23 July 2026", "New Delhi, India", "Narendra Modi", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("Dharmendra Pradhan resigns as Education Minister", "25 July 2026", "New Delhi, India", "Dharmendra Pradhan", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("Designation of Sarnath as a UNESCO World Heritage Site", "25 July 2026", "Sarnath, India", "UNESCO", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("Passing of the Anti Paper Leak Bill", "30 July 2026", "New Delhi, India", "Parliament of India", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("Passing of the Registration of Births and Deaths Bill", "31 July 2026", "New Delhi, India", "Lok Sabha", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("Varsha Aglawe becomes Director General of the Geological Survey of India", "31 July 2026", "Kolkata, India", "Varsha Ashok Aglawe", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("ISRO announcement to stop making launch vehicles", "21 August 2026", "India", "Pawan Goenka", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("India's first Blue Bond issued", "30 September 2026", "India", "Sagarmala Finance Corporation", "https://www.freejobalert.com/articles/daily-current-affairs-30-september-2026-10451"),
+    ("Pashudhan Bima Portal launched", "30 September 2026", "New Delhi, India", "Rajiv Ranjan Singh", "https://www.freejobalert.com/articles/daily-current-affairs-30-september-2026-10451"),
+    ("Landfall of Cyclone Arnab", "28 October 2026", "Andhra Pradesh, India", "India Meteorological Department", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("9th International Solar Alliance Assembly", "2 November 2026", "New Delhi, India", "International Solar Alliance", "https://www.bookofexams.in/current-affairs/weekly-current-affairs-2-7-november-2026"),
+    ("Visit of INS Sahyadri to Yokosuka", "4 November 2026", "Yokosuka, Japan", "Indian Navy", "https://www.bookofexams.in/current-affairs/weekly-current-affairs-2-7-november-2026"),
+    ("Conclusion of India-EU Horizon Europe association talks", "7 November 2026", "Brussels, Belgium", "India and the European Union", "https://www.bookofexams.in/current-affairs/weekly-current-affairs-2-7-november-2026"),
+    ("RBI approval for NSE corporate bond index futures", "28 November 2026", "Mumbai, India", "NSE and RBI", "https://affairscloud.com/current-affairs-28-29-30-november-2026"),
+    ("Test of the Pralay quasi-ballistic missile", "November 2026", "Chandipur, Odisha", "DRDO", "https://finologylegal.in/blog/recent-updates/november-current-affairs-2026"),
+    ("Tiger Triumph 2026 exercise", "November 2026", "Visakhapatnam, India", "India and the United States", "https://finologylegal.in/blog/recent-updates/november-current-affairs-2026"),
+    ("Sea Vigil 2026 exercise", "November 2026", "Indian coastal waters", "Indian Navy", "https://finologylegal.in/blog/recent-updates/november-current-affairs-2026"),
+    ("Signing of the India-New Zealand Free Trade Agreement", "27 April 2026", "New Delhi, India", "India and New Zealand", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("Entry into force of the India-UK CETA", "15 July 2026", "London, United Kingdom", "India and the United Kingdom", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("Entry into force of the India-Israel Bilateral Investment Agreement", "4 July 2026", "New Delhi, India", "India and Israel", "https://www.angelone.in/news/economy/india-israel-bilateral-investment-agreement-comes-into-force-on-july-4-2026-nearly-10-months-after-signing"),
+    ("18th BRICS Summit", "12-13 September 2026", "New Delhi, India", "India (PM Narendra Modi)", "https://en.wikipedia.org/wiki/2026_in_India"),
+    ("Noida workers protest", "9 April 2026", "Noida, India", "Noida workers", "https://en.wikipedia.org/wiki/2026_in_India"),
+]
+
+INTERNATIONAL = [
+    ("UNFCCC COP31", "November 2026", "Antalya, Turkey", "UNFCCC", "https://en.wikipedia.org/wiki/2026"),
+    ("End of the MINURSO peacekeeping mission", "November 2026", "Western Sahara", "United Nations", "https://en.wikipedia.org/wiki/2026"),
+    ("Opening of the 81st UN General Assembly session", "8 September 2026", "New York, USA", "United Nations", "https://en.wikipedia.org/wiki/2026"),
+    ("G7 emergency meeting on global diesel supplies", "2 October 2026", "Online", "G7 leaders", "https://en.wikipedia.org/wiki/2026"),
+    ("NATO Summit", "7-8 July 2026", "Ankara, Turkey", "NATO", "https://en.wikipedia.org/wiki/2026"),
+    ("United States midterm elections", "3 November 2026", "United States", "US voters", "https://en.wikipedia.org/wiki/2026"),
+    ("Brazilian presidential election", "25 October 2026", "Brazil", "Luiz Inacio Lula da Silva", "https://en.wikipedia.org/wiki/2026"),
+    ("United Kingdom prime ministerial change", "20 July 2026", "London, United Kingdom", "Andy Burnham", "https://en.wikipedia.org/wiki/2026"),
+    ("Israeli legislative election", "27 October 2026", "Israel", "Knesset", "https://en.wikipedia.org/wiki/2026"),
+    ("Swedish general election", "13 September 2026", "Sweden", "Left-wing bloc", "https://en.wikipedia.org/wiki/2026"),
+    ("Moroccan general election", "23 September 2026", "Morocco", "Fatima Ezzahra El Mansouri", "https://en.wikipedia.org/wiki/2026"),
+    ("Kosovan presidential election", "6 October 2026", "Kosovo", "Justina Shiroka Pula", "https://en.wikipedia.org/wiki/2026"),
+    ("Estonian presidential election", "2 September 2026", "Estonia", "Ulle Madise", "https://en.wikipedia.org/wiki/2026"),
+    ("Zambian general election", "13 August 2026", "Zambia", "Hakainde Hichilema", "https://en.wikipedia.org/wiki/2026"),
+    ("Colombian presidential election", "21 June 2026", "Colombia", "Abelardo de la Espriella", "https://en.wikipedia.org/wiki/2026"),
+    ("Peruvian general election", "7 June 2026", "Peru", "Keiko Fujimori", "https://en.wikipedia.org/wiki/2026"),
+    ("Armenian parliamentary election", "7 June 2026", "Armenia", "Nikol Pashinyan", "https://en.wikipedia.org/wiki/2026"),
+    ("Ethiopian general election", "1 June 2026", "Ethiopia", "Abiy Ahmed", "https://en.wikipedia.org/wiki/2026"),
+    ("Iceland EU membership referendum", "29 August 2026", "Iceland", "Voters rejected the proposal", "https://en.wikipedia.org/wiki/2026"),
+    ("Renaming of Nauru as the Republic of Naoero", "30 July 2026", "Nauru", "Government of Nauru", "https://en.wikipedia.org/wiki/2026"),
+    ("US removal of Syria from its terror list", "24 August 2026", "Washington, USA", "US government", "https://en.wikipedia.org/wiki/2026"),
+    ("Signing of the Mecca Defence Alliance", "7 August 2026", "Mecca, Saudi Arabia", "Saudi Arabia, Pakistan and Turkey", "https://en.wikipedia.org/wiki/2026"),
+    ("Signing of the Islamabad Memorandum", "15-17 June 2026", "Islamabad, Pakistan", "United States and Iran", "https://en.wikipedia.org/wiki/2026"),
+    ("52nd G7 Summit", "15-17 June 2026", "Evian-les-Bains, France", "G7", "https://en.wikipedia.org/wiki/52nd_G7_summit"),
+    ("26th SCO Council of Heads of State meeting", "31 August-1 September 2026", "Bishkek, Kyrgyzstan", "Shanghai Cooperation Organisation", "https://athiyamanteam.com/tnpsc/tnpsc-daily-notes-summits-conferences-2026-25-november-2026"),
+    ("49th ASEAN Summit", "15-17 November 2026", "Manila, Philippines", "ASEAN", "https://athiyamanteam.com/tnpsc/tnpsc-daily-notes-summits-conferences-2026-25-november-2026"),
+    ("11th Quad Foreign Ministers' Meeting", "26 May 2026", "New Delhi, India", "Quad", "https://athiyamanteam.com/tnpsc/tnpsc-daily-notes-summits-conferences-2026-25-november-2026"),
+    ("2026 Iran war ceasefire", "8 April 2026", "West Asia", "Iran and the United States", "https://en.wikipedia.org/wiki/2026_Iran_war_ceasefire"),
+    ("European heatwave and wildfires", "22-30 July 2026", "Spain, France and Portugal", "European authorities", "https://en.wikipedia.org/wiki/2026"),
+    ("Nepal-Tibet floods", "26 August 2026", "Nepal-Tibet border", "Nepal and China", "https://en.wikipedia.org/wiki/2026"),
+]
+
+
+MONTH_NAMES = ("January", "February", "March", "April", "May", "June", "July",
+               "August", "September", "October", "November", "December")
+
+
+def month_span(date):
+    months = [m for m in MONTH_NAMES if m in date]
+    year = date.split()[-1] if date.split()[-1].isdigit() else ""
+    if not months:
+        return date
+    span = months[0] if len(months) == 1 else f"{months[0]}-{months[-1]}"
+    return f"{span} {year}".strip()
+
+
+def build_national():
+    def block(records, scope, five=False):
+        out = []
+        for i, (event, date, place, who, source) in enumerate(records):
+            others = [x for x in records if x[0] != event]
+            wrong_events = [(x[0], x[0]) for x in others]
+            where = "online" if place == "Online" else f"in {place}"
+            prep = "in" if date.split()[0] in MONTH_NAMES else "on"
+            q1_en = f"Which major event took place {where} {prep} {date}?"
+            q1_as = f"{place}ত {as_date(date)}ত কোনটো প্ৰধান ঘটনা সংঘটিত হৈছিল?"
+            e1 = f"{event} took place in {place} on {date}. It is associated with {who}."
+            a1 = f"{event} {place}ত {as_date(date)}ত সংঘটিত হৈছিল। ইয়াৰ সৈতে {who} জড়িত।"
+            it = make_item(q1_en, q1_as, event, event, wrong_events, e1, a1, source, i)
+            it["scope"] = scope
+            out.append(it)
+            wrong_places = [(x[2], x[2]) for x in others]
+            it = make_item(f"Where did the {event} take place?", f"{event} ক'ত অনুষ্ঠিত হৈছিল?", place, place, wrong_places,
+                           f"{event} was held in {place} on {date}.", f"{event} {place}ত {as_date(date)}ত অনুষ্ঠিত হৈছিল।", source, i)
+            it["scope"] = scope
+            out.append(it)
+            wrong_who = [(x[3], x[3]) for x in others]
+            it = make_item(f"Who was associated with the {event}?", f"{event}ৰ সৈতে কোন জড়িত আছিল?", who, who, wrong_who,
+                           f"{event} is associated with {who}; it took place in {place} on {date}.",
+                           f"{event}ৰ সৈতে {who} জড়িত; ই {place}ত {as_date(date)}ত সংঘটিত হৈছিল।", source, i)
+            it["scope"] = scope
+            out.append(it)
+            if five:
+                wrong_dates = [(x[1], as_date(x[1])) for x in others]
+                it = make_item(f"When did the {event} take place?", f"{event} কেতিয়া সংঘটিত হৈছিল?", date, as_date(date), wrong_dates,
+                               f"{event} took place on {date}.", f"{event} {as_date(date)}ত সংঘটিত হৈছিল।", source, i)
+                it["scope"] = scope
+                out.append(it)
+                month = month_span(date)
+                wrong_months = [(" ".join(x[1].split()[1:]), as_date(" ".join(x[1].split()[1:]))) for x in others if len(x[1].split()) > 1]
+                it = make_item(f"In which month was the {event} held?", f"{event} কোন মাহত অনুষ্ঠিত হৈছিল?", month, as_date(month), wrong_months,
+                               f"{event} was held in {month}.", f"{event} {as_date(month)}ত অনুষ্ঠিত হৈছিল।", source, i)
+                it["scope"] = scope
+                out.append(it)
+        return out
+    return finalise(block(NATIONAL, "national") + block(INTERNATIONAL, "international", five=True), 300,
+                    "national-international-current-affairs", 41)
+
+# ---------------------------------------------------------------------------
+# Important days curated for Assam competitive exams
+# ---------------------------------------------------------------------------
+DAYS = [
+    ("Asom Divas", "2 December"),
+    ("Lachit Diwas", "24 November"),
+    ("Bohag Bihu", "14 April"),
+    ("Magh Bihu", "14 January"),
+    ("Kati Bihu", "17 October"),
+    ("Baishagu", "14 April"),
+    ("Ali-Aye-Ligang", "first Wednesday of February"),
+    ("Me-Dam-Me-Phi", "31 January"),
+    ("Assam Statehood Day", "26 January"),
+    ("Independence Day", "15 August"),
+    ("Republic Day", "26 January"),
+    ("Gandhi Jayanti", "2 October"),
+    ("Constitution Day", "26 November"),
+    ("National Unity Day", "31 October"),
+    ("Janjatiya Gaurav Divas", "15 November"),
+    ("National Sports Day", "29 August"),
+    ("Teachers' Day", "5 September"),
+    ("Children's Day", "14 November"),
+    ("National Education Day", "11 November"),
+    ("National Science Day", "28 February"),
+    ("National Technology Day", "11 May"),
+    ("National Panchayati Raj Day", "24 April"),
+    ("National Civil Services Day", "21 April"),
+    ("National Maritime Day", "5 April"),
+    ("National Doctors' Day", "1 July"),
+    ("National Statistics Day", "29 June"),
+    ("National Milk Day", "26 November"),
+    ("National Cancer Awareness Day", "7 November"),
+    ("National Legal Services Day", "9 November"),
+    ("National Voters' Day", "25 January"),
+    ("National Youth Day", "12 January"),
+    ("Army Day", "15 January"),
+    ("Navy Day", "4 December"),
+    ("Air Force Day", "8 October"),
+    ("Coast Guard Day", "1 February"),
+    ("CRPF Raising Day", "27 July"),
+    ("BSF Raising Day", "1 December"),
+    ("CISF Raising Day", "10 March"),
+    ("ITBP Raising Day", "24 October"),
+    ("NSG Raising Day", "16 October"),
+    ("Police Commemoration Day", "21 October"),
+    ("Hindi Diwas", "14 September"),
+    ("World Hindi Day", "10 January"),
+    ("Pravasi Bharatiya Divas", "9 January"),
+    ("National Handloom Day", "7 August"),
+    ("National Girl Child Day", "24 January"),
+    ("International Women's Day", "8 March"),
+    ("World Water Day", "22 March"),
+    ("World Health Day", "7 April"),
+    ("Earth Day", "22 April"),
+    ("World Book and Copyright Day", "23 April"),
+    ("International Labour Day", "1 May"),
+    ("World Press Freedom Day", "3 May"),
+    ("International Nurses Day", "12 May"),
+    ("World No Tobacco Day", "31 May"),
+    ("World Environment Day", "5 June"),
+    ("World Blood Donor Day", "14 June"),
+    ("International Yoga Day", "21 June"),
+    ("World Population Day", "11 July"),
+    ("Kargil Vijay Diwas", "26 July"),
+    ("Hiroshima Day", "6 August"),
+    ("Nagasaki Day", "9 August"),
+    ("International Literacy Day", "8 September"),
+    ("International Day of Peace", "21 September"),
+    ("World Tourism Day", "27 September"),
+    ("World Mental Health Day", "10 October"),
+    ("United Nations Day", "24 October"),
+    ("World Tsunami Awareness Day", "5 November"),
+    ("International Day for the Elimination of Violence against Women", "25 November"),
+    ("World AIDS Day", "1 December"),
+    ("Human Rights Day", "10 December"),
+    ("National Consumer Rights Day", "24 December"),
+    ("National Mathematics Day", "22 December"),
+    ("National Energy Conservation Day", "14 December"),
+    ("World Nature Conservation Day", "28 July"),
+]
+
+
+def build_days():
+    assam = ("Bihu", "Asom", "Lachit", "Me-Dam", "Baishagu", "Ali-Aye-Ligang")
+    indian = ("National", "Assam", "Independence", "Republic", "Gandhi", "Constitution",
+              "Army", "Navy", "Air Force", "Coast Guard", "CRPF", "BSF", "CISF",
+              "ITBP", "NSG", "Police", "Hindi", "Pravasi", "Teachers'", "Children's",
+              "Kargil", "Janjatiya", "Lachit", "Asom", "Bihu", "Me-Dam")
+    items = []
+    for i, (day, date) in enumerate(DAYS):
+        if any(m in day for m in assam):
+            source = "https://en.wikipedia.org/wiki/Culture_of_Assam"
+        elif any(m in day for m in indian):
+            source = "https://en.wikipedia.org/wiki/Public_holidays_in_India"
+        else:
+            source = "https://en.wikipedia.org/wiki/List_of_international_observances"
+        others = [x for x in DAYS if x[0] != day]
+        wrong_dates = [(x[1], as_date(x[1])) for x in others]
+        q1 = f"On which date is {day} observed?"
+        q1a = f"{day} কোন তাৰিখে পালন কৰা হয়?"
+        e1 = f"{day} is observed on {date}."
+        a1 = f"{day} {as_date(date)}ত পালন কৰা হয়।"
+        items.append(make_item(q1, q1a, date, as_date(date), wrong_dates, e1, a1, source, i))
+        wrong_days = [(x[0], x[0]) for x in others if x[1] != date]
+        same = [x[0] for x in DAYS if x[1] == date and x[0] != day]
+        if same:
+            q2 = f"Besides {same[0]}, which day is observed on {date}?"
+            q2a = f"{same[0]}ৰ বাহিৰে {as_date(date)}ত কোন দিৱস পালন কৰা হয়?"
+        else:
+            q2 = f"{date} is observed as which day?"
+            q2a = f"{as_date(date)} কোন দিৱস হিচাপে পালন কৰা হয়?"
+        e2 = f"{date} is observed as {day}."
+        a2 = f"{as_date(date)} {day} হিচাপে পালন কৰা হয়।"
+        items.append(make_item(q2, q2a, day, day, wrong_days, e2, a2, source, i))
+    return finalise(items, 150, "important-days", 53)
+
+# ---------------------------------------------------------------------------
+# Books and authors curated for Assam competitive exams
+# ---------------------------------------------------------------------------
+BOOKS = [
+    ("Burhi Aair Sadhu", "Lakshminath Bezbaroa", "Assamese", "https://allaboutassam.com/list-of-assamese-books-and-authors"),
+    ("Miri Jiyori", "Rajanikanta Bordoloi", "Assamese", "https://allaboutassam.com/list-of-assamese-books-and-authors"),
+    ("Hemkosh", "Hemchandra Barua", "Assamese", "https://allaboutassam.com/list-of-assamese-books-and-authors"),
+    ("Kathanibari Ghat", "Mahim Bora", "Assamese", "https://allaboutassam.com/list-of-assamese-books-and-authors"),
+    ("Asomiya Lorar Mitra", "Anandaram Dhekial Phukan", "Assamese", "https://allaboutassam.com/list-of-assamese-books-and-authors"),
+    ("Asirbadar Rang", "Arun Sarma", "Assamese", "https://allaboutassam.com/list-of-assamese-books-and-authors"),
+    ("Patkair Ipare Mor Desh", "Chandana Goswami", "Assamese", "https://allaboutassam.com/list-of-assamese-books-and-authors"),
+    ("Pita Putra", "Homen Borgohain", "Assamese", "https://allaboutassam.com/list-of-assamese-books-and-authors"),
+    ("Srinkhal", "Bhabendra Nath Saikia", "Assamese", "https://allaboutassam.com/list-of-assamese-books-and-authors"),
+    ("Mor Aru Prithivir", "Nabakanta Barua", "Assamese", "https://allaboutassam.com/list-of-assamese-books-and-authors"),
+    ("Maharathi", "Chandraprasad Saikia", "Assamese", "https://allaboutassam.com/list-of-assamese-books-and-authors"),
+    ("Bedonar Ulka", "Ambikagiri Raichoudhury", "Assamese", "https://allaboutassam.com/list-of-assamese-books-and-authors"),
+    ("Aghari Atmar Kahini", "Syed Abdul Malik", "Assamese", "https://allaboutassam.com/list-of-assamese-books-and-authors"),
+    ("Kirtan Ghosha", "Srimanta Sankardeva", "Assamese", "https://allaboutassam.com/list-of-assamese-books-and-authors"),
+    ("Naam Ghosha", "Madhavdev", "Assamese", "https://allaboutassam.com/list-of-assamese-books-and-authors"),
+    ("Ramayana (Assamese)", "Madhav Kandali", "Assamese", "https://allaboutassam.com/list-of-assamese-books-and-authors"),
+    ("Makam", "Rita Choudhury", "Assamese", "https://allaboutassam.com/list-of-assamese-books-and-authors"),
+    ("Mamore Dhora Tarowal", "Mamoni Raisom Goswami", "Assamese", "https://allaboutassam.com/list-of-assamese-books-and-authors"),
+    ("Abhijatri", "Nirupama Borgohain", "Assamese", "https://allaboutassam.com/list-of-assamese-books-and-authors"),
+    ("Patal Bhairavi", "Lakshminandan Bora", "Assamese", "https://allaboutassam.com/list-of-assamese-books-and-authors"),
+    ("Alakananda", "Nalinibala Devi", "Assamese", "https://allaboutassam.com/list-of-assamese-books-and-authors"),
+    ("Jibonor Batot", "Birinchi Kumar Barua", "Assamese", "https://allaboutassam.com/list-of-assamese-books-and-authors"),
+    ("Golam", "Saurav Kumar Chaliha", "Assamese", "https://allaboutassam.com/list-of-assamese-books-and-authors"),
+    ("Sagar Dekhisa", "Debakanta Barua", "Assamese", "https://allaboutassam.com/list-of-assamese-books-and-authors"),
+    ("Jangam", "Debendranath Acharya", "Assamese", "https://allaboutassam.com/list-of-assamese-books-and-authors"),
+    ("Madhupur Bahudur", "Sheelabhadra", "Assamese", "https://allaboutassam.com/list-of-assamese-books-and-authors"),
+    ("Bihugeet Aru Bonghosa", "Lila Gogoi", "Assamese", "https://allaboutassam.com/list-of-assamese-books-and-authors"),
+    ("Asomiya Sahityar Ruprekha", "Maheswar Neog", "Assamese", "https://allaboutassam.com/list-of-assamese-books-and-authors"),
+    ("The Comprehensive History of Assam", "H. K. Barpujari", "English", "https://en.wikipedia.org/wiki/History_of_Assam"),
+    ("A History of Assam", "E. A. Gait", "English", "https://en.wikipedia.org/wiki/Edward_Albert_Gait"),
+    ("The Discovery of India", "Jawaharlal Nehru", "English", "https://en.wikipedia.org/wiki/Jawaharlal_Nehru"),
+    ("India Wins Freedom", "Maulana Abul Kalam Azad", "English", "https://en.wikipedia.org/wiki/Maulana_Abul_Kalam_Azad"),
+    ("Gitanjali", "Rabindranath Tagore", "Bengali", "https://en.wikipedia.org/wiki/Rabindranath_Tagore"),
+    ("Wings of Fire", "A. P. J. Abdul Kalam", "English", "https://en.wikipedia.org/wiki/A._P._J._Abdul_Kalam"),
+    ("My Experiments with Truth", "Mahatma Gandhi", "Gujarati", "https://en.wikipedia.org/wiki/Mahatma_Gandhi"),
+    ("Arthashastra", "Kautilya", "Sanskrit", "https://en.wikipedia.org/wiki/Chanakya"),
+    ("Indica", "Megasthenes", "Greek", "https://en.wikipedia.org/wiki/Megasthenes"),
+    ("Ain-i-Akbari", "Abul Fazl", "Persian", "https://en.wikipedia.org/wiki/Abul_Fazl"),
+    ("Baburnama", "Babur", "Chagatai Turkic", "https://en.wikipedia.org/wiki/Babur"),
+    ("The Wonder That Was India", "A. L. Basham", "English", "https://en.wikipedia.org/wiki/Arthur_Llewellyn_Basham"),
+    ("The Indian War of Independence", "V. D. Savarkar", "English", "https://en.wikipedia.org/wiki/Vinayak_Damodar_Savarkar"),
+    ("Poverty and Un-British Rule in India", "Dadabhai Naoroji", "English", "https://en.wikipedia.org/wiki/Dadabhai_Naoroji"),
+    ("India's Struggle for Independence", "Bipan Chandra", "English", "https://en.wikipedia.org/wiki/Bipan_Chandra"),
+    ("The Idea of India", "Sunil Khilnani", "English", "https://en.wikipedia.org/wiki/Sunil_Khilnani"),
+    ("The Argumentative Indian", "Amartya Sen", "English", "https://en.wikipedia.org/wiki/Amartya_Sen"),
+    ("Annihilation of Caste", "B. R. Ambedkar", "English", "https://en.wikipedia.org/wiki/B._R._Ambedkar"),
+    ("Satyartha Prakash", "Dayanand Saraswati", "Hindi", "https://en.wikipedia.org/wiki/Dayanand_Saraswati"),
+    ("Gita Rahasya", "Bal Gangadhar Tilak", "Marathi", "https://en.wikipedia.org/wiki/Bal_Gangadhar_Tilak"),
+    ("India After Gandhi", "Ramachandra Guha", "English", "https://en.wikipedia.org/wiki/Ramachandra_Guha"),
+    ("The Guide", "R. K. Narayan", "English", "https://en.wikipedia.org/wiki/R._K._Narayan"),
+]
+
+
+def build_books():
+    items = []
+    for i, (title, author, lang, source) in enumerate(BOOKS):
+        others = [x for x in BOOKS if x[0] != title]
+        wrong_authors = [(x[1], x[1]) for x in others]
+        items.append(make_item(f"Who is the author of '{title}'?", f"'{title}' ৰ লেখক কোন?", author, author, wrong_authors,
+                               f"'{title}' was written by {author}.", f"'{title}' {author}এ লিখিছিল।", source, i))
+        wrong_langs = [(x[2], x[2]) for x in others]
+        items.append(make_item(f"In which language was '{title}' originally written?", f"'{title}' মূলত কোন ভাষাত লিখা হৈছিল?", lang, lang, wrong_langs,
+                               f"'{title}' by {author} was originally written in {lang}.", f"{author}ৰ '{title}' মূলত {lang} ভাষাত লিখা হৈছিল।", source, i))
+        wrong_titles = [(x[0], x[0]) for x in others]
+        items.append(make_item(f"Which book was written by {author}?", f"{author}এ কোনখন গ্ৰন্থ লিখিছিল?", title, title, wrong_titles,
+                               f"{author} wrote '{title}'.", f"{author}এ '{title}' লিখিছিল।", source, i))
+    return finalise(items, 150, "books-authors", 47)
+
+# ---------------------------------------------------------------------------
+# Sports current affairs curated for Assam competitive exams
+# ---------------------------------------------------------------------------
+SPORTS = [
+    ("Asian Games 2026 medal table", "China", "Japan", "Aichi-Nagoya, Japan", "4 October 2026", "https://en.wikipedia.org/wiki/India_at_the_2026_Asian_Games"),
+    ("Commonwealth Games 2026 medal table", "Australia", "England", "Glasgow, Scotland", "2 August 2026", "https://www.bookofexams.in/notes/commonwealth-games-2026-india-medal-list"),
+    ("Asian Games 2026: men's cricket", "India", "Pakistan", "Korogi Athletic Park, Aichi", "3 October 2026", "https://en.wikipedia.org/wiki/Cricket_at_the_2026_Asian_Games"),
+    ("Asian Games 2026: women's cricket", "India", "Sri Lanka", "Korogi Athletic Park, Aichi", "22 September 2026", "https://en.wikipedia.org/wiki/Cricket_at_the_2026_Asian_Games"),
+    ("Asian Games 2026: men's hockey", "India", "Malaysia", "Kakamigahara, Japan", "3 October 2026", "https://www.indiatoday.in/amp/sports/asian-games/story/asian-games-2026-india-men-hockey-gold-malaysia-double-sweep-harmanpreet-singh-3008855-2026-10-03"),
+    ("Asian Games 2026: women's hockey", "India", "China", "Kakamigahara, Japan", "2 October 2026", "https://en.wikipedia.org/wiki/India_at_the_2026_Asian_Games"),
+    ("Asian Games 2026: men's kabaddi", "India", "Iran", "Tokai Citizen Gymnasium, Aichi", "26 September 2026", "https://www.indiatoday.in/sports/asian-games/story/asian-games-kabaddi-india-vs-iran-gold-medal-record-japan-3003521-2026-09-26"),
+    ("Asian Games 2026: women's kabaddi", "India", "Iran", "Tokai Citizen Gymnasium, Aichi", "26 September 2026", "https://www.indiatoday.in/sports/asian-games/story/asian-games-kabaddi-india-vs-iran-gold-medal-record-japan-3003521-2026-09-26"),
+    ("CWG 2026: women's 48kg judo", "Asmita Dey", "Heidi Quach", "Glasgow, Scotland", "31 July 2026", "https://en.wikipedia.org/wiki/Asmita_Dey"),
+    ("CWG 2026: men's 60kg judo", "Harsh Singh", "Joshua Katz", "Glasgow, Scotland", "31 July 2026", "https://en.wikipedia.org/wiki/India_at_the_2026_Commonwealth_Games"),
+    ("CWG 2026: women's 57kg judo", "Acelya Toprak", "Yamini Mourya", "Glasgow, Scotland", "31 July 2026", "https://en.wikipedia.org/wiki/India_at_the_2026_Commonwealth_Games"),
+    ("CWG 2026: men's high jump", "Romaine Beckford", "Sarvesh Kushare", "Glasgow, Scotland", "2 August 2026", "https://en.wikipedia.org/wiki/India_at_the_2026_Commonwealth_Games"),
+    ("Durand Cup 2026", "East Bengal", "Mohun Bagan", "Salt Lake Stadium, Kolkata", "23 August 2026", "https://www.jagranjosh.com/general-knowledge/durand-cup-winners-list-alltime-champions-with-runnersup-1820011629-1"),
+    ("Indian Premier League 2026", "Royal Challengers Bengaluru", "Gujarat Titans", "Narendra Modi Stadium, Ahmedabad", "31 May 2026", "https://ipldaily.com/ipl-2026-season-stats"),
+    ("ICC Women's T20 World Cup 2026", "Australia", "England", "Lord's, London", "5 July 2026", "https://www.icc-cricket.com/tournaments/womens-t20-worldcup-2026/news/england-australia-final-womens-t20-world-cup-2026"),
+    ("BWF World Championships 2026: men's singles", "Alex Lanier", "Kodai Naraoka", "Indira Gandhi Arena, New Delhi", "23 August 2026", "https://sportstar.thehindu.com/badminton/bwf-world-championships-2026-medal-winners-full-list/article71383023.ece"),
+    ("BWF World Championships 2026: women's singles", "An Se-young", "Akane Yamaguchi", "Indira Gandhi Arena, New Delhi", "23 August 2026", "https://sportstar.thehindu.com/badminton/bwf-world-championships-2026-medal-winners-full-list/article71383023.ece"),
+    ("BWF World Championships 2026: men's doubles", "Liang Weikeng and Wang Chang", "Aaron Chia and Soh Wooi Yik", "Indira Gandhi Arena, New Delhi", "23 August 2026", "https://sportstar.thehindu.com/badminton/bwf-world-championships-2026-medal-winners-full-list/article71383023.ece"),
+    ("BWF World Championships 2026: women's doubles", "Baek Ha-na and Lee So-hee", "Liu Shengshu and Tan Ning", "Indira Gandhi Arena, New Delhi", "23 August 2026", "https://sportstar.thehindu.com/badminton/bwf-world-championships-2026-medal-winners-full-list/article71383023.ece"),
+    ("BWF World Championships 2026: mixed doubles", "Thom Gicquel and Delphine Delrue", "Feng Yanzhe and Huang Dongping", "Indira Gandhi Arena, New Delhi", "23 August 2026", "https://sportstar.thehindu.com/badminton/bwf-world-championships-2026-medal-winners-full-list/article71383023.ece"),
+    ("Men's FIH Hockey World Cup 2026", "Germany", "Spain", "Wavre, Belgium", "30 August 2026", "https://en.wikipedia.org/wiki/2026_Men%27s_FIH_Hockey_World_Cup"),
+    ("FIBA Women's Basketball World Cup 2026", "United States", "France", "Berlin Arena, Berlin", "13 September 2026", "https://en.wikipedia.org/wiki/2026_FIBA_Women%27s_Basketball_World_Cup"),
+    ("FIFA U-20 Women's World Cup 2026", "Spain", "North Korea", "Lodz, Poland", "27 September 2026", "https://en.wikipedia.org/wiki/2026_FIFA_U-20_Women%27s_World_Cup"),
+    ("FIVB Men's Volleyball Nations League 2026", "Poland", "United States", "Ningbo, China", "2 August 2026", "https://en.wikipedia.org/wiki/2026"),
+    ("Wimbledon men's singles 2026", "Jannik Sinner", "Alexander Zverev", "All England Club, London", "12 July 2026", "https://sportstralia.com.au/tennis/wimbledon-2026"),
+    ("Wimbledon women's singles 2026", "Linda Noskova", "Karolina Muchova", "All England Club, London", "11 July 2026", "https://sportstralia.com.au/tennis/wimbledon-2026"),
+    ("French Open men's singles 2026", "Alexander Zverev", "Flavio Cobolli", "Roland-Garros, Paris", "7 June 2026", "https://en.wikipedia.org/wiki/2026_French_Open"),
+    ("French Open women's singles 2026", "Mirra Andreeva", "Maja Chwalinska", "Roland-Garros, Paris", "6 June 2026", "https://en.wikipedia.org/wiki/2026_French_Open"),
+    ("US Open men's singles 2026", "Alexander Zverev", "Ben Shelton", "USTA Billie Jean King National Tennis Center, New York", "13 September 2026", "https://sportsorbitx.com/us-open-tennis-2026"),
+    ("US Open women's singles 2026", "Elena Rybakina", "Aryna Sabalenka", "USTA Billie Jean King National Tennis Center, New York", "12 September 2026", "https://sportsorbitx.com/us-open-tennis-2026"),
+    ("Wimbledon 2026: boys' singles", "Jordan Lee", "Cruz Hewitt", "All England Club, London", "12 July 2026", "https://sportstralia.com.au/tennis/wimbledon-2026"),
+    ("French Open 2026: men's doubles", "Marcel Granollers and Horacio Zeballos", "Henry Patten and Harri Heliovaara", "Roland-Garros, Paris", "6 June 2026", "https://www.notopedia.com/board-details/52162/1/French-Open-2026-Winners-List:-Alexander-Zverev-And-Mirra-Andreeva-Create-History"),
+    ("French Open 2026: mixed doubles", "Sara Errani and Andrea Vavassori", "Gabriela Dabrowski and Evan King", "Roland-Garros, Paris", "5 June 2026", "https://www.notopedia.com/board-details/52162/1/French-Open-2026-Winners-List:-Alexander-Zverev-And-Mirra-Andreeva-Create-History"),
+    ("US Open 2026: men's doubles", "Christian Harrison and Neal Skupski", "Tim Puetz and Kevin Krawietz", "USTA Billie Jean King National Tennis Center, New York", "13 September 2026", "https://ca.scoreclever.com/current-affairs/us-open-2026-tennis-results-winners-venue-prize-money"),
+    ("US Open 2026: women's doubles", "Katerina Siniakova and Taylor Townsend", "Ashlyn Krueger and Robin Montgomery", "USTA Billie Jean King National Tennis Center, New York", "12 September 2026", "https://ca.scoreclever.com/current-affairs/us-open-2026-tennis-results-winners-venue-prize-money"),
+    ("Wimbledon 2026: women's doubles", "Guo Hanyu and Kristina Mladenovic", "Gabriela Dabrowski and Luisa Stefani", "All England Club, London", "11 July 2026", "https://www.makemyexam.in/wimbledon-winners-list-2026-39127"),
+    ("Wimbledon 2026: men's doubles", "Harri Heliovaara and Henry Patten", "Marcelo Arevalo and Mate Pavic", "All England Club, London", "12 July 2026", "https://www.makemyexam.in/wimbledon-winners-list-2026-39127"),
+]
+
+
+def build_sports():
+    teams = {"China", "Australia", "India", "Germany", "Spain", "United States",
+             "Poland", "East Bengal", "Royal Challengers Bengaluru"}
+    same_kind = lambda a, b: (a in teams) == (b in teams)
+    items = []
+    for i, (event, winner, runner, venue, date, source) in enumerate(SPORTS):
+        others = [x for x in SPORTS if x[0] != event]
+        wrong_winners = [(x[1], x[1]) for x in others if same_kind(winner, x[1])]
+        items.append(make_item(f"Who won the {event}?", f"{event} কোনে জিকিছিল?", winner, winner, wrong_winners,
+                               f"{winner} won the {event}; the runner-up was {runner}. It was held in {venue} on {date}.",
+                               f"{event} {winner}এ জিকিছিল; ৰানাৰ-আপ আছিল {runner}। ই {venue}ত {as_date(date)}ত অনুষ্ঠিত হৈছিল।", source, i))
+        wrong_runner = [(x[2], x[2]) for x in others if same_kind(runner, x[2])]
+        wrong_runner += [(x[1], x[1]) for x in others if same_kind(runner, x[1]) and x[1] != runner]
+        items.append(make_item(f"Who was the runner-up of the {event}?", f"{event}ৰ ৰানাৰ-আপ কোন আছিল?", runner, runner, wrong_runner,
+                               f"{runner} finished second in the {event}; the winner was {winner}.",
+                               f"{event}ত {runner} দ্বিতীয় স্থান লাভ কৰিছিল; বিজেতা আছিল {winner}।", source, i))
+        wrong_venues = [(x[3], x[3]) for x in others]
+        items.append(make_item(f"Where was the {event} held?", f"{event} ক'ত অনুষ্ঠিত হৈছিল?", venue, venue, wrong_venues,
+                               f"The {event} was held in {venue} on {date}.", f"{event} {venue}ত {as_date(date)}ত অনুষ্ঠিত হৈছিল।", source, i))
+        month = " ".join(date.split()[1:])
+        wrong_months = [(" ".join(x[4].split()[1:]), as_date(" ".join(x[4].split()[1:]))) for x in others]
+        items.append(make_item(f"In which month was the {event} held?", f"{event} কোন মাহত অনুষ্ঠিত হৈছিল?", month, as_date(month), wrong_months,
+                               f"The {event} was held in {month} at {venue}.", f"{event} {as_date(month)}ত {venue}ত অনুষ্ঠিত হৈছিল।", source, i))
+    items.append(make_item("How many medals did India win at the Asian Games 2026?", "২০২৬ চনৰ এছিয়ান গেমছত ভাৰতে কিমান পদক লাভ কৰিছিল?",
+                           "85", "৮৫", [("84", "৮৪"), ("86", "৮৬"), ("83", "৮৩")],
+                           "India won 85 medals at the 2026 Asian Games: 21 gold, 27 silver and 37 bronze. India finished fourth in the medal table.",
+                           "২০২৬ চনৰ এছিয়ান গেমছত ভাৰতে ৮৫ টা পদক লাভ কৰিছিল: ২১ স্বৰ্ণ, ২৭ ৰূপ আৰু ৩৭ ব্ৰঞ্জ। ভাৰত পদক তালিকাত চতুৰ্থ স্থানত আছিল।",
+                           "https://en.wikipedia.org/wiki/India_at_the_2026_Asian_Games", len(SPORTS)))
+    items.append(make_item("How many medals did India win at the Commonwealth Games 2026?", "২০২৬ চনৰ কমনৱেলথ গেমছত ভাৰতে কিমান পদক লাভ কৰিছিল?",
+                           "39", "৩৯", [("38", "৩৮"), ("40", "৪০"), ("41", "৪১")],
+                           "India won 39 medals at the 2026 Commonwealth Games: 13 gold, 17 silver and 9 bronze. India finished fourth.",
+                           "২০২৬ চনৰ কমনৱেলথ গেমছত ভাৰতে ৩৯ টা পদক লাভ কৰিছিল: ১৩ স্বৰ্ণ, ১৭ ৰূপ আৰু ৯ ব্ৰঞ্জ। ভাৰত চতুৰ্থ স্থানত আছিল।",
+                           "https://www.bookofexams.in/notes/commonwealth-games-2026-india-medal-list", len(SPORTS) + 1))
+    return finalise(items, 150, "sports", 59)
+
+def main():
+    banks = {
+        "national-international-current-affairs": build_national(),
+        "awards-honours": build_awards(),
+        "books-authors": build_books(),
+        "important-days": build_days(),
+        "sports": build_sports(),
+    }
+    for leaf, bank in banks.items():
+        for item in bank:
+            item["q"]["as"] = str(item["q"]["as"]).translate(AS_DIGITS)
+            item["explanation"]["as"] = str(item["explanation"]["as"]).translate(AS_DIGITS)
+            for opt in item["options"]:
+                opt["as"] = str(opt["as"]).translate(AS_DIGITS)
         out_dir = os.path.join(BASE, leaf)
         os.makedirs(out_dir, exist_ok=True)
         path = os.path.join(out_dir, "question-001.json")
@@ -687,9 +1138,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-
-
-
-
-

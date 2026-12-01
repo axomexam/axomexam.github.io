@@ -34,8 +34,13 @@ def main():
         path = os.path.join(BASE, leaf, "question-001.json")
         bank = json.load(open(path, encoding="utf-8"))
         total += len(bank)
-        if len(bank) != 150:
-            errors.append(f"{leaf}: {len(bank)} items, expected 150")
+        expected = 300 if leaf == "national-international-current-affairs" else 150
+        if len(bank) != expected:
+            errors.append(f"{leaf}: {len(bank)} items, expected {expected}")
+        if leaf == "national-international-current-affairs":
+            scopes = {s: sum(1 for x in bank if x.get("scope") == s) for s in ("national", "international")}
+            if scopes != {"national": 150, "international": 150}:
+                errors.append(f"{leaf}: scope split is {scopes}")
         keys = {k: 0 for k in range(4)}
         for i, item in enumerate(bank, 1):
             where = f"{leaf}[{i}]"
@@ -67,9 +72,10 @@ def main():
                 errors.append(f"{where}: duplicate stem with {stems[stem]}")
             stems[stem] = where
             text = json.dumps(item, ensure_ascii=False)
-            for m in BAD_MONTHS:
-                if re.search(rf"\b{m}\b", text):
-                    errors.append(f"{where}: mentions out-of-window month {m}")
+            if leaf != "important-days":
+                for m in BAD_MONTHS:
+                    if re.search(rf"\b{m}\b", text):
+                        errors.append(f"{where}: mentions out-of-window month {m}")
             if not any(m in text for m in MONTHS):
                 # Not every item needs a month, but every record is date-bound.
                 pass
