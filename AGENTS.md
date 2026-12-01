@@ -5819,3 +5819,39 @@ Gates run:
 - Seven Wikipedia concept URLs checked, all HTTP 200:
   `Greatest_common_divisor`, `Least_common_multiple`, `Fraction`, `Decimal`,
   `Square_root`, `Cube_root`, `Exponentiation`.
+
+## Indian Geography & Economy — 210 + 210 (30 November 2026)
+
+Built the two `indian-geography-economy` leaves:
+
+- `rivers-mountains-crops` — 210 bilingual items: mountains, rivers, soils,
+  climate, forests, lakes, coasts, glaciers and crops.
+- `five-year-plans-niti-aayog` — 210 bilingual items: plan periods, NITI Aayog,
+  banking, budget, tax, national income, reforms, schemes and basic economics.
+
+Owner condition applied again: every answer and explanation was checked against
+Wikipedia first; the `source` field on each item is the article used. Where the
+article uses a different wording for the same fact (for example `Himadri` vs
+`Higher Himalayas`, `Marusthali` vs `Thar Desert`, delta crops), the item was
+checked manually against the article and retained only because the fact is
+correct.
+
+Gates run:
+
+- `python3 tools/gen-indian-geography-economy.py --write`
+  -> 210 + 210 items, key spread 53/53/52/52 in each bank.
+- `python3 tools/verify-geography-economy.py`
+  -> 420 items checked against 150+ Wikipedia articles; 413 exact keyword
+  matches, 7 manual-wording checks, 0 unsupported facts.
+- `python3 tools/audit-combo-banks.py --dir ... rivers-mountains-crops five-year-plans-niti-aayog`
+  -> `checked 420 items in 2 bank(s)` / `OK`.
+- Same-number near-duplicate check (SequenceMatcher >= 0.90)
+  -> `0` after rewriting parallel stems.
+- `python3 tools/render-indian-history-polity.py --base ... --page-base ... --leaves ...`
+  -> EN/AS pages rendered; `--check` -> `drift: 0`.
+- `node tools/sync-sitemap-alts.js --check`
+  -> `OK: sitemap.xml is in sync`.
+- `node tools/build-question-counts.js`
+  -> both leaves at `210` in `examSectionCounts`.
+- `node tools/seo-audit.js`
+  -> 0 missing H1, description, canonical or JSON-LD; no new duplicate groups.
