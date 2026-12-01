@@ -6050,6 +6050,148 @@ Fixes:
 Only the two alias pages in the Combo book remain noindex by design. The
 previous 3,046-URL number was incomplete; use 3,224 as the current baseline.
 
+## Session record — Dec 2026 cookie consent + contact form transport
+
+Two owner-requested P1 fixes. Both are additive: no existing copy, layout or
+CSS class changed, apart from the one contact-page sentence that claimed the
+form opens a mail client (it no longer does).
+
+### Cookie consent (DPDP Act 2023 / GDPR)
+
+- `js/consent.src.js` → `js/consent.js` (esbuild). Bilingual banner, stores
+  `localStorage["axomexam-consent"] = {v, analytics, ads, ts}` and flips
+  Google Consent Mode v2 with `gtag("consent", "update", …)`.
+- `scripts/inject-consent.js` adds two tags to every page carrying the GA4 tag
+  (3,255 of 3,258): an inline `consent default = denied` snippet and
+  `<script src="/js/consent.js" defer>`. The default has to stay *before*
+  `gtag/js`, otherwise GA4 writes `_ga` on the first hit. Idempotent.
+- Banner styles are emitted from the JS, not `css/style.src.css`, so the global
+  stylesheet and its `?v=` hash stayed untouched.
+- Re-open control: any element with `[data-axo-consent-open]`. Both privacy
+  pages carry a "Change cookie preferences" button. The click is delegated in
+  `consent.js` because the SPA re-renders that content after load.
+- `js/consent.js` is registered in `scripts/stamp-assets.js` (ASSETS),
+  `scripts/minify-assets.js` (JS_ASSETS) and the `sw.js` precache list, so the
+  normal order still applies: minify-assets → stamp-assets.
+
+### Contact form
+
+- `/contact/` and `/as/contact/` posted through `action="mailto:"`, which does
+  nothing on most mobile browsers and leaves no record. Both the SPA render
+  (`renderContactPage` in `js/app.src.js`) and the two static copies now post
+  JSON to StaticForms with the same key the `/submit/` page already uses, and
+  print an inline `role="status"` result. Hidden `#c-website` honeypot.
+- Keep the static markup and `renderContactPage` in step: the runtime replaces
+  the static copy on load, the same rule as the book-details card.
+
+Verified in a browser against a local echo endpoint: success message, server
+error message, form reset, and no mailto navigation.
+
+### AdSense readiness (P2)
+
+Checked against the live site:
+
+- `ads.txt` was already correct and served right — `google.com,
+  pub-4574824794620382, DIRECT, f08c47fec0942fa0`, HTTP 200, `text/plain`.
+- `robots.txt` lists `Mediapartners-Google` with the same Allow/Disallow set as
+  `*`, so the AdSense crawler can reach the pages.
+- `404.html` carries no AdSense tag, so no ads land on an error page.
+- Consent Mode v2 signals (`ad_storage`, `ad_user_data`, `ad_personalization`,
+  `analytics_storage`) are set from the banner.
+
+The one real gap is EEA/UK/CH: Google only personalises ads there behind a
+Google-certified CMP, and this banner is not certified. Fix is a dashboard
+step, not code — AdSense → Privacy & messaging → GDPR message → publish.
+`certifiedCmpOwnsConsent()` in `js/consent.src.js` already handles the
+aftermath: it polls for `__tcfapi`/`__gpp`/`googlefc` (2s when the timezone
+looks European, 600ms otherwise) and hides this banner only when the CMP
+reports `gdprApplies === true`. Every other case — no CMP, `gdprApplies`
+false, or a CMP that never answers — still shows this banner, so the DPDP
+prompt for Indian visitors cannot disappear by accident.
+
+Two timing details matter with the real Google CMP. Its first `__tcfapi` is a
+queueing stub, so the answer can lag the script by more than a second: `askCmp`
+waits 2.5s for it before falling back. And because the CMP script is async, a
+banner that already rendered is withdrawn by `watchForLateCmp()` if the CMP
+turns up within 15s and reports `gdprApplies === true` — never after the visitor
+has made a choice (`chosenNow`). 15s, not 6s: on a slow EEA connection the CMP
+can land at 8s, and the old window left two disagreeing dialogs on screen.
+
+Ownership rules (added Dec 2026) — once a CMP reports `gdprApplies === true` it
+owns consent for that visitor, and our code must not speak for them:
+
+- `cmpOwns` is set by `certifiedCmpOwnsConsent()` or by a late CMP in
+  `watchForLateCmp()`.
+- `open()` then routes `[data-axo-consent-open]` clicks to the CMP's own
+  message: `googlefc.showRevocationMessage()` (queueing through
+  `googlefc.callbackQueue` while the CMP boots), else
+  `__tcfapi("displayConsentUi")`, else our banner as a last resort. Without
+  this the privacy page's "Change cookie preferences" button silently edited
+  `localStorage` while Google's record stayed untouched, breaking GDPR Art.
+  7(3).
+- The stored record is **not** replayed when the CMP owns consent. It replays
+  immediately only when no CMP is present *and* the timezone is not European;
+  otherwise it waits for the verdict. Replaying early pushes `granted` signals
+  past a CMP that never saw a choice.
+- `watchForLateCmp()` runs even when a record exists, so a CMP arriving late
+  can still claim ownership.
+
+Banner buttons carry one shared rule — same border, colour, weight, padding
+and 44px height for "Essential only" and "Accept all", with refuse first. The
+EDPB and the CNIL read a highlighted accept next to a plain reject as invalid
+consent, so the old gradient on the accept button is gone. On narrow screens
+both are `flex:1 1 0`, so their widths match too.
+
+The inline snippet in `scripts/inject-consent.js` also sets
+`gtag("set","ads_data_redaction",true)` and `gtag("set","url_passthrough",true)`
+per Google's Consent Mode guidance. Pages written before this carry the old
+snippet; the script's `refresh()` pass appends the two calls in place
+(idempotent — 3,255 pages updated once).
+
+Privacy text for EEA visitors lives in four places that must stay in sync:
+`js/app.src.js` (EN + AS runtime blocks), `privacy/index.html`,
+`data/i18n/utility-as.js` (AS build input) and `as/privacy/index.html`.
+Still missing there: an EU/UK representative under GDPR Art. 27 — that needs a
+real name and address from the owner, do not invent one.
+
+Verified with mock CMPs in a browser: no CMP / `gdprApplies:false` keep the
+banner for 7s, `gdprApplies:true` suppresses it, a CMP answering at 1.5s still
+suppresses it, and a CMP appearing at 3s removes an already-visible banner.
+Google only serves the message to GDPR regions, so the EEA path itself needs a
+VPN check from the owner; `fundingchoicesmessages.google.com/i/pub-<id>` is a
+generic loader and returns identical bytes for a fake publisher ID, so it
+proves nothing.
+
+## Internationalisation
+
+`/as/` pages are the Assamese twins of the English tree. Two separate language
+notions exist and must not be mixed:
+
+- `state.lang` — the **content** language, derived from the URL
+  (`isAssamesePath()`). Page bodies, headings and body copy follow it, via
+  `tc()` (content) rather than `t()` (interface).
+- `state.uiLang` — the **interface** language from the header EN/অসমীয়া
+  toggle, stored in `localStorage["axomexam-ui-lang"]`. Nav, buttons and
+  chrome follow it.
+
+`renderHome()` used to build its hero and section headings from `t()` and
+`state.uiLang`, so `/as/` served an English `<h1>` while `hreflang="as"`
+pointed at it — a content/annotation mismatch Google can read once it renders
+the SPA. The homepage body now uses `tc()` and a local `contentAs` flag; the
+long SEO paragraph and FAQ have Assamese copy in the `seoCopy` object.
+
+With no stored interface preference, `boot()` starts `uiLang` at `state.lang`,
+so a first visit to `/as/` opens fully in Assamese. A saved toggle choice still
+wins. Note that in-app SPA navigation keeps the chrome language for the rest of
+the session even when the content language changes — that is intended.
+
+The static EN/অসমীয়া switch (`tools/add-lang-switch-links.js`,
+`tools/build-as-twins.js`) is separate from the interface toggle: it is a real
+`<a>` that moves between the two URL trees, so crawlers follow it without
+running JS. `rewriteInternalLinks()` in the twin builder prefixes every
+internal href with `/as/`; it must skip `.desktop-lang-toggle` or the EN link
+ends up pointing at the Assamese page itself.
+
 ## Session record — Combo 1300+ word study notes, batch 1 (29 Nov 2026)
 
 Owner asked for 1300+ words of rich, natural, non-duplicate study content below

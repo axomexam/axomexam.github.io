@@ -46,6 +46,7 @@ const ASSETS = [
   "js/install.js",
   "js/push-config.js",
   "js/copy-guard.js",
+  "js/consent.js",
 ];
 
 /* Precached images: no ?v= stamping, but a new file still has to rebuild the

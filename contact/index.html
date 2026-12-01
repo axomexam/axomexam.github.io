@@ -3,6 +3,10 @@
 <head>
   <meta name="google-adsense-account" content="ca-pub-4574824794620382" />
 
+  <!-- Cookie consent (DPDP Act 2023 / GDPR): GA4 and AdSense stay cookieless
+       until the visitor chooses. Logic lives in js/consent.src.js. -->
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"denied",wait_for_update:500});gtag("set","ads_data_redaction",true);gtag("set","url_passthrough",true);</script>
+  <script src="/js/consent.js?v=882b0880" defer></script>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-PBPXK2Q799"></script>
   <script>
@@ -69,7 +73,7 @@
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Noto+Serif+Bengali:wght@500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" /></noscript>
 
   <!-- Fixed Absolute CSS Path -->
-  <link rel="stylesheet" href="/css/style.css?v=ae61008a" />
+  <link rel="stylesheet" href="/css/style.css?v=f685e39e" />
 
   <!-- GitHub Pages / Netlify Clean URL Single Page App Redirection Handler -->
   <script>
@@ -217,7 +221,7 @@
           <h2>Email Support</h2>
           <p>The fastest way to contact us is by email at <a href="mailto:support@axomexam.in" class="axo-email">support@axomexam.in</a>. Please write from a valid email address so that we can reply. We usually respond within <strong>two to three working days</strong>.</p>
 
-          <form id="contact-form" action="mailto:support@axomexam.in" method="post" enctype="text/plain" style="margin:22px 0 10px; padding:22px; border:1px solid var(--border,#e2e8f0); border-radius:16px; background:var(--card-bg,#fff);">
+          <form id="contact-form" style="margin:22px 0 10px; padding:22px; border:1px solid var(--border,#e2e8f0); border-radius:16px; background:var(--card-bg,#fff);">
             <h3 style="margin-top:0; color:var(--ink,#0f172a);">Send us a message</h3>
             <div style="margin-bottom:12px;">
               <label for="c-name" style="display:block; font-weight:700; margin-bottom:6px; color:var(--ink,#0f172a);">Your name</label>
@@ -242,8 +246,10 @@
               <label for="c-message" style="display:block; font-weight:700; margin-bottom:6px; color:var(--ink,#0f172a);">Message</label>
               <textarea id="c-message" name="message" rows="5" required style="width:100%; padding:10px 12px; border:1px solid var(--border,#cbd5e1); border-radius:10px; font:inherit; box-sizing:border-box;"></textarea>
             </div>
+            <input type="text" id="c-website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute; left:-9999px; top:auto; width:1px; height:1px; overflow:hidden;" />
             <button type="submit" class="btn btn-primary">Send message</button>
-            <p style="font-size:0.82rem; color:#64748b; margin:10px 0 0;">This opens your email app with the details filled in. If it does not open, simply email us directly at <a href="mailto:support@axomexam.in" class="axo-email">support@axomexam.in</a>.</p>
+            <p id="contact-status" role="status" aria-live="polite" style="display:none; font-size:0.86rem; font-weight:700; margin:10px 0 0;"></p>
+            <p style="font-size:0.82rem; color:#64748b; margin:10px 0 0;">Your message goes straight to our support inbox. You can also email us directly at <a href="mailto:support@axomexam.in" class="axo-email">support@axomexam.in</a>.</p>
           </form>
 
           <h2>What to Include in Your Message</h2>
@@ -347,7 +353,7 @@
   <script src="/js/config.js?v=114ec96d" defer></script>
   <script src="/js/i18n.js?v=271ea529" defer></script>
   <script src="/js/api.js?v=ee743a8e" defer></script>
-  <script src="/js/app.js?v=413f16f9" defer></script>
+  <script src="/js/app.js?v=8f0f416c" defer></script>
   <script src="/js/firebase-config.js" defer></script>
   <script src="/js/leaderboard.js?v=77af1848" defer></script>
   <script src="/js/leaderboard-ui.js?v=a867886f" defer></script>
