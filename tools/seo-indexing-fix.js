@@ -83,6 +83,15 @@ for (const route of collectStubLeaves()) {
   NOINDEX.add("/as" + route);
 }
 
+/* Aliases that duplicate a parent topic keep noindex even after the parent
+   bank is filled in. */
+NOINDEX.add("/exams/assam-police-combo/general-awareness-gk-current-affairs/indian-history-polity/indus-valley-to-independence/");
+NOINDEX.add("/as/exams/assam-police-combo/general-awareness-gk-current-affairs/indian-history-polity/indus-valley-to-independence/");
+
+const INDEXABLE_ROBOTS = "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1";
+const COMBO_PREFIX = "/exams/assam-police-combo/";
+const isComboRoute = (route) => route.startsWith(COMBO_PREFIX) || route.startsWith("/as" + COMBO_PREFIX);
+
 /* -------------------- route discovery -------------------- */
 
 function collectRoutes() {
@@ -168,6 +177,9 @@ function walk(dir) {
     const before = fs.readFileSync(full, "utf8");
     let after = processHtml(before);
     if (NOINDEX.has(route)) after = setRobots(after, "noindex, follow");
+    else if (isComboRoute(route) && /name="robots"[^>]*content="[^"]*noindex/i.test(after)) {
+      after = setRobots(after, INDEXABLE_ROBOTS);
+    }
     if (after !== before) {
       changed++;
       if (!DRY) fs.writeFileSync(full, after, "utf8");

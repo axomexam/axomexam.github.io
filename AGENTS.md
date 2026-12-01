@@ -6015,3 +6015,37 @@ broken internal links (274,588 checked). Live check: all **3,046 sitemap URLs
 returned HTTP 200**. The only audit flags left are 26 deliberately short
 Assamese titles and 52 EN/AS twin pages that share an H1 by design; neither is
 a defect.
+
+## Correction — 29 Nov 2026 Combo noindex / sitemap fix
+
+The earlier "3,046 URLs = 3,046 indexable pages" result was true only for
+pages that were already discoverable. A follow-up query exposed the real
+problem: **186 pages in the Assam Police Combo book were `noindex, follow`**
+(93 English + 93 Assamese), including all 19 Elementary Mathematics leaves,
+all General English and Logical Reasoning leaves, the India history/geography
+and science leaves, and all section hubs. The pages contained 5,000–40,000
+words each, but older runs had marked them as 1–5 question stubs. The
+`seo-indexing-fix.js` tool only ever *added* `noindex`; it never removed the
+stale value after a bank was filled, so the sitemap also omitted 178 pages.
+
+Fixes:
+
+- All Combo pages now carry `index, follow` except the two intentional
+  `/indus-valley-to-independence/` alias pages (canonical points to the parent
+  topic). `tools/seo-indexing-fix.js` now restores `index, follow` for Combo
+  routes that are no longer in its noindex set, and keeps the two aliases in
+  `NOINDEX`.
+- Seventeen thin Assamese Combo hubs received real Assamese study blocks
+  generated from the live section/topic counts and names; the equivalent
+  English hubs were filled by `tools/enrich-hub-study.js`. All hubs now clear
+  300 words in both languages.
+- Rebuilt the sitemap from every indexable canonical page: **3,224 URLs**
+  (3,224 indexable pages, 32 site-wide noindex pages), with 0 missing
+  twins/alternates and 0 broken internal links.
+- Re-shortened the newly indexed Combo titles and rewrote their meta
+  descriptions so the final audit is clean: 0 thin, 0 titles over 60, 0
+  descriptions over 160, 0 duplicate titles/descriptions, 0 invalid JSON-LD,
+  0 hreflang mismatches.
+
+Only the two alias pages in the Combo book remain noindex by design. The
+previous 3,046-URL number was incomplete; use 3,224 as the current baseline.
