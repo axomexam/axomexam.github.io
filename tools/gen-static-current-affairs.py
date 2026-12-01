@@ -924,6 +924,81 @@ DAYS = [
     ("National Mathematics Day", "22 December"),
     ("National Energy Conservation Day", "14 December"),
     ("World Nature Conservation Day", "28 July"),
+    ("World Wildlife Day", "3 March"),
+    ("International Day of Forests", "21 March"),
+    ("World Poetry Day", "21 March"),
+    ("World Down Syndrome Day", "21 March"),
+    ("World Tuberculosis Day", "24 March"),
+    ("World Theatre Day", "27 March"),
+    ("International Day of Zero Waste", "30 March"),
+    ("World Autism Awareness Day", "2 April"),
+    ("International Day of Sport for Development and Peace", "6 April"),
+    ("World Homeopathy Day", "10 April"),
+    ("World Haemophilia Day", "17 April"),
+    ("World Heritage Day", "18 April"),
+    ("World Liver Day", "19 April"),
+    ("World Malaria Day", "25 April"),
+    ("World Intellectual Property Day", "26 April"),
+    ("International Dance Day", "29 April"),
+    ("International Jazz Day", "30 April"),
+    ("International Firefighters' Day", "4 May"),
+    ("World Thalassaemia Day", "8 May"),
+    ("World Red Cross Day", "8 May"),
+    ("International Day of Families", "15 May"),
+    ("International Day of Light", "16 May"),
+    ("World Telecommunication and Information Society Day", "17 May"),
+    ("World Hypertension Day", "17 May"),
+    ("International Museum Day", "18 May"),
+    ("World Metrology Day", "20 May"),
+    ("International Tea Day", "21 May"),
+    ("International Day for Biological Diversity", "22 May"),
+    ("World Turtle Day", "23 May"),
+    ("Africa Day", "25 May"),
+    ("International Day of UN Peacekeepers", "29 May"),
+    ("World Oceans Day", "8 June"),
+    ("World Day Against Child Labour", "12 June"),
+    ("World Elder Abuse Awareness Day", "15 June"),
+    ("World Refugee Day", "20 June"),
+    ("International Day of the Seafarer", "25 June"),
+    ("International Day Against Drug Abuse and Illicit Trafficking", "26 June"),
+    ("International Day of the Tropics", "29 June"),
+    ("World Asteroid Day", "30 June"),
+    ("World Youth Skills Day", "15 July"),
+    ("Nelson Mandela International Day", "18 July"),
+    ("World Brain Day", "22 July"),
+    ("World Hepatitis Day", "28 July"),
+    ("International Tiger Day", "29 July"),
+    ("World Day against Trafficking in Persons", "30 July"),
+    ("International Day of Friendship", "30 July"),
+    ("World Indigenous Peoples' Day", "9 August"),
+    ("International Youth Day", "12 August"),
+    ("World Elephant Day", "12 August"),
+    ("World Organ Donation Day", "13 August"),
+    ("World Humanitarian Day", "19 August"),
+    ("World Senior Citizens' Day", "21 August"),
+    ("International Day for People of African Descent", "31 August"),
+    ("World Coconut Day", "2 September"),
+    ("International Day of Charity", "5 September"),
+    ("World Suicide Prevention Day", "10 September"),
+    ("International Day of Democracy", "15 September"),
+    ("World Ozone Day", "16 September"),
+    ("World Patient Safety Day", "17 September"),
+    ("World Alzheimer's Day", "21 September"),
+    ("World Rabies Day", "28 September"),
+    ("World Heart Day", "29 September"),
+    ("International Translation Day", "30 September"),
+    ("International Day of Older Persons", "1 October"),
+    ("International Day of Non-Violence", "2 October"),
+    ("World Teachers' Day", "5 October"),
+    ("World Post Day", "9 October"),
+    ("International Day of the Girl Child", "11 October"),
+    ("World Food Day", "16 October"),
+    ("International Day for Eradication of Poverty", "17 October"),
+    ("World Osteoporosis Day", "20 October"),
+    ("World Stroke Day", "29 October"),
+    ("World Cities Day", "31 October"),
+    ("World Vegan Day", "1 November"),
+    ("International Day to End Impunity for Crimes against Journalists", "2 November"),
 ]
 
 
@@ -948,17 +1023,6 @@ def build_days():
         e1 = f"{day} is observed on {date}."
         a1 = f"{day} {as_date(date)}ত পালন কৰা হয়।"
         items.append(make_item(q1, q1a, date, as_date(date), wrong_dates, e1, a1, source, i))
-        wrong_days = [(x[0], x[0]) for x in others if x[1] != date]
-        same = [x[0] for x in DAYS if x[1] == date and x[0] != day]
-        if same:
-            q2 = f"Besides {same[0]}, which day is observed on {date}?"
-            q2a = f"{same[0]}ৰ বাহিৰে {as_date(date)}ত কোন দিৱস পালন কৰা হয়?"
-        else:
-            q2 = f"{date} is observed as which day?"
-            q2a = f"{as_date(date)} কোন দিৱস হিচাপে পালন কৰা হয়?"
-        e2 = f"{date} is observed as {day}."
-        a2 = f"{as_date(date)} {day} হিচাপে পালন কৰা হয়।"
-        items.append(make_item(q2, q2a, day, day, wrong_days, e2, a2, source, i))
     return finalise(items, 150, "important-days", 53)
 
 # ---------------------------------------------------------------------------

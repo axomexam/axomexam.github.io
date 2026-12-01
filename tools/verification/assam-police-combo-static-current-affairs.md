@@ -47,10 +47,12 @@ bilingual explanation and a source.
 2. **Date-window check** — current affairs, books and sports use only April to
    November 2026. Important Days is exempt because it is an annual static-GK
    list, not a 2026 event list.
-3. **Exam-relevance check** — Important Days now covers Assam-specific days
-   (Asom Divas, Lachit Diwas, three Bihus, Baishagu, Ali-Aye-Ligang,
-   Me-Dam-Me-Phi) plus the national and international days most often asked in
-   Assam exams. Books & Authors now covers 30 Assamese books/authors and 20
+3. **Exam-relevance check** — Important Days now covers **150 different
+   observances, one question per day**, with no day asked twice (no
+   date-to-day / day-to-date reverse pairs). Assam-specific days include Asom
+   Divas, Lachit Diwas, three Bihus, Baishagu, Ali-Aye-Ligang and
+   Me-Dam-Me-Phi, alongside the national and international days most often
+   asked in Assam exams. Books & Authors now covers 30 Assamese books/authors and 20
    Indian classics. Sports now covers Indian teams and athletes, Asian Games
    2026, Commonwealth Games 2026, IPL, BWF, hockey, kabaddi and the major
    tennis finals; F1 and Tour de France were removed as low-yield for this exam.

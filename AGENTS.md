@@ -5907,10 +5907,12 @@ competitive exams actually ask:
 - **National + International Current Affairs = 300 items**, split exactly
   **150 national + 150 international**. Each item carries `scope: national` or
   `scope: international`; key spread is 75/75/75/75.
-- **Important Days = 150 items**, rebuilt around Assam-exam days: Asom Divas,
+- **Important Days = 150 items**, now **150 different observances, one
+  question per day**. The earlier 75-days × 2 reverse-pair format was removed
+  because it repeated the same fact. Assam-exam days include Asom Divas,
   Lachit Diwas, Bohag/Magh/Kati Bihu, Baishagu, Ali-Aye-Ligang,
-  Me-Dam-Me-Phi, Assam Statehood Day, plus the national and international days
-  most often asked. Important Days is annual static GK, so it is exempt from the
+  Me-Dam-Me-Phi and Assam Statehood Day, plus high-yield national and
+  international days. Important Days is annual static GK, so it is exempt from the
   1 April–29 November 2026 window; the other four banks stay inside it.
 - **Books & Authors = 150 items**, now 30 Assamese books/authors (Burhi Aair
   Sadhu, Miri Jiyori, Hemkosh, Pita Putra, Srinkhal, Makam, Mamore Dhora
