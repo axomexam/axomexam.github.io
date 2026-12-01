@@ -5855,3 +5855,46 @@ Gates run:
   -> both leaves at `210` in `examSectionCounts`.
 - `node tools/seo-audit.js`
   -> 0 missing H1, description, canonical or JSON-LD; no new duplicate groups.
+
+## Session record — 29 Nov 2026 static current affairs (5 × 150)
+
+Expanded the five `static-gk-current-affairs` leaves from one sample question
+each to **150 bilingual questions each (750 total)**:
+
+- `national-international-current-affairs`
+- `awards-honours`
+- `books-authors`
+- `important-days`
+- `sports`
+
+Every item is tied to the window **1 April 2026 – 29 November 2026** (maximum
+eight months old on 29 November 2026). Each item has an English and Assamese
+question, four bilingual options, a bilingual explanation and a `source` URL.
+Answer keys are balanced 37/38/38/37 per bank.
+
+Generator and verifier:
+
+```bash
+python3 tools/gen-static-current-affairs.py
+python3 tools/verify-static-current-affairs.py
+python3 tools/audit-combo-banks.py \
+  --dir data/exams/assam-police-combo/general-awareness-gk-current-affairs/static-gk-current-affairs \
+  national-international-current-affairs awards-honours books-authors important-days sports
+```
+
+Result: `750 items`, audit `OK`, verify `OK`, render `drift: 0`, sitemap
+3,022 URLs with zero missing twins/alternates.
+
+Verification notes are in
+`tools/verification/assam-police-combo-static-current-affairs.md`.
+
+Three dates were corrected after source cross-checking: India–New Zealand FTA
+is **27 April 2026**, India–UK CETA **entered into force on 15 July 2026**, and
+India–Israel BIA **entered into force on 4 July 2026**.
+
+For current affairs, Wikipedia's `2026` / `2026 in India` / `2026 in
+literature` timelines are the first check. Where Wikipedia has no article yet
+(for example a 2026 film-award list or a sports final), the item uses the
+official award body, federation, PIB-linked release or a major news report.
+That fallback is recorded in the item's `source` field; it is never a guessed
+answer. Re-run both the verifier and the audit after any regeneration.
