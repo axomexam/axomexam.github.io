@@ -2,125 +2,46 @@
   {
     "id": "work-wages-001",
     "q": {
-      "en": "A completes a job in 18 days; B completes the same job in 36 days. If they work together, how many days will the job take?",
-      "as": "A য়ে এটা কাম ১৮ দিনত আৰু B য়ে একেই কাম ৩৬ দিনত সম্পূৰ্ণ কৰে। একেলগে কাম কৰিলে কিমান দিনত সম্পূৰ্ণ হ'ব?"
+      "en": "A completes a job in 24 days; B completes the same job in 72 days. If they work together, how many days will the job take?",
+      "as": "A য়ে এটা কাম ২৪ দিনত আৰু B য়ে একেই কাম ৭২ দিনত সম্পূৰ্ণ কৰে। একেলগে কাম কৰিলে কিমান দিনত সম্পূৰ্ণ হ'ব?"
     },
     "options": [
-      {
-        "en": "8 days",
-        "as": "৮ দিন"
-      },
-      {
-        "en": "10 days",
-        "as": "১০ দিন"
-      },
-      {
-        "en": "12 days",
-        "as": "১২ দিন"
-      },
-      {
-        "en": "15 days",
-        "as": "১৫ দিন"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "One day's work = 1/18 + 1/36 = 3/36 = 1/12, so they finish in 12 days.",
-      "as": "এদিনৰ কাম = ১/১৮ + ১/৩৬ = ৩/৩৬ = ১/১২, সেয়ে ১২ দিনত শেষ হ'ব।"
-    }
-  },
-  {
-    "id": "work-wages-002",
-    "q": {
-      "en": "A completes a job in 20 days; B completes the same job in 60 days. If they work together, how many days will the job take?",
-      "as": "A য়ে এটা কাম ২০ দিনত আৰু B য়ে একেই কাম ৬০ দিনত সম্পূৰ্ণ কৰে। একেলগে কাম কৰিলে কিমান দিনত সম্পূৰ্ণ হ'ব?"
-    },
-    "options": [
-      {
-        "en": "16",
-        "as": "১৬"
-      },
-      {
-        "en": "15",
-        "as": "১৫"
-      },
-      {
-        "en": "14",
-        "as": "১৪"
-      },
-      {
-        "en": "17",
-        "as": "১৭"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "One day's work = 1/20 + 1/60 = 1/15; time = 15 days.",
-      "as": "এদিনৰ কাম = ১/২০ + ১/৬০ = ১/১৫; সময় = ১৫ দিন।"
-    }
-  },
-  {
-    "id": "work-wages-003",
-    "q": {
-      "en": "A completes a job in 21 days; B completes the same job in 42 days. If they work together, how many days will the job take?",
-      "as": "A য়ে এটা কাম ২১ দিনত আৰু B য়ে একেই কাম ৪২ দিনত সম্পূৰ্ণ কৰে। একেলগে কাম কৰিলে কিমান দিনত সম্পূৰ্ণ হ'ব?"
-    },
-    "options": [
-      {
-        "en": "15",
-        "as": "১৫"
-      },
-      {
-        "en": "13",
-        "as": "১৩"
-      },
-      {
-        "en": "14",
-        "as": "১৪"
-      },
-      {
-        "en": "16",
-        "as": "১৬"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "One day's work = 1/21 + 1/42 = 1/14; time = 14 days.",
-      "as": "এদিনৰ কাম = ১/২১ + ১/৪২ = ১/১৪; সময় = ১৪ দিন।"
-    }
-  },
-  {
-    "id": "work-wages-004",
-    "q": {
-      "en": "A completes a job in 24 days; B completes the same job in 48 days. If they work together, how many days will the job take?",
-      "as": "A য়ে এটা কাম ২৪ দিনত আৰু B য়ে একেই কাম ৪৮ দিনত সম্পূৰ্ণ কৰে। একেলগে কাম কৰিলে কিমান দিনত সম্পূৰ্ণ হ'ব?"
-    },
-    "options": [
-      {
-        "en": "17",
-        "as": "১৭"
-      },
-      {
-        "en": "15",
-        "as": "১৫"
-      },
       {
         "en": "18",
         "as": "১৮"
       },
       {
-        "en": "16",
-        "as": "১৬"
+        "en": "19",
+        "as": "১৯"
+      },
+      {
+        "en": "17",
+        "as": "১৭"
+      },
+      {
+        "en": "20",
+        "as": "২০"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "One day's work = 1/24 + 1/48 = 0.0625; time = 16 days.",
-      "as": "এদিনৰ কাম = ১/২৪ + ১/৪৮ = ০.০৬২৫; সময় = ১৬ দিন।"
-    }
+      "en": "One day's work = 1/24 + 1/72 = 1/18; time = 18 days.",
+      "as": "এদিনৰ কাম = ১/২৪ + ১/৭২ = ১/১৮; সময় = ১৮ দিন। শুদ্ধ উত্তৰ: ১৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_together"
+    ],
+    "_kind": "work_together",
+    "_args": [
+      24,
+      72
+    ]
   },
   {
-    "id": "work-wages-005",
+    "id": "work-wages-002",
     "q": {
       "en": "A completes a job in 30 days; B completes the same job in 60 days. If they work together, how many days will the job take?",
       "as": "A য়ে এটা কাম ৩০ দিনত আৰু B য়ে একেই কাম ৬০ দিনত সম্পূৰ্ণ কৰে। একেলগে কাম কৰিলে কিমান দিনত সম্পূৰ্ণ হ'ব?"
@@ -131,149 +52,204 @@
         "as": "২২"
       },
       {
-        "en": "18",
-        "as": "১৮"
-      },
-      {
         "en": "20",
         "as": "২০"
+      },
+      {
+        "en": "18",
+        "as": "১৮"
       },
       {
         "en": "24",
         "as": "২৪"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
       "en": "One day's work = 1/30 + 1/60 = 0.05; time = 20 days.",
-      "as": "এদিনৰ কাম = ১/৩০ + ১/৬০ = ০.০৫; সময় = ২০ দিন।"
-    }
+      "as": "এদিনৰ কাম = ১/৩০ + ১/৬০ = ০.০৫; সময় = ২০ দিন। শুদ্ধ উত্তৰ: ২০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_together"
+    ],
+    "_kind": "work_together",
+    "_args": [
+      30,
+      60
+    ]
+  },
+  {
+    "id": "work-wages-003",
+    "q": {
+      "en": "A completes a job in 36 days; B completes the same job in 108 days. If they work together, how many days will the job take?",
+      "as": "A য়ে এটা কাম ৩৬ দিনত আৰু B য়ে একেই কাম ১০৮ দিনত সম্পূৰ্ণ কৰে। একেলগে কাম কৰিলে কিমান দিনত সম্পূৰ্ণ হ'ব?"
+    },
+    "options": [
+      {
+        "en": "29",
+        "as": "২৯"
+      },
+      {
+        "en": "25",
+        "as": "২৫"
+      },
+      {
+        "en": "27",
+        "as": "২৭"
+      },
+      {
+        "en": "31",
+        "as": "৩১"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "One day's work = 1/36 + 1/108 = 1/27; time = 27 days.",
+      "as": "এদিনৰ কাম = ১/৩৬ + ১/১০৮ = ১/২৭; সময় = ২৭ দিন। শুদ্ধ উত্তৰ: ২৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_together"
+    ],
+    "_kind": "work_together",
+    "_args": [
+      36,
+      108
+    ]
+  },
+  {
+    "id": "work-wages-004",
+    "q": {
+      "en": "A completes a job in 40 days; B completes the same job in 120 days. If they work together, how many days will the job take?",
+      "as": "A য়ে এটা কাম ৪০ দিনত আৰু B য়ে একেই কাম ১২০ দিনত সম্পূৰ্ণ কৰে। একেলগে কাম কৰিলে কিমান দিনত সম্পূৰ্ণ হ'ব?"
+    },
+    "options": [
+      {
+        "en": "33",
+        "as": "৩৩"
+      },
+      {
+        "en": "27",
+        "as": "২৭"
+      },
+      {
+        "en": "36",
+        "as": "৩৬"
+      },
+      {
+        "en": "30",
+        "as": "৩০"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "One day's work = 1/40 + 1/120 = 1/30; time = 30 days.",
+      "as": "এদিনৰ কাম = ১/৪০ + ১/১২০ = ১/৩০; সময় = ৩০ দিন। শুদ্ধ উত্তৰ: ৩০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_together"
+    ],
+    "_kind": "work_together",
+    "_args": [
+      40,
+      120
+    ]
+  },
+  {
+    "id": "work-wages-005",
+    "q": {
+      "en": "A completes a job in 45 days; B completes the same job in 90 days. If they work together, how many days will the job take?",
+      "as": "A য়ে এটা কাম ৪৫ দিনত আৰু B য়ে একেই কাম ৯০ দিনত সম্পূৰ্ণ কৰে। একেলগে কাম কৰিলে কিমান দিনত সম্পূৰ্ণ হ'ব?"
+    },
+    "options": [
+      {
+        "en": "33",
+        "as": "৩৩"
+      },
+      {
+        "en": "27",
+        "as": "২৭"
+      },
+      {
+        "en": "30",
+        "as": "৩০"
+      },
+      {
+        "en": "36",
+        "as": "৩৬"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "One day's work = 1/45 + 1/90 = 1/30; time = 30 days.",
+      "as": "এদিনৰ কাম = ১/৪৫ + ১/৯০ = ১/৩০; সময় = ৩০ দিন। শুদ্ধ উত্তৰ: ৩০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_together"
+    ],
+    "_kind": "work_together",
+    "_args": [
+      45,
+      90
+    ]
   },
   {
     "id": "work-wages-006",
     "q": {
-      "en": "A completes a job in 15 days; B completes the same job in 60 days. If they work together, how many days will the job take?",
-      "as": "A য়ে এটা কাম ১৫ দিনত আৰু B য়ে একেই কাম ৬০ দিনত সম্পূৰ্ণ কৰে। একেলগে কাম কৰিলে কিমান দিনত সম্পূৰ্ণ হ'ব?"
+      "en": "A completes a job in 48 days; B completes the same job in 144 days. If they work together, how many days will the job take?",
+      "as": "A য়ে এটা কাম ৪৮ দিনত আৰু B য়ে একেই কাম ১৪৪ দিনত সম্পূৰ্ণ কৰে। একেলগে কাম কৰিলে কিমান দিনত সম্পূৰ্ণ হ'ব?"
     },
     "options": [
       {
-        "en": "13",
-        "as": "১৩"
+        "en": "39",
+        "as": "৩৯"
       },
       {
-        "en": "11",
-        "as": "১১"
+        "en": "33",
+        "as": "৩৩"
       },
       {
-        "en": "14",
-        "as": "১৪"
+        "en": "42",
+        "as": "৪২"
       },
       {
-        "en": "12",
-        "as": "১২"
+        "en": "36",
+        "as": "৩৬"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "One day's work = 1/15 + 1/60 = 1/12; time = 12 days.",
-      "as": "এদিনৰ কাম = ১/১৫ + ১/৬০ = ১/১২; সময় = ১২ দিন।"
-    }
+      "en": "One day's work = 1/48 + 1/144 = 1/36; time = 36 days.",
+      "as": "এদিনৰ কাম = ১/৪৮ + ১/১৪৪ = ১/৩৬; সময় = ৩৬ দিন। শুদ্ধ উত্তৰ: ৩৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_together"
+    ],
+    "_kind": "work_together",
+    "_args": [
+      48,
+      144
+    ]
   },
   {
     "id": "work-wages-007",
     "q": {
-      "en": "A and B together can do a work in 6 days. A alone can do it in 10 days. How long will B alone take?",
-      "as": "A আৰু B একেলগে ৬ দিনত কাম কৰিব পাৰে। A অকলে ১০ দিনত কৰিব পাৰে। B অকলে কিমান দিনত কৰিব?"
-    },
-    "options": [
-      {
-        "en": "15",
-        "as": "১৫"
-      },
-      {
-        "en": "16",
-        "as": "১৬"
-      },
-      {
-        "en": "14",
-        "as": "১৪"
-      },
-      {
-        "en": "17",
-        "as": "১৭"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "B's one day = 1/6 - 1/10 = 1/15; B alone = 15 days.",
-      "as": "B ৰ এদিন = ১/৬ - ১/১০ = ১/১৫; B অকলে = ১৫ দিন।"
-    }
-  },
-  {
-    "id": "work-wages-008",
-    "q": {
-      "en": "A and B together can do a work in 4 days. A alone can do it in 12 days. How long will B alone take?",
-      "as": "A আৰু B একেলগে ৪ দিনত কাম কৰিব পাৰে। A অকলে ১২ দিনত কৰিব পাৰে। B অকলে কিমান দিনত কৰিব?"
-    },
-    "options": [
-      {
-        "en": "7",
-        "as": "৭"
-      },
-      {
-        "en": "6",
-        "as": "৬"
-      },
-      {
-        "en": "5",
-        "as": "৫"
-      },
-      {
-        "en": "8",
-        "as": "৮"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "B's one day = 1/4 - 1/12 = 1/6; B alone = 6 days.",
-      "as": "B ৰ এদিন = ১/৪ - ১/১২ = ১/৬; B অকলে = ৬ দিন।"
-    }
-  },
-  {
-    "id": "work-wages-009",
-    "q": {
-      "en": "A and B together can do a work in 8 days. A alone can do it in 24 days. How long will B alone take?",
-      "as": "A আৰু B একেলগে ৮ দিনত কাম কৰিব পাৰে। A অকলে ২৪ দিনত কৰিব পাৰে। B অকলে কিমান দিনত কৰিব?"
-    },
-    "options": [
-      {
-        "en": "13",
-        "as": "১৩"
-      },
-      {
-        "en": "11",
-        "as": "১১"
-      },
-      {
-        "en": "14",
-        "as": "১৪"
-      },
-      {
-        "en": "12",
-        "as": "১২"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "B's one day = 1/8 - 1/24 = 1/12; B alone = 12 days.",
-      "as": "B ৰ এদিন = ১/৮ - ১/২৪ = ১/১২; B অকলে = ১২ দিন।"
-    }
-  },
-  {
-    "id": "work-wages-010",
-    "q": {
-      "en": "A and B together can do a work in 6 days. A alone can do it in 8 days. How long will B alone take?",
-      "as": "A আৰু B একেলগে ৬ দিনত কাম কৰিব পাৰে। A অকলে ৮ দিনত কৰিব পাৰে। B অকলে কিমান দিনত কৰিব?"
+      "en": "A and B together can do a work in 8 days. A alone can do it in 12 days. How long will B alone take?",
+      "as": "A আৰু B একেলগে ৮ দিনত কাম কৰিব পাৰে। A অকলে ১২ দিনত কৰিব পাৰে। B অকলে কিমান দিনত কৰিব?"
     },
     "options": [
       {
@@ -295,12 +271,23 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "B's one day = 1/6 - 1/8 = 1/24; B alone = 24 days.",
-      "as": "B ৰ এদিন = ১/৬ - ১/৮ = ১/২৪; B অকলে = ২৪ দিন।"
-    }
+      "en": "B's one day = 1/8 - 1/12 = 1/24; B alone = 24 days.",
+      "as": "B ৰ এদিন = ১/৮ - ১/১২ = ১/২৪; B অকলে = ২৪ দিন। শুদ্ধ উত্তৰ: ২৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_alone"
+    ],
+    "_kind": "work_alone",
+    "_args": [
+      8,
+      12
+    ]
   },
   {
-    "id": "work-wages-011",
+    "id": "work-wages-008",
     "q": {
       "en": "A and B together can do a work in 10 days. A alone can do it in 15 days. How long will B alone take?",
       "as": "A আৰু B একেলগে ১০ দিনত কাম কৰিব পাৰে। A অকলে ১৫ দিনত কৰিব পাৰে। B অকলে কিমান দিনত কৰিব?"
@@ -326,173 +313,198 @@
     "correct": 1,
     "explanation": {
       "en": "B's one day = 1/10 - 1/15 = 1/30; B alone = 30 days.",
-      "as": "B ৰ এদিন = ১/১০ - ১/১৫ = ১/৩০; B অকলে = ৩০ দিন।"
-    }
-  },
-  {
-    "id": "work-wages-012",
-    "q": {
-      "en": "A and B together can do a work in 5 days. A alone can do it in 30 days. How long will B alone take?",
-      "as": "A আৰু B একেলগে ৫ দিনত কাম কৰিব পাৰে। A অকলে ৩০ দিনত কৰিব পাৰে। B অকলে কিমান দিনত কৰিব?"
+      "as": "B ৰ এদিন = ১/১০ - ১/১৫ = ১/৩০; B অকলে = ৩০ দিন। শুদ্ধ উত্তৰ: ৩০।"
     },
-    "options": [
-      {
-        "en": "7",
-        "as": "৭"
-      },
-      {
-        "en": "5",
-        "as": "৫"
-      },
-      {
-        "en": "6",
-        "as": "৬"
-      },
-      {
-        "en": "8",
-        "as": "৮"
-      }
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_alone"
     ],
-    "correct": 2,
-    "explanation": {
-      "en": "B's one day = 1/5 - 1/30 = 1/6; B alone = 6 days.",
-      "as": "B ৰ এদিন = ১/৫ - ১/৩০ = ১/৬; B অকলে = ৬ দিন।"
-    }
+    "_kind": "work_alone",
+    "_args": [
+      10,
+      15
+    ]
   },
   {
-    "id": "work-wages-013",
+    "id": "work-wages-009",
     "q": {
-      "en": "A, B and C can do a work in 14, 21 and 42 days respectively. Working together, in how many days will they finish it?",
-      "as": "A, B আৰু C য়ে ক্ৰমে ১৪, ২১ আৰু ৪২ দিনত এটা কাম কৰিব পাৰে। একেলগে কিমান দিনত শেষ কৰিব?"
+      "en": "A and B together can do a work in 12 days. A alone can do it in 20 days. How long will B alone take?",
+      "as": "A আৰু B একেলগে ১২ দিনত কাম কৰিব পাৰে। A অকলে ২০ দিনত কৰিব পাৰে। B অকলে কিমান দিনত কৰিব?"
     },
     "options": [
       {
-        "en": "8",
-        "as": "৮"
+        "en": "33",
+        "as": "৩৩"
       },
       {
-        "en": "7",
-        "as": "৭"
+        "en": "27",
+        "as": "২৭"
       },
       {
-        "en": "6",
-        "as": "৬"
+        "en": "36",
+        "as": "৩৬"
       },
       {
-        "en": "9",
-        "as": "৯"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "One day's work = 1/14 + 1/21 + 1/42; time = 7 days.",
-      "as": "এদিনৰ কাম = ১/১৪ + ১/২১ + ১/৪২; সময় = ৭ দিন।"
-    }
-  },
-  {
-    "id": "work-wages-014",
-    "q": {
-      "en": "A, B and C can do a work in 12, 18 and 36 days respectively. Working together, in how many days will they finish it?",
-      "as": "A, B আৰু C য়ে ক্ৰমে ১২, ১৮ আৰু ৩৬ দিনত এটা কাম কৰিব পাৰে। একেলগে কিমান দিনত শেষ কৰিব?"
-    },
-    "options": [
-      {
-        "en": "7",
-        "as": "৭"
-      },
-      {
-        "en": "5",
-        "as": "৫"
-      },
-      {
-        "en": "6",
-        "as": "৬"
-      },
-      {
-        "en": "8",
-        "as": "৮"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "One day's work = 1/12 + 1/18 + 1/36; time = 6 days.",
-      "as": "এদিনৰ কাম = ১/১২ + ১/১৮ + ১/৩৬; সময় = ৬ দিন।"
-    }
-  },
-  {
-    "id": "work-wages-015",
-    "q": {
-      "en": "A, B and C can do a work in 16, 24 and 48 days respectively. Working together, in how many days will they finish it?",
-      "as": "A, B আৰু C য়ে ক্ৰমে ১৬, ২৪ আৰু ৪৮ দিনত এটা কাম কৰিব পাৰে। একেলগে কিমান দিনত শেষ কৰিব?"
-    },
-    "options": [
-      {
-        "en": "9",
-        "as": "৯"
-      },
-      {
-        "en": "7",
-        "as": "৭"
-      },
-      {
-        "en": "10",
-        "as": "১০"
-      },
-      {
-        "en": "8",
-        "as": "৮"
+        "en": "30",
+        "as": "৩০"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "One day's work = 1/16 + 1/24 + 1/48; time = 8 days.",
-      "as": "এদিনৰ কাম = ১/১৬ + ১/২৪ + ১/৪৮; সময় = ৮ দিন।"
-    }
+      "en": "B's one day = 1/12 - 1/20 = 1/30; B alone = 30 days.",
+      "as": "B ৰ এদিন = ১/১২ - ১/২০ = ১/৩০; B অকলে = ৩০ দিন। শুদ্ধ উত্তৰ: ৩০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_alone"
+    ],
+    "_kind": "work_alone",
+    "_args": [
+      12,
+      20
+    ]
   },
   {
-    "id": "work-wages-016",
+    "id": "work-wages-010",
     "q": {
-      "en": "A, B and C can do a work in 12, 24 and 24 days respectively. Working together, in how many days will they finish it?",
-      "as": "A, B আৰু C য়ে ক্ৰমে ১২, ২৪ আৰু ২৪ দিনত এটা কাম কৰিব পাৰে। একেলগে কিমান দিনত শেষ কৰিব?"
+      "en": "A and B together can do a work in 9 days. A alone can do it in 12 days. How long will B alone take?",
+      "as": "A আৰু B একেলগে ৯ দিনত কাম কৰিব পাৰে। A অকলে ১২ দিনত কৰিব পাৰে। B অকলে কিমান দিনত কৰিব?"
     },
     "options": [
       {
-        "en": "6",
-        "as": "৬"
+        "en": "36",
+        "as": "৩৬"
       },
       {
-        "en": "7",
-        "as": "৭"
+        "en": "39",
+        "as": "৩৯"
       },
       {
-        "en": "5",
-        "as": "৫"
+        "en": "33",
+        "as": "৩৩"
       },
       {
-        "en": "8",
-        "as": "৮"
+        "en": "42",
+        "as": "৪২"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "One day's work = 1/12 + 1/24 + 1/24; time = 6 days.",
-      "as": "এদিনৰ কাম = ১/১২ + ১/২৪ + ১/২৪; সময় = ৬ দিন।"
-    }
+      "en": "B's one day = 1/9 - 1/12 = 1/36; B alone = 36 days.",
+      "as": "B ৰ এদিন = ১/৯ - ১/১২ = ১/৩৬; B অকলে = ৩৬ দিন। শুদ্ধ উত্তৰ: ৩৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_alone"
+    ],
+    "_kind": "work_alone",
+    "_args": [
+      9,
+      12
+    ]
   },
   {
-    "id": "work-wages-017",
+    "id": "work-wages-011",
     "q": {
-      "en": "A, B and C can do a work in 18, 36 and 36 days respectively. Working together, in how many days will they finish it?",
-      "as": "A, B আৰু C য়ে ক্ৰমে ১৮, ৩৬ আৰু ৩৬ দিনত এটা কাম কৰিব পাৰে। একেলগে কিমান দিনত শেষ কৰিব?"
+      "en": "A and B together can do a work in 15 days. A alone can do it in 20 days. How long will B alone take?",
+      "as": "A আৰু B একেলগে ১৫ দিনত কাম কৰিব পাৰে। A অকলে ২০ দিনত কৰিব পাৰে। B অকলে কিমান দিনত কৰিব?"
     },
     "options": [
       {
-        "en": "9",
-        "as": "৯"
+        "en": "66",
+        "as": "৬৬"
       },
+      {
+        "en": "60",
+        "as": "৬০"
+      },
+      {
+        "en": "54",
+        "as": "৫৪"
+      },
+      {
+        "en": "72",
+        "as": "৭২"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "B's one day = 1/15 - 1/20 = 1/60; B alone = 60 days.",
+      "as": "B ৰ এদিন = ১/১৫ - ১/২০ = ১/৬০; B অকলে = ৬০ দিন। শুদ্ধ উত্তৰ: ৬০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_alone"
+    ],
+    "_kind": "work_alone",
+    "_args": [
+      15,
+      20
+    ]
+  },
+  {
+    "id": "work-wages-012",
+    "q": {
+      "en": "A and B together can do a work in 18 days. A alone can do it in 24 days. How long will B alone take?",
+      "as": "A আৰু B একেলগে ১৮ দিনত কাম কৰিব পাৰে। A অকলে ২৪ দিনত কৰিব পাৰে। B অকলে কিমান দিনত কৰিব?"
+    },
+    "options": [
+      {
+        "en": "79",
+        "as": "৭৯"
+      },
+      {
+        "en": "65",
+        "as": "৬৫"
+      },
+      {
+        "en": "72",
+        "as": "৭২"
+      },
+      {
+        "en": "86",
+        "as": "৮৬"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "B's one day = 1/18 - 1/24 = 1/72; B alone = 72 days.",
+      "as": "B ৰ এদিন = ১/১৮ - ১/২৪ = ১/৭২; B অকলে = ৭২ দিন। শুদ্ধ উত্তৰ: ৭২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_alone"
+    ],
+    "_kind": "work_alone",
+    "_args": [
+      18,
+      24
+    ]
+  },
+  {
+    "id": "work-wages-013",
+    "q": {
+      "en": "A, B and C can do a work in 18, 27 and 54 days respectively. Working together, in how many days will they finish it?",
+      "as": "A, B আৰু C য়ে ক্ৰমে ১৮, ২৭ আৰু ৫৪ দিনত এটা কাম কৰিব পাৰে। একেলগে কিমান দিনত শেষ কৰিব?"
+    },
+    "options": [
       {
         "en": "10",
         "as": "১০"
+      },
+      {
+        "en": "9",
+        "as": "৯"
       },
       {
         "en": "8",
@@ -503,26 +515,122 @@
         "as": "১১"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "One day's work = 1/18 + 1/36 + 1/36; time = 9 days.",
-      "as": "এদিনৰ কাম = ১/১৮ + ১/৩৬ + ১/৩৬; সময় = ৯ দিন।"
-    }
+      "en": "One day's work = 1/18 + 1/27 + 1/54; time = 9 days.",
+      "as": "এদিনৰ কাম = ১/১৮ + ১/২৭ + ১/৫৪; সময় = ৯ দিন। শুদ্ধ উত্তৰ: ৯।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_three"
+    ],
+    "_kind": "work_three",
+    "_args": [
+      18,
+      27,
+      54
+    ]
   },
   {
-    "id": "work-wages-018",
+    "id": "work-wages-014",
+    "q": {
+      "en": "A, B and C can do a work in 22, 33 and 66 days respectively. Working together, in how many days will they finish it?",
+      "as": "A, B আৰু C য়ে ক্ৰমে ২২, ৩৩ আৰু ৬৬ দিনত এটা কাম কৰিব পাৰে। একেলগে কিমান দিনত শেষ কৰিব?"
+    },
+    "options": [
+      {
+        "en": "12",
+        "as": "১২"
+      },
+      {
+        "en": "10",
+        "as": "১০"
+      },
+      {
+        "en": "11",
+        "as": "১১"
+      },
+      {
+        "en": "13",
+        "as": "১৩"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "One day's work = 1/22 + 1/33 + 1/66; time = 11 days.",
+      "as": "এদিনৰ কাম = ১/২২ + ১/৩৩ + ১/৬৬; সময় = ১১ দিন। শুদ্ধ উত্তৰ: ১১।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_three"
+    ],
+    "_kind": "work_three",
+    "_args": [
+      22,
+      33,
+      66
+    ]
+  },
+  {
+    "id": "work-wages-015",
+    "q": {
+      "en": "A, B and C can do a work in 24, 36 and 72 days respectively. Working together, in how many days will they finish it?",
+      "as": "A, B আৰু C য়ে ক্ৰমে ২৪, ৩৬ আৰু ৭২ দিনত এটা কাম কৰিব পাৰে। একেলগে কিমান দিনত শেষ কৰিব?"
+    },
+    "options": [
+      {
+        "en": "13",
+        "as": "১৩"
+      },
+      {
+        "en": "11",
+        "as": "১১"
+      },
+      {
+        "en": "14",
+        "as": "১৪"
+      },
+      {
+        "en": "12",
+        "as": "১২"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "One day's work = 1/24 + 1/36 + 1/72; time = 12 days.",
+      "as": "এদিনৰ কাম = ১/২৪ + ১/৩৬ + ১/৭২; সময় = ১২ দিন। শুদ্ধ উত্তৰ: ১২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_three"
+    ],
+    "_kind": "work_three",
+    "_args": [
+      24,
+      36,
+      72
+    ]
+  },
+  {
+    "id": "work-wages-016",
     "q": {
       "en": "A, B and C can do a work in 15, 30 and 30 days respectively. Working together, in how many days will they finish it?",
       "as": "A, B আৰু C য়ে ক্ৰমে ১৫, ৩০ আৰু ৩০ দিনত এটা কাম কৰিব পাৰে। একেলগে কিমান দিনত শেষ কৰিব?"
     },
     "options": [
       {
-        "en": "8.5",
-        "as": "৮.৫"
-      },
-      {
         "en": "7.5",
         "as": "৭.৫"
+      },
+      {
+        "en": "8.5",
+        "as": "৮.৫"
       },
       {
         "en": "6.5",
@@ -533,977 +641,197 @@
         "as": "৯.৫"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
       "en": "One day's work = 1/15 + 1/30 + 1/30; time = 7.5 days.",
-      "as": "এদিনৰ কাম = ১/১৫ + ১/৩০ + ১/৩০; সময় = ৭.৫ দিন।"
-    }
+      "as": "এদিনৰ কাম = ১/১৫ + ১/৩০ + ১/৩০; সময় = ৭.৫ দিন। শুদ্ধ উত্তৰ: ৭.৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_three"
+    ],
+    "_kind": "work_three",
+    "_args": [
+      15,
+      30,
+      30
+    ]
+  },
+  {
+    "id": "work-wages-017",
+    "q": {
+      "en": "A, B and C can do a work in 28, 42 and 84 days respectively. Working together, in how many days will they finish it?",
+      "as": "A, B আৰু C য়ে ক্ৰমে ২৮, ৪২ আৰু ৮৪ দিনত এটা কাম কৰিব পাৰে। একেলগে কিমান দিনত শেষ কৰিব?"
+    },
+    "options": [
+      {
+        "en": "14",
+        "as": "১৪"
+      },
+      {
+        "en": "15",
+        "as": "১৫"
+      },
+      {
+        "en": "13",
+        "as": "১৩"
+      },
+      {
+        "en": "16",
+        "as": "১৬"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "One day's work = 1/28 + 1/42 + 1/84; time = 14 days.",
+      "as": "এদিনৰ কাম = ১/২৮ + ১/৪২ + ১/৮৪; সময় = ১৪ দিন। শুদ্ধ উত্তৰ: ১৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_three"
+    ],
+    "_kind": "work_three",
+    "_args": [
+      28,
+      42,
+      84
+    ]
+  },
+  {
+    "id": "work-wages-018",
+    "q": {
+      "en": "A, B and C can do a work in 30, 45 and 90 days respectively. Working together, in how many days will they finish it?",
+      "as": "A, B আৰু C য়ে ক্ৰমে ৩০, ৪৫ আৰু ৯০ দিনত এটা কাম কৰিব পাৰে। একেলগে কিমান দিনত শেষ কৰিব?"
+    },
+    "options": [
+      {
+        "en": "16",
+        "as": "১৬"
+      },
+      {
+        "en": "15",
+        "as": "১৫"
+      },
+      {
+        "en": "14",
+        "as": "১৪"
+      },
+      {
+        "en": "17",
+        "as": "১৭"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "One day's work = 1/30 + 1/45 + 1/90; time = 15 days.",
+      "as": "এদিনৰ কাম = ১/৩০ + ১/৪৫ + ১/৯০; সময় = ১৫ দিন। শুদ্ধ উত্তৰ: ১৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_three"
+    ],
+    "_kind": "work_three",
+    "_args": [
+      30,
+      45,
+      90
+    ]
   },
   {
     "id": "work-wages-019",
     "q": {
-      "en": "A can do a work in 10 days. He works for 4 days and leaves. B alone can do the work in 15 days. In how many days will B finish the remaining work?",
-      "as": "A য়ে ১০ দিনত কাম কৰিব পাৰে। ৪ দিন কাম কৰি তেওঁ যায়। B অকলে ১৫ দিনত কাম কৰিব পাৰে। বাকী কাম B য়ে কিমান দিনত শেষ কৰিব?"
+      "en": "A can do a work in 18 days. He works for 6 days and leaves. B alone can do the work in 24 days. In how many days will B finish the remaining work?",
+      "as": "A য়ে ১৮ দিনত কাম কৰিব পাৰে। ৬ দিন কাম কৰি তেওঁ যায়। B অকলে ২৪ দিনত কাম কৰিব পাৰে। বাকী কাম B য়ে কিমান দিনত শেষ কৰিব?"
     },
     "options": [
       {
-        "en": "10",
-        "as": "১০"
+        "en": "17",
+        "as": "১৭"
       },
       {
-        "en": "8",
-        "as": "৮"
+        "en": "15",
+        "as": "১৫"
       },
       {
-        "en": "9",
-        "as": "৯"
+        "en": "16",
+        "as": "১৬"
       },
       {
-        "en": "11",
-        "as": "১১"
+        "en": "18",
+        "as": "১৮"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Work done = 4/10; remaining = 1 - 4/10; B's time = 15 x (1 - 4/10) = 9 days.",
-      "as": "কাম = ৪/১০; বাকী = ১ - ৪/১০; B ৰ সময় = ১৫ x (১ - ৪/১০) = ৯ দিন।"
-    }
+      "en": "Work done = 6/18; remaining = 1 - 6/18; B's time = 24 x (1 - 6/18) = 16 days.",
+      "as": "কাম = ৬/১৮; বাকী = ১ - ৬/১৮; B ৰ সময় = ২৪ x (১ - ৬/১৮) = ১৬ দিন। শুদ্ধ উত্তৰ: ১৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_days_remaining"
+    ],
+    "_kind": "work_days_remaining",
+    "_args": [
+      18,
+      6,
+      24
+    ]
   },
   {
     "id": "work-wages-020",
     "q": {
-      "en": "A can do a work in 12 days. He works for 3 days and leaves. B alone can do the work in 18 days. In how many days will B finish the remaining work?",
-      "as": "A য়ে ১২ দিনত কাম কৰিব পাৰে। ৩ দিন কাম কৰি তেওঁ যায়। B অকলে ১৮ দিনত কাম কৰিব পাৰে। বাকী কাম B য়ে কিমান দিনত শেষ কৰিব?"
+      "en": "A can do a work in 24 days. He works for 8 days and leaves. B alone can do the work in 36 days. In how many days will B finish the remaining work?",
+      "as": "A য়ে ২৪ দিনত কাম কৰিব পাৰে। ৮ দিন কাম কৰি তেওঁ যায়। B অকলে ৩৬ দিনত কাম কৰিব পাৰে। বাকী কাম B য়ে কিমান দিনত শেষ কৰিব?"
     },
     "options": [
       {
-        "en": "14.85",
-        "as": "১৪.৮৫"
+        "en": "26",
+        "as": "২৬"
       },
       {
-        "en": "12.15",
-        "as": "১২.১৫"
+        "en": "22",
+        "as": "২২"
       },
       {
-        "en": "16.2",
-        "as": "১৬.২"
+        "en": "28",
+        "as": "২৮"
       },
       {
-        "en": "13.5",
-        "as": "১৩.৫"
+        "en": "24",
+        "as": "২৪"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Work done = 3/12; remaining = 1 - 3/12; B's time = 18 x (1 - 3/12) = 13.5 days.",
-      "as": "কাম = ৩/১২; বাকী = ১ - ৩/১২; B ৰ সময় = ১৮ x (১ - ৩/১২) = ১৩.৫ দিন।"
-    }
+      "en": "Work done = 8/24; remaining = 1 - 8/24; B's time = 36 x (1 - 8/24) = 24 days.",
+      "as": "কাম = ৮/২৪; বাকী = ১ - ৮/২৪; B ৰ সময় = ৩৬ x (১ - ৮/২৪) = ২৪ দিন। শুদ্ধ উত্তৰ: ২৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_days_remaining"
+    ],
+    "_kind": "work_days_remaining",
+    "_args": [
+      24,
+      8,
+      36
+    ]
   },
   {
     "id": "work-wages-021",
     "q": {
-      "en": "A can do a work in 15 days. He works for 5 days and leaves. B alone can do the work in 10 days. In how many days will B finish the remaining work?",
-      "as": "A য়ে ১৫ দিনত কাম কৰিব পাৰে। ৫ দিন কাম কৰি তেওঁ যায়। B অকলে ১০ দিনত কাম কৰিব পাৰে। বাকী কাম B য়ে কিমান দিনত শেষ কৰিব?"
-    },
-    "options": [
-      {
-        "en": "23/3",
-        "as": "২৩/৩"
-      },
-      {
-        "en": "17/3",
-        "as": "১৭/৩"
-      },
-      {
-        "en": "20/3",
-        "as": "২০/৩"
-      },
-      {
-        "en": "26/3",
-        "as": "২৬/৩"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Work done = 5/15; remaining = 1 - 5/15; B's time = 10 x (1 - 5/15) = 20/3 days.",
-      "as": "কাম = ৫/১৫; বাকী = ১ - ৫/১৫; B ৰ সময় = ১০ x (১ - ৫/১৫) = ২০/৩ দিন।"
-    }
-  },
-  {
-    "id": "work-wages-022",
-    "q": {
-      "en": "A can do a work in 20 days. He works for 4 days and leaves. B alone can do the work in 30 days. In how many days will B finish the remaining work?",
-      "as": "A য়ে ২০ দিনত কাম কৰিব পাৰে। ৪ দিন কাম কৰি তেওঁ যায়। B অকলে ৩০ দিনত কাম কৰিব পাৰে। বাকী কাম B য়ে কিমান দিনত শেষ কৰিব?"
-    },
-    "options": [
-      {
-        "en": "26",
-        "as": "২৬"
-      },
-      {
-        "en": "22",
-        "as": "২২"
-      },
-      {
-        "en": "28",
-        "as": "২৮"
-      },
-      {
-        "en": "24",
-        "as": "২৪"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Work done = 4/20; remaining = 1 - 4/20; B's time = 30 x (1 - 4/20) = 24 days.",
-      "as": "কাম = ৪/২০; বাকী = ১ - ৪/২০; B ৰ সময় = ৩০ x (১ - ৪/২০) = ২৪ দিন।"
-    }
-  },
-  {
-    "id": "work-wages-023",
-    "q": {
-      "en": "A can do a work in 24 days. He works for 6 days and leaves. B alone can do the work in 36 days. In how many days will B finish the remaining work?",
-      "as": "A য়ে ২৪ দিনত কাম কৰিব পাৰে। ৬ দিন কাম কৰি তেওঁ যায়। B অকলে ৩৬ দিনত কাম কৰিব পাৰে। বাকী কাম B য়ে কিমান দিনত শেষ কৰিব?"
-    },
-    "options": [
-      {
-        "en": "27",
-        "as": "২৭"
-      },
-      {
-        "en": "29",
-        "as": "২৯"
-      },
-      {
-        "en": "25",
-        "as": "২৫"
-      },
-      {
-        "en": "31",
-        "as": "৩১"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Work done = 6/24; remaining = 1 - 6/24; B's time = 36 x (1 - 6/24) = 27 days.",
-      "as": "কাম = ৬/২৪; বাকী = ১ - ৬/২৪; B ৰ সময় = ৩৬ x (১ - ৬/২৪) = ২৭ দিন।"
-    }
-  },
-  {
-    "id": "work-wages-024",
-    "q": {
-      "en": "A can do a work in 30 days. He works for 10 days and leaves. B alone can do the work in 20 days. In how many days will B finish the remaining work?",
-      "as": "A য়ে ৩০ দিনত কাম কৰিব পাৰে। ১০ দিন কাম কৰি তেওঁ যায়। B অকলে ২০ দিনত কাম কৰিব পাৰে। বাকী কাম B য়ে কিমান দিনত শেষ কৰিব?"
-    },
-    "options": [
-      {
-        "en": "44/3",
-        "as": "৪৪/৩"
-      },
-      {
-        "en": "40/3",
-        "as": "৪০/৩"
-      },
-      {
-        "en": "12",
-        "as": "১২"
-      },
-      {
-        "en": "16",
-        "as": "১৬"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Work done = 10/30; remaining = 1 - 10/30; B's time = 20 x (1 - 10/30) = 40/3 days.",
-      "as": "কাম = ১০/৩০; বাকী = ১ - ১০/৩০; B ৰ সময় = ২০ x (১ - ১০/৩০) = ৪০/৩ দিন।"
-    }
-  },
-  {
-    "id": "work-wages-025",
-    "q": {
-      "en": "A is 25% more efficient than B. A alone takes 12 days. How long will B alone take?",
-      "as": "A, B তকৈ ২৫% বেছি দক্ষ। A অকলে ১২ দিন লয়। B অকলে কিমান দিন ল'ব?"
-    },
-    "options": [
-      {
-        "en": "16",
-        "as": "১৬"
-      },
-      {
-        "en": "14",
-        "as": "১৪"
-      },
-      {
-        "en": "17",
-        "as": "১৭"
-      },
-      {
-        "en": "15",
-        "as": "১৫"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "B's time = 12 x (100 + 25) / 100 = 15 days.",
-      "as": "B ৰ সময় = ১২ x (১০০ + ২৫) / ১০০ = ১৫ দিন।"
-    }
-  },
-  {
-    "id": "work-wages-026",
-    "q": {
-      "en": "A is 50% more efficient than B. A alone takes 10 days. How long will B alone take?",
-      "as": "A, B তকৈ ৫০% বেছি দক্ষ। A অকলে ১০ দিন লয়। B অকলে কিমান দিন ল'ব?"
-    },
-    "options": [
-      {
-        "en": "15",
-        "as": "১৫"
-      },
-      {
-        "en": "16",
-        "as": "১৬"
-      },
-      {
-        "en": "14",
-        "as": "১৪"
-      },
-      {
-        "en": "17",
-        "as": "১৭"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "B's time = 10 x (100 + 50) / 100 = 15 days.",
-      "as": "B ৰ সময় = ১০ x (১০০ + ৫০) / ১০০ = ১৫ দিন।"
-    }
-  },
-  {
-    "id": "work-wages-027",
-    "q": {
-      "en": "A is 20% more efficient than B. A alone takes 15 days. How long will B alone take?",
-      "as": "A, B তকৈ ২০% বেছি দক্ষ। A অকলে ১৫ দিন লয়। B অকলে কিমান দিন ল'ব?"
-    },
-    "options": [
-      {
-        "en": "19",
-        "as": "১৯"
-      },
-      {
-        "en": "18",
-        "as": "১৮"
-      },
-      {
-        "en": "17",
-        "as": "১৭"
-      },
-      {
-        "en": "20",
-        "as": "২০"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "B's time = 15 x (100 + 20) / 100 = 18 days.",
-      "as": "B ৰ সময় = ১৫ x (১০০ + ২০) / ১০০ = ১৮ দিন।"
-    }
-  },
-  {
-    "id": "work-wages-028",
-    "q": {
-      "en": "A is 100% more efficient than B. A alone takes 6 days. How long will B alone take?",
-      "as": "A, B তকৈ ১০০% বেছি দক্ষ। A অকলে ৬ দিন লয়। B অকলে কিমান দিন ল'ব?"
-    },
-    "options": [
-      {
-        "en": "13",
-        "as": "১৩"
-      },
-      {
-        "en": "11",
-        "as": "১১"
-      },
-      {
-        "en": "12",
-        "as": "১২"
-      },
-      {
-        "en": "14",
-        "as": "১৪"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "B's time = 6 x (100 + 100) / 100 = 12 days.",
-      "as": "B ৰ সময় = ৬ x (১০০ + ১০০) / ১০০ = ১২ দিন।"
-    }
-  },
-  {
-    "id": "work-wages-029",
-    "q": {
-      "en": "A is 200% more efficient than B. A alone takes 5 days. How long will B alone take?",
-      "as": "A, B তকৈ ২০০% বেছি দক্ষ। A অকলে ৫ দিন লয়। B অকলে কিমান দিন ল'ব?"
-    },
-    "options": [
-      {
-        "en": "16",
-        "as": "১৬"
-      },
-      {
-        "en": "15",
-        "as": "১৫"
-      },
-      {
-        "en": "14",
-        "as": "১৪"
-      },
-      {
-        "en": "17",
-        "as": "১৭"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "B's time = 5 x (100 + 200) / 100 = 15 days.",
-      "as": "B ৰ সময় = ৫ x (১০০ + ২০০) / ১০০ = ১৫ দিন।"
-    }
-  },
-  {
-    "id": "work-wages-030",
-    "q": {
-      "en": "A is 50% more efficient than B. A alone takes 8 days. How long will B alone take?",
-      "as": "A, B তকৈ ৫০% বেছি দক্ষ। A অকলে ৮ দিন লয়। B অকলে কিমান দিন ল'ব?"
-    },
-    "options": [
-      {
-        "en": "13",
-        "as": "১৩"
-      },
-      {
-        "en": "11",
-        "as": "১১"
-      },
-      {
-        "en": "12",
-        "as": "১২"
-      },
-      {
-        "en": "14",
-        "as": "১৪"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "B's time = 8 x (100 + 50) / 100 = 12 days.",
-      "as": "B ৰ সময় = ৮ x (১০০ + ৫০) / ১০০ = ১২ দিন।"
-    }
-  },
-  {
-    "id": "work-wages-031",
-    "q": {
-      "en": "A and B can do a work in 10 and 15 days. They work together and receive Rs 5000. Find A's share.",
-      "as": "A আৰু B য়ে ১০ আৰু ১৫ দিনত কাম কৰিব পাৰে। একেলগে কাম কৰি ৫০০০ টকা পায়। A ৰ অংশ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 3300",
-        "as": "Rs ৩৩০০"
-      },
-      {
-        "en": "Rs 2700",
-        "as": "Rs ২৭০০"
-      },
-      {
-        "en": "Rs 3600",
-        "as": "Rs ৩৬০০"
-      },
-      {
-        "en": "Rs 3000",
-        "as": "Rs ৩০০০"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Work ratio = 1/10 : 1/15 = 15 : 10; A's share = (15 / 25) x 5000 = Rs 3000.",
-      "as": "কামৰ অনুপাত = ১/১০ : ১/১৫ = ১৫ : ১০; A ৰ অংশ = (১৫ / ২৫) x ৫০০০ = ৩০০০ টকা।"
-    }
-  },
-  {
-    "id": "work-wages-032",
-    "q": {
-      "en": "A and B can do a work in 12 and 18 days. They work together and receive Rs 6000. Find A's share.",
-      "as": "A আৰু B য়ে ১২ আৰু ১৮ দিনত কাম কৰিব পাৰে। একেলগে কাম কৰি ৬০০০ টকা পায়। A ৰ অংশ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 3600",
-        "as": "Rs ৩৬০০"
-      },
-      {
-        "en": "Rs 3960",
-        "as": "Rs ৩৯৬০"
-      },
-      {
-        "en": "Rs 3240",
-        "as": "Rs ৩২৪০"
-      },
-      {
-        "en": "Rs 4320",
-        "as": "Rs ৪৩২০"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Work ratio = 1/12 : 1/18 = 18 : 12; A's share = (18 / 30) x 6000 = Rs 3600.",
-      "as": "কামৰ অনুপাত = ১/১২ : ১/১৮ = ১৮ : ১২; A ৰ অংশ = (১৮ / ৩০) x ৬০০০ = ৩৬০০ টকা।"
-    }
-  },
-  {
-    "id": "work-wages-033",
-    "q": {
-      "en": "A and B can do a work in 8 and 12 days. They work together and receive Rs 4000. Find A's share.",
-      "as": "A আৰু B য়ে ৮ আৰু ১২ দিনত কাম কৰিব পাৰে। একেলগে কাম কৰি ৪০০০ টকা পায়। A ৰ অংশ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 2400",
-        "as": "Rs ২৪০০"
-      },
-      {
-        "en": "Rs 2640",
-        "as": "Rs ২৬৪০"
-      },
-      {
-        "en": "Rs 2160",
-        "as": "Rs ২১৬০"
-      },
-      {
-        "en": "Rs 2880",
-        "as": "Rs ২৮৮০"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Work ratio = 1/8 : 1/12 = 12 : 8; A's share = (12 / 20) x 4000 = Rs 2400.",
-      "as": "কামৰ অনুপাত = ১/৮ : ১/১২ = ১২ : ৮; A ৰ অংশ = (১২ / ২০) x ৪০০০ = ২৪০০ টকা।"
-    }
-  },
-  {
-    "id": "work-wages-034",
-    "q": {
-      "en": "A and B can do a work in 15 and 20 days. They work together and receive Rs 7000. Find A's share.",
-      "as": "A আৰু B য়ে ১৫ আৰু ২০ দিনত কাম কৰিব পাৰে। একেলগে কাম কৰি ৭০০০ টকা পায়। A ৰ অংশ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 4400",
-        "as": "Rs ৪৪০০"
-      },
-      {
-        "en": "Rs 4000",
-        "as": "Rs ৪০০০"
-      },
-      {
-        "en": "Rs 3600",
-        "as": "Rs ৩৬০০"
-      },
-      {
-        "en": "Rs 4800",
-        "as": "Rs ৪৮০০"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Work ratio = 1/15 : 1/20 = 20 : 15; A's share = (20 / 35) x 7000 = Rs 4000.",
-      "as": "কামৰ অনুপাত = ১/১৫ : ১/২০ = ২০ : ১৫; A ৰ অংশ = (২০ / ৩৫) x ৭০০০ = ৪০০০ টকা।"
-    }
-  },
-  {
-    "id": "work-wages-035",
-    "q": {
-      "en": "A and B can do a work in 6 and 9 days. They work together and receive Rs 3000. Find A's share.",
-      "as": "A আৰু B য়ে ৬ আৰু ৯ দিনত কাম কৰিব পাৰে। একেলগে কাম কৰি ৩০০০ টকা পায়। A ৰ অংশ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 1980",
-        "as": "Rs ১৯৮০"
-      },
-      {
-        "en": "Rs 1620",
-        "as": "Rs ১৬২০"
-      },
-      {
-        "en": "Rs 1800",
-        "as": "Rs ১৮০০"
-      },
-      {
-        "en": "Rs 2160",
-        "as": "Rs ২১৬০"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Work ratio = 1/6 : 1/9 = 9 : 6; A's share = (9 / 15) x 3000 = Rs 1800.",
-      "as": "কামৰ অনুপাত = ১/৬ : ১/৯ = ৯ : ৬; A ৰ অংশ = (৯ / ১৫) x ৩০০০ = ১৮০০ টকা।"
-    }
-  },
-  {
-    "id": "work-wages-036",
-    "q": {
-      "en": "A and B can do a work in 20 and 30 days. They work together and receive Rs 10000. Find A's share.",
-      "as": "A আৰু B য়ে ২০ আৰু ৩০ দিনত কাম কৰিব পাৰে। একেলগে কাম কৰি ১০০০০ টকা পায়। A ৰ অংশ নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 6600",
-        "as": "Rs ৬৬০০"
-      },
-      {
-        "en": "Rs 5400",
-        "as": "Rs ৫৪০০"
-      },
-      {
-        "en": "Rs 7200",
-        "as": "Rs ৭২০০"
-      },
-      {
-        "en": "Rs 6000",
-        "as": "Rs ৬০০০"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Work ratio = 1/20 : 1/30 = 30 : 20; A's share = (30 / 50) x 10000 = Rs 6000.",
-      "as": "কামৰ অনুপাত = ১/২০ : ১/৩০ = ৩০ : ২০; A ৰ অংশ = (৩০ / ৫০) x ১০০০০ = ৬০০০ টকা।"
-    }
-  },
-  {
-    "id": "work-wages-037",
-    "q": {
-      "en": "12 men can do a work in 10 days. How many men are needed to do it in 8 days?",
-      "as": "১২ জন মানুহে ১০ দিনত কাম কৰিব পাৰে। ৮ দিনত কৰিবলৈ কিমান মানুহ লাগিব?"
-    },
-    "options": [
-      {
-        "en": "16",
-        "as": "১৬"
-      },
-      {
-        "en": "14",
-        "as": "১৪"
-      },
-      {
-        "en": "15",
-        "as": "১৫"
-      },
-      {
-        "en": "17",
-        "as": "১৭"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Men x days is constant: 12 x 10 = M x 8; M = 15.",
-      "as": "মানুহ x দিন স্থিৰ: ১২ x ১০ = M x ৮; M = ১৫।"
-    }
-  },
-  {
-    "id": "work-wages-038",
-    "q": {
-      "en": "8 men can do a work in 15 days. How many men are needed to do it in 10 days?",
-      "as": "৮ জন মানুহে ১৫ দিনত কাম কৰিব পাৰে। ১০ দিনত কৰিবলৈ কিমান মানুহ লাগিব?"
-    },
-    "options": [
-      {
-        "en": "13",
-        "as": "১৩"
-      },
-      {
-        "en": "11",
-        "as": "১১"
-      },
-      {
-        "en": "14",
-        "as": "১৪"
-      },
-      {
-        "en": "12",
-        "as": "১২"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Men x days is constant: 8 x 15 = M x 10; M = 12.",
-      "as": "মানুহ x দিন স্থিৰ: ৮ x ১৫ = M x ১০; M = ১২।"
-    }
-  },
-  {
-    "id": "work-wages-039",
-    "q": {
-      "en": "10 men can do a work in 12 days. How many men are needed to do it in 8 days?",
-      "as": "১০ জন মানুহে ১২ দিনত কাম কৰিব পাৰে। ৮ দিনত কৰিবলৈ কিমান মানুহ লাগিব?"
-    },
-    "options": [
-      {
-        "en": "15",
-        "as": "১৫"
-      },
-      {
-        "en": "16",
-        "as": "১৬"
-      },
-      {
-        "en": "14",
-        "as": "১৪"
-      },
-      {
-        "en": "17",
-        "as": "১৭"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Men x days is constant: 10 x 12 = M x 8; M = 15.",
-      "as": "মানুহ x দিন স্থিৰ: ১০ x ১২ = M x ৮; M = ১৫।"
-    }
-  },
-  {
-    "id": "work-wages-040",
-    "q": {
-      "en": "6 men can do a work in 20 days. How many men are needed to do it in 12 days?",
-      "as": "৬ জন মানুহে ২০ দিনত কাম কৰিব পাৰে। ১২ দিনত কৰিবলৈ কিমান মানুহ লাগিব?"
-    },
-    "options": [
-      {
-        "en": "11",
-        "as": "১১"
-      },
-      {
-        "en": "10",
-        "as": "১০"
-      },
-      {
-        "en": "9",
-        "as": "৯"
-      },
-      {
-        "en": "12",
-        "as": "১২"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Men x days is constant: 6 x 20 = M x 12; M = 10.",
-      "as": "মানুহ x দিন স্থিৰ: ৬ x ২০ = M x ১২; M = ১০।"
-    }
-  },
-  {
-    "id": "work-wages-041",
-    "q": {
-      "en": "9 men can do a work in 16 days. How many men are needed to do it in 12 days?",
-      "as": "৯ জন মানুহে ১৬ দিনত কাম কৰিব পাৰে। ১২ দিনত কৰিবলৈ কিমান মানুহ লাগিব?"
-    },
-    "options": [
-      {
-        "en": "13",
-        "as": "১৩"
-      },
-      {
-        "en": "11",
-        "as": "১১"
-      },
-      {
-        "en": "14",
-        "as": "১৪"
-      },
-      {
-        "en": "12",
-        "as": "১২"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Men x days is constant: 9 x 16 = M x 12; M = 12.",
-      "as": "মানুহ x দিন স্থিৰ: ৯ x ১৬ = M x ১২; M = ১২।"
-    }
-  },
-  {
-    "id": "work-wages-042",
-    "q": {
-      "en": "15 men can do a work in 8 days. How many men are needed to do it in 10 days?",
-      "as": "১৫ জন মানুহে ৮ দিনত কাম কৰিব পাৰে। ১০ দিনত কৰিবলৈ কিমান মানুহ লাগিব?"
-    },
-    "options": [
-      {
-        "en": "12",
-        "as": "১২"
-      },
-      {
-        "en": "13",
-        "as": "১৩"
-      },
-      {
-        "en": "11",
-        "as": "১১"
-      },
-      {
-        "en": "14",
-        "as": "১৪"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Men x days is constant: 15 x 8 = M x 10; M = 12.",
-      "as": "মানুহ x দিন স্থিৰ: ১৫ x ৮ = M x ১০; M = ১২।"
-    }
-  },
-  {
-    "id": "work-wages-043",
-    "q": {
-      "en": "A alone can do a work in 16 days and B alone in 48 days. They work on alternate days, starting with A. In how many days will the work be finished?",
-      "as": "A অকলে ১৬ দিনত আৰু B অকলে ৪৮ দিনত কাম কৰিব পাৰে। A ৰ পৰা আৰম্ভ কৰি এদিন এজনে কাম কৰিলে কিমান দিনত শেষ হ'ব?"
-    },
-    "options": [
-      {
-        "en": "26",
-        "as": "২৬"
-      },
-      {
-        "en": "24",
-        "as": "২৪"
-      },
-      {
-        "en": "22",
-        "as": "২২"
-      },
-      {
-        "en": "28",
-        "as": "২৮"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Two days' work = 1/16 + 1/48; time = 2 / (1/16 + 1/48) = 24 days.",
-      "as": "দুদিনৰ কাম = ১/১৬ + ১/৪৮; সময় = ২ / (১/১৬ + ১/৪৮) = ২৪ দিন।"
-    }
-  },
-  {
-    "id": "work-wages-044",
-    "q": {
-      "en": "A alone can do a work in 12 days and B alone in 24 days. They work on alternate days, starting with A. In how many days will the work be finished?",
-      "as": "A অকলে ১২ দিনত আৰু B অকলে ২৪ দিনত কাম কৰিব পাৰে। A ৰ পৰা আৰম্ভ কৰি এদিন এজনে কাম কৰিলে কিমান দিনত শেষ হ'ব?"
-    },
-    "options": [
-      {
-        "en": "17",
-        "as": "১৭"
-      },
-      {
-        "en": "15",
-        "as": "১৫"
-      },
-      {
-        "en": "16",
-        "as": "১৬"
-      },
-      {
-        "en": "18",
-        "as": "১৮"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Two days' work = 1/12 + 1/24; time = 2 / (1/12 + 1/24) = 16 days.",
-      "as": "দুদিনৰ কাম = ১/১২ + ১/২৪; সময় = ২ / (১/১২ + ১/২৪) = ১৬ দিন।"
-    }
-  },
-  {
-    "id": "work-wages-045",
-    "q": {
-      "en": "A alone can do a work in 6 days and B alone in 12 days. They work on alternate days, starting with A. In how many days will the work be finished?",
-      "as": "A অকলে ৬ দিনত আৰু B অকলে ১২ দিনত কাম কৰিব পাৰে। A ৰ পৰা আৰম্ভ কৰি এদিন এজনে কাম কৰিলে কিমান দিনত শেষ হ'ব?"
-    },
-    "options": [
-      {
-        "en": "9",
-        "as": "৯"
-      },
-      {
-        "en": "8",
-        "as": "৮"
-      },
-      {
-        "en": "7",
-        "as": "৭"
-      },
-      {
-        "en": "10",
-        "as": "১০"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Two days' work = 1/6 + 1/12; time = 2 / (1/6 + 1/12) = 8 days.",
-      "as": "দুদিনৰ কাম = ১/৬ + ১/১২; সময় = ২ / (১/৬ + ১/১২) = ৮ দিন।"
-    }
-  },
-  {
-    "id": "work-wages-046",
-    "q": {
-      "en": "A alone can do a work in 8 days and B alone in 24 days. They work on alternate days, starting with A. In how many days will the work be finished?",
-      "as": "A অকলে ৮ দিনত আৰু B অকলে ২৪ দিনত কাম কৰিব পাৰে। A ৰ পৰা আৰম্ভ কৰি এদিন এজনে কাম কৰিলে কিমান দিনত শেষ হ'ব?"
-    },
-    "options": [
-      {
-        "en": "13",
-        "as": "১৩"
-      },
-      {
-        "en": "11",
-        "as": "১১"
-      },
-      {
-        "en": "12",
-        "as": "১২"
-      },
-      {
-        "en": "14",
-        "as": "১৪"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Two days' work = 1/8 + 1/24; time = 2 / (1/8 + 1/24) = 12 days.",
-      "as": "দুদিনৰ কাম = ১/৮ + ১/২৪; সময় = ২ / (১/৮ + ১/২৪) = ১২ দিন।"
-    }
-  },
-  {
-    "id": "work-wages-047",
-    "q": {
-      "en": "A alone can do a work in 9 days and B alone in 18 days. They work on alternate days, starting with A. In how many days will the work be finished?",
-      "as": "A অকলে ৯ দিনত আৰু B অকলে ১৮ দিনত কাম কৰিব পাৰে। A ৰ পৰা আৰম্ভ কৰি এদিন এজনে কাম কৰিলে কিমান দিনত শেষ হ'ব?"
-    },
-    "options": [
-      {
-        "en": "13",
-        "as": "১৩"
-      },
-      {
-        "en": "11",
-        "as": "১১"
-      },
-      {
-        "en": "14",
-        "as": "১৪"
-      },
-      {
-        "en": "12",
-        "as": "১২"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Two days' work = 1/9 + 1/18; time = 2 / (1/9 + 1/18) = 12 days.",
-      "as": "দুদিনৰ কাম = ১/৯ + ১/১৮; সময় = ২ / (১/৯ + ১/১৮) = ১২ দিন।"
-    }
-  },
-  {
-    "id": "work-wages-048",
-    "q": {
-      "en": "A alone can do a work in 15 days and B alone in 30 days. They work on alternate days, starting with A. In how many days will the work be finished?",
-      "as": "A অকলে ১৫ দিনত আৰু B অকলে ৩০ দিনত কাম কৰিব পাৰে। A ৰ পৰা আৰম্ভ কৰি এদিন এজনে কাম কৰিলে কিমান দিনত শেষ হ'ব?"
-    },
-    "options": [
-      {
-        "en": "20",
-        "as": "২০"
-      },
-      {
-        "en": "22",
-        "as": "২২"
-      },
-      {
-        "en": "18",
-        "as": "১৮"
-      },
-      {
-        "en": "24",
-        "as": "২৪"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Two days' work = 1/15 + 1/30; time = 2 / (1/15 + 1/30) = 20 days.",
-      "as": "দুদিনৰ কাম = ১/১৫ + ১/৩০; সময় = ২ / (১/১৫ + ১/৩০) = ২০ দিন।"
-    }
-  },
-  {
-    "id": "work-wages-049",
-    "q": {
-      "en": "A and B together can do a work in 12 days. They work together for 4 days, then A leaves and B finishes the work in 16 more days. How long would B alone take?",
-      "as": "A আৰু B একেলগে ১২ দিনত কাম কৰিব পাৰে। ৪ দিন একেলগে কাম কৰি A য়ে এৰি যায় আৰু B য়ে ১৬ দিনত বাকী কাম শেষ কৰে। B অকলে কিমান দিন ল'ব?"
-    },
-    "options": [
-      {
-        "en": "24",
-        "as": "২৪"
-      },
-      {
-        "en": "26",
-        "as": "২৬"
-      },
-      {
-        "en": "22",
-        "as": "২২"
-      },
-      {
-        "en": "28",
-        "as": "২৮"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Work in 4 days = 4/12; remaining = 1 - 4/12; B alone = 16 / (1 - 4/12) = 24 days.",
-      "as": "৪ দিনৰ কাম = ৪/১২; বাকী = ১ - ৪/১২; B অকলে = ১৬ / (১ - ৪/১২) = ২৪ দিন।"
-    }
-  },
-  {
-    "id": "work-wages-050",
-    "q": {
-      "en": "A and B together can do a work in 10 days. They work together for 4 days, then A leaves and B finishes the work in 12 more days. How long would B alone take?",
-      "as": "A আৰু B একেলগে ১০ দিনত কাম কৰিব পাৰে। ৪ দিন একেলগে কাম কৰি A য়ে এৰি যায় আৰু B য়ে ১২ দিনত বাকী কাম শেষ কৰে। B অকলে কিমান দিন ল'ব?"
-    },
-    "options": [
-      {
-        "en": "22",
-        "as": "২২"
-      },
-      {
-        "en": "20",
-        "as": "২০"
-      },
-      {
-        "en": "18",
-        "as": "১৮"
-      },
-      {
-        "en": "24",
-        "as": "২৪"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Work in 4 days = 4/10; remaining = 1 - 4/10; B alone = 12 / (1 - 4/10) = 20 days.",
-      "as": "৪ দিনৰ কাম = ৪/১০; বাকী = ১ - ৪/১০; B অকলে = ১২ / (১ - ৪/১০) = ২০ দিন।"
-    }
-  },
-  {
-    "id": "work-wages-051",
-    "q": {
-      "en": "A and B together can do a work in 15 days. They work together for 5 days, then A leaves and B finishes the work in 20 more days. How long would B alone take?",
-      "as": "A আৰু B একেলগে ১৫ দিনত কাম কৰিব পাৰে। ৫ দিন একেলগে কাম কৰি A য়ে এৰি যায় আৰু B য়ে ২০ দিনত বাকী কাম শেষ কৰে। B অকলে কিমান দিন ল'ব?"
+      "en": "A can do a work in 30 days. He works for 10 days and leaves. B alone can do the work in 45 days. In how many days will B finish the remaining work?",
+      "as": "A য়ে ৩০ দিনত কাম কৰিব পাৰে। ১০ দিন কাম কৰি তেওঁ যায়। B অকলে ৪৫ দিনত কাম কৰিব পাৰে। বাকী কাম B য়ে কিমান দিনত শেষ কৰিব?"
     },
     "options": [
       {
@@ -1525,15 +853,1067 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Work in 5 days = 5/15; remaining = 1 - 5/15; B alone = 20 / (1 - 5/15) = 30 days.",
-      "as": "৫ দিনৰ কাম = ৫/১৫; বাকী = ১ - ৫/১৫; B অকলে = ২০ / (১ - ৫/১৫) = ৩০ দিন।"
-    }
+      "en": "Work done = 10/30; remaining = 1 - 10/30; B's time = 45 x (1 - 10/30) = 30 days.",
+      "as": "কাম = ১০/৩০; বাকী = ১ - ১০/৩০; B ৰ সময় = ৪৫ x (১ - ১০/৩০) = ৩০ দিন। শুদ্ধ উত্তৰ: ৩০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_days_remaining"
+    ],
+    "_kind": "work_days_remaining",
+    "_args": [
+      30,
+      10,
+      45
+    ]
   },
   {
-    "id": "work-wages-052",
+    "id": "work-wages-022",
     "q": {
-      "en": "A and B together can do a work in 18 days. They work together for 6 days, then A leaves and B finishes the work in 24 more days. How long would B alone take?",
-      "as": "A আৰু B একেলগে ১৮ দিনত কাম কৰিব পাৰে। ৬ দিন একেলগে কাম কৰি A য়ে এৰি যায় আৰু B য়ে ২৪ দিনত বাকী কাম শেষ কৰে। B অকলে কিমান দিন ল'ব?"
+      "en": "A can do a work in 36 days. He works for 12 days and leaves. B alone can do the work in 48 days. In how many days will B finish the remaining work?",
+      "as": "A য়ে ৩৬ দিনত কাম কৰিব পাৰে। ১২ দিন কাম কৰি তেওঁ যায়। B অকলে ৪৮ দিনত কাম কৰিব পাৰে। বাকী কাম B য়ে কিমান দিনত শেষ কৰিব?"
+    },
+    "options": [
+      {
+        "en": "35",
+        "as": "৩৫"
+      },
+      {
+        "en": "29",
+        "as": "২৯"
+      },
+      {
+        "en": "38",
+        "as": "৩৮"
+      },
+      {
+        "en": "32",
+        "as": "৩২"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Work done = 12/36; remaining = 1 - 12/36; B's time = 48 x (1 - 12/36) = 32 days.",
+      "as": "কাম = ১২/৩৬; বাকী = ১ - ১২/৩৬; B ৰ সময় = ৪৮ x (১ - ১২/৩৬) = ৩২ দিন। শুদ্ধ উত্তৰ: ৩২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_days_remaining"
+    ],
+    "_kind": "work_days_remaining",
+    "_args": [
+      36,
+      12,
+      48
+    ]
+  },
+  {
+    "id": "work-wages-023",
+    "q": {
+      "en": "A can do a work in 42 days. He works for 14 days and leaves. B alone can do the work in 56 days. In how many days will B finish the remaining work?",
+      "as": "A য়ে ৪২ দিনত কাম কৰিব পাৰে। ১৪ দিন কাম কৰি তেওঁ যায়। B অকলে ৫৬ দিনত কাম কৰিব পাৰে। বাকী কাম B য়ে কিমান দিনত শেষ কৰিব?"
+    },
+    "options": [
+      {
+        "en": "112/3",
+        "as": "১১২/৩"
+      },
+      {
+        "en": "616/15",
+        "as": "৬১৬/১৫"
+      },
+      {
+        "en": "33.6",
+        "as": "৩৩.৬"
+      },
+      {
+        "en": "44.8",
+        "as": "৪৪.৮"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Work done = 14/42; remaining = 1 - 14/42; B's time = 56 x (1 - 14/42) = 112/3 days.",
+      "as": "কাম = ১৪/৪২; বাকী = ১ - ১৪/৪২; B ৰ সময় = ৫৬ x (১ - ১৪/৪২) = ১১২/৩ দিন। শুদ্ধ উত্তৰ: ১১২/৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_days_remaining"
+    ],
+    "_kind": "work_days_remaining",
+    "_args": [
+      42,
+      14,
+      56
+    ]
+  },
+  {
+    "id": "work-wages-024",
+    "q": {
+      "en": "A can do a work in 50 days. He works for 20 days and leaves. B alone can do the work in 75 days. In how many days will B finish the remaining work?",
+      "as": "A য়ে ৫০ দিনত কাম কৰিব পাৰে। ২০ দিন কাম কৰি তেওঁ যায়। B অকলে ৭৫ দিনত কাম কৰিব পাৰে। বাকী কাম B য়ে কিমান দিনত শেষ কৰিব?"
+    },
+    "options": [
+      {
+        "en": "49",
+        "as": "৪৯"
+      },
+      {
+        "en": "45",
+        "as": "৪৫"
+      },
+      {
+        "en": "41",
+        "as": "৪১"
+      },
+      {
+        "en": "53",
+        "as": "৫৩"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Work done = 20/50; remaining = 1 - 20/50; B's time = 75 x (1 - 20/50) = 45 days.",
+      "as": "কাম = ২০/৫০; বাকী = ১ - ২০/৫০; B ৰ সময় = ৭৫ x (১ - ২০/৫০) = ৪৫ দিন। শুদ্ধ উত্তৰ: ৪৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_days_remaining"
+    ],
+    "_kind": "work_days_remaining",
+    "_args": [
+      50,
+      20,
+      75
+    ]
+  },
+  {
+    "id": "work-wages-025",
+    "q": {
+      "en": "A is 30% more efficient than B. A alone takes 15 days. How long will B alone take?",
+      "as": "A, B তকৈ ৩০% বেছি দক্ষ। A অকলে ১৫ দিন লয়। B অকলে কিমান দিন ল'ব?"
+    },
+    "options": [
+      {
+        "en": "21.45",
+        "as": "২১.৪৫"
+      },
+      {
+        "en": "17.55",
+        "as": "১৭.৫৫"
+      },
+      {
+        "en": "23.4",
+        "as": "২৩.৪"
+      },
+      {
+        "en": "19.5",
+        "as": "১৯.৫"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "B's time = 15 x (100 + 30) / 100 = 19.5 days.",
+      "as": "B ৰ সময় = ১৫ x (১০০ + ৩০) / ১০০ = ১৯.৫ দিন। শুদ্ধ উত্তৰ: ১৯.৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_ratio_efficiency"
+    ],
+    "_kind": "work_ratio_efficiency",
+    "_args": [
+      30,
+      15
+    ]
+  },
+  {
+    "id": "work-wages-026",
+    "q": {
+      "en": "A is 45% more efficient than B. A alone takes 12 days. How long will B alone take?",
+      "as": "A, B তকৈ ৪৫% বেছি দক্ষ। A অকলে ১২ দিন লয়। B অকলে কিমান দিন ল'ব?"
+    },
+    "options": [
+      {
+        "en": "17.4",
+        "as": "১৭.৪"
+      },
+      {
+        "en": "19.14",
+        "as": "১৯.১৪"
+      },
+      {
+        "en": "15.66",
+        "as": "১৫.৬৬"
+      },
+      {
+        "en": "20.88",
+        "as": "২০.৮৮"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "B's time = 12 x (100 + 45) / 100 = 17.4 days.",
+      "as": "B ৰ সময় = ১২ x (১০০ + ৪৫) / ১০০ = ১৭.৪ দিন। শুদ্ধ উত্তৰ: ১৭.৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_ratio_efficiency"
+    ],
+    "_kind": "work_ratio_efficiency",
+    "_args": [
+      45,
+      12
+    ]
+  },
+  {
+    "id": "work-wages-027",
+    "q": {
+      "en": "A is 60% more efficient than B. A alone takes 10 days. How long will B alone take?",
+      "as": "A, B তকৈ ৬০% বেছি দক্ষ। A অকলে ১০ দিন লয়। B অকলে কিমান দিন ল'ব?"
+    },
+    "options": [
+      {
+        "en": "17",
+        "as": "১৭"
+      },
+      {
+        "en": "16",
+        "as": "১৬"
+      },
+      {
+        "en": "15",
+        "as": "১৫"
+      },
+      {
+        "en": "18",
+        "as": "১৮"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "B's time = 10 x (100 + 60) / 100 = 16 days.",
+      "as": "B ৰ সময় = ১০ x (১০০ + ৬০) / ১০০ = ১৬ দিন। শুদ্ধ উত্তৰ: ১৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_ratio_efficiency"
+    ],
+    "_kind": "work_ratio_efficiency",
+    "_args": [
+      60,
+      10
+    ]
+  },
+  {
+    "id": "work-wages-028",
+    "q": {
+      "en": "A is 75% more efficient than B. A alone takes 8 days. How long will B alone take?",
+      "as": "A, B তকৈ ৭৫% বেছি দক্ষ। A অকলে ৮ দিন লয়। B অকলে কিমান দিন ল'ব?"
+    },
+    "options": [
+      {
+        "en": "15",
+        "as": "১৫"
+      },
+      {
+        "en": "13",
+        "as": "১৩"
+      },
+      {
+        "en": "14",
+        "as": "১৪"
+      },
+      {
+        "en": "16",
+        "as": "১৬"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "B's time = 8 x (100 + 75) / 100 = 14 days.",
+      "as": "B ৰ সময় = ৮ x (১০০ + ৭৫) / ১০০ = ১৪ দিন। শুদ্ধ উত্তৰ: ১৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_ratio_efficiency"
+    ],
+    "_kind": "work_ratio_efficiency",
+    "_args": [
+      75,
+      8
+    ]
+  },
+  {
+    "id": "work-wages-029",
+    "q": {
+      "en": "A is 120% more efficient than B. A alone takes 6 days. How long will B alone take?",
+      "as": "A, B তকৈ ১২০% বেছি দক্ষ। A অকলে ৬ দিন লয়। B অকলে কিমান দিন ল'ব?"
+    },
+    "options": [
+      {
+        "en": "14.52",
+        "as": "১৪.৫২"
+      },
+      {
+        "en": "13.2",
+        "as": "১৩.২"
+      },
+      {
+        "en": "11.88",
+        "as": "১১.৮৮"
+      },
+      {
+        "en": "15.84",
+        "as": "১৫.৮৪"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "B's time = 6 x (100 + 120) / 100 = 13.2 days.",
+      "as": "B ৰ সময় = ৬ x (১০০ + ১২০) / ১০০ = ১৩.২ দিন। শুদ্ধ উত্তৰ: ১৩.২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_ratio_efficiency"
+    ],
+    "_kind": "work_ratio_efficiency",
+    "_args": [
+      120,
+      6
+    ]
+  },
+  {
+    "id": "work-wages-030",
+    "q": {
+      "en": "A is 150% more efficient than B. A alone takes 5 days. How long will B alone take?",
+      "as": "A, B তকৈ ১৫০% বেছি দক্ষ। A অকলে ৫ দিন লয়। B অকলে কিমান দিন ল'ব?"
+    },
+    "options": [
+      {
+        "en": "13.75",
+        "as": "১৩.৭৫"
+      },
+      {
+        "en": "11.25",
+        "as": "১১.২৫"
+      },
+      {
+        "en": "12.5",
+        "as": "১২.৫"
+      },
+      {
+        "en": "15",
+        "as": "১৫"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "B's time = 5 x (100 + 150) / 100 = 12.5 days.",
+      "as": "B ৰ সময় = ৫ x (১০০ + ১৫০) / ১০০ = ১২.৫ দিন। শুদ্ধ উত্তৰ: ১২.৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_ratio_efficiency"
+    ],
+    "_kind": "work_ratio_efficiency",
+    "_args": [
+      150,
+      5
+    ]
+  },
+  {
+    "id": "work-wages-031",
+    "q": {
+      "en": "A and B can do a work in 12 and 18 days. They work together and receive Rs 15000. Find A's share.",
+      "as": "A আৰু B য়ে ১২ আৰু ১৮ দিনত কাম কৰিব পাৰে। একেলগে কাম কৰি ১৫০০০ টকা পায়। A ৰ অংশ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 9900",
+        "as": "Rs ৯৯০০"
+      },
+      {
+        "en": "Rs 8100",
+        "as": "Rs ৮১০০"
+      },
+      {
+        "en": "Rs 10800",
+        "as": "Rs ১০৮০০"
+      },
+      {
+        "en": "Rs 9000",
+        "as": "Rs ৯০০০"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Work ratio = 1/12 : 1/18 = 18 : 12; A's share = (18 / 30) x 15000 = Rs 9000.",
+      "as": "কামৰ অনুপাত = ১/১২ : ১/১৮ = ১৮ : ১২; A ৰ অংশ = (১৮ / ৩০) x ১৫০০০ = ৯০০০ টকা। শুদ্ধ উত্তৰ: Rs ৯০০০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Wage",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_wages"
+    ],
+    "_kind": "work_wages",
+    "_args": [
+      12,
+      18,
+      15000
+    ]
+  },
+  {
+    "id": "work-wages-032",
+    "q": {
+      "en": "A and B can do a work in 15 and 20 days. They work together and receive Rs 21000. Find A's share.",
+      "as": "A আৰু B য়ে ১৫ আৰু ২০ দিনত কাম কৰিব পাৰে। একেলগে কাম কৰি ২১০০০ টকা পায়। A ৰ অংশ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 12000",
+        "as": "Rs ১২০০০"
+      },
+      {
+        "en": "Rs 13200",
+        "as": "Rs ১৩২০০"
+      },
+      {
+        "en": "Rs 10800",
+        "as": "Rs ১০৮০০"
+      },
+      {
+        "en": "Rs 14400",
+        "as": "Rs ১৪৪০০"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Work ratio = 1/15 : 1/20 = 20 : 15; A's share = (20 / 35) x 21000 = Rs 12000.",
+      "as": "কামৰ অনুপাত = ১/১৫ : ১/২০ = ২০ : ১৫; A ৰ অংশ = (২০ / ৩৫) x ২১০০০ = ১২০০০ টকা। শুদ্ধ উত্তৰ: Rs ১২০০০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Wage",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_wages"
+    ],
+    "_kind": "work_wages",
+    "_args": [
+      15,
+      20,
+      21000
+    ]
+  },
+  {
+    "id": "work-wages-033",
+    "q": {
+      "en": "A and B can do a work in 18 and 27 days. They work together and receive Rs 27000. Find A's share.",
+      "as": "A আৰু B য়ে ১৮ আৰু ২৭ দিনত কাম কৰিব পাৰে। একেলগে কাম কৰি ২৭০০০ টকা পায়। A ৰ অংশ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 16200",
+        "as": "Rs ১৬২০০"
+      },
+      {
+        "en": "Rs 17820",
+        "as": "Rs ১৭৮২০"
+      },
+      {
+        "en": "Rs 14580",
+        "as": "Rs ১৪৫৮০"
+      },
+      {
+        "en": "Rs 19440",
+        "as": "Rs ১৯৪৪০"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Work ratio = 1/18 : 1/27 = 27 : 18; A's share = (27 / 45) x 27000 = Rs 16200.",
+      "as": "কামৰ অনুপাত = ১/১৮ : ১/২৭ = ২৭ : ১৮; A ৰ অংশ = (২৭ / ৪৫) x ২৭০০০ = ১৬২০০ টকা। শুদ্ধ উত্তৰ: Rs ১৬২০০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Wage",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_wages"
+    ],
+    "_kind": "work_wages",
+    "_args": [
+      18,
+      27,
+      27000
+    ]
+  },
+  {
+    "id": "work-wages-034",
+    "q": {
+      "en": "A and B can do a work in 20 and 30 days. They work together and receive Rs 30000. Find A's share.",
+      "as": "A আৰু B য়ে ২০ আৰু ৩০ দিনত কাম কৰিব পাৰে। একেলগে কাম কৰি ৩০০০০ টকা পায়। A ৰ অংশ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 19800",
+        "as": "Rs ১৯৮০০"
+      },
+      {
+        "en": "Rs 18000",
+        "as": "Rs ১৮০০০"
+      },
+      {
+        "en": "Rs 16200",
+        "as": "Rs ১৬২০০"
+      },
+      {
+        "en": "Rs 21600",
+        "as": "Rs ২১৬০০"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Work ratio = 1/20 : 1/30 = 30 : 20; A's share = (30 / 50) x 30000 = Rs 18000.",
+      "as": "কামৰ অনুপাত = ১/২০ : ১/৩০ = ৩০ : ২০; A ৰ অংশ = (৩০ / ৫০) x ৩০০০০ = ১৮০০০ টকা। শুদ্ধ উত্তৰ: Rs ১৮০০০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Wage",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_wages"
+    ],
+    "_kind": "work_wages",
+    "_args": [
+      20,
+      30,
+      30000
+    ]
+  },
+  {
+    "id": "work-wages-035",
+    "q": {
+      "en": "A and B can do a work in 24 and 36 days. They work together and receive Rs 36000. Find A's share.",
+      "as": "A আৰু B য়ে ২৪ আৰু ৩৬ দিনত কাম কৰিব পাৰে। একেলগে কাম কৰি ৩৬০০০ টকা পায়। A ৰ অংশ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 23760",
+        "as": "Rs ২৩৭৬০"
+      },
+      {
+        "en": "Rs 19440",
+        "as": "Rs ১৯৪৪০"
+      },
+      {
+        "en": "Rs 21600",
+        "as": "Rs ২১৬০০"
+      },
+      {
+        "en": "Rs 25920",
+        "as": "Rs ২৫৯২০"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Work ratio = 1/24 : 1/36 = 36 : 24; A's share = (36 / 60) x 36000 = Rs 21600.",
+      "as": "কামৰ অনুপাত = ১/২৪ : ১/৩৬ = ৩৬ : ২৪; A ৰ অংশ = (৩৬ / ৬০) x ৩৬০০০ = ২১৬০০ টকা। শুদ্ধ উত্তৰ: Rs ২১৬০০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Wage",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_wages"
+    ],
+    "_kind": "work_wages",
+    "_args": [
+      24,
+      36,
+      36000
+    ]
+  },
+  {
+    "id": "work-wages-036",
+    "q": {
+      "en": "A and B can do a work in 30 and 45 days. They work together and receive Rs 45000. Find A's share.",
+      "as": "A আৰু B য়ে ৩০ আৰু ৪৫ দিনত কাম কৰিব পাৰে। একেলগে কাম কৰি ৪৫০০০ টকা পায়। A ৰ অংশ নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 29700",
+        "as": "Rs ২৯৭০০"
+      },
+      {
+        "en": "Rs 24300",
+        "as": "Rs ২৪৩০০"
+      },
+      {
+        "en": "Rs 32400",
+        "as": "Rs ৩২৪০০"
+      },
+      {
+        "en": "Rs 27000",
+        "as": "Rs ২৭০০০"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Work ratio = 1/30 : 1/45 = 45 : 30; A's share = (45 / 75) x 45000 = Rs 27000.",
+      "as": "কামৰ অনুপাত = ১/৩০ : ১/৪৫ = ৪৫ : ৩০; A ৰ অংশ = (৪৫ / ৭৫) x ৪৫০০০ = ২৭০০০ টকা। শুদ্ধ উত্তৰ: Rs ২৭০০০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Wage",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_wages"
+    ],
+    "_kind": "work_wages",
+    "_args": [
+      30,
+      45,
+      45000
+    ]
+  },
+  {
+    "id": "work-wages-037",
+    "q": {
+      "en": "18 men can do a work in 12 days. How many men are needed to do it in 8 days?",
+      "as": "১৮ জন মানুহে ১২ দিনত কাম কৰিব পাৰে। ৮ দিনত কৰিবলৈ কিমান মানুহ লাগিব?"
+    },
+    "options": [
+      {
+        "en": "29",
+        "as": "২৯"
+      },
+      {
+        "en": "25",
+        "as": "২৫"
+      },
+      {
+        "en": "27",
+        "as": "২৭"
+      },
+      {
+        "en": "31",
+        "as": "৩১"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Men x days is constant: 18 x 12 = M x 8; M = 27.",
+      "as": "মানুহ x দিন স্থিৰ: ১৮ x ১২ = M x ৮; M = ২৭। শুদ্ধ উত্তৰ: ২৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_more_men"
+    ],
+    "_kind": "work_more_men",
+    "_args": [
+      18,
+      12,
+      8
+    ]
+  },
+  {
+    "id": "work-wages-038",
+    "q": {
+      "en": "12 men can do a work in 20 days. How many men are needed to do it in 15 days?",
+      "as": "১২ জন মানুহে ২০ দিনত কাম কৰিব পাৰে। ১৫ দিনত কৰিবলৈ কিমান মানুহ লাগিব?"
+    },
+    "options": [
+      {
+        "en": "17",
+        "as": "১৭"
+      },
+      {
+        "en": "15",
+        "as": "১৫"
+      },
+      {
+        "en": "18",
+        "as": "১৮"
+      },
+      {
+        "en": "16",
+        "as": "১৬"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Men x days is constant: 12 x 20 = M x 15; M = 16.",
+      "as": "মানুহ x দিন স্থিৰ: ১২ x ২০ = M x ১৫; M = ১৬। শুদ্ধ উত্তৰ: ১৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_more_men"
+    ],
+    "_kind": "work_more_men",
+    "_args": [
+      12,
+      20,
+      15
+    ]
+  },
+  {
+    "id": "work-wages-039",
+    "q": {
+      "en": "15 men can do a work in 16 days. How many men are needed to do it in 12 days?",
+      "as": "১৫ জন মানুহে ১৬ দিনত কাম কৰিব পাৰে। ১২ দিনত কৰিবলৈ কিমান মানুহ লাগিব?"
+    },
+    "options": [
+      {
+        "en": "20",
+        "as": "২০"
+      },
+      {
+        "en": "22",
+        "as": "২২"
+      },
+      {
+        "en": "18",
+        "as": "১৮"
+      },
+      {
+        "en": "24",
+        "as": "২৪"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Men x days is constant: 15 x 16 = M x 12; M = 20.",
+      "as": "মানুহ x দিন স্থিৰ: ১৫ x ১৬ = M x ১২; M = ২০। শুদ্ধ উত্তৰ: ২০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_more_men"
+    ],
+    "_kind": "work_more_men",
+    "_args": [
+      15,
+      16,
+      12
+    ]
+  },
+  {
+    "id": "work-wages-040",
+    "q": {
+      "en": "9 men can do a work in 24 days. How many men are needed to do it in 18 days?",
+      "as": "৯ জন মানুহে ২৪ দিনত কাম কৰিব পাৰে। ১৮ দিনত কৰিবলৈ কিমান মানুহ লাগিব?"
+    },
+    "options": [
+      {
+        "en": "13",
+        "as": "১৩"
+      },
+      {
+        "en": "12",
+        "as": "১২"
+      },
+      {
+        "en": "11",
+        "as": "১১"
+      },
+      {
+        "en": "14",
+        "as": "১৪"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Men x days is constant: 9 x 24 = M x 18; M = 12.",
+      "as": "মানুহ x দিন স্থিৰ: ৯ x ২৪ = M x ১৮; M = ১২। শুদ্ধ উত্তৰ: ১২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_more_men"
+    ],
+    "_kind": "work_more_men",
+    "_args": [
+      9,
+      24,
+      18
+    ]
+  },
+  {
+    "id": "work-wages-041",
+    "q": {
+      "en": "21 men can do a work in 10 days. How many men are needed to do it in 14 days?",
+      "as": "২১ জন মানুহে ১০ দিনত কাম কৰিব পাৰে। ১৪ দিনত কৰিবলৈ কিমান মানুহ লাগিব?"
+    },
+    "options": [
+      {
+        "en": "16",
+        "as": "১৬"
+      },
+      {
+        "en": "14",
+        "as": "১৪"
+      },
+      {
+        "en": "17",
+        "as": "১৭"
+      },
+      {
+        "en": "15",
+        "as": "১৫"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Men x days is constant: 21 x 10 = M x 14; M = 15.",
+      "as": "মানুহ x দিন স্থিৰ: ২১ x ১০ = M x ১৪; M = ১৫। শুদ্ধ উত্তৰ: ১৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_more_men"
+    ],
+    "_kind": "work_more_men",
+    "_args": [
+      21,
+      10,
+      14
+    ]
+  },
+  {
+    "id": "work-wages-042",
+    "q": {
+      "en": "24 men can do a work in 12 days. How many men are needed to do it in 9 days?",
+      "as": "২৪ জন মানুহে ১২ দিনত কাম কৰিব পাৰে। ৯ দিনত কৰিবলৈ কিমান মানুহ লাগিব?"
+    },
+    "options": [
+      {
+        "en": "32",
+        "as": "৩২"
+      },
+      {
+        "en": "35",
+        "as": "৩৫"
+      },
+      {
+        "en": "29",
+        "as": "২৯"
+      },
+      {
+        "en": "38",
+        "as": "৩৮"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Men x days is constant: 24 x 12 = M x 9; M = 32.",
+      "as": "মানুহ x দিন স্থিৰ: ২৪ x ১২ = M x ৯; M = ৩২। শুদ্ধ উত্তৰ: ৩২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_more_men"
+    ],
+    "_kind": "work_more_men",
+    "_args": [
+      24,
+      12,
+      9
+    ]
+  },
+  {
+    "id": "work-wages-043",
+    "q": {
+      "en": "A alone can do a work in 20 days and B alone in 60 days. They work on alternate days, starting with A. In how many days will the work be finished?",
+      "as": "A অকলে ২০ দিনত আৰু B অকলে ৬০ দিনত কাম কৰিব পাৰে। A ৰ পৰা আৰম্ভ কৰি এদিন এজনে কাম কৰিলে কিমান দিনত শেষ হ'ব?"
+    },
+    "options": [
+      {
+        "en": "33",
+        "as": "৩৩"
+      },
+      {
+        "en": "30",
+        "as": "৩০"
+      },
+      {
+        "en": "27",
+        "as": "২৭"
+      },
+      {
+        "en": "36",
+        "as": "৩৬"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Two days' work = 1/20 + 1/60; time = 2 / (1/20 + 1/60) = 30 days.",
+      "as": "দুদিনৰ কাম = ১/২০ + ১/৬০; সময় = ২ / (১/২০ + ১/৬০) = ৩০ দিন। শুদ্ধ উত্তৰ: ৩০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_alternate"
+    ],
+    "_kind": "work_alternate",
+    "_args": [
+      20,
+      60
+    ]
+  },
+  {
+    "id": "work-wages-044",
+    "q": {
+      "en": "A alone can do a work in 24 days and B alone in 72 days. They work on alternate days, starting with A. In how many days will the work be finished?",
+      "as": "A অকলে ২৪ দিনত আৰু B অকলে ৭২ দিনত কাম কৰিব পাৰে। A ৰ পৰা আৰম্ভ কৰি এদিন এজনে কাম কৰিলে কিমান দিনত শেষ হ'ব?"
+    },
+    "options": [
+      {
+        "en": "39",
+        "as": "৩৯"
+      },
+      {
+        "en": "33",
+        "as": "৩৩"
+      },
+      {
+        "en": "36",
+        "as": "৩৬"
+      },
+      {
+        "en": "42",
+        "as": "৪২"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Two days' work = 1/24 + 1/72; time = 2 / (1/24 + 1/72) = 36 days.",
+      "as": "দুদিনৰ কাম = ১/২৪ + ১/৭২; সময় = ২ / (১/২৪ + ১/৭২) = ৩৬ দিন। শুদ্ধ উত্তৰ: ৩৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_alternate"
+    ],
+    "_kind": "work_alternate",
+    "_args": [
+      24,
+      72
+    ]
+  },
+  {
+    "id": "work-wages-045",
+    "q": {
+      "en": "A alone can do a work in 30 days and B alone in 90 days. They work on alternate days, starting with A. In how many days will the work be finished?",
+      "as": "A অকলে ৩০ দিনত আৰু B অকলে ৯০ দিনত কাম কৰিব পাৰে। A ৰ পৰা আৰম্ভ কৰি এদিন এজনে কাম কৰিলে কিমান দিনত শেষ হ'ব?"
+    },
+    "options": [
+      {
+        "en": "49",
+        "as": "৪৯"
+      },
+      {
+        "en": "45",
+        "as": "৪৫"
+      },
+      {
+        "en": "41",
+        "as": "৪১"
+      },
+      {
+        "en": "53",
+        "as": "৫৩"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Two days' work = 1/30 + 1/90; time = 2 / (1/30 + 1/90) = 45 days.",
+      "as": "দুদিনৰ কাম = ১/৩০ + ১/৯০; সময় = ২ / (১/৩০ + ১/৯০) = ৪৫ দিন। শুদ্ধ উত্তৰ: ৪৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_alternate"
+    ],
+    "_kind": "work_alternate",
+    "_args": [
+      30,
+      90
+    ]
+  },
+  {
+    "id": "work-wages-046",
+    "q": {
+      "en": "A alone can do a work in 21 days and B alone in 42 days. They work on alternate days, starting with A. In how many days will the work be finished?",
+      "as": "A অকলে ২১ দিনত আৰু B অকলে ৪২ দিনত কাম কৰিব পাৰে। A ৰ পৰা আৰম্ভ কৰি এদিন এজনে কাম কৰিলে কিমান দিনত শেষ হ'ব?"
+    },
+    "options": [
+      {
+        "en": "30",
+        "as": "৩০"
+      },
+      {
+        "en": "26",
+        "as": "২৬"
+      },
+      {
+        "en": "28",
+        "as": "২৮"
+      },
+      {
+        "en": "32",
+        "as": "৩২"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Two days' work = 1/21 + 1/42; time = 2 / (1/21 + 1/42) = 28 days.",
+      "as": "দুদিনৰ কাম = ১/২১ + ১/৪২; সময় = ২ / (১/২১ + ১/৪২) = ২৮ দিন। শুদ্ধ উত্তৰ: ২৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_alternate"
+    ],
+    "_kind": "work_alternate",
+    "_args": [
+      21,
+      42
+    ]
+  },
+  {
+    "id": "work-wages-047",
+    "q": {
+      "en": "A alone can do a work in 27 days and B alone in 54 days. They work on alternate days, starting with A. In how many days will the work be finished?",
+      "as": "A অকলে ২৭ দিনত আৰু B অকলে ৫৪ দিনত কাম কৰিব পাৰে। A ৰ পৰা আৰম্ভ কৰি এদিন এজনে কাম কৰিলে কিমান দিনত শেষ হ'ব?"
     },
     "options": [
       {
@@ -1555,17 +1935,73 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Work in 6 days = 6/18; remaining = 1 - 6/18; B alone = 24 / (1 - 6/18) = 36 days.",
-      "as": "৬ দিনৰ কাম = ৬/১৮; বাকী = ১ - ৬/১৮; B অকলে = ২৪ / (১ - ৬/১৮) = ৩৬ দিন।"
-    }
+      "en": "Two days' work = 1/27 + 1/54; time = 2 / (1/27 + 1/54) = 36 days.",
+      "as": "দুদিনৰ কাম = ১/২৭ + ১/৫৪; সময় = ২ / (১/২৭ + ১/৫৪) = ৩৬ দিন। শুদ্ধ উত্তৰ: ৩৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_alternate"
+    ],
+    "_kind": "work_alternate",
+    "_args": [
+      27,
+      54
+    ]
   },
   {
-    "id": "work-wages-053",
+    "id": "work-wages-048",
     "q": {
-      "en": "A and B together can do a work in 20 days. They work together for 8 days, then A leaves and B finishes the work in 18 more days. How long would B alone take?",
-      "as": "A আৰু B একেলগে ২০ দিনত কাম কৰিব পাৰে। ৮ দিন একেলগে কাম কৰি A য়ে এৰি যায় আৰু B য়ে ১৮ দিনত বাকী কাম শেষ কৰে। B অকলে কিমান দিন ল'ব?"
+      "en": "A alone can do a work in 33 days and B alone in 66 days. They work on alternate days, starting with A. In how many days will the work be finished?",
+      "as": "A অকলে ৩৩ দিনত আৰু B অকলে ৬৬ দিনত কাম কৰিব পাৰে। A ৰ পৰা আৰম্ভ কৰি এদিন এজনে কাম কৰিলে কিমান দিনত শেষ হ'ব?"
     },
     "options": [
+      {
+        "en": "44",
+        "as": "৪৪"
+      },
+      {
+        "en": "48",
+        "as": "৪৮"
+      },
+      {
+        "en": "40",
+        "as": "৪০"
+      },
+      {
+        "en": "52",
+        "as": "৫২"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Two days' work = 1/33 + 1/66; time = 2 / (1/33 + 1/66) = 44 days.",
+      "as": "দুদিনৰ কাম = ১/৩৩ + ১/৬৬; সময় = ২ / (১/৩৩ + ১/৬৬) = ৪৪ দিন। শুদ্ধ উত্তৰ: ৪৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_alternate"
+    ],
+    "_kind": "work_alternate",
+    "_args": [
+      33,
+      66
+    ]
+  },
+  {
+    "id": "work-wages-049",
+    "q": {
+      "en": "A and B together can do a work in 15 days. They work together for 5 days, then A leaves and B finishes the work in 20 more days. How long would B alone take?",
+      "as": "A আৰু B একেলগে ১৫ দিনত কাম কৰিব পাৰে। ৫ দিন একেলগে কাম কৰি A য়ে এৰি যায় আৰু B য়ে ২০ দিনত বাকী কাম শেষ কৰে। B অকলে কিমান দিন ল'ব?"
+    },
+    "options": [
+      {
+        "en": "30",
+        "as": "৩০"
+      },
       {
         "en": "33",
         "as": "৩৩"
@@ -1575,30 +2011,294 @@
         "as": "২৭"
       },
       {
-        "en": "30",
-        "as": "৩০"
-      },
-      {
         "en": "36",
         "as": "৩৬"
       }
     ],
+    "correct": 0,
+    "explanation": {
+      "en": "Work in 5 days = 5/15; remaining = 1 - 5/15; B alone = 20 / (1 - 5/15) = 30 days.",
+      "as": "৫ দিনৰ কাম = ৫/১৫; বাকী = ১ - ৫/১৫; B অকলে = ২০ / (১ - ৫/১৫) = ৩০ দিন। শুদ্ধ উত্তৰ: ৩০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_leave"
+    ],
+    "_kind": "work_leave",
+    "_args": [
+      15,
+      5,
+      20
+    ]
+  },
+  {
+    "id": "work-wages-050",
+    "q": {
+      "en": "A and B together can do a work in 18 days. They work together for 6 days, then A leaves and B finishes the work in 24 more days. How long would B alone take?",
+      "as": "A আৰু B একেলগে ১৮ দিনত কাম কৰিব পাৰে। ৬ দিন একেলগে কাম কৰি A য়ে এৰি যায় আৰু B য়ে ২৪ দিনত বাকী কাম শেষ কৰে। B অকলে কিমান দিন ল'ব?"
+    },
+    "options": [
+      {
+        "en": "39",
+        "as": "৩৯"
+      },
+      {
+        "en": "36",
+        "as": "৩৬"
+      },
+      {
+        "en": "33",
+        "as": "৩৩"
+      },
+      {
+        "en": "42",
+        "as": "৪২"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Work in 6 days = 6/18; remaining = 1 - 6/18; B alone = 24 / (1 - 6/18) = 36 days.",
+      "as": "৬ দিনৰ কাম = ৬/১৮; বাকী = ১ - ৬/১৮; B অকলে = ২৪ / (১ - ৬/১৮) = ৩৬ দিন। শুদ্ধ উত্তৰ: ৩৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_leave"
+    ],
+    "_kind": "work_leave",
+    "_args": [
+      18,
+      6,
+      24
+    ]
+  },
+  {
+    "id": "work-wages-051",
+    "q": {
+      "en": "A and B together can do a work in 20 days. They work together for 4 days, then A leaves and B finishes the work in 30 more days. How long would B alone take?",
+      "as": "A আৰু B একেলগে ২০ দিনত কাম কৰিব পাৰে। ৪ দিন একেলগে কাম কৰি A য়ে এৰি যায় আৰু B য়ে ৩০ দিনত বাকী কাম শেষ কৰে। B অকলে কিমান দিন ল'ব?"
+    },
+    "options": [
+      {
+        "en": "41.25",
+        "as": "৪১.২৫"
+      },
+      {
+        "en": "33.75",
+        "as": "৩৩.৭৫"
+      },
+      {
+        "en": "37.5",
+        "as": "৩৭.৫"
+      },
+      {
+        "en": "45",
+        "as": "৪৫"
+      }
+    ],
     "correct": 2,
     "explanation": {
-      "en": "Work in 8 days = 8/20; remaining = 1 - 8/20; B alone = 18 / (1 - 8/20) = 30 days.",
-      "as": "৮ দিনৰ কাম = ৮/২০; বাকী = ১ - ৮/২০; B অকলে = ১৮ / (১ - ৮/২০) = ৩০ দিন।"
-    }
+      "en": "Work in 4 days = 4/20; remaining = 1 - 4/20; B alone = 30 / (1 - 4/20) = 37.5 days.",
+      "as": "৪ দিনৰ কাম = ৪/২০; বাকী = ১ - ৪/২০; B অকলে = ৩০ / (১ - ৪/২০) = ৩৭.৫ দিন। শুদ্ধ উত্তৰ: ৩৭.৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_leave"
+    ],
+    "_kind": "work_leave",
+    "_args": [
+      20,
+      4,
+      30
+    ]
+  },
+  {
+    "id": "work-wages-052",
+    "q": {
+      "en": "A and B together can do a work in 24 days. They work together for 8 days, then A leaves and B finishes the work in 36 more days. How long would B alone take?",
+      "as": "A আৰু B একেলগে ২৪ দিনত কাম কৰিব পাৰে। ৮ দিন একেলগে কাম কৰি A য়ে এৰি যায় আৰু B য়ে ৩৬ দিনত বাকী কাম শেষ কৰে। B অকলে কিমান দিন ল'ব?"
+    },
+    "options": [
+      {
+        "en": "59",
+        "as": "৫৯"
+      },
+      {
+        "en": "49",
+        "as": "৪৯"
+      },
+      {
+        "en": "64",
+        "as": "৬৪"
+      },
+      {
+        "en": "54",
+        "as": "৫৪"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Work in 8 days = 8/24; remaining = 1 - 8/24; B alone = 36 / (1 - 8/24) = 54 days.",
+      "as": "৮ দিনৰ কাম = ৮/২৪; বাকী = ১ - ৮/২৪; B অকলে = ৩৬ / (১ - ৮/২৪) = ৫৪ দিন। শুদ্ধ উত্তৰ: ৫৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_leave"
+    ],
+    "_kind": "work_leave",
+    "_args": [
+      24,
+      8,
+      36
+    ]
+  },
+  {
+    "id": "work-wages-053",
+    "q": {
+      "en": "A and B together can do a work in 30 days. They work together for 10 days, then A leaves and B finishes the work in 45 more days. How long would B alone take?",
+      "as": "A আৰু B একেলগে ৩০ দিনত কাম কৰিব পাৰে। ১০ দিন একেলগে কাম কৰি A য়ে এৰি যায় আৰু B য়ে ৪৫ দিনত বাকী কাম শেষ কৰে। B অকলে কিমান দিন ল'ব?"
+    },
+    "options": [
+      {
+        "en": "74.25",
+        "as": "৭৪.২৫"
+      },
+      {
+        "en": "60.75",
+        "as": "৬০.৭৫"
+      },
+      {
+        "en": "67.5",
+        "as": "৬৭.৫"
+      },
+      {
+        "en": "81",
+        "as": "৮১"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Work in 10 days = 10/30; remaining = 1 - 10/30; B alone = 45 / (1 - 10/30) = 67.5 days.",
+      "as": "১০ দিনৰ কাম = ১০/৩০; বাকী = ১ - ১০/৩০; B অকলে = ৪৫ / (১ - ১০/৩০) = ৬৭.৫ দিন। শুদ্ধ উত্তৰ: ৬৭.৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_leave"
+    ],
+    "_kind": "work_leave",
+    "_args": [
+      30,
+      10,
+      45
+    ]
   },
   {
     "id": "work-wages-054",
     "q": {
-      "en": "A and B together can do a work in 24 days. They work together for 6 days, then A leaves and B finishes the work in 36 more days. How long would B alone take?",
-      "as": "A আৰু B একেলগে ২৪ দিনত কাম কৰিব পাৰে। ৬ দিন একেলগে কাম কৰি A য়ে এৰি যায় আৰু B য়ে ৩৬ দিনত বাকী কাম শেষ কৰে। B অকলে কিমান দিন ল'ব?"
+      "en": "A and B together can do a work in 36 days. They work together for 12 days, then A leaves and B finishes the work in 54 more days. How long would B alone take?",
+      "as": "A আৰু B একেলগে ৩৬ দিনত কাম কৰিব পাৰে। ১২ দিন একেলগে কাম কৰি A য়ে এৰি যায় আৰু B য়ে ৫৪ দিনত বাকী কাম শেষ কৰে। B অকলে কিমান দিন ল'ব?"
+    },
+    "options": [
+      {
+        "en": "89",
+        "as": "৮৯"
+      },
+      {
+        "en": "73",
+        "as": "৭৩"
+      },
+      {
+        "en": "97",
+        "as": "৯৭"
+      },
+      {
+        "en": "81",
+        "as": "৮১"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Work in 12 days = 12/36; remaining = 1 - 12/36; B alone = 54 / (1 - 12/36) = 81 days.",
+      "as": "১২ দিনৰ কাম = ১২/৩৬; বাকী = ১ - ১২/৩৬; B অকলে = ৫৪ / (১ - ১২/৩৬) = ৮১ দিন। শুদ্ধ উত্তৰ: ৮১।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_leave"
+    ],
+    "_kind": "work_leave",
+    "_args": [
+      36,
+      12,
+      54
+    ]
+  },
+  {
+    "id": "work-wages-055",
+    "q": {
+      "en": "A and B work with efficiencies in the ratio 3 : 5. Together they finish a work in 12 days. How long would A alone take?",
+      "as": "A আৰু B ৰ দক্ষতা ৩ : ৫ অনুপাতত আছে। একেলগে ১২ দিনত কাম শেষ কৰে। A অকলে কিমান দিন ল'ব?"
+    },
+    "options": [
+      {
+        "en": "32",
+        "as": "৩২"
+      },
+      {
+        "en": "35",
+        "as": "৩৫"
+      },
+      {
+        "en": "29",
+        "as": "২৯"
+      },
+      {
+        "en": "38",
+        "as": "৩৮"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Together = 8 parts in 12 days; A's 3 parts take 12 x 8 / 3 = 32 days.",
+      "as": "একেলগে ১২ দিনত ৮ অংশ; A ৰ ৩ অংশই ১২ x ৮ / ৩ = ৩২ দিন ল'ব। শুদ্ধ উত্তৰ: ৩২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_efficiency_ratio"
+    ],
+    "_kind": "work_efficiency_ratio",
+    "_args": [
+      3,
+      5,
+      12
+    ]
+  },
+  {
+    "id": "work-wages-056",
+    "q": {
+      "en": "A and B work with efficiencies in the ratio 5 : 7. Together they finish a work in 20 days. How long would A alone take?",
+      "as": "A আৰু B ৰ দক্ষতা ৫ : ৭ অনুপাতত আছে। একেলগে ২০ দিনত কাম শেষ কৰে। A অকলে কিমান দিন ল'ব?"
     },
     "options": [
       {
         "en": "52",
         "as": "৫২"
+      },
+      {
+        "en": "48",
+        "as": "৪৮"
       },
       {
         "en": "44",
@@ -1607,113 +2307,73 @@
       {
         "en": "56",
         "as": "৫৬"
-      },
-      {
-        "en": "48",
-        "as": "৪৮"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Work in 6 days = 6/24; remaining = 1 - 6/24; B alone = 36 / (1 - 6/24) = 48 days.",
-      "as": "৬ দিনৰ কাম = ৬/২৪; বাকী = ১ - ৬/২৪; B অকলে = ৩৬ / (১ - ৬/২৪) = ৪৮ দিন।"
-    }
-  },
-  {
-    "id": "work-wages-055",
-    "q": {
-      "en": "A and B work with efficiencies in the ratio 2 : 3. Together they finish a work in 6 days. How long would A alone take?",
-      "as": "A আৰু B ৰ দক্ষতা ২ : ৩ অনুপাতত আছে। একেলগে ৬ দিনত কাম শেষ কৰে। A অকলে কিমান দিন ল'ব?"
-    },
-    "options": [
-      {
-        "en": "15",
-        "as": "১৫"
-      },
-      {
-        "en": "16",
-        "as": "১৬"
-      },
-      {
-        "en": "14",
-        "as": "১৪"
-      },
-      {
-        "en": "17",
-        "as": "১৭"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Together = 5 parts in 6 days; A's 2 parts take 6 x 5 / 2 = 15 days.",
-      "as": "একেলগে ৬ দিনত ৫ অংশ; A ৰ ২ অংশই ৬ x ৫ / ২ = ১৫ দিন ল'ব।"
-    }
-  },
-  {
-    "id": "work-wages-056",
-    "q": {
-      "en": "A and B work with efficiencies in the ratio 3 : 4. Together they finish a work in 12 days. How long would A alone take?",
-      "as": "A আৰু B ৰ দক্ষতা ৩ : ৪ অনুপাতত আছে। একেলগে ১২ দিনত কাম শেষ কৰে। A অকলে কিমান দিন ল'ব?"
-    },
-    "options": [
-      {
-        "en": "30",
-        "as": "৩০"
-      },
-      {
-        "en": "28",
-        "as": "২৮"
-      },
-      {
-        "en": "26",
-        "as": "২৬"
-      },
-      {
-        "en": "32",
-        "as": "৩২"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Together = 7 parts in 12 days; A's 3 parts take 12 x 7 / 3 = 28 days.",
-      "as": "একেলগে ১২ দিনত ৭ অংশ; A ৰ ৩ অংশই ১২ x ৭ / ৩ = ২৮ দিন ল'ব।"
-    }
+      "en": "Together = 12 parts in 20 days; A's 5 parts take 20 x 12 / 5 = 48 days.",
+      "as": "একেলগে ২০ দিনত ১২ অংশ; A ৰ ৫ অংশই ২০ x ১২ / ৫ = ৪৮ দিন ল'ব। শুদ্ধ উত্তৰ: ৪৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_efficiency_ratio"
+    ],
+    "_kind": "work_efficiency_ratio",
+    "_args": [
+      5,
+      7,
+      20
+    ]
   },
   {
     "id": "work-wages-057",
     "q": {
-      "en": "A and B work with efficiencies in the ratio 4 : 5. Together they finish a work in 20 days. How long would A alone take?",
-      "as": "A আৰু B ৰ দক্ষতা ৪ : ৫ অনুপাতত আছে। একেলগে ২০ দিনত কাম শেষ কৰে। A অকলে কিমান দিন ল'ব?"
+      "en": "A and B work with efficiencies in the ratio 7 : 9. Together they finish a work in 30 days. How long would A alone take?",
+      "as": "A আৰু B ৰ দক্ষতা ৭ : ৯ অনুপাতত আছে। একেলগে ৩০ দিনত কাম শেষ কৰে। A অকলে কিমান দিন ল'ব?"
     },
     "options": [
       {
-        "en": "49",
-        "as": "৪৯"
+        "en": "528/7",
+        "as": "৫২৮/৭"
       },
       {
-        "en": "41",
-        "as": "৪১"
+        "en": "432/7",
+        "as": "৪৩২/৭"
       },
       {
-        "en": "53",
-        "as": "৫৩"
+        "en": "576/7",
+        "as": "৫৭৬/৭"
       },
       {
-        "en": "45",
-        "as": "৪৫"
+        "en": "480/7",
+        "as": "৪৮০/৭"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Together = 9 parts in 20 days; A's 4 parts take 20 x 9 / 4 = 45 days.",
-      "as": "একেলগে ২০ দিনত ৯ অংশ; A ৰ ৪ অংশই ২০ x ৯ / ৪ = ৪৫ দিন ল'ব।"
-    }
+      "en": "Together = 16 parts in 30 days; A's 7 parts take 30 x 16 / 7 = 480/7 days.",
+      "as": "একেলগে ৩০ দিনত ১৬ অংশ; A ৰ ৭ অংশই ৩০ x ১৬ / ৭ = ৪৮০/৭ দিন ল'ব। শুদ্ধ উত্তৰ: ৪৮০/৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_efficiency_ratio"
+    ],
+    "_kind": "work_efficiency_ratio",
+    "_args": [
+      7,
+      9,
+      30
+    ]
   },
   {
     "id": "work-wages-058",
     "q": {
-      "en": "A and B work with efficiencies in the ratio 5 : 6. Together they finish a work in 30 days. How long would A alone take?",
-      "as": "A আৰু B ৰ দক্ষতা ৫ : ৬ অনুপাতত আছে। একেলগে ৩০ দিনত কাম শেষ কৰে। A অকলে কিমান দিন ল'ব?"
+      "en": "A and B work with efficiencies in the ratio 4 : 7. Together they finish a work in 24 days. How long would A alone take?",
+      "as": "A আৰু B ৰ দক্ষতা ৪ : ৭ অনুপাতত আছে। একেলগে ২৪ দিনত কাম শেষ কৰে। A অকলে কিমান দিন ল'ব?"
     },
     "options": [
       {
@@ -1735,585 +2395,707 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Together = 11 parts in 30 days; A's 5 parts take 30 x 11 / 5 = 66 days.",
-      "as": "একেলগে ৩০ দিনত ১১ অংশ; A ৰ ৫ অংশই ৩০ x ১১ / ৫ = ৬৬ দিন ল'ব।"
-    }
+      "en": "Together = 11 parts in 24 days; A's 4 parts take 24 x 11 / 4 = 66 days.",
+      "as": "একেলগে ২৪ দিনত ১১ অংশ; A ৰ ৪ অংশই ২৪ x ১১ / ৪ = ৬৬ দিন ল'ব। শুদ্ধ উত্তৰ: ৬৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_efficiency_ratio"
+    ],
+    "_kind": "work_efficiency_ratio",
+    "_args": [
+      4,
+      7,
+      24
+    ]
   },
   {
     "id": "work-wages-059",
     "q": {
-      "en": "A and B work with efficiencies in the ratio 2 : 5. Together they finish a work in 14 days. How long would A alone take?",
-      "as": "A আৰু B ৰ দক্ষতা ২ : ৫ অনুপাতত আছে। একেলগে ১৪ দিনত কাম শেষ কৰে। A অকলে কিমান দিন ল'ব?"
+      "en": "A and B work with efficiencies in the ratio 8 : 11. Together they finish a work in 18 days. How long would A alone take?",
+      "as": "A আৰু B ৰ দক্ষতা ৮ : ১১ অনুপাতত আছে। একেলগে ১৮ দিনত কাম শেষ কৰে। A অকলে কিমান দিন ল'ব?"
     },
     "options": [
       {
-        "en": "53",
-        "as": "৫৩"
+        "en": "47.025",
+        "as": "৪৭.০২৫"
       },
       {
-        "en": "49",
-        "as": "৪৯"
+        "en": "42.75",
+        "as": "৪২.৭৫"
       },
       {
-        "en": "45",
-        "as": "৪৫"
+        "en": "38.475",
+        "as": "৩৮.৪৭৫"
       },
       {
-        "en": "57",
-        "as": "৫৭"
+        "en": "51.3",
+        "as": "৫১.৩"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Together = 7 parts in 14 days; A's 2 parts take 14 x 7 / 2 = 49 days.",
-      "as": "একেলগে ১৪ দিনত ৭ অংশ; A ৰ ২ অংশই ১৪ x ৭ / ২ = ৪৯ দিন ল'ব।"
-    }
+      "en": "Together = 19 parts in 18 days; A's 8 parts take 18 x 19 / 8 = 42.75 days.",
+      "as": "একেলগে ১৮ দিনত ১৯ অংশ; A ৰ ৮ অংশই ১৮ x ১৯ / ৮ = ৪২.৭৫ দিন ল'ব। শুদ্ধ উত্তৰ: ৪২.৭৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_efficiency_ratio"
+    ],
+    "_kind": "work_efficiency_ratio",
+    "_args": [
+      8,
+      11,
+      18
+    ]
   },
   {
     "id": "work-wages-060",
     "q": {
-      "en": "A and B work with efficiencies in the ratio 3 : 5. Together they finish a work in 24 days. How long would A alone take?",
-      "as": "A আৰু B ৰ দক্ষতা ৩ : ৫ অনুপাতত আছে। একেলগে ২৪ দিনত কাম শেষ কৰে। A অকলে কিমান দিন ল'ব?"
+      "en": "A and B work with efficiencies in the ratio 9 : 13. Together they finish a work in 27 days. How long would A alone take?",
+      "as": "A আৰু B ৰ দক্ষতা ৯ : ১৩ অনুপাতত আছে। একেলগে ২৭ দিনত কাম শেষ কৰে। A অকলে কিমান দিন ল'ব?"
     },
     "options": [
       {
-        "en": "70",
-        "as": "৭০"
+        "en": "72",
+        "as": "৭২"
       },
       {
-        "en": "58",
-        "as": "৫৮"
+        "en": "60",
+        "as": "৬০"
       },
       {
-        "en": "64",
-        "as": "৬৪"
+        "en": "66",
+        "as": "৬৬"
       },
       {
-        "en": "76",
-        "as": "৭৬"
+        "en": "78",
+        "as": "৭৮"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Together = 8 parts in 24 days; A's 3 parts take 24 x 8 / 3 = 64 days.",
-      "as": "একেলগে ২৪ দিনত ৮ অংশ; A ৰ ৩ অংশই ২৪ x ৮ / ৩ = ৬৪ দিন ল'ব।"
-    }
+      "en": "Together = 22 parts in 27 days; A's 9 parts take 27 x 22 / 9 = 66 days.",
+      "as": "একেলগে ২৭ দিনত ২২ অংশ; A ৰ ৯ অংশই ২৭ x ২২ / ৯ = ৬৬ দিন ল'ব। শুদ্ধ উত্তৰ: ৬৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_efficiency_ratio"
+    ],
+    "_kind": "work_efficiency_ratio",
+    "_args": [
+      9,
+      13,
+      27
+    ]
   },
   {
     "id": "work-wages-061",
     "q": {
-      "en": "12 men can do a work in 10 days. How many days will 8 men take?",
-      "as": "১২ জন মানুহে ১০ দিনত কাম কৰিব পাৰে। ৮ জনে কিমান দিন ল'ব?"
+      "en": "16 men can do a work in 15 days. How many days will 10 men take?",
+      "as": "১৬ জন মানুহে ১৫ দিনত কাম কৰিব পাৰে। ১০ জনে কিমান দিন ল'ব?"
     },
     "options": [
       {
-        "en": "16",
-        "as": "১৬"
+        "en": "26",
+        "as": "২৬"
       },
       {
-        "en": "15",
-        "as": "১৫"
+        "en": "24",
+        "as": "২৪"
       },
       {
-        "en": "14",
-        "as": "১৪"
+        "en": "22",
+        "as": "২২"
       },
       {
-        "en": "17",
-        "as": "১৭"
+        "en": "28",
+        "as": "২৮"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Men x days is constant: 12 x 10 = 8 x D; D = 15 days.",
-      "as": "মানুহ x দিন স্থিৰ: ১২ x ১০ = ৮ x D; D = ১৫ দিন।"
-    }
+      "en": "Men x days is constant: 16 x 15 = 10 x D; D = 24 days.",
+      "as": "মানুহ x দিন স্থিৰ: ১৬ x ১৫ = ১০ x D; D = ২৪ দিন। শুদ্ধ উত্তৰ: ২৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_men_days"
+    ],
+    "_kind": "work_men_days",
+    "_args": [
+      16,
+      15,
+      10
+    ]
   },
   {
     "id": "work-wages-062",
     "q": {
-      "en": "8 men can do a work in 15 days. How many days will 10 men take?",
-      "as": "৮ জন মানুহে ১৫ দিনত কাম কৰিব পাৰে। ১০ জনে কিমান দিন ল'ব?"
+      "en": "20 men can do a work in 18 days. How many days will 12 men take?",
+      "as": "২০ জন মানুহে ১৮ দিনত কাম কৰিব পাৰে। ১২ জনে কিমান দিন ল'ব?"
     },
     "options": [
       {
-        "en": "13",
-        "as": "১৩"
+        "en": "33",
+        "as": "৩৩"
       },
       {
-        "en": "11",
-        "as": "১১"
+        "en": "27",
+        "as": "২৭"
       },
       {
-        "en": "12",
-        "as": "১২"
+        "en": "30",
+        "as": "৩০"
       },
       {
-        "en": "14",
-        "as": "১৪"
+        "en": "36",
+        "as": "৩৬"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Men x days is constant: 8 x 15 = 10 x D; D = 12 days.",
-      "as": "মানুহ x দিন স্থিৰ: ৮ x ১৫ = ১০ x D; D = ১২ দিন।"
-    }
+      "en": "Men x days is constant: 20 x 18 = 12 x D; D = 30 days.",
+      "as": "মানুহ x দিন স্থিৰ: ২০ x ১৮ = ১২ x D; D = ৩০ দিন। শুদ্ধ উত্তৰ: ৩০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_men_days"
+    ],
+    "_kind": "work_men_days",
+    "_args": [
+      20,
+      18,
+      12
+    ]
   },
   {
     "id": "work-wages-063",
     "q": {
-      "en": "10 men can do a work in 12 days. How many days will 8 men take?",
-      "as": "১০ জন মানুহে ১২ দিনত কাম কৰিব পাৰে। ৮ জনে কিমান দিন ল'ব?"
+      "en": "14 men can do a work in 25 days. How many days will 10 men take?",
+      "as": "১৪ জন মানুহে ২৫ দিনত কাম কৰিব পাৰে। ১০ জনে কিমান দিন ল'ব?"
     },
     "options": [
       {
-        "en": "16",
-        "as": "১৬"
+        "en": "38",
+        "as": "৩৮"
       },
       {
-        "en": "14",
-        "as": "১৪"
+        "en": "32",
+        "as": "৩২"
       },
       {
-        "en": "17",
-        "as": "১৭"
+        "en": "41",
+        "as": "৪১"
       },
       {
-        "en": "15",
-        "as": "১৫"
+        "en": "35",
+        "as": "৩৫"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Men x days is constant: 10 x 12 = 8 x D; D = 15 days.",
-      "as": "মানুহ x দিন স্থিৰ: ১০ x ১২ = ৮ x D; D = ১৫ দিন।"
-    }
+      "en": "Men x days is constant: 14 x 25 = 10 x D; D = 35 days.",
+      "as": "মানুহ x দিন স্থিৰ: ১৪ x ২৫ = ১০ x D; D = ৩৫ দিন। শুদ্ধ উত্তৰ: ৩৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_men_days"
+    ],
+    "_kind": "work_men_days",
+    "_args": [
+      14,
+      25,
+      10
+    ]
   },
   {
     "id": "work-wages-064",
     "q": {
-      "en": "6 men can do a work in 20 days. How many days will 12 men take?",
-      "as": "৬ জন মানুহে ২০ দিনত কাম কৰিব পাৰে। ১২ জনে কিমান দিন ল'ব?"
+      "en": "22 men can do a work in 12 days. How many days will 8 men take?",
+      "as": "২২ জন মানুহে ১২ দিনত কাম কৰিব পাৰে। ৮ জনে কিমান দিন ল'ব?"
     },
     "options": [
       {
-        "en": "10",
-        "as": "১০"
+        "en": "33",
+        "as": "৩৩"
       },
       {
-        "en": "11",
-        "as": "১১"
+        "en": "36",
+        "as": "৩৬"
       },
       {
-        "en": "9",
-        "as": "৯"
+        "en": "30",
+        "as": "৩০"
       },
       {
-        "en": "12",
-        "as": "১২"
+        "en": "39",
+        "as": "৩৯"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Men x days is constant: 6 x 20 = 12 x D; D = 10 days.",
-      "as": "মানুহ x দিন স্থিৰ: ৬ x ২০ = ১২ x D; D = ১০ দিন।"
-    }
+      "en": "Men x days is constant: 22 x 12 = 8 x D; D = 33 days.",
+      "as": "মানুহ x দিন স্থিৰ: ২২ x ১২ = ৮ x D; D = ৩৩ দিন। শুদ্ধ উত্তৰ: ৩৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_men_days"
+    ],
+    "_kind": "work_men_days",
+    "_args": [
+      22,
+      12,
+      8
+    ]
   },
   {
     "id": "work-wages-065",
     "q": {
-      "en": "9 men can do a work in 16 days. How many days will 12 men take?",
-      "as": "৯ জন মানুহে ১৬ দিনত কাম কৰিব পাৰে। ১২ জনে কিমান দিন ল'ব?"
+      "en": "25 men can do a work in 16 days. How many days will 20 men take?",
+      "as": "২৫ জন মানুহে ১৬ দিনত কাম কৰিব পাৰে। ২০ জনে কিমান দিন ল'ব?"
     },
     "options": [
       {
-        "en": "12",
-        "as": "১২"
+        "en": "20",
+        "as": "২০"
       },
       {
-        "en": "13",
-        "as": "১৩"
+        "en": "22",
+        "as": "২২"
       },
       {
-        "en": "11",
-        "as": "১১"
+        "en": "18",
+        "as": "১৮"
       },
       {
-        "en": "14",
-        "as": "১৪"
+        "en": "24",
+        "as": "২৪"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Men x days is constant: 9 x 16 = 12 x D; D = 12 days.",
-      "as": "মানুহ x দিন স্থিৰ: ৯ x ১৬ = ১২ x D; D = ১২ দিন।"
-    }
+      "en": "Men x days is constant: 25 x 16 = 20 x D; D = 20 days.",
+      "as": "মানুহ x দিন স্থিৰ: ২৫ x ১৬ = ২০ x D; D = ২০ দিন। শুদ্ধ উত্তৰ: ২০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_men_days"
+    ],
+    "_kind": "work_men_days",
+    "_args": [
+      25,
+      16,
+      20
+    ]
   },
   {
     "id": "work-wages-066",
     "q": {
-      "en": "15 men can do a work in 8 days. How many days will 10 men take?",
-      "as": "১৫ জন মানুহে ৮ দিনত কাম কৰিব পাৰে। ১০ জনে কিমান দিন ল'ব?"
+      "en": "28 men can do a work in 15 days. How many days will 21 men take?",
+      "as": "২৮ জন মানুহে ১৫ দিনত কাম কৰিব পাৰে। ২১ জনে কিমান দিন ল'ব?"
     },
     "options": [
       {
-        "en": "13",
-        "as": "১৩"
+        "en": "22",
+        "as": "২২"
       },
       {
-        "en": "12",
-        "as": "১২"
+        "en": "20",
+        "as": "২০"
       },
       {
-        "en": "11",
-        "as": "১১"
+        "en": "18",
+        "as": "১৮"
       },
       {
-        "en": "14",
-        "as": "১৪"
+        "en": "24",
+        "as": "২৪"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Men x days is constant: 15 x 8 = 10 x D; D = 12 days.",
-      "as": "মানুহ x দিন স্থিৰ: ১৫ x ৮ = ১০ x D; D = ১২ দিন।"
-    }
+      "en": "Men x days is constant: 28 x 15 = 21 x D; D = 20 days.",
+      "as": "মানুহ x দিন স্থিৰ: ২৮ x ১৫ = ২১ x D; D = ২০ দিন। শুদ্ধ উত্তৰ: ২০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_men_days"
+    ],
+    "_kind": "work_men_days",
+    "_args": [
+      28,
+      15,
+      21
+    ]
   },
   {
     "id": "work-wages-067",
     "q": {
-      "en": "A, B and C alone can do a work in 10, 20 and 30 days. Together they receive Rs 11000. Find A's share.",
-      "as": "A, B আৰু C অকলে ১০, ২০ আৰু ৩০ দিনত কাম কৰিব পাৰে। একেলগে ১১০০০ টকা পায়। A ৰ অংশ নিৰ্ণয় কৰা।"
+      "en": "A, B and C alone can do a work in 15, 30 and 45 days. Together they receive Rs 33000. Find A's share.",
+      "as": "A, B আৰু C অকলে ১৫, ৩০ আৰু ৪৫ দিনত কাম কৰিব পাৰে। একেলগে ৩৩০০০ টকা পায়। A ৰ অংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 6600",
-        "as": "Rs ৬৬০০"
+        "en": "Rs 19800",
+        "as": "Rs ১৯৮০০"
       },
       {
-        "en": "Rs 5400",
-        "as": "Rs ৫৪০০"
+        "en": "Rs 16200",
+        "as": "Rs ১৬২০০"
       },
       {
-        "en": "Rs 6000",
-        "as": "Rs ৬০০০"
+        "en": "Rs 18000",
+        "as": "Rs ১৮০০০"
       },
       {
-        "en": "Rs 7200",
-        "as": "Rs ৭২০০"
+        "en": "Rs 21600",
+        "as": "Rs ২১৬০০"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Rate ratio = 1/10 : 1/20 : 1/30; A's share = Rs 6000.",
-      "as": "হাৰৰ অনুপাত = ১/১০ : ১/২০ : ১/৩০; A ৰ অংশ = ৬০০০ টকা।"
-    }
+      "en": "Rate ratio = 1/15 : 1/30 : 1/45; A's share = Rs 18000.",
+      "as": "হাৰৰ অনুপাত = ১/১৫ : ১/৩০ : ১/৪৫; A ৰ অংশ = ১৮০০০ টকা। শুদ্ধ উত্তৰ: Rs ১৮০০০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Wage",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_wages_three"
+    ],
+    "_kind": "work_wages_three",
+    "_args": [
+      15,
+      30,
+      45,
+      33000
+    ]
   },
   {
     "id": "work-wages-068",
     "q": {
-      "en": "A, B and C alone can do a work in 12, 24 and 36 days. Together they receive Rs 13200. Find A's share.",
-      "as": "A, B আৰু C অকলে ১২, ২৪ আৰু ৩৬ দিনত কাম কৰিব পাৰে। একেলগে ১৩২০০ টকা পায়। A ৰ অংশ নিৰ্ণয় কৰা।"
+      "en": "A, B and C alone can do a work in 18, 36 and 54 days. Together they receive Rs 39600. Find A's share.",
+      "as": "A, B আৰু C অকলে ১৮, ৩৬ আৰু ৫৪ দিনত কাম কৰিব পাৰে। একেলগে ৩৯৬০০ টকা পায়। A ৰ অংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 7920",
-        "as": "Rs ৭৯২০"
+        "en": "Rs 23760",
+        "as": "Rs ২৩৭৬০"
       },
       {
-        "en": "Rs 6480",
-        "as": "Rs ৬৪৮০"
+        "en": "Rs 19440",
+        "as": "Rs ১৯৪৪০"
       },
       {
-        "en": "Rs 8640",
-        "as": "Rs ৮৬৪০"
+        "en": "Rs 25920",
+        "as": "Rs ২৫৯২০"
       },
       {
-        "en": "Rs 7200",
-        "as": "Rs ৭২০০"
+        "en": "Rs 21600",
+        "as": "Rs ২১৬০০"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Rate ratio = 1/12 : 1/24 : 1/36; A's share = Rs 7200.",
-      "as": "হাৰৰ অনুপাত = ১/১২ : ১/২৪ : ১/৩৬; A ৰ অংশ = ৭২০০ টকা।"
-    }
+      "en": "Rate ratio = 1/18 : 1/36 : 1/54; A's share = Rs 21600.",
+      "as": "হাৰৰ অনুপাত = ১/১৮ : ১/৩৬ : ১/৫৪; A ৰ অংশ = ২১৬০০ টকা। শুদ্ধ উত্তৰ: Rs ২১৬০০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Wage",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_wages_three"
+    ],
+    "_kind": "work_wages_three",
+    "_args": [
+      18,
+      36,
+      54,
+      39600
+    ]
   },
   {
     "id": "work-wages-069",
     "q": {
-      "en": "A, B and C alone can do a work in 15, 30 and 45 days. Together they receive Rs 9900. Find A's share.",
-      "as": "A, B আৰু C অকলে ১৫, ৩০ আৰু ৪৫ দিনত কাম কৰিব পাৰে। একেলগে ৯৯০০ টকা পায়। A ৰ অংশ নিৰ্ণয় কৰা।"
+      "en": "A, B and C alone can do a work in 20, 45 and 60 days. Together they receive Rs 48000. Find A's share.",
+      "as": "A, B আৰু C অকলে ২০, ৪৫ আৰু ৬০ দিনত কাম কৰিব পাৰে। একেলগে ৪৮০০০ টকা পায়। A ৰ অংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 5940",
-        "as": "Rs ৫৯৪০"
+        "en": "Rs 29700",
+        "as": "Rs ২৯৭০০"
       },
       {
-        "en": "Rs 4860",
-        "as": "Rs ৪৮৬০"
+        "en": "Rs 24300",
+        "as": "Rs ২৪৩০০"
       },
       {
-        "en": "Rs 5400",
-        "as": "Rs ৫৪০০"
+        "en": "Rs 27000",
+        "as": "Rs ২৭০০০"
       },
       {
-        "en": "Rs 6480",
-        "as": "Rs ৬৪৮০"
+        "en": "Rs 32400",
+        "as": "Rs ৩২৪০০"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Rate ratio = 1/15 : 1/30 : 1/45; A's share = Rs 5400.",
-      "as": "হাৰৰ অনুপাত = ১/১৫ : ১/৩০ : ১/৪৫; A ৰ অংশ = ৫৪০০ টকা।"
-    }
+      "en": "Rate ratio = 1/20 : 1/45 : 1/60; A's share = Rs 27000.",
+      "as": "হাৰৰ অনুপাত = ১/২০ : ১/৪৫ : ১/৬০; A ৰ অংশ = ২৭০০০ টকা। শুদ্ধ উত্তৰ: Rs ২৭০০০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Wage",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_wages_three"
+    ],
+    "_kind": "work_wages_three",
+    "_args": [
+      20,
+      45,
+      60,
+      48000
+    ]
   },
   {
     "id": "work-wages-070",
     "q": {
-      "en": "A, B and C alone can do a work in 20, 40 and 60 days. Together they receive Rs 13200. Find A's share.",
-      "as": "A, B আৰু C অকলে ২০, ৪০ আৰু ৬০ দিনত কাম কৰিব পাৰে। একেলগে ১৩২০০ টকা পায়। A ৰ অংশ নিৰ্ণয় কৰা।"
+      "en": "A, B and C alone can do a work in 24, 40 and 60 days. Together they receive Rs 56000. Find A's share.",
+      "as": "A, B আৰু C অকলে ২৪, ৪০ আৰু ৬০ দিনত কাম কৰিব পাৰে। একেলগে ৫৬০০০ টকা পায়। A ৰ অংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 7920",
-        "as": "Rs ৭৯২০"
+        "en": "Rs 30800",
+        "as": "Rs ৩০৮০০"
       },
       {
-        "en": "Rs 6480",
-        "as": "Rs ৬৪৮০"
+        "en": "Rs 25200",
+        "as": "Rs ২৫২০০"
       },
       {
-        "en": "Rs 8640",
-        "as": "Rs ৮৬৪০"
+        "en": "Rs 33600",
+        "as": "Rs ৩৩৬০০"
       },
       {
-        "en": "Rs 7200",
-        "as": "Rs ৭২০০"
+        "en": "Rs 28000",
+        "as": "Rs ২৮০০০"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Rate ratio = 1/20 : 1/40 : 1/60; A's share = Rs 7200.",
-      "as": "হাৰৰ অনুপাত = ১/২০ : ১/৪০ : ১/৬০; A ৰ অংশ = ৭২০০ টকা।"
-    }
+      "en": "Rate ratio = 1/24 : 1/40 : 1/60; A's share = Rs 28000.",
+      "as": "হাৰৰ অনুপাত = ১/২৪ : ১/৪০ : ১/৬০; A ৰ অংশ = ২৮০০০ টকা। শুদ্ধ উত্তৰ: Rs ২৮০০০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Wage",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_wages_three"
+    ],
+    "_kind": "work_wages_three",
+    "_args": [
+      24,
+      40,
+      60,
+      56000
+    ]
   },
   {
     "id": "work-wages-071",
     "q": {
-      "en": "A, B and C alone can do a work in 6, 12 and 18 days. Together they receive Rs 6600. Find A's share.",
-      "as": "A, B আৰু C অকলে ৬, ১২ আৰু ১৮ দিনত কাম কৰিব পাৰে। একেলগে ৬৬০০ টকা পায়। A ৰ অংশ নিৰ্ণয় কৰা।"
+      "en": "A, B and C alone can do a work in 14, 21 and 42 days. Together they receive Rs 42000. Find A's share.",
+      "as": "A, B আৰু C অকলে ১৪, ২১ আৰু ৪২ দিনত কাম কৰিব পাৰে। একেলগে ৪২০০০ টকা পায়। A ৰ অংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 3600",
-        "as": "Rs ৩৬০০"
+        "en": "Rs 21000",
+        "as": "Rs ২১০০০"
       },
       {
-        "en": "Rs 3960",
-        "as": "Rs ৩৯৬০"
+        "en": "Rs 23100",
+        "as": "Rs ২৩১০০"
       },
       {
-        "en": "Rs 3240",
-        "as": "Rs ৩২৪০"
+        "en": "Rs 18900",
+        "as": "Rs ১৮৯০০"
       },
       {
-        "en": "Rs 4320",
-        "as": "Rs ৪৩২০"
+        "en": "Rs 25200",
+        "as": "Rs ২৫২০০"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Rate ratio = 1/6 : 1/12 : 1/18; A's share = Rs 3600.",
-      "as": "হাৰৰ অনুপাত = ১/৬ : ১/১২ : ১/১৮; A ৰ অংশ = ৩৬০০ টকা।"
-    }
+      "en": "Rate ratio = 1/14 : 1/21 : 1/42; A's share = Rs 21000.",
+      "as": "হাৰৰ অনুপাত = ১/১৪ : ১/২১ : ১/৪২; A ৰ অংশ = ২১০০০ টকা। শুদ্ধ উত্তৰ: Rs ২১০০০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Wage",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_wages_three"
+    ],
+    "_kind": "work_wages_three",
+    "_args": [
+      14,
+      21,
+      42,
+      42000
+    ]
   },
   {
     "id": "work-wages-072",
     "q": {
-      "en": "A, B and C alone can do a work in 9, 18 and 27 days. Together they receive Rs 9900. Find A's share.",
-      "as": "A, B আৰু C অকলে ৯, ১৮ আৰু ২৭ দিনত কাম কৰিব পাৰে। একেলগে ৯৯০০ টকা পায়। A ৰ অংশ নিৰ্ণয় কৰা।"
+      "en": "A, B and C alone can do a work in 16, 24 and 48 days. Together they receive Rs 48000. Find A's share.",
+      "as": "A, B আৰু C অকলে ১৬, ২৪ আৰু ৪৮ দিনত কাম কৰিব পাৰে। একেলগে ৪৮০০০ টকা পায়। A ৰ অংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 5940",
-        "as": "Rs ৫৯৪০"
+        "en": "Rs 26400",
+        "as": "Rs ২৬৪০০"
       },
       {
-        "en": "Rs 5400",
-        "as": "Rs ৫৪০০"
+        "en": "Rs 24000",
+        "as": "Rs ২৪০০০"
       },
       {
-        "en": "Rs 4860",
-        "as": "Rs ৪৮৬০"
+        "en": "Rs 21600",
+        "as": "Rs ২১৬০০"
       },
       {
-        "en": "Rs 6480",
-        "as": "Rs ৬৪৮০"
+        "en": "Rs 28800",
+        "as": "Rs ২৮৮০০"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Rate ratio = 1/9 : 1/18 : 1/27; A's share = Rs 5400.",
-      "as": "হাৰৰ অনুপাত = ১/৯ : ১/১৮ : ১/২৭; A ৰ অংশ = ৫৪০০ টকা।"
-    }
+      "en": "Rate ratio = 1/16 : 1/24 : 1/48; A's share = Rs 24000.",
+      "as": "হাৰৰ অনুপাত = ১/১৬ : ১/২৪ : ১/৪৮; A ৰ অংশ = ২৪০০০ টকা। শুদ্ধ উত্তৰ: Rs ২৪০০০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Wage",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_wages_three"
+    ],
+    "_kind": "work_wages_three",
+    "_args": [
+      16,
+      24,
+      48,
+      48000
+    ]
   },
   {
     "id": "work-wages-073",
     "q": {
-      "en": "A works 8 hours a day for 12 days and B works 6 hours a day for 10 days. Find the ratio of the work done by A and B.",
-      "as": "A য়ে ১২ দিনত দিনে ৮ ঘণ্টা আৰু B য়ে ১০ দিনত দিনে ৬ ঘণ্টা কাম কৰে। A আৰু B ৰ কামৰ অনুপাত নিৰ্ণয় কৰা।"
+      "en": "A works 9 hours a day for 18 days and B works 12 hours a day for 15 days. Find the ratio of the work done by A and B.",
+      "as": "A য়ে ১৮ দিনত দিনে ৯ ঘণ্টা আৰু B য়ে ১৫ দিনত দিনে ১২ ঘণ্টা কাম কৰে। A আৰু B ৰ কামৰ অনুপাত নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "4:3",
-        "as": "৪:৩"
+        "en": "3:4",
+        "as": "৩:৪"
       },
       {
         "en": "6:5",
         "as": "৬:৫"
       },
       {
-        "en": "10:9",
-        "as": "১০:৯"
+        "en": "5:8",
+        "as": "৫:৮"
       },
       {
-        "en": "8:5",
-        "as": "৮:৫"
+        "en": "9:10",
+        "as": "৯:১০"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Work ratio = 8 x 12 : 6 x 10 = 96 : 60 = 8:5.",
-      "as": "কামৰ অনুপাত = ৮ x ১২ : ৬ x ১০ = ৯৬ : ৬০ = ৮:৫।"
-    }
+      "en": "Work ratio = 9 x 18 : 12 x 15 = 162 : 180 = 9:10.",
+      "as": "কামৰ অনুপাত = ৯ x ১৮ : ১২ x ১৫ = ১৬২ : ১৮০ = ৯:১০। শুদ্ধ উত্তৰ: ৯:১০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_hours_ratio"
+    ],
+    "_kind": "work_hours_ratio",
+    "_args": [
+      9,
+      18,
+      12,
+      15
+    ]
   },
   {
     "id": "work-wages-074",
     "q": {
-      "en": "A works 10 hours a day for 15 days and B works 8 hours a day for 12 days. Find the ratio of the work done by A and B.",
-      "as": "A য়ে ১৫ দিনত দিনে ১০ ঘণ্টা আৰু B য়ে ১২ দিনত দিনে ৮ ঘণ্টা কাম কৰে। A আৰু B ৰ কামৰ অনুপাত নিৰ্ণয় কৰা।"
+      "en": "A works 10 hours a day for 24 days and B works 8 hours a day for 20 days. Find the ratio of the work done by A and B.",
+      "as": "A য়ে ২৪ দিনত দিনে ১০ ঘণ্টা আৰু B য়ে ২০ দিনত দিনে ৮ ঘণ্টা কাম কৰে। A আৰু B ৰ কামৰ অনুপাত নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "25:16",
-        "as": "২৫:১৬"
+        "en": "3:2",
+        "as": "৩:২"
       },
       {
         "en": "5:4",
         "as": "৫:৪"
       },
       {
-        "en": "1:1",
-        "as": "১:১"
+        "en": "6:5",
+        "as": "৬:৫"
       },
       {
-        "en": "16:25",
-        "as": "১৬:২৫"
+        "en": "25:24",
+        "as": "২৫:২৪"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Work ratio = 10 x 15 : 8 x 12 = 150 : 96 = 25:16.",
-      "as": "কামৰ অনুপাত = ১০ x ১৫ : ৮ x ১২ = ১৫০ : ৯৬ = ২৫:১৬।"
-    }
+      "en": "Work ratio = 10 x 24 : 8 x 20 = 240 : 160 = 3:2.",
+      "as": "কামৰ অনুপাত = ১০ x ২৪ : ৮ x ২০ = ২৪০ : ১৬০ = ৩:২। শুদ্ধ উত্তৰ: ৩:২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_hours_ratio"
+    ],
+    "_kind": "work_hours_ratio",
+    "_args": [
+      10,
+      24,
+      8,
+      20
+    ]
   },
   {
     "id": "work-wages-075",
     "q": {
-      "en": "A works 6 hours a day for 20 days and B works 8 hours a day for 12 days. Find the ratio of the work done by A and B.",
-      "as": "A য়ে ২০ দিনত দিনে ৬ ঘণ্টা আৰু B য়ে ১২ দিনত দিনে ৮ ঘণ্টা কাম কৰে। A আৰু B ৰ কামৰ অনুপাত নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "3:4",
-        "as": "৩:৪"
-      },
-      {
-        "en": "5:4",
-        "as": "৫:৪"
-      },
-      {
-        "en": "5:3",
-        "as": "৫:৩"
-      },
-      {
-        "en": "9:20",
-        "as": "৯:২০"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Work ratio = 6 x 20 : 8 x 12 = 120 : 96 = 5:4.",
-      "as": "কামৰ অনুপাত = ৬ x ২০ : ৮ x ১২ = ১২০ : ৯৬ = ৫:৪।"
-    }
-  },
-  {
-    "id": "work-wages-076",
-    "q": {
-      "en": "A works 12 hours a day for 10 days and B works 10 hours a day for 15 days. Find the ratio of the work done by A and B.",
-      "as": "A য়ে ১০ দিনত দিনে ১২ ঘণ্টা আৰু B য়ে ১৫ দিনত দিনে ১০ ঘণ্টা কাম কৰে। A আৰু B ৰ কামৰ অনুপাত নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "6:5",
-        "as": "৬:৫"
-      },
-      {
-        "en": "2:3",
-        "as": "২:৩"
-      },
-      {
-        "en": "4:5",
-        "as": "৪:৫"
-      },
-      {
-        "en": "9:5",
-        "as": "৯:৫"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Work ratio = 12 x 10 : 10 x 15 = 120 : 150 = 4:5.",
-      "as": "কামৰ অনুপাত = ১২ x ১০ : ১০ x ১৫ = ১২০ : ১৫০ = ৪:৫।"
-    }
-  },
-  {
-    "id": "work-wages-077",
-    "q": {
-      "en": "A works 9 hours a day for 16 days and B works 12 hours a day for 10 days. Find the ratio of the work done by A and B.",
-      "as": "A য়ে ১৬ দিনত দিনে ৯ ঘণ্টা আৰু B য়ে ১০ দিনত দিনে ১২ ঘণ্টা কাম কৰে। A আৰু B ৰ কামৰ অনুপাত নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "3:4",
-        "as": "৩:৪"
-      },
-      {
-        "en": "6:5",
-        "as": "৬:৫"
-      },
-      {
-        "en": "8:5",
-        "as": "৮:৫"
-      },
-      {
-        "en": "15:32",
-        "as": "১৫:৩২"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Work ratio = 9 x 16 : 12 x 10 = 144 : 120 = 6:5.",
-      "as": "কামৰ অনুপাত = ৯ x ১৬ : ১২ x ১০ = ১৪৪ : ১২০ = ৬:৫।"
-    }
-  },
-  {
-    "id": "work-wages-078",
-    "q": {
-      "en": "A works 7 hours a day for 18 days and B works 9 hours a day for 12 days. Find the ratio of the work done by A and B.",
-      "as": "A য়ে ১৮ দিনত দিনে ৭ ঘণ্টা আৰু B য়ে ১২ দিনত দিনে ৯ ঘণ্টা কাম কৰে। A আৰু B ৰ কামৰ অনুপাত নিৰ্ণয় কৰা।"
+      "en": "A works 7 hours a day for 24 days and B works 9 hours a day for 14 days. Find the ratio of the work done by A and B.",
+      "as": "A য়ে ২৪ দিনত দিনে ৭ ঘণ্টা আৰু B য়ে ১৪ দিনত দিনে ৯ ঘণ্টা কাম কৰে। A আৰু B ৰ কামৰ অনুপাত নিৰ্ণয় কৰা।"
     },
     "options": [
       {
@@ -2321,296 +3103,426 @@
         "as": "৭:৯"
       },
       {
-        "en": "3:2",
-        "as": "৩:২"
+        "en": "4:3",
+        "as": "৪:৩"
       },
       {
-        "en": "7:6",
-        "as": "৭:৬"
+        "en": "12:7",
+        "as": "১২:৭"
       },
       {
-        "en": "14:27",
-        "as": "১৪:২৭"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Work ratio = 7 x 18 : 9 x 12 = 126 : 108 = 7:6.",
-      "as": "কামৰ অনুপাত = ৭ x ১৮ : ৯ x ১২ = ১২৬ : ১০৮ = ৭:৬।"
-    }
-  },
-  {
-    "id": "work-wages-079",
-    "q": {
-      "en": "A and B together finish a work in 6 days and receive Rs 5000. A alone can do it in 10 days and B in 15 days. Find A's daily wage.",
-      "as": "A আৰু B একেলগে ৬ দিনত কাম শেষ কৰি ৫০০০ টকা পায়। A অকলে ১০ দিনত আৰু B য়ে ১৫ দিনত কৰিব পাৰে। A ৰ দৈনিক মজুৰি নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 550",
-        "as": "Rs ৫৫০"
-      },
-      {
-        "en": "Rs 450",
-        "as": "Rs ৪৫০"
-      },
-      {
-        "en": "Rs 600",
-        "as": "Rs ৬০০"
-      },
-      {
-        "en": "Rs 500",
-        "as": "Rs ৫০০"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "A's share = 5000 x 15 / 25 = 3000; daily = that / 6 = Rs 500.",
-      "as": "A ৰ অংশ = ৫০০০ x ১৫ / ২৫ = ৩০০০; দৈনিক = ৬ ৰে হৰণ = ৫০০ টকা।"
-    }
-  },
-  {
-    "id": "work-wages-080",
-    "q": {
-      "en": "A and B together finish a work in 9 days and receive Rs 6000. A alone can do it in 12 days and B in 18 days. Find A's daily wage.",
-      "as": "A আৰু B একেলগে ৯ দিনত কাম শেষ কৰি ৬০০০ টকা পায়। A অকলে ১২ দিনত আৰু B য়ে ১৮ দিনত কৰিব পাৰে। A ৰ দৈনিক মজুৰি নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 400",
-        "as": "Rs ৪০০"
-      },
-      {
-        "en": "Rs 440",
-        "as": "Rs ৪৪০"
-      },
-      {
-        "en": "Rs 360",
-        "as": "Rs ৩৬০"
-      },
-      {
-        "en": "Rs 480",
-        "as": "Rs ৪৮০"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "A's share = 6000 x 18 / 30 = 3600; daily = that / 9 = Rs 400.",
-      "as": "A ৰ অংশ = ৬০০০ x ১৮ / ৩০ = ৩৬০০; দৈনিক = ৯ ৰে হৰণ = ৪০০ টকা।"
-    }
-  },
-  {
-    "id": "work-wages-081",
-    "q": {
-      "en": "A and B together finish a work in 4 days and receive Rs 4000. A alone can do it in 8 days and B in 12 days. Find A's daily wage.",
-      "as": "A আৰু B একেলগে ৪ দিনত কাম শেষ কৰি ৪০০০ টকা পায়। A অকলে ৮ দিনত আৰু B য়ে ১২ দিনত কৰিব পাৰে। A ৰ দৈনিক মজুৰি নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 600",
-        "as": "Rs ৬০০"
-      },
-      {
-        "en": "Rs 660",
-        "as": "Rs ৬৬০"
-      },
-      {
-        "en": "Rs 540",
-        "as": "Rs ৫৪০"
-      },
-      {
-        "en": "Rs 720",
-        "as": "Rs ৭২০"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "A's share = 4000 x 12 / 20 = 2400; daily = that / 4 = Rs 600.",
-      "as": "A ৰ অংশ = ৪০০০ x ১২ / ২০ = ২৪০০; দৈনিক = ৪ ৰে হৰণ = ৬০০ টকা।"
-    }
-  },
-  {
-    "id": "work-wages-082",
-    "q": {
-      "en": "A and B together finish a work in 10 days and receive Rs 7000. A alone can do it in 15 days and B in 20 days. Find A's daily wage.",
-      "as": "A আৰু B একেলগে ১০ দিনত কাম শেষ কৰি ৭০০০ টকা পায়। A অকলে ১৫ দিনত আৰু B য়ে ২০ দিনত কৰিব পাৰে। A ৰ দৈনিক মজুৰি নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 440",
-        "as": "Rs ৪৪০"
-      },
-      {
-        "en": "Rs 400",
-        "as": "Rs ৪০০"
-      },
-      {
-        "en": "Rs 360",
-        "as": "Rs ৩৬০"
-      },
-      {
-        "en": "Rs 480",
-        "as": "Rs ৪৮০"
+        "en": "49:108",
+        "as": "৪৯:১০৮"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "A's share = 7000 x 20 / 35 = 4000; daily = that / 10 = Rs 400.",
-      "as": "A ৰ অংশ = ৭০০০ x ২০ / ৩৫ = ৪০০০; দৈনিক = ১০ ৰে হৰণ = ৪০০ টকা।"
-    }
+      "en": "Work ratio = 7 x 24 : 9 x 14 = 168 : 126 = 4:3.",
+      "as": "কামৰ অনুপাত = ৭ x ২৪ : ৯ x ১৪ = ১৬৮ : ১২৬ = ৪:৩। শুদ্ধ উত্তৰ: ৪:৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_hours_ratio"
+    ],
+    "_kind": "work_hours_ratio",
+    "_args": [
+      7,
+      24,
+      9,
+      14
+    ]
   },
   {
-    "id": "work-wages-083",
+    "id": "work-wages-076",
     "q": {
-      "en": "A and B together finish a work in 2 days and receive Rs 3000. A alone can do it in 6 days and B in 9 days. Find A's daily wage.",
-      "as": "A আৰু B একেলগে ২ দিনত কাম শেষ কৰি ৩০০০ টকা পায়। A অকলে ৬ দিনত আৰু B য়ে ৯ দিনত কৰিব পাৰে। A ৰ দৈনিক মজুৰি নিৰ্ণয় কৰা।"
+      "en": "A works 11 hours a day for 18 days and B works 13 hours a day for 12 days. Find the ratio of the work done by A and B.",
+      "as": "A য়ে ১৮ দিনত দিনে ১১ ঘণ্টা আৰু B য়ে ১২ দিনত দিনে ১৩ ঘণ্টা কাম কৰে। A আৰু B ৰ কামৰ অনুপাত নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 990",
-        "as": "Rs ৯৯০"
+        "en": "11:13",
+        "as": "১১:১৩"
       },
       {
-        "en": "Rs 810",
-        "as": "Rs ৮১০"
+        "en": "3:2",
+        "as": "৩:২"
       },
       {
-        "en": "Rs 900",
-        "as": "Rs ৯০০"
+        "en": "33:26",
+        "as": "৩৩:২৬"
+      },
+      {
+        "en": "22:39",
+        "as": "২২:৩৯"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Work ratio = 11 x 18 : 13 x 12 = 198 : 156 = 33:26.",
+      "as": "কামৰ অনুপাত = ১১ x ১৮ : ১৩ x ১২ = ১৯৮ : ১৫৬ = ৩৩:২৬। শুদ্ধ উত্তৰ: ৩৩:২৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_hours_ratio"
+    ],
+    "_kind": "work_hours_ratio",
+    "_args": [
+      11,
+      18,
+      13,
+      12
+    ]
+  },
+  {
+    "id": "work-wages-077",
+    "q": {
+      "en": "A works 8 hours a day for 27 days and B works 12 hours a day for 15 days. Find the ratio of the work done by A and B.",
+      "as": "A য়ে ২৭ দিনত দিনে ৮ ঘণ্টা আৰু B য়ে ১৫ দিনত দিনে ১২ ঘণ্টা কাম কৰে। A আৰু B ৰ কামৰ অনুপাত নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "2:3",
+        "as": "২:৩"
+      },
+      {
+        "en": "6:5",
+        "as": "৬:৫"
+      },
+      {
+        "en": "9:5",
+        "as": "৯:৫"
+      },
+      {
+        "en": "10:27",
+        "as": "১০:২৭"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Work ratio = 8 x 27 : 12 x 15 = 216 : 180 = 6:5.",
+      "as": "কামৰ অনুপাত = ৮ x ২৭ : ১২ x ১৫ = ২১৬ : ১৮০ = ৬:৫। শুদ্ধ উত্তৰ: ৬:৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_hours_ratio"
+    ],
+    "_kind": "work_hours_ratio",
+    "_args": [
+      8,
+      27,
+      12,
+      15
+    ]
+  },
+  {
+    "id": "work-wages-078",
+    "q": {
+      "en": "A works 15 hours a day for 16 days and B works 20 hours a day for 9 days. Find the ratio of the work done by A and B.",
+      "as": "A য়ে ১৬ দিনত দিনে ১৫ ঘণ্টা আৰু B য়ে ৯ দিনত দিনে ২০ ঘণ্টা কাম কৰে। A আৰু B ৰ কামৰ অনুপাত নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "3:4",
+        "as": "৩:৪"
+      },
+      {
+        "en": "16:9",
+        "as": "১৬:৯"
+      },
+      {
+        "en": "4:3",
+        "as": "৪:৩"
+      },
+      {
+        "en": "27:64",
+        "as": "২৭:৬৪"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Work ratio = 15 x 16 : 20 x 9 = 240 : 180 = 4:3.",
+      "as": "কামৰ অনুপাত = ১৫ x ১৬ : ২০ x ৯ = ২৪০ : ১৮০ = ৪:৩। শুদ্ধ উত্তৰ: ৪:৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_hours_ratio"
+    ],
+    "_kind": "work_hours_ratio",
+    "_args": [
+      15,
+      16,
+      20,
+      9
+    ]
+  },
+  {
+    "id": "work-wages-079",
+    "q": {
+      "en": "A and B together finish a work in 10 days and receive Rs 21000. A alone can do it in 15 days and B in 20 days. Find A's daily wage.",
+      "as": "A আৰু B একেলগে ১০ দিনত কাম শেষ কৰি ২১০০০ টকা পায়। A অকলে ১৫ দিনত আৰু B য়ে ২০ দিনত কৰিব পাৰে। A ৰ দৈনিক মজুৰি নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 1320",
+        "as": "Rs ১৩২০"
       },
       {
         "en": "Rs 1080",
         "as": "Rs ১০৮০"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "A's share = 3000 x 9 / 15 = 1800; daily = that / 2 = Rs 900.",
-      "as": "A ৰ অংশ = ৩০০০ x ৯ / ১৫ = ১৮০০; দৈনিক = ২ ৰে হৰণ = ৯০০ টকা।"
-    }
-  },
-  {
-    "id": "work-wages-084",
-    "q": {
-      "en": "A and B together finish a work in 15 days and receive Rs 10000. A alone can do it in 20 days and B in 30 days. Find A's daily wage.",
-      "as": "A আৰু B একেলগে ১৫ দিনত কাম শেষ কৰি ১০০০০ টকা পায়। A অকলে ২০ দিনত আৰু B য়ে ৩০ দিনত কৰিব পাৰে। A ৰ দৈনিক মজুৰি নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "Rs 440",
-        "as": "Rs ৪৪০"
       },
       {
-        "en": "Rs 360",
-        "as": "Rs ৩৬০"
+        "en": "Rs 1440",
+        "as": "Rs ১৪৪০"
       },
       {
-        "en": "Rs 480",
-        "as": "Rs ৪৮০"
-      },
-      {
-        "en": "Rs 400",
-        "as": "Rs ৪০০"
+        "en": "Rs 1200",
+        "as": "Rs ১২০০"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "A's share = 10000 x 30 / 50 = 6000; daily = that / 15 = Rs 400.",
-      "as": "A ৰ অংশ = ১০০০০ x ৩০ / ৫০ = ৬০০০; দৈনিক = ১৫ ৰে হৰণ = ৪০০ টকা।"
-    }
-  },
-  {
-    "id": "work-wages-085",
-    "q": {
-      "en": "A alone can do a work in 10 days and B alone in 15 days. They work together for 3 days, then A leaves. Find the total time taken to finish the work.",
-      "as": "A অকলে ১০ দিনত আৰু B অকলে ১৫ দিনত কাম কৰিব পাৰে। ৩ দিন একেলগে কাম কৰি A য়ে এৰি যায়। কাম শেষ কৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।"
+      "en": "A's share = 21000 x 20 / 35 = 12000; daily = that / 10 = Rs 1200.",
+      "as": "A ৰ অংশ = ২১০০০ x ২০ / ৩৫ = ১২০০০; দৈনিক = ১০ ৰে হৰণ = ১২০০ টকা। শুদ্ধ উত্তৰ: Rs ১২০০।"
     },
-    "options": [
-      {
-        "en": "11.55",
-        "as": "১১.৫৫"
-      },
-      {
-        "en": "9.45",
-        "as": "৯.৪৫"
-      },
-      {
-        "en": "10.5",
-        "as": "১০.৫"
-      },
-      {
-        "en": "12.6",
-        "as": "১২.৬"
-      }
+    "source": "https://en.wikipedia.org/wiki/Wage",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_wages_daily"
     ],
-    "correct": 2,
-    "explanation": {
-      "en": "Work in 3 days = 0.5; remaining is finished by B; total = 10.5 days.",
-      "as": "৩ দিনৰ কাম = ০.৫; বাকী B য়ে শেষ কৰে; মুঠ = ১০.৫ দিন।"
-    }
+    "_kind": "work_wages_daily",
+    "_args": [
+      15,
+      20,
+      21000,
+      10
+    ]
   },
   {
-    "id": "work-wages-086",
+    "id": "work-wages-080",
     "q": {
-      "en": "A alone can do a work in 12 days and B alone in 18 days. They work together for 4 days, then A leaves. Find the total time taken to finish the work.",
-      "as": "A অকলে ১২ দিনত আৰু B অকলে ১৮ দিনত কাম কৰিব পাৰে। ৪ দিন একেলগে কাম কৰি A য়ে এৰি যায়। কাম শেষ কৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।"
+      "en": "A and B together finish a work in 12 days and receive Rs 27000. A alone can do it in 18 days and B in 27 days. Find A's daily wage.",
+      "as": "A আৰু B একেলগে ১২ দিনত কাম শেষ কৰি ২৭০০০ টকা পায়। A অকলে ১৮ দিনত আৰু B য়ে ২৭ দিনত কৰিব পাৰে। A ৰ দৈনিক মজুৰি নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "13",
-        "as": "১৩"
+        "en": "Rs 1350",
+        "as": "Rs ১৩৫০"
       },
       {
-        "en": "11",
-        "as": "১১"
+        "en": "Rs 1485",
+        "as": "Rs ১৪৮৫"
       },
       {
-        "en": "14",
-        "as": "১৪"
+        "en": "Rs 1215",
+        "as": "Rs ১২১৫"
       },
       {
-        "en": "12",
-        "as": "১২"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Work in 4 days = 5/9; remaining is finished by B; total = 12 days.",
-      "as": "৪ দিনৰ কাম = ৫/৯; বাকী B য়ে শেষ কৰে; মুঠ = ১২ দিন।"
-    }
-  },
-  {
-    "id": "work-wages-087",
-    "q": {
-      "en": "A alone can do a work in 8 days and B alone in 12 days. They work together for 2 days, then A leaves. Find the total time taken to finish the work.",
-      "as": "A অকলে ৮ দিনত আৰু B অকলে ১২ দিনত কাম কৰিব পাৰে। ২ দিন একেলগে কাম কৰি A য়ে এৰি যায়। কাম শেষ কৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "9",
-        "as": "৯"
-      },
-      {
-        "en": "10",
-        "as": "১০"
-      },
-      {
-        "en": "8",
-        "as": "৮"
-      },
-      {
-        "en": "11",
-        "as": "১১"
+        "en": "Rs 1620",
+        "as": "Rs ১৬২০"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Work in 2 days = 5/12; remaining is finished by B; total = 9 days.",
-      "as": "২ দিনৰ কাম = ৫/১২; বাকী B য়ে শেষ কৰে; মুঠ = ৯ দিন।"
-    }
+      "en": "A's share = 27000 x 27 / 45 = 16200; daily = that / 12 = Rs 1350.",
+      "as": "A ৰ অংশ = ২৭০০০ x ২৭ / ৪৫ = ১৬২০০; দৈনিক = ১২ ৰে হৰণ = ১৩৫০ টকা। শুদ্ধ উত্তৰ: Rs ১৩৫০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Wage",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_wages_daily"
+    ],
+    "_kind": "work_wages_daily",
+    "_args": [
+      18,
+      27,
+      27000,
+      12
+    ]
   },
   {
-    "id": "work-wages-088",
+    "id": "work-wages-081",
+    "q": {
+      "en": "A and B together finish a work in 8 days and receive Rs 30000. A alone can do it in 20 days and B in 30 days. Find A's daily wage.",
+      "as": "A আৰু B একেলগে ৮ দিনত কাম শেষ কৰি ৩০০০০ টকা পায়। A অকলে ২০ দিনত আৰু B য়ে ৩০ দিনত কৰিব পাৰে। A ৰ দৈনিক মজুৰি নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 2250",
+        "as": "Rs ২২৫০"
+      },
+      {
+        "en": "Rs 2475",
+        "as": "Rs ২৪৭৫"
+      },
+      {
+        "en": "Rs 2025",
+        "as": "Rs ২০২৫"
+      },
+      {
+        "en": "Rs 2700",
+        "as": "Rs ২৭০০"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "A's share = 30000 x 30 / 50 = 18000; daily = that / 8 = Rs 2250.",
+      "as": "A ৰ অংশ = ৩০০০০ x ৩০ / ৫০ = ১৮০০০; দৈনিক = ৮ ৰে হৰণ = ২২৫০ টকা। শুদ্ধ উত্তৰ: Rs ২২৫০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Wage",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_wages_daily"
+    ],
+    "_kind": "work_wages_daily",
+    "_args": [
+      20,
+      30,
+      30000,
+      8
+    ]
+  },
+  {
+    "id": "work-wages-082",
+    "q": {
+      "en": "A and B together finish a work in 12 days and receive Rs 36000. A alone can do it in 24 days and B in 36 days. Find A's daily wage.",
+      "as": "A আৰু B একেলগে ১২ দিনত কাম শেষ কৰি ৩৬০০০ টকা পায়। A অকলে ২৪ দিনত আৰু B য়ে ৩৬ দিনত কৰিব পাৰে। A ৰ দৈনিক মজুৰি নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 1980",
+        "as": "Rs ১৯৮০"
+      },
+      {
+        "en": "Rs 1800",
+        "as": "Rs ১৮০০"
+      },
+      {
+        "en": "Rs 1620",
+        "as": "Rs ১৬২০"
+      },
+      {
+        "en": "Rs 2160",
+        "as": "Rs ২১৬০"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "A's share = 36000 x 36 / 60 = 21600; daily = that / 12 = Rs 1800.",
+      "as": "A ৰ অংশ = ৩৬০০০ x ৩৬ / ৬০ = ২১৬০০; দৈনিক = ১২ ৰে হৰণ = ১৮০০ টকা। শুদ্ধ উত্তৰ: Rs ১৮০০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Wage",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_wages_daily"
+    ],
+    "_kind": "work_wages_daily",
+    "_args": [
+      24,
+      36,
+      36000,
+      12
+    ]
+  },
+  {
+    "id": "work-wages-083",
+    "q": {
+      "en": "A and B together finish a work in 15 days and receive Rs 45000. A alone can do it in 30 days and B in 45 days. Find A's daily wage.",
+      "as": "A আৰু B একেলগে ১৫ দিনত কাম শেষ কৰি ৪৫০০০ টকা পায়। A অকলে ৩০ দিনত আৰু B য়ে ৪৫ দিনত কৰিব পাৰে। A ৰ দৈনিক মজুৰি নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 1980",
+        "as": "Rs ১৯৮০"
+      },
+      {
+        "en": "Rs 1620",
+        "as": "Rs ১৬২০"
+      },
+      {
+        "en": "Rs 1800",
+        "as": "Rs ১৮০০"
+      },
+      {
+        "en": "Rs 2160",
+        "as": "Rs ২১৬০"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "A's share = 45000 x 45 / 75 = 27000; daily = that / 15 = Rs 1800.",
+      "as": "A ৰ অংশ = ৪৫০০০ x ৪৫ / ৭৫ = ২৭০০০; দৈনিক = ১৫ ৰে হৰণ = ১৮০০ টকা। শুদ্ধ উত্তৰ: Rs ১৮০০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Wage",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_wages_daily"
+    ],
+    "_kind": "work_wages_daily",
+    "_args": [
+      30,
+      45,
+      45000,
+      15
+    ]
+  },
+  {
+    "id": "work-wages-084",
+    "q": {
+      "en": "A and B together finish a work in 5 days and receive Rs 15000. A alone can do it in 12 days and B in 18 days. Find A's daily wage.",
+      "as": "A আৰু B একেলগে ৫ দিনত কাম শেষ কৰি ১৫০০০ টকা পায়। A অকলে ১২ দিনত আৰু B য়ে ১৮ দিনত কৰিব পাৰে। A ৰ দৈনিক মজুৰি নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "Rs 1980",
+        "as": "Rs ১৯৮০"
+      },
+      {
+        "en": "Rs 1620",
+        "as": "Rs ১৬২০"
+      },
+      {
+        "en": "Rs 2160",
+        "as": "Rs ২১৬০"
+      },
+      {
+        "en": "Rs 1800",
+        "as": "Rs ১৮০০"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "A's share = 15000 x 18 / 30 = 9000; daily = that / 5 = Rs 1800.",
+      "as": "A ৰ অংশ = ১৫০০০ x ১৮ / ৩০ = ৯০০০; দৈনিক = ৫ ৰে হৰণ = ১৮০০ টকা। শুদ্ধ উত্তৰ: Rs ১৮০০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Wage",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_wages_daily"
+    ],
+    "_kind": "work_wages_daily",
+    "_args": [
+      12,
+      18,
+      15000,
+      5
+    ]
+  },
+  {
+    "id": "work-wages-085",
     "q": {
       "en": "A alone can do a work in 15 days and B alone in 20 days. They work together for 5 days, then A leaves. Find the total time taken to finish the work.",
       "as": "A অকলে ১৫ দিনত আৰু B অকলে ২০ দিনত কাম কৰিব পাৰে। ৫ দিন একেলগে কাম কৰি A য়ে এৰি যায়। কাম শেষ কৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।"
@@ -2621,179 +3533,41 @@
         "as": "৪৪/৩"
       },
       {
-        "en": "40/3",
-        "as": "৪০/৩"
-      },
-      {
         "en": "12",
         "as": "১২"
+      },
+      {
+        "en": "40/3",
+        "as": "৪০/৩"
       },
       {
         "en": "16",
         "as": "১৬"
       }
     ],
-    "correct": 1,
-    "explanation": {
-      "en": "Work in 5 days = 7/12; remaining is finished by B; total = 40/3 days.",
-      "as": "৫ দিনৰ কাম = ৭/১২; বাকী B য়ে শেষ কৰে; মুঠ = ৪০/৩ দিন।"
-    }
-  },
-  {
-    "id": "work-wages-089",
-    "q": {
-      "en": "A alone can do a work in 6 days and B alone in 9 days. They work together for 2 days, then A leaves. Find the total time taken to finish the work.",
-      "as": "A অকলে ৬ দিনত আৰু B অকলে ৯ দিনত কাম কৰিব পাৰে। ২ দিন একেলগে কাম কৰি A য়ে এৰি যায়। কাম শেষ কৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "7",
-        "as": "৭"
-      },
-      {
-        "en": "5",
-        "as": "৫"
-      },
-      {
-        "en": "8",
-        "as": "৮"
-      },
-      {
-        "en": "6",
-        "as": "৬"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Work in 2 days = 5/9; remaining is finished by B; total = 6 days.",
-      "as": "২ দিনৰ কাম = ৫/৯; বাকী B য়ে শেষ কৰে; মুঠ = ৬ দিন।"
-    }
-  },
-  {
-    "id": "work-wages-090",
-    "q": {
-      "en": "A alone can do a work in 20 days and B alone in 30 days. They work together for 6 days, then A leaves. Find the total time taken to finish the work.",
-      "as": "A অকলে ২০ দিনত আৰু B অকলে ৩০ দিনত কাম কৰিব পাৰে। ৬ দিন একেলগে কাম কৰি A য়ে এৰি যায়। কাম শেষ কৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "21",
-        "as": "২১"
-      },
-      {
-        "en": "23",
-        "as": "২৩"
-      },
-      {
-        "en": "19",
-        "as": "১৯"
-      },
-      {
-        "en": "25",
-        "as": "২৫"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Work in 6 days = 0.5; remaining is finished by B; total = 21 days.",
-      "as": "৬ দিনৰ কাম = ০.৫; বাকী B য়ে শেষ কৰে; মুঠ = ২১ দিন।"
-    }
-  },
-  {
-    "id": "work-wages-091",
-    "q": {
-      "en": "A and B together can do a work in 12 days, B and C in 15 days, and A and C in 20 days. How long will A alone take?",
-      "as": "A আৰু B একেলগে ১২ দিনত, B আৰু C য়ে ১৫ দিনত, A আৰু C য়ে ২০ দিনত কাম কৰিব পাৰে। A অকলে কিমান দিন ল'ব?"
-    },
-    "options": [
-      {
-        "en": "33",
-        "as": "৩৩"
-      },
-      {
-        "en": "30",
-        "as": "৩০"
-      },
-      {
-        "en": "27",
-        "as": "২৭"
-      },
-      {
-        "en": "36",
-        "as": "৩৬"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "2 x A's rate = 1/12 + 1/20 - 1/15; A alone = 30 days.",
-      "as": "২ x A ৰ হাৰ = ১/১২ + ১/২০ - ১/১৫; A অকলে = ৩০ দিন।"
-    }
-  },
-  {
-    "id": "work-wages-092",
-    "q": {
-      "en": "A and B together can do a work in 10 days, B and C in 12 days, and A and C in 15 days. How long will A alone take?",
-      "as": "A আৰু B একেলগে ১০ দিনত, B আৰু C য়ে ১২ দিনত, A আৰু C য়ে ১৫ দিনত কাম কৰিব পাৰে। A অকলে কিমান দিন ল'ব?"
-    },
-    "options": [
-      {
-        "en": "26",
-        "as": "২৬"
-      },
-      {
-        "en": "22",
-        "as": "২২"
-      },
-      {
-        "en": "24",
-        "as": "২৪"
-      },
-      {
-        "en": "28",
-        "as": "২৮"
-      }
-    ],
     "correct": 2,
     "explanation": {
-      "en": "2 x A's rate = 1/10 + 1/15 - 1/12; A alone = 24 days.",
-      "as": "২ x A ৰ হাৰ = ১/১০ + ১/১৫ - ১/১২; A অকলে = ২৪ দিন।"
-    }
-  },
-  {
-    "id": "work-wages-093",
-    "q": {
-      "en": "A and B together can do a work in 15 days, B and C in 20 days, and A and C in 30 days. How long will A alone take?",
-      "as": "A আৰু B একেলগে ১৫ দিনত, B আৰু C য়ে ২০ দিনত, A আৰু C য়ে ৩০ দিনত কাম কৰিব পাৰে। A অকলে কিমান দিন ল'ব?"
+      "en": "Work in 5 days = 7/12; remaining is finished by B; total = 40/3 days.",
+      "as": "৫ দিনৰ কাম = ৭/১২; বাকী B য়ে শেষ কৰে; মুঠ = ৪০/৩ দিন। শুদ্ধ উত্তৰ: ৪০/৩।"
     },
-    "options": [
-      {
-        "en": "44",
-        "as": "৪৪"
-      },
-      {
-        "en": "40",
-        "as": "৪০"
-      },
-      {
-        "en": "36",
-        "as": "৩৬"
-      },
-      {
-        "en": "48",
-        "as": "৪৮"
-      }
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_clock"
     ],
-    "correct": 1,
-    "explanation": {
-      "en": "2 x A's rate = 1/15 + 1/30 - 1/20; A alone = 40 days.",
-      "as": "২ x A ৰ হাৰ = ১/১৫ + ১/৩০ - ১/২০; A অকলে = ৪০ দিন।"
-    }
+    "_kind": "work_clock",
+    "_args": [
+      15,
+      20,
+      5
+    ]
   },
   {
-    "id": "work-wages-094",
+    "id": "work-wages-086",
     "q": {
-      "en": "A and B together can do a work in 6 days, B and C in 8 days, and A and C in 12 days. How long will A alone take?",
-      "as": "A আৰু B একেলগে ৬ দিনত, B আৰু C য়ে ৮ দিনত, A আৰু C য়ে ১২ দিনত কাম কৰিব পাৰে। A অকলে কিমান দিন ল'ব?"
+      "en": "A alone can do a work in 18 days and B alone in 24 days. They work together for 6 days, then A leaves. Find the total time taken to finish the work.",
+      "as": "A অকলে ১৮ দিনত আৰু B অকলে ২৪ দিনত কাম কৰিব পাৰে। ৬ দিন একেলগে কাম কৰি A য়ে এৰি যায়। কাম শেষ কৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।"
     },
     "options": [
       {
@@ -2805,22 +3579,244 @@
         "as": "১৫"
       },
       {
+        "en": "18",
+        "as": "১৮"
+      },
+      {
         "en": "16",
         "as": "১৬"
-      },
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Work in 6 days = 7/12; remaining is finished by B; total = 16 days.",
+      "as": "৬ দিনৰ কাম = ৭/১২; বাকী B য়ে শেষ কৰে; মুঠ = ১৬ দিন। শুদ্ধ উত্তৰ: ১৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_clock"
+    ],
+    "_kind": "work_clock",
+    "_args": [
+      18,
+      24,
+      6
+    ]
+  },
+  {
+    "id": "work-wages-087",
+    "q": {
+      "en": "A alone can do a work in 20 days and B alone in 30 days. They work together for 8 days, then A leaves. Find the total time taken to finish the work.",
+      "as": "A অকলে ২০ দিনত আৰু B অকলে ৩০ দিনত কাম কৰিব পাৰে। ৮ দিন একেলগে কাম কৰি A য়ে এৰি যায়। কাম শেষ কৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।"
+    },
+    "options": [
       {
         "en": "18",
         "as": "১৮"
+      },
+      {
+        "en": "19",
+        "as": "১৯"
+      },
+      {
+        "en": "17",
+        "as": "১৭"
+      },
+      {
+        "en": "20",
+        "as": "২০"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "2 x A's rate = 1/6 + 1/12 - 1/8; A alone = 16 days.",
-      "as": "২ x A ৰ হাৰ = ১/৬ + ১/১২ - ১/৮; A অকলে = ১৬ দিন।"
-    }
+      "en": "Work in 8 days = 2/3; remaining is finished by B; total = 18 days.",
+      "as": "৮ দিনৰ কাম = ২/৩; বাকী B য়ে শেষ কৰে; মুঠ = ১৮ দিন। শুদ্ধ উত্তৰ: ১৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_clock"
+    ],
+    "_kind": "work_clock",
+    "_args": [
+      20,
+      30,
+      8
+    ]
   },
   {
-    "id": "work-wages-095",
+    "id": "work-wages-088",
+    "q": {
+      "en": "A alone can do a work in 24 days and B alone in 36 days. They work together for 6 days, then A leaves. Find the total time taken to finish the work.",
+      "as": "A অকলে ২৪ দিনত আৰু B অকলে ৩৬ দিনত কাম কৰিব পাৰে। ৬ দিন একেলগে কাম কৰি A য়ে এৰি যায়। কাম শেষ কৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "29",
+        "as": "২৯"
+      },
+      {
+        "en": "27",
+        "as": "২৭"
+      },
+      {
+        "en": "25",
+        "as": "২৫"
+      },
+      {
+        "en": "31",
+        "as": "৩১"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Work in 6 days = 5/12; remaining is finished by B; total = 27 days.",
+      "as": "৬ দিনৰ কাম = ৫/১২; বাকী B য়ে শেষ কৰে; মুঠ = ২৭ দিন। শুদ্ধ উত্তৰ: ২৭।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_clock"
+    ],
+    "_kind": "work_clock",
+    "_args": [
+      24,
+      36,
+      6
+    ]
+  },
+  {
+    "id": "work-wages-089",
+    "q": {
+      "en": "A alone can do a work in 30 days and B alone in 45 days. They work together for 10 days, then A leaves. Find the total time taken to finish the work.",
+      "as": "A অকলে ৩০ দিনত আৰু B অকলে ৪৫ দিনত কাম কৰিব পাৰে। ১০ দিন একেলগে কাম কৰি A য়ে এৰি যায়। কাম শেষ কৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "33",
+        "as": "৩৩"
+      },
+      {
+        "en": "27",
+        "as": "২৭"
+      },
+      {
+        "en": "36",
+        "as": "৩৬"
+      },
+      {
+        "en": "30",
+        "as": "৩০"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Work in 10 days = 5/9; remaining is finished by B; total = 30 days.",
+      "as": "১০ দিনৰ কাম = ৫/৯; বাকী B য়ে শেষ কৰে; মুঠ = ৩০ দিন। শুদ্ধ উত্তৰ: ৩০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_clock"
+    ],
+    "_kind": "work_clock",
+    "_args": [
+      30,
+      45,
+      10
+    ]
+  },
+  {
+    "id": "work-wages-090",
+    "q": {
+      "en": "A alone can do a work in 36 days and B alone in 54 days. They work together for 12 days, then A leaves. Find the total time taken to finish the work.",
+      "as": "A অকলে ৩৬ দিনত আৰু B অকলে ৫৪ দিনত কাম কৰিব পাৰে। ১২ দিন একেলগে কাম কৰি A য়ে এৰি যায়। কাম শেষ কৰিবলৈ মুঠ সময় নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "36",
+        "as": "৩৬"
+      },
+      {
+        "en": "39",
+        "as": "৩৯"
+      },
+      {
+        "en": "33",
+        "as": "৩৩"
+      },
+      {
+        "en": "42",
+        "as": "৪২"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Work in 12 days = 5/9; remaining is finished by B; total = 36 days.",
+      "as": "১২ দিনৰ কাম = ৫/৯; বাকী B য়ে শেষ কৰে; মুঠ = ৩৬ দিন। শুদ্ধ উত্তৰ: ৩৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_clock"
+    ],
+    "_kind": "work_clock",
+    "_args": [
+      36,
+      54,
+      12
+    ]
+  },
+  {
+    "id": "work-wages-091",
+    "q": {
+      "en": "A and B together can do a work in 18 days, B and C in 24 days, and A and C in 36 days. How long will A alone take?",
+      "as": "A আৰু B একেলগে ১৮ দিনত, B আৰু C য়ে ২৪ দিনত, A আৰু C য়ে ৩৬ দিনত কাম কৰিব পাৰে। A অকলে কিমান দিন ল'ব?"
+    },
+    "options": [
+      {
+        "en": "52",
+        "as": "৫২"
+      },
+      {
+        "en": "48",
+        "as": "৪৮"
+      },
+      {
+        "en": "44",
+        "as": "৪৪"
+      },
+      {
+        "en": "56",
+        "as": "৫৬"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "2 x A's rate = 1/18 + 1/36 - 1/24; A alone = 48 days.",
+      "as": "২ x A ৰ হাৰ = ১/১৮ + ১/৩৬ - ১/২৪; A অকলে = ৪৮ দিন। শুদ্ধ উত্তৰ: ৪৮।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_three_alone"
+    ],
+    "_kind": "work_three_alone",
+    "_args": [
+      18,
+      24,
+      36
+    ]
+  },
+  {
+    "id": "work-wages-092",
     "q": {
       "en": "A and B together can do a work in 20 days, B and C in 30 days, and A and C in 60 days. How long will A alone take?",
       "as": "A আৰু B একেলগে ২০ দিনত, B আৰু C য়ে ৩০ দিনত, A আৰু C য়ে ৬০ দিনত কাম কৰিব পাৰে। A অকলে কিমান দিন ল'ব?"
@@ -2835,325 +3831,451 @@
         "as": "৫৪"
       },
       {
+        "en": "60",
+        "as": "৬০"
+      },
+      {
         "en": "72",
         "as": "৭২"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "2 x A's rate = 1/20 + 1/60 - 1/30; A alone = 60 days.",
+      "as": "২ x A ৰ হাৰ = ১/২০ + ১/৬০ - ১/৩০; A অকলে = ৬০ দিন। শুদ্ধ উত্তৰ: ৬০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_three_alone"
+    ],
+    "_kind": "work_three_alone",
+    "_args": [
+      20,
+      30,
+      60
+    ]
+  },
+  {
+    "id": "work-wages-093",
+    "q": {
+      "en": "A and B together can do a work in 24 days, B and C in 30 days, and A and C in 40 days. How long will A alone take?",
+      "as": "A আৰু B একেলগে ২৪ দিনত, B আৰু C য়ে ৩০ দিনত, A আৰু C য়ে ৪০ দিনত কাম কৰিব পাৰে। A অকলে কিমান দিন ল'ব?"
+    },
+    "options": [
+      {
+        "en": "66",
+        "as": "৬৬"
       },
       {
         "en": "60",
         "as": "৬০"
+      },
+      {
+        "en": "54",
+        "as": "৫৪"
+      },
+      {
+        "en": "72",
+        "as": "৭২"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "2 x A's rate = 1/24 + 1/40 - 1/30; A alone = 60 days.",
+      "as": "২ x A ৰ হাৰ = ১/২৪ + ১/৪০ - ১/৩০; A অকলে = ৬০ দিন। শুদ্ধ উত্তৰ: ৬০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_three_alone"
+    ],
+    "_kind": "work_three_alone",
+    "_args": [
+      24,
+      30,
+      40
+    ]
+  },
+  {
+    "id": "work-wages-094",
+    "q": {
+      "en": "A and B together can do a work in 15 days, B and C in 20 days, and A and C in 30 days. How long will A alone take?",
+      "as": "A আৰু B একেলগে ১৫ দিনত, B আৰু C য়ে ২০ দিনত, A আৰু C য়ে ৩০ দিনত কাম কৰিব পাৰে। A অকলে কিমান দিন ল'ব?"
+    },
+    "options": [
+      {
+        "en": "44",
+        "as": "৪৪"
+      },
+      {
+        "en": "36",
+        "as": "৩৬"
+      },
+      {
+        "en": "40",
+        "as": "৪০"
+      },
+      {
+        "en": "48",
+        "as": "৪৮"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "2 x A's rate = 1/15 + 1/30 - 1/20; A alone = 40 days.",
+      "as": "২ x A ৰ হাৰ = ১/১৫ + ১/৩০ - ১/২০; A অকলে = ৪০ দিন। শুদ্ধ উত্তৰ: ৪০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_three_alone"
+    ],
+    "_kind": "work_three_alone",
+    "_args": [
+      15,
+      20,
+      30
+    ]
+  },
+  {
+    "id": "work-wages-095",
+    "q": {
+      "en": "A and B together can do a work in 28 days, B and C in 42 days, and A and C in 84 days. How long will A alone take?",
+      "as": "A আৰু B একেলগে ২৮ দিনত, B আৰু C য়ে ৪২ দিনত, A আৰু C য়ে ৮৪ দিনত কাম কৰিব পাৰে। A অকলে কিমান দিন ল'ব?"
+    },
+    "options": [
+      {
+        "en": "92",
+        "as": "৯২"
+      },
+      {
+        "en": "76",
+        "as": "৭৬"
+      },
+      {
+        "en": "100",
+        "as": "১০০"
+      },
+      {
+        "en": "84",
+        "as": "৮৪"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "2 x A's rate = 1/20 + 1/60 - 1/30; A alone = 60 days.",
-      "as": "২ x A ৰ হাৰ = ১/২০ + ১/৬০ - ১/৩০; A অকলে = ৬০ দিন।"
-    }
+      "en": "2 x A's rate = 1/28 + 1/84 - 1/42; A alone = 84 days.",
+      "as": "২ x A ৰ হাৰ = ১/২৮ + ১/৮৪ - ১/৪২; A অকলে = ৮৪ দিন। শুদ্ধ উত্তৰ: ৮৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_three_alone"
+    ],
+    "_kind": "work_three_alone",
+    "_args": [
+      28,
+      42,
+      84
+    ]
   },
   {
     "id": "work-wages-096",
     "q": {
-      "en": "A and B together can do a work in 9 days, B and C in 12 days, and A and C in 18 days. How long will A alone take?",
-      "as": "A আৰু B একেলগে ৯ দিনত, B আৰু C য়ে ১২ দিনত, A আৰু C য়ে ১৮ দিনত কাম কৰিব পাৰে। A অকলে কিমান দিন ল'ব?"
+      "en": "A and B together can do a work in 36 days, B and C in 45 days, and A and C in 60 days. How long will A alone take?",
+      "as": "A আৰু B একেলগে ৩৬ দিনত, B আৰু C য়ে ৪৫ দিনত, A আৰু C য়ে ৬০ দিনত কাম কৰিব পাৰে। A অকলে কিমান দিন ল'ব?"
     },
     "options": [
       {
-        "en": "24",
-        "as": "২৪"
+        "en": "90",
+        "as": "৯০"
       },
       {
-        "en": "26",
-        "as": "২৬"
+        "en": "99",
+        "as": "৯৯"
       },
       {
-        "en": "22",
-        "as": "২২"
+        "en": "81",
+        "as": "৮১"
       },
       {
-        "en": "28",
-        "as": "২৮"
+        "en": "108",
+        "as": "১০৮"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "2 x A's rate = 1/9 + 1/18 - 1/12; A alone = 24 days.",
-      "as": "২ x A ৰ হাৰ = ১/৯ + ১/১৮ - ১/১২; A অকলে = ২৪ দিন।"
-    }
+      "en": "2 x A's rate = 1/36 + 1/60 - 1/45; A alone = 90 days.",
+      "as": "২ x A ৰ হাৰ = ১/৩৬ + ১/৬০ - ১/৪৫; A অকলে = ৯০ দিন। শুদ্ধ উত্তৰ: ৯০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_three_alone"
+    ],
+    "_kind": "work_three_alone",
+    "_args": [
+      36,
+      45,
+      60
+    ]
   },
   {
     "id": "work-wages-097",
     "q": {
-      "en": "A is 2 times as good a worker as B. Together they finish a work in 8 days. How long would B alone take?",
-      "as": "A, B তকৈ ২ গুণ ভাল কাম কৰে। একেলগে ৮ দিনত কাম শেষ কৰে। B অকলে কিমান দিন ল'ব?"
+      "en": "A is 2.5 times as good a worker as B. Together they finish a work in 12 days. How long would B alone take?",
+      "as": "A, B তকৈ ২.৫ গুণ ভাল কাম কৰে। একেলগে ১২ দিনত কাম শেষ কৰে। B অকলে কিমান দিন ল'ব?"
     },
     "options": [
       {
-        "en": "24",
-        "as": "২৪"
+        "en": "42",
+        "as": "৪২"
       },
       {
-        "en": "26",
-        "as": "২৬"
+        "en": "46",
+        "as": "৪৬"
       },
       {
-        "en": "22",
-        "as": "২২"
+        "en": "38",
+        "as": "৩৮"
       },
       {
-        "en": "28",
-        "as": "২৮"
+        "en": "50",
+        "as": "৫০"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Combined rate = 2 + 1 = 3 times B; B alone = (2 + 1) x 8 = 24 days.",
-      "as": "মুঠ হাৰ = ২ + ১ = ৩ গুণ B; B অকলে = (২ + ১) x ৮ = ২৪ দিন।"
-    }
+      "en": "Combined rate = 2.5 + 1 = 3.5 times B; B alone = (2.5 + 1) x 12 = 42 days.",
+      "as": "মুঠ হাৰ = ২.৫ + ১ = ৩.৫ গুণ B; B অকলে = (২.৫ + ১) x ১২ = ৪২ দিন। শুদ্ধ উত্তৰ: ৪২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_more_days"
+    ],
+    "_kind": "work_more_days",
+    "_args": [
+      2.5,
+      12
+    ]
   },
   {
     "id": "work-wages-098",
     "q": {
-      "en": "A is 3 times as good a worker as B. Together they finish a work in 6 days. How long would B alone take?",
-      "as": "A, B তকৈ ৩ গুণ ভাল কাম কৰে। একেলগে ৬ দিনত কাম শেষ কৰে। B অকলে কিমান দিন ল'ব?"
+      "en": "A is 3.5 times as good a worker as B. Together they finish a work in 10 days. How long would B alone take?",
+      "as": "A, B তকৈ ৩.৫ গুণ ভাল কাম কৰে। একেলগে ১০ দিনত কাম শেষ কৰে। B অকলে কিমান দিন ল'ব?"
     },
     "options": [
       {
-        "en": "26",
-        "as": "২৬"
+        "en": "49",
+        "as": "৪৯"
       },
       {
-        "en": "24",
-        "as": "২৪"
+        "en": "45",
+        "as": "৪৫"
       },
       {
-        "en": "22",
-        "as": "২২"
+        "en": "41",
+        "as": "৪১"
       },
       {
-        "en": "28",
-        "as": "২৮"
+        "en": "53",
+        "as": "৫৩"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Combined rate = 3 + 1 = 4 times B; B alone = (3 + 1) x 6 = 24 days.",
-      "as": "মুঠ হাৰ = ৩ + ১ = ৪ গুণ B; B অকলে = (৩ + ১) x ৬ = ২৪ দিন।"
-    }
+      "en": "Combined rate = 3.5 + 1 = 4.5 times B; B alone = (3.5 + 1) x 10 = 45 days.",
+      "as": "মুঠ হাৰ = ৩.৫ + ১ = ৪.৫ গুণ B; B অকলে = (৩.৫ + ১) x ১০ = ৪৫ দিন। শুদ্ধ উত্তৰ: ৪৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_more_days"
+    ],
+    "_kind": "work_more_days",
+    "_args": [
+      3.5,
+      10
+    ]
   },
   {
     "id": "work-wages-099",
     "q": {
-      "en": "A is 4 times as good a worker as B. Together they finish a work in 5 days. How long would B alone take?",
-      "as": "A, B তকৈ ৪ গুণ ভাল কাম কৰে। একেলগে ৫ দিনত কাম শেষ কৰে। B অকলে কিমান দিন ল'ব?"
+      "en": "A is 4.5 times as good a worker as B. Together they finish a work in 8 days. How long would B alone take?",
+      "as": "A, B তকৈ ৪.৫ গুণ ভাল কাম কৰে। একেলগে ৮ দিনত কাম শেষ কৰে। B অকলে কিমান দিন ল'ব?"
     },
     "options": [
       {
-        "en": "27",
-        "as": "২৭"
+        "en": "48",
+        "as": "৪৮"
       },
       {
-        "en": "23",
-        "as": "২৩"
+        "en": "40",
+        "as": "৪০"
       },
       {
-        "en": "25",
-        "as": "২৫"
+        "en": "44",
+        "as": "৪৪"
       },
       {
-        "en": "29",
-        "as": "২৯"
+        "en": "52",
+        "as": "৫২"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Combined rate = 4 + 1 = 5 times B; B alone = (4 + 1) x 5 = 25 days.",
-      "as": "মুঠ হাৰ = ৪ + ১ = ৫ গুণ B; B অকলে = (৪ + ১) x ৫ = ২৫ দিন।"
-    }
+      "en": "Combined rate = 4.5 + 1 = 5.5 times B; B alone = (4.5 + 1) x 8 = 44 days.",
+      "as": "মুঠ হাৰ = ৪.৫ + ১ = ৫.৫ গুণ B; B অকলে = (৪.৫ + ১) x ৮ = ৪৪ দিন। শুদ্ধ উত্তৰ: ৪৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_more_days"
+    ],
+    "_kind": "work_more_days",
+    "_args": [
+      4.5,
+      8
+    ]
   },
   {
     "id": "work-wages-100",
     "q": {
-      "en": "A is 1.5 times as good a worker as B. Together they finish a work in 10 days. How long would B alone take?",
-      "as": "A, B তকৈ ১.৫ গুণ ভাল কাম কৰে। একেলগে ১০ দিনত কাম শেষ কৰে। B অকলে কিমান দিন ল'ব?"
+      "en": "A is 5 times as good a worker as B. Together they finish a work in 6 days. How long would B alone take?",
+      "as": "A, B তকৈ ৫ গুণ ভাল কাম কৰে। একেলগে ৬ দিনত কাম শেষ কৰে। B অকলে কিমান দিন ল'ব?"
     },
     "options": [
       {
-        "en": "27",
-        "as": "২৭"
+        "en": "39",
+        "as": "৩৯"
       },
       {
-        "en": "23",
-        "as": "২৩"
+        "en": "33",
+        "as": "৩৩"
       },
       {
-        "en": "29",
-        "as": "২৯"
+        "en": "42",
+        "as": "৪২"
       },
       {
-        "en": "25",
-        "as": "২৫"
+        "en": "36",
+        "as": "৩৬"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Combined rate = 1.5 + 1 = 2.5 times B; B alone = (1.5 + 1) x 10 = 25 days.",
-      "as": "মুঠ হাৰ = ১.৫ + ১ = ২.৫ গুণ B; B অকলে = (১.৫ + ১) x ১০ = ২৫ দিন।"
-    }
+      "en": "Combined rate = 5 + 1 = 6 times B; B alone = (5 + 1) x 6 = 36 days.",
+      "as": "মুঠ হাৰ = ৫ + ১ = ৬ গুণ B; B অকলে = (৫ + ১) x ৬ = ৩৬ দিন। শুদ্ধ উত্তৰ: ৩৬।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_more_days"
+    ],
+    "_kind": "work_more_days",
+    "_args": [
+      5,
+      6
+    ]
   },
   {
     "id": "work-wages-101",
     "q": {
-      "en": "A is 2.5 times as good a worker as B. Together they finish a work in 8 days. How long would B alone take?",
-      "as": "A, B তকৈ ২.৫ গুণ ভাল কাম কৰে। একেলগে ৮ দিনত কাম শেষ কৰে। B অকলে কিমান দিন ল'ব?"
+      "en": "A is 6 times as good a worker as B. Together they finish a work in 5 days. How long would B alone take?",
+      "as": "A, B তকৈ ৬ গুণ ভাল কাম কৰে। একেলগে ৫ দিনত কাম শেষ কৰে। B অকলে কিমান দিন ল'ব?"
     },
     "options": [
       {
-        "en": "30",
-        "as": "৩০"
-      },
-      {
-        "en": "26",
-        "as": "২৬"
-      },
-      {
-        "en": "28",
-        "as": "২৮"
+        "en": "38",
+        "as": "৩৮"
       },
       {
         "en": "32",
         "as": "৩২"
+      },
+      {
+        "en": "35",
+        "as": "৩৫"
+      },
+      {
+        "en": "41",
+        "as": "৪১"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Combined rate = 2.5 + 1 = 3.5 times B; B alone = (2.5 + 1) x 8 = 28 days.",
-      "as": "মুঠ হাৰ = ২.৫ + ১ = ৩.৫ গুণ B; B অকলে = (২.৫ + ১) x ৮ = ২৮ দিন।"
-    }
+      "en": "Combined rate = 6 + 1 = 7 times B; B alone = (6 + 1) x 5 = 35 days.",
+      "as": "মুঠ হাৰ = ৬ + ১ = ৭ গুণ B; B অকলে = (৬ + ১) x ৫ = ৩৫ দিন। শুদ্ধ উত্তৰ: ৩৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_more_days"
+    ],
+    "_kind": "work_more_days",
+    "_args": [
+      6,
+      5
+    ]
   },
   {
     "id": "work-wages-102",
     "q": {
-      "en": "A is 5 times as good a worker as B. Together they finish a work in 4 days. How long would B alone take?",
-      "as": "A, B তকৈ ৫ গুণ ভাল কাম কৰে। একেলগে ৪ দিনত কাম শেষ কৰে। B অকলে কিমান দিন ল'ব?"
+      "en": "A is 7.5 times as good a worker as B. Together they finish a work in 4 days. How long would B alone take?",
+      "as": "A, B তকৈ ৭.৫ গুণ ভাল কাম কৰে। একেলগে ৪ দিনত কাম শেষ কৰে। B অকলে কিমান দিন ল'ব?"
     },
     "options": [
       {
-        "en": "26",
-        "as": "২৬"
+        "en": "37",
+        "as": "৩৭"
       },
       {
-        "en": "22",
-        "as": "২২"
+        "en": "31",
+        "as": "৩১"
       },
       {
-        "en": "28",
-        "as": "২৮"
+        "en": "40",
+        "as": "৪০"
       },
       {
-        "en": "24",
-        "as": "২৪"
+        "en": "34",
+        "as": "৩৪"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Combined rate = 5 + 1 = 6 times B; B alone = (5 + 1) x 4 = 24 days.",
-      "as": "মুঠ হাৰ = ৫ + ১ = ৬ গুণ B; B অকলে = (৫ + ১) x ৪ = ২৪ দিন।"
-    }
+      "en": "Combined rate = 7.5 + 1 = 8.5 times B; B alone = (7.5 + 1) x 4 = 34 days.",
+      "as": "মুঠ হাৰ = ৭.৫ + ১ = ৮.৫ গুণ B; B অকলে = (৭.৫ + ১) x ৪ = ৩৪ দিন। শুদ্ধ উত্তৰ: ৩৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_more_days"
+    ],
+    "_kind": "work_more_days",
+    "_args": [
+      7.5,
+      4
+    ]
   },
   {
     "id": "work-wages-103",
     "q": {
-      "en": "A alone can do a work in 10 days and B alone in 15 days. They work together for 3 days. What fraction of the work remains?",
-      "as": "A অকলে ১০ দিনত আৰু B অকলে ১৫ দিনত কাম কৰিব পাৰে। ৩ দিন একেলগে কাম কৰিলে কিমান অংশ বাকী থাকিব?"
-    },
-    "options": [
-      {
-        "en": "0.5",
-        "as": "০.৫"
-      },
-      {
-        "en": "1.5",
-        "as": "১.৫"
-      },
-      {
-        "en": "2.5",
-        "as": "২.৫"
-      },
-      {
-        "en": "1",
-        "as": "১"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Work done = 3 x (1/10 + 1/15) = 0.5; remaining = 0.5.",
-      "as": "কাম = ৩ x (১/১০ + ১/১৫) = ০.৫; বাকী = ০.৫।"
-    }
-  },
-  {
-    "id": "work-wages-104",
-    "q": {
-      "en": "A alone can do a work in 12 days and B alone in 18 days. They work together for 4 days. What fraction of the work remains?",
-      "as": "A অকলে ১২ দিনত আৰু B অকলে ১৮ দিনত কাম কৰিব পাৰে। ৪ দিন একেলগে কাম কৰিলে কিমান অংশ বাকী থাকিব?"
-    },
-    "options": [
-      {
-        "en": "13/9",
-        "as": "১৩/৯"
-      },
-      {
-        "en": "4/9",
-        "as": "৪/৯"
-      },
-      {
-        "en": "22/9",
-        "as": "২২/৯"
-      },
-      {
-        "en": "8/9",
-        "as": "৮/৯"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Work done = 4 x (1/12 + 1/18) = 5/9; remaining = 4/9.",
-      "as": "কাম = ৪ x (১/১২ + ১/১৮) = ৫/৯; বাকী = ৪/৯।"
-    }
-  },
-  {
-    "id": "work-wages-105",
-    "q": {
-      "en": "A alone can do a work in 8 days and B alone in 12 days. They work together for 2 days. What fraction of the work remains?",
-      "as": "A অকলে ৮ দিনত আৰু B অকলে ১২ দিনত কাম কৰিব পাৰে। ২ দিন একেলগে কাম কৰিলে কিমান অংশ বাকী থাকিব?"
-    },
-    "options": [
-      {
-        "en": "19/12",
-        "as": "১৯/১২"
-      },
-      {
-        "en": "31/12",
-        "as": "৩১/১২"
-      },
-      {
-        "en": "7/6",
-        "as": "৭/৬"
-      },
-      {
-        "en": "7/12",
-        "as": "৭/১২"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Work done = 2 x (1/8 + 1/12) = 5/12; remaining = 7/12.",
-      "as": "কাম = ২ x (১/৮ + ১/১২) = ৫/১২; বাকী = ৭/১২।"
-    }
-  },
-  {
-    "id": "work-wages-106",
-    "q": {
-      "en": "A alone can do a work in 15 days and B alone in 20 days. They work together for 5 days. What fraction of the work remains?",
-      "as": "A অকলে ১৫ দিনত আৰু B অকলে ২০ দিনত কাম কৰিব পাৰে। ৫ দিন একেলগে কাম কৰিলে কিমান অংশ বাকী থাকিব?"
+      "en": "A alone can do a work in 18 days and B alone in 24 days. They work together for 6 days. What fraction of the work remains?",
+      "as": "A অকলে ১৮ দিনত আৰু B অকলে ২৪ দিনত কাম কৰিব পাৰে। ৬ দিন একেলগে কাম কৰিলে কিমান অংশ বাকী থাকিব?"
     },
     "options": [
       {
@@ -3175,15 +4297,153 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Work done = 5 x (1/15 + 1/20) = 7/12; remaining = 5/12.",
-      "as": "কাম = ৫ x (১/১৫ + ১/২০) = ৭/১২; বাকী = ৫/১২।"
-    }
+      "en": "Work done = 6 x (1/18 + 1/24) = 7/12; remaining = 5/12.",
+      "as": "কাম = ৬ x (১/১৮ + ১/২৪) = ৭/১২; বাকী = ৫/১২। শুদ্ধ উত্তৰ: ৫/১২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_remaining"
+    ],
+    "_kind": "work_remaining",
+    "_args": [
+      18,
+      24,
+      6
+    ]
+  },
+  {
+    "id": "work-wages-104",
+    "q": {
+      "en": "A alone can do a work in 20 days and B alone in 30 days. They work together for 8 days. What fraction of the work remains?",
+      "as": "A অকলে ২০ দিনত আৰু B অকলে ৩০ দিনত কাম কৰিব পাৰে। ৮ দিন একেলগে কাম কৰিলে কিমান অংশ বাকী থাকিব?"
+    },
+    "options": [
+      {
+        "en": "4/3",
+        "as": "৪/৩"
+      },
+      {
+        "en": "1/3",
+        "as": "১/৩"
+      },
+      {
+        "en": "7/3",
+        "as": "৭/৩"
+      },
+      {
+        "en": "2/3",
+        "as": "২/৩"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Work done = 8 x (1/20 + 1/30) = 2/3; remaining = 1/3.",
+      "as": "কাম = ৮ x (১/২০ + ১/৩০) = ২/৩; বাকী = ১/৩। শুদ্ধ উত্তৰ: ১/৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_remaining"
+    ],
+    "_kind": "work_remaining",
+    "_args": [
+      20,
+      30,
+      8
+    ]
+  },
+  {
+    "id": "work-wages-105",
+    "q": {
+      "en": "A alone can do a work in 24 days and B alone in 36 days. They work together for 6 days. What fraction of the work remains?",
+      "as": "A অকলে ২৪ দিনত আৰু B অকলে ৩৬ দিনত কাম কৰিব পাৰে। ৬ দিন একেলগে কাম কৰিলে কিমান অংশ বাকী থাকিব?"
+    },
+    "options": [
+      {
+        "en": "19/12",
+        "as": "১৯/১২"
+      },
+      {
+        "en": "31/12",
+        "as": "৩১/১২"
+      },
+      {
+        "en": "7/6",
+        "as": "৭/৬"
+      },
+      {
+        "en": "7/12",
+        "as": "৭/১২"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Work done = 6 x (1/24 + 1/36) = 5/12; remaining = 7/12.",
+      "as": "কাম = ৬ x (১/২৪ + ১/৩৬) = ৫/১২; বাকী = ৭/১২। শুদ্ধ উত্তৰ: ৭/১২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_remaining"
+    ],
+    "_kind": "work_remaining",
+    "_args": [
+      24,
+      36,
+      6
+    ]
+  },
+  {
+    "id": "work-wages-106",
+    "q": {
+      "en": "A alone can do a work in 30 days and B alone in 45 days. They work together for 10 days. What fraction of the work remains?",
+      "as": "A অকলে ৩০ দিনত আৰু B অকলে ৪৫ দিনত কাম কৰিব পাৰে। ১০ দিন একেলগে কাম কৰিলে কিমান অংশ বাকী থাকিব?"
+    },
+    "options": [
+      {
+        "en": "4/9",
+        "as": "৪/৯"
+      },
+      {
+        "en": "13/9",
+        "as": "১৩/৯"
+      },
+      {
+        "en": "22/9",
+        "as": "২২/৯"
+      },
+      {
+        "en": "8/9",
+        "as": "৮/৯"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Work done = 10 x (1/30 + 1/45) = 5/9; remaining = 4/9.",
+      "as": "কাম = ১০ x (১/৩০ + ১/৪৫) = ৫/৯; বাকী = ৪/৯। শুদ্ধ উত্তৰ: ৪/৯।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_remaining"
+    ],
+    "_kind": "work_remaining",
+    "_args": [
+      30,
+      45,
+      10
+    ]
   },
   {
     "id": "work-wages-107",
     "q": {
-      "en": "A alone can do a work in 6 days and B alone in 9 days. They work together for 2 days. What fraction of the work remains?",
-      "as": "A অকলে ৬ দিনত আৰু B অকলে ৯ দিনত কাম কৰিব পাৰে। ২ দিন একেলগে কাম কৰিলে কিমান অংশ বাকী থাকিব?"
+      "en": "A alone can do a work in 36 days and B alone in 54 days. They work together for 12 days. What fraction of the work remains?",
+      "as": "A অকলে ৩৬ দিনত আৰু B অকলে ৫৪ দিনত কাম কৰিব পাৰে। ১২ দিন একেলগে কাম কৰিলে কিমান অংশ বাকী থাকিব?"
     },
     "options": [
       {
@@ -3205,225 +4465,368 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Work done = 2 x (1/6 + 1/9) = 5/9; remaining = 4/9.",
-      "as": "কাম = ২ x (১/৬ + ১/৯) = ৫/৯; বাকী = ৪/৯।"
-    }
+      "en": "Work done = 12 x (1/36 + 1/54) = 5/9; remaining = 4/9.",
+      "as": "কাম = ১২ x (১/৩৬ + ১/৫৪) = ৫/৯; বাকী = ৪/৯। শুদ্ধ উত্তৰ: ৪/৯।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_remaining"
+    ],
+    "_kind": "work_remaining",
+    "_args": [
+      36,
+      54,
+      12
+    ]
   },
   {
     "id": "work-wages-108",
     "q": {
-      "en": "A alone can do a work in 20 days and B alone in 30 days. They work together for 6 days. What fraction of the work remains?",
-      "as": "A অকলে ২০ দিনত আৰু B অকলে ৩০ দিনত কাম কৰিব পাৰে। ৬ দিন একেলগে কাম কৰিলে কিমান অংশ বাকী থাকিব?"
+      "en": "A alone can do a work in 40 days and B alone in 60 days. They work together for 15 days. What fraction of the work remains?",
+      "as": "A অকলে ৪০ দিনত আৰু B অকলে ৬০ দিনত কাম কৰিব পাৰে। ১৫ দিন একেলগে কাম কৰিলে কিমান অংশ বাকী থাকিব?"
     },
     "options": [
       {
-        "en": "1.5",
-        "as": "১.৫"
+        "en": "1.375",
+        "as": "১.৩৭৫"
       },
       {
-        "en": "2.5",
-        "as": "২.৫"
+        "en": "2.375",
+        "as": "২.৩৭৫"
       },
       {
-        "en": "0.5",
-        "as": "০.৫"
+        "en": "0.375",
+        "as": "০.৩৭৫"
       },
       {
-        "en": "1",
-        "as": "১"
+        "en": "0.75",
+        "as": "০.৭৫"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Work done = 6 x (1/20 + 1/30) = 0.5; remaining = 0.5.",
-      "as": "কাম = ৬ x (১/২০ + ১/৩০) = ০.৫; বাকী = ০.৫।"
-    }
+      "en": "Work done = 15 x (1/40 + 1/60) = 0.625; remaining = 0.375.",
+      "as": "কাম = ১৫ x (১/৪০ + ১/৬০) = ০.৬২৫; বাকী = ০.৩৭৫। শুদ্ধ উত্তৰ: ০.৩৭৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_remaining"
+    ],
+    "_kind": "work_remaining",
+    "_args": [
+      40,
+      60,
+      15
+    ]
   },
   {
     "id": "work-wages-109",
     "q": {
-      "en": "A, B and C alone can do a work in 10, 20 and 30 days. Together they receive Rs 11000. Find C's share.",
-      "as": "A, B আৰু C অকলে ১০, ২০ আৰু ৩০ দিনত কাম কৰিব পাৰে। একেলগে ১১০০০ টকা পায়। C ৰ অংশ নিৰ্ণয় কৰা।"
+      "en": "A, B and C alone can do a work in 15, 30 and 45 days. Together they receive Rs 33000. Find C's share.",
+      "as": "A, B আৰু C অকলে ১৫, ৩০ আৰু ৪৫ দিনত কাম কৰিব পাৰে। একেলগে ৩৩০০০ টকা পায়। C ৰ অংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 2200",
-        "as": "Rs ২২০০"
+        "en": "Rs 6600",
+        "as": "Rs ৬৬০০"
       },
       {
-        "en": "Rs 2000",
-        "as": "Rs ২০০০"
+        "en": "Rs 6000",
+        "as": "Rs ৬০০০"
       },
       {
-        "en": "Rs 1800",
-        "as": "Rs ১৮০০"
+        "en": "Rs 5400",
+        "as": "Rs ৫৪০০"
       },
       {
-        "en": "Rs 2400",
-        "as": "Rs ২৪০০"
+        "en": "Rs 7200",
+        "as": "Rs ৭২০০"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Rate ratio = 1/10 : 1/20 : 1/30; C's share = Rs 2000.",
-      "as": "হাৰৰ অনুপাত = ১/১০ : ১/২০ : ১/৩০; C ৰ অংশ = ২০০০ টকা।"
-    }
+      "en": "Rate ratio = 1/15 : 1/30 : 1/45; C's share = Rs 6000.",
+      "as": "হাৰৰ অনুপাত = ১/১৫ : ১/৩০ : ১/৪৫; C ৰ অংশ = ৬০০০ টকা। শুদ্ধ উত্তৰ: Rs ৬০০০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Wage",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_wages_three_c"
+    ],
+    "_kind": "work_wages_three_c",
+    "_args": [
+      15,
+      30,
+      45,
+      33000
+    ]
   },
   {
     "id": "work-wages-110",
     "q": {
-      "en": "A, B and C alone can do a work in 12, 24 and 36 days. Together they receive Rs 13200. Find C's share.",
-      "as": "A, B আৰু C অকলে ১২, ২৪ আৰু ৩৬ দিনত কাম কৰিব পাৰে। একেলগে ১৩২০০ টকা পায়। C ৰ অংশ নিৰ্ণয় কৰা।"
+      "en": "A, B and C alone can do a work in 18, 36 and 54 days. Together they receive Rs 39600. Find C's share.",
+      "as": "A, B আৰু C অকলে ১৮, ৩৬ আৰু ৫৪ দিনত কাম কৰিব পাৰে। একেলগে ৩৯৬০০ টকা পায়। C ৰ অংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 2640",
-        "as": "Rs ২৬৪০"
+        "en": "Rs 7920",
+        "as": "Rs ৭৯২০"
       },
       {
-        "en": "Rs 2160",
-        "as": "Rs ২১৬০"
+        "en": "Rs 6480",
+        "as": "Rs ৬৪৮০"
       },
       {
-        "en": "Rs 2400",
-        "as": "Rs ২৪০০"
+        "en": "Rs 7200",
+        "as": "Rs ৭২০০"
       },
       {
-        "en": "Rs 2880",
-        "as": "Rs ২৮৮০"
+        "en": "Rs 8640",
+        "as": "Rs ৮৬৪০"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Rate ratio = 1/12 : 1/24 : 1/36; C's share = Rs 2400.",
-      "as": "হাৰৰ অনুপাত = ১/১২ : ১/২৪ : ১/৩৬; C ৰ অংশ = ২৪০০ টকা।"
-    }
+      "en": "Rate ratio = 1/18 : 1/36 : 1/54; C's share = Rs 7200.",
+      "as": "হাৰৰ অনুপাত = ১/১৮ : ১/৩৬ : ১/৫৪; C ৰ অংশ = ৭২০০ টকা। শুদ্ধ উত্তৰ: Rs ৭২০০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Wage",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_wages_three_c"
+    ],
+    "_kind": "work_wages_three_c",
+    "_args": [
+      18,
+      36,
+      54,
+      39600
+    ]
   },
   {
     "id": "work-wages-111",
     "q": {
-      "en": "A, B and C alone can do a work in 15, 30 and 45 days. Together they receive Rs 9900. Find C's share.",
-      "as": "A, B আৰু C অকলে ১৫, ৩০ আৰু ৪৫ দিনত কাম কৰিব পাৰে। একেলগে ৯৯০০ টকা পায়। C ৰ অংশ নিৰ্ণয় কৰা।"
+      "en": "A, B and C alone can do a work in 20, 45 and 60 days. Together they receive Rs 48000. Find C's share.",
+      "as": "A, B আৰু C অকলে ২০, ৪৫ আৰু ৬০ দিনত কাম কৰিব পাৰে। একেলগে ৪৮০০০ টকা পায়। C ৰ অংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 1980",
-        "as": "Rs ১৯৮০"
+        "en": "Rs 9900",
+        "as": "Rs ৯৯০০"
       },
       {
-        "en": "Rs 1620",
-        "as": "Rs ১৬২০"
+        "en": "Rs 8100",
+        "as": "Rs ৮১০০"
       },
       {
-        "en": "Rs 2160",
-        "as": "Rs ২১৬০"
+        "en": "Rs 10800",
+        "as": "Rs ১০৮০০"
       },
       {
-        "en": "Rs 1800",
-        "as": "Rs ১৮০০"
+        "en": "Rs 9000",
+        "as": "Rs ৯০০০"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Rate ratio = 1/15 : 1/30 : 1/45; C's share = Rs 1800.",
-      "as": "হাৰৰ অনুপাত = ১/১৫ : ১/৩০ : ১/৪৫; C ৰ অংশ = ১৮০০ টকা।"
-    }
+      "en": "Rate ratio = 1/20 : 1/45 : 1/60; C's share = Rs 9000.",
+      "as": "হাৰৰ অনুপাত = ১/২০ : ১/৪৫ : ১/৬০; C ৰ অংশ = ৯০০০ টকা। শুদ্ধ উত্তৰ: Rs ৯০০০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Wage",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_wages_three_c"
+    ],
+    "_kind": "work_wages_three_c",
+    "_args": [
+      20,
+      45,
+      60,
+      48000
+    ]
   },
   {
     "id": "work-wages-112",
     "q": {
-      "en": "A, B and C alone can do a work in 20, 40 and 60 days. Together they receive Rs 13200. Find C's share.",
-      "as": "A, B আৰু C অকলে ২০, ৪০ আৰু ৬০ দিনত কাম কৰিব পাৰে। একেলগে ১৩২০০ টকা পায়। C ৰ অংশ নিৰ্ণয় কৰা।"
+      "en": "A, B and C alone can do a work in 24, 40 and 60 days. Together they receive Rs 56000. Find C's share.",
+      "as": "A, B আৰু C অকলে ২৪, ৪০ আৰু ৬০ দিনত কাম কৰিব পাৰে। একেলগে ৫৬০০০ টকা পায়। C ৰ অংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 2400",
-        "as": "Rs ২৪০০"
+        "en": "Rs 11200",
+        "as": "Rs ১১২০০"
       },
       {
-        "en": "Rs 2640",
-        "as": "Rs ২৬৪০"
+        "en": "Rs 12320",
+        "as": "Rs ১২৩২০"
       },
       {
-        "en": "Rs 2160",
-        "as": "Rs ২১৬০"
+        "en": "Rs 10080",
+        "as": "Rs ১০০৮০"
       },
       {
-        "en": "Rs 2880",
-        "as": "Rs ২৮৮০"
+        "en": "Rs 13440",
+        "as": "Rs ১৩৪৪০"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Rate ratio = 1/20 : 1/40 : 1/60; C's share = Rs 2400.",
-      "as": "হাৰৰ অনুপাত = ১/২০ : ১/৪০ : ১/৬০; C ৰ অংশ = ২৪০০ টকা।"
-    }
+      "en": "Rate ratio = 1/24 : 1/40 : 1/60; C's share = Rs 11200.",
+      "as": "হাৰৰ অনুপাত = ১/২৪ : ১/৪০ : ১/৬০; C ৰ অংশ = ১১২০০ টকা। শুদ্ধ উত্তৰ: Rs ১১২০০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Wage",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_wages_three_c"
+    ],
+    "_kind": "work_wages_three_c",
+    "_args": [
+      24,
+      40,
+      60,
+      56000
+    ]
   },
   {
     "id": "work-wages-113",
     "q": {
-      "en": "A, B and C alone can do a work in 6, 12 and 18 days. Together they receive Rs 6600. Find C's share.",
-      "as": "A, B আৰু C অকলে ৬, ১২ আৰু ১৮ দিনত কাম কৰিব পাৰে। একেলগে ৬৬০০ টকা পায়। C ৰ অংশ নিৰ্ণয় কৰা।"
+      "en": "A, B and C alone can do a work in 14, 21 and 42 days. Together they receive Rs 42000. Find C's share.",
+      "as": "A, B আৰু C অকলে ১৪, ২১ আৰু ৪২ দিনত কাম কৰিব পাৰে। একেলগে ৪২০০০ টকা পায়। C ৰ অংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 1200",
-        "as": "Rs ১২০০"
+        "en": "Rs 7000",
+        "as": "Rs ৭০০০"
       },
       {
-        "en": "Rs 1320",
-        "as": "Rs ১৩২০"
+        "en": "Rs 7700",
+        "as": "Rs ৭৭০০"
       },
       {
-        "en": "Rs 1080",
-        "as": "Rs ১০৮০"
+        "en": "Rs 6300",
+        "as": "Rs ৬৩০০"
       },
       {
-        "en": "Rs 1440",
-        "as": "Rs ১৪৪০"
+        "en": "Rs 8400",
+        "as": "Rs ৮৪০০"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Rate ratio = 1/6 : 1/12 : 1/18; C's share = Rs 1200.",
-      "as": "হাৰৰ অনুপাত = ১/৬ : ১/১২ : ১/১৮; C ৰ অংশ = ১২০০ টকা।"
-    }
+      "en": "Rate ratio = 1/14 : 1/21 : 1/42; C's share = Rs 7000.",
+      "as": "হাৰৰ অনুপাত = ১/১৪ : ১/২১ : ১/৪২; C ৰ অংশ = ৭০০০ টকা। শুদ্ধ উত্তৰ: Rs ৭০০০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Wage",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_wages_three_c"
+    ],
+    "_kind": "work_wages_three_c",
+    "_args": [
+      14,
+      21,
+      42,
+      42000
+    ]
   },
   {
     "id": "work-wages-114",
     "q": {
-      "en": "A, B and C alone can do a work in 9, 18 and 27 days. Together they receive Rs 9900. Find C's share.",
-      "as": "A, B আৰু C অকলে ৯, ১৮ আৰু ২৭ দিনত কাম কৰিব পাৰে। একেলগে ৯৯০০ টকা পায়। C ৰ অংশ নিৰ্ণয় কৰা।"
+      "en": "A, B and C alone can do a work in 16, 24 and 48 days. Together they receive Rs 48000. Find C's share.",
+      "as": "A, B আৰু C অকলে ১৬, ২৪ আৰু ৪৮ দিনত কাম কৰিব পাৰে। একেলগে ৪৮০০০ টকা পায়। C ৰ অংশ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "Rs 1980",
-        "as": "Rs ১৯৮০"
+        "en": "Rs 8800",
+        "as": "Rs ৮৮০০"
       },
       {
-        "en": "Rs 1800",
-        "as": "Rs ১৮০০"
+        "en": "Rs 8000",
+        "as": "Rs ৮০০০"
       },
       {
-        "en": "Rs 1620",
-        "as": "Rs ১৬২০"
+        "en": "Rs 7200",
+        "as": "Rs ৭২০০"
       },
       {
-        "en": "Rs 2160",
-        "as": "Rs ২১৬০"
+        "en": "Rs 9600",
+        "as": "Rs ৯৬০০"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Rate ratio = 1/9 : 1/18 : 1/27; C's share = Rs 1800.",
-      "as": "হাৰৰ অনুপাত = ১/৯ : ১/১৮ : ১/২৭; C ৰ অংশ = ১৮০০ টকা।"
-    }
+      "en": "Rate ratio = 1/16 : 1/24 : 1/48; C's share = Rs 8000.",
+      "as": "হাৰৰ অনুপাত = ১/১৬ : ১/২৪ : ১/৪৮; C ৰ অংশ = ৮০০০ টকা। শুদ্ধ উত্তৰ: Rs ৮০০০।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Wage",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_wages_three_c"
+    ],
+    "_kind": "work_wages_three_c",
+    "_args": [
+      16,
+      24,
+      48,
+      48000
+    ]
   },
   {
     "id": "work-wages-115",
     "q": {
-      "en": "A takes 10 days and B takes 15 days to do a work. Find the ratio of their efficiencies.",
-      "as": "A য়ে ১০ দিন আৰু B য়ে ১৫ দিনত এটা কাম কৰে। সিহঁতৰ দক্ষতাৰ অনুপাত নিৰ্ণয় কৰা।"
+      "en": "A takes 15 days and B takes 20 days to do a work. Find the ratio of their efficiencies.",
+      "as": "A য়ে ১৫ দিন আৰু B য়ে ২০ দিনত এটা কাম কৰে। সিহঁতৰ দক্ষতাৰ অনুপাত নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "3:4",
+        "as": "৩:৪"
+      },
+      {
+        "en": "5:4",
+        "as": "৫:৪"
+      },
+      {
+        "en": "4:3",
+        "as": "৪:৩"
+      },
+      {
+        "en": "7:5",
+        "as": "৭:৫"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Efficiency is inversely proportional to time: 20 : 15 = 4:3.",
+      "as": "দক্ষতা সময়ৰ ব্যস্তানুপাতিক: ২০ : ১৫ = ৪:৩। শুদ্ধ উত্তৰ: ৪:৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_time_ratio"
+    ],
+    "_kind": "work_time_ratio",
+    "_args": [
+      15,
+      20
+    ]
+  },
+  {
+    "id": "work-wages-116",
+    "q": {
+      "en": "A takes 18 days and B takes 27 days to do a work. Find the ratio of their efficiencies.",
+      "as": "A য়ে ১৮ দিন আৰু B য়ে ২৭ দিনত এটা কাম কৰে। সিহঁতৰ দক্ষতাৰ অনুপাত নিৰ্ণয় কৰা।"
     },
     "options": [
       {
@@ -3431,29 +4834,40 @@
         "as": "২:৩"
       },
       {
-        "en": "15:11",
-        "as": "১৫:১১"
+        "en": "27:19",
+        "as": "২৭:১৯"
+      },
+      {
+        "en": "14:9",
+        "as": "১৪:৯"
       },
       {
         "en": "3:2",
         "as": "৩:২"
-      },
-      {
-        "en": "8:5",
-        "as": "৮:৫"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Efficiency is inversely proportional to time: 15 : 10 = 3:2.",
-      "as": "দক্ষতা সময়ৰ ব্যস্তানুপাতিক: ১৫ : ১০ = ৩:২।"
-    }
+      "en": "Efficiency is inversely proportional to time: 27 : 18 = 3:2.",
+      "as": "দক্ষতা সময়ৰ ব্যস্তানুপাতিক: ২৭ : ১৮ = ৩:২। শুদ্ধ উত্তৰ: ৩:২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_time_ratio"
+    ],
+    "_kind": "work_time_ratio",
+    "_args": [
+      18,
+      27
+    ]
   },
   {
-    "id": "work-wages-116",
+    "id": "work-wages-117",
     "q": {
-      "en": "A takes 12 days and B takes 20 days to do a work. Find the ratio of their efficiencies.",
-      "as": "A য়ে ১২ দিন আৰু B য়ে ২০ দিনত এটা কাম কৰে। সিহঁতৰ দক্ষতাৰ অনুপাত নিৰ্ণয় কৰা।"
+      "en": "A takes 21 days and B takes 35 days to do a work. Find the ratio of their efficiencies.",
+      "as": "A য়ে ২১ দিন আৰু B য়ে ৩৫ দিনত এটা কাম কৰে। সিহঁতৰ দক্ষতাৰ অনুপাত নিৰ্ণয় কৰা।"
     },
     "options": [
       {
@@ -3461,29 +4875,122 @@
         "as": "৩:৫"
       },
       {
-        "en": "20:13",
-        "as": "২০:১৩"
-      },
-      {
-        "en": "7:4",
-        "as": "৭:৪"
+        "en": "35:22",
+        "as": "৩৫:২২"
       },
       {
         "en": "5:3",
         "as": "৫:৩"
+      },
+      {
+        "en": "12:7",
+        "as": "১২:৭"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Efficiency is inversely proportional to time: 35 : 21 = 5:3.",
+      "as": "দক্ষতা সময়ৰ ব্যস্তানুপাতিক: ৩৫ : ২১ = ৫:৩। শুদ্ধ উত্তৰ: ৫:৩।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_time_ratio"
+    ],
+    "_kind": "work_time_ratio",
+    "_args": [
+      21,
+      35
+    ]
+  },
+  {
+    "id": "work-wages-118",
+    "q": {
+      "en": "A takes 22 days and B takes 33 days to do a work. Find the ratio of their efficiencies.",
+      "as": "A য়ে ২২ দিন আৰু B য়ে ৩৩ দিনত এটা কাম কৰে। সিহঁতৰ দক্ষতাৰ অনুপাত নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "2:3",
+        "as": "২:৩"
+      },
+      {
+        "en": "33:23",
+        "as": "৩৩:২৩"
+      },
+      {
+        "en": "17:11",
+        "as": "১৭:১১"
+      },
+      {
+        "en": "3:2",
+        "as": "৩:২"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Efficiency is inversely proportional to time: 20 : 12 = 5:3.",
-      "as": "দক্ষতা সময়ৰ ব্যস্তানুপাতিক: ২০ : ১২ = ৫:৩।"
-    }
+      "en": "Efficiency is inversely proportional to time: 33 : 22 = 3:2.",
+      "as": "দক্ষতা সময়ৰ ব্যস্তানুপাতিক: ৩৩ : ২২ = ৩:২। শুদ্ধ উত্তৰ: ৩:২।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_time_ratio"
+    ],
+    "_kind": "work_time_ratio",
+    "_args": [
+      22,
+      33
+    ]
   },
   {
-    "id": "work-wages-117",
+    "id": "work-wages-119",
     "q": {
-      "en": "A takes 8 days and B takes 14 days to do a work. Find the ratio of their efficiencies.",
-      "as": "A য়ে ৮ দিন আৰু B য়ে ১৪ দিনত এটা কাম কৰে। সিহঁতৰ দক্ষতাৰ অনুপাত নিৰ্ণয় কৰা।"
+      "en": "A takes 25 days and B takes 40 days to do a work. Find the ratio of their efficiencies.",
+      "as": "A য়ে ২৫ দিন আৰু B য়ে ৪০ দিনত এটা কাম কৰে। সিহঁতৰ দক্ষতাৰ অনুপাত নিৰ্ণয় কৰা।"
+    },
+    "options": [
+      {
+        "en": "8:5",
+        "as": "৮:৫"
+      },
+      {
+        "en": "5:8",
+        "as": "৫:৮"
+      },
+      {
+        "en": "20:13",
+        "as": "২০:১৩"
+      },
+      {
+        "en": "41:25",
+        "as": "৪১:২৫"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Efficiency is inversely proportional to time: 40 : 25 = 8:5.",
+      "as": "দক্ষতা সময়ৰ ব্যস্তানুপাতিক: ৪০ : ২৫ = ৮:৫। শুদ্ধ উত্তৰ: ৮:৫।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_time_ratio"
+    ],
+    "_kind": "work_time_ratio",
+    "_args": [
+      25,
+      40
+    ]
+  },
+  {
+    "id": "work-wages-120",
+    "q": {
+      "en": "A takes 28 days and B takes 49 days to do a work. Find the ratio of their efficiencies.",
+      "as": "A য়ে ২৮ দিন আৰু B য়ে ৪৯ দিনত এটা কাম কৰে। সিহঁতৰ দক্ষতাৰ অনুপাত নিৰ্ণয় কৰা।"
     },
     "options": [
       {
@@ -3491,112 +4998,33 @@
         "as": "৪:৭"
       },
       {
-        "en": "14:9",
-        "as": "১৪:৯"
-      },
-      {
         "en": "7:4",
         "as": "৭:৪"
       },
       {
-        "en": "15:8",
-        "as": "১৫:৮"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Efficiency is inversely proportional to time: 14 : 8 = 7:4.",
-      "as": "দক্ষতা সময়ৰ ব্যস্তানুপাতিক: ১৪ : ৮ = ৭:৪।"
-    }
-  },
-  {
-    "id": "work-wages-118",
-    "q": {
-      "en": "A takes 6 days and B takes 15 days to do a work. Find the ratio of their efficiencies.",
-      "as": "A য়ে ৬ দিন আৰু B য়ে ১৫ দিনত এটা কাম কৰে। সিহঁতৰ দক্ষতাৰ অনুপাত নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "2:5",
-        "as": "২:৫"
+        "en": "49:29",
+        "as": "৪৯:২৯"
       },
       {
-        "en": "15:7",
-        "as": "১৫:৭"
-      },
-      {
-        "en": "8:3",
-        "as": "৮:৩"
-      },
-      {
-        "en": "5:2",
-        "as": "৫:২"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Efficiency is inversely proportional to time: 15 : 6 = 5:2.",
-      "as": "দক্ষতা সময়ৰ ব্যস্তানুপাতিক: ১৫ : ৬ = ৫:২।"
-    }
-  },
-  {
-    "id": "work-wages-119",
-    "q": {
-      "en": "A takes 15 days and B takes 25 days to do a work. Find the ratio of their efficiencies.",
-      "as": "A য়ে ১৫ দিন আৰু B য়ে ২৫ দিনত এটা কাম কৰে। সিহঁতৰ দক্ষতাৰ অনুপাত নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "5:3",
-        "as": "৫:৩"
-      },
-      {
-        "en": "3:5",
-        "as": "৩:৫"
-      },
-      {
-        "en": "25:16",
-        "as": "২৫:১৬"
-      },
-      {
-        "en": "26:15",
-        "as": "২৬:১৫"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Efficiency is inversely proportional to time: 25 : 15 = 5:3.",
-      "as": "দক্ষতা সময়ৰ ব্যস্তানুপাতিক: ২৫ : ১৫ = ৫:৩।"
-    }
-  },
-  {
-    "id": "work-wages-120",
-    "q": {
-      "en": "A takes 20 days and B takes 36 days to do a work. Find the ratio of their efficiencies.",
-      "as": "A য়ে ২০ দিন আৰু B য়ে ৩৬ দিনত এটা কাম কৰে। সিহঁতৰ দক্ষতাৰ অনুপাত নিৰ্ণয় কৰা।"
-    },
-    "options": [
-      {
-        "en": "5:9",
-        "as": "৫:৯"
-      },
-      {
-        "en": "9:5",
-        "as": "৯:৫"
-      },
-      {
-        "en": "12:7",
-        "as": "১২:৭"
-      },
-      {
-        "en": "37:20",
-        "as": "৩৭:২০"
+        "en": "25:14",
+        "as": "২৫:১৪"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Efficiency is inversely proportional to time: 36 : 20 = 9:5.",
-      "as": "দক্ষতা সময়ৰ ব্যস্তানুপাতিক: ৩৬ : ২০ = ৯:৫।"
-    }
+      "en": "Efficiency is inversely proportional to time: 49 : 28 = 7:4.",
+      "as": "দক্ষতা সময়ৰ ব্যস্তানুপাতিক: ৪৯ : ২৮ = ৭:৪। শুদ্ধ উত্তৰ: ৭:৪।"
+    },
+    "source": "https://en.wikipedia.org/wiki/Work_(human_activity)",
+    "difficulty": "hard",
+    "tags": [
+      "work-wages",
+      "work_time_ratio"
+    ],
+    "_kind": "work_time_ratio",
+    "_args": [
+      28,
+      49
+    ]
   }
 ]

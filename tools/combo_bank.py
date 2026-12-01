@@ -115,6 +115,16 @@ SOURCE_BY_LEAF = {
     "percentage": "https://en.wikipedia.org/wiki/Percentage",
     "profit-loss": "https://en.wikipedia.org/wiki/Profit_and_loss",
     "discount": "https://en.wikipedia.org/wiki/Discounting",
+    "partnership": "https://en.wikipedia.org/wiki/Partnership",
+}
+
+RATIO_PROPORTION_KINDS = {
+    "ratio_prop", "ratio_third", "ratio_mean", "ratio_compare",
+    "ratio_add", "ratio_age", "ratio_work", "ratio_speed",
+}
+MIXTURE_KINDS = {
+    "mix_alligation", "mix_alligation_amount", "mix_alligation_profit",
+    "mix_total", "mix_profit", "mix_price",
 }
 
 
@@ -125,6 +135,21 @@ def source_for(leaf, kind):
         if kind.startswith("ci_"):
             return "https://en.wikipedia.org/wiki/Compound_interest"
         return "https://en.wikipedia.org/wiki/Interest"
+    if leaf == "ratio-proportion":
+        if kind == "ratio_map":
+            return "https://en.wikipedia.org/wiki/Scale_(map)"
+        if kind in RATIO_PROPORTION_KINDS:
+            return "https://en.wikipedia.org/wiki/Proportionality_(mathematics)"
+        return "https://en.wikipedia.org/wiki/Ratio"
+    if leaf == "mixture-alligation":
+        if kind in MIXTURE_KINDS:
+            return "https://en.wikipedia.org/wiki/Alligation"
+        return "https://en.wikipedia.org/wiki/Mixture"
+    if leaf == "work-wages":
+        if kind in {"work_wage", "work_share", "work_daily", "work_wages",
+                    "work_wages_daily", "work_wages_three", "work_wages_three_c"}:
+            return "https://en.wikipedia.org/wiki/Wage"
+        return "https://en.wikipedia.org/wiki/Work_(human_activity)"
     return SOURCE_BY_LEAF.get(leaf, "https://en.wikipedia.org/wiki/Percentage")
 
 

@@ -37,7 +37,7 @@ def ratio3(a, b, c):
 
 
 # 1. Divide money in a ratio (sample family)
-for N, a, b in [(2400, 3, 5), (3600, 4, 5), (4800, 7, 9), (6000, 11, 13), (7200, 5, 7)]:
+for N, a, b in [(8400, 7, 9), (12600, 11, 13), (16800, 13, 17), (21600, 17, 19), (25200, 19, 23), (36400, 23, 29)]:
     v = Fraction(N * b, a + b)
     put(f"Rs {N} is divided between A and B in the ratio {a} : {b}. How much does B get?",
         f"{N} টকা A আৰু B ৰ মাজত {a} : {b} অনুপাতত ভাগ কৰা হয়। B য়ে কিমান পায়?",
@@ -46,7 +46,7 @@ for N, a, b in [(2400, 3, 5), (3600, 4, 5), (4800, 7, 9), (6000, 11, 13), (7200,
         f"মুঠ অংশ = {a} + {b} = {a+b}; B ৰ অংশ = ({b} / {a+b}) x {N} = {num_str(v)} টকা।", money=True)
 
 # 2. Simplify a ratio
-for a, b in [(36, 48), (45, 60), (72, 108), (84, 126), (96, 144), (125, 175)]:
+for a, b in [(396, 528), (495, 660), (546, 819), (637, 910), (728, 1092), (925, 1295)]:
     ans = ratio(a, b)
     rput(f"Express the ratio {a} : {b} in its simplest form.", f"{a} : {b} অনুপাতক সৰলতম ৰূপত প্ৰকাশ কৰা।",
          ans, [f"{b}:{a}", f"{a//gcd(a,b)+1}:{b//gcd(a,b)}", f"{a}:{b}"], ("ratio_simplify", [a, b]),
@@ -54,7 +54,7 @@ for a, b in [(36, 48), (45, 60), (72, 108), (84, 126), (96, 144), (125, 175)]:
          f"গ.সা.গু.({a}, {b}) = {gcd(a,b)}; দুয়োটা পদক হৰণ কৰিলে {a//gcd(a,b)} : {b//gcd(a,b)}।")
 
 # 3. Sum and ratio
-for a, b, S in [(3, 5, 320), (4, 7, 550), (5, 9, 700), (7, 11, 900), (8, 13, 1050), (9, 16, 1250)]:
+for a, b, S in [(7, 9, 480), (11, 13, 720), (13, 17, 900), (17, 19, 1080), (19, 23, 1260), (23, 29, 1560)]:
     v = Fraction(S * a, a + b)
     put(f"Two numbers are in the ratio {a} : {b} and their sum is {S}. Find the smaller number.",
         f"দুটা সংখ্যা {a} : {b} অনুপাতত আছে আৰু সিহঁতৰ যোগফল {S}। সৰু সংখ্যাটো নিৰ্ণয় কৰা।",
@@ -63,7 +63,7 @@ for a, b, S in [(3, 5, 320), (4, 7, 550), (5, 9, 700), (7, 11, 900), (8, 13, 105
         f"মুঠ অংশ = {a+b}; সৰু = ({a} / {a+b}) x {S} = {num_str(v)}।")
 
 # 4. Difference and ratio
-for a, b, D in [(3, 5, 40), (4, 7, 45), (5, 9, 60), (7, 11, 48), (8, 13, 75), (9, 16, 84)]:
+for a, b, D in [(7, 11, 120), (9, 13, 160), (11, 17, 180), (13, 19, 240), (17, 23, 300), (19, 29, 400)]:
     v = Fraction(D * b, b - a)
     put(f"Two numbers are in the ratio {a} : {b} and their difference is {D}. Find the larger number.",
         f"দুটা সংখ্যা {a} : {b} অনুপাতত আছে আৰু সিহঁতৰ পাৰ্থক্য {D}। ডাঙৰ সংখ্যাটো নিৰ্ণয় কৰা।",
@@ -72,7 +72,7 @@ for a, b, D in [(3, 5, 40), (4, 7, 45), (5, 9, 60), (7, 11, 48), (8, 13, 75), (9
         f"অংশৰ পাৰ্থক্য = {b-a}; ডাঙৰ = ({b} / {b-a}) x {D} = {num_str(v)}।")
 
 # 5. Three-part ratio and sum
-for a, b, c, S in [(2, 3, 5, 400), (3, 4, 5, 720), (4, 5, 7, 800), (5, 7, 9, 1050), (6, 7, 11, 1200), (7, 9, 13, 1450)]:
+for a, b, c, S in [(3, 5, 7, 900), (5, 7, 9, 1260), (7, 9, 11, 1620), (8, 11, 13, 1920), (9, 13, 17, 2340), (11, 15, 19, 2700)]:
     v = Fraction(S * b, a + b + c)
     put(f"Three numbers are in the ratio {a} : {b} : {c} and their sum is {S}. Find the middle number.",
         f"তিনিটা সংখ্যা {a} : {b} : {c} অনুপাতত আছে আৰু সিহঁতৰ যোগফল {S}। মাজৰ সংখ্যাটো নিৰ্ণয় কৰা।",
@@ -81,7 +81,7 @@ for a, b, c, S in [(2, 3, 5, 400), (3, 4, 5, 720), (4, 5, 7, 800), (5, 7, 9, 105
         f"মুঠ অংশ = {a+b+c}; মাজৰ = ({b} / {a+b+c}) x {S} = {num_str(v)}।")
 
 # 6. Solve a proportion
-for a, b, c in [(3, 4, 15), (5, 7, 20), (8, 9, 24), (7, 12, 21), (9, 11, 45), (11, 13, 33)]:
+for a, b, c in [(7, 9, 42), (11, 13, 55), (9, 14, 45), (13, 17, 65), (15, 19, 75), (17, 23, 85)]:
     v = Fraction(b * c, a)
     put(f"Find x if {a} : {b} = {c} : x.", f"{a} : {b} = {c} : x হ'লে x নিৰ্ণয় কৰা।",
         v, ("ratio_prop", [a, b, c]),
@@ -89,22 +89,22 @@ for a, b, c in [(3, 4, 15), (5, 7, 20), (8, 9, 24), (7, 12, 21), (9, 11, 45), (1
         f"{a}x = {b} x {c}, সেয়ে x = {num_str(v)}।")
 
 # 7. Compound ratio
-for a, b, c, d in [(2, 3, 5, 7), (3, 4, 5, 7), (4, 5, 7, 9), (5, 6, 8, 11), (6, 7, 9, 10), (7, 8, 10, 13)]:
+for a, b, c, d in [(3, 4, 7, 9), (5, 7, 9, 11), (7, 9, 11, 13), (8, 11, 13, 17), (9, 13, 15, 19), (11, 17, 19, 23)]:
     ans = ratio(a * c, b * d)
-    rput(f"Find the compound ratio of {a} : {b} and {c} : {d}.", f"{a} : {b} আৰু {c} : {d} ৰ যৌগিক অনুপাত নিৰ্ণয় কৰা।",
+    rput(f"What single ratio is obtained by compounding {a} : {b} with {c} : {d}?", f"{a} : {b} ৰ সৈতে {c} : {d} যৌগ কৰিলে কোনটো অনুপাত পোৱা যায়?",
          ans, [ratio(a*d, b*c), ratio(a*c, b*d+1), ratio(b*d, a*c)], ("ratio_compound", [a, b, c, d]),
          f"Compound ratio = ({a} x {c}) : ({b} x {d}) = {a*c} : {b*d} = {ans}.",
          f"যৌগিক অনুপাত = ({a} x {c}) : ({b} x {d}) = {a*c} : {b*d} = {ans}।")
 
 # 8. Inverse ratio
-for a, b in [(3, 5), (4, 7), (5, 8), (7, 9), (8, 11), (9, 13)]:
+for a, b in [(13, 17), (17, 23), (19, 29), (23, 31), (29, 37), (31, 43)]:
     ans = f"{b}:{a}"
     rput(f"Find the inverse ratio of {a} : {b}.", f"{a} : {b} ৰ ব্যস্ত অনুপাত নিৰ্ণয় কৰা।",
          ans, [f"{a}:{b}", f"{a+b}:{b}", f"{b}:{a+b}"], ("ratio_inverse", [a, b]),
          f"Inverse ratio is {b} : {a}.", f"ব্যস্ত অনুপাত {b} : {a}।")
 
 # 9. Add the same number to both terms
-for a, b, c, d, x in [(3, 4, 4, 5, 4), (5, 7, 7, 9, 2), (4, 5, 6, 7, 6), (7, 9, 9, 11, 4), (8, 11, 10, 13, 6), (9, 13, 12, 17, 3)]:
+for a, b, c, d, x in [(3, 4, 4, 5, 40), (5, 7, 7, 9, 20), (4, 5, 6, 7, 60), (7, 9, 9, 11, 40), (8, 11, 10, 13, 60), (9, 13, 12, 17, 30)]:
     k = Fraction(x * (c - d), a * d - b * c)
     assert k.denominator == 1, (a, b, c, d, x, k)
     v = b * k
@@ -115,7 +115,7 @@ for a, b, c, d, x in [(3, 4, 4, 5, 4), (5, 7, 7, 9, 2), (4, 5, 6, 7, 6), (7, 9, 
         f"সংখ্যা দুটা {a}k আৰু {b}k ধৰা হওক। তেন্তে ({a}k + {x})/({b}k + {x}) = {c}/{d}, সেয়ে k = {num_str(k)}; ডাঙৰ = {b} x {num_str(k)} = {num_str(v)}।")
 
 # 10. Ages in a ratio
-for a, b, c, d, t in [(3, 4, 4, 5, 6), (5, 7, 7, 9, 4), (4, 5, 7, 8, 9), (7, 9, 9, 11, 6), (8, 11, 10, 13, 8), (9, 13, 12, 17, 3)]:
+for a, b, c, d, t in [(3, 4, 4, 5, 60), (5, 7, 7, 9, 40), (4, 5, 7, 8, 90), (7, 9, 9, 11, 60), (8, 11, 10, 13, 80), (9, 13, 12, 17, 30)]:
     k = Fraction(t * (c - d), a * d - b * c)
     assert k.denominator == 1, (a, b, c, d, t, k)
     v = b * k
@@ -126,7 +126,7 @@ for a, b, c, d, t in [(3, 4, 4, 5, 6), (5, 7, 7, 9, 4), (4, 5, 7, 8, 9), (7, 9, 
         f"বয়স {a}k আৰু {b}k ধৰা হওক। তেন্তে ({a}k + {t})/({b}k + {t}) = {c}/{d}, সেয়ে k = {num_str(k)}; B = {b} x {num_str(k)} = {num_str(v)}।")
 
 # 11. Incomes and equal savings
-for a, b, c, d, S in [(5, 4, 3, 2, 2000), (7, 5, 4, 2, 3000), (8, 5, 7, 3, 2200), (10, 6, 8, 3, 3600), (11, 7, 9, 4, 3800), (14, 9, 11, 5, 2900)]:
+for a, b, c, d, S in [(5, 4, 3, 2, 20000), (7, 5, 4, 2, 30000), (8, 5, 7, 3, 22000), (10, 6, 8, 3, 36000), (11, 7, 9, 4, 38000), (14, 9, 11, 5, 29000)]:
     k = Fraction(S) / (a - Fraction(c * (a - b), c - d))
     assert k.denominator == 1, (a, b, c, d, S, k)
     v = a * k
@@ -137,7 +137,7 @@ for a, b, c, d, S in [(5, 4, 3, 2, 2000), (7, 5, 4, 2, 3000), (8, 5, 7, 3, 2200)
         f"আয় {a}k আৰু {b}k, ব্যয় {c}m আৰু {d}m ধৰা হওক। সমান সাঁচৰ পৰা k = {num_str(k)}; A ৰ আয় = {a} x {num_str(k)} = {num_str(v)} টকা।", money=True)
 
 # 12. Wages ratio from time ratio
-for a, b in [(6, 8), (9, 12), (10, 15), (12, 18), (15, 20), (21, 28)]:
+for a, b in [(13, 17), (17, 23), (19, 29), (23, 31), (29, 37), (31, 43)]:
     ans = ratio(b, a)
     rput(f"A can do a work in {a} days and B in {b} days. Find the ratio of their daily wages.",
          f"A য়ে {a} দিনত আৰু B য়ে {b} দিনত এটা কাম কৰিব পাৰে। সিহঁতৰ দৈনিক মজুৰিৰ অনুপাত নিৰ্ণয় কৰা।",
@@ -146,7 +146,7 @@ for a, b in [(6, 8), (9, 12), (10, 15), (12, 18), (15, 20), (21, 28)]:
          f"মজুৰি সময়ৰ ব্যস্তানুপাতিক: {b} : {a} = {ans}।")
 
 # 13. Times ratio from speeds ratio
-for a, b in [(3, 4), (5, 6), (7, 9), (8, 11), (9, 13), (10, 17)]:
+for a, b in [(7, 9), (9, 11), (11, 13), (13, 17), (17, 19), (19, 23)]:
     ans = ratio(b, a)
     rput(f"The speeds of two cars are in the ratio {a} : {b}. Find the ratio of the times they take for the same distance.",
          f"দুটা গাড়ীৰ গতি {a} : {b} অনুপাতত আছে। একে দূৰত্বৰ বাবে লগা সময়ৰ অনুপাত নিৰ্ণয় কৰা।",
@@ -155,7 +155,7 @@ for a, b in [(3, 4), (5, 6), (7, 9), (8, 11), (9, 13), (10, 17)]:
          f"সময় গতিৰ ব্যস্তানুপাতিক: {b} : {a} = {ans}।")
 
 # 14. Map scale
-for n, d in [(50000, 4), (25000, 8), (100000, 5), (75000, 4), (40000, 15), (60000, 5)]:
+for n, d in [(250000, 12), (150000, 8), (400000, 7), (125000, 24), (80000, 45), (600000, 3)]:
     v = Fraction(d * n, 100000)
     put(f"A map has a scale of 1 : {n}. A distance of {d} cm on the map represents what actual distance in km?",
         f"এখন মেপৰ স্কেল 1 : {n}। মেপত {d} চেমি দূৰত্বই প্ৰকৃততে কিমান কিলোমিটাৰ বুজায়?",
@@ -164,7 +164,7 @@ for n, d in [(50000, 4), (25000, 8), (100000, 5), (75000, 4), (40000, 15), (6000
         f"প্ৰকৃত = {d} x {n} চেমি = {d*n} চেমি = {num_str(v)} কিলোমিটাৰ।")
 
 # 15. Continued ratio
-for p, q, r, s in [(2, 5, 3, 4), (3, 4, 7, 8), (5, 7, 2, 3), (4, 5, 7, 9), (6, 7, 8, 11), (7, 9, 5, 8)]:
+for p, q, r, s in [(3, 7, 5, 9), (5, 8, 7, 11), (7, 9, 4, 7), (8, 11, 9, 13), (9, 13, 11, 17), (11, 15, 7, 10)]:
     ans = ratio3(p * r, q * r, q * s)
     rput(f"If A : B = {p} : {q} and B : C = {r} : {s}, find A : B : C.", f"A : B = {p} : {q} আৰু B : C = {r} : {s} হ'লে A : B : C নিৰ্ণয় কৰা।",
          ans, [ratio3(p*r, q*r, q*s+1), ratio3(p*r, q*s, q*r), ratio3(q, r, s), ratio3(p, q, s)], ("ratio_continued", [p, q, r, s]),
@@ -172,7 +172,7 @@ for p, q, r, s in [(2, 5, 3, 4), (3, 4, 7, 8), (5, 7, 2, 3), (4, 5, 7, 9), (6, 7
          f"B ক সাধাৰণ কৰিলে A : B : C = {p*r} : {q*r} : {q*s} = {ans}।")
 
 # 16. Total from one share
-for a, b, c, x in [(2, 3, 4, 300), (3, 4, 5, 400), (4, 5, 6, 500), (5, 7, 8, 700), (6, 7, 9, 700), (7, 8, 11, 800)]:
+for a, b, c, x in [(4, 5, 7, 900), (5, 7, 9, 1400), (7, 9, 11, 1800), (8, 11, 13, 2200), (9, 13, 17, 2600), (11, 15, 19, 3000)]:
     v = Fraction(x * (a + b + c), b)
     put(f"A sum is divided among A, B and C in the ratio {a} : {b} : {c}. If B gets Rs {x}, find the total sum.",
         f"এটা ধন A, B আৰু C ৰ মাজত {a} : {b} : {c} অনুপাতত ভাগ কৰা হয়। B য়ে {x} টকা পায়। মুঠ ধন নিৰ্ণয় কৰা।",
@@ -181,7 +181,7 @@ for a, b, c, x in [(2, 3, 4, 300), (3, 4, 5, 400), (4, 5, 6, 500), (5, 7, 8, 700
         f"B ৰ {b} অংশ = {x} টকা, সেয়ে এভাগ = {num_str(Fraction(x,b))} টকা; মুঠ = {a+b+c} ভাগ = {num_str(v)} টকা।", money=True)
 
 # 17. Third proportional
-for a, b in [(4, 14), (9, 15), (16, 20), (25, 30), (36, 42), (49, 56)]:
+for a, b in [(16, 24), (25, 35), (36, 48), (49, 63), (64, 80), (81, 99)]:
     v = Fraction(b * b, a)
     put(f"Find the third proportional to {a} and {b}.", f"{a} আৰু {b} ৰ তৃতীয় সমানুপাতী নিৰ্ণয় কৰা।",
         v, ("ratio_third", [a, b]),
@@ -189,7 +189,7 @@ for a, b in [(4, 14), (9, 15), (16, 20), (25, 30), (36, 42), (49, 56)]:
         f"{a} : {b} = {b} : x, সেয়ে x = {b}² / {a} = {num_str(v)}।")
 
 # 18. Mean proportional
-for a, b in [(4, 9), (9, 25), (16, 25), (25, 36), (36, 49), (49, 64)]:
+for a, b in [(36, 196), (49, 256), (64, 289), (81, 400), (100, 441), (121, 484)]:
     v = isqrt(a * b)
     assert v * v == a * b
     put(f"Find the mean proportional between {a} and {b}.", f"{a} আৰু {b} ৰ মধ্য সমানুপাতী নিৰ্ণয় কৰা।",
@@ -198,7 +198,7 @@ for a, b in [(4, 9), (9, 25), (16, 25), (25, 36), (36, 49), (49, 64)]:
         f"মধ্য সমানুপাতী = √({a} x {b}) = √{a*b} = {v}।")
 
 # 19. Duplicate / triplicate ratio
-for a, b, p in [(2, 3, 2), (4, 5, 2), (2, 7, 3), (3, 5, 3), (4, 7, 2), (5, 8, 2)]:
+for a, b, p in [(6, 7, 2), (8, 13, 2), (5, 8, 2), (3, 10, 3), (4, 11, 2), (9, 11, 2)]:
     ans = f"{a**p}:{b**p}"
     name = "duplicate" if p == 2 else "triplicate"
     name_as = "দ্বিগুণ" if p == 2 else "ত্ৰিগুণ"
@@ -208,7 +208,7 @@ for a, b, p in [(2, 3, 2), (4, 5, 2), (2, 7, 3), (3, 5, 3), (4, 7, 2), (5, 8, 2)
          f"{name_as} অনুপাত = {a}^{p} : {b}^{p} = {ans}।")
 
 # 20. Compare two ratios
-for a, b, c, d in [(3, 4, 5, 7), (5, 8, 7, 11), (7, 9, 9, 11), (8, 13, 11, 18), (9, 14, 13, 20), (11, 17, 15, 23)]:
+for a, b, c, d in [(7, 9, 11, 14), (13, 17, 19, 25), (17, 23, 21, 29), (19, 27, 23, 33), (23, 31, 29, 39), (29, 41, 31, 44)]:
     ans = f"{a}:{b}" if a * d > b * c else f"{c}:{d}"
     other = f"{c}:{d}" if ans == f"{a}:{b}" else f"{a}:{b}"
     rput(f"Which ratio is greater, {a} : {b} or {c} : {d}?", f"কোনটো অনুপাত ডাঙৰ, {a} : {b} নে {c} : {d}?",

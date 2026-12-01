@@ -6260,3 +6260,42 @@ and Assamese editions.
   descriptions, canonicals and JSON-LD; `node tools/sync-sitemap-alts.js
   --check` OK.
 - Next batches: four topics (8 pages) at a time; 196 pages total, 25 batches.
+
+## Session record — 29 Nov 2026 hard rebuild, ratio/partnership/mixture/work
+
+Owner asked for the next four Elementary Mathematics topics at hard level:
+`ratio-proportion`, `partnership`, `mixture-alligation`, `work-wages`. Each bank
+now has **120 items covering 20 question types x 6 parameter variants**, every
+item `difficulty: "hard"`, bilingual question/options/explanation, and a
+Wikipedia `source` URL.
+
+- Builders: `tools/gen-combo-ratio-proportion.py`,
+  `tools/gen-combo-partnership.py`, `tools/gen-combo-mixture.py`,
+  `tools/gen-combo-work.py`.
+- Source mapping in `tools/combo_bank.py` extended:
+  `Ratio`, `Proportionality_(mathematics)`, `Scale_(map)`, `Partnership`,
+  `Alligation`, `Mixture`, `Work_(human_activity)`, `Wage`.
+  All eight URLs returned **HTTP 200** on 29 Nov 2026. The old dead
+  `Time_and_work` URL is no longer used.
+- Answers and explanations are recomputed from the stem by
+  `tools/verify-combo-maths.py`; Wikipedia supplies the rule, not the arithmetic.
+- Cross-data duplicate audit removed exact stems shared with the DHS-DME ratio
+  and time-work banks. Final result:
+  `audit-combo-banks.py ... --all-data --near` -> 480 items, `OK`,
+  same-number near-duplicates >= 0.90: **0**.
+- Gates:
+  - `verify-combo-maths.py` -> 120/120 recomputed, key spread 30/30/30/30,
+    `OK` in all four banks.
+  - `render-combo-qa.py --check` -> `drift: 0`; EN and `/as/` pages contain
+    `Q120` / `প্ৰশ্ন ১২০` and one `#study-notes`.
+  - `check-topic-notes.js` -> 176 topics, 0 problems.
+  - `seo-audit.js` -> thin 0, missing desc/canonical/JSON-LD 0,
+    sitemap alt drift 0.
+  - `sync-home-hero-count.js --check` -> hero stays
+    `107,721 questions, 981 topics, 21 PDFs`.
+- Study notes inserted from the older Assam Police / ADRE pages and adapted to
+  the combo book. Measured word counts (EN/AS): ratio-proportion 1493/1416,
+  partnership 1885/1411, mixture-alligation 1861/1445, work-wages 1572/1450.
+- Owner rule repeated: every answer and explanation must be correct. Verify
+  against Wikipedia first, store the exact article URL, and never ship a
+  guessed answer or a dead source link.

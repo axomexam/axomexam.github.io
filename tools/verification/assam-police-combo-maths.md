@@ -244,3 +244,41 @@ Gates:
 - `python3 tools/render-combo-qa.py --check` -> `drift: 0`.
 - `node tools/build-question-counts.js`, `node tools/sync-sitemap-alts.js`,
   `node tools/seo-audit.js` all clean for the standard fields.
+
+## Next four banks rebuilt hard (29 Nov 2026)
+
+Banks: `ratio-proportion`, `partnership`, `mixture-alligation`, `work-wages`.
+Each has 120 items (20 types x 6 variants), all `difficulty: "hard"`, bilingual,
+with a live Wikipedia `source`.
+
+Source URLs, all HTTP 200 on 29 Nov 2026:
+
+- Ratio: `https://en.wikipedia.org/wiki/Ratio`
+- Proportionality: `https://en.wikipedia.org/wiki/Proportionality_(mathematics)`
+- Map scale: `https://en.wikipedia.org/wiki/Scale_(map)`
+- Partnership: `https://en.wikipedia.org/wiki/Partnership`
+- Alligation: `https://en.wikipedia.org/wiki/Alligation`
+- Mixture: `https://en.wikipedia.org/wiki/Mixture`
+- Work: `https://en.wikipedia.org/wiki/Work_(human_activity)`
+- Wage: `https://en.wikipedia.org/wiki/Wage`
+
+The previous dead `https://en.wikipedia.org/wiki/Time_and_work` link is retired.
+`tools/combo_bank.py` maps each kind to the appropriate article, and every
+numeric key is recomputed from the stem by `tools/verify-combo-maths.py`.
+
+Gate results:
+
+- `python3 tools/verify-combo-maths.py <leaf>` for each of the four leaves:
+  120/120 recomputed, key spread 30/30/30/30, `OK`.
+- `python3 tools/audit-combo-banks.py ratio-proportion partnership
+  mixture-alligation work-wages --all-data --near`: 480 items, `OK`,
+  same-number near-duplicates >= 0.90: 0.
+- `python3 tools/render-combo-qa.py --check`: `drift: 0`.
+- `node tools/check-topic-notes.js`: 176 topics, 0 problems.
+- `node tools/seo-audit.js`: thin 0, sitemap alt drift 0.
+- `node tools/sync-home-hero-count.js --check`: 107,721 questions / 981 topics /
+  21 PDFs, no drift.
+
+Study notes were added on all eight EN/AS pages, adapted from the older Assam
+Police and ADRE pages. Word counts (EN/AS): ratio-proportion 1493/1416,
+partnership 1885/1411, mixture-alligation 1861/1445, work-wages 1572/1450.

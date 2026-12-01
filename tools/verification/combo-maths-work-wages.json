@@ -3,34 +3,16 @@
  "target": 120,
  "items": [
   {
-   "id": "work-wages-002",
-   "kind": "work_together",
-   "args": [
-    20,
-    60
-   ],
-   "answer": "15"
-  },
-  {
-   "id": "work-wages-003",
-   "kind": "work_together",
-   "args": [
-    21,
-    42
-   ],
-   "answer": "14"
-  },
-  {
-   "id": "work-wages-004",
+   "id": "work-wages-001",
    "kind": "work_together",
    "args": [
     24,
-    48
+    72
    ],
-   "answer": "16"
+   "answer": "18"
   },
   {
-   "id": "work-wages-005",
+   "id": "work-wages-002",
    "kind": "work_together",
    "args": [
     30,
@@ -39,52 +21,52 @@
    "answer": "20"
   },
   {
+   "id": "work-wages-003",
+   "kind": "work_together",
+   "args": [
+    36,
+    108
+   ],
+   "answer": "27"
+  },
+  {
+   "id": "work-wages-004",
+   "kind": "work_together",
+   "args": [
+    40,
+    120
+   ],
+   "answer": "30"
+  },
+  {
+   "id": "work-wages-005",
+   "kind": "work_together",
+   "args": [
+    45,
+    90
+   ],
+   "answer": "30"
+  },
+  {
    "id": "work-wages-006",
    "kind": "work_together",
    "args": [
-    15,
-    60
+    48,
+    144
    ],
-   "answer": "12"
+   "answer": "36"
   },
   {
    "id": "work-wages-007",
    "kind": "work_alone",
    "args": [
-    6,
-    10
-   ],
-   "answer": "15"
-  },
-  {
-   "id": "work-wages-008",
-   "kind": "work_alone",
-   "args": [
-    4,
-    12
-   ],
-   "answer": "6"
-  },
-  {
-   "id": "work-wages-009",
-   "kind": "work_alone",
-   "args": [
     8,
-    24
-   ],
-   "answer": "12"
-  },
-  {
-   "id": "work-wages-010",
-   "kind": "work_alone",
-   "args": [
-    6,
-    8
+    12
    ],
    "answer": "24"
   },
   {
-   "id": "work-wages-011",
+   "id": "work-wages-008",
    "kind": "work_alone",
    "args": [
     10,
@@ -93,66 +75,73 @@
    "answer": "30"
   },
   {
+   "id": "work-wages-009",
+   "kind": "work_alone",
+   "args": [
+    12,
+    20
+   ],
+   "answer": "30"
+  },
+  {
+   "id": "work-wages-010",
+   "kind": "work_alone",
+   "args": [
+    9,
+    12
+   ],
+   "answer": "36"
+  },
+  {
+   "id": "work-wages-011",
+   "kind": "work_alone",
+   "args": [
+    15,
+    20
+   ],
+   "answer": "60"
+  },
+  {
    "id": "work-wages-012",
    "kind": "work_alone",
    "args": [
-    5,
-    30
+    18,
+    24
    ],
-   "answer": "6"
+   "answer": "72"
   },
   {
    "id": "work-wages-013",
    "kind": "work_three",
    "args": [
-    14,
-    21,
-    42
+    18,
+    27,
+    54
    ],
-   "answer": "7"
+   "answer": "9"
   },
   {
    "id": "work-wages-014",
    "kind": "work_three",
    "args": [
-    12,
-    18,
-    36
+    22,
+    33,
+    66
    ],
-   "answer": "6"
+   "answer": "11"
   },
   {
    "id": "work-wages-015",
    "kind": "work_three",
    "args": [
-    16,
     24,
-    48
+    36,
+    72
    ],
-   "answer": "8"
+   "answer": "12"
   },
   {
    "id": "work-wages-016",
-   "kind": "work_three",
-   "args": [
-    12,
-    24,
-    24
-   ],
-   "answer": "6"
-  },
-  {
-   "id": "work-wages-017",
-   "kind": "work_three",
-   "args": [
-    18,
-    36,
-    36
-   ],
-   "answer": "9"
-  },
-  {
-   "id": "work-wages-018",
    "kind": "work_three",
    "args": [
     15,
@@ -162,315 +151,315 @@
    "answer": "7.5"
   },
   {
+   "id": "work-wages-017",
+   "kind": "work_three",
+   "args": [
+    28,
+    42,
+    84
+   ],
+   "answer": "14"
+  },
+  {
+   "id": "work-wages-018",
+   "kind": "work_three",
+   "args": [
+    30,
+    45,
+    90
+   ],
+   "answer": "15"
+  },
+  {
    "id": "work-wages-019",
    "kind": "work_days_remaining",
    "args": [
-    10,
-    4,
-    15
-   ],
-   "answer": "9"
-  },
-  {
-   "id": "work-wages-020",
-   "kind": "work_days_remaining",
-   "args": [
-    12,
-    3,
-    18
-   ],
-   "answer": "13.5"
-  },
-  {
-   "id": "work-wages-021",
-   "kind": "work_days_remaining",
-   "args": [
-    15,
-    5,
-    10
-   ],
-   "answer": "20/3"
-  },
-  {
-   "id": "work-wages-022",
-   "kind": "work_days_remaining",
-   "args": [
-    20,
-    4,
-    30
-   ],
-   "answer": "24"
-  },
-  {
-   "id": "work-wages-023",
-   "kind": "work_days_remaining",
-   "args": [
-    24,
-    6,
-    36
-   ],
-   "answer": "27"
-  },
-  {
-   "id": "work-wages-024",
-   "kind": "work_days_remaining",
-   "args": [
-    30,
-    10,
-    20
-   ],
-   "answer": "40/3"
-  },
-  {
-   "id": "work-wages-025",
-   "kind": "work_ratio_efficiency",
-   "args": [
-    25,
-    12
-   ],
-   "answer": "15"
-  },
-  {
-   "id": "work-wages-026",
-   "kind": "work_ratio_efficiency",
-   "args": [
-    50,
-    10
-   ],
-   "answer": "15"
-  },
-  {
-   "id": "work-wages-027",
-   "kind": "work_ratio_efficiency",
-   "args": [
-    20,
-    15
-   ],
-   "answer": "18"
-  },
-  {
-   "id": "work-wages-028",
-   "kind": "work_ratio_efficiency",
-   "args": [
-    100,
-    6
-   ],
-   "answer": "12"
-  },
-  {
-   "id": "work-wages-029",
-   "kind": "work_ratio_efficiency",
-   "args": [
-    200,
-    5
-   ],
-   "answer": "15"
-  },
-  {
-   "id": "work-wages-030",
-   "kind": "work_ratio_efficiency",
-   "args": [
-    50,
-    8
-   ],
-   "answer": "12"
-  },
-  {
-   "id": "work-wages-031",
-   "kind": "work_wages",
-   "args": [
-    10,
-    15,
-    5000
-   ],
-   "answer": "Rs 3000"
-  },
-  {
-   "id": "work-wages-032",
-   "kind": "work_wages",
-   "args": [
-    12,
     18,
-    6000
-   ],
-   "answer": "Rs 3600"
-  },
-  {
-   "id": "work-wages-033",
-   "kind": "work_wages",
-   "args": [
-    8,
-    12,
-    4000
-   ],
-   "answer": "Rs 2400"
-  },
-  {
-   "id": "work-wages-034",
-   "kind": "work_wages",
-   "args": [
-    15,
-    20,
-    7000
-   ],
-   "answer": "Rs 4000"
-  },
-  {
-   "id": "work-wages-035",
-   "kind": "work_wages",
-   "args": [
     6,
-    9,
-    3000
-   ],
-   "answer": "Rs 1800"
-  },
-  {
-   "id": "work-wages-036",
-   "kind": "work_wages",
-   "args": [
-    20,
-    30,
-    10000
-   ],
-   "answer": "Rs 6000"
-  },
-  {
-   "id": "work-wages-037",
-   "kind": "work_more_men",
-   "args": [
-    12,
-    10,
-    8
-   ],
-   "answer": "15"
-  },
-  {
-   "id": "work-wages-038",
-   "kind": "work_more_men",
-   "args": [
-    8,
-    15,
-    10
-   ],
-   "answer": "12"
-  },
-  {
-   "id": "work-wages-039",
-   "kind": "work_more_men",
-   "args": [
-    10,
-    12,
-    8
-   ],
-   "answer": "15"
-  },
-  {
-   "id": "work-wages-040",
-   "kind": "work_more_men",
-   "args": [
-    6,
-    20,
-    12
-   ],
-   "answer": "10"
-  },
-  {
-   "id": "work-wages-041",
-   "kind": "work_more_men",
-   "args": [
-    9,
-    16,
-    12
-   ],
-   "answer": "12"
-  },
-  {
-   "id": "work-wages-042",
-   "kind": "work_more_men",
-   "args": [
-    15,
-    8,
-    10
-   ],
-   "answer": "12"
-  },
-  {
-   "id": "work-wages-043",
-   "kind": "work_alternate",
-   "args": [
-    16,
-    48
-   ],
-   "answer": "24"
-  },
-  {
-   "id": "work-wages-044",
-   "kind": "work_alternate",
-   "args": [
-    12,
     24
    ],
    "answer": "16"
   },
   {
-   "id": "work-wages-045",
-   "kind": "work_alternate",
+   "id": "work-wages-020",
+   "kind": "work_days_remaining",
    "args": [
-    6,
+    24,
+    8,
+    36
+   ],
+   "answer": "24"
+  },
+  {
+   "id": "work-wages-021",
+   "kind": "work_days_remaining",
+   "args": [
+    30,
+    10,
+    45
+   ],
+   "answer": "30"
+  },
+  {
+   "id": "work-wages-022",
+   "kind": "work_days_remaining",
+   "args": [
+    36,
+    12,
+    48
+   ],
+   "answer": "32"
+  },
+  {
+   "id": "work-wages-023",
+   "kind": "work_days_remaining",
+   "args": [
+    42,
+    14,
+    56
+   ],
+   "answer": "112/3"
+  },
+  {
+   "id": "work-wages-024",
+   "kind": "work_days_remaining",
+   "args": [
+    50,
+    20,
+    75
+   ],
+   "answer": "45"
+  },
+  {
+   "id": "work-wages-025",
+   "kind": "work_ratio_efficiency",
+   "args": [
+    30,
+    15
+   ],
+   "answer": "19.5"
+  },
+  {
+   "id": "work-wages-026",
+   "kind": "work_ratio_efficiency",
+   "args": [
+    45,
     12
    ],
-   "answer": "8"
+   "answer": "17.4"
   },
   {
-   "id": "work-wages-046",
-   "kind": "work_alternate",
+   "id": "work-wages-027",
+   "kind": "work_ratio_efficiency",
    "args": [
-    8,
-    24
+    60,
+    10
    ],
-   "answer": "12"
+   "answer": "16"
   },
   {
-   "id": "work-wages-047",
-   "kind": "work_alternate",
+   "id": "work-wages-028",
+   "kind": "work_ratio_efficiency",
+   "args": [
+    75,
+    8
+   ],
+   "answer": "14"
+  },
+  {
+   "id": "work-wages-029",
+   "kind": "work_ratio_efficiency",
+   "args": [
+    120,
+    6
+   ],
+   "answer": "13.2"
+  },
+  {
+   "id": "work-wages-030",
+   "kind": "work_ratio_efficiency",
+   "args": [
+    150,
+    5
+   ],
+   "answer": "12.5"
+  },
+  {
+   "id": "work-wages-031",
+   "kind": "work_wages",
+   "args": [
+    12,
+    18,
+    15000
+   ],
+   "answer": "Rs 9000"
+  },
+  {
+   "id": "work-wages-032",
+   "kind": "work_wages",
+   "args": [
+    15,
+    20,
+    21000
+   ],
+   "answer": "Rs 12000"
+  },
+  {
+   "id": "work-wages-033",
+   "kind": "work_wages",
+   "args": [
+    18,
+    27,
+    27000
+   ],
+   "answer": "Rs 16200"
+  },
+  {
+   "id": "work-wages-034",
+   "kind": "work_wages",
+   "args": [
+    20,
+    30,
+    30000
+   ],
+   "answer": "Rs 18000"
+  },
+  {
+   "id": "work-wages-035",
+   "kind": "work_wages",
+   "args": [
+    24,
+    36,
+    36000
+   ],
+   "answer": "Rs 21600"
+  },
+  {
+   "id": "work-wages-036",
+   "kind": "work_wages",
+   "args": [
+    30,
+    45,
+    45000
+   ],
+   "answer": "Rs 27000"
+  },
+  {
+   "id": "work-wages-037",
+   "kind": "work_more_men",
+   "args": [
+    18,
+    12,
+    8
+   ],
+   "answer": "27"
+  },
+  {
+   "id": "work-wages-038",
+   "kind": "work_more_men",
+   "args": [
+    12,
+    20,
+    15
+   ],
+   "answer": "16"
+  },
+  {
+   "id": "work-wages-039",
+   "kind": "work_more_men",
+   "args": [
+    15,
+    16,
+    12
+   ],
+   "answer": "20"
+  },
+  {
+   "id": "work-wages-040",
+   "kind": "work_more_men",
    "args": [
     9,
+    24,
     18
    ],
    "answer": "12"
   },
   {
+   "id": "work-wages-041",
+   "kind": "work_more_men",
+   "args": [
+    21,
+    10,
+    14
+   ],
+   "answer": "15"
+  },
+  {
+   "id": "work-wages-042",
+   "kind": "work_more_men",
+   "args": [
+    24,
+    12,
+    9
+   ],
+   "answer": "32"
+  },
+  {
+   "id": "work-wages-043",
+   "kind": "work_alternate",
+   "args": [
+    20,
+    60
+   ],
+   "answer": "30"
+  },
+  {
+   "id": "work-wages-044",
+   "kind": "work_alternate",
+   "args": [
+    24,
+    72
+   ],
+   "answer": "36"
+  },
+  {
+   "id": "work-wages-045",
+   "kind": "work_alternate",
+   "args": [
+    30,
+    90
+   ],
+   "answer": "45"
+  },
+  {
+   "id": "work-wages-046",
+   "kind": "work_alternate",
+   "args": [
+    21,
+    42
+   ],
+   "answer": "28"
+  },
+  {
+   "id": "work-wages-047",
+   "kind": "work_alternate",
+   "args": [
+    27,
+    54
+   ],
+   "answer": "36"
+  },
+  {
    "id": "work-wages-048",
    "kind": "work_alternate",
    "args": [
-    15,
-    30
+    33,
+    66
    ],
-   "answer": "20"
+   "answer": "44"
   },
   {
    "id": "work-wages-049",
-   "kind": "work_leave",
-   "args": [
-    12,
-    4,
-    16
-   ],
-   "answer": "24"
-  },
-  {
-   "id": "work-wages-050",
-   "kind": "work_leave",
-   "args": [
-    10,
-    4,
-    12
-   ],
-   "answer": "20"
-  },
-  {
-   "id": "work-wages-051",
    "kind": "work_leave",
    "args": [
     15,
@@ -480,7 +469,7 @@
    "answer": "30"
   },
   {
-   "id": "work-wages-052",
+   "id": "work-wages-050",
    "kind": "work_leave",
    "args": [
     18,
@@ -490,62 +479,82 @@
    "answer": "36"
   },
   {
-   "id": "work-wages-053",
+   "id": "work-wages-051",
    "kind": "work_leave",
    "args": [
     20,
-    8,
-    18
+    4,
+    30
    ],
-   "answer": "30"
+   "answer": "37.5"
+  },
+  {
+   "id": "work-wages-052",
+   "kind": "work_leave",
+   "args": [
+    24,
+    8,
+    36
+   ],
+   "answer": "54"
+  },
+  {
+   "id": "work-wages-053",
+   "kind": "work_leave",
+   "args": [
+    30,
+    10,
+    45
+   ],
+   "answer": "67.5"
   },
   {
    "id": "work-wages-054",
    "kind": "work_leave",
    "args": [
-    24,
-    6,
-    36
+    36,
+    12,
+    54
    ],
-   "answer": "48"
+   "answer": "81"
   },
   {
    "id": "work-wages-055",
    "kind": "work_efficiency_ratio",
    "args": [
-    2,
     3,
-    6
+    5,
+    12
    ],
-   "answer": "15"
+   "answer": "32"
   },
   {
    "id": "work-wages-056",
    "kind": "work_efficiency_ratio",
    "args": [
-    3,
-    4,
-    12
+    5,
+    7,
+    20
    ],
-   "answer": "28"
+   "answer": "48"
   },
   {
    "id": "work-wages-057",
    "kind": "work_efficiency_ratio",
    "args": [
-    4,
-    5,
-    20
+    7,
+    9,
+    30
    ],
-   "answer": "45"
+   "answer": "480/7"
   },
   {
    "id": "work-wages-058",
    "kind": "work_efficiency_ratio",
    "args": [
-    5,
-    6,
-    30
+    4,
+    7,
+    24
    ],
    "answer": "66"
   },
@@ -553,200 +562,200 @@
    "id": "work-wages-059",
    "kind": "work_efficiency_ratio",
    "args": [
-    2,
-    5,
-    14
+    8,
+    11,
+    18
    ],
-   "answer": "49"
+   "answer": "42.75"
   },
   {
    "id": "work-wages-060",
    "kind": "work_efficiency_ratio",
    "args": [
-    3,
-    5,
-    24
+    9,
+    13,
+    27
    ],
-   "answer": "64"
+   "answer": "66"
   },
   {
    "id": "work-wages-061",
    "kind": "work_men_days",
    "args": [
-    12,
-    10,
-    8
+    16,
+    15,
+    10
    ],
-   "answer": "15"
+   "answer": "24"
   },
   {
    "id": "work-wages-062",
    "kind": "work_men_days",
    "args": [
-    8,
-    15,
-    10
+    20,
+    18,
+    12
    ],
-   "answer": "12"
+   "answer": "30"
   },
   {
    "id": "work-wages-063",
    "kind": "work_men_days",
    "args": [
-    10,
-    12,
-    8
+    14,
+    25,
+    10
    ],
-   "answer": "15"
+   "answer": "35"
   },
   {
    "id": "work-wages-064",
    "kind": "work_men_days",
    "args": [
-    6,
-    20,
-    12
+    22,
+    12,
+    8
    ],
-   "answer": "10"
+   "answer": "33"
   },
   {
    "id": "work-wages-065",
    "kind": "work_men_days",
    "args": [
-    9,
+    25,
     16,
-    12
+    20
    ],
-   "answer": "12"
+   "answer": "20"
   },
   {
    "id": "work-wages-066",
    "kind": "work_men_days",
    "args": [
+    28,
     15,
-    8,
-    10
+    21
    ],
-   "answer": "12"
+   "answer": "20"
   },
   {
    "id": "work-wages-067",
    "kind": "work_wages_three",
    "args": [
-    10,
-    20,
+    15,
     30,
-    11000
+    45,
+    33000
    ],
-   "answer": "Rs 6000"
+   "answer": "Rs 18000"
   },
   {
    "id": "work-wages-068",
    "kind": "work_wages_three",
    "args": [
-    12,
-    24,
+    18,
     36,
-    13200
+    54,
+    39600
    ],
-   "answer": "Rs 7200"
+   "answer": "Rs 21600"
   },
   {
    "id": "work-wages-069",
    "kind": "work_wages_three",
    "args": [
-    15,
-    30,
+    20,
     45,
-    9900
+    60,
+    48000
    ],
-   "answer": "Rs 5400"
+   "answer": "Rs 27000"
   },
   {
    "id": "work-wages-070",
    "kind": "work_wages_three",
    "args": [
-    20,
+    24,
     40,
     60,
-    13200
+    56000
    ],
-   "answer": "Rs 7200"
+   "answer": "Rs 28000"
   },
   {
    "id": "work-wages-071",
    "kind": "work_wages_three",
    "args": [
-    6,
-    12,
-    18,
-    6600
+    14,
+    21,
+    42,
+    42000
    ],
-   "answer": "Rs 3600"
+   "answer": "Rs 21000"
   },
   {
    "id": "work-wages-072",
    "kind": "work_wages_three",
    "args": [
-    9,
-    18,
-    27,
-    9900
+    16,
+    24,
+    48,
+    48000
    ],
-   "answer": "Rs 5400"
+   "answer": "Rs 24000"
   },
   {
    "id": "work-wages-073",
    "kind": "work_hours_ratio",
    "args": [
-    8,
+    9,
+    18,
     12,
-    6,
-    10
+    15
    ],
-   "answer": "8:5"
+   "answer": "9:10"
   },
   {
    "id": "work-wages-074",
    "kind": "work_hours_ratio",
    "args": [
     10,
-    15,
+    24,
     8,
-    12
+    20
    ],
-   "answer": "25:16"
+   "answer": "3:2"
   },
   {
    "id": "work-wages-075",
    "kind": "work_hours_ratio",
    "args": [
-    6,
-    20,
-    8,
-    12
+    7,
+    24,
+    9,
+    14
    ],
-   "answer": "5:4"
+   "answer": "4:3"
   },
   {
    "id": "work-wages-076",
    "kind": "work_hours_ratio",
    "args": [
-    12,
-    10,
-    10,
-    15
+    11,
+    18,
+    13,
+    12
    ],
-   "answer": "4:5"
+   "answer": "33:26"
   },
   {
    "id": "work-wages-077",
    "kind": "work_hours_ratio",
    "args": [
-    9,
-    16,
+    8,
+    27,
     12,
-    10
+    15
    ],
    "answer": "6:5"
   },
@@ -754,111 +763,81 @@
    "id": "work-wages-078",
    "kind": "work_hours_ratio",
    "args": [
-    7,
-    18,
-    9,
-    12
+    15,
+    16,
+    20,
+    9
    ],
-   "answer": "7:6"
+   "answer": "4:3"
   },
   {
    "id": "work-wages-079",
    "kind": "work_wages_daily",
    "args": [
-    10,
     15,
-    5000,
-    6
+    20,
+    21000,
+    10
    ],
-   "answer": "Rs 500"
+   "answer": "Rs 1200"
   },
   {
    "id": "work-wages-080",
    "kind": "work_wages_daily",
    "args": [
-    12,
     18,
-    6000,
-    9
+    27,
+    27000,
+    12
    ],
-   "answer": "Rs 400"
+   "answer": "Rs 1350"
   },
   {
    "id": "work-wages-081",
    "kind": "work_wages_daily",
    "args": [
-    8,
-    12,
-    4000,
-    4
+    20,
+    30,
+    30000,
+    8
    ],
-   "answer": "Rs 600"
+   "answer": "Rs 2250"
   },
   {
    "id": "work-wages-082",
    "kind": "work_wages_daily",
    "args": [
-    15,
-    20,
-    7000,
-    10
+    24,
+    36,
+    36000,
+    12
    ],
-   "answer": "Rs 400"
+   "answer": "Rs 1800"
   },
   {
    "id": "work-wages-083",
    "kind": "work_wages_daily",
    "args": [
-    6,
-    9,
-    3000,
-    2
+    30,
+    45,
+    45000,
+    15
    ],
-   "answer": "Rs 900"
+   "answer": "Rs 1800"
   },
   {
    "id": "work-wages-084",
    "kind": "work_wages_daily",
    "args": [
-    20,
-    30,
-    10000,
-    15
+    12,
+    18,
+    15000,
+    5
    ],
-   "answer": "Rs 400"
+   "answer": "Rs 1800"
   },
   {
    "id": "work-wages-085",
-   "kind": "work_clock",
-   "args": [
-    10,
-    15,
-    3
-   ],
-   "answer": "10.5"
-  },
-  {
-   "id": "work-wages-086",
-   "kind": "work_clock",
-   "args": [
-    12,
-    18,
-    4
-   ],
-   "answer": "12"
-  },
-  {
-   "id": "work-wages-087",
-   "kind": "work_clock",
-   "args": [
-    8,
-    12,
-    2
-   ],
-   "answer": "9"
-  },
-  {
-   "id": "work-wages-088",
    "kind": "work_clock",
    "args": [
     15,
@@ -868,67 +847,67 @@
    "answer": "40/3"
   },
   {
+   "id": "work-wages-086",
+   "kind": "work_clock",
+   "args": [
+    18,
+    24,
+    6
+   ],
+   "answer": "16"
+  },
+  {
+   "id": "work-wages-087",
+   "kind": "work_clock",
+   "args": [
+    20,
+    30,
+    8
+   ],
+   "answer": "18"
+  },
+  {
+   "id": "work-wages-088",
+   "kind": "work_clock",
+   "args": [
+    24,
+    36,
+    6
+   ],
+   "answer": "27"
+  },
+  {
    "id": "work-wages-089",
    "kind": "work_clock",
    "args": [
-    6,
-    9,
-    2
+    30,
+    45,
+    10
    ],
-   "answer": "6"
+   "answer": "30"
   },
   {
    "id": "work-wages-090",
    "kind": "work_clock",
    "args": [
-    20,
-    30,
-    6
+    36,
+    54,
+    12
    ],
-   "answer": "21"
+   "answer": "36"
   },
   {
    "id": "work-wages-091",
    "kind": "work_three_alone",
    "args": [
-    12,
-    15,
-    20
+    18,
+    24,
+    36
    ],
-   "answer": "30"
+   "answer": "48"
   },
   {
    "id": "work-wages-092",
-   "kind": "work_three_alone",
-   "args": [
-    10,
-    12,
-    15
-   ],
-   "answer": "24"
-  },
-  {
-   "id": "work-wages-093",
-   "kind": "work_three_alone",
-   "args": [
-    15,
-    20,
-    30
-   ],
-   "answer": "40"
-  },
-  {
-   "id": "work-wages-094",
-   "kind": "work_three_alone",
-   "args": [
-    6,
-    8,
-    12
-   ],
-   "answer": "16"
-  },
-  {
-   "id": "work-wages-095",
    "kind": "work_three_alone",
    "args": [
     20,
@@ -938,96 +917,126 @@
    "answer": "60"
   },
   {
+   "id": "work-wages-093",
+   "kind": "work_three_alone",
+   "args": [
+    24,
+    30,
+    40
+   ],
+   "answer": "60"
+  },
+  {
+   "id": "work-wages-094",
+   "kind": "work_three_alone",
+   "args": [
+    15,
+    20,
+    30
+   ],
+   "answer": "40"
+  },
+  {
+   "id": "work-wages-095",
+   "kind": "work_three_alone",
+   "args": [
+    28,
+    42,
+    84
+   ],
+   "answer": "84"
+  },
+  {
    "id": "work-wages-096",
    "kind": "work_three_alone",
    "args": [
-    9,
-    12,
-    18
+    36,
+    45,
+    60
    ],
-   "answer": "24"
+   "answer": "90"
   },
   {
    "id": "work-wages-097",
    "kind": "work_more_days",
    "args": [
-    2,
-    8
+    2.5,
+    12
    ],
-   "answer": "24"
+   "answer": "42"
   },
   {
    "id": "work-wages-098",
    "kind": "work_more_days",
    "args": [
-    3,
-    6
+    3.5,
+    10
    ],
-   "answer": "24"
+   "answer": "45"
   },
   {
    "id": "work-wages-099",
    "kind": "work_more_days",
    "args": [
-    4,
-    5
+    4.5,
+    8
    ],
-   "answer": "25"
+   "answer": "44"
   },
   {
    "id": "work-wages-100",
    "kind": "work_more_days",
    "args": [
-    1.5,
-    10
+    5,
+    6
    ],
-   "answer": "25"
+   "answer": "36"
   },
   {
    "id": "work-wages-101",
    "kind": "work_more_days",
    "args": [
-    2.5,
-    8
+    6,
+    5
    ],
-   "answer": "28"
+   "answer": "35"
   },
   {
    "id": "work-wages-102",
    "kind": "work_more_days",
    "args": [
-    5,
+    7.5,
     4
    ],
-   "answer": "24"
+   "answer": "34"
   },
   {
    "id": "work-wages-103",
    "kind": "work_remaining",
    "args": [
-    10,
-    15,
-    3
+    18,
+    24,
+    6
    ],
-   "answer": "0.5"
+   "answer": "5/12"
   },
   {
    "id": "work-wages-104",
    "kind": "work_remaining",
    "args": [
-    12,
-    18,
-    4
+    20,
+    30,
+    8
    ],
-   "answer": "4/9"
+   "answer": "1/3"
   },
   {
    "id": "work-wages-105",
    "kind": "work_remaining",
    "args": [
-    8,
-    12,
-    2
+    24,
+    36,
+    6
    ],
    "answer": "7/12"
   },
@@ -1035,19 +1044,19 @@
    "id": "work-wages-106",
    "kind": "work_remaining",
    "args": [
-    15,
-    20,
-    5
+    30,
+    45,
+    10
    ],
-   "answer": "5/12"
+   "answer": "4/9"
   },
   {
    "id": "work-wages-107",
    "kind": "work_remaining",
    "args": [
-    6,
-    9,
-    2
+    36,
+    54,
+    12
    ],
    "answer": "4/9"
   },
@@ -1055,131 +1064,131 @@
    "id": "work-wages-108",
    "kind": "work_remaining",
    "args": [
-    20,
-    30,
-    6
+    40,
+    60,
+    15
    ],
-   "answer": "0.5"
+   "answer": "0.375"
   },
   {
    "id": "work-wages-109",
    "kind": "work_wages_three_c",
    "args": [
-    10,
-    20,
+    15,
     30,
-    11000
+    45,
+    33000
    ],
-   "answer": "Rs 2000"
+   "answer": "Rs 6000"
   },
   {
    "id": "work-wages-110",
    "kind": "work_wages_three_c",
    "args": [
-    12,
-    24,
+    18,
     36,
-    13200
+    54,
+    39600
    ],
-   "answer": "Rs 2400"
+   "answer": "Rs 7200"
   },
   {
    "id": "work-wages-111",
    "kind": "work_wages_three_c",
    "args": [
-    15,
-    30,
+    20,
     45,
-    9900
+    60,
+    48000
    ],
-   "answer": "Rs 1800"
+   "answer": "Rs 9000"
   },
   {
    "id": "work-wages-112",
    "kind": "work_wages_three_c",
    "args": [
-    20,
+    24,
     40,
     60,
-    13200
+    56000
    ],
-   "answer": "Rs 2400"
+   "answer": "Rs 11200"
   },
   {
    "id": "work-wages-113",
    "kind": "work_wages_three_c",
    "args": [
-    6,
-    12,
-    18,
-    6600
+    14,
+    21,
+    42,
+    42000
    ],
-   "answer": "Rs 1200"
+   "answer": "Rs 7000"
   },
   {
    "id": "work-wages-114",
    "kind": "work_wages_three_c",
    "args": [
-    9,
-    18,
-    27,
-    9900
+    16,
+    24,
+    48,
+    48000
    ],
-   "answer": "Rs 1800"
+   "answer": "Rs 8000"
   },
   {
    "id": "work-wages-115",
    "kind": "work_time_ratio",
    "args": [
-    10,
-    15
+    15,
+    20
    ],
-   "answer": "3:2"
+   "answer": "4:3"
   },
   {
    "id": "work-wages-116",
    "kind": "work_time_ratio",
    "args": [
-    12,
-    20
+    18,
+    27
    ],
-   "answer": "5:3"
+   "answer": "3:2"
   },
   {
    "id": "work-wages-117",
    "kind": "work_time_ratio",
    "args": [
-    8,
-    14
+    21,
+    35
    ],
-   "answer": "7:4"
+   "answer": "5:3"
   },
   {
    "id": "work-wages-118",
    "kind": "work_time_ratio",
    "args": [
-    6,
-    15
+    22,
+    33
    ],
-   "answer": "5:2"
+   "answer": "3:2"
   },
   {
    "id": "work-wages-119",
    "kind": "work_time_ratio",
    "args": [
-    15,
-    25
+    25,
+    40
    ],
-   "answer": "5:3"
+   "answer": "8:5"
   },
   {
    "id": "work-wages-120",
    "kind": "work_time_ratio",
    "args": [
-    20,
-    36
+    28,
+    49
    ],
-   "answer": "9:5"
+   "answer": "7:4"
   }
  ]
 }
