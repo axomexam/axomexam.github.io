@@ -507,7 +507,7 @@ def crop_items():
     return items
 
 
-TEXT_FIXES = [("Shiwalik", "Shivalik"), ("3.5 percent", "3.5%")]
+TEXT_FIXES = [("Shiwalik", "Shivalik"), ("3.5 percent", "3.5%"), ("দুটাটা", "দুটা")]
 
 
 def fix_text(s):
@@ -578,7 +578,7 @@ def build(raw, leaf, target=TARGET):
     rng = random.Random(20261130)
     bank = []
     for n, it in enumerate(out, 1):
-        correct_text = it["opts"][it["correct"]]
+        correct_text = (fix_text(it["opts"][it["correct"]][0]), fix_text(it["opts"][it["correct"]][1]))
         distractors = [o for j, o in enumerate(it["opts"]) if j != it["correct"]]
         rng.shuffle(distractors)
         key = (n - 1) % 4
