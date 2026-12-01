@@ -2,17 +2,17 @@
   {
     "id": "articles-001",
     "q": {
-      "en": "Choose the right article for the blank: 'He is ___ honest man.'",
-      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: 'He is ___ honest man.'"
+      "en": "Choose the correct article for the blank: \"He ate ___ apple.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"He ate ___ apple.\""
     },
     "options": [
       {
-        "en": "a",
-        "as": "a"
-      },
-      {
         "en": "an",
         "as": "an"
+      },
+      {
+        "en": "a",
+        "as": "a"
       },
       {
         "en": "the",
@@ -20,20 +20,27 @@
       },
       {
         "en": "no article",
-        "as": "আৰ্টিকল নালাগে"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "'Honest' begins with a vowel sound because the 'h' is silent, so 'an' is used. The correct answer is \"an\".",
-      "as": "'Honest' ৰ উচ্চাৰণ স্বৰধ্বনিৰে আৰম্ভ হয় কাৰণ 'h' নীৰৱ, সেয়ে 'an' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"apple\" begins with a vowel sound, so \"an\" is used. The correct answer is \"an\".",
+      "as": "\"apple\" স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে \"an\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_vowel_sound",
+    "_args": {
+      "focus": "apple",
+      "answer": "an"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-002",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ book.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ book."
+      "en": "Choose the correct article for the blank: \"She has ___ umbrella.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"She has ___ umbrella.\""
     },
     "options": [
       {
@@ -50,56 +57,66 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "'book' begins with a consonant sound, so 'a' is correct. The correct answer is \"a\".",
-      "as": "'book' ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, সেয়ে 'a' শুদ্ধ। শুদ্ধ উত্তৰ \"a\"।"
-    }
+      "en": "\"umbrella\" begins with a vowel sound, so \"an\" is used. The correct answer is \"an\".",
+      "as": "\"umbrella\" স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে \"an\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_vowel_sound",
+    "_args": {
+      "focus": "umbrella",
+      "answer": "an"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-003",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ pen.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ pen."
+      "en": "Choose the correct article for the blank: \"I saw ___ elephant.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"I saw ___ elephant.\""
     },
     "options": [
       {
-        "en": "an",
-        "as": "an"
+        "en": "a",
+        "as": "a"
       },
       {
         "en": "the",
         "as": "the"
       },
       {
-        "en": "a",
-        "as": "a"
+        "en": "an",
+        "as": "an"
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "'pen' begins with a consonant sound, so 'a' is correct. The correct answer is \"a\".",
-      "as": "'pen' ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, সেয়ে 'a' শুদ্ধ। শুদ্ধ উত্তৰ \"a\"।"
-    }
+      "en": "\"elephant\" begins with a vowel sound, so \"an\" is used. The correct answer is \"an\".",
+      "as": "\"elephant\" স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে \"an\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_vowel_sound",
+    "_args": {
+      "focus": "elephant",
+      "answer": "an"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-004",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ car.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ car."
+      "en": "Choose the correct article for the blank: \"It is ___ orange.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"It is ___ orange.\""
     },
     "options": [
-      {
-        "en": "an",
-        "as": "an"
-      },
       {
         "en": "a",
         "as": "a"
@@ -110,20 +127,31 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
+      },
+      {
+        "en": "an",
+        "as": "an"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "'car' begins with a consonant sound, so 'a' is correct. The correct answer is \"a\".",
-      "as": "'car' ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, সেয়ে 'a' শুদ্ধ। শুদ্ধ উত্তৰ \"a\"।"
-    }
+      "en": "\"orange\" begins with a vowel sound, so \"an\" is used. The correct answer is \"an\".",
+      "as": "\"orange\" স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে \"an\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_vowel_sound",
+    "_args": {
+      "focus": "orange",
+      "answer": "an"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-005",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ dog.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ dog."
+      "en": "Choose the correct article for the blank: \"He wore ___ old coat.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"He wore ___ old coat.\""
     },
     "options": [
       {
@@ -131,29 +159,36 @@
         "as": "an"
       },
       {
+        "en": "a",
+        "as": "a"
+      },
+      {
         "en": "the",
         "as": "the"
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
-      },
-      {
-        "en": "a",
-        "as": "a"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "'dog' begins with a consonant sound, so 'a' is correct. The correct answer is \"a\".",
-      "as": "'dog' ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, সেয়ে 'a' শুদ্ধ। শুদ্ধ উত্তৰ \"a\"।"
-    }
+      "en": "\"old\" begins with a vowel sound, so \"an\" is used. The correct answer is \"an\".",
+      "as": "\"old\" স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে \"an\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_vowel_sound",
+    "_args": {
+      "focus": "old",
+      "answer": "an"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-006",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ house.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ house."
+      "en": "Choose the correct article for the blank: \"She found ___ ant on the floor.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"She found ___ ant on the floor.\""
     },
     "options": [
       {
@@ -170,20 +205,27 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "'house' begins with a consonant sound, so 'a' is correct. The correct answer is \"a\".",
-      "as": "'house' ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, সেয়ে 'a' শুদ্ধ। শুদ্ধ উত্তৰ \"a\"।"
-    }
+      "en": "\"ant\" begins with a vowel sound, so \"an\" is used. The correct answer is \"an\".",
+      "as": "\"ant\" স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে \"an\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_vowel_sound",
+    "_args": {
+      "focus": "ant",
+      "answer": "an"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-007",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ table.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ table."
+      "en": "Choose the correct article for the blank: \"He bought ___ book.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"He bought ___ book.\""
     },
     "options": [
       {
@@ -200,20 +242,27 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "'table' begins with a consonant sound, so 'a' is correct. The correct answer is \"a\".",
-      "as": "'table' ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, সেয়ে 'a' শুদ্ধ। শুদ্ধ উত্তৰ \"a\"।"
-    }
+      "en": "\"book\" begins with a consonant sound, so \"a\" is used. The correct answer is \"a\".",
+      "as": "\"book\" ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, সেয়ে \"a\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"a\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_consonant_sound",
+    "_args": {
+      "focus": "book",
+      "answer": "a"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-008",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ university.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ university."
+      "en": "Choose the correct article for the blank: \"She has ___ car.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"She has ___ car.\""
     },
     "options": [
       {
@@ -221,31 +270,42 @@
         "as": "an"
       },
       {
-        "en": "a",
-        "as": "a"
-      },
-      {
         "en": "the",
         "as": "the"
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
+      },
+      {
+        "en": "a",
+        "as": "a"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "'university' begins with a consonant sound, so 'a' is correct. The correct answer is \"a\".",
-      "as": "'university' ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, সেয়ে 'a' শুদ্ধ। শুদ্ধ উত্তৰ \"a\"।"
-    }
+      "en": "\"car\" begins with a consonant sound, so \"a\" is used. The correct answer is \"a\".",
+      "as": "\"car\" ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, সেয়ে \"a\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"a\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_consonant_sound",
+    "_args": {
+      "focus": "car",
+      "answer": "a"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-009",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ one-eyed man.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ one-eyed man."
+      "en": "Choose the correct article for the blank: \"I saw ___ dog in the garden.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"I saw ___ dog in the garden.\""
     },
     "options": [
+      {
+        "en": "a",
+        "as": "a"
+      },
       {
         "en": "an",
         "as": "an"
@@ -256,33 +316,36 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
-      },
-      {
-        "en": "a",
-        "as": "a"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "'one-eyed man' begins with a consonant sound, so 'a' is correct. The correct answer is \"a\".",
-      "as": "'one-eyed man' ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, সেয়ে 'a' শুদ্ধ। শুদ্ধ উত্তৰ \"a\"।"
-    }
+      "en": "\"dog\" begins with a consonant sound, so \"a\" is used. The correct answer is \"a\".",
+      "as": "\"dog\" ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, সেয়ে \"a\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"a\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_consonant_sound",
+    "_args": {
+      "focus": "dog",
+      "answer": "a"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-010",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ useful book.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ useful book."
+      "en": "Choose the correct article for the blank: \"He is ___ university student.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"He is ___ university student.\""
     },
     "options": [
       {
-        "en": "a",
-        "as": "a"
-      },
-      {
         "en": "an",
         "as": "an"
+      },
+      {
+        "en": "a",
+        "as": "a"
       },
       {
         "en": "the",
@@ -290,20 +353,27 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "'useful book' begins with a consonant sound, so 'a' is correct. The correct answer is \"a\".",
-      "as": "'useful book' ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, সেয়ে 'a' শুদ্ধ। শুদ্ধ উত্তৰ \"a\"।"
-    }
+      "en": "\"university\" begins with a consonant sound, so \"a\" is used. The correct answer is \"a\".",
+      "as": "\"university\" ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, সেয়ে \"a\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"a\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_consonant_sound",
+    "_args": {
+      "focus": "university",
+      "answer": "a"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-011",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ unique idea.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ unique idea."
+      "en": "Choose the correct article for the blank: \"They visited ___ European city.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"They visited ___ European city.\""
     },
     "options": [
       {
@@ -320,20 +390,27 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "'unique idea' begins with a consonant sound, so 'a' is correct. The correct answer is \"a\".",
-      "as": "'unique idea' ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, সেয়ে 'a' শুদ্ধ। শুদ্ধ উত্তৰ \"a\"।"
-    }
+      "en": "\"European\" begins with a consonant sound, so \"a\" is used. The correct answer is \"a\".",
+      "as": "\"European\" ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, সেয়ে \"a\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"a\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_consonant_sound",
+    "_args": {
+      "focus": "European",
+      "answer": "a"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-012",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ union.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ union."
+      "en": "Choose the correct article for the blank: \"She has ___ one-rupee coin.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"She has ___ one-rupee coin.\""
     },
     "options": [
       {
@@ -341,29 +418,36 @@
         "as": "an"
       },
       {
-        "en": "a",
-        "as": "a"
-      },
-      {
         "en": "the",
         "as": "the"
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
+      },
+      {
+        "en": "a",
+        "as": "a"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "'union' begins with a consonant sound, so 'a' is correct. The correct answer is \"a\".",
-      "as": "'union' ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, সেয়ে 'a' শুদ্ধ। শুদ্ধ উত্তৰ \"a\"।"
-    }
+      "en": "\"one-rupee\" begins with a consonant sound, so \"a\" is used. The correct answer is \"a\".",
+      "as": "\"one-rupee\" ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, সেয়ে \"a\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"a\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_consonant_sound",
+    "_args": {
+      "focus": "one-rupee",
+      "answer": "a"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-013",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ unit.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ unit."
+      "en": "Choose the correct article for the blank: \"He waited for ___ hour.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"He waited for ___ hour.\""
     },
     "options": [
       {
@@ -371,29 +455,36 @@
         "as": "an"
       },
       {
+        "en": "a",
+        "as": "a"
+      },
+      {
         "en": "the",
         "as": "the"
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
-      },
-      {
-        "en": "a",
-        "as": "a"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "'unit' begins with a consonant sound, so 'a' is correct. The correct answer is \"a\".",
-      "as": "'unit' ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, সেয়ে 'a' শুদ্ধ। শুদ্ধ উত্তৰ \"a\"।"
-    }
+      "en": "\"hour\" begins with a silent h, so it starts with a vowel sound and takes \"an\". The correct answer is \"an\".",
+      "as": "\"hour\" নীৰৱ h ৰে আৰম্ভ হয়, সেয়ে স্বৰধ্বনিৰ দৰে \"an\" লয়। শুদ্ধ উত্তৰ \"an\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_silent_h",
+    "_args": {
+      "focus": "hour",
+      "answer": "an"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-014",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ uniform.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ uniform."
+      "en": "Choose the correct article for the blank: \"She is ___ honest woman.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"She is ___ honest woman.\""
     },
     "options": [
       {
@@ -410,56 +501,66 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "'uniform' begins with a consonant sound, so 'a' is correct. The correct answer is \"a\".",
-      "as": "'uniform' ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, সেয়ে 'a' শুদ্ধ। শুদ্ধ উত্তৰ \"a\"।"
-    }
+      "en": "\"honest\" begins with a silent h, so it starts with a vowel sound and takes \"an\". The correct answer is \"an\".",
+      "as": "\"honest\" নীৰৱ h ৰে আৰম্ভ হয়, সেয়ে স্বৰধ্বনিৰ দৰে \"an\" লয়। শুদ্ধ উত্তৰ \"an\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_silent_h",
+    "_args": {
+      "focus": "honest",
+      "answer": "an"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-015",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ unicorn.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ unicorn."
+      "en": "Choose the correct article for the blank: \"He is ___ heir to the throne.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"He is ___ heir to the throne.\""
     },
     "options": [
       {
-        "en": "an",
-        "as": "an"
+        "en": "a",
+        "as": "a"
       },
       {
         "en": "the",
         "as": "the"
       },
       {
-        "en": "a",
-        "as": "a"
+        "en": "an",
+        "as": "an"
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "'unicorn' begins with a consonant sound, so 'a' is correct. The correct answer is \"a\".",
-      "as": "'unicorn' ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, সেয়ে 'a' শুদ্ধ। শুদ্ধ উত্তৰ \"a\"।"
-    }
+      "en": "\"heir\" begins with a silent h, so it starts with a vowel sound and takes \"an\". The correct answer is \"an\".",
+      "as": "\"heir\" নীৰৱ h ৰে আৰম্ভ হয়, সেয়ে স্বৰধ্বনিৰ দৰে \"an\" লয়। শুদ্ধ উত্তৰ \"an\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_silent_h",
+    "_args": {
+      "focus": "heir",
+      "answer": "an"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-016",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ yellow flower.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ yellow flower."
+      "en": "Choose the correct article for the blank: \"It is ___ honour to meet you.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"It is ___ honour to meet you.\""
     },
     "options": [
-      {
-        "en": "an",
-        "as": "an"
-      },
       {
         "en": "a",
         "as": "a"
@@ -469,26 +570,37 @@
         "as": "the"
       },
       {
+        "en": "an",
+        "as": "an"
+      },
+      {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "'yellow flower' begins with a consonant sound, so 'a' is correct. The correct answer is \"a\".",
-      "as": "'yellow flower' ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, সেয়ে 'a' শুদ্ধ। শুদ্ধ উত্তৰ \"a\"।"
-    }
+      "en": "\"honour\" begins with a silent h, so it starts with a vowel sound and takes \"an\". The correct answer is \"an\".",
+      "as": "\"honour\" নীৰৱ h ৰে আৰম্ভ হয়, সেয়ে স্বৰধ্বনিৰ দৰে \"an\" লয়। শুদ্ধ উত্তৰ \"an\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_silent_h",
+    "_args": {
+      "focus": "honour",
+      "answer": "an"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-017",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ year.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ year."
+      "en": "Choose the correct article for the blank: \"She gave ___ honest answer.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"She gave ___ honest answer.\""
     },
     "options": [
       {
-        "en": "an",
-        "as": "an"
+        "en": "a",
+        "as": "a"
       },
       {
         "en": "the",
@@ -496,33 +608,40 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       },
       {
-        "en": "a",
-        "as": "a"
+        "en": "an",
+        "as": "an"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "'year' begins with a consonant sound, so 'a' is correct. The correct answer is \"a\".",
-      "as": "'year' ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, সেয়ে 'a' শুদ্ধ। শুদ্ধ উত্তৰ \"a\"।"
-    }
+      "en": "\"honest\" begins with a silent h, so it starts with a vowel sound and takes \"an\". The correct answer is \"an\".",
+      "as": "\"honest\" নীৰৱ h ৰে আৰম্ভ হয়, সেয়ে স্বৰধ্বনিৰ দৰে \"an\" লয়। শুদ্ধ উত্তৰ \"an\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_silent_h",
+    "_args": {
+      "focus": "honest",
+      "answer": "an"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-018",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ young boy.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ young boy."
+      "en": "Choose the correct article for the blank: \"He is ___ honourable man.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"He is ___ honourable man.\""
     },
     "options": [
       {
-        "en": "a",
-        "as": "a"
-      },
-      {
         "en": "an",
         "as": "an"
+      },
+      {
+        "en": "a",
+        "as": "a"
       },
       {
         "en": "the",
@@ -530,59 +649,73 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "'young boy' begins with a consonant sound, so 'a' is correct. The correct answer is \"a\".",
-      "as": "'young boy' ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, সেয়ে 'a' শুদ্ধ। শুদ্ধ উত্তৰ \"a\"।"
-    }
+      "en": "\"honourable\" begins with a silent h, so it starts with a vowel sound and takes \"an\". The correct answer is \"an\".",
+      "as": "\"honourable\" নীৰৱ h ৰে আৰম্ভ হয়, সেয়ে স্বৰধ্বনিৰ দৰে \"an\" লয়। শুদ্ধ উত্তৰ \"an\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_silent_h",
+    "_args": {
+      "focus": "honourable",
+      "answer": "an"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-019",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ BDO.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ BDO."
+      "en": "Choose the correct article for the blank: \"___ sun rises in the east.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ sun rises in the east.\""
     },
     "options": [
       {
-        "en": "an",
-        "as": "an"
+        "en": "a",
+        "as": "a"
       },
       {
         "en": "the",
         "as": "the"
       },
       {
-        "en": "a",
-        "as": "a"
+        "en": "an",
+        "as": "an"
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "'BDO' begins with a consonant sound, so 'a' is correct. The correct answer is \"a\".",
-      "as": "'BDO' ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, সেয়ে 'a' শুদ্ধ। শুদ্ধ উত্তৰ \"a\"।"
-    }
+      "en": "\"sun\" is one of a kind, so the definite article \"the\" is used. The correct answer is \"the\".",
+      "as": "\"sun\" একমাত্ৰ, সেয়ে নিৰ্দিষ্ট article \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_unique",
+    "_args": {
+      "focus": "sun",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/Definite_article"
   },
   {
     "id": "articles-020",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ UPSC topper.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ UPSC topper."
+      "en": "Choose the correct article for the blank: \"___ moon looks bright tonight.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ moon looks bright tonight.\""
     },
     "options": [
       {
-        "en": "an",
-        "as": "an"
-      },
-      {
         "en": "a",
         "as": "a"
+      },
+      {
+        "en": "an",
+        "as": "an"
       },
       {
         "en": "the",
@@ -590,20 +723,27 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "'UPSC topper' begins with a consonant sound, so 'a' is correct. The correct answer is \"a\".",
-      "as": "'UPSC topper' ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, সেয়ে 'a' শুদ্ধ। শুদ্ধ উত্তৰ \"a\"।"
-    }
+      "en": "\"moon\" is one of a kind, so the definite article \"the\" is used. The correct answer is \"the\".",
+      "as": "\"moon\" একমাত্ৰ, সেয়ে নিৰ্দিষ্ট article \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_unique",
+    "_args": {
+      "focus": "moon",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/Definite_article"
   },
   {
     "id": "articles-021",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ apple.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ apple."
+      "en": "Choose the correct article for the blank: \"___ sky is clear today.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ sky is clear today.\""
     },
     "options": [
       {
@@ -611,59 +751,73 @@
         "as": "a"
       },
       {
-        "en": "the",
-        "as": "the"
+        "en": "an",
+        "as": "an"
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       },
       {
-        "en": "an",
-        "as": "an"
+        "en": "the",
+        "as": "the"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "'apple' begins with a vowel sound, so 'an' is correct. The correct answer is \"an\".",
-      "as": "'apple' স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' শুদ্ধ। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"sky\" is one of a kind, so the definite article \"the\" is used. The correct answer is \"the\".",
+      "as": "\"sky\" একমাত্ৰ, সেয়ে নিৰ্দিষ্ট article \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_unique",
+    "_args": {
+      "focus": "sky",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/Definite_article"
   },
   {
     "id": "articles-022",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ egg.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ egg."
+      "en": "Choose the correct article for the blank: \"___ earth moves around the sun.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ earth moves around the sun.\""
     },
     "options": [
       {
-        "en": "an",
-        "as": "an"
+        "en": "the",
+        "as": "the"
       },
       {
         "en": "a",
         "as": "a"
       },
       {
-        "en": "the",
-        "as": "the"
+        "en": "an",
+        "as": "an"
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "'egg' begins with a vowel sound, so 'an' is correct. The correct answer is \"an\".",
-      "as": "'egg' স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' শুদ্ধ। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"earth\" is one of a kind, so the definite article \"the\" is used. The correct answer is \"the\".",
+      "as": "\"earth\" একমাত্ৰ, সেয়ে নিৰ্দিষ্ট article \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_unique",
+    "_args": {
+      "focus": "earth",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/Definite_article"
   },
   {
     "id": "articles-023",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ umbrella.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ umbrella."
+      "en": "Choose the correct article for the blank: \"___ world is changing fast.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ world is changing fast.\""
     },
     "options": [
       {
@@ -680,20 +834,27 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "'umbrella' begins with a vowel sound, so 'an' is correct. The correct answer is \"an\".",
-      "as": "'umbrella' স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' শুদ্ধ। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"world\" is one of a kind, so the definite article \"the\" is used. The correct answer is \"the\".",
+      "as": "\"world\" একমাত্ৰ, সেয়ে নিৰ্দিষ্ট article \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_unique",
+    "_args": {
+      "focus": "world",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/Definite_article"
   },
   {
     "id": "articles-024",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ hour.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ hour."
+      "en": "Choose the correct article for the blank: \"___ universe is vast.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ universe is vast.\""
     },
     "options": [
       {
@@ -710,20 +871,27 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "'hour' begins with a vowel sound, so 'an' is correct. The correct answer is \"an\".",
-      "as": "'hour' স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' শুদ্ধ। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"universe\" is one of a kind, so the definite article \"the\" is used. The correct answer is \"the\".",
+      "as": "\"universe\" একমাত্ৰ, সেয়ে নিৰ্দিষ্ট article \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_unique",
+    "_args": {
+      "focus": "universe",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/Definite_article"
   },
   {
     "id": "articles-025",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ honest man.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ honest man."
+      "en": "Choose the correct article for the blank: \"She is ___ best student in the class.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"She is ___ best student in the class.\""
     },
     "options": [
       {
@@ -731,59 +899,73 @@
         "as": "a"
       },
       {
-        "en": "the",
-        "as": "the"
+        "en": "an",
+        "as": "an"
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       },
       {
-        "en": "an",
-        "as": "an"
+        "en": "the",
+        "as": "the"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "'honest man' begins with a vowel sound, so 'an' is correct. The correct answer is \"an\".",
-      "as": "'honest man' স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' শুদ্ধ। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"best\" is a superlative, so the definite article \"the\" is used. The correct answer is \"the\".",
+      "as": "\"best\" অতিশয়সূচক, সেয়ে নিৰ্দিষ্ট article \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_superlative",
+    "_args": {
+      "focus": "best",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-026",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ heir.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ heir."
+      "en": "Choose the correct article for the blank: \"He is ___ tallest boy in the team.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"He is ___ tallest boy in the team.\""
     },
     "options": [
       {
-        "en": "an",
-        "as": "an"
+        "en": "the",
+        "as": "the"
       },
       {
         "en": "a",
         "as": "a"
       },
       {
-        "en": "the",
-        "as": "the"
+        "en": "an",
+        "as": "an"
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "'heir' begins with a vowel sound, so 'an' is correct. The correct answer is \"an\".",
-      "as": "'heir' স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' শুদ্ধ। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"tallest\" is a superlative, so the definite article \"the\" is used. The correct answer is \"the\".",
+      "as": "\"tallest\" অতিশয়সূচক, সেয়ে নিৰ্দিষ্ট article \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_superlative",
+    "_args": {
+      "focus": "tallest",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-027",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ honour.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ honour."
+      "en": "Choose the correct article for the blank: \"This is ___ most interesting book I have read.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"This is ___ most interesting book I have read.\""
     },
     "options": [
       {
@@ -800,20 +982,27 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "'honour' begins with a vowel sound, so 'an' is correct. The correct answer is \"an\".",
-      "as": "'honour' স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' শুদ্ধ। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"most interesting\" is a superlative, so the definite article \"the\" is used. The correct answer is \"the\".",
+      "as": "\"most interesting\" অতিশয়সূচক, সেয়ে নিৰ্দিষ্ট article \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_superlative",
+    "_args": {
+      "focus": "most interesting",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-028",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ MBA.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ MBA."
+      "en": "Choose the correct article for the blank: \"It was ___ worst storm of the year.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"It was ___ worst storm of the year.\""
     },
     "options": [
       {
@@ -830,20 +1019,27 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "'MBA' begins with a vowel sound, so 'an' is correct. The correct answer is \"an\".",
-      "as": "'MBA' স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' শুদ্ধ। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"worst\" is a superlative, so the definite article \"the\" is used. The correct answer is \"the\".",
+      "as": "\"worst\" অতিশয়সূচক, সেয়ে নিৰ্দিষ্ট article \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_superlative",
+    "_args": {
+      "focus": "worst",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-029",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ X-ray.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ X-ray."
+      "en": "Choose the correct article for the blank: \"Mount Everest is ___ highest peak in the world.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"Mount Everest is ___ highest peak in the world.\""
     },
     "options": [
       {
@@ -851,59 +1047,73 @@
         "as": "a"
       },
       {
-        "en": "the",
-        "as": "the"
+        "en": "an",
+        "as": "an"
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       },
       {
-        "en": "an",
-        "as": "an"
+        "en": "the",
+        "as": "the"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "'X-ray' begins with a vowel sound, so 'an' is correct. The correct answer is \"an\".",
-      "as": "'X-ray' স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' শুদ্ধ। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"highest\" is a superlative, so the definite article \"the\" is used. The correct answer is \"the\".",
+      "as": "\"highest\" অতিশয়সূচক, সেয়ে নিৰ্দিষ্ট article \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_superlative",
+    "_args": {
+      "focus": "highest",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-030",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ elephant.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ elephant."
+      "en": "Choose the correct article for the blank: \"This is ___ fastest train in India.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"This is ___ fastest train in India.\""
     },
     "options": [
       {
-        "en": "an",
-        "as": "an"
+        "en": "the",
+        "as": "the"
       },
       {
         "en": "a",
         "as": "a"
       },
       {
-        "en": "the",
-        "as": "the"
+        "en": "an",
+        "as": "an"
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "'elephant' begins with a vowel sound, so 'an' is correct. The correct answer is \"an\".",
-      "as": "'elephant' স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' শুদ্ধ। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"fastest\" is a superlative, so the definite article \"the\" is used. The correct answer is \"the\".",
+      "as": "\"fastest\" অতিশয়সূচক, সেয়ে নিৰ্দিষ্ট article \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_superlative",
+    "_args": {
+      "focus": "fastest",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-031",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ idea.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ idea."
+      "en": "Choose the correct article for the blank: \"___ Brahmaputra flows through Assam.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ Brahmaputra flows through Assam.\""
     },
     "options": [
       {
@@ -920,20 +1130,27 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "'idea' begins with a vowel sound, so 'an' is correct. The correct answer is \"an\".",
-      "as": "'idea' স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' শুদ্ধ। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"Brahmaputra\" is the name of a river, range or ocean, so \"the\" is used. The correct answer is \"the\".",
+      "as": "\"Brahmaputra\" নদী, পৰ্বতমালা বা মহাসাগৰৰ নাম, সেয়ে \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_river",
+    "_args": {
+      "focus": "Brahmaputra",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-032",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ owl.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ owl."
+      "en": "Choose the correct article for the blank: \"___ Ganges is a sacred river.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ Ganges is a sacred river.\""
     },
     "options": [
       {
@@ -950,20 +1167,27 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "'owl' begins with a vowel sound, so 'an' is correct. The correct answer is \"an\".",
-      "as": "'owl' স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' শুদ্ধ। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"Ganges\" is the name of a river, range or ocean, so \"the\" is used. The correct answer is \"the\".",
+      "as": "\"Ganges\" নদী, পৰ্বতমালা বা মহাসাগৰৰ নাম, সেয়ে \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_river",
+    "_args": {
+      "focus": "Ganges",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-033",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ aunt.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ aunt."
+      "en": "Choose the correct article for the blank: \"___ Nile is the longest river in Africa.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ Nile is the longest river in Africa.\""
     },
     "options": [
       {
@@ -971,59 +1195,73 @@
         "as": "a"
       },
       {
-        "en": "the",
-        "as": "the"
+        "en": "an",
+        "as": "an"
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       },
       {
-        "en": "an",
-        "as": "an"
+        "en": "the",
+        "as": "the"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "'aunt' begins with a vowel sound, so 'an' is correct. The correct answer is \"an\".",
-      "as": "'aunt' স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' শুদ্ধ। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"Nile\" is the name of a river, range or ocean, so \"the\" is used. The correct answer is \"the\".",
+      "as": "\"Nile\" নদী, পৰ্বতমালা বা মহাসাগৰৰ নাম, সেয়ে \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_river",
+    "_args": {
+      "focus": "Nile",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-034",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ uncle.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ uncle."
+      "en": "Choose the correct article for the blank: \"___ Amazon carries a huge volume of water.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ Amazon carries a huge volume of water.\""
     },
     "options": [
       {
-        "en": "an",
-        "as": "an"
+        "en": "the",
+        "as": "the"
       },
       {
         "en": "a",
         "as": "a"
       },
       {
-        "en": "the",
-        "as": "the"
+        "en": "an",
+        "as": "an"
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "'uncle' begins with a vowel sound, so 'an' is correct. The correct answer is \"an\".",
-      "as": "'uncle' স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' শুদ্ধ। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"Amazon\" is the name of a river, range or ocean, so \"the\" is used. The correct answer is \"the\".",
+      "as": "\"Amazon\" নদী, পৰ্বতমালা বা মহাসাগৰৰ নাম, সেয়ে \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_river",
+    "_args": {
+      "focus": "Amazon",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-035",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ engineer.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ engineer."
+      "en": "Choose the correct article for the blank: \"___ Himalayas protect India from cold winds.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ Himalayas protect India from cold winds.\""
     },
     "options": [
       {
@@ -1040,20 +1278,27 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "'engineer' begins with a vowel sound, so 'an' is correct. The correct answer is \"an\".",
-      "as": "'engineer' স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' শুদ্ধ। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"Himalayas\" is the name of a river, range or ocean, so \"the\" is used. The correct answer is \"the\".",
+      "as": "\"Himalayas\" নদী, পৰ্বতমালা বা মহাসাগৰৰ নাম, সেয়ে \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_river",
+    "_args": {
+      "focus": "Himalayas",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-036",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ actor.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ actor."
+      "en": "Choose the correct article for the blank: \"___ Pacific is the largest ocean.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ Pacific is the largest ocean.\""
     },
     "options": [
       {
@@ -1070,20 +1315,27 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "'actor' begins with a vowel sound, so 'an' is correct. The correct answer is \"an\".",
-      "as": "'actor' স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' শুদ্ধ। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"Pacific\" is the name of a river, range or ocean, so \"the\" is used. The correct answer is \"the\".",
+      "as": "\"Pacific\" নদী, পৰ্বতমালা বা মহাসাগৰৰ নাম, সেয়ে \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_river",
+    "_args": {
+      "focus": "Pacific",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-037",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ island.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ island."
+      "en": "Choose the correct article for the blank: \"___ India is a large country.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ India is a large country.\""
     },
     "options": [
       {
@@ -1091,59 +1343,73 @@
         "as": "a"
       },
       {
+        "en": "an",
+        "as": "an"
+      },
+      {
         "en": "the",
         "as": "the"
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
-      },
-      {
-        "en": "an",
-        "as": "an"
+        "as": "article নালাগে"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "'island' begins with a vowel sound, so 'an' is correct. The correct answer is \"an\".",
-      "as": "'island' স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' শুদ্ধ। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"India\" is a country or state name, so no article is used. The correct answer is \"no article\".",
+      "as": "\"India\" দেশ বা ৰাজ্যৰ নাম, সেয়ে কোনো article নালাগে। শুদ্ধ উত্তৰ \"article নালাগে\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_zero_country",
+    "_args": {
+      "focus": "India",
+      "answer": "no article"
+    },
+    "source": "https://en.wikipedia.org/wiki/Zero_article"
   },
   {
     "id": "articles-038",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ old man.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ old man."
+      "en": "Choose the correct article for the blank: \"___ Assam is known for tea.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ Assam is known for tea.\""
     },
     "options": [
       {
-        "en": "an",
-        "as": "an"
+        "en": "no article",
+        "as": "article নালাগে"
       },
       {
         "en": "a",
         "as": "a"
       },
       {
-        "en": "the",
-        "as": "the"
+        "en": "an",
+        "as": "an"
       },
       {
-        "en": "no article",
-        "as": "কোনো article নাই"
+        "en": "the",
+        "as": "the"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "'old man' begins with a vowel sound, so 'an' is correct. The correct answer is \"an\".",
-      "as": "'old man' স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' শুদ্ধ। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"Assam\" is a country or state name, so no article is used. The correct answer is \"no article\".",
+      "as": "\"Assam\" দেশ বা ৰাজ্যৰ নাম, সেয়ে কোনো article নালাগে। শুদ্ধ উত্তৰ \"article নালাগে\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_zero_country",
+    "_args": {
+      "focus": "Assam",
+      "answer": "no article"
+    },
+    "source": "https://en.wikipedia.org/wiki/Zero_article"
   },
   {
     "id": "articles-039",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ empty box.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ empty box."
+      "en": "Choose the correct article for the blank: \"___ France is famous for wine.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ France is famous for wine.\""
     },
     "options": [
       {
@@ -1151,29 +1417,36 @@
         "as": "a"
       },
       {
-        "en": "the",
-        "as": "the"
+        "en": "no article",
+        "as": "article নালাগে"
       },
       {
         "en": "an",
         "as": "an"
       },
       {
-        "en": "no article",
-        "as": "কোনো article নাই"
+        "en": "the",
+        "as": "the"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "'empty box' begins with a vowel sound, so 'an' is correct. The correct answer is \"an\".",
-      "as": "'empty box' স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' শুদ্ধ। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"France\" is a country or state name, so no article is used. The correct answer is \"no article\".",
+      "as": "\"France\" দেশ বা ৰাজ্যৰ নাম, সেয়ে কোনো article নালাগে। শুদ্ধ উত্তৰ \"article নালাগে\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_zero_country",
+    "_args": {
+      "focus": "France",
+      "answer": "no article"
+    },
+    "source": "https://en.wikipedia.org/wiki/Zero_article"
   },
   {
     "id": "articles-040",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ easy question.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ easy question."
+      "en": "Choose the correct article for the blank: \"___ Japan is an island nation.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ Japan is an island nation.\""
     },
     "options": [
       {
@@ -1185,25 +1458,32 @@
         "as": "an"
       },
       {
-        "en": "the",
-        "as": "the"
+        "en": "no article",
+        "as": "article নালাগে"
       },
       {
-        "en": "no article",
-        "as": "কোনো article নাই"
+        "en": "the",
+        "as": "the"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "'easy question' begins with a vowel sound, so 'an' is correct. The correct answer is \"an\".",
-      "as": "'easy question' স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' শুদ্ধ। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"Japan\" is a country or state name, so no article is used. The correct answer is \"no article\".",
+      "as": "\"Japan\" দেশ বা ৰাজ্যৰ নাম, সেয়ে কোনো article নালাগে। শুদ্ধ উত্তৰ \"article নালাগে\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_zero_country",
+    "_args": {
+      "focus": "Japan",
+      "answer": "no article"
+    },
+    "source": "https://en.wikipedia.org/wiki/Zero_article"
   },
   {
     "id": "articles-041",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ interesting book.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ interesting book."
+      "en": "Choose the correct article for the blank: \"___ Bhutan is a small kingdom.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ Bhutan is a small kingdom.\""
     },
     "options": [
       {
@@ -1211,59 +1491,73 @@
         "as": "a"
       },
       {
+        "en": "an",
+        "as": "an"
+      },
+      {
         "en": "the",
         "as": "the"
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
-      },
-      {
-        "en": "an",
-        "as": "an"
+        "as": "article নালাগে"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "'interesting book' begins with a vowel sound, so 'an' is correct. The correct answer is \"an\".",
-      "as": "'interesting book' স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' শুদ্ধ। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"Bhutan\" is a country or state name, so no article is used. The correct answer is \"no article\".",
+      "as": "\"Bhutan\" দেশ বা ৰাজ্যৰ নাম, সেয়ে কোনো article নালাগে। শুদ্ধ উত্তৰ \"article নালাগে\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_zero_country",
+    "_args": {
+      "focus": "Bhutan",
+      "answer": "no article"
+    },
+    "source": "https://en.wikipedia.org/wiki/Zero_article"
   },
   {
     "id": "articles-042",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ ugly insect.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ ugly insect."
+      "en": "Choose the correct article for the blank: \"___ Nepal has many mountains.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ Nepal has many mountains.\""
     },
     "options": [
       {
-        "en": "an",
-        "as": "an"
+        "en": "no article",
+        "as": "article নালাগে"
       },
       {
         "en": "a",
         "as": "a"
       },
       {
-        "en": "the",
-        "as": "the"
+        "en": "an",
+        "as": "an"
       },
       {
-        "en": "no article",
-        "as": "কোনো article নাই"
+        "en": "the",
+        "as": "the"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "'ugly insect' begins with a vowel sound, so 'an' is correct. The correct answer is \"an\".",
-      "as": "'ugly insect' স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' শুদ্ধ। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"Nepal\" is a country or state name, so no article is used. The correct answer is \"no article\".",
+      "as": "\"Nepal\" দেশ বা ৰাজ্যৰ নাম, সেয়ে কোনো article নালাগে। শুদ্ধ উত্তৰ \"article নালাগে\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_zero_country",
+    "_args": {
+      "focus": "Nepal",
+      "answer": "no article"
+    },
+    "source": "https://en.wikipedia.org/wiki/Zero_article"
   },
   {
     "id": "articles-043",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ honest officer.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ honest officer."
+      "en": "Choose the correct article for the blank: \"We eat ___ breakfast at eight.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"We eat ___ breakfast at eight.\""
     },
     "options": [
       {
@@ -1271,29 +1565,36 @@
         "as": "a"
       },
       {
-        "en": "the",
-        "as": "the"
+        "en": "no article",
+        "as": "article নালাগে"
       },
       {
         "en": "an",
         "as": "an"
       },
       {
-        "en": "no article",
-        "as": "কোনো article নাই"
+        "en": "the",
+        "as": "the"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "'honest officer' begins with a vowel sound, so 'an' is correct. The correct answer is \"an\".",
-      "as": "'honest officer' স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' শুদ্ধ। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"breakfast\" is a meal name used in a general sense, so no article is used. The correct answer is \"no article\".",
+      "as": "\"breakfast\" সাধাৰণ অৰ্থত আহাৰৰ নাম, সেয়ে কোনো article নালাগে। শুদ্ধ উত্তৰ \"article নালাগে\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_zero_meal",
+    "_args": {
+      "focus": "breakfast",
+      "answer": "no article"
+    },
+    "source": "https://en.wikipedia.org/wiki/Zero_article"
   },
   {
     "id": "articles-044",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ FBI agent.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ FBI agent."
+      "en": "Choose the correct article for the blank: \"She invited us for ___ dinner.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"She invited us for ___ dinner.\""
     },
     "options": [
       {
@@ -1305,25 +1606,32 @@
         "as": "an"
       },
       {
-        "en": "the",
-        "as": "the"
+        "en": "no article",
+        "as": "article নালাগে"
       },
       {
-        "en": "no article",
-        "as": "কোনো article নাই"
+        "en": "the",
+        "as": "the"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "'FBI agent' begins with a vowel sound, so 'an' is correct. The correct answer is \"an\".",
-      "as": "'FBI agent' স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' শুদ্ধ। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"dinner\" is a meal name used in a general sense, so no article is used. The correct answer is \"no article\".",
+      "as": "\"dinner\" সাধাৰণ অৰ্থত আহাৰৰ নাম, সেয়ে কোনো article নালাগে। শুদ্ধ উত্তৰ \"article নালাগে\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_zero_meal",
+    "_args": {
+      "focus": "dinner",
+      "answer": "no article"
+    },
+    "source": "https://en.wikipedia.org/wiki/Zero_article"
   },
   {
     "id": "articles-045",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ LLB student.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ LLB student."
+      "en": "Choose the correct article for the blank: \"He takes ___ lunch at noon.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"He takes ___ lunch at noon.\""
     },
     "options": [
       {
@@ -1331,38 +1639,45 @@
         "as": "a"
       },
       {
+        "en": "an",
+        "as": "an"
+      },
+      {
         "en": "the",
         "as": "the"
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
-      },
-      {
-        "en": "an",
-        "as": "an"
+        "as": "article নালাগে"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "'LLB student' begins with a vowel sound, so 'an' is correct. The correct answer is \"an\".",
-      "as": "'LLB student' স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' শুদ্ধ। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"lunch\" is a meal name used in a general sense, so no article is used. The correct answer is \"no article\".",
+      "as": "\"lunch\" সাধাৰণ অৰ্থত আহাৰৰ নাম, সেয়ে কোনো article নালাগে। শুদ্ধ উত্তৰ \"article নালাগে\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_zero_meal",
+    "_args": {
+      "focus": "lunch",
+      "answer": "no article"
+    },
+    "source": "https://en.wikipedia.org/wiki/Zero_article"
   },
   {
     "id": "articles-046",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ SDO.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ SDO."
+      "en": "Choose the correct article for the blank: \"They had ___ tea in the evening.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"They had ___ tea in the evening.\""
     },
     "options": [
       {
-        "en": "an",
-        "as": "an"
-      },
-      {
         "en": "a",
         "as": "a"
+      },
+      {
+        "en": "an",
+        "as": "an"
       },
       {
         "en": "the",
@@ -1370,55 +1685,73 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "'SDO' begins with a vowel sound, so 'an' is correct. The correct answer is \"an\".",
-      "as": "'SDO' স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' শুদ্ধ। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"tea\" is a meal name used in a general sense, so no article is used. The correct answer is \"no article\".",
+      "as": "\"tea\" সাধাৰণ অৰ্থত আহাৰৰ নাম, সেয়ে কোনো article নালাগে। শুদ্ধ উত্তৰ \"article নালাগে\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_zero_meal",
+    "_args": {
+      "focus": "tea",
+      "answer": "no article"
+    },
+    "source": "https://en.wikipedia.org/wiki/Zero_article"
   },
   {
     "id": "articles-047",
     "q": {
-      "en": "Fill in the blank with the correct article: She bought ___ umbrella.",
-      "as": "শুদ্ধ article বাছনি কৰা: She bought ___ umbrella."
+      "en": "Choose the correct article for the blank: \"We had ___ supper at nine.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"We had ___ supper at nine.\""
     },
     "options": [
       {
-        "en": "a",
-        "as": "a"
+        "en": "no article",
+        "as": "article নালাগে"
       },
       {
-        "en": "the",
-        "as": "the"
+        "en": "a",
+        "as": "a"
       },
       {
         "en": "an",
         "as": "an"
       },
       {
-        "en": "no article",
-        "as": "কোনো article নাই"
+        "en": "the",
+        "as": "the"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "The word after the blank begins with a vowel sound, so 'an' is used. The correct answer is \"an\".",
-      "as": "ৰিক্ত ঠাইৰ পিছৰ শব্দ স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"supper\" is a meal name used in a general sense, so no article is used. The correct answer is \"no article\".",
+      "as": "\"supper\" সাধাৰণ অৰ্থত আহাৰৰ নাম, সেয়ে কোনো article নালাগে। শুদ্ধ উত্তৰ \"article নালাগে\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_zero_meal",
+    "_args": {
+      "focus": "supper",
+      "answer": "no article"
+    },
+    "source": "https://en.wikipedia.org/wiki/Zero_article"
   },
   {
     "id": "articles-048",
     "q": {
-      "en": "Fill in the blank with the correct article: I saw ___ elephant in the forest.",
-      "as": "শুদ্ধ article বাছনি কৰা: I saw ___ elephant in the forest."
+      "en": "Choose the correct article for the blank: \"We enjoyed ___ brunch on Sunday.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"We enjoyed ___ brunch on Sunday.\""
     },
     "options": [
       {
         "en": "a",
         "as": "a"
+      },
+      {
+        "en": "no article",
+        "as": "article নালাগে"
       },
       {
         "en": "an",
@@ -1427,53 +1760,63 @@
       {
         "en": "the",
         "as": "the"
-      },
-      {
-        "en": "no article",
-        "as": "কোনো article নাই"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "The word after the blank begins with a vowel sound, so 'an' is used. The correct answer is \"an\".",
-      "as": "ৰিক্ত ঠাইৰ পিছৰ শব্দ স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"brunch\" is a meal name used in a general sense, so no article is used. The correct answer is \"no article\".",
+      "as": "\"brunch\" সাধাৰণ অৰ্থত আহাৰৰ নাম, সেয়ে কোনো article নালাগে। শুদ্ধ উত্তৰ \"article নালাগে\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_zero_meal",
+    "_args": {
+      "focus": "brunch",
+      "answer": "no article"
+    },
+    "source": "https://en.wikipedia.org/wiki/Zero_article"
   },
   {
     "id": "articles-049",
     "q": {
-      "en": "Fill in the blank with the correct article: She is ___ European tourist.",
-      "as": "শুদ্ধ article বাছনি কৰা: She is ___ European tourist."
+      "en": "Choose the correct article for the blank: \"She speaks ___ English fluently.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"She speaks ___ English fluently.\""
     },
     "options": [
+      {
+        "en": "a",
+        "as": "a"
+      },
       {
         "en": "an",
         "as": "an"
       },
       {
+        "en": "no article",
+        "as": "article নালাগে"
+      },
+      {
         "en": "the",
         "as": "the"
-      },
-      {
-        "en": "no article",
-        "as": "কোনো article নাই"
-      },
-      {
-        "en": "a",
-        "as": "a"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "The word after the blank begins with a consonant sound, so 'a' is used. The correct answer is \"a\".",
-      "as": "ৰিক্ত ঠাইৰ পিছৰ শব্দ ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, সেয়ে 'a' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"a\"।"
-    }
+      "en": "\"English\" is a language name, so no article is used. The correct answer is \"no article\".",
+      "as": "\"English\" ভাষাৰ নাম, সেয়ে কোনো article নালাগে। শুদ্ধ উত্তৰ \"article নালাগে\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_zero_language",
+    "_args": {
+      "focus": "English",
+      "answer": "no article"
+    },
+    "source": "https://en.wikipedia.org/wiki/Zero_article"
   },
   {
     "id": "articles-050",
     "q": {
-      "en": "Fill in the blank with the correct article: He is ___ one-eyed man.",
-      "as": "শুদ্ধ article বাছনি কৰা: He is ___ one-eyed man."
+      "en": "Choose the correct article for the blank: \"He is learning ___ Assamese.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"He is learning ___ Assamese.\""
     },
     "options": [
       {
@@ -1490,55 +1833,73 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "The word after the blank begins with a consonant sound, so 'a' is used. The correct answer is \"a\".",
-      "as": "ৰিক্ত ঠাইৰ পিছৰ শব্দ ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, সেয়ে 'a' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"a\"।"
-    }
+      "en": "\"Assamese\" is a language name, so no article is used. The correct answer is \"no article\".",
+      "as": "\"Assamese\" ভাষাৰ নাম, সেয়ে কোনো article নালাগে। শুদ্ধ উত্তৰ \"article নালাগে\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_zero_language",
+    "_args": {
+      "focus": "Assamese",
+      "answer": "no article"
+    },
+    "source": "https://en.wikipedia.org/wiki/Zero_article"
   },
   {
     "id": "articles-051",
     "q": {
-      "en": "Fill in the blank with the correct article: It took ___ hour to finish.",
-      "as": "শুদ্ধ article বাছনি কৰা: It took ___ hour to finish."
+      "en": "Choose the correct article for the blank: \"They teach ___ Hindi in school.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"They teach ___ Hindi in school.\""
     },
     "options": [
       {
-        "en": "a",
-        "as": "a"
+        "en": "no article",
+        "as": "article নালাগে"
       },
       {
-        "en": "the",
-        "as": "the"
+        "en": "a",
+        "as": "a"
       },
       {
         "en": "an",
         "as": "an"
       },
       {
-        "en": "no article",
-        "as": "কোনো article নাই"
+        "en": "the",
+        "as": "the"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "The word after the blank begins with a vowel sound, so 'an' is used. The correct answer is \"an\".",
-      "as": "ৰিক্ত ঠাইৰ পিছৰ শব্দ স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"Hindi\" is a language name, so no article is used. The correct answer is \"no article\".",
+      "as": "\"Hindi\" ভাষাৰ নাম, সেয়ে কোনো article নালাগে। শুদ্ধ উত্তৰ \"article নালাগে\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_zero_language",
+    "_args": {
+      "focus": "Hindi",
+      "answer": "no article"
+    },
+    "source": "https://en.wikipedia.org/wiki/Zero_article"
   },
   {
     "id": "articles-052",
     "q": {
-      "en": "Fill in the blank with the correct article: He is ___ heir to the throne.",
-      "as": "শুদ্ধ article বাছনি কৰা: He is ___ heir to the throne."
+      "en": "Choose the correct article for the blank: \"I can read ___ Bengali.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"I can read ___ Bengali.\""
     },
     "options": [
       {
         "en": "a",
         "as": "a"
+      },
+      {
+        "en": "no article",
+        "as": "article নালাগে"
       },
       {
         "en": "an",
@@ -1547,23 +1908,26 @@
       {
         "en": "the",
         "as": "the"
-      },
-      {
-        "en": "no article",
-        "as": "কোনো article নাই"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "The word after the blank begins with a vowel sound, so 'an' is used. The correct answer is \"an\".",
-      "as": "ৰিক্ত ঠাইৰ পিছৰ শব্দ স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"Bengali\" is a language name, so no article is used. The correct answer is \"no article\".",
+      "as": "\"Bengali\" ভাষাৰ নাম, সেয়ে কোনো article নালাগে। শুদ্ধ উত্তৰ \"article নালাগে\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_zero_language",
+    "_args": {
+      "focus": "Bengali",
+      "answer": "no article"
+    },
+    "source": "https://en.wikipedia.org/wiki/Zero_article"
   },
   {
     "id": "articles-053",
     "q": {
-      "en": "Fill in the blank with the correct article: She is ___ MBA graduate.",
-      "as": "শুদ্ধ article বাছনি কৰা: She is ___ MBA graduate."
+      "en": "Choose the correct article for the blank: \"She studies ___ French at college.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"She studies ___ French at college.\""
     },
     "options": [
       {
@@ -1571,38 +1935,45 @@
         "as": "a"
       },
       {
-        "en": "the",
-        "as": "the"
+        "en": "an",
+        "as": "an"
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       },
       {
-        "en": "an",
-        "as": "an"
+        "en": "the",
+        "as": "the"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "The word after the blank begins with a vowel sound, so 'an' is used. The correct answer is \"an\".",
-      "as": "ৰিক্ত ঠাইৰ পিছৰ শব্দ স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"French\" is a language name, so no article is used. The correct answer is \"no article\".",
+      "as": "\"French\" ভাষাৰ নাম, সেয়ে কোনো article নালাগে। শুদ্ধ উত্তৰ \"article নালাগে\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_zero_language",
+    "_args": {
+      "focus": "French",
+      "answer": "no article"
+    },
+    "source": "https://en.wikipedia.org/wiki/Zero_article"
   },
   {
     "id": "articles-054",
     "q": {
-      "en": "Fill in the blank with the correct article: He is ___ MP from Assam.",
-      "as": "শুদ্ধ article বাছনি কৰা: He is ___ MP from Assam."
+      "en": "Choose the correct article for the blank: \"He knows ___ Sanskrit well.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"He knows ___ Sanskrit well.\""
     },
     "options": [
       {
-        "en": "an",
-        "as": "an"
-      },
-      {
         "en": "a",
         "as": "a"
+      },
+      {
+        "en": "an",
+        "as": "an"
       },
       {
         "en": "the",
@@ -1610,29 +1981,36 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "The word after the blank begins with a vowel sound, so 'an' is used. The correct answer is \"an\".",
-      "as": "ৰিক্ত ঠাইৰ পিছৰ শব্দ স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"Sanskrit\" is a language name, so no article is used. The correct answer is \"no article\".",
+      "as": "\"Sanskrit\" ভাষাৰ নাম, সেয়ে কোনো article নালাগে। শুদ্ধ উত্তৰ \"article নালাগে\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_zero_language",
+    "_args": {
+      "focus": "Sanskrit",
+      "answer": "no article"
+    },
+    "source": "https://en.wikipedia.org/wiki/Zero_article"
   },
   {
     "id": "articles-055",
     "q": {
-      "en": "Fill in the blank with the correct article: They took ___ X-ray of his chest.",
-      "as": "শুদ্ধ article বাছনি কৰা: They took ___ X-ray of his chest."
+      "en": "Choose the correct article for the blank: \"She plays ___ guitar well.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"She plays ___ guitar well.\""
     },
     "options": [
       {
-        "en": "a",
-        "as": "a"
-      },
-      {
         "en": "the",
         "as": "the"
+      },
+      {
+        "en": "a",
+        "as": "a"
       },
       {
         "en": "an",
@@ -1640,20 +2018,27 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "The word after the blank begins with a vowel sound, so 'an' is used. The correct answer is \"an\".",
-      "as": "ৰিক্ত ঠাইৰ পিছৰ শব্দ স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"guitar\" is a musical instrument after \"play\", so \"the\" is used. The correct answer is \"the\".",
+      "as": "\"guitar\" \"play\" ৰ পিছত বাদ্যযন্ত্ৰ, সেয়ে \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_instrument",
+    "_args": {
+      "focus": "guitar",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-056",
     "q": {
-      "en": "Fill in the blank with the correct article: She is ___ LLB student.",
-      "as": "শুদ্ধ article বাছনি কৰা: She is ___ LLB student."
+      "en": "Choose the correct article for the blank: \"He learnt ___ violin at school.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"He learnt ___ violin at school.\""
     },
     "options": [
       {
@@ -1661,29 +2046,36 @@
         "as": "a"
       },
       {
-        "en": "an",
-        "as": "an"
-      },
-      {
         "en": "the",
         "as": "the"
       },
       {
+        "en": "an",
+        "as": "an"
+      },
+      {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "The word after the blank begins with a vowel sound, so 'an' is used. The correct answer is \"an\".",
-      "as": "ৰিক্ত ঠাইৰ পিছৰ শব্দ স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"violin\" is a musical instrument after \"play\", so \"the\" is used. The correct answer is \"the\".",
+      "as": "\"violin\" \"play\" ৰ পিছত বাদ্যযন্ত্ৰ, সেয়ে \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_instrument",
+    "_args": {
+      "focus": "violin",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-057",
     "q": {
-      "en": "Fill in the blank with the correct article: He is ___ MA in English.",
-      "as": "শুদ্ধ article বাছনি কৰা: He is ___ MA in English."
+      "en": "Choose the correct article for the blank: \"They performed on ___ piano.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"They performed on ___ piano.\""
     },
     "options": [
       {
@@ -1691,68 +2083,82 @@
         "as": "a"
       },
       {
+        "en": "an",
+        "as": "an"
+      },
+      {
         "en": "the",
         "as": "the"
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
-      },
-      {
-        "en": "an",
-        "as": "an"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "The word after the blank begins with a vowel sound, so 'an' is used. The correct answer is \"an\".",
-      "as": "ৰিক্ত ঠাইৰ পিছৰ শব্দ স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"piano\" is a musical instrument after \"play\", so \"the\" is used. The correct answer is \"the\".",
+      "as": "\"piano\" \"play\" ৰ পিছত বাদ্যযন্ত্ৰ, সেয়ে \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_instrument",
+    "_args": {
+      "focus": "piano",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-058",
     "q": {
-      "en": "Fill in the blank with the correct article: She is ___ artist.",
-      "as": "শুদ্ধ article বাছনি কৰা: She is ___ artist."
+      "en": "Choose the correct article for the blank: \"The boy plays ___ flute beautifully.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"The boy plays ___ flute beautifully.\""
     },
     "options": [
-      {
-        "en": "an",
-        "as": "an"
-      },
       {
         "en": "a",
         "as": "a"
       },
       {
-        "en": "the",
-        "as": "the"
+        "en": "an",
+        "as": "an"
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
+      },
+      {
+        "en": "the",
+        "as": "the"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "The word after the blank begins with a vowel sound, so 'an' is used. The correct answer is \"an\".",
-      "as": "ৰিক্ত ঠাইৰ পিছৰ শব্দ স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"flute\" is a musical instrument after \"play\", so \"the\" is used. The correct answer is \"the\".",
+      "as": "\"flute\" \"play\" ৰ পিছত বাদ্যযন্ত্ৰ, সেয়ে \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_instrument",
+    "_args": {
+      "focus": "flute",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-059",
     "q": {
-      "en": "Fill in the blank with the correct article: He is ___ engineer.",
-      "as": "শুদ্ধ article বাছনি কৰা: He is ___ engineer."
+      "en": "Choose the correct article for the blank: \"She can play ___ tabla.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"She can play ___ tabla.\""
     },
     "options": [
       {
-        "en": "a",
-        "as": "a"
-      },
-      {
         "en": "the",
         "as": "the"
+      },
+      {
+        "en": "a",
+        "as": "a"
       },
       {
         "en": "an",
@@ -1760,20 +2166,27 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "The word after the blank begins with a vowel sound, so 'an' is used. The correct answer is \"an\".",
-      "as": "ৰিক্ত ঠাইৰ পিছৰ শব্দ স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"tabla\" is a musical instrument after \"play\", so \"the\" is used. The correct answer is \"the\".",
+      "as": "\"tabla\" \"play\" ৰ পিছত বাদ্যযন্ত্ৰ, সেয়ে \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_instrument",
+    "_args": {
+      "focus": "tabla",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-060",
     "q": {
-      "en": "Fill in the blank with the correct article: She is ___ actor.",
-      "as": "শুদ্ধ article বাছনি কৰা: She is ___ actor."
+      "en": "Choose the correct article for the blank: \"She plays ___ harmonium.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"She plays ___ harmonium.\""
     },
     "options": [
       {
@@ -1781,65 +2194,75 @@
         "as": "a"
       },
       {
-        "en": "an",
-        "as": "an"
-      },
-      {
         "en": "the",
         "as": "the"
       },
       {
+        "en": "an",
+        "as": "an"
+      },
+      {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "The word after the blank begins with a vowel sound, so 'an' is used. The correct answer is \"an\".",
-      "as": "ৰিক্ত ঠাইৰ পিছৰ শব্দ স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"harmonium\" is a musical instrument after \"play\", so \"the\" is used. The correct answer is \"the\".",
+      "as": "\"harmonium\" \"play\" ৰ পিছত বাদ্যযন্ত্ৰ, সেয়ে \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_instrument",
+    "_args": {
+      "focus": "harmonium",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-061",
     "q": {
-      "en": "Fill in the blank with the correct article: He is ___ uncle of mine.",
-      "as": "শুদ্ধ article বাছনি কৰা: He is ___ uncle of mine."
+      "en": "Choose the correct article for the blank: \"He is ___ doctor.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"He is ___ doctor.\""
     },
     "options": [
       {
-        "en": "a",
-        "as": "a"
+        "en": "an",
+        "as": "an"
       },
       {
         "en": "the",
         "as": "the"
       },
       {
-        "en": "no article",
-        "as": "কোনো article নাই"
+        "en": "a",
+        "as": "a"
       },
       {
-        "en": "an",
-        "as": "an"
+        "en": "no article",
+        "as": "article নালাগে"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "The word after the blank begins with a vowel sound, so 'an' is used. The correct answer is \"an\".",
-      "as": "ৰিক্ত ঠাইৰ পিছৰ শব্দ স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"doctor\" is a singular countable profession, so an article is needed; it begins with a consonant sound, so \"a\" is correct.",
+      "as": "\"doctor\" একবচন গণনাযোগ্য বৃত্তি, সেয়ে article লাগে; ই ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, সেয়ে \"a\" শুদ্ধ।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_profession",
+    "_args": {
+      "focus": "doctor",
+      "answer": "a"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-062",
     "q": {
-      "en": "Fill in the blank with the correct article: She had ___ ice cream.",
-      "as": "শুদ্ধ article বাছনি কৰা: She had ___ ice cream."
+      "en": "Choose the correct article for the blank: \"She is ___ engineer.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"She is ___ engineer.\""
     },
     "options": [
-      {
-        "en": "an",
-        "as": "an"
-      },
       {
         "en": "a",
         "as": "a"
@@ -1850,20 +2273,31 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
+      },
+      {
+        "en": "an",
+        "as": "an"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "The word after the blank begins with a vowel sound, so 'an' is used. The correct answer is \"an\".",
-      "as": "ৰিক্ত ঠাইৰ পিছৰ শব্দ স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"engineer\" is a singular countable profession, so an article is needed; it begins with a vowel sound, so \"an\" is correct.",
+      "as": "\"engineer\" একবচন গণনাযোগ্য বৃত্তি, সেয়ে article লাগে; ই স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে \"an\" শুদ্ধ।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_profession",
+    "_args": {
+      "focus": "engineer",
+      "answer": "an"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-063",
     "q": {
-      "en": "Fill in the blank with the correct article: He is ___ old man.",
-      "as": "শুদ্ধ article বাছনি কৰা: He is ___ old man."
+      "en": "Choose the correct article for the blank: \"My father is ___ teacher.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"My father is ___ teacher.\""
     },
     "options": [
       {
@@ -1871,29 +2305,36 @@
         "as": "a"
       },
       {
-        "en": "the",
-        "as": "the"
-      },
-      {
         "en": "an",
         "as": "an"
       },
       {
+        "en": "the",
+        "as": "the"
+      },
+      {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "The word after the blank begins with a vowel sound, so 'an' is used. The correct answer is \"an\".",
-      "as": "ৰিক্ত ঠাইৰ পিছৰ শব্দ স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"teacher\" is a singular countable profession, so an article is needed; it begins with a consonant sound, so \"a\" is correct.",
+      "as": "\"teacher\" একবচন গণনাযোগ্য বৃত্তি, সেয়ে article লাগে; ই ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, সেয়ে \"a\" শুদ্ধ।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_profession",
+    "_args": {
+      "focus": "teacher",
+      "answer": "a"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-064",
     "q": {
-      "en": "Fill in the blank with the correct article: She carried ___ empty box.",
-      "as": "শুদ্ধ article বাছনি কৰা: She carried ___ empty box."
+      "en": "Choose the correct article for the blank: \"She became ___ advocate.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"She became ___ advocate.\""
     },
     "options": [
       {
@@ -1910,56 +2351,66 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "The word after the blank begins with a vowel sound, so 'an' is used. The correct answer is \"an\".",
-      "as": "ৰিক্ত ঠাইৰ পিছৰ শব্দ স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"advocate\" is a singular countable profession, so an article is needed; it begins with a vowel sound, so \"an\" is correct.",
+      "as": "\"advocate\" একবচন গণনাযোগ্য বৃত্তি, সেয়ে article লাগে; ই স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে \"an\" শুদ্ধ।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_profession",
+    "_args": {
+      "focus": "advocate",
+      "answer": "an"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-065",
     "q": {
-      "en": "Fill in the blank with the correct article: He asked ___ easy question.",
-      "as": "শুদ্ধ article বাছনি কৰা: He asked ___ easy question."
+      "en": "Choose the correct article for the blank: \"He works as ___ nurse.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"He works as ___ nurse.\""
     },
     "options": [
       {
-        "en": "a",
-        "as": "a"
+        "en": "an",
+        "as": "an"
       },
       {
         "en": "the",
         "as": "the"
       },
       {
-        "en": "no article",
-        "as": "কোনো article নাই"
+        "en": "a",
+        "as": "a"
       },
       {
-        "en": "an",
-        "as": "an"
+        "en": "no article",
+        "as": "article নালাগে"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "The word after the blank begins with a vowel sound, so 'an' is used. The correct answer is \"an\".",
-      "as": "ৰিক্ত ঠাইৰ পিছৰ শব্দ স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"nurse\" is a singular countable profession, so an article is needed; it begins with a consonant sound, so \"a\" is correct.",
+      "as": "\"nurse\" একবচন গণনাযোগ্য বৃত্তি, সেয়ে article লাগে; ই ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, সেয়ে \"a\" শুদ্ধ।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_profession",
+    "_args": {
+      "focus": "nurse",
+      "answer": "a"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-066",
     "q": {
-      "en": "Fill in the blank with the correct article: She read ___ interesting book.",
-      "as": "শুদ্ধ article বাছনি কৰা: She read ___ interesting book."
+      "en": "Choose the correct article for the blank: \"She is ___ artist.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"She is ___ artist.\""
     },
     "options": [
-      {
-        "en": "an",
-        "as": "an"
-      },
       {
         "en": "a",
         "as": "a"
@@ -1970,29 +2421,40 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
+      },
+      {
+        "en": "an",
+        "as": "an"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "The word after the blank begins with a vowel sound, so 'an' is used. The correct answer is \"an\".",
-      "as": "ৰিক্ত ঠাইৰ পিছৰ শব্দ স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"artist\" is a singular countable profession, so an article is needed; it begins with a vowel sound, so \"an\" is correct.",
+      "as": "\"artist\" একবচন গণনাযোগ্য বৃত্তি, সেয়ে article লাগে; ই স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে \"an\" শুদ্ধ।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_profession",
+    "_args": {
+      "focus": "artist",
+      "answer": "an"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-067",
     "q": {
-      "en": "Fill in the blank with the correct article: He gave ___ important lesson.",
-      "as": "শুদ্ধ article বাছনি কৰা: He gave ___ important lesson."
+      "en": "Choose the correct article for the blank: \"She stood ___ first in the class.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"She stood ___ first in the class.\""
     },
     "options": [
       {
-        "en": "a",
-        "as": "a"
-      },
-      {
         "en": "the",
         "as": "the"
+      },
+      {
+        "en": "a",
+        "as": "a"
       },
       {
         "en": "an",
@@ -2000,20 +2462,27 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "The word after the blank begins with a vowel sound, so 'an' is used. The correct answer is \"an\".",
-      "as": "ৰিক্ত ঠাইৰ পিছৰ শব্দ স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"first\" is an ordinal number, so the definite article \"the\" is used. The correct answer is \"the\".",
+      "as": "\"first\" ক্ৰমবাচক সংখ্যা, সেয়ে নিৰ্দিষ্ট article \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_ordinal",
+    "_args": {
+      "focus": "first",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-068",
     "q": {
-      "en": "Fill in the blank with the correct article: She saw ___ ugly insect.",
-      "as": "শুদ্ধ article বাছনি কৰা: She saw ___ ugly insect."
+      "en": "Choose the correct article for the blank: \"He lives on ___ second floor.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"He lives on ___ second floor.\""
     },
     "options": [
       {
@@ -2021,29 +2490,36 @@
         "as": "a"
       },
       {
-        "en": "an",
-        "as": "an"
-      },
-      {
         "en": "the",
         "as": "the"
       },
       {
+        "en": "an",
+        "as": "an"
+      },
+      {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "The word after the blank begins with a vowel sound, so 'an' is used. The correct answer is \"an\".",
-      "as": "ৰিক্ত ঠাইৰ পিছৰ শব্দ স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"second\" is an ordinal number, so the definite article \"the\" is used. The correct answer is \"the\".",
+      "as": "\"second\" ক্ৰমবাচক সংখ্যা, সেয়ে নিৰ্দিষ্ট article \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_ordinal",
+    "_args": {
+      "focus": "second",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-069",
     "q": {
-      "en": "Fill in the blank with the correct article: He is ___ FBI agent.",
-      "as": "শুদ্ধ article বাছনি কৰা: He is ___ FBI agent."
+      "en": "Choose the correct article for the blank: \"This is ___ third attempt.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"This is ___ third attempt.\""
     },
     "options": [
       {
@@ -2051,68 +2527,82 @@
         "as": "a"
       },
       {
+        "en": "an",
+        "as": "an"
+      },
+      {
         "en": "the",
         "as": "the"
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
-      },
-      {
-        "en": "an",
-        "as": "an"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "The word after the blank begins with a vowel sound, so 'an' is used. The correct answer is \"an\".",
-      "as": "ৰিক্ত ঠাইৰ পিছৰ শব্দ স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"third\" is an ordinal number, so the definite article \"the\" is used. The correct answer is \"the\".",
+      "as": "\"third\" ক্ৰমবাচক সংখ্যা, সেয়ে নিৰ্দিষ্ট article \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_ordinal",
+    "_args": {
+      "focus": "third",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-070",
     "q": {
-      "en": "Fill in the blank with the correct article: She is ___ SDO.",
-      "as": "শুদ্ধ article বাছনি কৰা: She is ___ SDO."
+      "en": "Choose the correct article for the blank: \"They sat in ___ fourth row.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"They sat in ___ fourth row.\""
     },
     "options": [
-      {
-        "en": "an",
-        "as": "an"
-      },
       {
         "en": "a",
         "as": "a"
       },
       {
-        "en": "the",
-        "as": "the"
+        "en": "an",
+        "as": "an"
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
+      },
+      {
+        "en": "the",
+        "as": "the"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "The word after the blank begins with a vowel sound, so 'an' is used. The correct answer is \"an\".",
-      "as": "ৰিক্ত ঠাইৰ পিছৰ শব্দ স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"fourth\" is an ordinal number, so the definite article \"the\" is used. The correct answer is \"the\".",
+      "as": "\"fourth\" ক্ৰমবাচক সংখ্যা, সেয়ে নিৰ্দিষ্ট article \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_ordinal",
+    "_args": {
+      "focus": "fourth",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-071",
     "q": {
-      "en": "Fill in the blank with the correct article: She is ___ IAS officer.",
-      "as": "শুদ্ধ article বাছনি কৰা: She is ___ IAS officer."
+      "en": "Choose the correct article for the blank: \"She won ___ fifth prize.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"She won ___ fifth prize.\""
     },
     "options": [
       {
-        "en": "a",
-        "as": "a"
-      },
-      {
         "en": "the",
         "as": "the"
+      },
+      {
+        "en": "a",
+        "as": "a"
       },
       {
         "en": "an",
@@ -2120,20 +2610,27 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "The word after the blank begins with a vowel sound, so 'an' is used. The correct answer is \"an\".",
-      "as": "ৰিক্ত ঠাইৰ পিছৰ শব্দ স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"fifth\" is an ordinal number, so the definite article \"the\" is used. The correct answer is \"the\".",
+      "as": "\"fifth\" ক্ৰমবাচক সংখ্যা, সেয়ে নিৰ্দিষ্ট article \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_ordinal",
+    "_args": {
+      "focus": "fifth",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-072",
     "q": {
-      "en": "Fill in the blank with the correct article: He is ___ IPS officer.",
-      "as": "শুদ্ধ article বাছনি কৰা: He is ___ IPS officer."
+      "en": "Choose the correct article for the blank: \"He was ___ last person to leave.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"He was ___ last person to leave.\""
     },
     "options": [
       {
@@ -2141,65 +2638,75 @@
         "as": "a"
       },
       {
-        "en": "an",
-        "as": "an"
-      },
-      {
         "en": "the",
         "as": "the"
       },
       {
+        "en": "an",
+        "as": "an"
+      },
+      {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "The word after the blank begins with a vowel sound, so 'an' is used. The correct answer is \"an\".",
-      "as": "ৰিক্ত ঠাইৰ পিছৰ শব্দ স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"last\" is an ordinal number, so the definite article \"the\" is used. The correct answer is \"the\".",
+      "as": "\"last\" ক্ৰমবাচক সংখ্যা, সেয়ে নিৰ্দিষ্ট article \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_ordinal",
+    "_args": {
+      "focus": "last",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-073",
     "q": {
-      "en": "Fill in the blank with the correct article: She is ___ MLA.",
-      "as": "শুদ্ধ article বাছনি কৰা: She is ___ MLA."
+      "en": "Choose the correct article for the blank: \"What ___ beautiful garden!\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"What ___ beautiful garden!\""
     },
     "options": [
       {
-        "en": "a",
-        "as": "a"
+        "en": "an",
+        "as": "an"
       },
       {
         "en": "the",
         "as": "the"
       },
       {
-        "en": "no article",
-        "as": "কোনো article নাই"
+        "en": "a",
+        "as": "a"
       },
       {
-        "en": "an",
-        "as": "an"
+        "en": "no article",
+        "as": "article নালাগে"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "The word after the blank begins with a vowel sound, so 'an' is used. The correct answer is \"an\".",
-      "as": "ৰিক্ত ঠাইৰ পিছৰ শব্দ স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"beautiful\" is a singular countable noun in an exclamation, so an article is needed; it begins with a consonant sound, so \"a\" is correct.",
+      "as": "\"beautiful\" বিস্ময়সূচক বাক্যত একবচন গণনাযোগ্য বিশেষ্য, সেয়ে article লাগে; ই ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, সেয়ে \"a\" শুদ্ধ।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_exclamation",
+    "_args": {
+      "focus": "beautiful",
+      "answer": "a"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-074",
     "q": {
-      "en": "Fill in the blank with the correct article: He is ___ NRI.",
-      "as": "শুদ্ধ article বাছনি কৰা: He is ___ NRI."
+      "en": "Choose the correct article for the blank: \"What ___ honest boy!\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"What ___ honest boy!\""
     },
     "options": [
-      {
-        "en": "an",
-        "as": "an"
-      },
       {
         "en": "a",
         "as": "a"
@@ -2210,20 +2717,31 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
+      },
+      {
+        "en": "an",
+        "as": "an"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "The word after the blank begins with a vowel sound, so 'an' is used. The correct answer is \"an\".",
-      "as": "ৰিক্ত ঠাইৰ পিছৰ শব্দ স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"honest\" is a singular countable noun in an exclamation, so an article is needed; it begins with a vowel sound, so \"an\" is correct.",
+      "as": "\"honest\" বিস্ময়সূচক বাক্যত একবচন গণনাযোগ্য বিশেষ্য, সেয়ে article লাগে; ই স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে \"an\" শুদ্ধ।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_exclamation",
+    "_args": {
+      "focus": "honest",
+      "answer": "an"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-075",
     "q": {
-      "en": "Fill in the blank with the correct article: She is ___ OBC candidate.",
-      "as": "শুদ্ধ article বাছনি কৰা: She is ___ OBC candidate."
+      "en": "Choose the correct article for the blank: \"What ___ lovely day!\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"What ___ lovely day!\""
     },
     "options": [
       {
@@ -2231,38 +2749,45 @@
         "as": "a"
       },
       {
-        "en": "the",
-        "as": "the"
-      },
-      {
         "en": "an",
         "as": "an"
       },
       {
+        "en": "the",
+        "as": "the"
+      },
+      {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "The word after the blank begins with a vowel sound, so 'an' is used. The correct answer is \"an\".",
-      "as": "ৰিক্ত ঠাইৰ পিছৰ শব্দ স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"lovely\" is a singular countable noun in an exclamation, so an article is needed; it begins with a consonant sound, so \"a\" is correct.",
+      "as": "\"lovely\" বিস্ময়সূচক বাক্যত একবচন গণনাযোগ্য বিশেষ্য, সেয়ে article লাগে; ই ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, সেয়ে \"a\" শুদ্ধ।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_exclamation",
+    "_args": {
+      "focus": "lovely",
+      "answer": "a"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-076",
     "q": {
-      "en": "Fill in the blank with the correct article: She is ___ IIT student.",
-      "as": "শুদ্ধ article বাছনি কৰা: She is ___ IIT student."
+      "en": "Choose the correct article for the blank: \"What ___ excellent idea!\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"What ___ excellent idea!\""
     },
     "options": [
       {
-        "en": "a",
-        "as": "a"
-      },
-      {
         "en": "an",
         "as": "an"
+      },
+      {
+        "en": "a",
+        "as": "a"
       },
       {
         "en": "the",
@@ -2270,22 +2795,33 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "The word after the blank begins with a vowel sound, so 'an' is used. The correct answer is \"an\".",
-      "as": "ৰিক্ত ঠাইৰ পিছৰ শব্দ স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"excellent\" is a singular countable noun in an exclamation, so an article is needed; it begins with a vowel sound, so \"an\" is correct.",
+      "as": "\"excellent\" বিস্ময়সূচক বাক্যত একবচন গণনাযোগ্য বিশেষ্য, সেয়ে article লাগে; ই স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে \"an\" শুদ্ধ।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_exclamation",
+    "_args": {
+      "focus": "excellent",
+      "answer": "an"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-077",
     "q": {
-      "en": "Fill in the blank with the correct article: He is ___ AIIMS doctor.",
-      "as": "শুদ্ধ article বাছনি কৰা: He is ___ AIIMS doctor."
+      "en": "Choose the correct article for the blank: \"What ___ tall building!\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"What ___ tall building!\""
     },
     "options": [
+      {
+        "en": "an",
+        "as": "an"
+      },
       {
         "en": "a",
         "as": "a"
@@ -2296,30 +2832,29 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
-      },
-      {
-        "en": "an",
-        "as": "an"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "The word after the blank begins with a vowel sound, so 'an' is used. The correct answer is \"an\".",
-      "as": "ৰিক্ত ঠাইৰ পিছৰ শব্দ স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"tall\" is a singular countable noun in an exclamation, so an article is needed; it begins with a consonant sound, so \"a\" is correct.",
+      "as": "\"tall\" বিস্ময়সূচক বাক্যত একবচন গণনাযোগ্য বিশেষ্য, সেয়ে article লাগে; ই ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, সেয়ে \"a\" শুদ্ধ।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_exclamation",
+    "_args": {
+      "focus": "tall",
+      "answer": "a"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-078",
     "q": {
-      "en": "Fill in the blank with the correct article: She is ___ Army officer.",
-      "as": "শুদ্ধ article বাছনি কৰা: She is ___ Army officer."
+      "en": "Choose the correct article for the blank: \"What ___ amazing story!\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"What ___ amazing story!\""
     },
     "options": [
-      {
-        "en": "an",
-        "as": "an"
-      },
       {
         "en": "a",
         "as": "a"
@@ -2329,21 +2864,32 @@
         "as": "the"
       },
       {
+        "en": "an",
+        "as": "an"
+      },
+      {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "The word after the blank begins with a vowel sound, so 'an' is used. The correct answer is \"an\".",
-      "as": "ৰিক্ত ঠাইৰ পিছৰ শব্দ স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"amazing\" is a singular countable noun in an exclamation, so an article is needed; it begins with a vowel sound, so \"an\" is correct.",
+      "as": "\"amazing\" বিস্ময়সূচক বাক্যত একবচন গণনাযোগ্য বিশেষ্য, সেয়ে article লাগে; ই স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে \"an\" শুদ্ধ।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_exclamation",
+    "_args": {
+      "focus": "amazing",
+      "answer": "an"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-079",
     "q": {
-      "en": "Fill in the blank with the correct article: He is ___ Air Force officer.",
-      "as": "শুদ্ধ article বাছনি কৰা: He is ___ Air Force officer."
+      "en": "Choose the correct article for the blank: \"He is ___ MP.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"He is ___ MP.\""
     },
     "options": [
       {
@@ -2355,25 +2901,32 @@
         "as": "the"
       },
       {
-        "en": "an",
-        "as": "an"
+        "en": "no article",
+        "as": "article নালাগে"
       },
       {
-        "en": "no article",
-        "as": "কোনো article নাই"
+        "en": "an",
+        "as": "an"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "The word after the blank begins with a vowel sound, so 'an' is used. The correct answer is \"an\".",
-      "as": "ৰিক্ত ঠাইৰ পিছৰ শব্দ স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"an\"।"
-    }
+      "en": "\"MP\" is read by its sound, so the article follows that sound; it begins with a vowel sound, so \"an\" is correct.",
+      "as": "\"MP\" উচ্চাৰণ অনুসৰি article নিৰ্ণয় হয়; ই স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে \"an\" শুদ্ধ।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_abbreviation",
+    "_args": {
+      "focus": "MP",
+      "answer": "an"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-080",
     "q": {
-      "en": "Fill in the blank with the correct article: She is ___ Navy officer.",
-      "as": "শুদ্ধ article বাছনি কৰা: She is ___ Navy officer."
+      "en": "Choose the correct article for the blank: \"She is ___ MLA.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"She is ___ MLA.\""
     },
     "options": [
       {
@@ -2390,20 +2943,27 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "The word after the blank begins with a consonant sound, so 'a' is used. The correct answer is \"a\".",
-      "as": "ৰিক্ত ঠাইৰ পিছৰ শব্দ ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, সেয়ে 'a' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"a\"।"
-    }
+      "en": "\"MLA\" is read by its sound, so the article follows that sound; it begins with a vowel sound, so \"an\" is correct.",
+      "as": "\"MLA\" উচ্চাৰণ অনুসৰি article নিৰ্ণয় হয়; ই স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে \"an\" শুদ্ধ।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_abbreviation",
+    "_args": {
+      "focus": "MLA",
+      "answer": "an"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-081",
     "q": {
-      "en": "Fill in the blank with the correct article: She is ___ best student in the class.",
-      "as": "শুদ্ধ article বাছনি কৰা: She is ___ best student in the class."
+      "en": "Choose the correct article for the blank: \"The police filed ___ FIR.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"The police filed ___ FIR.\""
     },
     "options": [
       {
@@ -2415,29 +2975,40 @@
         "as": "an"
       },
       {
-        "en": "no article",
-        "as": "কোনো article নাই"
-      },
-      {
         "en": "the",
         "as": "the"
+      },
+      {
+        "en": "no article",
+        "as": "article নালাগে"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "'the' is used here because superlative nouns take the definite article. The correct answer is \"the\".",
-      "as": "ইয়াত 'the' ব্যৱহাৰ হয় কাৰণ সৰ্বোচ্চ অৰ্থত superlative ৰ সৈতে 'the' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
-    }
+      "en": "\"FIR\" is read by its sound, so the article follows that sound; it begins with a vowel sound, so \"an\" is correct.",
+      "as": "\"FIR\" উচ্চাৰণ অনুসৰি article নিৰ্ণয় হয়; ই স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে \"an\" শুদ্ধ।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_abbreviation",
+    "_args": {
+      "focus": "FIR",
+      "answer": "an"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-082",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ Brahmaputra is a big river.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ Brahmaputra is a big river."
+      "en": "Choose the correct article for the blank: \"He works for ___ UNESCO project.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"He works for ___ UNESCO project.\""
     },
     "options": [
       {
-        "en": "The",
+        "en": "an",
+        "as": "an"
+      },
+      {
+        "en": "the",
         "as": "the"
       },
       {
@@ -2445,55 +3016,102 @@
         "as": "a"
       },
       {
-        "en": "an",
-        "as": "an"
-      },
-      {
         "en": "no article",
-        "as": "কোনো article নাই"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "'The' is used here because river nouns take the definite article. The correct answer is \"The\".",
-      "as": "ইয়াত 'The' ব্যৱহাৰ হয় কাৰণ নদীৰ নামৰ আগত 'the' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
-    }
-  },
-  {
-    "id": "articles-083",
-    "q": {
-      "en": "Fill in the blank with the correct article: ___ Pacific is the largest ocean.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ Pacific is the largest ocean."
-    },
-    "options": [
-      {
-        "en": "a",
-        "as": "a"
-      },
-      {
-        "en": "an",
-        "as": "an"
-      },
-      {
-        "en": "The",
-        "as": "the"
-      },
-      {
-        "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "'The' is used here because ocean nouns take the definite article. The correct answer is \"The\".",
-      "as": "ইয়াত 'The' ব্যৱহাৰ হয় কাৰণ মহাসাগৰৰ নামৰ আগত 'the' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
-    }
+      "en": "\"UNESCO\" is read by its sound, so the article follows that sound; it begins with a consonant sound, so \"a\" is correct.",
+      "as": "\"UNESCO\" উচ্চাৰণ অনুসৰি article নিৰ্ণয় হয়; ই ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, সেয়ে \"a\" শুদ্ধ।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_abbreviation",
+    "_args": {
+      "focus": "UNESCO",
+      "answer": "a"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
+  },
+  {
+    "id": "articles-083",
+    "q": {
+      "en": "Choose the correct article for the blank: \"India is ___ UN member.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"India is ___ UN member.\""
+    },
+    "options": [
+      {
+        "en": "an",
+        "as": "an"
+      },
+      {
+        "en": "the",
+        "as": "the"
+      },
+      {
+        "en": "no article",
+        "as": "article নালাগে"
+      },
+      {
+        "en": "a",
+        "as": "a"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "\"UN\" is read by its sound, so the article follows that sound; it begins with a consonant sound, so \"a\" is correct.",
+      "as": "\"UN\" উচ্চাৰণ অনুসৰি article নিৰ্ণয় হয়; ই ব্যঞ্জনধ্বনিৰে আৰম্ভ হয়, সেয়ে \"a\" শুদ্ধ।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_abbreviation",
+    "_args": {
+      "focus": "UN",
+      "answer": "a"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-084",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ Himalayas are in Asia.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ Himalayas are in Asia."
+      "en": "Choose the correct article for the blank: \"She sent ___ SMS.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"She sent ___ SMS.\""
+    },
+    "options": [
+      {
+        "en": "an",
+        "as": "an"
+      },
+      {
+        "en": "a",
+        "as": "a"
+      },
+      {
+        "en": "the",
+        "as": "the"
+      },
+      {
+        "en": "no article",
+        "as": "article নালাগে"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "\"SMS\" is read by its sound, so the article follows that sound; it begins with a vowel sound, so \"an\" is correct.",
+      "as": "\"SMS\" উচ্চাৰণ অনুসৰি article নিৰ্ণয় হয়; ই স্বৰধ্বনিৰে আৰম্ভ হয়, সেয়ে \"an\" শুদ্ধ।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_abbreviation",
+    "_args": {
+      "focus": "SMS",
+      "answer": "an"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
+  },
+  {
+    "id": "articles-085",
+    "q": {
+      "en": "Choose the correct article for the blank: \"We meet in ___ morning.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"We meet in ___ morning.\""
     },
     "options": [
       {
@@ -2501,7 +3119,7 @@
         "as": "a"
       },
       {
-        "en": "The",
+        "en": "the",
         "as": "the"
       },
       {
@@ -2510,20 +3128,27 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "'The' is used here because range nouns take the definite article. The correct answer is \"The\".",
-      "as": "ইয়াত 'The' ব্যৱহাৰ হয় কাৰণ পৰ্বতমালাৰ নামৰ আগত 'the' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
-    }
+      "en": "\"morning\" belongs to a fixed time expression with its own article rule. The correct answer is \"the\".",
+      "as": "\"morning\" নিৰ্দিষ্ট সময়ৰ অভিব্যক্তি, ইয়াৰ নিজা article নিয়ম আছে। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_fixed_phrase",
+    "_args": {
+      "focus": "morning",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
-    "id": "articles-085",
+    "id": "articles-086",
     "q": {
-      "en": "Fill in the blank with the correct article: He reads ___ Times of India.",
-      "as": "শুদ্ধ article বাছনি কৰা: He reads ___ Times of India."
+      "en": "Choose the correct article for the blank: \"He works at ___ night.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"He works at ___ night.\""
     },
     "options": [
       {
@@ -2536,28 +3161,220 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       },
       {
-        "en": "The",
+        "en": "the",
+        "as": "the"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "\"night\" belongs to a fixed time expression with its own article rule. The correct answer is \"no article\".",
+      "as": "\"night\" নিৰ্দিষ্ট সময়ৰ অভিব্যক্তি, ইয়াৰ নিজা article নিয়ম আছে। শুদ্ধ উত্তৰ \"article নালাগে\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_fixed_phrase",
+    "_args": {
+      "focus": "night",
+      "answer": "no article"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
+  },
+  {
+    "id": "articles-087",
+    "q": {
+      "en": "Choose the correct article for the blank: \"She sleeps in ___ afternoon.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"She sleeps in ___ afternoon.\""
+    },
+    "options": [
+      {
+        "en": "a",
+        "as": "a"
+      },
+      {
+        "en": "an",
+        "as": "an"
+      },
+      {
+        "en": "no article",
+        "as": "article নালাগে"
+      },
+      {
+        "en": "the",
         "as": "the"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "'The' is used here because newspaper nouns take the definite article. The correct answer is \"The\".",
-      "as": "ইয়াত 'The' ব্যৱহাৰ হয় কাৰণ বাতৰি কাকতৰ নামৰ আগত 'the' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
-    }
+      "en": "\"afternoon\" belongs to a fixed time expression with its own article rule. The correct answer is \"the\".",
+      "as": "\"afternoon\" নিৰ্দিষ্ট সময়ৰ অভিব্যক্তি, ইয়াৰ নিজা article নিয়ম আছে। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_fixed_phrase",
+    "_args": {
+      "focus": "afternoon",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
-    "id": "articles-086",
+    "id": "articles-088",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ Gita is a sacred book.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ Gita is a sacred book."
+      "en": "Choose the correct article for the blank: \"They arrived at ___ noon.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"They arrived at ___ noon.\""
     },
     "options": [
       {
-        "en": "The",
+        "en": "no article",
+        "as": "article নালাগে"
+      },
+      {
+        "en": "a",
+        "as": "a"
+      },
+      {
+        "en": "an",
+        "as": "an"
+      },
+      {
+        "en": "the",
+        "as": "the"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "\"noon\" belongs to a fixed time expression with its own article rule. The correct answer is \"no article\".",
+      "as": "\"noon\" নিৰ্দিষ্ট সময়ৰ অভিব্যক্তি, ইয়াৰ নিজা article নিয়ম আছে। শুদ্ধ উত্তৰ \"article নালাগে\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_fixed_phrase",
+    "_args": {
+      "focus": "noon",
+      "answer": "no article"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
+  },
+  {
+    "id": "articles-089",
+    "q": {
+      "en": "Choose the correct article for the blank: \"We walk in ___ evening.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"We walk in ___ evening.\""
+    },
+    "options": [
+      {
+        "en": "a",
+        "as": "a"
+      },
+      {
+        "en": "the",
+        "as": "the"
+      },
+      {
+        "en": "an",
+        "as": "an"
+      },
+      {
+        "en": "no article",
+        "as": "article নালাগে"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "\"evening\" belongs to a fixed time expression with its own article rule. The correct answer is \"the\".",
+      "as": "\"evening\" নিৰ্দিষ্ট সময়ৰ অভিব্যক্তি, ইয়াৰ নিজা article নিয়ম আছে। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_fixed_phrase",
+    "_args": {
+      "focus": "evening",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
+  },
+  {
+    "id": "articles-090",
+    "q": {
+      "en": "Choose the correct article for the blank: \"He woke up at ___ midnight.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"He woke up at ___ midnight.\""
+    },
+    "options": [
+      {
+        "en": "a",
+        "as": "a"
+      },
+      {
+        "en": "an",
+        "as": "an"
+      },
+      {
+        "en": "no article",
+        "as": "article নালাগে"
+      },
+      {
+        "en": "the",
+        "as": "the"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "\"midnight\" belongs to a fixed time expression with its own article rule. The correct answer is \"no article\".",
+      "as": "\"midnight\" নিৰ্দিষ্ট সময়ৰ অভিব্যক্তি, ইয়াৰ নিজা article নিয়ম আছে। শুদ্ধ উত্তৰ \"article নালাগে\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_fixed_phrase",
+    "_args": {
+      "focus": "midnight",
+      "answer": "no article"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
+  },
+  {
+    "id": "articles-091",
+    "q": {
+      "en": "Choose the correct article for the blank: \"___ rich should help the poor.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ rich should help the poor.\""
+    },
+    "options": [
+      {
+        "en": "a",
+        "as": "a"
+      },
+      {
+        "en": "an",
+        "as": "an"
+      },
+      {
+        "en": "no article",
+        "as": "article নালাগে"
+      },
+      {
+        "en": "the",
+        "as": "the"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "\"rich\" is an adjective used as a class of people, so \"the\" is used. The correct answer is \"the\".",
+      "as": "\"rich\" শ্ৰেণী সূচোৱা বিশেষণ, সেয়ে \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_the_adjective",
+    "_args": {
+      "focus": "rich",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/Nominalized_adjective"
+  },
+  {
+    "id": "articles-092",
+    "q": {
+      "en": "Choose the correct article for the blank: \"We must care for ___ elderly.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"We must care for ___ elderly.\""
+    },
+    "options": [
+      {
+        "en": "the",
         "as": "the"
       },
       {
@@ -2570,20 +3387,64 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "'The' is used here because book nouns take the definite article. The correct answer is \"The\".",
-      "as": "ইয়াত 'The' ব্যৱহাৰ হয় কাৰণ পবিত্ৰ গ্ৰন্থ বা মহাকাব্যৰ নামৰ আগত 'the' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
-    }
+      "en": "\"elderly\" is an adjective used as a class of people, so \"the\" is used. The correct answer is \"the\".",
+      "as": "\"elderly\" শ্ৰেণী সূচোৱা বিশেষণ, সেয়ে \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_the_adjective",
+    "_args": {
+      "focus": "elderly",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/Nominalized_adjective"
   },
   {
-    "id": "articles-087",
+    "id": "articles-093",
     "q": {
-      "en": "Fill in the blank with the correct article: She plays ___ piano well.",
-      "as": "শুদ্ধ article বাছনি কৰা: She plays ___ piano well."
+      "en": "Choose the correct article for the blank: \"___ blind need assistance.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ blind need assistance.\""
+    },
+    "options": [
+      {
+        "en": "a",
+        "as": "a"
+      },
+      {
+        "en": "the",
+        "as": "the"
+      },
+      {
+        "en": "an",
+        "as": "an"
+      },
+      {
+        "en": "no article",
+        "as": "article নালাগে"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "\"blind\" is an adjective used as a class of people, so \"the\" is used. The correct answer is \"the\".",
+      "as": "\"blind\" শ্ৰেণী সূচোৱা বিশেষণ, সেয়ে \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_the_adjective",
+    "_args": {
+      "focus": "blind",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/Nominalized_adjective"
+  },
+  {
+    "id": "articles-094",
+    "q": {
+      "en": "Choose the correct article for the blank: \"The government helps ___ poor.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"The government helps ___ poor.\""
     },
     "options": [
       {
@@ -2600,230 +3461,27 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "'the' is used here because instrument nouns take the definite article. The correct answer is \"the\".",
-      "as": "ইয়াত 'the' ব্যৱহাৰ হয় কাৰণ বাদ্যযন্ত্ৰৰ নামৰ আগত 'the' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
-    }
-  },
-  {
-    "id": "articles-088",
-    "q": {
-      "en": "Fill in the blank with the correct article: ___ French are famous for art.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ French are famous for art."
+      "en": "\"poor\" is an adjective used as a class of people, so \"the\" is used. The correct answer is \"the\".",
+      "as": "\"poor\" শ্ৰেণী সূচোৱা বিশেষণ, সেয়ে \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
     },
-    "options": [
-      {
-        "en": "a",
-        "as": "a"
-      },
-      {
-        "en": "The",
-        "as": "the"
-      },
-      {
-        "en": "an",
-        "as": "an"
-      },
-      {
-        "en": "no article",
-        "as": "কোনো article নাই"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "'The' is used here because nationality nouns take the definite article. The correct answer is \"The\".",
-      "as": "ইয়াত 'The' ব্যৱহাৰ হয় কাৰণ জাতিৰ সমগ্ৰ সদস্য সূচাবলৈ 'the' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
-    }
-  },
-  {
-    "id": "articles-089",
-    "q": {
-      "en": "Fill in the blank with the correct article: ___ rich should help the poor.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ rich should help the poor."
+    "difficulty": "hard",
+    "_kind": "art_the_adjective",
+    "_args": {
+      "focus": "poor",
+      "answer": "the"
     },
-    "options": [
-      {
-        "en": "a",
-        "as": "a"
-      },
-      {
-        "en": "an",
-        "as": "an"
-      },
-      {
-        "en": "no article",
-        "as": "কোনো article নাই"
-      },
-      {
-        "en": "The",
-        "as": "the"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "'The' is used here because class nouns take the definite article. The correct answer is \"The\".",
-      "as": "ইয়াত 'The' ব্যৱহাৰ হয় কাৰণ শ্ৰেণী সূচোৱা বিশেষণৰ আগত 'the' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
-    }
-  },
-  {
-    "id": "articles-090",
-    "q": {
-      "en": "Fill in the blank with the correct article: ___ poor need our help.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ poor need our help."
-    },
-    "options": [
-      {
-        "en": "The",
-        "as": "the"
-      },
-      {
-        "en": "a",
-        "as": "a"
-      },
-      {
-        "en": "an",
-        "as": "an"
-      },
-      {
-        "en": "no article",
-        "as": "কোনো article নাই"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "'The' is used here because class nouns take the definite article. The correct answer is \"The\".",
-      "as": "ইয়াত 'The' ব্যৱহাৰ হয় কাৰণ শ্ৰেণী সূচোৱা বিশেষণৰ আগত 'the' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
-    }
-  },
-  {
-    "id": "articles-091",
-    "q": {
-      "en": "Fill in the blank with the correct article: ___ Ganga is a sacred river.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ Ganga is a sacred river."
-    },
-    "options": [
-      {
-        "en": "a",
-        "as": "a"
-      },
-      {
-        "en": "an",
-        "as": "an"
-      },
-      {
-        "en": "The",
-        "as": "the"
-      },
-      {
-        "en": "no article",
-        "as": "কোনো article নাই"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "'The' is used here because river nouns take the definite article. The correct answer is \"The\".",
-      "as": "ইয়াত 'The' ব্যৱহাৰ হয় কাৰণ নদীৰ নামৰ আগত 'the' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
-    }
-  },
-  {
-    "id": "articles-092",
-    "q": {
-      "en": "Fill in the blank with the correct article: ___ Andaman Islands are beautiful.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ Andaman Islands are beautiful."
-    },
-    "options": [
-      {
-        "en": "a",
-        "as": "a"
-      },
-      {
-        "en": "The",
-        "as": "the"
-      },
-      {
-        "en": "an",
-        "as": "an"
-      },
-      {
-        "en": "no article",
-        "as": "কোনো article নাই"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "'The' is used here because islands nouns take the definite article. The correct answer is \"The\".",
-      "as": "ইয়াত 'The' ব্যৱহাৰ হয় কাৰণ দ্বীপপুঞ্জৰ নামৰ আগত 'the' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
-    }
-  },
-  {
-    "id": "articles-093",
-    "q": {
-      "en": "Fill in the blank with the correct article: ___ Sahara is a vast desert.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ Sahara is a vast desert."
-    },
-    "options": [
-      {
-        "en": "a",
-        "as": "a"
-      },
-      {
-        "en": "an",
-        "as": "an"
-      },
-      {
-        "en": "no article",
-        "as": "কোনো article নাই"
-      },
-      {
-        "en": "The",
-        "as": "the"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "'The' is used here because desert nouns take the definite article. The correct answer is \"The\".",
-      "as": "ইয়াত 'The' ব্যৱহাৰ হয় কাৰণ মৰুভূমিৰ নামৰ আগত 'the' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
-    }
-  },
-  {
-    "id": "articles-094",
-    "q": {
-      "en": "Fill in the blank with the correct article: ___ Nile flows through Egypt.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ Nile flows through Egypt."
-    },
-    "options": [
-      {
-        "en": "The",
-        "as": "the"
-      },
-      {
-        "en": "a",
-        "as": "a"
-      },
-      {
-        "en": "an",
-        "as": "an"
-      },
-      {
-        "en": "no article",
-        "as": "কোনো article নাই"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "'The' is used here because river nouns take the definite article. The correct answer is \"The\".",
-      "as": "ইয়াত 'The' ব্যৱহাৰ হয় কাৰণ নদীৰ নামৰ আগত 'the' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
-    }
+    "source": "https://en.wikipedia.org/wiki/Nominalized_adjective"
   },
   {
     "id": "articles-095",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ Mahabharata is a great epic.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ Mahabharata is a great epic."
+      "en": "Choose the correct article for the blank: \"___ deaf use sign language.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ deaf use sign language.\""
     },
     "options": [
       {
@@ -2835,34 +3493,41 @@
         "as": "an"
       },
       {
-        "en": "The",
-        "as": "the"
+        "en": "no article",
+        "as": "article নালাগে"
       },
       {
-        "en": "no article",
-        "as": "কোনো article নাই"
+        "en": "the",
+        "as": "the"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "'The' is used here because book nouns take the definite article. The correct answer is \"The\".",
-      "as": "ইয়াত 'The' ব্যৱহাৰ হয় কাৰণ পবিত্ৰ গ্ৰন্থ বা মহাকাব্যৰ নামৰ আগত 'the' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
-    }
+      "en": "\"deaf\" is an adjective used as a class of people, so \"the\" is used. The correct answer is \"the\".",
+      "as": "\"deaf\" শ্ৰেণী সূচোৱা বিশেষণ, সেয়ে \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_the_adjective",
+    "_args": {
+      "focus": "deaf",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/Nominalized_adjective"
   },
   {
     "id": "articles-096",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ BBC is a news channel.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ BBC is a news channel."
+      "en": "Choose the correct article for the blank: \"We should support ___ needy.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"We should support ___ needy.\""
     },
     "options": [
       {
-        "en": "a",
-        "as": "a"
+        "en": "the",
+        "as": "the"
       },
       {
-        "en": "The",
-        "as": "the"
+        "en": "a",
+        "as": "a"
       },
       {
         "en": "an",
@@ -2870,20 +3535,27 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "'The' is used here because organisation nouns take the definite article. The correct answer is \"The\".",
-      "as": "ইয়াত 'The' ব্যৱহাৰ হয় কাৰণ সংস্থাৰ নামৰ আগত 'the' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
-    }
+      "en": "\"needy\" is an adjective used as a class of people, so \"the\" is used. The correct answer is \"the\".",
+      "as": "\"needy\" শ্ৰেণী সূচোৱা বিশেষণ, সেয়ে \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_the_adjective",
+    "_args": {
+      "focus": "needy",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/Nominalized_adjective"
   },
   {
     "id": "articles-097",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ UN was founded in 1945.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ UN was founded in 1945."
+      "en": "Choose the correct article for the blank: \"___ Bay of Bengal is to the south of Assam.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ Bay of Bengal is to the south of Assam.\""
     },
     "options": [
       {
@@ -2891,35 +3563,38 @@
         "as": "a"
       },
       {
+        "en": "the",
+        "as": "the"
+      },
+      {
         "en": "an",
         "as": "an"
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
-      },
-      {
-        "en": "The",
-        "as": "the"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "'The' is used here because organisation nouns take the definite article. The correct answer is \"The\".",
-      "as": "ইয়াত 'The' ব্যৱহাৰ হয় কাৰণ সংস্থাৰ নামৰ আগত 'the' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
-    }
+      "en": "\"Bay of Bengal\" is the name of a geographical feature, so \"the\" is used. The correct answer is \"the\".",
+      "as": "\"Bay of Bengal\" ভৌগোলিক বৈশিষ্ট্যৰ নাম, সেয়ে \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_geographical",
+    "_args": {
+      "focus": "Bay of Bengal",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-098",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ Taj Mahal is in Agra.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ Taj Mahal is in Agra."
+      "en": "Choose the correct article for the blank: \"___ Indian Ocean lies south of India.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ Indian Ocean lies south of India.\""
     },
     "options": [
-      {
-        "en": "The",
-        "as": "the"
-      },
       {
         "en": "a",
         "as": "a"
@@ -2929,21 +3604,32 @@
         "as": "an"
       },
       {
+        "en": "the",
+        "as": "the"
+      },
+      {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "'The' is used here because monument nouns take the definite article. The correct answer is \"The\".",
-      "as": "ইয়াত 'The' ব্যৱহাৰ হয় কাৰণ স্মৃতিসৌধ বা ঐতিহাসিক স্থানৰ নামৰ আগত 'the' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
-    }
+      "en": "\"Indian Ocean\" is the name of a geographical feature, so \"the\" is used. The correct answer is \"the\".",
+      "as": "\"Indian Ocean\" ভৌগোলিক বৈশিষ্ট্যৰ নাম, সেয়ে \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_geographical",
+    "_args": {
+      "focus": "Indian Ocean",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-099",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ Red Fort is in Delhi.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ Red Fort is in Delhi."
+      "en": "Choose the correct article for the blank: \"___ Sahara is a vast desert.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ Sahara is a vast desert.\""
     },
     "options": [
       {
@@ -2955,34 +3641,41 @@
         "as": "an"
       },
       {
-        "en": "The",
-        "as": "the"
+        "en": "no article",
+        "as": "article নালাগে"
       },
       {
-        "en": "no article",
-        "as": "কোনো article নাই"
+        "en": "the",
+        "as": "the"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "'The' is used here because monument nouns take the definite article. The correct answer is \"The\".",
-      "as": "ইয়াত 'The' ব্যৱহাৰ হয় কাৰণ স্মৃতিসৌধ বা ঐতিহাসিক স্থানৰ নামৰ আগত 'the' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
-    }
+      "en": "\"Sahara\" is the name of a geographical feature, so \"the\" is used. The correct answer is \"the\".",
+      "as": "\"Sahara\" ভৌগোলিক বৈশিষ্ট্যৰ নাম, সেয়ে \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_geographical",
+    "_args": {
+      "focus": "Sahara",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-100",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ Bay of Bengal lies to the east.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ Bay of Bengal lies to the east."
+      "en": "Choose the correct article for the blank: \"___ Andes run along South America.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ Andes run along South America.\""
     },
     "options": [
       {
-        "en": "a",
-        "as": "a"
+        "en": "the",
+        "as": "the"
       },
       {
-        "en": "The",
-        "as": "the"
+        "en": "a",
+        "as": "a"
       },
       {
         "en": "an",
@@ -2990,20 +3683,27 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "'The' is used here because sea nouns take the definite article. The correct answer is \"The\".",
-      "as": "ইয়াত 'The' ব্যৱহাৰ হয় কাৰণ সাগৰৰ নামৰ আগত 'the' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
-    }
+      "en": "\"Andes\" is the name of a geographical feature, so \"the\" is used. The correct answer is \"the\".",
+      "as": "\"Andes\" ভৌগোলিক বৈশিষ্ট্যৰ নাম, সেয়ে \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_geographical",
+    "_args": {
+      "focus": "Andes",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-101",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ Arabian Sea lies to the west.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ Arabian Sea lies to the west."
+      "en": "Choose the correct article for the blank: \"___ Gobi is a cold desert.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ Gobi is a cold desert.\""
     },
     "options": [
       {
@@ -3011,33 +3711,114 @@
         "as": "a"
       },
       {
+        "en": "the",
+        "as": "the"
+      },
+      {
         "en": "an",
         "as": "an"
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
-      },
-      {
-        "en": "The",
-        "as": "the"
+        "as": "article নালাগে"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "'The' is used here because sea nouns take the definite article. The correct answer is \"The\".",
-      "as": "ইয়াত 'The' ব্যৱহাৰ হয় কাৰণ সাগৰৰ নামৰ আগত 'the' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
-    }
+      "en": "\"Gobi\" is the name of a geographical feature, so \"the\" is used. The correct answer is \"the\".",
+      "as": "\"Gobi\" ভৌগোলিক বৈশিষ্ট্যৰ নাম, সেয়ে \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_geographical",
+    "_args": {
+      "focus": "Gobi",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-102",
     "q": {
-      "en": "Fill in the blank with the correct article: ___ Thar is a desert.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ Thar is a desert."
+      "en": "Choose the correct article for the blank: \"___ Arabian Sea borders India.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ Arabian Sea borders India.\""
     },
     "options": [
       {
-        "en": "The",
+        "en": "a",
+        "as": "a"
+      },
+      {
+        "en": "an",
+        "as": "an"
+      },
+      {
+        "en": "the",
+        "as": "the"
+      },
+      {
+        "en": "no article",
+        "as": "article নালাগে"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "\"Arabian Sea\" is the name of a geographical feature, so \"the\" is used. The correct answer is \"the\".",
+      "as": "\"Arabian Sea\" ভৌগোলিক বৈশিষ্ট্যৰ নাম, সেয়ে \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_geographical",
+    "_args": {
+      "focus": "Arabian Sea",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
+  },
+  {
+    "id": "articles-103",
+    "q": {
+      "en": "Choose the correct article for the blank: \"He reads ___ Assam Tribune daily.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"He reads ___ Assam Tribune daily.\""
+    },
+    "options": [
+      {
+        "en": "a",
+        "as": "a"
+      },
+      {
+        "en": "an",
+        "as": "an"
+      },
+      {
+        "en": "no article",
+        "as": "article নালাগে"
+      },
+      {
+        "en": "the",
+        "as": "the"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "\"Assam Tribune\" is a newspaper name, so \"the\" is used. The correct answer is \"the\".",
+      "as": "\"Assam Tribune\" বাতৰি কাকতৰ নাম, সেয়ে \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_newspaper",
+    "_args": {
+      "focus": "Assam Tribune",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
+  },
+  {
+    "id": "articles-104",
+    "q": {
+      "en": "Choose the correct article for the blank: \"She works for ___ Hindu.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"She works for ___ Hindu.\""
+    },
+    "options": [
+      {
+        "en": "the",
         "as": "the"
       },
       {
@@ -3050,1453 +3831,612 @@
       },
       {
         "en": "no article",
-        "as": "কোনো article নাই"
+        "as": "article নালাগে"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "'The' is used here because desert nouns take the definite article. The correct answer is \"The\".",
-      "as": "ইয়াত 'The' ব্যৱহাৰ হয় কাৰণ মৰুভূমিৰ নামৰ আগত 'the' ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
-    }
-  },
-  {
-    "id": "articles-103",
-    "q": {
-      "en": "Fill in the blank with the correct article: Is there ___ sugar in the jar?",
-      "as": "শুদ্ধ article বাছনি কৰা: Is there ___ sugar in the jar?"
+      "en": "\"Hindu\" is a newspaper name, so \"the\" is used. The correct answer is \"the\".",
+      "as": "\"Hindu\" বাতৰি কাকতৰ নাম, সেয়ে \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
     },
-    "options": [
-      {
-        "en": "some",
-        "as": "some"
-      },
-      {
-        "en": "much",
-        "as": "much"
-      },
-      {
-        "en": "any",
-        "as": "any"
-      },
-      {
-        "en": "many",
-        "as": "many"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "'any' is used in negatives and questions. The correct answer is \"any\".",
-      "as": "'any' নঞৰ্থক বাক্য আৰু প্ৰশ্নত ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"any\"।"
-    }
-  },
-  {
-    "id": "articles-104",
-    "q": {
-      "en": "Fill in the blank with the correct article: I have ___ friends in Delhi.",
-      "as": "শুদ্ধ article বাছনি কৰা: I have ___ friends in Delhi."
+    "difficulty": "hard",
+    "_kind": "art_newspaper",
+    "_args": {
+      "focus": "Hindu",
+      "answer": "the"
     },
-    "options": [
-      {
-        "en": "any",
-        "as": "any"
-      },
-      {
-        "en": "some",
-        "as": "some"
-      },
-      {
-        "en": "much",
-        "as": "much"
-      },
-      {
-        "en": "many",
-        "as": "many"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "'some' is used in affirmative sentences, offers and requests. The correct answer is \"some\".",
-      "as": "'some' ঘোষণাত্মক বাক্য, আগ্ৰহ আৰু অনুৰোধত ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"some\"।"
-    }
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-105",
     "q": {
-      "en": "Fill in the blank with the correct article: She did not buy ___ apples.",
-      "as": "শুদ্ধ article বাছনি কৰা: She did not buy ___ apples."
+      "en": "Choose the correct article for the blank: \"___ Times of India is widely read.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ Times of India is widely read.\""
     },
     "options": [
       {
-        "en": "some",
-        "as": "some"
+        "en": "a",
+        "as": "a"
       },
       {
-        "en": "much",
-        "as": "much"
+        "en": "the",
+        "as": "the"
       },
       {
-        "en": "many",
-        "as": "many"
+        "en": "an",
+        "as": "an"
       },
       {
-        "en": "any",
-        "as": "any"
+        "en": "no article",
+        "as": "article নালাগে"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "'any' is used in negatives and questions. The correct answer is \"any\".",
-      "as": "'any' নঞৰ্থক বাক্য আৰু প্ৰশ্নত ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"any\"।"
-    }
+      "en": "\"Times of India\" is a newspaper name, so \"the\" is used. The correct answer is \"the\".",
+      "as": "\"Times of India\" বাতৰি কাকতৰ নাম, সেয়ে \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_newspaper",
+    "_args": {
+      "focus": "Times of India",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-106",
     "q": {
-      "en": "Fill in the blank with the correct article: Would you like ___ tea?",
-      "as": "শুদ্ধ article বাছনি কৰা: Would you like ___ tea?"
+      "en": "Choose the correct article for the blank: \"I bought ___ Sentinel today.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"I bought ___ Sentinel today.\""
     },
     "options": [
       {
-        "en": "some",
-        "as": "some"
+        "en": "a",
+        "as": "a"
       },
       {
-        "en": "any",
-        "as": "any"
+        "en": "the",
+        "as": "the"
       },
       {
-        "en": "much",
-        "as": "much"
+        "en": "an",
+        "as": "an"
       },
       {
-        "en": "many",
-        "as": "many"
+        "en": "no article",
+        "as": "article নালাগে"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "'some' is used in affirmative sentences, offers and requests. The correct answer is \"some\".",
-      "as": "'some' ঘোষণাত্মক বাক্য, আগ্ৰহ আৰু অনুৰোধত ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"some\"।"
-    }
+      "en": "\"Sentinel\" is a newspaper name, so \"the\" is used. The correct answer is \"the\".",
+      "as": "\"Sentinel\" বাতৰি কাকতৰ নাম, সেয়ে \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_newspaper",
+    "_args": {
+      "focus": "Sentinel",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-107",
     "q": {
-      "en": "Fill in the blank with the correct article: He has ___ money in his pocket.",
-      "as": "শুদ্ধ article বাছনি কৰা: He has ___ money in his pocket."
+      "en": "Choose the correct article for the blank: \"He writes for ___ Telegraph.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"He writes for ___ Telegraph.\""
     },
     "options": [
       {
-        "en": "any",
-        "as": "any"
+        "en": "a",
+        "as": "a"
       },
       {
-        "en": "much",
-        "as": "much"
+        "en": "an",
+        "as": "an"
       },
       {
-        "en": "some",
-        "as": "some"
+        "en": "the",
+        "as": "the"
       },
       {
-        "en": "many",
-        "as": "many"
+        "en": "no article",
+        "as": "article নালাগে"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "'some' is used in affirmative sentences, offers and requests. The correct answer is \"some\".",
-      "as": "'some' ঘোষণাত্মক বাক্য, আগ্ৰহ আৰু অনুৰোধত ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"some\"।"
-    }
+      "en": "\"Telegraph\" is a newspaper name, so \"the\" is used. The correct answer is \"the\".",
+      "as": "\"Telegraph\" বাতৰি কাকতৰ নাম, সেয়ে \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_newspaper",
+    "_args": {
+      "focus": "Telegraph",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-108",
     "q": {
-      "en": "Fill in the blank with the correct article: There aren't ___ chairs in the room.",
-      "as": "শুদ্ধ article বাছনি কৰা: There aren't ___ chairs in the room."
+      "en": "Choose the correct article for the blank: \"___ Guardian is a British newspaper.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ Guardian is a British newspaper.\""
     },
     "options": [
       {
-        "en": "some",
-        "as": "some"
+        "en": "a",
+        "as": "a"
       },
       {
-        "en": "any",
-        "as": "any"
+        "en": "an",
+        "as": "an"
       },
       {
-        "en": "much",
-        "as": "much"
+        "en": "no article",
+        "as": "article নালাগে"
       },
       {
-        "en": "many",
-        "as": "many"
+        "en": "the",
+        "as": "the"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "'any' is used in negatives and questions. The correct answer is \"any\".",
-      "as": "'any' নঞৰ্থক বাক্য আৰু প্ৰশ্নত ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"any\"।"
-    }
+      "en": "\"Guardian\" is a newspaper name, so \"the\" is used. The correct answer is \"the\".",
+      "as": "\"Guardian\" বাতৰি কাকতৰ নাম, সেয়ে \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_newspaper",
+    "_args": {
+      "focus": "Guardian",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-109",
     "q": {
-      "en": "Fill in the blank with the correct article: Do you have ___ questions?",
-      "as": "শুদ্ধ article বাছনি কৰা: Do you have ___ questions?"
+      "en": "Choose the correct article for the blank: \"We visited ___ Taj Mahal.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"We visited ___ Taj Mahal.\""
     },
     "options": [
       {
-        "en": "some",
-        "as": "some"
+        "en": "the",
+        "as": "the"
       },
       {
-        "en": "much",
-        "as": "much"
+        "en": "a",
+        "as": "a"
       },
       {
-        "en": "many",
-        "as": "many"
+        "en": "an",
+        "as": "an"
       },
       {
-        "en": "any",
-        "as": "any"
+        "en": "no article",
+        "as": "article নালাগে"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "'any' is used in negatives and questions. The correct answer is \"any\".",
-      "as": "'any' নঞৰ্থক বাক্য আৰু প্ৰশ্নত ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"any\"।"
-    }
+      "en": "\"Taj Mahal\" is a unique landmark, so \"the\" is used. The correct answer is \"the\".",
+      "as": "\"Taj Mahal\" অনন্য কীৰ্তিচিহ্ন, সেয়ে \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_landmark",
+    "_args": {
+      "focus": "Taj Mahal",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-110",
     "q": {
-      "en": "Fill in the blank with the correct article: She gave me ___ advice.",
-      "as": "শুদ্ধ article বাছনি কৰা: She gave me ___ advice."
+      "en": "Choose the correct article for the blank: \"___ Red Fort is in Delhi.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ Red Fort is in Delhi.\""
     },
     "options": [
       {
-        "en": "some",
-        "as": "some"
+        "en": "a",
+        "as": "a"
       },
       {
-        "en": "any",
-        "as": "any"
+        "en": "the",
+        "as": "the"
       },
       {
-        "en": "much",
-        "as": "much"
+        "en": "an",
+        "as": "an"
       },
       {
-        "en": "many",
-        "as": "many"
+        "en": "no article",
+        "as": "article নালাগে"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "'some' is used in affirmative sentences, offers and requests. The correct answer is \"some\".",
-      "as": "'some' ঘোষণাত্মক বাক্য, আগ্ৰহ আৰু অনুৰোধত ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"some\"।"
-    }
+      "en": "\"Red Fort\" is a unique landmark, so \"the\" is used. The correct answer is \"the\".",
+      "as": "\"Red Fort\" অনন্য কীৰ্তিচিহ্ন, সেয়ে \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_landmark",
+    "_args": {
+      "focus": "Red Fort",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-111",
     "q": {
-      "en": "Fill in the blank with the correct article: There isn't ___ water in the pot.",
-      "as": "শুদ্ধ article বাছনি কৰা: There isn't ___ water in the pot."
+      "en": "Choose the correct article for the blank: \"They saw ___ Gateway of India.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"They saw ___ Gateway of India.\""
     },
     "options": [
       {
-        "en": "some",
-        "as": "some"
+        "en": "a",
+        "as": "a"
       },
       {
-        "en": "much",
-        "as": "much"
+        "en": "an",
+        "as": "an"
       },
       {
-        "en": "any",
-        "as": "any"
+        "en": "the",
+        "as": "the"
       },
       {
-        "en": "many",
-        "as": "many"
+        "en": "no article",
+        "as": "article নালাগে"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "'any' is used in negatives and questions. The correct answer is \"any\".",
-      "as": "'any' নঞৰ্থক বাক্য আৰু প্ৰশ্নত ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"any\"।"
-    }
+      "en": "\"Gateway of India\" is a unique landmark, so \"the\" is used. The correct answer is \"the\".",
+      "as": "\"Gateway of India\" অনন্য কীৰ্তিচিহ্ন, সেয়ে \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_landmark",
+    "_args": {
+      "focus": "Gateway of India",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-112",
     "q": {
-      "en": "Fill in the blank with the correct article: Can I have ___ salt, please?",
-      "as": "শুদ্ধ article বাছনি কৰা: Can I have ___ salt, please?"
+      "en": "Choose the correct article for the blank: \"___ Statue of Unity is very tall.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ Statue of Unity is very tall.\""
     },
     "options": [
       {
-        "en": "any",
-        "as": "any"
+        "en": "a",
+        "as": "a"
       },
       {
-        "en": "some",
-        "as": "some"
+        "en": "an",
+        "as": "an"
       },
       {
-        "en": "much",
-        "as": "much"
+        "en": "no article",
+        "as": "article নালাগে"
       },
       {
-        "en": "many",
-        "as": "many"
+        "en": "the",
+        "as": "the"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "'some' is used in affirmative sentences, offers and requests. The correct answer is \"some\".",
-      "as": "'some' ঘোষণাত্মক বাক্য, আগ্ৰহ আৰু অনুৰোধত ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"some\"।"
-    }
+      "en": "\"Statue of Unity\" is a unique landmark, so \"the\" is used. The correct answer is \"the\".",
+      "as": "\"Statue of Unity\" অনন্য কীৰ্তিচিহ্ন, সেয়ে \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_landmark",
+    "_args": {
+      "focus": "Statue of Unity",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-113",
     "q": {
-      "en": "Fill in the blank with the correct article: How ___ sugar do you need?",
-      "as": "শুদ্ধ article বাছনি কৰা: How ___ sugar do you need?"
+      "en": "Choose the correct article for the blank: \"We climbed ___ Eiffel Tower.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"We climbed ___ Eiffel Tower.\""
     },
     "options": [
       {
-        "en": "some",
-        "as": "some"
+        "en": "the",
+        "as": "the"
       },
       {
-        "en": "any",
-        "as": "any"
+        "en": "a",
+        "as": "a"
       },
       {
-        "en": "many",
-        "as": "many"
+        "en": "an",
+        "as": "an"
       },
       {
-        "en": "much",
-        "as": "much"
+        "en": "no article",
+        "as": "article নালাগে"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "'much' is used with uncountable nouns. The correct answer is \"much\".",
-      "as": "'much' অগণনীয় বিশেষ্যৰ সৈতে ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"much\"।"
-    }
+      "en": "\"Eiffel Tower\" is a unique landmark, so \"the\" is used. The correct answer is \"the\".",
+      "as": "\"Eiffel Tower\" অনন্য কীৰ্তিচিহ্ন, সেয়ে \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_landmark",
+    "_args": {
+      "focus": "Eiffel Tower",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-114",
     "q": {
-      "en": "Fill in the blank with the correct article: How ___ students are there?",
-      "as": "শুদ্ধ article বাছনি কৰা: How ___ students are there?"
+      "en": "Choose the correct article for the blank: \"___ Great Wall of China is ancient.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ Great Wall of China is ancient.\""
     },
     "options": [
       {
-        "en": "many",
-        "as": "many"
+        "en": "a",
+        "as": "a"
       },
       {
-        "en": "some",
-        "as": "some"
+        "en": "the",
+        "as": "the"
       },
       {
-        "en": "any",
-        "as": "any"
+        "en": "an",
+        "as": "an"
       },
       {
-        "en": "much",
-        "as": "much"
+        "en": "no article",
+        "as": "article নালাগে"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "'many' is used with countable plural nouns. The correct answer is \"many\".",
-      "as": "'many' গণনীয় বহুবচন বিশেষ্যৰ সৈতে ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"many\"।"
-    }
+      "en": "\"Great Wall of China\" is a unique landmark, so \"the\" is used. The correct answer is \"the\".",
+      "as": "\"Great Wall of China\" অনন্য কীৰ্তিচিহ্ন, সেয়ে \"the\" ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"the\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_landmark",
+    "_args": {
+      "focus": "Great Wall of China",
+      "answer": "the"
+    },
+    "source": "https://en.wikipedia.org/wiki/English_articles"
   },
   {
     "id": "articles-115",
     "q": {
-      "en": "Fill in the blank with the correct article: There isn't ___ time left.",
-      "as": "শুদ্ধ article বাছনি কৰা: There isn't ___ time left."
+      "en": "Choose the correct article for the blank: \"___ honesty is the best policy.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ honesty is the best policy.\""
     },
     "options": [
       {
-        "en": "some",
-        "as": "some"
+        "en": "a",
+        "as": "a"
       },
       {
-        "en": "any",
-        "as": "any"
+        "en": "an",
+        "as": "an"
       },
       {
-        "en": "much",
-        "as": "much"
+        "en": "no article",
+        "as": "article নালাগে"
       },
       {
-        "en": "many",
-        "as": "many"
+        "en": "the",
+        "as": "the"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "'much' is used with uncountable nouns. The correct answer is \"much\".",
-      "as": "'much' অগণনীয় বিশেষ্যৰ সৈতে ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"much\"।"
-    }
+      "en": "\"honesty\" is an abstract noun used in a general sense, so no article is used. The correct answer is \"no article\".",
+      "as": "\"honesty\" সাধাৰণ অৰ্থত ভাৱবাচক বিশেষ্য, সেয়ে কোনো article নালাগে। শুদ্ধ উত্তৰ \"article নালাগে\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_zero_abstract",
+    "_args": {
+      "focus": "honesty",
+      "answer": "no article"
+    },
+    "source": "https://en.wikipedia.org/wiki/Zero_article"
   },
   {
     "id": "articles-116",
     "q": {
-      "en": "Fill in the blank with the correct article: He doesn't have ___ money.",
-      "as": "শুদ্ধ article বাছনি কৰা: He doesn't have ___ money."
+      "en": "Choose the correct article for the blank: \"___ courage helps us face danger.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ courage helps us face danger.\""
     },
     "options": [
       {
-        "en": "some",
-        "as": "some"
+        "en": "a",
+        "as": "a"
       },
       {
-        "en": "much",
-        "as": "much"
+        "en": "an",
+        "as": "an"
       },
       {
-        "en": "any",
-        "as": "any"
+        "en": "the",
+        "as": "the"
       },
       {
-        "en": "many",
-        "as": "many"
+        "en": "no article",
+        "as": "article নালাগে"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "'much' is used with uncountable nouns. The correct answer is \"much\".",
-      "as": "'much' অগণনীয় বিশেষ্যৰ সৈতে ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"much\"।"
-    }
+      "en": "\"courage\" is an abstract noun used in a general sense, so no article is used. The correct answer is \"no article\".",
+      "as": "\"courage\" সাধাৰণ অৰ্থত ভাৱবাচক বিশেষ্য, সেয়ে কোনো article নালাগে। শুদ্ধ উত্তৰ \"article নালাগে\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_zero_abstract",
+    "_args": {
+      "focus": "courage",
+      "answer": "no article"
+    },
+    "source": "https://en.wikipedia.org/wiki/Zero_article"
   },
   {
     "id": "articles-117",
     "q": {
-      "en": "Fill in the blank with the correct article: There are ___ trees in the garden.",
-      "as": "শুদ্ধ article বাছনি কৰা: There are ___ trees in the garden."
+      "en": "Choose the correct article for the blank: \"___ wisdom comes with experience.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ wisdom comes with experience.\""
     },
     "options": [
       {
-        "en": "some",
-        "as": "some"
+        "en": "no article",
+        "as": "article নালাগে"
       },
       {
-        "en": "any",
-        "as": "any"
+        "en": "a",
+        "as": "a"
       },
       {
-        "en": "much",
-        "as": "much"
+        "en": "an",
+        "as": "an"
       },
       {
-        "en": "many",
-        "as": "many"
+        "en": "the",
+        "as": "the"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "'many' is used with countable plural nouns. The correct answer is \"many\".",
-      "as": "'many' গণনীয় বহুবচন বিশেষ্যৰ সৈতে ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"many\"।"
-    }
+      "en": "\"wisdom\" is an abstract noun used in a general sense, so no article is used. The correct answer is \"no article\".",
+      "as": "\"wisdom\" সাধাৰণ অৰ্থত ভাৱবাচক বিশেষ্য, সেয়ে কোনো article নালাগে। শুদ্ধ উত্তৰ \"article নালাগে\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_zero_abstract",
+    "_args": {
+      "focus": "wisdom",
+      "answer": "no article"
+    },
+    "source": "https://en.wikipedia.org/wiki/Zero_article"
   },
   {
     "id": "articles-118",
     "q": {
-      "en": "Fill in the blank with the correct article: How ___ water is left?",
-      "as": "শুদ্ধ article বাছনি কৰা: How ___ water is left?"
+      "en": "Choose the correct article for the blank: \"___ beauty is subjective.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ beauty is subjective.\""
     },
     "options": [
       {
-        "en": "much",
-        "as": "much"
+        "en": "a",
+        "as": "a"
       },
       {
-        "en": "some",
-        "as": "some"
+        "en": "no article",
+        "as": "article নালাগে"
       },
       {
-        "en": "any",
-        "as": "any"
+        "en": "an",
+        "as": "an"
       },
       {
-        "en": "many",
-        "as": "many"
+        "en": "the",
+        "as": "the"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "'much' is used with uncountable nouns. The correct answer is \"much\".",
-      "as": "'much' অগণনীয় বিশেষ্যৰ সৈতে ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"much\"।"
-    }
+      "en": "\"beauty\" is an abstract noun used in a general sense, so no article is used. The correct answer is \"no article\".",
+      "as": "\"beauty\" সাধাৰণ অৰ্থত ভাৱবাচক বিশেষ্য, সেয়ে কোনো article নালাগে। শুদ্ধ উত্তৰ \"article নালাগে\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_zero_abstract",
+    "_args": {
+      "focus": "beauty",
+      "answer": "no article"
+    },
+    "source": "https://en.wikipedia.org/wiki/Zero_article"
   },
   {
     "id": "articles-119",
     "q": {
-      "en": "Fill in the blank with the correct article: She made ___ mistakes.",
-      "as": "শুদ্ধ article বাছনি কৰা: She made ___ mistakes."
+      "en": "Choose the correct article for the blank: \"___ patience is a virtue.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ patience is a virtue.\""
     },
     "options": [
       {
-        "en": "some",
-        "as": "some"
+        "en": "a",
+        "as": "a"
       },
       {
-        "en": "any",
-        "as": "any"
+        "en": "an",
+        "as": "an"
       },
       {
-        "en": "many",
-        "as": "many"
+        "en": "no article",
+        "as": "article নালাগে"
       },
       {
-        "en": "much",
-        "as": "much"
+        "en": "the",
+        "as": "the"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "'many' is used with countable plural nouns. The correct answer is \"many\".",
-      "as": "'many' গণনীয় বহুবচন বিশেষ্যৰ সৈতে ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"many\"।"
-    }
+      "en": "\"patience\" is an abstract noun used in a general sense, so no article is used. The correct answer is \"no article\".",
+      "as": "\"patience\" সাধাৰণ অৰ্থত ভাৱবাচক বিশেষ্য, সেয়ে কোনো article নালাগে। শুদ্ধ উত্তৰ \"article নালাগে\"।"
+    },
+    "difficulty": "hard",
+    "_kind": "art_zero_abstract",
+    "_args": {
+      "focus": "patience",
+      "answer": "no article"
+    },
+    "source": "https://en.wikipedia.org/wiki/Zero_article"
   },
   {
     "id": "articles-120",
     "q": {
-      "en": "Fill in the blank with the correct article: I don't have ___ patience.",
-      "as": "শুদ্ধ article বাছনি কৰা: I don't have ___ patience."
+      "en": "Choose the correct article for the blank: \"___ kindness costs nothing.\"",
+      "as": "ৰিক্ত ঠাইৰ বাবে শুদ্ধ article বাছনি কৰা: \"___ kindness costs nothing.\""
     },
     "options": [
       {
-        "en": "some",
-        "as": "some"
+        "en": "a",
+        "as": "a"
       },
       {
-        "en": "much",
-        "as": "much"
+        "en": "an",
+        "as": "an"
       },
       {
-        "en": "any",
-        "as": "any"
+        "en": "the",
+        "as": "the"
       },
       {
-        "en": "many",
-        "as": "many"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "'much' is used with uncountable nouns. The correct answer is \"much\".",
-      "as": "'much' অগণনীয় বিশেষ্যৰ সৈতে ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"much\"।"
-    }
-  },
-  {
-    "id": "articles-121",
-    "q": {
-      "en": "Fill in the blank with the correct article: There were ___ people at the fair.",
-      "as": "শুদ্ধ article বাছনি কৰা: There were ___ people at the fair."
-    },
-    "options": [
-      {
-        "en": "some",
-        "as": "some"
-      },
-      {
-        "en": "any",
-        "as": "any"
-      },
-      {
-        "en": "much",
-        "as": "much"
-      },
-      {
-        "en": "many",
-        "as": "many"
+        "en": "no article",
+        "as": "article নালাগে"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "'many' is used with countable plural nouns. The correct answer is \"many\".",
-      "as": "'many' গণনীয় বহুবচন বিশেষ্যৰ সৈতে ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"many\"।"
-    }
-  },
-  {
-    "id": "articles-122",
-    "q": {
-      "en": "Fill in the blank with the correct article: He has ___ friends.",
-      "as": "শুদ্ধ article বাছনি কৰা: He has ___ friends."
+      "en": "\"kindness\" is an abstract noun used in a general sense, so no article is used. The correct answer is \"no article\".",
+      "as": "\"kindness\" সাধাৰণ অৰ্থত ভাৱবাচক বিশেষ্য, সেয়ে কোনো article নালাগে। শুদ্ধ উত্তৰ \"article নালাগে\"।"
     },
-    "options": [
-      {
-        "en": "many",
-        "as": "many"
-      },
-      {
-        "en": "some",
-        "as": "some"
-      },
-      {
-        "en": "any",
-        "as": "any"
-      },
-      {
-        "en": "much",
-        "as": "much"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "'many' is used with countable plural nouns. The correct answer is \"many\".",
-      "as": "'many' গণনীয় বহুবচন বিশেষ্যৰ সৈতে ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"many\"।"
-    }
-  },
-  {
-    "id": "articles-123",
-    "q": {
-      "en": "Fill in the blank with the correct article: There is too ___ noise.",
-      "as": "শুদ্ধ article বাছনি কৰা: There is too ___ noise."
+    "difficulty": "hard",
+    "_kind": "art_zero_abstract",
+    "_args": {
+      "focus": "kindness",
+      "answer": "no article"
     },
-    "options": [
-      {
-        "en": "some",
-        "as": "some"
-      },
-      {
-        "en": "any",
-        "as": "any"
-      },
-      {
-        "en": "much",
-        "as": "much"
-      },
-      {
-        "en": "many",
-        "as": "many"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "'much' is used with uncountable nouns. The correct answer is \"much\".",
-      "as": "'much' অগণনীয় বিশেষ্যৰ সৈতে ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"much\"।"
-    }
-  },
-  {
-    "id": "articles-124",
-    "q": {
-      "en": "Fill in the blank with the correct article: Too ___ cooks spoil the broth.",
-      "as": "শুদ্ধ article বাছনি কৰা: Too ___ cooks spoil the broth."
-    },
-    "options": [
-      {
-        "en": "some",
-        "as": "some"
-      },
-      {
-        "en": "many",
-        "as": "many"
-      },
-      {
-        "en": "any",
-        "as": "any"
-      },
-      {
-        "en": "much",
-        "as": "much"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "'many' is used with countable plural nouns. The correct answer is \"many\".",
-      "as": "'many' গণনীয় বহুবচন বিশেষ্যৰ সৈতে ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"many\"।"
-    }
-  },
-  {
-    "id": "articles-125",
-    "q": {
-      "en": "Fill in the blank with the correct article: How ___ furniture do you need?",
-      "as": "শুদ্ধ article বাছনি কৰা: How ___ furniture do you need?"
-    },
-    "options": [
-      {
-        "en": "some",
-        "as": "some"
-      },
-      {
-        "en": "any",
-        "as": "any"
-      },
-      {
-        "en": "many",
-        "as": "many"
-      },
-      {
-        "en": "much",
-        "as": "much"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "'much' is used with uncountable nouns. The correct answer is \"much\".",
-      "as": "'much' অগণনীয় বিশেষ্যৰ সৈতে ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"much\"।"
-    }
-  },
-  {
-    "id": "articles-126",
-    "q": {
-      "en": "Fill in the blank with the correct article: He has ___ friends, so he feels lonely.",
-      "as": "শুদ্ধ article বাছনি কৰা: He has ___ friends, so he feels lonely."
-    },
-    "options": [
-      {
-        "en": "few",
-        "as": "few"
-      },
-      {
-        "en": "a few",
-        "as": "a few"
-      },
-      {
-        "en": "little",
-        "as": "little"
-      },
-      {
-        "en": "a little",
-        "as": "a little"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "'few' means almost none with countable plural nouns. The correct answer is \"few\".",
-      "as": "'few'ৰ অৰ্থ প্ৰায় নাই আৰু ই গণনীয় বহুবচন বিশেষ্যৰ সৈতে ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"few\"।"
-    }
-  },
-  {
-    "id": "articles-127",
-    "q": {
-      "en": "Fill in the blank with the correct article: He has ___ friends, so he is happy.",
-      "as": "শুদ্ধ article বাছনি কৰা: He has ___ friends, so he is happy."
-    },
-    "options": [
-      {
-        "en": "few",
-        "as": "few"
-      },
-      {
-        "en": "little",
-        "as": "little"
-      },
-      {
-        "en": "a few",
-        "as": "a few"
-      },
-      {
-        "en": "a little",
-        "as": "a little"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "'a few' means some with countable plural nouns. The correct answer is \"a few\".",
-      "as": "'a few'ৰ অৰ্থ কিছুমান আৰু ই গণনীয় বহুবচন বিশেষ্যৰ সৈতে ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"a few\"।"
-    }
-  },
-  {
-    "id": "articles-128",
-    "q": {
-      "en": "Fill in the blank with the correct article: There is ___ water in the bottle.",
-      "as": "শুদ্ধ article বাছনি কৰা: There is ___ water in the bottle."
-    },
-    "options": [
-      {
-        "en": "few",
-        "as": "few"
-      },
-      {
-        "en": "little",
-        "as": "little"
-      },
-      {
-        "en": "a few",
-        "as": "a few"
-      },
-      {
-        "en": "a little",
-        "as": "a little"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "'little' means almost none with uncountable nouns. The correct answer is \"little\".",
-      "as": "'little'ৰ অৰ্থ প্ৰায় নাই আৰু ই অগণনীয় বিশেষ্যৰ সৈতে ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"little\"।"
-    }
-  },
-  {
-    "id": "articles-129",
-    "q": {
-      "en": "Fill in the blank with the correct article: ___ people attended the meeting.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ people attended the meeting."
-    },
-    "options": [
-      {
-        "en": "a few",
-        "as": "a few"
-      },
-      {
-        "en": "little",
-        "as": "little"
-      },
-      {
-        "en": "a little",
-        "as": "a little"
-      },
-      {
-        "en": "Few",
-        "as": "few"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "'Few' means almost none with countable plural nouns. The correct answer is \"Few\".",
-      "as": "'Few'ৰ অৰ্থ প্ৰায় নাই আৰু ই গণনীয় বহুবচন বিশেষ্যৰ সৈতে ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"few\"।"
-    }
-  },
-  {
-    "id": "articles-130",
-    "q": {
-      "en": "Fill in the blank with the correct article: ___ people attended, so the hall was almost full.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ people attended, so the hall was almost full."
-    },
-    "options": [
-      {
-        "en": "A few",
-        "as": "a few"
-      },
-      {
-        "en": "few",
-        "as": "few"
-      },
-      {
-        "en": "little",
-        "as": "little"
-      },
-      {
-        "en": "a little",
-        "as": "a little"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "'A few' means some with countable plural nouns. The correct answer is \"A few\".",
-      "as": "'A few'ৰ অৰ্থ কিছুমান আৰু ই গণনীয় বহুবচন বিশেষ্যৰ সৈতে ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"a few\"।"
-    }
-  },
-  {
-    "id": "articles-131",
-    "q": {
-      "en": "Fill in the blank with the correct article: She has ___ money, so she cannot buy it.",
-      "as": "শুদ্ধ article বাছনি কৰা: She has ___ money, so she cannot buy it."
-    },
-    "options": [
-      {
-        "en": "few",
-        "as": "few"
-      },
-      {
-        "en": "a few",
-        "as": "a few"
-      },
-      {
-        "en": "little",
-        "as": "little"
-      },
-      {
-        "en": "a little",
-        "as": "a little"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "'little' means almost none with uncountable nouns. The correct answer is \"little\".",
-      "as": "'little'ৰ অৰ্থ প্ৰায় নাই আৰু ই অগণনীয় বিশেষ্যৰ সৈতে ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"little\"।"
-    }
-  },
-  {
-    "id": "articles-132",
-    "q": {
-      "en": "Fill in the blank with the correct article: She has ___ money, so she can buy it.",
-      "as": "শুদ্ধ article বাছনি কৰা: She has ___ money, so she can buy it."
-    },
-    "options": [
-      {
-        "en": "few",
-        "as": "few"
-      },
-      {
-        "en": "a little",
-        "as": "a little"
-      },
-      {
-        "en": "a few",
-        "as": "a few"
-      },
-      {
-        "en": "little",
-        "as": "little"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "'a little' means some with uncountable nouns. The correct answer is \"a little\".",
-      "as": "'a little'ৰ অৰ্থ কিছুমান আৰু ই অগণনীয় বিশেষ্যৰ সৈতে ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"a little\"।"
-    }
-  },
-  {
-    "id": "articles-133",
-    "q": {
-      "en": "Fill in the blank with the correct article: There are ___ apples left.",
-      "as": "শুদ্ধ article বাছনি কৰা: There are ___ apples left."
-    },
-    "options": [
-      {
-        "en": "few",
-        "as": "few"
-      },
-      {
-        "en": "little",
-        "as": "little"
-      },
-      {
-        "en": "a little",
-        "as": "a little"
-      },
-      {
-        "en": "a few",
-        "as": "a few"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "'a few' means some with countable plural nouns. The correct answer is \"a few\".",
-      "as": "'a few'ৰ অৰ্থ কিছুমান আৰু ই গণনীয় বহুবচন বিশেষ্যৰ সৈতে ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"a few\"।"
-    }
-  },
-  {
-    "id": "articles-134",
-    "q": {
-      "en": "Fill in the blank with the correct article: There is ___ hope of his recovery.",
-      "as": "শুদ্ধ article বাছনি কৰা: There is ___ hope of his recovery."
-    },
-    "options": [
-      {
-        "en": "little",
-        "as": "little"
-      },
-      {
-        "en": "few",
-        "as": "few"
-      },
-      {
-        "en": "a few",
-        "as": "a few"
-      },
-      {
-        "en": "a little",
-        "as": "a little"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "'little' means almost none with uncountable nouns. The correct answer is \"little\".",
-      "as": "'little'ৰ অৰ্থ প্ৰায় নাই আৰু ই অগণনীয় বিশেষ্যৰ সৈতে ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"little\"।"
-    }
-  },
-  {
-    "id": "articles-135",
-    "q": {
-      "en": "Fill in the blank with the correct article: We had ___ difficulty in finding the house.",
-      "as": "শুদ্ধ article বাছনি কৰা: We had ___ difficulty in finding the house."
-    },
-    "options": [
-      {
-        "en": "few",
-        "as": "few"
-      },
-      {
-        "en": "a few",
-        "as": "a few"
-      },
-      {
-        "en": "a little",
-        "as": "a little"
-      },
-      {
-        "en": "little",
-        "as": "little"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "'a little' means some with uncountable nouns. The correct answer is \"a little\".",
-      "as": "'a little'ৰ অৰ্থ কিছুমান আৰু ই অগণনীয় বিশেষ্যৰ সৈতে ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"a little\"।"
-    }
-  },
-  {
-    "id": "articles-136",
-    "q": {
-      "en": "Fill in the blank with the correct article: Only ___ students passed the test.",
-      "as": "শুদ্ধ article বাছনি কৰা: Only ___ students passed the test."
-    },
-    "options": [
-      {
-        "en": "few",
-        "as": "few"
-      },
-      {
-        "en": "a few",
-        "as": "a few"
-      },
-      {
-        "en": "little",
-        "as": "little"
-      },
-      {
-        "en": "a little",
-        "as": "a little"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "'a few' means some with countable plural nouns. The correct answer is \"a few\".",
-      "as": "'a few'ৰ অৰ্থ কিছুমান আৰু ই গণনীয় বহুবচন বিশেষ্যৰ সৈতে ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"a few\"।"
-    }
-  },
-  {
-    "id": "articles-137",
-    "q": {
-      "en": "Fill in the blank with the correct article: He showed ___ interest in the subject.",
-      "as": "শুদ্ধ article বাছনি কৰা: He showed ___ interest in the subject."
-    },
-    "options": [
-      {
-        "en": "few",
-        "as": "few"
-      },
-      {
-        "en": "a few",
-        "as": "a few"
-      },
-      {
-        "en": "a little",
-        "as": "a little"
-      },
-      {
-        "en": "little",
-        "as": "little"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "'little' means almost none with uncountable nouns. The correct answer is \"little\".",
-      "as": "'little'ৰ অৰ্থ প্ৰায় নাই আৰু ই অগণনীয় বিশেষ্যৰ সৈতে ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"little\"।"
-    }
-  },
-  {
-    "id": "articles-138",
-    "q": {
-      "en": "Fill in the blank with the correct article: He showed ___ interest and asked questions.",
-      "as": "শুদ্ধ article বাছনি কৰা: He showed ___ interest and asked questions."
-    },
-    "options": [
-      {
-        "en": "a little",
-        "as": "a little"
-      },
-      {
-        "en": "few",
-        "as": "few"
-      },
-      {
-        "en": "a few",
-        "as": "a few"
-      },
-      {
-        "en": "little",
-        "as": "little"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "'a little' means some with uncountable nouns. The correct answer is \"a little\".",
-      "as": "'a little'ৰ অৰ্থ কিছুমান আৰু ই অগণনীয় বিশেষ্যৰ সৈতে ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"a little\"।"
-    }
-  },
-  {
-    "id": "articles-139",
-    "q": {
-      "en": "Fill in the blank with the correct article: There were ___ visitors today.",
-      "as": "শুদ্ধ article বাছনি কৰা: There were ___ visitors today."
-    },
-    "options": [
-      {
-        "en": "few",
-        "as": "few"
-      },
-      {
-        "en": "little",
-        "as": "little"
-      },
-      {
-        "en": "a few",
-        "as": "a few"
-      },
-      {
-        "en": "a little",
-        "as": "a little"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "'a few' means some with countable plural nouns. The correct answer is \"a few\".",
-      "as": "'a few'ৰ অৰ্থ কিছুমান আৰু ই গণনীয় বহুবচন বিশেষ্যৰ সৈতে ব্যৱহাৰ হয়। শুদ্ধ উত্তৰ \"a few\"।"
-    }
-  },
-  {
-    "id": "articles-140",
-    "q": {
-      "en": "Fill in the blank with the correct article: ___ student must bring a pen.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ student must bring a pen."
-    },
-    "options": [
-      {
-        "en": "every",
-        "as": "every"
-      },
-      {
-        "en": "Each",
-        "as": "each"
-      },
-      {
-        "en": "either",
-        "as": "either"
-      },
-      {
-        "en": "neither",
-        "as": "neither"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "'Each' is correct here: it refers to members taken individually. The correct answer is \"Each\".",
-      "as": "ইয়াত 'Each' শুদ্ধ: ই সদস্যসকলক এজন এজনকৈ সূচায়। শুদ্ধ উত্তৰ \"each\"।"
-    }
-  },
-  {
-    "id": "articles-141",
-    "q": {
-      "en": "Fill in the blank with the correct article: ___ of the boys was punished.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ of the boys was punished."
-    },
-    "options": [
-      {
-        "en": "every",
-        "as": "every"
-      },
-      {
-        "en": "either",
-        "as": "either"
-      },
-      {
-        "en": "neither",
-        "as": "neither"
-      },
-      {
-        "en": "Each",
-        "as": "each"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "'Each' is correct here: it refers to members taken individually. The correct answer is \"Each\".",
-      "as": "ইয়াত 'Each' শুদ্ধ: ই সদস্যসকলক এজন এজনকৈ সূচায়। শুদ্ধ উত্তৰ \"each\"।"
-    }
-  },
-  {
-    "id": "articles-142",
-    "q": {
-      "en": "Fill in the blank with the correct article: ___ of the two answers is correct.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ of the two answers is correct."
-    },
-    "options": [
-      {
-        "en": "Either",
-        "as": "either"
-      },
-      {
-        "en": "each",
-        "as": "each"
-      },
-      {
-        "en": "every",
-        "as": "every"
-      },
-      {
-        "en": "neither",
-        "as": "neither"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "'Either' is correct here: it refers to one of two. The correct answer is \"Either\".",
-      "as": "ইয়াত 'Either' শুদ্ধ: ই দুইৰ ভিতৰত এটা সূচায়। শুদ্ধ উত্তৰ \"either\"।"
-    }
-  },
-  {
-    "id": "articles-143",
-    "q": {
-      "en": "Fill in the blank with the correct article: ___ of the two answers is correct because both are wrong.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ of the two answers is correct because both are wrong."
-    },
-    "options": [
-      {
-        "en": "each",
-        "as": "each"
-      },
-      {
-        "en": "every",
-        "as": "every"
-      },
-      {
-        "en": "Neither",
-        "as": "neither"
-      },
-      {
-        "en": "either",
-        "as": "either"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "'Neither' is correct here: it refers to one of two. The correct answer is \"Neither\".",
-      "as": "ইয়াত 'Neither' শুদ্ধ: ই দুইৰ ভিতৰত এটা সূচায়। শুদ্ধ উত্তৰ \"neither\"।"
-    }
-  },
-  {
-    "id": "articles-144",
-    "q": {
-      "en": "Fill in the blank with the correct article: ___ road leads to the station.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ road leads to the station."
-    },
-    "options": [
-      {
-        "en": "each",
-        "as": "each"
-      },
-      {
-        "en": "Either",
-        "as": "either"
-      },
-      {
-        "en": "every",
-        "as": "every"
-      },
-      {
-        "en": "neither",
-        "as": "neither"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "'Either' is correct here: it refers to one of two. The correct answer is \"Either\".",
-      "as": "ইয়াত 'Either' শুদ্ধ: ই দুইৰ ভিতৰত এটা সূচায়। শুদ্ধ উত্তৰ \"either\"।"
-    }
-  },
-  {
-    "id": "articles-145",
-    "q": {
-      "en": "Fill in the blank with the correct article: ___ road leads to the station because both are blocked.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ road leads to the station because both are blocked."
-    },
-    "options": [
-      {
-        "en": "each",
-        "as": "each"
-      },
-      {
-        "en": "every",
-        "as": "every"
-      },
-      {
-        "en": "either",
-        "as": "either"
-      },
-      {
-        "en": "Neither",
-        "as": "neither"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "'Neither' is correct here: it refers to one of two. The correct answer is \"Neither\".",
-      "as": "ইয়াত 'Neither' শুদ্ধ: ই দুইৰ ভিতৰত এটা সূচায়। শুদ্ধ উত্তৰ \"neither\"।"
-    }
-  },
-  {
-    "id": "articles-146",
-    "q": {
-      "en": "Fill in the blank with the correct article: ___ of the girls has a book.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ of the girls has a book."
-    },
-    "options": [
-      {
-        "en": "Each",
-        "as": "each"
-      },
-      {
-        "en": "every",
-        "as": "every"
-      },
-      {
-        "en": "either",
-        "as": "either"
-      },
-      {
-        "en": "neither",
-        "as": "neither"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "'Each' is correct here: it refers to members taken individually. The correct answer is \"Each\".",
-      "as": "ইয়াত 'Each' শুদ্ধ: ই সদস্যসকলক এজন এজনকৈ সূচায়। শুদ্ধ উত্তৰ \"each\"।"
-    }
-  },
-  {
-    "id": "articles-147",
-    "q": {
-      "en": "Fill in the blank with the correct article: ___ morning he goes for a walk.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ morning he goes for a walk."
-    },
-    "options": [
-      {
-        "en": "each",
-        "as": "each"
-      },
-      {
-        "en": "either",
-        "as": "either"
-      },
-      {
-        "en": "Every",
-        "as": "every"
-      },
-      {
-        "en": "neither",
-        "as": "neither"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "'Every' is correct here: it refers to members taken individually. The correct answer is \"Every\".",
-      "as": "ইয়াত 'Every' শুদ্ধ: ই সদস্যসকলক এজন এজনকৈ সূচায়। শুদ্ধ উত্তৰ \"every\"।"
-    }
-  },
-  {
-    "id": "articles-148",
-    "q": {
-      "en": "Fill in the blank with the correct article: ___ of us has a role to play.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ of us has a role to play."
-    },
-    "options": [
-      {
-        "en": "every",
-        "as": "every"
-      },
-      {
-        "en": "either",
-        "as": "either"
-      },
-      {
-        "en": "neither",
-        "as": "neither"
-      },
-      {
-        "en": "Each",
-        "as": "each"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "'Each' is correct here: it refers to members taken individually. The correct answer is \"Each\".",
-      "as": "ইয়াত 'Each' শুদ্ধ: ই সদস্যসকলক এজন এজনকৈ সূচায়। শুদ্ধ উত্তৰ \"each\"।"
-    }
-  },
-  {
-    "id": "articles-149",
-    "q": {
-      "en": "Fill in the blank with the correct article: ___ of the twins is tall because both are short.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ of the twins is tall because both are short."
-    },
-    "options": [
-      {
-        "en": "Neither",
-        "as": "neither"
-      },
-      {
-        "en": "each",
-        "as": "each"
-      },
-      {
-        "en": "every",
-        "as": "every"
-      },
-      {
-        "en": "either",
-        "as": "either"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "'Neither' is correct here: it refers to one of two. The correct answer is \"Neither\".",
-      "as": "ইয়াত 'Neither' শুদ্ধ: ই দুইৰ ভিতৰত এটা সূচায়। শুদ্ধ উত্তৰ \"neither\"।"
-    }
-  },
-  {
-    "id": "articles-150",
-    "q": {
-      "en": "Fill in the blank with the correct article: ___ student was given a certificate.",
-      "as": "শুদ্ধ article বাছনি কৰা: ___ student was given a certificate."
-    },
-    "options": [
-      {
-        "en": "each",
-        "as": "each"
-      },
-      {
-        "en": "either",
-        "as": "either"
-      },
-      {
-        "en": "Every",
-        "as": "every"
-      },
-      {
-        "en": "neither",
-        "as": "neither"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "'Every' is correct here: it refers to members taken individually. The correct answer is \"Every\".",
-      "as": "ইয়াত 'Every' শুদ্ধ: ই সদস্যসকলক এজন এজনকৈ সূচায়। শুদ্ধ উত্তৰ \"every\"।"
-    }
+    "source": "https://en.wikipedia.org/wiki/Zero_article"
   }
 ]

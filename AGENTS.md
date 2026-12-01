@@ -5603,6 +5603,11 @@ every question bank, not as a one-time task:
 
 This applies to every subject, every exam, every batch and every future edit.
 
+> **Owner reminder, 1 December 2026.** Repeated for the General English batch:
+> every answer and every explanation must be correct, and each item must be
+> checked Wikipedia-first. Regeneration is never accepted without re-running
+> the verifier and the source-URL check.
+
 ## Session record — Assam Geography six 200-question child banks (29 Nov 2026)
 
 - Built the six Assam Geography children under
@@ -6364,3 +6369,60 @@ all **19 Elementary Mathematics topics** in the combo book at 120 items each.
 - Study notes inserted from the older ADRE Grade III pages and relabelled.
   Word counts (EN/AS): algebra-data-interpretation 2456/1870,
   area-perimeter-2d 1954/1440, surface-area-volume-3d 1986/1333.
+
+## Session record — Assam Police Combo, General English first four grammar topics (1 Dec 2026)
+
+The owner asked for the next batch. Elementary Mathematics was complete, so
+the book moved to its next section, General English. The first four grammar
+leaves were rebuilt at hard level with 120 bilingual items each (480 total,
+20 question types x 6 items per topic).
+
+- Topics: `parts-of-speech`, `articles`, `tenses`, `subject-verb-agreement`
+  under `data/exams/assam-police-combo/general-english/grammar/`.
+- Coverage:
+  - Parts of speech: noun (person/place/thing or idea), personal, possessive
+    and reflexive pronoun, action, linking and auxiliary verb, quality,
+    quantity and demonstrative adjective, manner, time and place adverb,
+    place and time preposition, coordinating and subordinating conjunction,
+    interjection.
+  - Articles: vowel and consonant sounds, silent h, unique nouns,
+    superlatives, rivers and ranges, countries and states, meals, languages,
+    musical instruments, professions, ordinals, exclamations, abbreviations,
+    fixed time phrases, `the` + adjective, geographical features, newspapers,
+    landmarks and abstract nouns.
+  - Tenses: present simple, present continuous, present perfect, present
+    perfect continuous, past simple, past continuous, past perfect, past
+    perfect continuous, future simple, future continuous, future perfect,
+    future perfect continuous, all three conditionals, future time clauses,
+    stative verbs, present and past passive, and reported speech.
+  - Subject-verb agreement: singular, plural, `and`, `or/nor`, `either/neither
+    of`, `each/every one of`, indefinite pronouns, collective nouns, `news`
+    and subject names, pair nouns, `there`, `one of`, distances and amounts,
+    relative clauses, gerunds, titles, fractions, `the majority of`,
+    `a number of` and `the number of`.
+- New tools: `tools/combo_english_bank.py`, four generators
+  (`gen-combo-pos-hard.py`, `gen-combo-articles-hard.py`,
+  `gen-combo-tenses-hard.py`, `gen-combo-sva-hard.py`), renderer
+  `tools/render-english-hard.py`, verifier `tools/verify-combo-english-hard.py`
+  and sidecars `tools/verification/combo-english-<leaf>.json`.
+- Correctness gate:
+  - 480/480 keys match the sidecar; 480/480 have four distinct options in
+    both languages.
+  - 480/480 English and Assamese explanations print the correct option.
+  - Key spread is 30/30/30/30 in every bank.
+  - 0 exact duplicate stems inside a bank and 0 against the whole `data/`
+    tree. Twenty-four SVA stems that collided with ADRE/DHS banks were
+    rewritten with fuller sentence context.
+  - 41 unique Wikipedia source URLs. Two dead URLs were replaced
+    (`Subject-verb_agreement`, `Adverbial_clause`); all 41 now return HTTP 200.
+  - Grammar review fixed ambiguous conditional distractors, the `just now`
+    present-perfect item, and the Assamese `no article` explanation.
+- Pages: each of the eight EN/AS pages has exactly 120 `qa-item` blocks and
+  120 practice-question metadata. Renderer re-run reports drift 0.
+- Study notes inserted from the older ADRE Grade III pages and relabelled.
+  Word counts (EN/AS): parts-of-speech 1815/1360, articles 1679/1395,
+  tenses 1621/1312, subject-verb-agreement 1627/1318.
+- Counts: `data/counts.json` regenerated (`examsTotal=78,613`,
+  `topicsTotal=981`); hero updated to **107,341+ questions / 981 topics /
+  21 PDFs**. Sitemap unchanged at 3,224 URLs; SEO audit thin 0, missing
+  canonical/JSON-LD 0, duplicate titles/H1/descriptions 0.
