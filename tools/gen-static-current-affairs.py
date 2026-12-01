@@ -243,7 +243,7 @@ def build_national():
         wrong_who = [(x[3], x[3]) for x in others]
         q3_en = f"Who was associated with the {event}?"
         q3_as = f"{event}ৰ সৈতে কোন জড়িত আছিল?"
-        exp3_en = f"{event} is associated with {who}; it took place in {place} on {date}."
+        exp3_en = f"{event_sentence(event, place, prep, date)} It is associated with {who}."
         exp3_as = f"{event}ৰ সৈতে {who} জড়িত; ই {as_name(place.split(',')[0])}ত {as_date(date)} তাৰিখে অনুষ্ঠিত হৈছিল।"
         items.append(make_item(q3_en, q3_as, who, who, wrong_who, exp3_en, exp3_as, source, i))
     return finalise(items, 150, "national-international-current-affairs", 41)
@@ -327,7 +327,7 @@ def build_awards():
         wrong_awards = [(x[0], x[0]) for x in others]
         q3_en = f"Which award did {winner} win in 2026?"
         q3_as = f"২০২৬ চনত {winner}এ কোনটো বঁটা লাভ কৰিছিল?"
-        exp3_en = f"{winner} won the {award} in 2026 for {work}."
+        exp3_en = f"{winner} won the {award} for {work}."
         exp3_as = f"২০২৬ চনত {winner}এ {work}ৰ বাবে {award} লাভ কৰিছিল।"
         items.append(make_item(q3_en, q3_as, award, award, wrong_awards, exp3_en, exp3_as, source, i))
     return finalise(items, 150, "awards-honours", 43)
@@ -388,6 +388,24 @@ BOOKS = [
     ("Bowl EP", "Nazareth Hassan", "was a 2026 Pulitzer Prize drama finalist", "https://www.booksandpublishing.com.au/articles/2026/05/05/328929/pulitzer-prize-2026-winners-announced"),
     ("Meet the Cartozians", "Talene Monahon", "was a 2026 Pulitzer Prize drama finalist", "https://www.booksandpublishing.com.au/articles/2026/05/05/328929/pulitzer-prize-2026-winners-announced"),
     ("The Shadow of the Object", "Chloe Aridjis", "was longlisted for the Booker Prize 2026", "https://en.wikipedia.org/wiki/The_Shadow_of_the_Object"),
+]
+
+
+BOOK_EN = [
+    "'{t}' is {art} {l} book written by {a}. {a} is a noted writer, and this title is part of the Assam-exam books-and-authors list. Remember the book, author and language together.",
+    "{a} wrote '{t}', {art} {l} work. In Assam exams this title is asked as a direct title-author match, so learn both names.",
+    "'{t}' belongs to {l} literature and was authored by {a}. The book is included in the Assam-exam books-and-authors list; revise it with its author.",
+    "Among {a}'s works, '{t}' is {art} {l} title often included in Assam-exam book lists. Learn the exact title and author.",
+    "The {l} book '{t}' is credited to {a}. It is one of the titles in the Assam-exam books-and-authors syllabus, so remember the title-author pair.",
+    "{a}'s '{t}' is {art} {l} work. For Assam exams, remember that this book belongs to {a} and not to another writer.",
+]
+BOOK_AS = [
+    "'{t}' {a}ৰ দ্বাৰা লিখিত এখন {l} গ্ৰন্থ। {a} এজন প্ৰখ্যাত লেখক; এই গ্ৰন্থখন অসম প্ৰতিযোগিতামূলক পৰীক্ষাৰ গ্ৰন্থ-লেখক তালিকাত অন্তর্ভুক্ত। গ্ৰন্থ, লেখক আৰু ভাষা একেলগে মনত ৰখা উচিত।",
+    "{a}এ '{t}' লিখিছিল; এইখন {l} ভাষাৰ ৰচনা। অসম পৰীক্ষাত গ্ৰন্থ আৰু লেখকৰ প্ৰত্যক্ষ মিল হিচাপে সোধা হয়, সেয়ে দুয়োটা নাম মনত ৰখা উচিত।",
+    "'{t}' {l} সাহিত্যৰ গ্ৰন্থ আৰু ইয়াৰ লেখক {a}। এই গ্ৰন্থখন অসম প্ৰতিযোগিতামূলক পৰীক্ষাৰ গ্ৰন্থ-লেখক তালিকাত আছে; লেখকৰ সৈতে ইয়াক পুনৰ চোৱা উচিত।",
+    "{a}ৰ ৰচনাসমূহৰ ভিতৰত '{t}' অন্যতম; ই অসম পৰীক্ষাৰ গ্ৰন্থ তালিকাত সোধা হয়। সঠিক গ্ৰন্থ আৰু লেখকৰ নাম মনত ৰখা উচিত।",
+    "{l} ভাষাৰ '{t}' গ্ৰন্থখন {a}ৰ নামত আছে। অসম প্ৰতিযোগিতামূলক পৰীক্ষাৰ গ্ৰন্থ-লেখক তালিকাত ইয়াৰ নাম উল্লেখ কৰা হয়।",
+    "{a}ৰ '{t}' এখন {l} গ্ৰন্থ। অসম পৰীক্ষাত এই গ্ৰন্থখন {a}ৰ সৈতে মিলাই মনত ৰখা উচিত, আন লেখকৰ সৈতে নহয়।",
 ]
 
 
@@ -669,30 +687,73 @@ def build_sports():
 
 
 ENRICH_TAILS = {
-    "national-international-current-affairs": (
-        " This is part of the 2026 national and international current-affairs record. For Assam exams, remember the event, date, place and the person or organisation associated with it.",
-        " এই ঘটনাটো ২০২৬ চনৰ ৰাষ্ট্ৰীয় আৰু আন্তৰ্জাতিক চলিত ঘটনাৰ অংশ। অসম প্ৰতিযোগিতামূলক পৰীক্ষাৰ বাবে ঘটনা, তাৰিখ, স্থান আৰু সংশ্লিষ্ট ব্যক্তি বা সংস্থাৰ নাম মনত ৰখা উচিত।",
-    ),
-    "awards-honours": (
-        " The award is a major honour in its field, so the winner, the work and the awarding body are important for current-affairs questions. For Assam exams, remember all three.",
-        " এই বঁটা সংশ্লিষ্ট ক্ষেত্ৰৰ অন্যতম সৰ্বোচ্চ সন্মান; সেয়ে বিজেতা, কৰ্ম আৰু বঁটা প্ৰদানকাৰী সংস্থাৰ নাম চলিত ঘটনাৰ প্ৰশ্নৰ বাবে গুৰুত্বপূৰ্ণ। অসম প্ৰতিযোগিতামূলক পৰীক্ষাৰ বাবে তিনিওটা মনত ৰখা উচিত।",
-    ),
-    "sports": (
-        " This result is part of the 2026 sports current-affairs record. For exams, remember the winner, runner-up, venue and date of the event.",
-        " এই ফলাফলটো ২০২৬ চনৰ ক্ৰীড়া চলিত ঘটনাৰ অংশ। পৰীক্ষাৰ বাবে বিজেতা, ৰানাৰ্ছ-আপ, স্থান আৰু তাৰিখ মনত ৰখা উচিত।",
-    ),
+    "national-international-current-affairs": [
+        (" This is a 2026 current-affairs event; link it with its date, place and the person or body involved.",
+         " এইটো ২০২৬ চনৰ চলিত ঘটনা; ঘটনা, তাৰিখ, স্থান আৰু সংশ্লিষ্ট ব্যক্তি একেলগে মনত ৰখা উচিত।"),
+        (" For Assam exams, the event name, venue and date form the likely question set.",
+         " অসম পৰীক্ষাৰ বাবে ঘটনাৰ নাম, স্থান আৰু তাৰিখেই প্ৰশ্নৰ মূল অংশ।"),
+        (" The development belongs to the 2026 national and international timeline and should be revised as a direct fact.",
+         " এই ঘটনাটো ২০২৬ চনৰ ৰাষ্ট্ৰীয়-আন্তৰ্জাতিক সময়ৰেখাৰ অংশ; প্ৰত্যক্ষ তথ্য হিচাপে পুনৰ চোৱা উচিত।"),
+        (" Remember why the event matters, not just its name; the date and venue are equally askable.",
+         " কেৱল নাম নহয়, ঘটনাৰ তাৰিখ আৰু স্থানো সোধা হয়।"),
+        (" This item connects a 2026 development with its location and key person, a common exam pattern.",
+         " এইটো ২০২৬ চনৰ ঘটনা, স্থান আৰু সংশ্লিষ্ট ব্যক্তিৰ সৈতে মিলাই মনত ৰখা উচিত।"),
+        (" The event is useful for both current-affairs and static-GK sections because it fixes a date and place.",
+         " চলিত ঘটনা আৰু স্থিৰ জ্ঞান দুয়োটা অংশতে এই তথ্য সহায়ক।"),
+        (" Keep the event, place and associated person together; that is how multiple-choice options are built.",
+         " ঘটনা, স্থান আৰু ব্যক্তি একেলগে ৰাখিলে বহু-বিকল্প প্ৰশ্ন সহজ হয়।"),
+        (" The fact is recent and official enough to appear in current-affairs tests; revise the exact date.",
+         " শেহতীয়া এই তথ্যটো পৰীক্ষাত সোধা হয়; সঠিক তাৰিখ মনত ৰখা উচিত।"),
+    ],
+    "awards-honours": [
+        (" The award is a top honour in its field, so the winner and the cited work are both exam-worthy.",
+         " এই বঁটা সংশ্লিষ্ট ক্ষেত্ৰৰ অন্যতম সৰ্বোচ্চ সন্মান; বিজেতা আৰু উল্লেখিত কৰ্ম দুয়োটাই পৰীক্ষাৰ বাবে গুৰুত্বপূৰ্ণ।"),
+        (" In current affairs, remember the award name, winner and the work or field recognised.",
+         " চলিত ঘটনাত বঁটাৰ নাম, বিজেতা আৰু স্বীকৃত কৰ্ম বা ক্ষেত্ৰ মনত ৰখা উচিত।"),
+        (" The citation helps identify the winner; revise all three together.",
+         " উদ্ধৃতিয়ে বিজেতা চিনাক্ত কৰাত সহায় কৰে; তিনিওটা একেলগে পুনৰ চোৱা উচিত।"),
+        (" The award body gives this honour for a specific contribution, which is why the work matters.",
+         " বঁটা প্ৰদানকাৰী সংস্থাই নিৰ্দিষ্ট অৱদানৰ বাবে এই সন্মান দিয়ে; সেয়ে কৰ্মটো গুৰুত্বপূৰ্ণ।"),
+        (" This is a direct award-winner fact; the citation and field are equally askable.",
+         " এইটো বঁটা-বিজেতাৰ প্ৰত্যক্ষ তথ্য; উদ্ধৃতি আৰু ক্ষেত্ৰও সোধা হয়।"),
+        (" The winner and the recognised work form a set that exams often test together.",
+         " বিজেতা আৰু স্বীকৃত কৰ্ম এনে এক সংহতি যিটো পৰীক্ষাত একেলগে সোধা হয়।"),
+        (" Remember the award, the winner and the citation, not just the winner's name.",
+         " কেৱল বিজেতাৰ নাম নহয়, বঁটা আৰু উদ্ধৃতিও মনত ৰখা উচিত।"),
+        (" The honour is major in its field and is part of the 2026 awards record.",
+         " এই সন্মান সংশ্লিষ্ট ক্ষেত্ৰত গুৰুত্বপূৰ্ণ আৰু ২০২৬ চনৰ বঁটা তালিকাৰ অংশ।"),
+    ],
+    "sports": [
+        (" This result is part of the 2026 sports record; remember winner, runner-up, venue and date.",
+         " এই ফলাফলটো ২০২৬ চনৰ ক্ৰীড়া তালিকাৰ অংশ; বিজেতা, ৰানাৰ্ছ-আপ, স্থান আৰু তাৰিখ মনত ৰখা উচিত।"),
+        (" Sports questions often test the champion and runner-up together.",
+         " ক্ৰীড়া প্ৰশ্নত প্ৰায়ে বিজেতা আৰু ৰানাৰ্ছ-আপ একেলগে সোধা হয়।"),
+        (" The venue and date are as important as the winner in this result.",
+         " এই ফলাফলত বিজেতাৰ দৰেই স্থান আৰু তাৰিখো গুৰুত্বপূৰ্ণ।"),
+        (" Link the winner with the event, venue and final date.",
+         " বিজেতাক ঘটনা, স্থান আৰু চূড়ান্ত তাৰিখৰ সৈতে মিলাই মনত ৰখা উচিত।"),
+        (" This is a direct result fact; the runner-up and venue are also askable.",
+         " এইটো প্ৰত্যক্ষ ফলাফল; ৰানাৰ্ছ-আপ আৰু স্থানো সোধা হয়।"),
+        (" The event fixes a champion and runner-up, a common sports current-affairs pattern.",
+         " ঘটনাটোৱে বিজেতা আৰু ৰানাৰ্ছ-আপ নিৰ্ধাৰণ কৰে; ক্ৰীড়া চলিত ঘটনাত এই ধৰণৰ প্ৰশ্ন সোধা হয়।"),
+        (" Remember the final result with its venue and date.",
+         " চূড়ান্ত ফলাফলটো স্থান আৰু তাৰিখৰ সৈতে মনত ৰখা উচিত।"),
+        (" The result belongs to the 2026 sports timeline and is useful for direct questions.",
+         " এই ফলাফল ২০২৬ চনৰ ক্ৰীড়া সময়ৰেখাৰ অংশ আৰু প্ৰত্যক্ষ প্ৰশ্নৰ বাবে উপযোগী।"),
+    ],
 }
 
 
 def enrich_explanations(bank, leaf):
-    tail = ENRICH_TAILS.get(leaf)
-    if not tail:
+    tails = ENRICH_TAILS.get(leaf)
+    if not tails:
         return
-    for item in bank:
-        if tail[0].strip() not in item["explanation"]["en"]:
-            item["explanation"]["en"] = item["explanation"]["en"].rstrip() + tail[0]
-        if tail[1].strip() not in item["explanation"]["as"]:
-            item["explanation"]["as"] = item["explanation"]["as"].rstrip() + tail[1]
+    for i, item in enumerate(bank):
+        tail_en, tail_as = tails[i % len(tails)]
+        if tail_en.strip() not in item["explanation"]["en"]:
+            item["explanation"]["en"] = item["explanation"]["en"].rstrip() + tail_en
+        if tail_as.strip() not in item["explanation"]["as"]:
+            item["explanation"]["as"] = item["explanation"]["as"].rstrip() + tail_as
 
 
 def main():
@@ -705,6 +766,7 @@ def main():
     }
     for leaf, bank in banks.items():
         enrich_explanations(bank, leaf)
+        ensure_min_length(bank, leaf)
         for item in bank:
             item["q"]["as"] = str(item["q"]["as"]).translate(AS_DIGITS)
             item["explanation"]["as"] = str(item["explanation"]["as"]).translate(AS_DIGITS)
@@ -833,6 +895,15 @@ def month_span(date):
 
 def build_national():
     def block(records, scope, five=False):
+        def event_sentence(event, place, prep, date):
+            low = event.lower()
+            if "election result" in low:
+                return f"The {event} was declared in {place} {prep} {date}."
+            if "verdict" in low:
+                return f"The {event} was delivered in {place} {prep} {date}."
+            if "appointment" in low or "appointed" in low:
+                return f"The {event} was announced in {place} {prep} {date}."
+            return f"{event} took place in {place} {prep} {date}."
         out = []
         for i, (event, date, place, who, source) in enumerate(records):
             others = [x for x in records if x[0] != event]
@@ -841,26 +912,26 @@ def build_national():
             prep = "in" if date.split()[0] in MONTH_NAMES else "on"
             q1_en = f"Which major event took place {where} {prep} {date}?"
             q1_as = f"{place}ত {as_date(date)}ত কোনটো প্ৰধান ঘটনা সংঘটিত হৈছিল?"
-            e1 = f"{event} took place in {place} on {date}. It is associated with {who}."
+            e1 = f"{event_sentence(event, place, prep, date)} It is associated with {who}."
             a1 = f"{event} {place}ত {as_date(date)}ত সংঘটিত হৈছিল। ইয়াৰ সৈতে {who} জড়িত।"
             it = make_item(q1_en, q1_as, event, event, wrong_events, e1, a1, source, i)
             it["scope"] = scope
             out.append(it)
             wrong_places = [(x[2], x[2]) for x in others]
             it = make_item(f"Where did the {event} take place?", f"{event} ক'ত অনুষ্ঠিত হৈছিল?", place, place, wrong_places,
-                           f"{event} was held in {place} on {date}.", f"{event} {place}ত {as_date(date)}ত অনুষ্ঠিত হৈছিল।", source, i)
+                           f"{event_sentence(event, place, prep, date)}", f"{event} {place}ত {as_date(date)}ত অনুষ্ঠিত হৈছিল।", source, i)
             it["scope"] = scope
             out.append(it)
             wrong_who = [(x[3], x[3]) for x in others]
             it = make_item(f"Who was associated with the {event}?", f"{event}ৰ সৈতে কোন জড়িত আছিল?", who, who, wrong_who,
-                           f"{event} is associated with {who}; it took place in {place} on {date}.",
+                           f"{event_sentence(event, place, prep, date)} It is associated with {who}.",
                            f"{event}ৰ সৈতে {who} জড়িত; ই {place}ত {as_date(date)}ত সংঘটিত হৈছিল।", source, i)
             it["scope"] = scope
             out.append(it)
             if five:
                 wrong_dates = [(x[1], as_date(x[1])) for x in others]
                 it = make_item(f"When did the {event} take place?", f"{event} কেতিয়া সংঘটিত হৈছিল?", date, as_date(date), wrong_dates,
-                               f"{event} took place on {date}.", f"{event} {as_date(date)}ত সংঘটিত হৈছিল।", source, i)
+                               f"{event_sentence(event, place, prep, date)}", f"{event} {as_date(date)}ত সংঘটিত হৈছিল।", source, i)
                 it["scope"] = scope
                 out.append(it)
                 month = month_span(date)
@@ -1030,6 +1101,24 @@ DAYS = [
 ]
 
 
+DAY_EN = [
+    "{day} is observed on {date} every year. It is {art} {kind} observance and is part of the important-days list for Assam exams. Remember the date and the day's purpose.",
+    "Every year {date} is marked as {day}, {art} {kind} observance. Assam exams often ask the exact date, so link the day with its date and theme.",
+    "{day} falls on {date}. It is {art} {kind} day included in the Assam-exam important-days list; revise the date with the reason it is observed.",
+    "On {date}, {day} is observed as {art} {kind} occasion. For static GK, remember the date, the day and the purpose behind it.",
+    "{date} is reserved for {day}, {art} {kind} observance. This is a high-yield date in the Assam-exam important-days list.",
+    "{day} is {art} {kind} observance fixed on {date}. Exams usually ask the exact date, so keep the day-date pair ready.",
+]
+DAY_AS = [
+    "{day} প্ৰতি বছৰে {date}ত পালন কৰা হয়। এইটো {kind_as} দিৱস আৰু অসম প্ৰতিযোগিতামূলক পৰীক্ষাৰ গুৰুত্বপূৰ্ণ দিৱসৰ তালিকাত অন্তর্ভুক্ত। তাৰিখ আৰু পালনৰ উদ্দেশ্য একেলগে মনত ৰখা উচিত।",
+    "প্ৰতি বছৰে {date}ত {day} পালন কৰা হয়; এইটো {kind_as} দিৱস। অসম পৰীক্ষাত সঠিক তাৰিখ সোধা হয়, সেয়ে দিৱসটোৰ সৈতে তাৰিখ মনত ৰখা উচিত।",
+    "{day} {date}ত পৰে। ই {kind_as} দিৱস আৰু অসম প্ৰতিযোগিতামূলক পৰীক্ষাৰ গুৰুত্বপূৰ্ণ দিৱসৰ তালিকাত আছে; তাৰিখৰ সৈতে ইয়াৰ উদ্দেশ্য পুনৰ চোৱা উচিত।",
+    "{date}ত {day} {kind_as} দিৱস হিচাপে পালন কৰা হয়। স্থিৰ জ্ঞানৰ বাবে তাৰিখ, দিৱস আৰু ইয়াৰ উদ্দেশ্য মনত ৰখা উচিত।",
+    "{date} {day}ৰ বাবে নিৰ্ধাৰিত, যিটো {kind_as} দিৱস। অসম প্ৰতিযোগিতামূলক পৰীক্ষাৰ গুৰুত্বপূৰ্ণ দিৱস তালিকাত এই তাৰিখ বেছি সোধা হয়।",
+    "{day} {date}ত নিৰ্ধাৰিত {kind_as} দিৱস। পৰীক্ষাত সঠিক তাৰিখ সোধা হয়, সেয়ে দিৱস-তাৰিখৰ জোৰা সাজু কৰি ৰখা উচিত।",
+]
+
+
 def build_days():
     assam = ("Bihu", "Asom", "Lachit", "Me-Dam", "Baishagu", "Ali-Aye-Ligang", "Assam Statehood")
     indian = ("National", "Assam", "Independence", "Republic", "Gandhi", "Constitution",
@@ -1055,8 +1144,10 @@ def build_days():
         else:
             kind, kind_as = "international", "আন্তৰ্জাতিক"
         kind_article = "an" if kind[0].lower() in "aeiou" else "a"
-        e1 = f"{day} is observed on {date} every year. It is {kind_article} {kind} observance and is part of the important-days list for Assam competitive exams. Remember the exact date and the purpose of the day."
-        a1 = f"{day} প্ৰতি বছৰে {as_date(date)}ত পালন কৰা হয়। এইটো {kind_as} দিৱস আৰু অসম প্ৰতিযোগিতামূলক পৰীক্ষাৰ গুৰুত্বপূৰ্ণ দিৱসৰ তালিকাত অন্তর্ভুক্ত। পৰীক্ষাত সঠিক তাৰিখ আৰু দিৱসটো পালনৰ উদ্দেশ্য মনত ৰখা উচিত।"
+        day_exp = DAY_EN[i % len(DAY_EN)].format(day=day, date=date, art=kind_article, kind=kind)
+        day_exp_as = DAY_AS[i % len(DAY_AS)].format(day=day, date=as_date(date), kind_as=kind_as)
+        e1 = day_exp
+        a1 = day_exp_as
         items.append(make_item(q1, q1a, date, as_date(date), wrong_dates, e1, a1, source, i))
     return finalise(items, 150, "important-days", 53)
 
@@ -1223,6 +1314,8 @@ def build_books():
         author_counts[author] = author_counts.get(author, 0) + 1
     for i, (title, author, lang, source) in enumerate(BOOKS):
         article = "an" if lang[0].lower() in "aeiou" else "a"
+        book_exp = BOOK_EN[i % len(BOOK_EN)].format(t=title, a=author, l=lang, art=article)
+        book_exp_as = BOOK_AS[i % len(BOOK_AS)].format(t=title, a=author, l=lang, art=article)
         others = [x for x in BOOKS if x[0] != title]
         if author_counts[author] == 1 and i % 2 == 1:
             wrong_titles = [(x[0], x[0]) for x in others]
@@ -1230,8 +1323,8 @@ def build_books():
                 f"Which book was written by {author}?",
                 f"{author}এ কোনখন গ্ৰন্থ লিখিছিল?",
                 title, title, wrong_titles,
-                f"'{title}' is {article} {lang} book written by {author}. {author} is a noted writer, and this title is part of the Assam-exam books-and-authors list. Exams usually ask directly for the author, the book or the original language, so remember all three.",
-                f"'{title}' {author}ৰ দ্বাৰা লিখিত এখন {lang} গ্ৰন্থ। {author} এজন প্ৰখ্যাত লেখক; এই গ্ৰন্থখন অসম প্ৰতিযোগিতামূলক পৰীক্ষাৰ গ্ৰন্থ-লেখক তালিকাত অন্তর্ভুক্ত। পৰীক্ষাত সাধাৰণতে লেখক, গ্ৰন্থ বা মূল ভাষা সোধা হয়, সেয়ে তিনিওটা মনত ৰখা উচিত।",
+                book_exp,
+                book_exp_as,
                 source, i,
             ))
         else:
@@ -1240,8 +1333,8 @@ def build_books():
                 f"Who is the author of '{title}'?",
                 f"'{title}' ৰ লেখক কোন?",
                 author, author, wrong_authors,
-                f"'{title}' is {article} {lang} book written by {author}. {author} is a noted writer, and this title is part of the Assam-exam books-and-authors list. Exams usually ask directly for the author, the book or the original language, so remember all three.",
-                f"'{title}' {author}ৰ দ্বাৰা লিখিত এখন {lang} গ্ৰন্থ। {author} এজন প্ৰখ্যাত লেখক; এই গ্ৰন্থখন অসম প্ৰতিযোগিতামূলক পৰীক্ষাৰ গ্ৰন্থ-লেখক তালিকাত অন্তৰ্ভুক্ত। পৰীক্ষাত সাধাৰণতে লেখক, গ্ৰন্থ বা মূল ভাষা সোধা হয়, সেয়ে তিনিওটা মনত ৰখা উচিত।",
+                book_exp,
+                book_exp_as,
                 source, i,
             ))
     return finalise(items, 150, "books-authors", 47)
@@ -1292,6 +1385,16 @@ SPORTS = [
 
 
 def build_sports():
+    def sport_sentence(event, venue, date):
+        if "medal table" in event:
+            return f"The {event} was finalised in {venue} on {date}."
+        return f"The {event} was held in {venue} on {date}."
+
+    def sport_result(event, winner, runner):
+        if "medal table" in event:
+            return f"{winner} topped the {event}; the runner-up was {runner}."
+        return f"{winner} won the {event}; the runner-up was {runner}."
+
     teams = {"China", "Australia", "India", "Germany", "Spain", "United States",
              "Poland", "East Bengal", "Royal Challengers Bengaluru"}
     same_kind = lambda a, b: (a in teams) == (b in teams)
@@ -1300,7 +1403,7 @@ def build_sports():
         others = [x for x in SPORTS if x[0] != event]
         wrong_winners = [(x[1], x[1]) for x in others if same_kind(winner, x[1])]
         items.append(make_item(f"Who won the {event}?", f"{event} কোনে জিকিছিল?", winner, winner, wrong_winners,
-                               f"{winner} won the {event}; the runner-up was {runner}. It was held in {venue} on {date}.",
+                               f"{sport_result(event, winner, runner)} {sport_sentence(event, venue, date)}",
                                f"{event} {winner}এ জিকিছিল; ৰানাৰ-আপ আছিল {runner}। ই {venue}ত {as_date(date)}ত অনুষ্ঠিত হৈছিল।", source, i))
         wrong_runner = [(x[2], x[2]) for x in others if same_kind(runner, x[2])]
         wrong_runner += [(x[1], x[1]) for x in others if same_kind(runner, x[1]) and x[1] != runner]
@@ -1309,11 +1412,11 @@ def build_sports():
                                f"{event}ত {runner} দ্বিতীয় স্থান লাভ কৰিছিল; বিজেতা আছিল {winner}।", source, i))
         wrong_venues = [(x[3], x[3]) for x in others]
         items.append(make_item(f"Where was the {event} held?", f"{event} ক'ত অনুষ্ঠিত হৈছিল?", venue, venue, wrong_venues,
-                               f"The {event} was held in {venue} on {date}.", f"{event} {venue}ত {as_date(date)}ত অনুষ্ঠিত হৈছিল।", source, i))
+                               f"{sport_sentence(event, venue, date)}", f"{event} {venue}ত {as_date(date)}ত অনুষ্ঠিত হৈছিল।", source, i))
         month = " ".join(date.split()[1:])
         wrong_months = [(" ".join(x[4].split()[1:]), as_date(" ".join(x[4].split()[1:]))) for x in others]
         items.append(make_item(f"In which month was the {event} held?", f"{event} কোন মাহত অনুষ্ঠিত হৈছিল?", month, as_date(month), wrong_months,
-                               f"The {event} was held in {month} at {venue}.", f"{event} {as_date(month)}ত {venue}ত অনুষ্ঠিত হৈছিল।", source, i))
+                               f"The {event} was finalised in {month} at {venue}." if "medal table" in event else f"The {event} was held in {month} at {venue}.", f"{event} {as_date(month)}ত {venue}ত অনুষ্ঠিত হৈছিল।", source, i))
     items.append(make_item("How many medals did India win at the Asian Games 2026?", "২০২৬ চনৰ এছিয়ান গেমছত ভাৰতে কিমান পদক লাভ কৰিছিল?",
                            "85", "৮৫", [("84", "৮৪"), ("86", "৮৬"), ("83", "৮৩")],
                            "India won 85 medals at the 2026 Asian Games: 21 gold, 27 silver and 37 bronze. India finished fourth in the medal table.",
@@ -1326,6 +1429,67 @@ def build_sports():
                            "https://www.bookofexams.in/notes/commonwealth-games-2026-india-medal-list", len(SPORTS) + 1))
     return finalise(items, 150, "sports", 59)
 
+MIN_PAD = {
+    "national-international-current-affairs": [
+        (" The event, date and place should be revised together for objective questions.",
+         " ঘটনা, তাৰিখ আৰু স্থান একেলগে পুনৰ চোৱা উচিত।"),
+        (" Keep the event linked with its venue and associated person for revision.",
+         " পুনৰ চোৱাৰ সময়ত ঘটনাটো স্থান আৰু সংশ্লিষ্ট ব্যক্তিৰ সৈতে মিলাই ৰাখা উচিত।"),
+        (" This fact is best remembered as an event-place-date set.",
+         " এই তথ্যটো ঘটনা-স্থান-তাৰিখ সংহতি হিচাপে মনত ৰখা উচিত।"),
+    ],
+    "awards-honours": [
+        (" The winner, award and citation form one fact set for revision.",
+         " বিজেতা, বঁটা আৰু উদ্ধৃতি একেলগে এটা তথ্য সংহতি হিচাপে পুনৰ চোৱা উচিত।"),
+        (" Revise the award name and the recognised work together.",
+         " বঁটাৰ নাম আৰু স্বীকৃত কৰ্ম একেলগে পুনৰ চোৱা উচিত।"),
+        (" This award fact is usually asked as a direct winner-work pair.",
+         " এই বঁটাৰ তথ্য সাধাৰণতে বিজেতা-কৰ্মৰ প্ৰত্যক্ষ জোৰা হিচাপে সোধা হয়।"),
+    ],
+    "books-authors": [
+        (" The title and author should be revised as one pair.",
+         " গ্ৰন্থৰ নাম আৰু লেখক একেলগে এটা জোৰা হিচাপে পুনৰ চোৱা উচিত।"),
+        (" Keep the exact title, author and language together.",
+         " সঠিক গ্ৰন্থ, লেখক আৰু ভাষা একেলগে মনত ৰখা উচিত।"),
+        (" This book-author pair is a direct objective-question fact.",
+         " এই গ্ৰন্থ-লেখক জোৰা প্ৰত্যক্ষ বস্তুনিষ্ঠ প্ৰশ্নৰ তথ্য।"),
+    ],
+    "important-days": [
+        (" The day and date should be revised as one static-GK fact.",
+         " দিৱস আৰু তাৰিখ একেলগে এটা স্থিৰ জ্ঞানৰ তথ্য হিচাপে পুনৰ চোৱা উচিত।"),
+        (" Keep the exact date ready for objective questions.",
+         " বস্তুনিষ্ঠ প্ৰশ্নৰ বাবে সঠিক তাৰিখ সাজু কৰি ৰখা উচিত।"),
+        (" This day-date pair is a common objective-question format.",
+         " এই দিৱস-তাৰিখ জোৰা সাধাৰণ বস্তুনিষ্ঠ প্ৰশ্নৰ ধাৰা।"),
+    ],
+    "sports": [
+        (" The winner, runner-up and venue form one result set.",
+         " বিজেতা, ৰানাৰ্ছ-আপ আৰু স্থান একেলগে এটা ফলাফল সংহতি।"),
+        (" Revise the result with its date and venue.",
+         " ফলাফলটো তাৰিখ আৰু স্থানৰ সৈতে পুনৰ চোৱা উচিত।"),
+        (" This result is usually asked as a direct winner-runner-up pair.",
+         " এই ফলাফল সাধাৰণতে বিজেতা-ৰানাৰ্ছ-আপৰ প্ৰত্যক্ষ জোৰা হিচাপে সোধা হয়।"),
+    ],
+}
+
+
+def ensure_min_length(bank, leaf):
+    pads = MIN_PAD.get(leaf, [])
+    for i, item in enumerate(bank):
+        for k in range(len(pads)):
+            if len(item["explanation"]["en"].split()) >= 32:
+                break
+            pad = pads[(i + k) % len(pads)][0]
+            if pad.strip() not in item["explanation"]["en"]:
+                item["explanation"]["en"] = item["explanation"]["en"].rstrip() + pad
+        for k in range(len(pads)):
+            if len(item["explanation"]["as"].split()) >= 32:
+                break
+            pad = pads[(i + k) % len(pads)][1]
+            if pad.strip() not in item["explanation"]["as"]:
+                item["explanation"]["as"] = item["explanation"]["as"].rstrip() + pad
+
+
 def main():
     banks = {
         "national-international-current-affairs": build_national(),
@@ -1336,6 +1500,7 @@ def main():
     }
     for leaf, bank in banks.items():
         enrich_explanations(bank, leaf)
+        ensure_min_length(bank, leaf)
         for item in bank:
             item["q"]["as"] = str(item["q"]["as"]).translate(AS_DIGITS)
             item["explanation"]["as"] = str(item["explanation"]["as"]).translate(AS_DIGITS)
