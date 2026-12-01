@@ -5976,3 +5976,42 @@ audit → all 255 source URLs HTTP 200 + answer-token check → `render-combo-qa
 `build-question-counts.js`. Results: 300 items, audit `OK`, render drift `0`,
 sitemap 3,028 URLs in sync, key spread `38/38/37/37` in each bank. Notes:
 `tools/verification/assam-police-combo-world-geography.md`.
+
+## Session record — 29 Nov 2026 full sitemap / SEO / technical audit
+
+Ran a whole-site health check and fixed every hard issue found:
+
+- **Sitemap completeness**: 18 indexable logical-reasoning topic pages
+  (`pattern-completion`, `counting-figures`, `figure-analogy`,
+  `figure-classification`, `figure-series`, `cubes-dice`, `clock-calendar`,
+  `word-formation-dictionary`, and their siblings) were absent from
+  `sitemap.xml`. `tools/sync-sitemap-alts.js` added them; the sitemap now has
+  **3,046 URLs and 3,046 indexable pages**, with **0 missing twins** and
+  **0 alternate-hreflang drift**.
+- **Assamese hreflang bug**: 106 `/as/` pages had the `en` and `as` alternates
+  reversed (the `en` URL pointed at the Assamese page and `x-default` pointed
+  at `/as/`). All 3,256 pages now pass a canonical + hreflang consistency
+  check against their URL.
+- **World Geography copy**: the three English section pages still carried the
+  old Indian Geography subtitle (`ভাৰতীয় ভূগোল আৰু অৰ্থনীতি` / `প্ৰধান নদী,
+  পৰ্বত আৰু শস্য`) and the Assamese hub's back-link still pointed at
+  `general-awareness-gk-current-affairs`. Both fixed. The two leaf titles were
+  shortened to fit the 60-character title limit.
+- **Thin pages**: the World Geography hub, the three Assam History / Geography
+  / Polity & Economy section hubs in both languages, and the Assamese
+  `disclaimer` and `submit` pages were under 300 words. Added section-specific
+  study guidance; the audit now reports **0 thin pages**.
+- **Title and description cleanup**: shortened 56 titles over 60 characters
+  (mock-test sets, old Assam leaf pages), rewrote the stale "sample question"
+  meta descriptions, removed duplicated titles between the old
+  `exams/assam-police/...` and `exams/assam-police-combo/...` books, and fixed
+  the `শুधৰণী` Devanagari typo on the Assamese submit page.
+
+Verification gate: `seo-audit.js --as` → `sync-sitemap-alts.js --check` →
+`scan-404.js` → JSON-LD parse → hreflang/canonical audit. Results: 0 missing
+H1/description/canonical/JSON-LD, 0 thin pages, 0 titles over 60, 0
+descriptions over 160, 0 duplicate titles/descriptions, 0 sitemap drift, 0
+broken internal links (274,588 checked). Live check: all **3,046 sitemap URLs
+returned HTTP 200**. The only audit flags left are 26 deliberately short
+Assamese titles and 52 EN/AS twin pages that share an H1 by design; neither is
+a defect.
