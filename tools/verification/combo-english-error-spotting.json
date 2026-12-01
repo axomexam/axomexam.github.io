@@ -1,0 +1,1206 @@
+{
+ "leaf": "error-spotting",
+ "target": 120,
+ "items": [
+  {
+   "id": "error-spotting-001",
+   "kind": "err_sva",
+   "args": {
+    "error": "do",
+    "correction": "does"
+   },
+   "expected_en": "do",
+   "expected_as": "do"
+  },
+  {
+   "id": "error-spotting-002",
+   "kind": "err_sva",
+   "args": {
+    "error": "is",
+    "correction": "are"
+   },
+   "expected_en": "is",
+   "expected_as": "is"
+  },
+  {
+   "id": "error-spotting-003",
+   "kind": "err_sva",
+   "args": {
+    "error": "have",
+    "correction": "has"
+   },
+   "expected_en": "have",
+   "expected_as": "have"
+  },
+  {
+   "id": "error-spotting-004",
+   "kind": "err_sva",
+   "args": {
+    "error": "bark",
+    "correction": "barks"
+   },
+   "expected_en": "bark",
+   "expected_as": "bark"
+  },
+  {
+   "id": "error-spotting-005",
+   "kind": "err_sva",
+   "args": {
+    "error": "was",
+    "correction": "were"
+   },
+   "expected_en": "was",
+   "expected_as": "was"
+  },
+  {
+   "id": "error-spotting-006",
+   "kind": "err_sva",
+   "args": {
+    "error": "goes",
+    "correction": "go"
+   },
+   "expected_en": "goes",
+   "expected_as": "goes"
+  },
+  {
+   "id": "error-spotting-007",
+   "kind": "err_article",
+   "args": {
+    "error": "a",
+    "correction": "an"
+   },
+   "expected_en": "a",
+   "expected_as": "a"
+  },
+  {
+   "id": "error-spotting-008",
+   "kind": "err_article",
+   "args": {
+    "error": "a",
+    "correction": "an"
+   },
+   "expected_en": "a",
+   "expected_as": "a"
+  },
+  {
+   "id": "error-spotting-009",
+   "kind": "err_article",
+   "args": {
+    "error": "east",
+    "correction": "the east"
+   },
+   "expected_en": "east",
+   "expected_as": "east"
+  },
+  {
+   "id": "error-spotting-010",
+   "kind": "err_article",
+   "args": {
+    "error": "best",
+    "correction": "the best"
+   },
+   "expected_en": "best",
+   "expected_as": "best"
+  },
+  {
+   "id": "error-spotting-011",
+   "kind": "err_article",
+   "args": {
+    "error": "a bus",
+    "correction": "bus"
+   },
+   "expected_en": "a bus",
+   "expected_as": "a bus"
+  },
+  {
+   "id": "error-spotting-012",
+   "kind": "err_article",
+   "args": {
+    "error": "highest",
+    "correction": "the highest"
+   },
+   "expected_en": "highest",
+   "expected_as": "highest"
+  },
+  {
+   "id": "error-spotting-013",
+   "kind": "err_preposition",
+   "args": {
+    "error": "in",
+    "correction": "at"
+   },
+   "expected_en": "in",
+   "expected_as": "in"
+  },
+  {
+   "id": "error-spotting-014",
+   "kind": "err_preposition",
+   "args": {
+    "error": "on",
+    "correction": "in"
+   },
+   "expected_en": "on",
+   "expected_as": "on"
+  },
+  {
+   "id": "error-spotting-015",
+   "kind": "err_preposition",
+   "args": {
+    "error": "about",
+    "correction": ""
+   },
+   "expected_en": "about",
+   "expected_as": "about"
+  },
+  {
+   "id": "error-spotting-016",
+   "kind": "err_preposition",
+   "args": {
+    "error": "with",
+    "correction": "to"
+   },
+   "expected_en": "with",
+   "expected_as": "with"
+  },
+  {
+   "id": "error-spotting-017",
+   "kind": "err_preposition",
+   "args": {
+    "error": "on to go",
+    "correction": "on going"
+   },
+   "expected_en": "on to go",
+   "expected_as": "on to go"
+  },
+  {
+   "id": "error-spotting-018",
+   "kind": "err_preposition",
+   "args": {
+    "error": "on",
+    "correction": "at"
+   },
+   "expected_en": "on",
+   "expected_as": "on"
+  },
+  {
+   "id": "error-spotting-019",
+   "kind": "err_tense",
+   "args": {
+    "error": "go",
+    "correction": "went"
+   },
+   "expected_en": "go",
+   "expected_as": "go"
+  },
+  {
+   "id": "error-spotting-020",
+   "kind": "err_tense",
+   "args": {
+    "error": "went",
+    "correction": "gone"
+   },
+   "expected_en": "went",
+   "expected_as": "went"
+  },
+  {
+   "id": "error-spotting-021",
+   "kind": "err_tense",
+   "args": {
+    "error": "are",
+    "correction": "were"
+   },
+   "expected_en": "are",
+   "expected_as": "are"
+  },
+  {
+   "id": "error-spotting-022",
+   "kind": "err_tense",
+   "args": {
+    "error": "will call",
+    "correction": "called"
+   },
+   "expected_en": "will call",
+   "expected_as": "will call"
+  },
+  {
+   "id": "error-spotting-023",
+   "kind": "err_tense",
+   "args": {
+    "error": "finish",
+    "correction": "finished"
+   },
+   "expected_en": "finish",
+   "expected_as": "finish"
+  },
+  {
+   "id": "error-spotting-024",
+   "kind": "err_tense",
+   "args": {
+    "error": "is knowing",
+    "correction": "knows"
+   },
+   "expected_en": "is knowing",
+   "expected_as": "is knowing"
+  },
+  {
+   "id": "error-spotting-025",
+   "kind": "err_pronoun",
+   "args": {
+    "error": "Me",
+    "correction": "I"
+   },
+   "expected_en": "Me",
+   "expected_as": "Me"
+  },
+  {
+   "id": "error-spotting-026",
+   "kind": "err_pronoun",
+   "args": {
+    "error": "your's",
+    "correction": "yours"
+   },
+   "expected_en": "your's",
+   "expected_as": "your's"
+  },
+  {
+   "id": "error-spotting-027",
+   "kind": "err_pronoun",
+   "args": {
+    "error": "I",
+    "correction": "me"
+   },
+   "expected_en": "I",
+   "expected_as": "I"
+  },
+  {
+   "id": "error-spotting-028",
+   "kind": "err_pronoun",
+   "args": {
+    "error": "it's",
+    "correction": "its"
+   },
+   "expected_en": "it's",
+   "expected_as": "it's"
+  },
+  {
+   "id": "error-spotting-029",
+   "kind": "err_pronoun",
+   "args": {
+    "error": "I",
+    "correction": "me"
+   },
+   "expected_en": "I",
+   "expected_as": "I"
+  },
+  {
+   "id": "error-spotting-030",
+   "kind": "err_pronoun",
+   "args": {
+    "error": "themself",
+    "correction": "themselves"
+   },
+   "expected_en": "themself",
+   "expected_as": "themself"
+  },
+  {
+   "id": "error-spotting-031",
+   "kind": "err_adjective_adverb",
+   "args": {
+    "error": "beautiful",
+    "correction": "beautifully"
+   },
+   "expected_en": "beautiful",
+   "expected_as": "beautiful"
+  },
+  {
+   "id": "error-spotting-032",
+   "kind": "err_adjective_adverb",
+   "args": {
+    "error": "quick",
+    "correction": "quickly"
+   },
+   "expected_en": "quick",
+   "expected_as": "quick"
+  },
+  {
+   "id": "error-spotting-033",
+   "kind": "err_adjective_adverb",
+   "args": {
+    "error": "beautifully",
+    "correction": "beautiful"
+   },
+   "expected_en": "beautifully",
+   "expected_as": "beautifully"
+  },
+  {
+   "id": "error-spotting-034",
+   "kind": "err_adjective_adverb",
+   "args": {
+    "error": "soft",
+    "correction": "softly"
+   },
+   "expected_en": "soft",
+   "expected_as": "soft"
+  },
+  {
+   "id": "error-spotting-035",
+   "kind": "err_adjective_adverb",
+   "args": {
+    "error": "careful",
+    "correction": "carefully"
+   },
+   "expected_en": "careful",
+   "expected_as": "careful"
+  },
+  {
+   "id": "error-spotting-036",
+   "kind": "err_adjective_adverb",
+   "args": {
+    "error": "sweetly",
+    "correction": "sweet"
+   },
+   "expected_en": "sweetly",
+   "expected_as": "sweetly"
+  },
+  {
+   "id": "error-spotting-037",
+   "kind": "err_comparative",
+   "args": {
+    "error": "more taller",
+    "correction": "taller"
+   },
+   "expected_en": "more taller",
+   "expected_as": "more taller"
+  },
+  {
+   "id": "error-spotting-038",
+   "kind": "err_comparative",
+   "args": {
+    "error": "most best",
+    "correction": "best"
+   },
+   "expected_en": "most best",
+   "expected_as": "most best"
+  },
+  {
+   "id": "error-spotting-039",
+   "kind": "err_comparative",
+   "args": {
+    "error": "than",
+    "correction": "to"
+   },
+   "expected_en": "than",
+   "expected_as": "than"
+  },
+  {
+   "id": "error-spotting-040",
+   "kind": "err_comparative",
+   "args": {
+    "error": "then",
+    "correction": "than"
+   },
+   "expected_en": "then",
+   "expected_as": "then"
+  },
+  {
+   "id": "error-spotting-041",
+   "kind": "err_comparative",
+   "args": {
+    "error": "cleverest",
+    "correction": "cleverer"
+   },
+   "expected_en": "cleverest",
+   "expected_as": "cleverest"
+  },
+  {
+   "id": "error-spotting-042",
+   "kind": "err_comparative",
+   "args": {
+    "error": "more big",
+    "correction": "bigger"
+   },
+   "expected_en": "more big",
+   "expected_as": "more big"
+  },
+  {
+   "id": "error-spotting-043",
+   "kind": "err_countable",
+   "args": {
+    "error": "much",
+    "correction": "many"
+   },
+   "expected_en": "much",
+   "expected_as": "much"
+  },
+  {
+   "id": "error-spotting-044",
+   "kind": "err_countable",
+   "args": {
+    "error": "less",
+    "correction": "fewer"
+   },
+   "expected_en": "less",
+   "expected_as": "less"
+  },
+  {
+   "id": "error-spotting-045",
+   "kind": "err_countable",
+   "args": {
+    "error": "many",
+    "correction": "much"
+   },
+   "expected_en": "many",
+   "expected_as": "many"
+  },
+  {
+   "id": "error-spotting-046",
+   "kind": "err_countable",
+   "args": {
+    "error": "a few",
+    "correction": "a little"
+   },
+   "expected_en": "a few",
+   "expected_as": "a few"
+  },
+  {
+   "id": "error-spotting-047",
+   "kind": "err_countable",
+   "args": {
+    "error": "much",
+    "correction": "many"
+   },
+   "expected_en": "much",
+   "expected_as": "much"
+  },
+  {
+   "id": "error-spotting-048",
+   "kind": "err_countable",
+   "args": {
+    "error": "fewer",
+    "correction": "less"
+   },
+   "expected_en": "fewer",
+   "expected_as": "fewer"
+  },
+  {
+   "id": "error-spotting-049",
+   "kind": "err_conjunction",
+   "args": {
+    "error": "but",
+    "correction": ""
+   },
+   "expected_en": "but",
+   "expected_as": "but"
+  },
+  {
+   "id": "error-spotting-050",
+   "kind": "err_conjunction",
+   "args": {
+    "error": "so",
+    "correction": ""
+   },
+   "expected_en": "so",
+   "expected_as": "so"
+  },
+  {
+   "id": "error-spotting-051",
+   "kind": "err_conjunction",
+   "args": {
+    "error": "is",
+    "correction": "are"
+   },
+   "expected_en": "is",
+   "expected_as": "is"
+  },
+  {
+   "id": "error-spotting-052",
+   "kind": "err_conjunction",
+   "args": {
+    "error": "and",
+    "correction": "but"
+   },
+   "expected_en": "and",
+   "expected_as": "and"
+  },
+  {
+   "id": "error-spotting-053",
+   "kind": "err_conjunction",
+   "args": {
+    "error": "so",
+    "correction": "but"
+   },
+   "expected_en": "so",
+   "expected_as": "so"
+  },
+  {
+   "id": "error-spotting-054",
+   "kind": "err_conjunction",
+   "args": {
+    "error": "do not",
+    "correction": ""
+   },
+   "expected_en": "do not",
+   "expected_as": "do not"
+  },
+  {
+   "id": "error-spotting-055",
+   "kind": "err_double_negative",
+   "args": {
+    "error": "nothing",
+    "correction": "anything"
+   },
+   "expected_en": "nothing",
+   "expected_as": "nothing"
+  },
+  {
+   "id": "error-spotting-056",
+   "kind": "err_double_negative",
+   "args": {
+    "error": "nowhere",
+    "correction": "anywhere"
+   },
+   "expected_en": "nowhere",
+   "expected_as": "nowhere"
+  },
+  {
+   "id": "error-spotting-057",
+   "kind": "err_double_negative",
+   "args": {
+    "error": "nothing",
+    "correction": "anything"
+   },
+   "expected_en": "nothing",
+   "expected_as": "nothing"
+  },
+  {
+   "id": "error-spotting-058",
+   "kind": "err_double_negative",
+   "args": {
+    "error": "can't hardly",
+    "correction": "can hardly"
+   },
+   "expected_en": "can't hardly",
+   "expected_as": "can't hardly"
+  },
+  {
+   "id": "error-spotting-059",
+   "kind": "err_double_negative",
+   "args": {
+    "error": "did not come",
+    "correction": "came"
+   },
+   "expected_en": "did not come",
+   "expected_as": "did not come"
+  },
+  {
+   "id": "error-spotting-060",
+   "kind": "err_double_negative",
+   "args": {
+    "error": "nobody",
+    "correction": "anybody"
+   },
+   "expected_en": "nobody",
+   "expected_as": "nobody"
+  },
+  {
+   "id": "error-spotting-061",
+   "kind": "err_modal",
+   "args": {
+    "error": "to",
+    "correction": ""
+   },
+   "expected_en": "to",
+   "expected_as": "to"
+  },
+  {
+   "id": "error-spotting-062",
+   "kind": "err_modal",
+   "args": {
+    "error": "to",
+    "correction": ""
+   },
+   "expected_en": "to",
+   "expected_as": "to"
+  },
+  {
+   "id": "error-spotting-063",
+   "kind": "err_modal",
+   "args": {
+    "error": "to",
+    "correction": ""
+   },
+   "expected_en": "to",
+   "expected_as": "to"
+  },
+  {
+   "id": "error-spotting-064",
+   "kind": "err_modal",
+   "args": {
+    "error": "can able",
+    "correction": "am able"
+   },
+   "expected_en": "can able",
+   "expected_as": "can able"
+  },
+  {
+   "id": "error-spotting-065",
+   "kind": "err_modal",
+   "args": {
+    "error": "goes",
+    "correction": "go"
+   },
+   "expected_en": "goes",
+   "expected_as": "goes"
+  },
+  {
+   "id": "error-spotting-066",
+   "kind": "err_modal",
+   "args": {
+    "error": "to",
+    "correction": ""
+   },
+   "expected_en": "to",
+   "expected_as": "to"
+  },
+  {
+   "id": "error-spotting-067",
+   "kind": "err_infinitive_gerund",
+   "args": {
+    "error": "to read",
+    "correction": "reading"
+   },
+   "expected_en": "to read",
+   "expected_as": "to read"
+  },
+  {
+   "id": "error-spotting-068",
+   "kind": "err_infinitive_gerund",
+   "args": {
+    "error": "going",
+    "correction": "to go"
+   },
+   "expected_en": "going",
+   "expected_as": "going"
+  },
+  {
+   "id": "error-spotting-069",
+   "kind": "err_infinitive_gerund",
+   "args": {
+    "error": "going",
+    "correction": "to go"
+   },
+   "expected_en": "going",
+   "expected_as": "going"
+  },
+  {
+   "id": "error-spotting-070",
+   "kind": "err_infinitive_gerund",
+   "args": {
+    "error": "meet",
+    "correction": "meeting"
+   },
+   "expected_en": "meet",
+   "expected_as": "meet"
+  },
+  {
+   "id": "error-spotting-071",
+   "kind": "err_infinitive_gerund",
+   "args": {
+    "error": "walk",
+    "correction": "walking"
+   },
+   "expected_en": "walk",
+   "expected_as": "walk"
+  },
+  {
+   "id": "error-spotting-072",
+   "kind": "err_infinitive_gerund",
+   "args": {
+    "error": "to answer",
+    "correction": "answering"
+   },
+   "expected_en": "to answer",
+   "expected_as": "to answer"
+  },
+  {
+   "id": "error-spotting-073",
+   "kind": "err_reporting",
+   "args": {
+    "error": "is",
+    "correction": "was"
+   },
+   "expected_en": "is",
+   "expected_as": "is"
+  },
+  {
+   "id": "error-spotting-074",
+   "kind": "err_reporting",
+   "args": {
+    "error": "said",
+    "correction": "told"
+   },
+   "expected_en": "said",
+   "expected_as": "said"
+  },
+  {
+   "id": "error-spotting-075",
+   "kind": "err_reporting",
+   "args": {
+    "error": "that",
+    "correction": ""
+   },
+   "expected_en": "that",
+   "expected_as": "that"
+  },
+  {
+   "id": "error-spotting-076",
+   "kind": "err_reporting",
+   "args": {
+    "error": "will",
+    "correction": "would"
+   },
+   "expected_en": "will",
+   "expected_as": "will"
+  },
+  {
+   "id": "error-spotting-077",
+   "kind": "err_reporting",
+   "args": {
+    "error": "are",
+    "correction": "were"
+   },
+   "expected_en": "are",
+   "expected_as": "are"
+  },
+  {
+   "id": "error-spotting-078",
+   "kind": "err_reporting",
+   "args": {
+    "error": "told",
+    "correction": "said"
+   },
+   "expected_en": "told",
+   "expected_as": "told"
+  },
+  {
+   "id": "error-spotting-079",
+   "kind": "err_passive",
+   "args": {
+    "error": "wrote",
+    "correction": "written"
+   },
+   "expected_en": "wrote",
+   "expected_as": "wrote"
+  },
+  {
+   "id": "error-spotting-080",
+   "kind": "err_passive",
+   "args": {
+    "error": "clean",
+    "correction": "cleaned"
+   },
+   "expected_en": "clean",
+   "expected_as": "clean"
+  },
+  {
+   "id": "error-spotting-081",
+   "kind": "err_passive",
+   "args": {
+    "error": "were",
+    "correction": "was"
+   },
+   "expected_en": "were",
+   "expected_as": "were"
+  },
+  {
+   "id": "error-spotting-082",
+   "kind": "err_passive",
+   "args": {
+    "error": "being",
+    "correction": "been"
+   },
+   "expected_en": "being",
+   "expected_as": "being"
+  },
+  {
+   "id": "error-spotting-083",
+   "kind": "err_passive",
+   "args": {
+    "error": "repair",
+    "correction": "repaired"
+   },
+   "expected_en": "repair",
+   "expected_as": "repair"
+  },
+  {
+   "id": "error-spotting-084",
+   "kind": "err_passive",
+   "args": {
+    "error": "speak",
+    "correction": "spoken"
+   },
+   "expected_en": "speak",
+   "expected_as": "speak"
+  },
+  {
+   "id": "error-spotting-085",
+   "kind": "err_question_order",
+   "args": {
+    "error": "he is",
+    "correction": "is he"
+   },
+   "expected_en": "he is",
+   "expected_as": "he is"
+  },
+  {
+   "id": "error-spotting-086",
+   "kind": "err_question_order",
+   "args": {
+    "error": "you will",
+    "correction": "will you"
+   },
+   "expected_en": "you will",
+   "expected_as": "you will"
+  },
+  {
+   "id": "error-spotting-087",
+   "kind": "err_question_order",
+   "args": {
+    "error": "this book costs",
+    "correction": "does this book cost"
+   },
+   "expected_en": "this book costs",
+   "expected_as": "this book costs"
+  },
+  {
+   "id": "error-spotting-088",
+   "kind": "err_question_order",
+   "args": {
+    "error": "you are",
+    "correction": "are you"
+   },
+   "expected_en": "you are",
+   "expected_as": "you are"
+  },
+  {
+   "id": "error-spotting-089",
+   "kind": "err_question_order",
+   "args": {
+    "error": "she does",
+    "correction": "does she"
+   },
+   "expected_en": "she does",
+   "expected_as": "she does"
+  },
+  {
+   "id": "error-spotting-090",
+   "kind": "err_question_order",
+   "args": {
+    "error": "you met",
+    "correction": "did you meet"
+   },
+   "expected_en": "you met",
+   "expected_as": "you met"
+  },
+  {
+   "id": "error-spotting-091",
+   "kind": "err_conditional",
+   "args": {
+    "error": "will rain",
+    "correction": "rains"
+   },
+   "expected_en": "will rain",
+   "expected_as": "will rain"
+  },
+  {
+   "id": "error-spotting-092",
+   "kind": "err_conditional",
+   "args": {
+    "error": "would study",
+    "correction": "studied"
+   },
+   "expected_en": "would study",
+   "expected_as": "would study"
+  },
+  {
+   "id": "error-spotting-093",
+   "kind": "err_conditional",
+   "args": {
+    "error": "will pass",
+    "correction": "would have passed"
+   },
+   "expected_en": "will pass",
+   "expected_as": "will pass"
+  },
+  {
+   "id": "error-spotting-094",
+   "kind": "err_conditional",
+   "args": {
+    "error": "was",
+    "correction": "were"
+   },
+   "expected_en": "was",
+   "expected_as": "was"
+  },
+  {
+   "id": "error-spotting-095",
+   "kind": "err_conditional",
+   "args": {
+    "error": "will work",
+    "correction": "work"
+   },
+   "expected_en": "will work",
+   "expected_as": "will work"
+  },
+  {
+   "id": "error-spotting-096",
+   "kind": "err_conditional",
+   "args": {
+    "error": "would pass",
+    "correction": "will pass"
+   },
+   "expected_en": "would pass",
+   "expected_as": "would pass"
+  },
+  {
+   "id": "error-spotting-097",
+   "kind": "err_redundancy",
+   "args": {
+    "error": "returned back",
+    "correction": "returned"
+   },
+   "expected_en": "returned back",
+   "expected_as": "returned back"
+  },
+  {
+   "id": "error-spotting-098",
+   "kind": "err_redundancy",
+   "args": {
+    "error": "again",
+    "correction": ""
+   },
+   "expected_en": "again",
+   "expected_as": "again"
+  },
+  {
+   "id": "error-spotting-099",
+   "kind": "err_redundancy",
+   "args": {
+    "error": "because",
+    "correction": "that"
+   },
+   "expected_en": "because",
+   "expected_as": "because"
+  },
+  {
+   "id": "error-spotting-100",
+   "kind": "err_redundancy",
+   "args": {
+    "error": "about",
+    "correction": ""
+   },
+   "expected_en": "about",
+   "expected_as": "about"
+  },
+  {
+   "id": "error-spotting-101",
+   "kind": "err_redundancy",
+   "args": {
+    "error": "more wiser",
+    "correction": "wiser"
+   },
+   "expected_en": "more wiser",
+   "expected_as": "more wiser"
+  },
+  {
+   "id": "error-spotting-102",
+   "kind": "err_redundancy",
+   "args": {
+    "error": "into",
+    "correction": ""
+   },
+   "expected_en": "into",
+   "expected_as": "into"
+  },
+  {
+   "id": "error-spotting-103",
+   "kind": "err_spelling",
+   "args": {
+    "error": "inteligent",
+    "correction": "intelligent"
+   },
+   "expected_en": "inteligent",
+   "expected_as": "inteligent"
+  },
+  {
+   "id": "error-spotting-104",
+   "kind": "err_spelling",
+   "args": {
+    "error": "latter",
+    "correction": "letter"
+   },
+   "expected_en": "latter",
+   "expected_as": "latter"
+  },
+  {
+   "id": "error-spotting-105",
+   "kind": "err_spelling",
+   "args": {
+    "error": "whether",
+    "correction": "weather"
+   },
+   "expected_en": "whether",
+   "expected_as": "whether"
+  },
+  {
+   "id": "error-spotting-106",
+   "kind": "err_spelling",
+   "args": {
+    "error": "beautifull",
+    "correction": "beautiful"
+   },
+   "expected_en": "beautifull",
+   "expected_as": "beautifull"
+  },
+  {
+   "id": "error-spotting-107",
+   "kind": "err_spelling",
+   "args": {
+    "error": "difinition",
+    "correction": "definition"
+   },
+   "expected_en": "difinition",
+   "expected_as": "difinition"
+  },
+  {
+   "id": "error-spotting-108",
+   "kind": "err_spelling",
+   "args": {
+    "error": "freind",
+    "correction": "friend"
+   },
+   "expected_en": "freind",
+   "expected_as": "freind"
+  },
+  {
+   "id": "error-spotting-109",
+   "kind": "err_word_choice",
+   "args": {
+    "error": "effect",
+    "correction": "affect"
+   },
+   "expected_en": "effect",
+   "expected_as": "effect"
+  },
+  {
+   "id": "error-spotting-110",
+   "kind": "err_word_choice",
+   "args": {
+    "error": "lie",
+    "correction": "lay"
+   },
+   "expected_en": "lie",
+   "expected_as": "lie"
+  },
+  {
+   "id": "error-spotting-111",
+   "kind": "err_word_choice",
+   "args": {
+    "error": "principal",
+    "correction": "principle"
+   },
+   "expected_en": "principal",
+   "expected_as": "principal"
+  },
+  {
+   "id": "error-spotting-112",
+   "kind": "err_word_choice",
+   "args": {
+    "error": "prescribe",
+    "correction": "prescription"
+   },
+   "expected_en": "prescribe",
+   "expected_as": "prescribe"
+  },
+  {
+   "id": "error-spotting-113",
+   "kind": "err_word_choice",
+   "args": {
+    "error": "hard working",
+    "correction": "hard work"
+   },
+   "expected_en": "hard working",
+   "expected_as": "hard working"
+  },
+  {
+   "id": "error-spotting-114",
+   "kind": "err_word_choice",
+   "args": {
+    "error": "advise",
+    "correction": "advice"
+   },
+   "expected_en": "advise",
+   "expected_as": "advise"
+  },
+  {
+   "id": "error-spotting-115",
+   "kind": "err_apostrophe",
+   "args": {
+    "error": "boys",
+    "correction": "boy's"
+   },
+   "expected_en": "boys",
+   "expected_as": "boys"
+  },
+  {
+   "id": "error-spotting-116",
+   "kind": "err_apostrophe",
+   "args": {
+    "error": "It's",
+    "correction": "Its"
+   },
+   "expected_en": "It's",
+   "expected_as": "It's"
+  },
+  {
+   "id": "error-spotting-117",
+   "kind": "err_apostrophe",
+   "args": {
+    "error": "girls",
+    "correction": "girl's"
+   },
+   "expected_en": "girls",
+   "expected_as": "girls"
+  },
+  {
+   "id": "error-spotting-118",
+   "kind": "err_apostrophe",
+   "args": {
+    "error": "parents",
+    "correction": "parents'"
+   },
+   "expected_en": "parents",
+   "expected_as": "parents"
+  },
+  {
+   "id": "error-spotting-119",
+   "kind": "err_apostrophe",
+   "args": {
+    "error": "dog's",
+    "correction": "dogs"
+   },
+   "expected_en": "dog's",
+   "expected_as": "dog's"
+  },
+  {
+   "id": "error-spotting-120",
+   "kind": "err_apostrophe",
+   "args": {
+    "error": "Were",
+    "correction": "We're"
+   },
+   "expected_en": "Were",
+   "expected_as": "Were"
+  }
+ ]
+}

@@ -52,6 +52,11 @@ answer in the explanation. Samples are hand-solved and listed in the manifest.
 
 ### Wikipedia-first answer verification (owner rule, 29 November 2026)
 
+**Owner repeated this on 1 December 2026:** every question answer and every
+explanation must be correct. Verify each item against Wikipedia first. Only when
+no Wikipedia article settles the point may our own worked data be used, and that
+must be recorded.
+
 This is a permanent condition for every question bank, including maths and
 language banks. It is not optional and it is not satisfied by a structural
 audit alone.
@@ -6426,3 +6431,67 @@ leaves were rebuilt at hard level with 120 bilingual items each (480 total,
   `topicsTotal=981`); hero updated to **107,341+ questions / 981 topics /
   21 PDFs**. Sitemap unchanged at 3,224 URLs; SEO audit thin 0, missing
   canonical/JSON-LD 0, duplicate titles/H1/descriptions 0.
+
+
+## Session record — Assam Police Combo, General English next four topics (1 Dec 2026)
+
+The owner asked for the next four General English topics after the first
+grammar batch. Four existing leaves were rebuilt at hard level with 120
+bilingual items each (480 total, 20 question types x 6 items per topic).
+
+- Topics:
+  - `grammar/active-passive-voice`
+  - `grammar/direct-indirect-speech`
+  - `usage-comprehension/error-spotting`
+  - `usage-comprehension/fill-in-the-blanks`
+- Coverage, 20 types each:
+  - Voice: present/past simple, present/past continuous, present/past perfect,
+    future simple, modal can/must, yes-no and wh-questions, affirmative and
+    negative imperatives, double object, infinitive, gerund, phrasal verb,
+    omitted agent, passive-to-active, reporting verbs.
+  - Narration: present/past reporting, yes-no and wh-questions, order, request,
+    negative imperative, exclamatory, optative, universal truth, `let us`.
+  - Error spotting: subject-verb agreement, article, preposition, tense,
+    pronoun, adjective/adverb, comparative, countable/uncountable,
+    conjunction, double negative, modal, infinitive/gerund, reporting, passive,
+    question order, conditional, redundancy, spelling, word choice, apostrophe.
+  - Fill in the blanks: article, preposition, SVA, tense, pronoun,
+    adjective/adverb, comparative, countable/uncountable, conjunction, double
+    negative, phrasal verb, infinitive/gerund, reporting, passive, question
+    order, conditional, collocation, spelling, word choice, apostrophe.
+- New tools: `tools/gen-combo-voice-hard.py`,
+  `tools/gen-combo-narration-hard.py`, `tools/gen-combo-error-hard.py`,
+  `tools/gen-combo-fill-hard.py`, `tools/insert-english-notes.js`. The shared
+  writer `tools/combo_english_bank.py` gained sources for all new kinds; the
+  verifier and renderer now cover eight banks.
+- Correctness gate:
+  - `python3 tools/verify-combo-english-hard.py` prints
+    **OK: 8 English banks x 120 hard items; keys, options, explanations,
+    sources and duplicates clean**.
+  - Every bank has 20 kinds x 6 items and key spread 30/30/30/30.
+  - 960/960 items have four distinct options in English and Assamese, a valid
+    key, bilingual question and explanation, and a Wikipedia source.
+  - 0 exact duplicate stems inside any bank and 0 against the whole `data/`
+    tree. Twenty-three colliding stems (15 error, 8 fill) were rewritten with
+    fuller context.
+  - 25 unique Wikipedia source URLs; all return HTTP 200. The dead
+    `Double_object` URL was replaced with `Ditransitive_verb`.
+  - 180 near-duplicate pairs at >= 0.90 were reviewed. Every pair differs in
+    tense, number, voice, or reporting verb, so each asks a different
+    transformation; none is an accidental repeat.
+  - Ambiguous distractors were removed from the fill bank (for example
+    `hardly can`, singular-possessive and plural-possessive pairs, and
+    `can hardly`). Error explanations now say `The error is in "X"; it should
+    be "Y"` instead of calling the wrong segment the correct answer.
+- Pages: each of the eight EN/AS pages has 120 `qa-item` blocks and 120
+  practice-question metadata. `python3 tools/render-english-hard.py` reports
+  no drift.
+- Study notes inserted from the older ADRE Grade III notes and relabelled:
+  voice, narration, error spotting, fill in the blanks. Bilingual notes are
+  present on both EN and AS pages; `node tools/check-topic-notes.js` reports
+  176 topics and 0 problems.
+- Counts: `data/counts.json` regenerated (`examsTotal=78,393`,
+  `topicsTotal=981`); hero updated to **107,121+ questions / 981 topics /
+  21 PDFs**. Sitemap unchanged at 3,224 URLs.
+- SEO audit: thin 0, missing canonical/JSON-LD 0, duplicate
+  titles/H1/descriptions 0, stray `/>` 0.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Standing QA gate for the four hard General English grammar banks."""
+"""Standing QA gate for the eight hard General English banks in this batch."""
 
 import json
 import os
@@ -8,9 +8,14 @@ import sys
 from collections import Counter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA = os.path.join(ROOT, "data", "exams", "assam-police-combo", "general-english", "grammar")
+BASE = os.path.join(ROOT, "data", "exams", "assam-police-combo", "general-english")
 VERIFY = os.path.join(ROOT, "tools", "verification")
-LEAVES = ["parts-of-speech", "articles", "tenses", "subject-verb-agreement"]
+BANKS = [
+    ("parts-of-speech", "grammar"), ("articles", "grammar"),
+    ("tenses", "grammar"), ("subject-verb-agreement", "grammar"),
+    ("active-passive-voice", "grammar"), ("direct-indirect-speech", "grammar"),
+    ("error-spotting", "usage-comprehension"), ("fill-in-the-blanks", "usage-comprehension"),
+]
 
 
 def norm(s):
@@ -48,8 +53,8 @@ def main():
     issues = []
     banks = {}
     excludes = set()
-    for leaf in LEAVES:
-        path = os.path.join(DATA, leaf, "question-001.json")
+    for leaf, section in BANKS:
+        path = os.path.join(BASE, section, leaf, "question-001.json")
         excludes.add(os.path.abspath(path))
         bank = json.load(open(path, encoding="utf-8"))
         banks[leaf] = bank
@@ -104,6 +109,9 @@ def main():
             elif meta["kind"].startswith("art_"):
                 if args.get("answer") != meta["expected_en"]:
                     issues.append(f"{qid}: article answer mismatch")
+            elif meta["kind"].startswith("err_"):
+                if args.get("error") != meta["expected_en"]:
+                    issues.append(f"{qid}: error segment mismatch")
             else:
                 if args.get("answer") != meta["expected_en"]:
                     issues.append(f"{qid}: verb answer mismatch")
@@ -127,7 +135,7 @@ def main():
         for x in issues[:80]:
             print("  ERROR", x)
         return 1
-    print("OK: 4 English banks x 120 hard items; keys, options, explanations, sources and duplicates clean")
+    print(f"OK: {len(BANKS)} English banks x 120 hard items; keys, options, explanations, sources and duplicates clean")
     return 0
 
 
