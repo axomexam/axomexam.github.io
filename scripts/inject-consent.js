@@ -30,10 +30,16 @@ const SKIP_DIRS = new Set([".git", "node_modules", ".github", "_preview", "dist"
 
 const GA_RE = /^([ \t]*)(?:<!-- Google tag \(gtag\.js\) -->[ \t]*\r?\n[ \t]*)?<script async src="https:\/\/www\.googletagmanager\.com\/gtag\/js[^"]*"><\/script>[ \t]*\r?\n/m;
 
+/* Google's Consent Mode guidance for EEA traffic: with ad_storage denied the
+   ad-click identifiers are redacted instead of being sent, and url_passthrough
+   keeps conversion attribution working without a cookie. */
+const SNIPPET =
+  '<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"denied",wait_for_update:500});gtag("set","ads_data_redaction",true);gtag("set","url_passthrough",true);</script>';
+
 const BLOCK = [
   '<!-- Cookie consent (DPDP Act 2023 / GDPR): GA4 and AdSense stay cookieless',
   '     until the visitor chooses. Logic lives in js/consent.src.js. -->',
-  "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag(\"consent\",\"default\",{ad_storage:\"denied\",ad_user_data:\"denied\",ad_personalization:\"denied\",analytics_storage:\"denied\",wait_for_update:500});</script>",
+  SNIPPET,
   '<script src="/js/consent.js?v=00000000" defer></script>',
 ].join("\n");
 
@@ -56,9 +62,28 @@ function indentBlock(block, indent) {
     .join("\n");
 }
 
+/* Pages written before ads_data_redaction/url_passthrough were added carry
+   the old inline snippet. Append the two gtag('set') calls in place so the
+   rest of the block, including its indentation, is left untouched. */
+const OLD_TAIL_RE = /(gtag\("consent","default",\{[^}]*\}\);)(?!gtag\("set","ads_data_redaction")/;
+
+function refresh(html) {
+  if (html.includes("ads_data_redaction")) return null;
+  if (!OLD_TAIL_RE.test(html)) return null;
+  return html.replace(
+    OLD_TAIL_RE,
+    '$1gtag("set","ads_data_redaction",true);gtag("set","url_passthrough",true);'
+  );
+}
+
 function inject(file, root) {
   const html = fs.readFileSync(file, "utf8");
-  if (html.includes(MARKER)) return "already";
+  if (html.includes(MARKER)) {
+    const next = refresh(html);
+    if (next === null) return "already";
+    fs.writeFileSync(file, next, "utf8");
+    return "refreshed";
+  }
 
   const match = html.match(GA_RE);
   if (!match) return "no-ga";
@@ -77,18 +102,21 @@ function main() {
   const files = walk(root, []);
 
   let injected = 0;
+  let refreshed = 0;
   let already = 0;
   const noGa = [];
 
   for (const file of files) {
     const result = inject(file, root);
     if (result === "injected") injected++;
+    else if (result === "refreshed") refreshed++;
     else if (result === "already") already++;
     else if (result === "no-ga") noGa.push(file);
   }
 
   console.log(`Scanned: ${files.length} HTML file(s)`);
   console.log(`Injected: ${injected}`);
+  console.log(`Refreshed (old snippet updated): ${refreshed}`);
   console.log(`Already present: ${already}`);
   if (noGa.length) {
     console.log(`Skipped (no GA4 tag, nothing to gate): ${noGa.length}`);

@@ -15,7 +15,11 @@
 
    If a Google-certified CMP (AdSense → Privacy & messaging) is running and
    reports that GDPR applies to this visitor, that CMP owns consent and this
-   banner stays hidden. See certifiedCmpOwnsConsent below.
+   banner stays hidden. In that case the same button re-opens the CMP's own
+   message (googlefc.showRevocationMessage, or the TCF displayConsentUi
+   command), because only the CMP can change the record it holds. Our stored
+   choice is not replayed for those visitors. See certifiedCmpOwnsConsent
+   below.
    ============================================================ */
 (function () {
   "use strict";
@@ -159,6 +163,7 @@
   }
 
   function decide(choice) {
+    chosenNow = true;
     applyConsent(write(choice));
     remove();
   }
@@ -231,12 +236,58 @@
     banner.focus({ preventScroll: true });
   }
 
+  /* Re-open the consent message of the CMP that owns the record. Google's
+     Funding Choices ("Privacy & messaging") exposes it as
+     googlefc.showRevocationMessage; any TCF v2.2 CMP has to answer
+     displayConsentUi. Returns false when neither can show anything, so the
+     caller can fall back to our own banner. */
+  function openCmpSettings() {
+    try {
+      if (window.googlefc) {
+        if (typeof window.googlefc.showRevocationMessage === "function") {
+          window.googlefc.showRevocationMessage();
+          return true;
+        }
+        /* The CMP is still starting up and has not published the method yet:
+           the queue runs it as soon as consent data is ready. */
+        window.googlefc.callbackQueue = window.googlefc.callbackQueue || [];
+        window.googlefc.callbackQueue.push({
+          CONSENT_DATA_READY: function () {
+            if (typeof window.googlefc.showRevocationMessage === "function") {
+              window.googlefc.showRevocationMessage();
+            }
+          }
+        });
+        return true;
+      }
+    } catch (e) {
+      /* fall through to the TCF command */
+    }
+    try {
+      if (typeof window.__tcfapi === "function") {
+        var asked = false;
+        window.__tcfapi("displayConsentUi", 2, function (result) {
+          if (!asked && !(result && result.success)) build();
+          asked = true;
+        }, [1, 2, 3, 4]);
+        return true;
+      }
+    } catch (e) {
+      /* no CMP answered */
+    }
+    return false;
+  }
+
   function open() {
     if (document.getElementById(BANNER_ID)) return;
     if (!document.body) {
       document.addEventListener("DOMContentLoaded", open, { once: true });
       return;
     }
+    /* When the CMP owns consent our banner cannot withdraw anything: only
+       the CMP's own message can change the record it holds. Send the click
+       there, and fall back to our banner only if no CMP answers. */
+    if (cmpOwns && openCmpSettings()) return;
     build();
   }
 
@@ -263,6 +314,19 @@
   var CMP_WAIT_EEA = 2000;
   var CMP_WAIT_OTHER = 600;
   var CMP_POLL = 200;
+  /* A slow EEA connection can deliver the CMP well after first paint. The
+     banner has to keep watching long enough to stand down, or the visitor
+     ends up with two consent dialogs that disagree. */
+  var LATE_CMP_WINDOW = 15000;
+
+  /* Set once a certified CMP has told us it owns consent for this visitor.
+     From then on our banner never appears and our stored record is ignored,
+     because only the CMP can change what it has recorded. */
+  var cmpOwns = false;
+
+  /* True once the visitor answered our banner in this page load. The late-CMP
+     watchdog stops on it, so a choice made a second ago is never overridden. */
+  var chosenNow = false;
 
   function looksEuropean() {
     try {
@@ -327,25 +391,28 @@
     })();
   }
 
-  /* The CMP script is async, so in a GDPR region it can show up after the
-     banner already rendered. Keep watching for a few seconds and stand down
-     if it turns out to own consent. Never fires once the visitor has chosen. */
+  /* The CMP script is async, so in a GDPR region it can show up after first
+     paint — sometimes long after. Keep watching and stand down as soon as it
+     turns out to own consent. This runs even for visitors with a stored
+     record, because that record must not outrank a CMP that arrives late. */
   function watchForLateCmp() {
     var waited = 0;
     var timer = setInterval(function () {
-      if (read() || !document.getElementById(BANNER_ID)) {
+      if (chosenNow) {
         clearInterval(timer);
         return;
       }
       if (cmpPresent()) {
         clearInterval(timer);
         askCmp(function (owned) {
-          if (owned) remove();
+          if (!owned) return;
+          cmpOwns = true;
+          remove();
         });
         return;
       }
       waited += 500;
-      if (waited >= 6000) clearInterval(timer);
+      if (waited >= LATE_CMP_WINDOW) clearInterval(timer);
     }, 500);
   }
 
@@ -358,15 +425,32 @@
   };
 
   function boot() {
-    var stored = read();
-    if (stored) applyConsent(stored);
     /* Delegated so the privacy page's button keeps working even though the
        SPA re-renders that content after DOMContentLoaded. */
     document.addEventListener("click", onDocumentClick, false);
-    if (stored) return;
+
+    var stored = read();
+    var replayed = false;
+    /* Replay straight away only when nothing can contest the choice: no CMP
+       in the page and no sign of a European timezone. Otherwise wait for the
+       verdict below, so an EEA visitor carrying an old record does not get
+       "granted" signals pushed past a CMP that never saw a choice. */
+    if (stored && !looksEuropean() && !cmpPresent()) {
+      applyConsent(stored);
+      replayed = true;
+    }
+
     certifiedCmpOwnsConsent(function (owned) {
+      cmpOwns = owned;
+      /* Google's CMP speaks for this visitor. Our record only covers
+         visitors the CMP does not target, and replaying it here would push
+         "granted" signals past a CMP that never recorded a choice. */
       if (owned) return;
-      open();
+      if (stored) {
+        if (!replayed) applyConsent(stored);
+      } else {
+        open();
+      }
       watchForLateCmp();
     });
   }

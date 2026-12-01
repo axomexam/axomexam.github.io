@@ -6113,8 +6113,40 @@ Two timing details matter with the real Google CMP. Its first `__tcfapi` is a
 queueing stub, so the answer can lag the script by more than a second: `askCmp`
 waits 2.5s for it before falling back. And because the CMP script is async, a
 banner that already rendered is withdrawn by `watchForLateCmp()` if the CMP
-turns up within 6s and reports `gdprApplies === true` — never after the visitor
-has made a choice.
+turns up within 15s and reports `gdprApplies === true` — never after the visitor
+has made a choice (`chosenNow`). 15s, not 6s: on a slow EEA connection the CMP
+can land at 8s, and the old window left two disagreeing dialogs on screen.
+
+Ownership rules (added Dec 2026) — once a CMP reports `gdprApplies === true` it
+owns consent for that visitor, and our code must not speak for them:
+
+- `cmpOwns` is set by `certifiedCmpOwnsConsent()` or by a late CMP in
+  `watchForLateCmp()`.
+- `open()` then routes `[data-axo-consent-open]` clicks to the CMP's own
+  message: `googlefc.showRevocationMessage()` (queueing through
+  `googlefc.callbackQueue` while the CMP boots), else
+  `__tcfapi("displayConsentUi")`, else our banner as a last resort. Without
+  this the privacy page's "Change cookie preferences" button silently edited
+  `localStorage` while Google's record stayed untouched, breaking GDPR Art.
+  7(3).
+- The stored record is **not** replayed when the CMP owns consent. It replays
+  immediately only when no CMP is present *and* the timezone is not European;
+  otherwise it waits for the verdict. Replaying early pushes `granted` signals
+  past a CMP that never saw a choice.
+- `watchForLateCmp()` runs even when a record exists, so a CMP arriving late
+  can still claim ownership.
+
+The inline snippet in `scripts/inject-consent.js` also sets
+`gtag("set","ads_data_redaction",true)` and `gtag("set","url_passthrough",true)`
+per Google's Consent Mode guidance. Pages written before this carry the old
+snippet; the script's `refresh()` pass appends the two calls in place
+(idempotent — 3,255 pages updated once).
+
+Privacy text for EEA visitors lives in four places that must stay in sync:
+`js/app.src.js` (EN + AS runtime blocks), `privacy/index.html`,
+`data/i18n/utility-as.js` (AS build input) and `as/privacy/index.html`.
+Still missing there: an EU/UK representative under GDPR Art. 27 — that needs a
+real name and address from the owner, do not invent one.
 
 Verified with mock CMPs in a browser: no CMP / `gdprApplies:false` keep the
 banner for 7s, `gdprApplies:true` suppresses it, a CMP answering at 1.5s still

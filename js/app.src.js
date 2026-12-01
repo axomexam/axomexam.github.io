@@ -3075,6 +3075,15 @@
           <li>Google এ তেওঁৰ সেৱা ব্যৱহাৰ কৰা ছাইটৰ পৰা তথ্য কেনেকৈ ব্যৱহাৰ কৰে জানিবলৈ <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener nofollow">policies.google.com/technologies/ads</a> চাওক।</li>
         </ul>
         <p>ব্যক্তিগতকৃত বিজ্ঞাপনৰ পৰা আঁতৰি থকাৰ অৰ্থ এইটো নহয় যে আপুনি বিজ্ঞাপন নেদেখিব; ইয়াৰ অৰ্থ হ'ল আপুনি দেখা বিজ্ঞাপনবোৰ আপোনাৰ আগ্ৰহৰ সৈতে কম প্ৰাসংগিক হ'ব পাৰে।</p>
+        <h3>ইইএ, যুক্তৰাজ্য আৰু ছুইজাৰলেণ্ডত সন্মতি</h3>
+        <p>আপুনি ইউৰোপীয় অৰ্থনৈতিক অঞ্চল, যুক্তৰাজ্য বা ছুইজাৰলেণ্ডৰ পৰা আহিলে কোনো ব্যক্তিগতকৃত বিজ্ঞাপন বা বিজ্ঞাপন কুকি ব্যৱহাৰ কৰাৰ আগতে Google এ এখন সন্মতিৰ বাৰ্তা দেখুৱায়। এই সংলাপ axomexam.in এ নিজে নচলায় — ই Google ৰ প্ৰমাণিত সন্মতি পৰিচালনা মঞ্চ, AdSense ৰ <em>Privacy &amp; messaging</em> ৰ পৰা প্ৰকাশিত, আৰু ই আপোনাৰ উত্তৰ Transparency and Consent Framework (TCF v2.2) সন্মতি শৃংখল হিচাপে ৰাখে।</p>
+        <ul>
+        <li>আপুনি প্ৰতিটো উদ্দেশ্যৰ বাবে নিজে বাছনি কৰে। মানি লোৱাৰ লগতে অস্বীকাৰ কৰাৰ সুবিধাও একেখন স্ক্ৰীনতে থাকে, আৰু আপুনি উত্তৰ নিদিয়ালৈকে কেৱল অত্যাৱশ্যকীয় কুকিহে ৰখা হয়।</li>
+        <li>আপোনাৰ বাছনি সলনি বা প্ৰত্যাহাৰ কৰিবলৈ ওপৰৰ <strong>কুকি পছন্দ সলনি কৰক</strong> বুটামটো ব্যৱহাৰ কৰক। ই সেই একেই Google বাৰ্তাখন পুনৰ খোলে, গতিকে সন্মতি দিয়াৰ দৰেই সহজে প্ৰত্যাহাৰ কৰিব পাৰি। Google এ নিজৰ বিজ্ঞাপনত দেখুওৱা গোপনীয়তা আৰু কুকি ছেটিংছ লিংকেও একেই কাম কৰে।</li>
+        <li>আপোনাৰ তথ্য পাব পৰা বিজ্ঞাপন সহযোগীসকলৰ তালিকা সেই বাৰ্তাৰ ভিতৰতে দিয়া থাকে। Google আৰু সেই সহযোগীসকলে নিজৰ গোপনীয়তা নীতি অনুসৰি স্বতন্ত্ৰ তথ্য নিয়ন্ত্ৰক হিচাপে বিজ্ঞাপন পৰিচালনা কৰে।</li>
+        <li>ইইএ বা যুক্তৰাজ্যৰ বাহিৰলৈ ব্যক্তিগত তথ্য স্থানান্তৰ কৰোঁতে Google এ নিজে প্ৰকাশ কৰা সুৰক্ষা ব্যৱস্থা — যেনে EU-US Data Privacy Framework আৰু standard contractual clauses — ৰ ওপৰত নিৰ্ভৰ কৰে।</li>
+        <li>তথ্য সুৰক্ষা সম্পৰ্কীয় যিকোনো অনুৰোধ — প্ৰৱেশ, শুধৰণি, মচা, আপত্তি বা অভিযোগ — <a href="mailto:contact@axomexam.in">contact@axomexam.in</a> লৈ লিখক। আপোনাৰ ৰাষ্ট্ৰীয় তত্ত্বাৱধান কৰ্তৃপক্ষৰ ওচৰত অভিযোগ কৰাৰ অধিকাৰো আপোনাৰ আছে।</li>
+        </ul>
 
         <h3>৪. আমি তথ্য কেনেকৈ ব্যৱহাৰ কৰোঁ</h3>
         <ul>
@@ -3166,6 +3175,15 @@
           <li>Learn more about how Google uses information from sites that use its services at <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener nofollow">policies.google.com/technologies/ads</a>.</li>
         </ul>
         <p>Opting out of personalised advertising does not mean you will stop seeing ads; it means the ads you see may be less relevant to your interests.</p>
+        <h3>Consent in the EEA, the UK and Switzerland</h3>
+        <p>If you visit from the European Economic Area, the United Kingdom or Switzerland, Google shows a consent message before any personalised advertising or advertising cookie is used. axomexam.in does not run that dialog itself: it is Google's certified consent management platform, published from AdSense under <em>Privacy &amp; messaging</em>, and it stores your answer as a Transparency and Consent Framework (TCF v2.2) consent string.</p>
+        <ul>
+        <li>You choose purpose by purpose. Refusing is offered on the same screen as accepting, and only strictly necessary cookies are set until you answer.</li>
+        <li>To change or withdraw your choice, use the <strong>Change cookie preferences</strong> button above. It re-opens that same Google message, so withdrawing consent is as easy as giving it. The privacy and cookie settings link that Google shows on its ads does the same.</li>
+        <li>The advertising partners that may receive your data are listed inside that message. Google and those partners act as independent data controllers for the ads they serve, under their own privacy policies.</li>
+        <li>Where personal data is transferred outside the EEA or the UK, Google relies on the safeguards it publishes, including the EU-US Data Privacy Framework and standard contractual clauses.</li>
+        <li>For any data protection request — access, correction, erasure, objection or a complaint — write to <a href="mailto:contact@axomexam.in">contact@axomexam.in</a>. You also have the right to complain to your national supervisory authority.</li>
+        </ul>
 
         <h3>4. How We Use Information</h3>
         <ul>
