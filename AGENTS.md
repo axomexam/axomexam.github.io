@@ -6123,3 +6123,34 @@ Google only serves the message to GDPR regions, so the EEA path itself needs a
 VPN check from the owner; `fundingchoicesmessages.google.com/i/pub-<id>` is a
 generic loader and returns identical bytes for a fake publisher ID, so it
 proves nothing.
+
+## Internationalisation
+
+`/as/` pages are the Assamese twins of the English tree. Two separate language
+notions exist and must not be mixed:
+
+- `state.lang` — the **content** language, derived from the URL
+  (`isAssamesePath()`). Page bodies, headings and body copy follow it, via
+  `tc()` (content) rather than `t()` (interface).
+- `state.uiLang` — the **interface** language from the header EN/অসমীয়া
+  toggle, stored in `localStorage["axomexam-ui-lang"]`. Nav, buttons and
+  chrome follow it.
+
+`renderHome()` used to build its hero and section headings from `t()` and
+`state.uiLang`, so `/as/` served an English `<h1>` while `hreflang="as"`
+pointed at it — a content/annotation mismatch Google can read once it renders
+the SPA. The homepage body now uses `tc()` and a local `contentAs` flag; the
+long SEO paragraph and FAQ have Assamese copy in the `seoCopy` object.
+
+With no stored interface preference, `boot()` starts `uiLang` at `state.lang`,
+so a first visit to `/as/` opens fully in Assamese. A saved toggle choice still
+wins. Note that in-app SPA navigation keeps the chrome language for the rest of
+the session even when the content language changes — that is intended.
+
+The static EN/অসমীয়া switch (`tools/add-lang-switch-links.js`,
+`tools/build-as-twins.js`) is separate from the interface toggle: it is a real
+`<a>` that moves between the two URL trees, so crawlers follow it without
+running JS. `rewriteInternalLinks()` in the twin builder prefixes every
+internal href with `/as/`; it must skip `.desktop-lang-toggle` or the EN link
+ends up pointing at the Assamese page itself.
+

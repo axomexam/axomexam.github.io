@@ -1934,6 +1934,9 @@
 
   /* ================= Homepage ================= */
   function renderHome(main) {
+    /* Page body follows the URL language so /as/ stays Assamese for
+       hreflang; the header chrome still follows the interface toggle. */
+    const contentAs = state.lang === "as";
     const totalQuestions = state.topicIndex.reduce((a, r) => a + (r.nQuestions || 0), 0) + (state.examQuestionTotal || 0) + (state.caQuestionTotal || 0) + (state.mockTotal || 0);
     /* Topic total comes from counts.json (practice + exam books + current
        affairs + trending); the practice index alone misses the exam books. */
@@ -1943,19 +1946,59 @@
     const totalPdfs = PDF_NOTE_COUNT;
     const trending = trendingTopics(state.topicIndex).slice(0, typeof CONFIG !== "undefined" ? CONFIG.TRENDING_COUNT : 6);
 
+    const seoCopy = contentAs
+      ? {
+          title: "আপোনাৰ হাতৰ মুঠিতে অসম পৰীক্ষাৰ প্ৰস্তুতি",
+          sub: "প্ৰতিখন অসম প্ৰতিযোগিতামূলক পৰীক্ষাৰ বাবে বিনামূলীয়া মক টেষ্ট, পূৰ্ববৰ্ষৰ প্ৰশ্নপত্ৰ আৰু অধ্যয়ন টোকা",
+          p1: '<b style="color:var(--ink,#0f172a);">axomexam</b> হৈছে অসম পৰীক্ষাৰ প্ৰাৰ্থীসকলৰ বাবে সজা এটা বিনামূলীয়া দ্বিভাষিক অধ্যয়ন মঞ্চ — আপুনি যিয়েই নামেৰে বিচাৰক, <b>axom exam</b>, <b>assam exam</b> বা <b>assamexam</b>। <b>ADRE</b> (অসম পোনপটীয়া নিযুক্তি পৰীক্ষা), <b>APSC</b>, <b>অসম আৰক্ষী</b> বা SSC আৰু ৰে\'লৱেৰ দৰে কেন্দ্ৰীয় পৰীক্ষাৰ বাবে প্ৰস্তুতি লৈছে নেকি — ইয়াত আপুনি হাজাৰ হাজাৰ অনুশীলন প্ৰশ্ন, মক টেষ্ট আৰু পূৰ্ববৰ্ষৰ প্ৰশ্নপত্ৰ পাব, সকলো ইংৰাজী আৰু অসমীয়া দুয়ো ভাষাতে। বহু শিক্ষাৰ্থীয়ে <b>exam Assam</b> বা <b>exam Axom</b> (অসম পৰীক্ষা) বুলি বিচাৰে, আৰু <b>axomexam</b> য়ে প্ৰতিখন প্ৰধান অসম চৰকাৰী নিযুক্তি পৰীক্ষা ইয়াত সামৰি লোৱাটো নিশ্চিত কৰে।',
+          p2: "অসম সাধাৰণ জ্ঞান, অসম ইতিহাস আৰু অসম ভূগোলৰ পৰা ভাৰতীয় ৰাজনীতি, গণিত, যুক্তি, সাধাৰণ ইংৰাজী আৰু বিজ্ঞানলৈকে — প্ৰশ্নভঁৰাল বিষয় অনুসৰি সজোৱা হৈছে যাতে আপুনি বিষয়-বিষয়কৈ অনুশীলন কৰিব পাৰে। প্ৰতিটো প্ৰশ্নৰ সৈতে স্পষ্ট উত্তৰ আৰু ব্যাখ্যা আছে, আৰু প্ৰতিটো মক টেষ্ট প্ৰকৃত পৰীক্ষাৰ দৰেই লাইভ টাইমাৰত চলে — সম্পূৰ্ণ বিনামূলীয়া, কোনো পঞ্জীয়নৰ প্ৰয়োজন নাই।",
+          p3: 'এটা <a href="/mock-test" style="color:var(--primary,#2563eb); font-weight:700; text-decoration:underline;">বিনামূলীয়া মক টেষ্ট</a>ৰ পৰা আৰম্ভ কৰক, <a href="/previous-year" style="color:var(--primary,#2563eb); font-weight:700; text-decoration:underline;">পূৰ্ববৰ্ষৰ সমাধান কৰা প্ৰশ্নপত্ৰ</a> চাওক, বা অফলাইন অনুশীলনৰ বাবে <a href="/downloads" style="color:var(--primary,#2563eb); font-weight:700; text-decoration:underline;">PDF অধ্যয়ন টোকা</a> ডাউনলোড কৰক।',
+          more: "অধিক পঢ়ক",
+          less: "কম পঢ়ক",
+          faqTitle: "সততে সোধা প্ৰশ্ন",
+          faqSub: "axomexam ত অনুশীলনৰ বিষয়ে আপুনি জনা প্ৰয়োজনীয় সকলো",
+          faq: [
+            ["axomexam ব্যৱহাৰ কৰিবলৈ বিনামূলীয়া নেকি?", "হয়। axomexam সম্পূৰ্ণ বিনামূলীয়া। সকলো মক টেষ্ট, পূৰ্ববৰ্ষৰ সমাধান কৰা প্ৰশ্নপত্ৰ আৰু PDF টোকা পঞ্জীয়ন বা পৰিশোধ নোহোৱাকৈ উপলব্ধ।"],
+            ["axomexam য়ে কোন কোন পৰীক্ষা সামৰি লয়?", "axomexam য়ে ADRE (অসম পোনপটীয়া নিযুক্তি পৰীক্ষা), APSC, অসম আৰক্ষী / SLPRB, DHS আৰু DME/DTE আদি অসম ৰাজ্যিক পৰীক্ষাৰ লগতে SSC (CGL, CHSL, GD) আৰু ৰে'লৱে (RRB NTPC, Group D)ৰ দৰে কেন্দ্ৰীয় পৰীক্ষাও সামৰি লয়।"],
+            ["প্ৰশ্নসমূহ ইংৰাজীৰ লগতে অসমীয়াতো উপলব্ধ নেকি?", "হয়। axomexam ৰ প্ৰতিটো প্ৰশ্ন, উত্তৰ আৰু ব্যাখ্যা দ্বিভাষিক, গতিকে আপুনি অসমীয়া আৰু ইংৰাজী দুয়ো ভাষাতে অনুশীলন কৰিব পাৰে।"],
+            ["axomexam য়ে সময়বদ্ধ মক টেষ্ট আগবঢ়ায় নেকি?", "হয়। axomexam ৰ মক টেষ্ট এটা লাইভ টাইমাৰত চলে আৰু প্ৰকৃত পৰীক্ষাৰ আৰ্হি অনুসৰণ কৰে, তাৎক্ষণিক ফলাফল আৰু উত্তৰৰ ব্যাখ্যাৰ সৈতে।"],
+            ["মই PDF টোকা আৰু পূৰ্ববৰ্ষৰ প্ৰশ্নপত্ৰ ডাউনলোড কৰিব পাৰিম নেকি?", "হয়। PDF অধ্যয়ন টোকা, ই-বুক আৰু পূৰ্ববৰ্ষৰ সমাধান কৰা প্ৰশ্নপত্ৰ অফলাইন অনুশীলনৰ বাবে ডাউনলোড কৰিব পাৰি।"],
+            ["axomexam ত অনুশীলন কৰিবলৈ একাউণ্টৰ প্ৰয়োজন নেকি?", "নাই। আপুনি একাউন্ট নবনোৱাকৈয়ে তৎক্ষণাত মক টেষ্ট আৰু প্ৰশ্ন অনুশীলন আৰম্ভ কৰিব পাৰে।"],
+          ],
+        }
+      : {
+          title: "Assam Exam Preparation at Your Fingertips",
+          sub: "Free mock tests, previous year papers & study notes for every Assam competitive exam",
+          p1: '<b style="color:var(--ink,#0f172a);">axomexam</b> is a free bilingual study platform built for <b>Assam exam</b> aspirants — however you search for it, whether <b>axom exam</b>, <b>assam exam</b> or <b>assamexam</b>. Whether you are preparing for the <b>ADRE</b> (Assam Direct Recruitment Examination), <b>APSC</b>, <b>Assam Police</b>, or central exams like SSC and Railway, you will find thousands of practice questions, mock tests and previous year papers — all available in both English and Assamese. Many students look for the <b>exam Assam</b> or <b>exam Axom</b> (অসম পৰীক্ষা), and <b>axomexam</b> makes sure every major Assam government recruitment exam is covered here.',
+          p2: "From Assam General Knowledge, Assam History and Assam Geography to Indian Polity, Mathematics, Reasoning, General English and Science, the question bank is organised subject-wise so you can practise topic by topic. Each question includes a clear answer and explanation, and every mock test runs on a live timer just like the real exam — completely free, with no registration needed.",
+          p3: 'Get started with a <a href="/mock-test" style="color:var(--primary,#2563eb); font-weight:700; text-decoration:underline;">free mock test</a>, go through the <a href="/previous-year" style="color:var(--primary,#2563eb); font-weight:700; text-decoration:underline;">previous year solved papers</a>, or download <a href="/downloads" style="color:var(--primary,#2563eb); font-weight:700; text-decoration:underline;">PDF study notes</a> for offline practice.',
+          more: "Read More",
+          less: "Read Less",
+          faqTitle: "Frequently Asked Questions",
+          faqSub: "Everything you need to know about practising on axomexam",
+          faq: [
+            ["Is axomexam free to use?", "Yes. axomexam is completely free. All mock tests, previous year solved papers and PDF notes are available without registration or payment."],
+            ["Which exams does axomexam cover?", "axomexam covers Assam state exams such as ADRE (Assam Direct Recruitment Examination), APSC, Assam Police / SLPRB, DHS and DME/DTE, as well as central exams including SSC (CGL, CHSL, GD) and Railway (RRB NTPC, Group D)."],
+            ["Are the questions available in Assamese as well as English?", "Yes. Every question, answer and explanation on axomexam is bilingual, so you can practise in both Assamese and English."],
+            ["Does axomexam provide timed mock tests?", "Yes. axomexam mock tests run on a live timer and follow the real exam pattern, with instant results and answer explanations."],
+            ["Can I download PDF notes and previous year papers?", "Yes. PDF study notes, e-books and previous year solved papers can be downloaded for offline practice."],
+            ["Do I need an account to practise on axomexam?", "No. You can start practising mock tests and questions immediately without creating an account."],
+          ],
+        };
+
     main.innerHTML = `
       <section class="hero reveal visible">
         <div class="hero-content">
           <a class="hero-badge" href="/mock-test">
             <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg>
-            ${t("hero.daily")} • ADRE 3.0 / RRB
+            ${tc("hero.daily")} • ADRE 3.0 / RRB
           </a>
-          <h1>${t("hero.title") || "Crack Assam Competitive Exams with Bilingual Q&A & PDF Notes"}</h1>
-          <p class="sub">${t("hero.sub") || "Practice thousands of questions for Assam competitive exams and download printable PDF notes in both Assamese and English — for ADRE 3.0, APSC, Assam Police, SSC, Railway & more."}</p>
+          <h1>${tc("hero.title") || "Crack Assam Competitive Exams with Bilingual Q&A & PDF Notes"}</h1>
+          <p class="sub">${tc("hero.sub") || "Practice thousands of questions for Assam competitive exams and download printable PDF notes in both Assamese and English — for ADRE 3.0, APSC, Assam Police, SSC, Railway & more."}</p>
           <div class="hero-stats">
-            <div class="stat"><b id="stat-total-questions">${totalQuestions.toLocaleString()}+</b><span>${t("stat.questions")}</span></div>
-            <div class="stat"><b id="stat-total-topics">${totalTopics.toLocaleString()}+</b><span>${t("stat.topics")}</span></div>
-            <div class="stat"><b id="stat-total-pdfs">${totalPdfs}+</b><span>${t("stat.pdfs")}</span></div>
+            <div class="stat"><b id="stat-total-questions">${totalQuestions.toLocaleString()}+</b><span>${tc("stat.questions")}</span></div>
+            <div class="stat"><b id="stat-total-topics">${totalTopics.toLocaleString()}+</b><span>${tc("stat.topics")}</span></div>
+            <div class="stat"><b id="stat-total-pdfs">${totalPdfs}+</b><span>${tc("stat.pdfs")}</span></div>
           </div>
         </div>
         ${heroVisualHTML()}
@@ -1964,57 +2007,57 @@
       <section class="section feat-sec">
         <div class="section-head reveal">
           <div>
-            <h2>${state.uiLang === "as" ? "সুবিধাসমূহ" : "Features"}</h2>
-            <p class="sec-sub">${state.uiLang === "as" ? "আৰম্ভ কৰিবলৈ এটা বিকল্প বাছনি কৰক" : "Quick ways to start your preparation"}</p>
+            <h2>${contentAs ? "সুবিধাসমূহ" : "Features"}</h2>
+            <p class="sec-sub">${contentAs ? "আৰম্ভ কৰিবলৈ এটা বিকল্প বাছনি কৰক" : "Quick ways to start your preparation"}</p>
           </div>
         </div>
         <div class="feat-grid">
           <a class="feat-card feat-new reveal" href="/exams" style="--fc:#8b5cf6">
-            <span class="feat-new-badge"><span class="fnb-dot"></span>${state.uiLang === "as" ? "নতুন" : "NEW"}</span>
+            <span class="feat-new-badge"><span class="fnb-dot"></span>${contentAs ? "নতুন" : "NEW"}</span>
             <span class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span>
-            <span class="feat-body"><b>${state.uiLang === "as" ? "বিনামূলীয়া পৰীক্ষা-বহী" : "Free Exam Books"}</b><span>${state.uiLang === "as" ? "পৰীক্ষা-ভিত্তিক প্ৰস্তুতি" : "Exam-wise preparation"}</span></span>
+            <span class="feat-body"><b>${contentAs ? "বিনামূলীয়া পৰীক্ষা-বহী" : "Free Exam Books"}</b><span>${contentAs ? "পৰীক্ষা-ভিত্তিক প্ৰস্তুতি" : "Exam-wise preparation"}</span></span>
           </a>
           <a class="feat-card feat-new reveal" href="/exam-wise-mock-test" style="--fc:#6366f1">
-            <span class="feat-new-badge"><span class="fnb-dot"></span>${state.uiLang === "as" ? "নতুন" : "NEW"}</span>
+            <span class="feat-new-badge"><span class="fnb-dot"></span>${contentAs ? "নতুন" : "NEW"}</span>
             <span class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
-            <span class="feat-body"><b>${state.uiLang === "as" ? "পৰীক্ষা-ভিত্তিক মক টেষ্ট" : "Exam-wise Mock Test"}</b><span>${state.uiLang === "as" ? "অসম আৰক্ষী, ADRE, APSC আৰু TET" : "Assam Police, ADRE, APSC & TET"}</span></span>
+            <span class="feat-body"><b>${contentAs ? "পৰীক্ষা-ভিত্তিক মক টেষ্ট" : "Exam-wise Mock Test"}</b><span>${contentAs ? "অসম আৰক্ষী, ADRE, APSC আৰু TET" : "Assam Police, ADRE, APSC & TET"}</span></span>
           </a>
           <a class="feat-card reveal" href="/categories/" style="--fc:#4f46e5">
             <span class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span>
-            <span class="feat-body"><b>${state.uiLang === "as" ? "বিনামূলীয়াকৈ অনুশীলন আৰম্ভ কৰক" : "Free Practicing"}</b><span>${state.uiLang === "as" ? "বিষয়ভিত্তিক প্ৰশ্ন অনুশীলন" : "Practice Q&A by subject"}</span></span>
+            <span class="feat-body"><b>${contentAs ? "বিনামূলীয়াকৈ অনুশীলন আৰম্ভ কৰক" : "Free Practicing"}</b><span>${contentAs ? "বিষয়ভিত্তিক প্ৰশ্ন অনুশীলন" : "Practice Q&A by subject"}</span></span>
           </a>
           <a class="feat-card reveal" href="/mock-test" style="--fc:#0ea5e9">
             <span class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5"/><path d="M9 2h6"/></svg></span>
-            <span class="feat-body"><b>${state.uiLang === "as" ? "বিনামূলীয়াকৈ মক টেষ্ট দিয়ক" : "Free Mock Test"}</b><span>${state.uiLang === "as" ? "সময়বদ্ধ পৰীক্ষা-ধৰণৰ টেষ্ট" : "Timed exam-pattern tests"}</span></span>
+            <span class="feat-body"><b>${contentAs ? "বিনামূলীয়াকৈ মক টেষ্ট দিয়ক" : "Free Mock Test"}</b><span>${contentAs ? "সময়বদ্ধ পৰীক্ষা-ধৰণৰ টেষ্ট" : "Timed exam-pattern tests"}</span></span>
           </a>
           <a class="feat-card reveal" href="/current-affairs" style="--fc:#ef4444">
             <span class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h13a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6z"/><path d="M4 6V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/><path d="M8 10h6"/><path d="M8 13h6"/><path d="M8 16h3"/></svg></span>
-            <span class="feat-body"><b>${state.uiLang === "as" ? "বিনামূলীয়া চলিত ঘটনাৱলী" : "Free Current Affairs"}</b><span>${state.uiLang === "as" ? "আপডেট: ১ অক্টোবৰ ২০২৬ • দৈনিক প্ৰশ্ন আৰু ব্যাখ্যা" : "Updated: 1 October 2026 • Q&A with answers"}</span></span>
+            <span class="feat-body"><b>${contentAs ? "বিনামূলীয়া চলিত ঘটনাৱলী" : "Free Current Affairs"}</b><span>${contentAs ? "আপডেট: ১ অক্টোবৰ ২০২৬ • দৈনিক প্ৰশ্ন আৰু ব্যাখ্যা" : "Updated: 1 October 2026 • Q&A with answers"}</span></span>
           </a>
           <a class="feat-card reveal" href="/previous-year" style="--fc:#10b981">
             <span class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span>
-            <span class="feat-body"><b>${state.uiLang === "as" ? "পূৰ্ববৰ্তী বছৰৰ প্ৰশ্ন" : "Previous Year Questions"}</b><span>${state.uiLang === "as" ? "পূৰ্বৰ প্ৰশ্নপত্ৰসমূহ" : "Solved past papers"}</span></span>
+            <span class="feat-body"><b>${contentAs ? "পূৰ্ববৰ্তী বছৰৰ প্ৰশ্ন" : "Previous Year Questions"}</b><span>${contentAs ? "পূৰ্বৰ প্ৰশ্নপত্ৰসমূহ" : "Solved past papers"}</span></span>
           </a>
           <a class="feat-card reveal" href="/category/articles" style="--fc:#e11d48">
             <span class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Z"/><path d="M18 14h-8M15 18h-5M10 6h8v4h-8z"/></svg></span>
-            <span class="feat-body"><b>${state.uiLang === "as" ? "বিনামূলীয়া সবিশেষ প্ৰবন্ধ" : "Free Detailed Articles"}</b><span>${state.uiLang === "as" ? "অধ্যয়ন প্ৰবন্ধ" : "Study articles"}</span></span>
+            <span class="feat-body"><b>${contentAs ? "বিনামূলীয়া সবিশেষ প্ৰবন্ধ" : "Free Detailed Articles"}</b><span>${contentAs ? "অধ্যয়ন প্ৰবন্ধ" : "Study articles"}</span></span>
           </a>
           <a class="feat-card reveal" href="/downloads" style="--fc:#0d9488">
             <span class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg></span>
-            <span class="feat-body"><b>${state.uiLang === "as" ? "বিনামূলীয়া PDF টোকা" : "Free PDF Notes"}</b><span>${state.uiLang === "as" ? "প্ৰিন্ট কৰিব পৰা PDF নোট" : "Printable PDF notes"}</span></span>
+            <span class="feat-body"><b>${contentAs ? "বিনামূলীয়া PDF টোকা" : "Free PDF Notes"}</b><span>${contentAs ? "প্ৰিন্ট কৰিব পৰা PDF নোট" : "Printable PDF notes"}</span></span>
           </a>
           <a class="feat-card reveal" href="/ebooks" style="--fc:#f59e0b">
             <span class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/></svg></span>
-            <span class="feat-body"><b>${state.uiLang === "as" ? "বিনামূলীয়া ই-বুক" : "Free eBooks"}</b><span>${state.uiLang === "as" ? "যিকোনো সময়ত অনলাইন পঢ়ক" : "Read online, anytime"}</span></span>
+            <span class="feat-body"><b>${contentAs ? "বিনামূলীয়া ই-বুক" : "Free eBooks"}</b><span>${contentAs ? "যিকোনো সময়ত অনলাইন পঢ়ক" : "Read online, anytime"}</span></span>
           </a>
           <a class="feat-card feat-app reveal" href="/download-app/" style="--fc:#16a34a">
             <span class="feat-ico feat-ico-app"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v7"/><path d="m9 7 3 3 3-3"/><path d="M4 15.5c2.5-1.3 5.5-1.3 8 0 2.5-1.3 5.5-1.3 8 0"/><path d="M4 19c2.5-1.3 5.5-1.3 8 0 2.5-1.3 5.5-1.3 8 0"/></svg></span>
-            <span class="feat-body"><b>${state.uiLang === "as" ? "বিনামূলীয়া এপ ডাউনলোড কৰক" : "Download Free App"}</b><span>${state.uiLang === "as" ? "এণ্ড্ৰইড APK • v2.6" : "Android APK • v2.6"}</span></span>
+            <span class="feat-body"><b>${contentAs ? "বিনামূলীয়া এপ ডাউনলোড কৰক" : "Download Free App"}</b><span>${contentAs ? "এণ্ড্ৰইড APK • v2.6" : "Android APK • v2.6"}</span></span>
           </a>
           <a class="feat-card feat-new reveal" href="/leaderboard" style="--fc:#d97706">
-            <span class="feat-new-badge"><span class="fnb-dot"></span>${state.uiLang === "as" ? "নতুন" : "NEW"}</span>
+            <span class="feat-new-badge"><span class="fnb-dot"></span>${contentAs ? "নতুন" : "NEW"}</span>
             <span class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8"/><path d="M12 17v4"/><path d="M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M7 5H4v2a3 3 0 0 0 3 3"/><path d="M17 5h3v2a3 3 0 0 1-3 3"/></svg></span>
-            <span class="feat-body"><b>${t("nav.leaderboard")}</b><span>${state.uiLang === "as" ? "সকলো বিষয়ৰ শীৰ্ষ স্ক'ৰ" : "Top scores across subjects"}</span></span>
+            <span class="feat-body"><b>${tc("nav.leaderboard")}</b><span>${contentAs ? "সকলো বিষয়ৰ শীৰ্ষ স্ক'ৰ" : "Top scores across subjects"}</span></span>
           </a>
         
         </div>
@@ -2057,8 +2100,8 @@
       <section class="section">
         <div class="section-head reveal">
           <div>
-            <h2>${t("home.categories")}</h2>
-            <p class="sec-sub">${t("home.categories.sub")}</p>
+            <h2>${tc("home.categories")}</h2>
+            <p class="sec-sub">${tc("home.categories.sub")}</p>
           </div>
         </div>
         <div class="cat-grid">
@@ -2069,7 +2112,7 @@
                 <span class="cat-ico">${catIconHTML(c.id)}</span>
                 <span class="cat-meta">
                   ${catNameHTML(c.name)}
-                  <span><span class="cat-count">${countTopics(c)}</span> ${c.id === "study-guides" ? (state.uiLang === "as" ? "টা গাইড" : "Guides") : t("cat.topics")}</span>
+                  <span><span class="cat-count">${countTopics(c)}</span> ${c.id === "study-guides" ? (contentAs ? "টা গাইড" : "Guides") : tc("cat.topics")}</span>
                 </span>
               </a>`;
           }).join("")}
@@ -2084,10 +2127,10 @@
       <section class="section" style="padding-bottom: 40px;">
         <div class="section-head reveal">
           <div>
-            <h2>${t("home.trending")}</h2>
-            <p class="sec-sub">${t("home.trending.sub")}</p>
+            <h2>${tc("home.trending")}</h2>
+            <p class="sec-sub">${tc("home.trending.sub")}</p>
           </div>
-          <a class="see-all" href="/trending">${t("see.all")}</a>
+          <a class="see-all" href="/trending">${tc("see.all")}</a>
         </div>
         <div class="trend-grid">
           ${trending.map((r, i) => `
@@ -2096,7 +2139,7 @@
               <span class="rank">${i + 1}</span>
               <span style="display:flex; flex-direction:column; gap:2px;">
                 <span style="font-weight:600; font-size:0.91rem; color:var(--ink,#0f172a);">${escapeHtml(localized(r.title))}</span>
-                <span id="trend-count-${r.path.replace(/\//g, '-')}">${escapeHtml(localized(r.cat.name))} • ${r.cat.id === "study-guides" ? (state.uiLang === "as" ? "পঢ়ক →" : "Read Guide →") : `${r.nQuestions || 0} ${t("topic.questions")}`}</span>
+                <span id="trend-count-${r.path.replace(/\//g, '-')}">${escapeHtml(localized(r.cat.name))} • ${r.cat.id === "study-guides" ? (contentAs ? "পঢ়ক →" : "Read Guide →") : `${r.nQuestions || 0} ${tc("topic.questions")}`}</span>
               </span>
               <span class="trend-flame">
                 <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#f97316" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
@@ -2108,43 +2151,43 @@
       <section class="section start-sec">
         <div class="section-head reveal">
           <div>
-            <h2>${state.uiLang === "as" ? "অসম পৰীক্ষাৰ প্ৰস্তুতি আৰম্ভ কৰক" : "Start Your Assam Exam Preparation"}</h2>
-            <p class="sec-sub">${state.uiLang === "as" ? "axomexam ত নতুন? অধ্যয়ন পুথিভঁৰাল কেনেকৈ সজোৱা হৈছে আৰু ক'ৰপৰা আৰম্ভ কৰিব, তলত চাওক" : "New to axomexam? Here is how the study library is organised and where to begin"}</p>
+            <h2>${contentAs ? "অসম পৰীক্ষাৰ প্ৰস্তুতি আৰম্ভ কৰক" : "Start Your Assam Exam Preparation"}</h2>
+            <p class="sec-sub">${contentAs ? "axomexam ত নতুন? অধ্যয়ন পুথিভঁৰাল কেনেকৈ সজোৱা হৈছে আৰু ক'ৰপৰা আৰম্ভ কৰিব, তলত চাওক" : "New to axomexam? Here is how the study library is organised and where to begin"}</p>
           </div>
         </div>
         <div class="start-grid">
           ${[
             {
               href: "/exams/",
-              t: state.uiLang === "as" ? "আপোনাৰ পৰীক্ষা বাছনি কৰক" : "Pick your exam",
-              d: state.uiLang === "as"
+              t: contentAs ? "আপোনাৰ পৰীক্ষা বাছনি কৰক" : "Pick your exam",
+              d: contentAs
                 ? "আপুনি যি নিযুক্তিৰ বাবে প্ৰস্তুতি লৈছে সেইটো বাছনি কৰক — ADRE 3.0 গ্ৰেড III বা IV, APSC CCE, অসম আৰক্ষী AB আৰু UB বা SI, DHS আৰু DME, গুৱাহাটী উচ্চ ন্যায়ালয়, SSC বা ৰে'লৱে — আৰু সেই পত্ৰখনৰ পাঠ্যক্ৰম অনুসৰি বিষয়ৰ তালিকা অনুসৰণ কৰক।"
                 : "Choose the recruitment you are targeting — ADRE 3.0 Grade III or Grade IV, APSC CCE, Assam Police AB and UB or SI, DHS and DME, Guwahati High Court, SSC or Railway — and follow the syllabus-wise subject list for that paper.",
-              cta: state.uiLang === "as" ? "পৰীক্ষা আৰু পাঠ্যক্ৰম চাওক &rarr;" : "Browse exams and syllabus →",
+              cta: contentAs ? "পৰীক্ষা আৰু পাঠ্যক্ৰম চাওক &rarr;" : "Browse exams and syllabus →",
             },
             {
               href: "/categories/",
-              t: state.uiLang === "as" ? "বিষয়ভিত্তিক অধ্যয়ন কৰক" : "Study topic by topic",
-              d: state.uiLang === "as"
+              t: contentAs ? "বিষয়ভিত্তিক অধ্যয়ন কৰক" : "Study topic by topic",
+              d: contentAs
                 ? "প্ৰশ্নভঁৰাল বিষয় আৰু উপ-বিষয় অনুসৰি সজোৱা হৈছে: অসম সাধাৰণ জ্ঞান, ইতিহাস, ভূগোল, ৰাজনীতি, গণিত, সাধাৰণ বিজ্ঞান, যুক্তি, সাধাৰণ ইংৰাজী আৰু কম্পিউটাৰ। প্ৰতিটো বিষয়ৰ পৃষ্ঠাত টোকা, প্ৰশ্ন আৰু প্ৰতিটো উত্তৰৰ ব্যাখ্যা আছে।"
                 : "The question bank is organised by subject and sub-topic: Assam General Knowledge, History, Geography, Polity, Mathematics, General Science, Reasoning, General English and Computer Awareness. Each topic page carries the notes, the questions and a worked explanation for every answer.",
-              cta: state.uiLang === "as" ? "সকলো বিষয় চাওক &rarr;" : "See all subjects →",
+              cta: contentAs ? "সকলো বিষয় চাওক &rarr;" : "See all subjects →",
             },
             {
               href: "/mock-test/",
-              t: state.uiLang === "as" ? "সময়বদ্ধ মক টেষ্ট দিয়ক" : "Attempt timed mock tests",
-              d: state.uiLang === "as"
+              t: contentAs ? "সময়বদ্ধ মক টেষ্ট দিয়ক" : "Attempt timed mock tests",
+              d: contentAs
                 ? "প্ৰতিটো মক টেষ্ট এটা লাইভ কাউণ্টডাউনত চলে আৰু প্ৰকৃত প্ৰশ্নপত্ৰৰ আৰ্হি অনুসৰণ কৰে, তাৎক্ষণিক ফলাফল আৰু উত্তৰ পৰ্যালোচনাৰ সৈতে। এটা ছেট দিয়ক, হেৰুওৱা প্ৰশ্নৰ ব্যাখ্যা পঢ়ক, তাৰ পিছত কেইদিনমানৰ পিছত পুনৰ চেষ্টা কৰক।"
                 : "Every mock test runs on a live countdown and follows the real paper pattern, with instant results and an answer review. Attempt a set, read the explanations for the questions you miss, then re-attempt it after a few days.",
-              cta: state.uiLang === "as" ? "মক টেষ্ট দিয়ক &rarr;" : "Take a mock test →",
+              cta: contentAs ? "মক টেষ্ট দিয়ক &rarr;" : "Take a mock test →",
             },
             {
               href: "/downloads/",
-              t: state.uiLang === "as" ? "PDF টোকাৰে পুনৰাবৃত্তি কৰক" : "Revise with PDF notes",
-              d: state.uiLang === "as"
+              t: contentAs ? "PDF টোকাৰে পুনৰাবৃত্তি কৰক" : "Revise with PDF notes",
+              d: contentAs
                 ? "প্ৰিণ্ট কৰিব পৰা PDF টোকা, ই-বুক আৰু পূৰ্ববৰ্তী বছৰৰ সমাধান কৰা প্ৰশ্নপত্ৰ ডাউনলোড কৰক যাতে আপুনি অফলাইনত পুনৰাবৃত্তি কৰিব পাৰে। axomexam.in ত সকলো বিনামূলীয়া, দ্বিভাষিক আৰু একাউণ্ট বা লগইনৰ প্ৰয়োজন নাই।"
                 : "Download the printable PDF notes, e-books and previous year solved papers so you can revise offline. Everything on axomexam.in is free, bilingual and needs no account or login.",
-              cta: state.uiLang === "as" ? "PDF টোকা লওক &rarr;" : "Get PDF notes →",
+              cta: contentAs ? "PDF টোকা লওক &rarr;" : "Get PDF notes →",
             },
           ].map((c, i) => `
           <div class="start-card reveal" data-delay="${i * 60}">
@@ -2169,8 +2212,8 @@
       <section class="section" style="padding-bottom:40px;">
         <div class="section-head reveal">
           <div>
-            <h2>Assam Exam Preparation at Your Fingertips</h2>
-            <p class="sec-sub">Free mock tests, previous year papers & study notes for every Assam competitive exam</p>
+            <h2>${seoCopy.title}</h2>
+            <p class="sec-sub">${seoCopy.sub}</p>
           </div>
         </div>
         <style>
@@ -2179,52 +2222,27 @@
         </style>
         <div style="max-width:860px; margin:0 auto; background:var(--card-bg,#fff); border:1px solid var(--border,#e2e8f0); border-radius:18px; padding:26px 28px; box-shadow:0 6px 20px -8px rgba(15,23,42,0.06); text-align:left;">
           <div class="seo-read-more" id="seo-read-more">
-            <p style="font-size:0.97rem; line-height:1.8; color:var(--ink-soft,#334155); margin:0 0 14px 0;">
-              <b style="color:var(--ink,#0f172a);">axomexam</b> is a free bilingual study platform built for <b>Assam exam</b> aspirants — however you search for it, whether <b>axom exam</b>, <b>assam exam</b> or <b>assamexam</b>. Whether you are preparing for the <b>ADRE</b> (Assam Direct Recruitment Examination), <b>APSC</b>, <b>Assam Police</b>, or central exams like SSC and Railway, you will find thousands of practice questions, mock tests and previous year papers — all available in both English and Assamese. Many students look for the <b>exam Assam</b> or <b>exam Axom</b> (অসম পৰীক্ষা), and <b>axomexam</b> makes sure every major Assam government recruitment exam is covered here.
-            </p>
-            <p style="font-size:0.97rem; line-height:1.8; color:var(--ink-soft,#334155); margin:0 0 14px 0;">
-              From Assam General Knowledge, Assam History and Assam Geography to Indian Polity, Mathematics, Reasoning, General English and Science, the question bank is organised subject-wise so you can practise topic by topic. Each question includes a clear answer and explanation, and every mock test runs on a live timer just like the real exam — completely free, with no registration needed.
-            </p>
-            <p style="font-size:0.97rem; line-height:1.8; color:var(--ink-soft,#334155); margin:0;">
-              Get started with a <a href="/mock-test" style="color:var(--primary,#2563eb); font-weight:700; text-decoration:underline;">free mock test</a>, go through the <a href="/previous-year" style="color:var(--primary,#2563eb); font-weight:700; text-decoration:underline;">previous year solved papers</a>, or download <a href="/downloads" style="color:var(--primary,#2563eb); font-weight:700; text-decoration:underline;">PDF study notes</a> for offline practice.
-            </p>
+            <p style="font-size:0.97rem; line-height:1.8; color:var(--ink-soft,#334155); margin:0 0 14px 0;">${seoCopy.p1}</p>
+            <p style="font-size:0.97rem; line-height:1.8; color:var(--ink-soft,#334155); margin:0 0 14px 0;">${seoCopy.p2}</p>
+            <p style="font-size:0.97rem; line-height:1.8; color:var(--ink-soft,#334155); margin:0;">${seoCopy.p3}</p>
           </div>
-          <button id="seo-read-more-btn" type="button" style="margin-top:14px; padding:8px 18px; border-radius:99px; font-weight:800; font-size:0.85rem; cursor:pointer; color:var(--primary,#2563eb); background:var(--primary-soft,#eff6ff); border:1px solid var(--border,#cbd5e1);">Read More</button>
+          <button id="seo-read-more-btn" type="button" style="margin-top:14px; padding:8px 18px; border-radius:99px; font-weight:800; font-size:0.85rem; cursor:pointer; color:var(--primary,#2563eb); background:var(--primary-soft,#eff6ff); border:1px solid var(--border,#cbd5e1);">${seoCopy.more}</button>
         </div>
       </section>
 
       <section class="section" style="padding-bottom:40px;">
         <div class="section-head reveal">
           <div>
-            <h2>Frequently Asked Questions</h2>
-            <p class="sec-sub">Everything you need to know about practising on axomexam</p>
+            <h2>${seoCopy.faqTitle}</h2>
+            <p class="sec-sub">${seoCopy.faqSub}</p>
           </div>
         </div>
         <div style="max-width:860px; margin:0 auto; text-align:left;">
+          ${seoCopy.faq.map(([q, a]) => `
           <details style="border:1px solid var(--border,#e2e8f0); border-radius:14px; padding:16px 20px; margin-bottom:12px; background:var(--card-bg,#fff);">
-            <summary style="cursor:pointer; font-weight:700; color:var(--ink,#0f172a);">Is axomexam free to use?</summary>
-            <p style="margin:10px 0 0; color:var(--ink-soft,#334155); line-height:1.8;">Yes. axomexam is completely free. All mock tests, previous year solved papers and PDF notes are available without registration or payment.</p>
-          </details>
-          <details style="border:1px solid var(--border,#e2e8f0); border-radius:14px; padding:16px 20px; margin-bottom:12px; background:var(--card-bg,#fff);">
-            <summary style="cursor:pointer; font-weight:700; color:var(--ink,#0f172a);">Which exams does axomexam cover?</summary>
-            <p style="margin:10px 0 0; color:var(--ink-soft,#334155); line-height:1.8;">axomexam covers Assam state exams such as ADRE (Assam Direct Recruitment Examination), APSC, Assam Police / SLPRB, DHS and DME/DTE, as well as central exams including SSC (CGL, CHSL, GD) and Railway (RRB NTPC, Group D).</p>
-          </details>
-          <details style="border:1px solid var(--border,#e2e8f0); border-radius:14px; padding:16px 20px; margin-bottom:12px; background:var(--card-bg,#fff);">
-            <summary style="cursor:pointer; font-weight:700; color:var(--ink,#0f172a);">Are the questions available in Assamese as well as English?</summary>
-            <p style="margin:10px 0 0; color:var(--ink-soft,#334155); line-height:1.8;">Yes. Every question, answer and explanation on axomexam is bilingual, so you can practise in both Assamese and English.</p>
-          </details>
-          <details style="border:1px solid var(--border,#e2e8f0); border-radius:14px; padding:16px 20px; margin-bottom:12px; background:var(--card-bg,#fff);">
-            <summary style="cursor:pointer; font-weight:700; color:var(--ink,#0f172a);">Does axomexam provide timed mock tests?</summary>
-            <p style="margin:10px 0 0; color:var(--ink-soft,#334155); line-height:1.8;">Yes. axomexam mock tests run on a live timer and follow the real exam pattern, with instant results and answer explanations.</p>
-          </details>
-          <details style="border:1px solid var(--border,#e2e8f0); border-radius:14px; padding:16px 20px; margin-bottom:12px; background:var(--card-bg,#fff);">
-            <summary style="cursor:pointer; font-weight:700; color:var(--ink,#0f172a);">Can I download PDF notes and previous year papers?</summary>
-            <p style="margin:10px 0 0; color:var(--ink-soft,#334155); line-height:1.8;">Yes. PDF study notes, e-books and previous year solved papers can be downloaded for offline practice.</p>
-          </details>
-          <details style="border:1px solid var(--border,#e2e8f0); border-radius:14px; padding:16px 20px; margin-bottom:12px; background:var(--card-bg,#fff);">
-            <summary style="cursor:pointer; font-weight:700; color:var(--ink,#0f172a);">Do I need an account to practise on axomexam?</summary>
-            <p style="margin:10px 0 0; color:var(--ink-soft,#334155); line-height:1.8;">No. You can start practising mock tests and questions immediately without creating an account.</p>
-          </details>
+            <summary style="cursor:pointer; font-weight:700; color:var(--ink,#0f172a);">${q}</summary>
+            <p style="margin:10px 0 0; color:var(--ink-soft,#334155); line-height:1.8;">${a}</p>
+          </details>`).join("")}
         </div>
       </section>`;
 
@@ -2235,7 +2253,7 @@
         if (!box) return;
         const expanded = box.classList.contains("expanded");
         box.classList.toggle("expanded", !expanded);
-        seoBtn.textContent = expanded ? "Read More" : "Read Less";
+        seoBtn.textContent = expanded ? seoCopy.more : seoCopy.less;
       });
     }
 
@@ -9720,16 +9738,17 @@
   async function boot() {
     const pre = $("#preloader");
     /* Content language comes from the URL, so set it before the first paint
-       to avoid a flash of the wrong language. UI language is restored from
-       localStorage (or defaults to English) and never forced by the URL. */
+       to avoid a flash of the wrong language. The UI language is restored
+       from localStorage; with no saved choice it starts as the URL language
+       so a first visit to /as/ opens fully in Assamese. */
     state.lang = isAssamesePath() ? "as" : "en";
     
     try {
       const savedUiLang = localStorage.getItem("axomexam-ui-lang");
       if (savedUiLang) state.uiLang = savedUiLang;
-      else state.uiLang = "en";
+      else state.uiLang = state.lang;
     } catch (e) {
-      state.uiLang = "en";
+      state.uiLang = state.lang;
     }
 
     document.body.setAttribute("data-lang", state.lang);

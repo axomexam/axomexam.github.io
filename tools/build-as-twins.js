@@ -601,6 +601,14 @@ function rewriteInternalLinks(html, twinSet) {
   const asFor = (rel) =>
     rel === "" ? "/as/" : twinSet.has(rel) || asOnDisk(rel) ? `/as/${rel}/` : null;
 
+  /* The language switch points at the English page on purpose; rewriting it
+     to /as/ would make the EN link resolve to the page itself. */
+  const switches = [];
+  html = html.replace(/<div class="desktop-lang-toggle"[\s\S]*?<\/div>/g, (m) => {
+    switches.push(m);
+    return `\u0000LANGSWITCH${switches.length - 1}\u0000`;
+  });
+
   /* href="/..." */
   html = html.replace(/href="(\/[^"]*)"/g, (m, v) => {
     if (v.startsWith("//")) return m;
@@ -619,6 +627,8 @@ function rewriteInternalLinks(html, twinSet) {
     const as = asFor(rel);
     return as ? `https://axomexam.in${as}` : m;
   });
+
+  html = html.replace(/\u0000LANGSWITCH(\d+)\u0000/g, (m, i) => switches[+i]);
 
   return html;
 }
