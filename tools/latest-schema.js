@@ -296,8 +296,6 @@ function pageKind(route) {
       return "ebook";
     case "previous-year":
       return "prevyear";
-    case "download-app":
-      return "app";
     default:
       return "page";
   }
@@ -497,25 +495,6 @@ function articleNode(url, title, description, image, updated) {
     image: image ? { "@type": "ImageObject", url: image } : undefined,
     datePublished: date || undefined,
     dateModified: date || undefined,
-  };
-}
-
-function appNode(url, html, title, description) {
-  const apk = (html.match(/href="([^"]+\.apk)"/i) || [])[1] || "";
-  const ver = (apk.match(/v?(\d+\.\d+(?:\.\d+)?)/) || [])[1] || "";
-  return {
-    "@type": "SoftwareApplication",
-    "@id": url + "#app",
-    name: SITE_NAME,
-    description: description || undefined,
-    operatingSystem: "Android",
-    applicationCategory: "EducationalApplication",
-    inLanguage: ["en", "as"],
-    offers: { "@type": "Offer", price: "0", priceCurrency: "INR" },
-    softwareVersion: ver || undefined,
-    downloadUrl: apk ? absUrl(apk) : undefined,
-    url: url,
-    publisher: { "@id": ORG_ID },
   };
 }
 

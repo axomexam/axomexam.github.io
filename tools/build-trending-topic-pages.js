@@ -400,7 +400,6 @@ function toAssamesePage(html) {
     "/privacy/": "/as/privacy/",
     "/terms/": "/as/terms/",
     "/disclaimer/": "/as/disclaimer/",
-    "/download-app/": "/as/download-app/",
     "/submit/": "/as/submit/",
     "/previous-year/": "/as/previous-year/",
   };

@@ -746,15 +746,20 @@ function buildHubPage() {
       : `<span class="exw-badge exw-badge-soon">Coming Soon</span>`;
     const meta = available ? `${examQuestionCount(e.id)}-question full paper × ${nSets} sets` : escapeHtml(loc(e.subtitle) || "Coming Soon");
     const href = `/exam-wise-mock-test/${encodeURIComponent(e.id)}`;
-    return `<a class="exw-card${available ? "" : " is-soon"}" style="--c:${color}" href="${href}">
-        <span class="exw-thumb">${thumb}${badge}</span>
+    /* An exam that is not live renders as a plain tile, not a link. Its
+       "Coming Soon" page was removed: an under-construction page is a
+       low-value-content signal, and linking to a page that no longer exists
+       would be worse than showing the tile without a destination. */
+    const inner = `<span class="exw-thumb">${thumb}${badge}</span>
         <span class="exw-body">
           <span class="exw-title">${escapeHtml(loc(e.title))}</span>
           ${locAs(e.title) && locAs(e.title) !== loc(e.title) ? `<span class="exw-as">${escapeHtml(locAs(e.title))}</span>` : ""}
           <span class="exw-meta">${meta}</span>
-        </span>
-        <span class="exw-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
-      </a>`;
+        </span>${available ? `
+        <span class="exw-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>` : ""}`;
+    return available
+      ? `<a class="exw-card" style="--c:${color}" href="${href}">${inner}</a>`
+      : `<div class="exw-card is-soon" style="--c:${color}">${inner}</div>`;
   }).join("");
 
   const main = `<main id="app" class="container main">
@@ -1114,51 +1119,6 @@ function buildUpgradeSetPage(exam, setNumber) {
   return normaliseLinks(`${head}${MARKER}\n${ld}${shell.mid}${main}\n\n${credit}${shell.postFooter}`);
 }
 
-function buildComingSoonPage(exam) {
-  const url = pageURL([exam.id]);
-  const examEn = loc(exam.title);
-  const examAs = locAs(exam.title);
-  const subEn = loc(exam.subtitle);
-  const title = `${examEn} Mock Test — Coming Soon | ${SITE}`;
-  const desc = `Free timed ${examEn} mock tests are being prepared and will be available soon on ${SITE}. Meanwhile practise Assam Police, ADRE Grade III and ADRE Grade IV mock tests.`;
-  const shell = shellParts();
-  /* Coming Soon pages are noindex and carry no study content, so Google's ad
-     placement policy forbids an ad unit here (no ads on non-content or
-     under-construction pages). The shell is copied from a topic page, which
-     does carry the AdSense loader, so strip it. */
-  const head = setHead(shell.preLD, { title, desc, url, ogDesc: desc })
-    .replace(/[ \t]*<script async src="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js\?client=[^"]*"[^>]*><\/script>\n?/g, "")
-    .replace(/[ \t]*<link rel="alternate" hreflang="[^"]*" href="[^"]*" \/>\n?/g, "")
-    .replace(/<meta name="robots"[^>]*>\s*/i, "")
-    .replace(/(<meta name="description"[^>]*>)/, `<meta name="robots" content="noindex, follow" />\n  $1`);
-
-  const main = `<main id="app" class="container main">
-    <div class="page-head">
-      ${breadcrumbHTML([
-        { href: "/", label: "Home" },
-        { href: "/exam-wise-mock-test/", label: "Exam-wise Mock Test" },
-        { label: examEn },
-      ])}
-    </div>
-    <div class="exam-soon-panel" style="--ebk:${(exam.color && /^#[0-9a-fA-F]{3,8}$/.test(exam.color)) ? exam.color : "#4f46e5"}">
-      <span class="exam-soon-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/></svg></span>
-      <h1>${escapeHtml(examEn)}${examAs && examAs !== examEn ? ` <span class="exam-soon-as">${escapeHtml(examAs)}</span>` : ""}</h1>
-      ${subEn ? `<p class="exam-soon-sub">${escapeHtml(subEn)}</p>` : ""}
-      <span class="exam-soon-chip">Coming Soon</span>
-      <p class="exam-soon-msg">This exam's mock tests are being prepared and will be available very soon. Meanwhile, practise the ready mock tests for Assam Police, ADRE Grade III and ADRE Grade IV.</p>
-      <a class="btn btn-accent" href="/exam-wise-mock-test/">Back to exams</a>
-    </div>
-  </main>`;
-
-  const ld = `<script type="application/ld+json">${jsonldGraph(url, title, desc, [
-    { href: "/", label: "Home" },
-    { href: "/exam-wise-mock-test/", label: "Exam-wise Mock Test" },
-    { label: examEn },
-  ], [])}</script>`;
-
-  return normaliseLinks(`${head}${MARKER}\n${ld}${shell.mid}${main}${shell.postFooter}`);
-}
-
 /* ---------- sitemap ---------- */
 
 function upsertSitemap(urls) {
@@ -1197,7 +1157,6 @@ function main() {
       KNOWN_ROUTES.add(`/exam-wise-mock-test/${e.id}/set-${n}/`);
     }
   }
-  for (const e of ALL_EXAMS) KNOWN_ROUTES.add(`/exam-wise-mock-test/${e.id}/`);
   KNOWN_ROUTES.add("/exam-wise-mock-test/");
 
   let changed = 0;
@@ -1223,13 +1182,15 @@ function main() {
     }
   }
 
-  /* Not-yet-available exams get a static Coming Soon page so their tile works
-     on a plain static host. They are noindex, so they stay out of the sitemap. */
+  /* Exams that are not live used to get a thin "Coming Soon" page. Those pages
+     were deleted on 2 Dec 2026 — an under-construction page with ~177 words is
+     exactly the low-value content AdSense rejects for — and the hub now shows
+     them as non-clickable tiles. Remove any leftover directory so a rebuild
+     cannot resurrect them. */
   const soonExams = ALL_EXAMS.filter((e) => !(e.status === "available" && (e.sections || []).length));
   for (const exam of soonExams) {
-    const r = writeFile(`exam-wise-mock-test/${exam.id}/index.html`, buildComingSoonPage(exam));
-    if (r.changed) changed++;
-    if (r.created) created++;
+    const stale = path.join(ROOT, "exam-wise-mock-test", exam.id);
+    if (!CHECK && fs.existsSync(stale)) fs.rmSync(stale, { recursive: true, force: true });
   }
 
   const sm = upsertSitemap(sitemapURLs);

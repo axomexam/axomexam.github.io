@@ -94,7 +94,6 @@ function replaceMainBody(html, inner) {
 }
 
 const TARGETS = [
-  { fn: "renderDownloadAppPage", page: "as/download-app/index.html" },
   { fn: "renderSubmitPage", page: "as/submit/index.html" },
 ];
 

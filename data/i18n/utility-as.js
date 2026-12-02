@@ -2,7 +2,7 @@
 
 /*
  * Assamese copy for the utility pages that are English-only in the served
- * HTML: privacy, terms, disclaimer, submit, downloads and download-app.
+ * HTML: privacy, terms, disclaimer, submit and downloads.
  *
  * tools/build-as-twins.js copies the English page into /as/ and only rewrites
  * <head> plus the <h1>, so those five pages were served at an Assamese URL
@@ -278,69 +278,6 @@ const DOWNLOADS = `
 </div>
 `;
 
-const DOWNLOAD_APP = {
-  "Download the axomexam App": "axomexam এপ্প ডাউনলোড কৰক",
-  "Get the axomexam Android app — all mock tests, bilingual Q&A practice, e-books and previous year papers in one lightweight app. Free, no sign-up.":
-    "axomexam ৰ Android এপ্প লওক — সকলো মক টেষ্ট, দ্বিভাষিক প্ৰশ্ন-উত্তৰ অনুশীলন, ই-বুক আৰু আগৰ বছৰৰ প্ৰশ্নকাকত একেটা লঘু এপ্পত। বিনামূলীয়া, চাইন আপ নালাগে।",
-  "axomexam — Exam Prep App": "axomexam — পৰীক্ষাৰ প্ৰস্তুতি এপ্প",
-  "Assam competitive exam preparation, now on your phone.": "অসমৰ প্ৰতিযোগিতামূলক পৰীক্ষাৰ প্ৰস্তুতি, এতিয়া আপোনাৰ ফোনত।",
-  "Download APK (1.68 MB)": "APK ডাউনলোড কৰক (১.৬৮ MB)",
-  "How to install": "কেনেদৰে ইনষ্টল কৰিব",
-  "Direct download · No sign-up · 100% free": "প্ৰত্যক্ষ ডাউনলোড · চাইন আপ নালাগে · ১০০% বিনামূলীয়া",
-  "What's inside the app": "এপ্পত কি আছে",
-  "All Mock Tests": "সকলো মক টেষ্ট",
-  "Timed chapter-wise mock tests with instant score and review, exactly like the real exam.":
-    "অধ্যায়ভিত্তিক সময়বদ্ধ মক টেষ্ট, লগে লগে নম্বৰ আৰু পুনৰ চোৱাৰ সুবিধা — প্ৰকৃত পৰীক্ষাৰ দৰেই।",
-  "Bilingual Q&A Practice": "দ্বিভাষিক প্ৰশ্ন-উত্তৰ অনুশীলন",
-  "Practice questions, answers and explanations in both English and Assamese.":
-    "ইংৰাজী আৰু অসমীয়া দুয়োটা ভাষাত অনুশীলন প্ৰশ্ন, উত্তৰ আৰু ব্যাখ্যা।",
-  "E-Books On the Go": "ই-বুক, য'তেই নহওক",
-  "Read every subject e-book right inside the app — Assam History, Polity, Geography and more.":
-    "এপ্পৰ ভিতৰতে প্ৰতিটো বিষয়ৰ ই-বুক পঢ়ক — অসমৰ ইতিহাস, ৰাজনীতি, ভূগোল আৰু অধিক।",
-  "Previous Year Papers": "আগৰ বছৰৰ প্ৰশ্নকাকত",
-  "Solved past papers organised by exam and year for focused revision.":
-    "পৰীক্ষা আৰু বছৰ অনুসৰি সজোৱা সমাধান কৰা আগৰ বছৰৰ প্ৰশ্নকাকত, লক্ষ্যাভিমুখী পুনৰালোচনাৰ বাবে।",
-  "PDF Notes & Downloads": "PDF টোকা আৰু ডাউনলোড",
-  "Save study material and keep it ready for offline revision.":
-    "অধ্যয়ন সামগ্ৰী ছেভ কৰি অফলাইন পুনৰালোচনাৰ বাবে সাজু ৰাখক।",
-  "Lightweight & Fast": "লঘু আৰু দ্ৰুত",
-  "The complete axomexam experience in a compact 1.68 MB app.":
-    "সম্পূৰ্ণ axomexam অভিজ্ঞতা মাত্ৰ ১.৬৮ MB ৰ সৰু এপ্পত।",
-  "How to install the APK": "APK কেনেদৰে ইনষ্টল কৰিব",
-  "Download the APK.": "APK ডাউনলোড কৰক।",
-  "Tap the Download button above. The file": "ওপৰৰ ডাউনলোড বুটামত টিপক। ফাইলটো",
-  "will be saved to your phone.": "আপোনাৰ ফোনত ছেভ হ'ব।",
-  "Allow the install.": "ইনষ্টল কৰিবলৈ অনুমতি দিয়ক।",
-  "If Android blocks it, open Settings and enable “Install unknown apps” (or “Unknown sources”) for your browser.":
-    "Android এ বাধা দিলে ছেটিংছ খুলি আপোনাৰ ব্ৰাউজাৰৰ বাবে “অজ্ঞাত এপ্প ইনষ্টল” (বা “অজ্ঞাত উৎস”) সক্ৰিয় কৰক।",
-  "Install the app.": "এপ্পটো ইনষ্টল কৰক।",
-  "Open the downloaded file from Downloads or the notification, then tap":
-    "ডাউনলোডৰ পৰা বা জাননীৰ পৰা ডাউনলোড কৰা ফাইলটো খুলি টিপক",
-  "Open and start learning.": "এপ্পটো খুলি শিকা আৰম্ভ কৰক।",
-  "from your app drawer and begin practising.": "আপোনাৰ এপ্প ড্ৰয়াৰৰ পৰা মেলি অনুশীলন আৰম্ভ কৰক।",
-  "System requirements": "চিস্টেমৰ প্ৰয়োজনীয়তা",
-  "App version": "এপ্প সংস্কৰণ",
-  "File size": "ফাইলৰ আকাৰ",
-  "Frequently asked questions": "সঘনাই সোধা প্ৰশ্ন",
-  "Is the axomexam app free?": "axomexam এপ্প বিনামূলীয়ানে?",
-  "Yes. The app is 100% free with no sign-up, subscription or hidden charges.":
-    "হয়। এপ্পটো ১০০% বিনামূলীয়া — চাইন আপ, চাবস্ক্ৰিপচন বা লুকাই থকা মাচুল নাই।",
-  "Why is it not on the Google Play Store?": "ইয়াক Google Play Store ত কিয় নাই?",
-  "We distribute the app as a direct APK download so it stays free for every aspirant. A Play Store release may come later.":
-    "প্ৰতিজন প্ৰাৰ্থীৰ বাবে এপ্পটো বিনামূলীয়াকৈ ৰাখিবলৈ আমি ইয়াক প্ৰত্যক্ষ APK ডাউনলোড হিচাপে বিতৰণ কৰো। পিছত Play Store ৰ প্ৰকাশো হ'ব পাৰে।",
-  "Do I need an internet connection?": "মোৰ ইন্টাৰনেট সংযোগ লাগিবনে?",
-  "Yes. Study content, mock tests and notes are loaded online, so an active connection is required.":
-    "লাগিব। অধ্যয়ন সমল, মক টেষ্ট আৰু টোকা অনলাইনত লোড হয়, গতিকে সক্ৰিয় সংযোগ প্ৰয়োজন।",
-  "Is it safe to install?": "ইনষ্টল কৰাটো নিৰাপদনে?",
-  "Yes. This is our own official build. For your safety, download it only from this page (axomexam.in).":
-    "হয়। এইটো আমাৰ নিজৰ চৰকাৰী বিল্ড। আপোনাৰ সুৰক্ষাৰ বাবে কেৱল এই পৃষ্ঠাৰ পৰা (axomexam.in) ডাউনলোড কৰক।",
-  "Which Android versions are supported?": "কোনবোৰ Android সংস্কৰণ সমৰ্থিত?",
-  "The app works on modern Android phones with an up-to-date Android System WebView.":
-    "শেহতীয়া Android System WebView থকা আধুনিক Android ফোনত এপ্পটো চলে।",
-  "Safety & disclaimer:": "সুৰক্ষা আৰু দায়স্বীকৰণ:",
-  "For your security, download the app only from this official page (axomexam.in). axomexam is NOT an official app of APSC, Assam Police, SSC, Railway, ADRE or any government body. All exam names and trademarks belong to their respective owners. This is an independent study aid.":
-    "আপোনাৰ সুৰক্ষাৰ বাবে কেৱল এই চৰকাৰী পৃষ্ঠাৰ পৰা (axomexam.in) এপ্পটো ডাউনলোড কৰক। axomexam APSC, অসম আৰক্ষী, SSC, ৰে'লৱে, ADRE বা কোনো চৰকাৰী সংস্থাৰ চৰকাৰী এপ্প নহয়। পৰীক্ষাৰ সকলো নাম আৰু ট্ৰেডমাৰ্ক তেওঁলোকৰ নিজৰ মালিকৰ। এইটো এটা স্বতন্ত্ৰ অধ্যয়ন সহায়িকা।",
-};
 
 module.exports = {
   privacy: { html: PRIVACY },
@@ -348,5 +285,4 @@ module.exports = {
   disclaimer: { html: DISCLAIMER },
   submit: { html: SUBMIT },
   downloads: { html: DOWNLOADS },
-  "download-app": { map: DOWNLOAD_APP },
 };

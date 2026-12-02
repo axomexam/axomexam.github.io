@@ -74,7 +74,6 @@ const OWNED_ELSEWHERE = new Set([
   "editorial-policy/index.html",
   "editorial-team/index.html",
   "privacy/index.html",
-  "download-app/index.html",
   "ebooks/index.html",
 ]);
 const EXEMPT = new Set(["404.html", "search/index.html"]);
