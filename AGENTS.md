@@ -6525,3 +6525,10 @@ items each, with every answer and explanation verified. Completed:
   - `node tools/seo-audit.js` -> thin 0, missing H1/description/canonical/JSON-LD 0,
     sitemap alt drift 0.
 - Static page prose and JSON-LD descriptions updated from 100 to 120 questions.
+
+## Combo study-notes expansion (assam-police-combo)
+- Every Q&A page needs a `#study-notes` block with >=1300 words per language (EN: `exams/assam-police-combo/**`, AS: `as/exams/assam-police-combo/**`).
+- Article sources: `tools/combo-articles/assam-history-geography-polity-economy/<section>/<topic>.js` (also `tools/combo-articles/<other-section>/...`).
+- Validate: `node tools/combo-notes-check.js` (must print `problems: 0`). Inject: `node tools/combo-missing-notes.js --only <topic-slug> ...`.
+- Audit pages: `python3 /tmp/analyze2.py` (per-section missing/short totals for both editions).
+- Assamese runs ~20-25% fewer whitespace tokens than the English parallel text; pad AS sections with extra paragraphs rather than translating 1:1.
