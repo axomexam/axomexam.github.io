@@ -298,11 +298,6 @@ const UTILITY_AS = {
     meta: "অসম প্ৰতিযোগিতামূলক পৰীক্ষাৰ বাবে প্ৰিন্ট-যোগ্য PDF নোট আৰু অধ্যয়ন সামগ্ৰী বিনামূলীয়াকৈ ডাউনলোড কৰক।",
     h1: "বিনামূলীয়া PDF ডাউনলোড",
   },
-  "download-app": {
-    title: "axomexam এপ ডাউনলোড কৰক",
-    meta: "axomexam এণ্ড্ৰইড এপ ডাউনলোড কৰক — অসম প্ৰতিযোগিতামূলক পৰীক্ষাৰ বাবে বিনামূলীয়া দ্বিভাষিক প্ৰশ্নোত্তৰ আৰু মক টেষ্ট।",
-    h1: "axomexam এপ ডাউনলোড কৰক",
-  },
   "submit": {
     title: "প্ৰশ্ন আগবঢ়াওক — axomexam",
     meta: "axomexam.in লৈ নতুন প্ৰশ্ন আগবঢ়াওক বা ভুল জনাওক — আপোনাৰ অৱদান আমাৰ প্ৰশ্ন-সংগ্ৰহ উন্নত কৰে।",
@@ -1019,7 +1014,7 @@ function assameseOnly(html, head, rel) {
      sentence twice; keep the Assamese one. */
   html = html.replace(/<p lang="en">([^<]*)<\/p>\s*(?=<p lang="as">)/g, "");
 
-  /* Utility pages (privacy, terms, disclaimer, submit, download-app) have no
+  /* Utility pages (privacy, terms, disclaimer, submit) have no
      Assamese body in the served HTML, so the twin would copy the English page
      and serve it at an Assamese URL. data/i18n/utility-as.js carries the
      Assamese copy for those five routes. */

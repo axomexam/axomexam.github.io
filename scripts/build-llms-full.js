@@ -32,7 +32,6 @@ const SECTION_ORDER = [
   ["previous-year", "Previous year papers"],
   ["ebooks", "E-books"],
   ["downloads", "Downloads"],
-  ["download-app", "App"],
   ["trending", "Trending"],
   ["tools", "Tools"],
   ["about", "About"],

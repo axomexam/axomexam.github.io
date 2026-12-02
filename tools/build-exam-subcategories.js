@@ -910,7 +910,6 @@ function buildShellPage({ subEn, subAs, secEn, secAs, examEn, secHref, subHref, 
             <li><a href="/ebooks" data-i18n="nav.ebooks">E-Books</a></li>
             <li><a href="/exams" data-i18n="nav.exams">Your Exams</a></li>
             <li><a href="/downloads" data-i18n="nav.downloads">Downloads</a></li>
-            <li><a href="/download-app" data-i18n="nav.downloadApp">Download App</a></li>
             <li><a href="/submit" data-i18n="nav.submit">Submit Q&amp;A</a></li>
             <li><a href="/trending" data-i18n="footer.trending">Trending Topics</a></li>
           </ul>

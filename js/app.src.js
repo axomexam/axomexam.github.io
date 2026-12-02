@@ -891,7 +891,6 @@
                 <li><a href="/editorial-team/" class="axo-editorial-link">${isAs ? "সম্পাদকীয় দল" : "Editorial Team"}</a></li>
                 <li><a href="/sources/" class="axo-editorial-link">${isAs ? "চৰকাৰী উৎস" : "Official Sources"}</a></li>
                 <li><a href="/updates/" class="axo-editorial-link">${isAs ? "সমল হালনাগাদ" : "Content Updates"}</a></li>
-                <li><a href="/download-app" style="color:#ffffff; text-decoration:none; font-weight:500; transition:opacity 0.2s;">${isAs ? "এপ ডাউনলোড" : "Download App"}</a></li>
                 <li><a href="/submit" style="color:#ffffff; text-decoration:none; font-weight:500; transition:opacity 0.2s;">${isAs ? "প্ৰশ্ন প্ৰেৰণ কৰক" : "Submit Q&A"}</a></li>
               </ul>
             </div>
@@ -1281,14 +1280,13 @@
   function moreDropdownHTML(activePath) {
     const root = activePath.split("/")[0];
     /* Only the destinations that actually live in this dropdown: Articles,
-       Submit Q&A, E-Books and Download App. Anything else (Contact Us,
+       Submit Q&A and E-Books. Anything else (Contact Us,
        Previous Year papers, Your Exams, Exam-wise Mock Test) has its own nav
        item, so highlighting "More" for those would light two items at once. */
-    const isInside = ["ebooks", "download-app", "submit", "articles"].includes(root);
+    const isInside = ["ebooks", "submit", "articles"].includes(root);
 
     /* "More" holds the destinations that are not on the two nav lines: the
-       Articles category (with its sub-topics), Submit Q&A, E-Books and the
-       Android app download. */
+       Articles category (with its sub-topics), Submit Q&A and E-Books. */
     const articles = state.categories.find((c) => c.id === "articles");
     const articlesLink = articles ? `
           <div class="has-drop">
@@ -1303,8 +1301,7 @@
 
     const extraLinks = [
       ["/submit", t("nav.submit")],
-      ["/ebooks", t("nav.ebooks")],
-      ["/download-app", t("nav.downloadApp")]
+      ["/ebooks", t("nav.ebooks")]
     ].map(([href, label]) => {
       const on = root === href.replace(/^\//, "");
       return `<a class="${on ? "active" : ""}" href="${href}">${escapeHtml(label)}</a>`;
@@ -1416,7 +1413,6 @@
     /* Secondary links, as a compact two-column grid. */
     const moreItems = [
       { href: "/previous-year", key: "nav.previousYear", color: "#10b981", svg: `<path d="M9 12h6"/><path d="M9 16h4"/><path d="M7 3v3"/><path d="M17 3v3"/><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 9h8a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1z"/>` },
-      { href: "/download-app", key: "nav.downloadApp", color: "#16a34a", svg: `<rect x="7" y="2" width="10" height="20" rx="2.2"/><path d="M12 7v7"/><path d="m9.5 11.5 2.5 2.5 2.5-2.5"/>` },
       { href: "/submit", key: "nav.submit", color: "#e11d48", svg: `<path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>` },
       { href: "/contact", label: state.uiLang === "as" ? "যোগাযোগ" : "Contact Us", color: "#64748b", svg: `<path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>` },
     ];
@@ -1588,9 +1584,6 @@
         title = "Trending Topics | axomexam";
       } else if (segs[0] === "downloads") {
         title = "Download Free PDF Notes | axomexam";
-      } else if (segs[0] === "download-app") {
-        title = "Download axomexam App (APK) | axomexam";
-        desc = "Download the free axomexam Android app (APK, v2.6) — mock tests, bilingual Q&A practice, e-books and previous year papers for ADRE, APSC, Assam Police, SSC & Railway exams.";
       } else if (segs[0] === "ebooks") {
         title = segs[1] ? "Read E-Book Online | axomexam" : "E-Books Library | axomexam";
         desc = "Free online e-books for Assam competitive exams (ADRE, APSC, Assam Police) — Assam History, Indian History, Art & Culture, Polity, Economy and Geography. Read online in English and Assamese, no PDF download.";
@@ -1904,7 +1897,6 @@
     if (segs[0] === "categories") return renderCategoriesPage(main);
     if (segs[0] === "search") return renderSearchPage(main);
     if (segs[0] === "downloads") return renderDownloadsPage(main);
-    if (segs[0] === "download-app") return renderDownloadAppPage(main);
     if (segs[0] === "ebooks") {
       if (segs[1]) return renderEbookReaderPage(main, segs[1]);
       return renderEbooksPage(main);
@@ -2049,10 +2041,6 @@
           <a class="feat-card reveal" href="/ebooks" style="--fc:#f59e0b">
             <span class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/></svg></span>
             <span class="feat-body"><b>${contentAs ? "বিনামূলীয়া ই-বুক" : "Free eBooks"}</b><span>${contentAs ? "যিকোনো সময়ত অনলাইন পঢ়ক" : "Read online, anytime"}</span></span>
-          </a>
-          <a class="feat-card feat-app reveal" href="/download-app/" style="--fc:#16a34a">
-            <span class="feat-ico feat-ico-app"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v7"/><path d="m9 7 3 3 3-3"/><path d="M4 15.5c2.5-1.3 5.5-1.3 8 0 2.5-1.3 5.5-1.3 8 0"/><path d="M4 19c2.5-1.3 5.5-1.3 8 0 2.5-1.3 5.5-1.3 8 0"/></svg></span>
-            <span class="feat-body"><b>${contentAs ? "বিনামূলীয়া এপ ডাউনলোড কৰক" : "Download Free App"}</b><span>${contentAs ? "এণ্ড্ৰইড APK • v2.6" : "Android APK • v2.6"}</span></span>
           </a>
           <a class="feat-card feat-new reveal" href="/leaderboard" style="--fc:#d97706">
             <span class="feat-new-badge"><span class="fnb-dot"></span>${contentAs ? "নতুন" : "NEW"}</span>
@@ -6558,124 +6546,6 @@
     });
   }
 
-  /* ================= Download App (APK) ================= */
-  function renderDownloadAppPage(main) {
-    const isAs = state.lang === "as";
-    const features = isAs ? [
-      ["সকলো মক টেষ্ট", "অধ্যায়ভিত্তিক সময়সীমাযুক্ত মক টেষ্ট, তাৎক্ষণিক স্ক'ৰ আৰু পৰ্যালোচনাৰ সৈতে — প্ৰকৃত পৰীক্ষাৰ দৰেই।"],
-      ["দ্বিভাষিক প্ৰশ্ন-উত্তৰ অনুশীলন", "ইংৰাজী আৰু অসমীয়া দুয়োটা ভাষাত প্ৰশ্ন, উত্তৰ আৰু ব্যাখ্যা।"],
-      ["য'ত-ত'ত ই-বুক", "এপৰ ভিতৰতে প্ৰতিটো বিষয়ৰ ই-বুক পঢ়ক — অসমৰ ইতিহাস, ৰাজনীতি, ভূগোল আৰু অধিক।"],
-      ["পূৰ্ববৰ্তী বছৰৰ প্ৰশ্নপত্ৰ", "পৰীক্ষা আৰু বছৰ অনুসৰি সজোৱা সমাধানসহ পূৰ্ববৰ্তী প্ৰশ্নপত্ৰ।"],
-      ["PDF টোকা আৰু ডাউনল'ড", "অধ্যয়ন সামগ্ৰী সংৰক্ষণ কৰি অফলাইন পুনৰীক্ষণৰ বাবে সাজু ৰাখক।"],
-      ["হালধীয়া আৰু দ্ৰুত", "সম্পূৰ্ণ axomexam অভিজ্ঞতা এক সৰু ১.৬৮ MB এপত।"]
-    ] : [
-      ["All Mock Tests", "Timed chapter-wise mock tests with instant score and review, exactly like the real exam."],
-      ["Bilingual Q&A Practice", "Practice questions, answers and explanations in both English and Assamese."],
-      ["E-Books On the Go", "Read every subject e-book right inside the app — Assam History, Polity, Geography and more."],
-      ["Previous Year Papers", "Solved past papers organised by exam and year for focused revision."],
-      ["PDF Notes & Downloads", "Save study material and keep it ready for offline revision."],
-      ["Lightweight & Fast", "The complete axomexam experience in a compact 1.68 MB app."]
-    ];
-    const feats = features.map(([title, text]) => `
-        <div class="appdl-feature">
-          <span class="appdl-ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
-          <h3>${title}</h3>
-          <p>${text}</p>
-        </div>`).join("");
-
-    const faqs = isAs ? [
-      ["axomexam এপ বিনামূলীয়া নেকি?", "হয়। এপটো ১০০% বিনামূলীয়া, কোনো ছাইন-আপ, চাবোন বা লুকুৱা শুল্ক নাই।"],
-      ["ইয়াক Google Play Store ত কিয় নাই?", "প্ৰতিজন প্ৰাৰ্থীৰ বাবে বিনামূলীয়া ৰাখিবলৈ আমি এপটো প্ৰত্যক্ষ APK ডাউনল'ড হিচাপে বিতৰণ কৰোঁ। পিছত Play Store ত মুকলি কৰিব পাৰি।"],
-      ["ইণ্টাৰনেট সংযোগ লাগে নেকি?", "হয়। অধ্যয়ন সামগ্ৰী, মক টেষ্ট আৰু টোকা অনলাইনত ল'ড হয়, গতিকে সক্ৰিয় সংযোগ প্ৰয়োজন।"],
-      ["ইনষ্টল কৰা নিৰাপদ নেকি?", "হয়। এইটো আমাৰ নিজা চৰকাৰী বিল্ড। সুৰক্ষাৰ বাবে কেৱল এই পৃষ্ঠাৰ পৰা (axomexam.in) ডাউনল'ড কৰক।"],
-      ["কোনবোৰ Android সংস্কৰণ সমৰ্থিত?", "এপটো শেহতীয়া Android System WebView থকা আধুনিক Android ফোনত কাম কৰে।"]
-    ] : [
-      ["Is the axomexam app free?", "Yes. The app is 100% free with no sign-up, subscription or hidden charges."],
-      ["Why is it not on the Google Play Store?", "We distribute the app as a direct APK download so it stays free for every aspirant. A Play Store release may come later."],
-      ["Do I need an internet connection?", "Yes. Study content, mock tests and notes are loaded online, so an active connection is required."],
-      ["Is it safe to install?", "Yes. This is our own official build. For your safety, download it only from this page (axomexam.in)."],
-      ["Which Android versions are supported?", "The app works on modern Android phones with an up-to-date Android System WebView."]
-    ];
-    const faqHTML = faqs.map(([q, a]) => `
-        <details class="appdl-faq">
-          <summary>${q}</summary>
-          <p>${a}</p>
-        </details>`).join("");
-
-    main.innerHTML = `
-      <div class="page-head">
-        <nav class="breadcrumb"><a href="/">${isAs ? "গৃহপৃষ্ঠা" : "Home"}</a><span class="bc-sep">/</span><span>${isAs ? "এপ ডাউনলোড" : "Download App"}</span></nav>
-        <h1>${isAs ? "axomexam এপ ডাউনলোড কৰক" : "Download the axomexam App"}</h1>
-        <p class="page-desc">${isAs ? "axomexam Android এপ লাভ কৰক — সকলো মক টেষ্ট, দ্বিভাষিক প্ৰশ্ন-উত্তৰ অনুশীলন, ই-বুক আৰু পূৰ্ববৰ্তী বছৰৰ প্ৰশ্নপত্ৰ এক হালধীয়া এপত। বিনামূলীয়া, ছাইন-আপ নালাগে।" : "Get the axomexam Android app — all mock tests, bilingual Q&amp;A practice, e-books and previous year papers in one lightweight app. Free, no sign-up."}</p>
-      </div>
-
-      <section class="section appdl-hero">
-        <div class="appdl-card">
-          <img class="appdl-logo" src="/app/axomexam-icon.png" alt="axomexam app logo" width="104" height="104" />
-          <div class="appdl-body">
-            <h2 class="appdl-title">axomexam — Exam Prep App</h2>
-            <p class="appdl-tag">${isAs ? "অসমৰ প্ৰতিযোগিতামূলক পৰীক্ষাৰ প্ৰস্তুতি, এতিয়া আপোনাৰ ফোনত।" : "Assam competitive exam preparation, now on your phone."}</p>
-            <ul class="appdl-meta">
-              <li><b>${isAs ? "সংস্কৰণ" : "Version"}</b> 2.6</li>
-              <li><b>${isAs ? "আকাৰ" : "Size"}</b> 1.68 MB</li>
-              <li><b>${isAs ? "আপডেট" : "Updated"}</b> ${isAs ? "৬ নৱেম্বৰ ২০২৬" : "6 Nov 2026"}</li>
-              <li><b>${isAs ? "ফৰ্মেট" : "Format"}</b> APK</li>
-              <li><b>${isAs ? "পেকেজ" : "Package"}</b> in.axomexam.app</li>
-              <li><b>${isAs ? "মূল্য" : "Price"}</b> ${isAs ? "বিনামূলীয়া" : "Free"}</li>
-            </ul>
-            <div class="appdl-actions">
-              <a class="btn btn-accent appdl-download" href="/app/axomexam-v2.6.apk" download>${isAs ? "APK ডাউনলোড কৰক (1.68 MB)" : "Download APK (1.68 MB)"}</a>
-              <a class="btn btn-outline" href="#install">${isAs ? "কেনেকৈ ইনষ্টল কৰিব" : "How to install"}</a>
-            </div>
-            <p class="appdl-note">${isAs ? "প্ৰত্যক্ষ ডাউনল'ড · ছাইন-আপ নালাগে · ১০০% বিনামূলীয়া" : "Direct download · No sign-up · 100% free"}</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="section">
-        <h2 class="appdl-section-title">${isAs ? "এপৰ ভিতৰত কি আছে" : "What's inside the app"}</h2>
-        <div class="appdl-grid">${feats}</div>
-      </section>
-
-      <section class="section" id="install">
-        <h2 class="appdl-section-title">${isAs ? "APK কেনেকৈ ইনষ্টল কৰিব" : "How to install the APK"}</h2>
-        <ol class="appdl-steps">
-          ${isAs ? `<li><b>APK ডাউনলোড কৰক।</b> ওপৰৰ ডাউনলোড বুটামত টিপক। <code>axomexam-v2.6.apk</code> ফাইলটো আপোনাৰ ফোনত সংৰক্ষিত হ'ব।</li>
-          <li><b>ইনষ্টলৰ অনুমতি দিয়ক।</b> Android এ বাধা দিলে, Settings খুলি আপোনাৰ ব্ৰাউজাৰৰ বাবে “Install unknown apps” (বা “Unknown sources”) সক্ৰিয় কৰক।</li>
-          <li><b>এপটো ইনষ্টল কৰক।</b> ডাউনল'ড কৰা ফাইলটো Downloads বা জাননীৰ পৰা খুলি <b>Install</b> টিপক।</li>
-          <li><b>খুলি শিকা আৰম্ভ কৰক।</b> আপোনাৰ এপ ড্ৰয়াৰৰ পৰা <b>axomexam</b> আৰম্ভ কৰি অনুশীলন আৰম্ভ কৰক।</li>` : `<li><b>Download the APK.</b> Tap the Download button above. The file <code>axomexam-v2.6.apk</code> will be saved to your phone.</li>
-          <li><b>Allow the install.</b> If Android blocks it, open Settings and enable “Install unknown apps” (or “Unknown sources”) for your browser.</li>
-          <li><b>Install the app.</b> Open the downloaded file from Downloads or the notification, then tap <b>Install</b>.</li>
-          <li><b>Open and start learning.</b> Launch <b>axomexam</b> from your app drawer and begin practising.</li>`}
-        </ol>
-      </section>
-
-      <section class="section">
-        <h2 class="appdl-section-title">${isAs ? "ছিষ্টেমৰ প্ৰয়োজনীয়তা" : "System requirements"}</h2>
-        <ul class="appdl-meta">
-          <li><b>${isAs ? "প্লেটফৰ্ম" : "Platform"}</b> Android</li>
-          <li><b>${isAs ? "এপ সংস্কৰণ" : "App version"}</b> 2.6</li>
-          <li><b>${isAs ? "ফাইলৰ আকাৰ" : "File size"}</b> 1.68 MB</li>
-          <li><b>${isAs ? "ইণ্টাৰনেট" : "Internet"}</b> ${isAs ? "প্ৰয়োজন" : "Required"}</li>
-          <li><b>${isAs ? "মূল্য" : "Price"}</b> ${isAs ? "বিনামূলীয়া" : "Free"}</li>
-        </ul>
-      </section>
-
-      <section class="section">
-        <h2 class="appdl-section-title">${isAs ? "প্ৰায়ে সোধা প্ৰশ্ন" : "Frequently asked questions"}</h2>
-        <div class="appdl-faqs">${faqHTML}</div>
-      </section>
-
-      <section class="section">
-        <div class="appdl-safety">
-          ${isAs ? `<b>সুৰক্ষা আৰু দায়মুক্তি:</b> আপোনাৰ সুৰক্ষাৰ বাবে কেৱল এই চৰকাৰী পৃষ্ঠাৰ পৰা (axomexam.in) এপটো ডাউনল'ড কৰক। axomexam APSC, অসম আৰক্ষী, SSC, ৰে'লৱে, ADRE বা কোনো চৰকাৰী সংস্থাৰ চৰকাৰী এপ <b>নহয়</b>। সকলো পৰীক্ষাৰ নাম আৰু ট্ৰেডমাৰ্ক তেওঁলোকৰ নিজৰ মালিকৰ। এইটো এক স্বতন্ত্ৰ অধ্যয়ন সহায়ক।` : `<b>Safety &amp; disclaimer:</b> For your security, download the app only from this official page (axomexam.in). axomexam is NOT an official app of APSC, Assam Police, SSC, Railway, ADRE or any government body. All exam names and trademarks belong to their respective owners. This is an independent study aid.`}
-        </div>
-      </section>`;
-    const dlLink = main.querySelector(".appdl-download");
-    if (dlLink) dlLink.addEventListener("click", markAppPromptDone);
-    observeReveals();
-  }
-
   /* ================= Previous Year Questions ================= */
   async function renderPreviousYear(main, segs) {
     main.innerHTML = `<div class="loader"><div class="spinner"></div><p>${t("load.loading")}</p></div>`;
@@ -9976,11 +9846,6 @@
       href: "/exam-wise-mock-test/",
     },
     {
-      title: { en: "New app version 2.6 available — update now", as: "এপৰ নতুন সংস্কৰণ 2.6 উপলব্ধ — এতিয়াই আপডেট কৰক" },
-      desc: { en: "Floating bottom bar, blue footer, faster loading and bug fixes. Tap to download the latest APK.", as: "ফ্ল'টিং তলৰ বাৰ, নীলা ফুটাৰ, দ্ৰুত লোডিং আৰু বাগ ফিক্স। শেহতীয়া APK ডাউনল'ড কৰিবলৈ টিপক।" },
-      href: "/download-app/",
-    },
-    {
       title: { en: "ADRE 3.0 Grade III exam book is live", as: "ADRE 3.0 তৃতীয় শ্ৰেণীৰ পৰীক্ষা-বহী উপলব্ধ" },
       desc: { en: "Complete syllabus, chapter notes and bilingual practice sets.", as: "সম্পূৰ্ণ পাঠ্যক্ৰম, অধ্যায় টোকা আৰু দ্বিভাষিক অনুশীলন সংহতি।" },
       href: "/exams/adre-grade-3/",
@@ -10003,6 +9868,10 @@
     allRead: { en: "You're all caught up", as: "সকলো পঢ়া হৈছে" },
     markAll: { en: "Mark all read", as: "সকলো পঢ়া বুলি চিহ্নিত কৰক" },
     foot: { en: "Tap a notification to open it", as: "খুলিবলৈ এটা জাননীত টিপক" },
+    pushEnable: { en: "Turn on notifications", as: "জাননী চালু কৰক" },
+    pushOn: { en: "Notifications are on", as: "জাননী চালু আছে" },
+    pushDenied: { en: "Notifications are blocked in your browser settings", as: "আপোনাৰ ব্ৰাউজাৰ ছেটিঙত জাননী অৱৰোধ কৰা আছে" },
+    pushBusy: { en: "Please wait…", as: "অনুগ্ৰহ কৰি অপেক্ষা কৰক…" },
     iosTitle: { en: "Get alerts on iPhone", as: "iPhone-ত জাননী পাওক" },
     iosBody: {
       en: "Tap Share, then Add to Home Screen. Open axomexam from that icon to turn on notifications.",
@@ -10156,6 +10025,29 @@
     const foot = document.getElementById("notif-foot");
     if (foot) foot.textContent = notifString("foot");
 
+    /* Push opt-in lives in the bell now that the automatic modal is gone:
+       one tap here is what calls Notification.requestPermission(). */
+    const pushRow = document.getElementById("notif-push");
+    const pushBtn = document.getElementById("notif-push-btn");
+    const pushNote = document.getElementById("notif-push-note");
+    if (pushRow && pushBtn && pushNote) {
+      const pushState = window.PUSH && window.PUSH.state ? window.PUSH.state() : "unsupported";
+      if (pushState === "unsupported") {
+        pushRow.hidden = true;
+      } else if (pushState === "default") {
+        pushRow.hidden = false;
+        pushBtn.hidden = false;
+        pushBtn.disabled = false;
+        pushBtn.textContent = notifString("pushEnable");
+        pushNote.hidden = true;
+      } else {
+        pushRow.hidden = false;
+        pushBtn.hidden = true;
+        pushNote.hidden = false;
+        pushNote.textContent = notifString(pushState === "denied" ? "pushDenied" : "pushOn");
+      }
+    }
+
     /* iPhone and iPad cannot subscribe from a Safari tab, so the panel says
        how to install instead of leaving the reader with no route at all. */
     const ios = document.getElementById("notif-ios");
@@ -10208,6 +10100,10 @@
           </span>
           <span class="notif-ios-txt"><b id="notif-ios-title"></b><span id="notif-ios-body"></span></span>
         </div>
+        <div class="notif-push" id="notif-push" hidden>
+          <button class="notif-push-btn" id="notif-push-btn" type="button"></button>
+          <span class="notif-push-note" id="notif-push-note" hidden></span>
+        </div>
         <div class="notif-foot" id="notif-foot"></div>
       </div>`;
     themeBtn.insertAdjacentElement("afterend", wrap);
@@ -10220,6 +10116,21 @@
     /* push.js runs after this file and carries the iOS detection, so the
        install steps are painted when it reports in. */
     window.addEventListener("axo:push-ready", renderNotifications);
+    window.addEventListener("axo:push-state", renderNotifications);
+
+    /* The bell's push row is the only opt-in entry point. The request must
+       come from this tap, so nothing is asked on page load. */
+    const pushBtn = wrap.querySelector("#notif-push-btn");
+    if (pushBtn) {
+      pushBtn.addEventListener("click", async (e) => {
+        e.stopPropagation();
+        if (!window.PUSH || !window.PUSH.enable) return;
+        pushBtn.disabled = true;
+        pushBtn.textContent = notifString("pushBusy");
+        await window.PUSH.enable();
+        renderNotifications();
+      });
+    }
 
     const close = () => {
       panel.hidden = true;

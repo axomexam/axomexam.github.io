@@ -45,7 +45,6 @@ const ASSETS = [
   "js/push.js",
   "js/install.js",
   "js/push-config.js",
-  "js/copy-guard.js",
   "js/consent.js",
 ];
 
