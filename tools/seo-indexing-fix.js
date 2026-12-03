@@ -47,7 +47,6 @@ const SKIP_DIRS = new Set([
 /* Routes that must not be indexed until they have real content. */
 const NOINDEX = new Set([
   "/trending/",
-  "/topic/trending/assam-gk-special/",
   "/topic/english/grammar-vocab/tenses/",
 ]);
 
