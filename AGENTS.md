@@ -6064,9 +6064,15 @@ form opens a mail client (it no longer does).
 
 ### Cookie consent (DPDP Act 2023 / GDPR)
 
-- `js/consent.src.js` → `js/consent.js` (esbuild). Bilingual banner, stores
-  `localStorage["axomexam-consent"] = {v, analytics, ads, ts}` and flips
-  Google Consent Mode v2 with `gtag("consent", "update", …)`.
+- `js/consent.src.js` → `js/consent.js` (esbuild). Bilingual banner with a
+  granular "Manage preferences" panel. Stores the choice twice —
+  `localStorage["axomexam-consent"]` and the first-party cookie
+  `axomexam_consent` (180 days) — as
+  `{v: 2, necessary, analytics, ads, ts}` — and flips Google Consent Mode v2
+  with `gtag("consent", "update", …)`. The cookie keeps the banner away in
+  private-mode / "clear site data on close" browsers where localStorage is
+  wiped, and gives site auditors a record they can see. A v1 localStorage
+  record is migrated in place.
 - `scripts/inject-consent.js` adds two tags to every page carrying the GA4 tag
   (3,255 of 3,258): an inline `consent default = denied` snippet and
   `<script src="/js/consent.js" defer>`. The default has to stay *before*
@@ -6075,7 +6081,10 @@ form opens a mail client (it no longer does).
   stylesheet and its `?v=` hash stayed untouched.
 - Re-open control: any element with `[data-axo-consent-open]`. Both privacy
   pages carry a "Change cookie preferences" button. The click is delegated in
-  `consent.js` because the SPA re-renders that content after load.
+  `consent.js` because the SPA re-renders that content after load, and it
+  opens the preferences panel prefilled with the stored choice. Escape closes
+  that panel but never the banner: a dismissal that records no choice would
+  only ask the visitor again on the next page.
 - `js/consent.js` is registered in `scripts/stamp-assets.js` (ASSETS),
   `scripts/minify-assets.js` (JS_ASSETS) and the `sw.js` precache list, so the
   normal order still applies: minify-assets → stamp-assets.
@@ -6576,3 +6585,66 @@ Verification: `build-exam-wise-mock-pages.js --check` and `stamp-assets.js
 --check` both report 0 drift; `/exam-wise-mock-test/ssc/` 404s; `/`,
 `/categories/`, `/exam-wise-mock-test/`, both repaired pages and a sample topic
 page all return 200.
+
+## Session record — Dec 2026 cookie consent persistence + audit visibility
+
+Owner reported that the banner re-appeared after accepting, that other sites
+offer a manual per-purpose choice, and that site auditors say the site has no
+cookie consent.
+
+Root causes found in a real browser against the live site:
+
+- The banner only stored the choice in `localStorage`. A private-mode,
+  "clear site data on close", in-app-browser or blocked-storage session wiped
+  it on every visit, so the banner came back. The normal-storage path was
+  correct and stayed correct.
+- The banner had no first-party consent cookie and only two buttons, so
+  scanners that look for a cookie or a per-purpose control found neither.
+- `googlefc`, `__tcfapi` and `__gpp` are all undefined on the live pages:
+  AdSense → Privacy & messaging has **no published GDPR message**, so the
+  EEA/UK/CH certified-CMP path that the privacy policy describes is not
+  actually live. That is a dashboard step, not a code step.
+
+Changes:
+
+- `js/consent.src.js` now writes the choice to both
+  `localStorage["axomexam-consent"]` and the first-party cookie
+  `axomexam_consent` (`Max-Age=15552000`, `Path=/`, `SameSite=Lax`, `Secure`
+  on https). `read()` falls back to the cookie, restores it into
+  localStorage, and migrates a v1 record to `{v:2, necessary, analytics, ads,
+  ts}`. A blocked localStorage therefore no longer re-asks.
+- New "Manage preferences" panel with per-purpose switches (Analytics,
+  Advertising; Strictly necessary is always on) and "Save choices". Accept
+  all / Essential only keep identical prominence, refuse first.
+- Banner markup is audit-friendly: `id="axo-consent"`,
+  `class="cookie-consent cookie-consent-banner"`,
+  `data-cookie-consent="banner"`, `role="dialog"`, `aria-modal="false"`,
+  `aria-labelledby` / `aria-describedby`, an `<h2>`, and
+  `data-consent-choice` on every button.
+- Escape now closes only the preferences panel. Dismissing the banner itself
+  without a choice is no longer possible, so a stray Escape cannot cause the
+  nagging the owner reported.
+- The privacy page's `[data-axo-consent-open]` button opens the preferences
+  panel prefilled with the stored choice, including when the banner is
+  already visible.
+
+Verification (headless Chromium against a local static server):
+
+- fresh visit shows the banner; Escape leaves it up;
+- Accept all → `{v:2, analytics:true, ads:true}` in localStorage and the
+  cookie, reload and `/as/` show no banner;
+- Essential only → `{analytics:false, ads:false}`, reload shows no banner;
+- Manage preferences → toggle Analytics only → save → `analytics:true,
+  ads:false` and `gtag("consent","update")` carries the matching signals;
+- localStorage forced to throw → cookie alone still suppresses the banner
+  after reload;
+- v1 record migrates to v2 and writes the cookie;
+- privacy-page button opens the prefilled panel;
+- `node scripts/stamp-assets.js --check` → Drift: 0.
+
+Still open (owner action, not code): publish the AdSense GDPR message
+(AdSense → Privacy & messaging → GDPR message → publish) so the privacy
+policy's EEA/UK/CH claim is true and AdSense's own audit sees a certified CMP.
+A custom banner is not a Google-certified CMP, so third-party scanners that
+only recognise known CMPs will keep saying "no CMP" until a certified one is
+configured.
