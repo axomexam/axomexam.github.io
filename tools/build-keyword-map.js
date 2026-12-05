@@ -475,7 +475,7 @@ function buildRow(rel, mined, isRedirect) {
     longtail = mined.filter((m) => !secondary.includes(m)).slice(0, 3);
     primary = `${tl} questions with answers`;
     title = `${topic} Questions with Answers — ADRE, APSC`;
-    meta = `Practice ${tl} questions with step-by-step answers and explanations for ADRE, APSC and Assam Police. Free, bilingual, no sign-up.`;
+    meta = `Practise ${tl} questions with step-by-step answers and explanations for ADRE, APSC and Assam Police. Free, bilingual, no sign-up.`;
     h1 = `${topic}: Concepts, Tricks & Solved Questions`;
     h2 = [`What is ${topic}`, "Formulas & Key Concepts", "Shortcut Tricks", ...secondary.map(titleCase), "FAQs"];
   } else if (section === "exams") {
