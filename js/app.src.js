@@ -1251,35 +1251,45 @@
   function buildDesktopNav() {
     const list = $("#nav-list");
     if (!list) return;
-    const activePath = currentPath();
-    const catById = (id) => state.categories.find((c) => c.id === id);
-    const catLink = (id) => {
-      const c = catById(id);
-      return c ? navLinkHTML(c, activePath) : "";
-    };
+    /* Desktop header nav is intentionally always English, on both the
+       English and Assamese pages. Only content and the mobile menu follow
+       the page/UI language. */
+    list.setAttribute("lang", "en");
+    const prevUiLang = state.uiLang;
+    state.uiLang = "en";
+    try {
+      const activePath = currentPath();
+      const catById = (id) => state.categories.find((c) => c.id === id);
+      const catLink = (id) => {
+        const c = catById(id);
+        return c ? navLinkHTML(c, activePath) : "";
+      };
 
-    const row1 = [
-      extraLink("/", t("nav.home"), activePath),
-      ...NAV_ROW1_CATS.map(catLink),
-      extraLink("/mock-test", t("nav.mock"), activePath),
-      extraLink("/exams", t("nav.exams"), activePath),
-      extraLink("/downloads", t("nav.downloads"), activePath),
-      extraLink("/leaderboard", t("nav.leaderboard"), activePath),
-    ];
+      const row1 = [
+        extraLink("/", t("nav.home"), activePath),
+        ...NAV_ROW1_CATS.map(catLink),
+        extraLink("/mock-test", t("nav.mock"), activePath),
+        extraLink("/exams", t("nav.exams"), activePath),
+        extraLink("/downloads", t("nav.downloads"), activePath),
+        extraLink("/leaderboard", t("nav.leaderboard"), activePath),
+      ];
 
-    const row2 = [
-      ...NAV_ROW2_CATS.map(catLink),
-      extraLink("/current-affairs", t("nav.currentAffairsShort"), activePath),
-      extraLink("/exam-wise-mock-test", t("nav.examMock"), activePath),
-      extraLink("/previous-year", t("nav.previousYear"), activePath),
-      extraLink("/contact", t("nav.contact"), activePath),
-      moreDropdownHTML(activePath),
-    ];
+      const row2 = [
+        ...NAV_ROW2_CATS.map(catLink),
+        extraLink("/current-affairs", t("nav.currentAffairsShort"), activePath),
+        extraLink("/exam-wise-mock-test", t("nav.examMock"), activePath),
+        extraLink("/previous-year", t("nav.previousYear"), activePath),
+        extraLink("/contact", t("nav.contact"), activePath),
+        moreDropdownHTML(activePath),
+      ];
 
-    list.innerHTML =
-      row1.join("") +
-      '<li class="nav-break" aria-hidden="true"></li>' +
-      row2.join("");
+      list.innerHTML =
+        row1.join("") +
+        '<li class="nav-break" aria-hidden="true"></li>' +
+        row2.join("");
+    } finally {
+      state.uiLang = prevUiLang;
+    }
   }
 
   function extraLink(href, label, activePath) {
