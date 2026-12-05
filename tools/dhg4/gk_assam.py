@@ -13,9 +13,9 @@ def rows():
         "চুকাফাই অসমত আহোম ৰাজ্য প্ৰতিষ্ঠা কৰিছিল।"))
     A(R("The Ahom kingdom was founded in Assam in which year?",
         "অসমত আহোম ৰাজ্য কোন বছৰত প্ৰতিষ্ঠা হৈছিল?",
-        [("1228", "১২২৮"), ("1526", "১৫২৬"), ("1281", "১২৮১"), ("1362", "১৩৬২")], 0,
+        [("1228", "1228"), ("1526", "1526"), ("1281", "1281"), ("1362", "1362")], 0,
         "Sukapha founded the Ahom kingdom in 1228.",
-        "চুকাফাই ১২২৮ চনত আহোম ৰাজ্য প্ৰতিষ্ঠা কৰিছিল।"))
+        "চুকাফাই 1228 চনত আহোম ৰাজ্য প্ৰতিষ্ঠা কৰিছিল।"))
     A(R("The first capital of the Ahom kingdom was which place?",
         "আহোম ৰাজ্যৰ প্ৰথম ৰাজধানী কোন ঠাই আছিল?",
         [("Charaideo", "চৰাইদেউ"), ("Rangpur", "ৰংপুৰ"), ("Jorhat", "যোৰহাট"), ("Sivasagar", "শিৱসাগৰ")], 0,
@@ -33,9 +33,9 @@ def rows():
         "চুহুংমুং বামুণী কোঁৱৰ উপাধিৰে জনাজাত।"))
     A(R("In which year was the Battle of Saraighat fought?",
         "সৰাইঘাটৰ যুদ্ধ কোন বছৰত হৈছিল?",
-        [("1671", "১৬৭১"), ("1663", "১৬৬৩"), ("1615", "১৬১৫"), ("1682", "১৬৮২")], 0,
+        [("1671", "1671"), ("1663", "1663"), ("1615", "1615"), ("1682", "1682")], 0,
         "The Battle of Saraighat was fought in 1671.",
-        "সৰাইঘাটৰ যুদ্ধ ১৬৭১ চনত হৈছিল।"))
+        "সৰাইঘাটৰ যুদ্ধ 1671 চনত হৈছিল।"))
     A(R("Who was the Mughal commander defeated by the Ahoms at Saraighat?",
         "সৰাইঘাটত আহোমসকলে কোন মোগল সেনাপতিক পৰাস্ত কৰিছিল?",
         [("Ram Singh", "ৰাম সিং"), ("Mir Jumla", "মিৰ জুমলা"), ("Asaf Khan", "আছাফ খান"), ("Shaista Khan", "শায়েস্তা খান")], 0,
@@ -77,10 +77,10 @@ def rows():
         "The Mua Mariya rebellion was led by Ragha Neog and Naharkhora Saikia.",
         "মোৱামৰীয়া বিদ্ৰোহ ৰাঘ নেওগ আৰু নাহৰখৰা শইকীয়াই চলাইছিল।"))
     A(R("Which rebellion against the British in Assam broke out in 1861?",
-        "অসমত ব্ৰিটিছৰ বিৰুদ্ধে ১৮৬১ চনত কোন বিদ্ৰোহ আৰম্ভ হৈছিল?",
+        "অসমত ব্ৰিটিছৰ বিৰুদ্ধে 1861 চনত কোন বিদ্ৰোহ আৰম্ভ হৈছিল?",
         [("Phulaguri Dhawa", "ফুলগুৰি ধাৱা"), ("Mua Mariya", "মোৱামৰীয়া"), ("Sepoy Mutiny", "চিপাহী বিদ্ৰোহ"), ("Barpeta revolt", "বৰপেটা বিদ্ৰোহ")], 0,
         "The Phulaguri Dhawa uprising against British taxation broke out in 1861.",
-        "ব্ৰিটিছ কৰৰ বিৰুদ্ধে ফুলগুৰি ধাৱা বিদ্ৰোহ ১৮৬১ চনত আৰম্ভ হৈছিল।"))
+        "ব্ৰিটিছ কৰৰ বিৰুদ্ধে ফুলগুৰি ধাৱা বিদ্ৰোহ 1861 চনত আৰম্ভ হৈছিল।"))
     A(R("Who was the first Chief Minister of Assam?",
         "অসমৰ প্ৰথম মুখ্যমন্ত্ৰী কোন আছিল?",
         [("Gopinath Bordoloi", "গোপীনাথ বৰদলৈ"), ("Bishnuram Medhi", "বিষ্ণুৰাম মেধি"), ("Bimala Prasad Chaliha", "বিমলা প্ৰসাদ চলিহা"), ("Sarat Chandra Sinha", "সৰৎ চন্দ্ৰ সিংহ")], 0,
@@ -88,24 +88,24 @@ def rows():
         "গোপীনাথ বৰদলৈ অসমৰ প্ৰথম মুখ্যমন্ত্ৰী আছিল।"))
     A(R("The Assam Accord was signed in which year?",
         "অসম চুক্তি কোন বছৰত স্বাক্ষৰিত হৈছিল?",
-        [("1985", "১৯৮৫"), ("1979", "১৯৭৯"), ("1971", "১৯৭১"), ("1990", "১৯৯০")], 0,
+        [("1985", "1985"), ("1979", "1979"), ("1971", "1971"), ("1990", "1990")], 0,
         "The Assam Accord was signed in 1985.",
-        "অসম চুক্তি ১৯৮৫ চনত স্বাক্ষৰিত হৈছিল।"))
+        "অসম চুক্তি 1985 চনত স্বাক্ষৰিত হৈছিল।"))
     A(R("Gauhati University was established in which year?",
         "গুৱাহাটী বিশ্ববিদ্যালয় কোন বছৰত প্ৰতিষ্ঠা হৈছিল?",
-        [("1948", "১৯৪৮"), ("1921", "১৯২১"), ("1957", "১৯৫৭"), ("1967", "১৯৬৭")], 0,
+        [("1948", "1948"), ("1921", "1921"), ("1957", "1957"), ("1967", "1967")], 0,
         "Gauhati University was established in 1948.",
-        "গুৱাহাটী বিশ্ববিদ্যালয় ১৯৪৮ চনত প্ৰতিষ্ঠা হৈছিল।"))
+        "গুৱাহাটী বিশ্ববিদ্যালয় 1948 চনত প্ৰতিষ্ঠা হৈছিল।"))
     A(R("The Sixth Schedule of the Constitution applies mainly to which region?",
         "সংবিধানৰ ষষ্ঠ অনুসূচি মূলতঃ কোন অঞ্চলত প্ৰযোজ্য?",
         [("Tribal areas of Assam and the North East", "অসম আৰু উত্তৰ-পূবৰ জনজাতীয় অঞ্চল"), ("Coastal states", "উপকূলীয় ৰাজ্য"), ("Union Territories only", "কেৱল কেন্দ্ৰীয় শাসিত অঞ্চল"), ("Metropolitan cities", "মহানগৰীয় চহৰ")], 0,
         "The Sixth Schedule governs administration of tribal areas in Assam and the North East.",
         "ষষ্ঠ অনুসূচিয়ে অসম আৰু উত্তৰ-পূবৰ জনজাতীয় অঞ্চলৰ প্ৰশাসন নিয়ন্ত্ৰণ কৰে।"))
     A(R("Which British officer is associated with the annexation of Assam in 1826?",
-        "১৮২৬ চনত অসম দখলৰ লগত কোন ব্ৰিটিছ বিষয়া জড়িত?",
+        "1826 চনত অসম দখলৰ লগত কোন ব্ৰিটিছ বিষয়া জড়িত?",
         [("David Scott", "ডেভিদ স্কট"), ("Lord Dalhousie", "লৰ্ড ডেলহাউছি"), ("Lord Curzon", "লৰ্ড কাৰ্জন"), ("Warren Hastings", "ৱাৰেন হেষ্টিংছ")], 0,
         "David Scott was the British officer who took charge of Assam after 1826.",
-        "১৮২৬ চনৰ পিছত অসমৰ ভাৰ লোৱা ব্ৰিটিছ বিষয়া ডেভিদ স্কট আছিল।"))
+        "1826 চনৰ পিছত অসমৰ ভাৰ লোৱা ব্ৰিটিছ বিষয়া ডেভিদ স্কট আছিল।"))
     A(R("The first Assamese monthly magazine 'Orunodoi' was published from which place?",
         "প্ৰথম অসমীয়া মাহেকীয়া আলোচনী 'অৰুণোদই' কোন ঠাইৰ পৰা প্ৰকাশ হৈছিল?",
         [("Sivasagar", "শিৱসাগৰ"), ("Guwahati", "গুৱাহাটী"), ("Jorhat", "যোৰহাট"), ("Dibrugarh", "ডিব্ৰুগড়")], 0,
@@ -117,10 +117,10 @@ def rows():
         "Gopinath Bordoloi is popularly known as Lokpriya.",
         "গোপীনাথ বৰদলৈক লোকপ্ৰিয় বুলি জনা যায়।"))
     A(R("Which Assamese martyr was hanged for his role in the 1857 revolt?",
-        "১৮৫৭ চনৰ বিদ্ৰোহত অংশ লোৱাৰ বাবে কোন অসমীয়া শ্বহীদক ফাঁচী দিয়া হৈছিল?",
+        "1857 চনৰ বিদ্ৰোহত অংশ লোৱাৰ বাবে কোন অসমীয়া শ্বহীদক ফাঁচী দিয়া হৈছিল?",
         [("Maniram Dewan", "মণিৰাম দেৱান"), ("Piyoli Phukan", "পিয়লি ফুকন"), ("Gomdhar Konwar", "গোমধৰ কোঁৱৰ"), ("Lachit Borphukan", "লাচিত বৰফুকন")], 0,
         "Maniram Dewan was hanged by the British in 1858 for his role in the revolt.",
-        "বিদ্ৰোহত অংশ লোৱাৰ বাবে ১৮৫৮ চনত ব্ৰিটিছে মণিৰাম দেৱানক ফাঁচী দিছিল।"))
+        "বিদ্ৰোহত অংশ লোৱাৰ বাবে 1858 চনত ব্ৰিটিছে মণিৰাম দেৱানক ফাঁচী দিছিল।"))
     A(R("The Ahom chronicles that record royal history are called what?",
         "ৰাজকীয় ইতিহাস লিপিবদ্ধ কৰা আহোম কালানুক্ৰমিক বুৰঞ্জীক কি বোলা হয়?",
         [("Buranji", "বুৰঞ্জী"), ("Charit", "চৰিত"), ("Puthi", "পুথি"), ("Sanchipat", "সাঁচিপাত")], 0,
@@ -133,9 +133,9 @@ def rows():
         "গদাধৰ সিংহক আগতে গদাপাণি বুলি জনা গৈছিল।"))
     A(R("In which year was Assam separated from Bengal to form a Chief Commissioner's province?",
         "অসমক বংগৰ পৰা বিভক্ত কৰি মুখ্য আয়ুক্তৰ প্ৰদেশ গঠন কৰা হৈছিল কোন বছৰত?",
-        [("1874", "১৮৭৪"), ("1905", "১৯০৫"), ("1912", "১৯১২"), ("1826", "১৮২৬")], 0,
+        [("1874", "1874"), ("1905", "1905"), ("1912", "1912"), ("1826", "1826")], 0,
         "Assam was separated from Bengal in 1874 as a Chief Commissioner's province.",
-        "১৮৭৪ চনত অসমক বংগৰ পৰা বিভক্ত কৰি মুখ্য আয়ুক্তৰ প্ৰদেশ কৰা হৈছিল।"))
+        "1874 চনত অসমক বংগৰ পৰা বিভক্ত কৰি মুখ্য আয়ুক্তৰ প্ৰদেশ কৰা হৈছিল।"))
     A(R("Which Ahom king introduced the 'Paik' system of labour organisation?",
         "কোন আহোম ৰজাই শ্ৰম সংগঠনৰ 'পাইক' প্ৰথা প্ৰৱৰ্তন কৰিছিল?",
         [("Suhungmung", "চুহুংমুং"), ("Sukapha", "চুকাফা"), ("Rudra Singha", "ৰুদ্ৰ সিংহ"), ("Pramatta Singha", "প্ৰমত্ত সিংহ")], 0,
@@ -145,14 +145,14 @@ def rows():
         "'অসম সাহিত্য সভা'ৰ প্ৰথম অধিৱেশন কোন ঠাইত অনুষ্ঠিত হৈছিল?",
         [("Sivasagar", "শিৱসাগৰ"), ("Guwahati", "গুৱাহাটী"), ("Tezpur", "তেজপুৰ"), ("Jorhat", "যোৰহাট")], 0,
         "The first Assam Sahitya Sabha session was held at Sivasagar in 1917.",
-        "প্ৰথম অসম সাহিত্য সভাৰ অধিৱেশন ১৯১৭ চনত শিৱসাগৰত অনুষ্ঠিত হৈছিল।"))
+        "প্ৰথম অসম সাহিত্য সভাৰ অধিৱেশন 1917 চনত শিৱসাগৰত অনুষ্ঠিত হৈছিল।"))
     A(R("Which Ahom general was also known as 'Lachit Borphukan' and fought against the Mughals?",
         "মোগলৰ বিৰুদ্ধে যুদ্ধ কৰা 'লাচিত বৰফুকন' নামৰ আহোম সেনাপতিজন কোন আছিল?",
         [("Lachit Borphukan", "লাচিত বৰফুকন"), ("Atan Buragohain", "আতন বুঢ়াগোহাঁই"), ("Momai Tamuli", "মোমাই তামুলী"), ("Laluksola Borphukan", "লালুকসোলা বৰফুকন")], 0,
         "Lachit Borphukan was the Ahom general who fought the Mughals.",
         "মোগলৰ বিৰুদ্ধে যুদ্ধ কৰা আহোম সেনাপতি লাচিত বৰফুকন আছিল।"))
     A(R("Who led the Ahom forces that resisted the Mughal invasion of 1662?",
-        "১৬৬২ চনৰ মোগল আক্ৰমণ প্ৰতিৰোধ কৰা আহোম সৈন্যৰ নেতৃত্ব কোনে দিছিল?",
+        "1662 চনৰ মোগল আক্ৰমণ প্ৰতিৰোধ কৰা আহোম সৈন্যৰ নেতৃত্ব কোনে দিছিল?",
         [("Lachit Borphukan", "লাচিত বৰফুকন"), ("Rudra Singha", "ৰুদ্ৰ সিংহ"), ("Naranarayana", "নৰনাৰায়ণ"), ("Piyoli Phukan", "পিয়লি ফুকন")], 0,
         "Lachit Borphukan led the Ahom resistance against the Mughal invasion.",
         "মোগল আক্ৰমণৰ বিৰুদ্ধে আহোম প্ৰতিৰোধ লাচিত বৰফুকনে চলাইছিল।"))

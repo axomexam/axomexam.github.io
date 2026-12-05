@@ -53,9 +53,9 @@ add("computer-002",
 add("computer-003",
   "One kilobyte is equal to",
   "এক কিল'বাইট কিৰ সমান",
-  [["1024 bytes", "১০২৪ বাইট"], ["1000 bytes", "১০০০ বাইট"], ["1024 bits", "১০২৪ বিট"], ["512 bytes", "৫১২ বাইট"]], 0,
+  [["1024 bytes", "1024 বাইট"], ["1000 bytes", "1000 বাইট"], ["1024 bits", "1024 বিট"], ["512 bytes", "512 বাইট"]], 0,
   "Memory is counted in powers of two, so a kilobyte is two to the tenth, that is 1024 bytes. Decimal 1000 is used only by disk makers.",
-  "স্মৃতি দুইৰ ঘাতত গণা হয়, সেয়ে এক কিল'বাইট = ২ ৰ ঘাত ১০ = ১০২৪ বাইট। ১০০০ কেবল ডিস্ক প্ৰস্তুতকাৰীয়ে ব্যৱহাৰ কৰে।");
+  "স্মৃতি দুইৰ ঘাতত গণা হয়, সেয়ে এক কিল'বাইট = 2 ৰ ঘাত 10 = 1024 বাইট। 1000 কেবল ডিস্ক প্ৰস্তুতকাৰীয়ে ব্যৱহাৰ কৰে।");
 
 add("computer-004",
   "The brain of a computer is the",
@@ -76,12 +76,12 @@ add("computer-006",
   "প্ৰথম ইলেক্ট্ৰনিক ডিজিটেল কম্পিউটাৰ আছিল",
   [["ENIAC", "ENIAC"], ["UNIVAC", "UNIVAC"], ["IBM 360", "IBM 360"], ["Altair", "আল্টেয়াৰ"]], 0,
   "ENIAC, completed in 1946, was the first general-purpose electronic digital computer. UNIVAC came later as a commercial machine.",
-  "১৯৪৬ চনত সম্পূৰ্ণ ENIAC প্ৰথম সাধাৰণ উদ্দেশ্যৰ ইলেক্ট্ৰনিক ডিজিটেল কম্পিউটাৰ আছিল। UNIVAC পিছত বাণিজ্যিক ৰূপে আহিল।");
+  "1946 চনত সম্পূৰ্ণ ENIAC প্ৰথম সাধাৰণ উদ্দেশ্যৰ ইলেক্ট্ৰনিক ডিজিটেল কম্পিউটাৰ আছিল। UNIVAC পিছত বাণিজ্যিক ৰূপে আহিল।");
 
 add("computer-007",
   "The number of bits in one byte is",
   "এক বাইটত থকা বিটৰ সংখ্যা",
-  [["8", "৮"], ["4", "৪"], ["16", "১৬"], ["2", "২"]], 0,
+  [["8", "8"], ["4", "4"], ["16", "16"], ["2", "2"]], 0,
   "A byte holds eight bits, enough to store one character. Four bits is a nibble and sixteen bits is a word on older machines.",
   "এক বাইটত আঠ বিট থাকে, যি এটা আখৰ ৰাখিবলৈ যথেষ্ট। চাৰি বিট নিবল আৰু ষোল্ল বিট পুৰণি যন্ত্ৰৰ শব্দ।");
 
@@ -109,7 +109,7 @@ add("computer-010",
 add("computer-011",
   "The base of the binary number system is",
   "দ্বিমিক সংখ্যা পদ্ধতিৰ ভিত্তি",
-  [["2", "২"], ["8", "৮"], ["10", "১০"], ["16", "১৬"]], 0,
+  [["2", "2"], ["8", "8"], ["10", "10"], ["16", "16"]], 0,
   "Binary uses only the digits zero and one, so its base is two. Base eight is octal and base sixteen is hexadecimal.",
   "দ্বিমিকে কেবল শূন্য আৰু এক ব্যৱহাৰ কৰে, সেয়ে ভিত্তি দুই। ভিত্তি আঠ অষ্টাল আৰু ভিত্তি ষোল্ল হেক্সাডেচিমেল।");
 
@@ -160,7 +160,7 @@ add("computer-018",
   "প্ৰচেছৰে এসময়ত কিমান বিট চম্ভালিব পাৰে সেয়া তাৰ",
   [["word length", "শব্দ দৈৰ্ঘ্য"], ["clock speed", "ঘড়ীৰ গতি"], ["bus width only", "কেৱল বাছ প্ৰস্থ"], ["cache size", "কেশ্ব আকাৰ"]], 0,
   "Word length describes how many bits move together through the processor, as in a 32-bit or 64-bit machine. Clock speed is cycles per second.",
-  "শব্দ দৈৰ্ঘ্যই প্ৰচেছৰৰ মাজেৰে একেলগে যোৱা বিটৰ সংখ্যা বুজায়, যেনে ৩২-বিট বা ৬৪-বিট। ঘড়ীৰ গতি প্ৰতি ছেকেণ্ডত চক্ৰ।");
+  "শব্দ দৈৰ্ঘ্যই প্ৰচেছৰৰ মাজেৰে একেলগে যোৱা বিটৰ সংখ্যা বুজায়, যেনে 32-বিট বা 64-বিট। ঘড়ীৰ গতি প্ৰতি ছেকেণ্ডত চক্ৰ।");
 
 add("computer-019",
   "Which of the following stores the largest amount of data?",
@@ -207,9 +207,9 @@ add("computer-024",
 add("computer-025",
   "One megabyte is equal to",
   "এক মেগাবাইট কিৰ সমান",
-  [["1024 kilobytes", "১০২৪ কিল'বাইট"], ["1024 bytes", "১০২৪ বাইট"], ["1000 kilobytes", "১০০০ কিল'বাইট"], ["1024 gigabytes", "১০২৪ গিগাবাইট"]], 0,
+  [["1024 kilobytes", "1024 কিল'বাইট"], ["1024 bytes", "1024 বাইট"], ["1000 kilobytes", "1000 কিল'বাইট"], ["1024 gigabytes", "1024 গিগাবাইট"]], 0,
   "Each step in memory is a factor of 1024, so a megabyte is 1024 kilobytes. A gigabyte would be 1024 megabytes.",
-  "স্মৃতিৰ প্ৰতিটো খোজ ১০২৪ গুণ, সেয়ে এক মেগাবাইট = ১০২৪ কিল'বাইট। এক গিগাবাইট ১০২৪ মেগাবাইট হ'ব।");
+  "স্মৃতিৰ প্ৰতিটো খোজ 1024 গুণ, সেয়ে এক মেগাবাইট = 1024 কিল'বাইট। এক গিগাবাইট 1024 মেগাবাইট হ'ব।");
 
 add("computer-026",
   "The first computer programmer is generally regarded as",
@@ -359,12 +359,12 @@ add("computer-046",
   "তথ্য বাছে এসময়ত কঢ়িয়া যোৱা বিটৰ সংখ্যাক কি বোলা হয়",
   [["width", "প্ৰস্থ"], ["speed", "গতি"], ["clock", "ঘড়ী"], ["cache", "কেশ্ব"]], 0,
   "Bus width counts the parallel lines, so a 64-bit bus carries 64 bits together. Speed is how often it does so.",
-  "বাছ প্ৰস্থই সমান্তৰাল ৰেখাৰ সংখ্যা গণে, সেয়ে ৬৪-বিট বাছে একেলগে ৬৪ বিট নিয়ে। গতিয়ে কিমান সঘন কৰে সেয়া বুজায়।");
+  "বাছ প্ৰস্থই সমান্তৰাল ৰেখাৰ সংখ্যা গণে, সেয়ে 64-বিট বাছে একেলগে 64 বিট নিয়ে। গতিয়ে কিমান সঘন কৰে সেয়া বুজায়।");
 
 add("computer-047",
   "Which of the following is an example of free and open source software?",
   "তলৰ কোনটো মুক্ত আৰু উন্মুক্ত উৎস ছফ্টৱেৰৰ উদাহৰণ",
-  [["LibreOffice", "লিব্ৰে অফিচ"], ["Microsoft Word", "মাইক্ৰ'ছফ্ট ৱৰ্ড"], ["Adobe Photoshop", "এড'বি ফট'শ্বপ"], ["Windows 11", "উইণ্ড'জ ১১"]], 0,
+  [["LibreOffice", "লিব্ৰে অফিচ"], ["Microsoft Word", "মাইক্ৰ'ছফ্ট ৱৰ্ড"], ["Adobe Photoshop", "এড'বি ফট'শ্বপ"], ["Windows 11", "উইণ্ড'জ 11"]], 0,
   "LibreOffice publishes its source code and may be used and modified freely. The others are proprietary.",
   "লিব্ৰে অফিচে নিজৰ উৎস ক'ড প্ৰকাশ কৰে আৰু মুক্তভাৱে ব্যৱহাৰ তথা সলনি কৰিব পাৰি। বাকীবোৰ মালিকানাধীন।");
 
@@ -436,7 +436,7 @@ add("computer-057",
   "তথ্যৰ একক সৰুৰপৰা ডাঙৰলৈ তলৰ কোনটো শুদ্ধ ক্ৰম",
   [["bit, byte, kilobyte, megabyte, gigabyte", "বিট, বাইট, কিল'বাইট, মেগাবাইট, গিগাবাইট"], ["byte, bit, megabyte, kilobyte, gigabyte", "বাইট, বিট, মেগাবাইট, কিল'বাইট, গিগাবাইট"], ["bit, byte, megabyte, kilobyte, gigabyte", "বিট, বাইট, মেগাবাইট, কিল'বাইট, গিগাবাইট"], ["kilobyte, bit, byte, megabyte, gigabyte", "কিল'বাইট, বিট, বাইট, মেগাবাইট, গিগাবাইট"]], 0,
   "Eight bits make a byte, then each step multiplies by 1024 through kilo, mega and giga. Any other order misplaces a unit.",
-  "আঠ বিটত এক বাইট, তাৰ পিছত কিল', মেগা, গিগা প্ৰতিটো খোজত ১০২৪ গুণ। আন ক্ৰমত একক ঠাই সলনি হয়।");
+  "আঠ বিটত এক বাইট, তাৰ পিছত কিল', মেগা, গিগা প্ৰতিটো খোজত 1024 গুণ। আন ক্ৰমত একক ঠাই সলনি হয়।");
 
 add("computer-058",
   "Which of the following is an example of a graphic output device?",
@@ -479,7 +479,7 @@ add("computer-062",
 add("computer-063",
   "In MS Excel, the cell reference A1 refers to",
   "MS এক্সেলত A1 কোষ নিৰ্দেশে বুজায়",
-  [["column A and row 1", "স্তম্ভ A আৰু শাৰী ১"], ["row A and column 1", "শাৰী A আৰু স্তম্ভ ১"], ["sheet A and cell 1", "শ্বীট A আৰু কোষ ১"], ["range A to 1", "A ৰপৰা 1 লৈ পৰিসৰ"]], 0,
+  [["column A and row 1", "স্তম্ভ A আৰু শাৰী 1"], ["row A and column 1", "শাৰী A আৰু স্তম্ভ 1"], ["sheet A and cell 1", "শ্বীট A আৰু কোষ 1"], ["range A to 1", "A ৰপৰা 1 লৈ পৰিসৰ"]], 0,
   "Excel names cells by column letter first and row number second, so A1 is the top left cell. Reversing them is the usual error.",
   "এক্সেলে কোষৰ নামত প্ৰথমে স্তম্ভৰ আখৰ আৰু পিছত শাৰীৰ সংখ্যা দিয়ে, সেয়ে A1 ওপৰ বাওঁৰ কোষ। ওলোটা কৰাটো সাধাৰণ ভুল।");
 
@@ -727,9 +727,9 @@ add("computer-097",
 add("computer-098",
   "The number of bits in an IPv6 address is",
   "IPv6 ঠিকনাত থকা বিটৰ সংখ্যা",
-  [["128", "১২৮"], ["32", "৩২"], ["64", "৬৪"], ["256", "২৫৬"]], 0,
+  [["128", "128"], ["32", "32"], ["64", "64"], ["256", "256"]], 0,
   "IPv6 uses 128 bits, giving an enormous address space. IPv4 uses only 32 bits, which is why addresses ran short.",
-  "IPv6 এ ১২৮ বিট ব্যৱহাৰ কৰে, সেয়ে বিশাল ঠিকনা স্থান। IPv4 ত কেবল ৩২ বিট, সেয়ে ঠিকনা কমি গৈছিল।");
+  "IPv6 এ 128 বিট ব্যৱহাৰ কৰে, সেয়ে বিশাল ঠিকনা স্থান। IPv4 ত কেবল 32 বিট, সেয়ে ঠিকনা কমি গৈছিল।");
 
 add("computer-099",
   "A unique hardware address burned into a network card is called the",
@@ -811,7 +811,7 @@ add("computer-109",
 add("computer-110",
   "Which of the following is an example of a web browser?",
   "তলৰ কোনটো ৱেব ব্ৰাউজাৰৰ উদাহৰণ",
-  [["Mozilla Firefox", "ম'জিলা ফায়াৰফক্স"], ["Windows 10", "উইণ্ড'জ ১০"], ["MS Excel", "MS এক্সেল"], ["Linux", "লিনাক্স"]], 0,
+  [["Mozilla Firefox", "ম'জিলা ফায়াৰফক্স"], ["Windows 10", "উইণ্ড'জ 10"], ["MS Excel", "MS এক্সেল"], ["Linux", "লিনাক্স"]], 0,
   "Firefox fetches and renders web pages. Windows and Linux are operating systems and Excel is a spreadsheet.",
   "ফায়াৰফক্সে ৱেব পৃষ্ঠা আনি দেখুৱায়। উইণ্ড'জ আৰু লিনাক্স অপাৰেটিং চিষ্টেম আৰু এক্সেল স্প্ৰেডশ্বীট।");
 
@@ -1110,10 +1110,10 @@ add("computer-151",
 
 add("computer-152",
   "The binary equivalent of the decimal number 10 is",
-  "দশমিক সংখ্যা ১০ ৰ দ্বিমিক ৰূপ",
-  [["1010", "১০১০"], ["1100", "১১০০"], ["1001", "১০০১"], ["1110", "১১১০"]], 0,
+  "দশমিক সংখ্যা 10 ৰ দ্বিমিক ৰূপ",
+  [["1010", "1010"], ["1100", "1100"], ["1001", "1001"], ["1110", "1110"]], 0,
   "Ten is eight plus two, which sets the eight and two place values, giving 1010. Reversing the last two digits gives the wrong 1001.",
-  "দহ মানে আঠ যোগ দুই, সেয়ে আঠ আৰু দুইৰ স্থানত এক, অৰ্থাৎ ১০১০। শেষৰ দুটা অংক ওলোটালে ভুলকৈ ১০০১ হয়।");
+  "দহ মানে আঠ যোগ দুই, সেয়ে আঠ আৰু দুইৰ স্থানত এক, অৰ্থাৎ 1010। শেষৰ দুটা অংক ওলোটালে ভুলকৈ 1001 হয়।");
 
 add("computer-153",
   "The primary key in a database table is used to",
@@ -1124,8 +1124,8 @@ add("computer-153",
 
 add("computer-154",
   "The decimal value of the binary number 1111 is",
-  "দ্বিমিক সংখ্যা ১১১১ ৰ দশমিক মান",
-  [["15", "১৫"], ["11", "১১"], ["16", "১৬"], ["8", "৮"]], 0,
+  "দ্বিমিক সংখ্যা 1111 ৰ দশমিক মান",
+  [["15", "15"], ["11", "11"], ["16", "16"], ["8", "8"]], 0,
   "Four ones mean eight plus four plus two plus one, that is fifteen. Sixteen would need a fifth bit set.",
   "চাৰিটা এক মানে আঠ যোগ চাৰি যোগ দুই যোগ এক = পোন্ধৰ। ষোল্ললৈ পঞ্চম বিট লাগিব।");
 
@@ -1139,7 +1139,7 @@ add("computer-155",
 add("computer-156",
   "The hexadecimal number system has a base of",
   "হেক্সাডেচিমেল সংখ্যা পদ্ধতিৰ ভিত্তি",
-  [["16", "১৬"], ["10", "১০"], ["8", "৮"], ["2", "২"]], 0,
+  [["16", "16"], ["10", "10"], ["8", "8"], ["2", "2"]], 0,
   "Hexadecimal uses sixteen symbols, zero to nine plus A to F. Base eight is octal and base two is binary.",
   "হেক্সাডেচিমেলে ষোল্ল চিহ্ন, শূন্যৰপৰা ন আৰু A ৰপৰা F। ভিত্তি আঠ অষ্টাল আৰু ভিত্তি দুই দ্বিমিক।");
 
@@ -1152,10 +1152,10 @@ add("computer-157",
 
 add("computer-158",
   "The binary addition of 101 and 11 gives",
-  "১০১ আৰু ১১ ৰ দ্বিমিক যোগফল",
-  [["1000", "১০০০"], ["110", "১১০"], ["111", "১১১"], ["1010", "১০১০"]], 0,
+  "101 আৰু 11 ৰ দ্বিমিক যোগফল",
+  [["1000", "1000"], ["110", "110"], ["111", "111"], ["1010", "1010"]], 0,
   "Five plus three is eight, and eight in binary is 1000. Writing 111 would ignore the carry.",
-  "পাঁচ যোগ তিনি = আঠ, আৰু দ্বিমিকে আঠ ১০০০। ১১১ লিখিলে হাত বঢ়োৱা উপেক্ষা হয়।");
+  "পাঁচ যোগ তিনি = আঠ, আৰু দ্বিমিকে আঠ 1000। 111 লিখিলে হাত বঢ়োৱা উপেক্ষা হয়।");
 
 add("computer-159",
   "Which SQL statement is used to retrieve data from a table?",
@@ -1167,7 +1167,7 @@ add("computer-159",
 add("computer-160",
   "One nibble is equal to",
   "এক নিবল কিৰ সমান",
-  [["4 bits", "৪ বিট"], ["8 bits", "৮ বিট"], ["2 bits", "২ বিট"], ["16 bits", "১৬ বিট"]], 0,
+  [["4 bits", "4 বিট"], ["8 bits", "8 বিট"], ["2 bits", "2 বিট"], ["16 bits", "16 বিট"]], 0,
   "A nibble is half a byte, that is four bits, and it is exactly one hexadecimal digit.",
   "নিবল আধা বাইট, অৰ্থাৎ চাৰি বিট, আৰু ই ঠিক এটা হেক্সাডেচিমেল অংক।");
 
@@ -1180,10 +1180,10 @@ add("computer-161",
 
 add("computer-162",
   "The decimal number 25 in binary is",
-  "দশমিক সংখ্যা ২৫ ৰ দ্বিমিক ৰূপ",
-  [["11001", "১১০০১"], ["10101", "১০১০১"], ["11010", "১১০১০"], ["10011", "১০০১১"]], 0,
+  "দশমিক সংখ্যা 25 ৰ দ্বিমিক ৰূপ",
+  [["11001", "11001"], ["10101", "10101"], ["11010", "11010"], ["10011", "10011"]], 0,
   "Twenty-five is sixteen plus eight plus one, so bits four, three and zero are set, giving 11001.",
-  "পঁচিশ মানে ষোল্ল যোগ আঠ যোগ এক, সেয়ে চাৰি, তিনি আৰু শূন্য স্থানত এক, অৰ্থাৎ ১১০০১।");
+  "পঁচিশ মানে ষোল্ল যোগ আঠ যোগ এক, সেয়ে চাৰি, তিনি আৰু শূন্য স্থানত এক, অৰ্থাৎ 11001।");
 
 add("computer-163",
   "A DBMS is used mainly to",
@@ -1194,10 +1194,10 @@ add("computer-163",
 
 add("computer-164",
   "The octal equivalent of the decimal number 8 is",
-  "দশমিক সংখ্যা ৮ ৰ অষ্টাল ৰূপ",
-  [["10", "১০"], ["8", "৮"], ["12", "১২"], ["18", "১৮"]], 0,
+  "দশমিক সংখ্যা 8 ৰ অষ্টাল ৰূপ",
+  [["10", "10"], ["8", "8"], ["12", "12"], ["18", "18"]], 0,
   "In base eight the digits run only to seven, so eight is written as one zero. The symbol 8 does not exist in octal.",
-  "ভিত্তি আঠত অংক কেবল সাতলৈকে, সেয়ে আঠক এক শূন্য লিখা হয়। অষ্টালত ৮ চিহ্ন নাই।");
+  "ভিত্তি আঠত অংক কেবল সাতলৈকে, সেয়ে আঠক এক শূন্য লিখা হয়। অষ্টালত 8 চিহ্ন নাই।");
 
 add("computer-165",
   "Which of the following is a database constraint that prevents null values?",
@@ -1208,8 +1208,8 @@ add("computer-165",
 
 add("computer-166",
   "The binary number 100000 has the decimal value",
-  "দ্বিমিক সংখ্যা ১০০০০০ ৰ দশমিক মান",
-  [["32", "৩২"], ["16", "১৬"], ["64", "৬৪"], ["8", "৮"]], 0,
+  "দ্বিমিক সংখ্যা 100000 ৰ দশমিক মান",
+  [["32", "32"], ["16", "16"], ["64", "64"], ["8", "8"]], 0,
   "A one followed by five zeros sets the two to the fifth place, which is thirty-two.",
   "একৰ পিছত পাঁচটা শূন্য মানে দুইৰ ঘাত পাঁচ স্থানত এক, অৰ্থাৎ বত্ৰিশ।");
 
@@ -1222,10 +1222,10 @@ add("computer-167",
 
 add("computer-168",
   "The result of subtracting 1 from the binary number 1000 is",
-  "দ্বিমিক সংখ্যা ১০০০ ৰপৰা ১ বিয়োগ কৰিলে পোৱা ফল",
-  [["111", "১১১"], ["0111 only", "কেৱল ০১১১"], ["1001", "১০০১"], ["999", "৯৯৯"]], 0,
+  "দ্বিমিক সংখ্যা 1000 ৰপৰা 1 বিয়োগ কৰিলে পোৱা ফল",
+  [["111", "111"], ["0111 only", "কেৱল 0111"], ["1001", "1001"], ["999", "999"]], 0,
   "Eight minus one is seven, which is 111 in binary. Nine would be addition, not subtraction.",
-  "আঠ বিয়োগ এক = সাত, যি দ্বিমিকে ১১১। ন হ'লে যোগ হ'ব, বিয়োগ নহয়।");
+  "আঠ বিয়োগ এক = সাত, যি দ্বিমিকে 111। ন হ'লে যোগ হ'ব, বিয়োগ নহয়।");
 
 add("computer-169",
   "A view in a database is",
@@ -1237,7 +1237,7 @@ add("computer-169",
 add("computer-170",
   "The hexadecimal digit F has the decimal value",
   "হেক্সাডেচিমেল অংক F ৰ দশমিক মান",
-  [["15", "১৫"], ["16", "১৬"], ["10", "১০"], ["5", "৫"]], 0,
+  [["15", "15"], ["16", "16"], ["10", "10"], ["5", "5"]], 0,
   "The digits run 0 to 9 and then A to F, so F is the sixteenth value counting from zero, that is fifteen.",
   "অংক শূন্যৰপৰা ন, তাৰ পিছত A ৰপৰা F, সেয়ে F শূন্যৰপৰা গণি ষোল্লতম, অৰ্থাৎ পোন্ধৰ।");
 
@@ -1250,10 +1250,10 @@ add("computer-171",
 
 add("computer-172",
   "The binary equivalent of the decimal number 7 is",
-  "দশমিক সংখ্যা ৭ ৰ দ্বিমিক ৰূপ",
-  [["111", "১১১"], ["101", "১০১"], ["110", "১১০"], ["1000", "১০০০"]], 0,
+  "দশমিক সংখ্যা 7 ৰ দ্বিমিক ৰূপ",
+  [["111", "111"], ["101", "101"], ["110", "110"], ["1000", "1000"]], 0,
   "Seven is four plus two plus one, so the first three bits are set. Eight would be 1000.",
-  "সাত মানে চাৰি যোগ দুই যোগ এক, সেয়ে প্ৰথম তিনি বিটত এক। আঠ হ'লে ১০০০।");
+  "সাত মানে চাৰি যোগ দুই যোগ এক, সেয়ে প্ৰথম তিনি বিটত এক। আঠ হ'লে 1000।");
 
 add("computer-173",
   "An index in a database is created mainly to",
@@ -1264,10 +1264,10 @@ add("computer-173",
 
 add("computer-174",
   "The hexadecimal equivalent of the binary number 1111 is",
-  "দ্বিমিক সংখ্যা ১১১১ ৰ হেক্সাডেচিমেল ৰূপ",
-  [["F", "F"], ["E", "E"], ["10", "১০"], ["15", "১৫"]], 0,
+  "দ্বিমিক সংখ্যা 1111 ৰ হেক্সাডেচিমেল ৰূপ",
+  [["F", "F"], ["E", "E"], ["10", "10"], ["15", "15"]], 0,
   "Four binary ones make fifteen, and fifteen is written F in hexadecimal. Writing 15 mixes the two bases.",
-  "চাৰিটা দ্বিমিক একে পোন্ধৰ কৰে, আৰু পোন্ধৰক হেক্সাডেচিমেলত F লিখা হয়। ১৫ লিখিলে দুয়ো ভিত্তি মিলি যায়।");
+  "চাৰিটা দ্বিমিক একে পোন্ধৰ কৰে, আৰু পোন্ধৰক হেক্সাডেচিমেলত F লিখা হয়। 15 লিখিলে দুয়ো ভিত্তি মিলি যায়।");
 
 add("computer-175",
   "Which of the following is not a type of database model?",
@@ -1278,10 +1278,10 @@ add("computer-175",
 
 add("computer-176",
   "The decimal number 100 in binary is",
-  "দশমিক সংখ্যা ১০০ ৰ দ্বিমিক ৰূপ",
-  [["1100100", "১১০০১০০"], ["1100010", "১১০০০১০"], ["1010100", "১০১০১০০"], ["1000100", "১০০০১০০"]], 0,
+  "দশমিক সংখ্যা 100 ৰ দ্বিমিক ৰূপ",
+  [["1100100", "1100100"], ["1100010", "1100010"], ["1010100", "1010100"], ["1000100", "1000100"]], 0,
   "One hundred is sixty-four plus thirty-two plus four, which sets those three bits in a seven-bit number, giving 1100100.",
-  "এশ মানে চৌষষ্ঠি যোগ বত্ৰিশ যোগ চাৰি, সেয়ে সাত বিটৰ সংখ্যাত সেই তিনি বিটত এক, অৰ্থাৎ ১১০০১০০।");
+  "এশ মানে চৌষষ্ঠি যোগ বত্ৰিশ যোগ চাৰি, সেয়ে সাত বিটৰ সংখ্যাত সেই তিনি বিটত এক, অৰ্থাৎ 1100100।");
 
 add("computer-177",
   "A relation in a relational database must have",
@@ -1292,10 +1292,10 @@ add("computer-177",
 
 add("computer-178",
   "The value of the binary fraction 0.1 in decimal is",
-  "দ্বিমিক ভগ্নাংশ ০.১ ৰ দশমিক মান",
-  [["0.5", "০.৫"], ["0.1", "০.১"], ["0.2", "০.২"], ["1.0", "১.০"]], 0,
+  "দ্বিমিক ভগ্নাংশ 0.1 ৰ দশমিক মান",
+  [["0.5", "0.5"], ["0.1", "0.1"], ["0.2", "0.2"], ["1.0", "1.0"]], 0,
   "The first place after the binary point means one half, so 0.1 in binary is 0.5 in decimal. Reading it as 0.1 is the common mistake.",
-  "দ্বিমিক বিন্দুৰ পিছৰ প্ৰথম স্থান মানে আধা, সেয়ে দ্বিমিক ০.১ = দশমিক ০.৫। ০.১ বুলি পঢ়াটো সাধাৰণ ভুল।");
+  "দ্বিমিক বিন্দুৰ পিছৰ প্ৰথম স্থান মানে আধা, সেয়ে দ্বিমিক 0.1 = দশমিক 0.5। 0.1 বুলি পঢ়াটো সাধাৰণ ভুল।");
 
 add("computer-179",
   "A relational database reduces duplication mainly through",
@@ -1307,7 +1307,7 @@ add("computer-179",
 add("computer-180",
   "The two digits used in the binary system are",
   "দ্বিমিক পদ্ধতিত ব্যৱহৃত দুটা অংক",
-  [["0 and 1", "০ আৰু ১"], ["1 and 2", "১ আৰু ২"], ["0 and 9", "০ আৰু ৯"], ["1 and 9", "১ আৰু ৯"]], 0,
+  [["0 and 1", "0 আৰু 1"], ["1 and 2", "1 আৰু 2"], ["0 and 9", "0 আৰু 9"], ["1 and 9", "1 আৰু 9"]], 0,
   "Binary is base two, so only zero and one exist. That matches the two states of a digital circuit, off and on.",
   "দ্বিমিক ভিত্তি দুই, সেয়ে কেবল শূন্য আৰু এক আছে। ই ডিজিটেল বৰ্তনীৰ দুটা অৱস্থা, বন্ধ আৰু চলিত,ৰ সৈতে মিলে।");
 

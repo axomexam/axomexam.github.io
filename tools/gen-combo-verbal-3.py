@@ -543,7 +543,7 @@ def gen_direction():
             q = f"A man walks {x} km {d}, {y} km {side}, {x} km {back} and {y} km {side_back}. How far is he from the starting point?"
             qa = f"এজন মানুহে {as_num(x)} কিমি {DIR_AS[d]}লৈ, {as_num(y)} কিমি {DIR_AS[side]}লৈ, {as_num(x)} কিমি {DIR_AS[back]}লৈ আৰু {as_num(y)} কিমি {DIR_AS[side_back]}লৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি স্থানৰ পৰা কিমান দূৰত?"
             exp = f"The four legs form a closed rectangle, so he returns to the starting point: 0 km."
-            expa = f"চাৰিওটা পদক্ষেপে এটা বন্ধ আয়ত গঠন কৰে, সেয়ে তেওঁ আৰম্ভণি স্থানলৈ ঘূৰি আহে: ০ কিমি।"
+            expa = f"চাৰিওটা পদক্ষেপে এটা বন্ধ আয়ত গঠন কৰে, সেয়ে তেওঁ আৰম্ভণি স্থানলৈ ঘূৰি আহে: 0 কিমি।"
         else:
             ans = abs(x - y)
             q = f"A man walks {x} km {d}, {y} km {side}, {x} km {back} and {x} km {side_back}. How far is he from the starting point?"
@@ -620,7 +620,7 @@ def gen_ranking():
             num_opt(ans),
             nw(ans, [ans + 1, ans - 1, top + bottom]),
             f"Total = {top} + {bottom} - 1 = {ans} students.",
-            f"মুঠ = {as_num(top)} + {as_num(bottom)} - ১ = {as_num(ans)} জন ছাত্ৰ।",
+            f"মুঠ = {as_num(top)} + {as_num(bottom)} - 1 = {as_num(ans)} জন ছাত্ৰ।",
             ("rank_total", {"top": top, "bottom": bottom}),
         )
 
@@ -637,7 +637,7 @@ def gen_ranking():
             num_opt(ans),
             nw(ans, [ans + 2, ans - 2, bottom]),
             f"Rank from top = {total} - {bottom} + 1 = {ans}.",
-            f"ওপৰৰ পৰা স্থান = {as_num(total)} - {as_num(bottom)} + ১ = {as_num(ans)}।",
+            f"ওপৰৰ পৰা স্থান = {as_num(total)} - {as_num(bottom)} + 1 = {as_num(ans)}।",
             ("rank_top", {"total": total, "bottom": bottom}),
         )
 
@@ -654,7 +654,7 @@ def gen_ranking():
             num_opt(ans),
             nw(ans, [ans + 2, ans - 1, top]),
             f"Rank from bottom = {total} - {top} + 1 = {ans}.",
-            f"তলৰ পৰা স্থান = {as_num(total)} - {as_num(top)} + ১ = {as_num(ans)}।",
+            f"তলৰ পৰা স্থান = {as_num(total)} - {as_num(top)} + 1 = {as_num(ans)}।",
             ("rank_bottom", {"total": total, "top": top}),
         )
 
@@ -672,7 +672,7 @@ def gen_ranking():
             num_opt(ans),
             nw(ans, [ans + 1, ans + 2, t2 - t1]),
             f"Students between = {t2} - {t1} - 1 = {ans}.",
-            f"মাজত থকা ছাত্ৰ = {as_num(t2)} - {as_num(t1)} - ১ = {as_num(ans)}।",
+            f"মাজত থকা ছাত্ৰ = {as_num(t2)} - {as_num(t1)} - 1 = {as_num(ans)}।",
             ("rank_between", {"t1": t1, "t2": t2}),
         )
 
@@ -740,7 +740,7 @@ def gen_ranking():
             num_opt(ans),
             nw(ans, [ans + 1, ans - 1, total - ans]),
             f"For an odd number {total}, the middle position is ({total} + 1) / 2 = {ans}.",
-            f"অযুগ্ম সংখ্যা {as_num(total)} ৰ বাবে মাজৰ স্থান ({as_num(total)} + ১) / ২ = {as_num(ans)}।",
+            f"অযুগ্ম সংখ্যা {as_num(total)} ৰ বাবে মাজৰ স্থান ({as_num(total)} + 1) / 2 = {as_num(ans)}।",
             ("rank_middle", {"total": total}),
         )
 
@@ -757,7 +757,7 @@ def gen_ranking():
             num_opt(ans),
             nw(ans, [ans + 1, ans - 1, left + right]),
             f"Total = {left} + {right} - 1 = {ans} students.",
-            f"মুঠ = {as_num(left)} + {as_num(right)} - ১ = {as_num(ans)} জন ছাত্ৰ।",
+            f"মুঠ = {as_num(left)} + {as_num(right)} - 1 = {as_num(ans)} জন ছাত্ৰ।",
             ("rank_row_total", {"left": left, "right": right}),
         )
 
@@ -776,7 +776,7 @@ def gen_ranking():
             num_opt(ans),
             nw(ans, [total - t1 + 1, ans + 1, ans - 1]),
             f"After the interchange, {a} is {ordinal(t2)} from the top. Rank from bottom = {total} - {t2} + 1 = {ans}.",
-            f"স্থান সলনি কৰাৰ পিছত {a_as} ওপৰৰ পৰা {as_num(t2)}তম। তলৰ পৰা স্থান = {as_num(total)} - {as_num(t2)} + ১ = {as_num(ans)}।",
+            f"স্থান সলনি কৰাৰ পিছত {a_as} ওপৰৰ পৰা {as_num(t2)}তম। তলৰ পৰা স্থান = {as_num(total)} - {as_num(t2)} + 1 = {as_num(ans)}।",
             ("rank_swap_bottom", {"total": total, "t1": t1, "t2": t2}),
         )
 

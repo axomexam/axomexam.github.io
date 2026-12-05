@@ -18,7 +18,7 @@ BASE = os.path.join(
     "general-awareness-gk-current-affairs", "static-gk-current-affairs",
 )
 
-AS_DIGITS = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
+AS_DIGITS = str.maketrans("0123456789", "0123456789")
 MONTHS_AS = {
     "January": "জানুৱাৰী", "February": "ফেব্ৰুৱাৰী", "March": "মাৰ্চ",
     "April": "এপ্ৰিল", "May": "মে'", "June": "জুন", "July": "জুলাই",
@@ -326,9 +326,9 @@ def build_awards():
         items.append(make_item(q2_en, q2_as, work, work, wrong_work, exp2_en, exp2_as, source, i))
         wrong_awards = [(x[0], x[0]) for x in others]
         q3_en = f"Which award did {winner} win in 2026?"
-        q3_as = f"২০২৬ চনত {winner}এ কোনটো বঁটা লাভ কৰিছিল?"
+        q3_as = f"2026 চনত {winner}এ কোনটো বঁটা লাভ কৰিছিল?"
         exp3_en = f"{winner} won the {award} for {work}."
-        exp3_as = f"২০২৬ চনত {winner}এ {work}ৰ বাবে {award} লাভ কৰিছিল।"
+        exp3_as = f"2026 চনত {winner}এ {work}ৰ বাবে {award} লাভ কৰিছিল।"
         items.append(make_item(q3_en, q3_as, award, award, wrong_awards, exp3_en, exp3_as, source, i))
     return finalise(items, 150, "awards-honours", 43)
 
@@ -417,7 +417,7 @@ def build_books():
         q1_en = f"Who is the author of '{title}'?"
         q1_as = f"'{title}' ৰ লেখক কোন?"
         exp1_en = f"'{title}' was written by {author}. In 2026 it {tag}."
-        exp1_as = f"'{title}' {author}এ লিখিছিল। ২০২৬ চনত ই {tag}।"
+        exp1_as = f"'{title}' {author}এ লিখিছিল। 2026 চনত ই {tag}।"
         items.append(make_item(q1_en, q1_as, author, author, wrong_authors, exp1_en, exp1_as, source, i))
         wrong_tags = [(x[2], x[2]) for x in others]
         if tag.startswith("was published in "):
@@ -433,15 +433,15 @@ def build_books():
             items.append(make_item(q2_en, q2_as, pub, pub, wrong_pubs, exp2_en, exp2_as, source, i))
         else:
             q2_en = f"Which statement about '{title}' is correct for 2026?"
-            q2_as = f"২০২৬ চনত '{title}'ৰ বিষয়ে কোনটো তথ্য শুদ্ধ?"
+            q2_as = f"2026 চনত '{title}'ৰ বিষয়ে কোনটো তথ্য শুদ্ধ?"
             exp2_en = f"'{title}' by {author} {tag}."
-            exp2_as = f"{author}ৰ '{title}' ২০২৬ চনত {tag}।"
+            exp2_as = f"{author}ৰ '{title}' 2026 চনত {tag}।"
             items.append(make_item(q2_en, q2_as, tag, tag, wrong_tags, exp2_en, exp2_as, source, i))
         wrong_titles = [(x[0], x[0]) for x in others]
         q3_en = f"Which book was written by {author}?"
         q3_as = f"{author}এ কোনখন গ্ৰন্থ লিখিছিল?"
         exp3_en = f"{author} wrote '{title}', which {tag}."
-        exp3_as = f"{author}এ '{title}' লিখিছিল, যিখন ২০২৬ চনত {tag}।"
+        exp3_as = f"{author}এ '{title}' লিখিছিল, যিখন 2026 চনত {tag}।"
         items.append(make_item(q3_en, q3_as, title, title, wrong_titles, exp3_en, exp3_as, source, i))
     return finalise(items, 150, "books-authors", 47)
 
@@ -589,9 +589,9 @@ def build_days():
         others = [x for x in selected if x[0] != day]
         wrong_dates = [(x[1], as_date(x[1])) for x in others]
         q1_en = f"On which date was {day} observed in 2026?"
-        q1_as = f"২০২৬ চনত {day} কোন তাৰিখে পালন কৰা হৈছিল?"
+        q1_as = f"2026 চনত {day} কোন তাৰিখে পালন কৰা হৈছিল?"
         exp1_en = f"{day} was observed on {date}."
-        exp1_as = f"২০২৬ চনত {day} {as_date(date)}ত পালন কৰা হৈছিল।"
+        exp1_as = f"2026 চনত {day} {as_date(date)}ত পালন কৰা হৈছিল।"
         items.append(make_item(q1_en, q1_as, date, as_date(date), wrong_dates, exp1_en, exp1_as, source, i))
         wrong_days = [(x[0], x[0]) for x in others if x[1] != date]
         same = [x[0] for x in selected if x[1] == date and x[0] != day]
@@ -689,15 +689,15 @@ def build_sports():
 ENRICH_TAILS = {
     "national-international-current-affairs": [
         (" This is a 2026 current-affairs event; link it with its date, place and the person or body involved.",
-         " এইটো ২০২৬ চনৰ চলিত ঘটনা; ঘটনা, তাৰিখ, স্থান আৰু সংশ্লিষ্ট ব্যক্তি একেলগে মনত ৰখা উচিত।"),
+         " এইটো 2026 চনৰ চলিত ঘটনা; ঘটনা, তাৰিখ, স্থান আৰু সংশ্লিষ্ট ব্যক্তি একেলগে মনত ৰখা উচিত।"),
         (" For Assam exams, the event name, venue and date form the likely question set.",
          " অসম পৰীক্ষাৰ বাবে ঘটনাৰ নাম, স্থান আৰু তাৰিখেই প্ৰশ্নৰ মূল অংশ।"),
         (" The development belongs to the 2026 national and international timeline and should be revised as a direct fact.",
-         " এই ঘটনাটো ২০২৬ চনৰ ৰাষ্ট্ৰীয়-আন্তৰ্জাতিক সময়ৰেখাৰ অংশ; প্ৰত্যক্ষ তথ্য হিচাপে পুনৰ চোৱা উচিত।"),
+         " এই ঘটনাটো 2026 চনৰ ৰাষ্ট্ৰীয়-আন্তৰ্জাতিক সময়ৰেখাৰ অংশ; প্ৰত্যক্ষ তথ্য হিচাপে পুনৰ চোৱা উচিত।"),
         (" Remember why the event matters, not just its name; the date and venue are equally askable.",
          " কেৱল নাম নহয়, ঘটনাৰ তাৰিখ আৰু স্থানো সোধা হয়।"),
         (" This item connects a 2026 development with its location and key person, a common exam pattern.",
-         " এইটো ২০২৬ চনৰ ঘটনা, স্থান আৰু সংশ্লিষ্ট ব্যক্তিৰ সৈতে মিলাই মনত ৰখা উচিত।"),
+         " এইটো 2026 চনৰ ঘটনা, স্থান আৰু সংশ্লিষ্ট ব্যক্তিৰ সৈতে মিলাই মনত ৰখা উচিত।"),
         (" The event is useful for both current-affairs and static-GK sections because it fixes a date and place.",
          " চলিত ঘটনা আৰু স্থিৰ জ্ঞান দুয়োটা অংশতে এই তথ্য সহায়ক।"),
         (" Keep the event, place and associated person together; that is how multiple-choice options are built.",
@@ -721,11 +721,11 @@ ENRICH_TAILS = {
         (" Remember the award, the winner and the citation, not just the winner's name.",
          " কেৱল বিজেতাৰ নাম নহয়, বঁটা আৰু উদ্ধৃতিও মনত ৰখা উচিত।"),
         (" The honour is major in its field and is part of the 2026 awards record.",
-         " এই সন্মান সংশ্লিষ্ট ক্ষেত্ৰত গুৰুত্বপূৰ্ণ আৰু ২০২৬ চনৰ বঁটা তালিকাৰ অংশ।"),
+         " এই সন্মান সংশ্লিষ্ট ক্ষেত্ৰত গুৰুত্বপূৰ্ণ আৰু 2026 চনৰ বঁটা তালিকাৰ অংশ।"),
     ],
     "sports": [
         (" This result is part of the 2026 sports record; remember winner, runner-up, venue and date.",
-         " এই ফলাফলটো ২০২৬ চনৰ ক্ৰীড়া তালিকাৰ অংশ; বিজেতা, ৰানাৰ্ছ-আপ, স্থান আৰু তাৰিখ মনত ৰখা উচিত।"),
+         " এই ফলাফলটো 2026 চনৰ ক্ৰীড়া তালিকাৰ অংশ; বিজেতা, ৰানাৰ্ছ-আপ, স্থান আৰু তাৰিখ মনত ৰখা উচিত।"),
         (" Sports questions often test the champion and runner-up together.",
          " ক্ৰীড়া প্ৰশ্নত প্ৰায়ে বিজেতা আৰু ৰানাৰ্ছ-আপ একেলগে সোধা হয়।"),
         (" The venue and date are as important as the winner in this result.",
@@ -739,7 +739,7 @@ ENRICH_TAILS = {
         (" Remember the final result with its venue and date.",
          " চূড়ান্ত ফলাফলটো স্থান আৰু তাৰিখৰ সৈতে মনত ৰখা উচিত।"),
         (" The result belongs to the 2026 sports timeline and is useful for direct questions.",
-         " এই ফলাফল ২০২৬ চনৰ ক্ৰীড়া সময়ৰেখাৰ অংশ আৰু প্ৰত্যক্ষ প্ৰশ্নৰ বাবে উপযোগী।"),
+         " এই ফলাফল 2026 চনৰ ক্ৰীড়া সময়ৰেখাৰ অংশ আৰু প্ৰত্যক্ষ প্ৰশ্নৰ বাবে উপযোগী।"),
     ],
 }
 
@@ -1417,15 +1417,15 @@ def build_sports():
         wrong_months = [(" ".join(x[4].split()[1:]), as_date(" ".join(x[4].split()[1:]))) for x in others]
         items.append(make_item(f"In which month was the {event} held?", f"{event} কোন মাহত অনুষ্ঠিত হৈছিল?", month, as_date(month), wrong_months,
                                f"The {event} was finalised in {month} at {venue}." if "medal table" in event else f"The {event} was held in {month} at {venue}.", f"{event} {as_date(month)}ত {venue}ত অনুষ্ঠিত হৈছিল।", source, i))
-    items.append(make_item("How many medals did India win at the Asian Games 2026?", "২০২৬ চনৰ এছিয়ান গেমছত ভাৰতে কিমান পদক লাভ কৰিছিল?",
-                           "85", "৮৫", [("84", "৮৪"), ("86", "৮৬"), ("83", "৮৩")],
+    items.append(make_item("How many medals did India win at the Asian Games 2026?", "2026 চনৰ এছিয়ান গেমছত ভাৰতে কিমান পদক লাভ কৰিছিল?",
+                           "85", "85", [("84", "84"), ("86", "86"), ("83", "83")],
                            "India won 85 medals at the 2026 Asian Games: 21 gold, 27 silver and 37 bronze. India finished fourth in the medal table.",
-                           "২০২৬ চনৰ এছিয়ান গেমছত ভাৰতে ৮৫ টা পদক লাভ কৰিছিল: ২১ স্বৰ্ণ, ২৭ ৰূপ আৰু ৩৭ ব্ৰঞ্জ। ভাৰত পদক তালিকাত চতুৰ্থ স্থানত আছিল।",
+                           "2026 চনৰ এছিয়ান গেমছত ভাৰতে 85 টা পদক লাভ কৰিছিল: 21 স্বৰ্ণ, 27 ৰূপ আৰু 37 ব্ৰঞ্জ। ভাৰত পদক তালিকাত চতুৰ্থ স্থানত আছিল।",
                            "https://en.wikipedia.org/wiki/India_at_the_2026_Asian_Games", len(SPORTS)))
-    items.append(make_item("How many medals did India win at the Commonwealth Games 2026?", "২০২৬ চনৰ কমনৱেলথ গেমছত ভাৰতে কিমান পদক লাভ কৰিছিল?",
-                           "39", "৩৯", [("38", "৩৮"), ("40", "৪০"), ("41", "৪১")],
+    items.append(make_item("How many medals did India win at the Commonwealth Games 2026?", "2026 চনৰ কমনৱেলথ গেমছত ভাৰতে কিমান পদক লাভ কৰিছিল?",
+                           "39", "39", [("38", "38"), ("40", "40"), ("41", "41")],
                            "India won 39 medals at the 2026 Commonwealth Games: 13 gold, 17 silver and 9 bronze. India finished fourth.",
-                           "২০২৬ চনৰ কমনৱেলথ গেমছত ভাৰতে ৩৯ টা পদক লাভ কৰিছিল: ১৩ স্বৰ্ণ, ১৭ ৰূপ আৰু ৯ ব্ৰঞ্জ। ভাৰত চতুৰ্থ স্থানত আছিল।",
+                           "2026 চনৰ কমনৱেলথ গেমছত ভাৰতে 39 টা পদক লাভ কৰিছিল: 13 স্বৰ্ণ, 17 ৰূপ আৰু 9 ব্ৰঞ্জ। ভাৰত চতুৰ্থ স্থানত আছিল।",
                            "https://www.bookofexams.in/notes/commonwealth-games-2026-india-medal-list", len(SPORTS) + 1))
     return finalise(items, 150, "sports", 59)
 

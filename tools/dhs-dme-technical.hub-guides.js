@@ -48,7 +48,7 @@ const SECTION = {
       "বেছিভাগ DHS আৰু DME প্ৰশ্নকাকতত কটা-অফ সংখ্যাত্মক যোগ্যতাই নিৰ্ধাৰণ কৰে। ইয়াত ত্ৰিশটা বিষয় আৰু প্ৰায় তিনি হাজাৰ প্ৰশ্ন আছে — সংখ্যা পদ্ধতিৰপৰা সম্ভাৱনালৈ — আৰু পদ্ধতি অভ্যাস কৰিলে প্ৰতিটোৱেই স্কুলীয়া গণিতৰে সমাধান হয়।",
     ],
     tips: [
-      ["Memorise tables to 20, squares to 30, cubes to 15 and the fraction-to-percentage table. Half the speed comes from these.", "২০ লৈকে পূৰণফল, ৩০ লৈকে বৰ্গ, ১৫ লৈকে ঘন আৰু ভগ্নাংশ-শতাংশৰ তালিকা মুখস্থ কৰা। আধা গতি ইয়াৰপৰাই আহে।"],
+      ["Memorise tables to 20, squares to 30, cubes to 15 and the fraction-to-percentage table. Half the speed comes from these.", "20 লৈকে পূৰণফল, 30 লৈকে বৰ্গ, 15 লৈকে ঘন আৰু ভগ্নাংশ-শতাংশৰ তালিকা মুখস্থ কৰা। আধা গতি ইয়াৰপৰাই আহে।"],
       ["Learn one formula per topic and write it at the top of your rough sheet before the paper starts.", "প্ৰতিটো বিষয়ৰ এটা সূত্ৰ শিকা আৰু প্ৰশ্নকাকত আৰম্ভ হোৱাৰ আগতে মোটাকাগত লিখি লোৱা।"],
       ["Practise in sets of twenty with a timer. Accuracy under time is the skill being tested, not accuracy alone.", "বিশটা প্ৰশ্নৰ ছেট সময় লগাই অনুশীলন কৰা। পৰীক্ষাত সময়ৰ সৈতে শুদ্ধতা পৰীক্ষা হয়।"],
       ["Redo every wrong sum after two days without looking at the solution. That is where the mark is actually gained.", "প্ৰতিটো ভুল অংক দুদিনৰ পিছত সমাধান নোচোৱাকৈ পুনৰ কৰা। তাতেই প্ৰকৃত নম্বৰ আহে।"],

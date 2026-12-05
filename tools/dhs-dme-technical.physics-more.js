@@ -89,7 +89,7 @@ add("physics-147",
 add("physics-148",
   "The mechanical advantage of a movable pulley used alone is",
   "অকলৈ ব্যৱহৃত চলন্ত কপাৰিৰ যান্ত্ৰিক লাভ",
-  [["2", "২"], ["1", "১"], ["0.5", "০.৫"], ["4", "৪"]], 0,
+  [["2", "2"], ["1", "1"], ["0.5", "0.5"], ["4", "4"]], 0,
   "Two rope segments share the load, so the effort is half the load and the mechanical advantage is two. A fixed pulley alone would give only one.",
   "দুটা ৰছাৰ অংশে ভাৰ ভাগ কৰে, সেয়ে প্ৰচেষ্টা ভাৰৰ আধা আৰু যান্ত্ৰিক লাভ দুই। অকলৈ স্থিৰ কপাৰিয়ে কেবল এক দিব।");
 
@@ -137,10 +137,10 @@ add("physics-154",
 
 add("physics-155",
   "The mechanical advantage of a machine that lifts a load of 200 N with an effort of 50 N is",
-  "৫০ নিউটন প্ৰচেষ্টাৰে ২০০ নিউটন ভাৰ তোলা যন্ত্ৰৰ যান্ত্ৰিক লাভ",
-  [["4", "৪"], ["0.25", "০.২৫"], ["250", "২৫০"], ["2", "২"]], 0,
+  "50 নিউটন প্ৰচেষ্টাৰে 200 নিউটন ভাৰ তোলা যন্ত্ৰৰ যান্ত্ৰিক লাভ",
+  [["4", "4"], ["0.25", "0.25"], ["250", "250"], ["2", "2"]], 0,
   "Mechanical advantage is load over effort, so 200 divided by 50 gives 4. The reciprocal 0.25 would be the case if effort exceeded load.",
-  "যান্ত্ৰিক লাভ ভাৰ ভাগ প্ৰচেষ্টা, সেয়ে ২০০ ভাগ ৫০ = ৪। ০.২৫ হ'ল হেতেন যদি প্ৰচেষ্টা ভাৰতকৈ বেছি হয়।");
+  "যান্ত্ৰিক লাভ ভাৰ ভাগ প্ৰচেষ্টা, সেয়ে 200 ভাগ 50 = 4। 0.25 হ'ল হেতেন যদি প্ৰচেষ্টা ভাৰতকৈ বেছি হয়।");
 
 add("physics-156",
   "In a lever of the second class the",
@@ -158,10 +158,10 @@ add("physics-157",
 
 add("physics-158",
   "A machine has a velocity ratio of 5 and an efficiency of 80 percent. Its mechanical advantage is",
-  "যন্ত্ৰ এটাৰ বেগ অনুপাত ৫ আৰু দক্ষতা ৮০ শতাংশ। ইয়াৰ যান্ত্ৰিক লাভ",
-  [["4", "৪"], ["6.25", "৬.২৫"], ["5", "৫"], ["0.8", "০.৮"]], 0,
+  "যন্ত্ৰ এটাৰ বেগ অনুপাত 5 আৰু দক্ষতা 80 শতাংশ। ইয়াৰ যান্ত্ৰিক লাভ",
+  [["4", "4"], ["6.25", "6.25"], ["5", "5"], ["0.8", "0.8"]], 0,
   "Efficiency is mechanical advantage divided by velocity ratio, so mechanical advantage is 0.8 times 5, that is 4. Multiplying instead gives the wrong 6.25.",
-  "দক্ষতা যান্ত্ৰিক লাভ ভাগ বেগ অনুপাত, সেয়ে যান্ত্ৰিক লাভ ০.৮ গুণ ৫ = ৪। ভুলকৈ পূৰণ কৰিলে ৬.২৫ হয়।");
+  "দক্ষতা যান্ত্ৰিক লাভ ভাগ বেগ অনুপাত, সেয়ে যান্ত্ৰিক লাভ 0.8 গুণ 5 = 4। ভুলকৈ পূৰণ কৰিলে 6.25 হয়।");
 
 add("physics-159",
   "A pulley system with three pulleys in a block and tackle can lift a load with an effort of",
@@ -180,7 +180,7 @@ add("physics-160",
 add("physics-161",
   "An ideal machine has an efficiency of",
   "আদৰ্শ যন্ত্ৰৰ দক্ষতা",
-  [["100 percent", "১০০ শতাংশ"], ["50 percent", "৫০ শতাংশ"], ["0 percent", "০ শতাংশ"], ["more than 100 percent", "১০০ শতাংশতকৈ বেছি"]], 0,
+  [["100 percent", "100 শতাংশ"], ["50 percent", "50 শতাংশ"], ["0 percent", "0 শতাংশ"], ["more than 100 percent", "100 শতাংশতকৈ বেছি"]], 0,
   "With no friction all the work input appears as work output, so efficiency is one hundred percent. No real machine reaches this.",
   "ঘৰ্ষণ নাথাকিলে সকলো কাম প্ৰদান কাম উৎপাদ হিচাপে ওলায়, সেয়ে দক্ষতা এশ শতাংশ। কোনো প্ৰকৃত যন্ত্ৰই ইয়াক নাপায়।");
 
@@ -215,7 +215,7 @@ add("physics-165",
 add("physics-166",
   "A movable pulley used with a fixed pulley gives a mechanical advantage of",
   "স্থিৰ কপাৰিৰ সৈতে ব্যৱহৃত চলন্ত কপাৰিৰ যান্ত্ৰিক লাভ",
-  [["2", "২"], ["1", "১"], ["4", "৪"], ["0.5", "০.৫"]], 0,
+  [["2", "2"], ["1", "1"], ["4", "4"], ["0.5", "0.5"]], 0,
   "The movable pulley halves the effort and the fixed one only redirects it, so the combination gives a mechanical advantage of two.",
   "চলন্ত কপাৰিয়ে প্ৰচেষ্টা আধা কৰে আৰু স্থিৰে কেবল দিশ সলায়, সেয়ে সংযোগে যান্ত্ৰিক লাভ দুই দিয়ে।");
 
@@ -281,7 +281,7 @@ add("physics-174",
 add("physics-175",
   "One kilometre is equal to",
   "এক কিলোমিটাৰ কিৰ সমান",
-  [["1000 metres", "১০০০ মিটাৰ"], ["100 metres", "১০০ মিটাৰ"], ["10000 metres", "১০০০০ মিটাৰ"], ["10 metres", "১০ মিটাৰ"]], 0,
+  [["1000 metres", "1000 মিটাৰ"], ["100 metres", "100 মিটাৰ"], ["10000 metres", "10000 মিটাৰ"], ["10 metres", "10 মিটাৰ"]], 0,
   "The prefix kilo means a thousand, so one kilometre is one thousand metres. One hundred would be a hectometre.",
   "কিলো উপসৰ্গই হাজাৰ বুজায়, সেয়ে এক কিলোমিটাৰ এক হাজাৰ মিটাৰ। এশ হ'লে হেক্টোমিটাৰ।");
 
@@ -297,12 +297,12 @@ add("physics-177",
   "আলোক বৰ্ষ কিৰ একক",
   [["distance", "দূৰত্ব"], ["time", "সময়"], ["brightness", "উজ্জ্বলতা"], ["speed", "গতি"]], 0,
   "A light year is the distance light covers in one year, about nine point four six times ten to the twelve kilometres. It is not a time.",
-  "আলোক বৰ্ষ মানে আলোকে এক বছৰত যোৱা দূৰত্ব, প্ৰায় ৯.৪৬ গুণ দহৰ ঘাত বাৰ কিলোমিটাৰ। ই সময় নহয়।");
+  "আলোক বৰ্ষ মানে আলোকে এক বছৰত যোৱা দূৰত্ব, প্ৰায় 9.46 গুণ দহৰ ঘাত বাৰ কিলোমিটাৰ। ই সময় নহয়।");
 
 add("physics-178",
   "The number of base units in the SI system is",
   "SI পদ্ধতিত মূল এককৰ সংখ্যা",
-  [["7", "৭"], ["3", "৩"], ["9", "৯"], ["12", "১২"]], 0,
+  [["7", "7"], ["3", "3"], ["9", "9"], ["12", "12"]], 0,
   "There are seven base units: metre, kilogram, second, ampere, kelvin, mole and candela. Every other unit is derived from these.",
   "সাতটা মূল একক: মিটাৰ, কিলোগ্ৰাম, ছেকেণ্ড, এম্পিয়াৰ, কেলভিন, মৌল আৰু কেন্দেলা। বাকী সকলো একক ইহঁতৰপৰা উৎপন্ন।");
 
@@ -316,7 +316,7 @@ add("physics-179",
 add("physics-180",
   "The least count of an ordinary metre scale is",
   "সাধাৰণ মিটাৰ স্কেলৰ ন্যূনতম গণনা",
-  [["1 millimetre", "১ মিলিমিটাৰ"], ["1 centimetre", "১ ছেন্টিমিটাৰ"], ["1 metre", "১ মিটাৰ"], ["0.1 millimetre", "০.১ মিলিমিটাৰ"]], 0,
+  [["1 millimetre", "1 মিলিমিটাৰ"], ["1 centimetre", "1 ছেন্টিমিটাৰ"], ["1 metre", "1 মিটাৰ"], ["0.1 millimetre", "0.1 মিলিমিটাৰ"]], 0,
   "The smallest division on a metre scale is one millimetre, so that is its least count. A screw gauge reaches a hundredth of a millimetre.",
   "মিটাৰ স্কেলৰ আটাই সৰু ভাগ এক মিলিমিটাৰ, সেয়ে সেয়াই ন্যূনতম গণনা। স্ক্ৰু গজে মিলিমিটাৰৰ এশ ভাগৰ এক ভাগ পায়।");
 
@@ -351,9 +351,9 @@ add("physics-184",
 add("physics-185",
   "Zero degree Celsius is equal to",
   "শূন্য ডিগ্ৰী ছেলছিয়াছ কিৰ সমান",
-  [["273 kelvin", "২৭৩ কেলভিন"], ["373 kelvin", "৩৭৩ কেলভিন"], ["100 kelvin", "১০০ কেলভিন"], ["0 kelvin", "০ কেলভিন"]], 0,
+  [["273 kelvin", "273 কেলভিন"], ["373 kelvin", "373 কেলভিন"], ["100 kelvin", "100 কেলভিন"], ["0 kelvin", "0 কেলভিন"]], 0,
   "The kelvin scale starts at absolute zero, which is minus 273 degrees Celsius, so zero Celsius is 273 kelvin. Zero kelvin is absolute zero itself.",
-  "কেলভিন মাপক নিৰপেক্ষ শূন্যৰপৰা আৰম্ভ, যি মাইনাছ ২৭৩ ডিগ্ৰী ছেলছিয়াছ, সেয়ে শূন্য ছেলছিয়াছ ২৭৩ কেলভিন। শূন্য কেলভিন নিজেই নিৰপেক্ষ শূন্য।");
+  "কেলভিন মাপক নিৰপেক্ষ শূন্যৰপৰা আৰম্ভ, যি মাইনাছ 273 ডিগ্ৰী ছেলছিয়াছ, সেয়ে শূন্য ছেলছিয়াছ 273 কেলভিন। শূন্য কেলভিন নিজেই নিৰপেক্ষ শূন্য।");
 
 add("physics-186",
   "The unit of power in the SI system is the",
@@ -413,10 +413,10 @@ add("physics-193",
 
 add("physics-194",
   "The measurement 5.00 m has how many significant figures?",
-  "৫.০০ মিটাৰ জোখত কিমান উল্লেখযোগ্য অংক আছে",
-  [["3", "৩"], ["1", "১"], ["2", "২"], ["5", "৫"]], 0,
+  "5.00 মিটাৰ জোখত কিমান উল্লেখযোগ্য অংক আছে",
+  [["3", "3"], ["1", "1"], ["2", "2"], ["5", "5"]], 0,
   "Trailing zeros after a decimal point are significant, so all three digits count. Writing only 5 would give one figure.",
-  "দশমিক বিন্দুৰ পিছৰ শেষৰ শূন্যবোৰ উল্লেখযোগ্য, সেয়ে তিনিওটা অংক গণা হয়। কেবল ৫ লিখিলে এক অংক হ'ব।");
+  "দশমিক বিন্দুৰ পিছৰ শেষৰ শূন্যবোৰ উল্লেখযোগ্য, সেয়ে তিনিওটা অংক গণা হয়। কেবল 5 লিখিলে এক অংক হ'ব।");
 
 add("physics-195",
   "Which of the following quantities has the same unit as work?",
@@ -449,9 +449,9 @@ add("physics-198",
 add("physics-199",
   "The value of one standard atmosphere in pascal is about",
   "এক প্ৰামাণ্য বায়ুমণ্ডলৰ পাস্কেলত মান প্ৰায়",
-  [["101300", "১০১৩০০"], ["1013", "১০১৩"], ["10130", "১০১৩০"], ["1013000", "১০১৩০০০"]], 0,
+  [["101300", "101300"], ["1013", "1013"], ["10130", "10130"], ["1013000", "1013000"]], 0,
   "Standard atmospheric pressure is about one hundred and one thousand three hundred pascal, that is 1.013 times ten to the five.",
-  "প্ৰামাণ্য বায়ুমণ্ডলীয় চাপ প্ৰায় এক লাখ এক হাজাৰ তিনি শ পাস্কেল, অৰ্থাৎ ১.০১৩ গুণ দহৰ ঘাত পাঁচ।");
+  "প্ৰামাণ্য বায়ুমণ্ডলীয় চাপ প্ৰায় এক লাখ এক হাজাৰ তিনি শ পাস্কেল, অৰ্থাৎ 1.013 গুণ দহৰ ঘাত পাঁচ।");
 
 /* ================= pressure-fluids ================= */
 useLeaf("pressure-fluids");
@@ -522,9 +522,9 @@ add("physics-208",
 add("physics-209",
   "The atmospheric pressure at sea level is about",
   "সমুদ্ৰপৃষ্ঠত বায়ুমণ্ডলীয় চাপ প্ৰায়",
-  [["76 cm of mercury", "৭৬ ছেন্টিমিটাৰ পাৰা"], ["13.6 cm of mercury", "১৩.৬ ছেন্টিমিটাৰ পাৰা"], ["100 cm of mercury", "১০০ ছেন্টিমিটাৰ পাৰা"], ["760 cm of mercury", "৭৬০ ছেন্টিমিটাৰ পাৰা"]], 0,
+  [["76 cm of mercury", "76 ছেন্টিমিটাৰ পাৰা"], ["13.6 cm of mercury", "13.6 ছেন্টিমিটাৰ পাৰা"], ["100 cm of mercury", "100 ছেন্টিমিটাৰ পাৰা"], ["760 cm of mercury", "760 ছেন্টিমিটাৰ পাৰা"]], 0,
   "Standard atmospheric pressure supports a mercury column of about seventy-six centimetres, which is one atmosphere. The figure 13.6 is the density of mercury.",
-  "প্ৰামাণ্য বায়ুমণ্ডলীয় চাপে প্ৰায় ছয়াতৰ ছেন্টিমিটাৰ পাৰাৰ স্তম্ভ ধৰি ৰাখে, যি এক বায়ুমণ্ডল। ১৩.৬ পাৰাৰ ঘনত্ব।");
+  "প্ৰামাণ্য বায়ুমণ্ডলীয় চাপে প্ৰায় ছয়াতৰ ছেন্টিমিটাৰ পাৰাৰ স্তম্ভ ধৰি ৰাখে, যি এক বায়ুমণ্ডল। 13.6 পাৰাৰ ঘনত্ব।");
 
 add("physics-210",
   "A barometer is used to measure",
@@ -543,7 +543,7 @@ add("physics-211",
 add("physics-212",
   "The relative density of a substance is the ratio of its density to the density of",
   "পদাৰ্থ এটাৰ আপেক্ষিক ঘনত্ব তাৰ ঘনত্ব আৰু কিৰ ঘনত্বৰ অনুপাত",
-  [["water at 4 degrees Celsius", "৪ ডিগ্ৰী ছেলছিয়াছত পানীৰ"], ["mercury", "পাৰাৰ"], ["air", "বায়ুৰ"], ["the substance itself", "পদাৰ্থটোৰ নিজৰ"]], 0,
+  [["water at 4 degrees Celsius", "4 ডিগ্ৰী ছেলছিয়াছত পানীৰ"], ["mercury", "পাৰাৰ"], ["air", "বায়ুৰ"], ["the substance itself", "পদাৰ্থটোৰ নিজৰ"]], 0,
   "Relative density compares a substance with water at four degrees, where water is most dense. It has no unit because it is a ratio.",
   "আপেক্ষিক ঘনত্বে পদাৰ্থক চাৰি ডিগ্ৰীত পানীৰ সৈতে তুলনা কৰে, যত পানী আটাই ঘন। অনুপাত হোৱা বাবে ইয়াৰ একক নাই।");
 
@@ -687,7 +687,7 @@ add("physics-231",
 add("physics-232",
   "The temperature at which the reading on the Celsius and Fahrenheit scales is the same is",
   "যি উষ্ণতাত ছেলছিয়াছ আৰু ফাৰেনহাইট মাপকৰ পঢ়া একেই",
-  [["minus 40 degrees", "মাইনাছ ৪০ ডিগ্ৰী"], ["0 degrees", "০ ডিগ্ৰী"], ["100 degrees", "১০০ ডিগ্ৰী"], ["32 degrees", "৩২ ডিগ্ৰী"]], 0,
+  [["minus 40 degrees", "মাইনাছ 40 ডিগ্ৰী"], ["0 degrees", "0 ডিগ্ৰী"], ["100 degrees", "100 ডিগ্ৰী"], ["32 degrees", "32 ডিগ্ৰী"]], 0,
   "Solving the conversion equation for equal readings gives minus forty, so both scales show the same number there.",
   "ৰূপান্তৰ সমীকৰণত দুয়ো পঢ়া সমান ধৰি সমাধান কৰিলে মাইনাছ চল্লিছ পোৱা যায়, সেয়ে তাত দুয়ো মাপকে একেই সংখ্যা দেখুৱায়।");
 
@@ -701,7 +701,7 @@ add("physics-233",
 add("physics-234",
   "One kilocalorie is equal to about",
   "এক কিল'কেলৰি প্ৰায় কিৰ সমান",
-  [["4186 joule", "৪১৮৬ জুল"], ["1000 joule", "১০০০ জুল"], ["4.186 joule", "৪.১৮৬ জুল"], ["100 joule", "১০০ জুল"]], 0,
+  [["4186 joule", "4186 জুল"], ["1000 joule", "1000 জুল"], ["4.186 joule", "4.186 জুল"], ["100 joule", "100 জুল"]], 0,
   "One kilocalorie, the heat needed to raise one kilogram of water by one degree, is about four thousand one hundred and eighty-six joule.",
   "এক কিল'কেলৰি, এক কিলোগ্ৰাম পানী এক ডিগ্ৰী বঢ়োৱা তাপ, প্ৰায় চাৰি হাজাৰ এশ ছয়াষ্টৰ জুল।");
 
@@ -778,7 +778,7 @@ add("physics-244",
 add("physics-245",
   "The normal temperature of the human body on the Celsius scale is about",
   "ছেলছিয়াছ মাপকত মানুহৰ শৰীৰৰ স্বাভাৱিক উষ্ণতা প্ৰায়",
-  [["37 degrees", "৩৭ ডিগ্ৰী"], ["98 degrees", "৯৮ ডিগ্ৰী"], ["27 degrees", "২৭ ডিগ্ৰী"], ["47 degrees", "৪৭ ডিগ্ৰী"]], 0,
+  [["37 degrees", "37 ডিগ্ৰী"], ["98 degrees", "98 ডিগ্ৰী"], ["27 degrees", "27 ডিগ্ৰী"], ["47 degrees", "47 ডিগ্ৰী"]], 0,
   "Normal body temperature is about thirty-seven degrees Celsius, which corresponds to about ninety-eight point six Fahrenheit.",
   "স্বাভাৱিক শৰীৰ উষ্ণতা প্ৰায় সাঁইত্ৰিছ ডিগ্ৰী ছেলছিয়াছ, যি প্ৰায় আঠানব্বৈ দশমিক ছয় ফাৰেনহাইট।");
 
@@ -797,7 +797,7 @@ add("physics-247",
   "চন্দ্ৰত মহাকৰ্ষণজনিত ত্বৰণৰ মান প্ৰায়",
   [["one sixth of that on the Earth", "পৃথিৱীৰ ছয় ভাগৰ এক ভাগ"], ["equal to that on the Earth", "পৃথিৱীৰ সমান"], ["six times that on the Earth", "পৃথিৱীৰ ছয় গুণ"], ["zero", "শূন্য"]], 0,
   "The Moon has much less mass and a smaller radius, so g there is about 1.6 against 9.8 on the Earth, roughly one sixth.",
-  "চন্দ্ৰৰ ভৰ বহু কম আৰু ব্যাসাৰ্ধ সৰু, সেয়ে তাত g প্ৰায় ১.৬ আৰু পৃথিৱীত ৯.৮, প্ৰায় ছয় ভাগৰ এক ভাগ।");
+  "চন্দ্ৰৰ ভৰ বহু কম আৰু ব্যাসাৰ্ধ সৰু, সেয়ে তাত g প্ৰায় 1.6 আৰু পৃথিৱীত 9.8, প্ৰায় ছয় ভাগৰ এক ভাগ।");
 
 add("physics-248",
   "A body taken to the Moon from the Earth has the same",
@@ -809,7 +809,7 @@ add("physics-248",
 add("physics-249",
   "The escape velocity from the Earth is about",
   "পৃথিৱীৰপৰা মুক্তি বেগ প্ৰায়",
-  [["11.2 kilometres per second", "১১.২ কিলোমিটাৰ প্ৰতি ছেকেণ্ড"], ["9.8 metres per second", "৯.৮ মিটাৰ প্ৰতি ছেকেণ্ড"], ["7.9 metres per second", "৭.৯ মিটাৰ প্ৰতি ছেকেণ্ড"], ["3 times ten to the eight metres per second", "৩ গুণ দহৰ ঘাত আঠ মিটাৰ প্ৰতি ছেকেণ্ড"]], 0,
+  [["11.2 kilometres per second", "11.2 কিলোমিটাৰ প্ৰতি ছেকেণ্ড"], ["9.8 metres per second", "9.8 মিটাৰ প্ৰতি ছেকেণ্ড"], ["7.9 metres per second", "7.9 মিটাৰ প্ৰতি ছেকেণ্ড"], ["3 times ten to the eight metres per second", "3 গুণ দহৰ ঘাত আঠ মিটাৰ প্ৰতি ছেকেণ্ড"]], 0,
   "A body must be given about eleven point two kilometres per second to break free of the Earth's gravity. That is far beyond any ordinary speed.",
   "বস্তু এটাই পৃথিৱীৰ মহাকৰ্ষণ এৰিবলৈ প্ৰায় এঘাৰ দশমিক দুই কিলোমিটাৰ প্ৰতি ছেকেণ্ড বেগ পাব লাগে। যি সাধাৰণ গতিৰ বহু ওপৰত।");
 
@@ -858,14 +858,14 @@ add("physics-255",
 add("physics-256",
   "The gravitational constant G has the value",
   "মহাকৰ্ষণ ধ্ৰুৱক G ৰ মান",
-  [["6.67 times ten to the power minus eleven", "৬.৬৭ গুণ দহৰ ঘাত মাইনাছ এঘাৰ"], ["9.8", "৯.৮"], ["6.02 times ten to the power twenty-three", "৬.০২ গুণ দহৰ ঘাত তেইছ"], ["3 times ten to the power eight", "৩ গুণ দহৰ ঘাত আঠ"]], 0,
+  [["6.67 times ten to the power minus eleven", "6.67 গুণ দহৰ ঘাত মাইনাছ এঘাৰ"], ["9.8", "9.8"], ["6.02 times ten to the power twenty-three", "6.02 গুণ দহৰ ঘাত তেইছ"], ["3 times ten to the power eight", "3 গুণ দহৰ ঘাত আঠ"]], 0,
   "G is about six point six seven times ten to the power minus eleven in SI units, measured by Cavendish. The value 9.8 is g, not G.",
-  "G প্ৰায় ছয় দশমিক ছয় সাত গুণ দহৰ ঘাত মাইনাছ এঘাৰ SI এককত, কেভেণ্ডিছে জুখিছিল। ৯.৮ হ'ল g, G নহয়।");
+  "G প্ৰায় ছয় দশমিক ছয় সাত গুণ দহৰ ঘাত মাইনাছ এঘাৰ SI এককত, কেভেণ্ডিছে জুখিছিল। 9.8 হ'ল g, G নহয়।");
 
 add("physics-257",
   "The weight of a body of mass 10 kg on the Earth is about",
-  "পৃথিৱীত ১০ কিলোগ্ৰাম ভৰৰ বস্তুৰ ওজন প্ৰায়",
-  [["98 newton", "৯৮ নিউটন"], ["10 newton", "১০ নিউটন"], ["9.8 newton", "৯.৮ নিউটন"], ["980 newton", "৯৮০ নিউটন"]], 0,
+  "পৃথিৱীত 10 কিলোগ্ৰাম ভৰৰ বস্তুৰ ওজন প্ৰায়",
+  [["98 newton", "98 নিউটন"], ["10 newton", "10 নিউটন"], ["9.8 newton", "9.8 নিউটন"], ["980 newton", "980 নিউটন"]], 0,
   "Weight is mass times g, so ten times nine point eight gives ninety-eight newton. Ten newton would be the weight of about one kilogram.",
   "ওজন ভৰ গুণ g, সেয়ে দহ গুণ ন দশমিক আঠ = আঠানব্বৈ নিউটন। দহ নিউটন প্ৰায় এক কিলোগ্ৰামৰ ওজন।");
 
@@ -879,7 +879,7 @@ add("physics-258",
 add("physics-259",
   "The time period of a satellite close to the Earth's surface is about",
   "পৃথিৱীৰ পৃষ্ঠৰ ওচৰত উপগ্ৰহ এটাৰ কাল প্ৰায়",
-  [["84 minutes", "৮৪ মিনিট"], ["24 hours", "২৪ ঘণ্টা"], ["1 hour", "১ ঘণ্টা"], ["365 days", "৩৬৫ দিন"]], 0,
+  [["84 minutes", "84 মিনিট"], ["24 hours", "24 ঘণ্টা"], ["1 hour", "1 ঘণ্টা"], ["365 days", "365 দিন"]], 0,
   "A low orbit satellite circles the Earth in roughly eighty-four minutes. Twenty-four hours is the period of a geostationary orbit, far higher up.",
   "নিম্ন কক্ষপথৰ উপগ্ৰহই প্ৰায় চৌৰাশি মিনিটত পৃথিৱী প্ৰদক্ষিণ কৰে। চৌৱিছ ঘণ্টা ভূ-স্থিৰ কক্ষপথৰ কাল, যি বহু ওপৰত।");
 
@@ -928,7 +928,7 @@ add("physics-265",
 add("physics-266",
   "The gravitational force between two one kilogram bodies placed one metre apart is about",
   "এক মিটাৰ দূৰত্বত ৰখা এক কিলোগ্ৰামৰ দুটা বস্তুৰ মাজৰ মহাকৰ্ষণ বল প্ৰায়",
-  [["6.67 times ten to the power minus eleven newton", "৬.৬৭ গুণ দহৰ ঘাত মাইনাছ এঘাৰ নিউটন"], ["9.8 newton", "৯.৮ নিউটন"], ["1 newton", "১ নিউটন"], ["6.67 newton", "৬.৬৭ নিউটন"]], 0,
+  [["6.67 times ten to the power minus eleven newton", "6.67 গুণ দহৰ ঘাত মাইনাছ এঘাৰ নিউটন"], ["9.8 newton", "9.8 নিউটন"], ["1 newton", "1 নিউটন"], ["6.67 newton", "6.67 নিউটন"]], 0,
   "Substituting both masses as one kilogram and distance as one metre gives G itself, which is tiny. That is why we do not notice the pull between everyday objects.",
   "দুয়ো ভৰ এক কিলোগ্ৰাম আৰু দূৰত্ব এক মিটাৰ দিলে G নিজেই পোৱা যায়, যি অতি সৰু। সেয়ে দৈনন্দিন বস্তুৰ মাজৰ টান আমি নুবুজোঁ।");
 
@@ -972,22 +972,22 @@ add("physics-271",
 
 add("physics-272",
   "A car starts from rest and reaches a speed of 20 metres per second in 4 seconds. Its acceleration is",
-  "গাড়ী এখনে স্থিৰ অৱস্থাৰপৰা আৰম্ভ কৰি ৪ ছেকেণ্ডত ২০ মিটাৰ প্ৰতি ছেকেণ্ড বেগ পায়। তাৰ ত্বৰণ",
-  [["5 metres per second squared", "৫ মিটাৰ প্ৰতি ছেকেণ্ড বৰ্গ"], ["80 metres per second squared", "৮০ মিটাৰ প্ৰতি ছেকেণ্ড বৰ্গ"], ["0.2 metres per second squared", "০.২ মিটাৰ প্ৰতি ছেকেণ্ড বৰ্গ"], ["24 metres per second squared", "২৪ মিটাৰ প্ৰতি ছেকেণ্ড বৰ্গ"]], 0,
+  "গাড়ী এখনে স্থিৰ অৱস্থাৰপৰা আৰম্ভ কৰি 4 ছেকেণ্ডত 20 মিটাৰ প্ৰতি ছেকেণ্ড বেগ পায়। তাৰ ত্বৰণ",
+  [["5 metres per second squared", "5 মিটাৰ প্ৰতি ছেকেণ্ড বৰ্গ"], ["80 metres per second squared", "80 মিটাৰ প্ৰতি ছেকেণ্ড বৰ্গ"], ["0.2 metres per second squared", "0.2 মিটাৰ প্ৰতি ছেকেণ্ড বৰ্গ"], ["24 metres per second squared", "24 মিটাৰ প্ৰতি ছেকেণ্ড বৰ্গ"]], 0,
   "Acceleration is the change in speed divided by the time taken, so twenty divided by four gives five. Multiplying the two would give eighty.",
   "ত্বৰণ দ্ৰুতিৰ পৰিৱৰ্তন ভাগ লোৱা সময়, সেয়ে বিছ ভাগ চাৰি = পাঁচ। দুয়োটা পূৰণ কৰিলে আশী হ'ল হেতেন।");
 
 add("physics-273",
   "The momentum of a body of mass 2 kg moving at 3 metres per second is",
-  "৩ মিটাৰ প্ৰতি ছেকেণ্ডে চলা ২ কিলোগ্ৰাম ভৰৰ বস্তুৰ ভৰবেগ",
-  [["6 kilogram metre per second", "৬ কিলোগ্ৰাম মিটাৰ প্ৰতি ছেকেণ্ড"], ["1.5 kilogram metre per second", "১.৫ কিলোগ্ৰাম মিটাৰ প্ৰতি ছেকেণ্ড"], ["5 kilogram metre per second", "৫ কিলোগ্ৰাম মিটাৰ প্ৰতি ছেকেণ্ড"], ["0.67 kilogram metre per second", "০.৬৭ কিলোগ্ৰাম মিটাৰ প্ৰতি ছেকেণ্ড"]], 0,
+  "3 মিটাৰ প্ৰতি ছেকেণ্ডে চলা 2 কিলোগ্ৰাম ভৰৰ বস্তুৰ ভৰবেগ",
+  [["6 kilogram metre per second", "6 কিলোগ্ৰাম মিটাৰ প্ৰতি ছেকেণ্ড"], ["1.5 kilogram metre per second", "1.5 কিলোগ্ৰাম মিটাৰ প্ৰতি ছেকেণ্ড"], ["5 kilogram metre per second", "5 কিলোগ্ৰাম মিটাৰ প্ৰতি ছেকেণ্ড"], ["0.67 kilogram metre per second", "0.67 কিলোগ্ৰাম মিটাৰ প্ৰতি ছেকেণ্ড"]], 0,
   "Momentum is mass times velocity, so two times three gives six. Dividing instead would give the wrong 0.67.",
-  "ভৰবেগ ভৰ গুণ বেগ, সেয়ে দুই গুণ তিনি = ছয়। ভাগ কৰিলে ভুলকৈ ০.৬৭ হয়।");
+  "ভৰবেগ ভৰ গুণ বেগ, সেয়ে দুই গুণ তিনি = ছয়। ভাগ কৰিলে ভুলকৈ 0.67 হয়।");
 
 add("physics-274",
   "A force of 10 N acts on a mass of 2 kg. The acceleration produced is",
-  "২ কিলোগ্ৰাম ভৰত ১০ নিউটন বলে ক্ৰিয়া কৰে। সৃষ্টি হোৱা ত্বৰণ",
-  [["5 metres per second squared", "৫ মিটাৰ প্ৰতি ছেকেণ্ড বৰ্গ"], ["20 metres per second squared", "২০ মিটাৰ প্ৰতি ছেকেণ্ড বৰ্গ"], ["0.2 metres per second squared", "০.২ মিটাৰ প্ৰতি ছেকেণ্ড বৰ্গ"], ["12 metres per second squared", "১২ মিটাৰ প্ৰতি ছেকেণ্ড বৰ্গ"]], 0,
+  "2 কিলোগ্ৰাম ভৰত 10 নিউটন বলে ক্ৰিয়া কৰে। সৃষ্টি হোৱা ত্বৰণ",
+  [["5 metres per second squared", "5 মিটাৰ প্ৰতি ছেকেণ্ড বৰ্গ"], ["20 metres per second squared", "20 মিটাৰ প্ৰতি ছেকেণ্ড বৰ্গ"], ["0.2 metres per second squared", "0.2 মিটাৰ প্ৰতি ছেকেণ্ড বৰ্গ"], ["12 metres per second squared", "12 মিটাৰ প্ৰতি ছেকেণ্ড বৰ্গ"]], 0,
   "Newton's second law gives force equal to mass times acceleration, so acceleration is ten divided by two, that is five.",
   "নিউটনৰ দ্বিতীয় সূত্ৰে বল = ভৰ গুণ ত্বৰণ, সেয়ে ত্বৰণ দহ ভাগ দুই = পাঁচ।");
 
@@ -1007,8 +1007,8 @@ add("physics-276",
 
 add("physics-277",
   "A body of mass 5 kg is at rest. Its momentum is",
-  "৫ কিলোগ্ৰাম ভৰৰ বস্তু এটা স্থিৰ অৱস্থাত। তাৰ ভৰবেগ",
-  [["zero", "শূন্য"], ["5 kilogram metre per second", "৫ কিলোগ্ৰাম মিটাৰ প্ৰতি ছেকেণ্ড"], ["49 kilogram metre per second", "৪৯ কিলোগ্ৰাম মিটাৰ প্ৰতি ছেকেণ্ড"], ["infinite", "অসীম"]], 0,
+  "5 কিলোগ্ৰাম ভৰৰ বস্তু এটা স্থিৰ অৱস্থাত। তাৰ ভৰবেগ",
+  [["zero", "শূন্য"], ["5 kilogram metre per second", "5 কিলোগ্ৰাম মিটাৰ প্ৰতি ছেকেণ্ড"], ["49 kilogram metre per second", "49 কিলোগ্ৰাম মিটাৰ প্ৰতি ছেকেণ্ড"], ["infinite", "অসীম"]], 0,
   "Momentum is mass times velocity, and the velocity of a body at rest is zero, so the momentum is zero whatever the mass.",
   "ভৰবেগ ভৰ গুণ বেগ, আৰু স্থিৰ বস্তুৰ বেগ শূন্য, সেয়ে ভৰ যিয়েই নহওক ভৰবেগ শূন্য।");
 
@@ -1035,17 +1035,17 @@ add("physics-280",
 
 add("physics-281",
   "A body is thrown up with a velocity of 20 metres per second. The maximum height reached is about",
-  "বস্তু এটা ২০ মিটাৰ প্ৰতি ছেকেণ্ড বেগৰে ওপৰলৈ দলিয়া হয়। পোৱা সৰ্বোচ্চ উচ্চতা প্ৰায়",
-  [["20 metres", "২০ মিটাৰ"], ["40 metres", "৪০ মিটাৰ"], ["10 metres", "১০ মিটাৰ"], ["200 metres", "২০০ মিটাৰ"]], 0,
+  "বস্তু এটা 20 মিটাৰ প্ৰতি ছেকেণ্ড বেগৰে ওপৰলৈ দলিয়া হয়। পোৱা সৰ্বোচ্চ উচ্চতা প্ৰায়",
+  [["20 metres", "20 মিটাৰ"], ["40 metres", "40 মিটাৰ"], ["10 metres", "10 মিটাৰ"], ["200 metres", "200 মিটাৰ"]], 0,
   "Height is velocity squared divided by twice g, so four hundred divided by nineteen point six gives about twenty metres. Forty would be the case if g were five.",
   "উচ্চতা বেগৰ বৰ্গ ভাগ দুই গুণ g, সেয়ে চাৰি শ ভাগ উনৈছ দশমিক ছয় = প্ৰায় বিছ মিটাৰ। g পাঁচ হ'লে চল্লিছ হ'ল হেতেন।");
 
 add("physics-282",
   "A cricket ball of mass 0.15 kg moving at 20 metres per second has a momentum of",
-  "২০ মিটাৰ প্ৰতি ছেকেণ্ডে চলা ০.১৫ কিলোগ্ৰাম ভৰৰ ক্ৰিকেট বলৰ ভৰবেগ",
-  [["3 kilogram metre per second", "৩ কিলোগ্ৰাম মিটাৰ প্ৰতি ছেকেণ্ড"], ["133 kilogram metre per second", "১৩৩ কিলোগ্ৰাম মিটাৰ প্ৰতি ছেকেণ্ড"], ["20.15 kilogram metre per second", "২০.১৫ কিলোগ্ৰাম মিটাৰ প্ৰতি ছেকেণ্ড"], ["0.0075 kilogram metre per second", "০.০০৭৫ কিলোগ্ৰাম মিটাৰ প্ৰতি ছেকেণ্ড"]], 0,
+  "20 মিটাৰ প্ৰতি ছেকেণ্ডে চলা 0.15 কিলোগ্ৰাম ভৰৰ ক্ৰিকেট বলৰ ভৰবেগ",
+  [["3 kilogram metre per second", "3 কিলোগ্ৰাম মিটাৰ প্ৰতি ছেকেণ্ড"], ["133 kilogram metre per second", "133 কিলোগ্ৰাম মিটাৰ প্ৰতি ছেকেণ্ড"], ["20.15 kilogram metre per second", "20.15 কিলোগ্ৰাম মিটাৰ প্ৰতি ছেকেণ্ড"], ["0.0075 kilogram metre per second", "0.0075 কিলোগ্ৰাম মিটাৰ প্ৰতি ছেকেণ্ড"]], 0,
   "Momentum is mass times velocity, so zero point one five times twenty gives three. Dividing would give the small figure 0.0075.",
-  "ভৰবেগ ভৰ গুণ বেগ, সেয়ে ০.১৫ গুণ ২০ = ৩। ভাগ কৰিলে সৰু সংখ্যা ০.০০৭৫ হয়।");
+  "ভৰবেগ ভৰ গুণ বেগ, সেয়ে 0.15 গুণ 20 = 3। ভাগ কৰিলে সৰু সংখ্যা 0.0075 হয়।");
 
 add("physics-283",
   "The resistive force that acts on a body moving through a fluid is called",
@@ -1066,8 +1066,8 @@ add("physics-284",
 
 add("physics-285",
   "The work done when a force of 10 N moves a body through 5 m in the direction of the force is",
-  "১০ নিউটন বলে বস্তু এটাক বলৰ দিশত ৫ মিটাৰ লৰালে কৰা কাম",
-  [["50 joule", "৫০ জুল"], ["2 joule", "২ জুল"], ["15 joule", "১৫ জুল"], ["0.5 joule", "০.৫ জুল"]], 0,
+  "10 নিউটন বলে বস্তু এটাক বলৰ দিশত 5 মিটাৰ লৰালে কৰা কাম",
+  [["50 joule", "50 জুল"], ["2 joule", "2 জুল"], ["15 joule", "15 জুল"], ["0.5 joule", "0.5 জুল"]], 0,
   "Work is force times displacement when both are in the same direction, so ten times five gives fifty joule. Dividing would give the wrong two.",
   "বল আৰু সৰণ একেই দিশত হ'লে কাম = বল গুণ সৰণ, সেয়ে দহ গুণ পাঁচ = পঞ্চাশ জুল। ভাগ কৰিলে ভুলকৈ দুই হয়।");
 
@@ -1080,29 +1080,29 @@ add("physics-286",
 
 add("physics-287",
   "The kinetic energy of a body of mass 2 kg moving at 10 metres per second is",
-  "১০ মিটাৰ প্ৰতি ছেকেণ্ডে চলা ২ কিলোগ্ৰাম ভৰৰ বস্তুৰ গতিশক্তি",
-  [["100 joule", "১০০ জুল"], ["20 joule", "২০ জুল"], ["200 joule", "২০০ জুল"], ["50 joule", "৫০ জুল"]], 0,
+  "10 মিটাৰ প্ৰতি ছেকেণ্ডে চলা 2 কিলোগ্ৰাম ভৰৰ বস্তুৰ গতিশক্তি",
+  [["100 joule", "100 জুল"], ["20 joule", "20 জুল"], ["200 joule", "200 জুল"], ["50 joule", "50 জুল"]], 0,
   "Kinetic energy is half the mass times velocity squared, so half of two times one hundred gives one hundred joule.",
   "গতিশক্তি আধা গুণ ভৰ গুণ বেগৰ বৰ্গ, সেয়ে আধা গুণ দুই গুণ এশ = এশ জুল।");
 
 add("physics-288",
   "The potential energy of a body of mass 5 kg raised to a height of 4 m is about",
-  "৫ কিলোগ্ৰাম ভৰৰ বস্তু ৪ মিটাৰ উচ্চতালৈ তোলা হ'লে স্থিতিশক্তি প্ৰায়",
-  [["196 joule", "১৯৬ জুল"], ["20 joule", "২০ জুল"], ["9.8 joule", "৯.৮ জুল"], ["392 joule", "৩৯২ জুল"]], 0,
+  "5 কিলোগ্ৰাম ভৰৰ বস্তু 4 মিটাৰ উচ্চতালৈ তোলা হ'লে স্থিতিশক্তি প্ৰায়",
+  [["196 joule", "196 জুল"], ["20 joule", "20 জুল"], ["9.8 joule", "9.8 জুল"], ["392 joule", "392 জুল"]], 0,
   "Potential energy is mass times g times height, so five times nine point eight times four gives about one hundred and ninety-six joule.",
   "স্থিতিশক্তি ভৰ গুণ g গুণ উচ্চতা, সেয়ে পাঁচ গুণ ন দশমিক আঠ গুণ চাৰি = প্ৰায় এশ ছয়ানব্বৈ জুল।");
 
 add("physics-289",
   "The power of a machine that does 600 joule of work in 3 seconds is",
-  "৩ ছেকেণ্ডত ৬০০ জুল কাম কৰা যন্ত্ৰৰ ক্ষমতা",
-  [["200 watt", "২০০ ৱাট"], ["1800 watt", "১৮০০ ৱাট"], ["5 watt", "৫ ৱাট"], ["600 watt", "৬০০ ৱাট"]], 0,
+  "3 ছেকেণ্ডত 600 জুল কাম কৰা যন্ত্ৰৰ ক্ষমতা",
+  [["200 watt", "200 ৱাট"], ["1800 watt", "1800 ৱাট"], ["5 watt", "5 ৱাট"], ["600 watt", "600 ৱাট"]], 0,
   "Power is work divided by time, so six hundred divided by three gives two hundred watt. Multiplying gives the wrong eighteen hundred.",
   "ক্ষমতা কাম ভাগ সময়, সেয়ে ছশ ভাগ তিনি = দুই শ ৱাট। পূৰণ কৰিলে ভুলকৈ আঠাৰ শ হয়।");
 
 add("physics-290",
   "One horsepower is equal to about",
   "এক অশ্বশক্তি প্ৰায় কিৰ সমান",
-  [["746 watt", "৭৪৬ ৱাট"], ["1000 watt", "১০০০ ৱাট"], ["74.6 watt", "৭৪.৬ ৱাট"], ["100 watt", "১০০ ৱাট"]], 0,
+  [["746 watt", "746 ৱাট"], ["1000 watt", "1000 ৱাট"], ["74.6 watt", "74.6 ৱাট"], ["100 watt", "100 ৱাট"]], 0,
   "One horsepower, a unit from early steam engine practice, is about seven hundred and forty-six watt.",
   "এক অশ্বশক্তি, প্ৰাৰম্ভিক ভাপ ইঞ্জিনৰ প্ৰচলিত একক, প্ৰায় সাত শ ছয়চল্লিছ ৱাট।");
 
@@ -1136,8 +1136,8 @@ add("physics-294",
 
 add("physics-295",
   "A body of mass 1 kg has a kinetic energy of 50 joule. Its speed is about",
-  "১ কিলোগ্ৰাম ভৰৰ বস্তুৰ গতিশক্তি ৫০ জুল। তাৰ দ্ৰুতি প্ৰায়",
-  [["10 metres per second", "১০ মিটাৰ প্ৰতি ছেকেণ্ড"], ["50 metres per second", "৫০ মিটাৰ প্ৰতি ছেকেণ্ড"], ["5 metres per second", "৫ মিটাৰ প্ৰতি ছেকেণ্ড"], ["100 metres per second", "১০০ মিটাৰ প্ৰতি ছেকেণ্ড"]], 0,
+  "1 কিলোগ্ৰাম ভৰৰ বস্তুৰ গতিশক্তি 50 জুল। তাৰ দ্ৰুতি প্ৰায়",
+  [["10 metres per second", "10 মিটাৰ প্ৰতি ছেকেণ্ড"], ["50 metres per second", "50 মিটাৰ প্ৰতি ছেকেণ্ড"], ["5 metres per second", "5 মিটাৰ প্ৰতি ছেকেণ্ড"], ["100 metres per second", "100 মিটাৰ প্ৰতি ছেকেণ্ড"]], 0,
   "Kinetic energy is half m v squared, so v squared is twice the energy divided by the mass, giving one hundred and hence ten metres per second.",
   "গতিশক্তি আধা m v বৰ্গ, সেয়ে v বৰ্গ = দুই গুণ শক্তি ভাগ ভৰ = এশ, সেয়ে দহ মিটাৰ প্ৰতি ছেকেণ্ড।");
 
@@ -1157,10 +1157,10 @@ add("physics-297",
 
 add("physics-298",
   "A machine of power 500 W runs for 2 hours. The energy consumed is",
-  "৫০০ ৱাট ক্ষমতাৰ সজুলি ২ ঘণ্টা চলিলে ব্যৱহৃত শক্তি",
-  [["1 kilowatt hour", "১ কিল'ৱাট ঘণ্টা"], ["1000 kilowatt hour", "১০০০ কিল'ৱাট ঘণ্টা"], ["250 kilowatt hour", "২৫০ কিল'ৱাট ঘণ্টা"], ["0.25 kilowatt hour", "০.২৫ কিল'ৱাট ঘণ্টা"]], 0,
+  "500 ৱাট ক্ষমতাৰ সজুলি 2 ঘণ্টা চলিলে ব্যৱহৃত শক্তি",
+  [["1 kilowatt hour", "1 কিল'ৱাট ঘণ্টা"], ["1000 kilowatt hour", "1000 কিল'ৱাট ঘণ্টা"], ["250 kilowatt hour", "250 কিল'ৱাট ঘণ্টা"], ["0.25 kilowatt hour", "0.25 কিল'ৱাট ঘণ্টা"]], 0,
   "Energy in kilowatt hour is power in kilowatt times time in hours, so zero point five times two gives one unit.",
-  "কিল'ৱাট ঘণ্টাত শক্তি = কিল'ৱাটত ক্ষমতা গুণ ঘণ্টাত সময়, সেয়ে ০.৫ গুণ ২ = এক একক।");
+  "কিল'ৱাট ঘণ্টাত শক্তি = কিল'ৱাটত ক্ষমতা গুণ ঘণ্টাত সময়, সেয়ে 0.5 গুণ 2 = এক একক।");
 
 add("physics-299",
   "When a body falls freely, its total mechanical energy",
@@ -1178,8 +1178,8 @@ add("physics-300",
 
 add("physics-301",
   "The energy of a body of mass 2 kg moving at 5 metres per second is",
-  "৫ মিটাৰ প্ৰতি ছেকেণ্ডে চলা ২ কিলোগ্ৰাম ভৰৰ বস্তুৰ শক্তি",
-  [["25 joule", "২৫ জুল"], ["10 joule", "১০ জুল"], ["50 joule", "৫০ জুল"], ["5 joule", "৫ জুল"]], 0,
+  "5 মিটাৰ প্ৰতি ছেকেণ্ডে চলা 2 কিলোগ্ৰাম ভৰৰ বস্তুৰ শক্তি",
+  [["25 joule", "25 জুল"], ["10 joule", "10 জুল"], ["50 joule", "50 জুল"], ["5 joule", "5 জুল"]], 0,
   "Kinetic energy is half the mass times velocity squared, so half of two times twenty-five gives twenty-five joule.",
   "গতিশক্তি আধা গুণ ভৰ গুণ বেগৰ বৰ্গ, সেয়ে আধা গুণ দুই গুণ পঁচিশ = পঁচিশ জুল।");
 
@@ -1210,7 +1210,7 @@ add("physics-304",
 add("physics-305",
   "The speed of sound in air at room temperature is about",
   "কোঠাৰী তাপত বায়ুত শব্দৰ গতি প্ৰায়",
-  [["340 metres per second", "৩৪০ মিটাৰ প্ৰতি ছেকেণ্ড"], ["3 times ten to the eight metres per second", "৩ গুণ দহৰ ঘাত আঠ মিটাৰ প্ৰতি ছেকেণ্ড"], ["1500 metres per second", "১৫০০ মিটাৰ প্ৰতি ছেকেণ্ড"], ["34 metres per second", "৩৪ মিটাৰ প্ৰতি ছেকেণ্ড"]], 0,
+  [["340 metres per second", "340 মিটাৰ প্ৰতি ছেকেণ্ড"], ["3 times ten to the eight metres per second", "3 গুণ দহৰ ঘাত আঠ মিটাৰ প্ৰতি ছেকেণ্ড"], ["1500 metres per second", "1500 মিটাৰ প্ৰতি ছেকেণ্ড"], ["34 metres per second", "34 মিটাৰ প্ৰতি ছেকেণ্ড"]], 0,
   "Sound travels about three hundred and forty metres each second in air, which is why thunder follows lightning after a delay.",
   "বায়ুত শব্দই প্ৰতি ছেকেণ্ডত প্ৰায় তিনি শ চল্লিছ মিটাৰ যায়, সেয়ে বজ্ৰপাতৰ পিছত মেঘগৰ্জন পলমকৈ শুনা যায়।");
 
@@ -1238,21 +1238,21 @@ add("physics-308",
 add("physics-309",
   "The minimum distance from a wall needed to hear a distinct echo is about",
   "স্পষ্ট প্ৰতিধ্বনি শুনিবলৈ বেৰৰপৰা ন্যূনতম দূৰত্ব প্ৰায়",
-  [["17 metres", "১৭ মিটাৰ"], ["1.7 metres", "১.৭ মিটাৰ"], ["170 metres", "১৭০ মিটাৰ"], ["34 metres", "৩৪ মিটাৰ"]], 0,
+  [["17 metres", "17 মিটাৰ"], ["1.7 metres", "1.7 মিটাৰ"], ["170 metres", "170 মিটাৰ"], ["34 metres", "34 মিটাৰ"]], 0,
   "Sound must travel to the wall and back in a tenth of a second, which at three hundred and forty metres per second means about seventeen metres each way.",
   "শব্দই বেৰলৈ গৈ এক দশমাংশ ছেকেণ্ডত ঘূৰি আহিব লাগে, যি তিনি শ চল্লিছ মিটাৰ প্ৰতি ছেকেণ্ডত প্ৰায় সোতৰ মিটাৰ দূৰত্ব।");
 
 add("physics-310",
   "Ultrasonic waves are those with a frequency",
   "অতিশ্ৰৱ্য তৰংগ সেইবোৰ যাৰ কম্পনাংক",
-  [["above 20,000 hertz", "২০,০০০ হাৰ্টজৰ ওপৰত"], ["below 20 hertz", "২০ হাৰ্টজৰ তলত"], ["between 20 and 20,000 hertz", "২০ আৰু ২০,০০০ হাৰ্টজৰ মাজত"], ["exactly 20,000 hertz", "ঠিক ২০,০০০ হাৰ্টজ"]], 0,
+  [["above 20,000 hertz", "20,000 হাৰ্টজৰ ওপৰত"], ["below 20 hertz", "20 হাৰ্টজৰ তলত"], ["between 20 and 20,000 hertz", "20 আৰু 20,000 হাৰ্টজৰ মাজত"], ["exactly 20,000 hertz", "ঠিক 20,000 হাৰ্টজ"]], 0,
   "The human ear stops at about twenty thousand hertz, so anything higher is ultrasonic and only bats and dolphins hear it.",
   "মানুহৰ কাণ প্ৰায় বিছ হাজাৰ হাৰ্টজত ৰয়, সেয়ে তাতকৈ ওপৰৰ সকলো অতিশ্ৰৱ্য আৰু কেবল বাদুলী আৰু ডলফিনে শুনে।");
 
 add("physics-311",
   "The audible range of frequency for a normal human ear is",
   "সাধাৰণ মানুহৰ কাণৰ শ্ৰৱ্য কম্পনাংকৰ পৰিসৰ",
-  [["20 Hz to 20,000 Hz", "২০ হাৰ্টজৰপৰা ২০,০০০ হাৰ্টজ"], ["2 Hz to 200 Hz", "২ হাৰ্টজৰপৰা ২০০ হাৰ্টজ"], ["200 Hz to 2000 Hz", "২০০ হাৰ্টজৰপৰা ২০০০ হাৰ্টজ"], ["20,000 Hz to 200,000 Hz", "২০,০০০ হাৰ্টজৰপৰা ২,০০,০০০ হাৰ্টজ"]], 0,
+  [["20 Hz to 20,000 Hz", "20 হাৰ্টজৰপৰা 20,000 হাৰ্টজ"], ["2 Hz to 200 Hz", "2 হাৰ্টজৰপৰা 200 হাৰ্টজ"], ["200 Hz to 2000 Hz", "200 হাৰ্টজৰপৰা 2000 হাৰ্টজ"], ["20,000 Hz to 200,000 Hz", "20,000 হাৰ্টজৰপৰা 2,00,000 হাৰ্টজ"]], 0,
   "Young ears hear from about twenty hertz to twenty thousand hertz, and the upper limit falls with age.",
   "ডেকা কাণে প্ৰায় বিছ হাৰ্টজৰপৰা বিছ হাজাৰ হাৰ্টজলৈ শুনে, আৰু বয়সৰ সৈতে ওপৰৰ সীমা কমে।");
 
@@ -1272,10 +1272,10 @@ add("physics-313",
 
 add("physics-314",
   "A sound wave of frequency 100 Hz has a wavelength of 3.4 m. Its speed is",
-  "১০০ হাৰ্টজ কম্পনাংকৰ শব্দ তৰংগৰ তৰংগ দৈৰ্ঘ্য ৩.৪ মিটাৰ। তাৰ গতি",
-  [["340 metres per second", "৩৪০ মিটাৰ প্ৰতি ছেকেণ্ড"], ["34 metres per second", "৩৪ মিটাৰ প্ৰতি ছেকেণ্ড"], ["3400 metres per second", "৩৪০০ মিটাৰ প্ৰতি ছেকেণ্ড"], ["29.4 metres per second", "২৯.৪ মিটাৰ প্ৰতি ছেকেণ্ড"]], 0,
+  "100 হাৰ্টজ কম্পনাংকৰ শব্দ তৰংগৰ তৰংগ দৈৰ্ঘ্য 3.4 মিটাৰ। তাৰ গতি",
+  [["340 metres per second", "340 মিটাৰ প্ৰতি ছেকেণ্ড"], ["34 metres per second", "34 মিটাৰ প্ৰতি ছেকেণ্ড"], ["3400 metres per second", "3400 মিটাৰ প্ৰতি ছেকেণ্ড"], ["29.4 metres per second", "29.4 মিটাৰ প্ৰতি ছেকেণ্ড"]], 0,
   "Speed is frequency times wavelength, so one hundred times three point four gives three hundred and forty metres per second.",
-  "গতি = কম্পনাংক গুণ তৰংগ দৈৰ্ঘ্য, সেয়ে এশ গুণ ৩.৪ = তিনি শ চল্লিছ মিটাৰ প্ৰতি ছেকেণ্ড।");
+  "গতি = কম্পনাংক গুণ তৰংগ দৈৰ্ঘ্য, সেয়ে এশ গুণ 3.4 = তিনি শ চল্লিছ মিটাৰ প্ৰতি ছেকেণ্ড।");
 
 add("physics-315",
   "The quality or timber of a musical note depends on its",
@@ -1300,10 +1300,10 @@ add("physics-317",
 
 add("physics-318",
   "The frequency of a wave whose time period is 0.02 second is",
-  "সময় কাল ০.০২ ছেকেণ্ড থকা তৰংগৰ কম্পনাংক",
-  [["50 Hz", "৫০ হাৰ্টজ"], ["20 Hz", "২০ হাৰ্টজ"], ["0.02 Hz", "০.০২ হাৰ্টজ"], ["200 Hz", "২০০ হাৰ্টজ"]], 0,
+  "সময় কাল 0.02 ছেকেণ্ড থকা তৰংগৰ কম্পনাংক",
+  [["50 Hz", "50 হাৰ্টজ"], ["20 Hz", "20 হাৰ্টজ"], ["0.02 Hz", "0.02 হাৰ্টজ"], ["200 Hz", "200 হাৰ্টজ"]], 0,
   "Frequency is the reciprocal of the time period, so one divided by zero point zero two gives fifty hertz.",
-  "কম্পনাংক সময় কালৰ ব্যস্তানুপাত, সেয়ে এক ভাগ ০.০২ = পঞ্চাশ হাৰ্টজ।");
+  "কম্পনাংক সময় কালৰ ব্যস্তানুপাত, সেয়ে এক ভাগ 0.02 = পঞ্চাশ হাৰ্টজ।");
 
 add("physics-319",
   "The reflection of sound follows the same laws as the reflection of",
@@ -1314,7 +1314,7 @@ add("physics-319",
 
 add("physics-320",
   "Sound waves with frequency below 20 Hz are called",
-  "২০ হাৰ্টজৰ তলৰ কম্পনাংকৰ শব্দ তৰংগক কি বোলা হয়",
+  "20 হাৰ্টজৰ তলৰ কম্পনাংকৰ শব্দ তৰংগক কি বোলা হয়",
   [["infrasonic", "অতিশ্ৰৱ্যৰ তলৰ"], ["ultrasonic", "অতিশ্ৰৱ্য"], ["audible", "শ্ৰৱ্য"], ["supersonic", "শব্দোত্তৰ"]], 0,
   "Below twenty hertz the ear cannot follow the vibration, so the sound is infrasonic. Supersonic refers to speed, not frequency.",
   "বিছ হাৰ্টজৰ তলত কাণে কম্পন অনুসৰণ কৰিব নোৱাৰে, সেয়ে শব্দ অতিশ্ৰৱ্যৰ তলৰ। শব্দোত্তৰে গতি বুজায়, কম্পনাংক নহয়।");
@@ -1352,10 +1352,10 @@ add("physics-324",
 
 add("physics-325",
   "The power of a lens of focal length 25 cm is",
-  "২৫ ছেন্টিমিটাৰ ফ'কাছ দৈৰ্ঘ্যৰ লেন্সৰ ক্ষমতা",
-  [["4 dioptre", "৪ ডাইঅ'প্টাৰ"], ["0.25 dioptre", "০.২৫ ডাইঅ'প্টাৰ"], ["25 dioptre", "২৫ ডাইঅ'প্টাৰ"], ["0.04 dioptre", "০.০৪ ডাইঅ'প্টাৰ"]], 0,
+  "25 ছেন্টিমিটাৰ ফ'কাছ দৈৰ্ঘ্যৰ লেন্সৰ ক্ষমতা",
+  [["4 dioptre", "4 ডাইঅ'প্টাৰ"], ["0.25 dioptre", "0.25 ডাইঅ'প্টাৰ"], ["25 dioptre", "25 ডাইঅ'প্টাৰ"], ["0.04 dioptre", "0.04 ডাইঅ'প্টাৰ"]], 0,
   "Power is one divided by the focal length in metres, so one divided by zero point two five gives four dioptre.",
-  "ক্ষমতা = এক ভাগ মিটাৰত ফ'কাছ দৈৰ্ঘ্য, সেয়ে এক ভাগ ০.২৫ = চাৰি ডাইঅ'প্টাৰ।");
+  "ক্ষমতা = এক ভাগ মিটাৰত ফ'কাছ দৈৰ্ঘ্য, সেয়ে এক ভাগ 0.25 = চাৰি ডাইঅ'প্টাৰ।");
 
 add("physics-326",
   "Total internal reflection can occur only when light passes from",
@@ -1422,8 +1422,8 @@ add("physics-334",
 
 add("physics-335",
   "The focal length of a concave mirror is 10 cm. Its radius of curvature is",
-  "অৱতল দাপোণৰ ফ'কাছ দৈৰ্ঘ্য ১০ ছেন্টিমিটাৰ। তাৰ বক্ৰতা ব্যাসাৰ্ধ",
-  [["20 cm", "২০ ছেন্টিমিটাৰ"], ["10 cm", "১০ ছেন্টিমিটাৰ"], ["5 cm", "৫ ছেন্টিমিটাৰ"], ["40 cm", "৪০ ছেন্টিমিটাৰ"]], 0,
+  "অৱতল দাপোণৰ ফ'কাছ দৈৰ্ঘ্য 10 ছেন্টিমিটাৰ। তাৰ বক্ৰতা ব্যাসাৰ্ধ",
+  [["20 cm", "20 ছেন্টিমিটাৰ"], ["10 cm", "10 ছেন্টিমিটাৰ"], ["5 cm", "5 ছেন্টিমিটাৰ"], ["40 cm", "40 ছেন্টিমিটাৰ"]], 0,
   "The radius of curvature is twice the focal length for a spherical mirror, so ten gives twenty centimetre. Five would be the half, not double.",
   "গোলাকাৰ দাপোণৰ বক্ৰতা ব্যাসাৰ্ধ ফ'কাছ দৈৰ্ঘ্যৰ দুগুণ, সেয়ে দহৰপৰা বিছ ছেন্টিমিটাৰ। পাঁচ আধা হ'ল হেতেন, দুগুণ নহয়।");
 
@@ -1454,7 +1454,7 @@ add("physics-338",
 add("physics-339",
   "The number of protons in a nucleus of an atom of carbon, atomic number six, is",
   "কাৰ্বনৰ পৰমাণু নিউক্লিয়াছত, পাৰমাণৱিক সংখ্যা ছয়, প্ৰটনৰ সংখ্যা",
-  [["6", "৬"], ["12", "১২"], ["18", "১৮"], ["14", "১৪"]], 0,
+  [["6", "6"], ["12", "12"], ["18", "18"], ["14", "14"]], 0,
   "The atomic number is by definition the proton count, so carbon has six. Twelve would be its mass number including neutrons.",
   "পাৰমাণৱিক সংখ্যা সংজ্ঞাই প্ৰটনৰ সংখ্যা, সেয়ে কাৰ্বনত ছয়। বাৰ হ'ল তাৰ ভৰ সংখ্যা, নিউট্ৰনসহ।");
 
@@ -1547,7 +1547,7 @@ add("physics-352",
   "ভাৰতৰ প্ৰথম পাৰমাণৱিক চুল্লীৰ নাম",
   [["Apsara", "অপ্সৰা"], ["Kamini", "কামিনী"], ["Dhruva", "ধ্ৰুৱ"], ["Cirus", "চিৰাছ"]], 0,
   "Apsara, commissioned at Trombay in 1956, was India's first research reactor. Dhruva and Cirus came later.",
-  "১৯৫৬ চনত ট্ৰম্বেত আৰম্ভ অপ্সৰা ভাৰতৰ প্ৰথম গৱেষণা চুল্লী আছিল। ধ্ৰুৱ আৰু চিৰাছ পিছত আহিল।");
+  "1956 চনত ট্ৰম্বেত আৰম্ভ অপ্সৰা ভাৰতৰ প্ৰথম গৱেষণা চুল্লী আছিল। ধ্ৰুৱ আৰু চিৰাছ পিছত আহিল।");
 
 add("physics-353",
   "Nuclear fusion reactions require very high temperature because",
@@ -1561,7 +1561,7 @@ add("physics-354",
   "চাদৱিকে কোন কণিকা আৱিষ্কাৰ কৰিছিল",
   [["neutron", "নিউট্ৰন"], ["proton", "প্ৰটন"], ["electron", "ইলেক্ট্ৰন"], ["positron", "পজিট্ৰন"]], 0,
   "Chadwick found the neutral particle of about the proton's mass in 1932, which he called the neutron.",
-  "চাদৱিকে ১৯৩২ চনত প্ৰটনৰ প্ৰায় সমান ভৰৰ প্ৰশান্ত কণিকা পালে, যাক তেওঁ নিউট্ৰন বুলি ক'লে।");
+  "চাদৱিকে 1932 চনত প্ৰটনৰ প্ৰায় সমান ভৰৰ প্ৰশান্ত কণিকা পালে, যাক তেওঁ নিউট্ৰন বুলি ক'লে।");
 
 add("physics-355",
   "Radioactive decay is a",
@@ -1632,9 +1632,9 @@ add("physics-363",
 add("physics-364",
   "The value of acceleration due to gravity is taken as",
   "মহাকৰ্ষণজনিত ত্বৰণৰ মান ধৰা হয়",
-  [["9.8 metres per second squared", "৯.৮ মিটাৰ প্ৰতি ছেকেণ্ড বৰ্গ"], ["6.67 metres per second squared", "৬.৬৭ মিটাৰ প্ৰতি ছেকেণ্ড বৰ্গ"], ["3 metres per second squared", "৩ মিটাৰ প্ৰতি ছেকেণ্ড বৰ্গ"], ["98 metres per second squared", "৯৮ মিটাৰ প্ৰতি ছেকেণ্ড বৰ্গ"]], 0,
+  [["9.8 metres per second squared", "9.8 মিটাৰ প্ৰতি ছেকেণ্ড বৰ্গ"], ["6.67 metres per second squared", "6.67 মিটাৰ প্ৰতি ছেকেণ্ড বৰ্গ"], ["3 metres per second squared", "3 মিটাৰ প্ৰতি ছেকেণ্ড বৰ্গ"], ["98 metres per second squared", "98 মিটাৰ প্ৰতি ছেকেণ্ড বৰ্গ"]], 0,
   "Near the Earth's surface g is about nine point eight metres per second squared. The figure 6.67 belongs to the gravitational constant G.",
-  "পৃথিৱীৰ পৃষ্ঠৰ ওচৰত g প্ৰায় ন দশমিক আঠ মিটাৰ প্ৰতি ছেকেণ্ড বৰ্গ। ৬.৬৭ মহাকৰ্ষণ ধ্ৰুৱক G ৰ।");
+  "পৃথিৱীৰ পৃষ্ঠৰ ওচৰত g প্ৰায় ন দশমিক আঠ মিটাৰ প্ৰতি ছেকেণ্ড বৰ্গ। 6.67 মহাকৰ্ষণ ধ্ৰুৱক G ৰ।");
 
 add("physics-365",
   "A body is in equilibrium when the net force acting on it is",
@@ -1687,8 +1687,8 @@ add("physics-371",
 
 add("physics-372",
   "The force of gravity on a body of mass 1 kg is about",
-  "১ কিলোগ্ৰাম ভৰৰ বস্তুৰ ওপৰত মহাকৰ্ষণ বল প্ৰায়",
-  [["9.8 newton", "৯.৮ নিউটন"], ["1 newton", "১ নিউটন"], ["98 newton", "৯৮ নিউটন"], ["0.98 newton", "০.৯৮ নিউটন"]], 0,
+  "1 কিলোগ্ৰাম ভৰৰ বস্তুৰ ওপৰত মহাকৰ্ষণ বল প্ৰায়",
+  [["9.8 newton", "9.8 নিউটন"], ["1 newton", "1 নিউটন"], ["98 newton", "98 নিউটন"], ["0.98 newton", "0.98 নিউটন"]], 0,
   "Weight is mass times g, so one kilogram weighs about nine point eight newton. One newton would be only about a hundred gram.",
   "ওজন = ভৰ গুণ g, সেয়ে এক কিলোগ্ৰামৰ ওজন প্ৰায় ন দশমিক আঠ নিউটন। এক নিউটন প্ৰায় এশ গ্ৰামৰ হ'ব।");
 
@@ -1702,9 +1702,9 @@ add("physics-373",
 add("physics-374",
   "The speed of light in vacuum is about",
   "শূন্যত পোহৰৰ গতি প্ৰায়",
-  [["3 times ten to the power eight metres per second", "৩ গুণ দহৰ ঘাত আঠ মিটাৰ প্ৰতি ছেকেণ্ড"], ["3 times ten to the power six metres per second", "৩ গুণ দহৰ ঘাত ছয় মিটাৰ প্ৰতি ছেকেণ্ড"], ["340 metres per second", "৩৪০ মিটাৰ প্ৰতি ছেকেণ্ড"], ["1500 metres per second", "১৫০০ মিটাৰ প্ৰতি ছেকেণ্ড"]], 0,
+  [["3 times ten to the power eight metres per second", "3 গুণ দহৰ ঘাত আঠ মিটাৰ প্ৰতি ছেকেণ্ড"], ["3 times ten to the power six metres per second", "3 গুণ দহৰ ঘাত ছয় মিটাৰ প্ৰতি ছেকেণ্ড"], ["340 metres per second", "340 মিটাৰ প্ৰতি ছেকেণ্ড"], ["1500 metres per second", "1500 মিটাৰ প্ৰতি ছেকেণ্ড"]], 0,
   "Light covers about three hundred thousand kilometres each second, which is three times ten to the power eight metres per second.",
-  "পোহৰে প্ৰতি ছেকেণ্ডত প্ৰায় তিনি লাখ কিলোমিটাৰ যায়, অৰ্থাৎ ৩ গুণ দহৰ ঘাত আঠ মিটাৰ প্ৰতি ছেকেণ্ড।");
+  "পোহৰে প্ৰতি ছেকেণ্ডত প্ৰায় তিনি লাখ কিলোমিটাৰ যায়, অৰ্থাৎ 3 গুণ দহৰ ঘাত আঠ মিটাৰ প্ৰতি ছেকেণ্ড।");
 
 add("physics-375",
   "Which of the following statements about mass and weight is correct?",

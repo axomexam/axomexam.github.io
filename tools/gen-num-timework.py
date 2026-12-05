@@ -27,7 +27,7 @@ for x, y in [(12, 6), (10, 15), (20, 30), (8, 24), (18, 9), (16, 48), (25, 100),
         f"A এ এটা কাম {as_num(x)} দিনত আৰু B এ {as_num(y)} দিনত কৰিব পাৰে। একেলগে কাম কৰিলে কিমান দিনত শেষ হ'ব?",
         fr(v), [fr(F(x + y, 2)), fr(F(x * y, abs(x - y))), fr(v * 2), fr(v / 2)],
         f"A's one-day work is 1/{x} and B's is 1/{y}. Together they do 1/{x} + 1/{y} = {(x+y)}/{x*y} of the work in a day, so the time taken is {x*y}/{x+y} = {fr(v)} days.",
-        f"A ৰ এদিনৰ কাম ১/{as_num(x)} আৰু B ৰ ১/{as_num(y)}। একেলগে এদিনত {(as_num(x+y))}/{as_num(x*y)} কাম কৰে, সেয়ে সময় = {as_num(fr(v))} দিন।")
+        f"A ৰ এদিনৰ কাম 1/{as_num(x)} আৰু B ৰ 1/{as_num(y)}। একেলগে এদিনত {(as_num(x+y))}/{as_num(x*y)} কাম কৰে, সেয়ে সময় = {as_num(fr(v))} দিন।")
 
 # 2. other alone
 for T, x in [(6, 10), (8, 12), (10, 15), (12, 20), (9, 12), (15, 20)]:
@@ -36,7 +36,7 @@ for T, x in [(6, 10), (8, 12), (10, 15), (12, 20), (9, 12), (15, 20)]:
         f"A আৰু B একেলগে {as_num(T)} দিনত কাম শেষ কৰে। A অকলে {as_num(x)} দিনত কৰিব পাৰে। B অকলে কিমান দিনত শেষ কৰিব?",
         fr(v), [fr(F(T * x, x + T)), fr(x - T), fr(v * 2), fr(v / 2)],
         f"A's one-day work is 1/{x}. Together they do 1/{T}, so B's one-day work is 1/{T} - 1/{x} = {(x-T)}/{T*x}. Hence B alone takes {T*x}/{x-T} = {fr(v)} days.",
-        f"A ৰ এদিনৰ কাম ১/{as_num(x)}। B ৰ কাম = ১/{as_num(T)} - ১/{as_num(x)} = {as_num(x-T)}/{as_num(T*x)}, সেয়ে B অকলে {as_num(fr(v))} দিন লয়।")
+        f"A ৰ এদিনৰ কাম 1/{as_num(x)}। B ৰ কাম = 1/{as_num(T)} - 1/{as_num(x)} = {as_num(x-T)}/{as_num(T*x)}, সেয়ে B অকলে {as_num(fr(v))} দিন লয়।")
 
 # 3. efficiency
 for ratio, base in [(2, 15), (3, 24), (4, 20), (5, 30), (2, 9), (3, 12)]:
@@ -70,7 +70,7 @@ for x, y in [(10, 15), (12, 18), (8, 12), (6, 9), (20, 30)]:
         f"A এ {as_num(x)} দিনত আৰু B এ {as_num(y)} দিনত কাম কৰে। তেওঁলোকে পাল পাতি কাম কৰে, A ৰ পৰা আৰম্ভ কৰি। কিমান দিনত কাম শেষ হ'ব?",
         day, [day + 1, day - 1, x + y, 2 * day],
         f"In each 2-day cycle A does 1/{x} and B does 1/{y}, i.e. {fr(F(1,x)+F(1,y))} of the work. Completing the work takes {day} days.",
-        f"প্ৰতি ২ দিনৰ চক্ৰত A এ ১/{as_num(x)} আৰু B এ ১/{as_num(y)} কাম কৰে। মুঠ {as_num(day)} দিন লাগে।")
+        f"প্ৰতি 2 দিনৰ চক্ৰত A এ 1/{as_num(x)} আৰু B এ 1/{as_num(y)} কাম কৰে। মুঠ {as_num(day)} দিন লাগে।")
 
 # 6. A leaves
 for x, y, k in [(12, 18, 4), (10, 15, 5), (20, 30, 8), (8, 12, 3), (15, 20, 6)]:
@@ -99,7 +99,7 @@ for x, t in [(12, 5), (15, 7), (20, 9), (18, 6), (24, 10)]:
         f"A এ {as_num(x)} দিনত কাম শেষ কৰে। {as_num(t)} দিনত A এ কামৰ কিমান অংশ শেষ কৰিব?",
         fr(v), [fr(F(x, t)), fr(F(t, x + t)), fr(v / 2)],
         f"A completes 1/{x} of the work per day. In {t} days A completes {t}/{x} = {fr(v)} of the work.",
-        f"A এ দিনে ১/{as_num(x)} কাম কৰে। {as_num(t)} দিনত {as_num(fr(v))} অংশ শেষ কৰে।")
+        f"A এ দিনে 1/{as_num(x)} কাম কৰে। {as_num(t)} দিনত {as_num(fr(v))} অংশ শেষ কৰে।")
 
 # 9. three workers
 for x, y, z in [(10, 12, 15), (12, 15, 20), (8, 12, 24), (9, 18, 6)]:
@@ -125,7 +125,7 @@ for x, y in [(9, 18), (15, 10), (24, 8), (30, 20), (40, 10), (36, 12)]:
         f"A এ এটা কাম {as_num(x)} দিনত আৰু B এ {as_num(y)} দিনত কৰিব পাৰে। একেলগে কাম কৰিলে কিমান দিনত শেষ হ'ব?",
         fr(v), [fr(F(x + y, 2)), fr(F(x * y, abs(x - y))), fr(v * 2), fr(v / 2)],
         f"A does 1/{x} and B does 1/{y} per day. Their combined rate is {fr(F(1,x)+F(1,y))} per day, so the work takes {fr(v)} days.",
-        f"A ৰ হাৰ ১/{as_num(x)}, B ৰ ১/{as_num(y)}। একেলগে {as_num(fr(v))} দিন লাগে।")
+        f"A ৰ হাৰ 1/{as_num(x)}, B ৰ 1/{as_num(y)}। একেলগে {as_num(fr(v))} দিন লাগে।")
 
 for T, x in [(5, 10), (6, 8), (10, 12), (4, 6), (8, 10), (6, 9)]:
     v = F(T * x, x - T)
@@ -163,7 +163,7 @@ for x, y in [(14, 21), (16, 24), (9, 12), (18, 27)]:
         f"A এ {as_num(x)} দিনত আৰু B এ {as_num(y)} দিনত কাম কৰে। তেওঁলোকে পাল পাতি কাম কৰে, A ৰ পৰা আৰম্ভ কৰি। কিমান দিনত কাম শেষ হ'ব?",
         day, [day + 1, day - 1, x + y, 2 * day],
         f"Each 2-day cycle completes {fr(F(1,x)+F(1,y))} of the work; the work finishes in {day} days.",
-        f"প্ৰতি ২ দিনত {fr(F(1,x)+F(1,y))} কাম হয়; মুঠ {as_num(day)} দিন লাগে।")
+        f"প্ৰতি 2 দিনত {fr(F(1,x)+F(1,y))} কাম হয়; মুঠ {as_num(day)} দিন লাগে।")
 
 for x, y, k in [(9, 18, 3), (12, 24, 4), (18, 27, 6), (10, 20, 4), (16, 24, 4)]:
     rem = 1 - F(k, x)
@@ -189,7 +189,7 @@ for x, t in [(16, 6), (21, 9), (28, 12), (30, 18), (36, 15)]:
         f"A এ {as_num(x)} দিনত কাম শেষ কৰে। {as_num(t)} দিনত A এ কামৰ কিমান অংশ শেষ কৰিব?",
         fr(v), [fr(F(x, t)), fr(F(t, x + t)), fr(v / 2)],
         f"A does 1/{x} per day, so in {t} days A does {t}/{x} = {fr(v)}.",
-        f"A এ দিনে ১/{as_num(x)} কৰে, সেয়ে {as_num(t)} দিনত {as_num(fr(v))} অংশ।")
+        f"A এ দিনে 1/{as_num(x)} কৰে, সেয়ে {as_num(t)} দিনত {as_num(fr(v))} অংশ।")
 
 for x, y, z in [(10, 15, 30), (12, 24, 8), (20, 30, 60)]:
     v = 1 / (F(1, x) + F(1, y) + F(1, z))

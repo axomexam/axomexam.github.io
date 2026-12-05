@@ -39,7 +39,7 @@ for d, u in [(18, 12), (20, 14), (24, 16), (30, 20), (16, 10), (25, 15)]:
         f"নাওঁৰ অনুকূল বেগ {as_num(d)} km/h আৰু প্ৰতিকূল বেগ {as_num(u)} km/h। স্থিৰ পানীত নাওঁৰ বেগ নিৰ্ণয় কৰা।",
         r2(v), [r2((d - u) / 2), d, u, r2(v * 2)],
         f"Boat speed = (downstream + upstream)/2 = ({d} + {u})/2 = {r2(v)} km/h.",
-        f"নাওঁৰ বেগ = ({as_num(d)} + {as_num(u)})/২ = {as_num(r2(v))} km/h।")
+        f"নাওঁৰ বেগ = ({as_num(d)} + {as_num(u)})/2 = {as_num(r2(v))} km/h।")
 
 # 3. stream speed
 for d, u in [(18, 12), (20, 14), (24, 16), (30, 20), (16, 10), (25, 15)]:
@@ -48,7 +48,7 @@ for d, u in [(18, 12), (20, 14), (24, 16), (30, 20), (16, 10), (25, 15)]:
         f"নাওঁৰ অনুকূল বেগ {as_num(d)} km/h আৰু প্ৰতিকূল বেগ {as_num(u)} km/h। সোঁতৰ বেগ নিৰ্ণয় কৰা।",
         r2(v), [r2((d + u) / 2), d, u, r2(v * 2)],
         f"Stream speed = (downstream - upstream)/2 = ({d} - {u})/2 = {r2(v)} km/h.",
-        f"সোঁতৰ বেগ = ({as_num(d)} - {as_num(u)})/২ = {as_num(r2(v))} km/h।")
+        f"সোঁতৰ বেগ = ({as_num(d)} - {as_num(u)})/2 = {as_num(r2(v))} km/h।")
 
 # 4. time downstream
 for D, b, s in [(36, 12, 3), (60, 15, 5), (80, 18, 2), (100, 20, 5)]:

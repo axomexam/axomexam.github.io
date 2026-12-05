@@ -85,14 +85,14 @@ def build_item(arr):
     clue_as = " ".join(c[1] for c in chosen)
     stem_en = (f"Six persons A, B, C, D, E and F live on six different floors of a building, "
                f"numbered 1 (bottom) to 6 (top). {clue_en} {q_en}")
-    stem_as = (f"ছয়জন লোকে A, B, C, D, E আৰু F এটা ভৱনৰ ১ (তল) ৰ পৰা ৬ (ওপৰ) নম্বৰলৈ "
+    stem_as = (f"ছয়জন লোকে A, B, C, D, E আৰু F এটা ভৱনৰ 1 (তল) ৰ পৰা 6 (ওপৰ) নম্বৰলৈ "
                f"ছটা বেলেগ বেলেগ মহলাত থাকে। {clue_as} {q_as}")
     if qtype in ("floor3", "floor4", "above"):
         cands = [(p, p) for p in PEOPLE if p != ans][:3]
     else:
         cands = [(str(k), str(k)) for k in range(0, 4) if str(k) != ans][:3]
     return (stem_en, stem_as, ans, ans, cands,
-            f"Floors 1 to 6: {' '.join(arr)}.", f"১ ৰ পৰা ৬ মহলা: {' '.join(arr)}।")
+            f"Floors 1 to 6: {' '.join(arr)}.", f"1 ৰ পৰা 6 মহলা: {' '.join(arr)}।")
 
 
 count = 0

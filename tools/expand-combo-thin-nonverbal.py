@@ -57,7 +57,7 @@ SOURCES = {
 
 AS_SHAPE = expand120.AS_SHAPE
 Q_EN = "Study the 3 x 3 matrix and choose the figure that should replace the question mark."
-Q_AS = "৩ × ৩ মেট্ৰিক্সটো অধ্যয়ন কৰি প্ৰশ্নবোধক চিহ্নৰ ঠাইত বহিবলগীয়া চিত্ৰটো বাছনি কৰক।"
+Q_AS = "3 × 3 মেট্ৰিক্সটো অধ্যয়ন কৰি প্ৰশ্নবোধক চিহ্নৰ ঠাইত বহিবলগীয়া চিত্ৰটো বাছনি কৰক।"
 SLOTS = [0, 1, 2, 3, 2, 1, 0, 3, 1, 2, 3, 0]
 
 OUTER = {

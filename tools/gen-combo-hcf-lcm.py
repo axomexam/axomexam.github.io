@@ -172,7 +172,7 @@ def fmt_time(start_h, minutes):
 for a, b, c in [(8, 12, 18), (10, 15, 20), (12, 16, 24), (9, 15, 25), (14, 21, 35), (20, 24, 30)]:
     v = L(a, b, c)
     add(rows, f"Three bells ring at intervals of {a}, {b} and {c} minutes. If they ring together at 9:00 a.m., at what time will they next ring together?",
-        f"তিনিটা ঘণ্টাই {A(a)}, {A(b)} আৰু {A(c)} মিনিটৰ বিৰতিৰে বাজে। যদি ৯:০০ বজাত একেলগে বাজে, তেন্তে পুনৰ কেতিয়া একেলগে বাজিব?",
+        f"তিনিটা ঘণ্টাই {A(a)}, {A(b)} আৰু {A(c)} মিনিটৰ বিৰতিৰে বাজে। যদি 9:00 বজাত একেলগে বাজে, তেন্তে পুনৰ কেতিয়া একেলগে বাজিব?",
         fmt_time(9, v),
         [fmt_time(9, v + a), fmt_time(9, v + b), fmt_time(9, v + c), fmt_time(9, v - a)],
         f"They meet after LCM({a}, {b}, {c}) = {v} minutes, i.e. {v // 60} h {v % 60} min later; the next time is {fmt_time(9, v)}.",

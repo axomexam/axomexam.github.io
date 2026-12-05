@@ -74,7 +74,7 @@ const LABELS = {
     format: "প্ৰকাৰ",
     published: "প্ৰকাশিত",
     updated: "শেহতীয়া আপডেট",
-    editionValue: "২০২৬ ৱেব সংস্কৰণ",
+    editionValue: "2026 ৱেব সংস্কৰণ",
     languageValue: "ইংৰাজী আৰু অসমীয়া",
     formatValue: "বিনামূলীয়া অনলাইন পুথি",
     publisherUrl: "/as/about/",

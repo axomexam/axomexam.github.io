@@ -139,7 +139,7 @@ module.exports = { questions: [
     "options": [
       {
         "en": "K2",
-        "as": "কে২"
+        "as": "কে2"
       },
       {
         "en": "Mount Everest",
@@ -604,15 +604,15 @@ module.exports = { questions: [
     "options": [
       {
         "en": "0 degree meridian",
-        "as": "০ ডিগ্ৰী দ্ৰাঘিমা"
+        "as": "0 ডিগ্ৰী দ্ৰাঘিমা"
       },
       {
         "en": "90 degree east meridian",
-        "as": "৯০ ডিগ্ৰী পূব দ্ৰাঘিমা"
+        "as": "90 ডিগ্ৰী পূব দ্ৰাঘিমা"
       },
       {
         "en": "180 degree meridian",
-        "as": "১৮০ ডিগ্ৰী দ্ৰাঘিমা"
+        "as": "180 ডিগ্ৰী দ্ৰাঘিমা"
       },
       {
         "en": "Equator",
@@ -622,7 +622,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "It runs opposite Greenwich across the Pacific, which is why 180 degrees is named. The others are other reference lines.",
-      "as": "ই প্ৰশান্তৰ মাজেৰে গ্ৰীণউইচৰ বিপৰীত দিশে যায়, সেয়ে ১৮০ ডিগ্ৰীৰ নাম। বাকীবোৰ আন নিৰ্দেশ ৰেখা।"
+      "as": "ই প্ৰশান্তৰ মাজেৰে গ্ৰীণউইচৰ বিপৰীত দিশে যায়, সেয়ে 180 ডিগ্ৰীৰ নাম। বাকীবোৰ আন নিৰ্দেশ ৰেখা।"
     }
   },
   {
@@ -697,19 +697,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "45 degrees",
-        "as": "৪৫ ডিগ্ৰী"
+        "as": "45 ডিগ্ৰী"
       },
       {
         "en": "66.5 degrees",
-        "as": "৬৬.৫ ডিগ্ৰী"
+        "as": "66.5 ডিগ্ৰী"
       },
       {
         "en": "90 degrees",
-        "as": "৯০ ডিগ্ৰী"
+        "as": "90 ডিগ্ৰী"
       },
       {
         "en": "23.5 degrees",
-        "as": "২৩.৫ ডিগ্ৰী"
+        "as": "23.5 ডিগ্ৰী"
       }
     ],
     "correct": 3,
@@ -1379,19 +1379,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "23.5 degrees north",
-        "as": "২৩.৫ ডিগ্ৰী উত্তৰ"
+        "as": "23.5 ডিগ্ৰী উত্তৰ"
       },
       {
         "en": "23.5 degrees south",
-        "as": "২৩.৫ ডিগ্ৰী দক্ষিণ"
+        "as": "23.5 ডিগ্ৰী দক্ষিণ"
       },
       {
         "en": "66.5 degrees north",
-        "as": "৬৬.৫ ডিগ্ৰী উত্তৰ"
+        "as": "66.5 ডিগ্ৰী উত্তৰ"
       },
       {
         "en": "0 degrees",
-        "as": "০ ডিগ্ৰী"
+        "as": "0 ডিগ্ৰী"
       }
     ],
     "correct": 0,
@@ -1410,19 +1410,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "23.5 degrees north",
-        "as": "২৩.৫ ডিগ্ৰী উত্তৰ"
+        "as": "23.5 ডিগ্ৰী উত্তৰ"
       },
       {
         "en": "66.5 degrees south",
-        "as": "৬৬.৫ ডিগ্ৰী দক্ষিণ"
+        "as": "66.5 ডিগ্ৰী দক্ষিণ"
       },
       {
         "en": "23.5 degrees south",
-        "as": "২৩.৫ ডিগ্ৰী দক্ষিণ"
+        "as": "23.5 ডিগ্ৰী দক্ষিণ"
       },
       {
         "en": "0 degrees",
-        "as": "০ ডিগ্ৰী"
+        "as": "0 ডিগ্ৰী"
       }
     ],
     "correct": 2,
@@ -1441,19 +1441,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "66.5 degrees south",
-        "as": "৬৬.৫ ডিগ্ৰী দক্ষিণ"
+        "as": "66.5 ডিগ্ৰী দক্ষিণ"
       },
       {
         "en": "66.5 degrees north",
-        "as": "৬৬.৫ ডিগ্ৰী উত্তৰ"
+        "as": "66.5 ডিগ্ৰী উত্তৰ"
       },
       {
         "en": "23.5 degrees north",
-        "as": "২৩.৫ ডিগ্ৰী উত্তৰ"
+        "as": "23.5 ডিগ্ৰী উত্তৰ"
       },
       {
         "en": "45 degrees north",
-        "as": "৪৫ ডিগ্ৰী উত্তৰ"
+        "as": "45 ডিগ্ৰী উত্তৰ"
       }
     ],
     "correct": 1,
@@ -1472,19 +1472,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "66.5 degrees north",
-        "as": "৬৬.৫ ডিগ্ৰী উত্তৰ"
+        "as": "66.5 ডিগ্ৰী উত্তৰ"
       },
       {
         "en": "23.5 degrees south",
-        "as": "২৩.৫ ডিগ্ৰী দক্ষিণ"
+        "as": "23.5 ডিগ্ৰী দক্ষিণ"
       },
       {
         "en": "45 degrees south",
-        "as": "৪৫ ডিগ্ৰী দক্ষিণ"
+        "as": "45 ডিগ্ৰী দক্ষিণ"
       },
       {
         "en": "66.5 degrees south",
-        "as": "৬৬.৫ ডিগ্ৰী দক্ষিণ"
+        "as": "66.5 ডিগ্ৰী দক্ষিণ"
       }
     ],
     "correct": 3,
@@ -3487,19 +3487,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "0.5 percent",
-        "as": "০.৫ শতাংশ"
+        "as": "0.5 শতাংশ"
       },
       {
         "en": "3.5 percent",
-        "as": "৩.৫ শতাংশ"
+        "as": "3.5 শতাংশ"
       },
       {
         "en": "10 percent",
-        "as": "১০ শতাংশ"
+        "as": "10 শতাংশ"
       },
       {
         "en": "25 percent",
-        "as": "২৫ শতাংশ"
+        "as": "25 শতাংশ"
       }
     ],
     "correct": 1,
@@ -3784,7 +3784,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "Ash buried the town in 79 CE, which is why Pompeii is named. The others survived or fell to other causes.",
-      "as": "৭৯ খ্ৰীষ্টাব্দত ছাঁইয়ে নগৰখন পুতি পেলায়, সেয়ে পম্পেইৰ নাম। বাকীবোৰ ৰৈ গৈছিল বা আন কাৰণত পৰিছিল।"
+      "as": "79 খ্ৰীষ্টাব্দত ছাঁইয়ে নগৰখন পুতি পেলায়, সেয়ে পম্পেইৰ নাম। বাকীবোৰ ৰৈ গৈছিল বা আন কাৰণত পৰিছিল।"
     }
   },
   {
@@ -3792,7 +3792,7 @@ module.exports = { questions: [
     "leaf": "world-geography",
     "q": {
       "en": "Krakatoa, the site of a great volcanic eruption in 1883, lies in",
-      "as": "১৮৮৩ চনৰ মহা অগ্ন্যুৎপাতৰ স্থান ক্ৰাকাটোৱা ইয়াত অৱস্থিত"
+      "as": "1883 চনৰ মহা অগ্ন্যুৎপাতৰ স্থান ক্ৰাকাটোৱা ইয়াত অৱস্থিত"
     },
     "options": [
       {
@@ -4164,24 +4164,24 @@ module.exports = { questions: [
     "leaf": "world-geography",
     "q": {
       "en": "On a map with a scale of 1:50,000, one centimetre represents",
-      "as": "১:৫০,০০০ স্কেলৰ মানচিত্ৰত এক চেণ্টিমিটাৰে ইয়াক বুজায়"
+      "as": "1:50,000 স্কেলৰ মানচিত্ৰত এক চেণ্টিমিটাৰে ইয়াক বুজায়"
     },
     "options": [
       {
         "en": "5 kilometres",
-        "as": "৫ কিলোমিটাৰ"
+        "as": "5 কিলোমিটাৰ"
       },
       {
         "en": "50 kilometres",
-        "as": "৫০ কিলোমিটাৰ"
+        "as": "50 কিলোমিটাৰ"
       },
       {
         "en": "0.5 kilometre",
-        "as": "০.৫ কিলোমিটাৰ"
+        "as": "0.5 কিলোমিটাৰ"
       },
       {
         "en": "500 metres",
-        "as": "৫০০ মিটাৰ"
+        "as": "500 মিটাৰ"
       }
     ],
     "correct": 2,
@@ -4200,19 +4200,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "90 degrees",
-        "as": "৯০ ডিগ্ৰী"
+        "as": "90 ডিগ্ৰী"
       },
       {
         "en": "180 degrees",
-        "as": "১৮০ ডিগ্ৰী"
+        "as": "180 ডিগ্ৰী"
       },
       {
         "en": "0 degrees",
-        "as": "০ ডিগ্ৰী"
+        "as": "0 ডিগ্ৰী"
       },
       {
         "en": "23.5 degrees",
-        "as": "২৩.৫ ডিগ্ৰী"
+        "as": "23.5 ডিগ্ৰী"
       }
     ],
     "correct": 2,
@@ -4231,19 +4231,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "0 degrees",
-        "as": "০ ডিগ্ৰী"
+        "as": "0 ডিগ্ৰী"
       },
       {
         "en": "23.5 degrees",
-        "as": "২৩.৫ ডিগ্ৰী"
+        "as": "23.5 ডিগ্ৰী"
       },
       {
         "en": "66.5 degrees",
-        "as": "৬৬.৫ ডিগ্ৰী"
+        "as": "66.5 ডিগ্ৰী"
       },
       {
         "en": "90 degrees",
-        "as": "৯০ ডিগ্ৰী"
+        "as": "90 ডিগ্ৰী"
       }
     ],
     "correct": 0,
@@ -8163,7 +8163,7 @@ module.exports = { questions: [
     "leaf": "world-geography",
     "q": {
       "en": "K2 is located in",
-      "as": "কে-২ অৱস্থিত"
+      "as": "কে-2 অৱস্থিত"
     },
     "options": [
       {
@@ -8186,7 +8186,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "K2 stands in Pakistan. Its summit is a landmark of the region.",
-      "as": "কে-২ পাকিস্তান ত অৱস্থিত।"
+      "as": "কে-2 পাকিস্তান ত অৱস্থিত।"
     }
   },
   {
@@ -9718,25 +9718,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "23.5 degrees south of the Equator",
-        "as": "বিষুবৰেখাৰ ২৩.৫ ডিগ্ৰী দক্ষিণত"
+        "as": "বিষুবৰেখাৰ 23.5 ডিগ্ৰী দক্ষিণত"
       },
       {
         "en": "66.5 degrees north of the Equator",
-        "as": "বিষুবৰেখাৰ ৬৬.৫ ডিগ্ৰী উত্তৰত"
+        "as": "বিষুবৰেখাৰ 66.5 ডিগ্ৰী উত্তৰত"
       },
       {
         "en": "66.5 degrees south of the Equator",
-        "as": "বিষুবৰেখাৰ ৬৬.৫ ডিগ্ৰী দক্ষিণত"
+        "as": "বিষুবৰেখাৰ 66.5 ডিগ্ৰী দক্ষিণত"
       },
       {
         "en": "23.5 degrees north of the Equator",
-        "as": "বিষুবৰেখাৰ ২৩.৫ ডিগ্ৰী উত্তৰত"
+        "as": "বিষুবৰেখাৰ 23.5 ডিগ্ৰী উত্তৰত"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The Tropic of Cancer lies at 23.5 degrees north of the Equator.",
-      "as": "কৰ্কট ৰেখা বিষুবৰেখাৰ ২৩.৫ ডিগ্ৰী উত্তৰত অৱস্থিত।"
+      "as": "কৰ্কট ৰেখা বিষুবৰেখাৰ 23.5 ডিগ্ৰী উত্তৰত অৱস্থিত।"
     }
   },
   {
@@ -9749,25 +9749,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "23.5 degrees north of the Equator",
-        "as": "বিষুবৰেখাৰ ২৩.৫ ডিগ্ৰী উত্তৰত"
+        "as": "বিষুবৰেখাৰ 23.5 ডিগ্ৰী উত্তৰত"
       },
       {
         "en": "23.5 degrees south of the Equator",
-        "as": "বিষুবৰেখাৰ ২৩.৫ ডিগ্ৰী দক্ষিণত"
+        "as": "বিষুবৰেখাৰ 23.5 ডিগ্ৰী দক্ষিণত"
       },
       {
         "en": "66.5 degrees north of the Equator",
-        "as": "বিষুবৰেখাৰ ৬৬.৫ ডিগ্ৰী উত্তৰত"
+        "as": "বিষুবৰেখাৰ 66.5 ডিগ্ৰী উত্তৰত"
       },
       {
         "en": "66.5 degrees south of the Equator",
-        "as": "বিষুবৰেখাৰ ৬৬.৫ ডিগ্ৰী দক্ষিণত"
+        "as": "বিষুবৰেখাৰ 66.5 ডিগ্ৰী দক্ষিণত"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The Tropic of Capricorn lies at 23.5 degrees south of the Equator.",
-      "as": "মকৰ ৰেখা বিষুবৰেখাৰ ২৩.৫ ডিগ্ৰী দক্ষিণত অৱস্থিত।"
+      "as": "মকৰ ৰেখা বিষুবৰেখাৰ 23.5 ডিগ্ৰী দক্ষিণত অৱস্থিত।"
     }
   },
   {
@@ -9780,25 +9780,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "23.5 degrees north of the Equator",
-        "as": "বিষুবৰেখাৰ ২৩.৫ ডিগ্ৰী উত্তৰত"
+        "as": "বিষুবৰেখাৰ 23.5 ডিগ্ৰী উত্তৰত"
       },
       {
         "en": "23.5 degrees south of the Equator",
-        "as": "বিষুবৰেখাৰ ২৩.৫ ডিগ্ৰী দক্ষিণত"
+        "as": "বিষুবৰেখাৰ 23.5 ডিগ্ৰী দক্ষিণত"
       },
       {
         "en": "66.5 degrees north of the Equator",
-        "as": "বিষুবৰেখাৰ ৬৬.৫ ডিগ্ৰী উত্তৰত"
+        "as": "বিষুবৰেখাৰ 66.5 ডিগ্ৰী উত্তৰত"
       },
       {
         "en": "66.5 degrees south of the Equator",
-        "as": "বিষুবৰেখাৰ ৬৬.৫ ডিগ্ৰী দক্ষিণত"
+        "as": "বিষুবৰেখাৰ 66.5 ডিগ্ৰী দক্ষিণত"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The Arctic Circle lies at 66.5 degrees north of the Equator.",
-      "as": "আৰ্কটিক বৃত্ত বিষুবৰেখাৰ ৬৬.৫ ডিগ্ৰী উত্তৰত অৱস্থিত।"
+      "as": "আৰ্কটিক বৃত্ত বিষুবৰেখাৰ 66.5 ডিগ্ৰী উত্তৰত অৱস্থিত।"
     }
   },
   {
@@ -9811,25 +9811,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "23.5 degrees north of the Equator",
-        "as": "বিষুবৰেখাৰ ২৩.৫ ডিগ্ৰী উত্তৰত"
+        "as": "বিষুবৰেখাৰ 23.5 ডিগ্ৰী উত্তৰত"
       },
       {
         "en": "23.5 degrees south of the Equator",
-        "as": "বিষুবৰেখাৰ ২৩.৫ ডিগ্ৰী দক্ষিণত"
+        "as": "বিষুবৰেখাৰ 23.5 ডিগ্ৰী দক্ষিণত"
       },
       {
         "en": "66.5 degrees south of the Equator",
-        "as": "বিষুবৰেখাৰ ৬৬.৫ ডিগ্ৰী দক্ষিণত"
+        "as": "বিষুবৰেখাৰ 66.5 ডিগ্ৰী দক্ষিণত"
       },
       {
         "en": "66.5 degrees north of the Equator",
-        "as": "বিষুবৰেখাৰ ৬৬.৫ ডিগ্ৰী উত্তৰত"
+        "as": "বিষুবৰেখাৰ 66.5 ডিগ্ৰী উত্তৰত"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The Antarctic Circle lies at 66.5 degrees south of the Equator.",
-      "as": "এণ্টাৰ্কটিক বৃত্ত বিষুবৰেখাৰ ৬৬.৫ ডিগ্ৰী দক্ষিণত অৱস্থিত।"
+      "as": "এণ্টাৰ্কটিক বৃত্ত বিষুবৰেখাৰ 66.5 ডিগ্ৰী দক্ষিণত অৱস্থিত।"
     }
   },
   {
@@ -9842,15 +9842,15 @@ module.exports = { questions: [
     "options": [
       {
         "en": "23.5 degrees north of the Equator",
-        "as": "বিষুবৰেখাৰ ২৩.৫ ডিগ্ৰী উত্তৰত"
+        "as": "বিষুবৰেখাৰ 23.5 ডিগ্ৰী উত্তৰত"
       },
       {
         "en": "23.5 degrees south of the Equator",
-        "as": "বিষুবৰেখাৰ ২৩.৫ ডিগ্ৰী দক্ষিণত"
+        "as": "বিষুবৰেখাৰ 23.5 ডিগ্ৰী দক্ষিণত"
       },
       {
         "en": "66.5 degrees north of the Equator",
-        "as": "বিষুবৰেখাৰ ৬৬.৫ ডিগ্ৰী উত্তৰত"
+        "as": "বিষুবৰেখাৰ 66.5 ডিগ্ৰী উত্তৰত"
       },
       {
         "en": "zero degrees latitude",
@@ -9873,15 +9873,15 @@ module.exports = { questions: [
     "options": [
       {
         "en": "23.5 degrees north of the Equator",
-        "as": "বিষুবৰেখাৰ ২৩.৫ ডিগ্ৰী উত্তৰত"
+        "as": "বিষুবৰেখাৰ 23.5 ডিগ্ৰী উত্তৰত"
       },
       {
         "en": "23.5 degrees south of the Equator",
-        "as": "বিষুবৰেখাৰ ২৩.৫ ডিগ্ৰী দক্ষিণত"
+        "as": "বিষুবৰেখাৰ 23.5 ডিগ্ৰী দক্ষিণত"
       },
       {
         "en": "66.5 degrees north of the Equator",
-        "as": "বিষুবৰেখাৰ ৬৬.৫ ডিগ্ৰী উত্তৰত"
+        "as": "বিষুবৰেখাৰ 66.5 ডিগ্ৰী উত্তৰত"
       },
       {
         "en": "zero degrees longitude",
@@ -9953,7 +9953,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "India passed China in population in 2023.",
-      "as": "২০২৩ চনত ভাৰতে জনসংখ্যাত চীনক অতিক্ৰম কৰে।"
+      "as": "2023 চনত ভাৰতে জনসংখ্যাত চীনক অতিক্ৰম কৰে।"
     }
   },
   {
@@ -10108,7 +10108,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "The Dead Sea shore lies more than 400 metres below sea level.",
-      "as": "মৃত সাগৰৰ উপকূল সাগৰ পৃষ্ঠৰ পৰা ৪০০ মিটাৰতকৈ অধিক তলত।"
+      "as": "মৃত সাগৰৰ উপকূল সাগৰ পৃষ্ঠৰ পৰা 400 মিটাৰতকৈ অধিক তলত।"
     }
   },
   {
@@ -10139,7 +10139,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "Lake Baikal in Siberia is over 1,600 metres deep.",
-      "as": "ছাইবেৰিয়াৰ বৈকাল হ্ৰদ ১,৬০০ মিটাৰতকৈ অধিক গভীৰ।"
+      "as": "ছাইবেৰিয়াৰ বৈকাল হ্ৰদ 1,600 মিটাৰতকৈ অধিক গভীৰ।"
     }
   },
   {
@@ -10511,7 +10511,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "The intact burial was opened in 1922, which is why Carter is named. The others dug other sites.",
-      "as": "অক্ষত সমাধি ১৯২২ চনত খোলা হৈছিল, সেয়ে কাৰ্টাৰৰ নাম। বাকীয়ে আন স্থান খানিছিল।"
+      "as": "অক্ষত সমাধি 1922 চনত খোলা হৈছিল, সেয়ে কাৰ্টাৰৰ নাম। বাকীয়ে আন স্থান খানিছিল।"
     }
   },
   {
@@ -10728,7 +10728,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "He joined the warring states in 221 BCE, which is why he is named. The others ruled later dynasties.",
-      "as": "তেওঁ ২২১ খ্ৰীষ্টপূৰ্বত যুদ্ধৰত ৰাজ্য জোড়ে, সেয়ে তেওঁৰ নাম। বাকীয়ে পিছৰ বংশ চলাইছিল।"
+      "as": "তেওঁ 221 খ্ৰীষ্টপূৰ্বত যুদ্ধৰত ৰাজ্য জোড়ে, সেয়ে তেওঁৰ নাম। বাকীয়ে পিছৰ বংশ চলাইছিল।"
     }
   },
   {
@@ -10914,7 +10914,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "He overthrew the Nandas around 321 BCE, which is why he is named. The others came later.",
-      "as": "তেওঁ প্ৰায় ৩২১ খ্ৰীষ্টপূৰ্বত নন্দসকলক উৎখাত কৰে, সেয়ে তেওঁৰ নাম। বাকীবোৰ পিছত আহিছিল।"
+      "as": "তেওঁ প্ৰায় 321 খ্ৰীষ্টপূৰ্বত নন্দসকলক উৎখাত কৰে, সেয়ে তেওঁৰ নাম। বাকীবোৰ পিছত আহিছিল।"
     }
   },
   {
@@ -11175,19 +11175,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "44 CE",
-        "as": "৪৪ খ্ৰীষ্টাব্দ"
+        "as": "44 খ্ৰীষ্টাব্দ"
       },
       {
         "en": "476 CE",
-        "as": "৪৭৬ খ্ৰীষ্টাব্দ"
+        "as": "476 খ্ৰীষ্টাব্দ"
       },
       {
         "en": "27 BCE",
-        "as": "২৭ খ্ৰীষ্টপূৰ্ব"
+        "as": "27 খ্ৰীষ্টপূৰ্ব"
       },
       {
         "en": "44 BCE",
-        "as": "৪৪ খ্ৰীষ্টপূৰ্ব"
+        "as": "44 খ্ৰীষ্টপূৰ্ব"
       }
     ],
     "correct": 3,
@@ -11224,7 +11224,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "He took the title in 27 BCE, which is why he is named. Caesar was a dictator but not emperor.",
-      "as": "তেওঁ ২৭ খ্ৰীষ্টপূৰ্বত উপাধি লৈছিল, সেয়ে তেওঁৰ নাম। চিজাৰ একনায়ক আছিল কিন্তু সম্ৰাট নহয়।"
+      "as": "তেওঁ 27 খ্ৰীষ্টপূৰ্বত উপাধি লৈছিল, সেয়ে তেওঁৰ নাম। চিজাৰ একনায়ক আছিল কিন্তু সম্ৰাট নহয়।"
     }
   },
   {
@@ -11299,25 +11299,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1453 CE",
-        "as": "১৪৫৩ খ্ৰীষ্টাব্দ"
+        "as": "1453 খ্ৰীষ্টাব্দ"
       },
       {
         "en": "44 BCE",
-        "as": "৪৪ খ্ৰীষ্টপূৰ্ব"
+        "as": "44 খ্ৰীষ্টপূৰ্ব"
       },
       {
         "en": "800 CE",
-        "as": "৮০০ খ্ৰীষ্টাব্দ"
+        "as": "800 খ্ৰীষ্টাব্দ"
       },
       {
         "en": "476 CE",
-        "as": "৪৭৬ খ্ৰীষ্টাব্দ"
+        "as": "476 খ্ৰীষ্টাব্দ"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The last western emperor was deposed that year, which is why the date is named. 1453 marks the eastern fall.",
-      "as": "সেই বছৰত শেষ পশ্চিম সম্ৰাটক অপসাৰণ কৰা হৈছিল, সেয়ে তাৰিখৰ নাম। ১৪৫৩ পূবৰ পতন।"
+      "as": "সেই বছৰত শেষ পশ্চিম সম্ৰাটক অপসাৰণ কৰা হৈছিল, সেয়ে তাৰিখৰ নাম। 1453 পূবৰ পতন।"
     }
   },
   {
@@ -11392,19 +11392,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1492",
-        "as": "১৪৯২"
+        "as": "1492"
       },
       {
         "en": "1066",
-        "as": "১০৬৬"
+        "as": "1066"
       },
       {
         "en": "1215",
-        "as": "১২১৫"
+        "as": "1215"
       },
       {
         "en": "1453",
-        "as": "১৪৫৩"
+        "as": "1453"
       }
     ],
     "correct": 3,
@@ -11658,7 +11658,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "The Prophet moved there in 622 CE, which is why Medina is named. The others were not the destination.",
-      "as": "পয়গম্বৰে ৬২২ খ্ৰীষ্টাব্দত তালৈ গুচি যায়, সেয়ে মদিনাৰ নাম। বাকীবোৰ গন্তব্য নাছিল।"
+      "as": "পয়গম্বৰে 622 খ্ৰীষ্টাব্দত তালৈ গুচি যায়, সেয়ে মদিনাৰ নাম। বাকীবোৰ গন্তব্য নাছিল।"
     }
   },
   {
@@ -11733,19 +11733,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1066",
-        "as": "১০৬৬"
+        "as": "1066"
       },
       {
         "en": "1215",
-        "as": "১২১৫"
+        "as": "1215"
       },
       {
         "en": "1453",
-        "as": "১৪৫৩"
+        "as": "1453"
       },
       {
         "en": "1492",
-        "as": "১৪৯২"
+        "as": "1492"
       }
     ],
     "correct": 1,
@@ -11888,19 +11888,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1066 CE",
-        "as": "১০৬৬ খ্ৰীষ্টাব্দ"
+        "as": "1066 খ্ৰীষ্টাব্দ"
       },
       {
         "en": "800 CE",
-        "as": "৮০০ খ্ৰীষ্টাব্দ"
+        "as": "800 খ্ৰীষ্টাব্দ"
       },
       {
         "en": "1215 CE",
-        "as": "১২১৫ খ্ৰীষ্টাব্দ"
+        "as": "1215 খ্ৰীষ্টাব্দ"
       },
       {
         "en": "1453 CE",
-        "as": "১৪৫৩ খ্ৰীষ্টাব্দ"
+        "as": "1453 খ্ৰীষ্টাব্দ"
       }
     ],
     "correct": 1,
@@ -11981,19 +11981,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1066",
-        "as": "১০৬৬"
+        "as": "1066"
       },
       {
         "en": "1215",
-        "as": "১২১৫"
+        "as": "1215"
       },
       {
         "en": "1453",
-        "as": "১৪৫৩"
+        "as": "1453"
       },
       {
         "en": "1492",
-        "as": "১৪৯২"
+        "as": "1492"
       }
     ],
     "correct": 0,
@@ -12012,19 +12012,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1415",
-        "as": "১৪১৫"
+        "as": "1415"
       },
       {
         "en": "1066",
-        "as": "১০৬৬"
+        "as": "1066"
       },
       {
         "en": "1215",
-        "as": "১২১৫"
+        "as": "1215"
       },
       {
         "en": "1314",
-        "as": "১৩১৪"
+        "as": "1314"
       }
     ],
     "correct": 1,
@@ -12508,19 +12508,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1776 and 1783",
-        "as": "১৭৭৬ আৰু ১৭৮৩"
+        "as": "1776 আৰু 1783"
       },
       {
         "en": "1848 and 1852",
-        "as": "১৮৪৮ আৰু ১৮৫২"
+        "as": "1848 আৰু 1852"
       },
       {
         "en": "1914 and 1918",
-        "as": "১৯১৪ আৰু ১৯১৮"
+        "as": "1914 আৰু 1918"
       },
       {
         "en": "1791 and 1804",
-        "as": "১৭৯১ আৰু ১৮০৪"
+        "as": "1791 আৰু 1804"
       }
     ],
     "correct": 3,
@@ -12601,19 +12601,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1911",
-        "as": "১৯১১"
+        "as": "1911"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1868",
-        "as": "১৮৬৮"
+        "as": "1868"
       },
       {
         "en": "1600",
-        "as": "১৬০০"
+        "as": "1600"
       }
     ],
     "correct": 2,
@@ -12650,7 +12650,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "The trade dispute led to war in 1839, which is why Britain is named. The others joined later conflicts.",
-      "as": "বাণিজ্য বিবাদে ১৮৩৯ চনত যুদ্ধলৈ লৈ যায়, সেয়ে ব্ৰিটেইনৰ নাম। বাকীবোৰে পিছৰ সংঘাতত যোগ দিছিল।"
+      "as": "বাণিজ্য বিবাদে 1839 চনত যুদ্ধলৈ লৈ যায়, সেয়ে ব্ৰিটেইনৰ নাম। বাকীবোৰে পিছৰ সংঘাতত যোগ দিছিল।"
     }
   },
   {
@@ -12681,7 +12681,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "The uprising shook Peking in 1900, which is why China is named. The others had other movements.",
-      "as": "বিদ্ৰোহে ১৯০০ চনত পিকিং জোকাৰিছিল, সেয়ে চীনৰ নাম। বাকীত আন আন্দোলন আছিল।"
+      "as": "বিদ্ৰোহে 1900 চনত পিকিং জোকাৰিছিল, সেয়ে চীনৰ নাম। বাকীত আন আন্দোলন আছিল।"
     }
   },
   {
@@ -12694,19 +12694,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1498",
-        "as": "১৪৯৮"
+        "as": "1498"
       },
       {
         "en": "1492",
-        "as": "১৪৯২"
+        "as": "1492"
       },
       {
         "en": "1453",
-        "as": "১৪৫৩"
+        "as": "1453"
       },
       {
         "en": "1519",
-        "as": "১৫১৯"
+        "as": "1519"
       }
     ],
     "correct": 1,
@@ -12725,19 +12725,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1492",
-        "as": "১৪৯২"
+        "as": "1492"
       },
       {
         "en": "1498",
-        "as": "১৪৯৮"
+        "as": "1498"
       },
       {
         "en": "1522",
-        "as": "১৫২২"
+        "as": "1522"
       },
       {
         "en": "1600",
-        "as": "১৬০০"
+        "as": "1600"
       }
     ],
     "correct": 1,
@@ -12818,19 +12818,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1453",
-        "as": "১৪৫৩"
+        "as": "1453"
       },
       {
         "en": "1517",
-        "as": "১৫১৭"
+        "as": "1517"
       },
       {
         "en": "1648",
-        "as": "১৬৪৮"
+        "as": "1648"
       },
       {
         "en": "1789",
-        "as": "১৭৮৯"
+        "as": "1789"
       }
     ],
     "correct": 1,
@@ -13053,7 +13053,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "The book appeared in 1687, which is why Newton is named. The others wrote other works.",
-      "as": "কিতাপখন ১৬৮৭ চনত ওলাইছিল, সেয়ে নিউটনৰ নাম। বাকীয়ে আন কৰ্ম লিখিছিল।"
+      "as": "কিতাপখন 1687 চনত ওলাইছিল, সেয়ে নিউটনৰ নাম। বাকীয়ে আন কৰ্ম লিখিছিল।"
     }
   },
   {
@@ -13066,19 +13066,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1783",
-        "as": "১৭৮৩"
+        "as": "1783"
       },
       {
         "en": "1776",
-        "as": "১৭৭৬"
+        "as": "1776"
       },
       {
         "en": "1789",
-        "as": "১৭৮৯"
+        "as": "1789"
       },
       {
         "en": "1815",
-        "as": "১৮১৫"
+        "as": "1815"
       }
     ],
     "correct": 1,
@@ -13115,7 +13115,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "The 1783 treaty recognised the new nation, which is why Paris is named. The others are other treaties.",
-      "as": "১৭৮৩ চনৰ সন্ধিয়ে নতুন ৰাষ্ট্ৰ স্বীকৃতি দিছিল, সেয়ে পেৰিছৰ নাম। বাকীবোৰ আন সন্ধি।"
+      "as": "1783 চনৰ সন্ধিয়ে নতুন ৰাষ্ট্ৰ স্বীকৃতি দিছিল, সেয়ে পেৰিছৰ নাম। বাকীবোৰ আন সন্ধি।"
     }
   },
   {
@@ -13128,19 +13128,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1776",
-        "as": "১৭৭৬"
+        "as": "1776"
       },
       {
         "en": "1815",
-        "as": "১৮১৫"
+        "as": "1815"
       },
       {
         "en": "1848",
-        "as": "১৮৪৮"
+        "as": "1848"
       },
       {
         "en": "1789",
-        "as": "১৭৮৯"
+        "as": "1789"
       }
     ],
     "correct": 3,
@@ -13159,19 +13159,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "4 July 1776",
-        "as": "৪ জুলাই ১৭৭৬"
+        "as": "4 জুলাই 1776"
       },
       {
         "en": "26 January 1950",
-        "as": "২৬ জানুৱাৰী ১৯৫০"
+        "as": "26 জানুৱাৰী 1950"
       },
       {
         "en": "14 July 1789",
-        "as": "১৪ জুলাই ১৭৮৯"
+        "as": "14 জুলাই 1789"
       },
       {
         "en": "9 November 1989",
-        "as": "৯ নৱেম্বৰ ১৯৮৯"
+        "as": "9 নৱেম্বৰ 1989"
       }
     ],
     "correct": 2,
@@ -13190,19 +13190,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1789",
-        "as": "১৭৮৯"
+        "as": "1789"
       },
       {
         "en": "1815",
-        "as": "১৮১৫"
+        "as": "1815"
       },
       {
         "en": "1804",
-        "as": "১৮০৪"
+        "as": "1804"
       },
       {
         "en": "1848",
-        "as": "১৮৪৮"
+        "as": "1848"
       }
     ],
     "correct": 2,
@@ -13239,7 +13239,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "The 1815 battle ended his rule, which is why Waterloo is named. The others were earlier battles.",
-      "as": "১৮১৫ চনৰ যুদ্ধে তেওঁৰ শাসন শেষ কৰিছিল, সেয়ে ৱাটাৰলুৰ নাম। বাকীবোৰ আগৰ যুদ্ধ।"
+      "as": "1815 চনৰ যুদ্ধে তেওঁৰ শাসন শেষ কৰিছিল, সেয়ে ৱাটাৰলুৰ নাম। বাকীবোৰ আগৰ যুদ্ধ।"
     }
   },
   {
@@ -13252,19 +13252,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1815",
-        "as": "১৮১৫"
+        "as": "1815"
       },
       {
         "en": "1789",
-        "as": "১৭৮৯"
+        "as": "1789"
       },
       {
         "en": "1848",
-        "as": "১৮৪৮"
+        "as": "1848"
       },
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       }
     ],
     "correct": 0,
@@ -13345,19 +13345,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1914 and 1918",
-        "as": "১৯১৪ আৰু ১৯১৮"
+        "as": "1914 আৰু 1918"
       },
       {
         "en": "1861 and 1865",
-        "as": "১৮৬১ আৰু ১৮৬৫"
+        "as": "1861 আৰু 1865"
       },
       {
         "en": "1939 and 1945",
-        "as": "১৯৩৯ আৰু ১৯৪৫"
+        "as": "1939 আৰু 1945"
       },
       {
         "en": "1776 and 1783",
-        "as": "১৭৭৬ আৰু ১৭৮৩"
+        "as": "1776 আৰু 1783"
       }
     ],
     "correct": 1,
@@ -13376,19 +13376,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1861",
-        "as": "১৮৬১"
+        "as": "1861"
       },
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1865",
-        "as": "১৮৬৫"
+        "as": "1865"
       }
     ],
     "correct": 3,
@@ -13425,7 +13425,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "The amendment ended the practice in 1865, which is why it is named. The others dealt with other rights.",
-      "as": "সংশোধনীয়ে ১৮৬৫ চনত প্ৰথাটো শেষ কৰিছিল, সেয়ে ইয়াৰ নাম। বাকীবোৰে আন অধিকাৰ সামৰিছিল।"
+      "as": "সংশোধনীয়ে 1865 চনত প্ৰথাটো শেষ কৰিছিল, সেয়ে ইয়াৰ নাম। বাকীবোৰে আন অধিকাৰ সামৰিছিল।"
     }
   },
   {
@@ -13495,7 +13495,7 @@ module.exports = { questions: [
     "leaf": "world-history",
     "q": {
       "en": "The Russo-Japanese War of 1904 to 1905 was significant because it",
-      "as": "১৯০৪ ৰপৰা ১৯০৫ চনৰ ৰাছো-জাপানী যুদ্ধ গুৰুত্বপূৰ্ণ আছিল কাৰণ ই"
+      "as": "1904 ৰপৰা 1905 চনৰ ৰাছো-জাপানী যুদ্ধ গুৰুত্বপূৰ্ণ আছিল কাৰণ ই"
     },
     "options": [
       {
@@ -13531,19 +13531,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1918",
-        "as": "১৯১৮"
+        "as": "1918"
       },
       {
         "en": "1939",
-        "as": "১৯৩৯"
+        "as": "1939"
       },
       {
         "en": "1905",
-        "as": "১৯০৫"
+        "as": "1905"
       },
       {
         "en": "1914",
-        "as": "১৯১৪"
+        "as": "1914"
       }
     ],
     "correct": 3,
@@ -13580,7 +13580,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "He was shot at Sarajevo in 1914, which is why he is named. The others were wartime leaders.",
-      "as": "তেওঁক ১৯১৪ চনত ছাৰাজেভোত গুলি কৰা হৈছিল, সেয়ে তেওঁৰ নাম। বাকীবোৰ যুদ্ধকালীন নেতা।"
+      "as": "তেওঁক 1914 চনত ছাৰাজেভোত গুলি কৰা হৈছিল, সেয়ে তেওঁৰ নাম। বাকীবোৰ যুদ্ধকালীন নেতা।"
     }
   },
   {
@@ -13593,25 +13593,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       },
       {
         "en": "1917",
-        "as": "১৯১৭"
+        "as": "1917"
       },
       {
         "en": "1920",
-        "as": "১৯২০"
+        "as": "1920"
       },
       {
         "en": "1918",
-        "as": "১৯১৮"
+        "as": "1918"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The armistice was signed in November of that year, which is why the date is named. 1919 is the treaty year.",
-      "as": "সেই বছৰ নৱেম্বৰত যুদ্ধবিৰতি স্বাক্ষৰিত হৈছিল, সেয়ে তাৰিখৰ নাম। ১৯১৯ সন্ধিৰ বছৰ।"
+      "as": "সেই বছৰ নৱেম্বৰত যুদ্ধবিৰতি স্বাক্ষৰিত হৈছিল, সেয়ে তাৰিখৰ নাম। 1919 সন্ধিৰ বছৰ।"
     }
   },
   {
@@ -13624,19 +13624,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       },
       {
         "en": "1918",
-        "as": "১৯১৮"
+        "as": "1918"
       },
       {
         "en": "1920",
-        "as": "১৯২০"
+        "as": "1920"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       }
     ],
     "correct": 0,
@@ -13655,19 +13655,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       },
       {
         "en": "1920",
-        "as": "১৯২০"
+        "as": "1920"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1948",
-        "as": "১৯৪৮"
+        "as": "1948"
       }
     ],
     "correct": 1,
@@ -13686,25 +13686,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1905",
-        "as": "১৯০৫"
+        "as": "1905"
       },
       {
         "en": "1917",
-        "as": "১৯১৭"
+        "as": "1917"
       },
       {
         "en": "1922",
-        "as": "১৯২২"
+        "as": "1922"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The tsarist system fell that year, which is why the date is named. 1905 was an earlier rising.",
-      "as": "সেই বছৰ জাৰতন্ত্ৰ পৰিছিল, সেয়ে তাৰিখৰ নাম। ১৯০৫ আগৰ বিদ্ৰোহ আছিল।"
+      "as": "সেই বছৰ জাৰতন্ত্ৰ পৰিছিল, সেয়ে তাৰিখৰ নাম। 1905 আগৰ বিদ্ৰোহ আছিল।"
     }
   },
   {
@@ -13748,25 +13748,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1917",
-        "as": "১৯১৭"
+        "as": "1917"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1991",
-        "as": "১৯৯১"
+        "as": "1991"
       },
       {
         "en": "1922",
-        "as": "১৯২২"
+        "as": "1922"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The union treaty joined the Soviet republics that year, which is why the date is named. 1991 is its dissolution.",
-      "as": "সংঘ চুক্তিয়ে সেই বছৰ ছোভিয়েট গণৰাজ্য জোড়ে, সেয়ে তাৰিখৰ নাম। ১৯৯১ ইয়াৰ বিলুপ্তি।"
+      "as": "সংঘ চুক্তিয়ে সেই বছৰ ছোভিয়েট গণৰাজ্য জোড়ে, সেয়ে তাৰিখৰ নাম। 1991 ইয়াৰ বিলুপ্তি।"
     }
   },
   {
@@ -13779,19 +13779,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       },
       {
         "en": "1933",
-        "as": "১৯৩৩"
+        "as": "1933"
       },
       {
         "en": "1929",
-        "as": "১৯২৯"
+        "as": "1929"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       }
     ],
     "correct": 2,
@@ -13810,25 +13810,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1929",
-        "as": "১৯২৯"
+        "as": "1929"
       },
       {
         "en": "1939",
-        "as": "১৯৩৯"
+        "as": "1939"
       },
       {
         "en": "1933",
-        "as": "১৯৩৩"
+        "as": "1933"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "He took office that year, which is why the date is named. 1939 is the war's start.",
-      "as": "সেই বছৰ তেওঁ কাৰ্যভাৰ লৈছিল, সেয়ে তাৰিখৰ নাম। ১৯৩৯ যুদ্ধৰ আৰম্ভণি।"
+      "as": "সেই বছৰ তেওঁ কাৰ্যভাৰ লৈছিল, সেয়ে তাৰিখৰ নাম। 1939 যুদ্ধৰ আৰম্ভণি।"
     }
   },
   {
@@ -13841,25 +13841,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1941",
-        "as": "১৯৪১"
+        "as": "1941"
       },
       {
         "en": "1939",
-        "as": "১৯৩৯"
+        "as": "1939"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1914",
-        "as": "১৯১৪"
+        "as": "1914"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The invasion of Poland started it that year, which is why the date is named. 1941 brought in other powers.",
-      "as": "পোলেণ্ড আক্ৰমণে সেই বছৰ ইয়াক আৰম্ভ কৰিছিল, সেয়ে তাৰিখৰ নাম। ১৯৪১ এ আন শক্তি যোগ দিয়ে।"
+      "as": "পোলেণ্ড আক্ৰমণে সেই বছৰ ইয়াক আৰম্ভ কৰিছিল, সেয়ে তাৰিখৰ নাম। 1941 এ আন শক্তি যোগ দিয়ে।"
     }
   },
   {
@@ -13872,19 +13872,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1939",
-        "as": "১৯৩৯"
+        "as": "1939"
       },
       {
         "en": "1941",
-        "as": "১৯৪১"
+        "as": "1941"
       },
       {
         "en": "1944",
-        "as": "১৯৪৪"
+        "as": "1944"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       }
     ],
     "correct": 1,
@@ -13921,7 +13921,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "The Allies landed on the French coast in 1944, which is why Normandy is named. The others saw other operations.",
-      "as": "মিত্ৰশক্তিয়ে ১৯৪৪ চনত ফ্ৰান্স উপকূলত অৱতৰণ কৰিছিল, সেয়ে নৰ্মাণ্ডিৰ নাম। বাকীত আন অভিযান হৈছিল।"
+      "as": "মিত্ৰশক্তিয়ে 1944 চনত ফ্ৰান্স উপকূলত অৱতৰণ কৰিছিল, সেয়ে নৰ্মাণ্ডিৰ নাম। বাকীত আন অভিযান হৈছিল।"
     }
   },
   {
@@ -13952,7 +13952,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "The bomb fell there in August 1945, which is why Hiroshima is named. Nagasaki was struck later.",
-      "as": "১৯৪৫ চনৰ আগষ্টত বোমা তাত পৰিছিল, সেয়ে হিৰোশিমাৰ নাম। নাগাছাকিত পিছত আঘাত হৈছিল।"
+      "as": "1945 চনৰ আগষ্টত বোমা তাত পৰিছিল, সেয়ে হিৰোশিমাৰ নাম। নাগাছাকিত পিছত আঘাত হৈছিল।"
     }
   },
   {
@@ -13965,19 +13965,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1944",
-        "as": "১৯৪৪"
+        "as": "1944"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1946",
-        "as": "১৯৪৬"
+        "as": "1946"
       },
       {
         "en": "1939",
-        "as": "১৯৩৯"
+        "as": "1939"
       }
     ],
     "correct": 1,
@@ -13996,19 +13996,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1948",
-        "as": "১৯৪৮"
+        "as": "1948"
       },
       {
         "en": "1950",
-        "as": "১৯৫০"
+        "as": "1950"
       }
     ],
     "correct": 1,
@@ -14120,25 +14120,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1961",
-        "as": "১৯৬১"
+        "as": "1961"
       },
       {
         "en": "1949",
-        "as": "১৯৪৯"
+        "as": "1949"
       },
       {
         "en": "1989",
-        "as": "১৯৮৯"
+        "as": "1989"
       },
       {
         "en": "1991",
-        "as": "১৯৯১"
+        "as": "1991"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The divided city was sealed that year, which is why the date is named. 1989 is when it fell.",
-      "as": "বিভক্ত নগৰ সেই বছৰ বন্ধ কৰা হৈছিল, সেয়ে তাৰিখৰ নাম। ১৯৮৯ ইয়াৰ পতনৰ বছৰ।"
+      "as": "বিভক্ত নগৰ সেই বছৰ বন্ধ কৰা হৈছিল, সেয়ে তাৰিখৰ নাম। 1989 ইয়াৰ পতনৰ বছৰ।"
     }
   },
   {
@@ -14151,25 +14151,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1989",
-        "as": "১৯৮৯"
+        "as": "1989"
       },
       {
         "en": "1961",
-        "as": "১৯৬১"
+        "as": "1961"
       },
       {
         "en": "1991",
-        "as": "১৯৯১"
+        "as": "1991"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The crossings opened that year, which is why the date is named. 1961 is when it was built.",
-      "as": "সেই বছৰ পাৰ হোৱাৰ পথ খোলা হৈছিল, সেয়ে তাৰিখৰ নাম। ১৯৬১ ইয়াৰ নিৰ্মাণৰ বছৰ।"
+      "as": "সেই বছৰ পাৰ হোৱাৰ পথ খোলা হৈছিল, সেয়ে তাৰিখৰ নাম। 1961 ইয়াৰ নিৰ্মাণৰ বছৰ।"
     }
   },
   {
@@ -14182,19 +14182,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1956",
-        "as": "১৯৫৬"
+        "as": "1956"
       },
       {
         "en": "1971",
-        "as": "১৯৭১"
+        "as": "1971"
       },
       {
         "en": "1962",
-        "as": "১৯৬২"
+        "as": "1962"
       },
       {
         "en": "1989",
-        "as": "১৯৮৯"
+        "as": "1989"
       }
     ],
     "correct": 2,
@@ -14213,19 +14213,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1965 and 1975",
-        "as": "১৯৬৫ আৰু ১৯৭৫"
+        "as": "1965 আৰু 1975"
       },
       {
         "en": "1945 and 1949",
-        "as": "১৯৪৫ আৰু ১৯৪৯"
+        "as": "1945 আৰু 1949"
       },
       {
         "en": "1914 and 1918",
-        "as": "১৯১৪ আৰু ১৯১৮"
+        "as": "1914 আৰু 1918"
       },
       {
         "en": "1950 and 1953",
-        "as": "১৯৫০ আৰু ১৯৫৩"
+        "as": "1950 আৰু 1953"
       }
     ],
     "correct": 3,
@@ -14244,19 +14244,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1954",
-        "as": "১৯৫৪"
+        "as": "1954"
       },
       {
         "en": "1968",
-        "as": "১৯৬৮"
+        "as": "1968"
       },
       {
         "en": "1989",
-        "as": "১৯৮৯"
+        "as": "1989"
       },
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       }
     ],
     "correct": 3,
@@ -14275,25 +14275,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1911",
-        "as": "১৯১১"
+        "as": "1911"
       },
       {
         "en": "1949",
-        "as": "১৯৪৯"
+        "as": "1949"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1976",
-        "as": "১৯৭৬"
+        "as": "1976"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Mao declared the new state that year, which is why the date is named. 1911 ended the empire.",
-      "as": "মাওৱে সেই বছৰ নতুন ৰাষ্ট্ৰ ঘোষণা কৰিছিল, সেয়ে তাৰিখৰ নাম। ১৯১১ সাম্ৰাজ্য শেষ কৰিছিল।"
+      "as": "মাওৱে সেই বছৰ নতুন ৰাষ্ট্ৰ ঘোষণা কৰিছিল, সেয়ে তাৰিখৰ নাম। 1911 সাম্ৰাজ্য শেষ কৰিছিল।"
     }
   },
   {
@@ -14324,7 +14324,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "He called for the campaign in 1966, which is why Mao is named. The others led other phases.",
-      "as": "তেওঁ ১৯৬৬ চনত অভিযানৰ আহ্বান দিছিল, সেয়ে মাওৰ নাম। বাকীয়ে আন পৰ্যায় চলাইছিল।"
+      "as": "তেওঁ 1966 চনত অভিযানৰ আহ্বান দিছিল, সেয়ে মাওৰ নাম। বাকীয়ে আন পৰ্যায় চলাইছিল।"
     }
   },
   {
@@ -14355,7 +14355,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "The 1957 launch opened the space race, which is why the Soviet Union is named. The others followed later.",
-      "as": "১৯৫৭ চনৰ উৎক্ষেপণে মহাকাশ দৌৰ আৰম্ভ কৰিছিল, সেয়ে ছোভিয়েট সংঘৰ নাম। বাকীবোৰ পিছত আহিছিল।"
+      "as": "1957 চনৰ উৎক্ষেপণে মহাকাশ দৌৰ আৰম্ভ কৰিছিল, সেয়ে ছোভিয়েট সংঘৰ নাম। বাকীবোৰ পিছত আহিছিল।"
     }
   },
   {
@@ -14386,7 +14386,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "He orbited the Earth in 1961, which is why Gagarin is named. The others flew later.",
-      "as": "তেওঁ ১৯৬১ চনত পৃথিৱী পৰিভ্ৰমণ কৰিছিল, সেয়ে গাগাৰিনৰ নাম। বাকীয়ে পিছত উৰিছিল।"
+      "as": "তেওঁ 1961 চনত পৃথিৱী পৰিভ্ৰমণ কৰিছিল, সেয়ে গাগাৰিনৰ নাম। বাকীয়ে পিছত উৰিছিল।"
     }
   },
   {
@@ -14417,7 +14417,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "He stepped out of Apollo 11 in 1969, which is why Armstrong is named. Aldrin followed him.",
-      "as": "তেওঁ ১৯৬৯ চনত অপ'লো ১১ ৰপৰা ওলাইছিল, সেয়ে আৰ্মষ্ট্ৰংৰ নাম। অলড্ৰিনে তেওঁৰ পিছত আহিছিল।"
+      "as": "তেওঁ 1969 চনত অপ'লো 11 ৰপৰা ওলাইছিল, সেয়ে আৰ্মষ্ট্ৰংৰ নাম। অলড্ৰিনে তেওঁৰ পিছত আহিছিল।"
     }
   },
   {
@@ -14425,24 +14425,24 @@ module.exports = { questions: [
     "leaf": "world-history",
     "q": {
       "en": "The Apollo 11 Moon landing took place in",
-      "as": "অপ'লো ১১ চন্দ্ৰ অৱতৰণ সংঘটিত হৈছিল"
+      "as": "অপ'লো 11 চন্দ্ৰ অৱতৰণ সংঘটিত হৈছিল"
     },
     "options": [
       {
         "en": "1957",
-        "as": "১৯৫৭"
+        "as": "1957"
       },
       {
         "en": "1961",
-        "as": "১৯৬১"
+        "as": "1961"
       },
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       },
       {
         "en": "1969",
-        "as": "১৯৬৯"
+        "as": "1969"
       }
     ],
     "correct": 3,
@@ -14461,19 +14461,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1979",
-        "as": "১৯৭৯"
+        "as": "1979"
       },
       {
         "en": "1991",
-        "as": "১৯৯১"
+        "as": "1991"
       },
       {
         "en": "2001",
-        "as": "২০০১"
+        "as": "2001"
       },
       {
         "en": "1986",
-        "as": "১৯৮৬"
+        "as": "1986"
       }
     ],
     "correct": 3,
@@ -14492,25 +14492,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1989",
-        "as": "১৯৮৯"
+        "as": "1989"
       },
       {
         "en": "1986",
-        "as": "১৯৮৬"
+        "as": "1986"
       },
       {
         "en": "1991",
-        "as": "১৯৯১"
+        "as": "1991"
       },
       {
         "en": "2000",
-        "as": "২০০০"
+        "as": "2000"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The republics became independent that year, which is why the date is named. 1989 saw the wall fall.",
-      "as": "সেই বছৰ গণৰাজ্যবোৰ স্বাধীন হৈছিল, সেয়ে তাৰিখৰ নাম। ১৯৮৯ ত প্ৰাচীৰ পৰিছিল।"
+      "as": "সেই বছৰ গণৰাজ্যবোৰ স্বাধীন হৈছিল, সেয়ে তাৰিখৰ নাম। 1989 ত প্ৰাচীৰ পৰিছিল।"
     }
   },
   {
@@ -14523,25 +14523,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1990",
-        "as": "১৯৯০"
+        "as": "1990"
       },
       {
         "en": "1994",
-        "as": "১৯৯৪"
+        "as": "1994"
       },
       {
         "en": "1985",
-        "as": "১৯৮৫"
+        "as": "1985"
       },
       {
         "en": "2001",
-        "as": "২০০১"
+        "as": "2001"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "He walked free after long imprisonment, which is why the date is named. 1994 is his election year.",
-      "as": "দীঘল কাৰাবাসৰ পিছত তেওঁ মুকলি হৈছিল, সেয়ে তাৰিখৰ নাম। ১৯৯৪ তেওঁৰ নিৰ্বাচনৰ বছৰ।"
+      "as": "দীঘল কাৰাবাসৰ পিছত তেওঁ মুকলি হৈছিল, সেয়ে তাৰিখৰ নাম। 1994 তেওঁৰ নিৰ্বাচনৰ বছৰ।"
     }
   },
   {
@@ -14554,25 +14554,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1990",
-        "as": "১৯৯০"
+        "as": "1990"
       },
       {
         "en": "1994",
-        "as": "১৯৯৪"
+        "as": "1994"
       },
       {
         "en": "1989",
-        "as": "১৯৮৯"
+        "as": "1989"
       },
       {
         "en": "2000",
-        "as": "২০০০"
+        "as": "2000"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "All adults voted that year, which is why the date is named. 1990 was the release from prison.",
-      "as": "সেই বছৰ সকলো প্ৰাপ্তবয়স্কে ভোট দিছিল, সেয়ে তাৰিখৰ নাম। ১৯৯০ কাৰাগাৰৰপৰা মুক্তি।"
+      "as": "সেই বছৰ সকলো প্ৰাপ্তবয়স্কে ভোট দিছিল, সেয়ে তাৰিখৰ নাম। 1990 কাৰাগাৰৰপৰা মুক্তি।"
     }
   },
   {
@@ -14585,19 +14585,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1994",
-        "as": "১৯৯৪"
+        "as": "1994"
       },
       {
         "en": "1990",
-        "as": "১৯৯০"
+        "as": "1990"
       },
       {
         "en": "1986",
-        "as": "১৯৮৬"
+        "as": "1986"
       },
       {
         "en": "2001",
-        "as": "২০০১"
+        "as": "2001"
       }
     ],
     "correct": 0,
@@ -14616,19 +14616,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "11 September 2001",
-        "as": "১১ ছেপ্টেম্বৰ ২০০১"
+        "as": "11 ছেপ্টেম্বৰ 2001"
       },
       {
         "en": "26 December 2004",
-        "as": "২৬ ডিচেম্বৰ ২০০৪"
+        "as": "26 ডিচেম্বৰ 2004"
       },
       {
         "en": "11 March 2011",
-        "as": "১১ মাৰ্চ ২০১১"
+        "as": "11 মাৰ্চ 2011"
       },
       {
         "en": "1 May 2011",
-        "as": "১ মে ২০১১"
+        "as": "1 মে 2011"
       }
     ],
     "correct": 0,
@@ -14647,25 +14647,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1991",
-        "as": "১৯৯১"
+        "as": "1991"
       },
       {
         "en": "2003",
-        "as": "২০০৩"
+        "as": "2003"
       },
       {
         "en": "2001",
-        "as": "২০০১"
+        "as": "2001"
       },
       {
         "en": "2011",
-        "as": "২০১১"
+        "as": "2011"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The invasion began that year, which is why the date is named. 1991 was the earlier Gulf War.",
-      "as": "সেই বছৰ আক্ৰমণ আৰম্ভ হৈছিল, সেয়ে তাৰিখৰ নাম। ১৯৯১ আগৰ উপসাগৰীয় যুদ্ধ।"
+      "as": "সেই বছৰ আক্ৰমণ আৰম্ভ হৈছিল, সেয়ে তাৰিখৰ নাম। 1991 আগৰ উপসাগৰীয় যুদ্ধ।"
     }
   },
   {
@@ -14678,19 +14678,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2001",
-        "as": "২০০১"
+        "as": "2001"
       },
       {
         "en": "2011",
-        "as": "২০১১"
+        "as": "2011"
       },
       {
         "en": "2016",
-        "as": "২০১৬"
+        "as": "2016"
       },
       {
         "en": "2020",
-        "as": "২০২০"
+        "as": "2020"
       }
     ],
     "correct": 1,
@@ -14709,19 +14709,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2011",
-        "as": "২০১১"
+        "as": "2011"
       },
       {
         "en": "2020",
-        "as": "২০২০"
+        "as": "2020"
       },
       {
         "en": "2016",
-        "as": "২০১৬"
+        "as": "2016"
       },
       {
         "en": "2008",
-        "as": "২০০৮"
+        "as": "2008"
       }
     ],
     "correct": 2,
@@ -14735,24 +14735,24 @@ module.exports = { questions: [
     "leaf": "world-history",
     "q": {
       "en": "The COVID-19 outbreak was declared a pandemic by the WHO in",
-      "as": "কোভিড-১৯ ৰ প্ৰাদুৰ্ভাৱক বিশ্ব স্বাস্থ্য সংস্থাই মহামাৰী ঘোষণা কৰিছিল"
+      "as": "কোভিড-19 ৰ প্ৰাদুৰ্ভাৱক বিশ্ব স্বাস্থ্য সংস্থাই মহামাৰী ঘোষণা কৰিছিল"
     },
     "options": [
       {
         "en": "2020",
-        "as": "২০২০"
+        "as": "2020"
       },
       {
         "en": "2018",
-        "as": "২০১৮"
+        "as": "2018"
       },
       {
         "en": "2022",
-        "as": "২০২২"
+        "as": "2022"
       },
       {
         "en": "2016",
-        "as": "২০১৬"
+        "as": "2016"
       }
     ],
     "correct": 0,
@@ -14926,19 +14926,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1948",
-        "as": "১৯৪৮"
+        "as": "1948"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       },
       {
         "en": "1950",
-        "as": "১৯৫০"
+        "as": "1950"
       }
     ],
     "correct": 0,
@@ -14988,19 +14988,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1949",
-        "as": "১৯৪৯"
+        "as": "1949"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1955",
-        "as": "১৯৫৫"
+        "as": "1955"
       },
       {
         "en": "1991",
-        "as": "১৯৯১"
+        "as": "1991"
       }
     ],
     "correct": 0,
@@ -15019,25 +15019,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1969",
-        "as": "১৯৬৯"
+        "as": "1969"
       },
       {
         "en": "1789",
-        "as": "১৭৮৯"
+        "as": "1789"
       },
       {
         "en": "1492",
-        "as": "১৪৯২"
+        "as": "1492"
       },
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Historians date it to 1789. The date is a standard one in world-history syllabi.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৭৮৯ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1789 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -15050,25 +15050,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1912",
-        "as": "১৯১২"
+        "as": "1912"
       },
       {
         "en": "1498",
-        "as": "১৪৯৮"
+        "as": "1498"
       },
       {
         "en": "1920",
-        "as": "১৯২০"
+        "as": "1920"
       },
       {
         "en": "1776",
-        "as": "১৭৭৬"
+        "as": "1776"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Historians date it to 1776. It is one of the fixed dates every student learns.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৭৭৬ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1776 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -15081,25 +15081,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1917",
-        "as": "১৯১৭"
+        "as": "1917"
       },
       {
         "en": "1868",
-        "as": "১৮৬৮"
+        "as": "1868"
       },
       {
         "en": "1949",
-        "as": "১৯৪৯"
+        "as": "1949"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Historians date it to 1917. This year is used in all standard timelines.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৯১৭ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1917 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -15112,25 +15112,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1914",
-        "as": "১৯১৪"
+        "as": "1914"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1911",
-        "as": "১৯১১"
+        "as": "1911"
       },
       {
         "en": "1961",
-        "as": "১৯৬১"
+        "as": "1961"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Historians date it to 1914. The date is a standard one in world-history syllabi.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৯১৪ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1914 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -15143,25 +15143,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1215",
-        "as": "১২১৫"
+        "as": "1215"
       },
       {
         "en": "1939",
-        "as": "১৯৩৯"
+        "as": "1939"
       },
       {
         "en": "1959",
-        "as": "১৯৫৯"
+        "as": "1959"
       },
       {
         "en": "1869",
-        "as": "১৮৬৯"
+        "as": "1869"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Historians date it to 1939. It is one of the fixed dates every student learns.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৯৩৯ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1939 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -15174,25 +15174,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1815",
-        "as": "১৮১৫"
+        "as": "1815"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1861",
-        "as": "১৮৬১"
+        "as": "1861"
       },
       {
         "en": "1903",
-        "as": "১৯০৩"
+        "as": "1903"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Historians date it to 1945. This year is used in all standard timelines.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৯৪৫ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1945 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -15205,25 +15205,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1757",
-        "as": "১৭৫৭"
+        "as": "1757"
       },
       {
         "en": "1773",
-        "as": "১৭৭৩"
+        "as": "1773"
       },
       {
         "en": "1989",
-        "as": "১৯৮৯"
+        "as": "1989"
       },
       {
         "en": "1453",
-        "as": "১৪৫৩"
+        "as": "1453"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Historians date it to 1989. The date is a standard one in world-history syllabi.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৯৮৯ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1989 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -15236,25 +15236,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1492",
-        "as": "১৪৯২"
+        "as": "1492"
       },
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       },
       {
         "en": "1969",
-        "as": "১৯৬৯"
+        "as": "1969"
       },
       {
         "en": "1588",
-        "as": "১৫৮৮"
+        "as": "1588"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Historians date it to 1969. It is one of the fixed dates every student learns.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৯৬৯ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1969 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -15267,25 +15267,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1912",
-        "as": "১৯১২"
+        "as": "1912"
       },
       {
         "en": "1498",
-        "as": "১৪৯৮"
+        "as": "1498"
       },
       {
         "en": "1920",
-        "as": "১৯২০"
+        "as": "1920"
       },
       {
         "en": "1688",
-        "as": "১৬৮৮"
+        "as": "1688"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Historians date it to 1912. This year is used in all standard timelines.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৯১২ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1912 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -15298,25 +15298,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1868",
-        "as": "১৮৬৮"
+        "as": "1868"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1949",
-        "as": "১৯৪৯"
+        "as": "1949"
       },
       {
         "en": "1787",
-        "as": "১৭৮৭"
+        "as": "1787"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Historians date it to 1945. The date is a standard one in world-history syllabi.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৯৪৫ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1945 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -15329,25 +15329,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1911",
-        "as": "১৯১১"
+        "as": "1911"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1961",
-        "as": "১৯৬১"
+        "as": "1961"
       },
       {
         "en": "1865",
-        "as": "১৮৬৫"
+        "as": "1865"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Historians date it to 1945. It is one of the fixed dates every student learns.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৯৪৫ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1945 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -15360,25 +15360,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1959",
-        "as": "১৯৫৯"
+        "as": "1959"
       },
       {
         "en": "1869",
-        "as": "১৮৬৯"
+        "as": "1869"
       },
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       },
       {
         "en": "1215",
-        "as": "১২১৫"
+        "as": "1215"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Historians date it to 1215. This year is used in all standard timelines.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১২১৫ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1215 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -15391,25 +15391,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1815",
-        "as": "১৮১৫"
+        "as": "1815"
       },
       {
         "en": "1861",
-        "as": "১৮৬১"
+        "as": "1861"
       },
       {
         "en": "1903",
-        "as": "১৯০৩"
+        "as": "1903"
       },
       {
         "en": "1949",
-        "as": "১৯৪৯"
+        "as": "1949"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Historians date it to 1815. The date is a standard one in world-history syllabi.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৮১৫ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1815 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -15422,25 +15422,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1773",
-        "as": "১৭৭৩"
+        "as": "1773"
       },
       {
         "en": "1453",
-        "as": "১৪৫৩"
+        "as": "1453"
       },
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       },
       {
         "en": "1757",
-        "as": "১৭৫৭"
+        "as": "1757"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Historians date it to 1757. It is one of the fixed dates every student learns.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৭৫৭ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1757 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -15453,25 +15453,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       },
       {
         "en": "1588",
-        "as": "১৫৮৮"
+        "as": "1588"
       },
       {
         "en": "1986",
-        "as": "১৯৮৬"
+        "as": "1986"
       },
       {
         "en": "1492",
-        "as": "১৪৯২"
+        "as": "1492"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Historians date it to 1492. This year is used in all standard timelines.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৪৯২ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1492 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -15484,25 +15484,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1920",
-        "as": "১৯২০"
+        "as": "1920"
       },
       {
         "en": "1498",
-        "as": "১৪৯৮"
+        "as": "1498"
       },
       {
         "en": "1688",
-        "as": "১৬৮৮"
+        "as": "1688"
       },
       {
         "en": "1991",
-        "as": "১৯৯১"
+        "as": "1991"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Historians date it to 1498. The date is a standard one in world-history syllabi.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৪৯৮ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1498 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -15515,25 +15515,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1949",
-        "as": "১৯৪৯"
+        "as": "1949"
       },
       {
         "en": "1787",
-        "as": "১৭৮৭"
+        "as": "1787"
       },
       {
         "en": "326 BC",
-        "as": "খ্ৰীষ্টপূৰ্ব ৩২৬"
+        "as": "খ্ৰীষ্টপূৰ্ব 326"
       },
       {
         "en": "1868",
-        "as": "১৮৬৮"
+        "as": "1868"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Historians date it to 1868. It is one of the fixed dates every student learns.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৮৬৮ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1868 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -15546,25 +15546,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1961",
-        "as": "১৯৬১"
+        "as": "1961"
       },
       {
         "en": "1911",
-        "as": "১৯১১"
+        "as": "1911"
       },
       {
         "en": "1865",
-        "as": "১৮৬৫"
+        "as": "1865"
       },
       {
         "en": "261 BC",
-        "as": "খ্ৰীষ্টপূৰ্ব ২৬১"
+        "as": "খ্ৰীষ্টপূৰ্ব 261"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Historians date it to 1911. This year is used in all standard timelines.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৯১১ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1911 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -15577,25 +15577,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1959",
-        "as": "১৯৫৯"
+        "as": "1959"
       },
       {
         "en": "1869",
-        "as": "১৮৬৯"
+        "as": "1869"
       },
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       },
       {
         "en": "1517",
-        "as": "১৫১৭"
+        "as": "1517"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Historians date it to 1959. The date is a standard one in world-history syllabi.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৯৫৯ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1959 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -15608,25 +15608,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1903",
-        "as": "১৯০৩"
+        "as": "1903"
       },
       {
         "en": "1949",
-        "as": "১৯৪৯"
+        "as": "1949"
       },
       {
         "en": "1861",
-        "as": "১৮৬১"
+        "as": "1861"
       },
       {
         "en": "1066",
-        "as": "১০৬৬"
+        "as": "1066"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Historians date it to 1861. It is one of the fixed dates every student learns.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৮৬১ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1861 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -15639,25 +15639,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1453",
-        "as": "১৪৫৩"
+        "as": "1453"
       },
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       },
       {
         "en": "1896",
-        "as": "১৮৯৬"
+        "as": "1896"
       },
       {
         "en": "1773",
-        "as": "১৭৭৩"
+        "as": "1773"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Historians date it to 1773. This year is used in all standard timelines.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৭৭৩ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1773 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -15670,25 +15670,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       },
       {
         "en": "1588",
-        "as": "১৫৮৮"
+        "as": "1588"
       },
       {
         "en": "1986",
-        "as": "১৯৮৬"
+        "as": "1986"
       },
       {
         "en": "1776",
-        "as": "১৭৭৬"
+        "as": "1776"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Historians date it to 1919. The date is a standard one in world-history syllabi.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৯১৯ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1919 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -15701,25 +15701,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1920",
-        "as": "১৯২০"
+        "as": "1920"
       },
       {
         "en": "1688",
-        "as": "১৬৮৮"
+        "as": "1688"
       },
       {
         "en": "1991",
-        "as": "১৯৯১"
+        "as": "1991"
       },
       {
         "en": "1930",
-        "as": "১৯৩০"
+        "as": "1930"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Historians date it to 1920. It is one of the fixed dates every student learns.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৯২০ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1920 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -15732,25 +15732,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1787",
-        "as": "১৭৮৭"
+        "as": "1787"
       },
       {
         "en": "1949",
-        "as": "১৯৪৯"
+        "as": "1949"
       },
       {
         "en": "326 BC",
-        "as": "খ্ৰীষ্টপূৰ্ব ৩২৬"
+        "as": "খ্ৰীষ্টপূৰ্ব 326"
       },
       {
         "en": "1942",
-        "as": "১৯৪২"
+        "as": "1942"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Historians date it to 1949. This year is used in all standard timelines.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৯৪৯ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1949 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -15763,25 +15763,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1865",
-        "as": "১৮৬৫"
+        "as": "1865"
       },
       {
         "en": "261 BC",
-        "as": "খ্ৰীষ্টপূৰ্ব ২৬১"
+        "as": "খ্ৰীষ্টপূৰ্ব 261"
       },
       {
         "en": "1943",
-        "as": "১৯৪৩"
+        "as": "1943"
       },
       {
         "en": "1961",
-        "as": "১৯৬১"
+        "as": "1961"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Historians date it to 1961. The date is a standard one in world-history syllabi.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৯৬১ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1961 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -15794,25 +15794,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       },
       {
         "en": "1517",
-        "as": "১৫১৭"
+        "as": "1517"
       },
       {
         "en": "1869",
-        "as": "১৮৬৯"
+        "as": "1869"
       },
       {
         "en": "1944",
-        "as": "১৯৪৪"
+        "as": "1944"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Historians date it to 1869. It is one of the fixed dates every student learns.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৮৬৯ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1869 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -15825,25 +15825,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1949",
-        "as": "১৯৪৯"
+        "as": "1949"
       },
       {
         "en": "1066",
-        "as": "১০৬৬"
+        "as": "1066"
       },
       {
         "en": "1941",
-        "as": "১৯৪১"
+        "as": "1941"
       },
       {
         "en": "1903",
-        "as": "১৯০৩"
+        "as": "1903"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Historians date it to 1903. This year is used in all standard timelines.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৯০৩ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1903 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -15856,25 +15856,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       },
       {
         "en": "1453",
-        "as": "১৪৫৩"
+        "as": "1453"
       },
       {
         "en": "1896",
-        "as": "১৮৯৬"
+        "as": "1896"
       },
       {
         "en": "1789",
-        "as": "১৭৮৯"
+        "as": "1789"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Historians date it to 1453. The date is a standard one in world-history syllabi.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৪৫৩ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1453 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -15887,25 +15887,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1986",
-        "as": "১৯৮৬"
+        "as": "1986"
       },
       {
         "en": "1588",
-        "as": "১৫৮৮"
+        "as": "1588"
       },
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       },
       {
         "en": "1776",
-        "as": "১৭৭৬"
+        "as": "1776"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Historians date it to 1588. It is one of the fixed dates every student learns.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৫৮৮ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1588 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -15918,25 +15918,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1991",
-        "as": "১৯৯১"
+        "as": "1991"
       },
       {
         "en": "1688",
-        "as": "১৬৮৮"
+        "as": "1688"
       },
       {
         "en": "1930",
-        "as": "১৯৩০"
+        "as": "1930"
       },
       {
         "en": "1917",
-        "as": "১৯১৭"
+        "as": "1917"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Historians date it to 1688. This year is used in all standard timelines.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৬৮৮ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1688 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -15949,25 +15949,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1787",
-        "as": "১৭৮৭"
+        "as": "1787"
       },
       {
         "en": "326 BC",
-        "as": "খ্ৰীষ্টপূৰ্ব ৩২৬"
+        "as": "খ্ৰীষ্টপূৰ্ব 326"
       },
       {
         "en": "1942",
-        "as": "১৯৪২"
+        "as": "1942"
       },
       {
         "en": "1914",
-        "as": "১৯১৪"
+        "as": "1914"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Historians date it to 1787. The date is a standard one in world-history syllabi.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৭৮৭ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1787 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -15980,25 +15980,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "261 BC",
-        "as": "খ্ৰীষ্টপূৰ্ব ২৬১"
+        "as": "খ্ৰীষ্টপূৰ্ব 261"
       },
       {
         "en": "1865",
-        "as": "১৮৬৫"
+        "as": "1865"
       },
       {
         "en": "1943",
-        "as": "১৯৪৩"
+        "as": "1943"
       },
       {
         "en": "1939",
-        "as": "১৯৩৯"
+        "as": "1939"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Historians date it to 1865. It is one of the fixed dates every student learns.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৮৬৫ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1865 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -16011,25 +16011,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1517",
-        "as": "১৫১৭"
+        "as": "1517"
       },
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       },
       {
         "en": "1944",
-        "as": "১৯৪৪"
+        "as": "1944"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Historians date it to 1947. This year is used in all standard timelines.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৯৪৭ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1947 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -16042,25 +16042,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1949",
-        "as": "১৯৪৯"
+        "as": "1949"
       },
       {
         "en": "1066",
-        "as": "১০৬৬"
+        "as": "1066"
       },
       {
         "en": "1941",
-        "as": "১৯৪১"
+        "as": "1941"
       },
       {
         "en": "1989",
-        "as": "১৯৮৯"
+        "as": "1989"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Historians date it to 1949. The date is a standard one in world-history syllabi.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৯৪৯ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1949 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -16073,25 +16073,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1896",
-        "as": "১৮৯৬"
+        "as": "1896"
       },
       {
         "en": "1789",
-        "as": "১৭৮৯"
+        "as": "1789"
       },
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       },
       {
         "en": "1969",
-        "as": "১৯৬৯"
+        "as": "1969"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Historians date it to 1975. It is one of the fixed dates every student learns.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৯৭৫ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1975 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -16104,25 +16104,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       },
       {
         "en": "1776",
-        "as": "১৭৭৬"
+        "as": "1776"
       },
       {
         "en": "1912",
-        "as": "১৯১২"
+        "as": "1912"
       },
       {
         "en": "1986",
-        "as": "১৯৮৬"
+        "as": "1986"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Historians date it to 1986. This year is used in all standard timelines.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৯৮৬ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1986 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -16135,25 +16135,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1930",
-        "as": "১৯৩০"
+        "as": "1930"
       },
       {
         "en": "1917",
-        "as": "১৯১৭"
+        "as": "1917"
       },
       {
         "en": "1991",
-        "as": "১৯৯১"
+        "as": "1991"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Historians date it to 1991. The date is a standard one in world-history syllabi.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৯৯১ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1991 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -16166,25 +16166,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1942",
-        "as": "১৯৪২"
+        "as": "1942"
       },
       {
         "en": "1914",
-        "as": "১৯১৪"
+        "as": "1914"
       },
       {
         "en": "326 BC",
-        "as": "খ্ৰীষ্টপূৰ্ব ৩২৬"
+        "as": "খ্ৰীষ্টপূৰ্ব 326"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Historians date it to 326 BC. It is one of the fixed dates every student learns.",
-      "as": "ইতিহাসবিদসকলে ইয়াক খ্ৰীষ্টপূৰ্ব ৩২৬ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক খ্ৰীষ্টপূৰ্ব 326 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -16197,25 +16197,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1943",
-        "as": "১৯৪৩"
+        "as": "1943"
       },
       {
         "en": "1939",
-        "as": "১৯৩৯"
+        "as": "1939"
       },
       {
         "en": "1215",
-        "as": "১২১৫"
+        "as": "1215"
       },
       {
         "en": "261 BC",
-        "as": "খ্ৰীষ্টপূৰ্ব ২৬১"
+        "as": "খ্ৰীষ্টপূৰ্ব 261"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Historians date it to 261 BC. This year is used in all standard timelines.",
-      "as": "ইতিহাসবিদসকলে ইয়াক খ্ৰীষ্টপূৰ্ব ২৬১ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক খ্ৰীষ্টপূৰ্ব 261 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -16228,25 +16228,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1944",
-        "as": "১৯৪৪"
+        "as": "1944"
       },
       {
         "en": "1517",
-        "as": "১৫১৭"
+        "as": "1517"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1815",
-        "as": "১৮১৫"
+        "as": "1815"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Historians date it to 1517. The date is a standard one in world-history syllabi.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৫১৭ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1517 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -16259,25 +16259,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1941",
-        "as": "১৯৪১"
+        "as": "1941"
       },
       {
         "en": "1989",
-        "as": "১৯৮৯"
+        "as": "1989"
       },
       {
         "en": "1757",
-        "as": "১৭৫৭"
+        "as": "1757"
       },
       {
         "en": "1066",
-        "as": "১০৬৬"
+        "as": "1066"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Historians date it to 1066. It is one of the fixed dates every student learns.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১০৬৬ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1066 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -16290,25 +16290,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1789",
-        "as": "১৭৮৯"
+        "as": "1789"
       },
       {
         "en": "1969",
-        "as": "১৯৬৯"
+        "as": "1969"
       },
       {
         "en": "1492",
-        "as": "১৪৯২"
+        "as": "1492"
       },
       {
         "en": "1896",
-        "as": "১৮৯৬"
+        "as": "1896"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Historians date it to 1896. This year is used in all standard timelines.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৮৯৬ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1896 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -16321,25 +16321,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1776",
-        "as": "১৭৭৬"
+        "as": "1776"
       },
       {
         "en": "1912",
-        "as": "১৯১২"
+        "as": "1912"
       },
       {
         "en": "1498",
-        "as": "১৪৯৮"
+        "as": "1498"
       },
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Historians date it to 1919. The date is a standard one in world-history syllabi.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৯১৯ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1919 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -16352,25 +16352,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1930",
-        "as": "১৯৩০"
+        "as": "1930"
       },
       {
         "en": "1917",
-        "as": "১৯১৭"
+        "as": "1917"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1868",
-        "as": "১৮৬৮"
+        "as": "1868"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Historians date it to 1930. It is one of the fixed dates every student learns.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৯৩০ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1930 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -16383,25 +16383,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1914",
-        "as": "১৯১৪"
+        "as": "1914"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1942",
-        "as": "১৯৪২"
+        "as": "1942"
       },
       {
         "en": "1911",
-        "as": "১৯১১"
+        "as": "1911"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Historians date it to 1942. This year is used in all standard timelines.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৯৪২ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1942 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -16414,25 +16414,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1939",
-        "as": "১৯৩৯"
+        "as": "1939"
       },
       {
         "en": "1215",
-        "as": "১২১৫"
+        "as": "1215"
       },
       {
         "en": "1943",
-        "as": "১৯৪৩"
+        "as": "1943"
       },
       {
         "en": "1959",
-        "as": "১৯৫৯"
+        "as": "1959"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Historians date it to 1943. The date is a standard one in world-history syllabi.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৯৪৩ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1943 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -16445,25 +16445,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1815",
-        "as": "১৮১৫"
+        "as": "1815"
       },
       {
         "en": "1944",
-        "as": "১৯৪৪"
+        "as": "1944"
       },
       {
         "en": "1861",
-        "as": "১৮৬১"
+        "as": "1861"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Historians date it to 1944. It is one of the fixed dates every student learns.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৯৪৪ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1944 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -16476,25 +16476,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1941",
-        "as": "১৯৪১"
+        "as": "1941"
       },
       {
         "en": "1989",
-        "as": "১৯৮৯"
+        "as": "1989"
       },
       {
         "en": "1757",
-        "as": "১৭৫৭"
+        "as": "1757"
       },
       {
         "en": "1773",
-        "as": "১৭৭৩"
+        "as": "1773"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Historians date it to 1941. This year is used in all standard timelines.",
-      "as": "ইতিহাসবিদসকলে ইয়াক ১৯৪১ চনত স্থাপন কৰে।"
+      "as": "ইতিহাসবিদসকলে ইয়াক 1941 চনত স্থাপন কৰে।"
     }
   },
   {
@@ -16546,7 +16546,7 @@ module.exports = { questions: [
       },
       {
         "en": "the Russian Revolution of 1917",
-        "as": "১৯১৭ চনৰ ৰাছিয়ান বিপ্লৱ"
+        "as": "1917 চনৰ ৰাছিয়ান বিপ্লৱ"
       },
       {
         "en": "a Roman general and dictator",
@@ -16759,7 +16759,7 @@ module.exports = { questions: [
       },
       {
         "en": "the Russian Revolution of 1917",
-        "as": "১৯১৭ চনৰ ৰাছিয়ান বিপ্লৱ"
+        "as": "1917 চনৰ ৰাছিয়ান বিপ্লৱ"
       },
       {
         "en": "the exploration of Australia and the Pacific",
@@ -16972,7 +16972,7 @@ module.exports = { questions: [
     "options": [
       {
         "en": "the Russian Revolution of 1917",
-        "as": "১৯১৭ চনৰ ৰাছিয়ান বিপ্লৱ"
+        "as": "1917 চনৰ ৰাছিয়ান বিপ্লৱ"
       },
       {
         "en": "the painting Mona Lisa",
@@ -17197,7 +17197,7 @@ module.exports = { questions: [
       },
       {
         "en": "the Russian Revolution of 1917",
-        "as": "১৯১৭ চনৰ ৰাছিয়ান বিপ্লৱ"
+        "as": "1917 চনৰ ৰাছিয়ান বিপ্লৱ"
       },
       {
         "en": "the European discovery of America",
@@ -17207,7 +17207,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "Vladimir Lenin is remembered for the Russian Revolution of 1917. The link is taught in every survey course.",
-      "as": "ভ্লাদিমিৰ লেনিন ১৯১৭ চনৰ ৰাছিয়ান বিপ্লৱ ৰ বাবে স্মৰণীয়।"
+      "as": "ভ্লাদিমিৰ লেনিন 1917 চনৰ ৰাছিয়ান বিপ্লৱ ৰ বাবে স্মৰণীয়।"
     }
   },
   {
@@ -18052,30 +18052,30 @@ module.exports = { questions: [
     "leaf": "world-history",
     "q": {
       "en": "The Treaty of Paris of 1783 was signed in",
-      "as": "১৭৮৩ চনৰ পেৰিছ সন্ধি ত স্বাক্ষৰ হৈছিল"
+      "as": "1783 চনৰ পেৰিছ সন্ধি ত স্বাক্ষৰ হৈছিল"
     },
     "options": [
       {
         "en": "1957",
-        "as": "১৯৫৭"
+        "as": "1957"
       },
       {
         "en": "1783",
-        "as": "১৭৮৩"
+        "as": "1783"
       },
       {
         "en": "1713",
-        "as": "১৭১৩"
+        "as": "1713"
       },
       {
         "en": "1905",
-        "as": "১৯০৫"
+        "as": "1905"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The Treaty of Paris of 1783 dates from 1783. The date is fixed in standard treaty lists.",
-      "as": "১৭৮৩ চনৰ পেৰিছ সন্ধি ১৭৮৩ চনৰ।"
+      "as": "1783 চনৰ পেৰিছ সন্ধি 1783 চনৰ।"
     }
   },
   {
@@ -18088,25 +18088,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1992",
-        "as": "১৯৯২"
+        "as": "1992"
       },
       {
         "en": "1815",
-        "as": "১৮১৫"
+        "as": "1815"
       },
       {
         "en": "1494",
-        "as": "১৪৯৪"
+        "as": "1494"
       },
       {
         "en": "1783",
-        "as": "১৭৮৩"
+        "as": "1783"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The Treaty of Tordesillas dates from 1494. Diplomats still cite this date.",
-      "as": "টৰ্ডেছিয়াছ সন্ধি ১৪৯৪ চনৰ।"
+      "as": "টৰ্ডেছিয়াছ সন্ধি 1494 চনৰ।"
     }
   },
   {
@@ -18119,25 +18119,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1648",
-        "as": "১৬৪৮"
+        "as": "1648"
       },
       {
         "en": "1842",
-        "as": "১৮৪২"
+        "as": "1842"
       },
       {
         "en": "1920",
-        "as": "১৯২০"
+        "as": "1920"
       },
       {
         "en": "1494",
-        "as": "১৪৯৪"
+        "as": "1494"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The Peace of Westphalia dates from 1648. It is a landmark date in diplomatic history.",
-      "as": "ৱেষ্টফেলিয়া শান্তি চুক্তি ১৬৪৮ চনৰ।"
+      "as": "ৱেষ্টফেলিয়া শান্তি চুক্তি 1648 চনৰ।"
     }
   },
   {
@@ -18150,25 +18150,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1905",
-        "as": "১৯০৫"
+        "as": "1905"
       },
       {
         "en": "1923",
-        "as": "১৯২৩"
+        "as": "1923"
       },
       {
         "en": "1713",
-        "as": "১৭১৩"
+        "as": "1713"
       },
       {
         "en": "1648",
-        "as": "১৬৪৮"
+        "as": "1648"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The Treaty of Utrecht dates from 1713. The date is fixed in standard treaty lists.",
-      "as": "উট্ৰেখট সন্ধি ১৭১৩ চনৰ।"
+      "as": "উট্ৰেখট সন্ধি 1713 চনৰ।"
     }
   },
   {
@@ -18176,30 +18176,30 @@ module.exports = { questions: [
     "leaf": "world-history",
     "q": {
       "en": "The Treaty of Vienna of 1815 was signed in",
-      "as": "১৮১৫ চনৰ ভিয়েনা সন্ধি ত স্বাক্ষৰ হৈছিল"
+      "as": "1815 চনৰ ভিয়েনা সন্ধি ত স্বাক্ষৰ হৈছিল"
     },
     "options": [
       {
         "en": "1783",
-        "as": "১৭৮৩"
+        "as": "1783"
       },
       {
         "en": "1815",
-        "as": "১৮১৫"
+        "as": "1815"
       },
       {
         "en": "1957",
-        "as": "১৯৫৭"
+        "as": "1957"
       },
       {
         "en": "1713",
-        "as": "১৭১৩"
+        "as": "1713"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The Treaty of Vienna of 1815 dates from 1815. Diplomats still cite this date.",
-      "as": "১৮১৫ চনৰ ভিয়েনা সন্ধি ১৮১৫ চনৰ।"
+      "as": "1815 চনৰ ভিয়েনা সন্ধি 1815 চনৰ।"
     }
   },
   {
@@ -18212,25 +18212,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1494",
-        "as": "১৪৯৪"
+        "as": "1494"
       },
       {
         "en": "1992",
-        "as": "১৯৯২"
+        "as": "1992"
       },
       {
         "en": "1920",
-        "as": "১৯২০"
+        "as": "1920"
       },
       {
         "en": "1815",
-        "as": "১৮১৫"
+        "as": "1815"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The Treaty of Sevres dates from 1920. It is a landmark date in diplomatic history.",
-      "as": "ছেভ্ৰেছ সন্ধি ১৯২০ চনৰ।"
+      "as": "ছেভ্ৰেছ সন্ধি 1920 চনৰ।"
     }
   },
   {
@@ -18243,25 +18243,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1648",
-        "as": "১৬৪৮"
+        "as": "1648"
       },
       {
         "en": "1923",
-        "as": "১৯২৩"
+        "as": "1923"
       },
       {
         "en": "1842",
-        "as": "১৮৪২"
+        "as": "1842"
       },
       {
         "en": "1920",
-        "as": "১৯২০"
+        "as": "1920"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The Treaty of Lausanne dates from 1923. The date is fixed in standard treaty lists.",
-      "as": "ল'জান সন্ধি ১৯২৩ চনৰ।"
+      "as": "ল'জান সন্ধি 1923 চনৰ।"
     }
   },
   {
@@ -18274,25 +18274,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1713",
-        "as": "১৭১৩"
+        "as": "1713"
       },
       {
         "en": "1957",
-        "as": "১৯৫৭"
+        "as": "1957"
       },
       {
         "en": "1905",
-        "as": "১৯০৫"
+        "as": "1905"
       },
       {
         "en": "1923",
-        "as": "১৯২৩"
+        "as": "1923"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The Treaty of Rome dates from 1957. Diplomats still cite this date.",
-      "as": "ৰোম সন্ধি ১৯৫৭ চনৰ।"
+      "as": "ৰোম সন্ধি 1957 চনৰ।"
     }
   },
   {
@@ -18305,25 +18305,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1815",
-        "as": "১৮১৫"
+        "as": "1815"
       },
       {
         "en": "1992",
-        "as": "১৯৯২"
+        "as": "1992"
       },
       {
         "en": "1783",
-        "as": "১৭৮৩"
+        "as": "1783"
       },
       {
         "en": "1957",
-        "as": "১৯৫৭"
+        "as": "1957"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The Maastricht Treaty dates from 1992. It is a landmark date in diplomatic history.",
-      "as": "মাষ্ট্ৰিখট সন্ধি ১৯৯২ চনৰ।"
+      "as": "মাষ্ট্ৰিখট সন্ধি 1992 চনৰ।"
     }
   },
   {
@@ -18336,25 +18336,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1920",
-        "as": "১৯২০"
+        "as": "1920"
       },
       {
         "en": "1494",
-        "as": "১৪৯৪"
+        "as": "1494"
       },
       {
         "en": "1992",
-        "as": "১৯৯২"
+        "as": "1992"
       },
       {
         "en": "1842",
-        "as": "১৮৪২"
+        "as": "1842"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The Treaty of Nanjing dates from 1842. The date is fixed in standard treaty lists.",
-      "as": "নানকিং সন্ধি ১৮৪২ চনৰ।"
+      "as": "নানকিং সন্ধি 1842 চনৰ।"
     }
   },
   {
@@ -18367,25 +18367,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1923",
-        "as": "১৯২৩"
+        "as": "1923"
       },
       {
         "en": "1648",
-        "as": "১৬৪৮"
+        "as": "1648"
       },
       {
         "en": "1842",
-        "as": "১৮৪২"
+        "as": "1842"
       },
       {
         "en": "1905",
-        "as": "১৯০৫"
+        "as": "1905"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The Treaty of Portsmouth dates from 1905. Diplomats still cite this date.",
-      "as": "পৰ্টছমাউথ সন্ধি ১৯০৫ চনৰ।"
+      "as": "পৰ্টছমাউথ সন্ধি 1905 চনৰ।"
     }
   },
   {
@@ -18677,25 +18677,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1904 to 1905",
-        "as": "১৯০৪ ৰপৰা ১৯০৫ লৈ"
+        "as": "1904 ৰপৰা 1905 লৈ"
       },
       {
         "en": "1337 to 1453",
-        "as": "১৩৩৭ ৰপৰা ১৪৫৩ লৈ"
+        "as": "1337 ৰপৰা 1453 লৈ"
       },
       {
         "en": "1914 to 1918",
-        "as": "১৯১৪ ৰপৰা ১৯১৮ লৈ"
+        "as": "1914 ৰপৰা 1918 লৈ"
       },
       {
         "en": "1980 to 1988",
-        "as": "১৯৮০ ৰপৰা ১৯৮৮ লৈ"
+        "as": "1980 ৰপৰা 1988 লৈ"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The Hundred Years' War is dated to 1337 to 1453. These years are standard in war chronologies.",
-      "as": "শ বছৰীয়া যুদ্ধ ১৩৩৭ ৰপৰা ১৪৫৩ লৈ সময়ত হৈছিল।"
+      "as": "শ বছৰীয়া যুদ্ধ 1337 ৰপৰা 1453 লৈ সময়ত হৈছিল।"
     }
   },
   {
@@ -18708,25 +18708,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1870 to 1871",
-        "as": "১৮৭০ ৰপৰা ১৮৭১ লৈ"
+        "as": "1870 ৰপৰা 1871 লৈ"
       },
       {
         "en": "1939 to 1945",
-        "as": "১৯৩৯ ৰপৰা ১৯৪৫ লৈ"
+        "as": "1939 ৰপৰা 1945 লৈ"
       },
       {
         "en": "1618 to 1648",
-        "as": "১৬১৮ ৰপৰা ১৬৪৮ লৈ"
+        "as": "1618 ৰপৰা 1648 লৈ"
       },
       {
         "en": "1337 to 1453",
-        "as": "১৩৩৭ ৰপৰা ১৪৫৩ লৈ"
+        "as": "1337 ৰপৰা 1453 লৈ"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The Thirty Years' War is dated to 1618 to 1648. Textbooks use exactly this span.",
-      "as": "ত্ৰিশ বছৰীয়া যুদ্ধ ১৬১৮ ৰপৰা ১৬৪৮ লৈ সময়ত হৈছিল।"
+      "as": "ত্ৰিশ বছৰীয়া যুদ্ধ 1618 ৰপৰা 1648 লৈ সময়ত হৈছিল।"
     }
   },
   {
@@ -18739,25 +18739,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1861 to 1865",
-        "as": "১৮৬১ ৰপৰা ১৮৬৫ লৈ"
+        "as": "1861 ৰপৰা 1865 লৈ"
       },
       {
         "en": "1899 to 1902",
-        "as": "১৮৯৯ ৰপৰা ১৯০২ লৈ"
+        "as": "1899 ৰপৰা 1902 লৈ"
       },
       {
         "en": "1950 to 1953",
-        "as": "১৯৫০ ৰপৰা ১৯৫৩ লৈ"
+        "as": "1950 ৰপৰা 1953 লৈ"
       },
       {
         "en": "1618 to 1648",
-        "as": "১৬১৮ ৰপৰা ১৬৪৮ লৈ"
+        "as": "1618 ৰপৰা 1648 লৈ"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The American Civil War is dated to 1861 to 1865. The dates mark its start and end.",
-      "as": "আমেৰিকান গৃহযুদ্ধ ১৮৬১ ৰপৰা ১৮৬৫ লৈ সময়ত হৈছিল।"
+      "as": "আমেৰিকান গৃহযুদ্ধ 1861 ৰপৰা 1865 লৈ সময়ত হৈছিল।"
     }
   },
   {
@@ -18770,25 +18770,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1980 to 1988",
-        "as": "১৯৮০ ৰপৰা ১৯৮৮ লৈ"
+        "as": "1980 ৰপৰা 1988 লৈ"
       },
       {
         "en": "1853 to 1856",
-        "as": "১৮৫৩ ৰপৰা ১৮৫৬ লৈ"
+        "as": "1853 ৰপৰা 1856 লৈ"
       },
       {
         "en": "1861 to 1865",
-        "as": "১৮৬১ ৰপৰা ১৮৬৫ লৈ"
+        "as": "1861 ৰপৰা 1865 লৈ"
       },
       {
         "en": "1914 to 1918",
-        "as": "১৯১৪ ৰপৰা ১৯১৮ লৈ"
+        "as": "1914 ৰপৰা 1918 লৈ"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The First World War is dated to 1914 to 1918. These years are standard in war chronologies.",
-      "as": "প্ৰথম বিশ্বযুদ্ধ ১৯১৪ ৰপৰা ১৯১৮ লৈ সময়ত হৈছিল।"
+      "as": "প্ৰথম বিশ্বযুদ্ধ 1914 ৰপৰা 1918 লৈ সময়ত হৈছিল।"
     }
   },
   {
@@ -18801,25 +18801,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1337 to 1453",
-        "as": "১৩৩৭ ৰপৰা ১৪৫৩ লৈ"
+        "as": "1337 ৰপৰা 1453 লৈ"
       },
       {
         "en": "1904 to 1905",
-        "as": "১৯০৪ ৰপৰা ১৯০৫ লৈ"
+        "as": "1904 ৰপৰা 1905 লৈ"
       },
       {
         "en": "1939 to 1945",
-        "as": "১৯৩৯ ৰপৰা ১৯৪৫ লৈ"
+        "as": "1939 ৰপৰা 1945 লৈ"
       },
       {
         "en": "1914 to 1918",
-        "as": "১৯১৪ ৰপৰা ১৯১৮ লৈ"
+        "as": "1914 ৰপৰা 1918 লৈ"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The Second World War is dated to 1939 to 1945. Textbooks use exactly this span.",
-      "as": "দ্বিতীয় বিশ্বযুদ্ধ ১৯৩৯ ৰপৰা ১৯৪৫ লৈ সময়ত হৈছিল।"
+      "as": "দ্বিতীয় বিশ্বযুদ্ধ 1939 ৰপৰা 1945 লৈ সময়ত হৈছিল।"
     }
   },
   {
@@ -18832,25 +18832,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1618 to 1648",
-        "as": "১৬১৮ ৰপৰা ১৬৪৮ লৈ"
+        "as": "1618 ৰপৰা 1648 লৈ"
       },
       {
         "en": "1950 to 1953",
-        "as": "১৯৫০ ৰপৰা ১৯৫৩ লৈ"
+        "as": "1950 ৰপৰা 1953 লৈ"
       },
       {
         "en": "1870 to 1871",
-        "as": "১৮৭০ ৰপৰা ১৮৭১ লৈ"
+        "as": "1870 ৰপৰা 1871 লৈ"
       },
       {
         "en": "1939 to 1945",
-        "as": "১৯৩৯ ৰপৰা ১৯৪৫ লৈ"
+        "as": "1939 ৰপৰা 1945 লৈ"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The Korean War is dated to 1950 to 1953. The dates mark its start and end.",
-      "as": "কোৰিয়ান যুদ্ধ ১৯৫০ ৰপৰা ১৯৫৩ লৈ সময়ত হৈছিল।"
+      "as": "কোৰিয়ান যুদ্ধ 1950 ৰপৰা 1953 লৈ সময়ত হৈছিল।"
     }
   },
   {
@@ -18863,25 +18863,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1861 to 1865",
-        "as": "১৮৬১ ৰপৰা ১৮৬৫ লৈ"
+        "as": "1861 ৰপৰা 1865 লৈ"
       },
       {
         "en": "1899 to 1902",
-        "as": "১৮৯৯ ৰপৰা ১৯০২ লৈ"
+        "as": "1899 ৰপৰা 1902 লৈ"
       },
       {
         "en": "1853 to 1856",
-        "as": "১৮৫৩ ৰপৰা ১৮৫৬ লৈ"
+        "as": "1853 ৰপৰা 1856 লৈ"
       },
       {
         "en": "1950 to 1953",
-        "as": "১৯৫০ ৰপৰা ১৯৫৩ লৈ"
+        "as": "1950 ৰপৰা 1953 লৈ"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The Crimean War is dated to 1853 to 1856. These years are standard in war chronologies.",
-      "as": "ক্ৰিমিয়ান যুদ্ধ ১৮৫৩ ৰপৰা ১৮৫৬ লৈ সময়ত হৈছিল।"
+      "as": "ক্ৰিমিয়ান যুদ্ধ 1853 ৰপৰা 1856 লৈ সময়ত হৈছিল।"
     }
   },
   {
@@ -18894,25 +18894,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1914 to 1918",
-        "as": "১৯১৪ ৰপৰা ১৯১৮ লৈ"
+        "as": "1914 ৰপৰা 1918 লৈ"
       },
       {
         "en": "1980 to 1988",
-        "as": "১৯৮০ ৰপৰা ১৯৮৮ লৈ"
+        "as": "1980 ৰপৰা 1988 লৈ"
       },
       {
         "en": "1853 to 1856",
-        "as": "১৮৫৩ ৰপৰা ১৮৫৬ লৈ"
+        "as": "1853 ৰপৰা 1856 লৈ"
       },
       {
         "en": "1904 to 1905",
-        "as": "১৯০৪ ৰপৰা ১৯০৫ লৈ"
+        "as": "1904 ৰপৰা 1905 লৈ"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The Russo-Japanese War is dated to 1904 to 1905. Textbooks use exactly this span.",
-      "as": "ৰাছো-জাপানী যুদ্ধ ১৯০৪ ৰপৰা ১৯০৫ লৈ সময়ত হৈছিল।"
+      "as": "ৰাছো-জাপানী যুদ্ধ 1904 ৰপৰা 1905 লৈ সময়ত হৈছিল।"
     }
   },
   {
@@ -18925,25 +18925,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1939 to 1945",
-        "as": "১৯৩৯ ৰপৰা ১৯৪৫ লৈ"
+        "as": "1939 ৰপৰা 1945 লৈ"
       },
       {
         "en": "1870 to 1871",
-        "as": "১৮৭০ ৰপৰা ১৮৭১ লৈ"
+        "as": "1870 ৰপৰা 1871 লৈ"
       },
       {
         "en": "1337 to 1453",
-        "as": "১৩৩৭ ৰপৰা ১৪৫৩ লৈ"
+        "as": "1337 ৰপৰা 1453 লৈ"
       },
       {
         "en": "1904 to 1905",
-        "as": "১৯০৪ ৰপৰা ১৯০৫ লৈ"
+        "as": "1904 ৰপৰা 1905 লৈ"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The Franco-Prussian War is dated to 1870 to 1871. The dates mark its start and end.",
-      "as": "ফ্ৰাংকো-প্ৰুছিয়ান যুদ্ধ ১৮৭০ ৰপৰা ১৮৭১ লৈ সময়ত হৈছিল।"
+      "as": "ফ্ৰাংকো-প্ৰুছিয়ান যুদ্ধ 1870 ৰপৰা 1871 লৈ সময়ত হৈছিল।"
     }
   },
   {
@@ -18956,25 +18956,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1950 to 1953",
-        "as": "১৯৫০ ৰপৰা ১৯৫৩ লৈ"
+        "as": "1950 ৰপৰা 1953 লৈ"
       },
       {
         "en": "1618 to 1648",
-        "as": "১৬১৮ ৰপৰা ১৬৪৮ লৈ"
+        "as": "1618 ৰপৰা 1648 লৈ"
       },
       {
         "en": "1870 to 1871",
-        "as": "১৮৭০ ৰপৰা ১৮৭১ লৈ"
+        "as": "1870 ৰপৰা 1871 লৈ"
       },
       {
         "en": "1899 to 1902",
-        "as": "১৮৯৯ ৰপৰা ১৯০২ লৈ"
+        "as": "1899 ৰপৰা 1902 লৈ"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The Boer War is dated to 1899 to 1902. These years are standard in war chronologies.",
-      "as": "বুয়াৰ যুদ্ধ ১৮৯৯ ৰপৰা ১৯০২ লৈ সময়ত হৈছিল।"
+      "as": "বুয়াৰ যুদ্ধ 1899 ৰপৰা 1902 লৈ সময়ত হৈছিল।"
     }
   },
   {
@@ -18987,25 +18987,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1980 to 1988",
-        "as": "১৯৮০ ৰপৰা ১৯৮৮ লৈ"
+        "as": "1980 ৰপৰা 1988 লৈ"
       },
       {
         "en": "1853 to 1856",
-        "as": "১৮৫৩ ৰপৰা ১৮৫৬ লৈ"
+        "as": "1853 ৰপৰা 1856 লৈ"
       },
       {
         "en": "1861 to 1865",
-        "as": "১৮৬১ ৰপৰা ১৮৬৫ লৈ"
+        "as": "1861 ৰপৰা 1865 লৈ"
       },
       {
         "en": "1899 to 1902",
-        "as": "১৮৯৯ ৰপৰা ১৯০২ লৈ"
+        "as": "1899 ৰপৰা 1902 লৈ"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The Iran-Iraq War is dated to 1980 to 1988. Textbooks use exactly this span.",
-      "as": "ইৰান-ইৰাক যুদ্ধ ১৯৮০ ৰপৰা ১৯৮৮ লৈ সময়ত হৈছিল।"
+      "as": "ইৰান-ইৰাক যুদ্ধ 1980 ৰপৰা 1988 লৈ সময়ত হৈছিল।"
     }
   },
   {
@@ -19757,7 +19757,7 @@ module.exports = { questions: [
     "leaf": "world-history",
     "q": {
       "en": "The Chinese Revolution of 1911 took place in",
-      "as": "১৯১১ চনৰ চীনা বিপ্লৱ সংঘটিত হৈছিল"
+      "as": "1911 চনৰ চীনা বিপ্লৱ সংঘটিত হৈছিল"
     },
     "options": [
       {
@@ -19780,7 +19780,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "The Chinese Revolution of 1911 took place in China. The country is fixed in every textbook account.",
-      "as": "১৯১১ চনৰ চীনা বিপ্লৱ চীন ত সংঘটিত হৈছিল।"
+      "as": "1911 চনৰ চীনা বিপ্লৱ চীন ত সংঘটিত হৈছিল।"
     }
   },
   {
@@ -19917,19 +19917,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       },
       {
         "en": "1948",
-        "as": "১৯৪৮"
+        "as": "1948"
       },
       {
         "en": "1950",
-        "as": "১৯৫০"
+        "as": "1950"
       }
     ],
     "correct": 0,
@@ -20090,7 +20090,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "The Norwegian led the new body from 1946, which is why Lie is named. The others followed him.",
-      "as": "নৰৱেজীয়ে ১৯৪৬ ৰপৰা নতুন সংস্থা চলাইছিল, সেয়ে লিৰ নাম। বাকীয়ে তেওঁৰ পিছত আহিছিল।"
+      "as": "নৰৱেজীয়ে 1946 ৰপৰা নতুন সংস্থা চলাইছিল, সেয়ে লিৰ নাম। বাকীয়ে তেওঁৰ পিছত আহিছিল।"
     }
   },
   {
@@ -20227,19 +20227,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "180",
-        "as": "১৮০"
+        "as": "180"
       },
       {
         "en": "200",
-        "as": "২০০"
+        "as": "200"
       },
       {
         "en": "193",
-        "as": "১৯৩"
+        "as": "193"
       },
       {
         "en": "150",
-        "as": "১৫০"
+        "as": "150"
       }
     ],
     "correct": 2,
@@ -20289,19 +20289,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "15",
-        "as": "১৫"
+        "as": "15"
       },
       {
         "en": "10",
-        "as": "১০"
+        "as": "10"
       },
       {
         "en": "193",
-        "as": "১৯৩"
+        "as": "193"
       },
       {
         "en": "54",
-        "as": "৫৪"
+        "as": "54"
       }
     ],
     "correct": 3,
@@ -20351,19 +20351,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "9",
-        "as": "৯"
+        "as": "9"
       },
       {
         "en": "12",
-        "as": "১২"
+        "as": "12"
       },
       {
         "en": "20",
-        "as": "২০"
+        "as": "20"
       },
       {
         "en": "15",
-        "as": "১৫"
+        "as": "15"
       }
     ],
     "correct": 3,
@@ -20444,19 +20444,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1948",
-        "as": "১৯৪৮"
+        "as": "1948"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1960",
-        "as": "১৯৬০"
+        "as": "1960"
       },
       {
         "en": "1972",
-        "as": "১৯৭২"
+        "as": "1972"
       }
     ],
     "correct": 0,
@@ -20475,19 +20475,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1 December",
-        "as": "১ ডিচেম্বৰ"
+        "as": "1 ডিচেম্বৰ"
       },
       {
         "en": "24 October",
-        "as": "২৪ অক্টোবৰ"
+        "as": "24 অক্টোবৰ"
       },
       {
         "en": "5 June",
-        "as": "৫ জুন"
+        "as": "5 জুন"
       },
       {
         "en": "7 April",
-        "as": "৭ এপ্ৰিল"
+        "as": "7 এপ্ৰিল"
       }
     ],
     "correct": 3,
@@ -20537,19 +20537,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1948",
-        "as": "১৯৪৮"
+        "as": "1948"
       },
       {
         "en": "1950",
-        "as": "১৯৫০"
+        "as": "1950"
       },
       {
         "en": "1960",
-        "as": "১৯৬০"
+        "as": "1960"
       }
     ],
     "correct": 0,
@@ -20692,19 +20692,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1948",
-        "as": "১৯৪৮"
+        "as": "1948"
       },
       {
         "en": "1960",
-        "as": "১৯৬০"
+        "as": "1960"
       },
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       }
     ],
     "correct": 3,
@@ -20847,19 +20847,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2010",
-        "as": "২০১০"
+        "as": "2010"
       },
       {
         "en": "2005",
-        "as": "২০০৫"
+        "as": "2005"
       },
       {
         "en": "1995",
-        "as": "১৯৯৫"
+        "as": "1995"
       },
       {
         "en": "2020",
-        "as": "২০২০"
+        "as": "2020"
       }
     ],
     "correct": 3,
@@ -20927,7 +20927,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "The 1944 meeting designed the post war money system, which is why Bretton Woods is named. The others were political meetings.",
-      "as": "১৯৪৪ চনৰ সভাই যুদ্ধোত্তৰ মুদ্ৰা ব্যৱস্থা আৰ্হি কৰিছিল, সেয়ে ব্ৰেটন উডছৰ নাম। বাকীবোৰ ৰাজনৈতিক সভা।"
+      "as": "1944 চনৰ সভাই যুদ্ধোত্তৰ মুদ্ৰা ব্যৱস্থা আৰ্হি কৰিছিল, সেয়ে ব্ৰেটন উডছৰ নাম। বাকীবোৰ ৰাজনৈতিক সভা।"
     }
   },
   {
@@ -21002,19 +21002,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1944",
-        "as": "১৯৪৪"
+        "as": "1944"
       },
       {
         "en": "1960",
-        "as": "১৯৬০"
+        "as": "1960"
       },
       {
         "en": "1972",
-        "as": "১৯৭২"
+        "as": "1972"
       }
     ],
     "correct": 1,
@@ -21095,19 +21095,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1948",
-        "as": "১৯৪৮"
+        "as": "1948"
       },
       {
         "en": "1960",
-        "as": "১৯৬০"
+        "as": "1960"
       },
       {
         "en": "1995",
-        "as": "১৯৯৫"
+        "as": "1995"
       },
       {
         "en": "2001",
-        "as": "২০০১"
+        "as": "2001"
       }
     ],
     "correct": 2,
@@ -21188,19 +21188,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1995",
-        "as": "১৯৯৫"
+        "as": "1995"
       },
       {
         "en": "2005",
-        "as": "২০০৫"
+        "as": "2005"
       },
       {
         "en": "2010",
-        "as": "২০১০"
+        "as": "2010"
       },
       {
         "en": "2020",
-        "as": "২০২০"
+        "as": "2020"
       }
     ],
     "correct": 1,
@@ -21312,19 +21312,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1972",
-        "as": "১৯৭২"
+        "as": "1972"
       },
       {
         "en": "1960",
-        "as": "১৯৬০"
+        "as": "1960"
       },
       {
         "en": "1985",
-        "as": "১৯৮৫"
+        "as": "1985"
       },
       {
         "en": "1992",
-        "as": "১৯৯২"
+        "as": "1992"
       }
     ],
     "correct": 0,
@@ -21777,19 +21777,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1955",
-        "as": "১৯৫৫"
+        "as": "1955"
       },
       {
         "en": "1949",
-        "as": "১৯৪৯"
+        "as": "1949"
       },
       {
         "en": "1961",
-        "as": "১৯৬১"
+        "as": "1961"
       }
     ],
     "correct": 2,
@@ -21834,7 +21834,7 @@ module.exports = { questions: [
     "leaf": "international-organizations",
     "q": {
       "en": "Under Article 5 of the NATO treaty, an attack on one member is treated as",
-      "as": "নেটো চুক্তিৰ অনুচ্ছেদ ৫ ৰ অধীনত এজন সদস্যৰ ওপৰত আক্ৰমণ ইয়াৰূপে গণ্য হয়"
+      "as": "নেটো চুক্তিৰ অনুচ্ছেদ 5 ৰ অধীনত এজন সদস্যৰ ওপৰত আক্ৰমণ ইয়াৰূপে গণ্য হয়"
     },
     "options": [
       {
@@ -21919,7 +21919,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "The 1993 treaty created the union, which is why Maastricht is named. The others are other treaties.",
-      "as": "১৯৯৩ চনৰ চুক্তিয়ে সংঘ সৃষ্টি কৰিছিল, সেয়ে মাষ্ট্ৰিখটৰ নাম। বাকীবোৰ আন চুক্তি।"
+      "as": "1993 চনৰ চুক্তিয়ে সংঘ সৃষ্টি কৰিছিল, সেয়ে মাষ্ট্ৰিখটৰ নাম। বাকীবোৰ আন চুক্তি।"
     }
   },
   {
@@ -22056,19 +22056,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1967",
-        "as": "১৯৬৭"
+        "as": "1967"
       },
       {
         "en": "1972",
-        "as": "১৯৭২"
+        "as": "1972"
       },
       {
         "en": "1995",
-        "as": "১৯৯৫"
+        "as": "1995"
       },
       {
         "en": "1985",
-        "as": "১৯৮৫"
+        "as": "1985"
       }
     ],
     "correct": 3,
@@ -22149,19 +22149,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1967",
-        "as": "১৯৬৭"
+        "as": "1967"
       },
       {
         "en": "1985",
-        "as": "১৯৮৫"
+        "as": "1985"
       },
       {
         "en": "1972",
-        "as": "১৯৭২"
+        "as": "1972"
       },
       {
         "en": "1991",
-        "as": "১৯৯১"
+        "as": "1991"
       }
     ],
     "correct": 0,
@@ -22229,7 +22229,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "South Africa joined the four in 2010, which is why it is named. The others joined other groups.",
-      "as": "দক্ষিণ আফ্ৰিকাই ২০১০ চনত চাৰিজনৰ সৈতে যোগ দিছিল, সেয়ে ইয়াৰ নাম। বাকীবোৰে আন গোটত যোগ দিছিল।"
+      "as": "দক্ষিণ আফ্ৰিকাই 2010 চনত চাৰিজনৰ সৈতে যোগ দিছিল, সেয়ে ইয়াৰ নাম। বাকীবোৰে আন গোটত যোগ দিছিল।"
     }
   },
   {
@@ -22242,19 +22242,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2001",
-        "as": "২০০১"
+        "as": "2001"
       },
       {
         "en": "2009",
-        "as": "২০০৯"
+        "as": "2009"
       },
       {
         "en": "2014",
-        "as": "২০১৪"
+        "as": "2014"
       },
       {
         "en": "2020",
-        "as": "২০২০"
+        "as": "2020"
       }
     ],
     "correct": 1,
@@ -22268,7 +22268,7 @@ module.exports = { questions: [
     "leaf": "international-organizations",
     "q": {
       "en": "The G20 is a grouping of",
-      "as": "জি২০ ইয়াৰ এটা গোট"
+      "as": "জি20 ইয়াৰ এটা গোট"
     },
     "options": [
       {
@@ -22299,7 +22299,7 @@ module.exports = { questions: [
     "leaf": "international-organizations",
     "q": {
       "en": "The G7 consists of seven",
-      "as": "জি৭ ই সাতখনৰে গঠিত"
+      "as": "জি7 ই সাতখনৰে গঠিত"
     },
     "options": [
       {
@@ -22366,19 +22366,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1973",
-        "as": "১৯৭৩"
+        "as": "1973"
       },
       {
         "en": "1960",
-        "as": "১৯৬০"
+        "as": "1960"
       },
       {
         "en": "1985",
-        "as": "১৯৮৫"
+        "as": "1985"
       }
     ],
     "correct": 2,
@@ -22459,19 +22459,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "28",
-        "as": "২৮"
+        "as": "28"
       },
       {
         "en": "56",
-        "as": "৫৬"
+        "as": "56"
       },
       {
         "en": "100",
-        "as": "১০০"
+        "as": "100"
       },
       {
         "en": "193",
-        "as": "১৯৩"
+        "as": "193"
       }
     ],
     "correct": 1,
@@ -22508,7 +22508,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "The 1961 meeting was held in Yugoslavia, which is why Belgrade is named. Bandung was an earlier gathering.",
-      "as": "১৯৬১ চনৰ সভা যুগোশ্লাভিয়াত হৈছিল, সেয়ে বেলগ্ৰেডৰ নাম। বান্দুং আগৰ সন্মিলন।"
+      "as": "1961 চনৰ সভা যুগোশ্লাভিয়াত হৈছিল, সেয়ে বেলগ্ৰেডৰ নাম। বান্দুং আগৰ সন্মিলন।"
     }
   },
   {
@@ -22583,19 +22583,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1991",
-        "as": "১৯৯১"
+        "as": "1991"
       },
       {
         "en": "1985",
-        "as": "১৯৮৫"
+        "as": "1985"
       },
       {
         "en": "2010",
-        "as": "২০১০"
+        "as": "2010"
       },
       {
         "en": "2001",
-        "as": "২০০১"
+        "as": "2001"
       }
     ],
     "correct": 3,
@@ -22645,25 +22645,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1963",
-        "as": "১৯৬৩"
+        "as": "1963"
       },
       {
         "en": "2002",
-        "as": "২০০২"
+        "as": "2002"
       },
       {
         "en": "1985",
-        "as": "১৯৮৫"
+        "as": "1985"
       },
       {
         "en": "2010",
-        "as": "২০১০"
+        "as": "2010"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "It replaced the older organisation that year, which is why the date is named. 1963 is the older body.",
-      "as": "ই সেই বছৰ পুৰণি সংস্থাৰ ঠাই লয়, সেয়ে তাৰিখৰ নাম। ১৯৬৩ পুৰণি সংস্থা।"
+      "as": "ই সেই বছৰ পুৰণি সংস্থাৰ ঠাই লয়, সেয়ে তাৰিখৰ নাম। 1963 পুৰণি সংস্থা।"
     }
   },
   {
@@ -22738,19 +22738,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1960",
-        "as": "১৯৬০"
+        "as": "1960"
       },
       {
         "en": "1972",
-        "as": "১৯৭২"
+        "as": "1972"
       },
       {
         "en": "1985",
-        "as": "১৯৮৫"
+        "as": "1985"
       }
     ],
     "correct": 0,
@@ -23079,19 +23079,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1971",
-        "as": "১৯৭১"
+        "as": "1971"
       },
       {
         "en": "1985",
-        "as": "১৯৮৫"
+        "as": "1985"
       },
       {
         "en": "1995",
-        "as": "১৯৯৫"
+        "as": "1995"
       }
     ],
     "correct": 1,
@@ -23172,19 +23172,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1966",
-        "as": "১৯৬৬"
+        "as": "1966"
       },
       {
         "en": "1944",
-        "as": "১৯৪৪"
+        "as": "1944"
       },
       {
         "en": "1985",
-        "as": "১৯৮৫"
+        "as": "1985"
       },
       {
         "en": "2000",
-        "as": "২০০০"
+        "as": "2000"
       }
     ],
     "correct": 0,
@@ -23234,19 +23234,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2001",
-        "as": "২০০১"
+        "as": "2001"
       },
       {
         "en": "2016",
-        "as": "২০১৬"
+        "as": "2016"
       },
       {
         "en": "1995",
-        "as": "১৯৯৫"
+        "as": "1995"
       },
       {
         "en": "2020",
-        "as": "২০২০"
+        "as": "2020"
       }
     ],
     "correct": 1,
@@ -23606,19 +23606,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "24 October",
-        "as": "২৪ অক্টোবৰ"
+        "as": "24 অক্টোবৰ"
       },
       {
         "en": "26 January",
-        "as": "২৬ জানুৱাৰী"
+        "as": "26 জানুৱাৰী"
       },
       {
         "en": "1 May",
-        "as": "১ মে"
+        "as": "1 মে"
       },
       {
         "en": "10 December",
-        "as": "১০ ডিচেম্বৰ"
+        "as": "10 ডিচেম্বৰ"
       }
     ],
     "correct": 0,
@@ -23637,19 +23637,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "24 October",
-        "as": "২৪ অক্টোবৰ"
+        "as": "24 অক্টোবৰ"
       },
       {
         "en": "10 December",
-        "as": "১০ ডিচেম্বৰ"
+        "as": "10 ডিচেম্বৰ"
       },
       {
         "en": "8 March",
-        "as": "৮ মাৰ্চ"
+        "as": "8 মাৰ্চ"
       },
       {
         "en": "5 June",
-        "as": "৫ জুন"
+        "as": "5 জুন"
       }
     ],
     "correct": 1,
@@ -23668,19 +23668,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1 May",
-        "as": "১ মে"
+        "as": "1 মে"
       },
       {
         "en": "10 December",
-        "as": "১০ ডিচেম্বৰ"
+        "as": "10 ডিচেম্বৰ"
       },
       {
         "en": "8 March",
-        "as": "৮ মাৰ্চ"
+        "as": "8 মাৰ্চ"
       },
       {
         "en": "21 September",
-        "as": "২১ ছেপ্টেম্বৰ"
+        "as": "21 ছেপ্টেম্বৰ"
       }
     ],
     "correct": 2,
@@ -23699,19 +23699,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1 May",
-        "as": "১ মে"
+        "as": "1 মে"
       },
       {
         "en": "8 March",
-        "as": "৮ মাৰ্চ"
+        "as": "8 মাৰ্চ"
       },
       {
         "en": "7 April",
-        "as": "৭ এপ্ৰিল"
+        "as": "7 এপ্ৰিল"
       },
       {
         "en": "5 June",
-        "as": "৫ জুন"
+        "as": "5 জুন"
       }
     ],
     "correct": 0,
@@ -23730,19 +23730,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "21 September",
-        "as": "২১ ছেপ্টেম্বৰ"
+        "as": "21 ছেপ্টেম্বৰ"
       },
       {
         "en": "24 October",
-        "as": "২৪ অক্টোবৰ"
+        "as": "24 অক্টোবৰ"
       },
       {
         "en": "10 December",
-        "as": "১০ ডিচেম্বৰ"
+        "as": "10 ডিচেম্বৰ"
       },
       {
         "en": "8 September",
-        "as": "৮ ছেপ্টেম্বৰ"
+        "as": "8 ছেপ্টেম্বৰ"
       }
     ],
     "correct": 0,
@@ -23761,19 +23761,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "7 April",
-        "as": "৭ এপ্ৰিল"
+        "as": "7 এপ্ৰিল"
       },
       {
         "en": "5 June",
-        "as": "৫ জুন"
+        "as": "5 জুন"
       },
       {
         "en": "1 May",
-        "as": "১ মে"
+        "as": "1 মে"
       },
       {
         "en": "8 March",
-        "as": "৮ মাৰ্চ"
+        "as": "8 মাৰ্চ"
       }
     ],
     "correct": 1,
@@ -23792,19 +23792,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "5 June",
-        "as": "৫ জুন"
+        "as": "5 জুন"
       },
       {
         "en": "21 September",
-        "as": "২১ ছেপ্টেম্বৰ"
+        "as": "21 ছেপ্টেম্বৰ"
       },
       {
         "en": "8 September",
-        "as": "৮ ছেপ্টেম্বৰ"
+        "as": "8 ছেপ্টেম্বৰ"
       },
       {
         "en": "10 December",
-        "as": "১০ ডিচেম্বৰ"
+        "as": "10 ডিচেম্বৰ"
       }
     ],
     "correct": 2,
@@ -23823,19 +23823,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1965",
-        "as": "১৯৬৫"
+        "as": "1965"
       },
       {
         "en": "1954",
-        "as": "১৯৫৪"
+        "as": "1954"
       },
       {
         "en": "1988",
-        "as": "১৯৮৮"
+        "as": "1988"
       },
       {
         "en": "2001",
-        "as": "২০০১"
+        "as": "2001"
       }
     ],
     "correct": 0,
@@ -23854,19 +23854,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1965",
-        "as": "১৯৬৫"
+        "as": "1965"
       },
       {
         "en": "2001",
-        "as": "২০০১"
+        "as": "2001"
       },
       {
         "en": "1988",
-        "as": "১৯৮৮"
+        "as": "1988"
       },
       {
         "en": "2020",
-        "as": "২০২০"
+        "as": "2020"
       }
     ],
     "correct": 2,
@@ -23885,19 +23885,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1969",
-        "as": "১৯৬৯"
+        "as": "1969"
       },
       {
         "en": "1948",
-        "as": "১৯৪৮"
+        "as": "1948"
       },
       {
         "en": "1988",
-        "as": "১৯৮৮"
+        "as": "1988"
       },
       {
         "en": "2005",
-        "as": "২০০৫"
+        "as": "2005"
       }
     ],
     "correct": 0,
@@ -23934,7 +23934,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "It was honoured in 1954 and 1981, which is why twice is named. The others miscount the awards.",
-      "as": "ই ১৯৫৪ আৰু ১৯৮১ চনত সন্মানিত হৈছিল, সেয়ে দুবাৰৰ নাম। বাকীবোৰে বঁটা ভুল গণে।"
+      "as": "ই 1954 আৰু 1981 চনত সন্মানিত হৈছিল, সেয়ে দুবাৰৰ নাম। বাকীবোৰে বঁটা ভুল গণে।"
     }
   },
   {
@@ -23947,19 +23947,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1957",
-        "as": "১৯৫৭"
+        "as": "1957"
       },
       {
         "en": "1972",
-        "as": "১৯৭২"
+        "as": "1972"
       },
       {
         "en": "1986",
-        "as": "১৯৮৬"
+        "as": "1986"
       }
     ],
     "correct": 1,
@@ -23978,19 +23978,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1965",
-        "as": "১৯৬৫"
+        "as": "1965"
       },
       {
         "en": "1990",
-        "as": "১৯৯০"
+        "as": "1990"
       },
       {
         "en": "1980",
-        "as": "১৯৮০"
+        "as": "1980"
       },
       {
         "en": "2000",
-        "as": "২০০০"
+        "as": "2000"
       }
     ],
     "correct": 2,
@@ -24009,19 +24009,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1948",
-        "as": "১৯৪৮"
+        "as": "1948"
       },
       {
         "en": "1960",
-        "as": "১৯৬০"
+        "as": "1960"
       },
       {
         "en": "1972",
-        "as": "১৯৭২"
+        "as": "1972"
       },
       {
         "en": "1946",
-        "as": "১৯৪৬"
+        "as": "1946"
       }
     ],
     "correct": 3,
@@ -24040,19 +24040,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       },
       {
         "en": "1960",
-        "as": "১৯৬০"
+        "as": "1960"
       },
       {
         "en": "1972",
-        "as": "১৯৭২"
+        "as": "1972"
       }
     ],
     "correct": 0,
@@ -24195,19 +24195,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       },
       {
         "en": "1944",
-        "as": "১৯৪৪"
+        "as": "1944"
       },
       {
         "en": "1971",
-        "as": "১৯৭১"
+        "as": "1971"
       },
       {
         "en": "1995",
-        "as": "১৯৯৫"
+        "as": "1995"
       }
     ],
     "correct": 1,
@@ -24412,25 +24412,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2000",
-        "as": "২০০০"
+        "as": "2000"
       },
       {
         "en": "2015",
-        "as": "২০১৫"
+        "as": "2015"
       },
       {
         "en": "2010",
-        "as": "২০১০"
+        "as": "2010"
       },
       {
         "en": "2020",
-        "as": "২০২০"
+        "as": "2020"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The 2030 agenda set the goals that year, which is why the date is named. The others mark other summits.",
-      "as": "২০৩০ এজেণ্ডাই সেই বছৰ লক্ষ্য নিৰ্ধাৰণ কৰিছিল, সেয়ে তাৰিখৰ নাম। বাকীবোৰে আন সন্মিলন চিহ্নিত কৰে।"
+      "as": "2030 এজেণ্ডাই সেই বছৰ লক্ষ্য নিৰ্ধাৰণ কৰিছিল, সেয়ে তাৰিখৰ নাম। বাকীবোৰে আন সন্মিলন চিহ্নিত কৰে।"
     }
   },
   {
@@ -24443,19 +24443,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "17",
-        "as": "১৭"
+        "as": "17"
       },
       {
         "en": "10",
-        "as": "১০"
+        "as": "10"
       },
       {
         "en": "8",
-        "as": "৮"
+        "as": "8"
       },
       {
         "en": "25",
-        "as": "২৫"
+        "as": "25"
       }
     ],
     "correct": 0,
@@ -24469,7 +24469,7 @@ module.exports = { questions: [
     "leaf": "international-organizations",
     "q": {
       "en": "The Paris Agreement of 2015 deals with",
-      "as": "২০১৫ চনৰ পেৰিছ চুক্তি ইয়াৰ সৈতে জড়িত"
+      "as": "2015 চনৰ পেৰিছ চুক্তি ইয়াৰ সৈতে জড়িত"
     },
     "options": [
       {
@@ -24500,7 +24500,7 @@ module.exports = { questions: [
     "leaf": "international-organizations",
     "q": {
       "en": "The Kyoto Protocol of 1997 was an early agreement on",
-      "as": "১৯৯৭ চনৰ কিয়'ট' প্ৰট'কল ইয়াৰ ওপৰত আগৰ চুক্তি আছিল"
+      "as": "1997 চনৰ কিয়'ট' প্ৰট'কল ইয়াৰ ওপৰত আগৰ চুক্তি আছিল"
     },
     "options": [
       {
@@ -24531,7 +24531,7 @@ module.exports = { questions: [
     "leaf": "international-organizations",
     "q": {
       "en": "The Montreal Protocol of 1987 is associated with protecting the",
-      "as": "১৯৮৭ চনৰ মণ্ট্ৰিয়েল প্ৰট'কল ইয়াৰ সুৰক্ষাৰ সৈতে জড়িত"
+      "as": "1987 চনৰ মণ্ট্ৰিয়েল প্ৰট'কল ইয়াৰ সুৰক্ষাৰ সৈতে জড়িত"
     },
     "options": [
       {
@@ -24562,7 +24562,7 @@ module.exports = { questions: [
     "leaf": "international-organizations",
     "q": {
       "en": "The Geneva Conventions of 1949 set rules for",
-      "as": "১৯৪৯ চনৰ জেনেভা সন্মিলনে ইয়াৰ নিয়ম নিৰ্ধাৰণ কৰিছিল"
+      "as": "1949 চনৰ জেনেভা সন্মিলনে ইয়াৰ নিয়ম নিৰ্ধাৰণ কৰিছিল"
     },
     "options": [
       {
@@ -24598,19 +24598,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       },
       {
         "en": "1960",
-        "as": "১৯৬০"
+        "as": "1960"
       },
       {
         "en": "1874",
-        "as": "১৮৭৪"
+        "as": "1874"
       }
     ],
     "correct": 3,
@@ -24629,19 +24629,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1865",
-        "as": "১৮৬৫"
+        "as": "1865"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1957",
-        "as": "১৯৫৭"
+        "as": "1957"
       },
       {
         "en": "1972",
-        "as": "১৯৭২"
+        "as": "1972"
       }
     ],
     "correct": 0,
@@ -25156,25 +25156,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1946",
-        "as": "১৯৪৬"
+        "as": "1946"
       },
       {
         "en": "1957",
-        "as": "১৯৫৭"
+        "as": "1957"
       },
       {
         "en": "1904",
-        "as": "১৯০৪"
+        "as": "1904"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "the United Nations was founded in 1945. The founding year is standard in exam lists.",
-      "as": "ৰাষ্ট্ৰসংঘ ১৯৪৫ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "ৰাষ্ট্ৰসংঘ 1945 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -25187,25 +25187,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1948",
-        "as": "১৯৪৮"
+        "as": "1948"
       },
       {
         "en": "1950",
-        "as": "১৯৫০"
+        "as": "1950"
       },
       {
         "en": "1923",
-        "as": "১৯২৩"
+        "as": "1923"
       },
       {
         "en": "1967",
-        "as": "১৯৬৭"
+        "as": "1967"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "the World Health Organization was founded in 1948. Its charter dates from that year.",
-      "as": "বিশ্ব স্বাস্থ্য সংস্থা ১৯৪৮ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "বিশ্ব স্বাস্থ্য সংস্থা 1948 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -25218,25 +25218,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1949",
-        "as": "১৯৪৯"
+        "as": "1949"
       },
       {
         "en": "1920",
-        "as": "১৯২০"
+        "as": "1920"
       },
       {
         "en": "1972",
-        "as": "১৯৭২"
+        "as": "1972"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "UNESCO was founded in 1945. Member states signed up that year.",
-      "as": "ইউনেস্কো ১৯৪৫ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "ইউনেস্কো 1945 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -25249,25 +25249,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1967",
-        "as": "১৯৬৭"
+        "as": "1967"
       },
       {
         "en": "1863",
-        "as": "১৮৬৩"
+        "as": "1863"
       },
       {
         "en": "1961",
-        "as": "১৯৬১"
+        "as": "1961"
       },
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "the International Labour Organization was founded in 1919. The founding year is standard in exam lists.",
-      "as": "আন্তৰ্জাতিক শ্ৰম সংস্থা ১৯১৯ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "আন্তৰ্জাতিক শ্ৰম সংস্থা 1919 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -25280,25 +25280,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1985",
-        "as": "১৯৮৫"
+        "as": "1985"
       },
       {
         "en": "1961",
-        "as": "১৯৬১"
+        "as": "1961"
       },
       {
         "en": "1944",
-        "as": "১৯৪৪"
+        "as": "1944"
       },
       {
         "en": "1948",
-        "as": "১৯৪৮"
+        "as": "1948"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "the International Monetary Fund was founded in 1944. Its charter dates from that year.",
-      "as": "আন্তৰ্জাতিক মুদ্ৰা নিধি ১৯৪৪ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "আন্তৰ্জাতিক মুদ্ৰা নিধি 1944 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -25311,25 +25311,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2002",
-        "as": "২০০২"
+        "as": "2002"
       },
       {
         "en": "1971",
-        "as": "১৯৭১"
+        "as": "1971"
       },
       {
         "en": "1944",
-        "as": "১৯৪৪"
+        "as": "1944"
       },
       {
         "en": "1966",
-        "as": "১৯৬৬"
+        "as": "1966"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "the World Bank was founded in 1944. Member states signed up that year.",
-      "as": "বিশ্ব বেংক ১৯৪৪ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "বিশ্ব বেংক 1944 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -25342,25 +25342,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1960",
-        "as": "১৯৬০"
+        "as": "1960"
       },
       {
         "en": "1894",
-        "as": "১৮৯৪"
+        "as": "1894"
       },
       {
         "en": "1961",
-        "as": "১৯৬১"
+        "as": "1961"
       },
       {
         "en": "1995",
-        "as": "১৯৯৫"
+        "as": "1995"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "the World Trade Organization was founded in 1995. The founding year is standard in exam lists.",
-      "as": "বিশ্ব বাণিজ্য সংস্থা ১৯৯৫ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "বিশ্ব বাণিজ্য সংস্থা 1995 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -25373,25 +25373,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1957",
-        "as": "১৯৫৭"
+        "as": "1957"
       },
       {
         "en": "1904",
-        "as": "১৯০৪"
+        "as": "1904"
       },
       {
         "en": "1946",
-        "as": "১৯৪৬"
+        "as": "1946"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "UNICEF was founded in 1946. Its charter dates from that year.",
-      "as": "ইউনিচেফ ১৯৪৬ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "ইউনিচেফ 1946 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -25404,25 +25404,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1923",
-        "as": "১৯২৩"
+        "as": "1923"
       },
       {
         "en": "1967",
-        "as": "১৯৬৭"
+        "as": "1967"
       },
       {
         "en": "1948",
-        "as": "১৯৪৮"
+        "as": "1948"
       },
       {
         "en": "1950",
-        "as": "১৯৫০"
+        "as": "1950"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "the UN Refugee Agency was founded in 1950. Member states signed up that year.",
-      "as": "ৰাষ্ট্ৰসংঘ শৰণাৰ্থী সংস্থা ১৯৫০ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "ৰাষ্ট্ৰসংঘ শৰণাৰ্থী সংস্থা 1950 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -25435,25 +25435,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1920",
-        "as": "১৯২০"
+        "as": "1920"
       },
       {
         "en": "1949",
-        "as": "১৯৪৯"
+        "as": "1949"
       },
       {
         "en": "1972",
-        "as": "১৯৭২"
+        "as": "1972"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "NATO was founded in 1949. The founding year is standard in exam lists.",
-      "as": "নেটো ১৯৪৯ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "নেটো 1949 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -25466,25 +25466,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1967",
-        "as": "১৯৬৭"
+        "as": "1967"
       },
       {
         "en": "1863",
-        "as": "১৮৬৩"
+        "as": "1863"
       },
       {
         "en": "1961",
-        "as": "১৯৬১"
+        "as": "1961"
       },
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "ASEAN was founded in 1967. Its charter dates from that year.",
-      "as": "আছিয়ান ১৯৬৭ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "আছিয়ান 1967 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -25497,25 +25497,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1961",
-        "as": "১৯৬১"
+        "as": "1961"
       },
       {
         "en": "1985",
-        "as": "১৯৮৫"
+        "as": "1985"
       },
       {
         "en": "1948",
-        "as": "১৯৪৮"
+        "as": "1948"
       },
       {
         "en": "1944",
-        "as": "১৯৪৪"
+        "as": "1944"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "SAARC was founded in 1985. Member states signed up that year.",
-      "as": "ছাৰ্ক ১৯৮৫ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "ছাৰ্ক 1985 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -25528,25 +25528,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1971",
-        "as": "১৯৭১"
+        "as": "1971"
       },
       {
         "en": "2002",
-        "as": "২০০২"
+        "as": "2002"
       },
       {
         "en": "1966",
-        "as": "১৯৬৬"
+        "as": "1966"
       },
       {
         "en": "1944",
-        "as": "১৯৪৪"
+        "as": "1944"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "the African Union was founded in 2002. The founding year is standard in exam lists.",
-      "as": "আফ্ৰিকান সংঘ ২০০২ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "আফ্ৰিকান সংঘ 2002 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -25559,25 +25559,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1894",
-        "as": "১৮৯৪"
+        "as": "1894"
       },
       {
         "en": "1961",
-        "as": "১৯৬১"
+        "as": "1961"
       },
       {
         "en": "1995",
-        "as": "১৯৯৫"
+        "as": "1995"
       },
       {
         "en": "1960",
-        "as": "১৯৬০"
+        "as": "1960"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "OPEC was founded in 1960. Its charter dates from that year.",
-      "as": "অপেক ১৯৬০ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "অপেক 1960 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -25590,25 +25590,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1904",
-        "as": "১৯০৪"
+        "as": "1904"
       },
       {
         "en": "1957",
-        "as": "১৯৫৭"
+        "as": "1957"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1946",
-        "as": "১৯৪৬"
+        "as": "1946"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "the International Atomic Energy Agency was founded in 1957. Member states signed up that year.",
-      "as": "আন্তৰ্জাতিক পাৰমাণৱিক শক্তি সংস্থা ১৯৫৭ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "আন্তৰ্জাতিক পাৰমাণৱিক শক্তি সংস্থা 1957 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -25621,25 +25621,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1967",
-        "as": "১৯৬৭"
+        "as": "1967"
       },
       {
         "en": "1948",
-        "as": "১৯৪৮"
+        "as": "1948"
       },
       {
         "en": "1923",
-        "as": "১৯২৩"
+        "as": "1923"
       },
       {
         "en": "1950",
-        "as": "১৯৫০"
+        "as": "1950"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Interpol was founded in 1923. The founding year is standard in exam lists.",
-      "as": "ইণ্টাৰপোল ১৯২৩ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "ইণ্টাৰপোল 1923 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -25652,25 +25652,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1972",
-        "as": "১৯৭২"
+        "as": "1972"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1920",
-        "as": "১৯২০"
+        "as": "1920"
       },
       {
         "en": "1949",
-        "as": "১৯৪৯"
+        "as": "1949"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "the League of Nations was founded in 1920. Its charter dates from that year.",
-      "as": "ৰাষ্ট্ৰসংঘৰ লীগ ১৯২০ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "ৰাষ্ট্ৰসংঘৰ লীগ 1920 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -25683,25 +25683,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1961",
-        "as": "১৯৬১"
+        "as": "1961"
       },
       {
         "en": "1863",
-        "as": "১৮৬৩"
+        "as": "1863"
       },
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       },
       {
         "en": "1967",
-        "as": "১৯৬৭"
+        "as": "1967"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "the International Committee of the Red Cross was founded in 1863. Member states signed up that year.",
-      "as": "আন্তৰ্জাতিক ৰেডক্ৰছ সমিতি ১৮৬৩ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "আন্তৰ্জাতিক ৰেডক্ৰছ সমিতি 1863 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -25714,25 +25714,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1948",
-        "as": "১৯৪৮"
+        "as": "1948"
       },
       {
         "en": "1944",
-        "as": "১৯৪৪"
+        "as": "1944"
       },
       {
         "en": "1961",
-        "as": "১৯৬১"
+        "as": "1961"
       },
       {
         "en": "1985",
-        "as": "১৯৮৫"
+        "as": "1985"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Amnesty International was founded in 1961. The founding year is standard in exam lists.",
-      "as": "এম্নেষ্টি ইণ্টাৰনেশ্যনেল ১৯৬১ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "এম্নেষ্টি ইণ্টাৰনেশ্যনেল 1961 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -25745,25 +25745,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1966",
-        "as": "১৯৬৬"
+        "as": "1966"
       },
       {
         "en": "1944",
-        "as": "১৯৪৪"
+        "as": "1944"
       },
       {
         "en": "2002",
-        "as": "২০০২"
+        "as": "2002"
       },
       {
         "en": "1971",
-        "as": "১৯৭১"
+        "as": "1971"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Greenpeace was founded in 1971. Its charter dates from that year.",
-      "as": "গ্ৰীণপিছ ১৯৭১ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "গ্ৰীণপিছ 1971 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -25776,25 +25776,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1961",
-        "as": "১৯৬১"
+        "as": "1961"
       },
       {
         "en": "1995",
-        "as": "১৯৯৫"
+        "as": "1995"
       },
       {
         "en": "1894",
-        "as": "১৮৯৪"
+        "as": "1894"
       },
       {
         "en": "1960",
-        "as": "১৯৬০"
+        "as": "1960"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "the International Olympic Committee was founded in 1894. Member states signed up that year.",
-      "as": "আন্তৰ্জাতিক অলিম্পিক সমিতি ১৮৯৪ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "আন্তৰ্জাতিক অলিম্পিক সমিতি 1894 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -25807,25 +25807,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1904",
-        "as": "১৯০৪"
+        "as": "1904"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1946",
-        "as": "১৯৪৬"
+        "as": "1946"
       },
       {
         "en": "1957",
-        "as": "১৯৫৭"
+        "as": "1957"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "FIFA was founded in 1904. The founding year is standard in exam lists.",
-      "as": "ফিফা ১৯০৪ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "ফিফা 1904 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -25838,25 +25838,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1948",
-        "as": "১৯৪৮"
+        "as": "1948"
       },
       {
         "en": "1967",
-        "as": "১৯৬৭"
+        "as": "1967"
       },
       {
         "en": "1950",
-        "as": "১৯৫০"
+        "as": "1950"
       },
       {
         "en": "1923",
-        "as": "১৯২৩"
+        "as": "1923"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "the World Intellectual Property Organization was founded in 1967. Its charter dates from that year.",
-      "as": "বিশ্ব বৌদ্ধিক সম্পত্তি সংস্থা ১৯৬৭ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "বিশ্ব বৌদ্ধিক সম্পত্তি সংস্থা 1967 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -25869,25 +25869,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1949",
-        "as": "১৯৪৯"
+        "as": "1949"
       },
       {
         "en": "1972",
-        "as": "১৯৭২"
+        "as": "1972"
       },
       {
         "en": "1920",
-        "as": "১৯২০"
+        "as": "1920"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "the UN Environment Programme was founded in 1972. Member states signed up that year.",
-      "as": "ৰাষ্ট্ৰসংঘ পৰিৱেশ কাৰ্যসূচী ১৯৭২ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "ৰাষ্ট্ৰসংঘ পৰিৱেশ কাৰ্যসূচী 1972 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -25900,25 +25900,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       },
       {
         "en": "1961",
-        "as": "১৯৬১"
+        "as": "1961"
       },
       {
         "en": "1967",
-        "as": "১৯৬৭"
+        "as": "1967"
       },
       {
         "en": "1863",
-        "as": "১৮৬৩"
+        "as": "1863"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "the World Food Programme was founded in 1961. The founding year is standard in exam lists.",
-      "as": "বিশ্ব খাদ্য কাৰ্যসূচী ১৯৬১ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "বিশ্ব খাদ্য কাৰ্যসূচী 1961 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -25931,25 +25931,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1944",
-        "as": "১৯৪৪"
+        "as": "1944"
       },
       {
         "en": "1985",
-        "as": "১৯৮৫"
+        "as": "1985"
       },
       {
         "en": "1961",
-        "as": "১৯৬১"
+        "as": "1961"
       },
       {
         "en": "1948",
-        "as": "১৯৪৮"
+        "as": "1948"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "the International Maritime Organization was founded in 1948. Its charter dates from that year.",
-      "as": "আন্তৰ্জাতিক সাগৰীয় সংস্থা ১৯৪৮ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "আন্তৰ্জাতিক সাগৰীয় সংস্থা 1948 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -25962,25 +25962,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1944",
-        "as": "১৯৪৪"
+        "as": "1944"
       },
       {
         "en": "2002",
-        "as": "২০০২"
+        "as": "2002"
       },
       {
         "en": "1971",
-        "as": "১৯৭১"
+        "as": "1971"
       },
       {
         "en": "1966",
-        "as": "১৯৬৬"
+        "as": "1966"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "the Asian Development Bank was founded in 1966. Member states signed up that year.",
-      "as": "এছিয়ান উন্নয়ন বেংক ১৯৬৬ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "এছিয়ান উন্নয়ন বেংক 1966 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -25993,25 +25993,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1995",
-        "as": "১৯৯৫"
+        "as": "1995"
       },
       {
         "en": "1960",
-        "as": "১৯৬০"
+        "as": "1960"
       },
       {
         "en": "1894",
-        "as": "১৮৯৪"
+        "as": "1894"
       },
       {
         "en": "1961",
-        "as": "১৯৬১"
+        "as": "1961"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "the Organisation for Economic Co-operation and Development was founded in 1961. The founding year is standard in exam lists.",
-      "as": "অৰ্থনৈতিক সহযোগিতা আৰু উন্নয়ন সংস্থা ১৯৬১ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "অৰ্থনৈতিক সহযোগিতা আৰু উন্নয়ন সংস্থা 1961 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -27977,25 +27977,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "27",
-        "as": "২৭"
+        "as": "27"
       },
       {
         "en": "193",
-        "as": "১৯৩"
+        "as": "193"
       },
       {
         "en": "8",
-        "as": "৮"
+        "as": "8"
       },
       {
         "en": "10",
-        "as": "১০"
+        "as": "10"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "the United Nations has 193 member countries. The figure is the current membership.",
-      "as": "ৰাষ্ট্ৰসংঘ ৰ সদস্য দেশৰ সংখ্যা ১৯৩।"
+      "as": "ৰাষ্ট্ৰসংঘ ৰ সদস্য দেশৰ সংখ্যা 193।"
     }
   },
   {
@@ -28008,25 +28008,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "8",
-        "as": "৮"
+        "as": "8"
       },
       {
         "en": "10",
-        "as": "১০"
+        "as": "10"
       },
       {
         "en": "27",
-        "as": "২৭"
+        "as": "27"
       },
       {
         "en": "7",
-        "as": "৭"
+        "as": "7"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "the European Union has 27 member countries. New members join only by agreement.",
-      "as": "ইউৰোপীয় সংঘ ৰ সদস্য দেশৰ সংখ্যা ২৭।"
+      "as": "ইউৰোপীয় সংঘ ৰ সদস্য দেশৰ সংখ্যা 27।"
     }
   },
   {
@@ -28039,25 +28039,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "10",
-        "as": "১০"
+        "as": "10"
       },
       {
         "en": "8",
-        "as": "৮"
+        "as": "8"
       },
       {
         "en": "7",
-        "as": "৭"
+        "as": "7"
       },
       {
         "en": "32",
-        "as": "৩২"
+        "as": "32"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "SAARC has 8 member countries. This count is used in exam tables.",
-      "as": "ছাৰ্ক ৰ সদস্য দেশৰ সংখ্যা ৮।"
+      "as": "ছাৰ্ক ৰ সদস্য দেশৰ সংখ্যা 8।"
     }
   },
   {
@@ -28070,25 +28070,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "7",
-        "as": "৭"
+        "as": "7"
       },
       {
         "en": "32",
-        "as": "৩২"
+        "as": "32"
       },
       {
         "en": "10",
-        "as": "১০"
+        "as": "10"
       },
       {
         "en": "193",
-        "as": "১৯৩"
+        "as": "193"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "ASEAN has 10 member countries. The figure is the current membership.",
-      "as": "আছিয়ান ৰ সদস্য দেশৰ সংখ্যা ১০।"
+      "as": "আছিয়ান ৰ সদস্য দেশৰ সংখ্যা 10।"
     }
   },
   {
@@ -28101,25 +28101,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "32",
-        "as": "৩২"
+        "as": "32"
       },
       {
         "en": "7",
-        "as": "৭"
+        "as": "7"
       },
       {
         "en": "193",
-        "as": "১৯৩"
+        "as": "193"
       },
       {
         "en": "27",
-        "as": "২৭"
+        "as": "27"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "the Group of Seven has 7 member countries. New members join only by agreement.",
-      "as": "সাত ৰাষ্ট্ৰৰ গোট ৰ সদস্য দেশৰ সংখ্যা ৭।"
+      "as": "সাত ৰাষ্ট্ৰৰ গোট ৰ সদস্য দেশৰ সংখ্যা 7।"
     }
   },
   {
@@ -28132,25 +28132,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "193",
-        "as": "১৯৩"
+        "as": "193"
       },
       {
         "en": "27",
-        "as": "২৭"
+        "as": "27"
       },
       {
         "en": "8",
-        "as": "৮"
+        "as": "8"
       },
       {
         "en": "32",
-        "as": "৩২"
+        "as": "32"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "NATO has 32 member countries. This count is used in exam tables.",
-      "as": "নেটো ৰ সদস্য দেশৰ সংখ্যা ৩২।"
+      "as": "নেটো ৰ সদস্য দেশৰ সংখ্যা 32।"
     }
   },
   {
@@ -28752,25 +28752,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1978",
-        "as": "১৯৭৮"
+        "as": "1978"
       },
       {
         "en": "1950",
-        "as": "১৯৫০"
+        "as": "1950"
       },
       {
         "en": "1974",
-        "as": "১৯৭৪"
+        "as": "1974"
       },
       {
         "en": "1951",
-        "as": "১৯৫১"
+        "as": "1951"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "the World Meteorological Organization was founded in 1950. The date comes from its founding charter.",
-      "as": "বিশ্ব বতৰাবিজ্ঞান সংস্থা ১৯৫০ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "বিশ্ব বতৰাবিজ্ঞান সংস্থা 1950 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -28783,25 +28783,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1952",
-        "as": "১৯৫২"
+        "as": "1952"
       },
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       },
       {
         "en": "1951",
-        "as": "১৯৫১"
+        "as": "1951"
       },
       {
         "en": "1964",
-        "as": "১৯৬৪"
+        "as": "1964"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "the International Organization for Migration was founded in 1951. Its first meeting was held that year.",
-      "as": "আন্তৰ্জাতিক প্ৰবজন সংস্থা ১৯৫১ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "আন্তৰ্জাতিক প্ৰবজন সংস্থা 1951 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -28814,25 +28814,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1964",
-        "as": "১৯৬৪"
+        "as": "1964"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1993",
-        "as": "১৯৯৩"
+        "as": "1993"
       },
       {
         "en": "1966",
-        "as": "১৯৬৬"
+        "as": "1966"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "UNCTAD was founded in 1964. This year marks its official start.",
-      "as": "আংকটাড ১৯৬৪ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "আংকটাড 1964 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -28845,25 +28845,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1966",
-        "as": "১৯৬৬"
+        "as": "1966"
       },
       {
         "en": "1950",
-        "as": "১৯৫০"
+        "as": "1950"
       },
       {
         "en": "1978",
-        "as": "১৯৭৮"
+        "as": "1978"
       },
       {
         "en": "1974",
-        "as": "১৯৭৪"
+        "as": "1974"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "the United Nations Industrial Development Organization was founded in 1966. The date comes from its founding charter.",
-      "as": "ৰাষ্ট্ৰসংঘ শিল্প উন্নয়ন সংস্থা ১৯৬৬ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "ৰাষ্ট্ৰসংঘ শিল্প উন্নয়ন সংস্থা 1966 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -28876,25 +28876,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1951",
-        "as": "১৯৫১"
+        "as": "1951"
       },
       {
         "en": "1952",
-        "as": "১৯৫২"
+        "as": "1952"
       },
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       },
       {
         "en": "1974",
-        "as": "১৯৭৪"
+        "as": "1974"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "the International Energy Agency was founded in 1974. Its first meeting was held that year.",
-      "as": "আন্তৰ্জাতিক শক্তি সংস্থা ১৯৭৪ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "আন্তৰ্জাতিক শক্তি সংস্থা 1974 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -28907,25 +28907,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1964",
-        "as": "১৯৬৪"
+        "as": "1964"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1993",
-        "as": "১৯৯৩"
+        "as": "1993"
       },
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "the World Tourism Organization was founded in 1975. This year marks its official start.",
-      "as": "বিশ্ব পৰ্যটন সংস্থা ১৯৭৫ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "বিশ্ব পৰ্যটন সংস্থা 1975 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -28938,25 +28938,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1993",
-        "as": "১৯৯৩"
+        "as": "1993"
       },
       {
         "en": "1966",
-        "as": "১৯৬৬"
+        "as": "1966"
       },
       {
         "en": "1950",
-        "as": "১৯৫০"
+        "as": "1950"
       },
       {
         "en": "1978",
-        "as": "১৯৭৮"
+        "as": "1978"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Transparency International was founded in 1993. The date comes from its founding charter.",
-      "as": "ট্ৰান্সপেৰেন্সি ইণ্টাৰনেশ্যনেল ১৯৯৩ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "ট্ৰান্সপেৰেন্সি ইণ্টাৰনেশ্যনেল 1993 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -28969,25 +28969,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1974",
-        "as": "১৯৭৪"
+        "as": "1974"
       },
       {
         "en": "1978",
-        "as": "১৯৭৮"
+        "as": "1978"
       },
       {
         "en": "1951",
-        "as": "১৯৫১"
+        "as": "1951"
       },
       {
         "en": "1952",
-        "as": "১৯৫২"
+        "as": "1952"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Human Rights Watch was founded in 1978. Its first meeting was held that year.",
-      "as": "হিউমেন ৰাইটছ ৱাচ ১৯৭৮ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "হিউমেন ৰাইটছ ৱাচ 1978 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -29000,25 +29000,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       },
       {
         "en": "1964",
-        "as": "১৯৬৪"
+        "as": "1964"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1952",
-        "as": "১৯৫২"
+        "as": "1952"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "the World Customs Organization was founded in 1952. This year marks its official start.",
-      "as": "বিশ্ব সীমা শুল্ক সংস্থা ১৯৫২ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "বিশ্ব সীমা শুল্ক সংস্থা 1952 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {
@@ -29031,25 +29031,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1993",
-        "as": "১৯৯৩"
+        "as": "1993"
       },
       {
         "en": "1966",
-        "as": "১৯৬৬"
+        "as": "1966"
       },
       {
         "en": "1950",
-        "as": "১৯৫০"
+        "as": "1950"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "the International Air Transport Association was founded in 1945. The date comes from its founding charter.",
-      "as": "আন্তৰ্জাতিক বিমান পৰিবহণ সংস্থা ১৯৪৫ চনত প্ৰতিষ্ঠা হৈছিল।"
+      "as": "আন্তৰ্জাতিক বিমান পৰিবহণ সংস্থা 1945 চনত প্ৰতিষ্ঠা হৈছিল।"
     }
   },
   {

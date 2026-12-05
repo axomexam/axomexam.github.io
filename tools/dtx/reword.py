@@ -492,10 +492,10 @@ REWORD = {
          "A, B ৰ পিতৃ আৰু B, C ৰ ভগ্নী। C ৰ সৈতে A ৰ সম্পৰ্ক কি?"),
     "How many times do the hands of a clock coincide in 12 hours?":
         ("In a period of 12 hours, how many times do the two hands of a clock overlap?",
-         "১২ ঘণ্টাৰ কালছোৱাত ঘড়ীৰ দুটা কাঁটা কিমানবাৰ ওপৰা-উপৰি হয়?"),
+         "12 ঘণ্টাৰ কালছোৱাত ঘড়ীৰ দুটা কাঁটা কিমানবাৰ ওপৰা-উপৰি হয়?"),
     "What is the angle between the hands of a clock at 3 o'clock?":
         ("At exactly 3 o'clock, what is the angle between the two hands of a clock?",
-         "ঠিক ৩ বজাত ঘড়ীৰ দুটা কাঁটাৰ মাজৰ কোণ কিমান?"),
+         "ঠিক 3 বজাত ঘড়ীৰ দুটা কাঁটাৰ মাজৰ কোণ কিমান?"),
 }
 
 

@@ -76,7 +76,7 @@ for w in WORDS[:8]:
         f"এটা সংকেতত প্ৰথম আখৰ এটা, দ্বিতীয় দুটা, তৃতীয় তিনিটা পদ আগবঢ়োৱা হয়। সেই সংকেতত {w} কেনেকৈ লিখা হয়?",
         alt(w), [shift(w, 1), shift(w, 2), shift(w, 3)],
         f"The shifts are +1, +2, +3, ...: {w} → {alt(w)}.",
-        f"স্থানান্তৰ +১, +২, +৩, ...: {w} → {alt(w)}।")
+        f"স্থানান্তৰ +1, +2, +3, ...: {w} → {alt(w)}।")
 
 # 6. position-number coding
 for w in ["CAT", "DOG", "SUN", "PEN", "FISH", "BIRD", "ROSE", "STAR"]:

@@ -25004,7 +25004,7 @@ module.exports = {
    "id": "fill-in-the-blanks-011",
    "q": {
     "en": "Fill in the blank: He has lived here ___ 2015.",
-    "as": "তেওঁ ২০১৫ চনৰপৰা ইয়াত থাকে।"
+    "as": "তেওঁ 2015 চনৰপৰা ইয়াত থাকে।"
    },
    "options": [
     {
@@ -27164,7 +27164,7 @@ module.exports = {
    "id": "fill-in-the-blanks-083",
    "q": {
     "en": "Fill in the blank: Water ___ at 100 degrees Celsius.",
-    "as": "পানী ১০০ ডিগ্ৰী চেলছিয়াছত উতলি যায়।"
+    "as": "পানী 100 ডিগ্ৰী চেলছিয়াছত উতলি যায়।"
    },
    "options": [
     {
@@ -30284,7 +30284,7 @@ module.exports = {
    "id": "fill-in-the-blanks-187",
    "q": {
     "en": "Fill in the blank: The meeting is ___ 5 p.m.",
-    "as": "সভাখন আবেলি ৫ বজাত।"
+    "as": "সভাখন আবেলি 5 বজাত।"
    },
    "options": [
     {
@@ -30314,7 +30314,7 @@ module.exports = {
    "id": "fill-in-the-blanks-188",
    "q": {
     "en": "Complete the sentence: He was born ___ 1995.",
-    "as": "তেওঁ ১৯৯৫ চনত জন্মগ্ৰহণ কৰিছিল।"
+    "as": "তেওঁ 1995 চনত জন্মগ্ৰহণ কৰিছিল।"
    },
    "options": [
     {
@@ -61561,7 +61561,7 @@ module.exports = {
     },
     {
      "en": "1990",
-     "as": "১৯৯০"
+     "as": "1990"
     },
     {
      "en": "in",
@@ -61591,7 +61591,7 @@ module.exports = {
     },
     {
      "en": "5 o'clock",
-     "as": "৫ বজা"
+     "as": "5 বজা"
     },
     {
      "en": "at",
@@ -61771,7 +61771,7 @@ module.exports = {
     },
     {
      "en": "2010",
-     "as": "২০১০"
+     "as": "2010"
     },
     {
      "en": "since",
@@ -66811,25 +66811,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'The sun rises in the east every morning.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The sun rises in the east every morning.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The sun rises in the east every morning.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -66841,25 +66841,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'My father goes to office by bus.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'My father goes to office by bus.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'My father goes to office by bus.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -66871,25 +66871,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'She is writing a letter to her friend.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She is writing a letter to her friend.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She is writing a letter to her friend.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -66901,25 +66901,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The children are playing football in the ground.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The children are playing football in the ground.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The children are playing football in the ground.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -66931,25 +66931,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'He has been living in Guwahati for ten years.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He has been living in Guwahati for ten years.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He has been living in Guwahati for ten years.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -66961,25 +66961,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'I met my old friend at the market.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'I met my old friend at the market.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'I met my old friend at the market.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -66991,25 +66991,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'The teacher explained the lesson very clearly.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The teacher explained the lesson very clearly.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The teacher explained the lesson very clearly.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -67021,25 +67021,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'We should respect our parents and teachers.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'We should respect our parents and teachers.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'We should respect our parents and teachers.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -67051,25 +67051,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The train arrived at the station on time.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The train arrived at the station on time.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The train arrived at the station on time.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -67081,25 +67081,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'She bought a beautiful dress yesterday.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She bought a beautiful dress yesterday.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She bought a beautiful dress yesterday.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -67111,25 +67111,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'Birds fly in the sky during the day.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'Birds fly in the sky during the day.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'Birds fly in the sky during the day.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -67141,25 +67141,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The farmer works hard in the field every day.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The farmer works hard in the field every day.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The farmer works hard in the field every day.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -67171,25 +67171,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'My mother cooks delicious food for the family.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'My mother cooks delicious food for the family.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'My mother cooks delicious food for the family.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -67201,25 +67201,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'He is afraid of dogs since childhood.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He is afraid of dogs since childhood.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He is afraid of dogs since childhood.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -67231,25 +67231,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The book which I read was very interesting.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The book which I read was very interesting.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The book which I read was very interesting.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -67261,25 +67261,25 @@ module.exports = {
    "options": [
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'Students must obey the rules of the school.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'Students must obey the rules of the school.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'Students must obey the rules of the school.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -67291,25 +67291,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The river flows through the valley quietly.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The river flows through the valley quietly.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The river flows through the valley quietly.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -67321,25 +67321,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'She sings very sweetly in the morning.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She sings very sweetly in the morning.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She sings very sweetly in the morning.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -67351,25 +67351,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'We went to the zoo last Sunday.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'We went to the zoo last Sunday.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'We went to the zoo last Sunday.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -67381,25 +67381,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'The doctor advised him to take rest for a week.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The doctor advised him to take rest for a week.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The doctor advised him to take rest for a week.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -67411,25 +67411,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'He did not come to school because he was ill.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He did not come to school because he was ill.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He did not come to school because he was ill.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -67441,25 +67441,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'The boy climbed the tall tree quickly.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The boy climbed the tall tree quickly.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The boy climbed the tall tree quickly.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -67471,25 +67471,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'I have finished my homework already.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'I have finished my homework already.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'I have finished my homework already.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -67501,25 +67501,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The police caught the thief last night.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The police caught the thief last night.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The police caught the thief last night.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -67531,25 +67531,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'She wants to become a doctor.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She wants to become a doctor.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She wants to become a doctor.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -67561,25 +67561,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The flowers bloom in spring beautifully.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The flowers bloom in spring beautifully.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The flowers bloom in spring beautifully.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -67591,25 +67591,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'He gave me a valuable gift on my birthday.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He gave me a valuable gift on my birthday.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He gave me a valuable gift on my birthday.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -67621,25 +67621,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'The students were listening to the teacher attentively.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The students were listening to the teacher attentively.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The students were listening to the teacher attentively.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -67651,25 +67651,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'My sister is learning to play the guitar.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'My sister is learning to play the guitar.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'My sister is learning to play the guitar.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -67681,25 +67681,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The old man walked slowly along the road.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The old man walked slowly along the road.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The old man walked slowly along the road.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -67711,25 +67711,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'We should plant more trees to save the earth.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'We should plant more trees to save the earth.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'We should plant more trees to save the earth.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -67741,25 +67741,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The kite flew high in the sky.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The kite flew high in the sky.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The kite flew high in the sky.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -67771,25 +67771,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'He promised to help me with my work.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He promised to help me with my work.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He promised to help me with my work.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -67801,25 +67801,25 @@ module.exports = {
    "options": [
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The teacher asked the students a question.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The teacher asked the students a question.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The teacher asked the students a question.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -67831,25 +67831,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'She was reading a novel in her room.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She was reading a novel in her room.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She was reading a novel in her room.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -67861,25 +67861,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'The bus stopped at the corner suddenly.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The bus stopped at the corner suddenly.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The bus stopped at the corner suddenly.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -67891,25 +67891,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'Children love to play in the rain.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'Children love to play in the rain.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'Children love to play in the rain.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -67921,25 +67921,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The hunter aimed at the bird carefully.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The hunter aimed at the bird carefully.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The hunter aimed at the bird carefully.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -67951,25 +67951,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'He apologised for his mistake to the teacher.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He apologised for his mistake to the teacher.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He apologised for his mistake to the teacher.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -67981,25 +67981,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The moon shines brightly at night.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The moon shines brightly at night.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The moon shines brightly at night.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -68011,25 +68011,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'We must not waste our time.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'We must not waste our time.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'We must not waste our time.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -68041,25 +68041,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The gardener waters the plants every morning.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The gardener waters the plants every morning.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The gardener waters the plants every morning.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -68071,25 +68071,25 @@ module.exports = {
    "options": [
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'She has gone to Delhi for a meeting.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She has gone to Delhi for a meeting.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She has gone to Delhi for a meeting.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -68101,25 +68101,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The dog barked at the stranger loudly.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The dog barked at the stranger loudly.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The dog barked at the stranger loudly.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -68131,25 +68131,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'He is known for his honesty in the village.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He is known for his honesty in the village.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He is known for his honesty in the village.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -68161,25 +68161,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The children returned from school in the evening.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The children returned from school in the evening.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The children returned from school in the evening.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -68191,25 +68191,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'My uncle lives in a village near the river.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'My uncle lives in a village near the river.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'My uncle lives in a village near the river.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -68221,25 +68221,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'The rain stopped in the afternoon suddenly.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The rain stopped in the afternoon suddenly.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The rain stopped in the afternoon suddenly.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -68251,25 +68251,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'She prepared the food for the guests.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She prepared the food for the guests.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She prepared the food for the guests.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -68281,25 +68281,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The bird built a nest in the tree.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The bird built a nest in the tree.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The bird built a nest in the tree.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -68311,25 +68311,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'He failed in the examination because of carelessness.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He failed in the examination because of carelessness.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He failed in the examination because of carelessness.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -68341,25 +68341,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'The teacher gave us a lot of homework.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The teacher gave us a lot of homework.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The teacher gave us a lot of homework.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -68371,25 +68371,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'We reached the station before the train.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'We reached the station before the train.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'We reached the station before the train.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -68401,25 +68401,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'She thanked me for my help warmly.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She thanked me for my help warmly.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She thanked me for my help warmly.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -68431,25 +68431,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'The farmer sold his crops in the market.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The farmer sold his crops in the market.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The farmer sold his crops in the market.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -68461,25 +68461,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'He was punished for his mistake by the teacher.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He was punished for his mistake by the teacher.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He was punished for his mistake by the teacher.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -68491,25 +68491,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The cat drank the milk from the saucer.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The cat drank the milk from the saucer.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The cat drank the milk from the saucer.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -68521,25 +68521,25 @@ module.exports = {
    "options": [
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'My friend invited me to his house for dinner.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'My friend invited me to his house for dinner.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'My friend invited me to his house for dinner.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -68551,25 +68551,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'The boy broke the window with a stone.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The boy broke the window with a stone.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The boy broke the window with a stone.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -68581,25 +68581,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'She wrote a letter to her mother.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She wrote a letter to her mother.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She wrote a letter to her mother.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -68611,25 +68611,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'The train left the platform at five o'clock.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The train left the platform at five o'clock.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The train left the platform at five o'clock.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -68641,25 +68641,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'We enjoyed the film very much.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'We enjoyed the film very much.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'We enjoyed the film very much.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -68671,25 +68671,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'He learns English from a teacher.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He learns English from a teacher.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He learns English from a teacher.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -68701,25 +68701,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The sun sets in the west in the evening.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The sun sets in the west in the evening.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The sun sets in the west in the evening.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -68731,25 +68731,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The porter carried my luggage to the platform.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The porter carried my luggage to the platform.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The porter carried my luggage to the platform.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -68761,25 +68761,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'She lost her purse in the market.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She lost her purse in the market.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She lost her purse in the market.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -68791,25 +68791,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'The children sang a song together.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The children sang a song together.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The children sang a song together.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -68821,25 +68821,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'He borrowed a book from the library.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He borrowed a book from the library.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He borrowed a book from the library.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -68851,25 +68851,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'The teacher wrote on the blackboard with chalk.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The teacher wrote on the blackboard with chalk.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The teacher wrote on the blackboard with chalk.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -68881,25 +68881,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'We should help the poor and needy.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'We should help the poor and needy.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'We should help the poor and needy.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -68911,25 +68911,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The monkey climbed the tree quickly.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The monkey climbed the tree quickly.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The monkey climbed the tree quickly.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -68941,25 +68941,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'She is cooking rice in the kitchen.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She is cooking rice in the kitchen.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She is cooking rice in the kitchen.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -68971,25 +68971,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'The farmer ploughs the field before sowing.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The farmer ploughs the field before sowing.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The farmer ploughs the field before sowing.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -69001,25 +69001,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'He sent a telegram to his brother.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He sent a telegram to his brother.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He sent a telegram to his brother.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -69031,25 +69031,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'The doctor examined the patient carefully.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The doctor examined the patient carefully.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The doctor examined the patient carefully.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -69061,25 +69061,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'My father reads the newspaper every morning.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'My father reads the newspaper every morning.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'My father reads the newspaper every morning.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -69091,25 +69091,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'The girl danced gracefully on the stage.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The girl danced gracefully on the stage.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The girl danced gracefully on the stage.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -69121,25 +69121,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'We visited the museum yesterday.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'We visited the museum yesterday.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'We visited the museum yesterday.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -69151,25 +69151,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The soldier fought bravely in the war.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The soldier fought bravely in the war.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The soldier fought bravely in the war.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -69181,25 +69181,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'She kept the books on the shelf.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She kept the books on the shelf.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She kept the books on the shelf.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -69211,25 +69211,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The river was flooded after heavy rain last week.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The river was flooded after heavy rain last week.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The river was flooded after heavy rain last week.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -69241,25 +69241,25 @@ module.exports = {
    "options": [
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'He joined the army at the age of eighteen.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He joined the army at the age of eighteen.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He joined the army at the age of eighteen.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -69271,25 +69271,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'The teacher praised the boy for his honesty.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The teacher praised the boy for his honesty.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The teacher praised the boy for his honesty.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -69301,25 +69301,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'We must protect our environment from pollution.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'We must protect our environment from pollution.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'We must protect our environment from pollution.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -69331,25 +69331,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'The kite was flying high above the buildings.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The kite was flying high above the buildings.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The kite was flying high above the buildings.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -69361,25 +69361,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'She had finished her work before the bell rang.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She had finished her work before the bell rang.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She had finished her work before the bell rang.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -69391,25 +69391,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The old woman was sitting near the fire quietly.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The old woman was sitting near the fire quietly.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The old woman was sitting near the fire quietly.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -69421,25 +69421,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'He told me an interesting story last night.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He told me an interesting story last night.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He told me an interesting story last night.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -69451,25 +69451,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The children were excited about the picnic very much.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The children were excited about the picnic very much.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The children were excited about the picnic very much.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -69481,25 +69481,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'My brother works in a bank in Guwahati.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'My brother works in a bank in Guwahati.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'My brother works in a bank in Guwahati.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -69511,25 +69511,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'The snake crawled into the hole slowly.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The snake crawled into the hole slowly.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The snake crawled into the hole slowly.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -69541,25 +69541,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'She gave the beggar some money.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She gave the beggar some money.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She gave the beggar some money.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -69571,25 +69571,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The plane took off from the airport at noon.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The plane took off from the airport at noon.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The plane took off from the airport at noon.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -69601,25 +69601,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'We planted saplings in the school garden.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'We planted saplings in the school garden.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'We planted saplings in the school garden.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -69631,25 +69631,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'He is very good at mathematics and science.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He is very good at mathematics and science.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He is very good at mathematics and science.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -69661,25 +69661,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The baby cried for milk loudly.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The baby cried for milk loudly.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The baby cried for milk loudly.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -69691,25 +69691,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'She received a letter from her friend.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She received a letter from her friend.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She received a letter from her friend.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -69721,25 +69721,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The teacher told the students to be quiet in the class.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The teacher told the students to be quiet in the class.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The teacher told the students to be quiet in the class.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -69751,25 +69751,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'The hunter killed two birds with one arrow.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The hunter killed two birds with one arrow.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The hunter killed two birds with one arrow.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -69781,25 +69781,25 @@ module.exports = {
    "options": [
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'We should always speak the truth without fear.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'We should always speak the truth without fear.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'We should always speak the truth without fear.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -69811,25 +69811,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The village is situated near the river on the hill.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The village is situated near the river on the hill.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The village is situated near the river on the hill.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -69841,25 +69841,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'He was awarded a prize for his bravery.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He was awarded a prize for his bravery.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He was awarded a prize for his bravery.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -69871,25 +69871,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'The students are preparing for the examination seriously.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The students are preparing for the examination seriously.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The students are preparing for the examination seriously.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -69901,25 +69901,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'My grandfather tells us stories at night.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'My grandfather tells us stories at night.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'My grandfather tells us stories at night.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -69931,25 +69931,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The fire destroyed many houses in the village.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The fire destroyed many houses in the village.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The fire destroyed many houses in the village.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -69961,25 +69961,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'She is interested in classical music very much.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She is interested in classical music very much.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She is interested in classical music very much.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -69991,25 +69991,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The train was delayed by two hours due to fog.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The train was delayed by two hours due to fog.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The train was delayed by two hours due to fog.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -70021,25 +70021,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'He planted a mango tree in the garden.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He planted a mango tree in the garden.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He planted a mango tree in the garden.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -70051,25 +70051,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'The children were playing hide and seek in the yard.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The children were playing hide and seek in the yard.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The children were playing hide and seek in the yard.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -70081,25 +70081,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'We must follow traffic rules on the road.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'We must follow traffic rules on the road.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'We must follow traffic rules on the road.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -70111,25 +70111,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'The gardener cut the overgrown grass yesterday.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The gardener cut the overgrown grass yesterday.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The gardener cut the overgrown grass yesterday.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -70141,25 +70141,25 @@ module.exports = {
    "options": [
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'She answered all the questions correctly.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She answered all the questions correctly.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She answered all the questions correctly.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -70171,25 +70171,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'The leader addressed the gathering in the evening.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The leader addressed the gathering in the evening.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The leader addressed the gathering in the evening.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -70201,25 +70201,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'He gave up smoking last year.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He gave up smoking last year.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He gave up smoking last year.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -70231,25 +70231,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'The fisherman cast his net into the river.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The fisherman cast his net into the river.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The fisherman cast his net into the river.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -70261,25 +70261,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'We celebrated Independence Day at school.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'We celebrated Independence Day at school.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'We celebrated Independence Day at school.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -70291,55 +70291,55 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The driver stopped the car near the gate.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The driver stopped the car near the gate.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The driver stopped the car near the gate.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
    "id": "sentence-rearrangement-118",
    "q": {
     "en": "Arrange the parts to form a meaningful sentence: (1) has been working (2) in this office (3) since 2015 (4) She.",
-    "as": "অৰ্থপূৰ্ণ বাক্য গঠন কৰিবলৈ অংশবোৰ সজাওক: (1) কাম কৰি আছে (2) এই কাৰ্যালয়ত (3) ২০১৫ চনৰপৰা (4) তাই।"
+    "as": "অৰ্থপূৰ্ণ বাক্য গঠন কৰিবলৈ অংশবোৰ সজাওক: (1) কাম কৰি আছে (2) এই কাৰ্যালয়ত (3) 2015 চনৰপৰা (4) তাই।"
    },
    "options": [
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'She has been working in this office since 2015.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She has been working in this office since 2015.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She has been working in this office since 2015.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -70351,25 +70351,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The bees collect nectar from the flowers.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The bees collect nectar from the flowers.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The bees collect nectar from the flowers.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -70381,25 +70381,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'He is looking for a job in the city.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He is looking for a job in the city.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He is looking for a job in the city.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -70411,25 +70411,25 @@ module.exports = {
    "options": [
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The teacher corrected our answer scripts carefully.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The teacher corrected our answer scripts carefully.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The teacher corrected our answer scripts carefully.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -70441,25 +70441,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'We watched the sunset from the hilltop.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'We watched the sunset from the hilltop.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'We watched the sunset from the hilltop.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -70471,25 +70471,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'The boy was punished for telling a lie by his father.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The boy was punished for telling a lie by his father.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The boy was punished for telling a lie by his father.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -70501,25 +70501,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'She sings a melodious song in the choir.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She sings a melodious song in the choir.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She sings a melodious song in the choir.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -70531,25 +70531,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The doctor prescribed some medicines for the fever.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The doctor prescribed some medicines for the fever.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The doctor prescribed some medicines for the fever.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -70561,25 +70561,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'They built a new bridge across the river.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'They built a new bridge across the river.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'They built a new bridge across the river.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -70591,25 +70591,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'The farmer harvested the ripe paddy in autumn.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The farmer harvested the ripe paddy in autumn.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The farmer harvested the ripe paddy in autumn.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -70621,25 +70621,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'He has learnt to drive a car.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He has learnt to drive a car.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He has learnt to drive a car.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -70651,25 +70651,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The postman delivered the letters this morning.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The postman delivered the letters this morning.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The postman delivered the letters this morning.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -70681,25 +70681,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'We should keep our surroundings clean and tidy.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'We should keep our surroundings clean and tidy.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'We should keep our surroundings clean and tidy.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -70711,25 +70711,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The child was afraid of the dark at night.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The child was afraid of the dark at night.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The child was afraid of the dark at night.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -70741,25 +70741,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'She put the flowers in a vase.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She put the flowers in a vase.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She put the flowers in a vase.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -70771,25 +70771,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The train crossed the long bridge at high speed.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The train crossed the long bridge at high speed.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The train crossed the long bridge at high speed.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -70801,25 +70801,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'He forgot to bring his notebook.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He forgot to bring his notebook.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He forgot to bring his notebook.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -70831,25 +70831,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The audience clapped loudly after the performance.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The audience clapped loudly after the performance.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The audience clapped loudly after the performance.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -70861,25 +70861,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'The librarian arranged the books on the shelves.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The librarian arranged the books on the shelves.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The librarian arranged the books on the shelves.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -70891,25 +70891,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'She wore a red saree to the party.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She wore a red saree to the party.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She wore a red saree to the party.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -70921,25 +70921,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'The child broke the toy by accident.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The child broke the toy by accident.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The child broke the toy by accident.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -70951,25 +70951,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'We went for a walk in the park.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'We went for a walk in the park.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'We went for a walk in the park.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -70981,25 +70981,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The soldier guarded the border day and night.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The soldier guarded the border day and night.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The soldier guarded the border day and night.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -71011,25 +71011,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'He repaired the broken chair yesterday.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He repaired the broken chair yesterday.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He repaired the broken chair yesterday.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -71041,25 +71041,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The crowd cheered the winning team loudly.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The crowd cheered the winning team loudly.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The crowd cheered the winning team loudly.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -71071,25 +71071,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'She decorated the room with flowers.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She decorated the room with flowers.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She decorated the room with flowers.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -71101,25 +71101,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'The teacher distributed the answer sheets to the students.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The teacher distributed the answer sheets to the students.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The teacher distributed the answer sheets to the students.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -71131,25 +71131,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'We should save water for the future.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'We should save water for the future.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'We should save water for the future.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -71161,25 +71161,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The bird flew away when it saw the cat.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The bird flew away when it saw the cat.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The bird flew away when it saw the cat.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -71191,25 +71191,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'He was late for the meeting by ten minutes.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He was late for the meeting by ten minutes.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He was late for the meeting by ten minutes.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -71221,25 +71221,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'The villagers welcomed the guests warmly.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The villagers welcomed the guests warmly.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The villagers welcomed the guests warmly.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -71251,25 +71251,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'She finished her dinner quickly.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She finished her dinner quickly.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She finished her dinner quickly.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -71281,25 +71281,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The sun rose above the hills at dawn.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The sun rose above the hills at dawn.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The sun rose above the hills at dawn.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -71311,25 +71311,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'He bought a new bicycle last week.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He bought a new bicycle last week.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He bought a new bicycle last week.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -71341,25 +71341,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The children were frightened by the loud noise suddenly.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The children were frightened by the loud noise suddenly.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The children were frightened by the loud noise suddenly.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -71371,25 +71371,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'We should respect the elders of our society.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'We should respect the elders of our society.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'We should respect the elders of our society.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -71401,25 +71401,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The painter painted a beautiful picture on the wall.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The painter painted a beautiful picture on the wall.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The painter painted a beautiful picture on the wall.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -71431,25 +71431,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'He promised to return the book.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He promised to return the book.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He promised to return the book.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -71461,25 +71461,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The farmer kept the cattle in the shed.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The farmer kept the cattle in the shed.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The farmer kept the cattle in the shed.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -71491,25 +71491,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'She watered the plants in the garden.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She watered the plants in the garden.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She watered the plants in the garden.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -71521,25 +71521,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The train was crowded with passengers in the morning.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The train was crowded with passengers in the morning.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The train was crowded with passengers in the morning.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -71551,25 +71551,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'He studied hard and passed the examination.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He studied hard and passed the examination.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He studied hard and passed the examination.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -71581,25 +71581,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'The wind blew the leaves off the tree.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The wind blew the leaves off the tree.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The wind blew the leaves off the tree.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -71611,25 +71611,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'We must not break the traffic rules.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'We must not break the traffic rules.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'We must not break the traffic rules.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -71641,25 +71641,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'The waiter brought us the menu.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The waiter brought us the menu.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The waiter brought us the menu.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -71671,25 +71671,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'She lent me her notes for the test.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She lent me her notes for the test.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She lent me her notes for the test.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -71701,25 +71701,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'The dog ran after the cat across the yard.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The dog ran after the cat across the yard.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The dog ran after the cat across the yard.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -71731,25 +71731,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'He planted a sapling in the yard.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He planted a sapling in the yard.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He planted a sapling in the yard.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -71761,25 +71761,25 @@ module.exports = {
    "options": [
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The students discussed the topic in groups.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The students discussed the topic in groups.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The students discussed the topic in groups.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -71791,25 +71791,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'We should protect wild animals from extinction.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'We should protect wild animals from extinction.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'We should protect wild animals from extinction.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -71821,25 +71821,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'The old man told us a story about his village.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The old man told us a story about his village.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The old man told us a story about his village.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -71851,25 +71851,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'She washes her clothes every Sunday.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She washes her clothes every Sunday.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She washes her clothes every Sunday.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -71881,25 +71881,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'The postman brings us letters every morning.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The postman brings us letters every morning.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The postman brings us letters every morning.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -71911,25 +71911,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'He took his medicine after lunch.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He took his medicine after lunch.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He took his medicine after lunch.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -71941,25 +71941,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The plane landed safely at the airport.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The plane landed safely at the airport.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The plane landed safely at the airport.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -71971,25 +71971,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'We were surprised by the news very much.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'We were surprised by the news very much.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'We were surprised by the news very much.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -72001,25 +72001,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The teacher advised us to work hard for the exam.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The teacher advised us to work hard for the exam.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The teacher advised us to work hard for the exam.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -72031,25 +72031,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'She invited all her friends to the wedding.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She invited all her friends to the wedding.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She invited all her friends to the wedding.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -72061,25 +72061,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The river flows quietly through the plain.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The river flows quietly through the plain.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The river flows quietly through the plain.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -72091,25 +72091,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'He was scolded by his mother for being late.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He was scolded by his mother for being late.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He was scolded by his mother for being late.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -72121,25 +72121,25 @@ module.exports = {
    "options": [
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The cat was sleeping on the mat peacefully.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The cat was sleeping on the mat peacefully.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The cat was sleeping on the mat peacefully.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -72151,25 +72151,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'We planted trees along the road.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'We planted trees along the road.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'We planted trees along the road.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -72181,25 +72181,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The farmer irrigated the field in the evening.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The farmer irrigated the field in the evening.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The farmer irrigated the field in the evening.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -72211,25 +72211,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'She took a photograph of the monument.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She took a photograph of the monument.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She took a photograph of the monument.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -72241,25 +72241,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'The train halted at the small station briefly.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The train halted at the small station briefly.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The train halted at the small station briefly.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -72271,25 +72271,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'He won the first prize in the competition.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He won the first prize in the competition.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He won the first prize in the competition.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -72301,25 +72301,25 @@ module.exports = {
    "options": [
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The children were playing in the park happily.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The children were playing in the park happily.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The children were playing in the park happily.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -72331,25 +72331,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'We must preserve our cultural heritage for posterity.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'We must preserve our cultural heritage for posterity.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'We must preserve our cultural heritage for posterity.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -72361,25 +72361,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The doctor saved the patient's life by his skill.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The doctor saved the patient's life by his skill.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The doctor saved the patient's life by his skill.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -72391,25 +72391,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'She bought some vegetables from the market.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She bought some vegetables from the market.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She bought some vegetables from the market.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -72421,25 +72421,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The guide showed us the museum patiently.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The guide showed us the museum patiently.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The guide showed us the museum patiently.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -72451,25 +72451,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'He was elected the captain of the team.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He was elected the captain of the team.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He was elected the captain of the team.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -72481,25 +72481,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'The sky was covered with dark clouds suddenly.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The sky was covered with dark clouds suddenly.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The sky was covered with dark clouds suddenly.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -72511,25 +72511,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'We should not waste our precious time.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'We should not waste our precious time.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'We should not waste our precious time.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -72541,25 +72541,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The gardener trimmed the hedges neatly.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The gardener trimmed the hedges neatly.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The gardener trimmed the hedges neatly.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -72571,25 +72571,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'She packed her bag for the journey.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She packed her bag for the journey.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She packed her bag for the journey.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -72601,25 +72601,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The boy climbed up the ladder carefully.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The boy climbed up the ladder carefully.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The boy climbed up the ladder carefully.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -72631,25 +72631,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'He is afraid of heights very much.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He is afraid of heights very much.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He is afraid of heights very much.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -72661,25 +72661,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'The teacher explained the sum with patience.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The teacher explained the sum with patience.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The teacher explained the sum with patience.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -72691,25 +72691,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'We visited our grandparents during the holidays.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'We visited our grandparents during the holidays.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'We visited our grandparents during the holidays.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -72721,25 +72721,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'The boat sailed down the river smoothly.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The boat sailed down the river smoothly.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The boat sailed down the river smoothly.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -72751,25 +72751,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'She wrote an essay on pollution.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She wrote an essay on pollution.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She wrote an essay on pollution.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -72781,25 +72781,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'The audience was very attentive.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The audience was very attentive.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The audience was very attentive.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -72811,25 +72811,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'He joined a music class last month.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He joined a music class last month.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He joined a music class last month.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -72841,25 +72841,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The sun shines brightly in summer.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The sun shines brightly in summer.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The sun shines brightly in summer.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -72871,25 +72871,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'We should help the flood victims generously.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'We should help the flood victims generously.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'We should help the flood victims generously.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -72901,25 +72901,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The clock struck twelve at midnight.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The clock struck twelve at midnight.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The clock struck twelve at midnight.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -72931,25 +72931,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'She ironed her uniform in the morning.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She ironed her uniform in the morning.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She ironed her uniform in the morning.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -72961,25 +72961,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The team practised hard for the match.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The team practised hard for the match.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The team practised hard for the match.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -72991,25 +72991,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'He lost his keys somewhere.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He lost his keys somewhere.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He lost his keys somewhere.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -73021,25 +73021,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'The teacher marked the attendance quickly.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The teacher marked the attendance quickly.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The teacher marked the attendance quickly.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -73051,25 +73051,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'We arranged the chairs in rows.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'We arranged the chairs in rows.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'We arranged the chairs in rows.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -73081,25 +73081,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The bird chirped sweetly in the morning.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The bird chirped sweetly in the morning.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The bird chirped sweetly in the morning.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -73111,25 +73111,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'He was happy to meet his friend.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He was happy to meet his friend.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He was happy to meet his friend.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -73141,25 +73141,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'The girl tied her hair with a ribbon.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The girl tied her hair with a ribbon.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The girl tied her hair with a ribbon.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -73171,25 +73171,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'We saw a rainbow after the rain.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'We saw a rainbow after the rain.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'We saw a rainbow after the rain.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -73201,25 +73201,25 @@ module.exports = {
    "options": [
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The shopkeeper weighed the rice carefully.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The shopkeeper weighed the rice carefully.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The shopkeeper weighed the rice carefully.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -73231,25 +73231,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'She thanked the doctor for his kindness.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She thanked the doctor for his kindness.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She thanked the doctor for his kindness.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -73261,25 +73261,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The child fell from the swing suddenly.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The child fell from the swing suddenly.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The child fell from the swing suddenly.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -73291,25 +73291,25 @@ module.exports = {
    "options": [
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'He reads the Gita every morning.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He reads the Gita every morning.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He reads the Gita every morning.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -73321,25 +73321,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The train rushed through the tunnel noisily.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The train rushed through the tunnel noisily.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The train rushed through the tunnel noisily.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -73351,25 +73351,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'We collected money for the flood relief.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'We collected money for the flood relief.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'We collected money for the flood relief.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -73381,25 +73381,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'The teacher checked our notebooks regularly.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The teacher checked our notebooks regularly.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The teacher checked our notebooks regularly.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -73411,25 +73411,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'She kept the keys in her bag.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She kept the keys in her bag.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She kept the keys in her bag.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -73441,25 +73441,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'The farmer sowed the seeds in the field.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The farmer sowed the seeds in the field.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The farmer sowed the seeds in the field.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -73471,25 +73471,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'He returned the borrowed book to the library.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He returned the borrowed book to the library.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He returned the borrowed book to the library.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -73501,25 +73501,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'The dog guarded the house at night.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The dog guarded the house at night.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The dog guarded the house at night.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -73531,25 +73531,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'We took shelter under a tree.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'We took shelter under a tree.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'We took shelter under a tree.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -73561,25 +73561,25 @@ module.exports = {
    "options": [
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The moon peeped through the clouds faintly.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The moon peeped through the clouds faintly.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The moon peeped through the clouds faintly.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -73591,25 +73591,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'She cut the cake with a knife.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She cut the cake with a knife.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She cut the cake with a knife.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -73621,25 +73621,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The boy washed his hands before eating.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The boy washed his hands before eating.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The boy washed his hands before eating.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -73651,25 +73651,25 @@ module.exports = {
    "options": [
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'He opened the window for fresh air.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He opened the window for fresh air.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He opened the window for fresh air.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -73681,25 +73681,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'The tourists photographed the temple eagerly.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The tourists photographed the temple eagerly.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The tourists photographed the temple eagerly.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -73711,25 +73711,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'We must protect the forests from fire.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'We must protect the forests from fire.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'We must protect the forests from fire.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -73741,25 +73741,25 @@ module.exports = {
    "options": [
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The postman put the letter in the box.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The postman put the letter in the box.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The postman put the letter in the box.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -73771,25 +73771,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'She locks the door every night.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She locks the door every night.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She locks the door every night.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -73801,25 +73801,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'The crowd gathered in the square noisily.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The crowd gathered in the square noisily.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The crowd gathered in the square noisily.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -73831,25 +73831,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'He apologised to his teacher sincerely.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He apologised to his teacher sincerely.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He apologised to his teacher sincerely.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -73861,25 +73861,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The girl collected flowers from the garden.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The girl collected flowers from the garden.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The girl collected flowers from the garden.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -73891,25 +73891,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'We should eat fresh vegetables every day.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'We should eat fresh vegetables every day.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'We should eat fresh vegetables every day.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -73921,25 +73921,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The old man breathed heavily after the climb.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The old man breathed heavily after the climb.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The old man breathed heavily after the climb.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -73951,25 +73951,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'She distributed sweets among the children.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She distributed sweets among the children.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She distributed sweets among the children.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -73981,25 +73981,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The train reached the destination at last.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The train reached the destination at last.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The train reached the destination at last.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -74011,25 +74011,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'He finished the race in record time.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He finished the race in record time.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He finished the race in record time.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -74041,25 +74041,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The wind howled through the night fiercely.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The wind howled through the night fiercely.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The wind howled through the night fiercely.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -74071,25 +74071,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'We enjoyed the picnic very much.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'We enjoyed the picnic very much.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'We enjoyed the picnic very much.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -74101,25 +74101,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'The teacher gave us a test today.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The teacher gave us a test today.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The teacher gave us a test today.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -74131,25 +74131,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'She bought a pair of shoes yesterday.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She bought a pair of shoes yesterday.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She bought a pair of shoes yesterday.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -74161,25 +74161,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The child laughed at the clown merrily.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The child laughed at the clown merrily.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The child laughed at the clown merrily.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -74191,25 +74191,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'He climbed the mountain with great effort.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He climbed the mountain with great effort.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He climbed the mountain with great effort.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -74221,25 +74221,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'The sun warmed the earth gently.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The sun warmed the earth gently.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The sun warmed the earth gently.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -74251,25 +74251,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'We should plant more trees in our locality.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'We should plant more trees in our locality.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'We should plant more trees in our locality.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -74281,25 +74281,25 @@ module.exports = {
    "options": [
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The servant cleaned the room thoroughly.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The servant cleaned the room thoroughly.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The servant cleaned the room thoroughly.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -74311,25 +74311,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'She found a coin on the road.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She found a coin on the road.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She found a coin on the road.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -74341,25 +74341,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'The farmer milked the cow early in the morning.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The farmer milked the cow early in the morning.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The farmer milked the cow early in the morning.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -74371,25 +74371,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'He crossed the river by boat.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He crossed the river by boat.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He crossed the river by boat.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -74401,25 +74401,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The students assembled in the hall for the function.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The students assembled in the hall for the function.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The students assembled in the hall for the function.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -74431,25 +74431,25 @@ module.exports = {
    "options": [
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The correct sentence is 'We watched a documentary about wildlife.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'We watched a documentary about wildlife.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'We watched a documentary about wildlife.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -74461,25 +74461,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The correct sentence is 'The boatman rowed the boat slowly.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The boatman rowed the boat slowly.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The boatman rowed the boat slowly.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -74491,25 +74491,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The correct sentence is 'She knitted a sweater for her brother.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'She knitted a sweater for her brother.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'She knitted a sweater for her brother.', অৰ্থাৎ 3-4-1-2।"
    }
   },
   {
@@ -74521,25 +74521,25 @@ module.exports = {
    "options": [
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The teacher taught us grammar with examples.', i.e. 2-3-4-1.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The teacher taught us grammar with examples.', অৰ্থাৎ ২-৩-৪-১।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The teacher taught us grammar with examples.', অৰ্থাৎ 2-3-4-1।"
    }
   },
   {
@@ -74551,25 +74551,25 @@ module.exports = {
    "options": [
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     },
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'He drank a glass of water quickly.', i.e. 4-1-2-3.",
-    "as": "শুদ্ধ বাক্য হ'ল 'He drank a glass of water quickly.', অৰ্থাৎ ৪-১-২-৩।"
+    "as": "শুদ্ধ বাক্য হ'ল 'He drank a glass of water quickly.', অৰ্থাৎ 4-1-2-3।"
    }
   },
   {
@@ -74581,25 +74581,25 @@ module.exports = {
    "options": [
     {
      "en": "3-4-1-2",
-     "as": "৩-৪-১-২"
+     "as": "3-4-1-2"
     },
     {
      "en": "2-3-4-1",
-     "as": "২-৩-৪-১"
+     "as": "2-3-4-1"
     },
     {
      "en": "1-2-3-4",
-     "as": "১-২-৩-৪"
+     "as": "1-2-3-4"
     },
     {
      "en": "4-1-2-3",
-     "as": "৪-১-২-৩"
+     "as": "4-1-2-3"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The correct sentence is 'The children flew kites on the roof.', i.e. 3-4-1-2.",
-    "as": "শুদ্ধ বাক্য হ'ল 'The children flew kites on the roof.', অৰ্থাৎ ৩-৪-১-২।"
+    "as": "শুদ্ধ বাক্য হ'ল 'The children flew kites on the roof.', অৰ্থাৎ 3-4-1-2।"
    }
   }
  ],

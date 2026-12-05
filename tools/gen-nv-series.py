@@ -69,13 +69,13 @@ for name in ["arrow", "flag", "tee", "star", "pentagon"]:
         seq = [f(s), f(s + 90), f(s + 180)]
         add(seq, f(s + 270), [f(s), f(s + 90), f(s + 180)],
             f"The {name} turns 90° clockwise at every step, so the next figure is the third one turned another 90°.",
-            f"{AS_NAME[name]} প্ৰতিটো পদত ৯০° ঘড়ীৰ দিশে ঘূৰে, সেয়ে পৰৱৰ্তী চিত্ৰটো তৃতীয়টোক আৰু ৯০° ঘূৰালে পোৱা যায়।",
+            f"{AS_NAME[name]} প্ৰতিটো পদত 90° ঘড়ীৰ দিশে ঘূৰে, সেয়ে পৰৱৰ্তী চিত্ৰটো তৃতীয়টোক আৰু 90° ঘূৰালে পোৱা যায়।",
             name, i)
         i += 1
         seq = [f(s), f(s - 90), f(s - 180)]
         add(seq, f(s - 270), [f(s), f(s - 90), f(s - 180)],
             f"The {name} turns 90° anticlockwise at every step, so the next figure is the third one turned another 90° anticlockwise.",
-            f"{AS_NAME[name]} প্ৰতিটো পদত ৯০° ঘড়ীৰ বিপৰীত দিশে ঘূৰে, সেয়ে পৰৱৰ্তী চিত্ৰটো তৃতীয়টোক আৰু ৯০° সেই দিশে ঘূৰালে পোৱা যায়।",
+            f"{AS_NAME[name]} প্ৰতিটো পদত 90° ঘড়ীৰ বিপৰীত দিশে ঘূৰে, সেয়ে পৰৱৰ্তী চিত্ৰটো তৃতীয়টোক আৰু 90° সেই দিশে ঘূৰালে পোৱা যায়।",
             name, i)
         i += 1
 
@@ -86,7 +86,7 @@ for name in ["star", "flag", "tee", "arrow"]:
         seq = [f(s), f(s + 45), f(s + 90)]
         add(seq, f(s + 135), [f(s), f(s + 45), f(s + 90)],
             f"The {name} turns 45° clockwise at every step, so the next figure is turned a further 45°.",
-            f"{AS_NAME[name]} প্ৰতিটো পদত ৪৫° ঘড়ীৰ দিশে ঘূৰে, সেয়ে পৰৱৰ্তী চিত্ৰটো আৰু ৪৫° ঘূৰোৱা।",
+            f"{AS_NAME[name]} প্ৰতিটো পদত 45° ঘড়ীৰ দিশে ঘূৰে, সেয়ে পৰৱৰ্তী চিত্ৰটো আৰু 45° ঘূৰোৱা।",
             name, i)
         i += 1
 
@@ -143,7 +143,7 @@ for name in ["pentagon", "hexagon"]:
         seq = [f(s), f(s + 45), f(s + 90)]
         add(seq, f(s + 135), [f(s), f(s + 45), f(s + 90)],
             f"The {name} turns 45° clockwise at every step, so the next figure is turned a further 45°.",
-            f"{AS_NAME[name]} প্ৰতিটো পদত ৪৫° ঘড়ীৰ দিশে ঘূৰে, সেয়ে পৰৱৰ্তী চিত্ৰটো আৰু ৪৫° ঘূৰোৱা।",
+            f"{AS_NAME[name]} প্ৰতিটো পদত 45° ঘড়ীৰ দিশে ঘূৰে, সেয়ে পৰৱৰ্তী চিত্ৰটো আৰু 45° ঘূৰোৱা।",
             name, i)
         i += 1
 
@@ -154,7 +154,7 @@ for name in ["star", "flag", "tee", "arrow"]:
         seq = [f(s), f(s - 45), f(s - 90)]
         add(seq, f(s - 135), [f(s), f(s - 45), f(s - 90)],
             f"The {name} turns 45° anticlockwise at every step, so the next figure is turned a further 45° anticlockwise.",
-            f"{AS_NAME[name]} প্ৰতিটো পদত ৪৫° ঘড়ীৰ বিপৰীত দিশে ঘূৰে, সেয়ে পৰৱৰ্তী চিত্ৰটো আৰু ৪৫° সেই দিশে ঘূৰোৱা।",
+            f"{AS_NAME[name]} প্ৰতিটো পদত 45° ঘড়ীৰ বিপৰীত দিশে ঘূৰে, সেয়ে পৰৱৰ্তী চিত্ৰটো আৰু 45° সেই দিশে ঘূৰোৱা।",
             name, i)
         i += 1
 

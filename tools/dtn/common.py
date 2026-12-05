@@ -7,7 +7,7 @@ import re
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OUT = os.path.join(ROOT, "data", "exam-mock-sets", "extra", "dhs-dme")
 
-AS_DIGITS = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
+AS_DIGITS = str.maketrans("0123456789", "0123456789")
 
 
 def asn(text):

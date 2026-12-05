@@ -106,7 +106,7 @@ CONT = [
 for a, b, c, d in CONT:
     v = F(a) + F(1, b + F(1, c + F(1, d)))
     add(f"Simplify: {a} + 1/({b} + 1/({c} + 1/{d}))",
-        f"সৰল কৰা: {as_num(a)} + ১/({as_num(b)} + ১/({as_num(c)} + ১/{as_num(d)}))",
+        f"সৰল কৰা: {as_num(a)} + 1/({as_num(b)} + 1/({as_num(c)} + 1/{as_num(d)}))",
         fnum(v), [fnum(v + F(1, 2)), fnum(v - F(1, 3)), fnum(1 / v), fnum(v + 1)],
         f"Working from the bottom up, the value is {fnum(v)}.",
         f"তলৰ পৰা ওপৰলৈ সৰল কৰিলে {fnum(v)} পোৱা যায়।")
@@ -127,7 +127,7 @@ REC = [(3, 4, 6), (2, 5, 10), (4, 6, 12), (5, 10, 15), (6, 8, 24),
 for a, b, c in REC:
     v = F(1, a) + F(1, b) + F(1, c)
     add(f"Simplify: 1/{a} + 1/{b} + 1/{c}",
-        f"সৰল কৰা: ১/{as_num(a)} + ১/{as_num(b)} + ১/{as_num(c)}",
+        f"সৰল কৰা: 1/{as_num(a)} + 1/{as_num(b)} + 1/{as_num(c)}",
         fnum(v), [fnum(v + F(1, 2)), fnum(v - F(1, 6)), fnum(1 / (a + b + c)), fnum(v * 2)],
         f"Taking the LCM of the denominators gives {fnum(v)}.",
         f"হৰবোৰৰ ল.সা.গু. লৈ যোগ কৰিলে {fnum(v)} পোৱা যায়।")

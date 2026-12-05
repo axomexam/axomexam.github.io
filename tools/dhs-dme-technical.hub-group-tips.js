@@ -105,7 +105,7 @@ module.exports = {
       ["Learn the Constitution by parts: fundamental rights, DPSP, the major amendments and their years.",
        "সংবিধান অংশ অনুসৰি শিকা: মৌলিক অধিকাৰ, DPSP, মুখ্য সংশোধনী আৰু তাৰ বছৰ।"],
       ["Follow the freedom movement year by year from 1857 to 1947, with one event per year.",
-       "১৮৫৭ ৰপৰা ১৯৪৭ লৈ স্বাধীনতা আন্দোলন বছৰে বছৰে শিকা, প্ৰতি বছৰে এটা ঘটনা।"],
+       "1857 ৰপৰা 1947 লৈ স্বাধীনতা আন্দোলন বছৰে বছৰে শিকা, প্ৰতি বছৰে এটা ঘটনা।"],
       ["Learn art and culture by region and period, not as a list of names.",
        "কলা-সংস্কৃতি অঞ্চল আৰু কাল অনুসৰি শিকা, নামৰ তালিকা হিচাপে নহয়।"],
     ],
@@ -215,7 +215,7 @@ module.exports = {
   "numerical-aptitude/arithmetic": {
     tips: [
       ["Learn tables to 20, squares to 30 and the fraction-percentage table. Speed comes from these.",
-       "২০ লৈকে পূৰণফল, ৩০ লৈকে বৰ্গ আৰু ভগ্নাংশ-শতাংশ তালিকা শিকা। গতি ইয়াৰপৰাই আহে।"],
+       "20 লৈকে পূৰণফল, 30 লৈকে বৰ্গ আৰু ভগ্নাংশ-শতাংশ তালিকা শিকা। গতি ইয়াৰপৰাই আহে।"],
       ["Write every formula on the rough sheet before the paper starts; do not recall under pressure.",
        "প্ৰশ্নকাকত আৰম্ভ হোৱাৰ আগতে মোটাকাগত প্ৰতিটো সূত্ৰ লিখা; চাপত মনত পেলাব নালাগে।"],
       ["Check the answer against the options by approximation before dividing exactly.",

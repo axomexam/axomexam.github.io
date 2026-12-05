@@ -9,9 +9,9 @@ def rows():
     # ---- Assam history ----
     A(R("The Koch dynasty ruler Naranarayana was crowned in which year?",
         "কোচ বংশৰ শাসক নৰনাৰায়ণ কোন বছৰত সিংহাসনত বহিছিল?",
-        [("1550", "১৫৫০"), ("1526", "১৫২৬"), ("1600", "১৬০০"), ("1665", "১৬৬৫")], 0,
+        [("1550", "1550"), ("1526", "1526"), ("1600", "1600"), ("1665", "1665")], 0,
         "Naranarayana was crowned as the Koch king in 1550.",
-        "নৰনাৰায়ণ ১৫৫০ চনত কোচ ৰজা হিচাপে সিংহাসনত বহিছিল।"))
+        "নৰনাৰায়ণ 1550 চনত কোচ ৰজা হিচাপে সিংহাসনত বহিছিল।"))
     A(R("Who was the first Ahom king to assume the title 'Swargadeo'?",
         "'স্বৰ্গদেৱ' উপাধি লোৱা প্ৰথম আহোম ৰজা কোন আছিল?",
         [("Sukapha", "চুকাফা"), ("Suhungmung", "চুহুংমুং"), ("Suklengmung", "চুক্লেংমুং"), ("Rudra Singha", "ৰুদ্ৰ সিংহ")], 0,
@@ -31,7 +31,7 @@ def rows():
         "য়াণ্ডাবু সন্ধি ব্ৰিটিছ আৰু কোন ৰাজ্যৰ মাজত স্বাক্ষৰিত হৈছিল?",
         [("Burma", "বাৰ্মা"), ("Bhutan", "ভূটান"), ("Tibet", "তিব্বত"), ("Nepal", "নেপাল")], 0,
         "The Treaty of Yandabo was signed between the British and Burma in 1826.",
-        "১৮২৬ চনত য়াণ্ডাবু সন্ধি ব্ৰিটিছ আৰু বাৰ্মাৰ মাজত স্বাক্ষৰিত হৈছিল।"))
+        "1826 চনত য়াণ্ডাবু সন্ধি ব্ৰিটিছ আৰু বাৰ্মাৰ মাজত স্বাক্ষৰিত হৈছিল।"))
     A(R("Which organisation was founded by Srimanta Sankardeva?",
         "শ্ৰীমন্ত শংকৰদেৱে কোন অনুষ্ঠান প্ৰতিষ্ঠা কৰিছিল?",
         [("Satra", "সত্ৰ"), ("Namghar only", "কেৱল নামঘৰ"), ("Math", "মঠ"), ("Vihara", "বিহাৰ")], 0,
@@ -39,24 +39,24 @@ def rows():
         "শ্ৰীমন্ত শংকৰদেৱে অসমত সত্ৰ অনুষ্ঠান প্ৰতিষ্ঠা কৰিছিল।"))
     A(R("In which year did the British annex Assam under the Treaty of Yandabo?",
         "য়াণ্ডাবু সন্ধিৰ অধীনত ব্ৰিটিছে কোন বছৰত অসম দখল কৰিছিল?",
-        [("1826", "১৮২৬"), ("1824", "১৮২৪"), ("1830", "১৮৩০"), ("1836", "১৮৩৬")], 0,
+        [("1826", "1826"), ("1824", "1824"), ("1830", "1830"), ("1836", "1836")], 0,
         "Assam was annexed by the British in 1826 after the Treaty of Yandabo.",
-        "য়াণ্ডাবু সন্ধিৰ পিছত ১৮২৬ চনত ব্ৰিটিছে অসম দখল কৰিছিল।"))
+        "য়াণ্ডাবু সন্ধিৰ পিছত 1826 চনত ব্ৰিটিছে অসম দখল কৰিছিল।"))
     A(R("The 'Phulaguri Dhawa' uprising took place in which year?",
         "'ফুলগুৰি ধাৱা' বিদ্ৰোহ কোন বছৰত সংঘটিত হৈছিল?",
-        [("1861", "১৮৬১"), ("1857", "১৮৫৭"), ("1894", "১৮৯৪"), ("1905", "১৯০৫")], 0,
+        [("1861", "1861"), ("1857", "1857"), ("1894", "1894"), ("1905", "1905")], 0,
         "The Phulaguri Dhawa uprising against British taxation took place in 1861.",
-        "ব্ৰিটিছ কৰৰ বিৰুদ্ধে ফুলগুৰি ধাৱা বিদ্ৰোহ ১৮৬১ চনত সংঘটিত হৈছিল।"))
+        "ব্ৰিটিছ কৰৰ বিৰুদ্ধে ফুলগুৰি ধাৱা বিদ্ৰোহ 1861 চনত সংঘটিত হৈছিল।"))
     A(R("Who was the first Assamese to be awarded the Jnanpith Award?",
         "জ্ঞানপীঠ বঁটা লাভ কৰা প্ৰথম অসমীয়া কোন?",
         [("Birendra Kumar Bhattacharyya", "বীৰেন্দ্ৰ কুমাৰ ভট্টাচাৰ্য"), ("Mamoni Raisom Goswami", "মামণি ৰয়ছম গোস্বামী"), ("Nilamani Phukan", "নীলমণি ফুকন"), ("Hem Barua", "হেম বৰুৱা")], 0,
         "Birendra Kumar Bhattacharyya was the first Assamese Jnanpith winner, in 1979.",
-        "বীৰেন্দ্ৰ কুমাৰ ভট্টাচাৰ্য ১৯৭৯ চনত প্ৰথম অসমীয়া জ্ঞানপীঠ বিজেতা আছিল।"))
+        "বীৰেন্দ্ৰ কুমাৰ ভট্টাচাৰ্য 1979 চনত প্ৰথম অসমীয়া জ্ঞানপীঠ বিজেতা আছিল।"))
     A(R("The Assam Medical College was established at which place?",
         "অসম চিকিৎসা মহাবিদ্যালয় কোন ঠাইত স্থাপিত হৈছিল?",
         [("Dibrugarh", "ডিব্ৰুগড়"), ("Guwahati", "গুৱাহাটী"), ("Silchar", "শিলচৰ"), ("Jorhat", "যোৰহাট")], 0,
         "The Assam Medical College was established at Dibrugarh in 1947.",
-        "অসম চিকিৎসা মহাবিদ্যালয় ১৯৪৭ চনত ডিব্ৰুগড়ত স্থাপিত হৈছিল।"))
+        "অসম চিকিৎসা মহাবিদ্যালয় 1947 চনত ডিব্ৰুগড়ত স্থাপিত হৈছিল।"))
     A(R("Which Assamese poet wrote 'Bon Konwar'?",
         "'বন কোঁৱৰ' কে লিখিছিল?",
         [("Ananda Chandra Agarwala", "আনন্দ চন্দ্ৰ আগৰৱালা"), ("Lakshminath Bezbaroa", "লক্ষ্মীনাথ বেজবৰুৱা"), ("Raghunath Choudhary", "ৰঘুনাথ চৌধাৰী"), ("Nalinibala Devi", "নলিনীবালা দেৱী")], 0,
@@ -193,9 +193,9 @@ def rows():
         "ৰাজ্যপালে ৰাজ্যৰ মুখ্যমন্ত্ৰীক নিয়োগ কৰে।"))
     A(R("What is the minimum age to become a member of the Lok Sabha?",
         "লোকসভাৰ সদস্য হবলৈ ন্যূনতম বয়স কিমান?",
-        [("25 years", "২৫ বছৰ"), ("21 years", "২১ বছৰ"), ("30 years", "৩০ বছৰ"), ("35 years", "৩৫ বছৰ")], 0,
+        [("25 years", "25 বছৰ"), ("21 years", "21 বছৰ"), ("30 years", "30 বছৰ"), ("35 years", "35 বছৰ")], 0,
         "The minimum age to become a Lok Sabha member is 25 years.",
-        "লোকসভাৰ সদস্য হবলৈ ন্যূনতম বয়স ২৫ বছৰ।"))
+        "লোকসভাৰ সদস্য হবলৈ ন্যূনতম বয়স 25 বছৰ।"))
     A(R("Which is the national animal of India?",
         "ভাৰতৰ ৰাষ্ট্ৰীয় প্ৰাণী কোনটো?",
         [("Tiger", "বাঘ"), ("Lion", "সিংহ"), ("Elephant", "হাতী"), ("Peacock", "ময়ূৰ")], 0,
@@ -208,14 +208,14 @@ def rows():
         "ভাৰতীয় ময়ূৰ ভাৰতৰ ৰাষ্ট্ৰীয় পক্ষী।"))
     A(R("The 'Right to Information' Act came into force in which year?",
         "'তথ্যৰ অধিকাৰ' আইন কোন বছৰত বলবৎ হৈছিল?",
-        [("2005", "২০০৫"), ("2002", "২০০২"), ("2008", "২০০৮"), ("2010", "২০১০")], 0,
+        [("2005", "2005"), ("2002", "2002"), ("2008", "2008"), ("2010", "2010")], 0,
         "The Right to Information Act came into force in 2005.",
-        "তথ্যৰ অধিকাৰ আইন ২০০৫ চনত বলবৎ হৈছিল।"))
+        "তথ্যৰ অধিকাৰ আইন 2005 চনত বলবৎ হৈছিল।"))
     A(R("Which article of the Constitution deals with the abolition of untouchability?",
         "সংবিধানৰ কোন অনুচ্ছেদে অস্পৃশ্যতা বৰ্জনৰ বিষয়ে কয়?",
-        [("Article 17", "অনুচ্ছেদ ১৭"), ("Article 14", "অনুচ্ছেদ ১৪"), ("Article 19", "অনুচ্ছেদ ১৯"), ("Article 21", "অনুচ্ছেদ ২১")], 0,
+        [("Article 17", "অনুচ্ছেদ 17"), ("Article 14", "অনুচ্ছেদ 14"), ("Article 19", "অনুচ্ছেদ 19"), ("Article 21", "অনুচ্ছেদ 21")], 0,
         "Article 17 abolishes untouchability.",
-        "অনুচ্ছেদ ১৭ য়ে অস্পৃশ্যতা বৰ্জন কৰে।"))
+        "অনুচ্ছেদ 17 য়ে অস্পৃশ্যতা বৰ্জন কৰে।"))
     A(R("Who is the supreme commander of the Indian Armed Forces?",
         "ভাৰতীয় সশস্ত্ৰ বাহিনীৰ সৰ্বোচ্চ অধিনায়ক কোন?",
         [("The President of India", "ভাৰতৰ ৰাষ্ট্ৰপতি"), ("The Prime Minister", "প্ৰধানমন্ত্ৰী"), ("The Defence Minister", "প্ৰতিৰক্ষা মন্ত্ৰী"), ("The Chief of Army Staff", "সেনা প্ৰধান")], 0,
@@ -225,7 +225,7 @@ def rows():
         "ভাষিক ভিত্তিত গঠিত ভাৰতৰ প্ৰথম ৰাজ্য কোনখন?",
         [("Andhra Pradesh", "অন্ধ্ৰপ্ৰদেশ"), ("Tamil Nadu", "তামিলনাডু"), ("Kerala", "কেৰালা"), ("Karnataka", "কৰ্ণাটক")], 0,
         "Andhra Pradesh was the first state formed on a linguistic basis, in 1953.",
-        "১৯৫৩ চনত ভাষিক ভিত্তিত গঠিত প্ৰথম ৰাজ্য আছিল অন্ধ্ৰপ্ৰদেশ।"))
+        "1953 চনত ভাষিক ভিত্তিত গঠিত প্ৰথম ৰাজ্য আছিল অন্ধ্ৰপ্ৰদেশ।"))
     A(R("The 'Fundamental Rights' are enshrined in which part of the Constitution?",
         "'মৌলিক অধিকাৰ' সংবিধানৰ কোন অংশত সন্নিৱিষ্ট?",
         [("Part III", "তৃতীয় অংশ"), ("Part II", "দ্বিতীয় অংশ"), ("Part IV", "চতুৰ্থ অংশ"), ("Part V", "পঞ্চম অংশ")], 0,
@@ -255,12 +255,12 @@ def rows():
         "উদ্ভিদে সালোকসংশ্লেষণৰ বাবে কাৰ্বন ডাইঅক্সাইড শোষণ কৰে।"))
     A(R("How many bones are there in the adult human body?",
         "প্ৰাপ্তবয়স্ক মানৱ শৰীৰত কিমানখন হাড় থাকে?",
-        [("206", "২০৬"), ("200", "২০০"), ("212", "২১২"), ("220", "২২০")], 0,
+        [("206", "206"), ("200", "200"), ("212", "212"), ("220", "220")], 0,
         "An adult human body has 206 bones.",
-        "প্ৰাপ্তবয়স্ক মানৱ শৰীৰত ২০৬ খন হাড় থাকে।"))
+        "প্ৰাপ্তবয়স্ক মানৱ শৰীৰত 206 খন হাড় থাকে।"))
     A(R("Which vitamin is obtained from sunlight?",
         "সূৰ্যৰ পোহৰৰ পৰা কোন ভিটামিন পোৱা যায়?",
-        [("Vitamin D", "ভিটামিন ডি"), ("Vitamin A", "ভিটামিন এ"), ("Vitamin C", "ভিটামিন চি"), ("Vitamin B12", "ভিটামিন বি১২")], 0,
+        [("Vitamin D", "ভিটামিন ডি"), ("Vitamin A", "ভিটামিন এ"), ("Vitamin C", "ভিটামিন চি"), ("Vitamin B12", "ভিটামিন বি12")], 0,
         "Vitamin D is synthesised in the skin on exposure to sunlight.",
         "সূৰ্যৰ পোহৰত ছালত ভিটামিন ডি সংশ্লেষিত হয়।"))
     A(R("What is the chemical formula of water?",
@@ -290,9 +290,9 @@ def rows():
         "বুধ সূৰ্যৰ আটাইতকৈ ওচৰৰ গ্ৰহ।"))
     A(R("What is the boiling point of water at sea level?",
         "সমুদ্ৰ পৃষ্ঠত পানীৰ উতলাংক কিমান?",
-        [("100 degrees Celsius", "১০০ ডিগ্ৰী চেলচিয়াছ"), ("90 degrees Celsius", "৯০ ডিগ্ৰী চেলচিয়াছ"), ("80 degrees Celsius", "৮০ ডিগ্ৰী চেলচিয়াছ"), ("120 degrees Celsius", "১২০ ডিগ্ৰী চেলচিয়াছ")], 0,
+        [("100 degrees Celsius", "100 ডিগ্ৰী চেলচিয়াছ"), ("90 degrees Celsius", "90 ডিগ্ৰী চেলচিয়াছ"), ("80 degrees Celsius", "80 ডিগ্ৰী চেলচিয়াছ"), ("120 degrees Celsius", "120 ডিগ্ৰী চেলচিয়াছ")], 0,
         "Water boils at 100 degrees Celsius at sea level.",
-        "সমুদ্ৰ পৃষ্ঠত পানী ১০০ ডিগ্ৰী চেলচিয়াছত উতলে।"))
+        "সমুদ্ৰ পৃষ্ঠত পানী 100 ডিগ্ৰী চেলচিয়াছত উতলে।"))
     A(R("Which is the largest organ of the human body?",
         "মানৱ শৰীৰৰ আটাইতকৈ ডাঙৰ অংগ কোনটো?",
         [("Skin", "ছাল"), ("Liver", "যকৃত"), ("Brain", "মগজু"), ("Lungs", "হাওঁফাওঁ")], 0,
@@ -310,9 +310,9 @@ def rows():
         "সূৰ্য পৃথিৱীৰ আটাইতকৈ ওচৰৰ তৰা।"))
     A(R("What is the speed of light in vacuum?",
         "শূন্যস্থানত পোহৰৰ গতি কিমান?",
-        [("About 3 lakh km per second", "প্ৰায় ৩ লাখ কিমি প্ৰতি ছেকেণ্ড"), ("About 1 lakh km per second", "প্ৰায় ১ লাখ কিমি প্ৰতি ছেকেণ্ড"), ("About 5 lakh km per second", "প্ৰায় ৫ লাখ কিমি প্ৰতি ছেকেণ্ড"), ("About 10 lakh km per second", "প্ৰায় ১০ লাখ কিমি প্ৰতি ছেকেণ্ড")], 0,
+        [("About 3 lakh km per second", "প্ৰায় 3 লাখ কিমি প্ৰতি ছেকেণ্ড"), ("About 1 lakh km per second", "প্ৰায় 1 লাখ কিমি প্ৰতি ছেকেণ্ড"), ("About 5 lakh km per second", "প্ৰায় 5 লাখ কিমি প্ৰতি ছেকেণ্ড"), ("About 10 lakh km per second", "প্ৰায় 10 লাখ কিমি প্ৰতি ছেকেণ্ড")], 0,
         "Light travels at about 3 lakh kilometres per second in vacuum.",
-        "শূন্যস্থানত পোহৰে প্ৰতি ছেকেণ্ডত প্ৰায় ৩ লাখ কিলোমিটাৰ গতি কৰে।"))
+        "শূন্যস্থানত পোহৰে প্ৰতি ছেকেণ্ডত প্ৰায় 3 লাখ কিলোমিটাৰ গতি কৰে।"))
 
     # ---- International organisations & current affairs ----
     A(R("Which organisation publishes the Human Development Index?",
@@ -347,14 +347,14 @@ def rows():
         "ছাৰ্কৰ সচিবালয় নেপালৰ কাঠমাণ্ডুত অৱস্থিত।"))
     A(R("Which day is observed as International Yoga Day?",
         "আন্তৰ্জাতিক যোগ দিৱস হিচাপে কোন দিনটো পালন কৰা হয়?",
-        [("21 June", "২১ জুন"), ("5 June", "৫ জুন"), ("8 March", "৮ মাৰ্চ"), ("1 May", "১ মে'")], 0,
+        [("21 June", "21 জুন"), ("5 June", "5 জুন"), ("8 March", "8 মাৰ্চ"), ("1 May", "1 মে'")], 0,
         "International Yoga Day is observed on 21 June.",
-        "আন্তৰ্জাতিক যোগ দিৱস ২১ জুনত পালন কৰা হয়।"))
+        "আন্তৰ্জাতিক যোগ দিৱস 21 জুনত পালন কৰা হয়।"))
     A(R("Which day is celebrated as World Environment Day?",
         "বিশ্ব পৰিৱেশ দিৱস হিচাপে কোন দিনটো পালন কৰা হয়?",
-        [("5 June", "৫ জুন"), ("21 June", "২১ জুন"), ("22 April", "২২ এপ্ৰিল"), ("16 September", "১৬ ছেপ্তেম্বৰ")], 0,
+        [("5 June", "5 জুন"), ("21 June", "21 জুন"), ("22 April", "22 এপ্ৰিল"), ("16 September", "16 ছেপ্তেম্বৰ")], 0,
         "World Environment Day is celebrated on 5 June.",
-        "বিশ্ব পৰিৱেশ দিৱস ৫ জুনত পালন কৰা হয়।"))
+        "বিশ্ব পৰিৱেশ দিৱস 5 জুনত পালন কৰা হয়।"))
     A(R("Where are the headquarters of the International Monetary Fund located?",
         "আন্তৰ্জাতিক মুদ্ৰা নিধিৰ মুখ্য কাৰ্যালয় ক'ত অৱস্থিত?",
         [("Washington DC", "ৱাশিংটন ডিচি"), ("New York", "নিউয়ৰ্ক"), ("London", "লণ্ডন"), ("Geneva", "জেনেভা")], 0,
@@ -366,10 +366,10 @@ def rows():
         "The Nobel Peace Prize is awarded by a Norwegian committee.",
         "নবেল শান্তি বঁটা নৰৱেৰ এখন সমিতিয়ে প্ৰদান কৰে।"))
     A(R("Which country hosted the 2020 Summer Olympic Games?",
-        "২০২০ চনৰ গ্ৰীষ্মকালীন অলিম্পিক ক্ৰীড়া কোনখন দেশে আয়োজন কৰিছিল?",
+        "2020 চনৰ গ্ৰীষ্মকালীন অলিম্পিক ক্ৰীড়া কোনখন দেশে আয়োজন কৰিছিল?",
         [("Japan", "জাপান"), ("China", "চীন"), ("Brazil", "ব্ৰাজিল"), ("France", "ফ্ৰান্স")], 0,
         "The 2020 Summer Olympics were held in Tokyo, Japan.",
-        "২০২০ চনৰ গ্ৰীষ্মকালীন অলিম্পিক জাপানৰ টকিঅ'ত অনুষ্ঠিত হৈছিল।"))
+        "2020 চনৰ গ্ৰীষ্মকালীন অলিম্পিক জাপানৰ টকিঅ'ত অনুষ্ঠিত হৈছিল।"))
     A(R("Which Indian city is known as the 'Silicon Valley of India'?",
         "কোন ভাৰতীয় চহৰখন 'ভাৰতৰ চিলিকন ভেলী' বুলি জনা যায়?",
         [("Bengaluru", "বেংগালুৰু"), ("Hyderabad", "হাইদৰাবাদ"), ("Pune", "পুনে"), ("Chennai", "চেন্নাই")], 0,
@@ -417,9 +417,9 @@ def rows():
         "ব্ৰহ্মপুত্ৰ গুৱাহাটীৰ কাষেৰে বৈ যায়।"))
     A(R("In which year did India gain independence?",
         "ভাৰতে কোন বছৰত স্বাধীনতা লাভ কৰিছিল?",
-        [("1947", "১৯৪৭"), ("1945", "১৯৪৫"), ("1950", "১৯৫০"), ("1942", "১৯৪২")], 0,
+        [("1947", "1947"), ("1945", "1945"), ("1950", "1950"), ("1942", "1942")], 0,
         "India gained independence in 1947.",
-        "ভাৰতে ১৯৪৭ চনত স্বাধীনতা লাভ কৰিছিল।"))
+        "ভাৰতে 1947 চনত স্বাধীনতা লাভ কৰিছিল।"))
     A(R("Who is known as the 'Iron Man of India'?",
         "'ভাৰতৰ লোহা মানৱ' কাক জনা যায়?",
         [("Sardar Vallabhbhai Patel", "সৰ্দাৰ বল্লভভাই পেটেল"), ("Jawaharlal Nehru", "জৱাহৰলাল নেহৰু"), ("Subhas Chandra Bose", "সুভাষ চন্দ্ৰ বসু"), ("Bhagat Singh", "ভগত সিং")], 0,
@@ -454,7 +454,7 @@ def rows():
         "পৃথিৱীৰ বায়ুমণ্ডলত আটাইতকৈ বেছি কোন গেছ আছে?",
         [("Nitrogen", "নাইট্ৰ'জেন"), ("Oxygen", "অক্সিজেন"), ("Carbon dioxide", "কাৰ্বন ডাইঅক্সাইড"), ("Argon", "আৰ্গন")], 0,
         "Nitrogen makes up about 78 per cent of the atmosphere.",
-        "নাইট্ৰ'জেনে বায়ুমণ্ডলৰ প্ৰায় ৭৮ শতাংশ গঠন কৰে।"))
+        "নাইট্ৰ'জেনে বায়ুমণ্ডলৰ প্ৰায় 78 শতাংশ গঠন কৰে।"))
     A(R("Which instrument is used to measure atmospheric pressure?",
         "বায়ুমণ্ডলীয় চাপ জোখাৰ বাবে কোন যন্ত্ৰ ব্যৱহাৰ কৰা হয়?",
         [("Barometer", "বাৰ'মিটাৰ"), ("Thermometer", "থাৰ্ম'মিটাৰ"), ("Hygrometer", "হাইড্ৰ'মিটাৰ"), ("Anemometer", "এনিম'মিটাৰ")], 0,
@@ -482,9 +482,9 @@ def rows():
         "আলেকজেণ্ডাৰ গ্ৰাহাম বেলে টেলিফোন আৱিষ্কাৰ কৰিছিল।"))
     A(R("Which day is observed as World Health Day?",
         "বিশ্ব স্বাস্থ্য দিৱস হিচাপে কোন দিনটো পালন কৰা হয়?",
-        [("7 April", "৭ এপ্ৰিল"), ("5 June", "৫ জুন"), ("1 May", "১ মে'"), ("8 March", "৮ মাৰ্চ")], 0,
+        [("7 April", "7 এপ্ৰিল"), ("5 June", "5 জুন"), ("1 May", "1 মে'"), ("8 March", "8 মাৰ্চ")], 0,
         "World Health Day is observed on 7 April.",
-        "বিশ্ব স্বাস্থ্য দিৱস ৭ এপ্ৰিলত পালন কৰা হয়।"))
+        "বিশ্ব স্বাস্থ্য দিৱস 7 এপ্ৰিলত পালন কৰা হয়।"))
     A(R("Which of these is the currency of the United Kingdom?",
         "এইবোৰৰ কোনটো যুক্তৰাজ্যৰ মুদ্ৰা?",
         [("Pound sterling", "পাউণ্ড ষ্টাৰ্লিং"), ("Euro", "ইউৰ'" ), ("Dollar", "ডলাৰ"), ("Franc", "ফ্ৰাঙ্ক")], 0,

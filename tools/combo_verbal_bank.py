@@ -11,7 +11,7 @@ Usage from a generator:
     add(rows, "Find the next term: ...", "পৰৱৰ্তী পদ নিৰ্ণয় কৰা: ...",
         num_opt(42), [num_opt(36), num_opt(40), num_opt(45)],
         "The difference is 6, so 36 + 6 = 42.",
-        "পাৰ্থক্য ৬, সেয়ে ৩৬ + ৬ = ৪২।",
+        "পাৰ্থক্য 6, সেয়ে 36 + 6 = 42।",
         ("series_ap", {"seq": [6, 12, 18, 24, 30, 36], "d": 6}))
     write_bank("number-alphabet-series", rows)
 """
@@ -31,7 +31,7 @@ DATA_ANALYTICAL = os.path.join(
 ANALYTICAL_LEAVES = {"syllogism", "statement-conclusion", "venn-diagrams", "seating-arrangement", "puzzles", "arithmetic-reasoning"}
 VERIFY = os.path.join(ROOT, "tools", "verification")
 
-AS_DIGITS = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
+AS_DIGITS = str.maketrans("0123456789", "0123456789")
 TARGET = 100
 
 

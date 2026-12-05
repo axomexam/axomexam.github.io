@@ -11,12 +11,12 @@ def rows():
         "বৰ্তমান ভাৰতীয় সংবিধানত কিমানটা মৌলিক কৰ্তব্য সন্নিৱিষ্ট আছে?",
         [("Eleven", "এঘাৰটা"), ("Ten", "দহটা"), ("Twelve", "বাৰটা"), ("Nine", "নটা")], 0,
         "The 86th Amendment added the eleventh fundamental duty in 2002.",
-        "২০০২ চনত ৮৬ সংখ্যক সংশোধনীয়ে এঘাৰটা মৌলিক কৰ্তব্য যোগ কৰে।"))
+        "2002 চনত 86 সংখ্যক সংশোধনীয়ে এঘাৰটা মৌলিক কৰ্তব্য যোগ কৰে।"))
     A(R("Which article of the Constitution provides for the office of the Comptroller and Auditor General?",
         "সংবিধানৰ কোন অনুচ্ছেদে নিয়ন্ত্ৰক আৰু মহাহিসাব-পৰীক্ষকৰ পদৰ ব্যৱস্থা কৰে?",
-        [("Article 148", "অনুচ্ছেদ ১৪৮"), ("Article 76", "অনুচ্ছেদ ৭৬"), ("Article 315", "অনুচ্ছেদ ৩১৫"), ("Article 324", "অনুচ্ছেদ ৩২৪")], 0,
+        [("Article 148", "অনুচ্ছেদ 148"), ("Article 76", "অনুচ্ছেদ 76"), ("Article 315", "অনুচ্ছেদ 315"), ("Article 324", "অনুচ্ছেদ 324")], 0,
         "Article 148 establishes the Comptroller and Auditor General of India.",
-        "অনুচ্ছেদ ১৪৮ য়ে ভাৰতৰ নিয়ন্ত্ৰক আৰু মহাহিসাব-পৰীক্ষকৰ পদ স্থাপন কৰে।"))
+        "অনুচ্ছেদ 148 য়ে ভাৰতৰ নিয়ন্ত্ৰক আৰু মহাহিসাব-পৰীক্ষকৰ পদ স্থাপন কৰে।"))
     A(R("The concept of 'Directive Principles of State Policy' was borrowed from which country?",
         "'ৰাজ্য পৰিচালনাৰ নিৰ্দেশাত্মক নীতি'ৰ ধাৰণা কোনখন দেশৰ পৰা গ্ৰহণ কৰা হৈছে?",
         [("Ireland", "আয়াৰলেণ্ড"), ("United States", "আমেৰিকা যুক্তৰাষ্ট্ৰ"), ("Canada", "কানাডা"), ("Australia", "অষ্ট্ৰেলিয়া")], 0,
@@ -44,19 +44,19 @@ def rows():
         "ৰাষ্ট্ৰপতিয়ে ৰাজ্যপালক নিয়োগ কৰে।"))
     A(R("Which amendment is known as the 'Mini Constitution'?",
         "কোন সংশোধনীক 'ক্ষুদ্ৰ সংবিধান' বুলি জনা যায়?",
-        [("42nd Amendment", "৪২ সংখ্যক সংশোধনী"), ("44th Amendment", "৪৪ সংখ্যক সংশোধনী"), ("73rd Amendment", "৭৩ সংখ্যক সংশোধনী"), ("52nd Amendment", "৫২ সংখ্যক সংশোধনী")], 0,
+        [("42nd Amendment", "42 সংখ্যক সংশোধনী"), ("44th Amendment", "44 সংখ্যক সংশোধনী"), ("73rd Amendment", "73 সংখ্যক সংশোধনী"), ("52nd Amendment", "52 সংখ্যক সংশোধনী")], 0,
         "The 42nd Amendment (1976) is called the Mini Constitution.",
-        "৪২ সংখ্যক সংশোধনী (১৯৭৬) ক ক্ষুদ্ৰ সংবিধান বুলি কোৱা হয়।"))
+        "42 সংখ্যক সংশোধনী (1976) ক ক্ষুদ্ৰ সংবিধান বুলি কোৱা হয়।"))
     A(R("Panchayati Raj was given constitutional status by which amendment?",
         "কোন সংশোধনীয়ে পঞ্চায়তী ৰাজক সাংবিধানিক মৰ্যাদা দিছে?",
-        [("73rd Amendment", "৭৩ সংখ্যক সংশোধনী"), ("42nd Amendment", "৪২ সংখ্যক সংশোধনী"), ("61st Amendment", "৬১ সংখ্যক সংশোধনী"), ("86th Amendment", "৮৬ সংখ্যক সংশোধনী")], 0,
+        [("73rd Amendment", "73 সংখ্যক সংশোধনী"), ("42nd Amendment", "42 সংখ্যক সংশোধনী"), ("61st Amendment", "61 সংখ্যক সংশোধনী"), ("86th Amendment", "86 সংখ্যক সংশোধনী")], 0,
         "The 73rd Amendment gave constitutional status to Panchayati Raj.",
-        "৭৩ সংখ্যক সংশোধনীয়ে পঞ্চায়তী ৰাজক সাংবিধানিক মৰ্যাদা দিয়ে।"))
+        "73 সংখ্যক সংশোধনীয়ে পঞ্চায়তী ৰাজক সাংবিধানিক মৰ্যাদা দিয়ে।"))
     A(R("The Election Commission of India is constituted under which article?",
         "ভাৰতৰ নিৰ্বাচন আয়োগ কোন অনুচ্ছেদৰ অধীনত গঠিত?",
-        [("Article 324", "অনুচ্ছেদ ৩২৪"), ("Article 315", "অনুচ্ছেদ ৩১৫"), ("Article 356", "অনুচ্ছেদ ৩৫৬"), ("Article 370", "অনুচ্ছেদ ৩৭০")], 0,
+        [("Article 324", "অনুচ্ছেদ 324"), ("Article 315", "অনুচ্ছেদ 315"), ("Article 356", "অনুচ্ছেদ 356"), ("Article 370", "অনুচ্ছেদ 370")], 0,
         "Article 324 provides for the Election Commission of India.",
-        "অনুচ্ছেদ ৩২৪ য়ে ভাৰতৰ নিৰ্বাচন আয়োগৰ ব্যৱস্থা কৰে।"))
+        "অনুচ্ছেদ 324 য়ে ভাৰতৰ নিৰ্বাচন আয়োগৰ ব্যৱস্থা কৰে।"))
     A(R("Who is the ex-officio Chairman of the Rajya Sabha?",
         "ৰাজ্যসভাৰ পদাধিকাৰিক অধ্যক্ষ কোন?",
         [("The Vice-President of India", "ভাৰতৰ উপ-ৰাষ্ট্ৰপতি"), ("The President of India", "ভাৰতৰ ৰাষ্ট্ৰপতি"), ("The Prime Minister", "প্ৰধানমন্ত্ৰী"), ("The Speaker", "অধ্যক্ষ")], 0,
@@ -64,16 +64,16 @@ def rows():
         "ভাৰতৰ উপ-ৰাষ্ট্ৰপতি ৰাজ্যসভাৰ পদাধিকাৰিক অধ্যক্ষ।"))
     A(R("What is the maximum number of members in the Union Council of Ministers?",
         "কেন্দ্ৰীয় মন্ত্ৰীপৰিষদৰ সৰ্বাধিক সদস্য সংখ্যা কিমান?",
-        [("15 per cent of the Lok Sabha strength", "লোকসভাৰ সদস্য সংখ্যাৰ ১৫ শতাংশ"), ("10 per cent of the Lok Sabha strength", "লোকসভাৰ সদস্য সংখ্যাৰ ১০ শতাংশ"), ("20 per cent of the Lok Sabha strength", "লোকসভাৰ সদস্য সংখ্যাৰ ২০ শতাংশ"), ("25 per cent of the Lok Sabha strength", "লোকসভাৰ সদস্য সংখ্যাৰ ২৫ শতাংশ")], 0,
+        [("15 per cent of the Lok Sabha strength", "লোকসভাৰ সদস্য সংখ্যাৰ 15 শতাংশ"), ("10 per cent of the Lok Sabha strength", "লোকসভাৰ সদস্য সংখ্যাৰ 10 শতাংশ"), ("20 per cent of the Lok Sabha strength", "লোকসভাৰ সদস্য সংখ্যাৰ 20 শতাংশ"), ("25 per cent of the Lok Sabha strength", "লোকসভাৰ সদস্য সংখ্যাৰ 25 শতাংশ")], 0,
         "The Council of Ministers may not exceed 15 per cent of the Lok Sabha strength.",
-        "মন্ত্ৰীপৰিষদ লোকসভাৰ সদস্য সংখ্যাৰ ১৫ শতাংশৰ অধিক নহব।"))
+        "মন্ত্ৰীপৰিষদ লোকসভাৰ সদস্য সংখ্যাৰ 15 শতাংশৰ অধিক নহব।"))
 
     # ---- Indian history ----
     A(R("The Battle of Plassey was fought in which year?",
         "পলাশীৰ যুদ্ধ কোন বছৰত হৈছিল?",
-        [("1757", "১৭৫৭"), ("1764", "১৭৬৪"), ("1857", "১৮৫৭"), ("1761", "১৭৬১")], 0,
+        [("1757", "1757"), ("1764", "1764"), ("1857", "1857"), ("1761", "1761")], 0,
         "The Battle of Plassey was fought in 1757.",
-        "পলাশীৰ যুদ্ধ ১৭৫৭ চনত হৈছিল।"))
+        "পলাশীৰ যুদ্ধ 1757 চনত হৈছিল।"))
     A(R("Who founded the Maurya dynasty?",
         "মৌৰ্য বংশ কে প্ৰতিষ্ঠা কৰিছিল?",
         [("Chandragupta Maurya", "চন্দ্ৰগুপ্ত মৌৰ্য"), ("Ashoka", "অশোক"), ("Bindusara", "বিন্দুসাৰ"), ("Bimbisara", "বিম্বিসাৰ")], 0,
@@ -81,9 +81,9 @@ def rows():
         "চন্দ্ৰগুপ্ত মৌৰ্যই মৌৰ্য বংশ প্ৰতিষ্ঠা কৰিছিল।"))
     A(R("The Quit India Movement was launched in which year?",
         "ভাৰত এৰা আন্দোলন কোন বছৰত আৰম্ভ হৈছিল?",
-        [("1942", "১৯৪২"), ("1930", "১৯৩০"), ("1920", "১৯২০"), ("1919", "১৯১৯")], 0,
+        [("1942", "1942"), ("1930", "1930"), ("1920", "1920"), ("1919", "1919")], 0,
         "The Quit India Movement was launched in August 1942.",
-        "ভাৰত এৰা আন্দোলন ১৯৪২ চনৰ আগষ্টত আৰম্ভ হৈছিল।"))
+        "ভাৰত এৰা আন্দোলন 1942 চনৰ আগষ্টত আৰম্ভ হৈছিল।"))
     A(R("The first Buddhist Council was held at which place?",
         "প্ৰথম বৌদ্ধ সংগীতি কোন স্থানত অনুষ্ঠিত হৈছিল?",
         [("Rajgriha", "ৰাজগৃহ"), ("Vaishali", "বৈশালী"), ("Pataliputra", "পাটলিপুত্ৰ"), ("Kundalvana", "কুণ্ডলৱন")], 0,
@@ -96,29 +96,29 @@ def rows():
         "জৱাহৰলাল নেহৰুৱে 'ভাৰতৰ আৱিষ্কাৰ' লিখিছিল।"))
     A(R("The Indian National Congress was founded in which year?",
         "ভাৰতীয় জাতীয় কংগ্ৰেছ কোন বছৰত প্ৰতিষ্ঠা হৈছিল?",
-        [("1885", "১৮৮৫"), ("1857", "১৮৫৭"), ("1905", "১৯০৫"), ("1919", "১৯১৯")], 0,
+        [("1885", "1885"), ("1857", "1857"), ("1905", "1905"), ("1919", "1919")], 0,
         "The Indian National Congress was founded in 1885.",
-        "ভাৰতীয় জাতীয় কংগ্ৰেছ ১৮৮৫ চনত প্ৰতিষ্ঠা হৈছিল।"))
+        "ভাৰতীয় জাতীয় কংগ্ৰেছ 1885 চনত প্ৰতিষ্ঠা হৈছিল।"))
     A(R("Vasco da Gama reached India in which year?",
         "ভাস্কো দা গামা কোন বছৰত ভাৰতত উপনীত হৈছিল?",
-        [("1498", "১৪৯৮"), ("1492", "১৪৯২"), ("1526", "১৫২৬"), ("1600", "১৬০০")], 0,
+        [("1498", "1498"), ("1492", "1492"), ("1526", "1526"), ("1600", "1600")], 0,
         "Vasco da Gama reached Calicut in 1498.",
-        "ভাস্কো দা গামা ১৪৯৮ চনত কালিকটত উপনীত হৈছিল।"))
+        "ভাস্কো দা গামা 1498 চনত কালিকটত উপনীত হৈছিল।"))
     A(R("The Sepoy Mutiny took place in which year?",
         "সিপাহী বিদ্ৰোহ কোন বছৰত হৈছিল?",
-        [("1857", "১৮৫৭"), ("1858", "১৮৫৮"), ("1861", "১৮৬১"), ("1875", "১৮৭৫")], 0,
+        [("1857", "1857"), ("1858", "1858"), ("1861", "1861"), ("1875", "1875")], 0,
         "The Sepoy Mutiny, or First War of Independence, broke out in 1857.",
-        "সিপাহী বিদ্ৰোহ বা প্ৰথম স্বাধীনতা সংগ্ৰাম ১৮৫৭ চনত আৰম্ভ হৈছিল।"))
+        "সিপাহী বিদ্ৰোহ বা প্ৰথম স্বাধীনতা সংগ্ৰাম 1857 চনত আৰম্ভ হৈছিল।"))
     A(R("Who was the founder of the Mughal Empire in India?",
         "ভাৰতত মোগল সাম্ৰাজ্যৰ প্ৰতিষ্ঠাপক কোন আছিল?",
         [("Babur", "বাবৰ"), ("Akbar", "আকবৰ"), ("Humayun", "হুমায়ুন"), ("Aurangzeb", "ঔৰংজেৱ")], 0,
         "Babur founded the Mughal Empire in India in 1526.",
-        "বাবৰে ১৫২৬ চনত ভাৰতত মোগল সাম্ৰাজ্য প্ৰতিষ্ঠা কৰিছিল।"))
+        "বাবৰে 1526 চনত ভাৰতত মোগল সাম্ৰাজ্য প্ৰতিষ্ঠা কৰিছিল।"))
     A(R("The Jallianwala Bagh massacre took place in which city?",
         "জালিয়ানৱালাবাগ হত্যাকাণ্ড কোন চহৰত সংঘটিত হৈছিল?",
         [("Amritsar", "অমৃতসৰ"), ("Lahore", "লাহোৰ"), ("Delhi", "দিল্লী"), ("Kanpur", "কানপুৰ")], 0,
         "The Jallianwala Bagh massacre took place at Amritsar in 1919.",
-        "জালিয়ানৱালাবাগ হত্যাকাণ্ড ১৯১৯ চনত অমৃতসৰত সংঘটিত হৈছিল।"))
+        "জালিয়ানৱালাবাগ হত্যাকাণ্ড 1919 চনত অমৃতসৰত সংঘটিত হৈছিল।"))
     A(R("Ashoka belonged to which dynasty?",
         "অশোক কোন বংশৰ আছিল?",
         [("Maurya", "মৌৰ্য"), ("Gupta", "গুপ্ত"), ("Chola", "চোল"), ("Kushan", "কুষাণ")], 0,
@@ -128,7 +128,7 @@ def rows():
         "ডাণ্ডী যাত্ৰাৰ নেতৃত্ব কোনে দিছিল?",
         [("Mahatma Gandhi", "মহাত্মা গান্ধী"), ("Subhas Chandra Bose", "সুভাষ চন্দ্ৰ বসু"), ("Jawaharlal Nehru", "জৱাহৰলাল নেহৰু"), ("Sardar Patel", "সৰ্দাৰ পেটেল")], 0,
         "Mahatma Gandhi led the Dandi March in 1930.",
-        "মহাত্মা গান্ধীয়ে ১৯৩০ চনত ডাণ্ডী যাত্ৰাৰ নেতৃত্ব দিছিল।"))
+        "মহাত্মা গান্ধীয়ে 1930 চনত ডাণ্ডী যাত্ৰাৰ নেতৃত্ব দিছিল।"))
 
     # ---- Indian geography ----
     A(R("Which is the longest river in India?",
@@ -138,7 +138,7 @@ def rows():
         "গংগা ভাৰতৰ আটাইতকৈ দীঘল নদী।"))
     A(R("Which is the highest mountain peak in India?",
         "ভাৰতৰ আটাইতকৈ ওখ পৰ্বত শৃংগ কোনটো?",
-        [("Kanchenjunga", "কাঞ্চনজঙ্ঘা"), ("Nanda Devi", "নন্দা দেৱী"), ("K2", "কে-২"), ("Anamudi", "আনামুডি")], 0,
+        [("Kanchenjunga", "কাঞ্চনজঙ্ঘা"), ("Nanda Devi", "নন্দা দেৱী"), ("K2", "কে-2"), ("Anamudi", "আনামুডি")], 0,
         "Kanchenjunga is the highest mountain peak located in India.",
         "কাঞ্চনজঙ্ঘা ভাৰতত অৱস্থিত আটাইতকৈ ওখ পৰ্বত শৃংগ।"))
     A(R("The Tropic of Cancer passes through how many Indian states?",
@@ -200,9 +200,9 @@ def rows():
         "নাবাৰ্ড কৃষি ঋণৰ শীৰ্ষ প্ৰতিষ্ঠান।"))
     A(R("In which year was the Reserve Bank of India established?",
         "ভাৰতীয় ৰিজাৰ্ভ বেংক কোন বছৰত স্থাপিত হৈছিল?",
-        [("1935", "১৯৩৫"), ("1947", "১৯৪৭"), ("1949", "১৯৪৯"), ("1921", "১৯২১")], 0,
+        [("1935", "1935"), ("1947", "1947"), ("1949", "1949"), ("1921", "1921")], 0,
         "The Reserve Bank of India was established in 1935.",
-        "ভাৰতীয় ৰিজাৰ্ভ বেংক ১৯৩৫ চনত স্থাপিত হৈছিল।"))
+        "ভাৰতীয় ৰিজাৰ্ভ বেংক 1935 চনত স্থাপিত হৈছিল।"))
     A(R("Which tax was replaced by the Goods and Services Tax in India?",
         "ভাৰতত কোন কৰক সামগ্ৰী আৰু সেৱা কৰে প্ৰতিস্থাপন কৰিছে?",
         [("Indirect taxes such as excise and service tax", "উৎপাদন শুল্ক আৰু সেৱা কৰৰ দৰে পৰোক্ষ কৰ"), ("Income tax", "আয় কৰ"), ("Corporate tax", "কৰ্পৰেট কৰ"), ("Property tax", "সম্পত্তি কৰ")], 0,
@@ -237,9 +237,9 @@ def rows():
         "দ্ৰোণাচাৰ্য বঁটাই উৎকৃষ্ট খেল প্ৰশিক্ষকক সন্মানিত কৰে।"))
     A(R("Which day is observed as National Sports Day in India?",
         "ভাৰতত ৰাষ্ট্ৰীয় ক্ৰীড়া দিৱস হিচাপে কোন দিনটো পালন কৰা হয়?",
-        [("29 August", "২৯ আগষ্ট"), ("15 August", "১৫ আগষ্ট"), ("5 September", "৫ ছেপ্তেম্বৰ"), ("2 October", "২ অক্টোবৰ")], 0,
+        [("29 August", "29 আগষ্ট"), ("15 August", "15 আগষ্ট"), ("5 September", "5 ছেপ্তেম্বৰ"), ("2 October", "2 অক্টোবৰ")], 0,
         "National Sports Day is observed on 29 August, the birthday of Dhyan Chand.",
-        "ৰাষ্ট্ৰীয় ক্ৰীড়া দিৱস ২৯ আগষ্টত, ধ্যানচান্দৰ জন্মদিনত পালন কৰা হয়।"))
+        "ৰাষ্ট্ৰীয় ক্ৰীড়া দিৱস 29 আগষ্টত, ধ্যানচান্দৰ জন্মদিনত পালন কৰা হয়।"))
     A(R("The Olympic Games are held once in how many years?",
         "অলিম্পিক ক্ৰীড়া কিমান বছৰত এবাৰ অনুষ্ঠিত হয়?",
         [("Four years", "চাৰি বছৰ"), ("Two years", "দুই বছৰ"), ("Three years", "তিনি বছৰ"), ("Five years", "পাঁচ বছৰ")], 0,
@@ -254,7 +254,7 @@ def rows():
         "ব্যক্তিগত অলিম্পিক স্বৰ্ণ পদক জয় কৰা প্ৰথম ভাৰতীয় কোন?",
         [("Abhinav Bindra", "অভিনৱ বিন্দ্ৰা"), ("Neeraj Chopra", "নীৰজ চোপ্ৰা"), ("Milkha Singh", "মিলখা সিং"), ("K. D. Jadhav", "কে. ডি. যাদৱ")], 0,
         "Abhinav Bindra won India's first individual Olympic gold in 2008.",
-        "অভিনৱ বিন্দ্ৰাই ২০০৮ চনত ভাৰতৰ প্ৰথম ব্যক্তিগত অলিম্পিক স্বৰ্ণ জয় কৰিছিল।"))
+        "অভিনৱ বিন্দ্ৰাই 2008 চনত ভাৰতৰ প্ৰথম ব্যক্তিগত অলিম্পিক স্বৰ্ণ জয় কৰিছিল।"))
     A(R("The Khel Ratna award has been renamed after which sportsperson?",
         "খেল ৰত্ন বঁটাৰ নাম কোনজন ক্ৰীড়াবিদৰ নামেৰে ৰখা হৈছে?",
         [("Major Dhyan Chand", "মেজৰ ধ্যানচান্দ"), ("Milkha Singh", "মিলখা সিং"), ("Sachin Tendulkar", "সচিন তেণ্ডুলকাৰ"), ("P. T. Usha", "পি. টি. ঊষা")], 0,
@@ -334,9 +334,9 @@ def rows():
         "কপৌ ফুল অসমৰ ৰাজ্যিক ফুল।"))
     A(R("In which year was the Gauhati High Court established?",
         "গুৱাহাটী উচ্চ ন্যায়ালয় কোন বছৰত স্থাপিত হৈছিল?",
-        [("1948", "১৯৪৮"), ("1950", "১৯৫০"), ("1956", "১৯৫৬"), ("1972", "১৯৭২")], 0,
+        [("1948", "1948"), ("1950", "1950"), ("1956", "1956"), ("1972", "1972")], 0,
         "The Gauhati High Court was established in 1948.",
-        "গুৱাহাটী উচ্চ ন্যায়ালয় ১৯৪৮ চনত স্থাপিত হৈছিল।"))
+        "গুৱাহাটী উচ্চ ন্যায়ালয় 1948 চনত স্থাপিত হৈছিল।"))
     A(R("Which Assamese language writer is known as 'Biswa Kabi'?",
         "কোনজন অসমীয়া সাহিত্যিক 'বিশ্ব কবি' নামেৰে জনা যায়?",
         [("Rabindranath Tagore", "ৰবীন্দ্ৰনাথ ঠাকুৰ"), ("Lakshminath Bezbaroa", "লক্ষ্মীনাথ বেজবৰুৱা"), ("Hem Barua", "হেম বৰুৱা"), ("Jyoti Prasad Agarwala", "জ্যোতি প্ৰসাদ আগৰৱালা")], 0,

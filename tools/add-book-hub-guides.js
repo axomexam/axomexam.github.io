@@ -123,7 +123,7 @@ function block({ title, titleAs, guide, topics, counts, route }) {
   const headEn = route === "" ? "How to use this book" : `How to prepare ${esc(title)}`;
   const headAs = route === "" ? "এই কিতাপ কেনেকৈ ব্যৱহাৰ কৰিব" : `${esc(titleAs)} কেনেকৈ প্ৰস্তুতি ল'ব`;
   const total = topics.reduce((a, [leaf]) => a + (counts[leaf] || 0), 0);
-  const asDigits = (v) => String(v).replace(/[0-9]/g, (d) => "০১২৩৪৫৬৭৮৯"[+d]);
+  const asDigits = (v) => String(v).replace(/[0-9]/g, (d) => "0123456789"[+d]);
   const book = route === "" ? publishedTotals() : { topics: topics.length, questions: total };
   const fill = (text, digits) => text
     .replace("{topics}", digits ? asDigits(book.topics) : String(book.topics))

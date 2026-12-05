@@ -106,7 +106,7 @@ for p, n in [(15, 1500), (24, 850), (12.5, 640), (35, 240), (18, 1250), (45, 720
         f"{n} ৰ {as_num(fmt(p))}% কিমান?",
         fmt(ans), wrongs_num(ans, [n / 10, -n / 20, n / 100]),
         f"{fmt(p)}% of {n} = ({fmt(p)} ÷ 100) × {n} = {fmt(ans)}.",
-        f"{n} ৰ {as_num(fmt(p))}% = ({as_num(fmt(p))} ÷ ১০০) × {n} = {as_num(fmt(ans))}।",
+        f"{n} ৰ {as_num(fmt(p))}% = ({as_num(fmt(p))} ÷ 100) × {n} = {as_num(fmt(ans))}।",
         "arith_percent", [p, n], SRC["arith_percent"])
 
 # 5. Work together
@@ -117,7 +117,7 @@ for x, y in [(18, 9), (12, 6), (10, 15), (20, 30), (8, 24), (16, 48)]:
         f"A এ এটা কাম {x} দিনত আৰু B এ {y} দিনত কৰিব পাৰে। দুয়ো একেলগে কাম কৰিলে কিমান দিনত শেষ কৰিব?",
         fmt(ans), wrongs_num(ans, [1, -1, 2]),
         f"One day's work = 1/{x} + 1/{y} = ({y}+{x})/{x*y}; time = {x*y}/{x+y} = {fmt(ans)} days.",
-        f"এদিনৰ কাম = ১/{x} + ১/{y} = ({y}+{x})/{x*y}; সময় = {x*y}/{x+y} = {as_num(fmt(ans))} দিন।",
+        f"এদিনৰ কাম = 1/{x} + 1/{y} = ({y}+{x})/{x*y}; সময় = {x*y}/{x+y} = {as_num(fmt(ans))} দিন।",
         "arith_work", [x, y], SRC["arith_work"])
 
 # 6. Speed and distance
@@ -139,7 +139,7 @@ for p, r, t in [(2500, 12, 5), (4800, 8, 3), (7200, 10, 2.5), (15000, 6, 4), (90
         f"Rs {p} ৰ ওপৰত বছৰি {as_num(fmt(r))}% হাৰে {as_num(fmt(t))} বছৰৰ সৰল সুত নিৰ্ণয় কৰা।",
         fmt(ans), wrongs_num(ans, [p / 10, -p / 20, 100]),
         f"SI = P × R × T ÷ 100 = {p} × {fmt(r)} × {fmt(t)} ÷ 100 = Rs {fmt(ans)}.",
-        f"সৰল সুত = P × R × T ÷ ১০০ = {p} × {as_num(fmt(r))} × {as_num(fmt(t))} ÷ ১০০ = Rs {as_num(fmt(ans))}।",
+        f"সৰল সুত = P × R × T ÷ 100 = {p} × {as_num(fmt(r))} × {as_num(fmt(t))} ÷ 100 = Rs {as_num(fmt(ans))}।",
         "arith_si", [p, r, t], SRC["arith_si"])
 
 # 8. Profit per cent
@@ -150,7 +150,7 @@ for cp, p in [(1200, 15), (800, 25), (1500, 12), (2400, 8), (960, 20), (1800, 10
         f"Rs {cp} ত কিনা এটা বস্তু {p}% লাভত বিক্ৰী কৰা হ'ল। বিক্ৰী মূল্য কিমান?",
         fmt(ans), wrongs_num(ans, [cp * p / 100, -cp * p / 200, 50]),
         f"SP = CP × (100 + profit%) ÷ 100 = {cp} × {100+p} ÷ 100 = Rs {fmt(ans)}.",
-        f"বিক্ৰী মূল্য = ক্ৰয় মূল্য × (১০০ + লাভ%) ÷ ১০০ = {cp} × {100+p} ÷ ১০০ = Rs {as_num(fmt(ans))}।",
+        f"বিক্ৰী মূল্য = ক্ৰয় মূল্য × (100 + লাভ%) ÷ 100 = {cp} × {100+p} ÷ 100 = Rs {as_num(fmt(ans))}।",
         "arith_profit", [cp, p], SRC["arith_profit"])
 
 # 9. Age ratio
@@ -172,7 +172,7 @@ for num, den, litres in [(5, 8, 45), (2, 5, 60), (3, 4, 30), (1, 3, 80), (7, 10,
         f"এটা টেংকী {num}/{den} ভৰ্তি। {litres} লিটাৰ যোগ কৰিলে ই সম্পূৰ্ণৰূপে ভৰে। টেংকীৰ ধাৰণক্ষমতা কিমান?",
         fmt(ans), wrongs_num(ans, [litres, -litres / 2, 20]),
         f"Empty part = 1 − {num}/{den} = {den-num}/{den}; capacity = {litres} × {den}/{den-num} = {fmt(ans)} litres.",
-        f"খালী অংশ = ১ − {num}/{den} = {den-num}/{den}; ধাৰণক্ষমতা = {litres} × {den}/{den-num} = {as_num(fmt(ans))} লিটাৰ।",
+        f"খালী অংশ = 1 − {num}/{den} = {den-num}/{den}; ধাৰণক্ষমতা = {litres} × {den}/{den-num} = {as_num(fmt(ans))} লিটাৰ।",
         "arith_tank", [num, den, litres], SRC["arith_tank"])
 
 # 11. Number series
@@ -201,7 +201,7 @@ for n, r in [(40, 12), (35, 8), (50, 27), (60, 45), (25, 7), (48, 33)]:
         f"{n} জন ছাত্ৰ-ছাত্ৰীৰ শ্ৰেণীত ৰিতু ওপৰৰ পৰা {r} তম। তলৰ পৰা তেওঁৰ স্থান কিমান?",
         ans, wrongs_num(ans, [2, -2, 1]),
         f"Rank from bottom = total − rank from top + 1 = {n} − {r} + 1 = {ans}.",
-        f"তলৰ পৰা স্থান = মুঠ − ওপৰৰ পৰা স্থান + ১ = {n} − {r} + ১ = {as_num(ans)}।",
+        f"তলৰ পৰা স্থান = মুঠ − ওপৰৰ পৰা স্থান + 1 = {n} − {r} + 1 = {as_num(ans)}।",
         "arith_rank", [n, r], SRC["arith_rank"])
 
 # 13. Partnership
@@ -234,7 +234,7 @@ for x, y in [(6, 12), (8, 24), (10, 15), (4, 12), (9, 12), (12, 18)]:
         f"এটা নলে {x} ঘণ্টাত টেংকী ভৰ্তি কৰে আৰু এটা নিগৰি নলে {y} ঘণ্টাত খালী কৰে। দুয়ো একেলগে খুলিলে কিমান ঘণ্টাত টেংকী ভৰিব?",
         fmt(ans), wrongs_num(ans, [1, -1, 2]),
         f"Net filling in 1 hour = 1/{x} − 1/{y} = {y-x}/{x*y}; time = {x*y}/{y-x} = {fmt(ans)} hours.",
-        f"১ ঘণ্টাত নেট ভৰা = ১/{x} − ১/{y} = {y-x}/{x*y}; সময় = {x*y}/{y-x} = {as_num(fmt(ans))} ঘণ্টা।",
+        f"1 ঘণ্টাত নেট ভৰা = 1/{x} − 1/{y} = {y-x}/{x*y}; সময় = {x*y}/{y-x} = {as_num(fmt(ans))} ঘণ্টা।",
         "arith_pipes", [x, y], SRC["arith_pipes"])
 
 # 16. Boats and streams
@@ -245,7 +245,7 @@ for d, u in [(18, 12), (20, 10), (24, 16), (15, 9), (22, 14), (16, 8)]:
         f"এখন নাওৱে সোঁতৰ সৈতে {d} km/h আৰু সোঁতৰ বিৰুদ্ধে {u} km/h গতি কৰে। স্থিৰ পানীত তাৰ গতি কিমান?",
         fmt(ans), wrongs_num(ans, [2, -2, 1]),
         f"Speed in still water = (downstream + upstream) ÷ 2 = ({d}+{u}) ÷ 2 = {fmt(ans)} km/h.",
-        f"স্থিৰ পানীত গতি = (সোঁতৰ সৈতে + সোঁতৰ বিৰুদ্ধে) ÷ ২ = ({d}+{u}) ÷ ২ = {as_num(fmt(ans))} km/h।",
+        f"স্থিৰ পানীত গতি = (সোঁতৰ সৈতে + সোঁতৰ বিৰুদ্ধে) ÷ 2 = ({d}+{u}) ÷ 2 = {as_num(fmt(ans))} km/h।",
         "arith_boat", [d, u], SRC["arith_boat"])
 
 # 17. Largest fraction
@@ -304,7 +304,7 @@ for nums in [(12, 18, 24, 30, 36), (45, 50, 55, 60, 65), (8, 12, 16, 20, 24), (7
         f"এখন দোকানৰ পাঁচ দিনৰ দৈনিক বিক্ৰী {nums[0]}, {nums[1]}, {nums[2]}, {nums[3]} আৰু {nums[4]} আছিল। দৈনিক গড় বিক্ৰী কিমান আছিল?",
         fmt(ans), wrongs_num(ans, [5, -5, 10]),
         f"Average = total ÷ 5 = {sum(nums)} ÷ 5 = {fmt(ans)}.",
-        f"গড় = মুঠ ÷ ৫ = {sum(nums)} ÷ ৫ = {as_num(fmt(ans))}।",
+        f"গড় = মুঠ ÷ 5 = {sum(nums)} ÷ 5 = {as_num(fmt(ans))}।",
         "arith_data", list(nums), SRC["arith_data"])
 
 write_bank("arithmetic-reasoning", rows)

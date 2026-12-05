@@ -77,7 +77,7 @@ module.exports = {
       "Traps: reversing left/right, not subtracting opposite legs, mis-naming an intermediate direction.",
     ],
     as: [
-      "সোঁ ঘূৰণ = ৯০° ঘড়ীৰ দিশ; বাওঁ ঘূৰণ = ৯০° ঘড়ীৰ বিপৰীত দিশ।",
+      "সোঁ ঘূৰণ = 90° ঘড়ীৰ দিশ; বাওঁ ঘূৰণ = 90° ঘড়ীৰ বিপৰীত দিশ।",
       "মুঠ দিশ: উত্তৰ-দক্ষিণ আৰু পূব-পশ্চিম ভৰি যোগ কৰি দুটা চিহ্ন পঢ়ক।",
       "আৰম্ভণিৰ পৰা দূৰত্ব: দুটা মুঠত পাইথাগোৰাচ; এটা মানক ত্ৰিগুণ বিচাৰক।",
       "ত্ৰিগুণ: 3-4-5, 6-8-10, 5-12-13, 8-15-17, 7-24-25, 20-21-29।",
@@ -113,7 +113,7 @@ module.exports = {
       q: { en: "How are compass-rotation questions solved?", as: "কম্পাছ-ঘূৰণ প্ৰশ্ন কেনেকৈ সমাধান কৰা হয়?" },
       a: {
         en: "Draw the four cardinal directions, apply the stated change to each, and read off the required direction. A right turn is ninety degrees clockwise and a left turn ninety degrees anticlockwise, so a 135° clockwise turn from north reaches south-east.",
-        as: "চাৰিটা মূল দিশ আঁকি, প্ৰতিটোত দিয়া পৰিৱৰ্তন প্ৰয়োগ কৰি প্ৰয়োজনীয় দিশ পঢ়ক। সোঁ ঘূৰণ নব্বৈ ডিগ্ৰী ঘড়ীৰ দিশ আৰু বাওঁ ঘূৰণ নব্বৈ ডিগ্ৰী ঘড়ীৰ বিপৰীত দিশ, গতিকে উত্তৰৰ পৰা ১৩৫° ঘড়ীৰ দিশত ঘূৰণ দক্ষিণ-পূব পায়।",
+        as: "চাৰিটা মূল দিশ আঁকি, প্ৰতিটোত দিয়া পৰিৱৰ্তন প্ৰয়োগ কৰি প্ৰয়োজনীয় দিশ পঢ়ক। সোঁ ঘূৰণ নব্বৈ ডিগ্ৰী ঘড়ীৰ দিশ আৰু বাওঁ ঘূৰণ নব্বৈ ডিগ্ৰী ঘড়ীৰ বিপৰীত দিশ, গতিকে উত্তৰৰ পৰা 135° ঘড়ীৰ দিশত ঘূৰণ দক্ষিণ-পূব পায়।",
       },
     },
     {

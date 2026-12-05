@@ -52,7 +52,7 @@ for F_age, S_age in [(45, 15), (50, 20), (42, 12), (55, 25), (48, 18)]:
         f"এজন পিতাৰ বয়স {as_num(F_age)} বছৰ আৰু পুত্ৰৰ {as_num(S_age)} বছৰ। কিমান বছৰৰ পিছত পিতাৰ বয়স পুত্ৰৰ দুগুণ হ'ব?",
         F_age - 2 * S_age, [F_age - S_age, abs(F_age - 2 * S_age) + 1, F_age // 2, S_age],
         f"Let it happen after x years: {F_age}+x = 2({S_age}+x). Solving gives x = {F_age-2*S_age} years.",
-        f"{as_num(F_age)}+x = ২({as_num(S_age)}+x) সমাধান কৰিলে x = {as_num(F_age-2*S_age)} বছৰ।")
+        f"{as_num(F_age)}+x = 2({as_num(S_age)}+x) সমাধান কৰিলে x = {as_num(F_age-2*S_age)} বছৰ।")
 
 # 5. sum and difference
 for S, D in [(60, 10), (48, 12), (72, 8), (90, 20), (54, 6)]:
@@ -60,7 +60,7 @@ for S, D in [(60, 10), (48, 12), (72, 8), (90, 20), (54, 6)]:
         f"A আৰু B ৰ বয়সৰ যোগফল {as_num(S)} বছৰ আৰু পাৰ্থক্য {as_num(D)} বছৰ। ডাঙৰজনৰ বয়স নিৰ্ণয় কৰা।",
         (S + D) // 2, [(S - D) // 2, S, D, S // 2],
         f"Elder age = (sum + difference)/2 = ({S}+{D})/2 = {(S+D)//2} years.",
-        f"ডাঙৰজনৰ বয়স = ({as_num(S)}+{as_num(D)})/২ = {as_num((S+D)//2)} বছৰ।")
+        f"ডাঙৰজনৰ বয়স = ({as_num(S)}+{as_num(D)})/2 = {as_num((S+D)//2)} বছৰ।")
 
 # 6. father n times now, m times later
 for n, m, k in [(4, 3, 6), (3, 2, 12), (4, 2, 10), (5, 3, 10)]:

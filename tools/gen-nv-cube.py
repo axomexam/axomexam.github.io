@@ -6,7 +6,7 @@ sys.path.insert(0, "tools")
 import nv_shapes as S
 from nv_bank import append_nv
 
-AS = "০১২৩৪৫৬৭৮৯"
+AS = "0123456789"
 def A(n):
     return str(n).translate(str.maketrans("0123456789", AS))
 
@@ -108,7 +108,7 @@ for v in range(1, 7):
         f"এটা প্ৰামাণ্য লুডুত ওপৰৰ পিঠিত {A(v)} আছে। ইয়াৰ বিপৰীত পিঠিৰ সংখ্যা",
         die(v, others[0], others[1]), opp, others,
         f"In a standard die the opposite faces always add up to 7, so the opposite of {v} is 7 - {v} = {opp}.",
-        f"প্ৰামাণ্য লুডুত বিপৰীত পিঠিৰ সংখ্যাৰ যোগফল ৭, সেয়ে {A(v)} ৰ বিপৰীত পিঠিত ৭ - {A(v)} = {A(opp)}।")
+        f"প্ৰামাণ্য লুডুত বিপৰীত পিঠিৰ সংখ্যাৰ যোগফল 7, সেয়ে {A(v)} ৰ বিপৰীত পিঠিত 7 - {A(v)} = {A(opp)}।")
 
 # ---- two views of the same die ---------------------------------------
 # five numbers visible, the sixth sits opposite the shared face
@@ -174,12 +174,12 @@ for n in range(3, 8):
         f"{base[1]} কিমানটা একক ঘনকৰ ঠিক দুটা পিঠিত ৰং আছে?",
         cube(n), two, [corner, one, none],
         f"Each of the 12 edges leaves {n - 2} cubes with two painted faces, so 12 x {n - 2} = {two}.",
-        f"১২ টা কাষৰ প্ৰতিটোত {A(n - 2)} টা ঘনকত দুটা ৰঙীন পিঠি থাকে, সেয়ে ১২ × {A(n - 2)} = {A(two)}।")
+        f"12 টা কাষৰ প্ৰতিটোত {A(n - 2)} টা ঘনকত দুটা ৰঙীন পিঠি থাকে, সেয়ে 12 × {A(n - 2)} = {A(two)}।")
     add(f"{base[0]} How many unit cubes have exactly one face painted?",
         f"{base[1]} কিমানটা একক ঘনকৰ ঠিক এটা পিঠিত ৰং আছে?",
         cube(n), one, [two, none, corner],
         f"Each of the 6 faces carries a {n - 2} by {n - 2} block of such cubes, so 6 x {n - 2}^2 = {one}.",
-        f"৬ টা পিঠিৰ প্ৰতিটোত {A(n - 2)} × {A(n - 2)} টা ঘনক থাকে, সেয়ে ৬ × {A(n - 2)}² = {A(one)}।")
+        f"6 টা পিঠিৰ প্ৰতিটোত {A(n - 2)} × {A(n - 2)} টা ঘনক থাকে, সেয়ে 6 × {A(n - 2)}² = {A(one)}।")
     add(f"{base[0]} How many unit cubes have no face painted?",
         f"{base[1]} কিমানটা একক ঘনকৰ কোনো পিঠিত ৰং নাই?",
         cube(n), none, [one, two, corner],

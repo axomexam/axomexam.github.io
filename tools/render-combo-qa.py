@@ -25,7 +25,7 @@ CHECK = "--check" in sys.argv
 LEAVES = ["hcf-lcm", "fractions-decimals", "square-cube-roots", "surds-indices",
           "percentage", "profit-loss", "discount", "simple-compound-interest",
           "ratio-proportion", "partnership", "mixture-alligation", "work-wages", "pipes-cisterns", "time-speed-distance", "problems-on-ages", "area-perimeter-2d", "surface-area-volume-3d", "boats-streams", "algebra-data-interpretation"]
-AS_DIGITS = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
+AS_DIGITS = str.maketrans("0123456789", "0123456789")
 AS_LETTERS = ["ক", "খ", "গ", "ঘ"]
 EN_LETTERS = ["A", "B", "C", "D"]
 SECTION_OPEN = '<section class="section" style="padding-bottom:40px;"><!-- axo-static-qa -->'

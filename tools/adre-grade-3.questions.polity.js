@@ -13,25 +13,25 @@ module.exports = {
    "options": [
     {
      "en": "26 November 1949",
-     "as": "২৬ নৱেম্বৰ ১৯৪৯"
+     "as": "26 নৱেম্বৰ 1949"
     },
     {
      "en": "26 January 1950",
-     "as": "২৬ জানুৱাৰী ১৯৫০"
+     "as": "26 জানুৱাৰী 1950"
     },
     {
      "en": "15 August 1947",
-     "as": "১৫ আগষ্ট ১৯৪৭"
+     "as": "15 আগষ্ট 1947"
     },
     {
      "en": "9 December 1946",
-     "as": "৯ ডিচেম্বৰ ১৯৪৬"
+     "as": "9 ডিচেম্বৰ 1946"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The Constitution was adopted on 26 November 1949.",
-    "as": "সংবিধান ২৬ নৱেম্বৰ ১৯৪৯ চনত গ্ৰহণ কৰা হৈছিল।"
+    "as": "সংবিধান 26 নৱেম্বৰ 1949 চনত গ্ৰহণ কৰা হৈছিল।"
    }
   },
   {
@@ -43,25 +43,25 @@ module.exports = {
    "options": [
     {
      "en": "26 November 1949",
-     "as": "২৬ নৱেম্বৰ ১৯৪৯"
+     "as": "26 নৱেম্বৰ 1949"
     },
     {
      "en": "15 August 1947",
-     "as": "১৫ আগষ্ট ১৯৪৭"
+     "as": "15 আগষ্ট 1947"
     },
     {
      "en": "26 January 1950",
-     "as": "২৬ জানুৱাৰী ১৯৫০"
+     "as": "26 জানুৱাৰী 1950"
     },
     {
      "en": "26 January 1949",
-     "as": "২৬ জানুৱাৰী ১৯৪৯"
+     "as": "26 জানুৱাৰী 1949"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The Constitution came into force on 26 January 1950, celebrated as Republic Day.",
-    "as": "সংবিধান ২৬ জানুৱাৰী ১৯৫০ চনত কাৰ্যকৰী হৈছিল, যি দিনটো গণৰাজ্য দিৱস হিচাপে পালন কৰা হয়।"
+    "as": "সংবিধান 26 জানুৱাৰী 1950 চনত কাৰ্যকৰী হৈছিল, যি দিনটো গণৰাজ্য দিৱস হিচাপে পালন কৰা হয়।"
    }
   },
   {
@@ -73,11 +73,11 @@ module.exports = {
    "options": [
     {
      "en": "Dr. B. R. Ambedkar",
-     "as": "ড০ বি আৰ আম্বেদকাৰ"
+     "as": "ড0 বি আৰ আম্বেদকাৰ"
     },
     {
      "en": "Dr. Rajendra Prasad",
-     "as": "ড০ ৰাজেন্দ্ৰ প্ৰসাদ"
+     "as": "ড0 ৰাজেন্দ্ৰ প্ৰসাদ"
     },
     {
      "en": "Jawaharlal Nehru",
@@ -91,7 +91,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Dr. Rajendra Prasad was the Chairman of the Constituent Assembly.",
-    "as": "ড০ ৰাজেন্দ্ৰ প্ৰসাদ গণপৰিষদৰ সভাপতি আছিল।"
+    "as": "ড0 ৰাজেন্দ্ৰ প্ৰসাদ গণপৰিষদৰ সভাপতি আছিল।"
    }
   },
   {
@@ -103,7 +103,7 @@ module.exports = {
    "options": [
     {
      "en": "Dr. Rajendra Prasad",
-     "as": "ড০ ৰাজেন্দ্ৰ প্ৰসাদ"
+     "as": "ড0 ৰাজেন্দ্ৰ প্ৰসাদ"
     },
     {
      "en": "B. N. Rau",
@@ -115,13 +115,13 @@ module.exports = {
     },
     {
      "en": "Dr. B. R. Ambedkar",
-     "as": "ড০ বি আৰ আম্বেদকাৰ"
+     "as": "ড0 বি আৰ আম্বেদকাৰ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Dr. B. R. Ambedkar chaired the Drafting Committee.",
-    "as": "ড০ বি আৰ আম্বেদকাৰে খচৰা প্ৰস্তুতি সমিতিৰ অধ্যক্ষতা কৰিছিল।"
+    "as": "ড0 বি আৰ আম্বেদকাৰে খচৰা প্ৰস্তুতি সমিতিৰ অধ্যক্ষতা কৰিছিল।"
    }
   },
   {
@@ -141,7 +141,7 @@ module.exports = {
     },
     {
      "en": "Dr. B. R. Ambedkar",
-     "as": "ড০ বি আৰ আম্বেদকাৰ"
+     "as": "ড0 বি আৰ আম্বেদকাৰ"
     },
     {
      "en": "Rajendra Prasad",
@@ -151,7 +151,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Dr. B. R. Ambedkar is called the chief architect of the Constitution.",
-    "as": "ড০ বি আৰ আম্বেদকাৰক সংবিধানৰ মুখ্য স্থপতি বুলি কোৱা হয়।"
+    "as": "ড0 বি আৰ আম্বেদকাৰক সংবিধানৰ মুখ্য স্থপতি বুলি কোৱা হয়।"
    }
   },
   {
@@ -181,7 +181,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "M. N. Roy first proposed the idea of a Constituent Assembly in 1934.",
-    "as": "এম এন ৰয়ে ১৯৩৪ চনত প্ৰথমে গণপৰিষদৰ ধাৰণা প্ৰস্তাৱ কৰিছিল।"
+    "as": "এম এন ৰয়ে 1934 চনত প্ৰথমে গণপৰিষদৰ ধাৰণা প্ৰস্তাৱ কৰিছিল।"
    }
   },
   {
@@ -193,25 +193,25 @@ module.exports = {
    "options": [
     {
      "en": "3 years",
-     "as": "৩ বছৰ"
+     "as": "3 বছৰ"
     },
     {
      "en": "2 years 11 months 18 days",
-     "as": "২ বছৰ ১১ মাহ ১৮ দিন"
+     "as": "2 বছৰ 11 মাহ 18 দিন"
     },
     {
      "en": "1 year 6 months",
-     "as": "১ বছৰ ৬ মাহ"
+     "as": "1 বছৰ 6 মাহ"
     },
     {
      "en": "4 years",
-     "as": "৪ বছৰ"
+     "as": "4 বছৰ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "It took 2 years, 11 months and 18 days.",
-    "as": "ই ২ বছৰ, ১১ মাহ আৰু ১৮ দিন সময় লৈছিল।"
+    "as": "ই 2 বছৰ, 11 মাহ আৰু 18 দিন সময় লৈছিল।"
    }
   },
   {
@@ -227,7 +227,7 @@ module.exports = {
     },
     {
      "en": "Dr. Rajendra Prasad",
-     "as": "ড০ ৰাজেন্দ্ৰ প্ৰসাদ"
+     "as": "ড0 ৰাজেন্দ্ৰ প্ৰসাদ"
     },
     {
      "en": "B. R. Ambedkar",
@@ -241,7 +241,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Dr. Rajendra Prasad was the permanent President; Sachchidananda Sinha was the temporary chairman.",
-    "as": "ড০ ৰাজেন্দ্ৰ প্ৰসাদ স্থায়ী সভাপতি আছিল; সচ্চিদানন্দ সিনহা অস্থায়ী সভাপতি আছিল।"
+    "as": "ড0 ৰাজেন্দ্ৰ প্ৰসাদ স্থায়ী সভাপতি আছিল; সচ্চিদানন্দ সিনহা অস্থায়ী সভাপতি আছিল।"
    }
   },
   {
@@ -257,11 +257,11 @@ module.exports = {
     },
     {
      "en": "Government of India Act 1935",
-     "as": "ভাৰত চৰকাৰ আইন ১৯৩৫"
+     "as": "ভাৰত চৰকাৰ আইন 1935"
     },
     {
      "en": "Cabinet Mission Plan, 1946",
-     "as": "কেবিনেট মিছন পৰিকল্পনা, ১৯৪৬"
+     "as": "কেবিনেট মিছন পৰিকল্পনা, 1946"
     },
     {
      "en": "Simon Commission",
@@ -271,7 +271,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The Constituent Assembly was constituted under the Cabinet Mission Plan, 1946.",
-    "as": "গণপৰিষদ কেবিনেট মিছন পৰিকল্পনা, ১৯৪৬ অনুসৰি গঠিত হৈছিল।"
+    "as": "গণপৰিষদ কেবিনেট মিছন পৰিকল্পনা, 1946 অনুসৰি গঠিত হৈছিল।"
    }
   },
   {
@@ -283,25 +283,25 @@ module.exports = {
    "options": [
     {
      "en": "About 389",
-     "as": "প্ৰায় ৩৮৯"
+     "as": "প্ৰায় 389"
     },
     {
      "en": "About 500",
-     "as": "প্ৰায় ৫০০"
+     "as": "প্ৰায় 500"
     },
     {
      "en": "About 200",
-     "as": "প্ৰায় ২০০"
+     "as": "প্ৰায় 200"
     },
     {
      "en": "About 299",
-     "as": "প্ৰায় ২৯৯"
+     "as": "প্ৰায় 299"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "About 299 members were present when the Constitution was adopted.",
-    "as": "সংবিধান গ্ৰহণৰ সময়ত প্ৰায় ২৯৯ জন সদস্য উপস্থিত আছিল।"
+    "as": "সংবিধান গ্ৰহণৰ সময়ত প্ৰায় 299 জন সদস্য উপস্থিত আছিল।"
    }
   },
   {
@@ -331,7 +331,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Jawaharlal Nehru moved the Objectives Resolution in December 1946.",
-    "as": "জৱাহৰলাল নেহৰুৱে ১৯৪৬ চনৰ ডিচেম্বৰত উদ্দেশ্য প্ৰস্তাৱ উত্থাপন কৰিছিল।"
+    "as": "জৱাহৰলাল নেহৰুৱে 1946 চনৰ ডিচেম্বৰত উদ্দেশ্য প্ৰস্তাৱ উত্থাপন কৰিছিল।"
    }
   },
   {
@@ -368,7 +368,7 @@ module.exports = {
    "id": "constitution-preamble-rights-013",
    "q": {
     "en": "Which words were added to the Preamble by the 42nd Amendment?",
-    "as": "৪২ সংখ্যক সংশোধনীয়ে প্ৰস্তাৱনাত কোন শব্দবোৰ যোগ কৰিছিল?"
+    "as": "42 সংখ্যক সংশোধনীয়ে প্ৰস্তাৱনাত কোন শব্দবোৰ যোগ কৰিছিল?"
    },
    "options": [
     {
@@ -391,7 +391,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "The 42nd Amendment (1976) added Socialist, Secular and Integrity.",
-    "as": "৪২ সংখ্যক সংশোধনীয়ে (১৯৭৬) সমাজবাদী, ধৰ্মনিপেক্ষ আৰু অখণ্ডতা যোগ কৰিছিল।"
+    "as": "42 সংখ্যক সংশোধনীয়ে (1976) সমাজবাদী, ধৰ্মনিপেক্ষ আৰু অখণ্ডতা যোগ কৰিছিল।"
    }
   },
   {
@@ -403,25 +403,25 @@ module.exports = {
    "options": [
     {
      "en": "1950",
-     "as": "১৯৫০"
+     "as": "1950"
     },
     {
      "en": "1971",
-     "as": "১৯৭১"
+     "as": "1971"
     },
     {
      "en": "1980",
-     "as": "১৯৮০"
+     "as": "1980"
     },
     {
      "en": "1976",
-     "as": "১৯৭৬"
+     "as": "1976"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "They were added by the 42nd Amendment in 1976.",
-    "as": "ইবোৰ ১৯৭৬ চনত ৪২ সংখ্যক সংশোধনীৰ দ্বাৰা যোগ কৰা হৈছিল।"
+    "as": "ইবোৰ 1976 চনত 42 সংখ্যক সংশোধনীৰ দ্বাৰা যোগ কৰা হৈছিল।"
    }
   },
   {
@@ -451,7 +451,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "The Preamble has been amended only once, by the 42nd Amendment.",
-    "as": "প্ৰস্তাৱনা কেৱল এবাৰ, ৪২ সংখ্যক সংশোধনীৰ দ্বাৰা সংশোধন কৰা হৈছে।"
+    "as": "প্ৰস্তাৱনা কেৱল এবাৰ, 42 সংখ্যক সংশোধনীৰ দ্বাৰা সংশোধন কৰা হৈছে।"
    }
   },
   {
@@ -613,25 +613,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 19",
-     "as": "অনুচ্ছেদ ১৯"
+     "as": "অনুচ্ছেদ 19"
     },
     {
      "en": "Article 21",
-     "as": "অনুচ্ছেদ ২১"
+     "as": "অনুচ্ছেদ 21"
     },
     {
      "en": "Article 32",
-     "as": "অনুচ্ছেদ ৩২"
+     "as": "অনুচ্ছেদ 32"
     },
     {
      "en": "Article 14",
-     "as": "অনুচ্ছেদ ১৪"
+     "as": "অনুচ্ছেদ 14"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 14 guarantees equality before the law.",
-    "as": "অনুচ্ছেদ ১৪ আইনৰ আগত সমতা নিশ্চিত কৰে।"
+    "as": "অনুচ্ছেদ 14 আইনৰ আগত সমতা নিশ্চিত কৰে।"
    }
   },
   {
@@ -643,25 +643,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 15",
-     "as": "অনুচ্ছেদ ১৫"
+     "as": "অনুচ্ছেদ 15"
     },
     {
      "en": "Article 14",
-     "as": "অনুচ্ছেদ ১৪"
+     "as": "অনুচ্ছেদ 14"
     },
     {
      "en": "Article 16",
-     "as": "অনুচ্ছেদ ১৬"
+     "as": "অনুচ্ছেদ 16"
     },
     {
      "en": "Article 17",
-     "as": "অনুচ্ছেদ ১৭"
+     "as": "অনুচ্ছেদ 17"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Article 14 guarantees equality before the law.",
-    "as": "অনুচ্ছেদ ১৪ আইনৰ আগত সমতা নিশ্চিত কৰে।"
+    "as": "অনুচ্ছেদ 14 আইনৰ আগত সমতা নিশ্চিত কৰে।"
    }
   },
   {
@@ -673,25 +673,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 17",
-     "as": "অনুচ্ছেদ ১৭"
+     "as": "অনুচ্ছেদ 17"
     },
     {
      "en": "Article 14",
-     "as": "অনুচ্ছেদ ১৪"
+     "as": "অনুচ্ছেদ 14"
     },
     {
      "en": "Article 15",
-     "as": "অনুচ্ছেদ ১৫"
+     "as": "অনুচ্ছেদ 15"
     },
     {
      "en": "Article 18",
-     "as": "অনুচ্ছেদ ১৮"
+     "as": "অনুচ্ছেদ 18"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Article 17 abolishes untouchability.",
-    "as": "অনুচ্ছেদ ১৭ অস্পৃশ্যতা বিলোপ কৰে।"
+    "as": "অনুচ্ছেদ 17 অস্পৃশ্যতা বিলোপ কৰে।"
    }
   },
   {
@@ -703,25 +703,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 18",
-     "as": "অনুচ্ছেদ ১৮"
+     "as": "অনুচ্ছেদ 18"
     },
     {
      "en": "Article 17",
-     "as": "অনুচ্ছেদ ১৭"
+     "as": "অনুচ্ছেদ 17"
     },
     {
      "en": "Article 16",
-     "as": "অনুচ্ছেদ ১৬"
+     "as": "অনুচ্ছেদ 16"
     },
     {
      "en": "Article 19",
-     "as": "অনুচ্ছেদ ১৯"
+     "as": "অনুচ্ছেদ 19"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Article 18 abolishes titles.",
-    "as": "অনুচ্ছেদ ১৮ উপাধি বিলোপ কৰে।"
+    "as": "অনুচ্ছেদ 18 উপাধি বিলোপ কৰে।"
    }
   },
   {
@@ -733,25 +733,25 @@ module.exports = {
    "options": [
     {
      "en": "Articles 19 to 22",
-     "as": "অনুচ্ছেদ ১৯ ৰ পৰা ২২"
+     "as": "অনুচ্ছেদ 19 ৰ পৰা 22"
     },
     {
      "en": "Articles 14 to 18",
-     "as": "অনুচ্ছেদ ১৪ ৰ পৰা ১৮"
+     "as": "অনুচ্ছেদ 14 ৰ পৰা 18"
     },
     {
      "en": "Articles 23 to 24",
-     "as": "অনুচ্ছেদ ২৩ ৰ পৰা ২৪"
+     "as": "অনুচ্ছেদ 23 ৰ পৰা 24"
     },
     {
      "en": "Articles 25 to 28",
-     "as": "অনুচ্ছেদ ২৫ ৰ পৰা ২৮"
+     "as": "অনুচ্ছেদ 25 ৰ পৰা 28"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Right to Freedom is covered by Articles 19 to 22.",
-    "as": "স্বাধীনতাৰ অধিকাৰ অনুচ্ছেদ ১৯ ৰ পৰা ২২ লৈকে অন্তৰ্ভুক্ত।"
+    "as": "স্বাধীনতাৰ অধিকাৰ অনুচ্ছেদ 19 ৰ পৰা 22 লৈকে অন্তৰ্ভুক্ত।"
    }
   },
   {
@@ -763,25 +763,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 20",
-     "as": "অনুচ্ছেদ ২০"
+     "as": "অনুচ্ছেদ 20"
     },
     {
      "en": "Article 21",
-     "as": "অনুচ্ছেদ ২১"
+     "as": "অনুচ্ছেদ 21"
     },
     {
      "en": "Article 22",
-     "as": "অনুচ্ছেদ ২২"
+     "as": "অনুচ্ছেদ 22"
     },
     {
      "en": "Article 19",
-     "as": "অনুচ্ছেদ ১৯"
+     "as": "অনুচ্ছেদ 19"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 19 guarantees six freedoms.",
-    "as": "অনুচ্ছেদ ১৯ এ ছটা স্বাধীনতা নিশ্চিত কৰে।"
+    "as": "অনুচ্ছেদ 19 এ ছটা স্বাধীনতা নিশ্চিত কৰে।"
    }
   },
   {
@@ -793,25 +793,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 19",
-     "as": "অনুচ্ছেদ ১৯"
+     "as": "অনুচ্ছেদ 19"
     },
     {
      "en": "Article 21",
-     "as": "অনুচ্ছেদ ২১"
+     "as": "অনুচ্ছেদ 21"
     },
     {
      "en": "Article 20",
-     "as": "অনুচ্ছেদ ২০"
+     "as": "অনুচ্ছেদ 20"
     },
     {
      "en": "Article 22",
-     "as": "অনুচ্ছেদ ২২"
+     "as": "অনুচ্ছেদ 22"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Article 21 guarantees the right to life and personal liberty.",
-    "as": "অনুচ্ছেদ ২১ জীৱন আৰু ব্যক্তিগত স্বাধীনতাৰ অধিকাৰ নিশ্চিত কৰে।"
+    "as": "অনুচ্ছেদ 21 জীৱন আৰু ব্যক্তিগত স্বাধীনতাৰ অধিকাৰ নিশ্চিত কৰে।"
    }
   },
   {
@@ -823,25 +823,25 @@ module.exports = {
    "options": [
     {
      "en": "42nd Amendment",
-     "as": "৪২ সংখ্যক সংশোধনী"
+     "as": "42 সংখ্যক সংশোধনী"
     },
     {
      "en": "44th Amendment",
-     "as": "৪৪ সংখ্যক সংশোধনী"
+     "as": "44 সংখ্যক সংশোধনী"
     },
     {
      "en": "86th Amendment",
-     "as": "৮৬ সংখ্যক সংশোধনী"
+     "as": "86 সংখ্যক সংশোধনী"
     },
     {
      "en": "73rd Amendment",
-     "as": "৭৩ সংখ্যক সংশোধনী"
+     "as": "73 সংখ্যক সংশোধনী"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The 86th Amendment (2002) made education a Fundamental Right under Article 21A.",
-    "as": "৮৬ সংখ্যক সংশোধনীয়ে (২০০২) অনুচ্ছেদ ২১A অধীনত শিক্ষাক মৌলিক অধিকাৰ কৰিছিল।"
+    "as": "86 সংখ্যক সংশোধনীয়ে (2002) অনুচ্ছেদ 21A অধীনত শিক্ষাক মৌলিক অধিকাৰ কৰিছিল।"
    }
   },
   {
@@ -853,25 +853,25 @@ module.exports = {
    "options": [
     {
      "en": "Articles 19 and 20",
-     "as": "অনুচ্ছেদ ১৯ আৰু ২০"
+     "as": "অনুচ্ছেদ 19 আৰু 20"
     },
     {
      "en": "Articles 25 and 26",
-     "as": "অনুচ্ছেদ ২৫ আৰু ২৬"
+     "as": "অনুচ্ছেদ 25 আৰু 26"
     },
     {
      "en": "Articles 23 and 24",
-     "as": "অনুচ্ছেদ ২৩ আৰু ২৪"
+     "as": "অনুচ্ছেদ 23 আৰু 24"
     },
     {
      "en": "Articles 29 and 30",
-     "as": "অনুচ্ছেদ ২৯ আৰু ৩০"
+     "as": "অনুচ্ছেদ 29 আৰু 30"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Articles 23 and 24 cover the Right against Exploitation.",
-    "as": "অনুচ্ছেদ ২৩ আৰু ২৪ শোষণৰ বিৰুদ্ধে অধিকাৰ অন্তৰ্ভুক্ত কৰে।"
+    "as": "অনুচ্ছেদ 23 আৰু 24 শোষণৰ বিৰুদ্ধে অধিকাৰ অন্তৰ্ভুক্ত কৰে।"
    }
   },
   {
@@ -883,55 +883,55 @@ module.exports = {
    "options": [
     {
      "en": "Article 24",
-     "as": "অনুচ্ছেদ ২৪"
+     "as": "অনুচ্ছেদ 24"
     },
     {
      "en": "Article 21",
-     "as": "অনুচ্ছেদ ২১"
+     "as": "অনুচ্ছেদ 21"
     },
     {
      "en": "Article 19",
-     "as": "অনুচ্ছেদ ১৯"
+     "as": "অনুচ্ছেদ 19"
     },
     {
      "en": "Article 23",
-     "as": "অনুচ্ছেদ ২৩"
+     "as": "অনুচ্ছেদ 23"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 23 prohibits human trafficking and forced labour.",
-    "as": "অনুচ্ছেদ ২৩ মানৱ সৰবৰাহ আৰু বাধ্যতামূলক শ্ৰম নিষিদ্ধ কৰে।"
+    "as": "অনুচ্ছেদ 23 মানৱ সৰবৰাহ আৰু বাধ্যতামূলক শ্ৰম নিষিদ্ধ কৰে।"
    }
   },
   {
    "id": "constitution-preamble-rights-031",
    "q": {
     "en": "Prohibition of employment of children below 14 years in factories is under —",
-    "as": "১৪ বছৰৰ তলৰ শিশুক কাৰখানাত নিয়োগ নিষিদ্ধ কৰা হৈছে —"
+    "as": "14 বছৰৰ তলৰ শিশুক কাৰখানাত নিয়োগ নিষিদ্ধ কৰা হৈছে —"
    },
    "options": [
     {
      "en": "Article 23",
-     "as": "অনুচ্ছেদ ২৩"
+     "as": "অনুচ্ছেদ 23"
     },
     {
      "en": "Article 21A",
-     "as": "অনুচ্ছেদ ২১A"
+     "as": "অনুচ্ছেদ 21A"
     },
     {
      "en": "Article 24",
-     "as": "অনুচ্ছেদ ২৪"
+     "as": "অনুচ্ছেদ 24"
     },
     {
      "en": "Article 19",
-     "as": "অনুচ্ছেদ ১৯"
+     "as": "অনুচ্ছেদ 19"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Article 24 prohibits child labour in factories.",
-    "as": "অনুচ্ছেদ ২৪ কাৰখানাত শিশু শ্ৰম নিষিদ্ধ কৰে।"
+    "as": "অনুচ্ছেদ 24 কাৰখানাত শিশু শ্ৰম নিষিদ্ধ কৰে।"
    }
   },
   {
@@ -943,25 +943,25 @@ module.exports = {
    "options": [
     {
      "en": "Articles 23 to 24",
-     "as": "অনুচ্ছেদ ২৩ ৰ পৰা ২৪"
+     "as": "অনুচ্ছেদ 23 ৰ পৰা 24"
     },
     {
      "en": "Articles 29 to 30",
-     "as": "অনুচ্ছেদ ২৯ ৰ পৰা ৩০"
+     "as": "অনুচ্ছেদ 29 ৰ পৰা 30"
     },
     {
      "en": "Articles 19 to 22",
-     "as": "অনুচ্ছেদ ১৯ ৰ পৰা ২২"
+     "as": "অনুচ্ছেদ 19 ৰ পৰা 22"
     },
     {
      "en": "Articles 25 to 28",
-     "as": "অনুচ্ছেদ ২৫ ৰ পৰা ২৮"
+     "as": "অনুচ্ছেদ 25 ৰ পৰা 28"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Articles 25 to 28 cover the Right to Freedom of Religion.",
-    "as": "অনুচ্ছেদ ২৫ ৰ পৰা ২৮ ধৰ্মীয় স্বাধীনতাৰ অধিকাৰ অন্তৰ্ভুক্ত কৰে।"
+    "as": "অনুচ্ছেদ 25 ৰ পৰা 28 ধৰ্মীয় স্বাধীনতাৰ অধিকাৰ অন্তৰ্ভুক্ত কৰে।"
    }
   },
   {
@@ -973,25 +973,25 @@ module.exports = {
    "options": [
     {
      "en": "Articles 29 and 30",
-     "as": "অনুচ্ছেদ ২৯ আৰু ৩০"
+     "as": "অনুচ্ছেদ 29 আৰু 30"
     },
     {
      "en": "Articles 25 and 26",
-     "as": "অনুচ্ছেদ ২৫ আৰু ২৬"
+     "as": "অনুচ্ছেদ 25 আৰু 26"
     },
     {
      "en": "Articles 27 and 28",
-     "as": "অনুচ্ছেদ ২৭ আৰু ২৮"
+     "as": "অনুচ্ছেদ 27 আৰু 28"
     },
     {
      "en": "Articles 31 and 32",
-     "as": "অনুচ্ছেদ ৩১ আৰু ৩২"
+     "as": "অনুচ্ছেদ 31 আৰু 32"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Articles 29 and 30 cover Cultural and Educational Rights.",
-    "as": "অনুচ্ছেদ ২৯ আৰু ৩০ সাংস্কৃতিক আৰু শিক্ষামূলক অধিকাৰ অন্তৰ্ভুক্ত কৰে।"
+    "as": "অনুচ্ছেদ 29 আৰু 30 সাংস্কৃতিক আৰু শিক্ষামূলক অধিকাৰ অন্তৰ্ভুক্ত কৰে।"
    }
   },
   {
@@ -1003,25 +1003,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 30",
-     "as": "অনুচ্ছেদ ৩০"
+     "as": "অনুচ্ছেদ 30"
     },
     {
      "en": "Article 29",
-     "as": "অনুচ্ছেদ ২৯"
+     "as": "অনুচ্ছেদ 29"
     },
     {
      "en": "Article 28",
-     "as": "অনুচ্ছেদ ২৮"
+     "as": "অনুচ্ছেদ 28"
     },
     {
      "en": "Article 26",
-     "as": "অনুচ্ছেদ ২৬"
+     "as": "অনুচ্ছেদ 26"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Article 30 gives minorities the right to establish and administer educational institutions.",
-    "as": "অনুচ্ছেদ ৩০ সংখ্যালঘুক শিক্ষানুষ্ঠান প্ৰতিষ্ঠা আৰু পৰিচালনাৰ অধিকাৰ দিয়ে।"
+    "as": "অনুচ্ছেদ 30 সংখ্যালঘুক শিক্ষানুষ্ঠান প্ৰতিষ্ঠা আৰু পৰিচালনাৰ অধিকাৰ দিয়ে।"
    }
   },
   {
@@ -1033,55 +1033,55 @@ module.exports = {
    "options": [
     {
      "en": "Article 21",
-     "as": "অনুচ্ছেদ ২১"
+     "as": "অনুচ্ছেদ 21"
     },
     {
      "en": "Article 32",
-     "as": "অনুচ্ছেদ ৩২"
+     "as": "অনুচ্ছেদ 32"
     },
     {
      "en": "Article 14",
-     "as": "অনুচ্ছেদ ১৪"
+     "as": "অনুচ্ছেদ 14"
     },
     {
      "en": "Article 19",
-     "as": "অনুচ্ছেদ ১৯"
+     "as": "অনুচ্ছেদ 19"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Article 32 guarantees the Right to Constitutional Remedies.",
-    "as": "অনুচ্ছেদ ৩২ সাংবিধানিক প্ৰতিকাৰৰ অধিকাৰ নিশ্চিত কৰে।"
+    "as": "অনুচ্ছেদ 32 সাংবিধানিক প্ৰতিকাৰৰ অধিকাৰ নিশ্চিত কৰে।"
    }
   },
   {
    "id": "constitution-preamble-rights-036",
    "q": {
     "en": "Which Article is called the 'heart and soul' of the Constitution by Dr. Ambedkar?",
-    "as": "ড০ আম্বেদকাৰে কোন অনুচ্ছেদক সংবিধানৰ 'হৃদয় আৰু আত্মা' বুলি কৈছিল?"
+    "as": "ড0 আম্বেদকাৰে কোন অনুচ্ছেদক সংবিধানৰ 'হৃদয় আৰু আত্মা' বুলি কৈছিল?"
    },
    "options": [
     {
      "en": "Article 21",
-     "as": "অনুচ্ছেদ ২১"
+     "as": "অনুচ্ছেদ 21"
     },
     {
      "en": "Article 32",
-     "as": "অনুচ্ছেদ ৩২"
+     "as": "অনুচ্ছেদ 32"
     },
     {
      "en": "Article 14",
-     "as": "অনুচ্ছেদ ১৪"
+     "as": "অনুচ্ছেদ 14"
     },
     {
      "en": "Article 15",
-     "as": "অনুচ্ছেদ ১৫"
+     "as": "অনুচ্ছেদ 15"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Dr. Ambedkar called Article 32 the heart and soul of the Constitution.",
-    "as": "ড০ আম্বেদকাৰে অনুচ্ছেদ ৩২ ক সংবিধানৰ হৃদয় আৰু আত্মা বুলি কৈছিল।"
+    "as": "ড0 আম্বেদকাৰে অনুচ্ছেদ 32 ক সংবিধানৰ হৃদয় আৰু আত্মা বুলি কৈছিল।"
    }
   },
   {
@@ -1261,7 +1261,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Fundamental Rights are in Part III (Articles 12 to 35).",
-    "as": "মৌলিক অধিকাৰ তৃতীয় অংশত (অনুচ্ছেদ ১২ ৰ পৰা ৩৫) আছে।"
+    "as": "মৌলিক অধিকাৰ তৃতীয় অংশত (অনুচ্ছেদ 12 ৰ পৰা 35) আছে।"
    }
   },
   {
@@ -1303,25 +1303,25 @@ module.exports = {
    "options": [
     {
      "en": "44th Amendment",
-     "as": "৪৪ সংখ্যক সংশোধনী"
+     "as": "44 সংখ্যক সংশোধনী"
     },
     {
      "en": "86th Amendment",
-     "as": "৮৬ সংখ্যক সংশোধনী"
+     "as": "86 সংখ্যক সংশোধনী"
     },
     {
      "en": "73rd Amendment",
-     "as": "৭৩ সংখ্যক সংশোধনী"
+     "as": "73 সংখ্যক সংশোধনী"
     },
     {
      "en": "42nd Amendment",
-     "as": "৪২ সংখ্যক সংশোধনী"
+     "as": "42 সংখ্যক সংশোধনী"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The 42nd Amendment (1976) added Fundamental Duties.",
-    "as": "৪২ সংখ্যক সংশোধনীয়ে (১৯৭৬) মৌলিক কৰ্তব্য যোগ কৰিছিল।"
+    "as": "42 সংখ্যক সংশোধনীয়ে (1976) মৌলিক কৰ্তব্য যোগ কৰিছিল।"
    }
   },
   {
@@ -1363,55 +1363,55 @@ module.exports = {
    "options": [
     {
      "en": "10",
-     "as": "১০"
+     "as": "10"
     },
     {
      "en": "11",
-     "as": "১১"
+     "as": "11"
     },
     {
      "en": "12",
-     "as": "১২"
+     "as": "12"
     },
     {
      "en": "9",
-     "as": "৯"
+     "as": "9"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "There are 11 Fundamental Duties at present.",
-    "as": "বৰ্তমান ১১ টা মৌলিক কৰ্তব্য আছে।"
+    "as": "বৰ্তমান 11 টা মৌলিক কৰ্তব্য আছে।"
    }
   },
   {
    "id": "constitution-preamble-rights-047",
    "q": {
     "en": "How many Fundamental Duties were originally added in 1976?",
-    "as": "১৯৭৬ চনত মূলতঃ কিমানটা মৌলিক কৰ্তব্য যোগ কৰা হৈছিল?"
+    "as": "1976 চনত মূলতঃ কিমানটা মৌলিক কৰ্তব্য যোগ কৰা হৈছিল?"
    },
    "options": [
     {
      "en": "10",
-     "as": "১০"
+     "as": "10"
     },
     {
      "en": "11",
-     "as": "১১"
+     "as": "11"
     },
     {
      "en": "9",
-     "as": "৯"
+     "as": "9"
     },
     {
      "en": "12",
-     "as": "১২"
+     "as": "12"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Ten Fundamental Duties were originally added; the 11th was added in 2002.",
-    "as": "মূলতঃ দহটা মৌলিক কৰ্তব্য যোগ কৰা হৈছিল; একাদশটো ২০০২ চনত যোগ কৰা হৈছিল।"
+    "as": "মূলতঃ দহটা মৌলিক কৰ্তব্য যোগ কৰা হৈছিল; একাদশটো 2002 চনত যোগ কৰা হৈছিল।"
    }
   },
   {
@@ -1423,25 +1423,25 @@ module.exports = {
    "options": [
     {
      "en": "42nd Amendment",
-     "as": "৪২ সংখ্যক সংশোধনী"
+     "as": "42 সংখ্যক সংশোধনী"
     },
     {
      "en": "86th Amendment",
-     "as": "৮৬ সংখ্যক সংশোধনী"
+     "as": "86 সংখ্যক সংশোধনী"
     },
     {
      "en": "44th Amendment",
-     "as": "৪৪ সংখ্যক সংশোধনী"
+     "as": "44 সংখ্যক সংশোধনী"
     },
     {
      "en": "52nd Amendment",
-     "as": "৫২ সংখ্যক সংশোধনী"
+     "as": "52 সংখ্যক সংশোধনী"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The 86th Amendment (2002) added the 11th Fundamental Duty on education.",
-    "as": "৮৬ সংখ্যক সংশোধনীয়ে (২০০২) শিক্ষা সম্পৰ্কীয় একাদশ মৌলিক কৰ্তব্য যোগ কৰিছিল।"
+    "as": "86 সংখ্যক সংশোধনীয়ে (2002) শিক্ষা সম্পৰ্কীয় একাদশ মৌলিক কৰ্তব্য যোগ কৰিছিল।"
    }
   },
   {
@@ -1513,25 +1513,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 14",
-     "as": "অনুচ্ছেদ ১৪"
+     "as": "অনুচ্ছেদ 14"
     },
     {
      "en": "Article 21",
-     "as": "অনুচ্ছেদ ২১"
+     "as": "অনুচ্ছেদ 21"
     },
     {
      "en": "Article 25",
-     "as": "অনুচ্ছেদ ২৫"
+     "as": "অনুচ্ছেদ 25"
     },
     {
      "en": "Article 19",
-     "as": "অনুচ্ছেদ ১৯"
+     "as": "অনুচ্ছেদ 19"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 19 freedoms are available only to citizens.",
-    "as": "অনুচ্ছেদ ১৯ ৰ স্বাধীনতাবোৰ কেৱল নাগৰিকৰ বাবে উপলব্ধ।"
+    "as": "অনুচ্ছেদ 19 ৰ স্বাধীনতাবোৰ কেৱল নাগৰিকৰ বাবে উপলব্ধ।"
    }
   },
   {
@@ -1543,25 +1543,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 14",
-     "as": "অনুচ্ছেদ ১৪"
+     "as": "অনুচ্ছেদ 14"
     },
     {
      "en": "Article 13",
-     "as": "অনুচ্ছেদ ১৩"
+     "as": "অনুচ্ছেদ 13"
     },
     {
      "en": "Article 32",
-     "as": "অনুচ্ছেদ ৩২"
+     "as": "অনুচ্ছেদ 32"
     },
     {
      "en": "Article 21",
-     "as": "অনুচ্ছেদ ২১"
+     "as": "অনুচ্ছেদ 21"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Article 32(4) provides that the right to constitutional remedies shall not be suspended except as otherwise provided for by the Constitution.",
-    "as": "অনুচ্ছেদ ৩২(৪) ৰ ব্যৱস্থা অনুসৰি সংবিধানে অন্য ধৰণে ব্যৱস্থা নকৰালৈকে সাংবিধানিক প্ৰতিকাৰৰ অধিকাৰ বৰখাস্ত নহয়।"
+    "as": "অনুচ্ছেদ 32(4) ৰ ব্যৱস্থা অনুসৰি সংবিধানে অন্য ধৰণে ব্যৱস্থা নকৰালৈকে সাংবিধানিক প্ৰতিকাৰৰ অধিকাৰ বৰখাস্ত নহয়।"
    }
   },
   {
@@ -1573,32 +1573,32 @@ module.exports = {
    "options": [
     {
      "en": "42nd Amendment",
-     "as": "৪২ সংখ্যক সংশোধনী"
+     "as": "42 সংখ্যক সংশোধনী"
     },
     {
      "en": "1st Amendment",
-     "as": "১ম সংশোধনী"
+     "as": "1ম সংশোধনী"
     },
     {
      "en": "44th Amendment",
-     "as": "৪৪ সংখ্যক সংশোধনী"
+     "as": "44 সংখ্যক সংশোধনী"
     },
     {
      "en": "86th Amendment",
-     "as": "৮৬ সংখ্যক সংশোধনী"
+     "as": "86 সংখ্যক সংশোধনী"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The 44th Amendment (1978) removed the Right to Property from Fundamental Rights.",
-    "as": "৪৪ সংখ্যক সংশোধনীয়ে (১৯৭৮) সম্পত্তিৰ অধিকাৰ মৌলিক অধিকাৰৰ পৰা আঁতৰাইছিল।"
+    "as": "44 সংখ্যক সংশোধনীয়ে (1978) সম্পত্তিৰ অধিকাৰ মৌলিক অধিকাৰৰ পৰা আঁতৰাইছিল।"
    }
   },
   {
    "id": "constitution-preamble-rights-054",
    "q": {
     "en": "After the 44th Amendment, the Right to Property is a —",
-    "as": "৪৪ সংখ্যক সংশোধনীৰ পিছত সম্পত্তিৰ অধিকাৰ কি?"
+    "as": "44 সংখ্যক সংশোধনীৰ পিছত সম্পত্তিৰ অধিকাৰ কি?"
    },
    "options": [
     {
@@ -1651,7 +1651,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "The Kesavananda Bharati case (1973) established the basic structure doctrine.",
-    "as": "কেশৱানন্দ ভাৰতী গোচৰে (১৯৭৩) মূল কাঠামো মতবাদ প্ৰতিষ্ঠা কৰিছিল।"
+    "as": "কেশৱানন্দ ভাৰতী গোচৰে (1973) মূল কাঠামো মতবাদ প্ৰতিষ্ঠা কৰিছিল।"
    }
   },
   {
@@ -1693,25 +1693,25 @@ module.exports = {
    "options": [
     {
      "en": "1951",
-     "as": "১৯৫১"
+     "as": "1951"
     },
     {
      "en": "1950",
-     "as": "১৯৫০"
+     "as": "1950"
     },
     {
      "en": "1952",
-     "as": "১৯৫২"
+     "as": "1952"
     },
     {
      "en": "1955",
-     "as": "১৯৫৫"
+     "as": "1955"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The first amendment was made in 1951.",
-    "as": "প্ৰথম সংশোধনী ১৯৫১ চনত কৰা হৈছিল।"
+    "as": "প্ৰথম সংশোধনী 1951 চনত কৰা হৈছিল।"
    }
   },
   {
@@ -1813,25 +1813,25 @@ module.exports = {
    "options": [
     {
      "en": "448",
-     "as": "৪৪৮"
+     "as": "448"
     },
     {
      "en": "395",
-     "as": "৩৯৫"
+     "as": "395"
     },
     {
      "en": "400",
-     "as": "৪০০"
+     "as": "400"
     },
     {
      "en": "350",
-     "as": "৩৫০"
+     "as": "350"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Originally there were 395 Articles.",
-    "as": "মূলতঃ ৩৯৫ টা অনুচ্ছেদ আছিল।"
+    "as": "মূলতঃ 395 টা অনুচ্ছেদ আছিল।"
    }
   },
   {
@@ -1843,25 +1843,25 @@ module.exports = {
    "options": [
     {
      "en": "12",
-     "as": "১২"
+     "as": "12"
     },
     {
      "en": "10",
-     "as": "১০"
+     "as": "10"
     },
     {
      "en": "6",
-     "as": "৬"
+     "as": "6"
     },
     {
      "en": "8",
-     "as": "৮"
+     "as": "8"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Originally there were 8 Schedules; now there are 12.",
-    "as": "মূলতঃ ৮ টা অনুসূচী আছিল; এতিয়া ১২ টা আছে।"
+    "as": "মূলতঃ 8 টা অনুসূচী আছিল; এতিয়া 12 টা আছে।"
    }
   },
   {
@@ -2143,25 +2143,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 17",
-     "as": "অনুচ্ছেদ ১৭"
+     "as": "অনুচ্ছেদ 17"
     },
     {
      "en": "Article 15",
-     "as": "অনুচ্ছেদ ১৫"
+     "as": "অনুচ্ছেদ 15"
     },
     {
      "en": "Article 16",
-     "as": "অনুচ্ছেদ ১৬"
+     "as": "অনুচ্ছেদ 16"
     },
     {
      "en": "Article 18",
-     "as": "অনুচ্ছেদ ১৮"
+     "as": "অনুচ্ছেদ 18"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Article 17 abolishes untouchability.",
-    "as": "অনুচ্ছেদ ১৭ অস্পৃশ্যতা বিলোপ কৰে।"
+    "as": "অনুচ্ছেদ 17 অস্পৃশ্যতা বিলোপ কৰে।"
    }
   },
   {
@@ -2173,25 +2173,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 14",
-     "as": "অনুচ্ছেদ ১৪"
+     "as": "অনুচ্ছেদ 14"
     },
     {
      "en": "Article 15",
-     "as": "অনুচ্ছেদ ১৫"
+     "as": "অনুচ্ছেদ 15"
     },
     {
      "en": "Article 17",
-     "as": "অনুচ্ছেদ ১৭"
+     "as": "অনুচ্ছেদ 17"
     },
     {
      "en": "Article 16",
-     "as": "অনুচ্ছেদ ১৬"
+     "as": "অনুচ্ছেদ 16"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 16 provides equality of opportunity in public employment.",
-    "as": "অনুচ্ছেদ ১৬ ৰাজহুৱা নিয়োগত সুযোগৰ সমতা প্ৰদান কৰে।"
+    "as": "অনুচ্ছেদ 16 ৰাজহুৱা নিয়োগত সুযোগৰ সমতা প্ৰদান কৰে।"
    }
   },
   {
@@ -2203,25 +2203,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 14",
-     "as": "অনুচ্ছেদ ১৪"
+     "as": "অনুচ্ছেদ 14"
     },
     {
      "en": "Article 15",
-     "as": "অনুচ্ছেদ ১৫"
+     "as": "অনুচ্ছেদ 15"
     },
     {
      "en": "Article 16",
-     "as": "অনুচ্ছেদ ১৬"
+     "as": "অনুচ্ছেদ 16"
     },
     {
      "en": "Article 17",
-     "as": "অনুচ্ছেদ ১৭"
+     "as": "অনুচ্ছেদ 17"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Article 15 prohibits discrimination on these grounds.",
-    "as": "অনুচ্ছেদ ১৫ এই ভিত্তিবোৰত ভেদাভেদ নিষিদ্ধ কৰে।"
+    "as": "অনুচ্ছেদ 15 এই ভিত্তিবোৰত ভেদাভেদ নিষিদ্ধ কৰে।"
    }
   },
   {
@@ -2233,25 +2233,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 19",
-     "as": "অনুচ্ছেদ ১৯"
+     "as": "অনুচ্ছেদ 19"
     },
     {
      "en": "Article 15",
-     "as": "অনুচ্ছেদ ১৫"
+     "as": "অনুচ্ছেদ 15"
     },
     {
      "en": "Article 21",
-     "as": "অনুচ্ছেদ ২১"
+     "as": "অনুচ্ছেদ 21"
     },
     {
      "en": "Article 16",
-     "as": "অনুচ্ছেদ ১৬"
+     "as": "অনুচ্ছেদ 16"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Article 21 is available to all persons, including foreigners.",
-    "as": "অনুচ্ছেদ ২১ সকলো ব্যক্তিৰ বাবে, বিদেশীসহ, উপলব্ধ।"
+    "as": "অনুচ্ছেদ 21 সকলো ব্যক্তিৰ বাবে, বিদেশীসহ, উপলব্ধ।"
    }
   },
   {
@@ -2263,25 +2263,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 226",
-     "as": "অনুচ্ছেদ ২২৬"
+     "as": "অনুচ্ছেদ 226"
     },
     {
      "en": "Article 21",
-     "as": "অনুচ্ছেদ ২১"
+     "as": "অনুচ্ছেদ 21"
     },
     {
      "en": "Article 32",
-     "as": "অনুচ্ছেদ ৩২"
+     "as": "অনুচ্ছেদ 32"
     },
     {
      "en": "Article 14",
-     "as": "অনুচ্ছেদ ১৪"
+     "as": "অনুচ্ছেদ 14"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Article 32 gives the Supreme Court writ jurisdiction.",
-    "as": "অনুচ্ছেদ ৩২ সৰ্বোচ্চ ন্যায়ালয়ক ৰিট অধিকাৰক্ষেত্ৰ দিয়ে।"
+    "as": "অনুচ্ছেদ 32 সৰ্বোচ্চ ন্যায়ালয়ক ৰিট অধিকাৰক্ষেত্ৰ দিয়ে।"
    }
   },
   {
@@ -2293,25 +2293,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 226",
-     "as": "অনুচ্ছেদ ২২৬"
+     "as": "অনুচ্ছেদ 226"
     },
     {
      "en": "Article 32",
-     "as": "অনুচ্ছেদ ৩২"
+     "as": "অনুচ্ছেদ 32"
     },
     {
      "en": "Article 21",
-     "as": "অনুচ্ছেদ ২১"
+     "as": "অনুচ্ছেদ 21"
     },
     {
      "en": "Article 14",
-     "as": "অনুচ্ছেদ ১৪"
+     "as": "অনুচ্ছেদ 14"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Article 226 gives the High Court writ jurisdiction.",
-    "as": "অনুচ্ছেদ ২২৬ উচ্চ ন্যায়ালয়ক ৰিট অধিকাৰক্ষেত্ৰ দিয়ে।"
+    "as": "অনুচ্ছেদ 226 উচ্চ ন্যায়ালয়ক ৰিট অধিকাৰক্ষেত্ৰ দিয়ে।"
    }
   },
   {
@@ -2323,25 +2323,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 14",
-     "as": "অনুচ্ছেদ ১৪"
+     "as": "অনুচ্ছেদ 14"
     },
     {
      "en": "Article 15",
-     "as": "অনুচ্ছেদ ১৫"
+     "as": "অনুচ্ছেদ 15"
     },
     {
      "en": "Article 16",
-     "as": "অনুচ্ছেদ ১৬"
+     "as": "অনুচ্ছেদ 16"
     },
     {
      "en": "Article 19",
-     "as": "অনুচ্ছেদ ১৯"
+     "as": "অনুচ্ছেদ 19"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Article 14 provides equality before the law.",
-    "as": "অনুচ্ছেদ ১৪ আইনৰ আগত সমতা প্ৰদান কৰে।"
+    "as": "অনুচ্ছেদ 14 আইনৰ আগত সমতা প্ৰদান কৰে।"
    }
   },
   {
@@ -2353,32 +2353,32 @@ module.exports = {
    "options": [
     {
      "en": "44th Amendment",
-     "as": "৪৪ সংখ্যক সংশোধনী"
+     "as": "44 সংখ্যক সংশোধনী"
     },
     {
      "en": "42nd Amendment",
-     "as": "৪২ সংখ্যক সংশোধনী"
+     "as": "42 সংখ্যক সংশোধনী"
     },
     {
      "en": "1st Amendment",
-     "as": "১ম সংশোধনী"
+     "as": "1ম সংশোধনী"
     },
     {
      "en": "86th Amendment",
-     "as": "৮৬ সংখ্যক সংশোধনী"
+     "as": "86 সংখ্যক সংশোধনী"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The 42nd Amendment (1976) is called the Mini Constitution.",
-    "as": "৪২ সংখ্যক সংশোধনীক (১৯৭৬) ক্ষুদ্ৰ সংবিধান বুলি কোৱা হয়।"
+    "as": "42 সংখ্যক সংশোধনীক (1976) ক্ষুদ্ৰ সংবিধান বুলি কোৱা হয়।"
    }
   },
   {
    "id": "constitution-preamble-rights-080",
    "q": {
     "en": "The 42nd Amendment was passed during the tenure of which Prime Minister?",
-    "as": "৪২ সংখ্যক সংশোধনী কোন প্ৰধানমন্ত্ৰীৰ কাৰ্যকালত গৃহীত হৈছিল?"
+    "as": "42 সংখ্যক সংশোধনী কোন প্ৰধানমন্ত্ৰীৰ কাৰ্যকালত গৃহীত হৈছিল?"
    },
    "options": [
     {
@@ -2401,7 +2401,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "The 42nd Amendment was passed in 1976 under Indira Gandhi.",
-    "as": "৪২ সংখ্যক সংশোধনী ১৯৭৬ চনত ইন্দিৰা গান্ধীৰ অধীনত গৃহীত হৈছিল।"
+    "as": "42 সংখ্যক সংশোধনী 1976 চনত ইন্দিৰা গান্ধীৰ অধীনত গৃহীত হৈছিল।"
    }
   },
   {
@@ -2431,7 +2431,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Citizenship is dealt with in Part II (Articles 5 to 11).",
-    "as": "নাগৰিকত্ব দ্বিতীয় অংশত (অনুচ্ছেদ ৫ ৰ পৰা ১১) আলোচনা কৰা হৈছে।"
+    "as": "নাগৰিকত্ব দ্বিতীয় অংশত (অনুচ্ছেদ 5 ৰ পৰা 11) আলোচনা কৰা হৈছে।"
    }
   },
   {
@@ -2443,25 +2443,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 5",
-     "as": "অনুচ্ছেদ ৫"
+     "as": "অনুচ্ছেদ 5"
     },
     {
      "en": "Article 9",
-     "as": "অনুচ্ছেদ ৯"
+     "as": "অনুচ্ছেদ 9"
     },
     {
      "en": "Article 11",
-     "as": "অনুচ্ছেদ ১১"
+     "as": "অনুচ্ছেদ 11"
     },
     {
      "en": "Article 14",
-     "as": "অনুচ্ছেদ ১৪"
+     "as": "অনুচ্ছেদ 14"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Article 11 empowers Parliament to regulate citizenship by law.",
-    "as": "অনুচ্ছেদ ১১ সংসদক আইনৰ দ্বাৰা নাগৰিকত্ব নিয়ন্ত্ৰণৰ ক্ষমতা দিয়ে।"
+    "as": "অনুচ্ছেদ 11 সংসদক আইনৰ দ্বাৰা নাগৰিকত্ব নিয়ন্ত্ৰণৰ ক্ষমতা দিয়ে।"
    }
   },
   {
@@ -2491,14 +2491,14 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Part I (Articles 1 to 4) deals with the Union and its territory.",
-    "as": "প্ৰথম অংশত (অনুচ্ছেদ ১ ৰ পৰা ৪) সংঘ আৰু ইয়াৰ ভূখণ্ড আলোচনা কৰা হৈছে।"
+    "as": "প্ৰথম অংশত (অনুচ্ছেদ 1 ৰ পৰা 4) সংঘ আৰু ইয়াৰ ভূখণ্ড আলোচনা কৰা হৈছে।"
    }
   },
   {
    "id": "constitution-preamble-rights-084",
    "q": {
     "en": "Article 1 of the Constitution declares India, that is Bharat, as a —",
-    "as": "সংবিধানৰ অনুচ্ছেদ ১ এ ভাৰতক কি বুলি ঘোষণা কৰে?"
+    "as": "সংবিধানৰ অনুচ্ছেদ 1 এ ভাৰতক কি বুলি ঘোষণা কৰে?"
    },
    "options": [
     {
@@ -2521,7 +2521,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Article 1 declares India a Union of States.",
-    "as": "অনুচ্ছেদ ১ ভাৰতক ৰাজ্যসমূহৰ সংঘ বুলি ঘোষণা কৰে।"
+    "as": "অনুচ্ছেদ 1 ভাৰতক ৰাজ্যসমূহৰ সংঘ বুলি ঘোষণা কৰে।"
    }
   },
   {
@@ -2533,25 +2533,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 1",
-     "as": "অনুচ্ছেদ ১"
+     "as": "অনুচ্ছেদ 1"
     },
     {
      "en": "Article 3",
-     "as": "অনুচ্ছেদ ৩"
+     "as": "অনুচ্ছেদ 3"
     },
     {
      "en": "Article 4",
-     "as": "অনুচ্ছেদ ৪"
+     "as": "অনুচ্ছেদ 4"
     },
     {
      "en": "Article 2",
-     "as": "অনুচ্ছেদ ২"
+     "as": "অনুচ্ছেদ 2"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 2 allows Parliament to admit new States.",
-    "as": "অনুচ্ছেদ ২ সংসদক নতুন ৰাজ্য অন্তৰ্ভুক্ত কৰাৰ অনুমতি দিয়ে।"
+    "as": "অনুচ্ছেদ 2 সংসদক নতুন ৰাজ্য অন্তৰ্ভুক্ত কৰাৰ অনুমতি দিয়ে।"
    }
   },
   {
@@ -2641,7 +2641,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Fundamental Rights can be suspended during a National Emergency (except Articles 20 and 21).",
-    "as": "ৰাষ্ট্ৰীয় জৰুৰীকালীন অৱস্থাত মৌলিক অধিকাৰ স্থগিত কৰিব পাৰি (অনুচ্ছেদ ২০ আৰু ২১ বাদে)।"
+    "as": "ৰাষ্ট্ৰীয় জৰুৰীকালীন অৱস্থাত মৌলিক অধিকাৰ স্থগিত কৰিব পাৰি (অনুচ্ছেদ 20 আৰু 21 বাদে)।"
    }
   },
   {
@@ -2653,25 +2653,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 19",
-     "as": "অনুচ্ছেদ ১৯"
+     "as": "অনুচ্ছেদ 19"
     },
     {
      "en": "Article 21",
-     "as": "অনুচ্ছেদ ২১"
+     "as": "অনুচ্ছেদ 21"
     },
     {
      "en": "Article 22",
-     "as": "অনুচ্ছেদ ২২"
+     "as": "অনুচ্ছেদ 22"
     },
     {
      "en": "Article 20",
-     "as": "অনুচ্ছেদ ২০"
+     "as": "অনুচ্ছেদ 20"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 20 protects against ex-post-facto laws and double jeopardy.",
-    "as": "অনুচ্ছেদ ২০ পূৰ্বৱৰ্তী আইন আৰু দ্বিগুণ দণ্ডৰ পৰা সুৰক্ষা দিয়ে।"
+    "as": "অনুচ্ছেদ 20 পূৰ্বৱৰ্তী আইন আৰু দ্বিগুণ দণ্ডৰ পৰা সুৰক্ষা দিয়ে।"
    }
   },
   {
@@ -2683,25 +2683,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 21",
-     "as": "অনুচ্ছেদ ২১"
+     "as": "অনুচ্ছেদ 21"
     },
     {
      "en": "Article 20",
-     "as": "অনুচ্ছেদ ২০"
+     "as": "অনুচ্ছেদ 20"
     },
     {
      "en": "Article 19",
-     "as": "অনুচ্ছেদ ১৯"
+     "as": "অনুচ্ছেদ 19"
     },
     {
      "en": "Article 22",
-     "as": "অনুচ্ছেদ ২২"
+     "as": "অনুচ্ছেদ 22"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 22 provides protection against arrest and detention.",
-    "as": "অনুচ্ছেদ ২২ গ্ৰেপ্তাৰ আৰু আটকৰ পৰা সুৰক্ষা প্ৰদান কৰে।"
+    "as": "অনুচ্ছেদ 22 গ্ৰেপ্তাৰ আৰু আটকৰ পৰা সুৰক্ষা প্ৰদান কৰে।"
    }
   },
   {
@@ -2713,25 +2713,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 226",
-     "as": "অনুচ্ছেদ ২২৬"
+     "as": "অনুচ্ছেদ 226"
     },
     {
      "en": "Article 32",
-     "as": "অনুচ্ছেদ ৩২"
+     "as": "অনুচ্ছেদ 32"
     },
     {
      "en": "Article 21",
-     "as": "অনুচ্ছেদ ২১"
+     "as": "অনুচ্ছেদ 21"
     },
     {
      "en": "Article 14",
-     "as": "অনুচ্ছেদ ১৪"
+     "as": "অনুচ্ছেদ 14"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Article 32 gives the right to move the Supreme Court.",
-    "as": "অনুচ্ছেদ ৩২ সৰ্বোচ্চ ন্যায়ালয়ত যোৱাৰ অধিকাৰ দিয়ে।"
+    "as": "অনুচ্ছেদ 32 সৰ্বোচ্চ ন্যায়ালয়ত যোৱাৰ অধিকাৰ দিয়ে।"
    }
   },
   {
@@ -2743,25 +2743,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 14",
-     "as": "অনুচ্ছেদ ১৪"
+     "as": "অনুচ্ছেদ 14"
     },
     {
      "en": "Article 32",
-     "as": "অনুচ্ছেদ ৩২"
+     "as": "অনুচ্ছেদ 32"
     },
     {
      "en": "Article 21",
-     "as": "অনুচ্ছেদ ২১"
+     "as": "অনুচ্ছেদ 21"
     },
     {
      "en": "Article 13",
-     "as": "অনুচ্ছেদ ১৩"
+     "as": "অনুচ্ছেদ 13"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 13 makes such laws void.",
-    "as": "অনুচ্ছেদ ১৩ এনে আইন বাতিল কৰে।"
+    "as": "অনুচ্ছেদ 13 এনে আইন বাতিল কৰে।"
    }
   },
   {
@@ -2773,25 +2773,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 13",
-     "as": "অনুচ্ছেদ ১৩"
+     "as": "অনুচ্ছেদ 13"
     },
     {
      "en": "Article 14",
-     "as": "অনুচ্ছেদ ১৪"
+     "as": "অনুচ্ছেদ 14"
     },
     {
      "en": "Article 12",
-     "as": "অনুচ্ছেদ ১২"
+     "as": "অনুচ্ছেদ 12"
     },
     {
      "en": "Article 32",
-     "as": "অনুচ্ছেদ ৩২"
+     "as": "অনুচ্ছেদ 32"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Article 12 defines the term State.",
-    "as": "অনুচ্ছেদ ১২ ৰাজ্য শব্দটো সংজ্ঞায়িত কৰে।"
+    "as": "অনুচ্ছেদ 12 ৰাজ্য শব্দটো সংজ্ঞায়িত কৰে।"
    }
   },
   {
@@ -2863,25 +2863,25 @@ module.exports = {
    "options": [
     {
      "en": "26 November 1949",
-     "as": "২৬ নৱেম্বৰ ১৯৪৯"
+     "as": "26 নৱেম্বৰ 1949"
     },
     {
      "en": "15 August 1947",
-     "as": "১৫ আগষ্ট ১৯৪৭"
+     "as": "15 আগষ্ট 1947"
     },
     {
      "en": "26 January 1950",
-     "as": "২৬ জানুৱাৰী ১৯৫০"
+     "as": "26 জানুৱাৰী 1950"
     },
     {
      "en": "9 December 1946",
-     "as": "৯ ডিচেম্বৰ ১৯৪৬"
+     "as": "9 ডিচেম্বৰ 1946"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Constituent Assembly first met on 9 December 1946.",
-    "as": "গণপৰিষদে ৯ ডিচেম্বৰ ১৯৪৬ চনত প্ৰথমে বৈঠক কৰিছিল।"
+    "as": "গণপৰিষদে 9 ডিচেম্বৰ 1946 চনত প্ৰথমে বৈঠক কৰিছিল।"
    }
   },
   {
@@ -2893,19 +2893,19 @@ module.exports = {
    "options": [
     {
      "en": "10",
-     "as": "১০"
+     "as": "10"
     },
     {
      "en": "20",
-     "as": "২০"
+     "as": "20"
     },
     {
      "en": "15",
-     "as": "১৫"
+     "as": "15"
     },
     {
      "en": "5",
-     "as": "৫"
+     "as": "5"
     }
    ],
    "correct": 2,
@@ -2953,25 +2953,25 @@ module.exports = {
    "options": [
     {
      "en": "26 January",
-     "as": "২৬ জানুৱাৰী"
+     "as": "26 জানুৱাৰী"
     },
     {
      "en": "26 November",
-     "as": "২৬ নৱেম্বৰ"
+     "as": "26 নৱেম্বৰ"
     },
     {
      "en": "15 August",
-     "as": "১৫ আগষ্ট"
+     "as": "15 আগষ্ট"
     },
     {
      "en": "2 October",
-     "as": "২ অক্টোবৰ"
+     "as": "2 অক্টোবৰ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "26 November is celebrated as Constitution Day.",
-    "as": "২৬ নৱেম্বৰ সংবিধান দিৱস হিচাপে পালন কৰা হয়।"
+    "as": "26 নৱেম্বৰ সংবিধান দিৱস হিচাপে পালন কৰা হয়।"
    }
   },
   {
@@ -2983,25 +2983,25 @@ module.exports = {
    "options": [
     {
      "en": "26 November",
-     "as": "২৬ নৱেম্বৰ"
+     "as": "26 নৱেম্বৰ"
     },
     {
      "en": "15 August",
-     "as": "১৫ আগষ্ট"
+     "as": "15 আগষ্ট"
     },
     {
      "en": "1 May",
-     "as": "১ মে'"
+     "as": "1 মে'"
     },
     {
      "en": "26 January",
-     "as": "২৬ জানুৱাৰী"
+     "as": "26 জানুৱাৰী"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "26 January is celebrated as Republic Day.",
-    "as": "২৬ জানুৱাৰী গণৰাজ্য দিৱস হিচাপে পালন কৰা হয়।"
+    "as": "26 জানুৱাৰী গণৰাজ্য দিৱস হিচাপে পালন কৰা হয়।"
    }
   },
   {
@@ -3091,7 +3091,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "DPSP is in Part IV (Articles 36 to 51).",
-    "as": "DPSP চতুৰ্থ অংশত (অনুচ্ছেদ ৩৬ ৰ পৰা ৫১) আছে।"
+    "as": "DPSP চতুৰ্থ অংশত (অনুচ্ছেদ 36 ৰ পৰা 51) আছে।"
    }
   },
   {
@@ -3133,25 +3133,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 45",
-     "as": "অনুচ্ছেদ ৪৫"
+     "as": "অনুচ্ছেদ 45"
     },
     {
      "en": "Article 40",
-     "as": "অনুচ্ছেদ ৪০"
+     "as": "অনুচ্ছেদ 40"
     },
     {
      "en": "Article 44",
-     "as": "অনুচ্ছেদ ৪৪"
+     "as": "অনুচ্ছেদ 44"
     },
     {
      "en": "Article 48",
-     "as": "অনুচ্ছেদ ৪৮"
+     "as": "অনুচ্ছেদ 48"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Article 45 directs provision of early childhood care and education.",
-    "as": "অনুচ্ছেদ ৪৫ প্ৰাৰম্ভিক শৈশৱ যতন আৰু শিক্ষাৰ ব্যৱস্থাৰ নিৰ্দেশ দিয়ে।"
+    "as": "অনুচ্ছেদ 45 প্ৰাৰম্ভিক শৈশৱ যতন আৰু শিক্ষাৰ ব্যৱস্থাৰ নিৰ্দেশ দিয়ে।"
    }
   },
   {
@@ -3163,25 +3163,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 45",
-     "as": "অনুচ্ছেদ ৪৫"
+     "as": "অনুচ্ছেদ 45"
     },
     {
      "en": "Article 44",
-     "as": "অনুচ্ছেদ ৪৪"
+     "as": "অনুচ্ছেদ 44"
     },
     {
      "en": "Article 40",
-     "as": "অনুচ্ছেদ ৪০"
+     "as": "অনুচ্ছেদ 40"
     },
     {
      "en": "Article 48",
-     "as": "অনুচ্ছেদ ৪৮"
+     "as": "অনুচ্ছেদ 48"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Article 40 directs the State to organise village panchayats.",
-    "as": "অনুচ্ছেদ ৪০ ৰাজ্যক গাঁও পঞ্চায়ত সংগঠিত কৰাৰ নিৰ্দেশ দিয়ে।"
+    "as": "অনুচ্ছেদ 40 ৰাজ্যক গাঁও পঞ্চায়ত সংগঠিত কৰাৰ নিৰ্দেশ দিয়ে।"
    }
   },
   {
@@ -3193,32 +3193,32 @@ module.exports = {
    "options": [
     {
      "en": "Article 40",
-     "as": "অনুচ্ছেদ ৪০"
+     "as": "অনুচ্ছেদ 40"
     },
     {
      "en": "Article 45",
-     "as": "অনুচ্ছেদ ৪৫"
+     "as": "অনুচ্ছেদ 45"
     },
     {
      "en": "Article 44",
-     "as": "অনুচ্ছেদ ৪৪"
+     "as": "অনুচ্ছেদ 44"
     },
     {
      "en": "Article 48",
-     "as": "অনুচ্ছেদ ৪৮"
+     "as": "অনুচ্ছেদ 48"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Article 44 directs the State to secure a uniform civil code.",
-    "as": "অনুচ্ছেদ ৪৪ ৰাজ্যক এক সমান নাগৰিক সংহিতা সুৰক্ষিত কৰাৰ নিৰ্দেশ দিয়ে।"
+    "as": "অনুচ্ছেদ 44 ৰাজ্যক এক সমান নাগৰিক সংহিতা সুৰক্ষিত কৰাৰ নিৰ্দেশ দিয়ে।"
    }
   },
   {
    "id": "constitution-preamble-rights-108",
    "q": {
     "en": "The Constitution of India came into force on 26 January because —",
-    "as": "ভাৰতৰ সংবিধান ২৬ জানুৱাৰীত কাৰ্যকৰী হৈছিল কাৰণ —"
+    "as": "ভাৰতৰ সংবিধান 26 জানুৱাৰীত কাৰ্যকৰী হৈছিল কাৰণ —"
    },
    "options": [
     {
@@ -3241,7 +3241,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "26 January 1930 was the Purna Swaraj day; hence 26 January 1950 was chosen.",
-    "as": "২৬ জানুৱাৰী ১৯৩০ পূৰ্ণ স্বৰাজ দিৱস আছিল; সেইবাবে ২৬ জানুৱাৰী ১৯৫০ বাছনি কৰা হৈছিল।"
+    "as": "26 জানুৱাৰী 1930 পূৰ্ণ স্বৰাজ দিৱস আছিল; সেইবাবে 26 জানুৱাৰী 1950 বাছনি কৰা হৈছিল।"
    }
   },
   {
@@ -3253,25 +3253,25 @@ module.exports = {
    "options": [
     {
      "en": "1950",
-     "as": "১৯৫০"
+     "as": "1950"
     },
     {
      "en": "1949",
-     "as": "১৯৪৯"
+     "as": "1949"
     },
     {
      "en": "1947",
-     "as": "১৯৪৭"
+     "as": "1947"
     },
     {
      "en": "the first general election in 1952",
-     "as": "১৯৫২ চনৰ প্ৰথম সাধাৰণ নিৰ্বাচনলৈকে"
+     "as": "1952 চনৰ প্ৰথম সাধাৰণ নিৰ্বাচনলৈকে"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "It acted as Parliament until the first general election in 1952.",
-    "as": "ই ১৯৫২ চনৰ প্ৰথম সাধাৰণ নিৰ্বাচনলৈকে সংসদ হিচাপে কাম কৰিছিল।"
+    "as": "ই 1952 চনৰ প্ৰথম সাধাৰণ নিৰ্বাচনলৈকে সংসদ হিচাপে কাম কৰিছিল।"
    }
   },
   {
@@ -3343,25 +3343,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 356",
-     "as": "অনুচ্ছেদ ৩৫৬"
+     "as": "অনুচ্ছেদ 356"
     },
     {
      "en": "Article 370",
-     "as": "অনুচ্ছেদ ৩৭০"
+     "as": "অনুচ্ছেদ 370"
     },
     {
      "en": "Article 368",
-     "as": "অনুচ্ছেদ ৩৬৮"
+     "as": "অনুচ্ছেদ 368"
     },
     {
      "en": "Article 32",
-     "as": "অনুচ্ছেদ ৩২"
+     "as": "অনুচ্ছেদ 32"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Article 368 deals with the amendment procedure.",
-    "as": "অনুচ্ছেদ ৩৬৮ সংশোধন পদ্ধতিৰ বিষয়ে কয়।"
+    "as": "অনুচ্ছেদ 368 সংশোধন পদ্ধতিৰ বিষয়ে কয়।"
    }
   },
   {
@@ -3391,7 +3391,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Articles 25 to 28 are available to all persons.",
-    "as": "অনুচ্ছেদ ২৫ ৰ পৰা ২৮ সকলো ব্যক্তিৰ বাবে উপলব্ধ।"
+    "as": "অনুচ্ছেদ 25 ৰ পৰা 28 সকলো ব্যক্তিৰ বাবে উপলব্ধ।"
    }
   },
   {
@@ -3403,25 +3403,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 27",
-     "as": "অনুচ্ছেদ ২৭"
+     "as": "অনুচ্ছেদ 27"
     },
     {
      "en": "Article 25",
-     "as": "অনুচ্ছেদ ২৫"
+     "as": "অনুচ্ছেদ 25"
     },
     {
      "en": "Article 26",
-     "as": "অনুচ্ছেদ ২৬"
+     "as": "অনুচ্ছেদ 26"
     },
     {
      "en": "Article 28",
-     "as": "অনুচ্ছেদ ২৮"
+     "as": "অনুচ্ছেদ 28"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Article 27 prohibits taxes for the promotion of a particular religion.",
-    "as": "অনুচ্ছেদ ২৭ এটা বিশেষ ধৰ্ম প্ৰচাৰৰ বাবে কৰ নিষিদ্ধ কৰে।"
+    "as": "অনুচ্ছেদ 27 এটা বিশেষ ধৰ্ম প্ৰচাৰৰ বাবে কৰ নিষিদ্ধ কৰে।"
    }
   },
   {
@@ -3433,25 +3433,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 27",
-     "as": "অনুচ্ছেদ ২৭"
+     "as": "অনুচ্ছেদ 27"
     },
     {
      "en": "Article 26",
-     "as": "অনুচ্ছেদ ২৬"
+     "as": "অনুচ্ছেদ 26"
     },
     {
      "en": "Article 25",
-     "as": "অনুচ্ছেদ ২৫"
+     "as": "অনুচ্ছেদ 25"
     },
     {
      "en": "Article 28",
-     "as": "অনুচ্ছেদ ২৮"
+     "as": "অনুচ্ছেদ 28"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 28 prohibits religious instruction in State-funded institutions.",
-    "as": "অনুচ্ছেদ ২৮ ৰাজ্যৰ ধনৰে চলা অনুষ্ঠানত ধৰ্মীয় শিক্ষা নিষিদ্ধ কৰে।"
+    "as": "অনুচ্ছেদ 28 ৰাজ্যৰ ধনৰে চলা অনুষ্ঠানত ধৰ্মীয় শিক্ষা নিষিদ্ধ কৰে।"
    }
   },
   {
@@ -3493,25 +3493,25 @@ module.exports = {
    "options": [
     {
      "en": "25",
-     "as": "২৫"
+     "as": "25"
     },
     {
      "en": "12",
-     "as": "১২"
+     "as": "12"
     },
     {
      "en": "22",
-     "as": "২২"
+     "as": "22"
     },
     {
      "en": "18",
-     "as": "১৮"
+     "as": "18"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Originally there were 22 Parts; now there are 25.",
-    "as": "মূলতঃ ২২ টা অংশ আছিল; এতিয়া ২৫ টা আছে।"
+    "as": "মূলতঃ 22 টা অংশ আছিল; এতিয়া 25 টা আছে।"
    }
   },
   {
@@ -3523,25 +3523,25 @@ module.exports = {
    "options": [
     {
      "en": "8",
-     "as": "৮"
+     "as": "8"
     },
     {
      "en": "10",
-     "as": "১০"
+     "as": "10"
     },
     {
      "en": "12",
-     "as": "১২"
+     "as": "12"
     },
     {
      "en": "14",
-     "as": "১৪"
+     "as": "14"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "There are 12 Schedules at present.",
-    "as": "বৰ্তমান ১২ টা অনুসূচী আছে।"
+    "as": "বৰ্তমান 12 টা অনুসূচী আছে।"
    }
   },
   {
@@ -3751,7 +3751,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Education is in the Concurrent List after the 42nd Amendment.",
-    "as": "৪২ সংখ্যক সংশোধনীৰ পিছত শিক্ষা যুগ্ম তালিকাত আছে।"
+    "as": "42 সংখ্যক সংশোধনীৰ পিছত শিক্ষা যুগ্ম তালিকাত আছে।"
    }
   },
   {
@@ -3853,25 +3853,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 2",
-     "as": "অনুচ্ছেদ ২"
+     "as": "অনুচ্ছেদ 2"
     },
     {
      "en": "Article 3",
-     "as": "অনুচ্ছেদ ৩"
+     "as": "অনুচ্ছেদ 3"
     },
     {
      "en": "Article 4",
-     "as": "অনুচ্ছেদ ৪"
+     "as": "অনুচ্ছেদ 4"
     },
     {
      "en": "Article 1",
-     "as": "অনুচ্ছেদ ১"
+     "as": "অনুচ্ছেদ 1"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 1 declares India a Union of States.",
-    "as": "অনুচ্ছেদ ১ ভাৰতক ৰাজ্যসমূহৰ সংঘ বুলি ঘোষণা কৰে।"
+    "as": "অনুচ্ছেদ 1 ভাৰতক ৰাজ্যসমূহৰ সংঘ বুলি ঘোষণা কৰে।"
    }
   },
   {
@@ -3883,32 +3883,32 @@ module.exports = {
    "options": [
     {
      "en": "Article 1",
-     "as": "অনুচ্ছেদ ১"
+     "as": "অনুচ্ছেদ 1"
     },
     {
      "en": "Article 3",
-     "as": "অনুচ্ছেদ ৩"
+     "as": "অনুচ্ছেদ 3"
     },
     {
      "en": "Article 2",
-     "as": "অনুচ্ছেদ ২"
+     "as": "অনুচ্ছেদ 2"
     },
     {
      "en": "Article 4",
-     "as": "অনুচ্ছেদ ৪"
+     "as": "অনুচ্ছেদ 4"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Article 3 allows Parliament to form new States and alter boundaries.",
-    "as": "অনুচ্ছেদ ৩ সংসদক নতুন ৰাজ্য গঠন আৰু সীমা পৰিৱৰ্তনৰ অনুমতি দিয়ে।"
+    "as": "অনুচ্ছেদ 3 সংসদক নতুন ৰাজ্য গঠন আৰু সীমা পৰিৱৰ্তনৰ অনুমতি দিয়ে।"
    }
   },
   {
    "id": "constitution-preamble-rights-131",
    "q": {
     "en": "The 1st Amendment of the Constitution added which Schedule?",
-    "as": "সংবিধানৰ ১ম সংশোধনীয়ে কোন অনুসূচী যোগ কৰিছিল?"
+    "as": "সংবিধানৰ 1ম সংশোধনীয়ে কোন অনুসূচী যোগ কৰিছিল?"
    },
    "options": [
     {
@@ -3931,7 +3931,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "The 1st Amendment (1951) added the Ninth Schedule.",
-    "as": "১ম সংশোধনীয়ে (১৯৫১) নৱম অনুসূচী যোগ কৰিছিল।"
+    "as": "1ম সংশোধনীয়ে (1951) নৱম অনুসূচী যোগ কৰিছিল।"
    }
   },
   {
@@ -3973,85 +3973,85 @@ module.exports = {
    "options": [
     {
      "en": "42nd Amendment",
-     "as": "৪২ সংখ্যক সংশোধনী"
+     "as": "42 সংখ্যক সংশোধনী"
     },
     {
      "en": "44th Amendment",
-     "as": "৪৪ সংখ্যক সংশোধনী"
+     "as": "44 সংখ্যক সংশোধনী"
     },
     {
      "en": "52nd Amendment",
-     "as": "৫২ সংখ্যক সংশোধনী"
+     "as": "52 সংখ্যক সংশোধনী"
     },
     {
      "en": "61st Amendment",
-     "as": "৬১ সংখ্যক সংশোধনী"
+     "as": "61 সংখ্যক সংশোধনী"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The 52nd Amendment (1985) added the anti-defection law.",
-    "as": "৫২ সংখ্যক সংশোধনীয়ে (১৯৮৫) দলত্যাগ বিৰোধী আইন যোগ কৰিছিল।"
+    "as": "52 সংখ্যক সংশোধনীয়ে (1985) দলত্যাগ বিৰোধী আইন যোগ কৰিছিল।"
    }
   },
   {
    "id": "constitution-preamble-rights-134",
    "q": {
     "en": "The voting age was reduced from 21 to 18 by which Amendment?",
-    "as": "ভোটদানৰ বয়স ২১ ৰ পৰা ১৮ লৈ কোন সংশোধনীয়ে হ্ৰাস কৰিছিল?"
+    "as": "ভোটদানৰ বয়স 21 ৰ পৰা 18 লৈ কোন সংশোধনীয়ে হ্ৰাস কৰিছিল?"
    },
    "options": [
     {
      "en": "52nd Amendment",
-     "as": "৫২ সংখ্যক সংশোধনী"
+     "as": "52 সংখ্যক সংশোধনী"
     },
     {
      "en": "42nd Amendment",
-     "as": "৪২ সংখ্যক সংশোধনী"
+     "as": "42 সংখ্যক সংশোধনী"
     },
     {
      "en": "44th Amendment",
-     "as": "৪৪ সংখ্যক সংশোধনী"
+     "as": "44 সংখ্যক সংশোধনী"
     },
     {
      "en": "61st Amendment",
-     "as": "৬১ সংখ্যক সংশোধনী"
+     "as": "61 সংখ্যক সংশোধনী"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The 61st Amendment (1988) reduced the voting age to 18.",
-    "as": "৬১ সংখ্যক সংশোধনীয়ে (১৯৮৮) ভোটদানৰ বয়স ১৮ লৈ হ্ৰাস কৰিছিল।"
+    "as": "61 সংখ্যক সংশোধনীয়ে (1988) ভোটদানৰ বয়স 18 লৈ হ্ৰাস কৰিছিল।"
    }
   },
   {
    "id": "constitution-preamble-rights-135",
    "q": {
     "en": "The Right to Education (Article 21A) was inserted by which Amendment?",
-    "as": "শিক্ষাৰ অধিকাৰ (অনুচ্ছেদ ২১A) কোন সংশোধনীয়ে সন্নিৱিষ্ট কৰিছিল?"
+    "as": "শিক্ষাৰ অধিকাৰ (অনুচ্ছেদ 21A) কোন সংশোধনীয়ে সন্নিৱিষ্ট কৰিছিল?"
    },
    "options": [
     {
      "en": "42nd Amendment",
-     "as": "৪২ সংখ্যক সংশোধনী"
+     "as": "42 সংখ্যক সংশোধনী"
     },
     {
      "en": "86th Amendment",
-     "as": "৮৬ সংখ্যক সংশোধনী"
+     "as": "86 সংখ্যক সংশোধনী"
     },
     {
      "en": "44th Amendment",
-     "as": "৪৪ সংখ্যক সংশোধনী"
+     "as": "44 সংখ্যক সংশোধনী"
     },
     {
      "en": "93rd Amendment",
-     "as": "৯৩ সংখ্যক সংশোধনী"
+     "as": "93 সংখ্যক সংশোধনী"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The 86th Amendment (2002) inserted Article 21A.",
-    "as": "৮৬ সংখ্যক সংশোধনীয়ে (২০০২) অনুচ্ছেদ ২১A সন্নিৱিষ্ট কৰিছিল।"
+    "as": "86 সংখ্যক সংশোধনীয়ে (2002) অনুচ্ছেদ 21A সন্নিৱিষ্ট কৰিছিল।"
    }
   },
   {
@@ -4063,25 +4063,25 @@ module.exports = {
    "options": [
     {
      "en": "86th Amendment",
-     "as": "৮৬ সংখ্যক সংশোধনী"
+     "as": "86 সংখ্যক সংশোধনী"
     },
     {
      "en": "42nd Amendment",
-     "as": "৪২ সংখ্যক সংশোধনী"
+     "as": "42 সংখ্যক সংশোধনী"
     },
     {
      "en": "101st Amendment",
-     "as": "১০১ সংখ্যক সংশোধনী"
+     "as": "101 সংখ্যক সংশোধনী"
     },
     {
      "en": "93rd Amendment",
-     "as": "৯৩ সংখ্যক সংশোধনী"
+     "as": "93 সংখ্যক সংশোধনী"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The 93rd Amendment (2005) enabled reservation for OBCs in education.",
-    "as": "৯৩ সংখ্যক সংশোধনীয়ে (২০০৫) শিক্ষাত OBC ৰ বাবে সংৰক্ষণ সক্ৰিয় কৰিছিল।"
+    "as": "93 সংখ্যক সংশোধনীয়ে (2005) শিক্ষাত OBC ৰ বাবে সংৰক্ষণ সক্ৰিয় কৰিছিল।"
    }
   },
   {
@@ -4093,25 +4093,25 @@ module.exports = {
    "options": [
     {
      "en": "93rd Amendment",
-     "as": "৯৩ সংখ্যক সংশোধনী"
+     "as": "93 সংখ্যক সংশোধনী"
     },
     {
      "en": "86th Amendment",
-     "as": "৮৬ সংখ্যক সংশোধনী"
+     "as": "86 সংখ্যক সংশোধনী"
     },
     {
      "en": "101st Amendment",
-     "as": "১০১ সংখ্যক সংশোধনী"
+     "as": "101 সংখ্যক সংশোধনী"
     },
     {
      "en": "103rd Amendment",
-     "as": "১০৩ সংখ্যক সংশোধনী"
+     "as": "103 সংখ্যক সংশোধনী"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The 101st Amendment (2016) introduced GST.",
-    "as": "১০১ সংখ্যক সংশোধনীয়ে (২০১৬) GST প্ৰৱৰ্তন কৰিছিল।"
+    "as": "101 সংখ্যক সংশোধনীয়ে (2016) GST প্ৰৱৰ্তন কৰিছিল।"
    }
   },
   {
@@ -4123,32 +4123,32 @@ module.exports = {
    "options": [
     {
      "en": "101st Amendment",
-     "as": "১০১ সংখ্যক সংশোধনী"
+     "as": "101 সংখ্যক সংশোধনী"
     },
     {
      "en": "93rd Amendment",
-     "as": "৯৩ সংখ্যক সংশোধনী"
+     "as": "93 সংখ্যক সংশোধনী"
     },
     {
      "en": "103rd Amendment",
-     "as": "১০৩ সংখ্যক সংশোধনী"
+     "as": "103 সংখ্যক সংশোধনী"
     },
     {
      "en": "102nd Amendment",
-     "as": "১০২ সংখ্যক সংশোধনী"
+     "as": "102 সংখ্যক সংশোধনী"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The 103rd Amendment (2019) gave 10% reservation to EWS.",
-    "as": "১০৩ সংখ্যক সংশোধনীয়ে (২০১৯) EWS ক ১০% সংৰক্ষণ দিছিল।"
+    "as": "103 সংখ্যক সংশোধনীয়ে (2019) EWS ক 10% সংৰক্ষণ দিছিল।"
    }
   },
   {
    "id": "constitution-preamble-rights-139",
    "q": {
     "en": "The 102nd Amendment gave constitutional status to the —",
-    "as": "১০২ সংখ্যক সংশোধনীয়ে কাক সাংবিধানিক মৰ্যাদা দিছিল?"
+    "as": "102 সংখ্যক সংশোধনীয়ে কাক সাংবিধানিক মৰ্যাদা দিছিল?"
    },
    "options": [
     {
@@ -4171,7 +4171,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "The 102nd Amendment gave constitutional status to the NCBC.",
-    "as": "১০২ সংখ্যক সংশোধনীয়ে NCBC ক সাংবিধানিক মৰ্যাদা দিছিল।"
+    "as": "102 সংখ্যক সংশোধনীয়ে NCBC ক সাংবিধানিক মৰ্যাদা দিছিল।"
    }
   },
   {
@@ -4183,25 +4183,25 @@ module.exports = {
    "options": [
     {
      "en": "86th Amendment",
-     "as": "৮৬ সংখ্যক সংশোধনী"
+     "as": "86 সংখ্যক সংশোধনী"
     },
     {
      "en": "42nd Amendment",
-     "as": "৪২ সংখ্যক সংশোধনী"
+     "as": "42 সংখ্যক সংশোধনী"
     },
     {
      "en": "44th Amendment",
-     "as": "৪৪ সংখ্যক সংশোধনী"
+     "as": "44 সংখ্যক সংশোধনী"
     },
     {
      "en": "93rd Amendment",
-     "as": "৯৩ সংখ্যক সংশোধনী"
+     "as": "93 সংখ্যক সংশোধনী"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The 86th Amendment added the duty to provide education to children.",
-    "as": "৮৬ সংখ্যক সংশোধনীয়ে শিশুক শিক্ষা দিয়াৰ কৰ্তব্য যোগ কৰিছিল।"
+    "as": "86 সংখ্যক সংশোধনীয়ে শিশুক শিক্ষা দিয়াৰ কৰ্তব্য যোগ কৰিছিল।"
    }
   },
   {
@@ -4213,55 +4213,55 @@ module.exports = {
    "options": [
     {
      "en": "44th Amendment",
-     "as": "৪৪ সংখ্যক সংশোধনী"
+     "as": "44 সংখ্যক সংশোধনী"
     },
     {
      "en": "42nd Amendment",
-     "as": "৪২ সংখ্যক সংশোধনী"
+     "as": "42 সংখ্যক সংশোধনী"
     },
     {
      "en": "43rd Amendment",
-     "as": "৪৩ সংখ্যক সংশোধনী"
+     "as": "43 সংখ্যক সংশোধনী"
     },
     {
      "en": "1st Amendment",
-     "as": "১ম সংশোধনী"
+     "as": "1ম সংশোধনী"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The 44th Amendment restored judicial review powers.",
-    "as": "৪৪ সংখ্যক সংশোধনীয়ে ন্যায়িক পৰ্যালোচনাৰ ক্ষমতা পুনৰুদ্ধাৰ কৰিছিল।"
+    "as": "44 সংখ্যক সংশোধনীয়ে ন্যায়িক পৰ্যালোচনাৰ ক্ষমতা পুনৰুদ্ধাৰ কৰিছিল।"
    }
   },
   {
    "id": "constitution-preamble-rights-142",
    "q": {
     "en": "The 44th Amendment was passed in —",
-    "as": "৪৪ সংখ্যক সংশোধনী কেতিয়া গৃহীত হৈছিল?"
+    "as": "44 সংখ্যক সংশোধনী কেতিয়া গৃহীত হৈছিল?"
    },
    "options": [
     {
      "en": "1976",
-     "as": "১৯৭৬"
+     "as": "1976"
     },
     {
      "en": "1980",
-     "as": "১৯৮০"
+     "as": "1980"
     },
     {
      "en": "1978",
-     "as": "১৯৭৮"
+     "as": "1978"
     },
     {
      "en": "1971",
-     "as": "১৯৭১"
+     "as": "1971"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The 44th Amendment was passed in 1978.",
-    "as": "৪৪ সংখ্যক সংশোধনী ১৯৭৮ চনত গৃহীত হৈছিল।"
+    "as": "44 সংখ্যক সংশোধনী 1978 চনত গৃহীত হৈছিল।"
    }
   },
   {
@@ -4273,25 +4273,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 17",
-     "as": "অনুচ্ছেদ ১৭"
+     "as": "অনুচ্ছেদ 17"
     },
     {
      "en": "Article 16",
-     "as": "অনুচ্ছেদ ১৬"
+     "as": "অনুচ্ছেদ 16"
     },
     {
      "en": "Article 19",
-     "as": "অনুচ্ছেদ ১৯"
+     "as": "অনুচ্ছেদ 19"
     },
     {
      "en": "Article 18",
-     "as": "অনুচ্ছেদ ১৮"
+     "as": "অনুচ্ছেদ 18"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 18 abolishes titles.",
-    "as": "অনুচ্ছেদ ১৮ উপাধি বিলোপ কৰে।"
+    "as": "অনুচ্ছেদ 18 উপাধি বিলোপ কৰে।"
    }
   },
   {
@@ -4358,7 +4358,7 @@ module.exports = {
    "id": "constitution-preamble-rights-146",
    "q": {
     "en": "Article 356 deals with —",
-    "as": "অনুচ্ছেদ ৩৫৬ এ কাৰ বিষয়ে কয়?"
+    "as": "অনুচ্ছেদ 356 এ কাৰ বিষয়ে কয়?"
    },
    "options": [
     {
@@ -4381,14 +4381,14 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Article 356 provides for President's rule in a State.",
-    "as": "অনুচ্ছেদ ৩৫৬ ৰাজ্যত ৰাষ্ট্ৰপতি শাসনৰ ব্যৱস্থা কৰে।"
+    "as": "অনুচ্ছেদ 356 ৰাজ্যত ৰাষ্ট্ৰপতি শাসনৰ ব্যৱস্থা কৰে।"
    }
   },
   {
    "id": "constitution-preamble-rights-147",
    "q": {
     "en": "Article 352 deals with —",
-    "as": "অনুচ্ছেদ ৩৫২ এ কাৰ বিষয়ে কয়?"
+    "as": "অনুচ্ছেদ 352 এ কাৰ বিষয়ে কয়?"
    },
    "options": [
     {
@@ -4411,14 +4411,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Article 352 provides for a National Emergency.",
-    "as": "অনুচ্ছেদ ৩৫২ ৰাষ্ট্ৰীয় জৰুৰীকালীন অৱস্থাৰ ব্যৱস্থা কৰে।"
+    "as": "অনুচ্ছেদ 352 ৰাষ্ট্ৰীয় জৰুৰীকালীন অৱস্থাৰ ব্যৱস্থা কৰে।"
    }
   },
   {
    "id": "constitution-preamble-rights-148",
    "q": {
     "en": "Article 360 deals with —",
-    "as": "অনুচ্ছেদ ৩৬০ এ কাৰ বিষয়ে কয়?"
+    "as": "অনুচ্ছেদ 360 এ কাৰ বিষয়ে কয়?"
    },
    "options": [
     {
@@ -4441,7 +4441,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Article 360 provides for a Financial Emergency.",
-    "as": "অনুচ্ছেদ ৩৬০ বিত্তীয় জৰুৰীকালীন অৱস্থাৰ ব্যৱস্থা কৰে।"
+    "as": "অনুচ্ছেদ 360 বিত্তীয় জৰুৰীকালীন অৱস্থাৰ ব্যৱস্থা কৰে।"
    }
   },
   {
@@ -4471,7 +4471,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "It has been declared three times: 1962, 1971 and 1975.",
-    "as": "ই তিনিবাৰ ঘোষণা কৰা হৈছে: ১৯৬২, ১৯৭১ আৰু ১৯৭৫।"
+    "as": "ই তিনিবাৰ ঘোষণা কৰা হৈছে: 1962, 1971 আৰু 1975।"
    }
   },
   {
@@ -4483,55 +4483,55 @@ module.exports = {
    "options": [
     {
      "en": "Articles 20 and 21",
-     "as": "অনুচ্ছেদ ২০ আৰু ২১"
+     "as": "অনুচ্ছেদ 20 আৰু 21"
     },
     {
      "en": "Article 19",
-     "as": "অনুচ্ছেদ ১৯"
+     "as": "অনুচ্ছেদ 19"
     },
     {
      "en": "Article 14",
-     "as": "অনুচ্ছেদ ১৪"
+     "as": "অনুচ্ছেদ 14"
     },
     {
      "en": "Article 32",
-     "as": "অনুচ্ছেদ ৩২"
+     "as": "অনুচ্ছেদ 32"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Articles 20 and 21 cannot be suspended, as per the 44th Amendment.",
-    "as": "৪৪ সংখ্যক সংশোধনী অনুসৰি অনুচ্ছেদ ২০ আৰু ২১ স্থগিত কৰিব নোৱাৰি।"
+    "as": "44 সংখ্যক সংশোধনী অনুসৰি অনুচ্ছেদ 20 আৰু 21 স্থগিত কৰিব নোৱাৰি।"
    }
   },
   {
    "id": "constitution-preamble-rights-151",
    "q": {
     "en": "The President's rule under Article 356 was first imposed in —",
-    "as": "অনুচ্ছেদ ৩৫৬ অধীনত ৰাষ্ট্ৰপতি শাসন প্ৰথমে কেতিয়া জাপি দিয়া হৈছিল?"
+    "as": "অনুচ্ছেদ 356 অধীনত ৰাষ্ট্ৰপতি শাসন প্ৰথমে কেতিয়া জাপি দিয়া হৈছিল?"
    },
    "options": [
     {
      "en": "1962 in Kerala",
-     "as": "১৯৬২ চনত কেৰালাত"
+     "as": "1962 চনত কেৰালাত"
     },
     {
      "en": "1975 in Bihar",
-     "as": "১৯৭৫ চনত বিহাৰত"
+     "as": "1975 চনত বিহাৰত"
     },
     {
      "en": "1951 in Punjab",
-     "as": "১৯৫১ চনত পঞ্জাৱত"
+     "as": "1951 চনত পঞ্জাৱত"
     },
     {
      "en": "1950 in Assam",
-     "as": "১৯৫০ চনত অসমত"
+     "as": "1950 চনত অসমত"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "President's rule was first imposed in Punjab in 1951.",
-    "as": "ৰাষ্ট্ৰপতি শাসন প্ৰথমে ১৯৫১ চনত পঞ্জাৱত জাপি দিয়া হৈছিল।"
+    "as": "ৰাষ্ট্ৰপতি শাসন প্ৰথমে 1951 চনত পঞ্জাৱত জাপি দিয়া হৈছিল।"
    }
   },
   {
@@ -4731,7 +4731,7 @@ module.exports = {
     },
     {
      "en": "Dr. B. R. Ambedkar",
-     "as": "ড০ বি আৰ আম্বেদকাৰ"
+     "as": "ড0 বি আৰ আম্বেদকাৰ"
     },
     {
      "en": "K. M. Munshi",
@@ -4741,7 +4741,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Dr. Ambedkar said the Constitution was framed after borrowing from many sources.",
-    "as": "ড০ আম্বেদকাৰে কৈছিল যে সংবিধান বহু উৎসৰ পৰা ধাৰ কৰি প্ৰণয়ন কৰা হৈছিল।"
+    "as": "ড0 আম্বেদকাৰে কৈছিল যে সংবিধান বহু উৎসৰ পৰা ধাৰ কৰি প্ৰণয়ন কৰা হৈছিল।"
    }
   },
   {
@@ -4753,25 +4753,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 39",
-     "as": "অনুচ্ছেদ ৩৯"
+     "as": "অনুচ্ছেদ 39"
     },
     {
      "en": "Article 43",
-     "as": "অনুচ্ছেদ ৪৩"
+     "as": "অনুচ্ছেদ 43"
     },
     {
      "en": "Article 41",
-     "as": "অনুচ্ছেদ ৪১"
+     "as": "অনুচ্ছেদ 41"
     },
     {
      "en": "Article 47",
-     "as": "অনুচ্ছেদ ৪৭"
+     "as": "অনুচ্ছেদ 47"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Article 43 directs the State to secure a living wage.",
-    "as": "অনুচ্ছেদ ৪৩ ৰাজ্যক জীৱিকা-উপযুক্ত মজুৰি সুৰক্ষিত কৰাৰ নিৰ্দেশ দিয়ে।"
+    "as": "অনুচ্ছেদ 43 ৰাজ্যক জীৱিকা-উপযুক্ত মজুৰি সুৰক্ষিত কৰাৰ নিৰ্দেশ দিয়ে।"
    }
   },
   {
@@ -4783,25 +4783,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 43",
-     "as": "অনুচ্ছেদ ৪৩"
+     "as": "অনুচ্ছেদ 43"
     },
     {
      "en": "Article 39A",
-     "as": "অনুচ্ছেদ ৩৯A"
+     "as": "অনুচ্ছেদ 39A"
     },
     {
      "en": "Article 47",
-     "as": "অনুচ্ছেদ ৪৭"
+     "as": "অনুচ্ছেদ 47"
     },
     {
      "en": "Article 48A",
-     "as": "অনুচ্ছেদ ৪৮A"
+     "as": "অনুচ্ছেদ 48A"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Article 39A directs the State to provide free legal aid.",
-    "as": "অনুচ্ছেদ ৩৯A ৰাজ্যক বিনামূলীয়া আইনী সাহায্য প্ৰদানৰ নিৰ্দেশ দিয়ে।"
+    "as": "অনুচ্ছেদ 39A ৰাজ্যক বিনামূলীয়া আইনী সাহায্য প্ৰদানৰ নিৰ্দেশ দিয়ে।"
    }
   },
   {
@@ -4813,25 +4813,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 47",
-     "as": "অনুচ্ছেদ ৪৭"
+     "as": "অনুচ্ছেদ 47"
     },
     {
      "en": "Article 43",
-     "as": "অনুচ্ছেদ ৪৩"
+     "as": "অনুচ্ছেদ 43"
     },
     {
      "en": "Article 48A",
-     "as": "অনুচ্ছেদ ৪৮A"
+     "as": "অনুচ্ছেদ 48A"
     },
     {
      "en": "Article 45",
-     "as": "অনুচ্ছেদ ৪৫"
+     "as": "অনুচ্ছেদ 45"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Article 48A directs the State to protect the environment.",
-    "as": "অনুচ্ছেদ ৪৮A ৰাজ্যক পৰিৱেশ সুৰক্ষাৰ নিৰ্দেশ দিয়ে।"
+    "as": "অনুচ্ছেদ 48A ৰাজ্যক পৰিৱেশ সুৰক্ষাৰ নিৰ্দেশ দিয়ে।"
    }
   },
   {
@@ -4843,25 +4843,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 48",
-     "as": "অনুচ্ছেদ ৪৮"
+     "as": "অনুচ্ছেদ 48"
     },
     {
      "en": "Article 43",
-     "as": "অনুচ্ছেদ ৪৩"
+     "as": "অনুচ্ছেদ 43"
     },
     {
      "en": "Article 45",
-     "as": "অনুচ্ছেদ ৪৫"
+     "as": "অনুচ্ছেদ 45"
     },
     {
      "en": "Article 47",
-     "as": "অনুচ্ছেদ ৪৭"
+     "as": "অনুচ্ছেদ 47"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 47 directs the State to prohibit intoxicating drinks and drugs.",
-    "as": "অনুচ্ছেদ ৪৭ ৰাজ্যক মাদক পানীয় আৰু ড্ৰাগছ নিষিদ্ধ কৰাৰ নিৰ্দেশ দিয়ে।"
+    "as": "অনুচ্ছেদ 47 ৰাজ্যক মাদক পানীয় আৰু ড্ৰাগছ নিষিদ্ধ কৰাৰ নিৰ্দেশ দিয়ে।"
    }
   },
   {
@@ -4873,25 +4873,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 51",
-     "as": "অনুচ্ছেদ ৫১"
+     "as": "অনুচ্ছেদ 51"
     },
     {
      "en": "Article 50",
-     "as": "অনুচ্ছেদ ৫০"
+     "as": "অনুচ্ছেদ 50"
     },
     {
      "en": "Article 48",
-     "as": "অনুচ্ছেদ ৪৮"
+     "as": "অনুচ্ছেদ 48"
     },
     {
      "en": "Article 47",
-     "as": "অনুচ্ছেদ ৪৭"
+     "as": "অনুচ্ছেদ 47"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Article 51 directs the State to promote international peace.",
-    "as": "অনুচ্ছেদ ৫১ ৰাজ্যক আন্তৰ্জাতিক শান্তি প্ৰসাৰৰ নিৰ্দেশ দিয়ে।"
+    "as": "অনুচ্ছেদ 51 ৰাজ্যক আন্তৰ্জাতিক শান্তি প্ৰসাৰৰ নিৰ্দেশ দিয়ে।"
    }
   },
   {
@@ -4903,25 +4903,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 51",
-     "as": "অনুচ্ছেদ ৫১"
+     "as": "অনুচ্ছেদ 51"
     },
     {
      "en": "Article 48",
-     "as": "অনুচ্ছেদ ৪৮"
+     "as": "অনুচ্ছেদ 48"
     },
     {
      "en": "Article 50",
-     "as": "অনুচ্ছেদ ৫০"
+     "as": "অনুচ্ছেদ 50"
     },
     {
      "en": "Article 44",
-     "as": "অনুচ্ছেদ ৪৪"
+     "as": "অনুচ্ছেদ 44"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Article 50 directs separation of the judiciary from the executive.",
-    "as": "অনুচ্ছেদ ৫০ ন্যায়পালিকাক কাৰ্যবাহীৰ পৰা পৃথক কৰাৰ নিৰ্দেশ দিয়ে।"
+    "as": "অনুচ্ছেদ 50 ন্যায়পালিকাক কাৰ্যবাহীৰ পৰা পৃথক কৰাৰ নিৰ্দেশ দিয়ে।"
    }
   },
   {
@@ -4933,25 +4933,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 47",
-     "as": "অনুচ্ছেদ ৪৭"
+     "as": "অনুচ্ছেদ 47"
     },
     {
      "en": "Article 48",
-     "as": "অনুচ্ছেদ ৪৮"
+     "as": "অনুচ্ছেদ 48"
     },
     {
      "en": "Article 43",
-     "as": "অনুচ্ছেদ ৪৩"
+     "as": "অনুচ্ছেদ 43"
     },
     {
      "en": "Article 45",
-     "as": "অনুচ্ছেদ ৪৫"
+     "as": "অনুচ্ছেদ 45"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Article 48 directs the State to modernise agriculture and animal husbandry.",
-    "as": "অনুচ্ছেদ ৪৮ ৰাজ্যক কৃষি আৰু পশুপালন আধুনিক কৰাৰ নিৰ্দেশ দিয়ে।"
+    "as": "অনুচ্ছেদ 48 ৰাজ্যক কৃষি আৰু পশুপালন আধুনিক কৰাৰ নিৰ্দেশ দিয়ে।"
    }
   },
   {
@@ -4993,25 +4993,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 40",
-     "as": "অনুচ্ছেদ ৪০"
+     "as": "অনুচ্ছেদ 40"
     },
     {
      "en": "Article 45",
-     "as": "অনুচ্ছেদ ৪৫"
+     "as": "অনুচ্ছেদ 45"
     },
     {
      "en": "Article 44",
-     "as": "অনুচ্ছেদ ৪৪"
+     "as": "অনুচ্ছেদ 44"
     },
     {
      "en": "Article 48",
-     "as": "অনুচ্ছেদ ৪৮"
+     "as": "অনুচ্ছেদ 48"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Article 44 directs the State to secure a uniform civil code.",
-    "as": "অনুচ্ছেদ ৪৪ ৰাজ্যক এক সমান নাগৰিক সংহিতা সুৰক্ষিত কৰাৰ নিৰ্দেশ দিয়ে।"
+    "as": "অনুচ্ছেদ 44 ৰাজ্যক এক সমান নাগৰিক সংহিতা সুৰক্ষিত কৰাৰ নিৰ্দেশ দিয়ে।"
    }
   },
   {
@@ -5023,25 +5023,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 43",
-     "as": "অনুচ্ছেদ ৪৩"
+     "as": "অনুচ্ছেদ 43"
     },
     {
      "en": "Article 44",
-     "as": "অনুচ্ছেদ ৪৪"
+     "as": "অনুচ্ছেদ 44"
     },
     {
      "en": "Article 47",
-     "as": "অনুচ্ছেদ ৪৭"
+     "as": "অনুচ্ছেদ 47"
     },
     {
      "en": "Article 40",
-     "as": "অনুচ্ছেদ ৪০"
+     "as": "অনুচ্ছেদ 40"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 40 directs the State to organise village panchayats.",
-    "as": "অনুচ্ছেদ ৪০ ৰাজ্যক গাঁও পঞ্চায়ত সংগঠিত কৰাৰ নিৰ্দেশ দিয়ে।"
+    "as": "অনুচ্ছেদ 40 ৰাজ্যক গাঁও পঞ্চায়ত সংগঠিত কৰাৰ নিৰ্দেশ দিয়ে।"
    }
   },
   {
@@ -5053,25 +5053,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 41",
-     "as": "অনুচ্ছেদ ৪১"
+     "as": "অনুচ্ছেদ 41"
     },
     {
      "en": "Article 39",
-     "as": "অনুচ্ছেদ ৩৯"
+     "as": "অনুচ্ছেদ 39"
     },
     {
      "en": "Article 43",
-     "as": "অনুচ্ছেদ ৪৩"
+     "as": "অনুচ্ছেদ 43"
     },
     {
      "en": "Article 45",
-     "as": "অনুচ্ছেদ ৪৫"
+     "as": "অনুচ্ছেদ 45"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Article 41 provides for the right to work, education and public assistance.",
-    "as": "অনুচ্ছেদ ৪১ কাম, শিক্ষা আৰু ৰাজহুৱা সাহায্যৰ অধিকাৰ প্ৰদান কৰে।"
+    "as": "অনুচ্ছেদ 41 কাম, শিক্ষা আৰু ৰাজহুৱা সাহায্যৰ অধিকাৰ প্ৰদান কৰে।"
    }
   },
   {
@@ -5083,25 +5083,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 41",
-     "as": "অনুচ্ছেদ ৪১"
+     "as": "অনুচ্ছেদ 41"
     },
     {
      "en": "Article 43",
-     "as": "অনুচ্ছেদ ৪৩"
+     "as": "অনুচ্ছেদ 43"
     },
     {
      "en": "Article 42",
-     "as": "অনুচ্ছেদ ৪২"
+     "as": "অনুচ্ছেদ 42"
     },
     {
      "en": "Article 47",
-     "as": "অনুচ্ছেদ ৪৭"
+     "as": "অনুচ্ছেদ 47"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Article 42 directs the State to secure just and humane conditions of work.",
-    "as": "অনুচ্ছেদ ৪২ ৰাজ্যক ন্যায়সংগত আৰু মানৱীয় কৰ্ম পৰিস্থিতি সুৰক্ষিত কৰাৰ নিৰ্দেশ দিয়ে।"
+    "as": "অনুচ্ছেদ 42 ৰাজ্যক ন্যায়সংগত আৰু মানৱীয় কৰ্ম পৰিস্থিতি সুৰক্ষিত কৰাৰ নিৰ্দেশ দিয়ে।"
    }
   },
   {
@@ -5113,25 +5113,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 46",
-     "as": "অনুচ্ছেদ ৪৬"
+     "as": "অনুচ্ছেদ 46"
     },
     {
      "en": "Article 45",
-     "as": "অনুচ্ছেদ ৪৫"
+     "as": "অনুচ্ছেদ 45"
     },
     {
      "en": "Article 47",
-     "as": "অনুচ্ছেদ ৪৭"
+     "as": "অনুচ্ছেদ 47"
     },
     {
      "en": "Article 48",
-     "as": "অনুচ্ছেদ ৪৮"
+     "as": "অনুচ্ছেদ 48"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Article 46 directs the State to promote the interests of weaker sections.",
-    "as": "অনুচ্ছেদ ৪৬ ৰাজ্যক দুৰ্বল শ্ৰেণীৰ স্বাৰ্থ প্ৰসাৰৰ নিৰ্দেশ দিয়ে।"
+    "as": "অনুচ্ছেদ 46 ৰাজ্যক দুৰ্বল শ্ৰেণীৰ স্বাৰ্থ প্ৰসাৰৰ নিৰ্দেশ দিয়ে।"
    }
   },
   {
@@ -5143,25 +5143,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 45",
-     "as": "অনুচ্ছেদ ৪৫"
+     "as": "অনুচ্ছেদ 45"
     },
     {
      "en": "Article 46",
-     "as": "অনুচ্ছেদ ৪৬"
+     "as": "অনুচ্ছেদ 46"
     },
     {
      "en": "Article 48",
-     "as": "অনুচ্ছেদ ৪৮"
+     "as": "অনুচ্ছেদ 48"
     },
     {
      "en": "Article 47",
-     "as": "অনুচ্ছেদ ৪৭"
+     "as": "অনুচ্ছেদ 47"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 47 directs the State to raise nutrition and public health.",
-    "as": "অনুচ্ছেদ ৪৭ ৰাজ্যক পুষ্টি আৰু ৰাজহুৱা স্বাস্থ্য উন্নীত কৰাৰ নিৰ্দেশ দিয়ে।"
+    "as": "অনুচ্ছেদ 47 ৰাজ্যক পুষ্টি আৰু ৰাজহুৱা স্বাস্থ্য উন্নীত কৰাৰ নিৰ্দেশ দিয়ে।"
    }
   },
   {
@@ -5173,15 +5173,15 @@ module.exports = {
    "options": [
     {
      "en": "12 to 35",
-     "as": "১২ ৰ পৰা ৩৫"
+     "as": "12 ৰ পৰা 35"
     },
     {
      "en": "36 to 51",
-     "as": "৩৬ ৰ পৰা ৫১"
+     "as": "36 ৰ পৰা 51"
     },
     {
      "en": "5 to 11",
-     "as": "৫ ৰ পৰা ১১"
+     "as": "5 ৰ পৰা 11"
     },
     {
      "en": "51A",
@@ -5191,7 +5191,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "DPSP is in Articles 36 to 51.",
-    "as": "DPSP অনুচ্ছেদ ৩৬ ৰ পৰা ৫১ ত আছে।"
+    "as": "DPSP অনুচ্ছেদ 36 ৰ পৰা 51 ত আছে।"
    }
   },
   {
@@ -5203,25 +5203,25 @@ module.exports = {
    "options": [
     {
      "en": "36 to 51",
-     "as": "৩৬ ৰ পৰা ৫১"
+     "as": "36 ৰ পৰা 51"
     },
     {
      "en": "5 to 11",
-     "as": "৫ ৰ পৰা ১১"
+     "as": "5 ৰ পৰা 11"
     },
     {
      "en": "12 to 35",
-     "as": "১২ ৰ পৰা ৩৫"
+     "as": "12 ৰ পৰা 35"
     },
     {
      "en": "1 to 4",
-     "as": "১ ৰ পৰা ৪"
+     "as": "1 ৰ পৰা 4"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Fundamental Rights are in Articles 12 to 35.",
-    "as": "মৌলিক অধিকাৰ অনুচ্ছেদ ১২ ৰ পৰা ৩৫ ত আছে।"
+    "as": "মৌলিক অধিকাৰ অনুচ্ছেদ 12 ৰ পৰা 35 ত আছে।"
    }
   },
   {
@@ -5237,15 +5237,15 @@ module.exports = {
     },
     {
      "en": "Articles 36 to 51",
-     "as": "অনুচ্ছেদ ৩৬ ৰ পৰা ৫১"
+     "as": "অনুচ্ছেদ 36 ৰ পৰা 51"
     },
     {
      "en": "Articles 12 to 35",
-     "as": "অনুচ্ছেদ ১২ ৰ পৰা ৩৫"
+     "as": "অনুচ্ছেদ 12 ৰ পৰা 35"
     },
     {
      "en": "Article 32",
-     "as": "অনুচ্ছেদ ৩২"
+     "as": "অনুচ্ছেদ 32"
     }
    ],
    "correct": 0,
@@ -5263,25 +5263,25 @@ module.exports = {
    "options": [
     {
      "en": "1950",
-     "as": "১৯৫০"
+     "as": "1950"
     },
     {
      "en": "1949",
-     "as": "১৯৪৯"
+     "as": "1949"
     },
     {
      "en": "1947",
-     "as": "১৯৪৭"
+     "as": "1947"
     },
     {
      "en": "1946",
-     "as": "১৯৪৬"
+     "as": "1946"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "It was adopted in 1949.",
-    "as": "ই ১৯৪৯ চনত গৃহণ কৰা হৈছিল।"
+    "as": "ই 1949 চনত গৃহণ কৰা হৈছিল।"
    }
   },
   {
@@ -5323,25 +5323,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 2",
-     "as": "অনুচ্ছেদ ২"
+     "as": "অনুচ্ছেদ 2"
     },
     {
      "en": "Article 3",
-     "as": "অনুচ্ছেদ ৩"
+     "as": "অনুচ্ছেদ 3"
     },
     {
      "en": "Article 4",
-     "as": "অনুচ্ছেদ ৪"
+     "as": "অনুচ্ছেদ 4"
     },
     {
      "en": "Article 1",
-     "as": "অনুচ্ছেদ ১"
+     "as": "অনুচ্ছেদ 1"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 1 provides that India shall be a Union of States.",
-    "as": "অনুচ্ছেদ ১ এ কয় যে ভাৰত ৰাজ্যসমূহৰ সংঘ হ'ব।"
+    "as": "অনুচ্ছেদ 1 এ কয় যে ভাৰত ৰাজ্যসমূহৰ সংঘ হ'ব।"
    }
   },
   {
@@ -5353,7 +5353,7 @@ module.exports = {
    "options": [
     {
      "en": "Article 2",
-     "as": "অনুচ্ছেদ ২"
+     "as": "অনুচ্ছেদ 2"
     },
     {
      "en": "Preamble only",
@@ -5361,17 +5361,17 @@ module.exports = {
     },
     {
      "en": "Article 1",
-     "as": "অনুচ্ছেদ ১"
+     "as": "অনুচ্ছেদ 1"
     },
     {
      "en": "Article 3",
-     "as": "অনুচ্ছেদ ৩"
+     "as": "অনুচ্ছেদ 3"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Article 1 says 'India, that is Bharat, shall be a Union of States'.",
-    "as": "অনুচ্ছেদ ১ এ কয় 'ভাৰত, অৰ্থাৎ ভাৰত, ৰাজ্যসমূহৰ সংঘ হ'ব'।"
+    "as": "অনুচ্ছেদ 1 এ কয় 'ভাৰত, অৰ্থাৎ ভাৰত, ৰাজ্যসমূহৰ সংঘ হ'ব'।"
    }
   },
   {
@@ -5383,25 +5383,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 344",
-     "as": "অনুচ্ছেদ ৩৪৪"
+     "as": "অনুচ্ছেদ 344"
     },
     {
      "en": "Article 343",
-     "as": "অনুচ্ছেদ ৩৪৩"
+     "as": "অনুচ্ছেদ 343"
     },
     {
      "en": "Article 351",
-     "as": "অনুচ্ছেদ ৩৫১"
+     "as": "অনুচ্ছেদ 351"
     },
     {
      "en": "Article 350",
-     "as": "অনুচ্ছেদ ৩৫০"
+     "as": "অনুচ্ছেদ 350"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Article 343 declares Hindi in Devanagari script the official language.",
-    "as": "অনুচ্ছেদ ৩৪৩ দেৱনাগৰী লিপিত হিন্দীক ৰাজভাষা ঘোষণা কৰে।"
+    "as": "অনুচ্ছেদ 343 দেৱনাগৰী লিপিত হিন্দীক ৰাজভাষা ঘোষণা কৰে।"
    }
   },
   {
@@ -5413,55 +5413,55 @@ module.exports = {
    "options": [
     {
      "en": "Article 343",
-     "as": "অনুচ্ছেদ ৩৪৩"
+     "as": "অনুচ্ছেদ 343"
     },
     {
      "en": "Article 350B",
-     "as": "অনুচ্ছেদ ৩৫০B"
+     "as": "অনুচ্ছেদ 350B"
     },
     {
      "en": "Article 351",
-     "as": "অনুচ্ছেদ ৩৫১"
+     "as": "অনুচ্ছেদ 351"
     },
     {
      "en": "Article 344",
-     "as": "অনুচ্ছেদ ৩৪৪"
+     "as": "অনুচ্ছেদ 344"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Article 350B provides for a Special Officer for Linguistic Minorities.",
-    "as": "অনুচ্ছেদ ৩৫০B এ ভাষিক সংখ্যালঘুৰ বাবে এজন বিশেষ বিষয়াৰ ব্যৱস্থা কৰে।"
+    "as": "অনুচ্ছেদ 350B এ ভাষিক সংখ্যালঘুৰ বাবে এজন বিশেষ বিষয়াৰ ব্যৱস্থা কৰে।"
    }
   },
   {
    "id": "constitution-preamble-rights-182",
    "q": {
     "en": "The Constitution of India was amended for the 100th time in —",
-    "as": "ভাৰতৰ সংবিধান ১০০ সংখ্যক বাৰ কেতিয়া সংশোধন কৰা হৈছিল?"
+    "as": "ভাৰতৰ সংবিধান 100 সংখ্যক বাৰ কেতিয়া সংশোধন কৰা হৈছিল?"
    },
    "options": [
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     },
     {
      "en": "2010",
-     "as": "২০১০"
+     "as": "2010"
     },
     {
      "en": "2016",
-     "as": "২০১৬"
+     "as": "2016"
     },
     {
      "en": "2019",
-     "as": "২০১৯"
+     "as": "2019"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The 100th Amendment was passed in 2015 (India-Bangladesh land boundary).",
-    "as": "১০০ সংখ্যক সংশোধনী ২০১৫ চনত গৃহীত হৈছিল (ভাৰত-বাংলাদেশ ভূমি সীমা)।"
+    "as": "100 সংখ্যক সংশোধনী 2015 চনত গৃহীত হৈছিল (ভাৰত-বাংলাদেশ ভূমি সীমা)।"
    }
   },
   {
@@ -5473,25 +5473,25 @@ module.exports = {
    "options": [
     {
      "en": "42nd Amendment",
-     "as": "৪২ সংখ্যক সংশোধনী"
+     "as": "42 সংখ্যক সংশোধনী"
     },
     {
      "en": "44th Amendment",
-     "as": "৪৪ সংখ্যক সংশোধনী"
+     "as": "44 সংখ্যক সংশোধনী"
     },
     {
      "en": "93rd Amendment",
-     "as": "৯৩ সংখ্যক সংশোধনী"
+     "as": "93 সংখ্যক সংশোধনী"
     },
     {
      "en": "86th Amendment",
-     "as": "৮৬ সংখ্যক সংশোধনী"
+     "as": "86 সংখ্যক সংশোধনী"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The 86th Amendment is known as the Right to Education amendment.",
-    "as": "৮৬ সংখ্যক সংশোধনীক শিক্ষাৰ অধিকাৰ সংশোধনী বুলি জনা যায়।"
+    "as": "86 সংখ্যক সংশোধনীক শিক্ষাৰ অধিকাৰ সংশোধনী বুলি জনা যায়।"
    }
   },
   {
@@ -5503,25 +5503,25 @@ module.exports = {
    "options": [
     {
      "en": "24 January 1950",
-     "as": "২৪ জানুৱাৰী ১৯৫০"
+     "as": "24 জানুৱাৰী 1950"
     },
     {
      "en": "26 November 1949",
-     "as": "২৬ নৱেম্বৰ ১৯৪৯"
+     "as": "26 নৱেম্বৰ 1949"
     },
     {
      "en": "26 January 1950",
-     "as": "২৬ জানুৱাৰী ১৯৫০"
+     "as": "26 জানুৱাৰী 1950"
     },
     {
      "en": "15 August 1947",
-     "as": "১৫ আগষ্ট ১৯৪৭"
+     "as": "15 আগষ্ট 1947"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The Constitution was signed on 24 January 1950.",
-    "as": "সংবিধানত ২৪ জানুৱাৰী ১৯৫০ চনত স্বাক্ষৰ কৰা হৈছিল।"
+    "as": "সংবিধানত 24 জানুৱাৰী 1950 চনত স্বাক্ষৰ কৰা হৈছিল।"
    }
   },
   {
@@ -5563,25 +5563,25 @@ module.exports = {
    "options": [
     {
      "en": "About 10",
-     "as": "প্ৰায় ১০"
+     "as": "প্ৰায় 10"
     },
     {
      "en": "About 22",
-     "as": "প্ৰায় ২২"
+     "as": "প্ৰায় 22"
     },
     {
      "en": "About 30",
-     "as": "প্ৰায় ৩০"
+     "as": "প্ৰায় 30"
     },
     {
      "en": "About 5",
-     "as": "প্ৰায় ৫"
+     "as": "প্ৰায় 5"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "There were about 22 committees in total.",
-    "as": "মুঠ প্ৰায় ২২ টা সমিতি আছিল।"
+    "as": "মুঠ প্ৰায় 22 টা সমিতি আছিল।"
    }
   },
   {
@@ -5653,25 +5653,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 13",
-     "as": "অনুচ্ছেদ ১৩"
+     "as": "অনুচ্ছেদ 13"
     },
     {
      "en": "Article 12",
-     "as": "অনুচ্ছেদ ১২"
+     "as": "অনুচ্ছেদ 12"
     },
     {
      "en": "Article 14",
-     "as": "অনুচ্ছেদ ১৪"
+     "as": "অনুচ্ছেদ 14"
     },
     {
      "en": "Article 32",
-     "as": "অনুচ্ছেদ ৩২"
+     "as": "অনুচ্ছেদ 32"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Article 13 makes the Constitution supreme and laws inconsistent with it void.",
-    "as": "অনুচ্ছেদ ১৩ সংবিধানক সৰ্বোচ্চ কৰে আৰু ইয়াৰ সৈতে অসঙ্গত আইন বাতিল কৰে।"
+    "as": "অনুচ্ছেদ 13 সংবিধানক সৰ্বোচ্চ কৰে আৰু ইয়াৰ সৈতে অসঙ্গত আইন বাতিল কৰে।"
    }
   },
   {
@@ -5687,7 +5687,7 @@ module.exports = {
     },
     {
      "en": "Article 1",
-     "as": "অনুচ্ছেদ ১"
+     "as": "অনুচ্ছেদ 1"
     },
     {
      "en": "Part III",
@@ -5863,25 +5863,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 214",
-     "as": "অনুচ্ছেদ ২১৪"
+     "as": "অনুচ্ছেদ 214"
     },
     {
      "en": "Article 32",
-     "as": "অনুচ্ছেদ ৩২"
+     "as": "অনুচ্ছেদ 32"
     },
     {
      "en": "Article 226",
-     "as": "অনুচ্ছেদ ২২৬"
+     "as": "অনুচ্ছেদ 226"
     },
     {
      "en": "Article 124",
-     "as": "অনুচ্ছেদ ১২৪"
+     "as": "অনুচ্ছেদ 124"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 124 provides for the establishment of the Supreme Court.",
-    "as": "অনুচ্ছেদ ১২৪ সৰ্বোচ্চ ন্যায়ালয় স্থাপনৰ ব্যৱস্থা কৰে।"
+    "as": "অনুচ্ছেদ 124 সৰ্বোচ্চ ন্যায়ালয় স্থাপনৰ ব্যৱস্থা কৰে।"
    }
   },
   {
@@ -5893,25 +5893,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 124",
-     "as": "অনুচ্ছেদ ১২৪"
+     "as": "অনুচ্ছেদ 124"
     },
     {
      "en": "Article 226",
-     "as": "অনুচ্ছেদ ২২৬"
+     "as": "অনুচ্ছেদ 226"
     },
     {
      "en": "Article 32",
-     "as": "অনুচ্ছেদ ৩২"
+     "as": "অনুচ্ছেদ 32"
     },
     {
      "en": "Article 214",
-     "as": "অনুচ্ছেদ ২১৪"
+     "as": "অনুচ্ছেদ 214"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 214 provides for High Courts.",
-    "as": "অনুচ্ছেদ ২১৪ উচ্চ ন্যায়ালয়ৰ ব্যৱস্থা কৰে।"
+    "as": "অনুচ্ছেদ 214 উচ্চ ন্যায়ালয়ৰ ব্যৱস্থা কৰে।"
    }
   },
   {
@@ -5953,25 +5953,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 214",
-     "as": "অনুচ্ছেদ ২১৪"
+     "as": "অনুচ্ছেদ 214"
     },
     {
      "en": "Article 124",
-     "as": "অনুচ্ছেদ ১২৪"
+     "as": "অনুচ্ছেদ 124"
     },
     {
      "en": "Article 32",
-     "as": "অনুচ্ছেদ ৩২"
+     "as": "অনুচ্ছেদ 32"
     },
     {
      "en": "Article 76",
-     "as": "অনুচ্ছেদ ৭৬"
+     "as": "অনুচ্ছেদ 76"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Article 124 provides for the appointment of the Chief Justice of India.",
-    "as": "অনুচ্ছেদ ১২৪ ভাৰতৰ মুখ্য ন্যায়াধীশ নিযুক্তিৰ ব্যৱস্থা কৰে।"
+    "as": "অনুচ্ছেদ 124 ভাৰতৰ মুখ্য ন্যায়াধীশ নিযুক্তিৰ ব্যৱস্থা কৰে।"
    }
   },
   {
@@ -6043,25 +6043,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 20",
-     "as": "অনুচ্ছেদ ২০"
+     "as": "অনুচ্ছেদ 20"
     },
     {
      "en": "Article 19",
-     "as": "অনুচ্ছেদ ১৯"
+     "as": "অনুচ্ছেদ 19"
     },
     {
      "en": "Article 21",
-     "as": "অনুচ্ছেদ ২১"
+     "as": "অনুচ্ছেদ 21"
     },
     {
      "en": "Article 22",
-     "as": "অনুচ্ছেদ ২২"
+     "as": "অনুচ্ছেদ 22"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Article 21 lays down this protection.",
-    "as": "অনুচ্ছেদ ২১ এই সুৰক্ষা নিৰ্ধাৰণ কৰে।"
+    "as": "অনুচ্ছেদ 21 এই সুৰক্ষা নিৰ্ধাৰণ কৰে।"
    }
   },
   {
@@ -6091,7 +6091,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The K. S. Puttaswamy case (2017) declared privacy a Fundamental Right.",
-    "as": "কে এছ পুট্টাস্বামী গোচৰে (২০১৭) গোপনীয়তাক মৌলিক অধিকাৰ ঘোষণা কৰিছিল।"
+    "as": "কে এছ পুট্টাস্বামী গোচৰে (2017) গোপনীয়তাক মৌলিক অধিকাৰ ঘোষণা কৰিছিল।"
    }
   },
   {
@@ -6103,7 +6103,7 @@ module.exports = {
    "options": [
     {
      "en": "Article 14",
-     "as": "অনুচ্ছেদ ১৪"
+     "as": "অনুচ্ছেদ 14"
     },
     {
      "en": "Article 15(2)",
@@ -6111,11 +6111,11 @@ module.exports = {
     },
     {
      "en": "Article 16",
-     "as": "অনুচ্ছেদ ১৬"
+     "as": "অনুচ্ছেদ 16"
     },
     {
      "en": "Article 17",
-     "as": "অনুচ্ছেদ ১৭"
+     "as": "অনুচ্ছেদ 17"
     }
    ],
    "correct": 1,
@@ -6145,7 +6145,7 @@ module.exports = {
     },
     {
      "en": "Article 21",
-     "as": "অনুচ্ছেদ ২১"
+     "as": "অনুচ্ছেদ 21"
     }
    ],
    "correct": 1,
@@ -6171,7 +6171,7 @@ module.exports = {
     },
     {
      "en": "Article 21",
-     "as": "অনুচ্ছেদ ২১"
+     "as": "অনুচ্ছেদ 21"
     },
     {
      "en": "Article 19(1)(a)",
@@ -6205,7 +6205,7 @@ module.exports = {
     },
     {
      "en": "Article 21",
-     "as": "অনুচ্ছেদ ২১"
+     "as": "অনুচ্ছেদ 21"
     }
    ],
    "correct": 0,
@@ -6285,25 +6285,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 52",
-     "as": "অনুচ্ছেদ ৫২"
+     "as": "অনুচ্ছেদ 52"
     },
     {
      "en": "Article 53",
-     "as": "অনুচ্ছেদ ৫৩"
+     "as": "অনুচ্ছেদ 53"
     },
     {
      "en": "Article 54",
-     "as": "অনুচ্ছেদ ৫৪"
+     "as": "অনুচ্ছেদ 54"
     },
     {
      "en": "Article 56",
-     "as": "অনুচ্ছেদ ৫৬"
+     "as": "অনুচ্ছেদ 56"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Article 52 provides for a President of India.",
-    "as": "অনুচ্ছেদ ৫২ ভাৰতৰ এজন ৰাষ্ট্ৰপতিৰ ব্যৱস্থা কৰে।"
+    "as": "অনুচ্ছেদ 52 ভাৰতৰ এজন ৰাষ্ট্ৰপতিৰ ব্যৱস্থা কৰে।"
    }
   },
   {
@@ -6333,7 +6333,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Article 53 vests the executive power of the Union in the President.",
-    "as": "অনুচ্ছেদ ৫৩ সংঘৰ কাৰ্যবাহী ক্ষমতা ৰাষ্ট্ৰপতিৰ ওপৰত ন্যস্ত কৰে।"
+    "as": "অনুচ্ছেদ 53 সংঘৰ কাৰ্যবাহী ক্ষমতা ৰাষ্ট্ৰপতিৰ ওপৰত ন্যস্ত কৰে।"
    }
   },
   {
@@ -6405,25 +6405,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 54",
-     "as": "অনুচ্ছেদ ৫৪"
+     "as": "অনুচ্ছেদ 54"
     },
     {
      "en": "Article 52",
-     "as": "অনুচ্ছেদ ৫২"
+     "as": "অনুচ্ছেদ 52"
     },
     {
      "en": "Article 53",
-     "as": "অনুচ্ছেদ ৫৩"
+     "as": "অনুচ্ছেদ 53"
     },
     {
      "en": "Article 55",
-     "as": "অনুচ্ছেদ ৫৫"
+     "as": "অনুচ্ছেদ 55"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Article 54 deals with the election of the President.",
-    "as": "অনুচ্ছেদ ৫৪ ৰাষ্ট্ৰপতি নিৰ্বাচনৰ বিষয়ে কয়।"
+    "as": "অনুচ্ছেদ 54 ৰাষ্ট্ৰপতি নিৰ্বাচনৰ বিষয়ে কয়।"
    }
   },
   {
@@ -6465,19 +6465,19 @@ module.exports = {
    "options": [
     {
      "en": "5 years",
-     "as": "৫ বছৰ"
+     "as": "5 বছৰ"
     },
     {
      "en": "4 years",
-     "as": "৪ বছৰ"
+     "as": "4 বছৰ"
     },
     {
      "en": "6 years",
-     "as": "৬ বছৰ"
+     "as": "6 বছৰ"
     },
     {
      "en": "7 years",
-     "as": "৭ বছৰ"
+     "as": "7 বছৰ"
     }
    ],
    "correct": 0,
@@ -6495,25 +6495,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 56",
-     "as": "অনুচ্ছেদ ৫৬"
+     "as": "অনুচ্ছেদ 56"
     },
     {
      "en": "Article 55",
-     "as": "অনুচ্ছেদ ৫৫"
+     "as": "অনুচ্ছেদ 55"
     },
     {
      "en": "Article 57",
-     "as": "অনুচ্ছেদ ৫৭"
+     "as": "অনুচ্ছেদ 57"
     },
     {
      "en": "Article 58",
-     "as": "অনুচ্ছেদ ৫৮"
+     "as": "অনুচ্ছেদ 58"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Article 56 fixes the term at five years.",
-    "as": "অনুচ্ছেদ ৫৬ কাৰ্যকাল পাঁচ বছৰ নিৰ্ধাৰণ কৰে।"
+    "as": "অনুচ্ছেদ 56 কাৰ্যকাল পাঁচ বছৰ নিৰ্ধাৰণ কৰে।"
    }
   },
   {
@@ -6525,25 +6525,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 56",
-     "as": "অনুচ্ছেদ ৫৬"
+     "as": "অনুচ্ছেদ 56"
     },
     {
      "en": "Article 57",
-     "as": "অনুচ্ছেদ ৫৭"
+     "as": "অনুচ্ছেদ 57"
     },
     {
      "en": "Article 59",
-     "as": "অনুচ্ছেদ ৫৯"
+     "as": "অনুচ্ছেদ 59"
     },
     {
      "en": "Article 58",
-     "as": "অনুচ্ছেদ ৫৮"
+     "as": "অনুচ্ছেদ 58"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 58 lays down the qualifications.",
-    "as": "অনুচ্ছেদ ৫৮ যোগ্যতাবোৰ নিৰ্ধাৰণ কৰে।"
+    "as": "অনুচ্ছেদ 58 যোগ্যতাবোৰ নিৰ্ধাৰণ কৰে।"
    }
   },
   {
@@ -6555,25 +6555,25 @@ module.exports = {
    "options": [
     {
      "en": "35 years",
-     "as": "৩৫ বছৰ"
+     "as": "35 বছৰ"
     },
     {
      "en": "30 years",
-     "as": "৩০ বছৰ"
+     "as": "30 বছৰ"
     },
     {
      "en": "25 years",
-     "as": "২৫ বছৰ"
+     "as": "25 বছৰ"
     },
     {
      "en": "40 years",
-     "as": "৪০ বছৰ"
+     "as": "40 বছৰ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "A candidate must be at least 35 years old.",
-    "as": "প্ৰাৰ্থীৰ বয়স অন্ততঃ ৩৫ বছৰ হ'ব লাগে।"
+    "as": "প্ৰাৰ্থীৰ বয়স অন্ততঃ 35 বছৰ হ'ব লাগে।"
    }
   },
   {
@@ -6585,25 +6585,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 60",
-     "as": "অনুচ্ছেদ ৬০"
+     "as": "অনুচ্ছেদ 60"
     },
     {
      "en": "Article 61",
-     "as": "অনুচ্ছেদ ৬১"
+     "as": "অনুচ্ছেদ 61"
     },
     {
      "en": "Article 62",
-     "as": "অনুচ্ছেদ ৬২"
+     "as": "অনুচ্ছেদ 62"
     },
     {
      "en": "Article 65",
-     "as": "অনুচ্ছেদ ৬৫"
+     "as": "অনুচ্ছেদ 65"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Article 61 provides for the impeachment of the President.",
-    "as": "অনুচ্ছেদ ৬১ ৰাষ্ট্ৰপতিৰ অভিশংসনৰ ব্যৱস্থা কৰে।"
+    "as": "অনুচ্ছেদ 61 ৰাষ্ট্ৰপতিৰ অভিশংসনৰ ব্যৱস্থা কৰে।"
    }
   },
   {
@@ -6645,25 +6645,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 59",
-     "as": "অনুচ্ছেদ ৫৯"
+     "as": "অনুচ্ছেদ 59"
     },
     {
      "en": "Article 61",
-     "as": "অনুচ্ছেদ ৬১"
+     "as": "অনুচ্ছেদ 61"
     },
     {
      "en": "Article 60",
-     "as": "অনুচ্ছেদ ৬০"
+     "as": "অনুচ্ছেদ 60"
     },
     {
      "en": "Article 62",
-     "as": "অনুচ্ছেদ ৬২"
+     "as": "অনুচ্ছেদ 62"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Article 60 provides for the oath of the President.",
-    "as": "অনুচ্ছেদ ৬০ ৰাষ্ট্ৰপতিৰ শপথৰ ব্যৱস্থা কৰে।"
+    "as": "অনুচ্ছেদ 60 ৰাষ্ট্ৰপতিৰ শপথৰ ব্যৱস্থা কৰে।"
    }
   },
   {
@@ -6705,25 +6705,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 161",
-     "as": "অনুচ্ছেদ ১৬১"
+     "as": "অনুচ্ছেদ 161"
     },
     {
      "en": "Article 74",
-     "as": "অনুচ্ছেদ ৭৪"
+     "as": "অনুচ্ছেদ 74"
     },
     {
      "en": "Article 72",
-     "as": "অনুচ্ছেদ ৭২"
+     "as": "অনুচ্ছেদ 72"
     },
     {
      "en": "Article 75",
-     "as": "অনুচ্ছেদ ৭৫"
+     "as": "অনুচ্ছেদ 75"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Article 72 deals with the President's pardoning power.",
-    "as": "অনুচ্ছেদ ৭২ ৰাষ্ট্ৰপতিৰ ক্ষমা ক্ষমতাৰ বিষয়ে কয়।"
+    "as": "অনুচ্ছেদ 72 ৰাষ্ট্ৰপতিৰ ক্ষমা ক্ষমতাৰ বিষয়ে কয়।"
    }
   },
   {
@@ -6735,25 +6735,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 75",
-     "as": "অনুচ্ছেদ ৭৫"
+     "as": "অনুচ্ছেদ 75"
     },
     {
      "en": "Article 72",
-     "as": "অনুচ্ছেদ ৭২"
+     "as": "অনুচ্ছেদ 72"
     },
     {
      "en": "Article 74",
-     "as": "অনুচ্ছেদ ৭৪"
+     "as": "অনুচ্ছেদ 74"
     },
     {
      "en": "Article 78",
-     "as": "অনুচ্ছেদ ৭৮"
+     "as": "অনুচ্ছেদ 78"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Article 74 provides for the Council of Ministers to aid and advise the President.",
-    "as": "অনুচ্ছেদ ৭৪ মন্ত্ৰীপৰিষদে ৰাষ্ট্ৰপতিক সহায় আৰু পৰামৰ্শ দিয়াৰ ব্যৱস্থা কৰে।"
+    "as": "অনুচ্ছেদ 74 মন্ত্ৰীপৰিষদে ৰাষ্ট্ৰপতিক সহায় আৰু পৰামৰ্শ দিয়াৰ ব্যৱস্থা কৰে।"
    }
   },
   {
@@ -6783,7 +6783,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "After the 42nd and 44th Amendments, the advice is binding.",
-    "as": "৪২ আৰু ৪৪ সংখ্যক সংশোধনীৰ পিছত পৰামৰ্শ বাধ্যতামূলক।"
+    "as": "42 আৰু 44 সংখ্যক সংশোধনীৰ পিছত পৰামৰ্শ বাধ্যতামূলক।"
    }
   },
   {
@@ -6795,25 +6795,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 75",
-     "as": "অনুচ্ছেদ ৭৫"
+     "as": "অনুচ্ছেদ 75"
     },
     {
      "en": "Article 74",
-     "as": "অনুচ্ছেদ ৭৪"
+     "as": "অনুচ্ছেদ 74"
     },
     {
      "en": "Article 76",
-     "as": "অনুচ্ছেদ ৭৬"
+     "as": "অনুচ্ছেদ 76"
     },
     {
      "en": "Article 78",
-     "as": "অনুচ্ছেদ ৭৮"
+     "as": "অনুচ্ছেদ 78"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Article 75 deals with the appointment of the Prime Minister.",
-    "as": "অনুচ্ছেদ ৭৫ প্ৰধানমন্ত্ৰী নিযুক্তিৰ বিষয়ে কয়।"
+    "as": "অনুচ্ছেদ 75 প্ৰধানমন্ত্ৰী নিযুক্তিৰ বিষয়ে কয়।"
    }
   },
   {
@@ -6945,55 +6945,55 @@ module.exports = {
    "options": [
     {
      "en": "10 percent",
-     "as": "১০ শতাংশ"
+     "as": "10 শতাংশ"
     },
     {
      "en": "20 percent",
-     "as": "২০ শতাংশ"
+     "as": "20 শতাংশ"
     },
     {
      "en": "15 percent",
-     "as": "১৫ শতাংশ"
+     "as": "15 শতাংশ"
     },
     {
      "en": "25 percent",
-     "as": "২৫ শতাংশ"
+     "as": "25 শতাংশ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "By the 91st Amendment, it is capped at 15 percent.",
-    "as": "৯১ সংখ্যক সংশোধনী অনুসৰি ই ১৫ শতাংশত সীমাবদ্ধ।"
+    "as": "91 সংখ্যক সংশোধনী অনুসৰি ই 15 শতাংশত সীমাবদ্ধ।"
    }
   },
   {
    "id": "president-pm-governor-cm-026",
    "q": {
     "en": "The 15 percent cap on the Council of Ministers was introduced by which Amendment?",
-    "as": "মন্ত্ৰীপৰিষদত ১৫ শতাংশ সীমা কোন সংশোধনীয়ে প্ৰৱৰ্তন কৰিছিল?"
+    "as": "মন্ত্ৰীপৰিষদত 15 শতাংশ সীমা কোন সংশোধনীয়ে প্ৰৱৰ্তন কৰিছিল?"
    },
    "options": [
     {
      "en": "42nd Amendment",
-     "as": "৪২ সংখ্যক সংশোধনী"
+     "as": "42 সংখ্যক সংশোধনী"
     },
     {
      "en": "91st Amendment",
-     "as": "৯১ সংখ্যক সংশোধনী"
+     "as": "91 সংখ্যক সংশোধনী"
     },
     {
      "en": "44th Amendment",
-     "as": "৪৪ সংখ্যক সংশোধনী"
+     "as": "44 সংখ্যক সংশোধনী"
     },
     {
      "en": "52nd Amendment",
-     "as": "৫২ সংখ্যক সংশোধনী"
+     "as": "52 সংখ্যক সংশোধনী"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The 91st Amendment (2003) introduced the cap.",
-    "as": "৯১ সংখ্যক সংশোধনীয়ে (২০০৩) সীমা প্ৰৱৰ্তন কৰিছিল।"
+    "as": "91 সংখ্যক সংশোধনীয়ে (2003) সীমা প্ৰৱৰ্তন কৰিছিল।"
    }
   },
   {
@@ -7035,11 +7035,11 @@ module.exports = {
    "options": [
     {
      "en": "Dr. Rajendra Prasad",
-     "as": "ড০ ৰাজেন্দ্ৰ প্ৰসাদ"
+     "as": "ড0 ৰাজেন্দ্ৰ প্ৰসাদ"
     },
     {
      "en": "Dr. S. Radhakrishnan",
-     "as": "ড০ এছ ৰাধাকৃষ্ণণ"
+     "as": "ড0 এছ ৰাধাকৃষ্ণণ"
     },
     {
      "en": "Zakir Hussain",
@@ -7053,7 +7053,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Dr. Rajendra Prasad was the first President.",
-    "as": "ড০ ৰাজেন্দ্ৰ প্ৰসাদ প্ৰথম ৰাষ্ট্ৰপতি আছিল।"
+    "as": "ড0 ৰাজেন্দ্ৰ প্ৰসাদ প্ৰথম ৰাষ্ট্ৰপতি আছিল।"
    }
   },
   {
@@ -7125,7 +7125,7 @@ module.exports = {
    "options": [
     {
      "en": "Dr. S. Radhakrishnan",
-     "as": "ড০ এছ ৰাধাকৃষ্ণণ"
+     "as": "ড0 এছ ৰাধাকৃষ্ণণ"
     },
     {
      "en": "Zakir Hussain",
@@ -7143,7 +7143,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Dr. S. Radhakrishnan was the first Vice President.",
-    "as": "ড০ এছ ৰাধাকৃষ্ণণ প্ৰথম উপ-ৰাষ্ট্ৰপতি আছিল।"
+    "as": "ড0 এছ ৰাধাকৃষ্ণণ প্ৰথম উপ-ৰাষ্ট্ৰপতি আছিল।"
    }
   },
   {
@@ -7155,25 +7155,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 64",
-     "as": "অনুচ্ছেদ ৬৪"
+     "as": "অনুচ্ছেদ 64"
     },
     {
      "en": "Article 65",
-     "as": "অনুচ্ছেদ ৬৫"
+     "as": "অনুচ্ছেদ 65"
     },
     {
      "en": "Article 63",
-     "as": "অনুচ্ছেদ ৬৩"
+     "as": "অনুচ্ছেদ 63"
     },
     {
      "en": "Article 66",
-     "as": "অনুচ্ছেদ ৬৬"
+     "as": "অনুচ্ছেদ 66"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Article 63 provides for a Vice President.",
-    "as": "অনুচ্ছেদ ৬৩ এজন উপ-ৰাষ্ট্ৰপতিৰ ব্যৱস্থা কৰে।"
+    "as": "অনুচ্ছেদ 63 এজন উপ-ৰাষ্ট্ৰপতিৰ ব্যৱস্থা কৰে।"
    }
   },
   {
@@ -7245,19 +7245,19 @@ module.exports = {
    "options": [
     {
      "en": "4 years",
-     "as": "৪ বছৰ"
+     "as": "4 বছৰ"
     },
     {
      "en": "6 years",
-     "as": "৬ বছৰ"
+     "as": "6 বছৰ"
     },
     {
      "en": "3 years",
-     "as": "৩ বছৰ"
+     "as": "3 বছৰ"
     },
     {
      "en": "5 years",
-     "as": "৫ বছৰ"
+     "as": "5 বছৰ"
     }
    ],
    "correct": 3,
@@ -7275,25 +7275,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 154",
-     "as": "অনুচ্ছেদ ১৫৪"
+     "as": "অনুচ্ছেদ 154"
     },
     {
      "en": "Article 155",
-     "as": "অনুচ্ছেদ ১৫৫"
+     "as": "অনুচ্ছেদ 155"
     },
     {
      "en": "Article 156",
-     "as": "অনুচ্ছেদ ১৫৬"
+     "as": "অনুচ্ছেদ 156"
     },
     {
      "en": "Article 153",
-     "as": "অনুচ্ছেদ ১৫৩"
+     "as": "অনুচ্ছেদ 153"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 153 provides for a Governor for each State.",
-    "as": "অনুচ্ছেদ ১৫৩ প্ৰতিখন ৰাজ্যৰ বাবে এজন ৰাজ্যপালৰ ব্যৱস্থা কৰে।"
+    "as": "অনুচ্ছেদ 153 প্ৰতিখন ৰাজ্যৰ বাবে এজন ৰাজ্যপালৰ ব্যৱস্থা কৰে।"
    }
   },
   {
@@ -7365,19 +7365,19 @@ module.exports = {
    "options": [
     {
      "en": "5 years",
-     "as": "৫ বছৰ"
+     "as": "5 বছৰ"
     },
     {
      "en": "6 years",
-     "as": "৬ বছৰ"
+     "as": "6 বছৰ"
     },
     {
      "en": "4 years",
-     "as": "৪ বছৰ"
+     "as": "4 বছৰ"
     },
     {
      "en": "3 years",
-     "as": "৩ বছৰ"
+     "as": "3 বছৰ"
     }
    ],
    "correct": 0,
@@ -7395,25 +7395,25 @@ module.exports = {
    "options": [
     {
      "en": "35 years",
-     "as": "৩৫ বছৰ"
+     "as": "35 বছৰ"
     },
     {
      "en": "30 years",
-     "as": "৩০ বছৰ"
+     "as": "30 বছৰ"
     },
     {
      "en": "25 years",
-     "as": "২৫ বছৰ"
+     "as": "25 বছৰ"
     },
     {
      "en": "40 years",
-     "as": "৪০ বছৰ"
+     "as": "40 বছৰ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "A Governor must be at least 35 years old.",
-    "as": "ৰাজ্যপালৰ বয়স অন্ততঃ ৩৫ বছৰ হ'ব লাগে।"
+    "as": "ৰাজ্যপালৰ বয়স অন্ততঃ 35 বছৰ হ'ব লাগে।"
    }
   },
   {
@@ -7425,25 +7425,25 @@ module.exports = {
    "options": [
     {
      "en": "1st Amendment",
-     "as": "১ম সংশোধনী"
+     "as": "1ম সংশোধনী"
     },
     {
      "en": "42nd Amendment",
-     "as": "৪২ সংখ্যক সংশোধনী"
+     "as": "42 সংখ্যক সংশোধনী"
     },
     {
      "en": "7th Amendment",
-     "as": "৭ সংখ্যক সংশোধনী"
+     "as": "7 সংখ্যক সংশোধনী"
     },
     {
      "en": "44th Amendment",
-     "as": "৪৪ সংখ্যক সংশোধনী"
+     "as": "44 সংখ্যক সংশোধনী"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The 7th Amendment (1956) allows this.",
-    "as": "৭ সংখ্যক সংশোধনীয়ে (১৯৫৬) এই অনুমতি দিয়ে।"
+    "as": "7 সংখ্যক সংশোধনীয়ে (1956) এই অনুমতি দিয়ে।"
    }
   },
   {
@@ -7455,25 +7455,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 153",
-     "as": "অনুচ্ছেদ ১৫৩"
+     "as": "অনুচ্ছেদ 153"
     },
     {
      "en": "Article 154",
-     "as": "অনুচ্ছেদ ১৫৪"
+     "as": "অনুচ্ছেদ 154"
     },
     {
      "en": "Article 155",
-     "as": "অনুচ্ছেদ ১৫৫"
+     "as": "অনুচ্ছেদ 155"
     },
     {
      "en": "Article 156",
-     "as": "অনুচ্ছেদ ১৫৬"
+     "as": "অনুচ্ছেদ 156"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Article 154 vests the executive power of the State in the Governor.",
-    "as": "অনুচ্ছেদ ১৫৪ ৰাজ্যৰ কাৰ্যবাহী ক্ষমতা ৰাজ্যপালৰ ওপৰত ন্যস্ত কৰে।"
+    "as": "অনুচ্ছেদ 154 ৰাজ্যৰ কাৰ্যবাহী ক্ষমতা ৰাজ্যপালৰ ওপৰত ন্যস্ত কৰে।"
    }
   },
   {
@@ -7485,25 +7485,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 163",
-     "as": "অনুচ্ছেদ ১৬৩"
+     "as": "অনুচ্ছেদ 163"
     },
     {
      "en": "Article 165",
-     "as": "অনুচ্ছেদ ১৬৫"
+     "as": "অনুচ্ছেদ 165"
     },
     {
      "en": "Article 164",
-     "as": "অনুচ্ছেদ ১৬৪"
+     "as": "অনুচ্ছেদ 164"
     },
     {
      "en": "Article 167",
-     "as": "অনুচ্ছেদ ১৬৭"
+     "as": "অনুচ্ছেদ 167"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Article 164 deals with the appointment of the Chief Minister.",
-    "as": "অনুচ্ছেদ ১৬৪ মুখ্যমন্ত্ৰী নিযুক্তিৰ বিষয়ে কয়।"
+    "as": "অনুচ্ছেদ 164 মুখ্যমন্ত্ৰী নিযুক্তিৰ বিষয়ে কয়।"
    }
   },
   {
@@ -7605,25 +7605,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 164",
-     "as": "অনুচ্ছেদ ১৬৪"
+     "as": "অনুচ্ছেদ 164"
     },
     {
      "en": "Article 167",
-     "as": "অনুচ্ছেদ ১৬৭"
+     "as": "অনুচ্ছেদ 167"
     },
     {
      "en": "Article 163",
-     "as": "অনুচ্ছেদ ১৬৩"
+     "as": "অনুচ্ছেদ 163"
     },
     {
      "en": "Article 154",
-     "as": "অনুচ্ছেদ ১৫৪"
+     "as": "অনুচ্ছেদ 154"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Article 163 provides for the Council of Ministers to aid and advise the Governor.",
-    "as": "অনুচ্ছেদ ১৬৩ মন্ত্ৰীপৰিষদে ৰাজ্যপালক সহায় আৰু পৰামৰ্শ দিয়াৰ ব্যৱস্থা কৰে।"
+    "as": "অনুচ্ছেদ 163 মন্ত্ৰীপৰিষদে ৰাজ্যপালক সহায় আৰু পৰামৰ্শ দিয়াৰ ব্যৱস্থা কৰে।"
    }
   },
   {
@@ -7635,25 +7635,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 72",
-     "as": "অনুচ্ছেদ ৭২"
+     "as": "অনুচ্ছেদ 72"
     },
     {
      "en": "Article 161",
-     "as": "অনুচ্ছেদ ১৬১"
+     "as": "অনুচ্ছেদ 161"
     },
     {
      "en": "Article 163",
-     "as": "অনুচ্ছেদ ১৬৩"
+     "as": "অনুচ্ছেদ 163"
     },
     {
      "en": "Article 164",
-     "as": "অনুচ্ছেদ ১৬৪"
+     "as": "অনুচ্ছেদ 164"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Article 161 deals with the Governor's pardoning power.",
-    "as": "অনুচ্ছেদ ১৬১ ৰাজ্যপালৰ ক্ষমা ক্ষমতাৰ বিষয়ে কয়।"
+    "as": "অনুচ্ছেদ 161 ৰাজ্যপালৰ ক্ষমা ক্ষমতাৰ বিষয়ে কয়।"
    }
   },
   {
@@ -7785,25 +7785,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 148",
-     "as": "অনুচ্ছেদ ১৪৮"
+     "as": "অনুচ্ছেদ 148"
     },
     {
      "en": "Article 75",
-     "as": "অনুচ্ছেদ ৭৫"
+     "as": "অনুচ্ছেদ 75"
     },
     {
      "en": "Article 77",
-     "as": "অনুচ্ছেদ ৭৭"
+     "as": "অনুচ্ছেদ 77"
     },
     {
      "en": "Article 76",
-     "as": "অনুচ্ছেদ ৭৬"
+     "as": "অনুচ্ছেদ 76"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 76 provides for the Attorney General of India.",
-    "as": "অনুচ্ছেদ ৭৬ ভাৰতৰ এটৰ্নী জেনেৰেলৰ ব্যৱস্থা কৰে।"
+    "as": "অনুচ্ছেদ 76 ভাৰতৰ এটৰ্নী জেনেৰেলৰ ব্যৱস্থা কৰে।"
    }
   },
   {
@@ -7815,25 +7815,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 76",
-     "as": "অনুচ্ছেদ ৭৬"
+     "as": "অনুচ্ছেদ 76"
     },
     {
      "en": "Article 315",
-     "as": "অনুচ্ছেদ ৩১৫"
+     "as": "অনুচ্ছেদ 315"
     },
     {
      "en": "Article 324",
-     "as": "অনুচ্ছেদ ৩২৪"
+     "as": "অনুচ্ছেদ 324"
     },
     {
      "en": "Article 148",
-     "as": "অনুচ্ছেদ ১৪৮"
+     "as": "অনুচ্ছেদ 148"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 148 provides for the CAG.",
-    "as": "অনুচ্ছেদ ১৪৮ CAG ৰ ব্যৱস্থা কৰে।"
+    "as": "অনুচ্ছেদ 148 CAG ৰ ব্যৱস্থা কৰে।"
    }
   },
   {
@@ -7845,25 +7845,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 315",
-     "as": "অনুচ্ছেদ ৩১৫"
+     "as": "অনুচ্ছেদ 315"
     },
     {
      "en": "Article 148",
-     "as": "অনুচ্ছেদ ১৪৮"
+     "as": "অনুচ্ছেদ 148"
     },
     {
      "en": "Article 324",
-     "as": "অনুচ্ছেদ ৩২৪"
+     "as": "অনুচ্ছেদ 324"
     },
     {
      "en": "Article 76",
-     "as": "অনুচ্ছেদ ৭৬"
+     "as": "অনুচ্ছেদ 76"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Article 324 provides for the Election Commission.",
-    "as": "অনুচ্ছেদ ৩২৪ নিৰ্বাচন আয়োগৰ ব্যৱস্থা কৰে।"
+    "as": "অনুচ্ছেদ 324 নিৰ্বাচন আয়োগৰ ব্যৱস্থা কৰে।"
    }
   },
   {
@@ -7875,25 +7875,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 123",
-     "as": "অনুচ্ছেদ ১২৩"
+     "as": "অনুচ্ছেদ 123"
     },
     {
      "en": "Article 213",
-     "as": "অনুচ্ছেদ ২১৩"
+     "as": "অনুচ্ছেদ 213"
     },
     {
      "en": "Article 143",
-     "as": "অনুচ্ছেদ ১৪৩"
+     "as": "অনুচ্ছেদ 143"
     },
     {
      "en": "Article 111",
-     "as": "অনুচ্ছেদ ১১১"
+     "as": "অনুচ্ছেদ 111"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Article 123 empowers the President to promulgate ordinances.",
-    "as": "অনুচ্ছেদ ১২৩ ৰাষ্ট্ৰপতিক অধ্যাদেশ জাৰি কৰাৰ ক্ষমতা দিয়ে।"
+    "as": "অনুচ্ছেদ 123 ৰাষ্ট্ৰপতিক অধ্যাদেশ জাৰি কৰাৰ ক্ষমতা দিয়ে।"
    }
   },
   {
@@ -7905,25 +7905,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 123",
-     "as": "অনুচ্ছেদ ১২৩"
+     "as": "অনুচ্ছেদ 123"
     },
     {
      "en": "Article 213",
-     "as": "অনুচ্ছেদ ২১৩"
+     "as": "অনুচ্ছেদ 213"
     },
     {
      "en": "Article 161",
-     "as": "অনুচ্ছেদ ১৬১"
+     "as": "অনুচ্ছেদ 161"
     },
     {
      "en": "Article 164",
-     "as": "অনুচ্ছেদ ১৬৪"
+     "as": "অনুচ্ছেদ 164"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Article 213 empowers the Governor to promulgate ordinances.",
-    "as": "অনুচ্ছেদ ২১৩ ৰাজ্যপালক অধ্যাদেশ জাৰি কৰাৰ ক্ষমতা দিয়ে।"
+    "as": "অনুচ্ছেদ 213 ৰাজ্যপালক অধ্যাদেশ জাৰি কৰাৰ ক্ষমতা দিয়ে।"
    }
   },
   {
@@ -7965,49 +7965,49 @@ module.exports = {
    "options": [
     {
      "en": "Article 123",
-     "as": "অনুচ্ছেদ ১২৩"
+     "as": "অনুচ্ছেদ 123"
     },
     {
      "en": "Article 111",
-     "as": "অনুচ্ছেদ ১১১"
+     "as": "অনুচ্ছেদ 111"
     },
     {
      "en": "Article 143",
-     "as": "অনুচ্ছেদ ১৪৩"
+     "as": "অনুচ্ছেদ 143"
     },
     {
      "en": "Article 74",
-     "as": "অনুচ্ছেদ ৭৪"
+     "as": "অনুচ্ছেদ 74"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Article 111 deals with the assent to Bills.",
-    "as": "অনুচ্ছেদ ১১১ বিধেয়কত সম্মতিৰ বিষয়ে কয়।"
+    "as": "অনুচ্ছেদ 111 বিধেয়কত সম্মতিৰ বিষয়ে কয়।"
    }
   },
   {
    "id": "president-pm-governor-cm-060",
    "q": {
     "en": "Before the 104th Amendment (2020), the President could nominate how many members of the Anglo-Indian community to the Lok Sabha?",
-    "as": "১০৪ সংখ্যক সংশোধনী (২০২০)ৰ আগলৈকে ৰাষ্ট্ৰপতিয়ে এংগ্লো-ইণ্ডিয়ান সম্প্ৰদায়ৰ কিমানজন সদস্য লোকসভালৈ মনোনীত কৰিব পাৰিছিল?"
+    "as": "104 সংখ্যক সংশোধনী (2020)ৰ আগলৈকে ৰাষ্ট্ৰপতিয়ে এংগ্লো-ইণ্ডিয়ান সম্প্ৰদায়ৰ কিমানজন সদস্য লোকসভালৈ মনোনীত কৰিব পাৰিছিল?"
    },
    "options": [
     {
      "en": "12",
-     "as": "১২"
+     "as": "12"
     },
     {
      "en": "10",
-     "as": "১০"
+     "as": "10"
     },
     {
      "en": "5",
-     "as": "৫"
+     "as": "5"
     },
     {
      "en": "2",
-     "as": "২"
+     "as": "2"
     }
    ],
    "correct": 3,
@@ -8025,25 +8025,25 @@ module.exports = {
    "options": [
     {
      "en": "2",
-     "as": "২"
+     "as": "2"
     },
     {
      "en": "10",
-     "as": "১০"
+     "as": "10"
     },
     {
      "en": "15",
-     "as": "১৫"
+     "as": "15"
     },
     {
      "en": "12",
-     "as": "১২"
+     "as": "12"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The President nominates 12 members to the Rajya Sabha.",
-    "as": "ৰাষ্ট্ৰপতিয়ে ৰাজ্যসভালৈ ১২ জন সদস্য মনোনীত কৰে।"
+    "as": "ৰাষ্ট্ৰপতিয়ে ৰাজ্যসভালৈ 12 জন সদস্য মনোনীত কৰে।"
    }
   },
   {
@@ -8055,25 +8055,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 65",
-     "as": "অনুচ্ছেদ ৬৫"
+     "as": "অনুচ্ছেদ 65"
     },
     {
      "en": "Article 63",
-     "as": "অনুচ্ছেদ ৬৩"
+     "as": "অনুচ্ছেদ 63"
     },
     {
      "en": "Article 64",
-     "as": "অনুচ্ছেদ ৬৪"
+     "as": "অনুচ্ছেদ 64"
     },
     {
      "en": "Article 66",
-     "as": "অনুচ্ছেদ ৬৬"
+     "as": "অনুচ্ছেদ 66"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Article 65 provides that the Vice President acts as President.",
-    "as": "অনুচ্ছেদ ৬৫ এ কয় যে উপ-ৰাষ্ট্ৰপতিয়ে ৰাষ্ট্ৰপতি হিচাপে কাম কৰে।"
+    "as": "অনুচ্ছেদ 65 এ কয় যে উপ-ৰাষ্ট্ৰপতিয়ে ৰাষ্ট্ৰপতি হিচাপে কাম কৰে।"
    }
   },
   {
@@ -8205,25 +8205,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 352",
-     "as": "অনুচ্ছেদ ৩৫২"
+     "as": "অনুচ্ছেদ 352"
     },
     {
      "en": "Article 360",
-     "as": "অনুচ্ছেদ ৩৬০"
+     "as": "অনুচ্ছেদ 360"
     },
     {
      "en": "Article 365",
-     "as": "অনুচ্ছেদ ৩৬৫"
+     "as": "অনুচ্ছেদ 365"
     },
     {
      "en": "Article 356",
-     "as": "অনুচ্ছেদ ৩৫৬"
+     "as": "অনুচ্ছেদ 356"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 356 provides for President's rule in a State.",
-    "as": "অনুচ্ছেদ ৩৫৬ ৰাজ্যত ৰাষ্ট্ৰপতি শাসনৰ ব্যৱস্থা কৰে।"
+    "as": "অনুচ্ছেদ 356 ৰাজ্যত ৰাষ্ট্ৰপতি শাসনৰ ব্যৱস্থা কৰে।"
    }
   },
   {
@@ -8350,7 +8350,7 @@ module.exports = {
    "id": "president-pm-governor-cm-072",
    "q": {
     "en": "Before the 104th Amendment (2020), the Governor could nominate how many members of the Anglo-Indian community to the State Legislative Assembly?",
-    "as": "১০৪ সংখ্যক সংশোধনী (২০২০)ৰ আগলৈকে ৰাজ্যপালে এংগ্লো-ইণ্ডিয়ান সম্প্ৰদায়ৰ কিমানজন সদস্য ৰাজ্য বিধানসভালৈ মনোনীত কৰিব পাৰিছিল?"
+    "as": "104 সংখ্যক সংশোধনী (2020)ৰ আগলৈকে ৰাজ্যপালে এংগ্লো-ইণ্ডিয়ান সম্প্ৰদায়ৰ কিমানজন সদস্য ৰাজ্য বিধানসভালৈ মনোনীত কৰিব পাৰিছিল?"
    },
    "options": [
     {
@@ -8445,25 +8445,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 74",
-     "as": "অনুচ্ছেদ ৭৪"
+     "as": "অনুচ্ছেদ 74"
     },
     {
      "en": "Article 78",
-     "as": "অনুচ্ছেদ ৭৮"
+     "as": "অনুচ্ছেদ 78"
     },
     {
      "en": "Article 75",
-     "as": "অনুচ্ছেদ ৭৫"
+     "as": "অনুচ্ছেদ 75"
     },
     {
      "en": "Article 76",
-     "as": "অনুচ্ছেদ ৭৬"
+     "as": "অনুচ্ছেদ 76"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Article 78 makes it the duty of the PM.",
-    "as": "অনুচ্ছেদ ৭৮ এ প্ৰধানমন্ত্ৰীৰ কৰ্তব্য কৰি দিয়ে।"
+    "as": "অনুচ্ছেদ 78 এ প্ৰধানমন্ত্ৰীৰ কৰ্তব্য কৰি দিয়ে।"
    }
   },
   {
@@ -8475,25 +8475,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 132",
-     "as": "অনুচ্ছেদ ১৩২"
+     "as": "অনুচ্ছেদ 132"
     },
     {
      "en": "Article 136",
-     "as": "অনুচ্ছেদ ১৩৬"
+     "as": "অনুচ্ছেদ 136"
     },
     {
      "en": "Article 124",
-     "as": "অনুচ্ছেদ ১২৪"
+     "as": "অনুচ্ছেদ 124"
     },
     {
      "en": "Article 143",
-     "as": "অনুচ্ছেদ ১৪৩"
+     "as": "অনুচ্ছেদ 143"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 143 gives advisory jurisdiction to the Supreme Court.",
-    "as": "অনুচ্ছেদ ১৪৩ সৰ্বোচ্চ ন্যায়ালয়ক পৰামৰ্শমূলক অধিকাৰক্ষেত্ৰ দিয়ে।"
+    "as": "অনুচ্ছেদ 143 সৰ্বোচ্চ ন্যায়ালয়ক পৰামৰ্শমূলক অধিকাৰক্ষেত্ৰ দিয়ে।"
    }
   },
   {
@@ -8565,25 +8565,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 356",
-     "as": "অনুচ্ছেদ ৩৫৬"
+     "as": "অনুচ্ছেদ 356"
     },
     {
      "en": "Article 360",
-     "as": "অনুচ্ছেদ ৩৬০"
+     "as": "অনুচ্ছেদ 360"
     },
     {
      "en": "Article 123",
-     "as": "অনুচ্ছেদ ১২৩"
+     "as": "অনুচ্ছেদ 123"
     },
     {
      "en": "Article 352",
-     "as": "অনুচ্ছেদ ৩৫২"
+     "as": "অনুচ্ছেদ 352"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 352 empowers the President to declare a National Emergency.",
-    "as": "অনুচ্ছেদ ৩৫২ ৰাষ্ট্ৰপতিক ৰাষ্ট্ৰীয় জৰুৰীকালীন অৱস্থা ঘোষণা কৰাৰ ক্ষমতা দিয়ে।"
+    "as": "অনুচ্ছেদ 352 ৰাষ্ট্ৰপতিক ৰাষ্ট্ৰীয় জৰুৰীকালীন অৱস্থা ঘোষণা কৰাৰ ক্ষমতা দিয়ে।"
    }
   },
   {
@@ -8595,25 +8595,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 352",
-     "as": "অনুচ্ছেদ ৩৫২"
+     "as": "অনুচ্ছেদ 352"
     },
     {
      "en": "Article 360",
-     "as": "অনুচ্ছেদ ৩৬০"
+     "as": "অনুচ্ছেদ 360"
     },
     {
      "en": "Article 356",
-     "as": "অনুচ্ছেদ ৩৫৬"
+     "as": "অনুচ্ছেদ 356"
     },
     {
      "en": "Article 123",
-     "as": "অনুচ্ছেদ ১২৩"
+     "as": "অনুচ্ছেদ 123"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Article 360 empowers the President to declare a Financial Emergency.",
-    "as": "অনুচ্ছেদ ৩৬০ ৰাষ্ট্ৰপতিক বিত্তীয় জৰুৰীকালীন অৱস্থা ঘোষণা কৰাৰ ক্ষমতা দিয়ে।"
+    "as": "অনুচ্ছেদ 360 ৰাষ্ট্ৰপতিক বিত্তীয় জৰুৰীকালীন অৱস্থা ঘোষণা কৰাৰ ক্ষমতা দিয়ে।"
    }
   },
   {
@@ -8745,25 +8745,25 @@ module.exports = {
    "options": [
     {
      "en": "10 percent",
-     "as": "১০ শতাংশ"
+     "as": "10 শতাংশ"
     },
     {
      "en": "20 percent",
-     "as": "২০ শতাংশ"
+     "as": "20 শতাংশ"
     },
     {
      "en": "12 percent",
-     "as": "১২ শতাংশ"
+     "as": "12 শতাংশ"
     },
     {
      "en": "15 percent",
-     "as": "১৫ শতাংশ"
+     "as": "15 শতাংশ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "It is capped at 15 percent, with a minimum of 12 ministers.",
-    "as": "ই ১৫ শতাংশত সীমাবদ্ধ, ন্যূনতম ১২ জন মন্ত্ৰীৰ সৈতে।"
+    "as": "ই 15 শতাংশত সীমাবদ্ধ, ন্যূনতম 12 জন মন্ত্ৰীৰ সৈতে।"
    }
   },
   {
@@ -8775,25 +8775,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 156",
-     "as": "অনুচ্ছেদ ১৫৬"
+     "as": "অনুচ্ছেদ 156"
     },
     {
      "en": "Article 159",
-     "as": "অনুচ্ছেদ ১৫৯"
+     "as": "অনুচ্ছেদ 159"
     },
     {
      "en": "Article 158",
-     "as": "অনুচ্ছেদ ১৫৮"
+     "as": "অনুচ্ছেদ 158"
     },
     {
      "en": "Article 160",
-     "as": "অনুচ্ছেদ ১৬০"
+     "as": "অনুচ্ছেদ 160"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Article 159 deals with the oath of the Governor.",
-    "as": "অনুচ্ছেদ ১৫৯ ৰাজ্যপালৰ শপথৰ বিষয়ে কয়।"
+    "as": "অনুচ্ছেদ 159 ৰাজ্যপালৰ শপথৰ বিষয়ে কয়।"
    }
   },
   {
@@ -8805,25 +8805,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 156",
-     "as": "অনুচ্ছেদ ১৫৬"
+     "as": "অনুচ্ছেদ 156"
     },
     {
      "en": "Article 157",
-     "as": "অনুচ্ছেদ ১৫৭"
+     "as": "অনুচ্ছেদ 157"
     },
     {
      "en": "Article 159",
-     "as": "অনুচ্ছেদ ১৫৯"
+     "as": "অনুচ্ছেদ 159"
     },
     {
      "en": "Article 158",
-     "as": "অনুচ্ছেদ ১৫৮"
+     "as": "অনুচ্ছেদ 158"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 158 lays down the conditions of the Governor's office.",
-    "as": "অনুচ্ছেদ ১৫৮ ৰাজ্যপালৰ পদৰ চৰ্তবোৰ নিৰ্ধাৰণ কৰে।"
+    "as": "অনুচ্ছেদ 158 ৰাজ্যপালৰ পদৰ চৰ্তবোৰ নিৰ্ধাৰণ কৰে।"
    }
   },
   {
@@ -8835,25 +8835,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 155",
-     "as": "অনুচ্ছেদ ১৫৫"
+     "as": "অনুচ্ছেদ 155"
     },
     {
      "en": "Article 156",
-     "as": "অনুচ্ছেদ ১৫৬"
+     "as": "অনুচ্ছেদ 156"
     },
     {
      "en": "Article 157",
-     "as": "অনুচ্ছেদ ১৫৭"
+     "as": "অনুচ্ছেদ 157"
     },
     {
      "en": "Article 158",
-     "as": "অনুচ্ছেদ ১৫৮"
+     "as": "অনুচ্ছেদ 158"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Article 157 lays down the qualifications of the Governor.",
-    "as": "অনুচ্ছেদ ১৫৭ ৰাজ্যপালৰ যোগ্যতাবোৰ নিৰ্ধাৰণ কৰে।"
+    "as": "অনুচ্ছেদ 157 ৰাজ্যপালৰ যোগ্যতাবোৰ নিৰ্ধাৰণ কৰে।"
    }
   },
   {
@@ -8955,25 +8955,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 63",
-     "as": "অনুচ্ছেদ ৬৩"
+     "as": "অনুচ্ছেদ 63"
     },
     {
      "en": "Article 65",
-     "as": "অনুচ্ছেদ ৬৫"
+     "as": "অনুচ্ছেদ 65"
     },
     {
      "en": "Article 64",
-     "as": "অনুচ্ছেদ ৬৪"
+     "as": "অনুচ্ছেদ 64"
     },
     {
      "en": "Article 68",
-     "as": "অনুচ্ছেদ ৬৮"
+     "as": "অনুচ্ছেদ 68"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Article 65 provides for the Vice President discharging the President's functions.",
-    "as": "অনুচ্ছেদ ৬৫ উপ-ৰাষ্ট্ৰপতিয়ে ৰাষ্ট্ৰপতিৰ কাৰ্য সম্পাদনৰ ব্যৱস্থা কৰে।"
+    "as": "অনুচ্ছেদ 65 উপ-ৰাষ্ট্ৰপতিয়ে ৰাষ্ট্ৰপতিৰ কাৰ্য সম্পাদনৰ ব্যৱস্থা কৰে।"
    }
   },
   {
@@ -8985,25 +8985,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 74",
-     "as": "অনুচ্ছেদ ৭৪"
+     "as": "অনুচ্ছেদ 74"
     },
     {
      "en": "Article 75",
-     "as": "অনুচ্ছেদ ৭৫"
+     "as": "অনুচ্ছেদ 75"
     },
     {
      "en": "Article 78",
-     "as": "অনুচ্ছেদ ৭৮"
+     "as": "অনুচ্ছেদ 78"
     },
     {
      "en": "Article 76",
-     "as": "অনুচ্ছেদ ৭৬"
+     "as": "অনুচ্ছেদ 76"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Article 75 provides for the appointment of the PM by the President.",
-    "as": "অনুচ্ছেদ ৭৫ ৰাষ্ট্ৰপতিয়ে প্ৰধানমন্ত্ৰী নিযুক্তিৰ ব্যৱস্থা কৰে।"
+    "as": "অনুচ্ছেদ 75 ৰাষ্ট্ৰপতিয়ে প্ৰধানমন্ত্ৰী নিযুক্তিৰ ব্যৱস্থা কৰে।"
    }
   },
   {
@@ -9147,13 +9147,13 @@ module.exports = {
     },
     {
      "en": "7, Lok Kalyan Marg",
-     "as": "৭, লোক কল্যাণ মাৰ্গ"
+     "as": "7, লোক কল্যাণ মাৰ্গ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The PM resides at 7, Lok Kalyan Marg, New Delhi.",
-    "as": "প্ৰধানমন্ত্ৰী নতুন দিল্লীৰ ৭, লোক কল্যাণ মাৰ্গত থাকে।"
+    "as": "প্ৰধানমন্ত্ৰী নতুন দিল্লীৰ 7, লোক কল্যাণ মাৰ্গত থাকে।"
    }
   },
   {
@@ -9285,25 +9285,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 75",
-     "as": "অনুচ্ছেদ ৭৫"
+     "as": "অনুচ্ছেদ 75"
     },
     {
      "en": "Article 78",
-     "as": "অনুচ্ছেদ ৭৮"
+     "as": "অনুচ্ছেদ 78"
     },
     {
      "en": "Article 52",
-     "as": "অনুচ্ছেদ ৫২"
+     "as": "অনুচ্ছেদ 52"
     },
     {
      "en": "Article 74",
-     "as": "অনুচ্ছেদ ৭৪"
+     "as": "অনুচ্ছেদ 74"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 74 provides for the Council of Ministers.",
-    "as": "অনুচ্ছেদ ৭৪ মন্ত্ৰীপৰিষদৰ ব্যৱস্থা কৰে।"
+    "as": "অনুচ্ছেদ 74 মন্ত্ৰীপৰিষদৰ ব্যৱস্থা কৰে।"
    }
   },
   {
@@ -9405,25 +9405,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 57",
-     "as": "অনুচ্ছেদ ৫৭"
+     "as": "অনুচ্ছেদ 57"
     },
     {
      "en": "Article 56",
-     "as": "অনুচ্ছেদ ৫৬"
+     "as": "অনুচ্ছেদ 56"
     },
     {
      "en": "Article 58",
-     "as": "অনুচ্ছেদ ৫৮"
+     "as": "অনুচ্ছেদ 58"
     },
     {
      "en": "Article 59",
-     "as": "অনুচ্ছেদ ৫৯"
+     "as": "অনুচ্ছেদ 59"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Article 56 provides that the President may resign to the Vice President.",
-    "as": "অনুচ্ছেদ ৫৬ এ কয় যে ৰাষ্ট্ৰপতিয়ে উপ-ৰাষ্ট্ৰপতিক লিখি পদত্যাগ কৰিব পাৰে।"
+    "as": "অনুচ্ছেদ 56 এ কয় যে ৰাষ্ট্ৰপতিয়ে উপ-ৰাষ্ট্ৰপতিক লিখি পদত্যাগ কৰিব পাৰে।"
    }
   },
   {
@@ -9435,25 +9435,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 63",
-     "as": "অনুচ্ছেদ ৬৩"
+     "as": "অনুচ্ছেদ 63"
     },
     {
      "en": "Article 64",
-     "as": "অনুচ্ছেদ ৬৪"
+     "as": "অনুচ্ছেদ 64"
     },
     {
      "en": "Article 65",
-     "as": "অনুচ্ছেদ ৬৫"
+     "as": "অনুচ্ছেদ 65"
     },
     {
      "en": "Article 66",
-     "as": "অনুচ্ছেদ ৬৬"
+     "as": "অনুচ্ছেদ 66"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 66 deals with the election of the Vice President.",
-    "as": "অনুচ্ছেদ ৬৬ উপ-ৰাষ্ট্ৰপতি নিৰ্বাচনৰ বিষয়ে কয়।"
+    "as": "অনুচ্ছেদ 66 উপ-ৰাষ্ট্ৰপতি নিৰ্বাচনৰ বিষয়ে কয়।"
    }
   },
   {
@@ -9465,25 +9465,25 @@ module.exports = {
    "options": [
     {
      "en": "30 years",
-     "as": "৩০ বছৰ"
+     "as": "30 বছৰ"
     },
     {
      "en": "25 years",
-     "as": "২৫ বছৰ"
+     "as": "25 বছৰ"
     },
     {
      "en": "40 years",
-     "as": "৪০ বছৰ"
+     "as": "40 বছৰ"
     },
     {
      "en": "35 years",
-     "as": "৩৫ বছৰ"
+     "as": "35 বছৰ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "A candidate must be at least 35 years old.",
-    "as": "প্ৰাৰ্থীৰ বয়স অন্ততঃ ৩৫ বছৰ হ'ব লাগে।"
+    "as": "প্ৰাৰ্থীৰ বয়স অন্ততঃ 35 বছৰ হ'ব লাগে।"
    }
   },
   {
@@ -9525,25 +9525,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 153",
-     "as": "অনুচ্ছেদ ১৫৩"
+     "as": "অনুচ্ছেদ 153"
     },
     {
      "en": "Article 155",
-     "as": "অনুচ্ছেদ ১৫৫"
+     "as": "অনুচ্ছেদ 155"
     },
     {
      "en": "Article 154",
-     "as": "অনুচ্ছেদ ১৫৪"
+     "as": "অনুচ্ছেদ 154"
     },
     {
      "en": "Article 156",
-     "as": "অনুচ্ছেদ ১৫৬"
+     "as": "অনুচ্ছেদ 156"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Article 155 provides that the Governor is appointed by the President.",
-    "as": "অনুচ্ছেদ ১৫৫ এ কয় যে ৰাজ্যপালক ৰাষ্ট্ৰপতিয়ে নিযুক্তি দিয়ে।"
+    "as": "অনুচ্ছেদ 155 এ কয় যে ৰাজ্যপালক ৰাষ্ট্ৰপতিয়ে নিযুক্তি দিয়ে।"
    }
   },
   {
@@ -9555,25 +9555,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 155",
-     "as": "অনুচ্ছেদ ১৫৫"
+     "as": "অনুচ্ছেদ 155"
     },
     {
      "en": "Article 157",
-     "as": "অনুচ্ছেদ ১৫৭"
+     "as": "অনুচ্ছেদ 157"
     },
     {
      "en": "Article 158",
-     "as": "অনুচ্ছেদ ১৫৮"
+     "as": "অনুচ্ছেদ 158"
     },
     {
      "en": "Article 156",
-     "as": "অনুচ্ছেদ ১৫৬"
+     "as": "অনুচ্ছেদ 156"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 156 says the Governor holds office during the President's pleasure.",
-    "as": "অনুচ্ছেদ ১৫৬ এ কয় যে ৰাজ্যপাল ৰাষ্ট্ৰপতিৰ সন্তুষ্টি কাললৈকে কাৰ্যকাল থাকে।"
+    "as": "অনুচ্ছেদ 156 এ কয় যে ৰাজ্যপাল ৰাষ্ট্ৰপতিৰ সন্তুষ্টি কাললৈকে কাৰ্যকাল থাকে।"
    }
   },
   {
@@ -9675,25 +9675,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 164",
-     "as": "অনুচ্ছেদ ১৬৪"
+     "as": "অনুচ্ছেদ 164"
     },
     {
      "en": "Article 163",
-     "as": "অনুচ্ছেদ ১৬৩"
+     "as": "অনুচ্ছেদ 163"
     },
     {
      "en": "Article 165",
-     "as": "অনুচ্ছেদ ১৬৫"
+     "as": "অনুচ্ছেদ 165"
     },
     {
      "en": "Article 167",
-     "as": "অনুচ্ছেদ ১৬৭"
+     "as": "অনুচ্ছেদ 167"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Article 165 provides for the Advocate General of a State.",
-    "as": "অনুচ্ছেদ ১৬৫ ৰাজ্যৰ এডভোকেট জেনেৰেলৰ ব্যৱস্থা কৰে।"
+    "as": "অনুচ্ছেদ 165 ৰাজ্যৰ এডভোকেট জেনেৰেলৰ ব্যৱস্থা কৰে।"
    }
   },
   {
@@ -9735,25 +9735,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 163",
-     "as": "অনুচ্ছেদ ১৬৩"
+     "as": "অনুচ্ছেদ 163"
     },
     {
      "en": "Article 164",
-     "as": "অনুচ্ছেদ ১৬৪"
+     "as": "অনুচ্ছেদ 164"
     },
     {
      "en": "Article 167",
-     "as": "অনুচ্ছেদ ১৬৭"
+     "as": "অনুচ্ছেদ 167"
     },
     {
      "en": "Article 165",
-     "as": "অনুচ্ছেদ ১৬৫"
+     "as": "অনুচ্ছেদ 165"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Article 167 makes this the duty of the Chief Minister.",
-    "as": "অনুচ্ছেদ ১৬৭ এ মুখ্যমন্ত্ৰীৰ কৰ্তব্য কৰি দিয়ে।"
+    "as": "অনুচ্ছেদ 167 এ মুখ্যমন্ত্ৰীৰ কৰ্তব্য কৰি দিয়ে।"
    }
   },
   {
@@ -9825,25 +9825,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 324",
-     "as": "অনুচ্ছেদ ৩২৪"
+     "as": "অনুচ্ছেদ 324"
     },
     {
      "en": "Article 315",
-     "as": "অনুচ্ছেদ ৩১৫"
+     "as": "অনুচ্ছেদ 315"
     },
     {
      "en": "Article 148",
-     "as": "অনুচ্ছেদ ১৪৮"
+     "as": "অনুচ্ছেদ 148"
     },
     {
      "en": "Article 76",
-     "as": "অনুচ্ছেদ ৭৬"
+     "as": "অনুচ্ছেদ 76"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Article 315 provides for the UPSC and State PSCs.",
-    "as": "অনুচ্ছেদ ৩১৫ UPSC আৰু ৰাজ্য PSC ৰ ব্যৱস্থা কৰে।"
+    "as": "অনুচ্ছেদ 315 UPSC আৰু ৰাজ্য PSC ৰ ব্যৱস্থা কৰে।"
    }
   },
   {
@@ -9945,25 +9945,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 54",
-     "as": "অনুচ্ছেদ ৫৪"
+     "as": "অনুচ্ছেদ 54"
     },
     {
      "en": "Article 53",
-     "as": "অনুচ্ছেদ ৫৩"
+     "as": "অনুচ্ছেদ 53"
     },
     {
      "en": "Article 55",
-     "as": "অনুচ্ছেদ ৫৫"
+     "as": "অনুচ্ছেদ 55"
     },
     {
      "en": "Article 56",
-     "as": "অনুচ্ছেদ ৫৬"
+     "as": "অনুচ্ছেদ 56"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Article 55 deals with the manner of election.",
-    "as": "অনুচ্ছেদ ৫৫ নিৰ্বাচনৰ ধৰণৰ বিষয়ে কয়।"
+    "as": "অনুচ্ছেদ 55 নিৰ্বাচনৰ ধৰণৰ বিষয়ে কয়।"
    }
   },
   {
@@ -10155,25 +10155,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 175",
-     "as": "অনুচ্ছেদ ১৭৫"
+     "as": "অনুচ্ছেদ 175"
     },
     {
      "en": "Article 174",
-     "as": "অনুচ্ছেদ ১৭৪"
+     "as": "অনুচ্ছেদ 174"
     },
     {
      "en": "Article 176",
-     "as": "অনুচ্ছেদ ১৭৬"
+     "as": "অনুচ্ছেদ 176"
     },
     {
      "en": "Article 178",
-     "as": "অনুচ্ছেদ ১৭৮"
+     "as": "অনুচ্ছেদ 178"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Article 176 deals with the Governor's special address.",
-    "as": "অনুচ্ছেদ ১৭৬ ৰাজ্যপালৰ বিশেষ সম্বোধনৰ বিষয়ে কয়।"
+    "as": "অনুচ্ছেদ 176 ৰাজ্যপালৰ বিশেষ সম্বোধনৰ বিষয়ে কয়।"
    }
   },
   {
@@ -10185,25 +10185,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 176",
-     "as": "অনুচ্ছেদ ১৭৬"
+     "as": "অনুচ্ছেদ 176"
     },
     {
      "en": "Article 174",
-     "as": "অনুচ্ছেদ ১৭৪"
+     "as": "অনুচ্ছেদ 174"
     },
     {
      "en": "Article 175",
-     "as": "অনুচ্ছেদ ১৭৫"
+     "as": "অনুচ্ছেদ 175"
     },
     {
      "en": "Article 178",
-     "as": "অনুচ্ছেদ ১৭৮"
+     "as": "অনুচ্ছেদ 178"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Article 175 deals with the Governor's right to address the Legislature.",
-    "as": "অনুচ্ছেদ ১৭৫ বিধানমণ্ডলক সম্বোধনৰ ৰাজ্যপালৰ অধিকাৰৰ বিষয়ে কয়।"
+    "as": "অনুচ্ছেদ 175 বিধানমণ্ডলক সম্বোধনৰ ৰাজ্যপালৰ অধিকাৰৰ বিষয়ে কয়।"
    }
   },
   {
@@ -10215,25 +10215,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 86",
-     "as": "অনুচ্ছেদ ৮৬"
+     "as": "অনুচ্ছেদ 86"
     },
     {
      "en": "Article 87",
-     "as": "অনুচ্ছেদ ৮৭"
+     "as": "অনুচ্ছেদ 87"
     },
     {
      "en": "Article 88",
-     "as": "অনুচ্ছেদ ৮৮"
+     "as": "অনুচ্ছেদ 88"
     },
     {
      "en": "Article 85",
-     "as": "অনুচ্ছেদ ৮৫"
+     "as": "অনুচ্ছেদ 85"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 85 deals with sessions of Parliament, prorogation and dissolution.",
-    "as": "অনুচ্ছেদ ৮৫ সংসদৰ অধিৱেশন, স্থগিত আৰু ভংগৰ বিষয়ে কয়।"
+    "as": "অনুচ্ছেদ 85 সংসদৰ অধিৱেশন, স্থগিত আৰু ভংগৰ বিষয়ে কয়।"
    }
   },
   {
@@ -10245,25 +10245,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 87",
-     "as": "অনুচ্ছেদ ৮৭"
+     "as": "অনুচ্ছেদ 87"
     },
     {
      "en": "Article 85",
-     "as": "অনুচ্ছেদ ৮৫"
+     "as": "অনুচ্ছেদ 85"
     },
     {
      "en": "Article 86",
-     "as": "অনুচ্ছেদ ৮৬"
+     "as": "অনুচ্ছেদ 86"
     },
     {
      "en": "Article 88",
-     "as": "অনুচ্ছেদ ৮৮"
+     "as": "অনুচ্ছেদ 88"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Article 87 deals with the special address by the President.",
-    "as": "অনুচ্ছেদ ৮৭ ৰাষ্ট্ৰপতিৰ বিশেষ সম্বোধনৰ বিষয়ে কয়।"
+    "as": "অনুচ্ছেদ 87 ৰাষ্ট্ৰপতিৰ বিশেষ সম্বোধনৰ বিষয়ে কয়।"
    }
   },
   {
@@ -10293,7 +10293,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "The President nominates 12 members from these fields.",
-    "as": "ৰাষ্ট্ৰপতিয়ে এই ক্ষেত্ৰবোৰৰ পৰা ১২ জন সদস্য মনোনীত কৰে।"
+    "as": "ৰাষ্ট্ৰপতিয়ে এই ক্ষেত্ৰবোৰৰ পৰা 12 জন সদস্য মনোনীত কৰে।"
    }
   },
   {
@@ -10335,25 +10335,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 53",
-     "as": "অনুচ্ছেদ ৫৩"
+     "as": "অনুচ্ছেদ 53"
     },
     {
      "en": "Article 52",
-     "as": "অনুচ্ছেদ ৫২"
+     "as": "অনুচ্ছেদ 52"
     },
     {
      "en": "Article 54",
-     "as": "অনুচ্ছেদ ৫৪"
+     "as": "অনুচ্ছেদ 54"
     },
     {
      "en": "Article 55",
-     "as": "অনুচ্ছেদ ৫৫"
+     "as": "অনুচ্ছেদ 55"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Article 52 provides for a President of India.",
-    "as": "অনুচ্ছেদ ৫২ ভাৰতৰ এজন ৰাষ্ট্ৰপতিৰ ব্যৱস্থা কৰে।"
+    "as": "অনুচ্ছেদ 52 ভাৰতৰ এজন ৰাষ্ট্ৰপতিৰ ব্যৱস্থা কৰে।"
    }
   },
   {
@@ -10485,25 +10485,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 174",
-     "as": "অনুচ্ছেদ ১৭৪"
+     "as": "অনুচ্ছেদ 174"
     },
     {
      "en": "Article 175",
-     "as": "অনুচ্ছেদ ১৭৫"
+     "as": "অনুচ্ছেদ 175"
     },
     {
      "en": "Article 176",
-     "as": "অনুচ্ছেদ ১৭৬"
+     "as": "অনুচ্ছেদ 176"
     },
     {
      "en": "Article 178",
-     "as": "অনুচ্ছেদ ১৭৮"
+     "as": "অনুচ্ছেদ 178"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Article 174 deals with sessions, prorogation and dissolution of the State Legislature.",
-    "as": "অনুচ্ছেদ ১৭৪ ৰাজ্য বিধানমণ্ডলৰ অধিৱেশন, স্থগিত আৰু ভংগৰ বিষয়ে কয়।"
+    "as": "অনুচ্ছেদ 174 ৰাজ্য বিধানমণ্ডলৰ অধিৱেশন, স্থগিত আৰু ভংগৰ বিষয়ে কয়।"
    }
   },
   {
@@ -10669,7 +10669,7 @@ module.exports = {
     },
     {
      "en": "Article 74",
-     "as": "অনুচ্ছেদ ৭৪"
+     "as": "অনুচ্ছেদ 74"
     },
     {
      "en": "Article 75(1)",
@@ -10677,7 +10677,7 @@ module.exports = {
     },
     {
      "en": "Article 78",
-     "as": "অনুচ্ছেদ ৭৮"
+     "as": "অনুচ্ছেদ 78"
     }
    ],
    "correct": 0,
@@ -10695,7 +10695,7 @@ module.exports = {
    "options": [
     {
      "en": "Article 163",
-     "as": "অনুচ্ছেদ ১৬৩"
+     "as": "অনুচ্ছেদ 163"
     },
     {
      "en": "Article 164(2)",
@@ -10707,7 +10707,7 @@ module.exports = {
     },
     {
      "en": "Article 167",
-     "as": "অনুচ্ছেদ ১৬৭"
+     "as": "অনুচ্ছেদ 167"
     }
    ],
    "correct": 1,
@@ -10785,25 +10785,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 163",
-     "as": "অনুচ্ছেদ ১৬৩"
+     "as": "অনুচ্ছেদ 163"
     },
     {
      "en": "Article 165",
-     "as": "অনুচ্ছেদ ১৬৫"
+     "as": "অনুচ্ছেদ 165"
     },
     {
      "en": "Article 167",
-     "as": "অনুচ্ছেদ ১৬৭"
+     "as": "অনুচ্ছেদ 167"
     },
     {
      "en": "Article 164",
-     "as": "অনুচ্ছেদ ১৬৪"
+     "as": "অনুচ্ছেদ 164"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 164 read with Article 164(4) allows this.",
-    "as": "অনুচ্ছেদ ১৬৪, 164(4) ৰ সৈতে পঢ়ি, এই অনুমতি দিয়ে।"
+    "as": "অনুচ্ছেদ 164, 164(4) ৰ সৈতে পঢ়ি, এই অনুমতি দিয়ে।"
    }
   },
   {
@@ -10815,25 +10815,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 161",
-     "as": "অনুচ্ছেদ ১৬১"
+     "as": "অনুচ্ছেদ 161"
     },
     {
      "en": "Article 74",
-     "as": "অনুচ্ছেদ ৭৪"
+     "as": "অনুচ্ছেদ 74"
     },
     {
      "en": "Article 123",
-     "as": "অনুচ্ছেদ ১২৩"
+     "as": "অনুচ্ছেদ 123"
     },
     {
      "en": "Article 72",
-     "as": "অনুচ্ছেদ ৭২"
+     "as": "অনুচ্ছেদ 72"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 72 gives the President this power.",
-    "as": "অনুচ্ছেদ ৭২ ৰাষ্ট্ৰপতিক এই ক্ষমতা দিয়ে।"
+    "as": "অনুচ্ছেদ 72 ৰাষ্ট্ৰপতিক এই ক্ষমতা দিয়ে।"
    }
   },
   {
@@ -10845,25 +10845,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 72",
-     "as": "অনুচ্ছেদ ৭২"
+     "as": "অনুচ্ছেদ 72"
     },
     {
      "en": "Article 163",
-     "as": "অনুচ্ছেদ ১৬৩"
+     "as": "অনুচ্ছেদ 163"
     },
     {
      "en": "Article 213",
-     "as": "অনুচ্ছেদ ২১৩"
+     "as": "অনুচ্ছেদ 213"
     },
     {
      "en": "Article 161",
-     "as": "অনুচ্ছেদ ১৬১"
+     "as": "অনুচ্ছেদ 161"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 161 gives the Governor this power.",
-    "as": "অনুচ্ছেদ ১৬১ ৰাজ্যপালক এই ক্ষমতা দিয়ে।"
+    "as": "অনুচ্ছেদ 161 ৰাজ্যপালক এই ক্ষমতা দিয়ে।"
    }
   },
   {
@@ -10905,25 +10905,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 155",
-     "as": "অনুচ্ছেদ ১৫৫"
+     "as": "অনুচ্ছেদ 155"
     },
     {
      "en": "Article 157",
-     "as": "অনুচ্ছেদ ১৫৭"
+     "as": "অনুচ্ছেদ 157"
     },
     {
      "en": "Article 158",
-     "as": "অনুচ্ছেদ ১৫৮"
+     "as": "অনুচ্ছেদ 158"
     },
     {
      "en": "Article 156",
-     "as": "অনুচ্ছেদ ১৫৬"
+     "as": "অনুচ্ছেদ 156"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 156 provides that the Governor holds office for five years.",
-    "as": "অনুচ্ছেদ ১৫৬ এ কয় যে ৰাজ্যপাল পাঁচ বছৰ কাৰ্যকাল থাকে।"
+    "as": "অনুচ্ছেদ 156 এ কয় যে ৰাজ্যপাল পাঁচ বছৰ কাৰ্যকাল থাকে।"
    }
   },
   {
@@ -11175,7 +11175,7 @@ module.exports = {
    "options": [
     {
      "en": "Article 74",
-     "as": "অনুচ্ছেদ ৭৪"
+     "as": "অনুচ্ছেদ 74"
     },
     {
      "en": "Article 75(1)",
@@ -11183,11 +11183,11 @@ module.exports = {
     },
     {
      "en": "Article 78",
-     "as": "অনুচ্ছেদ ৭৮"
+     "as": "অনুচ্ছেদ 78"
     },
     {
      "en": "Article 76",
-     "as": "অনুচ্ছেদ ৭৬"
+     "as": "অনুচ্ছেদ 76"
     }
    ],
    "correct": 1,
@@ -11205,25 +11205,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 200",
-     "as": "অনুচ্ছেদ ২০০"
+     "as": "অনুচ্ছেদ 200"
     },
     {
      "en": "Article 111",
-     "as": "অনুচ্ছেদ ১১১"
+     "as": "অনুচ্ছেদ 111"
     },
     {
      "en": "Article 201",
-     "as": "অনুচ্ছেদ ২০১"
+     "as": "অনুচ্ছেদ 201"
     },
     {
      "en": "Article 213",
-     "as": "অনুচ্ছেদ ২১৩"
+     "as": "অনুচ্ছেদ 213"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Article 200 allows the Governor to reserve a Bill for the President.",
-    "as": "অনুচ্ছেদ ২০০ ৰাজ্যপালক বিধেয়ক ৰাষ্ট্ৰপতিৰ বাবে সংৰক্ষিত ৰাখিবলৈ অনুমতি দিয়ে।"
+    "as": "অনুচ্ছেদ 200 ৰাজ্যপালক বিধেয়ক ৰাষ্ট্ৰপতিৰ বাবে সংৰক্ষিত ৰাখিবলৈ অনুমতি দিয়ে।"
    }
   },
   {
@@ -11235,25 +11235,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 201",
-     "as": "অনুচ্ছেদ ২০১"
+     "as": "অনুচ্ছেদ 201"
     },
     {
      "en": "Article 111",
-     "as": "অনুচ্ছেদ ১১১"
+     "as": "অনুচ্ছেদ 111"
     },
     {
      "en": "Article 200",
-     "as": "অনুচ্ছেদ ২০০"
+     "as": "অনুচ্ছেদ 200"
     },
     {
      "en": "Article 213",
-     "as": "অনুচ্ছেদ ২১৩"
+     "as": "অনুচ্ছেদ 213"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Article 200 deals with the Governor's assent to Bills.",
-    "as": "অনুচ্ছেদ ২০০ ৰাজ্যপালৰ বিধেয়কত সম্মতিৰ বিষয়ে কয়।"
+    "as": "অনুচ্ছেদ 200 ৰাজ্যপালৰ বিধেয়কত সম্মতিৰ বিষয়ে কয়।"
    }
   },
   {
@@ -11265,25 +11265,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 200",
-     "as": "অনুচ্ছেদ ২০০"
+     "as": "অনুচ্ছেদ 200"
     },
     {
      "en": "Article 111",
-     "as": "অনুচ্ছেদ ১১১"
+     "as": "অনুচ্ছেদ 111"
     },
     {
      "en": "Article 201",
-     "as": "অনুচ্ছেদ ২০১"
+     "as": "অনুচ্ছেদ 201"
     },
     {
      "en": "Article 213",
-     "as": "অনুচ্ছেদ ২১৩"
+     "as": "অনুচ্ছেদ 213"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Article 201 deals with Bills reserved for the President.",
-    "as": "অনুচ্ছেদ ২০১ ৰাষ্ট্ৰপতিৰ বাবে সংৰক্ষিত বিধেয়কৰ বিষয়ে কয়।"
+    "as": "অনুচ্ছেদ 201 ৰাষ্ট্ৰপতিৰ বাবে সংৰক্ষিত বিধেয়কৰ বিষয়ে কয়।"
    }
   },
   {
@@ -11325,25 +11325,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 163",
-     "as": "অনুচ্ছেদ ১৬৩"
+     "as": "অনুচ্ছেদ 163"
     },
     {
      "en": "Article 164",
-     "as": "অনুচ্ছেদ ১৬৪"
+     "as": "অনুচ্ছেদ 164"
     },
     {
      "en": "Article 167",
-     "as": "অনুচ্ছেদ ১৬৭"
+     "as": "অনুচ্ছেদ 167"
     },
     {
      "en": "Article 154",
-     "as": "অনুচ্ছেদ ১৫৪"
+     "as": "অনুচ্ছেদ 154"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Article 163 deals with the Council of Ministers to aid and advise the Governor.",
-    "as": "অনুচ্ছেদ ১৬৩ মন্ত্ৰীপৰিষদে ৰাজ্যপালক সহায় আৰু পৰামৰ্শ দিয়াৰ বিষয়ে কয়।"
+    "as": "অনুচ্ছেদ 163 মন্ত্ৰীপৰিষদে ৰাজ্যপালক সহায় আৰু পৰামৰ্শ দিয়াৰ বিষয়ে কয়।"
    }
   },
   {
@@ -11505,25 +11505,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 331",
-     "as": "অনুচ্ছেদ ৩৩১"
+     "as": "অনুচ্ছেদ 331"
     },
     {
      "en": "Article 334",
-     "as": "অনুচ্ছেদ ৩৩৪"
+     "as": "অনুচ্ছেদ 334"
     },
     {
      "en": "Article 332",
-     "as": "অনুচ্ছেদ ৩৩২"
+     "as": "অনুচ্ছেদ 332"
     },
     {
      "en": "Article 333",
-     "as": "অনুচ্ছেদ ৩৩৩"
+     "as": "অনুচ্ছেদ 333"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 333 allowed the Governor to nominate an Anglo-Indian member (earlier provision).",
-    "as": "অনুচ্ছেদ ৩৩৩ ৰাজ্যপালক এজন এংগ্লো-ইণ্ডিয়ান সদস্য মনোনীত কৰিবলৈ অনুমতি দিছিল (পূৰ্বৰ বিধান)।"
+    "as": "অনুচ্ছেদ 333 ৰাজ্যপালক এজন এংগ্লো-ইণ্ডিয়ান সদস্য মনোনীত কৰিবলৈ অনুমতি দিছিল (পূৰ্বৰ বিধান)।"
    }
   },
   {
@@ -11535,25 +11535,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 331",
-     "as": "অনুচ্ছেদ ৩৩১"
+     "as": "অনুচ্ছেদ 331"
     },
     {
      "en": "Article 333",
-     "as": "অনুচ্ছেদ ৩৩৩"
+     "as": "অনুচ্ছেদ 333"
     },
     {
      "en": "Article 330",
-     "as": "অনুচ্ছেদ ৩৩০"
+     "as": "অনুচ্ছেদ 330"
     },
     {
      "en": "Article 332",
-     "as": "অনুচ্ছেদ ৩৩২"
+     "as": "অনুচ্ছেদ 332"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Article 331 allowed the President to nominate Anglo-Indian members (earlier provision).",
-    "as": "অনুচ্ছেদ ৩৩১ ৰাষ্ট্ৰপতিকে এংগ্লো-ইণ্ডিয়ান সদস্য মনোনীত কৰিবলৈ অনুমতি দিছিল (পূৰ্বৰ বিধান)।"
+    "as": "অনুচ্ছেদ 331 ৰাষ্ট্ৰপতিকে এংগ্লো-ইণ্ডিয়ান সদস্য মনোনীত কৰিবলৈ অনুমতি দিছিল (পূৰ্বৰ বিধান)।"
    }
   },
   {
@@ -11715,25 +11715,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 161",
-     "as": "অনুচ্ছেদ ১৬১"
+     "as": "অনুচ্ছেদ 161"
     },
     {
      "en": "Article 74",
-     "as": "অনুচ্ছেদ ৭৪"
+     "as": "অনুচ্ছেদ 74"
     },
     {
      "en": "Article 123",
-     "as": "অনুচ্ছেদ ১২৩"
+     "as": "অনুচ্ছেদ 123"
     },
     {
      "en": "Article 72",
-     "as": "অনুচ্ছেদ ৭২"
+     "as": "অনুচ্ছেদ 72"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 72 allows the President to pardon death sentences.",
-    "as": "অনুচ্ছেদ ৭২ ৰাষ্ট্ৰপতিক মৃত্যুদণ্ড ক্ষমা কৰিবলৈ অনুমতি দিয়ে।"
+    "as": "অনুচ্ছেদ 72 ৰাষ্ট্ৰপতিক মৃত্যুদণ্ড ক্ষমা কৰিবলৈ অনুমতি দিয়ে।"
    }
   },
   {
@@ -11925,25 +11925,25 @@ module.exports = {
    "options": [
     {
      "en": "1st Constitutional Amendment",
-     "as": "১ম সাংবিধানিক সংশোধনী"
+     "as": "1ম সাংবিধানিক সংশোধনী"
     },
     {
      "en": "42nd Constitutional Amendment",
-     "as": "৪২ সংখ্যক সাংবিধানিক সংশোধনী"
+     "as": "42 সংখ্যক সাংবিধানিক সংশোধনী"
     },
     {
      "en": "44th Constitutional Amendment",
-     "as": "৪৪ সংখ্যক সাংবিধানিক সংশোধনী"
+     "as": "44 সংখ্যক সাংবিধানিক সংশোধনী"
     },
     {
      "en": "7th Constitutional Amendment",
-     "as": "৭ সংখ্যক সাংবিধানিক সংশোধনী"
+     "as": "7 সংখ্যক সাংবিধানিক সংশোধনী"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The 7th Amendment (1956) allowed one person to be Governor of two or more States.",
-    "as": "৭ সংখ্যক সংশোধনীয়ে (১৯৫৬) এজন ব্যক্তিক দুই বা ততোধিক ৰাজ্যৰ ৰাজ্যপাল হ'বলৈ অনুমতি দিছিল।"
+    "as": "7 সংখ্যক সংশোধনীয়ে (1956) এজন ব্যক্তিক দুই বা ততোধিক ৰাজ্যৰ ৰাজ্যপাল হ'বলৈ অনুমতি দিছিল।"
    }
   },
   {
@@ -11985,25 +11985,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 155",
-     "as": "অনুচ্ছেদ ১৫৫"
+     "as": "অনুচ্ছেদ 155"
     },
     {
      "en": "Article 153",
-     "as": "অনুচ্ছেদ ১৫৩"
+     "as": "অনুচ্ছেদ 153"
     },
     {
      "en": "Article 154",
-     "as": "অনুচ্ছেদ ১৫৪"
+     "as": "অনুচ্ছেদ 154"
     },
     {
      "en": "Article 156",
-     "as": "অনুচ্ছেদ ১৫৬"
+     "as": "অনুচ্ছেদ 156"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Article 155 says the Governor is appointed by warrant under the President's hand and seal.",
-    "as": "অনুচ্ছেদ ১৫৫ এ কয় যে ৰাজ্যপালক ৰাষ্ট্ৰপতিৰ হাত আৰু চিলমোহৰৰ অধীনত ৱাৰেণ্ট দ্বাৰা নিযুক্তি দিয়া হয়।"
+    "as": "অনুচ্ছেদ 155 এ কয় যে ৰাজ্যপালক ৰাষ্ট্ৰপতিৰ হাত আৰু চিলমোহৰৰ অধীনত ৱাৰেণ্ট দ্বাৰা নিযুক্তি দিয়া হয়।"
    }
   },
   {
@@ -12045,25 +12045,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 123",
-     "as": "অনুচ্ছেদ ১২৩"
+     "as": "অনুচ্ছেদ 123"
     },
     {
      "en": "Article 143",
-     "as": "অনুচ্ছেদ ১৪৩"
+     "as": "অনুচ্ছেদ 143"
     },
     {
      "en": "Article 74",
-     "as": "অনুচ্ছেদ ৭৪"
+     "as": "অনুচ্ছেদ 74"
     },
     {
      "en": "Article 111",
-     "as": "অনুচ্ছেদ ১১১"
+     "as": "অনুচ্ছেদ 111"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Article 111 deals with the President's assent, including the veto.",
-    "as": "অনুচ্ছেদ ১১১ ৰাষ্ট্ৰপতিৰ সম্মতি, ভেটোসহ, বিষয়ে কয়।"
+    "as": "অনুচ্ছেদ 111 ৰাষ্ট্ৰপতিৰ সম্মতি, ভেটোসহ, বিষয়ে কয়।"
    }
   },
   {
@@ -12135,25 +12135,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 201",
-     "as": "অনুচ্ছেদ ২০১"
+     "as": "অনুচ্ছেদ 201"
     },
     {
      "en": "Article 111",
-     "as": "অনুচ্ছেদ ১১১"
+     "as": "অনুচ্ছেদ 111"
     },
     {
      "en": "Article 200",
-     "as": "অনুচ্ছেদ ২০০"
+     "as": "অনুচ্ছেদ 200"
     },
     {
      "en": "Article 213",
-     "as": "অনুচ্ছেদ ২১৩"
+     "as": "অনুচ্ছেদ 213"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Article 200 deals with the Governor's assent.",
-    "as": "অনুচ্ছেদ ২০০ ৰাজ্যপালৰ সম্মতিৰ বিষয়ে কয়।"
+    "as": "অনুচ্ছেদ 200 ৰাজ্যপালৰ সম্মতিৰ বিষয়ে কয়।"
    }
   },
   {
@@ -12285,25 +12285,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 75",
-     "as": "অনুচ্ছেদ ৭৫"
+     "as": "অনুচ্ছেদ 75"
     },
     {
      "en": "Article 74",
-     "as": "অনুচ্ছেদ ৭৪"
+     "as": "অনুচ্ছেদ 74"
     },
     {
      "en": "Article 78",
-     "as": "অনুচ্ছেদ ৭৮"
+     "as": "অনুচ্ছেদ 78"
     },
     {
      "en": "Article 76",
-     "as": "অনুচ্ছেদ ৭৬"
+     "as": "অনুচ্ছেদ 76"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Article 75 provides for the appointment of the PM and other Ministers.",
-    "as": "অনুচ্ছেদ ৭৫ প্ৰধানমন্ত্ৰী আৰু অন্য মন্ত্ৰীসকলৰ নিযুক্তিৰ ব্যৱস্থা কৰে।"
+    "as": "অনুচ্ছেদ 75 প্ৰধানমন্ত্ৰী আৰু অন্য মন্ত্ৰীসকলৰ নিযুক্তিৰ ব্যৱস্থা কৰে।"
    }
   },
   {
@@ -12315,25 +12315,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 164",
-     "as": "অনুচ্ছেদ ১৬৪"
+     "as": "অনুচ্ছেদ 164"
     },
     {
      "en": "Article 163",
-     "as": "অনুচ্ছেদ ১৬৩"
+     "as": "অনুচ্ছেদ 163"
     },
     {
      "en": "Article 167",
-     "as": "অনুচ্ছেদ ১৬৭"
+     "as": "অনুচ্ছেদ 167"
     },
     {
      "en": "Article 165",
-     "as": "অনুচ্ছেদ ১৬৫"
+     "as": "অনুচ্ছেদ 165"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Article 164 provides for the appointment of the CM and other Ministers.",
-    "as": "অনুচ্ছেদ ১৬৪ মুখ্যমন্ত্ৰী আৰু অন্য মন্ত্ৰীসকলৰ নিযুক্তিৰ ব্যৱস্থা কৰে।"
+    "as": "অনুচ্ছেদ 164 মুখ্যমন্ত্ৰী আৰু অন্য মন্ত্ৰীসকলৰ নিযুক্তিৰ ব্যৱস্থা কৰে।"
    }
   }
  ],
@@ -12347,32 +12347,32 @@ module.exports = {
    "options": [
     {
      "en": "73rd Amendment",
-     "as": "৭৩ সংখ্যক সংশোধনী"
+     "as": "73 সংখ্যক সংশোধনী"
     },
     {
      "en": "74th Amendment",
-     "as": "৭৪ সংখ্যক সংশোধনী"
+     "as": "74 সংখ্যক সংশোধনী"
     },
     {
      "en": "72nd Amendment",
-     "as": "৭২ সংখ্যক সংশোধনী"
+     "as": "72 সংখ্যক সংশোধনী"
     },
     {
      "en": "76th Amendment",
-     "as": "৭৬ সংখ্যক সংশোধনী"
+     "as": "76 সংখ্যক সংশোধনী"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The 73rd Amendment (1992) gave constitutional status to Panchayati Raj.",
-    "as": "৭৩ সংখ্যক সংশোধনীয়ে (১৯৯২) পঞ্চায়তী ৰাজক সাংবিধানিক মৰ্যাদা দিছিল।"
+    "as": "73 সংখ্যক সংশোধনীয়ে (1992) পঞ্চায়তী ৰাজক সাংবিধানিক মৰ্যাদা দিছিল।"
    }
   },
   {
    "id": "panchayati-raj-002",
    "q": {
     "en": "The 73rd Amendment added which Part to the Constitution?",
-    "as": "৭৩ সংখ্যক সংশোধনীয়ে সংবিধানত কোন অংশ যোগ কৰিছিল?"
+    "as": "73 সংখ্যক সংশোধনীয়ে সংবিধানত কোন অংশ যোগ কৰিছিল?"
    },
    "options": [
     {
@@ -12395,14 +12395,14 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "The 73rd Amendment added Part IX (Articles 243 to 243O).",
-    "as": "৭৩ সংখ্যক সংশোধনীয়ে নৱম অংশ (অনুচ্ছেদ ২৪৩ ৰ পৰা 243O) যোগ কৰিছিল।"
+    "as": "73 সংখ্যক সংশোধনীয়ে নৱম অংশ (অনুচ্ছেদ 243 ৰ পৰা 243O) যোগ কৰিছিল।"
    }
   },
   {
    "id": "panchayati-raj-003",
    "q": {
     "en": "The 73rd Amendment added which Schedule to the Constitution?",
-    "as": "৭৩ সংখ্যক সংশোধনীয়ে সংবিধানত কোন অনুসূচী যোগ কৰিছিল?"
+    "as": "73 সংখ্যক সংশোধনীয়ে সংবিধানত কোন অনুসূচী যোগ কৰিছিল?"
    },
    "options": [
     {
@@ -12425,7 +12425,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "The 73rd Amendment added the Eleventh Schedule with 29 subjects.",
-    "as": "৭৩ সংখ্যক সংশোধনীয়ে ২৯ টা বিষয়ৰ সৈতে একাদশ অনুসূচী যোগ কৰিছিল।"
+    "as": "73 সংখ্যক সংশোধনীয়ে 29 টা বিষয়ৰ সৈতে একাদশ অনুসূচী যোগ কৰিছিল।"
    }
   },
   {
@@ -12437,25 +12437,25 @@ module.exports = {
    "options": [
     {
      "en": "18",
-     "as": "১৮"
+     "as": "18"
     },
     {
      "en": "24",
-     "as": "২৪"
+     "as": "24"
     },
     {
      "en": "29",
-     "as": "২৯"
+     "as": "29"
     },
     {
      "en": "30",
-     "as": "৩০"
+     "as": "30"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The Eleventh Schedule lists 29 subjects.",
-    "as": "একাদশ অনুসূচীত ২৯ টা বিষয় তালিকাভুক্ত।"
+    "as": "একাদশ অনুসূচীত 29 টা বিষয় তালিকাভুক্ত।"
    }
   },
   {
@@ -12515,7 +12515,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "The Balwant Rai Mehta Committee (1957) recommended the three-tier system.",
-    "as": "বলৱন্ত ৰায় মেহতা সমিতিয়ে (১৯৫৭) তিনি স্তৰীয় ব্যৱস্থা পৰামৰ্শ দিছিল।"
+    "as": "বলৱন্ত ৰায় মেহতা সমিতিয়ে (1957) তিনি স্তৰীয় ব্যৱস্থা পৰামৰ্শ দিছিল।"
    }
   },
   {
@@ -12545,7 +12545,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "The Ashok Mehta Committee (1977) recommended a two-tier system.",
-    "as": "অশোক মেহতা সমিতিয়ে (১৯৭৭) দুই স্তৰীয় ব্যৱস্থা পৰামৰ্শ দিছিল।"
+    "as": "অশোক মেহতা সমিতিয়ে (1977) দুই স্তৰীয় ব্যৱস্থা পৰামৰ্শ দিছিল।"
    }
   },
   {
@@ -12575,7 +12575,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Panchayati Raj was first introduced in Rajasthan on 2 October 1959.",
-    "as": "পঞ্চায়তী ৰাজ প্ৰথমে ২ অক্টোবৰ ১৯৫৯ চনত ৰাজস্থানত প্ৰৱৰ্তন কৰা হৈছিল।"
+    "as": "পঞ্চায়তী ৰাজ প্ৰথমে 2 অক্টোবৰ 1959 চনত ৰাজস্থানত প্ৰৱৰ্তন কৰা হৈছিল।"
    }
   },
   {
@@ -12587,62 +12587,62 @@ module.exports = {
    "options": [
     {
      "en": "2 October 1959",
-     "as": "২ অক্টোবৰ ১৯৫৯"
+     "as": "2 অক্টোবৰ 1959"
     },
     {
      "en": "26 January 1950",
-     "as": "২৬ জানুৱাৰী ১৯৫০"
+     "as": "26 জানুৱাৰী 1950"
     },
     {
      "en": "15 August 1947",
-     "as": "১৫ আগষ্ট ১৯৪৭"
+     "as": "15 আগষ্ট 1947"
     },
     {
      "en": "1 April 1958",
-     "as": "১ এপ্ৰিল ১৯৫৮"
+     "as": "1 এপ্ৰিল 1958"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Panchayati Raj was first introduced on 2 October 1959 in Rajasthan.",
-    "as": "পঞ্চায়তী ৰাজ প্ৰথমে ২ অক্টোবৰ ১৯৫৯ চনত ৰাজস্থানত প্ৰৱৰ্তন কৰা হৈছিল।"
+    "as": "পঞ্চায়তী ৰাজ প্ৰথমে 2 অক্টোবৰ 1959 চনত ৰাজস্থানত প্ৰৱৰ্তন কৰা হৈছিল।"
    }
   },
   {
    "id": "panchayati-raj-010",
    "q": {
     "en": "The 73rd Amendment came into force in —",
-    "as": "৭৩ সংখ্যক সংশোধনী কেতিয়া কাৰ্যকৰী হৈছিল?"
+    "as": "73 সংখ্যক সংশোধনী কেতিয়া কাৰ্যকৰী হৈছিল?"
    },
    "options": [
     {
      "en": "1993",
-     "as": "১৯৯৩"
+     "as": "1993"
     },
     {
      "en": "1992",
-     "as": "১৯৯২"
+     "as": "1992"
     },
     {
      "en": "1994",
-     "as": "১৯৯৪"
+     "as": "1994"
     },
     {
      "en": "1990",
-     "as": "১৯৯০"
+     "as": "1990"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The 73rd Amendment came into force on 24 April 1993.",
-    "as": "৭৩ সংখ্যক সংশোধনী ২৪ এপ্ৰিল ১৯৯৩ চনত কাৰ্যকৰী হৈছিল।"
+    "as": "73 সংখ্যক সংশোধনী 24 এপ্ৰিল 1993 চনত কাৰ্যকৰী হৈছিল।"
    }
   },
   {
    "id": "panchayati-raj-011",
    "q": {
     "en": "The 74th Amendment deals with —",
-    "as": "৭৪ সংখ্যক সংশোধনীয়ে কাৰ বিষয়ে কয়?"
+    "as": "74 সংখ্যক সংশোধনীয়ে কাৰ বিষয়ে কয়?"
    },
    "options": [
     {
@@ -12665,7 +12665,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "The 74th Amendment deals with municipalities.",
-    "as": "৭৪ সংখ্যক সংশোধনীয়ে পৌৰসভাৰ বিষয়ে কয়।"
+    "as": "74 সংখ্যক সংশোধনীয়ে পৌৰসভাৰ বিষয়ে কয়।"
    }
   },
   {
@@ -12707,7 +12707,7 @@ module.exports = {
    "options": [
     {
      "en": "Article 243",
-     "as": "অনুচ্ছেদ ২৪৩"
+     "as": "অনুচ্ছেদ 243"
     },
     {
      "en": "Article 243B",
@@ -12947,19 +12947,19 @@ module.exports = {
    "options": [
     {
      "en": "5 years",
-     "as": "৫ বছৰ"
+     "as": "5 বছৰ"
     },
     {
      "en": "4 years",
-     "as": "৪ বছৰ"
+     "as": "4 বছৰ"
     },
     {
      "en": "6 years",
-     "as": "৬ বছৰ"
+     "as": "6 বছৰ"
     },
     {
      "en": "3 years",
-     "as": "৩ বছৰ"
+     "as": "3 বছৰ"
     }
    ],
    "correct": 0,
@@ -13572,24 +13572,24 @@ module.exports = {
    "id": "panchayati-raj-042",
    "q": {
     "en": "The 73rd Amendment made it mandatory to hold Panchayat elections every —",
-    "as": "৭৩ সংখ্যক সংশোধনীয়ে প্ৰতি কিমান বছৰত পঞ্চায়ত নিৰ্বাচন অনুষ্ঠিত কৰা বাধ্যতামূলক কৰিছিল?"
+    "as": "73 সংখ্যক সংশোধনীয়ে প্ৰতি কিমান বছৰত পঞ্চায়ত নিৰ্বাচন অনুষ্ঠিত কৰা বাধ্যতামূলক কৰিছিল?"
    },
    "options": [
     {
      "en": "4 years",
-     "as": "৪ বছৰ"
+     "as": "4 বছৰ"
     },
     {
      "en": "6 years",
-     "as": "৬ বছৰ"
+     "as": "6 বছৰ"
     },
     {
      "en": "5 years",
-     "as": "৫ বছৰ"
+     "as": "5 বছৰ"
     },
     {
      "en": "3 years",
-     "as": "৩ বছৰ"
+     "as": "3 বছৰ"
     }
    ],
    "correct": 2,
@@ -13637,25 +13637,25 @@ module.exports = {
    "options": [
     {
      "en": "18 years",
-     "as": "১৮ বছৰ"
+     "as": "18 বছৰ"
     },
     {
      "en": "25 years",
-     "as": "২৫ বছৰ"
+     "as": "25 বছৰ"
     },
     {
      "en": "21 years",
-     "as": "২১ বছৰ"
+     "as": "21 বছৰ"
     },
     {
      "en": "30 years",
-     "as": "৩০ বছৰ"
+     "as": "30 বছৰ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "A person must be at least 21 years old.",
-    "as": "ব্যক্তিৰ বয়স অন্ততঃ ২১ বছৰ হ'ব লাগে।"
+    "as": "ব্যক্তিৰ বয়স অন্ততঃ 21 বছৰ হ'ব লাগে।"
    }
   },
   {
@@ -13667,25 +13667,25 @@ module.exports = {
    "options": [
     {
      "en": "21 years",
-     "as": "২১ বছৰ"
+     "as": "21 বছৰ"
     },
     {
      "en": "25 years",
-     "as": "২৫ বছৰ"
+     "as": "25 বছৰ"
     },
     {
      "en": "18 years",
-     "as": "১৮ বছৰ"
+     "as": "18 বছৰ"
     },
     {
      "en": "16 years",
-     "as": "১৬ বছৰ"
+     "as": "16 বছৰ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "A person must be at least 18 years old to vote.",
-    "as": "ভোট দিবলৈ ব্যক্তিৰ বয়স অন্ততঃ ১৮ বছৰ হ'ব লাগে।"
+    "as": "ভোট দিবলৈ ব্যক্তিৰ বয়স অন্ততঃ 18 বছৰ হ'ব লাগে।"
    }
   },
   {
@@ -13782,7 +13782,7 @@ module.exports = {
    "id": "panchayati-raj-049",
    "q": {
     "en": "Which Schedule lists the 29 subjects for Panchayats?",
-    "as": "কোন অনুসূচীয়ে পঞ্চায়তৰ বাবে ২৯ টা বিষয় তালিকাভুক্ত কৰে?"
+    "as": "কোন অনুসূচীয়ে পঞ্চায়তৰ বাবে 29 টা বিষয় তালিকাভুক্ত কৰে?"
    },
    "options": [
     {
@@ -13805,7 +13805,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "The Eleventh Schedule lists the 29 subjects.",
-    "as": "একাদশ অনুসূচীত ২৯ টা বিষয় তালিকাভুক্ত।"
+    "as": "একাদশ অনুসূচীত 29 টা বিষয় তালিকাভুক্ত।"
    }
   },
   {
@@ -13835,7 +13835,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Agriculture is one of the 29 subjects in the Eleventh Schedule.",
-    "as": "কৃষি একাদশ অনুসূচীৰ ২৯ টা বিষয়ৰ এটা।"
+    "as": "কৃষি একাদশ অনুসূচীৰ 29 টা বিষয়ৰ এটা।"
    }
   },
   {
@@ -13877,25 +13877,25 @@ module.exports = {
    "options": [
     {
      "en": "74th Amendment",
-     "as": "৭৪ সংখ্যক সংশোধনী"
+     "as": "74 সংখ্যক সংশোধনী"
     },
     {
      "en": "72nd Amendment",
-     "as": "৭২ সংখ্যক সংশোধনী"
+     "as": "72 সংখ্যক সংশোধনী"
     },
     {
      "en": "75th Amendment",
-     "as": "৭৫ সংখ্যক সংশোধনী"
+     "as": "75 সংখ্যক সংশোধনী"
     },
     {
      "en": "73rd Amendment",
-     "as": "৭৩ সংখ্যক সংশোধনী"
+     "as": "73 সংখ্যক সংশোধনী"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The 73rd Amendment is called the Panchayati Raj Amendment.",
-    "as": "৭৩ সংখ্যক সংশোধনীক পঞ্চায়তী ৰাজ সংশোধনী বুলি কোৱা হয়।"
+    "as": "73 সংখ্যক সংশোধনীক পঞ্চায়তী ৰাজ সংশোধনী বুলি কোৱা হয়।"
    }
   },
   {
@@ -13907,25 +13907,25 @@ module.exports = {
    "options": [
     {
      "en": "74th Amendment",
-     "as": "৭৪ সংখ্যক সংশোধনী"
+     "as": "74 সংখ্যক সংশোধনী"
     },
     {
      "en": "73rd Amendment",
-     "as": "৭৩ সংখ্যক সংশোধনী"
+     "as": "73 সংখ্যক সংশোধনী"
     },
     {
      "en": "72nd Amendment",
-     "as": "৭২ সংখ্যক সংশোধনী"
+     "as": "72 সংখ্যক সংশোধনী"
     },
     {
      "en": "75th Amendment",
-     "as": "৭৫ সংখ্যক সংশোধনী"
+     "as": "75 সংখ্যক সংশোধনী"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The 74th Amendment is called the Municipalities Amendment.",
-    "as": "৭৪ সংখ্যক সংশোধনীক পৌৰসভা সংশোধনী বুলি কোৱা হয়।"
+    "as": "74 সংখ্যক সংশোধনীক পৌৰসভা সংশোধনী বুলি কোৱা হয়।"
    }
   },
   {
@@ -13962,7 +13962,7 @@ module.exports = {
    "id": "panchayati-raj-055",
    "q": {
     "en": "Which Schedule lists the 18 subjects for Municipalities?",
-    "as": "কোন অনুসূচীয়ে পৌৰসভাৰ বাবে ১৮ টা বিষয় তালিকাভুক্ত কৰে?"
+    "as": "কোন অনুসূচীয়ে পৌৰসভাৰ বাবে 18 টা বিষয় তালিকাভুক্ত কৰে?"
    },
    "options": [
     {
@@ -13985,7 +13985,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "The Twelfth Schedule lists 18 subjects for Municipalities.",
-    "as": "দ্বাদশ অনুসূচীত পৌৰসভাৰ বাবে ১৮ টা বিষয় তালিকাভুক্ত।"
+    "as": "দ্বাদশ অনুসূচীত পৌৰসভাৰ বাবে 18 টা বিষয় তালিকাভুক্ত।"
    }
   },
   {
@@ -13997,25 +13997,25 @@ module.exports = {
    "options": [
     {
      "en": "29",
-     "as": "২৯"
+     "as": "29"
     },
     {
      "en": "24",
-     "as": "২৪"
+     "as": "24"
     },
     {
      "en": "18",
-     "as": "১৮"
+     "as": "18"
     },
     {
      "en": "12",
-     "as": "১২"
+     "as": "12"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The Twelfth Schedule lists 18 subjects.",
-    "as": "দ্বাদশ অনুসূচীত ১৮ টা বিষয় তালিকাভুক্ত।"
+    "as": "দ্বাদশ অনুসূচীত 18 টা বিষয় তালিকাভুক্ত।"
    }
   },
   {
@@ -14027,25 +14027,25 @@ module.exports = {
    "options": [
     {
      "en": "1957",
-     "as": "১৯৫৭"
+     "as": "1957"
     },
     {
      "en": "1977",
-     "as": "১৯৭৭"
+     "as": "1977"
     },
     {
      "en": "1959",
-     "as": "১৯৫৯"
+     "as": "1959"
     },
     {
      "en": "1986",
-     "as": "১৯৮৬"
+     "as": "1986"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The Balwant Rai Mehta Committee was set up in 1957.",
-    "as": "বলৱন্ত ৰায় মেহতা সমিতি ১৯৫৭ চনত গঠন কৰা হৈছিল।"
+    "as": "বলৱন্ত ৰায় মেহতা সমিতি 1957 চনত গঠন কৰা হৈছিল।"
    }
   },
   {
@@ -14057,25 +14057,25 @@ module.exports = {
    "options": [
     {
      "en": "1957",
-     "as": "১৯৫৭"
+     "as": "1957"
     },
     {
      "en": "1986",
-     "as": "১৯৮৬"
+     "as": "1986"
     },
     {
      "en": "1977",
-     "as": "১৯৭৭"
+     "as": "1977"
     },
     {
      "en": "1959",
-     "as": "১৯৫৯"
+     "as": "1959"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The Ashok Mehta Committee was set up in 1977.",
-    "as": "অশোক মেহতা সমিতি ১৯৭৭ চনত গঠন কৰা হৈছিল।"
+    "as": "অশোক মেহতা সমিতি 1977 চনত গঠন কৰা হৈছিল।"
    }
   },
   {
@@ -14087,25 +14087,25 @@ module.exports = {
    "options": [
     {
      "en": "1986",
-     "as": "১৯৮৬"
+     "as": "1986"
     },
     {
      "en": "1957",
-     "as": "১৯৫৭"
+     "as": "1957"
     },
     {
      "en": "1977",
-     "as": "১৯৭৭"
+     "as": "1977"
     },
     {
      "en": "1992",
-     "as": "১৯৯২"
+     "as": "1992"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The L. M. Singhvi Committee recommended it in 1986.",
-    "as": "এল এম সিংভি সমিতিয়ে ১৯৮৬ চনত ইয়াৰ পৰামৰ্শ দিছিল।"
+    "as": "এল এম সিংভি সমিতিয়ে 1986 চনত ইয়াৰ পৰামৰ্শ দিছিল।"
    }
   },
   {
@@ -14207,25 +14207,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 41",
-     "as": "অনুচ্ছেদ ৪১"
+     "as": "অনুচ্ছেদ 41"
     },
     {
      "en": "Article 40",
-     "as": "অনুচ্ছেদ ৪০"
+     "as": "অনুচ্ছেদ 40"
     },
     {
      "en": "Article 43",
-     "as": "অনুচ্ছেদ ৪৩"
+     "as": "অনুচ্ছেদ 43"
     },
     {
      "en": "Article 44",
-     "as": "অনুচ্ছেদ ৪৪"
+     "as": "অনুচ্ছেদ 44"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Article 40 (a Directive Principle) directs the State to organise village panchayats.",
-    "as": "অনুচ্ছেদ ৪০ (এটা নিৰ্দেশনা মূলক সিদ্ধান্ত) ৰাজ্যক গাঁও পঞ্চায়ত সংগঠিত কৰাৰ নিৰ্দেশ দিয়ে।"
+    "as": "অনুচ্ছেদ 40 (এটা নিৰ্দেশনা মূলক সিদ্ধান্ত) ৰাজ্যক গাঁও পঞ্চায়ত সংগঠিত কৰাৰ নিৰ্দেশ দিয়ে।"
    }
   },
   {
@@ -14262,37 +14262,37 @@ module.exports = {
    "id": "panchayati-raj-065",
    "q": {
     "en": "The 73rd Amendment was passed in which year?",
-    "as": "৭৩ সংখ্যক সংশোধনী কোন বছৰত গৃহীত হৈছিল?"
+    "as": "73 সংখ্যক সংশোধনী কোন বছৰত গৃহীত হৈছিল?"
    },
    "options": [
     {
      "en": "1993",
-     "as": "১৯৯৩"
+     "as": "1993"
     },
     {
      "en": "1991",
-     "as": "১৯৯১"
+     "as": "1991"
     },
     {
      "en": "1994",
-     "as": "১৯৯৪"
+     "as": "1994"
     },
     {
      "en": "1992",
-     "as": "১৯৯২"
+     "as": "1992"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The 73rd Amendment was passed in 1992 and came into force in 1993.",
-    "as": "৭৩ সংখ্যক সংশোধনী ১৯৯২ চনত গৃহীত হৈ ১৯৯৩ চনত কাৰ্যকৰী হৈছিল।"
+    "as": "73 সংখ্যক সংশোধনী 1992 চনত গৃহীত হৈ 1993 চনত কাৰ্যকৰী হৈছিল।"
    }
   },
   {
    "id": "panchayati-raj-066",
    "q": {
     "en": "The 73rd Amendment applies to —",
-    "as": "৭৩ সংখ্যক সংশোধনী কাৰ ক্ষেত্ৰত প্ৰযোজ্য?"
+    "as": "73 সংখ্যক সংশোধনী কাৰ ক্ষেত্ৰত প্ৰযোজ্য?"
    },
    "options": [
     {
@@ -14322,7 +14322,7 @@ module.exports = {
    "id": "panchayati-raj-067",
    "q": {
     "en": "Which State was the first to hold Panchayat elections under the 73rd Amendment?",
-    "as": "৭৩ সংখ্যক সংশোধনীৰ অধীনত প্ৰথমে কোন ৰাজ্যই পঞ্চায়ত নিৰ্বাচন অনুষ্ঠিত কৰিছিল?"
+    "as": "73 সংখ্যক সংশোধনীৰ অধীনত প্ৰথমে কোন ৰাজ্যই পঞ্চায়ত নিৰ্বাচন অনুষ্ঠিত কৰিছিল?"
    },
    "options": [
     {
@@ -14345,7 +14345,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Madhya Pradesh was the first to hold elections under the 73rd Amendment.",
-    "as": "৭৩ সংখ্যক সংশোধনীৰ অধীনত প্ৰথমে মধ্য প্ৰদেশে নিৰ্বাচন অনুষ্ঠিত কৰিছিল।"
+    "as": "73 সংখ্যক সংশোধনীৰ অধীনত প্ৰথমে মধ্য প্ৰদেশে নিৰ্বাচন অনুষ্ঠিত কৰিছিল।"
    }
   },
   {
@@ -14357,19 +14357,19 @@ module.exports = {
    "options": [
     {
      "en": "3 years",
-     "as": "৩ বছৰ"
+     "as": "3 বছৰ"
     },
     {
      "en": "4 years",
-     "as": "৪ বছৰ"
+     "as": "4 বছৰ"
     },
     {
      "en": "5 years",
-     "as": "৫ বছৰ"
+     "as": "5 বছৰ"
     },
     {
      "en": "6 years",
-     "as": "৬ বছৰ"
+     "as": "6 বছৰ"
     }
    ],
    "correct": 2,
@@ -14399,7 +14399,7 @@ module.exports = {
     },
     {
      "en": "Article 324",
-     "as": "অনুচ্ছেদ ৩২৪"
+     "as": "অনুচ্ছেদ 324"
     }
    ],
    "correct": 1,
@@ -14429,7 +14429,7 @@ module.exports = {
     },
     {
      "en": "Article 280",
-     "as": "অনুচ্ছেদ ২৮০"
+     "as": "অনুচ্ছেদ 280"
     }
    ],
    "correct": 0,
@@ -14451,7 +14451,7 @@ module.exports = {
     },
     {
      "en": "Article 280",
-     "as": "অনুচ্ছেদ ২৮০"
+     "as": "অনুচ্ছেদ 280"
     },
     {
      "en": "Article 243K",
@@ -14459,13 +14459,13 @@ module.exports = {
     },
     {
      "en": "Article 148",
-     "as": "অনুচ্ছেদ ১৪৮"
+     "as": "অনুচ্ছেদ 148"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Article 280 provides for the Union Finance Commission.",
-    "as": "অনুচ্ছেদ ২৮০ সংঘ বিত্ত আয়োগৰ ব্যৱস্থা কৰে।"
+    "as": "অনুচ্ছেদ 280 সংঘ বিত্ত আয়োগৰ ব্যৱস্থা কৰে।"
    }
   },
   {
@@ -14592,7 +14592,7 @@ module.exports = {
    "id": "panchayati-raj-076",
    "q": {
     "en": "The 73rd Amendment does not apply to which of the following States?",
-    "as": "৭৩ সংখ্যক সংশোধনী তলৰ কোন ৰাজ্যত প্ৰযোজ্য নহয়?"
+    "as": "73 সংখ্যক সংশোধনী তলৰ কোন ৰাজ্যত প্ৰযোজ্য নহয়?"
    },
    "options": [
     {
@@ -14735,14 +14735,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "After the 73rd Amendment, Panchayati Raj institutions are constitutional bodies.",
-    "as": "৭৩ সংখ্যক সংশোধনীৰ পিছত পঞ্চায়তী ৰাজ প্ৰতিষ্ঠান সাংবিধানিক সংস্থা।"
+    "as": "73 সংখ্যক সংশোধনীৰ পিছত পঞ্চায়তী ৰাজ প্ৰতিষ্ঠান সাংবিধানিক সংস্থা।"
    }
   },
   {
    "id": "panchayati-raj-081",
    "q": {
     "en": "Before the 73rd Amendment, Panchayati Raj institutions were —",
-    "as": "৭৩ সংখ্যক সংশোধনীৰ আগতে পঞ্চায়তী ৰাজ প্ৰতিষ্ঠানবোৰ আছিল —"
+    "as": "73 সংখ্যক সংশোধনীৰ আগতে পঞ্চায়তী ৰাজ প্ৰতিষ্ঠানবোৰ আছিল —"
    },
    "options": [
     {
@@ -14765,7 +14765,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Before 1992, they were statutory bodies.",
-    "as": "১৯৯২ চনৰ আগতে ইবোৰ বিধিবদ্ধ সংস্থা আছিল।"
+    "as": "1992 চনৰ আগতে ইবোৰ বিধিবদ্ধ সংস্থা আছিল।"
    }
   },
   {
@@ -14802,7 +14802,7 @@ module.exports = {
    "id": "panchayati-raj-083",
    "q": {
     "en": "The 73rd Amendment provides for reservation for women of not less than —",
-    "as": "৭৩ সংখ্যক সংশোধনীয়ে মহিলাৰ বাবে কিমানৰ কম নহয় সংৰক্ষণৰ ব্যৱস্থা কৰে?"
+    "as": "73 সংখ্যক সংশোধনীয়ে মহিলাৰ বাবে কিমানৰ কম নহয় সংৰক্ষণৰ ব্যৱস্থা কৰে?"
    },
    "options": [
     {
@@ -14897,7 +14897,7 @@ module.exports = {
    "options": [
     {
      "en": "Article 243",
-     "as": "অনুচ্ছেদ ২৪৩"
+     "as": "অনুচ্ছেদ 243"
     },
     {
      "en": "Article 243A",
@@ -14915,7 +14915,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Article 243 defines Panchayat, Gram Sabha, district and intermediate levels.",
-    "as": "অনুচ্ছেদ ২৪৩ পঞ্চায়ত, গাঁও সভা, জিলা আৰু মধ্যৱৰ্তী স্তৰ সংজ্ঞায়িত কৰে।"
+    "as": "অনুচ্ছেদ 243 পঞ্চায়ত, গাঁও সভা, জিলা আৰু মধ্যৱৰ্তী স্তৰ সংজ্ঞায়িত কৰে।"
    }
   },
   {
@@ -15042,7 +15042,7 @@ module.exports = {
    "id": "panchayati-raj-091",
    "q": {
     "en": "The 73rd Amendment provides for a three-tier system, but a State with a population below 20 lakh may not have the —",
-    "as": "৭৩ সংখ্যক সংশোধনীয়ে তিনি স্তৰীয় ব্যৱস্থা প্ৰদান কৰে, কিন্তু ২০ লাখৰ তলৰ জনসংখ্যাৰ ৰাজ্যত নাথাকিব পাৰে —"
+    "as": "73 সংখ্যক সংশোধনীয়ে তিনি স্তৰীয় ব্যৱস্থা প্ৰদান কৰে, কিন্তু 20 লাখৰ তলৰ জনসংখ্যাৰ ৰাজ্যত নাথাকিব পাৰে —"
    },
    "options": [
     {
@@ -15065,7 +15065,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "A State with a population below 20 lakh may not constitute the intermediate tier.",
-    "as": "২০ লাখৰ তলৰ জনসংখ্যাৰ ৰাজ্যই মধ্যৱৰ্তী স্তৰ গঠন নকৰিব পাৰে।"
+    "as": "20 লাখৰ তলৰ জনসংখ্যাৰ ৰাজ্যই মধ্যৱৰ্তী স্তৰ গঠন নকৰিব পাৰে।"
    }
   },
   {
@@ -15162,67 +15162,67 @@ module.exports = {
    "id": "panchayati-raj-095",
    "q": {
     "en": "The 73rd Amendment came into force on —",
-    "as": "৭৩ সংখ্যক সংশোধনী কেতিয়া কাৰ্যকৰী হৈছিল?"
+    "as": "73 সংখ্যক সংশোধনী কেতিয়া কাৰ্যকৰী হৈছিল?"
    },
    "options": [
     {
      "en": "1 June 1992",
-     "as": "১ জুন ১৯৯২"
+     "as": "1 জুন 1992"
     },
     {
      "en": "24 April 1993",
-     "as": "২৪ এপ্ৰিল ১৯৯৩"
+     "as": "24 এপ্ৰিল 1993"
     },
     {
      "en": "2 October 1992",
-     "as": "২ অক্টোবৰ ১৯৯২"
+     "as": "2 অক্টোবৰ 1992"
     },
     {
      "en": "26 January 1993",
-     "as": "২৬ জানুৱাৰী ১৯৯৩"
+     "as": "26 জানুৱাৰী 1993"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "It came into force on 24 April 1993.",
-    "as": "ই ২৪ এপ্ৰিল ১৯৯৩ চনত কাৰ্যকৰী হৈছিল।"
+    "as": "ই 24 এপ্ৰিল 1993 চনত কাৰ্যকৰী হৈছিল।"
    }
   },
   {
    "id": "panchayati-raj-096",
    "q": {
     "en": "The 74th Amendment came into force in —",
-    "as": "৭৪ সংখ্যক সংশোধনী কেতিয়া কাৰ্যকৰী হৈছিল?"
+    "as": "74 সংখ্যক সংশোধনী কেতিয়া কাৰ্যকৰী হৈছিল?"
    },
    "options": [
     {
      "en": "1992",
-     "as": "১৯৯২"
+     "as": "1992"
     },
     {
      "en": "1994",
-     "as": "১৯৯৪"
+     "as": "1994"
     },
     {
      "en": "1993",
-     "as": "১৯৯৩"
+     "as": "1993"
     },
     {
      "en": "1991",
-     "as": "১৯৯১"
+     "as": "1991"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The 74th Amendment came into force in 1993.",
-    "as": "৭৪ সংখ্যক সংশোধনী ১৯৯৩ চনত কাৰ্যকৰী হৈছিল।"
+    "as": "74 সংখ্যক সংশোধনী 1993 চনত কাৰ্যকৰী হৈছিল।"
    }
   },
   {
    "id": "panchayati-raj-097",
    "q": {
     "en": "The 74th Amendment added which Part to the Constitution?",
-    "as": "৭৪ সংখ্যক সংশোধনীয়ে সংবিধানত কোন অংশ যোগ কৰিছিল?"
+    "as": "74 সংখ্যক সংশোধনীয়ে সংবিধানত কোন অংশ যোগ কৰিছিল?"
    },
    "options": [
     {
@@ -15245,7 +15245,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "The 74th Amendment added Part IXA on Municipalities.",
-    "as": "৭৪ সংখ্যক সংশোধনীয়ে পৌৰসভাৰ ওপৰত নৱম A অংশ যোগ কৰিছিল।"
+    "as": "74 সংখ্যক সংশোধনীয়ে পৌৰসভাৰ ওপৰত নৱম A অংশ যোগ কৰিছিল।"
    }
   },
   {
@@ -15275,7 +15275,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Urban planning is one of the 18 subjects in the Twelfth Schedule.",
-    "as": "নগৰ পৰিকল্পনা দ্বাদশ অনুসূচীৰ ১৮ টা বিষয়ৰ এটা।"
+    "as": "নগৰ পৰিকল্পনা দ্বাদশ অনুসূচীৰ 18 টা বিষয়ৰ এটা।"
    }
   },
   {
@@ -15372,7 +15372,7 @@ module.exports = {
    "id": "panchayati-raj-102",
    "q": {
     "en": "The 73rd Amendment was passed during the tenure of which Prime Minister?",
-    "as": "৭৩ সংখ্যক সংশোধনী কোন প্ৰধানমন্ত্ৰীৰ কাৰ্যকালত গৃহীত হৈছিল?"
+    "as": "73 সংখ্যক সংশোধনী কোন প্ৰধানমন্ত্ৰীৰ কাৰ্যকালত গৃহীত হৈছিল?"
    },
    "options": [
     {
@@ -15395,7 +15395,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "The 73rd Amendment was passed in 1992 under P. V. Narasimha Rao.",
-    "as": "৭৩ সংখ্যক সংশোধনী ১৯৯২ চনত পি ভি নৰসিংহ ৰাওৰ অধীনত গৃহীত হৈছিল।"
+    "as": "73 সংখ্যক সংশোধনী 1992 চনত পি ভি নৰসিংহ ৰাওৰ অধীনত গৃহীত হৈছিল।"
    }
   },
   {
@@ -15411,7 +15411,7 @@ module.exports = {
     },
     {
      "en": "Article 243",
-     "as": "অনুচ্ছেদ ২৪৩"
+     "as": "অনুচ্ছেদ 243"
     },
     {
      "en": "Article 243B",
@@ -15492,7 +15492,7 @@ module.exports = {
    "id": "panchayati-raj-106",
    "q": {
     "en": "The 73rd Amendment made Panchayats responsible for preparing plans for —",
-    "as": "৭৩ সংখ্যক সংশোধনীয়ে পঞ্চায়তক কাৰ বাবে পৰিকল্পনা প্ৰস্তুত কৰাৰ দায়িত্ব দিছিল?"
+    "as": "73 সংখ্যক সংশোধনীয়ে পঞ্চায়তক কাৰ বাবে পৰিকল্পনা প্ৰস্তুত কৰাৰ দায়িত্ব দিছিল?"
    },
    "options": [
     {
@@ -15522,7 +15522,7 @@ module.exports = {
    "id": "panchayati-raj-107",
    "q": {
     "en": "The 73rd Amendment provides for reservation of seats for SCs and STs in proportion to their —",
-    "as": "৭৩ সংখ্যক সংশোধনীয়ে SC আৰু ST ৰ বাবে কাৰ অনুপাতত আসন সংৰক্ষণৰ ব্যৱস্থা কৰে?"
+    "as": "73 সংখ্যক সংশোধনীয়ে SC আৰু ST ৰ বাবে কাৰ অনুপাতত আসন সংৰক্ষণৰ ব্যৱস্থা কৰে?"
    },
    "options": [
     {
@@ -15587,25 +15587,25 @@ module.exports = {
    "options": [
     {
      "en": "33 percent",
-     "as": "৩৩ শতাংশ"
+     "as": "33 শতাংশ"
     },
     {
      "en": "25 percent",
-     "as": "২৫ শতাংশ"
+     "as": "25 শতাংশ"
     },
     {
      "en": "50 percent",
-     "as": "৫০ শতাংশ"
+     "as": "50 শতাংশ"
     },
     {
      "en": "40 percent",
-     "as": "৪০ শতাংশ"
+     "as": "40 শতাংশ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Some States like Bihar have raised it to 50 percent.",
-    "as": "বিহাৰৰ দৰে কিছুমান ৰাজ্যই ইয়াক ৫০ শতাংশলৈ বঢ়াইছে।"
+    "as": "বিহাৰৰ দৰে কিছুমান ৰাজ্যই ইয়াক 50 শতাংশলৈ বঢ়াইছে।"
    }
   },
   {
@@ -15767,19 +15767,19 @@ module.exports = {
    "options": [
     {
      "en": "3 years",
-     "as": "৩ বছৰ"
+     "as": "3 বছৰ"
     },
     {
      "en": "4 years",
-     "as": "৪ বছৰ"
+     "as": "4 বছৰ"
     },
     {
      "en": "5 years",
-     "as": "৫ বছৰ"
+     "as": "5 বছৰ"
     },
     {
      "en": "6 years",
-     "as": "৬ বছৰ"
+     "as": "6 বছৰ"
     }
    ],
    "correct": 2,
@@ -15827,25 +15827,25 @@ module.exports = {
    "options": [
     {
      "en": "1992",
-     "as": "১৯৯২"
+     "as": "1992"
     },
     {
      "en": "1993",
-     "as": "১৯৯৩"
+     "as": "1993"
     },
     {
      "en": "1959",
-     "as": "১৯৫৯"
+     "as": "1959"
     },
     {
      "en": "1994",
-     "as": "১৯৯৪"
+     "as": "1994"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Assam Panchayat Act came into force in 1994.",
-    "as": "অসম পঞ্চায়ত আইন ১৯৯৪ চনত কাৰ্যকৰী হৈছিল।"
+    "as": "অসম পঞ্চায়ত আইন 1994 চনত কাৰ্যকৰী হৈছিল।"
    }
   },
   {
@@ -15972,7 +15972,7 @@ module.exports = {
    "id": "panchayati-raj-122",
    "q": {
     "en": "The 73rd Amendment is a milestone because it —",
-    "as": "৭৩ সংখ্যক সংশোধনী এক মাইলৰ খুঁটি কাৰণ ই —"
+    "as": "73 সংখ্যক সংশোধনী এক মাইলৰ খুঁটি কাৰণ ই —"
    },
    "options": [
     {
@@ -16205,7 +16205,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Rural housing is one of the 29 subjects in the Eleventh Schedule.",
-    "as": "গ্ৰামীণ আবাসন একাদশ অনুসূচীৰ ২৯ টা বিষয়ৰ এটা।"
+    "as": "গ্ৰামীণ আবাসন একাদশ অনুসূচীৰ 29 টা বিষয়ৰ এটা।"
    }
   },
   {
@@ -16235,7 +16235,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Drinking water is one of the 29 subjects in the Eleventh Schedule.",
-    "as": "খোৱাপানী একাদশ অনুসূচীৰ ২৯ টা বিষয়ৰ এটা।"
+    "as": "খোৱাপানী একাদশ অনুসূচীৰ 29 টা বিষয়ৰ এটা।"
    }
   },
   {
@@ -16265,7 +16265,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Poverty alleviation is one of the 29 subjects in the Eleventh Schedule.",
-    "as": "দৰিদ্ৰতা নিৰ্মূল একাদশ অনুসূচীৰ ২৯ টা বিষয়ৰ এটা।"
+    "as": "দৰিদ্ৰতা নিৰ্মূল একাদশ অনুসূচীৰ 29 টা বিষয়ৰ এটা।"
    }
   },
   {
@@ -16295,7 +16295,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Primary education is one of the 29 subjects in the Eleventh Schedule.",
-    "as": "প্ৰাথমিক শিক্ষা একাদশ অনুসূচীৰ ২৯ টা বিষয়ৰ এটা।"
+    "as": "প্ৰাথমিক শিক্ষা একাদশ অনুসূচীৰ 29 টা বিষয়ৰ এটা।"
    }
   },
   {
@@ -16325,7 +16325,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Public health is one of the 29 subjects in the Eleventh Schedule.",
-    "as": "ৰাজহুৱা স্বাস্থ্য একাদশ অনুসূচীৰ ২৯ টা বিষয়ৰ এটা।"
+    "as": "ৰাজহুৱা স্বাস্থ্য একাদশ অনুসূচীৰ 29 টা বিষয়ৰ এটা।"
    }
   },
   {
@@ -16355,14 +16355,14 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Minor irrigation is one of the 29 subjects in the Eleventh Schedule.",
-    "as": "লঘু জলসিঞ্চন একাদশ অনুসূচীৰ ২৯ টা বিষয়ৰ এটা।"
+    "as": "লঘু জলসিঞ্চন একাদশ অনুসূচীৰ 29 টা বিষয়ৰ এটা।"
    }
   },
   {
    "id": "panchayati-raj-135",
    "q": {
     "en": "The 73rd Amendment mandates regular elections to Panchayats because —",
-    "as": "৭৩ সংখ্যক সংশোধনীয়ে পঞ্চায়তলৈ নিয়মীয়া নিৰ্বাচন বাধ্যতামূলক কৰিছে কাৰণ —"
+    "as": "73 সংখ্যক সংশোধনীয়ে পঞ্চায়তলৈ নিয়মীয়া নিৰ্বাচন বাধ্যতামূলক কৰিছে কাৰণ —"
    },
    "options": [
     {
@@ -16392,7 +16392,7 @@ module.exports = {
    "id": "panchayati-raj-136",
    "q": {
     "en": "The 73rd Amendment was a result of the recommendations of several committees, culminating in the —",
-    "as": "৭৩ সংখ্যক সংশোধনী কেইবাখনো সমিতিৰ পৰামৰ্শৰ ফল, যাৰ চূড়ান্ত পৰিণতি আছিল —"
+    "as": "73 সংখ্যক সংশোধনী কেইবাখনো সমিতিৰ পৰামৰ্শৰ ফল, যাৰ চূড়ান্ত পৰিণতি আছিল —"
    },
    "options": [
     {
@@ -16415,7 +16415,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "The L. M. Singhvi Committee's recommendations led to the 73rd Amendment.",
-    "as": "এল এম সিংভি সমিতিৰ পৰামৰ্শই ৭৩ সংখ্যক সংশোধনীলৈ লৈ গৈছিল।"
+    "as": "এল এম সিংভি সমিতিৰ পৰামৰ্শই 73 সংখ্যক সংশোধনীলৈ লৈ গৈছিল।"
    }
   },
   {
@@ -16662,7 +16662,7 @@ module.exports = {
    "id": "panchayati-raj-145",
    "q": {
     "en": "The 73rd Amendment ensures that elections to Panchayats are held —",
-    "as": "৭৩ সংখ্যক সংশোধনীয়ে পঞ্চায়তলৈ নিৰ্বাচন কেতিয়া অনুষ্ঠিত হোৱা নিশ্চিত কৰে?"
+    "as": "73 সংখ্যক সংশোধনীয়ে পঞ্চায়তলৈ নিৰ্বাচন কেতিয়া অনুষ্ঠিত হোৱা নিশ্চিত কৰে?"
    },
    "options": [
     {
@@ -16709,7 +16709,7 @@ module.exports = {
     },
     {
      "en": "Article 280",
-     "as": "অনুচ্ছেদ ২৮০"
+     "as": "অনুচ্ছেদ 280"
     }
    ],
    "correct": 2,
@@ -16765,7 +16765,7 @@ module.exports = {
     },
     {
      "en": "Article 280",
-     "as": "অনুচ্ছেদ ২৮০"
+     "as": "অনুচ্ছেদ 280"
     },
     {
      "en": "Article 243I",
@@ -16787,25 +16787,25 @@ module.exports = {
    "options": [
     {
      "en": "72nd and 73rd",
-     "as": "৭২ আৰু ৭৩"
+     "as": "72 আৰু 73"
     },
     {
      "en": "73rd and 74th",
-     "as": "৭৩ আৰু ৭৪"
+     "as": "73 আৰু 74"
     },
     {
      "en": "74th and 75th",
-     "as": "৭৪ আৰু ৭৫"
+     "as": "74 আৰু 75"
     },
     {
      "en": "71st and 72nd",
-     "as": "৭১ আৰু ৭২"
+     "as": "71 আৰু 72"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The 73rd added the Eleventh and the 74th added the Twelfth Schedule.",
-    "as": "৭৩ য়ে একাদশ আৰু ৭৪ য়ে দ্বাদশ অনুসূচী যোগ কৰিছিল।"
+    "as": "73 য়ে একাদশ আৰু 74 য়ে দ্বাদশ অনুসূচী যোগ কৰিছিল।"
    }
   },
   {
@@ -16835,7 +16835,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Article 243M exempts Nagaland, Meghalaya, Mizoram and the Scheduled and tribal areas from the Panchayat provisions.",
-    "as": "অনুচ্ছেদ ২৪৩M-এ নাগালেণ্ড, মেঘালয়, মিজোৰাম আৰু অনুসূচিত তথা জনজাতীয় অঞ্চলক পঞ্চায়ত বিধানৰ পৰা ৰেহাই দিছে।"
+    "as": "অনুচ্ছেদ 243M-এ নাগালেণ্ড, মেঘালয়, মিজোৰাম আৰু অনুসূচিত তথা জনজাতীয় অঞ্চলক পঞ্চায়ত বিধানৰ পৰা ৰেহাই দিছে।"
    }
   },
   {
@@ -16872,7 +16872,7 @@ module.exports = {
    "id": "panchayati-raj-152",
    "q": {
     "en": "The main reason for the 73rd Amendment was that Panchayati Raj institutions were —",
-    "as": "৭৩ সংখ্যক সংশোধনীৰ মূল কাৰণ আছিল যে পঞ্চায়তী ৰাজ প্ৰতিষ্ঠানবোৰ —"
+    "as": "73 সংখ্যক সংশোধনীৰ মূল কাৰণ আছিল যে পঞ্চায়তী ৰাজ প্ৰতিষ্ঠানবোৰ —"
    },
    "options": [
     {
@@ -16902,7 +16902,7 @@ module.exports = {
    "id": "panchayati-raj-153",
    "q": {
     "en": "The 73rd Amendment provides for a uniform —",
-    "as": "৭৩ সংখ্যক সংশোধনীয়ে এক সমান কাৰ ব্যৱস্থা কৰে?"
+    "as": "73 সংখ্যক সংশোধনীয়ে এক সমান কাৰ ব্যৱস্থা কৰে?"
    },
    "options": [
     {
@@ -17027,7 +17027,7 @@ module.exports = {
    "options": [
     {
      "en": "Article 243",
-     "as": "অনুচ্ছেদ ২৪৩"
+     "as": "অনুচ্ছেদ 243"
     },
     {
      "en": "Article 243B",
@@ -17052,7 +17052,7 @@ module.exports = {
    "id": "panchayati-raj-158",
    "q": {
     "en": "The 73rd Amendment is contained in which Part of the Constitution?",
-    "as": "৭৩ সংখ্যক সংশোধনী সংবিধানৰ কোন অংশত আছে?"
+    "as": "73 সংখ্যক সংশোধনী সংবিধানৰ কোন অংশত আছে?"
    },
    "options": [
     {
@@ -17075,14 +17075,14 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "It is in Part IX (Articles 243 to 243O).",
-    "as": "ই নৱম অংশত (অনুচ্ছেদ ২৪৩ ৰ পৰা 243O) আছে।"
+    "as": "ই নৱম অংশত (অনুচ্ছেদ 243 ৰ পৰা 243O) আছে।"
    }
   },
   {
    "id": "panchayati-raj-159",
    "q": {
     "en": "The 74th Amendment is contained in which Part of the Constitution?",
-    "as": "৭৪ সংখ্যক সংশোধনী সংবিধানৰ কোন অংশত আছে?"
+    "as": "74 সংখ্যক সংশোধনী সংবিধানৰ কোন অংশত আছে?"
    },
    "options": [
     {
@@ -17292,7 +17292,7 @@ module.exports = {
    "id": "panchayati-raj-166",
    "q": {
     "en": "The 73rd Amendment Act is also known as the —",
-    "as": "৭৩ সংখ্যক সংশোধনী আইনক কি বুলিও জনা যায়?"
+    "as": "73 সংখ্যক সংশোধনী আইনক কি বুলিও জনা যায়?"
    },
    "options": [
     {
@@ -17315,14 +17315,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "The 73rd Amendment Act is known as the Panchayati Raj Act.",
-    "as": "৭৩ সংখ্যক সংশোধনী আইনক পঞ্চায়তী ৰাজ আইন বুলি জনা যায়।"
+    "as": "73 সংখ্যক সংশোধনী আইনক পঞ্চায়তী ৰাজ আইন বুলি জনা যায়।"
    }
   },
   {
    "id": "panchayati-raj-167",
    "q": {
     "en": "The 74th Amendment Act is also known as the —",
-    "as": "৭৪ সংখ্যক সংশোধনী আইনক কি বুলিও জনা যায়?"
+    "as": "74 সংখ্যক সংশোধনী আইনক কি বুলিও জনা যায়?"
    },
    "options": [
     {
@@ -17345,7 +17345,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "The 74th Amendment Act is known as the Municipalities Act.",
-    "as": "৭৪ সংখ্যক সংশোধনী আইনক পৌৰসভা আইন বুলি জনা যায়।"
+    "as": "74 সংখ্যক সংশোধনী আইনক পৌৰসভা আইন বুলি জনা যায়।"
    }
   },
   {
@@ -17382,7 +17382,7 @@ module.exports = {
    "id": "panchayati-raj-169",
    "q": {
     "en": "The 73rd Amendment made the Panchayati Raj system —",
-    "as": "৭৩ সংখ্যক সংশোধনীয়ে পঞ্চায়তী ৰাজ ব্যৱস্থাক কি কৰিছিল?"
+    "as": "73 সংখ্যক সংশোধনীয়ে পঞ্চায়তী ৰাজ ব্যৱস্থাক কি কৰিছিল?"
    },
    "options": [
     {
@@ -17532,7 +17532,7 @@ module.exports = {
    "id": "panchayati-raj-174",
    "q": {
     "en": "The 73rd Amendment provides that the Panchayat shall prepare a plan for —",
-    "as": "৭৩ সংখ্যক সংশোধনীয়ে কয় যে পঞ্চায়তে কাৰ বাবে পৰিকল্পনা প্ৰস্তুত কৰিব?"
+    "as": "73 সংখ্যক সংশোধনীয়ে কয় যে পঞ্চায়তে কাৰ বাবে পৰিকল্পনা প্ৰস্তুত কৰিব?"
    },
    "options": [
     {
@@ -17622,7 +17622,7 @@ module.exports = {
    "id": "panchayati-raj-177",
    "q": {
     "en": "The 73rd Amendment ensures that a Panchayat is not superseded without —",
-    "as": "৭৩ সংখ্যক সংশোধনীয়ে নিশ্চিত কৰে যে পঞ্চায়ত কাক অবিহনে ভংগ কৰা নহয়?"
+    "as": "73 সংখ্যক সংশোধনীয়ে নিশ্চিত কৰে যে পঞ্চায়ত কাক অবিহনে ভংগ কৰা নহয়?"
    },
    "options": [
     {
@@ -17742,7 +17742,7 @@ module.exports = {
    "id": "panchayati-raj-181",
    "q": {
     "en": "The 73rd Amendment applies to which of the following?",
-    "as": "৭৩ সংখ্যক সংশোধনী তলৰ কোনটোত প্ৰযোজ্য?"
+    "as": "73 সংখ্যক সংশোধনী তলৰ কোনটোত প্ৰযোজ্য?"
    },
    "options": [
     {
@@ -17765,14 +17765,14 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "The 73rd Amendment applies to rural areas.",
-    "as": "৭৩ সংখ্যক সংশোধনী গ্ৰামীণ অঞ্চলত প্ৰযোজ্য।"
+    "as": "73 সংখ্যক সংশোধনী গ্ৰামীণ অঞ্চলত প্ৰযোজ্য।"
    }
   },
   {
    "id": "panchayati-raj-182",
    "q": {
     "en": "The 74th Amendment applies to which of the following?",
-    "as": "৭৪ সংখ্যক সংশোধনী তলৰ কোনটোত প্ৰযোজ্য?"
+    "as": "74 সংখ্যক সংশোধনী তলৰ কোনটোত প্ৰযোজ্য?"
    },
    "options": [
     {
@@ -17795,7 +17795,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "The 74th Amendment applies to urban areas.",
-    "as": "৭৪ সংখ্যক সংশোধনী চহৰীয়া অঞ্চলত প্ৰযোজ্য।"
+    "as": "74 সংখ্যক সংশোধনী চহৰীয়া অঞ্চলত প্ৰযোজ্য।"
    }
   },
   {
@@ -18012,7 +18012,7 @@ module.exports = {
    "id": "panchayati-raj-190",
    "q": {
     "en": "The 73rd Amendment was a landmark because it —",
-    "as": "৭৩ সংখ্যক সংশোধনী এক মাইলৰ খুঁটি কাৰণ ই —"
+    "as": "73 সংখ্যক সংশোধনী এক মাইলৰ খুঁটি কাৰণ ই —"
    },
    "options": [
     {
@@ -18047,32 +18047,32 @@ module.exports = {
    "options": [
     {
      "en": "20 lakh",
-     "as": "২০ লাখ"
+     "as": "20 লাখ"
     },
     {
      "en": "50 lakh",
-     "as": "৫০ লাখ"
+     "as": "50 লাখ"
     },
     {
      "en": "10 lakh",
-     "as": "১০ লাখ"
+     "as": "10 লাখ"
     },
     {
      "en": "1 crore",
-     "as": "১ কোটি"
+     "as": "1 কোটি"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "A State with a population below 20 lakh may have a two-tier system.",
-    "as": "২০ লাখৰ তলৰ জনসংখ্যাৰ ৰাজ্যত দুই স্তৰীয় ব্যৱস্থা থাকিব পাৰে।"
+    "as": "20 লাখৰ তলৰ জনসংখ্যাৰ ৰাজ্যত দুই স্তৰীয় ব্যৱস্থা থাকিব পাৰে।"
    }
   },
   {
    "id": "panchayati-raj-192",
    "q": {
     "en": "The 73rd Amendment provides that the Panchayat elections shall be conducted under the superintendence of the —",
-    "as": "৭৩ সংখ্যক সংশোধনীয়ে কয় যে পঞ্চায়ত নিৰ্বাচন কাৰ তদাৰকীত অনুষ্ঠিত হ'ব?"
+    "as": "73 সংখ্যক সংশোধনীয়ে কয় যে পঞ্চায়ত নিৰ্বাচন কাৰ তদাৰকীত অনুষ্ঠিত হ'ব?"
    },
    "options": [
     {
@@ -18125,19 +18125,19 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "It is part of the Constitution after the 73rd Amendment.",
-    "as": "৭৩ সংখ্যক সংশোধনীৰ পিছত ই সংবিধানৰ অংশ।"
+    "as": "73 সংখ্যক সংশোধনীৰ পিছত ই সংবিধানৰ অংশ।"
    }
   },
   {
    "id": "panchayati-raj-194",
    "q": {
     "en": "The 73rd Amendment came into force during the tenure of which President?",
-    "as": "৭৩ সংখ্যক সংশোধনী কোন ৰাষ্ট্ৰপতিৰ কাৰ্যকালত কাৰ্যকৰী হৈছিল?"
+    "as": "73 সংখ্যক সংশোধনী কোন ৰাষ্ট্ৰপতিৰ কাৰ্যকালত কাৰ্যকৰী হৈছিল?"
    },
    "options": [
     {
      "en": "Dr. Rajendra Prasad",
-     "as": "ড০ ৰাজেন্দ্ৰ প্ৰসাদ"
+     "as": "ড0 ৰাজেন্দ্ৰ প্ৰসাদ"
     },
     {
      "en": "R. Venkataraman",
@@ -18145,7 +18145,7 @@ module.exports = {
     },
     {
      "en": "Dr. Shankar Dayal Sharma",
-     "as": "ড০ শংকৰ দয়াল শৰ্মা"
+     "as": "ড0 শংকৰ দয়াল শৰ্মা"
     },
     {
      "en": "K. R. Narayanan",
@@ -18155,7 +18155,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The 73rd Amendment came into force in 1993 under President Dr. Shankar Dayal Sharma.",
-    "as": "৭৩ সংখ্যক সংশোধনী ১৯৯৩ চনত ৰাষ্ট্ৰপতি ড০ শংকৰ দয়াল শৰ্মাৰ অধীনত কাৰ্যকৰী হৈছিল।"
+    "as": "73 সংখ্যক সংশোধনী 1993 চনত ৰাষ্ট্ৰপতি ড0 শংকৰ দয়াল শৰ্মাৰ অধীনত কাৰ্যকৰী হৈছিল।"
    }
   }
  ]

@@ -224,7 +224,7 @@ for C1, C2, C3, P in [(24000, 36000, 48000, 182000), (36000, 54000, 72000, 23400
     B = C3 * 12
     v = Fraction(P * A, A + B)
     put(f"A invests Rs {C1} for the first 6 months and Rs {C2} for the next 6 months. B invests Rs {C3} for the whole year. If the profit is Rs {P}, find A's share.",
-        f"A য়ে প্ৰথম ৬ মাহৰ বাবে {C1} টকা আৰু পৰৱৰ্তী ৬ মাহৰ বাবে {C2} টকা বিনিয়োগ কৰে। B য়ে গোটেই বছৰ {C3} টকা বিনিয়োগ কৰে। লাভ {P} টকা হ'লে A ৰ অংশ নিৰ্ণয় কৰা।",
+        f"A য়ে প্ৰথম 6 মাহৰ বাবে {C1} টকা আৰু পৰৱৰ্তী 6 মাহৰ বাবে {C2} টকা বিনিয়োগ কৰে। B য়ে গোটেই বছৰ {C3} টকা বিনিয়োগ কৰে। লাভ {P} টকা হ'লে A ৰ অংশ নিৰ্ণয় কৰা।",
         v, ("part_capital_change", [C1, C2, C3, P]),
         f"A's capital-months = {A}; B's = {B}; A's share = Rs {num_str(v)}.",
         f"A ৰ মূলধন-মাহ = {A}; B ৰ = {B}; A ৰ অংশ = {num_str(v)} টকা।", money=True)

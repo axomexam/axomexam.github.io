@@ -7,7 +7,7 @@ import nv_geom as G
 import nv_shapes as S
 from nv_bank import append_nv
 
-AS = "০১২৩৪৫৬৭৮৯"
+AS = "0123456789"
 def A(n):
     return str(n).translate(str.maketrans("0123456789", AS))
 
@@ -39,7 +39,7 @@ for si, (base, name, as_name) in enumerate(SHAPES):
             f"{as_name} ৰ শৃংখলাটো চাওক। পৰৱৰ্তী চিত্ৰটো কোনটো?",
             S.row(seq), fig_opts(ans, wrongs),
             "Each figure turns 45 degrees clockwise, so the fifth figure is the fourth turned once more.",
-            "প্ৰতিটো চিত্ৰ ৪৫ ডিগ্ৰী ঘড়ীৰ দিশে ঘূৰে, সেয়ে পঞ্চম চিত্ৰটো চতুৰ্থটোৰ পৰা আৰু এপদ আগবঢ়োৱা ৰূপ।")
+            "প্ৰতিটো চিত্ৰ 45 ডিগ্ৰী ঘড়ীৰ দিশে ঘূৰে, সেয়ে পঞ্চম চিত্ৰটো চতুৰ্থটোৰ পৰা আৰু এপদ আগবঢ়োৱা ৰূপ।")
 
 # ---------------- analogy ----------------
 for si, (base, name, as_name) in enumerate(SHAPES):
@@ -49,11 +49,11 @@ for si, (base, name, as_name) in enumerate(SHAPES):
     ans = S.rotate(c, 90)
     wrongs = [S.rotate(c, -90), S.mirror(c), S.rotate(a, 90)]
     add(f"In the analogy, the second {name} is the first turned 90 degrees. Which figure completes the pair?",
-        f"সাদৃশ্যত দ্বিতীয় {as_name} প্ৰথমটোক ৯০ ডিগ্ৰী ঘূৰাই পোৱা ৰূপ। যোৰটো সম্পূৰ্ণ কৰা চিত্ৰ কোনটো?",
+        f"সাদৃশ্যত দ্বিতীয় {as_name} প্ৰথমটোক 90 ডিগ্ৰী ঘূৰাই পোৱা ৰূপ। যোৰটো সম্পূৰ্ণ কৰা চিত্ৰ কোনটো?",
         S.row([a, b, c], sep="&#8759;"),
         fig_opts(ans, wrongs),
         "The rule is a quarter turn clockwise, so the fourth figure is the third turned 90 degrees.",
-        "নিয়মটো হ'ল ঘড়ীৰ দিশে চতুৰ্থাংশ ঘূৰণ, সেয়ে চতুৰ্থ চিত্ৰটো তৃতীয়টোক ৯০ ডিগ্ৰী ঘূৰাই পোৱা ৰূপ।")
+        "নিয়মটো হ'ল ঘড়ীৰ দিশে চতুৰ্থাংশ ঘূৰণ, সেয়ে চতুৰ্থ চিত্ৰটো তৃতীয়টোক 90 ডিগ্ৰী ঘূৰাই পোৱা ৰূপ।")
 
 # ---------------- odd one out by side count ----------------
 SIDES = [(S.regular(3), "triangle", "ত্ৰিভুজ"), (S.regular(4), "square", "বৰ্গ"),
@@ -154,7 +154,7 @@ for v in (1, 2, 3, 4, 5, 6):
         S.svg("", 1),
         [(str(opp), A(opp), "")] + [(str(x), A(x), "") for x in others[:3]],
         f"Opposite faces of a standard die add up to 7, so the answer is 7 - {v} = {opp}.",
-        f"প্ৰামাণ্য লুডুত বিপৰীত পিঠিৰ যোগফল ৭, সেয়ে ৭ - {A(v)} = {A(opp)}।")
+        f"প্ৰামাণ্য লুডুত বিপৰীত পিঠিৰ যোগফল 7, সেয়ে 7 - {A(v)} = {A(opp)}।")
 
 # ---------------- series: quarter turns ----------------
 for si, (base, name, as_name) in enumerate(SHAPES):
@@ -241,7 +241,7 @@ for i, (base, name, as_name) in enumerate(SHAPES):
 for i, (base, name, as_name) in enumerate(SHAPES):
     inner = S.poly(base) + S.dot(*CORNERS[i])
     add(f"Which option shows the given {name} rotated through 180 degrees?",
-        f"দিয়া {as_name} ক ১৮০ ডিগ্ৰী ঘূৰাই পোৱা ৰূপ কোনটো বিকল্পত আছে?",
+        f"দিয়া {as_name} ক 180 ডিগ্ৰী ঘূৰাই পোৱা ৰূপ কোনটো বিকল্পত আছে?",
         S.svg(inner, 72),
         fig_opts(S.rotate(inner, 180), [inner, S.mirror(inner), S.rotate(inner, 90)]),
         "A half turn keeps the figure the right way up but swaps top and bottom with left and right.",
@@ -315,7 +315,7 @@ for v in range(1, 7):
         die,
         [(str(opp), A(opp), "")] + [(str(x), A(x), "") for x in others[:3]],
         f"On a standard die opposite faces add to 7, so the answer is {opp}.",
-        f"প্ৰামাণ্য লুডুত বিপৰীত পিঠিৰ যোগফল ৭, সেয়ে উত্তৰ {A(opp)}।")
+        f"প্ৰামাণ্য লুডুত বিপৰীত পিঠিৰ যোগফল 7, সেয়ে উত্তৰ {A(opp)}।")
 
 
 # ---------------- final top-ups ----------------
@@ -332,7 +332,7 @@ for m, n, cell in [(4, 2, 22), (3, 4, 20)]:
 for i, (base, name, as_name) in enumerate(SHAPES[:2]):
     inner = S.poly(base) + S.dot(*CORNERS[(i + 3) % 4])
     add(f"Which option is the given {name} turned through 270 degrees?",
-        f"দিয়া {as_name} ক ২৭০ ডিগ্ৰী ঘূৰাই পোৱা ৰূপ কোনটো বিকল্পত আছে?",
+        f"দিয়া {as_name} ক 270 ডিগ্ৰী ঘূৰাই পোৱা ৰূপ কোনটো বিকল্পত আছে?",
         S.svg(inner, 72),
         fig_opts(S.rotate(inner, 270), [S.rotate(inner, 90), S.mirror(inner), inner]),
         "Three quarter turns clockwise is the same as a quarter turn anticlockwise.",

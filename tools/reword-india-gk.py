@@ -27,23 +27,23 @@ R = {
 
 "The battle of Plassey was fought in": ("Clive's victory at Plassey took place in the year","পলাশীত ক্লাইভৰ বিজয় কোন বছৰত হৈছিল",
   ["1757","1764","1857","1707"],
-  ["১৭৫৭","১৭৬৪","১৮৫৭","১৭০৭"],0,
+  ["1757","1764","1857","1707"],0,
   "The battle was fought in 1757, which is why the year is the answer. 1764 is Buxar and the others are other years.",
-  "যুদ্ধ ১৭৫৭ চনত হৈছিল, সেয়ে বছৰটো উত্তৰ। ১৭৬৪ বক্সাৰ আৰু বাকীবোৰ আন বছৰ।"),
+  "যুদ্ধ 1757 চনত হৈছিল, সেয়ে বছৰটো উত্তৰ। 1764 বক্সাৰ আৰু বাকীবোৰ আন বছৰ।"),
 
 "The Regulating Act was passed in": ("Which year saw Parliament first supervise the Company's Indian affairs?","কোন বছৰত সংসদে প্ৰথম কোম্পানীৰ ভাৰতীয় কাৰ্যৰ ওপৰত নজৰ দিছিল?",
   ["1773","1784","1793","1813"],
-  ["১৭৭৩","১৭৮৪","১৭৯৩","১৮১৩"],0,
+  ["1773","1784","1793","1813"],0,
   "The 1773 Act began parliamentary oversight, which is why that year is the answer. The others are later Acts.",
-  "১৭৭৩ ৰ আইনে সংসদীয় নজৰদাৰী আৰম্ভ কৰিছিল, সেয়ে সেই বছৰ উত্তৰ। বাকীবোৰ পিছৰ আইন।"),
+  "1773 ৰ আইনে সংসদীয় নজৰদাৰী আৰম্ভ কৰিছিল, সেয়ে সেই বছৰ উত্তৰ। বাকীবোৰ পিছৰ আইন।"),
 
-"The first railway line in India ran between": ("The 1853 railway in India linked Bombay with","১৮৫৩ চনৰ ভাৰতীয় ৰেলপথে বোম্বেক কাৰ লগত জুৰিছিল",
+"The first railway line in India ran between": ("The 1853 railway in India linked Bombay with","1853 চনৰ ভাৰতীয় ৰেলপথে বোম্বেক কাৰ লগত জুৰিছিল",
   ["Thane","Agra","Calcutta","Bangalore"],
   ["থানে","আগ্ৰা","কলিকতা","বাংগালোৰ"],0,
   "The line ran to Thane, which is why it is the answer. The others were later destinations.",
   "পথটো থানেলৈ গৈছিল, সেয়ে ই উত্তৰ। বাকীবোৰ পিছৰ গন্তব্য।"),
 
-"The Revolt of 1857 began at": ("The sepoys first rose in May 1857 at","মে ১৮৫৭ ত সৈনিকসকলে প্ৰথম বিদ্ৰোহ কৰিছিল ক'ত",
+"The Revolt of 1857 began at": ("The sepoys first rose in May 1857 at","মে 1857 ত সৈনিকসকলে প্ৰথম বিদ্ৰোহ কৰিছিল ক'ত",
   ["Meerut","Delhi","Kanpur","Jhansi"],
   ["মীৰাট","দিল্লী","কানপুৰ","ঝাঁসী"],0,
   "The first outbreak was at Meerut, which is why it is the answer. The others joined soon after.",
@@ -51,45 +51,45 @@ R = {
 
 "The Non-Cooperation Movement was launched in": ("Gandhi began the Non-Cooperation campaign in the year","গান্ধীয়ে অসহযোগ অভিযান কোন বছৰত আৰম্ভ কৰিছিল",
   ["1920","1919","1930","1942"],
-  ["১৯২০","১৯১৯","১৯৩০","১৯৪২"],0,
+  ["1920","1919","1930","1942"],0,
   "The campaign started in 1920, which is why the year is the answer. 1919 is Rowlatt and 1930 civil disobedience.",
-  "অভিযান ১৯২০ চনত আৰম্ভ হৈছিল, সেয়ে বছৰটো উত্তৰ। ১৯১৯ ৰাউলাট আৰু ১৯৩০ আইন অমান্য।"),
+  "অভিযান 1920 চনত আৰম্ভ হৈছিল, সেয়ে বছৰটো উত্তৰ। 1919 ৰাউলাট আৰু 1930 আইন অমান্য।"),
 
 "India attained independence on": ("The transfer of power to India took effect on","ভাৰতলৈ ক্ষমতা হস্তান্তৰ কাৰ্যকৰী হৈছিল কেতিয়া",
   ["15 August 1947","26 January 1950","26 November 1949","15 August 1946"],
-  ["১৫ আগষ্ট ১৯৪৭","২৬ জানুৱাৰী ১৯৫০","২৬ নৱেম্বৰ ১৯৪৯","১৫ আগষ্ট ১৯৪৬"],0,
+  ["15 আগষ্ট 1947","26 জানুৱাৰী 1950","26 নৱেম্বৰ 1949","15 আগষ্ট 1946"],0,
   "Power passed on that date, which is why it is the answer. The others are constitution dates.",
   "সেই তাৰিখে ক্ষমতা হস্তান্তৰ হৈছিল, সেয়ে ই উত্তৰ। বাকীবোৰ সংবিধানৰ তাৰিখ।"),
 
 "The Constitution of India came into force on": ("The Republic of India began on","ভাৰত গণৰাজ্য আৰম্ভ হৈছিল কেতিয়া",
   ["26 January 1950","15 August 1947","26 November 1949","9 December 1946"],
-  ["২৬ জানুৱাৰী ১৯৫০","১৫ আগষ্ট ১৯৪৭","২৬ নৱেম্বৰ ১৯৪৯","৯ ডিচেম্বৰ ১৯৪৬"],0,
+  ["26 জানুৱাৰী 1950","15 আগষ্ট 1947","26 নৱেম্বৰ 1949","9 ডিচেম্বৰ 1946"],0,
   "The Constitution took effect that day, which is why it is the answer. The others are other milestones.",
   "সংবিধান সেই দিনা কাৰ্যকৰী হৈছিল, সেয়ে ই উত্তৰ। বাকীবোৰ আন মাইলৰ খুঁটি।"),
 
 "The Constitution of India was adopted on": ("The Constituent Assembly passed the Constitution on","সংবিধান সভাই সংবিধান গৃহীত কৰিছিল কেতিয়া",
   ["26 November 1949","26 January 1950","15 August 1947","26 January 1949"],
-  ["২৬ নৱেম্বৰ ১৯৪৯","২৬ জানুৱাৰী ১৯৫০","১৫ আগষ্ট ১৯৪৭","২৬ জানুৱাৰী ১৯৪৯"],0,
+  ["26 নৱেম্বৰ 1949","26 জানুৱাৰী 1950","15 আগষ্ট 1947","26 জানুৱাৰী 1949"],0,
   "The Assembly adopted it that day, which is why it is the answer. 26 January 1950 is enforcement.",
-  "সভাই সেই দিনা গৃহীত কৰিছিল, সেয়ে ই উত্তৰ। ২৬ জানুৱাৰী ১৯৫০ কাৰ্যকৰণ।"),
+  "সভাই সেই দিনা গৃহীত কৰিছিল, সেয়ে ই উত্তৰ। 26 জানুৱাৰী 1950 কাৰ্যকৰণ।"),
 
 "Meghalaya became a full state in": ("The autonomous hill area became the state of Meghalaya in","স্বায়ত্তশাসিত পাহাৰীয়া অঞ্চল মেঘালয় ৰাজ্য হৈছিল কোন বছৰত",
   ["1972","1960","1963","1987"],
-  ["১৯৭২","১৯৬০","১৯৬৩","১৯৮৭"],0,
+  ["1972","1960","1963","1987"],0,
   "Statehood came in 1972, which is why the year is the answer. 1963 is Nagaland and 1987 Mizoram.",
-  "ৰাজ্যত্ব ১৯৭২ ত আহিছিল, সেয়ে বছৰটো উত্তৰ। ১৯৬৩ নগালেণ্ড আৰু ১৯৮৭ মিজোৰাম।"),
+  "ৰাজ্যত্ব 1972 ত আহিছিল, সেয়ে বছৰটো উত্তৰ। 1963 নগালেণ্ড আৰু 1987 মিজোৰাম।"),
 
 "The Reserve Bank of India was nationalised in": ("The central bank passed into public ownership in","কেন্দ্ৰীয় বেংক ৰাজহুৱা মালিকানালৈ গৈছিল কোন বছৰত",
   ["1949","1935","1955","1969"],
-  ["১৯৪৯","১৯৩৫","১৯৫৫","১৯৬৯"],0,
+  ["1949","1935","1955","1969"],0,
   "The takeover came in 1949, which is why the year is the answer. 1935 is its founding and 1969 the bank nationalisation.",
-  "অধিগ্ৰহণ ১৯৪৯ ত হৈছিল, সেয়ে বছৰটো উত্তৰ। ১৯৩৫ ইয়াৰ প্ৰতিষ্ঠা আৰু ১৯৬৯ বেংক ৰাষ্ট্ৰীয়কৰণ।"),
+  "অধিগ্ৰহণ 1949 ত হৈছিল, সেয়ে বছৰটো উত্তৰ। 1935 ইয়াৰ প্ৰতিষ্ঠা আৰু 1969 বেংক ৰাষ্ট্ৰীয়কৰণ।"),
 
 "The Constituent Assembly adopted the national flag on": ("The tricolour was adopted by the Assembly on","তিৰংগা সভাই গ্ৰহণ কৰিছিল কেতিয়া",
   ["22 July 1947","15 August 1947","26 January 1950","26 November 1949"],
-  ["২২ জুলাই ১৯৪৭","১৫ আগষ্ট ১৯৪৭","২৬ জানুৱাৰী ১৯৫০","২৬ নৱেম্বৰ ১৯৪৯"],0,
+  ["22 জুলাই 1947","15 আগষ্ট 1947","26 জানুৱাৰী 1950","26 নৱেম্বৰ 1949"],0,
   "The flag was adopted in July 1947, which is why the date is the answer. The others are other milestones.",
-  "পতাকা ১৯৪৭ চনৰ জুলাইত গৃহীত হৈছিল, সেয়ে তাৰিখটো উত্তৰ। বাকীবোৰ আন মাইলৰ খুঁটি।"),
+  "পতাকা 1947 চনৰ জুলাইত গৃহীত হৈছিল, সেয়ে তাৰিখটো উত্তৰ। বাকীবোৰ আন মাইলৰ খুঁটি।"),
 
 "The Finance Commission is constituted every": ("How often is the constitutional body that devolves central taxes set up?","কেন্দ্ৰীয় কৰ হস্তান্তৰ কৰা সাংবিধানিক সংস্থা কিমান বছৰৰ মূৰে মূৰে গঠিত হয়?",
   ["five years","two years","ten years","three years"],
@@ -147,9 +147,9 @@ R = {
 
 "The Election Commission of India is constituted under": ("Which article creates the body that conducts national elections?","ৰাষ্ট্ৰীয় নিৰ্বাচন চলোৱা সংস্থা কোন অনুচ্ছেদে সৃষ্টি কৰে?",
   ["Article 324","Article 280","Article 315","Article 148"],
-  ["অনুচ্ছেদ ৩২৪","অনুচ্ছেদ ২৮০","অনুচ্ছেদ ৩১৫","অনুচ্ছেদ ১৪৮"],0,
+  ["অনুচ্ছেদ 324","অনুচ্ছেদ 280","অনুচ্ছেদ 315","অনুচ্ছেদ 148"],0,
   "Article 324 creates it, which is why it is the answer. The others cover finance, services and audit.",
-  "অনুচ্ছেদ ৩২৪য়ে ইয়াক সৃষ্টি কৰে, সেয়ে ই উত্তৰ। বাকীয়ে বিত্ত, সেৱা আৰু হিচাপ পৰীক্ষা সামৰে।"),
+  "অনুচ্ছেদ 324য়ে ইয়াক সৃষ্টি কৰে, সেয়ে ই উত্তৰ। বাকীয়ে বিত্ত, সেৱা আৰু হিচাপ পৰীক্ষা সামৰে।"),
 
 "The National Human Rights Commission is a": ("The body set up by the Protection of Human Rights Act is a","মানৱ অধিকাৰ সুৰক্ষা আইনে গঠন কৰা সংস্থা এটা",
   ["statutory body","constitutional body","judicial body","private body"],
@@ -165,9 +165,9 @@ R = {
 
 "President's rule in a state is imposed under": ("Which article allows the centre to take over a state's administration?","কেন্দ্ৰই ৰাজ্যৰ প্ৰশাসন অধিগ্ৰহণ কৰিব পৰা অনুচ্ছেদ কোনটো?",
   ["Article 356","Article 360","Article 365","Article 352"],
-  ["অনুচ্ছেদ ৩৫৬","অনুচ্ছেদ ৩৬০","অনুচ্ছেদ ৩৬৫","অনুচ্ছেদ ৩৫২"],0,
+  ["অনুচ্ছেদ 356","অনুচ্ছেদ 360","অনুচ্ছেদ 365","অনুচ্ছেদ 352"],0,
   "Constitutional breakdown grounds it, which is why 356 is the answer. 352 and 360 are the other emergencies.",
-  "সাংবিধানিক ভাঙন ইয়াৰ ভিত্তি, সেয়ে ৩৫৬ উত্তৰ। ৩৫২ আৰু ৩৬০ আন জৰুৰীকাল।"),
+  "সাংবিধানিক ভাঙন ইয়াৰ ভিত্তি, সেয়ে 356 উত্তৰ। 352 আৰু 360 আন জৰুৰীকাল।"),
 
 "The minimum age to contest a panchayat election is": ("A candidate for a village panchayat must have completed","গাঁৱৰ পঞ্চায়তৰ প্ৰাৰ্থীৰ বয়স সম্পূৰ্ণ হ'ব লাগে",
   ["twenty one years","eighteen years","twenty five years","thirty years"],
@@ -175,7 +175,7 @@ R = {
   "The Constitution sets that age, which is why it is the answer. The others are wrong ages.",
   "সংবিধানে সেই বয়স নিৰ্ধাৰণ কৰে, সেয়ে ই উত্তৰ। বাকীবোৰ ভুল বয়স।"),
 
-"The National Commission for Women is a": ("The body created by the 1990 Act for women's issues is a","১৯৯০ ৰ আইনে মহিলাৰ বিষয়ত গঠন কৰা সংস্থা এটা",
+"The National Commission for Women is a": ("The body created by the 1990 Act for women's issues is a","1990 ৰ আইনে মহিলাৰ বিষয়ত গঠন কৰা সংস্থা এটা",
   ["statutory body","constitutional body","judicial body","private body"],
   ["বিধিবদ্ধ সংস্থা","সাংবিধানিক সংস্থা","বিচাৰিক সংস্থা","ব্যক্তিগত সংস্থা"],0,
   "An ordinary Act created it, which is why it is statutory. Constitutional bodies are named in the Constitution.",
@@ -189,9 +189,9 @@ R = {
 
 "The State Finance Commission is constituted under": ("Which article provides for the body that reviews panchayat finances?","পঞ্চায়ত বিত্ত পুনৰীক্ষণ কৰা সংস্থাৰ ব্যৱস্থা কোন অনুচ্ছেদে কৰে?",
   ["Article 243I","Article 280","Article 243Y","Article 324"],
-  ["অনুচ্ছেদ ২৪৩আই","অনুচ্ছেদ ২৮০","অনুচ্ছেদ ২৪৩ৱাই","অনুচ্ছেদ ৩২৪"],0,
+  ["অনুচ্ছেদ 243আই","অনুচ্ছেদ 280","অনুচ্ছেদ 243ৱাই","অনুচ্ছেদ 324"],0,
   "The panchayat finance article is 243I, which is why it is the answer. 280 is the Union body and 243Y municipalities.",
-  "পঞ্চায়ত বিত্তৰ অনুচ্ছেদ ২৪৩আই, সেয়ে ই উত্তৰ। ২৮০ সংঘৰ সংস্থা আৰু ২৪৩ৱাই নগৰপালিকা।"),
+  "পঞ্চায়ত বিত্তৰ অনুচ্ছেদ 243আই, সেয়ে ই উত্তৰ। 280 সংঘৰ সংস্থা আৰু 243ৱাই নগৰপালিকা।"),
 }
 
 files = ['ancient-part1.json','medieval-part1.json','modern-part1.json',

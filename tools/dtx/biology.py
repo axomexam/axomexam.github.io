@@ -46,9 +46,9 @@ def rows():
     # ---- Human physiology ----
     A(R("How many bones are there in the human skull?",
         "মানৱ কৰোঁটত কিমানখন হাড় থাকে?",
-        [("22", "২২"), ("29", "২৯"), ("26", "২৬"), ("12", "১২")], 0,
+        [("22", "22"), ("29", "29"), ("26", "26"), ("12", "12")], 0,
         "The human skull is made of 22 bones.",
-        "মানৱ কৰোঁট ২২ খন হাড়েৰে গঠিত।"))
+        "মানৱ কৰোঁট 22 খন হাড়েৰে গঠিত।"))
     A(R("Which part of the brain controls balance and coordination of the body?",
         "মগজুৰ কোন অংশে শৰীৰৰ ভাৰসাম্য আৰু সমন্বয় নিয়ন্ত্ৰণ কৰে?",
         [("Cerebellum", "চেৰিবেলাম"), ("Cerebrum", "চেৰিব্ৰাম"), ("Medulla", "মেডুলা"), ("Pons", "পনছ")], 0,
@@ -61,9 +61,9 @@ def rows():
         "মেডুলা অবলংগাটাই হৃদস্পন্দন আৰু শ্বাস-প্ৰশ্বাসৰ দৰে অনৈচ্ছিক ক্ৰিয়া নিয়ন্ত্ৰণ কৰে।"))
     A(R("The number of teeth in an adult human is?",
         "এজন প্ৰাপ্তবয়স্ক মানুহৰ দাঁতৰ সংখ্যা কিমান?",
-        [("32", "৩২"), ("28", "২৮"), ("30", "৩০"), ("36", "৩৬")], 0,
+        [("32", "32"), ("28", "28"), ("30", "30"), ("36", "36")], 0,
         "An adult human has 32 permanent teeth.",
-        "এজন প্ৰাপ্তবয়স্ক মানুহৰ ৩২ টা স্থায়ী দাঁত থাকে।"))
+        "এজন প্ৰাপ্তবয়স্ক মানুহৰ 32 টা স্থায়ী দাঁত থাকে।"))
     A(R("Which enzyme in the stomach digests proteins?",
         "পেটত থকা কোন এনজাইমে প্ৰ'টিন পাচন কৰে?",
         [("Pepsin", "পেপচিন"), ("Amylase", "এমাইলেজ"), ("Lipase", "লাইপেজ"), ("Trypsin", "ট্ৰিপচিন")], 0,
@@ -96,9 +96,9 @@ def rows():
         "হিম'গ্লবিনে তেজত অক্সিজেন পৰিবহন কৰে।"))
     A(R("The number of ribs in the human body is?",
         "মানৱ শৰীৰত কিমান যোৰ পাঁজৰ থাকে?",
-        [("12 pairs", "১২ যোৰ"), ("10 pairs", "১০ যোৰ"), ("14 pairs", "১৪ যোৰ"), ("11 pairs", "১১ যোৰ")], 0,
+        [("12 pairs", "12 যোৰ"), ("10 pairs", "10 যোৰ"), ("14 pairs", "14 যোৰ"), ("11 pairs", "11 যোৰ")], 0,
         "Humans have 12 pairs of ribs.",
-        "মানুহৰ ১২ যোৰ পাঁজৰ থাকে।"))
+        "মানুহৰ 12 যোৰ পাঁজৰ থাকে।"))
     A(R("Which hormone regulates blood sugar level in the human body?",
         "মানৱ শৰীৰত কোন হৰম'নে ৰক্ত-শৰ্কৰাৰ মাত্ৰা নিয়ন্ত্ৰণ কৰে?",
         [("Insulin", "ইনচুলিন"), ("Adrenaline", "এড্ৰিনেলিন"), ("Thyroxine", "থাইৰক্সিন"), ("Testosterone", "টেষ্ট'ষ্টেৰন")], 0,
@@ -160,9 +160,9 @@ def rows():
         "জিন হৈছে বংশগতিৰ মৌলিক একক।"))
     A(R("How many chromosomes are present in a normal human cell?",
         "এটা স্বাভাৱিক মানৱ কোষত কিমানটা ক্ৰ'ম'জম থাকে?",
-        [("46", "৪৬"), ("23", "২৩"), ("44", "৪৪"), ("48", "৪৮")], 0,
+        [("46", "46"), ("23", "23"), ("44", "44"), ("48", "48")], 0,
         "A normal human cell has 46 chromosomes (23 pairs).",
-        "এটা স্বাভাৱিক মানৱ কোষত ৪৬ টা (২৩ যোৰ) ক্ৰ'ম'জম থাকে।"))
+        "এটা স্বাভাৱিক মানৱ কোষত 46 টা (23 যোৰ) ক্ৰ'ম'জম থাকে।"))
     A(R("Who proposed the theory of evolution by natural selection?",
         "প্ৰাকৃতিক নিৰ্বাচনৰ দ্বাৰা বিবৰ্তনৰ তত্ত্ব কোনে দিছিল?",
         [("Charles Darwin", "চাৰ্লছ ডাৰউইন"), ("Gregor Mendel", "গ্ৰেগৰ মেণ্ডেল"), ("Lamarck", "লামাৰ্ক"), ("Hugo de Vries", "হিউগ' ডি ভ্ৰিছ")], 0,
@@ -197,9 +197,9 @@ def rows():
         "কাৰ্বন ডাইঅক্সাইড এটা প্ৰধান গ্ৰীণহাউছ গেছ।"))
     A(R("World Environment Day is observed on which date?",
         "বিশ্ব পৰিৱেশ দিৱস কোন তাৰিখে পালন কৰা হয়?",
-        [("5 June", "৫ জুন"), ("22 April", "২২ এপ্ৰিল"), ("16 September", "১৬ ছেপ্তেম্বৰ"), ("1 December", "১ ডিচেম্বৰ")], 0,
+        [("5 June", "5 জুন"), ("22 April", "22 এপ্ৰিল"), ("16 September", "16 ছেপ্তেম্বৰ"), ("1 December", "1 ডিচেম্বৰ")], 0,
         "World Environment Day is observed on 5 June every year.",
-        "প্ৰতি বছৰে ৫ জুনত বিশ্ব পৰিৱেশ দিৱস পালন কৰা হয়।"))
+        "প্ৰতি বছৰে 5 জুনত বিশ্ব পৰিৱেশ দিৱস পালন কৰা হয়।"))
     A(R("Kaziranga National Park is famous for which animal?",
         "কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যান কোন জন্তুৰ বাবে বিখ্যাত?",
         [("One-horned rhinoceros", "এশিঙীয়া গঁড়"), ("Tiger", "বাঘ"), ("Elephant", "হাতী"), ("Lion", "সিংহ")], 0,
@@ -402,9 +402,9 @@ def rows():
         "মানুহে শ্বসনত উৎপন্ন কাৰ্বন ডাইঅক্সাইড ত্যাগ কৰে।"))
     A(R("The number of muscles in the human body is about?",
         "মানৱ শৰীৰত প্ৰায় কিমানটা পেশী থাকে?",
-        [("600", "৬০০"), ("206", "২০৬"), ("300", "৩০০"), ("450", "৪৫০")], 0,
+        [("600", "600"), ("206", "206"), ("300", "300"), ("450", "450")], 0,
         "The human body has about 600 muscles.",
-        "মানৱ শৰীৰত প্ৰায় ৬০০ টা পেশী থাকে।"))
+        "মানৱ শৰীৰত প্ৰায় 600 টা পেশী থাকে।"))
     A(R("Insulin is secreted by which organ?",
         "ইনচুলিন কোন অংগই নিঃসৰণ কৰে?",
         [("Pancreas", "অগ্নাশয়"), ("Liver", "যকৃত"), ("Kidney", "বৃক্ক"), ("Thyroid", "থাইৰয়ড")], 0,
@@ -546,10 +546,10 @@ def rows():
         "Herbivores are primary consumers that eat producers.",
         "তৃণভোজী প্ৰাথমিক খাদক, যিয়ে উৎপাদক খায়।"))
     A(R("The 10 percent law of energy transfer in food chains was given by?",
-        "খাদ্য শৃংখলত শক্তি স্থানান্তৰণৰ ১০ শতাংশ বিধি কোনে দিছিল?",
+        "খাদ্য শৃংখলত শক্তি স্থানান্তৰণৰ 10 শতাংশ বিধি কোনে দিছিল?",
         [("Lindeman", "লিণ্ডেমেন"), ("Darwin", "ডাৰউইন"), ("Mendel", "মেণ্ডেল"), ("Odum", "অ'ডাম")], 0,
         "Raymond Lindeman proposed the 10 percent law of energy transfer.",
-        "ৰেমণ্ড লিণ্ডেমেনে শক্তি স্থানান্তৰণৰ ১০ শতাংশ বিধি প্ৰস্তাৱ কৰিছিল।"))
+        "ৰেমণ্ড লিণ্ডেমেনে শক্তি স্থানান্তৰণৰ 10 শতাংশ বিধি প্ৰস্তাৱ কৰিছিল।"))
     A(R("Which of the following is a decomposer in an ecosystem?",
         "পৰিৱেশ তন্ত্ৰত তলৰ কোনটো বিয়োজক?",
         [("Fungi", "ফাংগাই"), ("Grass", "ঘাঁহ"), ("Deer", "হৰিণ"), ("Lion", "সিংহ")], 0,

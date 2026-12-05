@@ -96,7 +96,7 @@ def rows():
         "GUI ৰ অৰ্থ গ্ৰাফিকেল ইউজাৰ ইণ্টাৰফেচ।"))
     A(R("Which of these is a command-line operating system interface?",
         "এইবোৰৰ কোনটো কামাণ্ড-লাইন অপাৰেটিং চিষ্টেম ইণ্টাৰফেচ?",
-        [("MS-DOS", "এম.এছ.-ডছ"), ("Windows 11", "ৱিণ্ড'জ ১১"), ("Ubuntu Desktop", "উবুন্টু ডেস্কটপ"), ("macOS Finder", "মেকঅ'এছ ফাইণ্ডাৰ")], 0,
+        [("MS-DOS", "এম.এছ.-ডছ"), ("Windows 11", "ৱিণ্ড'জ 11"), ("Ubuntu Desktop", "উবুন্টু ডেস্কটপ"), ("macOS Finder", "মেকঅ'এছ ফাইণ্ডাৰ")], 0,
         "MS-DOS is a command-line interface.",
         "এম.এছ.-ডছ এটা কামাণ্ড-লাইন ইণ্টাৰফেচ।"))
     A(R("What is the primary function of an operating system?",
@@ -205,7 +205,7 @@ def rows():
         "IP ৰ অৰ্থ ইণ্টাৰনেট প্ৰট'কল।"))
     A(R("Which of these is an example of a web browser?",
         "তলৰ কোনটো এটা ৱেব ব্ৰাউজাৰ?",
-        [("Google Chrome", "গুগল ক্ৰ'ম"), ("Windows 11", "ৱিণ্ড'জ ১১"), ("MS Excel", "এম.এছ. এক্সেল"), ("Adobe Reader", "এড'বি ৰিডাৰ")], 0,
+        [("Google Chrome", "গুগল ক্ৰ'ম"), ("Windows 11", "ৱিণ্ড'জ 11"), ("MS Excel", "এম.এছ. এক্সেল"), ("Adobe Reader", "এড'বি ৰিডাৰ")], 0,
         "Google Chrome is a web browser.",
         "গুগল ক্ৰ'ম এটা ৱেব ব্ৰাউজাৰ।"))
     A(R("What is a URL?",
@@ -331,7 +331,7 @@ def rows():
         "কোনটো এটা দ্বি-আধাৰ সংখ্যা?",
         [("1011", "1011"), ("1298", "1298"), ("A1B2", "A1B2"), ("XYZ", "XYZ")], 0,
         "1011 uses only the digits 0 and 1, so it is a binary number.",
-        "1011 য়ে কেৱল ০ আৰু ১ অংক ব্যৱহাৰ কৰে, সেয়ে ই দ্বি-আধাৰ সংখ্যা।"))
+        "1011 য়ে কেৱল 0 আৰু 1 অংক ব্যৱহাৰ কৰে, সেয়ে ই দ্বি-আধাৰ সংখ্যা।"))
     A(R("What does a file name extension usually indicate?",
         "ফাইল নামৰ এক্সটেনচনে সাধাৰণতে কি সূচায়?",
         [("The type of the file", "ফাইলৰ প্ৰকাৰ"), ("The file's size", "ফাইলৰ আকাৰ"), ("The file's author", "ফাইলৰ লেখক"), ("The file's location", "ফাইলৰ অৱস্থান")], 0,

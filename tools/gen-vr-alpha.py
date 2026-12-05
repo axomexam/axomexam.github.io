@@ -44,7 +44,7 @@ for start in [1, 2, 3, 4, 5, 6, 7, 8]:
     nxt = ch(start + 15)
     seq(terms, nxt,
         f"Each letter moves 3 steps forward, so the next is {nxt}.",
-        f"প্ৰতিটো আখৰ ৩ পদ আগবাঢ়ে; পৰৱৰ্তী {nxt}।", 3, 3)
+        f"প্ৰতিটো আখৰ 3 পদ আগবাঢ়ে; পৰৱৰ্তী {nxt}।", 3, 3)
 
 # 3. +4 fixed
 for start in [1, 2, 3, 4, 5, 6, 7, 8]:
@@ -52,7 +52,7 @@ for start in [1, 2, 3, 4, 5, 6, 7, 8]:
     nxt = ch(start + 20)
     seq(terms, nxt,
         f"Each letter moves 4 steps forward, so the next is {nxt}.",
-        f"প্ৰতিটো আখৰ ৪ পদ আগবাঢ়ে; পৰৱৰ্তী {nxt}।", 4, 4)
+        f"প্ৰতিটো আখৰ 4 পদ আগবাঢ়ে; পৰৱৰ্তী {nxt}।", 4, 4)
 
 # 4. reverse
 for start in [26, 25, 24, 23, 22, 21, 20, 19]:
@@ -60,7 +60,7 @@ for start in [26, 25, 24, 23, 22, 21, 20, 19]:
     nxt = ch(start - 10)
     seq(terms, nxt,
         f"The letters move 2 steps backward: {terms[-1]} - 2 = {nxt}.",
-        f"আখৰবোৰ ২ পদ পিছলৈ যায়: {nxt}।", -2, -2)
+        f"আখৰবোৰ 2 পদ পিছলৈ যায়: {nxt}।", -2, -2)
 
 # 5. skip one letter (every alternate)
 for start in [1, 2, 3, 4, 5, 6, 7, 8]:
@@ -82,7 +82,7 @@ for start in [1, 2, 3, 4, 5, 6, 7, 8]:
     nxt = ch(p + step)
     seq(terms, nxt,
         f"The gaps increase by one each time (+1, +2, +3, +4, ...), so the next is {nxt}.",
-        f"ব্যৱধান একেৰাহে বাঢ়ে (+১, +২, +৩, +৪, ...); পৰৱৰ্তী {nxt}।", 1, 1)
+        f"ব্যৱধান একেৰাহে বাঢ়ে (+1, +2, +3, +4, ...); পৰৱৰ্তী {nxt}।", 1, 1)
 
 # 7. alternating +a, -b
 for start, a, b in [(1, 3, 1), (2, 4, 2), (1, 5, 2), (3, 4, 1), (2, 5, 3), (1, 6, 2), (4, 3, 1), (2, 6, 3)]:
@@ -114,7 +114,7 @@ for start in [1, 2, 3, 4, 5, 6, 7, 8]:
     nxt = ch(start + 20)
     seq(terms, nxt,
         f"Each letter moves 5 steps forward, so the next is {nxt}.",
-        f"প্ৰতিটো আখৰ ৫ পদ আগবাঢ়ে; পৰৱৰ্তী {nxt}।", 5, 5)
+        f"প্ৰতিটো আখৰ 5 পদ আগবাঢ়ে; পৰৱৰ্তী {nxt}।", 5, 5)
 
 # 10. +6
 for start in [1, 2, 3, 4, 5, 6]:
@@ -122,7 +122,7 @@ for start in [1, 2, 3, 4, 5, 6]:
     nxt = ch(start + 24)
     seq(terms, nxt,
         f"Each letter moves 6 steps forward, so the next is {nxt}.",
-        f"প্ৰতিটো আখৰ ৬ পদ আগবাঢ়ে; পৰৱৰ্তী {nxt}।", 6, 6)
+        f"প্ৰতিটো আখৰ 6 পদ আগবাঢ়ে; পৰৱৰ্তী {nxt}।", 6, 6)
 
 # extra
 for start, k in [(10, 3), (11, 4), (9, 5), (12, 2), (8, 6), (13, 3), (7, 4), (14, 2)]:

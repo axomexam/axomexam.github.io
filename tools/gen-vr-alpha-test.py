@@ -102,13 +102,13 @@ for w in ["BRAIN", "PLANT", "WATER", "STONE", "LIGHT", "CHAIR"]:
         f"{w} শব্দৰ ঠিক মাজত কোনটো আখৰ?",
         w[len(w) // 2], [w[len(w) // 2 - 1], w[len(w) // 2 + 1], w[0]],
         f"{w} has 5 letters; the middle one is the third letter, {w[2]}.",
-        f"{w} ত ৫ টা আখৰ; মাজৰটো তৃতীয় আখৰ {w[2]}।")
+        f"{w} ত 5 টা আখৰ; মাজৰটো তৃতীয় আখৰ {w[2]}।")
 
 # sum of positions of letters
 for w in ["CAT", "DOG", "SUN", "PEN", "BAT"]:
     v = sum(pos(c) for c in w)
     add(f"If A = 1, B = 2, ..., Z = 26, what is the sum of the letter values of the word {w}?",
-        f"A = ১, B = ২, ..., Z = ২৬ হ'লে {w} শব্দৰ আখৰবোৰৰ মানৰ যোগফল কিমান?",
+        f"A = 1, B = 2, ..., Z = 26 হ'লে {w} শব্দৰ আখৰবোৰৰ মানৰ যোগফল কিমান?",
         v, [v + 2, v - 2, v + 5],
         f"{' + '.join(str(pos(c)) for c in w)} = {v}.",
         f"{' + '.join(as_num(pos(c)) for c in w)} = {as_num(v)}।")

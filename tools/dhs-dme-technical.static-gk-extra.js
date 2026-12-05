@@ -77,25 +77,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1896",
-        "as": "১৮৯৬"
+        "as": "1896"
       },
       {
         "en": "1901",
-        "as": "১৯০১"
+        "as": "1901"
       },
       {
         "en": "1913",
-        "as": "১৯১৩"
+        "as": "1913"
       },
       {
         "en": "1929",
-        "as": "১৯২৯"
+        "as": "1929"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The first awards followed Nobel's death, which is why the year is named. 1896 is the year he died.",
-      "as": "প্ৰথম বঁটা ন'বেলৰ মৃত্যুৰ পিছত, সেয়ে বছৰটোৰ নাম। ১৮৯৬ তেওঁৰ মৃত্যুৰ বছৰ।"
+      "as": "প্ৰথম বঁটা ন'বেলৰ মৃত্যুৰ পিছত, সেয়ে বছৰটোৰ নাম। 1896 তেওঁৰ মৃত্যুৰ বছৰ।"
     }
   },
   {
@@ -139,19 +139,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1901",
-        "as": "১৯০১"
+        "as": "1901"
       },
       {
         "en": "1968",
-        "as": "১৯৬৮"
+        "as": "1968"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1991",
-        "as": "১৯৯১"
+        "as": "1991"
       }
     ],
     "correct": 1,
@@ -232,19 +232,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "10 December",
-        "as": "১০ ডিচেম্বৰ"
+        "as": "10 ডিচেম্বৰ"
       },
       {
         "en": "1 January",
-        "as": "১ জানুৱাৰী"
+        "as": "1 জানুৱাৰী"
       },
       {
         "en": "24 October",
-        "as": "২৪ অক্টোবৰ"
+        "as": "24 অক্টোবৰ"
       },
       {
         "en": "5 June",
-        "as": "৫ জুন"
+        "as": "5 জুন"
       }
     ],
     "correct": 0,
@@ -436,7 +436,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "He won in 1913 for his poetry, which is why Tagore is named. The others won later or in other fields.",
-      "as": "তেওঁ ১৯১৩ চনত কবিতাৰ বাবে জিকিছিল, সেয়ে ঠাকুৰৰ নাম। বাকীবোৰে পিছত বা আন ক্ষেত্ৰত জিকিছিল।"
+      "as": "তেওঁ 1913 চনত কবিতাৰ বাবে জিকিছিল, সেয়ে ঠাকুৰৰ নাম। বাকীবোৰে পিছত বা আন ক্ষেত্ৰত জিকিছিল।"
     }
   },
   {
@@ -498,7 +498,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "His work on light scattering earned it in 1930, which is why physics is named. The others are other fields.",
-      "as": "পোহৰ বিচ্ছুৰণৰ কামে ১৯৩০ চনত ইয়াক দিছিল, সেয়ে পদাৰ্থৰ নাম। বাকীবোৰ আন ক্ষেত্ৰ।"
+      "as": "পোহৰ বিচ্ছুৰণৰ কামে 1930 চনত ইয়াক দিছিল, সেয়ে পদাৰ্থৰ নাম। বাকীবোৰ আন ক্ষেত্ৰ।"
     }
   },
   {
@@ -542,19 +542,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1950",
-        "as": "১৯৫০"
+        "as": "1950"
       },
       {
         "en": "1979",
-        "as": "১৯৭৯"
+        "as": "1979"
       },
       {
         "en": "1991",
-        "as": "১৯৯১"
+        "as": "1991"
       },
       {
         "en": "2001",
-        "as": "২০০১"
+        "as": "2001"
       }
     ],
     "correct": 1,
@@ -599,7 +599,7 @@ module.exports = { questions: [
     "leaf": "awards-honours",
     "q": {
       "en": "Kailash Satyarthi shared the Nobel Peace Prize in 2014 with",
-      "as": "কৈলাশ সত্যাৰ্থীয়ে ২০১৪ চনত শান্তিৰ ন'বেল বঁটা ইয়াৰ সৈতে ভাগ কৰিছিল"
+      "as": "কৈলাশ সত্যাৰ্থীয়ে 2014 চনত শান্তিৰ ন'বেল বঁটা ইয়াৰ সৈতে ভাগ কৰিছিল"
     },
     "options": [
       {
@@ -635,19 +635,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2009",
-        "as": "২০০৯"
+        "as": "2009"
       },
       {
         "en": "2014",
-        "as": "২০১৪"
+        "as": "2014"
       },
       {
         "en": "2022",
-        "as": "২০২২"
+        "as": "2022"
       },
       {
         "en": "2019",
-        "as": "২০১৯"
+        "as": "2019"
       }
     ],
     "correct": 3,
@@ -684,7 +684,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "His ribosome work earned it in 2009, which is why chemistry is named. The others are other fields.",
-      "as": "ৰাইব'জমৰ কামে ২০০৯ চনত ইয়াক দিছিল, সেয়ে ৰসায়নৰ নাম। বাকীবোৰ আন ক্ষেত্ৰ।"
+      "as": "ৰাইব'জমৰ কামে 2009 চনত ইয়াক দিছিল, সেয়ে ৰসায়নৰ নাম। বাকীবোৰ আন ক্ষেত্ৰ।"
     }
   },
   {
@@ -746,7 +746,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "His work on stars earned it in 1983, which is why physics is named. The others are other fields.",
-      "as": "তৰাৰ কামে ১৯৮৩ চনত ইয়াক দিছিল, সেয়ে পদাৰ্থৰ নাম। বাকীবোৰ আন ক্ষেত্ৰ।"
+      "as": "তৰাৰ কামে 1983 চনত ইয়াক দিছিল, সেয়ে পদাৰ্থৰ নাম। বাকীবোৰ আন ক্ষেত্ৰ।"
     }
   },
   {
@@ -870,7 +870,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "It was honoured in 1917, 1944 and 1963, which is why three is named. The others miscount.",
-      "as": "ই ১৯১৭, ১৯৪৪ আৰু ১৯৬৩ চনত সন্মানিত হৈছিল, সেয়ে তিনিবাৰৰ নাম। বাকীবোৰে ভুল গণে।"
+      "as": "ই 1917, 1944 আৰু 1963 চনত সন্মানিত হৈছিল, সেয়ে তিনিবাৰৰ নাম। বাকীবোৰে ভুল গণে।"
     }
   },
   {
@@ -883,19 +883,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2014",
-        "as": "২০১৪"
+        "as": "2014"
       },
       {
         "en": "2020",
-        "as": "২০২০"
+        "as": "2020"
       },
       {
         "en": "2005",
-        "as": "২০০৫"
+        "as": "2005"
       },
       {
         "en": "1995",
-        "as": "১৯৯৫"
+        "as": "1995"
       }
     ],
     "correct": 1,
@@ -909,7 +909,7 @@ module.exports = { questions: [
     "leaf": "awards-honours",
     "q": {
       "en": "The Nobel Peace Prize for 2024 was awarded to",
-      "as": "২০২৪ চনৰ শান্তিৰ ন'বেল বঁটা প্ৰদান কৰা হৈছিল ইহঁতক"
+      "as": "2024 চনৰ শান্তিৰ ন'বেল বঁটা প্ৰদান কৰা হৈছিল ইহঁতক"
     },
     "options": [
       {
@@ -940,7 +940,7 @@ module.exports = { questions: [
     "leaf": "awards-honours",
     "q": {
       "en": "The Nobel Prize in Literature for 2024 was won by",
-      "as": "২০২৪ চনৰ সাহিত্যৰ ন'বেল বঁটা জিকিছিল"
+      "as": "2024 চনৰ সাহিত্যৰ ন'বেল বঁটা জিকিছিল"
     },
     "options": [
       {
@@ -971,7 +971,7 @@ module.exports = { questions: [
     "leaf": "awards-honours",
     "q": {
       "en": "The Nobel Prize in Literature for 2023 was won by",
-      "as": "২০২৩ চনৰ সাহিত্যৰ ন'বেল বঁটা জিকিছিল"
+      "as": "2023 চনৰ সাহিত্যৰ ন'বেল বঁটা জিকিছিল"
     },
     "options": [
       {
@@ -1002,7 +1002,7 @@ module.exports = { questions: [
     "leaf": "awards-honours",
     "q": {
       "en": "The Nobel Peace Prize for 2023 was won by",
-      "as": "২০২৩ চনৰ শান্তিৰ ন'বেল বঁটা জিকিছিল"
+      "as": "2023 চনৰ শান্তিৰ ন'বেল বঁটা জিকিছিল"
     },
     "options": [
       {
@@ -1069,19 +1069,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       },
       {
         "en": "1961",
-        "as": "১৯৬১"
+        "as": "1961"
       },
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       },
       {
         "en": "1954",
-        "as": "১৯৫৪"
+        "as": "1954"
       }
     ],
     "correct": 3,
@@ -1095,7 +1095,7 @@ module.exports = { questions: [
     "leaf": "awards-honours",
     "q": {
       "en": "The first recipients of the Bharat Ratna in 1954 were C. Rajagopalachari, S. Radhakrishnan and",
-      "as": "১৯৫৪ চনত ভাৰত ৰত্নৰ প্ৰথম গ্ৰহীতা আছিল চি. ৰাজাগোপালাচাৰী, এছ. ৰাধাকৃষ্ণন আৰু"
+      "as": "1954 চনত ভাৰত ৰত্নৰ প্ৰথম গ্ৰহীতা আছিল চি. ৰাজাগোপালাচাৰী, এছ. ৰাধাকৃষ্ণন আৰু"
     },
     "options": [
       {
@@ -1366,7 +1366,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "The Malayalam poet won in 1965, which is why he is named. The others won later or not at all.",
-      "as": "মালয়ালম কবিয়ে ১৯৬৫ চনত জিকিছিল, সেয়ে তেওঁৰ নাম। বাকীয়ে পিছত জিকিছিল বা নাই।"
+      "as": "মালয়ালম কবিয়ে 1965 চনত জিকিছিল, সেয়ে তেওঁৰ নাম। বাকীয়ে পিছত জিকিছিল বা নাই।"
     }
   },
   {
@@ -1428,7 +1428,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "The actress received it in 1969, which is why she is named. The others won later.",
-      "as": "অভিনেত্ৰীয়ে ১৯৬৯ চনত ইয়াক পাইছিল, সেয়ে তেওঁৰ নাম। বাকীয়ে পিছত জিকিছিল।"
+      "as": "অভিনেত্ৰীয়ে 1969 চনত ইয়াক পাইছিল, সেয়ে তেওঁৰ নাম। বাকীয়ে পিছত জিকিছিল।"
     }
   },
   {
@@ -1552,7 +1552,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "He won in 1958 for land reform work, which is why Bhave is named. The others won later.",
-      "as": "তেওঁ ১৯৫৮ চনত ভূমি সংস্কাৰৰ বাবে জিকিছিল, সেয়ে ভাবেৰ নাম। বাকীয়ে পিছত জিকিছিল।"
+      "as": "তেওঁ 1958 চনত ভূমি সংস্কাৰৰ বাবে জিকিছিল, সেয়ে ভাবেৰ নাম। বাকীয়ে পিছত জিকিছিল।"
     }
   },
   {
@@ -1862,7 +1862,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "She won in 1997 for her first novel, which is why Roy is named. The others won later.",
-      "as": "তেওঁ ১৯৯৭ চনত প্ৰথম উপন্যাসৰ বাবে জিকিছিল, সেয়ে ৰায়ৰ নাম। বাকীয়ে পিছত জিকিছিল।"
+      "as": "তেওঁ 1997 চনত প্ৰথম উপন্যাসৰ বাবে জিকিছিল, সেয়ে ৰায়ৰ নাম। বাকীয়ে পিছত জিকিছিল।"
     }
   },
   {
@@ -1893,7 +1893,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "Her debut novel won in 1997, which is why it is named. The others won in other years.",
-      "as": "তেওঁৰ প্ৰথম উপন্যাসে ১৯৯৭ চনত জিকিছিল, সেয়ে ইয়াৰ নাম। বাকীবোৰে আন বছৰত জিকিছিল।"
+      "as": "তেওঁৰ প্ৰথম উপন্যাসে 1997 চনত জিকিছিল, সেয়ে ইয়াৰ নাম। বাকীবোৰে আন বছৰত জিকিছিল।"
     }
   },
   {
@@ -1924,7 +1924,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "She won in 2006, which is why that title is named. The others won in other years.",
-      "as": "তেওঁ ২০০৬ চনত জিকিছিল, সেয়ে সেই শিৰোনামৰ নাম। বাকীবোৰে আন বছৰত জিকিছিল।"
+      "as": "তেওঁ 2006 চনত জিকিছিল, সেয়ে সেই শিৰোনামৰ নাম। বাকীবোৰে আন বছৰত জিকিছিল।"
     }
   },
   {
@@ -1955,7 +1955,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "He won in 2008, which is why that title is named. The others won in other years.",
-      "as": "তেওঁ ২০০৮ চনত জিকিছিল, সেয়ে সেই শিৰোনামৰ নাম। বাকীবোৰে আন বছৰত জিকিছিল।"
+      "as": "তেওঁ 2008 চনত জিকিছিল, সেয়ে সেই শিৰোনামৰ নাম। বাকীবোৰে আন বছৰত জিকিছিল।"
     }
   },
   {
@@ -2619,19 +2619,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1901",
-        "as": "১৯০১"
+        "as": "1901"
       },
       {
         "en": "1938",
-        "as": "১৯৩৮"
+        "as": "1938"
       },
       {
         "en": "1922",
-        "as": "১৯২২"
+        "as": "1922"
       },
       {
         "en": "1965",
-        "as": "১৯৬৫"
+        "as": "1965"
       }
     ],
     "correct": 2,
@@ -2650,19 +2650,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1901",
-        "as": "১৯০১"
+        "as": "1901"
       },
       {
         "en": "1922",
-        "as": "১৯২২"
+        "as": "1922"
       },
       {
         "en": "1932",
-        "as": "১৯৩২"
+        "as": "1932"
       },
       {
         "en": "1918",
-        "as": "১৯১৮"
+        "as": "1918"
       }
     ],
     "correct": 3,
@@ -2712,19 +2712,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1938",
-        "as": "১৯৩৮"
+        "as": "1938"
       },
       {
         "en": "1922",
-        "as": "১৯২২"
+        "as": "1922"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1957",
-        "as": "১৯৫৭"
+        "as": "1957"
       }
     ],
     "correct": 0,
@@ -2743,19 +2743,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1918",
-        "as": "১৯১৮"
+        "as": "1918"
       },
       {
         "en": "1938",
-        "as": "১৯৩৮"
+        "as": "1938"
       },
       {
         "en": "1932",
-        "as": "১৯৩২"
+        "as": "1932"
       },
       {
         "en": "1965",
-        "as": "১৯৬৫"
+        "as": "1965"
       }
     ],
     "correct": 2,
@@ -2774,19 +2774,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1922",
-        "as": "১৯২২"
+        "as": "1922"
       },
       {
         "en": "1933",
-        "as": "১৯৩৩"
+        "as": "1933"
       },
       {
         "en": "1954",
-        "as": "১৯৫৪"
+        "as": "1954"
       },
       {
         "en": "1965",
-        "as": "১৯৬৫"
+        "as": "1965"
       }
     ],
     "correct": 1,
@@ -2805,19 +2805,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1965",
-        "as": "১৯৬৫"
+        "as": "1965"
       },
       {
         "en": "1933",
-        "as": "১৯৩৩"
+        "as": "1933"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1979",
-        "as": "১৯৭৯"
+        "as": "1979"
       }
     ],
     "correct": 0,
@@ -2854,7 +2854,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "The double helix was honoured in 1962, which is why DNA is named. The others are other molecules.",
-      "as": "দুইকোণীয়া হেলিক্স ১৯৬২ চনত সন্মানিত, সেয়ে ডিএনএৰ নাম। বাকীবোৰ আন অণু।"
+      "as": "দুইকোণীয়া হেলিক্স 1962 চনত সন্মানিত, সেয়ে ডিএনএৰ নাম। বাকীবোৰ আন অণু।"
     }
   },
   {
@@ -2885,7 +2885,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "The first antibiotic was honoured in 1945, which is why penicillin is named. The others had other discoverers.",
-      "as": "প্ৰথম এণ্টিবায়'টিক ১৯৪৫ চনত সন্মানিত, সেয়ে পেনিচিলিনৰ নাম। বাকীৰ আন আৱিষ্কাৰক আছিল।"
+      "as": "প্ৰথম এণ্টিবায়'টিক 1945 চনত সন্মানিত, সেয়ে পেনিচিলিনৰ নাম। বাকীৰ আন আৱিষ্কাৰক আছিল।"
     }
   },
   {
@@ -2916,7 +2916,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "He identified the TB bacterium in 1905, which is why tuberculosis is named. The others had other researchers.",
-      "as": "তেওঁ ১৯০৫ চনত যক্ষ্মা বেক্টেৰিয়া চিনাক্ত কৰিছিল, সেয়ে যক্ষ্মাৰ নাম। বাকীৰ আন গৱেষক আছিল।"
+      "as": "তেওঁ 1905 চনত যক্ষ্মা বেক্টেৰিয়া চিনাক্ত কৰিছিল, সেয়ে যক্ষ্মাৰ নাম। বাকীৰ আন গৱেষক আছিল।"
     }
   },
   {
@@ -2947,7 +2947,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "His studies on digestion earned it in 1904, which is why digestion is named. The others are other systems.",
-      "as": "হজমৰ অধ্যয়নে ১৯০৪ চনত ইয়াক দিছিল, সেয়ে হজমৰ নাম। বাকীবোৰ আন তন্ত্ৰ।"
+      "as": "হজমৰ অধ্যয়নে 1904 চনত ইয়াক দিছিল, সেয়ে হজমৰ নাম। বাকীবোৰ আন তন্ত্ৰ।"
     }
   },
   {
@@ -2978,7 +2978,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "The diabetes treatment was honoured in 1923, which is why insulin is named. The others had other discoverers.",
-      "as": "মধুমেহ চিকিৎসা ১৯২৩ চনত সন্মানিত, সেয়ে ইনচুলিনৰ নাম। বাকীৰ আন আৱিষ্কাৰক আছিল।"
+      "as": "মধুমেহ চিকিৎসা 1923 চনত সন্মানিত, সেয়ে ইনচুলিনৰ নাম। বাকীৰ আন আৱিষ্কাৰক আছিল।"
     }
   },
   {
@@ -3009,7 +3009,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "The TB antibiotic was honoured in 1952, which is why streptomycin is named. The others had other discoverers.",
-      "as": "যক্ষ্মা এণ্টিবায়'টিক ১৯৫২ চনত সন্মানিত, সেয়ে ষ্ট্ৰেপ্ট'মাইচিনৰ নাম। বাকীৰ আন আৱিষ্কাৰক আছিল।"
+      "as": "যক্ষ্মা এণ্টিবায়'টিক 1952 চনত সন্মানিত, সেয়ে ষ্ট্ৰেপ্ট'মাইচিনৰ নাম। বাকীৰ আন আৱিষ্কাৰক আছিল।"
     }
   },
   {
@@ -3071,7 +3071,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "The antitoxin work was honoured in 1901, which is why diphtheria is named. The others came later.",
-      "as": "এণ্টিটক্সিন কাম ১৯০১ চনত সন্মানিত, সেয়ে ডিফথেৰিয়াৰ নাম। বাকীবোৰ পিছত আহিছিল।"
+      "as": "এণ্টিটক্সিন কাম 1901 চনত সন্মানিত, সেয়ে ডিফথেৰিয়াৰ নাম। বাকীবোৰ পিছত আহিছিল।"
     }
   },
   {
@@ -3102,7 +3102,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "He showed the mosquito link in 1902, which is why malaria is named. The others had other researchers.",
-      "as": "তেওঁ ১৯০২ চনত মছাৰ সংযোগ দেখুৱাইছিল, সেয়ে মেলেৰিয়াৰ নাম। বাকীৰ আন গৱেষক আছিল।"
+      "as": "তেওঁ 1902 চনত মছাৰ সংযোগ দেখুৱাইছিল, সেয়ে মেলেৰিয়াৰ নাম। বাকীৰ আন গৱেষক আছিল।"
     }
   },
   {
@@ -3133,7 +3133,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "The IVF technique was honoured in 2010, which is why the first option fits. The others had other pioneers.",
-      "as": "আইভিএফ কৌশল ২০১০ চনত সন্মানিত, সেয়ে প্ৰথম বিকল্প খাপ খায়। বাকীৰ আন অগ্ৰগামী আছিল।"
+      "as": "আইভিএফ কৌশল 2010 চনত সন্মানিত, সেয়ে প্ৰথম বিকল্প খাপ খায়। বাকীৰ আন অগ্ৰগামী আছিল।"
     }
   },
   {
@@ -3164,7 +3164,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "Her maize genetics work was honoured in 1983, which is why jumping genes are named. The others had other researchers.",
-      "as": "মাকৈৰ জিনীয় কাম ১৯৮৩ চনত সন্মানিত, সেয়ে লাফ দিয়া জিনৰ নাম। বাকীৰ আন গৱেষক আছিল।"
+      "as": "মাকৈৰ জিনীয় কাম 1983 চনত সন্মানিত, সেয়ে লাফ দিয়া জিনৰ নাম। বাকীৰ আন গৱেষক আছিল।"
     }
   },
   {
@@ -3208,19 +3208,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1999",
-        "as": "১৯৯৯"
+        "as": "1999"
       },
       {
         "en": "2015",
-        "as": "২০১৫"
+        "as": "2015"
       },
       {
         "en": "2009",
-        "as": "২০০৯"
+        "as": "2009"
       },
       {
         "en": "2020",
-        "as": "২০২০"
+        "as": "2020"
       }
     ],
     "correct": 2,
@@ -3239,19 +3239,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2009",
-        "as": "২০০৯"
+        "as": "2009"
       },
       {
         "en": "2015",
-        "as": "২০১৫"
+        "as": "2015"
       },
       {
         "en": "2018",
-        "as": "২০১৮"
+        "as": "2018"
       },
       {
         "en": "2022",
-        "as": "২০২২"
+        "as": "2022"
       }
     ],
     "correct": 2,
@@ -3288,7 +3288,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "The gene editing tool was honoured in 2020, which is why CRISPR is named. The others had other pioneers.",
-      "as": "জিন সম্পাদনা সঁজুলি ২০২০ চনত সন্মানিত, সেয়ে ক্ৰিস্পাৰৰ নাম। বাকীৰ আন অগ্ৰগামী আছিল।"
+      "as": "জিন সম্পাদনা সঁজুলি 2020 চনত সন্মানিত, সেয়ে ক্ৰিস্পাৰৰ নাম। বাকীৰ আন অগ্ৰগামী আছিল।"
     }
   },
   {
@@ -3319,7 +3319,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "The vaccine technology was honoured in 2023, which is why mRNA is named. The others had other pioneers.",
-      "as": "টীকা প্ৰযুক্তি ২০২৩ চনত সন্মানিত, সেয়ে এমআৰএনএৰ নাম। বাকীৰ আন অগ্ৰগামী আছিল।"
+      "as": "টীকা প্ৰযুক্তি 2023 চনত সন্মানিত, সেয়ে এমআৰএনএৰ নাম। বাকীৰ আন অগ্ৰগামী আছিল।"
     }
   },
   {
@@ -3332,19 +3332,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2019",
-        "as": "২০১৯"
+        "as": "2019"
       },
       {
         "en": "2020",
-        "as": "২০২০"
+        "as": "2020"
       },
       {
         "en": "2023",
-        "as": "২০২৩"
+        "as": "2023"
       },
       {
         "en": "2022",
-        "as": "২০২২"
+        "as": "2022"
       }
     ],
     "correct": 3,
@@ -3381,7 +3381,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "Her artemisinin work was honoured in 2015, which is why malaria is named. The others have other drugs.",
-      "as": "আৰ্টেমিছিনিন কাম ২০১৫ চনত সন্মানিত, সেয়ে মেলেৰিয়াৰ নাম। বাকীৰ আন ঔষধ আছে।"
+      "as": "আৰ্টেমিছিনিন কাম 2015 চনত সন্মানিত, সেয়ে মেলেৰিয়াৰ নাম। বাকীৰ আন ঔষধ আছে।"
     }
   },
   {
@@ -3394,25 +3394,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1913",
-        "as": "১৯১৩"
+        "as": "1913"
       },
       {
         "en": "1930",
-        "as": "১৯৩০"
+        "as": "1930"
       },
       {
         "en": "1907",
-        "as": "১৯০৭"
+        "as": "1907"
       },
       {
         "en": "1901",
-        "as": "১৯০১"
+        "as": "1901"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "He was born in Bombay and honoured for his writing, which is why the year is named. 1913 was Tagore.",
-      "as": "তেওঁ বম্বেত জন্মগ্ৰহণ কৰি লেখাৰ বাবে সন্মানিত, সেয়ে বছৰটোৰ নাম। ১৯১৩ ঠাকুৰৰ।"
+      "as": "তেওঁ বম্বেত জন্মগ্ৰহণ কৰি লেখাৰ বাবে সন্মানিত, সেয়ে বছৰটোৰ নাম। 1913 ঠাকুৰৰ।"
     }
   },
   {
@@ -3425,19 +3425,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1993",
-        "as": "১৯৯৩"
+        "as": "1993"
       },
       {
         "en": "2007",
-        "as": "২০০৭"
+        "as": "2007"
       },
       {
         "en": "2013",
-        "as": "২০১৩"
+        "as": "2013"
       },
       {
         "en": "2001",
-        "as": "২০০১"
+        "as": "2001"
       }
     ],
     "correct": 3,
@@ -3505,7 +3505,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "The prime minister received it in 1971, which is why she is named. The others received it later or not at all.",
-      "as": "প্ৰধানমন্ত্ৰীয়ে ১৯৭১ চনত ইয়াক পাইছিল, সেয়ে তেওঁৰ নাম। বাকীয়ে পিছত পাইছিল বা নাই।"
+      "as": "প্ৰধানমন্ত্ৰীয়ে 1971 চনত ইয়াক পাইছিল, সেয়ে তেওঁৰ নাম। বাকীয়ে পিছত পাইছিল বা নাই।"
     }
   },
   {
@@ -3536,7 +3536,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "The cricketer received it in 2014, which is why Tendulkar is named. The others have not received it.",
-      "as": "ক্ৰিকেটাৰে ২০১৪ চনত ইয়াক পাইছিল, সেয়ে তেণ্ডুলকাৰৰ নাম। বাকীয়ে ইয়াক পোৱা নাই।"
+      "as": "ক্ৰিকেটাৰে 2014 চনত ইয়াক পাইছিল, সেয়ে তেণ্ডুলকাৰৰ নাম। বাকীয়ে ইয়াক পোৱা নাই।"
     }
   },
   {
@@ -3567,7 +3567,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "The Carnatic singer received it in 1998, which is why she is named. The others received it later.",
-      "as": "কৰ্ণাটকী গায়িকাই ১৯৯৮ চনত ইয়াক পাইছিল, সেয়ে তেওঁৰ নাম। বাকীয়ে পিছত পাইছিল।"
+      "as": "কৰ্ণাটকী গায়িকাই 1998 চনত ইয়াক পাইছিল, সেয়ে তেওঁৰ নাম। বাকীয়ে পিছত পাইছিল।"
     }
   },
   {
@@ -3580,19 +3580,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2014",
-        "as": "২০১৪"
+        "as": "2014"
       },
       {
         "en": "2015",
-        "as": "২০১৫"
+        "as": "2015"
       },
       {
         "en": "2019",
-        "as": "২০১৯"
+        "as": "2019"
       },
       {
         "en": "2024",
-        "as": "২০২৪"
+        "as": "2024"
       }
     ],
     "correct": 2,
@@ -3611,19 +3611,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2019",
-        "as": "২০১৯"
+        "as": "2019"
       },
       {
         "en": "2014",
-        "as": "২০১৪"
+        "as": "2014"
       },
       {
         "en": "2024",
-        "as": "২০২৪"
+        "as": "2024"
       },
       {
         "en": "2001",
-        "as": "২০০১"
+        "as": "2001"
       }
     ],
     "correct": 2,
@@ -3642,19 +3642,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2019",
-        "as": "২০১৯"
+        "as": "2019"
       },
       {
         "en": "2015",
-        "as": "২০১৫"
+        "as": "2015"
       },
       {
         "en": "2001",
-        "as": "২০০১"
+        "as": "2001"
       },
       {
         "en": "2024",
-        "as": "২০২৪"
+        "as": "2024"
       }
     ],
     "correct": 3,
@@ -3673,19 +3673,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2019",
-        "as": "২০১৯"
+        "as": "2019"
       },
       {
         "en": "2015",
-        "as": "২০১৫"
+        "as": "2015"
       },
       {
         "en": "2001",
-        "as": "২০০১"
+        "as": "2001"
       },
       {
         "en": "2024",
-        "as": "২০২৪"
+        "as": "2024"
       }
     ],
     "correct": 3,
@@ -3704,19 +3704,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2019",
-        "as": "২০১৯"
+        "as": "2019"
       },
       {
         "en": "2014",
-        "as": "২০১৪"
+        "as": "2014"
       },
       {
         "en": "2001",
-        "as": "২০০১"
+        "as": "2001"
       },
       {
         "en": "2024",
-        "as": "২০২৪"
+        "as": "2024"
       }
     ],
     "correct": 3,
@@ -3735,19 +3735,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2024",
-        "as": "২০২৪"
+        "as": "2024"
       },
       {
         "en": "2019",
-        "as": "২০১৯"
+        "as": "2019"
       },
       {
         "en": "2015",
-        "as": "২০১৫"
+        "as": "2015"
       },
       {
         "en": "2001",
-        "as": "২০০১"
+        "as": "2001"
       }
     ],
     "correct": 0,
@@ -3784,7 +3784,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "The Bengali writer won in 1976, which is why she is named. The others won later.",
-      "as": "বঙালী লেখিকাই ১৯৭৬ চনত জিকিছিল, সেয়ে তেওঁৰ নাম। বাকীয়ে পিছত জিকিছিল।"
+      "as": "বঙালী লেখিকাই 1976 চনত জিকিছিল, সেয়ে তেওঁৰ নাম। বাকীয়ে পিছত জিকিছিল।"
     }
   },
   {
@@ -3815,7 +3815,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "The Assamese novelist won in 1979, which is why Assamese literature is named. The others are other languages.",
-      "as": "অসমীয়া ঔপন্যাসিকে ১৯৭৯ চনত জিকিছিল, সেয়ে অসমীয়া সাহিত্যৰ নাম। বাকীবোৰ আন ভাষা।"
+      "as": "অসমীয়া ঔপন্যাসিকে 1979 চনত জিকিছিল, সেয়ে অসমীয়া সাহিত্যৰ নাম। বাকীবোৰ আন ভাষা।"
     }
   },
   {
@@ -3846,7 +3846,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "The Assamese writer won in 2000, which is why Assamese literature is named. The others are other languages.",
-      "as": "অসমীয়া লেখিকাই ২০০০ চনত জিকিছিল, সেয়ে অসমীয়া সাহিত্যৰ নাম। বাকীবোৰ আন ভাষা।"
+      "as": "অসমীয়া লেখিকাই 2000 চনত জিকিছিল, সেয়ে অসমীয়া সাহিত্যৰ নাম। বাকীবোৰ আন ভাষা।"
     }
   },
   {
@@ -3877,7 +3877,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "He won in 1968 for Chidambara, which is why Pant is named. The others did not win it first.",
-      "as": "তেওঁ ১৯৬৮ চনত চিদম্বৰাৰ বাবে জিকিছিল, সেয়ে পন্তৰ নাম। বাকীয়ে প্ৰথমে জিকা নাই।"
+      "as": "তেওঁ 1968 চনত চিদম্বৰাৰ বাবে জিকিছিল, সেয়ে পন্তৰ নাম। বাকীয়ে প্ৰথমে জিকা নাই।"
     }
   },
   {
@@ -4218,7 +4218,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "The costume designer won in 1983, which is why Athaiya is named. The others won later.",
-      "as": "পোছাক ডিজাইনাৰে ১৯৮৩ চনত জিকিছিল, সেয়ে আথাইয়াৰ নাম। বাকীয়ে পিছত জিকিছিল।"
+      "as": "পোছাক ডিজাইনাৰে 1983 চনত জিকিছিল, সেয়ে আথাইয়াৰ নাম। বাকীয়ে পিছত জিকিছিল।"
     }
   },
   {
@@ -4231,19 +4231,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1983",
-        "as": "১৯৮৩"
+        "as": "1983"
       },
       {
         "en": "2009",
-        "as": "২০০৯"
+        "as": "2009"
       },
       {
         "en": "2023",
-        "as": "২০২৩"
+        "as": "2023"
       },
       {
         "en": "1992",
-        "as": "১৯৯২"
+        "as": "1992"
       }
     ],
     "correct": 3,
@@ -4280,7 +4280,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "His score won in 2009, which is why that film is named. The others won other honours.",
-      "as": "তেওঁৰ সংগীত ২০০৯ চনত জিকিছিল, সেয়ে সেই ছবিৰ নাম। বাকীবোৰে আন সন্মান জিকিছিল।"
+      "as": "তেওঁৰ সংগীত 2009 চনত জিকিছিল, সেয়ে সেই ছবিৰ নাম। বাকীবোৰে আন সন্মান জিকিছিল।"
     }
   },
   {
@@ -4293,19 +4293,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2023",
-        "as": "২০২৩"
+        "as": "2023"
       },
       {
         "en": "2009",
-        "as": "২০০৯"
+        "as": "2009"
       },
       {
         "en": "2019",
-        "as": "২০১৯"
+        "as": "2019"
       },
       {
         "en": "2024",
-        "as": "২০২৪"
+        "as": "2024"
       }
     ],
     "correct": 0,
@@ -4342,7 +4342,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "The Indian short film won in 2023, which is why that category is named. The others are other categories.",
-      "as": "ভাৰতীয় চুটি ছবিয়ে ২০২৩ চনত জিকিছিল, সেয়ে সেই শ্ৰেণীৰ নাম। বাকীবোৰ আন শ্ৰেণী।"
+      "as": "ভাৰতীয় চুটি ছবিয়ে 2023 চনত জিকিছিল, সেয়ে সেই শ্ৰেণীৰ নাম। বাকীবোৰ আন শ্ৰেণী।"
     }
   },
   {
@@ -5520,7 +5520,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "The chess player received it in 1991-92, which is why Anand is named. The others received it later.",
-      "as": "দবা খেলুৱৈয়ে ১৯৯১-৯২ চনত ইয়াক পাইছিল, সেয়ে আনন্দৰ নাম। বাকীয়ে পিছত পাইছিল।"
+      "as": "দবা খেলুৱৈয়ে 1991-92 চনত ইয়াক পাইছিল, সেয়ে আনন্দৰ নাম। বাকীয়ে পিছত পাইছিল।"
     }
   },
   {
@@ -5838,7 +5838,7 @@ module.exports = { questions: [
     "leaf": "books-authors",
     "q": {
       "en": "India 2020 is a vision book by",
-      "as": "ইণ্ডিয়া ২০২০ কাৰ দৃষ্টি কিতাপ"
+      "as": "ইণ্ডিয়া 2020 কাৰ দৃষ্টি কিতাপ"
     },
     "options": [
       {
@@ -5923,7 +5923,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "The 1909 tract set out self-rule, which is why Gandhi is named. The others wrote other works.",
-      "as": "১৯০৯ চনৰ পুস্তিকাই স্বৰাজ প্ৰস্তুত কৰিছিল, সেয়ে গান্ধীৰ নাম। বাকীয়ে আন কৰ্ম লিখিছিল।"
+      "as": "1909 চনৰ পুস্তিকাই স্বৰাজ প্ৰস্তুত কৰিছিল, সেয়ে গান্ধীৰ নাম। বাকীয়ে আন কৰ্ম লিখিছিল।"
     }
   },
   {
@@ -8380,7 +8380,7 @@ module.exports = { questions: [
     "leaf": "books-authors",
     "q": {
       "en": "Target 3 Billion is a book by",
-      "as": "টাৰ্গেট ৩ বিলিয়ন কাৰ কিতাপ"
+      "as": "টাৰ্গেট 3 বিলিয়ন কাৰ কিতাপ"
     },
     "options": [
       {
@@ -8535,7 +8535,7 @@ module.exports = { questions: [
     "leaf": "books-authors",
     "q": {
       "en": "Beyond 2020 is a book by",
-      "as": "বিয়ণ্ড ২০২০ কাৰ কিতাপ"
+      "as": "বিয়ণ্ড 2020 কাৰ কিতাপ"
     },
     "options": [
       {
@@ -11020,19 +11020,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "10 January",
-        "as": "১০ জানুৱাৰী"
+        "as": "10 জানুৱাৰী"
       },
       {
         "en": "4 January",
-        "as": "৪ জানুৱাৰী"
+        "as": "4 জানুৱাৰী"
       },
       {
         "en": "12 January",
-        "as": "১২ জানুৱাৰী"
+        "as": "12 জানুৱাৰী"
       },
       {
         "en": "15 January",
-        "as": "১৫ জানুৱাৰী"
+        "as": "15 জানুৱাৰী"
       }
     ],
     "correct": 1,
@@ -11051,25 +11051,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "4 January",
-        "as": "৪ জানুৱাৰী"
+        "as": "4 জানুৱাৰী"
       },
       {
         "en": "10 January",
-        "as": "১০ জানুৱাৰী"
+        "as": "10 জানুৱাৰী"
       },
       {
         "en": "14 September",
-        "as": "১৪ ছেপ্টেম্বৰ"
+        "as": "14 ছেপ্টেম্বৰ"
       },
       {
         "en": "12 January",
-        "as": "১২ জানুৱাৰী"
+        "as": "12 জানুৱাৰী"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "It marks the first Hindi conference, which is why the date is named. 14 September is Hindi Diwas in India.",
-      "as": "ই প্ৰথম হিন্দী সন্মিলন স্মৰণ কৰে, সেয়ে তাৰিখৰ নাম। ১৪ ছেপ্টেম্বৰ ভাৰতত হিন্দী দিৱস।"
+      "as": "ই প্ৰথম হিন্দী সন্মিলন স্মৰণ কৰে, সেয়ে তাৰিখৰ নাম। 14 ছেপ্টেম্বৰ ভাৰতত হিন্দী দিৱস।"
     }
   },
   {
@@ -11082,19 +11082,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "15 January",
-        "as": "১৫ জানুৱাৰী"
+        "as": "15 জানুৱাৰী"
       },
       {
         "en": "26 January",
-        "as": "২৬ জানুৱাৰী"
+        "as": "26 জানুৱাৰী"
       },
       {
         "en": "30 January",
-        "as": "৩০ জানুৱাৰী"
+        "as": "30 জানুৱাৰী"
       },
       {
         "en": "12 January",
-        "as": "১২ জানুৱাৰী"
+        "as": "12 জানুৱাৰী"
       }
     ],
     "correct": 3,
@@ -11113,19 +11113,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "12 January",
-        "as": "১২ জানুৱাৰী"
+        "as": "12 জানুৱাৰী"
       },
       {
         "en": "26 January",
-        "as": "২৬ জানুৱাৰী"
+        "as": "26 জানুৱাৰী"
       },
       {
         "en": "15 January",
-        "as": "১৫ জানুৱাৰী"
+        "as": "15 জানুৱাৰী"
       },
       {
         "en": "8 October",
-        "as": "৮ অক্টোবৰ"
+        "as": "8 অক্টোবৰ"
       }
     ],
     "correct": 2,
@@ -11144,19 +11144,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "25 January",
-        "as": "২৫ জানুৱাৰী"
+        "as": "25 জানুৱাৰী"
       },
       {
         "en": "26 January",
-        "as": "২৬ জানুৱাৰী"
+        "as": "26 জানুৱাৰী"
       },
       {
         "en": "15 January",
-        "as": "১৫ জানুৱাৰী"
+        "as": "15 জানুৱাৰী"
       },
       {
         "en": "30 January",
-        "as": "৩০ জানুৱাৰী"
+        "as": "30 জানুৱাৰী"
       }
     ],
     "correct": 0,
@@ -11175,19 +11175,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "25 January",
-        "as": "২৫ জানুৱাৰী"
+        "as": "25 জানুৱাৰী"
       },
       {
         "en": "26 January",
-        "as": "২৬ জানুৱাৰী"
+        "as": "26 জানুৱাৰী"
       },
       {
         "en": "24 January",
-        "as": "২৪ জানুৱাৰী"
+        "as": "24 জানুৱাৰী"
       },
       {
         "en": "12 January",
-        "as": "১২ জানুৱাৰী"
+        "as": "12 জানুৱাৰী"
       }
     ],
     "correct": 2,
@@ -11206,19 +11206,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "26 January",
-        "as": "২৬ জানুৱাৰী"
+        "as": "26 জানুৱাৰী"
       },
       {
         "en": "15 August",
-        "as": "১৫ আগষ্ট"
+        "as": "15 আগষ্ট"
       },
       {
         "en": "2 October",
-        "as": "২ অক্টোবৰ"
+        "as": "2 অক্টোবৰ"
       },
       {
         "en": "14 November",
-        "as": "১৪ নৱেম্বৰ"
+        "as": "14 নৱেম্বৰ"
       }
     ],
     "correct": 0,
@@ -11237,19 +11237,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "27 January",
-        "as": "২৭ জানুৱাৰী"
+        "as": "27 জানুৱাৰী"
       },
       {
         "en": "26 January",
-        "as": "২৬ জানুৱাৰী"
+        "as": "26 জানুৱাৰী"
       },
       {
         "en": "30 January",
-        "as": "৩০ জানুৱাৰী"
+        "as": "30 জানুৱাৰী"
       },
       {
         "en": "24 January",
-        "as": "২৪ জানুৱাৰী"
+        "as": "24 জানুৱাৰী"
       }
     ],
     "correct": 0,
@@ -11299,19 +11299,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "27 January",
-        "as": "২৭ জানুৱাৰী"
+        "as": "27 জানুৱাৰী"
       },
       {
         "en": "30 January",
-        "as": "৩০ জানুৱাৰী"
+        "as": "30 জানুৱাৰী"
       },
       {
         "en": "28 January",
-        "as": "২৮ জানুৱাৰী"
+        "as": "28 জানুৱাৰী"
       },
       {
         "en": "4 January",
-        "as": "৪ জানুৱাৰী"
+        "as": "4 জানুৱাৰী"
       }
     ],
     "correct": 2,
@@ -11330,19 +11330,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "26 January",
-        "as": "২৬ জানুৱাৰী"
+        "as": "26 জানুৱাৰী"
       },
       {
         "en": "15 January",
-        "as": "১৫ জানুৱাৰী"
+        "as": "15 জানুৱাৰী"
       },
       {
         "en": "2 October",
-        "as": "২ অক্টোবৰ"
+        "as": "2 অক্টোবৰ"
       },
       {
         "en": "30 January",
-        "as": "৩০ জানুৱাৰী"
+        "as": "30 জানুৱাৰী"
       }
     ],
     "correct": 3,
@@ -11361,19 +11361,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "4 February",
-        "as": "৪ ফেব্ৰুৱাৰী"
+        "as": "4 ফেব্ৰুৱাৰী"
       },
       {
         "en": "21 February",
-        "as": "২১ ফেব্ৰুৱাৰী"
+        "as": "21 ফেব্ৰুৱাৰী"
       },
       {
         "en": "28 February",
-        "as": "২৮ ফেব্ৰুৱাৰী"
+        "as": "28 ফেব্ৰুৱাৰী"
       },
       {
         "en": "2 February",
-        "as": "২ ফেব্ৰুৱাৰী"
+        "as": "2 ফেব্ৰুৱাৰী"
       }
     ],
     "correct": 3,
@@ -11392,19 +11392,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2 February",
-        "as": "২ ফেব্ৰুৱাৰী"
+        "as": "2 ফেব্ৰুৱাৰী"
       },
       {
         "en": "4 February",
-        "as": "৪ ফেব্ৰুৱাৰী"
+        "as": "4 ফেব্ৰুৱাৰী"
       },
       {
         "en": "14 February",
-        "as": "১৪ ফেব্ৰুৱাৰী"
+        "as": "14 ফেব্ৰুৱাৰী"
       },
       {
         "en": "28 February",
-        "as": "২৮ ফেব্ৰুৱাৰী"
+        "as": "28 ফেব্ৰুৱাৰী"
       }
     ],
     "correct": 1,
@@ -11423,19 +11423,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "4 February",
-        "as": "৪ ফেব্ৰুৱাৰী"
+        "as": "4 ফেব্ৰুৱাৰী"
       },
       {
         "en": "13 February",
-        "as": "১৩ ফেব্ৰুৱাৰী"
+        "as": "13 ফেব্ৰুৱাৰী"
       },
       {
         "en": "14 February",
-        "as": "১৪ ফেব্ৰুৱাৰী"
+        "as": "14 ফেব্ৰুৱাৰী"
       },
       {
         "en": "21 February",
-        "as": "২১ ফেব্ৰুৱাৰী"
+        "as": "21 ফেব্ৰুৱাৰী"
       }
     ],
     "correct": 1,
@@ -11454,19 +11454,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "13 February",
-        "as": "১৩ ফেব্ৰুৱাৰী"
+        "as": "13 ফেব্ৰুৱাৰী"
       },
       {
         "en": "21 February",
-        "as": "২১ ফেব্ৰুৱাৰী"
+        "as": "21 ফেব্ৰুৱাৰী"
       },
       {
         "en": "28 February",
-        "as": "২৮ ফেব্ৰুৱাৰী"
+        "as": "28 ফেব্ৰুৱাৰী"
       },
       {
         "en": "8 March",
-        "as": "৮ মাৰ্চ"
+        "as": "8 মাৰ্চ"
       }
     ],
     "correct": 1,
@@ -11485,19 +11485,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "28 February",
-        "as": "২৮ ফেব্ৰুৱাৰী"
+        "as": "28 ফেব্ৰুৱাৰী"
       },
       {
         "en": "21 February",
-        "as": "২১ ফেব্ৰুৱাৰী"
+        "as": "21 ফেব্ৰুৱাৰী"
       },
       {
         "en": "4 February",
-        "as": "৪ ফেব্ৰুৱাৰী"
+        "as": "4 ফেব্ৰুৱাৰী"
       },
       {
         "en": "8 March",
-        "as": "৮ মাৰ্চ"
+        "as": "8 মাৰ্চ"
       }
     ],
     "correct": 0,
@@ -11516,19 +11516,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1 March",
-        "as": "১ মাৰ্চ"
+        "as": "1 মাৰ্চ"
       },
       {
         "en": "3 March",
-        "as": "৩ মাৰ্চ"
+        "as": "3 মাৰ্চ"
       },
       {
         "en": "8 March",
-        "as": "৮ মাৰ্চ"
+        "as": "8 মাৰ্চ"
       },
       {
         "en": "15 March",
-        "as": "১৫ মাৰ্চ"
+        "as": "15 মাৰ্চ"
       }
     ],
     "correct": 0,
@@ -11547,19 +11547,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "3 March",
-        "as": "৩ মাৰ্চ"
+        "as": "3 মাৰ্চ"
       },
       {
         "en": "1 March",
-        "as": "১ মাৰ্চ"
+        "as": "1 মাৰ্চ"
       },
       {
         "en": "8 March",
-        "as": "৮ মাৰ্চ"
+        "as": "8 মাৰ্চ"
       },
       {
         "en": "21 March",
-        "as": "২১ মাৰ্চ"
+        "as": "21 মাৰ্চ"
       }
     ],
     "correct": 0,
@@ -11578,19 +11578,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1 March",
-        "as": "১ মাৰ্চ"
+        "as": "1 মাৰ্চ"
       },
       {
         "en": "3 March",
-        "as": "৩ মাৰ্চ"
+        "as": "3 মাৰ্চ"
       },
       {
         "en": "21 March",
-        "as": "২১ মাৰ্চ"
+        "as": "21 মাৰ্চ"
       },
       {
         "en": "24 March",
-        "as": "২৪ মাৰ্চ"
+        "as": "24 মাৰ্চ"
       }
     ],
     "correct": 1,
@@ -11609,19 +11609,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "8 March",
-        "as": "৮ মাৰ্চ"
+        "as": "8 মাৰ্চ"
       },
       {
         "en": "1 March",
-        "as": "১ মাৰ্চ"
+        "as": "1 মাৰ্চ"
       },
       {
         "en": "15 March",
-        "as": "১৫ মাৰ্চ"
+        "as": "15 মাৰ্চ"
       },
       {
         "en": "21 March",
-        "as": "২১ মাৰ্চ"
+        "as": "21 মাৰ্চ"
       }
     ],
     "correct": 0,
@@ -11640,19 +11640,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "15 March",
-        "as": "১৫ মাৰ্চ"
+        "as": "15 মাৰ্চ"
       },
       {
         "en": "8 March",
-        "as": "৮ মাৰ্চ"
+        "as": "8 মাৰ্চ"
       },
       {
         "en": "21 March",
-        "as": "২১ মাৰ্চ"
+        "as": "21 মাৰ্চ"
       },
       {
         "en": "24 March",
-        "as": "২৪ মাৰ্চ"
+        "as": "24 মাৰ্চ"
       }
     ],
     "correct": 0,
@@ -11671,19 +11671,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "21 March",
-        "as": "২১ মাৰ্চ"
+        "as": "21 মাৰ্চ"
       },
       {
         "en": "20 March",
-        "as": "২০ মাৰ্চ"
+        "as": "20 মাৰ্চ"
       },
       {
         "en": "22 March",
-        "as": "২২ মাৰ্চ"
+        "as": "22 মাৰ্চ"
       },
       {
         "en": "23 March",
-        "as": "২৩ মাৰ্চ"
+        "as": "23 মাৰ্চ"
       }
     ],
     "correct": 1,
@@ -11702,19 +11702,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "21 March",
-        "as": "২১ মাৰ্চ"
+        "as": "21 মাৰ্চ"
       },
       {
         "en": "22 March",
-        "as": "২২ মাৰ্চ"
+        "as": "22 মাৰ্চ"
       },
       {
         "en": "20 March",
-        "as": "২০ মাৰ্চ"
+        "as": "20 মাৰ্চ"
       },
       {
         "en": "8 March",
-        "as": "৮ মাৰ্চ"
+        "as": "8 মাৰ্চ"
       }
     ],
     "correct": 2,
@@ -11733,19 +11733,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "21 March",
-        "as": "২১ মাৰ্চ"
+        "as": "21 মাৰ্চ"
       },
       {
         "en": "20 March",
-        "as": "২০ মাৰ্চ"
+        "as": "20 মাৰ্চ"
       },
       {
         "en": "22 March",
-        "as": "২২ মাৰ্চ"
+        "as": "22 মাৰ্চ"
       },
       {
         "en": "23 March",
-        "as": "২৩ মাৰ্চ"
+        "as": "23 মাৰ্চ"
       }
     ],
     "correct": 0,
@@ -11764,19 +11764,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "20 March",
-        "as": "২০ মাৰ্চ"
+        "as": "20 মাৰ্চ"
       },
       {
         "en": "22 March",
-        "as": "২২ মাৰ্চ"
+        "as": "22 মাৰ্চ"
       },
       {
         "en": "27 March",
-        "as": "২৭ মাৰ্চ"
+        "as": "27 মাৰ্চ"
       },
       {
         "en": "21 March",
-        "as": "২১ মাৰ্চ"
+        "as": "21 মাৰ্চ"
       }
     ],
     "correct": 3,
@@ -11795,25 +11795,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "20 March",
-        "as": "২০ মাৰ্চ"
+        "as": "20 মাৰ্চ"
       },
       {
         "en": "21 March",
-        "as": "২১ মাৰ্চ"
+        "as": "21 মাৰ্চ"
       },
       {
         "en": "22 March",
-        "as": "২২ মাৰ্চ"
+        "as": "22 মাৰ্চ"
       },
       {
         "en": "24 March",
-        "as": "২৪ মাৰ্চ"
+        "as": "24 মাৰ্চ"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The date echoes the third copy of chromosome 21, which is why it is named. The others do not match.",
-      "as": "তাৰিখে ক্ৰম'জম ২১ৰ তৃতীয় কপি বুজায়, সেয়ে ইয়াৰ নাম। বাকীবোৰ নিমিলে।"
+      "as": "তাৰিখে ক্ৰম'জম 21ৰ তৃতীয় কপি বুজায়, সেয়ে ইয়াৰ নাম। বাকীবোৰ নিমিলে।"
     }
   },
   {
@@ -11826,19 +11826,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "21 March",
-        "as": "২১ মাৰ্চ"
+        "as": "21 মাৰ্চ"
       },
       {
         "en": "23 March",
-        "as": "২৩ মাৰ্চ"
+        "as": "23 মাৰ্চ"
       },
       {
         "en": "24 March",
-        "as": "২৪ মাৰ্চ"
+        "as": "24 মাৰ্চ"
       },
       {
         "en": "22 March",
-        "as": "২২ মাৰ্চ"
+        "as": "22 মাৰ্চ"
       }
     ],
     "correct": 3,
@@ -11857,19 +11857,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "22 March",
-        "as": "২২ মাৰ্চ"
+        "as": "22 মাৰ্চ"
       },
       {
         "en": "23 March",
-        "as": "২৩ মাৰ্চ"
+        "as": "23 মাৰ্চ"
       },
       {
         "en": "24 March",
-        "as": "২৪ মাৰ্চ"
+        "as": "24 মাৰ্চ"
       },
       {
         "en": "21 March",
-        "as": "২১ মাৰ্চ"
+        "as": "21 মাৰ্চ"
       }
     ],
     "correct": 1,
@@ -11888,19 +11888,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "23 March",
-        "as": "২৩ মাৰ্চ"
+        "as": "23 মাৰ্চ"
       },
       {
         "en": "22 March",
-        "as": "২২ মাৰ্চ"
+        "as": "22 মাৰ্চ"
       },
       {
         "en": "24 March",
-        "as": "২৪ মাৰ্চ"
+        "as": "24 মাৰ্চ"
       },
       {
         "en": "7 April",
-        "as": "৭ এপ্ৰিল"
+        "as": "7 এপ্ৰিল"
       }
     ],
     "correct": 2,
@@ -11919,19 +11919,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "24 March",
-        "as": "২৪ মাৰ্চ"
+        "as": "24 মাৰ্চ"
       },
       {
         "en": "21 March",
-        "as": "২১ মাৰ্চ"
+        "as": "21 মাৰ্চ"
       },
       {
         "en": "7 April",
-        "as": "৭ এপ্ৰিল"
+        "as": "7 এপ্ৰিল"
       },
       {
         "en": "27 March",
-        "as": "২৭ মাৰ্চ"
+        "as": "27 মাৰ্চ"
       }
     ],
     "correct": 3,
@@ -11950,19 +11950,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "24 March",
-        "as": "২৪ মাৰ্চ"
+        "as": "24 মাৰ্চ"
       },
       {
         "en": "18 April",
-        "as": "১৮ এপ্ৰিল"
+        "as": "18 এপ্ৰিল"
       },
       {
         "en": "7 April",
-        "as": "৭ এপ্ৰিল"
+        "as": "7 এপ্ৰিল"
       },
       {
         "en": "22 April",
-        "as": "২২ এপ্ৰিল"
+        "as": "22 এপ্ৰিল"
       }
     ],
     "correct": 2,
@@ -11981,19 +11981,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "17 April",
-        "as": "১৭ এপ্ৰিল"
+        "as": "17 এপ্ৰিল"
       },
       {
         "en": "7 April",
-        "as": "৭ এপ্ৰিল"
+        "as": "7 এপ্ৰিল"
       },
       {
         "en": "18 April",
-        "as": "১৮ এপ্ৰিল"
+        "as": "18 এপ্ৰিল"
       },
       {
         "en": "22 April",
-        "as": "২২ এপ্ৰিল"
+        "as": "22 এপ্ৰিল"
       }
     ],
     "correct": 0,
@@ -12012,19 +12012,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "18 April",
-        "as": "১৮ এপ্ৰিল"
+        "as": "18 এপ্ৰিল"
       },
       {
         "en": "17 April",
-        "as": "১৭ এপ্ৰিল"
+        "as": "17 এপ্ৰিল"
       },
       {
         "en": "22 April",
-        "as": "২২ এপ্ৰিল"
+        "as": "22 এপ্ৰিল"
       },
       {
         "en": "23 April",
-        "as": "২৩ এপ্ৰিল"
+        "as": "23 এপ্ৰিল"
       }
     ],
     "correct": 0,
@@ -12043,19 +12043,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "18 April",
-        "as": "১৮ এপ্ৰিল"
+        "as": "18 এপ্ৰিল"
       },
       {
         "en": "23 April",
-        "as": "২৩ এপ্ৰিল"
+        "as": "23 এপ্ৰিল"
       },
       {
         "en": "22 April",
-        "as": "২২ এপ্ৰিল"
+        "as": "22 এপ্ৰিল"
       },
       {
         "en": "25 April",
-        "as": "২৫ এপ্ৰিল"
+        "as": "25 এপ্ৰিল"
       }
     ],
     "correct": 2,
@@ -12074,19 +12074,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "22 April",
-        "as": "২২ এপ্ৰিল"
+        "as": "22 এপ্ৰিল"
       },
       {
         "en": "25 April",
-        "as": "২৫ এপ্ৰিল"
+        "as": "25 এপ্ৰিল"
       },
       {
         "en": "23 April",
-        "as": "২৩ এপ্ৰিল"
+        "as": "23 এপ্ৰিল"
       },
       {
         "en": "26 April",
-        "as": "২৬ এপ্ৰিল"
+        "as": "26 এপ্ৰিল"
       }
     ],
     "correct": 2,
@@ -12105,19 +12105,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "23 April",
-        "as": "২৩ এপ্ৰিল"
+        "as": "23 এপ্ৰিল"
       },
       {
         "en": "26 April",
-        "as": "২৬ এপ্ৰিল"
+        "as": "26 এপ্ৰিল"
       },
       {
         "en": "25 April",
-        "as": "২৫ এপ্ৰিল"
+        "as": "25 এপ্ৰিল"
       },
       {
         "en": "28 April",
-        "as": "২৮ এপ্ৰিল"
+        "as": "28 এপ্ৰিল"
       }
     ],
     "correct": 2,
@@ -12136,19 +12136,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "25 April",
-        "as": "২৫ এপ্ৰিল"
+        "as": "25 এপ্ৰিল"
       },
       {
         "en": "23 April",
-        "as": "২৩ এপ্ৰিল"
+        "as": "23 এপ্ৰিল"
       },
       {
         "en": "28 April",
-        "as": "২৮ এপ্ৰিল"
+        "as": "28 এপ্ৰিল"
       },
       {
         "en": "26 April",
-        "as": "২৬ এপ্ৰিল"
+        "as": "26 এপ্ৰিল"
       }
     ],
     "correct": 3,
@@ -12167,19 +12167,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "28 April",
-        "as": "২৮ এপ্ৰিল"
+        "as": "28 এপ্ৰিল"
       },
       {
         "en": "26 April",
-        "as": "২৬ এপ্ৰিল"
+        "as": "26 এপ্ৰিল"
       },
       {
         "en": "25 April",
-        "as": "২৫ এপ্ৰিল"
+        "as": "25 এপ্ৰিল"
       },
       {
         "en": "1 May",
-        "as": "১ মে"
+        "as": "1 মে"
       }
     ],
     "correct": 0,
@@ -12198,19 +12198,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "28 April",
-        "as": "২৮ এপ্ৰিল"
+        "as": "28 এপ্ৰিল"
       },
       {
         "en": "26 April",
-        "as": "২৬ এপ্ৰিল"
+        "as": "26 এপ্ৰিল"
       },
       {
         "en": "1 May",
-        "as": "১ মে"
+        "as": "1 মে"
       },
       {
         "en": "29 April",
-        "as": "২৯ এপ্ৰিল"
+        "as": "29 এপ্ৰিল"
       }
     ],
     "correct": 3,
@@ -12229,19 +12229,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "30 April",
-        "as": "৩০ এপ্ৰিল"
+        "as": "30 এপ্ৰিল"
       },
       {
         "en": "29 April",
-        "as": "২৯ এপ্ৰিল"
+        "as": "29 এপ্ৰিল"
       },
       {
         "en": "28 April",
-        "as": "২৮ এপ্ৰিল"
+        "as": "28 এপ্ৰিল"
       },
       {
         "en": "1 May",
-        "as": "১ মে"
+        "as": "1 মে"
       }
     ],
     "correct": 0,
@@ -12260,19 +12260,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "30 April",
-        "as": "৩০ এপ্ৰিল"
+        "as": "30 এপ্ৰিল"
       },
       {
         "en": "3 May",
-        "as": "৩ মে"
+        "as": "3 মে"
       },
       {
         "en": "12 May",
-        "as": "১২ মে"
+        "as": "12 মে"
       },
       {
         "en": "1 May",
-        "as": "১ মে"
+        "as": "1 মে"
       }
     ],
     "correct": 3,
@@ -12291,19 +12291,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1 May",
-        "as": "১ মে"
+        "as": "1 মে"
       },
       {
         "en": "8 May",
-        "as": "৮ মে"
+        "as": "8 মে"
       },
       {
         "en": "3 May",
-        "as": "৩ মে"
+        "as": "3 মে"
       },
       {
         "en": "12 May",
-        "as": "১২ মে"
+        "as": "12 মে"
       }
     ],
     "correct": 2,
@@ -12322,19 +12322,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "5 May",
-        "as": "৫ মে"
+        "as": "5 মে"
       },
       {
         "en": "3 May",
-        "as": "৩ মে"
+        "as": "3 মে"
       },
       {
         "en": "8 May",
-        "as": "৮ মে"
+        "as": "8 মে"
       },
       {
         "en": "12 May",
-        "as": "১২ মে"
+        "as": "12 মে"
       }
     ],
     "correct": 0,
@@ -12353,19 +12353,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "8 May",
-        "as": "৮ মে"
+        "as": "8 মে"
       },
       {
         "en": "5 May",
-        "as": "৫ মে"
+        "as": "5 মে"
       },
       {
         "en": "12 May",
-        "as": "১২ মে"
+        "as": "12 মে"
       },
       {
         "en": "17 May",
-        "as": "১৭ মে"
+        "as": "17 মে"
       }
     ],
     "correct": 0,
@@ -12384,19 +12384,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "8 May",
-        "as": "৮ মে"
+        "as": "8 মে"
       },
       {
         "en": "12 May",
-        "as": "১২ মে"
+        "as": "12 মে"
       },
       {
         "en": "17 May",
-        "as": "১৭ মে"
+        "as": "17 মে"
       },
       {
         "en": "11 May",
-        "as": "১১ মে"
+        "as": "11 মে"
       }
     ],
     "correct": 3,
@@ -12415,19 +12415,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "11 May",
-        "as": "১১ মে"
+        "as": "11 মে"
       },
       {
         "en": "8 May",
-        "as": "৮ মে"
+        "as": "8 মে"
       },
       {
         "en": "12 May",
-        "as": "১২ মে"
+        "as": "12 মে"
       },
       {
         "en": "17 May",
-        "as": "১৭ মে"
+        "as": "17 মে"
       }
     ],
     "correct": 2,
@@ -12446,19 +12446,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "12 May",
-        "as": "১২ মে"
+        "as": "12 মে"
       },
       {
         "en": "15 May",
-        "as": "১৫ মে"
+        "as": "15 মে"
       },
       {
         "en": "17 May",
-        "as": "১৭ মে"
+        "as": "17 মে"
       },
       {
         "en": "18 May",
-        "as": "১৮ মে"
+        "as": "18 মে"
       }
     ],
     "correct": 1,
@@ -12477,19 +12477,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "17 May",
-        "as": "১৭ মে"
+        "as": "17 মে"
       },
       {
         "en": "15 May",
-        "as": "১৫ মে"
+        "as": "15 মে"
       },
       {
         "en": "18 May",
-        "as": "১৮ মে"
+        "as": "18 মে"
       },
       {
         "en": "22 May",
-        "as": "২২ মে"
+        "as": "22 মে"
       }
     ],
     "correct": 0,
@@ -12508,19 +12508,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "17 May",
-        "as": "১৭ মে"
+        "as": "17 মে"
       },
       {
         "en": "18 May",
-        "as": "১৮ মে"
+        "as": "18 মে"
       },
       {
         "en": "22 May",
-        "as": "২২ মে"
+        "as": "22 মে"
       },
       {
         "en": "29 May",
-        "as": "২৯ মে"
+        "as": "29 মে"
       }
     ],
     "correct": 1,
@@ -12539,19 +12539,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "18 May",
-        "as": "১৮ মে"
+        "as": "18 মে"
       },
       {
         "en": "22 May",
-        "as": "২২ মে"
+        "as": "22 মে"
       },
       {
         "en": "29 May",
-        "as": "২৯ মে"
+        "as": "29 মে"
       },
       {
         "en": "31 May",
-        "as": "৩১ মে"
+        "as": "31 মে"
       }
     ],
     "correct": 1,
@@ -12570,19 +12570,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "22 May",
-        "as": "২২ মে"
+        "as": "22 মে"
       },
       {
         "en": "29 May",
-        "as": "২৯ মে"
+        "as": "29 মে"
       },
       {
         "en": "31 May",
-        "as": "৩১ মে"
+        "as": "31 মে"
       },
       {
         "en": "5 June",
-        "as": "৫ জুন"
+        "as": "5 জুন"
       }
     ],
     "correct": 1,
@@ -12601,19 +12601,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "29 May",
-        "as": "২৯ মে"
+        "as": "29 মে"
       },
       {
         "en": "22 May",
-        "as": "২২ মে"
+        "as": "22 মে"
       },
       {
         "en": "5 June",
-        "as": "৫ জুন"
+        "as": "5 জুন"
       },
       {
         "en": "31 May",
-        "as": "৩১ মে"
+        "as": "31 মে"
       }
     ],
     "correct": 3,
@@ -12632,19 +12632,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "5 June",
-        "as": "৫ জুন"
+        "as": "5 জুন"
       },
       {
         "en": "31 May",
-        "as": "৩১ মে"
+        "as": "31 মে"
       },
       {
         "en": "8 June",
-        "as": "৮ জুন"
+        "as": "8 জুন"
       },
       {
         "en": "14 June",
-        "as": "১৪ জুন"
+        "as": "14 জুন"
       }
     ],
     "correct": 0,
@@ -12663,19 +12663,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "5 June",
-        "as": "৫ জুন"
+        "as": "5 জুন"
       },
       {
         "en": "14 June",
-        "as": "১৪ জুন"
+        "as": "14 জুন"
       },
       {
         "en": "21 June",
-        "as": "২১ জুন"
+        "as": "21 জুন"
       },
       {
         "en": "8 June",
-        "as": "৮ জুন"
+        "as": "8 জুন"
       }
     ],
     "correct": 3,
@@ -12694,19 +12694,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "8 June",
-        "as": "৮ জুন"
+        "as": "8 জুন"
       },
       {
         "en": "21 June",
-        "as": "২১ জুন"
+        "as": "21 জুন"
       },
       {
         "en": "14 June",
-        "as": "১৪ জুন"
+        "as": "14 জুন"
       },
       {
         "en": "20 June",
-        "as": "২০ জুন"
+        "as": "20 জুন"
       }
     ],
     "correct": 2,
@@ -12725,19 +12725,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "12 June",
-        "as": "১২ জুন"
+        "as": "12 জুন"
       },
       {
         "en": "14 June",
-        "as": "১৪ জুন"
+        "as": "14 জুন"
       },
       {
         "en": "20 June",
-        "as": "২০ জুন"
+        "as": "20 জুন"
       },
       {
         "en": "21 June",
-        "as": "২১ জুন"
+        "as": "21 জুন"
       }
     ],
     "correct": 0,
@@ -12756,19 +12756,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "12 June",
-        "as": "১২ জুন"
+        "as": "12 জুন"
       },
       {
         "en": "20 June",
-        "as": "২০ জুন"
+        "as": "20 জুন"
       },
       {
         "en": "21 June",
-        "as": "২১ জুন"
+        "as": "21 জুন"
       },
       {
         "en": "26 June",
-        "as": "২৬ জুন"
+        "as": "26 জুন"
       }
     ],
     "correct": 1,
@@ -12787,19 +12787,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "20 June",
-        "as": "২০ জুন"
+        "as": "20 জুন"
       },
       {
         "en": "21 June",
-        "as": "২১ জুন"
+        "as": "21 জুন"
       },
       {
         "en": "26 June",
-        "as": "২৬ জুন"
+        "as": "26 জুন"
       },
       {
         "en": "11 July",
-        "as": "১১ জুলাই"
+        "as": "11 জুলাই"
       }
     ],
     "correct": 1,
@@ -12818,19 +12818,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "21 June",
-        "as": "২১ জুন"
+        "as": "21 জুন"
       },
       {
         "en": "20 June",
-        "as": "২০ জুন"
+        "as": "20 জুন"
       },
       {
         "en": "26 June",
-        "as": "২৬ জুন"
+        "as": "26 জুন"
       },
       {
         "en": "11 July",
-        "as": "১১ জুলাই"
+        "as": "11 জুলাই"
       }
     ],
     "correct": 2,
@@ -12849,19 +12849,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "26 June",
-        "as": "২৬ জুন"
+        "as": "26 জুন"
       },
       {
         "en": "28 July",
-        "as": "২৮ জুলাই"
+        "as": "28 জুলাই"
       },
       {
         "en": "11 July",
-        "as": "১১ জুলাই"
+        "as": "11 জুলাই"
       },
       {
         "en": "29 July",
-        "as": "২৯ জুলাই"
+        "as": "29 জুলাই"
       }
     ],
     "correct": 2,
@@ -12880,19 +12880,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "11 July",
-        "as": "১১ জুলাই"
+        "as": "11 জুলাই"
       },
       {
         "en": "29 July",
-        "as": "২৯ জুলাই"
+        "as": "29 জুলাই"
       },
       {
         "en": "30 July",
-        "as": "৩০ জুলাই"
+        "as": "30 জুলাই"
       },
       {
         "en": "28 July",
-        "as": "২৮ জুলাই"
+        "as": "28 জুলাই"
       }
     ],
     "correct": 3,
@@ -12911,19 +12911,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "28 July",
-        "as": "২৮ জুলাই"
+        "as": "28 জুলাই"
       },
       {
         "en": "30 July",
-        "as": "৩০ জুলাই"
+        "as": "30 জুলাই"
       },
       {
         "en": "6 August",
-        "as": "৬ আগষ্ট"
+        "as": "6 আগষ্ট"
       },
       {
         "en": "29 July",
-        "as": "২৯ জুলাই"
+        "as": "29 জুলাই"
       }
     ],
     "correct": 3,
@@ -12942,19 +12942,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "29 July",
-        "as": "২৯ জুলাই"
+        "as": "29 জুলাই"
       },
       {
         "en": "30 July",
-        "as": "৩০ জুলাই"
+        "as": "30 জুলাই"
       },
       {
         "en": "28 July",
-        "as": "২৮ জুলাই"
+        "as": "28 জুলাই"
       },
       {
         "en": "6 August",
-        "as": "৬ আগষ্ট"
+        "as": "6 আগষ্ট"
       }
     ],
     "correct": 1,
@@ -12973,19 +12973,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "9 August",
-        "as": "৯ আগষ্ট"
+        "as": "9 আগষ্ট"
       },
       {
         "en": "12 August",
-        "as": "১২ আগষ্ট"
+        "as": "12 আগষ্ট"
       },
       {
         "en": "15 August",
-        "as": "১৫ আগষ্ট"
+        "as": "15 আগষ্ট"
       },
       {
         "en": "6 August",
-        "as": "৬ আগষ্ট"
+        "as": "6 আগষ্ট"
       }
     ],
     "correct": 3,
@@ -13004,19 +13004,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "6 August",
-        "as": "৬ আগষ্ট"
+        "as": "6 আগষ্ট"
       },
       {
         "en": "9 August",
-        "as": "৯ আগষ্ট"
+        "as": "9 আগষ্ট"
       },
       {
         "en": "12 August",
-        "as": "১২ আগষ্ট"
+        "as": "12 আগষ্ট"
       },
       {
         "en": "15 August",
-        "as": "১৫ আগষ্ট"
+        "as": "15 আগষ্ট"
       }
     ],
     "correct": 1,
@@ -13035,19 +13035,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "6 August",
-        "as": "৬ আগষ্ট"
+        "as": "6 আগষ্ট"
       },
       {
         "en": "9 August",
-        "as": "৯ আগষ্ট"
+        "as": "9 আগষ্ট"
       },
       {
         "en": "12 August",
-        "as": "১২ আগষ্ট"
+        "as": "12 আগষ্ট"
       },
       {
         "en": "21 August",
-        "as": "২১ আগষ্ট"
+        "as": "21 আগষ্ট"
       }
     ],
     "correct": 1,
@@ -13066,19 +13066,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "9 August",
-        "as": "৯ আগষ্ট"
+        "as": "9 আগষ্ট"
       },
       {
         "en": "12 August",
-        "as": "১২ আগষ্ট"
+        "as": "12 আগষ্ট"
       },
       {
         "en": "15 August",
-        "as": "১৫ আগষ্ট"
+        "as": "15 আগষ্ট"
       },
       {
         "en": "21 August",
-        "as": "২১ আগষ্ট"
+        "as": "21 আগষ্ট"
       }
     ],
     "correct": 1,
@@ -13097,19 +13097,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "9 August",
-        "as": "৯ আগষ্ট"
+        "as": "9 আগষ্ট"
       },
       {
         "en": "13 August",
-        "as": "১৩ আগষ্ট"
+        "as": "13 আগষ্ট"
       },
       {
         "en": "12 August",
-        "as": "১২ আগষ্ট"
+        "as": "12 আগষ্ট"
       },
       {
         "en": "21 August",
-        "as": "২১ আগষ্ট"
+        "as": "21 আগষ্ট"
       }
     ],
     "correct": 2,
@@ -13128,19 +13128,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "13 August",
-        "as": "১৩ আগষ্ট"
+        "as": "13 আগষ্ট"
       },
       {
         "en": "12 August",
-        "as": "১২ আগষ্ট"
+        "as": "12 আগষ্ট"
       },
       {
         "en": "19 August",
-        "as": "১৯ আগষ্ট"
+        "as": "19 আগষ্ট"
       },
       {
         "en": "21 August",
-        "as": "২১ আগষ্ট"
+        "as": "21 আগষ্ট"
       }
     ],
     "correct": 0,
@@ -13159,19 +13159,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "13 August",
-        "as": "১৩ আগষ্ট"
+        "as": "13 আগষ্ট"
       },
       {
         "en": "19 August",
-        "as": "১৯ আগষ্ট"
+        "as": "19 আগষ্ট"
       },
       {
         "en": "20 August",
-        "as": "২০ আগষ্ট"
+        "as": "20 আগষ্ট"
       },
       {
         "en": "21 August",
-        "as": "২১ আগষ্ট"
+        "as": "21 আগষ্ট"
       }
     ],
     "correct": 1,
@@ -13190,19 +13190,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "19 August",
-        "as": "১৯ আগষ্ট"
+        "as": "19 আগষ্ট"
       },
       {
         "en": "21 August",
-        "as": "২১ আগষ্ট"
+        "as": "21 আগষ্ট"
       },
       {
         "en": "20 August",
-        "as": "২০ আগষ্ট"
+        "as": "20 আগষ্ট"
       },
       {
         "en": "29 August",
-        "as": "২৯ আগষ্ট"
+        "as": "29 আগষ্ট"
       }
     ],
     "correct": 2,
@@ -13221,19 +13221,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "20 August",
-        "as": "২০ আগষ্ট"
+        "as": "20 আগষ্ট"
       },
       {
         "en": "21 August",
-        "as": "২১ আগষ্ট"
+        "as": "21 আগষ্ট"
       },
       {
         "en": "29 August",
-        "as": "২৯ আগষ্ট"
+        "as": "29 আগষ্ট"
       },
       {
         "en": "30 August",
-        "as": "৩০ আগষ্ট"
+        "as": "30 আগষ্ট"
       }
     ],
     "correct": 1,
@@ -13252,19 +13252,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "29 August",
-        "as": "২৯ আগষ্ট"
+        "as": "29 আগষ্ট"
       },
       {
         "en": "21 August",
-        "as": "২১ আগষ্ট"
+        "as": "21 আগষ্ট"
       },
       {
         "en": "30 August",
-        "as": "৩০ আগষ্ট"
+        "as": "30 আগষ্ট"
       },
       {
         "en": "5 September",
-        "as": "৫ ছেপ্টেম্বৰ"
+        "as": "5 ছেপ্টেম্বৰ"
       }
     ],
     "correct": 0,
@@ -13283,19 +13283,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "29 August",
-        "as": "২৯ আগষ্ট"
+        "as": "29 আগষ্ট"
       },
       {
         "en": "30 August",
-        "as": "৩০ আগষ্ট"
+        "as": "30 আগষ্ট"
       },
       {
         "en": "21 August",
-        "as": "২১ আগষ্ট"
+        "as": "21 আগষ্ট"
       },
       {
         "en": "5 September",
-        "as": "৫ ছেপ্টেম্বৰ"
+        "as": "5 ছেপ্টেম্বৰ"
       }
     ],
     "correct": 1,
@@ -13314,19 +13314,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "30 August",
-        "as": "৩০ আগষ্ট"
+        "as": "30 আগষ্ট"
       },
       {
         "en": "8 September",
-        "as": "৮ ছেপ্টেম্বৰ"
+        "as": "8 ছেপ্টেম্বৰ"
       },
       {
         "en": "5 September",
-        "as": "৫ ছেপ্টেম্বৰ"
+        "as": "5 ছেপ্টেম্বৰ"
       },
       {
         "en": "14 September",
-        "as": "১৪ ছেপ্টেম্বৰ"
+        "as": "14 ছেপ্টেম্বৰ"
       }
     ],
     "correct": 2,
@@ -13345,19 +13345,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "5 September",
-        "as": "৫ ছেপ্টেম্বৰ"
+        "as": "5 ছেপ্টেম্বৰ"
       },
       {
         "en": "14 September",
-        "as": "১৪ ছেপ্টেম্বৰ"
+        "as": "14 ছেপ্টেম্বৰ"
       },
       {
         "en": "8 September",
-        "as": "৮ ছেপ্টেম্বৰ"
+        "as": "8 ছেপ্টেম্বৰ"
       },
       {
         "en": "16 September",
-        "as": "১৬ ছেপ্টেম্বৰ"
+        "as": "16 ছেপ্টেম্বৰ"
       }
     ],
     "correct": 2,
@@ -13376,19 +13376,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "5 September",
-        "as": "৫ ছেপ্টেম্বৰ"
+        "as": "5 ছেপ্টেম্বৰ"
       },
       {
         "en": "10 September",
-        "as": "১০ ছেপ্টেম্বৰ"
+        "as": "10 ছেপ্টেম্বৰ"
       },
       {
         "en": "16 September",
-        "as": "১৬ ছেপ্টেম্বৰ"
+        "as": "16 ছেপ্টেম্বৰ"
       },
       {
         "en": "8 September",
-        "as": "৮ ছেপ্টেম্বৰ"
+        "as": "8 ছেপ্টেম্বৰ"
       }
     ],
     "correct": 3,
@@ -13407,19 +13407,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "10 September",
-        "as": "১০ ছেপ্টেম্বৰ"
+        "as": "10 ছেপ্টেম্বৰ"
       },
       {
         "en": "8 September",
-        "as": "৮ ছেপ্টেম্বৰ"
+        "as": "8 ছেপ্টেম্বৰ"
       },
       {
         "en": "14 September",
-        "as": "১৪ ছেপ্টেম্বৰ"
+        "as": "14 ছেপ্টেম্বৰ"
       },
       {
         "en": "16 September",
-        "as": "১৬ ছেপ্টেম্বৰ"
+        "as": "16 ছেপ্টেম্বৰ"
       }
     ],
     "correct": 0,
@@ -13438,19 +13438,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "10 September",
-        "as": "১০ ছেপ্টেম্বৰ"
+        "as": "10 ছেপ্টেম্বৰ"
       },
       {
         "en": "16 September",
-        "as": "১৬ ছেপ্টেম্বৰ"
+        "as": "16 ছেপ্টেম্বৰ"
       },
       {
         "en": "21 September",
-        "as": "২১ ছেপ্টেম্বৰ"
+        "as": "21 ছেপ্টেম্বৰ"
       },
       {
         "en": "14 September",
-        "as": "১৪ ছেপ্টেম্বৰ"
+        "as": "14 ছেপ্টেম্বৰ"
       }
     ],
     "correct": 3,
@@ -13469,19 +13469,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "15 September",
-        "as": "১৫ ছেপ্টেম্বৰ"
+        "as": "15 ছেপ্টেম্বৰ"
       },
       {
         "en": "14 September",
-        "as": "১৪ ছেপ্টেম্বৰ"
+        "as": "14 ছেপ্টেম্বৰ"
       },
       {
         "en": "16 September",
-        "as": "১৬ ছেপ্টেম্বৰ"
+        "as": "16 ছেপ্টেম্বৰ"
       },
       {
         "en": "21 September",
-        "as": "২১ ছেপ্টেম্বৰ"
+        "as": "21 ছেপ্টেম্বৰ"
       }
     ],
     "correct": 0,
@@ -13500,19 +13500,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "16 September",
-        "as": "১৬ ছেপ্টেম্বৰ"
+        "as": "16 ছেপ্টেম্বৰ"
       },
       {
         "en": "15 September",
-        "as": "১৫ ছেপ্টেম্বৰ"
+        "as": "15 ছেপ্টেম্বৰ"
       },
       {
         "en": "21 September",
-        "as": "২১ ছেপ্টেম্বৰ"
+        "as": "21 ছেপ্টেম্বৰ"
       },
       {
         "en": "22 September",
-        "as": "২২ ছেপ্টেম্বৰ"
+        "as": "22 ছেপ্টেম্বৰ"
       }
     ],
     "correct": 0,
@@ -13531,19 +13531,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "17 September",
-        "as": "১৭ ছেপ্টেম্বৰ"
+        "as": "17 ছেপ্টেম্বৰ"
       },
       {
         "en": "16 September",
-        "as": "১৬ ছেপ্টেম্বৰ"
+        "as": "16 ছেপ্টেম্বৰ"
       },
       {
         "en": "21 September",
-        "as": "২১ ছেপ্টেম্বৰ"
+        "as": "21 ছেপ্টেম্বৰ"
       },
       {
         "en": "25 September",
-        "as": "২৫ ছেপ্টেম্বৰ"
+        "as": "25 ছেপ্টেম্বৰ"
       }
     ],
     "correct": 0,
@@ -13562,19 +13562,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "17 September",
-        "as": "১৭ ছেপ্টেম্বৰ"
+        "as": "17 ছেপ্টেম্বৰ"
       },
       {
         "en": "22 September",
-        "as": "২২ ছেপ্টেম্বৰ"
+        "as": "22 ছেপ্টেম্বৰ"
       },
       {
         "en": "27 September",
-        "as": "২৭ ছেপ্টেম্বৰ"
+        "as": "27 ছেপ্টেম্বৰ"
       },
       {
         "en": "21 September",
-        "as": "২১ ছেপ্টেম্বৰ"
+        "as": "21 ছেপ্টেম্বৰ"
       }
     ],
     "correct": 3,
@@ -13593,19 +13593,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "17 September",
-        "as": "১৭ ছেপ্টেম্বৰ"
+        "as": "17 ছেপ্টেম্বৰ"
       },
       {
         "en": "22 September",
-        "as": "২২ ছেপ্টেম্বৰ"
+        "as": "22 ছেপ্টেম্বৰ"
       },
       {
         "en": "21 September",
-        "as": "২১ ছেপ্টেম্বৰ"
+        "as": "21 ছেপ্টেম্বৰ"
       },
       {
         "en": "29 September",
-        "as": "২৯ ছেপ্টেম্বৰ"
+        "as": "29 ছেপ্টেম্বৰ"
       }
     ],
     "correct": 2,
@@ -13624,19 +13624,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "21 September",
-        "as": "২১ ছেপ্টেম্বৰ"
+        "as": "21 ছেপ্টেম্বৰ"
       },
       {
         "en": "25 September",
-        "as": "২৫ ছেপ্টেম্বৰ"
+        "as": "25 ছেপ্টেম্বৰ"
       },
       {
         "en": "29 September",
-        "as": "২৯ ছেপ্টেম্বৰ"
+        "as": "29 ছেপ্টেম্বৰ"
       },
       {
         "en": "22 September",
-        "as": "২২ ছেপ্টেম্বৰ"
+        "as": "22 ছেপ্টেম্বৰ"
       }
     ],
     "correct": 3,
@@ -13655,19 +13655,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "22 September",
-        "as": "২২ ছেপ্টেম্বৰ"
+        "as": "22 ছেপ্টেম্বৰ"
       },
       {
         "en": "27 September",
-        "as": "২৭ ছেপ্টেম্বৰ"
+        "as": "27 ছেপ্টেম্বৰ"
       },
       {
         "en": "25 September",
-        "as": "২৫ ছেপ্টেম্বৰ"
+        "as": "25 ছেপ্টেম্বৰ"
       },
       {
         "en": "29 September",
-        "as": "২৯ ছেপ্টেম্বৰ"
+        "as": "29 ছেপ্টেম্বৰ"
       }
     ],
     "correct": 2,
@@ -13686,19 +13686,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "25 September",
-        "as": "২৫ ছেপ্টেম্বৰ"
+        "as": "25 ছেপ্টেম্বৰ"
       },
       {
         "en": "28 September",
-        "as": "২৮ ছেপ্টেম্বৰ"
+        "as": "28 ছেপ্টেম্বৰ"
       },
       {
         "en": "29 September",
-        "as": "২৯ ছেপ্টেম্বৰ"
+        "as": "29 ছেপ্টেম্বৰ"
       },
       {
         "en": "27 September",
-        "as": "২৭ ছেপ্টেম্বৰ"
+        "as": "27 ছেপ্টেম্বৰ"
       }
     ],
     "correct": 3,
@@ -13717,19 +13717,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "27 September",
-        "as": "২৭ ছেপ্টেম্বৰ"
+        "as": "27 ছেপ্টেম্বৰ"
       },
       {
         "en": "28 September",
-        "as": "২৮ ছেপ্টেম্বৰ"
+        "as": "28 ছেপ্টেম্বৰ"
       },
       {
         "en": "29 September",
-        "as": "২৯ ছেপ্টেম্বৰ"
+        "as": "29 ছেপ্টেম্বৰ"
       },
       {
         "en": "30 September",
-        "as": "৩০ ছেপ্টেম্বৰ"
+        "as": "30 ছেপ্টেম্বৰ"
       }
     ],
     "correct": 1,
@@ -13748,19 +13748,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "28 September",
-        "as": "২৮ ছেপ্টেম্বৰ"
+        "as": "28 ছেপ্টেম্বৰ"
       },
       {
         "en": "27 September",
-        "as": "২৭ ছেপ্টেম্বৰ"
+        "as": "27 ছেপ্টেম্বৰ"
       },
       {
         "en": "29 September",
-        "as": "২৯ ছেপ্টেম্বৰ"
+        "as": "29 ছেপ্টেম্বৰ"
       },
       {
         "en": "30 September",
-        "as": "৩০ ছেপ্টেম্বৰ"
+        "as": "30 ছেপ্টেম্বৰ"
       }
     ],
     "correct": 2,
@@ -13779,19 +13779,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "29 September",
-        "as": "২৯ ছেপ্টেম্বৰ"
+        "as": "29 ছেপ্টেম্বৰ"
       },
       {
         "en": "30 September",
-        "as": "৩০ ছেপ্টেম্বৰ"
+        "as": "30 ছেপ্টেম্বৰ"
       },
       {
         "en": "28 September",
-        "as": "২৮ ছেপ্টেম্বৰ"
+        "as": "28 ছেপ্টেম্বৰ"
       },
       {
         "en": "1 October",
-        "as": "১ অক্টোবৰ"
+        "as": "1 অক্টোবৰ"
       }
     ],
     "correct": 1,
@@ -13810,19 +13810,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "30 September",
-        "as": "৩০ ছেপ্টেম্বৰ"
+        "as": "30 ছেপ্টেম্বৰ"
       },
       {
         "en": "1 October",
-        "as": "১ অক্টোবৰ"
+        "as": "1 অক্টোবৰ"
       },
       {
         "en": "2 October",
-        "as": "২ অক্টোবৰ"
+        "as": "2 অক্টোবৰ"
       },
       {
         "en": "4 October",
-        "as": "৪ অক্টোবৰ"
+        "as": "4 অক্টোবৰ"
       }
     ],
     "correct": 1,
@@ -13841,19 +13841,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "30 September",
-        "as": "৩০ ছেপ্টেম্বৰ"
+        "as": "30 ছেপ্টেম্বৰ"
       },
       {
         "en": "2 October",
-        "as": "২ অক্টোবৰ"
+        "as": "2 অক্টোবৰ"
       },
       {
         "en": "4 October",
-        "as": "৪ অক্টোবৰ"
+        "as": "4 অক্টোবৰ"
       },
       {
         "en": "1 October",
-        "as": "১ অক্টোবৰ"
+        "as": "1 অক্টোবৰ"
       }
     ],
     "correct": 3,
@@ -13872,19 +13872,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1 October",
-        "as": "১ অক্টোবৰ"
+        "as": "1 অক্টোবৰ"
       },
       {
         "en": "4 October",
-        "as": "৪ অক্টোবৰ"
+        "as": "4 অক্টোবৰ"
       },
       {
         "en": "14 November",
-        "as": "১৪ নৱেম্বৰ"
+        "as": "14 নৱেম্বৰ"
       },
       {
         "en": "2 October",
-        "as": "২ অক্টোবৰ"
+        "as": "2 অক্টোবৰ"
       }
     ],
     "correct": 3,
@@ -13903,19 +13903,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1 October",
-        "as": "১ অক্টোবৰ"
+        "as": "1 অক্টোবৰ"
       },
       {
         "en": "4 October",
-        "as": "৪ অক্টোবৰ"
+        "as": "4 অক্টোবৰ"
       },
       {
         "en": "2 October",
-        "as": "২ অক্টোবৰ"
+        "as": "2 অক্টোবৰ"
       },
       {
         "en": "31 October",
-        "as": "৩১ অক্টোবৰ"
+        "as": "31 অক্টোবৰ"
       }
     ],
     "correct": 2,
@@ -13934,19 +13934,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "4 October",
-        "as": "৪ অক্টোবৰ"
+        "as": "4 অক্টোবৰ"
       },
       {
         "en": "2 October",
-        "as": "২ অক্টোবৰ"
+        "as": "2 অক্টোবৰ"
       },
       {
         "en": "5 October",
-        "as": "৫ অক্টোবৰ"
+        "as": "5 অক্টোবৰ"
       },
       {
         "en": "9 October",
-        "as": "৯ অক্টোবৰ"
+        "as": "9 অক্টোবৰ"
       }
     ],
     "correct": 0,
@@ -13965,19 +13965,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "4 October",
-        "as": "৪ অক্টোবৰ"
+        "as": "4 অক্টোবৰ"
       },
       {
         "en": "9 October",
-        "as": "৯ অক্টোবৰ"
+        "as": "9 অক্টোবৰ"
       },
       {
         "en": "10 October",
-        "as": "১০ অক্টোবৰ"
+        "as": "10 অক্টোবৰ"
       },
       {
         "en": "5 October",
-        "as": "৫ অক্টোবৰ"
+        "as": "5 অক্টোবৰ"
       }
     ],
     "correct": 3,
@@ -13996,19 +13996,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "8 October",
-        "as": "৮ অক্টোবৰ"
+        "as": "8 অক্টোবৰ"
       },
       {
         "en": "5 October",
-        "as": "৫ অক্টোবৰ"
+        "as": "5 অক্টোবৰ"
       },
       {
         "en": "9 October",
-        "as": "৯ অক্টোবৰ"
+        "as": "9 অক্টোবৰ"
       },
       {
         "en": "10 October",
-        "as": "১০ অক্টোবৰ"
+        "as": "10 অক্টোবৰ"
       }
     ],
     "correct": 0,
@@ -14027,19 +14027,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "8 October",
-        "as": "৮ অক্টোবৰ"
+        "as": "8 অক্টোবৰ"
       },
       {
         "en": "10 October",
-        "as": "১০ অক্টোবৰ"
+        "as": "10 অক্টোবৰ"
       },
       {
         "en": "9 October",
-        "as": "৯ অক্টোবৰ"
+        "as": "9 অক্টোবৰ"
       },
       {
         "en": "14 October",
-        "as": "১৪ অক্টোবৰ"
+        "as": "14 অক্টোবৰ"
       }
     ],
     "correct": 2,
@@ -14058,19 +14058,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "10 October",
-        "as": "১০ অক্টোবৰ"
+        "as": "10 অক্টোবৰ"
       },
       {
         "en": "9 October",
-        "as": "৯ অক্টোবৰ"
+        "as": "9 অক্টোবৰ"
       },
       {
         "en": "11 October",
-        "as": "১১ অক্টোবৰ"
+        "as": "11 অক্টোবৰ"
       },
       {
         "en": "14 October",
-        "as": "১৪ অক্টোবৰ"
+        "as": "14 অক্টোবৰ"
       }
     ],
     "correct": 0,
@@ -14089,19 +14089,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "10 October",
-        "as": "১০ অক্টোবৰ"
+        "as": "10 অক্টোবৰ"
       },
       {
         "en": "12 October",
-        "as": "১২ অক্টোবৰ"
+        "as": "12 অক্টোবৰ"
       },
       {
         "en": "11 October",
-        "as": "১১ অক্টোবৰ"
+        "as": "11 অক্টোবৰ"
       },
       {
         "en": "15 October",
-        "as": "১৫ অক্টোবৰ"
+        "as": "15 অক্টোবৰ"
       }
     ],
     "correct": 2,
@@ -14120,19 +14120,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "11 October",
-        "as": "১১ অক্টোবৰ"
+        "as": "11 অক্টোবৰ"
       },
       {
         "en": "14 October",
-        "as": "১৪ অক্টোবৰ"
+        "as": "14 অক্টোবৰ"
       },
       {
         "en": "12 October",
-        "as": "১২ অক্টোবৰ"
+        "as": "12 অক্টোবৰ"
       },
       {
         "en": "15 October",
-        "as": "১৫ অক্টোবৰ"
+        "as": "15 অক্টোবৰ"
       }
     ],
     "correct": 2,
@@ -14151,19 +14151,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "13 October",
-        "as": "১৩ অক্টোবৰ"
+        "as": "13 অক্টোবৰ"
       },
       {
         "en": "12 October",
-        "as": "১২ অক্টোবৰ"
+        "as": "12 অক্টোবৰ"
       },
       {
         "en": "14 October",
-        "as": "১৪ অক্টোবৰ"
+        "as": "14 অক্টোবৰ"
       },
       {
         "en": "16 October",
-        "as": "১৬ অক্টোবৰ"
+        "as": "16 অক্টোবৰ"
       }
     ],
     "correct": 0,
@@ -14182,19 +14182,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "14 October",
-        "as": "১৪ অক্টোবৰ"
+        "as": "14 অক্টোবৰ"
       },
       {
         "en": "13 October",
-        "as": "১৩ অক্টোবৰ"
+        "as": "13 অক্টোবৰ"
       },
       {
         "en": "15 October",
-        "as": "১৫ অক্টোবৰ"
+        "as": "15 অক্টোবৰ"
       },
       {
         "en": "16 October",
-        "as": "১৬ অক্টোবৰ"
+        "as": "16 অক্টোবৰ"
       }
     ],
     "correct": 0,
@@ -14213,19 +14213,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "14 October",
-        "as": "১৪ অক্টোবৰ"
+        "as": "14 অক্টোবৰ"
       },
       {
         "en": "16 October",
-        "as": "১৬ অক্টোবৰ"
+        "as": "16 অক্টোবৰ"
       },
       {
         "en": "17 October",
-        "as": "১৭ অক্টোবৰ"
+        "as": "17 অক্টোবৰ"
       },
       {
         "en": "15 October",
-        "as": "১৫ অক্টোবৰ"
+        "as": "15 অক্টোবৰ"
       }
     ],
     "correct": 3,
@@ -14244,19 +14244,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "14 October",
-        "as": "১৪ অক্টোবৰ"
+        "as": "14 অক্টোবৰ"
       },
       {
         "en": "16 October",
-        "as": "১৬ অক্টোবৰ"
+        "as": "16 অক্টোবৰ"
       },
       {
         "en": "17 October",
-        "as": "১৭ অক্টোবৰ"
+        "as": "17 অক্টোবৰ"
       },
       {
         "en": "15 October",
-        "as": "১৫ অক্টোবৰ"
+        "as": "15 অক্টোবৰ"
       }
     ],
     "correct": 3,
@@ -14275,19 +14275,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "16 October",
-        "as": "১৬ অক্টোবৰ"
+        "as": "16 অক্টোবৰ"
       },
       {
         "en": "15 October",
-        "as": "১৫ অক্টোবৰ"
+        "as": "15 অক্টোবৰ"
       },
       {
         "en": "17 October",
-        "as": "১৭ অক্টোবৰ"
+        "as": "17 অক্টোবৰ"
       },
       {
         "en": "20 October",
-        "as": "২০ অক্টোবৰ"
+        "as": "20 অক্টোবৰ"
       }
     ],
     "correct": 0,
@@ -14306,19 +14306,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "16 October",
-        "as": "১৬ অক্টোবৰ"
+        "as": "16 অক্টোবৰ"
       },
       {
         "en": "20 October",
-        "as": "২০ অক্টোবৰ"
+        "as": "20 অক্টোবৰ"
       },
       {
         "en": "17 October",
-        "as": "১৭ অক্টোবৰ"
+        "as": "17 অক্টোবৰ"
       },
       {
         "en": "24 October",
-        "as": "২৪ অক্টোবৰ"
+        "as": "24 অক্টোবৰ"
       }
     ],
     "correct": 2,
@@ -14337,19 +14337,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "17 October",
-        "as": "১৭ অক্টোবৰ"
+        "as": "17 অক্টোবৰ"
       },
       {
         "en": "24 October",
-        "as": "২৪ অক্টোবৰ"
+        "as": "24 অক্টোবৰ"
       },
       {
         "en": "29 October",
-        "as": "২৯ অক্টোবৰ"
+        "as": "29 অক্টোবৰ"
       },
       {
         "en": "20 October",
-        "as": "২০ অক্টোবৰ"
+        "as": "20 অক্টোবৰ"
       }
     ],
     "correct": 3,
@@ -14368,19 +14368,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "17 October",
-        "as": "১৭ অক্টোবৰ"
+        "as": "17 অক্টোবৰ"
       },
       {
         "en": "24 October",
-        "as": "২৪ অক্টোবৰ"
+        "as": "24 অক্টোবৰ"
       },
       {
         "en": "20 October",
-        "as": "২০ অক্টোবৰ"
+        "as": "20 অক্টোবৰ"
       },
       {
         "en": "29 October",
-        "as": "২৯ অক্টোবৰ"
+        "as": "29 অক্টোবৰ"
       }
     ],
     "correct": 2,
@@ -14399,19 +14399,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "24 October",
-        "as": "২৪ অক্টোবৰ"
+        "as": "24 অক্টোবৰ"
       },
       {
         "en": "20 October",
-        "as": "২০ অক্টোবৰ"
+        "as": "20 অক্টোবৰ"
       },
       {
         "en": "29 October",
-        "as": "২৯ অক্টোবৰ"
+        "as": "29 অক্টোবৰ"
       },
       {
         "en": "31 October",
-        "as": "৩১ অক্টোবৰ"
+        "as": "31 অক্টোবৰ"
       }
     ],
     "correct": 0,
@@ -14430,19 +14430,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "20 October",
-        "as": "২০ অক্টোবৰ"
+        "as": "20 অক্টোবৰ"
       },
       {
         "en": "29 October",
-        "as": "২৯ অক্টোবৰ"
+        "as": "29 অক্টোবৰ"
       },
       {
         "en": "24 October",
-        "as": "২৪ অক্টোবৰ"
+        "as": "24 অক্টোবৰ"
       },
       {
         "en": "31 October",
-        "as": "৩১ অক্টোবৰ"
+        "as": "31 অক্টোবৰ"
       }
     ],
     "correct": 2,
@@ -14461,19 +14461,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "24 October",
-        "as": "২৪ অক্টোবৰ"
+        "as": "24 অক্টোবৰ"
       },
       {
         "en": "31 October",
-        "as": "৩১ অক্টোবৰ"
+        "as": "31 অক্টোবৰ"
       },
       {
         "en": "29 October",
-        "as": "২৯ অক্টোবৰ"
+        "as": "29 অক্টোবৰ"
       },
       {
         "en": "1 November",
-        "as": "১ নৱেম্বৰ"
+        "as": "1 নৱেম্বৰ"
       }
     ],
     "correct": 2,
@@ -14492,19 +14492,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "29 October",
-        "as": "২৯ অক্টোবৰ"
+        "as": "29 অক্টোবৰ"
       },
       {
         "en": "31 October",
-        "as": "৩১ অক্টোবৰ"
+        "as": "31 অক্টোবৰ"
       },
       {
         "en": "1 November",
-        "as": "১ নৱেম্বৰ"
+        "as": "1 নৱেম্বৰ"
       },
       {
         "en": "30 October",
-        "as": "৩০ অক্টোবৰ"
+        "as": "30 অক্টোবৰ"
       }
     ],
     "correct": 3,
@@ -14523,19 +14523,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "30 October",
-        "as": "৩০ অক্টোবৰ"
+        "as": "30 অক্টোবৰ"
       },
       {
         "en": "1 November",
-        "as": "১ নৱেম্বৰ"
+        "as": "1 নৱেম্বৰ"
       },
       {
         "en": "14 November",
-        "as": "১৪ নৱেম্বৰ"
+        "as": "14 নৱেম্বৰ"
       },
       {
         "en": "31 October",
-        "as": "৩১ অক্টোবৰ"
+        "as": "31 অক্টোবৰ"
       }
     ],
     "correct": 3,
@@ -14554,19 +14554,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1 November",
-        "as": "১ নৱেম্বৰ"
+        "as": "1 নৱেম্বৰ"
       },
       {
         "en": "31 October",
-        "as": "৩১ অক্টোবৰ"
+        "as": "31 অক্টোবৰ"
       },
       {
         "en": "5 November",
-        "as": "৫ নৱেম্বৰ"
+        "as": "5 নৱেম্বৰ"
       },
       {
         "en": "7 November",
-        "as": "৭ নৱেম্বৰ"
+        "as": "7 নৱেম্বৰ"
       }
     ],
     "correct": 0,
@@ -14585,19 +14585,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1 November",
-        "as": "১ নৱেম্বৰ"
+        "as": "1 নৱেম্বৰ"
       },
       {
         "en": "5 November",
-        "as": "৫ নৱেম্বৰ"
+        "as": "5 নৱেম্বৰ"
       },
       {
         "en": "7 November",
-        "as": "৭ নৱেম্বৰ"
+        "as": "7 নৱেম্বৰ"
       },
       {
         "en": "10 November",
-        "as": "১০ নৱেম্বৰ"
+        "as": "10 নৱেম্বৰ"
       }
     ],
     "correct": 1,
@@ -14616,19 +14616,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "5 November",
-        "as": "৫ নৱেম্বৰ"
+        "as": "5 নৱেম্বৰ"
       },
       {
         "en": "10 November",
-        "as": "১০ নৱেম্বৰ"
+        "as": "10 নৱেম্বৰ"
       },
       {
         "en": "11 November",
-        "as": "১১ নৱেম্বৰ"
+        "as": "11 নৱেম্বৰ"
       },
       {
         "en": "7 November",
-        "as": "৭ নৱেম্বৰ"
+        "as": "7 নৱেম্বৰ"
       }
     ],
     "correct": 3,
@@ -14647,19 +14647,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "7 November",
-        "as": "৭ নৱেম্বৰ"
+        "as": "7 নৱেম্বৰ"
       },
       {
         "en": "8 November",
-        "as": "৮ নৱেম্বৰ"
+        "as": "8 নৱেম্বৰ"
       },
       {
         "en": "10 November",
-        "as": "১০ নৱেম্বৰ"
+        "as": "10 নৱেম্বৰ"
       },
       {
         "en": "11 November",
-        "as": "১১ নৱেম্বৰ"
+        "as": "11 নৱেম্বৰ"
       }
     ],
     "correct": 1,
@@ -14678,19 +14678,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "8 November",
-        "as": "৮ নৱেম্বৰ"
+        "as": "8 নৱেম্বৰ"
       },
       {
         "en": "11 November",
-        "as": "১১ নৱেম্বৰ"
+        "as": "11 নৱেম্বৰ"
       },
       {
         "en": "10 November",
-        "as": "১০ নৱেম্বৰ"
+        "as": "10 নৱেম্বৰ"
       },
       {
         "en": "12 November",
-        "as": "১২ নৱেম্বৰ"
+        "as": "12 নৱেম্বৰ"
       }
     ],
     "correct": 2,
@@ -14709,19 +14709,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "10 November",
-        "as": "১০ নৱেম্বৰ"
+        "as": "10 নৱেম্বৰ"
       },
       {
         "en": "12 November",
-        "as": "১২ নৱেম্বৰ"
+        "as": "12 নৱেম্বৰ"
       },
       {
         "en": "14 November",
-        "as": "১৪ নৱেম্বৰ"
+        "as": "14 নৱেম্বৰ"
       },
       {
         "en": "11 November",
-        "as": "১১ নৱেম্বৰ"
+        "as": "11 নৱেম্বৰ"
       }
     ],
     "correct": 3,
@@ -14740,19 +14740,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "12 November",
-        "as": "১২ নৱেম্বৰ"
+        "as": "12 নৱেম্বৰ"
       },
       {
         "en": "11 November",
-        "as": "১১ নৱেম্বৰ"
+        "as": "11 নৱেম্বৰ"
       },
       {
         "en": "14 November",
-        "as": "১৪ নৱেম্বৰ"
+        "as": "14 নৱেম্বৰ"
       },
       {
         "en": "16 November",
-        "as": "১৬ নৱেম্বৰ"
+        "as": "16 নৱেম্বৰ"
       }
     ],
     "correct": 0,
@@ -14771,19 +14771,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "12 November",
-        "as": "১২ নৱেম্বৰ"
+        "as": "12 নৱেম্বৰ"
       },
       {
         "en": "14 November",
-        "as": "১৪ নৱেম্বৰ"
+        "as": "14 নৱেম্বৰ"
       },
       {
         "en": "16 November",
-        "as": "১৬ নৱেম্বৰ"
+        "as": "16 নৱেম্বৰ"
       },
       {
         "en": "13 November",
-        "as": "১৩ নৱেম্বৰ"
+        "as": "13 নৱেম্বৰ"
       }
     ],
     "correct": 3,
@@ -14802,19 +14802,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "13 November",
-        "as": "১৩ নৱেম্বৰ"
+        "as": "13 নৱেম্বৰ"
       },
       {
         "en": "16 November",
-        "as": "১৬ নৱেম্বৰ"
+        "as": "16 নৱেম্বৰ"
       },
       {
         "en": "20 November",
-        "as": "২০ নৱেম্বৰ"
+        "as": "20 নৱেম্বৰ"
       },
       {
         "en": "14 November",
-        "as": "১৪ নৱেম্বৰ"
+        "as": "14 নৱেম্বৰ"
       }
     ],
     "correct": 3,
@@ -14833,19 +14833,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "13 November",
-        "as": "১৩ নৱেম্বৰ"
+        "as": "13 নৱেম্বৰ"
       },
       {
         "en": "16 November",
-        "as": "১৬ নৱেম্বৰ"
+        "as": "16 নৱেম্বৰ"
       },
       {
         "en": "20 November",
-        "as": "২০ নৱেম্বৰ"
+        "as": "20 নৱেম্বৰ"
       },
       {
         "en": "14 November",
-        "as": "১৪ নৱেম্বৰ"
+        "as": "14 নৱেম্বৰ"
       }
     ],
     "correct": 3,
@@ -14864,19 +14864,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "14 November",
-        "as": "১৪ নৱেম্বৰ"
+        "as": "14 নৱেম্বৰ"
       },
       {
         "en": "16 November",
-        "as": "১৬ নৱেম্বৰ"
+        "as": "16 নৱেম্বৰ"
       },
       {
         "en": "19 November",
-        "as": "১৯ নৱেম্বৰ"
+        "as": "19 নৱেম্বৰ"
       },
       {
         "en": "20 November",
-        "as": "২০ নৱেম্বৰ"
+        "as": "20 নৱেম্বৰ"
       }
     ],
     "correct": 1,
@@ -14926,19 +14926,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "16 November",
-        "as": "১৬ নৱেম্বৰ"
+        "as": "16 নৱেম্বৰ"
       },
       {
         "en": "20 November",
-        "as": "২০ নৱেম্বৰ"
+        "as": "20 নৱেম্বৰ"
       },
       {
         "en": "19 November",
-        "as": "১৯ নৱেম্বৰ"
+        "as": "19 নৱেম্বৰ"
       },
       {
         "en": "21 November",
-        "as": "২১ নৱেম্বৰ"
+        "as": "21 নৱেম্বৰ"
       }
     ],
     "correct": 2,
@@ -14957,19 +14957,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "19 November",
-        "as": "১৯ নৱেম্বৰ"
+        "as": "19 নৱেম্বৰ"
       },
       {
         "en": "21 November",
-        "as": "২১ নৱেম্বৰ"
+        "as": "21 নৱেম্বৰ"
       },
       {
         "en": "20 November",
-        "as": "২০ নৱেম্বৰ"
+        "as": "20 নৱেম্বৰ"
       },
       {
         "en": "25 November",
-        "as": "২৫ নৱেম্বৰ"
+        "as": "25 নৱেম্বৰ"
       }
     ],
     "correct": 2,
@@ -14988,19 +14988,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "20 November",
-        "as": "২০ নৱেম্বৰ"
+        "as": "20 নৱেম্বৰ"
       },
       {
         "en": "25 November",
-        "as": "২৫ নৱেম্বৰ"
+        "as": "25 নৱেম্বৰ"
       },
       {
         "en": "21 November",
-        "as": "২১ নৱেম্বৰ"
+        "as": "21 নৱেম্বৰ"
       },
       {
         "en": "26 November",
-        "as": "২৬ নৱেম্বৰ"
+        "as": "26 নৱেম্বৰ"
       }
     ],
     "correct": 2,
@@ -15019,19 +15019,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "20 November",
-        "as": "২০ নৱেম্বৰ"
+        "as": "20 নৱেম্বৰ"
       },
       {
         "en": "25 November",
-        "as": "২৫ নৱেম্বৰ"
+        "as": "25 নৱেম্বৰ"
       },
       {
         "en": "26 November",
-        "as": "২৬ নৱেম্বৰ"
+        "as": "26 নৱেম্বৰ"
       },
       {
         "en": "21 November",
-        "as": "২১ নৱেম্বৰ"
+        "as": "21 নৱেম্বৰ"
       }
     ],
     "correct": 3,
@@ -15050,19 +15050,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "25 November",
-        "as": "২৫ নৱেম্বৰ"
+        "as": "25 নৱেম্বৰ"
       },
       {
         "en": "21 November",
-        "as": "২১ নৱেম্বৰ"
+        "as": "21 নৱেম্বৰ"
       },
       {
         "en": "26 November",
-        "as": "২৬ নৱেম্বৰ"
+        "as": "26 নৱেম্বৰ"
       },
       {
         "en": "1 December",
-        "as": "১ ডিচেম্বৰ"
+        "as": "1 ডিচেম্বৰ"
       }
     ],
     "correct": 0,
@@ -15081,19 +15081,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "26 November",
-        "as": "২৬ নৱেম্বৰ"
+        "as": "26 নৱেম্বৰ"
       },
       {
         "en": "25 November",
-        "as": "২৫ নৱেম্বৰ"
+        "as": "25 নৱেম্বৰ"
       },
       {
         "en": "1 December",
-        "as": "১ ডিচেম্বৰ"
+        "as": "1 ডিচেম্বৰ"
       },
       {
         "en": "2 December",
-        "as": "২ ডিচেম্বৰ"
+        "as": "2 ডিচেম্বৰ"
       }
     ],
     "correct": 0,
@@ -15112,19 +15112,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "25 November",
-        "as": "২৫ নৱেম্বৰ"
+        "as": "25 নৱেম্বৰ"
       },
       {
         "en": "26 November",
-        "as": "২৬ নৱেম্বৰ"
+        "as": "26 নৱেম্বৰ"
       },
       {
         "en": "1 December",
-        "as": "১ ডিচেম্বৰ"
+        "as": "1 ডিচেম্বৰ"
       },
       {
         "en": "2 December",
-        "as": "২ ডিচেম্বৰ"
+        "as": "2 ডিচেম্বৰ"
       }
     ],
     "correct": 1,
@@ -15143,19 +15143,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1 December",
-        "as": "১ ডিচেম্বৰ"
+        "as": "1 ডিচেম্বৰ"
       },
       {
         "en": "26 November",
-        "as": "২৬ নৱেম্বৰ"
+        "as": "26 নৱেম্বৰ"
       },
       {
         "en": "2 December",
-        "as": "২ ডিচেম্বৰ"
+        "as": "2 ডিচেম্বৰ"
       },
       {
         "en": "3 December",
-        "as": "৩ ডিচেম্বৰ"
+        "as": "3 ডিচেম্বৰ"
       }
     ],
     "correct": 0,
@@ -15174,19 +15174,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1 December",
-        "as": "১ ডিচেম্বৰ"
+        "as": "1 ডিচেম্বৰ"
       },
       {
         "en": "3 December",
-        "as": "৩ ডিচেম্বৰ"
+        "as": "3 ডিচেম্বৰ"
       },
       {
         "en": "4 December",
-        "as": "৪ ডিচেম্বৰ"
+        "as": "4 ডিচেম্বৰ"
       },
       {
         "en": "2 December",
-        "as": "২ ডিচেম্বৰ"
+        "as": "2 ডিচেম্বৰ"
       }
     ],
     "correct": 3,
@@ -15205,19 +15205,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1 December",
-        "as": "১ ডিচেম্বৰ"
+        "as": "1 ডিচেম্বৰ"
       },
       {
         "en": "2 December",
-        "as": "২ ডিচেম্বৰ"
+        "as": "2 ডিচেম্বৰ"
       },
       {
         "en": "3 December",
-        "as": "৩ ডিচেম্বৰ"
+        "as": "3 ডিচেম্বৰ"
       },
       {
         "en": "4 December",
-        "as": "৪ ডিচেম্বৰ"
+        "as": "4 ডিচেম্বৰ"
       }
     ],
     "correct": 1,
@@ -15236,19 +15236,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2 December",
-        "as": "২ ডিচেম্বৰ"
+        "as": "2 ডিচেম্বৰ"
       },
       {
         "en": "3 December",
-        "as": "৩ ডিচেম্বৰ"
+        "as": "3 ডিচেম্বৰ"
       },
       {
         "en": "4 December",
-        "as": "৪ ডিচেম্বৰ"
+        "as": "4 ডিচেম্বৰ"
       },
       {
         "en": "5 December",
-        "as": "৫ ডিচেম্বৰ"
+        "as": "5 ডিচেম্বৰ"
       }
     ],
     "correct": 1,
@@ -15267,19 +15267,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "3 December",
-        "as": "৩ ডিচেম্বৰ"
+        "as": "3 ডিচেম্বৰ"
       },
       {
         "en": "5 December",
-        "as": "৫ ডিচেম্বৰ"
+        "as": "5 ডিচেম্বৰ"
       },
       {
         "en": "7 December",
-        "as": "৭ ডিচেম্বৰ"
+        "as": "7 ডিচেম্বৰ"
       },
       {
         "en": "4 December",
-        "as": "৪ ডিচেম্বৰ"
+        "as": "4 ডিচেম্বৰ"
       }
     ],
     "correct": 3,
@@ -15298,19 +15298,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "5 December",
-        "as": "৫ ডিচেম্বৰ"
+        "as": "5 ডিচেম্বৰ"
       },
       {
         "en": "4 December",
-        "as": "৪ ডিচেম্বৰ"
+        "as": "4 ডিচেম্বৰ"
       },
       {
         "en": "7 December",
-        "as": "৭ ডিচেম্বৰ"
+        "as": "7 ডিচেম্বৰ"
       },
       {
         "en": "9 December",
-        "as": "৯ ডিচেম্বৰ"
+        "as": "9 ডিচেম্বৰ"
       }
     ],
     "correct": 0,
@@ -15329,19 +15329,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "4 December",
-        "as": "৪ ডিচেম্বৰ"
+        "as": "4 ডিচেম্বৰ"
       },
       {
         "en": "5 December",
-        "as": "৫ ডিচেম্বৰ"
+        "as": "5 ডিচেম্বৰ"
       },
       {
         "en": "7 December",
-        "as": "৭ ডিচেম্বৰ"
+        "as": "7 ডিচেম্বৰ"
       },
       {
         "en": "9 December",
-        "as": "৯ ডিচেম্বৰ"
+        "as": "9 ডিচেম্বৰ"
       }
     ],
     "correct": 1,
@@ -15360,19 +15360,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "5 December",
-        "as": "৫ ডিচেম্বৰ"
+        "as": "5 ডিচেম্বৰ"
       },
       {
         "en": "7 December",
-        "as": "৭ ডিচেম্বৰ"
+        "as": "7 ডিচেম্বৰ"
       },
       {
         "en": "9 December",
-        "as": "৯ ডিচেম্বৰ"
+        "as": "9 ডিচেম্বৰ"
       },
       {
         "en": "10 December",
-        "as": "১০ ডিচেম্বৰ"
+        "as": "10 ডিচেম্বৰ"
       }
     ],
     "correct": 1,
@@ -15391,19 +15391,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "7 December",
-        "as": "৭ ডিচেম্বৰ"
+        "as": "7 ডিচেম্বৰ"
       },
       {
         "en": "9 December",
-        "as": "৯ ডিচেম্বৰ"
+        "as": "9 ডিচেম্বৰ"
       },
       {
         "en": "10 December",
-        "as": "১০ ডিচেম্বৰ"
+        "as": "10 ডিচেম্বৰ"
       },
       {
         "en": "11 December",
-        "as": "১১ ডিচেম্বৰ"
+        "as": "11 ডিচেম্বৰ"
       }
     ],
     "correct": 1,
@@ -15422,19 +15422,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "10 December",
-        "as": "১০ ডিচেম্বৰ"
+        "as": "10 ডিচেম্বৰ"
       },
       {
         "en": "9 December",
-        "as": "৯ ডিচেম্বৰ"
+        "as": "9 ডিচেম্বৰ"
       },
       {
         "en": "11 December",
-        "as": "১১ ডিচেম্বৰ"
+        "as": "11 ডিচেম্বৰ"
       },
       {
         "en": "12 December",
-        "as": "১২ ডিচেম্বৰ"
+        "as": "12 ডিচেম্বৰ"
       }
     ],
     "correct": 0,
@@ -15453,19 +15453,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "10 December",
-        "as": "১০ ডিচেম্বৰ"
+        "as": "10 ডিচেম্বৰ"
       },
       {
         "en": "11 December",
-        "as": "১১ ডিচেম্বৰ"
+        "as": "11 ডিচেম্বৰ"
       },
       {
         "en": "12 December",
-        "as": "১২ ডিচেম্বৰ"
+        "as": "12 ডিচেম্বৰ"
       },
       {
         "en": "14 December",
-        "as": "১৪ ডিচেম্বৰ"
+        "as": "14 ডিচেম্বৰ"
       }
     ],
     "correct": 1,
@@ -15484,19 +15484,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "11 December",
-        "as": "১১ ডিচেম্বৰ"
+        "as": "11 ডিচেম্বৰ"
       },
       {
         "en": "12 December",
-        "as": "১২ ডিচেম্বৰ"
+        "as": "12 ডিচেম্বৰ"
       },
       {
         "en": "14 December",
-        "as": "১৪ ডিচেম্বৰ"
+        "as": "14 ডিচেম্বৰ"
       },
       {
         "en": "16 December",
-        "as": "১৬ ডিচেম্বৰ"
+        "as": "16 ডিচেম্বৰ"
       }
     ],
     "correct": 1,
@@ -15515,19 +15515,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "12 December",
-        "as": "১২ ডিচেম্বৰ"
+        "as": "12 ডিচেম্বৰ"
       },
       {
         "en": "16 December",
-        "as": "১৬ ডিচেম্বৰ"
+        "as": "16 ডিচেম্বৰ"
       },
       {
         "en": "14 December",
-        "as": "১৪ ডিচেম্বৰ"
+        "as": "14 ডিচেম্বৰ"
       },
       {
         "en": "18 December",
-        "as": "১৮ ডিচেম্বৰ"
+        "as": "18 ডিচেম্বৰ"
       }
     ],
     "correct": 2,
@@ -15546,25 +15546,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "14 December",
-        "as": "১৪ ডিচেম্বৰ"
+        "as": "14 ডিচেম্বৰ"
       },
       {
         "en": "16 December",
-        "as": "১৬ ডিচেম্বৰ"
+        "as": "16 ডিচেম্বৰ"
       },
       {
         "en": "18 December",
-        "as": "১৮ ডিচেম্বৰ"
+        "as": "18 ডিচেম্বৰ"
       },
       {
         "en": "19 December",
-        "as": "১৯ ডিচেম্বৰ"
+        "as": "19 ডিচেম্বৰ"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "It marks the 1971 war victory, which is why the date is named. The others are other days.",
-      "as": "ই ১৯৭১ যুদ্ধ বিজয় স্মৰণ কৰে, সেয়ে তাৰিখৰ নাম। বাকীবোৰ আন দিৱস।"
+      "as": "ই 1971 যুদ্ধ বিজয় স্মৰণ কৰে, সেয়ে তাৰিখৰ নাম। বাকীবোৰ আন দিৱস।"
     }
   },
   {
@@ -15577,19 +15577,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "16 December",
-        "as": "১৬ ডিচেম্বৰ"
+        "as": "16 ডিচেম্বৰ"
       },
       {
         "en": "19 December",
-        "as": "১৯ ডিচেম্বৰ"
+        "as": "19 ডিচেম্বৰ"
       },
       {
         "en": "18 December",
-        "as": "১৮ ডিচেম্বৰ"
+        "as": "18 ডিচেম্বৰ"
       },
       {
         "en": "20 December",
-        "as": "২০ ডিচেম্বৰ"
+        "as": "20 ডিচেম্বৰ"
       }
     ],
     "correct": 2,
@@ -15608,19 +15608,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "16 December",
-        "as": "১৬ ডিচেম্বৰ"
+        "as": "16 ডিচেম্বৰ"
       },
       {
         "en": "19 December",
-        "as": "১৯ ডিচেম্বৰ"
+        "as": "19 ডিচেম্বৰ"
       },
       {
         "en": "20 December",
-        "as": "২০ ডিচেম্বৰ"
+        "as": "20 ডিচেম্বৰ"
       },
       {
         "en": "18 December",
-        "as": "১৮ ডিচেম্বৰ"
+        "as": "18 ডিচেম্বৰ"
       }
     ],
     "correct": 3,
@@ -15639,19 +15639,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "18 December",
-        "as": "১৮ ডিচেম্বৰ"
+        "as": "18 ডিচেম্বৰ"
       },
       {
         "en": "20 December",
-        "as": "২০ ডিচেম্বৰ"
+        "as": "20 ডিচেম্বৰ"
       },
       {
         "en": "22 December",
-        "as": "২২ ডিচেম্বৰ"
+        "as": "22 ডিচেম্বৰ"
       },
       {
         "en": "19 December",
-        "as": "১৯ ডিচেম্বৰ"
+        "as": "19 ডিচেম্বৰ"
       }
     ],
     "correct": 3,
@@ -15670,19 +15670,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "22 December",
-        "as": "২২ ডিচেম্বৰ"
+        "as": "22 ডিচেম্বৰ"
       },
       {
         "en": "19 December",
-        "as": "১৯ ডিচেম্বৰ"
+        "as": "19 ডিচেম্বৰ"
       },
       {
         "en": "23 December",
-        "as": "২৩ ডিচেম্বৰ"
+        "as": "23 ডিচেম্বৰ"
       },
       {
         "en": "25 December",
-        "as": "২৫ ডিচেম্বৰ"
+        "as": "25 ডিচেম্বৰ"
       }
     ],
     "correct": 0,
@@ -15701,19 +15701,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "22 December",
-        "as": "২২ ডিচেম্বৰ"
+        "as": "22 ডিচেম্বৰ"
       },
       {
         "en": "25 December",
-        "as": "২৫ ডিচেম্বৰ"
+        "as": "25 ডিচেম্বৰ"
       },
       {
         "en": "23 December",
-        "as": "২৩ ডিচেম্বৰ"
+        "as": "23 ডিচেম্বৰ"
       },
       {
         "en": "31 December",
-        "as": "৩১ ডিচেম্বৰ"
+        "as": "31 ডিচেম্বৰ"
       }
     ],
     "correct": 2,
@@ -15732,19 +15732,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "24 December",
-        "as": "২৪ ডিচেম্বৰ"
+        "as": "24 ডিচেম্বৰ"
       },
       {
         "en": "23 December",
-        "as": "২৩ ডিচেম্বৰ"
+        "as": "23 ডিচেম্বৰ"
       },
       {
         "en": "25 December",
-        "as": "২৫ ডিচেম্বৰ"
+        "as": "25 ডিচেম্বৰ"
       },
       {
         "en": "31 December",
-        "as": "৩১ ডিচেম্বৰ"
+        "as": "31 ডিচেম্বৰ"
       }
     ],
     "correct": 2,
@@ -15763,19 +15763,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "25 December",
-        "as": "২৫ ডিচেম্বৰ"
+        "as": "25 ডিচেম্বৰ"
       },
       {
         "en": "24 December",
-        "as": "২৪ ডিচেম্বৰ"
+        "as": "24 ডিচেম্বৰ"
       },
       {
         "en": "31 December",
-        "as": "৩১ ডিচেম্বৰ"
+        "as": "31 ডিচেম্বৰ"
       },
       {
         "en": "26 January",
-        "as": "২৬ জানুৱাৰী"
+        "as": "26 জানুৱাৰী"
       }
     ],
     "correct": 0,
@@ -15794,19 +15794,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "25 December",
-        "as": "২৫ ডিচেম্বৰ"
+        "as": "25 ডিচেম্বৰ"
       },
       {
         "en": "31 December",
-        "as": "৩১ ডিচেম্বৰ"
+        "as": "31 ডিচেম্বৰ"
       },
       {
         "en": "1 January",
-        "as": "১ জানুৱাৰী"
+        "as": "1 জানুৱাৰী"
       },
       {
         "en": "30 December",
-        "as": "৩০ ডিচেম্বৰ"
+        "as": "30 ডিচেম্বৰ"
       }
     ],
     "correct": 1,
@@ -15825,19 +15825,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1 December",
-        "as": "১ ডিচেম্বৰ"
+        "as": "1 ডিচেম্বৰ"
       },
       {
         "en": "3 December",
-        "as": "৩ ডিচেম্বৰ"
+        "as": "3 ডিচেম্বৰ"
       },
       {
         "en": "2 December",
-        "as": "২ ডিচেম্বৰ"
+        "as": "2 ডিচেম্বৰ"
       },
       {
         "en": "4 December",
-        "as": "৪ ডিচেম্বৰ"
+        "as": "4 ডিচেম্বৰ"
       }
     ],
     "correct": 2,
@@ -15856,19 +15856,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2 December",
-        "as": "২ ডিচেম্বৰ"
+        "as": "2 ডিচেম্বৰ"
       },
       {
         "en": "4 December",
-        "as": "৪ ডিচেম্বৰ"
+        "as": "4 ডিচেম্বৰ"
       },
       {
         "en": "5 December",
-        "as": "৫ ডিচেম্বৰ"
+        "as": "5 ডিচেম্বৰ"
       },
       {
         "en": "7 December",
-        "as": "৭ ডিচেম্বৰ"
+        "as": "7 ডিচেম্বৰ"
       }
     ],
     "correct": 1,
@@ -15887,19 +15887,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "4 December",
-        "as": "৪ ডিচেম্বৰ"
+        "as": "4 ডিচেম্বৰ"
       },
       {
         "en": "2 December",
-        "as": "২ ডিচেম্বৰ"
+        "as": "2 ডিচেম্বৰ"
       },
       {
         "en": "5 December",
-        "as": "৫ ডিচেম্বৰ"
+        "as": "5 ডিচেম্বৰ"
       },
       {
         "en": "7 December",
-        "as": "৭ ডিচেম্বৰ"
+        "as": "7 ডিচেম্বৰ"
       }
     ],
     "correct": 0,
@@ -15918,19 +15918,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "18 December",
-        "as": "১৮ ডিচেম্বৰ"
+        "as": "18 ডিচেম্বৰ"
       },
       {
         "en": "19 December",
-        "as": "১৯ ডিচেম্বৰ"
+        "as": "19 ডিচেম্বৰ"
       },
       {
         "en": "22 December",
-        "as": "২২ ডিচেম্বৰ"
+        "as": "22 ডিচেম্বৰ"
       },
       {
         "en": "20 December",
-        "as": "২০ ডিচেম্বৰ"
+        "as": "20 ডিচেম্বৰ"
       }
     ],
     "correct": 3,
@@ -15949,19 +15949,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "22 December",
-        "as": "২২ ডিচেম্বৰ"
+        "as": "22 ডিচেম্বৰ"
       },
       {
         "en": "25 December",
-        "as": "২৫ ডিচেম্বৰ"
+        "as": "25 ডিচেম্বৰ"
       },
       {
         "en": "24 December",
-        "as": "২৪ ডিচেম্বৰ"
+        "as": "24 ডিচেম্বৰ"
       },
       {
         "en": "31 December",
-        "as": "৩১ ডিচেম্বৰ"
+        "as": "31 ডিচেম্বৰ"
       }
     ],
     "correct": 2,
@@ -15980,19 +15980,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "15 January",
-        "as": "১৫ জানুৱাৰী"
+        "as": "15 জানুৱাৰী"
       },
       {
         "en": "26 January",
-        "as": "২৬ জানুৱাৰী"
+        "as": "26 জানুৱাৰী"
       },
       {
         "en": "24 January",
-        "as": "২৪ জানুৱাৰী"
+        "as": "24 জানুৱাৰী"
       },
       {
         "en": "30 January",
-        "as": "৩০ জানুৱাৰী"
+        "as": "30 জানুৱাৰী"
       }
     ],
     "correct": 2,
@@ -16011,19 +16011,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "10 January",
-        "as": "১০ জানুৱাৰী"
+        "as": "10 জানুৱাৰী"
       },
       {
         "en": "12 January",
-        "as": "১২ জানুৱাৰী"
+        "as": "12 জানুৱাৰী"
       },
       {
         "en": "15 January",
-        "as": "১৫ জানুৱাৰী"
+        "as": "15 জানুৱাৰী"
       },
       {
         "en": "14 January",
-        "as": "১৪ জানুৱাৰী"
+        "as": "14 জানুৱাৰী"
       }
     ],
     "correct": 3,
@@ -16042,19 +16042,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "24 January",
-        "as": "২৪ জানুৱাৰী"
+        "as": "24 জানুৱাৰী"
       },
       {
         "en": "30 January",
-        "as": "৩০ জানুৱাৰী"
+        "as": "30 জানুৱাৰী"
       },
       {
         "en": "26 January",
-        "as": "২৬ জানুৱাৰী"
+        "as": "26 জানুৱাৰী"
       },
       {
         "en": "4 February",
-        "as": "৪ ফেব্ৰুৱাৰী"
+        "as": "4 ফেব্ৰুৱাৰী"
       }
     ],
     "correct": 1,
@@ -16073,19 +16073,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "10 February",
-        "as": "১০ ফেব্ৰুৱাৰী"
+        "as": "10 ফেব্ৰুৱাৰী"
       },
       {
         "en": "4 February",
-        "as": "৪ ফেব্ৰুৱাৰী"
+        "as": "4 ফেব্ৰুৱাৰী"
       },
       {
         "en": "13 February",
-        "as": "১৩ ফেব্ৰুৱাৰী"
+        "as": "13 ফেব্ৰুৱাৰী"
       },
       {
         "en": "21 February",
-        "as": "২১ ফেব্ৰুৱাৰী"
+        "as": "21 ফেব্ৰুৱাৰী"
       }
     ],
     "correct": 0,
@@ -16104,19 +16104,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "10 February",
-        "as": "১০ ফেব্ৰুৱাৰী"
+        "as": "10 ফেব্ৰুৱাৰী"
       },
       {
         "en": "13 February",
-        "as": "১৩ ফেব্ৰুৱাৰী"
+        "as": "13 ফেব্ৰুৱাৰী"
       },
       {
         "en": "21 February",
-        "as": "২১ ফেব্ৰুৱাৰী"
+        "as": "21 ফেব্ৰুৱাৰী"
       },
       {
         "en": "11 February",
-        "as": "১১ ফেব্ৰুৱাৰী"
+        "as": "11 ফেব্ৰুৱাৰী"
       }
     ],
     "correct": 3,
@@ -16135,19 +16135,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "11 February",
-        "as": "১১ ফেব্ৰুৱাৰী"
+        "as": "11 ফেব্ৰুৱাৰী"
       },
       {
         "en": "20 February",
-        "as": "২০ ফেব্ৰুৱাৰী"
+        "as": "20 ফেব্ৰুৱাৰী"
       },
       {
         "en": "21 February",
-        "as": "২১ ফেব্ৰুৱাৰী"
+        "as": "21 ফেব্ৰুৱাৰী"
       },
       {
         "en": "28 February",
-        "as": "২৮ ফেব্ৰুৱাৰী"
+        "as": "28 ফেব্ৰুৱাৰী"
       }
     ],
     "correct": 1,
@@ -16166,19 +16166,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "3 March",
-        "as": "৩ মাৰ্চ"
+        "as": "3 মাৰ্চ"
       },
       {
         "en": "8 March",
-        "as": "৮ মাৰ্চ"
+        "as": "8 মাৰ্চ"
       },
       {
         "en": "1 March",
-        "as": "১ মাৰ্চ"
+        "as": "1 মাৰ্চ"
       },
       {
         "en": "15 March",
-        "as": "১৫ মাৰ্চ"
+        "as": "15 মাৰ্চ"
       }
     ],
     "correct": 2,
@@ -16197,19 +16197,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "8 March",
-        "as": "৮ মাৰ্চ"
+        "as": "8 মাৰ্চ"
       },
       {
         "en": "15 March",
-        "as": "১৫ মাৰ্চ"
+        "as": "15 মাৰ্চ"
       },
       {
         "en": "14 March",
-        "as": "১৪ মাৰ্চ"
+        "as": "14 মাৰ্চ"
       },
       {
         "en": "20 March",
-        "as": "২০ মাৰ্চ"
+        "as": "20 মাৰ্চ"
       }
     ],
     "correct": 2,
@@ -16228,19 +16228,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "5 June",
-        "as": "৫ জুন"
+        "as": "5 জুন"
       },
       {
         "en": "8 June",
-        "as": "৮ জুন"
+        "as": "8 জুন"
       },
       {
         "en": "14 June",
-        "as": "১৪ জুন"
+        "as": "14 জুন"
       },
       {
         "en": "3 June",
-        "as": "৩ জুন"
+        "as": "3 জুন"
       }
     ],
     "correct": 3,
@@ -16321,19 +16321,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1900",
-        "as": "১৯০০"
+        "as": "1900"
       },
       {
         "en": "1904",
-        "as": "১৯০৪"
+        "as": "1904"
       },
       {
         "en": "1896",
-        "as": "১৮৯৬"
+        "as": "1896"
       },
       {
         "en": "1912",
-        "as": "১৯১২"
+        "as": "1912"
       }
     ],
     "correct": 2,
@@ -16502,7 +16502,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 2024 Summer Olympics were held in",
-      "as": "২০২৪ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "2024 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     },
     "options": [
       {
@@ -16525,7 +16525,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 2024 Summer Olympics were held in",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ২০২৪ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 2024 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     }
   },
   {
@@ -16533,7 +16533,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 2020 Summer Olympics were held in",
-      "as": "২০২০ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "2020 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     },
     "options": [
       {
@@ -16556,7 +16556,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 2020 Summer Olympics were held in",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ২০২০ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 2020 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     }
   },
   {
@@ -16564,7 +16564,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 2028 Summer Olympics will be held in",
-      "as": "২০২৮ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হ'ব"
+      "as": "2028 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হ'ব"
     },
     "options": [
       {
@@ -16587,7 +16587,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 2028 Summer Olympics will be held in",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ২০২৮ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হ'ব"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 2028 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হ'ব"
     }
   },
   {
@@ -16595,7 +16595,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 2032 Summer Olympics will be held in",
-      "as": "২০৩২ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হ'ব"
+      "as": "2032 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হ'ব"
     },
     "options": [
       {
@@ -16618,7 +16618,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 2032 Summer Olympics will be held in",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ২০৩২ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হ'ব"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 2032 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হ'ব"
     }
   },
   {
@@ -16626,7 +16626,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 2016 Summer Olympics were held in",
-      "as": "২০১৬ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "2016 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     },
     "options": [
       {
@@ -16649,7 +16649,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 2016 Summer Olympics were held in",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ২০১৬ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 2016 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     }
   },
   {
@@ -16657,7 +16657,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 2012 Summer Olympics were held in",
-      "as": "২০১২ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "2012 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     },
     "options": [
       {
@@ -16680,7 +16680,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 2012 Summer Olympics were held in",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ২০১২ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 2012 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     }
   },
   {
@@ -16688,7 +16688,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 2008 Summer Olympics were held in",
-      "as": "২০০৮ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "2008 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     },
     "options": [
       {
@@ -16711,7 +16711,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 2008 Summer Olympics were held in",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ২০০৮ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 2008 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     }
   },
   {
@@ -16719,7 +16719,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 2004 Summer Olympics were held in",
-      "as": "২০০৪ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "2004 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     },
     "options": [
       {
@@ -16742,7 +16742,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 2004 Summer Olympics were held in",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ২০০৪ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 2004 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     }
   },
   {
@@ -16750,7 +16750,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 2000 Summer Olympics were held in",
-      "as": "২০০০ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "2000 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     },
     "options": [
       {
@@ -16773,7 +16773,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 2000 Summer Olympics were held in",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ২০০০ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 2000 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     }
   },
   {
@@ -16781,7 +16781,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 1996 Summer Olympics were held in",
-      "as": "১৯৯৬ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "1996 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     },
     "options": [
       {
@@ -16804,7 +16804,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 1996 Summer Olympics were held in",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ১৯৯৬ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 1996 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     }
   },
   {
@@ -16812,7 +16812,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 1992 Summer Olympics were held in",
-      "as": "১৯৯২ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "1992 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     },
     "options": [
       {
@@ -16835,7 +16835,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 1992 Summer Olympics were held in",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ১৯৯২ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 1992 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     }
   },
   {
@@ -16843,7 +16843,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 1988 Summer Olympics were held in",
-      "as": "১৯৮৮ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "1988 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     },
     "options": [
       {
@@ -16866,7 +16866,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 1988 Summer Olympics were held in",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ১৯৮৮ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 1988 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     }
   },
   {
@@ -16874,7 +16874,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 1984 Summer Olympics were held in",
-      "as": "১৯৮৪ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "1984 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     },
     "options": [
       {
@@ -16897,7 +16897,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 1984 Summer Olympics were held in",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ১৯৮৪ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 1984 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     }
   },
   {
@@ -16905,7 +16905,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 1980 Summer Olympics were held in",
-      "as": "১৯৮০ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "1980 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     },
     "options": [
       {
@@ -16928,7 +16928,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 1980 Summer Olympics were held in",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ১৯৮০ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 1980 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     }
   },
   {
@@ -16936,7 +16936,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 1976 Summer Olympics were held in",
-      "as": "১৯৭৬ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "1976 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     },
     "options": [
       {
@@ -16959,7 +16959,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 1976 Summer Olympics were held in",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ১৯৭৬ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 1976 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     }
   },
   {
@@ -16967,7 +16967,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 1972 Summer Olympics were held in",
-      "as": "১৯৭২ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "1972 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     },
     "options": [
       {
@@ -16990,7 +16990,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 1972 Summer Olympics were held in",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ১৯৭২ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 1972 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     }
   },
   {
@@ -16998,7 +16998,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 1964 Summer Olympics were held in",
-      "as": "১৯৬৪ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "1964 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     },
     "options": [
       {
@@ -17021,7 +17021,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 1964 Summer Olympics were held in",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ১৯৬৪ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 1964 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     }
   },
   {
@@ -17029,7 +17029,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 1960 Summer Olympics were held in",
-      "as": "১৯৬০ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "1960 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     },
     "options": [
       {
@@ -17052,7 +17052,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 1960 Summer Olympics were held in",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ১৯৬০ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 1960 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     }
   },
   {
@@ -17060,7 +17060,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 1956 Summer Olympics were held in",
-      "as": "১৯৫৬ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "1956 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     },
     "options": [
       {
@@ -17083,7 +17083,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 1956 Summer Olympics were held in",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ১৯৫৬ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 1956 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     }
   },
   {
@@ -17091,7 +17091,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 1952 Summer Olympics were held in",
-      "as": "১৯৫২ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "1952 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     },
     "options": [
       {
@@ -17114,7 +17114,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 1952 Summer Olympics were held in",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ১৯৫২ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 1952 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     }
   },
   {
@@ -17122,7 +17122,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 1948 Summer Olympics were held in",
-      "as": "১৯৪৮ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "1948 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     },
     "options": [
       {
@@ -17145,7 +17145,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 1948 Summer Olympics were held in",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ১৯৪৮ গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 1948 গ্ৰীষ্মকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     }
   },
   {
@@ -17153,7 +17153,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 2022 Winter Olympics were held in",
-      "as": "২০২২ শীতকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "2022 শীতকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     },
     "options": [
       {
@@ -17176,7 +17176,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 2022 Winter Olympics were held in",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ২০২২ শীতকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 2022 শীতকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     }
   },
   {
@@ -17184,7 +17184,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 2018 Winter Olympics were held in",
-      "as": "২০১৮ শীতকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "2018 শীতকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     },
     "options": [
       {
@@ -17207,7 +17207,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 2018 Winter Olympics were held in",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ২০১৮ শীতকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 2018 শীতকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     }
   },
   {
@@ -17215,7 +17215,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 2014 Winter Olympics were held in",
-      "as": "২০১৪ শীতকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "2014 শীতকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     },
     "options": [
       {
@@ -17238,7 +17238,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 2014 Winter Olympics were held in",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ২০১৪ শীতকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 2014 শীতকালীন অলিম্পিক অনুষ্ঠিত হৈছিল"
     }
   },
   {
@@ -17246,7 +17246,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 2026 Winter Olympics will be held in",
-      "as": "২০২৬ শীতকালীন অলিম্পিক অনুষ্ঠিত হ'ব"
+      "as": "2026 শীতকালীন অলিম্পিক অনুষ্ঠিত হ'ব"
     },
     "options": [
       {
@@ -17269,7 +17269,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 2026 Winter Olympics will be held in",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ২০২৬ শীতকালীন অলিম্পিক অনুষ্ঠিত হ'ব"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 2026 শীতকালীন অলিম্পিক অনুষ্ঠিত হ'ব"
     }
   },
   {
@@ -17282,19 +17282,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1920",
-        "as": "১৯২০"
+        "as": "1920"
       },
       {
         "en": "1900",
-        "as": "১৯০০"
+        "as": "1900"
       },
       {
         "en": "1928",
-        "as": "১৯২৮"
+        "as": "1928"
       },
       {
         "en": "1948",
-        "as": "১৯৪৮"
+        "as": "1948"
       }
     ],
     "correct": 1,
@@ -17344,19 +17344,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1932",
-        "as": "১৯৩২"
+        "as": "1932"
       },
       {
         "en": "1928",
-        "as": "১৯২৮"
+        "as": "1928"
       },
       {
         "en": "1936",
-        "as": "১৯৩৬"
+        "as": "1936"
       },
       {
         "en": "1948",
-        "as": "১৯৪৮"
+        "as": "1948"
       }
     ],
     "correct": 1,
@@ -17716,19 +17716,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2016 and 2020",
-        "as": "২০১৬ আৰু ২০২০"
+        "as": "2016 আৰু 2020"
       },
       {
         "en": "2012 and 2016",
-        "as": "২০১২ আৰু ২০১৬"
+        "as": "2012 আৰু 2016"
       },
       {
         "en": "2020 and 2024",
-        "as": "২০২০ আৰু ২০২৪"
+        "as": "2020 আৰু 2024"
       },
       {
         "en": "2008 and 2012",
-        "as": "২০০৮ আৰু ২০১২"
+        "as": "2008 আৰু 2012"
       }
     ],
     "correct": 2,
@@ -17778,19 +17778,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1948",
-        "as": "১৯৪৮"
+        "as": "1948"
       },
       {
         "en": "1954",
-        "as": "১৯৫৪"
+        "as": "1954"
       },
       {
         "en": "1958",
-        "as": "১৯৫৮"
+        "as": "1958"
       },
       {
         "en": "1951",
-        "as": "১৯৫১"
+        "as": "1951"
       }
     ],
     "correct": 3,
@@ -17835,7 +17835,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 2022 Asian Games were held in",
-      "as": "২০২২ এছিয়ান গেমছ অনুষ্ঠিত হৈছিল"
+      "as": "2022 এছিয়ান গেমছ অনুষ্ঠিত হৈছিল"
     },
     "options": [
       {
@@ -17858,7 +17858,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 2022 Asian Games were held in",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ২০২২ এছিয়ান গেমছ অনুষ্ঠিত হৈছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 2022 এছিয়ান গেমছ অনুষ্ঠিত হৈছিল"
     }
   },
   {
@@ -17866,7 +17866,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 2018 Asian Games were held in",
-      "as": "২০১৮ এছিয়ান গেমছ অনুষ্ঠিত হৈছিল"
+      "as": "2018 এছিয়ান গেমছ অনুষ্ঠিত হৈছিল"
     },
     "options": [
       {
@@ -17889,7 +17889,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 2018 Asian Games were held in",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ২০১৮ এছিয়ান গেমছ অনুষ্ঠিত হৈছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 2018 এছিয়ান গেমছ অনুষ্ঠিত হৈছিল"
     }
   },
   {
@@ -17928,7 +17928,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 2022 Commonwealth Games were held in",
-      "as": "২০২২ কমনৱেলথ গেমছ অনুষ্ঠিত হৈছিল"
+      "as": "2022 কমনৱেলথ গেমছ অনুষ্ঠিত হৈছিল"
     },
     "options": [
       {
@@ -17951,7 +17951,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 2022 Commonwealth Games were held in",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ২০২২ কমনৱেলথ গেমছ অনুষ্ঠিত হৈছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 2022 কমনৱেলথ গেমছ অনুষ্ঠিত হৈছিল"
     }
   },
   {
@@ -18145,7 +18145,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "A T20 cricket match has how many overs per side",
-      "as": "এখন টি-২০ ক্ৰিকেট ম্যাচত প্ৰতি দলত কিমান অভাৰ থাকে"
+      "as": "এখন টি-20 ক্ৰিকেট ম্যাচত প্ৰতি দলত কিমান অভাৰ থাকে"
     },
     "options": [
       {
@@ -18168,7 +18168,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "This is the correct fact; the other options are different. A T20 cricket match has how many overs per side",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। এখন টি-২০ ক্ৰিকেট ম্যাচত প্ৰতি দলত কিমান অভাৰ থাকে"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। এখন টি-20 ক্ৰিকেট ম্যাচত প্ৰতি দলত কিমান অভাৰ থাকে"
     }
   },
   {
@@ -18212,19 +18212,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1971",
-        "as": "১৯৭১"
+        "as": "1971"
       },
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       },
       {
         "en": "1979",
-        "as": "১৯৭৯"
+        "as": "1979"
       },
       {
         "en": "1983",
-        "as": "১৯৮৩"
+        "as": "1983"
       }
     ],
     "correct": 1,
@@ -18243,19 +18243,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       },
       {
         "en": "1996",
-        "as": "১৯৯৬"
+        "as": "1996"
       },
       {
         "en": "1983",
-        "as": "১৯৮৩"
+        "as": "1983"
       },
       {
         "en": "2011",
-        "as": "২০১১"
+        "as": "2011"
       }
     ],
     "correct": 2,
@@ -18274,19 +18274,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2003",
-        "as": "২০০৩"
+        "as": "2003"
       },
       {
         "en": "2007",
-        "as": "২০০৭"
+        "as": "2007"
       },
       {
         "en": "2015",
-        "as": "২০১৫"
+        "as": "2015"
       },
       {
         "en": "2011",
-        "as": "২০১১"
+        "as": "2011"
       }
     ],
     "correct": 3,
@@ -18300,7 +18300,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The captain of India's 1983 World Cup winning team was",
-      "as": "১৯৮৩ বিশ্বকাপ জিকা ভাৰতীয় দলৰ অধিনায়ক আছিল"
+      "as": "1983 বিশ্বকাপ জিকা ভাৰতীয় দলৰ অধিনায়ক আছিল"
     },
     "options": [
       {
@@ -18323,7 +18323,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The captain of India's 1983 World Cup winning team was",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ১৯৮৩ বিশ্বকাপ জিকা ভাৰতীয় দলৰ অধিনায়ক আছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 1983 বিশ্বকাপ জিকা ভাৰতীয় দলৰ অধিনায়ক আছিল"
     }
   },
   {
@@ -18331,7 +18331,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The captain of India's 2011 World Cup winning team was",
-      "as": "২০১১ বিশ্বকাপ জিকা ভাৰতীয় দলৰ অধিনায়ক আছিল"
+      "as": "2011 বিশ্বকাপ জিকা ভাৰতীয় দলৰ অধিনায়ক আছিল"
     },
     "options": [
       {
@@ -18354,7 +18354,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The captain of India's 2011 World Cup winning team was",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ২০১১ বিশ্বকাপ জিকা ভাৰতীয় দলৰ অধিনায়ক আছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 2011 বিশ্বকাপ জিকা ভাৰতীয় দলৰ অধিনায়ক আছিল"
     }
   },
   {
@@ -18362,30 +18362,30 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "India won the first T20 World Cup in",
-      "as": "ভাৰতে প্ৰথম টি-২০ বিশ্বকাপ জিকিছিল"
+      "as": "ভাৰতে প্ৰথম টি-20 বিশ্বকাপ জিকিছিল"
     },
     "options": [
       {
         "en": "2011",
-        "as": "২০১১"
+        "as": "2011"
       },
       {
         "en": "2014",
-        "as": "২০১৪"
+        "as": "2014"
       },
       {
         "en": "2007",
-        "as": "২০০৭"
+        "as": "2007"
       },
       {
         "en": "2022",
-        "as": "২০২২"
+        "as": "2022"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "This is the correct fact; the other options are different. India won the first T20 World Cup in",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ভাৰতে প্ৰথম টি-২০ বিশ্বকাপ জিকিছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ভাৰতে প্ৰথম টি-20 বিশ্বকাপ জিকিছিল"
     }
   },
   {
@@ -18393,7 +18393,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "India won the T20 World Cup in 2024 by defeating",
-      "as": "ভাৰতে ২০২৪ টি-২০ বিশ্বকাপ জিকিছিল ইহঁতক পৰাস্ত কৰি"
+      "as": "ভাৰতে 2024 টি-20 বিশ্বকাপ জিকিছিল ইহঁতক পৰাস্ত কৰি"
     },
     "options": [
       {
@@ -18416,7 +18416,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "This is the correct fact; the other options are different. India won the T20 World Cup in 2024 by defeating",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ভাৰতে ২০২৪ টি-২০ বিশ্বকাপ জিকিছিল ইহঁতক পৰাস্ত কৰি"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ভাৰতে 2024 টি-20 বিশ্বকাপ জিকিছিল ইহঁতক পৰাস্ত কৰি"
     }
   },
   {
@@ -18424,7 +18424,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 2023 ODI World Cup was won by",
-      "as": "২০২৩ ওডিআই বিশ্বকাপ জিকিছিল"
+      "as": "2023 ওডিআই বিশ্বকাপ জিকিছিল"
     },
     "options": [
       {
@@ -18447,7 +18447,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 2023 ODI World Cup was won by",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ২০২৩ ওডিআই বিশ্বকাপ জিকিছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 2023 ওডিআই বিশ্বকাপ জিকিছিল"
     }
   },
   {
@@ -18455,7 +18455,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 2019 ODI World Cup was won by",
-      "as": "২০১৯ ওডিআই বিশ্বকাপ জিকিছিল"
+      "as": "2019 ওডিআই বিশ্বকাপ জিকিছিল"
     },
     "options": [
       {
@@ -18478,7 +18478,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 2019 ODI World Cup was won by",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ২০১৯ ওডিআই বিশ্বকাপ জিকিছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 2019 ওডিআই বিশ্বকাপ জিকিছিল"
     }
   },
   {
@@ -18486,7 +18486,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 2015 ODI World Cup was won by",
-      "as": "২০১৫ ওডিআই বিশ্বকাপ জিকিছিল"
+      "as": "2015 ওডিআই বিশ্বকাপ জিকিছিল"
     },
     "options": [
       {
@@ -18509,7 +18509,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 2015 ODI World Cup was won by",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ২০১৫ ওডিআই বিশ্বকাপ জিকিছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 2015 ওডিআই বিশ্বকাপ জিকিছিল"
     }
   },
   {
@@ -18517,7 +18517,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 2011 ODI World Cup was won by",
-      "as": "২০১১ ওডিআই বিশ্বকাপ জিকিছিল"
+      "as": "2011 ওডিআই বিশ্বকাপ জিকিছিল"
     },
     "options": [
       {
@@ -18540,7 +18540,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 2011 ODI World Cup was won by",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ২০১১ ওডিআই বিশ্বকাপ জিকিছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 2011 ওডিআই বিশ্বকাপ জিকিছিল"
     }
   },
   {
@@ -18548,7 +18548,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 2007 ODI World Cup was won by",
-      "as": "২০০৭ ওডিআই বিশ্বকাপ জিকিছিল"
+      "as": "2007 ওডিআই বিশ্বকাপ জিকিছিল"
     },
     "options": [
       {
@@ -18571,7 +18571,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 2007 ODI World Cup was won by",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ২০০৭ ওডিআই বিশ্বকাপ জিকিছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 2007 ওডিআই বিশ্বকাপ জিকিছিল"
     }
   },
   {
@@ -18579,7 +18579,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 1996 ODI World Cup was won by",
-      "as": "১৯৯৬ ওডিআই বিশ্বকাপ জিকিছিল"
+      "as": "1996 ওডিআই বিশ্বকাপ জিকিছিল"
     },
     "options": [
       {
@@ -18602,7 +18602,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 1996 ODI World Cup was won by",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ১৯৯৬ ওডিআই বিশ্বকাপ জিকিছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 1996 ওডিআই বিশ্বকাপ জিকিছিল"
     }
   },
   {
@@ -18610,7 +18610,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 1992 ODI World Cup was won by",
-      "as": "১৯৯২ ওডিআই বিশ্বকাপ জিকিছিল"
+      "as": "1992 ওডিআই বিশ্বকাপ জিকিছিল"
     },
     "options": [
       {
@@ -18633,7 +18633,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 1992 ODI World Cup was won by",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ১৯৯২ ওডিআই বিশ্বকাপ জিকিছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 1992 ওডিআই বিশ্বকাপ জিকিছিল"
     }
   },
   {
@@ -18641,7 +18641,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 1987 ODI World Cup was won by",
-      "as": "১৯৮৭ ওডিআই বিশ্বকাপ জিকিছিল"
+      "as": "1987 ওডিআই বিশ্বকাপ জিকিছিল"
     },
     "options": [
       {
@@ -18664,7 +18664,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 1987 ODI World Cup was won by",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ১৯৮৭ ওডিআই বিশ্বকাপ জিকিছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 1987 ওডিআই বিশ্বকাপ জিকিছিল"
     }
   },
   {
@@ -18672,7 +18672,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 1983 ODI World Cup was won by",
-      "as": "১৯৮৩ ওডিআই বিশ্বকাপ জিকিছিল"
+      "as": "1983 ওডিআই বিশ্বকাপ জিকিছিল"
     },
     "options": [
       {
@@ -18695,7 +18695,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 1983 ODI World Cup was won by",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ১৯৮৩ ওডিআই বিশ্বকাপ জিকিছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 1983 ওডিআই বিশ্বকাপ জিকিছিল"
     }
   },
   {
@@ -18743,7 +18743,7 @@ module.exports = { questions: [
       },
       {
         "en": "T20 cricket",
-        "as": "টি-২০ ক্ৰিকেট"
+        "as": "টি-20 ক্ৰিকেট"
       },
       {
         "en": "first-class cricket",
@@ -18778,7 +18778,7 @@ module.exports = { questions: [
       },
       {
         "en": "T20 cricket",
-        "as": "টি-২০ ক্ৰিকেট"
+        "as": "টি-20 ক্ৰিকেট"
       },
       {
         "en": "women's cricket",
@@ -18809,7 +18809,7 @@ module.exports = { questions: [
       },
       {
         "en": "T20 cricket",
-        "as": "টি-২০ ক্ৰিকেট"
+        "as": "টি-20 ক্ৰিকেট"
       },
       {
         "en": "women's cricket",
@@ -18844,7 +18844,7 @@ module.exports = { questions: [
       },
       {
         "en": "T20 cricket",
-        "as": "টি-২০ ক্ৰিকেট"
+        "as": "টি-20 ক্ৰিকেট"
       }
     ],
     "correct": 3,
@@ -18863,19 +18863,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2007",
-        "as": "২০০৭"
+        "as": "2007"
       },
       {
         "en": "2010",
-        "as": "২০১০"
+        "as": "2010"
       },
       {
         "en": "2008",
-        "as": "২০০৮"
+        "as": "2008"
       },
       {
         "en": "2011",
-        "as": "২০১১"
+        "as": "2011"
       }
     ],
     "correct": 2,
@@ -19168,7 +19168,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The first batsman to score 100 international centuries was",
-      "as": "১০০ আন্তৰ্জাতিক শতক কৰা প্ৰথম বেটছমেন"
+      "as": "100 আন্তৰ্জাতিক শতক কৰা প্ৰথম বেটছমেন"
     },
     "options": [
       {
@@ -19191,7 +19191,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The first batsman to score 100 international centuries was",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ১০০ আন্তৰ্জাতিক শতক কৰা প্ৰথম বেটছমেন"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 100 আন্তৰ্জাতিক শতক কৰা প্ৰথম বেটছমেন"
     }
   },
   {
@@ -19199,7 +19199,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The first batsman to score 10,000 Test runs was",
-      "as": "১০,০০০ টেষ্ট ৰান কৰা প্ৰথম বেটছমেন"
+      "as": "10,000 টেষ্ট ৰান কৰা প্ৰথম বেটছমেন"
     },
     "options": [
       {
@@ -19222,7 +19222,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The first batsman to score 10,000 Test runs was",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ১০,০০০ টেষ্ট ৰান কৰা প্ৰথম বেটছমেন"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 10,000 টেষ্ট ৰান কৰা প্ৰথম বেটছমেন"
     }
   },
   {
@@ -19483,19 +19483,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1968",
-        "as": "১৯৬৮"
+        "as": "1968"
       },
       {
         "en": "1982",
-        "as": "১৯৮২"
+        "as": "1982"
       },
       {
         "en": "1994",
-        "as": "১৯৯৪"
+        "as": "1994"
       },
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       }
     ],
     "correct": 3,
@@ -19509,7 +19509,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 2023 Hockey World Cup was won by",
-      "as": "২০২৩ হকী বিশ্বকাপ জিকিছিল"
+      "as": "2023 হকী বিশ্বকাপ জিকিছিল"
     },
     "options": [
       {
@@ -19532,7 +19532,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 2023 Hockey World Cup was won by",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ২০২৩ হকী বিশ্বকাপ জিকিছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 2023 হকী বিশ্বকাপ জিকিছিল"
     }
   },
   {
@@ -19633,7 +19633,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 2022 FIFA World Cup was won by",
-      "as": "২০২২ ফিফা বিশ্বকাপ জিকিছিল"
+      "as": "2022 ফিফা বিশ্বকাপ জিকিছিল"
     },
     "options": [
       {
@@ -19656,7 +19656,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 2022 FIFA World Cup was won by",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ২০২২ ফিফা বিশ্বকাপ জিকিছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 2022 ফিফা বিশ্বকাপ জিকিছিল"
     }
   },
   {
@@ -19664,7 +19664,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 2018 FIFA World Cup was won by",
-      "as": "২০১৮ ফিফা বিশ্বকাপ জিকিছিল"
+      "as": "2018 ফিফা বিশ্বকাপ জিকিছিল"
     },
     "options": [
       {
@@ -19687,7 +19687,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 2018 FIFA World Cup was won by",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ২০১৮ ফিফা বিশ্বকাপ জিকিছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 2018 ফিফা বিশ্বকাপ জিকিছিল"
     }
   },
   {
@@ -19695,7 +19695,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 2014 FIFA World Cup was won by",
-      "as": "২০১৪ ফিফা বিশ্বকাপ জিকিছিল"
+      "as": "2014 ফিফা বিশ্বকাপ জিকিছিল"
     },
     "options": [
       {
@@ -19718,7 +19718,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 2014 FIFA World Cup was won by",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ২০১৪ ফিফা বিশ্বকাপ জিকিছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 2014 ফিফা বিশ্বকাপ জিকিছিল"
     }
   },
   {
@@ -19726,7 +19726,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "The 2010 FIFA World Cup was won by",
-      "as": "২০১০ ফিফা বিশ্বকাপ জিকিছিল"
+      "as": "2010 ফিফা বিশ্বকাপ জিকিছিল"
     },
     "options": [
       {
@@ -19749,7 +19749,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The 2010 FIFA World Cup was won by",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ২০১০ ফিফা বিশ্বকাপ জিকিছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। 2010 ফিফা বিশ্বকাপ জিকিছিল"
     }
   },
   {
@@ -20222,7 +20222,7 @@ module.exports = { questions: [
     "leaf": "sports-games",
     "q": {
       "en": "In tennis, a tie at 40-40 is called",
-      "as": "টেনিছত ৪০-৪০ সমান স্ক'ৰক কোৱা হয়"
+      "as": "টেনিছত 40-40 সমান স্ক'ৰক কোৱা হয়"
     },
     "options": [
       {
@@ -20245,7 +20245,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "This is the correct fact; the other options are different. In tennis, a tie at 40-40 is called",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। টেনিছত ৪০-৪০ সমান স্ক'ৰক কোৱা হয়"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। টেনিছত 40-40 সমান স্ক'ৰক কোৱা হয়"
     }
   },
   {
@@ -20537,19 +20537,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "15",
-        "as": "১৫"
+        "as": "15"
       },
       {
         "en": "21",
-        "as": "২১"
+        "as": "21"
       },
       {
         "en": "11",
-        "as": "১১"
+        "as": "11"
       },
       {
         "en": "25",
-        "as": "২৫"
+        "as": "25"
       }
     ],
     "correct": 1,
@@ -20785,19 +20785,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "56",
-        "as": "৫৬"
+        "as": "56"
       },
       {
         "en": "72",
-        "as": "৭২"
+        "as": "72"
       },
       {
         "en": "81",
-        "as": "৮১"
+        "as": "81"
       },
       {
         "en": "64",
-        "as": "৬৪"
+        "as": "64"
       }
     ],
     "correct": 3,
@@ -20878,19 +20878,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "42.195",
-        "as": "৪২.১৯৫"
+        "as": "42.195"
       },
       {
         "en": "40",
-        "as": "৪০"
+        "as": "40"
       },
       {
         "en": "45",
-        "as": "৪৫"
+        "as": "45"
       },
       {
         "en": "38",
-        "as": "৩৮"
+        "as": "38"
       }
     ],
     "correct": 0,
@@ -21126,19 +21126,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "11",
-        "as": "১১"
+        "as": "11"
       },
       {
         "en": "21",
-        "as": "২১"
+        "as": "21"
       },
       {
         "en": "15",
-        "as": "১৫"
+        "as": "15"
       },
       {
         "en": "25",
-        "as": "২৫"
+        "as": "25"
       }
     ],
     "correct": 0,
@@ -23043,7 +23043,7 @@ module.exports = { questions: [
     "leaf": "inventions-discoveries",
     "q": {
       "en": "The vitamin B1 deficiency disease beriberi was studied by",
-      "as": "ভিটামিন বি১ অভাৱ ৰোগ বেৰিবেৰি কাৰ দ্বাৰা অধ্যয়ন কৰা হৈছিল"
+      "as": "ভিটামিন বি1 অভাৱ ৰোগ বেৰিবেৰি কাৰ দ্বাৰা অধ্যয়ন কৰা হৈছিল"
     },
     "options": [
       {
@@ -23066,7 +23066,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "This is the correct fact; the other options are different. The vitamin B1 deficiency disease beriberi was studied by",
-      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ভিটামিন বি১ অভাৱ ৰোগ বেৰিবেৰি কাৰ দ্বাৰা অধ্যয়ন কৰা হৈছিল"
+      "as": "এইটো শুদ্ধ তথ্য; বাকী বিকল্প বেলেগ। ভিটামিন বি1 অভাৱ ৰোগ বেৰিবেৰি কাৰ দ্বাৰা অধ্যয়ন কৰা হৈছিল"
     }
   },
   {
@@ -23668,19 +23668,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Intel 8086",
-        "as": "ইণ্টেল ৮০৮৬"
+        "as": "ইণ্টেল 8086"
       },
       {
         "en": "Intel 4004",
-        "as": "ইণ্টেল ৪০০৪"
+        "as": "ইণ্টেল 4004"
       },
       {
         "en": "Motorola 6800",
-        "as": "মটৰ'লা ৬৮০০"
+        "as": "মটৰ'লা 6800"
       },
       {
         "en": "Zilog Z80",
-        "as": "জিলগ জেড৮০"
+        "as": "জিলগ জেড80"
       }
     ],
     "correct": 1,
@@ -26210,19 +26210,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Sputnik 1",
-        "as": "স্পুটনিক ১"
+        "as": "স্পুটনিক 1"
       },
       {
         "en": "Explorer 1",
-        "as": "এক্সপ্ল'ৰাৰ ১"
+        "as": "এক্সপ্ল'ৰাৰ 1"
       },
       {
         "en": "Vostok 1",
-        "as": "ভষ্টক ১"
+        "as": "ভষ্টক 1"
       },
       {
         "en": "Apollo 11",
-        "as": "এপল' ১১"
+        "as": "এপল' 11"
       }
     ],
     "correct": 0,
@@ -26768,25 +26768,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1949",
-        "as": "১৯৪৯"
+        "as": "1949"
       },
       {
         "en": "1935",
-        "as": "১৯৩৫"
+        "as": "1935"
       },
       {
         "en": "1950",
-        "as": "১৯৫০"
+        "as": "1950"
       },
       {
         "en": "1955",
-        "as": "১৯৫৫"
+        "as": "1955"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "1935 is the correct answer. In which year was The Reserve Bank of India established",
-      "as": "১৯৩৫ শুদ্ধ উত্তৰ। ভাৰতীয় ৰিজাৰ্ভ বেংক প্ৰতিষ্ঠিত হৈছিল"
+      "as": "1935 শুদ্ধ উত্তৰ। ভাৰতীয় ৰিজাৰ্ভ বেংক প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -26830,25 +26830,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1935",
-        "as": "১৯৩৫"
+        "as": "1935"
       },
       {
         "en": "1949",
-        "as": "১৯৪৯"
+        "as": "1949"
       },
       {
         "en": "1955",
-        "as": "১৯৫৫"
+        "as": "1955"
       },
       {
         "en": "1969",
-        "as": "১৯৬৯"
+        "as": "1969"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "1949 is the correct answer. According to static general knowledge, the Reserve Bank of India was nationalised in",
-      "as": "১৯৪৯ শুদ্ধ উত্তৰ। ভাৰতীয় ৰিজাৰ্ভ বেংক ৰাষ্ট্ৰীয়কৰণ কৰা হৈছিল"
+      "as": "1949 শুদ্ধ উত্তৰ। ভাৰতীয় ৰিজাৰ্ভ বেংক ৰাষ্ট্ৰীয়কৰণ কৰা হৈছিল"
     }
   },
   {
@@ -26861,25 +26861,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1992",
-        "as": "১৯৯২"
+        "as": "1992"
       },
       {
         "en": "1988",
-        "as": "১৯৮৮"
+        "as": "1988"
       },
       {
         "en": "1997",
-        "as": "১৯৯৭"
+        "as": "1997"
       },
       {
         "en": "2000",
-        "as": "২০০০"
+        "as": "2000"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "1992 is the correct answer. The Securities and Exchange Board of India was established in",
-      "as": "১৯৯২ শুদ্ধ উত্তৰ। ভাৰতীয় ছিকিউৰিটিজ আৰু এক্সচেঞ্জ ব'ৰ্ড প্ৰতিষ্ঠিত হৈছিল"
+      "as": "1992 শুদ্ধ উত্তৰ। ভাৰতীয় ছিকিউৰিটিজ আৰু এক্সচেঞ্জ ব'ৰ্ড প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -26923,25 +26923,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2014",
-        "as": "২০১৪"
+        "as": "2014"
       },
       {
         "en": "2010",
-        "as": "২০১০"
+        "as": "2010"
       },
       {
         "en": "2005",
-        "as": "২০০৫"
+        "as": "2005"
       },
       {
         "en": "2015",
-        "as": "২০১৫"
+        "as": "2015"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "2015 is the correct answer. NITI Aayog was established in",
-      "as": "২০১৫ শুদ্ধ উত্তৰ। নীতি আয়োগ প্ৰতিষ্ঠিত হৈছিল"
+      "as": "2015 শুদ্ধ উত্তৰ। নীতি আয়োগ প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -26985,25 +26985,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1950",
-        "as": "১৯৫০"
+        "as": "1950"
       },
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       },
       {
         "en": "1952",
-        "as": "১৯৫২"
+        "as": "1952"
       },
       {
         "en": "1965",
-        "as": "১৯৬৫"
+        "as": "1965"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "1950 is the correct answer. According to static general knowledge, the Planning Commission of India was set up in",
-      "as": "১৯৫০ শুদ্ধ উত্তৰ। ভাৰতৰ পৰিকল্পনা আয়োগ স্থাপিত হৈছিল"
+      "as": "1950 শুদ্ধ উত্তৰ। ভাৰতৰ পৰিকল্পনা আয়োগ স্থাপিত হৈছিল"
     }
   },
   {
@@ -27016,25 +27016,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1962",
-        "as": "১৯৬২"
+        "as": "1962"
       },
       {
         "en": "1969",
-        "as": "১৯৬৯"
+        "as": "1969"
       },
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       },
       {
         "en": "1980",
-        "as": "১৯৮০"
+        "as": "1980"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "1969 is the correct answer. ISRO was established in",
-      "as": "১৯৬৯ শুদ্ধ উত্তৰ। ইছৰ' প্ৰতিষ্ঠিত হৈছিল"
+      "as": "1969 শুদ্ধ উত্তৰ। ইছৰ' প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -27078,25 +27078,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1962",
-        "as": "১৯৬২"
+        "as": "1962"
       },
       {
         "en": "1958",
-        "as": "১৯৫৮"
+        "as": "1958"
       },
       {
         "en": "1969",
-        "as": "১৯৬৯"
+        "as": "1969"
       },
       {
         "en": "1974",
-        "as": "১৯৭৪"
+        "as": "1974"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "1958 is the correct answer. DRDO was established in",
-      "as": "১৯৫৮ শুদ্ধ উত্তৰ। ডিআৰডিঅ' প্ৰতিষ্ঠিত হৈছিল"
+      "as": "1958 শুদ্ধ উত্তৰ। ডিআৰডিঅ' প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -27140,25 +27140,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1950",
-        "as": "১৯৫০"
+        "as": "1950"
       },
       {
         "en": "1958",
-        "as": "১৯৫৮"
+        "as": "1958"
       },
       {
         "en": "1942",
-        "as": "১৯৪২"
+        "as": "1942"
       },
       {
         "en": "1969",
-        "as": "১৯৬৯"
+        "as": "1969"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "1942 is the correct answer. CSIR was established in",
-      "as": "১৯৪২ শুদ্ধ উত্তৰ। চিএছআইআৰ প্ৰতিষ্ঠিত হৈছিল"
+      "as": "1942 শুদ্ধ উত্তৰ। চিএছআইআৰ প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -27202,25 +27202,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1942",
-        "as": "১৯৪২"
+        "as": "1942"
       },
       {
         "en": "1929",
-        "as": "১৯২৯"
+        "as": "1929"
       },
       {
         "en": "1950",
-        "as": "১৯৫০"
+        "as": "1950"
       },
       {
         "en": "1965",
-        "as": "১৯৬৫"
+        "as": "1965"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "1929 is the correct answer. ICAR was established in",
-      "as": "১৯২৯ শুদ্ধ উত্তৰ। আইচিএআৰ প্ৰতিষ্ঠিত হৈছিল"
+      "as": "1929 শুদ্ধ উত্তৰ। আইচিএআৰ প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -27264,25 +27264,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1956",
-        "as": "১৯৫৬"
+        "as": "1956"
       },
       {
         "en": "1962",
-        "as": "১৯৬২"
+        "as": "1962"
       },
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "1956 is the correct answer. UGC was established in",
-      "as": "১৯৫৬ শুদ্ধ উত্তৰ। ইউজিচি প্ৰতিষ্ঠিত হৈছিল"
+      "as": "1956 শুদ্ধ উত্তৰ। ইউজিচি প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -27326,25 +27326,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1956",
-        "as": "১৯৫৬"
+        "as": "1956"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       },
       {
         "en": "1987",
-        "as": "১৯৮৭"
+        "as": "1987"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "1945 is the correct answer. AICTE was established in",
-      "as": "১৯৪৫ শুদ্ধ উত্তৰ। এআইচিটিই প্ৰতিষ্ঠিত হৈছিল"
+      "as": "1945 শুদ্ধ উত্তৰ। এআইচিটিই প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -27357,25 +27357,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1926",
-        "as": "১৯২৬"
+        "as": "1926"
       },
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       },
       {
         "en": "1950",
-        "as": "১৯৫০"
+        "as": "1950"
       },
       {
         "en": "1965",
-        "as": "১৯৬৫"
+        "as": "1965"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "1926 is the correct answer. UPSC was established in",
-      "as": "১৯২৬ শুদ্ধ উত্তৰ। ইউপিএছচি প্ৰতিষ্ঠিত হৈছিল"
+      "as": "1926 শুদ্ধ উত্তৰ। ইউপিএছচি প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -27419,25 +27419,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1965",
-        "as": "১৯৬৫"
+        "as": "1965"
       },
       {
         "en": "1980",
-        "as": "১৯৮০"
+        "as": "1980"
       },
       {
         "en": "1990",
-        "as": "১৯৯০"
+        "as": "1990"
       },
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "1975 is the correct answer. SSC was established in",
-      "as": "১৯৭৫ শুদ্ধ উত্তৰ। এছএছচি প্ৰতিষ্ঠিত হৈছিল"
+      "as": "1975 শুদ্ধ উত্তৰ। এছএছচি প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -27450,25 +27450,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       },
       {
         "en": "1950",
-        "as": "১৯৫০"
+        "as": "1950"
       },
       {
         "en": "1952",
-        "as": "১৯৫২"
+        "as": "1952"
       },
       {
         "en": "1965",
-        "as": "১৯৬৫"
+        "as": "1965"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "1950 is the correct answer. In which year was The Election Commission of India established",
-      "as": "১৯৫০ শুদ্ধ উত্তৰ। ভাৰতৰ নিৰ্বাচন আয়োগ প্ৰতিষ্ঠিত হৈছিল"
+      "as": "1950 শুদ্ধ উত্তৰ। ভাৰতৰ নিৰ্বাচন আয়োগ প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -27512,25 +27512,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       },
       {
         "en": "1950",
-        "as": "১৯৫০"
+        "as": "1950"
       },
       {
         "en": "1965",
-        "as": "১৯৬৫"
+        "as": "1965"
       },
       {
         "en": "1858",
-        "as": "১৮৫৮"
+        "as": "1858"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "1858 is the correct answer. The Comptroller and Auditor General of India was established in",
-      "as": "১৮৫৮ শুদ্ধ উত্তৰ। ভাৰতৰ নিয়ন্ত্ৰক আৰু মহা-হিসাব পৰীক্ষক প্ৰতিষ্ঠিত হৈছিল"
+      "as": "1858 শুদ্ধ উত্তৰ। ভাৰতৰ নিয়ন্ত্ৰক আৰু মহা-হিসাব পৰীক্ষক প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -27543,25 +27543,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1993",
-        "as": "১৯৯৩"
+        "as": "1993"
       },
       {
         "en": "1990",
-        "as": "১৯৯০"
+        "as": "1990"
       },
       {
         "en": "1997",
-        "as": "১৯৯৭"
+        "as": "1997"
       },
       {
         "en": "2000",
-        "as": "২০০০"
+        "as": "2000"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "1993 is the correct answer. In which year was The National Human Rights Commission established",
-      "as": "১৯৯৩ শুদ্ধ উত্তৰ। ৰাষ্ট্ৰীয় মানৱ অধিকাৰ আয়োগ প্ৰতিষ্ঠিত হৈছিল"
+      "as": "1993 শুদ্ধ উত্তৰ। ৰাষ্ট্ৰীয় মানৱ অধিকাৰ আয়োগ প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -27574,25 +27574,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2010",
-        "as": "২০১০"
+        "as": "2010"
       },
       {
         "en": "2005",
-        "as": "২০০৫"
+        "as": "2005"
       },
       {
         "en": "2013",
-        "as": "২০১৩"
+        "as": "2013"
       },
       {
         "en": "2016",
-        "as": "২০১৬"
+        "as": "2016"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "2010 is the correct answer. In which year was The National Green Tribunal established",
-      "as": "২০১০ শুদ্ধ উত্তৰ। ৰাষ্ট্ৰীয় সেউজ ন্যায়াধিকৰণ প্ৰতিষ্ঠিত হৈছিল"
+      "as": "2010 শুদ্ধ উত্তৰ। ৰাষ্ট্ৰীয় সেউজ ন্যায়াধিকৰণ প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -27605,25 +27605,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1958",
-        "as": "১৯৫৮"
+        "as": "1958"
       },
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       },
       {
         "en": "1964",
-        "as": "১৯৬৪"
+        "as": "1964"
       },
       {
         "en": "1988",
-        "as": "১৯৮৮"
+        "as": "1988"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "1964 is the correct answer. In which year was The Central Vigilance Commission established",
-      "as": "১৯৬৪ শুদ্ধ উত্তৰ। কেন্দ্ৰীয় সতৰ্কতা আয়োগ প্ৰতিষ্ঠিত হৈছিল"
+      "as": "1964 শুদ্ধ উত্তৰ। কেন্দ্ৰীয় সতৰ্কতা আয়োগ প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -27636,25 +27636,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1955",
-        "as": "১৯৫৫"
+        "as": "1955"
       },
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       },
       {
         "en": "1963",
-        "as": "১৯৬৩"
+        "as": "1963"
       },
       {
         "en": "1985",
-        "as": "১৯৮৫"
+        "as": "1985"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "1963 is the correct answer. The Central Bureau of Investigation was established in",
-      "as": "১৯৬৩ শুদ্ধ উত্তৰ। কেন্দ্ৰীয় অনুসন্ধান ব্যুৰ' প্ৰতিষ্ঠিত হৈছিল"
+      "as": "1963 শুদ্ধ উত্তৰ। কেন্দ্ৰীয় অনুসন্ধান ব্যুৰ' প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -27667,25 +27667,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1963",
-        "as": "১৯৬৩"
+        "as": "1963"
       },
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       },
       {
         "en": "1956",
-        "as": "১৯৫৬"
+        "as": "1956"
       },
       {
         "en": "1990",
-        "as": "১৯৯০"
+        "as": "1990"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "1956 is the correct answer. The Enforcement Directorate was established in",
-      "as": "১৯৫৬ শুদ্ধ উত্তৰ। প্ৰৱৰ্তন সঞ্চালকালয় প্ৰতিষ্ঠিত হৈছিল"
+      "as": "1956 শুদ্ধ উত্তৰ। প্ৰৱৰ্তন সঞ্চালকালয় প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -27698,25 +27698,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2000",
-        "as": "২০০০"
+        "as": "2000"
       },
       {
         "en": "2012",
-        "as": "২০১২"
+        "as": "2012"
       },
       {
         "en": "2016",
-        "as": "২০১৬"
+        "as": "2016"
       },
       {
         "en": "2008",
-        "as": "২০০৮"
+        "as": "2008"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "2008 is the correct answer. The National Investigation Agency was established in",
-      "as": "২০০৮ শুদ্ধ উত্তৰ। ৰাষ্ট্ৰীয় অনুসন্ধান সংস্থা প্ৰতিষ্ঠিত হৈছিল"
+      "as": "2008 শুদ্ধ উত্তৰ। ৰাষ্ট্ৰীয় অনুসন্ধান সংস্থা প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -27729,25 +27729,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       },
       {
         "en": "1950",
-        "as": "১৯৫০"
+        "as": "1950"
       },
       {
         "en": "1887",
-        "as": "১৮৮৭"
+        "as": "1887"
       },
       {
         "en": "1968",
-        "as": "১৯৬৮"
+        "as": "1968"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "1887 is the correct answer. The Intelligence Bureau was established in",
-      "as": "১৮৮৭ শুদ্ধ উত্তৰ। গোয়েন্দা ব্যুৰ' প্ৰতিষ্ঠিত হৈছিল"
+      "as": "1887 শুদ্ধ উত্তৰ। গোয়েন্দা ব্যুৰ' প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -27760,25 +27760,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       },
       {
         "en": "1963",
-        "as": "১৯৬৩"
+        "as": "1963"
       },
       {
         "en": "1968",
-        "as": "১৯৬৮"
+        "as": "1968"
       },
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "1968 is the correct answer. The Research and Analysis Wing was established in",
-      "as": "১৯৬৮ শুদ্ধ উত্তৰ। গৱেষণা আৰু বিশ্লেষণ শাখা প্ৰতিষ্ঠিত হৈছিল"
+      "as": "1968 শুদ্ধ উত্তৰ। গৱেষণা আৰু বিশ্লেষণ শাখা প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -27791,25 +27791,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1935",
-        "as": "১৯৩৫"
+        "as": "1935"
       },
       {
         "en": "1949",
-        "as": "১৯৪৯"
+        "as": "1949"
       },
       {
         "en": "1955",
-        "as": "১৯৫৫"
+        "as": "1955"
       },
       {
         "en": "1969",
-        "as": "১৯৬৯"
+        "as": "1969"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "1955 is the correct answer. The State Bank of India was established in",
-      "as": "১৯৫৫ শুদ্ধ উত্তৰ। ভাৰতীয় ষ্টেট বেংক প্ৰতিষ্ঠিত হৈছিল"
+      "as": "1955 শুদ্ধ উত্তৰ। ভাৰতীয় ষ্টেট বেংক প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -27853,25 +27853,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1949",
-        "as": "১৯৪৯"
+        "as": "1949"
       },
       {
         "en": "1956",
-        "as": "১৯৫৬"
+        "as": "1956"
       },
       {
         "en": "1965",
-        "as": "১৯৬৫"
+        "as": "1965"
       },
       {
         "en": "1972",
-        "as": "১৯৭২"
+        "as": "1972"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "1956 is the correct answer. The Life Insurance Corporation of India was established in",
-      "as": "১৯৫৬ শুদ্ধ উত্তৰ। ভাৰতীয় জীৱন বীমা নিগম প্ৰতিষ্ঠিত হৈছিল"
+      "as": "1956 শুদ্ধ উত্তৰ। ভাৰতীয় জীৱন বীমা নিগম প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -27915,25 +27915,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1992",
-        "as": "১৯৯২"
+        "as": "1992"
       },
       {
         "en": "1999",
-        "as": "১৯৯৯"
+        "as": "1999"
       },
       {
         "en": "2005",
-        "as": "২০০৫"
+        "as": "2005"
       },
       {
         "en": "2010",
-        "as": "২০১০"
+        "as": "2010"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "1999 is the correct answer. The Insurance Regulatory and Development Authority was established in",
-      "as": "১৯৯৯ শুদ্ধ উত্তৰ। বীমা নিয়ন্ত্ৰণ আৰু উন্নয়ন প্ৰাধিকৰণ প্ৰতিষ্ঠিত হৈছিল"
+      "as": "1999 শুদ্ধ উত্তৰ। বীমা নিয়ন্ত্ৰণ আৰু উন্নয়ন প্ৰাধিকৰণ প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -27977,25 +27977,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1992",
-        "as": "১৯৯২"
+        "as": "1992"
       },
       {
         "en": "2000",
-        "as": "২০০০"
+        "as": "2000"
       },
       {
         "en": "2005",
-        "as": "২০০৫"
+        "as": "2005"
       },
       {
         "en": "1997",
-        "as": "১৯৯৭"
+        "as": "1997"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "1997 is the correct answer. The Telecom Regulatory Authority of India was established in",
-      "as": "১৯৯৭ শুদ্ধ উত্তৰ। ভাৰতীয় দূৰসংযোগ নিয়ন্ত্ৰণ প্ৰাধিকৰণ প্ৰতিষ্ঠিত হৈছিল"
+      "as": "1997 শুদ্ধ উত্তৰ। ভাৰতীয় দূৰসংযোগ নিয়ন্ত্ৰণ প্ৰাধিকৰণ প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -28008,25 +28008,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1985",
-        "as": "১৯৮৫"
+        "as": "1985"
       },
       {
         "en": "2000",
-        "as": "২০০০"
+        "as": "2000"
       },
       {
         "en": "1995",
-        "as": "১৯৯৫"
+        "as": "1995"
       },
       {
         "en": "2005",
-        "as": "২০০৫"
+        "as": "2005"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "1995 is the correct answer. The Airports Authority of India was established in",
-      "as": "১৯৯৫ শুদ্ধ উত্তৰ। ভাৰতীয় বিমানবন্দৰ প্ৰাধিকৰণ প্ৰতিষ্ঠিত হৈছিল"
+      "as": "1995 শুদ্ধ উত্তৰ। ভাৰতীয় বিমানবন্দৰ প্ৰাধিকৰণ প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -28039,25 +28039,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2006",
-        "as": "২০০৬"
+        "as": "2006"
       },
       {
         "en": "2000",
-        "as": "২০০০"
+        "as": "2000"
       },
       {
         "en": "2010",
-        "as": "২০১০"
+        "as": "2010"
       },
       {
         "en": "2013",
-        "as": "২০১৩"
+        "as": "2013"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "2006 is the correct answer. The Food Safety and Standards Authority of India was established in",
-      "as": "২০০৬ শুদ্ধ উত্তৰ। ভাৰতীয় খাদ্য সুৰক্ষা আৰু মান প্ৰাধিকৰণ প্ৰতিষ্ঠিত হৈছিল"
+      "as": "2006 শুদ্ধ উত্তৰ। ভাৰতীয় খাদ্য সুৰক্ষা আৰু মান প্ৰাধিকৰণ প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -28070,25 +28070,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1955",
-        "as": "১৯৫৫"
+        "as": "1955"
       },
       {
         "en": "1965",
-        "as": "১৯৬৫"
+        "as": "1965"
       },
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       },
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "1947 is the correct answer. The Bureau of Indian Standards was established in",
-      "as": "১৯৪৭ শুদ্ধ উত্তৰ। ভাৰতীয় মান ব্যুৰ' প্ৰতিষ্ঠিত হৈছিল"
+      "as": "1947 শুদ্ধ উত্তৰ। ভাৰতীয় মান ব্যুৰ' প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -28101,25 +28101,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       },
       {
         "en": "1931",
-        "as": "১৯৩১"
+        "as": "1931"
       },
       {
         "en": "1950",
-        "as": "১৯৫০"
+        "as": "1950"
       },
       {
         "en": "1965",
-        "as": "১৯৬৫"
+        "as": "1965"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "1931 is the correct answer. The Indian Statistical Institute was established in",
-      "as": "১৯৩১ শুদ্ধ উত্তৰ। ভাৰতীয় পৰিসংখ্যা প্ৰতিষ্ঠান প্ৰতিষ্ঠিত হৈছিল"
+      "as": "1931 শুদ্ধ উত্তৰ। ভাৰতীয় পৰিসংখ্যা প্ৰতিষ্ঠান প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -28163,25 +28163,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       },
       {
         "en": "1990",
-        "as": "১৯৯০"
+        "as": "1990"
       },
       {
         "en": "1995",
-        "as": "১৯৯৫"
+        "as": "1995"
       },
       {
         "en": "1982",
-        "as": "১৯৮২"
+        "as": "1982"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "1982 is the correct answer. In which year was NABARD established",
-      "as": "১৯৮২ শুদ্ধ উত্তৰ। নাবাৰ্ড প্ৰতিষ্ঠিত হৈছিল"
+      "as": "1982 শুদ্ধ উত্তৰ। নাবাৰ্ড প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -28225,25 +28225,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1982",
-        "as": "১৯৮২"
+        "as": "1982"
       },
       {
         "en": "1995",
-        "as": "১৯৯৫"
+        "as": "1995"
       },
       {
         "en": "1990",
-        "as": "১৯৯০"
+        "as": "1990"
       },
       {
         "en": "2000",
-        "as": "২০০০"
+        "as": "2000"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "1990 is the correct answer. In which year was SIDBI established",
-      "as": "১৯৯০ শুদ্ধ উত্তৰ। ছিডবি প্ৰতিষ্ঠিত হৈছিল"
+      "as": "1990 শুদ্ধ উত্তৰ। ছিডবি প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -28287,25 +28287,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       },
       {
         "en": "1990",
-        "as": "১৯৯০"
+        "as": "1990"
       },
       {
         "en": "1982",
-        "as": "১৯৮২"
+        "as": "1982"
       },
       {
         "en": "1995",
-        "as": "১৯৯৫"
+        "as": "1995"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "1982 is the correct answer. The Export-Import Bank of India was established in",
-      "as": "১৯৮২ শুদ্ধ উত্তৰ। ভাৰতৰ ৰপ্তানি-আমদানি বেংক প্ৰতিষ্ঠিত হৈছিল"
+      "as": "1982 শুদ্ধ উত্তৰ। ভাৰতৰ ৰপ্তানি-আমদানি বেংক প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -28318,25 +28318,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1875",
-        "as": "১৮৭৫"
+        "as": "1875"
       },
       {
         "en": "1985",
-        "as": "১৯৮৫"
+        "as": "1985"
       },
       {
         "en": "2000",
-        "as": "২০০০"
+        "as": "2000"
       },
       {
         "en": "1992",
-        "as": "১৯৯২"
+        "as": "1992"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "1992 is the correct answer. The National Stock Exchange was established in",
-      "as": "১৯৯২ শুদ্ধ উত্তৰ। ৰাষ্ট্ৰীয় ষ্টক এক্সচেঞ্জ প্ৰতিষ্ঠিত হৈছিল"
+      "as": "1992 শুদ্ধ উত্তৰ। ৰাষ্ট্ৰীয় ষ্টক এক্সচেঞ্জ প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -28349,25 +28349,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1992",
-        "as": "১৯৯২"
+        "as": "1992"
       },
       {
         "en": "1875",
-        "as": "১৮৭৫"
+        "as": "1875"
       },
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       },
       {
         "en": "1965",
-        "as": "১৯৬৫"
+        "as": "1965"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "1875 is the correct answer. The Bombay Stock Exchange was established in",
-      "as": "১৮৭৫ শুদ্ধ উত্তৰ। বম্বে ষ্টক এক্সচেঞ্জ প্ৰতিষ্ঠিত হৈছিল"
+      "as": "1875 শুদ্ধ উত্তৰ। বম্বে ষ্টক এক্সচেঞ্জ প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -28380,25 +28380,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2005",
-        "as": "২০০৫"
+        "as": "2005"
       },
       {
         "en": "2012",
-        "as": "২০১২"
+        "as": "2012"
       },
       {
         "en": "2009",
-        "as": "২০০৯"
+        "as": "2009"
       },
       {
         "en": "2016",
-        "as": "২০১৬"
+        "as": "2016"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "2009 is the correct answer. The Unique Identification Authority of India was established in",
-      "as": "২০০৯ শুদ্ধ উত্তৰ। ভাৰতীয় অনন্য পৰিচয় প্ৰাধিকৰণ প্ৰতিষ্ঠিত হৈছিল"
+      "as": "2009 শুদ্ধ উত্তৰ। ভাৰতীয় অনন্য পৰিচয় প্ৰাধিকৰণ প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -28411,25 +28411,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2000",
-        "as": "২০০০"
+        "as": "2000"
       },
       {
         "en": "2008",
-        "as": "২০০৮"
+        "as": "2008"
       },
       {
         "en": "2012",
-        "as": "২০১২"
+        "as": "2012"
       },
       {
         "en": "2016",
-        "as": "২০১৬"
+        "as": "2016"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "2008 is the correct answer. The National Payments Corporation of India was established in",
-      "as": "২০০৮ শুদ্ধ উত্তৰ। ভাৰতীয় ৰাষ্ট্ৰীয় পেমেন্ট নিগম প্ৰতিষ্ঠিত হৈছিল"
+      "as": "2008 শুদ্ধ উত্তৰ। ভাৰতীয় ৰাষ্ট্ৰীয় পেমেন্ট নিগম প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -28442,25 +28442,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1982",
-        "as": "১৯৮২"
+        "as": "1982"
       },
       {
         "en": "1988",
-        "as": "১৯৮৮"
+        "as": "1988"
       },
       {
         "en": "1990",
-        "as": "১৯৯০"
+        "as": "1990"
       },
       {
         "en": "1995",
-        "as": "১৯৯৫"
+        "as": "1995"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "1988 is the correct answer. The National Housing Bank was established in",
-      "as": "১৯৮৮ শুদ্ধ উত্তৰ। ৰাষ্ট্ৰীয় গৃহ বেংক প্ৰতিষ্ঠিত হৈছিল"
+      "as": "1988 শুদ্ধ উত্তৰ। ৰাষ্ট্ৰীয় গৃহ বেংক প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -28473,25 +28473,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       },
       {
         "en": "1965",
-        "as": "১৯৬৫"
+        "as": "1965"
       },
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       },
       {
         "en": "1956",
-        "as": "১৯৫৬"
+        "as": "1956"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "1956 is the correct answer. The Khadi and Village Industries Commission was established in",
-      "as": "১৯৫৬ শুদ্ধ উত্তৰ। খাদী আৰু গ্ৰামোদ্যোগ আয়োগ প্ৰতিষ্ঠিত হৈছিল"
+      "as": "1956 শুদ্ধ উত্তৰ। খাদী আৰু গ্ৰামোদ্যোগ আয়োগ প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -28535,25 +28535,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       },
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1950",
-        "as": "১৯৫০"
+        "as": "1950"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "1945 is the correct answer. The United Nations was founded in",
-      "as": "১৯৪৫ শুদ্ধ উত্তৰ। সংযুক্ত ৰাষ্ট্ৰ প্ৰতিষ্ঠিত হৈছিল"
+      "as": "1945 শুদ্ধ উত্তৰ। সংযুক্ত ৰাষ্ট্ৰ প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -29031,25 +29031,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       },
       {
         "en": "1985",
-        "as": "১৯৮৫"
+        "as": "1985"
       },
       {
         "en": "1995",
-        "as": "১৯৯৫"
+        "as": "1995"
       },
       {
         "en": "2001",
-        "as": "২০০১"
+        "as": "2001"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "1995 is the correct answer. The WTO came into being in",
-      "as": "১৯৯৫ শুদ্ধ উত্তৰ। ডব্লিউটিঅ' অস্তিত্বলৈ আহিছিল"
+      "as": "1995 শুদ্ধ উত্তৰ। ডব্লিউটিঅ' অস্তিত্বলৈ আহিছিল"
     }
   },
   {
@@ -29460,7 +29460,7 @@ module.exports = { questions: [
     "leaf": "organizations-institutions",
     "q": {
       "en": "The full form of G20 is",
-      "as": "জি২০ৰ সম্পূৰ্ণ ৰূপ"
+      "as": "জি20ৰ সম্পূৰ্ণ ৰূপ"
     },
     "options": [
       {
@@ -29483,7 +29483,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "Group of Twenty is the correct answer. The full form of G20 is",
-      "as": "বিশখনৰ গোট শুদ্ধ উত্তৰ। জি২০ৰ সম্পূৰ্ণ ৰূপ"
+      "as": "বিশখনৰ গোট শুদ্ধ উত্তৰ। জি20ৰ সম্পূৰ্ণ ৰূপ"
     }
   },
   {
@@ -29744,25 +29744,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1948",
-        "as": "১৯৪৮"
+        "as": "1948"
       },
       {
         "en": "1950",
-        "as": "১৯৫০"
+        "as": "1950"
       },
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "1919 is the correct answer. The ILO was founded in",
-      "as": "১৯১৯ শুদ্ধ উত্তৰ। আইএলঅ' প্ৰতিষ্ঠিত হৈছিল"
+      "as": "1919 শুদ্ধ উত্তৰ। আইএলঅ' প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -31821,25 +31821,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1966",
-        "as": "১৯৬৬"
+        "as": "1966"
       },
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       },
       {
         "en": "1990",
-        "as": "১৯৯০"
+        "as": "1990"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "1966 is the correct answer. The Asian Development Bank was established in",
-      "as": "১৯৬৬ শুদ্ধ উত্তৰ। এছীয় উন্নয়ন বেংক প্ৰতিষ্ঠিত হৈছিল"
+      "as": "1966 শুদ্ধ উত্তৰ। এছীয় উন্নয়ন বেংক প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -31852,25 +31852,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2016",
-        "as": "২০১৬"
+        "as": "2016"
       },
       {
         "en": "2010",
-        "as": "২০১০"
+        "as": "2010"
       },
       {
         "en": "2013",
-        "as": "২০১৩"
+        "as": "2013"
       },
       {
         "en": "2020",
-        "as": "২০২০"
+        "as": "2020"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "2016 is the correct answer. The AIIB began operations in",
-      "as": "২০১৬ শুদ্ধ উত্তৰ। এআইআইবি কাৰ্য আৰম্ভ কৰিছিল"
+      "as": "2016 শুদ্ধ উত্তৰ। এআইআইবি কাৰ্য আৰম্ভ কৰিছিল"
     }
   },
   {
@@ -31883,25 +31883,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2010",
-        "as": "২০১০"
+        "as": "2010"
       },
       {
         "en": "2014",
-        "as": "২০১৪"
+        "as": "2014"
       },
       {
         "en": "2016",
-        "as": "২০১৬"
+        "as": "2016"
       },
       {
         "en": "2019",
-        "as": "২০১৯"
+        "as": "2019"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "2014 is the correct answer. The New Development Bank was established in",
-      "as": "২০১৪ শুদ্ধ উত্তৰ। নতুন উন্নয়ন বেংক প্ৰতিষ্ঠিত হৈছিল"
+      "as": "2014 শুদ্ধ উত্তৰ। নতুন উন্নয়ন বেংক প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -32069,25 +32069,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1962",
-        "as": "১৯৬২"
+        "as": "1962"
       },
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       },
       {
         "en": "1969",
-        "as": "১৯৬৯"
+        "as": "1969"
       },
       {
         "en": "1980",
-        "as": "১৯৮০"
+        "as": "1980"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "1969 is the correct answer. ISRO was founded in",
-      "as": "১৯৬৯ শুদ্ধ উত্তৰ। ইছৰ' প্ৰতিষ্ঠিত হৈছিল"
+      "as": "1969 শুদ্ধ উত্তৰ। ইছৰ' প্ৰতিষ্ঠিত হৈছিল"
     }
   },
   {
@@ -32143,7 +32143,7 @@ module.exports = { questions: [
       },
       {
         "en": "INSAT-1A",
-        "as": "ইনছেট-১এ"
+        "as": "ইনছেট-1এ"
       }
     ],
     "correct": 0,
@@ -32162,25 +32162,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1969",
-        "as": "১৯৬৯"
+        "as": "1969"
       },
       {
         "en": "1980",
-        "as": "১৯৮০"
+        "as": "1980"
       },
       {
         "en": "1983",
-        "as": "১৯৮৩"
+        "as": "1983"
       },
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "1975 is the correct answer. Aryabhata was launched in",
-      "as": "১৯৭৫ শুদ্ধ উত্তৰ। আৰ্যভট্ট উৎক্ষেপণ কৰা হৈছিল"
+      "as": "1975 শুদ্ধ উত্তৰ। আৰ্যভট্ট উৎক্ষেপণ কৰা হৈছিল"
     }
   },
   {
@@ -32193,7 +32193,7 @@ module.exports = { questions: [
     "options": [
       {
         "en": "SLV-3",
-        "as": "এছএলভি-৩"
+        "as": "এছএলভি-3"
       },
       {
         "en": "PSLV",
@@ -32211,7 +32211,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "SLV-3 is the correct answer. India's first satellite launch vehicle was",
-      "as": "এছএলভি-৩ শুদ্ধ উত্তৰ। ভাৰতৰ প্ৰথম উপগ্ৰহ উৎক্ষেপণ যান আছিল"
+      "as": "এছএলভি-3 শুদ্ধ উত্তৰ। ভাৰতৰ প্ৰথম উপগ্ৰহ উৎক্ষেপণ যান আছিল"
     }
   },
   {
@@ -32219,30 +32219,30 @@ module.exports = { questions: [
     "leaf": "space-defence",
     "q": {
       "en": "SLV-3 successfully launched Rohini in",
-      "as": "এছএলভি-৩ এ ৰোহিণী সফলভাৱে উৎক্ষেপণ কৰিছিল"
+      "as": "এছএলভি-3 এ ৰোহিণী সফলভাৱে উৎক্ষেপণ কৰিছিল"
     },
     "options": [
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       },
       {
         "en": "1980",
-        "as": "১৯৮০"
+        "as": "1980"
       },
       {
         "en": "1979",
-        "as": "১৯৭৯"
+        "as": "1979"
       },
       {
         "en": "1983",
-        "as": "১৯৮৩"
+        "as": "1983"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "1980 is the correct answer. SLV-3 successfully launched Rohini in",
-      "as": "১৯৮০ শুদ্ধ উত্তৰ। এছএলভি-৩ এ ৰোহিণী সফলভাৱে উৎক্ষেপণ কৰিছিল"
+      "as": "1980 শুদ্ধ উত্তৰ। এছএলভি-3 এ ৰোহিণী সফলভাৱে উৎক্ষেপণ কৰিছিল"
     }
   },
   {
@@ -32321,7 +32321,7 @@ module.exports = { questions: [
       },
       {
         "en": "SLV-3",
-        "as": "এছএলভি-৩"
+        "as": "এছএলভি-3"
       },
       {
         "en": "ASLV",
@@ -32329,13 +32329,13 @@ module.exports = { questions: [
       },
       {
         "en": "LVM3",
-        "as": "এলভিএম৩"
+        "as": "এলভিএম3"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "LVM3 is the correct answer. India's heaviest launch vehicle is",
-      "as": "এলভিএম৩ শুদ্ধ উত্তৰ। ভাৰতৰ আটাইতকৈ গধুৰ উৎক্ষেপণ যান"
+      "as": "এলভিএম3 শুদ্ধ উত্তৰ। ভাৰতৰ আটাইতকৈ গধুৰ উৎক্ষেপণ যান"
     }
   },
   {
@@ -32343,30 +32343,30 @@ module.exports = { questions: [
     "leaf": "space-defence",
     "q": {
       "en": "Chandrayaan-1 was launched in",
-      "as": "চন্দ্ৰযান-১ উৎক্ষেপণ কৰা হৈছিল"
+      "as": "চন্দ্ৰযান-1 উৎক্ষেপণ কৰা হৈছিল"
     },
     "options": [
       {
         "en": "2003",
-        "as": "২০০৩"
+        "as": "2003"
       },
       {
         "en": "2008",
-        "as": "২০০৮"
+        "as": "2008"
       },
       {
         "en": "2013",
-        "as": "২০১৩"
+        "as": "2013"
       },
       {
         "en": "2019",
-        "as": "২০১৯"
+        "as": "2019"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "2008 is the correct answer. Chandrayaan-1 was launched in",
-      "as": "২০০৮ শুদ্ধ উত্তৰ। চন্দ্ৰযান-১ উৎক্ষেপণ কৰা হৈছিল"
+      "as": "2008 শুদ্ধ উত্তৰ। চন্দ্ৰযান-1 উৎক্ষেপণ কৰা হৈছিল"
     }
   },
   {
@@ -32374,30 +32374,30 @@ module.exports = { questions: [
     "leaf": "space-defence",
     "q": {
       "en": "Chandrayaan-2 was launched in",
-      "as": "চন্দ্ৰযান-২ উৎক্ষেপণ কৰা হৈছিল"
+      "as": "চন্দ্ৰযান-2 উৎক্ষেপণ কৰা হৈছিল"
     },
     "options": [
       {
         "en": "2008",
-        "as": "২০০৮"
+        "as": "2008"
       },
       {
         "en": "2019",
-        "as": "২০১৯"
+        "as": "2019"
       },
       {
         "en": "2013",
-        "as": "২০১৩"
+        "as": "2013"
       },
       {
         "en": "2023",
-        "as": "২০২৩"
+        "as": "2023"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "2019 is the correct answer. Chandrayaan-2 was launched in",
-      "as": "২০১৯ শুদ্ধ উত্তৰ। চন্দ্ৰযান-২ উৎক্ষেপণ কৰা হৈছিল"
+      "as": "2019 শুদ্ধ উত্তৰ। চন্দ্ৰযান-2 উৎক্ষেপণ কৰা হৈছিল"
     }
   },
   {
@@ -32405,30 +32405,30 @@ module.exports = { questions: [
     "leaf": "space-defence",
     "q": {
       "en": "Chandrayaan-3 was launched in",
-      "as": "চন্দ্ৰযান-৩ উৎক্ষেপণ কৰা হৈছিল"
+      "as": "চন্দ্ৰযান-3 উৎক্ষেপণ কৰা হৈছিল"
     },
     "options": [
       {
         "en": "2023",
-        "as": "২০২৩"
+        "as": "2023"
       },
       {
         "en": "2019",
-        "as": "২০১৯"
+        "as": "2019"
       },
       {
         "en": "2013",
-        "as": "২০১৩"
+        "as": "2013"
       },
       {
         "en": "2020",
-        "as": "২০২০"
+        "as": "2020"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "2023 is the correct answer. Chandrayaan-3 was launched in",
-      "as": "২০২৩ শুদ্ধ উত্তৰ। চন্দ্ৰযান-৩ উৎক্ষেপণ কৰা হৈছিল"
+      "as": "2023 শুদ্ধ উত্তৰ। চন্দ্ৰযান-3 উৎক্ষেপণ কৰা হৈছিল"
     }
   },
   {
@@ -32436,7 +32436,7 @@ module.exports = { questions: [
     "leaf": "space-defence",
     "q": {
       "en": "The lander of Chandrayaan-3 was named",
-      "as": "চন্দ্ৰযান-৩ৰ লেণ্ডাৰৰ নাম আছিল"
+      "as": "চন্দ্ৰযান-3ৰ লেণ্ডাৰৰ নাম আছিল"
     },
     "options": [
       {
@@ -32459,7 +32459,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "Vikram is the correct answer. The lander of Chandrayaan-3 was named",
-      "as": "বিক্ৰম শুদ্ধ উত্তৰ। চন্দ্ৰযান-৩ৰ লেণ্ডাৰৰ নাম আছিল"
+      "as": "বিক্ৰম শুদ্ধ উত্তৰ। চন্দ্ৰযান-3ৰ লেণ্ডাৰৰ নাম আছিল"
     }
   },
   {
@@ -32467,7 +32467,7 @@ module.exports = { questions: [
     "leaf": "space-defence",
     "q": {
       "en": "The rover of Chandrayaan-3 was named",
-      "as": "চন্দ্ৰযান-৩ৰ ৰ'ভাৰৰ নাম আছিল"
+      "as": "চন্দ্ৰযান-3ৰ ৰ'ভাৰৰ নাম আছিল"
     },
     "options": [
       {
@@ -32490,7 +32490,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "Pragyan is the correct answer. The rover of Chandrayaan-3 was named",
-      "as": "প্ৰজ্ঞান শুদ্ধ উত্তৰ। চন্দ্ৰযান-৩ৰ ৰ'ভাৰৰ নাম আছিল"
+      "as": "প্ৰজ্ঞান শুদ্ধ উত্তৰ। চন্দ্ৰযান-3ৰ ৰ'ভাৰৰ নাম আছিল"
     }
   },
   {
@@ -32498,7 +32498,7 @@ module.exports = { questions: [
     "leaf": "space-defence",
     "q": {
       "en": "The Chandrayaan-3 landing site is called",
-      "as": "চন্দ্ৰযান-৩ৰ অৱতৰণ স্থানক কোৱা হয়"
+      "as": "চন্দ্ৰযান-3ৰ অৱতৰণ স্থানক কোৱা হয়"
     },
     "options": [
       {
@@ -32521,7 +32521,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "Shiv Shakti Point is the correct answer. The Chandrayaan-3 landing site is called",
-      "as": "শিৱ শক্তি বিন্দু শুদ্ধ উত্তৰ। চন্দ্ৰযান-৩ৰ অৱতৰণ স্থানক কোৱা হয়"
+      "as": "শিৱ শক্তি বিন্দু শুদ্ধ উত্তৰ। চন্দ্ৰযান-3ৰ অৱতৰণ স্থানক কোৱা হয়"
     }
   },
   {
@@ -32565,25 +32565,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2008",
-        "as": "২০০৮"
+        "as": "2008"
       },
       {
         "en": "2013",
-        "as": "২০১৩"
+        "as": "2013"
       },
       {
         "en": "2016",
-        "as": "২০১৬"
+        "as": "2016"
       },
       {
         "en": "2019",
-        "as": "২০১৯"
+        "as": "2019"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "2013 is the correct answer. Mangalyaan was launched in",
-      "as": "২০১৩ শুদ্ধ উত্তৰ। মঙ্গলযান উৎক্ষেপণ কৰা হৈছিল"
+      "as": "2013 শুদ্ধ উত্তৰ। মঙ্গলযান উৎক্ষেপণ কৰা হৈছিল"
     }
   },
   {
@@ -32622,7 +32622,7 @@ module.exports = { questions: [
     "leaf": "space-defence",
     "q": {
       "en": "Aditya-L1 is India's mission to study the",
-      "as": "আদিত্য-এল১ ভাৰতৰ ইয়াৰ অধ্যয়ন অভিযান"
+      "as": "আদিত্য-এল1 ভাৰতৰ ইয়াৰ অধ্যয়ন অভিযান"
     },
     "options": [
       {
@@ -32645,7 +32645,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "Sun is the correct answer. Aditya-L1 is India's mission to study the",
-      "as": "সূৰ্য শুদ্ধ উত্তৰ। আদিত্য-এল১ ভাৰতৰ ইয়াৰ অধ্যয়ন অভিযান"
+      "as": "সূৰ্য শুদ্ধ উত্তৰ। আদিত্য-এল1 ভাৰতৰ ইয়াৰ অধ্যয়ন অভিযান"
     }
   },
   {
@@ -32653,30 +32653,30 @@ module.exports = { questions: [
     "leaf": "space-defence",
     "q": {
       "en": "Aditya-L1 was launched in",
-      "as": "আদিত্য-এল১ উৎক্ষেপণ কৰা হৈছিল"
+      "as": "আদিত্য-এল1 উৎক্ষেপণ কৰা হৈছিল"
     },
     "options": [
       {
         "en": "2019",
-        "as": "২০১৯"
+        "as": "2019"
       },
       {
         "en": "2023",
-        "as": "২০২৩"
+        "as": "2023"
       },
       {
         "en": "2020",
-        "as": "২০২০"
+        "as": "2020"
       },
       {
         "en": "2024",
-        "as": "২০২৪"
+        "as": "2024"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "2023 is the correct answer. Aditya-L1 was launched in",
-      "as": "২০২৩ শুদ্ধ উত্তৰ। আদিত্য-এল১ উৎক্ষেপণ কৰা হৈছিল"
+      "as": "2023 শুদ্ধ উত্তৰ। আদিত্য-এল1 উৎক্ষেপণ কৰা হৈছিল"
     }
   },
   {
@@ -32720,25 +32720,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2015",
-        "as": "২০১৫"
+        "as": "2015"
       },
       {
         "en": "2010",
-        "as": "২০১০"
+        "as": "2010"
       },
       {
         "en": "2019",
-        "as": "২০১৯"
+        "as": "2019"
       },
       {
         "en": "2023",
-        "as": "২০২৩"
+        "as": "2023"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "2015 is the correct answer. AstroSat was launched in",
-      "as": "২০১৫ শুদ্ধ উত্তৰ। অষ্ট্ৰ'ছেট উৎক্ষেপণ কৰা হৈছিল"
+      "as": "2015 শুদ্ধ উত্তৰ। অষ্ট্ৰ'ছেট উৎক্ষেপণ কৰা হৈছিল"
     }
   },
   {
@@ -33030,25 +33030,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       },
       {
         "en": "1990",
-        "as": "১৯৯০"
+        "as": "1990"
       },
       {
         "en": "1984",
-        "as": "১৯৮৪"
+        "as": "1984"
       },
       {
         "en": "2003",
-        "as": "২০০৩"
+        "as": "2003"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "1984 is the correct answer. Rakesh Sharma went to space in",
-      "as": "১৯৮৪ শুদ্ধ উত্তৰ। ৰাকেশ শৰ্মা মহাকাশলৈ গৈছিল"
+      "as": "1984 শুদ্ধ উত্তৰ। ৰাকেশ শৰ্মা মহাকাশলৈ গৈছিল"
     }
   },
   {
@@ -33061,15 +33061,15 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Soyuz T-11",
-        "as": "ছয়ুজ টি-১১"
+        "as": "ছয়ুজ টি-11"
       },
       {
         "en": "Apollo 11",
-        "as": "এপল' ১১"
+        "as": "এপল' 11"
       },
       {
         "en": "Vostok 1",
-        "as": "ভষ্টক ১"
+        "as": "ভষ্টক 1"
       },
       {
         "en": "Columbia",
@@ -33079,7 +33079,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "Soyuz T-11 is the correct answer. Rakesh Sharma flew on the spacecraft",
-      "as": "ছয়ুজ টি-১১ শুদ্ধ উত্তৰ। ৰাকেশ শৰ্মা ইয়াৰ মহাকাশযানত গৈছিল"
+      "as": "ছয়ুজ টি-11 শুদ্ধ উত্তৰ। ৰাকেশ শৰ্মা ইয়াৰ মহাকাশযানত গৈছিল"
     }
   },
   {
@@ -33127,7 +33127,7 @@ module.exports = { questions: [
       },
       {
         "en": "Apollo 13 accident",
-        "as": "এপল' ১৩ দুৰ্ঘটনা"
+        "as": "এপল' 13 দুৰ্ঘটনা"
       },
       {
         "en": "Soyuz accident",
@@ -33154,25 +33154,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1986",
-        "as": "১৯৮৬"
+        "as": "1986"
       },
       {
         "en": "2003",
-        "as": "২০০৩"
+        "as": "2003"
       },
       {
         "en": "1990",
-        "as": "১৯৯০"
+        "as": "1990"
       },
       {
         "en": "2010",
-        "as": "২০১০"
+        "as": "2010"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "2003 is the correct answer. The Columbia space shuttle disaster happened in",
-      "as": "২০০৩ শুদ্ধ উত্তৰ। কলম্বিয়া মহাকাশযান দুৰ্যোগ ঘটিছিল"
+      "as": "2003 শুদ্ধ উত্তৰ। কলম্বিয়া মহাকাশযান দুৰ্যোগ ঘটিছিল"
     }
   },
   {
@@ -33185,25 +33185,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2003",
-        "as": "২০০৩"
+        "as": "2003"
       },
       {
         "en": "1986",
-        "as": "১৯৮৬"
+        "as": "1986"
       },
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       },
       {
         "en": "1990",
-        "as": "১৯৯০"
+        "as": "1990"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "1986 is the correct answer. The Challenger space shuttle disaster happened in",
-      "as": "১৯৮৬ শুদ্ধ উত্তৰ। চেলেঞ্জাৰ মহাকাশযান দুৰ্যোগ ঘটিছিল"
+      "as": "1986 শুদ্ধ উত্তৰ। চেলেঞ্জাৰ মহাকাশযান দুৰ্যোগ ঘটিছিল"
     }
   },
   {
@@ -33340,11 +33340,11 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Chandrayaan-1",
-        "as": "চন্দ্ৰযান-১"
+        "as": "চন্দ্ৰযান-1"
       },
       {
         "en": "Chandrayaan-2",
-        "as": "চন্দ্ৰযান-২"
+        "as": "চন্দ্ৰযান-2"
       },
       {
         "en": "Mangalyaan",
@@ -33352,13 +33352,13 @@ module.exports = { questions: [
       },
       {
         "en": "Aditya-L1",
-        "as": "আদিত্য-এল১"
+        "as": "আদিত্য-এল1"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Chandrayaan-1 is the correct answer. India's first lunar mission was",
-      "as": "চন্দ্ৰযান-১ শুদ্ধ উত্তৰ। ভাৰতৰ প্ৰথম চন্দ্ৰ অভিযান আছিল"
+      "as": "চন্দ্ৰযান-1 শুদ্ধ উত্তৰ। ভাৰতৰ প্ৰথম চন্দ্ৰ অভিযান আছিল"
     }
   },
   {
@@ -33366,7 +33366,7 @@ module.exports = { questions: [
     "leaf": "space-defence",
     "q": {
       "en": "Chandrayaan-1 discovered water molecules on the",
-      "as": "চন্দ্ৰযান-১ এ ইয়াত পানীৰ অণু আৱিষ্কাৰ কৰিছিল"
+      "as": "চন্দ্ৰযান-1 এ ইয়াত পানীৰ অণু আৱিষ্কাৰ কৰিছিল"
     },
     "options": [
       {
@@ -33389,7 +33389,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "Moon is the correct answer. Chandrayaan-1 discovered water molecules on the",
-      "as": "চন্দ্ৰ শুদ্ধ উত্তৰ। চন্দ্ৰযান-১ এ ইয়াত পানীৰ অণু আৱিষ্কাৰ কৰিছিল"
+      "as": "চন্দ্ৰ শুদ্ধ উত্তৰ। চন্দ্ৰযান-1 এ ইয়াত পানীৰ অণু আৱিষ্কাৰ কৰিছিল"
     }
   },
   {
@@ -33406,7 +33406,7 @@ module.exports = { questions: [
       },
       {
         "en": "SLV-3",
-        "as": "এছএলভি-৩"
+        "as": "এছএলভি-3"
       },
       {
         "en": "ASLV",
@@ -33414,13 +33414,13 @@ module.exports = { questions: [
       },
       {
         "en": "PSLV-C25",
-        "as": "পিএছএলভি-চি২৫"
+        "as": "পিএছএলভি-চি25"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "PSLV-C25 is the correct answer. The Mars Orbiter Mission was launched by",
-      "as": "পিএছএলভি-চি২৫ শুদ্ধ উত্তৰ। মঙ্গল অৰবিটাৰ অভিযান কাৰ দ্বাৰা উৎক্ষেপণ কৰা হৈছিল"
+      "as": "পিএছএলভি-চি25 শুদ্ধ উত্তৰ। মঙ্গল অৰবিটাৰ অভিযান কাৰ দ্বাৰা উৎক্ষেপণ কৰা হৈছিল"
     }
   },
   {
@@ -33428,7 +33428,7 @@ module.exports = { questions: [
     "leaf": "space-defence",
     "q": {
       "en": "Chandrayaan-3 was launched by",
-      "as": "চন্দ্ৰযান-৩ কাৰ দ্বাৰা উৎক্ষেপণ কৰা হৈছিল"
+      "as": "চন্দ্ৰযান-3 কাৰ দ্বাৰা উৎক্ষেপণ কৰা হৈছিল"
     },
     "options": [
       {
@@ -33437,7 +33437,7 @@ module.exports = { questions: [
       },
       {
         "en": "SLV-3",
-        "as": "এছএলভি-৩"
+        "as": "এছএলভি-3"
       },
       {
         "en": "GSLV Mk II",
@@ -33445,13 +33445,13 @@ module.exports = { questions: [
       },
       {
         "en": "LVM3",
-        "as": "এলভিএম৩"
+        "as": "এলভিএম3"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "LVM3 is the correct answer. Chandrayaan-3 was launched by",
-      "as": "এলভিএম৩ শুদ্ধ উত্তৰ। চন্দ্ৰযান-৩ কাৰ দ্বাৰা উৎক্ষেপণ কৰা হৈছিল"
+      "as": "এলভিএম3 শুদ্ধ উত্তৰ। চন্দ্ৰযান-3 কাৰ দ্বাৰা উৎক্ষেপণ কৰা হৈছিল"
     }
   },
   {
@@ -33459,16 +33459,16 @@ module.exports = { questions: [
     "leaf": "space-defence",
     "q": {
       "en": "The Aditya-L1 spacecraft is placed at the",
-      "as": "আদিত্য-এল১ মহাকাশযান স্থাপন কৰা হয়"
+      "as": "আদিত্য-এল1 মহাকাশযান স্থাপন কৰা হয়"
     },
     "options": [
       {
         "en": "L1 point",
-        "as": "এল১ বিন্দু"
+        "as": "এল1 বিন্দু"
       },
       {
         "en": "L2 point",
-        "as": "এল২ বিন্দু"
+        "as": "এল2 বিন্দু"
       },
       {
         "en": "geostationary orbit",
@@ -33482,7 +33482,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "L1 point is the correct answer. The Aditya-L1 spacecraft is placed at the",
-      "as": "এল১ বিন্দু শুদ্ধ উত্তৰ। আদিত্য-এল১ মহাকাশযান স্থাপন কৰা হয়"
+      "as": "এল1 বিন্দু শুদ্ধ উত্তৰ। আদিত্য-এল1 মহাকাশযান স্থাপন কৰা হয়"
     }
   },
   {
@@ -33495,7 +33495,7 @@ module.exports = { questions: [
     "options": [
       {
         "en": "L1 point",
-        "as": "এল১ বিন্দু"
+        "as": "এল1 বিন্দু"
       },
       {
         "en": "geostationary orbit",
@@ -33507,13 +33507,13 @@ module.exports = { questions: [
       },
       {
         "en": "L2 point",
-        "as": "এল২ বিন্দু"
+        "as": "এল2 বিন্দু"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "L2 point is the correct answer. The James Webb Space Telescope is placed at the",
-      "as": "এল২ বিন্দু শুদ্ধ উত্তৰ। জেমছ ৱেব মহাকাশ দূৰবীক্ষণ স্থাপন কৰা হয়"
+      "as": "এল2 বিন্দু শুদ্ধ উত্তৰ। জেমছ ৱেব মহাকাশ দূৰবীক্ষণ স্থাপন কৰা হয়"
     }
   },
   {
@@ -33526,25 +33526,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1980",
-        "as": "১৯৮০"
+        "as": "1980"
       },
       {
         "en": "2000",
-        "as": "২০০০"
+        "as": "2000"
       },
       {
         "en": "1990",
-        "as": "১৯৯০"
+        "as": "1990"
       },
       {
         "en": "2010",
-        "as": "২০১০"
+        "as": "2010"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "1990 is the correct answer. The Hubble Space Telescope was launched in",
-      "as": "১৯৯০ শুদ্ধ উত্তৰ। হাবল মহাকাশ দূৰবীক্ষণ উৎক্ষেপণ কৰা হৈছিল"
+      "as": "1990 শুদ্ধ উত্তৰ। হাবল মহাকাশ দূৰবীক্ষণ উৎক্ষেপণ কৰা হৈছিল"
     }
   },
   {
@@ -33557,25 +33557,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2021",
-        "as": "২০২১"
+        "as": "2021"
       },
       {
         "en": "2015",
-        "as": "২০১৫"
+        "as": "2015"
       },
       {
         "en": "2018",
-        "as": "২০১৮"
+        "as": "2018"
       },
       {
         "en": "2024",
-        "as": "২০২৪"
+        "as": "2024"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "2021 is the correct answer. The James Webb Space Telescope was launched in",
-      "as": "২০২১ শুদ্ধ উত্তৰ। জেমছ ৱেব মহাকাশ দূৰবীক্ষণ উৎক্ষেপণ কৰা হৈছিল"
+      "as": "2021 শুদ্ধ উত্তৰ। জেমছ ৱেব মহাকাশ দূৰবীক্ষণ উৎক্ষেপণ কৰা হৈছিল"
     }
   },
   {
@@ -33747,7 +33747,7 @@ module.exports = { questions: [
       },
       {
         "en": "Salyut 1",
-        "as": "ছাল্যুট ১"
+        "as": "ছাল্যুট 1"
       },
       {
         "en": "Skylab",
@@ -33761,7 +33761,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "Salyut 1 is the correct answer. The first space station was",
-      "as": "ছাল্যুট ১ শুদ্ধ উত্তৰ। প্ৰথম মহাকাশ কেন্দ্ৰ আছিল"
+      "as": "ছাল্যুট 1 শুদ্ধ উত্তৰ। প্ৰথম মহাকাশ কেন্দ্ৰ আছিল"
     }
   },
   {
@@ -33800,30 +33800,30 @@ module.exports = { questions: [
     "leaf": "space-defence",
     "q": {
       "en": "The Apollo 11 mission landed humans on the Moon in",
-      "as": "এপল' ১১ অভিযানে মানুহক চন্দ্ৰত অৱতৰণ কৰাইছিল"
+      "as": "এপল' 11 অভিযানে মানুহক চন্দ্ৰত অৱতৰণ কৰাইছিল"
     },
     "options": [
       {
         "en": "1961",
-        "as": "১৯৬১"
+        "as": "1961"
       },
       {
         "en": "1972",
-        "as": "১৯৭২"
+        "as": "1972"
       },
       {
         "en": "1969",
-        "as": "১৯৬৯"
+        "as": "1969"
       },
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "1969 is the correct answer. The Apollo 11 mission landed humans on the Moon in",
-      "as": "১৯৬৯ শুদ্ধ উত্তৰ। এপল' ১১ অভিযানে মানুহক চন্দ্ৰত অৱতৰণ কৰাইছিল"
+      "as": "1969 শুদ্ধ উত্তৰ। এপল' 11 অভিযানে মানুহক চন্দ্ৰত অৱতৰণ কৰাইছিল"
     }
   },
   {
@@ -33867,25 +33867,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2012",
-        "as": "২০১২"
+        "as": "2012"
       },
       {
         "en": "2018",
-        "as": "২০১৮"
+        "as": "2018"
       },
       {
         "en": "2024",
-        "as": "২০২৪"
+        "as": "2024"
       },
       {
         "en": "2021",
-        "as": "২০২১"
+        "as": "2021"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "2021 is the correct answer. NASA's Mars rover Perseverance landed in",
-      "as": "২০২১ শুদ্ধ উত্তৰ। নাছাৰ মঙ্গল ৰ'ভাৰ পাৰ্ছিভিয়াৰেন্স অৱতৰণ কৰিছিল"
+      "as": "2021 শুদ্ধ উত্তৰ। নাছাৰ মঙ্গল ৰ'ভাৰ পাৰ্ছিভিয়াৰেন্স অৱতৰণ কৰিছিল"
     }
   },
   {
@@ -34172,7 +34172,7 @@ module.exports = { questions: [
     "leaf": "space-defence",
     "q": {
       "en": "Falcon 9 is a rocket developed by",
-      "as": "ফাল্কন ৯ কাৰ দ্বাৰা বিকশিত ৰকেট"
+      "as": "ফাল্কন 9 কাৰ দ্বাৰা বিকশিত ৰকেট"
     },
     "options": [
       {
@@ -34195,7 +34195,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "SpaceX is the correct answer. Falcon 9 is a rocket developed by",
-      "as": "স্পেছএক্স শুদ্ধ উত্তৰ। ফাল্কন ৯ কাৰ দ্বাৰা বিকশিত ৰকেট"
+      "as": "স্পেছএক্স শুদ্ধ উত্তৰ। ফাল্কন 9 কাৰ দ্বাৰা বিকশিত ৰকেট"
     }
   },
   {
@@ -34327,7 +34327,7 @@ module.exports = { questions: [
     "leaf": "space-defence",
     "q": {
       "en": "H-IIA is a rocket of",
-      "as": "এইচ-২এ ইয়াৰ ৰকেট"
+      "as": "এইচ-2এ ইয়াৰ ৰকেট"
     },
     "options": [
       {
@@ -34350,7 +34350,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "Japan is the correct answer. H-IIA is a rocket of",
-      "as": "জাপান শুদ্ধ উত্তৰ। এইচ-২এ ইয়াৰ ৰকেট"
+      "as": "জাপান শুদ্ধ উত্তৰ। এইচ-2এ ইয়াৰ ৰকেট"
     }
   },
   {
@@ -34482,7 +34482,7 @@ module.exports = { questions: [
     "leaf": "space-defence",
     "q": {
       "en": "Voyager 1 and Voyager 2 were launched by",
-      "as": "ভয়েজাৰ ১ আৰু ভয়েজাৰ ২ কাৰ দ্বাৰা উৎক্ষেপণ কৰা হৈছিল"
+      "as": "ভয়েজাৰ 1 আৰু ভয়েজাৰ 2 কাৰ দ্বাৰা উৎক্ষেপণ কৰা হৈছিল"
     },
     "options": [
       {
@@ -34505,7 +34505,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "NASA is the correct answer. Voyager 1 and Voyager 2 were launched by",
-      "as": "নাছা শুদ্ধ উত্তৰ। ভয়েজাৰ ১ আৰু ভয়েজাৰ ২ কাৰ দ্বাৰা উৎক্ষেপণ কৰা হৈছিল"
+      "as": "নাছা শুদ্ধ উত্তৰ। ভয়েজাৰ 1 আৰু ভয়েজাৰ 2 কাৰ দ্বাৰা উৎক্ষেপণ কৰা হৈছিল"
     }
   },
   {
@@ -34513,7 +34513,7 @@ module.exports = { questions: [
     "leaf": "space-defence",
     "q": {
       "en": "Voyager 1 is in",
-      "as": "ভয়েজাৰ ১ অৱস্থিত"
+      "as": "ভয়েজাৰ 1 অৱস্থিত"
     },
     "options": [
       {
@@ -34536,7 +34536,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "interstellar space is the correct answer. Voyager 1 is in",
-      "as": "আন্তঃনক্ষত্ৰীয় মহাকাশ শুদ্ধ উত্তৰ। ভয়েজাৰ ১ অৱস্থিত"
+      "as": "আন্তঃনক্ষত্ৰীয় মহাকাশ শুদ্ধ উত্তৰ। ভয়েজাৰ 1 অৱস্থিত"
     }
   },
   {
@@ -35009,7 +35009,7 @@ module.exports = { questions: [
     "leaf": "space-defence",
     "q": {
       "en": "Vostok 1 was a spacecraft of",
-      "as": "ভষ্টক ১ ইয়াৰ মহাকাশযান আছিল"
+      "as": "ভষ্টক 1 ইয়াৰ মহাকাশযান আছিল"
     },
     "options": [
       {
@@ -35032,7 +35032,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "the Soviet Union is the correct answer. Vostok 1 was a spacecraft of",
-      "as": "ছোভিয়েট সংঘ শুদ্ধ উত্তৰ। ভষ্টক ১ ইয়াৰ মহাকাশযান আছিল"
+      "as": "ছোভিয়েট সংঘ শুদ্ধ উত্তৰ। ভষ্টক 1 ইয়াৰ মহাকাশযান আছিল"
     }
   },
   {
@@ -35505,7 +35505,7 @@ module.exports = { questions: [
     "leaf": "space-defence",
     "q": {
       "en": "The Aditya-L1 mission studies the",
-      "as": "আদিত্য-এল১ অভিযানে ইয়াৰ অধ্যয়ন কৰে"
+      "as": "আদিত্য-এল1 অভিযানে ইয়াৰ অধ্যয়ন কৰে"
     },
     "options": [
       {
@@ -35528,7 +35528,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "Sun is the correct answer. The Aditya-L1 mission studies the",
-      "as": "সূৰ্য শুদ্ধ উত্তৰ। আদিত্য-এল১ অভিযানে ইয়াৰ অধ্যয়ন কৰে"
+      "as": "সূৰ্য শুদ্ধ উত্তৰ। আদিত্য-এল1 অভিযানে ইয়াৰ অধ্যয়ন কৰে"
     }
   },
   {
@@ -35696,25 +35696,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "8 October",
-        "as": "৮ অক্টোবৰ"
+        "as": "8 অক্টোবৰ"
       },
       {
         "en": "4 December",
-        "as": "৪ ডিচেম্বৰ"
+        "as": "4 ডিচেম্বৰ"
       },
       {
         "en": "15 January",
-        "as": "১৫ জানুৱাৰী"
+        "as": "15 জানুৱাৰী"
       },
       {
         "en": "26 January",
-        "as": "২৬ জানুৱাৰী"
+        "as": "26 জানুৱাৰী"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "15 January is the correct answer. According to static general knowledge, army Day in India is observed on",
-      "as": "১৫ জানুৱাৰী শুদ্ধ উত্তৰ। ভাৰতত সেনা দিৱস পালন কৰা হয়"
+      "as": "15 জানুৱাৰী শুদ্ধ উত্তৰ। ভাৰতত সেনা দিৱস পালন কৰা হয়"
     }
   },
   {
@@ -35727,25 +35727,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "15 January",
-        "as": "১৫ জানুৱাৰী"
+        "as": "15 জানুৱাৰী"
       },
       {
         "en": "4 December",
-        "as": "৪ ডিচেম্বৰ"
+        "as": "4 ডিচেম্বৰ"
       },
       {
         "en": "8 October",
-        "as": "৮ অক্টোবৰ"
+        "as": "8 অক্টোবৰ"
       },
       {
         "en": "26 January",
-        "as": "২৬ জানুৱাৰী"
+        "as": "26 জানুৱাৰী"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "4 December is the correct answer. On which date is Navy Day in India observed",
-      "as": "৪ ডিচেম্বৰ শুদ্ধ উত্তৰ। ভাৰতত নৌসেনা দিৱস পালন কৰা হয়"
+      "as": "4 ডিচেম্বৰ শুদ্ধ উত্তৰ। ভাৰতত নৌসেনা দিৱস পালন কৰা হয়"
     }
   },
   {
@@ -35758,25 +35758,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "8 October",
-        "as": "৮ অক্টোবৰ"
+        "as": "8 অক্টোবৰ"
       },
       {
         "en": "15 January",
-        "as": "১৫ জানুৱাৰী"
+        "as": "15 জানুৱাৰী"
       },
       {
         "en": "4 December",
-        "as": "৪ ডিচেম্বৰ"
+        "as": "4 ডিচেম্বৰ"
       },
       {
         "en": "26 January",
-        "as": "২৬ জানুৱাৰী"
+        "as": "26 জানুৱাৰী"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "8 October is the correct answer. Air Force Day in India is observed on",
-      "as": "৮ অক্টোবৰ শুদ্ধ উত্তৰ। ভাৰতত বায়ুসেনা দিৱস পালন কৰা হয়"
+      "as": "8 অক্টোবৰ শুদ্ধ উত্তৰ। ভাৰতত বায়ুসেনা দিৱস পালন কৰা হয়"
     }
   },
   {
@@ -36714,7 +36714,7 @@ module.exports = { questions: [
     "leaf": "space-defence",
     "q": {
       "en": "Sukhoi Su-30MKI is a",
-      "as": "ছুখই ছু-৩০এমকেআই ইয়াৰ এটা"
+      "as": "ছুখই ছু-30এমকেআই ইয়াৰ এটা"
     },
     "options": [
       {
@@ -36737,7 +36737,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "fighter aircraft is the correct answer. Sukhoi Su-30MKI is a",
-      "as": "যুদ্ধ বিমান শুদ্ধ উত্তৰ। ছুখই ছু-৩০এমকেআই ইয়াৰ এটা"
+      "as": "যুদ্ধ বিমান শুদ্ধ উত্তৰ। ছুখই ছু-30এমকেআই ইয়াৰ এটা"
     }
   },
   {
@@ -36745,7 +36745,7 @@ module.exports = { questions: [
     "leaf": "space-defence",
     "q": {
       "en": "MiG-21 is a",
-      "as": "মিগ-২১ ইয়াৰ এটা"
+      "as": "মিগ-21 ইয়াৰ এটা"
     },
     "options": [
       {
@@ -36768,7 +36768,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "fighter aircraft is the correct answer. MiG-21 is a",
-      "as": "যুদ্ধ বিমান শুদ্ধ উত্তৰ। মিগ-২১ ইয়াৰ এটা"
+      "as": "যুদ্ধ বিমান শুদ্ধ উত্তৰ। মিগ-21 ইয়াৰ এটা"
     }
   },
   {
@@ -36807,7 +36807,7 @@ module.exports = { questions: [
     "leaf": "space-defence",
     "q": {
       "en": "Mirage 2000 is a",
-      "as": "মিৰাজ ২০০০ ইয়াৰ এটা"
+      "as": "মিৰাজ 2000 ইয়াৰ এটা"
     },
     "options": [
       {
@@ -36830,7 +36830,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "fighter aircraft is the correct answer. Mirage 2000 is a",
-      "as": "যুদ্ধ বিমান শুদ্ধ উত্তৰ। মিৰাজ ২০০০ ইয়াৰ এটা"
+      "as": "যুদ্ধ বিমান শুদ্ধ উত্তৰ। মিৰাজ 2000 ইয়াৰ এটা"
     }
   },
   {
@@ -36900,7 +36900,7 @@ module.exports = { questions: [
     "leaf": "space-defence",
     "q": {
       "en": "C-17 Globemaster is a",
-      "as": "চি-১৭ গ্ল'বমাষ্টাৰ ইয়াৰ এটা"
+      "as": "চি-17 গ্ল'বমাষ্টাৰ ইয়াৰ এটা"
     },
     "options": [
       {
@@ -36923,7 +36923,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "transport aircraft is the correct answer. C-17 Globemaster is a",
-      "as": "পৰিবহন বিমান শুদ্ধ উত্তৰ। চি-১৭ গ্ল'বমাষ্টাৰ ইয়াৰ এটা"
+      "as": "পৰিবহন বিমান শুদ্ধ উত্তৰ। চি-17 গ্ল'বমাষ্টাৰ ইয়াৰ এটা"
     }
   },
   {
@@ -36931,7 +36931,7 @@ module.exports = { questions: [
     "leaf": "space-defence",
     "q": {
       "en": "C-130J Super Hercules is a",
-      "as": "চি-১৩০জে ছুপাৰ হাৰকুলিছ ইয়াৰ এটা"
+      "as": "চি-130জে ছুপাৰ হাৰকুলিছ ইয়াৰ এটা"
     },
     "options": [
       {
@@ -36954,7 +36954,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "transport aircraft is the correct answer. C-130J Super Hercules is a",
-      "as": "পৰিবহন বিমান শুদ্ধ উত্তৰ। চি-১৩০জে ছুপাৰ হাৰকুলিছ ইয়াৰ এটা"
+      "as": "পৰিবহন বিমান শুদ্ধ উত্তৰ। চি-130জে ছুপাৰ হাৰকুলিছ ইয়াৰ এটা"
     }
   },
   {
@@ -37210,7 +37210,7 @@ module.exports = { questions: [
     "leaf": "space-defence",
     "q": {
       "en": "T-90 is a",
-      "as": "টি-৯০ ইয়াৰ এটা"
+      "as": "টি-90 ইয়াৰ এটা"
     },
     "options": [
       {
@@ -37233,7 +37233,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "main battle tank is the correct answer. T-90 is a",
-      "as": "মুখ্য যুদ্ধ টেংক শুদ্ধ উত্তৰ। টি-৯০ ইয়াৰ এটা"
+      "as": "মুখ্য যুদ্ধ টেংক শুদ্ধ উত্তৰ। টি-90 ইয়াৰ এটা"
     }
   },
   {
@@ -38653,7 +38653,7 @@ module.exports = { questions: [
       },
       {
         "en": "INSAT-1A",
-        "as": "ইনছেট-১এ"
+        "as": "ইনছেট-1এ"
       }
     ],
     "correct": 2,
@@ -38676,7 +38676,7 @@ module.exports = { questions: [
       },
       {
         "en": "Pokhran II",
-        "as": "পোখৰাণ ২"
+        "as": "পোখৰাণ 2"
       },
       {
         "en": "Agni",
@@ -39548,7 +39548,7 @@ module.exports = { questions: [
       },
       {
         "en": "K2",
-        "as": "কে২"
+        "as": "কে2"
       },
       {
         "en": "Everest",
@@ -40284,25 +40284,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "300",
-        "as": "৩০০"
+        "as": "300"
       },
       {
         "en": "212",
-        "as": "২১২"
+        "as": "212"
       },
       {
         "en": "206",
-        "as": "২০৬"
+        "as": "206"
       },
       {
         "en": "198",
-        "as": "১৯৮"
+        "as": "198"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "206 is the correct answer. According to static general knowledge, the number of bones in an adult human body is",
-      "as": "২০৬ শুদ্ধ উত্তৰ। প্ৰাপ্তবয়স্ক মানৱ শৰীৰত হাড়ৰ সংখ্যা"
+      "as": "206 শুদ্ধ উত্তৰ। প্ৰাপ্তবয়স্ক মানৱ শৰীৰত হাড়ৰ সংখ্যা"
     }
   },
   {
@@ -40315,25 +40315,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "206",
-        "as": "২০৬"
+        "as": "206"
       },
       {
         "en": "250",
-        "as": "২৫০"
+        "as": "250"
       },
       {
         "en": "300",
-        "as": "৩০০"
+        "as": "300"
       },
       {
         "en": "180",
-        "as": "১৮০"
+        "as": "180"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "300 is the correct answer. The number of bones in a newborn baby is about",
-      "as": "৩০০ শুদ্ধ উত্তৰ। নৱজাত শিশুৰ শৰীৰত হাড়ৰ সংখ্যা প্ৰায়"
+      "as": "300 শুদ্ধ উত্তৰ। নৱজাত শিশুৰ শৰীৰত হাড়ৰ সংখ্যা প্ৰায়"
     }
   },
   {
@@ -40346,25 +40346,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "28",
-        "as": "২৮"
+        "as": "28"
       },
       {
         "en": "32",
-        "as": "৩২"
+        "as": "32"
       },
       {
         "en": "36",
-        "as": "৩৬"
+        "as": "36"
       },
       {
         "en": "24",
-        "as": "২৪"
+        "as": "24"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "32 is the correct answer. According to static general knowledge, the number of teeth in an adult human is",
-      "as": "৩২ শুদ্ধ উত্তৰ। প্ৰাপ্তবয়স্ক মানুহৰ দাঁতৰ সংখ্যা"
+      "as": "32 শুদ্ধ উত্তৰ। প্ৰাপ্তবয়স্ক মানুহৰ দাঁতৰ সংখ্যা"
     }
   },
   {
@@ -40377,25 +40377,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "44",
-        "as": "৪৪"
+        "as": "44"
       },
       {
         "en": "46",
-        "as": "৪৬"
+        "as": "46"
       },
       {
         "en": "48",
-        "as": "৪৮"
+        "as": "48"
       },
       {
         "en": "23",
-        "as": "২৩"
+        "as": "23"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "46 is the correct answer. According to static general knowledge, the number of chromosomes in a human cell is",
-      "as": "৪৬ শুদ্ধ উত্তৰ। মানৱ কোষত ক্ৰম'জমৰ সংখ্যা"
+      "as": "46 শুদ্ধ উত্তৰ। মানৱ কোষত ক্ৰম'জমৰ সংখ্যা"
     }
   },
   {
@@ -40408,25 +40408,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "46",
-        "as": "৪৬"
+        "as": "46"
       },
       {
         "en": "22",
-        "as": "২২"
+        "as": "22"
       },
       {
         "en": "23",
-        "as": "২৩"
+        "as": "23"
       },
       {
         "en": "24",
-        "as": "২৪"
+        "as": "24"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "23 is the correct answer. The number of pairs of chromosomes in humans is",
-      "as": "২৩ শুদ্ধ উত্তৰ। মানুহত ক্ৰম'জমৰ যোৰৰ সংখ্যা"
+      "as": "23 শুদ্ধ উত্তৰ। মানুহত ক্ৰম'জমৰ যোৰৰ সংখ্যা"
     }
   },
   {
@@ -40532,25 +40532,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "12",
-        "as": "১২"
+        "as": "12"
       },
       {
         "en": "20",
-        "as": "২০"
+        "as": "20"
       },
       {
         "en": "24",
-        "as": "২৪"
+        "as": "24"
       },
       {
         "en": "26",
-        "as": "২৬"
+        "as": "26"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "24 is the correct answer. The number of ribs in the human body is",
-      "as": "২৪ শুদ্ধ উত্তৰ। মানৱ শৰীৰত পাঁজৰৰ সংখ্যা"
+      "as": "24 শুদ্ধ উত্তৰ। মানৱ শৰীৰত পাঁজৰৰ সংখ্যা"
     }
   },
   {
@@ -40682,7 +40682,7 @@ module.exports = { questions: [
     "leaf": "miscellaneous-static-gk",
     "q": {
       "en": "According to static general knowledge, deficiency of vitamin B1 causes",
-      "as": "ভিটামিন বি১ অভাৱে ইয়াৰ সৃষ্টি কৰে"
+      "as": "ভিটামিন বি1 অভাৱে ইয়াৰ সৃষ্টি কৰে"
     },
     "options": [
       {
@@ -40705,7 +40705,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "beriberi is the correct answer. According to static general knowledge, deficiency of vitamin B1 causes",
-      "as": "বেৰিবেৰি শুদ্ধ উত্তৰ। ভিটামিন বি১ অভাৱে ইয়াৰ সৃষ্টি কৰে"
+      "as": "বেৰিবেৰি শুদ্ধ উত্তৰ। ভিটামিন বি1 অভাৱে ইয়াৰ সৃষ্টি কৰে"
     }
   },
   {
@@ -40873,25 +40873,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "40 degrees Celsius",
-        "as": "৪০ ডিগ্ৰী ছেলছিয়াছ"
+        "as": "40 ডিগ্ৰী ছেলছিয়াছ"
       },
       {
         "en": "35 degrees Celsius",
-        "as": "৩৫ ডিগ্ৰী ছেলছিয়াছ"
+        "as": "35 ডিগ্ৰী ছেলছিয়াছ"
       },
       {
         "en": "42 degrees Celsius",
-        "as": "৪২ ডিগ্ৰী ছেলছিয়াছ"
+        "as": "42 ডিগ্ৰী ছেলছিয়াছ"
       },
       {
         "en": "37 degrees Celsius",
-        "as": "৩৭ ডিগ্ৰী ছেলছিয়াছ"
+        "as": "37 ডিগ্ৰী ছেলছিয়াছ"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "37 degrees Celsius is the correct answer. The normal human body temperature is about",
-      "as": "৩৭ ডিগ্ৰী ছেলছিয়াছ শুদ্ধ উত্তৰ। সাধাৰণ মানৱ শৰীৰৰ উষ্ণতা প্ৰায়"
+      "as": "37 ডিগ্ৰী ছেলছিয়াছ শুদ্ধ উত্তৰ। সাধাৰণ মানৱ শৰীৰৰ উষ্ণতা প্ৰায়"
     }
   },
   {
@@ -40904,25 +40904,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "120 by 80",
-        "as": "১২০ বাই ৮০"
+        "as": "120 বাই 80"
       },
       {
         "en": "140 by 90",
-        "as": "১৪০ বাই ৯০"
+        "as": "140 বাই 90"
       },
       {
         "en": "100 by 60",
-        "as": "১০০ বাই ৬০"
+        "as": "100 বাই 60"
       },
       {
         "en": "160 by 100",
-        "as": "১৬০ বাই ১০০"
+        "as": "160 বাই 100"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "120 by 80 is the correct answer. The normal human blood pressure is about",
-      "as": "১২০ বাই ৮০ শুদ্ধ উত্তৰ। সাধাৰণ মানৱ তেজৰ চাপ প্ৰায়"
+      "as": "120 বাই 80 শুদ্ধ উত্তৰ। সাধাৰণ মানৱ তেজৰ চাপ প্ৰায়"
     }
   },
   {
@@ -40935,25 +40935,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "7.0",
-        "as": "৭.০"
+        "as": "7.0"
       },
       {
         "en": "8.0",
-        "as": "৮.০"
+        "as": "8.0"
       },
       {
         "en": "7.4",
-        "as": "৭.৪"
+        "as": "7.4"
       },
       {
         "en": "6.4",
-        "as": "৬.৪"
+        "as": "6.4"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "7.4 is the correct answer. The pH of human blood is about",
-      "as": "৭.৪ শুদ্ধ উত্তৰ। মানৱ তেজৰ পিএইচ প্ৰায়"
+      "as": "7.4 শুদ্ধ উত্তৰ। মানৱ তেজৰ পিএইচ প্ৰায়"
     }
   },
   {
@@ -40997,25 +40997,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "33",
-        "as": "৩৩"
+        "as": "33"
       },
       {
         "en": "26",
-        "as": "২৬"
+        "as": "26"
       },
       {
         "en": "30",
-        "as": "৩০"
+        "as": "30"
       },
       {
         "en": "36",
-        "as": "৩৬"
+        "as": "36"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "33 is the correct answer. The number of vertebrae in the human spine is",
-      "as": "৩৩ শুদ্ধ উত্তৰ। মানৱ মেৰুদণ্ডত কশেৰুকাৰ সংখ্যা"
+      "as": "33 শুদ্ধ উত্তৰ। মানৱ মেৰুদণ্ডত কশেৰুকাৰ সংখ্যা"
     }
   },
   {
@@ -41028,25 +41028,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "24",
-        "as": "২৪"
+        "as": "24"
       },
       {
         "en": "10",
-        "as": "১০"
+        "as": "10"
       },
       {
         "en": "12",
-        "as": "১২"
+        "as": "12"
       },
       {
         "en": "14",
-        "as": "১৪"
+        "as": "14"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "12 is the correct answer. According to static general knowledge, the number of pairs of ribs in the human body is",
-      "as": "১২ শুদ্ধ উত্তৰ। মানৱ শৰীৰত পাঁজৰৰ যোৰৰ সংখ্যা"
+      "as": "12 শুদ্ধ উত্তৰ। মানৱ শৰীৰত পাঁজৰৰ যোৰৰ সংখ্যা"
     }
   },
   {

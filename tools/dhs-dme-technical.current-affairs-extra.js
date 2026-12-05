@@ -5,30 +5,30 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Veteran Bollywood actor Dharmendra passed away in November 2025 at the age of",
-      "as": "২০২৫ চনৰ নৱেম্বৰ মাহত বোলছবিৰ বৰ্ষীয়ান অভিনেতা ধৰ্মেন্দ্ৰই কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
+      "as": "2025 চনৰ নৱেম্বৰ মাহত বোলছবিৰ বৰ্ষীয়ান অভিনেতা ধৰ্মেন্দ্ৰই কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
     },
     "options": [
       {
         "en": "79",
-        "as": "৭৯"
+        "as": "79"
       },
       {
         "en": "89",
-        "as": "৮৯"
+        "as": "89"
       },
       {
         "en": "92",
-        "as": "৯২"
+        "as": "92"
       },
       {
         "en": "84",
-        "as": "৮৪"
+        "as": "84"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Dharmendra died in Mumbai on 24 November 2025 at the age of 89.",
-      "as": "ধৰ্মেন্দ্ৰই ২০২৫ চনৰ ২৪ নৱেম্বৰত মুম্বাইত ৮৯ বছৰ বয়সত মৃত্যুবৰণ কৰে।"
+      "as": "ধৰ্মেন্দ্ৰই 2025 চনৰ 24 নৱেম্বৰত মুম্বাইত 89 বছৰ বয়সত মৃত্যুবৰণ কৰে।"
     }
   },
   {
@@ -36,7 +36,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Dharmendra was conferred which civilian honour in 2012",
-      "as": "২০১২ চনত ধৰ্মেন্দ্ৰক কোন অসামৰিক সন্মান প্ৰদান কৰা হৈছিল"
+      "as": "2012 চনত ধৰ্মেন্দ্ৰক কোন অসামৰিক সন্মান প্ৰদান কৰা হৈছিল"
     },
     "options": [
       {
@@ -59,7 +59,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "Dharmendra received the Padma Bhushan in 2012.",
-      "as": "ধৰ্মেন্দ্ৰক ২০১২ চনত পদ্ম ভূষণ প্ৰদান কৰা হৈছিল।"
+      "as": "ধৰ্মেন্দ্ৰক 2012 চনত পদ্ম ভূষণ প্ৰদান কৰা হৈছিল।"
     }
   },
   {
@@ -67,30 +67,30 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Justice Surya Kant took oath as the 53rd Chief Justice of India on",
-      "as": "ন্যায়াধীশ সূৰ্য কান্তই ভাৰতৰ ৫৩ সংখ্যক প্ৰধান ন্যায়াধীশ হিচাপে কেতিয়া শপত গ্ৰহণ কৰে"
+      "as": "ন্যায়াধীশ সূৰ্য কান্তই ভাৰতৰ 53 সংখ্যক প্ৰধান ন্যায়াধীশ হিচাপে কেতিয়া শপত গ্ৰহণ কৰে"
     },
     "options": [
       {
         "en": "1 November 2025",
-        "as": "১ নৱেম্বৰ ২০২৫"
+        "as": "1 নৱেম্বৰ 2025"
       },
       {
         "en": "24 October 2025",
-        "as": "২৪ অক্টোবৰ ২০২৫"
+        "as": "24 অক্টোবৰ 2025"
       },
       {
         "en": "1 December 2025",
-        "as": "১ ডিচেম্বৰ ২০২৫"
+        "as": "1 ডিচেম্বৰ 2025"
       },
       {
         "en": "24 November 2025",
-        "as": "২৪ নৱেম্বৰ ২০২৫"
+        "as": "24 নৱেম্বৰ 2025"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Justice Surya Kant was sworn in as the 53rd CJI on 24 November 2025.",
-      "as": "ন্যায়াধীশ সূৰ্য কান্তই ২০২৫ চনৰ ২৪ নৱেম্বৰত ৫৩ সংখ্যক প্ৰধান ন্যায়াধীশ হিচাপে শপত গ্ৰহণ কৰে।"
+      "as": "ন্যায়াধীশ সূৰ্য কান্তই 2025 চনৰ 24 নৱেম্বৰত 53 সংখ্যক প্ৰধান ন্যায়াধীশ হিচাপে শপত গ্ৰহণ কৰে।"
     }
   },
   {
@@ -98,30 +98,30 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Former Bangladesh Prime Minister Khaleda Zia passed away in December 2025 at the age of",
-      "as": "২০২৫ চনৰ ডিচেম্বৰ মাহত বাংলাদেশৰ প্ৰাক্তন প্ৰধানমন্ত্ৰী খালেদা জিয়াই কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
+      "as": "2025 চনৰ ডিচেম্বৰ মাহত বাংলাদেশৰ প্ৰাক্তন প্ৰধানমন্ত্ৰী খালেদা জিয়াই কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
     },
     "options": [
       {
         "en": "75",
-        "as": "৭৫"
+        "as": "75"
       },
       {
         "en": "89",
-        "as": "৮৯"
+        "as": "89"
       },
       {
         "en": "80",
-        "as": "৮০"
+        "as": "80"
       },
       {
         "en": "91",
-        "as": "৯১"
+        "as": "91"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Khaleda Zia died in Dhaka on 30 December 2025 at the age of 80.",
-      "as": "খালেদা জিয়াই ২০২৫ চনৰ ৩০ ডিচেম্বৰত ঢাকাত ৮০ বছৰ বয়সত মৃত্যুবৰণ কৰে।"
+      "as": "খালেদা জিয়াই 2025 চনৰ 30 ডিচেম্বৰত ঢাকাত 80 বছৰ বয়সত মৃত্যুবৰণ কৰে।"
     }
   },
   {
@@ -129,30 +129,30 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Jnanpith awardee Hindi writer Vinod Kumar Shukla passed away in December 2025 at the age of",
-      "as": "২০২৫ চনৰ ডিচেম্বৰ মাহত জ্ঞানপীঠ বঁটাপ্ৰাপ্ত হিন্দী লেখক বিনোদ কুমাৰ শুক্লাই কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
+      "as": "2025 চনৰ ডিচেম্বৰ মাহত জ্ঞানপীঠ বঁটাপ্ৰাপ্ত হিন্দী লেখক বিনোদ কুমাৰ শুক্লাই কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
     },
     "options": [
       {
         "en": "80",
-        "as": "৮০"
+        "as": "80"
       },
       {
         "en": "88",
-        "as": "৮৮"
+        "as": "88"
       },
       {
         "en": "92",
-        "as": "৯২"
+        "as": "92"
       },
       {
         "en": "76",
-        "as": "৭৬"
+        "as": "76"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Vinod Kumar Shukla died in Raipur on 23 December 2025 at the age of 88.",
-      "as": "বিনোদ কুমাৰ শুক্লাই ২০২৫ চনৰ ২৩ ডিচেম্বৰত ৰায়পুৰত ৮৮ বছৰ বয়সত মৃত্যুবৰণ কৰে।"
+      "as": "বিনোদ কুমাৰ শুক্লাই 2025 চনৰ 23 ডিচেম্বৰত ৰায়পুৰত 88 বছৰ বয়সত মৃত্যুবৰণ কৰে।"
     }
   },
   {
@@ -160,30 +160,30 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Pulitzer-winning journalist Peter Arnett passed away in December 2025 at the age of",
-      "as": "২০২৫ চনৰ ডিচেম্বৰ মাহত পুলিৎজাৰ বঁটা বিজয়ী সাংবাদিক পিটাৰ আৰ্নেটে কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
+      "as": "2025 চনৰ ডিচেম্বৰ মাহত পুলিৎজাৰ বঁটা বিজয়ী সাংবাদিক পিটাৰ আৰ্নেটে কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
     },
     "options": [
       {
         "en": "91",
-        "as": "৯১"
+        "as": "91"
       },
       {
         "en": "84",
-        "as": "৮৪"
+        "as": "84"
       },
       {
         "en": "89",
-        "as": "৮৯"
+        "as": "89"
       },
       {
         "en": "95",
-        "as": "৯৫"
+        "as": "95"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Peter Arnett died in California on 17 December 2025 at the age of 91.",
-      "as": "পিটাৰ আৰ্নেটে ২০২৫ চনৰ ১৭ ডিচেম্বৰত কেলিফৰ্ণিয়াত ৯১ বছৰ বয়সত মৃত্যুবৰণ কৰে।"
+      "as": "পিটাৰ আৰ্নেটে 2025 চনৰ 17 ডিচেম্বৰত কেলিফৰ্ণিয়াত 91 বছৰ বয়সত মৃত্যুবৰণ কৰে।"
     }
   },
   {
@@ -191,30 +191,30 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Italian tennis legend Nicola Pietrangeli passed away in December 2025 at the age of",
-      "as": "ইটালীৰ টেনিছ কিংবদন্তি নিকোলা পিট্ৰাঞ্জেলিয়ে ২০২৫ চনৰ ডিচেম্বৰত কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
+      "as": "ইটালীৰ টেনিছ কিংবদন্তি নিকোলা পিট্ৰাঞ্জেলিয়ে 2025 চনৰ ডিচেম্বৰত কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
     },
     "options": [
       {
         "en": "88",
-        "as": "৮৮"
+        "as": "88"
       },
       {
         "en": "80",
-        "as": "৮০"
+        "as": "80"
       },
       {
         "en": "84",
-        "as": "৮৪"
+        "as": "84"
       },
       {
         "en": "92",
-        "as": "৯২"
+        "as": "92"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Nicola Pietrangeli died in Rome in December 2025 at the age of 92.",
-      "as": "নিকোলা পিট্ৰাঞ্জেলিয়ে ২০২৫ চনৰ ডিচেম্বৰত ৰোমত ৯২ বছৰ বয়সত মৃত্যুবৰণ কৰে।"
+      "as": "নিকোলা পিট্ৰাঞ্জেলিয়ে 2025 চনৰ ডিচেম্বৰত ৰোমত 92 বছৰ বয়সত মৃত্যুবৰণ কৰে।"
     }
   },
   {
@@ -222,30 +222,30 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Veteran journalist Mark Tully passed away in January 2026 at the age of",
-      "as": "বৰ্ষীয়ান সাংবাদিক মাৰ্ক টালিয়ে ২০২৬ চনৰ জানুৱাৰীত কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
+      "as": "বৰ্ষীয়ান সাংবাদিক মাৰ্ক টালিয়ে 2026 চনৰ জানুৱাৰীত কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
     },
     "options": [
       {
         "en": "84",
-        "as": "৮৪"
+        "as": "84"
       },
       {
         "en": "90",
-        "as": "৯০"
+        "as": "90"
       },
       {
         "en": "88",
-        "as": "৮৮"
+        "as": "88"
       },
       {
         "en": "92",
-        "as": "৯২"
+        "as": "92"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Mark Tully died in New Delhi in January 2026 at the age of 90.",
-      "as": "মাৰ্ক টালিয়ে ২০২৬ চনৰ জানুৱাৰীত নতুন দিল্লীত ৯০ বছৰ বয়সত মৃত্যুবৰণ কৰে।"
+      "as": "মাৰ্ক টালিয়ে 2026 চনৰ জানুৱাৰীত নতুন দিল্লীত 90 বছৰ বয়সত মৃত্যুবৰণ কৰে।"
     }
   },
   {
@@ -253,30 +253,30 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Former BCCI president Inderjit Singh Bindra passed away in January 2026 at the age of",
-      "as": "বিচিচিআইৰ প্ৰাক্তন সভাপতি ইন্দৰজিৎ সিং বিন্দ্ৰাই ২০২৬ চনৰ জানুৱাৰীত কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
+      "as": "বিচিচিআইৰ প্ৰাক্তন সভাপতি ইন্দৰজিৎ সিং বিন্দ্ৰাই 2026 চনৰ জানুৱাৰীত কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
     },
     "options": [
       {
         "en": "90",
-        "as": "৯০"
+        "as": "90"
       },
       {
         "en": "80",
-        "as": "৮০"
+        "as": "80"
       },
       {
         "en": "84",
-        "as": "৮৪"
+        "as": "84"
       },
       {
         "en": "88",
-        "as": "৮৮"
+        "as": "88"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Inderjit Singh Bindra died in New Delhi in January 2026 at the age of 84.",
-      "as": "ইন্দৰজিৎ সিং বিন্দ্ৰাই ২০২৬ চনৰ জানুৱাৰীত নতুন দিল্লীত ৮৪ বছৰ বয়সত মৃত্যুবৰণ কৰে।"
+      "as": "ইন্দৰজিৎ সিং বিন্দ্ৰাই 2026 চনৰ জানুৱাৰীত নতুন দিল্লীত 84 বছৰ বয়সত মৃত্যুবৰণ কৰে।"
     }
   },
   {
@@ -284,30 +284,30 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Former Indian hockey Olympian Davinder Singh Garcha passed away in January 2026 at the age of",
-      "as": "প্ৰাক্তন ভাৰতীয় হকী অলিম্পিয়ান দবিন্দৰ সিং গাৰ্চাই ২০২৬ চনৰ জানুৱাৰীত কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
+      "as": "প্ৰাক্তন ভাৰতীয় হকী অলিম্পিয়ান দবিন্দৰ সিং গাৰ্চাই 2026 চনৰ জানুৱাৰীত কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
     },
     "options": [
       {
         "en": "78",
-        "as": "৭৮"
+        "as": "78"
       },
       {
         "en": "80",
-        "as": "৮০"
+        "as": "80"
       },
       {
         "en": "68",
-        "as": "৬৮"
+        "as": "68"
       },
       {
         "en": "73",
-        "as": "৭৩"
+        "as": "73"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Davinder Singh Garcha died in Jalandhar in January 2026 at the age of 73.",
-      "as": "দবিন্দৰ সিং গাৰ্চাই ২০২৬ চনৰ জানুৱাৰীত জলন্ধৰত ৭৩ বছৰ বয়সত মৃত্যুবৰণ কৰে।"
+      "as": "দবিন্দৰ সিং গাৰ্চাই 2026 চনৰ জানুৱাৰীত জলন্ধৰত 73 বছৰ বয়সত মৃত্যুবৰণ কৰে।"
     }
   },
   {
@@ -315,30 +315,30 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Veteran CPI leader R. Nallakannu passed away in February 2026 at the age of",
-      "as": "চিপিআইৰ বৰ্ষীয়ান নেতা আৰ. নল্লাকান্নুৱে ২০২৬ চনৰ ফেব্ৰুৱাৰীত কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
+      "as": "চিপিআইৰ বৰ্ষীয়ান নেতা আৰ. নল্লাকান্নুৱে 2026 চনৰ ফেব্ৰুৱাৰীত কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
     },
     "options": [
       {
         "en": "101",
-        "as": "১০১"
+        "as": "101"
       },
       {
         "en": "95",
-        "as": "৯৫"
+        "as": "95"
       },
       {
         "en": "99",
-        "as": "৯৯"
+        "as": "99"
       },
       {
         "en": "104",
-        "as": "১০৪"
+        "as": "104"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "R. Nallakannu died in Chennai on 25 February 2026 at the age of 101.",
-      "as": "আৰ. নল্লাকান্নু ২০২৬ চনৰ ২৫ ফেব্ৰুৱাৰীত চেন্নাইত ১০১ বছৰ বয়সত মৃত্যুবৰণ কৰে।"
+      "as": "আৰ. নল্লাকান্নু 2026 চনৰ 25 ফেব্ৰুৱাৰীত চেন্নাইত 101 বছৰ বয়সত মৃত্যুবৰণ কৰে।"
     }
   },
   {
@@ -346,30 +346,30 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Former Indian hockey goalkeeper Manuel Frederick passed away in October 2025 at the age of",
-      "as": "প্ৰাক্তন ভাৰতীয় হকী গ'লকীপাৰ মেনুৱেল ফ্ৰেডেৰিকে ২০২৫ চনৰ অক্টোবৰত কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
+      "as": "প্ৰাক্তন ভাৰতীয় হকী গ'লকীপাৰ মেনুৱেল ফ্ৰেডেৰিকে 2025 চনৰ অক্টোবৰত কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
     },
     "options": [
       {
         "en": "78",
-        "as": "৭৮"
+        "as": "78"
       },
       {
         "en": "73",
-        "as": "৭৩"
+        "as": "73"
       },
       {
         "en": "80",
-        "as": "৮০"
+        "as": "80"
       },
       {
         "en": "84",
-        "as": "৮৪"
+        "as": "84"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Manuel Frederick died in Bengaluru on 31 October 2025 at the age of 78.",
-      "as": "মেনুৱেল ফ্ৰেডেৰিকে ২০২৫ চনৰ ৩১ অক্টোবৰত বেংগালুৰুত ৭৮ বছৰ বয়সত মৃত্যুবৰণ কৰে।"
+      "as": "মেনুৱেল ফ্ৰেডেৰিকে 2025 চনৰ 31 অক্টোবৰত বেংগালুৰুত 78 বছৰ বয়সত মৃত্যুবৰণ কৰে।"
     }
   },
   {
@@ -382,25 +382,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "78",
-        "as": "৭৮"
+        "as": "78"
       },
       {
         "en": "72",
-        "as": "৭২"
+        "as": "72"
       },
       {
         "en": "80",
-        "as": "৮০"
+        "as": "80"
       },
       {
         "en": "68",
-        "as": "৬৮"
+        "as": "68"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Arunachalam Vellayan died in Chennai at the age of 72.",
-      "as": "অৰুণাচলম ভেলায়ানে চেন্নাইত ৭২ বছৰ বয়সত মৃত্যুবৰণ কৰে।"
+      "as": "অৰুণাচলম ভেলায়ানে চেন্নাইত 72 বছৰ বয়সত মৃত্যুবৰণ কৰে।"
     }
   },
   {
@@ -408,30 +408,30 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Former Karnataka minister H. Y. Meti passed away in November 2025 at the age of",
-      "as": "কৰ্ণাটকৰ প্ৰাক্তন মন্ত্ৰী এইচ. ৱাই. মেটিয়ে ২০২৫ চনৰ নৱেম্বৰত কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
+      "as": "কৰ্ণাটকৰ প্ৰাক্তন মন্ত্ৰী এইচ. ৱাই. মেটিয়ে 2025 চনৰ নৱেম্বৰত কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
     },
     "options": [
       {
         "en": "73",
-        "as": "৭৩"
+        "as": "73"
       },
       {
         "en": "84",
-        "as": "৮৪"
+        "as": "84"
       },
       {
         "en": "79",
-        "as": "৭৯"
+        "as": "79"
       },
       {
         "en": "89",
-        "as": "৮৯"
+        "as": "89"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Hullappa Yamanappa Meti died in Bengaluru on 4 November 2025 at the age of 79.",
-      "as": "হুল্লাপ্পা য়ামানাপ্পা মেটিয়ে ২০২৫ চনৰ ৪ নৱেম্বৰত বেংগালুৰুত ৭৯ বছৰ বয়সত মৃত্যুবৰণ কৰে।"
+      "as": "হুল্লাপ্পা য়ামানাপ্পা মেটিয়ে 2025 চনৰ 4 নৱেম্বৰত বেংগালুৰুত 79 বছৰ বয়সত মৃত্যুবৰণ কৰে।"
     }
   },
   {
@@ -439,7 +439,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Who became the first Indian to head the global auto body OICA in November 2025",
-      "as": "২০২৫ চনৰ নৱেম্বৰত বিশ্ব অট'ম'বাইল সংস্থা অ'আইচিএৰ মুৰব্বী হোৱা প্ৰথম ভাৰতীয় কোন"
+      "as": "2025 চনৰ নৱেম্বৰত বিশ্ব অট'ম'বাইল সংস্থা অ'আইচিএৰ মুৰব্বী হোৱা প্ৰথম ভাৰতীয় কোন"
     },
     "options": [
       {
@@ -470,7 +470,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Vivek Singla was appointed MD and CEO of which power exchange in November 2025",
-      "as": "২০২৫ চনৰ নৱেম্বৰত বিবেক সিংলাক কোন বিদ্যুৎ বিনিময়ৰ এমডি আৰু চিইঅ' হিচাপে নিয়োগ কৰা হয়"
+      "as": "2025 চনৰ নৱেম্বৰত বিবেক সিংলাক কোন বিদ্যুৎ বিনিময়ৰ এমডি আৰু চিইঅ' হিচাপে নিয়োগ কৰা হয়"
     },
     "options": [
       {
@@ -493,7 +493,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "Power Exchange India Limited appointed Vivek Singla as MD and CEO from 10 November 2025.",
-      "as": "পাৱাৰ এক্সচেঞ্জ ইণ্ডিয়া লিমিটেডে ২০২৫ চনৰ ১০ নৱেম্বৰৰ পৰা বিবেক সিংলাক এমডি আৰু চিইঅ' নিয়োগ কৰে।"
+      "as": "পাৱাৰ এক্সচেঞ্জ ইণ্ডিয়া লিমিটেডে 2025 চনৰ 10 নৱেম্বৰৰ পৰা বিবেক সিংলাক এমডি আৰু চিইঅ' নিয়োগ কৰে।"
     }
   },
   {
@@ -501,7 +501,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Who was appointed interim Director General of the NIA in December 2025",
-      "as": "২০২৫ চনৰ ডিচেম্বৰত এনআইএৰ অন্তৰ্গত মহাপৰিচালক হিচাপে কাক নিয়োগ কৰা হয়"
+      "as": "2025 চনৰ ডিচেম্বৰত এনআইএৰ অন্তৰ্গত মহাপৰিচালক হিচাপে কাক নিয়োগ কৰা হয়"
     },
     "options": [
       {
@@ -532,7 +532,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Saleem Ahmad assumed charge as CMD of which organisation in December 2025",
-      "as": "২০২৫ চনৰ ডিচেম্বৰত ছলিম আহমদে কোন সংস্থাৰ চিএমডি হিচাপে দায়িত্ব গ্ৰহণ কৰে"
+      "as": "2025 চনৰ ডিচেম্বৰত ছলিম আহমদে কোন সংস্থাৰ চিএমডি হিচাপে দায়িত্ব গ্ৰহণ কৰে"
     },
     "options": [
       {
@@ -563,7 +563,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Ashwini Kumar Tewari's re-appointment as Managing Director of which bank was approved in December 2025",
-      "as": "২০২৫ চনৰ ডিচেম্বৰত অশ্বিনী কুমাৰ তেৱাৰীৰ কোন বেংকৰ পৰিচালন সঞ্চালক হিচাপে পুনৰ নিয়োগ অনুমোদিত হয়"
+      "as": "2025 চনৰ ডিচেম্বৰত অশ্বিনী কুমাৰ তেৱাৰীৰ কোন বেংকৰ পৰিচালন সঞ্চালক হিচাপে পুনৰ নিয়োগ অনুমোদিত হয়"
     },
     "options": [
       {
@@ -594,7 +594,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Kota Ravi was appointed Chairman and Managing Director of which company in January 2026",
-      "as": "২০২৬ চনৰ জানুৱাৰীত কোটা ৰৱিক কোন কোম্পানীৰ অধ্যক্ষ আৰু পৰিচালন সঞ্চালক নিয়োগ কৰা হয়"
+      "as": "2026 চনৰ জানুৱাৰীত কোটা ৰৱিক কোন কোম্পানীৰ অধ্যক্ষ আৰু পৰিচালন সঞ্চালক নিয়োগ কৰা হয়"
     },
     "options": [
       {
@@ -617,7 +617,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "Kota Ravi became CMD of Hindustan Aeronautics Limited on 29 January 2026.",
-      "as": "কোটা ৰৱি ২০২৬ চনৰ ২৯ জানুৱাৰীত হিন্দুস্তান এৰ'নটিক্স লিমিটেডৰ চিএমডি হয়।"
+      "as": "কোটা ৰৱি 2026 চনৰ 29 জানুৱাৰীত হিন্দুস্তান এৰ'নটিক্স লিমিটেডৰ চিএমডি হয়।"
     }
   },
   {
@@ -625,7 +625,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "A. K. Balasubrahmanian was appointed Chairman of which regulatory board in January 2026",
-      "as": "২০২৬ চনৰ জানুৱাৰীত এ. কে. বালাসুব্ৰহ্মণ্যমক কোন নিয়ন্ত্ৰক ব'ৰ্ডৰ অধ্যক্ষ নিয়োগ কৰা হয়"
+      "as": "2026 চনৰ জানুৱাৰীত এ. কে. বালাসুব্ৰহ্মণ্যমক কোন নিয়ন্ত্ৰক ব'ৰ্ডৰ অধ্যক্ষ নিয়োগ কৰা হয়"
     },
     "options": [
       {
@@ -679,7 +679,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "Canara Bank appointed Hardeep Singh Ahluwalia as interim MD and CEO from 1 January 2026.",
-      "as": "কানাড়া বেংকে ২০২৬ চনৰ ১ জানুৱাৰীৰ পৰা হৰদীপ সিং আহলুৱালিয়াক অন্তৰ্গত এমডি আৰু চিইঅ' নিয়োগ কৰে।"
+      "as": "কানাড়া বেংকে 2026 চনৰ 1 জানুৱাৰীৰ পৰা হৰদীপ সিং আহলুৱালিয়াক অন্তৰ্গত এমডি আৰু চিইঅ' নিয়োগ কৰে।"
     }
   },
   {
@@ -687,7 +687,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Stefan Priesner was appointed UN Resident Coordinator in which country in December 2025",
-      "as": "২০২৫ চনৰ ডিচেম্বৰত ষ্টেফান প্ৰিছনাৰক কোন দেশত ৰাষ্ট্ৰসংঘৰ বাসিন্দা সমন্বয়ক নিয়োগ কৰা হয়"
+      "as": "2025 চনৰ ডিচেম্বৰত ষ্টেফান প্ৰিছনাৰক কোন দেশত ৰাষ্ট্ৰসংঘৰ বাসিন্দা সমন্বয়ক নিয়োগ কৰা হয়"
     },
     "options": [
       {
@@ -718,7 +718,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Borge Brende resigned as President and CEO of which organisation in February 2026",
-      "as": "২০২৬ চনৰ ফেব্ৰুৱাৰীত ব'ৰ্গে ব্ৰেণ্ডে কোন সংস্থাৰ সভাপতি আৰু চিইঅ'ৰ পদৰ পৰা পদত্যাগ কৰে"
+      "as": "2026 চনৰ ফেব্ৰুৱাৰীত ব'ৰ্গে ব্ৰেণ্ডে কোন সংস্থাৰ সভাপতি আৰু চিইঅ'ৰ পদৰ পৰা পদত্যাগ কৰে"
     },
     "options": [
       {
@@ -749,7 +749,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Justice Revati Mohite-Dere became the first woman Chief Justice of which High Court in January 2026",
-      "as": "২০২৬ চনৰ জানুৱাৰীত ন্যায়াধীশ ৰেৱতী মোহিতে-ডেৰে কোন উচ্চ ন্যায়ালয়ৰ প্ৰথম মহিলা প্ৰধান ন্যায়াধীশ হয়"
+      "as": "2026 চনৰ জানুৱাৰীত ন্যায়াধীশ ৰেৱতী মোহিতে-ডেৰে কোন উচ্চ ন্যায়ালয়ৰ প্ৰথম মহিলা প্ৰধান ন্যায়াধীশ হয়"
     },
     "options": [
       {
@@ -780,30 +780,30 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "The Padma Awards 2026 announced by the Ministry of Home Affairs included how many Padma Vibhushan",
-      "as": "গৃহ মন্ত্ৰালয়ে ঘোষণা কৰা ২০২৬ চনৰ পদ্ম বঁটাত কিমান পদ্ম বিভূষণ আছে"
+      "as": "গৃহ মন্ত্ৰালয়ে ঘোষণা কৰা 2026 চনৰ পদ্ম বঁটাত কিমান পদ্ম বিভূষণ আছে"
     },
     "options": [
       {
         "en": "13",
-        "as": "১৩"
+        "as": "13"
       },
       {
         "en": "113",
-        "as": "১১৩"
+        "as": "113"
       },
       {
         "en": "5",
-        "as": "৫"
+        "as": "5"
       },
       {
         "en": "131",
-        "as": "১৩১"
+        "as": "131"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The 2026 list had 5 Padma Vibhushan, 13 Padma Bhushan and 113 Padma Shri awards.",
-      "as": "২০২৬ চনৰ তালিকাত ৫ পদ্ম বিভূষণ, ১৩ পদ্ম ভূষণ আৰু ১১৩ পদ্ম শ্ৰী আছিল।"
+      "as": "2026 চনৰ তালিকাত 5 পদ্ম বিভূষণ, 13 পদ্ম ভূষণ আৰু 113 পদ্ম শ্ৰী আছিল।"
     }
   },
   {
@@ -811,30 +811,30 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "The total number of Padma Awards announced for 2026 was",
-      "as": "২০২৬ চনৰ বাবে ঘোষণা কৰা মুঠ পদ্ম বঁটাৰ সংখ্যা"
+      "as": "2026 চনৰ বাবে ঘোষণা কৰা মুঠ পদ্ম বঁটাৰ সংখ্যা"
     },
     "options": [
       {
         "en": "113",
-        "as": "১১৩"
+        "as": "113"
       },
       {
         "en": "125",
-        "as": "১২৫"
+        "as": "125"
       },
       {
         "en": "140",
-        "as": "১৪০"
+        "as": "140"
       },
       {
         "en": "131",
-        "as": "১৩১"
+        "as": "131"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "A total of 131 Padma Awards were announced for 2026.",
-      "as": "২০২৬ চনৰ বাবে মুঠ ১৩১টা পদ্ম বঁটা ঘোষণা কৰা হয়।"
+      "as": "2026 চনৰ বাবে মুঠ 131টা পদ্ম বঁটা ঘোষণা কৰা হয়।"
     }
   },
   {
@@ -842,7 +842,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Hollywood actor Tom Cruise received which honour in November 2025",
-      "as": "২০২৫ চনৰ নৱেম্বৰত হলিউড অভিনেতা টম ক্ৰুজে কোন সন্মান লাভ কৰে"
+      "as": "2025 চনৰ নৱেম্বৰত হলিউড অভিনেতা টম ক্ৰুজে কোন সন্মান লাভ কৰে"
     },
     "options": [
       {
@@ -865,7 +865,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "Tom Cruise received the Academy Honorary Award at the 16th Governors Awards.",
-      "as": "টম ক্ৰুজে ১৬ সংখ্যক গৱৰ্ণৰ্ছ এৱাৰ্ডত একাডেমী সন্মানীয় বঁটা লাভ কৰে।"
+      "as": "টম ক্ৰুজে 16 সংখ্যক গৱৰ্ণৰ্ছ এৱাৰ্ডত একাডেমী সন্মানীয় বঁটা লাভ কৰে।"
     }
   },
   {
@@ -873,7 +873,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Which Indian badminton player announced retirement from competitive badminton in January 2026",
-      "as": "২০২৬ চনৰ জানুৱাৰীত কোন ভাৰতীয় বেডমিণ্টন খেলুৱৈয়ে প্ৰতিযোগিতামূলক বেডমিণ্টনৰ পৰা অৱসৰ ঘোষণা কৰে"
+      "as": "2026 চনৰ জানুৱাৰীত কোন ভাৰতীয় বেডমিণ্টন খেলুৱৈয়ে প্ৰতিযোগিতামূলক বেডমিণ্টনৰ পৰা অৱসৰ ঘোষণা কৰে"
     },
     "options": [
       {
@@ -896,7 +896,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "Saina Nehwal retired in January 2026 after a 21-year career.",
-      "as": "ছাইনা নেহৱালে ২১ বছৰৰ কেৰিয়াৰৰ পিছত ২০২৬ চনৰ জানুৱাৰীত অৱসৰ লয়।"
+      "as": "ছাইনা নেহৱালে 21 বছৰৰ কেৰিয়াৰৰ পিছত 2026 চনৰ জানুৱাৰীত অৱসৰ লয়।"
     }
   },
   {
@@ -904,30 +904,30 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "R. Praggnanandhaa won the FIDE Circuit 2025 and qualified for which tournament",
-      "as": "আৰ. প্ৰগ্ঞানন্দাই ফিডে ছাৰ্কিট ২০২৫ জিকি কোন প্ৰতিযোগিতাৰ বাবে যোগ্যতা অৰ্জন কৰে"
+      "as": "আৰ. প্ৰগ্ঞানন্দাই ফিডে ছাৰ্কিট 2025 জিকি কোন প্ৰতিযোগিতাৰ বাবে যোগ্যতা অৰ্জন কৰে"
     },
     "options": [
       {
         "en": "Candidates Tournament 2026",
-        "as": "প্ৰাৰ্থী প্ৰতিযোগিতা ২০২৬"
+        "as": "প্ৰাৰ্থী প্ৰতিযোগিতা 2026"
       },
       {
         "en": "World Cup 2026",
-        "as": "বিশ্ব কাপ ২০২৬"
+        "as": "বিশ্ব কাপ 2026"
       },
       {
         "en": "Grand Prix 2026",
-        "as": "গ্ৰেণ্ড প্ৰিক্স ২০২৬"
+        "as": "গ্ৰেণ্ড প্ৰিক্স 2026"
       },
       {
         "en": "Candidates Tournament 2025",
-        "as": "প্ৰাৰ্থী প্ৰতিযোগিতা ২০২৫"
+        "as": "প্ৰাৰ্থী প্ৰতিযোগিতা 2025"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Praggnanandhaa won the FIDE Circuit 2025 with 115.17 points and qualified for the Candidates Tournament 2026.",
-      "as": "প্ৰগ্ঞানন্দাই ১১৫.১৭ পইণ্টেৰে ফিডে ছাৰ্কিট ২০২৫ জিকি প্ৰাৰ্থী প্ৰতিযোগিতা ২০২৬ৰ বাবে যোগ্যতা অৰ্জন কৰে।"
+      "as": "প্ৰগ্ঞানন্দাই 115.17 পইণ্টেৰে ফিডে ছাৰ্কিট 2025 জিকি প্ৰাৰ্থী প্ৰতিযোগিতা 2026ৰ বাবে যোগ্যতা অৰ্জন কৰে।"
     }
   },
   {
@@ -935,7 +935,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Who topped the Hurun India Self-Made Entrepreneurs of the Millennia 2025 list",
-      "as": "হাৰুণ ইণ্ডিয়া ছেল্ফ-মেড এণ্টাৰপ্ৰেনিয়ৰ্ছ অৱ দ্য মিলেনিয়া ২০২৫ তালিকাত কোন শীৰ্ষত আছিল"
+      "as": "হাৰুণ ইণ্ডিয়া ছেল্ফ-মেড এণ্টাৰপ্ৰেনিয়ৰ্ছ অৱ দ্য মিলেনিয়া 2025 তালিকাত কোন শীৰ্ষত আছিল"
     },
     "options": [
       {
@@ -958,7 +958,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "Deepinder Goyal, founder and CEO of Eternal (Zomato), topped the 2025 Hurun India list.",
-      "as": "ইটাৰ্নেল (জ'মেট')ৰ প্ৰতিষ্ঠাপক আৰু চিইঅ' দীপিন্দৰ গোয়েলে ২০২৫ হাৰুণ ইণ্ডিয়া তালিকাত শীৰ্ষস্থান লাভ কৰে।"
+      "as": "ইটাৰ্নেল (জ'মেট')ৰ প্ৰতিষ্ঠাপক আৰু চিইঅ' দীপিন্দৰ গোয়েলে 2025 হাৰুণ ইণ্ডিয়া তালিকাত শীৰ্ষস্থান লাভ কৰে।"
     }
   },
   {
@@ -966,7 +966,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Which bank was named the World's Best Consumer Bank 2025 by Global Finance",
-      "as": "গ্ল'বেল ফাইনেন্সে ২০২৫ চনৰ বিশ্বৰ শ্ৰেষ্ঠ গ্ৰাহক বেংক হিচাপে কোন বেংকক নিৰ্বাচিত কৰে"
+      "as": "গ্ল'বেল ফাইনেন্সে 2025 চনৰ বিশ্বৰ শ্ৰেষ্ঠ গ্ৰাহক বেংক হিচাপে কোন বেংকক নিৰ্বাচিত কৰে"
     },
     "options": [
       {
@@ -989,7 +989,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "Global Finance named SBI the World's Best Consumer Bank 2025 and Best Bank in India 2025.",
-      "as": "গ্ল'বেল ফাইনেন্সে এসবিআইক ২০২৫ চনৰ বিশ্বৰ শ্ৰেষ্ঠ গ্ৰাহক বেংক আৰু ভাৰতৰ শ্ৰেষ্ঠ বেংক হিচাপে নিৰ্বাচিত কৰে।"
+      "as": "গ্ল'বেল ফাইনেন্সে এসবিআইক 2025 চনৰ বিশ্বৰ শ্ৰেষ্ঠ গ্ৰাহক বেংক আৰু ভাৰতৰ শ্ৰেষ্ঠ বেংক হিচাপে নিৰ্বাচিত কৰে।"
     }
   },
   {
@@ -997,7 +997,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "CRPF officer Dinesh Khatak was conferred which medal in December 2025",
-      "as": "২০২৫ চনৰ ডিচেম্বৰত চিআৰপিএফ বিষয়া দীনেশ খাটকে কোন পদক লাভ কৰে"
+      "as": "2025 চনৰ ডিচেম্বৰত চিআৰপিএফ বিষয়া দীনেশ খাটকে কোন পদক লাভ কৰে"
     },
     "options": [
       {
@@ -1028,7 +1028,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Malayalam publisher Ravi Deecee was conferred which French honour in December 2025",
-      "as": "২০২৫ চনৰ ডিচেম্বৰত মালায়ালম প্ৰকাশক ৰৱি দীক্ষিতক কোন ফৰাচী সন্মান প্ৰদান কৰা হয়"
+      "as": "2025 চনৰ ডিচেম্বৰত মালায়ালম প্ৰকাশক ৰৱি দীক্ষিতক কোন ফৰাচী সন্মান প্ৰদান কৰা হয়"
     },
     "options": [
       {
@@ -1059,7 +1059,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Dr Sai Gautam Gopalakrishnan was conferred which award in November 2025",
-      "as": "২০২৫ চনৰ নৱেম্বৰত ড° ছাই গৌতম গোপালকৃষ্ণনক কোন বঁটা প্ৰদান কৰা হয়"
+      "as": "2025 চনৰ নৱেম্বৰত ড° ছাই গৌতম গোপালকৃষ্ণনক কোন বঁটা প্ৰদান কৰা হয়"
     },
     "options": [
       {
@@ -1082,7 +1082,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "Dr Sai Gautam Gopalakrishnan of IISc Bengaluru received the Manohar Parrikar Yuva Scientist Award 2025.",
-      "as": "বেংগালুৰুৰ আইআইএছচিৰ ড° ছাই গৌতম গোপালকৃষ্ণনে মনোহৰ পৰ্ৰিকৰ যুৱ বিজ্ঞানী বঁটা ২০২৫ লাভ কৰে।"
+      "as": "বেংগালুৰুৰ আইআইএছচিৰ ড° ছাই গৌতম গোপালকৃষ্ণনে মনোহৰ পৰ্ৰিকৰ যুৱ বিজ্ঞানী বঁটা 2025 লাভ কৰে।"
     }
   },
   {
@@ -1090,7 +1090,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "American biologist Toby Kiers won the 2026 Tyler Prize for her work on",
-      "as": "আমেৰিকান জীৱবিজ্ঞানী ট'বি কিৰ্ছে কাৰ কামৰ বাবে ২০২৬ টাইলাৰ বঁটা লাভ কৰে"
+      "as": "আমেৰিকান জীৱবিজ্ঞানী ট'বি কিৰ্ছে কাৰ কামৰ বাবে 2026 টাইলাৰ বঁটা লাভ কৰে"
     },
     "options": [
       {
@@ -1113,7 +1113,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "Toby Kiers won the 2026 Tyler Prize for research on mycorrhizal fungal networks.",
-      "as": "ট'বি কিৰ্ছে মাইক'ৰাইজাল ভেঁকুৰৰ জালিকা গৱেষণাৰ বাবে ২০২৬ টাইলাৰ বঁটা লাভ কৰে।"
+      "as": "ট'বি কিৰ্ছে মাইক'ৰাইজাল ভেঁকুৰৰ জালিকা গৱেষণাৰ বাবে 2026 টাইলাৰ বঁটা লাভ কৰে।"
     }
   },
   {
@@ -1121,7 +1121,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Which stock exchange won the Asia Best Employer Brand Award 2026",
-      "as": "২০২৬ চনত কোন ষ্টক এক্সচেঞ্জে এছিয়া বেষ্ট এম্প্লয়াৰ ব্ৰেণ্ড বঁটা লাভ কৰে"
+      "as": "2026 চনত কোন ষ্টক এক্সচেঞ্জে এছিয়া বেষ্ট এম্প্লয়াৰ ব্ৰেণ্ড বঁটা লাভ কৰে"
     },
     "options": [
       {
@@ -1144,7 +1144,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "BSE won the Asia Best Employer Brand Award 2026 at the Hong Kong Leadership Awards.",
-      "as": "বিএছইয়ে হংকং লিডাৰশ্বিপ এৱাৰ্ডত এছিয়া বেষ্ট এম্প্লয়াৰ ব্ৰেণ্ড বঁটা ২০২৬ লাভ কৰে।"
+      "as": "বিএছইয়ে হংকং লিডাৰশ্বিপ এৱাৰ্ডত এছিয়া বেষ্ট এম্প্লয়াৰ ব্ৰেণ্ড বঁটা 2026 লাভ কৰে।"
     }
   },
   {
@@ -1183,7 +1183,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "India won the 2nd Women's Kabaddi World Cup 2025 by defeating",
-      "as": "ভাৰতে ২০২৫ চনৰ দ্বিতীয় মহিলা কবড্ডি বিশ্বকাপ কাক পৰাস্ত কৰি জিকিছিল"
+      "as": "ভাৰতে 2025 চনৰ দ্বিতীয় মহিলা কবড্ডি বিশ্বকাপ কাক পৰাস্ত কৰি জিকিছিল"
     },
     "options": [
       {
@@ -1206,7 +1206,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "India beat Chinese Taipei 35-28 in the final in Dhaka on 24 November 2025.",
-      "as": "ভাৰতে ২০২৫ চনৰ ২৪ নৱেম্বৰত ঢাকাত অনুষ্ঠিত ফাইনেলত চীনা টাইপেইক ৩৫-২৮ ব্যৱধানত পৰাস্ত কৰে।"
+      "as": "ভাৰতে 2025 চনৰ 24 নৱেম্বৰত ঢাকাত অনুষ্ঠিত ফাইনেলত চীনা টাইপেইক 35-28 ব্যৱধানত পৰাস্ত কৰে।"
     }
   },
   {
@@ -1214,7 +1214,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "India won how many medals at the FEI Asian Equestrian Championships 2025",
-      "as": "ভাৰতে ২০২৫ চনৰ এফইআই এছীয় অশ্বাৰোহী চেম্পিয়নশ্বিপত কিমান পদক জিকিছিল"
+      "as": "ভাৰতে 2025 চনৰ এফইআই এছীয় অশ্বাৰোহী চেম্পিয়নশ্বিপত কিমান পদক জিকিছিল"
     },
     "options": [
       {
@@ -1237,7 +1237,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "India won five medals at the FEI Asian Equestrian Championships 2025 in Pattaya, Thailand.",
-      "as": "ভাৰতে থাইলেণ্ডৰ পট্টায়াত অনুষ্ঠিত এফইআই এছীয় অশ্বাৰোহী চেম্পিয়নশ্বিপ ২০২৫ত পাঁচটা পদক জিকিছিল।"
+      "as": "ভাৰতে থাইলেণ্ডৰ পট্টায়াত অনুষ্ঠিত এফইআই এছীয় অশ্বাৰোহী চেম্পিয়নশ্বিপ 2025ত পাঁচটা পদক জিকিছিল।"
     }
   },
   {
@@ -1245,7 +1245,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Andhra Pradesh signed an MoU with FICCI-FLO in January 2026 to establish a park for",
-      "as": "২০২৬ চনৰ জানুৱাৰীত অন্ধ্ৰ প্ৰদেশে কাৰ বাবে এখন উদ্যান স্থাপন কৰিবলৈ ফিক্কি-এফএলঅ'ৰ সৈতে বুজাবুজি চুক্তি কৰে"
+      "as": "2026 চনৰ জানুৱাৰীত অন্ধ্ৰ প্ৰদেশে কাৰ বাবে এখন উদ্যান স্থাপন কৰিবলৈ ফিক্কি-এফএলঅ'ৰ সৈতে বুজাবুজি চুক্তি কৰে"
     },
     "options": [
       {
@@ -1276,7 +1276,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Gujarat approved the establishment of IAIRO at which city in December 2025",
-      "as": "২০২৫ চনৰ ডিচেম্বৰত গুজৰাটে কোন চহৰত আইএআইআৰঅ' স্থাপনৰ অনুমোদন দিয়ে"
+      "as": "2025 চনৰ ডিচেম্বৰত গুজৰাটে কোন চহৰত আইএআইআৰঅ' স্থাপনৰ অনুমোদন দিয়ে"
     },
     "options": [
       {
@@ -1307,7 +1307,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Sikkim renamed Pakyong Airport after which freedom fighter in February 2026",
-      "as": "২০২৬ চনৰ ফেব্ৰুৱাৰীত চিক্কিমে পাকয়ং বিমানবন্দৰৰ নাম কোন স্বাধীনতা সংগ্ৰামীৰ নামেৰে ৰাখে"
+      "as": "2026 চনৰ ফেব্ৰুৱাৰীত চিক্কিমে পাকয়ং বিমানবন্দৰৰ নাম কোন স্বাধীনতা সংগ্ৰামীৰ নামেৰে ৰাখে"
     },
     "options": [
       {
@@ -1338,30 +1338,30 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Madhya Pradesh declared which year as the 'Year of Agriculture' in January 2026",
-      "as": "২০২৬ চনৰ জানুৱাৰীত মধ্য প্ৰদেশে কোন বছৰক 'কৃষি বৰ্ষ' ঘোষণা কৰে"
+      "as": "2026 চনৰ জানুৱাৰীত মধ্য প্ৰদেশে কোন বছৰক 'কৃষি বৰ্ষ' ঘোষণা কৰে"
     },
     "options": [
       {
         "en": "2025",
-        "as": "২০২৫"
+        "as": "2025"
       },
       {
         "en": "2026",
-        "as": "২০২৬"
+        "as": "2026"
       },
       {
         "en": "2027",
-        "as": "২০২৭"
+        "as": "2027"
       },
       {
         "en": "2028",
-        "as": "২০২৮"
+        "as": "2028"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "MP Governor Mangubhai Patel declared 2026 as the Year of Agriculture.",
-      "as": "এমপি ৰাজ্যপাল মংগুভাই পেটেলে ২০২৬ চনক কৃষি বৰ্ষ ঘোষণা কৰে।"
+      "as": "এমপি ৰাজ্যপাল মংগুভাই পেটেলে 2026 চনক কৃষি বৰ্ষ ঘোষণা কৰে।"
     }
   },
   {
@@ -1369,30 +1369,30 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "The 16th Finance Commission report covers the award period",
-      "as": "১৬ সংখ্যক অৰ্থ আয়োগৰ প্ৰতিবেদনে কোন সময়ছোৱা সামৰে"
+      "as": "16 সংখ্যক অৰ্থ আয়োগৰ প্ৰতিবেদনে কোন সময়ছোৱা সামৰে"
     },
     "options": [
       {
         "en": "2025-26 to 2029-30",
-        "as": "২০২৫-২৬ৰ পৰা ২০২৯-৩০"
+        "as": "2025-26ৰ পৰা 2029-30"
       },
       {
         "en": "2027-28 to 2031-32",
-        "as": "২০২৭-২৮ৰ পৰা ২০৩১-৩২"
+        "as": "2027-28ৰ পৰা 2031-32"
       },
       {
         "en": "2026-27 to 2030-31",
-        "as": "২০২৬-২৭ৰ পৰা ২০৩০-৩১"
+        "as": "2026-27ৰ পৰা 2030-31"
       },
       {
         "en": "2024-25 to 2028-29",
-        "as": "২০২৪-২৫ৰ পৰা ২০২৮-২৯"
+        "as": "2024-25ৰ পৰা 2028-29"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The 16th Finance Commission report covers 2026-27 to 2030-31.",
-      "as": "১৬ সংখ্যক অৰ্থ আয়োগৰ প্ৰতিবেদনে ২০২৬-২৭ৰ পৰা ২০৩০-৩১ লৈকে সময়ছোৱা সামৰে।"
+      "as": "16 সংখ্যক অৰ্থ আয়োগৰ প্ৰতিবেদনে 2026-27ৰ পৰা 2030-31 লৈকে সময়ছোৱা সামৰে।"
     }
   },
   {
@@ -1400,7 +1400,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "The Appointments Committee of the Cabinet approved the elevation of how many Chief General Managers as Executive Directors in November 2025",
-      "as": "২০২৫ চনৰ নৱেম্বৰত মন্ত্ৰীসভাৰ নিয়োগ সমিতিয়ে কিমানজন মুখ্য মহাপ্ৰবন্ধকক কাৰ্যবাহী পৰিচালক হিচাপে উন্নীত কৰাৰ অনুমোদন দিয়ে"
+      "as": "2025 চনৰ নৱেম্বৰত মন্ত্ৰীসভাৰ নিয়োগ সমিতিয়ে কিমানজন মুখ্য মহাপ্ৰবন্ধকক কাৰ্যবাহী পৰিচালক হিচাপে উন্নীত কৰাৰ অনুমোদন দিয়ে"
     },
     "options": [
       {
@@ -1436,25 +1436,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1 January 2026",
-        "as": "১ জানুৱাৰী ২০২৬"
+        "as": "1 জানুৱাৰী 2026"
       },
       {
         "en": "1 December 2025",
-        "as": "১ ডিচেম্বৰ ২০২৫"
+        "as": "1 ডিচেম্বৰ 2025"
       },
       {
         "en": "1 March 2026",
-        "as": "১ মাৰ্চ ২০২৬"
+        "as": "1 মাৰ্চ 2026"
       },
       {
         "en": "1 January 2025",
-        "as": "১ জানুৱাৰী ২০২৫"
+        "as": "1 জানুৱাৰী 2025"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Syria unveiled new banknotes ranging from 10 to 500 Syrian pounds, effective 1 January 2026.",
-      "as": "ছিৰিয়াই ১০ৰ পৰা ৫০০ ছিৰিয়ান পাউণ্ডলৈ নতুন নোট উন্মোচন কৰে, ২০২৬ চনৰ ১ জানুৱাৰীৰ পৰা কাৰ্যকৰী।"
+      "as": "ছিৰিয়াই 10ৰ পৰা 500 ছিৰিয়ান পাউণ্ডলৈ নতুন নোট উন্মোচন কৰে, 2026 চনৰ 1 জানুৱাৰীৰ পৰা কাৰ্যকৰী।"
     }
   },
   {
@@ -1462,7 +1462,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "The 83rd Golden Globe Awards in 2026 were held in",
-      "as": "২০২৬ চনৰ ৮৩ সংখ্যক গোল্ডেন গ্ল'ব বঁটা অনুষ্ঠিত হৈছিল"
+      "as": "2026 চনৰ 83 সংখ্যক গোল্ডেন গ্ল'ব বঁটা অনুষ্ঠিত হৈছিল"
     },
     "options": [
       {
@@ -1485,7 +1485,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "The 83rd Golden Globe Awards were held at the Beverly Hilton in California.",
-      "as": "৮৩ সংখ্যক গোল্ডেন গ্ল'ব বঁটা কেলিফৰ্ণিয়াৰ বেভাৰ্লি হিল্টনত অনুষ্ঠিত হয়।"
+      "as": "83 সংখ্যক গোল্ডেন গ্ল'ব বঁটা কেলিফৰ্ণিয়াৰ বেভাৰ্লি হিল্টনত অনুষ্ঠিত হয়।"
     }
   },
   {
@@ -1493,30 +1493,30 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "President Droupadi Murmu conferred the National Handicrafts Awards for which years in December 2025",
-      "as": "২০২৫ চনৰ ডিচেম্বৰত ৰাষ্ট্ৰপতি দ্ৰৌপদী মুৰ্মুৱে কোন বছৰৰ ৰাষ্ট্ৰীয় হস্তশিল্প বঁটা প্ৰদান কৰে"
+      "as": "2025 চনৰ ডিচেম্বৰত ৰাষ্ট্ৰপতি দ্ৰৌপদী মুৰ্মুৱে কোন বছৰৰ ৰাষ্ট্ৰীয় হস্তশিল্প বঁটা প্ৰদান কৰে"
     },
     "options": [
       {
         "en": "2021 and 2022",
-        "as": "২০২১ আৰু ২০২২"
+        "as": "2021 আৰু 2022"
       },
       {
         "en": "2023 and 2024",
-        "as": "২০২৩ আৰু ২০২৪"
+        "as": "2023 আৰু 2024"
       },
       {
         "en": "2024 and 2025",
-        "as": "২০২৪ আৰু ২০২৫"
+        "as": "2024 আৰু 2025"
       },
       {
         "en": "2022 and 2023",
-        "as": "২০২২ আৰু ২০২৩"
+        "as": "2022 আৰু 2023"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The Shilp Guru and National Handicraft Awards for 2023 and 2024 were presented on 9 December 2025.",
-      "as": "২০২৩ আৰু ২০২৪ চনৰ শিল্প গুৰু আৰু ৰাষ্ট্ৰীয় হস্তশিল্প বঁটা ২০২৫ চনৰ ৯ ডিচেম্বৰত প্ৰদান কৰা হয়।"
+      "as": "2023 আৰু 2024 চনৰ শিল্প গুৰু আৰু ৰাষ্ট্ৰীয় হস্তশিল্প বঁটা 2025 চনৰ 9 ডিচেম্বৰত প্ৰদান কৰা হয়।"
     }
   },
   {
@@ -1524,7 +1524,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Odisha Chief Minister Mohan Charan Majhi inaugurated the 15th International Sand Art Festival at",
-      "as": "ওড়িশাৰ মুখ্যমন্ত্ৰী মোহন চৰণ মাঝিয়ে ১৫ সংখ্যক আন্তৰ্জাতিক বালিশিল্প মহোৎসৱ কত উদ্বোধন কৰে"
+      "as": "ওড়িশাৰ মুখ্যমন্ত্ৰী মোহন চৰণ মাঝিয়ে 15 সংখ্যক আন্তৰ্জাতিক বালিশিল্প মহোৎসৱ কত উদ্বোধন কৰে"
     },
     "options": [
       {
@@ -1547,7 +1547,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "The 15th International Sand Art Festival was inaugurated at Konark on 1 December 2025.",
-      "as": "১৫ সংখ্যক আন্তৰ্জাতিক বালিশিল্প মহোৎসৱ ২০২৫ চনৰ ১ ডিচেম্বৰত কোণাৰ্কত উদ্বোধন কৰা হয়।"
+      "as": "15 সংখ্যক আন্তৰ্জাতিক বালিশিল্প মহোৎসৱ 2025 চনৰ 1 ডিচেম্বৰত কোণাৰ্কত উদ্বোধন কৰা হয়।"
     }
   },
   {
@@ -1555,7 +1555,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "DP World appointed which Indian cricketer as its brand ambassador in November 2025",
-      "as": "২০২৫ চনৰ নৱেম্বৰত ডিপি ৱৰ্ল্ডে কোন ভাৰতীয় ক্ৰিকেটাৰক নিজৰ ব্ৰেণ্ড এম্বেছাদৰ নিয়োগ কৰে"
+      "as": "2025 চনৰ নৱেম্বৰত ডিপি ৱৰ্ল্ডে কোন ভাৰতীয় ক্ৰিকেটাৰক নিজৰ ব্ৰেণ্ড এম্বেছাদৰ নিয়োগ কৰে"
     },
     "options": [
       {
@@ -1609,7 +1609,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "Kerala signed an Rs 850 crore FDI deal with UAE-based Al Marzooqi Holdings for Meridian Tech Park.",
-      "as": "কেৰালাই মেৰিডিয়ান টেক পাৰ্কৰ বাবে ইউএইৰ আল মাৰ্জুকি হোল্ডিংছৰ সৈতে ৮৫০ কোটি টকাৰ এফডিআই চুক্তি কৰে।"
+      "as": "কেৰালাই মেৰিডিয়ান টেক পাৰ্কৰ বাবে ইউএইৰ আল মাৰ্জুকি হোল্ডিংছৰ সৈতে 850 কোটি টকাৰ এফডিআই চুক্তি কৰে।"
     }
   },
   {
@@ -1648,7 +1648,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Who launched the 'CM Jansunwai Portal' in Delhi in February 2026",
-      "as": "২০২৬ চনৰ ফেব্ৰুৱাৰীত দিল্লীত 'চিএম জনসুনৱাই পৰ্টেল' কোনে আৰম্ভ কৰে"
+      "as": "2026 চনৰ ফেব্ৰুৱাৰীত দিল্লীত 'চিএম জনসুনৱাই পৰ্টেল' কোনে আৰম্ভ কৰে"
     },
     "options": [
       {
@@ -1702,7 +1702,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "Dr Bhargav Mallappa, chairman of MBRA Groups, received the Dato honour in February 2026.",
-      "as": "এমবিআৰএ গোটৰ অধ্যক্ষ ড° ভাৰ্গৱ মাল্লাপ্পাই ২০২৬ চনৰ ফেব্ৰুৱাৰীত ডাটো সন্মান লাভ কৰে।"
+      "as": "এমবিআৰএ গোটৰ অধ্যক্ষ ড° ভাৰ্গৱ মাল্লাপ্পাই 2026 চনৰ ফেব্ৰুৱাৰীত ডাটো সন্মান লাভ কৰে।"
     }
   },
   {
@@ -1710,7 +1710,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Gujarat Chief Minister Bhupendra Patel released the biography of which spiritual leader in February 2026",
-      "as": "২০২৬ চনৰ ফেব্ৰুৱাৰীত গুজৰাটৰ মুখ্যমন্ত্ৰী ভূপেন্দ্ৰ পেটেলে কোন আধ্যাত্মিক নেতাৰ জীৱনী উন্মোচন কৰে"
+      "as": "2026 চনৰ ফেব্ৰুৱাৰীত গুজৰাটৰ মুখ্যমন্ত্ৰী ভূপেন্দ্ৰ পেটেলে কোন আধ্যাত্মিক নেতাৰ জীৱনী উন্মোচন কৰে"
     },
     "options": [
       {
@@ -1746,25 +1746,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "24 January",
-        "as": "২৪ জানুৱাৰী"
+        "as": "24 জানুৱাৰী"
       },
       {
         "en": "24 March",
-        "as": "২৪ মাৰ্চ"
+        "as": "24 মাৰ্চ"
       },
       {
         "en": "24 February",
-        "as": "২৪ ফেব্ৰুৱাৰী"
+        "as": "24 ফেব্ৰুৱাৰী"
       },
       {
         "en": "24 April",
-        "as": "২৪ এপ্ৰিল"
+        "as": "24 এপ্ৰিল"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Central Excise Day marks the enactment of the Central Excise and Salt Act, 1944.",
-      "as": "কেন্দ্ৰীয় উৎপাদন শুল্ক দিৱসে ১৯৪৪ চনৰ কেন্দ্ৰীয় উৎপাদন শুল্ক আৰু লোণ আইনৰ প্ৰণয়ন স্মৰণ কৰে।"
+      "as": "কেন্দ্ৰীয় উৎপাদন শুল্ক দিৱসে 1944 চনৰ কেন্দ্ৰীয় উৎপাদন শুল্ক আৰু লোণ আইনৰ প্ৰণয়ন স্মৰণ কৰে।"
     }
   },
   {
@@ -1795,7 +1795,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "The IBM AI GovTech Innovation Centre was inaugurated in Lucknow in February 2026.",
-      "as": "আইবিএম এআই গভটেক ইন্ন'ভেশ্যন চেণ্টাৰ ২০২৬ চনৰ ফেব্ৰুৱাৰীত লক্ষ্ণৌত উদ্বোধন কৰা হয়।"
+      "as": "আইবিএম এআই গভটেক ইন্ন'ভেশ্যন চেণ্টাৰ 2026 চনৰ ফেব্ৰুৱাৰীত লক্ষ্ণৌত উদ্বোধন কৰা হয়।"
     }
   },
   {
@@ -1803,7 +1803,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Delhi implemented which scheme in February 2026 to help seriously injured road accident victims",
-      "as": "২০২৬ চনৰ ফেব্ৰুৱাৰীত দিল্লীয়ে গুৰুতৰভাৱে আহত পথ দুৰ্ঘটনাৰ বলি হোৱা লোকক সহায় কৰিবলৈ কোন আঁচনি ৰূপায়ণ কৰে"
+      "as": "2026 চনৰ ফেব্ৰুৱাৰীত দিল্লীয়ে গুৰুতৰভাৱে আহত পথ দুৰ্ঘটনাৰ বলি হোৱা লোকক সহায় কৰিবলৈ কোন আঁচনি ৰূপায়ণ কৰে"
     },
     "options": [
       {
@@ -1834,7 +1834,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Union Minister Rajnath Singh felicitated the Bhavya Bharat Bhushan Award 2026 in which city",
-      "as": "কেন্দ্ৰীয় মন্ত্ৰী ৰাজনাথ সিঙে ২০২৬ চনৰ ভৱ্য ভাৰত ভূষণ বঁটা কোন চহৰত প্ৰদান কৰে"
+      "as": "কেন্দ্ৰীয় মন্ত্ৰী ৰাজনাথ সিঙে 2026 চনৰ ভৱ্য ভাৰত ভূষণ বঁটা কোন চহৰত প্ৰদান কৰে"
     },
     "options": [
       {
@@ -1865,30 +1865,30 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Oscar-winning documentary filmmaker Frederick Wiseman passed away in February 2026 at the age of",
-      "as": "অস্কাৰ বিজয়ী তথ্যচিত্ৰ নিৰ্মাতা ফ্ৰেডেৰিক ৱাইজমেনে ২০২৬ চনৰ ফেব্ৰুৱাৰীত কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
+      "as": "অস্কাৰ বিজয়ী তথ্যচিত্ৰ নিৰ্মাতা ফ্ৰেডেৰিক ৱাইজমেনে 2026 চনৰ ফেব্ৰুৱাৰীত কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
     },
     "options": [
       {
         "en": "92",
-        "as": "৯২"
+        "as": "92"
       },
       {
         "en": "96",
-        "as": "৯৬"
+        "as": "96"
       },
       {
         "en": "88",
-        "as": "৮৮"
+        "as": "88"
       },
       {
         "en": "90",
-        "as": "৯০"
+        "as": "90"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Frederick Wiseman died in Massachusetts on 16 February 2026 at the age of 96.",
-      "as": "ফ্ৰেডেৰিক ৱাইজমেন ২০২৬ চনৰ ১৬ ফেব্ৰুৱাৰীত মেছাচুছেটছত ৯৬ বছৰ বয়সত মৃত্যুবৰণ কৰে।"
+      "as": "ফ্ৰেডেৰিক ৱাইজমেন 2026 চনৰ 16 ফেব্ৰুৱাৰীত মেছাচুছেটছত 96 বছৰ বয়সত মৃত্যুবৰণ কৰে।"
     }
   },
   {
@@ -1896,7 +1896,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "The 12th International Plastics Exhibition PlastIndia 2026 was held in",
-      "as": "১২ সংখ্যক আন্তৰ্জাতিক প্লাষ্টিক প্ৰদৰ্শনী প্লাষ্টইণ্ডিয়া ২০২৬ কত অনুষ্ঠিত হয়"
+      "as": "12 সংখ্যক আন্তৰ্জাতিক প্লাষ্টিক প্ৰদৰ্শনী প্লাষ্টইণ্ডিয়া 2026 কত অনুষ্ঠিত হয়"
     },
     "options": [
       {
@@ -1919,7 +1919,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "PlastIndia 2026 was held in New Delhi from 5 to 10 February 2026.",
-      "as": "প্লাষ্টইণ্ডিয়া ২০২৬ ২০২৬ চনৰ ৫ৰ পৰা ১০ ফেব্ৰুৱাৰীলৈ নতুন দিল্লীত অনুষ্ঠিত হয়।"
+      "as": "প্লাষ্টইণ্ডিয়া 2026 2026 চনৰ 5ৰ পৰা 10 ফেব্ৰুৱাৰীলৈ নতুন দিল্লীত অনুষ্ঠিত হয়।"
     }
   },
   {
@@ -1958,7 +1958,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Paradip Port Authority won the first prize at which awards in February 2026",
-      "as": "পাৰাদ্বীপ বন্দৰ কৰ্তৃপক্ষই ২০২৬ চনৰ ফেব্ৰুৱাৰীত কোন বঁটাত প্ৰথম পুৰস্কাৰ লাভ কৰে"
+      "as": "পাৰাদ্বীপ বন্দৰ কৰ্তৃপক্ষই 2026 চনৰ ফেব্ৰুৱাৰীত কোন বঁটাত প্ৰথম পুৰস্কাৰ লাভ কৰে"
     },
     "options": [
       {
@@ -1971,7 +1971,7 @@ module.exports = { questions: [
       },
       {
         "en": "Swachhata Pakhwada Awards 2025",
-        "as": "স্বচ্ছতা পখৱাড়া বঁটা ২০২৫"
+        "as": "স্বচ্ছতা পখৱাড়া বঁটা 2025"
       },
       {
         "en": "Maritime India Awards",
@@ -1989,7 +1989,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Yumnam Khemchand Singh was sworn in as Chief Minister of which state in February 2026",
-      "as": "২০২৬ চনৰ ফেব্ৰুৱাৰীত য়ুমনাম খেমচান্দ সিং কোন ৰাজ্যৰ মুখ্যমন্ত্ৰী হিচাপে শপত গ্ৰহণ কৰে"
+      "as": "2026 চনৰ ফেব্ৰুৱাৰীত য়ুমনাম খেমচান্দ সিং কোন ৰাজ্যৰ মুখ্যমন্ত্ৰী হিচাপে শপত গ্ৰহণ কৰে"
     },
     "options": [
       {
@@ -2012,7 +2012,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "Yumnam Khemchand Singh took oath as Manipur CM on 4 February 2026.",
-      "as": "য়ুমনাম খেমচান্দ সিঙে ২০২৬ চনৰ ৪ ফেব্ৰুৱাৰীত মণিপুৰৰ মুখ্যমন্ত্ৰী হিচাপে শপত গ্ৰহণ কৰে।"
+      "as": "য়ুমনাম খেমচান্দ সিঙে 2026 চনৰ 4 ফেব্ৰুৱাৰীত মণিপুৰৰ মুখ্যমন্ত্ৰী হিচাপে শপত গ্ৰহণ কৰে।"
     }
   },
   {
@@ -2020,30 +2020,30 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Padma Bhushan awardee sociologist Dr Andre Beteille passed away in February 2026 at the age of",
-      "as": "পদ্ম ভূষণ বঁটাপ্ৰাপ্ত সমাজবিজ্ঞানী ড° আন্দ্ৰে বেটেইলে ২০২৬ চনৰ ফেব্ৰুৱাৰীত কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
+      "as": "পদ্ম ভূষণ বঁটাপ্ৰাপ্ত সমাজবিজ্ঞানী ড° আন্দ্ৰে বেটেইলে 2026 চনৰ ফেব্ৰুৱাৰীত কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
     },
     "options": [
       {
         "en": "91",
-        "as": "৯১"
+        "as": "91"
       },
       {
         "en": "88",
-        "as": "৮৮"
+        "as": "88"
       },
       {
         "en": "84",
-        "as": "৮৪"
+        "as": "84"
       },
       {
         "en": "96",
-        "as": "৯৬"
+        "as": "96"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Dr Andre Beteille died in New Delhi in February 2026 at the age of 91.",
-      "as": "ড° আন্দ্ৰে বেটেইল ২০২৬ চনৰ ফেব্ৰুৱাৰীত নতুন দিল্লীত ৯১ বছৰ বয়সত মৃত্যুবৰণ কৰে।"
+      "as": "ড° আন্দ্ৰে বেটেইল 2026 চনৰ ফেব্ৰুৱাৰীত নতুন দিল্লীত 91 বছৰ বয়সত মৃত্যুবৰণ কৰে।"
     }
   },
   {
@@ -2051,7 +2051,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Who won their first Grammy Award in 2026 in the Best Audio Book category",
-      "as": "২০২৬ চনত শ্ৰেষ্ঠ অডিঅ' বুক শাখাত কোনে নিজৰ প্ৰথম গ্ৰেমী বঁটা লাভ কৰে"
+      "as": "2026 চনত শ্ৰেষ্ঠ অডিঅ' বুক শাখাত কোনে নিজৰ প্ৰথম গ্ৰেমী বঁটা লাভ কৰে"
     },
     "options": [
       {
@@ -2068,13 +2068,13 @@ module.exports = { questions: [
       },
       {
         "en": "The 14th Dalai Lama",
-        "as": "১৪ সংখ্যক দলাই লামা"
+        "as": "14 সংখ্যক দলাই লামা"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The 14th Dalai Lama won for 'Meditations: The Reflections of His Holiness the Dalai Lama'.",
-      "as": "১৪ সংখ্যক দলাই লামাই 'মেডিটেশ্যনছ: দ্য ৰিফ্লেকশ্যনছ অৱ হিজ হ'লিনেছ দ্য দলাই লামা'ৰ বাবে বঁটা লাভ কৰে।"
+      "as": "14 সংখ্যক দলাই লামাই 'মেডিটেশ্যনছ: দ্য ৰিফ্লেকশ্যনছ অৱ হিজ হ'লিনেছ দ্য দলাই লামা'ৰ বাবে বঁটা লাভ কৰে।"
     }
   },
   {
@@ -2082,7 +2082,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Sunetra Pawar became the first woman Deputy Chief Minister of which state in January 2026",
-      "as": "২০২৬ চনৰ জানুৱাৰীত সুনেত্ৰা পাৱাৰ কোন ৰাজ্যৰ প্ৰথম মহিলা উপ-মুখ্যমন্ত্ৰী হয়"
+      "as": "2026 চনৰ জানুৱাৰীত সুনেত্ৰা পাৱাৰ কোন ৰাজ্যৰ প্ৰথম মহিলা উপ-মুখ্যমন্ত্ৰী হয়"
     },
     "options": [
       {
@@ -2105,7 +2105,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "Sunetra Pawar was sworn in as Maharashtra Deputy CM on 31 January 2026.",
-      "as": "সুনেত্ৰা পাৱাৰে ২০২৬ চনৰ ৩১ জানুৱাৰীত মহাৰাষ্ট্ৰৰ উপ-মুখ্যমন্ত্ৰী হিচাপে শপত গ্ৰহণ কৰে।"
+      "as": "সুনেত্ৰা পাৱাৰে 2026 চনৰ 31 জানুৱাৰীত মহাৰাষ্ট্ৰৰ উপ-মুখ্যমন্ত্ৰী হিচাপে শপত গ্ৰহণ কৰে।"
     }
   },
   {
@@ -2118,25 +2118,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1 March",
-        "as": "১ মাৰ্চ"
+        "as": "1 মাৰ্চ"
       },
       {
         "en": "1 April",
-        "as": "১ এপ্ৰিল"
+        "as": "1 এপ্ৰিল"
       },
       {
         "en": "1 February",
-        "as": "১ ফেব্ৰুৱাৰী"
+        "as": "1 ফেব্ৰুৱাৰী"
       },
       {
         "en": "1 January",
-        "as": "১ জানুৱাৰী"
+        "as": "1 জানুৱাৰী"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Indian Coast Guard Day marks the establishment of the ICG on 1 February 1977.",
-      "as": "ভাৰতীয় উপকূল ৰক্ষী দিৱসে ১৯৭৭ চনৰ ১ ফেব্ৰুৱাৰীত আইচিজি স্থাপন স্মৰণ কৰে।"
+      "as": "ভাৰতীয় উপকূল ৰক্ষী দিৱসে 1977 চনৰ 1 ফেব্ৰুৱাৰীত আইচিজি স্থাপন স্মৰণ কৰে।"
     }
   },
   {
@@ -2144,30 +2144,30 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Vice President C. P. Radhakrishnan presented the 20th Ramnath Goenka Excellence in Journalism Awards in",
-      "as": "উপ-ৰাষ্ট্ৰপতি চি. পি. ৰাধাকৃষ্ণনে ২০ সংখ্যক ৰামনাথ গোয়েংকা সাংবাদিকতা উৎকৰ্ষতা বঁটা কেতিয়া প্ৰদান কৰে"
+      "as": "উপ-ৰাষ্ট্ৰপতি চি. পি. ৰাধাকৃষ্ণনে 20 সংখ্যক ৰামনাথ গোয়েংকা সাংবাদিকতা উৎকৰ্ষতা বঁটা কেতিয়া প্ৰদান কৰে"
     },
     "options": [
       {
         "en": "January 2026",
-        "as": "জানুৱাৰী ২০২৬"
+        "as": "জানুৱাৰী 2026"
       },
       {
         "en": "May 2026",
-        "as": "মে ২০২৬"
+        "as": "মে 2026"
       },
       {
         "en": "December 2025",
-        "as": "ডিচেম্বৰ ২০২৫"
+        "as": "ডিচেম্বৰ 2025"
       },
       {
         "en": "March 2026",
-        "as": "মাৰ্চ ২০২৬"
+        "as": "মাৰ্চ 2026"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The 20th Ramnath Goenka awards were presented in New Delhi in March 2026.",
-      "as": "২০ সংখ্যক ৰামনাথ গোয়েংকা বঁটা ২০২৬ চনৰ মাৰ্চত নতুন দিল্লীত প্ৰদান কৰা হয়।"
+      "as": "20 সংখ্যক ৰামনাথ গোয়েংকা বঁটা 2026 চনৰ মাৰ্চত নতুন দিল্লীত প্ৰদান কৰা হয়।"
     }
   },
   {
@@ -2175,30 +2175,30 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Kimi Antonelli won the 2026 Japanese Grand Prix and became the youngest driver to lead the F1 World Championship at the age of",
-      "as": "কিমি এণ্টনেলিয়ে ২০২৬ জাপানী গ্ৰেণ্ড প্ৰিক্স জিকি কিমান বছৰ বয়সত এফ১ বিশ্ব চেম্পিয়নশ্বিপৰ নেতৃত্ব দিয়া আটাইতকৈ কম বয়সীয়া চালক হয়"
+      "as": "কিমি এণ্টনেলিয়ে 2026 জাপানী গ্ৰেণ্ড প্ৰিক্স জিকি কিমান বছৰ বয়সত এফ1 বিশ্ব চেম্পিয়নশ্বিপৰ নেতৃত্ব দিয়া আটাইতকৈ কম বয়সীয়া চালক হয়"
     },
     "options": [
       {
         "en": "19",
-        "as": "১৯"
+        "as": "19"
       },
       {
         "en": "20",
-        "as": "২০"
+        "as": "20"
       },
       {
         "en": "18",
-        "as": "১৮"
+        "as": "18"
       },
       {
         "en": "21",
-        "as": "২১"
+        "as": "21"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The 19-year-old Mercedes driver won at Suzuka in March 2026.",
-      "as": "১৯ বছৰীয়া মাৰ্চিডিজ চালকে ২০২৬ চনৰ মাৰ্চত সুজুকাত জয়লাভ কৰে।"
+      "as": "19 বছৰীয়া মাৰ্চিডিজ চালকে 2026 চনৰ মাৰ্চত সুজুকাত জয়লাভ কৰে।"
     }
   },
   {
@@ -2206,30 +2206,30 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Padma Bhushan awardee and former Raymond chairman Vijaypat Singhania passed away in March 2026 at the age of",
-      "as": "পদ্ম ভূষণ বঁটাপ্ৰাপ্ত আৰু ৰেমণ্ডৰ প্ৰাক্তন অধ্যক্ষ বিজয়পত সিংহানিয়াই ২০২৬ চনৰ মাৰ্চত কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
+      "as": "পদ্ম ভূষণ বঁটাপ্ৰাপ্ত আৰু ৰেমণ্ডৰ প্ৰাক্তন অধ্যক্ষ বিজয়পত সিংহানিয়াই 2026 চনৰ মাৰ্চত কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
     },
     "options": [
       {
         "en": "87",
-        "as": "৮৭"
+        "as": "87"
       },
       {
         "en": "84",
-        "as": "৮৪"
+        "as": "84"
       },
       {
         "en": "91",
-        "as": "৯১"
+        "as": "91"
       },
       {
         "en": "80",
-        "as": "৮০"
+        "as": "80"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Dr Vijaypat Singhania died in Mumbai in March 2026 at the age of 87.",
-      "as": "ড° বিজয়পত সিংহানিয়া ২০২৬ চনৰ মাৰ্চত মুম্বাইত ৮৭ বছৰ বয়সত মৃত্যুবৰণ কৰে।"
+      "as": "ড° বিজয়পত সিংহানিয়া 2026 চনৰ মাৰ্চত মুম্বাইত 87 বছৰ বয়সত মৃত্যুবৰণ কৰে।"
     }
   },
   {
@@ -2260,7 +2260,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "The award for SHG-Bank Linkage 2024-25 was conferred by the Ministry of Rural Development.",
-      "as": "গ্ৰাম্য উন্নয়ন মন্ত্ৰালয়ে স্বসহায় গোট-বেংক সংযোগ ২০২৪-২৫ বঁটা প্ৰদান কৰে।"
+      "as": "গ্ৰাম্য উন্নয়ন মন্ত্ৰালয়ে স্বসহায় গোট-বেংক সংযোগ 2024-25 বঁটা প্ৰদান কৰে।"
     }
   },
   {
@@ -2268,30 +2268,30 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Former French Prime Minister Lionel Jospin passed away in March 2026 at the age of",
-      "as": "ফ্ৰান্সৰ প্ৰাক্তন প্ৰধানমন্ত্ৰী লিঅ'নেল জ'স্পিনে ২০২৬ চনৰ মাৰ্চত কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
+      "as": "ফ্ৰান্সৰ প্ৰাক্তন প্ৰধানমন্ত্ৰী লিঅ'নেল জ'স্পিনে 2026 চনৰ মাৰ্চত কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
     },
     "options": [
       {
         "en": "84",
-        "as": "৮৪"
+        "as": "84"
       },
       {
         "en": "91",
-        "as": "৯১"
+        "as": "91"
       },
       {
         "en": "88",
-        "as": "৮৮"
+        "as": "88"
       },
       {
         "en": "80",
-        "as": "৮০"
+        "as": "80"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Lionel Jospin died in Paris in March 2026 at the age of 88.",
-      "as": "লিঅ'নেল জ'স্পিন ২০২৬ চনৰ মাৰ্চত পেৰিছত ৮৮ বছৰ বয়সত মৃত্যুবৰণ কৰে।"
+      "as": "লিঅ'নেল জ'স্পিন 2026 চনৰ মাৰ্চত পেৰিছত 88 বছৰ বয়সত মৃত্যুবৰণ কৰে।"
     }
   },
   {
@@ -2299,7 +2299,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "RBI won the 'Initiative of the Year' award in March 2026 for the rollout of which domain",
-      "as": "আৰবিআইয়ে ২০২৬ চনৰ মাৰ্চত কোন ডমেইন আৰম্ভ কৰাৰ বাবে 'বছৰৰ পদক্ষেপ' বঁটা লাভ কৰে"
+      "as": "আৰবিআইয়ে 2026 চনৰ মাৰ্চত কোন ডমেইন আৰম্ভ কৰাৰ বাবে 'বছৰৰ পদক্ষেপ' বঁটা লাভ কৰে"
     },
     "options": [
       {
@@ -2330,7 +2330,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "NPCI BHIM Services appointed which cricketer as brand ambassador for the BHIM app in March 2026",
-      "as": "২০২৬ চনৰ মাৰ্চত এনপিচিআই ভিম ছাৰ্ভিছেছএ ভিম এপৰ বাবে কোন ক্ৰিকেটাৰক ব্ৰেণ্ড এম্বেছাদৰ নিয়োগ কৰে"
+      "as": "2026 চনৰ মাৰ্চত এনপিচিআই ভিম ছাৰ্ভিছেছএ ভিম এপৰ বাবে কোন ক্ৰিকেটাৰক ব্ৰেণ্ড এম্বেছাদৰ নিয়োগ কৰে"
     },
     "options": [
       {
@@ -2361,30 +2361,30 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Former AIFF General Secretary Kushal Das passed away in March 2026 at the age of",
-      "as": "এআইএফএফৰ প্ৰাক্তন মহাসচিব কুশল দাসে ২০২৬ চনৰ মাৰ্চত কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
+      "as": "এআইএফএফৰ প্ৰাক্তন মহাসচিব কুশল দাসে 2026 চনৰ মাৰ্চত কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
     },
     "options": [
       {
         "en": "62",
-        "as": "৬২"
+        "as": "62"
       },
       {
         "en": "66",
-        "as": "৬৬"
+        "as": "66"
       },
       {
         "en": "70",
-        "as": "৭০"
+        "as": "70"
       },
       {
         "en": "72",
-        "as": "৭২"
+        "as": "72"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Kushal Das died in New Delhi in March 2026 at the age of 66.",
-      "as": "কুশল দাস ২০২৬ চনৰ মাৰ্চত নতুন দিল্লীত ৬৬ বছৰ বয়সত মৃত্যুবৰণ কৰে।"
+      "as": "কুশল দাস 2026 চনৰ মাৰ্চত নতুন দিল্লীত 66 বছৰ বয়সত মৃত্যুবৰণ কৰে।"
     }
   },
   {
@@ -2392,7 +2392,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Veteran Congress leader and former Union Minister Biren Singh Engti passed away in March 2026 in",
-      "as": "বৰ্ষীয়ান কংগ্ৰেছ নেতা আৰু প্ৰাক্তন কেন্দ্ৰীয় মন্ত্ৰী বীৰেন সিং এংটিয়ে ২০২৬ চনৰ মাৰ্চত কত মৃত্যুবৰণ কৰে"
+      "as": "বৰ্ষীয়ান কংগ্ৰেছ নেতা আৰু প্ৰাক্তন কেন্দ্ৰীয় মন্ত্ৰী বীৰেন সিং এংটিয়ে 2026 চনৰ মাৰ্চত কত মৃত্যুবৰণ কৰে"
     },
     "options": [
       {
@@ -2415,7 +2415,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "Biren Singh Engti, who represented Karbi Anglong, died in Guwahati at the age of 81.",
-      "as": "কাৰ্বি আংলঙৰ প্ৰতিনিধিত্ব কৰা বীৰেন সিং এংটিয়ে গুৱাহাটীত ৮১ বছৰ বয়সত মৃত্যুবৰণ কৰে।"
+      "as": "কাৰ্বি আংলঙৰ প্ৰতিনিধিত্ব কৰা বীৰেন সিং এংটিয়ে গুৱাহাটীত 81 বছৰ বয়সত মৃত্যুবৰণ কৰে।"
     }
   },
   {
@@ -2428,25 +2428,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "10 February",
-        "as": "১০ ফেব্ৰুৱাৰী"
+        "as": "10 ফেব্ৰুৱাৰী"
       },
       {
         "en": "10 April",
-        "as": "১০ এপ্ৰিল"
+        "as": "10 এপ্ৰিল"
       },
       {
         "en": "10 January",
-        "as": "১০ জানুৱাৰী"
+        "as": "10 জানুৱাৰী"
       },
       {
         "en": "10 March",
-        "as": "১০ মাৰ্চ"
+        "as": "10 মাৰ্চ"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "CISF Raising Day marks the establishment of the force in 1969.",
-      "as": "চিআইএছএফ প্ৰতিষ্ঠা দিৱসে ১৯৬৯ চনত বাহিনী স্থাপন স্মৰণ কৰে।"
+      "as": "চিআইএছএফ প্ৰতিষ্ঠা দিৱসে 1969 চনত বাহিনী স্থাপন স্মৰণ কৰে।"
     }
   },
   {
@@ -2454,30 +2454,30 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Uttarakhand Chief Minister Pushkar Singh Dhami presented a budget of how much for FY27",
-      "as": "উত্তৰাখণ্ডৰ মুখ্যমন্ত্ৰী পুষ্কৰ সিং ধামীয়ে ২০২৬-২৭ বৰ্ষৰ বাবে কিমান বাজেট উপস্থাপন কৰে"
+      "as": "উত্তৰাখণ্ডৰ মুখ্যমন্ত্ৰী পুষ্কৰ সিং ধামীয়ে 2026-27 বৰ্ষৰ বাবে কিমান বাজেট উপস্থাপন কৰে"
     },
     "options": [
       {
         "en": "Rs 1.01 lakh crore",
-        "as": "১.০১ লাখ কোটি টকা"
+        "as": "1.01 লাখ কোটি টকা"
       },
       {
         "en": "Rs 1.11 lakh crore",
-        "as": "১.১১ লাখ কোটি টকা"
+        "as": "1.11 লাখ কোটি টকা"
       },
       {
         "en": "Rs 1.25 lakh crore",
-        "as": "১.২৫ লাখ কোটি টকা"
+        "as": "1.25 লাখ কোটি টকা"
       },
       {
         "en": "Rs 95,000 crore",
-        "as": "৯৫,০০০ কোটি টকা"
+        "as": "95,000 কোটি টকা"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The Uttarakhand budget for FY27 was Rs 1,11,703.21 crore.",
-      "as": "২০২৬-২৭ বৰ্ষৰ উত্তৰাখণ্ডৰ বাজেট ১,১১,৭০৩.২১ কোটি টকা আছিল।"
+      "as": "2026-27 বৰ্ষৰ উত্তৰাখণ্ডৰ বাজেট 1,11,703.21 কোটি টকা আছিল।"
     }
   },
   {
@@ -2485,7 +2485,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Dr Rajeev Singh Raghuvanshi was re-appointed to which post in March 2026",
-      "as": "২০২৬ চনৰ মাৰ্চত ড° ৰাজীৱ সিং ৰঘুবংশীক কোন পদত পুনৰ নিয়োগ কৰা হয়"
+      "as": "2026 চনৰ মাৰ্চত ড° ৰাজীৱ সিং ৰঘুবংশীক কোন পদত পুনৰ নিয়োগ কৰা হয়"
     },
     "options": [
       {
@@ -2516,7 +2516,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Andhra Pradesh Deputy Chief Minister Pawan Kalyan launched which project in March 2026 to curb human-wildlife conflict",
-      "as": "অন্ধ্ৰ প্ৰদেশৰ উপ-মুখ্যমন্ত্ৰী পাৱন কল্যাণে ২০২৬ চনৰ মাৰ্চত মানুহ-বন্যপ্ৰাণী সংঘাত ৰোধ কৰিবলৈ কোন প্ৰকল্প আৰম্ভ কৰে"
+      "as": "অন্ধ্ৰ প্ৰদেশৰ উপ-মুখ্যমন্ত্ৰী পাৱন কল্যাণে 2026 চনৰ মাৰ্চত মানুহ-বন্যপ্ৰাণী সংঘাত ৰোধ কৰিবলৈ কোন প্ৰকল্প আৰম্ভ কৰে"
     },
     "options": [
       {
@@ -2547,7 +2547,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Ayatollah Alireza Arafi was named interim Supreme Leader of which country in March 2026",
-      "as": "২০২৬ চনৰ মাৰ্চত আয়াতুল্লাহ আলিৰেজা আৰাফীক কোন দেশৰ অন্তৰ্গত সৰ্বোচ্চ নেতা হিচাপে নিযুক্তি দিয়া হয়"
+      "as": "2026 চনৰ মাৰ্চত আয়াতুল্লাহ আলিৰেজা আৰাফীক কোন দেশৰ অন্তৰ্গত সৰ্বোচ্চ নেতা হিচাপে নিযুক্তি দিয়া হয়"
     },
     "options": [
       {
@@ -2578,7 +2578,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Ladakh Lieutenant Governor Vinai Kumar Saxena approved the creation of how many new districts in April 2026",
-      "as": "২০২৬ চনৰ এপ্ৰিলত লাডাখৰ উপ-ৰাজ্যপাল বিনয় কুমাৰ সাক্সেনাই কিমান নতুন জিলা সৃষ্টিৰ অনুমোদন দিয়ে"
+      "as": "2026 চনৰ এপ্ৰিলত লাডাখৰ উপ-ৰাজ্যপাল বিনয় কুমাৰ সাক্সেনাই কিমান নতুন জিলা সৃষ্টিৰ অনুমোদন দিয়ে"
     },
     "options": [
       {
@@ -2601,7 +2601,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "Five new districts were notified in Ladakh in April 2026.",
-      "as": "২০২৬ চনৰ এপ্ৰিলত লাডাখত পাঁচটা নতুন জিলা অধিসূচিত কৰা হয়।"
+      "as": "2026 চনৰ এপ্ৰিলত লাডাখত পাঁচটা নতুন জিলা অধিসূচিত কৰা হয়।"
     }
   },
   {
@@ -2632,7 +2632,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "The Google Cloud AI Hub foundation was laid in Visakhapatnam in April 2026.",
-      "as": "গুগল ক্লাউড এআই হাবৰ শিলান্যাস ২০২৬ চনৰ এপ্ৰিলত বিশাখাপট্টনমত কৰা হয়।"
+      "as": "গুগল ক্লাউড এআই হাবৰ শিলান্যাস 2026 চনৰ এপ্ৰিলত বিশাখাপট্টনমত কৰা হয়।"
     }
   },
   {
@@ -2640,7 +2640,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Nasscom appointed which co-founder as its new Chairman in April 2026",
-      "as": "২০২৬ চনৰ এপ্ৰিলত নাছকমে কোন সহ-প্ৰতিষ্ঠাপকক নতুন অধ্যক্ষ হিচাপে নিয়োগ কৰে"
+      "as": "2026 চনৰ এপ্ৰিলত নাছকমে কোন সহ-প্ৰতিষ্ঠাপকক নতুন অধ্যক্ষ হিচাপে নিয়োগ কৰে"
     },
     "options": [
       {
@@ -2671,30 +2671,30 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Oscar-winning production designer Dean Tavoularis passed away in April 2026 at the age of",
-      "as": "অস্কাৰ বিজয়ী প্ৰডাকশ্যন ডিজাইনাৰ ডিন টাভৌলাৰিছে ২০২৬ চনৰ এপ্ৰিলত কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
+      "as": "অস্কাৰ বিজয়ী প্ৰডাকশ্যন ডিজাইনাৰ ডিন টাভৌলাৰিছে 2026 চনৰ এপ্ৰিলত কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
     },
     "options": [
       {
         "en": "88",
-        "as": "৮৮"
+        "as": "88"
       },
       {
         "en": "90",
-        "as": "৯০"
+        "as": "90"
       },
       {
         "en": "96",
-        "as": "৯৬"
+        "as": "96"
       },
       {
         "en": "93",
-        "as": "৯৩"
+        "as": "93"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Dean Tavoularis died in Paris in April 2026 at the age of 93.",
-      "as": "ডিন টাভৌলাৰিছ ২০২৬ চনৰ এপ্ৰিলত পেৰিছত ৯৩ বছৰ বয়সত মৃত্যুবৰণ কৰে।"
+      "as": "ডিন টাভৌলাৰিছ 2026 চনৰ এপ্ৰিলত পেৰিছত 93 বছৰ বয়সত মৃত্যুবৰণ কৰে।"
     }
   },
   {
@@ -2702,7 +2702,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "The Ministry of Textiles launched which initiative in April 2026 to promote Indian handlooms globally",
-      "as": "বস্ত্ৰ মন্ত্ৰালয়ে ২০২৬ চনৰ এপ্ৰিলত ভাৰতীয় হস্ততাঁতক বিশ্বজুৰি প্ৰচাৰ কৰিবলৈ কোন পদক্ষেপ আৰম্ভ কৰে"
+      "as": "বস্ত্ৰ মন্ত্ৰালয়ে 2026 চনৰ এপ্ৰিলত ভাৰতীয় হস্ততাঁতক বিশ্বজুৰি প্ৰচাৰ কৰিবলৈ কোন পদক্ষেপ আৰম্ভ কৰে"
     },
     "options": [
       {
@@ -2733,30 +2733,30 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "India has set a target of how much nuclear power capacity by 2047",
-      "as": "ভাৰতে ২০৪৭ চনলৈ কিমান পাৰমাণৱিক শক্তি ক্ষমতাৰ লক্ষ্য নিৰ্ধাৰণ কৰিছে"
+      "as": "ভাৰতে 2047 চনলৈ কিমান পাৰমাণৱিক শক্তি ক্ষমতাৰ লক্ষ্য নিৰ্ধাৰণ কৰিছে"
     },
     "options": [
       {
         "en": "50 GW",
-        "as": "৫০ গিগাৱাট"
+        "as": "50 গিগাৱাট"
       },
       {
         "en": "100 GW",
-        "as": "১০০ গিগাৱাট"
+        "as": "100 গিগাৱাট"
       },
       {
         "en": "75 GW",
-        "as": "৭৫ গিগাৱাট"
+        "as": "75 গিগাৱাট"
       },
       {
         "en": "150 GW",
-        "as": "১৫০ গিগাৱাট"
+        "as": "150 গিগাৱাট"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The Central Electricity Authority said India targets 100 GW nuclear capacity by 2047.",
-      "as": "কেন্দ্ৰীয় বিদ্যুৎ প্ৰাধিকৰণে কয় যে ভাৰতে ২০৪৭ চনলৈ ১০০ গিগাৱাট পাৰমাণৱিক ক্ষমতাৰ লক্ষ্য ৰাখিছে।"
+      "as": "কেন্দ্ৰীয় বিদ্যুৎ প্ৰাধিকৰণে কয় যে ভাৰতে 2047 চনলৈ 100 গিগাৱাট পাৰমাণৱিক ক্ষমতাৰ লক্ষ্য ৰাখিছে।"
     }
   },
   {
@@ -2764,7 +2764,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Dr Ch. Srinivasa Rao was conferred which award in April 2026",
-      "as": "ড° চি. শ্ৰীনিৱাস ৰাওক ২০২৬ চনৰ এপ্ৰিলত কোন বঁটা প্ৰদান কৰা হয়"
+      "as": "ড° চি. শ্ৰীনিৱাস ৰাওক 2026 চনৰ এপ্ৰিলত কোন বঁটা প্ৰদান কৰা হয়"
     },
     "options": [
       {
@@ -2787,7 +2787,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "Dr Ch. Srinivasa Rao, Director of ICAR-IARI, received the 9th Prof. M. S. Swaminathan Award.",
-      "as": "আইচিএআৰ-আইএআৰআইৰ পৰিচালক ড° চি. শ্ৰীনিৱাস ৰাৱে ৯ সংখ্যক প্ৰফেছৰ এম. এছ. স্বামীনাথন বঁটা লাভ কৰে।"
+      "as": "আইচিএআৰ-আইএআৰআইৰ পৰিচালক ড° চি. শ্ৰীনিৱাস ৰাৱে 9 সংখ্যক প্ৰফেছৰ এম. এছ. স্বামীনাথন বঁটা লাভ কৰে।"
     }
   },
   {
@@ -2795,7 +2795,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Padma Shri awardee Bhagwandas Raikwar, a pioneer of which martial art, passed away in April 2026",
-      "as": "পদ্ম শ্ৰী বঁটাপ্ৰাপ্ত কোন মাৰ্চিয়েল আৰ্টৰ অগ্ৰণী ভগৱানদাস ৰাইকৱাৰে ২০২৬ চনৰ এপ্ৰিলত মৃত্যুবৰণ কৰে"
+      "as": "পদ্ম শ্ৰী বঁটাপ্ৰাপ্ত কোন মাৰ্চিয়েল আৰ্টৰ অগ্ৰণী ভগৱানদাস ৰাইকৱাৰে 2026 চনৰ এপ্ৰিলত মৃত্যুবৰণ কৰে"
     },
     "options": [
       {
@@ -2818,7 +2818,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "Bhagwandas Raikwar, known as 'Dau', died in Bhopal at the age of 83.",
-      "as": "'দাউ' নামেৰে পৰিচিত ভগৱানদাস ৰাইকৱাৰে ভোপালত ৮৩ বছৰ বয়সত মৃত্যুবৰণ কৰে।"
+      "as": "'দাউ' নামেৰে পৰিচিত ভগৱানদাস ৰাইকৱাৰে ভোপালত 83 বছৰ বয়সত মৃত্যুবৰণ কৰে।"
     }
   },
   {
@@ -2826,30 +2826,30 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Veteran journalist and former Rajya Sabha MP Balbir Punj passed away in April 2026 at the age of",
-      "as": "বৰ্ষীয়ান সাংবাদিক আৰু ৰাজ্যসভাৰ প্ৰাক্তন সাংসদ বলবীৰ পঞ্জে ২০২৬ চনৰ এপ্ৰিলত কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
+      "as": "বৰ্ষীয়ান সাংবাদিক আৰু ৰাজ্যসভাৰ প্ৰাক্তন সাংসদ বলবীৰ পঞ্জে 2026 চনৰ এপ্ৰিলত কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
     },
     "options": [
       {
         "en": "72",
-        "as": "৭২"
+        "as": "72"
       },
       {
         "en": "76",
-        "as": "৭৬"
+        "as": "76"
       },
       {
         "en": "80",
-        "as": "৮০"
+        "as": "80"
       },
       {
         "en": "84",
-        "as": "৮৪"
+        "as": "84"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Balbir Punj died in New Delhi in April 2026 at the age of 76.",
-      "as": "বলবীৰ পঞ্জ ২০২৬ চনৰ এপ্ৰিলত নতুন দিল্লীত ৭৬ বছৰ বয়সত মৃত্যুবৰণ কৰে।"
+      "as": "বলবীৰ পঞ্জ 2026 চনৰ এপ্ৰিলত নতুন দিল্লীত 76 বছৰ বয়সত মৃত্যুবৰণ কৰে।"
     }
   },
   {
@@ -2857,7 +2857,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "NITI Aayog released a report in April 2026 on which subject",
-      "as": "নীতি আয়োগে ২০২৬ চনৰ এপ্ৰিলত কোন বিষয়ত প্ৰতিবেদন মুকলি কৰে"
+      "as": "নীতি আয়োগে 2026 চনৰ এপ্ৰিলত কোন বিষয়ত প্ৰতিবেদন মুকলি কৰে"
     },
     "options": [
       {
@@ -2888,7 +2888,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "India was elected by acclamation to subsidiary bodies of which UN council in April 2026",
-      "as": "২০২৬ চনৰ এপ্ৰিলত ভাৰত কোন ৰাষ্ট্ৰসংঘ পৰিষদৰ সহায়ক সংস্থাসমূহলৈ সৰ্বসম্মতিক্ৰমে নিৰ্বাচিত হয়"
+      "as": "2026 চনৰ এপ্ৰিলত ভাৰত কোন ৰাষ্ট্ৰসংঘ পৰিষদৰ সহায়ক সংস্থাসমূহলৈ সৰ্বসম্মতিক্ৰমে নিৰ্বাচিত হয়"
     },
     "options": [
       {
@@ -2919,7 +2919,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Who chaired the RBI's first bi-monthly monetary policy meeting of FY27 in April 2026",
-      "as": "২০২৬ চনৰ এপ্ৰিলত আৰবিআইৰ ২০২৬-২৭ বৰ্ষৰ প্ৰথম দ্বি-মাসিক মুদ্ৰা নীতি সভাত কোনে অধ্যক্ষতা কৰে"
+      "as": "2026 চনৰ এপ্ৰিলত আৰবিআইৰ 2026-27 বৰ্ষৰ প্ৰথম দ্বি-মাসিক মুদ্ৰা নীতি সভাত কোনে অধ্যক্ষতা কৰে"
     },
     "options": [
       {
@@ -2942,7 +2942,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "RBI Governor Sanjay Malhotra chaired the 60th MPC meeting.",
-      "as": "আৰবিআই গৱৰ্ণৰ সঞ্জয় মলহোত্ৰাই ৬০ সংখ্যক এমপিচি সভাত অধ্যক্ষতা কৰে।"
+      "as": "আৰবিআই গৱৰ্ণৰ সঞ্জয় মলহোত্ৰাই 60 সংখ্যক এমপিচি সভাত অধ্যক্ষতা কৰে।"
     }
   },
   {
@@ -2950,7 +2950,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Nasscom Foundation appointed which former Infosys executive as Chairperson in April 2026",
-      "as": "২০২৬ চনৰ এপ্ৰিলত নাছকম ফাউণ্ডেশ্যনে ইনফ'চিছৰ কোন প্ৰাক্তন কাৰ্যবাহীক অধ্যক্ষ হিচাপে নিয়োগ কৰে"
+      "as": "2026 চনৰ এপ্ৰিলত নাছকম ফাউণ্ডেশ্যনে ইনফ'চিছৰ কোন প্ৰাক্তন কাৰ্যবাহীক অধ্যক্ষ হিচাপে নিয়োগ কৰে"
     },
     "options": [
       {
@@ -2981,30 +2981,30 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Jim Whittaker, the first American to summit Mount Everest, passed away in April 2026 at the age of",
-      "as": "এভাৰেষ্ট শৃংগ আৰোহণ কৰা প্ৰথম আমেৰিকান জিম ৱিটেকাৰে ২০২৬ চনৰ এপ্ৰিলত কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
+      "as": "এভাৰেষ্ট শৃংগ আৰোহণ কৰা প্ৰথম আমেৰিকান জিম ৱিটেকাৰে 2026 চনৰ এপ্ৰিলত কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
     },
     "options": [
       {
         "en": "93",
-        "as": "৯৩"
+        "as": "93"
       },
       {
         "en": "97",
-        "as": "৯৭"
+        "as": "97"
       },
       {
         "en": "90",
-        "as": "৯০"
+        "as": "90"
       },
       {
         "en": "88",
-        "as": "৮৮"
+        "as": "88"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Jim Whittaker died in Washington in April 2026 at the age of 97.",
-      "as": "জিম ৱিটেকাৰ ২০২৬ চনৰ এপ্ৰিলত ৱাশিংটনত ৯৭ বছৰ বয়সত মৃত্যুবৰণ কৰে।"
+      "as": "জিম ৱিটেকাৰ 2026 চনৰ এপ্ৰিলত ৱাশিংটনত 97 বছৰ বয়সত মৃত্যুবৰণ কৰে।"
     }
   },
   {
@@ -3017,25 +3017,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "9 March",
-        "as": "৯ মাৰ্চ"
+        "as": "9 মাৰ্চ"
       },
       {
         "en": "9 May",
-        "as": "৯ মে'"
+        "as": "9 মে'"
       },
       {
         "en": "9 April",
-        "as": "৯ এপ্ৰিল"
+        "as": "9 এপ্ৰিল"
       },
       {
         "en": "9 February",
-        "as": "৯ ফেব্ৰুৱাৰী"
+        "as": "9 ফেব্ৰুৱাৰী"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "CRPF Valour Day commemorates the 1965 Battle of Sardar Post.",
-      "as": "চিআৰপিএফ বীৰত্ব দিৱসে ১৯৬৫ চনৰ সৰদাৰ প'ষ্টৰ যুদ্ধ স্মৰণ কৰে।"
+      "as": "চিআৰপিএফ বীৰত্ব দিৱসে 1965 চনৰ সৰদাৰ প'ষ্টৰ যুদ্ধ স্মৰণ কৰে।"
     }
   },
   {
@@ -3043,7 +3043,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Which states' police forces were conferred the President's Police Colour in April 2026",
-      "as": "২০২৬ চনৰ এপ্ৰিলত কোন ৰাজ্যৰ আৰক্ষী বাহিনীক ৰাষ্ট্ৰপতিৰ আৰক্ষী নিচান প্ৰদান কৰা হয়"
+      "as": "2026 চনৰ এপ্ৰিলত কোন ৰাজ্যৰ আৰক্ষী বাহিনীক ৰাষ্ট্ৰপতিৰ আৰক্ষী নিচান প্ৰদান কৰা হয়"
     },
     "options": [
       {
@@ -3074,7 +3074,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Chandrikapersad Santokhi, former President of which country, passed away in March 2026",
-      "as": "কোন দেশৰ প্ৰাক্তন ৰাষ্ট্ৰপতি চন্দ্ৰিকাপাৰ্ছাদ চান্ত'খীয়ে ২০২৬ চনৰ মাৰ্চত মৃত্যুবৰণ কৰে"
+      "as": "কোন দেশৰ প্ৰাক্তন ৰাষ্ট্ৰপতি চন্দ্ৰিকাপাৰ্ছাদ চান্ত'খীয়ে 2026 চনৰ মাৰ্চত মৃত্যুবৰণ কৰে"
     },
     "options": [
       {
@@ -3097,7 +3097,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "Former Suriname President Chan Santokhi died at the age of 67.",
-      "as": "ছুৰিনামৰ প্ৰাক্তন ৰাষ্ট্ৰপতি চান চান্ত'খী ৬৭ বছৰ বয়সত মৃত্যুবৰণ কৰে।"
+      "as": "ছুৰিনামৰ প্ৰাক্তন ৰাষ্ট্ৰপতি চান চান্ত'খী 67 বছৰ বয়সত মৃত্যুবৰণ কৰে।"
     }
   },
   {
@@ -3105,7 +3105,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "The Punjab Cabinet approved which women-centric scheme in March 2026",
-      "as": "পঞ্জাব মন্ত্ৰীসভাই ২০২৬ চনৰ মাৰ্চত কোন মহিলা-কেন্দ্ৰিক আঁচনি অনুমোদন কৰে"
+      "as": "পঞ্জাব মন্ত্ৰীসভাই 2026 চনৰ মাৰ্চত কোন মহিলা-কেন্দ্ৰিক আঁচনি অনুমোদন কৰে"
     },
     "options": [
       {
@@ -3136,7 +3136,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Federal Bank appointed which former IAS officer as Part-Time Chairman in May 2026",
-      "as": "২০২৬ চনৰ মে' মাহত ফেডাৰেল বেংকে কোন প্ৰাক্তন আইএএছ বিষয়াক অংশকালীন অধ্যক্ষ নিয়োগ কৰে"
+      "as": "2026 চনৰ মে' মাহত ফেডাৰেল বেংকে কোন প্ৰাক্তন আইএএছ বিষয়াক অংশকালীন অধ্যক্ষ নিয়োগ কৰে"
     },
     "options": [
       {
@@ -3167,7 +3167,7 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Rohit Rajpal was named India's Chef de Mission for the 2026 Commonwealth Games in which city",
-      "as": "ৰোহিত ৰাজপালক কোন চহৰত অনুষ্ঠিত ২০২৬ কমনৱেলথ গেমছৰ বাবে ভাৰতৰ চেফ দ্য মিছন হিচাপে নিযুক্তি দিয়া হয়"
+      "as": "ৰোহিত ৰাজপালক কোন চহৰত অনুষ্ঠিত 2026 কমনৱেলথ গেমছৰ বাবে ভাৰতৰ চেফ দ্য মিছন হিচাপে নিযুক্তি দিয়া হয়"
     },
     "options": [
       {
@@ -3190,7 +3190,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "Rohit Rajpal was named Chef de Mission for the 23rd Commonwealth Games in Glasgow.",
-      "as": "ৰোহিত ৰাজপালক গ্লাছগোত অনুষ্ঠিত ২৩ সংখ্যক কমনৱেলথ গেমছৰ চেফ দ্য মিছন নিযুক্তি দিয়া হয়।"
+      "as": "ৰোহিত ৰাজপালক গ্লাছগোত অনুষ্ঠিত 23 সংখ্যক কমনৱেলথ গেমছৰ চেফ দ্য মিছন নিযুক্তি দিয়া হয়।"
     }
   },
   {
@@ -3198,30 +3198,30 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "Former Uttarakhand Chief Minister Major General B. C. Khanduri passed away in May 2026 at the age of",
-      "as": "উত্তৰাখণ্ডৰ প্ৰাক্তন মুখ্যমন্ত্ৰী মেজৰ জেনেৰেল বি. চি. খাণ্ডুৰীয়ে ২০২৬ চনৰ মে'ত কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
+      "as": "উত্তৰাখণ্ডৰ প্ৰাক্তন মুখ্যমন্ত্ৰী মেজৰ জেনেৰেল বি. চি. খাণ্ডুৰীয়ে 2026 চনৰ মে'ত কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
     },
     "options": [
       {
         "en": "87",
-        "as": "৮৭"
+        "as": "87"
       },
       {
         "en": "91",
-        "as": "৯১"
+        "as": "91"
       },
       {
         "en": "84",
-        "as": "৮৪"
+        "as": "84"
       },
       {
         "en": "96",
-        "as": "৯৬"
+        "as": "96"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "B. C. Khanduri died in Dehradun on 19 May 2026 at the age of 91.",
-      "as": "বি. চি. খাণ্ডুৰী ২০২৬ চনৰ ১৯ মে'ত দেৰাদুনত ৯১ বছৰ বয়সত মৃত্যুবৰণ কৰে।"
+      "as": "বি. চি. খাণ্ডুৰী 2026 চনৰ 19 মে'ত দেৰাদুনত 91 বছৰ বয়সত মৃত্যুবৰণ কৰে।"
     }
   },
   {
@@ -3234,25 +3234,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "May 2025",
-        "as": "মে' ২০২৫"
+        "as": "মে' 2025"
       },
       {
         "en": "April 2026",
-        "as": "এপ্ৰিল ২০২৬"
+        "as": "এপ্ৰিল 2026"
       },
       {
         "en": "May 2026",
-        "as": "মে' ২০২৬"
+        "as": "মে' 2026"
       },
       {
         "en": "June 2026",
-        "as": "জুন ২০২৬"
+        "as": "জুন 2026"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Himanta Biswa Sarma took oath as Assam CM for a second term in May 2026.",
-      "as": "হিমন্ত বিশ্ব শৰ্মাই ২০২৬ চনৰ মে' মাহত দ্বিতীয়বাৰৰ বাবে অসমৰ মুখ্যমন্ত্ৰী হিচাপে শপত গ্ৰহণ কৰে।"
+      "as": "হিমন্ত বিশ্ব শৰ্মাই 2026 চনৰ মে' মাহত দ্বিতীয়বাৰৰ বাবে অসমৰ মুখ্যমন্ত্ৰী হিচাপে শপত গ্ৰহণ কৰে।"
     }
   },
   {
@@ -3260,30 +3260,30 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "CNN founder Ted Turner passed away in May 2026 at the age of",
-      "as": "চিএনএনৰ প্ৰতিষ্ঠাপক টেড টাৰ্নাৰে ২০২৬ চনৰ মে'ত কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
+      "as": "চিএনএনৰ প্ৰতিষ্ঠাপক টেড টাৰ্নাৰে 2026 চনৰ মে'ত কিমান বছৰ বয়সত মৃত্যুবৰণ কৰে"
     },
     "options": [
       {
         "en": "84",
-        "as": "৮৪"
+        "as": "84"
       },
       {
         "en": "91",
-        "as": "৯১"
+        "as": "91"
       },
       {
         "en": "93",
-        "as": "৯৩"
+        "as": "93"
       },
       {
         "en": "87",
-        "as": "৮৭"
+        "as": "87"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Ted Turner died in Atlanta on 6 May 2026 at the age of 87.",
-      "as": "টেড টাৰ্নাৰ ২০২৬ চনৰ ৬ মে'ত আটলান্টাত ৮৭ বছৰ বয়সত মৃত্যুবৰণ কৰে।"
+      "as": "টেড টাৰ্নাৰ 2026 চনৰ 6 মে'ত আটলান্টাত 87 বছৰ বয়সত মৃত্যুবৰণ কৰে।"
     }
   },
   {
@@ -3291,30 +3291,30 @@ module.exports = { questions: [
     "leaf": "appointments-obituaries",
     "q": {
       "en": "The Bihar Cabinet approved a World Bank loan of how much for urban development in May 2026",
-      "as": "বিহাৰ মন্ত্ৰীসভাই ২০২৬ চনৰ মে' মাহত চহৰ উন্নয়নৰ বাবে বিশ্ব বেংকৰ পৰা কিমান ঋণ অনুমোদন কৰে"
+      "as": "বিহাৰ মন্ত্ৰীসভাই 2026 চনৰ মে' মাহত চহৰ উন্নয়নৰ বাবে বিশ্ব বেংকৰ পৰা কিমান ঋণ অনুমোদন কৰে"
     },
     "options": [
       {
         "en": "USD 500 million",
-        "as": "৫০০ মিলিয়ন আমেৰিকান ডলাৰ"
+        "as": "500 মিলিয়ন আমেৰিকান ডলাৰ"
       },
       {
         "en": "USD 300 million",
-        "as": "৩০০ মিলিয়ন আমেৰিকান ডলাৰ"
+        "as": "300 মিলিয়ন আমেৰিকান ডলাৰ"
       },
       {
         "en": "USD 750 million",
-        "as": "৭৫০ মিলিয়ন আমেৰিকান ডলাৰ"
+        "as": "750 মিলিয়ন আমেৰিকান ডলাৰ"
       },
       {
         "en": "USD 1 billion",
-        "as": "১ বিলিয়ন আমেৰিকান ডলাৰ"
+        "as": "1 বিলিয়ন আমেৰিকান ডলাৰ"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Bihar approved a USD 500 million (Rs 4,750 crore) World Bank loan.",
-      "as": "বিহাৰে ৫০০ মিলিয়ন আমেৰিকান ডলাৰ (৪,৭৫০ কোটি টকা) বিশ্ব বেংক ঋণ অনুমোদন কৰে।"
+      "as": "বিহাৰে 500 মিলিয়ন আমেৰিকান ডলাৰ (4,750 কোটি টকা) বিশ্ব বেংক ঋণ অনুমোদন কৰে।"
     }
   },
   {
@@ -3322,7 +3322,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "Prime Minister Narendra Modi visited which two states on 28 November 2025",
-      "as": "প্ৰধানমন্ত্ৰী নৰেন্দ্ৰ মোদীয়ে ২০২৫ চনৰ ২৮ নৱেম্বৰত কোন দুখন ৰাজ্য ভ্ৰমণ কৰে"
+      "as": "প্ৰধানমন্ত্ৰী নৰেন্দ্ৰ মোদীয়ে 2025 চনৰ 28 নৱেম্বৰত কোন দুখন ৰাজ্য ভ্ৰমণ কৰে"
     },
     "options": [
       {
@@ -3345,7 +3345,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "PM Modi visited Karnataka and Goa on 28 November 2025 for religious, cultural and heritage engagements.",
-      "as": "প্ৰধানমন্ত্ৰী মোদীয়ে ২০২৫ চনৰ ২৮ নৱেম্বৰত ধৰ্মীয়, সাংস্কৃতিক আৰু ঐতিহ্যবাহী কাৰ্যসূচীত কৰ্ণাটক আৰু গোৱা ভ্ৰমণ কৰে।"
+      "as": "প্ৰধানমন্ত্ৰী মোদীয়ে 2025 চনৰ 28 নৱেম্বৰত ধৰ্মীয়, সাংস্কৃতিক আৰু ঐতিহ্যবাহী কাৰ্যসূচীত কৰ্ণাটক আৰু গোৱা ভ্ৰমণ কৰে।"
     }
   },
   {
@@ -3353,30 +3353,30 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "India signed a deal worth Rs 7,995 crore with the USA in November 2025 for support to which naval helicopters",
-      "as": "২০২৫ চনৰ নৱেম্বৰত ভাৰতে কোন নৌসেনাৰ হেলিকপ্টাৰৰ সহায়ৰ বাবে আমেৰিকাৰ সৈতে ৭,৯৯৫ কোটি টকাৰ চুক্তি কৰে"
+      "as": "2025 চনৰ নৱেম্বৰত ভাৰতে কোন নৌসেনাৰ হেলিকপ্টাৰৰ সহায়ৰ বাবে আমেৰিকাৰ সৈতে 7,995 কোটি টকাৰ চুক্তি কৰে"
     },
     "options": [
       {
         "en": "AH-64 Apache",
-        "as": "এএইচ-৬৪ অপাচি"
+        "as": "এএইচ-64 অপাচি"
       },
       {
         "en": "MH-60R Seahawk",
-        "as": "এমএইচ-৬০আৰ ছীহক"
+        "as": "এমএইচ-60আৰ ছীহক"
       },
       {
         "en": "CH-47 Chinook",
-        "as": "চিএইচ-৪৭ চিনুক"
+        "as": "চিএইচ-47 চিনুক"
       },
       {
         "en": "UH-60 Black Hawk",
-        "as": "ইউএইচ-৬০ ব্লেক হক"
+        "as": "ইউএইচ-60 ব্লেক হক"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The five-year follow-on support deal covers the Indian Navy's fleet of 24 MH-60R Seahawk helicopters.",
-      "as": "পাঁচ বছৰীয়া অনুসৰণ সহায় চুক্তিয়ে ভাৰতীয় নৌসেনাৰ ২৪খন এমএইচ-৬০আৰ ছীহক হেলিকপ্টাৰ সামৰি লয়।"
+      "as": "পাঁচ বছৰীয়া অনুসৰণ সহায় চুক্তিয়ে ভাৰতীয় নৌসেনাৰ 24খন এমএইচ-60আৰ ছীহক হেলিকপ্টাৰ সামৰি লয়।"
     }
   },
   {
@@ -3384,7 +3384,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "According to UN World Urbanization Prospects 2025, which city is the most populous in the world",
-      "as": "ৰাষ্ট্ৰসংঘৰ বিশ্ব নগৰায়ন পূৰ্বানুমান ২০২৫ অনুসৰি বিশ্বৰ সৰ্বাধিক জনবহুল চহৰ কোনটো"
+      "as": "ৰাষ্ট্ৰসংঘৰ বিশ্ব নগৰায়ন পূৰ্বানুমান 2025 অনুসৰি বিশ্বৰ সৰ্বাধিক জনবহুল চহৰ কোনটো"
     },
     "options": [
       {
@@ -3415,7 +3415,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "Arunachal Pradesh's traditional blade 'Dao' and which cheese received GI tags in November 2025",
-      "as": "২০২৫ চনৰ নৱেম্বৰত অৰুণাচল প্ৰদেশৰ পৰম্পৰাগত 'দাও' আৰু কোন পনীৰে জিআই টেগ লাভ কৰে"
+      "as": "2025 চনৰ নৱেম্বৰত অৰুণাচল প্ৰদেশৰ পৰম্পৰাগত 'দাও' আৰু কোন পনীৰে জিআই টেগ লাভ কৰে"
     },
     "options": [
       {
@@ -3446,7 +3446,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "The 2025 G20 Leaders' Summit was held in which country",
-      "as": "২০২৫ চনৰ জি২০ নেতা শীৰ্ষ সন্মিলন কোন দেশত অনুষ্ঠিত হয়"
+      "as": "2025 চনৰ জি20 নেতা শীৰ্ষ সন্মিলন কোন দেশত অনুষ্ঠিত হয়"
     },
     "options": [
       {
@@ -3469,7 +3469,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "PM Modi attended the 20th G20 Leaders' Summit in South Africa from 21 to 23 November 2025.",
-      "as": "প্ৰধানমন্ত্ৰী মোদীয়ে ২০২৫ চনৰ ২১ৰ পৰা ২৩ নৱেম্বৰলৈ দক্ষিণ আফ্ৰিকাত ২০ সংখ্যক জি২০ নেতা শীৰ্ষ সন্মিলনত অংশগ্ৰহণ কৰে।"
+      "as": "প্ৰধানমন্ত্ৰী মোদীয়ে 2025 চনৰ 21ৰ পৰা 23 নৱেম্বৰলৈ দক্ষিণ আফ্ৰিকাত 20 সংখ্যক জি20 নেতা শীৰ্ষ সন্মিলনত অংশগ্ৰহণ কৰে।"
     }
   },
   {
@@ -3477,7 +3477,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "RBI announced the interlinking of UPI with which European instant payment system in November 2025",
-      "as": "২০২৫ চনৰ নৱেম্বৰত আৰবিআইয়ে ইউপিআইক কোন ইউৰোপীয় তৎক্ষণাৎ পেমেণ্ট প্ৰণালীৰ সৈতে সংযোগ কৰাৰ ঘোষণা কৰে"
+      "as": "2025 চনৰ নৱেম্বৰত আৰবিআইয়ে ইউপিআইক কোন ইউৰোপীয় তৎক্ষণাৎ পেমেণ্ট প্ৰণালীৰ সৈতে সংযোগ কৰাৰ ঘোষণা কৰে"
     },
     "options": [
       {
@@ -3494,7 +3494,7 @@ module.exports = { questions: [
       },
       {
         "en": "Target2",
-        "as": "টাৰ্গেট২"
+        "as": "টাৰ্গেট2"
       }
     ],
     "correct": 1,
@@ -3508,7 +3508,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "The ISSF World Championship Rifle/Pistol 2025 was held in which city",
-      "as": "আইএছএছএফ বিশ্ব চেম্পিয়নশ্বিপ ৰাইফল/পিষ্টল ২০২৫ কোন চহৰত অনুষ্ঠিত হয়"
+      "as": "আইএছএছএফ বিশ্ব চেম্পিয়নশ্বিপ ৰাইফল/পিষ্টল 2025 কোন চহৰত অনুষ্ঠিত হয়"
     },
     "options": [
       {
@@ -3531,7 +3531,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "The championship was held in Cairo, Egypt, from 6 to 18 November 2025.",
-      "as": "চেম্পিয়নশ্বিপখন ২০২৫ চনৰ ৬ৰ পৰা ১৮ নৱেম্বৰলৈ ইজিপ্তৰ কাইৰ'ত অনুষ্ঠিত হয়।"
+      "as": "চেম্পিয়নশ্বিপখন 2025 চনৰ 6ৰ পৰা 18 নৱেম্বৰলৈ ইজিপ্তৰ কাইৰ'ত অনুষ্ঠিত হয়।"
     }
   },
   {
@@ -3539,7 +3539,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "Max Verstappen won which Formula One Grand Prix in November 2025",
-      "as": "মেক্স ভাৰষ্টাপেনে ২০২৫ চনৰ নৱেম্বৰত কোন ফৰ্মুলা ৱান গ্ৰেণ্ড প্ৰিক্স জিকিছিল"
+      "as": "মেক্স ভাৰষ্টাপেনে 2025 চনৰ নৱেম্বৰত কোন ফৰ্মুলা ৱান গ্ৰেণ্ড প্ৰিক্স জিকিছিল"
     },
     "options": [
       {
@@ -3562,7 +3562,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "Verstappen won the Las Vegas Grand Prix 2025 for Red Bull Racing.",
-      "as": "ভাৰষ্টাপেনে ৰেড বুল ৰেচিঙৰ বাবে লাছ ভেগাছ গ্ৰেণ্ড প্ৰিক্স ২০২৫ জিকিছিল।"
+      "as": "ভাৰষ্টাপেনে ৰেড বুল ৰেচিঙৰ বাবে লাছ ভেগাছ গ্ৰেণ্ড প্ৰিক্স 2025 জিকিছিল।"
     }
   },
   {
@@ -3570,30 +3570,30 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "India's merchandise and services exports stood at what value during April-October 2025",
-      "as": "২০২৫ চনৰ এপ্ৰিল-অক্টোবৰত ভাৰতৰ সামগ্ৰী আৰু সেৱা ৰপ্তানি কিমান মূল্যত আছিল"
+      "as": "2025 চনৰ এপ্ৰিল-অক্টোবৰত ভাৰতৰ সামগ্ৰী আৰু সেৱা ৰপ্তানি কিমান মূল্যত আছিল"
     },
     "options": [
       {
         "en": "USD 391.8 billion",
-        "as": "৩৯১.৮ বিলিয়ন"
+        "as": "391.8 বিলিয়ন"
       },
       {
         "en": "USD 491.8 billion",
-        "as": "৪৯১.৮ বিলিয়ন আমেৰিকান ডলাৰ"
+        "as": "491.8 বিলিয়ন আমেৰিকান ডলাৰ"
       },
       {
         "en": "USD 591.8 billion",
-        "as": "৫৯১.৮ বিলিয়ন"
+        "as": "591.8 বিলিয়ন"
       },
       {
         "en": "USD 291.8 billion",
-        "as": "২৯১.৮ বিলিয়ন"
+        "as": "291.8 বিলিয়ন"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Combined exports reached an estimated USD 491.8 billion, up 4.84 per cent.",
-      "as": "সংযুক্ত ৰপ্তানি ৪.৮৪ শতাংশ বৃদ্ধিৰে আনুমানিক ৪৯১.৮ বিলিয়ন আমেৰিকান ডলাৰত উপনীত হয়।"
+      "as": "সংযুক্ত ৰপ্তানি 4.84 শতাংশ বৃদ্ধিৰে আনুমানিক 491.8 বিলিয়ন আমেৰিকান ডলাৰত উপনীত হয়।"
     }
   },
   {
@@ -3601,7 +3601,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "Gujarat's Ambaji White Marble received which tag in November 2025",
-      "as": "২০২৫ চনৰ নৱেম্বৰত গুজৰাটৰ অম্বাজী বগা মাৰ্বলে কোন টেগ লাভ কৰে"
+      "as": "2025 চনৰ নৱেম্বৰত গুজৰাটৰ অম্বাজী বগা মাৰ্বলে কোন টেগ লাভ কৰে"
     },
     "options": [
       {
@@ -3632,7 +3632,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "The 8th edition of India-UK Army Exercise Ajeya Warrior 2025 began in which state",
-      "as": "অষ্টম সংস্কৰণৰ ভাৰত-ব্ৰিটেইন সেনা অভ্যাস অজেয় যোদ্ধা ২০২৫ কোন ৰাজ্যত আৰম্ভ হয়"
+      "as": "অষ্টম সংস্কৰণৰ ভাৰত-ব্ৰিটেইন সেনা অভ্যাস অজেয় যোদ্ধা 2025 কোন ৰাজ্যত আৰম্ভ হয়"
     },
     "options": [
       {
@@ -3655,7 +3655,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "Ajeya Warrior 2025 began at the Mahajan Field Firing Ranges in Bikaner, Rajasthan.",
-      "as": "অজেয় যোদ্ধা ২০২৫ ৰাজস্থানৰ বীকানেৰ মহাজন ফিল্ড ফায়াৰিং ৰেঞ্জত আৰম্ভ হয়।"
+      "as": "অজেয় যোদ্ধা 2025 ৰাজস্থানৰ বীকানেৰ মহাজন ফিল্ড ফায়াৰিং ৰেঞ্জত আৰম্ভ হয়।"
     }
   },
   {
@@ -3668,25 +3668,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "17 November",
-        "as": "১৭ নৱেম্বৰ"
+        "as": "17 নৱেম্বৰ"
       },
       {
         "en": "17 October",
-        "as": "১৭ অক্টোবৰ"
+        "as": "17 অক্টোবৰ"
       },
       {
         "en": "17 December",
-        "as": "১৭ ডিচেম্বৰ"
+        "as": "17 ডিচেম্বৰ"
       },
       {
         "en": "17 September",
-        "as": "১৭ ছেপ্তেম্বৰ"
+        "as": "17 ছেপ্তেম্বৰ"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "National Epilepsy Day is observed on 17 November.",
-      "as": "ৰাষ্ট্ৰীয় এপিলেপ্সি দিৱস ১৭ নৱেম্বৰত পালন কৰা হয়।"
+      "as": "ৰাষ্ট্ৰীয় এপিলেপ্সি দিৱস 17 নৱেম্বৰত পালন কৰা হয়।"
     }
   },
   {
@@ -3694,30 +3694,30 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "India's unemployment rate declined to what level in Q2 FY26 according to NSO",
-      "as": "এনএছঅ' অনুসৰি ২০২৫-২৬ৰ দ্বিতীয় ত্ৰৈমাসিকত ভাৰতৰ বেকাৰত্বৰ হাৰ কিমানলৈ হ্ৰাস পায়"
+      "as": "এনএছঅ' অনুসৰি 2025-26ৰ দ্বিতীয় ত্ৰৈমাসিকত ভাৰতৰ বেকাৰত্বৰ হাৰ কিমানলৈ হ্ৰাস পায়"
     },
     "options": [
       {
         "en": "5.2 per cent",
-        "as": "৫.২ শতাংশ"
+        "as": "5.2 শতাংশ"
       },
       {
         "en": "6.2 per cent",
-        "as": "৬.২ শতাংশ"
+        "as": "6.2 শতাংশ"
       },
       {
         "en": "4.2 per cent",
-        "as": "৪.২ শতাংশ"
+        "as": "4.2 শতাংশ"
       },
       {
         "en": "7.2 per cent",
-        "as": "৭.২ শতাংশ"
+        "as": "7.2 শতাংশ"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The Periodic Labour Force Survey showed unemployment at 5.2 per cent in Q2FY26.",
-      "as": "আৱৰ্তক শ্ৰমশক্তি সমীক্ষাই ২০২৫-২৬ৰ দ্বিতীয় ত্ৰৈমাসিকত বেকাৰত্ব ৫.২ শতাংশ দেখুৱায়।"
+      "as": "আৱৰ্তক শ্ৰমশক্তি সমীক্ষাই 2025-26ৰ দ্বিতীয় ত্ৰৈমাসিকত বেকাৰত্ব 5.2 শতাংশ দেখুৱায়।"
     }
   },
   {
@@ -3748,7 +3748,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "The Guwahati Gateway Terminal and Jetty on the Brahmaputra was inaugurated in November 2025.",
-      "as": "ব্ৰহ্মপুত্ৰৰ পাৰত গুৱাহাটী গেটৱে টাৰ্মিনেল আৰু জেটি ২০২৫ চনৰ নৱেম্বৰত উদ্বোধন কৰা হয়।"
+      "as": "ব্ৰহ্মপুত্ৰৰ পাৰত গুৱাহাটী গেটৱে টাৰ্মিনেল আৰু জেটি 2025 চনৰ নৱেম্বৰত উদ্বোধন কৰা হয়।"
     }
   },
   {
@@ -3779,7 +3779,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "The MWh-scale VRFB was inaugurated at NTPC NETRA in November 2025.",
-      "as": "মেগাৱাট-ঘণ্টা স্কেলৰ ভিআৰএফবি ২০২৫ চনৰ নৱেম্বৰত এনটিপিচি নেত্ৰাত উদ্বোধন কৰা হয়।"
+      "as": "মেগাৱাট-ঘণ্টা স্কেলৰ ভিআৰএফবি 2025 চনৰ নৱেম্বৰত এনটিপিচি নেত্ৰাত উদ্বোধন কৰা হয়।"
     }
   },
   {
@@ -3787,7 +3787,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "President Droupadi Murmu visited which African country from 8 to 11 November 2025",
-      "as": "ৰাষ্ট্ৰপতি দ্ৰৌপদী মুৰ্মুৱে ২০২৫ চনৰ ৮ৰ পৰা ১১ নৱেম্বৰলৈ কোন আফ্ৰিকান দেশ ভ্ৰমণ কৰে"
+      "as": "ৰাষ্ট্ৰপতি দ্ৰৌপদী মুৰ্মুৱে 2025 চনৰ 8ৰ পৰা 11 নৱেম্বৰলৈ কোন আফ্ৰিকান দেশ ভ্ৰমণ কৰে"
     },
     "options": [
       {
@@ -3818,7 +3818,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "The 6th edition of India-Vietnam military exercise VINBAX 2025 began in which city",
-      "as": "ভাৰত-ভিয়েটনাম সামৰিক অভ্যাস ভিনবাক্স ২০২৫ৰ ষষ্ঠ সংস্কৰণ কোন চহৰত আৰম্ভ হয়"
+      "as": "ভাৰত-ভিয়েটনাম সামৰিক অভ্যাস ভিনবাক্স 2025ৰ ষষ্ঠ সংস্কৰণ কোন চহৰত আৰম্ভ হয়"
     },
     "options": [
       {
@@ -3841,7 +3841,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "VINBAX 2025 began at the National Military Training Centre 4 in Hanoi.",
-      "as": "ভিনবাক্স ২০২৫ হান'ইৰ ৰাষ্ট্ৰীয় সামৰিক প্ৰশিক্ষণ কেন্দ্ৰ ৪ত আৰম্ভ হয়।"
+      "as": "ভিনবাক্স 2025 হান'ইৰ ৰাষ্ট্ৰীয় সামৰিক প্ৰশিক্ষণ কেন্দ্ৰ 4ত আৰম্ভ হয়।"
     }
   },
   {
@@ -3849,7 +3849,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "Kovalam beach in Tamil Nadu retained the Blue Flag certification for which consecutive year in 2025",
-      "as": "তামিলনাডুৰ কোৱালাম সাগৰ তীৰ্থে ২০২৫ চনত কিমান বছৰ ধাৰাবাহিকভাৱে ব্লু ফ্লেগ প্ৰমাণপত্ৰ ধৰি ৰাখে"
+      "as": "তামিলনাডুৰ কোৱালাম সাগৰ তীৰ্থে 2025 চনত কিমান বছৰ ধাৰাবাহিকভাৱে ব্লু ফ্লেগ প্ৰমাণপত্ৰ ধৰি ৰাখে"
     },
     "options": [
       {
@@ -3911,7 +3911,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "National Education Day is observed in India on 11 November to commemorate the birth anniversary of",
-      "as": "১১ নৱেম্বৰত ভাৰতত ৰাষ্ট্ৰীয় শিক্ষা দিৱস কাৰ জন্মজয়ন্তী স্মৰণ কৰিবলৈ পালন কৰা হয়"
+      "as": "11 নৱেম্বৰত ভাৰতত ৰাষ্ট্ৰীয় শিক্ষা দিৱস কাৰ জন্মজয়ন্তী স্মৰণ কৰিবলৈ পালন কৰা হয়"
     },
     "options": [
       {
@@ -3973,7 +3973,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "The 17th India-Israel Joint Working Group meeting on which subject was held in Tel Aviv",
-      "as": "১৭ সংখ্যক ভাৰত-ইজৰাইল যুটীয়া কৰ্মগোটৰ সভা কোন বিষয়ত তেল আভিভত অনুষ্ঠিত হয়"
+      "as": "17 সংখ্যক ভাৰত-ইজৰাইল যুটীয়া কৰ্মগোটৰ সভা কোন বিষয়ত তেল আভিভত অনুষ্ঠিত হয়"
     },
     "options": [
       {
@@ -3996,7 +3996,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "The 17th India-Israel JWG meeting on Defence Cooperation was held in Tel Aviv.",
-      "as": "প্ৰতিৰক্ষা সহযোগিতাৰ ১৭ সংখ্যক ভাৰত-ইজৰাইল জেডব্লিউজি সভা তেল আভিভত অনুষ্ঠিত হয়।"
+      "as": "প্ৰতিৰক্ষা সহযোগিতাৰ 17 সংখ্যক ভাৰত-ইজৰাইল জেডব্লিউজি সভা তেল আভিভত অনুষ্ঠিত হয়।"
     }
   },
   {
@@ -4004,7 +4004,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "Which city was ranked the dirtiest in India in Swachh Survekshan 2024-25",
-      "as": "স্বচ্ছ সুৰ্বেক্ষণ ২০২৪-২৫ত ভাৰতৰ আটাইতকৈ অশুচি চহৰ কোনটো বুলি স্থান পায়"
+      "as": "স্বচ্ছ সুৰ্বেক্ষণ 2024-25ত ভাৰতৰ আটাইতকৈ অশুচি চহৰ কোনটো বুলি স্থান পায়"
     },
     "options": [
       {
@@ -4027,7 +4027,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "Madurai in Tamil Nadu was ranked the dirtiest city in Swachh Survekshan 2025.",
-      "as": "তামিলনাডুৰ মাদুৰাই স্বচ্ছ সুৰ্বেক্ষণ ২০২৫ত আটাইতকৈ অশুচি চহৰ হিচাপে স্থান পায়।"
+      "as": "তামিলনাডুৰ মাদুৰাই স্বচ্ছ সুৰ্বেক্ষণ 2025ত আটাইতকৈ অশুচি চহৰ হিচাপে স্থান পায়।"
     }
   },
   {
@@ -4040,25 +4040,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "5 November",
-        "as": "৫ নৱেম্বৰ"
+        "as": "5 নৱেম্বৰ"
       },
       {
         "en": "5 December",
-        "as": "৫ ডিচেম্বৰ"
+        "as": "5 ডিচেম্বৰ"
       },
       {
         "en": "5 October",
-        "as": "৫ অক্টোবৰ"
+        "as": "5 অক্টোবৰ"
       },
       {
         "en": "5 January",
-        "as": "৫ জানুৱাৰী"
+        "as": "5 জানুৱাৰী"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "World Tsunami Awareness Day is observed on 5 November.",
-      "as": "বিশ্ব ছুনামি সজাগতা দিৱস ৫ নৱেম্বৰত পালন কৰা হয়।"
+      "as": "বিশ্ব ছুনামি সজাগতা দিৱস 5 নৱেম্বৰত পালন কৰা হয়।"
     }
   },
   {
@@ -4066,30 +4066,30 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "India's total installed power capacity surpassed what milestone in 2025",
-      "as": "২০২৫ চনত ভাৰতৰ মুঠ স্থাপিত বিদ্যুৎ ক্ষমতা কোন মাইলৰ খুঁটিত উপনীত হয়"
+      "as": "2025 চনত ভাৰতৰ মুঠ স্থাপিত বিদ্যুৎ ক্ষমতা কোন মাইলৰ খুঁটিত উপনীত হয়"
     },
     "options": [
       {
         "en": "500 GW",
-        "as": "৫০০ গিগাৱাট"
+        "as": "500 গিগাৱাট"
       },
       {
         "en": "400 GW",
-        "as": "৪০০ গিগাৱাট"
+        "as": "400 গিগাৱাট"
       },
       {
         "en": "600 GW",
-        "as": "৬০০ গিগাৱাট"
+        "as": "600 গিগাৱাট"
       },
       {
         "en": "300 GW",
-        "as": "৩০০ গিগাৱাট"
+        "as": "300 গিগাৱাট"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "India's installed capacity reached 500.89 GW as of September 2025.",
-      "as": "২০২৫ চনৰ ছেপ্তেম্বৰলৈ ভাৰতৰ স্থাপিত ক্ষমতা ৫০০.৮৯ গিগাৱাটত উপনীত হয়।"
+      "as": "2025 চনৰ ছেপ্তেম্বৰলৈ ভাৰতৰ স্থাপিত ক্ষমতা 500.89 গিগাৱাটত উপনীত হয়।"
     }
   },
   {
@@ -4097,16 +4097,16 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "Dictionary.com chose which term as its Word of the Year 2025",
-      "as": "ডিক্সনাৰী.কমে ২০২৫ চনৰ শব্দ হিচাপে কোন শব্দ বাছনি কৰে"
+      "as": "ডিক্সনাৰী.কমে 2025 চনৰ শব্দ হিচাপে কোন শব্দ বাছনি কৰে"
     },
     "options": [
       {
         "en": "6-7",
-        "as": "৬-৭"
+        "as": "6-7"
       },
       {
         "en": "67",
-        "as": "৬৭"
+        "as": "67"
       },
       {
         "en": "Slop",
@@ -4120,7 +4120,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "Dictionary.com named '67' as its 2025 Word of the Year.",
-      "as": "ডিক্সনাৰী.কমে '৬৭'ক ২০২৫ চনৰ শব্দ হিচাপে নিৰ্বাচিত কৰে।"
+      "as": "ডিক্সনাৰী.কমে '67'ক 2025 চনৰ শব্দ হিচাপে নিৰ্বাচিত কৰে।"
     }
   },
   {
@@ -4128,30 +4128,30 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "Ilamparthi A. R. of Tamil Nadu became India's which numbered chess Grandmaster in October 2025",
-      "as": "তামিলনাডুৰ ইলমপাৰ্থি এ. আৰ. ২০২৫ চনৰ অক্টোবৰত ভাৰতৰ কিমান সংখ্যক দবা গ্ৰেণ্ডমাষ্টাৰ হয়"
+      "as": "তামিলনাডুৰ ইলমপাৰ্থি এ. আৰ. 2025 চনৰ অক্টোবৰত ভাৰতৰ কিমান সংখ্যক দবা গ্ৰেণ্ডমাষ্টাৰ হয়"
     },
     "options": [
       {
         "en": "80th",
-        "as": "৮০ সংখ্যক"
+        "as": "80 সংখ্যক"
       },
       {
         "en": "85th",
-        "as": "৮৫ সংখ্যক"
+        "as": "85 সংখ্যক"
       },
       {
         "en": "90th",
-        "as": "৯০ সংখ্যক"
+        "as": "90 সংখ্যক"
       },
       {
         "en": "95th",
-        "as": "৯৫ সংখ্যক"
+        "as": "95 সংখ্যক"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The 16-year-old became India's 90th chess Grandmaster.",
-      "as": "১৬ বছৰীয়া ইলমপাৰ্থি ভাৰতৰ ৯০ সংখ্যক দবা গ্ৰেণ্ডমাষ্টাৰ হয়।"
+      "as": "16 বছৰীয়া ইলমপাৰ্থি ভাৰতৰ 90 সংখ্যক দবা গ্ৰেণ্ডমাষ্টাৰ হয়।"
     }
   },
   {
@@ -4164,25 +4164,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "31 November",
-        "as": "৩১ নৱেম্বৰ"
+        "as": "31 নৱেম্বৰ"
       },
       {
         "en": "31 December",
-        "as": "৩১ ডিচেম্বৰ"
+        "as": "31 ডিচেম্বৰ"
       },
       {
         "en": "31 September",
-        "as": "৩১ ছেপ্তেম্বৰ"
+        "as": "31 ছেপ্তেম্বৰ"
       },
       {
         "en": "31 October",
-        "as": "৩১ অক্টোবৰ"
+        "as": "31 অক্টোবৰ"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "World Cities Day is observed on 31 October.",
-      "as": "বিশ্ব চহৰ দিৱস ৩১ অক্টোবৰত পালন কৰা হয়।"
+      "as": "বিশ্ব চহৰ দিৱস 31 অক্টোবৰত পালন কৰা হয়।"
     }
   },
   {
@@ -4221,30 +4221,30 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "From 1 January 2026, India announced zero-duty on what percentage of Australian tariff lines",
-      "as": "২০২৬ চনৰ ১ জানুৱাৰীৰ পৰা ভাৰতে অষ্ট্ৰেলিয়াৰ কিমান শতাংশ টেৰিফ লাইনত শূন্য শুল্ক ঘোষণা কৰে"
+      "as": "2026 চনৰ 1 জানুৱাৰীৰ পৰা ভাৰতে অষ্ট্ৰেলিয়াৰ কিমান শতাংশ টেৰিফ লাইনত শূন্য শুল্ক ঘোষণা কৰে"
     },
     "options": [
       {
         "en": "50 per cent",
-        "as": "৫০ শতাংশ"
+        "as": "50 শতাংশ"
       },
       {
         "en": "100 per cent",
-        "as": "১০০ শতাংশ"
+        "as": "100 শতাংশ"
       },
       {
         "en": "75 per cent",
-        "as": "৭৫ শতাংশ"
+        "as": "75 শতাংশ"
       },
       {
         "en": "25 per cent",
-        "as": "২৫ শতাংশ"
+        "as": "25 শতাংশ"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Piyush Goyal announced zero-duty on 100% Australian tariff lines for Indian exports.",
-      "as": "পীয়ুষ গোয়েলে ভাৰতীয় ৰপ্তানিৰ বাবে অষ্ট্ৰেলিয়াৰ ১০০ শতাংশ টেৰিফ লাইনত শূন্য শুল্ক ঘোষণা কৰে।"
+      "as": "পীয়ুষ গোয়েলে ভাৰতীয় ৰপ্তানিৰ বাবে অষ্ট্ৰেলিয়াৰ 100 শতাংশ টেৰিফ লাইনত শূন্য শুল্ক ঘোষণা কৰে।"
     }
   },
   {
@@ -4252,7 +4252,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "HAL's indigenous next-generation civil helicopter inaugurated in December 2025 is named",
-      "as": "২০২৫ চনৰ ডিচেম্বৰত উদ্বোধন কৰা এইচএএলৰ দেশীয় নতুন প্ৰজন্মৰ অসামৰিক হেলিকপ্টাৰৰ নাম"
+      "as": "2025 চনৰ ডিচেম্বৰত উদ্বোধন কৰা এইচএএলৰ দেশীয় নতুন প্ৰজন্মৰ অসামৰিক হেলিকপ্টাৰৰ নাম"
     },
     "options": [
       {
@@ -4283,30 +4283,30 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "The Government of India notified which new rules in December 2025 to boost investment in the oil and gas sector",
-      "as": "২০২৫ চনৰ ডিচেম্বৰত ভাৰত চৰকাৰে তেল আৰু গেছ খণ্ডত বিনিয়োগ বঢ়াবলৈ কোন নতুন নিয়ম অধিসূচিত কৰে"
+      "as": "2025 চনৰ ডিচেম্বৰত ভাৰত চৰকাৰে তেল আৰু গেছ খণ্ডত বিনিয়োগ বঢ়াবলৈ কোন নতুন নিয়ম অধিসূচিত কৰে"
     },
     "options": [
       {
         "en": "Oil and Gas Rules 2025",
-        "as": "তেল আৰু গেছ নিয়ম ২০২৫"
+        "as": "তেল আৰু গেছ নিয়ম 2025"
       },
       {
         "en": "Hydrocarbon Rules 2025",
-        "as": "হাইড্ৰ'কাৰ্বন নিয়ম ২০২৫"
+        "as": "হাইড্ৰ'কাৰ্বন নিয়ম 2025"
       },
       {
         "en": "Energy Investment Rules 2025",
-        "as": "শক্তি বিনিয়োগ নিয়ম ২০২৫"
+        "as": "শক্তি বিনিয়োগ নিয়ম 2025"
       },
       {
         "en": "Petroleum and Natural Gas Rules 2025",
-        "as": "পেট্ৰ'লিয়াম আৰু প্ৰাকৃতিক গেছ নিয়ম ২০২৫"
+        "as": "পেট্ৰ'লিয়াম আৰু প্ৰাকৃতিক গেছ নিয়ম 2025"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The new P&NG Rules 2025 simplify the regulatory framework to attract investment.",
-      "as": "নতুন পি এণ্ড এনজি নিয়ম ২০২৫এ বিনিয়োগ আকৰ্ষণ কৰিবলৈ নিয়ন্ত্ৰকআঁচনি সৰল কৰে।"
+      "as": "নতুন পি এণ্ড এনজি নিয়ম 2025এ বিনিয়োগ আকৰ্ষণ কৰিবলৈ নিয়ন্ত্ৰকআঁচনি সৰল কৰে।"
     }
   },
   {
@@ -4319,25 +4319,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "24 November",
-        "as": "২৪ নৱেম্বৰ"
+        "as": "24 নৱেম্বৰ"
       },
       {
         "en": "24 December",
-        "as": "২৪ ডিচেম্বৰ"
+        "as": "24 ডিচেম্বৰ"
       },
       {
         "en": "24 January",
-        "as": "২৪ জানুৱাৰী"
+        "as": "24 জানুৱাৰী"
       },
       {
         "en": "24 October",
-        "as": "২৪ অক্টোবৰ"
+        "as": "24 অক্টোবৰ"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "National Consumer Rights Day is observed on 24 December.",
-      "as": "ৰাষ্ট্ৰীয় উপভোক্তা অধিকাৰ দিৱস ২৪ ডিচেম্বৰত পালন কৰা হয়।"
+      "as": "ৰাষ্ট্ৰীয় উপভোক্তা অধিকাৰ দিৱস 24 ডিচেম্বৰত পালন কৰা হয়।"
     }
   },
   {
@@ -4350,25 +4350,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "8.5 million tonnes",
-        "as": "৮.৫ মিলিয়ন টন"
+        "as": "8.5 মিলিয়ন টন"
       },
       {
         "en": "15.2 million tonnes",
-        "as": "১৫.২ মিলিয়ন টন"
+        "as": "15.2 মিলিয়ন টন"
       },
       {
         "en": "12.7 million tonnes",
-        "as": "১২.৭ মিলিয়ন টন"
+        "as": "12.7 মিলিয়ন টন"
       },
       {
         "en": "10 million tonnes",
-        "as": "১০ মিলিয়ন টন"
+        "as": "10 মিলিয়ন টন"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "GAIL signed an MoU for a 12.7 MT gas-based urea project in Chhattisgarh.",
-      "as": "গেইলে ছত্তীশগড়ত ১২.৭ মিলিয়ন টন গেছ-ভিত্তিক ইউৰিয়া প্ৰকল্পৰ বাবে বুজাবুজি চুক্তি কৰে।"
+      "as": "গেইলে ছত্তীশগড়ত 12.7 মিলিয়ন টন গেছ-ভিত্তিক ইউৰিয়া প্ৰকল্পৰ বাবে বুজাবুজি চুক্তি কৰে।"
     }
   },
   {
@@ -4381,25 +4381,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1400 series",
-        "as": "১৪০০ শৃংখলা"
+        "as": "1400 শৃংখলা"
       },
       {
         "en": "1800 series",
-        "as": "১৮০০ শৃংখলা"
+        "as": "1800 শৃংখলা"
       },
       {
         "en": "1900 series",
-        "as": "১৯০০ শৃংখলা"
+        "as": "1900 শৃংখলা"
       },
       {
         "en": "1600 series",
-        "as": "১৬০০ শৃংখলা"
+        "as": "1600 শৃংখলা"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "TRAI directed insurers to adopt the 1600-series numbers for service calls.",
-      "as": "ট্ৰাইয়ে বীমাকাৰীসকলক সেৱা কলৰ বাবে ১৬০০ শৃংখলাৰ নম্বৰ গ্ৰহণ কৰিবলৈ নিৰ্দেশ দিয়ে।"
+      "as": "ট্ৰাইয়ে বীমাকাৰীসকলক সেৱা কলৰ বাবে 1600 শৃংখলাৰ নম্বৰ গ্ৰহণ কৰিবলৈ নিৰ্দেশ দিয়ে।"
     }
   },
   {
@@ -4438,7 +4438,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "India and Saudi Arabia signed which agreement in December 2025 to facilitate official travel",
-      "as": "২০২৫ চনৰ ডিচেম্বৰত ভাৰত আৰু চৌদি আৰৱে চৰকাৰী ভ্ৰমণ সহজ কৰিবলৈ কোন চুক্তিত স্বাক্ষৰ কৰে"
+      "as": "2025 চনৰ ডিচেম্বৰত ভাৰত আৰু চৌদি আৰৱে চৰকাৰী ভ্ৰমণ সহজ কৰিবলৈ কোন চুক্তিত স্বাক্ষৰ কৰে"
     },
     "options": [
       {
@@ -4469,7 +4469,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "Prime Minister Narendra Modi visited which country on 16-17 December 2025",
-      "as": "প্ৰধানমন্ত্ৰী নৰেন্দ্ৰ মোদীয়ে ২০২৫ চনৰ ১৬-১৭ ডিচেম্বৰত কোন দেশ ভ্ৰমণ কৰে"
+      "as": "প্ৰধানমন্ত্ৰী নৰেন্দ্ৰ মোদীয়ে 2025 চনৰ 16-17 ডিচেম্বৰত কোন দেশ ভ্ৰমণ কৰে"
     },
     "options": [
       {
@@ -4492,7 +4492,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "PM Modi visited Ethiopia on 16-17 December 2025 as part of a three-nation tour.",
-      "as": "প্ৰধানমন্ত্ৰী মোদীয়ে তিনিদেশীয় ভ্ৰমণৰ অংশ হিচাপে ২০২৫ চনৰ ১৬-১৭ ডিচেম্বৰত ইথিঅ'পিয়া ভ্ৰমণ কৰে।"
+      "as": "প্ৰধানমন্ত্ৰী মোদীয়ে তিনিদেশীয় ভ্ৰমণৰ অংশ হিচাপে 2025 চনৰ 16-17 ডিচেম্বৰত ইথিঅ'পিয়া ভ্ৰমণ কৰে।"
     }
   },
   {
@@ -4500,7 +4500,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "The Union Cabinet approved widening of NH-326 in which state in December 2025",
-      "as": "ডিচেম্বৰ ২০২৫ত কেন্দ্ৰীয় মন্ত্ৰীসভাই কোন ৰাজ্যত এনএইচ-৩২৬ প্ৰশস্ত কৰাৰ অনুমোদন দিয়ে"
+      "as": "ডিচেম্বৰ 2025ত কেন্দ্ৰীয় মন্ত্ৰীসভাই কোন ৰাজ্যত এনএইচ-326 প্ৰশস্ত কৰাৰ অনুমোদন দিয়ে"
     },
     "options": [
       {
@@ -4523,7 +4523,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "The Cabinet approved widening of NH-326 in Odisha.",
-      "as": "মন্ত্ৰীসভাই ওড়িশাত এনএইচ-৩২৬ প্ৰশস্ত কৰাৰ অনুমোদন দিয়ে।"
+      "as": "মন্ত্ৰীসভাই ওড়িশাত এনএইচ-326 প্ৰশস্ত কৰাৰ অনুমোদন দিয়ে।"
     }
   },
   {
@@ -4562,7 +4562,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "IndiGo signed a codeshare partnership with which Chinese airline in November 2025",
-      "as": "২০২৫ চনৰ নৱেম্বৰত ইণ্ডিগ'ই কোন চীনা বিমান সংস্থাৰ সৈতে কোডশ্বেয়াৰ অংশীদাৰিত্বত স্বাক্ষৰ কৰে"
+      "as": "2025 চনৰ নৱেম্বৰত ইণ্ডিগ'ই কোন চীনা বিমান সংস্থাৰ সৈতে কোডশ্বেয়াৰ অংশীদাৰিত্বত স্বাক্ষৰ কৰে"
     },
     "options": [
       {
@@ -4660,25 +4660,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "16 December",
-        "as": "১৬ ডিচেম্বৰ"
+        "as": "16 ডিচেম্বৰ"
       },
       {
         "en": "16 October",
-        "as": "১৬ অক্টোবৰ"
+        "as": "16 অক্টোবৰ"
       },
       {
         "en": "16 September",
-        "as": "১৬ ছেপ্তেম্বৰ"
+        "as": "16 ছেপ্তেম্বৰ"
       },
       {
         "en": "16 November",
-        "as": "১৬ নৱেম্বৰ"
+        "as": "16 নৱেম্বৰ"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The International Day for Tolerance is observed on 16 November.",
-      "as": "আন্তৰ্জাতিক সহনশীলতা দিৱস ১৬ নৱেম্বৰত পালন কৰা হয়।"
+      "as": "আন্তৰ্জাতিক সহনশীলতা দিৱস 16 নৱেম্বৰত পালন কৰা হয়।"
     }
   },
   {
@@ -4686,30 +4686,30 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "India signed a five-year support deal worth Rs 7,995 crore for how many MH-60R helicopters",
-      "as": "ভাৰতে কিমানখন এমএইচ-৬০আৰ হেলিকপ্টাৰৰ বাবে ৭,৯৯৫ কোটি টকাৰ পাঁচ বছৰীয়া সহায় চুক্তি কৰে"
+      "as": "ভাৰতে কিমানখন এমএইচ-60আৰ হেলিকপ্টাৰৰ বাবে 7,995 কোটি টকাৰ পাঁচ বছৰীয়া সহায় চুক্তি কৰে"
     },
     "options": [
       {
         "en": "12",
-        "as": "১২"
+        "as": "12"
       },
       {
         "en": "24",
-        "as": "২৪"
+        "as": "24"
       },
       {
         "en": "36",
-        "as": "৩৬"
+        "as": "36"
       },
       {
         "en": "18",
-        "as": "১৮"
+        "as": "18"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The deal covers the Indian Navy's fleet of 24 MH-60R Seahawk helicopters.",
-      "as": "চুক্তিয়ে ভাৰতীয় নৌসেনাৰ ২৪খন এমএইচ-৬০আৰ ছীহক হেলিকপ্টাৰ সামৰি লয়।"
+      "as": "চুক্তিয়ে ভাৰতীয় নৌসেনাৰ 24খন এমএইচ-60আৰ ছীহক হেলিকপ্টাৰ সামৰি লয়।"
     }
   },
   {
@@ -4717,7 +4717,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "The 2nd edition of India-UAE joint military exercise DESERT CYCLONE-II commenced in which city",
-      "as": "ভাৰত-সংযুক্ত আৰৱ যুটীয়া সামৰিক অভ্যাস ডেজাৰ্ট চাইক্ল'ন-২ৰ দ্বিতীয় সংস্কৰণ কোন চহৰত আৰম্ভ হয়"
+      "as": "ভাৰত-সংযুক্ত আৰৱ যুটীয়া সামৰিক অভ্যাস ডেজাৰ্ট চাইক্ল'ন-2ৰ দ্বিতীয় সংস্কৰণ কোন চহৰত আৰম্ভ হয়"
     },
     "options": [
       {
@@ -4740,7 +4740,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "DESERT CYCLONE-II commenced in Abu Dhabi on 18 December 2025.",
-      "as": "ডেজাৰ্ট চাইক্ল'ন-২ ২০২৫ চনৰ ১৮ ডিচেম্বৰত আবু ধাবীত আৰম্ভ হয়।"
+      "as": "ডেজাৰ্ট চাইক্ল'ন-2 2025 চনৰ 18 ডিচেম্বৰত আবু ধাবীত আৰম্ভ হয়।"
     }
   },
   {
@@ -4748,30 +4748,30 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "SEBI approved major market reforms at its which numbered board meeting in December 2025",
-      "as": "২০২৫ চনৰ ডিচেম্বৰত ছেবিয়ে নিজৰ কিমান সংখ্যক ব'ৰ্ড সভাত প্ৰধান বজাৰ সংস্কাৰ অনুমোদন কৰে"
+      "as": "2025 চনৰ ডিচেম্বৰত ছেবিয়ে নিজৰ কিমান সংখ্যক ব'ৰ্ড সভাত প্ৰধান বজাৰ সংস্কাৰ অনুমোদন কৰে"
     },
     "options": [
       {
         "en": "200th",
-        "as": "২০০ সংখ্যক"
+        "as": "200 সংখ্যক"
       },
       {
         "en": "220th",
-        "as": "২২০ সংখ্যক"
+        "as": "220 সংখ্যক"
       },
       {
         "en": "205th",
-        "as": "২০৫ সংখ্যক"
+        "as": "205 সংখ্যক"
       },
       {
         "en": "212th",
-        "as": "২১২ সংখ্যক"
+        "as": "212 সংখ্যক"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "SEBI approved regulatory reforms at its 212th board meeting in Mumbai.",
-      "as": "ছেবিয়ে মুম্বাইত ২১২ সংখ্যক ব'ৰ্ড সভাত নিয়ন্ত্ৰক সংস্কাৰ অনুমোদন কৰে।"
+      "as": "ছেবিয়ে মুম্বাইত 212 সংখ্যক ব'ৰ্ড সভাত নিয়ন্ত্ৰক সংস্কাৰ অনুমোদন কৰে।"
     }
   },
   {
@@ -4784,25 +4784,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "18 December",
-        "as": "১৮ ডিচেম্বৰ"
+        "as": "18 ডিচেম্বৰ"
       },
       {
         "en": "18 November",
-        "as": "১৮ নৱেম্বৰ"
+        "as": "18 নৱেম্বৰ"
       },
       {
         "en": "18 January",
-        "as": "১৮ জানুৱাৰী"
+        "as": "18 জানুৱাৰী"
       },
       {
         "en": "18 October",
-        "as": "১৮ অক্টোবৰ"
+        "as": "18 অক্টোবৰ"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "International Migrants Day is observed on 18 December.",
-      "as": "আন্তৰ্জাতিক প্ৰব্ৰজনকাৰী দিৱস ১৮ ডিচেম্বৰত পালন কৰা হয়।"
+      "as": "আন্তৰ্জাতিক প্ৰব্ৰজনকাৰী দিৱস 18 ডিচেম্বৰত পালন কৰা হয়।"
     }
   },
   {
@@ -4815,25 +4815,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "18 December",
-        "as": "১৮ ডিচেম্বৰ"
+        "as": "18 ডিচেম্বৰ"
       },
       {
         "en": "18 November",
-        "as": "১৮ নৱেম্বৰ"
+        "as": "18 নৱেম্বৰ"
       },
       {
         "en": "18 January",
-        "as": "১৮ জানুৱাৰী"
+        "as": "18 জানুৱাৰী"
       },
       {
         "en": "18 October",
-        "as": "১৮ অক্টোবৰ"
+        "as": "18 অক্টোবৰ"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "World Arabic Language Day marks the adoption of Arabic as a UN official language in 1973.",
-      "as": "বিশ্ব আৰবী ভাষা দিৱসে ১৯৭৩ চনত আৰবী ভাষাক ৰাষ্ট্ৰসংঘৰ চৰকাৰী ভাষা হিচাপে গ্ৰহণ কৰা স্মৰণ কৰে।"
+      "as": "বিশ্ব আৰবী ভাষা দিৱসে 1973 চনত আৰবী ভাষাক ৰাষ্ট্ৰসংঘৰ চৰকাৰী ভাষা হিচাপে গ্ৰহণ কৰা স্মৰণ কৰে।"
     }
   },
   {
@@ -4846,25 +4846,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "50",
-        "as": "৫০"
+        "as": "50"
       },
       {
         "en": "60",
-        "as": "৬০"
+        "as": "60"
       },
       {
         "en": "75",
-        "as": "৭৫"
+        "as": "75"
       },
       {
         "en": "100",
-        "as": "১০০"
+        "as": "100"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "SIH 2025 was organised across 60 centres by the Ministry of Education's Innovation Cell.",
-      "as": "শিক্ষা মন্ত্ৰালয়ৰ ইন্ন'ভেশ্যন চেলে ৬০ কেন্দ্ৰত এছআইএইচ ২০২৫ আয়োজন কৰে।"
+      "as": "শিক্ষা মন্ত্ৰালয়ৰ ইন্ন'ভেশ্যন চেলে 60 কেন্দ্ৰত এছআইএইচ 2025 আয়োজন কৰে।"
     }
   },
   {
@@ -4877,25 +4877,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Rs 1,000 crore",
-        "as": "১,০০০ কোটি টকা"
+        "as": "1,000 কোটি টকা"
       },
       {
         "en": "Rs 5,000 crore",
-        "as": "৫,০০০ কোটি টকা"
+        "as": "5,000 কোটি টকা"
       },
       {
         "en": "Rs 2,000 crore",
-        "as": "২,০০০ কোটি টকা"
+        "as": "2,000 কোটি টকা"
       },
       {
         "en": "Rs 500 crore",
-        "as": "৫০০ কোটি টকা"
+        "as": "500 কোটি টকা"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The Ministry of Finance campaign accelerated settlement of Rs 2,000 crore in unclaimed assets.",
-      "as": "অৰ্থ মন্ত্ৰালয়ৰ অভিযানে ২,০০০ কোটি টকাৰ দাবীহীন সম্পদ নিষ্পত্তি ত্বৰান্বিত কৰে।"
+      "as": "অৰ্থ মন্ত্ৰালয়ৰ অভিযানে 2,000 কোটি টকাৰ দাবীহীন সম্পদ নিষ্পত্তি ত্বৰান্বিত কৰে।"
     }
   },
   {
@@ -4903,7 +4903,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "RBI's Rupee Interest Rate Derivatives Directions 2025 permitted which entities to undertake rupee IRD transactions",
-      "as": "আৰবিআইৰ ৰুপী সুত হাৰ ডেৰিভেটিভছ নিৰ্দেশনা ২০২৫এ কোন সংস্থাসমূহক ৰুপী আইআৰডি লেনদেন কৰিবলৈ অনুমতি দিয়ে"
+      "as": "আৰবিআইৰ ৰুপী সুত হাৰ ডেৰিভেটিভছ নিৰ্দেশনা 2025এ কোন সংস্থাসমূহক ৰুপী আইআৰডি লেনদেন কৰিবলৈ অনুমতি দিয়ে"
     },
     "options": [
       {
@@ -4934,30 +4934,30 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "UNESCO inducted how many new cities into its Global Network of Learning Cities in December 2025",
-      "as": "ইউনেস্ক'ই ২০২৫ চনৰ ডিচেম্বৰত নিজৰ গ্ল'বেল নেটৱৰ্ক অৱ লাৰ্নিং চিটিজত কিমান নতুন চহৰ অন্তৰ্ভুক্ত কৰে"
+      "as": "ইউনেস্ক'ই 2025 চনৰ ডিচেম্বৰত নিজৰ গ্ল'বেল নেটৱৰ্ক অৱ লাৰ্নিং চিটিজত কিমান নতুন চহৰ অন্তৰ্ভুক্ত কৰে"
     },
     "options": [
       {
         "en": "50",
-        "as": "৫০"
+        "as": "50"
       },
       {
         "en": "100",
-        "as": "১০০"
+        "as": "100"
       },
       {
         "en": "72",
-        "as": "৭২"
+        "as": "72"
       },
       {
         "en": "64",
-        "as": "৬৪"
+        "as": "64"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "UNESCO inducted 72 new cities from 46 countries into the GNLC.",
-      "as": "ইউনেস্ক'ই ৪৬খন দেশৰ ৭২খন নতুন চহৰ জিএনএলচিত অন্তৰ্ভুক্ত কৰে।"
+      "as": "ইউনেস্ক'ই 46খন দেশৰ 72খন নতুন চহৰ জিএনএলচিত অন্তৰ্ভুক্ত কৰে।"
     }
   },
   {
@@ -4965,30 +4965,30 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "ICICI Bank acquired a 2 per cent stake in ICICI AMC for how much in December 2025",
-      "as": "২০২৫ চনৰ ডিচেম্বৰত আইচিআইচিআই বেংকে আইচিআইচিআই এএমচিত ২ শতাংশ অংশ কিমান টকাত অধিগ্ৰহণ কৰে"
+      "as": "2025 চনৰ ডিচেম্বৰত আইচিআইচিআই বেংকে আইচিআইচিআই এএমচিত 2 শতাংশ অংশ কিমান টকাত অধিগ্ৰহণ কৰে"
     },
     "options": [
       {
         "en": "Rs 1,140 crore",
-        "as": "১,১৪০ কোটি টকা"
+        "as": "1,140 কোটি টকা"
       },
       {
         "en": "Rs 2,140 crore",
-        "as": "২,১৪০ কোটি টকা"
+        "as": "2,140 কোটি টকা"
       },
       {
         "en": "Rs 3,140 crore",
-        "as": "৩,১৪০ কোটি টকা"
+        "as": "3,140 কোটি টকা"
       },
       {
         "en": "Rs 2,000 crore",
-        "as": "২,০০০ কোটি টকা"
+        "as": "2,000 কোটি টকা"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "ICICI Bank acquired a 2% stake in ICICI AMC from Prudential Corporation Holdings for Rs 2,140 crore.",
-      "as": "আইচিআইচিআই বেংকে প্ৰুডেন্সিয়েল কৰ্পৰেশ্যন হোল্ডিংছৰ পৰা ২,১৪০ কোটি টকাত আইচিআইচিআই এএমচিত ২ শতাংশ অংশ অধিগ্ৰহণ কৰে।"
+      "as": "আইচিআইচিআই বেংকে প্ৰুডেন্সিয়েল কৰ্পৰেশ্যন হোল্ডিংছৰ পৰা 2,140 কোটি টকাত আইচিআইচিআই এএমচিত 2 শতাংশ অংশ অধিগ্ৰহণ কৰে।"
     }
   },
   {
@@ -5001,25 +5001,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "10 December",
-        "as": "১০ ডিচেম্বৰ"
+        "as": "10 ডিচেম্বৰ"
       },
       {
         "en": "10 November",
-        "as": "১০ নৱেম্বৰ"
+        "as": "10 নৱেম্বৰ"
       },
       {
         "en": "10 January",
-        "as": "১০ জানুৱাৰী"
+        "as": "10 জানুৱাৰী"
       },
       {
         "en": "10 October",
-        "as": "১০ অক্টোবৰ"
+        "as": "10 অক্টোবৰ"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Human Rights Day marks the adoption of the Universal Declaration of Human Rights in 1948.",
-      "as": "মানৱ অধিকাৰ দিৱসে ১৯৪৮ চনত মানৱ অধিকাৰৰ সাৰ্বজনীন ঘোষণাপত্ৰ গ্ৰহণ কৰা স্মৰণ কৰে।"
+      "as": "মানৱ অধিকাৰ দিৱসে 1948 চনত মানৱ অধিকাৰৰ সাৰ্বজনীন ঘোষণাপত্ৰ গ্ৰহণ কৰা স্মৰণ কৰে।"
     }
   },
   {
@@ -5027,7 +5027,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "The Prime Minister's Office complex was renamed what in December 2025",
-      "as": "২০২৫ চনৰ ডিচেম্বৰত প্ৰধানমন্ত্ৰী কাৰ্যালয় চৌহদৰ নাম কি ৰখা হয়"
+      "as": "2025 চনৰ ডিচেম্বৰত প্ৰধানমন্ত্ৰী কাৰ্যালয় চৌহদৰ নাম কি ৰখা হয়"
     },
     "options": [
       {
@@ -5058,7 +5058,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "Indira Gandhi International Airport became India's first high-capacity what type of airport in December 2025",
-      "as": "২০২৫ চনৰ ডিচেম্বৰত ইন্দিৰা গান্ধী আন্তৰ্জাতিক বিমানবন্দৰ ভাৰতৰ প্ৰথম উচ্চ-ক্ষমতাৰ কি ধৰণৰ বিমানবন্দৰ হয়"
+      "as": "2025 চনৰ ডিচেম্বৰত ইন্দিৰা গান্ধী আন্তৰ্জাতিক বিমানবন্দৰ ভাৰতৰ প্ৰথম উচ্চ-ক্ষমতাৰ কি ধৰণৰ বিমানবন্দৰ হয়"
     },
     "options": [
       {
@@ -5089,7 +5089,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "SEBI introduced which single-window gateway for low-risk foreign investors in December 2025",
-      "as": "২০২৫ চনৰ ডিচেম্বৰত ছেবিয়ে কম-বিপদাপন্ন বিদেশী বিনিয়োগকাৰীৰ বাবে কোন একক-উইণ্ড' গেটৱে আৰম্ভ কৰে"
+      "as": "2025 চনৰ ডিচেম্বৰত ছেবিয়ে কম-বিপদাপন্ন বিদেশী বিনিয়োগকাৰীৰ বাবে কোন একক-উইণ্ড' গেটৱে আৰম্ভ কৰে"
     },
     "options": [
       {
@@ -5120,7 +5120,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "Which Tamil Nadu products received GI tags in December 2025",
-      "as": "২০২৫ চনৰ ডিচেম্বৰত তামিলনাডুৰ কোন উৎপাদনে জিআই টেগ লাভ কৰে"
+      "as": "2025 চনৰ ডিচেম্বৰত তামিলনাডুৰ কোন উৎপাদনে জিআই টেগ লাভ কৰে"
     },
     "options": [
       {
@@ -5156,25 +5156,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "4 December",
-        "as": "৪ ডিচেম্বৰ"
+        "as": "4 ডিচেম্বৰ"
       },
       {
         "en": "4 November",
-        "as": "৪ নৱেম্বৰ"
+        "as": "4 নৱেম্বৰ"
       },
       {
         "en": "4 January",
-        "as": "৪ জানুৱাৰী"
+        "as": "4 জানুৱাৰী"
       },
       {
         "en": "4 October",
-        "as": "৪ অক্টোবৰ"
+        "as": "4 অক্টোবৰ"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The International Day of Banks is observed on 4 December.",
-      "as": "আন্তৰ্জাতিক বেংক দিৱস ৪ ডিচেম্বৰত পালন কৰা হয়।"
+      "as": "আন্তৰ্জাতিক বেংক দিৱস 4 ডিচেম্বৰত পালন কৰা হয়।"
     }
   },
   {
@@ -5236,7 +5236,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "Assam Petro-Chemicals signed an MoU to set up a 150 TPD e-Methanol plant.",
-      "as": "অসম পেট্ৰ'-কেমিকেলছে ১৫০ টন প্ৰতিদিন ই-মিথানল প্লাণ্ট স্থাপনৰ বাবে বুজাবুজি চুক্তি কৰে।"
+      "as": "অসম পেট্ৰ'-কেমিকেলছে 150 টন প্ৰতিদিন ই-মিথানল প্লাণ্ট স্থাপনৰ বাবে বুজাবুজি চুক্তি কৰে।"
     }
   },
   {
@@ -5244,7 +5244,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "Indian Railways completed a 100-metre Make in India steel bridge for the bullet train project in which city",
-      "as": "ভাৰতীয় ৰে'লে বুলেট ট্ৰেইন প্ৰকল্পৰ বাবে ১০০ মিটাৰৰ মেক ইন ইণ্ডিয়া ষ্টিল দলং কোন চহৰত সম্পূৰ্ণ কৰে"
+      "as": "ভাৰতীয় ৰে'লে বুলেট ট্ৰেইন প্ৰকল্পৰ বাবে 100 মিটাৰৰ মেক ইন ইণ্ডিয়া ষ্টিল দলং কোন চহৰত সম্পূৰ্ণ কৰে"
     },
     "options": [
       {
@@ -5267,7 +5267,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "The 100-m steel bridge was completed over an underground metro tunnel in Ahmedabad.",
-      "as": "১০০ মিটাৰৰ ষ্টিল দলং আহমেদাবাদত ভূগৰ্ভস্থ মেট্ৰ' সুৰংগৰ ওপৰত সম্পূৰ্ণ কৰা হয়।"
+      "as": "100 মিটাৰৰ ষ্টিল দলং আহমেদাবাদত ভূগৰ্ভস্থ মেট্ৰ' সুৰংগৰ ওপৰত সম্পূৰ্ণ কৰা হয়।"
     }
   },
   {
@@ -5275,7 +5275,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "IRDAI reconstituted its Reinsurance Advisory Committee under which chairman in January 2026",
-      "as": "২০২৬ চনৰ জানুৱাৰীত আয়াৰডিএআইয়ে কোন অধ্যক্ষৰ অধীনত নিজৰ পুনৰ্বীমা উপদেষ্টা সমিতি পুনৰ্গঠন কৰে"
+      "as": "2026 চনৰ জানুৱাৰীত আয়াৰডিএআইয়ে কোন অধ্যক্ষৰ অধীনত নিজৰ পুনৰ্বীমা উপদেষ্টা সমিতি পুনৰ্গঠন কৰে"
     },
     "options": [
       {
@@ -5306,7 +5306,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "Paysharp received which licence from RBI in January 2026",
-      "as": "২০২৬ চনৰ জানুৱাৰীত পেয়শাৰ্পে আৰবিআইৰ পৰা কোন অনুজ্ঞাপত্ৰ লাভ কৰে"
+      "as": "2026 চনৰ জানুৱাৰীত পেয়শাৰ্পে আৰবিআইৰ পৰা কোন অনুজ্ঞাপত্ৰ লাভ কৰে"
     },
     "options": [
       {
@@ -5337,30 +5337,30 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "India celebrated which Republic Day on 26 January 2026",
-      "as": "ভাৰতে ২০২৬ চনৰ ২৬ জানুৱাৰীত কিমান সংখ্যক গণৰাজ্য দিৱস পালন কৰে"
+      "as": "ভাৰতে 2026 চনৰ 26 জানুৱাৰীত কিমান সংখ্যক গণৰাজ্য দিৱস পালন কৰে"
     },
     "options": [
       {
         "en": "76th",
-        "as": "৭৬ সংখ্যক"
+        "as": "76 সংখ্যক"
       },
       {
         "en": "77th",
-        "as": "৭৭ সংখ্যক"
+        "as": "77 সংখ্যক"
       },
       {
         "en": "78th",
-        "as": "৭৮ সংখ্যক"
+        "as": "78 সংখ্যক"
       },
       {
         "en": "75th",
-        "as": "৭৫ সংখ্যক"
+        "as": "75 সংখ্যক"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "India celebrated its 77th Republic Day on 26 January 2026.",
-      "as": "ভাৰতে ২০২৬ চনৰ ২৬ জানুৱাৰীত ৭৭ সংখ্যক গণৰাজ্য দিৱস পালন কৰে।"
+      "as": "ভাৰতে 2026 চনৰ 26 জানুৱাৰীত 77 সংখ্যক গণৰাজ্য দিৱস পালন কৰে।"
     }
   },
   {
@@ -5368,7 +5368,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "Randhir Singh stepped down as President of which organisation in January 2026",
-      "as": "ৰণধীৰ সিঙে ২০২৬ চনৰ জানুৱাৰীত কোন সংস্থাৰ সভাপতিৰ পদৰ পৰা আঁতৰি যায়"
+      "as": "ৰণধীৰ সিঙে 2026 চনৰ জানুৱাৰীত কোন সংস্থাৰ সভাপতিৰ পদৰ পৰা আঁতৰি যায়"
     },
     "options": [
       {
@@ -5404,25 +5404,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "25 February",
-        "as": "২৫ ফেব্ৰুৱাৰী"
+        "as": "25 ফেব্ৰুৱাৰী"
       },
       {
         "en": "25 March",
-        "as": "২৫ মাৰ্চ"
+        "as": "25 মাৰ্চ"
       },
       {
         "en": "25 December",
-        "as": "২৫ ডিচেম্বৰ"
+        "as": "25 ডিচেম্বৰ"
       },
       {
         "en": "25 January",
-        "as": "২৫ জানুৱাৰী"
+        "as": "25 জানুৱাৰী"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "National Tourism Day is observed on 25 January.",
-      "as": "ৰাষ্ট্ৰীয় পৰ্যটন দিৱস ২৫ জানুৱাৰীত পালন কৰা হয়।"
+      "as": "ৰাষ্ট্ৰীয় পৰ্যটন দিৱস 25 জানুৱাৰীত পালন কৰা হয়।"
     }
   },
   {
@@ -5430,30 +5430,30 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "UAE President Sheikh Mohamed bin Zayed Al Nahyan visited India on which date in January 2026",
-      "as": "সংযুক্ত আৰৱ এমিৰাটছৰ ৰাষ্ট্ৰপতি শ্বেইখ মহম্মদ বিন জায়েদ আল নাহিয়ানে ২০২৬ চনৰ জানুৱাৰীত কোন তাৰিখে ভাৰত ভ্ৰমণ কৰে"
+      "as": "সংযুক্ত আৰৱ এমিৰাটছৰ ৰাষ্ট্ৰপতি শ্বেইখ মহম্মদ বিন জায়েদ আল নাহিয়ানে 2026 চনৰ জানুৱাৰীত কোন তাৰিখে ভাৰত ভ্ৰমণ কৰে"
     },
     "options": [
       {
         "en": "15 January 2026",
-        "as": "১৫ জানুৱাৰী ২০২৬"
+        "as": "15 জানুৱাৰী 2026"
       },
       {
         "en": "19 January 2026",
-        "as": "১৯ জানুৱাৰী ২০২৬"
+        "as": "19 জানুৱাৰী 2026"
       },
       {
         "en": "26 January 2026",
-        "as": "২৬ জানুৱাৰী ২০২৬"
+        "as": "26 জানুৱাৰী 2026"
       },
       {
         "en": "10 January 2026",
-        "as": "১০ জানুৱাৰী ২০২৬"
+        "as": "10 জানুৱাৰী 2026"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The UAE President visited India on 19 January 2026 at PM Modi's invitation.",
-      "as": "সংযুক্ত আৰৱ এমিৰাটছৰ ৰাষ্ট্ৰপতিয়ে প্ৰধানমন্ত্ৰী মোদীৰ আমন্ত্ৰণত ২০২৬ চনৰ ১৯ জানুৱাৰীত ভাৰত ভ্ৰমণ কৰে।"
+      "as": "সংযুক্ত আৰৱ এমিৰাটছৰ ৰাষ্ট্ৰপতিয়ে প্ৰধানমন্ত্ৰী মোদীৰ আমন্ত্ৰণত 2026 চনৰ 19 জানুৱাৰীত ভাৰত ভ্ৰমণ কৰে।"
     }
   },
   {
@@ -5461,30 +5461,30 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "The ILO projected the global unemployment rate for 2026 at",
-      "as": "আইএলঅ'ই ২০২৬ চনৰ বাবে বিশ্ব বেকাৰত্বৰ হাৰ কিমান পূৰ্বানুমান কৰে"
+      "as": "আইএলঅ'ই 2026 চনৰ বাবে বিশ্ব বেকাৰত্বৰ হাৰ কিমান পূৰ্বানুমান কৰে"
     },
     "options": [
       {
         "en": "5.9 per cent",
-        "as": "৫.৯ শতাংশ"
+        "as": "5.9 শতাংশ"
       },
       {
         "en": "3.9 per cent",
-        "as": "৩.৯ শতাংশ"
+        "as": "3.9 শতাংশ"
       },
       {
         "en": "4.9 per cent",
-        "as": "৪.৯ শতাংশ"
+        "as": "4.9 শতাংশ"
       },
       {
         "en": "6.9 per cent",
-        "as": "৬.৯ শতাংশ"
+        "as": "6.9 শতাংশ"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "ILO's Employment and Social Trends 2026 projected global unemployment at 4.9 per cent.",
-      "as": "আইএলঅ'ৰ কৰ্মসংস্থাপন আৰু সামাজিক প্ৰৱণতা ২০২৬এ বিশ্ব বেকাৰত্ব ৪.৯ শতাংশ পূৰ্বানুমান কৰে।"
+      "as": "আইএলঅ'ৰ কৰ্মসংস্থাপন আৰু সামাজিক প্ৰৱণতা 2026এ বিশ্ব বেকাৰত্ব 4.9 শতাংশ পূৰ্বানুমান কৰে।"
     }
   },
   {
@@ -5492,7 +5492,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "According to the Numbeo Safety Index 2026, which Indian city was ranked the safest",
-      "as": "নাম্বিঅ' সুৰক্ষা সূচক ২০২৬ অনুসৰি কোন ভাৰতীয় চহৰ আটাইতকৈ সুৰক্ষিত হিচাপে স্থান পায়"
+      "as": "নাম্বিঅ' সুৰক্ষা সূচক 2026 অনুসৰি কোন ভাৰতীয় চহৰ আটাইতকৈ সুৰক্ষিত হিচাপে স্থান পায়"
     },
     "options": [
       {
@@ -5515,7 +5515,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "Mangaluru in Karnataka was ranked the safest city in India in the Numbeo Safety Index 2026.",
-      "as": "কৰ্ণাটকৰ মাংগালুৰু নাম্বিঅ' সুৰক্ষা সূচক ২০২৬ত ভাৰতৰ আটাইতকৈ সুৰক্ষিত চহৰ হিচাপে স্থান পায়।"
+      "as": "কৰ্ণাটকৰ মাংগালুৰু নাম্বিঅ' সুৰক্ষা সূচক 2026ত ভাৰতৰ আটাইতকৈ সুৰক্ষিত চহৰ হিচাপে স্থান পায়।"
     }
   },
   {
@@ -5523,30 +5523,30 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "Moody's projected India's GDP growth for FY26 at what level in January 2026",
-      "as": "মুডিছে ২০২৬ চনৰ জানুৱাৰীত ২০২৫-২৬ বৰ্ষৰ বাবে ভাৰতৰ জিডিপি বৃদ্ধি কিমান পূৰ্বানুমান কৰে"
+      "as": "মুডিছে 2026 চনৰ জানুৱাৰীত 2025-26 বৰ্ষৰ বাবে ভাৰতৰ জিডিপি বৃদ্ধি কিমান পূৰ্বানুমান কৰে"
     },
     "options": [
       {
         "en": "7.3 per cent",
-        "as": "৭.৩ শতাংশ"
+        "as": "7.3 শতাংশ"
       },
       {
         "en": "6.3 per cent",
-        "as": "৬.৩ শতাংশ"
+        "as": "6.3 শতাংশ"
       },
       {
         "en": "8.3 per cent",
-        "as": "৮.৩ শতাংশ"
+        "as": "8.3 শতাংশ"
       },
       {
         "en": "5.3 per cent",
-        "as": "৫.৩ শতাংশ"
+        "as": "5.3 শতাংশ"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Moody's projected India's FY26 GDP growth at 7.3 per cent.",
-      "as": "মুডিছে ভাৰতৰ ২০২৫-২৬ বৰ্ষৰ জিডিপি বৃদ্ধি ৭.৩ শতাংশ পূৰ্বানুমান কৰে।"
+      "as": "মুডিছে ভাৰতৰ 2025-26 বৰ্ষৰ জিডিপি বৃদ্ধি 7.3 শতাংশ পূৰ্বানুমান কৰে।"
     }
   },
   {
@@ -5554,7 +5554,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "Which team won its maiden Vijay Hazare Trophy in 2025-26",
-      "as": "২০২৫-২৬ চনত কোন দলে নিজৰ প্ৰথম বিজয় হাজাৰে ট্ৰফী জিকিছিল"
+      "as": "2025-26 চনত কোন দলে নিজৰ প্ৰথম বিজয় হাজাৰে ট্ৰফী জিকিছিল"
     },
     "options": [
       {
@@ -5577,7 +5577,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "Vidarbha defeated Saurashtra by 38 runs to win its maiden Vijay Hazare Trophy.",
-      "as": "বিদৰ্ভই সৌৰাষ্ট্ৰক ৩৮ ৰানত পৰাস্ত কৰি নিজৰ প্ৰথম বিজয় হাজাৰে ট্ৰফী জিকিছিল।"
+      "as": "বিদৰ্ভই সৌৰাষ্ট্ৰক 38 ৰানত পৰাস্ত কৰি নিজৰ প্ৰথম বিজয় হাজাৰে ট্ৰফী জিকিছিল।"
     }
   },
   {
@@ -5585,7 +5585,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "The 9th edition of Indusfood 2026 was inaugurated in which city",
-      "as": "নৱম সংস্কৰণৰ ইণ্ডাছফুড ২০২৬ কোন চহৰত উদ্বোধন কৰা হয়"
+      "as": "নৱম সংস্কৰণৰ ইণ্ডাছফুড 2026 কোন চহৰত উদ্বোধন কৰা হয়"
     },
     "options": [
       {
@@ -5608,7 +5608,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "Indusfood 2026, Asia's premier food and beverage show, was inaugurated in Greater Noida.",
-      "as": "ইণ্ডাছফুড ২০২৬, এছিয়াৰ প্ৰধান খাদ্য আৰু পানীয় প্ৰদৰ্শনী, গ্ৰেটাৰ নয়ডাত উদ্বোধন কৰা হয়।"
+      "as": "ইণ্ডাছফুড 2026, এছিয়াৰ প্ৰধান খাদ্য আৰু পানীয় প্ৰদৰ্শনী, গ্ৰেটাৰ নয়ডাত উদ্বোধন কৰা হয়।"
     }
   },
   {
@@ -5678,7 +5678,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "Which state emerged as the overall champion of the Khelo India Beach Games 2026",
-      "as": "কোন ৰাজ্য কিল' ইণ্ডিয়া বীচ গেমছ ২০২৬ৰ সামগ্ৰিক চেম্পিয়ন হয়"
+      "as": "কোন ৰাজ্য কিল' ইণ্ডিয়া বীচ গেমছ 2026ৰ সামগ্ৰিক চেম্পিয়ন হয়"
     },
     "options": [
       {
@@ -5714,25 +5714,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1 to 7 January",
-        "as": "১ৰ পৰা ৭ জানুৱাৰী"
+        "as": "1ৰ পৰা 7 জানুৱাৰী"
       },
       {
         "en": "11 to 17 January",
-        "as": "১১ৰ পৰা ১৭ জানুৱাৰী"
+        "as": "11ৰ পৰা 17 জানুৱাৰী"
       },
       {
         "en": "11 to 17 February",
-        "as": "১১ৰ পৰা ১৭ ফেব্ৰুৱাৰী"
+        "as": "11ৰ পৰা 17 ফেব্ৰুৱাৰী"
       },
       {
         "en": "11 to 17 March",
-        "as": "১১ৰ পৰা ১৭ মাৰ্চ"
+        "as": "11ৰ পৰা 17 মাৰ্চ"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "National Road Safety Week is observed from 11 to 17 January.",
-      "as": "ৰাষ্ট্ৰীয় পথ সুৰক্ষা সপ্তাহ ১১ৰ পৰা ১৭ জানুৱাৰীলৈ পালন কৰা হয়।"
+      "as": "ৰাষ্ট্ৰীয় পথ সুৰক্ষা সপ্তাহ 11ৰ পৰা 17 জানুৱাৰীলৈ পালন কৰা হয়।"
     }
   },
   {
@@ -5740,7 +5740,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "National Youth Day is observed in India on 12 January to commemorate the birth anniversary of",
-      "as": "১২ জানুৱাৰীত ভাৰতত ৰাষ্ট্ৰীয় যুৱ দিৱস কাৰ জন্মজয়ন্তী স্মৰণ কৰিবলৈ পালন কৰা হয়"
+      "as": "12 জানুৱাৰীত ভাৰতত ৰাষ্ট্ৰীয় যুৱ দিৱস কাৰ জন্মজয়ন্তী স্মৰণ কৰিবলৈ পালন কৰা হয়"
     },
     "options": [
       {
@@ -5771,30 +5771,30 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "Union Minister Dharmendra Pradhan released how many literary works in classical Indian languages in January 2026",
-      "as": "কেন্দ্ৰীয় মন্ত্ৰী ধৰ্মেন্দ্ৰ প্ৰধানে ২০২৬ চনৰ জানুৱাৰীত শাস্ত্ৰীয় ভাৰতীয় ভাষাত কিমান সাহিত্য কৰ্ম মুকলি কৰে"
+      "as": "কেন্দ্ৰীয় মন্ত্ৰী ধৰ্মেন্দ্ৰ প্ৰধানে 2026 চনৰ জানুৱাৰীত শাস্ত্ৰীয় ভাৰতীয় ভাষাত কিমান সাহিত্য কৰ্ম মুকলি কৰে"
     },
     "options": [
       {
         "en": "45",
-        "as": "৪৫"
+        "as": "45"
       },
       {
         "en": "65",
-        "as": "৬৫"
+        "as": "65"
       },
       {
         "en": "75",
-        "as": "৭৫"
+        "as": "75"
       },
       {
         "en": "55",
-        "as": "৫৫"
+        "as": "55"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Fifty-five scholarly literary works in classical Indian languages were released.",
-      "as": "শাস্ত্ৰীয় ভাৰতীয় ভাষাৰ পঞ্চাশৰো অধিক (৫৫) গৱেষণামূলক সাহিত্য কৰ্ম মুকলি কৰা হয়।"
+      "as": "শাস্ত্ৰীয় ভাৰতীয় ভাষাৰ পঞ্চাশৰো অধিক (55) গৱেষণামূলক সাহিত্য কৰ্ম মুকলি কৰা হয়।"
     }
   },
   {
@@ -5802,30 +5802,30 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "Indian Railways electrified what percentage of its broad-gauge network by November 2025",
-      "as": "২০২৫ চনৰ নৱেম্বৰলৈ ভাৰতীয় ৰে'লে নিজৰ ব্ৰড-গেজ নেটৱৰ্কৰ কিমান শতাংশ বিদ্যুতায়িত কৰে"
+      "as": "2025 চনৰ নৱেম্বৰলৈ ভাৰতীয় ৰে'লে নিজৰ ব্ৰড-গেজ নেটৱৰ্কৰ কিমান শতাংশ বিদ্যুতায়িত কৰে"
     },
     "options": [
       {
         "en": "90.2 per cent",
-        "as": "৯০.২ শতাংশ"
+        "as": "90.2 শতাংশ"
       },
       {
         "en": "99.2 per cent",
-        "as": "৯৯.২ শতাংশ"
+        "as": "99.2 শতাংশ"
       },
       {
         "en": "95.5 per cent",
-        "as": "৯৫.৫ শতাংশ"
+        "as": "95.5 শতাংশ"
       },
       {
         "en": "85.2 per cent",
-        "as": "৮৫.২ শতাংশ"
+        "as": "85.2 শতাংশ"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Indian Railways electrified about 99.2 per cent (69,427 RKMs) of its broad-gauge network.",
-      "as": "ভাৰতীয় ৰে'লে নিজৰ ব্ৰড-গেজ নেটৱৰ্কৰ প্ৰায় ৯৯.২ শতাংশ (৬৯,৪২৭ আৰকেএম) বিদ্যুতায়িত কৰে।"
+      "as": "ভাৰতীয় ৰে'লে নিজৰ ব্ৰড-গেজ নেটৱৰ্কৰ প্ৰায় 99.2 শতাংশ (69,427 আৰকেএম) বিদ্যুতায়িত কৰে।"
     }
   },
   {
@@ -5838,19 +5838,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "8 February",
-        "as": "৮ ফেব্ৰুৱাৰী"
+        "as": "8 ফেব্ৰুৱাৰী"
       },
       {
         "en": "8 March",
-        "as": "৮ মাৰ্চ"
+        "as": "8 মাৰ্চ"
       },
       {
         "en": "8 January",
-        "as": "৮ জানুৱাৰী"
+        "as": "8 জানুৱাৰী"
       },
       {
         "en": "8 April",
-        "as": "৮ এপ্ৰিল"
+        "as": "8 এপ্ৰিল"
       }
     ],
     "correct": 2,
@@ -5900,25 +5900,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Rs 4,300 crore",
-        "as": "৪,৩০০ কোটি টকা"
+        "as": "4,300 কোটি টকা"
       },
       {
         "en": "Rs 2,300 crore",
-        "as": "২,৩০০ কোটি টকা"
+        "as": "2,300 কোটি টকা"
       },
       {
         "en": "Rs 5,300 crore",
-        "as": "৫,৩০০ কোটি টকা"
+        "as": "5,300 কোটি টকা"
       },
       {
         "en": "Rs 3,300 crore",
-        "as": "৩,৩০০ কোটি টকা"
+        "as": "3,300 কোটি টকা"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Sagarmala Finance Corporation Limited sanctioned loans worth Rs 4,300 crore.",
-      "as": "সাগৰমালা ফাইনেন্স কৰ্পৰেশ্যন লিমিটেডে ৪,৩০০ কোটি টকাৰ ঋণ অনুমোদন কৰে।"
+      "as": "সাগৰমালা ফাইনেন্স কৰ্পৰেশ্যন লিমিটেডে 4,300 কোটি টকাৰ ঋণ অনুমোদন কৰে।"
     }
   },
   {
@@ -5949,7 +5949,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "Andre De Grasse was named ambassador for the 21st Tata Mumbai Marathon.",
-      "as": "আন্দ্ৰে ডি গ্ৰাছে ২১ সংখ্যক টাটা মুম্বাই মাৰাথনৰ ৰাষ্ট্ৰদূত হিচাপে নিযুক্তি লাভ কৰে।"
+      "as": "আন্দ্ৰে ডি গ্ৰাছে 21 সংখ্যক টাটা মুম্বাই মাৰাথনৰ ৰাষ্ট্ৰদূত হিচাপে নিযুক্তি লাভ কৰে।"
     }
   },
   {
@@ -5957,7 +5957,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "The National Small Industries Corporation was upgraded to which CPSE category in February 2026",
-      "as": "২০২৬ চনৰ ফেব্ৰুৱাৰীত ৰাষ্ট্ৰীয় ক্ষুদ্ৰ উদ্যোগ নিগমক কোন চিপিএছই শ্ৰেণীলৈ উন্নীত কৰা হয়"
+      "as": "2026 চনৰ ফেব্ৰুৱাৰীত ৰাষ্ট্ৰীয় ক্ষুদ্ৰ উদ্যোগ নিগমক কোন চিপিএছই শ্ৰেণীলৈ উন্নীত কৰা হয়"
     },
     "options": [
       {
@@ -5988,30 +5988,30 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "Brazilian President Lula da Silva visited India in February 2026 from",
-      "as": "ব্ৰাজিলৰ ৰাষ্ট্ৰপতি লুলা দা ছিলভাই ২০২৬ চনৰ ফেব্ৰুৱাৰীত কেতিয়াৰ পৰা কেতিয়ালৈ ভাৰত ভ্ৰমণ কৰে"
+      "as": "ব্ৰাজিলৰ ৰাষ্ট্ৰপতি লুলা দা ছিলভাই 2026 চনৰ ফেব্ৰুৱাৰীত কেতিয়াৰ পৰা কেতিয়ালৈ ভাৰত ভ্ৰমণ কৰে"
     },
     "options": [
       {
         "en": "10 to 14 February",
-        "as": "১০ৰ পৰা ১৪ ফেব্ৰুৱাৰী"
+        "as": "10ৰ পৰা 14 ফেব্ৰুৱাৰী"
       },
       {
         "en": "20 to 24 February",
-        "as": "২০ৰ পৰা ২৪ ফেব্ৰুৱাৰী"
+        "as": "20ৰ পৰা 24 ফেব্ৰুৱাৰী"
       },
       {
         "en": "18 to 22 February",
-        "as": "১৮ৰ পৰা ২২ ফেব্ৰুৱাৰী"
+        "as": "18ৰ পৰা 22 ফেব্ৰুৱাৰী"
       },
       {
         "en": "15 to 19 February",
-        "as": "১৫ৰ পৰা ১৯ ফেব্ৰুৱাৰী"
+        "as": "15ৰ পৰা 19 ফেব্ৰুৱাৰী"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Brazilian President Lula undertook a State visit to India from 18 to 22 February 2026.",
-      "as": "ব্ৰাজিলৰ ৰাষ্ট্ৰপতি লুলাই ২০২৬ চনৰ ১৮ৰ পৰা ২২ ফেব্ৰুৱাৰীলৈ ভাৰতলৈ ৰাজ্যিক ভ্ৰমণ কৰে।"
+      "as": "ব্ৰাজিলৰ ৰাষ্ট্ৰপতি লুলাই 2026 চনৰ 18ৰ পৰা 22 ফেব্ৰুৱাৰীলৈ ভাৰতলৈ ৰাজ্যিক ভ্ৰমণ কৰে।"
     }
   },
   {
@@ -6019,7 +6019,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "Rob Arnoldus Adrianus Jetten became the youngest Prime Minister of which country in February 2026",
-      "as": "ৰব আৰ্নল্ডাছ এড্ৰিয়ানাছ জেটেন ২০২৬ চনৰ ফেব্ৰুৱাৰীত কোন দেশৰ আটাইতকৈ কম বয়সীয়া প্ৰধানমন্ত্ৰী হয়"
+      "as": "ৰব আৰ্নল্ডাছ এড্ৰিয়ানাছ জেটেন 2026 চনৰ ফেব্ৰুৱাৰীত কোন দেশৰ আটাইতকৈ কম বয়সীয়া প্ৰধানমন্ত্ৰী হয়"
     },
     "options": [
       {
@@ -6042,7 +6042,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "Rob Jetten was sworn in as the youngest-ever Prime Minister of the Netherlands at 38.",
-      "as": "ৰব জেটেন ৩৮ বছৰ বয়সত নেডাৰলেণ্ডৰ আটাইতকৈ কম বয়সীয়া প্ৰধানমন্ত্ৰী হিচাপে শপত গ্ৰহণ কৰে।"
+      "as": "ৰব জেটেন 38 বছৰ বয়সত নেডাৰলেণ্ডৰ আটাইতকৈ কম বয়সীয়া প্ৰধানমন্ত্ৰী হিচাপে শপত গ্ৰহণ কৰে।"
     }
   },
   {
@@ -6050,7 +6050,7 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "President Droupadi Murmu inaugurated the centenary celebrations of which script in February 2026",
-      "as": "ৰাষ্ট্ৰপতি দ্ৰৌপদী মুৰ্মুৱে ২০২৬ চনৰ ফেব্ৰুৱাৰীত কোন লিপিৰ শতবৰ্ষ উদযাপন উদ্বোধন কৰে"
+      "as": "ৰাষ্ট্ৰপতি দ্ৰৌপদী মুৰ্মুৱে 2026 চনৰ ফেব্ৰুৱাৰীত কোন লিপিৰ শতবৰ্ষ উদযাপন উদ্বোধন কৰে"
     },
     "options": [
       {
@@ -6112,30 +6112,30 @@ module.exports = { questions: [
     "leaf": "national-international-news",
     "q": {
       "en": "Tarique Rahman was sworn in as which numbered Prime Minister of Bangladesh in February 2026",
-      "as": "তাৰিক ৰহমানে ২০২৬ চনৰ ফেব্ৰুৱাৰীত বাংলাদেশৰ কিমান সংখ্যক প্ৰধানমন্ত্ৰী হিচাপে শপত গ্ৰহণ কৰে"
+      "as": "তাৰিক ৰহমানে 2026 চনৰ ফেব্ৰুৱাৰীত বাংলাদেশৰ কিমান সংখ্যক প্ৰধানমন্ত্ৰী হিচাপে শপত গ্ৰহণ কৰে"
     },
     "options": [
       {
         "en": "11th",
-        "as": "১১ সংখ্যক"
+        "as": "11 সংখ্যক"
       },
       {
         "en": "10th",
-        "as": "১০ সংখ্যক"
+        "as": "10 সংখ্যক"
       },
       {
         "en": "12th",
-        "as": "১২ সংখ্যক"
+        "as": "12 সংখ্যক"
       },
       {
         "en": "9th",
-        "as": "৯ সংখ্যক"
+        "as": "9 সংখ্যক"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Tarique Rahman was sworn in as the 11th Prime Minister of Bangladesh on 17 February 2026.",
-      "as": "তাৰিক ৰহমানে ২০২৬ চনৰ ১৭ ফেব্ৰুৱাৰীত বাংলাদেশৰ ১১ সংখ্যক প্ৰধানমন্ত্ৰী হিচাপে শপত গ্ৰহণ কৰে।"
+      "as": "তাৰিক ৰহমানে 2026 চনৰ 17 ফেব্ৰুৱাৰীত বাংলাদেশৰ 11 সংখ্যক প্ৰধানমন্ত্ৰী হিচাপে শপত গ্ৰহণ কৰে।"
     }
   },
   {
@@ -6174,7 +6174,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "The Government of India approved which scheme in November 2025 to promote research and innovation in textiles",
-      "as": "২০২৫ চনৰ নৱেম্বৰত ভাৰত চৰকাৰে বস্ত্ৰত গৱেষণা আৰু উদ্ভাৱনক উৎসাহিত কৰিবলৈ কোন আঁচনি অনুমোদন কৰে"
+      "as": "2025 চনৰ নৱেম্বৰত ভাৰত চৰকাৰে বস্ত্ৰত গৱেষণা আৰু উদ্ভাৱনক উৎসাহিত কৰিবলৈ কোন আঁচনি অনুমোদন কৰে"
     },
     "options": [
       {
@@ -6205,7 +6205,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "CBDT launched the second phase of which campaign in November 2025 to boost foreign asset reporting",
-      "as": "২০২৫ চনৰ নৱেম্বৰত চিবিডিটিৱে বিদেশী সম্পদ প্ৰতিবেদন বঢ়াবলৈ কোন অভিযানৰ দ্বিতীয় পৰ্যায় আৰম্ভ কৰে"
+      "as": "2025 চনৰ নৱেম্বৰত চিবিডিটিৱে বিদেশী সম্পদ প্ৰতিবেদন বঢ়াবলৈ কোন অভিযানৰ দ্বিতীয় পৰ্যায় আৰম্ভ কৰে"
     },
     "options": [
       {
@@ -6236,7 +6236,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "The Asian Development Bank approved USD 398.8 million for tertiary healthcare modernisation in which state in November 2025",
-      "as": "২০২৫ চনৰ নৱেম্বৰত এছীয় উন্নয়ন বেংকে কোন ৰাজ্যৰ তৃতীয় পৰ্যায়ৰ স্বাস্থ্যসেৱা আধুনিকীকৰণৰ বাবে ৩৯৮.৮ মিলিয়ন আমেৰিকান ডলাৰ অনুমোদন কৰে"
+      "as": "2025 চনৰ নৱেম্বৰত এছীয় উন্নয়ন বেংকে কোন ৰাজ্যৰ তৃতীয় পৰ্যায়ৰ স্বাস্থ্যসেৱা আধুনিকীকৰণৰ বাবে 398.8 মিলিয়ন আমেৰিকান ডলাৰ অনুমোদন কৰে"
     },
     "options": [
       {
@@ -6259,7 +6259,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "ADB approved USD 398.8 million for Assam's tertiary healthcare and medical education modernisation.",
-      "as": "এডিবিয়ে অসমৰ তৃতীয় পৰ্যায়ৰ স্বাস্থ্যসেৱা আৰু চিকিৎসা শিক্ষা আধুনিকীকৰণৰ বাবে ৩৯৮.৮ মিলিয়ন আমেৰিকান ডলাৰ অনুমোদন কৰে।"
+      "as": "এডিবিয়ে অসমৰ তৃতীয় পৰ্যায়ৰ স্বাস্থ্যসেৱা আৰু চিকিৎসা শিক্ষা আধুনিকীকৰণৰ বাবে 398.8 মিলিয়ন আমেৰিকান ডলাৰ অনুমোদন কৰে।"
     }
   },
   {
@@ -6267,7 +6267,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "ADB approved USD 77 million for ecotourism development in which state",
-      "as": "এডিবিয়ে কোন ৰাজ্যত ইক'পৰ্যটন উন্নয়নৰ বাবে ৭৭ মিলিয়ন আমেৰিকান ডলাৰ অনুমোদন কৰে"
+      "as": "এডিবিয়ে কোন ৰাজ্যত ইক'পৰ্যটন উন্নয়নৰ বাবে 77 মিলিয়ন আমেৰিকান ডলাৰ অনুমোদন কৰে"
     },
     "options": [
       {
@@ -6290,7 +6290,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "ADB approved USD 77 million for ecotourism in Meghalaya.",
-      "as": "এডিবিয়ে মেঘালয়ত ইক'পৰ্যটনৰ বাবে ৭৭ মিলিয়ন আমেৰিকান ডলাৰ অনুমোদন কৰে।"
+      "as": "এডিবিয়ে মেঘালয়ত ইক'পৰ্যটনৰ বাবে 77 মিলিয়ন আমেৰিকান ডলাৰ অনুমোদন কৰে।"
     }
   },
   {
@@ -6298,7 +6298,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "NPCI Bharat BillPay launched which interoperable net banking platform in November 2025",
-      "as": "২০২৫ চনৰ নৱেম্বৰত এনপিচিআই ভাৰত বিলপেইয়ে কোন আন্তঃপৰিচালনাযোগ্য নেট বেংকিং প্লেটফৰ্ম আৰম্ভ কৰে"
+      "as": "2025 চনৰ নৱেম্বৰত এনপিচিআই ভাৰত বিলপেইয়ে কোন আন্তঃপৰিচালনাযোগ্য নেট বেংকিং প্লেটফৰ্ম আৰম্ভ কৰে"
     },
     "options": [
       {
@@ -6329,7 +6329,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "MeitY launched CSIC 1.0 under which project in November 2025",
-      "as": "২০২৫ চনৰ নৱেম্বৰত মেইটিওৱাই কোন প্ৰকল্পৰ অধীনত চিএছআইচি ১.০ আৰম্ভ কৰে"
+      "as": "2025 চনৰ নৱেম্বৰত মেইটিওৱাই কোন প্ৰকল্পৰ অধীনত চিএছআইচি 1.0 আৰম্ভ কৰে"
     },
     "options": [
       {
@@ -6352,7 +6352,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "The Cyber Security Innovation Challenge 1.0 was launched under the Information Security Education and Awareness Project.",
-      "as": "চাইবাৰ সুৰক্ষা ইন্ন'ভেশ্যন চেলেঞ্জ ১.০ তথ্য সুৰক্ষা শিক্ষা আৰু সজাগতা প্ৰকল্পৰ অধীনত আৰম্ভ কৰা হয়।"
+      "as": "চাইবাৰ সুৰক্ষা ইন্ন'ভেশ্যন চেলেঞ্জ 1.0 তথ্য সুৰক্ষা শিক্ষা আৰু সজাগতা প্ৰকল্পৰ অধীনত আৰম্ভ কৰা হয়।"
     }
   },
   {
@@ -6360,30 +6360,30 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "The National Commission for Women launched which 24x7 helpline in November 2025",
-      "as": "২০২৫ চনৰ নৱেম্বৰত ৰাষ্ট্ৰীয় মহিলা আয়োগে কোন ২৪×৭ হেল্পলাইন আৰম্ভ কৰে"
+      "as": "2025 চনৰ নৱেম্বৰত ৰাষ্ট্ৰীয় মহিলা আয়োগে কোন 24×7 হেল্পলাইন আৰম্ভ কৰে"
     },
     "options": [
       {
         "en": "181",
-        "as": "১৮১"
+        "as": "181"
       },
       {
         "en": "112",
-        "as": "১১২"
+        "as": "112"
       },
       {
         "en": "14490",
-        "as": "১৪৪৯০"
+        "as": "14490"
       },
       {
         "en": "1098",
-        "as": "১০৯৮"
+        "as": "1098"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The NCW launched the 14490 short-code helpline for women in distress.",
-      "as": "এনচিডব্লিউৱে বিপদত পৰা মহিলাৰ বাবে ১৪৪৯০ চৰ্ট-ক'ড হেল্পলাইন আৰম্ভ কৰে।"
+      "as": "এনচিডব্লিউৱে বিপদত পৰা মহিলাৰ বাবে 14490 চৰ্ট-ক'ড হেল্পলাইন আৰম্ভ কৰে।"
     }
   },
   {
@@ -6391,7 +6391,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "The e-Jagriti portal, which resolved over 1.27 lakh cases, works under which department",
-      "as": "১.২৭ লাখৰো অধিক গোচৰ সমাধান কৰা ই-জাগৃতি পৰ্টেল কোন বিভাগৰ অধীনত কাম কৰে"
+      "as": "1.27 লাখৰো অধিক গোচৰ সমাধান কৰা ই-জাগৃতি পৰ্টেল কোন বিভাগৰ অধীনত কাম কৰে"
     },
     "options": [
       {
@@ -6422,7 +6422,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "RBL Bank launched which two premium credit cards in November 2025",
-      "as": "২০২৫ চনৰ নৱেম্বৰত আৰবিএল বেংকে কোন দুখন প্ৰিমিয়াম ক্ৰেডিট কাৰ্ড আৰম্ভ কৰে"
+      "as": "2025 চনৰ নৱেম্বৰত আৰবিএল বেংকে কোন দুখন প্ৰিমিয়াম ক্ৰেডিট কাৰ্ড আৰম্ভ কৰে"
     },
     "options": [
       {
@@ -6453,7 +6453,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "South Indian Bank launched which savings account exclusively for women in November 2025",
-      "as": "২০২৫ চনৰ নৱেম্বৰত ছাউথ ইণ্ডিয়ান বেংকে মহিলাৰ বাবে একান্তভাৱে কোন সঞ্চয়ী একাউণ্ট আৰম্ভ কৰে"
+      "as": "2025 চনৰ নৱেম্বৰত ছাউথ ইণ্ডিয়ান বেংকে মহিলাৰ বাবে একান্তভাৱে কোন সঞ্চয়ী একাউণ্ট আৰম্ভ কৰে"
     },
     "options": [
       {
@@ -6484,7 +6484,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "PayU received RBI approval in November 2025 to operate as which type of entity",
-      "as": "২০২৫ চনৰ নৱেম্বৰত পায়ুৱে কোন ধৰণৰ সংস্থা হিচাপে কাম কৰিবলৈ আৰবিআইৰ অনুমোদন লাভ কৰে"
+      "as": "2025 চনৰ নৱেম্বৰত পায়ুৱে কোন ধৰণৰ সংস্থা হিচাপে কাম কৰিবলৈ আৰবিআইৰ অনুমোদন লাভ কৰে"
     },
     "options": [
       {
@@ -6538,7 +6538,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "The Watershed Mahotsav was launched in Guntur, Andhra Pradesh, on 11 November 2025.",
-      "as": "ৱাটাৰশেড মহোৎসৱ ২০২৫ চনৰ ১১ নৱেম্বৰত অন্ধ্ৰ প্ৰদেশৰ গুণ্টুৰত আৰম্ভ কৰা হয়।"
+      "as": "ৱাটাৰশেড মহোৎসৱ 2025 চনৰ 11 নৱেম্বৰত অন্ধ্ৰ প্ৰদেশৰ গুণ্টুৰত আৰম্ভ কৰা হয়।"
     }
   },
   {
@@ -6577,16 +6577,16 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "ISRO conducted a key parachute test for which mission in Uttar Pradesh in November 2025",
-      "as": "২০২৫ চনৰ নৱেম্বৰত ইছৰ'ই উত্তৰ প্ৰদেশত কোন অভিযানৰ বাবে মূল পেৰাছুট পৰীক্ষা সম্পন্ন কৰে"
+      "as": "2025 চনৰ নৱেম্বৰত ইছৰ'ই উত্তৰ প্ৰদেশত কোন অভিযানৰ বাবে মূল পেৰাছুট পৰীক্ষা সম্পন্ন কৰে"
     },
     "options": [
       {
         "en": "Chandrayaan-4",
-        "as": "চন্দ্ৰযান-৪"
+        "as": "চন্দ্ৰযান-4"
       },
       {
         "en": "Aditya-L2",
-        "as": "আদিত্য-এল২"
+        "as": "আদিত্য-এল2"
       },
       {
         "en": "Gaganyaan",
@@ -6608,30 +6608,30 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "Prime Minister Narendra Modi launched a research fund of how much at ESTIC 2025",
-      "as": "প্ৰধানমন্ত্ৰী নৰেন্দ্ৰ মোদীয়ে ইষ্টিক ২০২৫ত কিমান গৱেষণা পুঁজি আৰম্ভ কৰে"
+      "as": "প্ৰধানমন্ত্ৰী নৰেন্দ্ৰ মোদীয়ে ইষ্টিক 2025ত কিমান গৱেষণা পুঁজি আৰম্ভ কৰে"
     },
     "options": [
       {
         "en": "Rs 50,000 crore",
-        "as": "৫০,০০০ কোটি টকা"
+        "as": "50,000 কোটি টকা"
       },
       {
         "en": "Rs 2 lakh crore",
-        "as": "২ লাখ কোটি টকা"
+        "as": "2 লাখ কোটি টকা"
       },
       {
         "en": "Rs 75,000 crore",
-        "as": "৭৫,০০০ কোটি টকা"
+        "as": "75,000 কোটি টকা"
       },
       {
         "en": "Rs 1 lakh crore",
-        "as": "১ লাখ কোটি টকা"
+        "as": "1 লাখ কোটি টকা"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "PM Modi launched a Rs 1 lakh crore Research, Development and Innovation (RDI) scheme fund.",
-      "as": "প্ৰধানমন্ত্ৰী মোদীয়ে ১ লাখ কোটি টকাৰ গৱেষণা, উন্নয়ন আৰু উদ্ভাৱন (আৰডিআই) আঁচনি পুঁজি আৰম্ভ কৰে।"
+      "as": "প্ৰধানমন্ত্ৰী মোদীয়ে 1 লাখ কোটি টকাৰ গৱেষণা, উন্নয়ন আৰু উদ্ভাৱন (আৰডিআই) আঁচনি পুঁজি আৰম্ভ কৰে।"
     }
   },
   {
@@ -6652,7 +6652,7 @@ module.exports = { questions: [
       },
       {
         "en": "Bharat 6G Mission",
-        "as": "ভাৰত ৬জি মিছন"
+        "as": "ভাৰত 6জি মিছন"
       },
       {
         "en": "National Quantum Mission",
@@ -6670,30 +6670,30 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "According to UNEP's Emissions Gap Report 2025, global greenhouse gas emissions reached what record in 2024",
-      "as": "ইউএনইপিৰ নিৰ্গমন ব্যৱধান প্ৰতিবেদন ২০২৫ অনুসৰি ২০২৪ চনত বিশ্বৰ সেউজগৃহ গেছ নিৰ্গমন কিমান অভিলেখত উপনীত হয়"
+      "as": "ইউএনইপিৰ নিৰ্গমন ব্যৱধান প্ৰতিবেদন 2025 অনুসৰি 2024 চনত বিশ্বৰ সেউজগৃহ গেছ নিৰ্গমন কিমান অভিলেখত উপনীত হয়"
     },
     "options": [
       {
         "en": "57.7 GtCO2e",
-        "as": "৫৭.৭ গিগাটন কাৰ্বন ডাইঅক্সাইড সমতুল্য"
+        "as": "57.7 গিগাটন কাৰ্বন ডাইঅক্সাইড সমতুল্য"
       },
       {
         "en": "47.7 GtCO2e",
-        "as": "৪৭.৭ গিগাটন"
+        "as": "47.7 গিগাটন"
       },
       {
         "en": "67.7 GtCO2e",
-        "as": "৬৭.৭ গিগাটন"
+        "as": "67.7 গিগাটন"
       },
       {
         "en": "37.7 GtCO2e",
-        "as": "৩৭.৭ গিগাটন"
+        "as": "37.7 গিগাটন"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "UNEP's 16th Emissions Gap Report recorded 57.7 GtCO2e in 2024.",
-      "as": "ইউএনইপিৰ ১৬ সংখ্যক নিৰ্গমন ব্যৱধান প্ৰতিবেদনে ২০২৪ চনত ৫৭.৭ গিগাটন কাৰ্বন ডাইঅক্সাইড সমতুল্য লিপিবদ্ধ কৰে।"
+      "as": "ইউএনইপিৰ 16 সংখ্যক নিৰ্গমন ব্যৱধান প্ৰতিবেদনে 2024 চনত 57.7 গিগাটন কাৰ্বন ডাইঅক্সাইড সমতুল্য লিপিবদ্ধ কৰে।"
     }
   },
   {
@@ -6701,7 +6701,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "Nvidia joined which Indian alliance as a founding member in November 2025",
-      "as": "২০২৫ চনৰ নৱেম্বৰত এনভিডিয়াই কোন ভাৰতীয় মিত্ৰজোঁটত প্ৰতিষ্ঠাপক সদস্য হিচাপে যোগ দিয়ে"
+      "as": "2025 চনৰ নৱেম্বৰত এনভিডিয়াই কোন ভাৰতীয় মিত্ৰজোঁটত প্ৰতিষ্ঠাপক সদস্য হিচাপে যোগ দিয়ে"
     },
     "options": [
       {
@@ -6724,7 +6724,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "Nvidia joined the India Deep Tech Alliance, which raised over USD 850 million.",
-      "as": "এনভিডিয়াই ইণ্ডিয়া ডিপ টেক এলায়েন্সত যোগ দিয়ে, যিয়ে ৮৫০ মিলিয়ন আমেৰিকান ডলাৰৰো অধিক পুঁজি সংগ্ৰহ কৰে।"
+      "as": "এনভিডিয়াই ইণ্ডিয়া ডিপ টেক এলায়েন্সত যোগ দিয়ে, যিয়ে 850 মিলিয়ন আমেৰিকান ডলাৰৰো অধিক পুঁজি সংগ্ৰহ কৰে।"
     }
   },
   {
@@ -6732,20 +6732,20 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "The Copernicus Sentinel-1D satellite was launched aboard which rocket",
-      "as": "ক'পাৰনিকাছ ছেণ্টিনেল-১ডি উপগ্ৰহ কোন ৰকেটেৰে উৎক্ষেপণ কৰা হয়"
+      "as": "ক'পাৰনিকাছ ছেণ্টিনেল-1ডি উপগ্ৰহ কোন ৰকেটেৰে উৎক্ষেপণ কৰা হয়"
     },
     "options": [
       {
         "en": "Falcon 9",
-        "as": "ফালকন ৯"
+        "as": "ফালকন 9"
       },
       {
         "en": "PSLV-C60",
-        "as": "পিএছএলভি-চি৬০"
+        "as": "পিএছএলভি-চি60"
       },
       {
         "en": "Ariane 6",
-        "as": "এৰিয়ান ৬"
+        "as": "এৰিয়ান 6"
       },
       {
         "en": "Soyuz",
@@ -6755,7 +6755,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "ESA and Arianespace launched Sentinel-1D aboard an Ariane 6 rocket from French Guiana.",
-      "as": "ইএছএ আৰু এৰিয়ানস্পেছে ফ্ৰেঞ্চ গায়ানাৰ পৰা এৰিয়ান ৬ ৰকেটেৰে ছেণ্টিনেল-১ডি উৎক্ষেপণ কৰে।"
+      "as": "ইএছএ আৰু এৰিয়ানস্পেছে ফ্ৰেঞ্চ গায়ানাৰ পৰা এৰিয়ান 6 ৰকেটেৰে ছেণ্টিনেল-1ডি উৎক্ষেপণ কৰে।"
     }
   },
   {
@@ -6763,7 +6763,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "Toshiba delivered India's first 220kV mobile GIS system to which organisation",
-      "as": "টোছিবাই ভাৰতৰ প্ৰথম ২২০ কেভি ম'বাইল জিআইএছ প্ৰণালী কোন সংস্থাক প্ৰদান কৰে"
+      "as": "টোছিবাই ভাৰতৰ প্ৰথম 220 কেভি ম'বাইল জিআইএছ প্ৰণালী কোন সংস্থাক প্ৰদান কৰে"
     },
     "options": [
       {
@@ -6786,7 +6786,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "Toshiba delivered the indigenously manufactured 220kV Mobile Gas-Insulated Switchgear to POWERGRID.",
-      "as": "টোছিবাই দেশীয়ভাৱে নিৰ্মিত ২২০ কেভি ম'বাইল গেছ-ইনছুলেটেড ছুইচগিয়াৰ পাৱাৰগ্ৰিডক প্ৰদান কৰে।"
+      "as": "টোছিবাই দেশীয়ভাৱে নিৰ্মিত 220 কেভি ম'বাইল গেছ-ইনছুলেটেড ছুইচগিয়াৰ পাৱাৰগ্ৰিডক প্ৰদান কৰে।"
     }
   },
   {
@@ -6825,16 +6825,16 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "The Department of Telecommunications released which plan effective from 30 December 2025",
-      "as": "দূৰসংযোগ বিভাগে ২০২৫ চনৰ ৩০ ডিচেম্বৰৰ পৰা কাৰ্যকৰী কোন পৰিকল্পনা মুকলি কৰে"
+      "as": "দূৰসংযোগ বিভাগে 2025 চনৰ 30 ডিচেম্বৰৰ পৰা কাৰ্যকৰী কোন পৰিকল্পনা মুকলি কৰে"
     },
     "options": [
       {
         "en": "National Telecom Policy 2025",
-        "as": "ৰাষ্ট্ৰীয় দূৰসংযোগ নীতি ২০২৫"
+        "as": "ৰাষ্ট্ৰীয় দূৰসংযোগ নীতি 2025"
       },
       {
         "en": "National Frequency Allocation Plan 2025",
-        "as": "ৰাষ্ট্ৰীয় কম্পাঙ্ক বিতৰণ পৰিকল্পনা ২০২৫"
+        "as": "ৰাষ্ট্ৰীয় কম্পাঙ্ক বিতৰণ পৰিকল্পনা 2025"
       },
       {
         "en": "Bharat Spectrum Plan",
@@ -6848,7 +6848,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "The DoT released NFAP-2025 to administer spectrum management.",
-      "as": "দূৰসংযোগ বিভাগে স্পেক্ট্ৰাম পৰিচালনাৰ বাবে এনএফএপি-২০২৫ মুকলি কৰে।"
+      "as": "দূৰসংযোগ বিভাগে স্পেক্ট্ৰাম পৰিচালনাৰ বাবে এনএফএপি-2025 মুকলি কৰে।"
     }
   },
   {
@@ -6856,30 +6856,30 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "The RBI's Report on Trend and Progress of Banking in India 2024-25 was released under which section of the Banking Regulation Act",
-      "as": "আৰবিআইৰ বেংকিং প্ৰৱণতা আৰু অগ্ৰগতি প্ৰতিবেদন ২০২৪-২৫ বেংকিং নিয়ন্ত্ৰণ আইনৰ কোন ধাৰাৰ অধীনত মুকলি কৰা হয়"
+      "as": "আৰবিআইৰ বেংকিং প্ৰৱণতা আৰু অগ্ৰগতি প্ৰতিবেদন 2024-25 বেংকিং নিয়ন্ত্ৰণ আইনৰ কোন ধাৰাৰ অধীনত মুকলি কৰা হয়"
     },
     "options": [
       {
         "en": "Section 36(2)",
-        "as": "ধাৰা ৩৬(২)"
+        "as": "ধাৰা 36(2)"
       },
       {
         "en": "Section 42(1)",
-        "as": "ধাৰা ৪২(১)"
+        "as": "ধাৰা 42(1)"
       },
       {
         "en": "Section 24",
-        "as": "ধাৰা ২৪"
+        "as": "ধাৰা 24"
       },
       {
         "en": "Section 45",
-        "as": "ধাৰা ৪৫"
+        "as": "ধাৰা 45"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The report was released under Section 36(2) of the Banking Regulation Act, 1949.",
-      "as": "প্ৰতিবেদনখন ১৯৪৯ চনৰ বেংকিং নিয়ন্ত্ৰণ আইনৰ ধাৰা ৩৬(২)ৰ অধীনত মুকলি কৰা হয়।"
+      "as": "প্ৰতিবেদনখন 1949 চনৰ বেংকিং নিয়ন্ত্ৰণ আইনৰ ধাৰা 36(2)ৰ অধীনত মুকলি কৰা হয়।"
     }
   },
   {
@@ -6887,7 +6887,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "Rediff.com received NPCI approval for which licence in December 2025",
-      "as": "২০২৫ চনৰ ডিচেম্বৰত ৰেডিফ.কমে এনপিচিআইৰ পৰা কোন অনুজ্ঞাপত্ৰৰ অনুমোদন লাভ কৰে"
+      "as": "2025 চনৰ ডিচেম্বৰত ৰেডিফ.কমে এনপিচিআইৰ পৰা কোন অনুজ্ঞাপত্ৰৰ অনুমোদন লাভ কৰে"
     },
     "options": [
       {
@@ -6918,7 +6918,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "IDFC First Bank launched which invitation-only metal credit card in December 2025",
-      "as": "২০২৫ চনৰ ডিচেম্বৰত আইডিএফচি ফাৰ্ষ্ট বেংকে কোন আমন্ত্ৰণ-মাত্ৰ মেটেল ক্ৰেডিট কাৰ্ড আৰম্ভ কৰে"
+      "as": "2025 চনৰ ডিচেম্বৰত আইডিএফচি ফাৰ্ষ্ট বেংকে কোন আমন্ত্ৰণ-মাত্ৰ মেটেল ক্ৰেডিট কাৰ্ড আৰম্ভ কৰে"
     },
     "options": [
       {
@@ -6980,7 +6980,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "The Centre of Excellence inaugurated in Jharkhand in December 2025 was under which mission",
-      "as": "২০২৫ চনৰ ডিচেম্বৰত ঝাৰখণ্ডত উদ্বোধন কৰা উৎকৰ্ষতা কেন্দ্ৰ কোন মিছনৰ অধীনত আছিল"
+      "as": "2025 চনৰ ডিচেম্বৰত ঝাৰখণ্ডত উদ্বোধন কৰা উৎকৰ্ষতা কেন্দ্ৰ কোন মিছনৰ অধীনত আছিল"
     },
     "options": [
       {
@@ -7011,30 +7011,30 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "ISRO launched the BlueBird Block-2 satellite using which launch vehicle",
-      "as": "ইছৰ'ই ব্লুবাৰ্ড ব্লক-২ উপগ্ৰহ কোন উৎক্ষেপণ বাহনেৰে উৎক্ষেপণ কৰে"
+      "as": "ইছৰ'ই ব্লুবাৰ্ড ব্লক-2 উপগ্ৰহ কোন উৎক্ষেপণ বাহনেৰে উৎক্ষেপণ কৰে"
     },
     "options": [
       {
         "en": "LVM3-M6",
-        "as": "এলভিএম৩-এম৬"
+        "as": "এলভিএম3-এম6"
       },
       {
         "en": "PSLV-C61",
-        "as": "পিএছএলভি-চি৬১"
+        "as": "পিএছএলভি-চি61"
       },
       {
         "en": "GSLV-F16",
-        "as": "জিএছএলভি-এফ১৬"
+        "as": "জিএছএলভি-এফ16"
       },
       {
         "en": "SSLV-D3",
-        "as": "এছএছএলভি-ডি৩"
+        "as": "এছএছএলভি-ডি3"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "BlueBird Block-2 was launched aboard LVM3-M6 from Sriharikota on 24 December 2025.",
-      "as": "ব্লুবাৰ্ড ব্লক-২ ২০২৫ চনৰ ২৪ ডিচেম্বৰত শ্ৰীহৰিকোটাৰ পৰা এলভিএম৩-এম৬েৰে উৎক্ষেপণ কৰা হয়।"
+      "as": "ব্লুবাৰ্ড ব্লক-2 2025 চনৰ 24 ডিচেম্বৰত শ্ৰীহৰিকোটাৰ পৰা এলভিএম3-এম6েৰে উৎক্ষেপণ কৰা হয়।"
     }
   },
   {
@@ -7073,7 +7073,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "DPIIT launched a digital module in December 2025 to generate which document online",
-      "as": "ডিপিআইআইটিয়ে ২০২৫ চনৰ ডিচেম্বৰত কোন নথি অনলাইনত সৃষ্টি কৰিবলৈ ডিজিটেল মডিউল আৰম্ভ কৰে"
+      "as": "ডিপিআইআইটিয়ে 2025 চনৰ ডিচেম্বৰত কোন নথি অনলাইনত সৃষ্টি কৰিবলৈ ডিজিটেল মডিউল আৰম্ভ কৰে"
     },
     "options": [
       {
@@ -7082,7 +7082,7 @@ module.exports = { questions: [
       },
       {
         "en": "e-B-4 visa sponsorship letters",
-        "as": "ই-বি-৪ ভিছা পৃষ্ঠপোষকতা পত্ৰ"
+        "as": "ই-বি-4 ভিছা পৃষ্ঠপোষকতা পত্ৰ"
       },
       {
         "en": "e-Visas",
@@ -7096,7 +7096,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "The module lets Indian companies generate sponsorship letters for e-B-4 visas online.",
-      "as": "মডিউলটোৱে ভাৰতীয় কোম্পানীসমূহক ই-বি-৪ ভিছাৰ বাবে পৃষ্ঠপোষকতা পত্ৰ অনলাইনত সৃষ্টি কৰিবলৈ দিয়ে।"
+      "as": "মডিউলটোৱে ভাৰতীয় কোম্পানীসমূহক ই-বি-4 ভিছাৰ বাবে পৃষ্ঠপোষকতা পত্ৰ অনলাইনত সৃষ্টি কৰিবলৈ দিয়ে।"
     }
   },
   {
@@ -7228,7 +7228,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "The Apex Council meeting under the Bharat 6G Mission was chaired by which Union Minister",
-      "as": "ভাৰত ৬জি মিছনৰ অধীনত শীৰ্ষ পৰিষদ সভাত কোন কেন্দ্ৰীয় মন্ত্ৰীয়ে অধ্যক্ষতা কৰে"
+      "as": "ভাৰত 6জি মিছনৰ অধীনত শীৰ্ষ পৰিষদ সভাত কোন কেন্দ্ৰীয় মন্ত্ৰীয়ে অধ্যক্ষতা কৰে"
     },
     "options": [
       {
@@ -7251,7 +7251,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "Communications Minister Jyotiraditya Scindia chaired the Bharat 6G Apex Council meeting.",
-      "as": "দূৰসংযোগ মন্ত্ৰী জ্যোতিৰাদিত্য সিন্ধিয়াই ভাৰত ৬জি শীৰ্ষ পৰিষদ সভাত অধ্যক্ষতা কৰে।"
+      "as": "দূৰসংযোগ মন্ত্ৰী জ্যোতিৰাদিত্য সিন্ধিয়াই ভাৰত 6জি শীৰ্ষ পৰিষদ সভাত অধ্যক্ষতা কৰে।"
     }
   },
   {
@@ -7352,7 +7352,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "Wise launched which product in India in December 2025",
-      "as": "ৱাইছে ২০২৫ চনৰ ডিচেম্বৰত ভাৰতত কোন সামগ্ৰী আৰম্ভ কৰে"
+      "as": "ৱাইছে 2025 চনৰ ডিচেম্বৰত ভাৰতত কোন সামগ্ৰী আৰম্ভ কৰে"
     },
     "options": [
       {
@@ -7383,30 +7383,30 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "The Government of India approved what percentage of Sustainable Aviation Fuel blending for international flights by 2030",
-      "as": "ভাৰত চৰকাৰে ২০৩০ চনলৈ আন্তৰ্জাতিক উৰণৰ বাবে কিমান শতাংশ টেকসই বিমান ইন্ধন মিহলি কৰাৰ লক্ষ্য অনুমোদন কৰে"
+      "as": "ভাৰত চৰকাৰে 2030 চনলৈ আন্তৰ্জাতিক উৰণৰ বাবে কিমান শতাংশ টেকসই বিমান ইন্ধন মিহলি কৰাৰ লক্ষ্য অনুমোদন কৰে"
     },
     "options": [
       {
         "en": "5 per cent",
-        "as": "৫ শতাংশ"
+        "as": "5 শতাংশ"
       },
       {
         "en": "10 per cent",
-        "as": "১০ শতাংশ"
+        "as": "10 শতাংশ"
       },
       {
         "en": "2 per cent",
-        "as": "২ শতাংশ"
+        "as": "2 শতাংশ"
       },
       {
         "en": "20 per cent",
-        "as": "২০ শতাংশ"
+        "as": "20 শতাংশ"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "India approved a 5 per cent SAF blend for international flights by 2030.",
-      "as": "ভাৰতে ২০৩০ চনলৈ আন্তৰ্জাতিক উৰণৰ বাবে ৫ শতাংশ টেকসই বিমান ইন্ধন মিহলি কৰাৰ লক্ষ্য অনুমোদন কৰে।"
+      "as": "ভাৰতে 2030 চনলৈ আন্তৰ্জাতিক উৰণৰ বাবে 5 শতাংশ টেকসই বিমান ইন্ধন মিহলি কৰাৰ লক্ষ্য অনুমোদন কৰে।"
     }
   },
   {
@@ -7507,7 +7507,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "LIC launched which two insurance products in December 2025",
-      "as": "এলআইচিয়ে ২০২৫ চনৰ ডিচেম্বৰত কোন দুটা বীমা সামগ্ৰী আৰম্ভ কৰে"
+      "as": "এলআইচিয়ে 2025 চনৰ ডিচেম্বৰত কোন দুটা বীমা সামগ্ৰী আৰম্ভ কৰে"
     },
     "options": [
       {
@@ -7530,7 +7530,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "LIC launched Protection Plus (Plan 886) and Bima Kavach (Plan 887).",
-      "as": "এলআইচিয়ে প্ৰটেকশ্যন প্লাছ (প্লান ৮৮৬) আৰু বীমা কবচ (প্লান ৮৮৭) আৰম্ভ কৰে।"
+      "as": "এলআইচিয়ে প্ৰটেকশ্যন প্লাছ (প্লান 886) আৰু বীমা কবচ (প্লান 887) আৰম্ভ কৰে।"
     }
   },
   {
@@ -7538,7 +7538,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "The Government of India notified which mineral as a critical and strategic mineral in January 2026",
-      "as": "২০২৬ চনৰ জানুৱাৰীত ভাৰত চৰকাৰে কোন খনিজক জটিল আৰু কৌশলগত খনিজ হিচাপে অধিসূচিত কৰে"
+      "as": "2026 চনৰ জানুৱাৰীত ভাৰত চৰকাৰে কোন খনিজক জটিল আৰু কৌশলগত খনিজ হিচাপে অধিসূচিত কৰে"
     },
     "options": [
       {
@@ -7561,7 +7561,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "Coking coal was notified as a critical and strategic mineral under the MMDR Act, 1957.",
-      "as": "এমএমডিআৰ আইন, ১৯৫৭ৰ অধীনত ককিং কয়লাক জটিল আৰু কৌশলগত খনিজ হিচাপে অধিসূচিত কৰা হয়।"
+      "as": "এমএমডিআৰ আইন, 1957ৰ অধীনত ককিং কয়লাক জটিল আৰু কৌশলগত খনিজ হিচাপে অধিসূচিত কৰা হয়।"
     }
   },
   {
@@ -7569,7 +7569,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "MoSPI operationalised which portal for monitoring central sector infrastructure projects in January 2026",
-      "as": "২০২৬ চনৰ জানুৱাৰীত এমঅ'এছপিআইয়ে কেন্দ্ৰীয় খণ্ডৰ আন্তঃগাঁথনি প্ৰকল্প নিৰীক্ষণৰ বাবে কোন পৰ্টেল কাৰ্যকৰী কৰে"
+      "as": "2026 চনৰ জানুৱাৰীত এমঅ'এছপিআইয়ে কেন্দ্ৰীয় খণ্ডৰ আন্তঃগাঁথনি প্ৰকল্প নিৰীক্ষণৰ বাবে কোন পৰ্টেল কাৰ্যকৰী কৰে"
     },
     "options": [
       {
@@ -7600,7 +7600,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "RBI approved Punjab and Sind Bank to open a branch at IFSC in which city in January 2026",
-      "as": "২০২৬ চনৰ জানুৱাৰীত আৰবিআইয়ে পাঞ্জাব এণ্ড সিন্ধ বেংকক কোন চহৰৰ আইএফএছচিত শাখা খুলিবলৈ অনুমোদন দিয়ে"
+      "as": "2026 চনৰ জানুৱাৰীত আৰবিআইয়ে পাঞ্জাব এণ্ড সিন্ধ বেংকক কোন চহৰৰ আইএফএছচিত শাখা খুলিবলৈ অনুমোদন দিয়ে"
     },
     "options": [
       {
@@ -7631,7 +7631,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "Who presented Kerala's FY27 budget in January 2026",
-      "as": "২০২৬ চনৰ জানুৱাৰীত কেৰালাৰ ২০২৬-২৭ বৰ্ষৰ বাজেট কোনে উপস্থাপন কৰে"
+      "as": "2026 চনৰ জানুৱাৰীত কেৰালাৰ 2026-27 বৰ্ষৰ বাজেট কোনে উপস্থাপন কৰে"
     },
     "options": [
       {
@@ -7654,7 +7654,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "Kerala Finance Minister K. N. Balagopal presented the people-focused FY27 budget.",
-      "as": "কেৰালাৰ অৰ্থমন্ত্ৰী কে. এন. বালাগোপালে জনকেন্দ্ৰিক ২০২৬-২৭ বাজেট উপস্থাপন কৰে।"
+      "as": "কেৰালাৰ অৰ্থমন্ত্ৰী কে. এন. বালাগোপালে জনকেন্দ্ৰিক 2026-27 বাজেট উপস্থাপন কৰে।"
     }
   },
   {
@@ -7662,7 +7662,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "Rajasthan launched which digital governance platform in January 2026 to monitor development projects",
-      "as": "২০২৬ চনৰ জানুৱাৰীত ৰাজস্থানে উন্নয়ন প্ৰকল্প নিৰীক্ষণৰ বাবে কোন ডিজিটেল শাসন মঞ্চ আৰম্ভ কৰে"
+      "as": "2026 চনৰ জানুৱাৰীত ৰাজস্থানে উন্নয়ন প্ৰকল্প নিৰীক্ষণৰ বাবে কোন ডিজিটেল শাসন মঞ্চ আৰম্ভ কৰে"
     },
     "options": [
       {
@@ -7693,7 +7693,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "The World Bank approved Rs 5,700 crore for which Haryana project in January 2026",
-      "as": "২০২৬ চনৰ জানুৱাৰীত বিশ্ব বেংকে হাৰিয়ানাৰ কোন প্ৰকল্পৰ বাবে ৫,৭০০ কোটি টকা অনুমোদন কৰে"
+      "as": "2026 চনৰ জানুৱাৰীত বিশ্ব বেংকে হাৰিয়ানাৰ কোন প্ৰকল্পৰ বাবে 5,700 কোটি টকা অনুমোদন কৰে"
     },
     "options": [
       {
@@ -7729,25 +7729,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "26 January",
-        "as": "২৬ জানুৱাৰী"
+        "as": "26 জানুৱাৰী"
       },
       {
         "en": "15 January",
-        "as": "১৫ জানুৱাৰী"
+        "as": "15 জানুৱাৰী"
       },
       {
         "en": "30 January",
-        "as": "৩০ জানুৱাৰী"
+        "as": "30 জানুৱাৰী"
       },
       {
         "en": "25 January",
-        "as": "২৫ জানুৱাৰী"
+        "as": "25 জানুৱাৰী"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "National Voters' Day marks the establishment of the Election Commission of India in 1950.",
-      "as": "ৰাষ্ট্ৰীয় ভোটাৰ দিৱসে ১৯৫০ চনত ভাৰতীয় নিৰ্বাচন আয়োগ স্থাপন স্মৰণ কৰে।"
+      "as": "ৰাষ্ট্ৰীয় ভোটাৰ দিৱসে 1950 চনত ভাৰতীয় নিৰ্বাচন আয়োগ স্থাপন স্মৰণ কৰে।"
     }
   },
   {
@@ -7786,30 +7786,30 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "India Post launched which two new products in January 2026",
-      "as": "ইণ্ডিয়া পোষ্টে ২০২৬ চনৰ জানুৱাৰীত কোন দুটা নতুন সামগ্ৰী আৰম্ভ কৰে"
+      "as": "ইণ্ডিয়া পোষ্টে 2026 চনৰ জানুৱাৰীত কোন দুটা নতুন সামগ্ৰী আৰম্ভ কৰে"
     },
     "options": [
       {
         "en": "Speed Post 24 and Speed Post 48",
-        "as": "স্পীড পোষ্ট ২৪ আৰু স্পীড পোষ্ট ৪৮"
+        "as": "স্পীড পোষ্ট 24 আৰু স্পীড পোষ্ট 48"
       },
       {
         "en": "Express Post 12 and 24",
-        "as": "এক্সপ্ৰেছ পোষ্ট ১২ আৰু ২৪"
+        "as": "এক্সপ্ৰেছ পোষ্ট 12 আৰু 24"
       },
       {
         "en": "Rapid Post 24 and 72",
-        "as": "ৰেপিড পোষ্ট ২৪ আৰু ৭২"
+        "as": "ৰেপিড পোষ্ট 24 আৰু 72"
       },
       {
         "en": "Fast Post 24 and 48",
-        "as": "ফাষ্ট পোষ্ট ২৪ আৰু ৪৮"
+        "as": "ফাষ্ট পোষ্ট 24 আৰু 48"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Union Minister Jyotiraditya Scindia announced Speed Post 24 and Speed Post 48.",
-      "as": "কেন্দ্ৰীয় মন্ত্ৰী জ্যোতিৰাদিত্য সিন্ধিয়াই স্পীড পোষ্ট ২৪ আৰু স্পীড পোষ্ট ৪৮ ঘোষণা কৰে।"
+      "as": "কেন্দ্ৰীয় মন্ত্ৰী জ্যোতিৰাদিত্য সিন্ধিয়াই স্পীড পোষ্ট 24 আৰু স্পীড পোষ্ট 48 ঘোষণা কৰে।"
     }
   },
   {
@@ -7817,7 +7817,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "GAIL and PNGRB launched which campaign under National PNG Drive 2.0",
-      "as": "গেইল আৰু পিএনজিআৰবিয়ে ৰাষ্ট্ৰীয় পিএনজি ড্ৰাইভ ২.০ৰ অধীনত কোন অভিযান আৰম্ভ কৰে"
+      "as": "গেইল আৰু পিএনজিআৰবিয়ে ৰাষ্ট্ৰীয় পিএনজি ড্ৰাইভ 2.0ৰ অধীনত কোন অভিযান আৰম্ভ কৰে"
     },
     "options": [
       {
@@ -7840,7 +7840,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "The #NonStopZindagi campaign ran from 1 January 2026 under the National PNG Drive 2.0.",
-      "as": "#ননষ্টপজিন্দগী অভিযান ২০২৬ চনৰ ১ জানুৱাৰীৰ পৰা ৰাষ্ট্ৰীয় পিএনজি ড্ৰাইভ ২.০ৰ অধীনত চলিছিল।"
+      "as": "#ননষ্টপজিন্দগী অভিযান 2026 চনৰ 1 জানুৱাৰীৰ পৰা ৰাষ্ট্ৰীয় পিএনজি ড্ৰাইভ 2.0ৰ অধীনত চলিছিল।"
     }
   },
   {
@@ -7902,7 +7902,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "HPCL commissioned the LC-Max facility in Visakhapatnam on 5 January 2026.",
-      "as": "এইচপিচিএলে ২০২৬ চনৰ ৫ জানুৱাৰীত বিশাখাপট্টনমত এলচি-মেক্স সুবিধা স্থাপন কৰে।"
+      "as": "এইচপিচিএলে 2026 চনৰ 5 জানুৱাৰীত বিশাখাপট্টনমত এলচি-মেক্স সুবিধা স্থাপন কৰে।"
     }
   },
   {
@@ -7910,7 +7910,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "NITI Aayog launched the 5th edition of which quarterly report in January 2026",
-      "as": "২০২৬ চনৰ জানুৱাৰীত নীতি আয়োগে কোন ত্ৰৈমাসিক প্ৰতিবেদনৰ ৫ম সংস্কৰণ মুকলি কৰে"
+      "as": "2026 চনৰ জানুৱাৰীত নীতি আয়োগে কোন ত্ৰৈমাসিক প্ৰতিবেদনৰ 5ম সংস্কৰণ মুকলি কৰে"
     },
     "options": [
       {
@@ -7933,7 +7933,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "NITI Aayog launched the 5th edition of the Trade Watch Quarterly report.",
-      "as": "নীতি আয়োগে ট্ৰেড ৱাচ ত্ৰৈমাসিক প্ৰতিবেদনৰ ৫ম সংস্কৰণ মুকলি কৰে।"
+      "as": "নীতি আয়োগে ট্ৰেড ৱাচ ত্ৰৈমাসিক প্ৰতিবেদনৰ 5ম সংস্কৰণ মুকলি কৰে।"
     }
   },
   {
@@ -7941,7 +7941,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "Federal Bank launched which refreshed brand identity in January 2026",
-      "as": "ফেডাৰেল বেংকে ২০২৬ চনৰ জানুৱাৰীত কোন নতুন ব্ৰেণ্ড পৰিচয় আৰম্ভ কৰে"
+      "as": "ফেডাৰেল বেংকে 2026 চনৰ জানুৱাৰীত কোন নতুন ব্ৰেণ্ড পৰিচয় আৰম্ভ কৰে"
     },
     "options": [
       {
@@ -7964,7 +7964,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "Federal Bank launched 'The Fortuna Wave' brand identity on 7 January 2026.",
-      "as": "ফেডাৰেল বেংকে ২০২৬ চনৰ ৭ জানুৱাৰীত 'দ্য ফৰ্চুনা ৱেভ' ব্ৰেণ্ড পৰিচয় আৰম্ভ কৰে।"
+      "as": "ফেডাৰেল বেংকে 2026 চনৰ 7 জানুৱাৰীত 'দ্য ফৰ্চুনা ৱেভ' ব্ৰেণ্ড পৰিচয় আৰম্ভ কৰে।"
     }
   },
   {
@@ -7972,7 +7972,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "President Droupadi Murmu launched initiatives under which programme on 1 January 2026",
-      "as": "ৰাষ্ট্ৰপতি দ্ৰৌপদী মুৰ্মুৱে ২০২৬ চনৰ ১ জানুৱাৰীত কোন কাৰ্যসূচীৰ অধীনত পদক্ষেপ আৰম্ভ কৰে"
+      "as": "ৰাষ্ট্ৰপতি দ্ৰৌপদী মুৰ্মুৱে 2026 চনৰ 1 জানুৱাৰীত কোন কাৰ্যসূচীৰ অধীনত পদক্ষেপ আৰম্ভ কৰে"
     },
     "options": [
       {
@@ -8003,7 +8003,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "The Pradhan Mantri Matru Vandana Yojana completed how many years on 1 January 2026",
-      "as": "প্ৰধানমন্ত্ৰী মাতৃ বন্দনা যোজনাই ২০২৬ চনৰ ১ জানুৱাৰীত কিমান বছৰ সম্পূৰ্ণ কৰে"
+      "as": "প্ৰধানমন্ত্ৰী মাতৃ বন্দনা যোজনাই 2026 চনৰ 1 জানুৱাৰীত কিমান বছৰ সম্পূৰ্ণ কৰে"
     },
     "options": [
       {
@@ -8034,7 +8034,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "MoSPI unveiled which mascot in January 2026",
-      "as": "এমঅ'এছপিআইয়ে ২০২৬ চনৰ জানুৱাৰীত কোন মাস্কট উন্মোচন কৰে"
+      "as": "এমঅ'এছপিআইয়ে 2026 চনৰ জানুৱাৰীত কোন মাস্কট উন্মোচন কৰে"
     },
     "options": [
       {
@@ -8065,30 +8065,30 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "The interest rates on Small Savings Schemes were kept unchanged for which quarter in December 2025",
-      "as": "২০২৫ চনৰ ডিচেম্বৰত কোন ত্ৰৈমাসিকৰ বাবে ক্ষুদ্ৰ সঞ্চয় আঁচনিৰ সুতৰ হাৰ অপৰিৱৰ্তিত ৰখা হয়"
+      "as": "2025 চনৰ ডিচেম্বৰত কোন ত্ৰৈমাসিকৰ বাবে ক্ষুদ্ৰ সঞ্চয় আঁচনিৰ সুতৰ হাৰ অপৰিৱৰ্তিত ৰখা হয়"
     },
     "options": [
       {
         "en": "Q3 FY26",
-        "as": "২০২৫-২৬ৰ তৃতীয় ত্ৰৈমাসিক"
+        "as": "2025-26ৰ তৃতীয় ত্ৰৈমাসিক"
       },
       {
         "en": "Q1 FY27",
-        "as": "২০২৬-২৭ৰ প্ৰথম ত্ৰৈমাসিক"
+        "as": "2026-27ৰ প্ৰথম ত্ৰৈমাসিক"
       },
       {
         "en": "Q4 FY26",
-        "as": "২০২৫-২৬ৰ চতুৰ্থ ত্ৰৈমাসিক"
+        "as": "2025-26ৰ চতুৰ্থ ত্ৰৈমাসিক"
       },
       {
         "en": "Q2 FY27",
-        "as": "২০২৬-২৭ৰ দ্বিতীয় ত্ৰৈমাসিক"
+        "as": "2026-27ৰ দ্বিতীয় ত্ৰৈমাসিক"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The Finance Ministry kept small savings scheme rates unchanged for Q4FY26.",
-      "as": "অৰ্থ মন্ত্ৰালয়ে ২০২৫-২৬ৰ চতুৰ্থ ত্ৰৈমাসিকৰ বাবে ক্ষুদ্ৰ সঞ্চয় আঁচনিৰ সুতৰ হাৰ অপৰিৱৰ্তিত ৰাখে।"
+      "as": "অৰ্থ মন্ত্ৰালয়ে 2025-26ৰ চতুৰ্থ ত্ৰৈমাসিকৰ বাবে ক্ষুদ্ৰ সঞ্চয় আঁচনিৰ সুতৰ হাৰ অপৰিৱৰ্তিত ৰাখে।"
     }
   },
   {
@@ -8096,7 +8096,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "ESIC extended the registration window for which scheme till 31 January 2026",
-      "as": "ইএছআইচিয়ে কোন আঁচনিৰ পঞ্জীয়নৰ সময়সীমা ২০২৬ চনৰ ৩১ জানুৱাৰীলৈ সম্প্ৰসাৰিত কৰে"
+      "as": "ইএছআইচিয়ে কোন আঁচনিৰ পঞ্জীয়নৰ সময়সীমা 2026 চনৰ 31 জানুৱাৰীলৈ সম্প্ৰসাৰিত কৰে"
     },
     "options": [
       {
@@ -8113,13 +8113,13 @@ module.exports = { questions: [
       },
       {
         "en": "SPREE 2025",
-        "as": "স্প্ৰী ২০২৫"
+        "as": "স্প্ৰী 2025"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "ESIC extended registration for the Scheme for Promotion of Registration of Employers (SPREE) 2025.",
-      "as": "ইএছআইচিয়ে নিয়োগকৰ্তা পঞ্জীয়ন প্ৰসাৰণ আঁচনি (স্প্ৰী) ২০২৫ৰ পঞ্জীয়ন ৩১ জানুৱাৰীলৈ সম্প্ৰসাৰিত কৰে।"
+      "as": "ইএছআইচিয়ে নিয়োগকৰ্তা পঞ্জীয়ন প্ৰসাৰণ আঁচনি (স্প্ৰী) 2025ৰ পঞ্জীয়ন 31 জানুৱাৰীলৈ সম্প্ৰসাৰিত কৰে।"
     }
   },
   {
@@ -8127,7 +8127,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "The 'Land Stack' portal launched in December 2025 is related to which subject",
-      "as": "২০২৫ চনৰ ডিচেম্বৰত আৰম্ভ কৰা 'লেণ্ড ষ্টেক' পৰ্টেল কোন বিষয়ৰ সৈতে সম্পৰ্কিত"
+      "as": "2025 চনৰ ডিচেম্বৰত আৰম্ভ কৰা 'লেণ্ড ষ্টেক' পৰ্টেল কোন বিষয়ৰ সৈতে সম্পৰ্কিত"
     },
     "options": [
       {
@@ -8158,7 +8158,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "The Integrated e-Bill system launched in January 2026 digitalises claims for which subsidy",
-      "as": "২০২৬ চনৰ জানুৱাৰীত আৰম্ভ কৰা সমন্বিত ই-বিল প্ৰণালীয়ে কোন ভৰ্তুকৰ দাবী ডিজিটেল কৰে"
+      "as": "2026 চনৰ জানুৱাৰীত আৰম্ভ কৰা সমন্বিত ই-বিল প্ৰণালীয়ে কোন ভৰ্তুকৰ দাবী ডিজিটেল কৰে"
     },
     "options": [
       {
@@ -8189,7 +8189,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "Bulgaria adopted which currency as its official currency from 1 January 2026",
-      "as": "বুলগেৰিয়াই ২০২৬ চনৰ ১ জানুৱাৰীৰ পৰা কোন মুদ্ৰাক চৰকাৰী মুদ্ৰা হিচাপে গ্ৰহণ কৰে"
+      "as": "বুলগেৰিয়াই 2026 চনৰ 1 জানুৱাৰীৰ পৰা কোন মুদ্ৰাক চৰকাৰী মুদ্ৰা হিচাপে গ্ৰহণ কৰে"
     },
     "options": [
       {
@@ -8220,7 +8220,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "DRDO conducted a salvo launch of two which missiles off the Odisha coast in December 2025",
-      "as": "ডিআৰডিঅ'ই ২০২৫ চনৰ ডিচেম্বৰত ওড়িশা উপকূলত কোন দুটা ক্ষিপণাস্ত্ৰৰ ছাল্ভ' উৎক্ষেপণ কৰে"
+      "as": "ডিআৰডিঅ'ই 2025 চনৰ ডিচেম্বৰত ওড়িশা উপকূলত কোন দুটা ক্ষিপণাস্ত্ৰৰ ছাল্ভ' উৎক্ষেপণ কৰে"
     },
     "options": [
       {
@@ -8274,7 +8274,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "The Digital Food Currency pilot was launched in Puducherry on 26 February 2026.",
-      "as": "ডিজিটেল খাদ্য মুদ্ৰা পাইলট ২০২৬ চনৰ ২৬ ফেব্ৰুৱাৰীত পুডুচেৰীত আৰম্ভ কৰা হয়।"
+      "as": "ডিজিটেল খাদ্য মুদ্ৰা পাইলট 2026 চনৰ 26 ফেব্ৰুৱাৰীত পুডুচেৰীত আৰম্ভ কৰা হয়।"
     }
   },
   {
@@ -8282,7 +8282,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "Union Minister Ashwini Vaishnaw launched the Rail Tech Policy along with which system in February 2026",
-      "as": "কেন্দ্ৰীয় মন্ত্ৰী অশ্বিনী ৱৈষ্ণৱে ২০২৬ চনৰ ফেব্ৰুৱাৰীত ৰেল টেক নীতিৰ সৈতে কোন প্ৰণালী আৰম্ভ কৰে"
+      "as": "কেন্দ্ৰীয় মন্ত্ৰী অশ্বিনী ৱৈষ্ণৱে 2026 চনৰ ফেব্ৰুৱাৰীত ৰেল টেক নীতিৰ সৈতে কোন প্ৰণালী আৰম্ভ কৰে"
     },
     "options": [
       {
@@ -8291,7 +8291,7 @@ module.exports = { questions: [
       },
       {
         "en": "IRCTC 2.0",
-        "as": "আইআৰচিটিচি ২.০"
+        "as": "আইআৰচিটিচি 2.0"
       },
       {
         "en": "e-RCT",
@@ -8313,7 +8313,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "India's first State Innovation Mission was launched in which state in February 2026",
-      "as": "ভাৰতৰ প্ৰথম ৰাজ্যিক উদ্ভাৱন মিছন ২০২৬ চনৰ ফেব্ৰুৱাৰীত কোন ৰাজ্যত আৰম্ভ কৰা হয়"
+      "as": "ভাৰতৰ প্ৰথম ৰাজ্যিক উদ্ভাৱন মিছন 2026 চনৰ ফেব্ৰুৱাৰীত কোন ৰাজ্যত আৰম্ভ কৰা হয়"
     },
     "options": [
       {
@@ -8344,7 +8344,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "India signed a Statement of Intent on AI and digital cooperation with which country in February 2026",
-      "as": "২০২৬ চনৰ ফেব্ৰুৱাৰীত ভাৰতে কোন দেশৰ সৈতে এআই আৰু ডিজিটেল সহযোগিতাৰ বাবে অভিপ্ৰায় পত্ৰত স্বাক্ষৰ কৰে"
+      "as": "2026 চনৰ ফেব্ৰুৱাৰীত ভাৰতে কোন দেশৰ সৈতে এআই আৰু ডিজিটেল সহযোগিতাৰ বাবে অভিপ্ৰায় পত্ৰত স্বাক্ষৰ কৰে"
     },
     "options": [
       {
@@ -8380,25 +8380,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "5 per cent",
-        "as": "৫ শতাংশ"
+        "as": "5 শতাংশ"
       },
       {
         "en": "10 per cent",
-        "as": "১০ শতাংশ"
+        "as": "10 শতাংশ"
       },
       {
         "en": "15 per cent",
-        "as": "১৫ শতাংশ"
+        "as": "15 শতাংশ"
       },
       {
         "en": "9.99 per cent",
-        "as": "৯.৯৯ শতাংশ"
+        "as": "9.99 শতাংশ"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "RBI approved SBI MF to acquire up to 9.99% of the paid-up share capital in both banks.",
-      "as": "আৰবিআইয়ে এসবিআই এমএফক দুয়ো বেংকত পৰিশোধিত মূলধনৰ ৯.৯৯ শতাংশ পৰ্যন্ত অংশ ল'বলৈ অনুমোদন দিয়ে।"
+      "as": "আৰবিআইয়ে এসবিআই এমএফক দুয়ো বেংকত পৰিশোধিত মূলধনৰ 9.99 শতাংশ পৰ্যন্ত অংশ ল'বলৈ অনুমোদন দিয়ে।"
     }
   },
   {
@@ -8406,30 +8406,30 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "Chhattisgarh presented a budget of how much for FY27 in February 2026",
-      "as": "২০২৬ চনৰ ফেব্ৰুৱাৰীত ছত্তীশগড়ে ২০২৬-২৭ বৰ্ষৰ বাবে কিমান বাজেট উপস্থাপন কৰে"
+      "as": "2026 চনৰ ফেব্ৰুৱাৰীত ছত্তীশগড়ে 2026-27 বৰ্ষৰ বাবে কিমান বাজেট উপস্থাপন কৰে"
     },
     "options": [
       {
         "en": "Rs 1.25 lakh crore",
-        "as": "১.২৫ লাখ কোটি টকা"
+        "as": "1.25 লাখ কোটি টকা"
       },
       {
         "en": "Rs 1.72 lakh crore",
-        "as": "১.৭২ লাখ কোটি টকা"
+        "as": "1.72 লাখ কোটি টকা"
       },
       {
         "en": "Rs 2.10 lakh crore",
-        "as": "২.১০ লাখ কোটি টকা"
+        "as": "2.10 লাখ কোটি টকা"
       },
       {
         "en": "Rs 1.50 lakh crore",
-        "as": "১.৫০ লাখ কোটি টকা"
+        "as": "1.50 লাখ কোটি টকা"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Chhattisgarh presented a Rs 1,72,000 crore budget for FY27.",
-      "as": "ছত্তীশগড়ে ২০২৬-২৭ বৰ্ষৰ বাবে ১,৭২,০০০ কোটি টকাৰ বাজেট উপস্থাপন কৰে।"
+      "as": "ছত্তীশগড়ে 2026-27 বৰ্ষৰ বাবে 1,72,000 কোটি টকাৰ বাজেট উপস্থাপন কৰে।"
     }
   },
   {
@@ -8437,30 +8437,30 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "Union Finance Minister Nirmala Sitharaman launched which phase of the asset monetisation pipeline in February 2026",
-      "as": "কেন্দ্ৰীয় অৰ্থমন্ত্ৰী নিৰ্মলা সীতাৰমণে ২০২৬ চনৰ ফেব্ৰুৱাৰীত সম্পদ মুদ্ৰাকৰণ পাইপলাইনৰ কোন পৰ্যায় আৰম্ভ কৰে"
+      "as": "কেন্দ্ৰীয় অৰ্থমন্ত্ৰী নিৰ্মলা সীতাৰমণে 2026 চনৰ ফেব্ৰুৱাৰীত সম্পদ মুদ্ৰাকৰণ পাইপলাইনৰ কোন পৰ্যায় আৰম্ভ কৰে"
     },
     "options": [
       {
         "en": "National Asset Pipeline 2.0",
-        "as": "ৰাষ্ট্ৰীয় সম্পদ পাইপলাইন ২.০"
+        "as": "ৰাষ্ট্ৰীয় সম্পদ পাইপলাইন 2.0"
       },
       {
         "en": "Asset Monetisation Phase 3",
-        "as": "সম্পদ মুদ্ৰাকৰণ পৰ্যায় ৩"
+        "as": "সম্পদ মুদ্ৰাকৰণ পৰ্যায় 3"
       },
       {
         "en": "National Monetisation Pipeline 2.0",
-        "as": "ৰাষ্ট্ৰীয় মুদ্ৰাকৰণ পাইপলাইন ২.০"
+        "as": "ৰাষ্ট্ৰীয় মুদ্ৰাকৰণ পাইপলাইন 2.0"
       },
       {
         "en": "National Infrastructure Pipeline 2.0",
-        "as": "ৰাষ্ট্ৰীয় আন্তঃগাঁথনি পাইপলাইন ২.০"
+        "as": "ৰাষ্ট্ৰীয় আন্তঃগাঁথনি পাইপলাইন 2.0"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Nirmala Sitharaman launched the National Monetisation Pipeline 2.0.",
-      "as": "নিৰ্মলা সীতাৰমণে ৰাষ্ট্ৰীয় মুদ্ৰাকৰণ পাইপলাইন ২.০ আৰম্ভ কৰে।"
+      "as": "নিৰ্মলা সীতাৰমণে ৰাষ্ট্ৰীয় মুদ্ৰাকৰণ পাইপলাইন 2.0 আৰম্ভ কৰে।"
     }
   },
   {
@@ -8468,7 +8468,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "Union Minister Dharmendra Pradhan launched Teacher App 2.0 with integration of which technology",
-      "as": "কেন্দ্ৰীয় মন্ত্ৰী ধৰ্মেন্দ্ৰ প্ৰধানে কোন প্ৰযুক্তিৰ সমন্বয়েৰে টিচাৰ এপ ২.০ আৰম্ভ কৰে"
+      "as": "কেন্দ্ৰীয় মন্ত্ৰী ধৰ্মেন্দ্ৰ প্ৰধানে কোন প্ৰযুক্তিৰ সমন্বয়েৰে টিচাৰ এপ 2.0 আৰম্ভ কৰে"
     },
     "options": [
       {
@@ -8491,7 +8491,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "Teacher App 2.0 was launched with AI integration by the Ministry of Education.",
-      "as": "শিক্ষা মন্ত্ৰালয়ে এআই সমন্বয়েৰে টিচাৰ এপ ২.০ আৰম্ভ কৰে।"
+      "as": "শিক্ষা মন্ত্ৰালয়ে এআই সমন্বয়েৰে টিচাৰ এপ 2.0 আৰম্ভ কৰে।"
     }
   },
   {
@@ -8499,7 +8499,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "Kerala signed MoUs worth Rs 2,000 crore for which seaport project in February 2026",
-      "as": "কেৰালাই ২০২৬ চনৰ ফেব্ৰুৱাৰীত কোন সমুদ্ৰবন্দৰ প্ৰকল্পৰ বাবে ২,০০০ কোটি টকাৰ বুজাবুজি চুক্তি কৰে"
+      "as": "কেৰালাই 2026 চনৰ ফেব্ৰুৱাৰীত কোন সমুদ্ৰবন্দৰ প্ৰকল্পৰ বাবে 2,000 কোটি টকাৰ বুজাবুজি চুক্তি কৰে"
     },
     "options": [
       {
@@ -8530,7 +8530,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "The 'Bharat Vistaar' digital companion launched in February 2026 is meant for",
-      "as": "২০২৬ চনৰ ফেব্ৰুৱাৰীত আৰম্ভ কৰা 'ভাৰত বিস্তাৰ' ডিজিটেল সহযোগী কাৰ বাবে"
+      "as": "2026 চনৰ ফেব্ৰুৱাৰীত আৰম্ভ কৰা 'ভাৰত বিস্তাৰ' ডিজিটেল সহযোগী কাৰ বাবে"
     },
     "options": [
       {
@@ -8561,7 +8561,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "The Supreme Court in January 2026 declared which issue a fundamental right under Article 21",
-      "as": "২০২৬ চনৰ জানুৱাৰীত উচ্চতম ন্যায়ালয়ে কোন বিষয়ক ধাৰা ২১ৰ অধীনত মৌলিক অধিকাৰ ঘোষণা কৰে"
+      "as": "2026 চনৰ জানুৱাৰীত উচ্চতম ন্যায়ালয়ে কোন বিষয়ক ধাৰা 21ৰ অধীনত মৌলিক অধিকাৰ ঘোষণা কৰে"
     },
     "options": [
       {
@@ -8584,7 +8584,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "The Supreme Court declared menstrual health a fundamental right under Article 21.",
-      "as": "উচ্চতম ন্যায়ালয়ে মাহেকীয়া স্বাস্থ্যক ধাৰা ২১ৰ অধীনত মৌলিক অধিকাৰ ঘোষণা কৰে।"
+      "as": "উচ্চতম ন্যায়ালয়ে মাহেকীয়া স্বাস্থ্যক ধাৰা 21ৰ অধীনত মৌলিক অধিকাৰ ঘোষণা কৰে।"
     }
   },
   {
@@ -8592,7 +8592,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "NHAI launched an initiative in February 2026 to develop India's first what along national highways",
-      "as": "এনএইচএআইয়ে ২০২৬ চনৰ ফেব্ৰুৱাৰীত ৰাষ্ট্ৰীয় ঘাইপথৰ কাষত ভাৰতৰ প্ৰথম কি বিকশিত কৰাৰ পদক্ষেপ আৰম্ভ কৰে"
+      "as": "এনএইচএআইয়ে 2026 চনৰ ফেব্ৰুৱাৰীত ৰাষ্ট্ৰীয় ঘাইপথৰ কাষত ভাৰতৰ প্ৰথম কি বিকশিত কৰাৰ পদক্ষেপ আৰম্ভ কৰে"
     },
     "options": [
       {
@@ -8659,7 +8659,7 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Type-I NBFC-D",
-        "as": "টাইপ-১ এনবিএফচি-ডি"
+        "as": "টাইপ-1 এনবিএফচি-ডি"
       },
       {
         "en": "Payment Bank",
@@ -8667,7 +8667,7 @@ module.exports = { questions: [
       },
       {
         "en": "Type-II NBFC-ND",
-        "as": "টাইপ-২ এনবিএফচি-এনডি"
+        "as": "টাইপ-2 এনবিএফচি-এনডি"
       },
       {
         "en": "Housing Finance Company",
@@ -8677,7 +8677,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "Airtel Money received a Certificate of Registration as a Type-II NBFC-ND.",
-      "as": "এয়াৰটেল মণিয়ে টাইপ-২ এনবিএফচি-এনডি হিচাপে পঞ্জীয়ন প্ৰমাণপত্ৰ লাভ কৰে।"
+      "as": "এয়াৰটেল মণিয়ে টাইপ-2 এনবিএফচি-এনডি হিচাপে পঞ্জীয়ন প্ৰমাণপত্ৰ লাভ কৰে।"
     }
   },
   {
@@ -8685,7 +8685,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "IDFC First Bank launched which FD-linked credit card in February 2026",
-      "as": "আইডিএফচি ফাৰ্ষ্ট বেংকে ২০২৬ চনৰ ফেব্ৰুৱাৰীত কোন এফডি-সংযুক্ত ক্ৰেডিট কাৰ্ড আৰম্ভ কৰে"
+      "as": "আইডিএফচি ফাৰ্ষ্ট বেংকে 2026 চনৰ ফেব্ৰুৱাৰীত কোন এফডি-সংযুক্ত ক্ৰেডিট কাৰ্ড আৰম্ভ কৰে"
     },
     "options": [
       {
@@ -8747,30 +8747,30 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "Assam Finance Minister Ajanta Neog presented an interim budget of how much for FY27",
-      "as": "অসমৰ অৰ্থমন্ত্ৰী অজন্তা নেওগে ২০২৬-২৭ বৰ্ষৰ বাবে কিমান অন্তৱৰ্তী বাজেট উপস্থাপন কৰে"
+      "as": "অসমৰ অৰ্থমন্ত্ৰী অজন্তা নেওগে 2026-27 বৰ্ষৰ বাবে কিমান অন্তৱৰ্তী বাজেট উপস্থাপন কৰে"
     },
     "options": [
       {
         "en": "Rs 52,295 crore",
-        "as": "৫২,২৯৫ কোটি টকা"
+        "as": "52,295 কোটি টকা"
       },
       {
         "en": "Rs 72,295 crore",
-        "as": "৭২,২৯৫ কোটি টকা"
+        "as": "72,295 কোটি টকা"
       },
       {
         "en": "Rs 45,000 crore",
-        "as": "৪৫,০০০ কোটি টকা"
+        "as": "45,000 কোটি টকা"
       },
       {
         "en": "Rs 62,295 crore",
-        "as": "৬২,২৯৫ কোটি টকা"
+        "as": "62,295 কোটি টকা"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Ajanta Neog presented a Rs 62,294.78 crore interim budget for FY27 in Dispur.",
-      "as": "অজন্তা নেওগে দিছপুৰত ২০২৬-২৭ বৰ্ষৰ বাবে ৬২,২৯৪.৭৮ কোটি টকাৰ অন্তৱৰ্তী বাজেট উপস্থাপন কৰে।"
+      "as": "অজন্তা নেওগে দিছপুৰত 2026-27 বৰ্ষৰ বাবে 62,294.78 কোটি টকাৰ অন্তৱৰ্তী বাজেট উপস্থাপন কৰে।"
     }
   },
   {
@@ -8778,7 +8778,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "The nationwide MDA campaign launched in February 2026 aims to eliminate which disease by 2027",
-      "as": "২০২৬ চনৰ ফেব্ৰুৱাৰীত আৰম্ভ কৰা ৰাষ্ট্ৰীয় এমডিএ অভিযানে ২০২৭ চনলৈ কোন ৰোগ নিৰ্মূল কৰাৰ লক্ষ্য ৰাখে"
+      "as": "2026 চনৰ ফেব্ৰুৱাৰীত আৰম্ভ কৰা ৰাষ্ট্ৰীয় এমডিএ অভিযানে 2027 চনলৈ কোন ৰোগ নিৰ্মূল কৰাৰ লক্ষ্য ৰাখে"
     },
     "options": [
       {
@@ -8801,7 +8801,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "The Mass Drug Administration campaign targets elimination of lymphatic filariasis by 2027.",
-      "as": "গণ ঔষধ প্ৰদান অভিযানে ২০২৭ চনলৈ লিম্ফেটিক ফাইলেৰিয়াছিছ নিৰ্মূলৰ লক্ষ্য ৰাখে।"
+      "as": "গণ ঔষধ প্ৰদান অভিযানে 2027 চনলৈ লিম্ফেটিক ফাইলেৰিয়াছিছ নিৰ্মূলৰ লক্ষ্য ৰাখে।"
     }
   },
   {
@@ -8832,7 +8832,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "The STQC lab automation portal 'SATYA' was inaugurated in February 2026.",
-      "as": "এছটিকিউচি লেব অট'মেশ্যন পৰ্টেল 'সত্য' ২০২৬ চনৰ ফেব্ৰুৱাৰীত উদ্বোধন কৰা হয়।"
+      "as": "এছটিকিউচি লেব অট'মেশ্যন পৰ্টেল 'সত্য' 2026 চনৰ ফেব্ৰুৱাৰীত উদ্বোধন কৰা হয়।"
     }
   },
   {
@@ -8840,7 +8840,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "BOBCARD launched a Braille-enabled version of which credit card in February 2026",
-      "as": "ববকাৰ্ডে ২০২৬ চনৰ ফেব্ৰুৱাৰীত কোন ক্ৰেডিট কাৰ্ডৰ ব্ৰেইল-সক্ষম সংস্কৰণ আৰম্ভ কৰে"
+      "as": "ববকাৰ্ডে 2026 চনৰ ফেব্ৰুৱাৰীত কোন ক্ৰেডিট কাৰ্ডৰ ব্ৰেইল-সক্ষম সংস্কৰণ আৰম্ভ কৰে"
     },
     "options": [
       {
@@ -8871,7 +8871,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "PB Pay received RBI authorisation to operate as which type of entity in February 2026",
-      "as": "২০২৬ চনৰ ফেব্ৰুৱাৰীত পিবি পেয়ে কোন ধৰণৰ সংস্থা হিচাপে কাম কৰিবলৈ আৰবিআই অনুমোদন লাভ কৰে"
+      "as": "2026 চনৰ ফেব্ৰুৱাৰীত পিবি পেয়ে কোন ধৰণৰ সংস্থা হিচাপে কাম কৰিবলৈ আৰবিআই অনুমোদন লাভ কৰে"
     },
     "options": [
       {
@@ -8902,7 +8902,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "The Delhi Government launched which scheme in February 2026 for financial support to girls",
-      "as": "দিল্লী চৰকাৰে ২০২৬ চনৰ ফেব্ৰুৱাৰীত ছোৱালীৰ আৰ্থিক সহায়ৰ বাবে কোন আঁচনি আৰম্ভ কৰে"
+      "as": "দিল্লী চৰকাৰে 2026 চনৰ ফেব্ৰুৱাৰীত ছোৱালীৰ আৰ্থিক সহায়ৰ বাবে কোন আঁচনি আৰম্ভ কৰে"
     },
     "options": [
       {
@@ -8933,7 +8933,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "Axis Bank launched which financing product for MSMEs in February 2026",
-      "as": "এক্সিছ বেংকে ২০২৬ চনৰ ফেব্ৰুৱাৰীত ক্ষুদ্ৰ, লঘু আৰু মজলীয়া উদ্যোগৰ বাবে কোন বিত্তীয় সামগ্ৰী আৰম্ভ কৰে"
+      "as": "এক্সিছ বেংকে 2026 চনৰ ফেব্ৰুৱাৰীত ক্ষুদ্ৰ, লঘু আৰু মজলীয়া উদ্যোগৰ বাবে কোন বিত্তীয় সামগ্ৰী আৰম্ভ কৰে"
     },
     "options": [
       {
@@ -8964,7 +8964,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "Which district became India's first to achieve 100 per cent insurance coverage in February 2026",
-      "as": "২০২৬ চনৰ ফেব্ৰুৱাৰীত কোন জিলা ভাৰতৰ প্ৰথম ১০০ শতাংশ বীমা কভাৰেজ লাভ কৰা জিলা হয়"
+      "as": "2026 চনৰ ফেব্ৰুৱাৰীত কোন জিলা ভাৰতৰ প্ৰথম 100 শতাংশ বীমা কভাৰেজ লাভ কৰা জিলা হয়"
     },
     "options": [
       {
@@ -8987,7 +8987,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "Alwar in Rajasthan became India's first district with 100% insurance coverage.",
-      "as": "ৰাজস্থানৰ আলৱাৰ ভাৰতৰ ১০০ শতাংশ বীমা কভাৰেজ থকা প্ৰথম জিলা হয়।"
+      "as": "ৰাজস্থানৰ আলৱাৰ ভাৰতৰ 100 শতাংশ বীমা কভাৰেজ থকা প্ৰথম জিলা হয়।"
     }
   },
   {
@@ -8995,7 +8995,7 @@ module.exports = { questions: [
     "leaf": "government-schemes",
     "q": {
       "en": "SBI launched which centre of excellence in January 2026 to invest Rs 100 trillion in sunrise sectors",
-      "as": "এছবিআইয়ে ২০২৬ চনৰ জানুৱাৰীত উদীয়মান খণ্ডত ১০০ লাখ কোটি টকা বিনিয়োগ কৰিবলৈ কোন উৎকৰ্ষতা কেন্দ্ৰ আৰম্ভ কৰে"
+      "as": "এছবিআইয়ে 2026 চনৰ জানুৱাৰীত উদীয়মান খণ্ডত 100 লাখ কোটি টকা বিনিয়োগ কৰিবলৈ কোন উৎকৰ্ষতা কেন্দ্ৰ আৰম্ভ কৰে"
     },
     "options": [
       {
@@ -9057,7 +9057,7 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "C-DOT signed an MoU with which IIT in November 2025 to establish a Centre of Excellence in Uttarakhand",
-      "as": "২০২৫ চনৰ নৱেম্বৰত চি-ডটে উত্তৰাখণ্ডত উৎকৰ্ষতা কেন্দ্ৰ স্থাপনৰ বাবে কোন আইআইটিৰ সৈতে বুজাবুজি চুক্তি কৰে"
+      "as": "2025 চনৰ নৱেম্বৰত চি-ডটে উত্তৰাখণ্ডত উৎকৰ্ষতা কেন্দ্ৰ স্থাপনৰ বাবে কোন আইআইটিৰ সৈতে বুজাবুজি চুক্তি কৰে"
     },
     "options": [
       {
@@ -9088,7 +9088,7 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "Researchers discovered 13 new species of which animal in Northeast India in November 2025",
-      "as": "২০২৫ চনৰ নৱেম্বৰত গৱেষকসকলে উত্তৰ-পূব ভাৰতত কোন প্ৰাণীৰ ১৩টা নতুন প্ৰজাতি আৱিষ্কাৰ কৰে"
+      "as": "2025 চনৰ নৱেম্বৰত গৱেষকসকলে উত্তৰ-পূব ভাৰতত কোন প্ৰাণীৰ 13টা নতুন প্ৰজাতি আৱিষ্কাৰ কৰে"
     },
     "options": [
       {
@@ -9111,7 +9111,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "The Wildlife Institute of India identified 13 new bush frog species of the genus Raorchestes.",
-      "as": "ৱাইল্ডলাইফ ইনষ্টিটিউট অৱ ইণ্ডিয়াই ৰাওৰ্চেষ্টেছ গণৰ ১৩টা নতুন বুশ ভেঁক প্ৰজাতি চিনাক্ত কৰে।"
+      "as": "ৱাইল্ডলাইফ ইনষ্টিটিউট অৱ ইণ্ডিয়াই ৰাওৰ্চেষ্টেছ গণৰ 13টা নতুন বুশ ভেঁক প্ৰজাতি চিনাক্ত কৰে।"
     }
   },
   {
@@ -9119,7 +9119,7 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "Dr Jitendra Singh announced Rs 720 crore for quantum fabrication facilities at which institution",
-      "as": "ড° জিতেন্দ্ৰ সিঙে কোন প্ৰতিষ্ঠানত কোৱাণ্টাম ফেব্ৰিকেশ্যন সুবিধাৰ বাবে ৭২০ কোটি টকা ঘোষণা কৰে"
+      "as": "ড° জিতেন্দ্ৰ সিঙে কোন প্ৰতিষ্ঠানত কোৱাণ্টাম ফেব্ৰিকেশ্যন সুবিধাৰ বাবে 720 কোটি টকা ঘোষণা কৰে"
     },
     "options": [
       {
@@ -9150,7 +9150,7 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "WHO declared which country polio-free in November 2025",
-      "as": "২০২৫ চনৰ নৱেম্বৰত ডব্লিউএইচঅ'ই কোন দেশক পলিঅ'মুক্ত ঘোষণা কৰে"
+      "as": "2025 চনৰ নৱেম্বৰত ডব্লিউএইচঅ'ই কোন দেশক পলিঅ'মুক্ত ঘোষণা কৰে"
     },
     "options": [
       {
@@ -9173,7 +9173,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "Indonesia was declared free of type-2 circulating vaccine-derived poliovirus.",
-      "as": "ইণ্ডোনেছিয়াক টাইপ-২ প্ৰচলিত ভেকছিন-উদ্ভূত পলিঅ'ভাইৰাছমুক্ত ঘোষণা কৰা হয়।"
+      "as": "ইণ্ডোনেছিয়াক টাইপ-2 প্ৰচলিত ভেকছিন-উদ্ভূত পলিঅ'ভাইৰাছমুক্ত ঘোষণা কৰা হয়।"
     }
   },
   {
@@ -9181,7 +9181,7 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "The government approved 17 projects with an investment of Rs 7,172 crore under which scheme",
-      "as": "চৰকাৰে কোন আঁচনিৰ অধীনত ৭,১৭২ কোটি টকা বিনিয়োগৰ ১৭টা প্ৰকল্প অনুমোদন কৰে"
+      "as": "চৰকাৰে কোন আঁচনিৰ অধীনত 7,172 কোটি টকা বিনিয়োগৰ 17টা প্ৰকল্প অনুমোদন কৰে"
     },
     "options": [
       {
@@ -9235,7 +9235,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "KEO stands for Knowledge-driven, Economical, Open-source and is priced at Rs 18,999.",
-      "as": "কেইঅ'ৰ সম্পূৰ্ণ ৰূপ জ্ঞান-চালিত, অৰ্থনৈতিক, মুক্ত-উৎস আৰু ইয়াৰ মূল্য ১৮,৯৯৯ টকা।"
+      "as": "কেইঅ'ৰ সম্পূৰ্ণ ৰূপ জ্ঞান-চালিত, অৰ্থনৈতিক, মুক্ত-উৎস আৰু ইয়াৰ মূল্য 18,999 টকা।"
     }
   },
   {
@@ -9328,7 +9328,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "Maharashtra signed an LoI with Starlink Satellite Communications in November 2025.",
-      "as": "মহাৰাষ্ট্ৰই ২০২৫ চনৰ নৱেম্বৰত ষ্টাৰলিংক ছেটেলাইট কমিউনিকেশ্যনছৰ সৈতে অভিপ্ৰায় পত্ৰত স্বাক্ষৰ কৰে।"
+      "as": "মহাৰাষ্ট্ৰই 2025 চনৰ নৱেম্বৰত ষ্টাৰলিংক ছেটেলাইট কমিউনিকেশ্যনছৰ সৈতে অভিপ্ৰায় পত্ৰত স্বাক্ষৰ কৰে।"
     }
   },
   {
@@ -9359,7 +9359,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "The 8th ISA Assembly was held at Bharat Mandapam in New Delhi from 27 to 30 October 2025.",
-      "as": "অষ্টম আইএছএ অধিৱেশন ২০২৫ চনৰ ২৭ৰ পৰা ৩০ অক্টোবৰলৈ নতুন দিল্লীৰ ভাৰত মণ্ডপমত অনুষ্ঠিত হয়।"
+      "as": "অষ্টম আইএছএ অধিৱেশন 2025 চনৰ 27ৰ পৰা 30 অক্টোবৰলৈ নতুন দিল্লীৰ ভাৰত মণ্ডপমত অনুষ্ঠিত হয়।"
     }
   },
   {
@@ -9367,7 +9367,7 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "Google's Willow chip achieved the first verifiable what in October 2025",
-      "as": "গুগলৰ ৱিল' চিপে ২০২৫ চনৰ অক্টোবৰত প্ৰথম যাচাইযোগ্য কি অৰ্জন কৰে"
+      "as": "গুগলৰ ৱিল' চিপে 2025 চনৰ অক্টোবৰত প্ৰথম যাচাইযোগ্য কি অৰ্জন কৰে"
     },
     "options": [
       {
@@ -9398,30 +9398,30 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "DRDO conducted the maiden flight test of the Pinaka LRGR 120 with a range of",
-      "as": "ডিআৰডিঅ'ই কিমান পৰিসৰৰ পিনাকা এলআৰজিআৰ ১২০ৰ প্ৰথম উৰণ পৰীক্ষা কৰে"
+      "as": "ডিআৰডিঅ'ই কিমান পৰিসৰৰ পিনাকা এলআৰজিআৰ 120ৰ প্ৰথম উৰণ পৰীক্ষা কৰে"
     },
     "options": [
       {
         "en": "90 km",
-        "as": "৯০ কিলোমিটাৰ"
+        "as": "90 কিলোমিটাৰ"
       },
       {
         "en": "150 km",
-        "as": "১৫০ কিলোমিটাৰ"
+        "as": "150 কিলোমিটাৰ"
       },
       {
         "en": "120 km",
-        "as": "১২০ কিলোমিটাৰ"
+        "as": "120 কিলোমিটাৰ"
       },
       {
         "en": "75 km",
-        "as": "৭৫ কিলোমিটাৰ"
+        "as": "75 কিলোমিটাৰ"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The Pinaka Long Range Guided Rocket 120 was tested at the Integrated Test Range in Odisha.",
-      "as": "পিনাকা দীৰ্ঘ পৰিসৰ নিৰ্দেশিত ৰকেট ১২০ ওড়িশাৰ সমন্বিত পৰীক্ষণ ক্ষেত্ৰত পৰীক্ষা কৰা হয়।"
+      "as": "পিনাকা দীৰ্ঘ পৰিসৰ নিৰ্দেশিত ৰকেট 120 ওড়িশাৰ সমন্বিত পৰীক্ষণ ক্ষেত্ৰত পৰীক্ষা কৰা হয়।"
     }
   },
   {
@@ -9429,12 +9429,12 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "DRDO completed user evaluation trials of which missile system in December 2025",
-      "as": "২০২৫ চনৰ ডিচেম্বৰত ডিআৰডিঅ'ই কোন ক্ষিপণাস্ত্ৰ প্ৰণালীৰ ব্যৱহাৰকাৰী মূল্যাংকন পৰীক্ষা সম্পন্ন কৰে"
+      "as": "2025 চনৰ ডিচেম্বৰত ডিআৰডিঅ'ই কোন ক্ষিপণাস্ত্ৰ প্ৰণালীৰ ব্যৱহাৰকাৰী মূল্যাংকন পৰীক্ষা সম্পন্ন কৰে"
     },
     "options": [
       {
         "en": "Prithvi-II",
-        "as": "পৃথিৱী-২"
+        "as": "পৃথিৱী-2"
       },
       {
         "en": "Akash-NG",
@@ -9460,7 +9460,7 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "The 3rd edition of Exercise AviaIndra-2025 was a bilateral air exercise between India and",
-      "as": "তৃতীয় সংস্কৰণৰ অভ্যাস অভিয়ান্দ্ৰ-২০২৫ ভাৰত আৰু কোন দেশৰ মাজত দ্বিপাক্ষিক বায়ুসেনা অভ্যাস আছিল"
+      "as": "তৃতীয় সংস্কৰণৰ অভ্যাস অভিয়ান্দ্ৰ-2025 ভাৰত আৰু কোন দেশৰ মাজত দ্বিপাক্ষিক বায়ুসেনা অভ্যাস আছিল"
     },
     "options": [
       {
@@ -9483,7 +9483,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "Exercise AviaIndra-2025 was a bilateral air exercise between the IAF and the Russian Federation Aerospace Force.",
-      "as": "অভ্যাস অভিয়ান্দ্ৰ-২০২৫ ভাৰতীয় বায়ুসেনা আৰু ৰাছিয়ান ফেডাৰেচন এৰ'স্পেছ ফোৰ্ছৰ মাজত দ্বিপাক্ষিক বায়ুসেনা অভ্যাস আছিল।"
+      "as": "অভ্যাস অভিয়ান্দ্ৰ-2025 ভাৰতীয় বায়ুসেনা আৰু ৰাছিয়ান ফেডাৰেচন এৰ'স্পেছ ফোৰ্ছৰ মাজত দ্বিপাক্ষিক বায়ুসেনা অভ্যাস আছিল।"
     }
   },
   {
@@ -9522,7 +9522,7 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "Which three Indian companies featured in the SIPRI Top 100 arms-producing companies for 2024",
-      "as": "২০২৪ চনৰ চিপৰি শীৰ্ষ ১০০ অস্ত্ৰ উৎপাদনকাৰী কোম্পানীত কোন তিনিটা ভাৰতীয় কোম্পানী আছিল"
+      "as": "2024 চনৰ চিপৰি শীৰ্ষ 100 অস্ত্ৰ উৎপাদনকাৰী কোম্পানীত কোন তিনিটা ভাৰতীয় কোম্পানী আছিল"
     },
     "options": [
       {
@@ -9545,7 +9545,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "Hindustan Aeronautics Limited, Bharat Electronics Limited and Mazagon Dock Shipbuilders featured in the SIPRI Top 100.",
-      "as": "হিন্দুস্তান এৰ'নটিক্স, ভাৰত ইলেক্ট্ৰনিক্স আৰু মাঝাগাঁও ডক শ্বিপবিল্ডাৰ্ছ চিপৰি শীৰ্ষ ১০০ত স্থান পাইছিল।"
+      "as": "হিন্দুস্তান এৰ'নটিক্স, ভাৰত ইলেক্ট্ৰনিক্স আৰু মাঝাগাঁও ডক শ্বিপবিল্ডাৰ্ছ চিপৰি শীৰ্ষ 100ত স্থান পাইছিল।"
     }
   },
   {
@@ -9646,30 +9646,30 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "According to UNEP's State of Finances for Nature 2026, for every USD 1 spent on protecting nature, how much is spent on harmful activities",
-      "as": "ইউএনইপিৰ ষ্টেট অৱ ফাইনেন্সেছ ফৰ নেচাৰ ২০২৬ অনুসৰি প্ৰকৃতি সুৰক্ষাত ১ আমেৰিকান ডলাৰ খৰচ কৰিলে ক্ষতিকাৰক কামত কিমান খৰচ হয়"
+      "as": "ইউএনইপিৰ ষ্টেট অৱ ফাইনেন্সেছ ফৰ নেচাৰ 2026 অনুসৰি প্ৰকৃতি সুৰক্ষাত 1 আমেৰিকান ডলাৰ খৰচ কৰিলে ক্ষতিকাৰক কামত কিমান খৰচ হয়"
     },
     "options": [
       {
         "en": "USD 30",
-        "as": "৩০ আমেৰিকান ডলাৰ"
+        "as": "30 আমেৰিকান ডলাৰ"
       },
       {
         "en": "USD 10",
-        "as": "১০ আমেৰিকান ডলাৰ"
+        "as": "10 আমেৰিকান ডলাৰ"
       },
       {
         "en": "USD 20",
-        "as": "২০ আমেৰিকান ডলাৰ"
+        "as": "20 আমেৰিকান ডলাৰ"
       },
       {
         "en": "USD 50",
-        "as": "৫০ আমেৰিকান ডলাৰ"
+        "as": "50 আমেৰিকান ডলাৰ"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Harmful investments outpace nature protection by 30 to 1, according to UNEP.",
-      "as": "ইউএনইপি অনুসৰি ক্ষতিকাৰক বিনিয়োগে প্ৰকৃতি সুৰক্ষাক ৩০ৰ বিৰুদ্ধে ১ অনুপাতত পিছ পেলায়।"
+      "as": "ইউএনইপি অনুসৰি ক্ষতিকাৰক বিনিয়োগে প্ৰকৃতি সুৰক্ষাক 30ৰ বিৰুদ্ধে 1 অনুপাতত পিছ পেলায়।"
     }
   },
   {
@@ -9708,30 +9708,30 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "Indian-origin NASA astronaut Sunita Williams retired in 2025 after how many years of service",
-      "as": "ভাৰতীয় বংশোদ্ভূত নাছা মহাকাশচাৰী সুনীতা উইলিয়ামছে কিমান বছৰৰ সেৱাৰ পিছত ২০২৫ চনত অৱসৰ লয়"
+      "as": "ভাৰতীয় বংশোদ্ভূত নাছা মহাকাশচাৰী সুনীতা উইলিয়ামছে কিমান বছৰৰ সেৱাৰ পিছত 2025 চনত অৱসৰ লয়"
     },
     "options": [
       {
         "en": "25",
-        "as": "২৫"
+        "as": "25"
       },
       {
         "en": "30",
-        "as": "৩০"
+        "as": "30"
       },
       {
         "en": "27",
-        "as": "২৭"
+        "as": "27"
       },
       {
         "en": "22",
-        "as": "২২"
+        "as": "22"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Sunita Williams retired effective 27 December 2025 after 27 years of service.",
-      "as": "সুনীতা উইলিয়ামছে ২৭ বছৰৰ সেৱাৰ পিছত ২০২৫ চনৰ ২৭ ডিচেম্বৰৰ পৰা কাৰ্যকৰীভাৱে অৱসৰ লয়।"
+      "as": "সুনীতা উইলিয়ামছে 27 বছৰৰ সেৱাৰ পিছত 2025 চনৰ 27 ডিচেম্বৰৰ পৰা কাৰ্যকৰীভাৱে অৱসৰ লয়।"
     }
   },
   {
@@ -9739,30 +9739,30 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "India's non-fossil fuel electricity capacity reached what level in 2025",
-      "as": "২০২৫ চনত ভাৰতৰ অশৈলী ইন্ধন বিদ্যুৎ ক্ষমতা কিমান স্তৰত উপনীত হয়"
+      "as": "2025 চনত ভাৰতৰ অশৈলী ইন্ধন বিদ্যুৎ ক্ষমতা কিমান স্তৰত উপনীত হয়"
     },
     "options": [
       {
         "en": "200.50 GW",
-        "as": "২০০.৫০ গিগাৱাট"
+        "as": "200.50 গিগাৱাট"
       },
       {
         "en": "300.25 GW",
-        "as": "৩০০.২৫ গিগাৱাট"
+        "as": "300.25 গিগাৱাট"
       },
       {
         "en": "180.60 GW",
-        "as": "১৮০.৬০ গিগাৱাট"
+        "as": "180.60 গিগাৱাট"
       },
       {
         "en": "266.78 GW",
-        "as": "২৬৬.৭৮ গিগাৱাট"
+        "as": "266.78 গিগাৱাট"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "India's non-fossil fuel capacity reached 266.78 GW, up 22.6% from 2024.",
-      "as": "ভাৰতৰ অশৈলী ইন্ধন ক্ষমতা ২৬৬.৭৮ গিগাৱাটত উপনীত হয়, ২০২৪ৰ পৰা ২২.৬ শতাংশ বৃদ্ধি।"
+      "as": "ভাৰতৰ অশৈলী ইন্ধন ক্ষমতা 266.78 গিগাৱাটত উপনীত হয়, 2024ৰ পৰা 22.6 শতাংশ বৃদ্ধি।"
     }
   },
   {
@@ -9770,30 +9770,30 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "DRDO celebrated its 68th Foundation Day on",
-      "as": "ডিআৰডিঅ'ই নিজৰ ৬৮ সংখ্যক প্ৰতিষ্ঠা দিৱস কেতিয়া পালন কৰে"
+      "as": "ডিআৰডিঅ'ই নিজৰ 68 সংখ্যক প্ৰতিষ্ঠা দিৱস কেতিয়া পালন কৰে"
     },
     "options": [
       {
         "en": "15 January 2026",
-        "as": "১৫ জানুৱাৰী ২০২৬"
+        "as": "15 জানুৱাৰী 2026"
       },
       {
         "en": "1 January 2025",
-        "as": "১ জানুৱাৰী ২০২৫"
+        "as": "1 জানুৱাৰী 2025"
       },
       {
         "en": "1 January 2026",
-        "as": "১ জানুৱাৰী ২০২৬"
+        "as": "1 জানুৱাৰী 2026"
       },
       {
         "en": "26 January 2026",
-        "as": "২৬ জানুৱাৰী ২০২৬"
+        "as": "26 জানুৱাৰী 2026"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "DRDO celebrated its 68th Foundation Day on 1 January 2026 in New Delhi.",
-      "as": "ডিআৰডিঅ'ই ২০২৬ চনৰ ১ জানুৱাৰীত নতুন দিল্লীত ৬৮ সংখ্যক প্ৰতিষ্ঠা দিৱস পালন কৰে।"
+      "as": "ডিআৰডিঅ'ই 2026 চনৰ 1 জানুৱাৰীত নতুন দিল্লীত 68 সংখ্যক প্ৰতিষ্ঠা দিৱস পালন কৰে।"
     }
   },
   {
@@ -9837,15 +9837,15 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Cloud-9",
-        "as": "ক্লাউড-৯"
+        "as": "ক্লাউড-9"
       },
       {
         "en": "Cloud-7",
-        "as": "ক্লাউড-৭"
+        "as": "ক্লাউড-7"
       },
       {
         "en": "Dark Cloud-1",
-        "as": "ডাৰ্ক ক্লাউড-১"
+        "as": "ডাৰ্ক ক্লাউড-1"
       },
       {
         "en": "Ghost Cloud",
@@ -9855,7 +9855,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "Hubble discovered a starless, gas-rich, dark-matter cloud nicknamed 'Cloud-9'.",
-      "as": "হাবলে 'ক্লাউড-৯' উপনামৰ তাৰাবিহীন, গেছ-সমৃদ্ধ, ডাৰ্ক মেটাৰ ডাৱৰ আৱিষ্কাৰ কৰে।"
+      "as": "হাবলে 'ক্লাউড-9' উপনামৰ তাৰাবিহীন, গেছ-সমৃদ্ধ, ডাৰ্ক মেটাৰ ডাৱৰ আৱিষ্কাৰ কৰে।"
     }
   },
   {
@@ -9863,7 +9863,7 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "Indian scientists developed the first supercomputer-powered simulation to model which effect in January 2026",
-      "as": "ভাৰতীয় বিজ্ঞানীয়ে ২০২৬ চনৰ জানুৱাৰীত কোন প্ৰভাৱৰ আৰ্হি তৈয়াৰ কৰিবলৈ প্ৰথম ছুপাৰকম্পিউটাৰ-চালিত ছিমুলেশ্যন বিকশিত কৰে"
+      "as": "ভাৰতীয় বিজ্ঞানীয়ে 2026 চনৰ জানুৱাৰীত কোন প্ৰভাৱৰ আৰ্হি তৈয়াৰ কৰিবলৈ প্ৰথম ছুপাৰকম্পিউটাৰ-চালিত ছিমুলেশ্যন বিকশিত কৰে"
     },
     "options": [
       {
@@ -9925,7 +9925,7 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "The 2nd India AI Impact Summit was held in February 2026 at",
-      "as": "দ্বিতীয় ইণ্ডিয়া এআই ইম্পেক্ট শীৰ্ষ সন্মিলন ২০২৬ চনৰ ফেব্ৰুৱাৰীত কত অনুষ্ঠিত হয়"
+      "as": "দ্বিতীয় ইণ্ডিয়া এআই ইম্পেক্ট শীৰ্ষ সন্মিলন 2026 চনৰ ফেব্ৰুৱাৰীত কত অনুষ্ঠিত হয়"
     },
     "options": [
       {
@@ -9948,7 +9948,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "The 2nd India AI Impact Summit was held at Bharat Mandapam from 16 to 20 February 2026.",
-      "as": "দ্বিতীয় ইণ্ডিয়া এআই ইম্পেক্ট শীৰ্ষ সন্মিলন ২০২৬ চনৰ ১৬ৰ পৰা ২০ ফেব্ৰুৱাৰীলৈ ভাৰত মণ্ডপমত অনুষ্ঠিত হয়।"
+      "as": "দ্বিতীয় ইণ্ডিয়া এআই ইম্পেক্ট শীৰ্ষ সন্মিলন 2026 চনৰ 16ৰ পৰা 20 ফেব্ৰুৱাৰীলৈ ভাৰত মণ্ডপমত অনুষ্ঠিত হয়।"
     }
   },
   {
@@ -10018,7 +10018,7 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "Tamil-Brahmi inscriptions were discovered in which country in February 2026",
-      "as": "২০২৬ চনৰ ফেব্ৰুৱাৰীত কোন দেশত তামিল-ব্ৰাহ্মী শিলালিপি আৱিষ্কাৰ কৰা হয়"
+      "as": "2026 চনৰ ফেব্ৰুৱাৰীত কোন দেশত তামিল-ব্ৰাহ্মী শিলালিপি আৱিষ্কাৰ কৰা হয়"
     },
     "options": [
       {
@@ -10041,7 +10041,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "Around 30 Tamil-Brahmi inscriptions were identified in Egypt's Valley of the Kings.",
-      "as": "ইজিপ্তৰ ৰজাসকলৰ উপত্যকাত প্ৰায় ৩০টা তামিল-ব্ৰাহ্মী শিলালিপি চিনাক্ত কৰা হয়।"
+      "as": "ইজিপ্তৰ ৰজাসকলৰ উপত্যকাত প্ৰায় 30টা তামিল-ব্ৰাহ্মী শিলালিপি চিনাক্ত কৰা হয়।"
     }
   },
   {
@@ -10111,30 +10111,30 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "Gujarat became India's largest contributor to renewable energy capacity with how much installed capacity as of 31 December 2025",
-      "as": "২০২৫ চনৰ ৩১ ডিচেম্বৰলৈ গুজৰাট কিমান স্থাপিত ক্ষমতাৰে ভাৰতৰ সৰ্বাধিক নৱীকৰণযোগ্য শক্তি অৱদানকাৰী ৰাজ্য হয়"
+      "as": "2025 চনৰ 31 ডিচেম্বৰলৈ গুজৰাট কিমান স্থাপিত ক্ষমতাৰে ভাৰতৰ সৰ্বাধিক নৱীকৰণযোগ্য শক্তি অৱদানকাৰী ৰাজ্য হয়"
     },
     "options": [
       {
         "en": "35.250 GW",
-        "as": "৩৫.২৫০ গিগাৱাট"
+        "as": "35.250 গিগাৱাট"
       },
       {
         "en": "50.100 GW",
-        "as": "৫০.১০০ গিগাৱাট"
+        "as": "50.100 গিগাৱাট"
       },
       {
         "en": "28.750 GW",
-        "as": "২৮.৭৫০ গিগাৱাট"
+        "as": "28.750 গিগাৱাট"
       },
       {
         "en": "42.583 GW",
-        "as": "৪২.৫৮৩ গিগাৱাট"
+        "as": "42.583 গিগাৱাট"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Gujarat had 42.583 GW of renewable capacity, 16.50% of India's total.",
-      "as": "গুজৰাটত ৪২.৫৮৩ গিগাৱাট নৱীকৰণযোগ্য ক্ষমতা আছিল, ভাৰতৰ মুঠৰ ১৬.৫০ শতাংশ।"
+      "as": "গুজৰাটত 42.583 গিগাৱাট নৱীকৰণযোগ্য ক্ষমতা আছিল, ভাৰতৰ মুঠৰ 16.50 শতাংশ।"
     }
   },
   {
@@ -10142,7 +10142,7 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "Infosys ranked third in which global brand report in 2026",
-      "as": "ইনফ'চিছে ২০২৬ চনত কোন বিশ্ব ব্ৰেণ্ড প্ৰতিবেদনত তৃতীয় স্থান লাভ কৰে"
+      "as": "ইনফ'চিছে 2026 চনত কোন বিশ্ব ব্ৰেণ্ড প্ৰতিবেদনত তৃতীয় স্থান লাভ কৰে"
     },
     "options": [
       {
@@ -10151,21 +10151,21 @@ module.exports = { questions: [
       },
       {
         "en": "Forbes Global 2000",
-        "as": "ফৰ্বছ গ্ল'বেল ২০০০"
+        "as": "ফৰ্বছ গ্ল'বেল 2000"
       },
       {
         "en": "Brand Finance Global 500",
-        "as": "ব্ৰেণ্ড ফাইনেন্স গ্ল'বেল ৫০০"
+        "as": "ব্ৰেণ্ড ফাইনেন্স গ্ল'বেল 500"
       },
       {
         "en": "Fortune Global 500",
-        "as": "ফৰ্চুন গ্ল'বেল ৫০০"
+        "as": "ফৰ্চুন গ্ল'বেল 500"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Infosys was ranked the world's third most valuable IT services brand in Brand Finance Global 500 2026.",
-      "as": "ব্ৰেণ্ড ফাইনেন্স গ্ল'বেল ৫০০ ২০২৬ত ইনফ'চিছ বিশ্বৰ তৃতীয় সৰ্বাধিক মূল্যবান আইটি সেৱা ব্ৰেণ্ড হিচাপে স্থান পায়।"
+      "as": "ব্ৰেণ্ড ফাইনেন্স গ্ল'বেল 500 2026ত ইনফ'চিছ বিশ্বৰ তৃতীয় সৰ্বাধিক মূল্যবান আইটি সেৱা ব্ৰেণ্ড হিচাপে স্থান পায়।"
     }
   },
   {
@@ -10173,7 +10173,7 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "India's young adults ranked 60th in which global report in February 2026",
-      "as": "২০২৬ চনৰ ফেব্ৰুৱাৰীত ভাৰতৰ যুৱক-যুৱতীয়ে কোন বিশ্ব প্ৰতিবেদনত ৬০তম স্থান লাভ কৰে"
+      "as": "2026 চনৰ ফেব্ৰুৱাৰীত ভাৰতৰ যুৱক-যুৱতীয়ে কোন বিশ্ব প্ৰতিবেদনত 60তম স্থান লাভ কৰে"
     },
     "options": [
       {
@@ -10196,7 +10196,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "Sapien Labs' Global Mind Health report ranked India's young adults 60th.",
-      "as": "ছেপিয়েন লেবছৰ গ্ল'বেল মাইণ্ড হেল্থ প্ৰতিবেদনে ভাৰতৰ যুৱক-যুৱতীক ৬০তম স্থান দিছে।"
+      "as": "ছেপিয়েন লেবছৰ গ্ল'বেল মাইণ্ড হেল্থ প্ৰতিবেদনে ভাৰতৰ যুৱক-যুৱতীক 60তম স্থান দিছে।"
     }
   },
   {
@@ -10213,7 +10213,7 @@ module.exports = { questions: [
       },
       {
         "en": "28 February",
-        "as": "২৮ ফেব্ৰুৱাৰী"
+        "as": "28 ফেব্ৰুৱাৰী"
       },
       {
         "en": "Last day of January",
@@ -10221,7 +10221,7 @@ module.exports = { questions: [
       },
       {
         "en": "1 March",
-        "as": "১ মাৰ্চ"
+        "as": "1 মাৰ্চ"
       }
     ],
     "correct": 0,
@@ -10271,25 +10271,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2 March",
-        "as": "২ মাৰ্চ"
+        "as": "2 মাৰ্চ"
       },
       {
         "en": "2 February",
-        "as": "২ ফেব্ৰুৱাৰী"
+        "as": "2 ফেব্ৰুৱাৰী"
       },
       {
         "en": "2 January",
-        "as": "২ জানুৱাৰী"
+        "as": "2 জানুৱাৰী"
       },
       {
         "en": "2 April",
-        "as": "২ এপ্ৰিল"
+        "as": "2 এপ্ৰিল"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "World Wetlands Day is observed on 2 February.",
-      "as": "বিশ্ব জলাশয় দিৱস ২ ফেব্ৰুৱাৰীত পালন কৰা হয়।"
+      "as": "বিশ্ব জলাশয় দিৱস 2 ফেব্ৰুৱাৰীত পালন কৰা হয়।"
     }
   },
   {
@@ -10297,7 +10297,7 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "The 3rd edition of the IONS Maritime Exercise Tabletop Exercise IMEX TTX 2026 was held in which city",
-      "as": "আইঅ'এনএছ সামুদ্ৰিক অভ্যাস টেবুলটপ অভ্যাস আইএমইএক্স টিটিএক্স ২০২৬ৰ তৃতীয় সংস্কৰণ কোন চহৰত অনুষ্ঠিত হয়"
+      "as": "আইঅ'এনএছ সামুদ্ৰিক অভ্যাস টেবুলটপ অভ্যাস আইএমইএক্স টিটিএক্স 2026ৰ তৃতীয় সংস্কৰণ কোন চহৰত অনুষ্ঠিত হয়"
     },
     "options": [
       {
@@ -10320,7 +10320,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "IMEX TTX 2026 was held at the Maritime Warfare Centre in Kochi, Kerala.",
-      "as": "আইএমইএক্স টিটিএক্স ২০২৬ কেৰালাৰ কচিৰ মেৰিটাইম ৱাৰফেয়াৰ চেণ্টাৰত অনুষ্ঠিত হয়।"
+      "as": "আইএমইএক্স টিটিএক্স 2026 কেৰালাৰ কচিৰ মেৰিটাইম ৱাৰফেয়াৰ চেণ্টাৰত অনুষ্ঠিত হয়।"
     }
   },
   {
@@ -10328,7 +10328,7 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "L&T Finance became a signatory to which United Nations initiative in March 2026",
-      "as": "এল এণ্ড টি ফাইনেন্সে ২০২৬ চনৰ মাৰ্চত কোন ৰাষ্ট্ৰসংঘ পদক্ষেপত স্বাক্ষৰকাৰী হয়"
+      "as": "এল এণ্ড টি ফাইনেন্সে 2026 চনৰ মাৰ্চত কোন ৰাষ্ট্ৰসংঘ পদক্ষেপত স্বাক্ষৰকাৰী হয়"
     },
     "options": [
       {
@@ -10395,25 +10395,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "21 March",
-        "as": "২১ মাৰ্চ"
+        "as": "21 মাৰ্চ"
       },
       {
         "en": "21 February",
-        "as": "২১ ফেব্ৰুৱাৰী"
+        "as": "21 ফেব্ৰুৱাৰী"
       },
       {
         "en": "21 April",
-        "as": "২১ এপ্ৰিল"
+        "as": "21 এপ্ৰিল"
       },
       {
         "en": "21 January",
-        "as": "২১ জানুৱাৰী"
+        "as": "21 জানুৱাৰী"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "World Glacier Day is observed on 21 March.",
-      "as": "বিশ্ব হিমবাহ দিৱস ২১ মাৰ্চত পালন কৰা হয়।"
+      "as": "বিশ্ব হিমবাহ দিৱস 21 মাৰ্চত পালন কৰা হয়।"
     }
   },
   {
@@ -10426,25 +10426,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "22 April",
-        "as": "২২ এপ্ৰিল"
+        "as": "22 এপ্ৰিল"
       },
       {
         "en": "21 March",
-        "as": "২১ মাৰ্চ"
+        "as": "21 মাৰ্চ"
       },
       {
         "en": "5 June",
-        "as": "৫ জুন"
+        "as": "5 জুন"
       },
       {
         "en": "21 May",
-        "as": "২১ মে'"
+        "as": "21 মে'"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The International Day of Forests is observed on 21 March.",
-      "as": "আন্তৰ্জাতিক বন দিৱস ২১ মাৰ্চত পালন কৰা হয়।"
+      "as": "আন্তৰ্জাতিক বন দিৱস 21 মাৰ্চত পালন কৰা হয়।"
     }
   },
   {
@@ -10452,30 +10452,30 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "MNRE expanded the ALMM framework by introducing List-III for solar ingots and wafers effective from",
-      "as": "এমএনআৰইয়ে সৌৰ ইংগট আৰু ৱেফাৰৰ বাবে তালিকা-৩ প্ৰৱৰ্তন কৰি কোন সময়ৰ পৰা এএলএমএমৰ পৰিসৰ সম্প্ৰসাৰিত কৰে"
+      "as": "এমএনআৰইয়ে সৌৰ ইংগট আৰু ৱেফাৰৰ বাবে তালিকা-3 প্ৰৱৰ্তন কৰি কোন সময়ৰ পৰা এএলএমএমৰ পৰিসৰ সম্প্ৰসাৰিত কৰে"
     },
     "options": [
       {
         "en": "June 2026",
-        "as": "জুন ২০২৬"
+        "as": "জুন 2026"
       },
       {
         "en": "January 2027",
-        "as": "জানুৱাৰী ২০২৭"
+        "as": "জানুৱাৰী 2027"
       },
       {
         "en": "June 2028",
-        "as": "জুন ২০২৮"
+        "as": "জুন 2028"
       },
       {
         "en": "December 2030",
-        "as": "ডিচেম্বৰ ২০৩০"
+        "as": "ডিচেম্বৰ 2030"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "ALMM List-III for solar ingots and wafers will be effective from June 2028.",
-      "as": "সৌৰ ইংগট আৰু ৱেফাৰৰ বাবে এএলএমএম তালিকা-৩ ২০২৮ চনৰ জুনৰ পৰা কাৰ্যকৰী হ'ব।"
+      "as": "সৌৰ ইংগট আৰু ৱেফাৰৰ বাবে এএলএমএম তালিকা-3 2028 চনৰ জুনৰ পৰা কাৰ্যকৰী হ'ব।"
     }
   },
   {
@@ -10550,25 +10550,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "16 April",
-        "as": "১৬ এপ্ৰিল"
+        "as": "16 এপ্ৰিল"
       },
       {
         "en": "16 March",
-        "as": "১৬ মাৰ্চ"
+        "as": "16 মাৰ্চ"
       },
       {
         "en": "16 February",
-        "as": "১৬ ফেব্ৰুৱাৰী"
+        "as": "16 ফেব্ৰুৱাৰী"
       },
       {
         "en": "16 January",
-        "as": "১৬ জানুৱাৰী"
+        "as": "16 জানুৱাৰী"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "National Vaccination Day marks the first dose of Oral Polio Vaccine administered in 1961.",
-      "as": "ৰাষ্ট্ৰীয় টিকাকৰণ দিৱসে ১৯৬১ চনত প্ৰদান কৰা মুখেৰে খোৱা পলিঅ' টিকাৰ প্ৰথম ডোজ স্মৰণ কৰে।"
+      "as": "ৰাষ্ট্ৰীয় টিকাকৰণ দিৱসে 1961 চনত প্ৰদান কৰা মুখেৰে খোৱা পলিঅ' টিকাৰ প্ৰথম ডোজ স্মৰণ কৰে।"
     }
   },
   {
@@ -10576,30 +10576,30 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "DRDO and the Indian Navy conducted in-flight release trials of which indigenous container from a P-8I aircraft",
-      "as": "ডিআৰডিঅ' আৰু ভাৰতীয় নৌসেনাই পি-৮আই বিমানৰ পৰা কোন দেশীয় কণ্টেইনাৰৰ উৰণত মুক্তি পৰীক্ষা কৰে"
+      "as": "ডিআৰডিঅ' আৰু ভাৰতীয় নৌসেনাই পি-8আই বিমানৰ পৰা কোন দেশীয় কণ্টেইনাৰৰ উৰণত মুক্তি পৰীক্ষা কৰে"
     },
     "options": [
       {
         "en": "ADC-150",
-        "as": "এডিচি-১৫০"
+        "as": "এডিচি-150"
       },
       {
         "en": "ADC-100",
-        "as": "এডিচি-১০০"
+        "as": "এডিচি-100"
       },
       {
         "en": "ADC-200",
-        "as": "এডিচি-২০০"
+        "as": "এডিচি-200"
       },
       {
         "en": "ADC-250",
-        "as": "এডিচি-২৫০"
+        "as": "এডিচি-250"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Four in-flight release trials of the Air Droppable Container ADC-150 were conducted.",
-      "as": "এয়াৰ ড্ৰপেবল কণ্টেইনাৰ এডিচি-১৫০ৰ চাৰিটা উৰণত মুক্তি পৰীক্ষা কৰা হয়।"
+      "as": "এয়াৰ ড্ৰপেবল কণ্টেইনাৰ এডিচি-150ৰ চাৰিটা উৰণত মুক্তি পৰীক্ষা কৰা হয়।"
     }
   },
   {
@@ -10607,7 +10607,7 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "SEBI deployed an in-house AI system named what in March 2026",
-      "as": "এছেবিয়ে ২০২৬ চনৰ মাৰ্চত কি নামৰ ঘৰুৱা এআই প্ৰণালী স্থাপন কৰে"
+      "as": "এছেবিয়ে 2026 চনৰ মাৰ্চত কি নামৰ ঘৰুৱা এআই প্ৰণালী স্থাপন কৰে"
     },
     "options": [
       {
@@ -10643,25 +10643,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "4 April",
-        "as": "৪ এপ্ৰিল"
+        "as": "4 এপ্ৰিল"
       },
       {
         "en": "4 March",
-        "as": "৪ মাৰ্চ"
+        "as": "4 মাৰ্চ"
       },
       {
         "en": "4 February",
-        "as": "৪ ফেব্ৰুৱাৰী"
+        "as": "4 ফেব্ৰুৱাৰী"
       },
       {
         "en": "4 May",
-        "as": "৪ মে'"
+        "as": "4 মে'"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "World Obesity Day is observed on 4 March.",
-      "as": "বিশ্ব স্থূলতা দিৱস ৪ মাৰ্চত পালন কৰা হয়।"
+      "as": "বিশ্ব স্থূলতা দিৱস 4 মাৰ্চত পালন কৰা হয়।"
     }
   },
   {
@@ -10700,7 +10700,7 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "HCLTech partnered with which IIT in February 2026 to drive deep tech innovation for GCCs",
-      "as": "এইচচিএলটেকে ২০২৬ চনৰ ফেব্ৰুৱাৰীত জিসিচিৰ বাবে ডিপ টেক উদ্ভাৱন আগবঢ়াবলৈ কোন আইআইটিৰ সৈতে অংশীদাৰিত্ব কৰে"
+      "as": "এইচচিএলটেকে 2026 চনৰ ফেব্ৰুৱাৰীত জিসিচিৰ বাবে ডিপ টেক উদ্ভাৱন আগবঢ়াবলৈ কোন আইআইটিৰ সৈতে অংশীদাৰিত্ব কৰে"
     },
     "options": [
       {
@@ -10731,7 +10731,7 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "According to SIPRI's April 2026 report, India became the world's which largest military spender in 2025",
-      "as": "এপ্ৰিল ২০২৬ৰ চিপৰি প্ৰতিবেদন অনুসৰি ২০২৫ চনত ভাৰত বিশ্বৰ কিমান সংখ্যক সৰ্বাধিক সামৰিক ব্যয়কাৰী দেশ হয়"
+      "as": "এপ্ৰিল 2026ৰ চিপৰি প্ৰতিবেদন অনুসৰি 2025 চনত ভাৰত বিশ্বৰ কিমান সংখ্যক সৰ্বাধিক সামৰিক ব্যয়কাৰী দেশ হয়"
     },
     "options": [
       {
@@ -10754,7 +10754,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "India became the 5th-largest military spender with USD 92.1 billion in 2025.",
-      "as": "ভাৰতে ২০২৫ চনত ৯২.১ বিলিয়ন আমেৰিকান ডলাৰ ব্যয় কৰি পঞ্চম সৰ্বাধিক সামৰিক ব্যয়কাৰী দেশ হয়।"
+      "as": "ভাৰতে 2025 চনত 92.1 বিলিয়ন আমেৰিকান ডলাৰ ব্যয় কৰি পঞ্চম সৰ্বাধিক সামৰিক ব্যয়কাৰী দেশ হয়।"
     }
   },
   {
@@ -10767,25 +10767,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "28 April",
-        "as": "২৮ এপ্ৰিল"
+        "as": "28 এপ্ৰিল"
       },
       {
         "en": "28 March",
-        "as": "২৮ মাৰ্চ"
+        "as": "28 মাৰ্চ"
       },
       {
         "en": "28 May",
-        "as": "২৮ মে'"
+        "as": "28 মে'"
       },
       {
         "en": "28 February",
-        "as": "২৮ ফেব্ৰুৱাৰী"
+        "as": "28 ফেব্ৰুৱাৰী"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The World Day for Safety and Health at Work is observed on 28 April.",
-      "as": "কৰ্মক্ষেত্ৰত সুৰক্ষা আৰু স্বাস্থ্যৰ বিশ্ব দিৱস ২৮ এপ্ৰিলত পালন কৰা হয়।"
+      "as": "কৰ্মক্ষেত্ৰত সুৰক্ষা আৰু স্বাস্থ্যৰ বিশ্ব দিৱস 28 এপ্ৰিলত পালন কৰা হয়।"
     }
   },
   {
@@ -10793,7 +10793,7 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "India signed agreements with which country in May 2026 for cooperation in quantum technology and health research",
-      "as": "২০২৬ চনৰ মে' মাহত ভাৰতে কোৱাণ্টাম প্ৰযুক্তি আৰু স্বাস্থ্য গৱেষণাত সহযোগিতাৰ বাবে কোন দেশৰ সৈতে চুক্তি কৰে"
+      "as": "2026 চনৰ মে' মাহত ভাৰতে কোৱাণ্টাম প্ৰযুক্তি আৰু স্বাস্থ্য গৱেষণাত সহযোগিতাৰ বাবে কোন দেশৰ সৈতে চুক্তি কৰে"
     },
     "options": [
       {
@@ -10855,30 +10855,30 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "India withdrew its proposal to host which climate summit in 2028",
-      "as": "ভাৰতে ২০২৮ চনত কোন জলবায়ু শীৰ্ষ সন্মিলন আয়োজনৰ প্ৰস্তাৱ প্ৰত্যাহাৰ কৰে"
+      "as": "ভাৰতে 2028 চনত কোন জলবায়ু শীৰ্ষ সন্মিলন আয়োজনৰ প্ৰস্তাৱ প্ৰত্যাহাৰ কৰে"
     },
     "options": [
       {
         "en": "COP32",
-        "as": "চঅপ৩২"
+        "as": "চঅপ32"
       },
       {
         "en": "COP34",
-        "as": "চঅপ৩৪"
+        "as": "চঅপ34"
       },
       {
         "en": "COP31",
-        "as": "চঅপ৩১"
+        "as": "চঅপ31"
       },
       {
         "en": "COP33",
-        "as": "চঅপ৩৩"
+        "as": "চঅপ33"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "India withdrew its bid to host COP33 in 2028, leaving South Korea as the sole bidder.",
-      "as": "ভাৰতে ২০২৮ চনৰ চঅপ৩৩ আয়োজনৰ দাবী প্ৰত্যাহাৰ কৰে, দক্ষিণ কোৰিয়াই একমাত্ৰ দাবীদাৰ হয়।"
+      "as": "ভাৰতে 2028 চনৰ চঅপ33 আয়োজনৰ দাবী প্ৰত্যাহাৰ কৰে, দক্ষিণ কোৰিয়াই একমাত্ৰ দাবীদাৰ হয়।"
     }
   },
   {
@@ -10886,7 +10886,7 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "NTPC signed an MoU with which French company for nuclear power projects in April 2026",
-      "as": "এনটিপিচিয়ে ২০২৬ চনৰ এপ্ৰিলত পাৰমাণৱিক শক্তি প্ৰকল্পৰ বাবে কোন ফৰাচী কোম্পানীৰ সৈতে বুজাবুজি চুক্তি কৰে"
+      "as": "এনটিপিচিয়ে 2026 চনৰ এপ্ৰিলত পাৰমাণৱিক শক্তি প্ৰকল্পৰ বাবে কোন ফৰাচী কোম্পানীৰ সৈতে বুজাবুজি চুক্তি কৰে"
     },
     "options": [
       {
@@ -10948,7 +10948,7 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "Microsoft set up an AI Skill Center at which university in April 2026",
-      "as": "মাইক্ৰছফ্টে ২০২৬ চনৰ এপ্ৰিলত কোন বিশ্ববিদ্যালয়ত এআই দক্ষতা কেন্দ্ৰ স্থাপন কৰে"
+      "as": "মাইক্ৰছফ্টে 2026 চনৰ এপ্ৰিলত কোন বিশ্ববিদ্যালয়ত এআই দক্ষতা কেন্দ্ৰ স্থাপন কৰে"
     },
     "options": [
       {
@@ -11010,7 +11010,7 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "Google announced the 'GES' free AI training programme for school teachers in Maharashtra, Assam and other regions in May 2026",
-      "as": "গুগলে ২০২৬ চনৰ মে' মাহত মহাৰাষ্ট্ৰ, অসম আৰু অন্য অঞ্চলৰ বিদ্যালয় শিক্ষকৰ বাবে কোন বিনামূলীয়া এআই প্ৰশিক্ষণ কাৰ্যসূচী ঘোষণা কৰে"
+      "as": "গুগলে 2026 চনৰ মে' মাহত মহাৰাষ্ট্ৰ, অসম আৰু অন্য অঞ্চলৰ বিদ্যালয় শিক্ষকৰ বাবে কোন বিনামূলীয়া এআই প্ৰশিক্ষণ কাৰ্যসূচী ঘোষণা কৰে"
     },
     "options": [
       {
@@ -11023,7 +11023,7 @@ module.exports = { questions: [
       },
       {
         "en": "AI4All",
-        "as": "এআই৪অল"
+        "as": "এআই4অল"
       },
       {
         "en": "TeachAI",
@@ -11041,7 +11041,7 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "The 79th World Health Assembly was held in which city in May 2026",
-      "as": "৭৯ সংখ্যক বিশ্ব স্বাস্থ্য সভা ২০২৬ চনৰ মে' মাহত কোন চহৰত অনুষ্ঠিত হয়"
+      "as": "79 সংখ্যক বিশ্ব স্বাস্থ্য সভা 2026 চনৰ মে' মাহত কোন চহৰত অনুষ্ঠিত হয়"
     },
     "options": [
       {
@@ -11064,7 +11064,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "The 79th World Health Assembly was held in Geneva, Switzerland.",
-      "as": "৭৯ সংখ্যক বিশ্ব স্বাস্থ্য সভা ছুইজাৰলেণ্ডৰ জেনেভাত অনুষ্ঠিত হয়।"
+      "as": "79 সংখ্যক বিশ্ব স্বাস্থ্য সভা ছুইজাৰলেণ্ডৰ জেনেভাত অনুষ্ঠিত হয়।"
     }
   },
   {
@@ -11072,7 +11072,7 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "RBI mandated a cooling-off period of how many years for UCB and RCB directors in May 2026",
-      "as": "আৰবিআইয়ে ২০২৬ চনৰ মে' মাহত ইউচিবি আৰু আৰচিবি পৰিচালকৰ বাবে কিমান বছৰৰ কুলিং-অফ সময় নিৰ্ধাৰণ কৰে"
+      "as": "আৰবিআইয়ে 2026 চনৰ মে' মাহত ইউচিবি আৰু আৰচিবি পৰিচালকৰ বাবে কিমান বছৰৰ কুলিং-অফ সময় নিৰ্ধাৰণ কৰে"
     },
     "options": [
       {
@@ -11108,25 +11108,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "24 May",
-        "as": "২৪ মে'"
+        "as": "24 মে'"
       },
       {
         "en": "24 April",
-        "as": "২৪ এপ্ৰিল"
+        "as": "24 এপ্ৰিল"
       },
       {
         "en": "24 June",
-        "as": "২৪ জুন"
+        "as": "24 জুন"
       },
       {
         "en": "24 March",
-        "as": "২৪ মাৰ্চ"
+        "as": "24 মাৰ্চ"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "World Schizophrenia Awareness Day, also known as Pinel Day, is observed on 24 May.",
-      "as": "বিশ্ব স্কিজ'ফ্ৰেনিয়া সজাগতা দিৱস, পিনেল দিৱস নামেও পৰিচিত, ২৪ মে'ত পালন কৰা হয়।"
+      "as": "বিশ্ব স্কিজ'ফ্ৰেনিয়া সজাগতা দিৱস, পিনেল দিৱস নামেও পৰিচিত, 24 মে'ত পালন কৰা হয়।"
     }
   },
   {
@@ -11165,7 +11165,7 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "ISRO scientist Kuljeet Kaur Marhas became the first Indian woman Fellow of which society in 2026",
-      "as": "ইছৰ' বিজ্ঞানী কুলজিৎ কৌৰ মাৰহাছে ২০২৬ চনত কোন সমাজৰ প্ৰথম ভাৰতীয় মহিলা ফেল' হয়"
+      "as": "ইছৰ' বিজ্ঞানী কুলজিৎ কৌৰ মাৰহাছে 2026 চনত কোন সমাজৰ প্ৰথম ভাৰতীয় মহিলা ফেল' হয়"
     },
     "options": [
       {
@@ -11188,7 +11188,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "Kuljeet Kaur Marhas was elected a Fellow of the Meteoritical Society for 2026.",
-      "as": "কুলজিৎ কৌৰ মাৰহাছ ২০২৬ চনৰ বাবে মিটিঅ'ৰাইটিকেল ছ'চাইটিত ফেল' নিৰ্বাচিত হয়।"
+      "as": "কুলজিৎ কৌৰ মাৰহাছ 2026 চনৰ বাবে মিটিঅ'ৰাইটিকেল ছ'চাইটিত ফেল' নিৰ্বাচিত হয়।"
     }
   },
   {
@@ -11201,19 +11201,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "12 April",
-        "as": "১২ এপ্ৰিল"
+        "as": "12 এপ্ৰিল"
       },
       {
         "en": "12 June",
-        "as": "১২ জুন"
+        "as": "12 জুন"
       },
       {
         "en": "12 May",
-        "as": "১২ মে'"
+        "as": "12 মে'"
       },
       {
         "en": "12 March",
-        "as": "১২ মাৰ্চ"
+        "as": "12 মাৰ্চ"
       }
     ],
     "correct": 2,
@@ -11227,7 +11227,7 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "India deployed the 'Aarogya Maitri' healthcare infrastructure in which country in April 2026",
-      "as": "ভাৰতে ২০২৬ চনৰ এপ্ৰিলত কোন দেশত 'আৰোগ্য মৈত্ৰী' স্বাস্থ্যসেৱা আন্তঃগাঁথনি স্থাপন কৰে"
+      "as": "ভাৰতে 2026 চনৰ এপ্ৰিলত কোন দেশত 'আৰোগ্য মৈত্ৰী' স্বাস্থ্যসেৱা আন্তঃগাঁথনি স্থাপন কৰে"
     },
     "options": [
       {
@@ -11258,30 +11258,30 @@ module.exports = { questions: [
     "leaf": "science-tech-environment",
     "q": {
       "en": "ISRO conducted a hot test of the Semi-Cryogenic Engine Power Head Test Article at what thrust level in June 2026",
-      "as": "ইছৰ'ই ২০২৬ চনৰ জুনত অৰ্ধ-ক্ৰায়'জেনিক ইঞ্জিন পাৱাৰ হেড পৰীক্ষা বস্তুৰ কিমান থ্ৰাষ্ট স্তৰত উত্তপ্ত পৰীক্ষা কৰে"
+      "as": "ইছৰ'ই 2026 চনৰ জুনত অৰ্ধ-ক্ৰায়'জেনিক ইঞ্জিন পাৱাৰ হেড পৰীক্ষা বস্তুৰ কিমান থ্ৰাষ্ট স্তৰত উত্তপ্ত পৰীক্ষা কৰে"
     },
     "options": [
       {
         "en": "100 tonnes",
-        "as": "১০০ টন"
+        "as": "100 টন"
       },
       {
         "en": "200 tonnes",
-        "as": "২০০ টন"
+        "as": "200 টন"
       },
       {
         "en": "175 tonnes",
-        "as": "১৭৫ টন"
+        "as": "175 টন"
       },
       {
         "en": "150 tonnes",
-        "as": "১৫০ টন"
+        "as": "150 টন"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "ISRO tested the Semi-Cryogenic Engine PHTA at 88% of its target thrust of 175 tonnes.",
-      "as": "ইছৰ'ই অৰ্ধ-ক্ৰায়'জেনিক ইঞ্জিন পিএইচটিএক ১৭৫ টন লক্ষ্য থ্ৰাষ্টৰ ৮৮ শতাংশত পৰীক্ষা কৰে।"
+      "as": "ইছৰ'ই অৰ্ধ-ক্ৰায়'জেনিক ইঞ্জিন পিএইচটিএক 175 টন লক্ষ্য থ্ৰাষ্টৰ 88 শতাংশত পৰীক্ষা কৰে।"
     }
   },
   {
@@ -11294,25 +11294,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "18 April",
-        "as": "১৮ এপ্ৰিল"
+        "as": "18 এপ্ৰিল"
       },
       {
         "en": "18 May",
-        "as": "১৮ মে'"
+        "as": "18 মে'"
       },
       {
         "en": "18 June",
-        "as": "১৮ জুন"
+        "as": "18 জুন"
       },
       {
         "en": "18 March",
-        "as": "১৮ মাৰ্চ"
+        "as": "18 মাৰ্চ"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "International Museum Day is observed on 18 May by ICOM.",
-      "as": "আন্তৰ্জাতিক সংগ্ৰহালয় দিৱস আইচিঅ'এমে ১৮ মে'ত পালন কৰে।"
+      "as": "আন্তৰ্জাতিক সংগ্ৰহালয় দিৱস আইচিঅ'এমে 18 মে'ত পালন কৰে।"
     }
   }
 ] };

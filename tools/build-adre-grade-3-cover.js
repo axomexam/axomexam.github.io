@@ -71,7 +71,7 @@ const html = `<!doctype html>
   <div class="brand"><span class="mark">A</span>axomexam</div>
   <div class="badge">Assam Direct Recruitment</div>
   <h1>ADRE 3.0<span>Grade III</span></h1>
-  <div class="as">এডি.আৰ.ই. ৩.০ গ্ৰেড III</div>
+  <div class="as">এডি.আৰ.ই. 3.0 গ্ৰেড III</div>
   <div class="line"></div>
   <div class="sub">State Level Recruitment Commission &mdash; complete bilingual question bank with answers and explanations.</div>
   <div class="spacer"></div>

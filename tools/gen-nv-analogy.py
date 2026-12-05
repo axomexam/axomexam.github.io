@@ -23,8 +23,8 @@ def make(name, deg=0, shaded=False, dots=0):
 
 
 TRANS = {
-    "rot90": ("turns 90° clockwise", "৯০° ঘড়ীৰ দিশে ঘূৰে"),
-    "rotm90": ("turns 90° anticlockwise", "৯০° ঘড়ীৰ বিপৰীত দিশে ঘূৰে"),
+    "rot90": ("turns 90° clockwise", "90° ঘড়ীৰ দিশে ঘূৰে"),
+    "rotm90": ("turns 90° anticlockwise", "90° ঘড়ীৰ বিপৰীত দিশে ঘূৰে"),
     "mirror": ("is reflected in a vertical mirror", "উলম্ব দাপোণত প্ৰতিফলিত হয়"),
     "water": ("is reflected in water", "পানীত প্ৰতিফলিত হয়"),
     "shade": ("gets shaded", "ছাঁয়াযুক্ত হয়"),
@@ -127,7 +127,7 @@ for base in ["flag", "arrow", "tee", "star", "pentagon", "hexagon", "F", "diamon
 for base in ["flag", "arrow", "tee", "F", "star", "triangle", "diamond", "pentagon"]:
     opts = [make(base, 0), make(base, 0, True), make(base, 0), make(base, 90)]
     cls_item(opts, 3, "Three figures are in the same orientation; one is turned 90°.",
-             "তিনিটা চিত্ৰ একে অৱস্থানত; এটা ৯০° ঘূৰোৱা।")
+             "তিনিটা চিত্ৰ একে অৱস্থানত; এটা 90° ঘূৰোৱা।")
 
 # number of sides
 for three, odd_shape in [("pentagon", "hexagon"), ("triangle", "square"), ("square", "pentagon"),

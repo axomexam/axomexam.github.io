@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Replace option figures that hold a Python tuple instead of a drawing.
 
-The dhs-dme paper bank wrote ``('1', '১', '')`` into the option SVG for the
+The dhs-dme paper bank wrote ``('1', '1', '')`` into the option SVG for the
 counting questions, so the page shows that literal text where a number should
 be. This reads the numeral out of the tuple and draws it in the same style the
 other numeric options on the site use.
@@ -32,7 +32,7 @@ def numeral(fig):
     return m.group(1).strip()
 
 
-AS_DIGITS = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
+AS_DIGITS = str.maketrans("0123456789", "0123456789")
 
 
 def fill_option_text(data):

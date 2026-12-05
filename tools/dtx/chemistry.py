@@ -13,10 +13,10 @@ def rows():
         "Argon is a noble gas with a stable electronic configuration.",
         "আৰ্গন এটা নিষ্ক্ৰিয় গেছ, যাৰ সুস্থিৰ ইলেক্ট্ৰন বিন্যাস আছে।"))
     A(R("The number of neutrons in a carbon-12 atom is?",
-        "কাৰ্বন-১২ পৰমাণুত কিমানটা নিউট্ৰন থাকে?",
-        [("6", "৬"), ("12", "১২"), ("7", "৭"), ("8", "৮")], 0,
+        "কাৰ্বন-12 পৰমাণুত কিমানটা নিউট্ৰন থাকে?",
+        [("6", "6"), ("12", "12"), ("7", "7"), ("8", "8")], 0,
         "Carbon-12 has 6 protons and 6 neutrons.",
-        "কাৰ্বন-১২ ত ৬ টা প্ৰ'টন আৰু ৬ টা নিউট্ৰন থাকে।"))
+        "কাৰ্বন-12 ত 6 টা প্ৰ'টন আৰু 6 টা নিউট্ৰন থাকে।"))
     A(R("Which particle is present in the nucleus of an atom?",
         "পৰমাণুৰ নিউক্লিয়াছত কোন কণিকা থাকে?",
         [("Protons and neutrons", "প্ৰ'টন আৰু নিউট্ৰন"), ("Only electrons", "কেৱল ইলেক্ট্ৰন"), ("Only protons", "কেৱল প্ৰ'টন"), ("Electrons and protons", "ইলেক্ট্ৰন আৰু প্ৰ'টন")], 0,
@@ -34,9 +34,9 @@ def rows():
         "ডিউটেৰিয়াম হাইড্ৰ'জেনৰ এটা আইছ'ট'প, যাৰ এটা নিউট্ৰন থাকে।"))
     A(R("The maximum number of electrons that can occupy the first shell is?",
         "প্ৰথম কক্ষত সৰ্বাধিক কিমানটা ইলেক্ট্ৰন থাকিব পাৰে?",
-        [("2", "২"), ("8", "৮"), ("18", "১৮"), ("4", "৪")], 0,
+        [("2", "2"), ("8", "8"), ("18", "18"), ("4", "4")], 0,
         "The first shell can hold a maximum of 2 electrons.",
-        "প্ৰথম কক্ষত সৰ্বাধিক ২ টা ইলেক্ট্ৰন থাকিব পাৰে।"))
+        "প্ৰথম কক্ষত সৰ্বাধিক 2 টা ইলেক্ট্ৰন থাকিব পাৰে।"))
 
     # ---- Chemical bonding ----
     A(R("Which type of bond is formed between sodium and chlorine in common salt?",
@@ -68,14 +68,14 @@ def rows():
         "ছীহ-আম্ল বেটেৰীত ছালফিউৰিক আম্ল বিদ্যুৎ-বিশ্লেষ্য ৰূপে ব্যৱহৃত হয়।"))
     A(R("What is the pH value of a neutral solution?",
         "এটা প্ৰশম দ্ৰৱৰ pH মান কিমান?",
-        [("7", "৭"), ("0", "০"), ("14", "১৪"), ("1", "১")], 0,
+        [("7", "7"), ("0", "0"), ("14", "14"), ("1", "1")], 0,
         "A neutral solution has a pH of 7.",
-        "প্ৰশম দ্ৰৱৰ pH মান ৭।"))
+        "প্ৰশম দ্ৰৱৰ pH মান 7।"))
     A(R("What happens to the pH when an acid is added to water?",
         "পানীত আম্ল যোগ কৰিলে pH মানৰ কি হয়?",
-        [("It decreases", "কমি যায়"), ("It increases", "বাঢ়ি যায়"), ("It remains 7", "৭ হৈয়ে থাকে"), ("It becomes 14", "১৪ হয়")], 0,
+        [("It decreases", "কমি যায়"), ("It increases", "বাঢ়ি যায়"), ("It remains 7", "7 হৈয়ে থাকে"), ("It becomes 14", "14 হয়")], 0,
         "Adding an acid decreases the pH below 7.",
-        "আম্ল যোগ কৰিলে pH ৭ ৰ তললৈ কমি যায়।"))
+        "আম্ল যোগ কৰিলে pH 7 ৰ তললৈ কমি যায়।"))
     A(R("Which of the following is a strong base?",
         "তলৰ কোনটো এটা প্ৰবল ক্ষাৰক?",
         [("Sodium hydroxide", "ছ'ডিয়াম হাইড্ৰ'ক্সাইড"), ("Ammonium hydroxide", "এম'নিয়াম হাইড্ৰ'ক্সাইড"), ("Acetic acid", "এছেটিক আম্ল"), ("Carbonic acid", "কাৰ্বনিক আম্ল")], 0,
@@ -103,12 +103,12 @@ def rows():
         "বেকিং ছ'ডা হৈছে ছ'ডিয়াম বাইকাৰ্বনেট, NaHCO₃।"))
     A(R("What is the chemical formula of washing soda?",
         "ৱাছিং ছ'ডাৰ ৰাসায়নিক সংকেত কি?",
-        [("Na2CO3.10H2O", "Na₂CO₃·১০H₂O"), ("NaHCO3", "NaHCO₃"), ("CaCO3", "CaCO₃"), ("NaCl", "NaCl")], 0,
+        [("Na2CO3.10H2O", "Na₂CO₃·10H₂O"), ("NaHCO3", "NaHCO₃"), ("CaCO3", "CaCO₃"), ("NaCl", "NaCl")], 0,
         "Washing soda is hydrated sodium carbonate.",
         "ৱাছিং ছ'ডা হৈছে জলযুক্ত ছ'ডিয়াম কাৰ্বনেট।"))
     A(R("What is the chemical formula of plaster of Paris?",
         "প্লাষ্টাৰ অৱ পেৰিছৰ ৰাসায়নিক সংকেত কি?",
-        [("CaSO4.1/2H2O", "CaSO₄·½H₂O"), ("CaSO4.2H2O", "CaSO₄·২H₂O"), ("CaCO3", "CaCO₃"), ("CaO", "CaO")], 0,
+        [("CaSO4.1/2H2O", "CaSO₄·½H₂O"), ("CaSO4.2H2O", "CaSO₄·2H₂O"), ("CaCO3", "CaCO₃"), ("CaO", "CaO")], 0,
         "Plaster of Paris is calcium sulphate hemihydrate.",
         "প্লাষ্টাৰ অৱ পেৰিছ হৈছে কেলচিয়াম ছালফেট হেমিহাইড্ৰেট।"))
 
@@ -243,7 +243,7 @@ def rows():
         "পৃথিৱীৰ বায়ুমণ্ডলত কোন গেছ সৰ্বাধিক পৰিমাণে আছে?",
         [("Nitrogen", "নাইট্ৰ'জেন"), ("Oxygen", "অক্সিজেন"), ("Carbon dioxide", "কাৰ্বন ডাইঅক্সাইড"), ("Argon", "আৰ্গন")], 0,
         "Nitrogen makes up about 78 percent of the atmosphere.",
-        "নাইট্ৰ'জেনে বায়ুমণ্ডলৰ প্ৰায় ৭৮ শতাংশ গঠন কৰে।"))
+        "নাইট্ৰ'জেনে বায়ুমণ্ডলৰ প্ৰায় 78 শতাংশ গঠন কৰে।"))
     A(R("Which gas is essential for combustion?",
         "দহনৰ বাবে কোন গেছ অত্যাৱশ্যক?",
         [("Oxygen", "অক্সিজেন"), ("Nitrogen", "নাইট্ৰ'জেন"), ("Carbon dioxide", "কাৰ্বন ডাইঅক্সাইড"), ("Helium", "হিলিয়াম")], 0,
@@ -251,9 +251,9 @@ def rows():
         "অক্সিজেনে দহনত সহায় কৰে।"))
     A(R("The percentage of oxygen in the air is about?",
         "বায়ুত অক্সিজেনৰ শতাংশ প্ৰায় কিমান?",
-        [("21", "২১"), ("78", "৭৮"), ("50", "৫০"), ("1", "১")], 0,
+        [("21", "21"), ("78", "78"), ("50", "50"), ("1", "1")], 0,
         "Oxygen makes up about 21 percent of air.",
-        "অক্সিজেনে বায়ুৰ প্ৰায় ২১ শতাংশ গঠন কৰে।"))
+        "অক্সিজেনে বায়ুৰ প্ৰায় 21 শতাংশ গঠন কৰে।"))
     A(R("Which gas is used in the manufacture of ammonia by the Haber process?",
         "হেবাৰ প্ৰক্ৰিয়াত এম'নিয়া উৎপাদনত কোন গেছ ব্যৱহৃত হয়?",
         [("Nitrogen and hydrogen", "নাইট্ৰ'জেন আৰু হাইড্ৰ'জেন"), ("Oxygen and hydrogen", "অক্সিজেন আৰু হাইড্ৰ'জেন"), ("Nitrogen and oxygen", "নাইট্ৰ'জেন আৰু অক্সিজেন"), ("Carbon and oxygen", "কাৰ্বন আৰু অক্সিজেন")], 0,
@@ -366,24 +366,24 @@ def rows():
         "আধুনিক পৰ্যায় সাৰণী বৰ্ধিত পাৰমাণৱিক সংখ্যাৰ ক্ৰমত সজ্জিত।"))
     A(R("The number of groups in the modern periodic table is?",
         "আধুনিক পৰ্যায় সাৰণীত কিমানটা শ্ৰেণী আছে?",
-        [("18", "১৮"), ("8", "৮"), ("7", "৭"), ("16", "১৬")], 0,
+        [("18", "18"), ("8", "8"), ("7", "7"), ("16", "16")], 0,
         "The modern periodic table has 18 groups.",
-        "আধুনিক পৰ্যায় সাৰণীত ১৮ টা শ্ৰেণী আছে।"))
+        "আধুনিক পৰ্যায় সাৰণীত 18 টা শ্ৰেণী আছে।"))
     A(R("The number of periods in the modern periodic table is?",
         "আধুনিক পৰ্যায় সাৰণীত কিমানটা পৰ্যায় আছে?",
-        [("7", "৭"), ("8", "৮"), ("18", "১৮"), ("6", "৬")], 0,
+        [("7", "7"), ("8", "8"), ("18", "18"), ("6", "6")], 0,
         "The modern periodic table has 7 periods.",
-        "আধুনিক পৰ্যায় সাৰণীত ৭ টা পৰ্যায় আছে।"))
+        "আধুনিক পৰ্যায় সাৰণীত 7 টা পৰ্যায় আছে।"))
     A(R("Which of the following is an alkali metal?",
         "তলৰ কোনটো এটা ক্ষাৰ ধাতু?",
         [("Sodium", "ছ'ডিয়াম"), ("Calcium", "কেলচিয়াম"), ("Iron", "লো"), ("Copper", "তাম")], 0,
         "Sodium belongs to group 1 and is an alkali metal.",
-        "ছ'ডিয়াম শ্ৰেণী ১ ৰ অন্তৰ্গত আৰু এটা ক্ষাৰ ধাতু।"))
+        "ছ'ডিয়াম শ্ৰেণী 1 ৰ অন্তৰ্গত আৰু এটা ক্ষাৰ ধাতু।"))
     A(R("Which of the following is a halogen?",
         "তলৰ কোনটো এটা হেল'জেন?",
         [("Chlorine", "ক্ল'ৰিন"), ("Sodium", "ছ'ডিয়াম"), ("Calcium", "কেলচিয়াম"), ("Argon", "আৰ্গন")], 0,
         "Chlorine belongs to group 17 and is a halogen.",
-        "ক্ল'ৰিন শ্ৰেণী ১৭ ৰ অন্তৰ্গত আৰু এটা হেল'জেন।"))
+        "ক্ল'ৰিন শ্ৰেণী 17 ৰ অন্তৰ্গত আৰু এটা হেল'জেন।"))
     A(R("Which metal is stored in kerosene?",
         "কোন ধাতু কেৰাচিনত ৰখা হয়?",
         [("Sodium", "ছ'ডিয়াম"), ("Iron", "লো"), ("Copper", "তাম"), ("Gold", "সোণ")], 0,
@@ -396,14 +396,14 @@ def rows():
         "লো d-ব্লকৰ এটা সংক্ৰমণ ধাতু।"))
     A(R("The valency of sodium is?",
         "ছ'ডিয়ামৰ যোজনী কিমান?",
-        [("1", "১"), ("2", "২"), ("3", "৩"), ("4", "৪")], 0,
+        [("1", "1"), ("2", "2"), ("3", "3"), ("4", "4")], 0,
         "Sodium has one electron in its outermost shell, so its valency is 1.",
-        "ছ'ডিয়ামৰ বাহিৰৰ কক্ষত এটা ইলেক্ট্ৰন থাকে, সেয়ে ইয়াৰ যোজনী ১।"))
+        "ছ'ডিয়ামৰ বাহিৰৰ কক্ষত এটা ইলেক্ট্ৰন থাকে, সেয়ে ইয়াৰ যোজনী 1।"))
     A(R("The valency of oxygen is?",
         "অক্সিজেনৰ যোজনী কিমান?",
-        [("2", "২"), ("1", "১"), ("3", "৩"), ("4", "৪")], 0,
+        [("2", "2"), ("1", "1"), ("3", "3"), ("4", "4")], 0,
         "Oxygen needs two electrons to complete its outer shell, so its valency is 2.",
-        "অক্সিজেনৰ বাহিৰৰ কক্ষ সম্পূৰ্ণ কৰিবলৈ দুটা ইলেক্ট্ৰন লাগে, সেয়ে ইয়াৰ যোজনী ২।"))
+        "অক্সিজেনৰ বাহিৰৰ কক্ষ সম্পূৰ্ণ কৰিবলৈ দুটা ইলেক্ট্ৰন লাগে, সেয়ে ইয়াৰ যোজনী 2।"))
     A(R("The chemical formula of carbon dioxide is?",
         "কাৰ্বন ডাইঅক্সাইডৰ ৰাসায়নিক সংকেত কি?",
         [("CO2", "CO₂"), ("CO", "CO"), ("C2O", "C₂O"), ("CaCO3", "CaCO₃")], 0,

@@ -160,7 +160,7 @@ const examPaperCount = new Map();
   }
 }
 
-const AS_DIGITS = ["০", "১", "২", "৩", "৪", "৫", "৬", "৭", "৮", "৯"];
+const AS_DIGITS = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"];
 const toAsDigits = (n) => String(n).replace(/\d/g, (d) => AS_DIGITS[+d]);
 
 /* topic-content description keyed by the topic path inside a category */
@@ -759,7 +759,7 @@ function assamesePanelFirst(html) {
    A block whose Assamese half is missing is kept in English rather than
    dropped — losing a question would be far worse than repeating one. */
 function assameseOnly(html, head, rel) {
-  const bn = (v) => String(v).replace(/\d/g, (d) => "০১২৩৪৫৬৭৮৯"[+d]);
+  const bn = (v) => String(v).replace(/\d/g, (d) => "0123456789"[+d]);
 
   /* Direct children of an element, found by balanced scan. A lazy regex stops
      at the first nested closing tag, and the option wrapper is nested. */

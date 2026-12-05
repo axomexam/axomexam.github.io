@@ -4,7 +4,7 @@ import itertools
 import math
 from fractions import Fraction
 
-AS_DIGITS = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
+AS_DIGITS = str.maketrans("0123456789", "0123456789")
 
 
 def as_digits(value):
@@ -144,7 +144,7 @@ def b_mixed_rec_to_frac(prefix, rep):
         ans=fstr(ans),
         distr=frac_opts(ans, [Fraction(int(prefix + rep), 10 ** len(prefix + rep)), ans + 1, ans - 1]),
         exp_en=f"Subtract the non-repeating part and divide by 9s and 0s: {fstr(ans)}.",
-        exp_as=f"অপুনৰাবৃত্তি অংশ বিয়োগ কৰি ৯ আৰু ০ ৰে হৰ কৰিলে {as_digits(fstr(ans))} পোৱা যায়।",
+        exp_as=f"অপুনৰাবৃত্তি অংশ বিয়োগ কৰি 9 আৰু 0 ৰে হৰ কৰিলে {as_digits(fstr(ans))} পোৱা যায়।",
     )
 
 
@@ -348,7 +348,7 @@ def b_terminating(n, d, n2, d2, n3, d3, n4, d4):
         ans=ans,
         distr=[o for o in opts if o != ans][:3],
         exp_en=f"{ans} has a denominator with only 2 and 5 as prime factors, so it terminates.",
-        exp_as=f"{as_digits(ans)} ৰ হৰত কেৱল ২ আৰু ৫ মৌলিক উৎপাদক আছে, সেয়ে দশমিক সমাপ্ত হয়।",
+        exp_as=f"{as_digits(ans)} ৰ হৰত কেৱল 2 আৰু 5 মৌলিক উৎপাদক আছে, সেয়ে দশমিক সমাপ্ত হয়।",
     )
 
 

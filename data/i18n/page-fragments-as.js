@@ -27,7 +27,7 @@ const ROUTES = {
     ],
     [
       "axomexam keeps a question bank of exam-relevant current affairs for ADRE, Assam Police, APSC, SSC and Railway papers: 15 areas and 2,640 questions in all. The bank covers events from 2024 and 2025, the period most state recruitment papers currently draw on. Each item is bilingual and written the way it is asked in the exam rather than as a news summary.",
-      "axomexam য়ে ADRE, অসম আৰক্ষী, APSC, SSC আৰু ৰে'লৱে প্ৰশ্নকাকতৰ বাবে পৰীক্ষা-সংশ্লিষ্ট চলিত ঘটনাৱলীৰ প্ৰশ্ন-ভঁৰাল ৰাখে: মুঠ ১৫ টা শাখা আৰু ২,৬৪০ টা প্ৰশ্ন। এই ভঁৰালত ২০২৪ আৰু ২০২৫ চনৰ ঘটনা সন্নিবিষ্ট, যিটো সময়সীমাৰ পৰাই ৰাজ্যিক নিযুক্তি পৰীক্ষাৰ বেছিভাগ প্ৰশ্নকাকত প্ৰশ্ন লয়। প্ৰতিটো প্ৰশ্ন দ্বিভাষিক আৰু বাতৰিৰ সাৰাংশ হিচাপে নহয়, পৰীক্ষাত যেনেকৈ সোধা হয় তেনেকৈয়ে লিখা হৈছে।"
+      "axomexam য়ে ADRE, অসম আৰক্ষী, APSC, SSC আৰু ৰে'লৱে প্ৰশ্নকাকতৰ বাবে পৰীক্ষা-সংশ্লিষ্ট চলিত ঘটনাৱলীৰ প্ৰশ্ন-ভঁৰাল ৰাখে: মুঠ 15 টা শাখা আৰু 2,640 টা প্ৰশ্ন। এই ভঁৰালত 2024 আৰু 2025 চনৰ ঘটনা সন্নিবিষ্ট, যিটো সময়সীমাৰ পৰাই ৰাজ্যিক নিযুক্তি পৰীক্ষাৰ বেছিভাগ প্ৰশ্নকাকত প্ৰশ্ন লয়। প্ৰতিটো প্ৰশ্ন দ্বিভাষিক আৰু বাতৰিৰ সাৰাংশ হিচাপে নহয়, পৰীক্ষাত যেনেকৈ সোধা হয় তেনেকৈয়ে লিখা হৈছে।"
     ],
     [
       "Read the monthly notes once, then attempt the questions on the same page.",
@@ -47,7 +47,7 @@ const ROUTES = {
     ],
     [
       "It covers 15 areas, including Sports, Awards &amp; Honours, Important Days &amp; Themes, Books &amp; Authors, Appointments &amp; Resignations, Science &amp; Technology and more, with 2,640 bilingual questions.",
-      "ইয়াত ক্ৰীড়া, বঁটা আৰু সন্মান, গুৰুত্বপূৰ্ণ দিৱস আৰু থিম, গ্ৰন্থ আৰু লেখক, নিযুক্তি আৰু পদত্যাগ, বিজ্ঞান আৰু প্ৰযুক্তি আদি মুঠ ১৫ টা শাখা আছে, ২,৬৪০ টা দ্বিভাষিক প্ৰশ্নৰ সৈতে।"
+      "ইয়াত ক্ৰীড়া, বঁটা আৰু সন্মান, গুৰুত্বপূৰ্ণ দিৱস আৰু থিম, গ্ৰন্থ আৰু লেখক, নিযুক্তি আৰু পদত্যাগ, বিজ্ঞান আৰু প্ৰযুক্তি আদি মুঠ 15 টা শাখা আছে, 2,640 টা দ্বিভাষিক প্ৰশ্নৰ সৈতে।"
     ],
     [
       "How far back should I revise current affairs?",
@@ -67,7 +67,7 @@ const ROUTES = {
     ],
     [
       "Current affairs is the section that separates an average score from a competitive one in almost every Assam recruitment examination. ADRE Grade 3 and Grade 4, Assam Police Constable and Sub-Inspector, APSC CCE, Gauhati High Court, DHS, DME, SSC and Railway papers all include a current affairs or general awareness block, and the questions are drawn from the events of the last twelve to eighteen months.",
-      "চলিত ঘটনাৱলী হৈছে অসমৰ প্ৰায় প্ৰতিখন নিযুক্তি পৰীক্ষাত সাধাৰণ স্ক'ৰ আৰু প্ৰতিযোগিতামূলক স্ক'ৰৰ মাজৰ পাৰ্থক্য গঢ়ি তোলা শাখা। ADRE গ্ৰেড ৩ আৰু গ্ৰেড ৪, অসম আৰক্ষী কনিষ্টবল আৰু উপ-পৰিদৰ্শক, APSC CCE, গুৱাহাটী উচ্চ ন্যায়ালয়, DHS, DME, SSC আৰু ৰে'লৱেৰ প্ৰশ্নকাকত — সকলোতে চলিত ঘটনাৱলী বা সাধাৰণ জ্ঞানৰ এটা অংশ থাকে, আৰু প্ৰশ্নবোৰ শেষ বাৰৰ পৰা আঠাৰ মাহৰ ভিতৰৰ ঘটনাৰ পৰা লোৱা হয়।"
+      "চলিত ঘটনাৱলী হৈছে অসমৰ প্ৰায় প্ৰতিখন নিযুক্তি পৰীক্ষাত সাধাৰণ স্ক'ৰ আৰু প্ৰতিযোগিতামূলক স্ক'ৰৰ মাজৰ পাৰ্থক্য গঢ়ি তোলা শাখা। ADRE গ্ৰেড 3 আৰু গ্ৰেড 4, অসম আৰক্ষী কনিষ্টবল আৰু উপ-পৰিদৰ্শক, APSC CCE, গুৱাহাটী উচ্চ ন্যায়ালয়, DHS, DME, SSC আৰু ৰে'লৱেৰ প্ৰশ্নকাকত — সকলোতে চলিত ঘটনাৱলী বা সাধাৰণ জ্ঞানৰ এটা অংশ থাকে, আৰু প্ৰশ্নবোৰ শেষ বাৰৰ পৰা আঠাৰ মাহৰ ভিতৰৰ ঘটনাৰ পৰা লোৱা হয়।"
     ],
     [
       "Axomexam keeps this library organised into focused sections such as sports, awards and honours, important days and themes, appointments and resignations, science and technology, state current affairs, national affairs, defence and security, economy and banking, international affairs, environment and ecology, summits and conferences, books and authors, rankings and reports, and obituaries. Every question is bilingual, carries the correct answer and a short explanation, and is refreshed as new events take place.",
@@ -175,7 +175,7 @@ const ROUTES = {
     ],
     [
       "New questions are added as important events take place, and each section carries the date it was last updated so you always know how fresh the material is.",
-      "গুৰুত্বপূৰ্ণ ঘটনা সংঘটিত হ'লে নতুন প্ৰশ্ন যোগ কৰা হয়। এই পুথিভঁৰালখন দৈনিক বাতৰিৰ প্ৰবাহ নহয়, ২০২৪ আৰু ২০২৫ চনৰ ঘটনাৰ পুনৰালোচনাৰ সংগ্ৰহ — গতিকে ঘটনাটো কেতিয়া ঘটিছিল জানিবলৈ প্ৰতিটো প্ৰশ্নৰ ব্যাখ্যাত চাওক।"
+      "গুৰুত্বপূৰ্ণ ঘটনা সংঘটিত হ'লে নতুন প্ৰশ্ন যোগ কৰা হয়। এই পুথিভঁৰালখন দৈনিক বাতৰিৰ প্ৰবাহ নহয়, 2024 আৰু 2025 চনৰ ঘটনাৰ পুনৰালোচনাৰ সংগ্ৰহ — গতিকে ঘটনাটো কেতিয়া ঘটিছিল জানিবলৈ প্ৰতিটো প্ৰশ্নৰ ব্যাখ্যাত চাওক।"
     ],
     [
       "Is one month enough to prepare current affairs?",
@@ -229,23 +229,23 @@ const ROUTES = {
     ],
     [
       "The Assam Police book is divided into Elementary Mathematics, General English, Logical Reasoning &amp; Mental Ability, Assam's History, Geography &amp; Culture, General Knowledge &amp; Current Affairs, with 5,483 bilingual practice questions in all.",
-      "অসম আৰক্ষী বহীখন প্ৰাথমিক গণিত, সাধাৰণ ইংৰাজী, যৌক্তিক বিচাৰ আৰু মানসিক ক্ষমতা, অসমৰ ইতিহাস, ভূগোল আৰু সংস্কৃতি, সাধাৰণ জ্ঞান আৰু চলিত ঘটনাৱলীত বিভক্ত, মুঠ ৫,৪৮৩ টা দ্বিভাষিক অনুশীলন প্ৰশ্নৰ সৈতে।"
+      "অসম আৰক্ষী বহীখন প্ৰাথমিক গণিত, সাধাৰণ ইংৰাজী, যৌক্তিক বিচাৰ আৰু মানসিক ক্ষমতা, অসমৰ ইতিহাস, ভূগোল আৰু সংস্কৃতি, সাধাৰণ জ্ঞান আৰু চলিত ঘটনাৱলীত বিভক্ত, মুঠ 5,483 টা দ্বিভাষিক অনুশীলন প্ৰশ্নৰ সৈতে।"
     ],
     [
       "The Assam Police Sub-Inspector (SI) book is divided into Logical Reasoning &amp; Mental Ability, Aptitude &amp; Basic Mathematics, General Knowledge, Science &amp; Current Affairs, History, Geography &amp; Culture of Assam, with 1,785 bilingual practice questions in all.",
-      "অসম আৰক্ষী উপ-পৰিদৰ্শক (SI) বহীখন যৌক্তিক বিচাৰ আৰু মানসিক ক্ষমতা, যোগ্যতা আৰু প্ৰাথমিক গণিত, সাধাৰণ জ্ঞান, বিজ্ঞান আৰু চলিত ঘটনাৱলী, অসমৰ ইতিহাস, ভূগোল আৰু সংস্কৃতিত বিভক্ত, মুঠ ১,৭৮৫ টা দ্বিভাষিক অনুশীলন প্ৰশ্নৰ সৈতে।"
+      "অসম আৰক্ষী উপ-পৰিদৰ্শক (SI) বহীখন যৌক্তিক বিচাৰ আৰু মানসিক ক্ষমতা, যোগ্যতা আৰু প্ৰাথমিক গণিত, সাধাৰণ জ্ঞান, বিজ্ঞান আৰু চলিত ঘটনাৱলী, অসমৰ ইতিহাস, ভূগোল আৰু সংস্কৃতিত বিভক্ত, মুঠ 1,785 টা দ্বিভাষিক অনুশীলন প্ৰশ্নৰ সৈতে।"
     ],
     [
       "The ADRE 3.0 Grade III book is divided into General Mathematics, History, General English, General Knowledge &amp; Assam GK, Reasoning &amp; Mental Ability, Social Studies, with 14,932 bilingual practice questions in all.",
-      "ADRE 3.0 গ্ৰেড III বহীখন সাধাৰণ গণিত, ইতিহাস, সাধাৰণ ইংৰাজী, সাধাৰণ জ্ঞান আৰু অসম GK, যুক্তি আৰু মানসিক ক্ষমতা, সমাজ অধ্যয়নত বিভক্ত, মুঠ ১৪,৯৩২ টা দ্বিভাষিক অনুশীলন প্ৰশ্নৰ সৈতে।"
+      "ADRE 3.0 গ্ৰেড III বহীখন সাধাৰণ গণিত, ইতিহাস, সাধাৰণ ইংৰাজী, সাধাৰণ জ্ঞান আৰু অসম GK, যুক্তি আৰু মানসিক ক্ষমতা, সমাজ অধ্যয়নত বিভক্ত, মুঠ 14,932 টা দ্বিভাষিক অনুশীলন প্ৰশ্নৰ সৈতে।"
     ],
     [
       "The ADRE 3.0 Grade IV book is divided into General Mathematics, General English, General Knowledge &amp; Assam GK, Reasoning &amp; Mental Ability, Social Studies, with 7,175 bilingual practice questions in all.",
-      "ADRE 3.0 গ্ৰেড IV বহীখন সাধাৰণ গণিত, সাধাৰণ ইংৰাজী, সাধাৰণ জ্ঞান আৰু অসম GK, যুক্তি আৰু মানসিক ক্ষমতা, সমাজ অধ্যয়নত বিভক্ত, মুঠ ৭,১৭৫ টা দ্বিভাষিক অনুশীলন প্ৰশ্নৰ সৈতে।"
+      "ADRE 3.0 গ্ৰেড IV বহীখন সাধাৰণ গণিত, সাধাৰণ ইংৰাজী, সাধাৰণ জ্ঞান আৰু অসম GK, যুক্তি আৰু মানসিক ক্ষমতা, সমাজ অধ্যয়নত বিভক্ত, মুঠ 7,175 টা দ্বিভাষিক অনুশীলন প্ৰশ্নৰ সৈতে।"
     ],
     [
       "The DHS &amp; DME Grade IV book is divided into General Knowledge, Basic Mathematics, Basic English, with 447 bilingual practice questions in all.",
-      "DHS আৰু DME গ্ৰেড IV বহীখন সাধাৰণ জ্ঞান, প্ৰাথমিক গণিত, প্ৰাথমিক ইংৰাজীত বিভক্ত, মুঠ ৪৪৭ টা দ্বিভাষিক অনুশীলন প্ৰশ্নৰ সৈতে।"
+      "DHS আৰু DME গ্ৰেড IV বহীখন সাধাৰণ জ্ঞান, প্ৰাথমিক গণিত, প্ৰাথমিক ইংৰাজীত বিভক্ত, মুঠ 447 টা দ্বিভাষিক অনুশীলন প্ৰশ্নৰ সৈতে।"
     ],
     [
       "DHS &amp; DME Technical Grade III",
@@ -253,7 +253,7 @@ const ROUTES = {
     ],
     [
       "The DHS &amp; DME Technical Grade III book is divided into Technical / Science, General Knowledge &amp; Current Affairs, General English, Numerical Aptitude / General Mathematics, Reasoning &amp; Mental Ability, with 20,137 bilingual practice questions in all.",
-      "DHS আৰু DME কাৰিকৰী গ্ৰেড III বহীখন কাৰিকৰী/বিজ্ঞান, সাধাৰণ জ্ঞান আৰু চলিত ঘটনাৱলী, সাধাৰণ ইংৰাজী, সংখ্যাগত যোগ্যতা/সাধাৰণ গণিত, যুক্তি আৰু মানসিক ক্ষমতাত বিভক্ত, মুঠ ২০,১৩৭ টা দ্বিভাষিক অনুশীলন প্ৰশ্নৰ সৈতে।"
+      "DHS আৰু DME কাৰিকৰী গ্ৰেড III বহীখন কাৰিকৰী/বিজ্ঞান, সাধাৰণ জ্ঞান আৰু চলিত ঘটনাৱলী, সাধাৰণ ইংৰাজী, সংখ্যাগত যোগ্যতা/সাধাৰণ গণিত, যুক্তি আৰু মানসিক ক্ষমতাত বিভক্ত, মুঠ 20,137 টা দ্বিভাষিক অনুশীলন প্ৰশ্নৰ সৈতে।"
     ],
     [
       "DHS &amp; DME Non-Technical Grade III",
@@ -261,11 +261,11 @@ const ROUTES = {
     ],
     [
       "The DHS &amp; DME Non-Technical Grade III book is divided into General Knowledge (Assam &amp; India), Elementary Mathematics, Reasoning &amp; Mental Ability, General English, Computer Knowledge, with 1,360 bilingual practice questions in all.",
-      "DHS আৰু DME অ-কাৰিকৰী গ্ৰেড III বহীখন সাধাৰণ জ্ঞান (অসম আৰু ভাৰত), প্ৰাথমিক গণিত, যুক্তি আৰু মানসিক ক্ষমতা, সাধাৰণ ইংৰাজী, কম্পিউটাৰ জ্ঞানত বিভক্ত, মুঠ ১,৩৬০ টা দ্বিভাষিক অনুশীলন প্ৰশ্নৰ সৈতে।"
+      "DHS আৰু DME অ-কাৰিকৰী গ্ৰেড III বহীখন সাধাৰণ জ্ঞান (অসম আৰু ভাৰত), প্ৰাথমিক গণিত, যুক্তি আৰু মানসিক ক্ষমতা, সাধাৰণ ইংৰাজী, কম্পিউটাৰ জ্ঞানত বিভক্ত, মুঠ 1,360 টা দ্বিভাষিক অনুশীলন প্ৰশ্নৰ সৈতে।"
     ],
     [
       "The RRB NTPC book is divided into General Awareness, Mathematics, General Intelligence &amp; Reasoning, with 11,141 bilingual practice questions in all.",
-      "RRB NTPC বহীখন সাধাৰণ সজাগতা, গণিত, সাধাৰণ বুদ্ধি আৰু যুক্তিত বিভক্ত, মুঠ ১১,১৪১ টা দ্বিভাষিক অনুশীলন প্ৰশ্নৰ সৈতে।"
+      "RRB NTPC বহীখন সাধাৰণ সজাগতা, গণিত, সাধাৰণ বুদ্ধি আৰু যুক্তিত বিভক্ত, মুঠ 11,141 টা দ্বিভাষিক অনুশীলন প্ৰশ্নৰ সৈতে।"
     ],
     [
       "Exams with previous year papers",
@@ -343,7 +343,7 @@ const ROUTES = {
     ],
     [
       "Pick a full paper set — start with Set 1 and move up.",
-      "এখন সম্পূৰ্ণ পত্ৰৰ ছেট বাছনি কৰক — ছেট ১ ৰ পৰা আৰম্ভ কৰি আগবাঢ়ক।"
+      "এখন সম্পূৰ্ণ পত্ৰৰ ছেট বাছনি কৰক — ছেট 1 ৰ পৰা আৰম্ভ কৰি আগবাঢ়ক।"
     ],
     [
       "Choose your question language and start the timed test.",
@@ -367,7 +367,7 @@ const ROUTES = {
     ],
     [
       "Each full paper set carries the same number of bilingual questions as the real exam paper — 100 for Assam Police Sub-Inspector (SI), 100 for Assam Police, 150 for ADRE 3.0 Grade III, 135 for ADRE 3.0 Grade IV, 100 for DHS &amp; DME Technical Grade III, 100 for DHS &amp; DME Non-Technical Grade III, 50 for DHS &amp; DME Grade IV, 100 for RRB NTPC — with four options each, an answer key and a short explanation in both Assamese and English.",
-      "প্ৰতিখন সম্পূৰ্ণ পত্ৰৰ ছেটত প্ৰকৃত প্ৰশ্নপত্ৰৰ সমান সংখ্যক দ্বিভাষিক প্ৰশ্ন থাকে — অসম আৰক্ষী উপ-পৰিদৰ্শক (SI) ৰ বাবে ১০০, অসম আৰক্ষীৰ বাবে ১০০, ADRE 3.0 গ্ৰেড III ৰ বাবে ১৫০, ADRE 3.0 গ্ৰেড IV ৰ বাবে ১৩৫, DHS আৰু DME কাৰিকৰী গ্ৰেড III ৰ বাবে ১০০, DHS আৰু DME অ-কাৰিকৰী গ্ৰেড III ৰ বাবে ১০০, DHS আৰু DME গ্ৰেড IV ৰ বাবে ৫০, RRB NTPC ৰ বাবে ১০০ — প্ৰতিটোৰে চাৰিটা বিকল্প, উত্তৰ-কী আৰু অসমীয়া আৰু ইংৰাজীত চমু ব্যাখ্যাৰ সৈতে।"
+      "প্ৰতিখন সম্পূৰ্ণ পত্ৰৰ ছেটত প্ৰকৃত প্ৰশ্নপত্ৰৰ সমান সংখ্যক দ্বিভাষিক প্ৰশ্ন থাকে — অসম আৰক্ষী উপ-পৰিদৰ্শক (SI) ৰ বাবে 100, অসম আৰক্ষীৰ বাবে 100, ADRE 3.0 গ্ৰেড III ৰ বাবে 150, ADRE 3.0 গ্ৰেড IV ৰ বাবে 135, DHS আৰু DME কাৰিকৰী গ্ৰেড III ৰ বাবে 100, DHS আৰু DME অ-কাৰিকৰী গ্ৰেড III ৰ বাবে 100, DHS আৰু DME গ্ৰেড IV ৰ বাবে 50, RRB NTPC ৰ বাবে 100 — প্ৰতিটোৰে চাৰিটা বিকল্প, উত্তৰ-কী আৰু অসমীয়া আৰু ইংৰাজীত চমু ব্যাখ্যাৰ সৈতে।"
     ],
     [
       "Are the mock tests different for each exam?",
@@ -383,7 +383,7 @@ const ROUTES = {
     ],
     [
       "Yes. Every exam-wise mock test on axomexam is 100% free and can be reattempted as many times as you like.",
-      "হয়। axomexam ৰ প্ৰতিটো পৰীক্ষা-ভিত্তিক মক টেষ্ট ১০০% বিনামূলীয়া আৰু আপুনি যিমান ইচ্ছা পুনৰ চেষ্টা কৰিব পাৰে।"
+      "হয়। axomexam ৰ প্ৰতিটো পৰীক্ষা-ভিত্তিক মক টেষ্ট 100% বিনামূলীয়া আৰু আপুনি যিমান ইচ্ছা পুনৰ চেষ্টা কৰিব পাৰে।"
     ],
     [
       "Yes. Every question, option and explanation is available in both Assamese and English, and you can choose the question language before the test begins.",

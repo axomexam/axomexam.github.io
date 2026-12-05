@@ -82,7 +82,7 @@ for a, b, P in [(60000, 45000, 70000), (80000, 60000, 84000), (90000, 75000, 175
     ra, rb = a * 12, b * 9
     share = P * ra // (ra + rb)
     add(f"A starts a business with {a}. After 3 months, B joins with {b}. If the annual profit is {P}, find A's share.",
-        f"A এ {as_num(a)} টকাৰে ব্যৱসায় আৰম্ভ কৰে। ৩ মাহৰ পিছত B এ {as_num(b)} টকাৰে যোগ দিয়ে। বছৰেকীয়া লাভ {as_num(P)} হ'লে A ৰ অংশ নিৰ্ণয় কৰা।",
+        f"A এ {as_num(a)} টকাৰে ব্যৱসায় আৰম্ভ কৰে। 3 মাহৰ পিছত B এ {as_num(b)} টকাৰে যোগ দিয়ে। বছৰেকীয়া লাভ {as_num(P)} হ'লে A ৰ অংশ নিৰ্ণয় কৰা।",
         share, [P - share, share // 2, share * 2, P * b // (a + b)],
         f"Ratio = {a}×12 : {b}×9 = {ra}:{rb}; A's share = {share}.",
         f"অনুপাত = {as_num(ra)}:{as_num(rb)}; A ৰ অংশ = {as_num(share)}।")
@@ -165,7 +165,7 @@ for i, (a, b) in enumerate([(50000, 40000), (70000, 50000), (80000, 60000), (100
     P = k * (ra + rb)
     share = k * ra
     add(f"A starts a business with {a}. After 3 months, B joins with {b}. If the annual profit is {P}, find A's share.",
-        f"A এ {as_num(a)} টকাৰে ব্যৱসায় আৰম্ভ কৰে। ৩ মাহৰ পিছত B এ {as_num(b)} টকাৰে যোগ দিয়ে। বছৰেকীয়া লাভ {as_num(P)} হ'লে A ৰ অংশ নিৰ্ণয় কৰা।",
+        f"A এ {as_num(a)} টকাৰে ব্যৱসায় আৰম্ভ কৰে। 3 মাহৰ পিছত B এ {as_num(b)} টকাৰে যোগ দিয়ে। বছৰেকীয়া লাভ {as_num(P)} হ'লে A ৰ অংশ নিৰ্ণয় কৰা।",
         share, [P - share, share // 2, share * 2, P * b // (a + b)],
         f"A's share = {share}.",
         f"A ৰ অংশ = {as_num(share)}।")

@@ -21,7 +21,7 @@ for leaf in LEAVES:
         h = open(path, encoding="utf-8").read()
         h = h.replace("sample question with answer and explanation", "150 practice questions with answers and explanations")
         h = h.replace("Every sample question is given", "Every question is given")
-        h = h.replace("নমুনা প্ৰশ্ন।", "১৫০ টা অনুশীলন প্ৰশ্ন।")
+        h = h.replace("নমুনা প্ৰশ্ন।", "150 টা অনুশীলন প্ৰশ্ন।")
         h = h.replace("প্ৰতিটো নমুনা প্ৰশ্ন", "প্ৰতিটো প্ৰশ্ন")
         open(path, "w", encoding="utf-8").write(h)
     print(leaf, len(bank), "en", c1, "as", c2)

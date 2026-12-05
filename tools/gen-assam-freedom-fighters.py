@@ -85,28 +85,28 @@ q("Who was the first Assamese to be hanged by the British for his role in the Re
   [o("Maniram Dewan", "মণিৰাম দেৱান"), o("Piyoli Barua", "পিয়লি বৰুৱা"),
    o("Kushal Konwar", "কুশল কোঁৱৰ"), o("Gopinath Bordoloi", "গোপীনাথ বৰদলৈ")], 0,
   "Maniram Dewan was hanged at Jorhat in 1858 for conspiring against British rule during the 1857 revolt.",
-  "১৮৫৭ চনৰ বিদ্ৰোহত ব্ৰিটিছ শাসনৰ বিৰুদ্ধে ষড়যন্ত্ৰ কৰাৰ বাবে মণিৰাম দেৱানক ১৮৫৮ চনত যোৰহাটত ফাঁচী দিয়া হৈছিল।")
+  "1857 চনৰ বিদ্ৰোহত ব্ৰিটিছ শাসনৰ বিৰুদ্ধে ষড়যন্ত্ৰ কৰাৰ বাবে মণিৰাম দেৱানক 1858 চনত যোৰহাটত ফাঁচী দিয়া হৈছিল।")
 
 q("Where was Maniram Dewan hanged?",
   "মণিৰাম দেৱানক ক'ত ফাঁচী দিয়া হৈছিল?",
   [o("Guwahati", "গুৱাহাটী"), o("Dibrugarh", "ডিব্ৰুগড়"),
    o("Jorhat", "যোৰহাট"), o("Tezpur", "তেজপুৰ")], 2,
   "Maniram Dewan was hanged at Jorhat in 1858.",
-  "মণিৰাম দেৱানক ১৮৫৮ চনত যোৰহাটত ফাঁচী দিয়া হৈছিল।")
+  "মণিৰাম দেৱানক 1858 চনত যোৰহাটত ফাঁচী দিয়া হৈছিল।")
 
 q("In which year was Maniram Dewan hanged?",
   "মণিৰাম দেৱানক কোন বছৰত ফাঁচী দিয়া হৈছিল?",
-  [o("1857", "১৮৫৭"), o("1858", "১৮৫৮"),
-   o("1859", "১৮৫৯"), o("1860", "১৮৬০")], 1,
+  [o("1857", "1857"), o("1858", "1858"),
+   o("1859", "1859"), o("1860", "1860")], 1,
   "Maniram Dewan was hanged in 1858.",
-  "মণিৰাম দেৱানক ১৮৫৮ চনত ফাঁচী দিয়া হৈছিল।")
+  "মণিৰাম দেৱানক 1858 চনত ফাঁচী দিয়া হৈছিল।")
 
 q("Who was hanged along with Maniram Dewan in 1858?",
-  "১৮৫৮ চনত মণিৰাম দেৱানৰ সৈতে কাক ফাঁচী দিয়া হৈছিল?",
+  "1858 চনত মণিৰাম দেৱানৰ সৈতে কাক ফাঁচী দিয়া হৈছিল?",
   [o("Piyoli Barua", "পিয়লি বৰুৱা"), o("Kushal Konwar", "কুশল কোঁৱৰ"),
    o("Mukunda Kakati", "মুকুন্দ কাকতি"), o("Maniram's brother", "মণিৰামৰ ভাতৃ")], 0,
   "Piyoli Barua was hanged together with Maniram Dewan at Jorhat in 1858.",
-  "পিয়লি বৰুৱাকো ১৮৫৮ চনত মণিৰাম দেৱানৰ সৈতে যোৰহাটত ফাঁচী দিয়া হৈছিল।")
+  "পিয়লি বৰুৱাকো 1858 চনত মণিৰাম দেৱানৰ সৈতে যোৰহাটত ফাঁচী দিয়া হৈছিল।")
 
 q("Maniram Dewan served as Dewan (Prime Minister) in which kingdom?",
   "মণিৰাম দেৱান কোন ৰাজ্যৰ দেৱান (প্ৰধানমন্ত্ৰী) আছিল?",
@@ -131,10 +131,10 @@ q("Which two tea gardens were established by Maniram Dewan?",
 
 q("In which year was Maniram Dewan born?",
   "মণিৰাম দেৱানৰ জন্ম কোন বছৰত হৈছিল?",
-  [o("1806", "১৮০৬"), o("1810", "১৮১০"),
-   o("1815", "১৮১৫"), o("1820", "১৮২০")], 0,
+  [o("1806", "1806"), o("1810", "1810"),
+   o("1815", "1815"), o("1820", "1820")], 0,
   "Maniram Dewan was born in 1806.",
-  "মণিৰাম দেৱানৰ জন্ম ১৮০৬ চনত হৈছিল।")
+  "মণিৰাম দেৱানৰ জন্ম 1806 চনত হৈছিল।")
 
 q("Maniram Dewan served as Dewan in the court of which Ahom king?",
   "মণিৰাম দেৱান কোন আহোম ৰজাৰ দৰবাৰত দেৱান আছিল?",
@@ -144,7 +144,7 @@ q("Maniram Dewan served as Dewan in the court of which Ahom king?",
   "মণিৰাম দেৱানে আহোম ৰজা পুৰন্দৰ সিংহৰ অধীনত দেৱান হিচাপে কাৰ্য কৰিছিল।")
 
 q("Which Ahom prince did Maniram Dewan try to place on the throne during 1857?",
-  "১৮৫৭ চনত মণিৰাম দেৱানে কোন আহোম ৰাজকুমাৰক সিংহাসনত বহুওৱাৰ প্ৰয়াস কৰিছিল?",
+  "1857 চনত মণিৰাম দেৱানে কোন আহোম ৰাজকুমাৰক সিংহাসনত বহুওৱাৰ প্ৰয়াস কৰিছিল?",
   [o("Kandarpeswar Singha", "কন্দৰ্পেশ্বৰ সিংহ"), o("Purandar Singha", "পুৰন্দৰ সিংহ"),
    o("Jogeswar Singha", "যোগেশ্বৰ সিংহ"), o("Kamaleswar Singha", "কমলেশ্বৰ সিংহ")], 0,
   "Maniram Dewan tried to install Kandarpeswar Singha, a descendant of the Ahom royal family, on the throne.",
@@ -158,11 +158,11 @@ q("Kandarpeswar Singha was exiled by the British to which place?",
   "ব্ৰিটিছে কন্দৰ্পেশ্বৰ সিংহক কলিকতালৈ নিৰ্বাসিত কৰিছিল।")
 
 q("The Revolt of 1857 in Assam was centred around which town?",
-  "অসমত ১৮৫৭ চনৰ বিদ্ৰোহ কোন নগৰক কেন্দ্ৰ কৰি সংঘটিত হৈছিল?",
+  "অসমত 1857 চনৰ বিদ্ৰোহ কোন নগৰক কেন্দ্ৰ কৰি সংঘটিত হৈছিল?",
   [o("Jorhat", "যোৰহাট"), o("Guwahati", "গুৱাহাটী"),
    o("Dibrugarh", "ডিব্ৰুগড়"), o("Silchar", "শিলচৰ")], 0,
   "The 1857 revolt in Assam was centred around Jorhat, where Maniram Dewan and his associates planned the uprising.",
-  "অসমত ১৮৫৭ চনৰ বিদ্ৰোহ যোৰহাটক কেন্দ্ৰ কৰি সংঘটিত হৈছিল, য'ত মণিৰাম দেৱান আৰু তেওঁৰ সহযোগীসকলে বিদ্ৰোহৰ পৰিকল্পনা কৰিছিল।")
+  "অসমত 1857 চনৰ বিদ্ৰোহ যোৰহাটক কেন্দ্ৰ কৰি সংঘটিত হৈছিল, য'ত মণিৰাম দেৱান আৰু তেওঁৰ সহযোগীসকলে বিদ্ৰোহৰ পৰিকল্পনা কৰিছিল।")
 
 q("Piyoli Barua held which position in the Ahom administration?",
   "পিয়লি বৰুৱাই আহোম প্ৰশাসনত কোন পদত আছিল?",
@@ -172,67 +172,67 @@ q("Piyoli Barua held which position in the Ahom administration?",
   "পিয়লি বৰুৱা এজন বৰফুকন আছিল, আহোম প্ৰশাসনৰ এজন উচ্চ পদস্থ সেনাপতি।")
 
 q("Who was the Mughal emperor during the Revolt of 1857?",
-  "১৮৫৭ চনৰ বিদ্ৰোহৰ সময়ত মোগল সম্ৰাট কোন আছিল?",
+  "1857 চনৰ বিদ্ৰোহৰ সময়ত মোগল সম্ৰাট কোন আছিল?",
   [o("Bahadur Shah Zafar", "বাহাদুৰ শ্বাহ জাফৰ"), o("Akbar II", "আকবৰ দ্বিতীয়"),
    o("Shah Alam II", "শ্বাহ আলম দ্বিতীয়"), o("Aurangzeb", "ঔৰংজেব")], 0,
   "Bahadur Shah Zafar was the Mughal emperor during the Revolt of 1857; the rebels proclaimed him their leader.",
-  "১৮৫৭ চনৰ বিদ্ৰোহৰ সময়ত বাহাদুৰ শ্বাহ জাফৰ মোগল সম্ৰাট আছিল; বিদ্ৰোহীসকলে তেওঁক নেতা বুলি ঘোষণা কৰিছিল।")
+  "1857 চনৰ বিদ্ৰোহৰ সময়ত বাহাদুৰ শ্বাহ জাফৰ মোগল সম্ৰাট আছিল; বিদ্ৰোহীসকলে তেওঁক নেতা বুলি ঘোষণা কৰিছিল।")
 
 q("Who was the Governor-General of India during the Revolt of 1857?",
-  "১৮৫৭ চনৰ বিদ্ৰোহৰ সময়ত ভাৰতৰ গৱৰ্ণৰ-জেনেৰেল কোন আছিল?",
+  "1857 চনৰ বিদ্ৰোহৰ সময়ত ভাৰতৰ গৱৰ্ণৰ-জেনেৰেল কোন আছিল?",
   [o("Lord Canning", "লৰ্ড কেনিং"), o("Lord Dalhousie", "লৰ্ড ডালহৌছী"),
    o("Lord Curzon", "লৰ্ড কাৰ্জন"), o("Lord Ripon", "লৰ্ড ৰিপন")], 0,
   "Lord Canning was the Governor-General of India during the Revolt of 1857.",
-  "১৮৫৭ চনৰ বিদ্ৰোহৰ সময়ত লৰ্ড কেনিং ভাৰতৰ গৱৰ্ণৰ-জেনেৰেল আছিল।")
+  "1857 চনৰ বিদ্ৰোহৰ সময়ত লৰ্ড কেনিং ভাৰতৰ গৱৰ্ণৰ-জেনেৰেল আছিল।")
 
 q("The Revolt of 1857 is also known by which name?",
-  "১৮৫৭ চনৰ বিদ্ৰোহক আন কি নামেৰে জনা যায়?",
+  "1857 চনৰ বিদ্ৰোহক আন কি নামেৰে জনা যায়?",
   [o("The First War of Indian Independence", "ভাৰতীয় স্বাধীনতাৰ প্ৰথম যুদ্ধ"), o("The Sepoy Mutiny of Bengal", "বাংলাৰ সিপাহী বিদ্ৰোহ"),
    o("The Great Bengal Revolt", "মহান বঙ্গ বিদ্ৰোহ"), o("The Assam Uprising", "অসম বিদ্ৰোহ")], 0,
   "The Revolt of 1857 is also called the First War of Indian Independence.",
-  "১৮৫৭ চনৰ বিদ্ৰোহক ভাৰতীয় স্বাধীনতাৰ প্ৰথম যুদ্ধ বুলিও কোৱা হয়।")
+  "1857 চনৰ বিদ্ৰোহক ভাৰতীয় স্বাধীনতাৰ প্ৰথম যুদ্ধ বুলিও কোৱা হয়।")
 
 q("Who was the last Ahom king?",
   "শেষ আহোম ৰজা কোন আছিল?",
   [o("Purandar Singha", "পুৰন্দৰ সিংহ"), o("Kandarpeswar Singha", "কন্দৰ্পেশ্বৰ সিংহ"),
    o("Chandrakanta Singha", "চন্দ্ৰকান্ত সিংহ"), o("Jogeswar Singha", "যোগেশ্বৰ সিংহ")], 0,
   "Purandar Singha was the last Ahom king; the British removed him from power in 1838.",
-  "পুৰন্দৰ সিংহ শেষ আহোম ৰজা আছিল; ১৮৩৮ চনত ব্ৰিটিছে তেওঁক শাসনৰ পৰা আঁতৰাইছিল।")
+  "পুৰন্দৰ সিংহ শেষ আহোম ৰজা আছিল; 1838 চনত ব্ৰিটিছে তেওঁক শাসনৰ পৰা আঁতৰাইছিল।")
 
 q("The Revolt of 1857 in Assam failed mainly because of?",
-  "অসমত ১৮৫৭ চনৰ বিদ্ৰোহ মূলতঃ কি কাৰণে বিফল হৈছিল?",
+  "অসমত 1857 চনৰ বিদ্ৰোহ মূলতঃ কি কাৰণে বিফল হৈছিল?",
   [o("Lack of coordination and timely support", "সমন্বয় আৰু সময়োচিত সমৰ্থনৰ অভাৱ"), o("Shortage of weapons only", "কেৱল অস্ত্ৰৰ অভাৱ"),
    o("The death of Maniram Dewan", "মণিৰাম দেৱানৰ মৃত্যু"), o("Withdrawal by the Assamese nobles", "অসমীয়া সম্ভ্ৰান্তসকলৰ প্ৰত্যাহাৰ")], 0,
   "The 1857 revolt in Assam failed mainly due to a lack of coordination and timely support before the plans matured.",
-  "অসমত ১৮৫৭ চনৰ বিদ্ৰোহ মূলতঃ পৰিকল্পনা পূৰ্ণ হোৱাৰ আগতে সমন্বয় আৰু সময়োচিত সমৰ্থনৰ অভাৱত বিফল হৈছিল।")
+  "অসমত 1857 চনৰ বিদ্ৰোহ মূলতঃ পৰিকল্পনা পূৰ্ণ হোৱাৰ আগতে সমন্বয় আৰু সময়োচিত সমৰ্থনৰ অভাৱত বিফল হৈছিল।")
 
 q("In which year was the Treaty of Yandabo signed, bringing Assam under British control?",
   "অসমক ব্ৰিটিছ শাসনৰ অধীনলৈ অনা ইয়াণ্ডাবু সন্ধি কোন বছৰত স্বাক্ষৰিত হৈছিল?",
-  [o("1824", "১৮২৪"), o("1826", "১৮২৬"),
-   o("1828", "১৮২৮"), o("1838", "১৮৩৮")], 1,
+  [o("1824", "1824"), o("1826", "1826"),
+   o("1828", "1828"), o("1838", "1838")], 1,
   "The Treaty of Yandabo was signed in 1826, ending the First Anglo-Burmese War and bringing Assam under British control.",
-  "১৮২৬ চনত স্বাক্ষৰিত ইয়াণ্ডাবু সন্ধিয়ে প্ৰথম ইংৰাজ-বৰ্মা যুদ্ধ শেষ কৰি অসমক ব্ৰিটিছ শাসনৰ অধীনলৈ আনিছিল।")
+  "1826 চনত স্বাক্ষৰিত ইয়াণ্ডাবু সন্ধিয়ে প্ৰথম ইংৰাজ-বৰ্মা যুদ্ধ শেষ কৰি অসমক ব্ৰিটিছ শাসনৰ অধীনলৈ আনিছিল।")
 
 q("The Treaty of Yandabo ended which war?",
   "ইয়াণ্ডাবু সন্ধিয়ে কোন যুদ্ধ শেষ কৰিছিল?",
   [o("The First Anglo-Burmese War", "প্ৰথম ইংৰাজ-বৰ্মা যুদ্ধ"), o("The Second Anglo-Burmese War", "দ্বিতীয় ইংৰাজ-বৰ্মা যুদ্ধ"),
    o("The First Anglo-Sikh War", "প্ৰথম ইংৰাজ-শিখ যুদ্ধ"), o("The Anglo-Maratha War", "ইংৰাজ-মাৰাঠা যুদ্ধ")], 0,
   "The Treaty of Yandabo ended the First Anglo-Burmese War (1824-26).",
-  "ইয়াণ্ডাবু সন্ধিয়ে প্ৰথম ইংৰাজ-বৰ্মা যুদ্ধ (১৮২৪-২৬) শেষ কৰিছিল।")
+  "ইয়াণ্ডাবু সন্ধিয়ে প্ৰথম ইংৰাজ-বৰ্মা যুদ্ধ (1824-26) শেষ কৰিছিল।")
 
 q("Who founded the Assam Association in 1903?",
-  "১৯০৩ চনত অসম এছ'চিয়েশ্যন কোনে প্ৰতিষ্ঠা কৰিছিল?",
+  "1903 চনত অসম এছ'চিয়েশ্যন কোনে প্ৰতিষ্ঠা কৰিছিল?",
   [o("Manik Chandra Barua", "মাণিক চন্দ্ৰ বৰুৱা"), o("Gopinath Bordoloi", "গোপীনাথ বৰদলৈ"),
    o("Tarun Ram Phukan", "তৰুণ ৰাম ফুকন"), o("Ambikagiri Raichoudhury", "অম্বিকাগিৰি ৰায়চৌধুৰী")], 0,
   "The Assam Association, the first political organisation of Assam, was founded in 1903 with Manik Chandra Barua as its first secretary.",
-  "অসমৰ প্ৰথম ৰাজনৈতিক সংগঠন অসম এছ'চিয়েশ্যন ১৯০৩ চনত প্ৰতিষ্ঠা হৈছিল আৰু মাণিক চন্দ্ৰ বৰুৱা ইয়াৰ প্ৰথম সম্পাদক আছিল।")
+  "অসমৰ প্ৰথম ৰাজনৈতিক সংগঠন অসম এছ'চিয়েশ্যন 1903 চনত প্ৰতিষ্ঠা হৈছিল আৰু মাণিক চন্দ্ৰ বৰুৱা ইয়াৰ প্ৰথম সম্পাদক আছিল।")
 
 q("In which year was the Assam Association founded?",
   "অসম এছ'চিয়েশ্যন কোন বছৰত প্ৰতিষ্ঠা হৈছিল?",
-  [o("1885", "১৮৮৫"), o("1903", "১৯০৩"),
-   o("1916", "১৯১৬"), o("1921", "১৯২১")], 1,
+  [o("1885", "1885"), o("1903", "1903"),
+   o("1916", "1916"), o("1921", "1921")], 1,
   "The Assam Association was founded in 1903.",
-  "অসম এছ'চিয়েশ্যন ১৯০৩ চনত প্ৰতিষ্ঠা হৈছিল।")
+  "অসম এছ'চিয়েশ্যন 1903 চনত প্ৰতিষ্ঠা হৈছিল।")
 
 q("The Assam Association was a predecessor of which organisation in Assam?",
   "অসম এছ'চিয়েশ্যন অসমত কোন সংগঠনৰ পূৰ্বসূৰী আছিল?",
@@ -243,45 +243,45 @@ q("The Assam Association was a predecessor of which organisation in Assam?",
 
 q("In which year was the Indian National Congress founded?",
   "ভাৰতীয় জাতীয় কংগ্ৰেছ কোন বছৰত প্ৰতিষ্ঠা হৈছিল?",
-  [o("1885", "১৮৮৫"), o("1892", "১৮৯২"),
-   o("1905", "১৯০৫"), o("1919", "১৯১৯")], 0,
+  [o("1885", "1885"), o("1892", "1892"),
+   o("1905", "1905"), o("1919", "1919")], 0,
   "The Indian National Congress was founded in 1885.",
-  "ভাৰতীয় জাতীয় কংগ্ৰেছ ১৮৮৫ চনত প্ৰতিষ্ঠা হৈছিল।")
+  "ভাৰতীয় জাতীয় কংগ্ৰেছ 1885 চনত প্ৰতিষ্ঠা হৈছিল।")
 
 q("Who founded the Indian National Congress?",
   "ভাৰতীয় জাতীয় কংগ্ৰেছ কোনে প্ৰতিষ্ঠা কৰিছিল?",
   [o("A. O. Hume", "এ. অ'. হিউম"), o("Dadabhai Naoroji", "দাদাভাই নৌৰজী"),
    o("W. C. Bonnerjee", "ডব্লিউ. চি. বেনাৰ্জী"), o("Surendranath Banerjee", "সুৰেন্দ্ৰনাথ বেনাৰ্জী")], 0,
   "The Indian National Congress was founded in 1885 by A. O. Hume, a retired British civil servant.",
-  "১৮৮৫ চনত অৱসৰপ্ৰাপ্ত ব্ৰিটিছ অসামৰিক বিষয়া এ. অ'. হিউমে ভাৰতীয় জাতীয় কংগ্ৰেছ প্ৰতিষ্ঠা কৰিছিল।")
+  "1885 চনত অৱসৰপ্ৰাপ্ত ব্ৰিটিছ অসামৰিক বিষয়া এ. অ'. হিউমে ভাৰতীয় জাতীয় কংগ্ৰেছ প্ৰতিষ্ঠা কৰিছিল।")
 
 q("In which year was Bengal partitioned, sparking the Swadeshi Movement?",
   "বঙ্গ ভাগ হোৱা আৰু স্বদেশী আন্দোলন আৰম্ভ হোৱা বছৰ কোনটো?",
-  [o("1905", "১৯০৫"), o("1909", "১৯০৯"),
-   o("1911", "১৯১১"), o("1919", "১৯১৯")], 0,
+  [o("1905", "1905"), o("1909", "1909"),
+   o("1911", "1911"), o("1919", "1919")], 0,
   "The partition of Bengal took place in 1905, which led to the Swadeshi Movement.",
-  "১৯০৫ চনত বঙ্গ ভাগ হৈছিল, যাৰ ফলত স্বদেশী আন্দোলন আৰম্ভ হৈছিল।")
+  "1905 চনত বঙ্গ ভাগ হৈছিল, যাৰ ফলত স্বদেশী আন্দোলন আৰম্ভ হৈছিল।")
 
 q("The Swadeshi Movement began in response to which event?",
   "স্বদেশী আন্দোলন কোন ঘটনাৰ প্ৰতিক্ৰিয়াস্বৰূপে আৰম্ভ হৈছিল?",
   [o("The partition of Bengal", "বঙ্গ ভাগ"), o("The Rowlatt Act", "ৰাউলাট আইন"),
    o("The Jallianwala Bagh massacre", "জালিয়ানৱালাবাগ হত্যাকাণ্ড"), o("The Simon Commission", "চাইমন আয়োগ")], 0,
   "The Swadeshi Movement began in 1905 in response to the partition of Bengal by Lord Curzon.",
-  "১৯০৫ চনত লৰ্ড কাৰ্জনৰ বঙ্গ ভাগৰ প্ৰতিক্ৰিয়াস্বৰূপে স্বদেশী আন্দোলন আৰম্ভ হৈছিল।")
+  "1905 চনত লৰ্ড কাৰ্জনৰ বঙ্গ ভাগৰ প্ৰতিক্ৰিয়াস্বৰূপে স্বদেশী আন্দোলন আৰম্ভ হৈছিল।")
 
 q("In which year did the Indian National Congress hold its session at Guwahati for the first time?",
   "ভাৰতীয় জাতীয় কংগ্ৰেছে প্ৰথমবাৰ গুৱাহাটীত অধিৱেশন অনুষ্ঠিত কৰিছিল কোন বছৰত?",
-  [o("1926", "১৯২৬"), o("1916", "১৯১৬"),
-   o("1937", "১৯৩৭"), o("1946", "১৯৪৬")], 0,
+  [o("1926", "1926"), o("1916", "1916"),
+   o("1937", "1937"), o("1946", "1946")], 0,
   "The 1926 annual session of the Indian National Congress was held at Pandu, Guwahati.",
-  "১৯২৬ চনত ভাৰতীয় জাতীয় কংগ্ৰেছৰ বাৰ্ষিক অধিৱেশন গুৱাহাটীৰ পান্ডুত অনুষ্ঠিত হৈছিল।")
+  "1926 চনত ভাৰতীয় জাতীয় কংগ্ৰেছৰ বাৰ্ষিক অধিৱেশন গুৱাহাটীৰ পান্ডুত অনুষ্ঠিত হৈছিল।")
 
 q("In which year was the Assam Provincial Congress formed?",
   "অসম প্ৰাদেশিক কংগ্ৰেছ কোন বছৰত গঠন হৈছিল?",
-  [o("1921", "১৯২১"), o("1903", "১৯০৩"),
-   o("1916", "১৯১৬"), o("1930", "১৯৩০")], 0,
+  [o("1921", "1921"), o("1903", "1903"),
+   o("1916", "1916"), o("1930", "1930")], 0,
   "The Assam Provincial Congress was formed in 1921, aligning Assam with the Indian National Congress.",
-  "১৯২১ চনত অসম প্ৰাদেশিক কংগ্ৰেছ গঠন হৈছিল আৰু অসম ভাৰতীয় জাতীয় কংগ্ৰেছৰ সৈতে সংযুক্ত হৈছিল।")
+  "1921 চনত অসম প্ৰাদেশিক কংগ্ৰেছ গঠন হৈছিল আৰু অসম ভাৰতীয় জাতীয় কংগ্ৰেছৰ সৈতে সংযুক্ত হৈছিল।")
 
 print("part1:", len(RAW))
 
@@ -290,10 +290,10 @@ print("part1:", len(RAW))
 # ------------------------------------------------------------------
 q("In which year did the Phulaguri uprising take place?",
   "ফুলগুৰি বিদ্ৰোহ কোন বছৰত সংঘটিত হৈছিল?",
-  [o("1857", "১৮৫৭"), o("1861", "১৮৬১"),
-   o("1894", "১৮৯৪"), o("1893", "১৮৯৩")], 1,
+  [o("1857", "1857"), o("1861", "1861"),
+   o("1894", "1894"), o("1893", "1893")], 1,
   "The Phulaguri uprising, an early peasant revolt in Assam, took place in 1861.",
-  "অসমৰ প্ৰাৰম্ভিক কৃষক বিদ্ৰোহ ফুলগুৰি বিদ্ৰোহ ১৮৬১ চনত সংঘটিত হৈছিল।")
+  "অসমৰ প্ৰাৰম্ভিক কৃষক বিদ্ৰোহ ফুলগুৰি বিদ্ৰোহ 1861 চনত সংঘটিত হৈছিল।")
 
 q("The Phulaguri uprising was a protest against what?",
   "ফুলগুৰি বিদ্ৰোহ কিৰ বিৰুদ্ধে প্ৰতিবাদ আছিল?",
@@ -303,7 +303,7 @@ q("The Phulaguri uprising was a protest against what?",
   "ফুলগুৰি বিদ্ৰোহ ব্ৰিটিছ কৰ আৰু বন আইনৰ বিৰুদ্ধে কৃষকৰ প্ৰতিবাদ আছিল।")
 
 q("Phulaguri, the site of an 1861 peasant uprising, is located in which present-day district?",
-  "১৮৬১ চনৰ কৃষক বিদ্ৰোহৰ স্থান ফুলগুৰি বৰ্তমান কোন জিলাত অৱস্থিত?",
+  "1861 চনৰ কৃষক বিদ্ৰোহৰ স্থান ফুলগুৰি বৰ্তমান কোন জিলাত অৱস্থিত?",
   [o("Nagaon", "নগাঁও"), o("Darrang", "দৰং"),
    o("Golaghat", "গোলাঘাট"), o("Sonitpur", "শোণিতপুৰ")], 0,
   "Phulaguri is located in Nagaon district, on the bank of the Kolong river.",
@@ -318,10 +318,10 @@ q("The Phulaguri uprising was led by which peasant leader?",
 
 q("In which year did the Patharughat massacre take place?",
   "পথৰুঘাট হত্যাকাণ্ড কোন বছৰত সংঘটিত হৈছিল?",
-  [o("1861", "১৮৬১"), o("1894", "১৮৯৪"),
-   o("1893", "১৮৯৩"), o("1905", "১৯০৫")], 1,
+  [o("1861", "1861"), o("1894", "1894"),
+   o("1893", "1893"), o("1905", "1905")], 1,
   "The Patharughat massacre took place on 28 January 1894.",
-  "পথৰুঘাট হত্যাকাণ্ড ১৮৯৪ চনৰ ২৮ জানুৱাৰীত সংঘটিত হৈছিল।")
+  "পথৰুঘাট হত্যাকাণ্ড 1894 চনৰ 28 জানুৱাৰীত সংঘটিত হৈছিল।")
 
 q("The peasants of Patharughat protested against what?",
   "পথৰুঘাটৰ কৃষকসকলে কিৰ বিৰুদ্ধে প্ৰতিবাদ কৰিছিল?",
@@ -342,14 +342,14 @@ q("The Patharughat massacre is often described as?",
   [o("Assam's Jallianwala Bagh", "অসমৰ জালিয়ানৱালাবাগ"), o("Assam's first satyagraha", "অসমৰ প্ৰথম সত্যাগ্ৰহ"),
    o("The first tea strike", "প্ৰথম চাহ ধৰ্মঘট"), o("The first Assamese rebellion", "প্ৰথম অসমীয়া বিদ্ৰোহ")], 0,
   "The Patharughat massacre of 1894 is often described as Assam's Jallianwala Bagh.",
-  "১৮৯৪ চনৰ পথৰুঘাট হত্যাকাণ্ডক প্ৰায়ে অসমৰ জালিয়ানৱালাবাগ বুলি বৰ্ণনা কৰা হয়।")
+  "1894 চনৰ পথৰুঘাট হত্যাকাণ্ডক প্ৰায়ে অসমৰ জালিয়ানৱালাবাগ বুলি বৰ্ণনা কৰা হয়।")
 
 q("Approximately how many peasants were killed in the Patharughat firing of 1894?",
-  "১৮৯৪ চনৰ পথৰুঘাট গুলীবৰ্ষণত প্ৰায় কিমান কৃষক নিহত হৈছিল?",
-  [o("About 15", "প্ৰায় ১৫"), o("About 50", "প্ৰায় ৫০"),
-   o("About 140", "প্ৰায় ১৪০"), o("About 300", "প্ৰায় ৩০০")], 2,
+  "1894 চনৰ পথৰুঘাট গুলীবৰ্ষণত প্ৰায় কিমান কৃষক নিহত হৈছিল?",
+  [o("About 15", "প্ৰায় 15"), o("About 50", "প্ৰায় 50"),
+   o("About 140", "প্ৰায় 140"), o("About 300", "প্ৰায় 300")], 2,
   "About 140 peasants were killed in the Patharughat firing of 1894.",
-  "১৮৯৪ চনৰ পথৰুঘাট গুলীবৰ্ষণত প্ৰায় ১৪০ জন কৃষক নিহত হৈছিল।")
+  "1894 চনৰ পথৰুঘাট গুলীবৰ্ষণত প্ৰায় 140 জন কৃষক নিহত হৈছিল।")
 
 q("The Patharughat peasants' uprising is also known as the?",
   "পথৰুঘাট কৃষক বিদ্ৰোহক আন কি নামেৰে জনা যায়?",
@@ -359,18 +359,18 @@ q("The Patharughat peasants' uprising is also known as the?",
   "পথৰুঘাট বিদ্ৰোহ পৰম্পৰাগত অসমীয়া ৰাইজমেলৰ পৰা গঢ় লৈ উঠিছিল।")
 
 q("The Rangiya uprising of 1893-94 was a peasant protest in which district?",
-  "১৮৯৩-৯৪ চনৰ ৰঙিয়া বিদ্ৰোহ কোন জিলাৰ কৃষক প্ৰতিবাদ আছিল?",
+  "1893-94 চনৰ ৰঙিয়া বিদ্ৰোহ কোন জিলাৰ কৃষক প্ৰতিবাদ আছিল?",
   [o("Kamrup", "কামৰূপ"), o("Darrang", "দৰং"),
    o("Nagaon", "নগাঁও"), o("Sibsagar", "শিৱসাগৰ")], 0,
   "The Rangiya uprising was a peasant protest in Kamrup district against enhanced land revenue.",
   "ৰঙিয়া বিদ্ৰোহ কামৰূপ জিলাত ভূমি ৰাজহ বৃদ্ধিৰ বিৰুদ্ধে কৃষকৰ প্ৰতিবাদ আছিল।")
 
 q("The revolt of Gomdhar Konwar in 1828 was directed against?",
-  "১৮২৮ চনত গমধৰ কোঁৱৰৰ বিদ্ৰোহ কিৰ বিৰুদ্ধে আছিল?",
+  "1828 চনত গমধৰ কোঁৱৰৰ বিদ্ৰোহ কিৰ বিৰুদ্ধে আছিল?",
   [o("British rule in Assam", "অসমত ব্ৰিটিছ শাসন"), o("The Burmese invasion", "বৰ্মা আক্ৰমণ"),
    o("The Mughal empire", "মোগল সাম্ৰাজ্য"), o("The Koch kingdom", "কোচ ৰাজ্য")], 0,
   "Gomdhar Konwar led an early revolt in 1828 against the newly established British rule in Assam.",
-  "গমধৰ কোঁৱৰে ১৮২৮ চনত অসমত নতুনকৈ প্ৰতিষ্ঠিত ব্ৰিটিছ শাসনৰ বিৰুদ্ধে প্ৰাৰম্ভিক বিদ্ৰোহৰ নেতৃত্ব দিছিল।")
+  "গমধৰ কোঁৱৰে 1828 চনত অসমত নতুনকৈ প্ৰতিষ্ঠিত ব্ৰিটিছ শাসনৰ বিৰুদ্ধে প্ৰাৰম্ভিক বিদ্ৰোহৰ নেতৃত্ব দিছিল।")
 
 q("Who was the leader of the peasant revolt at Rangiya?",
   "ৰঙিয়াৰ কৃষক বিদ্ৰোহৰ নেতা কোন আছিল?",
@@ -386,10 +386,10 @@ print("part2:", len(RAW))
 # ------------------------------------------------------------------
 q("In which year was the Non-Cooperation Movement launched?",
   "অসহযোগ আন্দোলন কোন বছৰত আৰম্ভ হৈছিল?",
-  [o("1919", "১৯১৯"), o("1920", "১৯২০"),
-   o("1922", "১৯২২"), o("1930", "১৯৩০")], 1,
+  [o("1919", "1919"), o("1920", "1920"),
+   o("1922", "1922"), o("1930", "1930")], 1,
   "The Non-Cooperation Movement was launched by Mahatma Gandhi in 1920.",
-  "মহাত্মা গান্ধীয়ে ১৯২০ চনত অসহযোগ আন্দোলন আৰম্ভ কৰিছিল।")
+  "মহাত্মা গান্ধীয়ে 1920 চনত অসহযোগ আন্দোলন আৰম্ভ কৰিছিল।")
 
 q("Who led the Non-Cooperation Movement?",
   "অসহযোগ আন্দোলনৰ নেতৃত্ব কোনে দিছিল?",
@@ -403,77 +403,77 @@ q("The Non-Cooperation Movement was withdrawn after which incident?",
   [o("The Chauri Chaura incident", "চৌৰী চোৰা ঘটনা"), o("The Jallianwala Bagh massacre", "জালিয়ানৱালাবাগ হত্যাকাণ্ড"),
    o("The Simon Commission", "চাইমন আয়োগ"), o("The Rowlatt Act", "ৰাউলাট আইন")], 0,
   "The Non-Cooperation Movement was withdrawn in 1922 after the Chauri Chaura incident.",
-  "১৯২২ চনত চৌৰী চোৰা ঘটনাৰ পিছত অসহযোগ আন্দোলন প্ৰত্যাহাৰ কৰা হৈছিল।")
+  "1922 চনত চৌৰী চোৰা ঘটনাৰ পিছত অসহযোগ আন্দোলন প্ৰত্যাহাৰ কৰা হৈছিল।")
 
 q("In which year did Mahatma Gandhi first visit Assam?",
   "মহাত্মা গান্ধীয়ে প্ৰথমবাৰ অসম ভ্ৰমণ কৰিছিল কোন বছৰত?",
-  [o("1917", "১৯১৭"), o("1921", "১৯২১"),
-   o("1934", "১৯৩৪"), o("1946", "১৯৪৬")], 1,
+  [o("1917", "1917"), o("1921", "1921"),
+   o("1934", "1934"), o("1946", "1946")], 1,
   "Mahatma Gandhi first visited Assam in 1921 during the Non-Cooperation Movement.",
-  "মহাত্মা গান্ধীয়ে ১৯২১ চনত অসহযোগ আন্দোলনৰ সময়ত প্ৰথমবাৰ অসম ভ্ৰমণ কৰিছিল।")
+  "মহাত্মা গান্ধীয়ে 1921 চনত অসহযোগ আন্দোলনৰ সময়ত প্ৰথমবাৰ অসম ভ্ৰমণ কৰিছিল।")
 
 q("In which year was the Civil Disobedience Movement launched?",
   "আইন অৱজ্ঞা আন্দোলন কোন বছৰত আৰম্ভ হৈছিল?",
-  [o("1920", "১৯২০"), o("1930", "১৯৩০"),
-   o("1932", "১৯৩২"), o("1942", "১৯৪২")], 1,
+  [o("1920", "1920"), o("1930", "1930"),
+   o("1932", "1932"), o("1942", "1942")], 1,
   "The Civil Disobedience Movement was launched in 1930.",
-  "আইন অৱজ্ঞা আন্দোলন ১৯৩০ চনত আৰম্ভ হৈছিল।")
+  "আইন অৱজ্ঞা আন্দোলন 1930 চনত আৰম্ভ হৈছিল।")
 
 q("The Dandi March, which began the Civil Disobedience Movement, was led by?",
   "আইন অৱজ্ঞা আন্দোলন আৰম্ভ কৰা ডাণ্ডী যাত্ৰাৰ নেতৃত্ব কোনে দিছিল?",
   [o("Mahatma Gandhi", "মহাত্মা গান্ধী"), o("Sardar Patel", "সৰ্দাৰ পেটেল"),
    o("Rajendra Prasad", "ৰাজেন্দ্ৰ প্ৰসাদ"), o("C. Rajagopalachari", "চি. ৰাজাগোপালাচাৰী")], 0,
   "The Dandi March of 1930 was led by Mahatma Gandhi, beginning the Civil Disobedience Movement.",
-  "১৯৩০ চনৰ ডাণ্ডী যাত্ৰাৰ নেতৃত্ব মহাত্মা গান্ধীয়ে দিছিল, যাৰ জৰিয়তে আইন অৱজ্ঞা আন্দোলন আৰম্ভ হৈছিল।")
+  "1930 চনৰ ডাণ্ডী যাত্ৰাৰ নেতৃত্ব মহাত্মা গান্ধীয়ে দিছিল, যাৰ জৰিয়তে আইন অৱজ্ঞা আন্দোলন আৰম্ভ হৈছিল।")
 
 q("In which year was the Quit India Movement launched?",
   "ভাৰত ত্যাগ আন্দোলন কোন বছৰত আৰম্ভ হৈছিল?",
-  [o("1930", "১৯৩০"), o("1934", "১৯৩৪"),
-   o("1942", "১৯৪২"), o("1945", "১৯৪৫")], 2,
+  [o("1930", "1930"), o("1934", "1934"),
+   o("1942", "1942"), o("1945", "1945")], 2,
   "The Quit India Movement was launched on 8 August 1942.",
-  "ভাৰত ত্যাগ আন্দোলন ১৯৪২ চনৰ ৮ আগষ্টত আৰম্ভ হৈছিল।")
+  "ভাৰত ত্যাগ আন্দোলন 1942 চনৰ 8 আগষ্টত আৰম্ভ হৈছিল।")
 
 q("Who gave the slogan 'Do or Die' during the Quit India Movement?",
   "ভাৰত ত্যাগ আন্দোলনৰ সময়ত 'কৰ অথবা মৰ' শ্লোগান কোনে দিছিল?",
   [o("Mahatma Gandhi", "মহাত্মা গান্ধী"), o("Subhas Chandra Bose", "সুভাষ চন্দ্ৰ বসু"),
    o("Jawaharlal Nehru", "জৱাহৰলাল নেহৰু"), o("Sardar Patel", "সৰ্দাৰ পেটেল")], 0,
   "Mahatma Gandhi gave the slogan 'Do or Die' during the Quit India Movement of 1942.",
-  "১৯৪২ চনৰ ভাৰত ত্যাগ আন্দোলনৰ সময়ত মহাত্মা গান্ধীয়ে 'কৰ অথবা মৰ' শ্লোগান দিছিল।")
+  "1942 চনৰ ভাৰত ত্যাগ আন্দোলনৰ সময়ত মহাত্মা গান্ধীয়ে 'কৰ অথবা মৰ' শ্লোগান দিছিল।")
 
 q("The Quit India resolution was passed at which city?",
   "ভাৰত ত্যাগ প্ৰস্তাৱ কোন চহৰত গৃহীত হৈছিল?",
   [o("Bombay", "বম্বে"), o("Calcutta", "কলিকতা"),
    o("Lahore", "লাহোৰ"), o("Nagpur", "নাগপুৰ")], 0,
   "The Quit India resolution was passed at the AICC session in Bombay on 8 August 1942.",
-  "১৯৪২ চনৰ ৮ আগষ্টত বম্বেত কংগ্ৰেছ কৰ্ম সমিতিৰ অধিৱেশনত ভাৰত ত্যাগ প্ৰস্তাৱ গৃহীত হৈছিল।")
+  "1942 চনৰ 8 আগষ্টত বম্বেত কংগ্ৰেছ কৰ্ম সমিতিৰ অধিৱেশনত ভাৰত ত্যাগ প্ৰস্তাৱ গৃহীত হৈছিল।")
 
 q("The Mrityu Bahini (Death Squad) was formed during which movement?",
   "মৃত্যু বাহিনী কোন আন্দোলনৰ সময়ত গঠন হৈছিল?",
   [o("The Quit India Movement", "ভাৰত ত্যাগ আন্দোলন"), o("The Non-Cooperation Movement", "অসহযোগ আন্দোলন"),
    o("The Civil Disobedience Movement", "আইন অৱজ্ঞা আন্দোলন"), o("The Swadeshi Movement", "স্বদেশী আন্দোলন")], 0,
   "The Mrityu Bahini was formed during the Quit India Movement of 1942.",
-  "মৃত্যু বাহিনী ১৯৪২ চনৰ ভাৰত ত্যাগ আন্দোলনৰ সময়ত গঠন হৈছিল।")
+  "মৃত্যু বাহিনী 1942 চনৰ ভাৰত ত্যাগ আন্দোলনৰ সময়ত গঠন হৈছিল।")
 
 q("The Gohpur police station firing took place during which movement?",
   "গহপুৰ আৰক্ষী চকী গুলীবৰ্ষণ কোন আন্দোলনৰ সময়ত সংঘটিত হৈছিল?",
   [o("The Quit India Movement", "ভাৰত ত্যাগ আন্দোলন"), o("The Civil Disobedience Movement", "আইন অৱজ্ঞা আন্দোলন"),
    o("The Non-Cooperation Movement", "অসহযোগ আন্দোলন"), o("The Swadeshi Movement", "স্বদেশী আন্দোলন")], 0,
   "The Gohpur police firing took place on 20 September 1942 during the Quit India Movement.",
-  "গহপুৰ আৰক্ষী গুলীবৰ্ষণ ১৯৪২ চনৰ ২০ ছেপ্তেম্বৰত ভাৰত ত্যাগ আন্দোলনৰ সময়ত সংঘটিত হৈছিল।")
+  "গহপুৰ আৰক্ষী গুলীবৰ্ষণ 1942 চনৰ 20 ছেপ্তেম্বৰত ভাৰত ত্যাগ আন্দোলনৰ সময়ত সংঘটিত হৈছিল।")
 
 q("In which year did the Gohpur incident take place?",
   "গহপুৰ ঘটনা কোন বছৰত সংঘটিত হৈছিল?",
-  [o("1930", "১৯৩০"), o("1942", "১৯৪২"),
-   o("1943", "১৯৪৩"), o("1946", "১৯৪৬")], 1,
+  [o("1930", "1930"), o("1942", "1942"),
+   o("1943", "1943"), o("1946", "1946")], 1,
   "The Gohpur incident took place in 1942 during the Quit India Movement.",
-  "গহপুৰ ঘটনা ১৯৪২ চনত ভাৰত ত্যাগ আন্দোলনৰ সময়ত সংঘটিত হৈছিল।")
+  "গহপুৰ ঘটনা 1942 চনত ভাৰত ত্যাগ আন্দোলনৰ সময়ত সংঘটিত হৈছিল।")
 
 q("In which year did the Salt Satyagraha take place in Assam?",
   "অসমত লৱণ সত্যাগ্ৰহ কোন বছৰত সংঘটিত হৈছিল?",
-  [o("1921", "১৯২১"), o("1930", "১৯৩০"),
-   o("1932", "১৯৩২"), o("1942", "১৯৪২")], 1,
+  [o("1921", "1921"), o("1930", "1930"),
+   o("1932", "1932"), o("1942", "1942")], 1,
   "The Salt Satyagraha was carried out in Assam in 1930, as part of the nationwide Civil Disobedience Movement.",
-  "আইন অৱজ্ঞা আন্দোলনৰ অংশ হিচাপে ১৯৩০ চনত অসমত লৱণ সত্যাগ্ৰহ অনুষ্ঠিত হৈছিল।")
+  "আইন অৱজ্ঞা আন্দোলনৰ অংশ হিচাপে 1930 চনত অসমত লৱণ সত্যাগ্ৰহ অনুষ্ঠিত হৈছিল।")
 
 q("Which Assamese leader was known as 'Desha Bhakta'?",
   "কোন অসমীয়া নেতাক 'দেশ ভক্ত' বুলি জনা যায়?",
@@ -543,7 +543,7 @@ q("Kanaklata Barua was shot dead at which place?",
   [o("Gohpur", "গহপুৰ"), o("Barhampur", "বৰহমপুৰ"),
    o("Sarupathar", "শৰুপথাৰ"), o("Patharughat", "পথৰুঘাট")], 0,
   "Kanaklata Barua was shot dead at Gohpur on 20 September 1942 while leading a procession to hoist the tricolour.",
-  "১৯৪২ চনৰ ২০ ছেপ্তেম্বৰত ত্ৰিৰঙা পতাকা উত্তোলনৰ শোভাযাত্ৰাৰ নেতৃত্ব দিওঁতে কনকলতা বৰুৱাক গহপুৰত গুলীয়াই হত্যা কৰা হৈছিল।")
+  "1942 চনৰ 20 ছেপ্তেম্বৰত ত্ৰিৰঙা পতাকা উত্তোলনৰ শোভাযাত্ৰাৰ নেতৃত্ব দিওঁতে কনকলতা বৰুৱাক গহপুৰত গুলীয়াই হত্যা কৰা হৈছিল।")
 
 q("Kanaklata Barua belonged to which district?",
   "কনকলতা বৰুৱা কোন জিলাৰ আছিল?",
@@ -561,10 +561,10 @@ q("Kanaklata Barua was a member of which organisation?",
 
 q("How old was Kanaklata Barua when she was shot dead?",
   "কনকলতা বৰুৱাক গুলীয়াই হত্যা কৰাৰ সময়ত তাইৰ বয়স কিমান আছিল?",
-  [o("15", "১৫"), o("17", "১৭"),
-   o("21", "২১"), o("25", "২৫")], 1,
+  [o("15", "15"), o("17", "17"),
+   o("21", "21"), o("25", "25")], 1,
   "Kanaklata Barua was only 17 years old when she was shot dead in 1942.",
-  "১৯৪২ চনত কনকলতা বৰুৱাক গুলীয়াই হত্যা কৰাৰ সময়ত তাইৰ বয়স মাত্ৰ ১৭ বছৰ আছিল।")
+  "1942 চনত কনকলতা বৰুৱাক গুলীয়াই হত্যা কৰাৰ সময়ত তাইৰ বয়স মাত্ৰ 17 বছৰ আছিল।")
 
 q("Who sacrificed his life along with Kanaklata Barua at Gohpur?",
   "গহপুৰত কনকলতা বৰুৱাৰ সৈতে কাক গুলীয়াই হত্যা কৰা হৈছিল?",
@@ -575,10 +575,10 @@ q("Who sacrificed his life along with Kanaklata Barua at Gohpur?",
 
 q("Kushal Konwar was hanged in which year?",
   "কুশল কোঁৱৰক কোন বছৰত ফাঁচী দিয়া হৈছিল?",
-  [o("1942", "১৯৪২"), o("1943", "১৯৪৩"),
-   o("1944", "১৯৪৪"), o("1945", "১৯৪৫")], 1,
+  [o("1942", "1942"), o("1943", "1943"),
+   o("1944", "1944"), o("1945", "1945")], 1,
   "Kushal Konwar was hanged on 15 June 1943.",
-  "কুশল কোঁৱৰক ১৯৪৩ চনৰ ১৫ জুনত ফাঁচী দিয়া হৈছিল।")
+  "কুশল কোঁৱৰক 1943 চনৰ 15 জুনত ফাঁচী দিয়া হৈছিল।")
 
 q("Kushal Konwar was accused in connection with which incident?",
   "কুশল কোঁৱৰক কোন ঘটনাৰ সৈতে জড়িত বুলি অভিযুক্ত কৰা হৈছিল?",
@@ -606,7 +606,7 @@ q("Kushal Konwar was associated with which movement?",
   [o("The Quit India Movement", "ভাৰত ত্যাগ আন্দোলন"), o("The Civil Disobedience Movement", "আইন অৱজ্ঞা আন্দোলন"),
    o("The Non-Cooperation Movement", "অসহযোগ আন্দোলন"), o("The Swadeshi Movement", "স্বদেশী আন্দোলন")], 0,
   "Kushal Konwar was a prominent leader of the Quit India Movement in Assam and was hanged in 1943.",
-  "কুশল কোঁৱৰ অসমত ভাৰত ত্যাগ আন্দোলনৰ এজন বিশিষ্ট নেতা আছিল আৰু ১৯৪৩ চনত তেওঁক ফাঁচী দিয়া হৈছিল।")
+  "কুশল কোঁৱৰ অসমত ভাৰত ত্যাগ আন্দোলনৰ এজন বিশিষ্ট নেতা আছিল আৰু 1943 চনত তেওঁক ফাঁচী দিয়া হৈছিল।")
 
 q("Who was Bhogeswari Phukanani?",
   "ভোগেশ্বৰী ফুকননী কোন আছিল?",
@@ -615,7 +615,7 @@ q("Who was Bhogeswari Phukanani?",
    o("A leader of the Assam Sahitya Sabha", "অসম সাহিত্য সভাৰ এগৰাকী নেত্ৰী"),
    o("A tea garden worker leader", "চাহ বাগিচাৰ শ্ৰমিক নেত্ৰী")], 0,
   "Bhogeswari Phukanani was a martyr of the Quit India Movement, shot dead at Barhampur police station in Nagaon in 1942.",
-  "ভোগেশ্বৰী ফুকননী ভাৰত ত্যাগ আন্দোলনৰ এগৰাকী শ্বহীদ আছিল; ১৯৪২ চনত নগাঁৱৰ বৰহমপুৰ আৰক্ষী চকীত তেওঁক গুলীয়াই হত্যা কৰা হৈছিল।")
+  "ভোগেশ্বৰী ফুকননী ভাৰত ত্যাগ আন্দোলনৰ এগৰাকী শ্বহীদ আছিল; 1942 চনত নগাঁৱৰ বৰহমপুৰ আৰক্ষী চকীত তেওঁক গুলীয়াই হত্যা কৰা হৈছিল।")
 
 q("Bhogeswari Phukanani was shot dead at which place?",
   "ভোগেশ্বৰী ফুকননীক ক'ত গুলীয়াই হত্যা কৰা হৈছিল?",
@@ -625,14 +625,14 @@ q("Bhogeswari Phukanani was shot dead at which place?",
   "ভাৰত ত্যাগ আন্দোলনৰ সময়ত নগাঁও জিলাৰ বৰহমপুৰ আৰক্ষী চকীত ভোগেশ্বৰী ফুকননীক গুলীয়াই হত্যা কৰা হৈছিল।")
 
 q("The Sarupathar train derailment of 1942 is associated with which movement?",
-  "১৯৪২ চনৰ শৰুপথাৰ ৰে'ল লাইনচ্যুত ঘটনা কোন আন্দোলনৰ সৈতে জড়িত?",
+  "1942 চনৰ শৰুপথাৰ ৰে'ল লাইনচ্যুত ঘটনা কোন আন্দোলনৰ সৈতে জড়িত?",
   [o("The Quit India Movement", "ভাৰত ত্যাগ আন্দোলন"), o("The Civil Disobedience Movement", "আইন অৱজ্ঞা আন্দোলন"),
    o("The Non-Cooperation Movement", "অসহযোগ আন্দোলন"), o("The Khilafat Movement", "খিলাফত আন্দোলন")], 0,
   "The Sarupathar train derailment occurred in 1942 during the Quit India Movement; Kushal Konwar was tried and hanged for it.",
-  "১৯৪২ চনত ভাৰত ত্যাগ আন্দোলনৰ সময়ত শৰুপথাৰ ৰে'ল লাইনচ্যুত ঘটনা সংঘটিত হৈছিল; ইয়াৰ বাবে কুশল কোঁৱৰক বিচাৰ কৰি ফাঁচী দিয়া হৈছিল।")
+  "1942 চনত ভাৰত ত্যাগ আন্দোলনৰ সময়ত শৰুপথাৰ ৰে'ল লাইনচ্যুত ঘটনা সংঘটিত হৈছিল; ইয়াৰ বাবে কুশল কোঁৱৰক বিচাৰ কৰি ফাঁচী দিয়া হৈছিল।")
 
 q("Who is regarded as the first martyr of the 1942 movement in Assam to hoist the tricolour at a police station?",
-  "আৰক্ষী চকীত ত্ৰিৰঙা উত্তোলন কৰিবলৈ গৈ শ্বহীদ হোৱা অসমৰ ১৯৪২ চনৰ আন্দোলনৰ প্ৰথম শ্বহীদ বুলি কাক গণ্য কৰা হয়?",
+  "আৰক্ষী চকীত ত্ৰিৰঙা উত্তোলন কৰিবলৈ গৈ শ্বহীদ হোৱা অসমৰ 1942 চনৰ আন্দোলনৰ প্ৰথম শ্বহীদ বুলি কাক গণ্য কৰা হয়?",
   [o("Kanaklata Barua", "কনকলতা বৰুৱা"), o("Bhogeswari Phukanani", "ভোগেশ্বৰী ফুকননী"),
    o("Pushpalata Das", "পুষ্পলতা দাস"), o("Chandraprabha Saikiani", "চন্দ্ৰপ্ৰভা শইকীয়ানী")], 0,
   "Kanaklata Barua is regarded as one of the youngest martyrs of the Quit India Movement in Assam, killed while leading a flag procession to the Gohpur police station.",
@@ -658,17 +658,17 @@ q("Bishnu Prasad Rabha, known as 'Kalaguru', was associated with which cause?",
 
 q("In which year was the Assam Sahitya Sabha founded?",
   "অসম সাহিত্য সভা কোন বছৰত প্ৰতিষ্ঠা হৈছিল?",
-  [o("1916", "১৯১৬"), o("1917", "১৯১৭"),
-   o("1921", "১৯২১"), o("1903", "১৯০৩")], 1,
+  [o("1916", "1916"), o("1917", "1917"),
+   o("1921", "1921"), o("1903", "1903")], 1,
   "The Assam Sahitya Sabha was founded in 1917 at Sivasagar.",
-  "অসম সাহিত্য সভা ১৯১৭ চনত শিৱসাগৰত প্ৰতিষ্ঠা হৈছিল।")
+  "অসম সাহিত্য সভা 1917 চনত শিৱসাগৰত প্ৰতিষ্ঠা হৈছিল।")
 
 q("In which year was the Assam Chatra Sanmilan founded?",
   "অসম ছাত্ৰ সন্মিলন কোন বছৰত প্ৰতিষ্ঠা হৈছিল?",
-  [o("1916", "১৯১৬"), o("1917", "১৯১৭"),
-   o("1921", "১৯২১"), o("1930", "১৯৩০")], 0,
+  [o("1916", "1916"), o("1917", "1917"),
+   o("1921", "1921"), o("1930", "1930")], 0,
   "The Assam Chatra Sanmilan (Assam Students' Conference) was founded in 1916 and became a nursery of nationalist sentiment.",
-  "অসম ছাত্ৰ সন্মিলন ১৯১৬ চনত প্ৰতিষ্ঠা হৈছিল আৰু জাতীয়তাবাদী ভাবধাৰাৰ প্ৰশিক্ষণক্ষেত্ৰ হৈ পৰিছিল।")
+  "অসম ছাত্ৰ সন্মিলন 1916 চনত প্ৰতিষ্ঠা হৈছিল আৰু জাতীয়তাবাদী ভাবধাৰাৰ প্ৰশিক্ষণক্ষেত্ৰ হৈ পৰিছিল।")
 
 print("part4:", len(RAW))
 
@@ -686,10 +686,10 @@ q("Chandraprabha Saikiani is known for which contribution to Assam?",
 
 q("In which year was the Assam Mahila Samiti founded with Chandraprabha Saikiani's initiative?",
   "চন্দ্ৰপ্ৰভা শইকীয়ানীৰ উদ্যোগত অসম মহিলা সমিতি কোন বছৰত প্ৰতিষ্ঠা হৈছিল?",
-  [o("1916", "১৯১৬"), o("1926", "১৯২৬"),
-   o("1930", "১৯৩০"), o("1942", "১৯৪২")], 1,
+  [o("1916", "1916"), o("1926", "1926"),
+   o("1930", "1930"), o("1942", "1942")], 1,
   "The Assam Mahila Samiti was founded in 1926, with Chandraprabha Saikiani playing a leading role.",
-  "১৯২৬ চনত অসম মহিলা সমিতি প্ৰতিষ্ঠা হৈছিল আৰু চন্দ্ৰপ্ৰভা শইকীয়ানীয়ে নেতৃত্ব দিছিল।")
+  "1926 চনত অসম মহিলা সমিতি প্ৰতিষ্ঠা হৈছিল আৰু চন্দ্ৰপ্ৰভা শইকীয়ানীয়ে নেতৃত্ব দিছিল।")
 
 q("Rani Gaidinliu belonged to which community?",
   "ৰাণী গাইডিনলিউ কোন জনগোষ্ঠীৰ আছিল?",
@@ -700,17 +700,17 @@ q("Rani Gaidinliu belonged to which community?",
 
 q("Rani Gaidinliu was arrested by the British in which year?",
   "ব্ৰিটিছে ৰাণী গাইডিনলিউক কোন বছৰত গ্ৰেপ্তাৰ কৰিছিল?",
-  [o("1929", "১৯২৯"), o("1931", "১৯৩১"),
-   o("1932", "১৯৩২"), o("1937", "১৯৩৭")], 2,
+  [o("1929", "1929"), o("1931", "1931"),
+   o("1932", "1932"), o("1937", "1937")], 2,
   "Rani Gaidinliu was arrested by the British in 1932 and sentenced to life imprisonment.",
-  "ব্ৰিটিছে ১৯৩২ চনত ৰাণী গাইডিনলিউক গ্ৰেপ্তাৰ কৰি যাৱজ্জীৱন কাৰাদণ্ড বিহিছিল।")
+  "ব্ৰিটিছে 1932 চনত ৰাণী গাইডিনলিউক গ্ৰেপ্তাৰ কৰি যাৱজ্জীৱন কাৰাদণ্ড বিহিছিল।")
 
 q("Haipou Jadonang, a tribal freedom fighter, was hanged by the British in which year?",
   "জনজাতীয় স্বাধীনতা সংগ্ৰামী হাইপৌ জাডোনাংক ব্ৰিটিছে কোন বছৰত ফাঁচী দিছিল?",
-  [o("1929", "১৯২৯"), o("1931", "১৯৩১"),
-   o("1932", "১৯৩২"), o("1943", "১৯৪৩")], 1,
+  [o("1929", "1929"), o("1931", "1931"),
+   o("1932", "1932"), o("1943", "1943")], 1,
   "Haipou Jadonang was hanged by the British in 1931.",
-  "ব্ৰিটিছে ১৯৩১ চনত হাইপৌ জাডোনাংক ফাঁচী দিছিল।")
+  "ব্ৰিটিছে 1931 চনত হাইপৌ জাডোনাংক ফাঁচী দিছিল।")
 
 q("Haipou Jadonang was a freedom fighter of which community?",
   "হাইপৌ জাডোনাং কোন জনগোষ্ঠীৰ স্বাধীনতা সংগ্ৰামী আছিল?",
@@ -728,17 +728,17 @@ q("Tirot Sing was a freedom fighter of which community?",
 
 q("In which year did Tirot Sing begin his revolt against the British?",
   "টিৰট সিঙে ব্ৰিটিছৰ বিৰুদ্ধে বিদ্ৰোহ কোন বছৰত আৰম্ভ কৰিছিল?",
-  [o("1826", "১৮২৬"), o("1829", "১৮২৯"),
-   o("1857", "১৮৫৭"), o("1894", "১৮৯৪")], 1,
+  [o("1826", "1826"), o("1829", "1829"),
+   o("1857", "1857"), o("1894", "1894")], 1,
   "Tirot Sing began his revolt against the British in 1829.",
-  "টিৰট সিঙে ১৮২৯ চনত ব্ৰিটিছৰ বিৰুদ্ধে বিদ্ৰোহ আৰম্ভ কৰিছিল।")
+  "টিৰট সিঙে 1829 চনত ব্ৰিটিছৰ বিৰুদ্ধে বিদ্ৰোহ আৰম্ভ কৰিছিল।")
 
 q("Gomdhar Konwar, an early Assamese rebel, was associated with which royal family?",
   "প্ৰাৰম্ভিক অসমীয়া বিদ্ৰোহী গমধৰ কোঁৱৰ কোন ৰাজপৰিয়ালৰ সৈতে জড়িত আছিল?",
   [o("The Ahom royal family", "আহোম ৰাজপৰিয়াল"), o("The Koch royal family", "কোচ ৰাজপৰিয়াল"),
    o("The Kachari royal family", "কছাৰী ৰাজপৰিয়াল"), o("The Chutiya royal family", "চুতীয়া ৰাজপৰিয়াল")], 0,
   "Gomdhar Konwar belonged to the Ahom royal family and led an early revolt against the British in 1828.",
-  "গমধৰ কোঁৱৰ আহোম ৰাজপৰিয়ালৰ আছিল আৰু ১৮২৮ চনত ব্ৰিটিছৰ বিৰুদ্ধে প্ৰাৰম্ভিক বিদ্ৰোহৰ নেতৃত্ব দিছিল।")
+  "গমধৰ কোঁৱৰ আহোম ৰাজপৰিয়ালৰ আছিল আৰু 1828 চনত ব্ৰিটিছৰ বিৰুদ্ধে প্ৰাৰম্ভিক বিদ্ৰোহৰ নেতৃত্ব দিছিল।")
 
 q("Pushpalata Das, the Assamese freedom fighter, later served as a member of which national body?",
   "অসমৰ স্বাধীনতা সংগ্ৰামী পুষ্পলতা দাসে পিছত কোন ৰাষ্ট্ৰীয় পৰিষদৰ সদস্যা হিচাপে কাৰ্য কৰিছিল?",
@@ -761,7 +761,7 @@ q("Rani Gaidinliu was given the title 'Rani' by which leader?",
   [o("Jawaharlal Nehru", "জৱাহৰলাল নেহৰু"), o("Mahatma Gandhi", "মহাত্মা গান্ধী"),
    o("Subhas Chandra Bose", "সুভাষ চন্দ্ৰ বসু"), o("Gopinath Bordoloi", "গোপীনাথ বৰদলৈ")], 0,
   "Jawaharlal Nehru met Rani Gaidinliu in Shillong jail in 1937 and gave her the title 'Rani' (Queen of the Nagas).",
-  "১৯৩৭ চনত জৱাহৰলাল নেহৰুৱে শ্বিলঙৰ কাৰাগাৰত ৰাণী গাইডিনলিউক লগ কৰি 'ৰাণী' উপাধি দিছিল।")
+  "1937 চনত জৱাহৰলাল নেহৰুৱে শ্বিলঙৰ কাৰাগাৰত ৰাণী গাইডিনলিউক লগ কৰি 'ৰাণী' উপাধি দিছিল।")
 
 q("Which Assamese woman leader was known for her role in the Quit India Movement and later became an MP?",
   "কোন অসমীয়া মহিলা নেত্ৰীয়ে ভাৰত ত্যাগ আন্দোলনত ভূমিকা ৰাখি পিছত সংসদ সদস্য হৈছিল?",
@@ -781,17 +781,17 @@ q("The 'Mrityu Bahini' volunteers in Assam were mainly?",
 
 q("In which year was the All India Women's Conference held in Assam under nationalist influence?",
   "জাতীয়তাবাদী প্ৰভাৱত অসমত সৰ্বভাৰতীয় মহিলা সন্মিলন কোন বছৰত অনুষ্ঠিত হৈছিল?",
-  [o("1921", "১৯২১"), o("1926", "১৯২৬"),
-   o("1937", "১৯৩৭"), o("1942", "১৯৪২")], 2,
+  [o("1921", "1921"), o("1926", "1926"),
+   o("1937", "1937"), o("1942", "1942")], 2,
   "Assam hosted nationalist women's gatherings in the late 1930s, strengthening women's participation in the freedom movement.",
-  "১৯৩০ দশকৰ শেষৰ ফালে অসমে জাতীয়তাবাদী মহিলা সন্মিলন আয়োজন কৰিছিল, যাৰ ফলত স্বাধীনতা আন্দোলনত মহিলাৰ অংশগ্ৰহণ শক্তিশালী হৈছিল।")
+  "1930 দশকৰ শেষৰ ফালে অসমে জাতীয়তাবাদী মহিলা সন্মিলন আয়োজন কৰিছিল, যাৰ ফলত স্বাধীনতা আন্দোলনত মহিলাৰ অংশগ্ৰহণ শক্তিশালী হৈছিল।")
 
 q("Who among these was a Khasi freedom fighter hanged by the British?",
   "ইহঁতৰ ভিতৰত কোন এজন খাচী স্বাধীনতা সংগ্ৰামী আছিল যাক ব্ৰিটিছে ফাঁচী দিছিল?",
   [o("Tirot Sing", "টিৰট সিং"), o("Haipou Jadonang", "হাইপৌ জাডোনাং"),
    o("Maniram Dewan", "মণিৰাম দেৱান"), o("Kushal Konwar", "কুশল কোঁৱৰ")], 0,
   "Tirot Sing, the Khasi chief, died in British captivity in 1835 after leading the Khasi revolt.",
-  "খাচী সৰ্দাৰ টিৰট সিং খাচী বিদ্ৰোহৰ নেতৃত্ব দিয়াৰ পিছত ১৮৩৫ চনত ব্ৰিটিছৰ কাৰাবাসত মৃত্যুবৰণ কৰিছিল।")
+  "খাচী সৰ্দাৰ টিৰট সিং খাচী বিদ্ৰোহৰ নেতৃত্ব দিয়াৰ পিছত 1835 চনত ব্ৰিটিছৰ কাৰাবাসত মৃত্যুবৰণ কৰিছিল।")
 
 q("The Zeliangrong movement in Assam was led by?",
   "অসমত জেলিয়াংৰং আন্দোলনৰ নেতৃত্ব কোনে দিছিল?",
@@ -807,7 +807,7 @@ q("Which Assamese woman is remembered as a symbol of the Quit India Movement's y
   [o("Kanaklata Barua", "কনকলতা বৰুৱা"), o("Milon Kumar", "মিলন কুমাৰ"),
    o("Pushpalata Das", "পুষ্পলতা দাস"), o("Chandraprabha Saikiani", "চন্দ্ৰপ্ৰভা শইকীয়ানী")], 0,
   "Kanaklata Barua, a teenager who died at Gohpur in 1942, is remembered as a symbol of the youth of the Quit India Movement.",
-  "১৯৪২ চনত গহপুৰত নিহত কিশোৰী কনকলতা বৰুৱাক ভাৰত ত্যাগ আন্দোলনৰ যুৱ শক্তিক প্ৰতিনিধিত্ব কৰা বুলি স্মৰণ কৰা হয়।")
+  "1942 চনত গহপুৰত নিহত কিশোৰী কনকলতা বৰুৱাক ভাৰত ত্যাগ আন্দোলনৰ যুৱ শক্তিক প্ৰতিনিধিত্ব কৰা বুলি স্মৰণ কৰা হয়।")
 
 q("Bhogeswari Phukanani's family was associated with which movement?",
   "ভোগেশ্বৰী ফুকননীৰ পৰিয়াল কোন আন্দোলনৰ সৈতে জড়িত আছিল?",
@@ -832,17 +832,17 @@ q("Who was the first Chief Minister of Assam?",
 
 q("Gopinath Bordoloi served as the Chief Minister of Assam from which year?",
   "গোপীনাথ বৰদলৈয়ে কোন বছৰৰ পৰা অসমৰ মুখ্যমন্ত্ৰী হিচাপে কাৰ্য কৰিছিল?",
-  [o("1946", "১৯৪৬"), o("1950", "১৯৫০"),
-   o("1947", "১৯৪৭"), o("1937", "১৯৩৭")], 0,
+  [o("1946", "1946"), o("1950", "1950"),
+   o("1947", "1947"), o("1937", "1937")], 0,
   "Gopinath Bordoloi became Premier/Chief Minister of Assam in 1946 and continued after independence.",
-  "গোপীনাথ বৰদলৈ ১৯৪৬ চনত অসমৰ প্ৰধানমন্ত্ৰী/মুখ্যমন্ত্ৰী হৈছিল আৰু স্বাধীনতাৰ পিছতো কাৰ্য কৰিছিল।")
+  "গোপীনাথ বৰদলৈ 1946 চনত অসমৰ প্ৰধানমন্ত্ৰী/মুখ্যমন্ত্ৰী হৈছিল আৰু স্বাধীনতাৰ পিছতো কাৰ্য কৰিছিল।")
 
 q("Gopinath Bordoloi was awarded which honour posthumously?",
   "গোপীনাথ বৰদলৈক মৰণোত্তৰভাৱে কোন সন্মান প্ৰদান কৰা হৈছিল?",
   [o("Bharat Ratna", "ভাৰত ৰত্ন"), o("Padma Vibhushan", "পদ্ম বিভূষণ"),
    o("Param Vir Chakra", "পৰম বীৰ চক্ৰ"), o("Dadasaheb Phalke Award", "দাদাচাহেব ফাল্কে বঁটা")], 0,
   "Gopinath Bordoloi was posthumously awarded the Bharat Ratna in 1999.",
-  "১৯৯৯ চনত গোপীনাথ বৰদলৈক মৰণোত্তৰভাৱে ভাৰত ৰত্ন প্ৰদান কৰা হৈছিল।")
+  "1999 চনত গোপীনাথ বৰদলৈক মৰণোত্তৰভাৱে ভাৰত ৰত্ন প্ৰদান কৰা হৈছিল।")
 
 q("Who among the following was the Premier of Assam before independence?",
   "তলৰ কোনজন স্বাধীনতাৰ পূৰ্বে অসমৰ প্ৰধানমন্ত্ৰী আছিল?",
@@ -867,17 +867,17 @@ q("Which Assamese leader worked to keep Assam out of Pakistan during partition?"
 
 q("Which British plan proposed to group Assam with Bengal, against which Bordoloi fought?",
   "কোন ব্ৰিটিছ পৰিকল্পনাই অসমক বঙ্গৰ সৈতে গ্ৰুপ কৰাৰ প্ৰস্তাৱ দিছিল, যাৰ বিৰুদ্ধে বৰদলৈয়ে যুঁজিছিল?",
-  [o("The Grouping Plan of 1946", "১৯৪৬ চনৰ গ্ৰুপিং প্লেন"), o("The Rowlatt Act", "ৰাউলাট আইন"),
+  [o("The Grouping Plan of 1946", "1946 চনৰ গ্ৰুপিং প্লেন"), o("The Rowlatt Act", "ৰাউলাট আইন"),
    o("The Simon Commission report", "চাইমন আয়োগৰ প্ৰতিবেদন"), o("The Cripps Mission", "ক্ৰিপছ মিছন")], 0,
   "The Grouping Plan under the Cabinet Mission of 1946 proposed grouping Assam with Bengal; Gopinath Bordoloi resisted it.",
-  "১৯৪৬ চনৰ কেবিনেট মিছনৰ অধীনত গ্ৰুপিং প্লেনে অসমক বঙ্গৰ সৈতে গ্ৰুপ কৰাৰ প্ৰস্তাৱ দিছিল; গোপীনাথ বৰদলৈয়ে ইয়াৰ বিৰোধিতা কৰিছিল।")
+  "1946 চনৰ কেবিনেট মিছনৰ অধীনত গ্ৰুপিং প্লেনে অসমক বঙ্গৰ সৈতে গ্ৰুপ কৰাৰ প্ৰস্তাৱ দিছিল; গোপীনাথ বৰদলৈয়ে ইয়াৰ বিৰোধিতা কৰিছিল।")
 
 q("The 'Bordoloi Ministry' in Assam was formed in which year?",
   "অসমত 'বৰদলৈ মন্ত্ৰীসভা' কোন বছৰত গঠন হৈছিল?",
-  [o("1937", "১৯৩৭"), o("1946", "১৯৪৬"),
-   o("1950", "১৯৫০"), o("1952", "১৯৫২")], 1,
+  [o("1937", "1937"), o("1946", "1946"),
+   o("1950", "1950"), o("1952", "1952")], 1,
   "The Bordoloi Ministry was formed in Assam in 1946.",
-  "১৯৪৬ চনত অসমত বৰদলৈ মন্ত্ৰীসভা গঠন হৈছিল।")
+  "1946 চনত অসমত বৰদলৈ মন্ত্ৰীসভা গঠন হৈছিল।")
 
 q("Who was the first Governor of Assam after independence?",
   "স্বাধীনতাৰ পিছত অসমৰ প্ৰথম ৰাজ্যপাল কোন আছিল?",
@@ -902,24 +902,24 @@ q("Who was known as the 'Gandhi of Assam'?",
 
 q("The Assam Pradesh Congress Committee was reorganised in which decade?",
   "অসম প্ৰদেশ কংগ্ৰেছ কমিটি কোন দশকত পুনৰ্গঠিত হৈছিল?",
-  [o("1920s", "১৯২০ৰ দশক"), o("1930s", "১৯৩০ৰ দশক"),
-   o("1940s", "১৯৪০ৰ দশক"), o("1950s", "১৯৫০ৰ দশক")], 0,
+  [o("1920s", "1920ৰ দশক"), o("1930s", "1930ৰ দশক"),
+   o("1940s", "1940ৰ দশক"), o("1950s", "1950ৰ দশক")], 0,
   "The Assam Pradesh Congress Committee was reorganised in the 1920s after the Non-Cooperation Movement.",
-  "অসহযোগ আন্দোলনৰ পিছত ১৯২০ৰ দশকত অসম প্ৰদেশ কংগ্ৰেছ কমিটি পুনৰ্গঠিত হৈছিল।")
+  "অসহযোগ আন্দোলনৰ পিছত 1920ৰ দশকত অসম প্ৰদেশ কংগ্ৰেছ কমিটি পুনৰ্গঠিত হৈছিল।")
 
 q("Who was the Chief Minister of Assam at the time of India's independence in 1947?",
-  "১৯৪৭ চনত ভাৰতৰ স্বাধীনতাৰ সময়ত অসমৰ মুখ্যমন্ত্ৰী কোন আছিল?",
+  "1947 চনত ভাৰতৰ স্বাধীনতাৰ সময়ত অসমৰ মুখ্যমন্ত্ৰী কোন আছিল?",
   [o("Gopinath Bordoloi", "গোপীনাথ বৰদলৈ"), o("Bishnu Ram Medhi", "বিষ্ণু ৰাম মেধি"),
    o("Tarun Ram Phukan", "তৰুণ ৰাম ফুকন"), o("Omeo Kumar Das", "ওমিও কুমাৰ দাস")], 0,
   "Gopinath Bordoloi was the Chief Minister of Assam in 1947.",
-  "১৯৪৭ চনত গোপীনাথ বৰদলৈ অসমৰ মুখ্যমন্ত্ৰী আছিল।")
+  "1947 চনত গোপীনাথ বৰদলৈ অসমৰ মুখ্যমন্ত্ৰী আছিল।")
 
 q("Under the Government of India Act 1919, in which year did Assam become a Governor's province?",
-  "ভাৰত শাসন আইন ১৯১৯ ৰ অধীনত অসম কোন বছৰত ৰাজ্যপালৰ প্ৰদেশ হৈছিল?",
-  [o("1919", "১৯১৯"), o("1921", "১৯২১"),
-   o("1935", "১৯৩৫"), o("1947", "১৯৪৭")], 1,
+  "ভাৰত শাসন আইন 1919 ৰ অধীনত অসম কোন বছৰত ৰাজ্যপালৰ প্ৰদেশ হৈছিল?",
+  [o("1919", "1919"), o("1921", "1921"),
+   o("1935", "1935"), o("1947", "1947")], 1,
   "Under the Montagu-Chelmsford reforms of the Government of India Act 1919, Assam became a Governor's province in 1921.",
-  "ভাৰত শাসন আইন ১৯১৯ ৰ মন্টেগু-চেমছফৰ্ড সংস্কাৰৰ অধীনত ১৯২১ চনত অসম ৰাজ্যপালৰ প্ৰদেশ হৈছিল।")
+  "ভাৰত শাসন আইন 1919 ৰ মন্টেগু-চেমছফৰ্ড সংস্কাৰৰ অধীনত 1921 চনত অসম ৰাজ্যপালৰ প্ৰদেশ হৈছিল।")
 
 q("Which Assamese freedom fighter wrote patriotic songs and founded the Assam Sangrakshini Sabha?",
   "কোন অসমীয়া স্বাধীনতা সংগ্ৰামীয়ে দেশপ্ৰেমমূলক গীত ৰচনা কৰি অসম সংগ্ৰক্ষিণী সভা প্ৰতিষ্ঠা কৰিছিল?",
@@ -941,7 +941,7 @@ print("part6:", len(RAW))
 # 7. Peasant, labour and tribal resistance (Q117-Q130)
 # ------------------------------------------------------------------
 q("The 'Phulaguri Dhawa' of 1861 was a protest by which group?",
-  "১৮৬১ চনৰ 'ফুলগুৰি ধাৱা' কোন গোটৰ প্ৰতিবাদ আছিল?",
+  "1861 চনৰ 'ফুলগুৰি ধাৱা' কোন গোটৰ প্ৰতিবাদ আছিল?",
   [o("Peasants", "কৃষক"), o("Tea garden workers", "চাহ বাগিচাৰ শ্ৰমিক"),
    o("Students", "ছাত্ৰ"), o("Soldiers", "সৈনিক")], 0,
   "The Phulaguri Dhawa was a peasant protest against taxation and forest laws.",
@@ -952,10 +952,10 @@ q("Who was the leader of the Phulaguri uprising killed in the firing?",
   [o("Laluk", "লালুক"), o("Gomdhar Konwar", "গমধৰ কোঁৱৰ"),
    o("Maniram Dewan", "মণিৰাম দেৱান"), o("Piyoli Barua", "পিয়লি বৰুৱা")], 0,
   "The peasant leader Laluk was killed in the firing at Phulaguri in 1861.",
-  "১৮৬১ চনত ফুলগুৰিত গুলীবৰ্ষণত কৃষক নেতা লালুক নিহত হৈছিল।")
+  "1861 চনত ফুলগুৰিত গুলীবৰ্ষণত কৃষক নেতা লালুক নিহত হৈছিল।")
 
 q("The Patharughat uprising of 1894 was primarily against which British measure?",
-  "১৮৯৪ চনৰ পথৰুঘাট বিদ্ৰোহ মূলতঃ কোন ব্ৰিটিছ পদক্ষেপৰ বিৰুদ্ধে আছিল?",
+  "1894 চনৰ পথৰুঘাট বিদ্ৰোহ মূলতঃ কোন ব্ৰিটিছ পদক্ষেপৰ বিৰুদ্ধে আছিল?",
   [o("Increase in land revenue", "ভূমি ৰাজহ বৃদ্ধি"), o("The partition of Bengal", "বঙ্গ ভাগ"),
    o("A new education policy", "নতুন শিক্ষা নীতি"), o("The census", "জনগণনা")], 0,
   "The Patharughat uprising was against the increase in land revenue.",
@@ -963,10 +963,10 @@ q("The Patharughat uprising of 1894 was primarily against which British measure?
 
 q("In which year did the Patharughat peasants gather for their protest?",
   "পথৰুঘাটৰ কৃষকসকলে কোন বছৰত প্ৰতিবাদৰ বাবে সমবেত হৈছিল?",
-  [o("1893", "১৮৯৩"), o("1894", "১৮৯৪"),
-   o("1897", "১৮৯৭"), o("1905", "১৯০৫")], 1,
+  [o("1893", "1893"), o("1894", "1894"),
+   o("1897", "1897"), o("1905", "1905")], 1,
   "The Patharughat peasants gathered on 28 January 1894 and were fired upon by police.",
-  "১৮৯৪ চনৰ ২৮ জানুৱাৰীত পথৰুঘাটৰ কৃষকসকল সমবেত হৈছিল আৰু আৰক্ষীয়ে গুলীবৰ্ষণ কৰিছিল।")
+  "1894 চনৰ 28 জানুৱাৰীত পথৰুঘাটৰ কৃষকসকল সমবেত হৈছিল আৰু আৰক্ষীয়ে গুলীবৰ্ষণ কৰিছিল।")
 
 q("Which British officer ordered the firing at Patharughat?",
   "পথৰুঘাটত গুলীবৰ্ষণৰ আদেশ কোন ব্ৰিটিছ বিষয়াই দিছিল?",
@@ -985,13 +985,13 @@ q("The tea garden workers of Assam were mobilised in the freedom movement by whi
   "স্বাধীনতা আন্দোলনৰ সময়ত কংগ্ৰেছ কৰ্মী আৰু শ্ৰমিক সংঘই অসমৰ চাহ বাগিচাৰ শ্ৰমিকসকলক সংগঠিত কৰিছিল।")
 
 q("Who led the Assam tea garden workers' movement in the 1940s?",
-  "১৯৪০ৰ দশকত অসমৰ চাহ বাগিচা শ্ৰমিক আন্দোলনৰ নেতৃত্ব কোনে দিছিল?",
+  "1940ৰ দশকত অসমৰ চাহ বাগিচা শ্ৰমিক আন্দোলনৰ নেতৃত্ব কোনে দিছিল?",
   [o("Trade union leaders aligned with the Congress and Communists", "কংগ্ৰেছ আৰু কমিউনিষ্টৰ সৈতে জড়িত শ্ৰমিক নেতাসকল"),
    o("British planters", "ব্ৰিটিছ খেতিয়ক"),
    o("The Ahom nobility", "আহোম সম্ভ্ৰান্তসকল"),
    o("The Assam Sahitya Sabha", "অসম সাহিত্য সভা")], 0,
   "Trade union leaders worked with the Congress and the Communist Party to organise tea garden workers in the 1940s.",
-  "১৯৪০ৰ দশকত শ্ৰমিক নেতাসকলে কংগ্ৰেছ আৰু কমিউনিষ্ট পাৰ্টিৰ সৈতে মিলি চাহ বাগিচাৰ শ্ৰমিকসকলক সংগঠিত কৰিছিল।")
+  "1940ৰ দশকত শ্ৰমিক নেতাসকলে কংগ্ৰেছ আৰু কমিউনিষ্ট পাৰ্টিৰ সৈতে মিলি চাহ বাগিচাৰ শ্ৰমিকসকলক সংগঠিত কৰিছিল।")
 
 q("The 'Sarbajanik Sabha' type village assemblies used in peasant protests were called?",
   "কৃষক প্ৰতিবাদত ব্যৱহৃত গাঁৱৰ সাধাৰণ সভাক কি বুলি কোৱা হৈছিল?",
@@ -1019,14 +1019,14 @@ q("Which Ahom noble family produced several freedom fighters in the nineteenth c
   "যোৰহাটৰ মণিৰাম দেৱানৰ পৰিয়াল অসমত প্ৰাৰম্ভিক প্ৰতিৰোধৰ কেন্দ্ৰবিন্দু আছিল।")
 
 q("The 'Assam Company' was established in 1839 mainly for which purpose?",
-  "'অসম কোম্পানী' ১৮৩৯ চনত মূলতঃ কি উদ্দেশ্যে প্ৰতিষ্ঠা হৈছিল?",
+  "'অসম কোম্পানী' 1839 চনত মূলতঃ কি উদ্দেশ্যে প্ৰতিষ্ঠা হৈছিল?",
   [o("Tea cultivation and trade", "চাহ খেতি আৰু ব্যৱসায়"), o("Coal mining", "কয়লা খনন"),
    o("Railway construction", "ৰে'লপথ নিৰ্মাণ"), o("Oil exploration", "তেল অন্বেষণ")], 0,
   "The Assam Company was established in 1839 to cultivate and trade tea in Assam.",
-  "১৮৩৯ চনত অসমত চাহ খেতি আৰু ব্যৱসায়ৰ বাবে অসম কোম্পানী প্ৰতিষ্ঠা হৈছিল।")
+  "1839 চনত অসমত চাহ খেতি আৰু ব্যৱসায়ৰ বাবে অসম কোম্পানী প্ৰতিষ্ঠা হৈছিল।")
 
 q("Which peasant leader of Kamrup resisted the increase in land revenue in 1893-94?",
-  "১৮৯৩-৯৪ চনত কামৰূপৰ কোন কৃষক নেতাই ভূমি ৰাজহ বৃদ্ধিৰ প্ৰতিৰোধ কৰিছিল?",
+  "1893-94 চনত কামৰূপৰ কোন কৃষক নেতাই ভূমি ৰাজহ বৃদ্ধিৰ প্ৰতিৰোধ কৰিছিল?",
   [o("Gomdhar Konwar", "গমধৰ কোঁৱৰ"), o("Laluk", "লালুক"),
    o("Maniram Dewan", "মণিৰাম দেৱান"), o("Kushal Konwar", "কুশল কোঁৱৰ")], 0,
   "Gomdhar Konwar is associated with the peasant resistance in the Kamrup region against revenue enhancement.",
@@ -1037,14 +1037,14 @@ q("The 'Darrang Raijmel' was associated with which peasant protest?",
   [o("The Patharughat uprising", "পথৰুঘাট বিদ্ৰোহ"), o("The Phulaguri uprising", "ফুলগুৰি বিদ্ৰোহ"),
    o("The Rangiya uprising", "ৰঙিয়া বিদ্ৰোহ"), o("The Sarupathar incident", "শৰুপথাৰ ঘটনা")], 0,
   "The Darrang Raijmel mobilised peasants for the Patharughat uprising of 1894.",
-  "দৰং ৰাইজমেলে ১৮৯৪ চনৰ পথৰুঘাট বিদ্ৰোহৰ বাবে কৃষকসকলক সংগঠিত কৰিছিল।")
+  "দৰং ৰাইজমেলে 1894 চনৰ পথৰুঘাট বিদ্ৰোহৰ বাবে কৃষকসকলক সংগঠিত কৰিছিল।")
 
 q("The 'Patharughat Smriti' is remembered every year on which date?",
   "'পথৰুঘাট স্মৃতি' প্ৰতি বছৰে কোন তাৰিখে স্মৰণ কৰা হয়?",
-  [o("28 January", "২৮ জানুৱাৰী"), o("20 September", "২০ ছেপ্তেম্বৰ"),
-   o("15 June", "১৫ জুন"), o("8 August", "৮ আগষ্ট")], 0,
+  [o("28 January", "28 জানুৱাৰী"), o("20 September", "20 ছেপ্তেম্বৰ"),
+   o("15 June", "15 জুন"), o("8 August", "8 আগষ্ট")], 0,
   "The Patharughat peasants' uprising of 28 January 1894 is commemorated every year on 28 January.",
-  "১৮৯৪ চনৰ ২৮ জানুৱাৰীত সংঘটিত পথৰুঘাট কৃষক বিদ্ৰোহ প্ৰতি বছৰে ২৮ জানুৱাৰীত স্মৰণ কৰা হয়।")
+  "1894 চনৰ 28 জানুৱাৰীত সংঘটিত পথৰুঘাট কৃষক বিদ্ৰোহ প্ৰতি বছৰে 28 জানুৱাৰীত স্মৰণ কৰা হয়।")
 
 print("part7:", len(RAW))
 
@@ -1074,10 +1074,10 @@ q("Jyoti Prasad Agarwala is called 'Rupkonwar' for his contribution to which fie
 
 q("The first Assamese film 'Joymoti' was made by whom, and in which year?",
   "প্ৰথম অসমীয়া চলচ্চিত্ৰ 'জয়মতী' কোনে আৰু কোন বছৰত নিৰ্মাণ কৰিছিল?",
-  [o("Jyoti Prasad Agarwala, 1935", "জ্যোতিপ্ৰসাদ আগৰৱালা, ১৯৩৫"), o("Bishnu Prasad Rabha, 1935", "বিষ্ণু প্ৰসাদ ৰাভা, ১৯৩৫"),
-   o("Jyoti Prasad Agarwala, 1941", "জ্যোতিপ্ৰসাদ আগৰৱালা, ১৯৪১"), o("Bishnu Prasad Rabha, 1941", "বিষ্ণু প্ৰসাদ ৰাভা, ১৯৪১")], 0,
+  [o("Jyoti Prasad Agarwala, 1935", "জ্যোতিপ্ৰসাদ আগৰৱালা, 1935"), o("Bishnu Prasad Rabha, 1935", "বিষ্ণু প্ৰসাদ ৰাভা, 1935"),
+   o("Jyoti Prasad Agarwala, 1941", "জ্যোতিপ্ৰসাদ আগৰৱালা, 1941"), o("Bishnu Prasad Rabha, 1941", "বিষ্ণু প্ৰসাদ ৰাভা, 1941")], 0,
   "The first Assamese film 'Joymoti' was made by Jyoti Prasad Agarwala in 1935.",
-  "প্ৰথম অসমীয়া চলচ্চিত্ৰ 'জয়মতী' জ্যোতিপ্ৰসাদ আগৰৱালাই ১৯৩৫ চনত নিৰ্মাণ কৰিছিল।")
+  "প্ৰথম অসমীয়া চলচ্চিত্ৰ 'জয়মতী' জ্যোতিপ্ৰসাদ আগৰৱালাই 1935 চনত নিৰ্মাণ কৰিছিল।")
 
 q("Which Assamese cultural figure also joined the freedom movement and was jailed?",
   "কোন অসমীয়া সাংস্কৃতিক ব্যক্তিত্বই স্বাধীনতা আন্দোলনত যোগদান কৰি কাৰাবাস খাটিছিল?",
@@ -1089,17 +1089,17 @@ q("Which Assamese cultural figure also joined the freedom movement and was jaile
 
 q("In which year did India attain independence?",
   "ভাৰতে কোন বছৰত স্বাধীনতা লাভ কৰিছিল?",
-  [o("1945", "১৯৪৫"), o("1946", "১৯৪৬"),
-   o("1947", "১৯৪৭"), o("1950", "১৯৫০")], 2,
+  [o("1945", "1945"), o("1946", "1946"),
+   o("1947", "1947"), o("1950", "1950")], 2,
   "India attained independence on 15 August 1947.",
-  "ভাৰতে ১৯৪৭ চনৰ ১৫ আগষ্টত স্বাধীনতা লাভ কৰিছিল।")
+  "ভাৰতে 1947 চনৰ 15 আগষ্টত স্বাধীনতা লাভ কৰিছিল।")
 
 q("Which date is celebrated as Independence Day in India?",
   "ভাৰতত কোন তাৰিখে স্বাধীনতা দিৱস পালন কৰা হয়?",
-  [o("26 January", "২৬ জানুৱাৰী"), o("15 August", "১৫ আগষ্ট"),
-   o("2 October", "২ অক্টোবৰ"), o("14 November", "১৪ নৱেম্বৰ")], 1,
+  [o("26 January", "26 জানুৱাৰী"), o("15 August", "15 আগষ্ট"),
+   o("2 October", "2 অক্টোবৰ"), o("14 November", "14 নৱেম্বৰ")], 1,
   "Independence Day is celebrated on 15 August every year.",
-  "প্ৰতি বছৰে ১৫ আগষ্টত স্বাধীনতা দিৱস পালন কৰা হয়।")
+  "প্ৰতি বছৰে 15 আগষ্টত স্বাধীনতা দিৱস পালন কৰা হয়।")
 
 q("Who was the last Viceroy of India?",
   "ভাৰতৰ শেষ ভাইচৰয় কোন আছিল?",
@@ -1110,10 +1110,10 @@ q("Who was the last Viceroy of India?",
 
 q("The Indian Independence Act was passed by the British Parliament in which year?",
   "ব্ৰিটিছ সংসদে ভাৰতীয় স্বাধীনতা আইন কোন বছৰত গৃহীত কৰিছিল?",
-  [o("1946", "১৯৪৬"), o("1947", "১৯৪৭"),
-   o("1948", "১৯৪৮"), o("1950", "১৯৫০")], 1,
+  [o("1946", "1946"), o("1947", "1947"),
+   o("1948", "1948"), o("1950", "1950")], 1,
   "The Indian Independence Act was passed by the British Parliament in 1947.",
-  "ব্ৰিটিছ সংসদে ১৯৪৭ চনত ভাৰতীয় স্বাধীনতা আইন গৃহীত কৰিছিল।")
+  "ব্ৰিটিছ সংসদে 1947 চনত ভাৰতীয় স্বাধীনতা আইন গৃহীত কৰিছিল।")
 
 q("Which Assamese leader is credited with securing Assam's place in India during partition?",
   "বিভাজনৰ সময়ত ভাৰতত অসমৰ স্থান নিশ্চিত কৰাৰ কৃতিত্ব কোন অসমীয়া নেতাক দিয়া হয়?",
@@ -1123,11 +1123,11 @@ q("Which Assamese leader is credited with securing Assam's place in India during
   "বিভাজনৰ সময়ত ভাৰতত অসমৰ স্থান নিশ্চিত কৰাৰ কৃতিত্ব গোপীনাথ বৰদলৈক দিয়া হয়।")
 
 q("The 'Cabinet Mission' that visited India in 1946 had how many members?",
-  "১৯৪৬ চনত ভাৰত ভ্ৰমণ কৰা 'কেবিনেট মিছন'ত কিমানজন সদস্য আছিল?",
+  "1946 চনত ভাৰত ভ্ৰমণ কৰা 'কেবিনেট মিছন'ত কিমানজন সদস্য আছিল?",
   [o("Two", "দুজন"), o("Three", "তিনিজন"),
    o("Four", "চাৰিজন"), o("Five", "পাঁচজন")], 1,
   "The Cabinet Mission of 1946 had three members: Pethick-Lawrence, Stafford Cripps and A. V. Alexander.",
-  "১৯৪৬ চনৰ কেবিনেট মিছনত তিনিজন সদস্য আছিল: পেথিক-লৰেন্স, ষ্টাফৰ্ড ক্ৰিপছ আৰু এ. ভি. আলেকজেণ্ডাৰ।")
+  "1946 চনৰ কেবিনেট মিছনত তিনিজন সদস্য আছিল: পেথিক-লৰেন্স, ষ্টাফৰ্ড ক্ৰিপছ আৰু এ. ভি. আলেকজেণ্ডাৰ।")
 
 q("Which Assamese leader opposed the grouping of Assam with Bengal under the Cabinet Mission plan?",
   "কেবিনেট মিছন পৰিকল্পনাৰ অধীনত অসমক বঙ্গৰ সৈতে গ্ৰুপ কৰাৰ বিৰোধিতা কোন অসমীয়া নেতাই কৰিছিল?",
@@ -1162,14 +1162,14 @@ q("The Quit India Movement in Assam saw the formation of which volunteer corps?"
   [o("The Mrityu Bahini", "মৃত্যু বাহিনী"), o("The Seva Dal", "সেৱা দল"),
    o("The Rashtriya Swayamsevak Sangh", "ৰাষ্ট্ৰীয় স্বয়ংসেৱক সংঘ"), o("The Forward Bloc volunteers", "ফৰৱাৰ্ড ব্লক স্বেচ্ছাসেৱক")], 0,
   "The Mrityu Bahini (Death Squad) was formed in Assam during the Quit India Movement of 1942.",
-  "১৯৪২ চনৰ ভাৰত ত্যাগ আন্দোলনৰ সময়ত অসমত মৃত্যু বাহিনী গঠন হৈছিল।")
+  "1942 চনৰ ভাৰত ত্যাগ আন্দোলনৰ সময়ত অসমত মৃত্যু বাহিনী গঠন হৈছিল।")
 
 q("The Indian National Congress session at Guwahati in 1926 was presided over by which leader?",
-  "১৯২৬ চনত গুৱাহাটীত অনুষ্ঠিত ভাৰতীয় জাতীয় কংগ্ৰেছ অধিৱেশনৰ সভাপতি কোন নেতা আছিল?",
+  "1926 চনত গুৱাহাটীত অনুষ্ঠিত ভাৰতীয় জাতীয় কংগ্ৰেছ অধিৱেশনৰ সভাপতি কোন নেতা আছিল?",
   [o("Srinivas Iyengar", "শ্ৰীনিবাস আয়েঙ্গাৰ"), o("Mahatma Gandhi", "মহাত্মা গান্ধী"),
    o("Jawaharlal Nehru", "জৱাহৰলাল নেহৰু"), o("Subhas Chandra Bose", "সুভাষ চন্দ্ৰ বসু")], 0,
   "The 1926 Guwahati session of the Indian National Congress was presided over by Srinivas Iyengar.",
-  "১৯২৬ চনত গুৱাহাটীত অনুষ্ঠিত ভাৰতীয় জাতীয় কংগ্ৰেছ অধিৱেশনৰ সভাপতি আছিল শ্ৰীনিবাস আয়েঙ্গাৰ।")
+  "1926 চনত গুৱাহাটীত অনুষ্ঠিত ভাৰতীয় জাতীয় কংগ্ৰেছ অধিৱেশনৰ সভাপতি আছিল শ্ৰীনিবাস আয়েঙ্গাৰ।")
 
 q("Which Assamese leader worked to spread khadi and village industries as part of the freedom movement?",
   "স্বাধীনতা আন্দোলনৰ অংশ হিচাপে খাদী আৰু গ্ৰাম্য উদ্যোগ বিস্তাৰত কোন অসমীয়া নেতাই কাম কৰিছিল?",
@@ -1180,10 +1180,10 @@ q("Which Assamese leader worked to spread khadi and village industries as part o
 
 q("Which year marked the end of British rule in India?",
   "কোন বছৰে ভাৰতত ব্ৰিটিছ শাসনৰ অন্ত পেলাইছিল?",
-  [o("1942", "১৯৪২"), o("1945", "১৯৪৫"),
-   o("1947", "১৯৪৭"), o("1950", "১৯৫০")], 2,
+  [o("1942", "1942"), o("1945", "1945"),
+   o("1947", "1947"), o("1950", "1950")], 2,
   "British rule in India ended in 1947.",
-  "১৯৪৭ চনত ভাৰতত ব্ৰিটিছ শাসনৰ অন্ত পৰিছিল।")
+  "1947 চনত ভাৰতত ব্ৰিটিছ শাসনৰ অন্ত পৰিছিল।")
 
 q("The contribution of Assam's freedom fighters is best remembered through which annual observance?",
   "অসমৰ স্বাধীনতা সংগ্ৰামীসকলৰ অৱদান কোন বাৰ্ষিক অনুষ্ঠানৰ জৰিয়তে সৰ্বাধিক স্মৰণ কৰা হয়?",
@@ -1205,11 +1205,11 @@ DATA = {
     "id": "assam-freedom-fighters",
     "title": {
         "en": "Assam Freedom Fighters: 150 Most Important Questions",
-        "as": "অসমৰ স্বাধীনতা সংগ্ৰামী: ১৫০ টা অতি গুৰুত্বপূৰ্ণ প্ৰশ্ন",
+        "as": "অসমৰ স্বাধীনতা সংগ্ৰামী: 150 টা অতি গুৰুত্বপূৰ্ণ প্ৰশ্ন",
     },
     "description": {
         "en": "150 most important questions and answers on the Assam freedom movement and its freedom fighters, for ADRE, APSC, Assam Police and other competitive exams.",
-        "as": "অসমৰ স্বাধীনতা আন্দোলন আৰু স্বাধীনতা সংগ্ৰামীসকলৰ ওপৰত ১৫০ টা অতি গুৰুত্বপূৰ্ণ প্ৰশ্ন আৰু উত্তৰ — ADRE, APSC, অসম আৰক্ষী আৰু অন্য প্ৰতিযোগিতামূলক পৰীক্ষাৰ বাবে।",
+        "as": "অসমৰ স্বাধীনতা আন্দোলন আৰু স্বাধীনতা সংগ্ৰামীসকলৰ ওপৰত 150 টা অতি গুৰুত্বপূৰ্ণ প্ৰশ্ন আৰু উত্তৰ — ADRE, APSC, অসম আৰক্ষী আৰু অন্য প্ৰতিযোগিতামূলক পৰীক্ষাৰ বাবে।",
     },
     "tags": [
         "assam", "freedom-fighters", "freedom-struggle", "1857", "quit-india",

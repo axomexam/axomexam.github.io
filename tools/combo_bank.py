@@ -9,9 +9,9 @@ independent verifier can recompute every key without trusting the writer.
 Usage from a generator:
     from combo_bank import add, write_bank
     rows = []
-    add(rows, "Find the LCM of 12 and 18.", "১২ আৰু ১৮ ৰ ল.সা.গু. নিৰ্ণয় কৰা।",
+    add(rows, "Find the LCM of 12 and 18.", "12 আৰু 18 ৰ ল.সা.গু. নিৰ্ণয় কৰা।",
         "36", ["24", "32", "72"],
-        "LCM(12, 18) = 36.", "ল.সা.গু.(১২, ১৮) = ৩৬।",
+        "LCM(12, 18) = 36.", "ল.সা.গু.(12, 18) = 36।",
         ("lcm", [12, 18]))
     write_bank("hcf-lcm", rows)
 """
@@ -25,7 +25,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data", "exams", "assam-police-combo", "elementary-mathematics")
 VERIFY = os.path.join(ROOT, "tools", "verification")
 
-AS_DIGITS = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
+AS_DIGITS = str.maketrans("0123456789", "0123456789")
 
 # A fixed, balanced key order: each slot takes 1/4 of a full cycle, and no
 # window of four repeats a slot, so a topic can never skew to one letter.

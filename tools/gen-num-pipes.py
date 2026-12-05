@@ -34,7 +34,7 @@ for x, y in [(12, 6), (10, 15), (20, 30), (8, 24), (18, 9), (16, 48), (25, 100),
         f"পাইপ A এ এটা টেংক {as_num(x)} ঘণ্টাত আৰু পাইপ B এ {as_num(y)} ঘণ্টাত ভৰ্তি কৰে। দুয়োটা একেলগে খুলিলে কিমান ঘণ্টাত ভৰ্তি হ'ব?",
         fr(v), [fr(F(x + y, 2)), fr(F(x * y, abs(x - y))), fr(v * 2), fr(v / 2)],
         f"A fills 1/{x} of the tank per hour and B fills 1/{y}. Together they fill 1/{x} + 1/{y} = {(x+y)}/{x*y} per hour, so the tank fills in {x*y}/{x+y} = {fr(v)} hours.",
-        f"A এ ঘণ্টাত ১/{as_num(x)} আৰু B এ ১/{as_num(y)} ভৰ্তি কৰে। একেলগে {as_num(fr(v))} ঘণ্টাত ভৰ্তি হ'ব।")
+        f"A এ ঘণ্টাত 1/{as_num(x)} আৰু B এ 1/{as_num(y)} ভৰ্তি কৰে। একেলগে {as_num(fr(v))} ঘণ্টাত ভৰ্তি হ'ব।")
 
 for x, y in [(6, 10), (8, 12), (10, 15), (12, 20), (9, 12), (15, 20)]:
     v = drain(x, y)
@@ -42,7 +42,7 @@ for x, y in [(6, 10), (8, 12), (10, 15), (12, 20), (9, 12), (15, 20)]:
         f"পাইপ A এ টেংক {as_num(x)} ঘণ্টাত ভৰ্তি কৰে আৰু পাইপ B এ {as_num(y)} ঘণ্টাত খালী কৰে। দুয়োটা একেলগে খুলিলে কিমান ঘণ্টাত ভৰ্তি হ'ব?",
         fr(v), [fr(F(x * y, x + y)), fr(y - x), fr(v * 2), fr(v / 2)],
         f"Net filling per hour is 1/{x} - 1/{y} = {(y-x)}/{x*y}, so the tank fills in {x*y}/{y-x} = {fr(v)} hours.",
-        f"ঘণ্টাত মুঠ ভৰ্তি = ১/{as_num(x)} - ১/{as_num(y)} = {as_num(y-x)}/{as_num(x*y)}, সেয়ে {as_num(fr(v))} ঘণ্টা লাগে।")
+        f"ঘণ্টাত মুঠ ভৰ্তি = 1/{as_num(x)} - 1/{as_num(y)} = {as_num(y-x)}/{as_num(x*y)}, সেয়ে {as_num(fr(v))} ঘণ্টা লাগে।")
 
 for T, x in [(6, 10), (8, 12), (10, 15), (12, 20), (9, 12), (15, 20)]:
     v = F(T * x, x - T)
@@ -50,7 +50,7 @@ for T, x in [(6, 10), (8, 12), (10, 15), (12, 20), (9, 12), (15, 20)]:
         f"দুটা পাইপ A আৰু B একেলগে {as_num(T)} ঘণ্টাত টেংক ভৰ্তি কৰে। A অকলে {as_num(x)} ঘণ্টাত ভৰ্তি কৰিলে B অকলে কিমান ঘণ্টাত কৰিব?",
         fr(v), [fr(F(T * x, x + T)), fr(x - T), fr(v * 2), fr(v / 2)],
         f"A fills 1/{x} per hour and together they fill 1/{T}. Hence B fills 1/{T} - 1/{x} = {(x-T)}/{T*x} per hour, so B alone takes {fr(v)} hours.",
-        f"A ৰ হাৰ ১/{as_num(x)}, একেলগে ১/{as_num(T)}। B ৰ হাৰ {as_num(x-T)}/{as_num(T*x)}, সেয়ে B অকলে {as_num(fr(v))} ঘণ্টা লয়।")
+        f"A ৰ হাৰ 1/{as_num(x)}, একেলগে 1/{as_num(T)}। B ৰ হাৰ {as_num(x-T)}/{as_num(T*x)}, সেয়ে B অকলে {as_num(fr(v))} ঘণ্টা লয়।")
 
 for x, y in [(10, 15), (12, 18), (8, 12), (20, 30), (6, 9)]:
     v = drain(x, y)
@@ -95,7 +95,7 @@ for x, y in [(10, 15), (12, 18), (8, 12), (6, 9)]:
         f"পাইপ A আৰু B এ ক্ৰমে {as_num(x)} আৰু {as_num(y)} ঘণ্টাত টেংক ভৰ্তি কৰে। A ৰ পৰা আৰম্ভ কৰি পাল পাতি এঘণ্টাকৈ খোলা হয়। কিমান ঘণ্টাত ভৰ্তি হ'ব?",
         h, [h + 1, h - 1, x + y, 2 * h],
         f"In every two hours the pipes fill 1/{x} + 1/{y} = {fr(F(1,x)+F(1,y))} of the tank. The tank is full in {h} hours.",
-        f"প্ৰতি দুঘণ্টাত ১/{as_num(x)} + ১/{as_num(y)} = {fr(F(1,x)+F(1,y))} ভৰ্তি হয়। মুঠ {as_num(h)} ঘণ্টা লাগে।")
+        f"প্ৰতি দুঘণ্টাত 1/{as_num(x)} + 1/{as_num(y)} = {fr(F(1,x)+F(1,y))} ভৰ্তি হয়। মুঠ {as_num(h)} ঘণ্টা লাগে।")
 
 for T, x in [(6, 10), (8, 12), (10, 15), (12, 20)]:
     v = F(T * x, x - T)

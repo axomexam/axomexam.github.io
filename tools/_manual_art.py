@@ -24,14 +24,14 @@ add("folk-dances",
     ["Rudra Singha", "Siva Singha", "Pratap Singha", "Gadadhar Singha"],
     ["ৰুদ্ৰ সিংহ", "শিৱ সিংহ", "প্ৰতাপ সিংহ", "গদাধৰ সিংহ"], 0,
     "Ahom king Rudra Singha invited Bihu dancers to the Rang Ghar fields around 1694.",
-    "আহোম ৰজা ৰুদ্ৰ সিংহই প্ৰায় ১৬৯৪ চনত ৰংঘৰৰ পথাৰলৈ বিহু নৃত্যশিল্পীক আমন্ত্ৰণ কৰিছিল।", F)
+    "আহোম ৰজা ৰুদ্ৰ সিংহই প্ৰায় 1694 চনত ৰংঘৰৰ পথাৰলৈ বিহু নৃত্যশিল্পীক আমন্ত্ৰণ কৰিছিল।", F)
 add("folk-dances",
     "Around which year did Ahom king Rudra Singha invite Bihu dancers to Rang Ghar?",
     "আহোম ৰজা ৰুদ্ৰ সিংহই প্ৰায় কোন বছৰত ৰংঘৰলৈ বিহু নৃত্যশিল্পীক আমন্ত্ৰণ কৰিছিল?",
     ["1694", "1594", "1794", "1494"],
-    ["১৬৯৪", "১৫৯৪", "১৭৯৪", "১৪৯৪"], 0,
+    ["1694", "1594", "1794", "1494"], 0,
     "The first official record of the Bihu dance dates to about 1694.",
-    "বিহু নৃত্যৰ প্ৰথম চৰকাৰী উল্লেখ প্ৰায় ১৬৯৪ চনৰ।", F)
+    "বিহু নৃত্যৰ প্ৰথম চৰকাৰী উল্লেখ প্ৰায় 1694 চনৰ।", F)
 add("folk-dances",
     "Rudra Singha invited Bihu dancers to perform at which place?",
     "ৰুদ্ৰ সিংহই কোন স্থানত বিহু নৃত্য পৰিবেশনৰ বাবে নৃত্যশিল্পীক আমন্ত্ৰণ কৰিছিল?",
@@ -240,9 +240,9 @@ add("sankardeva-madhabdeva",
     "In which year did Srimanta Sankardeva die?",
     "শ্ৰীমন্ত শংকৰদেৱ কোন বছৰত মৃত্যুবৰণ কৰিছিল?",
     ["1568", "1449", "1489", "1596"],
-    ["১৫৬৮", "১৪৪৯", "১৪৮৯", "১৫৯৬"], 0,
+    ["1568", "1449", "1489", "1596"], 0,
     "Sankardeva died in 1568.",
-    "শংকৰদেৱ ১৫৬৮ চনত মৃত্যুবৰণ কৰিছিল।", S)
+    "শংকৰদেৱ 1568 চনত মৃত্যুবৰণ কৰিছিল।", S)
 add("sankardeva-madhabdeva",
     "Madhavdeva was born at which place?",
     "মাধৱদেৱ কোন স্থানত জন্মগ্ৰহণ কৰিছিল?",
@@ -254,16 +254,16 @@ add("sankardeva-madhabdeva",
     "In which year was Madhavdeva born?",
     "মাধৱদেৱ কোন বছৰত জন্মগ্ৰহণ কৰিছিল?",
     ["1489", "1449", "1568", "1596"],
-    ["১৪৮৯", "১৪৪৯", "১৫৬৮", "১৫৯৬"], 0,
+    ["1489", "1449", "1568", "1596"], 0,
     "Madhavdeva was born in 1489.",
-    "মাধৱদেৱ ১৪৮৯ চনত জন্মগ্ৰহণ কৰিছিল।", M)
+    "মাধৱদেৱ 1489 চনত জন্মগ্ৰহণ কৰিছিল।", M)
 add("sankardeva-madhabdeva",
     "In which year did Madhavdeva die?",
     "মাধৱদেৱ কোন বছৰত মৃত্যুবৰণ কৰিছিল?",
     ["1596", "1489", "1568", "1449"],
-    ["১৫৯৬", "১৪৮৯", "১৫৬৮", "১৪৪৯"], 0,
+    ["1596", "1489", "1568", "1449"], 0,
     "Madhavdeva died in 1596.",
-    "মাধৱদেৱ ১৫৯৬ চনত মৃত্যুবৰণ কৰিছিল।", M)
+    "মাধৱদেৱ 1596 চনত মৃত্যুবৰণ কৰিছিল।", M)
 add("sankardeva-madhabdeva",
     "Which of the following is a work of Madhavdeva?",
     "তলৰ কোনটো মাধৱদেৱৰ ৰচনা?",
@@ -346,9 +346,9 @@ add("satriya-culture",
     "In which year was Sattriya recognised as a classical dance of India?",
     "সত্ৰীয়াক ভাৰতৰ শাস্ত্ৰীয় নৃত্য হিচাপে কোন বছৰত স্বীকৃতি দিয়া হৈছিল?",
     ["2000", "1990", "2010", "1980"],
-    ["২০০০", "১৯৯০", "২০১০", "১৯৮০"], 0,
+    ["2000", "1990", "2010", "1980"], 0,
     "Sattriya was recognised as a classical dance in 2000.",
-    "সত্ৰীয়াক ২০০০ চনত শাস্ত্ৰীয় নৃত্য হিচাপে স্বীকৃতি দিয়া হৈছিল।", "https://en.wikipedia.org/wiki/Sattriya")
+    "সত্ৰীয়াক 2000 চনত শাস্ত্ৰীয় নৃত্য হিচাপে স্বীকৃতি দিয়া হৈছিল।", "https://en.wikipedia.org/wiki/Sattriya")
 add("satriya-culture",
     "Sattriya is counted among how many classical dance forms of India?",
     "সত্ৰীয়া ভাৰতৰ কিমানটা শাস্ত্ৰীয় নৃত্যৰ ভিতৰত গণনা কৰা হয়?",
@@ -624,16 +624,16 @@ add("sankardeva-madhabdeva",
     "In which year did Madhavdeva convert to Ekasarana Dharma?",
     "মাধৱদেৱ কোন বছৰত একশৰণ ধৰ্ম গ্ৰহণ কৰিছিল?",
     ["1532", "1489", "1568", "1596"],
-    ["১৫৩২", "১৪৮৯", "১৫৬৮", "১৫৯৬"], 0,
+    ["1532", "1489", "1568", "1596"], 0,
     "Madhavdeva accepted Sankardeva as his guru and converted to Ekasarana Dharma in 1532.",
-    "মাধৱদেৱে ১৫৩২ চনত শংকৰদেৱক গুৰু হিচাপে গ্ৰহণ কৰি একশৰণ ধৰ্ম গ্ৰহণ কৰিছিল।", M)
+    "মাধৱদেৱে 1532 চনত শংকৰদেৱক গুৰু হিচাপে গ্ৰহণ কৰি একশৰণ ধৰ্ম গ্ৰহণ কৰিছিল।", M)
 add("sankardeva-madhabdeva",
     "Madhavdeva died at which place?",
     "মাধৱদেৱ কোন স্থানত মৃত্যুবৰণ কৰিছিল?",
     ["Madhupur Satra, Koch Bihar", "Bordowa, Nagaon", "Bheladonga, Koch Bihar", "Letekupukhuri, Lakhimpur"],
     ["মধুপুৰ সত্ৰ, কোচ বিহাৰ", "বৰদোৱা, নগাঁও", "ভেলাদঙ্গা, কোচ বিহাৰ", "লেটেকুপুখুৰী, লখিমপুৰ"], 0,
     "Madhavdeva died in 1596 at Madhupur Satra in Koch Bihar.",
-    "মাধৱদেৱ ১৫৯৬ চনত কোচ বিহাৰৰ মধুপুৰ সত্ৰত মৃত্যুবৰণ কৰিছিল।", M)
+    "মাধৱদেৱ 1596 চনত কোচ বিহাৰৰ মধুপুৰ সত্ৰত মৃত্যুবৰণ কৰিছিল।", M)
 add("sankardeva-madhabdeva",
     "What is Madhavdeva's first literary work?",
     "মাধৱদেৱৰ প্ৰথম সাহিত্যিক ৰচনা কোনটো?",
@@ -652,9 +652,9 @@ add("sankardeva-madhabdeva",
     "How many Borgeets are attributed to Madhavdeva?",
     "মাধৱদেৱক কিমানটা বৰগীতৰ ৰচয়িতা বুলি কোৱা হয়?",
     ["191", "100", "50", "250"],
-    ["১৯১", "১০০", "৫০", "২৫০"], 0,
+    ["191", "100", "50", "250"], 0,
     "Madhavdeva is credited with 191 Borgeets.",
-    "মাধৱদেৱক ১৯১টা বৰগীত ৰচনা কৰা বুলি কোৱা হয়।", M)
+    "মাধৱদেৱক 191টা বৰগীত ৰচনা কৰা বুলি কোৱা হয়।", M)
 add("sankardeva-madhabdeva",
     "How many Jhumura plays did Madhavdeva write?",
     "মাধৱদেৱে কিমানটা ঝুমুৰা নাটক ৰচনা কৰিছিল?",
@@ -704,23 +704,23 @@ add("sankardeva-madhabdeva",
     "Sankardeva originally composed about how many Borgeets?",
     "শংকৰদেৱে মূলতঃ কিমানটা বৰগীত ৰচনা কৰিছিল?",
     ["About 240", "About 34", "About 100", "About 500"],
-    ["প্ৰায় ২৪০", "প্ৰায় ৩৪", "প্ৰায় ১০০", "প্ৰায় ৫০০"], 0,
+    ["প্ৰায় 240", "প্ৰায় 34", "প্ৰায় 100", "প্ৰায় 500"], 0,
     "Sankardeva composed about 240 Borgeets, but a fire destroyed most of them.",
-    "শংকৰদেৱে প্ৰায় ২৪০টা বৰগীত ৰচনা কৰিছিল, কিন্তু জুইত সিহঁতৰ বেছিভাগ নষ্ট হৈছিল।", "https://en.wikipedia.org/wiki/Borgeet")
+    "শংকৰদেৱে প্ৰায় 240টা বৰগীত ৰচনা কৰিছিল, কিন্তু জুইত সিহঁতৰ বেছিভাগ নষ্ট হৈছিল।", "https://en.wikipedia.org/wiki/Borgeet")
 add("sankardeva-madhabdeva",
     "How many of Sankardeva's Borgeets survived after the fire?",
     "জুইৰ পিছত শংকৰদেৱৰ কিমানটা বৰগীত ৰক্ষা পৰিছিল?",
     ["About 34", "About 240", "About 100", "About 200"],
-    ["প্ৰায় ৩৪", "প্ৰায় ২৪০", "প্ৰায় ১০০", "প্ৰায় ২০০"], 0,
+    ["প্ৰায় 34", "প্ৰায় 240", "প্ৰায় 100", "প্ৰায় 200"], 0,
     "Only about 34 of Sankardeva's Borgeets could be retrieved after the fire.",
-    "জুইৰ পিছত শংকৰদেৱৰ মাত্ৰ প্ৰায় ৩৪টা বৰগীত উদ্ধাৰ কৰিব পৰা গৈছিল।", "https://en.wikipedia.org/wiki/Borgeet")
+    "জুইৰ পিছত শংকৰদেৱৰ মাত্ৰ প্ৰায় 34টা বৰগীত উদ্ধাৰ কৰিব পৰা গৈছিল।", "https://en.wikipedia.org/wiki/Borgeet")
 add("sankardeva-madhabdeva",
     "Sankardeva composed his first Borgeet during a pilgrimage to which place?",
     "শংকৰদেৱে কোন স্থানলৈ তীৰ্থযাত্ৰাৰ সময়ত তেওঁৰ প্ৰথম বৰগীত ৰচনা কৰিছিল?",
     ["Badrikashram", "Puri", "Vrindavan", "Dwarka"],
     ["বদৰিকাশ্ৰম", "পুৰী", "বৃন্দাবন", "দ্বাৰকা"], 0,
     "The first Borgeet was composed by Sankardeva at Badrikashram in 1488.",
-    "প্ৰথম বৰগীত শংকৰদেৱে ১৪৮৮ চনত বদৰিকাশ্ৰমত ৰচনা কৰিছিল।", "https://en.wikipedia.org/wiki/Borgeet")
+    "প্ৰথম বৰগীত শংকৰদেৱে 1488 চনত বদৰিকাশ্ৰমত ৰচনা কৰিছিল।", "https://en.wikipedia.org/wiki/Borgeet")
 
 
 Path("tools/art-culture-manual.json").write_text(

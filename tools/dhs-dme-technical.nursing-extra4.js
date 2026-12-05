@@ -119,13 +119,13 @@ add("nursing-569",
 
 add("nursing-570",
   "A patient's apical pulse is counted at 128 beats per minute. The nurse documents this rate as",
-  "ৰোগীৰ হৃদয়ৰ শিখৰ নাড়ী প্ৰতি মিনিটত ১২৮ বাৰ জোখা হ'ল। নাৰ্ছে এই হাৰ লিখে",
-  [["100 per minute in an adult", "প্ৰাপ্তবয়স্কত প্ৰতি মিনিটত ১০০"],
-   ["60 per minute in an adult", "প্ৰাপ্তবয়স্কত প্ৰতি মিনিটত ৬০"],
-   ["120 per minute in a child", "শিশুত প্ৰতি মিনিটত ১২০"],
-   ["40 per minute in an adult", "প্ৰাপ্তবয়স্কত প্ৰতি মিনিটত ৪০"]], 0,
+  "ৰোগীৰ হৃদয়ৰ শিখৰ নাড়ী প্ৰতি মিনিটত 128 বাৰ জোখা হ'ল। নাৰ্ছে এই হাৰ লিখে",
+  [["100 per minute in an adult", "প্ৰাপ্তবয়স্কত প্ৰতি মিনিটত 100"],
+   ["60 per minute in an adult", "প্ৰাপ্তবয়স্কত প্ৰতি মিনিটত 60"],
+   ["120 per minute in a child", "শিশুত প্ৰতি মিনিটত 120"],
+   ["40 per minute in an adult", "প্ৰাপ্তবয়স্কত প্ৰতি মিনিটত 40"]], 0,
   "In an adult a resting rate above a hundred is tachycardia, while below sixty is bradycardia. A child normally runs faster, so 120 is not tachycardia at that age.",
-  "প্ৰাপ্তবয়স্কত বিশ্ৰামৰ হাৰ এশৰ ওপৰত টেকিকাৰ্ডিয়া, আৰু ষাঠিৰ তলত ব্ৰেডিকাৰ্ডিয়া। শিশুৰ হাৰ স্বাভাৱিকভাৱে বেছি, সেয়ে সেই বয়সত ১২০ টেকিকাৰ্ডিয়া নহয়।");
+  "প্ৰাপ্তবয়স্কত বিশ্ৰামৰ হাৰ এশৰ ওপৰত টেকিকাৰ্ডিয়া, আৰু ষাঠিৰ তলত ব্ৰেডিকাৰ্ডিয়া। শিশুৰ হাৰ স্বাভাৱিকভাৱে বেছি, সেয়ে সেই বয়সত 120 টেকিকাৰ্ডিয়া নহয়।");
 
 add("nursing-571",
   "The prefix 'hypo-' in hypothyroidism indicates that the thyroid is",
@@ -302,13 +302,13 @@ add("nursing-587",
 
 add("nursing-588",
   "The main aim of the National Health Policy 2017 target for health spending is to raise public health expenditure to",
-  "ৰাষ্ট্ৰীয় স্বাস্থ্য নীতি ২০১৭ৰ স্বাস্থ্য ব্যয়ৰ লক্ষ্য — ৰাজহুৱা স্বাস্থ্য ব্যয় তোলা",
-  [["2.5 per cent of GDP", "জিডিপিৰ ২.৫ শতাংশ"],
-   ["0.5 per cent of GDP", "জিডিপিৰ ০.৫ শতাংশ"],
-   ["10 per cent of GDP", "জিডিপিৰ ১০ শতাংশ"],
-   ["25 per cent of GDP", "জিডিপিৰ ২৫ শতাংশ"]], 0,
+  "ৰাষ্ট্ৰীয় স্বাস্থ্য নীতি 2017ৰ স্বাস্থ্য ব্যয়ৰ লক্ষ্য — ৰাজহুৱা স্বাস্থ্য ব্যয় তোলা",
+  [["2.5 per cent of GDP", "জিডিপিৰ 2.5 শতাংশ"],
+   ["0.5 per cent of GDP", "জিডিপিৰ 0.5 শতাংশ"],
+   ["10 per cent of GDP", "জিডিপিৰ 10 শতাংশ"],
+   ["25 per cent of GDP", "জিডিপিৰ 25 শতাংশ"]], 0,
   "The policy set a target of raising government health expenditure to 2.5 per cent of GDP by 2025, from about 1.15 per cent. Half a per cent is below the starting point and ten or twenty five per cent are far beyond it.",
-  "নীতিয়ে ২০২৫ চনলৈ চৰকাৰী স্বাস্থ্য ব্যয় প্ৰায় ১.১৫ শতাংশৰপৰা জিডিপিৰ ২.৫ শতাংশলৈ তোলাৰ লক্ষ্য ৰাখিছিল। আধা শতাংশ আৰম্ভণিৰ তলত আৰু দহ বা পঁচিশ শতাংশ বহু ওপৰত।");
+  "নীতিয়ে 2025 চনলৈ চৰকাৰী স্বাস্থ্য ব্যয় প্ৰায় 1.15 শতাংশৰপৰা জিডিপিৰ 2.5 শতাংশলৈ তোলাৰ লক্ষ্য ৰাখিছিল। আধা শতাংশ আৰম্ভণিৰ তলত আৰু দহ বা পঁচিশ শতাংশ বহু ওপৰত।");
 
 add("nursing-589",
   "The Rogi Kalyan Samiti of a government hospital functions mainly to",
@@ -322,13 +322,13 @@ add("nursing-589",
 
 add("nursing-590",
   "The National Ambulance Service number 108 in Assam provides",
-  "অসমত ৰাষ্ট্ৰীয় এম্বুলেন্স সেৱা নম্বৰ ১০৮য়ে দিয়ে",
+  "অসমত ৰাষ্ট্ৰীয় এম্বুলেন্স সেৱা নম্বৰ 108য়ে দিয়ে",
   [["free emergency transport and pre-hospital care", "বিনামূলীয়া জৰুৰী পৰিবহন আৰু চিকিৎসালয়ৰ আগৰ যতন"],
    ["free medicines for chronic illness", "দীৰ্ঘকালীন ৰোগৰ বাবে বিনামূলীয়া ঔষধ"],
    ["antenatal check-ups at home", "ঘৰত প্ৰসৱপূৰ্ব পৰীক্ষা"],
    ["laboratory reports by post", "ডাকযোগে পৰীক্ষাগাৰৰ প্ৰতিবেদন"]], 0,
   "A toll free 108 call brings a staffed ambulance with basic life support, which shortens the time to definitive care. Medicines, antenatal checks and reports are delivered through other services.",
-  "মাচুলমুক্ত ১০৮ ফোনে মৌলিক জীৱন সহায়সহ কৰ্মচাৰীযুক্ত এম্বুলেন্স পঠিয়ায়, যিয়ে নিশ্চিত যতনৰ সময় কমায়। ঔষধ, প্ৰসৱপূৰ্ব পৰীক্ষা আৰু প্ৰতিবেদন অন্য সেৱাৰ জৰিয়তে দিয়া হয়।");
+  "মাচুলমুক্ত 108 ফোনে মৌলিক জীৱন সহায়সহ কৰ্মচাৰীযুক্ত এম্বুলেন্স পঠিয়ায়, যিয়ে নিশ্চিত যতনৰ সময় কমায়। ঔষধ, প্ৰসৱপূৰ্ব পৰীক্ষা আৰু প্ৰতিবেদন অন্য সেৱাৰ জৰিয়তে দিয়া হয়।");
 
 add("nursing-591",
   "An eighty year old man living alone in a village cannot travel to the PHC. The programme that funds home based geriatric care for him is the",

@@ -20,7 +20,7 @@ from hard_maths_surds import SURD_KINDS
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data/exams/assam-police-combo/elementary-mathematics"
 VERIFY = ROOT / "tools/verification"
-AS_DIGITS = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
+AS_DIGITS = str.maketrans("0123456789", "0123456789")
 
 SOURCES = {
     "hcf": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
@@ -381,7 +381,7 @@ def b_least_cube(a, b):
         ans=str(out),
         distr=int_opts(out, [out * 2, out // 2, out + 1, out - 1]),
         exp_en=f"LCM = {l}; raise each prime to the next multiple of 3 to get {out}.",
-        exp_as=f"ল.সা.গু. = {as_digits(l)}; প্ৰতিটো মৌলিক উৎপাদকৰ ঘাত ৩ ৰ পৰৱৰ্তী গুণিতকলৈ বৃদ্ধি কৰিলে {as_digits(out)} পোৱা যায়।",
+        exp_as=f"ল.সা.গু. = {as_digits(l)}; প্ৰতিটো মৌলিক উৎপাদকৰ ঘাত 3 ৰ পৰৱৰ্তী গুণিতকলৈ বৃদ্ধি কৰিলে {as_digits(out)} পোৱা যায়।",
     )
 
 
@@ -469,7 +469,7 @@ def b_bells(a, b, c):
     ans = clock_time(9, minutes)
     return dict(
         en=f"Three bells ring at intervals of {a}, {b} and {c} minutes. If they ring together at 9:00 a.m., at what time will they next ring together?",
-        as_=f"তিনিটা ঘণ্টাই {a}, {b} আৰু {c} মিনিটৰ বিৰতিৰে বাজে। যদি ৯:০০ বজাত একেলগে বাজে, তেন্তে পুনৰ কেতিয়া একেলগে বাজিব?",
+        as_=f"তিনিটা ঘণ্টাই {a}, {b} আৰু {c} মিনিটৰ বিৰতিৰে বাজে। যদি 9:00 বজাত একেলগে বাজে, তেন্তে পুনৰ কেতিয়া একেলগে বাজিব?",
         ans=ans,
         distr=time_opts(9, minutes, [minutes + 2, minutes + 5, minutes + 10, minutes * 2]),
         exp_en=f"They meet after LCM({a},{b},{c}) = {minutes} minutes, i.e. at {ans}.",

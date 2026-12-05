@@ -18,8 +18,8 @@ for leaf in LEAVES:
     c1 = r["rewrite"](en_page, r["en_block"](bank))
     c2 = r["rewrite"](as_page, r["as_block"](bank))
     label_en = "150 practice questions" if leaf == "spelling-correction" else "400+ practice questions"
-    label_as = "১৫০ টা অনুশীলন প্ৰশ্ন" if leaf == "spelling-correction" else "৪০০+ টা অনুশীলন প্ৰশ্ন"
-    short_as = "১৫০ টা প্ৰশ্ন" if leaf == "spelling-correction" else "৪০০+ টা প্ৰশ্ন"
+    label_as = "150 টা অনুশীলন প্ৰশ্ন" if leaf == "spelling-correction" else "400+ টা অনুশীলন প্ৰশ্ন"
+    short_as = "150 টা প্ৰশ্ন" if leaf == "spelling-correction" else "400+ টা প্ৰশ্ন"
     for path in (en_page, as_page):
         h = open(path, encoding="utf-8").read()
         h = h.replace("sample question with answer and explanation", label_en + " with answers and explanations")
@@ -28,9 +28,9 @@ for leaf in LEAVES:
         h = h.replace("প্ৰতিটো নমুনা প্ৰশ্ন", "প্ৰতিটো প্ৰশ্ন")
         for old in ("150 practice questions", "400+ practice questions"):
             h = h.replace(old, label_en)
-        for old in ("১৫০ টা অনুশীলন প্ৰশ্ন", "৪০০+ টা অনুশীলন প্ৰশ্ন"):
+        for old in ("150 টা অনুশীলন প্ৰশ্ন", "400+ টা অনুশীলন প্ৰশ্ন"):
             h = h.replace(old, label_as)
-        for old in ("১৫০ টা প্ৰশ্ন", "৪০০+ টা প্ৰশ্ন"):
+        for old in ("150 টা প্ৰশ্ন", "400+ টা প্ৰশ্ন"):
             h = h.replace(old, short_as)
         open(path, "w", encoding="utf-8").write(h)
     print(leaf, len(bank), "en", c1, "as", c2)

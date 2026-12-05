@@ -331,7 +331,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Hiuen Tsang visited Kamarupa around 640 CE during the reign of Kumar Bhaskaravarman and left a detailed account.",
-    "as": "হিউৱেন চাঙে ৬৪০ খ্ৰীষ্টাব্দৰ আশে-পাশে কুমাৰ ভাস্কৰবৰ্মনৰ ৰাজত্বকালত কামৰূপ ভ্ৰমণ কৰিছিল আৰু বিতং বিৱৰণ এৰি থৈ গৈছিল।"
+    "as": "হিউৱেন চাঙে 640 খ্ৰীষ্টাব্দৰ আশে-পাশে কুমাৰ ভাস্কৰবৰ্মনৰ ৰাজত্বকালত কামৰূপ ভ্ৰমণ কৰিছিল আৰু বিতং বিৱৰণ এৰি থৈ গৈছিল।"
    }
   },
   {
@@ -541,7 +541,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Kumar Bhaskaravarman was the reigning king when Hiuen Tsang visited Kamarupa around 640 CE.",
-    "as": "প্ৰায় ৬৪০ খ্ৰীষ্টাব্দত হিউৱেন চাঙে কামৰূপ ভ্ৰমণ কৰাৰ সময়ত কুমাৰ ভাস্কৰবৰ্মন ৰাজত্ব কৰিছিল।"
+    "as": "প্ৰায় 640 খ্ৰীষ্টাব্দত হিউৱেন চাঙে কামৰূপ ভ্ৰমণ কৰাৰ সময়ত কুমাৰ ভাস্কৰবৰ্মন ৰাজত্ব কৰিছিল।"
    }
   },
   {
@@ -853,19 +853,19 @@ module.exports = {
    "options": [
     {
      "en": "c. 350–650 CE",
-     "as": "প্ৰায় ৩৫০–৬৫০ খ্ৰীঃ"
+     "as": "প্ৰায় 350–650 খ্ৰীঃ"
     },
     {
      "en": "c. 900–1100 CE",
-     "as": "প্ৰায় ৯০০–১১০০ খ্ৰীঃ"
+     "as": "প্ৰায় 900–1100 খ্ৰীঃ"
     },
     {
      "en": "c. 650–900 CE",
-     "as": "প্ৰায় ৬৫০–৯০০ খ্ৰীঃ"
+     "as": "প্ৰায় 650–900 খ্ৰীঃ"
     },
     {
      "en": "c. 1100–1200 CE",
-     "as": "প্ৰায় ১১০০–১২০০ খ্ৰীঃ"
+     "as": "প্ৰায় 1100–1200 খ্ৰীঃ"
     }
    ],
    "correct": 2,
@@ -998,7 +998,7 @@ module.exports = {
    "id": "assam-history-ancient-034",
    "q": {
     "en": "Which Kamarupa Pala ruler is dated to c. 1075-1100 CE?",
-    "as": "কামৰূপ পাল বংশৰ কোন ৰজাক খ্ৰীষ্টীয় ১০৭৫-১১০০ চনৰ ভিতৰত স্থাপন কৰা হয়?"
+    "as": "কামৰূপ পাল বংশৰ কোন ৰজাক খ্ৰীষ্টীয় 1075-1100 চনৰ ভিতৰত স্থাপন কৰা হয়?"
    },
    "options": [
     {
@@ -1021,7 +1021,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The Kamarupa Pala line ends with Jaya Pala (c. 1075-1100 CE) in the inscriptional record.",
-    "as": "শিলালিপিৰ তথ্য অনুসৰি কামৰূপ পাল বংশৰ শেষ ৰজা জয়পাল (প্ৰায় ১০৭৫-১১০০ খ্ৰীষ্টাব্দ)।"
+    "as": "শিলালিপিৰ তথ্য অনুসৰি কামৰূপ পাল বংশৰ শেষ ৰজা জয়পাল (প্ৰায় 1075-1100 খ্ৰীষ্টাব্দ)।"
    }
   },
   {
@@ -1891,7 +1891,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Sthitavarman (566-590 CE) is credited with victories over Gauda and with performing two Ashwamedha sacrifices.",
-    "as": "স্থিতবৰ্মনে (৫৬৬-৫৯০ খ্ৰীষ্টাব্দ) গৌড়ৰ ওপৰত বিজয় আৰু দুটা অশ্বমেধ যজ্ঞ কৰাৰ কৃতিত্ব পোৱা যায়।"
+    "as": "স্থিতবৰ্মনে (566-590 খ্ৰীষ্টাব্দ) গৌড়ৰ ওপৰত বিজয় আৰু দুটা অশ্বমেধ যজ্ঞ কৰাৰ কৃতিত্ব পোৱা যায়।"
    }
   },
   {
@@ -1921,7 +1921,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Susthitavarman (c. 590-600 CE) was the son of Sthitavarman; his sons were Supratishthitavarman and Bhaskaravarman.",
-    "as": "সুস্থিতবৰ্মন (প্ৰায় ৫৯০-৬০০ খ্ৰীষ্টাব্দ) স্থিতবৰ্মনৰ পুত্ৰ আছিল; তেওঁৰ পুত্ৰ আছিল সুপ্ৰতিষ্ঠিতবৰ্মন আৰু ভাস্কৰবৰ্মন।"
+    "as": "সুস্থিতবৰ্মন (প্ৰায় 590-600 খ্ৰীষ্টাব্দ) স্থিতবৰ্মনৰ পুত্ৰ আছিল; তেওঁৰ পুত্ৰ আছিল সুপ্ৰতিষ্ঠিতবৰ্মন আৰু ভাস্কৰবৰ্মন।"
    }
   },
   {
@@ -2023,19 +2023,19 @@ module.exports = {
    "options": [
     {
      "en": "c. 250–450 CE",
-     "as": "প্ৰায় ২৫০–৪৫০ খ্ৰীঃ"
+     "as": "প্ৰায় 250–450 খ্ৰীঃ"
     },
     {
      "en": "c. 650–900 CE",
-     "as": "প্ৰায় ৬৫০–৯০০ খ্ৰীঃ"
+     "as": "প্ৰায় 650–900 খ্ৰীঃ"
     },
     {
      "en": "c. 350–650 CE",
-     "as": "প্ৰায় ৩৫০–৬৫০ খ্ৰীঃ"
+     "as": "প্ৰায় 350–650 খ্ৰীঃ"
     },
     {
      "en": "c. 900–1100 CE",
-     "as": "প্ৰায় ৯০০–১১০০ খ্ৰীঃ"
+     "as": "প্ৰায় 900–1100 খ্ৰীঃ"
     }
    ],
    "correct": 2,
@@ -3128,7 +3128,7 @@ module.exports = {
    "id": "assam-history-ancient-105",
    "q": {
     "en": "Which Varman king is credited with sending a mission to China in 648 CE?",
-    "as": "কোন বৰ্মন ৰজাই ৬৪৮ খ্ৰীষ্টাব্দত চীনলৈ এটা অভিযান পঠিওৱাৰ কৃতিত্ব পোৱা যায়?"
+    "as": "কোন বৰ্মন ৰজাই 648 খ্ৰীষ্টাব্দত চীনলৈ এটা অভিযান পঠিওৱাৰ কৃতিত্ব পোৱা যায়?"
    },
    "options": [
     {
@@ -3151,7 +3151,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Bhaskaravarman sent a mission to the Chinese court, recorded in the Chinese annals around 648 CE.",
-    "as": "ভাস্কৰবৰ্মনে চীনা ৰাজদৰবাৰলৈ এটা অভিযান পঠাইছিল, যি প্ৰায় ৬৪৮ খ্ৰীঃৰ চীনা ইতিহাসত লিপিবদ্ধ।"
+    "as": "ভাস্কৰবৰ্মনে চীনা ৰাজদৰবাৰলৈ এটা অভিযান পঠাইছিল, যি প্ৰায় 648 খ্ৰীঃৰ চীনা ইতিহাসত লিপিবদ্ধ।"
    }
   },
   {
@@ -4681,7 +4681,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Salastambha, governor of the Mech country, overthrew Bhaskaravarman's successor and founded the Mlechchha line around 655 CE.",
-    "as": "মেচ দেশৰ শাসনকৰ্তা শালস্তম্ভই ভাস্কৰবৰ্মনৰ উত্তৰাধিকাৰীক ক্ষমতাচ্যুত কৰি প্ৰায় ৬৫৫ খ্ৰীষ্টাব্দত ম্লেচ্ছ বংশৰ প্ৰতিষ্ঠা কৰিছিল।"
+    "as": "মেচ দেশৰ শাসনকৰ্তা শালস্তম্ভই ভাস্কৰবৰ্মনৰ উত্তৰাধিকাৰীক ক্ষমতাচ্যুত কৰি প্ৰায় 655 খ্ৰীষ্টাব্দত ম্লেচ্ছ বংশৰ প্ৰতিষ্ঠা কৰিছিল।"
    }
   },
   {
@@ -5378,7 +5378,7 @@ module.exports = {
    "id": "assam-history-ancient-180",
    "q": {
     "en": "Which Varman king ruled c. 600-650 CE and was a contemporary of Harshavardhana?",
-    "as": "কোন বৰ্মন ৰজাই প্ৰায় ৬০০-৬৫০ খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল আৰু হৰ্ষবৰ্ধনৰ সমকালীন আছিল?"
+    "as": "কোন বৰ্মন ৰজাই প্ৰায় 600-650 খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল আৰু হৰ্ষবৰ্ধনৰ সমকালীন আছিল?"
    },
    "options": [
     {
@@ -5401,7 +5401,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Bhaskaravarman ruled c. 600-650 CE; he was a contemporary and ally of Harshavardhana of Kannauj.",
-    "as": "ভাস্কৰবৰ্মনে প্ৰায় ৬০০-৬৫০ খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল; তেওঁ কণৌজৰ হৰ্ষবৰ্ধনৰ সমকালীন আৰু মিত্ৰ আছিল।"
+    "as": "ভাস্কৰবৰ্মনে প্ৰায় 600-650 খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল; তেওঁ কণৌজৰ হৰ্ষবৰ্ধনৰ সমকালীন আৰু মিত্ৰ আছিল।"
    }
   },
   {
@@ -6608,7 +6608,7 @@ module.exports = {
    "id": "assam-history-ancient-221",
    "q": {
     "en": "The present Kamakhya temple, rebuilt in 1565, is best known for which architectural feature?",
-    "as": "১৫৬৫ চনত পুনৰ্নিৰ্মিত বৰ্তমান কমাখ্যা মন্দিৰ কোন স্থাপত্য বৈশিষ্ট্যৰ বাবে বিখ্যাত?"
+    "as": "1565 চনত পুনৰ্নিৰ্মিত বৰ্তমান কমাখ্যা মন্দিৰ কোন স্থাপত্য বৈশিষ্ট্যৰ বাবে বিখ্যাত?"
    },
    "options": [
     {
@@ -6631,14 +6631,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "The Koch-era temple of 1565 is famous for its beehive-shaped dome over the garbhagriha.",
-    "as": "১৫৬৫ চনৰ কোচ-যুগৰ মন্দিৰ গৰ্ভগৃহৰ ওপৰত থকা মৌচাক-আকৃতিৰ গম্বুজৰ বাবে বিখ্যাত।"
+    "as": "1565 চনৰ কোচ-যুগৰ মন্দিৰ গৰ্ভগৃহৰ ওপৰত থকা মৌচাক-আকৃতিৰ গম্বুজৰ বাবে বিখ্যাত।"
    }
   },
   {
    "id": "assam-history-ancient-222",
    "q": {
     "en": "Which Koch king rebuilt the Kamakhya temple in its present form in 1565?",
-    "as": "কোন কোচ ৰজাই ১৫৬৫ চনত কমাখ্যা মন্দিৰ বৰ্তমান ৰূপত পুনৰ্নিৰ্মাণ কৰিছিল?"
+    "as": "কোন কোচ ৰজাই 1565 চনত কমাখ্যা মন্দিৰ বৰ্তমান ৰূপত পুনৰ্নিৰ্মাণ কৰিছিল?"
    },
    "options": [
     {
@@ -6661,7 +6661,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Naranarayan of the Koch kingdom rebuilt the Kamakhya temple in 1565 after its destruction.",
-    "as": "কোচ ৰাজ্যৰ নৰনাৰায়ণে ধ্বংসপ্ৰাপ্ত কমাখ্যা মন্দিৰ ১৫৬৫ চনত পুনৰ্নিৰ্মাণ কৰিছিল।"
+    "as": "কোচ ৰাজ্যৰ নৰনাৰায়ণে ধ্বংসপ্ৰাপ্ত কমাখ্যা মন্দিৰ 1565 চনত পুনৰ্নিৰ্মাণ কৰিছিল।"
    }
   },
   {
@@ -6848,7 +6848,7 @@ module.exports = {
    "id": "assam-history-ancient-229",
    "q": {
     "en": "Which Chinese pilgrim described the capital of Kamarupa as about 30 li in circuit?",
-    "as": "কোন চীনা পৰিব্ৰাজকে কামৰূপৰ ৰাজধানীৰ পৰিধি প্ৰায় ৩০ লি বুলি বৰ্ণনা কৰিছিল?"
+    "as": "কোন চীনা পৰিব্ৰাজকে কামৰূপৰ ৰাজধানীৰ পৰিধি প্ৰায় 30 লি বুলি বৰ্ণনা কৰিছিল?"
    },
    "options": [
     {
@@ -6871,14 +6871,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Hiuen Tsang described the capital of Kamarupa as being about 30 li in circuit.",
-    "as": "হিউৱেন চাঙে কামৰূপৰ ৰাজধানীৰ পৰিধি প্ৰায় ৩০ লি বুলি বৰ্ণনা কৰিছিল।"
+    "as": "হিউৱেন চাঙে কামৰূপৰ ৰাজধানীৰ পৰিধি প্ৰায় 30 লি বুলি বৰ্ণনা কৰিছিল।"
    }
   },
   {
    "id": "assam-history-ancient-230",
    "q": {
     "en": "Which Chinese pilgrim described the kingdom of Kamarupa as about 10,000 li in circuit?",
-    "as": "কোন চীনা পৰিব্ৰাজকে কামৰূপ ৰাজ্যৰ পৰিধি প্ৰায় ১০,০০০ লি বুলি বৰ্ণনা কৰিছিল?"
+    "as": "কোন চীনা পৰিব্ৰাজকে কামৰূপ ৰাজ্যৰ পৰিধি প্ৰায় 10,000 লি বুলি বৰ্ণনা কৰিছিল?"
    },
    "options": [
     {
@@ -6901,7 +6901,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Hiuen Tsang described Kamarupa as a kingdom about 10,000 li in circuit.",
-    "as": "হিউৱেন চাঙে কামৰূপক প্ৰায় ১০,০০০ লি পৰিধিৰ ৰাজ্য বুলি বৰ্ণনা কৰিছিল।"
+    "as": "হিউৱেন চাঙে কামৰূপক প্ৰায় 10,000 লি পৰিধিৰ ৰাজ্য বুলি বৰ্ণনা কৰিছিল।"
    }
   },
   {
@@ -8408,7 +8408,7 @@ module.exports = {
    "id": "assam-history-ancient-281",
    "q": {
     "en": "Which Mlechchha king ruled c. 832-855 CE?",
-    "as": "কোন ম্লেচ্ছ ৰজাই প্ৰায় ৮৩২-৮৫৫ খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল?"
+    "as": "কোন ম্লেচ্ছ ৰজাই প্ৰায় 832-855 খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল?"
    },
    "options": [
     {
@@ -8431,14 +8431,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Vanamalavarmadeva ruled c. 832-855 CE and issued the Tezpur copper-plate grant.",
-    "as": "বনমালৱৰ্মদেৱে প্ৰায় ৮৩২-৮৫৫ খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল আৰু তেওঁ তেজপুৰ তাম্ৰশাসন জাৰি কৰিছিল।"
+    "as": "বনমালৱৰ্মদেৱে প্ৰায় 832-855 খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল আৰু তেওঁ তেজপুৰ তাম্ৰশাসন জাৰি কৰিছিল।"
    }
   },
   {
    "id": "assam-history-ancient-282",
    "q": {
     "en": "Which Mlechchha king ruled c. 815-832 CE?",
-    "as": "কোন ম্লেচ্ছ ৰজাই প্ৰায় ৮১৫-৮৩২ খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল?"
+    "as": "কোন ম্লেচ্ছ ৰজাই প্ৰায় 815-832 খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল?"
    },
    "options": [
     {
@@ -8461,7 +8461,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Harjjaravarman ruled c. 815-832 CE in the Mlechchha line of Kamarupa.",
-    "as": "কামৰূপৰ ম্লেচ্ছ বংশত হৰ্জ্জৰবৰ্মনে প্ৰায় ৮১৫-৮৩২ খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল।"
+    "as": "কামৰূপৰ ম্লেচ্ছ বংশত হৰ্জ্জৰবৰ্মনে প্ৰায় 815-832 খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল।"
    }
   },
   {
@@ -8491,14 +8491,14 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Jayamala, who ruled c. 855-860 CE, is also called Virabahu in the records.",
-    "as": "প্ৰায় ৮৫৫-৮৬০ খ্ৰীষ্টাব্দত ৰাজত্ব কৰা জয়মালক শিলালিপিত বীৰবাহু বুলিও কোৱা হৈছে।"
+    "as": "প্ৰায় 855-860 খ্ৰীষ্টাব্দত ৰাজত্ব কৰা জয়মালক শিলালিপিত বীৰবাহু বুলিও কোৱা হৈছে।"
    }
   },
   {
    "id": "assam-history-ancient-284",
    "q": {
     "en": "Which Mlechchha king ruled c. 860-880 CE?",
-    "as": "কোন ম্লেচ্ছ ৰজাই প্ৰায় ৮৬০-৮৮০ খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল?"
+    "as": "কোন ম্লেচ্ছ ৰজাই প্ৰায় 860-880 খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল?"
    },
    "options": [
     {
@@ -8521,7 +8521,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Balavarman III ruled c. 860-880 CE in the Mlechchha dynasty.",
-    "as": "ম্লেচ্ছ বংশত বলৱৰ্মন তৃতীয়ই প্ৰায় ৮৬০-৮৮০ খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল।"
+    "as": "ম্লেচ্ছ বংশত বলৱৰ্মন তৃতীয়ই প্ৰায় 860-880 খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল।"
    }
   },
   {
@@ -8551,7 +8551,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Tyagasimha, who ruled c. 890-900 CE, is the last ruler named in the Mlechchha record.",
-    "as": "প্ৰায় ৮৯০-৯০০ খ্ৰীষ্টাব্দত ৰাজত্ব কৰা ত্যাগসিংহ ম্লেচ্ছ বংশৰ শিলালিপিত উল্লিখিত শেষ ৰজা।"
+    "as": "প্ৰায় 890-900 খ্ৰীষ্টাব্দত ৰাজত্ব কৰা ত্যাগসিংহ ম্লেচ্ছ বংশৰ শিলালিপিত উল্লিখিত শেষ ৰজা।"
    }
   },
   {
@@ -8588,7 +8588,7 @@ module.exports = {
    "id": "assam-history-ancient-287",
    "q": {
     "en": "Which Kamarupa Pala king ruled c. 900-920 CE?",
-    "as": "কোন কামৰূপ পাল ৰজাই প্ৰায় ৯০০-৯২০ খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল?"
+    "as": "কোন কামৰূপ পাল ৰজাই প্ৰায় 900-920 খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল?"
    },
    "options": [
     {
@@ -8611,14 +8611,14 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Brahmapala (c. 900-920 CE) founded the Kamarupa Pala line.",
-    "as": "ব্ৰহ্মপালে (প্ৰায় ৯০০-৯২০ খ্ৰীষ্টাব্দ) কামৰূপ পাল বংশৰ আৰম্ভণি কৰিছিল।"
+    "as": "ব্ৰহ্মপালে (প্ৰায় 900-920 খ্ৰীষ্টাব্দ) কামৰূপ পাল বংশৰ আৰম্ভণি কৰিছিল।"
    }
   },
   {
    "id": "assam-history-ancient-288",
    "q": {
     "en": "Which Kamarupa Pala king ruled c. 920-960 CE?",
-    "as": "কোন কামৰূপ পাল ৰজাই প্ৰায় ৯২০-৯৬০ খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল?"
+    "as": "কোন কামৰূপ পাল ৰজাই প্ৰায় 920-960 খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল?"
    },
    "options": [
     {
@@ -8641,14 +8641,14 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Ratnapala ruled c. 920-960 CE and issued the Bargaon grant.",
-    "as": "ৰত্নপালে প্ৰায় ৯২০-৯৬০ খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল আৰু বৰগাঁও শাসন জাৰি কৰিছিল।"
+    "as": "ৰত্নপালে প্ৰায় 920-960 খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল আৰু বৰগাঁও শাসন জাৰি কৰিছিল।"
    }
   },
   {
    "id": "assam-history-ancient-289",
    "q": {
     "en": "Which Kamarupa Pala king ruled c. 960-990 CE?",
-    "as": "কোন কামৰূপ পাল ৰজাই প্ৰায় ৯৬০-৯৯০ খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল?"
+    "as": "কোন কামৰূপ পাল ৰজাই প্ৰায় 960-990 খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল?"
    },
    "options": [
     {
@@ -8671,14 +8671,14 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Indrapala ruled c. 960-990 CE and issued the Guwakuchi grant.",
-    "as": "ইন্দ্ৰপালে প্ৰায় ৯৬০-৯৯০ খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল আৰু গুৱাকুছি শাসন জাৰি কৰিছিল।"
+    "as": "ইন্দ্ৰপালে প্ৰায় 960-990 খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল আৰু গুৱাকুছি শাসন জাৰি কৰিছিল।"
    }
   },
   {
    "id": "assam-history-ancient-290",
    "q": {
     "en": "Which Kamarupa Pala king ruled c. 990-1015 CE?",
-    "as": "কোন কামৰূপ পাল ৰজাই প্ৰায় ৯৯০-১০১৫ খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল?"
+    "as": "কোন কামৰূপ পাল ৰজাই প্ৰায় 990-1015 খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল?"
    },
    "options": [
     {
@@ -8701,14 +8701,14 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Gopala, also written Gopalavarman, ruled c. 990-1015 CE.",
-    "as": "গোপাল বা গোপালৱৰ্মনে প্ৰায় ৯৯০-১০১৫ খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল।"
+    "as": "গোপাল বা গোপালৱৰ্মনে প্ৰায় 990-1015 খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল।"
    }
   },
   {
    "id": "assam-history-ancient-291",
    "q": {
     "en": "Which Kamarupa Pala king ruled c. 1015-1035 CE?",
-    "as": "কোন কামৰূপ পাল ৰজাই প্ৰায় ১০১৫-১০৩৫ খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল?"
+    "as": "কোন কামৰূপ পাল ৰজাই প্ৰায় 1015-1035 খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল?"
    },
    "options": [
     {
@@ -8731,14 +8731,14 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Harshapala ruled c. 1015-1035 CE in the Kamarupa Pala line.",
-    "as": "কামৰূপ পাল বংশত হৰ্ষপালে প্ৰায় ১০১৫-১০৩৫ খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল।"
+    "as": "কামৰূপ পাল বংশত হৰ্ষপালে প্ৰায় 1015-1035 খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল।"
    }
   },
   {
    "id": "assam-history-ancient-292",
    "q": {
     "en": "Which Kamarupa Pala king ruled c. 1035-1060 CE?",
-    "as": "কোন কামৰূপ পাল ৰজাই প্ৰায় ১০৩৫-১০৬০ খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল?"
+    "as": "কোন কামৰূপ পাল ৰজাই প্ৰায় 1035-1060 খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল?"
    },
    "options": [
     {
@@ -8761,7 +8761,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Dharmapala ruled c. 1035-1060 CE; Kalachuri and Chola records refer to a Kamarupa ruler of this period.",
-    "as": "ধৰ্মপালে প্ৰায় ১০৩৫-১০৬০ খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল; এই সময়ৰ কামৰূপ ৰজাৰ উল্লেখ কলচুৰি আৰু চোল শিলালিপিত পোৱা যায়।"
+    "as": "ধৰ্মপালে প্ৰায় 1035-1060 খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল; এই সময়ৰ কামৰূপ ৰজাৰ উল্লেখ কলচুৰি আৰু চোল শিলালিপিত পোৱা যায়।"
    }
   },
   {
@@ -8911,14 +8911,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Nilambar was the last Khen ruler; his kingdom was annexed by Bengal in 1498.",
-    "as": "নীলাম্বৰ আছিল শেষ খেন ৰজা; ১৪৯৮ চনত তেওঁৰ ৰাজ্য বংগই অধিকাৰ কৰে।"
+    "as": "নীলাম্বৰ আছিল শেষ খেন ৰজা; 1498 চনত তেওঁৰ ৰাজ্য বংগই অধিকাৰ কৰে।"
    }
   },
   {
    "id": "assam-history-ancient-298",
    "q": {
     "en": "Kamata was annexed in 1498 by which Sultan of Bengal?",
-    "as": "১৪৯৮ চনত কোন বংগৰ চুলতানে কমতা অধিকাৰ কৰিছিল?"
+    "as": "1498 চনত কোন বংগৰ চুলতানে কমতা অধিকাৰ কৰিছিল?"
    },
    "options": [
     {
@@ -8941,7 +8941,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Alauddin Husain Shah defeated Nilambar and annexed Kamata in 1498.",
-    "as": "আলাউদ্দিন হুছেইন শ্বাহে নীলাম্বৰক পৰাস্ত কৰি ১৪৯৮ চনত কমতা অধিকাৰ কৰে।"
+    "as": "আলাউদ্দিন হুছেইন শ্বাহে নীলাম্বৰক পৰাস্ত কৰি 1498 চনত কমতা অধিকাৰ কৰে।"
    }
   },
   {
@@ -8971,14 +8971,14 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Biswa Singha founded the Koch kingdom in 1515 with its capital at Chikna (later Cooch Behar).",
-    "as": "বিশ্ব সিংহই ১৫১৫ চনত চিকনাক (পিছত কোচবিহাৰ) ৰাজধানী কৰি কোচ ৰাজ্য প্ৰতিষ্ঠা কৰে।"
+    "as": "বিশ্ব সিংহই 1515 চনত চিকনাক (পিছত কোচবিহাৰ) ৰাজধানী কৰি কোচ ৰাজ্য প্ৰতিষ্ঠা কৰে।"
    }
   },
   {
    "id": "assam-history-ancient-300",
    "q": {
     "en": "The Kamakhya temple was rebuilt in 1565 by which Koch king?",
-    "as": "১৫৬৫ চনত কোন কোচ ৰজাই কামাখ্যা মন্দিৰ পুনৰ্নিৰ্মাণ কৰিছিল?"
+    "as": "1565 চনত কোন কোচ ৰজাই কামাখ্যা মন্দিৰ পুনৰ্নিৰ্মাণ কৰিছিল?"
    },
    "options": [
     {
@@ -9001,7 +9001,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "King Naranarayana rebuilt the Kamakhya temple in 1565 after its earlier destruction.",
-    "as": "পূৰ্বে ধ্বংস হোৱা কামাখ্যা মন্দিৰ ১৫৬৫ চনত ৰজা নাৰায়ণে পুনৰ্নিৰ্মাণ কৰে।"
+    "as": "পূৰ্বে ধ্বংস হোৱা কামাখ্যা মন্দিৰ 1565 চনত ৰজা নাৰায়ণে পুনৰ্নিৰ্মাণ কৰে।"
    }
   },
   {
@@ -9733,25 +9733,25 @@ module.exports = {
    "options": [
     {
      "en": "550-600 CE",
-     "as": "৫৫০-৬০০ খ্ৰীষ্টাব্দ"
+     "as": "550-600 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "606-647 CE",
-     "as": "৬০৬-৬৪৭ খ্ৰীষ্টাব্দ"
+     "as": "606-647 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "700-750 CE",
-     "as": "৭০০-৭৫০ খ্ৰীষ্টাব্দ"
+     "as": "700-750 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "500-550 CE",
-     "as": "৫০০-৫৫০ খ্ৰীষ্টাব্দ"
+     "as": "500-550 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Harsha ruled from c. 606 to 647 CE, the period in which Bhaskaravarman was his ally.",
-    "as": "হৰ্ষই প্ৰায় ৬০৬ ৰ পৰা ৬৪৭ খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল, সেই সময়তে ভাস্কৰবৰ্মন তেওঁৰ মিত্ৰ আছিল।"
+    "as": "হৰ্ষই প্ৰায় 606 ৰ পৰা 647 খ্ৰীষ্টাব্দলৈ ৰাজত্ব কৰিছিল, সেই সময়তে ভাস্কৰবৰ্মন তেওঁৰ মিত্ৰ আছিল।"
    }
   },
   {
@@ -9841,14 +9841,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Hiuen Tsang travelled in India in the seventh century CE, visiting Kamarupa c. 643 CE.",
-    "as": "হিউয়েন চাঙে সপ্তম শতিকাত ভাৰত ভ্ৰমণ কৰিছিল আৰু প্ৰায় ৬৪৩ খ্ৰীষ্টাব্দত কামৰূপলৈ আহিছিল।"
+    "as": "হিউয়েন চাঙে সপ্তম শতিকাত ভাৰত ভ্ৰমণ কৰিছিল আৰু প্ৰায় 643 খ্ৰীষ্টাব্দত কামৰূপলৈ আহিছিল।"
    }
   },
   {
    "id": "assam-history-ancient-329",
    "q": {
     "en": "Bhaskaravarman's embassy of 648 CE was received by which Chinese emperor?",
-    "as": "৬৪৮ খ্ৰীষ্টাব্দত ভাস্কৰবৰ্মনৰ দূতাবাস কোন চীনা সম্ৰাটে গ্ৰহণ কৰিছিল?"
+    "as": "648 খ্ৰীষ্টাব্দত ভাস্কৰবৰ্মনৰ দূতাবাস কোন চীনা সম্ৰাটে গ্ৰহণ কৰিছিল?"
    },
    "options": [
     {
@@ -9871,7 +9871,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "The embassy reached the Tang court of Emperor Taizong in 648 CE.",
-    "as": "দূতাবাসে ৬৪৮ খ্ৰীষ্টাব্দত তাঙ সম্ৰাট তৈজঙৰ দৰবাৰত উপস্থিত হয়।"
+    "as": "দূতাবাসে 648 খ্ৰীষ্টাব্দত তাঙ সম্ৰাট তৈজঙৰ দৰবাৰত উপস্থিত হয়।"
    }
   },
   {
@@ -10533,7 +10533,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Sukapha founded the Ahom kingdom in Assam in 1228 CE after leading his people from Mong Mao.",
-    "as": "চুকাফাই মঙ মাওৰ পৰা নিজৰ লোকসকলক লৈ ১২২৮ খ্ৰীষ্টাব্দত অসমত আহোম ৰাজ্য প্ৰতিষ্ঠা কৰিছিল।"
+    "as": "চুকাফাই মঙ মাওৰ পৰা নিজৰ লোকসকলক লৈ 1228 খ্ৰীষ্টাব্দত অসমত আহোম ৰাজ্য প্ৰতিষ্ঠা কৰিছিল।"
    }
   },
   {
@@ -10545,25 +10545,25 @@ module.exports = {
    "options": [
     {
      "en": "1226 CE",
-     "as": "১২২৬ খ্ৰীষ্টাব্দ"
+     "as": "1226 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1253 CE",
-     "as": "১২৫৩ খ্ৰীষ্টাব্দ"
+     "as": "1253 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1281 CE",
-     "as": "১২৮১ খ্ৰীষ্টাব্দ"
+     "as": "1281 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1228 CE",
-     "as": "১২২৮ খ্ৰীষ্টাব্দ"
+     "as": "1228 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Sukapha entered Assam and founded the Ahom kingdom in 1228 CE.",
-    "as": "চুকাফাই ১২২৮ খ্ৰীষ্টাব্দত অসমত প্ৰৱেশ কৰি আহোম ৰাজ্য প্ৰতিষ্ঠা কৰিছিল।"
+    "as": "চুকাফাই 1228 খ্ৰীষ্টাব্দত অসমত প্ৰৱেশ কৰি আহোম ৰাজ্য প্ৰতিষ্ঠা কৰিছিল।"
    }
   },
   {
@@ -11223,7 +11223,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Suremphaa (r. 1751-1769) is known by his Hindu name Rajeswar Singha; he shifted the capital to Rangpur.",
-    "as": "চুৰেমফা (১৭৫১-১৭৬৯) হিন্দু নাম ৰাজেশ্বৰ সিংহ নামেৰে জনাজাত; তেওঁ ৰাজধানী ৰংপুৰলৈ স্থানান্তৰ কৰিছিল।"
+    "as": "চুৰেমফা (1751-1769) হিন্দু নাম ৰাজেশ্বৰ সিংহ নামেৰে জনাজাত; তেওঁ ৰাজধানী ৰংপুৰলৈ স্থানান্তৰ কৰিছিল।"
    }
   },
   {
@@ -11373,7 +11373,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Purandar Singha was the last Ahom king; Assam was annexed by the British in 1826.",
-    "as": "পুৰন্দৰ সিংহ শেষ আহোম ৰজা আছিল; ১৮২৬ চনত ব্ৰিটিছে অসম অধিকৰণ কৰিছিল।"
+    "as": "পুৰন্দৰ সিংহ শেষ আহোম ৰজা আছিল; 1826 চনত ব্ৰিটিছে অসম অধিকৰণ কৰিছিল।"
    }
   },
   {
@@ -11403,7 +11403,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Lachit Borphukan led the Ahom army to victory over the Mughals at Saraighat in 1671.",
-    "as": "লাচিত বৰফুকনে ১৬৭১ চনত সৰাইঘাটত মোগলৰ ওপৰত আহোম সেনাক বিজয়লৈ নেতৃত্ব দিছিল।"
+    "as": "লাচিত বৰফুকনে 1671 চনত সৰাইঘাটত মোগলৰ ওপৰত আহোম সেনাক বিজয়লৈ নেতৃত্ব দিছিল।"
    }
   },
   {
@@ -11415,25 +11415,25 @@ module.exports = {
    "options": [
     {
      "en": "1667 CE",
-     "as": "১৬৬৭ খ্ৰীষ্টাব্দ"
+     "as": "1667 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1671 CE",
-     "as": "১৬৭১ খ্ৰীষ্টাব্দ"
+     "as": "1671 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1682 CE",
-     "as": "১৬৮২ খ্ৰীষ্টাব্দ"
+     "as": "1682 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1673 CE",
-     "as": "১৬৭৩ খ্ৰীষ্টাব্দ"
+     "as": "1673 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The Battle of Saraighat was fought in 1671 CE on the Brahmaputra near Guwahati.",
-    "as": "সৰাইঘাটৰ যুদ্ধ ১৬৭১ খ্ৰীষ্টাব্দত গুৱাহাটীৰ ওচৰত ব্ৰহ্মপুত্ৰত হৈছিল।"
+    "as": "সৰাইঘাটৰ যুদ্ধ 1671 খ্ৰীষ্টাব্দত গুৱাহাটীৰ ওচৰত ব্ৰহ্মপুত্ৰত হৈছিল।"
    }
   },
   {
@@ -11470,7 +11470,7 @@ module.exports = {
    "id": "assam-history-medieval-033",
    "q": {
     "en": "Which Mughal general invaded Assam and reached the Ahom capital Gargaon in 1662?",
-    "as": "কোন মোগল সেনাপতিয়ে ১৬৬২ চনত অসম আক্ৰমণ কৰি আহোম ৰাজধানী গড়গাঁৱলৈ উপনীত হৈছিল?"
+    "as": "কোন মোগল সেনাপতিয়ে 1662 চনত অসম আক্ৰমণ কৰি আহোম ৰাজধানী গড়গাঁৱলৈ উপনীত হৈছিল?"
    },
    "options": [
     {
@@ -11493,7 +11493,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Mir Jumla invaded Assam in 1662 and occupied Gargaon temporarily, but his army suffered heavily.",
-    "as": "মিৰ জুমলাই ১৬৬২ চনত অসম আক্ৰমণ কৰি অস্থায়ীভাৱে গড়গাঁও দখল কৰিছিল, কিন্তু তেওঁৰ সেনাই ভীষণ ক্ষতি সহিছিল।"
+    "as": "মিৰ জুমলাই 1662 চনত অসম আক্ৰমণ কৰি অস্থায়ীভাৱে গড়গাঁও দখল কৰিছিল, কিন্তু তেওঁৰ সেনাই ভীষণ ক্ষতি সহিছিল।"
    }
   },
   {
@@ -11523,7 +11523,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The Treaty of Ghilajharighat (1663) was signed between the Ahoms and the Mughals after Mir Jumla's invasion.",
-    "as": "ঘিলাঝাৰীঘাটৰ সন্ধি (১৬৬৩) মিৰ জুমলাৰ আক্ৰমণৰ পিছত আহোম আৰু মোগলৰ মাজত স্বাক্ষৰিত হৈছিল।"
+    "as": "ঘিলাঝাৰীঘাটৰ সন্ধি (1663) মিৰ জুমলাৰ আক্ৰমণৰ পিছত আহোম আৰু মোগলৰ মাজত স্বাক্ষৰিত হৈছিল।"
    }
   },
   {
@@ -11553,7 +11553,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Jayadhwaj Singha signed the humiliating Treaty of Ghilajharighat with the Mughals in 1663.",
-    "as": "জয়ধ্বজ সিংহে ১৬৬৩ চনত মোগলৰ লগত অপমানজনক ঘিলাঝাৰীঘাটৰ সন্ধি স্বাক্ষৰ কৰিছিল।"
+    "as": "জয়ধ্বজ সিংহে 1663 চনত মোগলৰ লগত অপমানজনক ঘিলাঝাৰীঘাটৰ সন্ধি স্বাক্ষৰ কৰিছিল।"
    }
   },
   {
@@ -11650,7 +11650,7 @@ module.exports = {
    "id": "assam-history-medieval-039",
    "q": {
     "en": "Which battle in 1671 is regarded as a turning point that ended Mughal ambitions in Assam?",
-    "as": "১৬৭১ চনৰ কোন যুদ্ধ অসমত মোগলৰ উচ্চাকাংক্ষা অন্ত কৰা টাৰ্নিং পইণ্ট হিচাপে গণ্য কৰা হয়?"
+    "as": "1671 চনৰ কোন যুদ্ধ অসমত মোগলৰ উচ্চাকাংক্ষা অন্ত কৰা টাৰ্নিং পইণ্ট হিচাপে গণ্য কৰা হয়?"
    },
    "options": [
     {
@@ -11673,7 +11673,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "The Battle of Saraighat (1671) decisively ended Mughal attempts to conquer Assam.",
-    "as": "সৰাইঘাটৰ যুদ্ধে (১৬৭১) অসম জয় কৰাৰ মোগলৰ প্ৰচেষ্টা নিষ্পত্তিমূলকভাৱে অন্ত কৰিছিল।"
+    "as": "সৰাইঘাটৰ যুদ্ধে (1671) অসম জয় কৰাৰ মোগলৰ প্ৰচেষ্টা নিষ্পত্তিমূলকভাৱে অন্ত কৰিছিল।"
    }
   },
   {
@@ -11703,7 +11703,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "The Battle of Alaboi (1669) was fought between the Ahoms and the Mughals, with heavy Ahom losses.",
-    "as": "আলাবৈৰ যুদ্ধ (১৬৬৯) আহোম আৰু মোগলৰ মাজত হৈছিল, আহোমৰ ভীষণ ক্ষতিৰ সৈতে।"
+    "as": "আলাবৈৰ যুদ্ধ (1669) আহোম আৰু মোগলৰ মাজত হৈছিল, আহোমৰ ভীষণ ক্ষতিৰ সৈতে।"
    }
   },
   {
@@ -11973,7 +11973,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The first Moamoria rebellion broke out in 1769, during the reign of Lakshmi Singha (Sunyeophaa).",
-    "as": "প্ৰথম মোৱামৰীয়া বিদ্ৰোহ ১৭৬৯ চনত লক্ষ্মী সিংহ (চুন্যেৱফা)ৰ ৰাজত্বকালত আৰম্ভ হয়।"
+    "as": "প্ৰথম মোৱামৰীয়া বিদ্ৰোহ 1769 চনত লক্ষ্মী সিংহ (চুন্যেৱফা)ৰ ৰাজত্বকালত আৰম্ভ হয়।"
    }
   },
   {
@@ -12033,7 +12033,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Kamaleswar Singha put down the later Moamoria rising with the help of British troops in 1794-1805.",
-    "as": "কমলেশ্বৰ সিংহই ১৭৯৪-১৮০৫ চনত ব্ৰিটিছ সৈন্যৰ সহায়ত মোৱামৰীয়াৰ পৰৱৰ্তী বিদ্ৰোহ দমন কৰিছিল।"
+    "as": "কমলেশ্বৰ সিংহই 1794-1805 চনত ব্ৰিটিছ সৈন্যৰ সহায়ত মোৱামৰীয়াৰ পৰৱৰ্তী বিদ্ৰোহ দমন কৰিছিল।"
    }
   },
   {
@@ -12063,7 +12063,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "The Treaty of Yandabo (1826) ended the First Anglo-Burmese War and led to British annexation of Assam, ending Ahom rule.",
-    "as": "য়াণ্ডাবুৰ সন্ধি (১৮২৬)এ প্ৰথম ইংৰাজ-বৰ্মী যুদ্ধ অন্ত কৰি ব্ৰিটিছৰ অসম অধিকৰণৰ লৈ লৈ গৈছিল, আহোম শাসন অন্ত কৰি।"
+    "as": "য়াণ্ডাবুৰ সন্ধি (1826)এ প্ৰথম ইংৰাজ-বৰ্মী যুদ্ধ অন্ত কৰি ব্ৰিটিছৰ অসম অধিকৰণৰ লৈ লৈ গৈছিল, আহোম শাসন অন্ত কৰি।"
    }
   },
   {
@@ -12075,25 +12075,25 @@ module.exports = {
    "options": [
     {
      "en": "1824 CE",
-     "as": "১৮২৪ খ্ৰীষ্টাব্দ"
+     "as": "1824 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1828 CE",
-     "as": "১৮২৮ খ্ৰীষ্টাব্দ"
+     "as": "1828 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1830 CE",
-     "as": "১৮৩০ খ্ৰীষ্টাব্দ"
+     "as": "1830 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1826 CE",
-     "as": "১৮২৬ খ্ৰীষ্টাব্দ"
+     "as": "1826 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Treaty of Yandabo was signed in 1826 CE, ending the First Anglo-Burmese War.",
-    "as": "য়াণ্ডাবুৰ সন্ধি ১৮২৬ খ্ৰীষ্টাব্দত স্বাক্ষৰিত হৈছিল, প্ৰথম ইংৰাজ-বৰ্মী যুদ্ধ অন্ত কৰি।"
+    "as": "য়াণ্ডাবুৰ সন্ধি 1826 খ্ৰীষ্টাব্দত স্বাক্ষৰিত হৈছিল, প্ৰথম ইংৰাজ-বৰ্মী যুদ্ধ অন্ত কৰি।"
    }
   },
   {
@@ -12109,11 +12109,11 @@ module.exports = {
     },
     {
      "en": "The invasion of 1662",
-     "as": "১৬৬২ চনৰ আক্ৰমণ"
+     "as": "1662 চনৰ আক্ৰমণ"
     },
     {
      "en": "The Mughal invasion of 1667",
-     "as": "১৬৬৭ চনৰ মোগল আক্ৰমণ"
+     "as": "1667 চনৰ মোগল আক্ৰমণ"
     },
     {
      "en": "The Koch invasion",
@@ -12130,7 +12130,7 @@ module.exports = {
    "id": "assam-history-medieval-055",
    "q": {
     "en": "Which Ahom king was restored by the British in 1833?",
-    "as": "১৮৩৩ চনত ব্ৰিটিছে কোন আহোম ৰজাক পুনৰ্শাসনত বহুৱাইছিল?"
+    "as": "1833 চনত ব্ৰিটিছে কোন আহোম ৰজাক পুনৰ্শাসনত বহুৱাইছিল?"
    },
    "options": [
     {
@@ -12153,7 +12153,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "The British restored Purandar Singha as a puppet ruler in 1833 before finally annexing Assam.",
-    "as": "ব্ৰিটিছে ১৮৩৩ চনত পুৰন্দৰ সিংহক এজন পুতলা শাসক হিচাপে পুনৰ্শাসনত বহুৱাইছিল, শেষত অসম অধিকৰণ কৰাৰ আগত।"
+    "as": "ব্ৰিটিছে 1833 চনত পুৰন্দৰ সিংহক এজন পুতলা শাসক হিচাপে পুনৰ্শাসনত বহুৱাইছিল, শেষত অসম অধিকৰণ কৰাৰ আগত।"
    }
   },
   {
@@ -14553,7 +14553,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The Ahom kingdom lasted about six centuries, from 1228 to 1826.",
-    "as": "আহোম ৰাজ্য প্ৰায় ছশ বছৰ টিকিছিল, ১২২৮ৰ পৰা ১৮২৬লৈ।"
+    "as": "আহোম ৰাজ্য প্ৰায় ছশ বছৰ টিকিছিল, 1228ৰ পৰা 1826লৈ।"
    }
   },
   {
@@ -14583,7 +14583,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The Chutiya state around Sadiya existed before the Ahoms entered Assam in 1228; the Ahom kingdom was founded in 1228 and the Koch kingdom in 1515.",
-    "as": "চুতীয়া ৰাজ্য চাদিয়াৰ আশে-পাশে ১২২৮ চনত অহোমসকল অসমত প্ৰৱেশ কৰাৰ আগতেই আছিল; অহোম ৰাজ্য ১২২৮ চনত আৰু কোচ ৰাজ্য ১৫১৫ চনত প্ৰতিষ্ঠা হয়।"
+    "as": "চুতীয়া ৰাজ্য চাদিয়াৰ আশে-পাশে 1228 চনত অহোমসকল অসমত প্ৰৱেশ কৰাৰ আগতেই আছিল; অহোম ৰাজ্য 1228 চনত আৰু কোচ ৰাজ্য 1515 চনত প্ৰতিষ্ঠা হয়।"
    }
   },
   {
@@ -16725,25 +16725,25 @@ module.exports = {
    "options": [
     {
      "en": "2000",
-     "as": "২০০০"
+     "as": "2000"
     },
     {
      "en": "1985",
-     "as": "১৯৮৫"
+     "as": "1985"
     },
     {
      "en": "1995",
-     "as": "১৯৯৫"
+     "as": "1995"
     },
     {
      "en": "2010",
-     "as": "২০১০"
+     "as": "2010"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Sattriya was recognised as a classical dance form of India in 2000.",
-    "as": "সত্ৰীয়াক ২০০০ চনত ভাৰতৰ শাস্ত্ৰীয় নৃত্যৰ ৰূপ হিচাপে স্বীকৃতি দিয়া হৈছিল।"
+    "as": "সত্ৰীয়াক 2000 চনত ভাৰতৰ শাস্ত্ৰীয় নৃত্যৰ ৰূপ হিচাপে স্বীকৃতি দিয়া হৈছিল।"
    }
   },
   {
@@ -18225,25 +18225,25 @@ module.exports = {
    "options": [
     {
      "en": "2019",
-     "as": "২০১৯"
+     "as": "2019"
     },
     {
      "en": "2024",
-     "as": "২০২৪"
+     "as": "2024"
     },
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     },
     {
      "en": "2010",
-     "as": "২০১০"
+     "as": "2010"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The Moidams of the Ahom dynasty at Charaideo were inscribed as a UNESCO World Heritage Site in 2024.",
-    "as": "চৰাইদেউৰ অহোম বংশৰ মৈদামসমূহ ২০২৪ চনত ইউনেস্কো বিশ্ব ঐতিহ্য ক্ষেত্ৰ হিচাপে তালিকাভুক্ত হয়।"
+    "as": "চৰাইদেউৰ অহোম বংশৰ মৈদামসমূহ 2024 চনত ইউনেস্কো বিশ্ব ঐতিহ্য ক্ষেত্ৰ হিচাপে তালিকাভুক্ত হয়।"
    }
   },
   {
@@ -18670,7 +18670,7 @@ module.exports = {
    "id": "assam-history-medieval-273",
    "q": {
     "en": "Which Ahom prince, born in 1840 to Kameswar Singha, later became a claimant to the throne?",
-    "as": "১৮৪০ চনত কমেশ্বৰ সিংহৰ পুত্ৰ হিচাপে জন্ম লোৱা কোন অহোম ৰাজপুত্ৰই পিছত সিংহাসনৰ দাবীদাৰ হৈছিল?"
+    "as": "1840 চনত কমেশ্বৰ সিংহৰ পুত্ৰ হিচাপে জন্ম লোৱা কোন অহোম ৰাজপুত্ৰই পিছত সিংহাসনৰ দাবীদাৰ হৈছিল?"
    },
    "options": [
     {
@@ -18693,7 +18693,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Kandarpeswar Singha, son of Kameswar Singha, was born in 1840 and became a claimant after the annexation.",
-    "as": "কমেশ্বৰ সিংহৰ পুত্ৰ কন্দৰ্পেশ্বৰ সিংহ ১৮৪০ চনত জন্মগ্ৰহণ কৰিছিল আৰু সংযুক্তিৰ পিছত সিংহাসনৰ দাবীদাৰ হৈছিল।"
+    "as": "কমেশ্বৰ সিংহৰ পুত্ৰ কন্দৰ্পেশ্বৰ সিংহ 1840 চনত জন্মগ্ৰহণ কৰিছিল আৰু সংযুক্তিৰ পিছত সিংহাসনৰ দাবীদাৰ হৈছিল।"
    }
   },
   {
@@ -18873,7 +18873,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The Battle of Itakhuli (1682) was fought between the Ahoms and the Mughals, ending Mughal rule in Kamrup.",
-    "as": "ইটাখুলিৰ যুদ্ধ (১৬৮২) আহোম আৰু মোগলৰ মাজত হৈছিল, কামৰূপত মোগল শাসন অন্ত কৰি।"
+    "as": "ইটাখুলিৰ যুদ্ধ (1682) আহোম আৰু মোগলৰ মাজত হৈছিল, কামৰূপত মোগল শাসন অন্ত কৰি।"
    }
   },
   {
@@ -21017,25 +21017,25 @@ module.exports = {
    "options": [
     {
      "en": "1826 CE",
-     "as": "১৮২৬ খ্ৰীষ্টাব্দ"
+     "as": "1826 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1828 CE",
-     "as": "১৮২৮ খ্ৰীষ্টাব্দ"
+     "as": "1828 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1833 CE",
-     "as": "১৮৩৩ খ্ৰীষ্টাব্দ"
+     "as": "1833 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1838 CE",
-     "as": "১৮৩৮ খ্ৰীষ্টাব্দ"
+     "as": "1838 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The British formally took control of Assam in 1826 after the Treaty of Yandabo.",
-    "as": "য়াণ্ডাবুৰ সন্ধিৰ পিছত ব্ৰিটিছে ১৮২৬ চনত অসমৰ আনুষ্ঠানিক নিয়ন্ত্ৰণ লৈছিল।"
+    "as": "য়াণ্ডাবুৰ সন্ধিৰ পিছত ব্ৰিটিছে 1826 চনত অসমৰ আনুষ্ঠানিক নিয়ন্ত্ৰণ লৈছিল।"
    }
   },
   {
@@ -21107,25 +21107,25 @@ module.exports = {
    "options": [
     {
      "en": "1854 CE",
-     "as": "১৮৫৪ খ্ৰীষ্টাব্দ"
+     "as": "1854 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1874 CE",
-     "as": "১৮৭৪ খ্ৰীষ্টাব্দ"
+     "as": "1874 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1894 CE",
-     "as": "১৮৯৪ খ্ৰীষ্টাব্দ"
+     "as": "1894 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1905 CE",
-     "as": "১৯০৫ খ্ৰীষ্টাব্দ"
+     "as": "1905 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Assam was separated from Bengal and made a Chief Commissioner's province in 1874.",
-    "as": "১৮৭৪ চনত অসমক বংগৰ পৰা পৃথক কৰি এটা মুখ্য কমিশ্যাৰৰ প্ৰদেশ কৰা হৈছিল।"
+    "as": "1874 চনত অসমক বংগৰ পৰা পৃথক কৰি এটা মুখ্য কমিশ্যাৰৰ প্ৰদেশ কৰা হৈছিল।"
    }
   },
   {
@@ -21137,25 +21137,25 @@ module.exports = {
    "options": [
     {
      "en": "1873 CE",
-     "as": "১৮৭৩ খ্ৰীষ্টাব্দ"
+     "as": "1873 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1874 CE",
-     "as": "১৮৭৪ খ্ৰীষ্টাব্দ"
+     "as": "1874 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1884 CE",
-     "as": "১৮৮৪ খ্ৰীষ্টাব্দ"
+     "as": "1884 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1894 CE",
-     "as": "১৮৯৪ খ্ৰীষ্টাব্দ"
+     "as": "1894 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Assam became a separate Chief Commissioner's province in 1874.",
-    "as": "১৮৭৪ চনত অসম এটা পৃথক মুখ্য কমিশ্যাৰৰ প্ৰদেশ হৈছিল।"
+    "as": "1874 চনত অসম এটা পৃথক মুখ্য কমিশ্যাৰৰ প্ৰদেশ হৈছিল।"
    }
   },
   {
@@ -21287,25 +21287,25 @@ module.exports = {
    "options": [
     {
      "en": "1826 CE",
-     "as": "১৮২৬ খ্ৰীষ্টাব্দ"
+     "as": "1826 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1839 CE",
-     "as": "১৮৩৯ খ্ৰীষ্টাব্দ"
+     "as": "1839 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1857 CE",
-     "as": "১৮৫৭ খ্ৰীষ্টাব্দ"
+     "as": "1857 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1874 CE",
-     "as": "১৮৭৪ খ্ৰীষ্টাব্দ"
+     "as": "1874 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The Assam Tea Company was formed in 1839, beginning large-scale tea cultivation.",
-    "as": "অসম চাহ কোম্পানী ১৮৩৯ চনত গঠিত হৈছিল, বৃহৎ পৰিমাণে চাহ খেতি আৰম্ভ কৰি।"
+    "as": "অসম চাহ কোম্পানী 1839 চনত গঠিত হৈছিল, বৃহৎ পৰিমাণে চাহ খেতি আৰম্ভ কৰি।"
    }
   },
   {
@@ -21407,25 +21407,25 @@ module.exports = {
    "options": [
     {
      "en": "1889 CE",
-     "as": "১৮৮৯ খ্ৰীষ্টাব্দ"
+     "as": "1889 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1911 CE",
-     "as": "১৯১১ খ্ৰীষ্টাব্দ"
+     "as": "1911 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1901 CE",
-     "as": "১৯০১ খ্ৰীষ্টাব্দ"
+     "as": "1901 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1921 CE",
-     "as": "১৯২১ খ্ৰীষ্টাব্দ"
+     "as": "1921 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The Digboi refinery was established in 1901, the first in India.",
-    "as": "ডিগবৈ শোধনাগাৰ ১৯০১ চনত প্ৰতিষ্ঠা হৈছিল, ভাৰতত প্ৰথম।"
+    "as": "ডিগবৈ শোধনাগাৰ 1901 চনত প্ৰতিষ্ঠা হৈছিল, ভাৰতত প্ৰথম।"
    }
   },
   {
@@ -21557,32 +21557,32 @@ module.exports = {
    "options": [
     {
      "en": "1874 CE",
-     "as": "১৮৭৪ খ্ৰীষ্টাব্দ"
+     "as": "1874 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1891 CE",
-     "as": "১৮৯১ খ্ৰীষ্টাব্দ"
+     "as": "1891 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1901 CE",
-     "as": "১৯০১ খ্ৰীষ্টাব্দ"
+     "as": "1901 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1881 CE",
-     "as": "১৮৮১ খ্ৰীষ্টাব্দ"
+     "as": "1881 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Assam Railway and Trading Company was formed in 1881, laying the Dibru-Sadiya Railway.",
-    "as": "অসম ৰে'লৱে এণ্ড ট্ৰেডিং কোম্পানী ১৮৮১ চনত গঠিত হৈছিল, ডিব্ৰু-শদিয়া ৰে'লপথ স্থাপন কৰি।"
+    "as": "অসম ৰে'লৱে এণ্ড ট্ৰেডিং কোম্পানী 1881 চনত গঠিত হৈছিল, ডিব্ৰু-শদিয়া ৰে'লপথ স্থাপন কৰি।"
    }
   },
   {
    "id": "assam-history-modern-020",
    "q": {
     "en": "Which British-era college was established in Assam in 1901?",
-    "as": "১৯০১ চনত অসমত প্ৰতিষ্ঠিত ব্ৰিটিছ কালৰ মহাবিদ্যালয় কোনখন?"
+    "as": "1901 চনত অসমত প্ৰতিষ্ঠিত ব্ৰিটিছ কালৰ মহাবিদ্যালয় কোনখন?"
    },
    "options": [
     {
@@ -21605,7 +21605,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Cotton College, established in 1901 at Guwahati, was the first college in Assam.",
-    "as": "কটন কলেজ, ১৯০১ চনত গুৱাহাটীত প্ৰতিষ্ঠিত, অসমৰ প্ৰথম মহাবিদ্যালয় আছিল।"
+    "as": "কটন কলেজ, 1901 চনত গুৱাহাটীত প্ৰতিষ্ঠিত, অসমৰ প্ৰথম মহাবিদ্যালয় আছিল।"
    }
   },
   {
@@ -21617,32 +21617,32 @@ module.exports = {
    "options": [
     {
      "en": "1891 CE",
-     "as": "১৮৯১ খ্ৰীষ্টাব্দ"
+     "as": "1891 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1911 CE",
-     "as": "১৯১১ খ্ৰীষ্টাব্দ"
+     "as": "1911 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1901 CE",
-     "as": "১৯০১ খ্ৰীষ্টাব্দ"
+     "as": "1901 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1921 CE",
-     "as": "১৯২১ খ্ৰীষ্টাব্দ"
+     "as": "1921 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Cotton College was established in 1901 at Guwahati, the first college in Assam.",
-    "as": "কটন কলেজ ১৯০১ চনত গুৱাহাটীত প্ৰতিষ্ঠা হৈছিল, অসমৰ প্ৰথম মহাবিদ্যালয়।"
+    "as": "কটন কলেজ 1901 চনত গুৱাহাটীত প্ৰতিষ্ঠা হৈছিল, অসমৰ প্ৰথম মহাবিদ্যালয়।"
    }
   },
   {
    "id": "assam-history-modern-022",
    "q": {
     "en": "Which British-era school was established in Assam in 1835?",
-    "as": "১৮৩৫ চনত অসমত প্ৰতিষ্ঠিত ব্ৰিটিছ কালৰ বিদ্যালয় কোনখন?"
+    "as": "1835 চনত অসমত প্ৰতিষ্ঠিত ব্ৰিটিছ কালৰ বিদ্যালয় কোনখন?"
    },
    "options": [
     {
@@ -21665,7 +21665,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "The Gauhati Government High School, established in 1835, was among the first modern schools in Assam.",
-    "as": "গুৱাহাটী চৰকাৰী উচ্চ বিদ্যালয়, ১৮৩৫ চনত প্ৰতিষ্ঠিত, অসমৰ প্ৰথম আধুনিক বিদ্যালয়সমূহৰ এটা আছিল।"
+    "as": "গুৱাহাটী চৰকাৰী উচ্চ বিদ্যালয়, 1835 চনত প্ৰতিষ্ঠিত, অসমৰ প্ৰথম আধুনিক বিদ্যালয়সমূহৰ এটা আছিল।"
    }
   },
   {
@@ -21725,7 +21725,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Orunodoi, the first Assamese newspaper, was published by the American Baptist missionaries in 1846.",
-    "as": "অৰুণোদয়, প্ৰথম অসমীয়া বাতৰি কাকত, আমেৰিকান বেপ্টিষ্ট মিছনেৰীসকলে ১৮৪৬ চনত প্ৰকাশ কৰিছিল।"
+    "as": "অৰুণোদয়, প্ৰথম অসমীয়া বাতৰি কাকত, আমেৰিকান বেপ্টিষ্ট মিছনেৰীসকলে 1846 চনত প্ৰকাশ কৰিছিল।"
    }
   },
   {
@@ -21737,25 +21737,25 @@ module.exports = {
    "options": [
     {
      "en": "1836 CE",
-     "as": "১৮৩৬ খ্ৰীষ্টাব্দ"
+     "as": "1836 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1856 CE",
-     "as": "১৮৫৬ খ্ৰীষ্টাব্দ"
+     "as": "1856 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1846 CE",
-     "as": "১৮৪৬ খ্ৰীষ্টাব্দ"
+     "as": "1846 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1866 CE",
-     "as": "১৮৬৬ খ্ৰীষ্টাব্দ"
+     "as": "1866 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Orunodoi was first published in 1846 by the American Baptist missionaries.",
-    "as": "অৰুণোদয় প্ৰথমে ১৮৪৬ চনত আমেৰিকান বেপ্টিষ্ট মিছনেৰীসকলে প্ৰকাশ কৰিছিল।"
+    "as": "অৰুণোদয় প্ৰথমে 1846 চনত আমেৰিকান বেপ্টিষ্ট মিছনেৰীসকলে প্ৰকাশ কৰিছিল।"
    }
   },
   {
@@ -21917,25 +21917,25 @@ module.exports = {
    "options": [
     {
      "en": "Assam Land and Revenue Regulation, 1876",
-     "as": "অসম ভূমি আৰু ৰাজহ নিয়মাৱলী, ১৮৭৬"
+     "as": "অসম ভূমি আৰু ৰাজহ নিয়মাৱলী, 1876"
     },
     {
      "en": "Assam Land and Revenue Regulation, 1886",
-     "as": "অসম ভূমি আৰু ৰাজহ নিয়মাৱলী, ১৮৮৬"
+     "as": "অসম ভূমি আৰু ৰাজহ নিয়মাৱলী, 1886"
     },
     {
      "en": "Assam Land and Revenue Regulation, 1896",
-     "as": "অসম ভূমি আৰু ৰাজহ নিয়মাৱলী, ১৮৯৬"
+     "as": "অসম ভূমি আৰু ৰাজহ নিয়মাৱলী, 1896"
     },
     {
      "en": "Assam Land and Revenue Regulation, 1906",
-     "as": "অসম ভূমি আৰু ৰাজহ নিয়মাৱলী, ১৯০৬"
+     "as": "অসম ভূমি আৰু ৰাজহ নিয়মাৱলী, 1906"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The Assam Land and Revenue Regulation of 1886 governed land and revenue in Assam.",
-    "as": "১৮৮৬ চনৰ অসম ভূমি আৰু ৰাজহ নিয়মাৱলীয়ে অসমত ভূমি আৰু ৰাজহ নিয়ন্ত্ৰণ কৰিছিল।"
+    "as": "1886 চনৰ অসম ভূমি আৰু ৰাজহ নিয়মাৱলীয়ে অসমত ভূমি আৰু ৰাজহ নিয়ন্ত্ৰণ কৰিছিল।"
    }
   },
   {
@@ -22187,32 +22187,32 @@ module.exports = {
    "options": [
     {
      "en": "1826 CE",
-     "as": "১৮২৬ খ্ৰীষ্টাব্দ"
+     "as": "1826 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1874 CE",
-     "as": "১৮৭৪ খ্ৰীষ্টাব্দ"
+     "as": "1874 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1894 CE",
-     "as": "১৮৯৪ খ্ৰীষ্টাব্দ"
+     "as": "1894 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1905 CE",
-     "as": "১৯০৫ খ্ৰীষ্টাব্দ"
+     "as": "1905 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Shillong became the capital of Assam in 1874 when Assam was made a separate province.",
-    "as": "১৮৭৪ চনত অসম পৃথক প্ৰদেশ হোৱাৰ সময়ত শ্বিলং অসমৰ ৰাজধানী হৈছিল।"
+    "as": "1874 চনত অসম পৃথক প্ৰদেশ হোৱাৰ সময়ত শ্বিলং অসমৰ ৰাজধানী হৈছিল।"
    }
   },
   {
    "id": "assam-history-modern-041",
    "q": {
     "en": "Which British-era partition separated Assam from Bengal in 1905?",
-    "as": "১৯০৫ চনত অসমক বংগৰ পৰা পৃথক কৰা ব্ৰিটিছ কালৰ বিভাজন কোনটো?"
+    "as": "1905 চনত অসমক বংগৰ পৰা পৃথক কৰা ব্ৰিটিছ কালৰ বিভাজন কোনটো?"
    },
    "options": [
     {
@@ -22235,14 +22235,14 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "The Partition of Bengal in 1905 created a new province of Eastern Bengal and Assam.",
-    "as": "১৯০৫ চনৰ বংগ বিভাজনে পূব বংগ আৰু অসম নামেৰে এটা নতুন প্ৰদেশ সৃষ্টি কৰিছিল।"
+    "as": "1905 চনৰ বংগ বিভাজনে পূব বংগ আৰু অসম নামেৰে এটা নতুন প্ৰদেশ সৃষ্টি কৰিছিল।"
    }
   },
   {
    "id": "assam-history-modern-042",
    "q": {
     "en": "The Partition of Bengal in 1905 led to which major movement?",
-    "as": "১৯০৫ চনৰ বংগ বিভাজনে কোন প্ৰধান আন্দোলনলৈ লৈ গৈছিল?"
+    "as": "1905 চনৰ বংগ বিভাজনে কোন প্ৰধান আন্দোলনলৈ লৈ গৈছিল?"
    },
    "options": [
     {
@@ -22265,7 +22265,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The Partition of Bengal in 1905 sparked the Swadeshi movement across India, including Assam.",
-    "as": "১৯০৫ চনৰ বংগ বিভাজনে ভাৰতজুৰি, অসমকে ধৰি, স্বদেশী আন্দোলনৰ সূচনা কৰিছিল।"
+    "as": "1905 চনৰ বংগ বিভাজনে ভাৰতজুৰি, অসমকে ধৰি, স্বদেশী আন্দোলনৰ সূচনা কৰিছিল।"
    }
   },
   {
@@ -22277,25 +22277,25 @@ module.exports = {
    "options": [
     {
      "en": "1905 CE",
-     "as": "১৯০৫ খ্ৰীষ্টাব্দ"
+     "as": "1905 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1906 CE",
-     "as": "১৯০৬ খ্ৰীষ্টাব্দ"
+     "as": "1906 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1912 CE",
-     "as": "১৯১২ খ্ৰীষ্টাব্দ"
+     "as": "1912 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1911 CE",
-     "as": "১৯১১ খ্ৰীষ্টাব্দ"
+     "as": "1911 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Partition of Bengal was annulled in 1911, and Assam was reunited as a province.",
-    "as": "বংগ বিভাজন ১৯১১ চনত বাতিল কৰা হৈছিল, আৰু অসম এটা প্ৰদেশ হিচাপে পুনৰ একত্ৰিত হৈছিল।"
+    "as": "বংগ বিভাজন 1911 চনত বাতিল কৰা হৈছিল, আৰু অসম এটা প্ৰদেশ হিচাপে পুনৰ একত্ৰিত হৈছিল।"
    }
   },
   {
@@ -22307,25 +22307,25 @@ module.exports = {
    "options": [
     {
      "en": "1911 CE",
-     "as": "১৯১১ খ্ৰীষ্টাব্দ"
+     "as": "1911 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1919 CE",
-     "as": "১৯১৯ খ্ৰীষ্টাব্দ"
+     "as": "1919 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1921 CE",
-     "as": "১৯২১ খ্ৰীষ্টাব্দ"
+     "as": "1921 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1935 CE",
-     "as": "১৯৩৫ খ্ৰীষ্টাব্দ"
+     "as": "1935 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Assam was made a Governor's province in 1921 under the Montagu-Chelmsford reforms.",
-    "as": "মন্টেগু-চেমছফৰ্ড সংস্কাৰৰ অধীনত ১৯২১ চনত অসম এটা গভৰ্ণৰৰ প্ৰদেশ কৰা হৈছিল।"
+    "as": "মন্টেগু-চেমছফৰ্ড সংস্কাৰৰ অধীনত 1921 চনত অসম এটা গভৰ্ণৰৰ প্ৰদেশ কৰা হৈছিল।"
    }
   },
   {
@@ -22337,25 +22337,25 @@ module.exports = {
    "options": [
     {
      "en": "1911 CE",
-     "as": "১৯১১ খ্ৰীষ্টাব্দ"
+     "as": "1911 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1935 CE",
-     "as": "১৯৩৫ খ্ৰীষ্টাব্দ"
+     "as": "1935 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1947 CE",
-     "as": "১৯৪৭ খ্ৰীষ্টাব্দ"
+     "as": "1947 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1921 CE",
-     "as": "১৯২১ খ্ৰীষ্টাব্দ"
+     "as": "1921 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Assam got a legislative council and assembly in 1921 under the Montagu-Chelmsford reforms.",
-    "as": "মন্টেগু-চেমছফৰ্ড সংস্কাৰৰ অধীনত ১৯২১ চনত অসমে এটা বিধান পৰিষদ আৰু বিধানসভা লাভ কৰিছিল।"
+    "as": "মন্টেগু-চেমছফৰ্ড সংস্কাৰৰ অধীনত 1921 চনত অসমে এটা বিধান পৰিষদ আৰু বিধানসভা লাভ কৰিছিল।"
    }
   },
   {
@@ -22385,7 +22385,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The Montagu-Chelmsford Reforms of 1919 introduced dyarchy in Assam and other provinces.",
-    "as": "১৯১৯ চনৰ মন্টেগু-চেমছফৰ্ড সংস্কাৰে অসম আৰু আন প্ৰদেশত দ্বৈতশাসন প্ৰৱৰ্তন কৰিছিল।"
+    "as": "1919 চনৰ মন্টেগু-চেমছফৰ্ড সংস্কাৰে অসম আৰু আন প্ৰদেশত দ্বৈতশাসন প্ৰৱৰ্তন কৰিছিল।"
    }
   },
   {
@@ -22397,11 +22397,11 @@ module.exports = {
    "options": [
     {
      "en": "The Government of India Act, 1935",
-     "as": "ভাৰত চৰকাৰ আইন, ১৯৩৫"
+     "as": "ভাৰত চৰকাৰ আইন, 1935"
     },
     {
      "en": "The Government of India Act, 1919",
-     "as": "ভাৰত চৰকাৰ আইন, ১৯১৯"
+     "as": "ভাৰত চৰকাৰ আইন, 1919"
     },
     {
      "en": "The Rowlatt Act",
@@ -22415,14 +22415,14 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "The Government of India Act of 1935 introduced provincial autonomy in Assam.",
-    "as": "১৯৩৫ চনৰ ভাৰত চৰকাৰ আইনে অসমত প্ৰাদেশিক স্বায়ত্তশাসন প্ৰৱৰ্তন কৰিছিল।"
+    "as": "1935 চনৰ ভাৰত চৰকাৰ আইনে অসমত প্ৰাদেশিক স্বায়ত্তশাসন প্ৰৱৰ্তন কৰিছিল।"
    }
   },
   {
    "id": "assam-history-modern-048",
    "q": {
     "en": "Who was the first Chief Minister of Assam under the 1935 Act?",
-    "as": "১৯৩৫ চনৰ আইনৰ অধীনত অসমৰ প্ৰথম মুখ্যমন্ত্ৰী কোন আছিল?"
+    "as": "1935 চনৰ আইনৰ অধীনত অসমৰ প্ৰথম মুখ্যমন্ত্ৰী কোন আছিল?"
    },
    "options": [
     {
@@ -22445,7 +22445,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Gopinath Bordoloi was the first Chief Minister of Assam under the 1935 Act.",
-    "as": "১৯৩৫ চনৰ আইনৰ অধীনত গোপীনাথ বৰদলৈ অসমৰ প্ৰথম মুখ্যমন্ত্ৰী আছিল।"
+    "as": "1935 চনৰ আইনৰ অধীনত গোপীনাথ বৰদলৈ অসমৰ প্ৰথম মুখ্যমন্ত্ৰী আছিল।"
    }
   },
   {
@@ -22487,25 +22487,25 @@ module.exports = {
    "options": [
     {
      "en": "1826 CE",
-     "as": "১৮২৬ খ্ৰীষ্টাব্দ"
+     "as": "1826 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1836 CE",
-     "as": "১৮৩৬ খ্ৰীষ্টাব্দ"
+     "as": "1836 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1856 CE",
-     "as": "১৮৫৬ খ্ৰীষ্টাব্দ"
+     "as": "1856 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1874 CE",
-     "as": "১৮৭৪ খ্ৰীষ্টাব্দ"
+     "as": "1874 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The British replaced Assamese with Bengali as the official language of Assam in 1836.",
-    "as": "ব্ৰিটিছে ১৮৩৬ চনত অসমৰ চৰকাৰী ভাষা হিচাপে অসমীয়াৰ ঠাইত বঙালী লৈছিল।"
+    "as": "ব্ৰিটিছে 1836 চনত অসমৰ চৰকাৰী ভাষা হিচাপে অসমীয়াৰ ঠাইত বঙালী লৈছিল।"
    }
   },
   {
@@ -22517,25 +22517,25 @@ module.exports = {
    "options": [
     {
      "en": "1836 CE",
-     "as": "১৮৩৬ খ্ৰীষ্টাব্দ"
+     "as": "1836 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1863 CE",
-     "as": "১৮৬৩ খ্ৰীষ্টাব্দ"
+     "as": "1863 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1883 CE",
-     "as": "১৮৮৩ খ্ৰীষ্টাব্দ"
+     "as": "1883 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1873 CE",
-     "as": "১৮৭৩ খ্ৰীষ্টাব্দ"
+     "as": "1873 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Assamese was restored as the official language of Assam in 1873 after a long movement.",
-    "as": "দীঘলীয়া আন্দোলনৰ পিছত ১৮৭৩ চনত অসমীয়া অসমৰ চৰকাৰী ভাষা হিচাপে পুনঃস্থাপিত হৈছিল।"
+    "as": "দীঘলীয়া আন্দোলনৰ পিছত 1873 চনত অসমীয়া অসমৰ চৰকাৰী ভাষা হিচাপে পুনঃস্থাপিত হৈছিল।"
    }
   },
   {
@@ -22662,7 +22662,7 @@ module.exports = {
    "id": "assam-history-modern-056",
    "q": {
     "en": "Which British-era institution was established at Guwahati in 1901 and became a centre of learning?",
-    "as": "১৯০১ চনত গুৱাহাটীত প্ৰতিষ্ঠিত আৰু শিক্ষাৰ কেন্দ্ৰ হোৱা ব্ৰিটিছ কালৰ প্ৰতিষ্ঠান কোনটো?"
+    "as": "1901 চনত গুৱাহাটীত প্ৰতিষ্ঠিত আৰু শিক্ষাৰ কেন্দ্ৰ হোৱা ব্ৰিটিছ কালৰ প্ৰতিষ্ঠান কোনটো?"
    },
    "options": [
     {
@@ -22685,7 +22685,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Cotton College, established in 1901, became a major centre of learning in Assam.",
-    "as": "কটন কলেজ, ১৯০১ চনত প্ৰতিষ্ঠিত, অসমত শিক্ষাৰ এটা প্ৰধান কেন্দ্ৰ হৈ পৰিছিল।"
+    "as": "কটন কলেজ, 1901 চনত প্ৰতিষ্ঠিত, অসমত শিক্ষাৰ এটা প্ৰধান কেন্দ্ৰ হৈ পৰিছিল।"
    }
   },
   {
@@ -22697,25 +22697,25 @@ module.exports = {
    "options": [
     {
      "en": "1948 CE",
-     "as": "১৯৪৮ খ্ৰীষ্টাব্দ"
+     "as": "1948 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1947 CE",
-     "as": "১৯৪৭ খ্ৰীষ্টাব্দ"
+     "as": "1947 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1958 CE",
-     "as": "১৯৫৮ খ্ৰীষ্টাব্দ"
+     "as": "1958 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1968 CE",
-     "as": "১৯৬৮ খ্ৰীষ্টাব্দ"
+     "as": "1968 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Gauhati University was established in 1948, the first university in Assam.",
-    "as": "গুৱাহাটী বিশ্ববিদ্যালয় ১৯৪৮ চনত প্ৰতিষ্ঠা হৈছিল, অসমৰ প্ৰথম বিশ্ববিদ্যালয়।"
+    "as": "গুৱাহাটী বিশ্ববিদ্যালয় 1948 চনত প্ৰতিষ্ঠা হৈছিল, অসমৰ প্ৰথম বিশ্ববিদ্যালয়।"
    }
   },
   {
@@ -23202,7 +23202,7 @@ module.exports = {
    "id": "assam-history-modern-074",
    "q": {
     "en": "Which British-era act created the province of Assam as a separate administrative unit in 1912?",
-    "as": "১৯১২ চনত অসমক এটা পৃথক প্ৰশাসনিক একক হিচাপে সৃষ্টি কৰা ব্ৰিটিছ কালৰ আইন কোনটো?"
+    "as": "1912 চনত অসমক এটা পৃথক প্ৰশাসনিক একক হিচাপে সৃষ্টি কৰা ব্ৰিটিছ কালৰ আইন কোনটো?"
    },
    "options": [
     {
@@ -23225,7 +23225,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Assam was reconstituted as a separate province in 1912 after the annulment of the Partition of Bengal.",
-    "as": "বংগ বিভাজন বাতিলৰ পিছত ১৯১২ চনত অসম এটা পৃথক প্ৰদেশ হিচাপে পুনৰ্গঠিত হৈছিল।"
+    "as": "বংগ বিভাজন বাতিলৰ পিছত 1912 চনত অসম এটা পৃথক প্ৰদেশ হিচাপে পুনৰ্গঠিত হৈছিল।"
    }
   },
   {
@@ -23285,7 +23285,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The Phulaguri uprising of 1861 was an early peasant revolt against British taxation in Assam.",
-    "as": "১৮৬১ চনৰ ফুলগুৰি বিদ্ৰোহ ব্ৰিটিছ কৰৰ বিৰুদ্ধে অসমত এটা প্ৰাৰম্ভিক কৃষক বিদ্ৰোহ আছিল।"
+    "as": "1861 চনৰ ফুলগুৰি বিদ্ৰোহ ব্ৰিটিছ কৰৰ বিৰুদ্ধে অসমত এটা প্ৰাৰম্ভিক কৃষক বিদ্ৰোহ আছিল।"
    }
   },
   {
@@ -23297,25 +23297,25 @@ module.exports = {
    "options": [
     {
      "en": "1861 CE",
-     "as": "১৮৬১ খ্ৰীষ্টাব্দ"
+     "as": "1861 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1857 CE",
-     "as": "১৮৫৭ খ্ৰীষ্টাব্দ"
+     "as": "1857 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1871 CE",
-     "as": "১৮৭১ খ্ৰীষ্টাব্দ"
+     "as": "1871 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1881 CE",
-     "as": "১৮৮১ খ্ৰীষ্টাব্দ"
+     "as": "1881 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The Phulaguri uprising took place in 1861 against British taxation.",
-    "as": "ফুলগুৰি বিদ্ৰোহ ১৮৬১ চনত ব্ৰিটিছ কৰৰ বিৰুদ্ধে সংঘটিত হৈছিল।"
+    "as": "ফুলগুৰি বিদ্ৰোহ 1861 চনত ব্ৰিটিছ কৰৰ বিৰুদ্ধে সংঘটিত হৈছিল।"
    }
   },
   {
@@ -23417,25 +23417,25 @@ module.exports = {
    "options": [
     {
      "en": "1916",
-     "as": "১৯১৬"
+     "as": "1916"
     },
     {
      "en": "1926 (Pandu, Guwahati)",
-     "as": "১৯২৬ (পাণ্ডু, গুৱাহাটী)"
+     "as": "1926 (পাণ্ডু, গুৱাহাটী)"
     },
     {
      "en": "1936",
-     "as": "১৯৩৬"
+     "as": "1936"
     },
     {
      "en": "1946",
-     "as": "১৯৪৬"
+     "as": "1946"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The 1926 session of the Indian National Congress was held at Pandu, Guwahati, in Assam.",
-    "as": "ভাৰতীয় জাতীয় কংগ্ৰেছৰ ১৯২৬ চনৰ অধিৱেশন অসমৰ গুৱাহাটীৰ পাণ্ডুত অনুষ্ঠিত হৈছিল।"
+    "as": "ভাৰতীয় জাতীয় কংগ্ৰেছৰ 1926 চনৰ অধিৱেশন অসমৰ গুৱাহাটীৰ পাণ্ডুত অনুষ্ঠিত হৈছিল।"
    }
   },
   {
@@ -23447,32 +23447,32 @@ module.exports = {
    "options": [
     {
      "en": "The 1916 session",
-     "as": "১৯১৬ চনৰ অধিৱেশন"
+     "as": "1916 চনৰ অধিৱেশন"
     },
     {
      "en": "The 1936 session",
-     "as": "১৯৩৬ চনৰ অধিৱেশন"
+     "as": "1936 চনৰ অধিৱেশন"
     },
     {
      "en": "The 1946 session",
-     "as": "১৯৪৬ চনৰ অধিৱেশন"
+     "as": "1946 চনৰ অধিৱেশন"
     },
     {
      "en": "The 1926 session",
-     "as": "১৯২৬ চনৰ অধিৱেশন"
+     "as": "1926 চনৰ অধিৱেশন"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Indian National Congress held its 1926 session at Pandu near Guwahati in Assam.",
-    "as": "ভাৰতীয় জাতীয় কংগ্ৰেছে অসমৰ গুৱাহাটীৰ ওচৰত পাণ্ডুত ইয়াৰ ১৯২৬ চনৰ অধিৱেশন অনুষ্ঠিত কৰিছিল।"
+    "as": "ভাৰতীয় জাতীয় কংগ্ৰেছে অসমৰ গুৱাহাটীৰ ওচৰত পাণ্ডুত ইয়াৰ 1926 চনৰ অধিৱেশন অনুষ্ঠিত কৰিছিল।"
    }
   },
   {
    "id": "assam-history-modern-083",
    "q": {
     "en": "Who presided over the 1926 Indian National Congress session at Pandu?",
-    "as": "পাণ্ডুত ১৯২৬ চনৰ ভাৰতীয় জাতীয় কংগ্ৰেছ অধিৱেশনৰ সভাপতিত্ব কোনে কৰিছিল?"
+    "as": "পাণ্ডুত 1926 চনৰ ভাৰতীয় জাতীয় কংগ্ৰেছ অধিৱেশনৰ সভাপতিত্ব কোনে কৰিছিল?"
    },
    "options": [
     {
@@ -23495,7 +23495,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "S. Srinivasa Iyengar presided over the 1926 Congress session at Pandu, Assam.",
-    "as": "এছ. শ্ৰীনিৱাস আয়েংগাৰে অসমৰ পাণ্ডুত ১৯২৬ চনৰ কংগ্ৰেছ অধিৱেশনৰ সভাপতিত্ব কৰিছিল।"
+    "as": "এছ. শ্ৰীনিৱাস আয়েংগাৰে অসমৰ পাণ্ডুত 1926 চনৰ কংগ্ৰেছ অধিৱেশনৰ সভাপতিত্ব কৰিছিল।"
    }
   },
   {
@@ -23615,7 +23615,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Gopinath Bordoloi was posthumously awarded the Bharat Ratna in 1999.",
-    "as": "গোপীনাথ বৰদলৈক ১৯৯৯ চনত মৰণোত্তৰভাৱে ভাৰতৰত্ন প্ৰদান কৰা হৈছিল।"
+    "as": "গোপীনাথ বৰদলৈক 1999 চনত মৰণোত্তৰভাৱে ভাৰতৰত্ন প্ৰদান কৰা হৈছিল।"
    }
   },
   {
@@ -23675,7 +23675,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "The Cabinet Mission Plan of 1946 proposed grouping Assam with Bengal and Pakistan, which Bordoloi opposed.",
-    "as": "১৯৪৬ চনৰ কেবিনেট মিছন পৰিকল্পনাই অসমক বংগ আৰু পাকিস্তানৰ লগত সংযুক্ত কৰাৰ প্ৰস্তাৱ দিছিল, যাৰ বৰদলৈয়ে বিৰোধিতা কৰিছিল।"
+    "as": "1946 চনৰ কেবিনেট মিছন পৰিকল্পনাই অসমক বংগ আৰু পাকিস্তানৰ লগত সংযুক্ত কৰাৰ প্ৰস্তাৱ দিছিল, যাৰ বৰদলৈয়ে বিৰোধিতা কৰিছিল।"
    }
   },
   {
@@ -23712,7 +23712,7 @@ module.exports = {
    "id": "assam-history-modern-091",
    "q": {
     "en": "Which Assamese leader was the Chief Minister during the 1962 Chinese aggression?",
-    "as": "১৯৬২ চনৰ চীন আক্ৰমণৰ সময়ত অসমৰ মুখ্যমন্ত্ৰী কোন আছিল?"
+    "as": "1962 চনৰ চীন আক্ৰমণৰ সময়ত অসমৰ মুখ্যমন্ত্ৰী কোন আছিল?"
    },
    "options": [
     {
@@ -23735,7 +23735,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Bimala Prasad Chaliha was the Chief Minister of Assam during the 1962 Chinese aggression.",
-    "as": "১৯৬২ চনৰ চীন আক্ৰমণৰ সময়ত বিমলা প্ৰসাদ চলিহা অসমৰ মুখ্যমন্ত্ৰী আছিল।"
+    "as": "1962 চনৰ চীন আক্ৰমণৰ সময়ত বিমলা প্ৰসাদ চলিহা অসমৰ মুখ্যমন্ত্ৰী আছিল।"
    }
   },
   {
@@ -23795,14 +23795,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Hiteswar Saikia signed the Assam Accord in 1985 on behalf of the state government.",
-    "as": "হিতেশ্বৰ শইকীয়াই ১৯৮৫ চনত ৰাজ্য চৰকাৰৰ হৈ অসম চুক্তিত স্বাক্ষৰ কৰিছিল।"
+    "as": "হিতেশ্বৰ শইকীয়াই 1985 চনত ৰাজ্য চৰকাৰৰ হৈ অসম চুক্তিত স্বাক্ষৰ কৰিছিল।"
    }
   },
   {
    "id": "assam-history-modern-094",
    "q": {
     "en": "Who led the Assam Movement (1979-1985)?",
-    "as": "অসম আন্দোলন (১৯৭৯-১৯৮৫) কোনে নেতৃত্ব দিছিল?"
+    "as": "অসম আন্দোলন (1979-1985) কোনে নেতৃত্ব দিছিল?"
    },
    "options": [
     {
@@ -23837,25 +23837,25 @@ module.exports = {
    "options": [
     {
      "en": "1971 CE",
-     "as": "১৯৭১ খ্ৰীষ্টাব্দ"
+     "as": "1971 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1983 CE",
-     "as": "১৯৮৩ খ্ৰীষ্টাব্দ"
+     "as": "1983 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1979 CE",
-     "as": "১৯৭৯ খ্ৰীষ্টাব্দ"
+     "as": "1979 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1985 CE",
-     "as": "১৯৮৫ খ্ৰীষ্টাব্দ"
+     "as": "1985 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The Assam Movement began in 1979 against illegal immigration.",
-    "as": "অসম আন্দোলন ১৯৭৯ চনত অবৈধ অনুপ্ৰৱেশৰ বিৰুদ্ধে আৰম্ভ হৈছিল।"
+    "as": "অসম আন্দোলন 1979 চনত অবৈধ অনুপ্ৰৱেশৰ বিৰুদ্ধে আৰম্ভ হৈছিল।"
    }
   },
   {
@@ -23867,25 +23867,25 @@ module.exports = {
    "options": [
     {
      "en": "1979 CE",
-     "as": "১৯৭৯ খ্ৰীষ্টাব্দ"
+     "as": "1979 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1983 CE",
-     "as": "১৯৮৩ খ্ৰীষ্টাব্দ"
+     "as": "1983 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1985 CE",
-     "as": "১৯৮৫ খ্ৰীষ্টাব্দ"
+     "as": "1985 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1990 CE",
-     "as": "১৯৯০ খ্ৰীষ্টাব্দ"
+     "as": "1990 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The Assam Accord was signed on 15 August 1985, ending the Assam Movement.",
-    "as": "অসম চুক্তি ১৯৮৫ চনৰ ১৫ আগষ্টত স্বাক্ষৰিত হৈছিল, অসম আন্দোলন অন্ত কৰি।"
+    "as": "অসম চুক্তি 1985 চনৰ 15 আগষ্টত স্বাক্ষৰিত হৈছিল, অসম আন্দোলন অন্ত কৰি।"
    }
   },
   {
@@ -23915,7 +23915,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Prime Minister Rajiv Gandhi signed the Assam Accord in 1985.",
-    "as": "প্ৰধানমন্ত্ৰী ৰাজীৱ গান্ধীয়ে ১৯৮৫ চনত অসম চুক্তিত স্বাক্ষৰ কৰিছিল।"
+    "as": "প্ৰধানমন্ত্ৰী ৰাজীৱ গান্ধীয়ে 1985 চনত অসম চুক্তিত স্বাক্ষৰ কৰিছিল।"
    }
   },
   {
@@ -23927,25 +23927,25 @@ module.exports = {
    "options": [
     {
      "en": "15 August 1947",
-     "as": "১৫ আগষ্ট ১৯৪৭"
+     "as": "15 আগষ্ট 1947"
     },
     {
      "en": "1 January 1966",
-     "as": "১ জানুৱাৰী ১৯৬৬"
+     "as": "1 জানুৱাৰী 1966"
     },
     {
      "en": "25 March 1985",
-     "as": "২৫ মাৰ্চ ১৯৮৫"
+     "as": "25 মাৰ্চ 1985"
     },
     {
      "en": "25 March 1971",
-     "as": "২৫ মাৰ্চ ১৯৭১"
+     "as": "25 মাৰ্চ 1971"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Assam Accord set 25 March 1971 as the cut-off date for citizenship.",
-    "as": "অসম চুক্তিয়ে নাগৰিকত্বৰ বাবে ২৫ মাৰ্চ ১৯৭১ কটাৰী তাৰিখ হিচাপে নিৰ্ধাৰণ কৰিছিল।"
+    "as": "অসম চুক্তিয়ে নাগৰিকত্বৰ বাবে 25 মাৰ্চ 1971 কটাৰী তাৰিখ হিচাপে নিৰ্ধাৰণ কৰিছিল।"
    }
   },
   {
@@ -23982,7 +23982,7 @@ module.exports = {
    "id": "assam-history-modern-100",
    "q": {
     "en": "Which massacre during the Assam Movement took place in 1983?",
-    "as": "অসম আন্দোলনৰ সময়ত ১৯৮৩ চনত সংঘটিত হোৱা হত্যাকাণ্ড কোনটো?"
+    "as": "অসম আন্দোলনৰ সময়ত 1983 চনত সংঘটিত হোৱা হত্যাকাণ্ড কোনটো?"
    },
    "options": [
     {
@@ -24005,7 +24005,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "The Nellie massacre of 1983 was a tragic event during the Assam Movement.",
-    "as": "১৯৮৩ চনৰ নেলী হত্যাকাণ্ড অসম আন্দোলনৰ সময়ত এটা কৰুণ ঘটনা আছিল।"
+    "as": "1983 চনৰ নেলী হত্যাকাণ্ড অসম আন্দোলনৰ সময়ত এটা কৰুণ ঘটনা আছিল।"
    }
   },
   {
@@ -24095,7 +24095,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Prafulla Kumar Mahanta became Chief Minister of Assam after the Assam Accord in 1985.",
-    "as": "১৯৮৫ চনত অসম চুক্তিৰ পিছত প্ৰফুল্ল কুমাৰ মহন্ত অসমৰ মুখ্যমন্ত্ৰী হৈছিল।"
+    "as": "1985 চনত অসম চুক্তিৰ পিছত প্ৰফুল্ল কুমাৰ মহন্ত অসমৰ মুখ্যমন্ত্ৰী হৈছিল।"
    }
   },
   {
@@ -24137,25 +24137,25 @@ module.exports = {
    "options": [
     {
      "en": "1979 CE",
-     "as": "১৯৭৯ খ্ৰীষ্টাব্দ"
+     "as": "1979 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1983 CE",
-     "as": "১৯৮৩ খ্ৰীষ্টাব্দ"
+     "as": "1983 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1990 CE",
-     "as": "১৯৯০ খ্ৰীষ্টাব্দ"
+     "as": "1990 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1985 CE",
-     "as": "১৯৮৫ খ্ৰীষ্টাব্দ"
+     "as": "1985 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Asom Gana Parishad was formed in 1985 after the Assam Accord.",
-    "as": "অসম চুক্তিৰ পিছত ১৯৮৫ চনত অসম গণ পৰিষদ গঠিত হৈছিল।"
+    "as": "অসম চুক্তিৰ পিছত 1985 চনত অসম গণ পৰিষদ গঠিত হৈছিল।"
    }
   },
   {
@@ -24432,7 +24432,7 @@ module.exports = {
    "id": "assam-history-modern-115",
    "q": {
     "en": "Which Assamese leader served as Chief Minister in two separate terms, in 1983-85 and 1991-96?",
-    "as": "কোন অসমীয়া নেতাই ১৯৮৩-৮৫ আৰু ১৯৯১-৯৬ চনত দুটা সুকীয়া কাৰ্যকালত মুখ্যমন্ত্ৰী আছিল?"
+    "as": "কোন অসমীয়া নেতাই 1983-85 আৰু 1991-96 চনত দুটা সুকীয়া কাৰ্যকালত মুখ্যমন্ত্ৰী আছিল?"
    },
    "options": [
     {
@@ -24455,7 +24455,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Hiteswar Saikia held the office in 1983-85 and again in 1991-96; the longest-serving Chief Minister is Tarun Gogoi (2001-2016).",
-    "as": "হিতেশ্বৰ শইকীয়াই ১৯৮৩-৮৫ আৰু পুনৰ ১৯৯১-৯৬ চনত মুখ্যমন্ত্ৰী আছিল; সৰ্বাধিক দিন মুখ্যমন্ত্ৰী আছিল তৰুণ গগৈ (২০০১-২০১৬)।"
+    "as": "হিতেশ্বৰ শইকীয়াই 1983-85 আৰু পুনৰ 1991-96 চনত মুখ্যমন্ত্ৰী আছিল; সৰ্বাধিক দিন মুখ্যমন্ত্ৰী আছিল তৰুণ গগৈ (2001-2016)।"
    }
   },
   {
@@ -24695,7 +24695,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Joymoti (1935), directed by Jyoti Prasad Agarwala, was the first Assamese film.",
-    "as": "জয়মতী (১৯৩৫), জ্যোতিপ্ৰসাদ আগৰৱালাৰ পৰিচালনাত, প্ৰথম অসমীয়া চলচ্চিত্ৰ আছিল।"
+    "as": "জয়মতী (1935), জ্যোতিপ্ৰসাদ আগৰৱালাৰ পৰিচালনাত, প্ৰথম অসমীয়া চলচ্চিত্ৰ আছিল।"
    }
   },
   {
@@ -24707,25 +24707,25 @@ module.exports = {
    "options": [
     {
      "en": "1925 CE",
-     "as": "১৯২৫ খ্ৰীষ্টাব্দ"
+     "as": "1925 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1945 CE",
-     "as": "১৯৪৫ খ্ৰীষ্টাব্দ"
+     "as": "1945 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1955 CE",
-     "as": "১৯৫৫ খ্ৰীষ্টাব্দ"
+     "as": "1955 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1935 CE",
-     "as": "১৯৩৫ খ্ৰীষ্টাব্দ"
+     "as": "1935 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Joymoti, the first Assamese film, was released in 1935.",
-    "as": "জয়মতী, প্ৰথম অসমীয়া চলচ্চিত্ৰ, ১৯৩৫ চনত মুক্তি লাভ কৰিছিল।"
+    "as": "জয়মতী, প্ৰথম অসমীয়া চলচ্চিত্ৰ, 1935 চনত মুক্তি লাভ কৰিছিল।"
    }
   },
   {
@@ -25037,25 +25037,25 @@ module.exports = {
    "options": [
     {
      "en": "1907 CE",
-     "as": "১৯০৭ খ্ৰীষ্টাব্দ"
+     "as": "1907 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1927 CE",
-     "as": "১৯২৭ খ্ৰীষ্টাব্দ"
+     "as": "1927 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1917 CE",
-     "as": "১৯১৭ খ্ৰীষ্টাব্দ"
+     "as": "1917 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1937 CE",
-     "as": "১৯৩৭ খ্ৰীষ্টাব্দ"
+     "as": "1937 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The Assam Sahitya Sabha was founded in 1917 for the promotion of Assamese language and literature.",
-    "as": "অসমীয়া ভাষা আৰু সাহিত্যৰ প্ৰচাৰৰ বাবে অসম সাহিত্য সভা ১৯১৭ চনত প্ৰতিষ্ঠা কৰা হৈছিল।"
+    "as": "অসমীয়া ভাষা আৰু সাহিত্যৰ প্ৰচাৰৰ বাবে অসম সাহিত্য সভা 1917 চনত প্ৰতিষ্ঠা কৰা হৈছিল।"
    }
   },
   {
@@ -25115,14 +25115,14 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Bimala Prasad Chaliha was the Chief Minister of Assam when Nagaland was created in 1963.",
-    "as": "১৯৬৩ চনত নাগালেণ্ড সৃষ্টিৰ সময়ত বিমলা প্ৰসাদ চলিহা অসমৰ মুখ্যমন্ত্ৰী আছিল।"
+    "as": "1963 চনত নাগালেণ্ড সৃষ্টিৰ সময়ত বিমলা প্ৰসাদ চলিহা অসমৰ মুখ্যমন্ত্ৰী আছিল।"
    }
   },
   {
    "id": "assam-history-modern-138",
    "q": {
     "en": "Which Assamese leader was Chief Minister of Assam from 1957 to 1970?",
-    "as": "কোন অসমীয়া নেতা ১৯৫৭ চনৰ পৰা ১৯৭০ চনলৈ অসমৰ মুখ্যমন্ত্ৰী আছিল?"
+    "as": "কোন অসমীয়া নেতা 1957 চনৰ পৰা 1970 চনলৈ অসমৰ মুখ্যমন্ত্ৰী আছিল?"
    },
    "options": [
     {
@@ -25145,7 +25145,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Bimala Prasad Chaliha was Chief Minister from December 1957 to November 1970.",
-    "as": "বিমলা প্ৰসাদ চলিহা ১৯৫৭ চনৰ ডিচেম্বৰৰ পৰা ১৯৭০ চনৰ নৱেম্বৰলৈ মুখ্যমন্ত্ৰী আছিল।"
+    "as": "বিমলা প্ৰসাদ চলিহা 1957 চনৰ ডিচেম্বৰৰ পৰা 1970 চনৰ নৱেম্বৰলৈ মুখ্যমন্ত্ৰী আছিল।"
    }
   },
   {
@@ -25157,25 +25157,25 @@ module.exports = {
    "options": [
     {
      "en": "1953 CE",
-     "as": "১৯৫৩ খ্ৰীষ্টাব্দ"
+     "as": "1953 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1973 CE",
-     "as": "১৯৭৩ খ্ৰীষ্টাব্দ"
+     "as": "1973 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1963 CE",
-     "as": "১৯৬৩ খ্ৰীষ্টাব্দ"
+     "as": "1963 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1983 CE",
-     "as": "১৯৮৩ খ্ৰীষ্টাব্দ"
+     "as": "1983 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Nagaland was separated from Assam and became a state in 1963.",
-    "as": "নাগালেণ্ড অসমৰ পৰা পৃথক কৰি ১৯৬৩ চনত এটা ৰাজ্য হৈছিল।"
+    "as": "নাগালেণ্ড অসমৰ পৰা পৃথক কৰি 1963 চনত এটা ৰাজ্য হৈছিল।"
    }
   },
   {
@@ -25187,25 +25187,25 @@ module.exports = {
    "options": [
     {
      "en": "1962 CE",
-     "as": "১৯৬২ খ্ৰীষ্টাব্দ"
+     "as": "1962 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1982 CE",
-     "as": "১৯৮২ খ্ৰীষ্টাব্দ"
+     "as": "1982 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1972 CE",
-     "as": "১৯৭২ খ্ৰীষ্টাব্দ"
+     "as": "1972 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1992 CE",
-     "as": "১৯৯২ খ্ৰীষ্টাব্দ"
+     "as": "1992 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Meghalaya was separated from Assam and became a state in 1972.",
-    "as": "মেঘালয় অসমৰ পৰা পৃথক কৰি ১৯৭২ চনত এটা ৰাজ্য হৈছিল।"
+    "as": "মেঘালয় অসমৰ পৰা পৃথক কৰি 1972 চনত এটা ৰাজ্য হৈছিল।"
    }
   },
   {
@@ -25217,25 +25217,25 @@ module.exports = {
    "options": [
     {
      "en": "1962 CE",
-     "as": "১৯৬২ খ্ৰীষ্টাব্দ"
+     "as": "1962 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1982 CE",
-     "as": "১৯৮২ খ্ৰীষ্টাব্দ"
+     "as": "1982 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1972 CE",
-     "as": "১৯৭২ খ্ৰীষ্টাব্দ"
+     "as": "1972 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1987 CE",
-     "as": "১৯৮৭ খ্ৰীষ্টাব্দ"
+     "as": "1987 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Mizoram was separated from Assam in 1972 and became a full state in 1987.",
-    "as": "মিজোৰাম ১৯৭২ চনত অসমৰ পৰা পৃথক কৰা হৈছিল আৰু ১৯৮৭ চনত পূৰ্ণ ৰাজ্য হৈছিল।"
+    "as": "মিজোৰাম 1972 চনত অসমৰ পৰা পৃথক কৰা হৈছিল আৰু 1987 চনত পূৰ্ণ ৰাজ্য হৈছিল।"
    }
   },
   {
@@ -25247,25 +25247,25 @@ module.exports = {
    "options": [
     {
      "en": "1962 CE",
-     "as": "১৯৬২ খ্ৰীষ্টাব্দ"
+     "as": "1962 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1982 CE",
-     "as": "১৯৮২ খ্ৰীষ্টাব্দ"
+     "as": "1982 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1987 CE",
-     "as": "১৯৮৭ খ্ৰীষ্টাব্দ"
+     "as": "1987 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1972 CE",
-     "as": "১৯৭২ খ্ৰীষ্টাব্দ"
+     "as": "1972 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Arunachal Pradesh (then NEFA) was separated from Assam's administration in 1972.",
-    "as": "অৰুণাচল প্ৰদেশ (তেতিয়াৰ নেফা) ১৯৭২ চনত অসমৰ প্ৰশাসনৰ পৰা পৃথক কৰা হৈছিল।"
+    "as": "অৰুণাচল প্ৰদেশ (তেতিয়াৰ নেফা) 1972 চনত অসমৰ প্ৰশাসনৰ পৰা পৃথক কৰা হৈছিল।"
    }
   },
   {
@@ -25295,14 +25295,14 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Sarat Chandra Sinha was the Chief Minister of Assam when Arunachal Pradesh was separated in 1972.",
-    "as": "১৯৭২ চনত অৰুণাচল প্ৰদেশ পৃথক কৰাৰ সময়ত সৰৎ চন্দ্ৰ সিংহ অসমৰ মুখ্যমন্ত্ৰী আছিল।"
+    "as": "1972 চনত অৰুণাচল প্ৰদেশ পৃথক কৰাৰ সময়ত সৰৎ চন্দ্ৰ সিংহ অসমৰ মুখ্যমন্ত্ৰী আছিল।"
    }
   },
   {
    "id": "assam-history-modern-144",
    "q": {
     "en": "Which Assamese leader was the Chief Minister of Assam in the 1970s?",
-    "as": "১৯৭০ৰ দশকত অসমৰ মুখ্যমন্ত্ৰী কোন আছিল?"
+    "as": "1970ৰ দশকত অসমৰ মুখ্যমন্ত্ৰী কোন আছিল?"
    },
    "options": [
     {
@@ -25325,7 +25325,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Sarat Chandra Sinha was the Chief Minister of Assam in the early 1970s.",
-    "as": "১৯৭০ৰ দশকৰ আৰম্ভণিতে সৰৎ চন্দ্ৰ সিংহ অসমৰ মুখ্যমন্ত্ৰী আছিল।"
+    "as": "1970ৰ দশকৰ আৰম্ভণিতে সৰৎ চন্দ্ৰ সিংহ অসমৰ মুখ্যমন্ত্ৰী আছিল।"
    }
   },
   {
@@ -25385,7 +25385,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Bishnuram Medhi, Chief Minister of Assam in 1951-57, was Governor of Madras from 1958 to 1964.",
-    "as": "অসমৰ ১৯৫১-৫৭ চনৰ মুখ্যমন্ত্ৰী বিষ্ণুৰাম মেধি ১৯৫৮-১৯৬৪ চনলৈ মাদ্ৰাজৰ ৰাজ্যপাল আছিল।"
+    "as": "অসমৰ 1951-57 চনৰ মুখ্যমন্ত্ৰী বিষ্ণুৰাম মেধি 1958-1964 চনলৈ মাদ্ৰাজৰ ৰাজ্যপাল আছিল।"
    }
   },
   {
@@ -25422,7 +25422,7 @@ module.exports = {
    "id": "assam-history-modern-148",
    "q": {
     "en": "Which Assamese leader was the Chief Minister during the 1962 war and the creation of Nagaland?",
-    "as": "১৯৬২ চনৰ যুদ্ধ আৰু নাগালেণ্ড সৃষ্টিৰ সময়ত অসমৰ মুখ্যমন্ত্ৰী কোন আছিল?"
+    "as": "1962 চনৰ যুদ্ধ আৰু নাগালেণ্ড সৃষ্টিৰ সময়ত অসমৰ মুখ্যমন্ত্ৰী কোন আছিল?"
    },
    "options": [
     {
@@ -25445,14 +25445,14 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Bimala Prasad Chaliha was Chief Minister during the 1962 war and the creation of Nagaland.",
-    "as": "১৯৬২ চনৰ যুদ্ধ আৰু নাগালেণ্ড সৃষ্টিৰ সময়ত বিমলা প্ৰসাদ চলিহা মুখ্যমন্ত্ৰী আছিল।"
+    "as": "1962 চনৰ যুদ্ধ আৰু নাগালেণ্ড সৃষ্টিৰ সময়ত বিমলা প্ৰসাদ চলিহা মুখ্যমন্ত্ৰী আছিল।"
    }
   },
   {
    "id": "assam-history-modern-149",
    "q": {
     "en": "Which Assamese leader was known for his role in the 1962 Chinese aggression relief efforts?",
-    "as": "১৯৬২ চনৰ চীন আক্ৰমণৰ সাহায্য কাৰ্যত ভূমিকাৰ বাবে কোন অসমীয়া নেতা জনাজাত?"
+    "as": "1962 চনৰ চীন আক্ৰমণৰ সাহায্য কাৰ্যত ভূমিকাৰ বাবে কোন অসমীয়া নেতা জনাজাত?"
    },
    "options": [
     {
@@ -25475,14 +25475,14 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Bimala Prasad Chaliha led Assam's relief and defence efforts during the 1962 Chinese aggression.",
-    "as": "১৯৬২ চনৰ চীন আক্ৰমণৰ সময়ত বিমলা প্ৰসাদ চলিহাই অসমৰ সাহায্য আৰু প্ৰতিৰক্ষা কাৰ্যৰ নেতৃত্ব দিছিল।"
+    "as": "1962 চনৰ চীন আক্ৰমণৰ সময়ত বিমলা প্ৰসাদ চলিহাই অসমৰ সাহায্য আৰু প্ৰতিৰক্ষা কাৰ্যৰ নেতৃত্ব দিছিল।"
    }
   },
   {
    "id": "assam-history-modern-150",
    "q": {
     "en": "Which Assamese leader was the Chief Minister of Assam during the 1971 Bangladesh Liberation War?",
-    "as": "১৯৭১ চনৰ বাংলাদেশ মুক্তি যুদ্ধৰ সময়ত অসমৰ মুখ্যমন্ত্ৰী কোন আছিল?"
+    "as": "1971 চনৰ বাংলাদেশ মুক্তি যুদ্ধৰ সময়ত অসমৰ মুখ্যমন্ত্ৰী কোন আছিল?"
    },
    "options": [
     {
@@ -25505,14 +25505,14 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Mahendra Mohan Choudhury was Chief Minister from November 1970 to January 1972, covering the 1971 war.",
-    "as": "মহেন্দ্ৰ মোহন চৌধুৰী ১৯৭০ চনৰ নৱেম্বৰৰ পৰা ১৯৭২ চনৰ জানুৱাৰীলৈ মুখ্যমন্ত্ৰী আছিল, ১৯৭১ যুদ্ধৰ সময়ত।"
+    "as": "মহেন্দ্ৰ মোহন চৌধুৰী 1970 চনৰ নৱেম্বৰৰ পৰা 1972 চনৰ জানুৱাৰীলৈ মুখ্যমন্ত্ৰী আছিল, 1971 যুদ্ধৰ সময়ত।"
    }
   },
   {
    "id": "assam-history-modern-151",
    "q": {
     "en": "Which Assamese city received many refugees during the 1971 Bangladesh Liberation War?",
-    "as": "১৯৭১ চনৰ বাংলাদেশ মুক্তি যুদ্ধৰ সময়ত অসমৰ কোন চহৰে বহু শৰণাৰ্থী লাভ কৰিছিল?"
+    "as": "1971 চনৰ বাংলাদেশ মুক্তি যুদ্ধৰ সময়ত অসমৰ কোন চহৰে বহু শৰণাৰ্থী লাভ কৰিছিল?"
    },
    "options": [
     {
@@ -25535,14 +25535,14 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Silchar and other Barak valley towns received many refugees during the 1971 war.",
-    "as": "১৯৭১ চনৰ যুদ্ধত শিলচৰ আৰু আন বৰাক উপত্যকাৰ চহৰে বহু শৰণাৰ্থী লাভ কৰিছিল।"
+    "as": "1971 চনৰ যুদ্ধত শিলচৰ আৰু আন বৰাক উপত্যকাৰ চহৰে বহু শৰণাৰ্থী লাভ কৰিছিল।"
    }
   },
   {
    "id": "assam-history-modern-152",
    "q": {
     "en": "Which Assamese leader worked for the rehabilitation of refugees after 1971?",
-    "as": "১৯৭১ চনৰ পিছত শৰণাৰ্থী পুনৰ্বাসনৰ বাবে কাম কৰা অসমীয়া নেতা কোন?"
+    "as": "1971 চনৰ পিছত শৰণাৰ্থী পুনৰ্বাসনৰ বাবে কাম কৰা অসমীয়া নেতা কোন?"
    },
    "options": [
     {
@@ -25565,7 +25565,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Sarat Chandra Sinha's government worked for the rehabilitation of refugees after 1971.",
-    "as": "১৯৭১ চনৰ পিছত সৰৎ চন্দ্ৰ সিংহৰ চৰকাৰে শৰণাৰ্থী পুনৰ্বাসনৰ বাবে কাম কৰিছিল।"
+    "as": "1971 চনৰ পিছত সৰৎ চন্দ্ৰ সিংহৰ চৰকাৰে শৰণাৰ্থী পুনৰ্বাসনৰ বাবে কাম কৰিছিল।"
    }
   },
   {
@@ -25602,7 +25602,7 @@ module.exports = {
    "id": "assam-history-modern-154",
    "q": {
     "en": "Which Assamese leader is remembered for his role in the 1942 Quit India Movement in Assam?",
-    "as": "অসমত ১৯৪২ চনৰ ভাৰত ছাড়ো আন্দোলনত ভূমিকাৰ বাবে কোন অসমীয়া নেতা স্মৰণ কৰা হয়?"
+    "as": "অসমত 1942 চনৰ ভাৰত ছাড়ো আন্দোলনত ভূমিকাৰ বাবে কোন অসমীয়া নেতা স্মৰণ কৰা হয়?"
    },
    "options": [
     {
@@ -25655,7 +25655,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Dispur became the capital in 1973, when Sarat Chandra Sinha was Chief Minister.",
-    "as": "১৯৭৩ চনত দিছপুৰ ৰাজধানী হয়, সেই সময়ত সৰৎ চন্দ্ৰ সিংহ মুখ্যমন্ত্ৰী আছিল।"
+    "as": "1973 চনত দিছপুৰ ৰাজধানী হয়, সেই সময়ত সৰৎ চন্দ্ৰ সিংহ মুখ্যমন্ত্ৰী আছিল।"
    }
   },
   {
@@ -25697,25 +25697,25 @@ module.exports = {
    "options": [
     {
      "en": "1963 CE",
-     "as": "১৯৬৩ খ্ৰীষ্টাব্দ"
+     "as": "1963 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1973 CE",
-     "as": "১৯৭৩ খ্ৰীষ্টাব্দ"
+     "as": "1973 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1983 CE",
-     "as": "১৯৮৩ খ্ৰীষ্টাব্দ"
+     "as": "1983 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1993 CE",
-     "as": "১৯৯৩ খ্ৰীষ্টাব্দ"
+     "as": "1993 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Dispur became the capital of Assam in 1973 after Shillong became the capital of Meghalaya.",
-    "as": "শ্বিলং মেঘালয়ৰ ৰাজধানী হোৱাৰ পিছত ১৯৭৩ চনত দিছপুৰ অসমৰ ৰাজধানী হৈছিল।"
+    "as": "শ্বিলং মেঘালয়ৰ ৰাজধানী হোৱাৰ পিছত 1973 চনত দিছপুৰ অসমৰ ৰাজধানী হৈছিল।"
    }
   },
   {
@@ -25745,7 +25745,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Sarat Chandra Sinha was the Chief Minister when Dispur became the capital of Assam in 1973.",
-    "as": "১৯৭৩ চনত দিছপুৰ অসমৰ ৰাজধানী হোৱাৰ সময়ত সৰৎ চন্দ্ৰ সিংহ মুখ্যমন্ত্ৰী আছিল।"
+    "as": "1973 চনত দিছপুৰ অসমৰ ৰাজধানী হোৱাৰ সময়ত সৰৎ চন্দ্ৰ সিংহ মুখ্যমন্ত্ৰী আছিল।"
    }
   },
   {
@@ -25877,25 +25877,25 @@ module.exports = {
    "options": [
     {
      "en": "1945 CE",
-     "as": "১৯৪৫ খ্ৰীষ্টাব্দ"
+     "as": "1945 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1947 CE",
-     "as": "১৯৪৭ খ্ৰীষ্টাব্দ"
+     "as": "1947 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1950 CE",
-     "as": "১৯৫০ খ্ৰীষ্টাব্দ"
+     "as": "1950 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1942 CE",
-     "as": "১৯৪২ খ্ৰীষ্টাব্দ"
+     "as": "1942 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "India gained independence in 1947, ending British rule in Assam.",
-    "as": "ভাৰতে ১৯৪৭ চনত স্বাধীনতা লাভ কৰিছিল, অসমত ব্ৰিটিছ শাসন অন্ত কৰি।"
+    "as": "ভাৰতে 1947 চনত স্বাধীনতা লাভ কৰিছিল, অসমত ব্ৰিটিছ শাসন অন্ত কৰি।"
    }
   },
   {
@@ -25925,7 +25925,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Gopinath Bordoloi became the first Chief Minister of independent Assam in 1947.",
-    "as": "১৯৪৭ চনত গোপীনাথ বৰদলৈ স্বাধীন অসমৰ প্ৰথম মুখ্যমন্ত্ৰী হৈছিল।"
+    "as": "1947 চনত গোপীনাথ বৰদলৈ স্বাধীন অসমৰ প্ৰথম মুখ্যমন্ত্ৰী হৈছিল।"
    }
   },
   {
@@ -25937,25 +25937,25 @@ module.exports = {
    "options": [
     {
      "en": "1937 CE",
-     "as": "১৯৩৭ খ্ৰীষ্টাব্দ"
+     "as": "1937 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1957 CE",
-     "as": "১৯৫৭ খ্ৰীষ্টাব্দ"
+     "as": "1957 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1947 CE",
-     "as": "১৯৪৭ খ্ৰীষ্টাব্দ"
+     "as": "1947 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1967 CE",
-     "as": "১৯৬৭ খ্ৰীষ্টাব্দ"
+     "as": "1967 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The Assam Medical College at Dibrugarh was established in 1947, the first medical college in Assam.",
-    "as": "ডিব্ৰুগড়ৰ অসম মেডিকেল কলেজ ১৯৪৭ চনত প্ৰতিষ্ঠা হৈছিল, অসমৰ প্ৰথম মেডিকেল কলেজ।"
+    "as": "ডিব্ৰুগড়ৰ অসম মেডিকেল কলেজ 1947 চনত প্ৰতিষ্ঠা হৈছিল, অসমৰ প্ৰথম মেডিকেল কলেজ।"
    }
   },
   {
@@ -25985,7 +25985,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The Assam Medical College at Dibrugarh, established in 1947, was the first medical college in Assam.",
-    "as": "১৯৪৭ চনত প্ৰতিষ্ঠিত ডিব্ৰুগড়ৰ অসম মেডিকেল কলেজ অসমৰ প্ৰথম মেডিকেল কলেজ আছিল।"
+    "as": "1947 চনত প্ৰতিষ্ঠিত ডিব্ৰুগড়ৰ অসম মেডিকেল কলেজ অসমৰ প্ৰথম মেডিকেল কলেজ আছিল।"
    }
   },
   {
@@ -26015,7 +26015,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Gauhati University, established in 1948, was the first university in Assam.",
-    "as": "১৯৪৮ চনত প্ৰতিষ্ঠিত গুৱাহাটী বিশ্ববিদ্যালয় অসমৰ প্ৰথম বিশ্ববিদ্যালয় আছিল।"
+    "as": "1948 চনত প্ৰতিষ্ঠিত গুৱাহাটী বিশ্ববিদ্যালয় অসমৰ প্ৰথম বিশ্ববিদ্যালয় আছিল।"
    }
   },
   {
@@ -26027,25 +26027,25 @@ module.exports = {
    "options": [
     {
      "en": "1955 CE",
-     "as": "১৯৫৫ খ্ৰীষ্টাব্দ"
+     "as": "1955 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1965 CE",
-     "as": "১৯৬৫ খ্ৰীষ্টাব্দ"
+     "as": "1965 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1975 CE",
-     "as": "১৯৭৫ খ্ৰীষ্টাব্দ"
+     "as": "1975 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1985 CE",
-     "as": "১৯৮৫ খ্ৰীষ্টাব্দ"
+     "as": "1985 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Dibrugarh University was established in 1965, the second university in Assam.",
-    "as": "ডিব্ৰুগড় বিশ্ববিদ্যালয় ১৯৬৫ চনত প্ৰতিষ্ঠা হৈছিল, অসমৰ দ্বিতীয় বিশ্ববিদ্যালয়।"
+    "as": "ডিব্ৰুগড় বিশ্ববিদ্যালয় 1965 চনত প্ৰতিষ্ঠা হৈছিল, অসমৰ দ্বিতীয় বিশ্ববিদ্যালয়।"
    }
   },
   {
@@ -26057,25 +26057,25 @@ module.exports = {
    "options": [
     {
      "en": "1959 CE",
-     "as": "১৯৫৯ খ্ৰীষ্টাব্দ"
+     "as": "1959 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1969 CE",
-     "as": "১৯৬৯ খ্ৰীষ্টাব্দ"
+     "as": "1969 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1979 CE",
-     "as": "১৯৭৯ খ্ৰীষ্টাব্দ"
+     "as": "1979 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1989 CE",
-     "as": "১৯৮৯ খ্ৰীষ্টাব্দ"
+     "as": "1989 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The Assam Agricultural University was established in 1969 at Jorhat.",
-    "as": "অসম কৃষি বিশ্ববিদ্যালয় ১৯৬৯ চনত যোৰহাটত প্ৰতিষ্ঠা হৈছিল।"
+    "as": "অসম কৃষি বিশ্ববিদ্যালয় 1969 চনত যোৰহাটত প্ৰতিষ্ঠা হৈছিল।"
    }
   },
   {
@@ -26087,25 +26087,25 @@ module.exports = {
    "options": [
     {
      "en": "1984 CE",
-     "as": "১৯৮৪ খ্ৰীষ্টাব্দ"
+     "as": "1984 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "2004 CE",
-     "as": "২০০৪ খ্ৰীষ্টাব্দ"
+     "as": "2004 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "2014 CE",
-     "as": "২০১৪ খ্ৰীষ্টাব্দ"
+     "as": "2014 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1994 CE",
-     "as": "১৯৯৪ খ্ৰীষ্টাব্দ"
+     "as": "1994 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Tezpur University was established in 1994 as a central university.",
-    "as": "তেজপুৰ বিশ্ববিদ্যালয় ১৯৯৪ চনত এটা কেন্দ্ৰীয় বিশ্ববিদ্যালয় হিচাপে প্ৰতিষ্ঠা হৈছিল।"
+    "as": "তেজপুৰ বিশ্ববিদ্যালয় 1994 চনত এটা কেন্দ্ৰীয় বিশ্ববিদ্যালয় হিচাপে প্ৰতিষ্ঠা হৈছিল।"
    }
   },
   {
@@ -26357,25 +26357,25 @@ module.exports = {
    "options": [
     {
      "en": "1993 CE",
-     "as": "১৯৯৩ খ্ৰীষ্টাব্দ"
+     "as": "1993 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "2003 CE",
-     "as": "২০০৩ খ্ৰীষ্টাব্দ"
+     "as": "2003 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1983 CE",
-     "as": "১৯৮৩ খ্ৰীষ্টাব্দ"
+     "as": "1983 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "2013 CE",
-     "as": "২০১৩ খ্ৰীষ্টাব্দ"
+     "as": "2013 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The Bodoland Territorial Council was created in 2003 after the Bodo Accord.",
-    "as": "বড়ো চুক্তিৰ পিছত ২০০৩ চনত বড়োলেণ্ড টেৰিটৰিয়েল কাউন্সিল সৃষ্টি কৰা হৈছিল।"
+    "as": "বড়ো চুক্তিৰ পিছত 2003 চনত বড়োলেণ্ড টেৰিটৰিয়েল কাউন্সিল সৃষ্টি কৰা হৈছিল।"
    }
   },
   {
@@ -26387,7 +26387,7 @@ module.exports = {
    "options": [
     {
      "en": "The Assam Accord of 1985",
-     "as": "১৯৮৫ চনৰ অসম চুক্তি"
+     "as": "1985 চনৰ অসম চুক্তি"
     },
     {
      "en": "The Mizo Accord",
@@ -26395,7 +26395,7 @@ module.exports = {
     },
     {
      "en": "The Bodo Accord of 2003",
-     "as": "২০০৩ চনৰ বড়ো চুক্তি"
+     "as": "2003 চনৰ বড়ো চুক্তি"
     },
     {
      "en": "The Naga Accord",
@@ -26405,7 +26405,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The Bodo Accord of 2003 led to the creation of the Bodoland Territorial Council.",
-    "as": "২০০৩ চনৰ বড়ো চুক্তিয়ে বড়োলেণ্ড টেৰিটৰিয়েল কাউন্সিল সৃষ্টিলৈ লৈ গৈছিল।"
+    "as": "2003 চনৰ বড়ো চুক্তিয়ে বড়োলেণ্ড টেৰিটৰিয়েল কাউন্সিল সৃষ্টিলৈ লৈ গৈছিল।"
    }
   },
   {
@@ -26477,25 +26477,25 @@ module.exports = {
    "options": [
     {
      "en": "1969 CE",
-     "as": "১৯৬৯ খ্ৰীষ্টাব্দ"
+     "as": "1969 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1989 CE",
-     "as": "১৯৮৯ খ্ৰীষ্টাব্দ"
+     "as": "1989 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1999 CE",
-     "as": "১৯৯৯ খ্ৰীষ্টাব্দ"
+     "as": "1999 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1979 CE",
-     "as": "১৯৭৯ খ্ৰীষ্টাব্দ"
+     "as": "1979 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "ULFA was formed in 1979 amid the Assam Movement.",
-    "as": "অসম আন্দোলনৰ মাজত ১৯৭৯ চনত উলফা গঠিত হৈছিল।"
+    "as": "অসম আন্দোলনৰ মাজত 1979 চনত উলফা গঠিত হৈছিল।"
    }
   },
   {
@@ -26657,25 +26657,25 @@ module.exports = {
    "options": [
     {
      "en": "1947 CE",
-     "as": "১৯৪৭ খ্ৰীষ্টাব্দ"
+     "as": "1947 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1970 CE",
-     "as": "১৯৭০ খ্ৰীষ্টাব্দ"
+     "as": "1970 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1980 CE",
-     "as": "১৯৮০ খ্ৰীষ্টাব্দ"
+     "as": "1980 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1960 CE",
-     "as": "১৯৬০ খ্ৰীষ্টাব্দ"
+     "as": "1960 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Assam Official Language Act of 1960 made Assamese the official language of Assam.",
-    "as": "১৯৬০ চনৰ অসম চৰকাৰী ভাষা আইনে অসমীয়াক অসমৰ চৰকাৰী ভাষা কৰিছিল।"
+    "as": "1960 চনৰ অসম চৰকাৰী ভাষা আইনে অসমীয়াক অসমৰ চৰকাৰী ভাষা কৰিছিল।"
    }
   },
   {
@@ -26699,20 +26699,20 @@ module.exports = {
     },
     {
      "en": "The Assam Official Language Act, 1960",
-     "as": "অসম চৰকাৰী ভাষা আইন, ১৯৬০"
+     "as": "অসম চৰকাৰী ভাষা আইন, 1960"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Assam Official Language Act of 1960 made Assamese the official language of Assam.",
-    "as": "১৯৬০ চনৰ অসম চৰকাৰী ভাষা আইনে অসমীয়াক অসমৰ চৰকাৰী ভাষা কৰিছিল।"
+    "as": "1960 চনৰ অসম চৰকাৰী ভাষা আইনে অসমীয়াক অসমৰ চৰকাৰী ভাষা কৰিছিল।"
    }
   },
   {
    "id": "assam-history-modern-191",
    "q": {
     "en": "Which language movement took place in Assam in 1960?",
-    "as": "১৯৬০ চনত অসমত কোন ভাষা আন্দোলন সংঘটিত হৈছিল?"
+    "as": "1960 চনত অসমত কোন ভাষা আন্দোলন সংঘটিত হৈছিল?"
    },
    "options": [
     {
@@ -26735,14 +26735,14 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "The Assamese language movement of 1960 was for making Assamese the official language of Assam.",
-    "as": "১৯৬০ চনৰ অসমীয়া ভাষা আন্দোলন অসমীয়াক অসমৰ চৰকাৰী ভাষা কৰাৰ বাবে আছিল।"
+    "as": "1960 চনৰ অসমীয়া ভাষা আন্দোলন অসমীয়াক অসমৰ চৰকাৰী ভাষা কৰাৰ বাবে আছিল।"
    }
   },
   {
    "id": "assam-history-modern-192",
    "q": {
     "en": "Which valley of Assam protested against the Assamese language act of 1960?",
-    "as": "১৯৬০ চনৰ অসমীয়া ভাষা আইনৰ বিৰুদ্ধে অসমৰ কোন উপত্যকাই প্ৰতিবাদ কৰিছিল?"
+    "as": "1960 চনৰ অসমীয়া ভাষা আইনৰ বিৰুদ্ধে অসমৰ কোন উপত্যকাই প্ৰতিবাদ কৰিছিল?"
    },
    "options": [
     {
@@ -26765,14 +26765,14 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The Barak valley protested against the Assam Official Language Act of 1960, leading to the language movement there.",
-    "as": "বৰাক উপত্যকাই ১৯৬০ চনৰ অসম চৰকাৰী ভাষা আইনৰ বিৰুদ্ধে প্ৰতিবাদ কৰিছিল, তাত ভাষা আন্দোলনলৈ লৈ গৈ।"
+    "as": "বৰাক উপত্যকাই 1960 চনৰ অসম চৰকাৰী ভাষা আইনৰ বিৰুদ্ধে প্ৰতিবাদ কৰিছিল, তাত ভাষা আন্দোলনলৈ লৈ গৈ।"
    }
   },
   {
    "id": "assam-history-modern-193",
    "q": {
     "en": "Which incident in 1961 in the Barak valley was related to the language movement?",
-    "as": "বৰাক উপত্যকাত ১৯৬১ চনৰ কোন ঘটনা ভাষা আন্দোলনৰ লগত জড়িত আছিল?"
+    "as": "বৰাক উপত্যকাত 1961 চনৰ কোন ঘটনা ভাষা আন্দোলনৰ লগত জড়িত আছিল?"
    },
    "options": [
     {
@@ -26795,7 +26795,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "The Silchar railway station firing of 1961 occurred during the Barak valley language movement.",
-    "as": "১৯৬১ চনৰ শিলচৰ ৰে'ল ষ্টেচন গুলীবৰ্ষণ বৰাক উপত্যকাৰ ভাষা আন্দোলনৰ সময়ত সংঘটিত হৈছিল।"
+    "as": "1961 চনৰ শিলচৰ ৰে'ল ষ্টেচন গুলীবৰ্ষণ বৰাক উপত্যকাৰ ভাষা আন্দোলনৰ সময়ত সংঘটিত হৈছিল।"
    }
   },
   {
@@ -26807,25 +26807,25 @@ module.exports = {
    "options": [
     {
      "en": "1960 CE",
-     "as": "১৯৬০ খ্ৰীষ্টাব্দ"
+     "as": "1960 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1962 CE",
-     "as": "১৯৬২ খ্ৰীষ্টাব্দ"
+     "as": "1962 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1965 CE",
-     "as": "১৯৬৫ খ্ৰীষ্টাব্দ"
+     "as": "1965 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1961 CE",
-     "as": "১৯৬১ খ্ৰীষ্টাব্দ"
+     "as": "1961 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Silchar railway station firing took place in 1961 during the language movement in the Barak valley.",
-    "as": "বৰাক উপত্যকাৰ ভাষা আন্দোলনৰ সময়ত ১৯৬১ চনত শিলচৰ ৰে'ল ষ্টেচন গুলীবৰ্ষণ সংঘটিত হৈছিল।"
+    "as": "বৰাক উপত্যকাৰ ভাষা আন্দোলনৰ সময়ত 1961 চনত শিলচৰ ৰে'ল ষ্টেচন গুলীবৰ্ষণ সংঘটিত হৈছিল।"
    }
   },
   {
@@ -26897,32 +26897,32 @@ module.exports = {
    "options": [
     {
      "en": "1985 CE",
-     "as": "১৯৮৫ খ্ৰীষ্টাব্দ"
+     "as": "1985 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1975 CE",
-     "as": "১৯৭৫ খ্ৰীষ্টাব্দ"
+     "as": "1975 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1995 CE",
-     "as": "১৯৯৫ খ্ৰীষ্টাব্দ"
+     "as": "1995 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "2003 CE",
-     "as": "২০০৩ খ্ৰীষ্টাব্দ"
+     "as": "2003 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Bodo was made an associate official language of Assam following the Assam Accord in 1985.",
-    "as": "১৯৮৫ চনৰ অসম চুক্তিৰ পিছত বড়োক অসমৰ সহযোগী চৰকাৰী ভাষা কৰা হৈছিল।"
+    "as": "1985 চনৰ অসম চুক্তিৰ পিছত বড়োক অসমৰ সহযোগী চৰকাৰী ভাষা কৰা হৈছিল।"
    }
   },
   {
    "id": "assam-history-modern-198",
    "q": {
     "en": "Which Assamese movement took place in 1972 for the rights of the people of the plains tribes?",
-    "as": "১৯৭২ চনত সমভূমি জনজাতিৰ লোকসকলৰ অধিকাৰৰ বাবে কোন অসমীয়া আন্দোলন সংঘটিত হৈছিল?"
+    "as": "1972 চনত সমভূমি জনজাতিৰ লোকসকলৰ অধিকাৰৰ বাবে কোন অসমীয়া আন্দোলন সংঘটিত হৈছিল?"
    },
    "options": [
     {
@@ -26945,7 +26945,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "The plains tribes movement of 1972 demanded rights and recognition for the plains tribal communities of Assam.",
-    "as": "১৯৭২ চনৰ সমভূমি জনজাতি আন্দোলনে অসমৰ সমভূমি জনজাতি সমাজসমূহৰ অধিকাৰ আৰু স্বীকৃতি দাবী কৰিছিল।"
+    "as": "1972 চনৰ সমভূমি জনজাতি আন্দোলনে অসমৰ সমভূমি জনজাতি সমাজসমূহৰ অধিকাৰ আৰু স্বীকৃতি দাবী কৰিছিল।"
    }
   },
   {
@@ -27012,7 +27012,7 @@ module.exports = {
    "id": "assam-history-modern-201",
    "q": {
     "en": "Which Assamese community demanded Scheduled Tribe status in the 1980s and 1990s?",
-    "as": "১৯৮০ আৰু ১৯৯০ৰ দশকত কোন অসমীয়া সমাজে অনুসূচিত জনজাতি মৰ্যাদা দাবী কৰিছিল?"
+    "as": "1980 আৰু 1990ৰ দশকত কোন অসমীয়া সমাজে অনুসূচিত জনজাতি মৰ্যাদা দাবী কৰিছিল?"
    },
    "options": [
     {
@@ -27035,7 +27035,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Communities such as the Ahoms demanded Scheduled Tribe status in Assam in the 1980s and 1990s.",
-    "as": "আহোমৰ দৰে সমাজে ১৯৮০ আৰু ১৯৯০ৰ দশকত অসমত অনুসূচিত জনজাতি মৰ্যাদা দাবী কৰিছিল।"
+    "as": "আহোমৰ দৰে সমাজে 1980 আৰু 1990ৰ দশকত অসমত অনুসূচিত জনজাতি মৰ্যাদা দাবী কৰিছিল।"
    }
   },
   {
@@ -27737,25 +27737,25 @@ module.exports = {
    "options": [
     {
      "en": "1925 CE",
-     "as": "১৯২৫ খ্ৰীষ্টাব্দ"
+     "as": "1925 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1945 CE",
-     "as": "১৯৪৫ খ্ৰীষ্টাব্দ"
+     "as": "1945 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1905 CE",
-     "as": "১৯০৫ খ্ৰীষ্টাব্দ"
+     "as": "1905 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1965 CE",
-     "as": "১৯৬৫ খ্ৰীষ্টাব্দ"
+     "as": "1965 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Kaziranga was established as a reserved forest in 1905 and later became a national park.",
-    "as": "কাজিৰঙা ১৯০৫ চনত এটা সংৰক্ষিত বন হিচাপে প্ৰতিষ্ঠা হৈছিল আৰু পিছত এটা ৰাষ্ট্ৰীয় উদ্যান হৈছিল।"
+    "as": "কাজিৰঙা 1905 চনত এটা সংৰক্ষিত বন হিচাপে প্ৰতিষ্ঠা হৈছিল আৰু পিছত এটা ৰাষ্ট্ৰীয় উদ্যান হৈছিল।"
    }
   },
   {
@@ -27767,25 +27767,25 @@ module.exports = {
    "options": [
     {
      "en": "1974 CE",
-     "as": "১৯৭৪ খ্ৰীষ্টাব্দ"
+     "as": "1974 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1964 CE",
-     "as": "১৯৬৪ খ্ৰীষ্টাব্দ"
+     "as": "1964 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1984 CE",
-     "as": "১৯৮৪ খ্ৰীষ্টাব্দ"
+     "as": "1984 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1994 CE",
-     "as": "১৯৯৪ খ্ৰীষ্টাব্দ"
+     "as": "1994 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Kaziranga was declared a national park in 1974.",
-    "as": "কাজিৰঙাক ১৯৭৪ চনত ৰাষ্ট্ৰীয় উদ্যান ঘোষণা কৰা হৈছিল।"
+    "as": "কাজিৰঙাক 1974 চনত ৰাষ্ট্ৰীয় উদ্যান ঘোষণা কৰা হৈছিল।"
    }
   },
   {
@@ -27797,25 +27797,25 @@ module.exports = {
    "options": [
     {
      "en": "1975 CE",
-     "as": "১৯৭৫ খ্ৰীষ্টাব্দ"
+     "as": "1975 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1985 CE",
-     "as": "১৯৮৫ খ্ৰীষ্টাব্দ"
+     "as": "1985 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1995 CE",
-     "as": "১৯৯৫ খ্ৰীষ্টাব্দ"
+     "as": "1995 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "2005 CE",
-     "as": "২০০৫ খ্ৰীষ্টাব্দ"
+     "as": "2005 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Kaziranga was declared a UNESCO World Heritage Site in 1985.",
-    "as": "কাজিৰঙাক ১৯৮৫ চনত ইউনেস্কো বিশ্ব ঐতিহ্য ক্ষেত্ৰ ঘোষণা কৰা হৈছিল।"
+    "as": "কাজিৰঙাক 1985 চনত ইউনেস্কো বিশ্ব ঐতিহ্য ক্ষেত্ৰ ঘোষণা কৰা হৈছিল।"
    }
   },
   {
@@ -28145,7 +28145,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Deepor Beel, on the edge of Guwahati, is Assam's only Ramsar site, designated on 19 August 2002; Son Beel is a large lake but not a Ramsar site.",
-    "as": "গুৱাহাটীৰ সীমাত অৱস্থিত দীপৰ বিল অসমৰ একমাত্ৰ ৰামছাৰ ক্ষেত্ৰ, ১৯ আগষ্ট ২০০২ তাৰিখে ঘোষিত; সোণ বিল ডাঙৰ হ্ৰদ যদিও ৰামছাৰ ক্ষেত্ৰ নহয়।"
+    "as": "গুৱাহাটীৰ সীমাত অৱস্থিত দীপৰ বিল অসমৰ একমাত্ৰ ৰামছাৰ ক্ষেত্ৰ, 19 আগষ্ট 2002 তাৰিখে ঘোষিত; সোণ বিল ডাঙৰ হ্ৰদ যদিও ৰামছাৰ ক্ষেত্ৰ নহয়।"
    }
   },
   {
@@ -29052,7 +29052,7 @@ module.exports = {
    "id": "assam-history-modern-269",
    "q": {
     "en": "Which Assamese leader was a prominent Congress Chief Minister in the 1950s and 1960s?",
-    "as": "১৯৫০ আৰু ১৯৬০ৰ দশকত এজন বিশিষ্ট কংগ্ৰেছ মুখ্যমন্ত্ৰী কোন আছিল?"
+    "as": "1950 আৰু 1960ৰ দশকত এজন বিশিষ্ট কংগ্ৰেছ মুখ্যমন্ত্ৰী কোন আছিল?"
    },
    "options": [
     {
@@ -29075,14 +29075,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Bimala Prasad Chaliha was a prominent Congress Chief Minister of Assam in the 1950s and 1960s.",
-    "as": "বিমলা প্ৰসাদ চলিহা ১৯৫০ আৰু ১৯৬০ৰ দশকত অসমৰ এজন বিশিষ্ট কংগ্ৰেছ মুখ্যমন্ত্ৰী আছিল।"
+    "as": "বিমলা প্ৰসাদ চলিহা 1950 আৰু 1960ৰ দশকত অসমৰ এজন বিশিষ্ট কংগ্ৰেছ মুখ্যমন্ত্ৰী আছিল।"
    }
   },
   {
    "id": "assam-history-modern-270",
    "q": {
     "en": "Which Assamese leader held the office of Chief Minister of Assam from 1957 to 1970?",
-    "as": "কোন অসমীয়া নেতাই ১৯৫৭ চনৰ পৰা ১৯৭০ চনলৈ অসমৰ মুখ্যমন্ত্ৰী পদত আছিল?"
+    "as": "কোন অসমীয়া নেতাই 1957 চনৰ পৰা 1970 চনলৈ অসমৰ মুখ্যমন্ত্ৰী পদত আছিল?"
    },
    "options": [
     {
@@ -29105,14 +29105,14 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Bimala Prasad Chaliha was Chief Minister from 1957 to 1970; Meghalaya and Mizoram were made Union Territories in 1972, under Mahendra Mohan Choudhury.",
-    "as": "বিমলা প্ৰসাদ চলিহা ১৯৫৭-১৯৭০ চনলৈ মুখ্যমন্ত্ৰী আছিল; ১৯৭২ চনত মেঘালয় আৰু মিজোৰামক কেন্দ্ৰীয় শাসিত অঞ্চল কৰা হয়, মহেন্দ্ৰ মোহন চৌধুৰীৰ সময়ত।"
+    "as": "বিমলা প্ৰসাদ চলিহা 1957-1970 চনলৈ মুখ্যমন্ত্ৰী আছিল; 1972 চনত মেঘালয় আৰু মিজোৰামক কেন্দ্ৰীয় শাসিত অঞ্চল কৰা হয়, মহেন্দ্ৰ মোহন চৌধুৰীৰ সময়ত।"
    }
   },
   {
    "id": "assam-history-modern-271",
    "q": {
     "en": "Which Assamese leader was Chief Minister during the 1960 language movement?",
-    "as": "১৯৬০ চনৰ ভাষা আন্দোলনৰ সময়ত অসমৰ মুখ্যমন্ত্ৰী কোন আছিল?"
+    "as": "1960 চনৰ ভাষা আন্দোলনৰ সময়ত অসমৰ মুখ্যমন্ত্ৰী কোন আছিল?"
    },
    "options": [
     {
@@ -29135,14 +29135,14 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Bimala Prasad Chaliha was Chief Minister during the 1960 language movement in Assam.",
-    "as": "১৯৬০ চনৰ অসম ভাষা আন্দোলনৰ সময়ত বিমলা প্ৰসাদ চলিহা মুখ্যমন্ত্ৰী আছিল।"
+    "as": "1960 চনৰ অসম ভাষা আন্দোলনৰ সময়ত বিমলা প্ৰসাদ চলিহা মুখ্যমন্ত্ৰী আছিল।"
    }
   },
   {
    "id": "assam-history-modern-272",
    "q": {
     "en": "Which Assamese leader was the Chief Minister of Assam in the 1980s?",
-    "as": "১৯৮০ৰ দশকত অসমৰ মুখ্যমন্ত্ৰী কোন আছিল?"
+    "as": "1980ৰ দশকত অসমৰ মুখ্যমন্ত্ৰী কোন আছিল?"
    },
    "options": [
     {
@@ -29165,14 +29165,14 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Hiteswar Saikia and Prafulla Kumar Mahanta were Chief Ministers of Assam in the 1980s.",
-    "as": "হিতেশ্বৰ শইকীয়া আৰু প্ৰফুল্ল কুমাৰ মহন্ত ১৯৮০ৰ দশকত অসমৰ মুখ্যমন্ত্ৰী আছিল।"
+    "as": "হিতেশ্বৰ শইকীয়া আৰু প্ৰফুল্ল কুমাৰ মহন্ত 1980ৰ দশকত অসমৰ মুখ্যমন্ত্ৰী আছিল।"
    }
   },
   {
    "id": "assam-history-modern-273",
    "q": {
     "en": "Which Assamese leader was the Chief Minister of Assam in the 1990s?",
-    "as": "১৯৯০ৰ দশকত অসমৰ মুখ্যমন্ত্ৰী কোন আছিল?"
+    "as": "1990ৰ দশকত অসমৰ মুখ্যমন্ত্ৰী কোন আছিল?"
    },
    "options": [
     {
@@ -29195,14 +29195,14 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Hiteswar Saikia and Prafulla Kumar Mahanta were Chief Ministers of Assam in the 1990s.",
-    "as": "হিতেশ্বৰ শইকীয়া আৰু প্ৰফুল্ল কুমাৰ মহন্ত ১৯৯০ৰ দশকত অসমৰ মুখ্যমন্ত্ৰী আছিল।"
+    "as": "হিতেশ্বৰ শইকীয়া আৰু প্ৰফুল্ল কুমাৰ মহন্ত 1990ৰ দশকত অসমৰ মুখ্যমন্ত্ৰী আছিল।"
    }
   },
   {
    "id": "assam-history-modern-274",
    "q": {
     "en": "Which Assamese leader was the Chief Minister of Assam in the 2000s?",
-    "as": "২০০০ৰ দশকত অসমৰ মুখ্যমন্ত্ৰী কোন আছিল?"
+    "as": "2000ৰ দশকত অসমৰ মুখ্যমন্ত্ৰী কোন আছিল?"
    },
    "options": [
     {
@@ -29225,7 +29225,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Tarun Gogoi served as Chief Minister of Assam for three consecutive terms from 2001.",
-    "as": "তৰুণ গগৈয়ে ২০০১ চনৰ পৰা তিনিটা ক্ৰমিক কাৰ্যকাল অসমৰ মুখ্যমন্ত্ৰী হিচাপে কাৰ্যনিৰ্বাহ কৰিছিল।"
+    "as": "তৰুণ গগৈয়ে 2001 চনৰ পৰা তিনিটা ক্ৰমিক কাৰ্যকাল অসমৰ মুখ্যমন্ত্ৰী হিচাপে কাৰ্যনিৰ্বাহ কৰিছিল।"
    }
   },
   {
@@ -29255,14 +29255,14 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Tarun Gogoi served three consecutive terms as Chief Minister of Assam from 2001 to 2016.",
-    "as": "তৰুণ গগৈয়ে ২০০১ৰ পৰা ২০১৬লৈ তিনিটা ক্ৰমিক কাৰ্যকাল অসমৰ মুখ্যমন্ত্ৰী হিচাপে কাৰ্যনিৰ্বাহ কৰিছিল।"
+    "as": "তৰুণ গগৈয়ে 2001ৰ পৰা 2016লৈ তিনিটা ক্ৰমিক কাৰ্যকাল অসমৰ মুখ্যমন্ত্ৰী হিচাপে কাৰ্যনিৰ্বাহ কৰিছিল।"
    }
   },
   {
    "id": "assam-history-modern-276",
    "q": {
     "en": "Which Assamese leader became Chief Minister of Assam in 2016?",
-    "as": "২০১৬ চনত অসমৰ মুখ্যমন্ত্ৰী কোন হৈছিল?"
+    "as": "2016 চনত অসমৰ মুখ্যমন্ত্ৰী কোন হৈছিল?"
    },
    "options": [
     {
@@ -29285,14 +29285,14 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Sarbananda Sonowal became Chief Minister of Assam in 2016.",
-    "as": "সৰ্বানন্দ সোণোৱাল ২০১৬ চনত অসমৰ মুখ্যমন্ত্ৰী হৈছিল।"
+    "as": "সৰ্বানন্দ সোণোৱাল 2016 চনত অসমৰ মুখ্যমন্ত্ৰী হৈছিল।"
    }
   },
   {
    "id": "assam-history-modern-277",
    "q": {
     "en": "Which Assamese leader became Chief Minister of Assam in 2021?",
-    "as": "২০২১ চনত অসমৰ মুখ্যমন্ত্ৰী কোন হৈছিল?"
+    "as": "2021 চনত অসমৰ মুখ্যমন্ত্ৰী কোন হৈছিল?"
    },
    "options": [
     {
@@ -29315,14 +29315,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Himanta Biswa Sarma became Chief Minister of Assam in 2021.",
-    "as": "হিমন্ত বিশ্ব শৰ্মা ২০২১ চনত অসমৰ মুখ্যমন্ত্ৰী হৈছিল।"
+    "as": "হিমন্ত বিশ্ব শৰ্মা 2021 চনত অসমৰ মুখ্যমন্ত্ৰী হৈছিল।"
    }
   },
   {
    "id": "assam-history-modern-278",
    "q": {
     "en": "Which Assamese leader was the Chief Minister of Assam in 2016 after the BJP-led alliance won?",
-    "as": "বিজেপি নেতৃত্বাধীন মিত্ৰজোঁট জয়ী হোৱাৰ পিছত ২০১৬ চনত অসমৰ মুখ্যমন্ত্ৰী কোন হৈছিল?"
+    "as": "বিজেপি নেতৃত্বাধীন মিত্ৰজোঁট জয়ী হোৱাৰ পিছত 2016 চনত অসমৰ মুখ্যমন্ত্ৰী কোন হৈছিল?"
    },
    "options": [
     {
@@ -29345,7 +29345,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Sarbananda Sonowal became Chief Minister in 2016 after the BJP-led alliance won the Assam election.",
-    "as": "বিজেপি নেতৃত্বাধীন মিত্ৰজোঁটে অসম নিৰ্বাচন জয়ী হোৱাৰ পিছত ২০১৬ চনত সৰ্বানন্দ সোণোৱাল মুখ্যমন্ত্ৰী হৈছিল।"
+    "as": "বিজেপি নেতৃত্বাধীন মিত্ৰজোঁটে অসম নিৰ্বাচন জয়ী হোৱাৰ পিছত 2016 চনত সৰ্বানন্দ সোণোৱাল মুখ্যমন্ত্ৰী হৈছিল।"
    }
   },
   {
@@ -29382,7 +29382,7 @@ module.exports = {
    "id": "assam-history-modern-280",
    "q": {
     "en": "Which Assamese city hosted the 2007 National Games?",
-    "as": "কোন অসমীয়া চহৰে ২০০৭ চনৰ ৰাষ্ট্ৰীয় ক্ৰীড়া আয়োজন কৰিছিল?"
+    "as": "কোন অসমীয়া চহৰে 2007 চনৰ ৰাষ্ট্ৰীয় ক্ৰীড়া আয়োজন কৰিছিল?"
    },
    "options": [
     {
@@ -29405,14 +29405,14 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Guwahati hosted the 2007 National Games of India.",
-    "as": "গুৱাহাটীয়ে ভাৰতৰ ২০০৭ চনৰ ৰাষ্ট্ৰীয় ক্ৰীড়া আয়োজন কৰিছিল।"
+    "as": "গুৱাহাটীয়ে ভাৰতৰ 2007 চনৰ ৰাষ্ট্ৰীয় ক্ৰীড়া আয়োজন কৰিছিল।"
    }
   },
   {
    "id": "assam-history-modern-281",
    "q": {
     "en": "Which Assamese city hosted the 2016 South Asian Games?",
-    "as": "কোন অসমীয়া চহৰে ২০১৬ চনৰ দক্ষিণ এছিয় ক্ৰীড়া আয়োজন কৰিছিল?"
+    "as": "কোন অসমীয়া চহৰে 2016 চনৰ দক্ষিণ এছিয় ক্ৰীড়া আয়োজন কৰিছিল?"
    },
    "options": [
     {
@@ -29435,7 +29435,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Guwahati and Shillong jointly hosted the 2016 South Asian Games.",
-    "as": "গুৱাহাটী আৰু শ্বিলঙে যুটীয়াভাৱে ২০১৬ চনৰ দক্ষিণ এছিয় ক্ৰীড়া আয়োজন কৰিছিল।"
+    "as": "গুৱাহাটী আৰু শ্বিলঙে যুটীয়াভাৱে 2016 চনৰ দক্ষিণ এছিয় ক্ৰীড়া আয়োজন কৰিছিল।"
    }
   },
   {
@@ -29502,7 +29502,7 @@ module.exports = {
    "id": "assam-history-modern-284",
    "q": {
     "en": "Which Assamese boxer won a bronze medal at the Tokyo 2020 Olympic Games?",
-    "as": "কোন অসমীয়া মুষ্টিযোদ্ধাই টকিঅ' ২০২০ অলিম্পিকত ব্ৰঞ্জৰ পদক জিকিছিল?"
+    "as": "কোন অসমীয়া মুষ্টিযোদ্ধাই টকিঅ' 2020 অলিম্পিকত ব্ৰঞ্জৰ পদক জিকিছিল?"
    },
    "options": [
     {
@@ -29525,7 +29525,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Lovlina Borgohain of Golaghat won bronze in the women's welterweight category at Tokyo 2020.",
-    "as": "গোলাঘাটৰ লাভলীনা বৰগোঁহাইয়ে টকিঅ' ২০২০ ত মহিলাৰ ৱেলটাৰৱেইট শাখাত ব্ৰঞ্জৰ পদক জিকিছিল।"
+    "as": "গোলাঘাটৰ লাভলীনা বৰগোঁহাইয়ে টকিঅ' 2020 ত মহিলাৰ ৱেলটাৰৱেইট শাখাত ব্ৰঞ্জৰ পদক জিকিছিল।"
    }
   },
   {
@@ -29777,25 +29777,25 @@ module.exports = {
    "options": [
     {
      "en": "1984 CE",
-     "as": "১৯৮৪ খ্ৰীষ্টাব্দ"
+     "as": "1984 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1994 CE",
-     "as": "১৯৯৪ খ্ৰীষ্টাব্দ"
+     "as": "1994 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "2004 CE",
-     "as": "২০০৪ খ্ৰীষ্টাব্দ"
+     "as": "2004 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1974 CE",
-     "as": "১৯৭৪ খ্ৰীষ্টাব্দ"
+     "as": "1974 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "IIT Guwahati was established in 1994, a premier technical institute in Assam.",
-    "as": "আইআইটি গুৱাহাটী ১৯৯৪ চনত প্ৰতিষ্ঠা হৈছিল, অসমত এটা প্ৰধান কাৰিকৰী প্ৰতিষ্ঠান।"
+    "as": "আইআইটি গুৱাহাটী 1994 চনত প্ৰতিষ্ঠা হৈছিল, অসমত এটা প্ৰধান কাৰিকৰী প্ৰতিষ্ঠান।"
    }
   },
   {
@@ -29807,25 +29807,25 @@ module.exports = {
    "options": [
     {
      "en": "1957 CE",
-     "as": "১৯৫৭ খ্ৰীষ্টাব্দ"
+     "as": "1957 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1967 CE",
-     "as": "১৯৬৭ খ্ৰীষ্টাব্দ"
+     "as": "1967 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1977 CE",
-     "as": "১৯৭৭ খ্ৰীষ্টাব্দ"
+     "as": "1977 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1987 CE",
-     "as": "১৯৮৭ খ্ৰীষ্টাব্দ"
+     "as": "1987 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "NIT Silchar was established in 1967 as a regional engineering college.",
-    "as": "এনআইটি শিলচৰ ১৯৬৭ চনত এটা আঞ্চলিক অভিযান্ত্ৰিক মহাবিদ্যালয় হিচাপে প্ৰতিষ্ঠা হৈছিল।"
+    "as": "এনআইটি শিলচৰ 1967 চনত এটা আঞ্চলিক অভিযান্ত্ৰিক মহাবিদ্যালয় হিচাপে প্ৰতিষ্ঠা হৈছিল।"
    }
   },
   {
@@ -29837,25 +29837,25 @@ module.exports = {
    "options": [
     {
      "en": "1955 CE",
-     "as": "১৯৫৫ খ্ৰীষ্টাব্দ"
+     "as": "1955 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1945 CE",
-     "as": "১৯৪৫ খ্ৰীষ্টাব্দ"
+     "as": "1945 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1965 CE",
-     "as": "১৯৬৫ খ্ৰীষ্টাব্দ"
+     "as": "1965 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1975 CE",
-     "as": "১৯৭৫ খ্ৰীষ্টাব্দ"
+     "as": "1975 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The Assam Engineering College was established in 1955 at Guwahati.",
-    "as": "অসম অভিযান্ত্ৰিক মহাবিদ্যালয় ১৯৫৫ চনত গুৱাহাটীত প্ৰতিষ্ঠা হৈছিল।"
+    "as": "অসম অভিযান্ত্ৰিক মহাবিদ্যালয় 1955 চনত গুৱাহাটীত প্ৰতিষ্ঠা হৈছিল।"
    }
   },
   {
@@ -32089,25 +32089,25 @@ module.exports = {
    "options": [
     {
      "en": "1901 CE",
-     "as": "১৯০১ খ্ৰীষ্টাব্দ"
+     "as": "1901 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1921 CE",
-     "as": "১৯২১ খ্ৰীষ্টাব্দ"
+     "as": "1921 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1931 CE",
-     "as": "১৯৩১ খ্ৰীষ্টাব্দ"
+     "as": "1931 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1941 CE",
-     "as": "১৯৪১ খ্ৰীষ্টাব্দ"
+     "as": "1941 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The Indus Valley Civilisation was discovered in 1921 with the excavation of Harappa.",
-    "as": "হৰপ্পাৰ খননৰ সৈতে ১৯২১ চনত সিন্ধু উপত্যকা সভ্যতা আৱিষ্কাৰ কৰা হৈছিল।"
+    "as": "হৰপ্পাৰ খননৰ সৈতে 1921 চনত সিন্ধু উপত্যকা সভ্যতা আৱিষ্কাৰ কৰা হৈছিল।"
    }
   },
   {
@@ -32137,7 +32137,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Daya Ram Sahni led the excavation of Harappa in 1921.",
-    "as": "দয়া ৰাম সাহনীয়ে ১৯২১ চনত হৰপ্পাৰ খননৰ নেতৃত্ব দিছিল।"
+    "as": "দয়া ৰাম সাহনীয়ে 1921 চনত হৰপ্পাৰ খননৰ নেতৃত্ব দিছিল।"
    }
   },
   {
@@ -32167,7 +32167,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "R. D. Banerji led the excavation of Mohenjo-daro in 1922.",
-    "as": "আৰ. ডি. বেনাৰ্জীয়ে ১৯২২ চনত মহেঞ্জোদাৰোৰ খননৰ নেতৃত্ব দিছিল।"
+    "as": "আৰ. ডি. বেনাৰ্জীয়ে 1922 চনত মহেঞ্জোদাৰোৰ খননৰ নেতৃত্ব দিছিল।"
    }
   },
   {
@@ -32179,25 +32179,25 @@ module.exports = {
    "options": [
     {
      "en": "About 1500-1000 BCE",
-     "as": "প্ৰায় ১৫০০-১০০০ খ্ৰীষ্টপূৰ্ব"
+     "as": "প্ৰায় 1500-1000 খ্ৰীষ্টপূৰ্ব"
     },
     {
      "en": "About 500-200 BCE",
-     "as": "প্ৰায় ৫০০-২০০ খ্ৰীষ্টপূৰ্ব"
+     "as": "প্ৰায় 500-200 খ্ৰীষ্টপূৰ্ব"
     },
     {
      "en": "About 2500-1750 BCE",
-     "as": "প্ৰায় ২৫০০-১৭৫০ খ্ৰীষ্টপূৰ্ব"
+     "as": "প্ৰায় 2500-1750 খ্ৰীষ্টপূৰ্ব"
     },
     {
      "en": "About 1000-500 CE",
-     "as": "প্ৰায় ১০০০-৫০০ খ্ৰীষ্টাব্দ"
+     "as": "প্ৰায় 1000-500 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The mature Indus Valley Civilisation is dated to about 2500-1750 BCE.",
-    "as": "পৰিপক্ব সিন্ধু উপত্যকা সভ্যতা প্ৰায় ২৫০০-১৭৫০ খ্ৰীষ্টপূৰ্বৰ বুলি নিৰ্ধাৰণ কৰা হয়।"
+    "as": "পৰিপক্ব সিন্ধু উপত্যকা সভ্যতা প্ৰায় 2500-1750 খ্ৰীষ্টপূৰ্বৰ বুলি নিৰ্ধাৰণ কৰা হয়।"
    }
   },
   {
@@ -33049,25 +33049,25 @@ module.exports = {
    "options": [
     {
      "en": "It was discovered in the 1920s",
-     "as": "ই ১৯২০ৰ দশকত আৱিষ্কৃত হৈছিল"
+     "as": "ই 1920ৰ দশকত আৱিষ্কৃত হৈছিল"
     },
     {
      "en": "It was discovered in the 18th century",
-     "as": "ই ১৮ শতিকাত আৱিষ্কৃত হৈছিল"
+     "as": "ই 18 শতিকাত আৱিষ্কৃত হৈছিল"
     },
     {
      "en": "It was discovered in the 19th century",
-     "as": "ই ১৯ শতিকাত আৱিষ্কৃত হৈছিল"
+     "as": "ই 19 শতিকাত আৱিষ্কৃত হৈছিল"
     },
     {
      "en": "It was discovered in the 21st century",
-     "as": "ই ২১ শতিকাত আৱিষ্কৃত হৈছিল"
+     "as": "ই 21 শতিকাত আৱিষ্কৃত হৈছিল"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The Indus Valley Civilisation was discovered in the 1920s.",
-    "as": "সিন্ধু উপত্যকা সভ্যতা ১৯২০ৰ দশকত আৱিষ্কৃত হৈছিল।"
+    "as": "সিন্ধু উপত্যকা সভ্যতা 1920ৰ দশকত আৱিষ্কৃত হৈছিল।"
    }
   },
   {
@@ -36907,7 +36907,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Chandragupta Maurya founded the Mauryan Empire around 321 BCE.",
-    "as": "চন্দ্ৰগুপ্ত মৌৰ্যই প্ৰায় ৩২১ খ্ৰীষ্টপূৰ্বত মৌৰ্য সাম্ৰাজ্য প্ৰতিষ্ঠা কৰিছিল।"
+    "as": "চন্দ্ৰগুপ্ত মৌৰ্যই প্ৰায় 321 খ্ৰীষ্টপূৰ্বত মৌৰ্য সাম্ৰাজ্য প্ৰতিষ্ঠা কৰিছিল।"
    }
   },
   {
@@ -37129,25 +37129,25 @@ module.exports = {
    "options": [
     {
      "en": "261 BCE",
-     "as": "২৬১ খ্ৰীষ্টপূৰ্ব"
+     "as": "261 খ্ৰীষ্টপূৰ্ব"
     },
     {
      "en": "321 BCE",
-     "as": "৩২১ খ্ৰীষ্টপূৰ্ব"
+     "as": "321 খ্ৰীষ্টপূৰ্ব"
     },
     {
      "en": "232 BCE",
-     "as": "২৩২ খ্ৰীষ্টপূৰ্ব"
+     "as": "232 খ্ৰীষ্টপূৰ্ব"
     },
     {
      "en": "185 BCE",
-     "as": "১৮৫ খ্ৰীষ্টপূৰ্ব"
+     "as": "185 খ্ৰীষ্টপূৰ্ব"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The Kalinga war took place in about 261 BCE.",
-    "as": "কলিঙ্গ যুদ্ধ প্ৰায় ২৬১ খ্ৰীষ্টপূৰ্বত হৈছিল।"
+    "as": "কলিঙ্গ যুদ্ধ প্ৰায় 261 খ্ৰীষ্টপূৰ্বত হৈছিল।"
    }
   },
   {
@@ -42039,7 +42039,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Qutb-ud-din Aibak founded the Slave dynasty of Delhi in 1206.",
-    "as": "কুতুবুদ্দিন আইবকে ১২০৬ চনত দিল্লীৰ দাস বংশ প্ৰতিষ্ঠা কৰিছিল।"
+    "as": "কুতুবুদ্দিন আইবকে 1206 চনত দিল্লীৰ দাস বংশ প্ৰতিষ্ঠা কৰিছিল।"
    }
   },
   {
@@ -42051,25 +42051,25 @@ module.exports = {
    "options": [
     {
      "en": "1192 CE",
-     "as": "১১৯২ খ্ৰীষ্টাব্দ"
+     "as": "1192 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1210 CE",
-     "as": "১২১০ খ্ৰীষ্টাব্দ"
+     "as": "1210 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1290 CE",
-     "as": "১২৯০ খ্ৰীষ্টাব্দ"
+     "as": "1290 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1206 CE",
-     "as": "১২০৬ খ্ৰীষ্টাব্দ"
+     "as": "1206 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Delhi Sultanate was established in 1206 CE by Qutb-ud-din Aibak.",
-    "as": "দিল্লী সুলতানী ১২০৬ খ্ৰীষ্টাব্দত কুতুবুদ্দিন আইবকৰ দ্বাৰা প্ৰতিষ্ঠা হৈছিল।"
+    "as": "দিল্লী সুলতানী 1206 খ্ৰীষ্টাব্দত কুতুবুদ্দিন আইবকৰ দ্বাৰা প্ৰতিষ্ঠা হৈছিল।"
    }
   },
   {
@@ -42789,7 +42789,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Ibrahim Lodi was defeated at the First Battle of Panipat in 1526.",
-    "as": "ইব্ৰাহিম লোদী ১৫২৬ চনত প্ৰথম পানিপথ যুদ্ধত পৰাস্ত হৈছিল।"
+    "as": "ইব্ৰাহিম লোদী 1526 চনত প্ৰথম পানিপথ যুদ্ধত পৰাস্ত হৈছিল।"
    }
   },
   {
@@ -42801,25 +42801,25 @@ module.exports = {
    "options": [
     {
      "en": "1526 CE",
-     "as": "১৫২৬ খ্ৰীষ্টাব্দ"
+     "as": "1526 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1556 CE",
-     "as": "১৫৫৬ খ্ৰীষ্টাব্দ"
+     "as": "1556 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1526 BCE",
-     "as": "১৫২৬ খ্ৰীষ্টপূৰ্ব"
+     "as": "1526 খ্ৰীষ্টপূৰ্ব"
     },
     {
      "en": "1600 CE",
-     "as": "১৬০০ খ্ৰীষ্টাব্দ"
+     "as": "1600 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The First Battle of Panipat was fought in 1526 CE.",
-    "as": "প্ৰথম পানিপথ যুদ্ধ ১৫২৬ খ্ৰীষ্টাব্দত হৈছিল।"
+    "as": "প্ৰথম পানিপথ যুদ্ধ 1526 খ্ৰীষ্টাব্দত হৈছিল।"
    }
   },
   {
@@ -44536,7 +44536,7 @@ module.exports = {
    "id": "indian-history-medieval-085",
    "q": {
     "en": "Which Sultan's dynasty lasted from 1290 to 1320 CE?",
-    "as": "কোন সুলতানৰ বংশ ১২৯০ ৰ পৰা ১৩২০ খ্ৰীষ্টাব্দলৈ চলিছিল?"
+    "as": "কোন সুলতানৰ বংশ 1290 ৰ পৰা 1320 খ্ৰীষ্টাব্দলৈ চলিছিল?"
    },
    "options": [
     {
@@ -44559,14 +44559,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "The Khilji dynasty lasted from 1290 to 1320 CE.",
-    "as": "খিলজী বংশ ১২৯০ ৰ পৰা ১৩২০ খ্ৰীষ্টাব্দলৈ চলিছিল।"
+    "as": "খিলজী বংশ 1290 ৰ পৰা 1320 খ্ৰীষ্টাব্দলৈ চলিছিল।"
    }
   },
   {
    "id": "indian-history-medieval-086",
    "q": {
     "en": "Which Sultan's dynasty lasted from 1320 to 1414 CE?",
-    "as": "কোন সুলতানৰ বংশ ১৩২০ ৰ পৰা ১৪১৪ খ্ৰীষ্টাব্দলৈ চলিছিল?"
+    "as": "কোন সুলতানৰ বংশ 1320 ৰ পৰা 1414 খ্ৰীষ্টাব্দলৈ চলিছিল?"
    },
    "options": [
     {
@@ -44589,14 +44589,14 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "The Tughlaq dynasty lasted from 1320 to 1414 CE.",
-    "as": "তুঘলক বংশ ১৩২০ ৰ পৰা ১৪১৪ খ্ৰীষ্টাব্দলৈ চলিছিল।"
+    "as": "তুঘলক বংশ 1320 ৰ পৰা 1414 খ্ৰীষ্টাব্দলৈ চলিছিল।"
    }
   },
   {
    "id": "indian-history-medieval-087",
    "q": {
     "en": "Which Sultan's dynasty lasted from 1414 to 1451 CE?",
-    "as": "কোন সুলতানৰ বংশ ১৪১৪ ৰ পৰা ১৪৫১ খ্ৰীষ্টাব্দলৈ চলিছিল?"
+    "as": "কোন সুলতানৰ বংশ 1414 ৰ পৰা 1451 খ্ৰীষ্টাব্দলৈ চলিছিল?"
    },
    "options": [
     {
@@ -44619,14 +44619,14 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "The Sayyid dynasty lasted from 1414 to 1451 CE.",
-    "as": "সৈয়দ বংশ ১৪১৪ ৰ পৰা ১৪৫১ খ্ৰীষ্টাব্দলৈ চলিছিল।"
+    "as": "সৈয়দ বংশ 1414 ৰ পৰা 1451 খ্ৰীষ্টাব্দলৈ চলিছিল।"
    }
   },
   {
    "id": "indian-history-medieval-088",
    "q": {
     "en": "Which Sultan's dynasty lasted from 1451 to 1526 CE?",
-    "as": "কোন সুলতানৰ বংশ ১৪৫১ ৰ পৰা ১৫২৬ খ্ৰীষ্টাব্দলৈ চলিছিল?"
+    "as": "কোন সুলতানৰ বংশ 1451 ৰ পৰা 1526 খ্ৰীষ্টাব্দলৈ চলিছিল?"
    },
    "options": [
     {
@@ -44649,7 +44649,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "The Lodi dynasty lasted from 1451 to 1526 CE.",
-    "as": "লোদী বংশ ১৪৫১ ৰ পৰা ১৫২৬ খ্ৰীষ্টাব্দলৈ চলিছিল।"
+    "as": "লোদী বংশ 1451 ৰ পৰা 1526 খ্ৰীষ্টাব্দলৈ চলিছিল।"
    }
   },
   {
@@ -44709,7 +44709,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Muhammad Ghori defeated Prithviraj Chauhan at the Second Battle of Tarain in 1192.",
-    "as": "মুহম্মদ ঘোৰীয়ে ১১৯২ চনত তাৰাইনৰ দ্বিতীয় যুদ্ধত পৃথ্বীৰাজ চৌহানক পৰাস্ত কৰিছিল।"
+    "as": "মুহম্মদ ঘোৰীয়ে 1192 চনত তাৰাইনৰ দ্বিতীয় যুদ্ধত পৃথ্বীৰাজ চৌহানক পৰাস্ত কৰিছিল।"
    }
   },
   {
@@ -44721,25 +44721,25 @@ module.exports = {
    "options": [
     {
      "en": "1206 CE",
-     "as": "১২০৬ খ্ৰীষ্টাব্দ"
+     "as": "1206 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1191 CE",
-     "as": "১১৯১ খ্ৰীষ্টাব্দ"
+     "as": "1191 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1210 CE",
-     "as": "১২১০ খ্ৰীষ্টাব্দ"
+     "as": "1210 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1192 CE",
-     "as": "১১৯২ খ্ৰীষ্টাব্দ"
+     "as": "1192 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Second Battle of Tarain was fought in 1192 CE.",
-    "as": "তাৰাইনৰ দ্বিতীয় যুদ্ধ ১১৯২ খ্ৰীষ্টাব্দত হৈছিল।"
+    "as": "তাৰাইনৰ দ্বিতীয় যুদ্ধ 1192 খ্ৰীষ্টাব্দত হৈছিল।"
    }
   },
   {
@@ -44799,7 +44799,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Ibrahim Lodi's rule ended with the establishment of the Mughal Empire in 1526.",
-    "as": "ইব্ৰাহিম লোদীৰ শাসন ১৫২৬ চনত মোগল সাম্ৰাজ্য প্ৰতিষ্ঠাৰ সৈতে অন্ত হৈছিল।"
+    "as": "ইব্ৰাহিম লোদীৰ শাসন 1526 চনত মোগল সাম্ৰাজ্য প্ৰতিষ্ঠাৰ সৈতে অন্ত হৈছিল।"
    }
   },
   {
@@ -44829,7 +44829,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Harihara and Bukka founded the Vijayanagara Empire in 1336.",
-    "as": "হৰিহৰ আৰু বুক্কে ১৩৩৬ চনত বিজয়নগৰ সাম্ৰাজ্য প্ৰতিষ্ঠা কৰিছিল।"
+    "as": "হৰিহৰ আৰু বুক্কে 1336 চনত বিজয়নগৰ সাম্ৰাজ্য প্ৰতিষ্ঠা কৰিছিল।"
    }
   },
   {
@@ -44841,25 +44841,25 @@ module.exports = {
    "options": [
     {
      "en": "1206 CE",
-     "as": "১২০৬ খ্ৰীষ্টাব্দ"
+     "as": "1206 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1347 CE",
-     "as": "১৩৪৭ খ্ৰীষ্টাব্দ"
+     "as": "1347 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1336 CE",
-     "as": "১৩৩৬ খ্ৰীষ্টাব্দ"
+     "as": "1336 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1526 CE",
-     "as": "১৫২৬ খ্ৰীষ্টাব্দ"
+     "as": "1526 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The Vijayanagara Empire was founded in 1336 CE.",
-    "as": "বিজয়নগৰ সাম্ৰাজ্য ১৩৩৬ খ্ৰীষ্টাব্দত প্ৰতিষ্ঠা হৈছিল।"
+    "as": "বিজয়নগৰ সাম্ৰাজ্য 1336 খ্ৰীষ্টাব্দত প্ৰতিষ্ঠা হৈছিল।"
    }
   },
   {
@@ -45099,7 +45099,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The Battle of Talikota in 1565 led to the decline of the Vijayanagara Empire.",
-    "as": "১৫৬৫ চনত তালিকোটাৰ যুদ্ধই বিজয়নগৰ সাম্ৰাজ্যৰ অৱনতিলৈ লৈ গৈছিল।"
+    "as": "1565 চনত তালিকোটাৰ যুদ্ধই বিজয়নগৰ সাম্ৰাজ্যৰ অৱনতিলৈ লৈ গৈছিল।"
    }
   },
   {
@@ -45111,25 +45111,25 @@ module.exports = {
    "options": [
     {
      "en": "1565 CE",
-     "as": "১৫৬৫ খ্ৰীষ্টাব্দ"
+     "as": "1565 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1526 CE",
-     "as": "১৫২৬ খ্ৰীষ্টাব্দ"
+     "as": "1526 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1600 CE",
-     "as": "১৬০০ খ্ৰীষ্টাব্দ"
+     "as": "1600 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1336 CE",
-     "as": "১৩৩৬ খ্ৰীষ্টাব্দ"
+     "as": "1336 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The Battle of Talikota was fought in 1565 CE.",
-    "as": "তালিকোটাৰ যুদ্ধ ১৫৬৫ খ্ৰীষ্টাব্দত হৈছিল।"
+    "as": "তালিকোটাৰ যুদ্ধ 1565 খ্ৰীষ্টাব্দত হৈছিল।"
    }
   },
   {
@@ -45189,7 +45189,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Alauddin Bahman Shah founded the Bahmani Kingdom in 1347.",
-    "as": "আলাউদ্দিন বাহমন শাহে ১৩৪৭ চনত বাহমনী ৰাজ্য প্ৰতিষ্ঠা কৰিছিল।"
+    "as": "আলাউদ্দিন বাহমন শাহে 1347 চনত বাহমনী ৰাজ্য প্ৰতিষ্ঠা কৰিছিল।"
    }
   },
   {
@@ -45201,25 +45201,25 @@ module.exports = {
    "options": [
     {
      "en": "1347 CE",
-     "as": "১৩৪৭ খ্ৰীষ্টাব্দ"
+     "as": "1347 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1336 CE",
-     "as": "১৩৩৬ খ্ৰীষ্টাব্দ"
+     "as": "1336 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1526 CE",
-     "as": "১৫২৬ খ্ৰীষ্টাব্দ"
+     "as": "1526 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1565 CE",
-     "as": "১৫৬৫ খ্ৰীষ্টাব্দ"
+     "as": "1565 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The Bahmani Kingdom was founded in 1347 CE.",
-    "as": "বাহমনী ৰাজ্য ১৩৪৭ খ্ৰীষ্টাব্দত প্ৰতিষ্ঠা হৈছিল।"
+    "as": "বাহমনী ৰাজ্য 1347 খ্ৰীষ্টাব্দত প্ৰতিষ্ঠা হৈছিল।"
    }
   },
   {
@@ -45939,7 +45939,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Guru Nanak founded the Sikh religion in the 15th century.",
-    "as": "গুৰু নানকে ১৫ শতিকাত শিখ ধৰ্ম প্ৰতিষ্ঠা কৰিছিল।"
+    "as": "গুৰু নানকে 15 শতিকাত শিখ ধৰ্ম প্ৰতিষ্ঠা কৰিছিল।"
    }
   },
   {
@@ -46119,7 +46119,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Guru Gobind Singh founded the Khalsa in 1699.",
-    "as": "গুৰু গোবিন্দ সিঙে ১৬৯৯ চনত খালছা প্ৰতিষ্ঠা কৰিছিল।"
+    "as": "গুৰু গোবিন্দ সিঙে 1699 চনত খালছা প্ৰতিষ্ঠা কৰিছিল।"
    }
   },
   {
@@ -46131,25 +46131,25 @@ module.exports = {
    "options": [
     {
      "en": "1526 CE",
-     "as": "১৫২৬ খ্ৰীষ্টাব্দ"
+     "as": "1526 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1699 CE",
-     "as": "১৬৯৯ খ্ৰীষ্টাব্দ"
+     "as": "1699 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1606 CE",
-     "as": "১৬০৬ খ্ৰীষ্টাব্দ"
+     "as": "1606 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1708 CE",
-     "as": "১৭০৮ খ্ৰীষ্টাব্দ"
+     "as": "1708 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The Khalsa was founded in 1699 CE.",
-    "as": "খালছা ১৬৯৯ খ্ৰীষ্টাব্দত প্ৰতিষ্ঠা হৈছিল।"
+    "as": "খালছা 1699 খ্ৰীষ্টাব্দত প্ৰতিষ্ঠা হৈছিল।"
    }
   },
   {
@@ -46221,25 +46221,25 @@ module.exports = {
    "options": [
     {
      "en": "1657 CE",
-     "as": "১৬৫৭ খ্ৰীষ্টাব্দ"
+     "as": "1657 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1680 CE",
-     "as": "১৬৮০ খ্ৰীষ্টাব্দ"
+     "as": "1680 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1674 CE",
-     "as": "১৬৭৪ খ্ৰীষ্টাব্দ"
+     "as": "1674 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1707 CE",
-     "as": "১৭০৭ খ্ৰীষ্টাব্দ"
+     "as": "1707 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Shivaji was crowned in 1674 CE at Raigad.",
-    "as": "শিৱাজী ১৬৭৪ খ্ৰীষ্টাব্দত ৰায়গড়ত ৰাজ্যাভিষিক্ত হৈছিল।"
+    "as": "শিৱাজী 1674 খ্ৰীষ্টাব্দত ৰায়গড়ত ৰাজ্যাভিষিক্ত হৈছিল।"
    }
   },
   {
@@ -46401,25 +46401,25 @@ module.exports = {
    "options": [
     {
      "en": "1526 CE",
-     "as": "১৫২৬ খ্ৰীষ্টাব্দ"
+     "as": "1526 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1556 CE",
-     "as": "১৫৫৬ খ্ৰীষ্টাব্দ"
+     "as": "1556 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1857 CE",
-     "as": "১৮৫৭ খ্ৰীষ্টাব্দ"
+     "as": "1857 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1761 CE",
-     "as": "১৭৬১ খ্ৰীষ্টাব্দ"
+     "as": "1761 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Third Battle of Panipat was fought in 1761 CE.",
-    "as": "তৃতীয় পানিপথ যুদ্ধ ১৭৬১ খ্ৰীষ্টাব্দত হৈছিল।"
+    "as": "তৃতীয় পানিপথ যুদ্ধ 1761 খ্ৰীষ্টাব্দত হৈছিল।"
    }
   },
   {
@@ -46509,7 +46509,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Malhar Rao Holkar was the founding ruler of the Holkar state at Indore in 1732; Ahilyabai ruled later from Maheshwar.",
-    "as": "মলহাৰ ৰাও হোলকাৰে ১৭৩২ চনত ইন্দোৰত হোলকাৰ ৰাজ্যৰ প্ৰতিষ্ঠা কৰিছিল; অহল্যাবাই পিছত মহেশ্বৰৰ পৰা শাসন কৰিছিল।"
+    "as": "মলহাৰ ৰাও হোলকাৰে 1732 চনত ইন্দোৰত হোলকাৰ ৰাজ্যৰ প্ৰতিষ্ঠা কৰিছিল; অহল্যাবাই পিছত মহেশ্বৰৰ পৰা শাসন কৰিছিল।"
    }
   },
   {
@@ -46989,7 +46989,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Guru Arjan Dev was executed by the Mughals in 1606.",
-    "as": "গুৰু অৰ্জন দেৱক ১৬০৬ চনত মোগলসকলে মৃত্যুদণ্ড দিছিল।"
+    "as": "গুৰু অৰ্জন দেৱক 1606 চনত মোগলসকলে মৃত্যুদণ্ড দিছিল।"
    }
   },
   {
@@ -47019,7 +47019,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Guru Teg Bahadur was executed by Aurangzeb in 1675.",
-    "as": "গুৰু তেগ বাহাদুৰক ১৬৭৫ চনত আওৰাংজেবে মৃত্যুদণ্ড দিছিল।"
+    "as": "গুৰু তেগ বাহাদুৰক 1675 চনত আওৰাংজেবে মৃত্যুদণ্ড দিছিল।"
    }
   },
   {
@@ -47949,7 +47949,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Babur founded the Mughal Empire in India in 1526.",
-    "as": "বাবৰে ১৫২৬ চনত ভাৰতত মোগল সাম্ৰাজ্য প্ৰতিষ্ঠা কৰিছিল।"
+    "as": "বাবৰে 1526 চনত ভাৰতত মোগল সাম্ৰাজ্য প্ৰতিষ্ঠা কৰিছিল।"
    }
   },
   {
@@ -48039,7 +48039,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "The First Battle of Panipat in 1526 established the Mughal Empire.",
-    "as": "১৫২৬ চনত প্ৰথম পানিপথ যুদ্ধই মোগল সাম্ৰাজ্য প্ৰতিষ্ঠা কৰিছিল।"
+    "as": "1526 চনত প্ৰথম পানিপথ যুদ্ধই মোগল সাম্ৰাজ্য প্ৰতিষ্ঠা কৰিছিল।"
    }
   },
   {
@@ -48099,7 +48099,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Babur fought the Rajputs at the Battle of Khanwa in 1527.",
-    "as": "বাবৰে ১৫২৭ চনত খানুৱাৰ যুদ্ধত ৰাজপুতসকলৰ সৈতে যুঁজিছিল।"
+    "as": "বাবৰে 1527 চনত খানুৱাৰ যুদ্ধত ৰাজপুতসকলৰ সৈতে যুঁজিছিল।"
    }
   },
   {
@@ -48369,7 +48369,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Akbar defeated Hemu at the Second Battle of Panipat in 1556.",
-    "as": "আকবৰে ১৫৫৬ চনত দ্বিতীয় পানিপথ যুদ্ধত হেমুক পৰাস্ত কৰিছিল।"
+    "as": "আকবৰে 1556 চনত দ্বিতীয় পানিপথ যুদ্ধত হেমুক পৰাস্ত কৰিছিল।"
    }
   },
   {
@@ -48639,7 +48639,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Akbar fought Maharana Pratap at the Battle of Haldighati in 1576.",
-    "as": "আকবৰে ১৫৭৬ চনত হলদীঘাটীৰ যুদ্ধত মহাৰাণা প্ৰতাপৰ সৈতে যুঁজিছিল।"
+    "as": "আকবৰে 1576 চনত হলদীঘাটীৰ যুদ্ধত মহাৰাণা প্ৰতাপৰ সৈতে যুঁজিছিল।"
    }
   },
   {
@@ -48729,7 +48729,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Akbar founded the Din-i-Ilahi in 1582.",
-    "as": "আকবৰে ১৫৮২ চনত দীন-ই-ইলাহী প্ৰতিষ্ঠা কৰিছিল।"
+    "as": "আকবৰে 1582 চনত দীন-ই-ইলাহী প্ৰতিষ্ঠা কৰিছিল।"
    }
   },
   {
@@ -49449,7 +49449,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Aurangzeb ruled the longest, for about 49 years.",
-    "as": "আওৰাংজেবে আটাইতকৈ বেছি, প্ৰায় ৪৯ বছৰ শাসন কৰিছিল।"
+    "as": "আওৰাংজেবে আটাইতকৈ বেছি, প্ৰায় 49 বছৰ শাসন কৰিছিল।"
    }
   },
   {
@@ -49629,7 +49629,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "The Battle of Plassey was fought on 23 June 1757 during the reign of Alamgir II (1754-1759); Shah Alam II became emperor in 1759.",
-    "as": "পলাশীৰ যুদ্ধ ২৩ জুন ১৭৫৭ তাৰিখে আলমগীৰ দ্বিতীয়ৰ (১৭৫৪-১৭৫৯) ৰাজত্বকালত হৈছিল; শাহ আলম দ্বিতীয় ১৭৫৯ চনতহে সম্ৰাট হয়।"
+    "as": "পলাশীৰ যুদ্ধ 23 জুন 1757 তাৰিখে আলমগীৰ দ্বিতীয়ৰ (1754-1759) ৰাজত্বকালত হৈছিল; শাহ আলম দ্বিতীয় 1759 চনতহে সম্ৰাট হয়।"
    }
   },
   {
@@ -49689,7 +49689,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Bahadur Shah Zafar was exiled to Rangoon by the British after 1857.",
-    "as": "১৮৫৭ চনৰ পিছত ব্ৰিটিছে বাহাদুৰ শাহ জাফৰক ৰেংগুনলৈ নিৰ্বাসিত কৰিছিল।"
+    "as": "1857 চনৰ পিছত ব্ৰিটিছে বাহাদুৰ শাহ জাফৰক ৰেংগুনলৈ নিৰ্বাসিত কৰিছিল।"
    }
   },
   {
@@ -50416,7 +50416,7 @@ module.exports = {
    "id": "indian-history-medieval-281",
    "q": {
     "en": "Which European power established a factory at Surat in 1613?",
-    "as": "১৬১৩ চনত কোন ইউৰোপীয় শক্তিয়ে চুৰাটত কাৰখানা স্থাপন কৰিছিল?"
+    "as": "1613 চনত কোন ইউৰোপীয় শক্তিয়ে চুৰাটত কাৰখানা স্থাপন কৰিছিল?"
    },
    "options": [
     {
@@ -50439,7 +50439,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "The English East India Company established a factory at Surat in 1613.",
-    "as": "ইংৰাজ ইষ্ট ইণ্ডিয়া কোম্পানীয়ে ১৬১৩ চনত চুৰাটত কাৰখানা স্থাপন কৰিছিল।"
+    "as": "ইংৰাজ ইষ্ট ইণ্ডিয়া কোম্পানীয়ে 1613 চনত চুৰাটত কাৰখানা স্থাপন কৰিছিল।"
    }
   },
   {
@@ -50506,7 +50506,7 @@ module.exports = {
    "id": "indian-history-medieval-284",
    "q": {
     "en": "Which European traveller wrote about Mughal India in the 17th century?",
-    "as": "১৭ শতিকাত কোন ইউৰোপীয় পৰিব্ৰাজকে মোগল ভাৰতৰ বিষয়ে লিখিছিল?"
+    "as": "17 শতিকাত কোন ইউৰোপীয় পৰিব্ৰাজকে মোগল ভাৰতৰ বিষয়ে লিখিছিল?"
    },
    "options": [
     {
@@ -51969,7 +51969,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Sukapha founded the Ahom kingdom in Assam in 1228.",
-    "as": "চুকাফাই ১২২৮ চনত অসমত আহোম ৰাজ্য প্ৰতিষ্ঠা কৰিছিল।"
+    "as": "চুকাফাই 1228 চনত অসমত আহোম ৰাজ্য প্ৰতিষ্ঠা কৰিছিল।"
    }
   },
   {
@@ -51981,25 +51981,25 @@ module.exports = {
    "options": [
     {
      "en": "1206 CE",
-     "as": "১২০৬ খ্ৰীষ্টাব্দ"
+     "as": "1206 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1526 CE",
-     "as": "১৫২৬ খ্ৰীষ্টাব্দ"
+     "as": "1526 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1336 CE",
-     "as": "১৩৩৬ খ্ৰীষ্টাব্দ"
+     "as": "1336 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1228 CE",
-     "as": "১২২৮ খ্ৰীষ্টাব্দ"
+     "as": "1228 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Ahom kingdom was founded in 1228 CE by Sukapha.",
-    "as": "চুকাফাই ১২২৮ খ্ৰীষ্টাব্দত আহোম ৰাজ্য প্ৰতিষ্ঠা কৰিছিল।"
+    "as": "চুকাফাই 1228 খ্ৰীষ্টাব্দত আহোম ৰাজ্য প্ৰতিষ্ঠা কৰিছিল।"
    }
   },
   {
@@ -52029,7 +52029,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The Battle of Saraighat in 1671 marked the defeat of the Mughals by the Ahoms.",
-    "as": "১৬৭১ চনত শৰাইঘাটৰ যুদ্ধই মোগলসকলৰ ওপৰত আহোমসকলৰ বিজয় চিহ্নিত কৰিছিল।"
+    "as": "1671 চনত শৰাইঘাটৰ যুদ্ধই মোগলসকলৰ ওপৰত আহোমসকলৰ বিজয় চিহ্নিত কৰিছিল।"
    }
   },
   {
@@ -52071,25 +52071,25 @@ module.exports = {
    "options": [
     {
      "en": "1526 CE",
-     "as": "১৫২৬ খ্ৰীষ্টাব্দ"
+     "as": "1526 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1615 CE",
-     "as": "১৬১৫ খ্ৰীষ্টাব্দ"
+     "as": "1615 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1761 CE",
-     "as": "১৭৬১ খ্ৰীষ্টাব্দ"
+     "as": "1761 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1671 CE",
-     "as": "১৬৭১ খ্ৰীষ্টাব্দ"
+     "as": "1671 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Battle of Saraighat was fought in 1671 CE.",
-    "as": "শৰাইঘাটৰ যুদ্ধ ১৬৭১ খ্ৰীষ্টাব্দত হৈছিল।"
+    "as": "শৰাইঘাটৰ যুদ্ধ 1671 খ্ৰীষ্টাব্দত হৈছিল।"
    }
   },
   {
@@ -52156,7 +52156,7 @@ module.exports = {
    "id": "indian-history-medieval-339",
    "q": {
     "en": "Which Mughal general invaded Assam in 1662?",
-    "as": "কোন মোগল সেনাপতিয়ে ১৬৬২ চনত অসম আক্ৰমণ কৰিছিল?"
+    "as": "কোন মোগল সেনাপতিয়ে 1662 চনত অসম আক্ৰমণ কৰিছিল?"
    },
    "options": [
     {
@@ -52179,14 +52179,14 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Mir Jumla invaded Assam in 1662.",
-    "as": "মীৰ জুমলাই ১৬৬২ চনত অসম আক্ৰমণ কৰিছিল।"
+    "as": "মীৰ জুমলাই 1662 চনত অসম আক্ৰমণ কৰিছিল।"
    }
   },
   {
    "id": "indian-history-medieval-340",
    "q": {
     "en": "Which Mughal general invaded Assam in 1615?",
-    "as": "কোন মোগল সেনাপতিয়ে ১৬১৫ চনত অসম আক্ৰমণ কৰিছিল?"
+    "as": "কোন মোগল সেনাপতিয়ে 1615 চনত অসম আক্ৰমণ কৰিছিল?"
    },
    "options": [
     {
@@ -52209,7 +52209,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Raja Man Singh invaded Assam in 1615.",
-    "as": "ৰজা মান সিঙে ১৬১৫ চনত অসম আক্ৰমণ কৰিছিল।"
+    "as": "ৰজা মান সিঙে 1615 চনত অসম আক্ৰমণ কৰিছিল।"
    }
   },
   {
@@ -52523,25 +52523,25 @@ module.exports = {
    "options": [
     {
      "en": "1757 CE",
-     "as": "১৭৫৭ খ্ৰীষ্টাব্দ"
+     "as": "1757 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1764 CE",
-     "as": "১৭৬৪ খ্ৰীষ্টাব্দ"
+     "as": "1764 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1857 CE",
-     "as": "১৮৫৭ খ্ৰীষ্টাব্দ"
+     "as": "1857 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1761 CE",
-     "as": "১৭৬১ খ্ৰীষ্টাব্দ"
+     "as": "1761 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The Battle of Plassey was fought in 1757 CE.",
-    "as": "পলাশীৰ যুদ্ধ ১৭৫৭ খ্ৰীষ্টাব্দত হৈছিল।"
+    "as": "পলাশীৰ যুদ্ধ 1757 খ্ৰীষ্টাব্দত হৈছিল।"
    }
   },
   {
@@ -52643,25 +52643,25 @@ module.exports = {
    "options": [
     {
      "en": "1757 CE",
-     "as": "১৭৫৭ খ্ৰীষ্টাব্দ"
+     "as": "1757 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1764 CE",
-     "as": "১৭৬৪ খ্ৰীষ্টাব্দ"
+     "as": "1764 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1761 CE",
-     "as": "১৭৬১ খ্ৰীষ্টাব্দ"
+     "as": "1761 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1857 CE",
-     "as": "১৮৫৭ খ্ৰীষ্টাব্দ"
+     "as": "1857 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The Battle of Buxar was fought in 1764 CE.",
-    "as": "বক্সাৰৰ যুদ্ধ ১৭৬৪ খ্ৰীষ্টাব্দত হৈছিল।"
+    "as": "বক্সাৰৰ যুদ্ধ 1764 খ্ৰীষ্টাব্দত হৈছিল।"
    }
   },
   {
@@ -52751,7 +52751,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "The Treaty of Allahabad in 1765 granted the East India Company the Diwani of Bengal.",
-    "as": "১৭৬৫ চনত এলাহাবাদৰ সন্ধিয়ে ইষ্ট ইণ্ডিয়া কোম্পানীক বংগৰ দিৱানী প্ৰদান কৰিছিল।"
+    "as": "1765 চনত এলাহাবাদৰ সন্ধিয়ে ইষ্ট ইণ্ডিয়া কোম্পানীক বংগৰ দিৱানী প্ৰদান কৰিছিল।"
    }
   },
   {
@@ -52763,25 +52763,25 @@ module.exports = {
    "options": [
     {
      "en": "1757 CE",
-     "as": "১৭৫৭ খ্ৰীষ্টাব্দ"
+     "as": "1757 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1764 CE",
-     "as": "১৭৬৪ খ্ৰীষ্টাব্দ"
+     "as": "1764 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1765 CE",
-     "as": "১৭৬৫ খ্ৰীষ্টাব্দ"
+     "as": "1765 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1773 CE",
-     "as": "১৭৭৩ খ্ৰীষ্টাব্দ"
+     "as": "1773 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The Treaty of Allahabad was signed in 1765 CE.",
-    "as": "এলাহাবাদৰ সন্ধি ১৭৬৫ খ্ৰীষ্টাব্দত স্বাক্ষৰিত হৈছিল।"
+    "as": "এলাহাবাদৰ সন্ধি 1765 খ্ৰীষ্টাব্দত স্বাক্ষৰিত হৈছিল।"
    }
   },
   {
@@ -52853,25 +52853,25 @@ module.exports = {
    "options": [
     {
      "en": "1773 CE",
-     "as": "১৭৭৩ খ্ৰীষ্টাব্দ"
+     "as": "1773 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1784 CE",
-     "as": "১৭৮৪ খ্ৰীষ্টাব্দ"
+     "as": "1784 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1793 CE",
-     "as": "১৭৯৩ খ্ৰীষ্টাব্দ"
+     "as": "1793 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1813 CE",
-     "as": "১৮১৩ খ্ৰীষ্টাব্দ"
+     "as": "1813 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The Regulating Act was passed in 1773 CE.",
-    "as": "ৰেগুলেটিং আইন ১৭৭৩ খ্ৰীষ্টাব্দত গৃহীত হৈছিল।"
+    "as": "ৰেগুলেটিং আইন 1773 খ্ৰীষ্টাব্দত গৃহীত হৈছিল।"
    }
   },
   {
@@ -52883,25 +52883,25 @@ module.exports = {
    "options": [
     {
      "en": "The Pitt's India Act of 1784",
-     "as": "১৭৮৪ চনৰ পিটছ ইণ্ডিয়া আইন"
+     "as": "1784 চনৰ পিটছ ইণ্ডিয়া আইন"
     },
     {
      "en": "The Charter Act of 1813",
-     "as": "১৮১৩ চনৰ চাৰ্টাৰ আইন"
+     "as": "1813 চনৰ চাৰ্টাৰ আইন"
     },
     {
      "en": "The Charter Act of 1833",
-     "as": "১৮৩৩ চনৰ চাৰ্টাৰ আইন"
+     "as": "1833 চনৰ চাৰ্টাৰ আইন"
     },
     {
      "en": "The Regulating Act of 1773",
-     "as": "১৭৭৩ চনৰ ৰেগুলেটিং আইন"
+     "as": "1773 চনৰ ৰেগুলেটিং আইন"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Regulating Act of 1773 established the Supreme Court at Calcutta.",
-    "as": "১৭৭৩ চনৰ ৰেগুলেটিং আইনে কলিকতা উচ্চতম ন্যায়ালয় প্ৰতিষ্ঠা কৰিছিল।"
+    "as": "1773 চনৰ ৰেগুলেটিং আইনে কলিকতা উচ্চতম ন্যায়ালয় প্ৰতিষ্ঠা কৰিছিল।"
    }
   },
   {
@@ -52913,25 +52913,25 @@ module.exports = {
    "options": [
     {
      "en": "1773 CE",
-     "as": "১৭৭৩ খ্ৰীষ্টাব্দ"
+     "as": "1773 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1793 CE",
-     "as": "১৭৯৩ খ্ৰীষ্টাব্দ"
+     "as": "1793 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1784 CE",
-     "as": "১৭৮৪ খ্ৰীষ্টাব্দ"
+     "as": "1784 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1813 CE",
-     "as": "১৮১৩ খ্ৰীষ্টাব্দ"
+     "as": "1813 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The Pitt's India Act was passed in 1784 CE.",
-    "as": "পিটছ ইণ্ডিয়া আইন ১৭৮৪ খ্ৰীষ্টাব্দত গৃহীত হৈছিল।"
+    "as": "পিটছ ইণ্ডিয়া আইন 1784 খ্ৰীষ্টাব্দত গৃহীত হৈছিল।"
    }
   },
   {
@@ -52961,7 +52961,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Lord Cornwallis introduced the Permanent Settlement in Bengal in 1793.",
-    "as": "লৰ্ড কৰ্নৱালিছে ১৭৯৩ চনত বংগত স্থায়ী বন্দোবস্ত প্ৰৱৰ্তন কৰিছিল।"
+    "as": "লৰ্ড কৰ্নৱালিছে 1793 চনত বংগত স্থায়ী বন্দোবস্ত প্ৰৱৰ্তন কৰিছিল।"
    }
   },
   {
@@ -52973,25 +52973,25 @@ module.exports = {
    "options": [
     {
      "en": "1773 CE",
-     "as": "১৭৭৩ খ্ৰীষ্টাব্দ"
+     "as": "1773 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1784 CE",
-     "as": "১৭৮৪ খ্ৰীষ্টাব্দ"
+     "as": "1784 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1813 CE",
-     "as": "১৮১৩ খ্ৰীষ্টাব্দ"
+     "as": "1813 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1793 CE",
-     "as": "১৭৯৩ খ্ৰীষ্টাব্দ"
+     "as": "1793 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Permanent Settlement was introduced in 1793 CE.",
-    "as": "স্থায়ী বন্দোবস্ত ১৭৯৩ খ্ৰীষ্টাব্দত প্ৰৱৰ্তন কৰা হৈছিল।"
+    "as": "স্থায়ী বন্দোবস্ত 1793 খ্ৰীষ্টাব্দত প্ৰৱৰ্তন কৰা হৈছিল।"
    }
   },
   {
@@ -53148,7 +53148,7 @@ module.exports = {
    "id": "indian-history-modern-022",
    "q": {
     "en": "Which state was annexed by Lord Dalhousie in 1856 on the grounds of misgovernment?",
-    "as": "কোন ৰাজ্য লৰ্ড ডালহাউছিয়ে ১৮৫৬ চনত কুশাসনৰ ভিত্তিত অধিগ্ৰহণ কৰিছিল?"
+    "as": "কোন ৰাজ্য লৰ্ড ডালহাউছিয়ে 1856 চনত কুশাসনৰ ভিত্তিত অধিগ্ৰহণ কৰিছিল?"
    },
    "options": [
     {
@@ -53171,14 +53171,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Awadh was annexed by Lord Dalhousie in 1856 on the grounds of misgovernment.",
-    "as": "অৱধ লৰ্ড ডালহাউছিয়ে ১৮৫৬ চনত কুশাসনৰ ভিত্তিত অধিগ্ৰহণ কৰিছিল।"
+    "as": "অৱধ লৰ্ড ডালহাউছিয়ে 1856 চনত কুশাসনৰ ভিত্তিত অধিগ্ৰহণ কৰিছিল।"
    }
   },
   {
    "id": "indian-history-modern-023",
    "q": {
     "en": "Which state was annexed by Lord Dalhousie in 1854 after the death of its ruler?",
-    "as": "কোন ৰাজ্য লৰ্ড ডালহাউছিয়ে ১৮৫৪ চনত ইয়াৰ শাসকৰ মৃত্যুৰ পিছত অধিগ্ৰহণ কৰিছিল?"
+    "as": "কোন ৰাজ্য লৰ্ড ডালহাউছিয়ে 1854 চনত ইয়াৰ শাসকৰ মৃত্যুৰ পিছত অধিগ্ৰহণ কৰিছিল?"
    },
    "options": [
     {
@@ -53201,14 +53201,14 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Nagpur was annexed by Lord Dalhousie in 1854 under the Doctrine of Lapse.",
-    "as": "নাগপুৰ লৰ্ড ডালহাউছিয়ে ১৮৫৪ চনত অপহৰণ নীতিৰ অধীনত অধিগ্ৰহণ কৰিছিল।"
+    "as": "নাগপুৰ লৰ্ড ডালহাউছিয়ে 1854 চনত অপহৰণ নীতিৰ অধীনত অধিগ্ৰহণ কৰিছিল।"
    }
   },
   {
    "id": "indian-history-modern-024",
    "q": {
     "en": "Which state was annexed by Lord Dalhousie in 1853 after the death of its ruler?",
-    "as": "কোন ৰাজ্য লৰ্ড ডালহাউছিয়ে ১৮৫৩ চনত ইয়াৰ শাসকৰ মৃত্যুৰ পিছত অধিগ্ৰহণ কৰিছিল?"
+    "as": "কোন ৰাজ্য লৰ্ড ডালহাউছিয়ে 1853 চনত ইয়াৰ শাসকৰ মৃত্যুৰ পিছত অধিগ্ৰহণ কৰিছিল?"
    },
    "options": [
     {
@@ -53231,7 +53231,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Jhansi was annexed by Lord Dalhousie in 1853 under the Doctrine of Lapse.",
-    "as": "ঝাঁসী লৰ্ড ডালহাউছিয়ে ১৮৫৩ চনত অপহৰণ নীতিৰ অধীনত অধিগ্ৰহণ কৰিছিল।"
+    "as": "ঝাঁসী লৰ্ড ডালহাউছিয়ে 1853 চনত অপহৰণ নীতিৰ অধীনত অধিগ্ৰহণ কৰিছিল।"
    }
   },
   {
@@ -53261,7 +53261,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The First Anglo-Maratha War ended with the Treaty of Salbai in 1782.",
-    "as": "প্ৰথম ইংৰাজ-মাৰাঠা যুদ্ধ ১৭৮২ চনত ছালবাইৰ সন্ধিৰে অন্ত হৈছিল।"
+    "as": "প্ৰথম ইংৰাজ-মাৰাঠা যুদ্ধ 1782 চনত ছালবাইৰ সন্ধিৰে অন্ত হৈছিল।"
    }
   },
   {
@@ -53291,7 +53291,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The Third Anglo-Mysore War ended with the Treaty of Srirangapatna in 1792.",
-    "as": "তৃতীয় ইংৰাজ-মহীশূৰ যুদ্ধ ১৭৯২ চনত শ্ৰীৰংগপট্টমৰ সন্ধিৰে অন্ত হৈছিল।"
+    "as": "তৃতীয় ইংৰাজ-মহীশূৰ যুদ্ধ 1792 চনত শ্ৰীৰংগপট্টমৰ সন্ধিৰে অন্ত হৈছিল।"
    }
   },
   {
@@ -53363,25 +53363,25 @@ module.exports = {
    "options": [
     {
      "en": "1782 CE",
-     "as": "১৭৮২ খ্ৰীষ্টাব্দ"
+     "as": "1782 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1792 CE",
-     "as": "১৭৯২ খ্ৰীষ্টাব্দ"
+     "as": "1792 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1799 CE",
-     "as": "১৭৯৯ খ্ৰীষ্টাব্দ"
+     "as": "1799 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1857 CE",
-     "as": "১৮৫৭ খ্ৰীষ্টাব্দ"
+     "as": "1857 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Tipu Sultan died in 1799 CE at the Fourth Anglo-Mysore War.",
-    "as": "টিপু চুলতান ১৭৯৯ খ্ৰীষ্টাব্দত চতুৰ্থ ইংৰাজ-মহীশূৰ যুদ্ধত মৃত্যুবৰণ কৰিছিল।"
+    "as": "টিপু চুলতান 1799 খ্ৰীষ্টাব্দত চতুৰ্থ ইংৰাজ-মহীশূৰ যুদ্ধত মৃত্যুবৰণ কৰিছিল।"
    }
   },
   {
@@ -53411,7 +53411,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "The Battle of Srirangapatna in 1799 ended Tipu Sultan's rule.",
-    "as": "১৭৯৯ চনত শ্ৰীৰংগপট্টমৰ যুদ্ধই টিপু চুলতানৰ শাসন অন্ত কৰিছিল।"
+    "as": "1799 চনত শ্ৰীৰংগপট্টমৰ যুদ্ধই টিপু চুলতানৰ শাসন অন্ত কৰিছিল।"
    }
   },
   {
@@ -53453,32 +53453,32 @@ module.exports = {
    "options": [
     {
      "en": "1799 CE",
-     "as": "১৭৯৯ খ্ৰীষ্টাব্দ"
+     "as": "1799 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1801 CE",
-     "as": "১৮০১ খ্ৰীষ্টাব্দ"
+     "as": "1801 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1805 CE",
-     "as": "১৮০৫ খ্ৰীষ্টাব্দ"
+     "as": "1805 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1839 CE",
-     "as": "১৮৩৯ খ্ৰীষ্টাব্দ"
+     "as": "1839 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Ranjit Singh captured Lahore in 1799 CE.",
-    "as": "ৰণজিৎ সিঙে ১৭৯৯ খ্ৰীষ্টাব্দত লাহোৰ দখল কৰিছিল।"
+    "as": "ৰণজিৎ সিঙে 1799 খ্ৰীষ্টাব্দত লাহোৰ দখল কৰিছিল।"
    }
   },
   {
    "id": "indian-history-modern-033",
    "q": {
     "en": "Which treaty was signed between Ranjit Singh and the British in 1809?",
-    "as": "১৮০৯ চনত ৰণজিৎ সিং আৰু ব্ৰিটিছৰ মাজত কোন সন্ধি স্বাক্ষৰিত হৈছিল?"
+    "as": "1809 চনত ৰণজিৎ সিং আৰু ব্ৰিটিছৰ মাজত কোন সন্ধি স্বাক্ষৰিত হৈছিল?"
    },
    "options": [
     {
@@ -53501,7 +53501,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "The Treaty of Amritsar was signed between Ranjit Singh and the British in 1809.",
-    "as": "১৮০৯ চনত ৰণজিৎ সিং আৰু ব্ৰিটিছৰ মাজত অমৃতসৰৰ সন্ধি স্বাক্ষৰিত হৈছিল।"
+    "as": "1809 চনত ৰণজিৎ সিং আৰু ব্ৰিটিছৰ মাজত অমৃতসৰৰ সন্ধি স্বাক্ষৰিত হৈছিল।"
    }
   },
   {
@@ -53513,25 +53513,25 @@ module.exports = {
    "options": [
     {
      "en": "1849 CE",
-     "as": "১৮৪৯ খ্ৰীষ্টাব্দ"
+     "as": "1849 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1809 CE",
-     "as": "১৮০৯ খ্ৰীষ্টাব্দ"
+     "as": "1809 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1839 CE",
-     "as": "১৮৩৯ খ্ৰীষ্টাব্দ"
+     "as": "1839 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1857 CE",
-     "as": "১৮৫৭ খ্ৰীষ্টাব্দ"
+     "as": "1857 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Ranjit Singh died in 1839 CE.",
-    "as": "ৰণজিৎ সিং ১৮৩৯ খ্ৰীষ্টাব্দত মৃত্যুবৰণ কৰিছিল।"
+    "as": "ৰণজিৎ সিং 1839 খ্ৰীষ্টাব্দত মৃত্যুবৰণ কৰিছিল।"
    }
   },
   {
@@ -53561,7 +53561,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "The Second Anglo-Sikh War in 1849 led to the annexation of Punjab.",
-    "as": "১৮৪৯ চনত দ্বিতীয় ইংৰাজ-শিখ যুদ্ধই পঞ্জাব অধিগ্ৰহণলৈ লৈ গৈছিল।"
+    "as": "1849 চনত দ্বিতীয় ইংৰাজ-শিখ যুদ্ধই পঞ্জাব অধিগ্ৰহণলৈ লৈ গৈছিল।"
    }
   },
   {
@@ -53573,25 +53573,25 @@ module.exports = {
    "options": [
     {
      "en": "1849 CE",
-     "as": "১৮৪৯ খ্ৰীষ্টাব্দ"
+     "as": "1849 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1839 CE",
-     "as": "১৮৩৯ খ্ৰীষ্টাব্দ"
+     "as": "1839 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1857 CE",
-     "as": "১৮৫৭ খ্ৰীষ্টাব্দ"
+     "as": "1857 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1856 CE",
-     "as": "১৮৫৬ খ্ৰীষ্টাব্দ"
+     "as": "1856 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Punjab was annexed by the British in 1849 CE.",
-    "as": "ব্ৰিটিছে ১৮৪৯ খ্ৰীষ্টাব্দত পঞ্জাব অধিগ্ৰহণ কৰিছিল।"
+    "as": "ব্ৰিটিছে 1849 খ্ৰীষ্টাব্দত পঞ্জাব অধিগ্ৰহণ কৰিছিল।"
    }
   },
   {
@@ -53603,25 +53603,25 @@ module.exports = {
    "options": [
     {
      "en": "The Charter Act of 1833",
-     "as": "১৮৩৩ চনৰ চাৰ্টাৰ আইন"
+     "as": "1833 চনৰ চাৰ্টাৰ আইন"
     },
     {
      "en": "The Charter Act of 1813",
-     "as": "১৮১৩ চনৰ চাৰ্টাৰ আইন"
+     "as": "1813 চনৰ চাৰ্টাৰ আইন"
     },
     {
      "en": "The Charter Act of 1853",
-     "as": "১৮৫৩ চনৰ চাৰ্টাৰ আইন"
+     "as": "1853 চনৰ চাৰ্টাৰ আইন"
     },
     {
      "en": "The Regulating Act of 1773",
-     "as": "১৭৭৩ চনৰ ৰেগুলেটিং আইন"
+     "as": "1773 চনৰ ৰেগুলেটিং আইন"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The Charter Act of 1813 ended the East India Company's trade monopoly.",
-    "as": "১৮১৩ চনৰ চাৰ্টাৰ আইনে ইষ্ট ইণ্ডিয়া কোম্পানীৰ বাণিজ্য একচেটিয়া অধিকাৰ অন্ত কৰিছিল।"
+    "as": "1813 চনৰ চাৰ্টাৰ আইনে ইষ্ট ইণ্ডিয়া কোম্পানীৰ বাণিজ্য একচেটিয়া অধিকাৰ অন্ত কৰিছিল।"
    }
   },
   {
@@ -53633,25 +53633,25 @@ module.exports = {
    "options": [
     {
      "en": "The Charter Act of 1813",
-     "as": "১৮১৩ চনৰ চাৰ্টাৰ আইন"
+     "as": "1813 চনৰ চাৰ্টাৰ আইন"
     },
     {
      "en": "The Charter Act of 1853",
-     "as": "১৮৫৩ চনৰ চাৰ্টাৰ আইন"
+     "as": "1853 চনৰ চাৰ্টাৰ আইন"
     },
     {
      "en": "The Regulating Act of 1773",
-     "as": "১৭৭৩ চনৰ ৰেগুলেটিং আইন"
+     "as": "1773 চনৰ ৰেগুলেটিং আইন"
     },
     {
      "en": "The Charter Act of 1833",
-     "as": "১৮৩৩ চনৰ চাৰ্টাৰ আইন"
+     "as": "1833 চনৰ চাৰ্টাৰ আইন"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Charter Act of 1833 made the Governor-General of Bengal the Governor-General of India.",
-    "as": "১৮৩৩ চনৰ চাৰ্টাৰ আইনে বংগৰ গৱৰ্ণৰ-জেনেৰেলক ভাৰতৰ গৱৰ্ণৰ-জেনেৰেল কৰিছিল।"
+    "as": "1833 চনৰ চাৰ্টাৰ আইনে বংগৰ গৱৰ্ণৰ-জেনেৰেলক ভাৰতৰ গৱৰ্ণৰ-জেনেৰেল কৰিছিল।"
    }
   },
   {
@@ -53711,7 +53711,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Lord William Bentinck abolished the practice of Sati in 1829.",
-    "as": "লৰ্ড উইলিয়াম বেণ্টিংকে ১৮২৯ চনত সতী প্ৰথা বিলুপ্ত কৰিছিল।"
+    "as": "লৰ্ড উইলিয়াম বেণ্টিংকে 1829 চনত সতী প্ৰথা বিলুপ্ত কৰিছিল।"
    }
   },
   {
@@ -53723,25 +53723,25 @@ module.exports = {
    "options": [
     {
      "en": "1833 CE",
-     "as": "১৮৩৩ খ্ৰীষ্টাব্দ"
+     "as": "1833 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1856 CE",
-     "as": "১৮৫৬ খ্ৰীষ্টাব্দ"
+     "as": "1856 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1813 CE",
-     "as": "১৮১৩ খ্ৰীষ্টাব্দ"
+     "as": "1813 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1829 CE",
-     "as": "১৮২৯ খ্ৰীষ্টাব্দ"
+     "as": "1829 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Sati was abolished in 1829 CE.",
-    "as": "সতী প্ৰথা ১৮২৯ খ্ৰীষ্টাব্দত বিলুপ্ত কৰা হৈছিল।"
+    "as": "সতী প্ৰথা 1829 খ্ৰীষ্টাব্দত বিলুপ্ত কৰা হৈছিল।"
    }
   },
   {
@@ -53903,25 +53903,25 @@ module.exports = {
    "options": [
     {
      "en": "The Government of India Act 1858",
-     "as": "১৮৫৮ চনৰ ভাৰত শাসন আইন"
+     "as": "1858 চনৰ ভাৰত শাসন আইন"
     },
     {
      "en": "The Charter Act of 1853",
-     "as": "১৮৫৩ চনৰ চাৰ্টাৰ আইন"
+     "as": "1853 চনৰ চাৰ্টাৰ আইন"
     },
     {
      "en": "The Indian Councils Act 1861",
-     "as": "১৮৬১ চনৰ ভাৰতীয় পৰিষদ আইন"
+     "as": "1861 চনৰ ভাৰতীয় পৰিষদ আইন"
     },
     {
      "en": "The Regulating Act of 1773",
-     "as": "১৭৭৩ চনৰ ৰেগুলেটিং আইন"
+     "as": "1773 চনৰ ৰেগুলেটিং আইন"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The Government of India Act 1858 transferred India to the British Crown.",
-    "as": "১৮৫৮ চনৰ ভাৰত শাসন আইনে ভাৰত ব্ৰিটিছ ৰাজমুকুটলৈ স্থানান্তৰ কৰিছিল।"
+    "as": "1858 চনৰ ভাৰত শাসন আইনে ভাৰত ব্ৰিটিছ ৰাজমুকুটলৈ স্থানান্তৰ কৰিছিল।"
    }
   },
   {
@@ -53981,7 +53981,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The first railway line in India, from Bombay to Thane, opened in 1853.",
-    "as": "ভাৰতৰ প্ৰথম ৰেলপথ, বোম্বাইৰ পৰা থানে, ১৮৫৩ চনত আৰম্ভ হৈছিল।"
+    "as": "ভাৰতৰ প্ৰথম ৰেলপথ, বোম্বাইৰ পৰা থানে, 1853 চনত আৰম্ভ হৈছিল।"
    }
   },
   {
@@ -53993,25 +53993,25 @@ module.exports = {
    "options": [
     {
      "en": "1857 CE",
-     "as": "১৮৫৭ খ্ৰীষ্টাব্দ"
+     "as": "1857 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1853 CE",
-     "as": "১৮৫৩ খ্ৰীষ্টাব্দ"
+     "as": "1853 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1849 CE",
-     "as": "১৮৪৯ খ্ৰীষ্টাব্দ"
+     "as": "1849 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1839 CE",
-     "as": "১৮৩৯ খ্ৰীষ্টাব্দ"
+     "as": "1839 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The first railway line opened in India in 1853 CE.",
-    "as": "ভাৰতত প্ৰথম ৰেলপথ ১৮৫৩ খ্ৰীষ্টাব্দত আৰম্ভ হৈছিল।"
+    "as": "ভাৰতত প্ৰথম ৰেলপথ 1853 খ্ৰীষ্টাব্দত আৰম্ভ হৈছিল।"
    }
   },
   {
@@ -54023,25 +54023,25 @@ module.exports = {
    "options": [
     {
      "en": "1857 CE",
-     "as": "১৮৫৭ খ্ৰীষ্টাব্দ"
+     "as": "1857 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1849 CE",
-     "as": "১৮৪৯ খ্ৰীষ্টাব্দ"
+     "as": "1849 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1839 CE",
-     "as": "১৮৩৯ খ্ৰীষ্টাব্দ"
+     "as": "1839 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1853 CE",
-     "as": "১৮৫৩ খ্ৰীষ্টাব্দ"
+     "as": "1853 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The first telegraph line in India was opened in 1853 CE.",
-    "as": "ভাৰতত প্ৰথম টেলিগ্ৰাফ লাইন ১৮৫৩ খ্ৰীষ্টাব্দত আৰম্ভ হৈছিল।"
+    "as": "ভাৰতত প্ৰথম টেলিগ্ৰাফ লাইন 1853 খ্ৰীষ্টাব্দত আৰম্ভ হৈছিল।"
    }
   },
   {
@@ -54101,7 +54101,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Lord Dalhousie introduced the Widow Remarriage Act in 1856.",
-    "as": "লৰ্ড ডালহাউছিয়ে ১৮৫৬ চনত বিধবা বিবাহ আইন প্ৰৱৰ্তন কৰিছিল।"
+    "as": "লৰ্ড ডালহাউছিয়ে 1856 চনত বিধবা বিবাহ আইন প্ৰৱৰ্তন কৰিছিল।"
    }
   },
   {
@@ -54113,25 +54113,25 @@ module.exports = {
    "options": [
     {
      "en": "1856 CE",
-     "as": "১৮৫৬ খ্ৰীষ্টাব্দ"
+     "as": "1856 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1829 CE",
-     "as": "১৮২৯ খ্ৰীষ্টাব্দ"
+     "as": "1829 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1857 CE",
-     "as": "১৮৫৭ খ্ৰীষ্টাব্দ"
+     "as": "1857 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1833 CE",
-     "as": "১৮৩৩ খ্ৰীষ্টাব্দ"
+     "as": "1833 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The Widow Remarriage Act was passed in 1856 CE.",
-    "as": "বিধবা বিবাহ আইন ১৮৫৬ খ্ৰীষ্টাব্দত গৃহীত হৈছিল।"
+    "as": "বিধবা বিবাহ আইন 1856 খ্ৰীষ্টাব্দত গৃহীত হৈছিল।"
    }
   },
   {
@@ -54161,7 +54161,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Raja Ram Mohan Roy founded the Brahmo Samaj in 1828.",
-    "as": "ৰাজা ৰামমোহন ৰায়ে ১৮২৮ চনত ব্ৰাহ্ম সমাজ প্ৰতিষ্ঠা কৰিছিল।"
+    "as": "ৰাজা ৰামমোহন ৰায়ে 1828 চনত ব্ৰাহ্ম সমাজ প্ৰতিষ্ঠা কৰিছিল।"
    }
   },
   {
@@ -54221,7 +54221,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Dayanand Saraswati founded the Arya Samaj in 1875.",
-    "as": "দয়ানন্দ সৰস্বতীয়ে ১৮৭৫ চনত আৰ্য সমাজ প্ৰতিষ্ঠা কৰিছিল।"
+    "as": "দয়ানন্দ সৰস্বতীয়ে 1875 চনত আৰ্য সমাজ প্ৰতিষ্ঠা কৰিছিল।"
    }
   },
   {
@@ -54251,7 +54251,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Swami Vivekananda founded the Ramakrishna Mission in 1897.",
-    "as": "স্বামী বিবেকানন্দে ১৮৯৭ চনত ৰামকৃষ্ণ মিছন প্ৰতিষ্ঠা কৰিছিল।"
+    "as": "স্বামী বিবেকানন্দে 1897 চনত ৰামকৃষ্ণ মিছন প্ৰতিষ্ঠা কৰিছিল।"
    }
   },
   {
@@ -54371,7 +54371,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Gopal Krishna Gokhale founded the Servants of India Society in 1905.",
-    "as": "গোপাল কৃষ্ণ গোখলেয়ে ১৯০৫ চনত ছাৰভেণ্টছ অৱ ইণ্ডিয়া ছ'চাইটি প্ৰতিষ্ঠা কৰিছিল।"
+    "as": "গোপাল কৃষ্ণ গোখলেয়ে 1905 চনত ছাৰভেণ্টছ অৱ ইণ্ডিয়া ছ'চাইটি প্ৰতিষ্ঠা কৰিছিল।"
    }
   },
   {
@@ -54401,7 +54401,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "A. O. Hume founded the Indian National Congress in 1885.",
-    "as": "এ. অ'. হিউমে ১৮৮৫ চনত ভাৰতীয় জাতীয় কংগ্ৰেছ প্ৰতিষ্ঠা কৰিছিল।"
+    "as": "এ. অ'. হিউমে 1885 চনত ভাৰতীয় জাতীয় কংগ্ৰেছ প্ৰতিষ্ঠা কৰিছিল।"
    }
   },
   {
@@ -54413,25 +54413,25 @@ module.exports = {
    "options": [
     {
      "en": "1905 CE",
-     "as": "১৯০৫ খ্ৰীষ্টাব্দ"
+     "as": "1905 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1906 CE",
-     "as": "১৯০৬ খ্ৰীষ্টাব্দ"
+     "as": "1906 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1885 CE",
-     "as": "১৮৮৫ খ্ৰীষ্টাব্দ"
+     "as": "1885 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1919 CE",
-     "as": "১৯১৯ খ্ৰীষ্টাব্দ"
+     "as": "1919 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The Indian National Congress was founded in 1885 CE.",
-    "as": "ভাৰতীয় জাতীয় কংগ্ৰেছ ১৮৮৫ খ্ৰীষ্টাব্দত প্ৰতিষ্ঠা হৈছিল।"
+    "as": "ভাৰতীয় জাতীয় কংগ্ৰেছ 1885 খ্ৰীষ্টাব্দত প্ৰতিষ্ঠা হৈছিল।"
    }
   },
   {
@@ -54731,7 +54731,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Lord Curzon was the Viceroy during the partition of Bengal in 1905.",
-    "as": "১৯০৫ চনত বংগ বিভাজনৰ সময়ত লৰ্ড কাৰ্জন ভাইচৰয় আছিল।"
+    "as": "1905 চনত বংগ বিভাজনৰ সময়ত লৰ্ড কাৰ্জন ভাইচৰয় আছিল।"
    }
   },
   {
@@ -54743,25 +54743,25 @@ module.exports = {
    "options": [
     {
      "en": "1911 CE",
-     "as": "১৯১১ খ্ৰীষ্টাব্দ"
+     "as": "1911 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1906 CE",
-     "as": "১৯০৬ খ্ৰীষ্টাব্দ"
+     "as": "1906 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1905 CE",
-     "as": "১৯০৫ খ্ৰীষ্টাব্দ"
+     "as": "1905 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1919 CE",
-     "as": "১৯১৯ খ্ৰীষ্টাব্দ"
+     "as": "1919 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Bengal was partitioned in 1905 CE.",
-    "as": "বংগ ১৯০৫ খ্ৰীষ্টাব্দত বিভাজন কৰা হৈছিল।"
+    "as": "বংগ 1905 খ্ৰীষ্টাব্দত বিভাজন কৰা হৈছিল।"
    }
   },
   {
@@ -54773,25 +54773,25 @@ module.exports = {
    "options": [
     {
      "en": "1905 CE",
-     "as": "১৯০৫ খ্ৰীষ্টাব্দ"
+     "as": "1905 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1906 CE",
-     "as": "১৯০৬ খ্ৰীষ্টাব্দ"
+     "as": "1906 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1911 CE",
-     "as": "১৯১১ খ্ৰীষ্টাব্দ"
+     "as": "1911 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1919 CE",
-     "as": "১৯১৯ খ্ৰীষ্টাব্দ"
+     "as": "1919 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The partition of Bengal was annulled in 1911 CE.",
-    "as": "বংগ বিভাজন ১৯১১ খ্ৰীষ্টাব্দত বাতিল কৰা হৈছিল।"
+    "as": "বংগ বিভাজন 1911 খ্ৰীষ্টাব্দত বাতিল কৰা হৈছিল।"
    }
   },
   {
@@ -54851,7 +54851,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The Muslim League was founded in 1906 by Aga Khan and others.",
-    "as": "১৯০৬ চনত আগা খান আৰু আনসকলে মুছলিম লীগ প্ৰতিষ্ঠা কৰিছিল।"
+    "as": "1906 চনত আগা খান আৰু আনসকলে মুছলিম লীগ প্ৰতিষ্ঠা কৰিছিল।"
    }
   },
   {
@@ -54863,25 +54863,25 @@ module.exports = {
    "options": [
     {
      "en": "1885 CE",
-     "as": "১৮৮৫ খ্ৰীষ্টাব্দ"
+     "as": "1885 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1906 CE",
-     "as": "১৯০৬ খ্ৰীষ্টাব্দ"
+     "as": "1906 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1905 CE",
-     "as": "১৯০৫ খ্ৰীষ্টাব্দ"
+     "as": "1905 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1916 CE",
-     "as": "১৯১৬ খ্ৰীষ্টাব্দ"
+     "as": "1916 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The Muslim League was founded in 1906 CE.",
-    "as": "মুছলিম লীগ ১৯০৬ খ্ৰীষ্টাব্দত প্ৰতিষ্ঠা হৈছিল।"
+    "as": "মুছলিম লীগ 1906 খ্ৰীষ্টাব্দত প্ৰতিষ্ঠা হৈছিল।"
    }
   },
   {
@@ -54893,25 +54893,25 @@ module.exports = {
    "options": [
     {
      "en": "1906 CE",
-     "as": "১৯০৬ খ্ৰীষ্টাব্দ"
+     "as": "1906 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1919 CE",
-     "as": "১৯১৯ খ্ৰীষ্টাব্দ"
+     "as": "1919 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1916 CE",
-     "as": "১৯১৬ খ্ৰীষ্টাব্দ"
+     "as": "1916 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1920 CE",
-     "as": "১৯২০ খ্ৰীষ্টাব্দ"
+     "as": "1920 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The Lucknow Pact between the Congress and the Muslim League was signed in 1916.",
-    "as": "কংগ্ৰেছ আৰু মুছলিম লীগৰ মাজত লখনৌ চুক্তি ১৯১৬ চনত স্বাক্ষৰিত হৈছিল।"
+    "as": "কংগ্ৰেছ আৰু মুছলিম লীগৰ মাজত লখনৌ চুক্তি 1916 চনত স্বাক্ষৰিত হৈছিল।"
    }
   },
   {
@@ -54953,25 +54953,25 @@ module.exports = {
    "options": [
     {
      "en": "1905 CE",
-     "as": "১৯০৫ খ্ৰীষ্টাব্দ"
+     "as": "1905 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1920 CE",
-     "as": "১৯২০ খ্ৰীষ্টাব্দ"
+     "as": "1920 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1922 CE",
-     "as": "১৯২২ খ্ৰীষ্টাব্দ"
+     "as": "1922 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1919 CE",
-     "as": "১৯১৯ খ্ৰীষ্টাব্দ"
+     "as": "1919 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Jallianwala Bagh massacre took place in 1919 CE.",
-    "as": "জালিয়ানৱালা বাগ হত্যাকাণ্ড ১৯১৯ খ্ৰীষ্টাব্দত সংঘটিত হৈছিল।"
+    "as": "জালিয়ানৱালা বাগ হত্যাকাণ্ড 1919 খ্ৰীষ্টাব্দত সংঘটিত হৈছিল।"
    }
   },
   {
@@ -55043,25 +55043,25 @@ module.exports = {
    "options": [
     {
      "en": "The Government of India Act 1935",
-     "as": "১৯৩৫ চনৰ ভাৰত শাসন আইন"
+     "as": "1935 চনৰ ভাৰত শাসন আইন"
     },
     {
      "en": "The Government of India Act 1919",
-     "as": "১৯১৯ চনৰ ভাৰত শাসন আইন"
+     "as": "1919 চনৰ ভাৰত শাসন আইন"
     },
     {
      "en": "The Indian Councils Act 1909",
-     "as": "১৯০৯ চনৰ ভাৰতীয় পৰিষদ আইন"
+     "as": "1909 চনৰ ভাৰতীয় পৰিষদ আইন"
     },
     {
      "en": "The Charter Act of 1853",
-     "as": "১৮৫৩ চনৰ চাৰ্টাৰ আইন"
+     "as": "1853 চনৰ চাৰ্টাৰ আইন"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The Government of India Act 1919 introduced dyarchy in the provinces.",
-    "as": "১৯১৯ চনৰ ভাৰত শাসন আইনে প্ৰদেশসমূহত দ্বৈত শাসন প্ৰৱৰ্তন কৰিছিল।"
+    "as": "1919 চনৰ ভাৰত শাসন আইনে প্ৰদেশসমূহত দ্বৈত শাসন প্ৰৱৰ্তন কৰিছিল।"
    }
   },
   {
@@ -55073,25 +55073,25 @@ module.exports = {
    "options": [
     {
      "en": "The Government of India Act 1919",
-     "as": "১৯১৯ চনৰ ভাৰত শাসন আইন"
+     "as": "1919 চনৰ ভাৰত শাসন আইন"
     },
     {
      "en": "The Government of India Act 1935",
-     "as": "১৯৩৫ চনৰ ভাৰত শাসন আইন"
+     "as": "1935 চনৰ ভাৰত শাসন আইন"
     },
     {
      "en": "The Indian Independence Act 1947",
-     "as": "১৯৪৭ চনৰ ভাৰত স্বাধীনতা আইন"
+     "as": "1947 চনৰ ভাৰত স্বাধীনতা আইন"
     },
     {
      "en": "The Indian Councils Act 1909",
-     "as": "১৯০৯ চনৰ ভাৰতীয় পৰিষদ আইন"
+     "as": "1909 চনৰ ভাৰতীয় পৰিষদ আইন"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Indian Councils Act 1909 introduced separate electorates for Muslims.",
-    "as": "১৯০৯ চনৰ ভাৰতীয় পৰিষদ আইনে মুছলমানসকলৰ বাবে পৃথক নিৰ্বাচক মণ্ডল প্ৰৱৰ্তন কৰিছিল।"
+    "as": "1909 চনৰ ভাৰতীয় পৰিষদ আইনে মুছলমানসকলৰ বাবে পৃথক নিৰ্বাচক মণ্ডল প্ৰৱৰ্তন কৰিছিল।"
    }
   },
   {
@@ -55103,25 +55103,25 @@ module.exports = {
    "options": [
     {
      "en": "The Government of India Act 1935",
-     "as": "১৯৩৫ চনৰ ভাৰত শাসন আইন"
+     "as": "1935 চনৰ ভাৰত শাসন আইন"
     },
     {
      "en": "The Government of India Act 1919",
-     "as": "১৯১৯ চনৰ ভাৰত শাসন আইন"
+     "as": "1919 চনৰ ভাৰত শাসন আইন"
     },
     {
      "en": "The Indian Councils Act 1909",
-     "as": "১৯০৯ চনৰ ভাৰতীয় পৰিষদ আইন"
+     "as": "1909 চনৰ ভাৰতীয় পৰিষদ আইন"
     },
     {
      "en": "The Indian Independence Act 1947",
-     "as": "১৯৪৭ চনৰ ভাৰত স্বাধীনতা আইন"
+     "as": "1947 চনৰ ভাৰত স্বাধীনতা আইন"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The Government of India Act 1935 introduced provincial autonomy.",
-    "as": "১৯৩৫ চনৰ ভাৰত শাসন আইনে প্ৰাদেশিক স্বায়ত্তশাসন প্ৰৱৰ্তন কৰিছিল।"
+    "as": "1935 চনৰ ভাৰত শাসন আইনে প্ৰাদেশিক স্বায়ত্তশাসন প্ৰৱৰ্তন কৰিছিল।"
    }
   },
   {
@@ -55133,25 +55133,25 @@ module.exports = {
    "options": [
     {
      "en": "1909 CE",
-     "as": "১৯০৯ খ্ৰীষ্টাব্দ"
+     "as": "1909 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1919 CE",
-     "as": "১৯১৯ খ্ৰীষ্টাব্দ"
+     "as": "1919 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1929 CE",
-     "as": "১৯২৯ খ্ৰীষ্টাব্দ"
+     "as": "1929 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1935 CE",
-     "as": "১৯৩৫ খ্ৰীষ্টাব্দ"
+     "as": "1935 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The Rowlatt Act was passed in 1919 CE.",
-    "as": "ৰ'লেট আইন ১৯১৯ খ্ৰীষ্টাব্দত গৃহীত হৈছিল।"
+    "as": "ৰ'লেট আইন 1919 খ্ৰীষ্টাব্দত গৃহীত হৈছিল।"
    }
   },
   {
@@ -55253,25 +55253,25 @@ module.exports = {
    "options": [
     {
      "en": "1920 CE",
-     "as": "১৯২০ খ্ৰীষ্টাব্দ"
+     "as": "1920 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1919 CE",
-     "as": "১৯১৯ খ্ৰীষ্টাব্দ"
+     "as": "1919 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1930 CE",
-     "as": "১৯৩০ খ্ৰীষ্টাব্দ"
+     "as": "1930 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1915 CE",
-     "as": "১৯১৫ খ্ৰীষ্টাব্দ"
+     "as": "1915 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Mahatma Gandhi returned to India from South Africa in 1915.",
-    "as": "মহাত্মা গান্ধী ১৯১৫ চনত দক্ষিণ আফ্ৰিকাৰ পৰা ভাৰতলৈ ঘূৰি আহিছিল।"
+    "as": "মহাত্মা গান্ধী 1915 চনত দক্ষিণ আফ্ৰিকাৰ পৰা ভাৰতলৈ ঘূৰি আহিছিল।"
    }
   },
   {
@@ -55301,7 +55301,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Gandhi's first major movement in India was the Champaran movement in 1917.",
-    "as": "ভাৰতত গান্ধীৰ প্ৰথম প্ৰধান আন্দোলন ১৯১৭ চনৰ চম্পাৰণ আন্দোলন আছিল।"
+    "as": "ভাৰতত গান্ধীৰ প্ৰথম প্ৰধান আন্দোলন 1917 চনৰ চম্পাৰণ আন্দোলন আছিল।"
    }
   },
   {
@@ -55313,32 +55313,32 @@ module.exports = {
    "options": [
     {
      "en": "1915 CE",
-     "as": "১৯১৫ খ্ৰীষ্টাব্দ"
+     "as": "1915 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1918 CE",
-     "as": "১৯১৮ খ্ৰীষ্টাব্দ"
+     "as": "1918 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1917 CE",
-     "as": "১৯১৭ খ্ৰীষ্টাব্দ"
+     "as": "1917 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1919 CE",
-     "as": "১৯১৯ খ্ৰীষ্টাব্দ"
+     "as": "1919 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The Champaran movement took place in 1917 CE.",
-    "as": "চম্পাৰণ আন্দোলন ১৯১৭ খ্ৰীষ্টাব্দত হৈছিল।"
+    "as": "চম্পাৰণ আন্দোলন 1917 খ্ৰীষ্টাব্দত হৈছিল।"
    }
   },
   {
    "id": "indian-history-modern-095",
    "q": {
     "en": "Which movement was launched by Gandhi in 1918 in Gujarat?",
-    "as": "১৯১৮ চনত গুজৰাটত গান্ধীয়ে কোন আন্দোলন আৰম্ভ কৰিছিল?"
+    "as": "1918 চনত গুজৰাটত গান্ধীয়ে কোন আন্দোলন আৰম্ভ কৰিছিল?"
    },
    "options": [
     {
@@ -55361,14 +55361,14 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Gandhi launched the Kheda movement in Gujarat in 1918.",
-    "as": "গান্ধীয়ে ১৯১৮ চনত গুজৰাটত খেড়া আন্দোলন আৰম্ভ কৰিছিল।"
+    "as": "গান্ধীয়ে 1918 চনত গুজৰাটত খেড়া আন্দোলন আৰম্ভ কৰিছিল।"
    }
   },
   {
    "id": "indian-history-modern-096",
    "q": {
     "en": "Which movement was launched by Gandhi in 1918 in Ahmedabad?",
-    "as": "১৯১৮ চনত আহমেদাবাদত গান্ধীয়ে কোন আন্দোলন আৰম্ভ কৰিছিল?"
+    "as": "1918 চনত আহমেদাবাদত গান্ধীয়ে কোন আন্দোলন আৰম্ভ কৰিছিল?"
    },
    "options": [
     {
@@ -55391,7 +55391,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Gandhi launched the Ahmedabad mill workers' strike in 1918.",
-    "as": "গান্ধীয়ে ১৯১৮ চনত আহমেদাবাদ মিল শ্ৰমিক ধৰ্মঘট আৰম্ভ কৰিছিল।"
+    "as": "গান্ধীয়ে 1918 চনত আহমেদাবাদ মিল শ্ৰমিক ধৰ্মঘট আৰম্ভ কৰিছিল।"
    }
   },
   {
@@ -55403,25 +55403,25 @@ module.exports = {
    "options": [
     {
      "en": "1920 CE",
-     "as": "১৯২০ খ্ৰীষ্টাব্দ"
+     "as": "1920 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1919 CE",
-     "as": "১৯১৯ খ্ৰীষ্টাব্দ"
+     "as": "1919 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1930 CE",
-     "as": "১৯৩০ খ্ৰীষ্টাব্দ"
+     "as": "1930 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1942 CE",
-     "as": "১৯৪২ খ্ৰীষ্টাব্দ"
+     "as": "1942 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The Non-Cooperation Movement was launched in 1920 CE.",
-    "as": "অসহযোগ আন্দোলন ১৯২০ খ্ৰীষ্টাব্দত আৰম্ভ কৰা হৈছিল।"
+    "as": "অসহযোগ আন্দোলন 1920 খ্ৰীষ্টাব্দত আৰম্ভ কৰা হৈছিল।"
    }
   },
   {
@@ -55451,7 +55451,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "The Non-Cooperation Movement was withdrawn due to the Chauri Chaura incident in 1922.",
-    "as": "চৌৰী চৌৰা ঘটনাৰ বাবে ১৯২২ চনত অসহযোগ আন্দোলন প্ৰত্যাহাৰ কৰা হৈছিল।"
+    "as": "চৌৰী চৌৰা ঘটনাৰ বাবে 1922 চনত অসহযোগ আন্দোলন প্ৰত্যাহাৰ কৰা হৈছিল।"
    }
   },
   {
@@ -55463,32 +55463,32 @@ module.exports = {
    "options": [
     {
      "en": "1920 CE",
-     "as": "১৯২০ খ্ৰীষ্টাব্দ"
+     "as": "1920 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1922 CE",
-     "as": "১৯২২ খ্ৰীষ্টাব্দ"
+     "as": "1922 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1930 CE",
-     "as": "১৯৩০ খ্ৰীষ্টাব্দ"
+     "as": "1930 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1919 CE",
-     "as": "১৯১৯ খ্ৰীষ্টাব্দ"
+     "as": "1919 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The Chauri Chaura incident took place in 1922 CE.",
-    "as": "চৌৰী চৌৰা ঘটনা ১৯২২ খ্ৰীষ্টাব্দত সংঘটিত হৈছিল।"
+    "as": "চৌৰী চৌৰা ঘটনা 1922 খ্ৰীষ্টাব্দত সংঘটিত হৈছিল।"
    }
   },
   {
    "id": "indian-history-modern-100",
    "q": {
     "en": "Which movement did Gandhi launch in 1930?",
-    "as": "১৯৩০ চনত গান্ধীয়ে কোন আন্দোলন আৰম্ভ কৰিছিল?"
+    "as": "1930 চনত গান্ধীয়ে কোন আন্দোলন আৰম্ভ কৰিছিল?"
    },
    "options": [
     {
@@ -55511,7 +55511,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Gandhi launched the Civil Disobedience Movement in 1930.",
-    "as": "গান্ধীয়ে ১৯৩০ চনত আইন অমান্য আন্দোলন আৰম্ভ কৰিছিল।"
+    "as": "গান্ধীয়ে 1930 চনত আইন অমান্য আন্দোলন আৰম্ভ কৰিছিল।"
    }
   },
   {
@@ -55553,25 +55553,25 @@ module.exports = {
    "options": [
     {
      "en": "1920 CE",
-     "as": "১৯২০ খ্ৰীষ্টাব্দ"
+     "as": "1920 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1942 CE",
-     "as": "১৯৪২ খ্ৰীষ্টাব্দ"
+     "as": "1942 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1919 CE",
-     "as": "১৯১৯ খ্ৰীষ্টাব্দ"
+     "as": "1919 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1930 CE",
-     "as": "১৯৩০ খ্ৰীষ্টাব্দ"
+     "as": "1930 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Dandi March was undertaken in 1930 CE.",
-    "as": "দাণ্ডী যাত্ৰা ১৯৩০ খ্ৰীষ্টাব্দত কৰা হৈছিল।"
+    "as": "দাণ্ডী যাত্ৰা 1930 খ্ৰীষ্টাব্দত কৰা হৈছিল।"
    }
   },
   {
@@ -55613,25 +55613,25 @@ module.exports = {
    "options": [
     {
      "en": "1931 CE",
-     "as": "১৯৩১ খ্ৰীষ্টাব্দ"
+     "as": "1931 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1930 CE",
-     "as": "১৯৩০ খ্ৰীষ্টাব্দ"
+     "as": "1930 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1932 CE",
-     "as": "১৯৩২ খ্ৰীষ্টাব্দ"
+     "as": "1932 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1935 CE",
-     "as": "১৯৩৫ খ্ৰীষ্টাব্দ"
+     "as": "1935 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The Gandhi-Irwin Pact was signed in 1931 CE.",
-    "as": "গান্ধী-আৰউইন চুক্তি ১৯৩১ খ্ৰীষ্টাব্দত স্বাক্ষৰিত হৈছিল।"
+    "as": "গান্ধী-আৰউইন চুক্তি 1931 খ্ৰীষ্টাব্দত স্বাক্ষৰিত হৈছিল।"
    }
   },
   {
@@ -55691,7 +55691,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Ramsay MacDonald announced the Communal Award in 1932.",
-    "as": "ৰেমচে মেকডনাল্ডে ১৯৩২ চনত সাম্প্ৰদায়িক পুৰস্কাৰ ঘোষণা কৰিছিল।"
+    "as": "ৰেমচে মেকডনাল্ডে 1932 চনত সাম্প্ৰদায়িক পুৰস্কাৰ ঘোষণা কৰিছিল।"
    }
   },
   {
@@ -55728,7 +55728,7 @@ module.exports = {
    "id": "indian-history-modern-108",
    "q": {
     "en": "What was the Poona Pact of 1932 about?",
-    "as": "১৯৩২ চনৰ পুনা চুক্তি কিসৰ বিষয়ে আছিল?"
+    "as": "1932 চনৰ পুনা চুক্তি কিসৰ বিষয়ে আছিল?"
    },
    "options": [
     {
@@ -55751,7 +55751,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The Poona Pact of 1932 provided reserved seats for the depressed classes.",
-    "as": "১৯৩২ চনৰ পুনা চুক্তিয়ে অৱনত শ্ৰেণীৰ বাবে সংৰক্ষিত আসনৰ ব্যৱস্থা কৰিছিল।"
+    "as": "1932 চনৰ পুনা চুক্তিয়ে অৱনত শ্ৰেণীৰ বাবে সংৰক্ষিত আসনৰ ব্যৱস্থা কৰিছিল।"
    }
   },
   {
@@ -55793,25 +55793,25 @@ module.exports = {
    "options": [
     {
      "en": "1935 CE",
-     "as": "১৯৩৫ খ্ৰীষ্টাব্দ"
+     "as": "1935 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1919 CE",
-     "as": "১৯১৯ খ্ৰীষ্টাব্দ"
+     "as": "1919 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1929 CE",
-     "as": "১৯২৯ খ্ৰীষ্টাব্দ"
+     "as": "1929 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1942 CE",
-     "as": "১৯৪২ খ্ৰীষ্টাব্দ"
+     "as": "1942 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The Government of India Act was passed in 1935 CE.",
-    "as": "ভাৰত শাসন আইন ১৯৩৫ খ্ৰীষ্টাব্দত গৃহীত হৈছিল।"
+    "as": "ভাৰত শাসন আইন 1935 খ্ৰীষ্টাব্দত গৃহীত হৈছিল।"
    }
   },
   {
@@ -55823,32 +55823,32 @@ module.exports = {
    "options": [
     {
      "en": "The Nagpur session of 1920",
-     "as": "১৯২০ চনৰ নাগপুৰ অধিৱেশন"
+     "as": "1920 চনৰ নাগপুৰ অধিৱেশন"
     },
     {
      "en": "The Calcutta session of 1928",
-     "as": "১৯২৮ চনৰ কলিকতা অধিৱেশন"
+     "as": "1928 চনৰ কলিকতা অধিৱেশন"
     },
     {
      "en": "The Karachi session of 1931",
-     "as": "১৯৩১ চনৰ কৰাচী অধিৱেশন"
+     "as": "1931 চনৰ কৰাচী অধিৱেশন"
     },
     {
      "en": "The Lahore session of 1929",
-     "as": "১৯২৯ চনৰ লাহোৰ অধিৱেশন"
+     "as": "1929 চনৰ লাহোৰ অধিৱেশন"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Lahore session of 1929 demanded Purna Swaraj.",
-    "as": "১৯২৯ চনৰ লাহোৰ অধিৱেশনত পূৰ্ণ স্বৰাজ দাবী কৰা হৈছিল।"
+    "as": "1929 চনৰ লাহোৰ অধিৱেশনত পূৰ্ণ স্বৰাজ দাবী কৰা হৈছিল।"
    }
   },
   {
    "id": "indian-history-modern-112",
    "q": {
     "en": "Who presided over the Lahore session of the Congress in 1929?",
-    "as": "১৯২৯ চনত কংগ্ৰেছৰ লাহোৰ অধিৱেশনৰ সভাপতিত্ব কোনে কৰিছিল?"
+    "as": "1929 চনত কংগ্ৰেছৰ লাহোৰ অধিৱেশনৰ সভাপতিত্ব কোনে কৰিছিল?"
    },
    "options": [
     {
@@ -55871,7 +55871,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Jawaharlal Nehru presided over the Lahore session of the Congress in 1929.",
-    "as": "জৱাহৰলাল নেহৰুৱে ১৯২৯ চনত কংগ্ৰেছৰ লাহোৰ অধিৱেশনৰ সভাপতিত্ব কৰিছিল।"
+    "as": "জৱাহৰলাল নেহৰুৱে 1929 চনত কংগ্ৰেছৰ লাহোৰ অধিৱেশনৰ সভাপতিত্ব কৰিছিল।"
    }
   },
   {
@@ -55883,25 +55883,25 @@ module.exports = {
    "options": [
     {
      "en": "31 December 1929",
-     "as": "৩১ ডিচেম্বৰ ১৯২৯"
+     "as": "31 ডিচেম্বৰ 1929"
     },
     {
      "en": "26 January 1930",
-     "as": "২৬ জানুৱাৰী ১৯৩০"
+     "as": "26 জানুৱাৰী 1930"
     },
     {
      "en": "15 August 1947",
-     "as": "১৫ আগষ্ট ১৯৪৭"
+     "as": "15 আগষ্ট 1947"
     },
     {
      "en": "26 November 1949",
-     "as": "২৬ নৱেম্বৰ ১৯৪৯"
+     "as": "26 নৱেম্বৰ 1949"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Purna Swaraj was declared as the goal of the Congress on 31 December 1929.",
-    "as": "৩১ ডিচেম্বৰ ১৯২৯ তাৰিখে কংগ্ৰেছৰ লক্ষ্য হিচাপে পূৰ্ণ স্বৰাজ ঘোষণা কৰা হৈছিল।"
+    "as": "31 ডিচেম্বৰ 1929 তাৰিখে কংগ্ৰেছৰ লক্ষ্য হিচাপে পূৰ্ণ স্বৰাজ ঘোষণা কৰা হৈছিল।"
    }
   },
   {
@@ -55913,25 +55913,25 @@ module.exports = {
    "options": [
     {
      "en": "15 August 1947",
-     "as": "১৫ আগষ্ট ১৯৪৭"
+     "as": "15 আগষ্ট 1947"
     },
     {
      "en": "26 January 1930",
-     "as": "২৬ জানুৱাৰী ১৯৩০"
+     "as": "26 জানুৱাৰী 1930"
     },
     {
      "en": "26 November 1949",
-     "as": "২৬ নৱেম্বৰ ১৯৪৯"
+     "as": "26 নৱেম্বৰ 1949"
     },
     {
      "en": "31 December 1929",
-     "as": "৩১ ডিচেম্বৰ ১৯২৯"
+     "as": "31 ডিচেম্বৰ 1929"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The first Independence Day was observed on 26 January 1930.",
-    "as": "প্ৰথম স্বাধীনতা দিৱস ২৬ জানুৱাৰী ১৯৩০ তাৰিখে পালন কৰা হৈছিল।"
+    "as": "প্ৰথম স্বাধীনতা দিৱস 26 জানুৱাৰী 1930 তাৰিখে পালন কৰা হৈছিল।"
    }
   },
   {
@@ -56051,7 +56051,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Subhas Chandra Bose founded the Forward Bloc in 1939.",
-    "as": "সুভাষ চন্দ্ৰ বসুৱে ১৯৩৯ চনত ফৰৱাৰ্ড ব্লক প্ৰতিষ্ঠা কৰিছিল।"
+    "as": "সুভাষ চন্দ্ৰ বসুৱে 1939 চনত ফৰৱাৰ্ড ব্লক প্ৰতিষ্ঠা কৰিছিল।"
    }
   },
   {
@@ -56063,25 +56063,25 @@ module.exports = {
    "options": [
     {
      "en": "1930 CE",
-     "as": "১৯৩০ খ্ৰীষ্টাব্দ"
+     "as": "1930 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1942 CE",
-     "as": "১৯৪২ খ্ৰীষ্টাব্দ"
+     "as": "1942 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1920 CE",
-     "as": "১৯২০ খ্ৰীষ্টাব্দ"
+     "as": "1920 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1935 CE",
-     "as": "১৯৩৫ খ্ৰীষ্টাব্দ"
+     "as": "1935 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The Quit India Movement was launched in 1942 CE.",
-    "as": "ভাৰত ত্যাগ আন্দোলন ১৯৪২ খ্ৰীষ্টাব্দত আৰম্ভ কৰা হৈছিল।"
+    "as": "ভাৰত ত্যাগ আন্দোলন 1942 খ্ৰীষ্টাব্দত আৰম্ভ কৰা হৈছিল।"
    }
   },
   {
@@ -56208,7 +56208,7 @@ module.exports = {
    "id": "indian-history-modern-124",
    "q": {
     "en": "Who threw a bomb in the Central Legislative Assembly in 1929?",
-    "as": "১৯২৯ চনত কেন্দ্ৰীয় বিধান সভাত কোনে বোমা নিক্ষেপ কৰিছিল?"
+    "as": "1929 চনত কেন্দ্ৰীয় বিধান সভাত কোনে বোমা নিক্ষেপ কৰিছিল?"
    },
    "options": [
     {
@@ -56231,7 +56231,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Bhagat Singh and B. K. Dutt threw a bomb in the Central Legislative Assembly in 1929.",
-    "as": "ভগত সিং আৰু বি. কে. দত্তে ১৯২৯ চনত কেন্দ্ৰীয় বিধান সভাত বোমা নিক্ষেপ কৰিছিল।"
+    "as": "ভগত সিং আৰু বি. কে. দত্তে 1929 চনত কেন্দ্ৰীয় বিধান সভাত বোমা নিক্ষেপ কৰিছিল।"
    }
   },
   {
@@ -56243,25 +56243,25 @@ module.exports = {
    "options": [
     {
      "en": "1929 CE",
-     "as": "১৯২৯ খ্ৰীষ্টাব্দ"
+     "as": "1929 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1930 CE",
-     "as": "১৯৩০ খ্ৰীষ্টাব্দ"
+     "as": "1930 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1931 CE",
-     "as": "১৯৩১ খ্ৰীষ্টাব্দ"
+     "as": "1931 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1932 CE",
-     "as": "১৯৩২ খ্ৰীষ্টাব্দ"
+     "as": "1932 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Bhagat Singh was hanged in 1931 CE.",
-    "as": "ভগত সিং ১৯৩১ খ্ৰীষ্টাব্দত ফাঁচি দিয়া হৈছিল।"
+    "as": "ভগত সিং 1931 খ্ৰীষ্টাব্দত ফাঁচি দিয়া হৈছিল।"
    }
   },
   {
@@ -56381,7 +56381,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "The Mountbatten Plan was a plan for the partition of India, announced in June 1947.",
-    "as": "মাউণ্টবেটেন পৰিকল্পনা ভাৰত বিভাজনৰ এটা পৰিকল্পনা আছিল, ১৯৪৭ চনৰ জুনত ঘোষণা কৰা।"
+    "as": "মাউণ্টবেটেন পৰিকল্পনা ভাৰত বিভাজনৰ এটা পৰিকল্পনা আছিল, 1947 চনৰ জুনত ঘোষণা কৰা।"
    }
   },
   {
@@ -56393,25 +56393,25 @@ module.exports = {
    "options": [
     {
      "en": "26 January 1950",
-     "as": "২৬ জানুৱাৰী ১৯৫০"
+     "as": "26 জানুৱাৰী 1950"
     },
     {
      "en": "15 August 1947",
-     "as": "১৫ আগষ্ট ১৯৪৭"
+     "as": "15 আগষ্ট 1947"
     },
     {
      "en": "26 November 1949",
-     "as": "২৬ নৱেম্বৰ ১৯৪৯"
+     "as": "26 নৱেম্বৰ 1949"
     },
     {
      "en": "31 December 1929",
-     "as": "৩১ ডিচেম্বৰ ১৯২৯"
+     "as": "31 ডিচেম্বৰ 1929"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "India gained independence on 15 August 1947.",
-    "as": "ভাৰত ১৫ আগষ্ট ১৯৪৭ তাৰিখে স্বাধীন হৈছিল।"
+    "as": "ভাৰত 15 আগষ্ট 1947 তাৰিখে স্বাধীন হৈছিল।"
    }
   },
   {
@@ -56423,25 +56423,25 @@ module.exports = {
    "options": [
     {
      "en": "15 August 1947",
-     "as": "১৫ আগষ্ট ১৯৪৭"
+     "as": "15 আগষ্ট 1947"
     },
     {
      "en": "26 January 1950",
-     "as": "২৬ জানুৱাৰী ১৯৫০"
+     "as": "26 জানুৱাৰী 1950"
     },
     {
      "en": "14 August 1947",
-     "as": "১৪ আগষ্ট ১৯৪৭"
+     "as": "14 আগষ্ট 1947"
     },
     {
      "en": "23 March 1940",
-     "as": "২৩ মাৰ্চ ১৯৪০"
+     "as": "23 মাৰ্চ 1940"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Pakistan gained independence on 14 August 1947.",
-    "as": "পাকিস্তান ১৪ আগষ্ট ১৯৪৭ তাৰিখে স্বাধীন হৈছিল।"
+    "as": "পাকিস্তান 14 আগষ্ট 1947 তাৰিখে স্বাধীন হৈছিল।"
    }
   },
   {
@@ -56573,25 +56573,25 @@ module.exports = {
    "options": [
     {
      "en": "26 November 1949",
-     "as": "২৬ নৱেম্বৰ ১৯৪৯"
+     "as": "26 নৱেম্বৰ 1949"
     },
     {
      "en": "15 August 1947",
-     "as": "১৫ আগষ্ট ১৯৪৭"
+     "as": "15 আগষ্ট 1947"
     },
     {
      "en": "26 January 1950",
-     "as": "২৬ জানুৱাৰী ১৯৫০"
+     "as": "26 জানুৱাৰী 1950"
     },
     {
      "en": "31 December 1929",
-     "as": "৩১ ডিচেম্বৰ ১৯২৯"
+     "as": "31 ডিচেম্বৰ 1929"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The Indian Constitution came into force on 26 January 1950.",
-    "as": "ভাৰতৰ সংবিধান ২৬ জানুৱাৰী ১৯৫০ তাৰিখে বলবৎ হৈছিল।"
+    "as": "ভাৰতৰ সংবিধান 26 জানুৱাৰী 1950 তাৰিখে বলবৎ হৈছিল।"
    }
   },
   {
@@ -56603,25 +56603,25 @@ module.exports = {
    "options": [
     {
      "en": "26 November 1949",
-     "as": "২৬ নৱেম্বৰ ১৯৪৯"
+     "as": "26 নৱেম্বৰ 1949"
     },
     {
      "en": "26 January 1950",
-     "as": "২৬ জানুৱাৰী ১৯৫০"
+     "as": "26 জানুৱাৰী 1950"
     },
     {
      "en": "15 August 1947",
-     "as": "১৫ আগষ্ট ১৯৪৭"
+     "as": "15 আগষ্ট 1947"
     },
     {
      "en": "31 December 1929",
-     "as": "৩১ ডিচেম্বৰ ১৯২৯"
+     "as": "31 ডিচেম্বৰ 1929"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The Indian Constitution was adopted on 26 November 1949.",
-    "as": "ভাৰতৰ সংবিধান ২৬ নৱেম্বৰ ১৯৪৯ তাৰিখে গৃহীত হৈছিল।"
+    "as": "ভাৰতৰ সংবিধান 26 নৱেম্বৰ 1949 তাৰিখে গৃহীত হৈছিল।"
    }
   },
   {
@@ -56688,7 +56688,7 @@ module.exports = {
    "id": "indian-history-modern-140",
    "q": {
     "en": "Which movement led to the partition of Bengal in 1947?",
-    "as": "কোন আন্দোলনে ১৯৪৭ চনত বংগ বিভাজনলৈ লৈ গৈছিল?"
+    "as": "কোন আন্দোলনে 1947 চনত বংগ বিভাজনলৈ লৈ গৈছিল?"
    },
    "options": [
     {
@@ -56711,7 +56711,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The demand for Pakistan led to the partition of Bengal in 1947.",
-    "as": "পাকিস্তানৰ দাবীয়ে ১৯৪৭ চনত বংগ বিভাজনলৈ লৈ গৈছিল।"
+    "as": "পাকিস্তানৰ দাবীয়ে 1947 চনত বংগ বিভাজনলৈ লৈ গৈছিল।"
    }
   },
   {
@@ -56723,25 +56723,25 @@ module.exports = {
    "options": [
     {
      "en": "26 January",
-     "as": "২৬ জানুৱাৰী"
+     "as": "26 জানুৱাৰী"
     },
     {
      "en": "26 November",
-     "as": "২৬ নৱেম্বৰ"
+     "as": "26 নৱেম্বৰ"
     },
     {
      "en": "15 August",
-     "as": "১৫ আগষ্ট"
+     "as": "15 আগষ্ট"
     },
     {
      "en": "2 October",
-     "as": "২ অক্টোবৰ"
+     "as": "2 অক্টোবৰ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "15 August is observed as Independence Day in India.",
-    "as": "১৫ আগষ্ট ভাৰতত স্বাধীনতা দিৱস হিচাপে পালন কৰা হয়।"
+    "as": "15 আগষ্ট ভাৰতত স্বাধীনতা দিৱস হিচাপে পালন কৰা হয়।"
    }
   },
   {
@@ -56753,25 +56753,25 @@ module.exports = {
    "options": [
     {
      "en": "15 August",
-     "as": "১৫ আগষ্ট"
+     "as": "15 আগষ্ট"
     },
     {
      "en": "26 November",
-     "as": "২৬ নৱেম্বৰ"
+     "as": "26 নৱেম্বৰ"
     },
     {
      "en": "2 October",
-     "as": "২ অক্টোবৰ"
+     "as": "2 অক্টোবৰ"
     },
     {
      "en": "26 January",
-     "as": "২৬ জানুৱাৰী"
+     "as": "26 জানুৱাৰী"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "26 January is observed as Republic Day in India.",
-    "as": "২৬ জানুৱাৰী ভাৰতত গণৰাজ্য দিৱস হিচাপে পালন কৰা হয়।"
+    "as": "26 জানুৱাৰী ভাৰতত গণৰাজ্য দিৱস হিচাপে পালন কৰা হয়।"
    }
   },
   {
@@ -56801,7 +56801,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Atmaram Pandurang founded the Prarthana Samaj in 1867.",
-    "as": "আত্মাৰাম পাণ্ডুৰংগে ১৮৬৭ চনত প্ৰাৰ্থনা সমাজ প্ৰতিষ্ঠা কৰিছিল।"
+    "as": "আত্মাৰাম পাণ্ডুৰংগে 1867 চনত প্ৰাৰ্থনা সমাজ প্ৰতিষ্ঠা কৰিছিল।"
    }
   },
   {
@@ -56993,25 +56993,25 @@ module.exports = {
    "options": [
     {
      "en": "1893 CE",
-     "as": "১৮৯৩ খ্ৰীষ্টাব্দ"
+     "as": "1893 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1897 CE",
-     "as": "১৮৯৭ খ্ৰীষ্টাব্দ"
+     "as": "1897 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1885 CE",
-     "as": "১৮৮৫ খ্ৰীষ্টাব্দ"
+     "as": "1885 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1905 CE",
-     "as": "১৯০৫ খ্ৰীষ্টাব্দ"
+     "as": "1905 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Swami Vivekananda addressed the Parliament of Religions at Chicago in 1893.",
-    "as": "স্বামী বিবেকানন্দে ১৮৯৩ চনত চিকাগোত ধৰ্ম মহাসভাত ভাষণ দিছিল।"
+    "as": "স্বামী বিবেকানন্দে 1893 চনত চিকাগোত ধৰ্ম মহাসভাত ভাষণ দিছিল।"
    }
   },
   {
@@ -57168,7 +57168,7 @@ module.exports = {
    "id": "indian-history-modern-156",
    "q": {
     "en": "Who founded the Radhasoami movement at Agra in 1861?",
-    "as": "১৮৬১ চনত আগ্রাত ৰাধাস্বামী আন্দোলন কোনে প্ৰতিষ্ঠা কৰিছিল?"
+    "as": "1861 চনত আগ্রাত ৰাধাস্বামী আন্দোলন কোনে প্ৰতিষ্ঠা কৰিছিল?"
    },
    "options": [
     {
@@ -57251,7 +57251,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Jyotirao Phule founded the Satyashodhak Samaj in 1873.",
-    "as": "জ্যোতিবা ফুলে ১৮৭৩ চনত সত্যশোধক সমাজ প্ৰতিষ্ঠা কৰিছিল।"
+    "as": "জ্যোতিবা ফুলে 1873 চনত সত্যশোধক সমাজ প্ৰতিষ্ঠা কৰিছিল।"
    }
   },
   {
@@ -57683,25 +57683,25 @@ module.exports = {
    "options": [
     {
      "en": "1930 CE",
-     "as": "১৯৩০ খ্ৰীষ্টাব্দ"
+     "as": "1930 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1901 CE",
-     "as": "১৯০১ খ্ৰীষ্টাব্দ"
+     "as": "1901 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1920 CE",
-     "as": "১৯২০ খ্ৰীষ্টাব্দ"
+     "as": "1920 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1913 CE",
-     "as": "১৯১৩ খ্ৰীষ্টাব্দ"
+     "as": "1913 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Rabindranath Tagore won the Nobel Prize in 1913 CE.",
-    "as": "ৰবীন্দ্ৰনাথ ঠাকুৰে ১৯১৩ খ্ৰীষ্টাব্দত নোবেল বঁটা জয় কৰিছিল।"
+    "as": "ৰবীন্দ্ৰনাথ ঠাকুৰে 1913 খ্ৰীষ্টাব্দত নোবেল বঁটা জয় কৰিছিল।"
    }
   },
   {
@@ -57983,25 +57983,25 @@ module.exports = {
    "options": [
     {
      "en": "1757 CE",
-     "as": "১৭৫৭ খ্ৰীষ্টাব্দ"
+     "as": "1757 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1764 CE",
-     "as": "১৭৬৪ খ্ৰীষ্টাব্দ"
+     "as": "1764 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1813 CE",
-     "as": "১৮১৩ খ্ৰীষ্টাব্দ"
+     "as": "1813 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1780 CE",
-     "as": "১৭৮০ খ্ৰীষ্টাব্দ"
+     "as": "1780 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The first newspaper in India was published in 1780 CE.",
-    "as": "ভাৰতত প্ৰথম বাতৰি কাকত ১৭৮০ খ্ৰীষ্টাব্দত প্ৰকাশিত হৈছিল।"
+    "as": "ভাৰতত প্ৰথম বাতৰি কাকত 1780 খ্ৰীষ্টাব্দত প্ৰকাশিত হৈছিল।"
    }
   },
   {
@@ -58061,7 +58061,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "The University of Calcutta was the first university established in India in 1857.",
-    "as": "১৮৫৭ চনত কলিকতা বিশ্ববিদ্যালয় ভাৰতত প্ৰতিষ্ঠিত প্ৰথম বিশ্ববিদ্যালয় আছিল।"
+    "as": "1857 চনত কলিকতা বিশ্ববিদ্যালয় ভাৰতত প্ৰতিষ্ঠিত প্ৰথম বিশ্ববিদ্যালয় আছিল।"
    }
   },
   {
@@ -58073,25 +58073,25 @@ module.exports = {
    "options": [
     {
      "en": "1813 CE",
-     "as": "১৮১৩ খ্ৰীষ্টাব্দ"
+     "as": "1813 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1857 CE",
-     "as": "১৮৫৭ খ্ৰীষ্টাব্দ"
+     "as": "1857 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1835 CE",
-     "as": "১৮৩৫ খ্ৰীষ্টাব্দ"
+     "as": "1835 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1885 CE",
-     "as": "১৮৮৫ খ্ৰীষ্টাব্দ"
+     "as": "1885 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The first three universities in India were established in 1857 CE.",
-    "as": "ভাৰতত প্ৰথম তিনিখন বিশ্ববিদ্যালয় ১৮৫৭ খ্ৰীষ্টাব্দত প্ৰতিষ্ঠিত হৈছিল।"
+    "as": "ভাৰতত প্ৰথম তিনিখন বিশ্ববিদ্যালয় 1857 খ্ৰীষ্টাব্দত প্ৰতিষ্ঠিত হৈছিল।"
    }
   },
   {
@@ -58883,25 +58883,25 @@ module.exports = {
    "options": [
     {
      "en": "1857 CE",
-     "as": "১৮৫৭ খ্ৰীষ্টাব্দ"
+     "as": "1857 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1859 CE",
-     "as": "১৮৫৯ খ্ৰীষ্টাব্দ"
+     "as": "1859 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1873 CE",
-     "as": "১৮৭৩ খ্ৰীষ্টাব্দ"
+     "as": "1873 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1875 CE",
-     "as": "১৮৭৫ খ্ৰীষ্টাব্দ"
+     "as": "1875 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The Indigo Revolt took place in 1859 CE.",
-    "as": "নীল বিদ্ৰোহ ১৮৫৯ খ্ৰীষ্টাব্দত সংঘটিত হৈছিল।"
+    "as": "নীল বিদ্ৰোহ 1859 খ্ৰীষ্টাব্দত সংঘটিত হৈছিল।"
    }
   },
   {
@@ -59213,32 +59213,32 @@ module.exports = {
    "options": [
     {
      "en": "1857 CE",
-     "as": "১৮৫৭ খ্ৰীষ্টাব্দ"
+     "as": "1857 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1859 CE",
-     "as": "১৮৫৯ খ্ৰীষ্টাব্দ"
+     "as": "1859 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1875 CE",
-     "as": "১৮৭৫ খ্ৰীষ্টাব্দ"
+     "as": "1875 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1817 CE",
-     "as": "১৮১৭ খ্ৰীষ্টাব্দ"
+     "as": "1817 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Paika Rebellion took place in 1817 CE.",
-    "as": "পাইক বিদ্ৰোহ ১৮১৭ খ্ৰীষ্টাব্দত সংঘটিত হৈছিল।"
+    "as": "পাইক বিদ্ৰোহ 1817 খ্ৰীষ্টাব্দত সংঘটিত হৈছিল।"
    }
   },
   {
    "id": "indian-history-modern-225",
    "q": {
     "en": "Who led the revolt in Assam against the British in 1857?",
-    "as": "১৮৫৭ চনত ব্ৰিটিছৰ বিৰুদ্ধে অসমত কোনে বিদ্ৰোহৰ নেতৃত্ব দিছিল?"
+    "as": "1857 চনত ব্ৰিটিছৰ বিৰুদ্ধে অসমত কোনে বিদ্ৰোহৰ নেতৃত্ব দিছিল?"
    },
    "options": [
     {
@@ -59261,14 +59261,14 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Maniram Dewan led the revolt in Assam against the British in 1857.",
-    "as": "মণিৰাম দেৱানে ১৮৫৭ চনত ব্ৰিটিছৰ বিৰুদ্ধে অসমত বিদ্ৰোহৰ নেতৃত্ব দিছিল।"
+    "as": "মণিৰাম দেৱানে 1857 চনত ব্ৰিটিছৰ বিৰুদ্ধে অসমত বিদ্ৰোহৰ নেতৃত্ব দিছিল।"
    }
   },
   {
    "id": "indian-history-modern-226",
    "q": {
     "en": "Who were the leaders of the 1857 revolt in Assam?",
-    "as": "অসমত ১৮৫৭ চনৰ বিদ্ৰোহৰ নেতা কোনসকল আছিল?"
+    "as": "অসমত 1857 চনৰ বিদ্ৰোহৰ নেতা কোনসকল আছিল?"
    },
    "options": [
     {
@@ -59291,7 +59291,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Maniram Dewan and Piyoli Phukan were leaders of the 1857 revolt in Assam.",
-    "as": "মণিৰাম দেৱান আৰু পিয়লী ফুকন অসমত ১৮৫৭ চনৰ বিদ্ৰোহৰ নেতা আছিল।"
+    "as": "মণিৰাম দেৱান আৰু পিয়লী ফুকন অসমত 1857 চনৰ বিদ্ৰোহৰ নেতা আছিল।"
    }
   },
   {
@@ -59328,7 +59328,7 @@ module.exports = {
    "id": "indian-history-modern-228",
    "q": {
     "en": "Which of the following was a feature of the 1857 revolt in Assam?",
-    "as": "অসমত ১৮৫৭ চনৰ বিদ্ৰোহৰ এটা বৈশিষ্ট্য তলৰ কোনটো আছিল?"
+    "as": "অসমত 1857 চনৰ বিদ্ৰোহৰ এটা বৈশিষ্ট্য তলৰ কোনটো আছিল?"
    },
    "options": [
     {
@@ -59351,7 +59351,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "The 1857 revolt in Assam was led by Maniram Dewan.",
-    "as": "অসমত ১৮৫৭ চনৰ বিদ্ৰোহ মণিৰাম দেৱানে নেতৃত্ব দিছিল।"
+    "as": "অসমত 1857 চনৰ বিদ্ৰোহ মণিৰাম দেৱানে নেতৃত্ব দিছিল।"
    }
   },
   {
@@ -59381,44 +59381,44 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Piyoli Phukan was hanged at Jorhat in 1830 for revolting against British rule; Maniram Dewan was hanged only in 1858.",
-    "as": "পিয়লী ফুকনে ১৮৩০ চনত যোৰহাটত ব্ৰিটিছ শাসনৰ বিৰুদ্ধে বিদ্ৰোহৰ বাবে ফাঁচী লাভ কৰিছিল; মণিৰাম দেৱানক ১৮৫৮ চনতহে ফাঁচী দিয়া হৈছিল।"
+    "as": "পিয়লী ফুকনে 1830 চনত যোৰহাটত ব্ৰিটিছ শাসনৰ বিৰুদ্ধে বিদ্ৰোহৰ বাবে ফাঁচী লাভ কৰিছিল; মণিৰাম দেৱানক 1858 চনতহে ফাঁচী দিয়া হৈছিল।"
    }
   },
   {
    "id": "indian-history-modern-230",
    "q": {
     "en": "In which year did the Revolt of 1857 begin?",
-    "as": "১৮৫৭ চনৰ বিদ্ৰোহ কিমান চনত আৰম্ভ হৈছিল?"
+    "as": "1857 চনৰ বিদ্ৰোহ কিমান চনত আৰম্ভ হৈছিল?"
    },
    "options": [
     {
      "en": "1857 CE",
-     "as": "১৮৫৭ খ্ৰীষ্টাব্দ"
+     "as": "1857 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1858 CE",
-     "as": "১৮৫৮ খ্ৰীষ্টাব্দ"
+     "as": "1858 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1856 CE",
-     "as": "১৮৫৬ খ্ৰীষ্টাব্দ"
+     "as": "1856 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1859 CE",
-     "as": "১৮৫৯ খ্ৰীষ্টাব্দ"
+     "as": "1859 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The Revolt of 1857 began in 1857 CE.",
-    "as": "১৮৫৭ চনৰ বিদ্ৰোহ ১৮৫৭ খ্ৰীষ্টাব্দত আৰম্ভ হৈছিল।"
+    "as": "1857 চনৰ বিদ্ৰোহ 1857 খ্ৰীষ্টাব্দত আৰম্ভ হৈছিল।"
    }
   },
   {
    "id": "indian-history-modern-231",
    "q": {
     "en": "From where did the Revolt of 1857 begin?",
-    "as": "১৮৫৭ চনৰ বিদ্ৰোহ ক'ৰ পৰা আৰম্ভ হৈছিল?"
+    "as": "1857 চনৰ বিদ্ৰোহ ক'ৰ পৰা আৰম্ভ হৈছিল?"
    },
    "options": [
     {
@@ -59441,44 +59441,44 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The Revolt of 1857 began from Meerut.",
-    "as": "১৮৫৭ চনৰ বিদ্ৰোহ মিৰাটৰ পৰা আৰম্ভ হৈছিল।"
+    "as": "1857 চনৰ বিদ্ৰোহ মিৰাটৰ পৰা আৰম্ভ হৈছিল।"
    }
   },
   {
    "id": "indian-history-modern-232",
    "q": {
     "en": "On which date did the Revolt of 1857 begin?",
-    "as": "১৮৫৭ চনৰ বিদ্ৰোহ কোন তাৰিখে আৰম্ভ হৈছিল?"
+    "as": "1857 চনৰ বিদ্ৰোহ কোন তাৰিখে আৰম্ভ হৈছিল?"
    },
    "options": [
     {
      "en": "15 August 1857",
-     "as": "১৫ আগষ্ট ১৮৫৭"
+     "as": "15 আগষ্ট 1857"
     },
     {
      "en": "26 January 1857",
-     "as": "২৬ জানুৱাৰী ১৮৫৭"
+     "as": "26 জানুৱাৰী 1857"
     },
     {
      "en": "10 May 1857",
-     "as": "১০ মে' ১৮৫৭"
+     "as": "10 মে' 1857"
     },
     {
      "en": "1 November 1857",
-     "as": "১ নৱেম্বৰ ১৮৫৭"
+     "as": "1 নৱেম্বৰ 1857"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The Revolt of 1857 began on 10 May 1857.",
-    "as": "১৮৫৭ চনৰ বিদ্ৰোহ ১০ মে' ১৮৫৭ তাৰিখে আৰম্ভ হৈছিল।"
+    "as": "1857 চনৰ বিদ্ৰোহ 10 মে' 1857 তাৰিখে আৰম্ভ হৈছিল।"
    }
   },
   {
    "id": "indian-history-modern-233",
    "q": {
     "en": "Who was the Mughal emperor during the Revolt of 1857?",
-    "as": "১৮৫৭ চনৰ বিদ্ৰোহৰ সময়ত মোগল সম্ৰাট কোন আছিল?"
+    "as": "1857 চনৰ বিদ্ৰোহৰ সময়ত মোগল সম্ৰাট কোন আছিল?"
    },
    "options": [
     {
@@ -59501,14 +59501,14 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Bahadur Shah Zafar was the Mughal emperor during the Revolt of 1857.",
-    "as": "বাহাদুৰ শাহ জাফৰ ১৮৫৭ চনৰ বিদ্ৰোহৰ সময়ত মোগল সম্ৰাট আছিল।"
+    "as": "বাহাদুৰ শাহ জাফৰ 1857 চনৰ বিদ্ৰোহৰ সময়ত মোগল সম্ৰাট আছিল।"
    }
   },
   {
    "id": "indian-history-modern-234",
    "q": {
     "en": "Who was proclaimed the leader of the Revolt of 1857 by the rebels?",
-    "as": "বিদ্ৰোহীসকলে ১৮৫৭ চনৰ বিদ্ৰোহৰ নেতা হিচাপে কাক ঘোষণা কৰিছিল?"
+    "as": "বিদ্ৰোহীসকলে 1857 চনৰ বিদ্ৰোহৰ নেতা হিচাপে কাক ঘোষণা কৰিছিল?"
    },
    "options": [
     {
@@ -59531,14 +59531,14 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Bahadur Shah Zafar was proclaimed the leader of the Revolt of 1857.",
-    "as": "বাহাদুৰ শাহ জাফৰক ১৮৫৭ চনৰ বিদ্ৰোহৰ নেতা হিচাপে ঘোষণা কৰা হৈছিল।"
+    "as": "বাহাদুৰ শাহ জাফৰক 1857 চনৰ বিদ্ৰোহৰ নেতা হিচাপে ঘোষণা কৰা হৈছিল।"
    }
   },
   {
    "id": "indian-history-modern-235",
    "q": {
     "en": "Who led the Revolt of 1857 in Kanpur?",
-    "as": "কানপুৰত ১৮৫৭ চনৰ বিদ্ৰোহৰ নেতৃত্ব কোনে দিছিল?"
+    "as": "কানপুৰত 1857 চনৰ বিদ্ৰোহৰ নেতৃত্ব কোনে দিছিল?"
    },
    "options": [
     {
@@ -59561,14 +59561,14 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Nana Saheb led the Revolt of 1857 in Kanpur.",
-    "as": "নানা চাহেবে কানপুৰত ১৮৫৭ চনৰ বিদ্ৰোহৰ নেতৃত্ব দিছিল।"
+    "as": "নানা চাহেবে কানপুৰত 1857 চনৰ বিদ্ৰোহৰ নেতৃত্ব দিছিল।"
    }
   },
   {
    "id": "indian-history-modern-236",
    "q": {
     "en": "Who led the Revolt of 1857 in Jhansi?",
-    "as": "ঝাঁসীত ১৮৫৭ চনৰ বিদ্ৰোহৰ নেতৃত্ব কোনে দিছিল?"
+    "as": "ঝাঁসীত 1857 চনৰ বিদ্ৰোহৰ নেতৃত্ব কোনে দিছিল?"
    },
    "options": [
     {
@@ -59591,14 +59591,14 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Rani Lakshmibai led the Revolt of 1857 in Jhansi.",
-    "as": "ৰাণী লক্ষ্মীবাইয়ে ঝাঁসীত ১৮৫৭ চনৰ বিদ্ৰোহৰ নেতৃত্ব দিছিল।"
+    "as": "ৰাণী লক্ষ্মীবাইয়ে ঝাঁসীত 1857 চনৰ বিদ্ৰোহৰ নেতৃত্ব দিছিল।"
    }
   },
   {
    "id": "indian-history-modern-237",
    "q": {
     "en": "Who was the able general of Nana Saheb during the Revolt of 1857?",
-    "as": "১৮৫৭ চনৰ বিদ্ৰোহত নানা চাহেবৰ দক্ষ সেনাপতি কোন আছিল?"
+    "as": "1857 চনৰ বিদ্ৰোহত নানা চাহেবৰ দক্ষ সেনাপতি কোন আছিল?"
    },
    "options": [
     {
@@ -59628,7 +59628,7 @@ module.exports = {
    "id": "indian-history-modern-238",
    "q": {
     "en": "Who led the Revolt of 1857 in Lucknow?",
-    "as": "লক্ষ্ণৌত ১৮৫৭ চনৰ বিদ্ৰোহৰ নেতৃত্ব কোনে দিছিল?"
+    "as": "লক্ষ্ণৌত 1857 চনৰ বিদ্ৰোহৰ নেতৃত্ব কোনে দিছিল?"
    },
    "options": [
     {
@@ -59651,14 +59651,14 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Begum Hazrat Mahal led the Revolt of 1857 in Lucknow.",
-    "as": "বেগম হজৰত মহলে লক্ষ্ণৌত ১৮৫৭ চনৰ বিদ্ৰোহৰ নেতৃত্ব দিছিল।"
+    "as": "বেগম হজৰত মহলে লক্ষ্ণৌত 1857 চনৰ বিদ্ৰোহৰ নেতৃত্ব দিছিল।"
    }
   },
   {
    "id": "indian-history-modern-239",
    "q": {
     "en": "Who led the Revolt of 1857 in Bihar?",
-    "as": "বিহাৰত ১৮৫৭ চনৰ বিদ্ৰোহৰ নেতৃত্ব কোনে দিছিল?"
+    "as": "বিহাৰত 1857 চনৰ বিদ্ৰোহৰ নেতৃত্ব কোনে দিছিল?"
    },
    "options": [
     {
@@ -59681,14 +59681,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Kunwar Singh led the Revolt of 1857 in Bihar.",
-    "as": "কুঞ্জৰ সিঙে বিহাৰত ১৮৫৭ চনৰ বিদ্ৰোহৰ নেতৃত্ব দিছিল।"
+    "as": "কুঞ্জৰ সিঙে বিহাৰত 1857 চনৰ বিদ্ৰোহৰ নেতৃত্ব দিছিল।"
    }
   },
   {
    "id": "indian-history-modern-240",
    "q": {
     "en": "Who led the Revolt of 1857 in Faizabad?",
-    "as": "ফৈজাবাদত ১৮৫৭ চনৰ বিদ্ৰোহৰ নেতৃত্ব কোনে দিছিল?"
+    "as": "ফৈজাবাদত 1857 চনৰ বিদ্ৰোহৰ নেতৃত্ব কোনে দিছিল?"
    },
    "options": [
     {
@@ -59711,14 +59711,14 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Maulvi Ahmadullah Shah led the Revolt of 1857 in Faizabad.",
-    "as": "মৌলভী আহমদুল্লাহ শাহে ফৈজাবাদত ১৮৫৭ চনৰ বিদ্ৰোহৰ নেতৃত্ব দিছিল।"
+    "as": "মৌলভী আহমদুল্লাহ শাহে ফৈজাবাদত 1857 চনৰ বিদ্ৰোহৰ নেতৃত্ব দিছিল।"
    }
   },
   {
    "id": "indian-history-modern-241",
    "q": {
     "en": "Who was the Governor-General during the Revolt of 1857?",
-    "as": "১৮৫৭ চনৰ বিদ্ৰোহৰ সময়ত গৱৰ্ণৰ-জেনেৰেল কোন আছিল?"
+    "as": "1857 চনৰ বিদ্ৰোহৰ সময়ত গৱৰ্ণৰ-জেনেৰেল কোন আছিল?"
    },
    "options": [
     {
@@ -59741,14 +59741,14 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Lord Canning was the Governor-General during the Revolt of 1857.",
-    "as": "লৰ্ড ক্যানিং ১৮৫৭ চনৰ বিদ্ৰোহৰ সময়ত গৱৰ্ণৰ-জেনেৰেল আছিল।"
+    "as": "লৰ্ড ক্যানিং 1857 চনৰ বিদ্ৰোহৰ সময়ত গৱৰ্ণৰ-জেনেৰেল আছিল।"
    }
   },
   {
    "id": "indian-history-modern-242",
    "q": {
     "en": "What was the immediate cause of the Revolt of 1857?",
-    "as": "১৮৫৭ চনৰ বিদ্ৰোহৰ প্ৰত্যক্ষ কাৰণ কি আছিল?"
+    "as": "1857 চনৰ বিদ্ৰোহৰ প্ৰত্যক্ষ কাৰণ কি আছিল?"
    },
    "options": [
     {
@@ -59771,14 +59771,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "The greased cartridges issue was the immediate cause of the Revolt of 1857.",
-    "as": "চৰ্বি লগোৱা কাৰ্তুজৰ বিষয় ১৮৫৭ চনৰ বিদ্ৰোহৰ প্ৰত্যক্ষ কাৰণ আছিল।"
+    "as": "চৰ্বি লগোৱা কাৰ্তুজৰ বিষয় 1857 চনৰ বিদ্ৰোহৰ প্ৰত্যক্ষ কাৰণ আছিল।"
    }
   },
   {
    "id": "indian-history-modern-243",
    "q": {
     "en": "Which of the following was a political cause of the Revolt of 1857?",
-    "as": "তলৰ কোনটো ১৮৫৭ চনৰ বিদ্ৰোহৰ এটা ৰাজনৈতিক কাৰণ আছিল?"
+    "as": "তলৰ কোনটো 1857 চনৰ বিদ্ৰোহৰ এটা ৰাজনৈতিক কাৰণ আছিল?"
    },
    "options": [
     {
@@ -59801,14 +59801,14 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The Doctrine of Lapse was a political cause of the Revolt of 1857.",
-    "as": "অপহৰণ নীতি ১৮৫৭ চনৰ বিদ্ৰোহৰ এটা ৰাজনৈতিক কাৰণ আছিল।"
+    "as": "অপহৰণ নীতি 1857 চনৰ বিদ্ৰোহৰ এটা ৰাজনৈতিক কাৰণ আছিল।"
    }
   },
   {
    "id": "indian-history-modern-244",
    "q": {
     "en": "Which of the following was an economic cause of the Revolt of 1857?",
-    "as": "তলৰ কোনটো ১৮৫৭ চনৰ বিদ্ৰোহৰ এটা অৰ্থনৈতিক কাৰণ আছিল?"
+    "as": "তলৰ কোনটো 1857 চনৰ বিদ্ৰোহৰ এটা অৰ্থনৈতিক কাৰণ আছিল?"
    },
    "options": [
     {
@@ -59831,14 +59831,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "The ruin of Indian handicrafts was an economic cause of the Revolt of 1857.",
-    "as": "ভাৰতীয় হস্তশিল্পৰ ধ্বংস ১৮৫৭ চনৰ বিদ্ৰোহৰ এটা অৰ্থনৈতিক কাৰণ আছিল।"
+    "as": "ভাৰতীয় হস্তশিল্পৰ ধ্বংস 1857 চনৰ বিদ্ৰোহৰ এটা অৰ্থনৈতিক কাৰণ আছিল।"
    }
   },
   {
    "id": "indian-history-modern-245",
    "q": {
     "en": "Which of the following was a social cause of the Revolt of 1857?",
-    "as": "তলৰ কোনটো ১৮৫৭ চনৰ বিদ্ৰোহৰ এটা সামাজিক কাৰণ আছিল?"
+    "as": "তলৰ কোনটো 1857 চনৰ বিদ্ৰোহৰ এটা সামাজিক কাৰণ আছিল?"
    },
    "options": [
     {
@@ -59861,14 +59861,14 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The fear of social reforms and conversion was a social cause of the Revolt of 1857.",
-    "as": "সামাজিক সংস্কাৰ আৰু ধৰ্মান্তৰৰ ভয় ১৮৫৭ চনৰ বিদ্ৰোহৰ এটা সামাজিক কাৰণ আছিল।"
+    "as": "সামাজিক সংস্কাৰ আৰু ধৰ্মান্তৰৰ ভয় 1857 চনৰ বিদ্ৰোহৰ এটা সামাজিক কাৰণ আছিল।"
    }
   },
   {
    "id": "indian-history-modern-246",
    "q": {
     "en": "Which of the following was a military cause of the Revolt of 1857?",
-    "as": "তলৰ কোনটো ১৮৫৭ চনৰ বিদ্ৰোহৰ এটা সামৰিক কাৰণ আছিল?"
+    "as": "তলৰ কোনটো 1857 চনৰ বিদ্ৰোহৰ এটা সামৰিক কাৰণ আছিল?"
    },
    "options": [
     {
@@ -59891,14 +59891,14 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Discrimination against Indian soldiers was a military cause of the Revolt of 1857.",
-    "as": "ভাৰতীয় সৈনিকৰ প্ৰতি বৈষম্য ১৮৫৭ চনৰ বিদ্ৰোহৰ এটা সামৰিক কাৰণ আছিল।"
+    "as": "ভাৰতীয় সৈনিকৰ প্ৰতি বৈষম্য 1857 চনৰ বিদ্ৰোহৰ এটা সামৰিক কাৰণ আছিল।"
    }
   },
   {
    "id": "indian-history-modern-247",
    "q": {
     "en": "Who called the Revolt of 1857 the 'First War of Indian Independence'?",
-    "as": "১৮৫৭ চনৰ বিদ্ৰোহক 'ভাৰতীয় স্বাধীনতাৰ প্ৰথম যুদ্ধ' কেৱে কৈছিল?"
+    "as": "1857 চনৰ বিদ্ৰোহক 'ভাৰতীয় স্বাধীনতাৰ প্ৰথম যুদ্ধ' কেৱে কৈছিল?"
    },
    "options": [
     {
@@ -59921,14 +59921,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "V. D. Savarkar called the Revolt of 1857 the First War of Indian Independence.",
-    "as": "ভি. ডি. সাভাৰকৰে ১৮৫৭ চনৰ বিদ্ৰোহক ভাৰতীয় স্বাধীনতাৰ প্ৰথম যুদ্ধ বুলি কৈছিল।"
+    "as": "ভি. ডি. সাভাৰকৰে 1857 চনৰ বিদ্ৰোহক ভাৰতীয় স্বাধীনতাৰ প্ৰথম যুদ্ধ বুলি কৈছিল।"
    }
   },
   {
    "id": "indian-history-modern-248",
    "q": {
     "en": "What happened to the East India Company's rule after the Revolt of 1857?",
-    "as": "১৮৫৭ চনৰ বিদ্ৰোহৰ পিছত ইষ্ট ইণ্ডিয়া কোম্পানীৰ শাসনৰ কি হৈছিল?"
+    "as": "1857 চনৰ বিদ্ৰোহৰ পিছত ইষ্ট ইণ্ডিয়া কোম্পানীৰ শাসনৰ কি হৈছিল?"
    },
    "options": [
     {
@@ -59945,20 +59945,20 @@ module.exports = {
     },
     {
      "en": "The end of the Mughal dynasty in 1526",
-     "as": "১৫২৬ চনত মোগল বংশৰ অন্ত"
+     "as": "1526 চনত মোগল বংশৰ অন্ত"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The end of the East India Company's rule was a result of the Revolt of 1857.",
-    "as": "ইষ্ট ইণ্ডিয়া কোম্পানীৰ শাসনৰ অন্ত ১৮৫৭ চনৰ বিদ্ৰোহৰ এটা ফলাফল আছিল।"
+    "as": "ইষ্ট ইণ্ডিয়া কোম্পানীৰ শাসনৰ অন্ত 1857 চনৰ বিদ্ৰোহৰ এটা ফলাফল আছিল।"
    }
   },
   {
    "id": "indian-history-modern-249",
    "q": {
     "en": "What happened to the Mughal Empire after the Revolt of 1857?",
-    "as": "১৮৫৭ চনৰ বিদ্ৰোহৰ পিছত মোগল সাম্ৰাজ্যৰ কি হৈছিল?"
+    "as": "1857 চনৰ বিদ্ৰোহৰ পিছত মোগল সাম্ৰাজ্যৰ কি হৈছিল?"
    },
    "options": [
     {
@@ -59981,14 +59981,14 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The end of the Mughal Empire was a result of the Revolt of 1857.",
-    "as": "মোগল সাম্ৰাজ্যৰ অন্ত ১৮৫৭ চনৰ বিদ্ৰোহৰ এটা ফলাফল আছিল।"
+    "as": "মোগল সাম্ৰাজ্যৰ অন্ত 1857 চনৰ বিদ্ৰোহৰ এটা ফলাফল আছিল।"
    }
   },
   {
    "id": "indian-history-modern-250",
    "q": {
     "en": "What change was made in the British army after the Revolt of 1857?",
-    "as": "১৮৫৭ চনৰ বিদ্ৰোহৰ পিছত ব্ৰিটিছ সেনাত কি পৰিৱৰ্তন কৰা হৈছিল?"
+    "as": "1857 চনৰ বিদ্ৰোহৰ পিছত ব্ৰিটিছ সেনাত কি পৰিৱৰ্তন কৰা হৈছিল?"
    },
    "options": [
     {
@@ -60011,14 +60011,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "The reorganisation of the army was a result of the Revolt of 1857.",
-    "as": "সেনাৰ পুনৰ্গঠন ১৮৫৭ চনৰ বিদ্ৰোহৰ এটা ফলাফল আছিল।"
+    "as": "সেনাৰ পুনৰ্গঠন 1857 চনৰ বিদ্ৰোহৰ এটা ফলাফল আছিল।"
    }
   },
   {
    "id": "indian-history-modern-251",
    "q": {
     "en": "What administrative policy did the British adopt after the Revolt of 1857?",
-    "as": "১৮৫৭ চনৰ বিদ্ৰোহৰ পিছত ব্ৰিটিছে কি প্ৰশাসনিক নীতি গ্ৰহণ কৰিছিল?"
+    "as": "1857 চনৰ বিদ্ৰোহৰ পিছত ব্ৰিটিছে কি প্ৰশাসনিক নীতি গ্ৰহণ কৰিছিল?"
    },
    "options": [
     {
@@ -60041,14 +60041,14 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The policy of divide and rule was a result of the Revolt of 1857.",
-    "as": "ভাগ কৰি শাসন কৰাৰ নীতি ১৮৫৭ চনৰ বিদ্ৰোহৰ এটা ফলাফল আছিল।"
+    "as": "ভাগ কৰি শাসন কৰাৰ নীতি 1857 চনৰ বিদ্ৰোহৰ এটা ফলাফল আছিল।"
    }
   },
   {
    "id": "indian-history-modern-252",
    "q": {
     "en": "What religious policy did the British adopt after the Revolt of 1857?",
-    "as": "১৮৫৭ চনৰ বিদ্ৰোহৰ পিছত ব্ৰিটিছে কি ধৰ্মীয় নীতি গ্ৰহণ কৰিছিল?"
+    "as": "1857 চনৰ বিদ্ৰোহৰ পিছত ব্ৰিটিছে কি ধৰ্মীয় নীতি গ্ৰহণ কৰিছিল?"
    },
    "options": [
     {
@@ -60071,7 +60071,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "The promise of religious non-interference was a result of the Revolt of 1857.",
-    "as": "ধৰ্মীয় অহস্তক্ষেপৰ প্ৰতিশ্ৰুতি ১৮৫৭ চনৰ বিদ্ৰোহৰ এটা ফলাফল আছিল।"
+    "as": "ধৰ্মীয় অহস্তক্ষেপৰ প্ৰতিশ্ৰুতি 1857 চনৰ বিদ্ৰোহৰ এটা ফলাফল আছিল।"
    }
   },
   {
@@ -60168,7 +60168,7 @@ module.exports = {
    "id": "indian-history-modern-256",
    "q": {
     "en": "Which Viceroy held the Delhi Durbar of 1877?",
-    "as": "১৮৭৭ চনৰ দিল্লী দৰবাৰ কোন ভাইচৰয়ে অনুষ্ঠিত কৰিছিল?"
+    "as": "1877 চনৰ দিল্লী দৰবাৰ কোন ভাইচৰয়ে অনুষ্ঠিত কৰিছিল?"
    },
    "options": [
     {
@@ -60191,7 +60191,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Lord Lytton held the Delhi Durbar of 1877.",
-    "as": "লৰ্ড লিটনে ১৮৭৭ চনৰ দিল্লী দৰবাৰ অনুষ্ঠিত কৰিছিল।"
+    "as": "লৰ্ড লিটনে 1877 চনৰ দিল্লী দৰবাৰ অনুষ্ঠিত কৰিছিল।"
    }
   },
   {
@@ -60251,7 +60251,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Lord Curzon partitioned Bengal in 1905.",
-    "as": "লৰ্ড কাৰ্জনে ১৯০৫ চনত বংগ বিভাজন কৰিছিল।"
+    "as": "লৰ্ড কাৰ্জনে 1905 চনত বংগ বিভাজন কৰিছিল।"
    }
   },
   {
@@ -60311,7 +60311,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Lord Hardinge shifted the capital from Calcutta to Delhi in 1911.",
-    "as": "লৰ্ড হাৰ্ডিঙে ১৯১১ চনত ৰাজধানী কলিকতাৰ পৰা দিল্লীলৈ স্থানান্তৰ কৰিছিল।"
+    "as": "লৰ্ড হাৰ্ডিঙে 1911 চনত ৰাজধানী কলিকতাৰ পৰা দিল্লীলৈ স্থানান্তৰ কৰিছিল।"
    }
   },
   {
@@ -60413,25 +60413,25 @@ module.exports = {
    "options": [
     {
      "en": "1928 CE",
-     "as": "১৯২৮ খ্ৰীষ্টাব্দ"
+     "as": "1928 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1919 CE",
-     "as": "১৯১৯ খ্ৰীষ্টাব্দ"
+     "as": "1919 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1930 CE",
-     "as": "১৯৩০ খ্ৰীষ্টাব্দ"
+     "as": "1930 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1935 CE",
-     "as": "১৯৩৫ খ্ৰীষ্টাব্দ"
+     "as": "1935 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The Simon Commission came to India in 1928 CE.",
-    "as": "চাইমন কমিছন ১৯২৮ খ্ৰীষ্টাব্দত ভাৰতলৈ আহিছিল।"
+    "as": "চাইমন কমিছন 1928 খ্ৰীষ্টাব্দত ভাৰতলৈ আহিছিল।"
    }
   },
   {
@@ -60498,7 +60498,7 @@ module.exports = {
    "id": "indian-history-modern-267",
    "q": {
     "en": "Who announced the Communal Award in August 1932?",
-    "as": "১৯৩২ চনৰ আগষ্টত সাম্প্ৰদায়িক বঁটা কোনে ঘোষণা কৰিছিল?"
+    "as": "1932 চনৰ আগষ্টত সাম্প্ৰদায়িক বঁটা কোনে ঘোষণা কৰিছিল?"
    },
    "options": [
     {
@@ -60521,7 +60521,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The Communal Award was announced in 1932 by Ramsay MacDonald.",
-    "as": "সাম্প্ৰদায়িক পুৰস্কাৰ ১৯৩২ চনত ৰেমচে মেকডনাল্ডে ঘোষণা কৰিছিল।"
+    "as": "সাম্প্ৰদায়িক পুৰস্কাৰ 1932 চনত ৰেমচে মেকডনাল্ডে ঘোষণা কৰিছিল।"
    }
   },
   {
@@ -60618,7 +60618,7 @@ module.exports = {
    "id": "indian-history-modern-271",
    "q": {
     "en": "Which conference was held in 1945 to discuss the Wavell Plan?",
-    "as": "ৱেভেল পৰিকল্পনা আলোচনাৰ বাবে ১৯৪৫ চনত কোন সন্মিলন অনুষ্ঠিত হৈছিল?"
+    "as": "ৱেভেল পৰিকল্পনা আলোচনাৰ বাবে 1945 চনত কোন সন্মিলন অনুষ্ঠিত হৈছিল?"
    },
    "options": [
     {
@@ -60641,14 +60641,14 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "The Simla Conference was held in 1945 to discuss the Wavell Plan.",
-    "as": "ৱেভেল পৰিকল্পনা আলোচনাৰ বাবে ১৯৪৫ চনত চিমলা সন্মিলন অনুষ্ঠিত হৈছিল।"
+    "as": "ৱেভেল পৰিকল্পনা আলোচনাৰ বাবে 1945 চনত চিমলা সন্মিলন অনুষ্ঠিত হৈছিল।"
    }
   },
   {
    "id": "indian-history-modern-272",
    "q": {
     "en": "Which mission came to India in 1946 to discuss transfer of power?",
-    "as": "ক্ষমতা হস্তান্তৰ আলোচনাৰ বাবে ১৯৪৬ চনত কোন মিছন ভাৰতলৈ আহিছিল?"
+    "as": "ক্ষমতা হস্তান্তৰ আলোচনাৰ বাবে 1946 চনত কোন মিছন ভাৰতলৈ আহিছিল?"
    },
    "options": [
     {
@@ -60671,14 +60671,14 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The Cabinet Mission came to India in 1946 to discuss the transfer of power.",
-    "as": "ক্ষমতা হস্তান্তৰ আলোচনাৰ বাবে ১৯৪৬ চনত কেবিনেট মিছন ভাৰতলৈ আহিছিল।"
+    "as": "ক্ষমতা হস্তান্তৰ আলোচনাৰ বাবে 1946 চনত কেবিনেট মিছন ভাৰতলৈ আহিছিল।"
    }
   },
   {
    "id": "indian-history-modern-273",
    "q": {
     "en": "Which mission came to India in 1942 during the Second World War?",
-    "as": "দ্বিতীয় বিশ্বযুদ্ধৰ সময়ত ১৯৪২ চনত কোন মিছন ভাৰতলৈ আহিছিল?"
+    "as": "দ্বিতীয় বিশ্বযুদ্ধৰ সময়ত 1942 চনত কোন মিছন ভাৰতলৈ আহিছিল?"
    },
    "options": [
     {
@@ -60701,7 +60701,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The Cripps Mission came to India in 1942 during the Second World War.",
-    "as": "দ্বিতীয় বিশ্বযুদ্ধৰ সময়ত ১৯৪২ চনত ক্ৰিপছ মিছন ভাৰতলৈ আহিছিল।"
+    "as": "দ্বিতীয় বিশ্বযুদ্ধৰ সময়ত 1942 চনত ক্ৰিপছ মিছন ভাৰতলৈ আহিছিল।"
    }
   },
   {
@@ -60773,25 +60773,25 @@ module.exports = {
    "options": [
     {
      "en": "1945 CE",
-     "as": "১৯৪৫ খ্ৰীষ্টাব্দ"
+     "as": "1945 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1942 CE",
-     "as": "১৯৪২ খ্ৰীষ্টাব্দ"
+     "as": "1942 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1946 CE",
-     "as": "১৯৪৬ খ্ৰীষ্টাব্দ"
+     "as": "1946 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1947 CE",
-     "as": "১৯৪৭ খ্ৰীষ্টাব্দ"
+     "as": "1947 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The Indian National Army trial was held in 1945 CE at the Red Fort.",
-    "as": "ভাৰতীয় জাতীয় সেনাৰ বিচাৰ ১৯৪৫ খ্ৰীষ্টাব্দত লাল কিলাত অনুষ্ঠিত হৈছিল।"
+    "as": "ভাৰতীয় জাতীয় সেনাৰ বিচাৰ 1945 খ্ৰীষ্টাব্দত লাল কিলাত অনুষ্ঠিত হৈছিল।"
    }
   },
   {
@@ -60828,7 +60828,7 @@ module.exports = {
    "id": "indian-history-modern-278",
    "q": {
     "en": "Which naval mutiny took place in 1946?",
-    "as": "১৯৪৬ চনত কোন নৌ বিদ্ৰোহ সংঘটিত হৈছিল?"
+    "as": "1946 চনত কোন নৌ বিদ্ৰোহ সংঘটিত হৈছিল?"
    },
    "options": [
     {
@@ -60851,7 +60851,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "The Royal Indian Navy mutiny took place in 1946.",
-    "as": "ৰয়েল ইণ্ডিয়ান নেভি বিদ্ৰোহ ১৯৪৬ চনত সংঘটিত হৈছিল।"
+    "as": "ৰয়েল ইণ্ডিয়ান নেভি বিদ্ৰোহ 1946 চনত সংঘটিত হৈছিল।"
    }
   },
   {
@@ -60893,25 +60893,25 @@ module.exports = {
    "options": [
     {
      "en": "The Government of India Act 1858",
-     "as": "১৮৫৮ চনৰ ভাৰত শাসন আইন"
+     "as": "1858 চনৰ ভাৰত শাসন আইন"
     },
     {
      "en": "The Indian Councils Act 1861",
-     "as": "১৮৬১ চনৰ ভাৰতীয় পৰিষদ আইন"
+     "as": "1861 চনৰ ভাৰতীয় পৰিষদ আইন"
     },
     {
      "en": "The Indian Councils Act 1892",
-     "as": "১৮৯২ চনৰ ভাৰতীয় পৰিষদ আইন"
+     "as": "1892 চনৰ ভাৰতীয় পৰিষদ আইন"
     },
     {
      "en": "The Indian Councils Act 1909",
-     "as": "১৯০৯ চনৰ ভাৰতীয় পৰিষদ আইন"
+     "as": "1909 চনৰ ভাৰতীয় পৰিষদ আইন"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The Government of India Act 1858 created the office of the Secretary of State for India.",
-    "as": "১৮৫৮ চনৰ ভাৰত শাসন আইনে ভাৰতৰ ৰাজ্য সচিবৰ পদ সৃষ্টি কৰিছিল।"
+    "as": "1858 চনৰ ভাৰত শাসন আইনে ভাৰতৰ ৰাজ্য সচিবৰ পদ সৃষ্টি কৰিছিল।"
    }
   },
   {
@@ -60923,25 +60923,25 @@ module.exports = {
    "options": [
     {
      "en": "The Indian Councils Act 1892",
-     "as": "১৮৯২ চনৰ ভাৰতীয় পৰিষদ আইন"
+     "as": "1892 চনৰ ভাৰতীয় পৰিষদ আইন"
     },
     {
      "en": "The Indian Councils Act 1861",
-     "as": "১৮৬১ চনৰ ভাৰতীয় পৰিষদ আইন"
+     "as": "1861 চনৰ ভাৰতীয় পৰিষদ আইন"
     },
     {
      "en": "The Indian Councils Act 1909",
-     "as": "১৯০৯ চনৰ ভাৰতীয় পৰিষদ আইন"
+     "as": "1909 চনৰ ভাৰতীয় পৰিষদ আইন"
     },
     {
      "en": "The Government of India Act 1858",
-     "as": "১৮৫৮ চনৰ ভাৰত শাসন আইন"
+     "as": "1858 চনৰ ভাৰত শাসন আইন"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The Indian Councils Act 1861 introduced the portfolio system.",
-    "as": "১৮৬১ চনৰ ভাৰতীয় পৰিষদ আইনে দপ্তৰ ব্যৱস্থা প্ৰৱৰ্তন কৰিছিল।"
+    "as": "1861 চনৰ ভাৰতীয় পৰিষদ আইনে দপ্তৰ ব্যৱস্থা প্ৰৱৰ্তন কৰিছিল।"
    }
   },
   {
@@ -60953,25 +60953,25 @@ module.exports = {
    "options": [
     {
      "en": "The Indian Councils Act 1861",
-     "as": "১৮৬১ চনৰ ভাৰতীয় পৰিষদ আইন"
+     "as": "1861 চনৰ ভাৰতীয় পৰিষদ আইন"
     },
     {
      "en": "The Indian Councils Act 1909",
-     "as": "১৯০৯ চনৰ ভাৰতীয় পৰিষদ আইন"
+     "as": "1909 চনৰ ভাৰতীয় পৰিষদ আইন"
     },
     {
      "en": "The Indian Councils Act 1892",
-     "as": "১৮৯২ চনৰ ভাৰতীয় পৰিষদ আইন"
+     "as": "1892 চনৰ ভাৰতীয় পৰিষদ আইন"
     },
     {
      "en": "The Government of India Act 1858",
-     "as": "১৮৫৮ চনৰ ভাৰত শাসন আইন"
+     "as": "1858 চনৰ ভাৰত শাসন আইন"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The Indian Councils Act 1892 introduced the principle of election in India.",
-    "as": "১৮৯২ চনৰ ভাৰতীয় পৰিষদ আইনে ভাৰতত নিৰ্বাচনৰ নীতি প্ৰৱৰ্তন কৰিছিল।"
+    "as": "1892 চনৰ ভাৰতীয় পৰিষদ আইনে ভাৰতত নিৰ্বাচনৰ নীতি প্ৰৱৰ্তন কৰিছিল।"
    }
   },
   {
@@ -60983,25 +60983,25 @@ module.exports = {
    "options": [
     {
      "en": "The Indian Councils Act 1909",
-     "as": "১৯০৯ চনৰ ভাৰতীয় পৰিষদ আইন"
+     "as": "1909 চনৰ ভাৰতীয় পৰিষদ আইন"
     },
     {
      "en": "The Indian Councils Act 1892",
-     "as": "১৮৯২ চনৰ ভাৰতীয় পৰিষদ আইন"
+     "as": "1892 চনৰ ভাৰতীয় পৰিষদ আইন"
     },
     {
      "en": "The Indian Councils Act 1861",
-     "as": "১৮৬১ চনৰ ভাৰতীয় পৰিষদ আইন"
+     "as": "1861 চনৰ ভাৰতীয় পৰিষদ আইন"
     },
     {
      "en": "The Government of India Act 1919",
-     "as": "১৯১৯ চনৰ ভাৰত শাসন আইন"
+     "as": "1919 চনৰ ভাৰত শাসন আইন"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The Indian Councils Act 1909 is also known as the Morley-Minto Reforms.",
-    "as": "১৯০৯ চনৰ ভাৰতীয় পৰিষদ আইন মৰ্লে-মিণ্টো সংস্কাৰ হিচাপে জনা যায়।"
+    "as": "1909 চনৰ ভাৰতীয় পৰিষদ আইন মৰ্লে-মিণ্টো সংস্কাৰ হিচাপে জনা যায়।"
    }
   },
   {
@@ -61013,25 +61013,25 @@ module.exports = {
    "options": [
     {
      "en": "The Indian Councils Act 1909",
-     "as": "১৯০৯ চনৰ ভাৰতীয় পৰিষদ আইন"
+     "as": "1909 চনৰ ভাৰতীয় পৰিষদ আইন"
     },
     {
      "en": "The Government of India Act 1935",
-     "as": "১৯৩৫ চনৰ ভাৰত শাসন আইন"
+     "as": "1935 চনৰ ভাৰত শাসন আইন"
     },
     {
      "en": "The Indian Independence Act 1947",
-     "as": "১৯৪৭ চনৰ ভাৰত স্বাধীনতা আইন"
+     "as": "1947 চনৰ ভাৰত স্বাধীনতা আইন"
     },
     {
      "en": "The Government of India Act 1919",
-     "as": "১৯১৯ চনৰ ভাৰত শাসন আইন"
+     "as": "1919 চনৰ ভাৰত শাসন আইন"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Government of India Act 1919 is also known as the Montagu-Chelmsford Reforms.",
-    "as": "১৯১৯ চনৰ ভাৰত শাসন আইন মন্টেগু-চেমছফৰ্ড সংস্কাৰ হিচাপে জনা যায়।"
+    "as": "1919 চনৰ ভাৰত শাসন আইন মন্টেগু-চেমছফৰ্ড সংস্কাৰ হিচাপে জনা যায়।"
    }
   },
   {
@@ -61043,25 +61043,25 @@ module.exports = {
    "options": [
     {
      "en": "The Government of India Act 1919",
-     "as": "১৯১৯ চনৰ ভাৰত শাসন আইন"
+     "as": "1919 চনৰ ভাৰত শাসন আইন"
     },
     {
      "en": "The Indian Councils Act 1909",
-     "as": "১৯০৯ চনৰ ভাৰতীয় পৰিষদ আইন"
+     "as": "1909 চনৰ ভাৰতীয় পৰিষদ আইন"
     },
     {
      "en": "The Indian Councils Act 1892",
-     "as": "১৮৯২ চনৰ ভাৰতীয় পৰিষদ আইন"
+     "as": "1892 চনৰ ভাৰতীয় পৰিষদ আইন"
     },
     {
      "en": "The Government of India Act 1858",
-     "as": "১৮৫৮ চনৰ ভাৰত শাসন আইন"
+     "as": "1858 চনৰ ভাৰত শাসন আইন"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The Government of India Act 1919 introduced the bicameral legislature at the centre.",
-    "as": "১৯১৯ চনৰ ভাৰত শাসন আইনে কেন্দ্ৰত দ্বিকক্ষীয় বিধানমণ্ডল প্ৰৱৰ্তন কৰিছিল।"
+    "as": "1919 চনৰ ভাৰত শাসন আইনে কেন্দ্ৰত দ্বিকক্ষীয় বিধানমণ্ডল প্ৰৱৰ্তন কৰিছিল।"
    }
   },
   {
@@ -61073,25 +61073,25 @@ module.exports = {
    "options": [
     {
      "en": "The Government of India Act 1919",
-     "as": "১৯১৯ চনৰ ভাৰত শাসন আইন"
+     "as": "1919 চনৰ ভাৰত শাসন আইন"
     },
     {
      "en": "The Indian Councils Act 1909",
-     "as": "১৯০৯ চনৰ ভাৰতীয় পৰিষদ আইন"
+     "as": "1909 চনৰ ভাৰতীয় পৰিষদ আইন"
     },
     {
      "en": "The Indian Independence Act 1947",
-     "as": "১৯৪৭ চনৰ ভাৰত স্বাধীনতা আইন"
+     "as": "1947 চনৰ ভাৰত স্বাধীনতা আইন"
     },
     {
      "en": "The Government of India Act 1935",
-     "as": "১৯৩৫ চনৰ ভাৰত শাসন আইন"
+     "as": "1935 চনৰ ভাৰত শাসন আইন"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Government of India Act 1935 provided for a Federal Court in India.",
-    "as": "১৯৩৫ চনৰ ভাৰত শাসন আইনে ভাৰতত সংঘীয় ন্যায়ালয়ৰ ব্যৱস্থা কৰিছিল।"
+    "as": "1935 চনৰ ভাৰত শাসন আইনে ভাৰতত সংঘীয় ন্যায়ালয়ৰ ব্যৱস্থা কৰিছিল।"
    }
   },
   {
@@ -61103,25 +61103,25 @@ module.exports = {
    "options": [
     {
      "en": "The Government of India Act 1919",
-     "as": "১৯১৯ চনৰ ভাৰত শাসন আইন"
+     "as": "1919 চনৰ ভাৰত শাসন আইন"
     },
     {
      "en": "The Indian Councils Act 1909",
-     "as": "১৯০৯ চনৰ ভাৰতীয় পৰিষদ আইন"
+     "as": "1909 চনৰ ভাৰতীয় পৰিষদ আইন"
     },
     {
      "en": "The Government of India Act 1935",
-     "as": "১৯৩৫ চনৰ ভাৰত শাসন আইন"
+     "as": "1935 চনৰ ভাৰত শাসন আইন"
     },
     {
      "en": "The Indian Independence Act 1947",
-     "as": "১৯৪৭ চনৰ ভাৰত স্বাধীনতা আইন"
+     "as": "1947 চনৰ ভাৰত স্বাধীনতা আইন"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The Government of India Act 1935 was the basis of the Indian Constitution.",
-    "as": "১৯৩৫ চনৰ ভাৰত শাসন আইন ভাৰতৰ সংবিধানৰ আধাৰ আছিল।"
+    "as": "1935 চনৰ ভাৰত শাসন আইন ভাৰতৰ সংবিধানৰ আধাৰ আছিল।"
    }
   },
   {
@@ -61133,25 +61133,25 @@ module.exports = {
    "options": [
     {
      "en": "The Government of India Act 1935",
-     "as": "১৯৩৫ চনৰ ভাৰত শাসন আইন"
+     "as": "1935 চনৰ ভাৰত শাসন আইন"
     },
     {
      "en": "The Government of India Act 1919",
-     "as": "১৯১৯ চনৰ ভাৰত শাসন আইন"
+     "as": "1919 চনৰ ভাৰত শাসন আইন"
     },
     {
      "en": "The Indian Independence Act 1947",
-     "as": "১৯৪৭ চনৰ ভাৰত স্বাধীনতা আইন"
+     "as": "1947 চনৰ ভাৰত স্বাধীনতা আইন"
     },
     {
      "en": "The Indian Councils Act 1909",
-     "as": "১৯০৯ চনৰ ভাৰতীয় পৰিষদ আইন"
+     "as": "1909 চনৰ ভাৰতীয় পৰিষদ আইন"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The Indian Independence Act 1947 provided for the partition of India.",
-    "as": "১৯৪৭ চনৰ ভাৰত স্বাধীনতা আইনে ভাৰত বিভাজনৰ ব্যৱস্থা কৰিছিল।"
+    "as": "1947 চনৰ ভাৰত স্বাধীনতা আইনে ভাৰত বিভাজনৰ ব্যৱস্থা কৰিছিল।"
    }
   },
   {
@@ -61163,25 +61163,25 @@ module.exports = {
    "options": [
     {
      "en": "1946 CE",
-     "as": "১৯৪৬ খ্ৰীষ্টাব্দ"
+     "as": "1946 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1935 CE",
-     "as": "১৯৩৫ খ্ৰীষ্টাব্দ"
+     "as": "1935 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1919 CE",
-     "as": "১৯১৯ খ্ৰীষ্টাব্দ"
+     "as": "1919 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1947 CE",
-     "as": "১৯৪৭ খ্ৰীষ্টাব্দ"
+     "as": "1947 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Indian Independence Act was passed in 1947 CE.",
-    "as": "ভাৰত স্বাধীনতা আইন ১৯৪৭ খ্ৰীষ্টাব্দত গৃহীত হৈছিল।"
+    "as": "ভাৰত স্বাধীনতা আইন 1947 খ্ৰীষ্টাব্দত গৃহীত হৈছিল।"
    }
   },
   {
@@ -61218,7 +61218,7 @@ module.exports = {
    "id": "indian-history-modern-291",
    "q": {
     "en": "Which of the following was a feature of the Indian Councils Act 1861?",
-    "as": "তলৰ কোনটো ১৮৬১ চনৰ ভাৰতীয় পৰিষদ আইনৰ এটা বৈশিষ্ট্য আছিল?"
+    "as": "তলৰ কোনটো 1861 চনৰ ভাৰতীয় পৰিষদ আইনৰ এটা বৈশিষ্ট্য আছিল?"
    },
    "options": [
     {
@@ -61241,14 +61241,14 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "The Indian Councils Act 1861 began the process of legislative devolution.",
-    "as": "১৮৬১ চনৰ ভাৰতীয় পৰিষদ আইনে বিধায়ন ক্ষমতাৰ হস্তান্তৰৰ প্ৰক্ৰিয়া আৰম্ভ কৰিছিল।"
+    "as": "1861 চনৰ ভাৰতীয় পৰিষদ আইনে বিধায়ন ক্ষমতাৰ হস্তান্তৰৰ প্ৰক্ৰিয়া আৰম্ভ কৰিছিল।"
    }
   },
   {
    "id": "indian-history-modern-292",
    "q": {
     "en": "What kind of legislature was created at the centre by the Government of India Act 1919?",
-    "as": "১৯১৯ চনৰ ভাৰত শাসন আইনে কেন্দ্ৰত কি ধৰণৰ বিধানমণ্ডল সৃষ্টি কৰিছিল?"
+    "as": "1919 চনৰ ভাৰত শাসন আইনে কেন্দ্ৰত কি ধৰণৰ বিধানমণ্ডল সৃষ্টি কৰিছিল?"
    },
    "options": [
     {
@@ -61271,14 +61271,14 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Dyarchy in the provinces was a feature of the Government of India Act 1919.",
-    "as": "প্ৰদেশসমূহত দ্বৈত শাসন ১৯১৯ চনৰ ভাৰত শাসন আইনৰ এটা বৈশিষ্ট্য আছিল।"
+    "as": "প্ৰদেশসমূহত দ্বৈত শাসন 1919 চনৰ ভাৰত শাসন আইনৰ এটা বৈশিষ্ট্য আছিল।"
    }
   },
   {
    "id": "indian-history-modern-293",
    "q": {
     "en": "What happened to dyarchy in the provinces under the Government of India Act 1935?",
-    "as": "১৯৩৫ চনৰ ভাৰত শাসন আইনৰ অধীনত প্ৰদেশসমূহত দ্বৈত শাসনৰ কি হৈছিল?"
+    "as": "1935 চনৰ ভাৰত শাসন আইনৰ অধীনত প্ৰদেশসমূহত দ্বৈত শাসনৰ কি হৈছিল?"
    },
    "options": [
     {
@@ -61301,14 +61301,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Provincial autonomy was a feature of the Government of India Act 1935.",
-    "as": "প্ৰাদেশিক স্বায়ত্তশাসন ১৯৩৫ চনৰ ভাৰত শাসন আইনৰ এটা বৈশিষ্ট্য আছিল।"
+    "as": "প্ৰাদেশিক স্বায়ত্তশাসন 1935 চনৰ ভাৰত শাসন আইনৰ এটা বৈশিষ্ট্য আছিল।"
    }
   },
   {
    "id": "indian-history-modern-294",
    "q": {
     "en": "What new system was introduced at the centre by the Government of India Act 1935?",
-    "as": "১৯৩৫ চনৰ ভাৰত শাসন আইনে কেন্দ্ৰত কি নতুন ব্যৱস্থা প্ৰৱৰ্তন কৰিছিল?"
+    "as": "1935 চনৰ ভাৰত শাসন আইনে কেন্দ্ৰত কি নতুন ব্যৱস্থা প্ৰৱৰ্তন কৰিছিল?"
    },
    "options": [
     {
@@ -61331,14 +61331,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "The abolition of dyarchy in the provinces was a feature of the Government of India Act 1935.",
-    "as": "প্ৰদেশসমূহত দ্বৈত শাসনৰ বিলুপ্তি ১৯৩৫ চনৰ ভাৰত শাসন আইনৰ এটা বৈশিষ্ট্য আছিল।"
+    "as": "প্ৰদেশসমূহত দ্বৈত শাসনৰ বিলুপ্তি 1935 চনৰ ভাৰত শাসন আইনৰ এটা বৈশিষ্ট্য আছিল।"
    }
   },
   {
    "id": "indian-history-modern-295",
    "q": {
     "en": "What happened to separate electorates under the Government of India Act 1935?",
-    "as": "১৯৩৫ চনৰ ভাৰত শাসন আইনৰ অধীনত পৃথক নিৰ্বাচক মণ্ডলৰ কি হৈছিল?"
+    "as": "1935 চনৰ ভাৰত শাসন আইনৰ অধীনত পৃথক নিৰ্বাচক মণ্ডলৰ কি হৈছিল?"
    },
    "options": [
     {
@@ -61361,14 +61361,14 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "The introduction of dyarchy at the centre was a feature of the Government of India Act 1935.",
-    "as": "কেন্দ্ৰত দ্বৈত শাসনৰ প্ৰৱৰ্তন ১৯৩৫ চনৰ ভাৰত শাসন আইনৰ এটা বৈশিষ্ট্য আছিল।"
+    "as": "কেন্দ্ৰত দ্বৈত শাসনৰ প্ৰৱৰ্তন 1935 চনৰ ভাৰত শাসন আইনৰ এটা বৈশিষ্ট্য আছিল।"
    }
   },
   {
    "id": "indian-history-modern-296",
    "q": {
     "en": "Which of the following was a feature of the Government of India Act 1935?",
-    "as": "তলৰ কোনটো ১৯৩৫ চনৰ ভাৰত শাসন আইনৰ এটা বৈশিষ্ট্য আছিল?"
+    "as": "তলৰ কোনটো 1935 চনৰ ভাৰত শাসন আইনৰ এটা বৈশিষ্ট্য আছিল?"
    },
    "options": [
     {
@@ -61391,14 +61391,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "The extension of separate electorates was a feature of the Government of India Act 1935.",
-    "as": "পৃথক নিৰ্বাচক মণ্ডলৰ সম্প্ৰসাৰণ ১৯৩৫ চনৰ ভাৰত শাসন আইনৰ এটা বৈশিষ্ট্য আছিল।"
+    "as": "পৃথক নিৰ্বাচক মণ্ডলৰ সম্প্ৰসাৰণ 1935 চনৰ ভাৰত শাসন আইনৰ এটা বৈশিষ্ট্য আছিল।"
    }
   },
   {
    "id": "indian-history-modern-297",
    "q": {
     "en": "Which of the following was a feature of the Indian Councils Act 1909?",
-    "as": "তলৰ কোনটো ১৯০৯ চনৰ ভাৰতীয় পৰিষদ আইনৰ এটা বৈশিষ্ট্য আছিল?"
+    "as": "তলৰ কোনটো 1909 চনৰ ভাৰতীয় পৰিষদ আইনৰ এটা বৈশিষ্ট্য আছিল?"
    },
    "options": [
     {
@@ -61421,14 +61421,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Separate electorates for Muslims was a feature of the Indian Councils Act 1909.",
-    "as": "মুছলমানসকলৰ বাবে পৃথক নিৰ্বাচক মণ্ডল ১৯০৯ চনৰ ভাৰতীয় পৰিষদ আইনৰ এটা বৈশিষ্ট্য আছিল।"
+    "as": "মুছলমানসকলৰ বাবে পৃথক নিৰ্বাচক মণ্ডল 1909 চনৰ ভাৰতীয় পৰিষদ আইনৰ এটা বৈশিষ্ট্য আছিল।"
    }
   },
   {
    "id": "indian-history-modern-298",
    "q": {
     "en": "What two houses were created at the centre by the Government of India Act 1919?",
-    "as": "১৯১৯ চনৰ ভাৰত শাসন আইনে কেন্দ্ৰত কি দুটা সদন সৃষ্টি কৰিছিল?"
+    "as": "1919 চনৰ ভাৰত শাসন আইনে কেন্দ্ৰত কি দুটা সদন সৃষ্টি কৰিছিল?"
    },
    "options": [
     {
@@ -61451,14 +61451,14 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "The bicameral legislature at the centre was a feature of the Government of India Act 1919.",
-    "as": "কেন্দ্ৰত দ্বিকক্ষীয় বিধানমণ্ডল ১৯১৯ চনৰ ভাৰত শাসন আইনৰ এটা বৈশিষ্ট্য আছিল।"
+    "as": "কেন্দ্ৰত দ্বিকক্ষীয় বিধানমণ্ডল 1919 চনৰ ভাৰত শাসন আইনৰ এটা বৈশিষ্ট্য আছিল।"
    }
   },
   {
    "id": "indian-history-modern-299",
    "q": {
     "en": "Which of the following was a feature of the Government of India Act 1919?",
-    "as": "তলৰ কোনটো ১৯১৯ চনৰ ভাৰত শাসন আইনৰ এটা বৈশিষ্ট্য আছিল?"
+    "as": "তলৰ কোনটো 1919 চনৰ ভাৰত শাসন আইনৰ এটা বৈশিষ্ট্য আছিল?"
    },
    "options": [
     {
@@ -61481,7 +61481,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "A central legislative assembly and a council of state were features of the Government of India Act 1919.",
-    "as": "এক কেন্দ্ৰীয় বিধান সভা আৰু ৰাজ্য পৰিষদ ১৯১৯ চনৰ ভাৰত শাসন আইনৰ বৈশিষ্ট্য আছিল।"
+    "as": "এক কেন্দ্ৰীয় বিধান সভা আৰু ৰাজ্য পৰিষদ 1919 চনৰ ভাৰত শাসন আইনৰ বৈশিষ্ট্য আছিল।"
    }
   },
   {
@@ -61493,25 +61493,25 @@ module.exports = {
    "options": [
     {
      "en": "1886 CE",
-     "as": "১৮৮৬ খ্ৰীষ্টাব্দ"
+     "as": "1886 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1887 CE",
-     "as": "১৮৮৭ খ্ৰীষ্টাব্দ"
+     "as": "1887 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1885 CE",
-     "as": "১৮৮৫ খ্ৰীষ্টাব্দ"
+     "as": "1885 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1890 CE",
-     "as": "১৮৯০ খ্ৰীষ্টাব্দ"
+     "as": "1890 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The first session of the Indian National Congress was held in 1885 CE.",
-    "as": "ভাৰতীয় জাতীয় কংগ্ৰেছৰ প্ৰথম অধিৱেশন ১৮৮৫ খ্ৰীষ্টাব্দত অনুষ্ঠিত হৈছিল।"
+    "as": "ভাৰতীয় জাতীয় কংগ্ৰেছৰ প্ৰথম অধিৱেশন 1885 খ্ৰীষ্টাব্দত অনুষ্ঠিত হৈছিল।"
    }
   },
   {
@@ -61553,25 +61553,25 @@ module.exports = {
    "options": [
     {
      "en": "1905 CE",
-     "as": "১৯০৫ খ্ৰীষ্টাব্দ"
+     "as": "1905 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1906 CE",
-     "as": "১৯০৬ খ্ৰীষ্টাব্দ"
+     "as": "1906 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1907 CE",
-     "as": "১৯০৭ খ্ৰীষ্টাব্দ"
+     "as": "1907 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1916 CE",
-     "as": "১৯১৬ খ্ৰীষ্টাব্দ"
+     "as": "1916 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The Congress split into Moderates and Extremists in 1907 at Surat.",
-    "as": "কংগ্ৰেছ ১৯০৭ চনত চুৰাটত নৰমপন্থী আৰু চৰমপন্থীত বিভক্ত হৈছিল।"
+    "as": "কংগ্ৰেছ 1907 চনত চুৰাটত নৰমপন্থী আৰু চৰমপন্থীত বিভক্ত হৈছিল।"
    }
   },
   {
@@ -61601,7 +61601,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The Surat split of the Congress took place at Surat in 1907.",
-    "as": "কংগ্ৰেছৰ চুৰাট বিভাজন ১৯০৭ চনত চুৰাটত সংঘটিত হৈছিল।"
+    "as": "কংগ্ৰেছৰ চুৰাট বিভাজন 1907 চনত চুৰাটত সংঘটিত হৈছিল।"
    }
   },
   {
@@ -61703,55 +61703,55 @@ module.exports = {
    "options": [
     {
      "en": "The 1885 session",
-     "as": "১৮৮৫ চনৰ অধিৱেশন"
+     "as": "1885 চনৰ অধিৱেশন"
     },
     {
      "en": "The 1907 session",
-     "as": "১৯০৭ চনৰ অধিৱেশন"
+     "as": "1907 চনৰ অধিৱেশন"
     },
     {
      "en": "The 1905 session",
-     "as": "১৯০৫ চনৰ অধিৱেশন"
+     "as": "1905 চনৰ অধিৱেশন"
     },
     {
      "en": "The 1920 session",
-     "as": "১৯২০ চনৰ অধিৱেশন"
+     "as": "1920 চনৰ অধিৱেশন"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The 1905 session of the Congress is known as the Banaras session.",
-    "as": "কংগ্ৰেছৰ ১৯০৫ চনৰ অধিৱেশন বনাৰস অধিৱেশন হিচাপে জনা যায়।"
+    "as": "কংগ্ৰেছৰ 1905 চনৰ অধিৱেশন বনাৰস অধিৱেশন হিচাপে জনা যায়।"
    }
   },
   {
    "id": "indian-history-modern-308",
    "q": {
     "en": "Which session of the Congress is known as the 'Calcutta session' of 1906?",
-    "as": "কংগ্ৰেছৰ কোন ১৯০৬ চনৰ অধিৱেশন 'কলিকতা অধিৱেশন' হিচাপে জনা যায়?"
+    "as": "কংগ্ৰেছৰ কোন 1906 চনৰ অধিৱেশন 'কলিকতা অধিৱেশন' হিচাপে জনা যায়?"
    },
    "options": [
     {
      "en": "The 1905 session",
-     "as": "১৯০৫ চনৰ অধিৱেশন"
+     "as": "1905 চনৰ অধিৱেশন"
     },
     {
      "en": "The 1906 session",
-     "as": "১৯০৬ চনৰ অধিৱেশন"
+     "as": "1906 চনৰ অধিৱেশন"
     },
     {
      "en": "The 1907 session",
-     "as": "১৯০৭ চনৰ অধিৱেশন"
+     "as": "1907 চনৰ অধিৱেশন"
     },
     {
      "en": "The 1920 session",
-     "as": "১৯২০ চনৰ অধিৱেশন"
+     "as": "1920 চনৰ অধিৱেশন"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The 1906 session of the Congress was held at Calcutta.",
-    "as": "কংগ্ৰেছৰ ১৯০৬ চনৰ অধিৱেশন কলিকতাত অনুষ্ঠিত হৈছিল।"
+    "as": "কংগ্ৰেছৰ 1906 চনৰ অধিৱেশন কলিকতাত অনুষ্ঠিত হৈছিল।"
    }
   },
   {
@@ -61763,32 +61763,32 @@ module.exports = {
    "options": [
     {
      "en": "The Lahore session of 1929",
-     "as": "১৯২৯ চনৰ লাহোৰ অধিৱেশন"
+     "as": "1929 চনৰ লাহোৰ অধিৱেশন"
     },
     {
      "en": "The Nagpur session of 1920",
-     "as": "১৯২০ চনৰ নাগপুৰ অধিৱেশন"
+     "as": "1920 চনৰ নাগপুৰ অধিৱেশন"
     },
     {
      "en": "The Calcutta session of 1906",
-     "as": "১৯০৬ চনৰ কলিকতা অধিৱেশন"
+     "as": "1906 চনৰ কলিকতা অধিৱেশন"
     },
     {
      "en": "The Surat session of 1907",
-     "as": "১৯০৭ চনৰ চুৰাট অধিৱেশন"
+     "as": "1907 চনৰ চুৰাট অধিৱেশন"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The Calcutta session of 1906 first demanded Swaraj.",
-    "as": "১৯০৬ চনৰ কলিকতা অধিৱেশনত প্ৰথমে স্বৰাজ দাবী কৰা হৈছিল।"
+    "as": "1906 চনৰ কলিকতা অধিৱেশনত প্ৰথমে স্বৰাজ দাবী কৰা হৈছিল।"
    }
   },
   {
    "id": "indian-history-modern-310",
    "q": {
     "en": "Who presided over the Calcutta session of the Congress in 1906?",
-    "as": "১৯০৬ চনত কংগ্ৰেছৰ কলিকতা অধিৱেশনৰ সভাপতিত্ব কোনে কৰিছিল?"
+    "as": "1906 চনত কংগ্ৰেছৰ কলিকতা অধিৱেশনৰ সভাপতিত্ব কোনে কৰিছিল?"
    },
    "options": [
     {
@@ -61811,7 +61811,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Dadabhai Naoroji presided over the Calcutta session of the Congress in 1906.",
-    "as": "দাদাভাই নৌৰজীয়ে ১৯০৬ চনত কংগ্ৰেছৰ কলিকতা অধিৱেশনৰ সভাপতিত্ব কৰিছিল।"
+    "as": "দাদাভাই নৌৰজীয়ে 1906 চনত কংগ্ৰেছৰ কলিকতা অধিৱেশনৰ সভাপতিত্ব কৰিছিল।"
    }
   },
   {
@@ -61823,25 +61823,25 @@ module.exports = {
    "options": [
     {
      "en": "The Lahore session of 1929",
-     "as": "১৯২৯ চনৰ লাহোৰ অধিৱেশন"
+     "as": "1929 চনৰ লাহোৰ অধিৱেশন"
     },
     {
      "en": "The Calcutta session of 1906",
-     "as": "১৯০৬ চনৰ কলিকতা অধিৱেশন"
+     "as": "1906 চনৰ কলিকতা অধিৱেশন"
     },
     {
      "en": "The Nagpur session of 1920",
-     "as": "১৯২০ চনৰ নাগপুৰ অধিৱেশন"
+     "as": "1920 চনৰ নাগপুৰ অধিৱেশন"
     },
     {
      "en": "The Surat session of 1907",
-     "as": "১৯০৭ চনৰ চুৰাট অধিৱেশন"
+     "as": "1907 চনৰ চুৰাট অধিৱেশন"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The Nagpur session of 1920 adopted the Non-Cooperation programme.",
-    "as": "১৯২০ চনৰ নাগপুৰ অধিৱেশনত অসহযোগ কাৰ্যসূচী গ্ৰহণ কৰা হৈছিল।"
+    "as": "1920 চনৰ নাগপুৰ অধিৱেশনত অসহযোগ কাৰ্যসূচী গ্ৰহণ কৰা হৈছিল।"
    }
   },
   {
@@ -61853,32 +61853,32 @@ module.exports = {
    "options": [
     {
      "en": "The Nagpur session of 1920",
-     "as": "১৯২০ চনৰ নাগপুৰ অধিৱেশন"
+     "as": "1920 চনৰ নাগপুৰ অধিৱেশন"
     },
     {
      "en": "The Lahore session of 1929",
-     "as": "১৯২৯ চনৰ লাহোৰ অধিৱেশন"
+     "as": "1929 চনৰ লাহোৰ অধিৱেশন"
     },
     {
      "en": "The Calcutta session of 1906",
-     "as": "১৯০৬ চনৰ কলিকতা অধিৱেশন"
+     "as": "1906 চনৰ কলিকতা অধিৱেশন"
     },
     {
      "en": "The Surat session of 1907",
-     "as": "১৯০৭ চনৰ চুৰাট অধিৱেশন"
+     "as": "1907 চনৰ চুৰাট অধিৱেশন"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The Lahore session of 1929 adopted the Civil Disobedience programme.",
-    "as": "১৯২৯ চনৰ লাহোৰ অধিৱেশনত আইন অমান্য কাৰ্যসূচী গ্ৰহণ কৰা হৈছিল।"
+    "as": "1929 চনৰ লাহোৰ অধিৱেশনত আইন অমান্য কাৰ্যসূচী গ্ৰহণ কৰা হৈছিল।"
    }
   },
   {
    "id": "indian-history-modern-313",
    "q": {
     "en": "Who presided over the Nagpur session of the Congress in 1920?",
-    "as": "১৯২০ চনত কংগ্ৰেছৰ নাগপুৰ অধিৱেশনৰ সভাপতিত্ব কোনে কৰিছিল?"
+    "as": "1920 চনত কংগ্ৰেছৰ নাগপুৰ অধিৱেশনৰ সভাপতিত্ব কোনে কৰিছিল?"
    },
    "options": [
     {
@@ -61901,7 +61901,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "C. Vijayaraghavachariar presided over the Nagpur session of the Congress in 1920.",
-    "as": "চি. বিজয়াৰাঘৱচাৰিয়াৰে ১৯২০ চনত কংগ্ৰেছৰ নাগপুৰ অধিৱেশনৰ সভাপতিত্ব কৰিছিল।"
+    "as": "চি. বিজয়াৰাঘৱচাৰিয়াৰে 1920 চনত কংগ্ৰেছৰ নাগপুৰ অধিৱেশনৰ সভাপতিত্ব কৰিছিল।"
    }
   },
   {
@@ -61913,25 +61913,25 @@ module.exports = {
    "options": [
     {
      "en": "1885 CE",
-     "as": "১৮৮৫ খ্ৰীষ্টাব্দ"
+     "as": "1885 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1906 CE",
-     "as": "১৯০৬ খ্ৰীষ্টাব্দ"
+     "as": "1906 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1920 CE",
-     "as": "১৯২০ খ্ৰীষ্টাব্দ"
+     "as": "1920 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1929 CE",
-     "as": "১৯২৯ খ্ৰীষ্টাব্দ"
+     "as": "1929 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The Constitution of the Indian National Congress was drafted in 1920.",
-    "as": "ভাৰতীয় জাতীয় কংগ্ৰেছৰ সংবিধান ১৯২০ চনত খচৰা কৰা হৈছিল।"
+    "as": "ভাৰতীয় জাতীয় কংগ্ৰেছৰ সংবিধান 1920 চনত খচৰা কৰা হৈছিল।"
    }
   },
   {
@@ -61961,7 +61961,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Mahatma Gandhi drafted the Constitution of the Indian National Congress in 1920.",
-    "as": "মহাত্মা গান্ধীয়ে ১৯২০ চনত ভাৰতীয় জাতীয় কংগ্ৰেছৰ সংবিধান খচৰা কৰিছিল।"
+    "as": "মহাত্মা গান্ধীয়ে 1920 চনত ভাৰতীয় জাতীয় কংগ্ৰেছৰ সংবিধান খচৰা কৰিছিল।"
    }
   },
   {
@@ -61973,25 +61973,25 @@ module.exports = {
    "options": [
     {
      "en": "The Lahore session of 1929",
-     "as": "১৯২৯ চনৰ লাহোৰ অধিৱেশন"
+     "as": "1929 চনৰ লাহোৰ অধিৱেশন"
     },
     {
      "en": "The Nagpur session of 1920",
-     "as": "১৯২০ চনৰ নাগপুৰ অধিৱেশন"
+     "as": "1920 চনৰ নাগপুৰ অধিৱেশন"
     },
     {
      "en": "The Calcutta session of 1906",
-     "as": "১৯০৬ চনৰ কলিকতা অধিৱেশন"
+     "as": "1906 চনৰ কলিকতা অধিৱেশন"
     },
     {
      "en": "The Karachi session of 1931",
-     "as": "১৯৩১ চনৰ কৰাচী অধিৱেশন"
+     "as": "1931 চনৰ কৰাচী অধিৱেশন"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The Lahore session of 1929 passed the Purna Swaraj resolution.",
-    "as": "১৯২৯ চনৰ লাহোৰ অধিৱেশনত পূৰ্ণ স্বৰাজ প্ৰস্তাৱ গৃহীত হৈছিল।"
+    "as": "1929 চনৰ লাহোৰ অধিৱেশনত পূৰ্ণ স্বৰাজ প্ৰস্তাৱ গৃহীত হৈছিল।"
    }
   },
   {
@@ -62003,32 +62003,32 @@ module.exports = {
    "options": [
     {
      "en": "The Karachi session of 1931",
-     "as": "১৯৩১ চনৰ কৰাচী অধিৱেশন"
+     "as": "1931 চনৰ কৰাচী অধিৱেশন"
     },
     {
      "en": "The Lahore session of 1929",
-     "as": "১৯২৯ চনৰ লাহোৰ অধিৱেশন"
+     "as": "1929 চনৰ লাহোৰ অধিৱেশন"
     },
     {
      "en": "The Nagpur session of 1920",
-     "as": "১৯২০ চনৰ নাগপুৰ অধিৱেশন"
+     "as": "1920 চনৰ নাগপুৰ অধিৱেশন"
     },
     {
      "en": "The Calcutta session of 1906",
-     "as": "১৯০৬ চনৰ কলিকতা অধিৱেশন"
+     "as": "1906 চনৰ কলিকতা অধিৱেশন"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The Karachi session of 1931 passed the Fundamental Rights resolution.",
-    "as": "১৯৩১ চনৰ কৰাচী অধিৱেশনত মৌলিক অধিকাৰ প্ৰস্তাৱ গৃহীত হৈছিল।"
+    "as": "1931 চনৰ কৰাচী অধিৱেশনত মৌলিক অধিকাৰ প্ৰস্তাৱ গৃহীত হৈছিল।"
    }
   },
   {
    "id": "indian-history-modern-318",
    "q": {
     "en": "Who presided over the Karachi session of the Congress in 1931?",
-    "as": "১৯৩১ চনত কংগ্ৰেছৰ কৰাচী অধিৱেশনৰ সভাপতিত্ব কোনে কৰিছিল?"
+    "as": "1931 চনত কংগ্ৰেছৰ কৰাচী অধিৱেশনৰ সভাপতিত্ব কোনে কৰিছিল?"
    },
    "options": [
     {
@@ -62051,7 +62051,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Sardar Vallabhbhai Patel presided over the Karachi session of the Congress in 1931.",
-    "as": "ছৰ্দাৰ বল্লভভাই পেটেলে ১৯৩১ চনত কংগ্ৰেছৰ কৰাচী অধিৱেশনৰ সভাপতিত্ব কৰিছিল।"
+    "as": "ছৰ্দাৰ বল্লভভাই পেটেলে 1931 চনত কংগ্ৰেছৰ কৰাচী অধিৱেশনৰ সভাপতিত্ব কৰিছিল।"
    }
   },
   {
@@ -62063,25 +62063,25 @@ module.exports = {
    "options": [
     {
      "en": "1938 CE",
-     "as": "১৯৩৮ খ্ৰীষ্টাব্দ"
+     "as": "1938 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1940 CE",
-     "as": "১৯৪০ খ্ৰীষ্টাব্দ"
+     "as": "1940 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1942 CE",
-     "as": "১৯৪২ খ্ৰীষ্টাব্দ"
+     "as": "1942 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1939 CE",
-     "as": "১৯৩৯ খ্ৰীষ্টাব্দ"
+     "as": "1939 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Subhas Chandra Bose resigned as Congress president in 1939.",
-    "as": "সুভাষ চন্দ্ৰ বসুৱে ১৯৩৯ চনত কংগ্ৰেছ সভাপতিৰ পদৰ পৰা পদত্যাগ কৰিছিল।"
+    "as": "সুভাষ চন্দ্ৰ বসুৱে 1939 চনত কংগ্ৰেছ সভাপতিৰ পদৰ পৰা পদত্যাগ কৰিছিল।"
    }
   },
   {
@@ -62093,32 +62093,32 @@ module.exports = {
    "options": [
     {
      "en": "1939 CE",
-     "as": "১৯৩৯ খ্ৰীষ্টাব্দ"
+     "as": "1939 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1938 CE",
-     "as": "১৯৩৮ খ্ৰীষ্টাব্দ"
+     "as": "1938 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1937 CE",
-     "as": "১৯৩৭ খ্ৰীষ্টাব্দ"
+     "as": "1937 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1940 CE",
-     "as": "১৯৪০ খ্ৰীষ্টাব্দ"
+     "as": "1940 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Subhas Chandra Bose was first elected Congress president in 1938.",
-    "as": "সুভাষ চন্দ্ৰ বসু প্ৰথমে ১৯৩৮ চনত কংগ্ৰেছ সভাপতি নিৰ্বাচিত হৈছিল।"
+    "as": "সুভাষ চন্দ্ৰ বসু প্ৰথমে 1938 চনত কংগ্ৰেছ সভাপতি নিৰ্বাচিত হৈছিল।"
    }
   },
   {
    "id": "indian-history-modern-321",
    "q": {
     "en": "Who was Gandhi's candidate whom Bose defeated in the 1939 Tripuri session?",
-    "as": "১৯৩৯ চনৰ ত্ৰিপুৰী অধিৱেশনত বোসে পৰাস্ত কৰা গান্ধীৰ প্ৰাৰ্থী কোন আছিল?"
+    "as": "1939 চনৰ ত্ৰিপুৰী অধিৱেশনত বোসে পৰাস্ত কৰা গান্ধীৰ প্ৰাৰ্থী কোন আছিল?"
    },
    "options": [
     {
@@ -62141,7 +62141,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Subhas Chandra Bose defeated Pattabhi Sitaramayya in the 1939 election, and the controversy led to his resignation.",
-    "as": "সুভাষ চন্দ্ৰ বসুৱে ১৯৩৯ চনৰ নিৰ্বাচনত পট্টাভি সীতাৰামাইয়াক পৰাস্ত কৰিছিল, আৰু বিতৰ্কই তেওঁৰ পদত্যাগলৈ লৈ গৈছিল।"
+    "as": "সুভাষ চন্দ্ৰ বসুৱে 1939 চনৰ নিৰ্বাচনত পট্টাভি সীতাৰামাইয়াক পৰাস্ত কৰিছিল, আৰু বিতৰ্কই তেওঁৰ পদত্যাগলৈ লৈ গৈছিল।"
    }
   },
   {
@@ -62363,25 +62363,25 @@ module.exports = {
    "options": [
     {
      "en": "1916 CE",
-     "as": "১৯১৬ খ্ৰীষ্টাব্দ"
+     "as": "1916 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1915 CE",
-     "as": "১৯১৫ খ্ৰীষ্টাব্দ"
+     "as": "1915 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1919 CE",
-     "as": "১৯১৯ খ্ৰীষ্টাব্দ"
+     "as": "1919 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1920 CE",
-     "as": "১৯২০ খ্ৰীষ্টাব্দ"
+     "as": "1920 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The Home Rule Movement was started in 1916 CE.",
-    "as": "হোম ৰুল আন্দোলন ১৯১৬ খ্ৰীষ্টাব্দত আৰম্ভ হৈছিল।"
+    "as": "হোম ৰুল আন্দোলন 1916 খ্ৰীষ্টাব্দত আৰম্ভ হৈছিল।"
    }
   },
   {
@@ -62633,25 +62633,25 @@ module.exports = {
    "options": [
     {
      "en": "1856 CE",
-     "as": "১৮৫৬ খ্ৰীষ্টাব্দ"
+     "as": "1856 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1829 CE",
-     "as": "১৮২৯ খ্ৰীষ্টাব্দ"
+     "as": "1829 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1929 CE",
-     "as": "১৯২৯ খ্ৰীষ্টাব্দ"
+     "as": "1929 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1891 CE",
-     "as": "১৮৯১ খ্ৰীষ্টাব্দ"
+     "as": "1891 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Age of Consent Act was passed in 1891 CE.",
-    "as": "বয়স সম্মতি আইন ১৮৯১ খ্ৰীষ্টাব্দত গৃহীত হৈছিল।"
+    "as": "বয়স সম্মতি আইন 1891 খ্ৰীষ্টাব্দত গৃহীত হৈছিল।"
    }
   },
   {
@@ -62838,7 +62838,7 @@ module.exports = {
    "id": "indian-history-modern-345",
    "q": {
     "en": "Who founded a school for Muslim girls at Calcutta in 1911?",
-    "as": "১৯১১ চনত কলিকতাত মুছলমান ছোৱালীৰ বাবে স্কুল কোনে প্ৰতিষ্ঠা কৰিছিল?"
+    "as": "1911 চনত কলিকতাত মুছলমান ছোৱালীৰ বাবে স্কুল কোনে প্ৰতিষ্ঠা কৰিছিল?"
    },
    "options": [
     {
@@ -63950,7 +63950,7 @@ module.exports = {
    "id": "world-history-032",
    "q": {
     "en": "Who was the Roman general assassinated in 44 BCE?",
-    "as": "৪৪ খ্ৰীষ্টপূৰ্বত হত্যা কৰা ৰোমান সেনাপতি কোন আছিল?"
+    "as": "44 খ্ৰীষ্টপূৰ্বত হত্যা কৰা ৰোমান সেনাপতি কোন আছিল?"
    },
    "options": [
     {
@@ -63973,7 +63973,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Julius Caesar was assassinated in 44 BCE.",
-    "as": "জুলিয়াছ চিজাৰ ৪৪ খ্ৰীষ্টপূৰ্বত হত্যা কৰা হৈছিল।"
+    "as": "জুলিয়াছ চিজাৰ 44 খ্ৰীষ্টপূৰ্বত হত্যা কৰা হৈছিল।"
    }
   },
   {
@@ -65695,25 +65695,25 @@ module.exports = {
    "options": [
     {
      "en": "610 CE",
-     "as": "৬১০ খ্ৰীষ্টাব্দ"
+     "as": "610 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "632 CE",
-     "as": "৬৩২ খ্ৰীষ্টাব্দ"
+     "as": "632 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "622 CE",
-     "as": "৬২২ খ্ৰীষ্টাব্দ"
+     "as": "622 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "750 CE",
-     "as": "৭৫০ খ্ৰীষ্টাব্দ"
+     "as": "750 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Prophet Muhammad migrated to Medina in 622 CE, the start of the Hijri era.",
-    "as": "প্ৰফেট মুহম্মদ ৬২২ খ্ৰীষ্টাব্দত মদিনালৈ প্ৰব্ৰজন কৰিছিল, হিজৰী যুগৰ আৰম্ভণি।"
+    "as": "প্ৰফেট মুহম্মদ 622 খ্ৰীষ্টাব্দত মদিনালৈ প্ৰব্ৰজন কৰিছিল, হিজৰী যুগৰ আৰম্ভণি।"
    }
   },
   {
@@ -65815,25 +65815,25 @@ module.exports = {
    "options": [
     {
      "en": "1492 CE",
-     "as": "১৪৯২ খ্ৰীষ্টাব্দ"
+     "as": "1492 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1299 CE",
-     "as": "১২৯৯ খ্ৰীষ্টাব্দ"
+     "as": "1299 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1453 CE",
-     "as": "১৪৫৩ খ্ৰীষ্টাব্দ"
+     "as": "1453 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1206 CE",
-     "as": "১২০৬ খ্ৰীষ্টাব্দ"
+     "as": "1206 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The Ottomans captured Constantinople in 1453 CE.",
-    "as": "অট্টোমানসকলে ১৪৫৩ খ্ৰীষ্টাব্দত কনষ্টেণ্টিন'পল দখল কৰিছিল।"
+    "as": "অট্টোমানসকলে 1453 খ্ৰীষ্টাব্দত কনষ্টেণ্টিন'পল দখল কৰিছিল।"
    }
   },
   {
@@ -66355,25 +66355,25 @@ module.exports = {
    "options": [
     {
      "en": "1492 CE",
-     "as": "১৪৯২ খ্ৰীষ্টাব্দ"
+     "as": "1492 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1517 CE",
-     "as": "১৫১৭ খ্ৰীষ্টাব্দ"
+     "as": "1517 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1453 CE",
-     "as": "১৪৫৩ খ্ৰীষ্টাব্দ"
+     "as": "1453 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1600 CE",
-     "as": "১৬০০ খ্ৰীষ্টাব্দ"
+     "as": "1600 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Martin Luther published his Ninety-five Theses in 1517 CE.",
-    "as": "মাৰ্টিন লুথাৰে ১৫১৭ খ্ৰীষ্টাব্দত তেওঁৰ পঞ্চান্নব্বৈ থিছিছ প্ৰকাশ কৰিছিল।"
+    "as": "মাৰ্টিন লুথাৰে 1517 খ্ৰীষ্টাব্দত তেওঁৰ পঞ্চান্নব্বৈ থিছিছ প্ৰকাশ কৰিছিল।"
    }
   },
   {
@@ -66475,25 +66475,25 @@ module.exports = {
    "options": [
     {
      "en": "1492 CE",
-     "as": "১৪৯২ খ্ৰীষ্টাব্দ"
+     "as": "1492 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1453 CE",
-     "as": "১৪৫৩ খ্ৰীষ্টাব্দ"
+     "as": "1453 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1600 CE",
-     "as": "১৬০০ খ্ৰীষ্টাব্দ"
+     "as": "1600 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1498 CE",
-     "as": "১৪৯৮ খ্ৰীষ্টাব্দ"
+     "as": "1498 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Vasco da Gama reached India in 1498 CE.",
-    "as": "ভাস্ক' দা গামা ১৪৯৮ খ্ৰীষ্টাব্দত ভাৰতত উপনীত হৈছিল।"
+    "as": "ভাস্ক' দা গামা 1498 খ্ৰীষ্টাব্দত ভাৰতত উপনীত হৈছিল।"
    }
   },
   {
@@ -66535,25 +66535,25 @@ module.exports = {
    "options": [
     {
      "en": "1492 CE",
-     "as": "১৪৯২ খ্ৰীষ্টাব্দ"
+     "as": "1492 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1498 CE",
-     "as": "১৪৯৮ খ্ৰীষ্টাব্দ"
+     "as": "1498 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1453 CE",
-     "as": "১৪৫৩ খ্ৰীষ্টাব্দ"
+     "as": "1453 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1517 CE",
-     "as": "১৫১৭ খ্ৰীষ্টাব্দ"
+     "as": "1517 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Christopher Columbus reached America in 1492 CE.",
-    "as": "ক্ৰিষ্টোফাৰ কলম্বাছ ১৪৯২ খ্ৰীষ্টাব্দত আমেৰিকা উপনীত হৈছিল।"
+    "as": "ক্ৰিষ্টোফাৰ কলম্বাছ 1492 খ্ৰীষ্টাব্দত আমেৰিকা উপনীত হৈছিল।"
    }
   },
   {
@@ -66620,7 +66620,7 @@ module.exports = {
    "id": "world-history-121",
    "q": {
     "en": "Which European power established the East India Company in 1600?",
-    "as": "১৬০০ চনত কোন ইউৰোপীয় শক্তিয়ে ইষ্ট ইণ্ডিয়া কোম্পানী স্থাপন কৰিছিল?"
+    "as": "1600 চনত কোন ইউৰোপীয় শক্তিয়ে ইষ্ট ইণ্ডিয়া কোম্পানী স্থাপন কৰিছিল?"
    },
    "options": [
     {
@@ -66643,7 +66643,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "England established the East India Company in 1600.",
-    "as": "ইংলেণ্ডে ১৬০০ চনত ইষ্ট ইণ্ডিয়া কোম্পানী স্থাপন কৰিছিল।"
+    "as": "ইংলেণ্ডে 1600 চনত ইষ্ট ইণ্ডিয়া কোম্পানী স্থাপন কৰিছিল।"
    }
   },
   {
@@ -68305,25 +68305,25 @@ module.exports = {
    "options": [
     {
      "en": "1789 CE",
-     "as": "১৭৮৯ খ্ৰীষ্টাব্দ"
+     "as": "1789 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1776 CE",
-     "as": "১৭৭৬ খ্ৰীষ্টাব্দ"
+     "as": "1776 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1774 CE",
-     "as": "১৭৭৪ খ্ৰীষ্টাব্দ"
+     "as": "1774 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1783 CE",
-     "as": "১৭৮৩ খ্ৰীষ্টাব্দ"
+     "as": "1783 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The American Declaration of Independence took place in 1776 CE.",
-    "as": "আমেৰিকান স্বাধীনতা ঘোষণা ১৭৭৬ খ্ৰীষ্টাব্দত হৈছিল।"
+    "as": "আমেৰিকান স্বাধীনতা ঘোষণা 1776 খ্ৰীষ্টাব্দত হৈছিল।"
    }
   },
   {
@@ -68455,25 +68455,25 @@ module.exports = {
    "options": [
     {
      "en": "1776 CE",
-     "as": "১৭৭৬ খ্ৰীষ্টাব্দ"
+     "as": "1776 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1799 CE",
-     "as": "১৭৯৯ খ্ৰীষ্টাব্দ"
+     "as": "1799 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1815 CE",
-     "as": "১৮১৫ খ্ৰীষ্টাব্দ"
+     "as": "1815 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1789 CE",
-     "as": "১৭৮৯ খ্ৰীষ্টাব্দ"
+     "as": "1789 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The French Revolution began in 1789 CE.",
-    "as": "ফৰাচী বিপ্লৱ ১৭৮৯ খ্ৰীষ্টাব্দত আৰম্ভ হৈছিল।"
+    "as": "ফৰাচী বিপ্লৱ 1789 খ্ৰীষ্টাব্দত আৰম্ভ হৈছিল।"
    }
   },
   {
@@ -68515,25 +68515,25 @@ module.exports = {
    "options": [
     {
      "en": "14 July 1789",
-     "as": "১৪ জুলাই ১৭৮৯"
+     "as": "14 জুলাই 1789"
     },
     {
      "en": "4 July 1776",
-     "as": "৪ জুলাই ১৭৭৬"
+     "as": "4 জুলাই 1776"
     },
     {
      "en": "26 August 1789",
-     "as": "২৬ আগষ্ট ১৭৮৯"
+     "as": "26 আগষ্ট 1789"
     },
     {
      "en": "9 November 1799",
-     "as": "৯ নৱেম্বৰ ১৭৯৯"
+     "as": "9 নৱেম্বৰ 1799"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The Bastille was stormed on 14 July 1789.",
-    "as": "১৪ জুলাই ১৭৮৯ তাৰিখে বাষ্টিল দখল কৰা হৈছিল।"
+    "as": "14 জুলাই 1789 তাৰিখে বাষ্টিল দখল কৰা হৈছিল।"
    }
   },
   {
@@ -68635,25 +68635,25 @@ module.exports = {
    "options": [
     {
      "en": "1815 CE",
-     "as": "১৮১৫ খ্ৰীষ্টাব্দ"
+     "as": "1815 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1789 CE",
-     "as": "১৭৮৯ খ্ৰীষ্টাব্দ"
+     "as": "1789 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1799 CE",
-     "as": "১৭৯৯ খ্ৰীষ্টাব্দ"
+     "as": "1799 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1821 CE",
-     "as": "১৮২১ খ্ৰীষ্টাব্দ"
+     "as": "1821 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Napoleon was defeated at Waterloo in 1815 CE.",
-    "as": "নেপোলিয়ন ১৮১৫ খ্ৰীষ্টাব্দত ৱাটাৰলুত পৰাস্ত হৈছিল।"
+    "as": "নেপোলিয়ন 1815 খ্ৰীষ্টাব্দত ৱাটাৰলুত পৰাস্ত হৈছিল।"
    }
   },
   {
@@ -68725,25 +68725,25 @@ module.exports = {
    "options": [
     {
      "en": "1914 CE",
-     "as": "১৯১৪ খ্ৰীষ্টাব্দ"
+     "as": "1914 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1918 CE",
-     "as": "১৯১৮ খ্ৰীষ্টাব্দ"
+     "as": "1918 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1939 CE",
-     "as": "১৯৩৯ খ্ৰীষ্টাব্দ"
+     "as": "1939 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1905 CE",
-     "as": "১৯০৫ খ্ৰীষ্টাব্দ"
+     "as": "1905 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The First World War began in 1914 CE.",
-    "as": "প্ৰথম বিশ্বযুদ্ধ ১৯১৪ খ্ৰীষ্টাব্দত আৰম্ভ হৈছিল।"
+    "as": "প্ৰথম বিশ্বযুদ্ধ 1914 খ্ৰীষ্টাব্দত আৰম্ভ হৈছিল।"
    }
   },
   {
@@ -68755,25 +68755,25 @@ module.exports = {
    "options": [
     {
      "en": "1914 CE",
-     "as": "১৯১৪ খ্ৰীষ্টাব্দ"
+     "as": "1914 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1919 CE",
-     "as": "১৯১৯ খ্ৰীষ্টাব্দ"
+     "as": "1919 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1918 CE",
-     "as": "১৯১৮ খ্ৰীষ্টাব্দ"
+     "as": "1918 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1920 CE",
-     "as": "১৯২০ খ্ৰীষ্টাব্দ"
+     "as": "1920 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The First World War ended in 1918 CE.",
-    "as": "প্ৰথম বিশ্বযুদ্ধ ১৯১৮ খ্ৰীষ্টাব্দত অন্ত হৈছিল।"
+    "as": "প্ৰথম বিশ্বযুদ্ধ 1918 খ্ৰীষ্টাব্দত অন্ত হৈছিল।"
    }
   },
   {
@@ -68845,25 +68845,25 @@ module.exports = {
    "options": [
     {
      "en": "1918 CE",
-     "as": "১৯১৮ খ্ৰীষ্টাব্দ"
+     "as": "1918 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1920 CE",
-     "as": "১৯২০ খ্ৰীষ্টাব্দ"
+     "as": "1920 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1914 CE",
-     "as": "১৯১৪ খ্ৰীষ্টাব্দ"
+     "as": "1914 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1919 CE",
-     "as": "১৯১৯ খ্ৰীষ্টাব্দ"
+     "as": "1919 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Treaty of Versailles was signed in 1919 CE.",
-    "as": "ভাৰ্চাইৰ সন্ধি ১৯১৯ খ্ৰীষ্টাব্দত স্বাক্ষৰিত হৈছিল।"
+    "as": "ভাৰ্চাইৰ সন্ধি 1919 খ্ৰীষ্টাব্দত স্বাক্ষৰিত হৈছিল।"
    }
   },
   {
@@ -68905,25 +68905,25 @@ module.exports = {
    "options": [
     {
      "en": "1917 CE",
-     "as": "১৯১৭ খ্ৰীষ্টাব্দ"
+     "as": "1917 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1905 CE",
-     "as": "১৯০৫ খ্ৰীষ্টাব্দ"
+     "as": "1905 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1914 CE",
-     "as": "১৯১৪ খ্ৰীষ্টাব্দ"
+     "as": "1914 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1921 CE",
-     "as": "১৯২১ খ্ৰীষ্টাব্দ"
+     "as": "1921 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The Russian Revolution took place in 1917 CE.",
-    "as": "ৰাছিয়ান বিপ্লৱ ১৯১৭ খ্ৰীষ্টাব্দত সংঘটিত হৈছিল।"
+    "as": "ৰাছিয়ান বিপ্লৱ 1917 খ্ৰীষ্টাব্দত সংঘটিত হৈছিল।"
    }
   },
   {
@@ -68995,25 +68995,25 @@ module.exports = {
    "options": [
     {
      "en": "1945 CE",
-     "as": "১৯৪৫ খ্ৰীষ্টাব্দ"
+     "as": "1945 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1914 CE",
-     "as": "১৯১৪ খ্ৰীষ্টাব্দ"
+     "as": "1914 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1941 CE",
-     "as": "১৯৪১ খ্ৰীষ্টাব্দ"
+     "as": "1941 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1939 CE",
-     "as": "১৯৩৯ খ্ৰীষ্টাব্দ"
+     "as": "1939 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Second World War began in 1939 CE.",
-    "as": "দ্বিতীয় বিশ্বযুদ্ধ ১৯৩৯ খ্ৰীষ্টাব্দত আৰম্ভ হৈছিল।"
+    "as": "দ্বিতীয় বিশ্বযুদ্ধ 1939 খ্ৰীষ্টাব্দত আৰম্ভ হৈছিল।"
    }
   },
   {
@@ -69025,25 +69025,25 @@ module.exports = {
    "options": [
     {
      "en": "1939 CE",
-     "as": "১৯৩৯ খ্ৰীষ্টাব্দ"
+     "as": "1939 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1944 CE",
-     "as": "১৯৪৪ খ্ৰীষ্টাব্দ"
+     "as": "1944 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1946 CE",
-     "as": "১৯৪৬ খ্ৰীষ্টাব্দ"
+     "as": "1946 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1945 CE",
-     "as": "১৯৪৫ খ্ৰীষ্টাব্দ"
+     "as": "1945 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Second World War ended in 1945 CE.",
-    "as": "দ্বিতীয় বিশ্বযুদ্ধ ১৯৪৫ খ্ৰীষ্টাব্দত অন্ত হৈছিল।"
+    "as": "দ্বিতীয় বিশ্বযুদ্ধ 1945 খ্ৰীষ্টাব্দত অন্ত হৈছিল।"
    }
   },
   {
@@ -69163,7 +69163,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Hiroshima and Nagasaki were hit by atomic bombs in 1945.",
-    "as": "১৯৪৫ চনত হিৰ'শ্বিমা আৰু নাগাছাকিত পাৰমাণৱিক বোমা নিক্ষেপ কৰা হৈছিল।"
+    "as": "1945 চনত হিৰ'শ্বিমা আৰু নাগাছাকিত পাৰমাণৱিক বোমা নিক্ষেপ কৰা হৈছিল।"
    }
   },
   {
@@ -69175,25 +69175,25 @@ module.exports = {
    "options": [
     {
      "en": "1945 CE",
-     "as": "১৯৪৫ খ্ৰীষ্টাব্দ"
+     "as": "1945 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1939 CE",
-     "as": "১৯৩৯ খ্ৰীষ্টাব্দ"
+     "as": "1939 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1941 CE",
-     "as": "১৯৪১ খ্ৰীষ্টাব্দ"
+     "as": "1941 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1947 CE",
-     "as": "১৯৪৭ খ্ৰীষ্টাব্দ"
+     "as": "1947 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The atomic bombs were dropped on Japan in 1945 CE.",
-    "as": "জাপানত ১৯৪৫ খ্ৰীষ্টাব্দত পাৰমাণৱিক বোমা নিক্ষেপ কৰা হৈছিল।"
+    "as": "জাপানত 1945 খ্ৰীষ্টাব্দত পাৰমাণৱিক বোমা নিক্ষেপ কৰা হৈছিল।"
    }
   },
   {
@@ -69235,25 +69235,25 @@ module.exports = {
    "options": [
     {
      "en": "1945 CE",
-     "as": "১৯৪৫ খ্ৰীষ্টাব্দ"
+     "as": "1945 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1919 CE",
-     "as": "১৯১৯ খ্ৰীষ্টাব্দ"
+     "as": "1919 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1947 CE",
-     "as": "১৯৪৭ খ্ৰীষ্টাব্দ"
+     "as": "1947 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1950 CE",
-     "as": "১৯৫০ খ্ৰীষ্টাব্দ"
+     "as": "1950 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The United Nations was founded in 1945 CE.",
-    "as": "সংযুক্ত ৰাষ্ট্ৰসংঘ ১৯৪৫ খ্ৰীষ্টাব্দত প্ৰতিষ্ঠা কৰা হৈছিল।"
+    "as": "সংযুক্ত ৰাষ্ট্ৰসংঘ 1945 খ্ৰীষ্টাব্দত প্ৰতিষ্ঠা কৰা হৈছিল।"
    }
   },
   {
@@ -69385,25 +69385,25 @@ module.exports = {
    "options": [
     {
      "en": "1991 CE",
-     "as": "১৯৯১ খ্ৰীষ্টাব্দ"
+     "as": "1991 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1989 CE",
-     "as": "১৯৮৯ খ্ৰীষ্টাব্দ"
+     "as": "1989 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1985 CE",
-     "as": "১৯৮৫ খ্ৰীষ্টাব্দ"
+     "as": "1985 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1990 CE",
-     "as": "১৯৯০ খ্ৰীষ্টাব্দ"
+     "as": "1990 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The Berlin Wall fell in 1989 CE.",
-    "as": "বাৰ্লিন প্ৰাচীৰ ১৯৮৯ খ্ৰীষ্টাব্দত পৰি গৈছিল।"
+    "as": "বাৰ্লিন প্ৰাচীৰ 1989 খ্ৰীষ্টাব্দত পৰি গৈছিল।"
    }
   },
   {
@@ -69415,25 +69415,25 @@ module.exports = {
    "options": [
     {
      "en": "1989 CE",
-     "as": "১৯৮৯ খ্ৰীষ্টাব্দ"
+     "as": "1989 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1985 CE",
-     "as": "১৯৮৫ খ্ৰীষ্টাব্দ"
+     "as": "1985 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1991 CE",
-     "as": "১৯৯১ খ্ৰীষ্টাব্দ"
+     "as": "1991 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1993 CE",
-     "as": "১৯৯৩ খ্ৰীষ্টাব্দ"
+     "as": "1993 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The Soviet Union disintegrated in 1991 CE.",
-    "as": "ছোভিয়েট সংঘ ১৯৯১ খ্ৰীষ্টাব্দত বিভাজিত হৈছিল।"
+    "as": "ছোভিয়েট সংঘ 1991 খ্ৰীষ্টাব্দত বিভাজিত হৈছিল।"
    }
   },
   {
@@ -69505,25 +69505,25 @@ module.exports = {
    "options": [
     {
      "en": "1961 CE",
-     "as": "১৯৬১ খ্ৰীষ্টাব্দ"
+     "as": "1961 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1972 CE",
-     "as": "১৯৭২ খ্ৰীষ্টাব্দ"
+     "as": "1972 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1957 CE",
-     "as": "১৯৫৭ খ্ৰীষ্টাব্দ"
+     "as": "1957 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1969 CE",
-     "as": "১৯৬৯ খ্ৰীষ্টাব্দ"
+     "as": "1969 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Man first landed on the moon in 1969 CE.",
-    "as": "মানুহে প্ৰথমে ১৯৬৯ খ্ৰীষ্টাব্দত চন্দ্ৰত অৱতৰণ কৰিছিল।"
+    "as": "মানুহে প্ৰথমে 1969 খ্ৰীষ্টাব্দত চন্দ্ৰত অৱতৰণ কৰিছিল।"
    }
   },
   {
@@ -69565,25 +69565,25 @@ module.exports = {
    "options": [
     {
      "en": "1969 CE",
-     "as": "১৯৬৯ খ্ৰীষ্টাব্দ"
+     "as": "1969 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1961 CE",
-     "as": "১৯৬১ খ্ৰীষ্টাব্দ"
+     "as": "1961 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1957 CE",
-     "as": "১৯৫৭ খ্ৰীষ্টাব্দ"
+     "as": "1957 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1972 CE",
-     "as": "১৯৭২ খ্ৰীষ্টাব্দ"
+     "as": "1972 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The first man went into space in 1961 CE.",
-    "as": "প্ৰথম মানুহ ১৯৬১ খ্ৰীষ্টাব্দত মহাকাশলৈ গৈছিল।"
+    "as": "প্ৰথম মানুহ 1961 খ্ৰীষ্টাব্দত মহাকাশলৈ গৈছিল।"
    }
   },
   {
@@ -69655,25 +69655,25 @@ module.exports = {
    "options": [
     {
      "en": "1799 CE",
-     "as": "১৭৯৯ খ্ৰীষ্টাব্দ"
+     "as": "1799 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1789 CE",
-     "as": "১৭৮৯ খ্ৰীষ্টাব্দ"
+     "as": "1789 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1815 CE",
-     "as": "১৮১৫ খ্ৰীষ্টাব্দ"
+     "as": "1815 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1776 CE",
-     "as": "১৭৭৬ খ্ৰীষ্টাব্দ"
+     "as": "1776 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The French Revolution ended with Napoleon's rise in 1799 CE.",
-    "as": "নেপোলিয়নৰ উত্থানৰ সৈতে ফৰাচী বিপ্লৱ ১৭৯৯ খ্ৰীষ্টাব্দত অন্ত হৈছিল।"
+    "as": "নেপোলিয়নৰ উত্থানৰ সৈতে ফৰাচী বিপ্লৱ 1799 খ্ৰীষ্টাব্দত অন্ত হৈছিল।"
    }
   },
   {
@@ -70190,7 +70190,7 @@ module.exports = {
    "id": "world-history-240",
    "q": {
     "en": "Which revolution modernised Japan in the 19th century?",
-    "as": "১৯ শতিকাত কোন বিপ্লৱে জাপানক আধুনিকীকৰণ কৰিছিল?"
+    "as": "19 শতিকাত কোন বিপ্লৱে জাপানক আধুনিকীকৰণ কৰিছিল?"
    },
    "options": [
     {
@@ -70213,7 +70213,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The Meiji Restoration modernised Japan in the 19th century.",
-    "as": "মেইজি পুনৰুদ্ধাৰে ১৯ শতিকাত জাপানক আধুনিকীকৰণ কৰিছিল।"
+    "as": "মেইজি পুনৰুদ্ধাৰে 19 শতিকাত জাপানক আধুনিকীকৰণ কৰিছিল।"
    }
   },
   {
@@ -70225,32 +70225,32 @@ module.exports = {
    "options": [
     {
      "en": "1857 CE",
-     "as": "১৮৫৭ খ্ৰীষ্টাব্দ"
+     "as": "1857 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1885 CE",
-     "as": "১৮৮৫ খ্ৰীষ্টাব্দ"
+     "as": "1885 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1900 CE",
-     "as": "১৯০০ খ্ৰীষ্টাব্দ"
+     "as": "1900 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1868 CE",
-     "as": "১৮৬৮ খ্ৰীষ্টাব্দ"
+     "as": "1868 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Meiji Restoration took place in 1868 CE.",
-    "as": "মেইজি পুনৰুদ্ধাৰ ১৮৬৮ খ্ৰীষ্টাব্দত সংঘটিত হৈছিল।"
+    "as": "মেইজি পুনৰুদ্ধাৰ 1868 খ্ৰীষ্টাব্দত সংঘটিত হৈছিল।"
    }
   },
   {
    "id": "world-history-242",
    "q": {
     "en": "Which Chinese dynasty was overthrown in 1912?",
-    "as": "১৯১২ চনত কোন চীনা ৰাজবংশ উৎখাত কৰা হৈছিল?"
+    "as": "1912 চনত কোন চীনা ৰাজবংশ উৎখাত কৰা হৈছিল?"
    },
    "options": [
     {
@@ -70273,7 +70273,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "The Qing dynasty was overthrown in 1912.",
-    "as": "১৯১২ চনত চিং ৰাজবংশ উৎখাত কৰা হৈছিল।"
+    "as": "1912 চনত চিং ৰাজবংশ উৎখাত কৰা হৈছিল।"
    }
   },
   {
@@ -70345,25 +70345,25 @@ module.exports = {
    "options": [
     {
      "en": "1912 CE",
-     "as": "১৯১২ খ্ৰীষ্টাব্দ"
+     "as": "1912 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1945 CE",
-     "as": "১৯৪৫ খ্ৰীষ্টাব্দ"
+     "as": "1945 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1949 CE",
-     "as": "১৯৪৯ খ্ৰীষ্টাব্দ"
+     "as": "1949 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1950 CE",
-     "as": "১৯৫০ খ্ৰীষ্টাব্দ"
+     "as": "1950 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The People's Republic of China was founded in 1949 CE.",
-    "as": "চীন গণৰাজ্য ১৯৪৯ খ্ৰীষ্টাব্দত প্ৰতিষ্ঠা হৈছিল।"
+    "as": "চীন গণৰাজ্য 1949 খ্ৰীষ্টাব্দত প্ৰতিষ্ঠা হৈছিল।"
    }
   },
   {
@@ -70435,25 +70435,25 @@ module.exports = {
    "options": [
     {
      "en": "1990 CE",
-     "as": "১৯৯০ খ্ৰীষ্টাব্দ"
+     "as": "1990 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1994 CE",
-     "as": "১৯৯৪ খ্ৰীষ্টাব্দ"
+     "as": "1994 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1989 CE",
-     "as": "১৯৮৯ খ্ৰীষ্টাব্দ"
+     "as": "1989 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "2000 CE",
-     "as": "২০০০ খ্ৰীষ্টাব্দ"
+     "as": "2000 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Nelson Mandela became President of South Africa in 1994 CE.",
-    "as": "নেলছন মেণ্ডেলা ১৯৯৪ খ্ৰীষ্টাব্দত দক্ষিণ আফ্ৰিকাৰ ৰাষ্ট্ৰপতি হৈছিল।"
+    "as": "নেলছন মেণ্ডেলা 1994 খ্ৰীষ্টাব্দত দক্ষিণ আফ্ৰিকাৰ ৰাষ্ট্ৰপতি হৈছিল।"
    }
   },
   {
@@ -70525,25 +70525,25 @@ module.exports = {
    "options": [
     {
      "en": "The 1940s",
-     "as": "১৯৪০ৰ দশকত"
+     "as": "1940ৰ দশকত"
     },
     {
      "en": "The 1960s",
-     "as": "১৯৬০ৰ দশকত"
+     "as": "1960ৰ দশকত"
     },
     {
      "en": "The 1950s",
-     "as": "১৯৫০ৰ দশকত"
+     "as": "1950ৰ দশকত"
     },
     {
      "en": "The 1970s",
-     "as": "১৯৭০ৰ দশকত"
+     "as": "1970ৰ দশকত"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The Korean War was fought in the 1950s.",
-    "as": "কোৰিয়া যুদ্ধ ১৯৫০ৰ দশকত হৈছিল।"
+    "as": "কোৰিয়া যুদ্ধ 1950ৰ দশকত হৈছিল।"
    }
   },
   {
@@ -70825,25 +70825,25 @@ module.exports = {
    "options": [
     {
      "en": "1945 CE",
-     "as": "১৯৪৫ খ্ৰীষ্টাব্দ"
+     "as": "1945 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1989 CE",
-     "as": "১৯৮৯ খ্ৰীষ্টাব্দ"
+     "as": "1989 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1995 CE",
-     "as": "১৯৯৫ খ্ৰীষ্টাব্দ"
+     "as": "1995 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "2000 CE",
-     "as": "২০০০ খ্ৰীষ্টাব্দ"
+     "as": "2000 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The World Trade Organization was founded in 1995 CE.",
-    "as": "বিশ্ব বাণিজ্য সংস্থা ১৯৯৫ খ্ৰীষ্টাব্দত প্ৰতিষ্ঠা কৰা হৈছিল।"
+    "as": "বিশ্ব বাণিজ্য সংস্থা 1995 খ্ৰীষ্টাব্দত প্ৰতিষ্ঠা কৰা হৈছিল।"
    }
   },
   {
@@ -71065,25 +71065,25 @@ module.exports = {
    "options": [
     {
      "en": "1945 CE",
-     "as": "১৯৪৫ খ্ৰীষ্টাব্দ"
+     "as": "1945 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1948 CE",
-     "as": "১৯৪৮ খ্ৰীষ্টাব্দ"
+     "as": "1948 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1950 CE",
-     "as": "১৯৫০ খ্ৰীষ্টাব্দ"
+     "as": "1950 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1960 CE",
-     "as": "১৯৬০ খ্ৰীষ্টাব্দ"
+     "as": "1960 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The Universal Declaration of Human Rights was adopted in 1948 CE.",
-    "as": "মানৱ অধিকাৰৰ সৰ্বজনীন ঘোষণাপত্ৰ ১৯৪৮ খ্ৰীষ্টাব্দত গৃহীত হৈছিল।"
+    "as": "মানৱ অধিকাৰৰ সৰ্বজনীন ঘোষণাপত্ৰ 1948 খ্ৰীষ্টাব্দত গৃহীত হৈছিল।"
    }
   },
   {
@@ -71095,25 +71095,25 @@ module.exports = {
    "options": [
     {
      "en": "1919 CE",
-     "as": "১৯১৯ খ্ৰীষ্টাব্দ"
+     "as": "1919 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1920 CE",
-     "as": "১৯২০ খ্ৰীষ্টাব্দ"
+     "as": "1920 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1917 CE",
-     "as": "১৯১৭ খ্ৰীষ্টাব্দ"
+     "as": "1917 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1918 CE",
-     "as": "১৯১৮ খ্ৰীষ্টাব্দ"
+     "as": "1918 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The First World War ended with an armistice in 1918 CE.",
-    "as": "প্ৰথম বিশ্বযুদ্ধ ১৯১৮ খ্ৰীষ্টাব্দত যুদ্ধবিৰতিৰে অন্ত হৈছিল।"
+    "as": "প্ৰথম বিশ্বযুদ্ধ 1918 খ্ৰীষ্টাব্দত যুদ্ধবিৰতিৰে অন্ত হৈছিল।"
    }
   },
   {
@@ -71125,25 +71125,25 @@ module.exports = {
    "options": [
     {
      "en": "11 November",
-     "as": "১১ নৱেম্বৰ"
+     "as": "11 নৱেম্বৰ"
     },
     {
      "en": "11 December",
-     "as": "১১ ডিচেম্বৰ"
+     "as": "11 ডিচেম্বৰ"
     },
     {
      "en": "1 November",
-     "as": "১ নৱেম্বৰ"
+     "as": "1 নৱেম্বৰ"
     },
     {
      "en": "11 October",
-     "as": "১১ অক্টোবৰ"
+     "as": "11 অক্টোবৰ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Armistice Day is observed on 11 November.",
-    "as": "যুদ্ধবিৰতি দিৱস ১১ নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "যুদ্ধবিৰতি দিৱস 11 নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -71215,25 +71215,25 @@ module.exports = {
    "options": [
     {
      "en": "1989 CE",
-     "as": "১৯৮৯ খ্ৰীষ্টাব্দ"
+     "as": "1989 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1991 CE",
-     "as": "১৯৯১ খ্ৰীষ্টাব্দ"
+     "as": "1991 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1990 CE",
-     "as": "১৯৯০ খ্ৰীষ্টাব্দ"
+     "as": "1990 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1985 CE",
-     "as": "১৯৮৫ খ্ৰীষ্টাব্দ"
+     "as": "1985 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Germany was reunified in 1990 CE.",
-    "as": "জাৰ্মানী ১৯৯০ খ্ৰীষ্টাব্দত পুনৰ একত্ৰিত হৈছিল।"
+    "as": "জাৰ্মানী 1990 খ্ৰীষ্টাব্দত পুনৰ একত্ৰিত হৈছিল।"
    }
   },
   {
@@ -71605,25 +71605,25 @@ module.exports = {
    "options": [
     {
      "en": "1859 CE",
-     "as": "১৮৫৯ খ্ৰীষ্টাব্দ"
+     "as": "1859 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1875 CE",
-     "as": "১৮৭৫ খ্ৰীষ্টাব্দ"
+     "as": "1875 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1869 CE",
-     "as": "১৮৬৯ খ্ৰীষ্টাব্দ"
+     "as": "1869 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1900 CE",
-     "as": "১৯০০ খ্ৰীষ্টাব্দ"
+     "as": "1900 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The Suez Canal was opened in 1869 CE.",
-    "as": "চুৱেজ খাল ১৮৬৯ খ্ৰীষ্টাব্দত মুকলি কৰা হৈছিল।"
+    "as": "চুৱেজ খাল 1869 খ্ৰীষ্টাব্দত মুকলি কৰা হৈছিল।"
    }
   },
   {
@@ -71665,25 +71665,25 @@ module.exports = {
    "options": [
     {
      "en": "1904 CE",
-     "as": "১৯০৪ খ্ৰীষ্টাব্দ"
+     "as": "1904 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1920 CE",
-     "as": "১৯২০ খ্ৰীষ্টাব্দ"
+     "as": "1920 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1899 CE",
-     "as": "১৮৯৯ খ্ৰীষ্টাব্দ"
+     "as": "1899 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1914 CE",
-     "as": "১৯১৪ খ্ৰীষ্টাব্দ"
+     "as": "1914 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Panama Canal was opened in 1914 CE.",
-    "as": "পানামা খাল ১৯১৪ খ্ৰীষ্টাব্দত মুকলি কৰা হৈছিল।"
+    "as": "পানামা খাল 1914 খ্ৰীষ্টাব্দত মুকলি কৰা হৈছিল।"
    }
   },
   {
@@ -72200,7 +72200,7 @@ module.exports = {
    "id": "world-history-307",
    "q": {
     "en": "Who was the Arab traveller who visited India in the 14th century?",
-    "as": "১৪ শতিকাত ভাৰত ভ্ৰমণ কৰা আৰব পৰিব্ৰাজক কোন আছিল?"
+    "as": "14 শতিকাত ভাৰত ভ্ৰমণ কৰা আৰব পৰিব্ৰাজক কোন আছিল?"
    },
    "options": [
     {
@@ -72223,14 +72223,14 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Ibn Battuta, an Arab traveller, visited India in the 14th century.",
-    "as": "ইবনে বতুতা, এজন আৰব পৰিব্ৰাজক, ১৪ শতিকাত ভাৰত ভ্ৰমণ কৰিছিল।"
+    "as": "ইবনে বতুতা, এজন আৰব পৰিব্ৰাজক, 14 শতিকাত ভাৰত ভ্ৰমণ কৰিছিল।"
    }
   },
   {
    "id": "world-history-308",
    "q": {
     "en": "Who was the Italian traveller who visited India in the 13th century?",
-    "as": "১৩ শতিকাত ভাৰত ভ্ৰমণ কৰা ইটালীয় পৰিব্ৰাজক কোন আছিল?"
+    "as": "13 শতিকাত ভাৰত ভ্ৰমণ কৰা ইটালীয় পৰিব্ৰাজক কোন আছিল?"
    },
    "options": [
     {
@@ -72253,7 +72253,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Marco Polo, an Italian traveller, visited India in the 13th century.",
-    "as": "মাৰ্কো পোলো, এজন ইটালীয় পৰিব্ৰাজক, ১৩ শতিকাত ভাৰত ভ্ৰমণ কৰিছিল।"
+    "as": "মাৰ্কো পোলো, এজন ইটালীয় পৰিব্ৰাজক, 13 শতিকাত ভাৰত ভ্ৰমণ কৰিছিল।"
    }
   },
   {
@@ -72775,7 +72775,7 @@ module.exports = {
    "options": [
     {
      "en": "K2",
-     "as": "কে-২"
+     "as": "কে-2"
     },
     {
      "en": "Kanchenjunga",
@@ -73400,7 +73400,7 @@ module.exports = {
    "id": "world-history-347",
    "q": {
     "en": "Which document limited the power of the English king in 1215?",
-    "as": "১২১৫ চনত কোন দস্তাবেজে ইংৰাজ ৰজাৰ ক্ষমতা সীমাবদ্ধ কৰিছিল?"
+    "as": "1215 চনত কোন দস্তাবেজে ইংৰাজ ৰজাৰ ক্ষমতা সীমাবদ্ধ কৰিছিল?"
    },
    "options": [
     {
@@ -73423,7 +73423,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "The Magna Carta limited the power of the English king in 1215.",
-    "as": "মেগনা কাৰ্টাই ১২১৫ চনত ইংৰাজ ৰজাৰ ক্ষমতা সীমাবদ্ধ কৰিছিল।"
+    "as": "মেগনা কাৰ্টাই 1215 চনত ইংৰাজ ৰজাৰ ক্ষমতা সীমাবদ্ধ কৰিছিল।"
    }
   },
   {
@@ -73473,7 +73473,7 @@ module.exports = {
     },
     {
      "en": "The War of 1812",
-     "as": "১৮১২ চনৰ যুদ্ধ"
+     "as": "1812 চনৰ যুদ্ধ"
     },
     {
      "en": "The Seven Years' War",
@@ -73495,25 +73495,25 @@ module.exports = {
    "options": [
     {
      "en": "1865 CE",
-     "as": "১৮৬৫ খ্ৰীষ্টাব্দ"
+     "as": "1865 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1776 CE",
-     "as": "১৭৭৬ খ্ৰীষ্টাব্দ"
+     "as": "1776 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1857 CE",
-     "as": "১৮৫৭ খ্ৰীষ্টাব্দ"
+     "as": "1857 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1861 CE",
-     "as": "১৮৬১ খ্ৰীষ্টাব্দ"
+     "as": "1861 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The American Civil War began in 1861 CE.",
-    "as": "আমেৰিকান গৃহযুদ্ধ ১৮৬১ খ্ৰীষ্টাব্দত আৰম্ভ হৈছিল।"
+    "as": "আমেৰিকান গৃহযুদ্ধ 1861 খ্ৰীষ্টাব্দত আৰম্ভ হৈছিল।"
    }
   }
  ]

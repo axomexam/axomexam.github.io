@@ -22,7 +22,7 @@ for total, top in [(40, 12), (50, 18), (35, 9), (60, 25), (45, 31), (72, 40), (2
         f"{as_num(total)} জন ছাত্ৰৰ শ্ৰেণীত ৰবি ওপৰৰ পৰা {as_num(top)} তম। তলৰ পৰা তেওঁৰ স্থান কিমান?",
         v, [total - top, top, v + 1],
         f"Rank from bottom = total - rank from top + 1 = {total} - {top} + 1 = {v}.",
-        f"তলৰ পৰা স্থান = {as_num(total)} - {as_num(top)} + ১ = {as_num(v)}।")
+        f"তলৰ পৰা স্থান = {as_num(total)} - {as_num(top)} + 1 = {as_num(v)}।")
 
 # 2. total given both ranks
 for top, bottom in [(12, 15), (8, 20), (18, 10), (25, 6), (9, 32), (14, 21), (7, 44), (30, 11),
@@ -32,7 +32,7 @@ for top, bottom in [(12, 15), (8, 20), (18, 10), (25, 6), (9, 32), (14, 21), (7,
         f"এটা শাৰীত অমিত বাওঁফালৰ পৰা {as_num(top)} তম আৰু সোঁফালৰ পৰা {as_num(bottom)} তম। শাৰীত মুঠ কিমান জন?",
         v, [top + bottom, v + 1, v - 1],
         f"Total = rank from left + rank from right - 1 = {top} + {bottom} - 1 = {v}.",
-        f"মুঠ = {as_num(top)} + {as_num(bottom)} - ১ = {as_num(v)}।")
+        f"মুঠ = {as_num(top)} + {as_num(bottom)} - 1 = {as_num(v)}।")
 
 # 3. people between two ranks
 for a, b in [(7, 12), (5, 15), (9, 20), (3, 11), (14, 25), (8, 18), (6, 22), (11, 30),
@@ -42,7 +42,7 @@ for a, b in [(7, 12), (5, 15), (9, 20), (3, 11), (14, 25), (8, 18), (6, 22), (11
         f"এটা শাৰীত A বাওঁফালৰ পৰা {as_num(a)} তম আৰু B বাওঁফালৰ পৰা {as_num(b)} তম। তেওঁলোকৰ মাজত কিমান জন?",
         v, [b - a, b - a + 1, v + 2],
         f"People between = {b} - {a} - 1 = {v}.",
-        f"মাজত = {as_num(b)} - {as_num(a)} - ১ = {as_num(v)}।")
+        f"মাজত = {as_num(b)} - {as_num(a)} - 1 = {as_num(v)}।")
 
 # 4. after interchange
 for left, right, new_left in [(8, 12, 14), (10, 15, 18), (6, 20, 22), (12, 9, 16), (5, 18, 20),
@@ -52,7 +52,7 @@ for left, right, new_left in [(8, 12, 14), (10, 15, 18), (6, 20, 22), (12, 9, 16
         f"এটা শাৰীত A বাওঁফালৰ পৰা {as_num(left)} তম আৰু B সোঁফালৰ পৰা {as_num(right)} তম। স্থান সলনি কৰাৰ পিছত A বাওঁফালৰ পৰা {as_num(new_left)} তম হয়। শাৰীত মুঠ কিমান জন?",
         v, [new_left + right, v + 2, v - 2],
         f"A's new position from the left is B's old position, so total = {new_left} + {right} - 1 = {v}.",
-        f"A ৰ নতুন স্থান = B ৰ পুৰণি স্থান; মুঠ = {as_num(new_left)} + {as_num(right)} - ১ = {as_num(v)}।")
+        f"A ৰ নতুন স্থান = B ৰ পুৰণি স্থান; মুঠ = {as_num(new_left)} + {as_num(right)} - 1 = {as_num(v)}।")
 
 # 5. position from right given left and total
 for total, left in [(40, 15), (50, 22), (36, 9), (45, 30), (60, 41), (55, 17), (48, 24),
@@ -62,7 +62,7 @@ for total, left in [(40, 15), (50, 22), (36, 9), (45, 30), (60, 41), (55, 17), (
         f"{as_num(total)} জনৰ শাৰীত A বাওঁফালৰ পৰা {as_num(left)} তম। সোঁফালৰ পৰা তেওঁৰ স্থান কিমান?",
         v, [total - left, left, v + 2],
         f"Position from right = total - position from left + 1 = {total} - {left} + 1 = {v}.",
-        f"সোঁফালৰ পৰা স্থান = {as_num(total)} - {as_num(left)} + ১ = {as_num(v)}।")
+        f"সোঁফালৰ পৰা স্থান = {as_num(total)} - {as_num(left)} + 1 = {as_num(v)}।")
 
 # 6. rank from top given bottom and total
 for total, bottom in [(45, 20), (60, 17), (38, 25), (52, 9), (70, 44), (33, 12)]:
@@ -71,7 +71,7 @@ for total, bottom in [(45, 20), (60, 17), (38, 25), (52, 9), (70, 44), (33, 12)]
         f"{as_num(total)} জন ছাত্ৰৰ শ্ৰেণীত সীতা তলৰ পৰা {as_num(bottom)} তম। ওপৰৰ পৰা তেওঁৰ স্থান কিমান?",
         v, [total - bottom, bottom, v + 2],
         f"Rank from top = total - rank from bottom + 1 = {total} - {bottom} + 1 = {v}.",
-        f"ওপৰৰ পৰা স্থান = {as_num(total)} - {as_num(bottom)} + ১ = {as_num(v)}।")
+        f"ওপৰৰ পৰা স্থান = {as_num(total)} - {as_num(bottom)} + 1 = {as_num(v)}।")
 
 # 7. total from left, right and gap
 for left, right, gap in [(5, 8, 3), (4, 10, 5), (7, 6, 2), (3, 12, 6), (9, 5, 4), (6, 9, 2)]:

@@ -3,24 +3,24 @@
 module.exports = [
  [
   "In which year did the Revolt of 1857 begin?",
-  "১৮৫৭ চনৰ বিদ্ৰোহ কিমান চনত আৰম্ভ হৈছিল?",
+  "1857 চনৰ বিদ্ৰোহ কিমান চনত আৰম্ভ হৈছিল?",
   [
    "1857 CE",
-   "১৮৫৭ খ্ৰীষ্টাব্দ",
+   "1857 খ্ৰীষ্টাব্দ",
    "1858 CE",
-   "১৮৫৮ খ্ৰীষ্টাব্দ",
+   "1858 খ্ৰীষ্টাব্দ",
    "1856 CE",
-   "১৮৫৬ খ্ৰীষ্টাব্দ",
+   "1856 খ্ৰীষ্টাব্দ",
    "1859 CE",
-   "১৮৫৯ খ্ৰীষ্টাব্দ"
+   "1859 খ্ৰীষ্টাব্দ"
   ],
   0,
   "The Revolt of 1857 began in 1857 CE.",
-  "১৮৫৭ চনৰ বিদ্ৰোহ ১৮৫৭ খ্ৰীষ্টাব্দত আৰম্ভ হৈছিল।"
+  "1857 চনৰ বিদ্ৰোহ 1857 খ্ৰীষ্টাব্দত আৰম্ভ হৈছিল।"
  ],
  [
   "From where did the Revolt of 1857 begin?",
-  "১৮৫৭ চনৰ বিদ্ৰোহ ক'ৰ পৰা আৰম্ভ হৈছিল?",
+  "1857 চনৰ বিদ্ৰোহ ক'ৰ পৰা আৰম্ভ হৈছিল?",
   [
    "Meerut",
    "মিৰাট",
@@ -33,28 +33,28 @@ module.exports = [
   ],
   0,
   "The Revolt of 1857 began from Meerut.",
-  "১৮৫৭ চনৰ বিদ্ৰোহ মিৰাটৰ পৰা আৰম্ভ হৈছিল।"
+  "1857 চনৰ বিদ্ৰোহ মিৰাটৰ পৰা আৰম্ভ হৈছিল।"
  ],
  [
   "On which date did the Revolt of 1857 begin?",
-  "১৮৫৭ চনৰ বিদ্ৰোহ কোন তাৰিখে আৰম্ভ হৈছিল?",
+  "1857 চনৰ বিদ্ৰোহ কোন তাৰিখে আৰম্ভ হৈছিল?",
   [
    "10 May 1857",
-   "১০ মে' ১৮৫৭",
+   "10 মে' 1857",
    "15 August 1857",
-   "১৫ আগষ্ট ১৮৫৭",
+   "15 আগষ্ট 1857",
    "26 January 1857",
-   "২৬ জানুৱাৰী ১৮৫৭",
+   "26 জানুৱাৰী 1857",
    "1 November 1857",
-   "১ নৱেম্বৰ ১৮৫৭"
+   "1 নৱেম্বৰ 1857"
   ],
   0,
   "The Revolt of 1857 began on 10 May 1857.",
-  "১৮৫৭ চনৰ বিদ্ৰোহ ১০ মে' ১৮৫৭ তাৰিখে আৰম্ভ হৈছিল।"
+  "1857 চনৰ বিদ্ৰোহ 10 মে' 1857 তাৰিখে আৰম্ভ হৈছিল।"
  ],
  [
   "Who was the Mughal emperor during the Revolt of 1857?",
-  "১৮৫৭ চনৰ বিদ্ৰোহৰ সময়ত মোগল সম্ৰাট কোন আছিল?",
+  "1857 চনৰ বিদ্ৰোহৰ সময়ত মোগল সম্ৰাট কোন আছিল?",
   [
    "Bahadur Shah Zafar",
    "বাহাদুৰ শাহ জাফৰ",
@@ -67,11 +67,11 @@ module.exports = [
   ],
   0,
   "Bahadur Shah Zafar was the Mughal emperor during the Revolt of 1857.",
-  "বাহাদুৰ শাহ জাফৰ ১৮৫৭ চনৰ বিদ্ৰোহৰ সময়ত মোগল সম্ৰাট আছিল।"
+  "বাহাদুৰ শাহ জাফৰ 1857 চনৰ বিদ্ৰোহৰ সময়ত মোগল সম্ৰাট আছিল।"
  ],
  [
   "Who was proclaimed the leader of the Revolt of 1857 by the rebels?",
-  "বিদ্ৰোহীসকলে ১৮৫৭ চনৰ বিদ্ৰোহৰ নেতা হিচাপে কাক ঘোষণা কৰিছিল?",
+  "বিদ্ৰোহীসকলে 1857 চনৰ বিদ্ৰোহৰ নেতা হিচাপে কাক ঘোষণা কৰিছিল?",
   [
    "Bahadur Shah Zafar",
    "বাহাদুৰ শাহ জাফৰ",
@@ -84,11 +84,11 @@ module.exports = [
   ],
   0,
   "Bahadur Shah Zafar was proclaimed the leader of the Revolt of 1857.",
-  "বাহাদুৰ শাহ জাফৰক ১৮৫৭ চনৰ বিদ্ৰোহৰ নেতা হিচাপে ঘোষণা কৰা হৈছিল।"
+  "বাহাদুৰ শাহ জাফৰক 1857 চনৰ বিদ্ৰোহৰ নেতা হিচাপে ঘোষণা কৰা হৈছিল।"
  ],
  [
   "Who led the Revolt of 1857 in Kanpur?",
-  "কানপুৰত ১৮৫৭ চনৰ বিদ্ৰোহৰ নেতৃত্ব কোনে দিছিল?",
+  "কানপুৰত 1857 চনৰ বিদ্ৰোহৰ নেতৃত্ব কোনে দিছিল?",
   [
    "Nana Saheb",
    "নানা চাহেব",
@@ -101,11 +101,11 @@ module.exports = [
   ],
   0,
   "Nana Saheb led the Revolt of 1857 in Kanpur.",
-  "নানা চাহেবে কানপুৰত ১৮৫৭ চনৰ বিদ্ৰোহৰ নেতৃত্ব দিছিল।"
+  "নানা চাহেবে কানপুৰত 1857 চনৰ বিদ্ৰোহৰ নেতৃত্ব দিছিল।"
  ],
  [
   "Who led the Revolt of 1857 in Jhansi?",
-  "ঝাঁসীত ১৮৫৭ চনৰ বিদ্ৰোহৰ নেতৃত্ব কোনে দিছিল?",
+  "ঝাঁসীত 1857 চনৰ বিদ্ৰোহৰ নেতৃত্ব কোনে দিছিল?",
   [
    "Rani Lakshmibai",
    "ৰাণী লক্ষ্মীবাই",
@@ -118,11 +118,11 @@ module.exports = [
   ],
   0,
   "Rani Lakshmibai led the Revolt of 1857 in Jhansi.",
-  "ৰাণী লক্ষ্মীবাইয়ে ঝাঁসীত ১৮৫৭ চনৰ বিদ্ৰোহৰ নেতৃত্ব দিছিল।"
+  "ৰাণী লক্ষ্মীবাইয়ে ঝাঁসীত 1857 চনৰ বিদ্ৰোহৰ নেতৃত্ব দিছিল।"
  ],
  [
   "Who was the able general of Nana Saheb during the Revolt of 1857?",
-  "১৮৫৭ চনৰ বিদ্ৰোহত নানা চাহেবৰ দক্ষ সেনাপতি কোন আছিল?",
+  "1857 চনৰ বিদ্ৰোহত নানা চাহেবৰ দক্ষ সেনাপতি কোন আছিল?",
   [
    "Tantia Tope (a general)",
    "তান্তিয়া টোপে (এজন সেনাপতি)",
@@ -139,7 +139,7 @@ module.exports = [
  ],
  [
   "Who led the Revolt of 1857 in Lucknow?",
-  "লক্ষ্ণৌত ১৮৫৭ চনৰ বিদ্ৰোহৰ নেতৃত্ব কোনে দিছিল?",
+  "লক্ষ্ণৌত 1857 চনৰ বিদ্ৰোহৰ নেতৃত্ব কোনে দিছিল?",
   [
    "Begum Hazrat Mahal",
    "বেগম হজৰত মহল",
@@ -152,11 +152,11 @@ module.exports = [
   ],
   0,
   "Begum Hazrat Mahal led the Revolt of 1857 in Lucknow.",
-  "বেগম হজৰত মহলে লক্ষ্ণৌত ১৮৫৭ চনৰ বিদ্ৰোহৰ নেতৃত্ব দিছিল।"
+  "বেগম হজৰত মহলে লক্ষ্ণৌত 1857 চনৰ বিদ্ৰোহৰ নেতৃত্ব দিছিল।"
  ],
  [
   "Who led the Revolt of 1857 in Bihar?",
-  "বিহাৰত ১৮৫৭ চনৰ বিদ্ৰোহৰ নেতৃত্ব কোনে দিছিল?",
+  "বিহাৰত 1857 চনৰ বিদ্ৰোহৰ নেতৃত্ব কোনে দিছিল?",
   [
    "Kunwar Singh",
    "কুঞ্জৰ সিং",
@@ -169,11 +169,11 @@ module.exports = [
   ],
   0,
   "Kunwar Singh led the Revolt of 1857 in Bihar.",
-  "কুঞ্জৰ সিঙে বিহাৰত ১৮৫৭ চনৰ বিদ্ৰোহৰ নেতৃত্ব দিছিল।"
+  "কুঞ্জৰ সিঙে বিহাৰত 1857 চনৰ বিদ্ৰোহৰ নেতৃত্ব দিছিল।"
  ],
  [
   "Who led the Revolt of 1857 in Faizabad?",
-  "ফৈজাবাদত ১৮৫৭ চনৰ বিদ্ৰোহৰ নেতৃত্ব কোনে দিছিল?",
+  "ফৈজাবাদত 1857 চনৰ বিদ্ৰোহৰ নেতৃত্ব কোনে দিছিল?",
   [
    "Maulvi Ahmadullah Shah",
    "মৌলভী আহমদুল্লাহ শাহ",
@@ -186,11 +186,11 @@ module.exports = [
   ],
   0,
   "Maulvi Ahmadullah Shah led the Revolt of 1857 in Faizabad.",
-  "মৌলভী আহমদুল্লাহ শাহে ফৈজাবাদত ১৮৫৭ চনৰ বিদ্ৰোহৰ নেতৃত্ব দিছিল।"
+  "মৌলভী আহমদুল্লাহ শাহে ফৈজাবাদত 1857 চনৰ বিদ্ৰোহৰ নেতৃত্ব দিছিল।"
  ],
  [
   "Who was the Governor-General during the Revolt of 1857?",
-  "১৮৫৭ চনৰ বিদ্ৰোহৰ সময়ত গৱৰ্ণৰ-জেনেৰেল কোন আছিল?",
+  "1857 চনৰ বিদ্ৰোহৰ সময়ত গৱৰ্ণৰ-জেনেৰেল কোন আছিল?",
   [
    "Lord Canning",
    "লৰ্ড ক্যানিং",
@@ -203,11 +203,11 @@ module.exports = [
   ],
   0,
   "Lord Canning was the Governor-General during the Revolt of 1857.",
-  "লৰ্ড ক্যানিং ১৮৫৭ চনৰ বিদ্ৰোহৰ সময়ত গৱৰ্ণৰ-জেনেৰেল আছিল।"
+  "লৰ্ড ক্যানিং 1857 চনৰ বিদ্ৰোহৰ সময়ত গৱৰ্ণৰ-জেনেৰেল আছিল।"
  ],
  [
   "What was the immediate cause of the Revolt of 1857?",
-  "১৮৫৭ চনৰ বিদ্ৰোহৰ প্ৰত্যক্ষ কাৰণ কি আছিল?",
+  "1857 চনৰ বিদ্ৰোহৰ প্ৰত্যক্ষ কাৰণ কি আছিল?",
   [
    "The greased cartridges issue",
    "চৰ্বি লগোৱা কাৰ্তুজৰ বিষয়",
@@ -220,11 +220,11 @@ module.exports = [
   ],
   0,
   "The greased cartridges issue was the immediate cause of the Revolt of 1857.",
-  "চৰ্বি লগোৱা কাৰ্তুজৰ বিষয় ১৮৫৭ চনৰ বিদ্ৰোহৰ প্ৰত্যক্ষ কাৰণ আছিল।"
+  "চৰ্বি লগোৱা কাৰ্তুজৰ বিষয় 1857 চনৰ বিদ্ৰোহৰ প্ৰত্যক্ষ কাৰণ আছিল।"
  ],
  [
   "Which of the following was a political cause of the Revolt of 1857?",
-  "তলৰ কোনটো ১৮৫৭ চনৰ বিদ্ৰোহৰ এটা ৰাজনৈতিক কাৰণ আছিল?",
+  "তলৰ কোনটো 1857 চনৰ বিদ্ৰোহৰ এটা ৰাজনৈতিক কাৰণ আছিল?",
   [
    "The Doctrine of Lapse",
    "অপহৰণ নীতি",
@@ -237,11 +237,11 @@ module.exports = [
   ],
   0,
   "The Doctrine of Lapse was a political cause of the Revolt of 1857.",
-  "অপহৰণ নীতি ১৮৫৭ চনৰ বিদ্ৰোহৰ এটা ৰাজনৈতিক কাৰণ আছিল।"
+  "অপহৰণ নীতি 1857 চনৰ বিদ্ৰোহৰ এটা ৰাজনৈতিক কাৰণ আছিল।"
  ],
  [
   "Which of the following was an economic cause of the Revolt of 1857?",
-  "তলৰ কোনটো ১৮৫৭ চনৰ বিদ্ৰোহৰ এটা অৰ্থনৈতিক কাৰণ আছিল?",
+  "তলৰ কোনটো 1857 চনৰ বিদ্ৰোহৰ এটা অৰ্থনৈতিক কাৰণ আছিল?",
   [
    "The ruin of Indian handicrafts",
    "ভাৰতীয় হস্তশিল্পৰ ধ্বংস",
@@ -254,11 +254,11 @@ module.exports = [
   ],
   0,
   "The ruin of Indian handicrafts was an economic cause of the Revolt of 1857.",
-  "ভাৰতীয় হস্তশিল্পৰ ধ্বংস ১৮৫৭ চনৰ বিদ্ৰোহৰ এটা অৰ্থনৈতিক কাৰণ আছিল।"
+  "ভাৰতীয় হস্তশিল্পৰ ধ্বংস 1857 চনৰ বিদ্ৰোহৰ এটা অৰ্থনৈতিক কাৰণ আছিল।"
  ],
  [
   "Which of the following was a social cause of the Revolt of 1857?",
-  "তলৰ কোনটো ১৮৫৭ চনৰ বিদ্ৰোহৰ এটা সামাজিক কাৰণ আছিল?",
+  "তলৰ কোনটো 1857 চনৰ বিদ্ৰোহৰ এটা সামাজিক কাৰণ আছিল?",
   [
    "The fear of social reforms and conversion",
    "সামাজিক সংস্কাৰ আৰু ধৰ্মান্তৰৰ ভয়",
@@ -271,11 +271,11 @@ module.exports = [
   ],
   0,
   "The fear of social reforms and conversion was a social cause of the Revolt of 1857.",
-  "সামাজিক সংস্কাৰ আৰু ধৰ্মান্তৰৰ ভয় ১৮৫৭ চনৰ বিদ্ৰোহৰ এটা সামাজিক কাৰণ আছিল।"
+  "সামাজিক সংস্কাৰ আৰু ধৰ্মান্তৰৰ ভয় 1857 চনৰ বিদ্ৰোহৰ এটা সামাজিক কাৰণ আছিল।"
  ],
  [
   "Which of the following was a military cause of the Revolt of 1857?",
-  "তলৰ কোনটো ১৮৫৭ চনৰ বিদ্ৰোহৰ এটা সামৰিক কাৰণ আছিল?",
+  "তলৰ কোনটো 1857 চনৰ বিদ্ৰোহৰ এটা সামৰিক কাৰণ আছিল?",
   [
    "Discrimination against Indian soldiers",
    "ভাৰতীয় সৈনিকৰ প্ৰতি বৈষম্য",
@@ -288,11 +288,11 @@ module.exports = [
   ],
   0,
   "Discrimination against Indian soldiers was a military cause of the Revolt of 1857.",
-  "ভাৰতীয় সৈনিকৰ প্ৰতি বৈষম্য ১৮৫৭ চনৰ বিদ্ৰোহৰ এটা সামৰিক কাৰণ আছিল।"
+  "ভাৰতীয় সৈনিকৰ প্ৰতি বৈষম্য 1857 চনৰ বিদ্ৰোহৰ এটা সামৰিক কাৰণ আছিল।"
  ],
  [
   "Who called the Revolt of 1857 the 'First War of Indian Independence'?",
-  "১৮৫৭ চনৰ বিদ্ৰোহক 'ভাৰতীয় স্বাধীনতাৰ প্ৰথম যুদ্ধ' কেৱে কৈছিল?",
+  "1857 চনৰ বিদ্ৰোহক 'ভাৰতীয় স্বাধীনতাৰ প্ৰথম যুদ্ধ' কেৱে কৈছিল?",
   [
    "V. D. Savarkar",
    "ভি. ডি. সাভাৰকৰ",
@@ -305,11 +305,11 @@ module.exports = [
   ],
   0,
   "V. D. Savarkar called the Revolt of 1857 the First War of Indian Independence.",
-  "ভি. ডি. সাভাৰকৰে ১৮৫৭ চনৰ বিদ্ৰোহক ভাৰতীয় স্বাধীনতাৰ প্ৰথম যুদ্ধ বুলি কৈছিল।"
+  "ভি. ডি. সাভাৰকৰে 1857 চনৰ বিদ্ৰোহক ভাৰতীয় স্বাধীনতাৰ প্ৰথম যুদ্ধ বুলি কৈছিল।"
  ],
  [
   "What happened to the East India Company's rule after the Revolt of 1857?",
-  "১৮৫৭ চনৰ বিদ্ৰোহৰ পিছত ইষ্ট ইণ্ডিয়া কোম্পানীৰ শাসনৰ কি হৈছিল?",
+  "1857 চনৰ বিদ্ৰোহৰ পিছত ইষ্ট ইণ্ডিয়া কোম্পানীৰ শাসনৰ কি হৈছিল?",
   [
    "The end of the East India Company's rule",
    "ইষ্ট ইণ্ডিয়া কোম্পানীৰ শাসনৰ অন্ত",
@@ -318,15 +318,15 @@ module.exports = [
    "The partition of India",
    "ভাৰত বিভাজন",
    "The end of the Mughal dynasty in 1526",
-   "১৫২৬ চনত মোগল বংশৰ অন্ত"
+   "1526 চনত মোগল বংশৰ অন্ত"
   ],
   0,
   "The end of the East India Company's rule was a result of the Revolt of 1857.",
-  "ইষ্ট ইণ্ডিয়া কোম্পানীৰ শাসনৰ অন্ত ১৮৫৭ চনৰ বিদ্ৰোহৰ এটা ফলাফল আছিল।"
+  "ইষ্ট ইণ্ডিয়া কোম্পানীৰ শাসনৰ অন্ত 1857 চনৰ বিদ্ৰোহৰ এটা ফলাফল আছিল।"
  ],
  [
   "What happened to the Mughal Empire after the Revolt of 1857?",
-  "১৮৫৭ চনৰ বিদ্ৰোহৰ পিছত মোগল সাম্ৰাজ্যৰ কি হৈছিল?",
+  "1857 চনৰ বিদ্ৰোহৰ পিছত মোগল সাম্ৰাজ্যৰ কি হৈছিল?",
   [
    "The end of the Mughal Empire",
    "মোগল সাম্ৰাজ্যৰ অন্ত",
@@ -339,11 +339,11 @@ module.exports = [
   ],
   0,
   "The end of the Mughal Empire was a result of the Revolt of 1857.",
-  "মোগল সাম্ৰাজ্যৰ অন্ত ১৮৫৭ চনৰ বিদ্ৰোহৰ এটা ফলাফল আছিল।"
+  "মোগল সাম্ৰাজ্যৰ অন্ত 1857 চনৰ বিদ্ৰোহৰ এটা ফলাফল আছিল।"
  ],
  [
   "What change was made in the British army after the Revolt of 1857?",
-  "১৮৫৭ চনৰ বিদ্ৰোহৰ পিছত ব্ৰিটিছ সেনাত কি পৰিৱৰ্তন কৰা হৈছিল?",
+  "1857 চনৰ বিদ্ৰোহৰ পিছত ব্ৰিটিছ সেনাত কি পৰিৱৰ্তন কৰা হৈছিল?",
   [
    "The reorganisation of the army",
    "সেনাৰ পুনৰ্গঠন",
@@ -356,11 +356,11 @@ module.exports = [
   ],
   0,
   "The reorganisation of the army was a result of the Revolt of 1857.",
-  "সেনাৰ পুনৰ্গঠন ১৮৫৭ চনৰ বিদ্ৰোহৰ এটা ফলাফল আছিল।"
+  "সেনাৰ পুনৰ্গঠন 1857 চনৰ বিদ্ৰোহৰ এটা ফলাফল আছিল।"
  ],
  [
   "What administrative policy did the British adopt after the Revolt of 1857?",
-  "১৮৫৭ চনৰ বিদ্ৰোহৰ পিছত ব্ৰিটিছে কি প্ৰশাসনিক নীতি গ্ৰহণ কৰিছিল?",
+  "1857 চনৰ বিদ্ৰোহৰ পিছত ব্ৰিটিছে কি প্ৰশাসনিক নীতি গ্ৰহণ কৰিছিল?",
   [
    "The policy of divide and rule",
    "ভাগ কৰি শাসন কৰাৰ নীতি",
@@ -373,11 +373,11 @@ module.exports = [
   ],
   0,
   "The policy of divide and rule was a result of the Revolt of 1857.",
-  "ভাগ কৰি শাসন কৰাৰ নীতি ১৮৫৭ চনৰ বিদ্ৰোহৰ এটা ফলাফল আছিল।"
+  "ভাগ কৰি শাসন কৰাৰ নীতি 1857 চনৰ বিদ্ৰোহৰ এটা ফলাফল আছিল।"
  ],
  [
   "What religious policy did the British adopt after the Revolt of 1857?",
-  "১৮৫৭ চনৰ বিদ্ৰোহৰ পিছত ব্ৰিটিছে কি ধৰ্মীয় নীতি গ্ৰহণ কৰিছিল?",
+  "1857 চনৰ বিদ্ৰোহৰ পিছত ব্ৰিটিছে কি ধৰ্মীয় নীতি গ্ৰহণ কৰিছিল?",
   [
    "The promise of religious non-interference",
    "ধৰ্মীয় অহস্তক্ষেপৰ প্ৰতিশ্ৰুতি",
@@ -390,7 +390,7 @@ module.exports = [
   ],
   0,
   "The promise of religious non-interference was a result of the Revolt of 1857.",
-  "ধৰ্মীয় অহস্তক্ষেপৰ প্ৰতিশ্ৰুতি ১৮৫৭ চনৰ বিদ্ৰোহৰ এটা ফলাফল আছিল।"
+  "ধৰ্মীয় অহস্তক্ষেপৰ প্ৰতিশ্ৰুতি 1857 চনৰ বিদ্ৰোহৰ এটা ফলাফল আছিল।"
  ],
  [
   "Which Viceroy is known for the Ilbert Bill controversy?",
@@ -445,7 +445,7 @@ module.exports = [
  ],
  [
   "Which Viceroy held the Delhi Durbar of 1877?",
-  "১৮৭৭ চনৰ দিল্লী দৰবাৰ কোন ভাইচৰয়ে অনুষ্ঠিত কৰিছিল?",
+  "1877 চনৰ দিল্লী দৰবাৰ কোন ভাইচৰয়ে অনুষ্ঠিত কৰিছিল?",
   [
    "Lord Lytton",
    "লৰ্ড লিটন",
@@ -458,7 +458,7 @@ module.exports = [
   ],
   0,
   "Lord Lytton held the Delhi Durbar of 1877.",
-  "লৰ্ড লিটনে ১৮৭৭ চনৰ দিল্লী দৰবাৰ অনুষ্ঠিত কৰিছিল।"
+  "লৰ্ড লিটনে 1877 চনৰ দিল্লী দৰবাৰ অনুষ্ঠিত কৰিছিল।"
  ],
  [
   "Which Viceroy is associated with the Vernacular Press Act?",
@@ -492,7 +492,7 @@ module.exports = [
   ],
   0,
   "Lord Curzon partitioned Bengal in 1905.",
-  "লৰ্ড কাৰ্জনে ১৯০৫ চনত বংগ বিভাজন কৰিছিল।"
+  "লৰ্ড কাৰ্জনে 1905 চনত বংগ বিভাজন কৰিছিল।"
  ],
  [
   "Which Viceroy announced the partition of Bengal?",
@@ -526,7 +526,7 @@ module.exports = [
   ],
   0,
   "Lord Hardinge shifted the capital from Calcutta to Delhi in 1911.",
-  "লৰ্ড হাৰ্ডিঙে ১৯১১ চনত ৰাজধানী কলিকতাৰ পৰা দিল্লীলৈ স্থানান্তৰ কৰিছিল।"
+  "লৰ্ড হাৰ্ডিঙে 1911 চনত ৰাজধানী কলিকতাৰ পৰা দিল্লীলৈ স্থানান্তৰ কৰিছিল।"
  ],
  [
   "Which Viceroy was associated with the Rowlatt Act?",
@@ -584,17 +584,17 @@ module.exports = [
   "চাইমন কমিছন কিমান চনত ভাৰতলৈ আহিছিল?",
   [
    "1928 CE",
-   "১৯২৮ খ্ৰীষ্টাব্দ",
+   "1928 খ্ৰীষ্টাব্দ",
    "1919 CE",
-   "১৯১৯ খ্ৰীষ্টাব্দ",
+   "1919 খ্ৰীষ্টাব্দ",
    "1930 CE",
-   "১৯৩০ খ্ৰীষ্টাব্দ",
+   "1930 খ্ৰীষ্টাব্দ",
    "1935 CE",
-   "১৯৩৫ খ্ৰীষ্টাব্দ"
+   "1935 খ্ৰীষ্টাব্দ"
   ],
   0,
   "The Simon Commission came to India in 1928 CE.",
-  "চাইমন কমিছন ১৯২৮ খ্ৰীষ্টাব্দত ভাৰতলৈ আহিছিল।"
+  "চাইমন কমিছন 1928 খ্ৰীষ্টাব্দত ভাৰতলৈ আহিছিল।"
  ],
  [
   "Who was killed during the protest against the Simon Commission?",
@@ -632,7 +632,7 @@ module.exports = [
  ],
  [
   "Who announced the Communal Award in August 1932?",
-  "১৯৩২ চনৰ আগষ্টত সাম্প্ৰদায়িক বঁটা কোনে ঘোষণা কৰিছিল?",
+  "1932 চনৰ আগষ্টত সাম্প্ৰদায়িক বঁটা কোনে ঘোষণা কৰিছিল?",
   [
    "Ramsay MacDonald, the British Prime Minister",
    "ৰামছে মেকডনাল্ড, ব্ৰিটিছ প্ৰধানমন্ত্ৰী",
@@ -645,7 +645,7 @@ module.exports = [
   ],
   0,
   "The Communal Award was announced in 1932 by Ramsay MacDonald.",
-  "সাম্প্ৰদায়িক পুৰস্কাৰ ১৯৩২ চনত ৰেমচে মেকডনাল্ডে ঘোষণা কৰিছিল।"
+  "সাম্প্ৰদায়িক পুৰস্কাৰ 1932 চনত ৰেমচে মেকডনাল্ডে ঘোষণা কৰিছিল।"
  ],
  [
   "Which Viceroy was in office during the Quit India Movement?",
@@ -700,7 +700,7 @@ module.exports = [
  ],
  [
   "Which conference was held in 1945 to discuss the Wavell Plan?",
-  "ৱেভেল পৰিকল্পনা আলোচনাৰ বাবে ১৯৪৫ চনত কোন সন্মিলন অনুষ্ঠিত হৈছিল?",
+  "ৱেভেল পৰিকল্পনা আলোচনাৰ বাবে 1945 চনত কোন সন্মিলন অনুষ্ঠিত হৈছিল?",
   [
    "The Simla Conference",
    "চিমলা সন্মিলন",
@@ -713,11 +713,11 @@ module.exports = [
   ],
   0,
   "The Simla Conference was held in 1945 to discuss the Wavell Plan.",
-  "ৱেভেল পৰিকল্পনা আলোচনাৰ বাবে ১৯৪৫ চনত চিমলা সন্মিলন অনুষ্ঠিত হৈছিল।"
+  "ৱেভেল পৰিকল্পনা আলোচনাৰ বাবে 1945 চনত চিমলা সন্মিলন অনুষ্ঠিত হৈছিল।"
  ],
  [
   "Which mission came to India in 1946 to discuss transfer of power?",
-  "ক্ষমতা হস্তান্তৰ আলোচনাৰ বাবে ১৯৪৬ চনত কোন মিছন ভাৰতলৈ আহিছিল?",
+  "ক্ষমতা হস্তান্তৰ আলোচনাৰ বাবে 1946 চনত কোন মিছন ভাৰতলৈ আহিছিল?",
   [
    "The Cabinet Mission",
    "কেবিনেট মিছন",
@@ -730,11 +730,11 @@ module.exports = [
   ],
   0,
   "The Cabinet Mission came to India in 1946 to discuss the transfer of power.",
-  "ক্ষমতা হস্তান্তৰ আলোচনাৰ বাবে ১৯৪৬ চনত কেবিনেট মিছন ভাৰতলৈ আহিছিল।"
+  "ক্ষমতা হস্তান্তৰ আলোচনাৰ বাবে 1946 চনত কেবিনেট মিছন ভাৰতলৈ আহিছিল।"
  ],
  [
   "Which mission came to India in 1942 during the Second World War?",
-  "দ্বিতীয় বিশ্বযুদ্ধৰ সময়ত ১৯৪২ চনত কোন মিছন ভাৰতলৈ আহিছিল?",
+  "দ্বিতীয় বিশ্বযুদ্ধৰ সময়ত 1942 চনত কোন মিছন ভাৰতলৈ আহিছিল?",
   [
    "The Cripps Mission",
    "ক্ৰিপছ মিছন",
@@ -747,7 +747,7 @@ module.exports = [
   ],
   0,
   "The Cripps Mission came to India in 1942 during the Second World War.",
-  "দ্বিতীয় বিশ্বযুদ্ধৰ সময়ত ১৯৪২ চনত ক্ৰিপছ মিছন ভাৰতলৈ আহিছিল।"
+  "দ্বিতীয় বিশ্বযুদ্ধৰ সময়ত 1942 চনত ক্ৰিপছ মিছন ভাৰতলৈ আহিছিল।"
  ],
  [
   "Who led the Cripps Mission?",
@@ -788,17 +788,17 @@ module.exports = [
   "ভাৰতীয় জাতীয় সেনাৰ বিচাৰ কিমান চনত অনুষ্ঠিত হৈছিল?",
   [
    "1945 CE",
-   "১৯৪৫ খ্ৰীষ্টাব্দ",
+   "1945 খ্ৰীষ্টাব্দ",
    "1942 CE",
-   "১৯৪২ খ্ৰীষ্টাব্দ",
+   "1942 খ্ৰীষ্টাব্দ",
    "1946 CE",
-   "১৯৪৬ খ্ৰীষ্টাব্দ",
+   "1946 খ্ৰীষ্টাব্দ",
    "1947 CE",
-   "১৯৪৭ খ্ৰীষ্টাব্দ"
+   "1947 খ্ৰীষ্টাব্দ"
   ],
   0,
   "The Indian National Army trial was held in 1945 CE at the Red Fort.",
-  "ভাৰতীয় জাতীয় সেনাৰ বিচাৰ ১৯৪৫ খ্ৰীষ্টাব্দত লাল কিলাত অনুষ্ঠিত হৈছিল।"
+  "ভাৰতীয় জাতীয় সেনাৰ বিচাৰ 1945 খ্ৰীষ্টাব্দত লাল কিলাত অনুষ্ঠিত হৈছিল।"
  ],
  [
   "Who defended the INA soldiers during their trial?",
@@ -819,7 +819,7 @@ module.exports = [
  ],
  [
   "Which naval mutiny took place in 1946?",
-  "১৯৪৬ চনত কোন নৌ বিদ্ৰোহ সংঘটিত হৈছিল?",
+  "1946 চনত কোন নৌ বিদ্ৰোহ সংঘটিত হৈছিল?",
   [
    "The Royal Indian Navy mutiny",
    "ৰয়েল ইণ্ডিয়ান নেভি বিদ্ৰোহ",
@@ -832,7 +832,7 @@ module.exports = [
   ],
   0,
   "The Royal Indian Navy mutiny took place in 1946.",
-  "ৰয়েল ইণ্ডিয়ান নেভি বিদ্ৰোহ ১৯৪৬ চনত সংঘটিত হৈছিল।"
+  "ৰয়েল ইণ্ডিয়ান নেভি বিদ্ৰোহ 1946 চনত সংঘটিত হৈছিল।"
  ],
  [
   "Who was the last Viceroy of India?",
@@ -856,170 +856,170 @@ module.exports = [
   "কোন আইনে ভাৰতৰ ৰাজ্য সচিবৰ পদ সৃষ্টি কৰিছিল?",
   [
    "The Government of India Act 1858",
-   "১৮৫৮ চনৰ ভাৰত শাসন আইন",
+   "1858 চনৰ ভাৰত শাসন আইন",
    "The Indian Councils Act 1861",
-   "১৮৬১ চনৰ ভাৰতীয় পৰিষদ আইন",
+   "1861 চনৰ ভাৰতীয় পৰিষদ আইন",
    "The Indian Councils Act 1892",
-   "১৮৯২ চনৰ ভাৰতীয় পৰিষদ আইন",
+   "1892 চনৰ ভাৰতীয় পৰিষদ আইন",
    "The Indian Councils Act 1909",
-   "১৯০৯ চনৰ ভাৰতীয় পৰিষদ আইন"
+   "1909 চনৰ ভাৰতীয় পৰিষদ আইন"
   ],
   0,
   "The Government of India Act 1858 created the office of the Secretary of State for India.",
-  "১৮৫৮ চনৰ ভাৰত শাসন আইনে ভাৰতৰ ৰাজ্য সচিবৰ পদ সৃষ্টি কৰিছিল।"
+  "1858 চনৰ ভাৰত শাসন আইনে ভাৰতৰ ৰাজ্য সচিবৰ পদ সৃষ্টি কৰিছিল।"
  ],
  [
   "Which Act introduced the portfolio system?",
   "কোন আইনে দপ্তৰ ব্যৱস্থা প্ৰৱৰ্তন কৰিছিল?",
   [
    "The Indian Councils Act 1861",
-   "১৮৬১ চনৰ ভাৰতীয় পৰিষদ আইন",
+   "1861 চনৰ ভাৰতীয় পৰিষদ আইন",
    "The Indian Councils Act 1892",
-   "১৮৯২ চনৰ ভাৰতীয় পৰিষদ আইন",
+   "1892 চনৰ ভাৰতীয় পৰিষদ আইন",
    "The Indian Councils Act 1909",
-   "১৯০৯ চনৰ ভাৰতীয় পৰিষদ আইন",
+   "1909 চনৰ ভাৰতীয় পৰিষদ আইন",
    "The Government of India Act 1858",
-   "১৮৫৮ চনৰ ভাৰত শাসন আইন"
+   "1858 চনৰ ভাৰত শাসন আইন"
   ],
   0,
   "The Indian Councils Act 1861 introduced the portfolio system.",
-  "১৮৬১ চনৰ ভাৰতীয় পৰিষদ আইনে দপ্তৰ ব্যৱস্থা প্ৰৱৰ্তন কৰিছিল।"
+  "1861 চনৰ ভাৰতীয় পৰিষদ আইনে দপ্তৰ ব্যৱস্থা প্ৰৱৰ্তন কৰিছিল।"
  ],
  [
   "Which Act introduced the principle of election in India?",
   "কোন আইনে ভাৰতত নিৰ্বাচনৰ নীতি প্ৰৱৰ্তন কৰিছিল?",
   [
    "The Indian Councils Act 1892",
-   "১৮৯২ চনৰ ভাৰতীয় পৰিষদ আইন",
+   "1892 চনৰ ভাৰতীয় পৰিষদ আইন",
    "The Indian Councils Act 1861",
-   "১৮৬১ চনৰ ভাৰতীয় পৰিষদ আইন",
+   "1861 চনৰ ভাৰতীয় পৰিষদ আইন",
    "The Indian Councils Act 1909",
-   "১৯০৯ চনৰ ভাৰতীয় পৰিষদ আইন",
+   "1909 চনৰ ভাৰতীয় পৰিষদ আইন",
    "The Government of India Act 1858",
-   "১৮৫৮ চনৰ ভাৰত শাসন আইন"
+   "1858 চনৰ ভাৰত শাসন আইন"
   ],
   0,
   "The Indian Councils Act 1892 introduced the principle of election in India.",
-  "১৮৯২ চনৰ ভাৰতীয় পৰিষদ আইনে ভাৰতত নিৰ্বাচনৰ নীতি প্ৰৱৰ্তন কৰিছিল।"
+  "1892 চনৰ ভাৰতীয় পৰিষদ আইনে ভাৰতত নিৰ্বাচনৰ নীতি প্ৰৱৰ্তন কৰিছিল।"
  ],
  [
   "Which Act is also known as the Morley-Minto Reforms?",
   "কোন আইন মৰ্লে-মিণ্টো সংস্কাৰ হিচাপে জনা যায়?",
   [
    "The Indian Councils Act 1909",
-   "১৯০৯ চনৰ ভাৰতীয় পৰিষদ আইন",
+   "1909 চনৰ ভাৰতীয় পৰিষদ আইন",
    "The Indian Councils Act 1892",
-   "১৮৯২ চনৰ ভাৰতীয় পৰিষদ আইন",
+   "1892 চনৰ ভাৰতীয় পৰিষদ আইন",
    "The Indian Councils Act 1861",
-   "১৮৬১ চনৰ ভাৰতীয় পৰিষদ আইন",
+   "1861 চনৰ ভাৰতীয় পৰিষদ আইন",
    "The Government of India Act 1919",
-   "১৯১৯ চনৰ ভাৰত শাসন আইন"
+   "1919 চনৰ ভাৰত শাসন আইন"
   ],
   0,
   "The Indian Councils Act 1909 is also known as the Morley-Minto Reforms.",
-  "১৯০৯ চনৰ ভাৰতীয় পৰিষদ আইন মৰ্লে-মিণ্টো সংস্কাৰ হিচাপে জনা যায়।"
+  "1909 চনৰ ভাৰতীয় পৰিষদ আইন মৰ্লে-মিণ্টো সংস্কাৰ হিচাপে জনা যায়।"
  ],
  [
   "Which Act is also known as the Montagu-Chelmsford Reforms?",
   "কোন আইন মন্টেগু-চেমছফৰ্ড সংস্কাৰ হিচাপে জনা যায়?",
   [
    "The Government of India Act 1919",
-   "১৯১৯ চনৰ ভাৰত শাসন আইন",
+   "1919 চনৰ ভাৰত শাসন আইন",
    "The Indian Councils Act 1909",
-   "১৯০৯ চনৰ ভাৰতীয় পৰিষদ আইন",
+   "1909 চনৰ ভাৰতীয় পৰিষদ আইন",
    "The Government of India Act 1935",
-   "১৯৩৫ চনৰ ভাৰত শাসন আইন",
+   "1935 চনৰ ভাৰত শাসন আইন",
    "The Indian Independence Act 1947",
-   "১৯৪৭ চনৰ ভাৰত স্বাধীনতা আইন"
+   "1947 চনৰ ভাৰত স্বাধীনতা আইন"
   ],
   0,
   "The Government of India Act 1919 is also known as the Montagu-Chelmsford Reforms.",
-  "১৯১৯ চনৰ ভাৰত শাসন আইন মন্টেগু-চেমছফৰ্ড সংস্কাৰ হিচাপে জনা যায়।"
+  "1919 চনৰ ভাৰত শাসন আইন মন্টেগু-চেমছফৰ্ড সংস্কাৰ হিচাপে জনা যায়।"
  ],
  [
   "Which Act introduced the bicameral legislature at the centre?",
   "কোন আইনে কেন্দ্ৰত দ্বিকক্ষীয় বিধানমণ্ডল প্ৰৱৰ্তন কৰিছিল?",
   [
    "The Government of India Act 1919",
-   "১৯১৯ চনৰ ভাৰত শাসন আইন",
+   "1919 চনৰ ভাৰত শাসন আইন",
    "The Indian Councils Act 1909",
-   "১৯০৯ চনৰ ভাৰতীয় পৰিষদ আইন",
+   "1909 চনৰ ভাৰতীয় পৰিষদ আইন",
    "The Indian Councils Act 1892",
-   "১৮৯২ চনৰ ভাৰতীয় পৰিষদ আইন",
+   "1892 চনৰ ভাৰতীয় পৰিষদ আইন",
    "The Government of India Act 1858",
-   "১৮৫৮ চনৰ ভাৰত শাসন আইন"
+   "1858 চনৰ ভাৰত শাসন আইন"
   ],
   0,
   "The Government of India Act 1919 introduced the bicameral legislature at the centre.",
-  "১৯১৯ চনৰ ভাৰত শাসন আইনে কেন্দ্ৰত দ্বিকক্ষীয় বিধানমণ্ডল প্ৰৱৰ্তন কৰিছিল।"
+  "1919 চনৰ ভাৰত শাসন আইনে কেন্দ্ৰত দ্বিকক্ষীয় বিধানমণ্ডল প্ৰৱৰ্তন কৰিছিল।"
  ],
  [
   "Which Act provided for a Federal Court in India?",
   "কোন আইনে ভাৰতত সংঘীয় ন্যায়ালয়ৰ ব্যৱস্থা কৰিছিল?",
   [
    "The Government of India Act 1935",
-   "১৯৩৫ চনৰ ভাৰত শাসন আইন",
+   "1935 চনৰ ভাৰত শাসন আইন",
    "The Government of India Act 1919",
-   "১৯১৯ চনৰ ভাৰত শাসন আইন",
+   "1919 চনৰ ভাৰত শাসন আইন",
    "The Indian Councils Act 1909",
-   "১৯০৯ চনৰ ভাৰতীয় পৰিষদ আইন",
+   "1909 চনৰ ভাৰতীয় পৰিষদ আইন",
    "The Indian Independence Act 1947",
-   "১৯৪৭ চনৰ ভাৰত স্বাধীনতা আইন"
+   "1947 চনৰ ভাৰত স্বাধীনতা আইন"
   ],
   0,
   "The Government of India Act 1935 provided for a Federal Court in India.",
-  "১৯৩৫ চনৰ ভাৰত শাসন আইনে ভাৰতত সংঘীয় ন্যায়ালয়ৰ ব্যৱস্থা কৰিছিল।"
+  "1935 চনৰ ভাৰত শাসন আইনে ভাৰতত সংঘীয় ন্যায়ালয়ৰ ব্যৱস্থা কৰিছিল।"
  ],
  [
   "Which Act was the basis of the Indian Constitution?",
   "কোন আইন ভাৰতৰ সংবিধানৰ আধাৰ আছিল?",
   [
    "The Government of India Act 1935",
-   "১৯৩৫ চনৰ ভাৰত শাসন আইন",
+   "1935 চনৰ ভাৰত শাসন আইন",
    "The Government of India Act 1919",
-   "১৯১৯ চনৰ ভাৰত শাসন আইন",
+   "1919 চনৰ ভাৰত শাসন আইন",
    "The Indian Councils Act 1909",
-   "১৯০৯ চনৰ ভাৰতীয় পৰিষদ আইন",
+   "1909 চনৰ ভাৰতীয় পৰিষদ আইন",
    "The Indian Independence Act 1947",
-   "১৯৪৭ চনৰ ভাৰত স্বাধীনতা আইন"
+   "1947 চনৰ ভাৰত স্বাধীনতা আইন"
   ],
   0,
   "The Government of India Act 1935 was the basis of the Indian Constitution.",
-  "১৯৩৫ চনৰ ভাৰত শাসন আইন ভাৰতৰ সংবিধানৰ আধাৰ আছিল।"
+  "1935 চনৰ ভাৰত শাসন আইন ভাৰতৰ সংবিধানৰ আধাৰ আছিল।"
  ],
  [
   "Which Act provided for the partition of India?",
   "কোন আইনে ভাৰত বিভাজনৰ ব্যৱস্থা কৰিছিল?",
   [
    "The Indian Independence Act 1947",
-   "১৯৪৭ চনৰ ভাৰত স্বাধীনতা আইন",
+   "1947 চনৰ ভাৰত স্বাধীনতা আইন",
    "The Government of India Act 1935",
-   "১৯৩৫ চনৰ ভাৰত শাসন আইন",
+   "1935 চনৰ ভাৰত শাসন আইন",
    "The Government of India Act 1919",
-   "১৯১৯ চনৰ ভাৰত শাসন আইন",
+   "1919 চনৰ ভাৰত শাসন আইন",
    "The Indian Councils Act 1909",
-   "১৯০৯ চনৰ ভাৰতীয় পৰিষদ আইন"
+   "1909 চনৰ ভাৰতীয় পৰিষদ আইন"
   ],
   0,
   "The Indian Independence Act 1947 provided for the partition of India.",
-  "১৯৪৭ চনৰ ভাৰত স্বাধীনতা আইনে ভাৰত বিভাজনৰ ব্যৱস্থা কৰিছিল।"
+  "1947 চনৰ ভাৰত স্বাধীনতা আইনে ভাৰত বিভাজনৰ ব্যৱস্থা কৰিছিল।"
  ],
  [
   "In which year was the Indian Independence Act passed?",
   "ভাৰত স্বাধীনতা আইন কিমান চনত গৃহীত হৈছিল?",
   [
    "1947 CE",
-   "১৯৪৭ খ্ৰীষ্টাব্দ",
+   "1947 খ্ৰীষ্টাব্দ",
    "1946 CE",
-   "১৯৪৬ খ্ৰীষ্টাব্দ",
+   "1946 খ্ৰীষ্টাব্দ",
    "1935 CE",
-   "১৯৩৫ খ্ৰীষ্টাব্দ",
+   "1935 খ্ৰীষ্টাব্দ",
    "1919 CE",
-   "১৯১৯ খ্ৰীষ্টাব্দ"
+   "1919 খ্ৰীষ্টাব্দ"
   ],
   0,
   "The Indian Independence Act was passed in 1947 CE.",
-  "ভাৰত স্বাধীনতা আইন ১৯৪৭ খ্ৰীষ্টাব্দত গৃহীত হৈছিল।"
+  "ভাৰত স্বাধীনতা আইন 1947 খ্ৰীষ্টাব্দত গৃহীত হৈছিল।"
  ],
  [
   "Who was the last British Prime Minister to deal with Indian independence?",
@@ -1040,7 +1040,7 @@ module.exports = [
  ],
  [
   "Which of the following was a feature of the Indian Councils Act 1861?",
-  "তলৰ কোনটো ১৮৬১ চনৰ ভাৰতীয় পৰিষদ আইনৰ এটা বৈশিষ্ট্য আছিল?",
+  "তলৰ কোনটো 1861 চনৰ ভাৰতীয় পৰিষদ আইনৰ এটা বৈশিষ্ট্য আছিল?",
   [
    "The beginning of the legislative devolution",
    "বিধায়ন ক্ষমতাৰ হস্তান্তৰৰ আৰম্ভণি",
@@ -1053,11 +1053,11 @@ module.exports = [
   ],
   0,
   "The Indian Councils Act 1861 began the process of legislative devolution.",
-  "১৮৬১ চনৰ ভাৰতীয় পৰিষদ আইনে বিধায়ন ক্ষমতাৰ হস্তান্তৰৰ প্ৰক্ৰিয়া আৰম্ভ কৰিছিল।"
+  "1861 চনৰ ভাৰতীয় পৰিষদ আইনে বিধায়ন ক্ষমতাৰ হস্তান্তৰৰ প্ৰক্ৰিয়া আৰম্ভ কৰিছিল।"
  ],
  [
   "What kind of legislature was created at the centre by the Government of India Act 1919?",
-  "১৯১৯ চনৰ ভাৰত শাসন আইনে কেন্দ্ৰত কি ধৰণৰ বিধানমণ্ডল সৃষ্টি কৰিছিল?",
+  "1919 চনৰ ভাৰত শাসন আইনে কেন্দ্ৰত কি ধৰণৰ বিধানমণ্ডল সৃষ্টি কৰিছিল?",
   [
    "Dyarchy in the provinces",
    "প্ৰদেশসমূহত দ্বৈত শাসন",
@@ -1070,11 +1070,11 @@ module.exports = [
   ],
   0,
   "Dyarchy in the provinces was a feature of the Government of India Act 1919.",
-  "প্ৰদেশসমূহত দ্বৈত শাসন ১৯১৯ চনৰ ভাৰত শাসন আইনৰ এটা বৈশিষ্ট্য আছিল।"
+  "প্ৰদেশসমূহত দ্বৈত শাসন 1919 চনৰ ভাৰত শাসন আইনৰ এটা বৈশিষ্ট্য আছিল।"
  ],
  [
   "What happened to dyarchy in the provinces under the Government of India Act 1935?",
-  "১৯৩৫ চনৰ ভাৰত শাসন আইনৰ অধীনত প্ৰদেশসমূহত দ্বৈত শাসনৰ কি হৈছিল?",
+  "1935 চনৰ ভাৰত শাসন আইনৰ অধীনত প্ৰদেশসমূহত দ্বৈত শাসনৰ কি হৈছিল?",
   [
    "Provincial autonomy",
    "প্ৰাদেশিক স্বায়ত্তশাসন",
@@ -1087,11 +1087,11 @@ module.exports = [
   ],
   0,
   "Provincial autonomy was a feature of the Government of India Act 1935.",
-  "প্ৰাদেশিক স্বায়ত্তশাসন ১৯৩৫ চনৰ ভাৰত শাসন আইনৰ এটা বৈশিষ্ট্য আছিল।"
+  "প্ৰাদেশিক স্বায়ত্তশাসন 1935 চনৰ ভাৰত শাসন আইনৰ এটা বৈশিষ্ট্য আছিল।"
  ],
  [
   "What new system was introduced at the centre by the Government of India Act 1935?",
-  "১৯৩৫ চনৰ ভাৰত শাসন আইনে কেন্দ্ৰত কি নতুন ব্যৱস্থা প্ৰৱৰ্তন কৰিছিল?",
+  "1935 চনৰ ভাৰত শাসন আইনে কেন্দ্ৰত কি নতুন ব্যৱস্থা প্ৰৱৰ্তন কৰিছিল?",
   [
    "The abolition of dyarchy in the provinces",
    "প্ৰদেশসমূহত দ্বৈত শাসনৰ বিলুপ্তি",
@@ -1104,11 +1104,11 @@ module.exports = [
   ],
   0,
   "The abolition of dyarchy in the provinces was a feature of the Government of India Act 1935.",
-  "প্ৰদেশসমূহত দ্বৈত শাসনৰ বিলুপ্তি ১৯৩৫ চনৰ ভাৰত শাসন আইনৰ এটা বৈশিষ্ট্য আছিল।"
+  "প্ৰদেশসমূহত দ্বৈত শাসনৰ বিলুপ্তি 1935 চনৰ ভাৰত শাসন আইনৰ এটা বৈশিষ্ট্য আছিল।"
  ],
  [
   "What happened to separate electorates under the Government of India Act 1935?",
-  "১৯৩৫ চনৰ ভাৰত শাসন আইনৰ অধীনত পৃথক নিৰ্বাচক মণ্ডলৰ কি হৈছিল?",
+  "1935 চনৰ ভাৰত শাসন আইনৰ অধীনত পৃথক নিৰ্বাচক মণ্ডলৰ কি হৈছিল?",
   [
    "The introduction of dyarchy at the centre",
    "কেন্দ্ৰত দ্বৈত শাসনৰ প্ৰৱৰ্তন",
@@ -1121,11 +1121,11 @@ module.exports = [
   ],
   0,
   "The introduction of dyarchy at the centre was a feature of the Government of India Act 1935.",
-  "কেন্দ্ৰত দ্বৈত শাসনৰ প্ৰৱৰ্তন ১৯৩৫ চনৰ ভাৰত শাসন আইনৰ এটা বৈশিষ্ট্য আছিল।"
+  "কেন্দ্ৰত দ্বৈত শাসনৰ প্ৰৱৰ্তন 1935 চনৰ ভাৰত শাসন আইনৰ এটা বৈশিষ্ট্য আছিল।"
  ],
  [
   "Which of the following was a feature of the Government of India Act 1935?",
-  "তলৰ কোনটো ১৯৩৫ চনৰ ভাৰত শাসন আইনৰ এটা বৈশিষ্ট্য আছিল?",
+  "তলৰ কোনটো 1935 চনৰ ভাৰত শাসন আইনৰ এটা বৈশিষ্ট্য আছিল?",
   [
    "The extension of separate electorates",
    "পৃথক নিৰ্বাচক মণ্ডলৰ সম্প্ৰসাৰণ",
@@ -1138,11 +1138,11 @@ module.exports = [
   ],
   0,
   "The extension of separate electorates was a feature of the Government of India Act 1935.",
-  "পৃথক নিৰ্বাচক মণ্ডলৰ সম্প্ৰসাৰণ ১৯৩৫ চনৰ ভাৰত শাসন আইনৰ এটা বৈশিষ্ট্য আছিল।"
+  "পৃথক নিৰ্বাচক মণ্ডলৰ সম্প্ৰসাৰণ 1935 চনৰ ভাৰত শাসন আইনৰ এটা বৈশিষ্ট্য আছিল।"
  ],
  [
   "Which of the following was a feature of the Indian Councils Act 1909?",
-  "তলৰ কোনটো ১৯০৯ চনৰ ভাৰতীয় পৰিষদ আইনৰ এটা বৈশিষ্ট্য আছিল?",
+  "তলৰ কোনটো 1909 চনৰ ভাৰতীয় পৰিষদ আইনৰ এটা বৈশিষ্ট্য আছিল?",
   [
    "Separate electorates for Muslims",
    "মুছলমানসকলৰ বাবে পৃথক নিৰ্বাচক মণ্ডল",
@@ -1155,11 +1155,11 @@ module.exports = [
   ],
   0,
   "Separate electorates for Muslims was a feature of the Indian Councils Act 1909.",
-  "মুছলমানসকলৰ বাবে পৃথক নিৰ্বাচক মণ্ডল ১৯০৯ চনৰ ভাৰতীয় পৰিষদ আইনৰ এটা বৈশিষ্ট্য আছিল।"
+  "মুছলমানসকলৰ বাবে পৃথক নিৰ্বাচক মণ্ডল 1909 চনৰ ভাৰতীয় পৰিষদ আইনৰ এটা বৈশিষ্ট্য আছিল।"
  ],
  [
   "What two houses were created at the centre by the Government of India Act 1919?",
-  "১৯১৯ চনৰ ভাৰত শাসন আইনে কেন্দ্ৰত কি দুটা সদন সৃষ্টি কৰিছিল?",
+  "1919 চনৰ ভাৰত শাসন আইনে কেন্দ্ৰত কি দুটা সদন সৃষ্টি কৰিছিল?",
   [
    "The bicameral legislature at the centre",
    "কেন্দ্ৰত দ্বিকক্ষীয় বিধানমণ্ডল",
@@ -1172,11 +1172,11 @@ module.exports = [
   ],
   0,
   "The bicameral legislature at the centre was a feature of the Government of India Act 1919.",
-  "কেন্দ্ৰত দ্বিকক্ষীয় বিধানমণ্ডল ১৯১৯ চনৰ ভাৰত শাসন আইনৰ এটা বৈশিষ্ট্য আছিল।"
+  "কেন্দ্ৰত দ্বিকক্ষীয় বিধানমণ্ডল 1919 চনৰ ভাৰত শাসন আইনৰ এটা বৈশিষ্ট্য আছিল।"
  ],
  [
   "Which of the following was a feature of the Government of India Act 1919?",
-  "তলৰ কোনটো ১৯১৯ চনৰ ভাৰত শাসন আইনৰ এটা বৈশিষ্ট্য আছিল?",
+  "তলৰ কোনটো 1919 চনৰ ভাৰত শাসন আইনৰ এটা বৈশিষ্ট্য আছিল?",
   [
    "A central legislative assembly and a council of state",
    "এক কেন্দ্ৰীয় বিধান সভা আৰু ৰাজ্য পৰিষদ",
@@ -1189,6 +1189,6 @@ module.exports = [
   ],
   0,
   "A central legislative assembly and a council of state were features of the Government of India Act 1919.",
-  "এক কেন্দ্ৰীয় বিধান সভা আৰু ৰাজ্য পৰিষদ ১৯১৯ চনৰ ভাৰত শাসন আইনৰ বৈশিষ্ট্য আছিল।"
+  "এক কেন্দ্ৰীয় বিধান সভা আৰু ৰাজ্য পৰিষদ 1919 চনৰ ভাৰত শাসন আইনৰ বৈশিষ্ট্য আছিল।"
  ]
 ];

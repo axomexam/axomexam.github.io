@@ -11,7 +11,7 @@
    survives close reading.
 
    Same shape as the rest of the book: bilingual stem, four bilingual
-   options, bilingual explanation. Assamese numerals (০-৯) inside
+   options, bilingual explanation. Assamese numerals (0-9) inside
    Assamese text.
    ============================================================ */
 
@@ -46,7 +46,7 @@ useLeaf("cell-biology");
 
 add("biology-350",
   "A red blood cell placed in distilled water swells and bursts, but the same cell in 0.9 per cent saline keeps its shape. The property of the membrane that explains both observations is",
-  "পাতিত পানীত ৰখা লোহিত ৰক্তকণিকা ওফন্দি ফাটি যায়, কিন্তু ০.৯ শতাংশ লুণীয়া পানীত একেই কোষে আকাৰ ৰাখে। দুয়োটা পৰ্যবেক্ষণ ব্যাখ্যা কৰা ঝিল্লীৰ ধৰ্মটো",
+  "পাতিত পানীত ৰখা লোহিত ৰক্তকণিকা ওফন্দি ফাটি যায়, কিন্তু 0.9 শতাংশ লুণীয়া পানীত একেই কোষে আকাৰ ৰাখে। দুয়োটা পৰ্যবেক্ষণ ব্যাখ্যা কৰা ঝিল্লীৰ ধৰ্মটো",
   [["selective permeability", "নিৰ্বাচিত ভেদ্যতা"], ["complete impermeability", "সম্পূৰ্ণ অভেদ্যতা"], ["rigid crystalline structure", "কঠিন স্ফটিক গঠন"], ["active rejection of all ions", "সকলো আয়ন সক্ৰিয়ভাৱে প্ৰত্যাখ্যান"]], 0,
   "The bilayer lets water cross freely but restricts solute movement, so water follows its concentration gradient. In distilled water there is no solute outside, water enters and the cell bursts; in isotonic saline the movement balances. A completely impermeable membrane would never swell at all.",
   "দ্বিস্তৰে পানীক মুকলিকৈ যাব দিয়ে কিন্তু দ্ৰৱক ৰোধ কৰে, সেয়ে পানীয়ে ঘনত্বৰ ঢাল অনুসৰি চলে। পাতিত পানীত বাহিৰত দ্ৰৱক নাই, পানী সোমাই কোষ ফাটে; সমপৰিসৰীয় লুণীয়া পানীত চলাচল সমান হয়। সম্পূৰ্ণ অভেদ্য ঝিল্লী কেতিয়াও নুফুলে।");
@@ -84,10 +84,10 @@ useLeaf("human-physiology");
 
 add("biology-355",
   "A patient's stroke volume is 70 mL and the heart rate is 75 beats per minute. The cardiac output is",
-  "ৰোগীৰ ষ্ট্ৰ'ক ভলিউম ৭০ মি.লি. আৰু হৃদয়ৰ গতি প্ৰতি মিনিটত ৭৫। হৃদয়ৰ উৎপাদন",
-  [["5.25 litres per minute", "প্ৰতি মিনিটত ৫.২৫ লিটাৰ"], ["1.05 litres per minute", "প্ৰতি মিনিটত ১.০৫ লিটাৰ"], ["52.5 litres per minute", "প্ৰতি মিনিটত ৫২.৫ লিটাৰ"], ["0.53 litres per minute", "প্ৰতি মিনিটত ০.৫৩ লিটাৰ"]], 0,
+  "ৰোগীৰ ষ্ট্ৰ'ক ভলিউম 70 মি.লি. আৰু হৃদয়ৰ গতি প্ৰতি মিনিটত 75। হৃদয়ৰ উৎপাদন",
+  [["5.25 litres per minute", "প্ৰতি মিনিটত 5.25 লিটাৰ"], ["1.05 litres per minute", "প্ৰতি মিনিটত 1.05 লিটাৰ"], ["52.5 litres per minute", "প্ৰতি মিনিটত 52.5 লিটাৰ"], ["0.53 litres per minute", "প্ৰতি মিনিটত 0.53 লিটাৰ"]], 0,
   "Cardiac output is stroke volume multiplied by heart rate, so 70 mL times 75 gives 5250 mL, or 5.25 litres a minute, which is close to the normal resting value. Adding or dividing the two figures instead of multiplying them produces the wrong options.",
-  "হৃদয়ৰ উৎপাদন = ষ্ট্ৰ'ক ভলিউম × হৃদয়ৰ গতি, সেয়ে ৭০ মি.লি. × ৭৫ = ৫২৫০ মি.লি., অৰ্থাৎ ৫.২৫ লিটাৰ, যি স্বাভাৱিক বিশ্ৰাম মানৰ ওচৰ। যোগ বা হৰণ কৰিলে ভুল উত্তৰ পোৱা যায়।");
+  "হৃদয়ৰ উৎপাদন = ষ্ট্ৰ'ক ভলিউম × হৃদয়ৰ গতি, সেয়ে 70 মি.লি. × 75 = 5250 মি.লি., অৰ্থাৎ 5.25 লিটাৰ, যি স্বাভাৱিক বিশ্ৰাম মানৰ ওচৰ। যোগ বা হৰণ কৰিলে ভুল উত্তৰ পোৱা যায়।");
 
 add("biology-356",
   "In the loop of Henle, a segment that is almost impermeable to water while it actively pumps sodium and chloride into the interstitium is responsible for diluting the tubular fluid. That segment is the",
@@ -165,9 +165,9 @@ add("biology-365",
 add("biology-366",
   "In a dihybrid cross between two heterozygotes, the ratio of offspring showing both dominant traits to those showing both recessive traits is",
   "দুটা বিষমযুগ্মৰ মাজত দ্বিহাইব্ৰিড ক্ৰছত দুয়োটা প্ৰভাৱী গুণ থকা আৰু দুয়োটা অৱশিষ্ট গুণ থকা সন্তানৰ অনুপাত",
-  [["9 to 1", "৯ ৰপৰা ১"], ["3 to 1", "৩ ৰপৰা ১"], ["1 to 1", "১ ৰপৰা ১"], ["9 to 3", "৯ ৰপৰা ৩"]], 0,
+  [["9 to 1", "9 ৰপৰা 1"], ["3 to 1", "3 ৰপৰা 1"], ["1 to 1", "1 ৰপৰা 1"], ["9 to 3", "9 ৰপৰা 3"]], 0,
   "Independent assortment gives the 9:3:3:1 ratio, so both dominant is nine parts and both recessive is one. Three to one belongs to a monohybrid cross.",
-  "স্বতন্ত্ৰ বিন্যাসে ৯:৩:৩:১ অনুপাত দিয়ে, সেয়ে দুয়ো প্ৰভাৱী ন অংশ আৰু দুয়ো অৱশিষ্ট এক অংশ। তিনিৰপৰা এক একহাইব্ৰিড ক্ৰছৰ।");
+  "স্বতন্ত্ৰ বিন্যাসে 9:3:3:1 অনুপাত দিয়ে, সেয়ে দুয়ো প্ৰভাৱী ন অংশ আৰু দুয়ো অৱশিষ্ট এক অংশ। তিনিৰপৰা এক একহাইব্ৰিড ক্ৰছৰ।");
 
 add("biology-367",
   "A restriction endonuclease is used in biotechnology because it",
@@ -212,7 +212,7 @@ add("biology-372",
   "শল্য সজুলি জীৱাণুমুক্ত কৰিবলৈ উতলা পানীতকৈ অ'ট'ক্লেভ পছন্দ কৰা হয় কাৰণ",
   [["steam under pressure reaches a temperature that destroys bacterial spores", "চাপত ভাপে বেক্টেৰিয়াৰ বীজাণু নষ্ট কৰা উষ্ণতাত পায়"], ["boiling water is too cold to wet the instruments", "উতলা পানী সজুলি তিতা কৰিবলৈ অতি ঠাণ্ডা"], ["an autoclave works without heat", "অ'ট'ক্লেভ তাপ নোহোৱাকৈ কাম কৰে"], ["boiling removes only dust", "উতলালে কেৱল ধূলি আঁতৰে"]], 0,
   "Boiling at normal pressure stops near a hundred degrees, which kills vegetative cells but not spores. Steam at raised pressure reaches about 121 degrees and destroys spores as well.",
-  "সাধাৰণ চাপত উতলাই এশ ডিগ্ৰীৰ ওচৰত ৰয়, যিয়ে সক্ৰিয় কোষ মাৰে কিন্তু বীজাণু নমাৰে। বঢ়া চাপত ভাপে প্ৰায় ১২১ ডিগ্ৰীত পাই বীজাণুও নষ্ট কৰে।");
+  "সাধাৰণ চাপত উতলাই এশ ডিগ্ৰীৰ ওচৰত ৰয়, যিয়ে সক্ৰিয় কোষ মাৰে কিন্তু বীজাণু নমাৰে। বঢ়া চাপত ভাপে প্ৰায় 121 ডিগ্ৰীত পাই বীজাণুও নষ্ট কৰে।");
 
 add("biology-373",
   "A bacterium that grows only in the absence of oxygen and is killed when exposed to air is called",
@@ -233,7 +233,7 @@ add("biology-375",
   "গাখীৰ পেষ্টুৰীকৰণে বেছিভাগ ৰোগজীৱাণু মাৰি গুণ ৰাখে কাৰণ ই",
   [["uses a controlled temperature for a short time rather than prolonged boiling", "দীঘলীয়া উতলাৰ সলনি চমু সময়ৰ বাবে নিয়ন্ত্ৰিত উষ্ণতা ব্যৱহাৰ কৰে"], ["adds antibiotics to the milk", "গাখীৰত এণ্টিবায়'টিক যোগ কৰে"], ["freezes the milk slowly", "গাখীৰ লাহে লাহে জমায়"], ["removes all bacteria including spores", "বীজাণুকে ধৰি সকলো বেক্টেৰিয়া আঁতৰায়"]], 0,
   "Heating to about 63 degrees for thirty minutes or 72 degrees for fifteen seconds kills the vegetative pathogens without spoiling taste and protein. Spores survive, which is why pasteurised milk still needs refrigeration.",
-  "প্ৰায় ৬৩ ডিগ্ৰীত ত্ৰিশ মিনিট বা ৭২ ডিগ্ৰীত পোন্ধৰ ছেকেণ্ড গৰম কৰিলে ৰোগজীৱাণু মৰে কিন্তু সোৱাদ আৰু প্ৰ'টিন নষ্ট নহয়। বীজাণু থাকি যায়, সেয়ে পেষ্টুৰীকৃত গাখীৰো ফ্ৰিজত ৰাখিব লাগে।");
+  "প্ৰায় 63 ডিগ্ৰীত ত্ৰিশ মিনিট বা 72 ডিগ্ৰীত পোন্ধৰ ছেকেণ্ড গৰম কৰিলে ৰোগজীৱাণু মৰে কিন্তু সোৱাদ আৰু প্ৰ'টিন নষ্ট নহয়। বীজাণু থাকি যায়, সেয়ে পেষ্টুৰীকৃত গাখীৰো ফ্ৰিজত ৰাখিব লাগে।");
 
 add("biology-376",
   "Which of the following correctly pairs a microbe with the product it gives commercially?",
@@ -474,10 +474,10 @@ useLeaf("general-biology");
 
 add("biology-406",
   "An organism has peptidoglycan in its wall, no membrane bound nucleus and 70S ribosomes. In the five kingdom system it belongs to",
-  "এটা জীৱৰ বেৰত পেপ্টিড'গ্লাইকেন আছে, আৱৰণযুক্ত নিউক্লিয়াছ নাই আৰু ৭০S ৰাইব'জম আছে। পাঁচ ৰাজ্য ব্যৱস্থাত ই কাৰ অন্তৰ্ভুক্ত",
+  "এটা জীৱৰ বেৰত পেপ্টিড'গ্লাইকেন আছে, আৱৰণযুক্ত নিউক্লিয়াছ নাই আৰু 70S ৰাইব'জম আছে। পাঁচ ৰাজ্য ব্যৱস্থাত ই কাৰ অন্তৰ্ভুক্ত",
   [["Monera", "মনেৰা"], ["Protista", "প্ৰটিষ্টা"], ["Fungi", "ফাংগাই"], ["Plantae", "প্লাণ্টাই"]], 0,
   "Peptidoglycan walls, no true nucleus and 70S ribosomes together identify a prokaryote, which is Monera. Protista and Fungi are eukaryotic, and Fungi have chitin rather than peptidoglycan, while Plantae have cellulose.",
-  "পেপ্টিড'গ্লাইকেন বেৰ, প্ৰকৃত নিউক্লিয়াছৰ অভাৱ আৰু ৭০S ৰাইব'জমে একেলগে প্ৰকাৰ্যকোষী চিনাক্ত কৰে, যি মনেৰা। প্ৰটিষ্টা আৰু ফাংগাই প্ৰকৃত কোষী, আৰু ফাংগাইৰ পেপ্টিড'গ্লাইকেনৰ সলনি কাইটিন, আনহাতে প্লাণ্টাইৰ চেলুল'জ।");
+  "পেপ্টিড'গ্লাইকেন বেৰ, প্ৰকৃত নিউক্লিয়াছৰ অভাৱ আৰু 70S ৰাইব'জমে একেলগে প্ৰকাৰ্যকোষী চিনাক্ত কৰে, যি মনেৰা। প্ৰটিষ্টা আৰু ফাংগাই প্ৰকৃত কোষী, আৰু ফাংগাইৰ পেপ্টিড'গ্লাইকেনৰ সলনি কাইটিন, আনহাতে প্লাণ্টাইৰ চেলুল'জ।");
 
 add("biology-407",
   "In the name Mangifera indica, the first word denotes the",
@@ -602,17 +602,17 @@ useLeaf("genetics-evolution");
 
 add("biology-420",
   "A red flowered plant crossed with a white flowered one gives offspring that are all pink, and a cross of two pink plants gives red, pink and white in the ratio 1:2:1. This pattern indicates",
-  "এখন ৰঙা ফুলৰ উদ্ভিদক বগা ফুলৰ লগত সংকৰ কৰিলে সকলো গোলাপী সন্তান হয়, আৰু দুখন গোলাপী উদ্ভিদৰ সংকৰে ১:২:১ অনুপাতত ৰঙা, গোলাপী আৰু বগা দিয়ে। এই আৰ্হিয়ে সূচায়",
+  "এখন ৰঙা ফুলৰ উদ্ভিদক বগা ফুলৰ লগত সংকৰ কৰিলে সকলো গোলাপী সন্তান হয়, আৰু দুখন গোলাপী উদ্ভিদৰ সংকৰে 1:2:1 অনুপাতত ৰঙা, গোলাপী আৰু বগা দিয়ে। এই আৰ্হিয়ে সূচায়",
   [["incomplete dominance", "অসম্পূৰ্ণ প্ৰভুত্ব"], ["complete dominance", "সম্পূৰ্ণ প্ৰভুত্ব"], ["codominance with two distinct phenotypes", "দুটা পৃথক প্ৰকাশ্যৰ সৈতে সহপ্ৰভুত্ব"], ["sex linkage", "লিংগ সংলগ্নতা"]], 0,
   "The heterozygote shows an intermediate colour and the 1:2:1 ratio reflects genotypes rather than phenotypes, which is incomplete dominance. Complete dominance would give a 3:1 ratio, and codominance would show both parental colours side by side rather than a blend.",
-  "বিষমযুগ্মই মধ্যৱৰ্তী ৰং দেখুৱায় আৰু ১:২:১ অনুপাতে প্ৰকাশ্যৰ সলনি জিনপ্ৰকাৰ প্ৰতিফলিত কৰে, যি অসম্পূৰ্ণ প্ৰভুত্ব। সম্পূৰ্ণ প্ৰভুত্বে ৩:১ দিলেহেঁতেন, আৰু সহপ্ৰভুত্বে মিহলি নহয় দুয়ো পিতৃ-মাতৃৰ ৰং কাষে কাষে দেখুৱালেহেঁতেন।");
+  "বিষমযুগ্মই মধ্যৱৰ্তী ৰং দেখুৱায় আৰু 1:2:1 অনুপাতে প্ৰকাশ্যৰ সলনি জিনপ্ৰকাৰ প্ৰতিফলিত কৰে, যি অসম্পূৰ্ণ প্ৰভুত্ব। সম্পূৰ্ণ প্ৰভুত্বে 3:1 দিলেহেঁতেন, আৰু সহপ্ৰভুত্বে মিহলি নহয় দুয়ো পিতৃ-মাতৃৰ ৰং কাষে কাষে দেখুৱালেহেঁতেন।");
 
 add("biology-421",
   "A girl of short stature with a webbed neck is found to have forty five chromosomes and a single X. The condition is",
   "চুটি আকৃতি আৰু জালযুক্ত ডিঙিৰ এগৰাকী ছোৱালীত পঞ্চল্লিশখন ক্ৰ'ম'জ'ম আৰু এটা X পোৱা গ'ল। অৱস্থাটো",
   [["Turner syndrome", "টাৰ্নাৰ চিনড্ৰ'ম"], ["Klinefelter syndrome", "ক্লাইনফেল্টাৰ চিনড্ৰ'ম"], ["Down syndrome", "ডাউন চিনড্ৰ'ম"], ["Edward syndrome", "এডৱাৰ্ড চিনড্ৰ'ম"]], 0,
   "A single X with no second sex chromosome in a female phenotype is Turner syndrome. Klinefelter is XXY in a male, Down is trisomy 21 and Edward is trisomy 18, so none of them fits a 45,X karyotype.",
-  "নাৰী প্ৰকাশ্যত দ্বিতীয় লিংগ ক্ৰ'ম'জ'ম নোহোৱা অকলশৰীয়া X হ'ল টাৰ্নাৰ চিনড্ৰ'ম। ক্লাইনফেল্টাৰ পুৰুষত XXY, ডাউন ট্ৰাইছ'মি ২১ আৰু এডৱাৰ্ড ট্ৰাইছ'মি ১৮, সেয়ে ৪৫,X কেৰিঅ'টাইপত কোনোটোৱেই নিমিলে।");
+  "নাৰী প্ৰকাশ্যত দ্বিতীয় লিংগ ক্ৰ'ম'জ'ম নোহোৱা অকলশৰীয়া X হ'ল টাৰ্নাৰ চিনড্ৰ'ম। ক্লাইনফেল্টাৰ পুৰুষত XXY, ডাউন ট্ৰাইছ'মি 21 আৰু এডৱাৰ্ড ট্ৰাইছ'মি 18, সেয়ে 45,X কেৰিঅ'টাইপত কোনোটোৱেই নিমিলে।");
 
 add("biology-422",
   "The forelimb of a whale, the wing of a bat and the arm of a human have the same basic bone plan though they perform different functions. Such structures are called",
@@ -679,10 +679,10 @@ useLeaf("nutrition-vitamins");
 
 add("biology-428",
   "A patient with pernicious anaemia lacks a factor secreted by the stomach lining, so vitamin B12 cannot be absorbed even when the diet is adequate. The missing factor is",
-  "ঘাতক ৰক্তহীনতাৰ ৰোগীৰ পেটৰ আৱৰণে নিঃসৰণ কৰা এটা কাৰকৰ অভাৱ, সেয়ে আহাৰ পৰ্যাপ্ত হ'লেও ভিটামিন বি১২ শোষিত নহয়। অনুপস্থিত কাৰকটো",
+  "ঘাতক ৰক্তহীনতাৰ ৰোগীৰ পেটৰ আৱৰণে নিঃসৰণ কৰা এটা কাৰকৰ অভাৱ, সেয়ে আহাৰ পৰ্যাপ্ত হ'লেও ভিটামিন বি12 শোষিত নহয়। অনুপস্থিত কাৰকটো",
   [["intrinsic factor", "অন্তৰ্নিহিত কাৰক"], ["gastric acid alone", "কেৱল পেটৰ অম্ল"], ["bile salts", "পিত্ত লৱণ"], ["trypsin", "ট্ৰিপ্ছিন"]], 0,
   "Parietal cells secrete intrinsic factor, which binds B12 and carries it to receptors in the ileum, so its loss blocks absorption and produces pernicious anaemia. Acid helps release B12 from food but is not the carrier, and bile salts and trypsin act on fats and proteins.",
-  "পেৰাইটেল কোষে অন্তৰ্নিহিত কাৰক নিঃসৰণ কৰে, যি বি১২ বান্ধি ইলিয়ামৰ গ্ৰাহকলৈ লৈ যায়, সেয়ে ইয়াৰ অভাৱত শোষণ বন্ধ হৈ ঘাতক ৰক্তহীনতা হয়। অম্লই আহাৰৰপৰা বি১২ মুকলি কৰাত সহায় কৰে কিন্তু বাহক নহয়, আৰু পিত্ত লৱণ তথা ট্ৰিপ্ছিনে চৰ্বি আৰু প্ৰ'টিনত কাম কৰে।");
+  "পেৰাইটেল কোষে অন্তৰ্নিহিত কাৰক নিঃসৰণ কৰে, যি বি12 বান্ধি ইলিয়ামৰ গ্ৰাহকলৈ লৈ যায়, সেয়ে ইয়াৰ অভাৱত শোষণ বন্ধ হৈ ঘাতক ৰক্তহীনতা হয়। অম্লই আহাৰৰপৰা বি12 মুকলি কৰাত সহায় কৰে কিন্তু বাহক নহয়, আৰু পিত্ত লৱণ তথা ট্ৰিপ্ছিনে চৰ্বি আৰু প্ৰ'টিনত কাম কৰে।");
 
 /* ================= ecology-environment ================= */
 useLeaf("ecology-environment");

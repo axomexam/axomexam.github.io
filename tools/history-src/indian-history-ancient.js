@@ -329,17 +329,17 @@ module.exports = [
   "কিমান চনত পুৰাতত্ত্ববিদসকলে সিন্ধু উপত্যকা সভ্যতা আৱিষ্কাৰ কৰিছিল?",
   [
    "1921 CE",
-   "১৯২১ খ্ৰীষ্টাব্দ",
+   "1921 খ্ৰীষ্টাব্দ",
    "1901 CE",
-   "১৯০১ খ্ৰীষ্টাব্দ",
+   "1901 খ্ৰীষ্টাব্দ",
    "1931 CE",
-   "১৯৩১ খ্ৰীষ্টাব্দ",
+   "1931 খ্ৰীষ্টাব্দ",
    "1941 CE",
-   "১৯৪১ খ্ৰীষ্টাব্দ"
+   "1941 খ্ৰীষ্টাব্দ"
   ],
   0,
   "The Indus Valley Civilisation was discovered in 1921 with the excavation of Harappa.",
-  "হৰপ্পাৰ খননৰ সৈতে ১৯২১ চনত সিন্ধু উপত্যকা সভ্যতা আৱিষ্কাৰ কৰা হৈছিল।"
+  "হৰপ্পাৰ খননৰ সৈতে 1921 চনত সিন্ধু উপত্যকা সভ্যতা আৱিষ্কাৰ কৰা হৈছিল।"
  ],
  [
   "Who was the archaeologist associated with the discovery of Harappa?",
@@ -356,7 +356,7 @@ module.exports = [
   ],
   0,
   "Daya Ram Sahni led the excavation of Harappa in 1921.",
-  "দয়া ৰাম সাহনীয়ে ১৯২১ চনত হৰপ্পাৰ খননৰ নেতৃত্ব দিছিল।"
+  "দয়া ৰাম সাহনীয়ে 1921 চনত হৰপ্পাৰ খননৰ নেতৃত্ব দিছিল।"
  ],
  [
   "Who was the archaeologist associated with the discovery of Mohenjo-daro?",
@@ -373,24 +373,24 @@ module.exports = [
   ],
   0,
   "R. D. Banerji led the excavation of Mohenjo-daro in 1922.",
-  "আৰ. ডি. বেনাৰ্জীয়ে ১৯২২ চনত মহেঞ্জোদাৰোৰ খননৰ নেতৃত্ব দিছিল।"
+  "আৰ. ডি. বেনাৰ্জীয়ে 1922 চনত মহেঞ্জোদাৰোৰ খননৰ নেতৃত্ব দিছিল।"
  ],
  [
   "The Indus Valley Civilisation is dated to which period?",
   "সিন্ধু উপত্যকা সভ্যতা কোন কালৰ বুলি নিৰ্ধাৰণ কৰা হয়?",
   [
    "About 2500-1750 BCE",
-   "প্ৰায় ২৫০০-১৭৫০ খ্ৰীষ্টপূৰ্ব",
+   "প্ৰায় 2500-1750 খ্ৰীষ্টপূৰ্ব",
    "About 1500-1000 BCE",
-   "প্ৰায় ১৫০০-১০০০ খ্ৰীষ্টপূৰ্ব",
+   "প্ৰায় 1500-1000 খ্ৰীষ্টপূৰ্ব",
    "About 500-200 BCE",
-   "প্ৰায় ৫০০-২০০ খ্ৰীষ্টপূৰ্ব",
+   "প্ৰায় 500-200 খ্ৰীষ্টপূৰ্ব",
    "About 1000-500 CE",
-   "প্ৰায় ১০০০-৫০০ খ্ৰীষ্টাব্দ"
+   "প্ৰায় 1000-500 খ্ৰীষ্টাব্দ"
   ],
   0,
   "The mature Indus Valley Civilisation is dated to about 2500-1750 BCE.",
-  "পৰিপক্ব সিন্ধু উপত্যকা সভ্যতা প্ৰায় ২৫০০-১৭৫০ খ্ৰীষ্টপূৰ্বৰ বুলি নিৰ্ধাৰণ কৰা হয়।"
+  "পৰিপক্ব সিন্ধু উপত্যকা সভ্যতা প্ৰায় 2500-1750 খ্ৰীষ্টপূৰ্বৰ বুলি নিৰ্ধাৰণ কৰা হয়।"
  ],
  [
   "Which of the following Indus Valley sites is in present-day Pakistan?",
@@ -873,17 +873,17 @@ module.exports = [
   "সিন্ধু উপত্যকা সভ্যতাৰ আৱিষ্কাৰৰ বিষয়ে কোনটো উক্তি শুদ্ধ?",
   [
    "It was discovered in the 1920s",
-   "ই ১৯২০ৰ দশকত আৱিষ্কৃত হৈছিল",
+   "ই 1920ৰ দশকত আৱিষ্কৃত হৈছিল",
    "It was discovered in the 18th century",
-   "ই ১৮ শতিকাত আৱিষ্কৃত হৈছিল",
+   "ই 18 শতিকাত আৱিষ্কৃত হৈছিল",
    "It was discovered in the 19th century",
-   "ই ১৯ শতিকাত আৱিষ্কৃত হৈছিল",
+   "ই 19 শতিকাত আৱিষ্কৃত হৈছিল",
    "It was discovered in the 21st century",
-   "ই ২১ শতিকাত আৱিষ্কৃত হৈছিল"
+   "ই 21 শতিকাত আৱিষ্কৃত হৈছিল"
   ],
   0,
   "The Indus Valley Civilisation was discovered in the 1920s.",
-  "সিন্ধু উপত্যকা সভ্যতা ১৯২০ৰ দশকত আৱিষ্কৃত হৈছিল।"
+  "সিন্ধু উপত্যকা সভ্যতা 1920ৰ দশকত আৱিষ্কৃত হৈছিল।"
  ],
  [
   "Which statement about Harappan seals is correct?",

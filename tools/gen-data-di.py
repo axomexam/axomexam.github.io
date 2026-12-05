@@ -94,22 +94,22 @@ add(f"A pie chart shows a family's monthly budget: {pie_text()}. What percentage
     f"এটা পাই চিত্ৰত পৰিয়ালৰ মাহেকীয়া বাজেট: {pie_text()}। ভাৰা আৰু পৰিবহণত একেলগে কিমান শতাংশ যায়?",
     "40%", ["35%", "45%", "25%", "55%"],
     "Rent 25% + Transport 15% = 40%.",
-    "ভাৰা ২৫% + পৰিবহণ ১৫% = ৪০%।")
+    "ভাৰা 25% + পৰিবহণ 15% = 40%।")
 add(f"A pie chart shows a family's monthly budget: {pie_text()}. Find the ratio of the Food sector to the Savings sector.",
     f"এটা পাই চিত্ৰত পৰিয়ালৰ মাহেকীয়া বাজেট: {pie_text()}। খাদ্য আৰু সঞ্চয় খণ্ডৰ অনুপাত নিৰ্ণয় কৰা।",
     "3:1", ["1:3", "2:1", "3:2"],
     "Food 30% : Savings 10% = 3 : 1.",
-    "খাদ্য ৩০% : সঞ্চয় ১০% = ৩:১।")
+    "খাদ্য 30% : সঞ্চয় 10% = 3:1।")
 add(f"A pie chart shows a family's monthly budget: {pie_text()}. Find the difference between the Food and Education sectors as a percentage of the total.",
     f"এটা পাই চিত্ৰত পৰিয়ালৰ মাহেকীয়া বাজেট: {pie_text()}। খাদ্য আৰু শিক্ষা খণ্ডৰ পাৰ্থক্য মুঠৰ কিমান শতাংশ?",
     "10%", ["5%", "15%", "20%", "25%"],
     "Food 30% - Education 20% = 10%.",
-    "খাদ্য ৩০% - শিক্ষা ২০% = ১০%।")
+    "খাদ্য 30% - শিক্ষা 20% = 10%।")
 add(f"A pie chart shows a family's monthly budget: {pie_text()}. If the Rent sector is ₹15,000, find the total budget.",
     f"এটা পাই চিত্ৰত পৰিয়ালৰ মাহেকীয়া বাজেট: {pie_text()}। ভাৰা খণ্ড ₹{as_num(15000)} হ'লে মুঠ বাজেট নিৰ্ণয় কৰা।",
     "₹60,000", ["₹45,000", "₹75,000", "₹50,000", "₹80,000"],
     "25% of total = 15,000, so total = 15,000 × 100/25 = ₹60,000.",
-    "২৫% = ১৫,০০০ ⇒ মুঠ = ₹৬০,০০০।")
+    "25% = 15,000 ⇒ মুঠ = ₹60,000।")
 
 # 8. two-shop comparison
 A = [100, 150, 200]
@@ -223,22 +223,22 @@ add(f"A pie chart shows a family's monthly budget: {pie_text()}. Find the centra
     f"এটা পাই চিত্ৰত পৰিয়ালৰ মাহেকীয়া বাজেট: {pie_text()}। ভাৰা আৰু পৰিবহণ খণ্ডৰ একত্ৰিত কেন্দ্ৰীয় কোণ নিৰ্ণয় কৰা।",
     "144°", ["108°", "126°", "150°", "180°"],
     "Rent 25% + Transport 15% = 40%; angle = 0.40 × 360° = 144°.",
-    "২৫% + ১৫% = ৪০%; কোণ = ১৪৪°।")
+    "25% + 15% = 40%; কোণ = 144°।")
 add(f"A pie chart shows a family's monthly budget: {pie_text()}. If the total budget is ₹50,000, how much is spent on Education?",
     f"এটা পাই চিত্ৰত পৰিয়ালৰ মাহেকীয়া বাজেট: {pie_text()}। মুঠ বাজেট ₹{as_num(50000)} হ'লে শিক্ষাত কিমান খৰচ হয়?",
     "₹10,000", ["₹12,500", "₹15,000", "₹7,500", "₹20,000"],
     "20% of 50,000 = ₹10,000.",
-    "₹৫০,০০০ ৰ ২০% = ₹১০,০০০।")
+    "₹50,000 ৰ 20% = ₹10,000।")
 add(f"A pie chart shows a family's monthly budget: {pie_text()}. A sector has a central angle of 72°. Which sector is it?",
-    f"এটা পাই চিত্ৰত পৰিয়ালৰ মাহেকীয়া বাজেট: {pie_text()}। এটা খণ্ডৰ কেন্দ্ৰীয় কোণ ৭২°। কোনটো খণ্ড?",
+    f"এটা পাই চিত্ৰত পৰিয়ালৰ মাহেকীয়া বাজেট: {pie_text()}। এটা খণ্ডৰ কেন্দ্ৰীয় কোণ 72°। কোনটো খণ্ড?",
     "Education", ["Food", "Rent", "Transport", "Savings"],
     "72° corresponds to (72/360)×100 = 20%, which is Education.",
-    "৭২° = ২০%, অৰ্থাৎ শিক্ষা।")
+    "72° = 20%, অৰ্থাৎ শিক্ষা।")
 add(f"A pie chart shows a family's monthly budget: {pie_text()}. Find the difference between the central angles of Food and Savings.",
     f"এটা পাই চিত্ৰত পৰিয়ালৰ মাহেকীয়া বাজেট: {pie_text()}। খাদ্য আৰু সঞ্চয়ৰ কেন্দ্ৰীয় কোণৰ পাৰ্থক্য নিৰ্ণয় কৰা।",
     "72°", ["36°", "54°", "90°", "108°"],
     "Food 108° - Savings 36° = 72°.",
-    "১০৮° - ৩৬° = ৭২°।")
+    "108° - 36° = 72°।")
 
 C = [80, 120, 160]
 D = [100, 110, 150]

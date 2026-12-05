@@ -12,7 +12,7 @@
 
    Same shape as the rest of the book: bilingual stem, four bilingual
    options, bilingual explanation naming why the other three fail.
-   Assamese numerals (০-৯) inside Assamese text.
+   Assamese numerals (0-9) inside Assamese text.
    =========================================================== */
 
 const Q = [];
@@ -42,9 +42,9 @@ useLeaf("computer-fundamentals");
 
 add("computer-181",
   "A spreadsheet takes 90 seconds to recalculate a sheet that used to take 45. The engineer adds 8 GB of RAM but the time does not change, and the disk light stays on throughout. The component that is limiting performance is the",
-  "এখন স্প্ৰেডশ্বীটে পূৰ্বে ৪৫ ছেকেণ্ডত কৰা গণনা এতিয়া ৯০ ছেকেণ্ডত কৰে। অভিযন্তাই ৮ জিবি RAM যোগ কৰিলেও সময় নসলনি, আৰু ডিস্কৰ পোহৰ গোটেই সময়ত জ্বলি থাকে। কাৰ্যদক্ষতা সীমিত কৰা অংশটো",
+  "এখন স্প্ৰেডশ্বীটে পূৰ্বে 45 ছেকেণ্ডত কৰা গণনা এতিয়া 90 ছেকেণ্ডত কৰে। অভিযন্তাই 8 জিবি RAM যোগ কৰিলেও সময় নসলনি, আৰু ডিস্কৰ পোহৰ গোটেই সময়ত জ্বলি থাকে। কাৰ্যদক্ষতা সীমিত কৰা অংশটো",
   [["hard disk, because paging to it is the bottleneck", "হাৰ্ড ডিস্ক, কাৰণ তালৈ পেজিংয়ে বাধা দিছে"],
-   ["RAM, because 8 GB is too little for any spreadsheet", "RAM, কাৰণ ৮ জিবি যিকোনো স্প্ৰেডশ্বীটৰ বাবে কম"],
+   ["RAM, because 8 GB is too little for any spreadsheet", "RAM, কাৰণ 8 জিবি যিকোনো স্প্ৰেডশ্বীটৰ বাবে কম"],
    ["processor, because recalculation is pure arithmetic", "প্ৰচেছৰ, কাৰণ পুনৰ্গণনা পূৰ্ণ গাণিতিক কাম"],
    ["power supply, because it cannot feed the new RAM", "পাৱাৰ ছাপ্লাই, কাৰণ ই নতুন RAM চলাব নোৱাৰে"]], 0,
   "A disk light that stays on while the work is slow is the signature of thrashing, where the system swaps pages to disk faster than RAM can serve them. Adding RAM did not help because the file itself is being read repeatedly from a slow device, and pure arithmetic would show no disk activity at all.",
@@ -52,10 +52,10 @@ add("computer-181",
 
 add("computer-182",
   "A file is 3,000,000 bytes in size. Expressed in decimal units this is approximately",
-  "এটা ফাইলৰ আকাৰ ৩,০০০,০০০ বাইট। দশমিক এককত ই প্ৰায়",
-  [["3 MB", "৩ MB"], ["3 MiB", "৩ MiB"], ["30 MB", "৩০ MB"], ["3 GB", "৩ GB"]], 0,
+  "এটা ফাইলৰ আকাৰ 3,000,000 বাইট। দশমিক এককত ই প্ৰায়",
+  [["3 MB", "3 MB"], ["3 MiB", "3 MiB"], ["30 MB", "30 MB"], ["3 GB", "3 GB"]], 0,
   "Decimal prefixes step by 1,000, so three million bytes is three megabytes. A mebibyte is 1,048,576 bytes, so the same file is about 2.86 MiB, and gigabytes would need a thousand times more.",
-  "দশমিক উপসৰ্গই ১,০০০ কৈ বাঢ়ে, সেয়ে ত্ৰিশ লাখ বাইট তিনি মেগাবাইট। এটা মেবিবাইট ১,০৪৮,৫৭৬ বাইট, সেয়ে একেই ফাইল প্ৰায় ২.৮৬ MiB, আৰু গিগাবাইটৰ বাবে হাজাৰ গুণ বেছি লাগে।");
+  "দশমিক উপসৰ্গই 1,000 কৈ বাঢ়ে, সেয়ে ত্ৰিশ লাখ বাইট তিনি মেগাবাইট। এটা মেবিবাইট 1,048,576 বাইট, সেয়ে একেই ফাইল প্ৰায় 2.86 MiB, আৰু গিগাবাইটৰ বাবে হাজাৰ গুণ বেছি লাগে।");
 
 add("computer-183",
   "A program must run on several different processor families without being rewritten for each. The property of the source code that makes this possible is",
@@ -99,7 +99,7 @@ add("computer-186",
 
 add("computer-187",
   "A computer has 4 GB of RAM and the operating system reports that about 1 GB is permanently in use before any program is opened. That memory is held by the",
-  "কম্পিউটাৰত ৪ জিবি RAM আছে আৰু অপাৰেটিং চিষ্টেমে জনায় কোনো প্ৰ'গ্ৰাম নুখোলাকৈ প্ৰায় ১ জিবি স্থায়ীভাৱে ব্যৱহৃত। সেই স্মৃতি ধৰি ৰাখে",
+  "কম্পিউটাৰত 4 জিবি RAM আছে আৰু অপাৰেটিং চিষ্টেমে জনায় কোনো প্ৰ'গ্ৰাম নুখোলাকৈ প্ৰায় 1 জিবি স্থায়ীভাৱে ব্যৱহৃত। সেই স্মৃতি ধৰি ৰাখে",
   [["kernel and background services", "কাৰ্ণেল আৰু পৃষ্ঠভূমিৰ সেৱাই"],
    ["the BIOS chip", "BIOS চিপে"],
    ["the hard disk cache", "হাৰ্ড ডিস্ক কেশে"],
@@ -179,23 +179,23 @@ add("computer-194",
 
 add("computer-195",
   "A user asks why a 64 bit operating system can use more memory than a 32 bit one. The reason is that a 64 bit processor can address",
-  "ব্যৱহাৰকাৰীয়ে সোধে ৬৪ বিট অপাৰেটিং চিষ্টেমে ৩২ বিটতকৈ বেছি স্মৃতি কিয় ব্যৱহাৰ কৰিব পাৰে। কাৰণ ৬৪ বিট প্ৰচেছৰে সম্বোধন কৰিব পাৰে",
+  "ব্যৱহাৰকাৰীয়ে সোধে 64 বিট অপাৰেটিং চিষ্টেমে 32 বিটতকৈ বেছি স্মৃতি কিয় ব্যৱহাৰ কৰিব পাৰে। কাৰণ 64 বিট প্ৰচেছৰে সম্বোধন কৰিব পাৰে",
   [["a far larger range of memory addresses", "অনেক বেছি স্মৃতি ঠিকনাৰ পৰিসৰ"],
    ["faster disk sectors", "দ্ৰুততৰ ডিস্ক ছেক্টৰ"],
    ["a bigger screen resolution only", "কেৱল ডাঙৰ স্ক্ৰীণ ৰিজ'লিউশ্যন"],
    ["more USB ports", "বেছি USB প'ৰ্ট"]], 0,
   "Address width sets how many distinct addresses the processor can name, and doubling the width squares the count, so 64 bit machines reach far beyond the 4 GB ceiling of 32 bit. Disk sector speed, screen resolution and port count are unrelated to addressing.",
-  "ঠিকনাৰ প্ৰস্থই নিৰ্ণয় কৰে প্ৰচেছৰে কিমান বেলেগ ঠিকনা নাম দিব পাৰে, আৰু প্ৰস্থ দুগুণ হ'লে সংখ্যা বৰ্গিত হয়, সেয়ে ৬৪ বিট যন্ত্ৰই ৩২ বিটৰ ৪ জিবি সীমাৰ বহু ওপৰলৈ যায়। ডিস্ক ছেক্টৰৰ গতি, ৰিজ'লিউশ্যন আৰু প'ৰ্ট সংখ্যা সম্বোধনৰ সৈতে সম্পৰ্কহীন।");
+  "ঠিকনাৰ প্ৰস্থই নিৰ্ণয় কৰে প্ৰচেছৰে কিমান বেলেগ ঠিকনা নাম দিব পাৰে, আৰু প্ৰস্থ দুগুণ হ'লে সংখ্যা বৰ্গিত হয়, সেয়ে 64 বিট যন্ত্ৰই 32 বিটৰ 4 জিবি সীমাৰ বহু ওপৰলৈ যায়। ডিস্ক ছেক্টৰৰ গতি, ৰিজ'লিউশ্যন আৰু প'ৰ্ট সংখ্যা সম্বোধনৰ সৈতে সম্পৰ্কহীন।");
 
 add("computer-196",
   "A file of 1,024 bytes is copied and the copy is reported as exactly 1 KiB. This is correct because a kibibyte is",
-  "১,০২৪ বাইটৰ ফাইল নকল কৰি নকলটো ঠিক ১ KiB বুলি জনোৱা হ'ল। ই শুদ্ধ কাৰণ এটা কিবিবাইট",
-  [["1,024 bytes", "১,০২৪ বাইট"],
-   ["1,000 bytes", "১,০০০ বাইট"],
-   ["1,024 bits", "১,০২৪ বিট"],
-   ["1,000 bits", "১,০০০ বিট"]], 0,
+  "1,024 বাইটৰ ফাইল নকল কৰি নকলটো ঠিক 1 KiB বুলি জনোৱা হ'ল। ই শুদ্ধ কাৰণ এটা কিবিবাইট",
+  [["1,024 bytes", "1,024 বাইট"],
+   ["1,000 bytes", "1,000 বাইট"],
+   ["1,024 bits", "1,024 বিট"],
+   ["1,000 bits", "1,000 বিট"]], 0,
   "The binary prefixes kilo, mega and giga as kibi, mebi and gibi step by powers of 1,024, so one kibibyte is 1,024 bytes. A kilobyte in decimal is 1,000 bytes, and bits rather than bytes would be an eighth of the size.",
-  "দ্বিমিক উপসৰ্গ কিল', মেগা আৰু গিগাৰ কিবি, মেবি আৰু গিবি ১,০২৪ ৰ ঘাতত বাঢ়ে, সেয়ে এক কিবিবাইট ১,০২৪ বাইট। দশমিক কিলোবাইট ১,০০০ বাইট, আৰু বিট হ'লে আকাৰৰ আঠ ভাগৰ এভাগ হ'লহেঁতেন।");
+  "দ্বিমিক উপসৰ্গ কিল', মেগা আৰু গিগাৰ কিবি, মেবি আৰু গিবি 1,024 ৰ ঘাতত বাঢ়ে, সেয়ে এক কিবিবাইট 1,024 বাইট। দশমিক কিলোবাইট 1,000 বাইট, আৰু বিট হ'লে আকাৰৰ আঠ ভাগৰ এভাগ হ'লহেঁতেন।");
 
 add("computer-197",
   "A technician replaces a failing power supply and the machine now restarts at random. The specification most likely to have been ignored is the",
@@ -312,13 +312,13 @@ add("computer-207",
 
 add("computer-208",
   "A file is 4 GB and must be copied to a single storage device. The file system that cannot hold it is",
-  "ফাইলটো ৪ জিবি আৰু এটা সংৰক্ষণ যন্ত্ৰলৈ নকল কৰিব লাগে। তাক ধৰি ৰাখিব নোৱাৰা ফাইল চিষ্টেম",
+  "ফাইলটো 4 জিবি আৰু এটা সংৰক্ষণ যন্ত্ৰলৈ নকল কৰিব লাগে। তাক ধৰি ৰাখিব নোৱাৰা ফাইল চিষ্টেম",
   [["FAT32", "FAT32"],
    ["NTFS", "NTFS"],
    ["exFAT", "exFAT"],
    ["ext4", "ext4"]], 0,
   "FAT32 caps a single file at just under 4 GB, so a 4 GB file fails to copy. NTFS, exFAT and ext4 all handle files far larger than that.",
-  "FAT32 এ এটা ফাইলক ৪ জিবিৰ অলপ তলত সীমাবদ্ধ কৰে, সেয়ে ৪ জিবি ফাইল নকল নহয়। NTFS, exFAT আৰু ext4 এ তাৰ বহু ডাঙৰ ফাইল ধৰি ৰাখে।");
+  "FAT32 এ এটা ফাইলক 4 জিবিৰ অলপ তলত সীমাবদ্ধ কৰে, সেয়ে 4 জিবি ফাইল নকল নহয়। NTFS, exFAT আৰু ext4 এ তাৰ বহু ডাঙৰ ফাইল ধৰি ৰাখে।");
 
 add("computer-209",
   "An office buys a machine for video editing and must choose between integrated and dedicated graphics. The dedicated card is preferred because it has",
@@ -342,7 +342,7 @@ add("computer-210",
 
 add("computer-211",
   "A laptop battery reports 100 per cent but the machine switches off after twenty minutes. The most likely explanation is",
-  "লেপটপ বেটাৰীয়ে ১০০ শতাংশ দেখুৱায় কিন্তু বিশ মিনিটৰ পিছত যন্ত্ৰ বন্ধ হয়। আটাই সম্ভাব্য ব্যাখ্যা",
+  "লেপটপ বেটাৰীয়ে 100 শতাংশ দেখুৱায় কিন্তু বিশ মিনিটৰ পিছত যন্ত্ৰ বন্ধ হয়। আটাই সম্ভাব্য ব্যাখ্যা",
   [["the battery has lost capacity and needs recalibration or replacement", "বেটাৰীৰ ধাৰণক্ষমতা কমি পুনৰ কেলিব্ৰেশ্যন বা সলনিৰ প্ৰয়োজন"],
    ["the screen is too bright", "স্ক্ৰীণ অতি উজ্জ্বল"],
    ["the keyboard is dirty", "কীব'ৰ্ড মলিয়ন"],
@@ -352,7 +352,7 @@ add("computer-211",
 
 add("computer-212",
   "An organisation must run the same application on 200 identical desktops with a single standard configuration. The technology used is",
-  "সংস্থাই এটা মানক সংৰচনাসহ ২০০ এখন একেই ডেস্কটপত একেই এপ্লিকেশ্যন চলাব লাগে। ব্যৱহৃত প্ৰযুক্তি",
+  "সংস্থাই এটা মানক সংৰচনাসহ 200 এখন একেই ডেস্কটপত একেই এপ্লিকেশ্যন চলাব লাগে। ব্যৱহৃত প্ৰযুক্তি",
   [["disk imaging and deployment", "ডিস্ক ইমেজিং আৰু মোতায়েন"],
    ["manual installation on each machine", "প্ৰতিখন যন্ত্ৰত হাতেৰে ইনষ্টল"],
    ["overclocking", "অভাৰক্লকিং"],
@@ -392,19 +392,19 @@ add("computer-215",
 
 add("computer-216",
   "A user is told that the machine's bus width is 64 bit. This means that",
-  "ব্যৱহাৰকাৰীক কোৱা হ'ল যে যন্ত্ৰৰ বাছ প্ৰস্থ ৬৪ বিট। ইয়াৰ অৰ্থ",
-  [["64 bits can move between components at one time", "একেসময়ত অংশবোৰৰ মাজত ৬৪ বিট যাব পাৰে"],
-   ["the disk holds 64 bits", "ডিস্কত ৬৪ বিট থাকে"],
-   ["the screen shows 64 colours", "স্ক্ৰীণে ৬৪ ৰং দেখুৱায়"],
-   ["the machine has 64 ports", "যন্ত্ৰত ৬৪ প'ৰ্ট আছে"]], 0,
+  "ব্যৱহাৰকাৰীক কোৱা হ'ল যে যন্ত্ৰৰ বাছ প্ৰস্থ 64 বিট। ইয়াৰ অৰ্থ",
+  [["64 bits can move between components at one time", "একেসময়ত অংশবোৰৰ মাজত 64 বিট যাব পাৰে"],
+   ["the disk holds 64 bits", "ডিস্কত 64 বিট থাকে"],
+   ["the screen shows 64 colours", "স্ক্ৰীণে 64 ৰং দেখুৱায়"],
+   ["the machine has 64 ports", "যন্ত্ৰত 64 প'ৰ্ট আছে"]], 0,
   "Bus width is the number of bits carried in parallel in one transfer, so a 64 bit bus moves more data per cycle than a 32 bit one. Disk capacity, colour depth and port count are separate specifications.",
-  "বাছ প্ৰস্থ হ'ল এটা স্থানান্তৰত সমান্তৰালভাৱে কঢ়া বিটৰ সংখ্যা, সেয়ে ৬৪ বিট বাছে ৩২ বিটতকৈ প্ৰতি চক্ৰত বেছি তথ্য নিয়ে। ডিস্কৰ ধাৰণক্ষমতা, ৰঙৰ গভীৰতা আৰু প'ৰ্ট সংখ্যা পৃথক নিৰ্দিষ্টতা।");
+  "বাছ প্ৰস্থ হ'ল এটা স্থানান্তৰত সমান্তৰালভাৱে কঢ়া বিটৰ সংখ্যা, সেয়ে 64 বিট বাছে 32 বিটতকৈ প্ৰতি চক্ৰত বেছি তথ্য নিয়ে। ডিস্কৰ ধাৰণক্ষমতা, ৰঙৰ গভীৰতা আৰু প'ৰ্ট সংখ্যা পৃথক নিৰ্দিষ্টতা।");
 
 add("computer-217",
   "An office PC is used only for typing and email but has a 2 TB drive that is never more than a tenth full. The most useful upgrade for speed would be",
-  "অফিচৰ পিচি কেৱল টাইপিং আৰু ইমেইলৰ বাবে ব্যৱহৃত কিন্তু ২ টেৰাবাইট ড্ৰাইভ কেতিয়াও দহ ভাগৰ এভাগৰ বেছি ভৰে নাই। গতিৰ বাবে আটাই উপযোগী উন্নয়ন",
+  "অফিচৰ পিচি কেৱল টাইপিং আৰু ইমেইলৰ বাবে ব্যৱহৃত কিন্তু 2 টেৰাবাইট ড্ৰাইভ কেতিয়াও দহ ভাগৰ এভাগৰ বেছি ভৰে নাই। গতিৰ বাবে আটাই উপযোগী উন্নয়ন",
   [["replacing the hard disk with a solid state drive", "হাৰ্ড ডিস্কক ছলিড ষ্টেট ড্ৰাইভেৰে সলনি কৰা"],
-   ["adding a second 2 TB hard disk", "দ্বিতীয় ২ টেৰাবাইট হাৰ্ড ডিস্ক যোগ কৰা"],
+   ["adding a second 2 TB hard disk", "দ্বিতীয় 2 টেৰাবাইট হাৰ্ড ডিস্ক যোগ কৰা"],
    ["buying a larger monitor", "ডাঙৰ মণিটৰ কিনা"],
    ["installing more fonts", "বেছি ফণ্ট ইনষ্টল কৰা"]], 0,
   "Typing and email feel slow because of random reads at startup and file open, and a solid state drive cuts those latencies sharply. More hard disk space adds capacity the user does not need, and a monitor or fonts do not change speed.",
@@ -455,13 +455,13 @@ add("computer-221",
 
 add("computer-222",
   "A network has 30 devices and each needs a unique address on the same subnet. The subnet mask that provides enough usable addresses with least waste is",
-  "এটা নেটৱৰ্কত ৩০ যন্ত্ৰ আৰু প্ৰত্যেকৰ একেই ছাবনেটত অদ্বিতীয় ঠিকনা লাগে। আটাই কম অপচয়ৰে পৰ্যাপ্ত ব্যৱহাৰযোগ্য ঠিকনা দিয়া ছাবনেট মাস্ক",
-  [["255.255.255.224", "২৫৫.২৫৫.২৫৫.২২৪"],
-   ["255.255.255.240", "২৫৫.২৫৫.২৫৫.২৪০"],
-   ["255.255.255.0", "২৫৫.২৫৫.২৫৫.০"],
-   ["255.255.255.192", "২৫৫.২৫৫.২৫৫.১৯২"]], 0,
+  "এটা নেটৱৰ্কত 30 যন্ত্ৰ আৰু প্ৰত্যেকৰ একেই ছাবনেটত অদ্বিতীয় ঠিকনা লাগে। আটাই কম অপচয়ৰে পৰ্যাপ্ত ব্যৱহাৰযোগ্য ঠিকনা দিয়া ছাবনেট মাস্ক",
+  [["255.255.255.224", "255.255.255.224"],
+   ["255.255.255.240", "255.255.255.240"],
+   ["255.255.255.0", "255.255.255.0"],
+   ["255.255.255.192", "255.255.255.192"]], 0,
   "A /27 mask leaves 32 addresses, of which 30 are usable after the network and broadcast addresses, which fits thirty devices exactly. A /28 gives only 14 usable, while /24 and /26 waste 222 and 30 addresses respectively.",
-  "/২৭ মাস্কে ৩২ ঠিকনা এৰি দিয়ে, যাৰ পৰা নেটৱৰ্ক আৰু ব্ৰডকাষ্ট ঠিকনা বাদ দি ৩০ ব্যৱহাৰযোগ্য, যি ত্ৰিশ যন্ত্ৰৰ বাবে ঠিক মিলে। /২৮ ত কেৱল ১৪ ব্যৱহাৰযোগ্য, আৰু /২৪ আৰু /২৬ এ ক্ৰমে ২২২ আৰু ৩০ ঠিকনা অপচয় কৰে।");
+  "/27 মাস্কে 32 ঠিকনা এৰি দিয়ে, যাৰ পৰা নেটৱৰ্ক আৰু ব্ৰডকাষ্ট ঠিকনা বাদ দি 30 ব্যৱহাৰযোগ্য, যি ত্ৰিশ যন্ত্ৰৰ বাবে ঠিক মিলে। /28 ত কেৱল 14 ব্যৱহাৰযোগ্য, আৰু /24 আৰু /26 এ ক্ৰমে 222 আৰু 30 ঠিকনা অপচয় কৰে।");
 
 add("computer-223",
   "An office wants wireless coverage across two floors but a single access point leaves dead zones. The correct solution is to",
@@ -535,7 +535,7 @@ add("computer-229",
 
 add("computer-230",
   "Two offices are 500 metres apart and need a reliable high speed link without digging trenches. The most suitable technology is",
-  "দুটা কাৰ্যালয় ৫০০ মিটাৰ আঁতৰত আৰু পথ খান্দিব নোহোৱাকৈ নিৰ্ভৰযোগ্য উচ্চ গতিৰ সংযোগ লাগে। আটাই উপযুক্ত প্ৰযুক্তি",
+  "দুটা কাৰ্যালয় 500 মিটাৰ আঁতৰত আৰু পথ খান্দিব নোহোৱাকৈ নিৰ্ভৰযোগ্য উচ্চ গতিৰ সংযোগ লাগে। আটাই উপযুক্ত প্ৰযুক্তি",
   [["a point to point wireless bridge", "বিন্দু-পৰা-বিন্দু বেতাঁৰ সেতু"],
    ["a dial up connection", "ডায়েল আপ সংযোগ"],
    ["a Bluetooth pairing between two PCs", "দুখন পিচিৰ মাজত ব্লুটুথ যোৰ"],
@@ -571,7 +571,7 @@ add("computer-233",
    ["repeater", "ৰিপিটাৰ"],
    ["patch panel", "পেটচ পেনেল"]], 0,
   "A firewall filters by port and protocol, so allowing 443 and 80 while denying the rest meets the requirement. A hub repeats frames, a repeater extends a signal and a patch panel only terminates cabling.",
-  "ফায়াৰৱালে প'ৰ্ট আৰু প্ৰ'ট'কল অনুসৰি ছাঁকি দিয়ে, সেয়ে ৪৪৩ আৰু ৮০ অনুমোদন কৰি বাকী নাকচ কৰিলে প্ৰয়োজন পূৰ হয়। হাবে ফ্ৰেম পুনৰাবৃত্তি কৰে, ৰিপিটাৰে সংকেত বঢ়ায় আৰু পেটচ পেনেলে কেৱল কেবল লগায়।");
+  "ফায়াৰৱালে প'ৰ্ট আৰু প্ৰ'ট'কল অনুসৰি ছাঁকি দিয়ে, সেয়ে 443 আৰু 80 অনুমোদন কৰি বাকী নাকচ কৰিলে প্ৰয়োজন পূৰ হয়। হাবে ফ্ৰেম পুনৰাবৃত্তি কৰে, ৰিপিটাৰে সংকেত বঢ়ায় আৰু পেটচ পেনেলে কেৱল কেবল লগায়।");
 
 add("computer-234",
   "A file transfer over the internet completes but the file is corrupted. The protocol that provides error detection and retransmission is",
@@ -585,7 +585,7 @@ add("computer-234",
 
 add("computer-235",
   "A school must give 200 students filtered internet access with a log of visited sites. The correct component is a",
-  "বিদ্যালয়ে ২০০ শিক্ষাৰ্থীক পৰিদৰ্শিত চাইটৰ অভিলেখসহ ছাঁকি দিয়া ইণ্টাৰনেট সুবিধা দিব লাগে। শুদ্ধ অংশ",
+  "বিদ্যালয়ে 200 শিক্ষাৰ্থীক পৰিদৰ্শিত চাইটৰ অভিলেখসহ ছাঁকি দিয়া ইণ্টাৰনেট সুবিধা দিব লাগে। শুদ্ধ অংশ",
   [["proxy server with logging", "অভিলেখযুক্ত প্ৰক্সি চাৰ্ভাৰ"],
    ["network switch", "নেটৱৰ্ক ছুইচ"],
    ["wireless access point", "বেতাঁৰ এম্বিয়েণ্ট পইণ্ট"],
@@ -668,7 +668,7 @@ add("computer-242",
 
 add("computer-243",
   "A ransomware note demands payment in cryptocurrency within 48 hours. The organisation's best course is to",
-  "ৰেনছমৱেৰৰ টোকাত ৪৮ ঘণ্টাৰ ভিতৰত ক্ৰিপ্ট'কাৰেন্সীত পেমেণ্ট দাবী কৰা হ'ল। সংস্থাৰ শ্ৰেষ্ঠ পথ",
+  "ৰেনছমৱেৰৰ টোকাত 48 ঘণ্টাৰ ভিতৰত ক্ৰিপ্ট'কাৰেন্সীত পেমেণ্ট দাবী কৰা হ'ল। সংস্থাৰ শ্ৰেষ্ঠ পথ",
   [["isolate affected systems, restore from offline backups and report", "আক্ৰান্ত ব্যৱস্থা পৃথক কৰি অফলাইন বেকআপৰপৰা ঘূৰাই আনি জনোৱা"],
    ["pay quickly to get the files back", "ফাইল ঘূৰাই পাবলৈ সোনকালে পেমেণ্ট কৰা"],
    ["restart every machine repeatedly", "প্ৰতিখন যন্ত্ৰ বাৰে বাৰে পুনৰ আৰম্ভ কৰা"],
@@ -851,7 +851,7 @@ useLeaf("ms-office");
 
 add("computer-261",
   "A user types 007 into a cell and Excel displays 7. The reason is that Excel",
-  "ব্যৱহাৰকাৰীয়ে এটা ঘৰত 007 লিখিলে এক্সেলে ৭ দেখুৱায়। কাৰণ এক্সেলে",
+  "ব্যৱহাৰকাৰীয়ে এটা ঘৰত 007 লিখিলে এক্সেলে 7 দেখুৱায়। কাৰণ এক্সেলে",
   [["treats the entry as a number and drops leading zeros", "প্ৰৱেশক সংখ্যা ধৰি আগৰ শূন্য আঁতৰায়"],
    ["has a corrupted formula bar", "সূত্ৰ বাৰ নষ্ট হৈছে"],
    ["cannot store text at all", "পাঠ একেবাৰে সাঁচিব নোৱাৰে"],
@@ -881,7 +881,7 @@ add("computer-263",
 
 add("computer-264",
   "A user needs to find all rows where the city is Guwahati and the sales exceed 5000. The tool that does this is",
-  "ব্যৱহাৰকাৰীয়ে চহৰ গুৱাহাটী আৰু বিক্ৰী ৫০০০ৰ ওপৰ হোৱা সকলো শাৰী বিচাৰে। এই কাম কৰা সঁজুলি",
+  "ব্যৱহাৰকাৰীয়ে চহৰ গুৱাহাটী আৰু বিক্ৰী 5000ৰ ওপৰ হোৱা সকলো শাৰী বিচাৰে। এই কাম কৰা সঁজুলি",
   [["an advanced filter with two criteria", "দুটা চৰ্তযুক্ত উন্নত ফিল্টাৰ"],
    ["the sort command only", "কেৱল ছৰ্ট আদেশ"],
    ["freeze panes", "পেন ফ্ৰিজ কৰা"],
@@ -951,7 +951,7 @@ add("computer-270",
 
 add("computer-271",
   "A user needs a single mailing to 300 people each with their own name in the letter. The Word feature is",
-  "ব্যৱহাৰকাৰীয়ে ৩০০ লোকলৈ এখন চিঠিত প্ৰত্যেকৰ নিজা নাম লিখি পঠিয়াব লাগে। ৱৰ্ডৰ সুবিধা",
+  "ব্যৱহাৰকাৰীয়ে 300 লোকলৈ এখন চিঠিত প্ৰত্যেকৰ নিজা নাম লিখি পঠিয়াব লাগে। ৱৰ্ডৰ সুবিধা",
   [["mail merge with a data source", "তথ্য উৎসসহ মেইল মাৰ্জ"],
    ["the thesaurus", "সমাৰ্থ শব্দকোষ"],
    ["track changes", "পৰিৱৰ্তন অনুসৰণ"],
@@ -971,7 +971,7 @@ add("computer-272",
 
 add("computer-273",
   "An Excel formula must return PASS if marks are 40 or more and FAIL otherwise. The correct function is",
-  "এক্সেলৰ সূত্ৰই নম্বৰ ৪০ বা বেছি হ'লে PASS আৰু নহ'লে FAIL ঘূৰাব লাগে। শুদ্ধ ফাংচন",
+  "এক্সেলৰ সূত্ৰই নম্বৰ 40 বা বেছি হ'লে PASS আৰু নহ'লে FAIL ঘূৰাব লাগে। শুদ্ধ ফাংচন",
   [["IF", "IF"],
    ["SUM", "SUM"],
    ["CONCATENATE", "CONCATENATE"],
@@ -981,7 +981,7 @@ add("computer-273",
 
 add("computer-274",
   "A user must keep the top row visible while scrolling through 500 rows. The feature used is",
-  "ব্যৱহাৰকাৰীয়ে ৫০০ শাৰী স্ক্ৰ'ল কৰোতে ওপৰৰ শাৰী দৃশ্যমান ৰাখিব লাগে। ব্যৱহৃত সুবিধা",
+  "ব্যৱহাৰকাৰীয়ে 500 শাৰী স্ক্ৰ'ল কৰোতে ওপৰৰ শাৰী দৃশ্যমান ৰাখিব লাগে। ব্যৱহৃত সুবিধা",
   [["freeze top row", "ওপৰৰ শাৰী ফ্ৰিজ কৰা"],
    ["print titles", "প্ৰিন্ট শিৰোনাম"],
    ["hide the row", "শাৰী লুকুওৱা"],
@@ -1021,7 +1021,7 @@ add("computer-277",
 
 add("computer-278",
   "A user must remove duplicate rows from a list of 5,000 entries in Excel. The correct tool is",
-  "ব্যৱহাৰকাৰীয়ে এক্সেলত ৫,০০০ প্ৰৱেশৰ তালিকাৰপৰা নকল শাৰী আঁতৰাব লাগে। শুদ্ধ সঁজুলি",
+  "ব্যৱহাৰকাৰীয়ে এক্সেলত 5,000 প্ৰৱেশৰ তালিকাৰপৰা নকল শাৰী আঁতৰাব লাগে। শুদ্ধ সঁজুলি",
   [["remove duplicates on the data tab", "ডেটা টেবত নকল আঁতৰোৱা"],
    ["sort ascending only", "কেৱল ঊৰ্ধ্বক্ৰমে ছৰ্ট কৰা"],
    ["conditional formatting", "চৰ্তসাপেক্ষ বিন্যাস"],
@@ -1054,20 +1054,20 @@ useLeaf("dbms-number-system");
 
 add("computer-281",
   "The decimal number 45 is represented in binary as",
-  "দশমিক সংখ্যা ৪৫ দ্বিমিকত হ'ব",
-  [["101101", "১০১১০১"],
-   ["101011", "১০১০১১"],
-   ["110101", "১১০১০১"],
-   ["100101", "১০০১০১"]], 0,
+  "দশমিক সংখ্যা 45 দ্বিমিকত হ'ব",
+  [["101101", "101101"],
+   ["101011", "101011"],
+   ["110101", "110101"],
+   ["100101", "100101"]], 0,
   "Thirty-two plus eight plus four plus one is forty-five, which sets the bits at 32, 8, 4 and 1 and gives 101101. The other patterns sum to forty-three, fifty-three and thirty-seven.",
-  "বত্ৰিশ যোগ আঠ যোগ চাৰি যোগ এক = পঞ্চল্লিশ, যিয়ে ৩২, ৮, ৪ আৰু ১ ৰ স্থানত বিট দি ১০১১০১ দিয়ে। আন আৰ্হিবোৰৰ যোগফল তেতাল্লিশ, তিৰ্পন্ন আৰু সাতত্ৰিশ।");
+  "বত্ৰিশ যোগ আঠ যোগ চাৰি যোগ এক = পঞ্চল্লিশ, যিয়ে 32, 8, 4 আৰু 1 ৰ স্থানত বিট দি 101101 দিয়ে। আন আৰ্হিবোৰৰ যোগফল তেতাল্লিশ, তিৰ্পন্ন আৰু সাতত্ৰিশ।");
 
 add("computer-282",
   "A register holds the bit pattern 11011 and the technician must report it as a decimal count. The value is",
-  "ৰেজিষ্টাৰত ১১০১১ বিট আৰ্হি আছে আৰু কৰ্মীয়ে তাক দশমিক গণনা হিচাপে জনাব লাগে। মানটো",
-  [["27", "২৭"], ["23", "২৩"], ["29", "২৯"], ["31", "৩১"]], 0,
+  "ৰেজিষ্টাৰত 11011 বিট আৰ্হি আছে আৰু কৰ্মীয়ে তাক দশমিক গণনা হিচাপে জনাব লাগে। মানটো",
+  [["27", "27"], ["23", "23"], ["29", "29"], ["31", "31"]], 0,
   "Sixteen plus eight plus two plus one is twenty-seven, counting the set bits at 16, 8, 2 and 1. Twenty-three, twenty-nine and thirty-one would need different bit patterns.",
-  "ষোল্ল যোগ আঠ যোগ দুই যোগ এক = সাতাইশ, ১৬, ৮, ২ আৰু ১ ৰ স্থানত থকা বিট গণি। তেইশ, ঊনত্ৰিশ আৰু একত্ৰিশৰ বাবে বেলেগ বিট আৰ্হি লাগে।");
+  "ষোল্ল যোগ আঠ যোগ দুই যোগ এক = সাতাইশ, 16, 8, 2 আৰু 1 ৰ স্থানত থকা বিট গণি। তেইশ, ঊনত্ৰিশ আৰু একত্ৰিশৰ বাবে বেলেগ বিট আৰ্হি লাগে।");
 
 add("computer-283",
   "In a database, a candidate key that was not chosen as the primary key is called a",
@@ -1082,7 +1082,7 @@ add("computer-283",
 add("computer-284",
   "The hexadecimal number 2F has the decimal value",
   "ষোড়শিক সংখ্যা 2F ৰ দশমিক মান",
-  [["47", "৪৭"], ["31", "৩১"], ["215", "২১৫"], ["45", "৪৫"]], 0,
+  [["47", "47"], ["31", "31"], ["215", "215"], ["45", "45"]], 0,
   "The left digit is two sixteens, or thirty-two, and F is fifteen, so the total is forty-seven. Thirty-one, two hundred fifteen and forty-five come from misreading F or the place values.",
   "বাওঁ অংকটো দুই ষোল্ল, অৰ্থাৎ বত্ৰিশ, আৰু F  পোন্ধৰ, সেয়ে মুঠ সাতচল্লিশ। একত্ৰিশ, দুইশ পোন্ধৰ আৰু পঞ্চল্লিশ F বা স্থানীয় মান ভুল পঢ়াৰপৰা আহে।");
 
@@ -1098,13 +1098,13 @@ add("computer-285",
 
 add("computer-286",
   "The result of adding the binary numbers 1101 and 1011 is",
-  "দ্বিমিক সংখ্যা ১১০১ আৰু ১০১১ যোগ কৰাৰ ফল",
-  [["11000", "১১০০০"],
-   ["10110", "১০১১০"],
-   ["11010", "১১০১০"],
-   ["10011", "১০০১১"]], 0,
+  "দ্বিমিক সংখ্যা 1101 আৰু 1011 যোগ কৰাৰ ফল",
+  [["11000", "11000"],
+   ["10110", "10110"],
+   ["11010", "11010"],
+   ["10011", "10011"]], 0,
   "Thirteen plus eleven is twenty-four, and twenty-four in binary is 11000, with a carry out of the fourth place. The other patterns are twenty-two, twenty-six and nineteen.",
-  "তেৰ যোগ এঘাৰ = চৌবিশ, আৰু দ্বিমিকত চৌবিশ ১১০০০, চতুৰ্থ স্থানৰপৰা কেৰী ওলায়। আন আৰ্হিবোৰ বাইশ, ছাব্বিশ আৰু ঊনৈশ।");
+  "তেৰ যোগ এঘাৰ = চৌবিশ, আৰু দ্বিমিকত চৌবিশ 11000, চতুৰ্থ স্থানৰপৰা কেৰী ওলায়। আন আৰ্হিবোৰ বাইশ, ছাব্বিশ আৰু ঊনৈশ।");
 
 add("computer-287",
   "In SQL, the clause used to filter rows before grouping is",
@@ -1128,10 +1128,10 @@ add("computer-288",
 
 add("computer-289",
   "A file permission mask is stored as the binary pattern 101101 and must be written in octal for the config file. The octal value is",
-  "ফাইল অনুমতিৰ মাস্ক ১০১১০১ দ্বিমিক আৰ্হিত আছে আৰু কনফিগ ফাইলত অষ্টিকত লিখিব লাগে। অষ্টিক মানটো",
-  [["55", "৫৫"], ["45", "৪৫"], ["65", "৬৫"], ["101", "১০১"]], 0,
+  "ফাইল অনুমতিৰ মাস্ক 101101 দ্বিমিক আৰ্হিত আছে আৰু কনফিগ ফাইলত অষ্টিকত লিখিব লাগে। অষ্টিক মানটো",
+  [["55", "55"], ["45", "45"], ["65", "65"], ["101", "101"]], 0,
   "Grouping from the right in threes gives 101 and 101, which are five and five, so the octal form is 55. The other options come from misgrouping or reading in decimal.",
-  "সোঁফালৰপৰা তিনি কৰি গোটালে ১০১ আৰু ১০১ পোৱা যায়, যি পাঁচ আৰু পাঁচ, সেয়ে অষ্টিক ৰূপ ৫৫। আন বাছনিবোৰ ভুল গোট বা দশমিক পঢ়াৰপৰা আহে।");
+  "সোঁফালৰপৰা তিনি কৰি গোটালে 101 আৰু 101 পোৱা যায়, যি পাঁচ আৰু পাঁচ, সেয়ে অষ্টিক ৰূপ 55। আন বাছনিবোৰ ভুল গোট বা দশমিক পঢ়াৰপৰা আহে।");
 
 add("computer-290",
   "A database table stores a customer's city in every order row. The anomaly this creates is",
@@ -1145,13 +1145,13 @@ add("computer-290",
 
 add("computer-291",
   "A subnet has 200 usable host addresses to number. The binary form the engineer writes for 200 is",
-  "এটা ছাবনেটত ২০০ ব্যৱহাৰযোগ্য হ'ষ্ট ঠিকনা দিব লাগে। অভিযন্তাই ২০০ ৰ বাবে লিখা দ্বিমিক ৰূপ",
-  [["11001000", "১১০০১০০০"],
-   ["11000100", "১১০০০১০০"],
-   ["10101000", "১০১০১০০০"],
-   ["11100000", "১১১০০০০০"]], 0,
+  "এটা ছাবনেটত 200 ব্যৱহাৰযোগ্য হ'ষ্ট ঠিকনা দিব লাগে। অভিযন্তাই 200 ৰ বাবে লিখা দ্বিমিক ৰূপ",
+  [["11001000", "11001000"],
+   ["11000100", "11000100"],
+   ["10101000", "10101000"],
+   ["11100000", "11100000"]], 0,
   "One hundred twenty-eight plus sixty-four plus eight is two hundred, which sets bits 7, 6 and 3 and gives 11001000. The others evaluate to one hundred ninety-six, one hundred sixty-eight and two hundred twenty-four.",
-  "একশ অঠাইশ যোগ চৌষট্টি যোগ আঠ = দুইশ, যিয়ে ৭, ৬ আৰু ৩ নম্বৰ বিট দি ১১০০১০০০ দিয়ে। আনবোৰৰ মান একশ ছয়ানব্বৈ, একশ অঠষষ্টি আৰু দুইশ চৌবিশ।");
+  "একশ অঠাইশ যোগ চৌষট্টি যোগ আঠ = দুইশ, যিয়ে 7, 6 আৰু 3 নম্বৰ বিট দি 11001000 দিয়ে। আনবোৰৰ মান একশ ছয়ানব্বৈ, একশ অঠষষ্টি আৰু দুইশ চৌবিশ।");
 
 add("computer-292",
   "A query must return only those departments that have more than five employees. The clause used is",
@@ -1165,10 +1165,10 @@ add("computer-292",
 
 add("computer-293",
   "The hexadecimal equivalent of the decimal number 255 is",
-  "দশমিক সংখ্যা ২৫৫ ৰ ষোড়শিক সমতুল্য",
-  [["FF", "FF"], ["FE", "FE"], ["F0", "F0"], ["1FF", "১FF"]], 0,
+  "দশমিক সংখ্যা 255 ৰ ষোড়শিক সমতুল্য",
+  [["FF", "FF"], ["FE", "FE"], ["F0", "F0"], ["1FF", "1FF"]], 0,
   "Two hundred fifty-five is fifteen sixteens plus fifteen, which is FF, the largest two digit hexadecimal value. FE is two hundred fifty-four, F0 is two hundred forty and 1FF is five hundred eleven.",
-  "দুইশ পঞ্চাশ পাঁচ = পোন্ধৰ ষোল্ল যোগ পোন্ধৰ, যি FF, দুই অংকৰ আটাই ডাঙৰ ষোড়শিক মান। FE  দুইশ চুৱান্ন, F0  দুইশ চল্লিশ আৰু ১FF  পাঁচশ এঘাৰ।");
+  "দুইশ পঞ্চাশ পাঁচ = পোন্ধৰ ষোল্ল যোগ পোন্ধৰ, যি FF, দুই অংকৰ আটাই ডাঙৰ ষোড়শিক মান। FE  দুইশ চুৱান্ন, F0  দুইশ চল্লিশ আৰু 1FF  পাঁচশ এঘাৰ।");
 
 add("computer-294",
   "A foreign key in a child table must satisfy which rule?",
@@ -1182,14 +1182,14 @@ add("computer-294",
 
 add("computer-295",
   "The binary subtraction 1000 minus 1 gives",
-  "দ্বিমিক বিয়োগ ১০০০ ৰপৰা ১ বিয়োগ কৰিলে",
-  [["111", "১১১"], ["1001", "১০০১"], ["110", "১১০"], ["1011", "১০১১"]], 0,
+  "দ্বিমিক বিয়োগ 1000 ৰপৰা 1 বিয়োগ কৰিলে",
+  [["111", "111"], ["1001", "1001"], ["110", "110"], ["1011", "1011"]], 0,
   "Eight minus one is seven, and seven in binary is 111. The other options are nine, six and eleven.",
-  "আঠ বিয়োগ এক = সাত, আৰু দ্বিমিকত সাত ১১১। আন বাছনিবোৰ ন, ছয় আৰু এঘাৰ।");
+  "আঠ বিয়োগ এক = সাত, আৰু দ্বিমিকত সাত 111। আন বাছনিবোৰ ন, ছয় আৰু এঘাৰ।");
 
 add("computer-296",
   "A report that filters on customer_id takes 40 seconds on a table of two million rows. The change that will speed it up most is to",
-  "বিশ লাখ শাৰীৰ তালিকাত customer_id ৰ ওপৰত ছাঁকি লোৱা প্ৰতিবেদন এটাত ৪০ ছেকেণ্ড লাগে। তাক আটাই দ্ৰুত কৰা পৰিৱৰ্তন",
+  "বিশ লাখ শাৰীৰ তালিকাত customer_id ৰ ওপৰত ছাঁকি লোৱা প্ৰতিবেদন এটাত 40 ছেকেণ্ড লাগে। তাক আটাই দ্ৰুত কৰা পৰিৱৰ্তন",
   [["speed up searches on that column", "সেই স্তম্ভত সন্ধান দ্ৰুত কৰিবলৈ"],
    ["reduce the disk space used", "ব্যৱহৃত ডিস্ক স্থান কমাবলৈ"],
    ["encrypt the values", "মানবোৰ এনক্ৰিপ্ট কৰিবলৈ"],
@@ -1199,10 +1199,10 @@ add("computer-296",
 
 add("computer-297",
   "The two's complement of the 4 bit binary number 0110 is",
-  "৪ বিট দ্বিমিক সংখ্যা ০১১০ ৰ দুইৰ পূৰক",
-  [["1010", "১০১০"], ["1001", "১০০১"], ["0111", "০১১১"], ["1100", "১১০০"]], 0,
+  "4 বিট দ্বিমিক সংখ্যা 0110 ৰ দুইৰ পূৰক",
+  [["1010", "1010"], ["1001", "1001"], ["0111", "0111"], ["1100", "1100"]], 0,
   "Inverting the bits gives 1001 and adding one gives 1010, which represents minus six. 1001 is only the inversion, and 0111 and 1100 are unrelated values.",
-  "বিটবোৰ ওলটালে ১০০১ আৰু এক যোগ কৰিলে ১০১০, যিয়ে ঋণাত্মক ছয় বুজায়। ১০০১ কেৱল ওলোটা, আৰু ০১১১ তথা ১১০০ অসম্পৰ্কীয় মান।");
+  "বিটবোৰ ওলটালে 1001 আৰু এক যোগ কৰিলে 1010, যিয়ে ঋণাত্মক ছয় বুজায়। 1001 কেৱল ওলোটা, আৰু 0111 তথা 1100 অসম্পৰ্কীয় মান।");
 
 add("computer-298",
   "A view in a database is best described as",
@@ -1216,10 +1216,10 @@ add("computer-298",
 
 add("computer-299",
   "The decimal value of the binary fraction 0.101 is",
-  "দ্বিমিক ভগ্নাংশ ০.১০১ ৰ দশমিক মান",
-  [["0.625", "০.৬২৫"], ["0.5", "০.৫"], ["0.75", "০.৭৫"], ["0.375", "০.৩৭৫"]], 0,
+  "দ্বিমিক ভগ্নাংশ 0.101 ৰ দশমিক মান",
+  [["0.625", "0.625"], ["0.5", "0.5"], ["0.75", "0.75"], ["0.375", "0.375"]], 0,
   "The bits stand for one half, zero quarters and one eighth, and 0.5 plus 0.125 is 0.625. The other values would need different bit patterns.",
-  "বিটবোৰে আধা, শূন্য চতুৰ্থাংশ আৰু এক অষ্টমাংশ বুজায়, আৰু ০.৫ যোগ ০.১২৫ = ০.৬২৫। আন মানৰ বাবে বেলেগ বিট আৰ্হি লাগে।");
+  "বিটবোৰে আধা, শূন্য চতুৰ্থাংশ আৰু এক অষ্টমাংশ বুজায়, আৰু 0.5 যোগ 0.125 = 0.625। আন মানৰ বাবে বেলেগ বিট আৰ্হি লাগে।");
 
 add("computer-300",
   "A table has columns order_id, product_id and quantity, with the key being order_id plus product_id. Storing product_name here violates",

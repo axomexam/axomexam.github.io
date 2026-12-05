@@ -54,7 +54,7 @@ module.exports = [
  ],
  [
   "Which Assamese leader was a prominent Congress Chief Minister in the 1950s and 1960s?",
-  "১৯৫০ আৰু ১৯৬০ৰ দশকত এজন বিশিষ্ট কংগ্ৰেছ মুখ্যমন্ত্ৰী কোন আছিল?",
+  "1950 আৰু 1960ৰ দশকত এজন বিশিষ্ট কংগ্ৰেছ মুখ্যমন্ত্ৰী কোন আছিল?",
   [
    "Bimala Prasad Chaliha",
    "বিমলা প্ৰসাদ চলিহা",
@@ -67,11 +67,11 @@ module.exports = [
   ],
   0,
   "Bimala Prasad Chaliha was a prominent Congress Chief Minister of Assam in the 1950s and 1960s.",
-  "বিমলা প্ৰসাদ চলিহা ১৯৫০ আৰু ১৯৬০ৰ দশকত অসমৰ এজন বিশিষ্ট কংগ্ৰেছ মুখ্যমন্ত্ৰী আছিল।"
+  "বিমলা প্ৰসাদ চলিহা 1950 আৰু 1960ৰ দশকত অসমৰ এজন বিশিষ্ট কংগ্ৰেছ মুখ্যমন্ত্ৰী আছিল।"
  ],
  [
   "Which Assamese leader held the office of Chief Minister of Assam from 1957 to 1970?",
-  "কোন অসমীয়া নেতাই ১৯৫৭ চনৰ পৰা ১৯৭০ চনলৈ অসমৰ মুখ্যমন্ত্ৰী পদত আছিল?",
+  "কোন অসমীয়া নেতাই 1957 চনৰ পৰা 1970 চনলৈ অসমৰ মুখ্যমন্ত্ৰী পদত আছিল?",
   [
    "Bimala Prasad Chaliha",
    "বিমলা প্ৰসাদ চলিহা",
@@ -84,11 +84,11 @@ module.exports = [
   ],
   0,
   "Bimala Prasad Chaliha was Chief Minister from 1957 to 1970; Meghalaya and Mizoram were made Union Territories in 1972, under Mahendra Mohan Choudhury.",
-  "বিমলা প্ৰসাদ চলিহা ১৯৫৭-১৯৭০ চনলৈ মুখ্যমন্ত্ৰী আছিল; ১৯৭২ চনত মেঘালয় আৰু মিজোৰামক কেন্দ্ৰীয় শাসিত অঞ্চল কৰা হয়, মহেন্দ্ৰ মোহন চৌধুৰীৰ সময়ত।"
+  "বিমলা প্ৰসাদ চলিহা 1957-1970 চনলৈ মুখ্যমন্ত্ৰী আছিল; 1972 চনত মেঘালয় আৰু মিজোৰামক কেন্দ্ৰীয় শাসিত অঞ্চল কৰা হয়, মহেন্দ্ৰ মোহন চৌধুৰীৰ সময়ত।"
  ],
  [
   "Which Assamese leader was Chief Minister during the 1960 language movement?",
-  "১৯৬০ চনৰ ভাষা আন্দোলনৰ সময়ত অসমৰ মুখ্যমন্ত্ৰী কোন আছিল?",
+  "1960 চনৰ ভাষা আন্দোলনৰ সময়ত অসমৰ মুখ্যমন্ত্ৰী কোন আছিল?",
   [
    "Bimala Prasad Chaliha",
    "বিমলা প্ৰসাদ চলিহা",
@@ -101,11 +101,11 @@ module.exports = [
   ],
   0,
   "Bimala Prasad Chaliha was Chief Minister during the 1960 language movement in Assam.",
-  "১৯৬০ চনৰ অসম ভাষা আন্দোলনৰ সময়ত বিমলা প্ৰসাদ চলিহা মুখ্যমন্ত্ৰী আছিল।"
+  "1960 চনৰ অসম ভাষা আন্দোলনৰ সময়ত বিমলা প্ৰসাদ চলিহা মুখ্যমন্ত্ৰী আছিল।"
  ],
  [
   "Which Assamese leader was the Chief Minister of Assam in the 1980s?",
-  "১৯৮০ৰ দশকত অসমৰ মুখ্যমন্ত্ৰী কোন আছিল?",
+  "1980ৰ দশকত অসমৰ মুখ্যমন্ত্ৰী কোন আছিল?",
   [
    "Hiteswar Saikia and Prafulla Kumar Mahanta",
    "হিতেশ্বৰ শইকীয়া আৰু প্ৰফুল্ল কুমাৰ মহন্ত",
@@ -118,11 +118,11 @@ module.exports = [
   ],
   0,
   "Hiteswar Saikia and Prafulla Kumar Mahanta were Chief Ministers of Assam in the 1980s.",
-  "হিতেশ্বৰ শইকীয়া আৰু প্ৰফুল্ল কুমাৰ মহন্ত ১৯৮০ৰ দশকত অসমৰ মুখ্যমন্ত্ৰী আছিল।"
+  "হিতেশ্বৰ শইকীয়া আৰু প্ৰফুল্ল কুমাৰ মহন্ত 1980ৰ দশকত অসমৰ মুখ্যমন্ত্ৰী আছিল।"
  ],
  [
   "Which Assamese leader was the Chief Minister of Assam in the 1990s?",
-  "১৯৯০ৰ দশকত অসমৰ মুখ্যমন্ত্ৰী কোন আছিল?",
+  "1990ৰ দশকত অসমৰ মুখ্যমন্ত্ৰী কোন আছিল?",
   [
    "Hiteswar Saikia and Prafulla Kumar Mahanta",
    "হিতেশ্বৰ শইকীয়া আৰু প্ৰফুল্ল কুমাৰ মহন্ত",
@@ -135,11 +135,11 @@ module.exports = [
   ],
   0,
   "Hiteswar Saikia and Prafulla Kumar Mahanta were Chief Ministers of Assam in the 1990s.",
-  "হিতেশ্বৰ শইকীয়া আৰু প্ৰফুল্ল কুমাৰ মহন্ত ১৯৯০ৰ দশকত অসমৰ মুখ্যমন্ত্ৰী আছিল।"
+  "হিতেশ্বৰ শইকীয়া আৰু প্ৰফুল্ল কুমাৰ মহন্ত 1990ৰ দশকত অসমৰ মুখ্যমন্ত্ৰী আছিল।"
  ],
  [
   "Which Assamese leader was the Chief Minister of Assam in the 2000s?",
-  "২০০০ৰ দশকত অসমৰ মুখ্যমন্ত্ৰী কোন আছিল?",
+  "2000ৰ দশকত অসমৰ মুখ্যমন্ত্ৰী কোন আছিল?",
   [
    "Tarun Gogoi",
    "তৰুণ গগৈ",
@@ -152,7 +152,7 @@ module.exports = [
   ],
   0,
   "Tarun Gogoi served as Chief Minister of Assam for three consecutive terms from 2001.",
-  "তৰুণ গগৈয়ে ২০০১ চনৰ পৰা তিনিটা ক্ৰমিক কাৰ্যকাল অসমৰ মুখ্যমন্ত্ৰী হিচাপে কাৰ্যনিৰ্বাহ কৰিছিল।"
+  "তৰুণ গগৈয়ে 2001 চনৰ পৰা তিনিটা ক্ৰমিক কাৰ্যকাল অসমৰ মুখ্যমন্ত্ৰী হিচাপে কাৰ্যনিৰ্বাহ কৰিছিল।"
  ],
  [
   "Which Assamese leader was the Chief Minister of Assam for three consecutive terms?",
@@ -169,11 +169,11 @@ module.exports = [
   ],
   0,
   "Tarun Gogoi served three consecutive terms as Chief Minister of Assam from 2001 to 2016.",
-  "তৰুণ গগৈয়ে ২০০১ৰ পৰা ২০১৬লৈ তিনিটা ক্ৰমিক কাৰ্যকাল অসমৰ মুখ্যমন্ত্ৰী হিচাপে কাৰ্যনিৰ্বাহ কৰিছিল।"
+  "তৰুণ গগৈয়ে 2001ৰ পৰা 2016লৈ তিনিটা ক্ৰমিক কাৰ্যকাল অসমৰ মুখ্যমন্ত্ৰী হিচাপে কাৰ্যনিৰ্বাহ কৰিছিল।"
  ],
  [
   "Which Assamese leader became Chief Minister of Assam in 2016?",
-  "২০১৬ চনত অসমৰ মুখ্যমন্ত্ৰী কোন হৈছিল?",
+  "2016 চনত অসমৰ মুখ্যমন্ত্ৰী কোন হৈছিল?",
   [
    "Sarbananda Sonowal",
    "সৰ্বানন্দ সোণোৱাল",
@@ -186,11 +186,11 @@ module.exports = [
   ],
   0,
   "Sarbananda Sonowal became Chief Minister of Assam in 2016.",
-  "সৰ্বানন্দ সোণোৱাল ২০১৬ চনত অসমৰ মুখ্যমন্ত্ৰী হৈছিল।"
+  "সৰ্বানন্দ সোণোৱাল 2016 চনত অসমৰ মুখ্যমন্ত্ৰী হৈছিল।"
  ],
  [
   "Which Assamese leader became Chief Minister of Assam in 2021?",
-  "২০২১ চনত অসমৰ মুখ্যমন্ত্ৰী কোন হৈছিল?",
+  "2021 চনত অসমৰ মুখ্যমন্ত্ৰী কোন হৈছিল?",
   [
    "Himanta Biswa Sarma",
    "হিমন্ত বিশ্ব শৰ্মা",
@@ -203,11 +203,11 @@ module.exports = [
   ],
   0,
   "Himanta Biswa Sarma became Chief Minister of Assam in 2021.",
-  "হিমন্ত বিশ্ব শৰ্মা ২০২১ চনত অসমৰ মুখ্যমন্ত্ৰী হৈছিল।"
+  "হিমন্ত বিশ্ব শৰ্মা 2021 চনত অসমৰ মুখ্যমন্ত্ৰী হৈছিল।"
  ],
  [
   "Which Assamese leader was the Chief Minister of Assam in 2016 after the BJP-led alliance won?",
-  "বিজেপি নেতৃত্বাধীন মিত্ৰজোঁট জয়ী হোৱাৰ পিছত ২০১৬ চনত অসমৰ মুখ্যমন্ত্ৰী কোন হৈছিল?",
+  "বিজেপি নেতৃত্বাধীন মিত্ৰজোঁট জয়ী হোৱাৰ পিছত 2016 চনত অসমৰ মুখ্যমন্ত্ৰী কোন হৈছিল?",
   [
    "Sarbananda Sonowal",
    "সৰ্বানন্দ সোণোৱাল",
@@ -220,7 +220,7 @@ module.exports = [
   ],
   0,
   "Sarbananda Sonowal became Chief Minister in 2016 after the BJP-led alliance won the Assam election.",
-  "বিজেপি নেতৃত্বাধীন মিত্ৰজোঁটে অসম নিৰ্বাচন জয়ী হোৱাৰ পিছত ২০১৬ চনত সৰ্বানন্দ সোণোৱাল মুখ্যমন্ত্ৰী হৈছিল।"
+  "বিজেপি নেতৃত্বাধীন মিত্ৰজোঁটে অসম নিৰ্বাচন জয়ী হোৱাৰ পিছত 2016 চনত সৰ্বানন্দ সোণোৱাল মুখ্যমন্ত্ৰী হৈছিল।"
  ],
  [
   "Which Assamese leader is known for the 'Act East' policy focus on Assam?",
@@ -241,7 +241,7 @@ module.exports = [
  ],
  [
   "Which Assamese city hosted the 2007 National Games?",
-  "কোন অসমীয়া চহৰে ২০০৭ চনৰ ৰাষ্ট্ৰীয় ক্ৰীড়া আয়োজন কৰিছিল?",
+  "কোন অসমীয়া চহৰে 2007 চনৰ ৰাষ্ট্ৰীয় ক্ৰীড়া আয়োজন কৰিছিল?",
   [
    "Guwahati",
    "গুৱাহাটী",
@@ -254,11 +254,11 @@ module.exports = [
   ],
   0,
   "Guwahati hosted the 2007 National Games of India.",
-  "গুৱাহাটীয়ে ভাৰতৰ ২০০৭ চনৰ ৰাষ্ট্ৰীয় ক্ৰীড়া আয়োজন কৰিছিল।"
+  "গুৱাহাটীয়ে ভাৰতৰ 2007 চনৰ ৰাষ্ট্ৰীয় ক্ৰীড়া আয়োজন কৰিছিল।"
  ],
  [
   "Which Assamese city hosted the 2016 South Asian Games?",
-  "কোন অসমীয়া চহৰে ২০১৬ চনৰ দক্ষিণ এছিয় ক্ৰীড়া আয়োজন কৰিছিল?",
+  "কোন অসমীয়া চহৰে 2016 চনৰ দক্ষিণ এছিয় ক্ৰীড়া আয়োজন কৰিছিল?",
   [
    "Guwahati and Shillong",
    "গুৱাহাটী আৰু শ্বিলং",
@@ -271,7 +271,7 @@ module.exports = [
   ],
   0,
   "Guwahati and Shillong jointly hosted the 2016 South Asian Games.",
-  "গুৱাহাটী আৰু শ্বিলঙে যুটীয়াভাৱে ২০১৬ চনৰ দক্ষিণ এছিয় ক্ৰীড়া আয়োজন কৰিছিল।"
+  "গুৱাহাটী আৰু শ্বিলঙে যুটীয়াভাৱে 2016 চনৰ দক্ষিণ এছিয় ক্ৰীড়া আয়োজন কৰিছিল।"
  ],
  [
   "Which Assamese stadium is a major cricket venue?",
@@ -309,7 +309,7 @@ module.exports = [
  ],
  [
   "Which Assamese boxer won a bronze medal at the Tokyo 2020 Olympic Games?",
-  "কোন অসমীয়া মুষ্টিযোদ্ধাই টকিঅ' ২০২০ অলিম্পিকত ব্ৰঞ্জৰ পদক জিকিছিল?",
+  "কোন অসমীয়া মুষ্টিযোদ্ধাই টকিঅ' 2020 অলিম্পিকত ব্ৰঞ্জৰ পদক জিকিছিল?",
   [
    "Lovlina Borgohain",
    "লাভলীনা বৰগোঁহাই",
@@ -322,7 +322,7 @@ module.exports = [
   ],
   0,
   "Lovlina Borgohain of Golaghat won bronze in the women's welterweight category at Tokyo 2020.",
-  "গোলাঘাটৰ লাভলীনা বৰগোঁহাইয়ে টকিঅ' ২০২০ ত মহিলাৰ ৱেলটাৰৱেইট শাখাত ব্ৰঞ্জৰ পদক জিকিছিল।"
+  "গোলাঘাটৰ লাভলীনা বৰগোঁহাইয়ে টকিঅ' 2020 ত মহিলাৰ ৱেলটাৰৱেইট শাখাত ব্ৰঞ্জৰ পদক জিকিছিল।"
  ],
  [
   "Which Assamese boxer won a medal at the world level?",
@@ -465,51 +465,51 @@ module.exports = [
   "আইআইটি গুৱাহাটী কিমান চনত প্ৰতিষ্ঠা হৈছিল?",
   [
    "1994 CE",
-   "১৯৯৪ খ্ৰীষ্টাব্দ",
+   "1994 খ্ৰীষ্টাব্দ",
    "1984 CE",
-   "১৯৮৪ খ্ৰীষ্টাব্দ",
+   "1984 খ্ৰীষ্টাব্দ",
    "2004 CE",
-   "২০০৪ খ্ৰীষ্টাব্দ",
+   "2004 খ্ৰীষ্টাব্দ",
    "1974 CE",
-   "১৯৭৪ খ্ৰীষ্টাব্দ"
+   "1974 খ্ৰীষ্টাব্দ"
   ],
   0,
   "IIT Guwahati was established in 1994, a premier technical institute in Assam.",
-  "আইআইটি গুৱাহাটী ১৯৯৪ চনত প্ৰতিষ্ঠা হৈছিল, অসমত এটা প্ৰধান কাৰিকৰী প্ৰতিষ্ঠান।"
+  "আইআইটি গুৱাহাটী 1994 চনত প্ৰতিষ্ঠা হৈছিল, অসমত এটা প্ৰধান কাৰিকৰী প্ৰতিষ্ঠান।"
  ],
  [
   "In which year was NIT Silchar established?",
   "এনআইটি শিলচৰ কিমান চনত প্ৰতিষ্ঠা হৈছিল?",
   [
    "1967 CE",
-   "১৯৬৭ খ্ৰীষ্টাব্দ",
+   "1967 খ্ৰীষ্টাব্দ",
    "1957 CE",
-   "১৯৫৭ খ্ৰীষ্টাব্দ",
+   "1957 খ্ৰীষ্টাব্দ",
    "1977 CE",
-   "১৯৭৭ খ্ৰীষ্টাব্দ",
+   "1977 খ্ৰীষ্টাব্দ",
    "1987 CE",
-   "১৯৮৭ খ্ৰীষ্টাব্দ"
+   "1987 খ্ৰীষ্টাব্দ"
   ],
   0,
   "NIT Silchar was established in 1967 as a regional engineering college.",
-  "এনআইটি শিলচৰ ১৯৬৭ চনত এটা আঞ্চলিক অভিযান্ত্ৰিক মহাবিদ্যালয় হিচাপে প্ৰতিষ্ঠা হৈছিল।"
+  "এনআইটি শিলচৰ 1967 চনত এটা আঞ্চলিক অভিযান্ত্ৰিক মহাবিদ্যালয় হিচাপে প্ৰতিষ্ঠা হৈছিল।"
  ],
  [
   "In which year was the Assam Engineering College established?",
   "অসম অভিযান্ত্ৰিক মহাবিদ্যালয় কিমান চনত প্ৰতিষ্ঠা হৈছিল?",
   [
    "1955 CE",
-   "১৯৫৫ খ্ৰীষ্টাব্দ",
+   "1955 খ্ৰীষ্টাব্দ",
    "1945 CE",
-   "১৯৪৫ খ্ৰীষ্টাব্দ",
+   "1945 খ্ৰীষ্টাব্দ",
    "1965 CE",
-   "১৯৬৫ খ্ৰীষ্টাব্দ",
+   "1965 খ্ৰীষ্টাব্দ",
    "1975 CE",
-   "১৯৭৫ খ্ৰীষ্টাব্দ"
+   "1975 খ্ৰীষ্টাব্দ"
   ],
   0,
   "The Assam Engineering College was established in 1955 at Guwahati.",
-  "অসম অভিযান্ত্ৰিক মহাবিদ্যালয় ১৯৫৫ চনত গুৱাহাটীত প্ৰতিষ্ঠা হৈছিল।"
+  "অসম অভিযান্ত্ৰিক মহাবিদ্যালয় 1955 চনত গুৱাহাটীত প্ৰতিষ্ঠা হৈছিল।"
  ],
  [
   "Which Assamese city is known for the Assam Engineering College?",

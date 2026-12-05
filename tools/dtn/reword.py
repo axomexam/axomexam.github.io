@@ -252,7 +252,7 @@ REWORD = {
          "মোহনৰ পিতৃৰ একমাত্ৰ জীয়েক ৰবিৰ মাতৃ। মোহন ৰবিৰ লগত কেনে সম্পৰ্কীয়?"),
     "How many times do the hands of a clock overlap in 12 hours?":
         ("In a span of 12 hours, how many times do a clock's hands overlap?",
-         "১২ ঘণ্টাৰ সময়ছোৱাত ঘড়ীৰ কাঁটা কিমানবাৰ ওপৰত পৰে?"),
+         "12 ঘণ্টাৰ সময়ছোৱাত ঘড়ীৰ কাঁটা কিমানবাৰ ওপৰত পৰে?"),
     "How many days are there in a leap year?":
         ("A leap year contains how many days?",
          "এটা অধিবৰ্ষত কিমান দিন থাকে?"),

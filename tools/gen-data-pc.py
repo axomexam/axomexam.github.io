@@ -72,7 +72,7 @@ for n in [10, 12, 15, 20, 8]:
         f"{as_num(n)} জন মানুহৰ সভাত প্ৰতিজনে প্ৰত্যেকৰ সৈতে এবাৰ হাত মিলায়। মুঠ হাত মিলোৱাৰ সংখ্যা নিৰ্ণয় কৰা।",
         v, [n * (n - 1), v * 2, n * n, n + 1],
         f"Handshakes = {n}C2 = {n}({n}-1)/2 = {v}.",
-        f"হাত মিলোৱা = {as_num(n)}C২ = {as_num(v)}।")
+        f"হাত মিলোৱা = {as_num(n)}C2 = {as_num(v)}।")
 
 # 7. digits
 for n, r in [(5, 3), (6, 3), (4, 2), (7, 3)]:
@@ -98,11 +98,11 @@ for total_m, total_w, r in [(5, 4, 3), (6, 3, 2), (4, 4, 2)]:
         f"{as_num(total_m)} জন পুৰুষ আৰু {as_num(total_w)} জন মহিলাৰ পৰা {as_num(r)} জনীয়া সমিতি গঠন কৰিব লাগে, য'ত ঠিক এজন পুৰুষ থাকিব। কিমান ধৰণে কৰিব পাৰি?",
         v, [math.comb(total_m + total_w, r), v * 2, math.comb(total_m, 1) * math.comb(total_w, r), v + 10],
         f"Choose 1 man from {total_m} and {r-1} women from {total_w}: {total_m}C1 × {total_w}C{r-1} = {v}.",
-        f"১ জন পুৰুষ আৰু {as_num(r-1)} জন মহিলা বাছনি: {as_num(v)} ধৰণ।")
+        f"1 জন পুৰুষ আৰু {as_num(r-1)} জন মহিলা বাছনি: {as_num(v)} ধৰণ।")
 
 for total, men in [(10, 6), (12, 7), (9, 5)]:
     add(f"A committee of 3 is to be formed from {total} people of whom {men} are men. In how many ways can it contain at least one woman?",
-        f"{as_num(total)} জনৰ পৰা (ইয়াৰে {as_num(men)} জন পুৰুষ) ৩ জনীয়া সমিতি গঠন কৰা হয়। কমেও এজনী মহিলা থকা কিমান ধৰণ আছে?",
+        f"{as_num(total)} জনৰ পৰা (ইয়াৰে {as_num(men)} জন পুৰুষ) 3 জনীয়া সমিতি গঠন কৰা হয়। কমেও এজনী মহিলা থকা কিমান ধৰণ আছে?",
         math.comb(total, 3) - math.comb(men, 3),
         [math.comb(total, 3), math.comb(men, 3), math.comb(total, 3) + math.comb(men, 3), math.comb(total, 2)],
         f"Total committees = {total}C3 = {math.comb(total,3)}; all-men committees = {men}C3 = {math.comb(men,3)}. At least one woman = {math.comb(total,3)-math.comb(men,3)}.",

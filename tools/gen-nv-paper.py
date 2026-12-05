@@ -141,7 +141,7 @@ for pr in range(6):
         add(panel, [correct, wrong1, wrong2, wrong3], 0,
             "A 6 by 6 sheet is folded once along the vertical centre line, left half on the right half. "
             "A hole is punched at the marked square. Which pattern appears on unfolding?",
-            "৬×৬ কাগজখন উলম্ব কেন্দ্ৰৰেখাত এবাৰ ভাঁজ কৰা হৈছে, বাওঁ আধা সোঁ আধাৰ ওপৰত। "
+            "6×6 কাগজখন উলম্ব কেন্দ্ৰৰেখাত এবাৰ ভাঁজ কৰা হৈছে, বাওঁ আধা সোঁ আধাৰ ওপৰত। "
             "চিহ্নিত ঠাইত এটা ফুটা কৰা হৈছে। মেলি দিলে কোনটো আৰ্হি দেখা যাব?",
             "The crease copies the hole to the mirror column, giving two holes in the same row.",
             "ভাঁজে ফুটাটো দাপোণ স্তম্ভলৈ নকল কৰে, সেয়ে একেই শাৰীত দুটা ফুটা হয়।")
@@ -158,7 +158,7 @@ for pr in range(3):
         add(panel, [correct, wrong1, wrong2, wrong3], 0,
             "A 6 by 6 sheet is folded once along the horizontal centre line, top half on the bottom half. "
             "A hole is punched at the marked square. Which pattern appears on unfolding?",
-            "৬×৬ কাগজখন অনুভূমিক কেন্দ্ৰৰেখাত এবাৰ ভাঁজ কৰা হৈছে, ওপৰ আধা তল আধাৰ ওপৰত। "
+            "6×6 কাগজখন অনুভূমিক কেন্দ্ৰৰেখাত এবাৰ ভাঁজ কৰা হৈছে, ওপৰ আধা তল আধাৰ ওপৰত। "
             "চিহ্নিত ঠাইত এটা ফুটা কৰা হৈছে। মেলি দিলে কোনটো আৰ্হি দেখা যাব?",
             "The crease copies the hole to the mirror row, giving two holes in the same column.",
             "ভাঁজে ফুটাটো দাপোণ শাৰীলৈ নকল কৰে, সেয়ে একেই স্তম্ভত দুটা ফুটা হয়।")

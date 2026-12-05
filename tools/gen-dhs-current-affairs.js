@@ -23,7 +23,7 @@ const LEAVES = new Set([
   "science-tech-environment",
 ]);
 
-const AS_DIGITS = "০১২৩৪৫৬৭৮৯";
+const AS_DIGITS = "0123456789";
 const foldAs = (s) => String(s).replace(/[0-9]/g, (d) => AS_DIGITS[Number(d)]);
 const SLOTS = [0, 1, 2, 3, 2, 1, 0, 3, 1, 2, 3, 0];
 

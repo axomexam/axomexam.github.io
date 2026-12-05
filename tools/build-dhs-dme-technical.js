@@ -570,7 +570,7 @@ function preparingShell(item) {
         <h2 style="font-size:1.12rem; color:var(--ink,#0f172a); margin:0 0 10px;">What this topic covers</h2>
         <p style="margin:0 0 12px;">${esc(leafEn)} is one of the topics in the ${esc(secEn)} section of the ${esc(examEn)} written examination. The paper is objective, carries 100 questions of one mark each in 120 minutes, and has no negative marking, so a candidate who has revised every topic in this section can attempt the full paper without leaving blanks. Questions on this topic are set at the diploma or degree standard of the post applied for, and the paper is bilingual in English and Assamese.</p>
         <p style="margin:0 0 12px;">Until the bank for this topic is published, use the neighbouring topics below. Each one is part of the same section and follows the same pattern, so practice there keeps your revision moving while this page is filled in.</p>
-        <p style="margin:0;">${esc(leafAs)} — ${esc(secAs)} শিতানৰ এটা বিষয়। এই পৰীক্ষাৰ প্ৰশ্নকাকত উদ্দেশ্যমূলক, ১২০ মিনিটত ১০০ টা প্ৰশ্নৰ প্ৰতিটোৰে ১ নম্বৰ, আৰু ঋণাত্মক মাৰ্কিং নাই। এই বিষয়ৰ প্ৰশ্ন প্ৰাৰ্থীৰ ডিপ্লমা বা ডিগ্ৰী স্তৰত সোধা হয় আৰু প্ৰশ্নকাকত ইংৰাজী তথা অসমীয়া দুয়োটা ভাষাত থাকে।</p>
+        <p style="margin:0;">${esc(leafAs)} — ${esc(secAs)} শিতানৰ এটা বিষয়। এই পৰীক্ষাৰ প্ৰশ্নকাকত উদ্দেশ্যমূলক, 120 মিনিটত 100 টা প্ৰশ্নৰ প্ৰতিটোৰে 1 নম্বৰ, আৰু ঋণাত্মক মাৰ্কিং নাই। এই বিষয়ৰ প্ৰশ্ন প্ৰাৰ্থীৰ ডিপ্লমা বা ডিগ্ৰী স্তৰত সোধা হয় আৰু প্ৰশ্নকাকত ইংৰাজী তথা অসমীয়া দুয়োটা ভাষাত থাকে।</p>
       </div>
     </section>
 

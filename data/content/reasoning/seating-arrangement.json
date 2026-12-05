@@ -69,10 +69,10 @@
       "type": "linear",
       "q": { "en": "Eight friends A, B, C, D, E, F, G, H sit in a row facing North. A sits at one of the extreme ends. F sits third to the right of A. How many persons sit between F and the other extreme end?", "as": "আঠজন বন্ধু A, B, C, D, E, F, G, H উত্তৰলৈ মুখ কৰি শাৰীত বহে। A এটা মূৰত বহে। F, A ৰ সোঁ ফালে তৃতীয় স্থানত বহে। F আৰু আনটো মূৰৰ মাজত কিমানজন বহে?" },
       "options": [
-        { "option": "A", "en": "2", "as": "২" },
-        { "option": "B", "en": "3", "as": "৩" },
-        { "option": "C", "en": "4", "as": "৪" },
-        { "option": "D", "en": "5", "as": "৫" }
+        { "option": "A", "en": "2", "as": "2" },
+        { "option": "B", "en": "3", "as": "3" },
+        { "option": "C", "en": "4", "as": "4" },
+        { "option": "D", "en": "5", "as": "5" }
       ],
       "a": "C",
       "explanation": {
@@ -84,10 +84,10 @@
       "type": "linear",
       "q": { "en": "Five people sit in a row. Two people sit between Amit and Bhaskar. Bhaskar sits at the extreme right end. How many people sit to the left of Amit?", "as": "পাঁচজন লোক শাৰীত বহে। অমিত আৰু ভাস্কৰৰ মাজত দুজন বহে। ভাস্কৰ আটাইতকৈ সোঁ মূৰত বহে। অমিতৰ বাওঁ ফালে কিমানজন বহে?" },
       "options": [
-        { "option": "A", "en": "2", "as": "২" },
-        { "option": "B", "en": "3", "as": "৩" },
-        { "option": "C", "en": "1", "as": "১" },
-        { "option": "D", "en": "4", "as": "৪" }
+        { "option": "A", "en": "2", "as": "2" },
+        { "option": "B", "en": "3", "as": "3" },
+        { "option": "C", "en": "1", "as": "1" },
+        { "option": "D", "en": "4", "as": "4" }
       ],
       "a": "A",
       "explanation": {
@@ -99,15 +99,15 @@
       "type": "linear",
       "q": { "en": "In a row of 7 persons facing North, P is third from the left end and Q is third from the right end. How many persons sit between P and Q?", "as": "উত্তৰলৈ মুখ কৰা 7 জন লোকৰ শাৰীত P বাওঁ মূৰৰ পৰা তৃতীয় আৰু Q সোঁ মূৰৰ পৰা তৃতীয়। P আৰু Q ৰ মাজত কিমানজন বহে?" },
       "options": [
-        { "option": "A", "en": "1", "as": "১" },
-        { "option": "B", "en": "2", "as": "২" },
-        { "option": "C", "en": "3", "as": "৩" },
-        { "option": "D", "en": "0", "as": "০" }
+        { "option": "A", "en": "1", "as": "1" },
+        { "option": "B", "en": "2", "as": "2" },
+        { "option": "C", "en": "3", "as": "3" },
+        { "option": "D", "en": "0", "as": "0" }
       ],
       "a": "A",
       "explanation": {
         "en": "In a seven-seat row P is third from the left, that is seat 3, and Q is third from the right, that is seat 5. The only seat between them is seat 4, so exactly one person sits between P and Q. Both are fixed three seats in from their ends, so no other count can arise.",
-        "as": "সাতখন আসনৰ শাৰীত P বাওঁমূৰৰ পৰা তৃতীয়, অৰ্থাৎ আসন ৩, আৰু Q সোঁমূৰৰ পৰা তৃতীয়, অৰ্থাৎ আসন ৫। তেওঁলোকৰ মাজত কেৱল আসন ৪ থাকে, সেয়ে P আৰু Q ৰ মাজত ঠিক এজন বহে। দুয়ো নিজৰ মূৰৰ পৰা তিনিটা আসনত নিৰ্দিষ্ট, সেয়ে আন কোনো গণনা সম্ভৱ নহয়।"
+        "as": "সাতখন আসনৰ শাৰীত P বাওঁমূৰৰ পৰা তৃতীয়, অৰ্থাৎ আসন 3, আৰু Q সোঁমূৰৰ পৰা তৃতীয়, অৰ্থাৎ আসন 5। তেওঁলোকৰ মাজত কেৱল আসন 4 থাকে, সেয়ে P আৰু Q ৰ মাজত ঠিক এজন বহে। দুয়ো নিজৰ মূৰৰ পৰা তিনিটা আসনত নিৰ্দিষ্ট, সেয়ে আন কোনো গণনা সম্ভৱ নহয়।"
       }
     },
     {
@@ -144,15 +144,15 @@
       "type": "linear",
       "q": { "en": "In a row of 6 persons, the person at the extreme left is A. C is second to the right of A. E is exactly between C and the person at the extreme right. What is the position of E from the right end?", "as": "6 জন লোকৰ শাৰীত আটাইতকৈ বাওঁ মূৰত থকা ব্যক্তিজন A। C, A ৰ সোঁ ফালে দ্বিতীয় স্থানত। E, C আৰু আটাইতকৈ সোঁ মূৰৰ ব্যক্তিজনৰ ঠিক মাজত। সোঁ মূৰৰ পৰা E ৰ স্থান কিমান?" },
       "options": [
-        { "option": "A", "en": "2nd", "as": "২য়" },
-        { "option": "B", "en": "3rd", "as": "৩য়" },
-        { "option": "C", "en": "4th", "as": "৪র্থ" },
-        { "option": "D", "en": "5th", "as": "৫ম" }
+        { "option": "A", "en": "2nd", "as": "2য়" },
+        { "option": "B", "en": "3rd", "as": "3য়" },
+        { "option": "C", "en": "4th", "as": "4র্থ" },
+        { "option": "D", "en": "5th", "as": "5ম" }
       ],
       "a": "A",
       "explanation": {
         "en": "A is at the extreme left and C is second to its right, fixing C at the third seat. E is placed exactly midway between C and the person at the extreme right (seat 6), which falls on seat 5, that is second from the right end. So E's position is 2nd from the right.",
-        "as": "A আটাইতকৈ বাওঁমূৰত আৰু C তাৰ সোঁফালে দ্বিতীয়, সেয়ে C তৃতীয় আসনত নিৰ্দিষ্ট হয়। E, C আৰু আটাইতকৈ সোঁমূৰৰ ব্যক্তি (আসন ৬) ৰ ঠিক মাজত, যিটো আসন ৫, অৰ্থাৎ সোঁমূৰৰ পৰা দ্বিতীয়ত পৰে। সেয়ে সোঁমূৰৰ পৰা E ৰ স্থান দ্বিতীয়।"
+        "as": "A আটাইতকৈ বাওঁমূৰত আৰু C তাৰ সোঁফালে দ্বিতীয়, সেয়ে C তৃতীয় আসনত নিৰ্দিষ্ট হয়। E, C আৰু আটাইতকৈ সোঁমূৰৰ ব্যক্তি (আসন 6) ৰ ঠিক মাজত, যিটো আসন 5, অৰ্থাৎ সোঁমূৰৰ পৰা দ্বিতীয়ত পৰে। সেয়ে সোঁমূৰৰ পৰা E ৰ স্থান দ্বিতীয়।"
       }
     },
     {
@@ -167,17 +167,17 @@
       "a": "C",
       "explanation": {
         "en": "Rekha sits in the middle, seat 3, and Meena is immediately to her left, seat 2, while Sita is at the extreme left, seat 1. Meena and Sita are therefore neighbours with no seat between them. Since Rekha lies to Meena's right, 'no one' is the only possible answer.",
-        "as": "ৰেখা মাজত, অৰ্থাৎ আসন ৩ ত, আৰু মীনা তেওঁৰ বাওঁফালে ওচৰত, আসন ২ ত, আনহাতে সীতা আটাইতকৈ বাওঁমূৰত, আসন ১ ত বহে। সেয়ে মীনা আৰু সীতা ওচৰা-উচৰি, মাজত কোনো আসন নাই। ৰেখা মীনাৰ সোঁফালে থকাৰ বাবে 'কোনো নাই' একমাত্ৰ শুদ্ধ উত্তৰ।"
+        "as": "ৰেখা মাজত, অৰ্থাৎ আসন 3 ত, আৰু মীনা তেওঁৰ বাওঁফালে ওচৰত, আসন 2 ত, আনহাতে সীতা আটাইতকৈ বাওঁমূৰত, আসন 1 ত বহে। সেয়ে মীনা আৰু সীতা ওচৰা-উচৰি, মাজত কোনো আসন নাই। ৰেখা মীনাৰ সোঁফালে থকাৰ বাবে 'কোনো নাই' একমাত্ৰ শুদ্ধ উত্তৰ।"
       }
     },
     {
       "type": "linear",
       "q": { "en": "Seven students A, B, C, D, E, F, G sit in a row facing North. A and B sit at the extreme ends. C sits exactly in the middle. How many persons sit between C and B if B is at the right end?", "as": "সাতজন ছাত্ৰ A, B, C, D, E, F, G উত্তৰলৈ মুখ কৰি শাৰীত বহে। A আৰু B আটাইতকৈ মূৰত বহে। C ঠিক মাজত বহে। যদি B সোঁ মূৰত থাকে তেন্তে C আৰু B ৰ মাজত কিমানজন বহে?" },
       "options": [
-        { "option": "A", "en": "2", "as": "২" },
-        { "option": "B", "en": "3", "as": "৩" },
-        { "option": "C", "en": "4", "as": "৪" },
-        { "option": "D", "en": "1", "as": "১" }
+        { "option": "A", "en": "2", "as": "2" },
+        { "option": "B", "en": "3", "as": "3" },
+        { "option": "C", "en": "4", "as": "4" },
+        { "option": "D", "en": "1", "as": "1" }
       ],
       "a": "B",
       "explanation": {
@@ -187,17 +187,17 @@
     },
     {
       "type": "linear",
-      "q": { "en": "In a row of 9 persons, a man is 4th from the left. What is his position from the right end?", "as": "9 জন লোকৰ শাৰীত এজন মানুহ বাওঁ মূৰৰ পৰা ৪র্থ। সোঁ মূৰৰ পৰা তেওঁৰ স্থান কিমান?" },
+      "q": { "en": "In a row of 9 persons, a man is 4th from the left. What is his position from the right end?", "as": "9 জন লোকৰ শাৰীত এজন মানুহ বাওঁ মূৰৰ পৰা 4র্থ। সোঁ মূৰৰ পৰা তেওঁৰ স্থান কিমান?" },
       "options": [
-        { "option": "A", "en": "5th", "as": "৫ম" },
-        { "option": "B", "en": "4th", "as": "৪র্থ" },
-        { "option": "C", "en": "6th", "as": "৬ষ্ঠ" },
-        { "option": "D", "en": "3rd", "as": "৩য়" }
+        { "option": "A", "en": "5th", "as": "5ম" },
+        { "option": "B", "en": "4th", "as": "4র্থ" },
+        { "option": "C", "en": "6th", "as": "6ষ্ঠ" },
+        { "option": "D", "en": "3rd", "as": "3য়" }
       ],
       "a": "C",
       "explanation": {
         "en": "The man is fourth from the left in a nine-person row, so three persons are to his left. His position from the right is therefore 9 minus 4 plus 1, which is sixth. The other options reverse or misplace this simple symmetry.",
-        "as": "নিজনীয়া শাৰীত মানুহজন বাওঁমূৰৰ পৰা চতুৰ্থ, সেয়ে তেওঁৰ বাওঁফালে তিনিজন। সোঁমূৰৰ পৰা তেওঁৰ স্থান ৯ বিয়োগ ৪ যোগ ১, অৰ্থাৎ ৬ষ্ঠ। বাকী বিকল্পবোৰে এই সৰল সমান-ভাৰসাম্যক ওলোটা বা ভুল কৰে।"
+        "as": "নিজনীয়া শাৰীত মানুহজন বাওঁমূৰৰ পৰা চতুৰ্থ, সেয়ে তেওঁৰ বাওঁফালে তিনিজন। সোঁমূৰৰ পৰা তেওঁৰ স্থান 9 বিয়োগ 4 যোগ 1, অৰ্থাৎ 6ষ্ঠ। বাকী বিকল্পবোৰে এই সৰল সমান-ভাৰসাম্যক ওলোটা বা ভুল কৰে।"
       }
     },
     {
@@ -217,32 +217,32 @@
     },
     {
       "type": "linear",
-      "q": { "en": "In a row of 10 people, Mohan is 7th from the left. How many people sit to his right?", "as": "10 জন লোকৰ শাৰীত মোহন বাওঁ মূৰৰ পৰা ৭ম। তেওঁৰ সোঁ ফালে কিমানজন বহে?" },
+      "q": { "en": "In a row of 10 people, Mohan is 7th from the left. How many people sit to his right?", "as": "10 জন লোকৰ শাৰীত মোহন বাওঁ মূৰৰ পৰা 7ম। তেওঁৰ সোঁ ফালে কিমানজন বহে?" },
       "options": [
-        { "option": "A", "en": "3", "as": "৩" },
-        { "option": "B", "en": "2", "as": "২" },
-        { "option": "C", "en": "4", "as": "৪" },
-        { "option": "D", "en": "5", "as": "৫" }
+        { "option": "A", "en": "3", "as": "3" },
+        { "option": "B", "en": "2", "as": "2" },
+        { "option": "C", "en": "4", "as": "4" },
+        { "option": "D", "en": "5", "as": "5" }
       ],
       "a": "A",
       "explanation": {
         "en": "Mohan is seventh from the left in a ten-person row, so six people are on his left. The remaining people, 10 minus 7 which is 3, sit on his right. Any other number would misplace Mohan's fixed seat.",
-        "as": "দহজনীয়া শাৰীত মোহন বাওঁমূৰৰ পৰা সপ্তম, সেয়ে তেওঁৰ বাওঁফালে ছয়জন। বাকী ১০ বিয়োগ ৭, অৰ্থাৎ ৩ জন তেওঁৰ সোঁফালে বহে। আন যিকোনো সংখ্যাই মোহনৰ নিৰ্দিষ্ট আসনক ভুল ঠাইত ৰাখে।"
+        "as": "দহজনীয়া শাৰীত মোহন বাওঁমূৰৰ পৰা সপ্তম, সেয়ে তেওঁৰ বাওঁফালে ছয়জন। বাকী 10 বিয়োগ 7, অৰ্থাৎ 3 জন তেওঁৰ সোঁফালে বহে। আন যিকোনো সংখ্যাই মোহনৰ নিৰ্দিষ্ট আসনক ভুল ঠাইত ৰাখে।"
       }
     },
     {
       "type": "linear",
-      "q": { "en": "Eight boys sit in a row. Ramesh is 3rd from the left. Suresh is 2nd to the right of Ramesh. What is Suresh's position from the right end of the row?", "as": "আঠজন লৰা শাৰীত বহে। ৰমেশ বাওঁ মূৰৰ পৰা ৩য়। সুরেশ ৰমেশৰ সোঁ ফালে ২য় স্থানত। সোঁ মূৰৰ পৰা সুরেশৰ স্থান কিমান?" },
+      "q": { "en": "Eight boys sit in a row. Ramesh is 3rd from the left. Suresh is 2nd to the right of Ramesh. What is Suresh's position from the right end of the row?", "as": "আঠজন লৰা শাৰীত বহে। ৰমেশ বাওঁ মূৰৰ পৰা 3য়। সুরেশ ৰমেশৰ সোঁ ফালে 2য় স্থানত। সোঁ মূৰৰ পৰা সুরেশৰ স্থান কিমান?" },
       "options": [
-        { "option": "A", "en": "4th", "as": "৪র্থ" },
-        { "option": "B", "en": "5th", "as": "৫ম" },
-        { "option": "C", "en": "6th", "as": "৬ষ্ঠ" },
-        { "option": "D", "en": "3rd", "as": "৩য়" }
+        { "option": "A", "en": "4th", "as": "4র্থ" },
+        { "option": "B", "en": "5th", "as": "5ম" },
+        { "option": "C", "en": "6th", "as": "6ষ্ঠ" },
+        { "option": "D", "en": "3rd", "as": "3য়" }
       ],
       "a": "A",
       "explanation": {
         "en": "Ramesh is third from the left, seat 3, and Suresh is second to his right, seat 5, in an eight-person row. Suresh's position from the right is 8 minus 5 plus 1, that is fourth. So 4th is correct; the other values shift the seat by one or more.",
-        "as": "আঠজনীয়া শাৰীত ৰমেশ বাওঁমূৰৰ পৰা তৃতীয়, আসন ৩, আৰু সুরেশ তেওঁৰ সোঁফালে দ্বিতীয়, আসন ৫। সোঁমূৰৰ পৰা সুরেশৰ স্থান ৮ বিয়োগ ৫ যোগ ১, অৰ্থাৎ ৪র্থ। সেয়ে ৪র্থ শুদ্ধ; বাকী মানবোৰে আসন এটাবা অধিক পিছলায়।"
+        "as": "আঠজনীয়া শাৰীত ৰমেশ বাওঁমূৰৰ পৰা তৃতীয়, আসন 3, আৰু সুরেশ তেওঁৰ সোঁফালে দ্বিতীয়, আসন 5। সোঁমূৰৰ পৰা সুরেশৰ স্থান 8 বিয়োগ 5 যোগ 1, অৰ্থাৎ 4র্থ। সেয়ে 4র্থ শুদ্ধ; বাকী মানবোৰে আসন এটাবা অধিক পিছলায়।"
       }
     },
     {
@@ -294,10 +294,10 @@
       "type": "circular",
       "q": { "en": "Eight friends sit around a circular table facing the centre. A sits third to the right of B. How many people sit between A and B when counted clockwise?", "as": "আঠজন বন্ধু কেন্দ্ৰলৈ মুখ কৰি বৃত্তাকাৰ টেবুলত বহে। A, B ৰ সোঁ ফালে তৃতীয় স্থানত বহে। ঘড়ীৰ কাঁটাৰ দিশে গণনা কৰিলে A আৰু B ৰ মাজত কিমানজন বহে?" },
       "options": [
-        { "option": "A", "en": "2", "as": "২" },
-        { "option": "B", "en": "3", "as": "৩" },
-        { "option": "C", "en": "4", "as": "৪" },
-        { "option": "D", "en": "5", "as": "৫" }
+        { "option": "A", "en": "2", "as": "2" },
+        { "option": "B", "en": "3", "as": "3" },
+        { "option": "C", "en": "4", "as": "4" },
+        { "option": "D", "en": "5", "as": "5" }
       ],
       "a": "A",
       "explanation": {
@@ -354,25 +354,25 @@
       "type": "circular",
       "q": { "en": "Six people sit around a circular table facing the centre. Two people sit between A and B (clockwise). Two people sit between B and A (anticlockwise) on the other side. How many people are there in total around the table?", "as": "ছয়জন লোক কেন্দ্ৰলৈ মুখ কৰি বৃত্তাকাৰ টেবুলত বহে। A আৰু B ৰ মাজত দুজন (ঘড়ীৰ কাঁটাৰ দিশে) বহে। B আৰু A ৰ মাজত আনফালে দুজন (বিপৰীত দিশে) বহে। টেবুলৰ চাৰিওফালে মুঠ কিমানজন আছে?" },
       "options": [
-        { "option": "A", "en": "4", "as": "৪" },
-        { "option": "B", "en": "6", "as": "৬" },
-        { "option": "C", "en": "8", "as": "৮" },
-        { "option": "D", "en": "5", "as": "৫" }
+        { "option": "A", "en": "4", "as": "4" },
+        { "option": "B", "en": "6", "as": "6" },
+        { "option": "C", "en": "8", "as": "8" },
+        { "option": "D", "en": "5", "as": "5" }
       ],
       "a": "B",
       "explanation": {
         "en": "Two people lie between A and B on the clockwise arc, and two more on the anticlockwise arc. Adding A and B themselves gives 2 plus 2 plus 2, that is 6 people around the table. The other numbers either omit the two endpoints or miscount one arc.",
-        "as": "ঘড়ীৰ কাঁটাৰ দিশে A আৰু B ৰ মাজত দুজন আৰু বিপৰীত দিশে আন দুজন। A আৰু B যোগ কৰিলে ২ যোগ ২ যোগ ২, অৰ্থাৎ ৬ জন লোকে টেবুলৰ চাৰিওফালে থাকে। বাকী সংখ্যাবোৰে দুয়ো মূৰ বাদ দিয়ে বা এটা আৰ্ক ভুল গণে।"
+        "as": "ঘড়ীৰ কাঁটাৰ দিশে A আৰু B ৰ মাজত দুজন আৰু বিপৰীত দিশে আন দুজন। A আৰু B যোগ কৰিলে 2 যোগ 2 যোগ 2, অৰ্থাৎ 6 জন লোকে টেবুলৰ চাৰিওফালে থাকে। বাকী সংখ্যাবোৰে দুয়ো মূৰ বাদ দিয়ে বা এটা আৰ্ক ভুল গণে।"
       }
     },
     {
       "type": "circular",
-      "q": { "en": "In a circular table seating of 8 people facing the centre, P sits 4th to the right of Q. How many people sit between P and Q?", "as": "কেন্দ্ৰলৈ মুখ কৰা 8 জন লোকৰ বৃত্তাকাৰ টেবুলত P, Q ৰ সোঁ ফালে ৪র্থ স্থানত বহে। P আৰু Q ৰ মাজত কিমানজন বহে?" },
+      "q": { "en": "In a circular table seating of 8 people facing the centre, P sits 4th to the right of Q. How many people sit between P and Q?", "as": "কেন্দ্ৰলৈ মুখ কৰা 8 জন লোকৰ বৃত্তাকাৰ টেবুলত P, Q ৰ সোঁ ফালে 4র্থ স্থানত বহে। P আৰু Q ৰ মাজত কিমানজন বহে?" },
       "options": [
-        { "option": "A", "en": "3", "as": "৩" },
-        { "option": "B", "en": "4", "as": "৪" },
-        { "option": "C", "en": "2", "as": "২" },
-        { "option": "D", "en": "5", "as": "৫" }
+        { "option": "A", "en": "3", "as": "3" },
+        { "option": "B", "en": "4", "as": "4" },
+        { "option": "C", "en": "2", "as": "2" },
+        { "option": "D", "en": "5", "as": "5" }
       ],
       "a": "A",
       "explanation": {
@@ -399,15 +399,15 @@
       "type": "circular",
       "q": { "en": "Seven people sit around a circular table facing the centre. If one person sits exactly opposite another, and there are three people between them on each side, how many people sit around the table?", "as": "সাতজন লোক কেন্দ্ৰলৈ মুখ কৰি বৃত্তাকাৰ টেবুলত বহে। যদি এজন ব্যক্তি আন এজনৰ ঠিক বিপৰীতত বহে আৰু প্ৰতিখন ফালে দুয়োৰে মাজত তিনিজন বহে তেন্তে টেবুলৰ চাৰিওফালে কিমানজন বহে?" },
       "options": [
-        { "option": "A", "en": "6", "as": "৬" },
-        { "option": "B", "en": "7", "as": "৭" },
-        { "option": "C", "en": "8", "as": "৮" },
-        { "option": "D", "en": "9", "as": "৯" }
+        { "option": "A", "en": "6", "as": "6" },
+        { "option": "B", "en": "7", "as": "7" },
+        { "option": "C", "en": "8", "as": "8" },
+        { "option": "D", "en": "9", "as": "9" }
       ],
       "a": "C",
       "explanation": {
         "en": "The two opposite persons are separated by three people on each side, so the count is 3 plus 3 on the two arcs plus the opposite pair themselves. That gives 3 plus 3 plus 2, that is 8 people around the table. The stated seven is only the number of seats initially mentioned, not the derived total.",
-        "as": "বিপৰীত দুজনৰ প্ৰতিখন ফালে তিনিজনকৈ থাকে, সেয়ে দুয়ো আৰ্কত ৩ যোগ ৩ আৰু বিপৰীত যোৰ দুজন যোগ হয়। ফলত ৩ যোগ ৩ যোগ ২, অৰ্থাৎ ৮ জন লোকে টেবুলৰ চাৰিওফালে থাকে। কোৱা সাতজন কেৱল প্ৰাৰম্ভিকভাৱে উল্লেখ কৰা আসনৰ সংখ্যা, উলিওৱা মুঠ নহয়।"
+        "as": "বিপৰীত দুজনৰ প্ৰতিখন ফালে তিনিজনকৈ থাকে, সেয়ে দুয়ো আৰ্কত 3 যোগ 3 আৰু বিপৰীত যোৰ দুজন যোগ হয়। ফলত 3 যোগ 3 যোগ 2, অৰ্থাৎ 8 জন লোকে টেবুলৰ চাৰিওফালে থাকে। কোৱা সাতজন কেৱল প্ৰাৰম্ভিকভাৱে উল্লেখ কৰা আসনৰ সংখ্যা, উলিওৱা মুঠ নহয়।"
       }
     },
     {
@@ -564,10 +564,10 @@
       "type": "square",
       "q": { "en": "In a square seating of 8 facing the centre, how many people sit between two people who sit at opposite corners when counted along either side?", "as": "কেন্দ্ৰলৈ মুখ কৰা 8 জন লোকৰ বর্গাকাৰ বহা ব্যৱস্থাত দুটা বিপৰীত কোনাত বহা দুজন ব্যক্তিৰ মাজত যিকোনো ফালে ধৰিলে কিমানজন বহে?" },
       "options": [
-        { "option": "A", "en": "3", "as": "৩" },
-        { "option": "B", "en": "4", "as": "৪" },
-        { "option": "C", "en": "2", "as": "২" },
-        { "option": "D", "en": "1", "as": "১" }
+        { "option": "A", "en": "3", "as": "3" },
+        { "option": "B", "en": "4", "as": "4" },
+        { "option": "C", "en": "2", "as": "2" },
+        { "option": "D", "en": "1", "as": "1" }
       ],
       "a": "A",
       "explanation": {
@@ -669,10 +669,10 @@
       "type": "circular",
       "q": { "en": "Eight friends sit around a circular table facing the centre. A sits third to the left of B. C sits to the immediate right of A. How many people sit between C and B when counted anticlockwise from C?", "as": "আঠজন বন্ধু কেন্দ্ৰলৈ মুখ কৰি বৃত্তাকাৰ টেবুলত বহে। A, B ৰ বাওঁ ফালে তৃতীয় স্থানত। C, A ৰ সোঁ ফালে ওচৰত। C ৰ পৰা ঘড়ীৰ কাঁটাৰ বিপৰীত দিশে গণনা কৰিলে C আৰু B ৰ মাজত কিমানজন বহে?" },
       "options": [
-        { "option": "A", "en": "2", "as": "২" },
-        { "option": "B", "en": "3", "as": "৩" },
-        { "option": "C", "en": "4", "as": "৪" },
-        { "option": "D", "en": "1", "as": "১" }
+        { "option": "A", "en": "2", "as": "2" },
+        { "option": "B", "en": "3", "as": "3" },
+        { "option": "C", "en": "4", "as": "4" },
+        { "option": "D", "en": "1", "as": "1" }
       ],
       "a": "C",
       "explanation": {
@@ -682,12 +682,12 @@
     },
     {
       "type": "linear",
-      "q": { "en": "A row has 8 seats. A sits at the 3rd seat from the left. B sits at the 6th seat from the left. How many seats are between A and B?", "as": "এটা শাৰীত 8 টা আসন আছে। A বাওঁ মূৰৰ পৰা ৩য় আসনত বহে। B বাওঁ মূৰৰ পৰা ৬ষ্ঠ আসনত বহে। A আৰু B ৰ মাজত কিমানটা আসন আছে?" },
+      "q": { "en": "A row has 8 seats. A sits at the 3rd seat from the left. B sits at the 6th seat from the left. How many seats are between A and B?", "as": "এটা শাৰীত 8 টা আসন আছে। A বাওঁ মূৰৰ পৰা 3য় আসনত বহে। B বাওঁ মূৰৰ পৰা 6ষ্ঠ আসনত বহে। A আৰু B ৰ মাজত কিমানটা আসন আছে?" },
       "options": [
-        { "option": "A", "en": "2", "as": "২" },
-        { "option": "B", "en": "3", "as": "৩" },
-        { "option": "C", "en": "1", "as": "১" },
-        { "option": "D", "en": "4", "as": "৪" }
+        { "option": "A", "en": "2", "as": "2" },
+        { "option": "B", "en": "3", "as": "3" },
+        { "option": "C", "en": "1", "as": "1" },
+        { "option": "D", "en": "4", "as": "4" }
       ],
       "a": "A",
       "explanation": {

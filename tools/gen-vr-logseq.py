@@ -83,7 +83,7 @@ for s in range(1, 7):
         f"শৃংখলা সম্পূৰ্ণ কৰা: {', '.join(terms)}, ?",
         nxt, [ch(pos(nxt) + 1), ch(pos(nxt) - 1), ch(pos(nxt) + 2)],
         f"The gaps are +2, +3, +4, so the next gap is +5: {terms[-1]} + 5 = {nxt}.",
-        f"ব্যৱধান +২, +৩, +৪; পৰৱৰ্তী ব্যৱধান +৫: {nxt}।")
+        f"ব্যৱধান +2, +3, +4; পৰৱৰ্তী ব্যৱধান +5: {nxt}।")
 
 # decreasing gaps
 for s in range(21, 27):
@@ -93,7 +93,7 @@ for s in range(21, 27):
         f"শৃংখলা সম্পূৰ্ণ কৰা: {', '.join(terms)}, ?",
         nxt, [ch(pos(nxt) + 1), ch(pos(nxt) - 1), ch(pos(nxt) - 2)],
         f"The gaps are -2, -3, -4, so the next gap is -5: {terms[-1]} - 5 = {nxt}.",
-        f"ব্যৱধান -২, -৩, -৪; পৰৱৰ্তী -৫: {nxt}।")
+        f"ব্যৱধান -2, -3, -4; পৰৱৰ্তী -5: {nxt}।")
 
 # letter pairs with gap 3
 for s in range(1, 9):
@@ -103,7 +103,7 @@ for s in range(1, 9):
         f"শৃংখলা সম্পূৰ্ণ কৰা: {', '.join(groups)}, ?",
         nxt, [f"{ch(s+17)}{ch(s+18)}", f"{ch(s+15)}{ch(s+16)}", f"{ch(s+16)}{ch(s+18)}"],
         f"Each pair starts 4 letters after the previous one, so the next pair is {nxt}.",
-        f"প্ৰতিটো যোৰ পূৰ্বৰ পৰা ৪ আখৰ পিছত আৰম্ভ হয়; পৰৱৰ্তী {nxt}।")
+        f"প্ৰতিটো যোৰ পূৰ্বৰ পৰা 4 আখৰ পিছত আৰম্ভ হয়; পৰৱৰ্তী {nxt}।")
 
 # reverse pairs
 for s in range(1, 9):
@@ -123,7 +123,7 @@ for s, n0 in [(1, 2), (2, 4), (1, 6), (3, 8), (2, 10)]:
         f"শৃংখলা সম্পূৰ্ণ কৰা: {', '.join(terms)}, ?",
         nxt, [f"{n0+9}{ch(s+8)}", f"{n0+8}{ch(s+9)}", f"{n0+7}{ch(s+7)}"],
         f"The number increases by 2 and the letter advances by 2, so the next term is {nxt}.",
-        f"সংখ্যা ২ ৰে আৰু আখৰ ২ পদ বাঢ়ে; পৰৱৰ্তী {nxt}।")
+        f"সংখ্যা 2 ৰে আৰু আখৰ 2 পদ বাঢ়ে; পৰৱৰ্তী {nxt}।")
 
 # alternating letters
 for s in range(1, 9):
@@ -137,7 +137,7 @@ for s in range(1, 9):
         f"শৃংখলা সম্পূৰ্ণ কৰা: {', '.join(terms)}, ?",
         nxt, [ch(pos(nxt) + 1), ch(pos(nxt) - 1), ch(pos(nxt) + 2)],
         f"The pattern alternates +3 and -1, so the next is {terms[-1]} + 3 = {nxt}.",
-        f"নিয়ম +৩ আৰু -১ ৰ পুনৰাবৃত্তি; পৰৱৰ্তী {nxt}।")
+        f"নিয়ম +3 আৰু -1 ৰ পুনৰাবৃত্তি; পৰৱৰ্তী {nxt}।")
 
 # final batch
 for s in range(9, 12):
@@ -156,6 +156,6 @@ for s, n0 in [(4, 12), (1, 14), (5, 16)]:
         f"শৃংখলা সম্পূৰ্ণ কৰা: {', '.join(terms)}, ?",
         nxt, [f"{n0+9}{ch(s+8)}", f"{n0+8}{ch(s+9)}", f"{n0+7}{ch(s+7)}"],
         f"Number +2 and letter +2 give {nxt}.",
-        f"সংখ্যা +২ আৰু আখৰ +২: {nxt}।")
+        f"সংখ্যা +2 আৰু আখৰ +2: {nxt}।")
 
 append("logical-sequence-words", rows)

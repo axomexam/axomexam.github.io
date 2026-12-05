@@ -411,7 +411,7 @@ module.exports = [
  ],
  [
   "Which European power established a factory at Surat in 1613?",
-  "১৬১৩ চনত কোন ইউৰোপীয় শক্তিয়ে চুৰাটত কাৰখানা স্থাপন কৰিছিল?",
+  "1613 চনত কোন ইউৰোপীয় শক্তিয়ে চুৰাটত কাৰখানা স্থাপন কৰিছিল?",
   [
    "The English East India Company",
    "ইংৰাজ ইষ্ট ইণ্ডিয়া কোম্পানী",
@@ -424,7 +424,7 @@ module.exports = [
   ],
   0,
   "The English East India Company established a factory at Surat in 1613.",
-  "ইংৰাজ ইষ্ট ইণ্ডিয়া কোম্পানীয়ে ১৬১৩ চনত চুৰাটত কাৰখানা স্থাপন কৰিছিল।"
+  "ইংৰাজ ইষ্ট ইণ্ডিয়া কোম্পানীয়ে 1613 চনত চুৰাটত কাৰখানা স্থাপন কৰিছিল।"
  ],
  [
   "Which Mughal emperor granted trading rights to the English East India Company?",
@@ -462,7 +462,7 @@ module.exports = [
  ],
  [
   "Which European traveller wrote about Mughal India in the 17th century?",
-  "১৭ শতিকাত কোন ইউৰোপীয় পৰিব্ৰাজকে মোগল ভাৰতৰ বিষয়ে লিখিছিল?",
+  "17 শতিকাত কোন ইউৰোপীয় পৰিব্ৰাজকে মোগল ভাৰতৰ বিষয়ে লিখিছিল?",
   [
    "Francois Bernier",
    "ফ্ৰাঙ্কোৱা বাৰ্নিয়াৰ",

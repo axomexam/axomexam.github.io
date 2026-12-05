@@ -12,7 +12,7 @@ import nv_geom as G
 import nv_shapes as S
 from nv_bank import append_nv
 
-AS = "০১২৩৪৫৬৭৮৯"
+AS = "0123456789"
 
 
 def A(n):

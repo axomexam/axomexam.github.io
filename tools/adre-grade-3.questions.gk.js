@@ -511,7 +511,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Magh Bihu is celebrated in the month of Magh, around 14-15 January.",
-    "as": "মাঘ বিহু মাঘ মাহত, ১৪-১৫ জানুৱাৰীৰ আশে-পাশে পালন কৰা হয়।"
+    "as": "মাঘ বিহু মাঘ মাহত, 14-15 জানুৱাৰীৰ আশে-পাশে পালন কৰা হয়।"
    }
   },
   {
@@ -973,25 +973,25 @@ module.exports = {
    "options": [
     {
      "en": "2000 CE",
-     "as": "২০০০ খ্ৰীষ্টাব্দ"
+     "as": "2000 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1985 CE",
-     "as": "১৯৮৫ খ্ৰীষ্টাব্দ"
+     "as": "1985 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1990 CE",
-     "as": "১৯৯০ খ্ৰীষ্টাব্দ"
+     "as": "1990 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "2010 CE",
-     "as": "২০১০ খ্ৰীষ্টাব্দ"
+     "as": "2010 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Sattriya was recognised as a classical dance by the Sangeet Natak Akademi in 2000.",
-    "as": "২০০০ চনত সংগীত নাটক একাডেমীয়ে সত্ৰীয়া নৃত্যক শাস্ত্ৰীয় নৃত্য হিচাপে স্বীকৃতি দিছিল।"
+    "as": "2000 চনত সংগীত নাটক একাডেমীয়ে সত্ৰীয়া নৃত্যক শাস্ত্ৰীয় নৃত্য হিচাপে স্বীকৃতি দিছিল।"
    }
   },
   {
@@ -3553,25 +3553,25 @@ module.exports = {
    "options": [
     {
      "en": "2015 CE",
-     "as": "২০১৫ খ্ৰীষ্টাব্দ"
+     "as": "2015 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "2010 CE",
-     "as": "২০১০ খ্ৰীষ্টাব্দ"
+     "as": "2010 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "2024 CE",
-     "as": "২০২৪ খ্ৰীষ্টাব্দ"
+     "as": "2024 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "2019 CE",
-     "as": "২০১৯ খ্ৰীষ্টাব্দ"
+     "as": "2019 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The Charaideo Maidams were inscribed as a UNESCO World Heritage Site on 26 July 2024.",
-    "as": "চৰাইদেউৰ মৈদামসমূহ ২০২৪ চনৰ ২৬ জুলাইত ইউনেস্কোৰ বিশ্ব ঐতিহ্য ক্ষেত্ৰ হিচাপে তালিকাভুক্ত হয়।"
+    "as": "চৰাইদেউৰ মৈদামসমূহ 2024 চনৰ 26 জুলাইত ইউনেস্কোৰ বিশ্ব ঐতিহ্য ক্ষেত্ৰ হিচাপে তালিকাভুক্ত হয়।"
    }
   },
   {
@@ -8295,25 +8295,25 @@ module.exports = {
    "options": [
     {
      "en": "1916 CE",
-     "as": "১৯১৬ খ্ৰীষ্টাব্দ"
+     "as": "1916 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1900 CE",
-     "as": "১৯০০ খ্ৰীষ্টাব্দ"
+     "as": "1900 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1921 CE",
-     "as": "১৯২১ খ্ৰীষ্টাব্দ"
+     "as": "1921 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1935 CE",
-     "as": "১৯৩৫ খ্ৰীষ্টাব্দ"
+     "as": "1935 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The Charyapada was published in 1916.",
-    "as": "চৰ্যাপদ ১৯১৬ চনত প্ৰকাশিত হৈছিল।"
+    "as": "চৰ্যাপদ 1916 চনত প্ৰকাশিত হৈছিল।"
    }
   },
   {
@@ -9855,25 +9855,25 @@ module.exports = {
    "options": [
     {
      "en": "1846 CE",
-     "as": "১৮৪৬ খ্ৰীষ্টাব্দ"
+     "as": "1846 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1836 CE",
-     "as": "১৮৩৬ খ্ৰীষ্টাব্দ"
+     "as": "1836 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1870 CE",
-     "as": "১৮৭০ খ্ৰীষ্টাব্দ"
+     "as": "1870 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1857 CE",
-     "as": "১৮৫৭ খ্ৰীষ্টাব্দ"
+     "as": "1857 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Orunodoi began publication in 1846 from Sibsagar.",
-    "as": "অৰুণোদয় ১৮৪৬ চনত শিৱসাগৰৰ পৰা প্ৰকাশ আৰম্ভ কৰিছিল।"
+    "as": "অৰুণোদয় 1846 চনত শিৱসাগৰৰ পৰা প্ৰকাশ আৰম্ভ কৰিছিল।"
    }
   },
   {
@@ -10065,25 +10065,25 @@ module.exports = {
    "options": [
     {
      "en": "1879 CE",
-     "as": "১৮৭৯ খ্ৰীষ্টাব্দ"
+     "as": "1879 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1899 CE",
-     "as": "১৮৯৯ খ্ৰীষ্টাব্দ"
+     "as": "1899 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1909 CE",
-     "as": "১৯০৯ খ্ৰীষ্টাব্দ"
+     "as": "1909 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1889 CE",
-     "as": "১৮৮৯ খ্ৰীষ্টাব্দ"
+     "as": "1889 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Jonaki magazine was started in 1889.",
-    "as": "জোনাকী আলোচনী ১৮৮৯ চনত আৰম্ভ হৈছিল।"
+    "as": "জোনাকী আলোচনী 1889 চনত আৰম্ভ হৈছিল।"
    }
   },
   {
@@ -10365,25 +10365,25 @@ module.exports = {
    "options": [
     {
      "en": "1925 CE",
-     "as": "১৯২৫ খ্ৰীষ্টাব্দ"
+     "as": "1925 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1935 CE",
-     "as": "১৯৩৫ খ্ৰীষ্টাব্দ"
+     "as": "1935 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1940 CE",
-     "as": "১৯৪০ খ্ৰীষ্টাব্দ"
+     "as": "1940 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1947 CE",
-     "as": "১৯৪৭ খ্ৰীষ্টাব্দ"
+     "as": "1947 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Joymoti was released in 1935.",
-    "as": "জয়মতী ১৯৩৫ চনত মুক্তি লাভ কৰিছিল।"
+    "as": "জয়মতী 1935 চনত মুক্তি লাভ কৰিছিল।"
    }
   },
   {
@@ -10523,7 +10523,7 @@ module.exports = {
     },
     {
      "en": "The 1942 Quit India Movement",
-     "as": "১৯৪২ চনৰ ভাৰত ছাড়ো আন্দোলন"
+     "as": "1942 চনৰ ভাৰত ছাড়ো আন্দোলন"
     },
     {
      "en": "The Chinese aggression",
@@ -10533,7 +10533,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Mrityunjay is set against the 1942 Quit India Movement.",
-    "as": "মৃত্যুঞ্জয় ১৯৪২ চনৰ ভাৰত ছাড়ো আন্দোলনৰ পটভূমিত ৰচিত।"
+    "as": "মৃত্যুঞ্জয় 1942 চনৰ ভাৰত ছাড়ো আন্দোলনৰ পটভূমিত ৰচিত।"
    }
   },
   {
@@ -10605,25 +10605,25 @@ module.exports = {
    "options": [
     {
      "en": "2010 CE",
-     "as": "২০১০ খ্ৰীষ্টাব্দ"
+     "as": "2010 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "2000 CE",
-     "as": "২০০০ খ্ৰীষ্টাব্দ"
+     "as": "2000 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1990 CE",
-     "as": "১৯৯০ খ্ৰীষ্টাব্দ"
+     "as": "1990 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1985 CE",
-     "as": "১৯৮৫ খ্ৰীষ্টাব্দ"
+     "as": "1985 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Mamoni Raisom Goswami won the Jnanpith Award in 2000.",
-    "as": "মামণি ৰয়ছম গোস্বামীয়ে ২০০০ চনত জ্ঞানপীঠ বঁটা লাভ কৰিছিল।"
+    "as": "মামণি ৰয়ছম গোস্বামীয়ে 2000 চনত জ্ঞানপীঠ বঁটা লাভ কৰিছিল।"
    }
   },
   {
@@ -10683,7 +10683,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Neelkanthi Braja (1976) describes the plight of the Radhaswami widows of Vrindavan.",
-    "as": "নীলকণ্ঠী ব্ৰজ (১৯৭৬) ব্ৰজধামৰ ৰাধাস্বামী বিধৱাসকলৰ দুৰ্দশা বৰ্ণনা কৰে।"
+    "as": "নীলকণ্ঠী ব্ৰজ (1976) ব্ৰজধামৰ ৰাধাস্বামী বিধৱাসকলৰ দুৰ্দশা বৰ্ণনা কৰে।"
    }
   },
   {
@@ -10803,7 +10803,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Mahim Bora's short-story collection Kathanibari Ghat appeared in 1961.",
-    "as": "মহিম বৰাৰ গল্প সংকলন কথনিবাৰী ঘাট ১৯৬১ চনত প্ৰকাশ পায়।"
+    "as": "মহিম বৰাৰ গল্প সংকলন কথনিবাৰী ঘাট 1961 চনত প্ৰকাশ পায়।"
    }
   },
   {
@@ -10995,25 +10995,25 @@ module.exports = {
    "options": [
     {
      "en": "2010 CE",
-     "as": "২০১০ খ্ৰীষ্টাব্দ"
+     "as": "2010 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "2015 CE",
-     "as": "২০১৫ খ্ৰীষ্টাব্দ"
+     "as": "2015 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "2021 CE",
-     "as": "২০২১ খ্ৰীষ্টাব্দ"
+     "as": "2021 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "2000 CE",
-     "as": "২০০০ খ্ৰীষ্টাব্দ"
+     "as": "2000 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Nilmani Phookan won the Jnanpith Award in 2021.",
-    "as": "নীলমণি ফুকনে ২০২১ চনত জ্ঞানপীঠ বঁটা লাভ কৰিছিল।"
+    "as": "নীলমণি ফুকনে 2021 চনত জ্ঞানপীঠ বঁটা লাভ কৰিছিল।"
    }
   },
   {
@@ -11145,25 +11145,25 @@ module.exports = {
    "options": [
     {
      "en": "1937 CE",
-     "as": "১৯৩৭ খ্ৰীষ্টাব্দ"
+     "as": "1937 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1907 CE",
-     "as": "১৯০৭ খ্ৰীষ্টাব্দ"
+     "as": "1907 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1927 CE",
-     "as": "১৯২৭ খ্ৰীষ্টাব্দ"
+     "as": "1927 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1917 CE",
-     "as": "১৯১৭ খ্ৰীষ্টাব্দ"
+     "as": "1917 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Assam Sahitya Sabha was founded in 1917.",
-    "as": "অসম সাহিত্য সভা ১৯১৭ চনত প্ৰতিষ্ঠা হৈছিল।"
+    "as": "অসম সাহিত্য সভা 1917 চনত প্ৰতিষ্ঠা হৈছিল।"
    }
   },
   {
@@ -12033,7 +12033,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Rahdoi Ligiri (1930) is a novel by Rajanikanta Bordoloi.",
-    "as": "ৰহদৈ লিগিৰী (১৯৩০) ৰজনীকান্ত বৰদলৈৰ এখন উপন্যাস।"
+    "as": "ৰহদৈ লিগিৰী (1930) ৰজনীকান্ত বৰদলৈৰ এখন উপন্যাস।"
    }
   },
   {
@@ -13035,25 +13035,25 @@ module.exports = {
    "options": [
     {
      "en": "1600 CE",
-     "as": "১৬০০ খ্ৰীষ্টাব্দ"
+     "as": "1600 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1350 CE",
-     "as": "১৩৫০ খ্ৰীষ্টাব্দ"
+     "as": "1350 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1449 CE",
-     "as": "১৪৪৯ খ্ৰীষ্টাব্দ"
+     "as": "1449 খ্ৰীষ্টাব্দ"
     },
     {
      "en": "1550 CE",
-     "as": "১৫৫০ খ্ৰীষ্টাব্দ"
+     "as": "1550 খ্ৰীষ্টাব্দ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Srimanta Sankardeva was born in 1449 CE.",
-    "as": "শ্ৰীমন্ত শংকৰদেৱ ১৪৪৯ খ্ৰীষ্টাব্দত জন্মগ্ৰহণ কৰিছিল।"
+    "as": "শ্ৰীমন্ত শংকৰদেৱ 1449 খ্ৰীষ্টাব্দত জন্মগ্ৰহণ কৰিছিল।"
    }
   },
   {
@@ -13143,7 +13143,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Sankardeva established the Bordowa (Batadrava) Than in 1468, the first Than and Namghar.",
-    "as": "শংকৰদেৱে ১৪৬৮ চনত বৰদোৱা (বটদ্ৰৱা) থান প্ৰতিষ্ঠা কৰিছিল — এইখনেই প্ৰথম থান আৰু নামঘৰ।"
+    "as": "শংকৰদেৱে 1468 চনত বৰদোৱা (বটদ্ৰৱা) থান প্ৰতিষ্ঠা কৰিছিল — এইখনেই প্ৰথম থান আৰু নামঘৰ।"
    }
   },
   {
@@ -15033,7 +15033,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Mamore Dhora Tarowal won the Sahitya Akademi Award in 1982.",
-    "as": "মমৰে ধৰা তৰোৱালে ১৯৮২ চনত সাহিত্য অকাডেমি বঁটা লাভ কৰিছিল।"
+    "as": "মমৰে ধৰা তৰোৱালে 1982 চনত সাহিত্য অকাডেমি বঁটা লাভ কৰিছিল।"
    }
   },
   {
@@ -15513,7 +15513,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Syed Abdul Malik won the Sahitya Akademi Award in 1972 for Aghari Atmar Kahini.",
-    "as": "চৈয়দ আব্দুল মালিকে ১৯৭২ চনত অঘৰী আত্মাৰ কাহিনীৰ বাবে সাহিত্য অকাডেমি বঁটা লাভ কৰিছিল।"
+    "as": "চৈয়দ আব্দুল মালিকে 1972 চনত অঘৰী আত্মাৰ কাহিনীৰ বাবে সাহিত্য অকাডেমি বঁটা লাভ কৰিছিল।"
    }
   },
   {
@@ -32354,7 +32354,7 @@ module.exports = {
    "id": "brahmaputra-barak-250",
    "q": {
     "en": "National Waterway 2 lies on which river?",
-    "as": "ৰাষ্ট্ৰীয় জলপথ ২ কোন নদীত অৱস্থিত?"
+    "as": "ৰাষ্ট্ৰীয় জলপথ 2 কোন নদীত অৱস্থিত?"
    },
    "options": [
     {
@@ -32377,14 +32377,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "National Waterway 2 is on the Brahmaputra.",
-    "as": "ৰাষ্ট্ৰীয় জলপথ ২ ব্ৰহ্মপুত্ৰত অৱস্থিত।"
+    "as": "ৰাষ্ট্ৰীয় জলপথ 2 ব্ৰহ্মপুত্ৰত অৱস্থিত।"
    }
   },
   {
    "id": "brahmaputra-barak-251",
    "q": {
     "en": "Which two places does National Waterway 2 connect?",
-    "as": "ৰাষ্ট্ৰীয় জলপথ ২ এ কোন দুখন ঠাই সংযোগ কৰে?"
+    "as": "ৰাষ্ট্ৰীয় জলপথ 2 এ কোন দুখন ঠাই সংযোগ কৰে?"
    },
    "options": [
     {
@@ -32407,7 +32407,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "NW-2 connects Sadiya with Dhubri on the Brahmaputra.",
-    "as": "ৰাষ্ট্ৰীয় জলপথ ২ এ ব্ৰহ্মপুত্ৰত শদিয়াৰ সৈতে ধুবুৰী সংযোগ কৰে।"
+    "as": "ৰাষ্ট্ৰীয় জলপথ 2 এ ব্ৰহ্মপুত্ৰত শদিয়াৰ সৈতে ধুবুৰী সংযোগ কৰে।"
    }
   },
   {
@@ -32479,25 +32479,25 @@ module.exports = {
    "options": [
     {
      "en": "1974",
-     "as": "১৯৭৪"
+     "as": "1974"
     },
     {
      "en": "1980",
-     "as": "১৯৮০"
+     "as": "1980"
     },
     {
      "en": "2003",
-     "as": "২০০৩"
+     "as": "2003"
     },
     {
      "en": "1990",
-     "as": "১৯৯০"
+     "as": "1990"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The Brahmaputra Board was established in 1980.",
-    "as": "ব্ৰহ্মপুত্ৰ ব'ৰ্ড ১৯৮০ চনত গঠন কৰা হৈছিল।"
+    "as": "ব্ৰহ্মপুত্ৰ ব'ৰ্ড 1980 চনত গঠন কৰা হৈছিল।"
    }
   },
   {
@@ -32689,25 +32689,25 @@ module.exports = {
    "options": [
     {
      "en": "NW-16",
-     "as": "জলপথ ১৬"
+     "as": "জলপথ 16"
     },
     {
      "en": "NW-2",
-     "as": "জলপথ ২"
+     "as": "জলপথ 2"
     },
     {
      "en": "NW-1",
-     "as": "জলপথ ১"
+     "as": "জলপথ 1"
     },
     {
      "en": "NW-6",
-     "as": "জলপথ ৬"
+     "as": "জলপথ 6"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "National Waterway 16 is on the Barak river.",
-    "as": "ৰাষ্ট্ৰীয় জলপথ ১৬ বৰাক নদীত অৱস্থিত।"
+    "as": "ৰাষ্ট্ৰীয় জলপথ 16 বৰাক নদীত অৱস্থিত।"
    }
   },
   {
@@ -32869,25 +32869,25 @@ module.exports = {
    "options": [
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     },
     {
      "en": "2011",
-     "as": "২০১১"
+     "as": "2011"
     },
     {
      "en": "2016",
-     "as": "২০১৬"
+     "as": "2016"
     },
     {
      "en": "2018",
-     "as": "২০১৮"
+     "as": "2018"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Majuli was declared a district in 2016.",
-    "as": "মাজুলীক ২০১৬ চনত জিলা হিচাপে ঘোষণা কৰা হৈছিল।"
+    "as": "মাজুলীক 2016 চনত জিলা হিচাপে ঘোষণা কৰা হৈছিল।"
    }
   },
   {
@@ -33109,25 +33109,25 @@ module.exports = {
    "options": [
     {
      "en": "NH-37",
-     "as": "এন এইচ-৩৭"
+     "as": "এন এইচ-37"
     },
     {
      "en": "NH-6",
-     "as": "এন এইচ-৬"
+     "as": "এন এইচ-6"
     },
     {
      "en": "NH-27",
-     "as": "এন এইচ-২৭"
+     "as": "এন এইচ-27"
     },
     {
      "en": "NH-15",
-     "as": "এন এইচ-১৫"
+     "as": "এন এইচ-15"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "NH-27 is the principal east-west highway of Assam.",
-    "as": "এন এইচ-২৭ অসমৰ প্ৰধান পূব-পশ্চিম ঘাইপথ।"
+    "as": "এন এইচ-27 অসমৰ প্ৰধান পূব-পশ্চিম ঘাইপথ।"
    }
   },
   {
@@ -43883,7 +43883,7 @@ module.exports = {
    "options": [
     {
      "en": "K2",
-     "as": "কে-২"
+     "as": "কে-2"
     },
     {
      "en": "Dhupgarh",
@@ -43901,7 +43901,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "K2 is the highest peak of the Karakoram.",
-    "as": "কে-২ কাৰাকোৰামৰ সৰ্বোচ্চ শৃংগ।"
+    "as": "কে-2 কাৰাকোৰামৰ সৰ্বোচ্চ শৃংগ।"
    }
   },
   {
@@ -43938,7 +43938,7 @@ module.exports = {
    "id": "india-rivers-mountains-states-127",
    "q": {
     "en": "Which mountain range has K2 as its highest peak?",
-    "as": "কোন পৰ্বতমালাৰ সৰ্বোচ্চ শৃংগ কে-২?"
+    "as": "কোন পৰ্বতমালাৰ সৰ্বোচ্চ শৃংগ কে-2?"
    },
    "options": [
     {
@@ -43961,7 +43961,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "K2 is the highest peak of the Karakoram.",
-    "as": "কে-২ কাৰাকোৰামৰ সৰ্বোচ্চ শৃংগ।"
+    "as": "কে-2 কাৰাকোৰামৰ সৰ্বোচ্চ শৃংগ।"
    }
   },
   {
@@ -44337,7 +44337,7 @@ module.exports = {
     },
     {
      "en": "K2",
-     "as": "কে-২"
+     "as": "কে-2"
     },
     {
      "en": "Nanda Devi",
@@ -44435,7 +44435,7 @@ module.exports = {
     },
     {
      "en": "K2",
-     "as": "কে-২"
+     "as": "কে-2"
     }
    ],
    "correct": 2,
@@ -44783,7 +44783,7 @@ module.exports = {
    "options": [
     {
      "en": "K2",
-     "as": "কে-২"
+     "as": "কে-2"
     },
     {
      "en": "Mount Saramati",
@@ -47491,7 +47491,7 @@ module.exports = {
     },
     {
      "en": "K2",
-     "as": "কে-২"
+     "as": "কে-2"
     },
     {
      "en": "Nanda Devi",
@@ -47525,7 +47525,7 @@ module.exports = {
     },
     {
      "en": "K2",
-     "as": "কে-২"
+     "as": "কে-2"
     }
    ],
    "correct": 2,
@@ -51565,25 +51565,25 @@ module.exports = {
    "options": [
     {
      "en": "12 January",
-     "as": "১২ জানুৱাৰী"
+     "as": "12 জানুৱাৰী"
     },
     {
      "en": "14 November",
-     "as": "১৪ নৱেম্বৰ"
+     "as": "14 নৱেম্বৰ"
     },
     {
      "en": "8 September",
-     "as": "৮ ছেপ্তেম্বৰ"
+     "as": "8 ছেপ্তেম্বৰ"
     },
     {
      "en": "14 June",
-     "as": "১৪ জুন"
+     "as": "14 জুন"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "National Youth Day is observed on 12 January.",
-    "as": "ৰাষ্ট্ৰীয় যুৱ দিৱস ১২ জানুৱাৰী তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় যুৱ দিৱস 12 জানুৱাৰী তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -51595,32 +51595,32 @@ module.exports = {
    "options": [
     {
      "en": "14 November",
-     "as": "১৪ নৱেম্বৰ"
+     "as": "14 নৱেম্বৰ"
     },
     {
      "en": "12 January",
-     "as": "১২ জানুৱাৰী"
+     "as": "12 জানুৱাৰী"
     },
     {
      "en": "14 June",
-     "as": "১৪ জুন"
+     "as": "14 জুন"
     },
     {
      "en": "4 March",
-     "as": "৪ মাৰ্চ"
+     "as": "4 মাৰ্চ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "National Youth Day is celebrated on 12 January.",
-    "as": "ৰাষ্ট্ৰীয় যুৱ দিৱস ১২ জানুৱাৰী তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় যুৱ দিৱস 12 জানুৱাৰী তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-003",
    "q": {
     "en": "Which important day is observed on 12 January?",
-    "as": "১২ জানুৱাৰী তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "12 জানুৱাৰী তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -51643,7 +51643,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "National Youth Day is observed on 12 January.",
-    "as": "ৰাষ্ট্ৰীয় যুৱ দিৱস ১২ জানুৱাৰী তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় যুৱ দিৱস 12 জানুৱাৰী তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -51715,25 +51715,25 @@ module.exports = {
    "options": [
     {
      "en": "22 March",
-     "as": "২২ মাৰ্চ"
+     "as": "22 মাৰ্চ"
     },
     {
      "en": "15 January",
-     "as": "১৫ জানুৱাৰী"
+     "as": "15 জানুৱাৰী"
     },
     {
      "en": "29 August",
-     "as": "২৯ আগষ্ট"
+     "as": "29 আগষ্ট"
     },
     {
      "en": "11 July",
-     "as": "১১ জুলাই"
+     "as": "11 জুলাই"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Army Day is observed on 15 January.",
-    "as": "সেনা দিৱস ১৫ জানুৱাৰী তাৰিখে পালন কৰা হয়।"
+    "as": "সেনা দিৱস 15 জানুৱাৰী তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -51745,32 +51745,32 @@ module.exports = {
    "options": [
     {
      "en": "24 April",
-     "as": "২৪ এপ্ৰিল"
+     "as": "24 এপ্ৰিল"
     },
     {
      "en": "4 March",
-     "as": "৪ মাৰ্চ"
+     "as": "4 মাৰ্চ"
     },
     {
      "en": "15 January",
-     "as": "১৫ জানুৱাৰী"
+     "as": "15 জানুৱাৰী"
     },
     {
      "en": "24 December",
-     "as": "২৪ ডিচেম্বৰ"
+     "as": "24 ডিচেম্বৰ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Army Day is celebrated on 15 January.",
-    "as": "সেনা দিৱস ১৫ জানুৱাৰী তাৰিখে পালন কৰা হয়।"
+    "as": "সেনা দিৱস 15 জানুৱাৰী তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-008",
    "q": {
     "en": "Which important day is observed on 15 January?",
-    "as": "১৫ জানুৱাৰী তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "15 জানুৱাৰী তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -51793,7 +51793,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Army Day is observed on 15 January.",
-    "as": "সেনা দিৱস ১৫ জানুৱাৰী তাৰিখে পালন কৰা হয়।"
+    "as": "সেনা দিৱস 15 জানুৱাৰী তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -51865,25 +51865,25 @@ module.exports = {
    "options": [
     {
      "en": "8 March",
-     "as": "৮ মাৰ্চ"
+     "as": "8 মাৰ্চ"
     },
     {
      "en": "12 May",
-     "as": "১২ মে"
+     "as": "12 মে"
     },
     {
      "en": "25 January",
-     "as": "২৫ জানুৱাৰী"
+     "as": "25 জানুৱাৰী"
     },
     {
      "en": "20 March",
-     "as": "২০ মাৰ্চ"
+     "as": "20 মাৰ্চ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "National Voters' Day is observed on 25 January.",
-    "as": "ৰাষ্ট্ৰীয় ভোটাৰ দিৱস ২৫ জানুৱাৰী তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় ভোটাৰ দিৱস 25 জানুৱাৰী তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -51895,32 +51895,32 @@ module.exports = {
    "options": [
     {
      "en": "8 September",
-     "as": "৮ ছেপ্তেম্বৰ"
+     "as": "8 ছেপ্তেম্বৰ"
     },
     {
      "en": "8 June",
-     "as": "৮ জুন"
+     "as": "8 জুন"
     },
     {
      "en": "26 November",
-     "as": "২৬ নৱেম্বৰ"
+     "as": "26 নৱেম্বৰ"
     },
     {
      "en": "25 January",
-     "as": "২৫ জানুৱাৰী"
+     "as": "25 জানুৱাৰী"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "National Voters' Day is celebrated on 25 January.",
-    "as": "ৰাষ্ট্ৰীয় ভোটাৰ দিৱস ২৫ জানুৱাৰী তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় ভোটাৰ দিৱস 25 জানুৱাৰী তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-013",
    "q": {
     "en": "Which important day is observed on 25 January?",
-    "as": "২৫ জানুৱাৰী তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "25 জানুৱাৰী তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -51943,7 +51943,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "National Voters' Day is observed on 25 January.",
-    "as": "ৰাষ্ট্ৰীয় ভোটাৰ দিৱস ২৫ জানুৱাৰী তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় ভোটাৰ দিৱস 25 জানুৱাৰী তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -52015,25 +52015,25 @@ module.exports = {
    "options": [
     {
      "en": "15 August",
-     "as": "১৫ আগষ্ট"
+     "as": "15 আগষ্ট"
     },
     {
      "en": "8 May",
-     "as": "৮ মে"
+     "as": "8 মে"
     },
     {
      "en": "13 February",
-     "as": "১৩ ফেব্ৰুৱাৰী"
+     "as": "13 ফেব্ৰুৱাৰী"
     },
     {
      "en": "24 January",
-     "as": "২৪ জানুৱাৰী"
+     "as": "24 জানুৱাৰী"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "National Girl Child Day is observed on 24 January.",
-    "as": "ৰাষ্ট্ৰীয় কন্যা শিশু দিৱস ২৪ জানুৱাৰী তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় কন্যা শিশু দিৱস 24 জানুৱাৰী তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -52045,32 +52045,32 @@ module.exports = {
    "options": [
     {
      "en": "24 January",
-     "as": "২৪ জানুৱাৰী"
+     "as": "24 জানুৱাৰী"
     },
     {
      "en": "10 December",
-     "as": "১০ ডিচেম্বৰ"
+     "as": "10 ডিচেম্বৰ"
     },
     {
      "en": "14 June",
-     "as": "১৪ জুন"
+     "as": "14 জুন"
     },
     {
      "en": "29 August",
-     "as": "২৯ আগষ্ট"
+     "as": "29 আগষ্ট"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "National Girl Child Day is celebrated on 24 January.",
-    "as": "ৰাষ্ট্ৰীয় কন্যা শিশু দিৱস ২৪ জানুৱাৰী তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় কন্যা শিশু দিৱস 24 জানুৱাৰী তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-018",
    "q": {
     "en": "Which important day is observed on 24 January?",
-    "as": "২৪ জানুৱাৰী তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "24 জানুৱাৰী তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -52093,7 +52093,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "National Girl Child Day is observed on 24 January.",
-    "as": "ৰাষ্ট্ৰীয় কন্যা শিশু দিৱস ২৪ জানুৱাৰী তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় কন্যা শিশু দিৱস 24 জানুৱাৰী তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -52165,25 +52165,25 @@ module.exports = {
    "options": [
     {
      "en": "2 February",
-     "as": "২ ফেব্ৰুৱাৰী"
+     "as": "2 ফেব্ৰুৱাৰী"
     },
     {
      "en": "31 October",
-     "as": "৩১ অক্টোবৰ"
+     "as": "31 অক্টোবৰ"
     },
     {
      "en": "1 December",
-     "as": "১ ডিচেম্বৰ"
+     "as": "1 ডিচেম্বৰ"
     },
     {
      "en": "10 December",
-     "as": "১০ ডিচেম্বৰ"
+     "as": "10 ডিচেম্বৰ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "World Wetlands Day is observed on 2 February.",
-    "as": "বিশ্ব জলাশয় দিৱস ২ ফেব্ৰুৱাৰী তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব জলাশয় দিৱস 2 ফেব্ৰুৱাৰী তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -52195,32 +52195,32 @@ module.exports = {
    "options": [
     {
      "en": "5 September",
-     "as": "৫ ছেপ্তেম্বৰ"
+     "as": "5 ছেপ্তেম্বৰ"
     },
     {
      "en": "2 February",
-     "as": "২ ফেব্ৰুৱাৰী"
+     "as": "2 ফেব্ৰুৱাৰী"
     },
     {
      "en": "5 June",
-     "as": "৫ জুন"
+     "as": "5 জুন"
     },
     {
      "en": "15 September",
-     "as": "১৫ ছেপ্তেম্বৰ"
+     "as": "15 ছেপ্তেম্বৰ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "World Wetlands Day is celebrated on 2 February.",
-    "as": "বিশ্ব জলাশয় দিৱস ২ ফেব্ৰুৱাৰী তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব জলাশয় দিৱস 2 ফেব্ৰুৱাৰী তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-023",
    "q": {
     "en": "Which important day is observed on 2 February?",
-    "as": "২ ফেব্ৰুৱাৰী তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "2 ফেব্ৰুৱাৰী তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -52243,7 +52243,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "World Wetlands Day is observed on 2 February.",
-    "as": "বিশ্ব জলাশয় দিৱস ২ ফেব্ৰুৱাৰী তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব জলাশয় দিৱস 2 ফেব্ৰুৱাৰী তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -52315,25 +52315,25 @@ module.exports = {
    "options": [
     {
      "en": "26 November",
-     "as": "২৬ নৱেম্বৰ"
+     "as": "26 নৱেম্বৰ"
     },
     {
      "en": "4 February",
-     "as": "৪ ফেব্ৰুৱাৰী"
+     "as": "4 ফেব্ৰুৱাৰী"
     },
     {
      "en": "24 January",
-     "as": "২৪ জানুৱাৰী"
+     "as": "24 জানুৱাৰী"
     },
     {
      "en": "29 July",
-     "as": "২৯ জুলাই"
+     "as": "29 জুলাই"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "World Cancer Day is observed on 4 February.",
-    "as": "বিশ্ব কৰ্কট ৰোগ দিৱস ৪ ফেব্ৰুৱাৰী তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব কৰ্কট ৰোগ দিৱস 4 ফেব্ৰুৱাৰী তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -52345,32 +52345,32 @@ module.exports = {
    "options": [
     {
      "en": "8 March",
-     "as": "৮ মাৰ্চ"
+     "as": "8 মাৰ্চ"
     },
     {
      "en": "4 March",
-     "as": "৪ মাৰ্চ"
+     "as": "4 মাৰ্চ"
     },
     {
      "en": "4 February",
-     "as": "৪ ফেব্ৰুৱাৰী"
+     "as": "4 ফেব্ৰুৱাৰী"
     },
     {
      "en": "12 May",
-     "as": "১২ মে"
+     "as": "12 মে"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "World Cancer Day is celebrated on 4 February.",
-    "as": "বিশ্ব কৰ্কট ৰোগ দিৱস ৪ ফেব্ৰুৱাৰী তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব কৰ্কট ৰোগ দিৱস 4 ফেব্ৰুৱাৰী তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-028",
    "q": {
     "en": "Which important day is observed on 4 February?",
-    "as": "৪ ফেব্ৰুৱাৰী তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "4 ফেব্ৰুৱাৰী তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -52393,7 +52393,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "World Cancer Day is observed on 4 February.",
-    "as": "বিশ্ব কৰ্কট ৰোগ দিৱস ৪ ফেব্ৰুৱাৰী তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব কৰ্কট ৰোগ দিৱস 4 ফেব্ৰুৱাৰী তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -52465,25 +52465,25 @@ module.exports = {
    "options": [
     {
      "en": "4 December",
-     "as": "৪ ডিচেম্বৰ"
+     "as": "4 ডিচেম্বৰ"
     },
     {
      "en": "24 January",
-     "as": "২৪ জানুৱাৰী"
+     "as": "24 জানুৱাৰী"
     },
     {
      "en": "13 February",
-     "as": "১৩ ফেব্ৰুৱাৰী"
+     "as": "13 ফেব্ৰুৱাৰী"
     },
     {
      "en": "8 September",
-     "as": "৮ ছেপ্তেম্বৰ"
+     "as": "8 ছেপ্তেম্বৰ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "World Radio Day is observed on 13 February.",
-    "as": "বিশ্ব ৰেডিঅ' দিৱস ১৩ ফেব্ৰুৱাৰী তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব ৰেডিঅ' দিৱস 13 ফেব্ৰুৱাৰী তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -52495,32 +52495,32 @@ module.exports = {
    "options": [
     {
      "en": "10 October",
-     "as": "১০ অক্টোবৰ"
+     "as": "10 অক্টোবৰ"
     },
     {
      "en": "14 September",
-     "as": "১৪ ছেপ্তেম্বৰ"
+     "as": "14 ছেপ্তেম্বৰ"
     },
     {
      "en": "24 January",
-     "as": "২৪ জানুৱাৰী"
+     "as": "24 জানুৱাৰী"
     },
     {
      "en": "13 February",
-     "as": "১৩ ফেব্ৰুৱাৰী"
+     "as": "13 ফেব্ৰুৱাৰী"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "World Radio Day is celebrated on 13 February.",
-    "as": "বিশ্ব ৰেডিঅ' দিৱস ১৩ ফেব্ৰুৱাৰী তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব ৰেডিঅ' দিৱস 13 ফেব্ৰুৱাৰী তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-033",
    "q": {
     "en": "Which important day is observed on 13 February?",
-    "as": "১৩ ফেব্ৰুৱাৰী তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "13 ফেব্ৰুৱাৰী তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -52543,7 +52543,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "World Radio Day is observed on 13 February.",
-    "as": "বিশ্ব ৰেডিঅ' দিৱস ১৩ ফেব্ৰুৱাৰী তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব ৰেডিঅ' দিৱস 13 ফেব্ৰুৱাৰী তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -52615,25 +52615,25 @@ module.exports = {
    "options": [
     {
      "en": "25 December",
-     "as": "২৫ ডিচেম্বৰ"
+     "as": "25 ডিচেম্বৰ"
     },
     {
      "en": "22 April",
-     "as": "২২ এপ্ৰিল"
+     "as": "22 এপ্ৰিল"
     },
     {
      "en": "19 November",
-     "as": "১৯ নৱেম্বৰ"
+     "as": "19 নৱেম্বৰ"
     },
     {
      "en": "21 February",
-     "as": "২১ ফেব্ৰুৱাৰী"
+     "as": "21 ফেব্ৰুৱাৰী"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "International Mother Language Day is observed on 21 February.",
-    "as": "আন্তৰ্জাতিক মাতৃভাষা দিৱস ২১ ফেব্ৰুৱাৰী তাৰিখে পালন কৰা হয়।"
+    "as": "আন্তৰ্জাতিক মাতৃভাষা দিৱস 21 ফেব্ৰুৱাৰী তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -52645,32 +52645,32 @@ module.exports = {
    "options": [
     {
      "en": "21 February",
-     "as": "২১ ফেব্ৰুৱাৰী"
+     "as": "21 ফেব্ৰুৱাৰী"
     },
     {
      "en": "22 April",
-     "as": "২২ এপ্ৰিল"
+     "as": "22 এপ্ৰিল"
     },
     {
      "en": "5 October",
-     "as": "৫ অক্টোবৰ"
+     "as": "5 অক্টোবৰ"
     },
     {
      "en": "29 July",
-     "as": "২৯ জুলাই"
+     "as": "29 জুলাই"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "International Mother Language Day is celebrated on 21 February.",
-    "as": "আন্তৰ্জাতিক মাতৃভাষা দিৱস ২১ ফেব্ৰুৱাৰী তাৰিখে পালন কৰা হয়।"
+    "as": "আন্তৰ্জাতিক মাতৃভাষা দিৱস 21 ফেব্ৰুৱাৰী তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-038",
    "q": {
     "en": "Which important day is observed on 21 February?",
-    "as": "২১ ফেব্ৰুৱাৰী তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "21 ফেব্ৰুৱাৰী তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -52693,7 +52693,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "International Mother Language Day is observed on 21 February.",
-    "as": "আন্তৰ্জাতিক মাতৃভাষা দিৱস ২১ ফেব্ৰুৱাৰী তাৰিখে পালন কৰা হয়।"
+    "as": "আন্তৰ্জাতিক মাতৃভাষা দিৱস 21 ফেব্ৰুৱাৰী তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -52735,7 +52735,7 @@ module.exports = {
    "options": [
     {
      "en": "India's independence in 1947",
-     "as": "১৯৪৭ চনত ভাৰতৰ স্বাধীনতা"
+     "as": "1947 চনত ভাৰতৰ স্বাধীনতা"
     },
     {
      "en": "Dr Sarvepalli Radhakrishnan",
@@ -52765,32 +52765,32 @@ module.exports = {
    "options": [
     {
      "en": "28 February",
-     "as": "২৮ ফেব্ৰুৱাৰী"
+     "as": "28 ফেব্ৰুৱাৰী"
     },
     {
      "en": "27 September",
-     "as": "২৭ ছেপ্তেম্বৰ"
+     "as": "27 ছেপ্তেম্বৰ"
     },
     {
      "en": "8 June",
-     "as": "৮ জুন"
+     "as": "8 জুন"
     },
     {
      "en": "3 December",
-     "as": "৩ ডিচেম্বৰ"
+     "as": "3 ডিচেম্বৰ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "National Science Day is observed on 28 February.",
-    "as": "ৰাষ্ট্ৰীয় বিজ্ঞান দিৱস ২৮ ফেব্ৰুৱাৰী তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় বিজ্ঞান দিৱস 28 ফেব্ৰুৱাৰী তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-042",
    "q": {
     "en": "Which important day is observed on 28 February?",
-    "as": "২৮ ফেব্ৰুৱাৰী তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "28 ফেব্ৰুৱাৰী তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -52813,7 +52813,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "National Science Day is observed on 28 February.",
-    "as": "ৰাষ্ট্ৰীয় বিজ্ঞান দিৱস ২৮ ফেব্ৰুৱাৰী তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় বিজ্ঞান দিৱস 28 ফেব্ৰুৱাৰী তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -52885,25 +52885,25 @@ module.exports = {
    "options": [
     {
      "en": "3 March",
-     "as": "৩ মাৰ্চ"
+     "as": "3 মাৰ্চ"
     },
     {
      "en": "1 December",
-     "as": "১ ডিচেম্বৰ"
+     "as": "1 ডিচেম্বৰ"
     },
     {
      "en": "25 December",
-     "as": "২৫ ডিচেম্বৰ"
+     "as": "25 ডিচেম্বৰ"
     },
     {
      "en": "14 September",
-     "as": "১৪ ছেপ্তেম্বৰ"
+     "as": "14 ছেপ্তেম্বৰ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "World Wildlife Day is observed on 3 March.",
-    "as": "বিশ্ব বন্যপ্ৰাণী দিৱস ৩ মাৰ্চ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব বন্যপ্ৰাণী দিৱস 3 মাৰ্চ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -52915,32 +52915,32 @@ module.exports = {
    "options": [
     {
      "en": "3 December",
-     "as": "৩ ডিচেম্বৰ"
+     "as": "3 ডিচেম্বৰ"
     },
     {
      "en": "3 March",
-     "as": "৩ মাৰ্চ"
+     "as": "3 মাৰ্চ"
     },
     {
      "en": "8 September",
-     "as": "৮ ছেপ্তেম্বৰ"
+     "as": "8 ছেপ্তেম্বৰ"
     },
     {
      "en": "14 June",
-     "as": "১৪ জুন"
+     "as": "14 জুন"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "World Wildlife Day is celebrated on 3 March.",
-    "as": "বিশ্ব বন্যপ্ৰাণী দিৱস ৩ মাৰ্চ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব বন্যপ্ৰাণী দিৱস 3 মাৰ্চ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-047",
    "q": {
     "en": "Which important day is observed on 3 March?",
-    "as": "৩ মাৰ্চ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "3 মাৰ্চ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -52963,7 +52963,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "World Wildlife Day is observed on 3 March.",
-    "as": "বিশ্ব বন্যপ্ৰাণী দিৱস ৩ মাৰ্চ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব বন্যপ্ৰাণী দিৱস 3 মাৰ্চ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -53035,25 +53035,25 @@ module.exports = {
    "options": [
     {
      "en": "16 October",
-     "as": "১৬ অক্টোবৰ"
+     "as": "16 অক্টোবৰ"
     },
     {
      "en": "4 March",
-     "as": "৪ মাৰ্চ"
+     "as": "4 মাৰ্চ"
     },
     {
      "en": "1 December",
-     "as": "১ ডিচেম্বৰ"
+     "as": "1 ডিচেম্বৰ"
     },
     {
      "en": "16 December",
-     "as": "১৬ ডিচেম্বৰ"
+     "as": "16 ডিচেম্বৰ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "National Safety Day is observed on 4 March.",
-    "as": "ৰাষ্ট্ৰীয় সুৰক্ষা দিৱস ৪ মাৰ্চ তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় সুৰক্ষা দিৱস 4 মাৰ্চ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -53065,32 +53065,32 @@ module.exports = {
    "options": [
     {
      "en": "8 September",
-     "as": "৮ ছেপ্তেম্বৰ"
+     "as": "8 ছেপ্তেম্বৰ"
     },
     {
      "en": "27 September",
-     "as": "২৭ ছেপ্তেম্বৰ"
+     "as": "27 ছেপ্তেম্বৰ"
     },
     {
      "en": "4 March",
-     "as": "৪ মাৰ্চ"
+     "as": "4 মাৰ্চ"
     },
     {
      "en": "22 April",
-     "as": "২২ এপ্ৰিল"
+     "as": "22 এপ্ৰিল"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "National Safety Day is celebrated on 4 March.",
-    "as": "ৰাষ্ট্ৰীয় সুৰক্ষা দিৱস ৪ মাৰ্চ তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় সুৰক্ষা দিৱস 4 মাৰ্চ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-052",
    "q": {
     "en": "Which important day is observed on 4 March?",
-    "as": "৪ মাৰ্চ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "4 মাৰ্চ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -53113,7 +53113,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "National Safety Day is observed on 4 March.",
-    "as": "ৰাষ্ট্ৰীয় সুৰক্ষা দিৱস ৪ মাৰ্চ তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় সুৰক্ষা দিৱস 4 মাৰ্চ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -53185,25 +53185,25 @@ module.exports = {
    "options": [
     {
      "en": "29 June",
-     "as": "২৯ জুন"
+     "as": "29 জুন"
     },
     {
      "en": "15 January",
-     "as": "১৫ জানুৱাৰী"
+     "as": "15 জানুৱাৰী"
     },
     {
      "en": "8 March",
-     "as": "৮ মাৰ্চ"
+     "as": "8 মাৰ্চ"
     },
     {
      "en": "27 September",
-     "as": "২৭ ছেপ্তেম্বৰ"
+     "as": "27 ছেপ্তেম্বৰ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "International Women's Day is observed on 8 March.",
-    "as": "আন্তৰ্জাতিক নাৰী দিৱস ৮ মাৰ্চ তাৰিখে পালন কৰা হয়।"
+    "as": "আন্তৰ্জাতিক নাৰী দিৱস 8 মাৰ্চ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -53215,32 +53215,32 @@ module.exports = {
    "options": [
     {
      "en": "26 November",
-     "as": "২৬ নৱেম্বৰ"
+     "as": "26 নৱেম্বৰ"
     },
     {
      "en": "3 March",
-     "as": "৩ মাৰ্চ"
+     "as": "3 মাৰ্চ"
     },
     {
      "en": "11 November",
-     "as": "১১ নৱেম্বৰ"
+     "as": "11 নৱেম্বৰ"
     },
     {
      "en": "8 March",
-     "as": "৮ মাৰ্চ"
+     "as": "8 মাৰ্চ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "International Women's Day is celebrated on 8 March.",
-    "as": "আন্তৰ্জাতিক নাৰী দিৱস ৮ মাৰ্চ তাৰিখে পালন কৰা হয়।"
+    "as": "আন্তৰ্জাতিক নাৰী দিৱস 8 মাৰ্চ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-057",
    "q": {
     "en": "Which important day is observed on 8 March?",
-    "as": "৮ মাৰ্চ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "8 মাৰ্চ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -53263,7 +53263,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "International Women's Day is observed on 8 March.",
-    "as": "আন্তৰ্জাতিক নাৰী দিৱস ৮ মাৰ্চ তাৰিখে পালন কৰা হয়।"
+    "as": "আন্তৰ্জাতিক নাৰী দিৱস 8 মাৰ্চ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -53335,25 +53335,25 @@ module.exports = {
    "options": [
     {
      "en": "1 May",
-     "as": "১ মে"
+     "as": "1 মে"
     },
     {
      "en": "29 August",
-     "as": "২৯ আগষ্ট"
+     "as": "29 আগষ্ট"
     },
     {
      "en": "24 December",
-     "as": "২৪ ডিচেম্বৰ"
+     "as": "24 ডিচেম্বৰ"
     },
     {
      "en": "20 March",
-     "as": "২০ মাৰ্চ"
+     "as": "20 মাৰ্চ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "World Sparrow Day is observed on 20 March.",
-    "as": "বিশ্ব চৰাই দিৱস ২০ মাৰ্চ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব চৰাই দিৱস 20 মাৰ্চ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -53365,32 +53365,32 @@ module.exports = {
    "options": [
     {
      "en": "20 March",
-     "as": "২০ মাৰ্চ"
+     "as": "20 মাৰ্চ"
     },
     {
      "en": "1 December",
-     "as": "১ ডিচেম্বৰ"
+     "as": "1 ডিচেম্বৰ"
     },
     {
      "en": "24 October",
-     "as": "২৪ অক্টোবৰ"
+     "as": "24 অক্টোবৰ"
     },
     {
      "en": "16 December",
-     "as": "১৬ ডিচেম্বৰ"
+     "as": "16 ডিচেম্বৰ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "World Sparrow Day is celebrated on 20 March.",
-    "as": "বিশ্ব চৰাই দিৱস ২০ মাৰ্চ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব চৰাই দিৱস 20 মাৰ্চ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-062",
    "q": {
     "en": "Which important day is observed on 20 March?",
-    "as": "২০ মাৰ্চ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "20 মাৰ্চ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -53413,7 +53413,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "World Sparrow Day is observed on 20 March.",
-    "as": "বিশ্ব চৰাই দিৱস ২০ মাৰ্চ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব চৰাই দিৱস 20 মাৰ্চ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -53485,25 +53485,25 @@ module.exports = {
    "options": [
     {
      "en": "22 March",
-     "as": "২২ মাৰ্চ"
+     "as": "22 মাৰ্চ"
     },
     {
      "en": "18 April",
-     "as": "১৮ এপ্ৰিল"
+     "as": "18 এপ্ৰিল"
     },
     {
      "en": "16 October",
-     "as": "১৬ অক্টোবৰ"
+     "as": "16 অক্টোবৰ"
     },
     {
      "en": "28 July",
-     "as": "২৮ জুলাই"
+     "as": "28 জুলাই"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "World Water Day is observed on 22 March.",
-    "as": "বিশ্ব জল দিৱস ২২ মাৰ্চ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব জল দিৱস 22 মাৰ্চ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -53515,32 +53515,32 @@ module.exports = {
    "options": [
     {
      "en": "24 January",
-     "as": "২৪ জানুৱাৰী"
+     "as": "24 জানুৱাৰী"
     },
     {
      "en": "22 March",
-     "as": "২২ মাৰ্চ"
+     "as": "22 মাৰ্চ"
     },
     {
      "en": "14 December",
-     "as": "১৪ ডিচেম্বৰ"
+     "as": "14 ডিচেম্বৰ"
     },
     {
      "en": "19 November",
-     "as": "১৯ নৱেম্বৰ"
+     "as": "19 নৱেম্বৰ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "World Water Day is celebrated on 22 March.",
-    "as": "বিশ্ব জল দিৱস ২২ মাৰ্চ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব জল দিৱস 22 মাৰ্চ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-067",
    "q": {
     "en": "Which important day is observed on 22 March?",
-    "as": "২২ মাৰ্চ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "22 মাৰ্চ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -53563,7 +53563,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "World Water Day is observed on 22 March.",
-    "as": "বিশ্ব জল দিৱস ২২ মাৰ্চ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব জল দিৱস 22 মাৰ্চ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -53635,25 +53635,25 @@ module.exports = {
    "options": [
     {
      "en": "24 January",
-     "as": "২৪ জানুৱাৰী"
+     "as": "24 জানুৱাৰী"
     },
     {
      "en": "7 April",
-     "as": "৭ এপ্ৰিল"
+     "as": "7 এপ্ৰিল"
     },
     {
      "en": "26 November",
-     "as": "২৬ নৱেম্বৰ"
+     "as": "26 নৱেম্বৰ"
     },
     {
      "en": "11 May",
-     "as": "১১ মে"
+     "as": "11 মে"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "World Health Day is observed on 7 April.",
-    "as": "বিশ্ব স্বাস্থ্য দিৱস ৭ এপ্ৰিল তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব স্বাস্থ্য দিৱস 7 এপ্ৰিল তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -53665,32 +53665,32 @@ module.exports = {
    "options": [
     {
      "en": "10 December",
-     "as": "১০ ডিচেম্বৰ"
+     "as": "10 ডিচেম্বৰ"
     },
     {
      "en": "14 June",
-     "as": "১৪ জুন"
+     "as": "14 জুন"
     },
     {
      "en": "7 April",
-     "as": "৭ এপ্ৰিল"
+     "as": "7 এপ্ৰিল"
     },
     {
      "en": "8 June",
-     "as": "৮ জুন"
+     "as": "8 জুন"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "World Health Day is celebrated on 7 April.",
-    "as": "বিশ্ব স্বাস্থ্য দিৱস ৭ এপ্ৰিল তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব স্বাস্থ্য দিৱস 7 এপ্ৰিল তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-072",
    "q": {
     "en": "Which important day is observed on 7 April?",
-    "as": "৭ এপ্ৰিল তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "7 এপ্ৰিল তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -53713,7 +53713,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "World Health Day is observed on 7 April.",
-    "as": "বিশ্ব স্বাস্থ্য দিৱস ৭ এপ্ৰিল তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব স্বাস্থ্য দিৱস 7 এপ্ৰিল তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -53785,25 +53785,25 @@ module.exports = {
    "options": [
     {
      "en": "4 December",
-     "as": "৪ ডিচেম্বৰ"
+     "as": "4 ডিচেম্বৰ"
     },
     {
      "en": "19 August",
-     "as": "১৯ আগষ্ট"
+     "as": "19 আগষ্ট"
     },
     {
      "en": "18 April",
-     "as": "১৮ এপ্ৰিল"
+     "as": "18 এপ্ৰিল"
     },
     {
      "en": "14 November",
-     "as": "১৪ নৱেম্বৰ"
+     "as": "14 নৱেম্বৰ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "World Heritage Day is observed on 18 April.",
-    "as": "বিশ্ব ঐতিহ্য দিৱস ১৮ এপ্ৰিল তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব ঐতিহ্য দিৱস 18 এপ্ৰিল তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -53815,32 +53815,32 @@ module.exports = {
    "options": [
     {
      "en": "9 November",
-     "as": "৯ নৱেম্বৰ"
+     "as": "9 নৱেম্বৰ"
     },
     {
      "en": "15 January",
-     "as": "১৫ জানুৱাৰী"
+     "as": "15 জানুৱাৰী"
     },
     {
      "en": "16 September",
-     "as": "১৬ ছেপ্তেম্বৰ"
+     "as": "16 ছেপ্তেম্বৰ"
     },
     {
      "en": "18 April",
-     "as": "১৮ এপ্ৰিল"
+     "as": "18 এপ্ৰিল"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "World Heritage Day is celebrated on 18 April.",
-    "as": "বিশ্ব ঐতিহ্য দিৱস ১৮ এপ্ৰিল তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব ঐতিহ্য দিৱস 18 এপ্ৰিল তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-077",
    "q": {
     "en": "Which important day is observed on 18 April?",
-    "as": "১৮ এপ্ৰিল তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "18 এপ্ৰিল তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -53863,7 +53863,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "World Heritage Day is observed on 18 April.",
-    "as": "বিশ্ব ঐতিহ্য দিৱস ১৮ এপ্ৰিল তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব ঐতিহ্য দিৱস 18 এপ্ৰিল তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -53935,25 +53935,25 @@ module.exports = {
    "options": [
     {
      "en": "3 March",
-     "as": "৩ মাৰ্চ"
+     "as": "3 মাৰ্চ"
     },
     {
      "en": "1 May",
-     "as": "১ মে"
+     "as": "1 মে"
     },
     {
      "en": "25 April",
-     "as": "২৫ এপ্ৰিল"
+     "as": "25 এপ্ৰিল"
     },
     {
      "en": "22 April",
-     "as": "২২ এপ্ৰিল"
+     "as": "22 এপ্ৰিল"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "World Earth Day is observed on 22 April.",
-    "as": "বিশ্ব পৃথিৱী দিৱস ২২ এপ্ৰিল তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব পৃথিৱী দিৱস 22 এপ্ৰিল তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -53965,32 +53965,32 @@ module.exports = {
    "options": [
     {
      "en": "22 April",
-     "as": "২২ এপ্ৰিল"
+     "as": "22 এপ্ৰিল"
     },
     {
      "en": "21 February",
-     "as": "২১ ফেব্ৰুৱাৰী"
+     "as": "21 ফেব্ৰুৱাৰী"
     },
     {
      "en": "13 February",
-     "as": "১৩ ফেব্ৰুৱাৰী"
+     "as": "13 ফেব্ৰুৱাৰী"
     },
     {
      "en": "2 February",
-     "as": "২ ফেব্ৰুৱাৰী"
+     "as": "2 ফেব্ৰুৱাৰী"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "World Earth Day is celebrated on 22 April.",
-    "as": "বিশ্ব পৃথিৱী দিৱস ২২ এপ্ৰিল তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব পৃথিৱী দিৱস 22 এপ্ৰিল তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-082",
    "q": {
     "en": "Which important day is observed on 22 April?",
-    "as": "২২ এপ্ৰিল তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "22 এপ্ৰিল তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -54013,7 +54013,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "World Earth Day is observed on 22 April.",
-    "as": "বিশ্ব পৃথিৱী দিৱস ২২ এপ্ৰিল তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব পৃথিৱী দিৱস 22 এপ্ৰিল তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -54085,25 +54085,25 @@ module.exports = {
    "options": [
     {
      "en": "24 April",
-     "as": "২৪ এপ্ৰিল"
+     "as": "24 এপ্ৰিল"
     },
     {
      "en": "11 November",
-     "as": "১১ নৱেম্বৰ"
+     "as": "11 নৱেম্বৰ"
     },
     {
      "en": "8 March",
-     "as": "৮ মাৰ্চ"
+     "as": "8 মাৰ্চ"
     },
     {
      "en": "22 December",
-     "as": "২২ ডিচেম্বৰ"
+     "as": "22 ডিচেম্বৰ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "National Panchayati Raj Day is observed on 24 April.",
-    "as": "ৰাষ্ট্ৰীয় পঞ্চায়তী ৰাজ দিৱস ২৪ এপ্ৰিল তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় পঞ্চায়তী ৰাজ দিৱস 24 এপ্ৰিল তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -54115,32 +54115,32 @@ module.exports = {
    "options": [
     {
      "en": "1 July",
-     "as": "১ জুলাই"
+     "as": "1 জুলাই"
     },
     {
      "en": "24 April",
-     "as": "২৪ এপ্ৰিল"
+     "as": "24 এপ্ৰিল"
     },
     {
      "en": "25 December",
-     "as": "২৫ ডিচেম্বৰ"
+     "as": "25 ডিচেম্বৰ"
     },
     {
      "en": "8 March",
-     "as": "৮ মাৰ্চ"
+     "as": "8 মাৰ্চ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "National Panchayati Raj Day is celebrated on 24 April.",
-    "as": "ৰাষ্ট্ৰীয় পঞ্চায়তী ৰাজ দিৱস ২৪ এপ্ৰিল তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় পঞ্চায়তী ৰাজ দিৱস 24 এপ্ৰিল তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-087",
    "q": {
     "en": "Which important day is observed on 24 April?",
-    "as": "২৪ এপ্ৰিল তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "24 এপ্ৰিল তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -54163,7 +54163,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "National Panchayati Raj Day is observed on 24 April.",
-    "as": "ৰাষ্ট্ৰীয় পঞ্চায়তী ৰাজ দিৱস ২৪ এপ্ৰিল তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় পঞ্চায়তী ৰাজ দিৱস 24 এপ্ৰিল তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -54235,25 +54235,25 @@ module.exports = {
    "options": [
     {
      "en": "9 November",
-     "as": "৯ নৱেম্বৰ"
+     "as": "9 নৱেম্বৰ"
     },
     {
      "en": "25 April",
-     "as": "২৫ এপ্ৰিল"
+     "as": "25 এপ্ৰিল"
     },
     {
      "en": "23 December",
-     "as": "২৩ ডিচেম্বৰ"
+     "as": "23 ডিচেম্বৰ"
     },
     {
      "en": "14 December",
-     "as": "১৪ ডিচেম্বৰ"
+     "as": "14 ডিচেম্বৰ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "World Malaria Day is observed on 25 April.",
-    "as": "বিশ্ব মেলেৰিয়া দিৱস ২৫ এপ্ৰিল তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব মেলেৰিয়া দিৱস 25 এপ্ৰিল তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -54265,32 +54265,32 @@ module.exports = {
    "options": [
     {
      "en": "19 November",
-     "as": "১৯ নৱেম্বৰ"
+     "as": "19 নৱেম্বৰ"
     },
     {
      "en": "24 December",
-     "as": "২৪ ডিচেম্বৰ"
+     "as": "24 ডিচেম্বৰ"
     },
     {
      "en": "25 April",
-     "as": "২৫ এপ্ৰিল"
+     "as": "25 এপ্ৰিল"
     },
     {
      "en": "24 April",
-     "as": "২৪ এপ্ৰিল"
+     "as": "24 এপ্ৰিল"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "World Malaria Day is celebrated on 25 April.",
-    "as": "বিশ্ব মেলেৰিয়া দিৱস ২৫ এপ্ৰিল তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব মেলেৰিয়া দিৱস 25 এপ্ৰিল তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-092",
    "q": {
     "en": "Which important day is observed on 25 April?",
-    "as": "২৫ এপ্ৰিল তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "25 এপ্ৰিল তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -54313,7 +54313,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "World Malaria Day is observed on 25 April.",
-    "as": "বিশ্ব মেলেৰিয়া দিৱস ২৫ এপ্ৰিল তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব মেলেৰিয়া দিৱস 25 এপ্ৰিল তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -54385,25 +54385,25 @@ module.exports = {
    "options": [
     {
      "en": "5 June",
-     "as": "৫ জুন"
+     "as": "5 জুন"
     },
     {
      "en": "21 May",
-     "as": "২১ মে"
+     "as": "21 মে"
     },
     {
      "en": "1 May",
-     "as": "১ মে"
+     "as": "1 মে"
     },
     {
      "en": "28 July",
-     "as": "২৮ জুলাই"
+     "as": "28 জুলাই"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "International Labour Day is observed on 1 May.",
-    "as": "আন্তৰ্জাতিক শ্ৰমিক দিৱস ১ মে তাৰিখে পালন কৰা হয়।"
+    "as": "আন্তৰ্জাতিক শ্ৰমিক দিৱস 1 মে তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -54415,32 +54415,32 @@ module.exports = {
    "options": [
     {
      "en": "28 February",
-     "as": "২৮ ফেব্ৰুৱাৰী"
+     "as": "28 ফেব্ৰুৱাৰী"
     },
     {
      "en": "14 June",
-     "as": "১৪ জুন"
+     "as": "14 জুন"
     },
     {
      "en": "3 December",
-     "as": "৩ ডিচেম্বৰ"
+     "as": "3 ডিচেম্বৰ"
     },
     {
      "en": "1 May",
-     "as": "১ মে"
+     "as": "1 মে"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "International Labour Day is celebrated on 1 May.",
-    "as": "আন্তৰ্জাতিক শ্ৰমিক দিৱস ১ মে তাৰিখে পালন কৰা হয়।"
+    "as": "আন্তৰ্জাতিক শ্ৰমিক দিৱস 1 মে তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-097",
    "q": {
     "en": "Which important day is observed on 1 May?",
-    "as": "১ মে তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "1 মে তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -54463,7 +54463,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "International Labour Day is observed on 1 May.",
-    "as": "আন্তৰ্জাতিক শ্ৰমিক দিৱস ১ মে তাৰিখে পালন কৰা হয়।"
+    "as": "আন্তৰ্জাতিক শ্ৰমিক দিৱস 1 মে তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -54535,25 +54535,25 @@ module.exports = {
    "options": [
     {
      "en": "2 October",
-     "as": "২ অক্টোবৰ"
+     "as": "2 অক্টোবৰ"
     },
     {
      "en": "10 October",
-     "as": "১০ অক্টোবৰ"
+     "as": "10 অক্টোবৰ"
     },
     {
      "en": "20 March",
-     "as": "২০ মাৰ্চ"
+     "as": "20 মাৰ্চ"
     },
     {
      "en": "8 May",
-     "as": "৮ মে"
+     "as": "8 মে"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "World Red Cross Day is observed on 8 May.",
-    "as": "বিশ্ব ৰেডক্ৰছ দিৱস ৮ মে তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব ৰেডক্ৰছ দিৱস 8 মে তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -54565,32 +54565,32 @@ module.exports = {
    "options": [
     {
      "en": "8 May",
-     "as": "৮ মে"
+     "as": "8 মে"
     },
     {
      "en": "2 October",
-     "as": "২ অক্টোবৰ"
+     "as": "2 অক্টোবৰ"
     },
     {
      "en": "1 July",
-     "as": "১ জুলাই"
+     "as": "1 জুলাই"
     },
     {
      "en": "8 September",
-     "as": "৮ ছেপ্তেম্বৰ"
+     "as": "8 ছেপ্তেম্বৰ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "World Red Cross Day is celebrated on 8 May.",
-    "as": "বিশ্ব ৰেডক্ৰছ দিৱস ৮ মে তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব ৰেডক্ৰছ দিৱস 8 মে তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-102",
    "q": {
     "en": "Which important day is observed on 8 May?",
-    "as": "৮ মে তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "8 মে তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -54613,7 +54613,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "World Red Cross Day is observed on 8 May.",
-    "as": "বিশ্ব ৰেডক্ৰছ দিৱস ৮ মে তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব ৰেডক্ৰছ দিৱস 8 মে তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -54685,25 +54685,25 @@ module.exports = {
    "options": [
     {
      "en": "11 May",
-     "as": "১১ মে"
+     "as": "11 মে"
     },
     {
      "en": "25 April",
-     "as": "২৫ এপ্ৰিল"
+     "as": "25 এপ্ৰিল"
     },
     {
      "en": "21 June",
-     "as": "২১ জুন"
+     "as": "21 জুন"
     },
     {
      "en": "2 October",
-     "as": "২ অক্টোবৰ"
+     "as": "2 অক্টোবৰ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "National Technology Day is observed on 11 May.",
-    "as": "ৰাষ্ট্ৰীয় প্ৰযুক্তি দিৱস ১১ মে তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় প্ৰযুক্তি দিৱস 11 মে তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -54715,32 +54715,32 @@ module.exports = {
    "options": [
     {
      "en": "4 March",
-     "as": "৪ মাৰ্চ"
+     "as": "4 মাৰ্চ"
     },
     {
      "en": "11 May",
-     "as": "১১ মে"
+     "as": "11 মে"
     },
     {
      "en": "27 September",
-     "as": "২৭ ছেপ্তেম্বৰ"
+     "as": "27 ছেপ্তেম্বৰ"
     },
     {
      "en": "2 December",
-     "as": "২ ডিচেম্বৰ"
+     "as": "2 ডিচেম্বৰ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "National Technology Day is celebrated on 11 May.",
-    "as": "ৰাষ্ট্ৰীয় প্ৰযুক্তি দিৱস ১১ মে তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় প্ৰযুক্তি দিৱস 11 মে তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-107",
    "q": {
     "en": "Which important day is observed on 11 May?",
-    "as": "১১ মে তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "11 মে তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -54763,7 +54763,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "National Technology Day is observed on 11 May.",
-    "as": "ৰাষ্ট্ৰীয় প্ৰযুক্তি দিৱস ১১ মে তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় প্ৰযুক্তি দিৱস 11 মে তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -54835,25 +54835,25 @@ module.exports = {
    "options": [
     {
      "en": "4 December",
-     "as": "৪ ডিচেম্বৰ"
+     "as": "4 ডিচেম্বৰ"
     },
     {
      "en": "12 May",
-     "as": "১২ মে"
+     "as": "12 মে"
     },
     {
      "en": "4 March",
-     "as": "৪ মাৰ্চ"
+     "as": "4 মাৰ্চ"
     },
     {
      "en": "11 November",
-     "as": "১১ নৱেম্বৰ"
+     "as": "11 নৱেম্বৰ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "International Nurses Day is observed on 12 May.",
-    "as": "আন্তৰ্জাতিক নাৰ্ছ দিৱস ১২ মে তাৰিখে পালন কৰা হয়।"
+    "as": "আন্তৰ্জাতিক নাৰ্ছ দিৱস 12 মে তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -54865,32 +54865,32 @@ module.exports = {
    "options": [
     {
      "en": "18 April",
-     "as": "১৮ এপ্ৰিল"
+     "as": "18 এপ্ৰিল"
     },
     {
      "en": "14 November",
-     "as": "১৪ নৱেম্বৰ"
+     "as": "14 নৱেম্বৰ"
     },
     {
      "en": "12 May",
-     "as": "১২ মে"
+     "as": "12 মে"
     },
     {
      "en": "21 June",
-     "as": "২১ জুন"
+     "as": "21 জুন"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "International Nurses Day is celebrated on 12 May.",
-    "as": "আন্তৰ্জাতিক নাৰ্ছ দিৱস ১২ মে তাৰিখে পালন কৰা হয়।"
+    "as": "আন্তৰ্জাতিক নাৰ্ছ দিৱস 12 মে তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-112",
    "q": {
     "en": "Which important day is observed on 12 May?",
-    "as": "১২ মে তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "12 মে তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -54913,7 +54913,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "International Nurses Day is observed on 12 May.",
-    "as": "আন্তৰ্জাতিক নাৰ্ছ দিৱস ১২ মে তাৰিখে পালন কৰা হয়।"
+    "as": "আন্তৰ্জাতিক নাৰ্ছ দিৱস 12 মে তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -54985,25 +54985,25 @@ module.exports = {
    "options": [
     {
      "en": "5 September",
-     "as": "৫ ছেপ্তেম্বৰ"
+     "as": "5 ছেপ্তেম্বৰ"
     },
     {
      "en": "21 June",
-     "as": "২১ জুন"
+     "as": "21 জুন"
     },
     {
      "en": "21 May",
-     "as": "২১ মে"
+     "as": "21 মে"
     },
     {
      "en": "8 September",
-     "as": "৮ ছেপ্তেম্বৰ"
+     "as": "8 ছেপ্তেম্বৰ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Anti-Terrorism Day is observed on 21 May.",
-    "as": "আতংকবাদ বিৰোধী দিৱস ২১ মে তাৰিখে পালন কৰা হয়।"
+    "as": "আতংকবাদ বিৰোধী দিৱস 21 মে তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -55015,32 +55015,32 @@ module.exports = {
    "options": [
     {
      "en": "5 November",
-     "as": "৫ নৱেম্বৰ"
+     "as": "5 নৱেম্বৰ"
     },
     {
      "en": "7 April",
-     "as": "৭ এপ্ৰিল"
+     "as": "7 এপ্ৰিল"
     },
     {
      "en": "8 June",
-     "as": "৮ জুন"
+     "as": "8 জুন"
     },
     {
      "en": "21 May",
-     "as": "২১ মে"
+     "as": "21 মে"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Anti-Terrorism Day is celebrated on 21 May.",
-    "as": "আতংকবাদ বিৰোধী দিৱস ২১ মে তাৰিখে পালন কৰা হয়।"
+    "as": "আতংকবাদ বিৰোধী দিৱস 21 মে তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-117",
    "q": {
     "en": "Which important day is observed on 21 May?",
-    "as": "২১ মে তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "21 মে তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -55063,7 +55063,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Anti-Terrorism Day is observed on 21 May.",
-    "as": "আতংকবাদ বিৰোধী দিৱস ২১ মে তাৰিখে পালন কৰা হয়।"
+    "as": "আতংকবাদ বিৰোধী দিৱস 21 মে তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -55135,25 +55135,25 @@ module.exports = {
    "options": [
     {
      "en": "12 May",
-     "as": "১২ মে"
+     "as": "12 মে"
     },
     {
      "en": "23 December",
-     "as": "২৩ ডিচেম্বৰ"
+     "as": "23 ডিচেম্বৰ"
     },
     {
      "en": "8 May",
-     "as": "৮ মে"
+     "as": "8 মে"
     },
     {
      "en": "31 May",
-     "as": "৩১ মে"
+     "as": "31 মে"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "World No Tobacco Day is observed on 31 May.",
-    "as": "বিশ্ব তামাক বৰ্জন দিৱস ৩১ মে তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব তামাক বৰ্জন দিৱস 31 মে তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -55165,32 +55165,32 @@ module.exports = {
    "options": [
     {
      "en": "31 May",
-     "as": "৩১ মে"
+     "as": "31 মে"
     },
     {
      "en": "5 November",
-     "as": "৫ নৱেম্বৰ"
+     "as": "5 নৱেম্বৰ"
     },
     {
      "en": "7 April",
-     "as": "৭ এপ্ৰিল"
+     "as": "7 এপ্ৰিল"
     },
     {
      "en": "2 October",
-     "as": "২ অক্টোবৰ"
+     "as": "2 অক্টোবৰ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "World No Tobacco Day is celebrated on 31 May.",
-    "as": "বিশ্ব তামাক বৰ্জন দিৱস ৩১ মে তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব তামাক বৰ্জন দিৱস 31 মে তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-122",
    "q": {
     "en": "Which important day is observed on 31 May?",
-    "as": "৩১ মে তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "31 মে তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -55213,7 +55213,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "World No Tobacco Day is observed on 31 May.",
-    "as": "বিশ্ব তামাক বৰ্জন দিৱস ৩১ মে তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব তামাক বৰ্জন দিৱস 31 মে তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -55285,25 +55285,25 @@ module.exports = {
    "options": [
     {
      "en": "5 June",
-     "as": "৫ জুন"
+     "as": "5 জুন"
     },
     {
      "en": "26 July",
-     "as": "২৬ জুলাই"
+     "as": "26 জুলাই"
     },
     {
      "en": "13 February",
-     "as": "১৩ ফেব্ৰুৱাৰী"
+     "as": "13 ফেব্ৰুৱাৰী"
     },
     {
      "en": "1 May",
-     "as": "১ মে"
+     "as": "1 মে"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "World Environment Day is observed on 5 June.",
-    "as": "বিশ্ব পৰিৱেশ দিৱস ৫ জুন তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব পৰিৱেশ দিৱস 5 জুন তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -55315,32 +55315,32 @@ module.exports = {
    "options": [
     {
      "en": "21 May",
-     "as": "২১ মে"
+     "as": "21 মে"
     },
     {
      "en": "5 June",
-     "as": "৫ জুন"
+     "as": "5 জুন"
     },
     {
      "en": "15 September",
-     "as": "১৫ ছেপ্তেম্বৰ"
+     "as": "15 ছেপ্তেম্বৰ"
     },
     {
      "en": "15 August",
-     "as": "১৫ আগষ্ট"
+     "as": "15 আগষ্ট"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "World Environment Day is celebrated on 5 June.",
-    "as": "বিশ্ব পৰিৱেশ দিৱস ৫ জুন তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব পৰিৱেশ দিৱস 5 জুন তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-127",
    "q": {
     "en": "Which important day is observed on 5 June?",
-    "as": "৫ জুন তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "5 জুন তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -55363,7 +55363,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "World Environment Day is observed on 5 June.",
-    "as": "বিশ্ব পৰিৱেশ দিৱস ৫ জুন তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব পৰিৱেশ দিৱস 5 জুন তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -55435,25 +55435,25 @@ module.exports = {
    "options": [
     {
      "en": "11 July",
-     "as": "১১ জুলাই"
+     "as": "11 জুলাই"
     },
     {
      "en": "8 June",
-     "as": "৮ জুন"
+     "as": "8 জুন"
     },
     {
      "en": "4 December",
-     "as": "৪ ডিচেম্বৰ"
+     "as": "4 ডিচেম্বৰ"
     },
     {
      "en": "2 October",
-     "as": "২ অক্টোবৰ"
+     "as": "2 অক্টোবৰ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "World Oceans Day is observed on 8 June.",
-    "as": "বিশ্ব মহাসাগৰ দিৱস ৮ জুন তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব মহাসাগৰ দিৱস 8 জুন তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -55465,32 +55465,32 @@ module.exports = {
    "options": [
     {
      "en": "8 March",
-     "as": "৮ মাৰ্চ"
+     "as": "8 মাৰ্চ"
     },
     {
      "en": "28 February",
-     "as": "২৮ ফেব্ৰুৱাৰী"
+     "as": "28 ফেব্ৰুৱাৰী"
     },
     {
      "en": "8 June",
-     "as": "৮ জুন"
+     "as": "8 জুন"
     },
     {
      "en": "26 November",
-     "as": "২৬ নৱেম্বৰ"
+     "as": "26 নৱেম্বৰ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "World Oceans Day is celebrated on 8 June.",
-    "as": "বিশ্ব মহাসাগৰ দিৱস ৮ জুন তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব মহাসাগৰ দিৱস 8 জুন তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-132",
    "q": {
     "en": "Which important day is observed on 8 June?",
-    "as": "৮ জুন তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "8 জুন তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -55513,7 +55513,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "World Oceans Day is observed on 8 June.",
-    "as": "বিশ্ব মহাসাগৰ দিৱস ৮ জুন তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব মহাসাগৰ দিৱস 8 জুন তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -55585,25 +55585,25 @@ module.exports = {
    "options": [
     {
      "en": "20 March",
-     "as": "২০ মাৰ্চ"
+     "as": "20 মাৰ্চ"
     },
     {
      "en": "16 December",
-     "as": "১৬ ডিচেম্বৰ"
+     "as": "16 ডিচেম্বৰ"
     },
     {
      "en": "14 June",
-     "as": "১৪ জুন"
+     "as": "14 জুন"
     },
     {
      "en": "3 March",
-     "as": "৩ মাৰ্চ"
+     "as": "3 মাৰ্চ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "World Blood Donor Day is observed on 14 June.",
-    "as": "বিশ্ব ৰক্তদাতা দিৱস ১৪ জুন তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব ৰক্তদাতা দিৱস 14 জুন তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -55615,32 +55615,32 @@ module.exports = {
    "options": [
     {
      "en": "4 March",
-     "as": "৪ মাৰ্চ"
+     "as": "4 মাৰ্চ"
     },
     {
      "en": "4 December",
-     "as": "৪ ডিচেম্বৰ"
+     "as": "4 ডিচেম্বৰ"
     },
     {
      "en": "5 June",
-     "as": "৫ জুন"
+     "as": "5 জুন"
     },
     {
      "en": "14 June",
-     "as": "১৪ জুন"
+     "as": "14 জুন"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "World Blood Donor Day is celebrated on 14 June.",
-    "as": "বিশ্ব ৰক্তদাতা দিৱস ১৪ জুন তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব ৰক্তদাতা দিৱস 14 জুন তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-137",
    "q": {
     "en": "Which important day is observed on 14 June?",
-    "as": "১৪ জুন তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "14 জুন তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -55663,7 +55663,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "World Blood Donor Day is observed on 14 June.",
-    "as": "বিশ্ব ৰক্তদাতা দিৱস ১৪ জুন তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব ৰক্তদাতা দিৱস 14 জুন তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -55735,25 +55735,25 @@ module.exports = {
    "options": [
     {
      "en": "23 December",
-     "as": "২৩ ডিচেম্বৰ"
+     "as": "23 ডিচেম্বৰ"
     },
     {
      "en": "8 June",
-     "as": "৮ জুন"
+     "as": "8 জুন"
     },
     {
      "en": "5 September",
-     "as": "৫ ছেপ্তেম্বৰ"
+     "as": "5 ছেপ্তেম্বৰ"
     },
     {
      "en": "21 June",
-     "as": "২১ জুন"
+     "as": "21 জুন"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "International Yoga Day is observed on 21 June.",
-    "as": "আন্তৰ্জাতিক যোগ দিৱস ২১ জুন তাৰিখে পালন কৰা হয়।"
+    "as": "আন্তৰ্জাতিক যোগ দিৱস 21 জুন তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -55765,32 +55765,32 @@ module.exports = {
    "options": [
     {
      "en": "21 June",
-     "as": "২১ জুন"
+     "as": "21 জুন"
     },
     {
      "en": "21 February",
-     "as": "২১ ফেব্ৰুৱাৰী"
+     "as": "21 ফেব্ৰুৱাৰী"
     },
     {
      "en": "2 October",
-     "as": "২ অক্টোবৰ"
+     "as": "2 অক্টোবৰ"
     },
     {
      "en": "29 September",
-     "as": "২৯ ছেপ্তেম্বৰ"
+     "as": "29 ছেপ্তেম্বৰ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "International Yoga Day is celebrated on 21 June.",
-    "as": "আন্তৰ্জাতিক যোগ দিৱস ২১ জুন তাৰিখে পালন কৰা হয়।"
+    "as": "আন্তৰ্জাতিক যোগ দিৱস 21 জুন তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-142",
    "q": {
     "en": "Which important day is observed on 21 June?",
-    "as": "২১ জুন তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "21 জুন তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -55813,7 +55813,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "International Yoga Day is observed on 21 June.",
-    "as": "আন্তৰ্জাতিক যোগ দিৱস ২১ জুন তাৰিখে পালন কৰা হয়।"
+    "as": "আন্তৰ্জাতিক যোগ দিৱস 21 জুন তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -55885,25 +55885,25 @@ module.exports = {
    "options": [
     {
      "en": "29 June",
-     "as": "২৯ জুন"
+     "as": "29 জুন"
     },
     {
      "en": "4 December",
-     "as": "৪ ডিচেম্বৰ"
+     "as": "4 ডিচেম্বৰ"
     },
     {
      "en": "16 September",
-     "as": "১৬ ছেপ্তেম্বৰ"
+     "as": "16 ছেপ্তেম্বৰ"
     },
     {
      "en": "21 June",
-     "as": "২১ জুন"
+     "as": "21 জুন"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "National Statistics Day is observed on 29 June.",
-    "as": "ৰাষ্ট্ৰীয় পৰিসংখ্যা দিৱস ২৯ জুন তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় পৰিসংখ্যা দিৱস 29 জুন তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -55915,32 +55915,32 @@ module.exports = {
    "options": [
     {
      "en": "28 July",
-     "as": "২৮ জুলাই"
+     "as": "28 জুলাই"
     },
     {
      "en": "29 June",
-     "as": "২৯ জুন"
+     "as": "29 জুন"
     },
     {
      "en": "19 November",
-     "as": "১৯ নৱেম্বৰ"
+     "as": "19 নৱেম্বৰ"
     },
     {
      "en": "26 November",
-     "as": "২৬ নৱেম্বৰ"
+     "as": "26 নৱেম্বৰ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "National Statistics Day is celebrated on 29 June.",
-    "as": "ৰাষ্ট্ৰীয় পৰিসংখ্যা দিৱস ২৯ জুন তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় পৰিসংখ্যা দিৱস 29 জুন তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-147",
    "q": {
     "en": "Which important day is observed on 29 June?",
-    "as": "২৯ জুন তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "29 জুন তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -55963,7 +55963,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "National Statistics Day is observed on 29 June.",
-    "as": "ৰাষ্ট্ৰীয় পৰিসংখ্যা দিৱস ২৯ জুন তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় পৰিসংখ্যা দিৱস 29 জুন তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -56035,25 +56035,25 @@ module.exports = {
    "options": [
     {
      "en": "24 October",
-     "as": "২৪ অক্টোবৰ"
+     "as": "24 অক্টোবৰ"
     },
     {
      "en": "1 July",
-     "as": "১ জুলাই"
+     "as": "1 জুলাই"
     },
     {
      "en": "25 April",
-     "as": "২৫ এপ্ৰিল"
+     "as": "25 এপ্ৰিল"
     },
     {
      "en": "14 December",
-     "as": "১৪ ডিচেম্বৰ"
+     "as": "14 ডিচেম্বৰ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "National Doctors' Day is observed on 1 July.",
-    "as": "ৰাষ্ট্ৰীয় চিকিৎসক দিৱস ১ জুলাই তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় চিকিৎসক দিৱস 1 জুলাই তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -56065,32 +56065,32 @@ module.exports = {
    "options": [
     {
      "en": "1 May",
-     "as": "১ মে"
+     "as": "1 মে"
     },
     {
      "en": "3 March",
-     "as": "৩ মাৰ্চ"
+     "as": "3 মাৰ্চ"
     },
     {
      "en": "1 July",
-     "as": "১ জুলাই"
+     "as": "1 জুলাই"
     },
     {
      "en": "2 December",
-     "as": "২ ডিচেম্বৰ"
+     "as": "2 ডিচেম্বৰ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "National Doctors' Day is celebrated on 1 July.",
-    "as": "ৰাষ্ট্ৰীয় চিকিৎসক দিৱস ১ জুলাই তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় চিকিৎসক দিৱস 1 জুলাই তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-152",
    "q": {
     "en": "Which important day is observed on 1 July?",
-    "as": "১ জুলাই তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "1 জুলাই তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -56113,7 +56113,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "National Doctors' Day is observed on 1 July.",
-    "as": "ৰাষ্ট্ৰীয় চিকিৎসক দিৱস ১ জুলাই তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় চিকিৎসক দিৱস 1 জুলাই তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -56163,7 +56163,7 @@ module.exports = {
     },
     {
      "en": "India's independence in 1947",
-     "as": "১৯৪৭ চনত ভাৰতৰ স্বাধীনতা"
+     "as": "1947 চনত ভাৰতৰ স্বাধীনতা"
     },
     {
      "en": "the ozone layer",
@@ -56185,25 +56185,25 @@ module.exports = {
    "options": [
     {
      "en": "8 September",
-     "as": "৮ ছেপ্তেম্বৰ"
+     "as": "8 ছেপ্তেম্বৰ"
     },
     {
      "en": "28 February",
-     "as": "২৮ ফেব্ৰুৱাৰী"
+     "as": "28 ফেব্ৰুৱাৰী"
     },
     {
      "en": "11 July",
-     "as": "১১ জুলাই"
+     "as": "11 জুলাই"
     },
     {
      "en": "29 September",
-     "as": "২৯ ছেপ্তেম্বৰ"
+     "as": "29 ছেপ্তেম্বৰ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "World Population Day is observed on 11 July.",
-    "as": "বিশ্ব জনসংখ্যা দিৱস ১১ জুলাই তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব জনসংখ্যা দিৱস 11 জুলাই তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -56215,32 +56215,32 @@ module.exports = {
    "options": [
     {
      "en": "8 March",
-     "as": "৮ মাৰ্চ"
+     "as": "8 মাৰ্চ"
     },
     {
      "en": "15 September",
-     "as": "১৫ ছেপ্তেম্বৰ"
+     "as": "15 ছেপ্তেম্বৰ"
     },
     {
      "en": "16 September",
-     "as": "১৬ ছেপ্তেম্বৰ"
+     "as": "16 ছেপ্তেম্বৰ"
     },
     {
      "en": "11 July",
-     "as": "১১ জুলাই"
+     "as": "11 জুলাই"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "World Population Day is celebrated on 11 July.",
-    "as": "বিশ্ব জনসংখ্যা দিৱস ১১ জুলাই তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব জনসংখ্যা দিৱস 11 জুলাই তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-157",
    "q": {
     "en": "Which important day is observed on 11 July?",
-    "as": "১১ জুলাই তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "11 জুলাই তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -56263,7 +56263,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "World Population Day is observed on 11 July.",
-    "as": "বিশ্ব জনসংখ্যা দিৱস ১১ জুলাই তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব জনসংখ্যা দিৱস 11 জুলাই তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -56335,25 +56335,25 @@ module.exports = {
    "options": [
     {
      "en": "15 January",
-     "as": "১৫ জানুৱাৰী"
+     "as": "15 জানুৱাৰী"
     },
     {
      "en": "29 September",
-     "as": "২৯ ছেপ্তেম্বৰ"
+     "as": "29 ছেপ্তেম্বৰ"
     },
     {
      "en": "11 May",
-     "as": "১১ মে"
+     "as": "11 মে"
     },
     {
      "en": "26 July",
-     "as": "২৬ জুলাই"
+     "as": "26 জুলাই"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Kargil Vijay Diwas is observed on 26 July.",
-    "as": "কাৰ্গিল বিজয় দিৱস ২৬ জুলাই তাৰিখে পালন কৰা হয়।"
+    "as": "কাৰ্গিল বিজয় দিৱস 26 জুলাই তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -56365,32 +56365,32 @@ module.exports = {
    "options": [
     {
      "en": "26 July",
-     "as": "২৬ জুলাই"
+     "as": "26 জুলাই"
     },
     {
      "en": "2 October",
-     "as": "২ অক্টোবৰ"
+     "as": "2 অক্টোবৰ"
     },
     {
      "en": "8 September",
-     "as": "৮ ছেপ্তেম্বৰ"
+     "as": "8 ছেপ্তেম্বৰ"
     },
     {
      "en": "14 September",
-     "as": "১৪ ছেপ্তেম্বৰ"
+     "as": "14 ছেপ্তেম্বৰ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Kargil Vijay Diwas is celebrated on 26 July.",
-    "as": "কাৰ্গিল বিজয় দিৱস ২৬ জুলাই তাৰিখে পালন কৰা হয়।"
+    "as": "কাৰ্গিল বিজয় দিৱস 26 জুলাই তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-162",
    "q": {
     "en": "Which important day is observed on 26 July?",
-    "as": "২৬ জুলাই তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "26 জুলাই তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -56413,7 +56413,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Kargil Vijay Diwas is observed on 26 July.",
-    "as": "কাৰ্গিল বিজয় দিৱস ২৬ জুলাই তাৰিখে পালন কৰা হয়।"
+    "as": "কাৰ্গিল বিজয় দিৱস 26 জুলাই তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -56485,25 +56485,25 @@ module.exports = {
    "options": [
     {
      "en": "28 July",
-     "as": "২৮ জুলাই"
+     "as": "28 জুলাই"
     },
     {
      "en": "21 February",
-     "as": "২১ ফেব্ৰুৱাৰী"
+     "as": "21 ফেব্ৰুৱাৰী"
     },
     {
      "en": "20 March",
-     "as": "২০ মাৰ্চ"
+     "as": "20 মাৰ্চ"
     },
     {
      "en": "15 September",
-     "as": "১৫ ছেপ্তেম্বৰ"
+     "as": "15 ছেপ্তেম্বৰ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "World Nature Conservation Day is observed on 28 July.",
-    "as": "বিশ্ব প্ৰকৃতি সংৰক্ষণ দিৱস ২৮ জুলাই তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব প্ৰকৃতি সংৰক্ষণ দিৱস 28 জুলাই তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -56515,32 +56515,32 @@ module.exports = {
    "options": [
     {
      "en": "8 May",
-     "as": "৮ মে"
+     "as": "8 মে"
     },
     {
      "en": "28 July",
-     "as": "২৮ জুলাই"
+     "as": "28 জুলাই"
     },
     {
      "en": "7 April",
-     "as": "৭ এপ্ৰিল"
+     "as": "7 এপ্ৰিল"
     },
     {
      "en": "3 December",
-     "as": "৩ ডিচেম্বৰ"
+     "as": "3 ডিচেম্বৰ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "World Nature Conservation Day is celebrated on 28 July.",
-    "as": "বিশ্ব প্ৰকৃতি সংৰক্ষণ দিৱস ২৮ জুলাই তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব প্ৰকৃতি সংৰক্ষণ দিৱস 28 জুলাই তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-167",
    "q": {
     "en": "Which important day is observed on 28 July?",
-    "as": "২৮ জুলাই তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "28 জুলাই তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -56563,7 +56563,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "World Nature Conservation Day is observed on 28 July.",
-    "as": "বিশ্ব প্ৰকৃতি সংৰক্ষণ দিৱস ২৮ জুলাই তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব প্ৰকৃতি সংৰক্ষণ দিৱস 28 জুলাই তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -56635,25 +56635,25 @@ module.exports = {
    "options": [
     {
      "en": "5 June",
-     "as": "৫ জুন"
+     "as": "5 জুন"
     },
     {
      "en": "29 July",
-     "as": "২৯ জুলাই"
+     "as": "29 জুলাই"
     },
     {
      "en": "12 January",
-     "as": "১২ জানুৱাৰী"
+     "as": "12 জানুৱাৰী"
     },
     {
      "en": "8 June",
-     "as": "৮ জুন"
+     "as": "8 জুন"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "World Tiger Day is observed on 29 July.",
-    "as": "বিশ্ব বাঘ দিৱস ২৯ জুলাই তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব বাঘ দিৱস 29 জুলাই তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -56665,32 +56665,32 @@ module.exports = {
    "options": [
     {
      "en": "2 February",
-     "as": "২ ফেব্ৰুৱাৰী"
+     "as": "2 ফেব্ৰুৱাৰী"
     },
     {
      "en": "15 January",
-     "as": "১৫ জানুৱাৰী"
+     "as": "15 জানুৱাৰী"
     },
     {
      "en": "29 July",
-     "as": "২৯ জুলাই"
+     "as": "29 জুলাই"
     },
     {
      "en": "28 February",
-     "as": "২৮ ফেব্ৰুৱাৰী"
+     "as": "28 ফেব্ৰুৱাৰী"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "World Tiger Day is celebrated on 29 July.",
-    "as": "বিশ্ব বাঘ দিৱস ২৯ জুলাই তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব বাঘ দিৱস 29 জুলাই তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-172",
    "q": {
     "en": "Which important day is observed on 29 July?",
-    "as": "২৯ জুলাই তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "29 জুলাই তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -56713,7 +56713,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "World Tiger Day is observed on 29 July.",
-    "as": "বিশ্ব বাঘ দিৱস ২৯ জুলাই তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব বাঘ দিৱস 29 জুলাই তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -56785,32 +56785,32 @@ module.exports = {
    "options": [
     {
      "en": "21 February",
-     "as": "২১ ফেব্ৰুৱাৰী"
+     "as": "21 ফেব্ৰুৱাৰী"
     },
     {
      "en": "14 December",
-     "as": "১৪ ডিচেম্বৰ"
+     "as": "14 ডিচেম্বৰ"
     },
     {
      "en": "15 August",
-     "as": "১৫ আগষ্ট"
+     "as": "15 আগষ্ট"
     },
     {
      "en": "10 December",
-     "as": "১০ ডিচেম্বৰ"
+     "as": "10 ডিচেম্বৰ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Independence Day is observed on 15 August.",
-    "as": "স্বাধীনতা দিৱস ১৫ আগষ্ট তাৰিখে পালন কৰা হয়।"
+    "as": "স্বাধীনতা দিৱস 15 আগষ্ট তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-176",
    "q": {
     "en": "Which important day is observed on 15 August?",
-    "as": "১৫ আগষ্ট তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "15 আগষ্ট তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -56833,7 +56833,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Independence Day is observed on 15 August.",
-    "as": "স্বাধীনতা দিৱস ১৫ আগষ্ট তাৰিখে পালন কৰা হয়।"
+    "as": "স্বাধীনতা দিৱস 15 আগষ্ট তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -56879,7 +56879,7 @@ module.exports = {
     },
     {
      "en": "India's independence in 1947",
-     "as": "১৯৪৭ চনত ভাৰতৰ স্বাধীনতা"
+     "as": "1947 চনত ভাৰতৰ স্বাধীনতা"
     },
     {
      "en": "the Ramsar Convention",
@@ -56893,7 +56893,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Independence Day marks India's independence in 1947.",
-    "as": "স্বাধীনতা দিৱস ১৯৪৭ চনত ভাৰতৰ স্বাধীনতাৰ স্মৃতিত পালন কৰা হয়।"
+    "as": "স্বাধীনতা দিৱস 1947 চনত ভাৰতৰ স্বাধীনতাৰ স্মৃতিত পালন কৰা হয়।"
    }
   },
   {
@@ -56905,25 +56905,25 @@ module.exports = {
    "options": [
     {
      "en": "25 January",
-     "as": "২৫ জানুৱাৰী"
+     "as": "25 জানুৱাৰী"
     },
     {
      "en": "14 November",
-     "as": "১৪ নৱেম্বৰ"
+     "as": "14 নৱেম্বৰ"
     },
     {
      "en": "19 August",
-     "as": "১৯ আগষ্ট"
+     "as": "19 আগষ্ট"
     },
     {
      "en": "9 October",
-     "as": "৯ অক্টোবৰ"
+     "as": "9 অক্টোবৰ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "World Photography Day is observed on 19 August.",
-    "as": "বিশ্ব ফটোগ্ৰাফী দিৱস ১৯ আগষ্ট তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব ফটোগ্ৰাফী দিৱস 19 আগষ্ট তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -56935,32 +56935,32 @@ module.exports = {
    "options": [
     {
      "en": "25 December",
-     "as": "২৫ ডিচেম্বৰ"
+     "as": "25 ডিচেম্বৰ"
     },
     {
      "en": "26 November",
-     "as": "২৬ নৱেম্বৰ"
+     "as": "26 নৱেম্বৰ"
     },
     {
      "en": "8 March",
-     "as": "৮ মাৰ্চ"
+     "as": "8 মাৰ্চ"
     },
     {
      "en": "19 August",
-     "as": "১৯ আগষ্ট"
+     "as": "19 আগষ্ট"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "World Photography Day is celebrated on 19 August.",
-    "as": "বিশ্ব ফটোগ্ৰাফী দিৱস ১৯ আগষ্ট তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব ফটোগ্ৰাফী দিৱস 19 আগষ্ট তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-181",
    "q": {
     "en": "Which important day is observed on 19 August?",
-    "as": "১৯ আগষ্ট তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "19 আগষ্ট তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -56983,7 +56983,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "World Photography Day is observed on 19 August.",
-    "as": "বিশ্ব ফটোগ্ৰাফী দিৱস ১৯ আগষ্ট তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব ফটোগ্ৰাফী দিৱস 19 আগষ্ট তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -57055,32 +57055,32 @@ module.exports = {
    "options": [
     {
      "en": "16 October",
-     "as": "১৬ অক্টোবৰ"
+     "as": "16 অক্টোবৰ"
     },
     {
      "en": "24 January",
-     "as": "২৪ জানুৱাৰী"
+     "as": "24 জানুৱাৰী"
     },
     {
      "en": "11 May",
-     "as": "১১ মে"
+     "as": "11 মে"
     },
     {
      "en": "29 August",
-     "as": "২৯ আগষ্ট"
+     "as": "29 আগষ্ট"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "National Sports Day is observed on 29 August.",
-    "as": "ৰাষ্ট্ৰীয় ক্ৰীড়া দিৱস ২৯ আগষ্ট তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় ক্ৰীড়া দিৱস 29 আগষ্ট তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-185",
    "q": {
     "en": "Which important day is observed on 29 August?",
-    "as": "২৯ আগষ্ট তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "29 আগষ্ট তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -57103,7 +57103,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "National Sports Day is observed on 29 August.",
-    "as": "ৰাষ্ট্ৰীয় ক্ৰীড়া দিৱস ২৯ আগষ্ট তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় ক্ৰীড়া দিৱস 29 আগষ্ট তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -57175,25 +57175,25 @@ module.exports = {
    "options": [
     {
      "en": "1 May",
-     "as": "১ মে"
+     "as": "1 মে"
     },
     {
      "en": "31 May",
-     "as": "৩১ মে"
+     "as": "31 মে"
     },
     {
      "en": "22 March",
-     "as": "২২ মাৰ্চ"
+     "as": "22 মাৰ্চ"
     },
     {
      "en": "5 September",
-     "as": "৫ ছেপ্তেম্বৰ"
+     "as": "5 ছেপ্তেম্বৰ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Teachers' Day is observed on 5 September.",
-    "as": "শিক্ষক দিৱস ৫ ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "শিক্ষক দিৱস 5 ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -57205,32 +57205,32 @@ module.exports = {
    "options": [
     {
      "en": "5 September",
-     "as": "৫ ছেপ্তেম্বৰ"
+     "as": "5 ছেপ্তেম্বৰ"
     },
     {
      "en": "1 December",
-     "as": "১ ডিচেম্বৰ"
+     "as": "1 ডিচেম্বৰ"
     },
     {
      "en": "14 November",
-     "as": "১৪ নৱেম্বৰ"
+     "as": "14 নৱেম্বৰ"
     },
     {
      "en": "2 October",
-     "as": "২ অক্টোবৰ"
+     "as": "2 অক্টোবৰ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Teachers' Day is celebrated on 5 September.",
-    "as": "শিক্ষক দিৱস ৫ ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "শিক্ষক দিৱস 5 ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-190",
    "q": {
     "en": "Which important day is observed on 5 September?",
-    "as": "৫ ছেপ্তেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "5 ছেপ্তেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -57253,7 +57253,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Teachers' Day is observed on 5 September.",
-    "as": "শিক্ষক দিৱস ৫ ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "শিক্ষক দিৱস 5 ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -57325,25 +57325,25 @@ module.exports = {
    "options": [
     {
      "en": "8 September",
-     "as": "৮ ছেপ্তেম্বৰ"
+     "as": "8 ছেপ্তেম্বৰ"
     },
     {
      "en": "4 December",
-     "as": "৪ ডিচেম্বৰ"
+     "as": "4 ডিচেম্বৰ"
     },
     {
      "en": "23 December",
-     "as": "২৩ ডিচেম্বৰ"
+     "as": "23 ডিচেম্বৰ"
     },
     {
      "en": "10 December",
-     "as": "১০ ডিচেম্বৰ"
+     "as": "10 ডিচেম্বৰ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "International Literacy Day is observed on 8 September.",
-    "as": "আন্তৰ্জাতিক সাক্ষৰতা দিৱস ৮ ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "আন্তৰ্জাতিক সাক্ষৰতা দিৱস 8 ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -57355,32 +57355,32 @@ module.exports = {
    "options": [
     {
      "en": "25 January",
-     "as": "২৫ জানুৱাৰী"
+     "as": "25 জানুৱাৰী"
     },
     {
      "en": "8 September",
-     "as": "৮ ছেপ্তেম্বৰ"
+     "as": "8 ছেপ্তেম্বৰ"
     },
     {
      "en": "14 December",
-     "as": "১৪ ডিচেম্বৰ"
+     "as": "14 ডিচেম্বৰ"
     },
     {
      "en": "24 April",
-     "as": "২৪ এপ্ৰিল"
+     "as": "24 এপ্ৰিল"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "International Literacy Day is celebrated on 8 September.",
-    "as": "আন্তৰ্জাতিক সাক্ষৰতা দিৱস ৮ ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "আন্তৰ্জাতিক সাক্ষৰতা দিৱস 8 ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-195",
    "q": {
     "en": "Which important day is observed on 8 September?",
-    "as": "৮ ছেপ্তেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "8 ছেপ্তেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -57403,7 +57403,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "International Literacy Day is observed on 8 September.",
-    "as": "আন্তৰ্জাতিক সাক্ষৰতা দিৱস ৮ ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "আন্তৰ্জাতিক সাক্ষৰতা দিৱস 8 ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -57475,25 +57475,25 @@ module.exports = {
    "options": [
     {
      "en": "2 December",
-     "as": "২ ডিচেম্বৰ"
+     "as": "2 ডিচেম্বৰ"
     },
     {
      "en": "14 September",
-     "as": "১৪ ছেপ্তেম্বৰ"
+     "as": "14 ছেপ্তেম্বৰ"
     },
     {
      "en": "5 June",
-     "as": "৫ জুন"
+     "as": "5 জুন"
     },
     {
      "en": "22 December",
-     "as": "২২ ডিচেম্বৰ"
+     "as": "22 ডিচেম্বৰ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Hindi Diwas is observed on 14 September.",
-    "as": "হিন্দী দিৱস ১৪ ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "হিন্দী দিৱস 14 ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -57505,32 +57505,32 @@ module.exports = {
    "options": [
     {
      "en": "15 January",
-     "as": "১৫ জানুৱাৰী"
+     "as": "15 জানুৱাৰী"
     },
     {
      "en": "11 November",
-     "as": "১১ নৱেম্বৰ"
+     "as": "11 নৱেম্বৰ"
     },
     {
      "en": "14 September",
-     "as": "১৪ ছেপ্তেম্বৰ"
+     "as": "14 ছেপ্তেম্বৰ"
     },
     {
      "en": "26 July",
-     "as": "২৬ জুলাই"
+     "as": "26 জুলাই"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Hindi Diwas is celebrated on 14 September.",
-    "as": "হিন্দী দিৱস ১৪ ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "হিন্দী দিৱস 14 ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-200",
    "q": {
     "en": "Which important day is observed on 14 September?",
-    "as": "১৪ ছেপ্তেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "14 ছেপ্তেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -57553,7 +57553,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Hindi Diwas is observed on 14 September.",
-    "as": "হিন্দী দিৱস ১৪ ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "হিন্দী দিৱস 14 ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -57625,25 +57625,25 @@ module.exports = {
    "options": [
     {
      "en": "8 June",
-     "as": "৮ জুন"
+     "as": "8 জুন"
     },
     {
      "en": "23 December",
-     "as": "২৩ ডিচেম্বৰ"
+     "as": "23 ডিচেম্বৰ"
     },
     {
      "en": "15 September",
-     "as": "১৫ ছেপ্তেম্বৰ"
+     "as": "15 ছেপ্তেম্বৰ"
     },
     {
      "en": "8 May",
-     "as": "৮ মে"
+     "as": "8 মে"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Engineers' Day is observed on 15 September.",
-    "as": "অভিযন্তা দিৱস ১৫ ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "অভিযন্তা দিৱস 15 ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -57655,32 +57655,32 @@ module.exports = {
    "options": [
     {
      "en": "13 February",
-     "as": "১৩ ফেব্ৰুৱাৰী"
+     "as": "13 ফেব্ৰুৱাৰী"
     },
     {
      "en": "21 May",
-     "as": "২১ মে"
+     "as": "21 মে"
     },
     {
      "en": "2 October",
-     "as": "২ অক্টোবৰ"
+     "as": "2 অক্টোবৰ"
     },
     {
      "en": "15 September",
-     "as": "১৫ ছেপ্তেম্বৰ"
+     "as": "15 ছেপ্তেম্বৰ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Engineers' Day is celebrated on 15 September.",
-    "as": "অভিযন্তা দিৱস ১৫ ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "অভিযন্তা দিৱস 15 ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-205",
    "q": {
     "en": "Which important day is observed on 15 September?",
-    "as": "১৫ ছেপ্তেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "15 ছেপ্তেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -57703,7 +57703,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Engineers' Day is observed on 15 September.",
-    "as": "অভিযন্তা দিৱস ১৫ ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "অভিযন্তা দিৱস 15 ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -57775,25 +57775,25 @@ module.exports = {
    "options": [
     {
      "en": "8 May",
-     "as": "৮ মে"
+     "as": "8 মে"
     },
     {
      "en": "21 June",
-     "as": "২১ জুন"
+     "as": "21 জুন"
     },
     {
      "en": "31 May",
-     "as": "৩১ মে"
+     "as": "31 মে"
     },
     {
      "en": "16 September",
-     "as": "১৬ ছেপ্তেম্বৰ"
+     "as": "16 ছেপ্তেম্বৰ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "World Ozone Day is observed on 16 September.",
-    "as": "বিশ্ব অ'জন দিৱস ১৬ ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব অ'জন দিৱস 16 ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -57805,32 +57805,32 @@ module.exports = {
    "options": [
     {
      "en": "16 September",
-     "as": "১৬ ছেপ্তেম্বৰ"
+     "as": "16 ছেপ্তেম্বৰ"
     },
     {
      "en": "7 April",
-     "as": "৭ এপ্ৰিল"
+     "as": "7 এপ্ৰিল"
     },
     {
      "en": "5 November",
-     "as": "৫ নৱেম্বৰ"
+     "as": "5 নৱেম্বৰ"
     },
     {
      "en": "16 November",
-     "as": "১৬ নৱেম্বৰ"
+     "as": "16 নৱেম্বৰ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "World Ozone Day is celebrated on 16 September.",
-    "as": "বিশ্ব অ'জন দিৱস ১৬ ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব অ'জন দিৱস 16 ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-210",
    "q": {
     "en": "Which important day is observed on 16 September?",
-    "as": "১৬ ছেপ্তেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "16 ছেপ্তেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -57853,7 +57853,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "World Ozone Day is observed on 16 September.",
-    "as": "বিশ্ব অ'জন দিৱস ১৬ ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব অ'জন দিৱস 16 ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -57925,25 +57925,25 @@ module.exports = {
    "options": [
     {
      "en": "27 September",
-     "as": "২৭ ছেপ্তেম্বৰ"
+     "as": "27 ছেপ্তেম্বৰ"
     },
     {
      "en": "8 September",
-     "as": "৮ ছেপ্তেম্বৰ"
+     "as": "8 ছেপ্তেম্বৰ"
     },
     {
      "en": "8 October",
-     "as": "৮ অক্টোবৰ"
+     "as": "8 অক্টোবৰ"
     },
     {
      "en": "22 December",
-     "as": "২২ ডিচেম্বৰ"
+     "as": "22 ডিচেম্বৰ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "World Tourism Day is observed on 27 September.",
-    "as": "বিশ্ব পৰ্যটন দিৱস ২৭ ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব পৰ্যটন দিৱস 27 ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -57955,32 +57955,32 @@ module.exports = {
    "options": [
     {
      "en": "26 November",
-     "as": "২৬ নৱেম্বৰ"
+     "as": "26 নৱেম্বৰ"
     },
     {
      "en": "27 September",
-     "as": "২৭ ছেপ্তেম্বৰ"
+     "as": "27 ছেপ্তেম্বৰ"
     },
     {
      "en": "16 December",
-     "as": "১৬ ডিচেম্বৰ"
+     "as": "16 ডিচেম্বৰ"
     },
     {
      "en": "24 January",
-     "as": "২৪ জানুৱাৰী"
+     "as": "24 জানুৱাৰী"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "World Tourism Day is celebrated on 27 September.",
-    "as": "বিশ্ব পৰ্যটন দিৱস ২৭ ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব পৰ্যটন দিৱস 27 ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-215",
    "q": {
     "en": "Which important day is observed on 27 September?",
-    "as": "২৭ ছেপ্তেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "27 ছেপ্তেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -58003,7 +58003,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "World Tourism Day is observed on 27 September.",
-    "as": "বিশ্ব পৰ্যটন দিৱস ২৭ ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব পৰ্যটন দিৱস 27 ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -58075,25 +58075,25 @@ module.exports = {
    "options": [
     {
      "en": "24 October",
-     "as": "২৪ অক্টোবৰ"
+     "as": "24 অক্টোবৰ"
     },
     {
      "en": "29 September",
-     "as": "২৯ ছেপ্তেম্বৰ"
+     "as": "29 ছেপ্তেম্বৰ"
     },
     {
      "en": "9 November",
-     "as": "৯ নৱেম্বৰ"
+     "as": "9 নৱেম্বৰ"
     },
     {
      "en": "1 December",
-     "as": "১ ডিচেম্বৰ"
+     "as": "1 ডিচেম্বৰ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "World Heart Day is observed on 29 September.",
-    "as": "বিশ্ব হৃদয় দিৱস ২৯ ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব হৃদয় দিৱস 29 ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -58105,32 +58105,32 @@ module.exports = {
    "options": [
     {
      "en": "3 December",
-     "as": "৩ ডিচেম্বৰ"
+     "as": "3 ডিচেম্বৰ"
     },
     {
      "en": "5 November",
-     "as": "৫ নৱেম্বৰ"
+     "as": "5 নৱেম্বৰ"
     },
     {
      "en": "29 September",
-     "as": "২৯ ছেপ্তেম্বৰ"
+     "as": "29 ছেপ্তেম্বৰ"
     },
     {
      "en": "1 May",
-     "as": "১ মে"
+     "as": "1 মে"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "World Heart Day is celebrated on 29 September.",
-    "as": "বিশ্ব হৃদয় দিৱস ২৯ ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব হৃদয় দিৱস 29 ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-220",
    "q": {
     "en": "Which important day is observed on 29 September?",
-    "as": "২৯ ছেপ্তেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "29 ছেপ্তেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -58153,7 +58153,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "World Heart Day is observed on 29 September.",
-    "as": "বিশ্ব হৃদয় দিৱস ২৯ ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব হৃদয় দিৱস 29 ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -58225,25 +58225,25 @@ module.exports = {
    "options": [
     {
      "en": "24 October",
-     "as": "২৪ অক্টোবৰ"
+     "as": "24 অক্টোবৰ"
     },
     {
      "en": "8 June",
-     "as": "৮ জুন"
+     "as": "8 জুন"
     },
     {
      "en": "2 October",
-     "as": "২ অক্টোবৰ"
+     "as": "2 অক্টোবৰ"
     },
     {
      "en": "28 July",
-     "as": "২৮ জুলাই"
+     "as": "28 জুলাই"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "International Day of Non-Violence is observed on 2 October.",
-    "as": "আন্তৰ্জাতিক অহিংসা দিৱস ২ অক্টোবৰ তাৰিখে পালন কৰা হয়।"
+    "as": "আন্তৰ্জাতিক অহিংসা দিৱস 2 অক্টোবৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -58255,32 +58255,32 @@ module.exports = {
    "options": [
     {
      "en": "24 April",
-     "as": "২৪ এপ্ৰিল"
+     "as": "24 এপ্ৰিল"
     },
     {
      "en": "21 May",
-     "as": "২১ মে"
+     "as": "21 মে"
     },
     {
      "en": "8 September",
-     "as": "৮ ছেপ্তেম্বৰ"
+     "as": "8 ছেপ্তেম্বৰ"
     },
     {
      "en": "2 October",
-     "as": "২ অক্টোবৰ"
+     "as": "2 অক্টোবৰ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "International Day of Non-Violence is celebrated on 2 October.",
-    "as": "আন্তৰ্জাতিক অহিংসা দিৱস ২ অক্টোবৰ তাৰিখে পালন কৰা হয়।"
+    "as": "আন্তৰ্জাতিক অহিংসা দিৱস 2 অক্টোবৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-225",
    "q": {
     "en": "Which important day is observed on 2 October?",
-    "as": "২ অক্টোবৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "2 অক্টোবৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -58303,7 +58303,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "International Day of Non-Violence is observed on 2 October.",
-    "as": "আন্তৰ্জাতিক অহিংসা দিৱস ২ অক্টোবৰ তাৰিখে পালন কৰা হয়।"
+    "as": "আন্তৰ্জাতিক অহিংসা দিৱস 2 অক্টোবৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -58375,25 +58375,25 @@ module.exports = {
    "options": [
     {
      "en": "11 July",
-     "as": "১১ জুলাই"
+     "as": "11 জুলাই"
     },
     {
      "en": "19 November",
-     "as": "১৯ নৱেম্বৰ"
+     "as": "19 নৱেম্বৰ"
     },
     {
      "en": "2 February",
-     "as": "২ ফেব্ৰুৱাৰী"
+     "as": "2 ফেব্ৰুৱাৰী"
     },
     {
      "en": "2 October",
-     "as": "২ অক্টোবৰ"
+     "as": "2 অক্টোবৰ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Gandhi Jayanti is observed on 2 October.",
-    "as": "গান্ধী জয়ন্তী ২ অক্টোবৰ তাৰিখে পালন কৰা হয়।"
+    "as": "গান্ধী জয়ন্তী 2 অক্টোবৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -58405,25 +58405,25 @@ module.exports = {
    "options": [
     {
      "en": "2 October",
-     "as": "২ অক্টোবৰ"
+     "as": "2 অক্টোবৰ"
     },
     {
      "en": "13 February",
-     "as": "১৩ ফেব্ৰুৱাৰী"
+     "as": "13 ফেব্ৰুৱাৰী"
     },
     {
      "en": "4 December",
-     "as": "৪ ডিচেম্বৰ"
+     "as": "4 ডিচেম্বৰ"
     },
     {
      "en": "8 May",
-     "as": "৮ মে"
+     "as": "8 মে"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Gandhi Jayanti is celebrated on 2 October.",
-    "as": "গান্ধী জয়ন্তী ২ অক্টোবৰ তাৰিখে পালন কৰা হয়।"
+    "as": "গান্ধী জয়ন্তী 2 অক্টোবৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -58495,25 +58495,25 @@ module.exports = {
    "options": [
     {
      "en": "2 October",
-     "as": "২ অক্টোবৰ"
+     "as": "2 অক্টোবৰ"
     },
     {
      "en": "14 September",
-     "as": "১৪ ছেপ্তেম্বৰ"
+     "as": "14 ছেপ্তেম্বৰ"
     },
     {
      "en": "15 September",
-     "as": "১৫ ছেপ্তেম্বৰ"
+     "as": "15 ছেপ্তেম্বৰ"
     },
     {
      "en": "5 October",
-     "as": "৫ অক্টোবৰ"
+     "as": "5 অক্টোবৰ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "World Teachers' Day is observed on 5 October.",
-    "as": "বিশ্ব শিক্ষক দিৱস ৫ অক্টোবৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব শিক্ষক দিৱস 5 অক্টোবৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -58525,32 +58525,32 @@ module.exports = {
    "options": [
     {
      "en": "5 October",
-     "as": "৫ অক্টোবৰ"
+     "as": "5 অক্টোবৰ"
     },
     {
      "en": "4 February",
-     "as": "৪ ফেব্ৰুৱাৰী"
+     "as": "4 ফেব্ৰুৱাৰী"
     },
     {
      "en": "22 April",
-     "as": "২২ এপ্ৰিল"
+     "as": "22 এপ্ৰিল"
     },
     {
      "en": "19 August",
-     "as": "১৯ আগষ্ট"
+     "as": "19 আগষ্ট"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "World Teachers' Day is celebrated on 5 October.",
-    "as": "বিশ্ব শিক্ষক দিৱস ৫ অক্টোবৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব শিক্ষক দিৱস 5 অক্টোবৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-234",
    "q": {
     "en": "Which important day is observed on 5 October?",
-    "as": "৫ অক্টোবৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "5 অক্টোবৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -58573,7 +58573,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "World Teachers' Day is observed on 5 October.",
-    "as": "বিশ্ব শিক্ষক দিৱস ৫ অক্টোবৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব শিক্ষক দিৱস 5 অক্টোবৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -58645,25 +58645,25 @@ module.exports = {
    "options": [
     {
      "en": "8 October",
-     "as": "৮ অক্টোবৰ"
+     "as": "8 অক্টোবৰ"
     },
     {
      "en": "4 February",
-     "as": "৪ ফেব্ৰুৱাৰী"
+     "as": "4 ফেব্ৰুৱাৰী"
     },
     {
      "en": "21 February",
-     "as": "২১ ফেব্ৰুৱাৰী"
+     "as": "21 ফেব্ৰুৱাৰী"
     },
     {
      "en": "9 November",
-     "as": "৯ নৱেম্বৰ"
+     "as": "9 নৱেম্বৰ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Indian Air Force Day is observed on 8 October.",
-    "as": "ভাৰতীয় বায়ুসেনা দিৱস ৮ অক্টোবৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ভাৰতীয় বায়ুসেনা দিৱস 8 অক্টোবৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -58675,32 +58675,32 @@ module.exports = {
    "options": [
     {
      "en": "25 December",
-     "as": "২৫ ডিচেম্বৰ"
+     "as": "25 ডিচেম্বৰ"
     },
     {
      "en": "8 October",
-     "as": "৮ অক্টোবৰ"
+     "as": "8 অক্টোবৰ"
     },
     {
      "en": "4 March",
-     "as": "৪ মাৰ্চ"
+     "as": "4 মাৰ্চ"
     },
     {
      "en": "19 August",
-     "as": "১৯ আগষ্ট"
+     "as": "19 আগষ্ট"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Indian Air Force Day is celebrated on 8 October.",
-    "as": "ভাৰতীয় বায়ুসেনা দিৱস ৮ অক্টোবৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ভাৰতীয় বায়ুসেনা দিৱস 8 অক্টোবৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-239",
    "q": {
     "en": "Which important day is observed on 8 October?",
-    "as": "৮ অক্টোবৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "8 অক্টোবৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -58723,7 +58723,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Indian Air Force Day is observed on 8 October.",
-    "as": "ভাৰতীয় বায়ুসেনা দিৱস ৮ অক্টোবৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ভাৰতীয় বায়ুসেনা দিৱস 8 অক্টোবৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -58795,25 +58795,25 @@ module.exports = {
    "options": [
     {
      "en": "24 October",
-     "as": "২৪ অক্টোবৰ"
+     "as": "24 অক্টোবৰ"
     },
     {
      "en": "9 October",
-     "as": "৯ অক্টোবৰ"
+     "as": "9 অক্টোবৰ"
     },
     {
      "en": "29 September",
-     "as": "২৯ ছেপ্তেম্বৰ"
+     "as": "29 ছেপ্তেম্বৰ"
     },
     {
      "en": "29 July",
-     "as": "২৯ জুলাই"
+     "as": "29 জুলাই"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "World Post Day is observed on 9 October.",
-    "as": "বিশ্ব ডাক দিৱস ৯ অক্টোবৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব ডাক দিৱস 9 অক্টোবৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -58825,32 +58825,32 @@ module.exports = {
    "options": [
     {
      "en": "10 December",
-     "as": "১০ ডিচেম্বৰ"
+     "as": "10 ডিচেম্বৰ"
     },
     {
      "en": "25 April",
-     "as": "২৫ এপ্ৰিল"
+     "as": "25 এপ্ৰিল"
     },
     {
      "en": "9 October",
-     "as": "৯ অক্টোবৰ"
+     "as": "9 অক্টোবৰ"
     },
     {
      "en": "29 September",
-     "as": "২৯ ছেপ্তেম্বৰ"
+     "as": "29 ছেপ্তেম্বৰ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "World Post Day is celebrated on 9 October.",
-    "as": "বিশ্ব ডাক দিৱস ৯ অক্টোবৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব ডাক দিৱস 9 অক্টোবৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-244",
    "q": {
     "en": "Which important day is observed on 9 October?",
-    "as": "৯ অক্টোবৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "9 অক্টোবৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -58873,7 +58873,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "World Post Day is observed on 9 October.",
-    "as": "বিশ্ব ডাক দিৱস ৯ অক্টোবৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব ডাক দিৱস 9 অক্টোবৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -58945,25 +58945,25 @@ module.exports = {
    "options": [
     {
      "en": "15 September",
-     "as": "১৫ ছেপ্তেম্বৰ"
+     "as": "15 ছেপ্তেম্বৰ"
     },
     {
      "en": "4 December",
-     "as": "৪ ডিচেম্বৰ"
+     "as": "4 ডিচেম্বৰ"
     },
     {
      "en": "10 October",
-     "as": "১০ অক্টোবৰ"
+     "as": "10 অক্টোবৰ"
     },
     {
      "en": "11 May",
-     "as": "১১ মে"
+     "as": "11 মে"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "World Mental Health Day is observed on 10 October.",
-    "as": "বিশ্ব মানসিক স্বাস্থ্য দিৱস ১০ অক্টোবৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব মানসিক স্বাস্থ্য দিৱস 10 অক্টোবৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -58975,32 +58975,32 @@ module.exports = {
    "options": [
     {
      "en": "2 December",
-     "as": "২ ডিচেম্বৰ"
+     "as": "2 ডিচেম্বৰ"
     },
     {
      "en": "14 November",
-     "as": "১৪ নৱেম্বৰ"
+     "as": "14 নৱেম্বৰ"
     },
     {
      "en": "3 March",
-     "as": "৩ মাৰ্চ"
+     "as": "3 মাৰ্চ"
     },
     {
      "en": "10 October",
-     "as": "১০ অক্টোবৰ"
+     "as": "10 অক্টোবৰ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "World Mental Health Day is celebrated on 10 October.",
-    "as": "বিশ্ব মানসিক স্বাস্থ্য দিৱস ১০ অক্টোবৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব মানসিক স্বাস্থ্য দিৱস 10 অক্টোবৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-249",
    "q": {
     "en": "Which important day is observed on 10 October?",
-    "as": "১০ অক্টোবৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "10 অক্টোবৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -59023,7 +59023,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "World Mental Health Day is observed on 10 October.",
-    "as": "বিশ্ব মানসিক স্বাস্থ্য দিৱস ১০ অক্টোবৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব মানসিক স্বাস্থ্য দিৱস 10 অক্টোবৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -59095,25 +59095,25 @@ module.exports = {
    "options": [
     {
      "en": "26 November",
-     "as": "২৬ নৱেম্বৰ"
+     "as": "26 নৱেম্বৰ"
     },
     {
      "en": "14 June",
-     "as": "১৪ জুন"
+     "as": "14 জুন"
     },
     {
      "en": "25 January",
-     "as": "২৫ জানুৱাৰী"
+     "as": "25 জানুৱাৰী"
     },
     {
      "en": "15 October",
-     "as": "১৫ অক্টোবৰ"
+     "as": "15 অক্টোবৰ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "World Students' Day is observed on 15 October.",
-    "as": "বিশ্ব ছাত্ৰ দিৱস ১৫ অক্টোবৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব ছাত্ৰ দিৱস 15 অক্টোবৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -59125,32 +59125,32 @@ module.exports = {
    "options": [
     {
      "en": "15 October",
-     "as": "১৫ অক্টোবৰ"
+     "as": "15 অক্টোবৰ"
     },
     {
      "en": "24 January",
-     "as": "২৪ জানুৱাৰী"
+     "as": "24 জানুৱাৰী"
     },
     {
      "en": "12 May",
-     "as": "১২ মে"
+     "as": "12 মে"
     },
     {
      "en": "21 May",
-     "as": "২১ মে"
+     "as": "21 মে"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "World Students' Day is celebrated on 15 October.",
-    "as": "বিশ্ব ছাত্ৰ দিৱস ১৫ অক্টোবৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব ছাত্ৰ দিৱস 15 অক্টোবৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-254",
    "q": {
     "en": "Which important day is observed on 15 October?",
-    "as": "১৫ অক্টোবৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "15 অক্টোবৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -59173,7 +59173,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "World Students' Day is observed on 15 October.",
-    "as": "বিশ্ব ছাত্ৰ দিৱস ১৫ অক্টোবৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব ছাত্ৰ দিৱস 15 অক্টোবৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -59245,25 +59245,25 @@ module.exports = {
    "options": [
     {
      "en": "16 October",
-     "as": "১৬ অক্টোবৰ"
+     "as": "16 অক্টোবৰ"
     },
     {
      "en": "5 October",
-     "as": "৫ অক্টোবৰ"
+     "as": "5 অক্টোবৰ"
     },
     {
      "en": "15 August",
-     "as": "১৫ আগষ্ট"
+     "as": "15 আগষ্ট"
     },
     {
      "en": "28 July",
-     "as": "২৮ জুলাই"
+     "as": "28 জুলাই"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "World Food Day is observed on 16 October.",
-    "as": "বিশ্ব খাদ্য দিৱস ১৬ অক্টোবৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব খাদ্য দিৱস 16 অক্টোবৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -59275,32 +59275,32 @@ module.exports = {
    "options": [
     {
      "en": "2 October",
-     "as": "২ অক্টোবৰ"
+     "as": "2 অক্টোবৰ"
     },
     {
      "en": "16 October",
-     "as": "১৬ অক্টোবৰ"
+     "as": "16 অক্টোবৰ"
     },
     {
      "en": "12 May",
-     "as": "১২ মে"
+     "as": "12 মে"
     },
     {
      "en": "4 February",
-     "as": "৪ ফেব্ৰুৱাৰী"
+     "as": "4 ফেব্ৰুৱাৰী"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "World Food Day is celebrated on 16 October.",
-    "as": "বিশ্ব খাদ্য দিৱস ১৬ অক্টোবৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব খাদ্য দিৱস 16 অক্টোবৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-259",
    "q": {
     "en": "Which important day is observed on 16 October?",
-    "as": "১৬ অক্টোবৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "16 অক্টোবৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -59323,7 +59323,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "World Food Day is observed on 16 October.",
-    "as": "বিশ্ব খাদ্য দিৱস ১৬ অক্টোবৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব খাদ্য দিৱস 16 অক্টোবৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -59395,25 +59395,25 @@ module.exports = {
    "options": [
     {
      "en": "29 June",
-     "as": "২৯ জুন"
+     "as": "29 জুন"
     },
     {
      "en": "24 October",
-     "as": "২৪ অক্টোবৰ"
+     "as": "24 অক্টোবৰ"
     },
     {
      "en": "2 October",
-     "as": "২ অক্টোবৰ"
+     "as": "2 অক্টোবৰ"
     },
     {
      "en": "8 May",
-     "as": "৮ মে"
+     "as": "8 মে"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "United Nations Day is observed on 24 October.",
-    "as": "ৰাষ্ট্ৰসংঘ দিৱস ২৪ অক্টোবৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰসংঘ দিৱস 24 অক্টোবৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -59425,32 +59425,32 @@ module.exports = {
    "options": [
     {
      "en": "12 January",
-     "as": "১২ জানুৱাৰী"
+     "as": "12 জানুৱাৰী"
     },
     {
      "en": "20 March",
-     "as": "২০ মাৰ্চ"
+     "as": "20 মাৰ্চ"
     },
     {
      "en": "24 October",
-     "as": "২৪ অক্টোবৰ"
+     "as": "24 অক্টোবৰ"
     },
     {
      "en": "2 October",
-     "as": "২ অক্টোবৰ"
+     "as": "2 অক্টোবৰ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "United Nations Day is celebrated on 24 October.",
-    "as": "ৰাষ্ট্ৰসংঘ দিৱস ২৪ অক্টোবৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰসংঘ দিৱস 24 অক্টোবৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-264",
    "q": {
     "en": "Which important day is observed on 24 October?",
-    "as": "২৪ অক্টোবৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "24 অক্টোবৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -59473,7 +59473,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "United Nations Day is observed on 24 October.",
-    "as": "ৰাষ্ট্ৰসংঘ দিৱস ২৪ অক্টোবৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰসংঘ দিৱস 24 অক্টোবৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -59545,25 +59545,25 @@ module.exports = {
    "options": [
     {
      "en": "26 November",
-     "as": "২৬ নৱেম্বৰ"
+     "as": "26 নৱেম্বৰ"
     },
     {
      "en": "9 October",
-     "as": "৯ অক্টোবৰ"
+     "as": "9 অক্টোবৰ"
     },
     {
      "en": "31 October",
-     "as": "৩১ অক্টোবৰ"
+     "as": "31 অক্টোবৰ"
     },
     {
      "en": "26 July",
-     "as": "২৬ জুলাই"
+     "as": "26 জুলাই"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "National Unity Day is observed on 31 October.",
-    "as": "ৰাষ্ট্ৰীয় একতা দিৱস ৩১ অক্টোবৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় একতা দিৱস 31 অক্টোবৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -59575,32 +59575,32 @@ module.exports = {
    "options": [
     {
      "en": "15 August",
-     "as": "১৫ আগষ্ট"
+     "as": "15 আগষ্ট"
     },
     {
      "en": "21 June",
-     "as": "২১ জুন"
+     "as": "21 জুন"
     },
     {
      "en": "8 September",
-     "as": "৮ ছেপ্তেম্বৰ"
+     "as": "8 ছেপ্তেম্বৰ"
     },
     {
      "en": "31 October",
-     "as": "৩১ অক্টোবৰ"
+     "as": "31 অক্টোবৰ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "National Unity Day is celebrated on 31 October.",
-    "as": "ৰাষ্ট্ৰীয় একতা দিৱস ৩১ অক্টোবৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় একতা দিৱস 31 অক্টোবৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-269",
    "q": {
     "en": "Which important day is observed on 31 October?",
-    "as": "৩১ অক্টোবৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "31 অক্টোবৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -59623,7 +59623,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "National Unity Day is observed on 31 October.",
-    "as": "ৰাষ্ট্ৰীয় একতা দিৱস ৩১ অক্টোবৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় একতা দিৱস 31 অক্টোবৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -59695,25 +59695,25 @@ module.exports = {
    "options": [
     {
      "en": "3 December",
-     "as": "৩ ডিচেম্বৰ"
+     "as": "3 ডিচেম্বৰ"
     },
     {
      "en": "1 May",
-     "as": "১ মে"
+     "as": "1 মে"
     },
     {
      "en": "4 December",
-     "as": "৪ ডিচেম্বৰ"
+     "as": "4 ডিচেম্বৰ"
     },
     {
      "en": "5 November",
-     "as": "৫ নৱেম্বৰ"
+     "as": "5 নৱেম্বৰ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "World Tsunami Awareness Day is observed on 5 November.",
-    "as": "বিশ্ব ছুনামি সজাগতা দিৱস ৫ নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব ছুনামি সজাগতা দিৱস 5 নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -59725,32 +59725,32 @@ module.exports = {
    "options": [
     {
      "en": "5 November",
-     "as": "৫ নৱেম্বৰ"
+     "as": "5 নৱেম্বৰ"
     },
     {
      "en": "8 June",
-     "as": "৮ জুন"
+     "as": "8 জুন"
     },
     {
      "en": "16 December",
-     "as": "১৬ ডিচেম্বৰ"
+     "as": "16 ডিচেম্বৰ"
     },
     {
      "en": "11 May",
-     "as": "১১ মে"
+     "as": "11 মে"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "World Tsunami Awareness Day is celebrated on 5 November.",
-    "as": "বিশ্ব ছুনামি সজাগতা দিৱস ৫ নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব ছুনামি সজাগতা দিৱস 5 নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-274",
    "q": {
     "en": "Which important day is observed on 5 November?",
-    "as": "৫ নৱেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "5 নৱেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -59773,7 +59773,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "World Tsunami Awareness Day is observed on 5 November.",
-    "as": "বিশ্ব ছুনামি সজাগতা দিৱস ৫ নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব ছুনামি সজাগতা দিৱস 5 নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -59845,25 +59845,25 @@ module.exports = {
    "options": [
     {
      "en": "9 November",
-     "as": "৯ নৱেম্বৰ"
+     "as": "9 নৱেম্বৰ"
     },
     {
      "en": "7 April",
-     "as": "৭ এপ্ৰিল"
+     "as": "7 এপ্ৰিল"
     },
     {
      "en": "16 September",
-     "as": "১৬ ছেপ্তেম্বৰ"
+     "as": "16 ছেপ্তেম্বৰ"
     },
     {
      "en": "14 November",
-     "as": "১৪ নৱেম্বৰ"
+     "as": "14 নৱেম্বৰ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "National Legal Services Day is observed on 9 November.",
-    "as": "ৰাষ্ট্ৰীয় আইনী সেৱা দিৱস ৯ নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় আইনী সেৱা দিৱস 9 নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -59875,32 +59875,32 @@ module.exports = {
    "options": [
     {
      "en": "29 September",
-     "as": "২৯ ছেপ্তেম্বৰ"
+     "as": "29 ছেপ্তেম্বৰ"
     },
     {
      "en": "9 November",
-     "as": "৯ নৱেম্বৰ"
+     "as": "9 নৱেম্বৰ"
     },
     {
      "en": "20 March",
-     "as": "২০ মাৰ্চ"
+     "as": "20 মাৰ্চ"
     },
     {
      "en": "24 April",
-     "as": "২৪ এপ্ৰিল"
+     "as": "24 এপ্ৰিল"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "National Legal Services Day is celebrated on 9 November.",
-    "as": "ৰাষ্ট্ৰীয় আইনী সেৱা দিৱস ৯ নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় আইনী সেৱা দিৱস 9 নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-279",
    "q": {
     "en": "Which important day is observed on 9 November?",
-    "as": "৯ নৱেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "9 নৱেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -59923,7 +59923,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "National Legal Services Day is observed on 9 November.",
-    "as": "ৰাষ্ট্ৰীয় আইনী সেৱা দিৱস ৯ নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় আইনী সেৱা দিৱস 9 নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -59995,25 +59995,25 @@ module.exports = {
    "options": [
     {
      "en": "21 May",
-     "as": "২১ মে"
+     "as": "21 মে"
     },
     {
      "en": "11 November",
-     "as": "১১ নৱেম্বৰ"
+     "as": "11 নৱেম্বৰ"
     },
     {
      "en": "27 September",
-     "as": "২৭ ছেপ্তেম্বৰ"
+     "as": "27 ছেপ্তেম্বৰ"
     },
     {
      "en": "22 December",
-     "as": "২২ ডিচেম্বৰ"
+     "as": "22 ডিচেম্বৰ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "National Education Day is observed on 11 November.",
-    "as": "ৰাষ্ট্ৰীয় শিক্ষা দিৱস ১১ নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় শিক্ষা দিৱস 11 নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -60025,32 +60025,32 @@ module.exports = {
    "options": [
     {
      "en": "4 March",
-     "as": "৪ মাৰ্চ"
+     "as": "4 মাৰ্চ"
     },
     {
      "en": "29 July",
-     "as": "২৯ জুলাই"
+     "as": "29 জুলাই"
     },
     {
      "en": "11 November",
-     "as": "১১ নৱেম্বৰ"
+     "as": "11 নৱেম্বৰ"
     },
     {
      "en": "3 December",
-     "as": "৩ ডিচেম্বৰ"
+     "as": "3 ডিচেম্বৰ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "National Education Day is celebrated on 11 November.",
-    "as": "ৰাষ্ট্ৰীয় শিক্ষা দিৱস ১১ নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় শিক্ষা দিৱস 11 নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-284",
    "q": {
     "en": "Which important day is observed on 11 November?",
-    "as": "১১ নৱেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "11 নৱেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -60073,7 +60073,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "National Education Day is observed on 11 November.",
-    "as": "ৰাষ্ট্ৰীয় শিক্ষা দিৱস ১১ নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় শিক্ষা দিৱস 11 নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -60145,25 +60145,25 @@ module.exports = {
    "options": [
     {
      "en": "26 July",
-     "as": "২৬ জুলাই"
+     "as": "26 জুলাই"
     },
     {
      "en": "2 October",
-     "as": "২ অক্টোবৰ"
+     "as": "2 অক্টোবৰ"
     },
     {
      "en": "14 November",
-     "as": "১৪ নৱেম্বৰ"
+     "as": "14 নৱেম্বৰ"
     },
     {
      "en": "29 June",
-     "as": "২৯ জুন"
+     "as": "29 জুন"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Children's Day is observed on 14 November.",
-    "as": "শিশু দিৱস ১৪ নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "শিশু দিৱস 14 নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -60175,32 +60175,32 @@ module.exports = {
    "options": [
     {
      "en": "24 January",
-     "as": "২৪ জানুৱাৰী"
+     "as": "24 জানুৱাৰী"
     },
     {
      "en": "16 December",
-     "as": "১৬ ডিচেম্বৰ"
+     "as": "16 ডিচেম্বৰ"
     },
     {
      "en": "11 July",
-     "as": "১১ জুলাই"
+     "as": "11 জুলাই"
     },
     {
      "en": "14 November",
-     "as": "১৪ নৱেম্বৰ"
+     "as": "14 নৱেম্বৰ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Children's Day is celebrated on 14 November.",
-    "as": "শিশু দিৱস ১৪ নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "শিশু দিৱস 14 নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-289",
    "q": {
     "en": "Which important day is observed on 14 November?",
-    "as": "১৪ নৱেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "14 নৱেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -60223,7 +60223,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Children's Day is observed on 14 November.",
-    "as": "শিশু দিৱস ১৪ নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "শিশু দিৱস 14 নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -60295,25 +60295,25 @@ module.exports = {
    "options": [
     {
      "en": "8 June",
-     "as": "৮ জুন"
+     "as": "8 জুন"
     },
     {
      "en": "29 September",
-     "as": "২৯ ছেপ্তেম্বৰ"
+     "as": "29 ছেপ্তেম্বৰ"
     },
     {
      "en": "24 October",
-     "as": "২৪ অক্টোবৰ"
+     "as": "24 অক্টোবৰ"
     },
     {
      "en": "14 November",
-     "as": "১৪ নৱেম্বৰ"
+     "as": "14 নৱেম্বৰ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "World Diabetes Day is observed on 14 November.",
-    "as": "বিশ্ব মধুমেহ দিৱস ১৪ নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব মধুমেহ দিৱস 14 নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -60325,25 +60325,25 @@ module.exports = {
    "options": [
     {
      "en": "14 November",
-     "as": "১৪ নৱেম্বৰ"
+     "as": "14 নৱেম্বৰ"
     },
     {
      "en": "29 September",
-     "as": "২৯ ছেপ্তেম্বৰ"
+     "as": "29 ছেপ্তেম্বৰ"
     },
     {
      "en": "12 January",
-     "as": "১২ জানুৱাৰী"
+     "as": "12 জানুৱাৰী"
     },
     {
      "en": "4 February",
-     "as": "৪ ফেব্ৰুৱাৰী"
+     "as": "4 ফেব্ৰুৱাৰী"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "World Diabetes Day is celebrated on 14 November.",
-    "as": "বিশ্ব মধুমেহ দিৱস ১৪ নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব মধুমেহ দিৱস 14 নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -60415,25 +60415,25 @@ module.exports = {
    "options": [
     {
      "en": "5 September",
-     "as": "৫ ছেপ্তেম্বৰ"
+     "as": "5 ছেপ্তেম্বৰ"
     },
     {
      "en": "5 October",
-     "as": "৫ অক্টোবৰ"
+     "as": "5 অক্টোবৰ"
     },
     {
      "en": "4 March",
-     "as": "৪ মাৰ্চ"
+     "as": "4 মাৰ্চ"
     },
     {
      "en": "16 November",
-     "as": "১৬ নৱেম্বৰ"
+     "as": "16 নৱেম্বৰ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "National Press Day is observed on 16 November.",
-    "as": "ৰাষ্ট্ৰীয় সংবাদপত্ৰ দিৱস ১৬ নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় সংবাদপত্ৰ দিৱস 16 নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -60445,32 +60445,32 @@ module.exports = {
    "options": [
     {
      "en": "16 November",
-     "as": "১৬ নৱেম্বৰ"
+     "as": "16 নৱেম্বৰ"
     },
     {
      "en": "5 September",
-     "as": "৫ ছেপ্তেম্বৰ"
+     "as": "5 ছেপ্তেম্বৰ"
     },
     {
      "en": "3 December",
-     "as": "৩ ডিচেম্বৰ"
+     "as": "3 ডিচেম্বৰ"
     },
     {
      "en": "13 February",
-     "as": "১৩ ফেব্ৰুৱাৰী"
+     "as": "13 ফেব্ৰুৱাৰী"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "National Press Day is celebrated on 16 November.",
-    "as": "ৰাষ্ট্ৰীয় সংবাদপত্ৰ দিৱস ১৬ নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় সংবাদপত্ৰ দিৱস 16 নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-298",
    "q": {
     "en": "Which important day is observed on 16 November?",
-    "as": "১৬ নৱেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "16 নৱেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -60493,7 +60493,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "National Press Day is observed on 16 November.",
-    "as": "ৰাষ্ট্ৰীয় সংবাদপত্ৰ দিৱস ১৬ নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় সংবাদপত্ৰ দিৱস 16 নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -60565,25 +60565,25 @@ module.exports = {
    "options": [
     {
      "en": "19 November",
-     "as": "১৯ নৱেম্বৰ"
+     "as": "19 নৱেম্বৰ"
     },
     {
      "en": "5 October",
-     "as": "৫ অক্টোবৰ"
+     "as": "5 অক্টোবৰ"
     },
     {
      "en": "9 November",
-     "as": "৯ নৱেম্বৰ"
+     "as": "9 নৱেম্বৰ"
     },
     {
      "en": "21 February",
-     "as": "২১ ফেব্ৰুৱাৰী"
+     "as": "21 ফেব্ৰুৱাৰী"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "World Toilet Day is observed on 19 November.",
-    "as": "বিশ্ব শৌচালয় দিৱস ১৯ নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব শৌচালয় দিৱস 19 নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -60595,32 +60595,32 @@ module.exports = {
    "options": [
     {
      "en": "7 April",
-     "as": "৭ এপ্ৰিল"
+     "as": "7 এপ্ৰিল"
     },
     {
      "en": "19 November",
-     "as": "১৯ নৱেম্বৰ"
+     "as": "19 নৱেম্বৰ"
     },
     {
      "en": "24 January",
-     "as": "২৪ জানুৱাৰী"
+     "as": "24 জানুৱাৰী"
     },
     {
      "en": "21 June",
-     "as": "২১ জুন"
+     "as": "21 জুন"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "World Toilet Day is celebrated on 19 November.",
-    "as": "বিশ্ব শৌচালয় দিৱস ১৯ নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব শৌচালয় দিৱস 19 নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-303",
    "q": {
     "en": "Which important day is observed on 19 November?",
-    "as": "১৯ নৱেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "19 নৱেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -60643,7 +60643,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "World Toilet Day is observed on 19 November.",
-    "as": "বিশ্ব শৌচালয় দিৱস ১৯ নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব শৌচালয় দিৱস 19 নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -60715,25 +60715,25 @@ module.exports = {
    "options": [
     {
      "en": "15 January",
-     "as": "১৫ জানুৱাৰী"
+     "as": "15 জানুৱাৰী"
     },
     {
      "en": "26 November",
-     "as": "২৬ নৱেম্বৰ"
+     "as": "26 নৱেম্বৰ"
     },
     {
      "en": "29 September",
-     "as": "২৯ ছেপ্তেম্বৰ"
+     "as": "29 ছেপ্তেম্বৰ"
     },
     {
      "en": "20 March",
-     "as": "২০ মাৰ্চ"
+     "as": "20 মাৰ্চ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "National Milk Day is observed on 26 November.",
-    "as": "ৰাষ্ট্ৰীয় গাখীৰ দিৱস ২৬ নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় গাখীৰ দিৱস 26 নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -60745,32 +60745,32 @@ module.exports = {
    "options": [
     {
      "en": "8 June",
-     "as": "৮ জুন"
+     "as": "8 জুন"
     },
     {
      "en": "29 June",
-     "as": "২৯ জুন"
+     "as": "29 জুন"
     },
     {
      "en": "26 November",
-     "as": "২৬ নৱেম্বৰ"
+     "as": "26 নৱেম্বৰ"
     },
     {
      "en": "8 March",
-     "as": "৮ মাৰ্চ"
+     "as": "8 মাৰ্চ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "National Milk Day is celebrated on 26 November.",
-    "as": "ৰাষ্ট্ৰীয় গাখীৰ দিৱস ২৬ নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় গাখীৰ দিৱস 26 নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-308",
    "q": {
     "en": "Which important day is observed on 26 November?",
-    "as": "২৬ নৱেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "26 নৱেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -60793,7 +60793,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "National Milk Day is observed on 26 November.",
-    "as": "ৰাষ্ট্ৰীয় গাখীৰ দিৱস ২৬ নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় গাখীৰ দিৱস 26 নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -60865,25 +60865,25 @@ module.exports = {
    "options": [
     {
      "en": "19 August",
-     "as": "১৯ আগষ্ট"
+     "as": "19 আগষ্ট"
     },
     {
      "en": "2 October",
-     "as": "২ অক্টোবৰ"
+     "as": "2 অক্টোবৰ"
     },
     {
      "en": "26 November",
-     "as": "২৬ নৱেম্বৰ"
+     "as": "26 নৱেম্বৰ"
     },
     {
      "en": "9 November",
-     "as": "৯ নৱেম্বৰ"
+     "as": "9 নৱেম্বৰ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Constitution Day is observed on 26 November.",
-    "as": "সংবিধান দিৱস ২৬ নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "সংবিধান দিৱস 26 নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -60895,25 +60895,25 @@ module.exports = {
    "options": [
     {
      "en": "31 October",
-     "as": "৩১ অক্টোবৰ"
+     "as": "31 অক্টোবৰ"
     },
     {
      "en": "21 February",
-     "as": "২১ ফেব্ৰুৱাৰী"
+     "as": "21 ফেব্ৰুৱাৰী"
     },
     {
      "en": "19 November",
-     "as": "১৯ নৱেম্বৰ"
+     "as": "19 নৱেম্বৰ"
     },
     {
      "en": "26 November",
-     "as": "২৬ নৱেম্বৰ"
+     "as": "26 নৱেম্বৰ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Constitution Day is celebrated on 26 November.",
-    "as": "সংবিধান দিৱস ২৬ নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "সংবিধান দিৱস 26 নৱেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -60985,25 +60985,25 @@ module.exports = {
    "options": [
     {
      "en": "29 July",
-     "as": "২৯ জুলাই"
+     "as": "29 জুলাই"
     },
     {
      "en": "22 March",
-     "as": "২২ মাৰ্চ"
+     "as": "22 মাৰ্চ"
     },
     {
      "en": "1 December",
-     "as": "১ ডিচেম্বৰ"
+     "as": "1 ডিচেম্বৰ"
     },
     {
      "en": "19 August",
-     "as": "১৯ আগষ্ট"
+     "as": "19 আগষ্ট"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "World AIDS Day is observed on 1 December.",
-    "as": "বিশ্ব এইডছ দিৱস ১ ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব এইডছ দিৱস 1 ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -61015,32 +61015,32 @@ module.exports = {
    "options": [
     {
      "en": "14 September",
-     "as": "১৪ ছেপ্তেম্বৰ"
+     "as": "14 ছেপ্তেম্বৰ"
     },
     {
      "en": "14 June",
-     "as": "১৪ জুন"
+     "as": "14 জুন"
     },
     {
      "en": "2 February",
-     "as": "২ ফেব্ৰুৱাৰী"
+     "as": "2 ফেব্ৰুৱাৰী"
     },
     {
      "en": "1 December",
-     "as": "১ ডিচেম্বৰ"
+     "as": "1 ডিচেম্বৰ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "World AIDS Day is celebrated on 1 December.",
-    "as": "বিশ্ব এইডছ দিৱস ১ ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব এইডছ দিৱস 1 ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-317",
    "q": {
     "en": "Which important day is observed on 1 December?",
-    "as": "১ ডিচেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "1 ডিচেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -61063,7 +61063,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "World AIDS Day is observed on 1 December.",
-    "as": "বিশ্ব এইডছ দিৱস ১ ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিশ্ব এইডছ দিৱস 1 ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -61135,25 +61135,25 @@ module.exports = {
    "options": [
     {
      "en": "5 October",
-     "as": "৫ অক্টোবৰ"
+     "as": "5 অক্টোবৰ"
     },
     {
      "en": "29 July",
-     "as": "২৯ জুলাই"
+     "as": "29 জুলাই"
     },
     {
      "en": "8 March",
-     "as": "৮ মাৰ্চ"
+     "as": "8 মাৰ্চ"
     },
     {
      "en": "2 December",
-     "as": "২ ডিচেম্বৰ"
+     "as": "2 ডিচেম্বৰ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "National Pollution Control Day is observed on 2 December.",
-    "as": "ৰাষ্ট্ৰীয় প্ৰদূষণ নিয়ন্ত্ৰণ দিৱস ২ ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় প্ৰদূষণ নিয়ন্ত্ৰণ দিৱস 2 ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -61165,32 +61165,32 @@ module.exports = {
    "options": [
     {
      "en": "2 December",
-     "as": "২ ডিচেম্বৰ"
+     "as": "2 ডিচেম্বৰ"
     },
     {
      "en": "12 May",
-     "as": "১২ মে"
+     "as": "12 মে"
     },
     {
      "en": "14 December",
-     "as": "১৪ ডিচেম্বৰ"
+     "as": "14 ডিচেম্বৰ"
     },
     {
      "en": "8 May",
-     "as": "৮ মে"
+     "as": "8 মে"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "National Pollution Control Day is celebrated on 2 December.",
-    "as": "ৰাষ্ট্ৰীয় প্ৰদূষণ নিয়ন্ত্ৰণ দিৱস ২ ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় প্ৰদূষণ নিয়ন্ত্ৰণ দিৱস 2 ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-322",
    "q": {
     "en": "Which important day is observed on 2 December?",
-    "as": "২ ডিচেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "2 ডিচেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -61213,7 +61213,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "National Pollution Control Day is observed on 2 December.",
-    "as": "ৰাষ্ট্ৰীয় প্ৰদূষণ নিয়ন্ত্ৰণ দিৱস ২ ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় প্ৰদূষণ নিয়ন্ত্ৰণ দিৱস 2 ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -61285,25 +61285,25 @@ module.exports = {
    "options": [
     {
      "en": "3 December",
-     "as": "৩ ডিচেম্বৰ"
+     "as": "3 ডিচেম্বৰ"
     },
     {
      "en": "7 April",
-     "as": "৭ এপ্ৰিল"
+     "as": "7 এপ্ৰিল"
     },
     {
      "en": "16 October",
-     "as": "১৬ অক্টোবৰ"
+     "as": "16 অক্টোবৰ"
     },
     {
      "en": "14 September",
-     "as": "১৪ ছেপ্তেম্বৰ"
+     "as": "14 ছেপ্তেম্বৰ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "International Day of Persons with Disabilities is observed on 3 December.",
-    "as": "আন্তৰ্জাতিক প্ৰতিবন্ধী ব্যক্তি দিৱস ৩ ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "আন্তৰ্জাতিক প্ৰতিবন্ধী ব্যক্তি দিৱস 3 ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -61315,32 +61315,32 @@ module.exports = {
    "options": [
     {
      "en": "1 July",
-     "as": "১ জুলাই"
+     "as": "1 জুলাই"
     },
     {
      "en": "3 December",
-     "as": "৩ ডিচেম্বৰ"
+     "as": "3 ডিচেম্বৰ"
     },
     {
      "en": "24 April",
-     "as": "২৪ এপ্ৰিল"
+     "as": "24 এপ্ৰিল"
     },
     {
      "en": "14 December",
-     "as": "১৪ ডিচেম্বৰ"
+     "as": "14 ডিচেম্বৰ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "International Day of Persons with Disabilities is celebrated on 3 December.",
-    "as": "আন্তৰ্জাতিক প্ৰতিবন্ধী ব্যক্তি দিৱস ৩ ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "আন্তৰ্জাতিক প্ৰতিবন্ধী ব্যক্তি দিৱস 3 ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-327",
    "q": {
     "en": "Which important day is observed on 3 December?",
-    "as": "৩ ডিচেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "3 ডিচেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -61363,7 +61363,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "International Day of Persons with Disabilities is observed on 3 December.",
-    "as": "আন্তৰ্জাতিক প্ৰতিবন্ধী ব্যক্তি দিৱস ৩ ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "আন্তৰ্জাতিক প্ৰতিবন্ধী ব্যক্তি দিৱস 3 ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -61435,25 +61435,25 @@ module.exports = {
    "options": [
     {
      "en": "26 November",
-     "as": "২৬ নৱেম্বৰ"
+     "as": "26 নৱেম্বৰ"
     },
     {
      "en": "4 December",
-     "as": "৪ ডিচেম্বৰ"
+     "as": "4 ডিচেম্বৰ"
     },
     {
      "en": "21 June",
-     "as": "২১ জুন"
+     "as": "21 জুন"
     },
     {
      "en": "18 April",
-     "as": "১৮ এপ্ৰিল"
+     "as": "18 এপ্ৰিল"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Indian Navy Day is observed on 4 December.",
-    "as": "ভাৰতীয় নৌসেনা দিৱস ৪ ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ভাৰতীয় নৌসেনা দিৱস 4 ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -61465,32 +61465,32 @@ module.exports = {
    "options": [
     {
      "en": "2 February",
-     "as": "২ ফেব্ৰুৱাৰী"
+     "as": "2 ফেব্ৰুৱাৰী"
     },
     {
      "en": "22 April",
-     "as": "২২ এপ্ৰিল"
+     "as": "22 এপ্ৰিল"
     },
     {
      "en": "4 December",
-     "as": "৪ ডিচেম্বৰ"
+     "as": "4 ডিচেম্বৰ"
     },
     {
      "en": "20 March",
-     "as": "২০ মাৰ্চ"
+     "as": "20 মাৰ্চ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Indian Navy Day is celebrated on 4 December.",
-    "as": "ভাৰতীয় নৌসেনা দিৱস ৪ ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ভাৰতীয় নৌসেনা দিৱস 4 ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-332",
    "q": {
     "en": "Which important day is observed on 4 December?",
-    "as": "৪ ডিচেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "4 ডিচেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -61513,7 +61513,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Indian Navy Day is observed on 4 December.",
-    "as": "ভাৰতীয় নৌসেনা দিৱস ৪ ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ভাৰতীয় নৌসেনা দিৱস 4 ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -61585,25 +61585,25 @@ module.exports = {
    "options": [
     {
      "en": "11 July",
-     "as": "১১ জুলাই"
+     "as": "11 জুলাই"
     },
     {
      "en": "19 August",
-     "as": "১৯ আগষ্ট"
+     "as": "19 আগষ্ট"
     },
     {
      "en": "10 December",
-     "as": "১০ ডিচেম্বৰ"
+     "as": "10 ডিচেম্বৰ"
     },
     {
      "en": "14 November",
-     "as": "১৪ নৱেম্বৰ"
+     "as": "14 নৱেম্বৰ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Human Rights Day is observed on 10 December.",
-    "as": "মানৱ অধিকাৰ দিৱস ১০ ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "মানৱ অধিকাৰ দিৱস 10 ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -61615,32 +61615,32 @@ module.exports = {
    "options": [
     {
      "en": "13 February",
-     "as": "১৩ ফেব্ৰুৱাৰী"
+     "as": "13 ফেব্ৰুৱাৰী"
     },
     {
      "en": "21 February",
-     "as": "২১ ফেব্ৰুৱাৰী"
+     "as": "21 ফেব্ৰুৱাৰী"
     },
     {
      "en": "15 October",
-     "as": "১৫ অক্টোবৰ"
+     "as": "15 অক্টোবৰ"
     },
     {
      "en": "10 December",
-     "as": "১০ ডিচেম্বৰ"
+     "as": "10 ডিচেম্বৰ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Human Rights Day is celebrated on 10 December.",
-    "as": "মানৱ অধিকাৰ দিৱস ১০ ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "মানৱ অধিকাৰ দিৱস 10 ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-337",
    "q": {
     "en": "Which important day is observed on 10 December?",
-    "as": "১০ ডিচেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "10 ডিচেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -61663,7 +61663,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Human Rights Day is observed on 10 December.",
-    "as": "মানৱ অধিকাৰ দিৱস ১০ ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "মানৱ অধিকাৰ দিৱস 10 ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -61735,25 +61735,25 @@ module.exports = {
    "options": [
     {
      "en": "16 September",
-     "as": "১৬ ছেপ্তেম্বৰ"
+     "as": "16 ছেপ্তেম্বৰ"
     },
     {
      "en": "18 April",
-     "as": "১৮ এপ্ৰিল"
+     "as": "18 এপ্ৰিল"
     },
     {
      "en": "8 May",
-     "as": "৮ মে"
+     "as": "8 মে"
     },
     {
      "en": "14 December",
-     "as": "১৪ ডিচেম্বৰ"
+     "as": "14 ডিচেম্বৰ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "National Energy Conservation Day is observed on 14 December.",
-    "as": "ৰাষ্ট্ৰীয় শক্তি সংৰক্ষণ দিৱস ১৪ ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় শক্তি সংৰক্ষণ দিৱস 14 ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -61765,32 +61765,32 @@ module.exports = {
    "options": [
     {
      "en": "14 December",
-     "as": "১৪ ডিচেম্বৰ"
+     "as": "14 ডিচেম্বৰ"
     },
     {
      "en": "14 November",
-     "as": "১৪ নৱেম্বৰ"
+     "as": "14 নৱেম্বৰ"
     },
     {
      "en": "29 July",
-     "as": "২৯ জুলাই"
+     "as": "29 জুলাই"
     },
     {
      "en": "1 December",
-     "as": "১ ডিচেম্বৰ"
+     "as": "1 ডিচেম্বৰ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "National Energy Conservation Day is celebrated on 14 December.",
-    "as": "ৰাষ্ট্ৰীয় শক্তি সংৰক্ষণ দিৱস ১৪ ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় শক্তি সংৰক্ষণ দিৱস 14 ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-342",
    "q": {
     "en": "Which important day is observed on 14 December?",
-    "as": "১৪ ডিচেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "14 ডিচেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -61813,7 +61813,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "National Energy Conservation Day is observed on 14 December.",
-    "as": "ৰাষ্ট্ৰীয় শক্তি সংৰক্ষণ দিৱস ১৪ ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় শক্তি সংৰক্ষণ দিৱস 14 ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -61885,25 +61885,25 @@ module.exports = {
    "options": [
     {
      "en": "16 December",
-     "as": "১৬ ডিচেম্বৰ"
+     "as": "16 ডিচেম্বৰ"
     },
     {
      "en": "9 November",
-     "as": "৯ নৱেম্বৰ"
+     "as": "9 নৱেম্বৰ"
     },
     {
      "en": "21 May",
-     "as": "২১ মে"
+     "as": "21 মে"
     },
     {
      "en": "16 November",
-     "as": "১৬ নৱেম্বৰ"
+     "as": "16 নৱেম্বৰ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Vijay Diwas is observed on 16 December.",
-    "as": "বিজয় দিৱস ১৬ ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিজয় দিৱস 16 ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -61915,32 +61915,32 @@ module.exports = {
    "options": [
     {
      "en": "25 January",
-     "as": "২৫ জানুৱাৰী"
+     "as": "25 জানুৱাৰী"
     },
     {
      "en": "16 December",
-     "as": "১৬ ডিচেম্বৰ"
+     "as": "16 ডিচেম্বৰ"
     },
     {
      "en": "9 October",
-     "as": "৯ অক্টোবৰ"
+     "as": "9 অক্টোবৰ"
     },
     {
      "en": "26 July",
-     "as": "২৬ জুলাই"
+     "as": "26 জুলাই"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Vijay Diwas is celebrated on 16 December.",
-    "as": "বিজয় দিৱস ১৬ ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিজয় দিৱস 16 ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-347",
    "q": {
     "en": "Which important day is observed on 16 December?",
-    "as": "১৬ ডিচেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "16 ডিচেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -61963,7 +61963,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Vijay Diwas is observed on 16 December.",
-    "as": "বিজয় দিৱস ১৬ ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "বিজয় দিৱস 16 ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -62005,7 +62005,7 @@ module.exports = {
    "options": [
     {
      "en": "India's victory in the 1971 war",
-     "as": "১৯৭১ চনৰ যুদ্ধত ভাৰতৰ বিজয়"
+     "as": "1971 চনৰ যুদ্ধত ভাৰতৰ বিজয়"
     },
     {
      "en": "the Indian Navy",
@@ -62023,7 +62023,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Vijay Diwas marks India's victory in the 1971 war.",
-    "as": "বিজয় দিৱস ১৯৭১ চনৰ যুদ্ধত ভাৰতৰ বিজয়ৰ স্মৃতিত পালন কৰা হয়।"
+    "as": "বিজয় দিৱস 1971 চনৰ যুদ্ধত ভাৰতৰ বিজয়ৰ স্মৃতিত পালন কৰা হয়।"
    }
   },
   {
@@ -62035,25 +62035,25 @@ module.exports = {
    "options": [
     {
      "en": "24 January",
-     "as": "২৪ জানুৱাৰী"
+     "as": "24 জানুৱাৰী"
     },
     {
      "en": "22 December",
-     "as": "২২ ডিচেম্বৰ"
+     "as": "22 ডিচেম্বৰ"
     },
     {
      "en": "1 July",
-     "as": "১ জুলাই"
+     "as": "1 জুলাই"
     },
     {
      "en": "8 May",
-     "as": "৮ মে"
+     "as": "8 মে"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "National Mathematics Day is observed on 22 December.",
-    "as": "ৰাষ্ট্ৰীয় গণিত দিৱস ২২ ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় গণিত দিৱস 22 ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -62065,32 +62065,32 @@ module.exports = {
    "options": [
     {
      "en": "8 March",
-     "as": "৮ মাৰ্চ"
+     "as": "8 মাৰ্চ"
     },
     {
      "en": "25 December",
-     "as": "২৫ ডিচেম্বৰ"
+     "as": "25 ডিচেম্বৰ"
     },
     {
      "en": "22 December",
-     "as": "২২ ডিচেম্বৰ"
+     "as": "22 ডিচেম্বৰ"
     },
     {
      "en": "25 April",
-     "as": "২৫ এপ্ৰিল"
+     "as": "25 এপ্ৰিল"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "National Mathematics Day is celebrated on 22 December.",
-    "as": "ৰাষ্ট্ৰীয় গণিত দিৱস ২২ ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় গণিত দিৱস 22 ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-352",
    "q": {
     "en": "Which important day is observed on 22 December?",
-    "as": "২২ ডিচেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "22 ডিচেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -62113,7 +62113,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "National Mathematics Day is observed on 22 December.",
-    "as": "ৰাষ্ট্ৰীয় গণিত দিৱস ২২ ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় গণিত দিৱস 22 ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -62185,25 +62185,25 @@ module.exports = {
    "options": [
     {
      "en": "14 September",
-     "as": "১৪ ছেপ্তেম্বৰ"
+     "as": "14 ছেপ্তেম্বৰ"
     },
     {
      "en": "1 May",
-     "as": "১ মে"
+     "as": "1 মে"
     },
     {
      "en": "23 December",
-     "as": "২৩ ডিচেম্বৰ"
+     "as": "23 ডিচেম্বৰ"
     },
     {
      "en": "11 May",
-     "as": "১১ মে"
+     "as": "11 মে"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "National Farmers' Day is observed on 23 December.",
-    "as": "ৰাষ্ট্ৰীয় কৃষক দিৱস ২৩ ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় কৃষক দিৱস 23 ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -62215,32 +62215,32 @@ module.exports = {
    "options": [
     {
      "en": "5 November",
-     "as": "৫ নৱেম্বৰ"
+     "as": "5 নৱেম্বৰ"
     },
     {
      "en": "25 January",
-     "as": "২৫ জানুৱাৰী"
+     "as": "25 জানুৱাৰী"
     },
     {
      "en": "24 December",
-     "as": "২৪ ডিচেম্বৰ"
+     "as": "24 ডিচেম্বৰ"
     },
     {
      "en": "23 December",
-     "as": "২৩ ডিচেম্বৰ"
+     "as": "23 ডিচেম্বৰ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "National Farmers' Day is celebrated on 23 December.",
-    "as": "ৰাষ্ট্ৰীয় কৃষক দিৱস ২৩ ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় কৃষক দিৱস 23 ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-357",
    "q": {
     "en": "Which important day is observed on 23 December?",
-    "as": "২৩ ডিচেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "23 ডিচেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -62263,7 +62263,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "National Farmers' Day is observed on 23 December.",
-    "as": "ৰাষ্ট্ৰীয় কৃষক দিৱস ২৩ ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় কৃষক দিৱস 23 ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -62335,25 +62335,25 @@ module.exports = {
    "options": [
     {
      "en": "14 November",
-     "as": "১৪ নৱেম্বৰ"
+     "as": "14 নৱেম্বৰ"
     },
     {
      "en": "11 July",
-     "as": "১১ জুলাই"
+     "as": "11 জুলাই"
     },
     {
      "en": "12 January",
-     "as": "১২ জানুৱাৰী"
+     "as": "12 জানুৱাৰী"
     },
     {
      "en": "24 December",
-     "as": "২৪ ডিচেম্বৰ"
+     "as": "24 ডিচেম্বৰ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "National Consumer Day is observed on 24 December.",
-    "as": "ৰাষ্ট্ৰীয় উপভোক্তা দিৱস ২৪ ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় উপভোক্তা দিৱস 24 ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -62365,32 +62365,32 @@ module.exports = {
    "options": [
     {
      "en": "24 December",
-     "as": "২৪ ডিচেম্বৰ"
+     "as": "24 ডিচেম্বৰ"
     },
     {
      "en": "15 January",
-     "as": "১৫ জানুৱাৰী"
+     "as": "15 জানুৱাৰী"
     },
     {
      "en": "4 February",
-     "as": "৪ ফেব্ৰুৱাৰী"
+     "as": "4 ফেব্ৰুৱাৰী"
     },
     {
      "en": "1 December",
-     "as": "১ ডিচেম্বৰ"
+     "as": "1 ডিচেম্বৰ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "National Consumer Day is celebrated on 24 December.",
-    "as": "ৰাষ্ট্ৰীয় উপভোক্তা দিৱস ২৪ ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় উপভোক্তা দিৱস 24 ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-362",
    "q": {
     "en": "Which important day is observed on 24 December?",
-    "as": "২৪ ডিচেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "24 ডিচেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -62413,7 +62413,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "National Consumer Day is observed on 24 December.",
-    "as": "ৰাষ্ট্ৰীয় উপভোক্তা দিৱস ২৪ ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় উপভোক্তা দিৱস 24 ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -62485,25 +62485,25 @@ module.exports = {
    "options": [
     {
      "en": "25 December",
-     "as": "২৫ ডিচেম্বৰ"
+     "as": "25 ডিচেম্বৰ"
     },
     {
      "en": "11 July",
-     "as": "১১ জুলাই"
+     "as": "11 জুলাই"
     },
     {
      "en": "16 October",
-     "as": "১৬ অক্টোবৰ"
+     "as": "16 অক্টোবৰ"
     },
     {
      "en": "28 February",
-     "as": "২৮ ফেব্ৰুৱাৰী"
+     "as": "28 ফেব্ৰুৱাৰী"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Good Governance Day is observed on 25 December.",
-    "as": "সুশাসন দিৱস ২৫ ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "সুশাসন দিৱস 25 ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -62515,32 +62515,32 @@ module.exports = {
    "options": [
     {
      "en": "3 March",
-     "as": "৩ মাৰ্চ"
+     "as": "3 মাৰ্চ"
     },
     {
      "en": "25 December",
-     "as": "২৫ ডিচেম্বৰ"
+     "as": "25 ডিচেম্বৰ"
     },
     {
      "en": "15 September",
-     "as": "১৫ ছেপ্তেম্বৰ"
+     "as": "15 ছেপ্তেম্বৰ"
     },
     {
      "en": "12 January",
-     "as": "১২ জানুৱাৰী"
+     "as": "12 জানুৱাৰী"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Good Governance Day is celebrated on 25 December.",
-    "as": "সুশাসন দিৱস ২৫ ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "সুশাসন দিৱস 25 ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
    "id": "important-days-dates-367",
    "q": {
     "en": "Which important day is observed on 25 December?",
-    "as": "২৫ ডিচেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
+    "as": "25 ডিচেম্বৰ তাৰিখে কোন গুৰুত্বপূৰ্ণ দিৱস পালন কৰা হয়?"
    },
    "options": [
     {
@@ -62563,7 +62563,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Good Governance Day is observed on 25 December.",
-    "as": "সুশাসন দিৱস ২৫ ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
+    "as": "সুশাসন দিৱস 25 ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"
    }
   },
   {
@@ -62847,19 +62847,19 @@ module.exports = {
    "options": [
     {
      "en": "1994",
-     "as": "১৯৯৪"
+     "as": "1994"
     },
     {
      "en": "1991",
-     "as": "১৯৯১"
+     "as": "1991"
     },
     {
      "en": "1952",
-     "as": "১৯৫২"
+     "as": "1952"
     },
     {
      "en": "1954",
-     "as": "১৯৫৪"
+     "as": "1954"
     }
    ],
    "correct": 3,
@@ -63027,19 +63027,19 @@ module.exports = {
    "options": [
     {
      "en": "1994",
-     "as": "১৯৯৪"
+     "as": "1994"
     },
     {
      "en": "1954",
-     "as": "১৯৫৪"
+     "as": "1954"
     },
     {
      "en": "2012",
-     "as": "২০১২"
+     "as": "2012"
     },
     {
      "en": "1952",
-     "as": "১৯৫২"
+     "as": "1952"
     }
    ],
    "correct": 1,
@@ -63207,19 +63207,19 @@ module.exports = {
    "options": [
     {
      "en": "1950",
-     "as": "১৯৫০"
+     "as": "1950"
     },
     {
      "en": "1991",
-     "as": "১৯৯১"
+     "as": "1991"
     },
     {
      "en": "2002",
-     "as": "২০০২"
+     "as": "2002"
     },
     {
      "en": "1954",
-     "as": "১৯৫৪"
+     "as": "1954"
     }
    ],
    "correct": 3,
@@ -63387,19 +63387,19 @@ module.exports = {
    "options": [
     {
      "en": "2012",
-     "as": "২০১২"
+     "as": "2012"
     },
     {
      "en": "1950",
-     "as": "১৯৫০"
+     "as": "1950"
     },
     {
      "en": "1968",
-     "as": "১৯৬৮"
+     "as": "1968"
     },
     {
      "en": "1954",
-     "as": "১৯৫৪"
+     "as": "1954"
     }
    ],
    "correct": 1,
@@ -63567,19 +63567,19 @@ module.exports = {
    "options": [
     {
      "en": "1969",
-     "as": "১৯৬৯"
+     "as": "1969"
     },
     {
      "en": "1954",
-     "as": "১৯৫৪"
+     "as": "1954"
     },
     {
      "en": "1958",
-     "as": "১৯৫৮"
+     "as": "1958"
     },
     {
      "en": "1950",
-     "as": "১৯৫০"
+     "as": "1950"
     }
    ],
    "correct": 3,
@@ -63747,19 +63747,19 @@ module.exports = {
    "options": [
     {
      "en": "1968",
-     "as": "১৯৬৮"
+     "as": "1968"
     },
     {
      "en": "1950",
-     "as": "১৯৫০"
+     "as": "1950"
     },
     {
      "en": "1952",
-     "as": "১৯৫২"
+     "as": "1952"
     },
     {
      "en": "1991",
-     "as": "১৯৯১"
+     "as": "1991"
     }
    ],
    "correct": 1,
@@ -63927,19 +63927,19 @@ module.exports = {
    "options": [
     {
      "en": "1991",
-     "as": "১৯৯১"
+     "as": "1991"
     },
     {
      "en": "2012",
-     "as": "২০১২"
+     "as": "2012"
     },
     {
      "en": "1985",
-     "as": "১৯৮৫"
+     "as": "1985"
     },
     {
      "en": "1952",
-     "as": "১৯৫২"
+     "as": "1952"
     }
    ],
    "correct": 3,
@@ -64107,19 +64107,19 @@ module.exports = {
    "options": [
     {
      "en": "1954",
-     "as": "১৯৫৪"
+     "as": "1954"
     },
     {
      "en": "1952",
-     "as": "১৯৫২"
+     "as": "1952"
     },
     {
      "en": "1995",
-     "as": "১৯৯৫"
+     "as": "1995"
     },
     {
      "en": "1961",
-     "as": "১৯৬১"
+     "as": "1961"
     }
    ],
    "correct": 1,
@@ -64287,19 +64287,19 @@ module.exports = {
    "options": [
     {
      "en": "1986",
-     "as": "১৯৮৬"
+     "as": "1986"
     },
     {
      "en": "1958",
-     "as": "১৯৫৮"
+     "as": "1958"
     },
     {
      "en": "1954",
-     "as": "১৯৫৪"
+     "as": "1954"
     },
     {
      "en": "1952",
-     "as": "১৯৫২"
+     "as": "1952"
     }
    ],
    "correct": 3,
@@ -64467,19 +64467,19 @@ module.exports = {
    "options": [
     {
      "en": "1952",
-     "as": "১৯৫২"
+     "as": "1952"
     },
     {
      "en": "1961",
-     "as": "১৯৬১"
+     "as": "1961"
     },
     {
      "en": "2002",
-     "as": "২০০২"
+     "as": "2002"
     },
     {
      "en": "1991",
-     "as": "১৯৯১"
+     "as": "1991"
     }
    ],
    "correct": 1,
@@ -64647,19 +64647,19 @@ module.exports = {
    "options": [
     {
      "en": "1961",
-     "as": "১৯৬১"
+     "as": "1961"
     },
     {
      "en": "1986",
-     "as": "১৯৮৬"
+     "as": "1986"
     },
     {
      "en": "1952",
-     "as": "১৯৫২"
+     "as": "1952"
     },
     {
      "en": "1954",
-     "as": "১৯৫৪"
+     "as": "1954"
     }
    ],
    "correct": 3,
@@ -64827,19 +64827,19 @@ module.exports = {
    "options": [
     {
      "en": "1954",
-     "as": "১৯৫৪"
+     "as": "1954"
     },
     {
      "en": "1952",
-     "as": "১৯৫২"
+     "as": "1952"
     },
     {
      "en": "1961",
-     "as": "১৯৬১"
+     "as": "1961"
     },
     {
      "en": "1985",
-     "as": "১৯৮৫"
+     "as": "1985"
     }
    ],
    "correct": 1,
@@ -65157,19 +65157,19 @@ module.exports = {
    "options": [
     {
      "en": "1991",
-     "as": "১৯৯১"
+     "as": "1991"
     },
     {
      "en": "1950",
-     "as": "১৯৫০"
+     "as": "1950"
     },
     {
      "en": "1958",
-     "as": "১৯৫৮"
+     "as": "1958"
     },
     {
      "en": "1985",
-     "as": "১৯৮৫"
+     "as": "1985"
     }
    ],
    "correct": 0,
@@ -65637,19 +65637,19 @@ module.exports = {
    "options": [
     {
      "en": "2002",
-     "as": "২০০২"
+     "as": "2002"
     },
     {
      "en": "1952",
-     "as": "১৯৫২"
+     "as": "1952"
     },
     {
      "en": "1950",
-     "as": "১৯৫০"
+     "as": "1950"
     },
     {
      "en": "1954",
-     "as": "১৯৫৪"
+     "as": "1954"
     }
    ],
    "correct": 0,
@@ -65821,15 +65821,15 @@ module.exports = {
     },
     {
      "en": "1961",
-     "as": "১৯৬১"
+     "as": "1961"
     },
     {
      "en": "1994",
-     "as": "১৯৯৪"
+     "as": "1994"
     },
     {
      "en": "1954",
-     "as": "১৯৫৪"
+     "as": "1954"
     }
    ],
    "correct": 2,
@@ -65997,19 +65997,19 @@ module.exports = {
    "options": [
     {
      "en": "1957",
-     "as": "১৯৫৭"
+     "as": "1957"
     },
     {
      "en": "1952",
-     "as": "১৯৫২"
+     "as": "1952"
     },
     {
      "en": "1969",
-     "as": "১৯৬৯"
+     "as": "1969"
     },
     {
      "en": "1991",
-     "as": "১৯৯১"
+     "as": "1991"
     }
    ],
    "correct": 0,
@@ -66177,19 +66177,19 @@ module.exports = {
    "options": [
     {
      "en": "1950",
-     "as": "১৯৫০"
+     "as": "1950"
     },
     {
      "en": "1986",
-     "as": "১৯৮৬"
+     "as": "1986"
     },
     {
      "en": "1995",
-     "as": "১৯৯৫"
+     "as": "1995"
     },
     {
      "en": "1954",
-     "as": "১৯৫৪"
+     "as": "1954"
     }
    ],
    "correct": 2,
@@ -66357,19 +66357,19 @@ module.exports = {
    "options": [
     {
      "en": "1986",
-     "as": "১৯৮৬"
+     "as": "1986"
     },
     {
      "en": "1950",
-     "as": "১৯৫০"
+     "as": "1950"
     },
     {
      "en": "1994",
-     "as": "১৯৯৪"
+     "as": "1994"
     },
     {
      "en": "1954",
-     "as": "১৯৫৪"
+     "as": "1954"
     }
    ],
    "correct": 0,
@@ -66537,19 +66537,19 @@ module.exports = {
    "options": [
     {
      "en": "1950",
-     "as": "১৯৫০"
+     "as": "1950"
     },
     {
      "en": "1994",
-     "as": "১৯৯৪"
+     "as": "1994"
     },
     {
      "en": "2012",
-     "as": "২০১২"
+     "as": "2012"
     },
     {
      "en": "1991",
-     "as": "১৯৯১"
+     "as": "1991"
     }
    ],
    "correct": 2,
@@ -66717,19 +66717,19 @@ module.exports = {
    "options": [
     {
      "en": "1991",
-     "as": "১৯৯১"
+     "as": "1991"
     },
     {
      "en": "1954",
-     "as": "১৯৫৪"
+     "as": "1954"
     },
     {
      "en": "1968",
-     "as": "১৯৬৮"
+     "as": "1968"
     },
     {
      "en": "1952",
-     "as": "১৯৫২"
+     "as": "1952"
     }
    ],
    "correct": 0,
@@ -66867,15 +66867,15 @@ module.exports = {
    "options": [
     {
      "en": "1954",
-     "as": "১৯৫৪"
+     "as": "1954"
     },
     {
      "en": "1991",
-     "as": "১৯৯১"
+     "as": "1991"
     },
     {
      "en": "1952",
-     "as": "১৯৫২"
+     "as": "1952"
     },
     {
      "en": "highest sports award",
@@ -67017,19 +67017,19 @@ module.exports = {
    "options": [
     {
      "en": "1952",
-     "as": "১৯৫২"
+     "as": "1952"
     },
     {
      "en": "1991",
-     "as": "১৯৯১"
+     "as": "1991"
     },
     {
      "en": "1968",
-     "as": "১৯৬৮"
+     "as": "1968"
     },
     {
      "en": "1961",
-     "as": "১৯৬১"
+     "as": "1961"
     }
    ],
    "correct": 2,
@@ -67197,7 +67197,7 @@ module.exports = {
    "options": [
     {
      "en": "1958",
-     "as": "১৯৫৮"
+     "as": "1958"
     },
     {
      "en": "highest sports award",
@@ -67205,11 +67205,11 @@ module.exports = {
     },
     {
      "en": "1954",
-     "as": "১৯৫৪"
+     "as": "1954"
     },
     {
      "en": "1961",
-     "as": "১৯৬১"
+     "as": "1961"
     }
    ],
    "correct": 0,
@@ -67381,15 +67381,15 @@ module.exports = {
     },
     {
      "en": "2012",
-     "as": "২০১২"
+     "as": "2012"
     },
     {
      "en": "1958",
-     "as": "১৯৫৮"
+     "as": "1958"
     },
     {
      "en": "1991",
-     "as": "১৯৯১"
+     "as": "1991"
     }
    ],
    "correct": 2,
@@ -67575,7 +67575,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Rabindranath Tagore was the first Indian to receive a Nobel Prize, in 1913.",
-    "as": "ৰবীন্দ্ৰনাথ ঠাকুৰ ১৯১৩ চনত নোবেল বঁটা লাভ কৰা প্ৰথম ভাৰতীয়।"
+    "as": "ৰবীন্দ্ৰনাথ ঠাকুৰ 1913 চনত নোবেল বঁটা লাভ কৰা প্ৰথম ভাৰতীয়।"
    }
   },
   {
@@ -67587,25 +67587,25 @@ module.exports = {
    "options": [
     {
      "en": "1930",
-     "as": "১৯৩০"
+     "as": "1930"
     },
     {
      "en": "1913",
-     "as": "১৯১৩"
+     "as": "1913"
     },
     {
      "en": "1920",
-     "as": "১৯২০"
+     "as": "1920"
     },
     {
      "en": "1901",
-     "as": "১৯০১"
+     "as": "1901"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Rabindranath Tagore received the Nobel Prize in Literature in 1913 for Gitanjali.",
-    "as": "ৰবীন্দ্ৰনাথ ঠাকুৰে ১৯১৩ চনত গীতাঞ্জলিৰ বাবে সাহিত্যৰ নোবেল বঁটা লাভ কৰিছিল।"
+    "as": "ৰবীন্দ্ৰনাথ ঠাকুৰে 1913 চনত গীতাঞ্জলিৰ বাবে সাহিত্যৰ নোবেল বঁটা লাভ কৰিছিল।"
    }
   },
   {
@@ -67635,7 +67635,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "C. V. Raman was the first Indian to win the Nobel Prize in Physics, in 1930.",
-    "as": "চি. ভি. ৰমন ১৯৩০ চনত পদাৰ্থবিজ্ঞানৰ নোবেল বঁটা লাভ কৰা প্ৰথম ভাৰতীয়।"
+    "as": "চি. ভি. ৰমন 1930 চনত পদাৰ্থবিজ্ঞানৰ নোবেল বঁটা লাভ কৰা প্ৰথম ভাৰতীয়।"
    }
   },
   {
@@ -67677,25 +67677,25 @@ module.exports = {
    "options": [
     {
      "en": "2019",
-     "as": "২০১৯"
+     "as": "2019"
     },
     {
      "en": "2011",
-     "as": "২০১১"
+     "as": "2011"
     },
     {
      "en": "2014",
-     "as": "২০১৪"
+     "as": "2014"
     },
     {
      "en": "2020",
-     "as": "২০২০"
+     "as": "2020"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Bhupen Hazarika was awarded the Bharat Ratna in 2019.",
-    "as": "ভূপেন হাজৰিকাক ২০১৯ চনত ভাৰত ৰত্ন প্ৰদান কৰা হৈছিল।"
+    "as": "ভূপেন হাজৰিকাক 2019 চনত ভাৰত ৰত্ন প্ৰদান কৰা হৈছিল।"
    }
   },
   {
@@ -67725,7 +67725,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Birendra Kumar Bhattacharya won the Jnanpith Award in 1979 for Mrityunjay.",
-    "as": "বীৰেন্দ্ৰ কুমাৰ ভট্টাচাৰ্যই ১৯৭৯ চনত মৃত্যুঞ্জয়ৰ বাবে জ্ঞানপীঠ বঁটা লাভ কৰিছিল।"
+    "as": "বীৰেন্দ্ৰ কুমাৰ ভট্টাচাৰ্যই 1979 চনত মৃত্যুঞ্জয়ৰ বাবে জ্ঞানপীঠ বঁটা লাভ কৰিছিল।"
    }
   },
   {
@@ -67755,7 +67755,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Sachin Tendulkar was the first sportsperson to receive the Bharat Ratna, in 2014.",
-    "as": "সচিন তেণ্ডুলকাৰ ২০১৪ চনত ভাৰত ৰত্ন লাভ কৰা প্ৰথম ক্ৰীড়াবিদ।"
+    "as": "সচিন তেণ্ডুলকাৰ 2014 চনত ভাৰত ৰত্ন লাভ কৰা প্ৰথম ক্ৰীড়াবিদ।"
    }
   },
   {
@@ -67785,7 +67785,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Bhupen Hazarika received the Dadasaheb Phalke Award in 1992.",
-    "as": "ভূপেন হাজৰিকাই ১৯৯২ চনত দাদাচাহেব ফাল্কে বঁটা লাভ কৰিছিল।"
+    "as": "ভূপেন হাজৰিকাই 1992 চনত দাদাচাহেব ফাল্কে বঁটা লাভ কৰিছিল।"
    }
   },
   {
@@ -67977,19 +67977,19 @@ module.exports = {
    "options": [
     {
      "en": "1980",
-     "as": "১৯৮০"
+     "as": "1980"
     },
     {
      "en": "1957",
-     "as": "১৯৫৭"
+     "as": "1957"
     },
     {
      "en": "1954",
-     "as": "১৯৫৪"
+     "as": "1954"
     },
     {
      "en": "1985",
-     "as": "১৯৮৫"
+     "as": "1985"
     }
    ],
    "correct": 2,
@@ -68157,19 +68157,19 @@ module.exports = {
    "options": [
     {
      "en": "1954",
-     "as": "১৯৫৪"
+     "as": "1954"
     },
     {
      "en": "1980",
-     "as": "১৯৮০"
+     "as": "1980"
     },
     {
      "en": "1950",
-     "as": "১৯৫০"
+     "as": "1950"
     },
     {
      "en": "1983",
-     "as": "১৯৮৩"
+     "as": "1983"
     }
    ],
    "correct": 0,
@@ -68337,19 +68337,19 @@ module.exports = {
    "options": [
     {
      "en": "1968",
-     "as": "১৯৬৮"
+     "as": "1968"
     },
     {
      "en": "1954",
-     "as": "১৯৫৪"
+     "as": "1954"
     },
     {
      "en": "1983",
-     "as": "১৯৮৩"
+     "as": "1983"
     },
     {
      "en": "1980",
-     "as": "১৯৮০"
+     "as": "1980"
     }
    ],
    "correct": 2,
@@ -68487,19 +68487,19 @@ module.exports = {
    "options": [
     {
      "en": "1969",
-     "as": "১৯৬৯"
+     "as": "1969"
     },
     {
      "en": "1957",
-     "as": "১৯৫৭"
+     "as": "1957"
     },
     {
      "en": "1950",
-     "as": "১৯৫০"
+     "as": "1950"
     },
     {
      "en": "1991",
-     "as": "১৯৯১"
+     "as": "1991"
     }
    ],
    "correct": 3,
@@ -68637,19 +68637,19 @@ module.exports = {
    "options": [
     {
      "en": "2011",
-     "as": "২০১১"
+     "as": "2011"
     },
     {
      "en": "1991",
-     "as": "১৯৯১"
+     "as": "1991"
     },
     {
      "en": "1980",
-     "as": "১৯৮০"
+     "as": "1980"
     },
     {
      "en": "1957",
-     "as": "১৯৫৭"
+     "as": "1957"
     }
    ],
    "correct": 0,
@@ -68817,19 +68817,19 @@ module.exports = {
    "options": [
     {
      "en": "1950",
-     "as": "১৯৫০"
+     "as": "1950"
     },
     {
      "en": "2019",
-     "as": "২০১৯"
+     "as": "2019"
     },
     {
      "en": "2010",
-     "as": "২০১০"
+     "as": "2010"
     },
     {
      "en": "1991",
-     "as": "১৯৯১"
+     "as": "1991"
     }
    ],
    "correct": 2,
@@ -68997,19 +68997,19 @@ module.exports = {
    "options": [
     {
      "en": "1954",
-     "as": "১৯৫৪"
+     "as": "1954"
     },
     {
      "en": "1980",
-     "as": "১৯৮০"
+     "as": "1980"
     },
     {
      "en": "1960",
-     "as": "১৯৬০"
+     "as": "1960"
     },
     {
      "en": "1952",
-     "as": "১৯৫২"
+     "as": "1952"
     }
    ],
    "correct": 0,
@@ -69177,19 +69177,19 @@ module.exports = {
    "options": [
     {
      "en": "1995",
-     "as": "১৯৯৫"
+     "as": "1995"
     },
     {
      "en": "1968",
-     "as": "১৯৬৮"
+     "as": "1968"
     },
     {
      "en": "1954",
-     "as": "১৯৫৪"
+     "as": "1954"
     },
     {
      "en": "1991",
-     "as": "১৯৯১"
+     "as": "1991"
     }
    ],
    "correct": 2,
@@ -69357,19 +69357,19 @@ module.exports = {
    "options": [
     {
      "en": "1950",
-     "as": "১৯৫০"
+     "as": "1950"
     },
     {
      "en": "1960",
-     "as": "১৯৬০"
+     "as": "1960"
     },
     {
      "en": "1952",
-     "as": "১৯৫২"
+     "as": "1952"
     },
     {
      "en": "2012",
-     "as": "২০১২"
+     "as": "2012"
     }
    ],
    "correct": 0,
@@ -69537,25 +69537,25 @@ module.exports = {
    "options": [
     {
      "en": "1952",
-     "as": "১৯৫২"
+     "as": "1952"
     },
     {
      "en": "1960",
-     "as": "১৯৬০"
+     "as": "1960"
     },
     {
      "en": "1950",
-     "as": "১৯৫০"
+     "as": "1950"
     },
     {
      "en": "1954",
-     "as": "১৯৫৪"
+     "as": "1954"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The Nau Sena Medal was instituted on 26 January 1960.",
-    "as": "নৌ সেনা মেডেল ১৯৬০ চনৰ ২৬ জানুৱাৰীত প্ৰৱৰ্তন কৰা হৈছিল।"
+    "as": "নৌ সেনা মেডেল 1960 চনৰ 26 জানুৱাৰীত প্ৰৱৰ্তন কৰা হৈছিল।"
    }
   },
   {
@@ -69717,15 +69717,15 @@ module.exports = {
    "options": [
     {
      "en": "1960",
-     "as": "১৯৬০"
+     "as": "1960"
     },
     {
      "en": "2019",
-     "as": "২০১৯"
+     "as": "2019"
     },
     {
      "en": "1954",
-     "as": "১৯৫৪"
+     "as": "1954"
     },
     {
      "en": "highest sports award",
@@ -69897,19 +69897,19 @@ module.exports = {
    "options": [
     {
      "en": "1950",
-     "as": "১৯৫০"
+     "as": "1950"
     },
     {
      "en": "1954",
-     "as": "১৯৫৪"
+     "as": "1954"
     },
     {
      "en": "1960",
-     "as": "১৯৬০"
+     "as": "1960"
     },
     {
      "en": "2010",
-     "as": "২০১০"
+     "as": "2010"
     }
    ],
    "correct": 2,
@@ -70077,19 +70077,19 @@ module.exports = {
    "options": [
     {
      "en": "1960",
-     "as": "১৯৬০"
+     "as": "1960"
     },
     {
      "en": "1954",
-     "as": "১৯৫৪"
+     "as": "1954"
     },
     {
      "en": "1986",
-     "as": "১৯৮৬"
+     "as": "1986"
     },
     {
      "en": "1950",
-     "as": "১৯৫০"
+     "as": "1950"
     }
    ],
    "correct": 0,
@@ -70257,19 +70257,19 @@ module.exports = {
    "options": [
     {
      "en": "2012",
-     "as": "২০১২"
+     "as": "2012"
     },
     {
      "en": "1980",
-     "as": "১৯৮০"
+     "as": "1980"
     },
     {
      "en": "1960",
-     "as": "১৯৬০"
+     "as": "1960"
     },
     {
      "en": "1950",
-     "as": "১৯৫০"
+     "as": "1950"
     }
    ],
    "correct": 2,
@@ -70437,19 +70437,19 @@ module.exports = {
    "options": [
     {
      "en": "1980",
-     "as": "১৯৮০"
+     "as": "1980"
     },
     {
      "en": "1950",
-     "as": "১৯৫০"
+     "as": "1950"
     },
     {
      "en": "1954",
-     "as": "১৯৫৪"
+     "as": "1954"
     },
     {
      "en": "1960",
-     "as": "১৯৬০"
+     "as": "1960"
     }
    ],
    "correct": 0,
@@ -70621,15 +70621,15 @@ module.exports = {
     },
     {
      "en": "1950",
-     "as": "১৯৫০"
+     "as": "1950"
     },
     {
      "en": "1980",
-     "as": "১৯৮০"
+     "as": "1980"
     },
     {
      "en": "1991",
-     "as": "১৯৯১"
+     "as": "1991"
     }
    ],
    "correct": 2,
@@ -70797,19 +70797,19 @@ module.exports = {
    "options": [
     {
      "en": "1980",
-     "as": "১৯৮০"
+     "as": "1980"
     },
     {
      "en": "2010",
-     "as": "২০১০"
+     "as": "2010"
     },
     {
      "en": "1952",
-     "as": "১৯৫২"
+     "as": "1952"
     },
     {
      "en": "1995",
-     "as": "১৯৯৫"
+     "as": "1995"
     }
    ],
    "correct": 0,
@@ -70977,19 +70977,19 @@ module.exports = {
    "options": [
     {
      "en": "1954",
-     "as": "১৯৫৪"
+     "as": "1954"
     },
     {
      "en": "1950",
-     "as": "১৯৫০"
+     "as": "1950"
     },
     {
      "en": "1957",
-     "as": "১৯৫৭"
+     "as": "1957"
     },
     {
      "en": "1958",
-     "as": "১৯৫৮"
+     "as": "1958"
     }
    ],
    "correct": 2,
@@ -71157,19 +71157,19 @@ module.exports = {
    "options": [
     {
      "en": "2019",
-     "as": "২০১৯"
+     "as": "2019"
     },
     {
      "en": "2011",
-     "as": "২০১১"
+     "as": "2011"
     },
     {
      "en": "1958",
-     "as": "১৯৫৮"
+     "as": "1958"
     },
     {
      "en": "1950",
-     "as": "১৯৫০"
+     "as": "1950"
     }
    ],
    "correct": 0,
@@ -71325,14 +71325,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Amartya Sen won the Nobel Prize in Economics in 1998.",
-    "as": "অমৰ্ত্য সেনে ১৯৯৮ চনত অৰ্থনীতিৰ নোবেল বঁটা লাভ কৰিছিল।"
+    "as": "অমৰ্ত্য সেনে 1998 চনত অৰ্থনীতিৰ নোবেল বঁটা লাভ কৰিছিল।"
    }
   },
   {
    "id": "awards-honours-291",
    "q": {
     "en": "Which Indian received the Nobel Peace Prize in 2014?",
-    "as": "২০১৪ চনত কোন ভাৰতীয়ই নবেল শান্তি বঁটা লাভ কৰিছিল?"
+    "as": "2014 চনত কোন ভাৰতীয়ই নবেল শান্তি বঁটা লাভ কৰিছিল?"
    },
    "options": [
     {
@@ -71355,7 +71355,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Kailash Satyarthi won the Nobel Peace Prize in 2014, shared with Malala Yousafzai.",
-    "as": "কৈলাশ সত্যাৰ্থীয়ে ২০১৪ চনত মালালা ইউছুফজাইৰ সৈতে শান্তিৰ নোবেল বঁটা লাভ কৰিছিল।"
+    "as": "কৈলাশ সত্যাৰ্থীয়ে 2014 চনত মালালা ইউছুফজাইৰ সৈতে শান্তিৰ নোবেল বঁটা লাভ কৰিছিল।"
    }
   },
   {
@@ -71397,25 +71397,25 @@ module.exports = {
    "options": [
     {
      "en": "1979",
-     "as": "১৯৭৯"
+     "as": "1979"
     },
     {
      "en": "1980",
-     "as": "১৯৮০"
+     "as": "1980"
     },
     {
      "en": "1985",
-     "as": "১৯৮৫"
+     "as": "1985"
     },
     {
      "en": "1975",
-     "as": "১৯৭৫"
+     "as": "1975"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Mother Teresa received the Nobel Peace Prize in 1979.",
-    "as": "মাদাৰ টেৰেছাই ১৯৭৯ চনত শান্তিৰ নোবেল বঁটা লাভ কৰিছিল।"
+    "as": "মাদাৰ টেৰেছাই 1979 চনত শান্তিৰ নোবেল বঁটা লাভ কৰিছিল।"
    }
   },
   {
@@ -71457,25 +71457,25 @@ module.exports = {
    "options": [
     {
      "en": "1920",
-     "as": "১৯২০"
+     "as": "1920"
     },
     {
      "en": "1945",
-     "as": "১৯৪৫"
+     "as": "1945"
     },
     {
      "en": "1930",
-     "as": "১৯৩০"
+     "as": "1930"
     },
     {
      "en": "1913",
-     "as": "১৯১৩"
+     "as": "1913"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "C. V. Raman received the Nobel Prize in Physics in 1930.",
-    "as": "চি. ভি. ৰমনে ১৯৩০ চনত পদাৰ্থবিজ্ঞানৰ নোবেল বঁটা লাভ কৰিছিল।"
+    "as": "চি. ভি. ৰমনে 1930 চনত পদাৰ্থবিজ্ঞানৰ নোবেল বঁটা লাভ কৰিছিল।"
    }
   },
   {
@@ -71535,7 +71535,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Ashapurna Devi was the first woman to win the Jnanpith Award, in 1976.",
-    "as": "অশাপূৰ্ণা দেৱী ১৯৭৬ চনত জ্ঞানপীঠ বঁটা লাভ কৰা প্ৰথম মহিলা।"
+    "as": "অশাপূৰ্ণা দেৱী 1976 চনত জ্ঞানপীঠ বঁটা লাভ কৰা প্ৰথম মহিলা।"
    }
   },
   {
@@ -71577,25 +71577,25 @@ module.exports = {
    "options": [
     {
      "en": "15 August",
-     "as": "১৫ আগষ্ট"
+     "as": "15 আগষ্ট"
     },
     {
      "en": "26 January",
-     "as": "২৬ জানুৱাৰী"
+     "as": "26 জানুৱাৰী"
     },
     {
      "en": "29 August",
-     "as": "২৯ আগষ্ট"
+     "as": "29 আগষ্ট"
     },
     {
      "en": "14 November",
-     "as": "১৪ নৱেম্বৰ"
+     "as": "14 নৱেম্বৰ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The National Sports Awards are presented on 29 August, Dhyan Chand's birthday.",
-    "as": "ৰাষ্ট্ৰীয় ক্ৰীড়া বঁটা ২৯ আগষ্টত, ধ্যানচান্দৰ জন্মদিনত প্ৰদান কৰা হয়।"
+    "as": "ৰাষ্ট্ৰীয় ক্ৰীড়া বঁটা 29 আগষ্টত, ধ্যানচান্দৰ জন্মদিনত প্ৰদান কৰা হয়।"
    }
   },
   {
@@ -71745,7 +71745,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Lal Bahadur Shastri was the first to receive the Bharat Ratna posthumously, in 1966.",
-    "as": "লাল বাহাদুৰ শাস্ত্ৰীয়ে ১৯৬৬ চনত মৰণোত্তৰভাৱে ভাৰত ৰত্ন লাভ কৰা প্ৰথম ব্যক্তি।"
+    "as": "লাল বাহাদুৰ শাস্ত্ৰীয়ে 1966 চনত মৰণোত্তৰভাৱে ভাৰত ৰত্ন লাভ কৰা প্ৰথম ব্যক্তি।"
    }
   },
   {
@@ -71775,7 +71775,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Jawaharlal Nehru was the first Prime Minister to receive the Bharat Ratna, in 1955.",
-    "as": "জৱাহৰলাল নেহৰু ১৯৫৫ চনত ভাৰত ৰত্ন লাভ কৰা প্ৰথম প্ৰধানমন্ত্ৰী।"
+    "as": "জৱাহৰলাল নেহৰু 1955 চনত ভাৰত ৰত্ন লাভ কৰা প্ৰথম প্ৰধানমন্ত্ৰী।"
    }
   },
   {
@@ -71805,7 +71805,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "C. V. Raman was the first scientist to receive the Bharat Ratna, in 1954.",
-    "as": "চি. ভি. ৰমন ১৯৫৪ চনত ভাৰত ৰত্ন লাভ কৰা প্ৰথম বিজ্ঞানী।"
+    "as": "চি. ভি. ৰমন 1954 চনত ভাৰত ৰত্ন লাভ কৰা প্ৰথম বিজ্ঞানী।"
    }
   },
   {
@@ -71835,7 +71835,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Julius Nyerere of Tanzania received the first Gandhi Peace Prize, in 1995.",
-    "as": "তাঞ্জানিয়াৰ জুলিয়াছ নিয়েৰেৰে ১৯৯৫ চনত প্ৰথম গান্ধী শান্তি বঁটা লাভ কৰিছিল।"
+    "as": "তাঞ্জানিয়াৰ জুলিয়াছ নিয়েৰেৰে 1995 চনত প্ৰথম গান্ধী শান্তি বঁটা লাভ কৰিছিল।"
    }
   },
   {
@@ -71967,25 +71967,25 @@ module.exports = {
    "options": [
     {
      "en": "2020",
-     "as": "২০২০"
+     "as": "2020"
     },
     {
      "en": "2022",
-     "as": "২০২২"
+     "as": "2022"
     },
     {
      "en": "2019",
-     "as": "২০১৯"
+     "as": "2019"
     },
     {
      "en": "2021",
-     "as": "২০২১"
+     "as": "2021"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Khel Ratna Award was renamed after Major Dhyan Chand in 2021.",
-    "as": "২০২১ চনত খেল ৰত্ন বঁটাৰ নাম মেজৰ ধ্যানচান্দৰ নামেৰে ৰখা হয়।"
+    "as": "2021 চনত খেল ৰত্ন বঁটাৰ নাম মেজৰ ধ্যানচান্দৰ নামেৰে ৰখা হয়।"
    }
   },
   {
@@ -72075,7 +72075,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "G. S. Randhawa was among the first recipients of the Arjuna Award, in 1961.",
-    "as": "জি. এছ. ৰণধাৱা ১৯৬১ চনত অৰ্জুন বঁটা লাভ কৰা প্ৰথমসকলৰ এজন আছিল।"
+    "as": "জি. এছ. ৰণধাৱা 1961 চনত অৰ্জুন বঁটা লাভ কৰা প্ৰথমসকলৰ এজন আছিল।"
    }
   }
  ],
@@ -72209,7 +72209,7 @@ module.exports = {
    "options": [
     {
      "en": "captaining India to the 1983 World Cup win",
-     "as": "১৯৮৩ চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
+     "as": "1983 চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
     },
     {
      "en": "his Olympic tennis medal",
@@ -72227,7 +72227,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Kapil Dev is known for captaining India to the 1983 World Cup win.",
-    "as": "কপিল দেৱ ১৯৮৩ চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়াৰ বাবে জনাজাত।"
+    "as": "কপিল দেৱ 1983 চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়াৰ বাবে জনাজাত।"
    }
   },
   {
@@ -72277,7 +72277,7 @@ module.exports = {
     },
     {
      "en": "captaining India to the 2011 World Cup win",
-     "as": "২০১১ চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
+     "as": "2011 চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
     },
     {
      "en": "his All England badminton title",
@@ -72287,7 +72287,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "M. S. Dhoni is known for captaining India to the 2011 World Cup win.",
-    "as": "এম এছ ধোনী ২০১১ চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়াৰ বাবে জনাজাত।"
+    "as": "এম এছ ধোনী 2011 চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়াৰ বাবে জনাজাত।"
    }
   },
   {
@@ -72401,7 +72401,7 @@ module.exports = {
     },
     {
      "en": "being the first to score 10,000 Test runs",
-     "as": "টেষ্টত ১০,০০০ ৰান কৰা প্ৰথমজন হোৱা"
+     "as": "টেষ্টত 10,000 ৰান কৰা প্ৰথমজন হোৱা"
     }
    ],
    "correct": 2,
@@ -72453,7 +72453,7 @@ module.exports = {
     },
     {
      "en": "captaining India to the 1983 World Cup win",
-     "as": "১৯৮৩ চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
+     "as": "1983 চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
     },
     {
      "en": "the Flying Sikh",
@@ -72517,7 +72517,7 @@ module.exports = {
     },
     {
      "en": "being the first to score 10,000 Test runs",
-     "as": "টেষ্টত ১০,০০০ ৰান কৰা প্ৰথমজন হোৱা"
+     "as": "টেষ্টত 10,000 ৰান কৰা প্ৰথমজন হোৱা"
     },
     {
      "en": "winning Olympic medals in badminton",
@@ -72527,7 +72527,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Sunil Gavaskar is known for being the first to score 10,000 Test runs.",
-    "as": "সুনীল গাভাস্কাৰ টেষ্টত ১০,০০০ ৰান কৰা প্ৰথমজন হোৱাৰ বাবে জনাজাত।"
+    "as": "সুনীল গাভাস্কাৰ টেষ্টত 10,000 ৰান কৰা প্ৰথমজন হোৱাৰ বাবে জনাজাত।"
    }
   },
   {
@@ -72701,7 +72701,7 @@ module.exports = {
     },
     {
      "en": "being the first to score 10,000 Test runs",
-     "as": "টেষ্টত ১০,০০০ ৰান কৰা প্ৰথমজন হোৱা"
+     "as": "টেষ্টত 10,000 ৰান কৰা প্ৰথমজন হোৱা"
     }
    ],
    "correct": 0,
@@ -72749,7 +72749,7 @@ module.exports = {
    "options": [
     {
      "en": "captaining India to the 2011 World Cup win",
-     "as": "২০১১ চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
+     "as": "2011 চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
     },
     {
      "en": "his fast bowling with an unorthodox action",
@@ -72989,7 +72989,7 @@ module.exports = {
    "options": [
     {
      "en": "captaining India to the 1983 World Cup win",
-     "as": "১৯৮৩ চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
+     "as": "1983 চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
     },
     {
      "en": "his classical batting technique",
@@ -73057,7 +73057,7 @@ module.exports = {
     },
     {
      "en": "captaining India to the 1983 World Cup win",
-     "as": "১৯৮৩ চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
+     "as": "1983 চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
     },
     {
      "en": "Indian football captaincy",
@@ -73211,7 +73211,7 @@ module.exports = {
     },
     {
      "en": "captaining India to the 1983 World Cup win",
-     "as": "১৯৮৩ চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
+     "as": "1983 চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
     }
    ],
    "correct": 1,
@@ -73267,7 +73267,7 @@ module.exports = {
     },
     {
      "en": "captaining India to the 2011 World Cup win",
-     "as": "২০১১ চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
+     "as": "2011 চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
     },
     {
      "en": "winning Olympic medals in badminton",
@@ -73593,7 +73593,7 @@ module.exports = {
     },
     {
      "en": "captaining India to the 2011 World Cup win",
-     "as": "২০১১ চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
+     "as": "2011 চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
     },
     {
      "en": "India's first Olympic boxing medal",
@@ -73601,7 +73601,7 @@ module.exports = {
     },
     {
      "en": "captaining India to the 1983 World Cup win",
-     "as": "১৯৮৩ চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
+     "as": "1983 চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
     }
    ],
    "correct": 2,
@@ -73623,7 +73623,7 @@ module.exports = {
     },
     {
      "en": "captaining India to the 1983 World Cup win",
-     "as": "১৯৮৩ চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
+     "as": "1983 চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
     },
     {
      "en": "the highest run scorer in international cricket",
@@ -73897,7 +73897,7 @@ module.exports = {
     },
     {
      "en": "captaining India to the 1983 World Cup win",
-     "as": "১৯৮৩ চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
+     "as": "1983 চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
     },
     {
      "en": "scoring the highest individual ODI score",
@@ -74103,7 +74103,7 @@ module.exports = {
     },
     {
      "en": "being the first to score 10,000 Test runs",
-     "as": "টেষ্টত ১০,০০০ ৰান কৰা প্ৰথমজন হোৱা"
+     "as": "টেষ্টত 10,000 ৰান কৰা প্ৰথমজন হোৱা"
     },
     {
      "en": "his two Olympic wrestling medals",
@@ -76139,25 +76139,25 @@ module.exports = {
    "options": [
     {
      "en": "1975",
-     "as": "১৯৭৫"
+     "as": "1975"
     },
     {
      "en": "1979",
-     "as": "১৯৭৯"
+     "as": "1979"
     },
     {
      "en": "2011",
-     "as": "২০১১"
+     "as": "2011"
     },
     {
      "en": "1983",
-     "as": "১৯৮৩"
+     "as": "1983"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "India won its first Cricket World Cup in 1983.",
-    "as": "ভাৰতে ১৯৮৩ চনত প্ৰথম ক্ৰিকেট বিশ্বকাপ জয় কৰিছিল।"
+    "as": "ভাৰতে 1983 চনত প্ৰথম ক্ৰিকেট বিশ্বকাপ জয় কৰিছিল।"
    }
   },
   {
@@ -76169,55 +76169,55 @@ module.exports = {
    "options": [
     {
      "en": "2011",
-     "as": "২০১১"
+     "as": "2011"
     },
     {
      "en": "2007",
-     "as": "২০০৭"
+     "as": "2007"
     },
     {
      "en": "2003",
-     "as": "২০০৩"
+     "as": "2003"
     },
     {
      "en": "1996",
-     "as": "১৯৯৬"
+     "as": "1996"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "India won its second Cricket World Cup in 2011.",
-    "as": "ভাৰতে ২০১১ চনত দ্বিতীয় ক্ৰিকেট বিশ্বকাপ জয় কৰিছিল।"
+    "as": "ভাৰতে 2011 চনত দ্বিতীয় ক্ৰিকেট বিশ্বকাপ জয় কৰিছিল।"
    }
   },
   {
    "id": "sports-138",
    "q": {
     "en": "In which year did India win the first T20 World Cup?",
-    "as": "ভাৰতে কিমান চনত প্ৰথম টি-২০ বিশ্বকাপ জয় কৰিছিল?"
+    "as": "ভাৰতে কিমান চনত প্ৰথম টি-20 বিশ্বকাপ জয় কৰিছিল?"
    },
    "options": [
     {
      "en": "2011",
-     "as": "২০১১"
+     "as": "2011"
     },
     {
      "en": "2007",
-     "as": "২০০৭"
+     "as": "2007"
     },
     {
      "en": "2014",
-     "as": "২০১৪"
+     "as": "2014"
     },
     {
      "en": "2009",
-     "as": "২০০৯"
+     "as": "2009"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "India won the first T20 World Cup in 2007.",
-    "as": "ভাৰতে ২০০৭ চনত প্ৰথম টি-২০ বিশ্বকাপ জয় কৰিছিল।"
+    "as": "ভাৰতে 2007 চনত প্ৰথম টি-20 বিশ্বকাপ জয় কৰিছিল।"
    }
   },
   {
@@ -76859,32 +76859,32 @@ module.exports = {
    "options": [
     {
      "en": "1896",
-     "as": "১৮৯৬"
+     "as": "1896"
     },
     {
      "en": "1920",
-     "as": "১৯২০"
+     "as": "1920"
     },
     {
      "en": "1928",
-     "as": "১৯২৮"
+     "as": "1928"
     },
     {
      "en": "1900",
-     "as": "১৯০০"
+     "as": "1900"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "India first participated in the Olympics in 1900.",
-    "as": "ভাৰতে ১৯০০ চনত প্ৰথমে অলিম্পিকত অংশগ্ৰহণ কৰিছিল।"
+    "as": "ভাৰতে 1900 চনত প্ৰথমে অলিম্পিকত অংশগ্ৰহণ কৰিছিল।"
    }
   },
   {
    "id": "sports-161",
    "q": {
     "en": "Which Indian sportsperson won a silver medal in the 2020 Olympics?",
-    "as": "২০২০ অলিম্পিকত কোন ভাৰতীয় খেলুৱৈয়ে ৰূপৰ পদক জয় কৰিছিল?"
+    "as": "2020 অলিম্পিকত কোন ভাৰতীয় খেলুৱৈয়ে ৰূপৰ পদক জয় কৰিছিল?"
    },
    "options": [
     {
@@ -76907,7 +76907,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Mirabai Chanu won a silver medal in weightlifting at the 2020 Olympics.",
-    "as": "মীৰাবাই চানুৱে ২০২০ অলিম্পিকত ভাৰউত্তোলনত ৰূপৰ পদক জয় কৰিছিল।"
+    "as": "মীৰাবাই চানুৱে 2020 অলিম্পিকত ভাৰউত্তোলনত ৰূপৰ পদক জয় কৰিছিল।"
    }
   },
   {
@@ -76987,7 +76987,7 @@ module.exports = {
     },
     {
      "en": "captaining India to the 1983 World Cup win",
-     "as": "১৯৮৩ চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
+     "as": "1983 চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
     },
     {
      "en": "Indian hockey captaincy",
@@ -77103,7 +77103,7 @@ module.exports = {
     },
     {
      "en": "captaining India to the 1983 World Cup win",
-     "as": "১৯৮৩ চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
+     "as": "1983 চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
     },
     {
      "en": "the Payyoli Express",
@@ -77159,7 +77159,7 @@ module.exports = {
    "options": [
     {
      "en": "being the first to score 10,000 Test runs",
-     "as": "টেষ্টত ১০,০০০ ৰান কৰা প্ৰথমজন হোৱা"
+     "as": "টেষ্টত 10,000 ৰান কৰা প্ৰথমজন হোৱা"
     },
     {
      "en": "Indian hockey defence",
@@ -77219,7 +77219,7 @@ module.exports = {
    "options": [
     {
      "en": "captaining India to the 2011 World Cup win",
-     "as": "২০১১ চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
+     "as": "2011 চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
     },
     {
      "en": "India's first individual Olympic gold",
@@ -77283,7 +77283,7 @@ module.exports = {
     },
     {
      "en": "Indian hockey in the 1950s",
-     "as": "১৯৫০ দশকত ভাৰতীয় হকী"
+     "as": "1950 দশকত ভাৰতীয় হকী"
     },
     {
      "en": "the Payyoli Express",
@@ -77297,7 +77297,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "K. D. Singh is known for Indian hockey in the 1950s.",
-    "as": "কে ডি সিং ১৯৫০ দশকত ভাৰতীয় হকীৰ বাবে জনাজাত।"
+    "as": "কে ডি সিং 1950 দশকত ভাৰতীয় হকীৰ বাবে জনাজাত।"
    }
   },
   {
@@ -77403,11 +77403,11 @@ module.exports = {
     },
     {
      "en": "captaining India to the 1975 World Cup",
-     "as": "১৯৭৫ বিশ্বকাপলৈ ভাৰতক নেতৃত্ব দিয়া"
+     "as": "1975 বিশ্বকাপলৈ ভাৰতক নেতৃত্ব দিয়া"
     },
     {
      "en": "being the first to score 10,000 Test runs",
-     "as": "টেষ্টত ১০,০০০ ৰান কৰা প্ৰথমজন হোৱা"
+     "as": "টেষ্টত 10,000 ৰান কৰা প্ৰথমজন হোৱা"
     },
     {
      "en": "her six world boxing titles",
@@ -77417,7 +77417,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Ajit Pal Singh is known for captaining India to the 1975 World Cup.",
-    "as": "অজিত পাল সিং ১৯৭৫ বিশ্বকাপলৈ ভাৰতক নেতৃত্ব দিয়াৰ বাবে জনাজাত।"
+    "as": "অজিত পাল সিং 1975 বিশ্বকাপলৈ ভাৰতক নেতৃত্ব দিয়াৰ বাবে জনাজাত।"
    }
   },
   {
@@ -77651,7 +77651,7 @@ module.exports = {
     },
     {
      "en": "captaining India to the 2011 World Cup win",
-     "as": "২০১১ চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
+     "as": "2011 চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
     }
    ],
    "correct": 1,
@@ -77699,7 +77699,7 @@ module.exports = {
    "options": [
     {
      "en": "captaining India to the 1983 World Cup win",
-     "as": "১৯৮৩ চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
+     "as": "1983 চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
     },
     {
      "en": "his Olympic tennis medal",
@@ -77759,7 +77759,7 @@ module.exports = {
    "options": [
     {
      "en": "being the first to score 10,000 Test runs",
-     "as": "টেষ্টত ১০,০০০ ৰান কৰা প্ৰথমজন হোৱা"
+     "as": "টেষ্টত 10,000 ৰান কৰা প্ৰথমজন হোৱা"
     },
     {
      "en": "Indian women's hockey goals",
@@ -78007,7 +78007,7 @@ module.exports = {
     },
     {
      "en": "captaining India to the 1983 World Cup win",
-     "as": "১৯৮৩ চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
+     "as": "1983 চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
     },
     {
      "en": "India's first individual Olympic medal in wrestling",
@@ -78153,7 +78153,7 @@ module.exports = {
     },
     {
      "en": "captaining India to the 1983 World Cup win",
-     "as": "১৯৮৩ চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
+     "as": "1983 চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
     },
     {
      "en": "her sprinting at world events",
@@ -78581,7 +78581,7 @@ module.exports = {
     },
     {
      "en": "being the first to score 10,000 Test runs",
-     "as": "টেষ্টত ১০,০০০ ৰান কৰা প্ৰথমজন হোৱা"
+     "as": "টেষ্টত 10,000 ৰান কৰা প্ৰথমজন হোৱা"
     }
    ],
    "correct": 0,
@@ -78663,11 +78663,11 @@ module.exports = {
     },
     {
      "en": "being the first to score 10,000 Test runs",
-     "as": "টেষ্টত ১০,০০০ ৰান কৰা প্ৰথমজন হোৱা"
+     "as": "টেষ্টত 10,000 ৰান কৰা প্ৰথমজন হোৱা"
     },
     {
      "en": "captaining India to the 2011 World Cup win",
-     "as": "২০১১ চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
+     "as": "2011 চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
     },
     {
      "en": "his doubles tennis titles",
@@ -78783,7 +78783,7 @@ module.exports = {
     },
     {
      "en": "captaining India to the 2011 World Cup win",
-     "as": "২০১১ চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
+     "as": "2011 চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
     },
     {
      "en": "his batting records in modern cricket",
@@ -79263,7 +79263,7 @@ module.exports = {
     },
     {
      "en": "captaining India to the 1983 World Cup win",
-     "as": "১৯৮৩ চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
+     "as": "1983 চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
     },
     {
      "en": "his two Olympic wrestling medals",
@@ -79623,7 +79623,7 @@ module.exports = {
     },
     {
      "en": "captaining India to the 2011 World Cup win",
-     "as": "২০১১ চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
+     "as": "2011 চনৰ বিশ্বকাপ জয়লৈ ভাৰতক নেতৃত্ব দিয়া"
     },
     {
      "en": "India's first individual Olympic gold",
@@ -81269,32 +81269,32 @@ module.exports = {
    "options": [
     {
      "en": "248",
-     "as": "২৪৮"
+     "as": "248"
     },
     {
      "en": "183",
-     "as": "১৮৩"
+     "as": "183"
     },
     {
      "en": "264",
-     "as": "২৬৪"
+     "as": "264"
     },
     {
      "en": "200",
-     "as": "২০০"
+     "as": "200"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Rohit Sharma's 264 is the highest individual ODI score.",
-    "as": "ৰোহিত শৰ্মাৰ ২৬৪ এদিনীয়াত সৰ্বোচ্চ ব্যক্তিগত ৰান।"
+    "as": "ৰোহিত শৰ্মাৰ 264 এদিনীয়াত সৰ্বোচ্চ ব্যক্তিগত ৰান।"
    }
   },
   {
    "id": "sports-308",
    "q": {
     "en": "Which Indian cricketer has scored 100 international centuries?",
-    "as": "কোন ভাৰতীয় ক্ৰিকেটাৰে ১০০ আন্তৰ্জাতিক শতক কৰিছে?"
+    "as": "কোন ভাৰতীয় ক্ৰিকেটাৰে 100 আন্তৰ্জাতিক শতক কৰিছে?"
    },
    "options": [
     {
@@ -81317,7 +81317,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Sachin Tendulkar scored 100 international centuries.",
-    "as": "সচিন তেন্দুলকাৰে ১০০ আন্তৰ্জাতিক শতক কৰিছিল।"
+    "as": "সচিন তেন্দুলকাৰে 100 আন্তৰ্জাতিক শতক কৰিছিল।"
    }
   },
   {
@@ -81329,25 +81329,25 @@ module.exports = {
    "options": [
     {
      "en": "1983",
-     "as": "১৯৮৩"
+     "as": "1983"
     },
     {
      "en": "1975",
-     "as": "১৯৭৫"
+     "as": "1975"
     },
     {
      "en": "1987",
-     "as": "১৯৮৭"
+     "as": "1987"
     },
     {
      "en": "2011",
-     "as": "২০১১"
+     "as": "2011"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "India won the 1983 World Cup under Kapil Dev.",
-    "as": "কপিল দেৱৰ নেতৃত্বত ভাৰতে ১৯৮৩ বিশ্বকাপ জয় কৰিছিল।"
+    "as": "কপিল দেৱৰ নেতৃত্বত ভাৰতে 1983 বিশ্বকাপ জয় কৰিছিল।"
    }
   },
   {
@@ -81359,25 +81359,25 @@ module.exports = {
    "options": [
     {
      "en": "2003",
-     "as": "২০০৩"
+     "as": "2003"
     },
     {
      "en": "2011",
-     "as": "২০১১"
+     "as": "2011"
     },
     {
      "en": "2007",
-     "as": "২০০৭"
+     "as": "2007"
     },
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "India won the 2011 World Cup under M. S. Dhoni.",
-    "as": "এম এছ ধোনীৰ নেতৃত্বত ভাৰতে ২০১১ বিশ্বকাপ জয় কৰিছিল।"
+    "as": "এম এছ ধোনীৰ নেতৃত্বত ভাৰতে 2011 বিশ্বকাপ জয় কৰিছিল।"
    }
   },
   {
@@ -81419,25 +81419,25 @@ module.exports = {
    "options": [
     {
      "en": "2009",
-     "as": "২০০৯"
+     "as": "2009"
     },
     {
      "en": "2007",
-     "as": "২০০৭"
+     "as": "2007"
     },
     {
      "en": "2010",
-     "as": "২০১০"
+     "as": "2010"
     },
     {
      "en": "2008",
-     "as": "২০০৮"
+     "as": "2008"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The Indian Premier League started in 2008.",
-    "as": "ইণ্ডিয়ান প্ৰিমিয়াৰ লীগ ২০০৮ চনত আৰম্ভ হৈছিল।"
+    "as": "ইণ্ডিয়ান প্ৰিমিয়াৰ লীগ 2008 চনত আৰম্ভ হৈছিল।"
    }
   },
   {
@@ -81504,7 +81504,7 @@ module.exports = {
    "id": "sports-315",
    "q": {
     "en": "Which city hosted the 2016 Summer Olympics?",
-    "as": "২০১৬ গ্ৰীষ্মকালীন অলিম্পিক কোন চহৰে আয়োজন কৰিছিল?"
+    "as": "2016 গ্ৰীষ্মকালীন অলিম্পিক কোন চহৰে আয়োজন কৰিছিল?"
    },
    "options": [
     {
@@ -81527,14 +81527,14 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Rio de Janeiro hosted the 2016 Summer Olympics.",
-    "as": "ৰিঅ' ডি জেনেৰোৱে ২০১৬ গ্ৰীষ্মকালীন অলিম্পিক আয়োজন কৰিছিল।"
+    "as": "ৰিঅ' ডি জেনেৰোৱে 2016 গ্ৰীষ্মকালীন অলিম্পিক আয়োজন কৰিছিল।"
    }
   },
   {
    "id": "sports-316",
    "q": {
     "en": "Which city hosted the 2012 Summer Olympics?",
-    "as": "২০১২ গ্ৰীষ্মকালীন অলিম্পিক কোন চহৰে আয়োজন কৰিছিল?"
+    "as": "2012 গ্ৰীষ্মকালীন অলিম্পিক কোন চহৰে আয়োজন কৰিছিল?"
    },
    "options": [
     {
@@ -81557,14 +81557,14 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "London hosted the 2012 Summer Olympics.",
-    "as": "লণ্ডনে ২০১২ গ্ৰীষ্মকালীন অলিম্পিক আয়োজন কৰিছিল।"
+    "as": "লণ্ডনে 2012 গ্ৰীষ্মকালীন অলিম্পিক আয়োজন কৰিছিল।"
    }
   },
   {
    "id": "sports-317",
    "q": {
     "en": "Which city hosted the 2008 Summer Olympics?",
-    "as": "২০০৮ গ্ৰীষ্মকালীন অলিম্পিক কোন চহৰে আয়োজন কৰিছিল?"
+    "as": "2008 গ্ৰীষ্মকালীন অলিম্পিক কোন চহৰে আয়োজন কৰিছিল?"
    },
    "options": [
     {
@@ -81587,7 +81587,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Beijing hosted the 2008 Summer Olympics.",
-    "as": "বেইজিঙে ২০০৮ গ্ৰীষ্মকালীন অলিম্পিক আয়োজন কৰিছিল।"
+    "as": "বেইজিঙে 2008 গ্ৰীষ্মকালীন অলিম্পিক আয়োজন কৰিছিল।"
    }
   },
   {
@@ -83821,25 +83821,25 @@ module.exports = {
    "options": [
     {
      "en": "82 degrees East",
-     "as": "৮২ ডিগ্ৰী পূব"
+     "as": "82 ডিগ্ৰী পূব"
     },
     {
      "en": "80 degrees East",
-     "as": "৮০ ডিগ্ৰী পূব"
+     "as": "80 ডিগ্ৰী পূব"
     },
     {
      "en": "82 degrees 30 minutes East",
-     "as": "৮২ ডিগ্ৰী ৩০ মিনিট পূব"
+     "as": "82 ডিগ্ৰী 30 মিনিট পূব"
     },
     {
      "en": "83 degrees East",
-     "as": "৮৩ ডিগ্ৰী পূব"
+     "as": "83 ডিগ্ৰী পূব"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The standard meridian of India is 82 degrees 30 minutes East.",
-    "as": "ভাৰতৰ মানক মধ্যৰেখা ৮২ ডিগ্ৰী ৩০ মিনিট পূব।"
+    "as": "ভাৰতৰ মানক মধ্যৰেখা 82 ডিগ্ৰী 30 মিনিট পূব।"
    }
   },
   {
@@ -83851,25 +83851,25 @@ module.exports = {
    "options": [
     {
      "en": "6 hours",
-     "as": "৬ ঘণ্টা"
+     "as": "6 ঘণ্টা"
     },
     {
      "en": "5 hours",
-     "as": "৫ ঘণ্টা"
+     "as": "5 ঘণ্টা"
     },
     {
      "en": "4 hours 30 minutes",
-     "as": "৪ ঘণ্টা ৩০ মিনিট"
+     "as": "4 ঘণ্টা 30 মিনিট"
     },
     {
      "en": "5 hours 30 minutes",
-     "as": "৫ ঘণ্টা ৩০ মিনিট"
+     "as": "5 ঘণ্টা 30 মিনিট"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Indian Standard Time is 5 hours 30 minutes ahead of GMT.",
-    "as": "ভাৰতীয় মানক সময় গ্ৰীনউইচ মানক সময়তকৈ ৫ ঘণ্টা ৩০ মিনিট আগত।"
+    "as": "ভাৰতীয় মানক সময় গ্ৰীনউইচ মানক সময়তকৈ 5 ঘণ্টা 30 মিনিট আগত।"
    }
   },
   {
@@ -86769,7 +86769,7 @@ module.exports = {
     },
     {
      "en": "K2",
-     "as": "কে-২"
+     "as": "কে-2"
     },
     {
      "en": "Mount Everest",
@@ -89179,7 +89179,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Assam has the shortest border with Bangladesh at about 262 km, shorter than the 318 km of Mizoram.",
-    "as": "অসমৰ বাংলাদেশৰ সৈতে আটাইতকৈ চুটি সীমা, প্ৰায় ২৬২ কিমি; মিজোৰামৰ ৩১৮ কিমি।"
+    "as": "অসমৰ বাংলাদেশৰ সৈতে আটাইতকৈ চুটি সীমা, প্ৰায় 262 কিমি; মিজোৰামৰ 318 কিমি।"
    }
   },
   {
@@ -89479,7 +89479,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "As of 2025 India has fifty-eight tiger reserves.",
-    "as": "২০২৫ চনলৈ ভাৰতত অঠাৱন্নটা ব্যাঘ্ৰ প্ৰকল্প আছে।"
+    "as": "2025 চনলৈ ভাৰতত অঠাৱন্নটা ব্যাঘ্ৰ প্ৰকল্প আছে।"
    }
   },
   {
@@ -91683,25 +91683,25 @@ module.exports = {
    "options": [
     {
      "en": "Rs 1,000",
-     "as": "১০০০ টকা"
+     "as": "1000 টকা"
     },
     {
      "en": "Rs 1,250",
-     "as": "১২৫০ টকা"
+     "as": "1250 টকা"
     },
     {
      "en": "Rs 2,000",
-     "as": "২০০০ টকা"
+     "as": "2000 টকা"
     },
     {
      "en": "Rs 830",
-     "as": "৮৩০ টকা"
+     "as": "830 টকা"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Under Orunodoi a monthly assistance of Rs 1,250 is provided.",
-    "as": "অৰুণোদইত মাহেকীয়া ১২৫০ টকা সহায় দিয়া হয়।"
+    "as": "অৰুণোদইত মাহেকীয়া 1250 টকা সহায় দিয়া হয়।"
    }
   },
   {
@@ -91798,7 +91798,7 @@ module.exports = {
    "id": "assam-india-current-affairs-007",
    "q": {
     "en": "Which historic site of Assam received UNESCO World Heritage status in 2024?",
-    "as": "অসমৰ কোন ঐতিহাসিক স্থানে ২০২৪ চনত ইউনেস্কো বিশ্ব ঐতিহ্যৰ স্বীকৃতি লাভ কৰিছিল?"
+    "as": "অসমৰ কোন ঐতিহাসিক স্থানে 2024 চনত ইউনেস্কো বিশ্ব ঐতিহ্যৰ স্বীকৃতি লাভ কৰিছিল?"
    },
    "options": [
     {
@@ -91821,7 +91821,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The Moidams of Charaideo were inscribed as a UNESCO World Heritage Site in 2024.",
-    "as": "চৰাইদেউৰ মৈদাম ২০২৪ চনত ইউনেস্কো বিশ্ব ঐতিহ্য স্থান হিচাপে স্বীকৃত হয়।"
+    "as": "চৰাইদেউৰ মৈদাম 2024 চনত ইউনেস্কো বিশ্ব ঐতিহ্য স্থান হিচাপে স্বীকৃত হয়।"
    }
   },
   {
@@ -92098,7 +92098,7 @@ module.exports = {
    "id": "assam-india-current-affairs-017",
    "q": {
     "en": "Which boxer from Assam won a bronze medal at the Tokyo Olympics 2020?",
-    "as": "টকিঅ' অলিম্পিক ২০২০ ত অসমৰ কোন বক্সাৰে ব্ৰঞ্জৰ পদক লাভ কৰিছিল?"
+    "as": "টকিঅ' অলিম্পিক 2020 ত অসমৰ কোন বক্সাৰে ব্ৰঞ্জৰ পদক লাভ কৰিছিল?"
    },
    "options": [
     {
@@ -92121,7 +92121,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Lovlina Borgohain won a bronze medal in the women's welterweight boxing event at the Tokyo Olympics 2020.",
-    "as": "লাভলীনা বৰগোহাঁই টকিঅ' অলিম্পিক ২০২০ ত মহিলাৰ ৱেলটাৰৱেইট বক্সিঙত ব্ৰঞ্জৰ পদক লাভ কৰিছিল।"
+    "as": "লাভলীনা বৰগোহাঁই টকিঅ' অলিম্পিক 2020 ত মহিলাৰ ৱেলটাৰৱেইট বক্সিঙত ব্ৰঞ্জৰ পদক লাভ কৰিছিল।"
    }
   },
   {
@@ -92278,7 +92278,7 @@ module.exports = {
    "id": "assam-india-current-affairs-023",
    "q": {
     "en": "Which Assamese city hosted the Advantage Assam Global Investors Summit 2.0?",
-    "as": "কোন অসমীয়া চহৰে এডভাণ্টেজ অসম গ্ল'বেল ইনভেষ্টৰছ ছামিট ২.০ আয়োজন কৰিছিল?"
+    "as": "কোন অসমীয়া চহৰে এডভাণ্টেজ অসম গ্ল'বেল ইনভেষ্টৰছ ছামিট 2.0 আয়োজন কৰিছিল?"
    },
    "options": [
     {
@@ -92301,7 +92301,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "The Advantage Assam Global Investors Summit 2.0 was held in Guwahati.",
-    "as": "এডভাণ্টেজ অসম গ্ল'বেল ইনভেষ্টৰছ ছামিট ২.০ গুৱাহাটীত অনুষ্ঠিত হৈছিল।"
+    "as": "এডভাণ্টেজ অসম গ্ল'বেল ইনভেষ্টৰছ ছামিট 2.0 গুৱাহাটীত অনুষ্ঠিত হৈছিল।"
    }
   },
   {
@@ -93268,7 +93268,7 @@ module.exports = {
    "id": "assam-india-current-affairs-056",
    "q": {
     "en": "Who is the Chairman of the 16th Finance Commission of India?",
-    "as": "ভাৰতৰ ১৬ সংখ্যক বিত্ত আয়োগৰ অধ্যক্ষ কোন?"
+    "as": "ভাৰতৰ 16 সংখ্যক বিত্ত আয়োগৰ অধ্যক্ষ কোন?"
    },
    "options": [
     {
@@ -93291,7 +93291,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Dr. Arvind Panagariya is the Chairman of the 16th Finance Commission.",
-    "as": "ড° অৰবিন্দ পনগৰিয়া ১৬ সংখ্যক বিত্ত আয়োগৰ অধ্যক্ষ।"
+    "as": "ড° অৰবিন্দ পনগৰিয়া 16 সংখ্যক বিত্ত আয়োগৰ অধ্যক্ষ।"
    }
   },
   {
@@ -93303,25 +93303,25 @@ module.exports = {
    "options": [
     {
      "en": "Article 280",
-     "as": "অনুচ্ছেদ ২৮০"
+     "as": "অনুচ্ছেদ 280"
     },
     {
      "en": "Article 370",
-     "as": "অনুচ্ছেদ ৩৭০"
+     "as": "অনুচ্ছেদ 370"
     },
     {
      "en": "Article 356",
-     "as": "অনুচ্ছেদ ৩৫৬"
+     "as": "অনুচ্ছেদ 356"
     },
     {
      "en": "Article 324",
-     "as": "অনুচ্ছেদ ৩২৪"
+     "as": "অনুচ্ছেদ 324"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The Finance Commission is constituted under Article 280.",
-    "as": "বিত্ত আয়োগ অনুচ্ছেদ ২৮০ ৰ অধীনত গঠন কৰা হয়।"
+    "as": "বিত্ত আয়োগ অনুচ্ছেদ 280 ৰ অধীনত গঠন কৰা হয়।"
    }
   },
   {
@@ -93333,25 +93333,25 @@ module.exports = {
    "options": [
     {
      "en": "25 per cent",
-     "as": "২৫ শতাংশ"
+     "as": "25 শতাংশ"
     },
     {
      "en": "33 per cent",
-     "as": "৩৩ শতাংশ"
+     "as": "33 শতাংশ"
     },
     {
      "en": "50 per cent",
-     "as": "৫০ শতাংশ"
+     "as": "50 শতাংশ"
     },
     {
      "en": "40 per cent",
-     "as": "৪০ শতাংশ"
+     "as": "40 শতাংশ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The Act provides 33 per cent reservation for women in legislatures.",
-    "as": "আইনে বিধানসভাত মহিলাৰ বাবে ৩৩ শতাংশ সংৰক্ষণ প্ৰদান কৰে।"
+    "as": "আইনে বিধানসভাত মহিলাৰ বাবে 33 শতাংশ সংৰক্ষণ প্ৰদান কৰে।"
    }
   },
   {
@@ -93393,32 +93393,32 @@ module.exports = {
    "options": [
     {
      "en": "Section 144 of CrPC",
-     "as": "চিআৰপিচিৰ ধাৰা ১৪৪"
+     "as": "চিআৰপিচিৰ ধাৰা 144"
     },
     {
      "en": "Section 124A of IPC",
-     "as": "আইপিচিৰ ধাৰা ১২৪এ"
+     "as": "আইপিচিৰ ধাৰা 124এ"
     },
     {
      "en": "Section 302 of IPC",
-     "as": "আইপিচিৰ ধাৰা ৩০২"
+     "as": "আইপিচিৰ ধাৰা 302"
     },
     {
      "en": "Section 152 of BNS",
-     "as": "বিএনএছৰ ধাৰা ১৫২"
+     "as": "বিএনএছৰ ধাৰা 152"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Section 152 of the BNS replaced the old sedition section.",
-    "as": "বিএনএছৰ ধাৰা ১৫২ য়ে পুৰণি দেশদ্ৰোহ ধাৰাৰ ঠাই লৈছিল।"
+    "as": "বিএনএছৰ ধাৰা 152 য়ে পুৰণি দেশদ্ৰোহ ধাৰাৰ ঠাই লৈছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-061",
    "q": {
     "en": "The rules of which act were notified in 2024 to grant citizenship?",
-    "as": "২০২৪ চনত কোন আইনৰ নিয়ম নাগৰিকত্ব প্ৰদানৰ বাবে অধিসূচিত কৰা হৈছিল?"
+    "as": "2024 চনত কোন আইনৰ নিয়ম নাগৰিকত্ব প্ৰদানৰ বাবে অধিসূচিত কৰা হৈছিল?"
    },
    "options": [
     {
@@ -93427,7 +93427,7 @@ module.exports = {
     },
     {
      "en": "Citizenship Act 1955",
-     "as": "নাগৰিকত্ব আইন ১৯৫৫"
+     "as": "নাগৰিকত্ব আইন 1955"
     },
     {
      "en": "Citizenship (Amendment) Act",
@@ -93441,7 +93441,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The rules of the Citizenship (Amendment) Act were notified in 2024.",
-    "as": "নাগৰিকত্ব (সংশোধনী) আইনৰ নিয়ম ২০২৪ চনত অধিসূচিত কৰা হৈছিল।"
+    "as": "নাগৰিকত্ব (সংশোধনী) আইনৰ নিয়ম 2024 চনত অধিসূচিত কৰা হৈছিল।"
    }
   },
   {
@@ -93453,55 +93453,55 @@ module.exports = {
    "options": [
     {
      "en": "22 January 2024",
-     "as": "২২ জানুৱাৰী ২০২৪"
+     "as": "22 জানুৱাৰী 2024"
     },
     {
      "en": "15 August 2024",
-     "as": "১৫ আগষ্ট ২০২৪"
+     "as": "15 আগষ্ট 2024"
     },
     {
      "en": "22 January 2023",
-     "as": "২২ জানুৱাৰী ২০২৩"
+     "as": "22 জানুৱাৰী 2023"
     },
     {
      "en": "5 August 2020",
-     "as": "৫ আগষ্ট ২০২০"
+     "as": "5 আগষ্ট 2020"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The Ram Mandir Pran Pratishtha was held on 22 January 2024.",
-    "as": "ৰাম মন্দিৰ প্ৰাণ প্ৰতিষ্ঠা ২২ জানুৱাৰী ২০২৪ ত অনুষ্ঠিত হৈছিল।"
+    "as": "ৰাম মন্দিৰ প্ৰাণ প্ৰতিষ্ঠা 22 জানুৱাৰী 2024 ত অনুষ্ঠিত হৈছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-063",
    "q": {
     "en": "The Supreme Court upheld the abrogation of Article 370 in which year?",
-    "as": "সৰ্বোচ্চ ন্যায়ালয়ে অনুচ্ছেদ ৩৭০ বাতিলকৰণ কিমান চনত বহাল ৰাখিছিল?"
+    "as": "সৰ্বোচ্চ ন্যায়ালয়ে অনুচ্ছেদ 370 বাতিলকৰণ কিমান চনত বহাল ৰাখিছিল?"
    },
    "options": [
     {
      "en": "2023",
-     "as": "২০২৩"
+     "as": "2023"
     },
     {
      "en": "2021",
-     "as": "২০২১"
+     "as": "2021"
     },
     {
      "en": "2019",
-     "as": "২০১৯"
+     "as": "2019"
     },
     {
      "en": "2024",
-     "as": "২০২৪"
+     "as": "2024"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The Supreme Court upheld the abrogation of Article 370 in 2023.",
-    "as": "সৰ্বোচ্চ ন্যায়ালয়ে ২০২৩ চনত অনুচ্ছেদ ৩৭০ বাতিলকৰণ বহাল ৰাখিছিল।"
+    "as": "সৰ্বোচ্চ ন্যায়ালয়ে 2023 চনত অনুচ্ছেদ 370 বাতিলকৰণ বহাল ৰাখিছিল।"
    }
   },
   {
@@ -93538,7 +93538,7 @@ module.exports = {
    "id": "assam-india-current-affairs-065",
    "q": {
     "en": "Which mission aims to make India a developed nation by 2047?",
-    "as": "কোন অভিযানে ২০৪৭ চনৰ ভিতৰত ভাৰতক উন্নত ৰাষ্ট্ৰ কৰাৰ লক্ষ্য ৰাখে?"
+    "as": "কোন অভিযানে 2047 চনৰ ভিতৰত ভাৰতক উন্নত ৰাষ্ট্ৰ কৰাৰ লক্ষ্য ৰাখে?"
    },
    "options": [
     {
@@ -93551,7 +93551,7 @@ module.exports = {
     },
     {
      "en": "Viksit Bharat 2047",
-     "as": "বিকসিত ভাৰত ২০৪৭"
+     "as": "বিকসিত ভাৰত 2047"
     },
     {
      "en": "Make in India",
@@ -93561,7 +93561,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Viksit Bharat 2047 aims to make India a developed nation by 2047.",
-    "as": "বিকসিত ভাৰত ২০৪৭ য়ে ২০৪৭ চনৰ ভিতৰত ভাৰতক উন্নত ৰাষ্ট্ৰ কৰাৰ লক্ষ্য ৰাখে।"
+    "as": "বিকসিত ভাৰত 2047 য়ে 2047 চনৰ ভিতৰত ভাৰতক উন্নত ৰাষ্ট্ৰ কৰাৰ লক্ষ্য ৰাখে।"
    }
   },
   {
@@ -93598,7 +93598,7 @@ module.exports = {
    "id": "assam-india-current-affairs-067",
    "q": {
     "en": "Which new high-level committee was constituted in 2026 to reform the banking sector?",
-    "as": "২০২৬ চনত বেংকিং খণ্ডৰ সংস্কাৰৰ বাবে কোন নতুন উচ্চ পৰ্যায়ৰ সমিতি গঠন কৰা হৈছিল?"
+    "as": "2026 চনত বেংকিং খণ্ডৰ সংস্কাৰৰ বাবে কোন নতুন উচ্চ পৰ্যায়ৰ সমিতি গঠন কৰা হৈছিল?"
    },
    "options": [
     {
@@ -93621,7 +93621,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "A High-Level Committee on Banking for Viksit Bharat was constituted in 2026.",
-    "as": "বিকসিত ভাৰতৰ বাবে বেংকিং উচ্চ পৰ্যায়ৰ সমিতি ২০২৬ চনত গঠন কৰা হৈছিল।"
+    "as": "বিকসিত ভাৰতৰ বাবে বেংকিং উচ্চ পৰ্যায়ৰ সমিতি 2026 চনত গঠন কৰা হৈছিল।"
    }
   },
   {
@@ -93658,7 +93658,7 @@ module.exports = {
    "id": "assam-india-current-affairs-069",
    "q": {
     "en": "Which ministry launched the Tobacco-Free Youth Campaign 4.0?",
-    "as": "কোন মন্ত্ৰালয়ে ট'বেক' মুক্ত যুৱ অভিযান ৪.০ আৰম্ভ কৰিছিল?"
+    "as": "কোন মন্ত্ৰালয়ে ট'বেক' মুক্ত যুৱ অভিযান 4.0 আৰম্ভ কৰিছিল?"
    },
    "options": [
     {
@@ -93681,7 +93681,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The Ministry of Health and Family Welfare launched TFYC 4.0.",
-    "as": "স্বাস্থ্য আৰু পৰিয়াল কল্যাণ মন্ত্ৰালয়ে টিএফৱাইচি ৪.০ আৰম্ভ কৰিছিল।"
+    "as": "স্বাস্থ্য আৰু পৰিয়াল কল্যাণ মন্ত্ৰালয়ে টিএফৱাইচি 4.0 আৰম্ভ কৰিছিল।"
    }
   },
   {
@@ -93718,7 +93718,7 @@ module.exports = {
    "id": "assam-india-current-affairs-071",
    "q": {
     "en": "Who chaired the 54th PRAGATI meeting in 2026?",
-    "as": "২০২৬ চনত ৫৪ সংখ্যক প্ৰগাতি বৈঠকৰ অধ্যক্ষতা কোনে কৰিছিল?"
+    "as": "2026 চনত 54 সংখ্যক প্ৰগাতি বৈঠকৰ অধ্যক্ষতা কোনে কৰিছিল?"
    },
    "options": [
     {
@@ -93741,14 +93741,14 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Prime Minister Narendra Modi chaired the 54th PRAGATI meeting.",
-    "as": "প্ৰধানমন্ত্ৰী নৰেন্দ্ৰ মোদীয়ে ৫৪ সংখ্যক প্ৰগাতি বৈঠকৰ অধ্যক্ষতা কৰিছিল।"
+    "as": "প্ৰধানমন্ত্ৰী নৰেন্দ্ৰ মোদীয়ে 54 সংখ্যক প্ৰগাতি বৈঠকৰ অধ্যক্ষতা কৰিছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-072",
    "q": {
     "en": "Which state's museum ranked ninth among the world's best museums in 2026?",
-    "as": "২০২৬ চনত কোন ৰাজ্যৰ সংগ্ৰহালয়ে বিশ্বৰ শ্ৰেষ্ঠ সংগ্ৰহালয়ৰ ভিতৰত নৱম স্থান লাভ কৰিছিল?"
+    "as": "2026 চনত কোন ৰাজ্যৰ সংগ্ৰহালয়ে বিশ্বৰ শ্ৰেষ্ঠ সংগ্ৰহালয়ৰ ভিতৰত নৱম স্থান লাভ কৰিছিল?"
    },
    "options": [
     {
@@ -93771,14 +93771,14 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The Bihar Museum ranked ninth in the 2026 world museum list.",
-    "as": "বিহাৰ সংগ্ৰহালয়ে ২০২৬ চনৰ বিশ্ব সংগ্ৰহালয় তালিকাত নৱম স্থান লাভ কৰিছিল।"
+    "as": "বিহাৰ সংগ্ৰহালয়ে 2026 চনৰ বিশ্ব সংগ্ৰহালয় তালিকাত নৱম স্থান লাভ কৰিছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-073",
    "q": {
     "en": "Which three Indian sites joined the UNESCO World Heritage Tentative List in 2026?",
-    "as": "২০২৬ চনত কোন তিনিটা ভাৰতীয় স্থান ইউনেস্কো বিশ্ব ঐতিহ্য সাম্ভাব্য তালিকাত যোগ হৈছিল?"
+    "as": "2026 চনত কোন তিনিটা ভাৰতীয় স্থান ইউনেস্কো বিশ্ব ঐতিহ্য সাম্ভাব্য তালিকাত যোগ হৈছিল?"
    },
    "options": [
     {
@@ -93808,7 +93808,7 @@ module.exports = {
    "id": "assam-india-current-affairs-074",
    "q": {
     "en": "Which union minister launched the Tobacco-Free Youth Campaign 4.0?",
-    "as": "কোন কেন্দ্ৰীয় মন্ত্ৰীয়ে ট'বেক' মুক্ত যুৱ অভিযান ৪.০ আৰম্ভ কৰিছিল?"
+    "as": "কোন কেন্দ্ৰীয় মন্ত্ৰীয়ে ট'বেক' মুক্ত যুৱ অভিযান 4.0 আৰম্ভ কৰিছিল?"
    },
    "options": [
     {
@@ -93831,7 +93831,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Union Minister of State Prataprao Jadhav launched TFYC 4.0.",
-    "as": "কেন্দ্ৰীয় ৰাজ্যমন্ত্ৰী প্ৰতাপৰাও জাধৱে টিএফৱাইচি ৪.০ আৰম্ভ কৰিছিল।"
+    "as": "কেন্দ্ৰীয় ৰাজ্যমন্ত্ৰী প্ৰতাপৰাও জাধৱে টিএফৱাইচি 4.0 আৰম্ভ কৰিছিল।"
    }
   },
   {
@@ -93843,32 +93843,32 @@ module.exports = {
    "options": [
     {
      "en": "1985",
-     "as": "১৯৮৫"
+     "as": "1985"
     },
     {
      "en": "1972",
-     "as": "১৯৭২"
+     "as": "1972"
     },
     {
      "en": "1992",
-     "as": "১৯৯২"
+     "as": "1992"
     },
     {
      "en": "2001",
-     "as": "২০০১"
+     "as": "2001"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Kaziranga National Park became a UNESCO World Heritage Site in 1985.",
-    "as": "কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যান ১৯৮৫ চনত ইউনেস্কোৰ বিশ্ব ঐতিহ্য ক্ষেত্ৰত পৰিণত হয়।"
+    "as": "কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যান 1985 চনত ইউনেস্কোৰ বিশ্ব ঐতিহ্য ক্ষেত্ৰত পৰিণত হয়।"
    }
   },
   {
    "id": "assam-india-current-affairs-076",
    "q": {
     "en": "The third Khelo India Youth Games, held in 2020, took place in which city?",
-    "as": "২০২০ চনত অনুষ্ঠিত তৃতীয় খেলো ইণ্ডিয়া যুৱ ক্ৰীড়া কোন চহৰত হৈছিল?"
+    "as": "2020 চনত অনুষ্ঠিত তৃতীয় খেলো ইণ্ডিয়া যুৱ ক্ৰীড়া কোন চহৰত হৈছিল?"
    },
    "options": [
     {
@@ -93891,7 +93891,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "The third Khelo India Youth Games were held in Guwahati in January 2020.",
-    "as": "তৃতীয় খেলো ইণ্ডিয়া যুৱ ক্ৰীড়া ২০২০ চনৰ জানুৱাৰীত গুৱাহাটীত অনুষ্ঠিত হৈছিল।"
+    "as": "তৃতীয় খেলো ইণ্ডিয়া যুৱ ক্ৰীড়া 2020 চনৰ জানুৱাৰীত গুৱাহাটীত অনুষ্ঠিত হৈছিল।"
    }
   },
   {
@@ -93928,7 +93928,7 @@ module.exports = {
    "id": "assam-india-current-affairs-078",
    "q": {
     "en": "Which new pass was introduced for local vehicles on National Highways in 2026?",
-    "as": "২০২৬ চনত ৰাষ্ট্ৰীয় ঘাইপথত স্থানীয় বাহনৰ বাবে কোন নতুন পাছ আৰম্ভ কৰা হৈছিল?"
+    "as": "2026 চনত ৰাষ্ট্ৰীয় ঘাইপথত স্থানীয় বাহনৰ বাবে কোন নতুন পাছ আৰম্ভ কৰা হৈছিল?"
    },
    "options": [
     {
@@ -93951,37 +93951,37 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "MoRTH introduced the FASTag Annual Local Pass in 2026.",
-    "as": "সৰক পৰিবহণ মন্ত্ৰালয়ে ২০২৬ চনত ফাষ্টটেগ বাৰ্ষিক স্থানীয় পাছ আৰম্ভ কৰিছিল।"
+    "as": "সৰক পৰিবহণ মন্ত্ৰালয়ে 2026 চনত ফাষ্টটেগ বাৰ্ষিক স্থানীয় পাছ আৰম্ভ কৰিছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-079",
    "q": {
     "en": "PM-KISAN's 24th instalment transferred how much money to farmer families?",
-    "as": "পিএম-কিষাণৰ ২৪ সংখ্যক কিস্তিয়ে কৃষক পৰিয়াললৈ কিমান ধন স্থানান্তৰ কৰিছিল?"
+    "as": "পিএম-কিষাণৰ 24 সংখ্যক কিস্তিয়ে কৃষক পৰিয়াললৈ কিমান ধন স্থানান্তৰ কৰিছিল?"
    },
    "options": [
     {
      "en": "Rs 2,000 each",
-     "as": "প্ৰতিজনলৈ ২০০০ টকা"
+     "as": "প্ৰতিজনলৈ 2000 টকা"
     },
     {
      "en": "Rs 4,000 each",
-     "as": "প্ৰতিজনলৈ ৪০০০ টকা"
+     "as": "প্ৰতিজনলৈ 4000 টকা"
     },
     {
      "en": "Rs 1,000 each",
-     "as": "প্ৰতিজনলৈ ১০০০ টকা"
+     "as": "প্ৰতিজনলৈ 1000 টকা"
     },
     {
      "en": "Rs 6,000 each",
-     "as": "প্ৰতিজনলৈ ৬০০০ টকা"
+     "as": "প্ৰতিজনলৈ 6000 টকা"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Each eligible family received Rs 2,000 in the 24th PM-KISAN instalment.",
-    "as": "২৪ সংখ্যক পিএম-কিষাণ কিস্তিত প্ৰতিটো যোগ্য পৰিয়ালে ২০০০ টকা লাভ কৰিছিল।"
+    "as": "24 সংখ্যক পিএম-কিষাণ কিস্তিত প্ৰতিটো যোগ্য পৰিয়ালে 2000 টকা লাভ কৰিছিল।"
    }
   },
   {
@@ -93993,32 +93993,32 @@ module.exports = {
    "options": [
     {
      "en": "Rs 6,000",
-     "as": "৬০০০ টকা"
+     "as": "6000 টকা"
     },
     {
      "en": "Rs 2,000",
-     "as": "২০০০ টকা"
+     "as": "2000 টকা"
     },
     {
      "en": "Rs 4,000",
-     "as": "৪০০০ টকা"
+     "as": "4000 টকা"
     },
     {
      "en": "Rs 8,000",
-     "as": "৮০০০ টকা"
+     "as": "8000 টকা"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "PM-KISAN gives Rs 6,000 per year to each eligible farmer family.",
-    "as": "পিএম-কিষাণে প্ৰতি বছৰে প্ৰতিটো যোগ্য কৃষক পৰিয়ালক ৬০০০ টকা দিয়ে।"
+    "as": "পিএম-কিষাণে প্ৰতি বছৰে প্ৰতিটো যোগ্য কৃষক পৰিয়ালক 6000 টকা দিয়ে।"
    }
   },
   {
    "id": "assam-india-current-affairs-081",
    "q": {
     "en": "Which country will host COP31 of the UNFCCC?",
-    "as": "ইউএনএফচিসিচিৰ কপ৩১ কোন দেশে আয়োজন কৰিব?"
+    "as": "ইউএনএফচিসিচিৰ কপ31 কোন দেশে আয়োজন কৰিব?"
    },
    "options": [
     {
@@ -94041,14 +94041,14 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Türkiye will host COP31 in Antalya.",
-    "as": "তুৰ্কীয়ে আণ্টালিয়াত কপ৩১ আয়োজন কৰিব।"
+    "as": "তুৰ্কীয়ে আণ্টালিয়াত কপ31 আয়োজন কৰিব।"
    }
   },
   {
    "id": "assam-india-current-affairs-082",
    "q": {
     "en": "In which city will COP31 of the UNFCCC be held in 2026?",
-    "as": "২০২৬ চনত ইউএনএফচিসিচিৰ কপ৩১ কোন চহৰত অনুষ্ঠিত হ'ব?"
+    "as": "2026 চনত ইউএনএফচিসিচিৰ কপ31 কোন চহৰত অনুষ্ঠিত হ'ব?"
    },
    "options": [
     {
@@ -94071,44 +94071,44 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "COP31 will be held in Antalya, Türkiye.",
-    "as": "কপ৩১ তুৰ্কীৰ আণ্টালিয়াত অনুষ্ঠিত হ'ব।"
+    "as": "কপ31 তুৰ্কীৰ আণ্টালিয়াত অনুষ্ঠিত হ'ব।"
    }
   },
   {
    "id": "assam-india-current-affairs-083",
    "q": {
     "en": "What climate finance goal was agreed at COP29?",
-    "as": "কপ২৯ ত কোন জলবায়ু বিত্তীয় লক্ষ্যত সন্মত হৈছিল?"
+    "as": "কপ29 ত কোন জলবায়ু বিত্তীয় লক্ষ্যত সন্মত হৈছিল?"
    },
    "options": [
     {
      "en": "USD 50 billion annually",
-     "as": "বছৰি ৫০ বিলিয়ন ডলাৰ"
+     "as": "বছৰি 50 বিলিয়ন ডলাৰ"
     },
     {
      "en": "USD 300 billion annually by 2035",
-     "as": "২০৩৫ চনৰ ভিতৰত বছৰি ৩০০ বিলিয়ন আমেৰিকান ডলাৰ"
+     "as": "2035 চনৰ ভিতৰত বছৰি 300 বিলিয়ন আমেৰিকান ডলাৰ"
     },
     {
      "en": "USD 1 trillion annually",
-     "as": "বছৰি ১ ট্ৰিলিয়ন ডলাৰ"
+     "as": "বছৰি 1 ট্ৰিলিয়ন ডলাৰ"
     },
     {
      "en": "USD 100 billion annually",
-     "as": "বছৰি ১০০ বিলিয়ন ডলাৰ"
+     "as": "বছৰি 100 বিলিয়ন ডলাৰ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "COP29 agreed on at least USD 300 billion annually by 2035.",
-    "as": "কপ২৯ এ ২০৩৫ চনৰ ভিতৰত বছৰি কমেও ৩০০ বিলিয়ন ডলাৰত সন্মত হৈছিল।"
+    "as": "কপ29 এ 2035 চনৰ ভিতৰত বছৰি কমেও 300 বিলিয়ন ডলাৰত সন্মত হৈছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-084",
    "q": {
     "en": "Where was CBD COP-17 held in 2026?",
-    "as": "২০২৬ চনত চিবিডি কপ-১৭ ক'ত অনুষ্ঠিত হৈছিল?"
+    "as": "2026 চনত চিবিডি কপ-17 ক'ত অনুষ্ঠিত হৈছিল?"
    },
    "options": [
     {
@@ -94131,14 +94131,14 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "CBD COP-17 was held in Yerevan, Armenia.",
-    "as": "চিবিডি কপ-১৭ আৰ্মেনিয়াৰ য়েৰেভানত অনুষ্ঠিত হৈছিল।"
+    "as": "চিবিডি কপ-17 আৰ্মেনিয়াৰ য়েৰেভানত অনুষ্ঠিত হৈছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-085",
    "q": {
     "en": "Which framework did India reaffirm at CBD COP-17?",
-    "as": "চিবিডি কপ-১৭ ত ভাৰতে কোন খতিয়ান পুনৰ নিশ্চিত কৰিছিল?"
+    "as": "চিবিডি কপ-17 ত ভাৰতে কোন খতিয়ান পুনৰ নিশ্চিত কৰিছিল?"
    },
    "options": [
     {
@@ -94168,7 +94168,7 @@ module.exports = {
    "id": "assam-india-current-affairs-086",
    "q": {
     "en": "Which African country was decided to host the 20th G20 Summit in 2025?",
-    "as": "২০২৫ চনত ২০ সংখ্যক জি২০ শীৰ্ষ সন্মিলন আয়োজনৰ বাবে কোন আফ্ৰিকান দেশ নিৰ্ধাৰণ কৰা হৈছিল?"
+    "as": "2025 চনত 20 সংখ্যক জি20 শীৰ্ষ সন্মিলন আয়োজনৰ বাবে কোন আফ্ৰিকান দেশ নিৰ্ধাৰণ কৰা হৈছিল?"
    },
    "options": [
     {
@@ -94191,14 +94191,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "South Africa hosted the 20th G20 Summit in 2025.",
-    "as": "দক্ষিণ আফ্ৰিকাই ২০২৫ চনত ২০ সংখ্যক জি২০ শীৰ্ষ সন্মিলন আয়োজন কৰিছিল।"
+    "as": "দক্ষিণ আফ্ৰিকাই 2025 চনত 20 সংখ্যক জি20 শীৰ্ষ সন্মিলন আয়োজন কৰিছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-087",
    "q": {
     "en": "Which Prime Minister resigned and took refuge in India in 2024?",
-    "as": "২০২৪ চনত কোন প্ৰধানমন্ত্ৰীয়ে পদত্যাগ কৰি ভাৰতত আশ্ৰয় লৈছিল?"
+    "as": "2024 চনত কোন প্ৰধানমন্ত্ৰীয়ে পদত্যাগ কৰি ভাৰতত আশ্ৰয় লৈছিল?"
    },
    "options": [
     {
@@ -94221,14 +94221,14 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Sheikh Hasina resigned as Prime Minister of Bangladesh and came to India in 2024.",
-    "as": "শ্বেখ হাছিনাই বাংলাদেশৰ প্ৰধানমন্ত্ৰী পদৰ পৰা পদত্যাগ কৰি ২০২৪ চনত ভাৰতলৈ আহিছিল।"
+    "as": "শ্বেখ হাছিনাই বাংলাদেশৰ প্ৰধানমন্ত্ৰী পদৰ পৰা পদত্যাগ কৰি 2024 চনত ভাৰতলৈ আহিছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-088",
    "q": {
     "en": "Who assumed the office of Prime Minister of the United Kingdom in 2024?",
-    "as": "২০২৪ চনত যুক্তৰাজ্যৰ প্ৰধানমন্ত্ৰী পদত কোনে অধিষ্ঠিত হৈছিল?"
+    "as": "2024 চনত যুক্তৰাজ্যৰ প্ৰধানমন্ত্ৰী পদত কোনে অধিষ্ঠিত হৈছিল?"
    },
    "options": [
     {
@@ -94251,7 +94251,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Keir Starmer became the Prime Minister of the United Kingdom in 2024.",
-    "as": "কিয়াৰ ষ্টাৰ্মাৰ ২০২৪ চনত যুক্তৰাজ্যৰ প্ৰধানমন্ত্ৰী হৈছিল।"
+    "as": "কিয়াৰ ষ্টাৰ্মাৰ 2024 চনত যুক্তৰাজ্যৰ প্ৰধানমন্ত্ৰী হৈছিল।"
    }
   },
   {
@@ -94288,7 +94288,7 @@ module.exports = {
    "id": "assam-india-current-affairs-090",
    "q": {
     "en": "Who announced an early resignation as President of the European Central Bank in 2026?",
-    "as": "২০২৬ চনত ইউৰোপীয় কেন্দ্ৰীয় বেংকৰ ৰাষ্ট্ৰপতি হিচাপে কোনে আগতীয়াকৈ পদত্যাগৰ ঘোষণা কৰিছিল?"
+    "as": "2026 চনত ইউৰোপীয় কেন্দ্ৰীয় বেংকৰ ৰাষ্ট্ৰপতি হিচাপে কোনে আগতীয়াকৈ পদত্যাগৰ ঘোষণা কৰিছিল?"
    },
    "options": [
     {
@@ -94318,7 +94318,7 @@ module.exports = {
    "id": "assam-india-current-affairs-091",
    "q": {
     "en": "Which country hosted the 2024 BRICS Summit?",
-    "as": "২০২৪ চনৰ ব্ৰিকছ শীৰ্ষ সন্মিলন কোন দেশে আয়োজন কৰিছিল?"
+    "as": "2024 চনৰ ব্ৰিকছ শীৰ্ষ সন্মিলন কোন দেশে আয়োজন কৰিছিল?"
    },
    "options": [
     {
@@ -94341,14 +94341,14 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Russia hosted the 2024 BRICS Summit in Kazan.",
-    "as": "ৰাছিয়াই কাজানত ২০২৪ চনৰ ব্ৰিকছ শীৰ্ষ সন্মিলন আয়োজন কৰিছিল।"
+    "as": "ৰাছিয়াই কাজানত 2024 চনৰ ব্ৰিকছ শীৰ্ষ সন্মিলন আয়োজন কৰিছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-092",
    "q": {
     "en": "In which city was the 2024 BRICS Summit held?",
-    "as": "২০২৪ চনৰ ব্ৰিকছ শীৰ্ষ সন্মিলন কোন চহৰত অনুষ্ঠিত হৈছিল?"
+    "as": "2024 চনৰ ব্ৰিকছ শীৰ্ষ সন্মিলন কোন চহৰত অনুষ্ঠিত হৈছিল?"
    },
    "options": [
     {
@@ -94371,14 +94371,14 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The 2024 BRICS Summit was held in Kazan, Russia.",
-    "as": "২০২৪ চনৰ ব্ৰিকছ শীৰ্ষ সন্মিলন ৰাছিয়াৰ কাজানত অনুষ্ঠিত হৈছিল।"
+    "as": "2024 চনৰ ব্ৰিকছ শীৰ্ষ সন্মিলন ৰাছিয়াৰ কাজানত অনুষ্ঠিত হৈছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-093",
    "q": {
     "en": "Which grouping's first Home Ministers' Meeting was held in New Delhi in 2026?",
-    "as": "২০২৬ চনত নতুন দিল্লীত কোন গোটৰ প্ৰথম গৃহমন্ত্ৰী বৈঠক অনুষ্ঠিত হৈছিল?"
+    "as": "2026 চনত নতুন দিল্লীত কোন গোটৰ প্ৰথম গৃহমন্ত্ৰী বৈঠক অনুষ্ঠিত হৈছিল?"
    },
    "options": [
     {
@@ -94401,7 +94401,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The first BIMSTEC Home Ministers' Meeting was held in New Delhi in 2026.",
-    "as": "প্ৰথম বিমষ্টেক গৃহমন্ত্ৰী বৈঠক ২০২৬ চনত নতুন দিল্লীত অনুষ্ঠিত হৈছিল।"
+    "as": "প্ৰথম বিমষ্টেক গৃহমন্ত্ৰী বৈঠক 2026 চনত নতুন দিল্লীত অনুষ্ঠিত হৈছিল।"
    }
   },
   {
@@ -94468,7 +94468,7 @@ module.exports = {
    "id": "assam-india-current-affairs-096",
    "q": {
     "en": "Which country hosted the 2023 G20 Summit?",
-    "as": "২০২৩ চনৰ জি২০ শীৰ্ষ সন্মিলন কোন দেশে আয়োজন কৰিছিল?"
+    "as": "2023 চনৰ জি20 শীৰ্ষ সন্মিলন কোন দেশে আয়োজন কৰিছিল?"
    },
    "options": [
     {
@@ -94491,7 +94491,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "India hosted the 2023 G20 Summit in New Delhi.",
-    "as": "ভাৰতে নতুন দিল্লীত ২০২৩ চনৰ জি২০ শীৰ্ষ সন্মিলন আয়োজন কৰিছিল।"
+    "as": "ভাৰতে নতুন দিল্লীত 2023 চনৰ জি20 শীৰ্ষ সন্মিলন আয়োজন কৰিছিল।"
    }
   },
   {
@@ -94521,14 +94521,14 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The Kazan Declaration was adopted at the 2024 BRICS Summit.",
-    "as": "২০২৪ চনৰ ব্ৰিকছ শীৰ্ষ সন্মিলনত কাজান ঘোষণাপত্ৰ গ্ৰহণ কৰা হৈছিল।"
+    "as": "2024 চনৰ ব্ৰিকছ শীৰ্ষ সন্মিলনত কাজান ঘোষণাপত্ৰ গ্ৰহণ কৰা হৈছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-098",
    "q": {
     "en": "Which country hosted the 2026 Commonwealth Games?",
-    "as": "২০২৬ চনৰ কমনৱেলথ গেমছ কোন দেশে আয়োজন কৰিছিল?"
+    "as": "2026 চনৰ কমনৱেলথ গেমছ কোন দেশে আয়োজন কৰিছিল?"
    },
    "options": [
     {
@@ -94551,14 +94551,14 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The 2026 Commonwealth Games were held in Glasgow, Scotland.",
-    "as": "২০২৬ চনৰ কমনৱেলথ গেমছ স্কটলেণ্ডৰ গ্লাছগোত অনুষ্ঠিত হৈছিল।"
+    "as": "2026 চনৰ কমনৱেলথ গেমছ স্কটলেণ্ডৰ গ্লাছগোত অনুষ্ঠিত হৈছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-099",
    "q": {
     "en": "Where will the 2030 Commonwealth Games be held?",
-    "as": "২০৩০ চনৰ কমনৱেলথ গেমছ ক'ত অনুষ্ঠিত হ'ব?"
+    "as": "2030 চনৰ কমনৱেলথ গেমছ ক'ত অনুষ্ঠিত হ'ব?"
    },
    "options": [
     {
@@ -94581,14 +94581,14 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "The 2030 Commonwealth Games will be held in Ahmedabad, India.",
-    "as": "২০৩০ চনৰ কমনৱেলথ গেমছ ভাৰতৰ আহমেদাবাদত অনুষ্ঠিত হ'ব।"
+    "as": "2030 চনৰ কমনৱেলথ গেমছ ভাৰতৰ আহমেদাবাদত অনুষ্ঠিত হ'ব।"
    }
   },
   {
    "id": "assam-india-current-affairs-100",
    "q": {
     "en": "Which country will jointly host the FIFA World Cup 2026?",
-    "as": "২০২৬ চনৰ ফিফা বিশ্বকাপ কোন দেশসমূহে যুটীয়াভাৱে আয়োজন কৰিব?"
+    "as": "2026 চনৰ ফিফা বিশ্বকাপ কোন দেশসমূহে যুটীয়াভাৱে আয়োজন কৰিব?"
    },
    "options": [
     {
@@ -94611,14 +94611,14 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "The USA, Canada and Mexico will jointly host the FIFA World Cup 2026.",
-    "as": "আমেৰিকা, কানাডা আৰু মেক্সিকোৱে যুটীয়াভাৱে ২০২৬ ফিফা বিশ্বকাপ আয়োজন কৰিব।"
+    "as": "আমেৰিকা, কানাডা আৰু মেক্সিকোৱে যুটীয়াভাৱে 2026 ফিফা বিশ্বকাপ আয়োজন কৰিব।"
    }
   },
   {
    "id": "assam-india-current-affairs-101",
    "q": {
     "en": "Who won the 2026 Men's Ballon d'Or?",
-    "as": "২০২৬ চনৰ পুৰুষৰ বেলন ডি'অৰ কোনে জয় কৰিছিল?"
+    "as": "2026 চনৰ পুৰুষৰ বেলন ডি'অৰ কোনে জয় কৰিছিল?"
    },
    "options": [
     {
@@ -94641,14 +94641,14 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Harry Kane won the 2026 Men's Ballon d'Or.",
-    "as": "হেৰি কেনে ২০২৬ চনৰ পুৰুষৰ বেলন ডি'অৰ জয় কৰিছিল।"
+    "as": "হেৰি কেনে 2026 চনৰ পুৰুষৰ বেলন ডি'অৰ জয় কৰিছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-102",
    "q": {
     "en": "Where was the 2026 Ballon d'Or ceremony held?",
-    "as": "২০২৬ চনৰ বেলন ডি'অৰ অনুষ্ঠান ক'ত অনুষ্ঠিত হৈছিল?"
+    "as": "2026 চনৰ বেলন ডি'অৰ অনুষ্ঠান ক'ত অনুষ্ঠিত হৈছিল?"
    },
    "options": [
     {
@@ -94671,7 +94671,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "The 2026 Ballon d'Or ceremony was held at the London Palladium.",
-    "as": "২০২৬ চনৰ বেলন ডি'অৰ অনুষ্ঠান লণ্ডন পেলাডিয়ামত অনুষ্ঠিত হৈছিল।"
+    "as": "2026 চনৰ বেলন ডি'অৰ অনুষ্ঠান লণ্ডন পেলাডিয়ামত অনুষ্ঠিত হৈছিল।"
    }
   },
   {
@@ -94701,7 +94701,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Stanley Matthews won the first Ballon d'Or in 1956.",
-    "as": "ষ্টেনলী মেথিউছে ১৯৫৬ চনত প্ৰথম বেলন ডি'অৰ জয় কৰিছিল।"
+    "as": "ষ্টেনলী মেথিউছে 1956 চনত প্ৰথম বেলন ডি'অৰ জয় কৰিছিল।"
    }
   },
   {
@@ -94768,7 +94768,7 @@ module.exports = {
    "id": "assam-india-current-affairs-106",
    "q": {
     "en": "In which city were the 2026 World Wrestling Championships held?",
-    "as": "২০২৬ চনৰ বিশ্ব মল্লযুঁজ চেম্পিয়নশ্বিপ কোন চহৰত অনুষ্ঠিত হৈছিল?"
+    "as": "2026 চনৰ বিশ্ব মল্লযুঁজ চেম্পিয়নশ্বিপ কোন চহৰত অনুষ্ঠিত হৈছিল?"
    },
    "options": [
     {
@@ -94791,14 +94791,14 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "The 2026 World Wrestling Championships were held in Astana, Kazakhstan.",
-    "as": "২০২৬ চনৰ বিশ্ব মল্লযুঁজ চেম্পিয়নশ্বিপ কাজাখস্তানৰ আস্তানাত অনুষ্ঠিত হৈছিল।"
+    "as": "2026 চনৰ বিশ্ব মল্লযুঁজ চেম্পিয়নশ্বিপ কাজাখস্তানৰ আস্তানাত অনুষ্ঠিত হৈছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-107",
    "q": {
     "en": "Which Indian cueist won his 29th career world title in 2026?",
-    "as": "২০২৬ চনত কোন ভাৰতীয় কিয়িষ্টে তেওঁৰ ২৯ সংখ্যক বিশ্ব খিতাপ জয় কৰিছিল?"
+    "as": "2026 চনত কোন ভাৰতীয় কিয়িষ্টে তেওঁৰ 29 সংখ্যক বিশ্ব খিতাপ জয় কৰিছিল?"
    },
    "options": [
     {
@@ -94821,44 +94821,44 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Pankaj Advani won his 29th career world title in 2026.",
-    "as": "পংকজ আডভাণীয়ে ২০২৬ চনত তেওঁৰ ২৯ সংখ্যক বিশ্ব খিতাপ জয় কৰিছিল।"
+    "as": "পংকজ আডভাণীয়ে 2026 চনত তেওঁৰ 29 সংখ্যক বিশ্ব খিতাপ জয় কৰিছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-108",
    "q": {
     "en": "India became the first men's team to record how many outright T20 International victories?",
-    "as": "ভাৰত পুৰুষ দল হিচাপে কিমানটা স্পষ্ট টি-২০ আন্তৰ্জাতিক বিজয়ৰ প্ৰথম দল হৈছিল?"
+    "as": "ভাৰত পুৰুষ দল হিচাপে কিমানটা স্পষ্ট টি-20 আন্তৰ্জাতিক বিজয়ৰ প্ৰথম দল হৈছিল?"
    },
    "options": [
     {
      "en": "200",
-     "as": "২০০"
+     "as": "200"
     },
     {
      "en": "250",
-     "as": "২৫০"
+     "as": "250"
     },
     {
      "en": "150",
-     "as": "১৫০"
+     "as": "150"
     },
     {
      "en": "300",
-     "as": "৩০০"
+     "as": "300"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "India became the first men's team to record 200 outright T20I victories.",
-    "as": "ভাৰত ২০০ টা স্পষ্ট টি-২০ আন্তৰ্জাতিক বিজয়ৰ প্ৰথম পুৰুষ দল হৈছিল।"
+    "as": "ভাৰত 200 টা স্পষ্ট টি-20 আন্তৰ্জাতিক বিজয়ৰ প্ৰথম পুৰুষ দল হৈছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-109",
    "q": {
     "en": "Which Indian won gold in javelin at the 2026 Asian Para Games?",
-    "as": "২০২৬ এছিয়ান পেৰা গেমছত জেভলিনত কোন ভাৰতীয়ই স্বৰ্ণ জয় কৰিছিল?"
+    "as": "2026 এছিয়ান পেৰা গেমছত জেভলিনত কোন ভাৰতীয়ই স্বৰ্ণ জয় কৰিছিল?"
    },
    "options": [
     {
@@ -94881,14 +94881,14 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Sumit Antil won gold in the F64 javelin at the 2026 Asian Para Games.",
-    "as": "সুমিত আন্তিলে ২০২৬ এছিয়ান পেৰা গেমছত এফ৬৪ জেভলিনত স্বৰ্ণ জয় কৰিছিল।"
+    "as": "সুমিত আন্তিলে 2026 এছিয়ান পেৰা গেমছত এফ64 জেভলিনত স্বৰ্ণ জয় কৰিছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-110",
    "q": {
     "en": "Which city will host the 2029 Senior World Weightlifting Championships?",
-    "as": "২০২৯ চনৰ চিনিয়ৰ বিশ্ব ভাৰউত্তোলন চেম্পিয়নশ্বিপ কোন চহৰে আয়োজন কৰিব?"
+    "as": "2029 চনৰ চিনিয়ৰ বিশ্ব ভাৰউত্তোলন চেম্পিয়নশ্বিপ কোন চহৰে আয়োজন কৰিব?"
    },
    "options": [
     {
@@ -94911,14 +94911,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Ahmedabad will host the 2029 Senior World Weightlifting Championships.",
-    "as": "আহমেদাবাদে ২০২৯ চনৰ চিনিয়ৰ বিশ্ব ভাৰউত্তোলন চেম্পিয়নশ্বিপ আয়োজন কৰিব।"
+    "as": "আহমেদাবাদে 2029 চনৰ চিনিয়ৰ বিশ্ব ভাৰউত্তোলন চেম্পিয়নশ্বিপ আয়োজন কৰিব।"
    }
   },
   {
    "id": "assam-india-current-affairs-111",
    "q": {
     "en": "Which two Indian chess players won individual gold at the 2026 European Chess Club Cup?",
-    "as": "২০২৬ ইউৰোপীয় দবা ক্লাব কাপত কোন দুজন ভাৰতীয় দবা খেলুৱৈয়ে ব্যক্তিগত স্বৰ্ণ জয় কৰিছিল?"
+    "as": "2026 ইউৰোপীয় দবা ক্লাব কাপত কোন দুজন ভাৰতীয় দবা খেলুৱৈয়ে ব্যক্তিগত স্বৰ্ণ জয় কৰিছিল?"
    },
    "options": [
     {
@@ -94941,14 +94941,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Nihal Sarin and Koneru Humpy won gold at the European Chess Club Cup 2026.",
-    "as": "নিহাল সৰিন আৰু কোনেৰু হাম্পীয়ে ২০২৬ ইউৰোপীয় দবা ক্লাব কাপত স্বৰ্ণ জয় কৰিছিল।"
+    "as": "নিহাল সৰিন আৰু কোনেৰু হাম্পীয়ে 2026 ইউৰোপীয় দবা ক্লাব কাপত স্বৰ্ণ জয় কৰিছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-112",
    "q": {
     "en": "Which Indian city will host the 2029 World Weightlifting Championships?",
-    "as": "২০২৯ চনৰ বিশ্ব ভাৰউত্তোলন চেম্পিয়নশ্বিপ কোন ভাৰতীয় চহৰে আয়োজন কৰিব?"
+    "as": "2029 চনৰ বিশ্ব ভাৰউত্তোলন চেম্পিয়নশ্বিপ কোন ভাৰতীয় চহৰে আয়োজন কৰিব?"
    },
    "options": [
     {
@@ -94971,14 +94971,14 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Ahmedabad will host the 2029 World Weightlifting Championships.",
-    "as": "আহমেদাবাদে ২০২৯ চনৰ বিশ্ব ভাৰউত্তোলন চেম্পিয়নশ্বিপ আয়োজন কৰিব।"
+    "as": "আহমেদাবাদে 2029 চনৰ বিশ্ব ভাৰউত্তোলন চেম্পিয়নশ্বিপ আয়োজন কৰিব।"
    }
   },
   {
    "id": "assam-india-current-affairs-113",
    "q": {
     "en": "Which two sportspersons were nominated to the 2030 Commonwealth Games Organising Board?",
-    "as": "২০৩০ কমনৱেলথ গেমছ আয়োজন সমিতিলৈ কোন দুজন খেলুৱৈ মনোনীত হৈছিল?"
+    "as": "2030 কমনৱেলথ গেমছ আয়োজন সমিতিলৈ কোন দুজন খেলুৱৈ মনোনীত হৈছিল?"
    },
    "options": [
     {
@@ -95001,37 +95001,37 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Rahul Dravid and Saina Nehwal were nominated to the 2030 CWG Board.",
-    "as": "ৰাহুল দ্ৰাবিড় আৰু ছাইনা নেহৱাল ২০৩০ চিৱিজি বৰ্ডলৈ মনোনীত হৈছিল।"
+    "as": "ৰাহুল দ্ৰাবিড় আৰু ছাইনা নেহৱাল 2030 চিৱিজি বৰ্ডলৈ মনোনীত হৈছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-114",
    "q": {
     "en": "How many sporting disciplines will feature in the 2030 Commonwealth Games in Ahmedabad?",
-    "as": "আহমেদাবাদত ২০৩০ কমনৱেলথ গেমছত কিমানটা ক্ৰীড়া বিভাগ থাকিব?"
+    "as": "আহমেদাবাদত 2030 কমনৱেলথ গেমছত কিমানটা ক্ৰীড়া বিভাগ থাকিব?"
    },
    "options": [
     {
      "en": "22",
-     "as": "২২"
+     "as": "22"
     },
     {
      "en": "17",
-     "as": "১৭"
+     "as": "17"
     },
     {
      "en": "20",
-     "as": "২০"
+     "as": "20"
     },
     {
      "en": "15",
-     "as": "১৫"
+     "as": "15"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The 2030 Commonwealth Games in Ahmedabad will have 17 sporting disciplines.",
-    "as": "আহমেদাবাদত ২০৩০ কমনৱেলথ গেমছত ১৭ টা ক্ৰীড়া বিভাগ থাকিব।"
+    "as": "আহমেদাবাদত 2030 কমনৱেলথ গেমছত 17 টা ক্ৰীড়া বিভাগ থাকিব।"
    }
   },
   {
@@ -95061,14 +95061,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Sushil Kumar won a senior world title in 2010.",
-    "as": "সুশীল কুমাৰে ২০১০ চনত চিনিয়ৰ বিশ্ব খিতাপ জয় কৰিছিল।"
+    "as": "সুশীল কুমাৰে 2010 চনত চিনিয়ৰ বিশ্ব খিতাপ জয় কৰিছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-116",
    "q": {
     "en": "India's 200th outright T20I win came against which team?",
-    "as": "ভাৰতৰ ২০০ সংখ্যক স্পষ্ট টি-২০ বিজয় কোন দলৰ বিৰুদ্ধে আহিছিল?"
+    "as": "ভাৰতৰ 200 সংখ্যক স্পষ্ট টি-20 বিজয় কোন দলৰ বিৰুদ্ধে আহিছিল?"
    },
    "options": [
     {
@@ -95091,14 +95091,14 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "India's 200th outright T20I win came against New Zealand.",
-    "as": "ভাৰতৰ ২০০ সংখ্যক স্পষ্ট টি-২০ বিজয় নিউজিলেণ্ডৰ বিৰুদ্ধে আহিছিল।"
+    "as": "ভাৰতৰ 200 সংখ্যক স্পষ্ট টি-20 বিজয় নিউজিলেণ্ডৰ বিৰুদ্ধে আহিছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-117",
    "q": {
     "en": "Which Indian woman wrestler won a silver at the 2026 World Wrestling Championships in the 50kg category?",
-    "as": "২০২৬ বিশ্ব মল্লযুঁজ চেম্পিয়নশ্বিপৰ ৫০ কেজি শাখাত কোন ভাৰতীয় মহিলা মল্লযুঁজাৰুৱে ৰূপ জয় কৰিছিল?"
+    "as": "2026 বিশ্ব মল্লযুঁজ চেম্পিয়নশ্বিপৰ 50 কেজি শাখাত কোন ভাৰতীয় মহিলা মল্লযুঁজাৰুৱে ৰূপ জয় কৰিছিল?"
    },
    "options": [
     {
@@ -95121,14 +95121,14 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Neelam Sirohi won silver in the 50kg category at the 2026 World Wrestling Championships.",
-    "as": "নীলম সিৰোহীয়ে ২০২৬ বিশ্ব মল্লযুঁজ চেম্পিয়নশ্বিপৰ ৫০ কেজি শাখাত ৰূপ জয় কৰিছিল।"
+    "as": "নীলম সিৰোহীয়ে 2026 বিশ্ব মল্লযুঁজ চেম্পিয়নশ্বিপৰ 50 কেজি শাখাত ৰূপ জয় কৰিছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-118",
    "q": {
     "en": "Which Indian cueist's 2026 world title was his 21st world championship in billiards?",
-    "as": "২০২৬ চনত কোন ভাৰতীয় কিয়িষ্টৰ বিশ্ব খিতাপ তেওঁৰ বিলিয়াৰ্ডছৰ ২১ সংখ্যক বিশ্ব চেম্পিয়নশ্বিপ আছিল?"
+    "as": "2026 চনত কোন ভাৰতীয় কিয়িষ্টৰ বিশ্ব খিতাপ তেওঁৰ বিলিয়াৰ্ডছৰ 21 সংখ্যক বিশ্ব চেম্পিয়নশ্বিপ আছিল?"
    },
    "options": [
     {
@@ -95151,14 +95151,14 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Pankaj Advani's 2026 title was his 21st world championship in billiards.",
-    "as": "পংকজ আডভাণীৰ ২০২৬ চনৰ খিতাপ তেওঁৰ বিলিয়াৰ্ডছৰ ২১ সংখ্যক বিশ্ব চেম্পিয়নশ্বিপ আছিল।"
+    "as": "পংকজ আডভাণীৰ 2026 চনৰ খিতাপ তেওঁৰ বিলিয়াৰ্ডছৰ 21 সংখ্যক বিশ্ব চেম্পিয়নশ্বিপ আছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-119",
    "q": {
     "en": "Which country did Manisha Bhanwala defeat in the 2026 World Wrestling Championships final?",
-    "as": "২০২৬ বিশ্ব মল্লযুঁজ চেম্পিয়নশ্বিপৰ ফাইনেলত মনীষা ভানৱালাই কোন দেশক পৰাস্ত কৰিছিল?"
+    "as": "2026 বিশ্ব মল্লযুঁজ চেম্পিয়নশ্বিপৰ ফাইনেলত মনীষা ভানৱালাই কোন দেশক পৰাস্ত কৰিছিল?"
    },
    "options": [
     {
@@ -95218,7 +95218,7 @@ module.exports = {
    "id": "assam-india-current-affairs-121",
    "q": {
     "en": "Which Indian player won the Almaty Open doubles title in 2026?",
-    "as": "২০২৬ চনত কোন ভাৰতীয় খেলুৱৈয়ে আলমাটি অপেন দ্বৈত খিতাপ জয় কৰিছিল?"
+    "as": "2026 চনত কোন ভাৰতীয় খেলুৱৈয়ে আলমাটি অপেন দ্বৈত খিতাপ জয় কৰিছিল?"
    },
    "options": [
     {
@@ -95241,14 +95241,14 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Yuki Bhambri won the Almaty Open doubles title in 2026.",
-    "as": "য়ুকি ভাম্বৰীয়ে ২০২৬ চনত আলমাটি অপেন দ্বৈত খিতাপ জয় কৰিছিল।"
+    "as": "য়ুকি ভাম্বৰীয়ে 2026 চনত আলমাটি অপেন দ্বৈত খিতাপ জয় কৰিছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-122",
    "q": {
     "en": "Which Indian woman wrestler won a silver at the 2026 World Wrestling Championships in the 76kg category?",
-    "as": "২০২৬ বিশ্ব মল্লযুঁজ চেম্পিয়নশ্বিপৰ ৭৬ কেজি শাখাত কোন ভাৰতীয় মহিলা মল্লযুঁজাৰুৱে ৰূপ জয় কৰিছিল?"
+    "as": "2026 বিশ্ব মল্লযুঁজ চেম্পিয়নশ্বিপৰ 76 কেজি শাখাত কোন ভাৰতীয় মহিলা মল্লযুঁজাৰুৱে ৰূপ জয় কৰিছিল?"
    },
    "options": [
     {
@@ -95271,14 +95271,14 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Kajal Dhochak won silver in the 76kg category.",
-    "as": "কাজল ধোচাকে ৭৬ কেজি শাখাত ৰূপ জয় কৰিছিল।"
+    "as": "কাজল ধোচাকে 76 কেজি শাখাত ৰূপ জয় কৰিছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-123",
    "q": {
     "en": "In which sport did Nihal Sarin win a gold medal at the 2026 European Chess Club Cup?",
-    "as": "২০২৬ ইউৰোপীয় দবা ক্লাব কাপত নিহাল সৰিনে কোন খেলত স্বৰ্ণ পদক জয় কৰিছিল?"
+    "as": "2026 ইউৰোপীয় দবা ক্লাব কাপত নিহাল সৰিনে কোন খেলত স্বৰ্ণ পদক জয় কৰিছিল?"
    },
    "options": [
     {
@@ -95308,7 +95308,7 @@ module.exports = {
    "id": "assam-india-current-affairs-124",
    "q": {
     "en": "Which Indian state will host the 2030 Commonwealth Games?",
-    "as": "২০৩০ কমনৱেলথ গেমছ কোন ভাৰতীয় ৰাজ্যই আয়োজন কৰিব?"
+    "as": "2030 কমনৱেলথ গেমছ কোন ভাৰতীয় ৰাজ্যই আয়োজন কৰিব?"
    },
    "options": [
     {
@@ -95331,14 +95331,14 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Gujarat will host the 2030 Commonwealth Games in Ahmedabad.",
-    "as": "গুজৰাটে আহমেদাবাদত ২০৩০ কমনৱেলথ গেমছ আয়োজন কৰিব।"
+    "as": "গুজৰাটে আহমেদাবাদত 2030 কমনৱেলথ গেমছ আয়োজন কৰিব।"
    }
   },
   {
    "id": "assam-india-current-affairs-125",
    "q": {
     "en": "Which country will host the 2030 Senior World Weightlifting Championships?",
-    "as": "২০৩০ চনৰ চিনিয়ৰ বিশ্ব ভাৰউত্তোলন চেম্পিয়নশ্বিপ কোন দেশে আয়োজন কৰিব?"
+    "as": "2030 চনৰ চিনিয়ৰ বিশ্ব ভাৰউত্তোলন চেম্পিয়নশ্বিপ কোন দেশে আয়োজন কৰিব?"
    },
    "options": [
     {
@@ -95361,14 +95361,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Russia will host the 2030 Senior World Weightlifting Championships in Moscow.",
-    "as": "ৰাছিয়াই মস্কোত ২০৩০ চিনিয়ৰ বিশ্ব ভাৰউত্তোলন চেম্পিয়নশ্বিপ আয়োজন কৰিব।"
+    "as": "ৰাছিয়াই মস্কোত 2030 চিনিয়ৰ বিশ্ব ভাৰউত্তোলন চেম্পিয়নশ্বিপ আয়োজন কৰিব।"
    }
   },
   {
    "id": "assam-india-current-affairs-126",
    "q": {
     "en": "Which trophy did Pankaj Advani receive for his 2026 world title?",
-    "as": "২০২৬ চনৰ বিশ্ব খিতাপৰ বাবে পংকজ আডভাণীয়ে কোন ট্ৰফী লাভ কৰিছিল?"
+    "as": "2026 চনৰ বিশ্ব খিতাপৰ বাবে পংকজ আডভাণীয়ে কোন ট্ৰফী লাভ কৰিছিল?"
    },
    "options": [
     {
@@ -95398,7 +95398,7 @@ module.exports = {
    "id": "assam-india-current-affairs-127",
    "q": {
     "en": "Which Indian para-athlete defended his Asian Para Games javelin F64 title in 2026?",
-    "as": "২০২৬ চনত কোন ভাৰতীয় পেৰা-এথলীটে এছিয়ান পেৰা গেমছ জেভলিন এফ৬৪ খিতাপ ৰক্ষা কৰিছিল?"
+    "as": "2026 চনত কোন ভাৰতীয় পেৰা-এথলীটে এছিয়ান পেৰা গেমছ জেভলিন এফ64 খিতাপ ৰক্ষা কৰিছিল?"
    },
    "options": [
     {
@@ -95421,14 +95421,14 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Sumit Antil defended his Asian Para Games javelin F64 title in 2026.",
-    "as": "সুমিত আন্তিলে ২০২৬ চনত এছিয়ান পেৰা গেমছ জেভলিন এফ৬৪ খিতাপ ৰক্ষা কৰিছিল।"
+    "as": "সুমিত আন্তিলে 2026 চনত এছিয়ান পেৰা গেমছ জেভলিন এফ64 খিতাপ ৰক্ষা কৰিছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-128",
    "q": {
     "en": "Which Indian city is scheduled to host the 2030 Commonwealth Games?",
-    "as": "২০৩০ কমনৱেলথ গেমছ আয়োজনৰ বাবে কোন ভাৰতীয় চহৰ নিৰ্ধাৰিত?"
+    "as": "2030 কমনৱেলথ গেমছ আয়োজনৰ বাবে কোন ভাৰতীয় চহৰ নিৰ্ধাৰিত?"
    },
    "options": [
     {
@@ -95451,44 +95451,44 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Ahmedabad is scheduled to host the 2030 Commonwealth Games.",
-    "as": "আহমেদাবাদ ২০৩০ কমনৱেলথ গেমছ আয়োজনৰ বাবে নিৰ্ধাৰিত।"
+    "as": "আহমেদাবাদ 2030 কমনৱেলথ গেমছ আয়োজনৰ বাবে নিৰ্ধাৰিত।"
    }
   },
   {
    "id": "assam-india-current-affairs-129",
    "q": {
     "en": "How many years did it take India to reach 200 outright T20I victories?",
-    "as": "ভাৰতে ২০০ টা স্পষ্ট টি-২০ বিজয়ত উপনীত হ'বলৈ কিমান বছৰ লাগিছিল?"
+    "as": "ভাৰতে 200 টা স্পষ্ট টি-20 বিজয়ত উপনীত হ'বলৈ কিমান বছৰ লাগিছিল?"
    },
    "options": [
     {
      "en": "About 30 years",
-     "as": "প্ৰায় ৩০ বছৰ"
+     "as": "প্ৰায় 30 বছৰ"
     },
     {
      "en": "About 19 years",
-     "as": "প্ৰায় ১৯ বছৰ"
+     "as": "প্ৰায় 19 বছৰ"
     },
     {
      "en": "About 10 years",
-     "as": "প্ৰায় ১০ বছৰ"
+     "as": "প্ৰায় 10 বছৰ"
     },
     {
      "en": "About 25 years",
-     "as": "প্ৰায় ২৫ বছৰ"
+     "as": "প্ৰায় 25 বছৰ"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "India reached 200 outright T20I victories in about 19 years.",
-    "as": "ভাৰতে প্ৰায় ১৯ বছৰত ২০০ টা স্পষ্ট টি-২০ বিজয়ত উপনীত হৈছিল।"
+    "as": "ভাৰতে প্ৰায় 19 বছৰত 200 টা স্পষ্ট টি-20 বিজয়ত উপনীত হৈছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-130",
    "q": {
     "en": "Which country's team did India defeat for its 300th men's T20I appearance landmark?",
-    "as": "ভাৰতৰ ৩০০ সংখ্যক পুৰুষ টি-২০ উপস্থিতিৰ মাইলৰ্খই কোন দেশৰ বিৰুদ্ধে আছিল?"
+    "as": "ভাৰতৰ 300 সংখ্যক পুৰুষ টি-20 উপস্থিতিৰ মাইলৰ্খই কোন দেশৰ বিৰুদ্ধে আছিল?"
    },
    "options": [
     {
@@ -95511,7 +95511,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "India's 300th men's T20I appearance was against New Zealand.",
-    "as": "ভাৰতৰ ৩০০ সংখ্যক পুৰুষ টি-২০ উপস্থিতি নিউজিলেণ্ডৰ বিৰুদ্ধে আছিল।"
+    "as": "ভাৰতৰ 300 সংখ্যক পুৰুষ টি-20 উপস্থিতি নিউজিলেণ্ডৰ বিৰুদ্ধে আছিল।"
    }
   },
   {
@@ -95548,7 +95548,7 @@ module.exports = {
    "id": "assam-india-current-affairs-132",
    "q": {
     "en": "Which international weightlifting body awarded the 2029 Championships to India?",
-    "as": "কোন আন্তৰ্জাতিক ভাৰউত্তোলন সংস্থাই ভাৰতক ২০২৯ চেম্পিয়নশ্বিপ প্ৰদান কৰিছিল?"
+    "as": "কোন আন্তৰ্জাতিক ভাৰউত্তোলন সংস্থাই ভাৰতক 2029 চেম্পিয়নশ্বিপ প্ৰদান কৰিছিল?"
    },
    "options": [
     {
@@ -95571,14 +95571,14 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "The International Weightlifting Federation awarded the 2029 Championships to India.",
-    "as": "আন্তৰ্জাতিক ভাৰউত্তোলন সংস্থাই ভাৰতক ২০২৯ চেম্পিয়নশ্বিপ প্ৰদান কৰিছিল।"
+    "as": "আন্তৰ্জাতিক ভাৰউত্তোলন সংস্থাই ভাৰতক 2029 চেম্পিয়নশ্বিপ প্ৰদান কৰিছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-133",
    "q": {
     "en": "Which Indian sportsperson won the women's 59kg world wrestling gold in 2026?",
-    "as": "২০২৬ চনত কোন ভাৰতীয় খেলুৱৈয়ে মহিলাৰ ৫৯ কেজি বিশ্ব মল্লযুঁজ স্বৰ্ণ জয় কৰিছিল?"
+    "as": "2026 চনত কোন ভাৰতীয় খেলুৱৈয়ে মহিলাৰ 59 কেজি বিশ্ব মল্লযুঁজ স্বৰ্ণ জয় কৰিছিল?"
    },
    "options": [
     {
@@ -95601,14 +95601,14 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Manisha Bhanwala won the women's 59kg world wrestling gold in 2026.",
-    "as": "মনীষা ভানৱালাই ২০২৬ চনত মহিলাৰ ৫৯ কেজি বিশ্ব মল্লযুঁজ স্বৰ্ণ জয় কৰিছিল।"
+    "as": "মনীষা ভানৱালাই 2026 চনত মহিলাৰ 59 কেজি বিশ্ব মল্লযুঁজ স্বৰ্ণ জয় কৰিছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-134",
    "q": {
     "en": "Which sportsperson from Haryana won gold at the 2026 World Wrestling Championships?",
-    "as": "হাৰিয়ানাৰ কোন খেলুৱৈয়ে ২০২৬ বিশ্ব মল্লযুঁজ চেম্পিয়নশ্বিপত স্বৰ্ণ জয় কৰিছিল?"
+    "as": "হাৰিয়ানাৰ কোন খেলুৱৈয়ে 2026 বিশ্ব মল্লযুঁজ চেম্পিয়নশ্বিপত স্বৰ্ণ জয় কৰিছিল?"
    },
    "options": [
     {
@@ -95631,44 +95631,44 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Manisha Bhanwala of Haryana won gold at the 2026 World Wrestling Championships.",
-    "as": "হাৰিয়ানাৰ মনীষা ভানৱালাই ২০২৬ বিশ্ব মল্লযুঁজ চেম্পিয়নশ্বিপত স্বৰ্ণ জয় কৰিছিল।"
+    "as": "হাৰিয়ানাৰ মনীষা ভানৱালাই 2026 বিশ্ব মল্লযুঁজ চেম্পিয়নশ্বিপত স্বৰ্ণ জয় কৰিছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-135",
    "q": {
     "en": "Which navigation satellite did ISRO launch on GSLV-F18 in October 2026?",
-    "as": "২০২৬ চনৰ অক্টোবৰত ইছৰ'ৱে জিএছএলভি-এফ১৮ ত কোন নেভিগেশন উপগ্ৰহ উৎক্ষেপণ কৰিছিল?"
+    "as": "2026 চনৰ অক্টোবৰত ইছৰ'ৱে জিএছএলভি-এফ18 ত কোন নেভিগেশন উপগ্ৰহ উৎক্ষেপণ কৰিছিল?"
    },
    "options": [
     {
      "en": "NVS-03",
-     "as": "এনভিএছ-০৩"
+     "as": "এনভিএছ-03"
     },
     {
      "en": "IRNSS-1A",
-     "as": "আইআৰএনএছএছ-১এ"
+     "as": "আইআৰএনএছএছ-1এ"
     },
     {
      "en": "NVS-01",
-     "as": "এনভিএছ-০১"
+     "as": "এনভিএছ-01"
     },
     {
      "en": "GSAT-24",
-     "as": "জিএছএটি-২৪"
+     "as": "জিএছএটি-24"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "ISRO launched the NVS-03 navigation satellite on GSLV-F18.",
-    "as": "ইছৰ'ৱে জিএছএলভি-এফ১৮ ত এনভিএছ-০৩ নেভিগেশন উপগ্ৰহ উৎক্ষেপণ কৰিছিল।"
+    "as": "ইছৰ'ৱে জিএছএলভি-এফ18 ত এনভিএছ-03 নেভিগেশন উপগ্ৰহ উৎক্ষেপণ কৰিছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-136",
    "q": {
     "en": "Which constellation does the NVS-03 satellite support?",
-    "as": "এনভিএছ-০৩ উপগ্ৰহই কোন নক্ষত্ৰপুঞ্জক সমৰ্থন কৰে?"
+    "as": "এনভিএছ-03 উপগ্ৰহই কোন নক্ষত্ৰপুঞ্জক সমৰ্থন কৰে?"
    },
    "options": [
     {
@@ -95691,14 +95691,14 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "NVS-03 supports the NavIC navigation system.",
-    "as": "এনভিএছ-০৩ য়ে নাভিক নেভিগেশন প্ৰণালীক সমৰ্থন কৰে।"
+    "as": "এনভিএছ-03 য়ে নাভিক নেভিগেশন প্ৰণালীক সমৰ্থন কৰে।"
    }
   },
   {
    "id": "assam-india-current-affairs-137",
    "q": {
     "en": "From which spaceport was GSLV-F18 launched?",
-    "as": "জিএছএলভি-এফ১৮ কোন মহাকাশ বন্দৰৰ পৰা উৎক্ষেপণ কৰা হৈছিল?"
+    "as": "জিএছএলভি-এফ18 কোন মহাকাশ বন্দৰৰ পৰা উৎক্ষেপণ কৰা হৈছিল?"
    },
    "options": [
     {
@@ -95721,7 +95721,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "GSLV-F18 was launched from Sriharikota.",
-    "as": "জিএছএলভি-এফ১৮ শ্ৰীহৰিকোটাৰ পৰা উৎক্ষেপণ কৰা হৈছিল।"
+    "as": "জিএছএলভি-এফ18 শ্ৰীহৰিকোটাৰ পৰা উৎক্ষেপণ কৰা হৈছিল।"
    }
   },
   {
@@ -95737,7 +95737,7 @@ module.exports = {
     },
     {
      "en": "Teghaza 001",
-     "as": "তেঘাজা ০০১"
+     "as": "তেঘাজা 001"
     },
     {
      "en": "Shergotty",
@@ -95745,20 +95745,20 @@ module.exports = {
     },
     {
      "en": "Allan Hills 84001",
-     "as": "এলান হিলছ ৮৪০০১"
+     "as": "এলান হিলছ 84001"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "Teghaza 001 revealed the ancient water history of Mars.",
-    "as": "তেঘাজা ০০১ য়ে মঙ্গল গ্ৰহৰ প্ৰাচীন জলৰ ইতিহাস প্ৰকাশ কৰিছিল।"
+    "as": "তেঘাজা 001 য়ে মঙ্গল গ্ৰহৰ প্ৰাচীন জলৰ ইতিহাস প্ৰকাশ কৰিছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-139",
    "q": {
     "en": "In which country was the Teghaza 001 meteorite found?",
-    "as": "তেঘাজা ০০১ উল্কাপিণ্ড কোন দেশত পোৱা গৈছিল?"
+    "as": "তেঘাজা 001 উল্কাপিণ্ড কোন দেশত পোৱা গৈছিল?"
    },
    "options": [
     {
@@ -95781,14 +95781,14 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The Teghaza 001 meteorite was found in Mali.",
-    "as": "তেঘাজা ০০১ উল্কাপিণ্ড মালিত পোৱা গৈছিল।"
+    "as": "তেঘাজা 001 উল্কাপিণ্ড মালিত পোৱা গৈছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-140",
    "q": {
     "en": "Which organisation announced the discovery of the possible dwarf planet 2026 ED138?",
-    "as": "সম্ভাব্য বামন গ্ৰহ ২০২৬ ইডি১৩৮ আৱিষ্কাৰৰ ঘোষণা কোন সংস্থাই কৰিছিল?"
+    "as": "সম্ভাব্য বামন গ্ৰহ 2026 ইডি138 আৱিষ্কাৰৰ ঘোষণা কোন সংস্থাই কৰিছিল?"
    },
    "options": [
     {
@@ -95811,14 +95811,14 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "The IAU Minor Planet Center announced 2026 ED138 as a possible dwarf planet.",
-    "as": "আইএইউ লঘু গ্ৰহ কেন্দ্ৰই ২০২৬ ইডি১৩৮ ক সম্ভাব্য বামন গ্ৰহ হিচাপে ঘোষণা কৰিছিল।"
+    "as": "আইএইউ লঘু গ্ৰহ কেন্দ্ৰই 2026 ইডি138 ক সম্ভাব্য বামন গ্ৰহ হিচাপে ঘোষণা কৰিছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-141",
    "q": {
     "en": "Which observatory detected the possible dwarf planet 2026 ED138?",
-    "as": "কোন মানমন্দিৰে সম্ভাব্য বামন গ্ৰহ ২০২৬ ইডি১৩৮ চিনাক্ত কৰিছিল?"
+    "as": "কোন মানমন্দিৰে সম্ভাব্য বামন গ্ৰহ 2026 ইডি138 চিনাক্ত কৰিছিল?"
    },
    "options": [
     {
@@ -95841,7 +95841,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "The Vera C. Rubin Observatory detected 2026 ED138.",
-    "as": "ভেৰা চি ৰুবিন মানমন্দিৰে ২০২৬ ইডি১৩৮ চিনাক্ত কৰিছিল।"
+    "as": "ভেৰা চি ৰুবিন মানমন্দিৰে 2026 ইডি138 চিনাক্ত কৰিছিল।"
    }
   },
   {
@@ -95968,7 +95968,7 @@ module.exports = {
    "id": "assam-india-current-affairs-146",
    "q": {
     "en": "Which new fungal species was discovered in the Sikkim Himalaya in 2026?",
-    "as": "২০২৬ চনত ছিক্কিম হিমালয়ত কোন নতুন ভেঁকুৰ প্ৰজাতি আৱিষ্কাৰ কৰা হৈছিল?"
+    "as": "2026 চনত ছিক্কিম হিমালয়ত কোন নতুন ভেঁকুৰ প্ৰজাতি আৱিষ্কাৰ কৰা হৈছিল?"
    },
    "options": [
     {
@@ -96028,7 +96028,7 @@ module.exports = {
    "id": "assam-india-current-affairs-148",
    "q": {
     "en": "Which journal published the study of a fully marine amphibian from 237 million years ago?",
-    "as": "২৩.৭ কোটি বছৰ পুৰণি সম্পূৰ্ণ সাগৰীয় উভচৰ প্ৰাণীৰ অধ্যয়ন কোন আলোচনীয়ে প্ৰকাশ কৰিছিল?"
+    "as": "23.7 কোটি বছৰ পুৰণি সম্পূৰ্ণ সাগৰীয় উভচৰ প্ৰাণীৰ অধ্যয়ন কোন আলোচনীয়ে প্ৰকাশ কৰিছিল?"
    },
    "options": [
     {
@@ -96058,7 +96058,7 @@ module.exports = {
    "id": "assam-india-current-affairs-149",
    "q": {
     "en": "What is the name of the marine amphibian discovered from 237 million years ago?",
-    "as": "২৩.৭ কোটি বছৰ পুৰণি সাগৰীয় উভচৰ প্ৰাণীৰ নাম কি?"
+    "as": "23.7 কোটি বছৰ পুৰণি সাগৰীয় উভচৰ প্ৰাণীৰ নাম কি?"
    },
    "options": [
     {
@@ -96238,7 +96238,7 @@ module.exports = {
    "id": "assam-india-current-affairs-155",
    "q": {
     "en": "Which missile did Russia test-fire from a Borei-A class submarine in 2026?",
-    "as": "২০২৬ চনত ৰাছিয়াই ব'ৰেই-এ শ্ৰেণীৰ ডুবুজাহাজৰ পৰা কোন ক্ষেপণাস্ত্ৰ পৰীক্ষা কৰিছিল?"
+    "as": "2026 চনত ৰাছিয়াই ব'ৰেই-এ শ্ৰেণীৰ ডুবুজাহাজৰ পৰা কোন ক্ষেপণাস্ত্ৰ পৰীক্ষা কৰিছিল?"
    },
    "options": [
     {
@@ -96268,7 +96268,7 @@ module.exports = {
    "id": "assam-india-current-affairs-156",
    "q": {
     "en": "Which aircraft carrier saw the first landing of a Rafale Marine jet in 2026?",
-    "as": "২০২৬ চনত কোন বিমানবাহী জাহাজত ৰাফেল মেৰিন জেটৰ প্ৰথম অৱতৰণ হৈছিল?"
+    "as": "2026 চনত কোন বিমানবাহী জাহাজত ৰাফেল মেৰিন জেটৰ প্ৰথম অৱতৰণ হৈছিল?"
    },
    "options": [
     {
@@ -96358,7 +96358,7 @@ module.exports = {
    "id": "assam-india-current-affairs-159",
    "q": {
     "en": "Which joint naval exercise did INS Sahyadri participate in at Busan in 2026?",
-    "as": "২০২৬ চনত আইএনএছ সহ্যাদ্ৰীয়ে বুচানত কোন যুটীয়া নৌ অনুশীলনত অংশগ্ৰহণ কৰিছিল?"
+    "as": "2026 চনত আইএনএছ সহ্যাদ্ৰীয়ে বুচানত কোন যুটীয়া নৌ অনুশীলনত অংশগ্ৰহণ কৰিছিল?"
    },
    "options": [
     {
@@ -96418,7 +96418,7 @@ module.exports = {
    "id": "assam-india-current-affairs-161",
    "q": {
     "en": "Which exercise is India's largest multinational air combat exercise hosted in 2026?",
-    "as": "২০২৬ চনত আয়োজিত ভাৰতৰ আটাইতকৈ ডাঙৰ বহুজাতিক বিমান যুদ্ধ অনুশীলন কোন?"
+    "as": "2026 চনত আয়োজিত ভাৰতৰ আটাইতকৈ ডাঙৰ বহুজাতিক বিমান যুদ্ধ অনুশীলন কোন?"
    },
    "options": [
     {
@@ -96448,7 +96448,7 @@ module.exports = {
    "id": "assam-india-current-affairs-162",
    "q": {
     "en": "Who retired as the Chief of the Air Staff of India in October 2026?",
-    "as": "২০২৬ চনৰ অক্টোবৰত কোনে ভাৰতৰ বায়ুসেনাৰ মুৰব্বী হিচাপে অৱসৰ লৈছিল?"
+    "as": "2026 চনৰ অক্টোবৰত কোনে ভাৰতৰ বায়ুসেনাৰ মুৰব্বী হিচাপে অৱসৰ লৈছিল?"
    },
    "options": [
     {
@@ -96508,12 +96508,12 @@ module.exports = {
    "id": "assam-india-current-affairs-164",
    "q": {
     "en": "Which DRDO event showcased India's indigenous defence capabilities in 2026?",
-    "as": "২০২৬ চনত কোন ডিআৰডিঅ' অনুষ্ঠানে ভাৰতৰ থলুৱা প্ৰতিৰক্ষা সামৰ্থ্য প্ৰদৰ্শন কৰিছিল?"
+    "as": "2026 চনত কোন ডিআৰডিঅ' অনুষ্ঠানে ভাৰতৰ থলুৱা প্ৰতিৰক্ষা সামৰ্থ্য প্ৰদৰ্শন কৰিছিল?"
    },
    "options": [
     {
      "en": "VISV-2026",
-     "as": "ভিআইএছভি-২০২৬"
+     "as": "ভিআইএছভি-2026"
     },
     {
      "en": "Aero India",
@@ -96531,7 +96531,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "VISV-2026 showcased India's indigenous defence capabilities.",
-    "as": "ভিআইএছভি-২০২৬ য়ে ভাৰতৰ থলুৱা প্ৰতিৰক্ষা সামৰ্থ্য প্ৰদৰ্শন কৰিছিল।"
+    "as": "ভিআইএছভি-2026 য়ে ভাৰতৰ থলুৱা প্ৰতিৰক্ষা সামৰ্থ্য প্ৰদৰ্শন কৰিছিল।"
    }
   },
   {
@@ -96547,7 +96547,7 @@ module.exports = {
     },
     {
      "en": "Agni-V",
-     "as": "অগ্নি-৫"
+     "as": "অগ্নি-5"
     },
     {
      "en": "BrahMos",
@@ -96555,13 +96555,13 @@ module.exports = {
     },
     {
      "en": "Agni-IV",
-     "as": "অগ্নি-৪"
+     "as": "অগ্নি-4"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "DRDO tested the Agni-V missile with MIRV technology.",
-    "as": "ডিআৰডিঅ'ৱে এমআইআৰভি প্ৰযুক্তিৰে অগ্নি-৫ ক্ষেপণাস্ত্ৰ পৰীক্ষা কৰিছিল।"
+    "as": "ডিআৰডিঅ'ৱে এমআইআৰভি প্ৰযুক্তিৰে অগ্নি-5 ক্ষেপণাস্ত্ৰ পৰীক্ষা কৰিছিল।"
    }
   },
   {
@@ -96658,7 +96658,7 @@ module.exports = {
    "id": "assam-india-current-affairs-169",
    "q": {
     "en": "Which country did India raise concerns with over an F-16 package for Pakistan in 2026?",
-    "as": "২০২৬ চনত পাকিস্তানৰ বাবে এফ-১৬ পেকেজৰ ওপৰত ভাৰতে কোন দেশৰ সৈতে চিন্তা উত্থাপন কৰিছিল?"
+    "as": "2026 চনত পাকিস্তানৰ বাবে এফ-16 পেকেজৰ ওপৰত ভাৰতে কোন দেশৰ সৈতে চিন্তা উত্থাপন কৰিছিল?"
    },
    "options": [
     {
@@ -96681,7 +96681,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "India raised concerns with the USA over an F-16 package for Pakistan.",
-    "as": "পাকিস্তানৰ বাবে এফ-১৬ পেকেজৰ ওপৰত ভাৰতে আমেৰিকাৰ সৈতে চিন্তা উত্থাপন কৰিছিল।"
+    "as": "পাকিস্তানৰ বাবে এফ-16 পেকেজৰ ওপৰত ভাৰতে আমেৰিকাৰ সৈতে চিন্তা উত্থাপন কৰিছিল।"
    }
   },
   {
@@ -96748,7 +96748,7 @@ module.exports = {
    "id": "assam-india-current-affairs-172",
    "q": {
     "en": "Which missile did the USA approve for potential sale to Ukraine in 2026?",
-    "as": "২০২৬ চনত আমেৰিকাই ইউক্ৰেইনলৈ সম্ভাব্য বিক্ৰীৰ বাবে কোন ক্ষেপণাস্ত্ৰ অনুমোদন কৰিছিল?"
+    "as": "2026 চনত আমেৰিকাই ইউক্ৰেইনলৈ সম্ভাব্য বিক্ৰীৰ বাবে কোন ক্ষেপণাস্ত্ৰ অনুমোদন কৰিছিল?"
    },
    "options": [
     {
@@ -96778,7 +96778,7 @@ module.exports = {
    "id": "assam-india-current-affairs-173",
    "q": {
     "en": "Which two countries agreed to set up an AMRAAM assembly facility in 2026?",
-    "as": "২০২৬ চনত কোন দুখন দেশে এএমআৰএএএম সংযোজন সুবিধা স্থাপনত সন্মত হৈছিল?"
+    "as": "2026 চনত কোন দুখন দেশে এএমআৰএএএম সংযোজন সুবিধা স্থাপনত সন্মত হৈছিল?"
    },
    "options": [
     {
@@ -96843,7 +96843,7 @@ module.exports = {
    "options": [
     {
      "en": "Make-II",
-     "as": "মেক-২"
+     "as": "মেক-2"
     },
     {
      "en": "SPARK",
@@ -96898,7 +96898,7 @@ module.exports = {
    "id": "assam-india-current-affairs-177",
    "q": {
     "en": "Which cyclone made landfall near Yanam in October 2026?",
-    "as": "২০২৬ চনৰ অক্টোবৰত কোন ঘূৰ্ণীবতাহে য়ানামৰ ওচৰত উপকূলত আঘাত হানিছিল?"
+    "as": "2026 চনৰ অক্টোবৰত কোন ঘূৰ্ণীবতাহে য়ানামৰ ওচৰত উপকূলত আঘাত হানিছিল?"
    },
    "options": [
     {
@@ -96921,14 +96921,14 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Cyclone Arnab made landfall near Yanam in October 2026.",
-    "as": "ঘূৰ্ণীবতাহ অৰ্ণবে ২০২৬ চনৰ অক্টোবৰত য়ানামৰ ওচৰত উপকূলত আঘাত হানিছিল।"
+    "as": "ঘূৰ্ণীবতাহ অৰ্ণবে 2026 চনৰ অক্টোবৰত য়ানামৰ ওচৰত উপকূলত আঘাত হানিছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-178",
    "q": {
     "en": "A glacial lake outburst flood in Bhutan in 2026 affected which Indian state's districts?",
-    "as": "২০২৬ চনত ভূটানত হোৱা হিমবাহ হ্ৰদ বিস্ফোৰণে কোন ভাৰতীয় ৰাজ্যৰ জিলাক প্ৰভাৱিত কৰিছিল?"
+    "as": "2026 চনত ভূটানত হোৱা হিমবাহ হ্ৰদ বিস্ফোৰণে কোন ভাৰতীয় ৰাজ্যৰ জিলাক প্ৰভাৱিত কৰিছিল?"
    },
    "options": [
     {
@@ -96958,7 +96958,7 @@ module.exports = {
    "id": "assam-india-current-affairs-179",
    "q": {
     "en": "Which district of Assam was NOT listed in the 2026 GLOF flood advisory?",
-    "as": "২০২৬ চনৰ গ্লফ বানপানী উপদেশত অসমৰ কোন জিলা উল্লেখ কৰা নাছিল?"
+    "as": "2026 চনৰ গ্লফ বানপানী উপদেশত অসমৰ কোন জিলা উল্লেখ কৰা নাছিল?"
    },
    "options": [
     {
@@ -96988,7 +96988,7 @@ module.exports = {
    "id": "assam-india-current-affairs-180",
    "q": {
     "en": "Which volcano in the Philippines erupted in October 2026?",
-    "as": "২০২৬ চনৰ অক্টোবৰত ফিলিপাইনছৰ কোন আগ্নেয়গিৰি বিস্ফোৰণ হৈছিল?"
+    "as": "2026 চনৰ অক্টোবৰত ফিলিপাইনছৰ কোন আগ্নেয়গিৰি বিস্ফোৰণ হৈছিল?"
    },
    "options": [
     {
@@ -97011,14 +97011,14 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Mayon Volcano in the Philippines erupted in October 2026.",
-    "as": "ফিলিপাইনছৰ মায়ন আগ্নেয়গিৰি ২০২৬ চনৰ অক্টোবৰত বিস্ফোৰণ হৈছিল।"
+    "as": "ফিলিপাইনছৰ মায়ন আগ্নেয়গিৰি 2026 চনৰ অক্টোবৰত বিস্ফোৰণ হৈছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-181",
    "q": {
     "en": "Which prize made its India debut in Mumbai in 2026?",
-    "as": "২০২৬ চনত মুম্বাইত কোন বঁটাই ভাৰতত আত্মপ্ৰকাশ কৰিছিল?"
+    "as": "2026 চনত মুম্বাইত কোন বঁটাই ভাৰতত আত্মপ্ৰকাশ কৰিছিল?"
    },
    "options": [
     {
@@ -97041,7 +97041,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The Earthshot Prize made its India debut in Mumbai in 2026.",
-    "as": "আৰ্থশ্বট প্ৰাইজে ২০২৬ চনত মুম্বাইত ভাৰতত আত্মপ্ৰকাশ কৰিছিল।"
+    "as": "আৰ্থশ্বট প্ৰাইজে 2026 চনত মুম্বাইত ভাৰতত আত্মপ্ৰকাশ কৰিছিল।"
    }
   },
   {
@@ -97071,7 +97071,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "The Earthshot Prize was launched in 2020 by Prince William.",
-    "as": "আৰ্থশ্বট প্ৰাইজ ২০২০ চনত প্ৰিন্স ৱিলিয়ামে আৰম্ভ কৰিছিল।"
+    "as": "আৰ্থশ্বট প্ৰাইজ 2020 চনত প্ৰিন্স ৱিলিয়ামে আৰম্ভ কৰিছিল।"
    }
   },
   {
@@ -97108,7 +97108,7 @@ module.exports = {
    "id": "assam-india-current-affairs-184",
    "q": {
     "en": "Which new giant waterlily species was identified in Colombia in 2026?",
-    "as": "২০২৬ চনত কলম্বিয়াত কোন নতুন দৈত্যাকাৰ জলপদ্ম প্ৰজাতি চিনাক্ত কৰা হৈছিল?"
+    "as": "2026 চনত কলম্বিয়াত কোন নতুন দৈত্যাকাৰ জলপদ্ম প্ৰজাতি চিনাক্ত কৰা হৈছিল?"
    },
    "options": [
     {
@@ -97138,7 +97138,7 @@ module.exports = {
    "id": "assam-india-current-affairs-185",
    "q": {
     "en": "Which migratory birds arrived at Kolhapur's Masai Plateau in 2026?",
-    "as": "২০২৬ চনত কোহলাপুৰৰ মাচাই মালভূমিত কোন পৰিভ্ৰমী চৰাই আহিছিল?"
+    "as": "2026 চনত কোহলাপুৰৰ মাচাই মালভূমিত কোন পৰিভ্ৰমী চৰাই আহিছিল?"
    },
    "options": [
     {
@@ -97168,7 +97168,7 @@ module.exports = {
    "id": "assam-india-current-affairs-186",
    "q": {
     "en": "Which Indian city recorded eight owl species in a 2026 study?",
-    "as": "২০২৬ চনৰ এক অধ্যয়নত কোন ভাৰতীয় চহৰত আঠটা পেঁচা প্ৰজাতি ৰেকৰ্ড কৰা হৈছিল?"
+    "as": "2026 চনৰ এক অধ্যয়নত কোন ভাৰতীয় চহৰত আঠটা পেঁচা প্ৰজাতি ৰেকৰ্ড কৰা হৈছিল?"
    },
    "options": [
     {
@@ -97288,7 +97288,7 @@ module.exports = {
    "id": "assam-india-current-affairs-190",
    "q": {
     "en": "Which country hosted the first Himalayan Yak Festival in 2026?",
-    "as": "২০২৬ চনত প্ৰথম হিমালয়ী য়াক মহোৎসৱ কোন দেশে আয়োজন কৰিছিল?"
+    "as": "2026 চনত প্ৰথম হিমালয়ী য়াক মহোৎসৱ কোন দেশে আয়োজন কৰিছিল?"
    },
    "options": [
     {
@@ -97348,7 +97348,7 @@ module.exports = {
    "id": "assam-india-current-affairs-192",
    "q": {
     "en": "Which Indian lake saw greater flamingos sighted in 2026?",
-    "as": "২০২৬ চনত কোন ভাৰতীয় হ্ৰদত বৃহৎ ফ্লেমিংগ' দেখা গৈছিল?"
+    "as": "2026 চনত কোন ভাৰতীয় হ্ৰদত বৃহৎ ফ্লেমিংগ' দেখা গৈছিল?"
    },
    "options": [
     {
@@ -97378,7 +97378,7 @@ module.exports = {
    "id": "assam-india-current-affairs-193",
    "q": {
     "en": "Which Indian city hosted the Agrivoltaics World Conference 2026?",
-    "as": "২০২৬ চনত এগ্ৰিভল্টেইকছ বিশ্ব সন্মিলন কোন ভাৰতীয় চহৰে আয়োজন কৰিছিল?"
+    "as": "2026 চনত এগ্ৰিভল্টেইকছ বিশ্ব সন্মিলন কোন ভাৰতীয় চহৰে আয়োজন কৰিছিল?"
    },
    "options": [
     {
@@ -97401,7 +97401,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "The Agrivoltaics World Conference 2026 was held in New Delhi.",
-    "as": "এগ্ৰিভল্টেইকছ বিশ্ব সন্মিলন ২০২৬ নতুন দিল্লীত অনুষ্ঠিত হৈছিল।"
+    "as": "এগ্ৰিভল্টেইকছ বিশ্ব সন্মিলন 2026 নতুন দিল্লীত অনুষ্ঠিত হৈছিল।"
    }
   },
   {
@@ -97468,7 +97468,7 @@ module.exports = {
    "id": "assam-india-current-affairs-196",
    "q": {
     "en": "Which company did the CCI approve Adani Energy Solutions to acquire in 2026?",
-    "as": "২০২৬ চনত চিচিআইয়ে অদানি এনাৰ্জি ছলিউচনছক কোন কোম্পানী অধিগ্ৰহণৰ অনুমোদন দিছিল?"
+    "as": "2026 চনত চিচিআইয়ে অদানি এনাৰ্জি ছলিউচনছক কোন কোম্পানী অধিগ্ৰহণৰ অনুমোদন দিছিল?"
    },
    "options": [
     {
@@ -97498,60 +97498,60 @@ module.exports = {
    "id": "assam-india-current-affairs-197",
    "q": {
     "en": "What was the value of the Adani Energy Solutions-IntelliSmart deal approved in 2026?",
-    "as": "২০২৬ চনত অনুমোদিত অদানি এনাৰ্জি ছলিউশনছ-ইণ্টেলিস্মাৰ্ট চুক্তিৰ মূল্য কিমান আছিল?"
+    "as": "2026 চনত অনুমোদিত অদানি এনাৰ্জি ছলিউশনছ-ইণ্টেলিস্মাৰ্ট চুক্তিৰ মূল্য কিমান আছিল?"
    },
    "options": [
     {
      "en": "Rs 1,856 crore",
-     "as": "১৮৫৬ কোটি টকা"
+     "as": "1856 কোটি টকা"
     },
     {
      "en": "Rs 3,050 crore",
-     "as": "৩০৫০ কোটি টকা"
+     "as": "3050 কোটি টকা"
     },
     {
      "en": "Rs 7,395 crore",
-     "as": "৭৩৯৫ কোটি টকা"
+     "as": "7395 কোটি টকা"
     },
     {
      "en": "Rs 10,000 crore",
-     "as": "১০,০০০ কোটি টকা"
+     "as": "10,000 কোটি টকা"
     }
    ],
    "correct": 1,
    "explanation": {
     "en": "The deal was valued at Rs 3,050 crore.",
-    "as": "চুক্তিখনৰ মূল্য ৩০৫০ কোটি টকা আছিল।"
+    "as": "চুক্তিখনৰ মূল্য 3050 কোটি টকা আছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-198",
    "q": {
     "en": "At what GST rate did the GST Council recommend taxing e-commerce delivery services in 2026?",
-    "as": "২০২৬ চনত জিএছটি পৰিষদে ই-কমাৰ্চ ডেলিভাৰী সেৱাৰ ওপৰত কিমান হাৰত কৰৰ পৰামৰ্শ দিছিল?"
+    "as": "2026 চনত জিএছটি পৰিষদে ই-কমাৰ্চ ডেলিভাৰী সেৱাৰ ওপৰত কিমান হাৰত কৰৰ পৰামৰ্শ দিছিল?"
    },
    "options": [
     {
      "en": "18 per cent",
-     "as": "১৮ শতাংশ"
+     "as": "18 শতাংশ"
     },
     {
      "en": "28 per cent",
-     "as": "২৮ শতাংশ"
+     "as": "28 শতাংশ"
     },
     {
      "en": "5 per cent",
-     "as": "৫ শতাংশ"
+     "as": "5 শতাংশ"
     },
     {
      "en": "12 per cent",
-     "as": "১২ শতাংশ"
+     "as": "12 শতাংশ"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The GST Council recommended a 5 per cent rate for e-commerce delivery services.",
-    "as": "জিএছটি পৰিষদে ই-কমাৰ্চ ডেলিভাৰী সেৱাৰ বাবে ৫ শতাংশ হাৰৰ পৰামৰ্শ দিছিল।"
+    "as": "জিএছটি পৰিষদে ই-কমাৰ্চ ডেলিভাৰী সেৱাৰ বাবে 5 শতাংশ হাৰৰ পৰামৰ্শ দিছিল।"
    }
   },
   {
@@ -97581,7 +97581,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Ajay Seth is associated with IRDAI leadership in 2026.",
-    "as": "অজয় শেঠ ২০২৬ চনত আইআৰডিএআই নেতৃত্বৰ সৈতে জড়িত।"
+    "as": "অজয় শেঠ 2026 চনত আইআৰডিএআই নেতৃত্বৰ সৈতে জড়িত।"
    }
   },
   {
@@ -97648,7 +97648,7 @@ module.exports = {
    "id": "assam-india-current-affairs-202",
    "q": {
     "en": "Where did the GST Council hold its 57th meeting in 2026?",
-    "as": "২০২৬ চনত জিএছটি পৰিষদে তেওঁলোকৰ ৫৭ সংখ্যক বৈঠক ক'ত অনুষ্ঠিত কৰিছিল?"
+    "as": "2026 চনত জিএছটি পৰিষদে তেওঁলোকৰ 57 সংখ্যক বৈঠক ক'ত অনুষ্ঠিত কৰিছিল?"
    },
    "options": [
     {
@@ -97671,44 +97671,44 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The GST Council's 57th meeting was held in New Delhi.",
-    "as": "জিএছটি পৰিষদৰ ৫৭ সংখ্যক বৈঠক নতুন দিল্লীত অনুষ্ঠিত হৈছিল।"
+    "as": "জিএছটি পৰিষদৰ 57 সংখ্যক বৈঠক নতুন দিল্লীত অনুষ্ঠিত হৈছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-203",
    "q": {
     "en": "What was the previous GST rate on e-commerce delivery services before the 2026 revision?",
-    "as": "২০২৬ চনৰ সংশোধনৰ আগতে ই-কমাৰ্চ ডেলিভাৰী সেৱাৰ ওপৰত পূৰ্বৰ জিএছটি হাৰ কিমান আছিল?"
+    "as": "2026 চনৰ সংশোধনৰ আগতে ই-কমাৰ্চ ডেলিভাৰী সেৱাৰ ওপৰত পূৰ্বৰ জিএছটি হাৰ কিমান আছিল?"
    },
    "options": [
     {
      "en": "18 per cent",
-     "as": "১৮ শতাংশ"
+     "as": "18 শতাংশ"
     },
     {
      "en": "12 per cent",
-     "as": "১২ শতাংশ"
+     "as": "12 শতাংশ"
     },
     {
      "en": "28 per cent",
-     "as": "২৮ শতাংশ"
+     "as": "28 শতাংশ"
     },
     {
      "en": "5 per cent",
-     "as": "৫ শতাংশ"
+     "as": "5 শতাংশ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The rate was reduced from 18 per cent to 5 per cent.",
-    "as": "হাৰ ১৮ শতাংশৰ পৰা ৫ শতাংশলৈ হ্ৰাস কৰা হৈছিল।"
+    "as": "হাৰ 18 শতাংশৰ পৰা 5 শতাংশলৈ হ্ৰাস কৰা হৈছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-204",
    "q": {
     "en": "Which body announced that November would be Grievance Resolution Month in 2026?",
-    "as": "২০২৬ চনত নৱেম্বৰক অভিযোগ নিষ্পত্তি মাহ হিচাপে কোন সংস্থাই ঘোষণা কৰিছিল?"
+    "as": "2026 চনত নৱেম্বৰক অভিযোগ নিষ্পত্তি মাহ হিচাপে কোন সংস্থাই ঘোষণা কৰিছিল?"
    },
    "options": [
     {
@@ -97738,7 +97738,7 @@ module.exports = {
    "id": "assam-india-current-affairs-205",
    "q": {
     "en": "Which Indian airport was approved as an export point for agarwood in 2026?",
-    "as": "২০২৬ চনত কোন ভাৰতীয় বিমানবন্দৰক আগৰ কাঠ ৰপ্তানিৰ বিন্দু হিচাপে অনুমোদন কৰা হৈছিল?"
+    "as": "2026 চনত কোন ভাৰতীয় বিমানবন্দৰক আগৰ কাঠ ৰপ্তানিৰ বিন্দু হিচাপে অনুমোদন কৰা হৈছিল?"
    },
    "options": [
     {
@@ -97768,7 +97768,7 @@ module.exports = {
    "id": "assam-india-current-affairs-206",
    "q": {
     "en": "Which state accounts for about 81 per cent of India's agarwood production?",
-    "as": "কোন ৰাজ্যই ভাৰতৰ প্ৰায় ৮১ শতাংশ আগৰ কাঠ উৎপাদন কৰে?"
+    "as": "কোন ৰাজ্যই ভাৰতৰ প্ৰায় 81 শতাংশ আগৰ কাঠ উৎপাদন কৰে?"
    },
    "options": [
     {
@@ -97791,14 +97791,14 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Assam accounts for about 81 per cent of India's agarwood production.",
-    "as": "অসমে ভাৰতৰ প্ৰায় ৮১ শতাংশ আগৰ কাঠ উৎপাদন কৰে।"
+    "as": "অসমে ভাৰতৰ প্ৰায় 81 শতাংশ আগৰ কাঠ উৎপাদন কৰে।"
    }
   },
   {
    "id": "assam-india-current-affairs-207",
    "q": {
     "en": "Which state's jumbo custard apple entered the international market for the first time in 2026?",
-    "as": "২০২৬ চনত কোন ৰাজ্যৰ জাম্ব' কাষ্টাৰ্ড এপলে প্ৰথমবাৰৰ বাবে আন্তৰ্জাতিক বজাৰত প্ৰৱেশ কৰিছিল?"
+    "as": "2026 চনত কোন ৰাজ্যৰ জাম্ব' কাষ্টাৰ্ড এপলে প্ৰথমবাৰৰ বাবে আন্তৰ্জাতিক বজাৰত প্ৰৱেশ কৰিছিল?"
    },
    "options": [
     {
@@ -97858,7 +97858,7 @@ module.exports = {
    "id": "assam-india-current-affairs-209",
    "q": {
     "en": "Which scheme was extended for cotton import duty exemption until December 2026?",
-    "as": "২০২৬ চনৰ ডিচেম্বৰলৈ কপাহ আমদানি কৰ ৰেহাইৰ বাবে কোন আঁচনি বৃদ্ধি কৰা হৈছিল?"
+    "as": "2026 চনৰ ডিচেম্বৰলৈ কপাহ আমদানি কৰ ৰেহাইৰ বাবে কোন আঁচনি বৃদ্ধি কৰা হৈছিল?"
    },
    "options": [
     {
@@ -97888,7 +97888,7 @@ module.exports = {
    "id": "assam-india-current-affairs-210",
    "q": {
     "en": "Who took charge as Chairman and Managing Director of IREDA in 2026?",
-    "as": "২০২৬ চনত ইৰেডাৰ অধ্যক্ষ আৰু পৰিচালন সঞ্চালক হিচাপে কোনে দায়িত্ব লৈছিল?"
+    "as": "2026 চনত ইৰেডাৰ অধ্যক্ষ আৰু পৰিচালন সঞ্চালক হিচাপে কোনে দায়িত্ব লৈছিল?"
    },
    "options": [
     {
@@ -97911,7 +97911,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Jatin Kumar Nayak took charge as IREDA CMD in 2026.",
-    "as": "যতীন কুমাৰ নায়কে ২০২৬ চনত ইৰেডাৰ চিএমডি হিচাপে দায়িত্ব লৈছিল।"
+    "as": "যতীন কুমাৰ নায়কে 2026 চনত ইৰেডাৰ চিএমডি হিচাপে দায়িত্ব লৈছিল।"
    }
   },
   {
@@ -97978,7 +97978,7 @@ module.exports = {
    "id": "assam-india-current-affairs-213",
    "q": {
     "en": "Who succeeded Noel Tata as Chairman of Trent Ltd in 2026?",
-    "as": "২০২৬ চনত ন'ৱেল টাটাৰ পিছত ট্ৰেণ্ট লিমিটেডৰ অধ্যক্ষ কোন হৈছিল?"
+    "as": "2026 চনত ন'ৱেল টাটাৰ পিছত ট্ৰেণ্ট লিমিটেডৰ অধ্যক্ষ কোন হৈছিল?"
    },
    "options": [
     {
@@ -98008,7 +98008,7 @@ module.exports = {
    "id": "assam-india-current-affairs-214",
    "q": {
     "en": "Which regulatory body fined CDSL in 2026?",
-    "as": "২০২৬ চনত কোন নিয়ন্ত্ৰক সংস্থাই চিডিএছএলক জৰিমনা বিহিছিল?"
+    "as": "2026 চনত কোন নিয়ন্ত্ৰক সংস্থাই চিডিএছএলক জৰিমনা বিহিছিল?"
    },
    "options": [
     {
@@ -98043,32 +98043,32 @@ module.exports = {
    "options": [
     {
      "en": "5 per cent",
-     "as": "৫ শতাংশ"
+     "as": "5 শতাংশ"
     },
     {
      "en": "12 per cent",
-     "as": "১২ শতাংশ"
+     "as": "12 শতাংশ"
     },
     {
      "en": "18 per cent",
-     "as": "১৮ শতাংশ"
+     "as": "18 শতাংশ"
     },
     {
      "en": "28 per cent",
-     "as": "২৮ শতাংশ"
+     "as": "28 শতাংশ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "The Council recommended 5 per cent without input tax credit.",
-    "as": "পৰিষদে ইনপুট টেক্স ক্ৰেডিট নোহোৱাকৈ ৫ শতাংশৰ পৰামৰ্শ দিছিল।"
+    "as": "পৰিষদে ইনপুট টেক্স ক্ৰেডিট নোহোৱাকৈ 5 শতাংশৰ পৰামৰ্শ দিছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-216",
    "q": {
     "en": "Where was the 19th G20 Summit held in November 2024?",
-    "as": "২০২৪ চনৰ নৱেম্বৰত ১৯ সংখ্যক জি২০ শীৰ্ষ সন্মিলন ক'ত অনুষ্ঠিত হৈছিল?"
+    "as": "2024 চনৰ নৱেম্বৰত 19 সংখ্যক জি20 শীৰ্ষ সন্মিলন ক'ত অনুষ্ঠিত হৈছিল?"
    },
    "options": [
     {
@@ -98091,14 +98091,14 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "The 19th G20 Summit was held in Rio de Janeiro, Brazil.",
-    "as": "১৯ সংখ্যক জি২০ শীৰ্ষ সন্মিলন ব্ৰাজিলৰ ৰিঅ' ডি জেনেৰোত অনুষ্ঠিত হৈছিল।"
+    "as": "19 সংখ্যক জি20 শীৰ্ষ সন্মিলন ব্ৰাজিলৰ ৰিঅ' ডি জেনেৰোত অনুষ্ঠিত হৈছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-217",
    "q": {
     "en": "Which initiative was launched under Brazil's G20 presidency?",
-    "as": "ব্ৰাজিলৰ জি২০ অধ্যক্ষতাৰ অধীনত কোন প্ৰয়াস আৰম্ভ কৰা হৈছিল?"
+    "as": "ব্ৰাজিলৰ জি20 অধ্যক্ষতাৰ অধীনত কোন প্ৰয়াস আৰম্ভ কৰা হৈছিল?"
    },
    "options": [
     {
@@ -98121,7 +98121,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "The Global Alliance Against Hunger and Poverty was launched at the Rio G20 Summit.",
-    "as": "ৰিঅ' জি২০ শীৰ্ষ সন্মিলনত ভোক আৰু দাৰিদ্ৰ্যৰ বিৰুদ্ধে বিশ্ব মিত্ৰজোঁট আৰম্ভ কৰা হৈছিল।"
+    "as": "ৰিঅ' জি20 শীৰ্ষ সন্মিলনত ভোক আৰু দাৰিদ্ৰ্যৰ বিৰুদ্ধে বিশ্ব মিত্ৰজোঁট আৰম্ভ কৰা হৈছিল।"
    }
   },
   {
@@ -98158,7 +98158,7 @@ module.exports = {
    "id": "assam-india-current-affairs-219",
    "q": {
     "en": "Where was the SCO Council of Heads of Government meeting held in October 2026?",
-    "as": "২০২৬ চনৰ অক্টোবৰত এছচিঅ' চৰকাৰ প্ৰধান পৰিষদৰ বৈঠক ক'ত অনুষ্ঠিত হৈছিল?"
+    "as": "2026 চনৰ অক্টোবৰত এছচিঅ' চৰকাৰ প্ৰধান পৰিষদৰ বৈঠক ক'ত অনুষ্ঠিত হৈছিল?"
    },
    "options": [
     {
@@ -98188,7 +98188,7 @@ module.exports = {
    "id": "assam-india-current-affairs-220",
    "q": {
     "en": "Where will the ICAR-CGIAR Science and Partnership Week 2027 be held?",
-    "as": "আইচিএআৰ-চিজিআইএআৰ বিজ্ঞান আৰু অংশীদাৰিত্ব সপ্তাহ ২০২৭ ক'ত অনুষ্ঠিত হ'ব?"
+    "as": "আইচিএআৰ-চিজিআইএআৰ বিজ্ঞান আৰু অংশীদাৰিত্ব সপ্তাহ 2027 ক'ত অনুষ্ঠিত হ'ব?"
    },
    "options": [
     {
@@ -98211,14 +98211,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "The ICAR-CGIAR Science and Partnership Week 2027 will be held in New Delhi.",
-    "as": "আইচিএআৰ-চিজিআইএআৰ বিজ্ঞান আৰু অংশীদাৰিত্ব সপ্তাহ ২০২৭ নতুন দিল্লীত অনুষ্ঠিত হ'ব।"
+    "as": "আইচিএআৰ-চিজিআইএআৰ বিজ্ঞান আৰু অংশীদাৰিত্ব সপ্তাহ 2027 নতুন দিল্লীত অনুষ্ঠিত হ'ব।"
    }
   },
   {
    "id": "assam-india-current-affairs-221",
    "q": {
     "en": "Which institute will host the ICAR-CGIAR Science and Partnership Week 2027?",
-    "as": "আইচিএআৰ-চিজিআইএআৰ বিজ্ঞান আৰু অংশীদাৰিত্ব সপ্তাহ ২০২৭ কোন প্ৰতিষ্ঠানে আয়োজন কৰিব?"
+    "as": "আইচিএআৰ-চিজিআইএআৰ বিজ্ঞান আৰু অংশীদাৰিত্ব সপ্তাহ 2027 কোন প্ৰতিষ্ঠানে আয়োজন কৰিব?"
    },
    "options": [
     {
@@ -98241,14 +98241,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "ICRISAT will host the ICAR-CGIAR Science and Partnership Week 2027.",
-    "as": "আইচিআৰআইএছএটিয়ে আইচিএআৰ-চিজিআইএআৰ বিজ্ঞান আৰু অংশীদাৰিত্ব সপ্তাহ ২০২৭ আয়োজন কৰিব।"
+    "as": "আইচিআৰআইএছএটিয়ে আইচিএআৰ-চিজিআইএআৰ বিজ্ঞান আৰু অংশীদাৰিত্ব সপ্তাহ 2027 আয়োজন কৰিব।"
    }
   },
   {
    "id": "assam-india-current-affairs-222",
    "q": {
     "en": "Where was the National Urban Conclave 2026 held?",
-    "as": "ৰাষ্ট্ৰীয় চহৰীয়া সন্মিলন ২০২৬ ক'ত অনুষ্ঠিত হৈছিল?"
+    "as": "ৰাষ্ট্ৰীয় চহৰীয়া সন্মিলন 2026 ক'ত অনুষ্ঠিত হৈছিল?"
    },
    "options": [
     {
@@ -98271,14 +98271,14 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "The National Urban Conclave 2026 was held in Bhubaneswar.",
-    "as": "ৰাষ্ট্ৰীয় চহৰীয়া সন্মিলন ২০২৬ ভুৱনেশ্বৰত অনুষ্ঠিত হৈছিল।"
+    "as": "ৰাষ্ট্ৰীয় চহৰীয়া সন্মিলন 2026 ভুৱনেশ্বৰত অনুষ্ঠিত হৈছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-223",
    "q": {
     "en": "Where will the Indian Navy host the Indo-Pacific Regional Dialogue 2026?",
-    "as": "ভাৰতীয় নৌসেনাই ইন্দো-পেচিফিক আঞ্চলিক সংলাপ ২০২৬ ক'ত আয়োজন কৰিব?"
+    "as": "ভাৰতীয় নৌসেনাই ইন্দো-পেচিফিক আঞ্চলিক সংলাপ 2026 ক'ত আয়োজন কৰিব?"
    },
    "options": [
     {
@@ -98301,14 +98301,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "The Indian Navy will host the Indo-Pacific Regional Dialogue 2026 in New Delhi.",
-    "as": "ভাৰতীয় নৌসেনাই নতুন দিল্লীত ইন্দো-পেচিফিক আঞ্চলিক সংলাপ ২০২৬ আয়োজন কৰিব।"
+    "as": "ভাৰতীয় নৌসেনাই নতুন দিল্লীত ইন্দো-পেচিফিক আঞ্চলিক সংলাপ 2026 আয়োজন কৰিব।"
    }
   },
   {
    "id": "assam-india-current-affairs-224",
    "q": {
     "en": "Which city hosted the Earthshot Prize 2026 ceremony?",
-    "as": "২০২৬ চনৰ আৰ্থশ্বট প্ৰাইজ অনুষ্ঠান কোন চহৰত অনুষ্ঠিত হৈছিল?"
+    "as": "2026 চনৰ আৰ্থশ্বট প্ৰাইজ অনুষ্ঠান কোন চহৰত অনুষ্ঠিত হৈছিল?"
    },
    "options": [
     {
@@ -98331,14 +98331,14 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "The Earthshot Prize 2026 ceremony was held in Mumbai.",
-    "as": "আৰ্থশ্বট প্ৰাইজ ২০২৬ অনুষ্ঠান মুম্বাইত অনুষ্ঠিত হৈছিল।"
+    "as": "আৰ্থশ্বট প্ৰাইজ 2026 অনুষ্ঠান মুম্বাইত অনুষ্ঠিত হৈছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-225",
    "q": {
     "en": "Where will CyberTech Asia 2027 be held?",
-    "as": "চাইবেৰটেক এছিয়া ২০২৭ ক'ত অনুষ্ঠিত হ'ব?"
+    "as": "চাইবেৰটেক এছিয়া 2027 ক'ত অনুষ্ঠিত হ'ব?"
    },
    "options": [
     {
@@ -98361,14 +98361,14 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "CyberTech Asia 2027 will be held in Mumbai.",
-    "as": "চাইবেৰটেক এছিয়া ২০২৭ মুম্বাইত অনুষ্ঠিত হ'ব।"
+    "as": "চাইবেৰটেক এছিয়া 2027 মুম্বাইত অনুষ্ঠিত হ'ব।"
    }
   },
   {
    "id": "assam-india-current-affairs-226",
    "q": {
     "en": "Where did the Bharat 6G Symposium 2026 open?",
-    "as": "ভাৰত ৬জি সন্মিলন ২০২৬ ক'ত আৰম্ভ হৈছিল?"
+    "as": "ভাৰত 6জি সন্মিলন 2026 ক'ত আৰম্ভ হৈছিল?"
    },
    "options": [
     {
@@ -98391,14 +98391,14 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "The Bharat 6G Symposium 2026 opened in New Delhi.",
-    "as": "ভাৰত ৬জি সন্মিলন ২০২৬ নতুন দিল্লীত আৰম্ভ হৈছিল।"
+    "as": "ভাৰত 6জি সন্মিলন 2026 নতুন দিল্লীত আৰম্ভ হৈছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-227",
    "q": {
     "en": "Where did FICCI FRAMES 2026 begin?",
-    "as": "ফিকি ফ্ৰেমছ ২০২৬ ক'ত আৰম্ভ হৈছিল?"
+    "as": "ফিকি ফ্ৰেমছ 2026 ক'ত আৰম্ভ হৈছিল?"
    },
    "options": [
     {
@@ -98421,14 +98421,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "FICCI FRAMES 2026 began in Mumbai.",
-    "as": "ফিকি ফ্ৰেমছ ২০২৬ মুম্বাইত আৰম্ভ হৈছিল।"
+    "as": "ফিকি ফ্ৰেমছ 2026 মুম্বাইত আৰম্ভ হৈছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-228",
    "q": {
     "en": "Where was the 7th Agrivoltaics World Conference 2026 held?",
-    "as": "৭ সংখ্যক এগ্ৰিভল্টেইকছ বিশ্ব সন্মিলন ২০২৬ ক'ত অনুষ্ঠিত হৈছিল?"
+    "as": "7 সংখ্যক এগ্ৰিভল্টেইকছ বিশ্ব সন্মিলন 2026 ক'ত অনুষ্ঠিত হৈছিল?"
    },
    "options": [
     {
@@ -98451,7 +98451,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "The 7th Agrivoltaics World Conference was held in New Delhi.",
-    "as": "৭ সংখ্যক এগ্ৰিভল্টেইকছ বিশ্ব সন্মিলন নতুন দিল্লীত অনুষ্ঠিত হৈছিল।"
+    "as": "7 সংখ্যক এগ্ৰিভল্টেইকছ বিশ্ব সন্মিলন নতুন দিল্লীত অনুষ্ঠিত হৈছিল।"
    }
   },
   {
@@ -98548,7 +98548,7 @@ module.exports = {
    "id": "assam-india-current-affairs-232",
    "q": {
     "en": "Which Japanese author died in October 2026?",
-    "as": "২০২৬ চনৰ অক্টোবৰত কোন জাপানী লেখকৰ মৃত্যু হৈছিল?"
+    "as": "2026 চনৰ অক্টোবৰত কোন জাপানী লেখকৰ মৃত্যু হৈছিল?"
    },
    "options": [
     {
@@ -98571,14 +98571,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Japanese novelist Ryu Murakami died in October 2026.",
-    "as": "জাপানী ঔপন্যাসিক ৰিউ মোৰাকামিৰ ২০২৬ চনৰ অক্টোবৰত মৃত্যু হৈছিল।"
+    "as": "জাপানী ঔপন্যাসিক ৰিউ মোৰাকামিৰ 2026 চনৰ অক্টোবৰত মৃত্যু হৈছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-233",
    "q": {
     "en": "Which famous jeweller associated with the Sengol died in 2026?",
-    "as": "২০২৬ চনত চেংগলৰ সৈতে জড়িত কোন বিখ্যাত অলংকাৰিকৰ মৃত্যু হৈছিল?"
+    "as": "2026 চনত চেংগলৰ সৈতে জড়িত কোন বিখ্যাত অলংকাৰিকৰ মৃত্যু হৈছিল?"
    },
    "options": [
     {
@@ -98601,14 +98601,14 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Vummidi Ethiraj, associated with crafting the Sengol, died in 2026.",
-    "as": "চেংগল নিৰ্মাণৰ সৈতে জড়িত ভুম্মিদি এথিৰাজৰ ২০২৬ চনত মৃত্যু হৈছিল।"
+    "as": "চেংগল নিৰ্মাণৰ সৈতে জড়িত ভুম্মিদি এথিৰাজৰ 2026 চনত মৃত্যু হৈছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-234",
    "q": {
     "en": "Where was the 65th National Exhibition of Art held in 2026?",
-    "as": "২০২৬ চনত ৬৫ সংখ্যক ৰাষ্ট্ৰীয় কলা প্ৰদৰ্শনী ক'ত অনুষ্ঠিত হৈছিল?"
+    "as": "2026 চনত 65 সংখ্যক ৰাষ্ট্ৰীয় কলা প্ৰদৰ্শনী ক'ত অনুষ্ঠিত হৈছিল?"
    },
    "options": [
     {
@@ -98631,7 +98631,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "The 65th National Exhibition of Art was held in New Delhi.",
-    "as": "৬৫ সংখ্যক ৰাষ্ট্ৰীয় কলা প্ৰদৰ্শনী নতুন দিল্লীত অনুষ্ঠিত হৈছিল।"
+    "as": "65 সংখ্যক ৰাষ্ট্ৰীয় কলা প্ৰদৰ্শনী নতুন দিল্লীত অনুষ্ঠিত হৈছিল।"
    }
   },
   {
@@ -98668,7 +98668,7 @@ module.exports = {
    "id": "assam-india-current-affairs-236",
    "q": {
     "en": "Which award did Pavani Pasumarthi receive for Kuchipudi music in 2026?",
-    "as": "২০২৬ চনত কুচিপুড়ি সংগীতৰ বাবে পাৱনী পাচুমাৰ্থীয়ে কোন বঁটা লাভ কৰিছিল?"
+    "as": "2026 চনত কুচিপুড়ি সংগীতৰ বাবে পাৱনী পাচুমাৰ্থীয়ে কোন বঁটা লাভ কৰিছিল?"
    },
    "options": [
     {
@@ -98703,25 +98703,25 @@ module.exports = {
    "options": [
     {
      "en": "40 years",
-     "as": "৪০ বছৰ"
+     "as": "40 বছৰ"
     },
     {
      "en": "30 years",
-     "as": "৩০ বছৰ"
+     "as": "30 বছৰ"
     },
     {
      "en": "35 years",
-     "as": "৩৫ বছৰ"
+     "as": "35 বছৰ"
     },
     {
      "en": "45 years",
-     "as": "৪৫ বছৰ"
+     "as": "45 বছৰ"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "It is open to artists up to 40 years of age.",
-    "as": "ই ৪০ বছৰ বয়সলৈকে শিল্পীসকলৰ বাবে মুকলি।"
+    "as": "ই 40 বছৰ বয়সলৈকে শিল্পীসকলৰ বাবে মুকলি।"
    }
   },
   {
@@ -98763,25 +98763,25 @@ module.exports = {
    "options": [
     {
      "en": "1998",
-     "as": "১৯৯৮"
+     "as": "1998"
     },
     {
      "en": "2005",
-     "as": "২০০৫"
+     "as": "2005"
     },
     {
      "en": "2001",
-     "as": "২০০১"
+     "as": "2001"
     },
     {
      "en": "1992",
-     "as": "১৯৯২"
+     "as": "1992"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "Ustad Bismillah Khan received the Bharat Ratna in 2001.",
-    "as": "ওস্তাদ বিছমিল্লাহ খানে ২০০১ চনত ভাৰত ৰত্ন লাভ কৰিছিল।"
+    "as": "ওস্তাদ বিছমিল্লাহ খানে 2001 চনত ভাৰত ৰত্ন লাভ কৰিছিল।"
    }
   },
   {
@@ -99033,25 +99033,25 @@ module.exports = {
    "options": [
     {
      "en": "17 January",
-     "as": "১৭ জানুৱাৰী"
+     "as": "17 জানুৱাৰী"
     },
     {
      "en": "7 January",
-     "as": "৭ জানুৱাৰী"
+     "as": "7 জানুৱাৰী"
     },
     {
      "en": "17 February",
-     "as": "১৭ ফেব্ৰুৱাৰী"
+     "as": "17 ফেব্ৰুৱাৰী"
     },
     {
      "en": "27 January",
-     "as": "২৭ জানুৱাৰী"
+     "as": "27 জানুৱাৰী"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Silpi Divas is observed on 17 January in Assam.",
-    "as": "অসমত শিল্পী দিৱস ১৭ জানুৱাৰীত পালন কৰা হয়।"
+    "as": "অসমত শিল্পী দিৱস 17 জানুৱাৰীত পালন কৰা হয়।"
    }
   },
   {
@@ -99093,25 +99093,25 @@ module.exports = {
    "options": [
     {
      "en": "9 October",
-     "as": "৯ অক্টোবৰ"
+     "as": "9 অক্টোবৰ"
     },
     {
      "en": "29 September",
-     "as": "২৯ ছেপ্তেম্বৰ"
+     "as": "29 ছেপ্তেম্বৰ"
     },
     {
      "en": "19 October",
-     "as": "১৯ অক্টোবৰ"
+     "as": "19 অক্টোবৰ"
     },
     {
      "en": "29 October",
-     "as": "২৯ অক্টোবৰ"
+     "as": "29 অক্টোবৰ"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "World Psoriasis Day is observed on 29 October.",
-    "as": "বিশ্ব ছ'ৰিয়াছিছ দিৱস ২৯ অক্টোবৰত পালন কৰা হয়।"
+    "as": "বিশ্ব ছ'ৰিয়াছিছ দিৱস 29 অক্টোবৰত পালন কৰা হয়।"
    }
   },
   {
@@ -99148,7 +99148,7 @@ module.exports = {
    "id": "assam-india-current-affairs-252",
    "q": {
     "en": "Which country ratified the Caspian Sea Convention in 2026?",
-    "as": "২০২৬ চনত কোন দেশে কাস্পিয়ান সাগৰ সন্মিলন অনুমোদন কৰিছিল?"
+    "as": "2026 চনত কোন দেশে কাস্পিয়ান সাগৰ সন্মিলন অনুমোদন কৰিছিল?"
    },
    "options": [
     {
@@ -99171,14 +99171,14 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Iran ratified the 2018 Convention on the Legal Status of the Caspian Sea.",
-    "as": "ইৰাণে ২০১৮ চনৰ কাস্পিয়ান সাগৰৰ আইনী স্থিতি সন্মিলন অনুমোদন কৰিছিল।"
+    "as": "ইৰাণে 2018 চনৰ কাস্পিয়ান সাগৰৰ আইনী স্থিতি সন্মিলন অনুমোদন কৰিছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-253",
    "q": {
     "en": "Which classical Tamil text is the focus of Kashi Tamil Sangamam 5.0?",
-    "as": "কাশী তামিল সংগমম ৫.০ ৰ কেন্দ্ৰবিন্দু কোন ধ্ৰুপদী তামিল গ্ৰন্থ?"
+    "as": "কাশী তামিল সংগমম 5.0 ৰ কেন্দ্ৰবিন্দু কোন ধ্ৰুপদী তামিল গ্ৰন্থ?"
    },
    "options": [
     {
@@ -99201,7 +99201,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Kashi Tamil Sangamam 5.0 focuses on the Thirukkural.",
-    "as": "কাশী তামিল সংগমম ৫.০ তিৰুক্কুৰালৰ ওপৰত কেন্দ্ৰিত।"
+    "as": "কাশী তামিল সংগমম 5.0 তিৰুক্কুৰালৰ ওপৰত কেন্দ্ৰিত।"
    }
   },
   {
@@ -99213,25 +99213,25 @@ module.exports = {
    "options": [
     {
      "en": "1,000",
-     "as": "১০০০"
+     "as": "1000"
     },
     {
      "en": "1,500",
-     "as": "১৫০০"
+     "as": "1500"
     },
     {
      "en": "1,330",
-     "as": "১৩৩০"
+     "as": "1330"
     },
     {
      "en": "2,000",
-     "as": "২০০০"
+     "as": "2000"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The Thirukkural contains 1,330 couplets.",
-    "as": "তিৰুক্কুৰালত ১৩৩০ টা দোহা আছে।"
+    "as": "তিৰুক্কুৰালত 1330 টা দোহা আছে।"
    }
   },
   {
@@ -99298,7 +99298,7 @@ module.exports = {
    "id": "assam-india-current-affairs-257",
    "q": {
     "en": "Which city hosted the 2026 National Urban Conclave?",
-    "as": "২০২৬ ৰাষ্ট্ৰীয় চহৰীয়া সন্মিলন কোন চহৰে আয়োজন কৰিছিল?"
+    "as": "2026 ৰাষ্ট্ৰীয় চহৰীয়া সন্মিলন কোন চহৰে আয়োজন কৰিছিল?"
    },
    "options": [
     {
@@ -99321,7 +99321,7 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Bhubaneswar hosted the National Urban Conclave 2026.",
-    "as": "ভুৱনেশ্বৰে ৰাষ্ট্ৰীয় চহৰীয়া সন্মিলন ২০২৬ আয়োজন কৰিছিল।"
+    "as": "ভুৱনেশ্বৰে ৰাষ্ট্ৰীয় চহৰীয়া সন্মিলন 2026 আয়োজন কৰিছিল।"
    }
   },
   {
@@ -99358,7 +99358,7 @@ module.exports = {
    "id": "assam-india-current-affairs-259",
    "q": {
     "en": "Which Indian museum was the only one in the 2026 world's 100 best museums list?",
-    "as": "২০২৬ চনৰ বিশ্বৰ ১০০ শ্ৰেষ্ঠ সংগ্ৰহালয় তালিকাত কোন ভাৰতীয় সংগ্ৰহালয় একমাত্ৰ আছিল?"
+    "as": "2026 চনৰ বিশ্বৰ 100 শ্ৰেষ্ঠ সংগ্ৰহালয় তালিকাত কোন ভাৰতীয় সংগ্ৰহালয় একমাত্ৰ আছিল?"
    },
    "options": [
     {
@@ -99381,14 +99381,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "The Bihar Museum was the only Indian museum in the 2026 list.",
-    "as": "বিহাৰ সংগ্ৰহালয় ২০২৬ তালিকাত একমাত্ৰ ভাৰতীয় সংগ্ৰহালয় আছিল।"
+    "as": "বিহাৰ সংগ্ৰহালয় 2026 তালিকাত একমাত্ৰ ভাৰতীয় সংগ্ৰহালয় আছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-260",
    "q": {
     "en": "Which museum topped the 2026 list of the world's best museums?",
-    "as": "২০২৬ চনৰ বিশ্বৰ শ্ৰেষ্ঠ সংগ্ৰহালয় তালিকাত কোন সংগ্ৰহালয়ে শীৰ্ষস্থান লাভ কৰিছিল?"
+    "as": "2026 চনৰ বিশ্বৰ শ্ৰেষ্ঠ সংগ্ৰহালয় তালিকাত কোন সংগ্ৰহালয়ে শীৰ্ষস্থান লাভ কৰিছিল?"
    },
    "options": [
     {
@@ -99411,14 +99411,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Mexico City's Museo Nacional de Antropologia topped the 2026 list.",
-    "as": "মেক্সিকো চহৰৰ জাতীয় নৃতত্ত্ব সংগ্ৰহালয়ে ২০২৬ তালিকাত শীৰ্ষস্থান লাভ কৰিছিল।"
+    "as": "মেক্সিকো চহৰৰ জাতীয় নৃতত্ত্ব সংগ্ৰহালয়ে 2026 তালিকাত শীৰ্ষস্থান লাভ কৰিছিল।"
    }
   },
   {
    "id": "assam-india-current-affairs-261",
    "q": {
     "en": "Which drone show set a Guinness World Record in Mysuru in 2026?",
-    "as": "২০২৬ চনত মহীশূৰত কোন ড্ৰ'ন শ্ব'ই গিনিজ বিশ্ব ৰেকৰ্ড স্থাপন কৰিছিল?"
+    "as": "2026 চনত মহীশূৰত কোন ড্ৰ'ন শ্ব'ই গিনিজ বিশ্ব ৰেকৰ্ড স্থাপন কৰিছিল?"
    },
    "options": [
     {
@@ -99453,25 +99453,25 @@ module.exports = {
    "options": [
     {
      "en": "5,000",
-     "as": "৫০০০"
+     "as": "5000"
     },
     {
      "en": "2,000",
-     "as": "২০০০"
+     "as": "2000"
     },
     {
      "en": "3,473",
-     "as": "৩৪৭৩"
+     "as": "3473"
     },
     {
      "en": "1,000",
-     "as": "১০০০"
+     "as": "1000"
     }
    ],
    "correct": 2,
    "explanation": {
     "en": "The drone show used 3,473 drones.",
-    "as": "ড্ৰ'ন শ্ব'ত ৩৪৭৩ টা ড্ৰ'ন ব্যৱহাৰ কৰা হৈছিল।"
+    "as": "ড্ৰ'ন শ্ব'ত 3473 টা ড্ৰ'ন ব্যৱহাৰ কৰা হৈছিল।"
    }
   },
   {
@@ -99508,7 +99508,7 @@ module.exports = {
    "id": "assam-india-current-affairs-264",
    "q": {
     "en": "Which Chola-era bronze idols were unearthed in Nagapattinam in 2026?",
-    "as": "২০২৬ চনত নাগাপট্টিনামত কোন চোল যুগৰ ব্ৰঞ্জ মূৰ্তি উদ্ধাৰ কৰা হৈছিল?"
+    "as": "2026 চনত নাগাপট্টিনামত কোন চোল যুগৰ ব্ৰঞ্জ মূৰ্তি উদ্ধাৰ কৰা হৈছিল?"
    },
    "options": [
     {
@@ -99543,25 +99543,25 @@ module.exports = {
    "options": [
     {
      "en": "9th century AD",
-     "as": "খ্ৰীষ্টাব্দৰ ৯ সংখ্যক শতিকা"
+     "as": "খ্ৰীষ্টাব্দৰ 9 সংখ্যক শতিকা"
     },
     {
      "en": "15th century AD",
-     "as": "খ্ৰীষ্টাব্দৰ ১৫ সংখ্যক শতিকা"
+     "as": "খ্ৰীষ্টাব্দৰ 15 সংখ্যক শতিকা"
     },
     {
      "en": "18th century AD",
-     "as": "খ্ৰীষ্টাব্দৰ ১৮ সংখ্যক শতিকা"
+     "as": "খ্ৰীষ্টাব্দৰ 18 সংখ্যক শতিকা"
     },
     {
      "en": "12th century AD",
-     "as": "খ্ৰীষ্টাব্দৰ ১২ সংখ্যক শতিকা"
+     "as": "খ্ৰীষ্টাব্দৰ 12 সংখ্যক শতিকা"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The idols date to the 12th century AD.",
-    "as": "মূৰ্তিবোৰ খ্ৰীষ্টাব্দৰ ১২ সংখ্যক শতিকাৱলীৰ।"
+    "as": "মূৰ্তিবোৰ খ্ৰীষ্টাব্দৰ 12 সংখ্যক শতিকাৱলীৰ।"
    }
   },
   {
@@ -99598,7 +99598,7 @@ module.exports = {
    "id": "assam-india-current-affairs-267",
    "q": {
     "en": "Where will Buddha's Piprahwa relics be displayed in 2026?",
-    "as": "২০২৬ চনত বুদ্ধৰ পিপ্ৰহৱা অৱশেষ ক'ত প্ৰদৰ্শন কৰা হ'ব?"
+    "as": "2026 চনত বুদ্ধৰ পিপ্ৰহৱা অৱশেষ ক'ত প্ৰদৰ্শন কৰা হ'ব?"
    },
    "options": [
     {
@@ -99688,7 +99688,7 @@ module.exports = {
    "id": "assam-india-current-affairs-270",
    "q": {
     "en": "Which festival did Sikkim host for the first time in 2026?",
-    "as": "২০২৬ চনত ছিক্কিমে প্ৰথমবাৰৰ বাবে কোন মহোৎসৱ আয়োজন কৰিছিল?"
+    "as": "2026 চনত ছিক্কিমে প্ৰথমবাৰৰ বাবে কোন মহোৎসৱ আয়োজন কৰিছিল?"
    },
    "options": [
     {
@@ -99711,7 +99711,7 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "Sikkim hosted its first Himalayan Yak Festival in 2026.",
-    "as": "ছিক্কিমে ২০২৬ চনত প্ৰথম হিমালয়ী য়াক মহোৎসৱ আয়োজন কৰিছিল।"
+    "as": "ছিক্কিমে 2026 চনত প্ৰথম হিমালয়ী য়াক মহোৎসৱ আয়োজন কৰিছিল।"
    }
   },
   {
@@ -99748,7 +99748,7 @@ module.exports = {
    "id": "assam-india-current-affairs-272",
    "q": {
     "en": "Which folk artist was selected for the Karnataka Janapada Academy award in 2026?",
-    "as": "২০২৬ চনত কৰ্ণাটক জনপদ একাডেমী বঁটাৰ বাবে কোন লোক শিল্পী নিৰ্বাচিত হৈছিল?"
+    "as": "2026 চনত কৰ্ণাটক জনপদ একাডেমী বঁটাৰ বাবে কোন লোক শিল্পী নিৰ্বাচিত হৈছিল?"
    },
    "options": [
     {
@@ -99935,11 +99935,11 @@ module.exports = {
    "options": [
     {
      "en": "2014",
-     "as": "২০১৪"
+     "as": "2014"
     },
     {
      "en": "2020",
-     "as": "২০২০"
+     "as": "2020"
     },
     {
      "en": "settlement of pending ESI disputes",
@@ -99947,7 +99947,7 @@ module.exports = {
     },
     {
      "en": "2025",
-     "as": "২০২৫"
+     "as": "2025"
     }
    ],
    "correct": 1,
@@ -100055,19 +100055,19 @@ module.exports = {
    "options": [
     {
      "en": "2020",
-     "as": "২০২০"
+     "as": "2020"
     },
     {
      "en": "2025",
-     "as": "২০২৫"
+     "as": "2025"
     },
     {
      "en": "2005",
-     "as": "২০০৫"
+     "as": "2005"
     },
     {
      "en": "2022",
-     "as": "২০২২"
+     "as": "2022"
     }
    ],
    "correct": 1,
@@ -100175,19 +100175,19 @@ module.exports = {
    "options": [
     {
      "en": "2024",
-     "as": "২০২৪"
+     "as": "2024"
     },
     {
      "en": "2020",
-     "as": "২০২০"
+     "as": "2020"
     },
     {
      "en": "2025",
-     "as": "২০২৫"
+     "as": "2025"
     },
     {
      "en": "2014",
-     "as": "২০১৪"
+     "as": "2014"
     }
    ],
    "correct": 2,
@@ -100295,11 +100295,11 @@ module.exports = {
    "options": [
     {
      "en": "2004",
-     "as": "২০০৪"
+     "as": "2004"
     },
     {
      "en": "2021",
-     "as": "২০২১"
+     "as": "2021"
     },
     {
      "en": "settlement of pending ESI disputes",
@@ -100307,7 +100307,7 @@ module.exports = {
     },
     {
      "en": "2024",
-     "as": "২০২৪"
+     "as": "2024"
     }
    ],
    "correct": 3,
@@ -100415,19 +100415,19 @@ module.exports = {
    "options": [
     {
      "en": "2018",
-     "as": "২০১৮"
+     "as": "2018"
     },
     {
      "en": "2016",
-     "as": "২০১৬"
+     "as": "2016"
     },
     {
      "en": "2023",
-     "as": "২০২৩"
+     "as": "2023"
     },
     {
      "en": "2020",
-     "as": "২০২০"
+     "as": "2020"
     }
    ],
    "correct": 1,
@@ -100535,11 +100535,11 @@ module.exports = {
    "options": [
     {
      "en": "2020",
-     "as": "২০২০"
+     "as": "2020"
     },
     {
      "en": "2023",
-     "as": "২০২৩"
+     "as": "2023"
     },
     {
      "en": "settlement of pending ESI disputes",
@@ -100547,7 +100547,7 @@ module.exports = {
     },
     {
      "en": "2025",
-     "as": "২০২৫"
+     "as": "2025"
     }
    ],
    "correct": 0,
@@ -100655,19 +100655,19 @@ module.exports = {
    "options": [
     {
      "en": "2023",
-     "as": "২০২৩"
+     "as": "2023"
     },
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     },
     {
      "en": "2005",
-     "as": "২০০৫"
+     "as": "2005"
     },
     {
      "en": "2016",
-     "as": "২০১৬"
+     "as": "2016"
     }
    ],
    "correct": 2,
@@ -100895,19 +100895,19 @@ module.exports = {
    "options": [
     {
      "en": "2020",
-     "as": "২০২০"
+     "as": "2020"
     },
     {
      "en": "2019",
-     "as": "২০১৯"
+     "as": "2019"
     },
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     },
     {
      "en": "2024",
-     "as": "২০২৪"
+     "as": "2024"
     }
    ],
    "correct": 0,
@@ -100993,7 +100993,7 @@ module.exports = {
     },
     {
      "en": "people aged 18 to 50",
-     "as": "১৮ ৰ পৰা ৫০ বছৰৰ লোক"
+     "as": "18 ৰ পৰা 50 বছৰৰ লোক"
     },
     {
      "en": "artisans and craftspeople",
@@ -101015,19 +101015,19 @@ module.exports = {
    "options": [
     {
      "en": "2005",
-     "as": "২০০৫"
+     "as": "2005"
     },
     {
      "en": "2013",
-     "as": "২০১৩"
+     "as": "2013"
     },
     {
      "en": "2016",
-     "as": "২০১৬"
+     "as": "2016"
     },
     {
      "en": "2021",
-     "as": "২০২১"
+     "as": "2021"
     }
    ],
    "correct": 3,
@@ -101135,19 +101135,19 @@ module.exports = {
    "options": [
     {
      "en": "2026",
-     "as": "২০২৬"
+     "as": "2026"
     },
     {
      "en": "2023",
-     "as": "২০২৩"
+     "as": "2023"
     },
     {
      "en": "2004",
-     "as": "২০০৪"
+     "as": "2004"
     },
     {
      "en": "2025",
-     "as": "২০২৫"
+     "as": "2025"
     }
    ],
    "correct": 1,
@@ -101173,7 +101173,7 @@ module.exports = {
     },
     {
      "en": "Pradhan Mantri Ujjwala Yojana 2.0",
-     "as": "প্ৰধানমন্ত্ৰী উজ্জ্বলা যোজনা ২.০"
+     "as": "প্ৰধানমন্ত্ৰী উজ্জ্বলা যোজনা 2.0"
     },
     {
      "en": "ESIC New Amnesty Scheme",
@@ -101255,19 +101255,19 @@ module.exports = {
    "options": [
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     },
     {
      "en": "2016",
-     "as": "২০১৬"
+     "as": "2016"
     },
     {
      "en": "2022",
-     "as": "২০২২"
+     "as": "2022"
     },
     {
      "en": "2020",
-     "as": "২০২০"
+     "as": "2020"
     }
    ],
    "correct": 2,
@@ -101375,19 +101375,19 @@ module.exports = {
    "options": [
     {
      "en": "2026",
-     "as": "২০২৬"
+     "as": "2026"
     },
     {
      "en": "2022",
-     "as": "২০২২"
+     "as": "2022"
     },
     {
      "en": "2019",
-     "as": "২০১৯"
+     "as": "2019"
     },
     {
      "en": "2025",
-     "as": "২০২৫"
+     "as": "2025"
     }
    ],
    "correct": 1,
@@ -101495,15 +101495,15 @@ module.exports = {
    "options": [
     {
      "en": "2018",
-     "as": "২০১৮"
+     "as": "2018"
     },
     {
      "en": "2019",
-     "as": "২০১৯"
+     "as": "2019"
     },
     {
      "en": "2017",
-     "as": "২০১৭"
+     "as": "2017"
     },
     {
      "en": "settlement of pending ESI disputes",
@@ -101615,19 +101615,19 @@ module.exports = {
    "options": [
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     },
     {
      "en": "2018",
-     "as": "২০১৮"
+     "as": "2018"
     },
     {
      "en": "2014",
-     "as": "২০১৪"
+     "as": "2014"
     },
     {
      "en": "2021",
-     "as": "২০২১"
+     "as": "2021"
     }
    ],
    "correct": 3,
@@ -101649,7 +101649,7 @@ module.exports = {
     },
     {
      "en": "Pradhan Mantri Ujjwala Yojana 2.0",
-     "as": "প্ৰধানমন্ত্ৰী উজ্জ্বলা যোজনা ২.০"
+     "as": "প্ৰধানমন্ত্ৰী উজ্জ্বলা যোজনা 2.0"
     },
     {
      "en": "Mission Basundhara",
@@ -101735,11 +101735,11 @@ module.exports = {
    "options": [
     {
      "en": "2024",
-     "as": "২০২৪"
+     "as": "2024"
     },
     {
      "en": "2019",
-     "as": "২০১৯"
+     "as": "2019"
     },
     {
      "en": "settlement of pending ESI disputes",
@@ -101747,7 +101747,7 @@ module.exports = {
     },
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     }
    ],
    "correct": 1,
@@ -101855,19 +101855,19 @@ module.exports = {
    "options": [
     {
      "en": "2023",
-     "as": "২০২৩"
+     "as": "2023"
     },
     {
      "en": "2025",
-     "as": "২০২৫"
+     "as": "2025"
     },
     {
      "en": "2020",
-     "as": "২০২০"
+     "as": "2020"
     },
     {
      "en": "2016",
-     "as": "২০১৬"
+     "as": "2016"
     }
    ],
    "correct": 0,
@@ -101975,19 +101975,19 @@ module.exports = {
    "options": [
     {
      "en": "2024",
-     "as": "২০২৪"
+     "as": "2024"
     },
     {
      "en": "2016",
-     "as": "২০১৬"
+     "as": "2016"
     },
     {
      "en": "2005",
-     "as": "২০০৫"
+     "as": "2005"
     },
     {
      "en": "2013",
-     "as": "২০১৩"
+     "as": "2013"
     }
    ],
    "correct": 0,
@@ -102125,19 +102125,19 @@ module.exports = {
    "options": [
     {
      "en": "2019",
-     "as": "২০১৯"
+     "as": "2019"
     },
     {
      "en": "2016",
-     "as": "২০১৬"
+     "as": "2016"
     },
     {
      "en": "2014",
-     "as": "২০১৪"
+     "as": "2014"
     },
     {
      "en": "2023",
-     "as": "২০২৩"
+     "as": "2023"
     }
    ],
    "correct": 2,
@@ -102227,13 +102227,13 @@ module.exports = {
     },
     {
      "en": "people aged 18 to 50",
-     "as": "১৮ ৰ পৰা ৫০ বছৰৰ লোক"
+     "as": "18 ৰ পৰা 50 বছৰৰ লোক"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "The main beneficiaries of Pradhan Mantri Jeevan Jyoti Bima Yojana are people aged 18 to 50.",
-    "as": "প্ৰধানমন্ত্ৰী জীৱন জ্যোতি বীমা যোজনাৰ প্ৰধান উপকাৰী ১৮ ৰ পৰা ৫০ বছৰৰ লোক।"
+    "as": "প্ৰধানমন্ত্ৰী জীৱন জ্যোতি বীমা যোজনাৰ প্ৰধান উপকাৰী 18 ৰ পৰা 50 বছৰৰ লোক।"
    }
   },
   {
@@ -102245,11 +102245,11 @@ module.exports = {
    "options": [
     {
      "en": "2016",
-     "as": "২০১৬"
+     "as": "2016"
     },
     {
      "en": "2020",
-     "as": "২০২০"
+     "as": "2020"
     },
     {
      "en": "settlement of pending ESI disputes",
@@ -102257,7 +102257,7 @@ module.exports = {
     },
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     }
    ],
    "correct": 3,
@@ -102313,7 +102313,7 @@ module.exports = {
     },
     {
      "en": "pension after 60 years",
-     "as": "৬০ বছৰৰ পিছত পেঞ্চন"
+     "as": "60 বছৰৰ পিছত পেঞ্চন"
     },
     {
      "en": "incentive against child marriage",
@@ -102365,19 +102365,19 @@ module.exports = {
    "options": [
     {
      "en": "2026",
-     "as": "২০২৬"
+     "as": "2026"
     },
     {
      "en": "2017",
-     "as": "২০১৭"
+     "as": "2017"
     },
     {
      "en": "2020",
-     "as": "২০২০"
+     "as": "2020"
     },
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     }
    ],
    "correct": 3,
@@ -102425,7 +102425,7 @@ module.exports = {
    "options": [
     {
      "en": "pension after 60 years",
-     "as": "৬০ বছৰৰ পিছত পেঞ্চন"
+     "as": "60 বছৰৰ পিছত পেঞ্চন"
     },
     {
      "en": "housing for poor families",
@@ -102443,7 +102443,7 @@ module.exports = {
    "correct": 0,
    "explanation": {
     "en": "Atal Pension Yojana is a scheme related to pension after 60 years.",
-    "as": "অটল পেঞ্চন যোজনা ৬০ বছৰৰ পিছত পেঞ্চনৰ সৈতে জড়িত এটা আঁচনি।"
+    "as": "অটল পেঞ্চন যোজনা 60 বছৰৰ পিছত পেঞ্চনৰ সৈতে জড়িত এটা আঁচনি।"
    }
   },
   {
@@ -102485,19 +102485,19 @@ module.exports = {
    "options": [
     {
      "en": "2019",
-     "as": "২০১৯"
+     "as": "2019"
     },
     {
      "en": "2026",
-     "as": "২০২৬"
+     "as": "2026"
     },
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     },
     {
      "en": "2014",
-     "as": "২০১৪"
+     "as": "2014"
     }
    ],
    "correct": 2,
@@ -102510,7 +102510,7 @@ module.exports = {
    "id": "government-schemes-090",
    "q": {
     "en": "Which scheme is related to pension after 60 years?",
-    "as": "কোন আঁচনি ৬০ বছৰৰ পিছত পেঞ্চনৰ সৈতে জড়িত?"
+    "as": "কোন আঁচনি 60 বছৰৰ পিছত পেঞ্চনৰ সৈতে জড়িত?"
    },
    "options": [
     {
@@ -102533,7 +102533,7 @@ module.exports = {
    "correct": 2,
    "explanation": {
     "en": "Atal Pension Yojana is related to pension after 60 years.",
-    "as": "অটল পেঞ্চন যোজনা ৬০ বছৰৰ পিছত পেঞ্চনৰ সৈতে জড়িত।"
+    "as": "অটল পেঞ্চন যোজনা 60 বছৰৰ পিছত পেঞ্চনৰ সৈতে জড়িত।"
    }
   },
   {
@@ -102605,19 +102605,19 @@ module.exports = {
    "options": [
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     },
     {
      "en": "2026",
-     "as": "২০২৬"
+     "as": "2026"
     },
     {
      "en": "2024",
-     "as": "২০২৪"
+     "as": "2024"
     },
     {
      "en": "2025",
-     "as": "২০২৫"
+     "as": "2025"
     }
    ],
    "correct": 0,
@@ -102725,19 +102725,19 @@ module.exports = {
    "options": [
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     },
     {
      "en": "2020",
-     "as": "২০২০"
+     "as": "2020"
     },
     {
      "en": "2016",
-     "as": "২০১৬"
+     "as": "2016"
     },
     {
      "en": "2014",
-     "as": "২০১৪"
+     "as": "2014"
     }
    ],
    "correct": 2,
@@ -102845,19 +102845,19 @@ module.exports = {
    "options": [
     {
      "en": "2016",
-     "as": "২০১৬"
+     "as": "2016"
     },
     {
      "en": "2020",
-     "as": "২০২০"
+     "as": "2020"
     },
     {
      "en": "2022",
-     "as": "২০২২"
+     "as": "2022"
     },
     {
      "en": "2025",
-     "as": "২০২৫"
+     "as": "2025"
     }
    ],
    "correct": 1,
@@ -102909,7 +102909,7 @@ module.exports = {
     },
     {
      "en": "pension after 60 years",
-     "as": "৬০ বছৰৰ পিছত পেঞ্চন"
+     "as": "60 বছৰৰ পিছত পেঞ্চন"
     },
     {
      "en": "support to traditional artisans and craftspeople",
@@ -102965,19 +102965,19 @@ module.exports = {
    "options": [
     {
      "en": "2023",
-     "as": "২০২৩"
+     "as": "2023"
     },
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     },
     {
      "en": "2017",
-     "as": "২০১৭"
+     "as": "2017"
     },
     {
      "en": "2020",
-     "as": "২০২০"
+     "as": "2020"
     }
    ],
    "correct": 0,
@@ -103085,11 +103085,11 @@ module.exports = {
    "options": [
     {
      "en": "2014",
-     "as": "২০১৪"
+     "as": "2014"
     },
     {
      "en": "2019",
-     "as": "২০১৯"
+     "as": "2019"
     },
     {
      "en": "settlement of pending ESI disputes",
@@ -103097,7 +103097,7 @@ module.exports = {
     },
     {
      "en": "2023",
-     "as": "২০২৩"
+     "as": "2023"
     }
    ],
    "correct": 3,
@@ -103205,19 +103205,19 @@ module.exports = {
    "options": [
     {
      "en": "2004",
-     "as": "২০০৪"
+     "as": "2004"
     },
     {
      "en": "2021",
-     "as": "২০২১"
+     "as": "2021"
     },
     {
      "en": "2019",
-     "as": "২০১৯"
+     "as": "2019"
     },
     {
      "en": "2023",
-     "as": "২০২৩"
+     "as": "2023"
     }
    ],
    "correct": 0,
@@ -103325,15 +103325,15 @@ module.exports = {
    "options": [
     {
      "en": "2023",
-     "as": "২০২৩"
+     "as": "2023"
     },
     {
      "en": "2020",
-     "as": "২০২০"
+     "as": "2020"
     },
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     },
     {
      "en": "settlement of pending ESI disputes",
@@ -103445,11 +103445,11 @@ module.exports = {
    "options": [
     {
      "en": "2018",
-     "as": "২০১৮"
+     "as": "2018"
     },
     {
      "en": "2016",
-     "as": "২০১৬"
+     "as": "2016"
     },
     {
      "en": "settlement of pending ESI disputes",
@@ -103457,7 +103457,7 @@ module.exports = {
     },
     {
      "en": "2026",
-     "as": "২০২৬"
+     "as": "2026"
     }
    ],
    "correct": 0,
@@ -103565,19 +103565,19 @@ module.exports = {
    "options": [
     {
      "en": "2019",
-     "as": "২০১৯"
+     "as": "2019"
     },
     {
      "en": "2023",
-     "as": "২০২৩"
+     "as": "2023"
     },
     {
      "en": "2021",
-     "as": "২০২১"
+     "as": "2021"
     },
     {
      "en": "2014",
-     "as": "২০১৪"
+     "as": "2014"
     }
    ],
    "correct": 0,
@@ -103629,7 +103629,7 @@ module.exports = {
     },
     {
      "en": "pension after 60 years",
-     "as": "৬০ বছৰৰ পিছত পেঞ্চন"
+     "as": "60 বছৰৰ পিছত পেঞ্চন"
     },
     {
      "en": "income support to farmers",
@@ -103685,7 +103685,7 @@ module.exports = {
    "options": [
     {
      "en": "2020",
-     "as": "২০২০"
+     "as": "2020"
     },
     {
      "en": "settlement of pending ESI disputes",
@@ -103693,11 +103693,11 @@ module.exports = {
     },
     {
      "en": "2004",
-     "as": "২০০৪"
+     "as": "2004"
     },
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     }
    ],
    "correct": 3,
@@ -103805,19 +103805,19 @@ module.exports = {
    "options": [
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     },
     {
      "en": "2023",
-     "as": "২০২৩"
+     "as": "2023"
     },
     {
      "en": "2014",
-     "as": "২০১৪"
+     "as": "2014"
     },
     {
      "en": "2020",
-     "as": "২০২০"
+     "as": "2020"
     }
    ],
    "correct": 3,
@@ -103925,15 +103925,15 @@ module.exports = {
    "options": [
     {
      "en": "2016",
-     "as": "২০১৬"
+     "as": "2016"
     },
     {
      "en": "2019",
-     "as": "২০১৯"
+     "as": "2019"
     },
     {
      "en": "2021",
-     "as": "২০২১"
+     "as": "2021"
     },
     {
      "en": "settlement of pending ESI disputes",
@@ -104045,19 +104045,19 @@ module.exports = {
    "options": [
     {
      "en": "2016",
-     "as": "২০১৬"
+     "as": "2016"
     },
     {
      "en": "2022",
-     "as": "২০২২"
+     "as": "2022"
     },
     {
      "en": "2014",
-     "as": "২০১৪"
+     "as": "2014"
     },
     {
      "en": "2025",
-     "as": "২০২৫"
+     "as": "2025"
     }
    ],
    "correct": 2,
@@ -104165,11 +104165,11 @@ module.exports = {
    "options": [
     {
      "en": "2016",
-     "as": "২০১৬"
+     "as": "2016"
     },
     {
      "en": "2018",
-     "as": "২০১৮"
+     "as": "2018"
     },
     {
      "en": "settlement of pending ESI disputes",
@@ -104177,7 +104177,7 @@ module.exports = {
     },
     {
      "en": "2019",
-     "as": "২০১৯"
+     "as": "2019"
     }
    ],
    "correct": 3,
@@ -104285,19 +104285,19 @@ module.exports = {
    "options": [
     {
      "en": "2024",
-     "as": "২০২৪"
+     "as": "2024"
     },
     {
      "en": "2020",
-     "as": "২০২০"
+     "as": "2020"
     },
     {
      "en": "2014",
-     "as": "২০১৪"
+     "as": "2014"
     },
     {
      "en": "2016",
-     "as": "২০১৬"
+     "as": "2016"
     }
    ],
    "correct": 3,
@@ -104405,7 +104405,7 @@ module.exports = {
    "options": [
     {
      "en": "2022",
-     "as": "২০২২"
+     "as": "2022"
     },
     {
      "en": "settlement of pending ESI disputes",
@@ -104413,11 +104413,11 @@ module.exports = {
     },
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     },
     {
      "en": "2014",
-     "as": "২০১৪"
+     "as": "2014"
     }
    ],
    "correct": 3,
@@ -104525,19 +104525,19 @@ module.exports = {
    "options": [
     {
      "en": "2013",
-     "as": "২০১৩"
+     "as": "2013"
     },
     {
      "en": "2005",
-     "as": "২০০৫"
+     "as": "2005"
     },
     {
      "en": "2018",
-     "as": "২০১৮"
+     "as": "2018"
     },
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     }
    ],
    "correct": 1,
@@ -104645,19 +104645,19 @@ module.exports = {
    "options": [
     {
      "en": "2023",
-     "as": "২০২৩"
+     "as": "2023"
     },
     {
      "en": "2013",
-     "as": "২০১৩"
+     "as": "2013"
     },
     {
      "en": "2014",
-     "as": "২০১৪"
+     "as": "2014"
     },
     {
      "en": "2019",
-     "as": "২০১৯"
+     "as": "2019"
     }
    ],
    "correct": 1,
@@ -104700,7 +104700,7 @@ module.exports = {
    "id": "government-schemes-163",
    "q": {
     "en": "Pradhan Mantri Ujjwala Yojana 2.0 is a scheme related to which field?",
-    "as": "প্ৰধানমন্ত্ৰী উজ্জ্বলা যোজনা ২.০ কোন ক্ষেত্ৰৰ সৈতে জড়িত আঁচনি?"
+    "as": "প্ৰধানমন্ত্ৰী উজ্জ্বলা যোজনা 2.0 কোন ক্ষেত্ৰৰ সৈতে জড়িত আঁচনি?"
    },
    "options": [
     {
@@ -104723,14 +104723,14 @@ module.exports = {
    "correct": 1,
    "explanation": {
     "en": "Pradhan Mantri Ujjwala Yojana 2.0 is a scheme related to LPG connections to migrant families.",
-    "as": "প্ৰধানমন্ত্ৰী উজ্জ্বলা যোজনা ২.০ প্ৰব্ৰজনকাৰী পৰিয়ালক এলপিজি সংযোগৰ সৈতে জড়িত এটা আঁচনি।"
+    "as": "প্ৰধানমন্ত্ৰী উজ্জ্বলা যোজনা 2.0 প্ৰব্ৰজনকাৰী পৰিয়ালক এলপিজি সংযোগৰ সৈতে জড়িত এটা আঁচনি।"
    }
   },
   {
    "id": "government-schemes-164",
    "q": {
     "en": "Who are the main beneficiaries of Pradhan Mantri Ujjwala Yojana 2.0?",
-    "as": "প্ৰধানমন্ত্ৰী উজ্জ্বলা যোজনা ২.০ৰ প্ৰধান উপকাৰী কোন?"
+    "as": "প্ৰধানমন্ত্ৰী উজ্জ্বলা যোজনা 2.0ৰ প্ৰধান উপকাৰী কোন?"
    },
    "options": [
     {
@@ -104739,7 +104739,7 @@ module.exports = {
     },
     {
      "en": "people aged 18 to 50",
-     "as": "১৮ ৰ পৰা ৫০ বছৰৰ লোক"
+     "as": "18 ৰ পৰা 50 বছৰৰ লোক"
     },
     {
      "en": "poor patients",
@@ -104753,37 +104753,37 @@ module.exports = {
    "correct": 3,
    "explanation": {
     "en": "The main beneficiaries of Pradhan Mantri Ujjwala Yojana 2.0 are migrant families.",
-    "as": "প্ৰধানমন্ত্ৰী উজ্জ্বলা যোজনা ২.০ৰ প্ৰধান উপকাৰী প্ৰব্ৰজনকাৰী পৰিয়াল।"
+    "as": "প্ৰধানমন্ত্ৰী উজ্জ্বলা যোজনা 2.0ৰ প্ৰধান উপকাৰী প্ৰব্ৰজনকাৰী পৰিয়াল।"
    }
   },
   {
    "id": "government-schemes-165",
    "q": {
     "en": "In which year was Pradhan Mantri Ujjwala Yojana 2.0 launched?",
-    "as": "প্ৰধানমন্ত্ৰী উজ্জ্বলা যোজনা ২.০ কিমান চনত আৰম্ভ কৰা হৈছিল?"
+    "as": "প্ৰধানমন্ত্ৰী উজ্জ্বলা যোজনা 2.0 কিমান চনত আৰম্ভ কৰা হৈছিল?"
    },
    "options": [
     {
      "en": "2021",
-     "as": "২০২১"
+     "as": "2021"
     },
     {
      "en": "2020",
-     "as": "২০২০"
+     "as": "2020"
     },
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     },
     {
      "en": "2022",
-     "as": "২০২২"
+     "as": "2022"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "Pradhan Mantri Ujjwala Yojana 2.0 was launched in 2021.",
-    "as": "প্ৰধানমন্ত্ৰী উজ্জ্বলা যোজনা ২.০ 2021 চনত আৰম্ভ কৰা হৈছিল।"
+    "as": "প্ৰধানমন্ত্ৰী উজ্জ্বলা যোজনা 2.0 2021 চনত আৰম্ভ কৰা হৈছিল।"
    }
   },
   {
@@ -104807,13 +104807,13 @@ module.exports = {
     },
     {
      "en": "Pradhan Mantri Ujjwala Yojana 2.0",
-     "as": "প্ৰধানমন্ত্ৰী উজ্জ্বলা যোজনা ২.০"
+     "as": "প্ৰধানমন্ত্ৰী উজ্জ্বলা যোজনা 2.0"
     }
    ],
    "correct": 3,
    "explanation": {
     "en": "Pradhan Mantri Ujjwala Yojana 2.0 is related to LPG connections to migrant families.",
-    "as": "প্ৰধানমন্ত্ৰী উজ্জ্বলা যোজনা ২.০ প্ৰব্ৰজনকাৰী পৰিয়ালক এলপিজি সংযোগৰ সৈতে জড়িত।"
+    "as": "প্ৰধানমন্ত্ৰী উজ্জ্বলা যোজনা 2.0 প্ৰব্ৰজনকাৰী পৰিয়ালক এলপিজি সংযোগৰ সৈতে জড়িত।"
    }
   },
   {
@@ -104885,19 +104885,19 @@ module.exports = {
    "options": [
     {
      "en": "2025",
-     "as": "২০২৫"
+     "as": "2025"
     },
     {
      "en": "2013",
-     "as": "২০১৩"
+     "as": "2013"
     },
     {
      "en": "2020",
-     "as": "২০২০"
+     "as": "2020"
     },
     {
      "en": "2017",
-     "as": "২০১৭"
+     "as": "2017"
     }
    ],
    "correct": 2,
@@ -105005,19 +105005,19 @@ module.exports = {
    "options": [
     {
      "en": "2004",
-     "as": "২০০৪"
+     "as": "2004"
     },
     {
      "en": "2023",
-     "as": "২০২৩"
+     "as": "2023"
     },
     {
      "en": "2019",
-     "as": "২০১৯"
+     "as": "2019"
     },
     {
      "en": "2018",
-     "as": "২০১৮"
+     "as": "2018"
     }
    ],
    "correct": 1,
@@ -105125,19 +105125,19 @@ module.exports = {
    "options": [
     {
      "en": "2020",
-     "as": "২০২০"
+     "as": "2020"
     },
     {
      "en": "2023",
-     "as": "২০২৩"
+     "as": "2023"
     },
     {
      "en": "2022",
-     "as": "২০২২"
+     "as": "2022"
     },
     {
      "en": "2016",
-     "as": "২০১৬"
+     "as": "2016"
     }
    ],
    "correct": 2,
@@ -105245,19 +105245,19 @@ module.exports = {
    "options": [
     {
      "en": "2018",
-     "as": "২০১৮"
+     "as": "2018"
     },
     {
      "en": "2022",
-     "as": "২০২২"
+     "as": "2022"
     },
     {
      "en": "2023",
-     "as": "২০২৩"
+     "as": "2023"
     },
     {
      "en": "2020",
-     "as": "২০২০"
+     "as": "2020"
     }
    ],
    "correct": 0,
@@ -105313,7 +105313,7 @@ module.exports = {
     },
     {
      "en": "pension after 60 years",
-     "as": "৬০ বছৰৰ পিছত পেঞ্চন"
+     "as": "60 বছৰৰ পিছত পেঞ্চন"
     },
     {
      "en": "rural broadband connectivity",
@@ -105365,15 +105365,15 @@ module.exports = {
    "options": [
     {
      "en": "2014",
-     "as": "২০১৪"
+     "as": "2014"
     },
     {
      "en": "2016",
-     "as": "২০১৬"
+     "as": "2016"
     },
     {
      "en": "2023",
-     "as": "২০২৩"
+     "as": "2023"
     },
     {
      "en": "settlement of pending ESI disputes",
@@ -105605,25 +105605,25 @@ module.exports = {
    "options": [
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     },
     {
      "en": "2010",
-     "as": "২০১০"
+     "as": "2010"
     },
     {
      "en": "2019",
-     "as": "২০১৯"
+     "as": "2019"
     },
     {
      "en": "2022",
-     "as": "২০২২"
+     "as": "2022"
     }
    ],
    "correct": 0,
    "explanation": {
     "en": "It was launched on 19 February 2015.",
-    "as": "ইয়াক ২০১৫ চনৰ ১৯ ফেব্ৰুৱাৰীত আৰম্ভ কৰা হৈছিল।"
+    "as": "ইয়াক 2015 চনৰ 19 ফেব্ৰুৱাৰীত আৰম্ভ কৰা হৈছিল।"
    }
   },
   {
@@ -105665,7 +105665,7 @@ module.exports = {
    "options": [
     {
      "en": "pension after 60 years",
-     "as": "৬০ বছৰৰ পিছত পেঞ্চন"
+     "as": "60 বছৰৰ পিছত পেঞ্চন"
     },
     {
      "en": "settlement of pending ESI disputes",
@@ -105725,11 +105725,11 @@ module.exports = {
    "options": [
     {
      "en": "2023",
-     "as": "২০২৩"
+     "as": "2023"
     },
     {
      "en": "2025",
-     "as": "২০২৫"
+     "as": "2025"
     },
     {
      "en": "settlement of pending ESI disputes",
@@ -105737,7 +105737,7 @@ module.exports = {
     },
     {
      "en": "2005",
-     "as": "২০০৫"
+     "as": "2005"
     }
    ],
    "correct": 1,
@@ -105845,19 +105845,19 @@ module.exports = {
    "options": [
     {
      "en": "2019",
-     "as": "২০১৯"
+     "as": "2019"
     },
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     },
     {
      "en": "2021",
-     "as": "২০২১"
+     "as": "2021"
     },
     {
      "en": "2020",
-     "as": "২০২০"
+     "as": "2020"
     }
    ],
    "correct": 2,
@@ -105965,7 +105965,7 @@ module.exports = {
    "options": [
     {
      "en": "2022",
-     "as": "২০২২"
+     "as": "2022"
     },
     {
      "en": "settlement of pending ESI disputes",
@@ -105973,11 +105973,11 @@ module.exports = {
     },
     {
      "en": "2005",
-     "as": "২০০৫"
+     "as": "2005"
     },
     {
      "en": "2018",
-     "as": "২০১৮"
+     "as": "2018"
     }
    ],
    "correct": 3,
@@ -105999,7 +105999,7 @@ module.exports = {
     },
     {
      "en": "Pradhan Mantri Ujjwala Yojana 2.0",
-     "as": "প্ৰধানমন্ত্ৰী উজ্জ্বলা যোজনা ২.০"
+     "as": "প্ৰধানমন্ত্ৰী উজ্জ্বলা যোজনা 2.0"
     },
     {
      "en": "Stand-Up India",
@@ -106085,19 +106085,19 @@ module.exports = {
    "options": [
     {
      "en": "2018",
-     "as": "২০১৮"
+     "as": "2018"
     },
     {
      "en": "2020",
-     "as": "২০২০"
+     "as": "2020"
     },
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     },
     {
      "en": "2023",
-     "as": "২০২৩"
+     "as": "2023"
     }
    ],
    "correct": 2,
@@ -106205,11 +106205,11 @@ module.exports = {
    "options": [
     {
      "en": "2026",
-     "as": "২০২৬"
+     "as": "2026"
     },
     {
      "en": "2019",
-     "as": "২০১৯"
+     "as": "2019"
     },
     {
      "en": "settlement of pending ESI disputes",
@@ -106217,7 +106217,7 @@ module.exports = {
     },
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     }
    ],
    "correct": 3,
@@ -106325,19 +106325,19 @@ module.exports = {
    "options": [
     {
      "en": "2023",
-     "as": "২০২৩"
+     "as": "2023"
     },
     {
      "en": "2021",
-     "as": "২০২১"
+     "as": "2021"
     },
     {
      "en": "2025",
-     "as": "২০২৫"
+     "as": "2025"
     },
     {
      "en": "2026",
-     "as": "২০২৬"
+     "as": "2026"
     }
    ],
    "correct": 1,
@@ -106445,19 +106445,19 @@ module.exports = {
    "options": [
     {
      "en": "2018",
-     "as": "২০১৮"
+     "as": "2018"
     },
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     },
     {
      "en": "2020",
-     "as": "২০২০"
+     "as": "2020"
     },
     {
      "en": "2016",
-     "as": "২০১৬"
+     "as": "2016"
     }
    ],
    "correct": 0,
@@ -106565,19 +106565,19 @@ module.exports = {
    "options": [
     {
      "en": "2017",
-     "as": "২০১৭"
+     "as": "2017"
     },
     {
      "en": "2025",
-     "as": "২০২৫"
+     "as": "2025"
     },
     {
      "en": "2016",
-     "as": "২০১৬"
+     "as": "2016"
     },
     {
      "en": "2023",
-     "as": "২০২৩"
+     "as": "2023"
     }
    ],
    "correct": 0,
@@ -106685,11 +106685,11 @@ module.exports = {
    "options": [
     {
      "en": "2017",
-     "as": "২০১৭"
+     "as": "2017"
     },
     {
      "en": "2014",
-     "as": "২০১৪"
+     "as": "2014"
     },
     {
      "en": "settlement of pending ESI disputes",
@@ -106697,7 +106697,7 @@ module.exports = {
     },
     {
      "en": "2020",
-     "as": "২০২০"
+     "as": "2020"
     }
    ],
    "correct": 3,
@@ -106805,19 +106805,19 @@ module.exports = {
    "options": [
     {
      "en": "2005",
-     "as": "২০০৫"
+     "as": "2005"
     },
     {
      "en": "2021",
-     "as": "২০২১"
+     "as": "2021"
     },
     {
      "en": "2014",
-     "as": "২০১৪"
+     "as": "2014"
     },
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     }
    ],
    "correct": 2,
@@ -106925,19 +106925,19 @@ module.exports = {
    "options": [
     {
      "en": "2025",
-     "as": "২০২৫"
+     "as": "2025"
     },
     {
      "en": "2016",
-     "as": "২০১৬"
+     "as": "2016"
     },
     {
      "en": "2024",
-     "as": "২০২৪"
+     "as": "2024"
     },
     {
      "en": "2026",
-     "as": "২০২৬"
+     "as": "2026"
     }
    ],
    "correct": 1,
@@ -107045,7 +107045,7 @@ module.exports = {
    "options": [
     {
      "en": "2023",
-     "as": "২০২৩"
+     "as": "2023"
     },
     {
      "en": "settlement of pending ESI disputes",
@@ -107053,11 +107053,11 @@ module.exports = {
     },
     {
      "en": "2018",
-     "as": "২০১৮"
+     "as": "2018"
     },
     {
      "en": "1998",
-     "as": "১৯৯৮"
+     "as": "1998"
     }
    ],
    "correct": 3,
@@ -107165,19 +107165,19 @@ module.exports = {
    "options": [
     {
      "en": "2022",
-     "as": "২০২২"
+     "as": "2022"
     },
     {
      "en": "2018",
-     "as": "২০১৮"
+     "as": "2018"
     },
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     },
     {
      "en": "2013",
-     "as": "২০১৩"
+     "as": "2013"
     }
    ],
    "correct": 2,
@@ -107285,19 +107285,19 @@ module.exports = {
    "options": [
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     },
     {
      "en": "2026",
-     "as": "২০২৬"
+     "as": "2026"
     },
     {
      "en": "2005",
-     "as": "২০০৫"
+     "as": "2005"
     },
     {
      "en": "2025",
-     "as": "২০২৫"
+     "as": "2025"
     }
    ],
    "correct": 0,
@@ -107405,19 +107405,19 @@ module.exports = {
    "options": [
     {
      "en": "2014",
-     "as": "২০১৪"
+     "as": "2014"
     },
     {
      "en": "2020",
-     "as": "২০২০"
+     "as": "2020"
     },
     {
      "en": "2018",
-     "as": "২০১৮"
+     "as": "2018"
     },
     {
      "en": "2023",
-     "as": "২০২৩"
+     "as": "2023"
     }
    ],
    "correct": 0,
@@ -107525,19 +107525,19 @@ module.exports = {
    "options": [
     {
      "en": "2023",
-     "as": "২০২৩"
+     "as": "2023"
     },
     {
      "en": "2014",
-     "as": "২০১৪"
+     "as": "2014"
     },
     {
      "en": "2016",
-     "as": "২০১৬"
+     "as": "2016"
     },
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     }
    ],
    "correct": 2,
@@ -107645,19 +107645,19 @@ module.exports = {
    "options": [
     {
      "en": "2013",
-     "as": "২০১৩"
+     "as": "2013"
     },
     {
      "en": "2014",
-     "as": "২০১৪"
+     "as": "2014"
     },
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     },
     {
      "en": "2016",
-     "as": "২০১৬"
+     "as": "2016"
     }
    ],
    "correct": 2,
@@ -107765,19 +107765,19 @@ module.exports = {
    "options": [
     {
      "en": "2023",
-     "as": "২০২৩"
+     "as": "2023"
     },
     {
      "en": "2022",
-     "as": "২০২২"
+     "as": "2022"
     },
     {
      "en": "2021",
-     "as": "২০২১"
+     "as": "2021"
     },
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     }
    ],
    "correct": 1,
@@ -107885,19 +107885,19 @@ module.exports = {
    "options": [
     {
      "en": "2005",
-     "as": "২০০৫"
+     "as": "2005"
     },
     {
      "en": "2014",
-     "as": "২০১৪"
+     "as": "2014"
     },
     {
      "en": "2016",
-     "as": "২০১৬"
+     "as": "2016"
     },
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     }
    ],
    "correct": 2,
@@ -108005,19 +108005,19 @@ module.exports = {
    "options": [
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     },
     {
      "en": "2020",
-     "as": "২০২০"
+     "as": "2020"
     },
     {
      "en": "2023",
-     "as": "২০২৩"
+     "as": "2023"
     },
     {
      "en": "2019",
-     "as": "২০১৯"
+     "as": "2019"
     }
    ],
    "correct": 1,
@@ -108125,19 +108125,19 @@ module.exports = {
    "options": [
     {
      "en": "2013",
-     "as": "২০১৩"
+     "as": "2013"
     },
     {
      "en": "2026",
-     "as": "২০২৬"
+     "as": "2026"
     },
     {
      "en": "2019",
-     "as": "২০১৯"
+     "as": "2019"
     },
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     }
    ],
    "correct": 0,
@@ -108245,19 +108245,19 @@ module.exports = {
    "options": [
     {
      "en": "2014",
-     "as": "২০১৪"
+     "as": "2014"
     },
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     },
     {
      "en": "2004",
-     "as": "২০০৪"
+     "as": "2004"
     },
     {
      "en": "2000",
-     "as": "২০০০"
+     "as": "2000"
     }
    ],
    "correct": 1,
@@ -108365,19 +108365,19 @@ module.exports = {
    "options": [
     {
      "en": "2015",
-     "as": "২০১৫"
+     "as": "2015"
     },
     {
      "en": "2019",
-     "as": "২০১৯"
+     "as": "2019"
     },
     {
      "en": "2022",
-     "as": "২০২২"
+     "as": "2022"
     },
     {
      "en": "2021",
-     "as": "২০২১"
+     "as": "2021"
     }
    ],
    "correct": 0,
@@ -108485,19 +108485,19 @@ module.exports = {
    "options": [
     {
      "en": "2016",
-     "as": "২০১৬"
+     "as": "2016"
     },
     {
      "en": "2000",
-     "as": "২০০০"
+     "as": "2000"
     },
     {
      "en": "2017",
-     "as": "২০১৭"
+     "as": "2017"
     },
     {
      "en": "2023",
-     "as": "২০২৩"
+     "as": "2023"
     }
    ],
    "correct": 1,
@@ -108605,15 +108605,15 @@ module.exports = {
    "options": [
     {
      "en": "2021",
-     "as": "২০২১"
+     "as": "2021"
     },
     {
      "en": "2020",
-     "as": "২০২০"
+     "as": "2020"
     },
     {
      "en": "2017",
-     "as": "২০১৭"
+     "as": "2017"
     },
     {
      "en": "settlement of pending ESI disputes",
@@ -108725,19 +108725,19 @@ module.exports = {
    "options": [
     {
      "en": "2020",
-     "as": "২০২০"
+     "as": "2020"
     },
     {
      "en": "2018",
-     "as": "২০১৮"
+     "as": "2018"
     },
     {
      "en": "2022",
-     "as": "২০২২"
+     "as": "2022"
     },
     {
      "en": "2017",
-     "as": "২০১৭"
+     "as": "2017"
     }
    ],
    "correct": 3,
@@ -108845,19 +108845,19 @@ module.exports = {
    "options": [
     {
      "en": "2022",
-     "as": "২০২২"
+     "as": "2022"
     },
     {
      "en": "2017",
-     "as": "২০১৭"
+     "as": "2017"
     },
     {
      "en": "2025",
-     "as": "২০২৫"
+     "as": "2025"
     },
     {
      "en": "2014",
-     "as": "২০১৪"
+     "as": "2014"
     }
    ],
    "correct": 2,

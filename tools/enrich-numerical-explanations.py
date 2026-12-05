@@ -28,7 +28,7 @@ LEGACY = os.path.join(ROOT, "tools/legacy-banks/dhs-dme-technical")
 DRY = "--dry" in sys.argv
 MIN_WORDS = 8
 
-AS_DIGITS = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
+AS_DIGITS = str.maketrans("0123456789", "0123456789")
 
 
 def as_num(x):
@@ -379,7 +379,7 @@ def h_increase(m, q):
     en = (f"Take the change first: {fmt(new)} − {fmt(old)} = {fmt(new - old)}. "
           f"Then divide by the base and multiply by 100: {fmt(new - old)}/{fmt(base)} × 100 = {fmt(v)}%.")
     as_ = (f"প্ৰথমে পৰিৱৰ্তন লোৱা: {as_num(fmt(new))} − {as_num(fmt(old))} = {as_num(fmt(new - old))}। "
-           f"তাৰপিছত ভিত্তিৰে হৰণ কৰি ১০০ ৰে পূৰণ কৰা: {as_num(fmt(new - old))}/{as_num(fmt(base))} × ১০০ = "
+           f"তাৰপিছত ভিত্তিৰে হৰণ কৰি 100 ৰে পূৰণ কৰা: {as_num(fmt(new - old))}/{as_num(fmt(base))} × 100 = "
            f"{as_num(fmt(v))}%।")
     return en, as_
 
@@ -436,7 +436,7 @@ def h_difference(m, q):
 def h_rate(m, q):
     v = num(m.group(1))
     en = (f"Rate per cent per annum = (interest × 100) ÷ (principal × time), which works out to {fmt(v)}%.")
-    as_ = (f"বছৰেকীয়া হাৰ = (সুত × ১০০) ÷ (মূলধন × সময়), যাৰ মান {as_num(fmt(v))}%।")
+    as_ = (f"বছৰেকীয়া হাৰ = (সুত × 100) ÷ (মূলধন × সময়), যাৰ মান {as_num(fmt(v))}%।")
     return en, as_
 
 
@@ -624,7 +624,7 @@ def h_circular(m, q):
     en = (f"Seat the first person to fix the circle, then arrange the other {n - 1}: "
           f"({n}−1)! = {n - 1}! = {fmt(int(stated))} ways.")
     as_ = (f"প্ৰথমজনক বহুৱাই বৃত্তটো স্থিৰ কৰা, তাৰপিছত বাকী {as_num(n - 1)} জন সজোৱা: "
-           f"({as_num(n)}−১)! = {as_num(fmt(int(stated)))} ধৰণ।")
+           f"({as_num(n)}−1)! = {as_num(fmt(int(stated)))} ধৰণ।")
     return en, as_
 
 
@@ -665,7 +665,7 @@ def h_recurring(m, q):
     v = m.group(1)
     en = (f"A recurring decimal is written as the repeating block over as many 9s: 0.\u0305ab = ab/99, "
           f"and simplifying here gives {v}.")
-    as_ = (f"পুনৰাবৃত্তি দশমিকক ৯ ৰে ভাগ কৰি লিখা হয়: 0.\u0305ab = ab/99; ইয়াত সৰল কৰিলে {v.translate(AS_DIGITS)} পোৱা যায়।")
+    as_ = (f"পুনৰাবৃত্তি দশমিকক 9 ৰে ভাগ কৰি লিখা হয়: 0.\u0305ab = ab/99; ইয়াত সৰল কৰিলে {v.translate(AS_DIGITS)} পোৱা যায়।")
     return en, as_
 
 
@@ -743,7 +743,7 @@ def h_circular_fact(m, q):
     en = (f"Fix one person to break the circle, then arrange the remaining {n - 1}: "
           f"({n}−1)! = {fmt(int(stated))} ways.")
     as_ = (f"এজনক স্থিৰ কৰি বৃত্তটো ভাঙা, তাৰপিছত বাকী {as_num(n - 1)} জন সজোৱা: "
-           f"({as_num(n)}−১)! = {as_num(fmt(int(stated)))} ধৰণ।")
+           f"({as_num(n)}−1)! = {as_num(fmt(int(stated)))} ধৰণ।")
     return en, as_
 
 
@@ -757,8 +757,8 @@ def h_mean_naturals(m, q):
         return None
     en = (f"The first {n} natural numbers run from 1 to {n}, so their mean is the middle value: "
           f"({n}+1)/2 = {fmt(round(stated, 2))}.")
-    as_ = (f"প্ৰথম {as_num(n)} টা স্বাভাৱিক সংখ্যা ১ ৰপৰা {as_num(n)} লৈ, সেয়ে মাধ্য মাজৰ মান: "
-           f"({as_num(n)}+১)/২ = {as_num(fmt(round(stated, 2)))}।")
+    as_ = (f"প্ৰথম {as_num(n)} টা স্বাভাৱিক সংখ্যা 1 ৰপৰা {as_num(n)} লৈ, সেয়ে মাধ্য মাজৰ মান: "
+           f"({as_num(n)}+1)/2 = {as_num(fmt(round(stated, 2)))}।")
     return en, as_
 
 
@@ -797,7 +797,7 @@ def h_prob_complement(m, q):
         return None
     en = (f"P(A) = {p.numerator}/{p.denominator}, so P(not A) = 1 − {p.numerator}/{p.denominator} = "
           f"{stated}.")
-    as_ = (f"P(A) = {as_num(p.numerator)}/{as_num(p.denominator)}, সেয়ে P(not A) = ১ − "
+    as_ = (f"P(A) = {as_num(p.numerator)}/{as_num(p.denominator)}, সেয়ে P(not A) = 1 − "
            f"{as_num(p.numerator)}/{as_num(p.denominator)} = {stated.translate(AS_DIGITS)}।")
     return en, as_
 
@@ -896,7 +896,7 @@ def h_milk_left(m, q):
         return None
     en = (f"Each replacement leaves (1 − {fmt(rep)}/{fmt(qty)}) of the milk behind, so after {times} rounds "
           f"{fmt(qty)} × (1 − {fmt(rep)}/{fmt(qty)})^{times} = {fmt(round(left, 2))} litres remain.")
-    as_ = (f"প্ৰতিবাৰ সলনি কৰিলে (১ − {as_num(fmt(rep))}/{as_num(fmt(qty))}) অংশ থাকে, সেয়ে {as_num(times)} "
+    as_ = (f"প্ৰতিবাৰ সলনি কৰিলে (1 − {as_num(fmt(rep))}/{as_num(fmt(qty))}) অংশ থাকে, সেয়ে {as_num(times)} "
            f"বাৰৰ পিছত {as_num(fmt(round(left, 2)))} লিটাৰ থাকে।")
     return en, as_
 
@@ -937,7 +937,7 @@ def h_ci_expanded(m, q):
         return None
     en = (f"Amount = P(1 + R/100)^n = {fmt(P)} × (1 + {fmt(R)}/100)^{N} = {fmt(round(amount, 2))}. "
           f"Compound interest = amount − principal = {fmt(round(amount, 2))} − {fmt(P)} = {fmt(round(amount - P, 2))}.")
-    as_ = (f"মুঠ ধন = P(১ + R/১০০)^n = {as_num(fmt(P))} × (১ + {as_num(fmt(R))}/১০০)^{as_num(N)} = "
+    as_ = (f"মুঠ ধন = P(1 + R/100)^n = {as_num(fmt(P))} × (1 + {as_num(fmt(R))}/100)^{as_num(N)} = "
            f"{as_num(fmt(round(amount, 2)))}। চক্ৰবৃদ্ধি সুত = {as_num(fmt(round(amount - P, 2)))}।")
     return en, as_
 
@@ -1005,7 +1005,7 @@ def h_avg_naturals(m, q):
         return None
     en = (f"The numbers run 1 to {n}, and their average is the middle value: (1 + {n})/2 = "
           f"{fmt(round(stated, 2))}.")
-    as_ = (f"সংখ্যাবোৰ ১ ৰপৰা {as_num(n)} লৈ, সেয়ে গড় মাজৰ মান: (১ + {as_num(n)})/২ = "
+    as_ = (f"সংখ্যাবোৰ 1 ৰপৰা {as_num(n)} লৈ, সেয়ে গড় মাজৰ মান: (1 + {as_num(n)})/2 = "
            f"{as_num(fmt(round(stated, 2)))}।")
     return en, as_
 
@@ -1016,7 +1016,7 @@ def h_percent_ratio(m, q):
         return None
     en = (f"Write the part over the whole and convert to a percentage: {fmt(a)}/{fmt(b)} × 100 = "
           f"{fmt(round(v, 2))}%.")
-    as_ = (f"অংশক গোটৰ ওপৰত লিখি শতাংশলৈ ৰূপান্তৰ কৰা: {as_num(fmt(a))}/{as_num(fmt(b))} × ১০০ = "
+    as_ = (f"অংশক গোটৰ ওপৰত লিখি শতাংশলৈ ৰূপান্তৰ কৰা: {as_num(fmt(a))}/{as_num(fmt(b))} × 100 = "
            f"{as_num(fmt(round(v, 2)))}%।")
     return en, as_
 
@@ -1183,7 +1183,7 @@ def h_partner_join(m, q):
     en = (f"A works the whole year: {fmt(a)} × 12 = {fmt(ra)}. B works only {int(12 - gap)} months: "
           f"{fmt(b)} × {int(12 - gap)} = {fmt(rb)}. Ratio {int(ra) // g} : {int(rb) // g}, so "
           f"A's share = {fmt(profit)} × {int(ra) // g}/{int(ra) // g + int(rb) // g} = {fmt(share)}.")
-    as_ = (f"A ৰ বছৰজোৰা: {as_num(fmt(a))} × ১২ = {as_num(fmt(ra))}; B ৰ {as_num(int(12 - gap))} মাহ: "
+    as_ = (f"A ৰ বছৰজোৰা: {as_num(fmt(a))} × 12 = {as_num(fmt(ra))}; B ৰ {as_num(int(12 - gap))} মাহ: "
            f"{as_num(fmt(b))} × {as_num(int(12 - gap))} = {as_num(fmt(rb))}। "
            f"A ৰ অংশ = {as_num(fmt(share))}।")
     return en, as_
@@ -1203,7 +1203,7 @@ def h_cp_from_sp(m, q):
     en = (f"Cost price = SP × 100/(100 + profit%) = {fmt(SP)} × 100/{fmt(100 + P)} = {fmt(round(calc, 2))}. "
           f"Check: profit = {fmt(SP)} − {fmt(round(calc, 2))} = {fmt(round(SP - calc, 2))} on a cost of "
           f"{fmt(round(calc, 2))}.")
-    as_ = (f"ক্ৰয় মূল্য = SP × ১০০/(১০০ + লাভ%) = {as_num(fmt(SP))} × ১০০/{as_num(fmt(100 + P))} = "
+    as_ = (f"ক্ৰয় মূল্য = SP × 100/(100 + লাভ%) = {as_num(fmt(SP))} × 100/{as_num(fmt(100 + P))} = "
            f"{as_num(fmt(round(calc, 2)))}।")
     return en, as_
 
@@ -1214,8 +1214,8 @@ def h_si_diff(m, q):
         return None
     en = (f"Simple interest grows by PRT/100 for each extra year, so the difference covers the extra "
           f"{fmt(t1 - t2)} years: {fmt(a)} × {fmt(r)} × {fmt(t1 - t2)}/100 = {fmt(stated)}.")
-    as_ = (f"প্ৰতি অতিৰিক্ত বছৰত SI = PRT/১০০ ৰে বাঢ়ে, সেয়ে পাৰ্থক্যই অতিৰিক্ত {as_num(fmt(t1 - t2))} বছৰৰ: "
-           f"{as_num(fmt(a))} × {as_num(fmt(r))} × {as_num(fmt(t1 - t2))}/১০০ = {as_num(fmt(stated))}।")
+    as_ = (f"প্ৰতি অতিৰিক্ত বছৰত SI = PRT/100 ৰে বাঢ়ে, সেয়ে পাৰ্থক্যই অতিৰিক্ত {as_num(fmt(t1 - t2))} বছৰৰ: "
+           f"{as_num(fmt(a))} × {as_num(fmt(r))} × {as_num(fmt(t1 - t2))}/100 = {as_num(fmt(stated))}।")
     return en, as_
 
 
@@ -1256,7 +1256,7 @@ def h_x_intercept(m, q):
         return None
     en = (f"The x-intercept is where the line meets the x-axis, so put y = 0: "
           f"{fmt(a)}x + {line.group(2)}×0 = {fmt(c)}, which gives x = {fmt(c)}/{fmt(a)} = {fmt(x)}.")
-    as_ = (f"x-অক্ষত লগ পোৱা বিন্দুত y = ০: {as_num(fmt(a))}x = {as_num(fmt(c))}, সেয়ে x = {as_num(fmt(x))}।")
+    as_ = (f"x-অক্ষত লগ পোৱা বিন্দুত y = 0: {as_num(fmt(a))}x = {as_num(fmt(c))}, সেয়ে x = {as_num(fmt(x))}।")
     return en, as_
 
 
@@ -1349,8 +1349,8 @@ def h_avg_squares(m, q):
     en = (f"The squares add up to n(n+1)(2n+1)/6 = {n}×{n + 1}×{2 * n + 1}/6 = "
           f"{fmt(n * (n + 1) * (2 * n + 1) // 6)}, and there are {n} of them, so the average is "
           f"{fmt(n * (n + 1) * (2 * n + 1) // 6)} ÷ {n} = (n+1)(2n+1)/6 = {fmt(round(calc, 2))}.")
-    as_ = (f"বৰ্গৰ যোগফল n(n+১)(২n+১)/৬, আৰু সংখ্যা {as_num(n)} টা, সেয়ে গড় = "
-           f"(n+১)(২n+১)/৬ = {as_num(fmt(round(calc, 2)))}।")
+    as_ = (f"বৰ্গৰ যোগফল n(n+1)(2n+1)/6, আৰু সংখ্যা {as_num(n)} টা, সেয়ে গড় = "
+           f"(n+1)(2n+1)/6 = {as_num(fmt(round(calc, 2)))}।")
     return en, as_
 
 
@@ -1389,7 +1389,7 @@ def h_coin_count(m, q):
           f"the number of 1-rupee coins is {x} × {fmt(round(total / per_part, 2))} = {fmt(stated)}.")
     as_ = (f"অনুপাতৰ এভাগৰ মূল্য = ₹{as_num(fmt(round(per_part, 2)))}; ₹{as_num(fmt(total))} ÷ "
            f"₹{as_num(fmt(round(per_part, 2)))} = {as_num(fmt(round(total / per_part, 2)))} ভাগ, সেয়ে "
-           f"১ টকাৰ মুদ্ৰা {as_num(fmt(stated))} টা।")
+           f"1 টকাৰ মুদ্ৰা {as_num(fmt(stated))} টা।")
     return en, as_
 
 
@@ -1408,7 +1408,7 @@ def h_prob_at_least_once(m, q):
           f"{never.denominator}, so P(at least once) = 1 − {never.numerator}/{never.denominator} = "
           f"{stated}.")
     as_ = (f"বিপৰীত ঘটনা লোৱা: কেতিয়াও নঘটাৰ সম্ভাৱনা = {as_num(never.numerator)}/{as_num(never.denominator)}; "
-           f"সেয়ে অন্ততঃ এবাৰ = ১ − {as_num(never.numerator)}/{as_num(never.denominator)} = {stated.translate(AS_DIGITS)}।")
+           f"সেয়ে অন্ততঃ এবাৰ = 1 − {as_num(never.numerator)}/{as_num(never.denominator)} = {stated.translate(AS_DIGITS)}।")
     return en, as_
 
 

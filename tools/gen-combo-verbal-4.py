@@ -16,7 +16,7 @@ sys.path.insert(0, HERE)
 from combo_verbal_bank import add, as_num, code_opt, num_opt, word_opt, write_bank
 from combo_verbal_classification import gen_classification
 
-AS_DIGITS = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
+AS_DIGITS = str.maketrans("0123456789", "0123456789")
 
 
 def a(x):
@@ -185,7 +185,7 @@ def gen_series():
         n = int(round(seq[-1] ** 0.5)) + 1
         ans = n * n
         terms = ", ".join(f"{start + i}^2" for i in range(5))
-        terms_as = ", ".join(f"{a(start + i)}^২" for i in range(5))
+        terms_as = ", ".join(f"{a(start + i)}^2" for i in range(5))
         add(
             rows,
             f"Find the next term: {', '.join(map(str, seq))}, ?",
@@ -193,7 +193,7 @@ def gen_series():
             num_opt(ans),
             numeric_wrongs(ans, max(2, n)),
             f"These are {terms} in order; the next is {n}^2 = {ans}.",
-            f"এইবোৰ ক্ৰমে {terms_as}; পৰৱৰ্তীটো {a(n)}^২ = {a(ans)}।",
+            f"এইবোৰ ক্ৰমে {terms_as}; পৰৱৰ্তীটো {a(n)}^2 = {a(ans)}।",
             ("series_square", {"n": n}),
         )
 
@@ -207,7 +207,7 @@ def gen_series():
         n = int(round(seq[-1] ** (1 / 3))) + 1
         ans = n ** 3
         terms = ", ".join(f"{start + i}^3" for i in range(5))
-        terms_as = ", ".join(f"{a(start + i)}^৩" for i in range(5))
+        terms_as = ", ".join(f"{a(start + i)}^3" for i in range(5))
         add(
             rows,
             f"Find the next term: {', '.join(map(str, seq))}, ?",
@@ -215,7 +215,7 @@ def gen_series():
             num_opt(ans),
             numeric_wrongs(ans, max(2, n * n)),
             f"These are {terms} in order; the next is {n}^3 = {ans}.",
-            f"এইবোৰ ক্ৰমে {terms_as}; পৰৱৰ্তীটো {a(n)}^৩ = {a(ans)}।",
+            f"এইবোৰ ক্ৰমে {terms_as}; পৰৱৰ্তীটো {a(n)}^3 = {a(ans)}।",
             ("series_cube", {"n": n}),
         )
 
@@ -673,7 +673,7 @@ def gen_coding():
             code_opt(ans),
             [code_opt(x) for x in letter_code_wrongs(ans)],
             f"The first letter moves +1, the second +2, the third +3, and so on: {example} -> {code}; so {target} -> {ans}.",
-            f"প্ৰথম আখৰ +১, দ্বিতীয় +২, তৃতীয় +৩, এইদৰে আগুৱায়: {example} -> {code}; সেয়ে {target} -> {ans}।",
+            f"প্ৰথম আখৰ +1, দ্বিতীয় +2, তৃতীয় +3, এইদৰে আগুৱায়: {example} -> {code}; সেয়ে {target} -> {ans}।",
             ("coding_position_shift", {"word": target}),
         )
 
@@ -930,16 +930,16 @@ def gen_analogy_more():
         )
 
     for a, b, c, ans, op, wrongs in [
-        ("2", "8", "3", "27", "cube", [("9", "৯"), ("12", "১২"), ("18", "১৮")]),
-        ("3", "9", "4", "16", "square", [("12", "১২"), ("20", "২০"), ("24", "২৪")]),
-        ("5", "25", "7", "49", "square", [("35", "৩৫"), ("42", "৪২"), ("56", "৫৬")]),
-        ("4", "16", "6", "36", "square", [("24", "২৪"), ("30", "৩০"), ("42", "৪২")]),
-        ("2", "4", "5", "25", "square", [("10", "১০"), ("15", "১৫"), ("20", "২০")]),
-        ("3", "27", "4", "64", "cube", [("12", "১২"), ("16", "১৬"), ("48", "৪৮")]),
-        ("6", "36", "8", "64", "square", [("48", "৪৮"), ("56", "৫৬"), ("72", "৭২")]),
-        ("7", "49", "9", "81", "square", [("63", "৬৩"), ("72", "৭২"), ("90", "৯০")]),
-        ("5", "125", "6", "216", "cube", [("36", "৩৬"), ("72", "৭২"), ("180", "১৮০")]),
-        ("10", "100", "12", "144", "square", [("120", "১২০"), ("132", "১৩২"), ("156", "১৫৬")]),
+        ("2", "8", "3", "27", "cube", [("9", "9"), ("12", "12"), ("18", "18")]),
+        ("3", "9", "4", "16", "square", [("12", "12"), ("20", "20"), ("24", "24")]),
+        ("5", "25", "7", "49", "square", [("35", "35"), ("42", "42"), ("56", "56")]),
+        ("4", "16", "6", "36", "square", [("24", "24"), ("30", "30"), ("42", "42")]),
+        ("2", "4", "5", "25", "square", [("10", "10"), ("15", "15"), ("20", "20")]),
+        ("3", "27", "4", "64", "cube", [("12", "12"), ("16", "16"), ("48", "48")]),
+        ("6", "36", "8", "64", "square", [("48", "48"), ("56", "56"), ("72", "72")]),
+        ("7", "49", "9", "81", "square", [("63", "63"), ("72", "72"), ("90", "90")]),
+        ("5", "125", "6", "216", "cube", [("36", "36"), ("72", "72"), ("180", "180")]),
+        ("10", "100", "12", "144", "square", [("120", "120"), ("132", "132"), ("156", "156")]),
     ]:
         add_analogy(
             rows, "number", a, as_num(a), b, as_num(b), c, as_num(c), ans, as_num(ans), wrongs,

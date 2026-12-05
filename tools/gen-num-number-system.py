@@ -69,10 +69,10 @@ for a, b, c in [(12, 15, 18), (8, 12, 20), (9, 14, 21), (6, 10, 15), (16, 18, 24
     L = math.lcm(a, b, c)
     largest = (9999 // L) * L
     add(f"The largest 4-digit number exactly divisible by {a}, {b} and {c} is",
-        f"৪ অংকৰ আটাইতকৈ ডাঙৰ সংখ্যা যিটো {as_num(a)}, {as_num(b)} আৰু {as_num(c)} ৰে সম্পূৰ্ণ বিভাজ্য",
+        f"4 অংকৰ আটাইতকৈ ডাঙৰ সংখ্যা যিটো {as_num(a)}, {as_num(b)} আৰু {as_num(c)} ৰে সম্পূৰ্ণ বিভাজ্য",
         largest, [largest - L, largest + L, largest - 2 * L, largest + 2 * L],
         f"LCM({a},{b},{c}) = {L}; 9999 ÷ {L} leaves remainder {9999 % L}, so the largest multiple is {largest}.",
-        f"ল.সা.গু. = {L}; ৯৯৯৯ ÷ {L} ৰ ভাগশেষ {as_num(9999 % L)}, সেয়ে আটাইতকৈ ডাঙৰ গুণিতক {as_num(largest)}।")
+        f"ল.সা.গু. = {L}; 9999 ÷ {L} ৰ ভাগশেষ {as_num(9999 % L)}, সেয়ে আটাইতকৈ ডাঙৰ গুণিতক {as_num(largest)}।")
 
 # 2. least number to add
 for N, a, b, c in [(2457, 6, 8, 12), (3871, 5, 7, 9), (5236, 8, 11, 16), (7194, 12, 15, 20),
@@ -145,7 +145,7 @@ for n in [50, 75, 100, 125, 150, 200, 250, 300, 400, 500]:
         f"{as_num(n)}! ৰ শেষত কিমান শূন্য থাকিব",
         z, [z + 1, z - 1, n // 5, z + 2],
         f"Zeros = ⌊{n}/5⌋ + ⌊{n}/25⌋ + ... = {z}.",
-        f"শূন্যৰ সংখ্যা = ⌊{as_num(n)}/৫⌋ + ⌊{as_num(n)}/২৫⌋ + ... = {as_num(z)}।")
+        f"শূন্যৰ সংখ্যা = ⌊{as_num(n)}/5⌋ + ⌊{as_num(n)}/25⌋ + ... = {as_num(z)}।")
 
 # 9. highest power of p in n!
 for n, p in [(100, 3), (120, 2), (150, 5), (200, 7), (250, 3), (300, 2), (180, 11), (220, 13)]:
@@ -162,10 +162,10 @@ for opts4 in [("12342", "12345", "12346", "12348"), ("918082", "918084", "918086
               ("8811", "8812", "8813", "8814"), ("27104", "27106", "27108", "27110")]:
     good = [x for x in opts4 if int(x) % 11 == 0][0]
     add("Which of the following numbers is exactly divisible by 11?",
-        "তলৰ কোনটো সংখ্যা ১১ ৰে সম্পূৰ্ণ বিভাজ্য?",
+        "তলৰ কোনটো সংখ্যা 11 ৰে সম্পূৰ্ণ বিভাজ্য?",
         int(good), [int(x) for x in opts4 if x != good],
         f"{good} ÷ 11 = {int(good)//11}, so it is divisible by 11.",
-        f"{as_num(good)} ÷ ১১ = {as_num(int(good)//11)}, সেয়ে ই ১১ ৰে বিভাজ্য।")
+        f"{as_num(good)} ÷ 11 = {as_num(int(good)//11)}, সেয়ে ই 11 ৰে বিভাজ্য।")
 
 # 11. sum of first n
 for n in [40, 50, 60, 75, 80, 100, 120, 150]:
@@ -174,14 +174,14 @@ for n in [40, 50, 60, 75, 80, 100, 120, 150]:
         f"প্ৰথম {as_num(n)} টা স্বাভাৱিক সংখ্যাৰ যোগফল কিমান",
         s, [s + n, s - n, n * n, s + 1],
         f"Sum = n(n+1)/2 = {n} × {n+1} / 2 = {s}.",
-        f"যোগফল = n(n+১)/২ = {as_num(n)} × {as_num(n+1)} / ২ = {as_num(s)}।")
+        f"যোগফল = n(n+1)/2 = {as_num(n)} × {as_num(n+1)} / 2 = {as_num(s)}।")
 
 # 12. divisible by a or b
 for N, a, b in [(1000, 3, 5), (1200, 4, 6), (1500, 5, 7), (2000, 6, 8), (2500, 3, 11), (3000, 7, 9)]:
     L = math.lcm(a, b)
     c = N // a + N // b - N // L
     add(f"The number of integers from 1 to {N} that are divisible by {a} or {b} is",
-        f"১ ৰ পৰা {as_num(N)} লৈকে {as_num(a)} বা {as_num(b)} ৰে বিভাজ্য সংখ্যাৰ সংখ্যা কিমান",
+        f"1 ৰ পৰা {as_num(N)} লৈকে {as_num(a)} বা {as_num(b)} ৰে বিভাজ্য সংখ্যাৰ সংখ্যা কিমান",
         c, [c + 1, c - 1, N // a + N // b, c + 2],
         f"Count = ⌊{N}/{a}⌋ + ⌊{N}/{b}⌋ - ⌊{N}/{L}⌋ = {c}.",
         f"সংখ্যা = ⌊{as_num(N)}/{as_num(a)}⌋ + ⌊{as_num(N)}/{as_num(b)}⌋ - ⌊{as_num(N)}/{as_num(L)}⌋ = {as_num(c)}।")

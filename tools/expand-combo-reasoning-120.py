@@ -15,7 +15,7 @@ from collections import Counter
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 COMBO = os.path.join(ROOT, "data", "exams", "assam-police-combo", "logical-reasoning")
 TARGET = 120
-AS_DIGITS = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
+AS_DIGITS = str.maketrans("0123456789", "0123456789")
 EN_LETTERS = "ABCD"
 
 VERBAL = {
@@ -312,17 +312,17 @@ def transform_tag(svg):
     """Name the reflection/rotation an option picture uses, if any."""
     text = str(svg)
     if re.search(r"scale\(\s*-1(?:\.0+)?\s*[, ]\s*-1", text):
-        return ("rotated 180 degrees (both axes reversed)", "১৮০° ঘূৰোৱা (দুয়োটা অক্ষ ওলোটা)")
+        return ("rotated 180 degrees (both axes reversed)", "180° ঘূৰোৱা (দুয়োটা অক্ষ ওলোটা)")
     if re.search(r"scale\(\s*-1(?:\.0+)?\s*[, ]\s*1(?:\.0+)?\s*\)", text):
         return ("mirror image (left-right reversed)", "দাপোণ প্ৰতিবিম্ব (বাওঁ-সোঁ ওলোটা)")
     if re.search(r"scale\(\s*1(?:\.0+)?\s*[, ]\s*-1(?:\.0+)?\s*\)", text):
         return ("water image (top-bottom reversed)", "পানী প্ৰতিবিম্ব (ওপৰ-তল ওলোটা)")
     if re.search(r"rotate\(\s*180", text):
-        return ("rotated 180 degrees", "১৮০° ঘূৰোৱা")
+        return ("rotated 180 degrees", "180° ঘূৰোৱা")
     if re.search(r"rotate\(\s*270|rotate\(\s*-90", text):
-        return ("rotated 90 degrees anticlockwise", "৯০° ঘড়ীৰ বিপৰীত দিশে ঘূৰোৱা")
+        return ("rotated 90 degrees anticlockwise", "90° ঘড়ীৰ বিপৰীত দিশে ঘূৰোৱা")
     if re.search(r"rotate\(\s*90", text):
-        return ("rotated 90 degrees clockwise", "৯০° ঘড়ীৰ দিশে ঘূৰোৱা")
+        return ("rotated 90 degrees clockwise", "90° ঘড়ীৰ দিশে ঘূৰোৱা")
     return ("same orientation as the given figure", "দিয়া চিত্ৰৰ দৰেই একে অৱস্থান")
 
 
@@ -417,7 +417,7 @@ def enrich_options(q, leaf):
                 if " + dot with the dot at " in en:
                     en = en.split(" + dot with the dot at ")[0] + " + 1 dot"
                 if " আৰু বিন্দু (বিন্দু " in as_:
-                    as_ = as_.split(" আৰু বিন্দু (বিন্দু ")[0] + " আৰু ১ টা বিন্দু"
+                    as_ = as_.split(" আৰু বিন্দু (বিন্দু ")[0] + " আৰু 1 টা বিন্দু"
             if leaf == "mirror-water-images" and en:
                 tag_en, tag_as = transform_tag(opt["fig"])
                 if not tag_en.startswith("same orientation"):
