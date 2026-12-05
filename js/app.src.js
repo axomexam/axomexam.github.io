@@ -1026,7 +1026,7 @@
         /* Navigate only when the page really has a counterpart, so a partial
            /as/ rollout never sends a reader to a 404. */
         if (document.querySelector(`link[rel="alternate"][hreflang="${targetLang}"]`)) {
-          window.location.href = counterpartUrl() + window.location.search + window.location.hash;
+          window.location.href = stripTracking(counterpartUrl() + window.location.search + window.location.hash);
           return;
         }
         if (state.uiLang === targetLang) return;
@@ -1487,7 +1487,29 @@
     return parsePath().filter((s) => s !== "category" && s !== "topic" && s !== "mock-test").join("/");
   }
 
+  /* GA4's linker decorates links with _gl/_ga. Strip those from the visible
+     URL so the address bar stays clean; the GA cookies still carry the
+     attribution. */
+  const TRACKING_PARAMS = ["_gl", "_ga", "_gac"];
+  function stripTracking(url) {
+    try {
+      const u = new URL(url, window.location.origin);
+      let changed = false;
+      TRACKING_PARAMS.forEach((k) => {
+        if (u.searchParams.has(k)) { u.searchParams.delete(k); changed = true; }
+      });
+      return changed ? u.pathname + u.search + u.hash : url;
+    } catch (e) { return url; }
+  }
+  function cleanLocation() {
+    const cleaned = stripTracking(window.location.href);
+    if (cleaned !== window.location.href) {
+      window.history.replaceState(null, null, cleaned);
+    }
+  }
+
   function navigateTo(url) {
+    url = stripTracking(url);
     window.history.pushState(null, null, url);
     buildDesktopNav();
     buildMobileNav();
@@ -9578,7 +9600,7 @@
       if (!document.querySelector(`link[rel="alternate"][hreflang="${want}"]`)) return;
       e.preventDefault();
       e.stopPropagation();
-      window.location.href = counterpartUrl() + window.location.search + window.location.hash;
+      window.location.href = stripTracking(counterpartUrl() + window.location.search + window.location.hash);
     }, true);
   }
 
@@ -9639,6 +9661,7 @@
 
   /* ================= Boot ================= */
   async function boot() {
+    cleanLocation();
     const pre = $("#preloader");
     /* Content language comes from the URL, so set it before the first paint
        to avoid a flash of the wrong language. The UI language is restored
@@ -9687,6 +9710,7 @@
       bindLinkInterception();
 
       window.addEventListener("popstate", () => {
+        cleanLocation();
         if (handleMockBackGuard()) return;
         buildDesktopNav();
         buildMobileNav();
