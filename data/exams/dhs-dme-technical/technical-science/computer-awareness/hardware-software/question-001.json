@@ -492,7 +492,7 @@
     "correct": 2,
     "explanation": {
       "en": "Bus width counts the parallel lines, so a 64-bit bus carries 64 bits together. Speed is how often it does so.",
-      "as": "বাছ প্ৰস্থই সমান্তৰাল ৰেখাৰ সংখ্যা গণে, সেয়ে ৬৪-বিট বাছে একেলগে ৬৪ বিট নিয়ে। গতিয়ে কিমান সঘন কৰে সেয়া বুজায়।"
+      "as": "বাছ প্ৰস্থই সমান্তৰাল ৰেখাৰ সংখ্যা গণে, সেয়ে 64-বিট বাছে একেলগে 64 বিট নিয়ে। গতিয়ে কিমান সঘন কৰে সেয়া বুজায়।"
     }
   },
   {
@@ -505,7 +505,7 @@
     "options": [
       {
         "en": "Windows 11",
-        "as": "উইণ্ড'জ ১১"
+        "as": "উইণ্ড'জ 11"
       },
       {
         "en": "LibreOffice",
@@ -833,7 +833,7 @@
     "correct": 3,
     "explanation": {
       "en": "Eight bits make a byte, then each step multiplies by 1024 through kilo, mega and giga. Any other order misplaces a unit.",
-      "as": "আঠ বিটত এক বাইট, তাৰ পিছত কিল', মেগা, গিগা প্ৰতিটো খোজত ১০২৪ গুণ। আন ক্ৰমত একক ঠাই সলনি হয়।"
+      "as": "আঠ বিটত এক বাইট, তাৰ পিছত কিল', মেগা, গিগা প্ৰতিটো খোজত 1024 গুণ। আন ক্ৰমত একক ঠাই সলনি হয়।"
     }
   },
   {
@@ -1151,7 +1151,7 @@
     "leaf": "hardware-software",
     "q": {
       "en": "A file is 4 GB and must be copied to a single storage device. The file system that cannot hold it is",
-      "as": "ফাইলটো ৪ জিবি আৰু এটা সংৰক্ষণ যন্ত্ৰলৈ নকল কৰিব লাগে। তাক ধৰি ৰাখিব নোৱাৰা ফাইল চিষ্টেম"
+      "as": "ফাইলটো 4 জিবি আৰু এটা সংৰক্ষণ যন্ত্ৰলৈ নকল কৰিব লাগে। তাক ধৰি ৰাখিব নোৱাৰা ফাইল চিষ্টেম"
     },
     "options": [
       {
@@ -1174,7 +1174,7 @@
     "correct": 0,
     "explanation": {
       "en": "FAT32 caps a single file at just under 4 GB, so a 4 GB file fails to copy. NTFS, exFAT and ext4 all handle files far larger than that.",
-      "as": "FAT32 এ এটা ফাইলক ৪ জিবিৰ অলপ তলত সীমাবদ্ধ কৰে, সেয়ে ৪ জিবি ফাইল নকল নহয়। NTFS, exFAT আৰু ext4 এ তাৰ বহু ডাঙৰ ফাইল ধৰি ৰাখে।"
+      "as": "FAT32 এ এটা ফাইলক 4 জিবিৰ অলপ তলত সীমাবদ্ধ কৰে, সেয়ে 4 জিবি ফাইল নকল নহয়। NTFS, exFAT আৰু ext4 এ তাৰ বহু ডাঙৰ ফাইল ধৰি ৰাখে।"
     }
   },
   {
@@ -1244,7 +1244,7 @@
     "leaf": "hardware-software",
     "q": {
       "en": "A laptop battery reports 100 per cent but the machine switches off after twenty minutes. The most likely explanation is",
-      "as": "লেপটপ বেটাৰীয়ে ১০০ শতাংশ দেখুৱায় কিন্তু বিশ মিনিটৰ পিছত যন্ত্ৰ বন্ধ হয়। আটাই সম্ভাব্য ব্যাখ্যা"
+      "as": "লেপটপ বেটাৰীয়ে 100 শতাংশ দেখুৱায় কিন্তু বিশ মিনিটৰ পিছত যন্ত্ৰ বন্ধ হয়। আটাই সম্ভাব্য ব্যাখ্যা"
     },
     "options": [
       {
@@ -1275,7 +1275,7 @@
     "leaf": "hardware-software",
     "q": {
       "en": "An organisation must run the same application on 200 identical desktops with a single standard configuration. The technology used is",
-      "as": "সংস্থাই এটা মানক সংৰচনাসহ ২০০ এখন একেই ডেস্কটপত একেই এপ্লিকেশ্যন চলাব লাগে। ব্যৱহৃত প্ৰযুক্তি"
+      "as": "সংস্থাই এটা মানক সংৰচনাসহ 200 এখন একেই ডেস্কটপত একেই এপ্লিকেশ্যন চলাব লাগে। ব্যৱহৃত প্ৰযুক্তি"
     },
     "options": [
       {
@@ -1399,30 +1399,30 @@
     "leaf": "hardware-software",
     "q": {
       "en": "A user is told that the machine's bus width is 64 bit. This means that",
-      "as": "ব্যৱহাৰকাৰীক কোৱা হ'ল যে যন্ত্ৰৰ বাছ প্ৰস্থ ৬৪ বিট। ইয়াৰ অৰ্থ"
+      "as": "ব্যৱহাৰকাৰীক কোৱা হ'ল যে যন্ত্ৰৰ বাছ প্ৰস্থ 64 বিট। ইয়াৰ অৰ্থ"
     },
     "options": [
       {
         "en": "64 bits can move between components at one time",
-        "as": "একেসময়ত অংশবোৰৰ মাজত ৬৪ বিট যাব পাৰে"
+        "as": "একেসময়ত অংশবোৰৰ মাজত 64 বিট যাব পাৰে"
       },
       {
         "en": "the disk holds 64 bits",
-        "as": "ডিস্কত ৬৪ বিট থাকে"
+        "as": "ডিস্কত 64 বিট থাকে"
       },
       {
         "en": "the screen shows 64 colours",
-        "as": "স্ক্ৰীণে ৬৪ ৰং দেখুৱায়"
+        "as": "স্ক্ৰীণে 64 ৰং দেখুৱায়"
       },
       {
         "en": "the machine has 64 ports",
-        "as": "যন্ত্ৰত ৬৪ প'ৰ্ট আছে"
+        "as": "যন্ত্ৰত 64 প'ৰ্ট আছে"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Bus width is the number of bits carried in parallel in one transfer, so a 64 bit bus moves more data per cycle than a 32 bit one. Disk capacity, colour depth and port count are separate specifications.",
-      "as": "বাছ প্ৰস্থ হ'ল এটা স্থানান্তৰত সমান্তৰালভাৱে কঢ়া বিটৰ সংখ্যা, সেয়ে ৬৪ বিট বাছে ৩২ বিটতকৈ প্ৰতি চক্ৰত বেছি তথ্য নিয়ে। ডিস্কৰ ধাৰণক্ষমতা, ৰঙৰ গভীৰতা আৰু প'ৰ্ট সংখ্যা পৃথক নিৰ্দিষ্টতা।"
+      "as": "বাছ প্ৰস্থ হ'ল এটা স্থানান্তৰত সমান্তৰালভাৱে কঢ়া বিটৰ সংখ্যা, সেয়ে 64 বিট বাছে 32 বিটতকৈ প্ৰতি চক্ৰত বেছি তথ্য নিয়ে। ডিস্কৰ ধাৰণক্ষমতা, ৰঙৰ গভীৰতা আৰু প'ৰ্ট সংখ্যা পৃথক নিৰ্দিষ্টতা।"
     }
   },
   {
@@ -1430,12 +1430,12 @@
     "leaf": "hardware-software",
     "q": {
       "en": "An office PC is used only for typing and email but has a 2 TB drive that is never more than a tenth full. The most useful upgrade for speed would be",
-      "as": "অফিচৰ পিচি কেৱল টাইপিং আৰু ইমেইলৰ বাবে ব্যৱহৃত কিন্তু ২ টেৰাবাইট ড্ৰাইভ কেতিয়াও দহ ভাগৰ এভাগৰ বেছি ভৰে নাই। গতিৰ বাবে আটাই উপযোগী উন্নয়ন"
+      "as": "অফিচৰ পিচি কেৱল টাইপিং আৰু ইমেইলৰ বাবে ব্যৱহৃত কিন্তু 2 টেৰাবাইট ড্ৰাইভ কেতিয়াও দহ ভাগৰ এভাগৰ বেছি ভৰে নাই। গতিৰ বাবে আটাই উপযোগী উন্নয়ন"
     },
     "options": [
       {
         "en": "adding a second 2 TB hard disk",
-        "as": "দ্বিতীয় ২ টেৰাবাইট হাৰ্ড ডিস্ক যোগ কৰা"
+        "as": "দ্বিতীয় 2 টেৰাবাইট হাৰ্ড ডিস্ক যোগ কৰা"
       },
       {
         "en": "buying a larger monitor",

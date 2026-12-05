@@ -3,30 +3,30 @@
     "id": "numerical-057",
     "q": {
       "en": "The number of ways of selecting 3 persons out of 8 is",
-      "as": "৮ জনৰপৰা ৩ জন বাছনি কৰাৰ উপায়ৰ সংখ্যা কিমান"
+      "as": "8 জনৰপৰা 3 জন বাছনি কৰাৰ উপায়ৰ সংখ্যা কিমান"
     },
     "options": [
       {
         "en": "56",
-        "as": "৫৬"
+        "as": "56"
       },
       {
         "en": "336",
-        "as": "৩৩৬"
+        "as": "336"
       },
       {
         "en": "24",
-        "as": "২৪"
+        "as": "24"
       },
       {
         "en": "120",
-        "as": "১২০"
+        "as": "120"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Selection ignores order, so use 8C3 = (8 × 7 × 6)/(3 × 2 × 1) = 56. The value 336 would be 8P3, which counts arrangements.",
-      "as": "বাছনিত ক্ৰম নধৰা হয়, সেয়ে ৮C৩ = (৮ × ৭ × ৬)/(৩ × ২ × ১) = ৫৬। ৩৩৬ হ'ল ৮P৩, যি বিন্যাস গণনা কৰে।"
+      "as": "বাছনিত ক্ৰম নধৰা হয়, সেয়ে 8C3 = (8 × 7 × 6)/(3 × 2 × 1) = 56। 336 হ'ল 8P3, যি বিন্যাস গণনা কৰে।"
     }
   },
   {
@@ -38,25 +38,25 @@
     "options": [
       {
         "en": "60",
-        "as": "৬০"
+        "as": "60"
       },
       {
         "en": "120",
-        "as": "১২০"
+        "as": "120"
       },
       {
         "en": "24",
-        "as": "২৪"
+        "as": "24"
       },
       {
         "en": "30",
-        "as": "৩০"
+        "as": "30"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "There are five letters with P repeated twice, so the count is 5!/2! = 120/2 = 60.",
-      "as": "পাঁচটা আখৰৰ ভিতৰত P দুবাৰ আছে, সেয়ে গণনা ৫!/২! = ১২০/২ = ৬০।"
+      "as": "পাঁচটা আখৰৰ ভিতৰত P দুবাৰ আছে, সেয়ে গণনা 5!/2! = 120/2 = 60।"
     }
   },
   {
@@ -64,30 +64,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "Find the value of 7P3.",
-      "as": "৭P৩ ৰ মান নিৰ্ণয় কৰা।"
+      "as": "7P3 ৰ মান নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "35",
-        "as": "৩৫"
+        "as": "35"
       },
       {
         "en": "210",
-        "as": "২১০"
+        "as": "210"
       },
       {
         "en": "105",
-        "as": "১০৫"
+        "as": "105"
       },
       {
         "en": "420",
-        "as": "৪২০"
+        "as": "420"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "7P3 counts arrangements where order matters: 7!/(7−3)! = 7 × 6 × 5 = 210.",
-      "as": "৭P৩ ত ক্ৰম গুৰুত্বপূৰ্ণ: ৭!/(৭−৩)! = ৭ × ৬ × ৫ = ২১০।"
+      "as": "7P3 ত ক্ৰম গুৰুত্বপূৰ্ণ: 7!/(7−3)! = 7 × 6 × 5 = 210।"
     }
   },
   {
@@ -95,30 +95,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "Find the value of 8P2.",
-      "as": "৮P২ ৰ মান নিৰ্ণয় কৰা।"
+      "as": "8P2 ৰ মান নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "28",
-        "as": "২৮"
+        "as": "28"
       },
       {
         "en": "112",
-        "as": "১১২"
+        "as": "112"
       },
       {
         "en": "56",
-        "as": "৫৬"
+        "as": "56"
       },
       {
         "en": "40320",
-        "as": "৪০৩২০"
+        "as": "40320"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "8P2 counts arrangements where order matters: 8!/(8−2)! = 8 × 7 = 56.",
-      "as": "৮P২ ত ক্ৰম গুৰুত্বপূৰ্ণ: ৮!/(৮−২)! = ৮ × ৭ = ৫৬।"
+      "as": "8P2 ত ক্ৰম গুৰুত্বপূৰ্ণ: 8!/(8−2)! = 8 × 7 = 56।"
     }
   },
   {
@@ -126,30 +126,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "Find the value of 9P4.",
-      "as": "৯P৪ ৰ মান নিৰ্ণয় কৰা।"
+      "as": "9P4 ৰ মান নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "126",
-        "as": "১২৬"
+        "as": "126"
       },
       {
         "en": "1512",
-        "as": "১৫১২"
+        "as": "1512"
       },
       {
         "en": "6048",
-        "as": "৬০৪৮"
+        "as": "6048"
       },
       {
         "en": "3024",
-        "as": "৩০২৪"
+        "as": "3024"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "9P4 counts arrangements where order matters: 9!/(9−4)! = 9 × 8 × 7 × 6 = 3,024.",
-      "as": "৯P৪ ত ক্ৰম গুৰুত্বপূৰ্ণ: ৯!/(৯−৪)! = ৯ × ৮ × ৭ × ৬ = ৩,০২৪।"
+      "as": "9P4 ত ক্ৰম গুৰুত্বপূৰ্ণ: 9!/(9−4)! = 9 × 8 × 7 × 6 = 3,024।"
     }
   },
   {
@@ -157,30 +157,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "Find the value of 6P3.",
-      "as": "৬P৩ ৰ মান নিৰ্ণয় কৰা।"
+      "as": "6P3 ৰ মান নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "20",
-        "as": "২০"
+        "as": "20"
       },
       {
         "en": "60",
-        "as": "৬০"
+        "as": "60"
       },
       {
         "en": "120",
-        "as": "১২০"
+        "as": "120"
       },
       {
         "en": "240",
-        "as": "২৪০"
+        "as": "240"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "6P3 counts arrangements where order matters: 6!/(6−3)! = 6 × 5 × 4 = 120.",
-      "as": "৬P৩ ত ক্ৰম গুৰুত্বপূৰ্ণ: ৬!/(৬−৩)! = ৬ × ৫ × ৪ = ১২০।"
+      "as": "6P3 ত ক্ৰম গুৰুত্বপূৰ্ণ: 6!/(6−3)! = 6 × 5 × 4 = 120।"
     }
   },
   {
@@ -188,30 +188,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "Find the value of 10P2.",
-      "as": "১০P২ ৰ মান নিৰ্ণয় কৰা।"
+      "as": "10P2 ৰ মান নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "45",
-        "as": "৪৫"
+        "as": "45"
       },
       {
         "en": "90",
-        "as": "৯০"
+        "as": "90"
       },
       {
         "en": "180",
-        "as": "১৮০"
+        "as": "180"
       },
       {
         "en": "3628800",
-        "as": "৩৬২৮৮০০"
+        "as": "3628800"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "10P2 counts arrangements where order matters: 10!/(10−2)! = 10 × 9 = 90.",
-      "as": "১০P২ ত ক্ৰম গুৰুত্বপূৰ্ণ: ১০!/(১০−২)! = ১০ × ৯ = ৯০।"
+      "as": "10P2 ত ক্ৰম গুৰুত্বপূৰ্ণ: 10!/(10−2)! = 10 × 9 = 90।"
     }
   },
   {
@@ -219,30 +219,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "Find the value of 10C3.",
-      "as": "১০C৩ ৰ মান নিৰ্ণয় কৰা।"
+      "as": "10C3 ৰ মান নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "120",
-        "as": "১২০"
+        "as": "120"
       },
       {
         "en": "720",
-        "as": "৭২০"
+        "as": "720"
       },
       {
         "en": "240",
-        "as": "২৪০"
+        "as": "240"
       },
       {
         "en": "60",
-        "as": "৬০"
+        "as": "60"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "10C3 counts selections where order does not matter: 10!/(3!×7!) = 120.",
-      "as": "১০C৩ ত ক্ৰম গুৰুত্বপূৰ্ণ নহয়: ১০!/(৩!×৭!) = ১২০।"
+      "as": "10C3 ত ক্ৰম গুৰুত্বপূৰ্ণ নহয়: 10!/(3!×7!) = 120।"
     }
   },
   {
@@ -250,30 +250,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "Find the value of 12C4.",
-      "as": "১২C৪ ৰ মান নিৰ্ণয় কৰা।"
+      "as": "12C4 ৰ মান নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "11880",
-        "as": "১১৮৮০"
+        "as": "11880"
       },
       {
         "en": "990",
-        "as": "৯৯০"
+        "as": "990"
       },
       {
         "en": "247",
-        "as": "২৪৭"
+        "as": "247"
       },
       {
         "en": "495",
-        "as": "৪৯৫"
+        "as": "495"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "12C4 counts selections where order does not matter: 12!/(4!×8!) = 495.",
-      "as": "১২C৪ ত ক্ৰম গুৰুত্বপূৰ্ণ নহয়: ১২!/(৪!×৮!) = ৪৯৫।"
+      "as": "12C4 ত ক্ৰম গুৰুত্বপূৰ্ণ নহয়: 12!/(4!×8!) = 495।"
     }
   },
   {
@@ -281,30 +281,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "Find the value of 9C2.",
-      "as": "৯C২ ৰ মান নিৰ্ণয় কৰা।"
+      "as": "9C2 ৰ মান নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "72",
-        "as": "৭২"
+        "as": "72"
       },
       {
         "en": "36",
-        "as": "৩৬"
+        "as": "36"
       },
       {
         "en": "18",
-        "as": "১৮"
+        "as": "18"
       },
       {
         "en": "9",
-        "as": "৯"
+        "as": "9"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "9C2 counts selections where order does not matter: 9!/(2!×7!) = 36.",
-      "as": "৯C২ ত ক্ৰম গুৰুত্বপূৰ্ণ নহয়: ৯!/(২!×৭!) = ৩৬।"
+      "as": "9C2 ত ক্ৰম গুৰুত্বপূৰ্ণ নহয়: 9!/(2!×7!) = 36।"
     }
   },
   {
@@ -312,30 +312,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "Find the value of 15C3.",
-      "as": "১৫C৩ ৰ মান নিৰ্ণয় কৰা।"
+      "as": "15C3 ৰ মান নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "2730",
-        "as": "২৭৩০"
+        "as": "2730"
       },
       {
         "en": "910",
-        "as": "৯১০"
+        "as": "910"
       },
       {
         "en": "455",
-        "as": "৪৫৫"
+        "as": "455"
       },
       {
         "en": "227",
-        "as": "২২৭"
+        "as": "227"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "15C3 counts selections where order does not matter: 15!/(3!×12!) = 455.",
-      "as": "১৫C৩ ত ক্ৰম গুৰুত্বপূৰ্ণ নহয়: ১৫!/(৩!×১২!) = ৪৫৫।"
+      "as": "15C3 ত ক্ৰম গুৰুত্বপূৰ্ণ নহয়: 15!/(3!×12!) = 455।"
     }
   },
   {
@@ -343,30 +343,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "Find the value of 8C5.",
-      "as": "৮C৫ ৰ মান নিৰ্ণয় কৰা।"
+      "as": "8C5 ৰ মান নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "6720",
-        "as": "৬৭২০"
+        "as": "6720"
       },
       {
         "en": "112",
-        "as": "১১২"
+        "as": "112"
       },
       {
         "en": "28",
-        "as": "২৮"
+        "as": "28"
       },
       {
         "en": "56",
-        "as": "৫৬"
+        "as": "56"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "8C5 counts selections where order does not matter: 8!/(5!×3!) = 56.",
-      "as": "৮C৫ ত ক্ৰম গুৰুত্বপূৰ্ণ নহয়: ৮!/(৫!×৩!) = ৫৬।"
+      "as": "8C5 ত ক্ৰম গুৰুত্বপূৰ্ণ নহয়: 8!/(5!×3!) = 56।"
     }
   },
   {
@@ -379,25 +379,25 @@
     "options": [
       {
         "en": "30",
-        "as": "৩০"
+        "as": "30"
       },
       {
         "en": "120",
-        "as": "১২০"
+        "as": "120"
       },
       {
         "en": "60",
-        "as": "৬০"
+        "as": "60"
       },
       {
         "en": "15",
-        "as": "১৫"
+        "as": "15"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The word has 5 letters with repetitions {'L': 2, 'E': 2, 'V': 1}. Arrangements = 5!/(product of repeated factorials) = 30.",
-      "as": "শব্দটোত ৫ টা আখৰ আছে; বিন্যাস = ৩০।"
+      "as": "শব্দটোত 5 টা আখৰ আছে; বিন্যাস = 30।"
     }
   },
   {
@@ -410,25 +410,25 @@
     "options": [
       {
         "en": "60",
-        "as": "৬০"
+        "as": "60"
       },
       {
         "en": "720",
-        "as": "৭২০"
+        "as": "720"
       },
       {
         "en": "120",
-        "as": "১২০"
+        "as": "120"
       },
       {
         "en": "30",
-        "as": "৩০"
+        "as": "30"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The word has 6 letters with repetitions {'B': 1, 'A': 3, 'N': 2}. Arrangements = 6!/(product of repeated factorials) = 60.",
-      "as": "শব্দটোত ৬ টা আখৰ আছে; বিন্যাস = ৬০।"
+      "as": "শব্দটোত 6 টা আখৰ আছে; বিন্যাস = 60।"
     }
   },
   {
@@ -441,25 +441,25 @@
     "options": [
       {
         "en": "120",
-        "as": "১২০"
+        "as": "120"
       },
       {
         "en": "30",
-        "as": "৩০"
+        "as": "30"
       },
       {
         "en": "60",
-        "as": "৬০"
+        "as": "60"
       },
       {
         "en": "15",
-        "as": "১৫"
+        "as": "15"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The word has 5 letters with repetitions {'A': 2, 'S': 2, 'M': 1}. Arrangements = 5!/(product of repeated factorials) = 30.",
-      "as": "শব্দটোত ৫ টা আখৰ আছে; বিন্যাস = ৩০।"
+      "as": "শব্দটোত 5 টা আখৰ আছে; বিন্যাস = 30।"
     }
   },
   {
@@ -472,25 +472,25 @@
     "options": [
       {
         "en": "120",
-        "as": "১২০"
+        "as": "120"
       },
       {
         "en": "30",
-        "as": "৩০"
+        "as": "30"
       },
       {
         "en": "60",
-        "as": "৬০"
+        "as": "60"
       },
       {
         "en": "24",
-        "as": "২৪"
+        "as": "24"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The word has 5 letters with repetitions {'I': 2, 'N': 1, 'D': 1, 'A': 1}. Arrangements = 5!/(product of repeated factorials) = 60.",
-      "as": "শব্দটোত ৫ টা আখৰ আছে; বিন্যাস = ৬০।"
+      "as": "শব্দটোত 5 টা আখৰ আছে; বিন্যাস = 60।"
     }
   },
   {
@@ -503,25 +503,25 @@
     "options": [
       {
         "en": "362880",
-        "as": "৩৬২৮৮০"
+        "as": "362880"
       },
       {
         "en": "90720",
-        "as": "৯০৭২০"
+        "as": "90720"
       },
       {
         "en": "22680",
-        "as": "২২৬৮০"
+        "as": "22680"
       },
       {
         "en": "45360",
-        "as": "৪৫৩৬০"
+        "as": "45360"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The word has 9 letters with repetitions {'C': 1, 'O': 1, 'M': 2, 'I': 1, 'T': 2, 'E': 2}. Arrangements = 9!/(product of repeated factorials) = 45360.",
-      "as": "শব্দটোত ৯ টা আখৰ আছে; বিন্যাস = ৪৫৩৬০।"
+      "as": "শব্দটোত 9 টা আখৰ আছে; বিন্যাস = 45360।"
     }
   },
   {
@@ -529,30 +529,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "In how many ways can a committee of 3 members be selected from 10 people?",
-      "as": "১০ জন মানুহৰ পৰা ৩ জনীয়া সমিতি কিমান ধৰণে বাছনি কৰিব পাৰি?"
+      "as": "10 জন মানুহৰ পৰা 3 জনীয়া সমিতি কিমান ধৰণে বাছনি কৰিব পাৰি?"
     },
     "options": [
       {
         "en": "720",
-        "as": "৭২০"
+        "as": "720"
       },
       {
         "en": "240",
-        "as": "২৪০"
+        "as": "240"
       },
       {
         "en": "120",
-        "as": "১২০"
+        "as": "120"
       },
       {
         "en": "60",
-        "as": "৬০"
+        "as": "60"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Selection order does not matter, so use 10C3 = 120.",
-      "as": "বাছনিৰ ক্ৰম গুৰুত্বপূৰ্ণ নহয়, সেয়ে ১০C৩ = ১২০।"
+      "as": "বাছনিৰ ক্ৰম গুৰুত্বপূৰ্ণ নহয়, সেয়ে 10C3 = 120।"
     }
   },
   {
@@ -560,30 +560,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "In how many ways can a committee of 5 members be selected from 12 people?",
-      "as": "১২ জন মানুহৰ পৰা ৫ জনীয়া সমিতি কিমান ধৰণে বাছনি কৰিব পাৰি?"
+      "as": "12 জন মানুহৰ পৰা 5 জনীয়া সমিতি কিমান ধৰণে বাছনি কৰিব পাৰি?"
     },
     "options": [
       {
         "en": "95040",
-        "as": "৯৫০৪০"
+        "as": "95040"
       },
       {
         "en": "792",
-        "as": "৭৯২"
+        "as": "792"
       },
       {
         "en": "1584",
-        "as": "১৫৮৪"
+        "as": "1584"
       },
       {
         "en": "396",
-        "as": "৩৯৬"
+        "as": "396"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Selection order does not matter, so use 12C5 = 792.",
-      "as": "বাছনিৰ ক্ৰম গুৰুত্বপূৰ্ণ নহয়, সেয়ে ১২C৫ = ৭৯২।"
+      "as": "বাছনিৰ ক্ৰম গুৰুত্বপূৰ্ণ নহয়, সেয়ে 12C5 = 792।"
     }
   },
   {
@@ -591,30 +591,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "In how many ways can a committee of 4 members be selected from 8 people?",
-      "as": "৮ জন মানুহৰ পৰা ৪ জনীয়া সমিতি কিমান ধৰণে বাছনি কৰিব পাৰি?"
+      "as": "8 জন মানুহৰ পৰা 4 জনীয়া সমিতি কিমান ধৰণে বাছনি কৰিব পাৰি?"
     },
     "options": [
       {
         "en": "70",
-        "as": "৭০"
+        "as": "70"
       },
       {
         "en": "1680",
-        "as": "১৬৮০"
+        "as": "1680"
       },
       {
         "en": "140",
-        "as": "১৪০"
+        "as": "140"
       },
       {
         "en": "35",
-        "as": "৩৫"
+        "as": "35"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Selection order does not matter, so use 8C4 = 70.",
-      "as": "বাছনিৰ ক্ৰম গুৰুত্বপূৰ্ণ নহয়, সেয়ে ৮C৪ = ৭০।"
+      "as": "বাছনিৰ ক্ৰম গুৰুত্বপূৰ্ণ নহয়, সেয়ে 8C4 = 70।"
     }
   },
   {
@@ -622,30 +622,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "In how many ways can a committee of 2 members be selected from 15 people?",
-      "as": "১৫ জন মানুহৰ পৰা ২ জনীয়া সমিতি কিমান ধৰণে বাছনি কৰিব পাৰি?"
+      "as": "15 জন মানুহৰ পৰা 2 জনীয়া সমিতি কিমান ধৰণে বাছনি কৰিব পাৰি?"
     },
     "options": [
       {
         "en": "210",
-        "as": "২১০"
+        "as": "210"
       },
       {
         "en": "52",
-        "as": "৫২"
+        "as": "52"
       },
       {
         "en": "15",
-        "as": "১৫"
+        "as": "15"
       },
       {
         "en": "105",
-        "as": "১০৫"
+        "as": "105"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Selection order does not matter, so use 15C2 = 105.",
-      "as": "বাছনিৰ ক্ৰম গুৰুত্বপূৰ্ণ নহয়, সেয়ে ১৫C২ = ১০৫।"
+      "as": "বাছনিৰ ক্ৰম গুৰুত্বপূৰ্ণ নহয়, সেয়ে 15C2 = 105।"
     }
   },
   {
@@ -653,30 +653,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "In how many ways can a committee of 3 members be selected from 9 people?",
-      "as": "৯ জন মানুহৰ পৰা ৩ জনীয়া সমিতি কিমান ধৰণে বাছনি কৰিব পাৰি?"
+      "as": "9 জন মানুহৰ পৰা 3 জনীয়া সমিতি কিমান ধৰণে বাছনি কৰিব পাৰি?"
     },
     "options": [
       {
         "en": "504",
-        "as": "৫০৪"
+        "as": "504"
       },
       {
         "en": "84",
-        "as": "৮৪"
+        "as": "84"
       },
       {
         "en": "168",
-        "as": "১৬৮"
+        "as": "168"
       },
       {
         "en": "42",
-        "as": "৪২"
+        "as": "42"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Selection order does not matter, so use 9C3 = 84.",
-      "as": "বাছনিৰ ক্ৰম গুৰুত্বপূৰ্ণ নহয়, সেয়ে ৯C৩ = ৮৪।"
+      "as": "বাছনিৰ ক্ৰম গুৰুত্বপূৰ্ণ নহয়, সেয়ে 9C3 = 84।"
     }
   },
   {
@@ -684,30 +684,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "In how many ways can 5 people be seated around a circular table?",
-      "as": "৫ জন মানুহ এটা গোল মেজৰ চাৰিওফালে কিমান ধৰণে বহিব পাৰে?"
+      "as": "5 জন মানুহ এটা গোল মেজৰ চাৰিওফালে কিমান ধৰণে বহিব পাৰে?"
     },
     "options": [
       {
         "en": "120",
-        "as": "১২০"
+        "as": "120"
       },
       {
         "en": "48",
-        "as": "৪৮"
+        "as": "48"
       },
       {
         "en": "24",
-        "as": "২৪"
+        "as": "24"
       },
       {
         "en": "12",
-        "as": "১২"
+        "as": "12"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Circular arrangements = (n-1)! = 4! = 24.",
-      "as": "বৃত্তীয় বিন্যাস = (n-1)! = ২৪।"
+      "as": "বৃত্তীয় বিন্যাস = (n-1)! = 24।"
     }
   },
   {
@@ -715,30 +715,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "In how many ways can 6 people be seated around a circular table?",
-      "as": "৬ জন মানুহ এটা গোল মেজৰ চাৰিওফালে কিমান ধৰণে বহিব পাৰে?"
+      "as": "6 জন মানুহ এটা গোল মেজৰ চাৰিওফালে কিমান ধৰণে বহিব পাৰে?"
     },
     "options": [
       {
         "en": "720",
-        "as": "৭২০"
+        "as": "720"
       },
       {
         "en": "240",
-        "as": "২৪০"
+        "as": "240"
       },
       {
         "en": "60",
-        "as": "৬০"
+        "as": "60"
       },
       {
         "en": "120",
-        "as": "১২০"
+        "as": "120"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Circular arrangements = (n-1)! = 5! = 120.",
-      "as": "বৃত্তীয় বিন্যাস = (n-1)! = ১২০।"
+      "as": "বৃত্তীয় বিন্যাস = (n-1)! = 120।"
     }
   },
   {
@@ -746,30 +746,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "In how many ways can 7 people be seated around a circular table?",
-      "as": "৭ জন মানুহ এটা গোল মেজৰ চাৰিওফালে কিমান ধৰণে বহিব পাৰে?"
+      "as": "7 জন মানুহ এটা গোল মেজৰ চাৰিওফালে কিমান ধৰণে বহিব পাৰে?"
     },
     "options": [
       {
         "en": "720",
-        "as": "৭২০"
+        "as": "720"
       },
       {
         "en": "5040",
-        "as": "৫০৪০"
+        "as": "5040"
       },
       {
         "en": "1440",
-        "as": "১৪৪০"
+        "as": "1440"
       },
       {
         "en": "360",
-        "as": "৩৬০"
+        "as": "360"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Circular arrangements = (n-1)! = 6! = 720.",
-      "as": "বৃত্তীয় বিন্যাস = (n-1)! = ৭২০।"
+      "as": "বৃত্তীয় বিন্যাস = (n-1)! = 720।"
     }
   },
   {
@@ -777,30 +777,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "In how many ways can 8 people be seated around a circular table?",
-      "as": "৮ জন মানুহ এটা গোল মেজৰ চাৰিওফালে কিমান ধৰণে বহিব পাৰে?"
+      "as": "8 জন মানুহ এটা গোল মেজৰ চাৰিওফালে কিমান ধৰণে বহিব পাৰে?"
     },
     "options": [
       {
         "en": "5040",
-        "as": "৫০৪০"
+        "as": "5040"
       },
       {
         "en": "40320",
-        "as": "৪০৩২০"
+        "as": "40320"
       },
       {
         "en": "10080",
-        "as": "১০০৮০"
+        "as": "10080"
       },
       {
         "en": "2520",
-        "as": "২৫২০"
+        "as": "2520"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Circular arrangements = (n-1)! = 7! = 5040.",
-      "as": "বৃত্তীয় বিন্যাস = (n-1)! = ৫০৪০।"
+      "as": "বৃত্তীয় বিন্যাস = (n-1)! = 5040।"
     }
   },
   {
@@ -808,30 +808,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "In a meeting of 10 people, each person shakes hands with every other person once. Find the total number of handshakes.",
-      "as": "১০ জন মানুহৰ সভাত প্ৰতিজনে প্ৰত্যেকৰ সৈতে এবাৰ হাত মিলায়। মুঠ হাত মিলোৱাৰ সংখ্যা নিৰ্ণয় কৰা।"
+      "as": "10 জন মানুহৰ সভাত প্ৰতিজনে প্ৰত্যেকৰ সৈতে এবাৰ হাত মিলায়। মুঠ হাত মিলোৱাৰ সংখ্যা নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "90",
-        "as": "৯০"
+        "as": "90"
       },
       {
         "en": "45",
-        "as": "৪৫"
+        "as": "45"
       },
       {
         "en": "100",
-        "as": "১০০"
+        "as": "100"
       },
       {
         "en": "11",
-        "as": "১১"
+        "as": "11"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Each pair of the 10 people shakes hands once, so count the pairs: 10C2 = 10×9/2 = 45.",
-      "as": "১০ জনৰ প্ৰতিজোৰে এবাৰ হাত মিলায়, সেয়ে যোৰ গণনা কৰা: ১০C2 = ১০×৯/2 = ৪৫।"
+      "as": "10 জনৰ প্ৰতিজোৰে এবাৰ হাত মিলায়, সেয়ে যোৰ গণনা কৰা: 10C2 = 10×9/2 = 45।"
     }
   },
   {
@@ -839,30 +839,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "In a meeting of 12 people, each person shakes hands with every other person once. Find the total number of handshakes.",
-      "as": "১২ জন মানুহৰ সভাত প্ৰতিজনে প্ৰত্যেকৰ সৈতে এবাৰ হাত মিলায়। মুঠ হাত মিলোৱাৰ সংখ্যা নিৰ্ণয় কৰা।"
+      "as": "12 জন মানুহৰ সভাত প্ৰতিজনে প্ৰত্যেকৰ সৈতে এবাৰ হাত মিলায়। মুঠ হাত মিলোৱাৰ সংখ্যা নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "132",
-        "as": "১৩২"
+        "as": "132"
       },
       {
         "en": "144",
-        "as": "১৪৪"
+        "as": "144"
       },
       {
         "en": "66",
-        "as": "৬৬"
+        "as": "66"
       },
       {
         "en": "13",
-        "as": "১৩"
+        "as": "13"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Each pair of the 12 people shakes hands once, so count the pairs: 12C2 = 12×11/2 = 66.",
-      "as": "১২ জনৰ প্ৰতিজোৰে এবাৰ হাত মিলায়, সেয়ে যোৰ গণনা কৰা: ১২C2 = ১২×১১/2 = ৬৬।"
+      "as": "12 জনৰ প্ৰতিজোৰে এবাৰ হাত মিলায়, সেয়ে যোৰ গণনা কৰা: 12C2 = 12×11/2 = 66।"
     }
   },
   {
@@ -870,30 +870,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "In a meeting of 15 people, each person shakes hands with every other person once. Find the total number of handshakes.",
-      "as": "১৫ জন মানুহৰ সভাত প্ৰতিজনে প্ৰত্যেকৰ সৈতে এবাৰ হাত মিলায়। মুঠ হাত মিলোৱাৰ সংখ্যা নিৰ্ণয় কৰা।"
+      "as": "15 জন মানুহৰ সভাত প্ৰতিজনে প্ৰত্যেকৰ সৈতে এবাৰ হাত মিলায়। মুঠ হাত মিলোৱাৰ সংখ্যা নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "210",
-        "as": "২১০"
+        "as": "210"
       },
       {
         "en": "225",
-        "as": "২২৫"
+        "as": "225"
       },
       {
         "en": "16",
-        "as": "১৬"
+        "as": "16"
       },
       {
         "en": "105",
-        "as": "১০৫"
+        "as": "105"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Each pair of the 15 people shakes hands once, so count the pairs: 15C2 = 15×14/2 = 105.",
-      "as": "১৫ জনৰ প্ৰতিজোৰে এবাৰ হাত মিলায়, সেয়ে যোৰ গণনা কৰা: ১৫C2 = ১৫×১৪/2 = ১০৫।"
+      "as": "15 জনৰ প্ৰতিজোৰে এবাৰ হাত মিলায়, সেয়ে যোৰ গণনা কৰা: 15C2 = 15×14/2 = 105।"
     }
   },
   {
@@ -901,30 +901,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "In a meeting of 20 people, each person shakes hands with every other person once. Find the total number of handshakes.",
-      "as": "২০ জন মানুহৰ সভাত প্ৰতিজনে প্ৰত্যেকৰ সৈতে এবাৰ হাত মিলায়। মুঠ হাত মিলোৱাৰ সংখ্যা নিৰ্ণয় কৰা।"
+      "as": "20 জন মানুহৰ সভাত প্ৰতিজনে প্ৰত্যেকৰ সৈতে এবাৰ হাত মিলায়। মুঠ হাত মিলোৱাৰ সংখ্যা নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "380",
-        "as": "৩৮০"
+        "as": "380"
       },
       {
         "en": "400",
-        "as": "৪০০"
+        "as": "400"
       },
       {
         "en": "190",
-        "as": "১৯০"
+        "as": "190"
       },
       {
         "en": "21",
-        "as": "২১"
+        "as": "21"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Each pair of the 20 people shakes hands once, so count the pairs: 20C2 = 20×19/2 = 190.",
-      "as": "২০ জনৰ প্ৰতিজোৰে এবাৰ হাত মিলায়, সেয়ে যোৰ গণনা কৰা: ২০C2 = ২০×১৯/2 = ১৯০।"
+      "as": "20 জনৰ প্ৰতিজোৰে এবাৰ হাত মিলায়, সেয়ে যোৰ গণনা কৰা: 20C2 = 20×19/2 = 190।"
     }
   },
   {
@@ -932,30 +932,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "In a meeting of 8 people, each person shakes hands with every other person once. Find the total number of handshakes.",
-      "as": "৮ জন মানুহৰ সভাত প্ৰতিজনে প্ৰত্যেকৰ সৈতে এবাৰ হাত মিলায়। মুঠ হাত মিলোৱাৰ সংখ্যা নিৰ্ণয় কৰা।"
+      "as": "8 জন মানুহৰ সভাত প্ৰতিজনে প্ৰত্যেকৰ সৈতে এবাৰ হাত মিলায়। মুঠ হাত মিলোৱাৰ সংখ্যা নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "56",
-        "as": "৫৬"
+        "as": "56"
       },
       {
         "en": "28",
-        "as": "২৮"
+        "as": "28"
       },
       {
         "en": "64",
-        "as": "৬৪"
+        "as": "64"
       },
       {
         "en": "9",
-        "as": "৯"
+        "as": "9"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Each pair of the 8 people shakes hands once, so count the pairs: 8C2 = 8×7/2 = 28.",
-      "as": "৮ জনৰ প্ৰতিজোৰে এবাৰ হাত মিলায়, সেয়ে যোৰ গণনা কৰা: ৮C2 = ৮×৭/2 = ২৮।"
+      "as": "8 জনৰ প্ৰতিজোৰে এবাৰ হাত মিলায়, সেয়ে যোৰ গণনা কৰা: 8C2 = 8×7/2 = 28।"
     }
   },
   {
@@ -963,30 +963,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "How many 3-digit numbers can be formed using 5 distinct digits without repetition?",
-      "as": "৫ টা ভিন্ন অংক ব্যৱহাৰ কৰি পুনৰাবৃত্তি নকৰাকৈ কিমান ৩-অংকৰ সংখ্যা গঠন কৰিব পাৰি?"
+      "as": "5 টা ভিন্ন অংক ব্যৱহাৰ কৰি পুনৰাবৃত্তি নকৰাকৈ কিমান 3-অংকৰ সংখ্যা গঠন কৰিব পাৰি?"
     },
     "options": [
       {
         "en": "60",
-        "as": "৬০"
+        "as": "60"
       },
       {
         "en": "125",
-        "as": "১২৫"
+        "as": "125"
       },
       {
         "en": "10",
-        "as": "১০"
+        "as": "10"
       },
       {
         "en": "120",
-        "as": "১২০"
+        "as": "120"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "First place has 5 choices, then 4, and so on: 5P3 = 60.",
-      "as": "প্ৰথম স্থানত ৫ টা বিকল্প, তাৰ পিছত ৪; সেয়ে ৬০।"
+      "as": "প্ৰথম স্থানত 5 টা বিকল্প, তাৰ পিছত 4; সেয়ে 60।"
     }
   },
   {
@@ -994,30 +994,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "How many 3-digit numbers can be formed using 6 distinct digits without repetition?",
-      "as": "৬ টা ভিন্ন অংক ব্যৱহাৰ কৰি পুনৰাবৃত্তি নকৰাকৈ কিমান ৩-অংকৰ সংখ্যা গঠন কৰিব পাৰি?"
+      "as": "6 টা ভিন্ন অংক ব্যৱহাৰ কৰি পুনৰাবৃত্তি নকৰাকৈ কিমান 3-অংকৰ সংখ্যা গঠন কৰিব পাৰি?"
     },
     "options": [
       {
         "en": "216",
-        "as": "২১৬"
+        "as": "216"
       },
       {
         "en": "20",
-        "as": "২০"
+        "as": "20"
       },
       {
         "en": "240",
-        "as": "২৪০"
+        "as": "240"
       },
       {
         "en": "120",
-        "as": "১২০"
+        "as": "120"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "First place has 6 choices, then 5, and so on: 6P3 = 120.",
-      "as": "প্ৰথম স্থানত ৬ টা বিকল্প, তাৰ পিছত ৫; সেয়ে ১২০।"
+      "as": "প্ৰথম স্থানত 6 টা বিকল্প, তাৰ পিছত 5; সেয়ে 120।"
     }
   },
   {
@@ -1025,30 +1025,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "How many 2-digit numbers can be formed using 4 distinct digits without repetition?",
-      "as": "৪ টা ভিন্ন অংক ব্যৱহাৰ কৰি পুনৰাবৃত্তি নকৰাকৈ কিমান ২-অংকৰ সংখ্যা গঠন কৰিব পাৰি?"
+      "as": "4 টা ভিন্ন অংক ব্যৱহাৰ কৰি পুনৰাবৃত্তি নকৰাকৈ কিমান 2-অংকৰ সংখ্যা গঠন কৰিব পাৰি?"
     },
     "options": [
       {
         "en": "16",
-        "as": "১৬"
+        "as": "16"
       },
       {
         "en": "12",
-        "as": "১২"
+        "as": "12"
       },
       {
         "en": "6",
-        "as": "৬"
+        "as": "6"
       },
       {
         "en": "24",
-        "as": "২৪"
+        "as": "24"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "First place has 4 choices, then 3, and so on: 4P2 = 12.",
-      "as": "প্ৰথম স্থানত ৪ টা বিকল্প, তাৰ পিছত ৩; সেয়ে ১২।"
+      "as": "প্ৰথম স্থানত 4 টা বিকল্প, তাৰ পিছত 3; সেয়ে 12।"
     }
   },
   {
@@ -1056,30 +1056,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "How many 3-digit numbers can be formed using 7 distinct digits without repetition?",
-      "as": "৭ টা ভিন্ন অংক ব্যৱহাৰ কৰি পুনৰাবৃত্তি নকৰাকৈ কিমান ৩-অংকৰ সংখ্যা গঠন কৰিব পাৰি?"
+      "as": "7 টা ভিন্ন অংক ব্যৱহাৰ কৰি পুনৰাবৃত্তি নকৰাকৈ কিমান 3-অংকৰ সংখ্যা গঠন কৰিব পাৰি?"
     },
     "options": [
       {
         "en": "343",
-        "as": "৩৪৩"
+        "as": "343"
       },
       {
         "en": "35",
-        "as": "৩৫"
+        "as": "35"
       },
       {
         "en": "210",
-        "as": "২১০"
+        "as": "210"
       },
       {
         "en": "420",
-        "as": "৪২০"
+        "as": "420"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "First place has 7 choices, then 6, and so on: 7P3 = 210.",
-      "as": "প্ৰথম স্থানত ৭ টা বিকল্প, তাৰ পিছত ৬; সেয়ে ২১০।"
+      "as": "প্ৰথম স্থানত 7 টা বিকল্প, তাৰ পিছত 6; সেয়ে 210।"
     }
   },
   {
@@ -1087,30 +1087,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "How many 3-digit numbers can be formed using 4 digits if repetition is allowed?",
-      "as": "পুনৰাবৃত্তি অনুমোদিত হ'লে ৪ টা অংকৰ পৰা কিমান ৩-অংকৰ সংখ্যা গঠন কৰিব পাৰি?"
+      "as": "পুনৰাবৃত্তি অনুমোদিত হ'লে 4 টা অংকৰ পৰা কিমান 3-অংকৰ সংখ্যা গঠন কৰিব পাৰি?"
     },
     "options": [
       {
         "en": "24",
-        "as": "২৪"
+        "as": "24"
       },
       {
         "en": "4",
-        "as": "৪"
+        "as": "4"
       },
       {
         "en": "128",
-        "as": "১২৮"
+        "as": "128"
       },
       {
         "en": "64",
-        "as": "৬৪"
+        "as": "64"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Each place has 4 choices, so the count is 4^3 = 64.",
-      "as": "প্ৰতিটো স্থানত ৪ টা বিকল্প, সেয়ে ৬৪।"
+      "as": "প্ৰতিটো স্থানত 4 টা বিকল্প, সেয়ে 64।"
     }
   },
   {
@@ -1118,30 +1118,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "How many 2-digit numbers can be formed using 3 digits if repetition is allowed?",
-      "as": "পুনৰাবৃত্তি অনুমোদিত হ'লে ৩ টা অংকৰ পৰা কিমান ২-অংকৰ সংখ্যা গঠন কৰিব পাৰি?"
+      "as": "পুনৰাবৃত্তি অনুমোদিত হ'লে 3 টা অংকৰ পৰা কিমান 2-অংকৰ সংখ্যা গঠন কৰিব পাৰি?"
     },
     "options": [
       {
         "en": "9",
-        "as": "৯"
+        "as": "9"
       },
       {
         "en": "6",
-        "as": "৬"
+        "as": "6"
       },
       {
         "en": "3",
-        "as": "৩"
+        "as": "3"
       },
       {
         "en": "18",
-        "as": "১৮"
+        "as": "18"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Each place has 3 choices, so the count is 3^2 = 9.",
-      "as": "প্ৰতিটো স্থানত ৩ টা বিকল্প, সেয়ে ৯।"
+      "as": "প্ৰতিটো স্থানত 3 টা বিকল্প, সেয়ে 9।"
     }
   },
   {
@@ -1149,30 +1149,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "How many 2-digit numbers can be formed using 5 digits if repetition is allowed?",
-      "as": "পুনৰাবৃত্তি অনুমোদিত হ'লে ৫ টা অংকৰ পৰা কিমান ২-অংকৰ সংখ্যা গঠন কৰিব পাৰি?"
+      "as": "পুনৰাবৃত্তি অনুমোদিত হ'লে 5 টা অংকৰ পৰা কিমান 2-অংকৰ সংখ্যা গঠন কৰিব পাৰি?"
     },
     "options": [
       {
         "en": "25",
-        "as": "২৫"
+        "as": "25"
       },
       {
         "en": "20",
-        "as": "২০"
+        "as": "20"
       },
       {
         "en": "10",
-        "as": "১০"
+        "as": "10"
       },
       {
         "en": "50",
-        "as": "৫০"
+        "as": "50"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Each place has 5 choices, so the count is 5^2 = 25.",
-      "as": "প্ৰতিটো স্থানত ৫ টা বিকল্প, সেয়ে ২৫।"
+      "as": "প্ৰতিটো স্থানত 5 টা বিকল্প, সেয়ে 25।"
     }
   },
   {
@@ -1180,30 +1180,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "A committee of 3 is to be formed from 5 men and 4 women, with exactly one man. In how many ways can this be done?",
-      "as": "৫ জন পুৰুষ আৰু ৪ জন মহিলাৰ পৰা ৩ জনীয়া সমিতি গঠন কৰিব লাগে, য'ত ঠিক এজন পুৰুষ থাকিব। কিমান ধৰণে কৰিব পাৰি?"
+      "as": "5 জন পুৰুষ আৰু 4 জন মহিলাৰ পৰা 3 জনীয়া সমিতি গঠন কৰিব লাগে, য'ত ঠিক এজন পুৰুষ থাকিব। কিমান ধৰণে কৰিব পাৰি?"
     },
     "options": [
       {
         "en": "84",
-        "as": "৮৪"
+        "as": "84"
       },
       {
         "en": "30",
-        "as": "৩০"
+        "as": "30"
       },
       {
         "en": "60",
-        "as": "৬০"
+        "as": "60"
       },
       {
         "en": "20",
-        "as": "২০"
+        "as": "20"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Choose 1 man from 5 and 2 women from 4: 5C1 × 4C2 = 30.",
-      "as": "১ জন পুৰুষ আৰু ২ জন মহিলা বাছনি: ৩০ ধৰণ।"
+      "as": "1 জন পুৰুষ আৰু 2 জন মহিলা বাছনি: 30 ধৰণ।"
     }
   },
   {
@@ -1211,30 +1211,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "A committee of 2 is to be formed from 6 men and 3 women, with exactly one man. In how many ways can this be done?",
-      "as": "৬ জন পুৰুষ আৰু ৩ জন মহিলাৰ পৰা ২ জনীয়া সমিতি গঠন কৰিব লাগে, য'ত ঠিক এজন পুৰুষ থাকিব। কিমান ধৰণে কৰিব পাৰি?"
+      "as": "6 জন পুৰুষ আৰু 3 জন মহিলাৰ পৰা 2 জনীয়া সমিতি গঠন কৰিব লাগে, য'ত ঠিক এজন পুৰুষ থাকিব। কিমান ধৰণে কৰিব পাৰি?"
     },
     "options": [
       {
         "en": "36",
-        "as": "৩৬"
+        "as": "36"
       },
       {
         "en": "28",
-        "as": "২৮"
+        "as": "28"
       },
       {
         "en": "18",
-        "as": "১৮"
+        "as": "18"
       },
       {
         "en": "19",
-        "as": "১৯"
+        "as": "19"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Choose 1 man from 6 and 1 women from 3: 6C1 × 3C1 = 18.",
-      "as": "১ জন পুৰুষ আৰু ১ জন মহিলা বাছনি: ১৮ ধৰণ।"
+      "as": "1 জন পুৰুষ আৰু 1 জন মহিলা বাছনি: 18 ধৰণ।"
     }
   },
   {
@@ -1242,30 +1242,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "A committee of 2 is to be formed from 4 men and 4 women, with exactly one man. In how many ways can this be done?",
-      "as": "৪ জন পুৰুষ আৰু ৪ জন মহিলাৰ পৰা ২ জনীয়া সমিতি গঠন কৰিব লাগে, য'ত ঠিক এজন পুৰুষ থাকিব। কিমান ধৰণে কৰিব পাৰি?"
+      "as": "4 জন পুৰুষ আৰু 4 জন মহিলাৰ পৰা 2 জনীয়া সমিতি গঠন কৰিব লাগে, য'ত ঠিক এজন পুৰুষ থাকিব। কিমান ধৰণে কৰিব পাৰি?"
     },
     "options": [
       {
         "en": "28",
-        "as": "২৮"
+        "as": "28"
       },
       {
         "en": "32",
-        "as": "৩২"
+        "as": "32"
       },
       {
         "en": "24",
-        "as": "২৪"
+        "as": "24"
       },
       {
         "en": "16",
-        "as": "১৬"
+        "as": "16"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Choose 1 man from 4 and 1 women from 4: 4C1 × 4C1 = 16.",
-      "as": "১ জন পুৰুষ আৰু ১ জন মহিলা বাছনি: ১৬ ধৰণ।"
+      "as": "1 জন পুৰুষ আৰু 1 জন মহিলা বাছনি: 16 ধৰণ।"
     }
   },
   {
@@ -1273,30 +1273,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "A committee of 3 is to be formed from 10 people of whom 6 are men. In how many ways can it contain at least one woman?",
-      "as": "১০ জনৰ পৰা (ইয়াৰে ৬ জন পুৰুষ) ৩ জনীয়া সমিতি গঠন কৰা হয়। কমেও এজনী মহিলা থকা কিমান ধৰণ আছে?"
+      "as": "10 জনৰ পৰা (ইয়াৰে 6 জন পুৰুষ) 3 জনীয়া সমিতি গঠন কৰা হয়। কমেও এজনী মহিলা থকা কিমান ধৰণ আছে?"
     },
     "options": [
       {
         "en": "120",
-        "as": "১২০"
+        "as": "120"
       },
       {
         "en": "20",
-        "as": "২০"
+        "as": "20"
       },
       {
         "en": "100",
-        "as": "১০০"
+        "as": "100"
       },
       {
         "en": "140",
-        "as": "১৪০"
+        "as": "140"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Total committees = 10C3 = 120; all-men committees = 6C3 = 20. At least one woman = 100.",
-      "as": "মুঠ ১২০, সকলো পুৰুষ ২০; সেয়ে ১০০।"
+      "as": "মুঠ 120, সকলো পুৰুষ 20; সেয়ে 100।"
     }
   },
   {
@@ -1304,30 +1304,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "A committee of 3 is to be formed from 12 people of whom 7 are men. In how many ways can it contain at least one woman?",
-      "as": "১২ জনৰ পৰা (ইয়াৰে ৭ জন পুৰুষ) ৩ জনীয়া সমিতি গঠন কৰা হয়। কমেও এজনী মহিলা থকা কিমান ধৰণ আছে?"
+      "as": "12 জনৰ পৰা (ইয়াৰে 7 জন পুৰুষ) 3 জনীয়া সমিতি গঠন কৰা হয়। কমেও এজনী মহিলা থকা কিমান ধৰণ আছে?"
     },
     "options": [
       {
         "en": "220",
-        "as": "২২০"
+        "as": "220"
       },
       {
         "en": "185",
-        "as": "১৮৫"
+        "as": "185"
       },
       {
         "en": "35",
-        "as": "৩৫"
+        "as": "35"
       },
       {
         "en": "255",
-        "as": "২৫৫"
+        "as": "255"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Total committees = 12C3 = 220; all-men committees = 7C3 = 35. At least one woman = 185.",
-      "as": "মুঠ ২২০, সকলো পুৰুষ ৩৫; সেয়ে ১৮৫।"
+      "as": "মুঠ 220, সকলো পুৰুষ 35; সেয়ে 185।"
     }
   },
   {
@@ -1335,30 +1335,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "A committee of 3 is to be formed from 9 people of whom 5 are men. In how many ways can it contain at least one woman?",
-      "as": "৯ জনৰ পৰা (ইয়াৰে ৫ জন পুৰুষ) ৩ জনীয়া সমিতি গঠন কৰা হয়। কমেও এজনী মহিলা থকা কিমান ধৰণ আছে?"
+      "as": "9 জনৰ পৰা (ইয়াৰে 5 জন পুৰুষ) 3 জনীয়া সমিতি গঠন কৰা হয়। কমেও এজনী মহিলা থকা কিমান ধৰণ আছে?"
     },
     "options": [
       {
         "en": "74",
-        "as": "৭৪"
+        "as": "74"
       },
       {
         "en": "84",
-        "as": "৮৪"
+        "as": "84"
       },
       {
         "en": "10",
-        "as": "১০"
+        "as": "10"
       },
       {
         "en": "94",
-        "as": "৯৪"
+        "as": "94"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Total committees = 9C3 = 84; all-men committees = 5C3 = 10. At least one woman = 74.",
-      "as": "মুঠ ৮৪, সকলো পুৰুষ ১০; সেয়ে ৭৪।"
+      "as": "মুঠ 84, সকলো পুৰুষ 10; সেয়ে 74।"
     }
   },
   {
@@ -1366,30 +1366,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "Find the number of diagonals of a polygon with 6 sides.",
-      "as": "৬ বাহু থকা বহুভুজৰ কৰ্ণৰ সংখ্যা নিৰ্ণয় কৰা।"
+      "as": "6 বাহু থকা বহুভুজৰ কৰ্ণৰ সংখ্যা নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "15",
-        "as": "১৫"
+        "as": "15"
       },
       {
         "en": "18",
-        "as": "১৮"
+        "as": "18"
       },
       {
         "en": "6",
-        "as": "৬"
+        "as": "6"
       },
       {
         "en": "9",
-        "as": "৯"
+        "as": "9"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Diagonals = n(n-3)/2 = 6(6-3)/2 = 9.",
-      "as": "কৰ্ণ = ৯।"
+      "as": "কৰ্ণ = 9।"
     }
   },
   {
@@ -1397,30 +1397,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "Find the number of diagonals of a polygon with 8 sides.",
-      "as": "৮ বাহু থকা বহুভুজৰ কৰ্ণৰ সংখ্যা নিৰ্ণয় কৰা।"
+      "as": "8 বাহু থকা বহুভুজৰ কৰ্ণৰ সংখ্যা নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "28",
-        "as": "২৮"
+        "as": "28"
       },
       {
         "en": "20",
-        "as": "২০"
+        "as": "20"
       },
       {
         "en": "40",
-        "as": "৪০"
+        "as": "40"
       },
       {
         "en": "8",
-        "as": "৮"
+        "as": "8"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Diagonals = n(n-3)/2 = 8(8-3)/2 = 20.",
-      "as": "কৰ্ণ = ২০।"
+      "as": "কৰ্ণ = 20।"
     }
   },
   {
@@ -1428,30 +1428,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "Find the number of diagonals of a polygon with 10 sides.",
-      "as": "১০ বাহু থকা বহুভুজৰ কৰ্ণৰ সংখ্যা নিৰ্ণয় কৰা।"
+      "as": "10 বাহু থকা বহুভুজৰ কৰ্ণৰ সংখ্যা নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "45",
-        "as": "৪৫"
+        "as": "45"
       },
       {
         "en": "70",
-        "as": "৭০"
+        "as": "70"
       },
       {
         "en": "35",
-        "as": "৩৫"
+        "as": "35"
       },
       {
         "en": "10",
-        "as": "১০"
+        "as": "10"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Diagonals = n(n-3)/2 = 10(10-3)/2 = 35.",
-      "as": "কৰ্ণ = ৩৫।"
+      "as": "কৰ্ণ = 35।"
     }
   },
   {
@@ -1459,30 +1459,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "Find the number of diagonals of a polygon with 12 sides.",
-      "as": "১২ বাহু থকা বহুভুজৰ কৰ্ণৰ সংখ্যা নিৰ্ণয় কৰা।"
+      "as": "12 বাহু থকা বহুভুজৰ কৰ্ণৰ সংখ্যা নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "66",
-        "as": "৬৬"
+        "as": "66"
       },
       {
         "en": "108",
-        "as": "১০৮"
+        "as": "108"
       },
       {
         "en": "12",
-        "as": "১২"
+        "as": "12"
       },
       {
         "en": "54",
-        "as": "৫৪"
+        "as": "54"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Diagonals = n(n-3)/2 = 12(12-3)/2 = 54.",
-      "as": "কৰ্ণ = ৫৪।"
+      "as": "কৰ্ণ = 54।"
     }
   },
   {
@@ -1490,30 +1490,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "Find the number of diagonals of a polygon with 15 sides.",
-      "as": "১৫ বাহু থকা বহুভুজৰ কৰ্ণৰ সংখ্যা নিৰ্ণয় কৰা।"
+      "as": "15 বাহু থকা বহুভুজৰ কৰ্ণৰ সংখ্যা নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "90",
-        "as": "৯০"
+        "as": "90"
       },
       {
         "en": "105",
-        "as": "১০৫"
+        "as": "105"
       },
       {
         "en": "180",
-        "as": "১৮০"
+        "as": "180"
       },
       {
         "en": "15",
-        "as": "১৫"
+        "as": "15"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Diagonals = n(n-3)/2 = 15(15-3)/2 = 90.",
-      "as": "কৰ্ণ = ৯০।"
+      "as": "কৰ্ণ = 90।"
     }
   },
   {
@@ -1521,30 +1521,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "In how many ways can 3 distinct balls be distributed among 2 distinct boxes if any box may receive any number of balls?",
-      "as": "৩ টা ভিন্ন বল ২ টা ভিন্ন বাকচত (যিকোনো বাকচত যিকোনো সংখ্যক) কিমান ধৰণে ৰাখিব পাৰি?"
+      "as": "3 টা ভিন্ন বল 2 টা ভিন্ন বাকচত (যিকোনো বাকচত যিকোনো সংখ্যক) কিমান ধৰণে ৰাখিব পাৰি?"
     },
     "options": [
       {
         "en": "8",
-        "as": "৮"
+        "as": "8"
       },
       {
         "en": "0",
-        "as": "০"
+        "as": "0"
       },
       {
         "en": "3",
-        "as": "৩"
+        "as": "3"
       },
       {
         "en": "16",
-        "as": "১৬"
+        "as": "16"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Each ball has 2 choices, so the count is 2^3 = 8.",
-      "as": "প্ৰতিটো বলৰ ২ টা বিকল্প, সেয়ে ৮।"
+      "as": "প্ৰতিটো বলৰ 2 টা বিকল্প, সেয়ে 8।"
     }
   },
   {
@@ -1552,30 +1552,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "In how many ways can 4 distinct balls be distributed among 3 distinct boxes if any box may receive any number of balls?",
-      "as": "৪ টা ভিন্ন বল ৩ টা ভিন্ন বাকচত (যিকোনো বাকচত যিকোনো সংখ্যক) কিমান ধৰণে ৰাখিব পাৰি?"
+      "as": "4 টা ভিন্ন বল 3 টা ভিন্ন বাকচত (যিকোনো বাকচত যিকোনো সংখ্যক) কিমান ধৰণে ৰাখিব পাৰি?"
     },
     "options": [
       {
         "en": "0",
-        "as": "০"
+        "as": "0"
       },
       {
         "en": "81",
-        "as": "৮১"
+        "as": "81"
       },
       {
         "en": "4",
-        "as": "৪"
+        "as": "4"
       },
       {
         "en": "162",
-        "as": "১৬২"
+        "as": "162"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Each ball has 3 choices, so the count is 3^4 = 81.",
-      "as": "প্ৰতিটো বলৰ ৩ টা বিকল্প, সেয়ে ৮১।"
+      "as": "প্ৰতিটো বলৰ 3 টা বিকল্প, সেয়ে 81।"
     }
   },
   {
@@ -1583,30 +1583,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "In how many ways can 5 distinct balls be distributed among 2 distinct boxes if any box may receive any number of balls?",
-      "as": "৫ টা ভিন্ন বল ২ টা ভিন্ন বাকচত (যিকোনো বাকচত যিকোনো সংখ্যক) কিমান ধৰণে ৰাখিব পাৰি?"
+      "as": "5 টা ভিন্ন বল 2 টা ভিন্ন বাকচত (যিকোনো বাকচত যিকোনো সংখ্যক) কিমান ধৰণে ৰাখিব পাৰি?"
     },
     "options": [
       {
         "en": "0",
-        "as": "০"
+        "as": "0"
       },
       {
         "en": "10",
-        "as": "১০"
+        "as": "10"
       },
       {
         "en": "32",
-        "as": "৩২"
+        "as": "32"
       },
       {
         "en": "64",
-        "as": "৬৪"
+        "as": "64"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Each ball has 2 choices, so the count is 2^5 = 32.",
-      "as": "প্ৰতিটো বলৰ ২ টা বিকল্প, সেয়ে ৩২।"
+      "as": "প্ৰতিটো বলৰ 2 টা বিকল্প, সেয়ে 32।"
     }
   },
   {
@@ -1614,30 +1614,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "Find the value of 6P2.",
-      "as": "৬P২ ৰ মান নিৰ্ণয় কৰা।"
+      "as": "6P2 ৰ মান নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "15",
-        "as": "১৫"
+        "as": "15"
       },
       {
         "en": "60",
-        "as": "৬০"
+        "as": "60"
       },
       {
         "en": "720",
-        "as": "৭২০"
+        "as": "720"
       },
       {
         "en": "30",
-        "as": "৩০"
+        "as": "30"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Arranging 2 out of 6 respects order, so use 6P2 = 6!/(6−2)! = 6 × 5 = 30.",
-      "as": "৬ ৰপৰা ২ সজোৱাত ক্ৰম গুৰুত্বপূৰ্ণ, সেয়ে ৬P২ = ৬!/(৬−২)! = ৬ × ৫ = ৩০।"
+      "as": "6 ৰপৰা 2 সজোৱাত ক্ৰম গুৰুত্বপূৰ্ণ, সেয়ে 6P2 = 6!/(6−2)! = 6 × 5 = 30।"
     }
   },
   {
@@ -1645,30 +1645,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "Find the value of 7P4.",
-      "as": "৭P৪ ৰ মান নিৰ্ণয় কৰা।"
+      "as": "7P4 ৰ মান নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "35",
-        "as": "৩৫"
+        "as": "35"
       },
       {
         "en": "420",
-        "as": "৪২০"
+        "as": "420"
       },
       {
         "en": "840",
-        "as": "৮৪০"
+        "as": "840"
       },
       {
         "en": "1680",
-        "as": "১৬৮০"
+        "as": "1680"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Arranging 4 out of 7 respects order, so use 7P4 = 7!/(7−4)! = 7 × 6 × 5 × 4 = 840.",
-      "as": "৭ ৰপৰা ৪ সজোৱাত ক্ৰম গুৰুত্বপূৰ্ণ, সেয়ে ৭P৪ = ৭!/(৭−৪)! = ৭ × ৬ × ৫ × ৪ = ৮৪০।"
+      "as": "7 ৰপৰা 4 সজোৱাত ক্ৰম গুৰুত্বপূৰ্ণ, সেয়ে 7P4 = 7!/(7−4)! = 7 × 6 × 5 × 4 = 840।"
     }
   },
   {
@@ -1676,30 +1676,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "Find the value of 8P3.",
-      "as": "৮P৩ ৰ মান নিৰ্ণয় কৰা।"
+      "as": "8P3 ৰ মান নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "56",
-        "as": "৫৬"
+        "as": "56"
       },
       {
         "en": "336",
-        "as": "৩৩৬"
+        "as": "336"
       },
       {
         "en": "168",
-        "as": "১৬৮"
+        "as": "168"
       },
       {
         "en": "672",
-        "as": "৬৭২"
+        "as": "672"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Arranging 3 out of 8 respects order, so use 8P3 = 8!/(8−3)! = 8 × 7 × 6 = 336.",
-      "as": "৮ ৰপৰা ৩ সজোৱাত ক্ৰম গুৰুত্বপূৰ্ণ, সেয়ে ৮P৩ = ৮!/(৮−৩)! = ৮ × ৭ × ৬ = ৩৩৬।"
+      "as": "8 ৰপৰা 3 সজোৱাত ক্ৰম গুৰুত্বপূৰ্ণ, সেয়ে 8P3 = 8!/(8−3)! = 8 × 7 × 6 = 336।"
     }
   },
   {
@@ -1707,30 +1707,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "Find the value of 9P3.",
-      "as": "৯P৩ ৰ মান নিৰ্ণয় কৰা।"
+      "as": "9P3 ৰ মান নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "504",
-        "as": "৫০৪"
+        "as": "504"
       },
       {
         "en": "84",
-        "as": "৮৪"
+        "as": "84"
       },
       {
         "en": "252",
-        "as": "২৫২"
+        "as": "252"
       },
       {
         "en": "1008",
-        "as": "১০০৮"
+        "as": "1008"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Arranging 3 out of 9 respects order, so use 9P3 = 9!/(9−3)! = 9 × 8 × 7 = 504.",
-      "as": "৯ ৰপৰা ৩ সজোৱাত ক্ৰম গুৰুত্বপূৰ্ণ, সেয়ে ৯P৩ = ৯!/(৯−৩)! = ৯ × ৮ × ৭ = ৫০৪।"
+      "as": "9 ৰপৰা 3 সজোৱাত ক্ৰম গুৰুত্বপূৰ্ণ, সেয়ে 9P3 = 9!/(9−3)! = 9 × 8 × 7 = 504।"
     }
   },
   {
@@ -1738,30 +1738,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "Find the value of 11C2.",
-      "as": "১১C২ ৰ মান নিৰ্ণয় কৰা।"
+      "as": "11C2 ৰ মান নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "110",
-        "as": "১১০"
+        "as": "110"
       },
       {
         "en": "27",
-        "as": "২৭"
+        "as": "27"
       },
       {
         "en": "11",
-        "as": "১১"
+        "as": "11"
       },
       {
         "en": "55",
-        "as": "৫৫"
+        "as": "55"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Choosing 2 from 11 ignores order, so use 11C2 = 11!/(2!×9!) = (11 × 10)/(2 × 1) = 55.",
-      "as": "১১ ৰপৰা ২ বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে ১১C২ = ১১!/(২!×৯!) = ৫৫।"
+      "as": "11 ৰপৰা 2 বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে 11C2 = 11!/(2!×9!) = 55।"
     }
   },
   {
@@ -1769,30 +1769,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "Find the value of 13C3.",
-      "as": "১৩C৩ ৰ মান নিৰ্ণয় কৰা।"
+      "as": "13C3 ৰ মান নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "1716",
-        "as": "১৭১৬"
+        "as": "1716"
       },
       {
         "en": "286",
-        "as": "২৮৬"
+        "as": "286"
       },
       {
         "en": "572",
-        "as": "৫৭২"
+        "as": "572"
       },
       {
         "en": "143",
-        "as": "১৪৩"
+        "as": "143"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Choosing 3 from 13 ignores order, so use 13C3 = 13!/(3!×10!) = (13 × 12 × 11)/(3 × 2 × 1) = 286.",
-      "as": "১৩ ৰপৰা ৩ বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে ১৩C৩ = ১৩!/(৩!×১০!) = ২৮৬।"
+      "as": "13 ৰপৰা 3 বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে 13C3 = 13!/(3!×10!) = 286।"
     }
   },
   {
@@ -1800,30 +1800,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "Find the value of 7C3.",
-      "as": "৭C৩ ৰ মান নিৰ্ণয় কৰা।"
+      "as": "7C3 ৰ মান নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "210",
-        "as": "২১০"
+        "as": "210"
       },
       {
         "en": "70",
-        "as": "৭০"
+        "as": "70"
       },
       {
         "en": "35",
-        "as": "৩৫"
+        "as": "35"
       },
       {
         "en": "17",
-        "as": "১৭"
+        "as": "17"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Choosing 3 from 7 ignores order, so use 7C3 = 7!/(3!×4!) = (7 × 6 × 5)/(3 × 2 × 1) = 35.",
-      "as": "৭ ৰপৰা ৩ বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে ৭C৩ = ৭!/(৩!×৪!) = ৩৫।"
+      "as": "7 ৰপৰা 3 বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে 7C3 = 7!/(3!×4!) = 35।"
     }
   },
   {
@@ -1831,30 +1831,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "Find the value of 10C4.",
-      "as": "১০C৪ ৰ মান নিৰ্ণয় কৰা।"
+      "as": "10C4 ৰ মান নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "5040",
-        "as": "৫০৪০"
+        "as": "5040"
       },
       {
         "en": "420",
-        "as": "৪২০"
+        "as": "420"
       },
       {
         "en": "105",
-        "as": "১০৫"
+        "as": "105"
       },
       {
         "en": "210",
-        "as": "২১০"
+        "as": "210"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Choosing 4 from 10 ignores order, so use 10C4 = 10!/(4!×6!) = (10 × 9 × 8 × 7)/(4 × 3 × 2 × 1) = 210.",
-      "as": "১০ ৰপৰা ৪ বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে ১০C৪ = ১০!/(৪!×৬!) = ২১০।"
+      "as": "10 ৰপৰা 4 বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে 10C4 = 10!/(4!×6!) = 210।"
     }
   },
   {
@@ -1862,30 +1862,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "Find the value of 6C2.",
-      "as": "৬C২ ৰ মান নিৰ্ণয় কৰা।"
+      "as": "6C2 ৰ মান নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "15",
-        "as": "১৫"
+        "as": "15"
       },
       {
         "en": "30",
-        "as": "৩০"
+        "as": "30"
       },
       {
         "en": "7",
-        "as": "৭"
+        "as": "7"
       },
       {
         "en": "6",
-        "as": "৬"
+        "as": "6"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Choosing 2 from 6 ignores order, so use 6C2 = 6!/(2!×4!) = (6 × 5)/(2 × 1) = 15.",
-      "as": "৬ ৰপৰা ২ বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে ৬C২ = ৬!/(২!×৪!) = ১৫।"
+      "as": "6 ৰপৰা 2 বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে 6C2 = 6!/(2!×4!) = 15।"
     }
   },
   {
@@ -1898,25 +1898,25 @@
     "options": [
       {
         "en": "34650",
-        "as": "৩৪৬৫০"
+        "as": "34650"
       },
       {
         "en": "39916800",
-        "as": "৩৯৯১৬৮০০"
+        "as": "39916800"
       },
       {
         "en": "69300",
-        "as": "৬৯৩০০"
+        "as": "69300"
       },
       {
         "en": "17325",
-        "as": "১৭৩২৫"
+        "as": "17325"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Arrangements = 11!/(product of repeated factorials) = 34650.",
-      "as": "বিন্যাস = ৩৪৬৫০।"
+      "as": "বিন্যাস = 34650।"
     }
   },
   {
@@ -1929,25 +1929,25 @@
     "options": [
       {
         "en": "720",
-        "as": "৭২০"
+        "as": "720"
       },
       {
         "en": "180",
-        "as": "১৮০"
+        "as": "180"
       },
       {
         "en": "360",
-        "as": "৩৬০"
+        "as": "360"
       },
       {
         "en": "90",
-        "as": "৯০"
+        "as": "90"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Arrangements = 6!/(product of repeated factorials) = 180.",
-      "as": "বিন্যাস = ১৮০।"
+      "as": "বিন্যাস = 180।"
     }
   },
   {
@@ -1960,25 +1960,25 @@
     "options": [
       {
         "en": "120",
-        "as": "১২০"
+        "as": "120"
       },
       {
         "en": "30",
-        "as": "৩০"
+        "as": "30"
       },
       {
         "en": "60",
-        "as": "৬০"
+        "as": "60"
       },
       {
         "en": "24",
-        "as": "২৪"
+        "as": "24"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Arrangements = 5!/(product of repeated factorials) = 60.",
-      "as": "বিন্যাস = ৬০।"
+      "as": "বিন্যাস = 60।"
     }
   },
   {
@@ -1991,25 +1991,25 @@
     "options": [
       {
         "en": "5040",
-        "as": "৫০৪০"
+        "as": "5040"
       },
       {
         "en": "2520",
-        "as": "২৫২০"
+        "as": "2520"
       },
       {
         "en": "630",
-        "as": "৬৩০"
+        "as": "630"
       },
       {
         "en": "1260",
-        "as": "১২৬০"
+        "as": "1260"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Arrangements = 7!/(product of repeated factorials) = 1260.",
-      "as": "বিন্যাস = ১২৬০।"
+      "as": "বিন্যাস = 1260।"
     }
   },
   {
@@ -2017,30 +2017,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "In how many ways can a committee of 2 members be selected from 14 people?",
-      "as": "১৪ জন মানুহৰ পৰা ২ জনীয়া সমিতি কিমান ধৰণে বাছনি কৰিব পাৰি?"
+      "as": "14 জন মানুহৰ পৰা 2 জনীয়া সমিতি কিমান ধৰণে বাছনি কৰিব পাৰি?"
     },
     "options": [
       {
         "en": "182",
-        "as": "১৮২"
+        "as": "182"
       },
       {
         "en": "45",
-        "as": "৪৫"
+        "as": "45"
       },
       {
         "en": "91",
-        "as": "৯১"
+        "as": "91"
       },
       {
         "en": "14",
-        "as": "১৪"
+        "as": "14"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Choosing 2 from 14 ignores order, so use 14C2 = 14!/(2!×12!) = (14 × 13)/(2 × 1) = 91.",
-      "as": "১৪ ৰপৰা ২ বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে ১৪C২ = ১৪!/(২!×১২!) = ৯১।"
+      "as": "14 ৰপৰা 2 বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে 14C2 = 14!/(2!×12!) = 91।"
     }
   },
   {
@@ -2048,30 +2048,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "In how many ways can a committee of 3 members be selected from 20 people?",
-      "as": "২০ জন মানুহৰ পৰা ৩ জনীয়া সমিতি কিমান ধৰণে বাছনি কৰিব পাৰি?"
+      "as": "20 জন মানুহৰ পৰা 3 জনীয়া সমিতি কিমান ধৰণে বাছনি কৰিব পাৰি?"
     },
     "options": [
       {
         "en": "6840",
-        "as": "৬৮৪০"
+        "as": "6840"
       },
       {
         "en": "1140",
-        "as": "১১৪০"
+        "as": "1140"
       },
       {
         "en": "2280",
-        "as": "২২৮০"
+        "as": "2280"
       },
       {
         "en": "570",
-        "as": "৫৭০"
+        "as": "570"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Choosing 3 from 20 ignores order, so use 20C3 = 20!/(3!×17!) = (20 × 19 × 18)/(3 × 2 × 1) = 1,140.",
-      "as": "২০ ৰপৰা ৩ বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে ২০C৩ = ২০!/(৩!×১৭!) = ১,১৪০।"
+      "as": "20 ৰপৰা 3 বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে 20C3 = 20!/(3!×17!) = 1,140।"
     }
   },
   {
@@ -2079,30 +2079,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "In how many ways can a committee of 4 members be selected from 11 people?",
-      "as": "১১ জন মানুহৰ পৰা ৪ জনীয়া সমিতি কিমান ধৰণে বাছনি কৰিব পাৰি?"
+      "as": "11 জন মানুহৰ পৰা 4 জনীয়া সমিতি কিমান ধৰণে বাছনি কৰিব পাৰি?"
     },
     "options": [
       {
         "en": "330",
-        "as": "৩৩০"
+        "as": "330"
       },
       {
         "en": "7920",
-        "as": "৭৯২০"
+        "as": "7920"
       },
       {
         "en": "660",
-        "as": "৬৬০"
+        "as": "660"
       },
       {
         "en": "165",
-        "as": "১৬৫"
+        "as": "165"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Choosing 4 from 11 ignores order, so use 11C4 = 11!/(4!×7!) = (11 × 10 × 9 × 8)/(4 × 3 × 2 × 1) = 330.",
-      "as": "১১ ৰপৰা ৪ বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে ১১C৪ = ১১!/(৪!×৭!) = ৩৩০।"
+      "as": "11 ৰপৰা 4 বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে 11C4 = 11!/(4!×7!) = 330।"
     }
   },
   {
@@ -2110,30 +2110,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "In how many ways can 9 people be seated around a circular table?",
-      "as": "৯ জন মানুহ এটা গোল মেজৰ চাৰিওফালে কিমান ধৰণে বহিব পাৰি?"
+      "as": "9 জন মানুহ এটা গোল মেজৰ চাৰিওফালে কিমান ধৰণে বহিব পাৰি?"
     },
     "options": [
       {
         "en": "362880",
-        "as": "৩৬২৮৮০"
+        "as": "362880"
       },
       {
         "en": "80640",
-        "as": "৮০৬৪০"
+        "as": "80640"
       },
       {
         "en": "20160",
-        "as": "২০১৬০"
+        "as": "20160"
       },
       {
         "en": "40320",
-        "as": "৪০৩২০"
+        "as": "40320"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Circular arrangements = (n-1)! = 40320.",
-      "as": "বৃত্তীয় বিন্যাস = ৪০৩২০।"
+      "as": "বৃত্তীয় বিন্যাস = 40320।"
     }
   },
   {
@@ -2141,30 +2141,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "In how many ways can 10 people be seated around a circular table?",
-      "as": "১০ জন মানুহ এটা গোল মেজৰ চাৰিওফালে কিমান ধৰণে বহিব পাৰি?"
+      "as": "10 জন মানুহ এটা গোল মেজৰ চাৰিওফালে কিমান ধৰণে বহিব পাৰি?"
     },
     "options": [
       {
         "en": "3628800",
-        "as": "৩৬২৮৮০০"
+        "as": "3628800"
       },
       {
         "en": "362880",
-        "as": "৩৬২৮৮০"
+        "as": "362880"
       },
       {
         "en": "725760",
-        "as": "৭২৫৭৬০"
+        "as": "725760"
       },
       {
         "en": "181440",
-        "as": "১৮১৪৪০"
+        "as": "181440"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Circular arrangements = (n-1)! = 362880.",
-      "as": "বৃত্তীয় বিন্যাস = ৩৬২৮৮০।"
+      "as": "বৃত্তীয় বিন্যাস = 362880।"
     }
   },
   {
@@ -2172,30 +2172,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "In how many ways can 12 people be seated around a circular table?",
-      "as": "১২ জন মানুহ এটা গোল মেজৰ চাৰিওফালে কিমান ধৰণে বহিব পাৰি?"
+      "as": "12 জন মানুহ এটা গোল মেজৰ চাৰিওফালে কিমান ধৰণে বহিব পাৰি?"
     },
     "options": [
       {
         "en": "479001600",
-        "as": "৪৭৯০০১৬০০"
+        "as": "479001600"
       },
       {
         "en": "79833600",
-        "as": "৭৯৮৩৩৬০০"
+        "as": "79833600"
       },
       {
         "en": "39916800",
-        "as": "৩৯৯১৬৮০০"
+        "as": "39916800"
       },
       {
         "en": "19958400",
-        "as": "১৯৯৫৮৪০০"
+        "as": "19958400"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Circular arrangements = (n-1)! = 39916800.",
-      "as": "বৃত্তীয় বিন্যাস = ৩৯৯১৬৮০০।"
+      "as": "বৃত্তীয় বিন্যাস = 39916800।"
     }
   },
   {
@@ -2203,30 +2203,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "In a meeting of 6 people, each person shakes hands with every other person once. Find the total number of handshakes.",
-      "as": "৬ জন মানুহৰ সভাত প্ৰতিজনে প্ৰত্যেকৰ সৈতে এবাৰ হাত মিলায়। মুঠ হাত মিলোৱাৰ সংখ্যা নিৰ্ণয় কৰা।"
+      "as": "6 জন মানুহৰ সভাত প্ৰতিজনে প্ৰত্যেকৰ সৈতে এবাৰ হাত মিলায়। মুঠ হাত মিলোৱাৰ সংখ্যা নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "30",
-        "as": "৩০"
+        "as": "30"
       },
       {
         "en": "36",
-        "as": "৩৬"
+        "as": "36"
       },
       {
         "en": "7",
-        "as": "৭"
+        "as": "7"
       },
       {
         "en": "15",
-        "as": "১৫"
+        "as": "15"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Each pair of the 6 people shakes hands once, so count the pairs: 6C2 = 6×5/2 = 15.",
-      "as": "৬ জনৰ প্ৰতিজোৰে এবাৰ হাত মিলায়, সেয়ে যোৰ গণনা কৰা: ৬C2 = ৬×৫/2 = ১৫।"
+      "as": "6 জনৰ প্ৰতিজোৰে এবাৰ হাত মিলায়, সেয়ে যোৰ গণনা কৰা: 6C2 = 6×5/2 = 15।"
     }
   },
   {
@@ -2234,30 +2234,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "In a meeting of 9 people, each person shakes hands with every other person once. Find the total number of handshakes.",
-      "as": "৯ জন মানুহৰ সভাত প্ৰতিজনে প্ৰত্যেকৰ সৈতে এবাৰ হাত মিলায়। মুঠ হাত মিলোৱাৰ সংখ্যা নিৰ্ণয় কৰা।"
+      "as": "9 জন মানুহৰ সভাত প্ৰতিজনে প্ৰত্যেকৰ সৈতে এবাৰ হাত মিলায়। মুঠ হাত মিলোৱাৰ সংখ্যা নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "36",
-        "as": "৩৬"
+        "as": "36"
       },
       {
         "en": "72",
-        "as": "৭২"
+        "as": "72"
       },
       {
         "en": "81",
-        "as": "৮১"
+        "as": "81"
       },
       {
         "en": "10",
-        "as": "১০"
+        "as": "10"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Each pair of the 9 people shakes hands once, so count the pairs: 9C2 = 9×8/2 = 36.",
-      "as": "৯ জনৰ প্ৰতিজোৰে এবাৰ হাত মিলায়, সেয়ে যোৰ গণনা কৰা: ৯C2 = ৯×৮/2 = ৩৬।"
+      "as": "9 জনৰ প্ৰতিজোৰে এবাৰ হাত মিলায়, সেয়ে যোৰ গণনা কৰা: 9C2 = 9×8/2 = 36।"
     }
   },
   {
@@ -2265,30 +2265,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "In a meeting of 11 people, each person shakes hands with every other person once. Find the total number of handshakes.",
-      "as": "১১ জন মানুহৰ সভাত প্ৰতিজনে প্ৰত্যেকৰ সৈতে এবাৰ হাত মিলায়। মুঠ হাত মিলোৱাৰ সংখ্যা নিৰ্ণয় কৰা।"
+      "as": "11 জন মানুহৰ সভাত প্ৰতিজনে প্ৰত্যেকৰ সৈতে এবাৰ হাত মিলায়। মুঠ হাত মিলোৱাৰ সংখ্যা নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "55",
-        "as": "৫৫"
+        "as": "55"
       },
       {
         "en": "110",
-        "as": "১১০"
+        "as": "110"
       },
       {
         "en": "121",
-        "as": "১২১"
+        "as": "121"
       },
       {
         "en": "12",
-        "as": "১২"
+        "as": "12"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Each pair of the 11 people shakes hands once, so count the pairs: 11C2 = 11×10/2 = 55.",
-      "as": "১১ জনৰ প্ৰতিজোৰে এবাৰ হাত মিলায়, সেয়ে যোৰ গণনা কৰা: ১১C2 = ১১×১০/2 = ৫৫।"
+      "as": "11 জনৰ প্ৰতিজোৰে এবাৰ হাত মিলায়, সেয়ে যোৰ গণনা কৰা: 11C2 = 11×10/2 = 55।"
     }
   },
   {
@@ -2296,30 +2296,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "In a meeting of 25 people, each person shakes hands with every other person once. Find the total number of handshakes.",
-      "as": "২৫ জন মানুহৰ সভাত প্ৰতিজনে প্ৰত্যেকৰ সৈতে এবাৰ হাত মিলায়। মুঠ হাত মিলোৱাৰ সংখ্যা নিৰ্ণয় কৰা।"
+      "as": "25 জন মানুহৰ সভাত প্ৰতিজনে প্ৰত্যেকৰ সৈতে এবাৰ হাত মিলায়। মুঠ হাত মিলোৱাৰ সংখ্যা নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "600",
-        "as": "৬০০"
+        "as": "600"
       },
       {
         "en": "300",
-        "as": "৩০০"
+        "as": "300"
       },
       {
         "en": "625",
-        "as": "৬২৫"
+        "as": "625"
       },
       {
         "en": "26",
-        "as": "২৬"
+        "as": "26"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Each pair of the 25 people shakes hands once, so count the pairs: 25C2 = 25×24/2 = 300.",
-      "as": "২৫ জনৰ প্ৰতিজোৰে এবাৰ হাত মিলায়, সেয়ে যোৰ গণনা কৰা: ২৫C2 = ২৫×২৪/2 = ৩০০।"
+      "as": "25 জনৰ প্ৰতিজোৰে এবাৰ হাত মিলায়, সেয়ে যোৰ গণনা কৰা: 25C2 = 25×24/2 = 300।"
     }
   },
   {
@@ -2327,30 +2327,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "How many 2-digit numbers can be formed using 8 distinct digits without repetition?",
-      "as": "৮ টা ভিন্ন অংক ব্যৱহাৰ কৰি পুনৰাবৃত্তি নকৰাকৈ কিমান ২-অংকৰ সংখ্যা গঠন কৰিব পাৰি?"
+      "as": "8 টা ভিন্ন অংক ব্যৱহাৰ কৰি পুনৰাবৃত্তি নকৰাকৈ কিমান 2-অংকৰ সংখ্যা গঠন কৰিব পাৰি?"
     },
     "options": [
       {
         "en": "64",
-        "as": "৬৪"
+        "as": "64"
       },
       {
         "en": "28",
-        "as": "২৮"
+        "as": "28"
       },
       {
         "en": "56",
-        "as": "৫৬"
+        "as": "56"
       },
       {
         "en": "112",
-        "as": "১১২"
+        "as": "112"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Arranging 2 out of 8 respects order, so use 8P2 = 8!/(8−2)! = 8 × 7 = 56.",
-      "as": "৮ ৰপৰা ২ সজোৱাত ক্ৰম গুৰুত্বপূৰ্ণ, সেয়ে ৮P২ = ৮!/(৮−২)! = ৮ × ৭ = ৫৬।"
+      "as": "8 ৰপৰা 2 সজোৱাত ক্ৰম গুৰুত্বপূৰ্ণ, সেয়ে 8P2 = 8!/(8−2)! = 8 × 7 = 56।"
     }
   },
   {
@@ -2358,30 +2358,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "Find the number of diagonals of a polygon with 7 sides.",
-      "as": "৭ বাহু থকা বহুভুজৰ কৰ্ণৰ সংখ্যা নিৰ্ণয় কৰা।"
+      "as": "7 বাহু থকা বহুভুজৰ কৰ্ণৰ সংখ্যা নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "21",
-        "as": "২১"
+        "as": "21"
       },
       {
         "en": "28",
-        "as": "২৮"
+        "as": "28"
       },
       {
         "en": "7",
-        "as": "৭"
+        "as": "7"
       },
       {
         "en": "14",
-        "as": "১৪"
+        "as": "14"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "A polygon with 7 sides has n(n−3)/2 diagonals = 7(7−3)/2 = 7×4/2 = 14.",
-      "as": "৭ বাহুযুক্ত বহুভুজৰ কৰ্ণৰ সংখ্যা n(n−3)/2 = ৭(৭−3)/2 = ১৪।"
+      "as": "7 বাহুযুক্ত বহুভুজৰ কৰ্ণৰ সংখ্যা n(n−3)/2 = 7(7−3)/2 = 14।"
     }
   },
   {
@@ -2389,30 +2389,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "Find the number of diagonals of a polygon with 9 sides.",
-      "as": "৯ বাহু থকা বহুভুজৰ কৰ্ণৰ সংখ্যা নিৰ্ণয় কৰা।"
+      "as": "9 বাহু থকা বহুভুজৰ কৰ্ণৰ সংখ্যা নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "36",
-        "as": "৩৬"
+        "as": "36"
       },
       {
         "en": "54",
-        "as": "৫৪"
+        "as": "54"
       },
       {
         "en": "27",
-        "as": "২৭"
+        "as": "27"
       },
       {
         "en": "9",
-        "as": "৯"
+        "as": "9"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "A polygon with 9 sides has n(n−3)/2 diagonals = 9(9−3)/2 = 9×6/2 = 27.",
-      "as": "৯ বাহুযুক্ত বহুভুজৰ কৰ্ণৰ সংখ্যা n(n−3)/2 = ৯(৯−3)/2 = ২৭।"
+      "as": "9 বাহুযুক্ত বহুভুজৰ কৰ্ণৰ সংখ্যা n(n−3)/2 = 9(9−3)/2 = 27।"
     }
   },
   {
@@ -2420,30 +2420,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "Find the number of diagonals of a polygon with 11 sides.",
-      "as": "১১ বাহু থকা বহুভুজৰ কৰ্ণৰ সংখ্যা নিৰ্ণয় কৰা।"
+      "as": "11 বাহু থকা বহুভুজৰ কৰ্ণৰ সংখ্যা নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "55",
-        "as": "৫৫"
+        "as": "55"
       },
       {
         "en": "44",
-        "as": "৪৪"
+        "as": "44"
       },
       {
         "en": "88",
-        "as": "৮৮"
+        "as": "88"
       },
       {
         "en": "11",
-        "as": "১১"
+        "as": "11"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "A polygon with 11 sides has n(n−3)/2 diagonals = 11(11−3)/2 = 11×8/2 = 44.",
-      "as": "১১ বাহুযুক্ত বহুভুজৰ কৰ্ণৰ সংখ্যা n(n−3)/2 = ১১(১১−3)/2 = ৪৪।"
+      "as": "11 বাহুযুক্ত বহুভুজৰ কৰ্ণৰ সংখ্যা n(n−3)/2 = 11(11−3)/2 = 44।"
     }
   },
   {
@@ -2451,30 +2451,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "In how many ways can 2 distinct balls be distributed among 3 distinct boxes if any box may receive any number of balls?",
-      "as": "২ টা ভিন্ন বল ৩ টা ভিন্ন বাকচত কিমান ধৰণে ৰাখিব পাৰি?"
+      "as": "2 টা ভিন্ন বল 3 টা ভিন্ন বাকচত কিমান ধৰণে ৰাখিব পাৰি?"
     },
     "options": [
       {
         "en": "9",
-        "as": "৯"
+        "as": "9"
       },
       {
         "en": "6",
-        "as": "৬"
+        "as": "6"
       },
       {
         "en": "0",
-        "as": "০"
+        "as": "0"
       },
       {
         "en": "18",
-        "as": "১৮"
+        "as": "18"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Each of the 2 distinct balls has 3 boxes to choose from, so the choices multiply: 3^2 = 9.",
-      "as": "২ টা সুকীয়া বলৰ প্ৰতিটোৰে ৩ টা বাকচ বাছনি কৰিব পাৰি, সেয়ে গুণ কৰা: ৩^২ = ৯।"
+      "as": "2 টা সুকীয়া বলৰ প্ৰতিটোৰে 3 টা বাকচ বাছনি কৰিব পাৰি, সেয়ে গুণ কৰা: 3^2 = 9।"
     }
   },
   {
@@ -2482,30 +2482,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "In how many ways can 3 distinct balls be distributed among 3 distinct boxes if any box may receive any number of balls?",
-      "as": "৩ টা ভিন্ন বল ৩ টা ভিন্ন বাকচত কিমান ধৰণে ৰাখিব পাৰি?"
+      "as": "3 টা ভিন্ন বল 3 টা ভিন্ন বাকচত কিমান ধৰণে ৰাখিব পাৰি?"
     },
     "options": [
       {
         "en": "6",
-        "as": "৬"
+        "as": "6"
       },
       {
         "en": "1",
-        "as": "১"
+        "as": "1"
       },
       {
         "en": "54",
-        "as": "৫৪"
+        "as": "54"
       },
       {
         "en": "27",
-        "as": "২৭"
+        "as": "27"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Each of the 3 distinct balls has 3 boxes to choose from, so the choices multiply: 3^3 = 27.",
-      "as": "৩ টা সুকীয়া বলৰ প্ৰতিটোৰে ৩ টা বাকচ বাছনি কৰিব পাৰি, সেয়ে গুণ কৰা: ৩^৩ = ২৭।"
+      "as": "3 টা সুকীয়া বলৰ প্ৰতিটোৰে 3 টা বাকচ বাছনি কৰিব পাৰি, সেয়ে গুণ কৰা: 3^3 = 27।"
     }
   },
   {
@@ -2513,30 +2513,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "A committee of 3 is to be formed from 4 men and 5 women, with exactly one man. In how many ways can this be done?",
-      "as": "৪ জন পুৰুষ আৰু ৫ জন মহিলাৰ পৰা ৩ জনীয়া সমিতি, য'ত ঠিক এজন পুৰুষ। কিমান ধৰণে?"
+      "as": "4 জন পুৰুষ আৰু 5 জন মহিলাৰ পৰা 3 জনীয়া সমিতি, য'ত ঠিক এজন পুৰুষ। কিমান ধৰণে?"
     },
     "options": [
       {
         "en": "84",
-        "as": "৮৪"
+        "as": "84"
       },
       {
         "en": "40",
-        "as": "৪০"
+        "as": "40"
       },
       {
         "en": "80",
-        "as": "৮০"
+        "as": "80"
       },
       {
         "en": "50",
-        "as": "৫০"
+        "as": "50"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Choose the required number from each group and multiply: 4C1 × 5C2 = 4 × 10 = 40.",
-      "as": "প্ৰতিটো গোটৰপৰা প্ৰয়োজনীয় সংখ্যা বাছি গুণ কৰা: ৪C১ × ৫C২ = ৪ × ১০ = ৪০।"
+      "as": "প্ৰতিটো গোটৰপৰা প্ৰয়োজনীয় সংখ্যা বাছি গুণ কৰা: 4C1 × 5C2 = 4 × 10 = 40।"
     }
   },
   {
@@ -2544,30 +2544,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "A committee of 2 is to be formed from 5 men and 5 women, with exactly one man. In how many ways can this be done?",
-      "as": "৫ জন পুৰুষ আৰু ৫ জন মহিলাৰ পৰা ২ জনীয়া সমিতি, য'ত ঠিক এজন পুৰুষ। কিমান ধৰণে?"
+      "as": "5 জন পুৰুষ আৰু 5 জন মহিলাৰ পৰা 2 জনীয়া সমিতি, য'ত ঠিক এজন পুৰুষ। কিমান ধৰণে?"
     },
     "options": [
       {
         "en": "45",
-        "as": "৪৫"
+        "as": "45"
       },
       {
         "en": "50",
-        "as": "৫০"
+        "as": "50"
       },
       {
         "en": "25",
-        "as": "২৫"
+        "as": "25"
       },
       {
         "en": "35",
-        "as": "৩৫"
+        "as": "35"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Choose the required number from each group and multiply: 5C1 × 5C1 = 5 × 5 = 25.",
-      "as": "প্ৰতিটো গোটৰপৰা প্ৰয়োজনীয় সংখ্যা বাছি গুণ কৰা: ৫C১ × ৫C১ = ৫ × ৫ = ২৫।"
+      "as": "প্ৰতিটো গোটৰপৰা প্ৰয়োজনীয় সংখ্যা বাছি গুণ কৰা: 5C1 × 5C1 = 5 × 5 = 25।"
     }
   },
   {
@@ -2575,30 +2575,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "Find the value of 10P3.",
-      "as": "১০P৩ ৰ মান নিৰ্ণয় কৰা।"
+      "as": "10P3 ৰ মান নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "120",
-        "as": "১২০"
+        "as": "120"
       },
       {
         "en": "360",
-        "as": "৩৬০"
+        "as": "360"
       },
       {
         "en": "1440",
-        "as": "১৪৪০"
+        "as": "1440"
       },
       {
         "en": "720",
-        "as": "৭২০"
+        "as": "720"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Arranging 3 out of 10 respects order, so use 10P3 = 10!/(10−3)! = 10 × 9 × 8 = 720.",
-      "as": "১০ ৰপৰা ৩ সজোৱাত ক্ৰম গুৰুত্বপূৰ্ণ, সেয়ে ১০P৩ = ১০!/(১০−৩)! = ১০ × ৯ × ৮ = ৭২০।"
+      "as": "10 ৰপৰা 3 সজোৱাত ক্ৰম গুৰুত্বপূৰ্ণ, সেয়ে 10P3 = 10!/(10−3)! = 10 × 9 × 8 = 720।"
     }
   },
   {
@@ -2606,30 +2606,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "Find the value of 9P2.",
-      "as": "৯P২ ৰ মান নিৰ্ণয় কৰা।"
+      "as": "9P2 ৰ মান নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "72",
-        "as": "৭২"
+        "as": "72"
       },
       {
         "en": "36",
-        "as": "৩৬"
+        "as": "36"
       },
       {
         "en": "144",
-        "as": "১৪৪"
+        "as": "144"
       },
       {
         "en": "362880",
-        "as": "৩৬২৮৮০"
+        "as": "362880"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Arranging 2 out of 9 respects order, so use 9P2 = 9!/(9−2)! = 9 × 8 = 72.",
-      "as": "৯ ৰপৰা ২ সজোৱাত ক্ৰম গুৰুত্বপূৰ্ণ, সেয়ে ৯P২ = ৯!/(৯−২)! = ৯ × ৮ = ৭২।"
+      "as": "9 ৰপৰা 2 সজোৱাত ক্ৰম গুৰুত্বপূৰ্ণ, সেয়ে 9P2 = 9!/(9−2)! = 9 × 8 = 72।"
     }
   },
   {
@@ -2637,30 +2637,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "Find the value of 11P3.",
-      "as": "১১P৩ ৰ মান নিৰ্ণয় কৰা।"
+      "as": "11P3 ৰ মান নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "990",
-        "as": "৯৯০"
+        "as": "990"
       },
       {
         "en": "165",
-        "as": "১৬৫"
+        "as": "165"
       },
       {
         "en": "495",
-        "as": "৪৯৫"
+        "as": "495"
       },
       {
         "en": "1980",
-        "as": "১৯৮০"
+        "as": "1980"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Arranging 3 out of 11 respects order, so use 11P3 = 11!/(11−3)! = 11 × 10 × 9 = 990.",
-      "as": "১১ ৰপৰা ৩ সজোৱাত ক্ৰম গুৰুত্বপূৰ্ণ, সেয়ে ১১P৩ = ১১!/(১১−৩)! = ১১ × ১০ × ৯ = ৯৯০।"
+      "as": "11 ৰপৰা 3 সজোৱাত ক্ৰম গুৰুত্বপূৰ্ণ, সেয়ে 11P3 = 11!/(11−3)! = 11 × 10 × 9 = 990।"
     }
   },
   {
@@ -2668,30 +2668,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "Find the value of 12C2.",
-      "as": "১২C২ ৰ মান নিৰ্ণয় কৰা।"
+      "as": "12C2 ৰ মান নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "132",
-        "as": "১৩২"
+        "as": "132"
       },
       {
         "en": "66",
-        "as": "৬৬"
+        "as": "66"
       },
       {
         "en": "33",
-        "as": "৩৩"
+        "as": "33"
       },
       {
         "en": "12",
-        "as": "১২"
+        "as": "12"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Choosing 2 from 12 ignores order, so use 12C2 = 12!/(2!×10!) = (12 × 11)/(2 × 1) = 66.",
-      "as": "১২ ৰপৰা ২ বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে ১২C২ = ১২!/(২!×১০!) = ৬৬।"
+      "as": "12 ৰপৰা 2 বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে 12C2 = 12!/(2!×10!) = 66।"
     }
   },
   {
@@ -2699,30 +2699,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "Find the value of 14C3.",
-      "as": "১৪C৩ ৰ মান নিৰ্ণয় কৰা।"
+      "as": "14C3 ৰ মান নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "2184",
-        "as": "২১৮৪"
+        "as": "2184"
       },
       {
         "en": "728",
-        "as": "৭২৮"
+        "as": "728"
       },
       {
         "en": "364",
-        "as": "৩৬৪"
+        "as": "364"
       },
       {
         "en": "182",
-        "as": "১৮২"
+        "as": "182"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Choosing 3 from 14 ignores order, so use 14C3 = 14!/(3!×11!) = (14 × 13 × 12)/(3 × 2 × 1) = 364.",
-      "as": "১৪ ৰপৰা ৩ বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে ১৪C৩ = ১৪!/(৩!×১১!) = ৩৬৪।"
+      "as": "14 ৰপৰা 3 বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে 14C3 = 14!/(3!×11!) = 364।"
     }
   },
   {
@@ -2730,30 +2730,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "Find the value of 9C4.",
-      "as": "৯C৪ ৰ মান নিৰ্ণয় কৰা।"
+      "as": "9C4 ৰ মান নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "3024",
-        "as": "৩০২৪"
+        "as": "3024"
       },
       {
         "en": "252",
-        "as": "২৫২"
+        "as": "252"
       },
       {
         "en": "63",
-        "as": "৬৩"
+        "as": "63"
       },
       {
         "en": "126",
-        "as": "১২৬"
+        "as": "126"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Choosing 4 from 9 ignores order, so use 9C4 = 9!/(4!×5!) = (9 × 8 × 7 × 6)/(4 × 3 × 2 × 1) = 126.",
-      "as": "৯ ৰপৰা ৪ বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে ৯C৪ = ৯!/(৪!×৫!) = ১২৬।"
+      "as": "9 ৰপৰা 4 বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে 9C4 = 9!/(4!×5!) = 126।"
     }
   },
   {
@@ -2766,25 +2766,25 @@
     "options": [
       {
         "en": "3628800",
-        "as": "৩৬২৮৮০০"
+        "as": "3628800"
       },
       {
         "en": "100800",
-        "as": "১০০৮০০"
+        "as": "100800"
       },
       {
         "en": "50400",
-        "as": "৫০৪০০"
+        "as": "50400"
       },
       {
         "en": "25200",
-        "as": "২৫২০০"
+        "as": "25200"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The word STATISTICS has 10 letters with repeats S × 3, T × 3, I × 2, so the number of distinct arrangements is 10!/(3! × 3! × 2!) = 50,400.",
-      "as": "STATISTICS শব্দটোত ১০ টা আখৰ, পুনৰাবৃত্তি S × ৩, T × ৩, I × ২; সেয়ে সুকীয়া বিন্যাস ৫০,৪০০ টা।"
+      "as": "STATISTICS শব্দটোত 10 টা আখৰ, পুনৰাবৃত্তি S × 3, T × 3, I × 2; সেয়ে সুকীয়া বিন্যাস 50,400 টা।"
     }
   },
   {
@@ -2797,25 +2797,25 @@
     "options": [
       {
         "en": "5040",
-        "as": "৫০৪০"
+        "as": "5040"
       },
       {
         "en": "420",
-        "as": "৪২০"
+        "as": "420"
       },
       {
         "en": "840",
-        "as": "৮৪০"
+        "as": "840"
       },
       {
         "en": "210",
-        "as": "২১০"
+        "as": "210"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The word SUCCESS has 7 letters with repeats S × 3, C × 2, so the number of distinct arrangements is 7!/(3! × 2!) = 420.",
-      "as": "SUCCESS শব্দটোত ৭ টা আখৰ, পুনৰাবৃত্তি S × ৩, C × ২; সেয়ে সুকীয়া বিন্যাস ৪২০ টা।"
+      "as": "SUCCESS শব্দটোত 7 টা আখৰ, পুনৰাবৃত্তি S × 3, C × 2; সেয়ে সুকীয়া বিন্যাস 420 টা।"
     }
   },
   {
@@ -2823,30 +2823,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "In how many ways can a committee of 3 members be selected from 16 people?",
-      "as": "১৬ জন মানুহৰ পৰা ৩ জনীয়া সমিতি কিমান ধৰণে বাছনি কৰিব পাৰি?"
+      "as": "16 জন মানুহৰ পৰা 3 জনীয়া সমিতি কিমান ধৰণে বাছনি কৰিব পাৰি?"
     },
     "options": [
       {
         "en": "560",
-        "as": "৫৬০"
+        "as": "560"
       },
       {
         "en": "3360",
-        "as": "৩৩৬০"
+        "as": "3360"
       },
       {
         "en": "1120",
-        "as": "১১২০"
+        "as": "1120"
       },
       {
         "en": "280",
-        "as": "২৮০"
+        "as": "280"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Choosing 3 from 16 ignores order, so use 16C3 = 16!/(3!×13!) = (16 × 15 × 14)/(3 × 2 × 1) = 560.",
-      "as": "১৬ ৰপৰা ৩ বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে ১৬C৩ = ১৬!/(৩!×১৩!) = ৫৬০।"
+      "as": "16 ৰপৰা 3 বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে 16C3 = 16!/(3!×13!) = 560।"
     }
   },
   {
@@ -2854,30 +2854,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "In how many ways can a committee of 4 members be selected from 13 people?",
-      "as": "১৩ জন মানুহৰ পৰা ৪ জনীয়া সমিতি কিমান ধৰণে বাছনি কৰিব পাৰি?"
+      "as": "13 জন মানুহৰ পৰা 4 জনীয়া সমিতি কিমান ধৰণে বাছনি কৰিব পাৰি?"
     },
     "options": [
       {
         "en": "17160",
-        "as": "১৭১৬০"
+        "as": "17160"
       },
       {
         "en": "1430",
-        "as": "১৪৩০"
+        "as": "1430"
       },
       {
         "en": "357",
-        "as": "৩৫৭"
+        "as": "357"
       },
       {
         "en": "715",
-        "as": "৭১৫"
+        "as": "715"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Choosing 4 from 13 ignores order, so use 13C4 = 13!/(4!×9!) = (13 × 12 × 11 × 10)/(4 × 3 × 2 × 1) = 715.",
-      "as": "১৩ ৰপৰা ৪ বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে ১৩C৪ = ১৩!/(৪!×৯!) = ৭১৫।"
+      "as": "13 ৰপৰা 4 বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে 13C4 = 13!/(4!×9!) = 715।"
     }
   },
   {
@@ -2885,30 +2885,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "In how many ways can 11 people be seated around a circular table?",
-      "as": "১১ জন মানুহ এটা গোল মেজৰ চাৰিওফালে কিমান ধৰণে বহিব পাৰি?"
+      "as": "11 জন মানুহ এটা গোল মেজৰ চাৰিওফালে কিমান ধৰণে বহিব পাৰি?"
     },
     "options": [
       {
         "en": "39916800",
-        "as": "৩৯৯১৬৮০০"
+        "as": "39916800"
       },
       {
         "en": "3628800",
-        "as": "৩৬২৮৮০০"
+        "as": "3628800"
       },
       {
         "en": "7257600",
-        "as": "৭২৫৭৬০০"
+        "as": "7257600"
       },
       {
         "en": "1814400",
-        "as": "১৮১৪৪০০"
+        "as": "1814400"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Fix one person to break the circle, then arrange the remaining 10: (11−1)! = 3,628,800 ways.",
-      "as": "এজনক স্থিৰ কৰি বৃত্তটো ভাঙা, তাৰপিছত বাকী ১০ জন সজোৱা: (১১−১)! = ৩,৬২৮,৮০০ ধৰণ।"
+      "as": "এজনক স্থিৰ কৰি বৃত্তটো ভাঙা, তাৰপিছত বাকী 10 জন সজোৱা: (11−1)! = 3,628,800 ধৰণ।"
     }
   },
   {
@@ -2916,30 +2916,30 @@
     "leaf": "permutation-combination",
     "q": {
       "en": "Find the number of diagonals of a polygon with 20 sides.",
-      "as": "২০ বাহু থকা বহুভুজৰ কৰ্ণৰ সংখ্যা নিৰ্ণয় কৰা।"
+      "as": "20 বাহু থকা বহুভুজৰ কৰ্ণৰ সংখ্যা নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "190",
-        "as": "১৯০"
+        "as": "190"
       },
       {
         "en": "340",
-        "as": "৩৪০"
+        "as": "340"
       },
       {
         "en": "170",
-        "as": "১৭০"
+        "as": "170"
       },
       {
         "en": "20",
-        "as": "২০"
+        "as": "20"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "A polygon with 20 sides has n(n−3)/2 diagonals = 20(20−3)/2 = 20×17/2 = 170.",
-      "as": "২০ বাহুযুক্ত বহুভুজৰ কৰ্ণৰ সংখ্যা n(n−3)/2 = ২০(২০−3)/2 = ১৭০।"
+      "as": "20 বাহুযুক্ত বহুভুজৰ কৰ্ণৰ সংখ্যা n(n−3)/2 = 20(20−3)/2 = 170।"
     }
   }
 ]

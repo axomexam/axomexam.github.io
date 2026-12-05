@@ -4,30 +4,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 45 12 67 23 89. What is Step 2?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 45 12 67 23 89। ধাপ ২ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 45 12 67 23 89। ধাপ 2 কি?"
     },
     "options": [
       {
         "en": "12 23 45 67 89",
-        "as": "১২ ২৩ ৪৫ ৬৭ ৮৯"
+        "as": "12 23 45 67 89"
       },
       {
         "en": "12 23 67 45 89",
-        "as": "১২ ২৩ ৬৭ ৪৫ ৮৯"
+        "as": "12 23 67 45 89"
       },
       {
         "en": "12 45 67 23 89",
-        "as": "১২ ৪৫ ৬৭ ২৩ ৮৯"
+        "as": "12 45 67 23 89"
       },
       {
         "en": "45 12 67 23 89",
-        "as": "৪৫ ১২ ৬৭ ২৩ ৮৯"
+        "as": "45 12 67 23 89"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Step 2 has the 2 smallest numbers fixed at the left: 12 23 67 45 89.",
-      "as": "ধাপ ২ ত সৰু ২ টা সংখ্যা বাওঁফালে স্থিৰ হয়: 12 23 67 45 89।"
+      "as": "ধাপ 2 ত সৰু 2 টা সংখ্যা বাওঁফালে স্থিৰ হয়: 12 23 67 45 89।"
     }
   },
   {
@@ -35,30 +35,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 45 12 67 23 89. What is Step 3?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 45 12 67 23 89। ধাপ ৩ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 45 12 67 23 89। ধাপ 3 কি?"
     },
     "options": [
       {
         "en": "12 23 67 45 89",
-        "as": "১২ ২৩ ৬৭ ৪৫ ৮৯"
+        "as": "12 23 67 45 89"
       },
       {
         "en": "45 12 67 23 89",
-        "as": "৪৫ ১২ ৬৭ ২৩ ৮৯"
+        "as": "45 12 67 23 89"
       },
       {
         "en": "12 23 45 67 89",
-        "as": "১২ ২৩ ৪৫ ৬৭ ৮৯"
+        "as": "12 23 45 67 89"
       },
       {
         "en": "89 67 45 23 12",
-        "as": "৮৯ ৬৭ ৪৫ ২৩ ১২"
+        "as": "89 67 45 23 12"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Step 3 has the 3 smallest numbers fixed at the left: 12 23 45 67 89.",
-      "as": "ধাপ ৩ ত সৰু ৩ টা সংখ্যা বাওঁফালে স্থিৰ হয়: 12 23 45 67 89।"
+      "as": "ধাপ 3 ত সৰু 3 টা সংখ্যা বাওঁফালে স্থিৰ হয়: 12 23 45 67 89।"
     }
   },
   {
@@ -66,30 +66,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 34 78 12 56 90. What is Step 2?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 34 78 12 56 90। ধাপ ২ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 34 78 12 56 90। ধাপ 2 কি?"
     },
     "options": [
       {
         "en": "12 34 56 78 90",
-        "as": "১২ ৩৪ ৫৬ ৭৮ ৯০"
+        "as": "12 34 56 78 90"
       },
       {
         "en": "12 78 34 56 90",
-        "as": "১২ ৭৮ ৩৪ ৫৬ ৯০"
+        "as": "12 78 34 56 90"
       },
       {
         "en": "34 78 12 56 90",
-        "as": "৩৪ ৭৮ ১২ ৫৬ ৯০"
+        "as": "34 78 12 56 90"
       },
       {
         "en": "12 34 78 56 90",
-        "as": "১২ ৩৪ ৭৮ ৫৬ ৯০"
+        "as": "12 34 78 56 90"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Step 2 has the 2 smallest numbers fixed at the left: 12 34 78 56 90.",
-      "as": "ধাপ ২ ত সৰু ২ টা সংখ্যা বাওঁফালে স্থিৰ হয়: 12 34 78 56 90।"
+      "as": "ধাপ 2 ত সৰু 2 টা সংখ্যা বাওঁফালে স্থিৰ হয়: 12 34 78 56 90।"
     }
   },
   {
@@ -97,30 +97,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 34 78 12 56 90. What is Step 3?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 34 78 12 56 90। ধাপ ৩ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 34 78 12 56 90। ধাপ 3 কি?"
     },
     "options": [
       {
         "en": "12 34 78 56 90",
-        "as": "১২ ৩৪ ৭৮ ৫৬ ৯০"
+        "as": "12 34 78 56 90"
       },
       {
         "en": "34 78 12 56 90",
-        "as": "৩৪ ৭৮ ১২ ৫৬ ৯০"
+        "as": "34 78 12 56 90"
       },
       {
         "en": "12 34 56 78 90",
-        "as": "১২ ৩৪ ৫৬ ৭৮ ৯০"
+        "as": "12 34 56 78 90"
       },
       {
         "en": "90 78 56 34 12",
-        "as": "৯০ ৭৮ ৫৬ ৩৪ ১২"
+        "as": "90 78 56 34 12"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Step 3 has the 3 smallest numbers fixed at the left: 12 34 56 78 90.",
-      "as": "ধাপ ৩ ত সৰু ৩ টা সংখ্যা বাওঁফালে স্থিৰ হয়: 12 34 56 78 90।"
+      "as": "ধাপ 3 ত সৰু 3 টা সংখ্যা বাওঁফালে স্থিৰ হয়: 12 34 56 78 90।"
     }
   },
   {
@@ -128,30 +128,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 25 63 18 47 82. What is Step 2?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 25 63 18 47 82। ধাপ ২ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 25 63 18 47 82। ধাপ 2 কি?"
     },
     "options": [
       {
         "en": "18 25 47 63 82",
-        "as": "১৮ ২৫ ৪৭ ৬৩ ৮২"
+        "as": "18 25 47 63 82"
       },
       {
         "en": "18 25 63 47 82",
-        "as": "১৮ ২৫ ৬৩ ৪৭ ৮২"
+        "as": "18 25 63 47 82"
       },
       {
         "en": "18 63 25 47 82",
-        "as": "১৮ ৬৩ ২৫ ৪৭ ৮২"
+        "as": "18 63 25 47 82"
       },
       {
         "en": "25 63 18 47 82",
-        "as": "২৫ ৬৩ ১৮ ৪৭ ৮২"
+        "as": "25 63 18 47 82"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Step 2 has the 2 smallest numbers fixed at the left: 18 25 63 47 82.",
-      "as": "ধাপ ২ ত সৰু ২ টা সংখ্যা বাওঁফালে স্থিৰ হয়: 18 25 63 47 82।"
+      "as": "ধাপ 2 ত সৰু 2 টা সংখ্যা বাওঁফালে স্থিৰ হয়: 18 25 63 47 82।"
     }
   },
   {
@@ -159,30 +159,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 25 63 18 47 82. What is Step 3?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 25 63 18 47 82। ধাপ ৩ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 25 63 18 47 82। ধাপ 3 কি?"
     },
     "options": [
       {
         "en": "18 25 47 63 82",
-        "as": "১৮ ২৫ ৪৭ ৬৩ ৮২"
+        "as": "18 25 47 63 82"
       },
       {
         "en": "18 25 63 47 82",
-        "as": "১৮ ২৫ ৬৩ ৪৭ ৮২"
+        "as": "18 25 63 47 82"
       },
       {
         "en": "25 63 18 47 82",
-        "as": "২৫ ৬৩ ১৮ ৪৭ ৮২"
+        "as": "25 63 18 47 82"
       },
       {
         "en": "82 63 47 25 18",
-        "as": "৮২ ৬৩ ৪৭ ২৫ ১৮"
+        "as": "82 63 47 25 18"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Step 3 has the 3 smallest numbers fixed at the left: 18 25 47 63 82.",
-      "as": "ধাপ ৩ ত সৰু ৩ টা সংখ্যা বাওঁফালে স্থিৰ হয়: 18 25 47 63 82।"
+      "as": "ধাপ 3 ত সৰু 3 টা সংখ্যা বাওঁফালে স্থিৰ হয়: 18 25 47 63 82।"
     }
   },
   {
@@ -190,30 +190,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 51 29 74 16 38. What is Step 2?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 51 29 74 16 38। ধাপ ২ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 51 29 74 16 38। ধাপ 2 কি?"
     },
     "options": [
       {
         "en": "16 29 38 51 74",
-        "as": "১৬ ২৯ ৩৮ ৫১ ৭৪"
+        "as": "16 29 38 51 74"
       },
       {
         "en": "51 29 74 16 38",
-        "as": "৫১ ২৯ ৭৪ ১৬ ৩৮"
+        "as": "51 29 74 16 38"
       },
       {
         "en": "74 51 38 29 16",
-        "as": "৭৪ ৫১ ৩৮ ২৯ ১৬"
+        "as": "74 51 38 29 16"
       },
       {
         "en": "16 29 74 51 38",
-        "as": "১৬ ২৯ ৭৪ ৫১ ৩৮"
+        "as": "16 29 74 51 38"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Step 2 has the 2 smallest numbers fixed at the left: 16 29 74 51 38.",
-      "as": "ধাপ ২ ত সৰু ২ টা সংখ্যা বাওঁফালে স্থিৰ হয়: 16 29 74 51 38।"
+      "as": "ধাপ 2 ত সৰু 2 টা সংখ্যা বাওঁফালে স্থিৰ হয়: 16 29 74 51 38।"
     }
   },
   {
@@ -221,30 +221,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 51 29 74 16 38. What is Step 3?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 51 29 74 16 38। ধাপ ৩ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 51 29 74 16 38। ধাপ 3 কি?"
     },
     "options": [
       {
         "en": "16 29 74 51 38",
-        "as": "১৬ ২৯ ৭৪ ৫১ ৩৮"
+        "as": "16 29 74 51 38"
       },
       {
         "en": "16 29 38 51 74",
-        "as": "১৬ ২৯ ৩৮ ৫১ ৭৪"
+        "as": "16 29 38 51 74"
       },
       {
         "en": "51 29 74 16 38",
-        "as": "৫১ ২৯ ৭৪ ১৬ ৩৮"
+        "as": "51 29 74 16 38"
       },
       {
         "en": "74 51 38 29 16",
-        "as": "৭৪ ৫১ ৩৮ ২৯ ১৬"
+        "as": "74 51 38 29 16"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Step 3 has the 3 smallest numbers fixed at the left: 16 29 38 51 74.",
-      "as": "ধাপ ৩ ত সৰু ৩ টা সংখ্যা বাওঁফালে স্থিৰ হয়: 16 29 38 51 74।"
+      "as": "ধাপ 3 ত সৰু 3 টা সংখ্যা বাওঁফালে স্থিৰ হয়: 16 29 38 51 74।"
     }
   },
   {
@@ -252,30 +252,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 68 24 55 11 93. What is Step 2?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 68 24 55 11 93। ধাপ ২ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 68 24 55 11 93। ধাপ 2 কি?"
     },
     "options": [
       {
         "en": "68 24 55 11 93",
-        "as": "৬৮ ২৪ ৫৫ ১১ ৯৩"
+        "as": "68 24 55 11 93"
       },
       {
         "en": "93 68 55 24 11",
-        "as": "৯৩ ৬৮ ৫৫ ২৪ ১১"
+        "as": "93 68 55 24 11"
       },
       {
         "en": "11 24 55 68 93",
-        "as": "১১ ২৪ ৫৫ ৬৮ ৯৩"
+        "as": "11 24 55 68 93"
       },
       {
         "en": "24 11 55 68 93",
-        "as": "২৪ ১১ ৫৫ ৬৮ ৯৩"
+        "as": "24 11 55 68 93"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Step 2 has the 2 smallest numbers fixed at the left: 11 24 55 68 93.",
-      "as": "ধাপ ২ ত সৰু ২ টা সংখ্যা বাওঁফালে স্থিৰ হয়: 11 24 55 68 93।"
+      "as": "ধাপ 2 ত সৰু 2 টা সংখ্যা বাওঁফালে স্থিৰ হয়: 11 24 55 68 93।"
     }
   },
   {
@@ -283,30 +283,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 68 24 55 11 93. What is Step 3?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 68 24 55 11 93। ধাপ ৩ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 68 24 55 11 93। ধাপ 3 কি?"
     },
     "options": [
       {
         "en": "68 24 55 11 93",
-        "as": "৬৮ ২৪ ৫৫ ১১ ৯৩"
+        "as": "68 24 55 11 93"
       },
       {
         "en": "93 68 55 24 11",
-        "as": "৯৩ ৬৮ ৫৫ ২৪ ১১"
+        "as": "93 68 55 24 11"
       },
       {
         "en": "24 11 55 68 93",
-        "as": "২৪ ১১ ৫৫ ৬৮ ৯৩"
+        "as": "24 11 55 68 93"
       },
       {
         "en": "11 24 55 68 93",
-        "as": "১১ ২৪ ৫৫ ৬৮ ৯৩"
+        "as": "11 24 55 68 93"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Step 3 has the 3 smallest numbers fixed at the left: 11 24 55 68 93.",
-      "as": "ধাপ ৩ ত সৰু ৩ টা সংখ্যা বাওঁফালে স্থিৰ হয়: 11 24 55 68 93।"
+      "as": "ধাপ 3 ত সৰু 3 টা সংখ্যা বাওঁফালে স্থিৰ হয়: 11 24 55 68 93।"
     }
   },
   {
@@ -314,30 +314,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 40 85 17 62 31. What is Step 2?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 40 85 17 62 31। ধাপ ২ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 40 85 17 62 31। ধাপ 2 কি?"
     },
     "options": [
       {
         "en": "17 31 40 62 85",
-        "as": "১৭ ৩১ ৪০ ৬২ ৮৫"
+        "as": "17 31 40 62 85"
       },
       {
         "en": "17 85 40 62 31",
-        "as": "১৭ ৮৫ ৪০ ৬২ ৩১"
+        "as": "17 85 40 62 31"
       },
       {
         "en": "40 85 17 62 31",
-        "as": "৪০ ৮৫ ১৭ ৬২ ৩১"
+        "as": "40 85 17 62 31"
       },
       {
         "en": "85 62 40 31 17",
-        "as": "৮৫ ৬২ ৪০ ৩১ ১৭"
+        "as": "85 62 40 31 17"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Step 2 has the 2 smallest numbers fixed at the left: 17 31 40 62 85.",
-      "as": "ধাপ ২ ত সৰু ২ টা সংখ্যা বাওঁফালে স্থিৰ হয়: 17 31 40 62 85।"
+      "as": "ধাপ 2 ত সৰু 2 টা সংখ্যা বাওঁফালে স্থিৰ হয়: 17 31 40 62 85।"
     }
   },
   {
@@ -345,30 +345,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 40 85 17 62 31. What is Step 3?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 40 85 17 62 31। ধাপ ৩ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 40 85 17 62 31। ধাপ 3 কি?"
     },
     "options": [
       {
         "en": "17 31 40 62 85",
-        "as": "১৭ ৩১ ৪০ ৬২ ৮৫"
+        "as": "17 31 40 62 85"
       },
       {
         "en": "40 85 17 62 31",
-        "as": "৪০ ৮৫ ১৭ ৬২ ৩১"
+        "as": "40 85 17 62 31"
       },
       {
         "en": "85 62 40 31 17",
-        "as": "৮৫ ৬২ ৪০ ৩১ ১৭"
+        "as": "85 62 40 31 17"
       },
       {
         "en": "31 17 40 62 85",
-        "as": "৩১ ১৭ ৪০ ৬২ ৮৫"
+        "as": "31 17 40 62 85"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Step 3 has the 3 smallest numbers fixed at the left: 17 31 40 62 85.",
-      "as": "ধাপ ৩ ত সৰু ৩ টা সংখ্যা বাওঁফালে স্থিৰ হয়: 17 31 40 62 85।"
+      "as": "ধাপ 3 ত সৰু 3 টা সংখ্যা বাওঁফালে স্থিৰ হয়: 17 31 40 62 85।"
     }
   },
   {
@@ -376,30 +376,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 19 72 46 88 27. What is Step 2?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 19 72 46 88 27। ধাপ ২ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 19 72 46 88 27। ধাপ 2 কি?"
     },
     "options": [
       {
         "en": "19 72 46 88 27",
-        "as": "১৯ ৭২ ৪৬ ৮৮ ২৭"
+        "as": "19 72 46 88 27"
       },
       {
         "en": "19 27 46 88 72",
-        "as": "১৯ ২৭ ৪৬ ৮৮ ৭২"
+        "as": "19 27 46 88 72"
       },
       {
         "en": "19 27 46 72 88",
-        "as": "১৯ ২৭ ৪৬ ৭২ ৮৮"
+        "as": "19 27 46 72 88"
       },
       {
         "en": "88 72 46 27 19",
-        "as": "৮৮ ৭২ ৪৬ ২৭ ১৯"
+        "as": "88 72 46 27 19"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Step 2 has the 2 smallest numbers fixed at the left: 19 27 46 88 72.",
-      "as": "ধাপ ২ ত সৰু ২ টা সংখ্যা বাওঁফালে স্থিৰ হয়: 19 27 46 88 72।"
+      "as": "ধাপ 2 ত সৰু 2 টা সংখ্যা বাওঁফালে স্থিৰ হয়: 19 27 46 88 72।"
     }
   },
   {
@@ -407,30 +407,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 19 72 46 88 27. What is Step 3?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 19 72 46 88 27। ধাপ ৩ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 19 72 46 88 27। ধাপ 3 কি?"
     },
     "options": [
       {
         "en": "19 27 46 72 88",
-        "as": "১৯ ২৭ ৪৬ ৭২ ৮৮"
+        "as": "19 27 46 72 88"
       },
       {
         "en": "19 72 46 88 27",
-        "as": "১৯ ৭২ ৪৬ ৮৮ ২৭"
+        "as": "19 72 46 88 27"
       },
       {
         "en": "19 27 46 88 72",
-        "as": "১৯ ২৭ ৪৬ ৮৮ ৭২"
+        "as": "19 27 46 88 72"
       },
       {
         "en": "88 72 46 27 19",
-        "as": "৮৮ ৭২ ৪৬ ২৭ ১৯"
+        "as": "88 72 46 27 19"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Step 3 has the 3 smallest numbers fixed at the left: 19 27 46 88 72.",
-      "as": "ধাপ ৩ ত সৰু ৩ টা সংখ্যা বাওঁফালে স্থিৰ হয়: 19 27 46 88 72।"
+      "as": "ধাপ 3 ত সৰু 3 টা সংখ্যা বাওঁফালে স্থিৰ হয়: 19 27 46 88 72।"
     }
   },
   {
@@ -438,30 +438,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 57 33 91 14 65. What is Step 2?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 57 33 91 14 65। ধাপ ২ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 57 33 91 14 65। ধাপ 2 কি?"
     },
     "options": [
       {
         "en": "14 33 57 91 65",
-        "as": "১৪ ৩৩ ৫৭ ৯১ ৬৫"
+        "as": "14 33 57 91 65"
       },
       {
         "en": "14 33 57 65 91",
-        "as": "১৪ ৩৩ ৫৭ ৬৫ ৯১"
+        "as": "14 33 57 65 91"
       },
       {
         "en": "57 33 91 14 65",
-        "as": "৫৭ ৩৩ ৯১ ১৪ ৬৫"
+        "as": "57 33 91 14 65"
       },
       {
         "en": "14 33 91 57 65",
-        "as": "১৪ ৩৩ ৯১ ৫৭ ৬৫"
+        "as": "14 33 91 57 65"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Step 2 has the 2 smallest numbers fixed at the left: 14 33 91 57 65.",
-      "as": "ধাপ ২ ত সৰু ২ টা সংখ্যা বাওঁফালে স্থিৰ হয়: 14 33 91 57 65।"
+      "as": "ধাপ 2 ত সৰু 2 টা সংখ্যা বাওঁফালে স্থিৰ হয়: 14 33 91 57 65।"
     }
   },
   {
@@ -469,30 +469,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 57 33 91 14 65. What is Step 3?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 57 33 91 14 65। ধাপ ৩ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 57 33 91 14 65। ধাপ 3 কি?"
     },
     "options": [
       {
         "en": "14 33 57 65 91",
-        "as": "১৪ ৩৩ ৫৭ ৬৫ ৯১"
+        "as": "14 33 57 65 91"
       },
       {
         "en": "14 33 91 57 65",
-        "as": "১৪ ৩৩ ৯১ ৫৭ ৬৫"
+        "as": "14 33 91 57 65"
       },
       {
         "en": "14 33 57 91 65",
-        "as": "১৪ ৩৩ ৫৭ ৯১ ৬৫"
+        "as": "14 33 57 91 65"
       },
       {
         "en": "57 33 91 14 65",
-        "as": "৫৭ ৩৩ ৯১ ১৪ ৬৫"
+        "as": "57 33 91 14 65"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Step 3 has the 3 smallest numbers fixed at the left: 14 33 57 91 65.",
-      "as": "ধাপ ৩ ত সৰু ৩ টা সংখ্যা বাওঁফালে স্থিৰ হয়: 14 33 57 91 65।"
+      "as": "ধাপ 3 ত সৰু 3 টা সংখ্যা বাওঁফালে স্থিৰ হয়: 14 33 57 91 65।"
     }
   },
   {
@@ -500,30 +500,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in descending order, one number per step. Input: 45 12 67 23 89. What is Step 2?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি অধঃক্ৰমত সজায়। ইনপুট: 45 12 67 23 89। ধাপ ২ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি অধঃক্ৰমত সজায়। ইনপুট: 45 12 67 23 89। ধাপ 2 কি?"
     },
     "options": [
       {
         "en": "89 12 67 23 45",
-        "as": "৮৯ ১২ ৬৭ ২৩ ৪৫"
+        "as": "89 12 67 23 45"
       },
       {
         "en": "89 67 12 23 45",
-        "as": "৮৯ ৬৭ ১২ ২৩ ৪৫"
+        "as": "89 67 12 23 45"
       },
       {
         "en": "89 67 45 23 12",
-        "as": "৮৯ ৬৭ ৪৫ ২৩ ১২"
+        "as": "89 67 45 23 12"
       },
       {
         "en": "45 12 67 23 89",
-        "as": "৪৫ ১২ ৬৭ ২৩ ৮৯"
+        "as": "45 12 67 23 89"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Step 2 has the two largest numbers fixed at the left: 89 67 12 23 45.",
-      "as": "ধাপ ২ ত ডাঙৰ দুটা সংখ্যা বাওঁফালে স্থিৰ হয়: 89 67 12 23 45।"
+      "as": "ধাপ 2 ত ডাঙৰ দুটা সংখ্যা বাওঁফালে স্থিৰ হয়: 89 67 12 23 45।"
     }
   },
   {
@@ -531,30 +531,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in descending order, one number per step. Input: 34 78 12 56 90. What is Step 2?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি অধঃক্ৰমত সজায়। ইনপুট: 34 78 12 56 90। ধাপ ২ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি অধঃক্ৰমত সজায়। ইনপুট: 34 78 12 56 90। ধাপ 2 কি?"
     },
     "options": [
       {
         "en": "90 78 12 56 34",
-        "as": "৯০ ৭৮ ১২ ৫৬ ৩৪"
+        "as": "90 78 12 56 34"
       },
       {
         "en": "90 78 56 12 34",
-        "as": "৯০ ৭৮ ৫৬ ১২ ৩৪"
+        "as": "90 78 56 12 34"
       },
       {
         "en": "90 78 56 34 12",
-        "as": "৯০ ৭৮ ৫৬ ৩৪ ১২"
+        "as": "90 78 56 34 12"
       },
       {
         "en": "34 78 12 56 90",
-        "as": "৩৪ ৭৮ ১২ ৫৬ ৯০"
+        "as": "34 78 12 56 90"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Step 2 has the two largest numbers fixed at the left: 90 78 12 56 34.",
-      "as": "ধাপ ২ ত ডাঙৰ দুটা সংখ্যা বাওঁফালে স্থিৰ হয়: 90 78 12 56 34।"
+      "as": "ধাপ 2 ত ডাঙৰ দুটা সংখ্যা বাওঁফালে স্থিৰ হয়: 90 78 12 56 34।"
     }
   },
   {
@@ -562,30 +562,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in descending order, one number per step. Input: 25 63 18 47 82. What is Step 2?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি অধঃক্ৰমত সজায়। ইনপুট: 25 63 18 47 82। ধাপ ২ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি অধঃক্ৰমত সজায়। ইনপুট: 25 63 18 47 82। ধাপ 2 কি?"
     },
     "options": [
       {
         "en": "82 63 47 18 25",
-        "as": "৮২ ৬৩ ৪৭ ১৮ ২৫"
+        "as": "82 63 47 18 25"
       },
       {
         "en": "82 63 47 25 18",
-        "as": "৮২ ৬৩ ৪৭ ২৫ ১৮"
+        "as": "82 63 47 25 18"
       },
       {
         "en": "25 63 18 47 82",
-        "as": "২৫ ৬৩ ১৮ ৪৭ ৮২"
+        "as": "25 63 18 47 82"
       },
       {
         "en": "82 63 18 47 25",
-        "as": "৮২ ৬৩ ১৮ ৪৭ ২৫"
+        "as": "82 63 18 47 25"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Step 2 has the two largest numbers fixed at the left: 82 63 18 47 25.",
-      "as": "ধাপ ২ ত ডাঙৰ দুটা সংখ্যা বাওঁফালে স্থিৰ হয়: 82 63 18 47 25।"
+      "as": "ধাপ 2 ত ডাঙৰ দুটা সংখ্যা বাওঁফালে স্থিৰ হয়: 82 63 18 47 25।"
     }
   },
   {
@@ -593,30 +593,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in descending order, one number per step. Input: 51 29 74 16 38. What is Step 2?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি অধঃক্ৰমত সজায়। ইনপুট: 51 29 74 16 38। ধাপ ২ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি অধঃক্ৰমত সজায়। ইনপুট: 51 29 74 16 38। ধাপ 2 কি?"
     },
     "options": [
       {
         "en": "74 29 51 16 38",
-        "as": "৭৪ ২৯ ৫১ ১৬ ৩৮"
+        "as": "74 29 51 16 38"
       },
       {
         "en": "74 51 29 16 38",
-        "as": "৭৪ ৫১ ২৯ ১৬ ৩৮"
+        "as": "74 51 29 16 38"
       },
       {
         "en": "74 51 38 16 29",
-        "as": "৭৪ ৫১ ৩৮ ১৬ ২৯"
+        "as": "74 51 38 16 29"
       },
       {
         "en": "74 51 38 29 16",
-        "as": "৭৪ ৫১ ৩৮ ২৯ ১৬"
+        "as": "74 51 38 29 16"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Step 2 has the two largest numbers fixed at the left: 74 51 29 16 38.",
-      "as": "ধাপ ২ ত ডাঙৰ দুটা সংখ্যা বাওঁফালে স্থিৰ হয়: 74 51 29 16 38।"
+      "as": "ধাপ 2 ত ডাঙৰ দুটা সংখ্যা বাওঁফালে স্থিৰ হয়: 74 51 29 16 38।"
     }
   },
   {
@@ -624,30 +624,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in descending order, one number per step. Input: 68 24 55 11 93. What is Step 2?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি অধঃক্ৰমত সজায়। ইনপুট: 68 24 55 11 93। ধাপ ২ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি অধঃক্ৰমত সজায়। ইনপুট: 68 24 55 11 93। ধাপ 2 কি?"
     },
     "options": [
       {
         "en": "93 24 55 11 68",
-        "as": "৯৩ ২৪ ৫৫ ১১ ৬৮"
+        "as": "93 24 55 11 68"
       },
       {
         "en": "93 68 55 24 11",
-        "as": "৯৩ ৬৮ ৫৫ ২৪ ১১"
+        "as": "93 68 55 24 11"
       },
       {
         "en": "93 68 55 11 24",
-        "as": "৯৩ ৬৮ ৫৫ ১১ ২৪"
+        "as": "93 68 55 11 24"
       },
       {
         "en": "68 24 55 11 93",
-        "as": "৬৮ ২৪ ৫৫ ১১ ৯৩"
+        "as": "68 24 55 11 93"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Step 2 has the two largest numbers fixed at the left: 93 68 55 11 24.",
-      "as": "ধাপ ২ ত ডাঙৰ দুটা সংখ্যা বাওঁফালে স্থিৰ হয়: 93 68 55 11 24।"
+      "as": "ধাপ 2 ত ডাঙৰ দুটা সংখ্যা বাওঁফালে স্থিৰ হয়: 93 68 55 11 24।"
     }
   },
   {
@@ -660,25 +660,25 @@
     "options": [
       {
         "en": "5",
-        "as": "৫"
+        "as": "5"
       },
       {
         "en": "6",
-        "as": "৬"
+        "as": "6"
       },
       {
         "en": "3",
-        "as": "৩"
+        "as": "3"
       },
       {
         "en": "4",
-        "as": "৪"
+        "as": "4"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "With 5 numbers, the arrangement is complete after 4 steps.",
-      "as": "৫ টা সংখ্যাৰ বাবে ৪ ধাপত সম্পূৰ্ণ হয়।"
+      "as": "5 টা সংখ্যাৰ বাবে 4 ধাপত সম্পূৰ্ণ হয়।"
     }
   },
   {
@@ -691,25 +691,25 @@
     "options": [
       {
         "en": "4",
-        "as": "৪"
+        "as": "4"
       },
       {
         "en": "5",
-        "as": "৫"
+        "as": "5"
       },
       {
         "en": "6",
-        "as": "৬"
+        "as": "6"
       },
       {
         "en": "3",
-        "as": "৩"
+        "as": "3"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "With 5 numbers, the arrangement is complete after 4 steps.",
-      "as": "৫ টা সংখ্যাৰ বাবে ৪ ধাপত সম্পূৰ্ণ হয়।"
+      "as": "5 টা সংখ্যাৰ বাবে 4 ধাপত সম্পূৰ্ণ হয়।"
     }
   },
   {
@@ -722,25 +722,25 @@
     "options": [
       {
         "en": "4",
-        "as": "৪"
+        "as": "4"
       },
       {
         "en": "5",
-        "as": "৫"
+        "as": "5"
       },
       {
         "en": "6",
-        "as": "৬"
+        "as": "6"
       },
       {
         "en": "3",
-        "as": "৩"
+        "as": "3"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "With 5 numbers, the arrangement is complete after 4 steps.",
-      "as": "৫ টা সংখ্যাৰ বাবে ৪ ধাপত সম্পূৰ্ণ হয়।"
+      "as": "5 টা সংখ্যাৰ বাবে 4 ধাপত সম্পূৰ্ণ হয়।"
     }
   },
   {
@@ -753,25 +753,25 @@
     "options": [
       {
         "en": "5",
-        "as": "৫"
+        "as": "5"
       },
       {
         "en": "4",
-        "as": "৪"
+        "as": "4"
       },
       {
         "en": "6",
-        "as": "৬"
+        "as": "6"
       },
       {
         "en": "3",
-        "as": "৩"
+        "as": "3"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "With 5 numbers, the arrangement is complete after 4 steps.",
-      "as": "৫ টা সংখ্যাৰ বাবে ৪ ধাপত সম্পূৰ্ণ হয়।"
+      "as": "5 টা সংখ্যাৰ বাবে 4 ধাপত সম্পূৰ্ণ হয়।"
     }
   },
   {
@@ -779,7 +779,7 @@
     "leaf": "input-output",
     "q": {
       "en": "A word-arrangement machine arranges words in alphabetical order, one word per step. Input: apple, mango, banana, grape, cherry. What is Step 2?",
-      "as": "শব্দ সজোৱা যন্ত্ৰই শব্দবোৰ বৰ্ণানুক্ৰমে একোটা কৰি সজায়। ইনপুট: apple, mango, banana, grape, cherry। ধাপ ২ কি?"
+      "as": "শব্দ সজোৱা যন্ত্ৰই শব্দবোৰ বৰ্ণানুক্ৰমে একোটা কৰি সজায়। ইনপুট: apple, mango, banana, grape, cherry। ধাপ 2 কি?"
     },
     "options": [
       {
@@ -802,7 +802,7 @@
     "correct": 2,
     "explanation": {
       "en": "Step 2: apple, banana, mango, grape, cherry.",
-      "as": "ধাপ ২: apple, banana, mango, grape, cherry।"
+      "as": "ধাপ 2: apple, banana, mango, grape, cherry।"
     }
   },
   {
@@ -810,7 +810,7 @@
     "leaf": "input-output",
     "q": {
       "en": "A word-arrangement machine arranges words in alphabetical order, one word per step. Input: apple, mango, banana, grape, cherry. What is Step 3?",
-      "as": "শব্দ সজোৱা যন্ত্ৰই শব্দবোৰ বৰ্ণানুক্ৰমে একোটা কৰি সজায়। ইনপুট: apple, mango, banana, grape, cherry। ধাপ ৩ কি?"
+      "as": "শব্দ সজোৱা যন্ত্ৰই শব্দবোৰ বৰ্ণানুক্ৰমে একোটা কৰি সজায়। ইনপুট: apple, mango, banana, grape, cherry। ধাপ 3 কি?"
     },
     "options": [
       {
@@ -833,7 +833,7 @@
     "correct": 3,
     "explanation": {
       "en": "Step 3: apple, banana, cherry, grape, mango.",
-      "as": "ধাপ ৩: apple, banana, cherry, grape, mango।"
+      "as": "ধাপ 3: apple, banana, cherry, grape, mango।"
     }
   },
   {
@@ -841,7 +841,7 @@
     "leaf": "input-output",
     "q": {
       "en": "A word-arrangement machine arranges words in alphabetical order, one word per step. Input: rose, lily, lotus, daisy, tulip. What is Step 2?",
-      "as": "শব্দ সজোৱা যন্ত্ৰই শব্দবোৰ বৰ্ণানুক্ৰমে একোটা কৰি সজায়। ইনপুট: rose, lily, lotus, daisy, tulip। ধাপ ২ কি?"
+      "as": "শব্দ সজোৱা যন্ত্ৰই শব্দবোৰ বৰ্ণানুক্ৰমে একোটা কৰি সজায়। ইনপুট: rose, lily, lotus, daisy, tulip। ধাপ 2 কি?"
     },
     "options": [
       {
@@ -864,7 +864,7 @@
     "correct": 2,
     "explanation": {
       "en": "Step 2: daisy, lily, lotus, rose, tulip.",
-      "as": "ধাপ ২: daisy, lily, lotus, rose, tulip।"
+      "as": "ধাপ 2: daisy, lily, lotus, rose, tulip।"
     }
   },
   {
@@ -872,7 +872,7 @@
     "leaf": "input-output",
     "q": {
       "en": "A word-arrangement machine arranges words in alphabetical order, one word per step. Input: rose, lily, lotus, daisy, tulip. What is Step 3?",
-      "as": "শব্দ সজোৱা যন্ত্ৰই শব্দবোৰ বৰ্ণানুক্ৰমে একোটা কৰি সজায়। ইনপুট: rose, lily, lotus, daisy, tulip। ধাপ ৩ কি?"
+      "as": "শব্দ সজোৱা যন্ত্ৰই শব্দবোৰ বৰ্ণানুক্ৰমে একোটা কৰি সজায়। ইনপুট: rose, lily, lotus, daisy, tulip। ধাপ 3 কি?"
     },
     "options": [
       {
@@ -895,7 +895,7 @@
     "correct": 1,
     "explanation": {
       "en": "Step 3: daisy, lily, lotus, rose, tulip.",
-      "as": "ধাপ ৩: daisy, lily, lotus, rose, tulip।"
+      "as": "ধাপ 3: daisy, lily, lotus, rose, tulip।"
     }
   },
   {
@@ -903,7 +903,7 @@
     "leaf": "input-output",
     "q": {
       "en": "A word-arrangement machine arranges words in alphabetical order, one word per step. Input: pen, book, bag, copy, scale. What is Step 2?",
-      "as": "শব্দ সজোৱা যন্ত্ৰই শব্দবোৰ বৰ্ণানুক্ৰমে একোটা কৰি সজায়। ইনপুট: pen, book, bag, copy, scale। ধাপ ২ কি?"
+      "as": "শব্দ সজোৱা যন্ত্ৰই শব্দবোৰ বৰ্ণানুক্ৰমে একোটা কৰি সজায়। ইনপুট: pen, book, bag, copy, scale। ধাপ 2 কি?"
     },
     "options": [
       {
@@ -926,7 +926,7 @@
     "correct": 0,
     "explanation": {
       "en": "Step 2: bag, book, pen, copy, scale.",
-      "as": "ধাপ ২: bag, book, pen, copy, scale।"
+      "as": "ধাপ 2: bag, book, pen, copy, scale।"
     }
   },
   {
@@ -934,7 +934,7 @@
     "leaf": "input-output",
     "q": {
       "en": "A word-arrangement machine arranges words in alphabetical order, one word per step. Input: pen, book, bag, copy, scale. What is Step 3?",
-      "as": "শব্দ সজোৱা যন্ত্ৰই শব্দবোৰ বৰ্ণানুক্ৰমে একোটা কৰি সজায়। ইনপুট: pen, book, bag, copy, scale। ধাপ ৩ কি?"
+      "as": "শব্দ সজোৱা যন্ত্ৰই শব্দবোৰ বৰ্ণানুক্ৰমে একোটা কৰি সজায়। ইনপুট: pen, book, bag, copy, scale। ধাপ 3 কি?"
     },
     "options": [
       {
@@ -957,7 +957,7 @@
     "correct": 3,
     "explanation": {
       "en": "Step 3: bag, book, copy, pen, scale.",
-      "as": "ধাপ ৩: bag, book, copy, pen, scale।"
+      "as": "ধাপ 3: bag, book, copy, pen, scale।"
     }
   },
   {
@@ -965,7 +965,7 @@
     "leaf": "input-output",
     "q": {
       "en": "A word-arrangement machine arranges words in alphabetical order, one word per step. Input: red, blue, green, black, white. What is Step 2?",
-      "as": "শব্দ সজোৱা যন্ত্ৰই শব্দবোৰ বৰ্ণানুক্ৰমে একোটা কৰি সজায়। ইনপুট: red, blue, green, black, white। ধাপ ২ কি?"
+      "as": "শব্দ সজোৱা যন্ত্ৰই শব্দবোৰ বৰ্ণানুক্ৰমে একোটা কৰি সজায়। ইনপুট: red, blue, green, black, white। ধাপ 2 কি?"
     },
     "options": [
       {
@@ -988,7 +988,7 @@
     "correct": 1,
     "explanation": {
       "en": "Step 2: black, blue, green, red, white.",
-      "as": "ধাপ ২: black, blue, green, red, white।"
+      "as": "ধাপ 2: black, blue, green, red, white।"
     }
   },
   {
@@ -996,7 +996,7 @@
     "leaf": "input-output",
     "q": {
       "en": "A word-arrangement machine arranges words in alphabetical order, one word per step. Input: red, blue, green, black, white. What is Step 3?",
-      "as": "শব্দ সজোৱা যন্ত্ৰই শব্দবোৰ বৰ্ণানুক্ৰমে একোটা কৰি সজায়। ইনপুট: red, blue, green, black, white। ধাপ ৩ কি?"
+      "as": "শব্দ সজোৱা যন্ত্ৰই শব্দবোৰ বৰ্ণানুক্ৰমে একোটা কৰি সজায়। ইনপুট: red, blue, green, black, white। ধাপ 3 কি?"
     },
     "options": [
       {
@@ -1019,7 +1019,7 @@
     "correct": 2,
     "explanation": {
       "en": "Step 3: black, blue, green, red, white.",
-      "as": "ধাপ ৩: black, blue, green, red, white।"
+      "as": "ধাপ 3: black, blue, green, red, white।"
     }
   },
   {
@@ -1027,30 +1027,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 22 58 14 76 41. What is Step 2?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 22 58 14 76 41। ধাপ ২ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 22 58 14 76 41। ধাপ 2 কি?"
     },
     "options": [
       {
         "en": "14 22 41 76 58",
-        "as": "১৪ ২২ ৪১ ৭৬ ৫৮"
+        "as": "14 22 41 76 58"
       },
       {
         "en": "14 58 22 76 41",
-        "as": "১৪ ৫৮ ২২ ৭৬ ৪১"
+        "as": "14 58 22 76 41"
       },
       {
         "en": "14 22 41 58 76",
-        "as": "১৪ ২২ ৪১ ৫৮ ৭৬"
+        "as": "14 22 41 58 76"
       },
       {
         "en": "14 22 58 76 41",
-        "as": "১৪ ২২ ৫৮ ৭৬ ৪১"
+        "as": "14 22 58 76 41"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Step 2: 14 22 58 76 41.",
-      "as": "ধাপ ২: 14 22 58 76 41।"
+      "as": "ধাপ 2: 14 22 58 76 41।"
     }
   },
   {
@@ -1058,30 +1058,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 22 58 14 76 41. What is Step 3?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 22 58 14 76 41। ধাপ ৩ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 22 58 14 76 41। ধাপ 3 কি?"
     },
     "options": [
       {
         "en": "14 22 41 76 58",
-        "as": "১৪ ২২ ৪১ ৭৬ ৫৮"
+        "as": "14 22 41 76 58"
       },
       {
         "en": "14 22 41 58 76",
-        "as": "১৪ ২২ ৪১ ৫৮ ৭৬"
+        "as": "14 22 41 58 76"
       },
       {
         "en": "14 22 58 76 41",
-        "as": "১৪ ২২ ৫৮ ৭৬ ৪১"
+        "as": "14 22 58 76 41"
       },
       {
         "en": "22 58 14 76 41",
-        "as": "২২ ৫৮ ১৪ ৭৬ ৪১"
+        "as": "22 58 14 76 41"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Step 3: 14 22 41 76 58.",
-      "as": "ধাপ ৩: 14 22 41 76 58।"
+      "as": "ধাপ 3: 14 22 41 76 58।"
     }
   },
   {
@@ -1089,24 +1089,24 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 22 58 14 76 41. What is Step 1?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 22 58 14 76 41। ধাপ ১ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 22 58 14 76 41। ধাপ 1 কি?"
     },
     "options": [
       {
         "en": "14 58 22 76 41",
-        "as": "১৪ ৫৮ ২২ ৭৬ ৪১"
+        "as": "14 58 22 76 41"
       },
       {
         "en": "14 22 58 76 41",
-        "as": "১৪ ২২ ৫৮ ৭৬ ৪১"
+        "as": "14 22 58 76 41"
       },
       {
         "en": "22 58 14 76 41",
-        "as": "২২ ৫৮ ১৪ ৭৬ ৪১"
+        "as": "22 58 14 76 41"
       },
       {
         "en": "14 22 41 76 58",
-        "as": "১৪ ২২ ৪১ ৭৬ ৫৮"
+        "as": "14 22 41 76 58"
       }
     ],
     "correct": 0,
@@ -1125,19 +1125,19 @@
     "options": [
       {
         "en": "76 58 41 22 14",
-        "as": "৭৬ ৫৮ ৪১ ২২ ১৪"
+        "as": "76 58 41 22 14"
       },
       {
         "en": "14 22 41 58 76",
-        "as": "১৪ ২২ ৪১ ৫৮ ৭৬"
+        "as": "14 22 41 58 76"
       },
       {
         "en": "14 58 22 76 41",
-        "as": "১৪ ৫৮ ২২ ৭৬ ৪১"
+        "as": "14 58 22 76 41"
       },
       {
         "en": "14 22 58 76 41",
-        "as": "১৪ ২২ ৫৮ ৭৬ ৪১"
+        "as": "14 22 58 76 41"
       }
     ],
     "correct": 1,
@@ -1151,30 +1151,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 63 27 85 39 12. What is Step 2?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 63 27 85 39 12। ধাপ ২ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 63 27 85 39 12। ধাপ 2 কি?"
     },
     "options": [
       {
         "en": "12 27 39 85 63",
-        "as": "১২ ২৭ ৩৯ ৮৫ ৬৩"
+        "as": "12 27 39 85 63"
       },
       {
         "en": "12 27 39 63 85",
-        "as": "১২ ২৭ ৩৯ ৬৩ ৮৫"
+        "as": "12 27 39 63 85"
       },
       {
         "en": "12 27 85 39 63",
-        "as": "১২ ২৭ ৮৫ ৩৯ ৬৩"
+        "as": "12 27 85 39 63"
       },
       {
         "en": "63 27 85 39 12",
-        "as": "৬৩ ২৭ ৮৫ ৩৯ ১২"
+        "as": "63 27 85 39 12"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Step 2: 12 27 85 39 63.",
-      "as": "ধাপ ২: 12 27 85 39 63।"
+      "as": "ধাপ 2: 12 27 85 39 63।"
     }
   },
   {
@@ -1182,30 +1182,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 63 27 85 39 12. What is Step 3?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 63 27 85 39 12। ধাপ ৩ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 63 27 85 39 12। ধাপ 3 কি?"
     },
     "options": [
       {
         "en": "12 27 39 63 85",
-        "as": "১২ ২৭ ৩৯ ৬৩ ৮৫"
+        "as": "12 27 39 63 85"
       },
       {
         "en": "12 27 85 39 63",
-        "as": "১২ ২৭ ৮৫ ৩৯ ৬৩"
+        "as": "12 27 85 39 63"
       },
       {
         "en": "63 27 85 39 12",
-        "as": "৬৩ ২৭ ৮৫ ৩৯ ১২"
+        "as": "63 27 85 39 12"
       },
       {
         "en": "12 27 39 85 63",
-        "as": "১২ ২৭ ৩৯ ৮৫ ৬৩"
+        "as": "12 27 39 85 63"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Step 3: 12 27 39 85 63.",
-      "as": "ধাপ ৩: 12 27 39 85 63।"
+      "as": "ধাপ 3: 12 27 39 85 63।"
     }
   },
   {
@@ -1213,24 +1213,24 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 63 27 85 39 12. What is Step 1?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 63 27 85 39 12। ধাপ ১ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 63 27 85 39 12। ধাপ 1 কি?"
     },
     "options": [
       {
         "en": "63 27 85 39 12",
-        "as": "৬৩ ২৭ ৮৫ ৩৯ ১২"
+        "as": "63 27 85 39 12"
       },
       {
         "en": "12 27 39 85 63",
-        "as": "১২ ২৭ ৩৯ ৮৫ ৬৩"
+        "as": "12 27 39 85 63"
       },
       {
         "en": "12 27 85 39 63",
-        "as": "১২ ২৭ ৮৫ ৩৯ ৬৩"
+        "as": "12 27 85 39 63"
       },
       {
         "en": "85 63 39 27 12",
-        "as": "৮৫ ৬৩ ৩৯ ২৭ ১২"
+        "as": "85 63 39 27 12"
       }
     ],
     "correct": 2,
@@ -1249,19 +1249,19 @@
     "options": [
       {
         "en": "85 63 39 27 12",
-        "as": "৮৫ ৬৩ ৩৯ ২৭ ১২"
+        "as": "85 63 39 27 12"
       },
       {
         "en": "12 27 39 63 85",
-        "as": "১২ ২৭ ৩৯ ৬৩ ৮৫"
+        "as": "12 27 39 63 85"
       },
       {
         "en": "12 27 85 39 63",
-        "as": "১২ ২৭ ৮৫ ৩৯ ৬৩"
+        "as": "12 27 85 39 63"
       },
       {
         "en": "63 27 85 39 12",
-        "as": "৬৩ ২৭ ৮৫ ৩৯ ১২"
+        "as": "63 27 85 39 12"
       }
     ],
     "correct": 1,
@@ -1275,30 +1275,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 48 19 66 32 74. What is Step 2?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 48 19 66 32 74। ধাপ ২ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 48 19 66 32 74। ধাপ 2 কি?"
     },
     "options": [
       {
         "en": "19 32 66 48 74",
-        "as": "১৯ ৩২ ৬৬ ৪৮ ৭৪"
+        "as": "19 32 66 48 74"
       },
       {
         "en": "19 32 48 66 74",
-        "as": "১৯ ৩২ ৪৮ ৬৬ ৭৪"
+        "as": "19 32 48 66 74"
       },
       {
         "en": "19 48 66 32 74",
-        "as": "১৯ ৪৮ ৬৬ ৩২ ৭৪"
+        "as": "19 48 66 32 74"
       },
       {
         "en": "48 19 66 32 74",
-        "as": "৪৮ ১৯ ৬৬ ৩২ ৭৪"
+        "as": "48 19 66 32 74"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Step 2: 19 32 66 48 74.",
-      "as": "ধাপ ২: 19 32 66 48 74।"
+      "as": "ধাপ 2: 19 32 66 48 74।"
     }
   },
   {
@@ -1306,30 +1306,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 48 19 66 32 74. What is Step 3?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 48 19 66 32 74। ধাপ ৩ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 48 19 66 32 74। ধাপ 3 কি?"
     },
     "options": [
       {
         "en": "19 32 66 48 74",
-        "as": "১৯ ৩২ ৬৬ ৪৮ ৭৪"
+        "as": "19 32 66 48 74"
       },
       {
         "en": "48 19 66 32 74",
-        "as": "৪৮ ১৯ ৬৬ ৩২ ৭৪"
+        "as": "48 19 66 32 74"
       },
       {
         "en": "74 66 48 32 19",
-        "as": "৭৪ ৬৬ ৪৮ ৩২ ১৯"
+        "as": "74 66 48 32 19"
       },
       {
         "en": "19 32 48 66 74",
-        "as": "১৯ ৩২ ৪৮ ৬৬ ৭৪"
+        "as": "19 32 48 66 74"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Step 3: 19 32 48 66 74.",
-      "as": "ধাপ ৩: 19 32 48 66 74।"
+      "as": "ধাপ 3: 19 32 48 66 74।"
     }
   },
   {
@@ -1337,24 +1337,24 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 48 19 66 32 74. What is Step 1?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 48 19 66 32 74। ধাপ ১ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 48 19 66 32 74। ধাপ 1 কি?"
     },
     "options": [
       {
         "en": "19 32 66 48 74",
-        "as": "১৯ ৩২ ৬৬ ৪৮ ৭৪"
+        "as": "19 32 66 48 74"
       },
       {
         "en": "19 48 66 32 74",
-        "as": "১৯ ৪৮ ৬৬ ৩২ ৭৪"
+        "as": "19 48 66 32 74"
       },
       {
         "en": "48 19 66 32 74",
-        "as": "৪৮ ১৯ ৬৬ ৩২ ৭৪"
+        "as": "48 19 66 32 74"
       },
       {
         "en": "19 32 48 66 74",
-        "as": "১৯ ৩২ ৪৮ ৬৬ ৭৪"
+        "as": "19 32 48 66 74"
       }
     ],
     "correct": 1,
@@ -1373,19 +1373,19 @@
     "options": [
       {
         "en": "74 66 48 32 19",
-        "as": "৭৪ ৬৬ ৪৮ ৩২ ১৯"
+        "as": "74 66 48 32 19"
       },
       {
         "en": "19 48 66 32 74",
-        "as": "১৯ ৪৮ ৬৬ ৩২ ৭৪"
+        "as": "19 48 66 32 74"
       },
       {
         "en": "19 32 48 66 74",
-        "as": "১৯ ৩২ ৪৮ ৬৬ ৭৪"
+        "as": "19 32 48 66 74"
       },
       {
         "en": "19 32 66 48 74",
-        "as": "১৯ ৩২ ৬৬ ৪৮ ৭৪"
+        "as": "19 32 66 48 74"
       }
     ],
     "correct": 2,
@@ -1399,30 +1399,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 36 81 24 59 15. What is Step 2?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 36 81 24 59 15। ধাপ ২ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 36 81 24 59 15। ধাপ 2 কি?"
     },
     "options": [
       {
         "en": "15 24 36 59 81",
-        "as": "১৫ ২৪ ৩৬ ৫৯ ৮১"
+        "as": "15 24 36 59 81"
       },
       {
         "en": "15 81 24 59 36",
-        "as": "১৫ ৮১ ২৪ ৫৯ ৩৬"
+        "as": "15 81 24 59 36"
       },
       {
         "en": "36 81 24 59 15",
-        "as": "৩৬ ৮১ ২৪ ৫৯ ১৫"
+        "as": "36 81 24 59 15"
       },
       {
         "en": "15 24 81 59 36",
-        "as": "১৫ ২৪ ৮১ ৫৯ ৩৬"
+        "as": "15 24 81 59 36"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Step 2: 15 24 81 59 36.",
-      "as": "ধাপ ২: 15 24 81 59 36।"
+      "as": "ধাপ 2: 15 24 81 59 36।"
     }
   },
   {
@@ -1430,30 +1430,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 36 81 24 59 15. What is Step 3?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 36 81 24 59 15। ধাপ ৩ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 36 81 24 59 15। ধাপ 3 কি?"
     },
     "options": [
       {
         "en": "15 24 36 59 81",
-        "as": "১৫ ২৪ ৩৬ ৫৯ ৮১"
+        "as": "15 24 36 59 81"
       },
       {
         "en": "15 24 81 59 36",
-        "as": "১৫ ২৪ ৮১ ৫৯ ৩৬"
+        "as": "15 24 81 59 36"
       },
       {
         "en": "36 81 24 59 15",
-        "as": "৩৬ ৮১ ২৪ ৫৯ ১৫"
+        "as": "36 81 24 59 15"
       },
       {
         "en": "81 59 36 24 15",
-        "as": "৮১ ৫৯ ৩৬ ২৪ ১৫"
+        "as": "81 59 36 24 15"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Step 3: 15 24 36 59 81.",
-      "as": "ধাপ ৩: 15 24 36 59 81।"
+      "as": "ধাপ 3: 15 24 36 59 81।"
     }
   },
   {
@@ -1461,24 +1461,24 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 36 81 24 59 15. What is Step 1?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 36 81 24 59 15। ধাপ ১ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 36 81 24 59 15। ধাপ 1 কি?"
     },
     "options": [
       {
         "en": "15 81 24 59 36",
-        "as": "১৫ ৮১ ২৪ ৫৯ ৩৬"
+        "as": "15 81 24 59 36"
       },
       {
         "en": "15 24 81 59 36",
-        "as": "১৫ ২৪ ৮১ ৫৯ ৩৬"
+        "as": "15 24 81 59 36"
       },
       {
         "en": "36 81 24 59 15",
-        "as": "৩৬ ৮১ ২৪ ৫৯ ১৫"
+        "as": "36 81 24 59 15"
       },
       {
         "en": "15 24 36 59 81",
-        "as": "১৫ ২৪ ৩৬ ৫৯ ৮১"
+        "as": "15 24 36 59 81"
       }
     ],
     "correct": 0,
@@ -1497,19 +1497,19 @@
     "options": [
       {
         "en": "81 59 36 24 15",
-        "as": "৮১ ৫৯ ৩৬ ২৪ ১৫"
+        "as": "81 59 36 24 15"
       },
       {
         "en": "15 24 36 59 81",
-        "as": "১৫ ২৪ ৩৬ ৫৯ ৮১"
+        "as": "15 24 36 59 81"
       },
       {
         "en": "15 81 24 59 36",
-        "as": "১৫ ৮১ ২৪ ৫৯ ৩৬"
+        "as": "15 81 24 59 36"
       },
       {
         "en": "15 24 81 59 36",
-        "as": "১৫ ২৪ ৮১ ৫৯ ৩৬"
+        "as": "15 24 81 59 36"
       }
     ],
     "correct": 1,
@@ -1523,30 +1523,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 71 44 28 63 17. What is Step 2?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 71 44 28 63 17। ধাপ ২ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 71 44 28 63 17। ধাপ 2 কি?"
     },
     "options": [
       {
         "en": "17 44 28 63 71",
-        "as": "১৭ ৪৪ ২৮ ৬৩ ৭১"
+        "as": "17 44 28 63 71"
       },
       {
         "en": "71 44 28 63 17",
-        "as": "৭১ ৪৪ ২৮ ৬৩ ১৭"
+        "as": "71 44 28 63 17"
       },
       {
         "en": "17 28 44 63 71",
-        "as": "১৭ ২৮ ৪৪ ৬৩ ৭১"
+        "as": "17 28 44 63 71"
       },
       {
         "en": "71 63 44 28 17",
-        "as": "৭১ ৬৩ ৪৪ ২৮ ১৭"
+        "as": "71 63 44 28 17"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Step 2: 17 28 44 63 71.",
-      "as": "ধাপ ২: 17 28 44 63 71।"
+      "as": "ধাপ 2: 17 28 44 63 71।"
     }
   },
   {
@@ -1554,30 +1554,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 71 44 28 63 17. What is Step 3?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 71 44 28 63 17। ধাপ ৩ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 71 44 28 63 17। ধাপ 3 কি?"
     },
     "options": [
       {
         "en": "71 44 28 63 17",
-        "as": "৭১ ৪৪ ২৮ ৬৩ ১৭"
+        "as": "71 44 28 63 17"
       },
       {
         "en": "71 63 44 28 17",
-        "as": "৭১ ৬৩ ৪৪ ২৮ ১৭"
+        "as": "71 63 44 28 17"
       },
       {
         "en": "28 17 44 63 71",
-        "as": "২৮ ১৭ ৪৪ ৬৩ ৭১"
+        "as": "28 17 44 63 71"
       },
       {
         "en": "17 28 44 63 71",
-        "as": "১৭ ২৮ ৪৪ ৬৩ ৭১"
+        "as": "17 28 44 63 71"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Step 3: 17 28 44 63 71.",
-      "as": "ধাপ ৩: 17 28 44 63 71।"
+      "as": "ধাপ 3: 17 28 44 63 71।"
     }
   },
   {
@@ -1585,24 +1585,24 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 71 44 28 63 17. What is Step 1?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 71 44 28 63 17। ধাপ ১ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 71 44 28 63 17। ধাপ 1 কি?"
     },
     "options": [
       {
         "en": "17 28 44 63 71",
-        "as": "১৭ ২৮ ৪৪ ৬৩ ৭১"
+        "as": "17 28 44 63 71"
       },
       {
         "en": "71 44 28 63 17",
-        "as": "৭১ ৪৪ ২৮ ৬৩ ১৭"
+        "as": "71 44 28 63 17"
       },
       {
         "en": "17 44 28 63 71",
-        "as": "১৭ ৪৪ ২৮ ৬৩ ৭১"
+        "as": "17 44 28 63 71"
       },
       {
         "en": "71 63 44 28 17",
-        "as": "৭১ ৬৩ ৪৪ ২৮ ১৭"
+        "as": "71 63 44 28 17"
       }
     ],
     "correct": 2,
@@ -1621,19 +1621,19 @@
     "options": [
       {
         "en": "71 63 44 28 17",
-        "as": "৭১ ৬৩ ৪৪ ২৮ ১৭"
+        "as": "71 63 44 28 17"
       },
       {
         "en": "17 28 44 63 71",
-        "as": "১৭ ২৮ ৪৪ ৬৩ ৭১"
+        "as": "17 28 44 63 71"
       },
       {
         "en": "17 44 28 63 71",
-        "as": "১৭ ৪৪ ২৮ ৬৩ ৭১"
+        "as": "17 44 28 63 71"
       },
       {
         "en": "71 44 28 63 17",
-        "as": "৭১ ৪৪ ২৮ ৬৩ ১৭"
+        "as": "71 44 28 63 17"
       }
     ],
     "correct": 1,
@@ -1647,30 +1647,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 53 16 87 42 69. What is Step 2?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 53 16 87 42 69। ধাপ ২ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 53 16 87 42 69। ধাপ 2 কি?"
     },
     "options": [
       {
         "en": "16 42 87 53 69",
-        "as": "১৬ ৪২ ৮৭ ৫৩ ৬৯"
+        "as": "16 42 87 53 69"
       },
       {
         "en": "16 42 53 87 69",
-        "as": "১৬ ৪২ ৫৩ ৮৭ ৬৯"
+        "as": "16 42 53 87 69"
       },
       {
         "en": "16 53 87 42 69",
-        "as": "১৬ ৫৩ ৮৭ ৪২ ৬৯"
+        "as": "16 53 87 42 69"
       },
       {
         "en": "16 42 53 69 87",
-        "as": "১৬ ৪২ ৫৩ ৬৯ ৮৭"
+        "as": "16 42 53 69 87"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Step 2: 16 42 87 53 69.",
-      "as": "ধাপ ২: 16 42 87 53 69।"
+      "as": "ধাপ 2: 16 42 87 53 69।"
     }
   },
   {
@@ -1678,30 +1678,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 53 16 87 42 69. What is Step 3?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 53 16 87 42 69। ধাপ ৩ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 53 16 87 42 69। ধাপ 3 কি?"
     },
     "options": [
       {
         "en": "16 42 53 69 87",
-        "as": "১৬ ৪২ ৫৩ ৬৯ ৮৭"
+        "as": "16 42 53 69 87"
       },
       {
         "en": "16 42 87 53 69",
-        "as": "১৬ ৪২ ৮৭ ৫৩ ৬৯"
+        "as": "16 42 87 53 69"
       },
       {
         "en": "53 16 87 42 69",
-        "as": "৫৩ ১৬ ৮৭ ৪২ ৬৯"
+        "as": "53 16 87 42 69"
       },
       {
         "en": "16 42 53 87 69",
-        "as": "১৬ ৪২ ৫৩ ৮৭ ৬৯"
+        "as": "16 42 53 87 69"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Step 3: 16 42 53 87 69.",
-      "as": "ধাপ ৩: 16 42 53 87 69।"
+      "as": "ধাপ 3: 16 42 53 87 69।"
     }
   },
   {
@@ -1709,24 +1709,24 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 53 16 87 42 69. What is Step 1?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 53 16 87 42 69। ধাপ ১ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 53 16 87 42 69। ধাপ 1 কি?"
     },
     "options": [
       {
         "en": "16 42 87 53 69",
-        "as": "১৬ ৪২ ৮৭ ৫৩ ৬৯"
+        "as": "16 42 87 53 69"
       },
       {
         "en": "16 53 87 42 69",
-        "as": "১৬ ৫৩ ৮৭ ৪২ ৬৯"
+        "as": "16 53 87 42 69"
       },
       {
         "en": "53 16 87 42 69",
-        "as": "৫৩ ১৬ ৮৭ ৪২ ৬৯"
+        "as": "53 16 87 42 69"
       },
       {
         "en": "16 42 53 87 69",
-        "as": "১৬ ৪২ ৫৩ ৮৭ ৬৯"
+        "as": "16 42 53 87 69"
       }
     ],
     "correct": 1,
@@ -1745,19 +1745,19 @@
     "options": [
       {
         "en": "87 69 53 42 16",
-        "as": "৮৭ ৬৯ ৫৩ ৪২ ১৬"
+        "as": "87 69 53 42 16"
       },
       {
         "en": "16 53 87 42 69",
-        "as": "১৬ ৫৩ ৮৭ ৪২ ৬৯"
+        "as": "16 53 87 42 69"
       },
       {
         "en": "16 42 53 69 87",
-        "as": "১৬ ৪২ ৫৩ ৬৯ ৮৭"
+        "as": "16 42 53 69 87"
       },
       {
         "en": "16 42 87 53 69",
-        "as": "১৬ ৪২ ৮৭ ৫৩ ৬৯"
+        "as": "16 42 87 53 69"
       }
     ],
     "correct": 2,
@@ -1771,30 +1771,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 29 64 38 91 55. What is Step 2?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 29 64 38 91 55। ধাপ ২ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 29 64 38 91 55। ধাপ 2 কি?"
     },
     "options": [
       {
         "en": "29 38 55 91 64",
-        "as": "২৯ ৩৮ ৫৫ ৯১ ৬৪"
+        "as": "29 38 55 91 64"
       },
       {
         "en": "29 64 38 91 55",
-        "as": "২৯ ৬৪ ৩৮ ৯১ ৫৫"
+        "as": "29 64 38 91 55"
       },
       {
         "en": "29 38 55 64 91",
-        "as": "২৯ ৩৮ ৫৫ ৬৪ ৯১"
+        "as": "29 38 55 64 91"
       },
       {
         "en": "29 38 64 91 55",
-        "as": "২৯ ৩৮ ৬৪ ৯১ ৫৫"
+        "as": "29 38 64 91 55"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Step 2: 29 38 64 91 55.",
-      "as": "ধাপ ২: 29 38 64 91 55।"
+      "as": "ধাপ 2: 29 38 64 91 55।"
     }
   },
   {
@@ -1802,30 +1802,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 29 64 38 91 55. What is Step 3?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 29 64 38 91 55। ধাপ ৩ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 29 64 38 91 55। ধাপ 3 কি?"
     },
     "options": [
       {
         "en": "29 38 55 91 64",
-        "as": "২৯ ৩৮ ৫৫ ৯১ ৬৪"
+        "as": "29 38 55 91 64"
       },
       {
         "en": "29 38 55 64 91",
-        "as": "২৯ ৩৮ ৫৫ ৬৪ ৯১"
+        "as": "29 38 55 64 91"
       },
       {
         "en": "29 38 64 91 55",
-        "as": "২৯ ৩৮ ৬৪ ৯১ ৫৫"
+        "as": "29 38 64 91 55"
       },
       {
         "en": "29 64 38 91 55",
-        "as": "২৯ ৬৪ ৩৮ ৯১ ৫৫"
+        "as": "29 64 38 91 55"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Step 3: 29 38 55 91 64.",
-      "as": "ধাপ ৩: 29 38 55 91 64।"
+      "as": "ধাপ 3: 29 38 55 91 64।"
     }
   },
   {
@@ -1833,24 +1833,24 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 29 64 38 91 55. What is Step 1?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 29 64 38 91 55। ধাপ ১ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 29 64 38 91 55। ধাপ 1 কি?"
     },
     "options": [
       {
         "en": "29 64 38 91 55",
-        "as": "২৯ ৬৪ ৩৮ ৯১ ৫৫"
+        "as": "29 64 38 91 55"
       },
       {
         "en": "29 38 64 91 55",
-        "as": "২৯ ৩৮ ৬৪ ৯১ ৫৫"
+        "as": "29 38 64 91 55"
       },
       {
         "en": "29 38 55 91 64",
-        "as": "২৯ ৩৮ ৫৫ ৯১ ৬৪"
+        "as": "29 38 55 91 64"
       },
       {
         "en": "91 64 55 38 29",
-        "as": "৯১ ৬৪ ৫৫ ৩৮ ২৯"
+        "as": "91 64 55 38 29"
       }
     ],
     "correct": 0,
@@ -1869,19 +1869,19 @@
     "options": [
       {
         "en": "91 64 55 38 29",
-        "as": "৯১ ৬৪ ৫৫ ৩৮ ২৯"
+        "as": "91 64 55 38 29"
       },
       {
         "en": "29 38 55 64 91",
-        "as": "২৯ ৩৮ ৫৫ ৬৪ ৯১"
+        "as": "29 38 55 64 91"
       },
       {
         "en": "29 64 38 91 55",
-        "as": "২৯ ৬৪ ৩৮ ৯১ ৫৫"
+        "as": "29 64 38 91 55"
       },
       {
         "en": "29 38 64 91 55",
-        "as": "২৯ ৩৮ ৬৪ ৯১ ৫৫"
+        "as": "29 38 64 91 55"
       }
     ],
     "correct": 1,
@@ -1895,30 +1895,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 82 47 13 68 34. What is Step 2?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 82 47 13 68 34। ধাপ ২ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 82 47 13 68 34। ধাপ 2 কি?"
     },
     "options": [
       {
         "en": "13 34 47 68 82",
-        "as": "১৩ ৩৪ ৪৭ ৬৮ ৮২"
+        "as": "13 34 47 68 82"
       },
       {
         "en": "13 47 82 68 34",
-        "as": "১৩ ৪৭ ৮২ ৬৮ ৩৪"
+        "as": "13 47 82 68 34"
       },
       {
         "en": "13 34 82 68 47",
-        "as": "১৩ ৩৪ ৮২ ৬৮ ৪৭"
+        "as": "13 34 82 68 47"
       },
       {
         "en": "82 47 13 68 34",
-        "as": "৮২ ৪৭ ১৩ ৬৮ ৩৪"
+        "as": "82 47 13 68 34"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Step 2: 13 34 82 68 47.",
-      "as": "ধাপ ২: 13 34 82 68 47।"
+      "as": "ধাপ 2: 13 34 82 68 47।"
     }
   },
   {
@@ -1926,30 +1926,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 82 47 13 68 34. What is Step 3?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 82 47 13 68 34। ধাপ ৩ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 82 47 13 68 34। ধাপ 3 কি?"
     },
     "options": [
       {
         "en": "13 34 82 68 47",
-        "as": "১৩ ৩৪ ৮২ ৬৮ ৪৭"
+        "as": "13 34 82 68 47"
       },
       {
         "en": "82 47 13 68 34",
-        "as": "৮২ ৪৭ ১৩ ৬৮ ৩৪"
+        "as": "82 47 13 68 34"
       },
       {
         "en": "82 68 47 34 13",
-        "as": "৮২ ৬৮ ৪৭ ৩৪ ১৩"
+        "as": "82 68 47 34 13"
       },
       {
         "en": "13 34 47 68 82",
-        "as": "১৩ ৩৪ ৪৭ ৬৮ ৮২"
+        "as": "13 34 47 68 82"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Step 3: 13 34 47 68 82.",
-      "as": "ধাপ ৩: 13 34 47 68 82।"
+      "as": "ধাপ 3: 13 34 47 68 82।"
     }
   },
   {
@@ -1957,24 +1957,24 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 82 47 13 68 34. What is Step 1?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 82 47 13 68 34। ধাপ ১ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 82 47 13 68 34। ধাপ 1 কি?"
     },
     "options": [
       {
         "en": "13 34 82 68 47",
-        "as": "১৩ ৩৪ ৮২ ৬৮ ৪৭"
+        "as": "13 34 82 68 47"
       },
       {
         "en": "82 47 13 68 34",
-        "as": "৮২ ৪৭ ১৩ ৬৮ ৩৪"
+        "as": "82 47 13 68 34"
       },
       {
         "en": "13 47 82 68 34",
-        "as": "১৩ ৪৭ ৮২ ৬৮ ৩৪"
+        "as": "13 47 82 68 34"
       },
       {
         "en": "13 34 47 68 82",
-        "as": "১৩ ৩৪ ৪৭ ৬৮ ৮২"
+        "as": "13 34 47 68 82"
       }
     ],
     "correct": 2,
@@ -1993,19 +1993,19 @@
     "options": [
       {
         "en": "82 68 47 34 13",
-        "as": "৮২ ৬৮ ৪৭ ৩৪ ১৩"
+        "as": "82 68 47 34 13"
       },
       {
         "en": "13 34 47 68 82",
-        "as": "১৩ ৩৪ ৪৭ ৬৮ ৮২"
+        "as": "13 34 47 68 82"
       },
       {
         "en": "13 47 82 68 34",
-        "as": "১৩ ৪৭ ৮২ ৬৮ ৩৪"
+        "as": "13 47 82 68 34"
       },
       {
         "en": "13 34 82 68 47",
-        "as": "১৩ ৩৪ ৮২ ৬৮ ৪৭"
+        "as": "13 34 82 68 47"
       }
     ],
     "correct": 1,
@@ -2019,30 +2019,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in descending order, one number per step. Input: 22 58 14 76 41. What is Step 3?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি অধঃক্ৰমত সজায়। ইনপুট: 22 58 14 76 41। ধাপ ৩ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি অধঃক্ৰমত সজায়। ইনপুট: 22 58 14 76 41। ধাপ 3 কি?"
     },
     "options": [
       {
         "en": "76 58 41 22 14",
-        "as": "৭৬ ৫৮ ৪১ ২২ ১৪"
+        "as": "76 58 41 22 14"
       },
       {
         "en": "76 58 14 22 41",
-        "as": "৭৬ ৫৮ ১৪ ২২ ৪১"
+        "as": "76 58 14 22 41"
       },
       {
         "en": "22 58 14 76 41",
-        "as": "২২ ৫৮ ১৪ ৭৬ ৪১"
+        "as": "22 58 14 76 41"
       },
       {
         "en": "14 22 41 58 76",
-        "as": "১৪ ২২ ৪১ ৫৮ ৭৬"
+        "as": "14 22 41 58 76"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Step 3: 76 58 41 22 14.",
-      "as": "ধাপ ৩: 76 58 41 22 14।"
+      "as": "ধাপ 3: 76 58 41 22 14।"
     }
   },
   {
@@ -2050,30 +2050,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in descending order, one number per step. Input: 63 27 85 39 12. What is Step 3?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি অধঃক্ৰমত সজায়। ইনপুট: 63 27 85 39 12। ধাপ ৩ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি অধঃক্ৰমত সজায়। ইনপুট: 63 27 85 39 12। ধাপ 3 কি?"
     },
     "options": [
       {
         "en": "85 63 27 39 12",
-        "as": "৮৫ ৬৩ ২৭ ৩৯ ১২"
+        "as": "85 63 27 39 12"
       },
       {
         "en": "85 27 63 39 12",
-        "as": "৮৫ ২৭ ৬৩ ৩৯ ১২"
+        "as": "85 27 63 39 12"
       },
       {
         "en": "63 27 85 39 12",
-        "as": "৬৩ ২৭ ৮৫ ৩৯ ১২"
+        "as": "63 27 85 39 12"
       },
       {
         "en": "85 63 39 27 12",
-        "as": "৮৫ ৬৩ ৩৯ ২৭ ১২"
+        "as": "85 63 39 27 12"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Step 3: 85 63 39 27 12.",
-      "as": "ধাপ ৩: 85 63 39 27 12।"
+      "as": "ধাপ 3: 85 63 39 27 12।"
     }
   },
   {
@@ -2081,30 +2081,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in descending order, one number per step. Input: 48 19 66 32 74. What is Step 3?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি অধঃক্ৰমত সজায়। ইনপুট: 48 19 66 32 74। ধাপ ৩ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি অধঃক্ৰমত সজায়। ইনপুট: 48 19 66 32 74। ধাপ 3 কি?"
     },
     "options": [
       {
         "en": "74 66 19 32 48",
-        "as": "৭৪ ৬৬ ১৯ ৩২ ৪৮"
+        "as": "74 66 19 32 48"
       },
       {
         "en": "74 66 48 32 19",
-        "as": "৭৪ ৬৬ ৪৮ ৩২ ১৯"
+        "as": "74 66 48 32 19"
       },
       {
         "en": "74 19 66 32 48",
-        "as": "৭৪ ১৯ ৬৬ ৩২ ৪৮"
+        "as": "74 19 66 32 48"
       },
       {
         "en": "48 19 66 32 74",
-        "as": "৪৮ ১৯ ৬৬ ৩২ ৭৪"
+        "as": "48 19 66 32 74"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Step 3: 74 66 48 32 19.",
-      "as": "ধাপ ৩: 74 66 48 32 19।"
+      "as": "ধাপ 3: 74 66 48 32 19।"
     }
   },
   {
@@ -2112,30 +2112,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in descending order, one number per step. Input: 36 81 24 59 15. What is Step 3?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি অধঃক্ৰমত সজায়। ইনপুট: 36 81 24 59 15। ধাপ ৩ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি অধঃক্ৰমত সজায়। ইনপুট: 36 81 24 59 15। ধাপ 3 কি?"
     },
     "options": [
       {
         "en": "81 59 24 36 15",
-        "as": "৮১ ৫৯ ২৪ ৩৬ ১৫"
+        "as": "81 59 24 36 15"
       },
       {
         "en": "81 36 24 59 15",
-        "as": "৮১ ৩৬ ২৪ ৫৯ ১৫"
+        "as": "81 36 24 59 15"
       },
       {
         "en": "81 59 36 24 15",
-        "as": "৮১ ৫৯ ৩৬ ২৪ ১৫"
+        "as": "81 59 36 24 15"
       },
       {
         "en": "36 81 24 59 15",
-        "as": "৩৬ ৮১ ২৪ ৫৯ ১৫"
+        "as": "36 81 24 59 15"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Step 3: 81 59 36 24 15.",
-      "as": "ধাপ ৩: 81 59 36 24 15।"
+      "as": "ধাপ 3: 81 59 36 24 15।"
     }
   },
   {
@@ -2143,30 +2143,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in descending order, one number per step. Input: 71 44 28 63 17. What is Step 3?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি অধঃক্ৰমত সজায়। ইনপুট: 71 44 28 63 17। ধাপ ৩ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি অধঃক্ৰমত সজায়। ইনপুট: 71 44 28 63 17। ধাপ 3 কি?"
     },
     "options": [
       {
         "en": "71 63 28 44 17",
-        "as": "৭১ ৬৩ ২৮ ৪৪ ১৭"
+        "as": "71 63 28 44 17"
       },
       {
         "en": "71 44 28 63 17",
-        "as": "৭১ ৪৪ ২৮ ৬৩ ১৭"
+        "as": "71 44 28 63 17"
       },
       {
         "en": "17 28 44 63 71",
-        "as": "১৭ ২৮ ৪৪ ৬৩ ৭১"
+        "as": "17 28 44 63 71"
       },
       {
         "en": "71 63 44 28 17",
-        "as": "৭১ ৬৩ ৪৪ ২৮ ১৭"
+        "as": "71 63 44 28 17"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Step 3: 71 63 44 28 17.",
-      "as": "ধাপ ৩: 71 63 44 28 17।"
+      "as": "ধাপ 3: 71 63 44 28 17।"
     }
   },
   {
@@ -2174,7 +2174,7 @@
     "leaf": "input-output",
     "q": {
       "en": "A word-arrangement machine arranges words in alphabetical order, one word per step. Input: cat, dog, ant, fox, hen. What is Step 2?",
-      "as": "শব্দ সজোৱা যন্ত্ৰই শব্দবোৰ বৰ্ণানুক্ৰমে একোটা কৰি সজায়। ইনপুট: cat, dog, ant, fox, hen। ধাপ ২ কি?"
+      "as": "শব্দ সজোৱা যন্ত্ৰই শব্দবোৰ বৰ্ণানুক্ৰমে একোটা কৰি সজায়। ইনপুট: cat, dog, ant, fox, hen। ধাপ 2 কি?"
     },
     "options": [
       {
@@ -2197,7 +2197,7 @@
     "correct": 0,
     "explanation": {
       "en": "Step 2: ant, cat, dog, fox, hen.",
-      "as": "ধাপ ২: ant, cat, dog, fox, hen।"
+      "as": "ধাপ 2: ant, cat, dog, fox, hen।"
     }
   },
   {
@@ -2205,7 +2205,7 @@
     "leaf": "input-output",
     "q": {
       "en": "A word-arrangement machine arranges words in alphabetical order, one word per step. Input: cat, dog, ant, fox, hen. What is Step 3?",
-      "as": "শব্দ সজোৱা যন্ত্ৰই শব্দবোৰ বৰ্ণানুক্ৰমে একোটা কৰি সজায়। ইনপুট: cat, dog, ant, fox, hen। ধাপ ৩ কি?"
+      "as": "শব্দ সজোৱা যন্ত্ৰই শব্দবোৰ বৰ্ণানুক্ৰমে একোটা কৰি সজায়। ইনপুট: cat, dog, ant, fox, hen। ধাপ 3 কি?"
     },
     "options": [
       {
@@ -2228,7 +2228,7 @@
     "correct": 0,
     "explanation": {
       "en": "Step 3: ant, cat, dog, fox, hen.",
-      "as": "ধাপ ৩: ant, cat, dog, fox, hen।"
+      "as": "ধাপ 3: ant, cat, dog, fox, hen।"
     }
   },
   {
@@ -2236,7 +2236,7 @@
     "leaf": "input-output",
     "q": {
       "en": "A word-arrangement machine arranges words in alphabetical order, one word per step. Input: sun, moon, star, sky, sea. What is Step 2?",
-      "as": "শব্দ সজোৱা যন্ত্ৰই শব্দবোৰ বৰ্ণানুক্ৰমে একোটা কৰি সজায়। ইনপুট: sun, moon, star, sky, sea। ধাপ ২ কি?"
+      "as": "শব্দ সজোৱা যন্ত্ৰই শব্দবোৰ বৰ্ণানুক্ৰমে একোটা কৰি সজায়। ইনপুট: sun, moon, star, sky, sea। ধাপ 2 কি?"
     },
     "options": [
       {
@@ -2259,7 +2259,7 @@
     "correct": 1,
     "explanation": {
       "en": "Step 2: moon, sea, star, sky, sun.",
-      "as": "ধাপ ২: moon, sea, star, sky, sun।"
+      "as": "ধাপ 2: moon, sea, star, sky, sun।"
     }
   },
   {
@@ -2267,7 +2267,7 @@
     "leaf": "input-output",
     "q": {
       "en": "A word-arrangement machine arranges words in alphabetical order, one word per step. Input: sun, moon, star, sky, sea. What is Step 3?",
-      "as": "শব্দ সজোৱা যন্ত্ৰই শব্দবোৰ বৰ্ণানুক্ৰমে একোটা কৰি সজায়। ইনপুট: sun, moon, star, sky, sea। ধাপ ৩ কি?"
+      "as": "শব্দ সজোৱা যন্ত্ৰই শব্দবোৰ বৰ্ণানুক্ৰমে একোটা কৰি সজায়। ইনপুট: sun, moon, star, sky, sea। ধাপ 3 কি?"
     },
     "options": [
       {
@@ -2290,7 +2290,7 @@
     "correct": 2,
     "explanation": {
       "en": "Step 3: moon, sea, sky, star, sun.",
-      "as": "ধাপ ৩: moon, sea, sky, star, sun।"
+      "as": "ধাপ 3: moon, sea, sky, star, sun।"
     }
   },
   {
@@ -2298,7 +2298,7 @@
     "leaf": "input-output",
     "q": {
       "en": "A word-arrangement machine arranges words in alphabetical order, one word per step. Input: gold, silver, iron, copper, zinc. What is Step 2?",
-      "as": "শব্দ সজোৱা যন্ত্ৰই শব্দবোৰ বৰ্ণানুক্ৰমে একোটা কৰি সজায়। ইনপুট: gold, silver, iron, copper, zinc। ধাপ ২ কি?"
+      "as": "শব্দ সজোৱা যন্ত্ৰই শব্দবোৰ বৰ্ণানুক্ৰমে একোটা কৰি সজায়। ইনপুট: gold, silver, iron, copper, zinc। ধাপ 2 কি?"
     },
     "options": [
       {
@@ -2321,7 +2321,7 @@
     "correct": 3,
     "explanation": {
       "en": "Step 2: copper, gold, iron, silver, zinc.",
-      "as": "ধাপ ২: copper, gold, iron, silver, zinc।"
+      "as": "ধাপ 2: copper, gold, iron, silver, zinc।"
     }
   },
   {
@@ -2329,7 +2329,7 @@
     "leaf": "input-output",
     "q": {
       "en": "A word-arrangement machine arranges words in alphabetical order, one word per step. Input: gold, silver, iron, copper, zinc. What is Step 3?",
-      "as": "শব্দ সজোৱা যন্ত্ৰই শব্দবোৰ বৰ্ণানুক্ৰমে একোটা কৰি সজায়। ইনপুট: gold, silver, iron, copper, zinc। ধাপ ৩ কি?"
+      "as": "শব্দ সজোৱা যন্ত্ৰই শব্দবোৰ বৰ্ণানুক্ৰমে একোটা কৰি সজায়। ইনপুট: gold, silver, iron, copper, zinc। ধাপ 3 কি?"
     },
     "options": [
       {
@@ -2352,7 +2352,7 @@
     "correct": 2,
     "explanation": {
       "en": "Step 3: copper, gold, iron, silver, zinc.",
-      "as": "ধাপ ৩: copper, gold, iron, silver, zinc।"
+      "as": "ধাপ 3: copper, gold, iron, silver, zinc।"
     }
   },
   {
@@ -2360,7 +2360,7 @@
     "leaf": "input-output",
     "q": {
       "en": "A word-arrangement machine arranges words in alphabetical order, one word per step. Input: one, two, three, four, five. What is Step 2?",
-      "as": "শব্দ সজোৱা যন্ত্ৰই শব্দবোৰ বৰ্ণানুক্ৰমে একোটা কৰি সজায়। ইনপুট: one, two, three, four, five। ধাপ ২ কি?"
+      "as": "শব্দ সজোৱা যন্ত্ৰই শব্দবোৰ বৰ্ণানুক্ৰমে একোটা কৰি সজায়। ইনপুট: one, two, three, four, five। ধাপ 2 কি?"
     },
     "options": [
       {
@@ -2383,7 +2383,7 @@
     "correct": 1,
     "explanation": {
       "en": "Step 2: five, four, three, two, one.",
-      "as": "ধাপ ২: five, four, three, two, one।"
+      "as": "ধাপ 2: five, four, three, two, one।"
     }
   },
   {
@@ -2391,7 +2391,7 @@
     "leaf": "input-output",
     "q": {
       "en": "A word-arrangement machine arranges words in alphabetical order, one word per step. Input: one, two, three, four, five. What is Step 3?",
-      "as": "শব্দ সজোৱা যন্ত্ৰই শব্দবোৰ বৰ্ণানুক্ৰমে একোটা কৰি সজায়। ইনপুট: one, two, three, four, five। ধাপ ৩ কি?"
+      "as": "শব্দ সজোৱা যন্ত্ৰই শব্দবোৰ বৰ্ণানুক্ৰমে একোটা কৰি সজায়। ইনপুট: one, two, three, four, five। ধাপ 3 কি?"
     },
     "options": [
       {
@@ -2414,7 +2414,7 @@
     "correct": 0,
     "explanation": {
       "en": "Step 3: five, four, one, two, three.",
-      "as": "ধাপ ৩: five, four, one, two, three।"
+      "as": "ধাপ 3: five, four, one, two, three।"
     }
   },
   {
@@ -2422,30 +2422,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 22 58 14 76 41. What is Step 4?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 22 58 14 76 41। ধাপ ৪ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 22 58 14 76 41। ধাপ 4 কি?"
     },
     "options": [
       {
         "en": "14 22 41 76 58",
-        "as": "১৪ ২২ ৪১ ৭৬ ৫৮"
+        "as": "14 22 41 76 58"
       },
       {
         "en": "14 22 58 76 41",
-        "as": "১৪ ২২ ৫৮ ৭৬ ৪১"
+        "as": "14 22 58 76 41"
       },
       {
         "en": "22 58 14 76 41",
-        "as": "২২ ৫৮ ১৪ ৭৬ ৪১"
+        "as": "22 58 14 76 41"
       },
       {
         "en": "14 22 41 58 76",
-        "as": "১৪ ২২ ৪১ ৫৮ ৭৬"
+        "as": "14 22 41 58 76"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Step 4: 14 22 41 58 76.",
-      "as": "ধাপ ৪: 14 22 41 58 76।"
+      "as": "ধাপ 4: 14 22 41 58 76।"
     }
   },
   {
@@ -2453,30 +2453,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 63 27 85 39 12. What is Step 4?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 63 27 85 39 12। ধাপ ৪ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 63 27 85 39 12। ধাপ 4 কি?"
     },
     "options": [
       {
         "en": "12 27 39 85 63",
-        "as": "১২ ২৭ ৩৯ ৮৫ ৬৩"
+        "as": "12 27 39 85 63"
       },
       {
         "en": "12 27 39 63 85",
-        "as": "১২ ২৭ ৩৯ ৬৩ ৮৫"
+        "as": "12 27 39 63 85"
       },
       {
         "en": "12 27 85 39 63",
-        "as": "১২ ২৭ ৮৫ ৩৯ ৬৩"
+        "as": "12 27 85 39 63"
       },
       {
         "en": "63 27 85 39 12",
-        "as": "৬৩ ২৭ ৮৫ ৩৯ ১২"
+        "as": "63 27 85 39 12"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Step 4: 12 27 39 63 85.",
-      "as": "ধাপ ৪: 12 27 39 63 85।"
+      "as": "ধাপ 4: 12 27 39 63 85।"
     }
   },
   {
@@ -2484,30 +2484,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 48 19 66 32 74. What is Step 4?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 48 19 66 32 74। ধাপ ৪ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 48 19 66 32 74। ধাপ 4 কি?"
     },
     "options": [
       {
         "en": "19 32 66 48 74",
-        "as": "১৯ ৩২ ৬৬ ৪৮ ৭৪"
+        "as": "19 32 66 48 74"
       },
       {
         "en": "48 19 66 32 74",
-        "as": "৪৮ ১৯ ৬৬ ৩২ ৭৪"
+        "as": "48 19 66 32 74"
       },
       {
         "en": "19 32 48 66 74",
-        "as": "১৯ ৩২ ৪৮ ৬৬ ৭৪"
+        "as": "19 32 48 66 74"
       },
       {
         "en": "32 19 48 66 74",
-        "as": "৩২ ১৯ ৪৮ ৬৬ ৭৪"
+        "as": "32 19 48 66 74"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Step 4: 19 32 48 66 74.",
-      "as": "ধাপ ৪: 19 32 48 66 74।"
+      "as": "ধাপ 4: 19 32 48 66 74।"
     }
   },
   {
@@ -2515,30 +2515,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 36 81 24 59 15. What is Step 4?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 36 81 24 59 15। ধাপ ৪ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 36 81 24 59 15। ধাপ 4 কি?"
     },
     "options": [
       {
         "en": "15 24 81 59 36",
-        "as": "১৫ ২৪ ৮১ ৫৯ ৩৬"
+        "as": "15 24 81 59 36"
       },
       {
         "en": "36 81 24 59 15",
-        "as": "৩৬ ৮১ ২৪ ৫৯ ১৫"
+        "as": "36 81 24 59 15"
       },
       {
         "en": "24 15 36 59 81",
-        "as": "২৪ ১৫ ৩৬ ৫৯ ৮১"
+        "as": "24 15 36 59 81"
       },
       {
         "en": "15 24 36 59 81",
-        "as": "১৫ ২৪ ৩৬ ৫৯ ৮১"
+        "as": "15 24 36 59 81"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Step 4: 15 24 36 59 81.",
-      "as": "ধাপ ৪: 15 24 36 59 81।"
+      "as": "ধাপ 4: 15 24 36 59 81।"
     }
   },
   {
@@ -2546,30 +2546,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 71 44 28 63 17. What is Step 4?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 71 44 28 63 17। ধাপ ৪ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 71 44 28 63 17। ধাপ 4 কি?"
     },
     "options": [
       {
         "en": "17 28 44 63 71",
-        "as": "১৭ ২৮ ৪৪ ৬৩ ৭১"
+        "as": "17 28 44 63 71"
       },
       {
         "en": "71 44 28 63 17",
-        "as": "৭১ ৪৪ ২৮ ৬৩ ১৭"
+        "as": "71 44 28 63 17"
       },
       {
         "en": "28 17 44 63 71",
-        "as": "২৮ ১৭ ৪৪ ৬৩ ৭১"
+        "as": "28 17 44 63 71"
       },
       {
         "en": "17 44 28 63 71",
-        "as": "১৭ ৪৪ ২৮ ৬৩ ৭১"
+        "as": "17 44 28 63 71"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Step 4: 17 28 44 63 71.",
-      "as": "ধাপ ৪: 17 28 44 63 71।"
+      "as": "ধাপ 4: 17 28 44 63 71।"
     }
   },
   {
@@ -2577,30 +2577,30 @@
     "leaf": "input-output",
     "q": {
       "en": "A number-arrangement machine rearranges the input in ascending order, one number per step. Input: 53 16 87 42 69. What is Step 4?",
-      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 53 16 87 42 69। ধাপ ৪ কি?"
+      "as": "সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: 53 16 87 42 69। ধাপ 4 কি?"
     },
     "options": [
       {
         "en": "16 42 53 69 87",
-        "as": "১৬ ৪২ ৫৩ ৬৯ ৮৭"
+        "as": "16 42 53 69 87"
       },
       {
         "en": "16 42 53 87 69",
-        "as": "১৬ ৪২ ৫৩ ৮৭ ৬৯"
+        "as": "16 42 53 87 69"
       },
       {
         "en": "16 42 87 53 69",
-        "as": "১৬ ৪২ ৮৭ ৫৩ ৬৯"
+        "as": "16 42 87 53 69"
       },
       {
         "en": "53 16 87 42 69",
-        "as": "৫৩ ১৬ ৮৭ ৪২ ৬৯"
+        "as": "53 16 87 42 69"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Step 4: 16 42 53 69 87.",
-      "as": "ধাপ ৪: 16 42 53 69 87।"
+      "as": "ধাপ 4: 16 42 53 69 87।"
     }
   }
 ]

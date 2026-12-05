@@ -226,25 +226,25 @@
     "options": [
       {
         "en": "64",
-        "as": "৬৪"
+        "as": "64"
       },
       {
         "en": "256",
-        "as": "২৫৬"
+        "as": "256"
       },
       {
         "en": "128",
-        "as": "১২৮"
+        "as": "128"
       },
       {
         "en": "32",
-        "as": "৩২"
+        "as": "32"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "IPv6 uses 128 bits, giving an enormous address space. IPv4 uses only 32 bits, which is why addresses ran short.",
-      "as": "IPv6 এ ১২৮ বিট ব্যৱহাৰ কৰে, সেয়ে বিশাল ঠিকনা স্থান। IPv4 ত কেবল ৩২ বিট, সেয়ে ঠিকনা কমি গৈছিল।"
+      "as": "IPv6 এ 128 বিট ব্যৱহাৰ কৰে, সেয়ে বিশাল ঠিকনা স্থান। IPv4 ত কেবল 32 বিট, সেয়ে ঠিকনা কমি গৈছিল।"
     }
   },
   {
@@ -610,7 +610,7 @@
       },
       {
         "en": "Windows 10",
-        "as": "উইণ্ড'জ ১০"
+        "as": "উইণ্ড'জ 10"
       }
     ],
     "correct": 2,
@@ -965,30 +965,30 @@
     "leaf": "networking-internet",
     "q": {
       "en": "A network has 30 devices and each needs a unique address on the same subnet. The subnet mask that provides enough usable addresses with least waste is",
-      "as": "এটা নেটৱৰ্কত ৩০ যন্ত্ৰ আৰু প্ৰত্যেকৰ একেই ছাবনেটত অদ্বিতীয় ঠিকনা লাগে। আটাই কম অপচয়ৰে পৰ্যাপ্ত ব্যৱহাৰযোগ্য ঠিকনা দিয়া ছাবনেট মাস্ক"
+      "as": "এটা নেটৱৰ্কত 30 যন্ত্ৰ আৰু প্ৰত্যেকৰ একেই ছাবনেটত অদ্বিতীয় ঠিকনা লাগে। আটাই কম অপচয়ৰে পৰ্যাপ্ত ব্যৱহাৰযোগ্য ঠিকনা দিয়া ছাবনেট মাস্ক"
     },
     "options": [
       {
         "en": "255.255.255.0",
-        "as": "২৫৫.২৫৫.২৫৫.০"
+        "as": "255.255.255.0"
       },
       {
         "en": "255.255.255.192",
-        "as": "২৫৫.২৫৫.২৫৫.১৯২"
+        "as": "255.255.255.192"
       },
       {
         "en": "255.255.255.224",
-        "as": "২৫৫.২৫৫.২৫৫.২২৪"
+        "as": "255.255.255.224"
       },
       {
         "en": "255.255.255.240",
-        "as": "২৫৫.২৫৫.২৫৫.২৪০"
+        "as": "255.255.255.240"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "A /27 mask leaves 32 addresses, of which 30 are usable after the network and broadcast addresses, which fits thirty devices exactly. A /28 gives only 14 usable, while /24 and /26 waste 222 and 30 addresses respectively.",
-      "as": "/২৭ মাস্কে ৩২ ঠিকনা এৰি দিয়ে, যাৰ পৰা নেটৱৰ্ক আৰু ব্ৰডকাষ্ট ঠিকনা বাদ দি ৩০ ব্যৱহাৰযোগ্য, যি ত্ৰিশ যন্ত্ৰৰ বাবে ঠিক মিলে। /২৮ ত কেৱল ১৪ ব্যৱহাৰযোগ্য, আৰু /২৪ আৰু /২৬ এ ক্ৰমে ২২২ আৰু ৩০ ঠিকনা অপচয় কৰে।"
+      "as": "/27 মাস্কে 32 ঠিকনা এৰি দিয়ে, যাৰ পৰা নেটৱৰ্ক আৰু ব্ৰডকাষ্ট ঠিকনা বাদ দি 30 ব্যৱহাৰযোগ্য, যি ত্ৰিশ যন্ত্ৰৰ বাবে ঠিক মিলে। /28 ত কেৱল 14 ব্যৱহাৰযোগ্য, আৰু /24 আৰু /26 এ ক্ৰমে 222 আৰু 30 ঠিকনা অপচয় কৰে।"
     }
   },
   {
@@ -1213,7 +1213,7 @@
     "leaf": "networking-internet",
     "q": {
       "en": "Two offices are 500 metres apart and need a reliable high speed link without digging trenches. The most suitable technology is",
-      "as": "দুটা কাৰ্যালয় ৫০০ মিটাৰ আঁতৰত আৰু পথ খান্দিব নোহোৱাকৈ নিৰ্ভৰযোগ্য উচ্চ গতিৰ সংযোগ লাগে। আটাই উপযুক্ত প্ৰযুক্তি"
+      "as": "দুটা কাৰ্যালয় 500 মিটাৰ আঁতৰত আৰু পথ খান্দিব নোহোৱাকৈ নিৰ্ভৰযোগ্য উচ্চ গতিৰ সংযোগ লাগে। আটাই উপযুক্ত প্ৰযুক্তি"
     },
     "options": [
       {
@@ -1329,7 +1329,7 @@
     "correct": 3,
     "explanation": {
       "en": "A firewall filters by port and protocol, so allowing 443 and 80 while denying the rest meets the requirement. A hub repeats frames, a repeater extends a signal and a patch panel only terminates cabling.",
-      "as": "ফায়াৰৱালে প'ৰ্ট আৰু প্ৰ'ট'কল অনুসৰি ছাঁকি দিয়ে, সেয়ে ৪৪৩ আৰু ৮০ অনুমোদন কৰি বাকী নাকচ কৰিলে প্ৰয়োজন পূৰ হয়। হাবে ফ্ৰেম পুনৰাবৃত্তি কৰে, ৰিপিটাৰে সংকেত বঢ়ায় আৰু পেটচ পেনেলে কেৱল কেবল লগায়।"
+      "as": "ফায়াৰৱালে প'ৰ্ট আৰু প্ৰ'ট'কল অনুসৰি ছাঁকি দিয়ে, সেয়ে 443 আৰু 80 অনুমোদন কৰি বাকী নাকচ কৰিলে প্ৰয়োজন পূৰ হয়। হাবে ফ্ৰেম পুনৰাবৃত্তি কৰে, ৰিপিটাৰে সংকেত বঢ়ায় আৰু পেটচ পেনেলে কেৱল কেবল লগায়।"
     }
   },
   {
@@ -1368,7 +1368,7 @@
     "leaf": "networking-internet",
     "q": {
       "en": "A school must give 200 students filtered internet access with a log of visited sites. The correct component is a",
-      "as": "বিদ্যালয়ে ২০০ শিক্ষাৰ্থীক পৰিদৰ্শিত চাইটৰ অভিলেখসহ ছাঁকি দিয়া ইণ্টাৰনেট সুবিধা দিব লাগে। শুদ্ধ অংশ"
+      "as": "বিদ্যালয়ে 200 শিক্ষাৰ্থীক পৰিদৰ্শিত চাইটৰ অভিলেখসহ ছাঁকি দিয়া ইণ্টাৰনেট সুবিধা দিব লাগে। শুদ্ধ অংশ"
     },
     "options": [
       {

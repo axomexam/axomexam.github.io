@@ -15,7 +15,7 @@
  * on purpose. Numbered variants are handled by `rules` below.
  */
 
-const BN = (s) => String(s).replace(/[0-9]/g, (d) => "০১২৩৪৫৬৭৮৯"[d]);
+const BN = (s) => String(s).replace(/[0-9]/g, (d) => "0123456789"[d]);
 
 const EXACT = {
   "A few worked questions from this page, with the marked answer and the explanation, so you can see the level and the format before you start practising.":
@@ -109,7 +109,7 @@ const EXACT = {
     "অসমীয়া আৰু ইংৰাজী দুয়ো ভাষাত অনুশীলন কৰক, যাতে একেই তথ্য যিকোনো ভাষাত চিনি পোৱা যায়।",
 
   "Attempt a timed set of 20 questions once a topic is finished, to build exam speed.":
-    "বিষয় এটা শেষ হ'লে ২০ টা প্ৰশ্নৰ সময়বদ্ধ সংহতি এটা কৰক, যাতে পৰীক্ষাৰ গতি বাঢ়ে।",
+    "বিষয় এটা শেষ হ'লে 20 টা প্ৰশ্নৰ সময়বদ্ধ সংহতি এটা কৰক, যাতে পৰীক্ষাৰ গতি বাঢ়ে।",
 
   "Yes. Every question, explanation and note on axomexam.in is free to read, with no login or payment.":
     "হয়। axomexam.in ৰ প্ৰতিটো প্ৰশ্ন, ব্যাখ্যা আৰু টোকা বিনামূলীয়াকৈ পঢ়িব পাৰি, লগইন বা পেমেন্টৰ প্ৰয়োজন নাই।",
@@ -127,7 +127,7 @@ const EXACT = {
     "অসম মূলতঃ এখন কৃষিপ্ৰধান ৰাজ্য। জনসংখ্যাৰ এটা বৃহৎ অংশ পোনপটীয়াকৈ কৃষিৰ ওপৰত নিৰ্ভৰশীল, আৰু কৃষিয়েই ৰাজ্যৰ অৰ্থনীতিৰ মেৰুদণ্ড। উৰ্বৰ পলসুৱা মাটি, উষ্ণ আৰ্দ্ৰ জলবায়ু আৰু মৌচুমী বৰ্ষণে অসমৰ দুয়োখন উপত্যকাক প্ৰাকৃতিক শস্যভঁৰাললৈ পৰিণত কৰিছে।",
 
   "Under British rule Assam's economy was transformed completely. The most dramatic change came with tea. The British had long searched for a source of tea outside China. It was Robert Bruce who, in 1823, found wild tea plants growing in the Singpho country of Upper Assam. After experiments, the tea industry was launched commercially: the first tea company, the Assam Tea Company, was formed in 1839, the first consignment of Assam tea reached London in 1838, and soon tea gardens spread over the valley.":
-    "ব্ৰিটিছ শাসনত অসমৰ অৰ্থনীতি সম্পূৰ্ণৰূপে সলনি হৈছিল। আটাইতকৈ ডাঙৰ পৰিৱৰ্তন আহিছিল চাহৰ সৈতে। ব্ৰিটিছসকলে চীনৰ বাহিৰত চাহৰ উৎস বিচাৰি বহুদিন ধৰি চেষ্টা কৰি আছিল। ১৮২৩ চনত ৰবাৰ্ট ব্ৰুছে উজনি অসমৰ সিংফো অঞ্চলত বনৰীয়া চাহ গছ গজি থকা দেখা পায়। পৰীক্ষা-নিৰীক্ষাৰ পিছত চাহ উদ্যোগ বাণিজ্যিকভাৱে আৰম্ভ হয়: প্ৰথম চাহ কোম্পানী 'অসম চাহ কোম্পানী' ১৮৩৯ চনত গঠন হয়, অসম চাহৰ প্ৰথম চালান ১৮৩৮ চনত লণ্ডনত উপনীত হয়, আৰু অলপতে চাহ বাগিচাই উপত্যকাটোত বিয়পি পৰে।",
+    "ব্ৰিটিছ শাসনত অসমৰ অৰ্থনীতি সম্পূৰ্ণৰূপে সলনি হৈছিল। আটাইতকৈ ডাঙৰ পৰিৱৰ্তন আহিছিল চাহৰ সৈতে। ব্ৰিটিছসকলে চীনৰ বাহিৰত চাহৰ উৎস বিচাৰি বহুদিন ধৰি চেষ্টা কৰি আছিল। 1823 চনত ৰবাৰ্ট ব্ৰুছে উজনি অসমৰ সিংফো অঞ্চলত বনৰীয়া চাহ গছ গজি থকা দেখা পায়। পৰীক্ষা-নিৰীক্ষাৰ পিছত চাহ উদ্যোগ বাণিজ্যিকভাৱে আৰম্ভ হয়: প্ৰথম চাহ কোম্পানী 'অসম চাহ কোম্পানী' 1839 চনত গঠন হয়, অসম চাহৰ প্ৰথম চালান 1838 চনত লণ্ডনত উপনীত হয়, আৰু অলপতে চাহ বাগিচাই উপত্যকাটোত বিয়পি পৰে।",
 
   "Attempt each topic fully before checking the answers.":
     "উত্তৰ পৰীক্ষা কৰাৰ আগতে প্ৰতিটো বিষয় সম্পূৰ্ণভাৱে চেষ্টা কৰক।",
