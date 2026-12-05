@@ -1887,7 +1887,7 @@ Subject: `+v+`
         <div style="display:flex; gap:10px; justify-content:center;">
           <button class="btn btn-primary" id="exam-preparing-ok" style="flex:1;">${l(r(n))}</button>
         </div>
-      </div>`,document.body.appendChild(o);const c=()=>o.remove();b("#exam-preparing-ok",o).addEventListener("click",c),b(".read-modal-backdrop",o).addEventListener("click",c)}const Tn={"assam-police":{en:"Assam Police AB & UB",as:"অসম আৰক্ষী AB আৰু UB"}};function O(e,t){const a=e?Tn[e.id]:null;return a?a[t||u.lang||"en"]||a.en:k(e&&e.title,t)}function rt(e){const t=F(e),a=O(e,"en"),s=O(e,"as"),n=k(e.subtitle,"en");return`
+      </div>`,document.body.appendChild(o);const c=()=>o.remove();b("#exam-preparing-ok",o).addEventListener("click",c),b(".read-modal-backdrop",o).addEventListener("click",c)}const Tn={"assam-police":{en:"Assam Police AB & UB Constable",as:"অসম আৰক্ষী AB আৰু UB কনিষ্টবল"}};function O(e,t){const a=e?Tn[e.id]:null;return a?a[t||u.lang||"en"]||a.en:k(e&&e.title,t)}function rt(e){const t=F(e),a=O(e,"en"),s=O(e,"as"),n=k(e.subtitle,"en");return`
       <div class="page-head">
         <nav class="breadcrumb">
           <a href="/">${r("breadcrumb.home")}</a><span class="bc-sep">/</span>

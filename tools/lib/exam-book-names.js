@@ -8,7 +8,7 @@
    A book's registry title lives in data/exams/index.json, but that
    same title is also what the exam-wise mock-test hub reads. The
    Assam Police Constable book needs a longer label in the book
-   surfaces ("Assam Police AB & UB") while the mock hub keeps the
+   surfaces ("Assam Police AB & UB Constable") while the mock hub keeps the
    short one, so the override lives here and is applied only by the
    book-page builders and the runtime (js/app.src.js).
 
@@ -16,7 +16,7 @@
    ============================================================ */
 
 const EXAM_BOOK_NAMES = {
-  "assam-police": { en: "Assam Police AB & UB", as: "অসম আৰক্ষী AB আৰু UB" },
+  "assam-police": { en: "Assam Police AB & UB Constable", as: "অসম আৰক্ষী AB আৰু UB কনিষ্টবল" },
 };
 
 function examBookName(exam, lang) {

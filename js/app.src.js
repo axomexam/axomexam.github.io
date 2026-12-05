@@ -5179,7 +5179,7 @@
      instead of in data/exams/index.json: that title is also what the
      exam-wise mock-test hub reads, and the mock hub must not change. */
   const EXAM_BOOK_NAMES = {
-    "assam-police": { en: "Assam Police AB & UB", as: "অসম আৰক্ষী AB আৰু UB" },
+    "assam-police": { en: "Assam Police AB & UB Constable", as: "অসম আৰক্ষী AB আৰু UB কনিষ্টবল" },
   };
   function examBookName(exam, lang) {
     const custom = exam ? EXAM_BOOK_NAMES[exam.id] : null;
