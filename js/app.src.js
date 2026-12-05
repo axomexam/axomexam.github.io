@@ -1002,15 +1002,18 @@
     syncWhatsappChatVisibility();
   }
 
-  /* Global UI Language Toggle */
+  /* Global page-language toggle (header). The toggle always navigates to the
+     counterpart page so the content language and the URL stay in sync. */
   function initGlobalLangToggle() {
     const deskTheme = document.querySelector(".header-center .theme-toggle") || document.querySelector(".site-header .theme-toggle");
+    const onAs = isAssamesePath();
     if (deskTheme && !document.querySelector(".desktop-lang-toggle")) {
       const dWrap = document.createElement("div");
       dWrap.className = "desktop-lang-toggle";
+      dWrap.setAttribute("data-lang-switch", "1");
       dWrap.innerHTML = `
-        <button type="button" class="glang-btn ${state.uiLang === "en" ? "active" : ""}" data-glang="en">EN</button>
-        <button type="button" class="glang-btn ${state.uiLang === "as" ? "active" : ""}" data-glang="as">অসমীয়া</button>
+        <button type="button" class="glang-btn ${onAs ? "" : "active"}" data-glang="en">EN</button>
+        <button type="button" class="glang-btn ${onAs ? "active" : ""}" data-glang="as">অসমীয়া</button>
       `;
       deskTheme.insertAdjacentElement("beforebegin", dWrap);
     }
@@ -1019,11 +1022,18 @@
       btn.addEventListener("click", (e) => {
         e.preventDefault();
         const targetLang = btn.dataset.glang;
+        if ((targetLang === "as") === isAssamesePath()) return;
+        /* Navigate only when the page really has a counterpart, so a partial
+           /as/ rollout never sends a reader to a 404. */
+        if (document.querySelector(`link[rel="alternate"][hreflang="${targetLang}"]`)) {
+          window.location.href = counterpartUrl() + window.location.search + window.location.hash;
+          return;
+        }
         if (state.uiLang === targetLang) return;
         state.uiLang = targetLang;
         document.body.setAttribute("data-ui-lang", targetLang);
         try { localStorage.setItem("axomexam-ui-lang", targetLang); } catch (err) {}
-        
+
         $$(".glang-btn").forEach((b) => {
           b.classList.toggle("active", b.dataset.glang === state.uiLang);
         });
@@ -9577,6 +9587,11 @@
     document.addEventListener("click", (e) => {
       const a = e.target.closest("a");
       if (!a) return;
+      /* Header language links must reload the counterpart page instead of
+         going through the SPA router: the router can change the URL but not
+         the content language, and re-rendering a heavy page in place freezes
+         it. */
+      if (a.closest(".desktop-lang-toggle") || a.classList.contains("lang-link") || a.hasAttribute("hreflang")) return;
       const href = a.getAttribute("href");
       if (!href) return;
       if (href.startsWith("/topic/")) return;
