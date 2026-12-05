@@ -135,6 +135,17 @@ const TUNED_TITLES = (() => {
   return { ...load("gsc-titles.json"), ...load("title-overrides.json") };
 })();
 
+/* Same idea for descriptions: a page whose meta description was set by hand
+   must not be reset to the generated template on the next rebuild. */
+const TUNED_DESCS = (() => {
+  try {
+    const doc = JSON.parse(fs.readFileSync(path.join(__dirname, "description-overrides.json"), "utf8"));
+    return doc.descriptions || {};
+  } catch {
+    return {};
+  }
+})();
+
 const rows = readCsv(KMAP);
 let changed = 0, skipped = 0;
 const changedPaths = [];
@@ -142,7 +153,8 @@ const changedPaths = [];
 for (const r of rows) {
   if (ONLY_PREFIX && !r.path.startsWith(ONLY_PREFIX)) continue;
   if (TUNED_TITLES[r.path] && TITLES_ONLY) continue;
-  if (!r.suggested_title && !r.suggested_meta) { skipped++; continue; }
+  const desc = TUNED_DESCS[r.path] || r.suggested_meta;
+  if (!r.suggested_title && !desc) { skipped++; continue; }
   const abs = path.join(ROOT, r.path);
   if (!fs.existsSync(abs)) continue;
   let html = fs.readFileSync(abs, "utf8");
@@ -154,14 +166,14 @@ for (const r of rows) {
     html = replaceMetaContent(html, ['property="og:title"'], r.suggested_title);
     html = replaceMetaContent(html, ['name="twitter:title"'], r.suggested_title);
   }
-  if (r.suggested_meta && !TITLES_ONLY) {
+  if (desc && !TITLES_ONLY) {
     if (hasMeta(html, ['name="description"'])) {
-      html = replaceMetaContent(html, ['name="description"'], r.suggested_meta);
+      html = replaceMetaContent(html, ['name="description"'], desc);
     } else {
-      html = insertAfterTitle(html, `<meta name="description" content="${escapeAttr(r.suggested_meta)}" />`);
+      html = insertAfterTitle(html, `<meta name="description" content="${escapeAttr(desc)}" />`);
     }
-    html = replaceMetaContent(html, ['property="og:description"'], r.suggested_meta);
-    html = replaceMetaContent(html, ['name="twitter:description"'], r.suggested_meta);
+    html = replaceMetaContent(html, ['property="og:description"'], desc);
+    html = replaceMetaContent(html, ['name="twitter:description"'], desc);
   }
   if (r.suggested_h1 && !TITLES_ONLY) {
     const h = replaceElementText(html, /<(h1)[\s>]/i, escapeAttr(r.suggested_h1));
