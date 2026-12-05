@@ -36,7 +36,7 @@ def rows2():
         "The SI unit of electric current is the ampere.", "বিদ্যুৎ প্ৰৱাহৰ এছ আই একক এম্পিয়াৰ।"))
     A(R("Which gas is most abundant in the Earth's atmosphere?", "পৃথিৱীৰ বায়ুমণ্ডলত আটাইতকৈ বেছি থকা গেছ কোনটো?",
         [("Nitrogen", "নাইট্ৰজেন"), ("Oxygen", "অক্সিজেন"), ("Carbon dioxide", "কাৰ্বন ডাইঅক্সাইড"), ("Argon", "আৰ্গন")], 0,
-        "Nitrogen makes up about 78% of the atmosphere.", "নাইট্ৰজেনে বায়ুমণ্ডলৰ প্ৰায় ৭৮% গঠন কৰে।"))
+        "Nitrogen makes up about 78% of the atmosphere.", "নাইট্ৰজেনে বায়ুমণ্ডলৰ প্ৰায় 78% গঠন কৰে।"))
     A(R("Which is the smallest bone in the human body?", "মানৱ শৰীৰৰ আটাইতকৈ সৰু হাড় কোনটো?",
         [("Stapes", "ষ্টেপিছ"), ("Femur", "ফিমাৰ"), ("Tibia", "টিবিয়া"), ("Radius", "ৰেডিয়াছ")], 0,
         "The stapes in the ear is the smallest bone.", "কাণৰ ষ্টেপিছ আটাইতকৈ সৰু হাড়।"))
@@ -47,8 +47,8 @@ def rows2():
         [("Mercury", "পাৰা"), ("Iron", "লো"), ("Copper", "তাম"), ("Zinc", "জিংক")], 0,
         "Mercury is liquid at room temperature.", "পাৰা কোঠৰ তাপমাত্ৰাত তৰল।"))
     A(R("What is the pH value of pure water?", "শুদ্ধ পানীৰ pH মান কিমান?",
-        [("7", "৭"), ("5", "৫"), ("9", "৯"), ("14", "১৪")], 0,
-        "Pure water is neutral with a pH of 7.", "শুদ্ধ পানী নিৰপেক্ষ, pH ৭।"))
+        [("7", "7"), ("5", "5"), ("9", "9"), ("14", "14")], 0,
+        "Pure water is neutral with a pH of 7.", "শুদ্ধ পানী নিৰপেক্ষ, pH 7।"))
     A(R("Which planet is closest to the Sun?", "সূৰ্যৰ আটাইতকৈ ওচৰৰ গ্ৰহ কোনটো?",
         [("Mercury", "বুধ"), ("Venus", "শুক্ৰ"), ("Earth", "পৃথিৱী"), ("Mars", "মঙ্গল")], 0,
         "Mercury is the closest planet to the Sun.", "বুধ সূৰ্যৰ আটাইতকৈ ওচৰৰ গ্ৰহ।"))
@@ -62,8 +62,8 @@ def rows2():
         [("Leaf", "পাত"), ("Root", "শিপা"), ("Stem", "গছৰ কাণ্ড"), ("Flower", "ফুল")], 0,
         "Leaves are the main site of photosynthesis.", "পাত সালোকসংশ্লেষণৰ মূল স্থান।"))
     A(R("What is the speed of light in vacuum (approx.)?", "শূন্যত পোহৰৰ গতি (প্ৰায়) কিমান?",
-        [("3 x 10^8 m/s", "৩ × ১০^৮ মি/ছে"), ("3 x 10^6 m/s", "৩ × ১০^৬ মি/ছে"), ("3 x 10^10 m/s", "৩ × ১০^১০ মি/ছে"), ("3 x 10^5 m/s", "৩ × ১০^৫ মি/ছে")], 0,
-        "Light travels at about 3 x 10^8 m/s in vacuum.", "শূন্যত পোহৰ প্ৰায় ৩ × ১০^৮ মি/ছে গতিৰে যায়।"))
+        [("3 x 10^8 m/s", "3 × 10^8 মি/ছে"), ("3 x 10^6 m/s", "3 × 10^6 মি/ছে"), ("3 x 10^10 m/s", "3 × 10^10 মি/ছে"), ("3 x 10^5 m/s", "3 × 10^5 মি/ছে")], 0,
+        "Light travels at about 3 x 10^8 m/s in vacuum.", "শূন্যত পোহৰ প্ৰায় 3 × 10^8 মি/ছে গতিৰে যায়।"))
     A(R("Which is the largest organ of the human body?", "মানৱ শৰীৰৰ আটাইতকৈ ডাঙৰ অঙ্গ কোনটো?",
         [("Skin", "ছাল"), ("Liver", "যকৃত"), ("Brain", "মগজু"), ("Heart", "হৃদয়")], 0,
         "The skin is the largest organ of the human body.", "ছাল মানৱ শৰীৰৰ আটাইতকৈ ডাঙৰ অঙ্গ।"))

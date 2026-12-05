@@ -83,7 +83,7 @@ for r in [6, 8, 11, 14, 18, 22]:
 for p, r in [(6400, 9), (7800, 7), (9600, 11), (12500, 8), (8400, 13), (7200, 12)]:
     v = Fraction(p * r * r, 10000)
     put(f"Find the difference between compound interest and simple interest on Rs {p} at {r}% per annum for 2 years.",
-        f"{p} টকাৰ ওপৰত বছৰি {r}% হাৰে ২ বছৰৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য নিৰ্ণয় কৰা।",
+        f"{p} টকাৰ ওপৰত বছৰি {r}% হাৰে 2 বছৰৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য নিৰ্ণয় কৰা।",
         v, ("si_ci_diff2", [p, r]),
         f"Difference = P(R/100)² = {p} x ({r}/100)² = Rs {num_str(v)}.",
         f"পাৰ্থক্য = P(R/100)² = {p} x ({r}/100)² = {num_str(v)} টকা।", money=True)
@@ -93,7 +93,7 @@ for p, r in [(9600, 9), (7800, 7), (12500, 11), (6400, 8), (8400, 13), (7200, 12
     rate = Fraction(r, 100)
     v = Fraction(p) * (3 * rate * rate + rate * rate * rate)
     put(f"Find the difference between compound interest and simple interest on Rs {p} at {r}% per annum for 3 years.",
-        f"{p} টকাৰ ওপৰত বছৰি {r}% হাৰে ৩ বছৰৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য নিৰ্ণয় কৰা।",
+        f"{p} টকাৰ ওপৰত বছৰি {r}% হাৰে 3 বছৰৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য নিৰ্ণয় কৰা।",
         v, ("si_ci_diff3", [p, r]),
         f"Difference = P[3(R/100)² + (R/100)³] = Rs {num_str(v)}.",
         f"পাৰ্থক্য = P[3(R/100)² + (R/100)³] = {num_str(v)} টকা।", money=True)
@@ -183,7 +183,7 @@ for p, r, t in [(12000, 11, 2), (20000, 9, 2), (50000, 15, 2), (8000, 20, 2), (1
 for r in [8, 12, 18, 24, 32, 40]:
     correct = f"200:{200 + r}"
     add(rows, f"The simple interest and compound interest on a sum for 2 years at {r}% per annum are in which ratio?",
-        f"এটা ধনৰ ওপৰত বছৰি {r}% হাৰে ২ বছৰৰ সৰল সুত আৰু চক্ৰবৃদ্ধি সুতৰ অনুপাত কিমান?",
+        f"এটা ধনৰ ওপৰত বছৰি {r}% হাৰে 2 বছৰৰ সৰল সুত আৰু চক্ৰবৃদ্ধি সুতৰ অনুপাত কিমান?",
         correct, ["200:%d" % (200 - r), "%d:200" % (200 + r), "100:%d" % (100 + r)],
         f"SI : CI = 200 : (200 + R) = 200 : {200+r}.",
         f"সৰল সুত : চক্ৰবৃদ্ধি সুত = 200 : (200 + R) = 200 : {200+r}।",

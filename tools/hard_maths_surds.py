@@ -3,7 +3,7 @@
 import itertools
 import math
 
-AS_DIGITS = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
+AS_DIGITS = str.maketrans("0123456789", "0123456789")
 
 
 def as_digits(value):
@@ -115,7 +115,7 @@ def b_idx_zero(a, b):
         ans=str(ans),
         distr=opts(ans, [0, a + b, 1]),
         exp_en="Any non-zero number to the power 0 is 1, so the sum is 2.",
-        exp_as="শূন্য নহয় যিকোনো সংখ্যাৰ ঘাত ০ হ'লে মান ১, সেয়ে যোগফল ২।",
+        exp_as="শূন্য নহয় যিকোনো সংখ্যাৰ ঘাত 0 হ'লে মান 1, সেয়ে যোগফল 2।",
     )
 
 

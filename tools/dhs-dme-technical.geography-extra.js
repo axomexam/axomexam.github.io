@@ -15,25 +15,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "78,438 sq km",
-        "as": "৭৮,৪৩৮ বৰ্গ কিমি"
+        "as": "78,438 বৰ্গ কিমি"
       },
       {
         "en": "68,327 sq km",
-        "as": "৬৮,৩২৭ বৰ্গ কিমি"
+        "as": "68,327 বৰ্গ কিমি"
       },
       {
         "en": "88,752 sq km",
-        "as": "৮৮,৭৫২ বৰ্গ কিমি"
+        "as": "88,752 বৰ্গ কিমি"
       },
       {
         "en": "55,673 sq km",
-        "as": "৫৫,৬৭৩ বৰ্গ কিমি"
+        "as": "55,673 বৰ্গ কিমি"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Assam covers about 78,438 sq km, which is why it ranks fifteenth among Indian states by area. 68,327 is Himachal Pradesh, 88,752 is West Bengal and 55,673 is Uttarakhand.",
-      "as": "অসমৰ মাটিকালি প্ৰায় ৭৮,৪৩৮ বৰ্গ কিমি, সেয়ে মাটিকালিৰে ভাৰতৰ ৰাজ্যৰ ভিতৰত পোন্ধৰতম। ৬৮,৩২৭ হিমাচল প্ৰদেশ, ৮৮,৭৫২ পশ্চিম বংগ আৰু ৫৫,৬৭৩ উত্তৰাখণ্ড।"
+      "as": "অসমৰ মাটিকালি প্ৰায় 78,438 বৰ্গ কিমি, সেয়ে মাটিকালিৰে ভাৰতৰ ৰাজ্যৰ ভিতৰত পোন্ধৰতম। 68,327 হিমাচল প্ৰদেশ, 88,752 পশ্চিম বংগ আৰু 55,673 উত্তৰাখণ্ড।"
     }
   },
   {
@@ -46,25 +46,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "8° N to 12° N",
-        "as": "৮° উঃৰপৰা ১২° উঃলৈ"
+        "as": "8° উঃৰপৰা 12° উঃলৈ"
       },
       {
         "en": "32° N to 36° N",
-        "as": "৩২° উঃৰপৰা ৩৬° উঃলৈ"
+        "as": "32° উঃৰপৰা 36° উঃলৈ"
       },
       {
         "en": "15° N to 19° N",
-        "as": "১৫° উঃৰপৰা ১৯° উঃলৈ"
+        "as": "15° উঃৰপৰা 19° উঃলৈ"
       },
       {
         "en": "24° N to 28° N",
-        "as": "২৪° উঃৰপৰা ২৮° উঃলৈ"
+        "as": "24° উঃৰপৰা 28° উঃলৈ"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Assam sits between about 24 and 28 degrees north, which is why it has a subtropical climate. The other ranges lie far outside the state.",
-      "as": "অসম প্ৰায় ২৪ৰপৰা ২৮ ডিগ্ৰী উত্তৰত, সেয়ে ইয়াৰ উপক্ৰান্তীয় জলবায়ু। বাকী অক্ষাংশ ৰাজ্যৰ বহু বাহিৰত।"
+      "as": "অসম প্ৰায় 24ৰপৰা 28 ডিগ্ৰী উত্তৰত, সেয়ে ইয়াৰ উপক্ৰান্তীয় জলবায়ু। বাকী অক্ষাংশ ৰাজ্যৰ বহু বাহিৰত।"
     }
   },
   {
@@ -77,25 +77,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "68° E to 74° E",
-        "as": "৬৮° পূঃৰপৰা ৭৪° পূঃলৈ"
+        "as": "68° পূঃৰপৰা 74° পূঃলৈ"
       },
       {
         "en": "97° E to 105° E",
-        "as": "৯৭° পূঃৰপৰা ১০৫° পূঃলৈ"
+        "as": "97° পূঃৰপৰা 105° পূঃলৈ"
       },
       {
         "en": "89° E to 96° E",
-        "as": "৮৯° পূঃৰপৰা ৯৬° পূঃলৈ"
+        "as": "89° পূঃৰপৰা 96° পূঃলৈ"
       },
       {
         "en": "72° E to 78° E",
-        "as": "৭২° পূঃৰপৰা ৭৮° পূঃলৈ"
+        "as": "72° পূঃৰপৰা 78° পূঃলৈ"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The state runs from about 89 to 96 degrees east, which is why it lies in India's far north east. The other spans belong to other regions.",
-      "as": "ৰাজ্য প্ৰায় ৮৯ৰপৰা ৯৬ ডিগ্ৰী পূবে, সেয়ে ই ভাৰতৰ উত্তৰ-পূব প্ৰান্তত। বাকী বিস্তাৰ আন অঞ্চলৰ।"
+      "as": "ৰাজ্য প্ৰায় 89ৰপৰা 96 ডিগ্ৰী পূবে, সেয়ে ই ভাৰতৰ উত্তৰ-পূব প্ৰান্তত। বাকী বিস্তাৰ আন অঞ্চলৰ।"
     }
   },
   {
@@ -1751,25 +1751,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "35",
-        "as": "৩৫"
+        "as": "35"
       },
       {
         "en": "27",
-        "as": "২৭"
+        "as": "27"
       },
       {
         "en": "23",
-        "as": "২৩"
+        "as": "23"
       },
       {
         "en": "40",
-        "as": "৪০"
+        "as": "40"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Assam has 35 districts, which is why administrative maps changed after the latest reorganisation. The other figures are outdated or wrong.",
-      "as": "অসমত ৩৫খন জিলা, সেয়ে শেহতীয়া পুনৰ্গঠনৰ পিছত প্ৰশাসনিক মানচিত্ৰ সলনি হৈছে। বাকী সংখ্যা পুৰণি বা ভুল।"
+      "as": "অসমত 35খন জিলা, সেয়ে শেহতীয়া পুনৰ্গঠনৰ পিছত প্ৰশাসনিক মানচিত্ৰ সলনি হৈছে। বাকী সংখ্যা পুৰণি বা ভুল।"
     }
   },
   {
@@ -1901,30 +1901,30 @@ module.exports = { questions: [
     "leaf": "assam-geography",
     "q": {
       "en": "Assam's population according to the 2011 census was approximately",
-      "as": "২০১১ জনগণনা অনুসৰি অসমৰ জনসংখ্যা আছিল প্ৰায়"
+      "as": "2011 জনগণনা অনুসৰি অসমৰ জনসংখ্যা আছিল প্ৰায়"
     },
     "options": [
       {
         "en": "2.12 crore",
-        "as": "২.১২ কোটি"
+        "as": "2.12 কোটি"
       },
       {
         "en": "4.12 crore",
-        "as": "৪.১২ কোটি"
+        "as": "4.12 কোটি"
       },
       {
         "en": "5.12 crore",
-        "as": "৫.১২ কোটি"
+        "as": "5.12 কোটি"
       },
       {
         "en": "3.12 crore",
-        "as": "৩.১২ কোটি"
+        "as": "3.12 কোটি"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The 2011 figure was about 3.12 crore, which is why Assam ranks among the larger states. The other figures are for different states or years.",
-      "as": "২০১১ৰ সংখ্যা প্ৰায় ৩.১২ কোটি, সেয়ে অসম বৃহত্তৰ ৰাজ্যৰ ভিতৰত। বাকী সংখ্যা আন ৰাজ্য বা বছৰৰ।"
+      "as": "2011ৰ সংখ্যা প্ৰায় 3.12 কোটি, সেয়ে অসম বৃহত্তৰ ৰাজ্যৰ ভিতৰত। বাকী সংখ্যা আন ৰাজ্য বা বছৰৰ।"
     }
   },
   {
@@ -1932,30 +1932,30 @@ module.exports = { questions: [
     "leaf": "assam-geography",
     "q": {
       "en": "The density of population in Assam as per the 2011 census was about",
-      "as": "২০১১ জনগণনা অনুসৰি অসমৰ জনসংখ্যা ঘনত্ব আছিল প্ৰায়"
+      "as": "2011 জনগণনা অনুসৰি অসমৰ জনসংখ্যা ঘনত্ব আছিল প্ৰায়"
     },
     "options": [
       {
         "en": "598 per sq km",
-        "as": "প্ৰতি বৰ্গ কিমিত ৫৯৮"
+        "as": "প্ৰতি বৰ্গ কিমিত 598"
       },
       {
         "en": "898 per sq km",
-        "as": "প্ৰতি বৰ্গ কিমিত ৮৯৮"
+        "as": "প্ৰতি বৰ্গ কিমিত 898"
       },
       {
         "en": "398 per sq km",
-        "as": "প্ৰতি বৰ্গ কিমিত ৩৯৮"
+        "as": "প্ৰতি বৰ্গ কিমিত 398"
       },
       {
         "en": "198 per sq km",
-        "as": "প্ৰতি বৰ্গ কিমিত ১৯৮"
+        "as": "প্ৰতি বৰ্গ কিমিত 198"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The density was about 398, which is close to the national average. The other figures are far too low or high.",
-      "as": "ঘনত্ব প্ৰায় ৩৯৮ আছিল, যি ৰাষ্ট্ৰীয় গড়ৰ ওচৰত। বাকী সংখ্যা বহু কম বা বেছি।"
+      "as": "ঘনত্ব প্ৰায় 398 আছিল, যি ৰাষ্ট্ৰীয় গড়ৰ ওচৰত। বাকী সংখ্যা বহু কম বা বেছি।"
     }
   },
   {
@@ -1963,30 +1963,30 @@ module.exports = { questions: [
     "leaf": "assam-geography",
     "q": {
       "en": "The literacy rate of Assam as per the 2011 census was about",
-      "as": "২০১১ জনগণনা অনুসৰি অসমৰ সাক্ষৰতা হাৰ আছিল প্ৰায়"
+      "as": "2011 জনগণনা অনুসৰি অসমৰ সাক্ষৰতা হাৰ আছিল প্ৰায়"
     },
     "options": [
       {
         "en": "92.19 per cent",
-        "as": "৯২.১৯ শতাংশ"
+        "as": "92.19 শতাংশ"
       },
       {
         "en": "72.19 per cent",
-        "as": "৭২.১৯ শতাংশ"
+        "as": "72.19 শতাংশ"
       },
       {
         "en": "62.19 per cent",
-        "as": "৬২.১৯ শতাংশ"
+        "as": "62.19 শতাংশ"
       },
       {
         "en": "82.19 per cent",
-        "as": "৮২.১৯ শতাংশ"
+        "as": "82.19 শতাংশ"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The rate was about 72 per cent, which is below the national average. The other figures are too low or too high.",
-      "as": "হাৰ প্ৰায় ৭২ শতাংশ আছিল, যি ৰাষ্ট্ৰীয় গড়তকৈ কম। বাকী সংখ্যা অতি কম বা বেছি।"
+      "as": "হাৰ প্ৰায় 72 শতাংশ আছিল, যি ৰাষ্ট্ৰীয় গড়তকৈ কম। বাকী সংখ্যা অতি কম বা বেছি।"
     }
   },
   {
@@ -1994,30 +1994,30 @@ module.exports = { questions: [
     "leaf": "assam-geography",
     "q": {
       "en": "The sex ratio of Assam as per the 2011 census was",
-      "as": "২০১১ জনগণনা অনুসৰি অসমৰ লিংগ অনুপাত আছিল"
+      "as": "2011 জনগণনা অনুসৰি অসমৰ লিংগ অনুপাত আছিল"
     },
     "options": [
       {
         "en": "958 females per 1000 males",
-        "as": "প্ৰতি ১০০০ পুৰুষত ৯৫৮ মহিলা"
+        "as": "প্ৰতি 1000 পুৰুষত 958 মহিলা"
       },
       {
         "en": "858 females per 1000 males",
-        "as": "প্ৰতি ১০০০ পুৰুষত ৮৫৮ মহিলা"
+        "as": "প্ৰতি 1000 পুৰুষত 858 মহিলা"
       },
       {
         "en": "1058 females per 1000 males",
-        "as": "প্ৰতি ১০০০ পুৰুষত ১০৫৮ মহিলা"
+        "as": "প্ৰতি 1000 পুৰুষত 1058 মহিলা"
       },
       {
         "en": "758 females per 1000 males",
-        "as": "প্ৰতি ১০০০ পুৰুষত ৭৫৮ মহিলা"
+        "as": "প্ৰতি 1000 পুৰুষত 758 মহিলা"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The ratio was about 958, which is better than several northern states. The other figures are too low or above parity.",
-      "as": "অনুপাত প্ৰায় ৯৫৮ আছিল, যি কেইবাখনো উত্তৰৰ ৰাজ্যতকৈ ভাল। বাকী সংখ্যা অতি কম বা সমতাৰ ওপৰত।"
+      "as": "অনুপাত প্ৰায় 958 আছিল, যি কেইবাখনো উত্তৰৰ ৰাজ্যতকৈ ভাল। বাকী সংখ্যা অতি কম বা সমতাৰ ওপৰত।"
     }
   },
   {
@@ -2273,7 +2273,7 @@ module.exports = { questions: [
     "leaf": "assam-geography",
     "q": {
       "en": "The great earthquake that devastated Assam in 1950 had its epicentre in",
-      "as": "১৯৫০ চনত অসম ধ্বংস কৰা মহাভূমিকম্পৰ কেন্দ্ৰ আছিল"
+      "as": "1950 চনত অসম ধ্বংস কৰা মহাভূমিকম্পৰ কেন্দ্ৰ আছিল"
     },
     "options": [
       {
@@ -2296,7 +2296,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "The 1950 quake centred near the Mishmi hills, which is why the Brahmaputra's bed rose. The Barak valley, Meghalaya and the sea are wrong locations.",
-      "as": "১৯৫০ৰ ভূমিকম্প মিছমি পাহাৰৰ ওচৰত, সেয়ে ব্ৰহ্মপুত্ৰৰ তলি উঠিছিল। বৰাক উপত্যকা, মেঘালয় আৰু সাগৰ ভুল স্থান।"
+      "as": "1950ৰ ভূমিকম্প মিছমি পাহাৰৰ ওচৰত, সেয়ে ব্ৰহ্মপুত্ৰৰ তলি উঠিছিল। বৰাক উপত্যকা, মেঘালয় আৰু সাগৰ ভুল স্থান।"
     }
   },
   {
@@ -2304,7 +2304,7 @@ module.exports = { questions: [
     "leaf": "assam-geography",
     "q": {
       "en": "The 1897 Assam earthquake is remembered because it",
-      "as": "১৮৯৭ চনৰ অসম ভূমিকম্প স্মৰণীয় কাৰণ ই"
+      "as": "1897 চনৰ অসম ভূমিকম্প স্মৰণীয় কাৰণ ই"
     },
     "options": [
       {
@@ -2327,7 +2327,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "The 1897 event was a great earthquake, which is why it shaped building practice. Minor, undersea and Bengal-only descriptions are wrong.",
-      "as": "১৮৯৭ৰ ঘটনা মহাভূমিকম্প আছিল, সেয়ে ই নিৰ্মাণ পদ্ধতি গঢ়িছিল। সামান্য, সাগৰৰ তল আৰু কেৱল বংগ বৰ্ণনা ভুল।"
+      "as": "1897ৰ ঘটনা মহাভূমিকম্প আছিল, সেয়ে ই নিৰ্মাণ পদ্ধতি গঢ়িছিল। সামান্য, সাগৰৰ তল আৰু কেৱল বংগ বৰ্ণনা ভুল।"
     }
   },
   {
@@ -2557,25 +2557,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1991",
-        "as": "১৯৯১"
+        "as": "1991"
       },
       {
         "en": "1981",
-        "as": "১৯৮১"
+        "as": "1981"
       },
       {
         "en": "2021",
-        "as": "২০২১"
+        "as": "2021"
       },
       {
         "en": "2011",
-        "as": "২০১১"
+        "as": "2011"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Raimona was declared in 2021, which is why it is the newest park. The other years belong to earlier additions.",
-      "as": "ৰায়মনা ২০২১ চনত ঘোষিত, সেয়ে ই নতুনতম উদ্যান। বাকী বছৰ আগৰ সংযোজনৰ।"
+      "as": "ৰায়মনা 2021 চনত ঘোষিত, সেয়ে ই নতুনতম উদ্যান। বাকী বছৰ আগৰ সংযোজনৰ।"
     }
   },
   {
@@ -4014,25 +4014,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "340 km",
-        "as": "৩৪০ কিমি"
+        "as": "340 কিমি"
       },
       {
         "en": "940 km",
-        "as": "৯৪০ কিমি"
+        "as": "940 কিমি"
       },
       {
         "en": "1,240 km",
-        "as": "১,২৪০ কিমি"
+        "as": "1,240 কিমি"
       },
       {
         "en": "640 km",
-        "as": "৬৪০ কিমি"
+        "as": "640 কিমি"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The river runs about 640 km through the state, which is why it is central to transport. The other figures are wrong.",
-      "as": "নদী ৰাজ্যৰ মাজেৰে প্ৰায় ৬৪০ কিমি বৈ যায়, সেয়ে ই পৰিবহণৰ কেন্দ্ৰ। বাকী সংখ্যা ভুল।"
+      "as": "নদী ৰাজ্যৰ মাজেৰে প্ৰায় 640 কিমি বৈ যায়, সেয়ে ই পৰিবহণৰ কেন্দ্ৰ। বাকী সংখ্যা ভুল।"
     }
   },
   {
@@ -4094,7 +4094,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "The main channel carries traffic along that stretch, which is why National Waterway 2 is defined there. The other options are too narrow or wrong.",
-      "as": "মূল গতিপথে সেই অংশত চলাচল কঢ়িয়ায়, সেয়ে ৰাষ্ট্ৰীয় জলপথ ২ তাত নিৰ্ধাৰিত। বাকী বিকল্প অতি সংকীৰ্ণ বা ভুল।"
+      "as": "মূল গতিপথে সেই অংশত চলাচল কঢ়িয়ায়, সেয়ে ৰাষ্ট্ৰীয় জলপথ 2 তাত নিৰ্ধাৰিত। বাকী বিকল্প অতি সংকীৰ্ণ বা ভুল।"
     }
   },
   {
@@ -4102,7 +4102,7 @@ module.exports = { questions: [
     "leaf": "assam-geography",
     "q": {
       "en": "National Waterway 2 in India runs on the",
-      "as": "ভাৰতত ৰাষ্ট্ৰীয় জলপথ ২ চলি আছে"
+      "as": "ভাৰতত ৰাষ্ট্ৰীয় জলপথ 2 চলি আছে"
     },
     "options": [
       {
@@ -4603,19 +4603,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2,800 mm",
-        "as": "২,৮০০ মিমি"
+        "as": "2,800 মিমি"
       },
       {
         "en": "800 mm",
-        "as": "৮০০ মিমি"
+        "as": "800 মিমি"
       },
       {
         "en": "1,200 mm",
-        "as": "১,২০০ মিমি"
+        "as": "1,200 মিমি"
       },
       {
         "en": "4,800 mm",
-        "as": "৪,৮০০ মিমি"
+        "as": "4,800 মিমি"
       }
     ],
     "correct": 0,
@@ -4696,19 +4696,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "about 0 degrees Celsius",
-        "as": "প্ৰায় ০ ডিগ্ৰী চেলছিয়াছ"
+        "as": "প্ৰায় 0 ডিগ্ৰী চেলছিয়াছ"
       },
       {
         "en": "about 10 degrees Celsius",
-        "as": "প্ৰায় ১০ ডিগ্ৰী চেলছিয়াছ"
+        "as": "প্ৰায় 10 ডিগ্ৰী চেলছিয়াছ"
       },
       {
         "en": "about minus 5 degrees Celsius",
-        "as": "প্ৰায় মাইনাছ ৫ ডিগ্ৰী চেলছিয়াছ"
+        "as": "প্ৰায় মাইনাছ 5 ডিগ্ৰী চেলছিয়াছ"
       },
       {
         "en": "about minus 20 degrees Celsius",
-        "as": "প্ৰায় মাইনাছ ২০ ডিগ্ৰী চেলছিয়াছ"
+        "as": "প্ৰায় মাইনাছ 20 ডিগ্ৰী চেলছিয়াছ"
       }
     ],
     "correct": 1,
@@ -4727,19 +4727,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "about 35 degrees Celsius",
-        "as": "প্ৰায় ৩৫ ডিগ্ৰী চেলছিয়াছ"
+        "as": "প্ৰায় 35 ডিগ্ৰী চেলছিয়াছ"
       },
       {
         "en": "about 45 degrees Celsius",
-        "as": "প্ৰায় ৪৫ ডিগ্ৰী চেলছিয়াছ"
+        "as": "প্ৰায় 45 ডিগ্ৰী চেলছিয়াছ"
       },
       {
         "en": "about 50 degrees Celsius",
-        "as": "প্ৰায় ৫০ ডিগ্ৰী চেলছিয়াছ"
+        "as": "প্ৰায় 50 ডিগ্ৰী চেলছিয়াছ"
       },
       {
         "en": "about 25 degrees Celsius",
-        "as": "প্ৰায় ২৫ ডিগ্ৰী চেলছিয়াছ"
+        "as": "প্ৰায় 25 ডিগ্ৰী চেলছিয়াছ"
       }
     ],
     "correct": 0,
@@ -5874,19 +5874,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "National Highway 1 to Punjab",
-        "as": "পাঞ্জাৱলৈ ৰাষ্ট্ৰীয় ঘাইপথ ১"
+        "as": "পাঞ্জাৱলৈ ৰাষ্ট্ৰীয় ঘাইপথ 1"
       },
       {
         "en": "National Highway 44 to Kerala",
-        "as": "কেৰালালৈ ৰাষ্ট্ৰীয় ঘাইপথ ৪৪"
+        "as": "কেৰালালৈ ৰাষ্ট্ৰীয় ঘাইপথ 44"
       },
       {
         "en": "National Highway 48 to Mumbai",
-        "as": "মুম্বাইলৈ ৰাষ্ট্ৰীয় ঘাইপথ ৪৮"
+        "as": "মুম্বাইলৈ ৰাষ্ট্ৰীয় ঘাইপথ 48"
       },
       {
         "en": "National Highway 27 through the Siliguri corridor",
-        "as": "শিলিগুৰি কৰিড'ৰৰ মাজেৰে ৰাষ্ট্ৰীয় ঘাইপথ ২৭"
+        "as": "শিলিগুৰি কৰিড'ৰৰ মাজেৰে ৰাষ্ট্ৰীয় ঘাইপথ 27"
       }
     ],
     "correct": 3,
@@ -6489,7 +6489,7 @@ module.exports = { questions: [
     "leaf": "assam-geography",
     "q": {
       "en": "The 1950 earthquake altered the Brahmaputra because it",
-      "as": "১৯৫০ৰ ভূমিকম্পে ব্ৰহ্মপুত্ৰ সলনি কৰিছিল কাৰণ ই"
+      "as": "1950ৰ ভূমিকম্পে ব্ৰহ্মপুত্ৰ সলনি কৰিছিল কাৰণ ই"
     },
     "options": [
       {
@@ -8416,25 +8416,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "32,87,263 sq km",
-        "as": "৩২,৮৭,২৬৩ বৰ্গ কিমি"
+        "as": "32,87,263 বৰ্গ কিমি"
       },
       {
         "en": "28,87,263 sq km",
-        "as": "২৮,৮৭,২৬৩ বৰ্গ কিমি"
+        "as": "28,87,263 বৰ্গ কিমি"
       },
       {
         "en": "36,87,263 sq km",
-        "as": "৩৬,৮৭,২৬৩ বৰ্গ কিমি"
+        "as": "36,87,263 বৰ্গ কিমি"
       },
       {
         "en": "30,87,263 sq km",
-        "as": "৩০,৮৭,২৬৩ বৰ্গ কিমি"
+        "as": "30,87,263 বৰ্গ কিমি"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "India's area is about 32.87 lakh sq km, which makes it the seventh largest country. The other figures are wrong by lakhs.",
-      "as": "ভাৰতৰ মাটিকালি প্ৰায় ৩২.৮৭ লাখ বৰ্গ কিমি, সেয়ে ই সপ্তম বৃহত্তম দেশ। বাকী সংখ্যা লাখেৰে ভুল।"
+      "as": "ভাৰতৰ মাটিকালি প্ৰায় 32.87 লাখ বৰ্গ কিমি, সেয়ে ই সপ্তম বৃহত্তম দেশ। বাকী সংখ্যা লাখেৰে ভুল।"
     }
   },
   {
@@ -8447,25 +8447,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "6°4' N to 35°6' N",
-        "as": "৬°৪' উঃৰপৰা ৩৫°৬' উঃলৈ"
+        "as": "6°4' উঃৰপৰা 35°6' উঃলৈ"
       },
       {
         "en": "10°4' N to 39°6' N",
-        "as": "১০°৪' উঃৰপৰা ৩৯°৬' উঃলৈ"
+        "as": "10°4' উঃৰপৰা 39°6' উঃলৈ"
       },
       {
         "en": "12°4' N to 41°6' N",
-        "as": "১২°৪' উঃৰপৰা ৪১°৬' উঃলৈ"
+        "as": "12°4' উঃৰপৰা 41°6' উঃলৈ"
       },
       {
         "en": "8°4' N to 37°6' N",
-        "as": "৮°৪' উঃৰপৰা ৩৭°৬' উঃলৈ"
+        "as": "8°4' উঃৰপৰা 37°6' উঃলৈ"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The mainland spans 8°4' to 37°6' north, which is why the Tropic of Cancer crosses it. The other ranges are shifted.",
-      "as": "মূল ভূখণ্ড ৮°৪'ৰপৰা ৩৭°৬' উত্তৰলৈ, সেয়ে কৰ্কট ৰেখাই ইয়াক ছুই যায়। বাকী সীমা সৰকা।"
+      "as": "মূল ভূখণ্ড 8°4'ৰপৰা 37°6' উত্তৰলৈ, সেয়ে কৰ্কট ৰেখাই ইয়াক ছুই যায়। বাকী সীমা সৰকা।"
     }
   },
   {
@@ -8478,25 +8478,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "64°7' E to 93°25' E",
-        "as": "৬৪°৭' পূঃৰপৰা ৯৩°২৫' পূঃলৈ"
+        "as": "64°7' পূঃৰপৰা 93°25' পূঃলৈ"
       },
       {
         "en": "70°7' E to 95°25' E",
-        "as": "৭০°৭' পূঃৰপৰা ৯৫°২৫' পূঃলৈ"
+        "as": "70°7' পূঃৰপৰা 95°25' পূঃলৈ"
       },
       {
         "en": "68°7' E to 97°25' E",
-        "as": "৬৮°৭' পূঃৰপৰা ৯৭°২৫' পূঃলৈ"
+        "as": "68°7' পূঃৰপৰা 97°25' পূঃলৈ"
       },
       {
         "en": "72°7' E to 99°25' E",
-        "as": "৭২°৭' পূঃৰপৰা ৯৯°২৫' পূঃলৈ"
+        "as": "72°7' পূঃৰপৰা 99°25' পূঃলৈ"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The span is about 29 degrees, which is why Indian Standard Time is based on one meridian. The other spans are wrong.",
-      "as": "বিস্তাৰ প্ৰায় ২৯ ডিগ্ৰী, সেয়ে ভাৰতীয় মান সময় এক দ্ৰাঘিমাৰ ওপৰত আধাৰিত। বাকী বিস্তাৰ ভুল।"
+      "as": "বিস্তাৰ প্ৰায় 29 ডিগ্ৰী, সেয়ে ভাৰতীয় মান সময় এক দ্ৰাঘিমাৰ ওপৰত আধাৰিত। বাকী বিস্তাৰ ভুল।"
     }
   },
   {
@@ -8571,25 +8571,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "75° E",
-        "as": "৭৫° পূঃ"
+        "as": "75° পূঃ"
       },
       {
         "en": "90° E",
-        "as": "৯০° পূঃ"
+        "as": "90° পূঃ"
       },
       {
         "en": "68° E",
-        "as": "৬৮° পূঃ"
+        "as": "68° পূঃ"
       },
       {
         "en": "82°30' E",
-        "as": "৮২°৩০' পূঃ"
+        "as": "82°30' পূঃ"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The standard meridian is 82°30' east, which is why Mirzapur is used as the reference. The other meridians are not the standard.",
-      "as": "মান দ্ৰাঘিমা ৮২°৩০' পূব, সেয়ে মিৰ্জাপুৰক আধাৰ হিচাপে লোৱা হয়। বাকী দ্ৰাঘিমা মান নহয়।"
+      "as": "মান দ্ৰাঘিমা 82°30' পূব, সেয়ে মিৰ্জাপুৰক আধাৰ হিচাপে লোৱা হয়। বাকী দ্ৰাঘিমা মান নহয়।"
     }
   },
   {
@@ -8620,7 +8620,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "Mirzapur lies on 82°30' east, which is why it is the reference town. The other cities are not on the standard meridian.",
-      "as": "মিৰ্জাপুৰ ৮২°৩০' পূবত, সেয়ে ই আধাৰ চহৰ। বাকী চহৰ মান দ্ৰাঘিমাত নাই।"
+      "as": "মিৰ্জাপুৰ 82°30' পূবত, সেয়ে ই আধাৰ চহৰ। বাকী চহৰ মান দ্ৰাঘিমাত নাই।"
     }
   },
   {
@@ -8633,25 +8633,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "5,214 km",
-        "as": "৫,২১৪ কিমি"
+        "as": "5,214 কিমি"
       },
       {
         "en": "3,214 km",
-        "as": "৩,২১৪ কিমি"
+        "as": "3,214 কিমি"
       },
       {
         "en": "2,214 km",
-        "as": "২,২১৪ কিমি"
+        "as": "2,214 কিমি"
       },
       {
         "en": "4,214 km",
-        "as": "৪,২১৪ কিমি"
+        "as": "4,214 কিমি"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The north-south span is about 3,214 km, which is why the country covers several climatic zones. The other figures are wrong.",
-      "as": "উত্তৰ-দক্ষিণ বিস্তাৰ প্ৰায় ৩,২১৪ কিমি, সেয়ে দেশে কেইবাটাও জলবায়ু অঞ্চল সামৰে। বাকী সংখ্যা ভুল।"
+      "as": "উত্তৰ-দক্ষিণ বিস্তাৰ প্ৰায় 3,214 কিমি, সেয়ে দেশে কেইবাটাও জলবায়ু অঞ্চল সামৰে। বাকী সংখ্যা ভুল।"
     }
   },
   {
@@ -8664,25 +8664,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2,933 km",
-        "as": "২,৯৩৩ কিমি"
+        "as": "2,933 কিমি"
       },
       {
         "en": "1,933 km",
-        "as": "১,৯৩৩ কিমি"
+        "as": "1,933 কিমি"
       },
       {
         "en": "3,933 km",
-        "as": "৩,৯৩৩ কিমি"
+        "as": "3,933 কিমি"
       },
       {
         "en": "4,933 km",
-        "as": "৪,৯৩৩ কিমি"
+        "as": "4,933 কিমি"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The east-west span is about 2,933 km, which is why the sun rises about two hours earlier in the east. The other figures are wrong.",
-      "as": "পূব-পশ্চিম বিস্তাৰ প্ৰায় ২,৯৩৩ কিমি, সেয়ে পূবে সূৰ্য প্ৰায় দুই ঘণ্টা আগতে উদয় হয়। বাকী সংখ্যা ভুল।"
+      "as": "পূব-পশ্চিম বিস্তাৰ প্ৰায় 2,933 কিমি, সেয়ে পূবে সূৰ্য প্ৰায় দুই ঘণ্টা আগতে উদয় হয়। বাকী সংখ্যা ভুল।"
     }
   },
   {
@@ -8788,25 +8788,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "15,200 km",
-        "as": "১৫,২০০ কিমি"
+        "as": "15,200 কিমি"
       },
       {
         "en": "7,516 km",
-        "as": "৭,৫১৬ কিমি"
+        "as": "7,516 কিমি"
       },
       {
         "en": "22,200 km",
-        "as": "২২,২০০ কিমি"
+        "as": "22,200 কিমি"
       },
       {
         "en": "5,200 km",
-        "as": "৫,২০০ কিমি"
+        "as": "5,200 কিমি"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The land border is about 15,200 km, which is why boundary management is a major task. 7,516 km is the coastline, and the other figures are wrong.",
-      "as": "স্থল সীমান্ত প্ৰায় ১৫,২০০ কিমি, সেয়ে সীমা ব্যৱস্থাপনা বৃহৎ কাম। ৭,৫১৬ কিমি উপকূলৰেখা, আৰু বাকী সংখ্যা ভুল।"
+      "as": "স্থল সীমান্ত প্ৰায় 15,200 কিমি, সেয়ে সীমা ব্যৱস্থাপনা বৃহৎ কাম। 7,516 কিমি উপকূলৰেখা, আৰু বাকী সংখ্যা ভুল।"
     }
   },
   {
@@ -8819,25 +8819,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "15,200 km",
-        "as": "১৫,২০০ কিমি"
+        "as": "15,200 কিমি"
       },
       {
         "en": "5,516 km",
-        "as": "৫,৫১৬ কিমি"
+        "as": "5,516 কিমি"
       },
       {
         "en": "9,516 km",
-        "as": "৯,৫১৬ কিমি"
+        "as": "9,516 কিমি"
       },
       {
         "en": "7,516 km",
-        "as": "৭,৫১৬ কিমি"
+        "as": "7,516 কিমি"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The coastline runs about 7,516 km, which is why India has a large exclusive economic zone. 15,200 km is the land frontier.",
-      "as": "উপকূলৰেখা প্ৰায় ৭,৫১৬ কিমি, সেয়ে ভাৰতৰ বৃহৎ অৰ্থনৈতিক অঞ্চল আছে। ১৫,২০০ কিমি স্থল সীমান্ত।"
+      "as": "উপকূলৰেখা প্ৰায় 7,516 কিমি, সেয়ে ভাৰতৰ বৃহৎ অৰ্থনৈতিক অঞ্চল আছে। 15,200 কিমি স্থল সীমান্ত।"
     }
   },
   {
@@ -8930,7 +8930,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "The Radcliffe Line separates India from Pakistan, which is why it dates from 1947. The China, Nepal and Myanmar boundaries have other names.",
-      "as": "ৰেডক্লিফ ৰেখাই ভাৰত আৰু পাকিস্তান পৃথক কৰে, সেয়ে ই ১৯৪৭ চনৰ। চীন, নেপাল আৰু ম্যানমাৰ সীমাৰ বেলেগ নাম।"
+      "as": "ৰেডক্লিফ ৰেখাই ভাৰত আৰু পাকিস্তান পৃথক কৰে, সেয়ে ই 1947 চনৰ। চীন, নেপাল আৰু ম্যানমাৰ সীমাৰ বেলেগ নাম।"
     }
   },
   {
@@ -9744,7 +9744,7 @@ module.exports = { questions: [
     "leaf": "india-geography",
     "q": {
       "en": "The Indus Waters Treaty of 1960 allocated which rivers to India?",
-      "as": "১৯৬০ চনৰ সিন্ধু জল সন্ধিয়ে ভাৰতক কোন নদী দিছিল?"
+      "as": "1960 চনৰ সিন্ধু জল সন্ধিয়ে ভাৰতক কোন নদী দিছিল?"
     },
     "options": [
       {
@@ -11175,25 +11175,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1983",
-        "as": "১৯৮৩"
+        "as": "1983"
       },
       {
         "en": "1963",
-        "as": "১৯৬৩"
+        "as": "1963"
       },
       {
         "en": "1993",
-        "as": "১৯৯৩"
+        "as": "1993"
       },
       {
         "en": "1973",
-        "as": "১৯৭৩"
+        "as": "1973"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The project began in 1973, which is why that year is a landmark in wildlife policy. The other years are wrong.",
-      "as": "প্ৰকল্প ১৯৭৩ চনত আৰম্ভ, সেয়ে সেই বছৰ বন্যপ্ৰাণী নীতিত মাইলৰ খুঁটি। বাকী বছৰ ভুল।"
+      "as": "প্ৰকল্প 1973 চনত আৰম্ভ, সেয়ে সেই বছৰ বন্যপ্ৰাণী নীতিত মাইলৰ খুঁটি। বাকী বছৰ ভুল।"
     }
   },
   {
@@ -11206,25 +11206,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1982",
-        "as": "১৯৮২"
+        "as": "1982"
       },
       {
         "en": "2002",
-        "as": "২০০২"
+        "as": "2002"
       },
       {
         "en": "1992",
-        "as": "১৯৯২"
+        "as": "1992"
       },
       {
         "en": "1972",
-        "as": "১৯৭২"
+        "as": "1972"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The elephant project began in 1992, which is why it is separate from tiger conservation. The other years are wrong.",
-      "as": "হাতী প্ৰকল্প ১৯৯২ চনত আৰম্ভ, সেয়ে ই বাঘ সংৰক্ষণৰপৰা পৃথক। বাকী বছৰ ভুল।"
+      "as": "হাতী প্ৰকল্প 1992 চনত আৰম্ভ, সেয়ে ই বাঘ সংৰক্ষণৰপৰা পৃথক। বাকী বছৰ ভুল।"
     }
   },
   {
@@ -11237,25 +11237,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1992",
-        "as": "১৯৯২"
+        "as": "1992"
       },
       {
         "en": "1972",
-        "as": "১৯৭২"
+        "as": "1972"
       },
       {
         "en": "1952",
-        "as": "১৯৫২"
+        "as": "1952"
       },
       {
         "en": "1982",
-        "as": "১৯৮২"
+        "as": "1982"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The Act dates from 1972, which is why it is the base of wildlife law. The other years are wrong.",
-      "as": "আইন ১৯৭২ চনৰ, সেয়ে ই বন্যপ্ৰাণী আইনৰ ভেটি। বাকী বছৰ ভুল।"
+      "as": "আইন 1972 চনৰ, সেয়ে ই বন্যপ্ৰাণী আইনৰ ভেটি। বাকী বছৰ ভুল।"
     }
   },
   {
@@ -11268,19 +11268,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1986",
-        "as": "১৯৮৬"
+        "as": "1986"
       },
       {
         "en": "1976",
-        "as": "১৯৭৬"
+        "as": "1976"
       },
       {
         "en": "1996",
-        "as": "১৯৯৬"
+        "as": "1996"
       },
       {
         "en": "1966",
-        "as": "১৯৬৬"
+        "as": "1966"
       }
     ],
     "correct": 0,
@@ -11418,30 +11418,30 @@ module.exports = { questions: [
     "leaf": "india-geography",
     "q": {
       "en": "India's population as per the 2011 census was about",
-      "as": "২০১১ জনগণনা অনুসৰি ভাৰতৰ জনসংখ্যা আছিল প্ৰায়"
+      "as": "2011 জনগণনা অনুসৰি ভাৰতৰ জনসংখ্যা আছিল প্ৰায়"
     },
     "options": [
       {
         "en": "111 crore",
-        "as": "১১১ কোটি"
+        "as": "111 কোটি"
       },
       {
         "en": "131 crore",
-        "as": "১৩১ কোটি"
+        "as": "131 কোটি"
       },
       {
         "en": "101 crore",
-        "as": "১০১ কোটি"
+        "as": "101 কোটি"
       },
       {
         "en": "121 crore",
-        "as": "১২১ কোটি"
+        "as": "121 কোটি"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The figure was about 121 crore, which is why India ranks second in population. The other figures are wrong.",
-      "as": "সংখ্যা প্ৰায় ১২১ কোটি, সেয়ে জনসংখ্যাত ভাৰত দ্বিতীয়। বাকী সংখ্যা ভুল।"
+      "as": "সংখ্যা প্ৰায় 121 কোটি, সেয়ে জনসংখ্যাত ভাৰত দ্বিতীয়। বাকী সংখ্যা ভুল।"
     }
   },
   {
@@ -11449,30 +11449,30 @@ module.exports = { questions: [
     "leaf": "india-geography",
     "q": {
       "en": "India's population density as per the 2011 census was about",
-      "as": "২০১১ জনগণনা অনুসৰি ভাৰতৰ জনসংখ্যা ঘনত্ব আছিল প্ৰায়"
+      "as": "2011 জনগণনা অনুসৰি ভাৰতৰ জনসংখ্যা ঘনত্ব আছিল প্ৰায়"
     },
     "options": [
       {
         "en": "482 per sq km",
-        "as": "প্ৰতি বৰ্গ কিমিত ৪৮২"
+        "as": "প্ৰতি বৰ্গ কিমিত 482"
       },
       {
         "en": "582 per sq km",
-        "as": "প্ৰতি বৰ্গ কিমিত ৫৮২"
+        "as": "প্ৰতি বৰ্গ কিমিত 582"
       },
       {
         "en": "382 per sq km",
-        "as": "প্ৰতি বৰ্গ কিমিত ৩৮২"
+        "as": "প্ৰতি বৰ্গ কিমিত 382"
       },
       {
         "en": "282 per sq km",
-        "as": "প্ৰতি বৰ্গ কিমিত ২৮২"
+        "as": "প্ৰতি বৰ্গ কিমিত 282"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The density was about 382, which is why India is densely settled overall. The other figures are wrong.",
-      "as": "ঘনত্ব প্ৰায় ৩৮২, সেয়ে ভাৰত সামগ্ৰিকভাৱে ঘন বসতিপূৰ্ণ। বাকী সংখ্যা ভুল।"
+      "as": "ঘনত্ব প্ৰায় 382, সেয়ে ভাৰত সামগ্ৰিকভাৱে ঘন বসতিপূৰ্ণ। বাকী সংখ্যা ভুল।"
     }
   },
   {
@@ -11640,25 +11640,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "28 states and 8 union territories",
-        "as": "২৮ ৰাজ্য আৰু ৮ কেন্দ্ৰশাসিত অঞ্চল"
+        "as": "28 ৰাজ্য আৰু 8 কেন্দ্ৰশাসিত অঞ্চল"
       },
       {
         "en": "29 states and 7 union territories",
-        "as": "২৯ ৰাজ্য আৰু ৭ কেন্দ্ৰশাসিত অঞ্চল"
+        "as": "29 ৰাজ্য আৰু 7 কেন্দ্ৰশাসিত অঞ্চল"
       },
       {
         "en": "27 states and 9 union territories",
-        "as": "২৭ ৰাজ্য আৰু ৯ কেন্দ্ৰশাসিত অঞ্চল"
+        "as": "27 ৰাজ্য আৰু 9 কেন্দ্ৰশাসিত অঞ্চল"
       },
       {
         "en": "28 states and 7 union territories",
-        "as": "২৮ ৰাজ্য আৰু ৭ কেন্দ্ৰশাসিত অঞ্চল"
+        "as": "28 ৰাজ্য আৰু 7 কেন্দ্ৰশাসিত অঞ্চল"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The present count is 28 and 8, which is why Jammu and Kashmir and Ladakh appear as union territories. The other combinations are outdated.",
-      "as": "বৰ্তমান সংখ্যা ২৮ আৰু ৮, সেয়ে জম্মু-কাশ্মীৰ আৰু লাডাখ কেন্দ্ৰশাসিত অঞ্চল হিচাপে ওলায়। বাকী সংযোগ পুৰণি।"
+      "as": "বৰ্তমান সংখ্যা 28 আৰু 8, সেয়ে জম্মু-কাশ্মীৰ আৰু লাডাখ কেন্দ্ৰশাসিত অঞ্চল হিচাপে ওলায়। বাকী সংযোগ পুৰণি।"
     }
   },
   {
@@ -11671,25 +11671,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2004",
-        "as": "২০০৪"
+        "as": "2004"
       },
       {
         "en": "2010",
-        "as": "২০১০"
+        "as": "2010"
       },
       {
         "en": "2018",
-        "as": "২০১৮"
+        "as": "2018"
       },
       {
         "en": "2014",
-        "as": "২০১৪"
+        "as": "2014"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Telangana was carved out in 2014, which is why it is India's newest state. The other years are wrong.",
-      "as": "তেলেংগানা ২০১৪ চনত পৃথক, সেয়ে ই ভাৰতৰ নতুনতম ৰাজ্য। বাকী বছৰ ভুল।"
+      "as": "তেলেংগানা 2014 চনত পৃথক, সেয়ে ই ভাৰতৰ নতুনতম ৰাজ্য। বাকী বছৰ ভুল।"
     }
   },
   {
@@ -11702,25 +11702,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2010",
-        "as": "২০১০"
+        "as": "2010"
       },
       {
         "en": "1985",
-        "as": "১৯৮৫"
+        "as": "1985"
       },
       {
         "en": "2000",
-        "as": "২০০০"
+        "as": "2000"
       },
       {
         "en": "1990",
-        "as": "১৯৯০"
+        "as": "1990"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The state was formed in 2000, which is why it is also called Uttaranchal historically. The other years are wrong.",
-      "as": "ৰাজ্য ২০০০ চনত গঠিত, সেয়ে ই ঐতিহাসিকভাৱে উত্তৰাঞ্চলো বোলা হয়। বাকী বছৰ ভুল।"
+      "as": "ৰাজ্য 2000 চনত গঠিত, সেয়ে ই ঐতিহাসিকভাৱে উত্তৰাঞ্চলো বোলা হয়। বাকী বছৰ ভুল।"
     }
   },
   {
@@ -11733,25 +11733,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2010",
-        "as": "২০১০"
+        "as": "2010"
       },
       {
         "en": "2000",
-        "as": "২০০০"
+        "as": "2000"
       },
       {
         "en": "1995",
-        "as": "১৯৯৫"
+        "as": "1995"
       },
       {
         "en": "2005",
-        "as": "২০০৫"
+        "as": "2005"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Jharkhand was carved out of Bihar in 2000, which is why the year matches Uttarakhand and Chhattisgarh. The other years are wrong.",
-      "as": "ঝাৰখণ্ড ২০০০ চনত বিহাৰৰপৰা পৃথক, সেয়ে বছৰটো উত্তৰাখণ্ড আৰু ছত্তীশগড়ৰ লগত মিলে। বাকী বছৰ ভুল।"
+      "as": "ঝাৰখণ্ড 2000 চনত বিহাৰৰপৰা পৃথক, সেয়ে বছৰটো উত্তৰাখণ্ড আৰু ছত্তীশগড়ৰ লগত মিলে। বাকী বছৰ ভুল।"
     }
   },
   {
@@ -11764,25 +11764,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2000",
-        "as": "২০০০"
+        "as": "2000"
       },
       {
         "en": "1998",
-        "as": "১৯৯৮"
+        "as": "1998"
       },
       {
         "en": "2002",
-        "as": "২০০২"
+        "as": "2002"
       },
       {
         "en": "2006",
-        "as": "২০০৬"
+        "as": "2006"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Chhattisgarh was formed from Madhya Pradesh in 2000, which is why three states share that year. The other years are wrong.",
-      "as": "ছত্তীশগড় ২০০০ চনত মধ্য প্ৰদেশৰপৰা গঠিত, সেয়ে তিনি ৰাজ্যৰ বছৰ একেই। বাকী বছৰ ভুল।"
+      "as": "ছত্তীশগড় 2000 চনত মধ্য প্ৰদেশৰপৰা গঠিত, সেয়ে তিনি ৰাজ্যৰ বছৰ একেই। বাকী বছৰ ভুল।"
     }
   },
   {
@@ -12836,7 +12836,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "The first line ran in 1853 near Bombay, which is why that year is cited. The other routes came later.",
-      "as": "প্ৰথম ৰেল ১৮৫৩ চনত বম্বেৰ ওচৰত, সেয়ে সেই বছৰ উদ্ধৃত। বাকী পথ পিছত আহিছিল।"
+      "as": "প্ৰথম ৰেল 1853 চনত বম্বেৰ ওচৰত, সেয়ে সেই বছৰ উদ্ধৃত। বাকী পথ পিছত আহিছিল।"
     }
   },
   {
@@ -12942,19 +12942,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "National Waterway 3 in Kerala",
-        "as": "কেৰালাৰ ৰাষ্ট্ৰীয় জলপথ ৩"
+        "as": "কেৰালাৰ ৰাষ্ট্ৰীয় জলপথ 3"
       },
       {
         "en": "National Waterway 4 in Andhra",
-        "as": "অন্ধ্ৰৰ ৰাষ্ট্ৰীয় জলপথ ৪"
+        "as": "অন্ধ্ৰৰ ৰাষ্ট্ৰীয় জলপথ 4"
       },
       {
         "en": "National Waterway 1 on the Ganga",
-        "as": "গংগাৰ ৰাষ্ট্ৰীয় জলপথ ১"
+        "as": "গংগাৰ ৰাষ্ট্ৰীয় জলপথ 1"
       },
       {
         "en": "National Waterway 2 on the Brahmaputra",
-        "as": "ব্ৰহ্মপুত্ৰৰ ৰাষ্ট্ৰীয় জলপথ ২"
+        "as": "ব্ৰহ্মপুত্ৰৰ ৰাষ্ট্ৰীয় জলপথ 2"
       }
     ],
     "correct": 2,
@@ -13345,25 +13345,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1831",
-        "as": "১৮৩১"
+        "as": "1831"
       },
       {
         "en": "1851",
-        "as": "১৮৫১"
+        "as": "1851"
       },
       {
         "en": "1871",
-        "as": "১৮৭১"
+        "as": "1871"
       },
       {
         "en": "1891",
-        "as": "১৮৯১"
+        "as": "1891"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The survey dates from 1851, which is why it is one of the oldest such bodies. The other years are wrong.",
-      "as": "জৰীপ ১৮৫১ চনৰ, সেয়ে ই এনে আটাইতকৈ পুৰণি সংস্থাৰ এটা। বাকী বছৰ ভুল।"
+      "as": "জৰীপ 1851 চনৰ, সেয়ে ই এনে আটাইতকৈ পুৰণি সংস্থাৰ এটা। বাকী বছৰ ভুল।"
     }
   },
   {
@@ -13469,19 +13469,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "5 m per year",
-        "as": "বছৰি ৫ মিটাৰ"
+        "as": "বছৰি 5 মিটাৰ"
       },
       {
         "en": "5 cm per year",
-        "as": "বছৰি ৫ চেমি"
+        "as": "বছৰি 5 চেমি"
       },
       {
         "en": "5 mm per year",
-        "as": "বছৰি ৫ মিমি"
+        "as": "বছৰি 5 মিমি"
       },
       {
         "en": "50 cm per year",
-        "as": "বছৰি ৫০ চেমি"
+        "as": "বছৰি 50 চেমি"
       }
     ],
     "correct": 1,
@@ -14213,25 +14213,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1 October",
-        "as": "১ অক্টোবৰ"
+        "as": "1 অক্টোবৰ"
       },
       {
         "en": "1 June",
-        "as": "১ জুন"
+        "as": "1 জুন"
       },
       {
         "en": "1 April",
-        "as": "১ এপ্ৰিল"
+        "as": "1 এপ্ৰিল"
       },
       {
         "en": "1 August",
-        "as": "১ আগষ্ট"
+        "as": "1 আগষ্ট"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The normal date is 1 June, which is why forecasts are issued against it. April, August and October are wrong.",
-      "as": "সাধাৰণ তাৰিখ ১ জুন, সেয়ে পূৰ্বানুমান ইয়াৰ ওপৰত ভিত্তি কৰি জাৰি হয়। এপ্ৰিল, আগষ্ট আৰু অক্টোবৰ ভুল।"
+      "as": "সাধাৰণ তাৰিখ 1 জুন, সেয়ে পূৰ্বানুমান ইয়াৰ ওপৰত ভিত্তি কৰি জাৰি হয়। এপ্ৰিল, আগষ্ট আৰু অক্টোবৰ ভুল।"
     }
   },
   {
@@ -15050,25 +15050,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "500 nautical miles from the coast",
-        "as": "উপকূলৰপৰা ৫০০ নটিকেল মাইল"
+        "as": "উপকূলৰপৰা 500 নটিকেল মাইল"
       },
       {
         "en": "50 nautical miles from the coast",
-        "as": "উপকূলৰপৰা ৫০ নটিকেল মাইল"
+        "as": "উপকূলৰপৰা 50 নটিকেল মাইল"
       },
       {
         "en": "200 nautical miles from the coast",
-        "as": "উপকূলৰপৰা ২০০ নটিকেল মাইল"
+        "as": "উপকূলৰপৰা 200 নটিকেল মাইল"
       },
       {
         "en": "12 nautical miles from the coast",
-        "as": "উপকূলৰপৰা ১২ নটিকেল মাইল"
+        "as": "উপকূলৰপৰা 12 নটিকেল মাইল"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The zone reaches 200 nautical miles, which is why marine resources there are India's. Twelve miles is territorial water, and 500 and 50 are wrong.",
-      "as": "অঞ্চল ২০০ নটিকেল মাইললৈ, সেয়ে তাতৰ সামুদ্ৰিক সম্পদ ভাৰতৰ। বাৰ মাইল আঞ্চলিক জল, আৰু ৫০০ তথা ৫০ ভুল।"
+      "as": "অঞ্চল 200 নটিকেল মাইললৈ, সেয়ে তাতৰ সামুদ্ৰিক সম্পদ ভাৰতৰ। বাৰ মাইল আঞ্চলিক জল, আৰু 500 তথা 50 ভুল।"
     }
   },
   {
@@ -15081,25 +15081,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "3 nautical miles from the coast",
-        "as": "উপকূলৰপৰা ৩ নটিকেল মাইল"
+        "as": "উপকূলৰপৰা 3 নটিকেল মাইল"
       },
       {
         "en": "12 nautical miles from the coast",
-        "as": "উপকূলৰপৰা ১২ নটিকেল মাইল"
+        "as": "উপকূলৰপৰা 12 নটিকেল মাইল"
       },
       {
         "en": "200 nautical miles from the coast",
-        "as": "উপকূলৰপৰা ২০০ নটিকেল মাইল"
+        "as": "উপকূলৰপৰা 200 নটিকেল মাইল"
       },
       {
         "en": "24 nautical miles from the coast",
-        "as": "উপকূলৰপৰা ২৪ নটিকেল মাইল"
+        "as": "উপকূলৰপৰা 24 নটিকেল মাইল"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Sovereignty covers twelve miles, which is why that limit is enforced. 200 is the economic zone, and 24 and 3 are other limits.",
-      "as": "সাৰ্বভৌমত্ব বাৰ মাইললৈ, সেয়ে সেই সীমা বলবৎ। ২০০ অৰ্থনৈতিক অঞ্চল, আৰু ২৪ তথা ৩ আন সীমা।"
+      "as": "সাৰ্বভৌমত্ব বাৰ মাইললৈ, সেয়ে সেই সীমা বলবৎ। 200 অৰ্থনৈতিক অঞ্চল, আৰু 24 তথা 3 আন সীমা।"
     }
   },
   {
@@ -15732,25 +15732,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2010",
-        "as": "২০১০"
+        "as": "2010"
       },
       {
         "en": "2000",
-        "as": "২০০০"
+        "as": "2000"
       },
       {
         "en": "2005",
-        "as": "২০০৫"
+        "as": "2005"
       },
       {
         "en": "2015",
-        "as": "২০১৫"
+        "as": "2015"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The tribunal began in 2010, which is why environmental cases moved there. The other years are wrong.",
-      "as": "ন্যায়াধিকৰণ ২০১০ চনত আৰম্ভ, সেয়ে পৰিৱেশ গোচৰ তালৈ গ'ল। বাকী বছৰ ভুল।"
+      "as": "ন্যায়াধিকৰণ 2010 চনত আৰম্ভ, সেয়ে পৰিৱেশ গোচৰ তালৈ গ'ল। বাকী বছৰ ভুল।"
     }
   },
   {
@@ -16290,19 +16290,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "110 to 120 per cent",
-        "as": "১১০ৰপৰা ১২০ শতাংশ"
+        "as": "110ৰপৰা 120 শতাংশ"
       },
       {
         "en": "50 to 60 per cent",
-        "as": "৫০ৰপৰা ৬০ শতাংশ"
+        "as": "50ৰপৰা 60 শতাংশ"
       },
       {
         "en": "96 to 104 per cent",
-        "as": "৯৬ৰপৰা ১০৪ শতাংশ"
+        "as": "96ৰপৰা 104 শতাংশ"
       },
       {
         "en": "80 to 90 per cent",
-        "as": "৮০ৰপৰা ৯০ শতাংশ"
+        "as": "80ৰপৰা 90 শতাংশ"
       }
     ],
     "correct": 2,
@@ -16321,25 +16321,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "99 per cent of the long period average",
-        "as": "দীৰ্ঘকালীন গড়ৰ ৯৯ শতাংশ"
+        "as": "দীৰ্ঘকালীন গড়ৰ 99 শতাংশ"
       },
       {
         "en": "90 per cent of the long period average",
-        "as": "দীৰ্ঘকালীন গড়ৰ ৯০ শতাংশ"
+        "as": "দীৰ্ঘকালীন গড়ৰ 90 শতাংশ"
       },
       {
         "en": "50 per cent of the long period average",
-        "as": "দীৰ্ঘকালীন গড়ৰ ৫০ শতাংশ"
+        "as": "দীৰ্ঘকালীন গড়ৰ 50 শতাংশ"
       },
       {
         "en": "75 per cent of the long period average",
-        "as": "দীৰ্ঘকালীন গড়ৰ ৭৫ শতাংশ"
+        "as": "দীৰ্ঘকালীন গড়ৰ 75 শতাংশ"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Below 90 per cent is deficient, which is why drought policy uses the threshold. The other thresholds define drought or near normal.",
-      "as": "৯০ শতাংশৰ তলত অভাৱী, সেয়ে খৰাঙ নীতিয়ে সীমা ব্যৱহাৰ কৰে। বাকী সীমাই খৰাঙ বা প্ৰায় সাধাৰণ নিৰ্ধাৰণ কৰে।"
+      "as": "90 শতাংশৰ তলত অভাৱী, সেয়ে খৰাঙ নীতিয়ে সীমা ব্যৱহাৰ কৰে। বাকী সীমাই খৰাঙ বা প্ৰায় সাধাৰণ নিৰ্ধাৰণ কৰে।"
     }
   },
   {
@@ -17189,19 +17189,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1965",
-        "as": "১৯৬৫"
+        "as": "1965"
       },
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       },
       {
         "en": "1937",
-        "as": "১৯৩৭"
+        "as": "1937"
       },
       {
         "en": "1957",
-        "as": "১৯৫৭"
+        "as": "1957"
       }
     ],
     "correct": 1,
@@ -17220,19 +17220,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Simla Convention of 1914",
-        "as": "১৯১৪ চনৰ চিমলা সন্মিলনত"
+        "as": "1914 চনৰ চিমলা সন্মিলনত"
       },
       {
         "en": "Lucknow Pact of 1916",
-        "as": "১৯১৬ চনৰ লক্ষ্ণৌ চুক্তিত"
+        "as": "1916 চনৰ লক্ষ্ণৌ চুক্তিত"
       },
       {
         "en": "Poona Pact of 1932",
-        "as": "১৯৩২ চনৰ পুনা চুক্তিত"
+        "as": "1932 চনৰ পুনা চুক্তিত"
       },
       {
         "en": "Cabinet Mission of 1946",
-        "as": "১৯৪৬ চনৰ কেবিনেট মিছনত"
+        "as": "1946 চনৰ কেবিনেট মিছনত"
       }
     ],
     "correct": 0,
@@ -18300,7 +18300,7 @@ module.exports = { questions: [
     "leaf": "india-geography",
     "q": {
       "en": "The tsunami of 2004 affected India mainly along the",
-      "as": "২০০৪ চনৰ ছুনামিয়ে ভাৰতক মূলতঃ কাৰ কাষত প্ৰভাৱিত কৰিছিল"
+      "as": "2004 চনৰ ছুনামিয়ে ভাৰতক মূলতঃ কাৰ কাষত প্ৰভাৱিত কৰিছিল"
     },
     "options": [
       {
@@ -18331,7 +18331,7 @@ module.exports = { questions: [
     "leaf": "india-geography",
     "q": {
       "en": "The 1999 Odisha super cyclone is remembered because it",
-      "as": "১৯৯৯ চনৰ ওড়িশা মহা ঘূৰ্ণীবতাহ স্মৰণীয় কাৰণ ই"
+      "as": "1999 চনৰ ওড়িশা মহা ঘূৰ্ণীবতাহ স্মৰণীয় কাৰণ ই"
     },
     "options": [
       {
@@ -18362,7 +18362,7 @@ module.exports = { questions: [
     "leaf": "india-geography",
     "q": {
       "en": "The Bhuj earthquake of 2001 occurred in",
-      "as": "২০০১ চনৰ ভুজ ভূমিকম্প হৈছিল"
+      "as": "2001 চনৰ ভুজ ভূমিকম্প হৈছিল"
     },
     "options": [
       {
@@ -18393,7 +18393,7 @@ module.exports = { questions: [
     "leaf": "india-geography",
     "q": {
       "en": "The Latur earthquake of 1993 occurred in",
-      "as": "১৯৯৩ চনৰ লাটুৰ ভূমিকম্প হৈছিল"
+      "as": "1993 চনৰ লাটুৰ ভূমিকম্প হৈছিল"
     },
     "options": [
       {
@@ -18455,7 +18455,7 @@ module.exports = { questions: [
     "leaf": "india-geography",
     "q": {
       "en": "The Kerala floods of 2018 were caused mainly by",
-      "as": "২০১৮ চনৰ কেৰালা বান মূলতঃ কাৰ কাৰণে হৈছিল"
+      "as": "2018 চনৰ কেৰালা বান মূলতঃ কাৰ কাৰণে হৈছিল"
     },
     "options": [
       {
@@ -18677,25 +18677,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2020",
-        "as": "২০২০"
+        "as": "2020"
       },
       {
         "en": "2012",
-        "as": "২০১২"
+        "as": "2012"
       },
       {
         "en": "1987",
-        "as": "১৯৮৭"
+        "as": "1987"
       },
       {
         "en": "2002",
-        "as": "২০০২"
+        "as": "2002"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The 2012 revision is the current framework, which is why it is cited. The other years are earlier versions or none.",
-      "as": "২০১২ৰ পুনৰীক্ষণ বৰ্তমানৰ গাঁথনি, সেয়ে ই উদ্ধৃত। বাকী বছৰ আগৰ সংস্কৰণ বা নহয়।"
+      "as": "2012ৰ পুনৰীক্ষণ বৰ্তমানৰ গাঁথনি, সেয়ে ই উদ্ধৃত। বাকী বছৰ আগৰ সংস্কৰণ বা নহয়।"
     }
   },
   {
@@ -18920,7 +18920,7 @@ module.exports = { questions: [
     "leaf": "india-geography",
     "q": {
       "en": "The Ganga water sharing treaty of 1996 was signed with",
-      "as": "১৯৯৬ চনৰ গংগা জল ভাগ চুক্তি কাৰ লগত স্বাক্ষৰিত"
+      "as": "1996 চনৰ গংগা জল ভাগ চুক্তি কাৰ লগত স্বাক্ষৰিত"
     },
     "options": [
       {

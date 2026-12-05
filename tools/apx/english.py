@@ -240,21 +240,21 @@ def rows():
         "The idiom means to delay or waste time.", "বাক্যৰীতিটোৰ অৰ্থ পলম কৰা বা সময় নষ্ট কৰা।"))
 
     # ---------------- sentence-rearrangement (5) ----------------
-    A(R("Arrange to form a correct sentence: (1) is (2) this (3) my (4) house.", "শুদ্ধ বাক্য গঠন কৰিবলৈ সজাওক: (১) is (২) this (৩) my (৪) house।",
-        [("2-1-3-4", "২-১-৩-৪"), ("1-2-3-4", "১-২-৩-৪"), ("3-4-1-2", "৩-৪-১-২"), ("2-3-1-4", "২-৩-১-৪")], 0,
-        "The sentence is 'This is my house', i.e. 2-1-3-4.", "বাক্যটো 'This is my house', অৰ্থাৎ ২-১-৩-৪।"))
-    A(R("Arrange to form a correct sentence: (1) plays (2) she (3) well (4) the piano.", "শুদ্ধ বাক্য গঠন কৰিবলৈ সজাওক: (১) plays (২) she (৩) well (৪) the piano।",
-        [("2-1-4-3", "২-১-৪-৩"), ("1-2-4-3", "১-২-৪-৩"), ("2-4-1-3", "২-৪-১-৩"), ("4-3-2-1", "৪-৩-২-১")], 0,
-        "The sentence is 'She plays the piano well', i.e. 2-1-4-3.", "বাক্যটো 'She plays the piano well', অৰ্থাৎ ২-১-৪-৩।"))
-    A(R("Arrange to form a correct sentence: (1) a (2) is (3) doctor (4) he.", "শুদ্ধ বাক্য গঠন কৰিবলৈ সজাওক: (১) a (২) is (৩) doctor (৪) he।",
-        [("4-2-1-3", "৪-২-১-৩"), ("2-4-1-3", "২-৪-১-৩"), ("4-1-2-3", "৪-১-২-৩"), ("1-3-2-4", "১-৩-২-৪")], 0,
-        "The sentence is 'He is a doctor', i.e. 4-2-1-3.", "বাক্যটো 'He is a doctor', অৰ্থাৎ ৪-২-১-৩।"))
-    A(R("Arrange to form a correct sentence: (1) in (2) lives (3) Delhi (4) he.", "শুদ্ধ বাক্য গঠন কৰিবলৈ সজাওক: (১) in (২) lives (৩) Delhi (৪) he।",
-        [("4-2-1-3", "৪-২-১-৩"), ("4-1-3-2", "৪-১-৩-২"), ("2-4-1-3", "২-৪-১-৩"), ("3-1-4-2", "৩-১-৪-২")], 0,
-        "The sentence is 'He lives in Delhi', i.e. 4-2-1-3.", "বাক্যটো 'He lives in Delhi', অৰ্থাৎ ৪-২-১-৩।"))
-    A(R("Arrange to form a correct sentence: (1) very (2) is (3) she (4) kind.", "শুদ্ধ বাক্য গঠন কৰিবলৈ সজাওক: (১) very (২) is (৩) she (৪) kind।",
-        [("3-2-1-4", "৩-২-১-৪"), ("2-3-1-4", "২-৩-১-৪"), ("3-1-2-4", "৩-১-২-৪"), ("1-4-3-2", "১-৪-৩-২")], 0,
-        "The sentence is 'She is very kind', i.e. 3-2-1-4.", "বাক্যটো 'She is very kind', অৰ্থাৎ ৩-২-১-৪।"))
+    A(R("Arrange to form a correct sentence: (1) is (2) this (3) my (4) house.", "শুদ্ধ বাক্য গঠন কৰিবলৈ সজাওক: (1) is (2) this (3) my (4) house।",
+        [("2-1-3-4", "2-1-3-4"), ("1-2-3-4", "1-2-3-4"), ("3-4-1-2", "3-4-1-2"), ("2-3-1-4", "2-3-1-4")], 0,
+        "The sentence is 'This is my house', i.e. 2-1-3-4.", "বাক্যটো 'This is my house', অৰ্থাৎ 2-1-3-4।"))
+    A(R("Arrange to form a correct sentence: (1) plays (2) she (3) well (4) the piano.", "শুদ্ধ বাক্য গঠন কৰিবলৈ সজাওক: (1) plays (2) she (3) well (4) the piano।",
+        [("2-1-4-3", "2-1-4-3"), ("1-2-4-3", "1-2-4-3"), ("2-4-1-3", "2-4-1-3"), ("4-3-2-1", "4-3-2-1")], 0,
+        "The sentence is 'She plays the piano well', i.e. 2-1-4-3.", "বাক্যটো 'She plays the piano well', অৰ্থাৎ 2-1-4-3।"))
+    A(R("Arrange to form a correct sentence: (1) a (2) is (3) doctor (4) he.", "শুদ্ধ বাক্য গঠন কৰিবলৈ সজাওক: (1) a (2) is (3) doctor (4) he।",
+        [("4-2-1-3", "4-2-1-3"), ("2-4-1-3", "2-4-1-3"), ("4-1-2-3", "4-1-2-3"), ("1-3-2-4", "1-3-2-4")], 0,
+        "The sentence is 'He is a doctor', i.e. 4-2-1-3.", "বাক্যটো 'He is a doctor', অৰ্থাৎ 4-2-1-3।"))
+    A(R("Arrange to form a correct sentence: (1) in (2) lives (3) Delhi (4) he.", "শুদ্ধ বাক্য গঠন কৰিবলৈ সজাওক: (1) in (2) lives (3) Delhi (4) he।",
+        [("4-2-1-3", "4-2-1-3"), ("4-1-3-2", "4-1-3-2"), ("2-4-1-3", "2-4-1-3"), ("3-1-4-2", "3-1-4-2")], 0,
+        "The sentence is 'He lives in Delhi', i.e. 4-2-1-3.", "বাক্যটো 'He lives in Delhi', অৰ্থাৎ 4-2-1-3।"))
+    A(R("Arrange to form a correct sentence: (1) very (2) is (3) she (4) kind.", "শুদ্ধ বাক্য গঠন কৰিবলৈ সজাওক: (1) very (2) is (3) she (4) kind।",
+        [("3-2-1-4", "3-2-1-4"), ("2-3-1-4", "2-3-1-4"), ("3-1-2-4", "3-1-2-4"), ("1-4-3-2", "1-4-3-2")], 0,
+        "The sentence is 'She is very kind', i.e. 3-2-1-4.", "বাক্যটো 'She is very kind', অৰ্থাৎ 3-2-1-4।"))
 
     # ---------------- one-word-substitution (7) ----------------
     A(R("One who studies the stars is called an —", "তৰা অধ্যয়ন কৰা মানুহক কি বোলা হয় —",

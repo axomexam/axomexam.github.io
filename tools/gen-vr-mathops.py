@@ -119,10 +119,10 @@ for mapping in MORE_MAPS:
 FUNCS = [
     ("a # b = a² - b²", lambda a, b: a * a - b * b, "a² - b²", "a² − b²"),
     ("a # b = a × b + a", lambda a, b: a * b + a, "a×b + a", "a×b + a"),
-    ("a # b = (a + b) × 2", lambda a, b: (a + b) * 2, "(a+b)×2", "(a+b)×২"),
+    ("a # b = (a + b) × 2", lambda a, b: (a + b) * 2, "(a+b)×2", "(a+b)×2"),
     ("a # b = a² + b", lambda a, b: a * a + b, "a² + b", "a² + b"),
     ("a # b = a × (a + b)", lambda a, b: a * (a + b), "a(a+b)", "a(a+b)"),
-    ("a # b = 2a + 3b", lambda a, b: 2 * a + 3 * b, "2a + 3b", "২a + ৩b"),
+    ("a # b = 2a + 3b", lambda a, b: 2 * a + 3 * b, "2a + 3b", "2a + 3b"),
     ("a # b = a² - a × b", lambda a, b: a * a - a * b, "a² - ab", "a² − ab"),
     ("a # b = (a - b)²", lambda a, b: (a - b) ** 2, "(a-b)²", "(a−b)²"),
 ]

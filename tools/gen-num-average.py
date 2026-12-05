@@ -37,7 +37,7 @@ for a, b in [(15, 45), (23, 67), (101, 149), (8, 72), (250, 310), (37, 83)]:
         f"{as_num(a)} ৰ পৰা {as_num(b)} লৈকে সকলো পূৰ্ণসংখ্যাৰ গড় নিৰ্ণয় কৰা।",
         r2(v), [r2(v + 2), r2(v - 2), b - a, r2((a + b))],
         f"Average = (first + last)/2 = ({a} + {b})/2 = {r2(v)}.",
-        f"গড় = ({as_num(a)} + {as_num(b)})/২ = {as_num(r2(v))}।")
+        f"গড় = ({as_num(a)} + {as_num(b)})/2 = {as_num(r2(v))}।")
 
 # 3. new average when adding
 for n, avg, x in [(10, 24, 46), (15, 32, 64), (20, 45, 85), (12, 18, 42),
@@ -123,7 +123,7 @@ for n in [20, 25, 40, 50, 60, 80]:
         f"প্ৰথম {as_num(n)} টা স্বাভাৱিক সংখ্যাৰ গড় নিৰ্ণয় কৰা।",
         r2(v), [r2(n / 2), r2(v + 1), r2(v - 1), n],
         f"Average = (n+1)/2 = ({n}+1)/2 = {r2(v)}.",
-        f"গড় = (n+১)/২ = {as_num(r2(v))}।")
+        f"গড় = (n+1)/2 = {as_num(r2(v))}।")
 for n in [10, 12, 15, 20]:
     v = (n + 1) * (2 * n + 1) / 6
     add(f"Find the average of the squares of the first {n} natural numbers.",

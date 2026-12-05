@@ -10,7 +10,7 @@ from urllib.parse import quote
 ROOT = Path(__file__).resolve().parent.parent
 BASE = ROOT / "data/exams/assam-police-combo/world-geography"
 SRC = ROOT / "data/exams/rrb-ntpc/general-awareness/geography/world-geography/question-001.json"
-AS_DIGITS = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
+AS_DIGITS = str.maketrans("0123456789", "0123456789")
 
 PHYS_IDS = (
     [6, 7, 10, 13, 14, 17, 19, 24, 29, 30]
@@ -86,7 +86,7 @@ LINES = [
     ("Durand Line", "Pakistan and Afghanistan", "ডুৰাণ্ড লাইন", "পাকিস্তান আৰু আফগানিস্তান"),
     ("Radcliffe Line", "India and Pakistan", "ৰেডক্লিফ লাইন", "ভাৰত আৰু পাকিস্তান"),
     ("McMahon Line", "India and China", "মেকমহন লাইন", "ভাৰত আৰু চীন"),
-    ("38th parallel", "North Korea and South Korea", "৩৮সংখ্যক সমান্তৰাল", "উত্তৰ কোৰিয়া আৰু দক্ষিণ কোৰিয়া"),
+    ("38th parallel", "North Korea and South Korea", "38সংখ্যক সমান্তৰাল", "উত্তৰ কোৰিয়া আৰু দক্ষিণ কোৰিয়া"),
 ]
 
 
@@ -263,7 +263,7 @@ AS_Q_FIX = {
     "The world's largest tropical rainforest, the Amazon rainforest, is mainly in:": "বিশ্বৰ আটাইতকৈ ডাঙৰ ক্ৰান্তীয় বৰষুণ বন, আমাজন বৰষুণ বন, মূলতঃ ক'ত অৱস্থিত?",
     "Which line of latitude runs across the middle of India?": "ভাৰতৰ মাজেৰে কোনটো অক্ষৰেখা যায়?",
     "The largest gulf in the world is the:": "বিশ্বৰ আটাইতকৈ ডাঙৰ উপসাগৰটো হ'ল:",
-    "The 38th parallel is the border between which two sides?": "৩৮তম সমান্তৰাল ৰেখা কোন দুখন দেশৰ মাজৰ সীমা?",
+    "The 38th parallel is the border between which two sides?": "38তম সমান্তৰাল ৰেখা কোন দুখন দেশৰ মাজৰ সীমা?",
     "The Durand Line is the border between which two sides?": "ডুৰাণ্ড লাইন কোন দুখন দেশৰ মাজৰ সীমা?",
     "The Radcliffe Line is the border between which two sides?": "ৰেডক্লিফ লাইন কোন দুখন দেশৰ মাজৰ সীমা?",
     "The McMahon Line is the border between which two sides?": "মেকমহন লাইন কোন দুখন দেশৰ মাজৰ সীমা?",

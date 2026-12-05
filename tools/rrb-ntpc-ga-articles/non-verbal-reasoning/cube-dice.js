@@ -83,7 +83,7 @@ module.exports = {
       },
       a: {
         en: "Usually one to three in the 30-question reasoning set of CBT-1, and a similar number in CBT-2. The count changes with the shift, so learn the rules rather than relying on how many will come.",
-        as: "সাধাৰণতে CBT-1 ৰ ৩০-প্ৰশ্নৰ যুক্তিতৰ্ক সংহতিত এটাৰ পৰা তিনিটা, আৰু CBT-2 তো একেই পৰিমাণ। সংখ্যা শিফ্টৰ সৈতে সলনি হয়, গতিকে কিমান আহিব তাৰ ওপৰত নিৰ্ভৰ নকৰি নিয়মবোৰ শিকক।",
+        as: "সাধাৰণতে CBT-1 ৰ 30-প্ৰশ্নৰ যুক্তিতৰ্ক সংহতিত এটাৰ পৰা তিনিটা, আৰু CBT-2 তো একেই পৰিমাণ। সংখ্যা শিফ্টৰ সৈতে সলনি হয়, গতিকে কিমান আহিব তাৰ ওপৰত নিৰ্ভৰ নকৰি নিয়মবোৰ শিকক।",
       },
     },
     {

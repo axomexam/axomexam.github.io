@@ -95,7 +95,7 @@ HOMOPHONES = {
     "who's": ("the contraction of 'who is'", "'who is' ৰ সংক্ষিপ্ত ৰূপ"),
     "to": ("a preposition or part of the infinitive", "অনুসৰ্গ / infinitive ৰ অংশ"),
     "too": ("an adverb meaning 'also' or 'excessively'", "'বঢ়িয়াও' বা 'অত্যধিক'"),
-    "two": ("the number 2", "সংখ্যা ২"),
+    "two": ("the number 2", "সংখ্যা 2"),
     "of": ("a preposition showing belonging", "সম্পৰ্কসূচক অনুসৰ্গ"),
     "off": ("away from, or not on", "আঁতৰত / বন্ধ"),
     "hear": ("to perceive sound", "শুনা"),

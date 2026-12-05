@@ -43,11 +43,11 @@ const CATEGORIES = [
     },
     q: {
       en: "Which country hosted the 2022 FIFA World Cup?",
-      as: "২০২২ চনৰ ফিফা বিশ্বকাপ কোনে আয়োজন কৰিছিল?",
+      as: "2022 চনৰ ফিফা বিশ্বকাপ কোনে আয়োজন কৰিছিল?",
       aen: "Qatar",
       aas: "কাটাৰ",
       een: "The 2022 FIFA World Cup was held in Qatar from 20 November to 18 December 2022. It was the first World Cup hosted in the Arab world.",
-      eas: "২০২২ চনৰ ফিফা বিশ্বকাপ কাটাৰত ২০ নৱেম্বৰৰ পৰা ১৮ ডিচেম্বৰ ২০২২ লৈকে অনুষ্ঠিত হৈছিল। ই আৰৱ বিশ্বৰ প্ৰথমখন বিশ্বকাপ আছিল।",
+      eas: "2022 চনৰ ফিফা বিশ্বকাপ কাটাৰত 20 নৱেম্বৰৰ পৰা 18 ডিচেম্বৰ 2022 লৈকে অনুষ্ঠিত হৈছিল। ই আৰৱ বিশ্বৰ প্ৰথমখন বিশ্বকাপ আছিল।",
     },
   },
   {
@@ -65,7 +65,7 @@ const CATEGORIES = [
       aen: "Bharat Ratna",
       aas: "ভাৰত ৰত্ন",
       een: "The Bharat Ratna is the highest civilian award of the Republic of India. It was instituted in 1954 and is awarded for exceptional service towards advancement of art, literature, science and public service.",
-      eas: "ভাৰত ৰত্ন ভাৰত গণৰাজ্যৰ সৰ্বোচ্চ অসামৰিক সন্মান। ১৯৫৪ চনত আৰম্ভ কৰা এই বঁটা কলা, সাহিত্য, বিজ্ঞান আৰু ৰাজহুৱা সেৱাৰ অসাধাৰণ অৱদানৰ বাবে প্ৰদান কৰা হয়।",
+      eas: "ভাৰত ৰত্ন ভাৰত গণৰাজ্যৰ সৰ্বোচ্চ অসামৰিক সন্মান। 1954 চনত আৰম্ভ কৰা এই বঁটা কলা, সাহিত্য, বিজ্ঞান আৰু ৰাজহুৱা সেৱাৰ অসাধাৰণ অৱদানৰ বাবে প্ৰদান কৰা হয়।",
     },
   },
   {
@@ -81,9 +81,9 @@ const CATEGORIES = [
       en: "World Environment Day is observed on which date every year?",
       as: "বিশ্ব পৰিৱেশ দিৱস প্ৰতি বছৰে কোন তাৰিখে পালন কৰা হয়?",
       aen: "5 June",
-      aas: "৫ জুন",
+      aas: "5 জুন",
       een: "World Environment Day is celebrated on 5 June every year to encourage awareness and action for the protection of the environment. It was first held in 1974.",
-      eas: "বিশ্ব পৰিৱেশ দিৱস প্ৰতি বছৰে ৫ জুনত পৰিৱেশ সুৰক্ষাৰ বাবে সজাগতা আৰু পদক্ষেপ উৎসাহিত কৰিবলৈ পালন কৰা হয়। ই প্ৰথমবাৰ ১৯৭৪ চনত পালন কৰা হৈছিল।",
+      eas: "বিশ্ব পৰিৱেশ দিৱস প্ৰতি বছৰে 5 জুনত পৰিৱেশ সুৰক্ষাৰ বাবে সজাগতা আৰু পদক্ষেপ উৎসাহিত কৰিবলৈ পালন কৰা হয়। ই প্ৰথমবাৰ 1974 চনত পালন কৰা হৈছিল।",
     },
   },
   {
@@ -119,7 +119,7 @@ const CATEGORIES = [
       aen: "The President of India",
       aas: "ভাৰতৰ ৰাষ্ট্ৰপতি",
       een: "The President of India appoints the Chief Justice of India and the other judges of the Supreme Court under Article 124 of the Constitution.",
-      eas: "সংবিধানৰ অনুচ্ছেদ ১২৪ অনুসৰি ভাৰতৰ ৰাষ্ট্ৰপতিয়ে ভাৰতৰ প্ৰধান ন্যায়াধীশ আৰু উচ্চতম ন্যায়ালয়ৰ অন্যান্য ন্যায়াধীশক নিযুক্তি দিয়ে।",
+      eas: "সংবিধানৰ অনুচ্ছেদ 124 অনুসৰি ভাৰতৰ ৰাষ্ট্ৰপতিয়ে ভাৰতৰ প্ৰধান ন্যায়াধীশ আৰু উচ্চতম ন্যায়ালয়ৰ অন্যান্য ন্যায়াধীশক নিযুক্তি দিয়ে।",
     },
   },
   {
@@ -133,11 +133,11 @@ const CATEGORIES = [
     },
     q: {
       en: "Chandrayaan-3 made a soft landing near which region of the Moon?",
-      as: "চন্দ্ৰযান-৩-এ চন্দ্ৰৰ কোন অঞ্চলৰ ওচৰত কোমল অৱতৰণ কৰিছিল?",
+      as: "চন্দ্ৰযান-3-এ চন্দ্ৰৰ কোন অঞ্চলৰ ওচৰত কোমল অৱতৰণ কৰিছিল?",
       aen: "The lunar south pole",
       aas: "চন্দ্ৰৰ দক্ষিণ মেৰু",
       een: "Chandrayaan-3 landed near the lunar south pole on 23 August 2023, making India the first country to soft-land in that region.",
-      eas: "চন্দ্ৰযান-৩-এ ২৩ আগষ্ট ২০২৩ তাৰিখে চন্দ্ৰৰ দক্ষিণ মেৰুৰ ওচৰত অৱতৰণ কৰিছিল, যাৰ ফলত ভাৰত সেই অঞ্চলত কোমল অৱতৰণ কৰা প্ৰথম দেশ হিচাপে পৰিগণিত হয়।",
+      eas: "চন্দ্ৰযান-3-এ 23 আগষ্ট 2023 তাৰিখে চন্দ্ৰৰ দক্ষিণ মেৰুৰ ওচৰত অৱতৰণ কৰিছিল, যাৰ ফলত ভাৰত সেই অঞ্চলত কোমল অৱতৰণ কৰা প্ৰথম দেশ হিচাপে পৰিগণিত হয়।",
     },
   },
   {
@@ -173,7 +173,7 @@ const CATEGORIES = [
       aen: "New York, USA",
       aas: "নিউয়ৰ্ক, আমেৰিকা",
       een: "The United Nations headquarters is located in New York City, United States. It was established on 24 October 1945.",
-      eas: "ৰাষ্ট্ৰসংঘৰ মুখ্য কাৰ্যালয় আমেৰিকাৰ নিউয়ৰ্ক মহানগৰত অৱস্থিত। ই ২৪ অক্টোবৰ ১৯৪৫ চনত স্থাপিত হৈছিল।",
+      eas: "ৰাষ্ট্ৰসংঘৰ মুখ্য কাৰ্যালয় আমেৰিকাৰ নিউয়ৰ্ক মহানগৰত অৱস্থিত। ই 24 অক্টোবৰ 1945 চনত স্থাপিত হৈছিল।",
     },
   },
   {
@@ -191,7 +191,7 @@ const CATEGORIES = [
       aen: "Rajya Sabha and Lok Sabha",
       aas: "ৰাজ্যসভা আৰু লোকসভা",
       een: "Under Article 79 of the Constitution, the Parliament of India consists of the President, the Council of States (Rajya Sabha) and the House of the People (Lok Sabha).",
-      eas: "সংবিধানৰ অনুচ্ছেদ ৭৯ অনুসৰি ভাৰতৰ সংসদ ৰাষ্ট্ৰপতি, ৰাজ্য পৰিষদ (ৰাজ্যসভা) আৰু জনগণৰ সদন (লোকসভাৰে) গঠিত।",
+      eas: "সংবিধানৰ অনুচ্ছেদ 79 অনুসৰি ভাৰতৰ সংসদ ৰাষ্ট্ৰপতি, ৰাজ্য পৰিষদ (ৰাজ্যসভা) আৰু জনগণৰ সদন (লোকসভাৰে) গঠিত।",
     },
   },
   {
@@ -227,7 +227,7 @@ const CATEGORIES = [
       aen: "The Reserve Bank of India (RBI)",
       aas: "ভাৰতীয় ৰিজাৰ্ভ বেংক (আৰ বি আই)",
       een: "The Reserve Bank of India (RBI) is the central bank of India. It was established on 1 April 1935 and regulates the country's monetary policy.",
-      eas: "ভাৰতীয় ৰিজাৰ্ভ বেংক (আৰ বি আই) ভাৰতৰ কেন্দ্ৰীয় বেংক। ই ১ এপ্ৰিল ১৯৩৫ চনত স্থাপিত হৈছিল আৰু দেশৰ মুদ্ৰা নীতি নিয়ন্ত্ৰণ কৰে।",
+      eas: "ভাৰতীয় ৰিজাৰ্ভ বেংক (আৰ বি আই) ভাৰতৰ কেন্দ্ৰীয় বেংক। ই 1 এপ্ৰিল 1935 চনত স্থাপিত হৈছিল আৰু দেশৰ মুদ্ৰা নীতি নিয়ন্ত্ৰণ কৰে।",
     },
   },
   {
@@ -273,15 +273,15 @@ const CATEGORIES = [
     title: { en: "Summits & Conferences", as: "শীৰ্ষ সন্মিলন আৰু বৈঠক" },
     intro: {
       en: "Major bilateral and multilateral summits — G20, BRICS, SAARC, ASEAN, UN conferences and their host cities and outcomes.",
-      as: "প্ৰধান দ্বিপাক্ষিক আৰু বহুপাক্ষিক শীৰ্ষ সন্মিলন — জি২০, ব্ৰিক্স, চাৰ্ক, আছিয়ান, ৰাষ্ট্ৰসংঘৰ সন্মিলন আৰু তেওঁলোকৰ আয়োজক চহৰ আৰু ফলাফল।",
+      as: "প্ৰধান দ্বিপাক্ষিক আৰু বহুপাক্ষিক শীৰ্ষ সন্মিলন — জি20, ব্ৰিক্স, চাৰ্ক, আছিয়ান, ৰাষ্ট্ৰসংঘৰ সন্মিলন আৰু তেওঁলোকৰ আয়োজক চহৰ আৰু ফলাফল।",
     },
     q: {
       en: "Which country hosted the 2023 G20 Summit?",
-      as: "২০২৩ চনৰ জি২০ শীৰ্ষ সন্মিলন কোনে আয়োজন কৰিছিল?",
+      as: "2023 চনৰ জি20 শীৰ্ষ সন্মিলন কোনে আয়োজন কৰিছিল?",
       aen: "India",
       aas: "ভাৰত",
       een: "India hosted the 2023 G20 Summit in New Delhi on 9–10 September 2023. Its theme was 'Vasudhaiva Kutumbakam'.",
-      eas: "ভাৰতে ৯–১০ ছেপ্তেম্বৰ ২০২৩ তাৰিখে নতুন দিল্লীত ২০২৩ চনৰ জি২০ শীৰ্ষ সন্মিলন আয়োজন কৰিছিল। ইয়াৰ থিম আছিল 'বসুধৈৱ কুটুম্বকম'।",
+      eas: "ভাৰতে 9–10 ছেপ্তেম্বৰ 2023 তাৰিখে নতুন দিল্লীত 2023 চনৰ জি20 শীৰ্ষ সন্মিলন আয়োজন কৰিছিল। ইয়াৰ থিম আছিল 'বসুধৈৱ কুটুম্বকম'।",
     },
   },
   {
@@ -299,7 +299,7 @@ const CATEGORIES = [
       aen: "Dr. A.P.J. Abdul Kalam",
       aas: "ড° এ.পি.জে. আব্দুল কালাম",
       een: "Dr. A.P.J. Abdul Kalam, who passed away in 2015, was called the 'Missile Man of India' for his work on India's missile programmes.",
-      eas: "ড° এ.পি.জে. আব্দুল কালাম, যিয়ে ২০১৫ চনত ইহলীলা সম্বৰণ কৰিছিল, ভাৰতৰ ক্ষেপণাস্ত্ৰ কাৰ্যসূচীৰ কামৰ বাবে 'ভাৰতৰ ক্ষেপণাস্ত্ৰ মানৱ' বুলি জনা গৈছিল।",
+      eas: "ড° এ.পি.জে. আব্দুল কালাম, যিয়ে 2015 চনত ইহলীলা সম্বৰণ কৰিছিল, ভাৰতৰ ক্ষেপণাস্ত্ৰ কাৰ্যসূচীৰ কামৰ বাবে 'ভাৰতৰ ক্ষেপণাস্ত্ৰ মানৱ' বুলি জনা গৈছিল।",
     },
   },
 ];

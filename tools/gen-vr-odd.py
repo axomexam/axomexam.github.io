@@ -47,15 +47,15 @@ MULT7 = [14, 21, 28, 35, 42, 49, 56, 63, 70, 77, 84, 91]
 NON7 = [15, 20, 25, 30, 40, 45, 50, 55, 60, 65, 75, 80]
 for i in range(12):
     items = MULT7[i:i+3] + [NON7[i]]
-    setq(items, NON7[i], "multiples of 7", "৭ ৰ গুণিতক",
-         f"{NON7[i]} is not divisible by 7.", f"{as_num(NON7[i])} ৭ ৰে বিভাজ্য নহয়।")
+    setq(items, NON7[i], "multiples of 7", "7 ৰ গুণিতক",
+         f"{NON7[i]} is not divisible by 7.", f"{as_num(NON7[i])} 7 ৰে বিভাজ্য নহয়।")
 
 MULT9 = [18, 27, 36, 45, 54, 63, 72, 81, 90, 99]
 NON9 = [20, 25, 30, 40, 50, 60, 70, 80, 100, 110]
 for i in range(10):
     items = MULT9[i:i+3] + [NON9[i]]
-    setq(items, NON9[i], "multiples of 9", "৯ ৰ গুণিতক",
-         f"{NON9[i]} is not divisible by 9.", f"{as_num(NON9[i])} ৯ ৰে বিভাজ্য নহয়।")
+    setq(items, NON9[i], "multiples of 9", "9 ৰ গুণিতক",
+         f"{NON9[i]} is not divisible by 9.", f"{as_num(NON9[i])} 9 ৰে বিভাজ্য নহয়।")
 
 EVENS = [12, 18, 24, 30, 36, 42, 48, 54]
 ODD = [15, 21, 27, 33, 39, 45, 51, 57]

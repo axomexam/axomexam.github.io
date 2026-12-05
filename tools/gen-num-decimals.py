@@ -109,7 +109,7 @@ for good, bad in TERM:
         "তলৰ কোন ভগ্নাংশৰ দশমিক প্ৰকাশ সমাপ্ত হয়?",
         good, bad,
         f"{good} has a denominator of the form 2^m × 5^n, so its decimal terminates.",
-        f"{good} ৰ হৰ ২^m × ৫^n ৰূপত আছে, সেয়ে দশমিক সমাপ্ত হয়।")
+        f"{good} ৰ হৰ 2^m × 5^n ৰূপত আছে, সেয়ে দশমিক সমাপ্ত হয়।")
 
 # 7. mixed to improper
 MIX = [(5, 3, 8), (7, 5, 9), (9, 7, 11), (4, 5, 12), (8, 9, 13),
@@ -195,7 +195,7 @@ for good, bad in [("7/20", ["5/9", "7/15", "11/21"]), ("9/50", ["4/7", "5/12", "
         "তলৰ কোন ভগ্নাংশৰ দশমিক প্ৰকাশ সমাপ্ত হয়?",
         good, bad,
         f"{good} has a denominator of the form 2^m × 5^n, so its decimal terminates.",
-        f"{good} ৰ হৰ ২^m × ৫^n ৰূপত আছে, সেয়ে দশমিক সমাপ্ত হয়।")
+        f"{good} ৰ হৰ 2^m × 5^n ৰূপত আছে, সেয়ে দশমিক সমাপ্ত হয়।")
 
 for A, b, c in [(13, 3, 18), (15, 7, 19), (11, 9, 20), (14, 5, 21)]:
     v = F(A * c + b, c)

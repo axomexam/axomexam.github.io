@@ -40,7 +40,7 @@ const LEAVES = [
   ["miscellaneous-static-gk", ["misc"]],
 ];
 
-const AS_DIGITS = "০১২৩৪৫৬৭৮৯";
+const AS_DIGITS = "0123456789";
 const foldAs = (s) => String(s).replace(/[0-9]/g, (d) => AS_DIGITS[Number(d)]);
 
 function readRows(prefix) {

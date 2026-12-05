@@ -104,7 +104,7 @@ for pts, ans in [((1, 2, 2, 4, 3, 6), "Yes"), ((1, 1, 2, 3, 4, 5), "No"), ((0, 0
         f"({as_num(x1)}, {as_num(y1)}), ({as_num(x2)}, {as_num(y2)}) আৰু ({as_num(x3)}, {as_num(y3)}) বিন্দু তিনিটা সমৰেখীয় হয় নে নহয় পৰীক্ষা কৰা।",
         ans, ["Yes", "No", "Cannot be determined", "Only two are collinear"],
         f"The area of the triangle formed is {'0' if area==0 else str(area//2)}, so the points are {'collinear' if area==0 else 'not collinear'}.",
-        f"গঠিত ত্ৰিভুজৰ কালি {'০' if area==0 else as_num(area//2)}, সেয়ে বিন্দুবোৰ {'সমৰেখীয়' if area==0 else 'সমৰেখীয় নহয়'}।")
+        f"গঠিত ত্ৰিভুজৰ কালি {'0' if area==0 else as_num(area//2)}, সেয়ে বিন্দুবোৰ {'সমৰেখীয়' if area==0 else 'সমৰেখীয় নহয়'}।")
 
 # 10. intercepts
 for a, b in [(3, 4), (5, 2), (4, 6)]:

@@ -8,20 +8,20 @@ def rows():
 
     # ================= assam-history (45) =================
     A(R("In which year did Sukapha establish the Ahom kingdom in Assam?", "কোন বছৰত চুকাফাই অসমত আহোম ৰাজ্য প্ৰতিষ্ঠা কৰিছিল?",
-        [("1228 CE", "১২২৮ খ্ৰীষ্টাব্দ"), ("1253 CE", "১২৫৩ খ্ৰীষ্টাব্দ"), ("1187 CE", "১১৮৭ খ্ৰীষ্টাব্দ"), ("1305 CE", "১৩০৫ খ্ৰীষ্টাব্দ")], 0,
-        "Sukapha founded the Ahom kingdom in 1228 CE at Charaideo.", "চুকাফাই ১২২৮ খ্ৰীষ্টাব্দত চৰাইদেউত আহোম ৰাজ্য প্ৰতিষ্ঠা কৰিছিল।"))
+        [("1228 CE", "1228 খ্ৰীষ্টাব্দ"), ("1253 CE", "1253 খ্ৰীষ্টাব্দ"), ("1187 CE", "1187 খ্ৰীষ্টাব্দ"), ("1305 CE", "1305 খ্ৰীষ্টাব্দ")], 0,
+        "Sukapha founded the Ahom kingdom in 1228 CE at Charaideo.", "চুকাফাই 1228 খ্ৰীষ্টাব্দত চৰাইদেউত আহোম ৰাজ্য প্ৰতিষ্ঠা কৰিছিল।"))
     A(R("Who was the first Ahom king of Assam?", "অসমৰ প্ৰথম আহোম ৰজা কোন আছিল?",
         [("Sukapha", "চুকাফা"), ("Suteupha", "চুটেউফা"), ("Subinphaa", "চুবিনফা"), ("Sukhaangphaa", "চুখাংফা")], 0,
         "Sukapha was the first Ahom king and founder of the Ahom kingdom.", "চুকাফা আছিল প্ৰথম আহোম ৰজা আৰু আহোম ৰাজ্যৰ প্ৰতিষ্ঠাপক।"))
     A(R("The Battle of Saraighat was fought in which year?", "সৰাইঘাটৰ যুদ্ধ কোন বছৰত হৈছিল?",
-        [("1671", "১৬৭১"), ("1663", "১৬৬৩"), ("1682", "১৬৮২"), ("1615", "১৬১৫")], 0,
-        "The Battle of Saraighat was fought in 1671 between the Ahoms and the Mughals.", "সৰাইঘাটৰ যুদ্ধ ১৬৭১ চনত আহোম আৰু মোগলৰ মাজত হৈছিল।"))
+        [("1671", "1671"), ("1663", "1663"), ("1682", "1682"), ("1615", "1615")], 0,
+        "The Battle of Saraighat was fought in 1671 between the Ahoms and the Mughals.", "সৰাইঘাটৰ যুদ্ধ 1671 চনত আহোম আৰু মোগলৰ মাজত হৈছিল।"))
     A(R("Who led the Ahom army in the Battle of Saraighat?", "সৰাইঘাটৰ যুদ্ধত আহোম সেনাৰ নেতৃত্ব কোনে কৰিছিল?",
         [("Lachit Borphukan", "লাচিত বৰফুকন"), ("Rudra Singha", "ৰুদ্ৰ সিংহ"), ("Gadadhar Singha", "গদাধৰ সিংহ"), ("Momai Tamuli", "মোমাই তামুলী")], 0,
         "Lachit Borphukan commanded the Ahom forces at Saraighat.", "লাচিত বৰফুকনে সৰাইঘাটত আহোম সেনাৰ নেতৃত্ব দিছিল।"))
     A(R("The Treaty of Yandabo was signed in which year?", "য়াণ্ডাবু সন্ধি কোন বছৰত স্বাক্ষৰিত হৈছিল?",
-        [("1826", "১৮২৬"), ("1824", "১৮২৪"), ("1838", "১৮৩৮"), ("1817", "১৮১৭")], 0,
-        "The Treaty of Yandabo (1826) ended the First Anglo-Burmese War and brought Assam under British rule.", "য়াণ্ডাবু সন্ধি (১৮২৬) ৰ ফলত প্ৰথম ইংৰাজ-বাৰ্মা যুদ্ধ শেষ হৈ অসম ব্ৰিটিছ শাসনলৈ আহে।"))
+        [("1826", "1826"), ("1824", "1824"), ("1838", "1838"), ("1817", "1817")], 0,
+        "The Treaty of Yandabo (1826) ended the First Anglo-Burmese War and brought Assam under British rule.", "য়াণ্ডাবু সন্ধি (1826) ৰ ফলত প্ৰথম ইংৰাজ-বাৰ্মা যুদ্ধ শেষ হৈ অসম ব্ৰিটিছ শাসনলৈ আহে।"))
     A(R("Which dynasty ruled Kamarupa immediately after the Varman dynasty?", "বৰ্মন ৰাজবংশৰ পিছত কামৰূপত কোন ৰাজবংশে শাসন কৰিছিল?",
         [("Mlechchha dynasty", "ম্লেছ ৰাজবংশ"), ("Pala dynasty", "পাল ৰাজবংশ"), ("Kachari dynasty", "কছাৰী ৰাজবংশ"), ("Chutia dynasty", "চুতীয়া ৰাজবংশ")], 0,
         "The Mlechchha dynasty succeeded the Varman dynasty in Kamarupa.", "কামৰূপত বৰ্মন ৰাজবংশৰ পিছত ম্লেছ ৰাজবংশে শাসন কৰিছিল।"))
@@ -42,10 +42,10 @@ def rows():
         "Raja Ram Singh commanded the Mughal army defeated at Saraighat.", "সৰাইঘাটত পৰাস্ত হোৱা মোগল সেনাৰ নেতৃত্ব ৰাজা ৰাম সিংহই দিছিল।"))
     A(R("Mir Jumla invaded Assam during the reign of which Ahom king?", "মিৰজুমলাই কোন আহোম ৰজাৰ ৰাজত্বকালত অসম আক্ৰমণ কৰিছিল?",
         [("Jayadhwaj Singha", "জয়ধ্বজ সিংহ"), ("Chakradhwaj Singha", "চক্ৰধ্বজ সিংহ"), ("Pratap Singha", "প্ৰতাপ সিংহ"), ("Gadadhar Singha", "গদাধৰ সিংহ")], 0,
-        "Mir Jumla invaded Assam in 1662 during the reign of Jayadhwaj Singha.", "মিৰজুমলাই ১৬৬২ চনত জয়ধ্বজ সিংহৰ ৰাজত্বকালত অসম আক্ৰমণ কৰিছিল।"))
+        "Mir Jumla invaded Assam in 1662 during the reign of Jayadhwaj Singha.", "মিৰজুমলাই 1662 চনত জয়ধ্বজ সিংহৰ ৰাজত্বকালত অসম আক্ৰমণ কৰিছিল।"))
     A(R("The Treaty of Ghilajharighat was signed in which year?", "ঘিলাঝাৰীঘাটৰ সন্ধি কোন বছৰত স্বাক্ষৰিত হৈছিল?",
-        [("1663", "১৬৬৩"), ("1671", "১৬৭১"), ("1682", "১৬৮২"), ("1658", "১৬৫৮")], 0,
-        "The Treaty of Ghilajharighat was signed in 1663 after Mir Jumla's invasion.", "মিৰজুমলাৰ আক্ৰমণৰ পিছত ১৬৬৩ চনত ঘিলাঝাৰীঘাটৰ সন্ধি স্বাক্ষৰিত হৈছিল।"))
+        [("1663", "1663"), ("1671", "1671"), ("1682", "1682"), ("1658", "1658")], 0,
+        "The Treaty of Ghilajharighat was signed in 1663 after Mir Jumla's invasion.", "মিৰজুমলাৰ আক্ৰমণৰ পিছত 1663 চনত ঘিলাঝাৰীঘাটৰ সন্ধি স্বাক্ষৰিত হৈছিল।"))
     A(R("Which Ahom king is known as 'Bamuni Konwar'?", "কোন আহোম ৰজাক 'বামুণী কোঁৱৰ' বুলি জনা যায়?",
         [("Gadadhar Singha", "গদাধৰ সিংহ"), ("Rudra Singha", "ৰুদ্ৰ সিংহ"), ("Siva Singha", "শিৱ সিংহ"), ("Sukhrungphaa", "চুখ্ৰুংফা")], 0,
         "Gadadhar Singha was known as Bamuni Konwar before becoming king.", "ৰজা হোৱাৰ আগতে গদাধৰ সিংহক বামুণী কোঁৱৰ বুলি জনা গৈছিল।"))
@@ -60,7 +60,7 @@ def rows():
         "Suhungmung first took the Hindu title Swarganarayan.", "চুহুংমুং প্ৰথমে স্বৰ্গনাৰায়ণ হিন্দু উপাধি গ্ৰহণ কৰিছিল।"))
     A(R("The Ahom kingdom was annexed to British India after which war?", "কোন যুদ্ধৰ পিছত আহোম ৰাজ্য ব্ৰিটিছ ভাৰতত সংযুক্ত হৈছিল?",
         [("First Anglo-Burmese War", "প্ৰথম ইংৰাজ-বাৰ্মা যুদ্ধ"), ("Battle of Saraighat", "সৰাইঘাটৰ যুদ্ধ"), ("Second Anglo-Burmese War", "দ্বিতীয় ইংৰাজ-বাৰ্মা যুদ্ধ"), ("Third Anglo-Burmese War", "তৃতীয় ইংৰাজ-বাৰ্মা যুদ্ধ")], 0,
-        "The First Anglo-Burmese War (1824-26) ended with Yandabo and British annexation of Assam.", "প্ৰথম ইংৰাজ-বাৰ্মা যুদ্ধ (১৮২৪-২৬) য়াণ্ডাবুৰ সৈতে শেষ হৈ অসম ব্ৰিটিছৰ অন্তৰ্ভুক্ত হয়।"))
+        "The First Anglo-Burmese War (1824-26) ended with Yandabo and British annexation of Assam.", "প্ৰথম ইংৰাজ-বাৰ্মা যুদ্ধ (1824-26) য়াণ্ডাবুৰ সৈতে শেষ হৈ অসম ব্ৰিটিছৰ অন্তৰ্ভুক্ত হয়।"))
     A(R("Who is generally regarded as the last Ahom king of Assam?", "অসমৰ শেষ আহোম ৰজা বুলি কাক গণ্য কৰা হয়?",
         [("Purandar Singha", "পুৰন্দৰ সিংহ"), ("Chandrakanta Singha", "চন্দ্ৰকান্ত সিংহ"), ("Gadadhar Singha", "গদাধৰ সিংহ"), ("Rudra Singha", "ৰুদ্ৰ সিংহ")], 0,
         "Purandar Singha is generally regarded as the last Ahom king of Assam.", "পুৰন্দৰ সিংহক অসমৰ শেষ আহোম ৰজা বুলি গণ্য কৰা হয়।"))
@@ -71,32 +71,32 @@ def rows():
         [("Naranarayan", "নাৰায়ণ"), ("Chilarai", "চিলাৰায়"), ("Biswa Singha", "বিশ্ব সিংহ"), ("Raghu Dev", "ৰঘু দেৱ")], 0,
         "Naranarayan was the greatest Koch king; his brother was the general Chilarai.", "নাৰায়ণ আছিল শ্ৰেষ্ঠ কোচ ৰজা; তেওঁৰ ভাই আছিল সেনাপতি চিলাৰায়।"))
     A(R("The Moamoria rebellion took place during which century?", "মোৱামৰীয়া বিদ্ৰোহ কোন শতিকাত সংঘটিত হৈছিল?",
-        [("18th century", "১৮ শতিকা"), ("16th century", "১৬ শতিকা"), ("14th century", "১৪ শতিকা"), ("20th century", "২০ শতিকা")], 0,
-        "The Moamoria rebellion (from 1769) weakened the Ahom kingdom in the 18th century.", "মোৱামৰীয়া বিদ্ৰোহ (১৭৬৯ ৰপৰা) য়ে ১৮ শতিকাত আহোম ৰাজ্য দুৰ্বল কৰিছিল।"))
+        [("18th century", "18 শতিকা"), ("16th century", "16 শতিকা"), ("14th century", "14 শতিকা"), ("20th century", "20 শতিকা")], 0,
+        "The Moamoria rebellion (from 1769) weakened the Ahom kingdom in the 18th century.", "মোৱামৰীয়া বিদ্ৰোহ (1769 ৰপৰা) য়ে 18 শতিকাত আহোম ৰাজ্য দুৰ্বল কৰিছিল।"))
     A(R("Who founded the Chutia kingdom in eastern Assam?", "পূৱ অসমত চুতীয়া ৰাজ্য কোনে প্ৰতিষ্ঠা কৰিছিল?",
         [("Birpal", "বীৰপাল"), ("Naranarayan", "নাৰায়ণ"), ("Sukapha", "চুকাফা"), ("Pushyavarman", "পুষ্যৱৰ্মন")], 0,
         "Birpal founded the Chutia kingdom in the Sadiya region.", "বীৰপালে সদিয়া অঞ্চলত চুতীয়া ৰাজ্য প্ৰতিষ্ঠা কৰিছিল।"))
     A(R("In which year was the province of Assam separated from Bengal?", "অসম প্ৰদেশ কোন বছৰত বংগৰপৰা পৃথক কৰা হৈছিল?",
-        [("1874", "১৮৭৪"), ("1905", "১৯০৫"), ("1885", "১৮৮৫"), ("1912", "১৯১২")], 0,
-        "Assam was constituted as a separate Chief Commissioner's province in 1874.", "১৮৭৪ চনত অসমক পৃথক মুখ্য আয়ুক্তৰ প্ৰদেশ হিচাপে গঠন কৰা হৈছিল।"))
-    A(R("The partition of Bengal announced in 1905 was annulled in which year?", "১৯০৫ চনত ঘোষিত বংগ বিভাজন কোন বছৰত বাতিল কৰা হৈছিল?",
-        [("1911", "১৯১১"), ("1908", "১৯০৮"), ("1919", "১৯১৯"), ("1921", "১৯২১")], 0,
-        "The partition of Bengal was annulled in 1911 and Assam was reunited.", "১৯১১ চনত বংগ বিভাজন বাতিল কৰা হয় আৰু অসম পুনৰ সংযুক্ত হয়।"))
+        [("1874", "1874"), ("1905", "1905"), ("1885", "1885"), ("1912", "1912")], 0,
+        "Assam was constituted as a separate Chief Commissioner's province in 1874.", "1874 চনত অসমক পৃথক মুখ্য আয়ুক্তৰ প্ৰদেশ হিচাপে গঠন কৰা হৈছিল।"))
+    A(R("The partition of Bengal announced in 1905 was annulled in which year?", "1905 চনত ঘোষিত বংগ বিভাজন কোন বছৰত বাতিল কৰা হৈছিল?",
+        [("1911", "1911"), ("1908", "1908"), ("1919", "1919"), ("1921", "1921")], 0,
+        "The partition of Bengal was annulled in 1911 and Assam was reunited.", "1911 চনত বংগ বিভাজন বাতিল কৰা হয় আৰু অসম পুনৰ সংযুক্ত হয়।"))
     A(R("The Assam Association, a political body, was formed in which year?", "অসম সংঘ নামৰ ৰাজনৈতিক সংগঠন কোন বছৰত গঠিত হৈছিল?",
-        [("1903", "১৯০৩"), ("1917", "১৯১৭"), ("1921", "১৯২১"), ("1885", "১৮৮৫")], 0,
-        "The Assam Association was formed in 1903.", "অসম সংঘ ১৯০৩ চনত গঠিত হৈছিল।"))
+        [("1903", "1903"), ("1917", "1917"), ("1921", "1921"), ("1885", "1885")], 0,
+        "The Assam Association was formed in 1903.", "অসম সংঘ 1903 চনত গঠিত হৈছিল।"))
     A(R("Who was the first Chief Minister of Assam?", "অসমৰ প্ৰথম মুখ্যমন্ত্ৰী কোন আছিল?",
         [("Gopinath Bordoloi", "গোপীনাথ বৰদলৈ"), ("Bishnuram Medhi", "বিষ্ণুৰাম মেধি"), ("Bimala Prasad Chaliha", "বিমলা প্ৰসাদ চলিহা"), ("Sarat Chandra Sinha", "সৰৎ চন্দ্ৰ সিনহা")], 0,
         "Gopinath Bordoloi was the first Chief Minister of independent Assam.", "গোপীনাথ বৰদলৈ স্বাধীন অসমৰ প্ৰথম মুখ্যমন্ত্ৰী আছিল।"))
-    A(R("Which movement began in Assam in 1979 under the leadership of the AASU?", "১৯৭৯ চনত AASU ৰ নেতৃত্বত অসমত কোন আন্দোলন আৰম্ভ হৈছিল?",
+    A(R("Which movement began in Assam in 1979 under the leadership of the AASU?", "1979 চনত AASU ৰ নেতৃত্বত অসমত কোন আন্দোলন আৰম্ভ হৈছিল?",
         [("Assam Movement", "অসম আন্দোলন"), ("Quit India Movement", "ভাৰত ত্যাগ আন্দোলন"), ("Civil Disobedience Movement", "অসহযোগ আন্দোলন"), ("Swadeshi Movement", "স্বদেশী আন্দোলন")], 0,
-        "The Assam Movement (1979-85) was led by the All Assam Students' Union.", "অসম আন্দোলন (১৯৭৯-৮৫) সৰ্ব অসম ছাত্ৰ সন্থাৰ নেতৃত্বত হৈছিল।"))
+        "The Assam Movement (1979-85) was led by the All Assam Students' Union.", "অসম আন্দোলন (1979-85) সৰ্ব অসম ছাত্ৰ সন্থাৰ নেতৃত্বত হৈছিল।"))
     A(R("The Assam Accord was signed in which year?", "অসম চুক্তি কোন বছৰত স্বাক্ষৰিত হৈছিল?",
-        [("1985", "১৯৮৫"), ("1979", "১৯৭৯"), ("1990", "১৯৯০"), ("1972", "১৯৭২")], 0,
-        "The Assam Accord was signed on 15 August 1985.", "অসম চুক্তি ১৫ আগষ্ট ১৯৮৫ চনত স্বাক্ষৰিত হৈছিল।"))
+        [("1985", "1985"), ("1979", "1979"), ("1990", "1990"), ("1972", "1972")], 0,
+        "The Assam Accord was signed on 15 August 1985.", "অসম চুক্তি 15 আগষ্ট 1985 চনত স্বাক্ষৰিত হৈছিল।"))
     A(R("In which year was the first oil well drilled at Digboi?", "ডিগবৈত প্ৰথম তেল কুঁৱা কোন বছৰত খনন কৰা হৈছিল?",
-        [("1889", "১৮৮৯"), ("1901", "১৯০১"), ("1874", "১৮৭৪"), ("1921", "১৯২১")], 0,
-        "Oil was first struck at Digboi in 1889, starting India's oil industry.", "১৮৮৯ চনত ডিগবৈত প্ৰথম তেল পোৱা যায়, যি ভাৰতৰ তেল উদ্যোগৰ আৰম্ভণি।"))
+        [("1889", "1889"), ("1901", "1901"), ("1874", "1874"), ("1921", "1921")], 0,
+        "Oil was first struck at Digboi in 1889, starting India's oil industry.", "1889 চনত ডিগবৈত প্ৰথম তেল পোৱা যায়, যি ভাৰতৰ তেল উদ্যোগৰ আৰম্ভণি।"))
     A(R("Which Ahom queen built the Joysagar tank?", "জয়সাগৰ পুখুৰী কোন আহোম ৰাণীয়ে নিৰ্মাণ কৰিছিল?",
         [("Madambika", "মদনমিকা"), ("Phuleswari", "ফুলেশ্বৰী"), ("Ambika", "অম্বিকা"), ("Sarbeswari", "সৰ্বেশ্বৰী")], 0,
         "Queen Madambika built the Joysagar tank in memory of her husband Rudra Singha.", "ৰাণী মদনমিকাই স্বামী ৰুদ্ৰ সিংহৰ স্মৃতিত জয়সাগৰ পুখুৰী নিৰ্মাণ কৰিছিল।"))
@@ -119,23 +119,23 @@ def rows():
         [("Ratnapala", "ৰত্নপাল"), ("Brahmapala", "ব্ৰহ্মপাল"), ("Indrapala", "ইন্দ্ৰপাল"), ("Dharmapala", "ধৰ্মপাল")], 0,
         "Ratnapala issued notable land grants recorded on copper plates.", "ৰত্নপালে তামৰ পত্ৰত উল্লেখিত উল্লেখযোগ্য ভূমি দান জাৰি কৰিছিল।"))
     A(R("In which year did the British permanently occupy Assam after the Burmese wars?", "বাৰ্মা যুদ্ধৰ পিছত ব্ৰিটিছে কোন বছৰত অসম স্থায়ীভাৱে দখল কৰিছিল?",
-        [("1826", "১৮২৬"), ("1839", "১৮৩৯"), ("1857", "১৮৫৭"), ("1861", "১৮৬১")], 0,
-        "Under the Treaty of Yandabo (1826) the British took permanent control of Assam.", "য়াণ্ডাবু সন্ধি (১৮২৬) অনুসৰি ব্ৰিটিছে অসমৰ স্থায়ী নিয়ন্ত্ৰণ লয়।"))
+        [("1826", "1826"), ("1839", "1839"), ("1857", "1857"), ("1861", "1861")], 0,
+        "Under the Treaty of Yandabo (1826) the British took permanent control of Assam.", "য়াণ্ডাবু সন্ধি (1826) অনুসৰি ব্ৰিটিছে অসমৰ স্থায়ী নিয়ন্ত্ৰণ লয়।"))
     A(R("Who founded the Ahom kingdom's capital at Garhgaon?", "গড়গাঁৱত আহোম ৰাজধানী কোনে প্ৰতিষ্ঠা কৰিছিল?",
         [("Suhungmung", "চুহুংমুং"), ("Sukapha", "চুকাফা"), ("Suteupha", "চুটেউফা"), ("Sujinphaa", "চুজিনফা")], 0,
         "Suhungmung (Sujinphaa) shifted the Ahom capital to Garhgaon.", "চুহুংমুঙে (চুজিনফা) আহোম ৰাজধানী গড়গাঁৱলৈ স্থানান্তৰ কৰিছিল।"))
     A(R("Which Ahom king was defeated and captured by Mir Jumla's forces at Garhgaon?", "মিৰজুমলাৰ সেনাই গড়গাঁৱত কোন আহোম ৰজাক পৰাস্ত কৰি বন্দী কৰিছিল?",
         [("Jayadhwaj Singha", "জয়ধ্বজ সিংহ"), ("Chakradhwaj Singha", "চক্ৰধ্বজ সিংহ"), ("Sukapha", "চুকাফা"), ("Rudra Singha", "ৰুদ্ৰ সিংহ")], 0,
-        "Jayadhwaj Singha had to flee Garhgaon when Mir Jumla attacked in 1662.", "১৬৬২ চনত মিৰজুমলাই আক্ৰমণ কৰাত জয়ধ্বজ সিংহে গড়গাঁও এৰি যাবলগীয়া হৈছিল।"))
+        "Jayadhwaj Singha had to flee Garhgaon when Mir Jumla attacked in 1662.", "1662 চনত মিৰজুমলাই আক্ৰমণ কৰাত জয়ধ্বজ সিংহে গড়গাঁও এৰি যাবলগীয়া হৈছিল।"))
     A(R("The Gohain Kamal Ali was a road built by which Koch general?", "গোহাঁই কমল আলি কোন কোচ সেনাপতিয়ে নিৰ্মাণ কৰা পথ?",
         [("Chilarai", "চিলাৰায়"), ("Naranarayan", "নাৰায়ণ"), ("Biswa Singha", "বিশ্ব সিংহ"), ("Raghu Dev", "ৰঘু দেৱ")], 0,
         "Gohain Kamal Ali was built under the Koch general Chilarai (Sukladhwaj).", "গোহাঁই কমল আলি কোচ সেনাপতি চিলাৰায়ৰ (শুক্লধ্বজ) অধীনত নিৰ্মিত হৈছিল।"))
     A(R("In which year was the Ahom kingdom's rule formally ended by the British?", "ব্ৰিটিছে কোন বছৰত আহোম ৰাজ্যৰ শাসন আনুষ্ঠানিকভাৱে শেষ কৰিছিল?",
-        [("1838", "১৮৩৮"), ("1826", "১৮২৬"), ("1857", "১৮৫৭"), ("1874", "১৮৭৪")], 0,
-        "The British annexed the remaining Ahom territory in 1838, ending Ahom rule.", "১৮৩৮ চনত ব্ৰিটিছে বাকী আহোম ভূখণ্ড সংযুক্ত কৰি আহোম শাসন শেষ কৰে।"))
+        [("1838", "1838"), ("1826", "1826"), ("1857", "1857"), ("1874", "1874")], 0,
+        "The British annexed the remaining Ahom territory in 1838, ending Ahom rule.", "1838 চনত ব্ৰিটিছে বাকী আহোম ভূখণ্ড সংযুক্ত কৰি আহোম শাসন শেষ কৰে।"))
     A(R("Which Ahom king established the capital at Rangpur and built the Rang Ghar's predecessor?", "কোন আহোম ৰজাই ৰংপুৰত ৰাজধানী স্থাপন কৰিছিল?",
         [("Rudra Singha", "ৰুদ্ৰ সিংহ"), ("Sukapha", "চুকাফা"), ("Jayadhwaj Singha", "জয়ধ্বজ সিংহ"), ("Sulikphaa", "চুলিকফা")], 0,
-        "Rudra Singha made Rangpur the Ahom capital in the early 18th century.", "ৰুদ্ৰ সিংহই ১৮ শতিকাৰ আৰম্ভণিতে ৰংপুৰক আহোম ৰাজধানী কৰিছিল।"))
+        "Rudra Singha made Rangpur the Ahom capital in the early 18th century.", "ৰুদ্ৰ সিংহই 18 শতিকাৰ আৰম্ভণিতে ৰংপুৰক আহোম ৰাজধানী কৰিছিল।"))
     A(R("The Koch kingdom was divided into Koch Bihar and which other kingdom?", "কোচ ৰাজ্য কোচ বিহাৰ আৰু আন কোন ৰাজ্যত বিভক্ত হৈছিল?",
         [("Koch Hajo", "কোচ হাজো"), ("Kachari", "কছাৰী"), ("Chutia", "চুতীয়া"), ("Jaintia", "জয়ন্তীয়া")], 0,
         "The Koch kingdom split into Koch Bihar and Koch Hajo.", "কোচ ৰাজ্য কোচ বিহাৰ আৰু কোচ হাজোত বিভক্ত হৈছিল।"))

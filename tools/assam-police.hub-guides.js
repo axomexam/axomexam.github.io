@@ -89,7 +89,7 @@ const SECTION = {
       ["Start with verbal reasoning: series, coding-decoding, blood relations and direction are the most repeated types.", "মৌখিক যুক্তিৰপৰা আৰম্ভ কৰা: শ্ৰেণী, সংকেত-বিশ্লেষণ, ৰক্ত সম্পৰ্ক আৰু দিশ আটাইতকৈ বেছি অহা ধৰণ।"],
       ["Draw for seating, direction and blood relations. A line or a tree on paper removes the guesswork.", "বহা বিন্যাস, দিশ আৰু ৰক্ত সম্পৰ্কত আঁকা। কাগজত ৰেখা বা গছে অনুমান আঁতৰায়।"],
       ["Do ten non-verbal questions daily. Mirror images and figure series are learnt by the eye, not by reading.", "দৈনিক দহটা অ-মৌখিক প্ৰশ্ন কৰা। দৰ্পণ প্ৰতিবিম্ব আৰু চিত্ৰ শ্ৰেণী পঢ়ি নহয়, চকুৱে শিকে।"],
-      ["Cap each question at 90 seconds in practice and move on. Reasoning punishes stubbornness.", "অনুশীলনত প্ৰতিটো প্ৰশ্ন ৯০ ছেকেণ্ডত সীমাবদ্ধ কৰি আগবাঢ়ি যোৱা। যুক্তিয়ে একোটা কথাত ধৰি থকাক শাস্তি দিয়ে।"],
+      ["Cap each question at 90 seconds in practice and move on. Reasoning punishes stubbornness.", "অনুশীলনত প্ৰতিটো প্ৰশ্ন 90 ছেকেণ্ডত সীমাবদ্ধ কৰি আগবাঢ়ি যোৱা। যুক্তিয়ে একোটা কথাত ধৰি থকাক শাস্তি দিয়ে।"],
     ],
     mistakes: [
       ["Guessing without eliminating two options first.", "দুটা বিকল্প বাদ নিদিয়াকৈ অনুমান কৰা।"],

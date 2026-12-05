@@ -3,7 +3,7 @@
 import math
 from fractions import Fraction
 
-AS_DIGITS = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
+AS_DIGITS = str.maketrans("0123456789", "0123456789")
 
 
 def as_digits(value):
@@ -294,7 +294,7 @@ def b_mult_cube(n):
         ans=str(ans),
         distr=opts(ans, [ans + 1, ans - 1, ans * 2]),
         exp_en=f"Multiply by {ans} to make every prime exponent a multiple of 3.",
-        exp_as=f"প্ৰতিটো মৌলিক উৎপাদকৰ ঘাত ৩ ৰ গুণিতক কৰিবলৈ {as_digits(ans)} ৰে গুণ কৰিব লাগে।",
+        exp_as=f"প্ৰতিটো মৌলিক উৎপাদকৰ ঘাত 3 ৰ গুণিতক কৰিবলৈ {as_digits(ans)} ৰে গুণ কৰিব লাগে।",
     )
 
 
@@ -323,7 +323,7 @@ def b_div_cube(n):
         ans=str(ans),
         distr=opts(ans, [ans + 1, ans - 1, ans * 2]),
         exp_en=f"Divide by {ans} to remove the prime powers not divisible by 3.",
-        exp_as=f"৩ ৰে বিভাজ্য নহয় এনে মৌলিক ঘাত আঁতৰাবলৈ {as_digits(ans)} ৰে ভাগ কৰিব লাগে।",
+        exp_as=f"3 ৰে বিভাজ্য নহয় এনে মৌলিক ঘাত আঁতৰাবলৈ {as_digits(ans)} ৰে ভাগ কৰিব লাগে।",
     )
 
 
@@ -397,7 +397,7 @@ def b_square5(n):
     ans = n * n
     return dict(
         en=f"Find {n}^2 using the ending-in-5 shortcut.",
-        as_=f"৫ ত শেষ হোৱা চুটি নিয়মেৰে {n}^2 নিৰ্ণয় কৰা।",
+        as_=f"5 ত শেষ হোৱা চুটি নিয়মেৰে {n}^2 নিৰ্ণয় কৰা।",
         ans=str(ans),
         distr=opts(ans, [ans + 10, ans - 10, ans + 100]),
         exp_en=f"{n}^2 = {n // 10} x {n // 10 + 1} followed by 25 = {ans}.",

@@ -38,7 +38,7 @@ const EXAM = {
   cover: "/images/exams/dhs-dme-technical-cover.webp",
   coverAlt: {
     en: "DHS DME Technical Grade III Exam 2026-2027 — Complete Preparation Guide cover",
-    as: "DHS DME টেকনিকেল গ্ৰেড III পৰীক্ষা ২০২৬-২০২৭ — সম্পূৰ্ণ প্ৰস্তুতি নিৰ্দেশিকা বেটুপাত",
+    as: "DHS DME টেকনিকেল গ্ৰেড III পৰীক্ষা 2026-2027 — সম্পূৰ্ণ প্ৰস্তুতি নিৰ্দেশিকা বেটুপাত",
   },
   logo: "/images/exams/dhs-dme-logo.webp",
   logoAlt: { en: "DHS & DME official logo", as: "DHS আৰু DME চৰকাৰী ল'গ'" },
@@ -254,8 +254,8 @@ const EXAM = {
           t("elementary-algebra", "Elementary Algebra", "প্ৰাথমিক বীজগণিত"),
           t("quadratic-linear-equations", "Quadratic & Linear Equations", "দ্বিঘাত আৰু ৰৈখিক সমীকৰণ"),
           t("geometry", "Geometry", "জ্যামিতি"),
-          t("mensuration-2d", "Mensuration 2D", "পৰিমিতি ২D"),
-          t("mensuration-3d", "Mensuration 3D", "পৰিমিতি ৩D"),
+          t("mensuration-2d", "Mensuration 2D", "পৰিমিতি 2D"),
+          t("mensuration-3d", "Mensuration 3D", "পৰিমিতি 3D"),
           t("trigonometry", "Trigonometry", "ত্ৰিকোণমিতি"),
           t("height-distance", "Height & Distance", "উচ্চতা আৰু দূৰত্ব"),
           t("coordinate-geometry", "Coordinate Geometry", "স্থানাংক জ্যামিতি"),
@@ -339,7 +339,7 @@ const SYLLABUS = {
       title: { en: "Exam Pattern", as: "পৰীক্ষাৰ ধৰণ" },
       content: {
         en: "The DHS and DME Grade III Technical written examination is an objective test of multiple-choice questions. The paper carries 100 questions of one mark each, for a total of 100 marks, and the time allowed is 2 hours (120 minutes). There is no negative marking.\n\nThe paper is set in the subjects below:\n- Concerned Technical / Diploma / Degree syllabus — 75 to 80 questions\n- General Knowledge and Current Affairs — 10 to 15 questions\n- General English and Reasoning — 10 questions\n\nThe technical questions follow the syllabus of the candidate's own diploma or degree (nursing, pharmacy, laboratory technology, radiography and so on). The question paper is bilingual in English and Assamese.",
-        as: "DHS আৰু DME গ্ৰেড III কাৰিকৰী লিখিত পৰীক্ষাখন বহুবিকল্পভিত্তিক প্ৰশ্নৰ এক উদ্দেশ্যমূলক পৰীক্ষা। প্ৰশ্নকাকতত ১০০ টা প্ৰশ্ন থাকে, প্ৰতিটোৰে ১ নম্বৰ, মুঠ ১০০ নম্বৰ, আৰু সময় ২ ঘণ্টা (১২০ মিনিট)। ঋণাত্মক মাৰ্কিং নাই।\n\nপ্ৰশ্নকাকত তলত দিয়া বিষয়সমূহত প্ৰস্তুত কৰা হয়:\n- সম্পৰ্কিত কাৰিকৰী / ডিপ্লমা / ডিগ্ৰী পাঠ্যক্ৰম — ৭৫ ৰ পৰা ৮০ টা প্ৰশ্ন\n- সাধাৰণ জ্ঞান আৰু সাম্প্ৰতিক ঘটনাৱলী — ১০ ৰ পৰা ১৫ টা প্ৰশ্ন\n- সাধাৰণ ইংৰাজী আৰু তৰ্কশক্তি — ১০ টা প্ৰশ্ন\n\nকাৰিকৰী প্ৰশ্নসমূহ প্ৰাৰ্থীৰ নিজৰ ডিপ্লমা বা ডিগ্ৰী পাঠ্যক্ৰমৰ (নাৰ্ছিং, ফাৰ্মাচী, লেবৰেটৰী টেকন'লজী, ৰেডিঅ'গ্ৰাফী আদি) অনুসৰি হয়। প্ৰশ্নকাকত ইংৰাজী আৰু অসমীয়া দুয়োটা ভাষাত দ্বিভাষিক।",
+        as: "DHS আৰু DME গ্ৰেড III কাৰিকৰী লিখিত পৰীক্ষাখন বহুবিকল্পভিত্তিক প্ৰশ্নৰ এক উদ্দেশ্যমূলক পৰীক্ষা। প্ৰশ্নকাকতত 100 টা প্ৰশ্ন থাকে, প্ৰতিটোৰে 1 নম্বৰ, মুঠ 100 নম্বৰ, আৰু সময় 2 ঘণ্টা (120 মিনিট)। ঋণাত্মক মাৰ্কিং নাই।\n\nপ্ৰশ্নকাকত তলত দিয়া বিষয়সমূহত প্ৰস্তুত কৰা হয়:\n- সম্পৰ্কিত কাৰিকৰী / ডিপ্লমা / ডিগ্ৰী পাঠ্যক্ৰম — 75 ৰ পৰা 80 টা প্ৰশ্ন\n- সাধাৰণ জ্ঞান আৰু সাম্প্ৰতিক ঘটনাৱলী — 10 ৰ পৰা 15 টা প্ৰশ্ন\n- সাধাৰণ ইংৰাজী আৰু তৰ্কশক্তি — 10 টা প্ৰশ্ন\n\nকাৰিকৰী প্ৰশ্নসমূহ প্ৰাৰ্থীৰ নিজৰ ডিপ্লমা বা ডিগ্ৰী পাঠ্যক্ৰমৰ (নাৰ্ছিং, ফাৰ্মাচী, লেবৰেটৰী টেকন'লজী, ৰেডিঅ'গ্ৰাফী আদি) অনুসৰি হয়। প্ৰশ্নকাকত ইংৰাজী আৰু অসমীয়া দুয়োটা ভাষাত দ্বিভাষিক।",
       },
     },
     {
@@ -367,7 +367,7 @@ const SYLLABUS = {
       title: { en: "Numerical Aptitude / General Mathematics", as: "সংখ্যাগত দক্ষতা / সাধাৰণ গণিত" },
       content: {
         en: "Arithmetic, algebra, geometry, mensuration, data interpretation and basic combinatorics at the standard asked in Assam recruitment papers.\n\n- Arithmetic — number system, simplification and BODMAS, decimals and fractions, LCM and HCF, percentage, ratio and proportion, average, profit, loss and discount, simple interest, compound interest, partnership, mixture and alligation, time and work, pipes and cisterns, time, speed and distance, problems on trains, boats and streams, problems on ages\n- Algebra, Geometry and Mensuration — elementary algebra, quadratic and linear equations, geometry, mensuration 2D, mensuration 3D, trigonometry, height and distance, coordinate geometry\n- Data and Combinatorics — statistics, data interpretation, permutation and combination, probability",
-        as: "পাটিগণিত, বীজগণিত, জ্যামিতি, পৰিমিতি, তথ্য বিশ্লেষণ আৰু মৌলিক সমাবেশ — অসমৰ নিযোগ পত্ৰত সোধা মানক স্তৰত।\n\n- পাটিগণিত — সংখ্যা পদ্ধতি, সৰলীকৰণ আৰু BODMAS, দশমিক আৰু ভগ্নাংশ, ল.সা.গু. আৰু গ.সা.গু., শতাংশ, অনুপাত আৰু সমানুপাত, গড়, লাভ, লোকচান আৰু ৰেহাই, সৰল সুত, চক্ৰবৃদ্ধি সুত, অংশীদাৰিত্ব, মিশ্ৰণ আৰু সংযোগ, সময় আৰু কাৰ্য, নল আৰু চৌবাচ্চা, সময়, গতি আৰু দূৰত্ব, ৰে'লগাড়ীৰ সমস্যা, নাও আৰু সোঁত, বয়সৰ সমস্যা\n- বীজগণিত, জ্যামিতি আৰু পৰিমিতি — প্ৰাথমিক বীজগণিত, দ্বিঘাত আৰু ৰৈখিক সমীকৰণ, জ্যামিতি, পৰিমিতি ২D, পৰিমিতি ৩D, ত্ৰিকোণমিতি, উচ্চতা আৰু দূৰত্ব, স্থানাংক জ্যামিতি\n- তথ্য আৰু সমাবেশ — পৰিসংখ্যা, তথ্য বিশ্লেষণ, বিন্যাস আৰু সমাবেশ, সম্ভাৱনা",
+        as: "পাটিগণিত, বীজগণিত, জ্যামিতি, পৰিমিতি, তথ্য বিশ্লেষণ আৰু মৌলিক সমাবেশ — অসমৰ নিযোগ পত্ৰত সোধা মানক স্তৰত।\n\n- পাটিগণিত — সংখ্যা পদ্ধতি, সৰলীকৰণ আৰু BODMAS, দশমিক আৰু ভগ্নাংশ, ল.সা.গু. আৰু গ.সা.গু., শতাংশ, অনুপাত আৰু সমানুপাত, গড়, লাভ, লোকচান আৰু ৰেহাই, সৰল সুত, চক্ৰবৃদ্ধি সুত, অংশীদাৰিত্ব, মিশ্ৰণ আৰু সংযোগ, সময় আৰু কাৰ্য, নল আৰু চৌবাচ্চা, সময়, গতি আৰু দূৰত্ব, ৰে'লগাড়ীৰ সমস্যা, নাও আৰু সোঁত, বয়সৰ সমস্যা\n- বীজগণিত, জ্যামিতি আৰু পৰিমিতি — প্ৰাথমিক বীজগণিত, দ্বিঘাত আৰু ৰৈখিক সমীকৰণ, জ্যামিতি, পৰিমিতি 2D, পৰিমিতি 3D, ত্ৰিকোণমিতি, উচ্চতা আৰু দূৰত্ব, স্থানাংক জ্যামিতি\n- তথ্য আৰু সমাবেশ — পৰিসংখ্যা, তথ্য বিশ্লেষণ, বিন্যাস আৰু সমাবেশ, সম্ভাৱনা",
       },
     },
     {

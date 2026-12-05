@@ -40,7 +40,7 @@ useLeaf("fundamentals-nursing");
 add("nursing-001",
   "The normal adult resting pulse rate per minute is",
   "প্ৰাপ্তবয়স্কৰ বিশ্ৰাম অৱস্থাত প্ৰতি মিনিটত স্বাভাৱিক নাড়ীৰ গতি",
-  [["60 to 100", "৬০ ৰপৰা ১০০"], ["40 to 60", "৪০ ৰপৰা ৬০"], ["100 to 140", "১০০ ৰপৰা ১৪০"], ["20 to 40", "২০ ৰপৰা ৪০"]], 0,
+  [["60 to 100", "60 ৰপৰা 100"], ["40 to 60", "40 ৰপৰা 60"], ["100 to 140", "100 ৰপৰা 140"], ["20 to 40", "20 ৰপৰা 40"]], 0,
   "Sixty to a hundred beats a minute is the adult range. Below sixty is bradycardia and above a hundred is tachycardia.",
   "প্ৰাপ্তবয়স্কৰ বাবে ষাঠিৰপৰা এশ এটা মিনিটত স্বাভাৱিক। ষাঠিৰ তলত ব্ৰেডিকাৰ্ডিয়া আৰু এশৰ ওপৰত টেকিকাৰ্ডিয়া।");
 
@@ -61,9 +61,9 @@ add("nursing-003",
 add("nursing-004",
   "The normal oral body temperature of a healthy adult is about",
   "সুস্থ প্ৰাপ্তবয়স্কৰ মুখেৰে জোখা স্বাভাৱিক শৰীৰৰ উষ্ণতা প্ৰায়",
-  [["37 degrees Celsius", "৩৭ ডিগ্ৰী চেলছিয়াছ"], ["35 degrees Celsius", "৩৫ ডিগ্ৰী চেলছিয়াছ"], ["40 degrees Celsius", "৪০ ডিগ্ৰী চেলছিয়াছ"], ["32 degrees Celsius", "৩২ ডিগ্ৰী চেলছিয়াছ"]], 0,
+  [["37 degrees Celsius", "37 ডিগ্ৰী চেলছিয়াছ"], ["35 degrees Celsius", "35 ডিগ্ৰী চেলছিয়াছ"], ["40 degrees Celsius", "40 ডিগ্ৰী চেলছিয়াছ"], ["32 degrees Celsius", "32 ডিগ্ৰী চেলছিয়াছ"]], 0,
   "Thirty-seven Celsius, or 98.6 Fahrenheit, is the accepted oral average. Thirty-five is hypothermia and forty is high fever.",
-  "৩৭ চেলছিয়াছ, অৰ্থাৎ ৯৮.৬ ফাৰেনহাইট, গ্ৰহণযোগ্য গড়। ৩৫ হাইপ'থাৰ্মিয়া আৰু ৪০ উচ্চ জ্বৰ।");
+  "37 চেলছিয়াছ, অৰ্থাৎ 98.6 ফাৰেনহাইট, গ্ৰহণযোগ্য গড়। 35 হাইপ'থাৰ্মিয়া আৰু 40 উচ্চ জ্বৰ।");
 
 add("nursing-005",
   "Asepsis means",
@@ -110,7 +110,7 @@ add("nursing-010",
 add("nursing-011",
   "The normal adult respiratory rate per minute is",
   "প্ৰাপ্তবয়স্কৰ প্ৰতি মিনিটত স্বাভাৱিক উশাহ-নিশাহৰ হাৰ",
-  [["12 to 20", "১২ ৰপৰা ২০"], ["4 to 8", "৪ ৰপৰা ৮"], ["30 to 40", "৩০ ৰপৰা ৪০"], ["22 to 28", "২২ ৰপৰা ২৮"]], 0,
+  [["12 to 20", "12 ৰপৰা 20"], ["4 to 8", "4 ৰপৰা 8"], ["30 to 40", "30 ৰপৰা 40"], ["22 to 28", "22 ৰপৰা 28"]], 0,
   "Twelve to twenty breaths a minute is normal for adults. Below twelve suggests depression of breathing and above twenty tachypnoea.",
   "প্ৰাপ্তবয়স্কৰ বাবে বাৰৰপৰা বিশ উশাহ স্বাভাৱিক। বাৰৰ তলত উশাহ কমা আৰু বিশৰ ওপৰত টেকিপ্নিয়া।");
 
@@ -138,9 +138,9 @@ add("nursing-014",
 add("nursing-015",
   "Which solution is isotonic with blood plasma?",
   "কোন দ্ৰৱ ৰক্ত প্লাজমাৰ সৈতে সমপৰিসৰীয়",
-  [["0.9 per cent sodium chloride", "০.৯ শতাংশ ছডিয়াম ক্ল'ৰাইড"], ["5 per cent glucose only", "কেৱল ৫ শতাংশ গ্লুক'জ"], ["distilled water", "ডিষ্টিল্ড পানী"], ["3 per cent sodium chloride", "৩ শতাংশ ছডিয়াম ক্ল'ৰাইড"]], 0,
+  [["0.9 per cent sodium chloride", "0.9 শতাংশ ছডিয়াম ক্ল'ৰাইড"], ["5 per cent glucose only", "কেৱল 5 শতাংশ গ্লুক'জ"], ["distilled water", "ডিষ্টিল্ড পানী"], ["3 per cent sodium chloride", "3 শতাংশ ছডিয়াম ক্ল'ৰাইড"]], 0,
   "Normal saline at 0.9 per cent matches plasma osmolarity. Three per cent saline is hypertonic and distilled water is hypotonic.",
-  "০.৯ শতাংশ সাধাৰণ লুণীয়া পানীয়ে প্লাজমাৰ অছিম'লাৰিটিৰ সৈতে মিলে। ৩ শতাংশ অতি-পৰিসৰীয় আৰু ডিষ্টিল্ড পানী নিম্ন-পৰিসৰীয়।");
+  "0.9 শতাংশ সাধাৰণ লুণীয়া পানীয়ে প্লাজমাৰ অছিম'লাৰিটিৰ সৈতে মিলে। 3 শতাংশ অতি-পৰিসৰীয় আৰু ডিষ্টিল্ড পানী নিম্ন-পৰিসৰীয়।");
 
 add("nursing-016",
   "The best site to check the pulse of an unconscious adult in an emergency is the",
@@ -166,9 +166,9 @@ add("nursing-018",
 add("nursing-019",
   "The normal range of adult blood pressure is",
   "প্ৰাপ্তবয়স্কৰ স্বাভাৱিক ৰক্তচাপৰ পৰিসৰ",
-  [["120/80 mm Hg", "১২০/৮০ মি.মি. পাৰা"], ["90/60 mm Hg", "৯০/৬০ মি.মি. পাৰা"], ["160/100 mm Hg", "১৬০/১০০ মি.মি. পাৰা"], ["80/40 mm Hg", "৮০/৪০ মি.মি. পাৰা"]], 0,
+  [["120/80 mm Hg", "120/80 মি.মি. পাৰা"], ["90/60 mm Hg", "90/60 মি.মি. পাৰা"], ["160/100 mm Hg", "160/100 মি.মি. পাৰা"], ["80/40 mm Hg", "80/40 মি.মি. পাৰা"]], 0,
   "Around 120 over 80 is the accepted adult reference. Ninety over sixty is the lower edge of normal and 160 over 100 is hypertension.",
-  "১২০/৮০ প্ৰাপ্তবয়স্কৰ গ্ৰহণযোগ্য মান। ৯০/৬০ স্বাভাৱিকৰ তলৰ সীমা আৰু ১৬০/১০০ উচ্চ ৰক্তচাপ।");
+  "120/80 প্ৰাপ্তবয়স্কৰ গ্ৰহণযোগ্য মান। 90/60 স্বাভাৱিকৰ তলৰ সীমা আৰু 160/100 উচ্চ ৰক্তচাপ।");
 
 add("nursing-020",
   "A nurse records intake and output mainly to assess",
@@ -260,7 +260,7 @@ add("nursing-031",
 add("nursing-032",
   "The crude birth rate is expressed per",
   "স্থূল জন্ম হাৰ প্ৰতি কিমানত প্ৰকাশ কৰা হয়",
-  [["1000 population in a year", "বছৰত ১০০০ লোকত"], ["100 population in a month", "মাহত ১০০ লোকত"], ["10000 population in a decade", "দশকত ১০০০০ লোকত"], ["100000 population in a day", "দিনত ১,০০,০০০ লোকত"]], 0,
+  [["1000 population in a year", "বছৰত 1000 লোকত"], ["100 population in a month", "মাহত 100 লোকত"], ["10000 population in a decade", "দশকত 10000 লোকত"], ["100000 population in a day", "দিনত 1,00,000 লোকত"]], 0,
   "Births in a year are divided by the mid-year population and multiplied by a thousand. That is the standard convention.",
   "বছৰত জন্মক মধ্য বছৰৰ জনসংখ্যাৰে ভাগ কৰি এহাজাৰেৰে পূৰণ কৰা হয়। এয়েই প্ৰচলিত নিয়ম।");
 
@@ -295,7 +295,7 @@ add("nursing-036",
 add("nursing-037",
   "The maternal mortality ratio is the number of maternal deaths per",
   "মাতৃ মৃত্যু অনুপাত প্ৰতি কিমানত গণা হয়",
-  [["100000 live births", "১,০০,০০০ জীৱিত জন্মত"], ["1000 population", "১০০০ লোকত"], ["100 live births", "১০০ জীৱিত জন্মত"], ["10000 population", "১০,০০০ লোকত"]], 0,
+  [["100000 live births", "1,00,000 জীৱিত জন্মত"], ["1000 population", "1000 লোকত"], ["100 live births", "100 জীৱিত জন্মত"], ["10000 population", "10,000 লোকত"]], 0,
   "The ratio uses live births as the denominator and is scaled to a lakh. Using total population would mix in unrelated deaths.",
   "অনুপাতত জীৱিত জন্ম হৰ আৰু এলা‌খলৈ বৃদ্ধি কৰা হয়। মুঠ জনসংখ্যা ব্যৱহাৰ কৰিলে অসম্পৰ্কিত মৃত্যু মিলি যাব।");
 
@@ -435,7 +435,7 @@ add("nursing-056",
 add("nursing-057",
   "Which of the following is the correct definition of infant mortality rate?",
   "শিশু মৃত্যু হাৰৰ শুদ্ধ সংজ্ঞা কোনটো",
-  [["deaths under one year of age per 1000 live births", "এক বছৰৰ তলৰ মৃত্যু প্ৰতি ১০০০ জীৱিত জন্মত"], ["deaths under five years per 1000 population", "পাঁচ বছৰৰ তলৰ মৃত্যু প্ৰতি ১০০০ লোকত"], ["deaths in the first month per 100 population", "প্ৰথম মাহৰ মৃত্যু প্ৰতি ১০০ লোকত"], ["stillbirths per 1000 women", "প্ৰতি ১০০০ মহিলাত মৃত জন্ম"]], 0,
+  [["deaths under one year of age per 1000 live births", "এক বছৰৰ তলৰ মৃত্যু প্ৰতি 1000 জীৱিত জন্মত"], ["deaths under five years per 1000 population", "পাঁচ বছৰৰ তলৰ মৃত্যু প্ৰতি 1000 লোকত"], ["deaths in the first month per 100 population", "প্ৰথম মাহৰ মৃত্যু প্ৰতি 100 লোকত"], ["stillbirths per 1000 women", "প্ৰতি 1000 মহিলাত মৃত জন্ম"]], 0,
   "The numerator counts deaths before the first birthday and the denominator is live births, scaled to a thousand.",
   "লৱত প্ৰথম জন্মদিনৰ আগতে মৃত্যু গণা হয় আৰু হৰত জীৱিত জন্ম, এহাজাৰলৈ বৃদ্ধি কৰি।");
 
@@ -679,16 +679,16 @@ useLeaf("maternal-child-health");
 add("nursing-091",
   "The average duration of the first stage of labour in a primigravida is about",
   "প্ৰথম গৰ্ভধাৰণত প্ৰসৱৰ প্ৰথম স্তৰৰ গড় সময় প্ৰায়",
-  [["12 hours", "১২ ঘণ্টা"], ["2 hours", "২ ঘণ্টা"], ["30 hours", "৩০ ঘণ্টা"], ["48 hours", "৪৮ ঘণ্টা"]], 0,
+  [["12 hours", "12 ঘণ্টা"], ["2 hours", "2 ঘণ্টা"], ["30 hours", "30 ঘণ্টা"], ["48 hours", "48 ঘণ্টা"]], 0,
   "The first stage runs from the start of regular pains to full dilatation, averaging around twelve hours in a first pregnancy.",
   "প্ৰথম স্তৰ নিয়মীয়া বিষ আৰম্ভ হোৱাৰপৰা সম্পূৰ্ণ খোলাৰলৈ, প্ৰথম গৰ্ভধাৰণত গড়ে বাৰ ঘণ্টা।");
 
 add("nursing-092",
   "The normal fetal heart rate is",
   "ভ্ৰূণৰ হৃদয়ৰ স্বাভাৱিক গতি",
-  [["120 to 160 beats per minute", "প্ৰতি মিনিটত ১২০ ৰপৰা ১৬০"], ["60 to 90 beats per minute", "প্ৰতি মিনিটত ৬০ ৰপৰা ৯০"], ["180 to 220 beats per minute", "প্ৰতি মিনিটত ১৮০ ৰপৰা ২২০"], ["40 to 60 beats per minute", "প্ৰতি মিনিটত ৪০ ৰপৰা ৬০"]], 0,
+  [["120 to 160 beats per minute", "প্ৰতি মিনিটত 120 ৰপৰা 160"], ["60 to 90 beats per minute", "প্ৰতি মিনিটত 60 ৰপৰা 90"], ["180 to 220 beats per minute", "প্ৰতি মিনিটত 180 ৰপৰা 220"], ["40 to 60 beats per minute", "প্ৰতি মিনিটত 40 ৰপৰা 60"]], 0,
   "A hundred and twenty to a hundred and sixty is normal. Above a hundred and eighty or below a hundred needs immediate attention.",
-  "১২০ ৰপৰা ১৬০ স্বাভাৱিক। ১৮০ৰ ওপৰত বা ১০০ৰ তলত লগে লগে চিকিৎসা লাগে।");
+  "120 ৰপৰা 160 স্বাভাৱিক। 180ৰ ওপৰত বা 100ৰ তলত লগে লগে চিকিৎসা লাগে।");
 
 add("nursing-093",
   "Colostrum is important for a newborn because it is rich in",
@@ -707,9 +707,9 @@ add("nursing-094",
 add("nursing-095",
   "Postpartum haemorrhage is defined as blood loss of more than",
   "প্ৰসৱোত্তৰ ৰক্তক্ষৰণ কি পৰিমাণৰ অধিক হ'লে গণা হয়",
-  [["500 ml after vaginal delivery", "যোনি পথৰ প্ৰসৱৰ পিছত ৫০০ মি.লি."], ["100 ml after delivery", "প্ৰসৱৰ পিছত ১০০ মি.লি."], ["50 ml after delivery", "প্ৰসৱৰ পিছত ৫০ মি.লি."], ["100 ml before delivery", "প্ৰসৱৰ আগতে ১০০ মি.লি."]], 0,
+  [["500 ml after vaginal delivery", "যোনি পথৰ প্ৰসৱৰ পিছত 500 মি.লি."], ["100 ml after delivery", "প্ৰসৱৰ পিছত 100 মি.লি."], ["50 ml after delivery", "প্ৰসৱৰ পিছত 50 মি.লি."], ["100 ml before delivery", "প্ৰসৱৰ আগতে 100 মি.লি."]], 0,
   "Five hundred millilitres after a normal birth, or a thousand after a caesarean, defines postpartum haemorrhage. It is a leading cause of maternal death.",
-  "স্বাভাৱিক প্ৰসৱৰ পিছত ৫০০ মি.লি. বা চিজাৰিয়ানৰ পিছত ১০০০ মি.লি. হ'লে প্ৰসৱোত্তৰ ৰক্তক্ষৰণ। ই মাতৃ মৃত্যুৰ প্ৰধান কাৰণ।");
+  "স্বাভাৱিক প্ৰসৱৰ পিছত 500 মি.লি. বা চিজাৰিয়ানৰ পিছত 1000 মি.লি. হ'লে প্ৰসৱোত্তৰ ৰক্তক্ষৰণ। ই মাতৃ মৃত্যুৰ প্ৰধান কাৰণ।");
 
 add("nursing-096",
   "The Apgar score is assessed at",
@@ -762,7 +762,7 @@ add("nursing-102",
 
 add("nursing-103",
   "A newborn weighing less than 2500 grams at birth is termed",
-  "জন্মত ২৫০০ গ্ৰামতকৈ কম ওজনৰ নৱজাতকক কি বোলা হয়",
+  "জন্মত 2500 গ্ৰামতকৈ কম ওজনৰ নৱজাতকক কি বোলা হয়",
   [["low birth weight", "নিম্ন জন্ম ওজন"], ["normal weight", "স্বাভাৱিক ওজন"], ["macrosomic", "অতি ওজন"], ["post term", "অতিপূৰ্ণকালীন"]], 0,
   "Under two and a half kilograms is low birth weight, which raises the risk of infection and death. Macrosomia is the opposite, over four kilograms.",
   "আঢ়ৈ কিলোগ্ৰামতকৈ কম নিম্ন জন্ম ওজন, যিয়ে সংক্ৰমণ আৰু মৃত্যুৰ আশংকা বঢ়ায়। মেক্ৰ'ছ'মিয়া ওলোটা, চাৰি কিলোগ্ৰামৰ ওপৰত।");
@@ -868,7 +868,7 @@ add("nursing-117",
 add("nursing-118",
   "Physiological jaundice of the newborn usually appears",
   "নৱজাতকৰ স্বাভাৱিক জণ্ডিছ সাধাৰণতে কেতিয়া দেখা দিয়ে",
-  [["after 24 hours of birth", "জন্মৰ ২৪ ঘণ্টা পিছত"], ["within the first hour", "প্ৰথম ঘণ্টাৰ ভিতৰত"], ["after one month", "এক মাহ পিছত"], ["before birth", "জন্মৰ আগতে"]], 0,
+  [["after 24 hours of birth", "জন্মৰ 24 ঘণ্টা পিছত"], ["within the first hour", "প্ৰথম ঘণ্টাৰ ভিতৰত"], ["after one month", "এক মাহ পিছত"], ["before birth", "জন্মৰ আগতে"]], 0,
   "Jaundice in the first day is always pathological and needs investigation. Physiological jaundice peaks on day three to five.",
   "প্ৰথম দিনৰ জণ্ডিছ সদায় ৰোগজনিত আৰু পৰীক্ষা লাগে। স্বাভাৱিক জণ্ডিছ তৃতীয়ৰপৰা পঞ্চম দিনত শিখৰত থাকে।");
 
@@ -1105,9 +1105,9 @@ useLeaf("lab-technology");
 add("nursing-151",
   "The normal haemoglobin level in an adult male is about",
   "প্ৰাপ্তবয়স্ক পুৰুষৰ স্বাভাৱিক হিম'গ্লবিন মাত্ৰা প্ৰায়",
-  [["13 to 17 g/dL", "১৩ ৰপৰা ১৭ গ্ৰা./ডে.লি."], ["7 to 9 g/dL", "৭ ৰপৰা ৯ গ্ৰা./ডে.লি."], ["20 to 25 g/dL", "২০ ৰপৰা ২৫ গ্ৰা./ডে.লি."], ["4 to 6 g/dL", "৪ ৰপৰা ৬ গ্ৰা./ডে.লি."]], 0,
+  [["13 to 17 g/dL", "13 ৰপৰা 17 গ্ৰা./ডে.লি."], ["7 to 9 g/dL", "7 ৰপৰা 9 গ্ৰা./ডে.লি."], ["20 to 25 g/dL", "20 ৰপৰা 25 গ্ৰা./ডে.লি."], ["4 to 6 g/dL", "4 ৰপৰা 6 গ্ৰা./ডে.লি."]], 0,
   "Thirteen to seventeen grams per decilitre is the adult male reference. Below that is anaemia and far above suggests polycythaemia.",
-  "১৩ ৰপৰা ১৭ গ্ৰাম প্ৰতি ডেচিলিটাৰ পুৰুষৰ মান। তলত ৰক্তহীনতা আৰু বহু ওপৰত পলিচাইথিমিয়া।");
+  "13 ৰপৰা 17 গ্ৰাম প্ৰতি ডেচিলিটাৰ পুৰুষৰ মান। তলত ৰক্তহীনতা আৰু বহু ওপৰত পলিচাইথিমিয়া।");
 
 add("nursing-152",
   "Blood for a routine haematology test is best collected in a tube containing",
@@ -1154,7 +1154,7 @@ add("nursing-157",
 add("nursing-158",
   "The normal urine specific gravity range is",
   "মূত্ৰৰ স্বাভাৱিক আপেক্ষিক ঘনত্বৰ পৰিসৰ",
-  [["1.005 to 1.030", "১.০০৫ ৰপৰা ১.০৩০"], ["1.040 to 1.060", "১.০৪০ ৰপৰা ১.০৬০"], ["0.500 to 0.700", "০.৫০০ ৰপৰা ০.৭০০"], ["2.000 to 2.500", "২.০০০ ৰপৰা ২.৫০০"]], 0,
+  [["1.005 to 1.030", "1.005 ৰপৰা 1.030"], ["1.040 to 1.060", "1.040 ৰপৰা 1.060"], ["0.500 to 0.700", "0.500 ৰপৰা 0.700"], ["2.000 to 2.500", "2.000 ৰপৰা 2.500"]], 0,
   "The range reflects the kidney's ability to concentrate and dilute. A fixed low value suggests the kidney cannot concentrate urine.",
   "পৰিসৰে বৃক্কৰ ঘন আৰু পাতল কৰাৰ ক্ষমতা দেখুৱায়। সদায় কম মানে বৃক্কই মূত্ৰ ঘন কৰিব নোৱাৰা বুজায়।");
 
@@ -1196,9 +1196,9 @@ add("nursing-163",
 add("nursing-164",
   "Which of the following is a correctly matched normal value?",
   "তলৰ কোনটো শুদ্ধভাৱে মিলোৱা স্বাভাৱিক মান",
-  [["fasting blood glucose 70 to 100 mg/dL", "খালী পেটৰ ৰক্ত শৰ্কৰা ৭০ ৰপৰা ১০০ মি.গ্ৰা./ডে.লি."], ["fasting blood glucose 300 mg/dL", "খালী পেটৰ ৰক্ত শৰ্কৰা ৩০০ মি.গ্ৰা./ডে.লি."], ["serum sodium 40 mEq/L", "ছিৰাম ছডিয়াম ৪০ mEq/L"], ["haemoglobin 2 g/dL", "হিম'গ্লবিন ২ গ্ৰা./ডে.লি."]], 0,
+  [["fasting blood glucose 70 to 100 mg/dL", "খালী পেটৰ ৰক্ত শৰ্কৰা 70 ৰপৰা 100 মি.গ্ৰা./ডে.লি."], ["fasting blood glucose 300 mg/dL", "খালী পেটৰ ৰক্ত শৰ্কৰা 300 মি.গ্ৰা./ডে.লি."], ["serum sodium 40 mEq/L", "ছিৰাম ছডিয়াম 40 mEq/L"], ["haemoglobin 2 g/dL", "হিম'গ্লবিন 2 গ্ৰা./ডে.লি."]], 0,
   "Seventy to a hundred is the normal fasting range. Three hundred indicates diabetes and the other two values are incompatible with life.",
-  "৭০ ৰপৰা ১০০ স্বাভাৱিক খালী পেটৰ পৰিসৰ। ৩০০ এ মধুমেহ আৰু বাকী দুটা মান জীৱনৰ সৈতে অসঙ্গত।");
+  "70 ৰপৰা 100 স্বাভাৱিক খালী পেটৰ পৰিসৰ। 300 এ মধুমেহ আৰু বাকী দুটা মান জীৱনৰ সৈতে অসঙ্গত।");
 
 add("nursing-165",
   "The purpose of a urine culture and sensitivity test is to",
@@ -1266,9 +1266,9 @@ add("nursing-173",
 add("nursing-174",
   "The normal adult white blood cell count per cubic millimetre is",
   "প্ৰাপ্তবয়স্কৰ প্ৰতি ঘন মিলিমিটাৰত স্বাভাৱিক শ্বেত কণিকা সংখ্যা",
-  [["4000 to 11000", "৪০০০ ৰপৰা ১১০০০"], ["500 to 1000", "৫০০ ৰপৰা ১০০০"], ["50000 to 100000", "৫০,০০০ ৰপৰা ১,০০,০০০"], ["100 to 400", "১০০ ৰপৰা ৪০০"]], 0,
+  [["4000 to 11000", "4000 ৰপৰা 11000"], ["500 to 1000", "500 ৰপৰা 1000"], ["50000 to 100000", "50,000 ৰপৰা 1,00,000"], ["100 to 400", "100 ৰপৰা 400"]], 0,
   "Four to eleven thousand is the accepted adult range. Far higher counts suggest leukaemia and lower ones immune suppression.",
-  "৪০০০ ৰপৰা ১১০০০ গ্ৰহণযোগ্য প্ৰাপ্তবয়স্ক পৰিসৰ। বহু বেছি হ'লে লিউকিমিয়া আৰু কম হ'লে ৰোগ প্ৰতিৰোধ দমন।");
+  "4000 ৰপৰা 11000 গ্ৰহণযোগ্য প্ৰাপ্তবয়স্ক পৰিসৰ। বহু বেছি হ'লে লিউকিমিয়া আৰু কম হ'লে ৰোগ প্ৰতিৰোধ দমন।");
 
 add("nursing-175",
   "The main reason for fasting before a lipid profile test is that",
@@ -1287,14 +1287,14 @@ add("nursing-176",
 add("nursing-177",
   "Hands should be washed with soap and water for at least",
   "হাত চাবোন আৰু পানীৰে অন্ততঃ কিমান সময় ধুই ল'ব লাগে",
-  [["40 to 60 seconds", "৪০ ৰপৰা ৬০ ছেকেণ্ড"], ["5 seconds", "৫ ছেকেণ্ড"], ["5 minutes always", "সদায় ৫ মিনিট"], ["10 seconds", "১০ ছেকেণ্ড"]], 0,
+  [["40 to 60 seconds", "40 ৰপৰা 60 ছেকেণ্ড"], ["5 seconds", "5 ছেকেণ্ড"], ["5 minutes always", "সদায় 5 মিনিট"], ["10 seconds", "10 ছেকেণ্ড"]], 0,
   "Forty to sixty seconds with proper technique covers all surfaces. A five second rinse leaves organisms behind.",
-  "শুদ্ধ কৌশলেৰে ৪০ ৰপৰা ৬০ ছেকেণ্ডে সকলো পৃষ্ঠ ঢাকে। পাঁচ ছেকেণ্ডৰ ধোৱাই জীৱাণু এৰি যায়।");
+  "শুদ্ধ কৌশলেৰে 40 ৰপৰা 60 ছেকেণ্ডে সকলো পৃষ্ঠ ঢাকে। পাঁচ ছেকেণ্ডৰ ধোৱাই জীৱাণু এৰি যায়।");
 
 add("nursing-178",
   "The erythrocyte count in an adult female is normally",
   "প্ৰাপ্তবয়স্ক মহিলাৰ লোহিত কণিকা সংখ্যা সাধাৰণতে",
-  [["4.0 to 5.2 million per microlitre", "প্ৰতি মাইক্ৰ'লিটাৰত ৪.০ ৰপৰা ৫.২ নিযুত"], ["1.0 to 2.0 million per microlitre", "প্ৰতি মাইক্ৰ'লিটাৰত ১.০ ৰপৰা ২.০ নিযুত"], ["8.0 to 9.0 million per microlitre", "প্ৰতি মাইক্ৰ'লিটাৰত ৮.০ ৰপৰা ৯.০ নিযুত"], ["100 to 200 per microlitre", "প্ৰতি মাইক্ৰ'লিটাৰত ১০০ ৰপৰা ২০০"]], 0,
+  [["4.0 to 5.2 million per microlitre", "প্ৰতি মাইক্ৰ'লিটাৰত 4.0 ৰপৰা 5.2 নিযুত"], ["1.0 to 2.0 million per microlitre", "প্ৰতি মাইক্ৰ'লিটাৰত 1.0 ৰপৰা 2.0 নিযুত"], ["8.0 to 9.0 million per microlitre", "প্ৰতি মাইক্ৰ'লিটাৰত 8.0 ৰপৰা 9.0 নিযুত"], ["100 to 200 per microlitre", "প্ৰতি মাইক্ৰ'লিটাৰত 100 ৰপৰা 200"]], 0,
   "Women normally have a slightly lower count than men. A count near one million means severe anaemia.",
   "মহিলাৰ সংখ্যা পুৰুষতকৈ অলপ কম থাকে। এক নিযুতৰ ওচৰা-উচৰি মানে গুৰুতৰ ৰক্তহীনতা।");
 
@@ -1912,9 +1912,9 @@ add("nursing-264",
 add("nursing-265",
   "The correct temperature for an autoclave cycle is usually",
   "অ'ট'ক্লেভ চক্ৰৰ শুদ্ধ উষ্ণতা সাধাৰণতে",
-  [["121 degrees Celsius", "১২১ ডিগ্ৰী চেলছিয়াছ"], ["60 degrees Celsius", "৬০ ডিগ্ৰী চেলছিয়াছ"], ["200 degrees Celsius", "২০০ ডিগ্ৰী চেলছিয়াছ"], ["37 degrees Celsius", "৩৭ ডিগ্ৰী চেলছিয়াছ"]], 0,
+  [["121 degrees Celsius", "121 ডিগ্ৰী চেলছিয়াছ"], ["60 degrees Celsius", "60 ডিগ্ৰী চেলছিয়াছ"], ["200 degrees Celsius", "200 ডিগ্ৰী চেলছিয়াছ"], ["37 degrees Celsius", "37 ডিগ্ৰী চেলছিয়াছ"]], 0,
   "At fifteen pounds pressure, steam at 121 Celsius kills spores in about fifteen minutes. Lower heat only disinfects.",
-  "পোন্ধৰ পাউণ্ড চাপত ১২১ ডিগ্ৰীৰ ভাপে প্ৰায় পোন্ধৰ মিনিটত বীজাণু মাৰে। কম তাপে কেবল কীটাণুনাশ কৰে।");
+  "পোন্ধৰ পাউণ্ড চাপত 121 ডিগ্ৰীৰ ভাপে প্ৰায় পোন্ধৰ মিনিটত বীজাণু মাৰে। কম তাপে কেবল কীটাণুনাশ কৰে।");
 
 add("nursing-266",
   "A nurse should perform hand hygiene immediately",
@@ -1964,16 +1964,16 @@ add("nursing-271",
 add("nursing-272",
   "The correct compression to ventilation ratio for one rescuer adult CPR is",
   "এজন উদ্ধাৰকৰ প্ৰাপ্তবয়স্ক CPR ত চাপ আৰু উশাহৰ শুদ্ধ অনুপাত",
-  [["30 to 2", "৩০ ৰপৰা ২"], ["15 to 2", "১৫ ৰপৰা ২"], ["5 to 1", "৫ ৰপৰা ১"], ["10 to 5", "১০ ৰপৰা ৫"]], 0,
+  [["30 to 2", "30 ৰপৰা 2"], ["15 to 2", "15 ৰপৰা 2"], ["5 to 1", "5 ৰপৰা 1"], ["10 to 5", "10 ৰপৰা 5"]], 0,
   "Thirty compressions then two breaths keeps circulation going with minimal interruption. Paediatric ratios differ.",
   "ত্ৰিশ চাপৰ পিছত দুই উশাহে কম বাধাৰ সৈতে সংবহন চলায়। শিশুৰ অনুপাত বেলেগ।");
 
 add("nursing-273",
   "The correct depth of chest compression in an adult is about",
   "প্ৰাপ্তবয়স্কত বুকু চেপাৰ শুদ্ধ গভীৰতা প্ৰায়",
-  [["5 to 6 cm", "৫ ৰপৰা ৬ ছে.মি."], ["1 to 2 cm", "১ ৰপৰা ২ ছে.মি."], ["10 to 12 cm", "১০ ৰপৰা ১২ ছে.মি."], ["3 cm", "৩ ছে.মি."]], 0,
+  [["5 to 6 cm", "5 ৰপৰা 6 ছে.মি."], ["1 to 2 cm", "1 ৰপৰা 2 ছে.মি."], ["10 to 12 cm", "10 ৰপৰা 12 ছে.মি."], ["3 cm", "3 ছে.মি."]], 0,
   "Five to six centimetres squeezes the heart enough to move blood. Shallow compressions do not circulate.",
-  "৫ ৰপৰা ৬ ছে.মি.য়ে হৃদয় চেপি ৰক্ত চলাবলৈ যথেষ্ট। অগভীৰ চাপে ৰক্ত নচলায়।");
+  "5 ৰপৰা 6 ছে.মি.য়ে হৃদয় চেপি ৰক্ত চলাবলৈ যথেষ্ট। অগভীৰ চাপে ৰক্ত নচলায়।");
 
 add("nursing-274",
   "For a choking adult who can still cough forcefully, the first action is to",
@@ -2069,9 +2069,9 @@ add("nursing-286",
 add("nursing-287",
   "The recommended rate of chest compressions in adult CPR is",
   "প্ৰাপ্তবয়স্ক CPR ত বুকু চেপাৰ পৰামৰ্শিত হাৰ",
-  [["100 to 120 per minute", "প্ৰতি মিনিটত ১০০ ৰপৰা ১২০"], ["40 to 60 per minute", "প্ৰতি মিনিটত ৪০ ৰপৰা ৬০"], ["200 per minute", "প্ৰতি মিনিটত ২০০"], ["20 per minute", "প্ৰতি মিনিটত ২০"]], 0,
+  [["100 to 120 per minute", "প্ৰতি মিনিটত 100 ৰপৰা 120"], ["40 to 60 per minute", "প্ৰতি মিনিটত 40 ৰপৰা 60"], ["200 per minute", "প্ৰতি মিনিটত 200"], ["20 per minute", "প্ৰতি মিনিটত 20"]], 0,
   "A hundred to a hundred and twenty keeps blood pressure up without losing time to refill the heart.",
-  "১০০ ৰপৰা ১২০ এ হৃদয় পুনৰ ভৰাৰ সময় নেহেৰুৱাই ৰক্তচাপ ধৰি ৰাখে।");
+  "100 ৰপৰা 120 এ হৃদয় পুনৰ ভৰাৰ সময় নেহেৰুৱাই ৰক্তচাপ ধৰি ৰাখে।");
 
 add("nursing-288",
   "The first aid for a fainting patient is to",
@@ -2373,7 +2373,7 @@ add("nursing-329",
 add("nursing-330",
   "The term tachycardia is best described as a pulse rate",
   "টেকিকাৰ্ডিয়া আটাই ভালকৈ বৰ্ণনা কৰা হয় এনে নাড়ীৰ গতি হিচাপে যি",
-  [["above 100 per minute", "প্ৰতি মিনিটত ১০০ৰ ওপৰত"], ["below 60 per minute", "প্ৰতি মিনিটত ৬০ৰ তলত"], ["exactly 72 per minute", "প্ৰতি মিনিটত ঠিক ৭২"], ["irregular only", "কেৱল অনিয়মীয়া"]], 0,
+  [["above 100 per minute", "প্ৰতি মিনিটত 100ৰ ওপৰত"], ["below 60 per minute", "প্ৰতি মিনিটত 60ৰ তলত"], ["exactly 72 per minute", "প্ৰতি মিনিটত ঠিক 72"], ["irregular only", "কেৱল অনিয়মীয়া"]], 0,
   "The prefix means fast, so any adult rate above a hundred qualifies. An irregular rhythm is arrhythmia.",
   "উপসৰ্গই দ্ৰুত বুজায়, সেয়ে এশৰ ওপৰ যিকোনো প্ৰাপ্তবয়স্ক হাৰ ইয়াৰ ভিতৰত। অনিয়মীয়া তাল এৰিথমিয়া।");
 
@@ -2578,7 +2578,7 @@ add("nursing-358",
 
 add("nursing-359",
   "The 108 ambulance service in Assam is used mainly for",
-  "অসমত ১০৮ এম্বুলেন্স সেৱা মূলতঃ কিৰ বাবে ব্যৱহৃত হয়",
+  "অসমত 108 এম্বুলেন্স সেৱা মূলতঃ কিৰ বাবে ব্যৱহৃত হয়",
   [["emergency transport of patients", "ৰোগীৰ জৰুৰী পৰিবহন"], ["school bus service", "বিদ্যালয় বাছ সেৱা"], ["goods transport", "মালবাহী পৰিবহন"], ["tourism", "পৰ্যটন"]], 0,
   "A toll free call brings a equipped ambulance, which shortens the time to reach a facility in an emergency.",
   "মাচুলমুক্ত ফোনে সজুলিযুক্ত এম্বুলেন্স পঠিয়ায়, যিয়ে জৰুৰী অৱস্থাত সুবিধা পোৱাৰ সময় কমায়।");

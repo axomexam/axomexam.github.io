@@ -54,14 +54,14 @@ for n0 in [1, 2, 3, 4, 5, 6, 7, 8]:
     terms = [n * n + 1 for n in range(n0, n0 + 4)]
     seqq(terms, (n0 + 4) ** 2 + 1,
          f"The pattern is n² + 1; the next is {n0+4}² + 1 = {(n0+4)**2+1}.",
-         f"নিয়ম n² + ১; পৰৱৰ্তী {as_num((n0+4)**2+1)}।")
+         f"নিয়ম n² + 1; পৰৱৰ্তী {as_num((n0+4)**2+1)}।")
 
 # 6. triangular numbers
 for n0 in [1, 2, 3, 4, 5, 6, 7, 8]:
     terms = [n * (n + 1) // 2 for n in range(n0, n0 + 4)]
     seqq(terms, (n0 + 4) * (n0 + 5) // 2,
          f"The differences increase by 1 each time (triangular numbers); the next is {(n0+4)*(n0+5)//2}.",
-         f"পাৰ্থক্য ১ ৰে বাঢ়ে (ত্ৰিভুজীয় সংখ্যা); পৰৱৰ্তী {as_num((n0+4)*(n0+5)//2)}।")
+         f"পাৰ্থক্য 1 ৰে বাঢ়ে (ত্ৰিভুজীয় সংখ্যা); পৰৱৰ্তী {as_num((n0+4)*(n0+5)//2)}।")
 
 # 7. alternating +a, -b
 for start, a, b in [(10, 7, 3), (20, 9, 4), (15, 11, 5), (30, 8, 6), (25, 13, 7), (12, 10, 4), (18, 12, 5), (40, 9, 8)]:
@@ -93,7 +93,7 @@ for start in [2, 3, 4, 5, 6, 7]:
     nxt = terms[-1] * 2 + 1
     seqq(terms, nxt,
          f"The rule is ×2 + 1: {terms[-1]} × 2 + 1 = {nxt}.",
-         f"নিয়ম ×২ + ১: {as_num(nxt)}।")
+         f"নিয়ম ×2 + 1: {as_num(nxt)}।")
 
 # 10. primes
 PRIMES = [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53]
@@ -108,13 +108,13 @@ for n0 in [2, 3, 4, 5, 6, 7]:
     terms = [n * n - 1 for n in range(n0, n0 + 4)]
     seqq(terms, (n0 + 4) ** 2 - 1,
          f"The pattern is n² - 1; the next is {n0+4}² - 1 = {(n0+4)**2-1}.",
-         f"নিয়ম n² - ১; পৰৱৰ্তী {as_num((n0+4)**2-1)}।")
+         f"নিয়ম n² - 1; পৰৱৰ্তী {as_num((n0+4)**2-1)}।")
 
 # 12. n(n+1)
 for n0 in [1, 2, 3, 4, 5, 6]:
     terms = [n * (n + 1) for n in range(n0, n0 + 4)]
     seqq(terms, (n0 + 4) * (n0 + 5),
          f"The pattern is n(n+1); the next is {n0+4} × {n0+5} = {(n0+4)*(n0+5)}.",
-         f"নিয়ম n(n+১); পৰৱৰ্তী {as_num((n0+4)*(n0+5))}।")
+         f"নিয়ম n(n+1); পৰৱৰ্তী {as_num((n0+4)*(n0+5))}।")
 
 append("number-series", rows)

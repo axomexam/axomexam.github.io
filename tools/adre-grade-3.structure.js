@@ -73,8 +73,8 @@ const EXAM = {
         { id: "algebra", title: { en: "Algebra", as: "বীজগণিত (Algebra) — সমীকৰণ, অভেদ আৰু ৰাশি।" } },
         { id: "surds-and-indices", title: { en: "Surds & Indices", as: "কৰণী আৰু সূচক (Surds & Indices) — ঘাতৰ নিয়ম আৰু মূল।" } },
         { id: "geometry", title: { en: "Geometry", as: "জ্যামিতি (Geometry) — কোণ, ত্ৰিভুজ, বহুভুজ আৰু বৃত্ত।" } },
-        { id: "mensuration-2d", title: { en: "Mensuration (2D)", as: "পৰিমিতি — ২-মাত্ৰিক (Mensuration 2D) — সমতল আকৃতিৰ কালি আৰু পৰিসীমা।" } },
-        { id: "mensuration-3d", title: { en: "Mensuration (3D)", as: "পৰিমিতি — ৩-মাত্ৰিক (Mensuration 3D) — ঘনক, চুঙা আৰু গোলকৰ আয়তন আৰু পৃষ্ঠকালি।" } },
+        { id: "mensuration-2d", title: { en: "Mensuration (2D)", as: "পৰিমিতি — 2-মাত্ৰিক (Mensuration 2D) — সমতল আকৃতিৰ কালি আৰু পৰিসীমা।" } },
+        { id: "mensuration-3d", title: { en: "Mensuration (3D)", as: "পৰিমিতি — 3-মাত্ৰিক (Mensuration 3D) — ঘনক, চুঙা আৰু গোলকৰ আয়তন আৰু পৃষ্ঠকালি।" } },
         { id: "trigonometry", title: { en: "Trigonometry", as: "ত্ৰিকোণমিতি (Trigonometry) — অনুপাত, প্ৰামাণ্য কোণ আৰু অভেদ।" } },
         { id: "statistics", title: { en: "Statistics", as: "পৰিসংখ্যা বিজ্ঞান (Statistics) — মাধ্য, মধ্যক, বহুলক আৰু পৰিসৰ।" } },
         { id: "data-interpretation", title: { en: "Data Interpretation", as: "তথ্য বিশ্লেষণ (Data Interpretation) — তালিকা আৰু লেখচিত্ৰ।" } },
@@ -179,7 +179,7 @@ const EXAM = {
           id: "current-affairs",
           title: { en: "Current Affairs", as: "সাম্প্ৰতিক ঘটনাৱলী (Current Affairs)" },
           subcategories: [
-            { id: "assam-india-current-affairs", title: { en: "Assam & India Current Affairs", as: "বিগত ৬-৮ মাহৰ অসম আৰু ভাৰতৰ গুৰুত্বপূৰ্ণ ঘটনাৱলী।" } },
+            { id: "assam-india-current-affairs", title: { en: "Assam & India Current Affairs", as: "বিগত 6-8 মাহৰ অসম আৰু ভাৰতৰ গুৰুত্বপূৰ্ণ ঘটনাৱলী।" } },
             { id: "government-schemes", title: { en: "Government Schemes", as: "চৰকাৰী আঁচনিসমূহ — বিশেষকৈ অসম চৰকাৰৰ আঁচনি।" } },
           ],
         },
@@ -299,7 +299,7 @@ const SYLLABUS = {
       title: { en: "General Mathematics", as: "সাধাৰণ গণিত" },
       content: {
         en: "Category-wise syllabus for the ADRE 3.0 Grade III examination — General Mathematics (সাধাৰণ গণিত).\n\n- Number System: real numbers, fractions, decimals and divisibility rules\n- Simplification: BODMAS rule\n- LCM & HCF\n- Percentage\n- Ratio & Proportion\n- Average\n- Profit & Loss\n- Simple & Compound Interest\n- Time, Speed & Distance: problems on trains and speed\n- Time & Work: work and men problems\n- Problems on Ages\n- Basic Mensuration & Geometry: perimeter and area of triangle, quadrilateral, circle, rectangle and square (Class 8 & 10 level)\n- Partnership, Pipes & Cisterns, Boats & Streams and Mixture & Alligation\n- Algebra, Surds & Indices, Geometry, Mensuration (2D and 3D) and Trigonometry\n- Statistics and Data Interpretation",
-        as: "ADRE 3.0 গ্ৰেড III পৰীক্ষাৰ সাধাৰণ গণিতৰ শ্ৰেণী-ভিত্তিক পাঠ্যক্ৰম।\n\n- সংখ্যা পদ্ধতি: বাস্তৱ সংখ্যা, ভগ্নাংশ, দশমিক সংখ্যা আৰু বিভাজ্যতাৰ নিয়ম\n- সৰলীকৰণ: BODMAS নিয়ম\n- ল.সা.গু. আৰু গ.সা.উ.\n- শতাংশ\n- অনুপাত আৰু সমানুপাত\n- গড়\n- লাভ আৰু ক্ষতি\n- সৰল সুত আৰু চক্ৰবৃদ্ধি সুত\n- সময়, দূৰত্ব আৰু গতিবেগ: ৰে'লগাড়ী আৰু গতিবেগৰ অংক\n- সময় আৰু কাৰ্য: মানুহ আৰু কামৰ হিচাপ\n- বয়স সম্বন্ধীয় সমস্যা\n- সাধাৰণ পৰিমিতি আৰু জ্যামিতি: ত্ৰিভুজ, চতুৰ্ভুজ, বৃত্ত, আয়তক্ষেত্ৰ আৰু বৰ্গক্ষেত্ৰৰ পৰিসীমা আৰু কালি (Class 8 & 10 level)\n- অংশীদাৰিত্ব, নল আৰু চৌবাচ্চা, নাও আৰু সোঁত, আৰু মিশ্ৰণ আৰু সংযোগ\n- বীজগণিত, কৰণী আৰু সূচক, জ্যামিতি, পৰিমিতি (২-মাত্ৰিক আৰু ৩-মাত্ৰিক) আৰু ত্ৰিকোণমিতি\n- পৰিসংখ্যা বিজ্ঞান আৰু তথ্য বিশ্লেষণ",
+        as: "ADRE 3.0 গ্ৰেড III পৰীক্ষাৰ সাধাৰণ গণিতৰ শ্ৰেণী-ভিত্তিক পাঠ্যক্ৰম।\n\n- সংখ্যা পদ্ধতি: বাস্তৱ সংখ্যা, ভগ্নাংশ, দশমিক সংখ্যা আৰু বিভাজ্যতাৰ নিয়ম\n- সৰলীকৰণ: BODMAS নিয়ম\n- ল.সা.গু. আৰু গ.সা.উ.\n- শতাংশ\n- অনুপাত আৰু সমানুপাত\n- গড়\n- লাভ আৰু ক্ষতি\n- সৰল সুত আৰু চক্ৰবৃদ্ধি সুত\n- সময়, দূৰত্ব আৰু গতিবেগ: ৰে'লগাড়ী আৰু গতিবেগৰ অংক\n- সময় আৰু কাৰ্য: মানুহ আৰু কামৰ হিচাপ\n- বয়স সম্বন্ধীয় সমস্যা\n- সাধাৰণ পৰিমিতি আৰু জ্যামিতি: ত্ৰিভুজ, চতুৰ্ভুজ, বৃত্ত, আয়তক্ষেত্ৰ আৰু বৰ্গক্ষেত্ৰৰ পৰিসীমা আৰু কালি (Class 8 & 10 level)\n- অংশীদাৰিত্ব, নল আৰু চৌবাচ্চা, নাও আৰু সোঁত, আৰু মিশ্ৰণ আৰু সংযোগ\n- বীজগণিত, কৰণী আৰু সূচক, জ্যামিতি, পৰিমিতি (2-মাত্ৰিক আৰু 3-মাত্ৰিক) আৰু ত্ৰিকোণমিতি\n- পৰিসংখ্যা বিজ্ঞান আৰু তথ্য বিশ্লেষণ",
       },
     },
     {
@@ -313,7 +313,7 @@ const SYLLABUS = {
       title: { en: "General Knowledge & Assam GK", as: "সাধাৰণ জ্ঞান আৰু অসম সম্পৰ্কীয় তথ্য" },
       content: {
         en: "Category-wise syllabus for the ADRE 3.0 Grade III examination — General Knowledge and Assam GK.\n\nAssam's History & Culture:\n- Ancient Assam — Varman, Salastambha and Pala dynasties\n- Ahom era and the Koch kingdom\n- Yandabo Treaty and the beginning of British rule\n- Assam in the freedom struggle and the martyrs\n- Folk culture, Bihu, festivals and Satriya culture\n- Assamese literature — authors and their works\n\nAssam's Geography:\n- Brahmaputra and Barak rivers and their tributaries\n- National parks and wildlife sanctuaries\n- Natural resources — tea, petroleum and coal\n\nIndia General Knowledge:\n- Principal rivers, mountain ranges and states\n- Indian geography — physical features, climate, soils and agriculture\n- Important days and dates\n- Awards and honours\n- Sports\n\nCurrent Affairs:\n- Assam and India current affairs of the last 6 to 12 months\n- Government schemes, especially the schemes of the Assam Government",
-        as: "ADRE 3.0 গ্ৰেড III পৰীক্ষাৰ সাধাৰণ জ্ঞান আৰু অসম সম্পৰ্কীয় তথ্যৰ শ্ৰেণী-ভিত্তিক পাঠ্যক্ৰম।\n\nঅসমৰ বুৰঞ্জী আৰু সংস্কৃতি:\n- প্ৰাচীন অসম — বৰ্মন, শালস্তম্ভ আৰু পাল বংশ\n- আহোম যুগ আৰু কোচ ৰাজ্য\n- য়াণ্ডাবু সন্ধি আৰু ব্ৰিটিছ শাসনৰ আৰম্ভণি\n- স্বাধীনতা সংগ্ৰামত অসম আৰু শ্বহীদসকল\n- লোক-সংস্কৃতি, বিহু, উৎসৱ-পাৰ্বণ আৰু সত্ৰীয়া সংস্কৃতি\n- অসমীয়া সাহিত্য — লেখক আৰু তেওঁলোকৰ গ্ৰন্থ\n\nঅসমৰ ভূগোল:\n- ব্ৰহ্মপুত্ৰ আৰু বৰাক নদী আৰু উপনৈসমূহ\n- ৰাষ্ট্ৰীয় উদ্যান আৰু অভয়াৰণ্যসমূহ\n- প্ৰাকৃতিক সম্পদ — চাহ, খনিজ তেল আৰু কয়লা\n\nভাৰতৰ সাধাৰণ জ্ঞান:\n- প্ৰধান নদ-নদী, পৰ্বতমালা আৰু ৰাজ্যসমূহ\n- ভাৰতৰ ভূগোল — প্ৰাকৃতিক গঠন, জলবায়ু, মাটি আৰু কৃষি\n- উল্লেখযোগ্য দিন আৰু দিৱস\n- বঁটা আৰু সন্মান\n- খেল-ধেমালি\n\nসাম্প্ৰতিক ঘটনাৱলী:\n- বিগত ৬ ৰ পৰা ১২ মাহৰ অসম আৰু ভাৰতৰ গুৰুত্বপূৰ্ণ ঘটনাৱলী\n- চৰকাৰী আঁচনিসমূহ — বিশেষকৈ অসম চৰকাৰৰ আঁচনি",
+        as: "ADRE 3.0 গ্ৰেড III পৰীক্ষাৰ সাধাৰণ জ্ঞান আৰু অসম সম্পৰ্কীয় তথ্যৰ শ্ৰেণী-ভিত্তিক পাঠ্যক্ৰম।\n\nঅসমৰ বুৰঞ্জী আৰু সংস্কৃতি:\n- প্ৰাচীন অসম — বৰ্মন, শালস্তম্ভ আৰু পাল বংশ\n- আহোম যুগ আৰু কোচ ৰাজ্য\n- য়াণ্ডাবু সন্ধি আৰু ব্ৰিটিছ শাসনৰ আৰম্ভণি\n- স্বাধীনতা সংগ্ৰামত অসম আৰু শ্বহীদসকল\n- লোক-সংস্কৃতি, বিহু, উৎসৱ-পাৰ্বণ আৰু সত্ৰীয়া সংস্কৃতি\n- অসমীয়া সাহিত্য — লেখক আৰু তেওঁলোকৰ গ্ৰন্থ\n\nঅসমৰ ভূগোল:\n- ব্ৰহ্মপুত্ৰ আৰু বৰাক নদী আৰু উপনৈসমূহ\n- ৰাষ্ট্ৰীয় উদ্যান আৰু অভয়াৰণ্যসমূহ\n- প্ৰাকৃতিক সম্পদ — চাহ, খনিজ তেল আৰু কয়লা\n\nভাৰতৰ সাধাৰণ জ্ঞান:\n- প্ৰধান নদ-নদী, পৰ্বতমালা আৰু ৰাজ্যসমূহ\n- ভাৰতৰ ভূগোল — প্ৰাকৃতিক গঠন, জলবায়ু, মাটি আৰু কৃষি\n- উল্লেখযোগ্য দিন আৰু দিৱস\n- বঁটা আৰু সন্মান\n- খেল-ধেমালি\n\nসাম্প্ৰতিক ঘটনাৱলী:\n- বিগত 6 ৰ পৰা 12 মাহৰ অসম আৰু ভাৰতৰ গুৰুত্বপূৰ্ণ ঘটনাৱলী\n- চৰকাৰী আঁচনিসমূহ — বিশেষকৈ অসম চৰকাৰৰ আঁচনি",
       },
     },
     {
@@ -341,7 +341,7 @@ const SYLLABUS = {
       title: { en: "How to Prepare", as: "কেনেকৈ প্ৰস্তুতি ল'ব" },
       content: {
         en: "A simple plan that works for most aspirants.\n\n- First read the syllabus and understand the exam pattern\n- Practise General Mathematics and Reasoning daily with a timer\n- Revise Assam History, Geography and Culture every week\n- Read current affairs for the last 6 to 12 months\n- Write at least one full mock test every week\n- Review every wrong answer and note down the correct fact\n- Keep your documents and eligibility ready for the verification stage",
-        as: "বেছিভাগ প্ৰাৰ্থীৰ বাবে কাম কৰা এটা সৰল পৰিকল্পনা।\n\n- প্ৰথমে পাঠ্যক্ৰম পঢ়ি পৰীক্ষাৰ ধৰণ বুজি লওক\n- প্ৰতিদিনে টাইমাৰ লগাই সাধাৰণ গণিত আৰু যুক্তি অনুশীলন কৰক\n- প্ৰতি সপ্তাহে অসমৰ ইতিহাস, ভূগোল আৰু সংস্কৃতি পুনৰালোচনা কৰক\n- যোৱা ৬ ৰ পৰা ১২ মাহৰ চলিত ঘটনাৱলী পঢ়ক\n- প্ৰতি সপ্তাহে অন্ততঃ এটা সম্পূৰ্ণ মক টেষ্ট লিখক\n- প্ৰতিটো ভুল উত্তৰ পৰীক্ষা কৰি শুদ্ধ তথ্য টুকি ৰাখক\n- যাচাইকৰণ পৰ্যায়ৰ বাবে নথি-পত্ৰ আৰু যোগ্যতা সাজু ৰাখক",
+        as: "বেছিভাগ প্ৰাৰ্থীৰ বাবে কাম কৰা এটা সৰল পৰিকল্পনা।\n\n- প্ৰথমে পাঠ্যক্ৰম পঢ়ি পৰীক্ষাৰ ধৰণ বুজি লওক\n- প্ৰতিদিনে টাইমাৰ লগাই সাধাৰণ গণিত আৰু যুক্তি অনুশীলন কৰক\n- প্ৰতি সপ্তাহে অসমৰ ইতিহাস, ভূগোল আৰু সংস্কৃতি পুনৰালোচনা কৰক\n- যোৱা 6 ৰ পৰা 12 মাহৰ চলিত ঘটনাৱলী পঢ়ক\n- প্ৰতি সপ্তাহে অন্ততঃ এটা সম্পূৰ্ণ মক টেষ্ট লিখক\n- প্ৰতিটো ভুল উত্তৰ পৰীক্ষা কৰি শুদ্ধ তথ্য টুকি ৰাখক\n- যাচাইকৰণ পৰ্যায়ৰ বাবে নথি-পত্ৰ আৰু যোগ্যতা সাজু ৰাখক",
       },
     },
   ],

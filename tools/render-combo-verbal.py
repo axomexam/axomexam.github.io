@@ -30,7 +30,7 @@ LEAVES = [
     "direction-sense",
     "ranking-ordering",
 ]
-AS_DIGITS = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
+AS_DIGITS = str.maketrans("0123456789", "0123456789")
 AS_LETTERS = ["ক", "খ", "গ", "ঘ"]
 EN_LETTERS = ["A", "B", "C", "D"]
 SECTION_OPEN = '<section class="section" style="padding-bottom:40px;"><!-- axo-static-qa -->'

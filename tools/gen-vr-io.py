@@ -81,10 +81,10 @@ for nums in INPUTS:
 for nums in INPUTS[:5]:
     st = steps_desc(nums)
     add(f"A number-arrangement machine rearranges the input in descending order, one number per step. Input: {fmt(nums)}. What is Step 2?",
-        f"সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি অধঃক্ৰমত সজায়। ইনপুট: {fmt(nums)}। ধাপ ২ কি?",
+        f"সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি অধঃক্ৰমত সজায়। ইনপুট: {fmt(nums)}। ধাপ 2 কি?",
         fmt(st[2]), pick3(fmt(st[2]), [fmt(st[1]), fmt(st[3]), fmt(st[4]), fmt(nums), fmt(sorted(nums))]),
         f"Step 2 has the two largest numbers fixed at the left: {fmt(st[2])}.",
-        f"ধাপ ২ ত ডাঙৰ দুটা সংখ্যা বাওঁফালে স্থিৰ হয়: {fmt(st[2])}।")
+        f"ধাপ 2 ত ডাঙৰ দুটা সংখ্যা বাওঁফালে স্থিৰ হয়: {fmt(st[2])}।")
 
 for nums in INPUTS[:4]:
     add(f"A number-arrangement machine rearranges the input in ascending order, one number per step. Input: {fmt(nums)}. In how many steps will the arrangement be complete?",
@@ -129,7 +129,7 @@ for nums in MORE:
             f"Step {k}: {fmt(st[k])}.",
             f"ধাপ {as_num(k)}: {fmt(st[k])}।")
     add(f"A number-arrangement machine rearranges the input in ascending order, one number per step. Input: {fmt(nums)}. What is Step 1?",
-        f"সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: {fmt(nums)}। ধাপ ১ কি?",
+        f"সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: {fmt(nums)}। ধাপ 1 কি?",
         fmt(st[1]), pick3(fmt(st[1]), [fmt(st[2]), fmt(st[0]), fmt(st[3]), fmt(nums), fmt(sorted(nums, reverse=True))]),
         f"The smallest number moves to the first place: {fmt(st[1])}.",
         f"সৰু সংখ্যাটো প্ৰথম স্থানলৈ যায়: {fmt(st[1])}।")
@@ -142,10 +142,10 @@ for nums in MORE:
 for nums in MORE[:5]:
     st = steps_desc(nums)
     add(f"A number-arrangement machine rearranges the input in descending order, one number per step. Input: {fmt(nums)}. What is Step 3?",
-        f"সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি অধঃক্ৰমত সজায়। ইনপুট: {fmt(nums)}। ধাপ ৩ কি?",
+        f"সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি অধঃক্ৰমত সজায়। ইনপুট: {fmt(nums)}। ধাপ 3 কি?",
         fmt(st[3]), pick3(fmt(st[3]), [fmt(st[2]), fmt(st[4]), fmt(st[1]), fmt(nums), fmt(sorted(nums))]),
         f"Step 3: {fmt(st[3])}.",
-        f"ধাপ ৩: {fmt(st[3])}।")
+        f"ধাপ 3: {fmt(st[3])}।")
 
 MORE_WORDS = [
     ["cat", "dog", "ant", "fox", "hen"],
@@ -171,9 +171,9 @@ for ws in MORE_WORDS:
 for nums in MORE[:6]:
     st = steps_asc(nums)
     add(f"A number-arrangement machine rearranges the input in ascending order, one number per step. Input: {fmt(nums)}. What is Step 4?",
-        f"সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: {fmt(nums)}। ধাপ ৪ কি?",
+        f"সংখ্যা সজোৱা যন্ত্ৰই ইনপুটটো একোটা সংখ্যা কৰি ঊৰ্ধ্বক্ৰমত সজায়। ইনপুট: {fmt(nums)}। ধাপ 4 কি?",
         fmt(st[4]), pick3(fmt(st[4]), [fmt(st[3]), fmt(sorted(nums)), fmt(st[2]), fmt(nums)]),
         f"Step 4: {fmt(st[4])}.",
-        f"ধাপ ৪: {fmt(st[4])}।")
+        f"ধাপ 4: {fmt(st[4])}।")
 
 append("input-output", rows)

@@ -31,7 +31,7 @@ LEAVES = [
     "figure-series",
     "pattern-completion",
 ]
-AS_DIGITS = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
+AS_DIGITS = str.maketrans("0123456789", "0123456789")
 AS_LETTERS = ["ক", "খ", "গ", "ঘ"]
 EN_LETTERS = ["A", "B", "C", "D"]
 SECTION_RE = re.compile(r'<section class="section[^"]*"[^>]*><!-- axo-static-qa -->.*?</section>', re.S)

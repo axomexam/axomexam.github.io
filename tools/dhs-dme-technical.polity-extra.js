@@ -10,7 +10,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The Regulating Act of 1773 was important because it",
-      "as": "১৭৭৩ চনৰ নিয়ন্ত্ৰণ আইন গুৰুত্বপূৰ্ণ আছিল কাৰণ ই"
+      "as": "1773 চনৰ নিয়ন্ত্ৰণ আইন গুৰুত্বপূৰ্ণ আছিল কাৰণ ই"
     },
     "options": [
       {
@@ -41,7 +41,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The Regulating Act of 1773 designated the Governor of Bengal as the",
-      "as": "১৭৭৩ চনৰ নিয়ন্ত্ৰণ আইনে বংগৰ গৱৰ্ণৰক এই পদেৰে নামকৰণ কৰিছিল"
+      "as": "1773 চনৰ নিয়ন্ত্ৰণ আইনে বংগৰ গৱৰ্ণৰক এই পদেৰে নামকৰণ কৰিছিল"
     },
     "options": [
       {
@@ -77,25 +77,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Government of India Act 1858",
-        "as": "১৮৫৮ চনৰ ভাৰত শাসন আইনৰ অধীনত"
+        "as": "1858 চনৰ ভাৰত শাসন আইনৰ অধীনত"
       },
       {
         "en": "Indian Councils Act 1861",
-        "as": "১৮৬১ চনৰ ভাৰতীয় পৰিষদ আইনৰ অধীনত"
+        "as": "1861 চনৰ ভাৰতীয় পৰিষদ আইনৰ অধীনত"
       },
       {
         "en": "Regulating Act of 1773",
-        "as": "১৭৭৩ চনৰ নিয়ন্ত্ৰণ আইনৰ অধীনত"
+        "as": "1773 চনৰ নিয়ন্ত্ৰণ আইনৰ অধীনত"
       },
       {
         "en": "Charter Act of 1833",
-        "as": "১৮৩৩ চনৰ সনদ আইনৰ অধীনত"
+        "as": "1833 চনৰ সনদ আইনৰ অধীনত"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The 1773 Act provided for the court, which is why it is cited as the first Supreme Court in India. The 1833, 1858 and 1861 Acts dealt with other changes.",
-      "as": "১৭৭৩ আইনে ন্যায়ালয়ৰ ব্যৱস্থা কৰিছিল, সেয়ে ইয়াক ভাৰতৰ প্ৰথম উচ্চতম ন্যায়ালয় বোলা হয়। ১৮৩৩, ১৮৫৮ আৰু ১৮৬১ আইনে আন পৰিৱৰ্তন কৰিছিল।"
+      "as": "1773 আইনে ন্যায়ালয়ৰ ব্যৱস্থা কৰিছিল, সেয়ে ইয়াক ভাৰতৰ প্ৰথম উচ্চতম ন্যায়ালয় বোলা হয়। 1833, 1858 আৰু 1861 আইনে আন পৰিৱৰ্তন কৰিছিল।"
     }
   },
   {
@@ -103,7 +103,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "Pitt's India Act of 1784 is important because it",
-      "as": "১৭৮৪ চনৰ পিটছৰ ভাৰত আইন গুৰুত্বপূৰ্ণ কাৰণ ই"
+      "as": "1784 চনৰ পিটছৰ ভাৰত আইন গুৰুত্বপূৰ্ণ কাৰণ ই"
     },
     "options": [
       {
@@ -134,7 +134,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The Charter Act of 1833 made the Governor General of Bengal the",
-      "as": "১৮৩৩ চনৰ সনদ আইনে বংগৰ গৱৰ্ণৰ জেনেৰেলক এই পদ কৰিছিল"
+      "as": "1833 চনৰ সনদ আইনে বংগৰ গৱৰ্ণৰ জেনেৰেলক এই পদ কৰিছিল"
     },
     "options": [
       {
@@ -157,7 +157,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "The title changed to Governor General of India, which is why Lord William Bentinck was the first. Viceroy came in 1858, and the other posts are different.",
-      "as": "উপাধি ভাৰতৰ গৱৰ্ণৰ জেনেৰেললৈ সলনি হৈছিল, সেয়ে লৰ্ড উইলিয়াম বেণ্টিংক প্ৰথম। ভাইচৰয় ১৮৫৮ ত আহিছিল, আৰু বাকী পদ বেলেগ।"
+      "as": "উপাধি ভাৰতৰ গৱৰ্ণৰ জেনেৰেললৈ সলনি হৈছিল, সেয়ে লৰ্ড উইলিয়াম বেণ্টিংক প্ৰথম। ভাইচৰয় 1858 ত আহিছিল, আৰু বাকী পদ বেলেগ।"
     }
   },
   {
@@ -165,7 +165,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The Charter Act of 1833 was significant because it",
-      "as": "১৮৩৩ চনৰ সনদ আইন উল্লেখযোগ্য আছিল কাৰণ ই"
+      "as": "1833 চনৰ সনদ আইন উল্লেখযোগ্য আছিল কাৰণ ই"
     },
     "options": [
       {
@@ -188,7 +188,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "Legislation was centralised, which is why the Act is treated as a codifying step. The Congress came in 1885, separate electorates in 1909 and Company rule ended in 1858.",
-      "as": "বিধান কেন্দ্ৰীভূত হৈছিল, সেয়ে আইনখন সংহিতাকৰণৰ পদক্ষেপ। কংগ্ৰেছ ১৮৮৫, পৃথক নিৰ্বাচক মণ্ডলী ১৯০৯ আৰু কোম্পানী শাসন ১৮৫৮ ত অন্ত হৈছিল।"
+      "as": "বিধান কেন্দ্ৰীভূত হৈছিল, সেয়ে আইনখন সংহিতাকৰণৰ পদক্ষেপ। কংগ্ৰেছ 1885, পৃথক নিৰ্বাচক মণ্ডলী 1909 আৰু কোম্পানী শাসন 1858 ত অন্ত হৈছিল।"
     }
   },
   {
@@ -196,7 +196,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The Charter Act of 1853 introduced",
-      "as": "১৮৫৩ চনৰ সনদ আইনে আৰম্ভ কৰিছিল"
+      "as": "1853 চনৰ সনদ আইনে আৰম্ভ কৰিছিল"
     },
     "options": [
       {
@@ -227,7 +227,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The Government of India Act 1858 transferred power from the Company to the",
-      "as": "১৮৫৮ চনৰ ভাৰত শাসন আইনে কোম্পানীৰপৰা শক্তি হস্তান্তৰ কৰিছিল কাৰ ওচৰলৈ"
+      "as": "1858 চনৰ ভাৰত শাসন আইনে কোম্পানীৰপৰা শক্তি হস্তান্তৰ কৰিছিল কাৰ ওচৰলৈ"
     },
     "options": [
       {
@@ -250,7 +250,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "The Crown took over after 1857, which is why the Act abolished Company rule. The Congress was founded later, and the Governor General and Court did not receive sovereignty.",
-      "as": "১৮৫৭ৰ পিছত ৰাজমুকুটে দায়িত্ব লৈছিল, সেয়ে আইনে কোম্পানী শাসন বিলুপ্ত কৰিছিল। কংগ্ৰেছ পিছত প্ৰতিষ্ঠা হৈছিল, আৰু গৱৰ্ণৰ জেনেৰেল তথা ন্যায়ালয়ে সাৰ্বভৌমত্ব নাপালে।"
+      "as": "1857ৰ পিছত ৰাজমুকুটে দায়িত্ব লৈছিল, সেয়ে আইনে কোম্পানী শাসন বিলুপ্ত কৰিছিল। কংগ্ৰেছ পিছত প্ৰতিষ্ঠা হৈছিল, আৰু গৱৰ্ণৰ জেনেৰেল তথা ন্যায়ালয়ে সাৰ্বভৌমত্ব নাপালে।"
     }
   },
   {
@@ -258,7 +258,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The Government of India Act 1858 created the office of the",
-      "as": "১৮৫৮ চনৰ ভাৰত শাসন আইনে এই পদ সৃষ্টি কৰিছিল"
+      "as": "1858 চনৰ ভাৰত শাসন আইনে এই পদ সৃষ্টি কৰিছিল"
     },
     "options": [
       {
@@ -281,7 +281,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "The Secretary of State sat in the British cabinet, which is why the office mattered. The Indian President, Chief Justice and Speaker are constitutional offices created in 1950.",
-      "as": "ৰাজ্য সচিব ব্ৰিটিছ মন্ত্ৰীসভাত আছিল, সেয়ে পদটো গুৰুত্বপূৰ্ণ। ভাৰতৰ ৰাষ্ট্ৰপতি, প্ৰধান ন্যায়াধীশ আৰু অধ্যক্ষ ১৯৫০ চনৰ সংবিধানিক পদ।"
+      "as": "ৰাজ্য সচিব ব্ৰিটিছ মন্ত্ৰীসভাত আছিল, সেয়ে পদটো গুৰুত্বপূৰ্ণ। ভাৰতৰ ৰাষ্ট্ৰপতি, প্ৰধান ন্যায়াধীশ আৰু অধ্যক্ষ 1950 চনৰ সংবিধানিক পদ।"
     }
   },
   {
@@ -289,7 +289,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The Indian Councils Act of 1861 is important because it",
-      "as": "১৮৬১ চনৰ ভাৰতীয় পৰিষদ আইন গুৰুত্বপূৰ্ণ কাৰণ ই"
+      "as": "1861 চনৰ ভাৰতীয় পৰিষদ আইন গুৰুত্বপূৰ্ণ কাৰণ ই"
     },
     "options": [
       {
@@ -320,7 +320,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The Indian Councils Act of 1892 introduced",
-      "as": "১৮৯২ চনৰ ভাৰতীয় পৰিষদ আইনে আৰম্ভ কৰিছিল"
+      "as": "1892 চনৰ ভাৰতীয় পৰিষদ আইনে আৰম্ভ কৰিছিল"
     },
     "options": [
       {
@@ -343,7 +343,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "Budget debate and indirect election began then, which is why the Act expanded councils. Separate electorates came in 1909, and dyarchy and autonomy later.",
-      "as": "বাজেট আলোচনা আৰু পৰোক্ষ নিৰ্বাচন তেতিয়া আৰম্ভ, সেয়ে আইনে পৰিষদ বিস্তাৰ কৰিছিল। পৃথক নিৰ্বাচক মণ্ডলী ১৯০৯, আৰু দ্বৈত শাসন তথা স্বায়ত্তশাসন পিছত।"
+      "as": "বাজেট আলোচনা আৰু পৰোক্ষ নিৰ্বাচন তেতিয়া আৰম্ভ, সেয়ে আইনে পৰিষদ বিস্তাৰ কৰিছিল। পৃথক নিৰ্বাচক মণ্ডলী 1909, আৰু দ্বৈত শাসন তথা স্বায়ত্তশাসন পিছত।"
     }
   },
   {
@@ -351,7 +351,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The Morley Minto Reforms of 1909 are known for",
-      "as": "১৯০৯ চনৰ মৰ্লী মিণ্টো সংস্কাৰ কাৰ বাবে জনাজাত"
+      "as": "1909 চনৰ মৰ্লী মিণ্টো সংস্কাৰ কাৰ বাবে জনাজাত"
     },
     "options": [
       {
@@ -382,7 +382,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The Government of India Act 1919 is also known as the",
-      "as": "১৯১৯ চনৰ ভাৰত শাসন আইন এই নামেৰেও জনাজাত"
+      "as": "1919 চনৰ ভাৰত শাসন আইন এই নামেৰেও জনাজাত"
     },
     "options": [
       {
@@ -413,7 +413,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The Government of India Act 1919 introduced",
-      "as": "১৯১৯ চনৰ ভাৰত শাসন আইনে আৰম্ভ কৰিছিল"
+      "as": "1919 চনৰ ভাৰত শাসন আইনে আৰম্ভ কৰিছিল"
     },
     "options": [
       {
@@ -436,7 +436,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "Provincial subjects were split into transferred and reserved, which is why dyarchy is the key term. Centre level dyarchy never worked, autonomy came in 1935 and separate electorates in 1909.",
-      "as": "প্ৰাদেশিক বিষয় হস্তান্তৰিত আৰু সংৰক্ষিতত বিভক্ত হৈছিল, সেয়ে দ্বৈত শাসন মূল শব্দ। কেন্দ্ৰত দ্বৈত শাসন কেতিয়াও কাম নকৰিলে, স্বায়ত্তশাসন ১৯৩৫ আৰু পৃথক নিৰ্বাচক মণ্ডলী ১৯০৯ ত।"
+      "as": "প্ৰাদেশিক বিষয় হস্তান্তৰিত আৰু সংৰক্ষিতত বিভক্ত হৈছিল, সেয়ে দ্বৈত শাসন মূল শব্দ। কেন্দ্ৰত দ্বৈত শাসন কেতিয়াও কাম নকৰিলে, স্বায়ত্তশাসন 1935 আৰু পৃথক নিৰ্বাচক মণ্ডলী 1909 ত।"
     }
   },
   {
@@ -444,7 +444,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The Government of India Act 1919 introduced bicameralism at the centre through the",
-      "as": "১৯১৯ চনৰ ভাৰত শাসন আইনে কেন্দ্ৰত দ্বিকক্ষীয় ব্যৱস্থা আৰম্ভ কৰিছিল কাৰ জৰিয়তে"
+      "as": "1919 চনৰ ভাৰত শাসন আইনে কেন্দ্ৰত দ্বিকক্ষীয় ব্যৱস্থা আৰম্ভ কৰিছিল কাৰ জৰিয়তে"
     },
     "options": [
       {
@@ -467,7 +467,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "Two chambers were created, which is why the Act is a milestone. Lok Sabha and Rajya Sabha came in 1950, and the other names belong to other systems.",
-      "as": "দুটা সদন সৃষ্টি হৈছিল, সেয়ে আইনখন মাইলৰ খুঁটি। লোকসভা আৰু ৰাজ্যসভা ১৯৫০ ত আহিছিল, আৰু বাকী নাম আন ব্যৱস্থাৰ।"
+      "as": "দুটা সদন সৃষ্টি হৈছিল, সেয়ে আইনখন মাইলৰ খুঁটি। লোকসভা আৰু ৰাজ্যসভা 1950 ত আহিছিল, আৰু বাকী নাম আন ব্যৱস্থাৰ।"
     }
   },
   {
@@ -475,7 +475,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The Government of India Act 1919 provided for the office of the",
-      "as": "১৯১৯ চনৰ ভাৰত শাসন আইনে এই পদৰ ব্যৱস্থা কৰিছিল"
+      "as": "1919 চনৰ ভাৰত শাসন আইনে এই পদৰ ব্যৱস্থা কৰিছিল"
     },
     "options": [
       {
@@ -498,7 +498,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "A High Commissioner was appointed in London, which is why the office dates from then. The other offices are constitutional posts created in 1950.",
-      "as": "লণ্ডনত উচ্চায়ুক্ত নিযুক্ত হৈছিল, সেয়ে পদটো তেতিয়াৰ। বাকী পদ ১৯৫০ চনৰ সংবিধানিক পদ।"
+      "as": "লণ্ডনত উচ্চায়ুক্ত নিযুক্ত হৈছিল, সেয়ে পদটো তেতিয়াৰ। বাকী পদ 1950 চনৰ সংবিধানিক পদ।"
     }
   },
   {
@@ -506,7 +506,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The Government of India Act 1919 made the Central Public Service Commission a",
-      "as": "১৯১৯ চনৰ ভাৰত শাসন আইনে কেন্দ্ৰীয় চৰকাৰী সেৱা আয়োগক এই ধৰণৰ সংস্থা কৰিছিল"
+      "as": "1919 চনৰ ভাৰত শাসন আইনে কেন্দ্ৰীয় চৰকাৰী সেৱা আয়োগক এই ধৰণৰ সংস্থা কৰিছিল"
     },
     "options": [
       {
@@ -529,7 +529,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "The Act gave it statutory status, which is why it preceded the constitutional UPSC. The constitutional body came in 1950, and the other labels are wrong.",
-      "as": "আইনে বিধিবদ্ধ মৰ্যাদা দিছিল, সেয়ে ই সংবিধানিক আয়োগৰ পূৰ্বৱৰ্তী। সংবিধানিক সংস্থা ১৯৫০ ত আহিছিল, আৰু বাকী লেবেল ভুল।"
+      "as": "আইনে বিধিবদ্ধ মৰ্যাদা দিছিল, সেয়ে ই সংবিধানিক আয়োগৰ পূৰ্বৱৰ্তী। সংবিধানিক সংস্থা 1950 ত আহিছিল, আৰু বাকী লেবেল ভুল।"
     }
   },
   {
@@ -537,7 +537,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "Which feature did the Government of India Act 1935 introduce in the provinces?",
-      "as": "১৯৩৫ চনৰ ভাৰত শাসন আইনে প্ৰদেশসমূহত কোন বৈশিষ্ট্য আৰম্ভ কৰিছিল?"
+      "as": "1935 চনৰ ভাৰত শাসন আইনে প্ৰদেশসমূহত কোন বৈশিষ্ট্য আৰম্ভ কৰিছিল?"
     },
     "options": [
       {
@@ -560,7 +560,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "Provinces became autonomous units, which is why the Act is a landmark. Independence came in 1947, and universal franchise and a bill of rights were not included.",
-      "as": "প্ৰদেশসমূহ স্বায়ত্তশাসিত একক হৈছিল, সেয়ে আইনখন মাইলৰ খুঁটি। স্বাধীনতা ১৯৪৭ ত আহিছিল, আৰু সৰ্বজনীন ভোটাধিকাৰ তথা অধিকাৰপত্ৰ অন্তৰ্ভুক্ত নাছিল।"
+      "as": "প্ৰদেশসমূহ স্বায়ত্তশাসিত একক হৈছিল, সেয়ে আইনখন মাইলৰ খুঁটি। স্বাধীনতা 1947 ত আহিছিল, আৰু সৰ্বজনীন ভোটাধিকাৰ তথা অধিকাৰপত্ৰ অন্তৰ্ভুক্ত নাছিল।"
     }
   },
   {
@@ -568,7 +568,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The Government of India Act 1935 introduced dyarchy at the",
-      "as": "১৯৩৫ চনৰ ভাৰত শাসন আইনে দ্বৈত শাসন আৰম্ভ কৰিছিল ক'ত"
+      "as": "1935 চনৰ ভাৰত শাসন আইনে দ্বৈত শাসন আৰম্ভ কৰিছিল ক'ত"
     },
     "options": [
       {
@@ -599,7 +599,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The Government of India Act 1935 divided powers between the centre and provinces through the",
-      "as": "১৯৩৫ চনৰ ভাৰত শাসন আইনে কেন্দ্ৰ আৰু প্ৰদেশৰ মাজত শক্তি বিভাজন কৰিছিল কাৰ জৰিয়তে"
+      "as": "1935 চনৰ ভাৰত শাসন আইনে কেন্দ্ৰ আৰু প্ৰদেশৰ মাজত শক্তি বিভাজন কৰিছিল কাৰ জৰিয়তে"
     },
     "options": [
       {
@@ -622,7 +622,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "Federal, provincial and concurrent lists were created, which is why the 1950 Constitution inherited the scheme. The Preamble, rights and directives are other parts.",
-      "as": "সংঘীয়, প্ৰাদেশিক আৰু যুটীয়া তালিকা সৃষ্টি হৈছিল, সেয়ে ১৯৫০ ৰ সংবিধানে আঁচনি উত্তৰাধিকাৰী হিচাপে পালে। প্ৰস্তাৱনা, অধিকাৰ আৰু নিৰ্দেশাত্মক নীতি আন অংশ।"
+      "as": "সংঘীয়, প্ৰাদেশিক আৰু যুটীয়া তালিকা সৃষ্টি হৈছিল, সেয়ে 1950 ৰ সংবিধানে আঁচনি উত্তৰাধিকাৰী হিচাপে পালে। প্ৰস্তাৱনা, অধিকাৰ আৰু নিৰ্দেশাত্মক নীতি আন অংশ।"
     }
   },
   {
@@ -630,7 +630,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "Which federal institution did the Government of India Act 1935 create?",
-      "as": "১৯৩৫ চনৰ ভাৰত শাসন আইনে কোন সংঘীয় অনুষ্ঠান সৃষ্টি কৰিছিল?"
+      "as": "1935 চনৰ ভাৰত শাসন আইনে কোন সংঘীয় অনুষ্ঠান সৃষ্টি কৰিছিল?"
     },
     "options": [
       {
@@ -653,7 +653,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "A Federal Court was set up in 1937, which is why it is the forerunner of the Supreme Court. The Supreme Court came in 1950, and the commissions are later bodies.",
-      "as": "১৯৩৭ ত সংঘীয় ন্যায়ালয় স্থাপিত, সেয়ে ই উচ্চতম ন্যায়ালয়ৰ পূৰ্বৱৰ্তী। উচ্চতম ন্যায়ালয় ১৯৫০ ত, আৰু আয়োগসমূহ পিছৰ সংস্থা।"
+      "as": "1937 ত সংঘীয় ন্যায়ালয় স্থাপিত, সেয়ে ই উচ্চতম ন্যায়ালয়ৰ পূৰ্বৱৰ্তী। উচ্চতম ন্যায়ালয় 1950 ত, আৰু আয়োগসমূহ পিছৰ সংস্থা।"
     }
   },
   {
@@ -666,25 +666,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1935",
-        "as": "১৯৩৫"
+        "as": "1935"
       },
       {
         "en": "1946",
-        "as": "১৯৪৬"
+        "as": "1946"
       },
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       },
       {
         "en": "1942",
-        "as": "১৯৪২"
+        "as": "1942"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The mission arrived during the war, which is why it is linked to the Quit India period. The 1935 Act, 1946 Cabinet Mission and 1947 independence are different events.",
-      "as": "মিছন যুদ্ধকালত আহিছিল, সেয়ে ই ভাৰত ছাড় আন্দোলনৰ কালৰ লগত জড়িত। ১৯৩৫ আইন, ১৯৪৬ কেবিনেট মিছন আৰু ১৯৪৭ স্বাধীনতা বেলেগ ঘটনা।"
+      "as": "মিছন যুদ্ধকালত আহিছিল, সেয়ে ই ভাৰত ছাড় আন্দোলনৰ কালৰ লগত জড়িত। 1935 আইন, 1946 কেবিনেট মিছন আৰু 1947 স্বাধীনতা বেলেগ ঘটনা।"
     }
   },
   {
@@ -697,25 +697,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1935",
-        "as": "১৯৩৫"
+        "as": "1935"
       },
       {
         "en": "1950",
-        "as": "১৯৫০"
+        "as": "1950"
       },
       {
         "en": "1946",
-        "as": "১৯৪৬"
+        "as": "1946"
       },
       {
         "en": "1942",
-        "as": "১৯৪২"
+        "as": "1942"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The mission proposed the Constituent Assembly, which is why 1946 matters. The Cripps Mission came in 1942, and the 1935 Act and 1950 are other dates.",
-      "as": "মিছনে গণপৰিষদৰ প্ৰস্তাৱ দিছিল, সেয়ে ১৯৪৬ গুৰুত্বপূৰ্ণ। ক্ৰিপছ মিছন ১৯৪২ ত, আৰু ১৯৩৫ আইন তথা ১৯৫০ আন তাৰিখ।"
+      "as": "মিছনে গণপৰিষদৰ প্ৰস্তাৱ দিছিল, সেয়ে 1946 গুৰুত্বপূৰ্ণ। ক্ৰিপছ মিছন 1942 ত, আৰু 1935 আইন তথা 1950 আন তাৰিখ।"
     }
   },
   {
@@ -740,13 +740,13 @@ module.exports = { questions: [
       },
       {
         "en": "Government of India Act 1935",
-        "as": "১৯৩৫ চনৰ ভাৰত শাসন আইনৰ"
+        "as": "1935 চনৰ ভাৰত শাসন আইনৰ"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The plan provided the framework, which is why the Assembly was indirectly elected. The Cripps Mission, 1935 Act and Simon report did not create it.",
-      "as": "আঁচনিয়ে গাঁথনি দিছিল, সেয়ে পৰিষদ পৰোক্ষভাৱে নিৰ্বাচিত হৈছিল। ক্ৰিপছ মিছন, ১৯৩৫ আইন আৰু চাইমন প্ৰতিবেদনে ইয়াক সৃষ্টি কৰা নাছিল।"
+      "as": "আঁচনিয়ে গাঁথনি দিছিল, সেয়ে পৰিষদ পৰোক্ষভাৱে নিৰ্বাচিত হৈছিল। ক্ৰিপছ মিছন, 1935 আইন আৰু চাইমন প্ৰতিবেদনে ইয়াক সৃষ্টি কৰা নাছিল।"
     }
   },
   {
@@ -759,25 +759,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "9 December 1946",
-        "as": "৯ ডিচেম্বৰ ১৯৪৬"
+        "as": "9 ডিচেম্বৰ 1946"
       },
       {
         "en": "26 November 1949",
-        "as": "২৬ নৱেম্বৰ ১৯৪৯"
+        "as": "26 নৱেম্বৰ 1949"
       },
       {
         "en": "26 January 1950",
-        "as": "২৬ জানুৱাৰী ১৯৫০"
+        "as": "26 জানুৱাৰী 1950"
       },
       {
         "en": "15 August 1947",
-        "as": "১৫ আগষ্ট ১৯৪৭"
+        "as": "15 আগষ্ট 1947"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The Assembly first met in December 1946, which is why that date is cited. The other dates are adoption, enforcement and independence.",
-      "as": "পৰিষদ প্ৰথমে ১৯৪৬ চনৰ ডিচেম্বৰত মিলিছিল, সেয়ে সেই তাৰিখ উদ্ধৃত। বাকী তাৰিখ গ্ৰহণ, কাৰ্যকৰী আৰু স্বাধীনতাৰ।"
+      "as": "পৰিষদ প্ৰথমে 1946 চনৰ ডিচেম্বৰত মিলিছিল, সেয়ে সেই তাৰিখ উদ্ধৃত। বাকী তাৰিখ গ্ৰহণ, কাৰ্যকৰী আৰু স্বাধীনতাৰ।"
     }
   },
   {
@@ -790,11 +790,11 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Dr Rajendra Prasad",
-        "as": "ড০ ৰাজেন্দ্ৰ প্ৰসাদ"
+        "as": "ড0 ৰাজেন্দ্ৰ প্ৰসাদ"
       },
       {
         "en": "Dr B R Ambedkar",
-        "as": "ড০ বি আৰ আম্বেদকাৰ"
+        "as": "ড0 বি আৰ আম্বেদকাৰ"
       },
       {
         "en": "Jawaharlal Nehru",
@@ -802,7 +802,7 @@ module.exports = { questions: [
       },
       {
         "en": "Dr Sachchidananda Sinha",
-        "as": "ড০ সচ্চিদানন্দ সিনহা"
+        "as": "ড0 সচ্চিদানন্দ সিনহা"
       }
     ],
     "correct": 3,
@@ -816,24 +816,24 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "Dr Rajendra Prasad was elected permanent President of the Constituent Assembly on",
-      "as": "ড০ ৰাজেন্দ্ৰ প্ৰসাদ গণপৰিষদৰ স্থায়ী সভাপতি নিৰ্বাচিত হৈছিল"
+      "as": "ড0 ৰাজেন্দ্ৰ প্ৰসাদ গণপৰিষদৰ স্থায়ী সভাপতি নিৰ্বাচিত হৈছিল"
     },
     "options": [
       {
         "en": "29 August 1947",
-        "as": "২৯ আগষ্ট ১৯৪৭"
+        "as": "29 আগষ্ট 1947"
       },
       {
         "en": "26 November 1949",
-        "as": "২৬ নৱেম্বৰ ১৯৪৯"
+        "as": "26 নৱেম্বৰ 1949"
       },
       {
         "en": "11 December 1946",
-        "as": "১১ ডিচেম্বৰ ১৯৪৬"
+        "as": "11 ডিচেম্বৰ 1946"
       },
       {
         "en": "9 December 1946",
-        "as": "৯ ডিচেম্বৰ ১৯৪৬"
+        "as": "9 ডিচেম্বৰ 1946"
       }
     ],
     "correct": 2,
@@ -852,7 +852,7 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Dr Rajendra Prasad",
-        "as": "ড০ ৰাজেন্দ্ৰ প্ৰসাদে"
+        "as": "ড0 ৰাজেন্দ্ৰ প্ৰসাদে"
       },
       {
         "en": "Jawaharlal Nehru",
@@ -860,7 +860,7 @@ module.exports = { questions: [
       },
       {
         "en": "Dr B R Ambedkar",
-        "as": "ড০ বি আৰ আম্বেদকাৰে"
+        "as": "ড0 বি আৰ আম্বেদকাৰে"
       },
       {
         "en": "Sardar Patel",
@@ -870,7 +870,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "Nehru moved it in December 1946, which is why it is linked to him. Ambedkar chaired drafting, Patel handled integration and Prasad presided.",
-      "as": "নেহৰুৱে ১৯৪৬ চনৰ ডিচেম্বৰত উত্থাপন কৰিছিল, সেয়ে ই তেওঁৰ লগত জড়িত। আম্বেদকাৰে খচৰা সমিতি চলাইছিল, পেটেলে সংযোগ সামৰিছিল আৰু প্ৰসাদে অধ্যক্ষতা কৰিছিল।"
+      "as": "নেহৰুৱে 1946 চনৰ ডিচেম্বৰত উত্থাপন কৰিছিল, সেয়ে ই তেওঁৰ লগত জড়িত। আম্বেদকাৰে খচৰা সমিতি চলাইছিল, পেটেলে সংযোগ সামৰিছিল আৰু প্ৰসাদে অধ্যক্ষতা কৰিছিল।"
     }
   },
   {
@@ -883,25 +883,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "22 January 1947",
-        "as": "২২ জানুৱাৰী ১৯৪৭"
+        "as": "22 জানুৱাৰী 1947"
       },
       {
         "en": "13 December 1946",
-        "as": "১৩ ডিচেম্বৰ ১৯৪৬"
+        "as": "13 ডিচেম্বৰ 1946"
       },
       {
         "en": "26 November 1949",
-        "as": "২৬ নৱেম্বৰ ১৯৪৯"
+        "as": "26 নৱেম্বৰ 1949"
       },
       {
         "en": "26 January 1950",
-        "as": "২৬ জানুৱাৰী ১৯৫০"
+        "as": "26 জানুৱাৰী 1950"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "It was adopted in January 1947, which is why the date follows the moving. The 1946 date is when it was moved, and the others are adoption and enforcement of the Constitution.",
-      "as": "ই ১৯৪৭ চনৰ জানুৱাৰীত গৃহীত, সেয়ে তাৰিখ উত্থাপনৰ পিছত। ১৯৪৬ তাৰিখ উত্থাপনৰ, আৰু বাকী সংবিধান গ্ৰহণ আৰু কাৰ্যকৰীৰ।"
+      "as": "ই 1947 চনৰ জানুৱাৰীত গৃহীত, সেয়ে তাৰিখ উত্থাপনৰ পিছত। 1946 তাৰিখ উত্থাপনৰ, আৰু বাকী সংবিধান গ্ৰহণ আৰু কাৰ্যকৰীৰ।"
     }
   },
   {
@@ -918,7 +918,7 @@ module.exports = { questions: [
       },
       {
         "en": "Dr Rajendra Prasad",
-        "as": "ড০ ৰাজেন্দ্ৰ প্ৰসাদ"
+        "as": "ড0 ৰাজেন্দ্ৰ প্ৰসাদ"
       },
       {
         "en": "K M Munshi",
@@ -926,7 +926,7 @@ module.exports = { questions: [
       },
       {
         "en": "Dr B R Ambedkar",
-        "as": "ড০ বি আৰ আম্বেদকাৰ"
+        "as": "ড0 বি আৰ আম্বেদকাৰ"
       }
     ],
     "correct": 3,
@@ -945,25 +945,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "22 January 1947",
-        "as": "২২ জানুৱাৰী ১৯৪৭"
+        "as": "22 জানুৱাৰী 1947"
       },
       {
         "en": "26 November 1949",
-        "as": "২৬ নৱেম্বৰ ১৯৪৯"
+        "as": "26 নৱেম্বৰ 1949"
       },
       {
         "en": "29 August 1947",
-        "as": "২৯ আগষ্ট ১৯৪৭"
+        "as": "29 আগষ্ট 1947"
       },
       {
         "en": "9 December 1946",
-        "as": "৯ ডিচেম্বৰ ১৯৪৬"
+        "as": "9 ডিচেম্বৰ 1946"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The committee was formed after independence, which is why the date is in 1947. The other dates belong to the first sitting, objectives resolution and adoption.",
-      "as": "সমিতি স্বাধীনতাৰ পিছত গঠিত, সেয়ে তাৰিখ ১৯৪৭ চনৰ। বাকী তাৰিখ প্ৰথম বৈঠক, উদ্দেশ্য প্ৰস্তাৱ আৰু গ্ৰহণৰ।"
+      "as": "সমিতি স্বাধীনতাৰ পিছত গঠিত, সেয়ে তাৰিখ 1947 চনৰ। বাকী তাৰিখ প্ৰথম বৈঠক, উদ্দেশ্য প্ৰস্তাৱ আৰু গ্ৰহণৰ।"
     }
   },
   {
@@ -976,25 +976,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "9 December 1946",
-        "as": "৯ ডিচেম্বৰ ১৯৪৬"
+        "as": "9 ডিচেম্বৰ 1946"
       },
       {
         "en": "26 November 1949",
-        "as": "২৬ নৱেম্বৰ ১৯৪৯"
+        "as": "26 নৱেম্বৰ 1949"
       },
       {
         "en": "26 January 1950",
-        "as": "২৬ জানুৱাৰী ১৯৫০"
+        "as": "26 জানুৱাৰী 1950"
       },
       {
         "en": "15 August 1947",
-        "as": "১৫ আগষ্ট ১৯৪৭"
+        "as": "15 আগষ্ট 1947"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Adoption was in November 1949, which is why Constitution Day is observed then. Enforcement came in January 1950, and the other dates are independence and the first sitting.",
-      "as": "গ্ৰহণ ১৯৪৯ চনৰ নৱেম্বৰত, সেয়ে সংবিধান দিৱস তেতিয়া পালন কৰা হয়। কাৰ্যকৰী ১৯৫০ চনৰ জানুৱাৰীত, আৰু বাকী তাৰিখ স্বাধীনতা আৰু প্ৰথম বৈঠকৰ।"
+      "as": "গ্ৰহণ 1949 চনৰ নৱেম্বৰত, সেয়ে সংবিধান দিৱস তেতিয়া পালন কৰা হয়। কাৰ্যকৰী 1950 চনৰ জানুৱাৰীত, আৰু বাকী তাৰিখ স্বাধীনতা আৰু প্ৰথম বৈঠকৰ।"
     }
   },
   {
@@ -1007,25 +1007,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "26 January 1950",
-        "as": "২৬ জানুৱাৰী ১৯৫০"
+        "as": "26 জানুৱাৰী 1950"
       },
       {
         "en": "26 November 1949",
-        "as": "২৬ নৱেম্বৰ ১৯৪৯"
+        "as": "26 নৱেম্বৰ 1949"
       },
       {
         "en": "15 August 1947",
-        "as": "১৫ আগষ্ট ১৯৪৭"
+        "as": "15 আগষ্ট 1947"
       },
       {
         "en": "9 December 1946",
-        "as": "৯ ডিচেম্বৰ ১৯৪৬"
+        "as": "9 ডিচেম্বৰ 1946"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Enforcement made India a republic, which is why Republic Day is 26 January. Adoption was in November 1949, and the other dates are independence and the first sitting.",
-      "as": "কাৰ্যকৰীয়ে ভাৰতক গণৰাজ্য কৰিছিল, সেয়ে গণৰাজ্য দিৱস ২৬ জানুৱাৰী। গ্ৰহণ ১৯৪৯ নৱেম্বৰত, আৰু বাকী তাৰিখ স্বাধীনতা আৰু প্ৰথম বৈঠকৰ।"
+      "as": "কাৰ্যকৰীয়ে ভাৰতক গণৰাজ্য কৰিছিল, সেয়ে গণৰাজ্য দিৱস 26 জানুৱাৰী। গ্ৰহণ 1949 নৱেম্বৰত, আৰু বাকী তাৰিখ স্বাধীনতা আৰু প্ৰথম বৈঠকৰ।"
     }
   },
   {
@@ -1038,25 +1038,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1 year 6 months 10 days",
-        "as": "১ বছৰ ৬ মাহ ১০ দিন"
+        "as": "1 বছৰ 6 মাহ 10 দিন"
       },
       {
         "en": "3 years 2 months 5 days",
-        "as": "৩ বছৰ ২ মাহ ৫ দিন"
+        "as": "3 বছৰ 2 মাহ 5 দিন"
       },
       {
         "en": "4 years exactly",
-        "as": "আবুৰৈ ঠিক ৪ বছৰ"
+        "as": "আবুৰৈ ঠিক 4 বছৰ"
       },
       {
         "en": "2 years 11 months 18 days",
-        "as": "২ বছৰ ১১ মাহ ১৮ দিন"
+        "as": "2 বছৰ 11 মাহ 18 দিন"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The Assembly sat from December 1946 to November 1949, which is why that span is cited. The other durations are wrong.",
-      "as": "পৰিষদ ১৯৪৬ ডিচেম্বৰৰপৰা ১৯৪৯ নৱেম্বৰলৈ বহিছিল, সেয়ে সেই সময়সীমা উদ্ধৃত। বাকী সময়সীমা ভুল।"
+      "as": "পৰিষদ 1946 ডিচেম্বৰৰপৰা 1949 নৱেম্বৰলৈ বহিছিল, সেয়ে সেই সময়সীমা উদ্ধৃত। বাকী সময়সীমা ভুল।"
     }
   },
   {
@@ -1069,25 +1069,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "370",
-        "as": "৩৭০"
+        "as": "370"
       },
       {
         "en": "356",
-        "as": "৩৫৬"
+        "as": "356"
       },
       {
         "en": "395",
-        "as": "৩৯৫"
+        "as": "395"
       },
       {
         "en": "448",
-        "as": "৪৪৮"
+        "as": "448"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The original text had 395 articles, which is why later additions are counted against it. 448 is a present day figure, and 370 and 356 are specific articles.",
-      "as": "মূল পাঠত ৩৯৫ টা অনুচ্ছেদ আছিল, সেয়ে পিছৰ সংযোজন ইয়াৰ লগত তুলনা কৰা হয়। ৪৪৮ বৰ্তমানৰ সংখ্যা, আৰু ৩৭০ তথা ৩৫৬ নিৰ্দিষ্ট অনুচ্ছেদ।"
+      "as": "মূল পাঠত 395 টা অনুচ্ছেদ আছিল, সেয়ে পিছৰ সংযোজন ইয়াৰ লগত তুলনা কৰা হয়। 448 বৰ্তমানৰ সংখ্যা, আৰু 370 তথা 356 নিৰ্দিষ্ট অনুচ্ছেদ।"
     }
   },
   {
@@ -1193,25 +1193,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "15 August 1947",
-        "as": "১৫ আগষ্ট ১৯৪৭"
+        "as": "15 আগষ্ট 1947"
       },
       {
         "en": "26 November 1949",
-        "as": "২৬ নৱেম্বৰ ১৯৪৯"
+        "as": "26 নৱেম্বৰ 1949"
       },
       {
         "en": "22 July 1947",
-        "as": "২২ জুলাই ১৯৪৭"
+        "as": "22 জুলাই 1947"
       },
       {
         "en": "26 January 1950",
-        "as": "২৬ জানুৱাৰী ১৯৫০"
+        "as": "26 জানুৱাৰী 1950"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The flag was adopted before independence, which is why the date is in July 1947. The other dates are republic day, independence and constitution adoption.",
-      "as": "পতাকা স্বাধীনতাৰ আগতে গৃহীত, সেয়ে তাৰিখ ১৯৪৭ জুলাইৰ। বাকী তাৰিখ গণৰাজ্য দিৱস, স্বাধীনতা আৰু সংবিধান গ্ৰহণৰ।"
+      "as": "পতাকা স্বাধীনতাৰ আগতে গৃহীত, সেয়ে তাৰিখ 1947 জুলাইৰ। বাকী তাৰিখ গণৰাজ্য দিৱস, স্বাধীনতা আৰু সংবিধান গ্ৰহণৰ।"
     }
   },
   {
@@ -1224,25 +1224,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "15 August 1947",
-        "as": "১৫ আগষ্ট ১৯৪৭"
+        "as": "15 আগষ্ট 1947"
       },
       {
         "en": "24 January 1950",
-        "as": "২৪ জানুৱাৰী ১৯৫০"
+        "as": "24 জানুৱাৰী 1950"
       },
       {
         "en": "22 July 1947",
-        "as": "২২ জুলাই ১৯৪৭"
+        "as": "22 জুলাই 1947"
       },
       {
         "en": "26 November 1949",
-        "as": "২৬ নৱেম্বৰ ১৯৪৯"
+        "as": "26 নৱেম্বৰ 1949"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The anthem was adopted just before the Constitution came into force, which is why the date is in January 1950. The flag, adoption and independence dates are different.",
-      "as": "সংগীত সংবিধান কাৰ্যকৰী হোৱাৰ ঠিক আগতে গৃহীত, সেয়ে তাৰিখ ১৯৫০ জানুৱাৰীৰ। পতাকা, গ্ৰহণ আৰু স্বাধীনতাৰ তাৰিখ বেলেগ।"
+      "as": "সংগীত সংবিধান কাৰ্যকৰী হোৱাৰ ঠিক আগতে গৃহীত, সেয়ে তাৰিখ 1950 জানুৱাৰীৰ। পতাকা, গ্ৰহণ আৰু স্বাধীনতাৰ তাৰিখ বেলেগ।"
     }
   },
   {
@@ -1267,13 +1267,13 @@ module.exports = { questions: [
       },
       {
         "en": "Dr B R Ambedkar",
-        "as": "ড০ বি আৰ এম্বেদকাৰে"
+        "as": "ড0 বি আৰ এম্বেদকাৰে"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Roy proposed it in 1934, which is why he is credited. Gandhi, Nehru and Ambedkar supported or shaped the idea later.",
-      "as": "ৰয়ে ১৯৩৪ চনত প্ৰস্তাৱ কৰিছিল, সেয়ে তেওঁক শ্ৰেয় দিয়া হয়। গান্ধী, নেহৰু আৰু আম্বেদকাৰে পিছত সমৰ্থন বা ৰূপ দিছিল।"
+      "as": "ৰয়ে 1934 চনত প্ৰস্তাৱ কৰিছিল, সেয়ে তেওঁক শ্ৰেয় দিয়া হয়। গান্ধী, নেহৰু আৰু আম্বেদকাৰে পিছত সমৰ্থন বা ৰূপ দিছিল।"
     }
   },
   {
@@ -1286,19 +1286,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "6 months in one session",
-        "as": "এক অধিৱেশনত ৬ মাহ"
+        "as": "এক অধিৱেশনত 6 মাহ"
       },
       {
         "en": "5 years continuously",
-        "as": "অবিৰত ৫ বছৰ"
+        "as": "অবিৰত 5 বছৰ"
       },
       {
         "en": "1 year in three sessions",
-        "as": "তিনি অধিৱেশনত ১ বছৰ"
+        "as": "তিনি অধিৱেশনত 1 বছৰ"
       },
       {
         "en": "2 years 11 months 18 days over 11 sessions",
-        "as": "১১ টা অধিৱেশনত ২ বছৰ ১১ মাহ ১৮ দিন"
+        "as": "11 টা অধিৱেশনত 2 বছৰ 11 মাহ 18 দিন"
       }
     ],
     "correct": 3,
@@ -1645,7 +1645,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "The Australian model provides for it, which is why Article 108 follows that scheme. Britain, Canada and France supplied other features.",
-      "as": "অষ্ট্ৰেলিয়াৰ আৰ্হিয়ে ইয়াৰ ব্যৱস্থা কৰে, সেয়ে অনুচ্ছেদ ১০৮ সেই আঁচনি অনুসৰণ কৰে। ব্ৰিটেইন, কানাডা আৰু ফ্ৰান্সে আন বৈশিষ্ট্য দিছিল।"
+      "as": "অষ্ট্ৰেলিয়াৰ আৰ্হিয়ে ইয়াৰ ব্যৱস্থা কৰে, সেয়ে অনুচ্ছেদ 108 সেই আঁচনি অনুসৰণ কৰে। ব্ৰিটেইন, কানাডা আৰু ফ্ৰান্সে আন বৈশিষ্ট্য দিছিল।"
     }
   },
   {
@@ -1831,7 +1831,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "The Japanese model uses the phrase, which is why Article 21 follows it. The other countries supplied different features.",
-      "as": "জাপানৰ আৰ্হিয়ে বাক্যাংশ ব্যৱহাৰ কৰে, সেয়ে অনুচ্ছেদ ২১ ইয়াক অনুসৰণ কৰে। বাকী দেশে বেলেগ বৈশিষ্ট্য দিছিল।"
+      "as": "জাপানৰ আৰ্হিয়ে বাক্যাংশ ব্যৱহাৰ কৰে, সেয়ে অনুচ্ছেদ 21 ইয়াক অনুসৰণ কৰে। বাকী দেশে বেলেগ বৈশিষ্ট্য দিছিল।"
     }
   },
   {
@@ -1848,7 +1848,7 @@ module.exports = { questions: [
       },
       {
         "en": "the Government of India Act 1935",
-        "as": "১৯৩৫ চনৰ ভাৰত শাসন আইনৰ দ্বাৰা"
+        "as": "1935 চনৰ ভাৰত শাসন আইনৰ দ্বাৰা"
       },
       {
         "en": "the United States Constitution",
@@ -1862,7 +1862,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "The 1935 Act had emergency powers, which is why the scheme resembles it. The other constitutions supplied different features.",
-      "as": "১৯৩৫ আইনত জৰুৰীকালীন শক্তি আছিল, সেয়ে আঁচনি ইয়াৰ লগত মিলে। বাকী সংবিধানে বেলেগ বৈশিষ্ট্য দিছিল।"
+      "as": "1935 আইনত জৰুৰীকালীন শক্তি আছিল, সেয়ে আঁচনি ইয়াৰ লগত মিলে। বাকী সংবিধানে বেলেগ বৈশিষ্ট্য দিছিল।"
     }
   },
   {
@@ -1906,25 +1906,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "44th Amendment 1978",
-        "as": "১৯৭৮ চনৰ ৪৪ সংখ্যক সংশোধনীয়ে"
+        "as": "1978 চনৰ 44 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "1st Amendment 1951",
-        "as": "১৯৫১ চনৰ ১ সংখ্যক সংশোধনীয়ে"
+        "as": "1951 চনৰ 1 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "52nd Amendment 1985",
-        "as": "১৯৮৫ চনৰ ৫২ সংখ্যক সংশোধনীয়ে"
+        "as": "1985 চনৰ 52 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "42nd Amendment 1976",
-        "as": "১৯৭৬ চনৰ ৪২ সংখ্যক সংশোধনীয়ে"
+        "as": "1976 চনৰ 42 সংখ্যক সংশোধনীয়ে"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The 42nd Amendment made the change, which is why it is called the mini constitution. The 44th, 1st and 52nd dealt with other matters.",
-      "as": "৪২ সংশোধনীয়ে পৰিৱৰ্তন কৰিছিল, সেয়ে ইয়াক ক্ষুদ্ৰ সংবিধান বোলা হয়। ৪৪, ১ আৰু ৫২ য়ে আন বিষয় সামৰিছিল।"
+      "as": "42 সংশোধনীয়ে পৰিৱৰ্তন কৰিছিল, সেয়ে ইয়াক ক্ষুদ্ৰ সংবিধান বোলা হয়। 44, 1 আৰু 52 য়ে আন বিষয় সামৰিছিল।"
     }
   },
   {
@@ -1937,19 +1937,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "24th Amendment 1971",
-        "as": "১৯৭১ চনৰ ২৪ সংখ্যক সংশোধনীয়ে"
+        "as": "1971 চনৰ 24 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "7th Amendment 1956",
-        "as": "১৯৫৬ চনৰ ৭ সংখ্যক সংশোধনীয়ে"
+        "as": "1956 চনৰ 7 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "42nd Amendment 1976",
-        "as": "১৯৭৬ চনৰ ৪২ সংখ্যক সংশোধনীয়ে"
+        "as": "1976 চনৰ 42 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "44th Amendment 1978",
-        "as": "১৯৭৮ চনৰ ৪৪ সংখ্যক সংশোধনীয়ে"
+        "as": "1978 চনৰ 44 সংখ্যক সংশোধনীয়ে"
       }
     ],
     "correct": 2,
@@ -1999,25 +1999,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Kesavananda Bharati case 1973",
-        "as": "১৯৭৩ চনৰ কেশৱানন্দ ভাৰতী গোচৰত"
+        "as": "1973 চনৰ কেশৱানন্দ ভাৰতী গোচৰত"
       },
       {
         "en": "Golaknath case 1967",
-        "as": "১৯৬৭ চনৰ গোলকনাথ গোচৰত"
+        "as": "1967 চনৰ গোলকনাথ গোচৰত"
       },
       {
         "en": "Minerva Mills case 1980",
-        "as": "১৯৮০ চনৰ মিনাৰ্ভা মিলছ গোচৰত"
+        "as": "1980 চনৰ মিনাৰ্ভা মিলছ গোচৰত"
       },
       {
         "en": "Maneka Gandhi case 1978",
-        "as": "১৯৭৮ চনৰ মেনেকা গান্ধী গোচৰত"
+        "as": "1978 চনৰ মেনেকা গান্ধী গোচৰত"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The 1973 judgment said so, which is why the case is cited. The other cases dealt with different questions.",
-      "as": "১৯৭৩ ৰ ৰায়ে এনেদৰে কৈছিল, সেয়ে গোচৰটো উদ্ধৃত। বাকী গোচৰে বেলেগ প্ৰশ্ন চম্ভালিছিল।"
+      "as": "1973 ৰ ৰায়ে এনেদৰে কৈছিল, সেয়ে গোচৰটো উদ্ধৃত। বাকী গোচৰে বেলেগ প্ৰশ্ন চম্ভালিছিল।"
     }
   },
   {
@@ -2073,13 +2073,13 @@ module.exports = { questions: [
       },
       {
         "en": "Government of India Act 1935",
-        "as": "১৯৩৫ চনৰ ভাৰত শাসন আইনৰ"
+        "as": "1935 চনৰ ভাৰত শাসন আইনৰ"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The Resolution's aims became the Preamble, which is why the wording matches. The 1935 Act, Nehru Report and Mission plan served other purposes.",
-      "as": "প্ৰস্তাৱৰ উদ্দেশ্যই প্ৰস্তাৱনা হ'ল, সেয়ে শব্দ মিলে। ১৯৩৫ আইন, নেহৰু প্ৰতিবেদন আৰু মিছন আঁচনিয়ে আন কাম কৰিছিল।"
+      "as": "প্ৰস্তাৱৰ উদ্দেশ্যই প্ৰস্তাৱনা হ'ল, সেয়ে শব্দ মিলে। 1935 আইন, নেহৰু প্ৰতিবেদন আৰু মিছন আঁচনিয়ে আন কাম কৰিছিল।"
     }
   },
   {
@@ -2087,7 +2087,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The term Union of States in Article 1 indicates that the Indian federation is",
-      "as": "অনুচ্ছেদ ১ ত ৰাজ্যসংঘ শব্দই সূচায় ভাৰতীয় সংঘ"
+      "as": "অনুচ্ছেদ 1 ত ৰাজ্যসংঘ শব্দই সূচায় ভাৰতীয় সংঘ"
     },
     "options": [
       {
@@ -2118,7 +2118,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "Article 1 of the Indian Constitution describes India as",
-      "as": "ভাৰতীয় সংবিধানৰ অনুচ্ছেদ ১ এ ভাৰতক বৰ্ণনা কৰে"
+      "as": "ভাৰতীয় সংবিধানৰ অনুচ্ছেদ 1 এ ভাৰতক বৰ্ণনা কৰে"
     },
     "options": [
       {
@@ -2149,7 +2149,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The name Bharat was included in Article 1 because of the",
-      "as": "অনুচ্ছেদ ১ ত ভাৰত নাম অন্তৰ্ভুক্ত হৈছিল কাৰ বাবে"
+      "as": "অনুচ্ছেদ 1 ত ভাৰত নাম অন্তৰ্ভুক্ত হৈছিল কাৰ বাবে"
     },
     "options": [
       {
@@ -2180,7 +2180,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "Under Article 2, Parliament may admit or establish new",
-      "as": "অনুচ্ছেদ ২ ৰ অধীনত সংসদে নতুন এইবোৰ স্বীকাৰ বা স্থাপন কৰিব পাৰে"
+      "as": "অনুচ্ছেদ 2 ৰ অধীনত সংসদে নতুন এইবোৰ স্বীকাৰ বা স্থাপন কৰিব পাৰে"
     },
     "options": [
       {
@@ -2203,7 +2203,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "The article deals with admission of new states, which is why it is paired with Article 3. Districts, panchayats and courts are handled by other provisions.",
-      "as": "অনুচ্ছেদে নতুন ৰাজ্যৰ স্বীকাৰৰ কথা কয়, সেয়ে ই অনুচ্ছেদ ৩ ৰ লগত যোৰা দিয়ে। জিলা, পঞ্চায়ত আৰু ন্যায়ালয় আন ব্যৱস্থাৰ অধীনত।"
+      "as": "অনুচ্ছেদে নতুন ৰাজ্যৰ স্বীকাৰৰ কথা কয়, সেয়ে ই অনুচ্ছেদ 3 ৰ লগত যোৰা দিয়ে। জিলা, পঞ্চায়ত আৰু ন্যায়ালয় আন ব্যৱস্থাৰ অধীনত।"
     }
   },
   {
@@ -2211,7 +2211,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "Under Article 3, a new state can be formed by",
-      "as": "অনুচ্ছেদ ৩ ৰ অধীনত নতুন ৰাজ্য গঠন কৰিব পাৰি কাৰ দ্বাৰা"
+      "as": "অনুচ্ছেদ 3 ৰ অধীনত নতুন ৰাজ্য গঠন কৰিব পাৰি কাৰ দ্বাৰা"
     },
     "options": [
       {
@@ -2265,7 +2265,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "Article 3 gives the power to Parliament, which is why a simple majority suffices. The Governor, Chief Minister and Court cannot rename a state.",
-      "as": "অনুচ্ছেদ ৩ এ সংসদক ক্ষমতা দিয়ে, সেয়ে সাধাৰণ সংখ্যাগৰিষ্ঠতাই যথেষ্ট। ৰাজ্যপাল, মুখ্যমন্ত্ৰী আৰু ন্যায়ালয়ে নাম সলনি কৰিব নোৱাৰে।"
+      "as": "অনুচ্ছেদ 3 এ সংসদক ক্ষমতা দিয়ে, সেয়ে সাধাৰণ সংখ্যাগৰিষ্ঠতাই যথেষ্ট। ৰাজ্যপাল, মুখ্যমন্ত্ৰী আৰু ন্যায়ালয়ে নাম সলনি কৰিব নোৱাৰে।"
     }
   },
   {
@@ -2278,25 +2278,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       },
       {
         "en": "1966",
-        "as": "১৯৬৬"
+        "as": "1966"
       },
       {
         "en": "1971",
-        "as": "১৯৭১"
+        "as": "1971"
       },
       {
         "en": "1956",
-        "as": "১৯৫৬"
+        "as": "1956"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The Act followed the Fazl Ali commission, which is why 1956 is a landmark. The other years belong to other reorganisations.",
-      "as": "আইন ফজল আলী আয়োগৰ পিছত আহিছিল, সেয়ে ১৯৫৬ মাইলৰ খুঁটি। বাকী বছৰ আন পুনৰ্গঠনৰ।"
+      "as": "আইন ফজল আলী আয়োগৰ পিছত আহিছিল, সেয়ে 1956 মাইলৰ খুঁটি। বাকী বছৰ আন পুনৰ্গঠনৰ।"
     }
   },
   {
@@ -2304,7 +2304,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The States Reorganisation Act 1956 reorganised states mainly on the basis of",
-      "as": "১৯৫৬ চনৰ ৰাজ্য পুনৰ্গঠন আইনে ৰাজ্য পুনৰ্গঠিত কৰিছিল মূলতঃ কাৰ আধাৰত"
+      "as": "1956 চনৰ ৰাজ্য পুনৰ্গঠন আইনে ৰাজ্য পুনৰ্গঠিত কৰিছিল মূলতঃ কাৰ আধাৰত"
     },
     "options": [
       {
@@ -2335,7 +2335,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "Article 3 requires the President to refer a bill on state boundaries to the state legislature for",
-      "as": "অনুচ্ছেদ ৩ এ ৰাষ্ট্ৰপতিক ৰাজ্য সীমা সম্পৰ্কীয় বিধেয়ক ৰাজ্য বিধানসভালৈ পঠিয়াবলৈ কয় কাৰ বাবে"
+      "as": "অনুচ্ছেদ 3 এ ৰাষ্ট্ৰপতিক ৰাজ্য সীমা সম্পৰ্কীয় বিধেয়ক ৰাজ্য বিধানসভালৈ পঠিয়াবলৈ কয় কাৰ বাবে"
     },
     "options": [
       {
@@ -2389,7 +2389,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "Article 239 gives the President that role, which is why administrators are appointed. Neighbouring Governors act only when so authorised, and the Court and Commission have no such role.",
-      "as": "অনুচ্ছেদ ২৩৯ এ ৰাষ্ট্ৰপতিক সেই ভূমিকা দিয়ে, সেয়ে প্ৰশাসক নিযুক্ত হয়। চুবুৰীয়া ৰাজ্যপালে অনুমতি থাকিলেহে কাম কৰে, আৰু ন্যায়ালয় তথা আয়োগৰ এনে ভূমিকা নাই।"
+      "as": "অনুচ্ছেদ 239 এ ৰাষ্ট্ৰপতিক সেই ভূমিকা দিয়ে, সেয়ে প্ৰশাসক নিযুক্ত হয়। চুবুৰীয়া ৰাজ্যপালে অনুমতি থাকিলেহে কাম কৰে, আৰু ন্যায়ালয় তথা আয়োগৰ এনে ভূমিকা নাই।"
     }
   },
   {
@@ -2433,25 +2433,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Part IV Articles 36 to 51",
-        "as": "চতুৰ্থ ভাগ, অনুচ্ছেদ ৩৬ ৰপৰা ৫১"
+        "as": "চতুৰ্থ ভাগ, অনুচ্ছেদ 36 ৰপৰা 51"
       },
       {
         "en": "Part I Articles 1 to 4",
-        "as": "প্ৰথম ভাগ, অনুচ্ছেদ ১ ৰপৰা ৪"
+        "as": "প্ৰথম ভাগ, অনুচ্ছেদ 1 ৰপৰা 4"
       },
       {
         "en": "Part II Articles 5 to 11",
-        "as": "দ্বিতীয় ভাগ, অনুচ্ছেদ ৫ ৰপৰা ১১"
+        "as": "দ্বিতীয় ভাগ, অনুচ্ছেদ 5 ৰপৰা 11"
       },
       {
         "en": "Part III Articles 12 to 35",
-        "as": "তৃতীয় ভাগ, অনুচ্ছেদ ১২ ৰপৰা ৩৫"
+        "as": "তৃতীয় ভাগ, অনুচ্ছেদ 12 ৰপৰা 35"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Part II covers citizenship, which is why Articles 5 to 11 are cited. Part III is rights, Part IV directives and Part I union and territory.",
-      "as": "দ্বিতীয় ভাগে নাগৰিকত্ব সামৰে, সেয়ে ৫ ৰপৰা ১১ উদ্ধৃত। তৃতীয় ভাগ অধিকাৰ, চতুৰ্থ নিৰ্দেশাত্মক আৰু প্ৰথম ভাগ সংঘ তথা ভূখণ্ড।"
+      "as": "দ্বিতীয় ভাগে নাগৰিকত্ব সামৰে, সেয়ে 5 ৰপৰা 11 উদ্ধৃত। তৃতীয় ভাগ অধিকাৰ, চতুৰ্থ নিৰ্দেশাত্মক আৰু প্ৰথম ভাগ সংঘ তথা ভূখণ্ড।"
     }
   },
   {
@@ -2464,25 +2464,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 32",
-        "as": "অনুচ্ছেদ ৩২ ৰপৰা"
+        "as": "অনুচ্ছেদ 32 ৰপৰা"
       },
       {
         "en": "Article 11",
-        "as": "অনুচ্ছেদ ১১ ৰপৰা"
+        "as": "অনুচ্ছেদ 11 ৰপৰা"
       },
       {
         "en": "Article 14",
-        "as": "অনুচ্ছেদ ১৪ ৰপৰা"
+        "as": "অনুচ্ছেদ 14 ৰপৰা"
       },
       {
         "en": "Article 21",
-        "as": "অনুচ্ছেদ ২১ ৰপৰা"
+        "as": "অনুচ্ছেদ 21 ৰপৰা"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The article expressly gives that power, which is why the Citizenship Act exists. Articles 14, 21 and 32 deal with equality, life and writs.",
-      "as": "অনুচ্ছেদে স্পষ্টভাৱে ক্ষমতা দিয়ে, সেয়ে নাগৰিকত্ব আইন আছে। ১৪, ২১ আৰু ৩২ এ সমতা, জীৱন আৰু ৰিট সামৰে।"
+      "as": "অনুচ্ছেদে স্পষ্টভাৱে ক্ষমতা দিয়ে, সেয়ে নাগৰিকত্ব আইন আছে। 14, 21 আৰু 32 এ সমতা, জীৱন আৰু ৰিট সামৰে।"
     }
   },
   {
@@ -2495,25 +2495,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1955",
-        "as": "১৯৫৫"
+        "as": "1955"
       },
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       },
       {
         "en": "1961",
-        "as": "১৯৬১"
+        "as": "1961"
       },
       {
         "en": "1971",
-        "as": "১৯৭১"
+        "as": "1971"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The Act followed the constitutional provisions, which is why 1955 is cited. The other years relate to other events.",
-      "as": "আইন সংবিধানিক ব্যৱস্থাৰ পিছত আহিছিল, সেয়ে ১৯৫৫ উদ্ধৃত। বাকী বছৰ আন ঘটনাৰ লগত জড়িত।"
+      "as": "আইন সংবিধানিক ব্যৱস্থাৰ পিছত আহিছিল, সেয়ে 1955 উদ্ধৃত। বাকী বছৰ আন ঘটনাৰ লগত জড়িত।"
     }
   },
   {
@@ -2854,7 +2854,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "Article 248 gives them to Parliament, which is why the centre is strong. States, equal sharing and the Court do not hold them.",
-      "as": "অনুচ্ছেদ ২৪৮ এ সংসদক দিয়ে, সেয়ে কেন্দ্ৰ শক্তিশালী। ৰাজ্য, সমান ভাগ আৰু ন্যায়ালয়ে সেয়া ধৰি নাৰাখে।"
+      "as": "অনুচ্ছেদ 248 এ সংসদক দিয়ে, সেয়ে কেন্দ্ৰ শক্তিশালী। ৰাজ্য, সমান ভাগ আৰু ন্যায়ালয়ে সেয়া ধৰি নাৰাখে।"
     }
   },
   {
@@ -2885,7 +2885,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "Article 254 gives primacy to the Union, which is why repugnancy rules favour it. State, older and court preference descriptions are wrong.",
-      "as": "অনুচ্ছেদ ২৫৪ এ সংঘক প্ৰাধান্য দিয়ে, সেয়ে বিৰোধ নিয়মে ইয়াৰ পক্ষ লয়। ৰাজ্য, পুৰণি আৰু ন্যায়ালয়ৰ পছন্দ বৰ্ণনা ভুল।"
+      "as": "অনুচ্ছেদ 254 এ সংঘক প্ৰাধান্য দিয়ে, সেয়ে বিৰোধ নিয়মে ইয়াৰ পক্ষ লয়। ৰাজ্য, পুৰণি আৰু ন্যায়ালয়ৰ পছন্দ বৰ্ণনা ভুল।"
     }
   },
   {
@@ -2978,7 +2978,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "Article 312 links the services to unity, which is why the provision exists. State demand, cost and replacing the army are wrong.",
-      "as": "অনুচ্ছেদ ৩১২ এ সেৱাক ঐক্যৰ লগত জুৰে, সেয়ে ব্যৱস্থাটো আছে। ৰাজ্যৰ দাবী, খৰচ আৰু সেনাৰ ঠাই লোৱা ভুল।"
+      "as": "অনুচ্ছেদ 312 এ সেৱাক ঐক্যৰ লগত জুৰে, সেয়ে ব্যৱস্থাটো আছে। ৰাজ্যৰ দাবী, খৰচ আৰু সেনাৰ ঠাই লোৱা ভুল।"
     }
   },
   {
@@ -2986,7 +2986,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The Constitution of India permits Parliament to create new All India Services under Article 312 if a resolution is passed by",
-      "as": "অনুচ্ছেদ ৩১২ ৰ অধীনত সংসদে নতুন সৰ্বভাৰতীয় সেৱা সৃষ্টি কৰিব পাৰে যদি এইটোৱে প্ৰস্তাৱ গৃহীত কৰে"
+      "as": "অনুচ্ছেদ 312 ৰ অধীনত সংসদে নতুন সৰ্বভাৰতীয় সেৱা সৃষ্টি কৰিব পাৰে যদি এইটোৱে প্ৰস্তাৱ গৃহীত কৰে"
     },
     "options": [
       {
@@ -3017,7 +3017,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The special power of the Rajya Sabha under Article 312 is an example of",
-      "as": "অনুচ্ছেদ ৩১২ ৰ অধীনত ৰাজ্যসভাৰ বিশেষ ক্ষমতা কাৰ উদাহৰণ"
+      "as": "অনুচ্ছেদ 312 ৰ অধীনত ৰাজ্যসভাৰ বিশেষ ক্ষমতা কাৰ উদাহৰণ"
     },
     "options": [
       {
@@ -3053,25 +3053,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 324",
-        "as": "অনুচ্ছেদ ৩২৪ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 324 ৰ অধীনত"
       },
       {
         "en": "Article 356",
-        "as": "অনুচ্ছেদ ৩৫৬ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 356 ৰ অধীনত"
       },
       {
         "en": "Article 263",
-        "as": "অনুচ্ছেদ ২৬৩ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 263 ৰ অধীনত"
       },
       {
         "en": "Article 280",
-        "as": "অনুচ্ছেদ ২৮০ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 280 ৰ অধীনত"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The article empowers the President to set it up, which is why the council exists. Articles 280, 324 and 356 deal with finance commission, elections and President's rule.",
-      "as": "অনুচ্ছেদে ৰাষ্ট্ৰপতিক ইয়াক গঠন কৰাৰ ক্ষমতা দিয়ে, সেয়ে পৰিষদ আছে। ২৮০, ৩২৪ আৰু ৩৫৬ এ বিত্ত আয়োগ, নিৰ্বাচন আৰু ৰাষ্ট্ৰপতি শাসন সামৰে।"
+      "as": "অনুচ্ছেদে ৰাষ্ট্ৰপতিক ইয়াক গঠন কৰাৰ ক্ষমতা দিয়ে, সেয়ে পৰিষদ আছে। 280, 324 আৰু 356 এ বিত্ত আয়োগ, নিৰ্বাচন আৰু ৰাষ্ট্ৰপতি শাসন সামৰে।"
     }
   },
   {
@@ -3102,7 +3102,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "Sarkaria recommended it, which is why the council was created in 1990. The other bodies dealt with related but different questions.",
-      "as": "সৰকাৰিয়াই ইয়াৰ পৰামৰ্শ দিছিল, সেয়ে পৰিষদ ১৯৯০ ত গঠিত। বাকী সংস্থাই সম্পৰ্কিত কিন্তু পৃথক প্ৰশ্ন চম্ভালিছিল।"
+      "as": "সৰকাৰিয়াই ইয়াৰ পৰামৰ্শ দিছিল, সেয়ে পৰিষদ 1990 ত গঠিত। বাকী সংস্থাই সম্পৰ্কিত কিন্তু পৃথক প্ৰশ্ন চম্ভালিছিল।"
     }
   },
   {
@@ -3115,7 +3115,7 @@ module.exports = { questions: [
     "options": [
       {
         "en": "an Act of Parliament in 1956",
-        "as": "১৯৫৬ চনৰ সংসদৰ আইনে"
+        "as": "1956 চনৰ সংসদৰ আইনে"
       },
       {
         "en": "the Constitution directly",
@@ -3164,7 +3164,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "An Act of 1971 created it, which is why it is statutory. It is not constitutional, judicial or private.",
-      "as": "১৯৭১ চনৰ আইনে ইয়াক সৃষ্টি কৰিছিল, সেয়ে ই বিধিবদ্ধ। ই সংবিধানিক, ন্যায়িক বা ব্যক্তিগত নহয়।"
+      "as": "1971 চনৰ আইনে ইয়াক সৃষ্টি কৰিছিল, সেয়ে ই বিধিবদ্ধ। ই সংবিধানিক, ন্যায়িক বা ব্যক্তিগত নহয়।"
     }
   },
   {
@@ -3212,7 +3212,7 @@ module.exports = { questions: [
       },
       {
         "en": "backward classes under Article 340",
-        "as": "অনুচ্ছেদ ৩৪০ ৰ অধীনত অনগ্ৰসৰ শ্ৰেণী"
+        "as": "অনুচ্ছেদ 340 ৰ অধীনত অনগ্ৰসৰ শ্ৰেণী"
       },
       {
         "en": "linguistic minorities only",
@@ -3226,7 +3226,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "Article 340 covers backward classes, which is why the Kalelkar and Mandal commissions were set up. Minorities, judges and civil servants have other provisions.",
-      "as": "অনুচ্ছেদ ৩৪০ এ অনগ্ৰসৰ শ্ৰেণী সামৰে, সেয়ে কালেলকাৰ আৰু মণ্ডল আয়োগ গঠিত হৈছিল। সংখ্যালঘু, ন্যায়াধীশ আৰু কৰ্মচাৰীৰ বেলেগ ব্যৱস্থা।"
+      "as": "অনুচ্ছেদ 340 এ অনগ্ৰসৰ শ্ৰেণী সামৰে, সেয়ে কালেলকাৰ আৰু মণ্ডল আয়োগ গঠিত হৈছিল। সংখ্যালঘু, ন্যায়াধীশ আৰু কৰ্মচাৰীৰ বেলেগ ব্যৱস্থা।"
     }
   },
   {
@@ -3239,25 +3239,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 280",
-        "as": "অনুচ্ছেদ ২৮০ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 280 ৰ অধীনত"
       },
       {
         "en": "Article 263",
-        "as": "অনুচ্ছেদ ২৬৩ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 263 ৰ অধীনত"
       },
       {
         "en": "Article 324",
-        "as": "অনুচ্ছেদ ৩২৪ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 324 ৰ অধীনত"
       },
       {
         "en": "Article 148",
-        "as": "অনুচ্ছেদ ১৪৮ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 148 ৰ অধীনত"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The article requires one every five years, which is why the commission is periodic. Articles 263, 324 and 148 cover the Inter State Council, elections and the CAG.",
-      "as": "অনুচ্ছেদে প্ৰতি পাঁচ বছৰত এটা বিচাৰে, সেয়ে আয়োগ নিয়মীয়া। ২৬৩, ৩২৪ আৰু ১৪৮ এ আন্তঃৰাজ্য পৰিষদ, নিৰ্বাচন আৰু নিয়ন্ত্ৰক সামৰে।"
+      "as": "অনুচ্ছেদে প্ৰতি পাঁচ বছৰত এটা বিচাৰে, সেয়ে আয়োগ নিয়মীয়া। 263, 324 আৰু 148 এ আন্তঃৰাজ্য পৰিষদ, নিৰ্বাচন আৰু নিয়ন্ত্ৰক সামৰে।"
     }
   },
   {
@@ -3288,7 +3288,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "Article 155 gives the power to the President, which is why the Union controls the appointment. The Prime Minister, Chief Justice and legislature do not appoint.",
-      "as": "অনুচ্ছেদ ১৫৫ এ ৰাষ্ট্ৰপতিক ক্ষমতা দিয়ে, সেয়ে সংঘই নিয়োগ নিয়ন্ত্ৰণ কৰে। প্ৰধানমন্ত্ৰী, প্ৰধান ন্যায়াধীশ আৰু বিধানসভাই নিয়োগ নিদিয়ে।"
+      "as": "অনুচ্ছেদ 155 এ ৰাষ্ট্ৰপতিক ক্ষমতা দিয়ে, সেয়ে সংঘই নিয়োগ নিয়ন্ত্ৰণ কৰে। প্ৰধানমন্ত্ৰী, প্ৰধান ন্যায়াধীশ আৰু বিধানসভাই নিয়োগ নিদিয়ে।"
     }
   },
   {
@@ -3319,7 +3319,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "Article 165 gives the power to the Governor, which is why the post parallels the Attorney General. The President appoints the Attorney General, and the others do not appoint.",
-      "as": "অনুচ্ছেদ ১৬৫ এ ৰাজ্যপালক ক্ষমতা দিয়ে, সেয়ে পদটো এটৰ্নি জেনেৰেলৰ সমান্তৰাল। ৰাষ্ট্ৰপতিয়ে এটৰ্নি জেনেৰেল নিযুক্তি দিয়ে, আৰু বাকীয়ে নিদিয়ে।"
+      "as": "অনুচ্ছেদ 165 এ ৰাজ্যপালক ক্ষমতা দিয়ে, সেয়ে পদটো এটৰ্নি জেনেৰেলৰ সমান্তৰাল। ৰাষ্ট্ৰপতিয়ে এটৰ্নি জেনেৰেল নিযুক্তি দিয়ে, আৰু বাকীয়ে নিদিয়ে।"
     }
   },
   {
@@ -3350,7 +3350,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "Article 76 gives the power to the President, which is why the office is a Union office. The others do not appoint the Attorney General.",
-      "as": "অনুচ্ছেদ ৭৬ এ ৰাষ্ট্ৰপতিক ক্ষমতা দিয়ে, সেয়ে পদটো সংঘৰ পদ। বাকীয়ে এটৰ্নি জেনেৰেল নিযুক্তি নিদিয়ে।"
+      "as": "অনুচ্ছেদ 76 এ ৰাষ্ট্ৰপতিক ক্ষমতা দিয়ে, সেয়ে পদটো সংঘৰ পদ। বাকীয়ে এটৰ্নি জেনেৰেল নিযুক্তি নিদিয়ে।"
     }
   },
   {
@@ -3363,25 +3363,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 315",
-        "as": "অনুচ্ছেদ ৩১৫ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 315 ৰ অধীনত"
       },
       {
         "en": "Article 324",
-        "as": "অনুচ্ছেদ ৩২৪ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 324 ৰ অধীনত"
       },
       {
         "en": "Article 280",
-        "as": "অনুচ্ছেদ ২৮০ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 280 ৰ অধীনত"
       },
       {
         "en": "Article 148",
-        "as": "অনুচ্ছেদ ১৪৮ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 148 ৰ অধীনত"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The article covers public service commissions, which is why UPSC and state commissions share it. Articles 324, 280 and 148 cover elections, finance and the CAG.",
-      "as": "অনুচ্ছেদে লোক সেৱা আয়োগ সামৰে, সেয়ে সংঘ আৰু ৰাজ্য আয়োগে ইয়াক ভাগ কৰে। ৩২৪, ২৮০ আৰু ১৪৮ এ নিৰ্বাচন, বিত্ত আৰু নিয়ন্ত্ৰক সামৰে।"
+      "as": "অনুচ্ছেদে লোক সেৱা আয়োগ সামৰে, সেয়ে সংঘ আৰু ৰাজ্য আয়োগে ইয়াক ভাগ কৰে। 324, 280 আৰু 148 এ নিৰ্বাচন, বিত্ত আৰু নিয়ন্ত্ৰক সামৰে।"
     }
   },
   {
@@ -3412,7 +3412,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "Article 148 gives the power to the President, which is why the office is independent of the executive in function. Parliament, the Prime Minister and the Commission do not appoint.",
-      "as": "অনুচ্ছেদ ১৪৮ এ ৰাষ্ট্ৰপতিক ক্ষমতা দিয়ে, সেয়ে কাৰ্যত পদটো কাৰ্যবাহীৰপৰা স্বতন্ত্ৰ। সংসদ, প্ৰধানমন্ত্ৰী আৰু আয়োগে নিয়োগ নিদিয়ে।"
+      "as": "অনুচ্ছেদ 148 এ ৰাষ্ট্ৰপতিক ক্ষমতা দিয়ে, সেয়ে কাৰ্যত পদটো কাৰ্যবাহীৰপৰা স্বতন্ত্ৰ। সংসদ, প্ৰধানমন্ত্ৰী আৰু আয়োগে নিয়োগ নিদিয়ে।"
     }
   },
   {
@@ -3487,25 +3487,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 323A",
-        "as": "অনুচ্ছেদ ৩২৩ক ৰ অধীনত"
+        "as": "অনুচ্ছেদ 323ক ৰ অধীনত"
       },
       {
         "en": "Article 324",
-        "as": "অনুচ্ছেদ ৩২৪ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 324 ৰ অধীনত"
       },
       {
         "en": "Article 315",
-        "as": "অনুচ্ছেদ ৩১৫ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 315 ৰ অধীনত"
       },
       {
         "en": "Article 280",
-        "as": "অনুচ্ছেদ ২৮০ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 280 ৰ অধীনত"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The article was added by the 42nd Amendment, which is why tribunals exist. Articles 324, 315 and 280 cover elections, services and finance.",
-      "as": "অনুচ্ছেদ ৪২ সংশোধনীৰে যোগ হৈছিল, সেয়ে ন্যাস্যাধিকৰণ আছে। ৩২৪, ৩১৫ আৰু ২৮০ এ নিৰ্বাচন, সেৱা আৰু বিত্ত সামৰে।"
+      "as": "অনুচ্ছেদ 42 সংশোধনীৰে যোগ হৈছিল, সেয়ে ন্যাস্যাধিকৰণ আছে। 324, 315 আৰু 280 এ নিৰ্বাচন, সেৱা আৰু বিত্ত সামৰে।"
     }
   },
   {
@@ -3513,7 +3513,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The Constitution of India's Article 371B provides special provisions for",
-      "as": "ভাৰতৰ সংবিধানৰ অনুচ্ছেদ ৩৭১খ এ বিশেষ ব্যৱস্থা দিয়ে কাৰ বাবে"
+      "as": "ভাৰতৰ সংবিধানৰ অনুচ্ছেদ 371খ এ বিশেষ ব্যৱস্থা দিয়ে কাৰ বাবে"
     },
     "options": [
       {
@@ -3544,7 +3544,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "Article 371B of the Constitution provides for a committee of members of the",
-      "as": "সংবিধানৰ অনুচ্ছেদ ৩৭১খ এ কাৰ সদস্যৰ সমিতিৰ ব্যৱস্থা কৰে"
+      "as": "সংবিধানৰ অনুচ্ছেদ 371খ এ কাৰ সদস্যৰ সমিতিৰ ব্যৱস্থা কৰে"
     },
     "options": [
       {
@@ -3629,7 +3629,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "The anti defection provision sits there, which is why the 52nd Amendment is linked. Land reform is in the Ninth, languages in the Eighth and municipalities in the Twelfth.",
-      "as": "দলত্যাগ বিৰোধী ব্যৱস্থা তাত, সেয়ে ৫২ সংশোধনী জড়িত। ভূমি সংস্কাৰ নৱমত, ভাষা অষ্টমত আৰু পৌৰসভা দ্বাদশত।"
+      "as": "দলত্যাগ বিৰোধী ব্যৱস্থা তাত, সেয়ে 52 সংশোধনী জড়িত। ভূমি সংস্কাৰ নৱমত, ভাষা অষ্টমত আৰু পৌৰসভা দ্বাদশত।"
     }
   },
   {
@@ -3642,19 +3642,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "42nd Amendment 1976",
-        "as": "১৯৭৬ চনৰ ৪২ সংখ্যক সংশোধনীয়ে"
+        "as": "1976 চনৰ 42 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "52nd Amendment 1985",
-        "as": "১৯৮৫ চনৰ ৫২ সংখ্যক সংশোধনীয়ে"
+        "as": "1985 চনৰ 52 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "44th Amendment 1978",
-        "as": "১৯৭৮ চনৰ ৪৪ সংখ্যক সংশোধনীয়ে"
+        "as": "1978 চনৰ 44 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "First Amendment 1951",
-        "as": "১৯৫১ চনৰ প্ৰথম সংশোধনীয়ে"
+        "as": "1951 চনৰ প্ৰথম সংশোধনীয়ে"
       }
     ],
     "correct": 3,
@@ -3890,25 +3890,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Part IV Articles 36 to 51",
-        "as": "চতুৰ্থ ভাগ, অনুচ্ছেদ ৩৬ ৰপৰা ৫১"
+        "as": "চতুৰ্থ ভাগ, অনুচ্ছেদ 36 ৰপৰা 51"
       },
       {
         "en": "Part II Articles 5 to 11",
-        "as": "দ্বিতীয় ভাগ, অনুচ্ছেদ ৫ ৰপৰা ১১"
+        "as": "দ্বিতীয় ভাগ, অনুচ্ছেদ 5 ৰপৰা 11"
       },
       {
         "en": "Part V Articles 52 to 78",
-        "as": "পঞ্চম ভাগ, অনুচ্ছেদ ৫২ ৰপৰা ৭৮"
+        "as": "পঞ্চম ভাগ, অনুচ্ছেদ 52 ৰপৰা 78"
       },
       {
         "en": "Part III Articles 12 to 35",
-        "as": "তৃতীয় ভাগ, অনুচ্ছেদ ১২ ৰপৰা ৩৫"
+        "as": "তৃতীয় ভাগ, অনুচ্ছেদ 12 ৰপৰা 35"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Rights sit in Part III, which is why Articles 12 to 35 are cited. Part IV is directives, Part II citizenship and Part V the Union.",
-      "as": "অধিকাৰ তৃতীয় ভাগত, সেয়ে ১২ ৰপৰা ৩৫ উদ্ধৃত। চতুৰ্থ নিৰ্দেশাত্মক, দ্বিতীয় নাগৰিকত্ব আৰু পঞ্চম সংঘ।"
+      "as": "অধিকাৰ তৃতীয় ভাগত, সেয়ে 12 ৰপৰা 35 উদ্ধৃত। চতুৰ্থ নিৰ্দেশাত্মক, দ্বিতীয় নাগৰিকত্ব আৰু পঞ্চম সংঘ।"
     }
   },
   {
@@ -3947,7 +3947,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "Article 12 of the Constitution defines the term",
-      "as": "সংবিধানৰ অনুচ্ছেদ ১২ য়ে এই শব্দ সংজ্ঞায়িত কৰে"
+      "as": "সংবিধানৰ অনুচ্ছেদ 12 য়ে এই শব্দ সংজ্ঞায়িত কৰে"
     },
     "options": [
       {
@@ -3978,7 +3978,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "Under Article 12, the term State includes",
-      "as": "অনুচ্ছেদ ১২ ৰ অধীনত ৰাজ্য শব্দত অন্তৰ্ভুক্ত"
+      "as": "অনুচ্ছেদ 12 ৰ অধীনত ৰাজ্য শব্দত অন্তৰ্ভুক্ত"
     },
     "options": [
       {
@@ -4009,7 +4009,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "Article 13 of the Constitution provides that laws inconsistent with Fundamental Rights are",
-      "as": "সংবিধানৰ অনুচ্ছেদ ১৩ য়ে কয় মৌলিক অধিকাৰৰ সৈতে অসংগত আইন"
+      "as": "সংবিধানৰ অনুচ্ছেদ 13 য়ে কয় মৌলিক অধিকাৰৰ সৈতে অসংগত আইন"
     },
     "options": [
       {
@@ -4045,25 +4045,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 21",
-        "as": "অনুচ্ছেদ ২১ য়ে"
+        "as": "অনুচ্ছেদ 21 য়ে"
       },
       {
         "en": "Article 32",
-        "as": "অনুচ্ছেদ ৩২ য়ে"
+        "as": "অনুচ্ছেদ 32 য়ে"
       },
       {
         "en": "Article 14",
-        "as": "অনুচ্ছেদ ১৪ য়ে"
+        "as": "অনুচ্ছেদ 14 য়ে"
       },
       {
         "en": "Article 19",
-        "as": "অনুচ্ছেদ ১৯ য়ে"
+        "as": "অনুচ্ছেদ 19 য়ে"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Article 14 covers equality before the law, which is why it applies to all persons. Article 19 is freedoms, 21 life and 32 writs.",
-      "as": "অনুচ্ছেদ ১৪ আইনৰ সন্মুখত সমতা সামৰে, সেয়ে ই সকলো ব্যক্তিৰ ওপৰত প্ৰযোজ্য। ১৯ স্বাধীনতা, ২১ জীৱন আৰু ৩২ ৰিট।"
+      "as": "অনুচ্ছেদ 14 আইনৰ সন্মুখত সমতা সামৰে, সেয়ে ই সকলো ব্যক্তিৰ ওপৰত প্ৰযোজ্য। 19 স্বাধীনতা, 21 জীৱন আৰু 32 ৰিট।"
     }
   },
   {
@@ -4071,7 +4071,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "Article 15 of the Constitution prohibits discrimination on the ground of",
-      "as": "সংবিধানৰ অনুচ্ছেদ ১৫ য়ে কাৰ কাৰণে বৈষম্য নিষিদ্ধ কৰে"
+      "as": "সংবিধানৰ অনুচ্ছেদ 15 য়ে কাৰ কাৰণে বৈষম্য নিষিদ্ধ কৰে"
     },
     "options": [
       {
@@ -4102,7 +4102,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "Article 16 of the Constitution deals with equality of opportunity in",
-      "as": "সংবিধানৰ অনুচ্ছেদ ১৬ য়ে সমতাৰ সুযোগ সামৰে ক'ত"
+      "as": "সংবিধানৰ অনুচ্ছেদ 16 য়ে সমতাৰ সুযোগ সামৰে ক'ত"
     },
     "options": [
       {
@@ -4133,7 +4133,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "Article 17 of the Constitution abolishes",
-      "as": "সংবিধানৰ অনুচ্ছেদ ১৭ য়ে বিলুপ্ত কৰে"
+      "as": "সংবিধানৰ অনুচ্ছেদ 17 য়ে বিলুপ্ত কৰে"
     },
     "options": [
       {
@@ -4164,7 +4164,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "Article 18 of the Constitution abolishes",
-      "as": "সংবিধানৰ অনুচ্ছেদ ১৮ য়ে বিলুপ্ত কৰে"
+      "as": "সংবিধানৰ অনুচ্ছেদ 18 য়ে বিলুপ্ত কৰে"
     },
     "options": [
       {
@@ -4195,7 +4195,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The right to freedom under Article 19 includes",
-      "as": "অনুচ্ছেদ ১৯ ৰ অধীনত স্বাধীনতাৰ অধিকাৰত অন্তৰ্ভুক্ত"
+      "as": "অনুচ্ছেদ 19 ৰ অধীনত স্বাধীনতাৰ অধিকাৰত অন্তৰ্ভুক্ত"
     },
     "options": [
       {
@@ -4231,25 +4231,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "44th Amendment 1978",
-        "as": "১৯৭৮ চনৰ ৪৪ সংখ্যক সংশোধনীয়ে"
+        "as": "1978 চনৰ 44 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "42nd Amendment 1976",
-        "as": "১৯৭৬ চনৰ ৪২ সংখ্যক সংশোধনীয়ে"
+        "as": "1976 চনৰ 42 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "1st Amendment 1951",
-        "as": "১৯৫১ চনৰ ১ সংখ্যক সংশোধনীয়ে"
+        "as": "1951 চনৰ 1 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "52nd Amendment 1985",
-        "as": "১৯৮৫ চনৰ ৫২ সংখ্যক সংশোধনীয়ে"
+        "as": "1985 চনৰ 52 সংখ্যক সংশোধনীয়ে"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The 44th Amendment made property a legal right under Article 300A, which is why it is no longer fundamental. The other amendments dealt with other matters.",
-      "as": "৪৪ সংশোধনীয়ে সম্পত্তিক অনুচ্ছেদ ৩০০ক ৰ অধীন আইনিক অধিকাৰ কৰিলে, সেয়ে ই আৰ মৌলিক নহয়। বাকী সংশোধনীয়ে আন বিষয় সামৰিছিল।"
+      "as": "44 সংশোধনীয়ে সম্পত্তিক অনুচ্ছেদ 300ক ৰ অধীন আইনিক অধিকাৰ কৰিলে, সেয়ে ই আৰ মৌলিক নহয়। বাকী সংশোধনীয়ে আন বিষয় সামৰিছিল।"
     }
   },
   {
@@ -4262,25 +4262,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 19",
-        "as": "অনুচ্ছেদ ১৯ য়ে"
+        "as": "অনুচ্ছেদ 19 য়ে"
       },
       {
         "en": "Article 22",
-        "as": "অনুচ্ছেদ ২২ য়ে"
+        "as": "অনুচ্ছেদ 22 য়ে"
       },
       {
         "en": "Article 25",
-        "as": "অনুচ্ছেদ ২৫ য়ে"
+        "as": "অনুচ্ছেদ 25 য়ে"
       },
       {
         "en": "Article 21",
-        "as": "অনুচ্ছেদ ২১ য়ে"
+        "as": "অনুচ্ছেদ 21 য়ে"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Article 21 protects life and liberty, which is why due process cases cite it. Article 19 is freedoms, 22 arrest safeguards and 25 religion.",
-      "as": "২১ জীৱন আৰু স্বাধীনতা ৰক্ষা কৰে, সেয়ে যথোচিত পদ্ধতি গোচৰ তাত উদ্ধৃত। ১৯ স্বাধীনতা, ২২ গ্ৰেপ্তাৰ ৰক্ষা আৰু ২৫ ধৰ্ম।"
+      "as": "21 জীৱন আৰু স্বাধীনতা ৰক্ষা কৰে, সেয়ে যথোচিত পদ্ধতি গোচৰ তাত উদ্ধৃত। 19 স্বাধীনতা, 22 গ্ৰেপ্তাৰ ৰক্ষা আৰু 25 ধৰ্ম।"
     }
   },
   {
@@ -4293,25 +4293,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "44th Amendment 1978",
-        "as": "১৯৭৮ চনৰ ৪৪ সংখ্যক সংশোধনীয়ে"
+        "as": "1978 চনৰ 44 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "73rd Amendment 1992",
-        "as": "১৯৯২ চনৰ ৭৩ সংখ্যক সংশোধনীয়ে"
+        "as": "1992 চনৰ 73 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "86th Amendment 2002",
-        "as": "২০০২ চনৰ ৮৬ সংখ্যক সংশোধনীয়ে"
+        "as": "2002 চনৰ 86 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "42nd Amendment 1976",
-        "as": "১৯৭৬ চনৰ ৪২ সংখ্যক সংশোধনীয়ে"
+        "as": "1976 চনৰ 42 সংখ্যক সংশোধনীয়ে"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The 86th Amendment inserted Article 21A, which is why elementary education is a right. The other amendments dealt with other subjects.",
-      "as": "৮৬ সংশোধনীয়ে অনুচ্ছেদ ২১ক সন্নিৱেশ কৰিলে, সেয়ে প্ৰাথমিক শিক্ষা অধিকাৰ। বাকী সংশোধনীয়ে আন বিষয় সামৰিছিল।"
+      "as": "86 সংশোধনীয়ে অনুচ্ছেদ 21ক সন্নিৱেশ কৰিলে, সেয়ে প্ৰাথমিক শিক্ষা অধিকাৰ। বাকী সংশোধনীয়ে আন বিষয় সামৰিছিল।"
     }
   },
   {
@@ -4319,7 +4319,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "Article 21A guarantees free and compulsory education to children of",
-      "as": "অনুচ্ছেদ ২১ক য়ে বিনামূল্য আৰু বাধ্যতামূলক শিক্ষা নিশ্চিত কৰে কাৰ সন্তানলৈ"
+      "as": "অনুচ্ছেদ 21ক য়ে বিনামূল্য আৰু বাধ্যতামূলক শিক্ষা নিশ্চিত কৰে কাৰ সন্তানলৈ"
     },
     "options": [
       {
@@ -4350,7 +4350,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The right against exploitation under Article 23 prohibits",
-      "as": "অনুচ্ছেদ ২৩ ৰ অধীন শোষণৰ বিৰুদ্ধে অধিকাৰে নিষিদ্ধ কৰে"
+      "as": "অনুচ্ছেদ 23 ৰ অধীন শোষণৰ বিৰুদ্ধে অধিকাৰে নিষিদ্ধ কৰে"
     },
     "options": [
       {
@@ -4381,7 +4381,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "Article 24 of the Constitution prohibits employment of children below",
-      "as": "সংবিধানৰ অনুচ্ছেদ ২৪ য়ে কাৰ অধীন শিশু নিযোগ নিষিদ্ধ কৰে"
+      "as": "সংবিধানৰ অনুচ্ছেদ 24 য়ে কাৰ অধীন শিশু নিযোগ নিষিদ্ধ কৰে"
     },
     "options": [
       {
@@ -4412,7 +4412,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "Articles 29 and 30 of the Constitution protect the rights of",
-      "as": "সংবিধানৰ অনুচ্ছেদ ২৯ আৰু ৩০ য়ে কাৰ অধিকাৰ ৰক্ষা কৰে"
+      "as": "সংবিধানৰ অনুচ্ছেদ 29 আৰু 30 য়ে কাৰ অধিকাৰ ৰক্ষা কৰে"
     },
     "options": [
       {
@@ -4448,25 +4448,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 44",
-        "as": "অনুচ্ছেদ ৪৪ য়ে"
+        "as": "অনুচ্ছেদ 44 য়ে"
       },
       {
         "en": "Article 32",
-        "as": "অনুচ্ছেদ ৩২ য়ে"
+        "as": "অনুচ্ছেদ 32 য়ে"
       },
       {
         "en": "Article 21",
-        "as": "অনুচ্ছেদ ২১ য়ে"
+        "as": "অনুচ্ছেদ 21 য়ে"
       },
       {
         "en": "Article 14",
-        "as": "অনুচ্ছেদ ১৪ য়ে"
+        "as": "অনুচ্ছেদ 14 য়ে"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Article 32 lets a person move the Supreme Court, which is why Ambedkar called it the hart of the Constitution. Articles 21, 14 and 44 cover life, equality and civil code.",
-      "as": "৩২ য়ে ব্যক্তিক উচ্চতম ন্যায়ালয়লৈ যাব দিয়ে, সেয়ে আম্বেদকাৰে ইয়াক সংবিধানৰ হৃদয় বুলি কৈছিল। ২১, ১৪ আৰু ৪৪ জীৱন, সমতা আৰু নাগৰিক সংহিতা সামৰে।"
+      "as": "32 য়ে ব্যক্তিক উচ্চতম ন্যায়ালয়লৈ যাব দিয়ে, সেয়ে আম্বেদকাৰে ইয়াক সংবিধানৰ হৃদয় বুলি কৈছিল। 21, 14 আৰু 44 জীৱন, সমতা আৰু নাগৰিক সংহিতা সামৰে।"
     }
   },
   {
@@ -4474,7 +4474,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "Article 32 of the Constitution empowers the Supreme Court to issue",
-      "as": "সংবিধানৰ অনুচ্ছেদ ৩২ য়ে উচ্চতম ন্যায়ালয়ক কাৰ জাৰি কৰাৰ ক্ষমতা দিয়ে"
+      "as": "সংবিধানৰ অনুচ্ছেদ 32 য়ে উচ্চতম ন্যায়ালয়ক কাৰ জাৰি কৰাৰ ক্ষমতা দিয়ে"
     },
     "options": [
       {
@@ -4505,7 +4505,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The five writs available under Articles 32 and 226 include",
-      "as": "অনুচ্ছেদ ৩২ আৰু ২২৬ ৰ অধীন পঞ্চ ৰিটত অন্তৰ্ভুক্ত"
+      "as": "অনুচ্ছেদ 32 আৰু 226 ৰ অধীন পঞ্চ ৰিটত অন্তৰ্ভুক্ত"
     },
     "options": [
       {
@@ -4691,7 +4691,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "Article 33 of the Constitution allows Parliament to restrict Fundamental Rights of",
-      "as": "সংবিধানৰ অনুচ্ছেদ ৩৩ য়ে সংসদক মৌলিক অধিকাৰ সীমিত কৰাৰ অনুমতি দিয়ে কাৰ"
+      "as": "সংবিধানৰ অনুচ্ছেদ 33 য়ে সংসদক মৌলিক অধিকাৰ সীমিত কৰাৰ অনুমতি দিয়ে কাৰ"
     },
     "options": [
       {
@@ -4722,7 +4722,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "Article 34 of the Constitution allows restriction of Fundamental Rights",
-      "as": "সংবিধানৰ অনুচ্ছেদ ৩৪ য়ে মৌলিক অধিকাৰ সীমিত কৰাৰ অনুমতি দিয়ে"
+      "as": "সংবিধানৰ অনুচ্ছেদ 34 য়ে মৌলিক অধিকাৰ সীমিত কৰাৰ অনুমতি দিয়ে"
     },
     "options": [
       {
@@ -4753,7 +4753,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "Article 35 of the Constitution gives power to Parliament to",
-      "as": "সংবিধানৰ অনুচ্ছেদ ৩৫ য়ে সংসদক ক্ষমতা দিয়ে"
+      "as": "সংবিধানৰ অনুচ্ছেদ 35 য়ে সংসদক ক্ষমতা দিয়ে"
     },
     "options": [
       {
@@ -4797,7 +4797,7 @@ module.exports = { questions: [
       },
       {
         "en": "a presidential order under Article 359",
-        "as": "অনুচ্ছেদ ৩৫৯ ৰ অধীন ৰাষ্ট্ৰপতিয় আদেশে"
+        "as": "অনুচ্ছেদ 359 ৰ অধীন ৰাষ্ট্ৰপতিয় আদেশে"
       },
       {
         "en": "a Supreme Court order",
@@ -4815,7 +4815,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The right to constitutional remedies under Article 32 is itself a Fundamental Right, which is why it is called",
-      "as": "অনুচ্ছেদ ৩২ ৰ অধীন সংবিধানিক প্ৰতিকাৰৰ অধিকাৰ নিজেই মৌলিক অধিকাৰ, সেয়ে ইয়াক বোলা হয়"
+      "as": "অনুচ্ছেদ 32 ৰ অধীন সংবিধানিক প্ৰতিকাৰৰ অধিকাৰ নিজেই মৌলিক অধিকাৰ, সেয়ে ইয়াক বোলা হয়"
     },
     "options": [
       {
@@ -4851,19 +4851,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Part IV Articles 36 to 51",
-        "as": "চতুৰ্থ ভাগ, অনুচ্ছেদ ৩৬ ৰপৰা ৫১"
+        "as": "চতুৰ্থ ভাগ, অনুচ্ছেদ 36 ৰপৰা 51"
       },
       {
         "en": "Part III Articles 12 to 35",
-        "as": "তৃতীয় ভাগ, অনুচ্ছেদ ১২ ৰপৰা ৩৫"
+        "as": "তৃতীয় ভাগ, অনুচ্ছেদ 12 ৰপৰা 35"
       },
       {
         "en": "Part V Articles 52 to 78",
-        "as": "পঞ্চম ভাগ, অনুচ্ছেদ ৫২ ৰপৰা ৭৮"
+        "as": "পঞ্চম ভাগ, অনুচ্ছেদ 52 ৰপৰা 78"
       },
       {
         "en": "Part IX Articles 243 to 243O",
-        "as": "নবম ভাগ, অনুচ্ছেদ ২৪৩ ৰপৰা ২৪৩ও"
+        "as": "নবম ভাগ, অনুচ্ছেদ 243 ৰপৰা 243ও"
       }
     ],
     "correct": 0,
@@ -4939,7 +4939,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "Article 39A inserted by the 42nd Amendment requires the state to ensure",
-      "as": "৪২ সংখ্যক সংশোধনীয়ে সন্নিৱেশিত অনুচ্ছেদ ৩৯ক য়ে ৰাজ্যক নিশ্চিত কৰিবলৈ কয়"
+      "as": "42 সংখ্যক সংশোধনীয়ে সন্নিৱেশিত অনুচ্ছেদ 39ক য়ে ৰাজ্যক নিশ্চিত কৰিবলৈ কয়"
     },
     "options": [
       {
@@ -4970,7 +4970,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "Article 40 of the Constitution directs the state to organise",
-      "as": "সংবিধানৰ অনুচ্ছেদ ৪০ য়ে ৰাজ্যক সংগঠিত কৰিবলৈ নিৰ্দেশ দিয়ে"
+      "as": "সংবিধানৰ অনুচ্ছেদ 40 য়ে ৰাজ্যক সংগঠিত কৰিবলৈ নিৰ্দেশ দিয়ে"
     },
     "options": [
       {
@@ -5001,7 +5001,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "Article 44 of the Constitution directs the state to secure a",
-      "as": "সংবিধানৰ অনুচ্ছেদ ৪৪ য়ে ৰাজ্যক নিশ্চিত কৰিবলৈ নিৰ্দেশ দিয়ে এটা"
+      "as": "সংবিধানৰ অনুচ্ছেদ 44 য়ে ৰাজ্যক নিশ্চিত কৰিবলৈ নিৰ্দেশ দিয়ে এটা"
     },
     "options": [
       {
@@ -5032,7 +5032,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "Article 48A of the Constitution deals with protection of",
-      "as": "সংবিধানৰ অনুচ্ছেদ ৪৮ক য়ে কাৰ ৰক্ষা সামৰে"
+      "as": "সংবিধানৰ অনুচ্ছেদ 48ক য়ে কাৰ ৰক্ষা সামৰে"
     },
     "options": [
       {
@@ -5055,7 +5055,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "The article covers ecology, which is why it was added in 1976. Monuments, tribes and women have other articles.",
-      "as": "অনুচ্ছেদে পাৰিপাৰ্শ্বিক ব্যৱস্থা সামৰে, সেয়ে ই ১৯৭৬ ত যোগ হৈছিল। স্মৃতিচিহ্ন, জনজাতি আৰু মহিলাৰ আন অনুচ্ছেদ।"
+      "as": "অনুচ্ছেদে পাৰিপাৰ্শ্বিক ব্যৱস্থা সামৰে, সেয়ে ই 1976 ত যোগ হৈছিল। স্মৃতিচিহ্ন, জনজাতি আৰু মহিলাৰ আন অনুচ্ছেদ।"
     }
   },
   {
@@ -5063,7 +5063,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "Article 51 of the Constitution directs the state to promote",
-      "as": "সংবিধানৰ অনুচ্ছেদ ৫১ য়ে ৰাজ্যক প্ৰসাৰ কৰিবলৈ নিৰ্দেশ দিয়ে"
+      "as": "সংবিধানৰ অনুচ্ছেদ 51 য়ে ৰাজ্যক প্ৰসাৰ কৰিবলৈ নিৰ্দেশ দিয়ে"
     },
     "options": [
       {
@@ -5099,25 +5099,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "42nd Amendment 1976",
-        "as": "১৯৭৬ চনৰ ৪২ সংখ্যক সংশোধনীয়ে"
+        "as": "1976 চনৰ 42 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "44th Amendment 1978",
-        "as": "১৯৭৮ চনৰ ৪৪ সংখ্যক সংশোধনীয়ে"
+        "as": "1978 চনৰ 44 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "52nd Amendment 1985",
-        "as": "১৯৮৫ চনৰ ৫২ সংখ্যক সংশোধনীয়ে"
+        "as": "1985 চনৰ 52 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "86th Amendment 2002",
-        "as": "২০০২ চনৰ ৮৬ সংখ্যক সংশোধনীয়ে"
+        "as": "2002 চনৰ 86 সংখ্যক সংশোধনীয়ে"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The 42nd Amendment inserted Article 51A, which is why the duties are in Part IVA. The other amendments dealt with other subjects.",
-      "as": "৪২ সংশোধনীয়ে অনুচ্ছেদ ৫১ক সন্নিৱেশ কৰিলে, সেয়ে কৰ্তব্যসমূহ চতুৰ্থক ভাগত। বাকী সংশোধনীয়ে আন বিষয় সামৰিছিল।"
+      "as": "42 সংশোধনীয়ে অনুচ্ছেদ 51ক সন্নিৱেশ কৰিলে, সেয়ে কৰ্তব্যসমূহ চতুৰ্থক ভাগত। বাকী সংশোধনীয়ে আন বিষয় সামৰিছিল।"
     }
   },
   {
@@ -5148,7 +5148,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "One duty was added by the 86th Amendment, which is why the count rose to eleven. Ten is the original number.",
-      "as": "৮৬ সংশোধনীয়ে এটা কৰ্তব্য যোগ কৰিলে, সেয়ে সংখ্যা এঘাৰলৈ বাঢিলে। দহ মূল সংখ্যা।"
+      "as": "86 সংশোধনীয়ে এটা কৰ্তব্য যোগ কৰিলে, সেয়ে সংখ্যা এঘাৰলৈ বাঢিলে। দহ মূল সংখ্যা।"
     }
   },
   {
@@ -5161,19 +5161,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "44th Amendment 1978",
-        "as": "১৯৭৮ চনৰ ৪৪ সংখ্যক সংশোধনীয়ে"
+        "as": "1978 চনৰ 44 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "52nd Amendment 1985",
-        "as": "১৯৮৫ চনৰ ৫২ সংখ্যক সংশোধনীয়ে"
+        "as": "1985 চনৰ 52 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "86th Amendment 2002",
-        "as": "২০০২ চনৰ ৮৬ সংখ্যক সংশোধনীয়ে"
+        "as": "2002 চনৰ 86 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "42nd Amendment 1976",
-        "as": "১৯৭৬ চনৰ ৪২ সংখ্যক সংশোধনীয়ে"
+        "as": "1976 চনৰ 42 সংখ্যক সংশোধনীয়ে"
       }
     ],
     "correct": 2,
@@ -5316,25 +5316,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 356",
-        "as": "অনুচ্ছেদ ৩৫৬ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 356 ৰ অধীনত"
       },
       {
         "en": "Article 72",
-        "as": "অনুচ্ছেদ ৭২ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 72 ৰ অধীনত"
       },
       {
         "en": "Article 161",
-        "as": "অনুচ্ছেদ ১৬১ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 161 ৰ অধীনত"
       },
       {
         "en": "Article 32",
-        "as": "অনুচ্ছেদ ৩২ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 32 ৰ অধীনত"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Article 72 covers the President, which is why death sentence cases go there. Article 161 is the Governor's power, and 32 and 356 are writs and President's rule.",
-      "as": "৭২ ৰাষ্ট্ৰপতিক সামৰে, সেয়ে মৃত্যুদণ্ড গোচৰ তালৈ যায়। ১৬১ ৰাজ্যপালৰ ক্ষমতা, আৰু ৩২ তথা ৩৫৬ ৰিট আৰু ৰাষ্ট্ৰপতি শাসন।"
+      "as": "72 ৰাষ্ট্ৰপতিক সামৰে, সেয়ে মৃত্যুদণ্ড গোচৰ তালৈ যায়। 161 ৰাজ্যপালৰ ক্ষমতা, আৰু 32 তথা 356 ৰিট আৰু ৰাষ্ট্ৰপতি শাসন।"
     }
   },
   {
@@ -5347,25 +5347,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 161",
-        "as": "অনুচ্ছেদ ১৬১ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 161 ৰ অধীনত"
       },
       {
         "en": "Article 72",
-        "as": "অনুচ্ছেদ ৭২ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 72 ৰ অধীনত"
       },
       {
         "en": "Article 142",
-        "as": "অনুচ্ছেদ ১৪২ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 142 ৰ অধীনত"
       },
       {
         "en": "Article 226",
-        "as": "অনুচ্ছেদ ২২৬ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 226 ৰ অধীনত"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Article 161 gives the Governor the power, which is why it is narrower than the President's. Article 72 is the President, and 142 and 226 are the Court's powers.",
-      "as": "১৬১ ৰাজ্যপালক ক্ষমতা দিয়ে, সেয়ে ই ৰাষ্ট্ৰপতিৰপৰা সংকীৰ্ণ। ৭২ ৰাষ্ট্ৰপতি, আৰু ১৪২ তথা ২২৬ ন্যায়ালয়ৰ ক্ষমতা।"
+      "as": "161 ৰাজ্যপালক ক্ষমতা দিয়ে, সেয়ে ই ৰাষ্ট্ৰপতিৰপৰা সংকীৰ্ণ। 72 ৰাষ্ট্ৰপতি, আৰু 142 তথা 226 ন্যায়ালয়ৰ ক্ষমতা।"
     }
   },
   {
@@ -5378,25 +5378,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 356",
-        "as": "অনুচ্ছেদ ৩৫৬ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 356 ৰ অধীনত"
       },
       {
         "en": "Article 360",
-        "as": "অনুচ্ছেদ ৩৬০ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 360 ৰ অধীনত"
       },
       {
         "en": "Article 365",
-        "as": "অন্নুচ্ছেদ ৩৬৫ ৰ অধীনত"
+        "as": "অন্নুচ্ছেদ 365 ৰ অধীনত"
       },
       {
         "en": "Article 352",
-        "as": "অনুচ্ছেদ ৩৫২ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 352 ৰ অধীনত"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Article 352 covers national emergency, which is why war and external agression cases cite it. Article 356 is President's rule, 360 financial emergency and 365 failure to comply.",
-      "as": "৩৫২ ৰাষ্ট্ৰীয় জৰুৰীকাল সামৰে, সেয়ে যুদ্ধ আৰু বৈদেশিক আক্রমণ গোচৰ তাত উদ্ধৃত। ৩৫৬ ৰাষ্ট্ৰপতি শাসন, ৩৬০ আৰ্থিক জৰুৰীকাল আৰু ৩৬৫ অনুপালন বিফল।"
+      "as": "352 ৰাষ্ট্ৰীয় জৰুৰীকাল সামৰে, সেয়ে যুদ্ধ আৰু বৈদেশিক আক্রমণ গোচৰ তাত উদ্ধৃত। 356 ৰাষ্ট্ৰপতি শাসন, 360 আৰ্থিক জৰুৰীকাল আৰু 365 অনুপালন বিফল।"
     }
   },
   {
@@ -5409,25 +5409,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 360",
-        "as": "অন্নুচ্ছেদ ৩৬০ ৰ অধীনত"
+        "as": "অন্নুচ্ছেদ 360 ৰ অধীনত"
       },
       {
         "en": "Article 350",
-        "as": "অনুচ্ছেদ ৩৫০ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 350 ৰ অধীনত"
       },
       {
         "en": "Article 356",
-        "as": "অনুচ্ছেদ ৩৫৬ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 356 ৰ অধীনত"
       },
       {
         "en": "Article 352",
-        "as": "অনুচ্ছেদ ৩৫২ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 352 ৰ অধীনত"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Article 356 deals with failure of constitutional machinery, which is why it is cited. Article 352 is national emergency and 360 financial emergency.",
-      "as": "৩৫৬ সংবিধানিক যন্ত্ৰণাৰ বিফলতা সামৰে, সেয়ে ইয়াক উদ্ধৃত কৰা হয়। ৩৫২ ৰাষ্ট্ৰীয় জৰুৰীকাল আৰু ৩৬০ আৰ্থিক জৰুৰীকাল।"
+      "as": "356 সংবিধানিক যন্ত্ৰণাৰ বিফলতা সামৰে, সেয়ে ইয়াক উদ্ধৃত কৰা হয়। 352 ৰাষ্ট্ৰীয় জৰুৰীকাল আৰু 360 আৰ্থিক জৰুৰীকাল।"
     }
   },
   {
@@ -5440,25 +5440,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 370",
-        "as": "অনুচ্ছেদ ৩৭০ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 370 ৰ অধীনত"
       },
       {
         "en": "Article 360",
-        "as": "অনুচ্ছেদ ৩৬০ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 360 ৰ অধীনত"
       },
       {
         "en": "Article 352",
-        "as": "অনুচ্ছেদ ৩৫২ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 352 ৰ অধীনত"
       },
       {
         "en": "Article 356",
-        "as": "অনুচ্ছেদ ৩৫৬ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 356 ৰ অধীনত"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Article 360 covers financial emergency, which is why it has never been used. Articles 352 and 356 are the other emergencies, and 370 was special status.",
-      "as": "৩৬০ আৰ্থিক জৰুৰীকাল সামৰে, সেয়ে ই কেতিয়াও ব্যৱহৃত হোৱা নাই। ৩৫২ আৰু ৩৫৬ আন জৰুৰীকাল, আৰু ৩৭০ বিশেষ মৰ্যাদা আছিল।"
+      "as": "360 আৰ্থিক জৰুৰীকাল সামৰে, সেয়ে ই কেতিয়াও ব্যৱহৃত হোৱা নাই। 352 আৰু 356 আন জৰুৰীকাল, আৰু 370 বিশেষ মৰ্যাদা আছিল।"
     }
   },
   {
@@ -5502,19 +5502,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "44th Amendment 1978",
-        "as": "১৯৭৮ চনৰ ৪৪ সংখ্যক সংশোধনীৰ পিছত"
+        "as": "1978 চনৰ 44 সংখ্যক সংশোধনীৰ পিছত"
       },
       {
         "en": "24th Amendment 1971",
-        "as": "১৯৭১ চনৰ ২৪ সংখ্যক সংশোধনীৰ পিছত"
+        "as": "1971 চনৰ 24 সংখ্যক সংশোধনীৰ পিছত"
       },
       {
         "en": "52nd Amendment 1985",
-        "as": "১৯৮৫ চনৰ ৫২ সংখ্যক সংশোধনীৰ পিছত"
+        "as": "1985 চনৰ 52 সংখ্যক সংশোধনীৰ পিছত"
       },
       {
         "en": "42nd Amendment 1976",
-        "as": "১৯৭৬ চনৰ ৪২ সংখ্যক সংশোধনীৰ পিছত"
+        "as": "1976 চনৰ 42 সংখ্যক সংশোধনীৰ পিছত"
       }
     ],
     "correct": 3,
@@ -5644,7 +5644,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "The 91st Amendment fixed the limit, which is why the percentage matters. Ten, twenty and thirty are wrong.",
-      "as": "৯১ সংশোধনীয়ে সীমা নিৰ্ধাৰণ কৰিলে, সেয়ে শতাংশ গুৰুত্বপূৰ্ণ। দশ, বিংশ আৰু ত্ৰিশ ভুল।"
+      "as": "91 সংশোধনীয়ে সীমা নিৰ্ধাৰণ কৰিলে, সেয়ে শতাংশ গুৰুত্বপূৰ্ণ। দশ, বিংশ আৰু ত্ৰিশ ভুল।"
     }
   },
   {
@@ -5816,7 +5816,7 @@ module.exports = { questions: [
       },
       {
         "en": "impeachment under Article 61",
-        "as": "অনুচ্ছেদ ৬১ ৰ অধীন মহাভিযোগ"
+        "as": "অনুচ্ছেদ 61 ৰ অধীন মহাভিযোগ"
       },
       {
         "en": "a no confidence motion",
@@ -5830,7 +5830,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "Article 61 lays down the procedure, which is why the charge needs a special majority. The other routes are not available for the President.",
-      "as": "৬১ অনুচ্ছেদে পদ্ধতি নিৰ্ধাৰণ কৰে, সেয়ে আৰোপত বিশেষ সংখ্যাগৰিষ্ঠতা লাগে। বাকী পথ ৰাষ্ট্ৰপতিৰ বাবে নাই।"
+      "as": "61 অনুচ্ছেদে পদ্ধতি নিৰ্ধাৰণ কৰে, সেয়ে আৰোপত বিশেষ সংখ্যাগৰিষ্ঠতা লাগে। বাকী পথ ৰাষ্ট্ৰপতিৰ বাবে নাই।"
     }
   },
   {
@@ -6264,7 +6264,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "The 91st Amendment fixed the cap, which is why the percentage applies to states too. Ten, twenty and no limit are wrong.",
-      "as": "৯১ সংশোধনীয়ে সীমা নিৰ্ধাৰণ কৰিলে, সেয়ে শতাংশ ৰাজ্যতো প্ৰযোজ্য। দশ, বিংশ আৰু সীমাহীন ভুল।"
+      "as": "91 সংশোধনীয়ে সীমা নিৰ্ধাৰণ কৰিলে, সেয়ে শতাংশ ৰাজ্যতো প্ৰযোজ্য। দশ, বিংশ আৰু সীমাহীন ভুল।"
     }
   },
   {
@@ -6326,7 +6326,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "The Constitution caps it at 552, which is why the present strength is lower. 545 is the present figure, and 250 is the Rajya Sabha cap.",
-      "as": "সংবিধানে সীমা ৫৫২ নিৰ্ধাৰণ কৰে, সেয়ে বৰ্তমান সংখ্যা কম। ৫৪৫ বৰ্তমান, আৰু ২৫০ ৰাজ্যসভাৰ সীমা।"
+      "as": "সংবিধানে সীমা 552 নিৰ্ধাৰণ কৰে, সেয়ে বৰ্তমান সংখ্যা কম। 545 বৰ্তমান, আৰু 250 ৰাজ্যসভাৰ সীমা।"
     }
   },
   {
@@ -6357,7 +6357,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "The cap is 250, which is why nominated and elected members together cannot exceed it. 552 is the Lok Sabha cap.",
-      "as": "সীমা ২৫০, সেয়ে মনোনীত আৰু নিৰ্বাচিত সদস্য একেলগে ইয়াক অতিক্ৰম কৰিব নোৱাৰে। ৫৫২ লোকসভাৰ সীমা।"
+      "as": "সীমা 250, সেয়ে মনোনীত আৰু নিৰ্বাচিত সদস্য একেলগে ইয়াক অতিক্ৰম কৰিব নোৱাৰে। 552 লোকসভাৰ সীমা।"
     }
   },
   {
@@ -6525,25 +6525,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 123",
-        "as": "অনুচ্ছেদ ১২৩ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 123 ৰ অধীনত"
       },
       {
         "en": "Article 368",
-        "as": "অনুচ্ছেদ ৩৬৮ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 368 ৰ অধীনত"
       },
       {
         "en": "Article 110",
-        "as": "অনুচ্ছেদ ১১০ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 110 ৰ অধীনত"
       },
       {
         "en": "Article 108",
-        "as": "অনুচ্ছেদ ১০৮ ৰ অধীনত"
+        "as": "অনুচ্ছেদ 108 ৰ অধীনত"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Article 110 defines a Money Bill, which is why the Speaker's certificate is final. Article 108 is joint sittings, 123 ordinances and 368 amendments.",
-      "as": "১১০ ধন বিধেয়ক সংজ্ঞায়িত কৰে, সেয়ে অধ্যক্ষৰ প্ৰমাণপত্ৰ চূড়ান্ত। ১০৮ যুটীয়া বৈঠক, ১২৩ অধ্যদেশ আৰু ৩৬৮ সংশোধনী।"
+      "as": "110 ধন বিধেয়ক সংজ্ঞায়িত কৰে, সেয়ে অধ্যক্ষৰ প্ৰমাণপত্ৰ চূড়ান্ত। 108 যুটীয়া বৈঠক, 123 অধ্যদেশ আৰু 368 সংশোধনী।"
     }
   },
   {
@@ -6698,7 +6698,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "Article 265 requires law, which is why tax demands must have statutory basis. The President, Cabinet and Court cannot authorise a levy.",
-      "as": "২৬৫ এ আইন বিচাৰে, সেয়ে কৰ দাবীৰ বিধিবদ্ধ ভেটি লাগে। ৰাষ্ট্ৰপতি, কেবিনেট আৰু ন্যায়ালয়ে কৰ আৰোপ কৰিব নোৱাৰে।"
+      "as": "265 এ আইন বিচাৰে, সেয়ে কৰ দাবীৰ বিধিবদ্ধ ভেটি লাগে। ৰাষ্ট্ৰপতি, কেবিনেট আৰু ন্যায়ালয়ে কৰ আৰোপ কৰিব নোৱাৰে।"
     }
   },
   {
@@ -6729,7 +6729,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "Article 267 places it with the President, which is why advances can be made quickly. The Prime Minister, Speaker and Governor do not hold it.",
-      "as": "২৬৭ এ ইয়াক ৰাষ্ট্ৰপতিৰ হাতত ৰাখে, সেয়ে আগতীয়া ধন সোনকালে দিব পৰা যায়। প্ৰধানমন্ত্ৰী, অধ্যক্ষ আৰু ৰাজ্যপালে নৰাখে।"
+      "as": "267 এ ইয়াক ৰাষ্ট্ৰপতিৰ হাতত ৰাখে, সেয়ে আগতীয়া ধন সোনকালে দিব পৰা যায়। প্ৰধানমন্ত্ৰী, অধ্যক্ষ আৰু ৰাজ্যপালে নৰাখে।"
     }
   },
   {
@@ -6866,25 +6866,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1985",
-        "as": "১৯৮৫"
+        "as": "1985"
       },
       {
         "en": "2001",
-        "as": "২০০১"
+        "as": "2001"
       },
       {
         "en": "1976",
-        "as": "১৯৭৬"
+        "as": "1976"
       },
       {
         "en": "1993",
-        "as": "১৯৯৩"
+        "as": "1993"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The system began in 1993, which is why committee scrutiny expanded then. The other years are wrong.",
-      "as": "ব্যৱস্থা ১৯৯৩ ত আৰম্ভ, সেয়ে সমিতিৰ পৰীক্ষা তেতিয়া বিস্তৃত। বাকী বছৰ ভুল।"
+      "as": "ব্যৱস্থা 1993 ত আৰম্ভ, সেয়ে সমিতিৰ পৰীক্ষা তেতিয়া বিস্তৃত। বাকী বছৰ ভুল।"
     }
   },
   {
@@ -7300,25 +7300,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 368",
-        "as": "অনুচ্ছেদ ৩৬৮"
+        "as": "অনুচ্ছেদ 368"
       },
       {
         "en": "Article 108",
-        "as": "অনুচ্ছেদ ১০৮"
+        "as": "অনুচ্ছেদ 108"
       },
       {
         "en": "Article 110",
-        "as": "অনুচ্ছেদ ১১০"
+        "as": "অনুচ্ছেদ 110"
       },
       {
         "en": "Article 123",
-        "as": "অনুচ্ছেদ ১২৩"
+        "as": "অনুচ্ছেদ 123"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Article 108 provides for it, which is why deadlocks are resolved that way. Article 110 is money bills, 123 ordinances and 368 amendments.",
-      "as": "১০৮ এ ইয়াৰ ব্যৱস্থা কৰে, সেয়ে অচল অৱস্থা এনেদৰে সমাধান হয়। ১১০ ধন বিধেয়ক, ১২৩ অধ্যাদেশ আৰু ৩৬৮ সংশোধনী।"
+      "as": "108 এ ইয়াৰ ব্যৱস্থা কৰে, সেয়ে অচল অৱস্থা এনেদৰে সমাধান হয়। 110 ধন বিধেয়ক, 123 অধ্যাদেশ আৰু 368 সংশোধনী।"
     }
   },
   {
@@ -7331,25 +7331,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 123",
-        "as": "অনুচ্ছেদ ১২৩"
+        "as": "অনুচ্ছেদ 123"
       },
       {
         "en": "Article 108",
-        "as": "অনুচ্ছেদ ১০৮"
+        "as": "অনুচ্ছেদ 108"
       },
       {
         "en": "Article 213",
-        "as": "অনুচ্ছেদ ২১৩"
+        "as": "অনুচ্ছেদ 213"
       },
       {
         "en": "Article 368",
-        "as": "অনুচ্ছেদ ৩৬৮"
+        "as": "অনুচ্ছেদ 368"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Article 123 covers the President, which is why Article 213 is the Governor's parallel. The other articles deal with sittings and amendments.",
-      "as": "১২৩ ৰাষ্ট্ৰপতিক সামৰে, সেয়ে ২১৩ ৰাজ্যপালৰ সমান্তৰাল। বাকী অনুচ্ছেদে বৈঠক আৰু সংশোধনী সামৰে।"
+      "as": "123 ৰাষ্ট্ৰপতিক সামৰে, সেয়ে 213 ৰাজ্যপালৰ সমান্তৰাল। বাকী অনুচ্ছেদে বৈঠক আৰু সংশোধনী সামৰে।"
     }
   },
   {
@@ -7362,25 +7362,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 123",
-        "as": "অনুচ্ছেদ ১২৩"
+        "as": "অনুচ্ছেদ 123"
       },
       {
         "en": "Article 161",
-        "as": "অনুচ্ছেদ ১৬১"
+        "as": "অনুচ্ছেদ 161"
       },
       {
         "en": "Article 356",
-        "as": "অনুচ্ছেদ ৩৫৬"
+        "as": "অনুচ্ছেদ 356"
       },
       {
         "en": "Article 213",
-        "as": "অনুচ্ছেদ ২১৩"
+        "as": "অনুচ্ছেদ 213"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Article 213 gives the Governor the power, which is why it mirrors Article 123. Article 161 is pardons and 356 President's rule.",
-      "as": "২১৩ এ ৰাজ্যপালক ক্ষমতা দিয়ে, সেয়ে ই ১২৩ ৰ লগত মিলে। ১৬১ ক্ষমাদান আৰু ৩৫৬ ৰাষ্ট্ৰপতি শাসন।"
+      "as": "213 এ ৰাজ্যপালক ক্ষমতা দিয়ে, সেয়ে ই 123 ৰ লগত মিলে। 161 ক্ষমাদান আৰু 356 ৰাষ্ট্ৰপতি শাসন।"
     }
   },
   {
@@ -7393,19 +7393,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "26 November 1949",
-        "as": "২৬ নৱেম্বৰ ১৯৪৯"
+        "as": "26 নৱেম্বৰ 1949"
       },
       {
         "en": "1 January 1950",
-        "as": "১ জানুৱাৰী ১৯৫০"
+        "as": "1 জানুৱাৰী 1950"
       },
       {
         "en": "28 January 1950",
-        "as": "২৮ জানুৱাৰী ১৯৫০"
+        "as": "28 জানুৱাৰী 1950"
       },
       {
         "en": "26 January 1950",
-        "as": "২৬ জানুৱাৰী ১৯৫০"
+        "as": "26 জানুৱাৰী 1950"
       }
     ],
     "correct": 2,
@@ -7517,25 +7517,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 132",
-        "as": "অনুচ্ছেদ ১৩২"
+        "as": "অনুচ্ছেদ 132"
       },
       {
         "en": "Article 32",
-        "as": "অনুচ্ছেদ ৩২"
+        "as": "অনুচ্ছেদ 32"
       },
       {
         "en": "Article 143",
-        "as": "অনুচ্ছেদ ১৪৩"
+        "as": "অনুচ্ছেদ 143"
       },
       {
         "en": "Article 131",
-        "as": "অনুচ্ছেদ ১৩১"
+        "as": "অনুচ্ছেদ 131"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Article 143 allows the President to seek an opinion, which is why the advisory route exists. Articles 131, 132 and 32 cover disputes, appeals and writs.",
-      "as": "১৪৩ এ ৰাষ্ট্ৰপতিক মত বিচাৰিব দিয়ে, সেয়ে পৰামৰ্শ পথ আছে। ১৩১, ১৩২ আৰু ৩২ বিবাদ, আপীল আৰু ৰিট সামৰে।"
+      "as": "143 এ ৰাষ্ট্ৰপতিক মত বিচাৰিব দিয়ে, সেয়ে পৰামৰ্শ পথ আছে। 131, 132 আৰু 32 বিবাদ, আপীল আৰু ৰিট সামৰে।"
     }
   },
   {
@@ -7548,25 +7548,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 226",
-        "as": "অনুচ্ছেদ ২২৬"
+        "as": "অনুচ্ছেদ 226"
       },
       {
         "en": "Article 131",
-        "as": "অনুচ্ছেদ ১৩১"
+        "as": "অনুচ্ছেদ 131"
       },
       {
         "en": "Article 143",
-        "as": "অনুচ্ছেদ ১৪৩"
+        "as": "অনুচ্ছেদ 143"
       },
       {
         "en": "Article 136",
-        "as": "অনুচ্ছেদ ১৩৬"
+        "as": "অনুচ্ছেদ 136"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Article 131 gives exclusive original jurisdiction, which is why federal disputes start there. Article 143 is advisory, 136 special leave and 226 High Court writs.",
-      "as": "১৩১ এ একচেটিয়া মূল অধিকাৰিতা দিয়ে, সেয়ে সংঘীয় বিবাদ তাত আৰম্ভ। ১৪৩ পৰামৰ্শ, ১৩৬ বিশেষ অনুমতি আৰু ২২৬ উচ্চ ন্যায়ালয়ৰ ৰিট।"
+      "as": "131 এ একচেটিয়া মূল অধিকাৰিতা দিয়ে, সেয়ে সংঘীয় বিবাদ তাত আৰম্ভ। 143 পৰামৰ্শ, 136 বিশেষ অনুমতি আৰু 226 উচ্চ ন্যায়ালয়ৰ ৰিট।"
     }
   },
   {
@@ -7579,25 +7579,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 136",
-        "as": "অনুচ্ছেদ ১৩৬"
+        "as": "অনুচ্ছেদ 136"
       },
       {
         "en": "Article 132",
-        "as": "অনুচ্ছেদ ১৩২"
+        "as": "অনুচ্ছেদ 132"
       },
       {
         "en": "Article 133",
-        "as": "অনুচ্ছেদ ১৩৩"
+        "as": "অনুচ্ছেদ 133"
       },
       {
         "en": "Article 134",
-        "as": "অনুচ্ছেদ ১৩৪"
+        "as": "অনুচ্ছেদ 134"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Article 136 gives discretionary power, which is why any court's order can be challenged. Articles 132, 133 and 134 cover constitutional, civil and criminal appeals.",
-      "as": "১৩৬ এ বিচাৰাধিকাৰ দিয়ে, সেয়ে যিকোনো ন্যায়ালয়ৰ আদেশ প্ৰত্যাহ্বান কৰিব পাৰি। ১৩২, ১৩৩ আৰু ১৩৪ সংবিধানিক, দেওয়ানি আৰু ফৌজদাৰী আপীল সামৰে।"
+      "as": "136 এ বিচাৰাধিকাৰ দিয়ে, সেয়ে যিকোনো ন্যায়ালয়ৰ আদেশ প্ৰত্যাহ্বান কৰিব পাৰি। 132, 133 আৰু 134 সংবিধানিক, দেওয়ানি আৰু ফৌজদাৰী আপীল সামৰে।"
     }
   },
   {
@@ -7610,25 +7610,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 141",
-        "as": "অনুচ্ছেদ ১৪১"
+        "as": "অনুচ্ছেদ 141"
       },
       {
         "en": "Article 144",
-        "as": "অনুচ্ছেদ ১৪৪"
+        "as": "অনুচ্ছেদ 144"
       },
       {
         "en": "Article 137",
-        "as": "অনুচ্ছেদ ১৩৭"
+        "as": "অনুচ্ছেদ 137"
       },
       {
         "en": "Article 142",
-        "as": "অনুচ্ছেদ ১৪২"
+        "as": "অনুচ্ছেদ 142"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Article 142 allows any order necessary, which is why it is used in unusual cases. Article 141 is precedent, 144 executive assistance and 137 review.",
-      "as": "১৪২ এ প্ৰয়োজনীয় যিকোনো আদেশ দিয়ে, সেয়ে অসাধাৰণ গোচৰত ব্যৱহৃত। ১৪১ নজিৰ, ১৪৪ কাৰ্যবাহী সহায় আৰু ১৩৭ পুনৰীক্ষা।"
+      "as": "142 এ প্ৰয়োজনীয় যিকোনো আদেশ দিয়ে, সেয়ে অসাধাৰণ গোচৰত ব্যৱহৃত। 141 নজিৰ, 144 কাৰ্যবাহী সহায় আৰু 137 পুনৰীক্ষা।"
     }
   },
   {
@@ -7641,25 +7641,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 144",
-        "as": "অনুচ্ছেদ ১৪৪"
+        "as": "অনুচ্ছেদ 144"
       },
       {
         "en": "Article 137",
-        "as": "অনুচ্ছেদ ১৩৭"
+        "as": "অনুচ্ছেদ 137"
       },
       {
         "en": "Article 141",
-        "as": "অনুচ্ছেদ ১৪১"
+        "as": "অনুচ্ছেদ 141"
       },
       {
         "en": "Article 142",
-        "as": "অনুচ্ছেদ ১৪২"
+        "as": "অনুচ্ছেদ 142"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Article 141 makes the law binding, which is why precedent operates. Article 142 is complete justice, 144 assistance and 137 review.",
-      "as": "১৪১ এ আইন বাধ্যতামূলক কৰে, সেয়ে নজিৰ চলি। ১৪২ সম্পূৰ্ণ ন্যায়, ১৪৪ সহায় আৰু ১৩৭ পুনৰীক্ষা।"
+      "as": "141 এ আইন বাধ্যতামূলক কৰে, সেয়ে নজিৰ চলি। 142 সম্পূৰ্ণ ন্যায়, 144 সহায় আৰু 137 পুনৰীক্ষা।"
     }
   },
   {
@@ -7672,25 +7672,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 32",
-        "as": "অনুচ্ছেদ ৩২"
+        "as": "অনুচ্ছেদ 32"
       },
       {
         "en": "Article 137",
-        "as": "অনুচ্ছেদ ১৩৭"
+        "as": "অনুচ্ছেদ 137"
       },
       {
         "en": "Article 141",
-        "as": "অনুচ্ছেদ ১৪১"
+        "as": "অনুচ্ছেদ 141"
       },
       {
         "en": "Article 142",
-        "as": "অনুচ্ছেদ ১৪২"
+        "as": "অনুচ্ছেদ 142"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Article 137 allows review of its own judgments, which is why review petitions exist. Articles 141, 142 and 32 cover precedent, complete justice and writs.",
-      "as": "১৩৭ এ নিজ ৰায়ৰ পুনৰীক্ষা দিয়ে, সেয়ে পুনৰীক্ষা আবেদন আছে। ১৪১, ১৪২ আৰু ৩২ নজিৰ, সম্পূৰ্ণ ন্যায় আৰু ৰিট সামৰে।"
+      "as": "137 এ নিজ ৰায়ৰ পুনৰীক্ষা দিয়ে, সেয়ে পুনৰীক্ষা আবেদন আছে। 141, 142 আৰু 32 নজিৰ, সম্পূৰ্ণ ন্যায় আৰু ৰিট সামৰে।"
     }
   },
   {
@@ -7703,11 +7703,11 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Articles 13, 32 and 226 read with the Constitution's supremacy",
-        "as": "অনুচ্ছেদ ১৩, ৩২ আৰু ২২৬, সংবিধানৰ শ্ৰেষ্ঠত্বৰ লগত"
+        "as": "অনুচ্ছেদ 13, 32 আৰু 226, সংবিধানৰ শ্ৰেষ্ঠত্বৰ লগত"
       },
       {
         "en": "Article 368 alone",
-        "as": "কেৱল অনুচ্ছেদ ৩৬৮"
+        "as": "কেৱল অনুচ্ছেদ 368"
       },
       {
         "en": "the President's order",
@@ -7721,7 +7721,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "The review power is inferred from the rights and writ provisions, which is why the Constitution's supremacy matters. Article 368 alone, an order and a statute are not the source.",
-      "as": "পুনৰীক্ষণ ক্ষমতা অধিকাৰ আৰু ৰিট ব্যৱস্থাৰপৰা অনুমিত, সেয়ে সংবিধানৰ শ্ৰেষ্ঠত্ব গুৰুত্বপূৰ্ণ। কেৱল ৩৬৮, আদেশ আৰু আইন উৎস নহয়।"
+      "as": "পুনৰীক্ষণ ক্ষমতা অধিকাৰ আৰু ৰিট ব্যৱস্থাৰপৰা অনুমিত, সেয়ে সংবিধানৰ শ্ৰেষ্ঠত্ব গুৰুত্বপূৰ্ণ। কেৱল 368, আদেশ আৰু আইন উৎস নহয়।"
     }
   },
   {
@@ -7796,25 +7796,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 131",
-        "as": "অনুচ্ছেদ ১৩১"
+        "as": "অনুচ্ছেদ 131"
       },
       {
         "en": "Article 226",
-        "as": "অনুচ্ছেদ ২২৬"
+        "as": "অনুচ্ছেদ 226"
       },
       {
         "en": "Article 32",
-        "as": "অনুচ্ছেদ ৩২"
+        "as": "অনুচ্ছেদ 32"
       },
       {
         "en": "Article 143",
-        "as": "অনুচ্ছেদ ১৪৩"
+        "as": "অনুচ্ছেদ 143"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Article 226 is wider than Article 32, which is why other legal rights are covered too. Article 32 is the Supreme Court, and 143 and 131 are advisory and original jurisdiction.",
-      "as": "২২৬ ৩২ তকৈ বহল, সেয়ে আন আইনিক অধিকাৰও সামৰি। ৩২ উচ্চতম ন্যায়ালয়, আৰু ১৪৩ তথা ১৩১ পৰামৰ্শ আৰু মূল অধিকাৰিতা।"
+      "as": "226 32 তকৈ বহল, সেয়ে আন আইনিক অধিকাৰও সামৰি। 32 উচ্চতম ন্যায়ালয়, আৰু 143 তথা 131 পৰামৰ্শ আৰু মূল অধিকাৰিতা।"
     }
   },
   {
@@ -7858,25 +7858,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Golaknath case 1967",
-        "as": "১৯৬৭ চনৰ গোলকনাথ গোচৰত"
+        "as": "1967 চনৰ গোলকনাথ গোচৰত"
       },
       {
         "en": "Shankari Prasad case 1951",
-        "as": "১৯৫১ চনৰ শংকৰী প্ৰসাদ গোচৰত"
+        "as": "1951 চনৰ শংকৰী প্ৰসাদ গোচৰত"
       },
       {
         "en": "Minerva Mills case 1980",
-        "as": "১৯৮০ চনৰ মিনাৰ্ভা মিলছ গোচৰত"
+        "as": "1980 চনৰ মিনাৰ্ভা মিলছ গোচৰত"
       },
       {
         "en": "Kesavananda Bharati case 1973",
-        "as": "১৯৭৩ চনৰ কেশৱানন্দ ভাৰতী গোচৰত"
+        "as": "1973 চনৰ কেশৱানন্দ ভাৰতী গোচৰত"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The 1973 judgment laid down the doctrine, which is why later cases apply it. Golaknath and Shankari Prasad dealt with earlier positions, and Minerva Mills applied the doctrine.",
-      "as": "১৯৭৩ ৰ ৰায়ে মতবাদ প্ৰতিষ্ঠা কৰিলে, সেয়ে পিছৰ গোচৰে ইয়াক প্ৰয়োগ কৰে। গোলকনাথ আৰু শংকৰী প্ৰসাদ আগৰ অৱস্থান, আৰু মিনাৰ্ভা মিলছে মতবাদ প্ৰয়োগ কৰিলে।"
+      "as": "1973 ৰ ৰায়ে মতবাদ প্ৰতিষ্ঠা কৰিলে, সেয়ে পিছৰ গোচৰে ইয়াক প্ৰয়োগ কৰে। গোলকনাথ আৰু শংকৰী প্ৰসাদ আগৰ অৱস্থান, আৰু মিনাৰ্ভা মিলছে মতবাদ প্ৰয়োগ কৰিলে।"
     }
   },
   {
@@ -7946,12 +7946,12 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The Maneka Gandhi case 1978 expanded the meaning of",
-      "as": "মেনেকা গান্ধী গোচৰ ১৯৭৮ এ কাৰ অৰ্থ বিস্তাৰ কৰিছিল"
+      "as": "মেনেকা গান্ধী গোচৰ 1978 এ কাৰ অৰ্থ বিস্তাৰ কৰিছিল"
     },
     "options": [
       {
         "en": "the right to life and personal liberty under Article 21",
-        "as": "অনুচ্ছেদ ২১ ৰ অধীন জীৱন আৰু ব্যক্তিগত স্বাধীনতাৰ অধিকাৰ"
+        "as": "অনুচ্ছেদ 21 ৰ অধীন জীৱন আৰু ব্যক্তিগত স্বাধীনতাৰ অধিকাৰ"
       },
       {
         "en": "the right to property",
@@ -7969,7 +7969,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "The judgment read procedure as fair and just, which is why due process entered Article 21. Property, vote and trade were not its subject.",
-      "as": "ৰায়ে পদ্ধতিটো ন্যায্য আৰু যথোচিত বুলি পঢ়িলে, সেয়ে ২১ ত যথোচিত পদ্ধতি সোমাল। সম্পত্তি, ভোট আৰু বানিজ্য ইয়াৰ বিষয় নাছিল।"
+      "as": "ৰায়ে পদ্ধতিটো ন্যায্য আৰু যথোচিত বুলি পঢ়িলে, সেয়ে 21 ত যথোচিত পদ্ধতি সোমাল। সম্পত্তি, ভোট আৰু বানিজ্য ইয়াৰ বিষয় নাছিল।"
     }
   },
   {
@@ -7977,7 +7977,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The Golaknath case 1967 held that Fundamental Rights",
-      "as": "গোলকনাথ গোচৰ ১৯৬৭ এ ৰায় দিছিল মৌলিক অধিকাৰ"
+      "as": "গোলকনাথ গোচৰ 1967 এ ৰায় দিছিল মৌলিক অধিকাৰ"
     },
     "options": [
       {
@@ -8000,7 +8000,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "The judgment barred amendment, which is why the 24th Amendment followed. Free amendment, non existence and states only are wrong.",
-      "as": "ৰায়ে সংশোধন বাধা দিলে, সেয়ে ২৪ সংশোধনী আহিছিল। মুকলি সংশোধন, অস্তিত্বহীন আৰু কেৱল ৰাজ্য ভুল।"
+      "as": "ৰায়ে সংশোধন বাধা দিলে, সেয়ে 24 সংশোধনী আহিছিল। মুকলি সংশোধন, অস্তিত্বহীন আৰু কেৱল ৰাজ্য ভুল।"
     }
   },
   {
@@ -8008,7 +8008,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The 24th Amendment 1971 was passed mainly to",
-      "as": "২৪ সংখ্যক সংশোধনী ১৯৭১ মূলতঃ কাৰ বাবে গৃহীত"
+      "as": "24 সংখ্যক সংশোধনী 1971 মূলতঃ কাৰ বাবে গৃহীত"
     },
     "options": [
       {
@@ -8031,7 +8031,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "The amendment responded to Golaknath, which is why it added Article 13(4). Abolishing the Court, creating panchayats and removing the Preamble are wrong.",
-      "as": "সংশোধনীয়ে গোলকনাথৰ প্ৰতিক্ৰিয়া, সেয়ে ই ১৩(৪) যোগ কৰিলে। ন্যায়ালয় বিলুপ্তি, পঞ্চায়ত সৃষ্টি আৰু প্ৰস্তাৱনা আঁতৰোৱা ভুল।"
+      "as": "সংশোধনীয়ে গোলকনাথৰ প্ৰতিক্ৰিয়া, সেয়ে ই 13(4) যোগ কৰিলে। ন্যায়ালয় বিলুপ্তি, পঞ্চায়ত সৃষ্টি আৰু প্ৰস্তাৱনা আঁতৰোৱা ভুল।"
     }
   },
   {
@@ -8039,7 +8039,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The 42nd Amendment 1976 is called the mini constitution because it",
-      "as": "৪২ সংখ্যক সংশোধনী ১৯৭৬ ক ক্ষুদ্ৰ সংবিধান বোলা হয় কাৰণ ই"
+      "as": "42 সংখ্যক সংশোধনী 1976 ক ক্ষুদ্ৰ সংবিধান বোলা হয় কাৰণ ই"
     },
     "options": [
       {
@@ -8070,12 +8070,12 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The 44th Amendment 1978 was passed mainly to",
-      "as": "৪৪ সংখ্যক সংশোধনী ১৯৭৮ মূলতঃ কাৰ বাবে গৃহীত"
+      "as": "44 সংখ্যক সংশোধনী 1978 মূলতঃ কাৰ বাবে গৃহীত"
     },
     "options": [
       {
         "en": "reverse several provisions of the 42nd Amendment",
-        "as": "৪২ সংশোধনীৰ কেইবাটাও ব্যৱস্থা ওলোটাই দিবলৈ"
+        "as": "42 সংশোধনীৰ কেইবাটাও ব্যৱস্থা ওলোটাই দিবলৈ"
       },
       {
         "en": "create the Supreme Court",
@@ -8101,7 +8101,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The 52nd Amendment 1985 is known for",
-      "as": "৫২ সংখ্যক সংশোধনী ১৯৮৫ কাৰ বাবে জনাজাত"
+      "as": "52 সংখ্যক সংশোধনী 1985 কাৰ বাবে জনাজাত"
     },
     "options": [
       {
@@ -8132,7 +8132,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The 73rd Amendment 1992 dealt with",
-      "as": "৭৩ সংখ্যক সংশোধনী ১৯৯২ এ কাৰ বিষয়ে কয়"
+      "as": "73 সংখ্যক সংশোধনী 1992 এ কাৰ বিষয়ে কয়"
     },
     "options": [
       {
@@ -8155,7 +8155,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "The amendment created Part IX, which is why the Eleventh Schedule follows it. Municipalities came with the 74th, and defection and education with other amendments.",
-      "as": "সংশোধনীয়ে নবম ভাগ সৃষ্টি কৰিলে, সেয়ে একাদশ অনুসূচী ইয়াৰ পিছত। পৌৰসভা ৭৪ ত, আৰু দলত্যাগ তথা শিক্ষা আন সংশোধনীত।"
+      "as": "সংশোধনীয়ে নবম ভাগ সৃষ্টি কৰিলে, সেয়ে একাদশ অনুসূচী ইয়াৰ পিছত। পৌৰসভা 74 ত, আৰু দলত্যাগ তথা শিক্ষা আন সংশোধনীত।"
     }
   },
   {
@@ -8163,7 +8163,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The 74th Amendment 1992 dealt with",
-      "as": "৭৪ সংখ্যক সংশোধনী ১৯৯২ এ কাৰ বিষয়ে কয়"
+      "as": "74 সংখ্যক সংশোধনী 1992 এ কাৰ বিষয়ে কয়"
     },
     "options": [
       {
@@ -8186,7 +8186,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "The amendment created Part IXA, which is why the Twelfth Schedule follows it. Panchayats came with the 73rd, and the other subjects with other amendments.",
-      "as": "সংশোধনীয়ে নবমক ভাগ সৃষ্টি কৰিলে, সেয়ে দ্বাদশ অনুসূচী ইয়াৰ পিছত। পঞ্চায়ত ৭৩ ত, আৰু বাকী বিষয় আন সংশোধনীত।"
+      "as": "সংশোধনীয়ে নবমক ভাগ সৃষ্টি কৰিলে, সেয়ে দ্বাদশ অনুসূচী ইয়াৰ পিছত। পঞ্চায়ত 73 ত, আৰু বাকী বিষয় আন সংশোধনীত।"
     }
   },
   {
@@ -8194,7 +8194,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The 101st Amendment 2016 dealt with",
-      "as": "১০১ সংখ্যক সংশোধনী ২০১৬ এ কাৰ বিষয়ে কয়"
+      "as": "101 সংখ্যক সংশোধনী 2016 এ কাৰ বিষয়ে কয়"
     },
     "options": [
       {
@@ -8242,13 +8242,13 @@ module.exports = { questions: [
       },
       {
         "en": "a special majority under Article 368",
-        "as": "অনুচ্ছেদ ৩৬৮ ৰ অধীন বিশেষ সংখ্যাগৰিষ্ঠতাৰ দ্বাৰা"
+        "as": "অনুচ্ছেদ 368 ৰ অধীন বিশেষ সংখ্যাগৰিষ্ঠতাৰ দ্বাৰা"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The procedure is in Article 368, which is why special majorities are needed. Simple majority alone, the President and the Court are not the route.",
-      "as": "পদ্ধতি ৩৬৮ ত, সেয়ে বিশেষ সংখ্যাগৰিষ্ঠতা লাগে। কেৱল সাধাৰণ সংখ্যাগৰিষ্ঠতা, ৰাষ্ট্ৰপতি আৰু ন্যায়ালয় পথ নহয়।"
+      "as": "পদ্ধতি 368 ত, সেয়ে বিশেষ সংখ্যাগৰিষ্ঠতা লাগে। কেৱল সাধাৰণ সংখ্যাগৰিষ্ঠতা, ৰাষ্ট্ৰপতি আৰু ন্যায়ালয় পথ নহয়।"
     }
   },
   {
@@ -8372,7 +8372,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "Article 324 creates it, which is why it is constitutional. Statutory, executive and judicial labels are wrong.",
-      "as": "৩২৪ এ ইয়াক সৃষ্টি কৰে, সেয়ে ই সংবিধানিক। বিধিবদ্ধ, কাৰ্যবাহী আৰু ন্যায়িক লেবেল ভুল।"
+      "as": "324 এ ইয়াক সৃষ্টি কৰে, সেয়ে ই সংবিধানিক। বিধিবদ্ধ, কাৰ্যবাহী আৰু ন্যায়িক লেবেল ভুল।"
     }
   },
   {
@@ -8385,25 +8385,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 280",
-        "as": "অনুচ্ছেদ ২৮০"
+        "as": "অনুচ্ছেদ 280"
       },
       {
         "en": "Article 148",
-        "as": "অনুচ্ছেদ ১৪৮"
+        "as": "অনুচ্ছেদ 148"
       },
       {
         "en": "Article 324",
-        "as": "অনুচ্ছেদ ৩২৪"
+        "as": "অনুচ্ছেদ 324"
       },
       {
         "en": "Article 315",
-        "as": "অনুচ্ছেদ ৩১৫"
+        "as": "অনুচ্ছেদ 315"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Article 324 provides for it, which is why the commission is constitutional. Articles 315, 280 and 148 cover service commissions, finance and the CAG.",
-      "as": "৩২৪ এ ইয়াৰ ব্যৱস্থা কৰে, সেয়ে আয়োগ সংবিধানিক। ৩১৫, ২৮০ আৰু ১৪৮ সেৱা আয়োগ, বিত্ত আৰু নিয়ন্ত্ৰক সামৰে।"
+      "as": "324 এ ইয়াৰ ব্যৱস্থা কৰে, সেয়ে আয়োগ সংবিধানিক। 315, 280 আৰু 148 সেৱা আয়োগ, বিত্ত আৰু নিয়ন্ত্ৰক সামৰে।"
     }
   },
   {
@@ -8442,30 +8442,30 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The minimum voting age in India was reduced from 21 to 18 years by the",
-      "as": "ভোটদানৰ বয়স ২১ ৰপৰা ১৮ লৈ কমাইছিল কাৰ দ্বাৰা"
+      "as": "ভোটদানৰ বয়স 21 ৰপৰা 18 লৈ কমাইছিল কাৰ দ্বাৰা"
     },
     "options": [
       {
         "en": "61st Amendment 1988",
-        "as": "১৯৮৮ চনৰ ৬১ সংখ্যক সংশোধনীয়ে"
+        "as": "1988 চনৰ 61 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "52nd Amendment 1985",
-        "as": "১৯৮৫ চনৰ ৫২ সংখ্যক সংশোধনীয়ে"
+        "as": "1985 চনৰ 52 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "42nd Amendment 1976",
-        "as": "১৯৭৬ চনৰ ৪২ সংখ্যক সংশোধনীয়ে"
+        "as": "1976 চনৰ 42 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "44th Amendment 1978",
-        "as": "১৯৭৮ চনৰ ৪৪ সংখ্যক সংশোধনীয়ে"
+        "as": "1978 চনৰ 44 সংখ্যক সংশোধনীয়ে"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The amendment changed Article 326, which is why the voting age is 18. The other amendments dealt with other subjects.",
-      "as": "সংশোধনীয়ে ৩২৬ সলনি কৰিলে, সেয়ে ভোটৰ বয়স ১৮। বাকী সংশোধনীয়ে আন বিষয় সামৰিছিল।"
+      "as": "সংশোধনীয়ে 326 সলনি কৰিলে, সেয়ে ভোটৰ বয়স 18। বাকী সংশোধনীয়ে আন বিষয় সামৰিছিল।"
     }
   },
   {
@@ -8620,7 +8620,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "Article 280 requires one every five years, which is why the commission is periodic. Two, three and ten years are wrong.",
-      "as": "২৮০ এ প্ৰতি পাঁচ বছৰত এটা বিচাৰে, সেয়ে আয়োগ নিয়মীয়া। দুই, তিনি আৰু দহ বছৰ ভুল।"
+      "as": "280 এ প্ৰতি পাঁচ বছৰত এটা বিচাৰে, সেয়ে আয়োগ নিয়মীয়া। দুই, তিনি আৰু দহ বছৰ ভুল।"
     }
   },
   {
@@ -8682,7 +8682,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "The first commission sat in 1951, which is why Neogy is named. The others chaired later commissions.",
-      "as": "প্ৰথম আয়োগ ১৯৫১ ত বহিছিল, সেয়ে নিয়োগীৰ নাম দিয়া। বাকীয়ে পিছৰ আয়োগৰ অধ্যক্ষতা কৰিছিল।"
+      "as": "প্ৰথম আয়োগ 1951 ত বহিছিল, সেয়ে নিয়োগীৰ নাম দিয়া। বাকীয়ে পিছৰ আয়োগৰ অধ্যক্ষতা কৰিছিল।"
     }
   },
   {
@@ -8695,25 +8695,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 279A",
-        "as": "অনুচ্ছেদ ২৭৯ক"
+        "as": "অনুচ্ছেদ 279ক"
       },
       {
         "en": "Article 280",
-        "as": "অনুচ্ছেদ ২৮০"
+        "as": "অনুচ্ছেদ 280"
       },
       {
         "en": "Article 324",
-        "as": "অনুচ্ছেদ ৩২৪"
+        "as": "অনুচ্ছেদ 324"
       },
       {
         "en": "Article 263",
-        "as": "অনুচ্ছেদ ২৬৩"
+        "as": "অনুচ্ছেদ 263"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Article 279A was added by the 101st Amendment, which is why the council exists. Articles 280, 324 and 263 cover finance, elections and the Inter State Council.",
-      "as": "২৭৯ক ১০১ সংশোধনীৰে যোগ হৈছিল, সেয়ে পৰিষদ আছে। ২৮০, ৩২৪ আৰু ২৬৩ বিত্ত, নিৰ্বাচন আৰু আন্তঃৰাজ্য পৰিষদ সামৰে।"
+      "as": "279ক 101 সংশোধনীৰে যোগ হৈছিল, সেয়ে পৰিষদ আছে। 280, 324 আৰু 263 বিত্ত, নিৰ্বাচন আৰু আন্তঃৰাজ্য পৰিষদ সামৰে।"
     }
   },
   {
@@ -8775,7 +8775,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "Article 148 creates the office, which is why it is constitutional. Statutory, ministerial and judicial labels are wrong.",
-      "as": "১৪৮ এ পদ সৃষ্টি কৰে, সেয়ে ই সংবিধানিক। বিধিবদ্ধ, মন্ত্ৰীসভাৰ আৰু ন্যায়িক লেবেল ভুল।"
+      "as": "148 এ পদ সৃষ্টি কৰে, সেয়ে ই সংবিধানিক। বিধিবদ্ধ, মন্ত্ৰীসভাৰ আৰু ন্যায়িক লেবেল ভুল।"
     }
   },
   {
@@ -8930,7 +8930,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "An Act of 1993 created it, which is why it is statutory. Constitutional, judicial and private labels are wrong.",
-      "as": "১৯৯৩ চনৰ আইনে ইয়াক সৃষ্টি কৰিলে, সেয়ে ই বিধিবদ্ধ। সংবিধানিক, ন্যায়িক আৰু ব্যক্তিগত লেবেল ভুল।"
+      "as": "1993 চনৰ আইনে ইয়াক সৃষ্টি কৰিলে, সেয়ে ই বিধিবদ্ধ। সংবিধানিক, ন্যায়িক আৰু ব্যক্তিগত লেবেল ভুল।"
     }
   },
   {
@@ -8961,7 +8961,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "The 2003 Act gave it statutory status, which is why it is not constitutional. Constitutional, judicial and ministerial labels are wrong.",
-      "as": "২০০৩ আইনে বিধিবদ্ধ মৰ্যাদা দিলে, সেয়ে ই সংবিধানিক নহয়। সংবিধানিক, ন্যায়িক আৰু মন্ত্ৰীসভাৰ লেবেল ভুল।"
+      "as": "2003 আইনে বিধিবদ্ধ মৰ্যাদা দিলে, সেয়ে ই সংবিধানিক নহয়। সংবিধানিক, ন্যায়িক আৰু মন্ত্ৰীসভাৰ লেবেল ভুল।"
     }
   },
   {
@@ -9005,25 +9005,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2001 Parliament attack",
-        "as": "২০০১ চনৰ সংসদ আক্ৰমণ"
+        "as": "2001 চনৰ সংসদ আক্ৰমণ"
       },
       {
         "en": "2016 Uri attack",
-        "as": "২০১৬ চনৰ উৰি আক্ৰমণ"
+        "as": "2016 চনৰ উৰি আক্ৰমণ"
       },
       {
         "en": "2008 Mumbai attacks",
-        "as": "২০০৮ চনৰ মুম্বাই আক্ৰমণ"
+        "as": "2008 চনৰ মুম্বাই আক্ৰমণ"
       },
       {
         "en": "1993 Mumbai blasts",
-        "as": "১৯৯৩ চনৰ মুম্বাই বিস্ফোৰণ"
+        "as": "1993 চনৰ মুম্বাই বিস্ফোৰণ"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The 2008 attacks led to the agency, which is why it handles terror cases. The other events predate or postdate its creation.",
-      "as": "২০০৮ আক্ৰমণে সংস্থাৰ সৃষ্টি কৰিলে, সেয়ে ই সন্ত্ৰাস গোচৰ চম্ভালে। বাকী ঘটনা সৃষ্টিৰ আগৰ বা পিছৰ।"
+      "as": "2008 আক্ৰমণে সংস্থাৰ সৃষ্টি কৰিলে, সেয়ে ই সন্ত্ৰাস গোচৰ চম্ভালে। বাকী ঘটনা সৃষ্টিৰ আগৰ বা পিছৰ।"
     }
   },
   {
@@ -9036,25 +9036,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2015",
-        "as": "২০১৫"
+        "as": "2015"
       },
       {
         "en": "2005",
-        "as": "২০০৫"
+        "as": "2005"
       },
       {
         "en": "2000",
-        "as": "২০০০"
+        "as": "2000"
       },
       {
         "en": "2010",
-        "as": "২০১০"
+        "as": "2010"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The Act came into force in 2005, which is why information commissions exist. The other years are wrong.",
-      "as": "আইন ২০০৫ ত কাৰ্যকৰী, সেয়ে তথ্য আয়োগ আছে। বাকী বছৰ ভুল।"
+      "as": "আইন 2005 ত কাৰ্যকৰী, সেয়ে তথ্য আয়োগ আছে। বাকী বছৰ ভুল।"
     }
   },
   {
@@ -9067,25 +9067,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2013",
-        "as": "২০১৩"
+        "as": "2013"
       },
       {
         "en": "2005",
-        "as": "২০০৫"
+        "as": "2005"
       },
       {
         "en": "2010",
-        "as": "২০১০"
+        "as": "2010"
       },
       {
         "en": "2017",
-        "as": "২০১৭"
+        "as": "2017"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The Act followed a long movement, which is why 2013 is cited. The other years are wrong.",
-      "as": "আইন দীৰ্ঘ আন্দোলনৰ পিছত, সেয়ে ২০১৩ উদ্ধৃত। বাকী বছৰ ভুল।"
+      "as": "আইন দীৰ্ঘ আন্দোলনৰ পিছত, সেয়ে 2013 উদ্ধৃত। বাকী বছৰ ভুল।"
     }
   },
   {
@@ -9110,7 +9110,7 @@ module.exports = { questions: [
       },
       {
         "en": "constitutional body under Article 338",
-        "as": "অনুচ্ছেদ ৩৩৮ ৰ অধীন সংবিধানিক সংস্থা"
+        "as": "অনুচ্ছেদ 338 ৰ অধীন সংবিধানিক সংস্থা"
       }
     ],
     "correct": 3,
@@ -9129,25 +9129,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 340",
-        "as": "অনুচ্ছেদ ৩৪০"
+        "as": "অনুচ্ছেদ 340"
       },
       {
         "en": "Article 341",
-        "as": "অনুচ্ছেদ ৩৪১"
+        "as": "অনুচ্ছেদ 341"
       },
       {
         "en": "Article 338A",
-        "as": "অনুচ্ছেদ ৩৩৮ক"
+        "as": "অনুচ্ছেদ 338ক"
       },
       {
         "en": "Article 338",
-        "as": "অনুচ্ছেদ ৩৩৮"
+        "as": "অনুচ্ছেদ 338"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Article 338A covers scheduled tribes, which is why it was separated from 338. Article 340 is backward classes and 341 scheduled castes notification.",
-      "as": "৩৩৮ক অনুসূচিত জনজাতি সামৰে, সেয়ে ই ৩৩৮ ৰপৰা পৃথক হৈছিল। ৩৪০ অনগ্ৰসৰ শ্ৰেণী আৰু ৩৪১ অনুসূচিত জাতি অধিসূচনা।"
+      "as": "338ক অনুসূচিত জনজাতি সামৰে, সেয়ে ই 338 ৰপৰা পৃথক হৈছিল। 340 অনগ্ৰসৰ শ্ৰেণী আৰু 341 অনুসূচিত জাতি অধিসূচনা।"
     }
   },
   {
@@ -9160,25 +9160,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "86th Amendment 2002",
-        "as": "২০০২ চনৰ ৮৬ সংখ্যক সংশোধনীয়ে"
+        "as": "2002 চনৰ 86 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "102nd Amendment 2018",
-        "as": "২০১৮ চনৰ ১০২ সংখ্যক সংশোধনীয়ে"
+        "as": "2018 চনৰ 102 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "101st Amendment 2016",
-        "as": "২০১৬ চনৰ ১০১ সংখ্যক সংশোধনীয়ে"
+        "as": "2016 চনৰ 101 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "103rd Amendment 2019",
-        "as": "২০১৯ চনৰ ১০৩ সংখ্যক সংশোধনীয়ে"
+        "as": "2019 চনৰ 103 সংখ্যক সংশোধনীয়ে"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The amendment inserted Article 338B, which is why the commission is constitutional. GST, reservation and education belong to the other amendments.",
-      "as": "সংশোধনীয়ে ৩৩৮খ যোগ কৰিলে, সেয়ে আয়োগ সংবিধানিক। জিএছটি, সংৰক্ষণ আৰু শিক্ষা বাকী সংশোধনীৰ।"
+      "as": "সংশোধনীয়ে 338খ যোগ কৰিলে, সেয়ে আয়োগ সংবিধানিক। জিএছটি, সংৰক্ষণ আৰু শিক্ষা বাকী সংশোধনীৰ।"
     }
   },
   {
@@ -9209,7 +9209,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "An Act of 1990 created it, which is why it is statutory. Constitutional, judicial and private labels are wrong.",
-      "as": "১৯৯০ চনৰ আইনে ইয়াক সৃষ্টি কৰিলে, সেয়ে ই বিধিবদ্ধ। সংবিধানিক, ন্যায়িক আৰু ব্যক্তিগত লেবেল ভুল।"
+      "as": "1990 চনৰ আইনে ইয়াক সৃষ্টি কৰিলে, সেয়ে ই বিধিবদ্ধ। সংবিধানিক, ন্যায়িক আৰু ব্যক্তিগত লেবেল ভুল।"
     }
   },
   {
@@ -9222,25 +9222,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Environment Protection Act 1986",
-        "as": "১৯৮৬ চনৰ পৰিৱেশ সুৰক্ষা আইন"
+        "as": "1986 চনৰ পৰিৱেশ সুৰক্ষা আইন"
       },
       {
         "en": "Forest Conservation Act 1980",
-        "as": "১৯৮০ চনৰ বন সংৰক্ষণ আইন"
+        "as": "1980 চনৰ বন সংৰক্ষণ আইন"
       },
       {
         "en": "Wildlife Protection Act 1972",
-        "as": "১৯৭২ চনৰ বন্যপ্ৰাণী সুৰক্ষা আইন"
+        "as": "1972 চনৰ বন্যপ্ৰাণী সুৰক্ষা আইন"
       },
       {
         "en": "National Green Tribunal Act 2010",
-        "as": "২০১০ চনৰ ৰাষ্ট্ৰীয় সেউজ ন্যাস্যাধিকৰণ আইন"
+        "as": "2010 চনৰ ৰাষ্ট্ৰীয় সেউজ ন্যাস্যাধিকৰণ আইন"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The 2010 Act created the tribunal, which is why it hears environmental cases. The other Acts deal with standards, forests and wildlife.",
-      "as": "২০১০ আইনে ন্যাস্যাধিকৰণ সৃষ্টি কৰিলে, সেয়ে ই পৰিৱেশ গোচৰ শুনে। বাকী আইনে মান, অৰণ্য আৰু বন্যপ্ৰাণী সামৰে।"
+      "as": "2010 আইনে ন্যাস্যাধিকৰণ সৃষ্টি কৰিলে, সেয়ে ই পৰিৱেশ গোচৰ শুনে। বাকী আইনে মান, অৰণ্য আৰু বন্যপ্ৰাণী সামৰে।"
     }
   },
   {
@@ -9253,25 +9253,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 324",
-        "as": "অনুচ্ছেদ ৩২৪"
+        "as": "অনুচ্ছেদ 324"
       },
       {
         "en": "Article 356",
-        "as": "অনুচ্ছেদ ৩৫৬"
+        "as": "অনুচ্ছেদ 356"
       },
       {
         "en": "Article 263",
-        "as": "অনুচ্ছেদ ২৬৩"
+        "as": "অনুচ্ছেদ 263"
       },
       {
         "en": "Article 280",
-        "as": "অনুচ্ছেদ ২৮০"
+        "as": "অনুচ্ছেদ 280"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The article empowers the President to set it up, which is why it is constitutional. Articles 280, 324 and 356 cover finance, elections and President's rule.",
-      "as": "অনুচ্ছেদে ৰাষ্ট্ৰপতিক ইয়াক গঠন কৰাৰ ক্ষমতা দিয়ে, সেয়ে ই সংবিধানিক। ২৮০, ৩২৪ আৰু ৩৫৬ বিত্ত, নিৰ্বাচন আৰু ৰাষ্ট্ৰপতি শাসন সামৰে।"
+      "as": "অনুচ্ছেদে ৰাষ্ট্ৰপতিক ইয়াক গঠন কৰাৰ ক্ষমতা দিয়ে, সেয়ে ই সংবিধানিক। 280, 324 আৰু 356 বিত্ত, নিৰ্বাচন আৰু ৰাষ্ট্ৰপতি শাসন সামৰে।"
     }
   },
   {
@@ -9284,25 +9284,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 242",
-        "as": "অন্নুচ্ছেদ ২৪২"
+        "as": "অন্নুচ্ছেদ 242"
       },
       {
         "en": "Article 239",
-        "as": "অনুচ্ছেদ ২৩৯"
+        "as": "অনুচ্ছেদ 239"
       },
       {
         "en": "Article 240",
-        "as": "অনুচ্ছেদ ২৪০"
+        "as": "অনুচ্ছেদ 240"
       },
       {
         "en": "Article 241",
-        "as": "অনুচ্ছেদ ২৪১"
+        "as": "অনুচ্ছেদ 241"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Article 239 provides the administration, which is why administrators are appointed. Articles 240, 241 and 242 cover regulations, High Courts and Coorg.",
-      "as": "২৩৯ এ প্ৰশাসনৰ ব্যৱস্থা কৰে, সেয়ে প্ৰশাসক নিযুক্ত হয়। ২৪০, ২৪১ আৰু ২৪২ বিধি, উচ্চ ন্যায়ালয় আৰু কুৰ্গ সামৰে।"
+      "as": "239 এ প্ৰশাসনৰ ব্যৱস্থা কৰে, সেয়ে প্ৰশাসক নিযুক্ত হয়। 240, 241 আৰু 242 বিধি, উচ্চ ন্যায়ালয় আৰু কুৰ্গ সামৰে।"
     }
   },
   {
@@ -9315,25 +9315,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 240",
-        "as": "অনুচ্ছেদ ২৪০"
+        "as": "অনুচ্ছেদ 240"
       },
       {
         "en": "Article 239",
-        "as": "অনুচ্ছেদ ২৩৯"
+        "as": "অনুচ্ছেদ 239"
       },
       {
         "en": "Article 123",
-        "as": "অনুচ্ছেদ ১২৩"
+        "as": "অনুচ্ছেদ 123"
       },
       {
         "en": "Article 356",
-        "as": "অনুচ্ছেদ ৩৫৬"
+        "as": "অনুচ্ছেদ 356"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Article 240 allows regulations, which is why some territories have them. Article 239 is administration, 123 ordinances and 356 President's rule.",
-      "as": "২৪০ এ বিধিৰ অনুমতি দিয়ে, সেয়ে কিছু ৰাজ্যত সেয়া আছে। ২৩৯ প্ৰশাসন, ১২৩ অধ্যাদেশ আৰু ৩৫৬ ৰাষ্ট্ৰপতি শাসন।"
+      "as": "240 এ বিধিৰ অনুমতি দিয়ে, সেয়ে কিছু ৰাজ্যত সেয়া আছে। 239 প্ৰশাসন, 123 অধ্যাদেশ আৰু 356 ৰাষ্ট্ৰপতি শাসন।"
     }
   },
   {
@@ -9408,25 +9408,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 161",
-        "as": "অনুচ্ছেদ ১৬১"
+        "as": "অনুচ্ছেদ 161"
       },
       {
         "en": "Article 153",
-        "as": "অনুচ্ছেদ ১৫৩"
+        "as": "অনুচ্ছেদ 153"
       },
       {
         "en": "Article 155",
-        "as": "অনুচ্ছেদ ১৫৫"
+        "as": "অনুচ্ছেদ 155"
       },
       {
         "en": "Article 156",
-        "as": "অনুচ্ছেদ ১৫৬"
+        "as": "অনুচ্ছেদ 156"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Article 153 provides the office, which is why one Governor may serve more states. Article 155 is appointment, 156 tenure and 161 pardons.",
-      "as": "১৫৩ এ পদৰ ব্যৱস্থা কৰে, সেয়ে এজন ৰাজ্যপালে বেছি ৰাজ্যত কাম কৰিব পাৰে। ১৫৫ নিয়োগ, ১৫৬ কাৰ্যকাল আৰু ১৬১ ক্ষমাদান।"
+      "as": "153 এ পদৰ ব্যৱস্থা কৰে, সেয়ে এজন ৰাজ্যপালে বেছি ৰাজ্যত কাম কৰিব পাৰে। 155 নিয়োগ, 156 কাৰ্যকাল আৰু 161 ক্ষমাদান।"
     }
   },
   {
@@ -9439,25 +9439,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 153",
-        "as": "অনুচ্ছেদ ১৫৩"
+        "as": "অনুচ্ছেদ 153"
       },
       {
         "en": "Article 155",
-        "as": "অনুচ্ছেদ ১৫৫"
+        "as": "অনুচ্ছেদ 155"
       },
       {
         "en": "Article 213",
-        "as": "অনুচ্ছেদ ২১৩"
+        "as": "অনুচ্ছেদ 213"
       },
       {
         "en": "Article 356",
-        "as": "অনুচ্ছেদ ৩৫৬"
+        "as": "অনুচ্ছেদ 356"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The article permits it, which is why some Governors serve more than one state. Article 155 is appointment, 213 ordinances and 356 President's rule.",
-      "as": "অনুচ্ছেদে ইয়াৰ অনুমতি দিয়ে, সেয়ে কিছু ৰাজ্যপালে এটাতকৈ বেছি ৰাজ্যত কাম কৰে। ১৫৫ নিয়োগ, ২১৩ অধ্যাদেশ আৰু ৩৫৬ ৰাষ্ট্ৰপতি শাসন।"
+      "as": "অনুচ্ছেদে ইয়াৰ অনুমতি দিয়ে, সেয়ে কিছু ৰাজ্যপালে এটাতকৈ বেছি ৰাজ্যত কাম কৰে। 155 নিয়োগ, 213 অধ্যাদেশ আৰু 356 ৰাষ্ট্ৰপতি শাসন।"
     }
   },
   {
@@ -9501,25 +9501,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 165",
-        "as": "অনুচ্ছেদ ১৬৫"
+        "as": "অনুচ্ছেদ 165"
       },
       {
         "en": "Article 167",
-        "as": "অনুচ্ছেদ ১৬৭"
+        "as": "অনুচ্ছেদ 167"
       },
       {
         "en": "Article 163",
-        "as": "অনুচ্ছেদ ১৬৩"
+        "as": "অনুচ্ছেদ 163"
       },
       {
         "en": "Article 164",
-        "as": "অনুচ্ছেদ ১৬৪"
+        "as": "অনুচ্ছেদ 164"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Article 163 provides the council, which is why it advises the Governor. Article 164 is appointment, 165 the Advocate General and 167 duties of the Chief Minister.",
-      "as": "১৬৩ এ পৰিষদৰ ব্যৱস্থা কৰে, সেয়ে ই ৰাজ্যপালক পৰামৰ্শ দিয়ে। ১৬৪ নিয়োগ, ১৬৫ এডভোকেট জেনেৰেল আৰু ১৬৭ মুখ্যমন্ত্ৰীৰ কৰ্তব্য।"
+      "as": "163 এ পৰিষদৰ ব্যৱস্থা কৰে, সেয়ে ই ৰাজ্যপালক পৰামৰ্শ দিয়ে। 164 নিয়োগ, 165 এডভোকেট জেনেৰেল আৰু 167 মুখ্যমন্ত্ৰীৰ কৰ্তব্য।"
     }
   },
   {
@@ -9532,25 +9532,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 168",
-        "as": "অনুচ্ছেদ ১৬৮"
+        "as": "অনুচ্ছেদ 168"
       },
       {
         "en": "Article 164",
-        "as": "অনুচ্ছেদ ১৬৪"
+        "as": "অনুচ্ছেদ 164"
       },
       {
         "en": "Article 163",
-        "as": "অনুচ্ছেদ ১৬৩"
+        "as": "অনুচ্ছেদ 163"
       },
       {
         "en": "Article 165",
-        "as": "অনুচ্ছেদ ১৬৫"
+        "as": "অনুচ্ছেদ 165"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Article 164 covers appointment, which is why the Governor acts on it. Article 163 is the council, 165 the Advocate General and 168 legislatures.",
-      "as": "১৬৪ এ নিয়োগ সামৰে, সেয়ে ৰাজ্যপালে ইয়াৰ ওপৰত কাৰ্য কৰে। ১৬৩ পৰিষদ, ১৬৫ এডভোকেট জেনেৰেল আৰু ১৬৮ বিধানসভা।"
+      "as": "164 এ নিয়োগ সামৰে, সেয়ে ৰাজ্যপালে ইয়াৰ ওপৰত কাৰ্য কৰে। 163 পৰিষদ, 165 এডভোকেট জেনেৰেল আৰু 168 বিধানসভা।"
     }
   },
   {
@@ -9625,25 +9625,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "42nd Amendment 1976",
-        "as": "১৯৭৬ চনৰ ৪২ সংখ্যক সংশোধনীয়ে"
+        "as": "1976 চনৰ 42 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "61st Amendment 1988",
-        "as": "১৯৮৮ চনৰ ৬১ সংখ্যক সংশোধনীয়ে"
+        "as": "1988 চনৰ 61 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "73rd Amendment 1992",
-        "as": "১৯৯২ চনৰ ৭৩ সংখ্যক সংশোধনীয়ে"
+        "as": "1992 চনৰ 73 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "74th Amendment 1992",
-        "as": "১৯৯২ চনৰ ৭৪ সংখ্যক সংশোধনীয়ে"
+        "as": "1992 চনৰ 74 সংখ্যক সংশোধনীয়ে"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The amendment added Part IX, which is why panchayats are constitutional bodies. The 74th covers municipalities, and the others dealt with different matters.",
-      "as": "সংশোধনীয়ে নবম ভাগ যোগ কৰিলে, সেয়ে পঞ্চায়ত সংবিধানিক সংস্থা। ৭৪ পৌৰসভা সামৰে, আৰু বাকীয়ে বেলেগ বিষয় সামৰিছিল।"
+      "as": "সংশোধনীয়ে নবম ভাগ যোগ কৰিলে, সেয়ে পঞ্চায়ত সংবিধানিক সংস্থা। 74 পৌৰসভা সামৰে, আৰু বাকীয়ে বেলেগ বিষয় সামৰিছিল।"
     }
   },
   {
@@ -9780,25 +9780,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 324",
-        "as": "অনুচ্ছেদ ৩২৪"
+        "as": "অনুচ্ছেদ 324"
       },
       {
         "en": "Article 243I",
-        "as": "অনুচ্ছেদ ২৪৩আই"
+        "as": "অনুচ্ছেদ 243আই"
       },
       {
         "en": "Article 280",
-        "as": "অনুচ্ছেদ ২৮০"
+        "as": "অনুচ্ছেদ 280"
       },
       {
         "en": "Article 243Y",
-        "as": "অনুচ্ছেদ ২৪৩ৱাই"
+        "as": "অনুচ্ছেদ 243ৱাই"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Article 243I covers panchayats, which is why states set up such commissions. Article 243Y is for municipalities, 280 the Union commission and 324 elections.",
-      "as": "২৪৩আই পঞ্চায়ত সামৰে, সেয়ে ৰাজ্যই এনে আয়োগ গঠন কৰে। ২৪৩ৱাই পৌৰসভা, ২৮০ সংঘ আয়োগ আৰু ৩২৪ নিৰ্বাচন।"
+      "as": "243আই পঞ্চায়ত সামৰে, সেয়ে ৰাজ্যই এনে আয়োগ গঠন কৰে। 243ৱাই পৌৰসভা, 280 সংঘ আয়োগ আৰু 324 নিৰ্বাচন।"
     }
   },
   {
@@ -9811,25 +9811,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 243ZD",
-        "as": "অনুচ্ছেদ ২৪৩জেড"
+        "as": "অনুচ্ছেদ 243জেড"
       },
       {
         "en": "Article 243I",
-        "as": "অনুচ্ছেদ ২৪৩আই"
+        "as": "অনুচ্ছেদ 243আই"
       },
       {
         "en": "Article 243W",
-        "as": "অনুচ্ছেদ ২৪৩ডব্লিউ"
+        "as": "অনুচ্ছেদ 243ডব্লিউ"
       },
       {
         "en": "Article 243ZG",
-        "as": "অনুচ্ছেদ ২৪৩জেডজি"
+        "as": "অনুচ্ছেদ 243জেডজি"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Article 243ZD provides it, which is why districts prepare plans. Article 243I is the finance commission, 243W municipal powers and 243ZG bar to court interference.",
-      "as": "২৪৩জেড এ ইয়াৰ ব্যৱস্থা কৰে, সেয়ে জিলাই পৰিকল্পনা প্ৰস্তুত কৰে। ২৪৩আই বিত্ত আয়োগ, ২৪৩ডব্লিউ পৌৰ ক্ষমতা আৰু ২৪৩জেডজি ন্যায়ালয় হস্তক্ষেপ নিষেধ।"
+      "as": "243জেড এ ইয়াৰ ব্যৱস্থা কৰে, সেয়ে জিলাই পৰিকল্পনা প্ৰস্তুত কৰে। 243আই বিত্ত আয়োগ, 243ডব্লিউ পৌৰ ক্ষমতা আৰু 243জেডজি ন্যায়ালয় হস্তক্ষেপ নিষেধ।"
     }
   },
   {
@@ -9842,25 +9842,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 243ZD",
-        "as": "অনুচ্ছেদ ২৪৩জেড"
+        "as": "অনুচ্ছেদ 243জেড"
       },
       {
         "en": "Article 243W",
-        "as": "অনুচ্ছেদ ২৪৩ডব্লিউ"
+        "as": "অনুচ্ছেদ 243ডব্লিউ"
       },
       {
         "en": "Article 243I",
-        "as": "অনুচ্ছেদ ২৪৩আই"
+        "as": "অনুচ্ছেদ 243আই"
       },
       {
         "en": "Article 243ZE",
-        "as": "অনুচ্ছেদ ২৪৩জেডই"
+        "as": "অনুচ্ছেদ 243জেডই"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Article 243ZE covers metropolitan areas, which is why big cities have such committees. Article 243ZD is district planning, and 243W and 243I cover municipal powers and finance.",
-      "as": "২৪৩জেডই মহানগৰ অঞ্চল সামৰে, সেয়ে ডাঙৰ চহৰত এনে সমিতি আছে। ২৪৩জেড জিলা পৰিকল্পনা, আৰু ২৪৩ডব্লিউ তথা ২৪৩আই পৌৰ ক্ষমতা আৰু বিত্ত।"
+      "as": "243জেডই মহানগৰ অঞ্চল সামৰে, সেয়ে ডাঙৰ চহৰত এনে সমিতি আছে। 243জেড জিলা পৰিকল্পনা, আৰু 243ডব্লিউ তথা 243আই পৌৰ ক্ষমতা আৰু বিত্ত।"
     }
   },
   {
@@ -9891,7 +9891,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "The schedule lists twenty nine panchayat subjects, which is why the 73rd Amendment matters. Municipal subjects are in the Twelfth, and the other options are different.",
-      "as": "অনুসূচীয়ে ঊনত্ৰিশ পঞ্চায়ত বিষয় তালিকাভুক্ত কৰে, সেয়ে ৭৩ সংশোধনী গুৰুত্বপূৰ্ণ। পৌৰ বিষয় দ্বাদশত, আৰু বাকী বিকল্প বেলেগ।"
+      "as": "অনুসূচীয়ে ঊনত্ৰিশ পঞ্চায়ত বিষয় তালিকাভুক্ত কৰে, সেয়ে 73 সংশোধনী গুৰুত্বপূৰ্ণ। পৌৰ বিষয় দ্বাদশত, আৰু বাকী বিকল্প বেলেগ।"
     }
   },
   {
@@ -9922,7 +9922,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "The schedule lists eighteen municipal subjects, which is why the 74th Amendment matters. Panchayat subjects are in the Eleventh, and the other options differ.",
-      "as": "অনুসূচীয়ে আঠৰ পৌৰ বিষয় তালিকাভুক্ত কৰে, সেয়ে ৭৪ সংশোধনী গুৰুত্বপূৰ্ণ। পঞ্চায়ত বিষয় একাদশত, আৰু বাকী বিকল্প পৃথক।"
+      "as": "অনুসূচীয়ে আঠৰ পৌৰ বিষয় তালিকাভুক্ত কৰে, সেয়ে 74 সংশোধনী গুৰুত্বপূৰ্ণ। পঞ্চায়ত বিষয় একাদশত, আৰু বাকী বিকল্প পৃথক।"
     }
   },
   {
@@ -9966,25 +9966,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 136",
-        "as": "অনুচ্ছেদ ১৩৬"
+        "as": "অনুচ্ছেদ 136"
       },
       {
         "en": "Article 141",
-        "as": "অনুচ্ছেদ ১৪১"
+        "as": "অনুচ্ছেদ 141"
       },
       {
         "en": "Article 142",
-        "as": "অনুচ্ছেদ ১৪২"
+        "as": "অনুচ্ছেদ 142"
       },
       {
         "en": "Article 139A",
-        "as": "অনুচ্ছেদ ১৩৯ক"
+        "as": "অনুচ্ছেদ 139ক"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Article 139A allows transfer, which is why related cases are consolidated. Article 136 is special leave, 141 precedent and 142 complete justice.",
-      "as": "১৩৯ক এ স্থানান্তৰৰ অনুমতি দিয়ে, সেয়ে সম্পৰ্কিত গোচৰ একত্ৰ কৰা হয়। ১৩৬ বিশেষ অনুমতি, ১৪১ নজিৰ আৰু ১৪২ সম্পূৰ্ণ ন্যায়।"
+      "as": "139ক এ স্থানান্তৰৰ অনুমতি দিয়ে, সেয়ে সম্পৰ্কিত গোচৰ একত্ৰ কৰা হয়। 136 বিশেষ অনুমতি, 141 নজিৰ আৰু 142 সম্পূৰ্ণ ন্যায়।"
     }
   },
   {
@@ -9997,25 +9997,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 143",
-        "as": "অনুচ্ছেদ ১৪৩"
+        "as": "অনুচ্ছেদ 143"
       },
       {
         "en": "Article 32",
-        "as": "অনুচ্ছেদ ৩২"
+        "as": "অনুচ্ছেদ 32"
       },
       {
         "en": "Article 129",
-        "as": "অনুচ্ছেদ ১২৯"
+        "as": "অনুচ্ছেদ 129"
       },
       {
         "en": "Article 131",
-        "as": "অনুচ্ছেদ ১৩১"
+        "as": "অনুচ্ছেদ 131"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Article 129 makes the Court a court of record, which is why contempt jurisdiction exists. Articles 131, 143 and 32 cover disputes, advisory and writs.",
-      "as": "১২৯ এ ন্যায়ালয়ক অভিলেখ ন্যায়ালয় কৰে, সেয়ে অবমাননা অধিকাৰিতা আছে। ১৩১, ১৪৩ আৰু ৩২ বিবাদ, পৰামৰ্শ আৰু ৰিট সামৰে।"
+      "as": "129 এ ন্যায়ালয়ক অভিলেখ ন্যায়ালয় কৰে, সেয়ে অবমাননা অধিকাৰিতা আছে। 131, 143 আৰু 32 বিবাদ, পৰামৰ্শ আৰু ৰিট সামৰে।"
     }
   },
   {
@@ -10028,25 +10028,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 227",
-        "as": "অনুচ্ছেদ ২২৭"
+        "as": "অনুচ্ছেদ 227"
       },
       {
         "en": "Article 215",
-        "as": "অনুচ্ছেদ ২১৫"
+        "as": "অনুচ্ছেদ 215"
       },
       {
         "en": "Article 129",
-        "as": "অনুচ্ছেদ ১২৯"
+        "as": "অনুচ্ছেদ 129"
       },
       {
         "en": "Article 226",
-        "as": "অনুচ্ছেদ ২২৬"
+        "as": "অনুচ্ছেদ 226"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Article 215 gives that status, which is why contempt powers follow. Article 129 is the Supreme Court, 226 writs and 227 superintendence.",
-      "as": "২১৫ এ সেই মৰ্যাদা দিয়ে, সেয়ে অবমাননা ক্ষমতা আহে। ১২৯ উচ্চতম ন্যায়ালয়, ২২৬ ৰিট আৰু ২২৭ পৰ্যবেক্ষণ।"
+      "as": "215 এ সেই মৰ্যাদা দিয়ে, সেয়ে অবমাননা ক্ষমতা আহে। 129 উচ্চতম ন্যায়ালয়, 226 ৰিট আৰু 227 পৰ্যবেক্ষণ।"
     }
   },
   {
@@ -10059,25 +10059,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 227",
-        "as": "অনুচ্ছেদ ২২৭"
+        "as": "অনুচ্ছেদ 227"
       },
       {
         "en": "Article 226",
-        "as": "অনুচ্ছেদ ২২৬"
+        "as": "অনুচ্ছেদ 226"
       },
       {
         "en": "Article 235",
-        "as": "অনুচ্ছেদ ২৩৫"
+        "as": "অনুচ্ছেদ 235"
       },
       {
         "en": "Article 233",
-        "as": "অনুচ্ছেদ ২৩৩"
+        "as": "অনুচ্ছেদ 233"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Article 227 gives superintendence, which is why the High Court oversees tribunals and lower courts. Article 226 is writs, 235 control over district courts and 233 appointments.",
-      "as": "২২৭ এ পৰ্যবেক্ষণ দিয়ে, সেয়ে উচ্চ ন্যায়ালয়ে অধীনস্থ ন্যায়ালয় আৰু ন্যাস্যাধিকৰণ চোৱা-চিতা কৰে। ২২৬ ৰিট, ২৩৫ জিলা ন্যায়ালয় নিয়ন্ত্ৰণ আৰু ২৩৩ নিয়োগ।"
+      "as": "227 এ পৰ্যবেক্ষণ দিয়ে, সেয়ে উচ্চ ন্যায়ালয়ে অধীনস্থ ন্যায়ালয় আৰু ন্যাস্যাধিকৰণ চোৱা-চিতা কৰে। 226 ৰিট, 235 জিলা ন্যায়ালয় নিয়ন্ত্ৰণ আৰু 233 নিয়োগ।"
     }
   },
   {
@@ -10108,7 +10108,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "The High Court is consulted, which is why Article 233 matters for subordinate judiciary. The Supreme Court, Chief Minister and Commission are not consulted for this.",
-      "as": "উচ্চ ন্যায়ালয়ৰ লগত পৰামৰ্শ, সেয়ে ২৩৩ অধীনস্থ ন্যায়পালিকাৰ বাবে গুৰুত্বপূৰ্ণ। উচ্চতম ন্যায়ালয়, মুখ্যমন্ত্ৰী আৰু আয়োগৰ লগত পৰামৰ্শ নহয়।"
+      "as": "উচ্চ ন্যায়ালয়ৰ লগত পৰামৰ্শ, সেয়ে 233 অধীনস্থ ন্যায়পালিকাৰ বাবে গুৰুত্বপূৰ্ণ। উচ্চতম ন্যায়ালয়, মুখ্যমন্ত্ৰী আৰু আয়োগৰ লগত পৰামৰ্শ নহয়।"
     }
   },
   {
@@ -10170,7 +10170,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "Article 235 gives control to the High Court, which is why transfers and promotions are handled there. The Governor, Supreme Court and ministry do not exercise that control.",
-      "as": "২৩৫ এ নিয়ন্ত্ৰণ উচ্চ ন্যায়ালয়ক দিয়ে, সেয়ে বদলি আৰু পদোন্নতি তাত হয়। ৰাজ্যপাল, উচ্চতম ন্যায়ালয় আৰু মন্ত্ৰালয়ে সেই নিয়ন্ত্ৰণ নকৰে।"
+      "as": "235 এ নিয়ন্ত্ৰণ উচ্চ ন্যায়ালয়ক দিয়ে, সেয়ে বদলি আৰু পদোন্নতি তাত হয়। ৰাজ্যপাল, উচ্চতম ন্যায়ালয় আৰু মন্ত্ৰালয়ে সেই নিয়ন্ত্ৰণ নকৰে।"
     }
   },
   {
@@ -10209,7 +10209,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The Second Judges case 1993 established the",
-      "as": "দ্বিতীয় ন্যায়াধীশ গোচৰ ১৯৯৩ এ কাৰ ব্যৱস্থা প্ৰতিষ্ঠা কৰিলে"
+      "as": "দ্বিতীয় ন্যায়াধীশ গোচৰ 1993 এ কাৰ ব্যৱস্থা প্ৰতিষ্ঠা কৰিলে"
     },
     "options": [
       {
@@ -10232,7 +10232,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "The judgment created the collegium, which is why appointments follow that route. The basic structure came in 1973, and the other doctrines are different.",
-      "as": "ৰায়ে কলেজিয়াম সৃষ্টি কৰিলে, সেয়ে নিযুক্তি সেই পথেৰে হয়। মূল গাঁথনি ১৯৭৩ ত, আৰু বাকী মতবাদ বেলেগ।"
+      "as": "ৰায়ে কলেজিয়াম সৃষ্টি কৰিলে, সেয়ে নিযুক্তি সেই পথেৰে হয়। মূল গাঁথনি 1973 ত, আৰু বাকী মতবাদ বেলেগ।"
     }
   },
   {
@@ -10245,19 +10245,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2017",
-        "as": "২০১৭"
+        "as": "2017"
       },
       {
         "en": "2019",
-        "as": "২০১৯"
+        "as": "2019"
       },
       {
         "en": "2015",
-        "as": "২০১৫"
+        "as": "2015"
       },
       {
         "en": "2013",
-        "as": "২০১৩"
+        "as": "2013"
       }
     ],
     "correct": 2,
@@ -10338,25 +10338,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 132",
-        "as": "অনুচ্ছেদ ১৩২"
+        "as": "অনুচ্ছেদ 132"
       },
       {
         "en": "Article 133",
-        "as": "অনুচ্ছেদ ১৩৩"
+        "as": "অনুচ্ছেদ 133"
       },
       {
         "en": "Article 136",
-        "as": "অনুচ্ছেদ ১৩৬"
+        "as": "অনুচ্ছেদ 136"
       },
       {
         "en": "Article 134",
-        "as": "অনুচ্ছেদ ১৩৪"
+        "as": "অনুচ্ছেদ 134"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Article 134 covers criminal appeals, which is why death sentence cases go there. Articles 132 and 133 cover constitutional and civil appeals, and 136 is special leave.",
-      "as": "১৩৪ ফৌজদাৰী আপীল সামৰে, সেয়ে মৃত্যুদণ্ড গোচৰ তালৈ যায়। ১৩২ আৰু ১৩৩ সংবিধানিক তথা দেওয়ানি আপীল, আৰু ১৩৬ বিশেষ অনুমতি।"
+      "as": "134 ফৌজদাৰী আপীল সামৰে, সেয়ে মৃত্যুদণ্ড গোচৰ তালৈ যায়। 132 আৰু 133 সংবিধানিক তথা দেওয়ানি আপীল, আৰু 136 বিশেষ অনুমতি।"
     }
   },
   {
@@ -10369,25 +10369,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 136",
-        "as": "অনুচ্ছেদ ১৩৬"
+        "as": "অনুচ্ছেদ 136"
       },
       {
         "en": "Article 143",
-        "as": "অনুচ্ছেদ ১৪৩"
+        "as": "অনুচ্ছেদ 143"
       },
       {
         "en": "Article 132",
-        "as": "অনুচ্ছেদ ১৩২"
+        "as": "অনুচ্ছেদ 132"
       },
       {
         "en": "Article 134",
-        "as": "অনুচ্ছেদ ১৩৪"
+        "as": "অনুচ্ছেদ 134"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Article 132 covers constitutional interpretation, which is why substantial questions of law are needed. Articles 134, 136 and 143 cover criminal appeals, special leave and advisory opinions.",
-      "as": "১৩২ সংবিধানিক ব্যাখ্যা সামৰে, সেয়ে আইনৰ গুৰুত্বপূৰ্ণ প্ৰশ্ন লাগে। ১৩৪, ১৩৬ আৰু ১৪৩ ফৌজদাৰী আপীল, বিশেষ অনুমতি আৰু পৰামৰ্শ সামৰে।"
+      "as": "132 সংবিধানিক ব্যাখ্যা সামৰে, সেয়ে আইনৰ গুৰুত্বপূৰ্ণ প্ৰশ্ন লাগে। 134, 136 আৰু 143 ফৌজদাৰী আপীল, বিশেষ অনুমতি আৰু পৰামৰ্শ সামৰে।"
     }
   },
   {
@@ -10400,25 +10400,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 144",
-        "as": "অনুচ্ছেদ ১৪৪"
+        "as": "অনুচ্ছেদ 144"
       },
       {
         "en": "Article 137",
-        "as": "অনুচ্ছেদ ১৩৭"
+        "as": "অনুচ্ছেদ 137"
       },
       {
         "en": "Article 141",
-        "as": "অনুচ্ছেদ ১৪১"
+        "as": "অনুচ্ছেদ 141"
       },
       {
         "en": "Article 142",
-        "as": "অনুচ্ছেদ ১৪২"
+        "as": "অনুচ্ছেদ 142"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Article 137 allows review, which is why review petitions are filed. Articles 141, 142 and 144 cover precedent, complete justice and assistance.",
-      "as": "১৩৭ এ পুনৰীক্ষাৰ অনুমতি দিয়ে, সেয়ে পুনৰীক্ষা আবেদন দাখিল হয়। ১৪১, ১৪২ আৰু ১৪৪ নজিৰ, সম্পূৰ্ণ ন্যায় আৰু সহায় সামৰে।"
+      "as": "137 এ পুনৰীক্ষাৰ অনুমতি দিয়ে, সেয়ে পুনৰীক্ষা আবেদন দাখিল হয়। 141, 142 আৰু 144 নজিৰ, সম্পূৰ্ণ ন্যায় আৰু সহায় সামৰে।"
     }
   },
   {
@@ -10480,7 +10480,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "Federal disputes start there, which is why Article 131 matters. Private parties, companies and citizens use ordinary courts.",
-      "as": "সংঘীয় বিবাদ তাত আৰম্ভ, সেয়ে ১৩১ গুৰুত্বপূৰ্ণ। ব্যক্তিগত পক্ষ, কোম্পানী আৰু নাগৰিকে সাধাৰণ ন্যায়ালয় ব্যৱহাৰ কৰে।"
+      "as": "সংঘীয় বিবাদ তাত আৰম্ভ, সেয়ে 131 গুৰুত্বপূৰ্ণ। ব্যক্তিগত পক্ষ, কোম্পানী আৰু নাগৰিকে সাধাৰণ ন্যায়ালয় ব্যৱহাৰ কৰে।"
     }
   },
   {
@@ -10488,7 +10488,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The Supreme Court has held that Article 32 cannot be",
-      "as": "অনুচ্ছেদ ৩২ কাৰ বাহিৰে স্থগিত কৰিব নোৱাৰি বুলি উচ্চতম ন্যায়ালয়ে ৰায় দিছিল"
+      "as": "অনুচ্ছেদ 32 কাৰ বাহিৰে স্থগিত কৰিব নোৱাৰি বুলি উচ্চতম ন্যায়ালয়ে ৰায় দিছিল"
     },
     "options": [
       {
@@ -10519,7 +10519,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The writ jurisdiction of the Supreme Court under Article 32 extends to",
-      "as": "অনুচ্ছেদ ৩২ ৰ অধীন ৰিট অধিকাৰিতা কাৰ ওপৰত বিস্তৃত"
+      "as": "অনুচ্ছেদ 32 ৰ অধীন ৰিট অধিকাৰিতা কাৰ ওপৰত বিস্তৃত"
     },
     "options": [
       {
@@ -10542,7 +10542,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "Article 32 is narrower than Article 226, which is why ordinary rights go to the High Court. All legal rights, tax only and criminal only are wrong.",
-      "as": "৩২ ২২৬ তকৈ সংকীৰ্ণ, সেয়ে সাধাৰণ অধিকাৰ উচ্চ ন্যায়ালয়লৈ যায়। সকলো আইনিক, কেৱল কৰ আৰু কেৱল ফৌজদাৰী ভুল।"
+      "as": "32 226 তকৈ সংকীৰ্ণ, সেয়ে সাধাৰণ অধিকাৰ উচ্চ ন্যায়ালয়লৈ যায়। সকলো আইনিক, কেৱল কৰ আৰু কেৱল ফৌজদাৰী ভুল।"
     }
   },
   {
@@ -10604,7 +10604,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "State commissions are provided, which is why Article 315 covers both. Districts, municipalities and panchayats do not have such commissions.",
-      "as": "ৰাজ্য আয়োগৰ ব্যৱস্থা, সেয়ে ৩১৫ দুয়ো সামৰে। জিলা, পৌৰসভা আৰু পঞ্চায়তত এনে আয়োগ নাই।"
+      "as": "ৰাজ্য আয়োগৰ ব্যৱস্থা, সেয়ে 315 দুয়ো সামৰে। জিলা, পৌৰসভা আৰু পঞ্চায়তত এনে আয়োগ নাই।"
     }
   },
   {
@@ -10927,25 +10927,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 356",
-        "as": "অনুচ্ছেদ ৩৫৬"
+        "as": "অনুচ্ছেদ 356"
       },
       {
         "en": "Article 352",
-        "as": "অনুচ্ছেদ ৩৫২"
+        "as": "অনুচ্ছেদ 352"
       },
       {
         "en": "Article 360",
-        "as": "অন্নুচ্ছেদ ৩৬০"
+        "as": "অন্নুচ্ছেদ 360"
       },
       {
         "en": "Article 365",
-        "as": "অনুচ্ছেদ ৩৬৫"
+        "as": "অনুচ্ছেদ 365"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Article 356 allows it, which is why President's rule follows. Articles 352, 360 and 365 cover national emergency, financial emergency and failure to comply with Union directions.",
-      "as": "৩৫৬ এ অনুমতি দিয়ে, সেয়ে ৰাষ্ট্ৰপতি শাসন আহে। ৩৫২, ৩৬০ আৰু ৩৬৫ ৰাষ্ট্ৰীয় জৰুৰীকাল, আৰ্থিক জৰুৰীকাল আৰু সংঘ নিৰ্দেশনা পালন বিফলতা সামৰে।"
+      "as": "356 এ অনুমতি দিয়ে, সেয়ে ৰাষ্ট্ৰপতি শাসন আহে। 352, 360 আৰু 365 ৰাষ্ট্ৰীয় জৰুৰীকাল, আৰ্থিক জৰুৰীকাল আৰু সংঘ নিৰ্দেশনা পালন বিফলতা সামৰে।"
     }
   },
   {
@@ -11121,7 +11121,7 @@ module.exports = { questions: [
       },
       {
         "en": "the right to life and personal liberty under Article 21",
-        "as": "অনুচ্ছেদ ২১ ৰ অধীন জীৱন আৰু ব্যক্তিগত স্বাধীনতাৰ অধিকাৰ"
+        "as": "অনুচ্ছেদ 21 ৰ অধীন জীৱন আৰু ব্যক্তিগত স্বাধীনতাৰ অধিকাৰ"
       },
       {
         "en": "the right to freedom of speech",
@@ -11131,7 +11131,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "Article 21 is protected by the 44th Amendment, which is why it survives. Speech, assembly and movement can be restricted.",
-      "as": "২১ ৪৪ সংশোধনীয়ে সুৰক্ষা দিয়ে, সেয়ে ই ৰৈ যায়। বাক, সভা আৰু চলাচল সীমিত কৰিব পাৰি।"
+      "as": "21 44 সংশোধনীয়ে সুৰক্ষা দিয়ে, সেয়ে ই ৰৈ যায়। বাক, সভা আৰু চলাচল সীমিত কৰিব পাৰি।"
     }
   },
   {
@@ -11139,7 +11139,7 @@ module.exports = { questions: [
     "leaf": "polity",
     "q": {
       "en": "The 44th Amendment provided that a national emergency can be proclaimed only on the ground of",
-      "as": "৪৪ সংশোধনীয়ে নিৰ্ধাৰণ কৰিলে জৰুৰীকাল ঘোষণা কেৱল কাৰ ভিত্তিত হব"
+      "as": "44 সংশোধনীয়ে নিৰ্ধাৰণ কৰিলে জৰুৰীকাল ঘোষণা কেৱল কাৰ ভিত্তিত হব"
     },
     "options": [
       {
@@ -11175,25 +11175,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 358 and Article 359",
-        "as": "অনুচ্ছেদ ৩৫৮ আৰু ৩৫৯"
+        "as": "অনুচ্ছেদ 358 আৰু 359"
       },
       {
         "en": "Article 352 only",
-        "as": "কেৱল অনুচ্ছেদ ৩৫২"
+        "as": "কেৱল অনুচ্ছেদ 352"
       },
       {
         "en": "Article 356",
-        "as": "অনুচ্ছেদ ৩৫৬"
+        "as": "অনুচ্ছেদ 356"
       },
       {
         "en": "Article 360",
-        "as": "অন্নুচ্ছেদ ৩৬০"
+        "as": "অন্নুচ্ছেদ 360"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Two articles operate, which is why the scope of suspension differs. Article 352 is the proclamation, and 356 and 360 are other emergencies.",
-      "as": "দুটা অনুচ্ছেদ কাম কৰে, সেয়ে স্থগিতৰ পৰিসৰ পৃথক। ৩৫২ ঘোষণা, আৰু ৩৫৬ তথা ৩৬০ আন জৰুৰীকাল।"
+      "as": "দুটা অনুচ্ছেদ কাম কৰে, সেয়ে স্থগিতৰ পৰিসৰ পৃথক। 352 ঘোষণা, আৰু 356 তথা 360 আন জৰুৰীকাল।"
     }
   },
   {
@@ -11206,25 +11206,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 74",
-        "as": "অনুচ্ছেদ ৭৪"
+        "as": "অনুচ্ছেদ 74"
       },
       {
         "en": "Article 75",
-        "as": "অনুচ্ছেদ ৭৫"
+        "as": "অনুচ্ছেদ 75"
       },
       {
         "en": "Article 76",
-        "as": "অনুচ্ছেদ ৭৬"
+        "as": "অনুচ্ছেদ 76"
       },
       {
         "en": "Article 78",
-        "as": "অনুচ্ছেদ ৭৮"
+        "as": "অনুচ্ছেদ 78"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Article 78 makes the Prime Minister the channel, which is why the duty is on him. Article 74 is the council, 75 appointments and 76 the Attorney General.",
-      "as": "৭৮ এ প্ৰধানমন্ত্ৰীক মাধ্যম কৰে, সেয়ে কৰ্তব্য তেওঁৰ ওপৰত। ৭৪ পৰিষদ, ৭৫ নিয়োগ আৰু ৭৬ এটৰ্নি জেনেৰেল।"
+      "as": "78 এ প্ৰধানমন্ত্ৰীক মাধ্যম কৰে, সেয়ে কৰ্তব্য তেওঁৰ ওপৰত। 74 পৰিষদ, 75 নিয়োগ আৰু 76 এটৰ্নি জেনেৰেল।"
     }
   },
   {
@@ -11237,25 +11237,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 78",
-        "as": "অনুচ্ছেদ ৭৮"
+        "as": "অনুচ্ছেদ 78"
       },
       {
         "en": "Article 79",
-        "as": "অনুচ্ছেদ ৭৯"
+        "as": "অনুচ্ছেদ 79"
       },
       {
         "en": "Article 74",
-        "as": "অনুচ্ছেদ ৭৪"
+        "as": "অনুচ্ছেদ 74"
       },
       {
         "en": "Article 75",
-        "as": "অনুচ্ছেদ ৭৫"
+        "as": "অনুচ্ছেদ 75"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Article 74 contains the duty, which is why the advice is binding after the 42nd Amendment. Article 75 is appointments, 78 information and 79 Parliament's constitution.",
-      "as": "৭৪ ত কৰ্তব্য, সেয়ে ৪২ সংশোধনীৰ পিছত পৰামৰ্শ বাধ্যতামূলক। ৭৫ নিয়োগ, ৭৮ তথ্য আৰু ৭৯ সংসদৰ গঠন।"
+      "as": "74 ত কৰ্তব্য, সেয়ে 42 সংশোধনীৰ পিছত পৰামৰ্শ বাধ্যতামূলক। 75 নিয়োগ, 78 তথ্য আৰু 79 সংসদৰ গঠন।"
     }
   },
   {
@@ -11671,25 +11671,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 240",
-        "as": "অনুচ্ছেদ ২৪০"
+        "as": "অনুচ্ছেদ 240"
       },
       {
         "en": "Article 239",
-        "as": "অনুচ্ছেদ ২৩৯"
+        "as": "অনুচ্ছেদ 239"
       },
       {
         "en": "Article 123",
-        "as": "অনুচ্ছেদ ১২৩"
+        "as": "অনুচ্ছেদ 123"
       },
       {
         "en": "Article 243",
-        "as": "অনুচ্ছেদ ২৪৩"
+        "as": "অনুচ্ছেদ 243"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Article 240 allows regulations, which is why some territories are governed by them. Article 239 is administration, 123 ordinances and 243 panchayats.",
-      "as": "২৪০ এ বিধিৰ অনুমতি দিয়ে, সেয়ে কিছু ৰাজ্য ইয়াৰ দ্বাৰা পৰিচালিত। ২৩৯ প্ৰশাসন, ১২৩ অধ্যাদেশ আৰু ২৪৩ পঞ্চায়ত।"
+      "as": "240 এ বিধিৰ অনুমতি দিয়ে, সেয়ে কিছু ৰাজ্য ইয়াৰ দ্বাৰা পৰিচালিত। 239 প্ৰশাসন, 123 অধ্যাদেশ আৰু 243 পঞ্চায়ত।"
     }
   },
   {
@@ -11702,25 +11702,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 131",
-        "as": "অনুচ্ছেদ ১৩১"
+        "as": "অনুচ্ছেদ 131"
       },
       {
         "en": "Article 136",
-        "as": "অনুচ্ছেদ ১৩৬"
+        "as": "অনুচ্ছেদ 136"
       },
       {
         "en": "Article 142",
-        "as": "অনুচ্ছেদ ১৪২"
+        "as": "অনুচ্ছেদ 142"
       },
       {
         "en": "Article 143",
-        "as": "অনুচ্ছেদ ১৪৩"
+        "as": "অনুচ্ছেদ 143"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Article 143 is the advisory route, which is why the opinion is not binding. Articles 131, 136 and 142 cover disputes, special leave and complete justice.",
-      "as": "১৪৩ পৰামৰ্শ পথ, সেয়ে মত বাধ্যতামূলক নহয়। ১৩১, ১৩৬ আৰু ১৪২ বিবাদ, বিশেষ অনুমতি আৰু সম্পূৰ্ণ ন্যায় সামৰে।"
+      "as": "143 পৰামৰ্শ পথ, সেয়ে মত বাধ্যতামূলক নহয়। 131, 136 আৰু 142 বিবাদ, বিশেষ অনুমতি আৰু সম্পূৰ্ণ ন্যায় সামৰে।"
     }
   },
   {

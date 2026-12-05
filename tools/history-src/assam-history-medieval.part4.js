@@ -37,7 +37,7 @@ module.exports = [
  ],
  [
   "Which Ahom prince, born in 1840 to Kameswar Singha, later became a claimant to the throne?",
-  "১৮৪০ চনত কমেশ্বৰ সিংহৰ পুত্ৰ হিচাপে জন্ম লোৱা কোন অহোম ৰাজপুত্ৰই পিছত সিংহাসনৰ দাবীদাৰ হৈছিল?",
+  "1840 চনত কমেশ্বৰ সিংহৰ পুত্ৰ হিচাপে জন্ম লোৱা কোন অহোম ৰাজপুত্ৰই পিছত সিংহাসনৰ দাবীদাৰ হৈছিল?",
   [
    "Kandarpeswar Singha",
    "কন্দৰ্পেশ্বৰ সিংহ",
@@ -50,7 +50,7 @@ module.exports = [
   ],
   0,
   "Kandarpeswar Singha, son of Kameswar Singha, was born in 1840 and became a claimant after the annexation.",
-  "কমেশ্বৰ সিংহৰ পুত্ৰ কন্দৰ্পেশ্বৰ সিংহ ১৮৪০ চনত জন্মগ্ৰহণ কৰিছিল আৰু সংযুক্তিৰ পিছত সিংহাসনৰ দাবীদাৰ হৈছিল।"
+  "কমেশ্বৰ সিংহৰ পুত্ৰ কন্দৰ্পেশ্বৰ সিংহ 1840 চনত জন্মগ্ৰহণ কৰিছিল আৰু সংযুক্তিৰ পিছত সিংহাসনৰ দাবীদাৰ হৈছিল।"
  ],
  [
   "Who was the Ahom king during the first Burmese invasion of Assam?",
@@ -152,7 +152,7 @@ module.exports = [
   ],
   0,
   "The Battle of Itakhuli (1682) was fought between the Ahoms and the Mughals, ending Mughal rule in Kamrup.",
-  "ইটাখুলিৰ যুদ্ধ (১৬৮২) আহোম আৰু মোগলৰ মাজত হৈছিল, কামৰূপত মোগল শাসন অন্ত কৰি।"
+  "ইটাখুলিৰ যুদ্ধ (1682) আহোম আৰু মোগলৰ মাজত হৈছিল, কামৰূপত মোগল শাসন অন্ত কৰি।"
  ],
  [
   "Which Ahom king's forces recaptured Guwahati from the Mughals?",

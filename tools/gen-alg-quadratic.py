@@ -125,7 +125,7 @@ for x, y in [(12, 8), (15, 10), (20, 5)]:
         f"দুটা সংখ্যাৰ পাৰ্থক্য {as_num(D)} আৰু যোগফল {as_num(S)}। ডাঙৰ সংখ্যাটো নিৰ্ণয় কৰা।",
         x, [y, S, D, x + 1],
         f"Larger = (sum + difference)/2 = ({S}+{D})/2 = {x}.",
-        f"ডাঙৰ = ({as_num(S)}+{as_num(D)})/২ = {as_num(x)}।")
+        f"ডাঙৰ = ({as_num(S)}+{as_num(D)})/2 = {as_num(x)}।")
 
 # 12. equation from x + 1/x
 for k in [3, 4, 5, 6]:

@@ -71,7 +71,7 @@ DATA2 = [
       ("No, plastic bags are light.", "নহয়, প্লাষ্টিকৰ মোনা পাতল।", False),
       ("No, shopkeepers will be unhappy.", "নহয়, দোকানীয়ে অসন্তুষ্ট হ'ব।", False)]),
     ("Should social media be banned for children below 13?",
-     "১৩ বছৰৰ তলৰ শিশুৰ বাবে ছ'চিয়েল মিডিয়া নিষিদ্ধ কৰা উচিতনে?",
+     "13 বছৰৰ তলৰ শিশুৰ বাবে ছ'চিয়েল মিডিয়া নিষিদ্ধ কৰা উচিতনে?",
      [("Yes, it harms their mental health.", "হয়, ই তেওঁলোকৰ মানসিক স্বাস্থ্যৰ ক্ষতি কৰে।", True),
       ("Yes, they may be exposed to harmful content.", "হয়, তেওঁলোকে ক্ষতিকৰ বিষয়বস্তুৰ সন্মুখীন হ'ব পাৰে।", True),
       ("No, children like watching videos.", "নহয়, শিশুৱে ভিডিঅ' চাবলৈ ভাল পায়।", False),

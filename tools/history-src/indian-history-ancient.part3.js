@@ -16,7 +16,7 @@ module.exports = [
   ],
   0,
   "Chandragupta Maurya founded the Mauryan Empire around 321 BCE.",
-  "চন্দ্ৰগুপ্ত মৌৰ্যই প্ৰায় ৩২১ খ্ৰীষ্টপূৰ্বত মৌৰ্য সাম্ৰাজ্য প্ৰতিষ্ঠা কৰিছিল।"
+  "চন্দ্ৰগুপ্ত মৌৰ্যই প্ৰায় 321 খ্ৰীষ্টপূৰ্বত মৌৰ্য সাম্ৰাজ্য প্ৰতিষ্ঠা কৰিছিল।"
  ],
  [
   "Who was the chief advisor of Chandragupta Maurya?",
@@ -142,17 +142,17 @@ module.exports = [
   "কলিঙ্গ যুদ্ধ কিমান চনত হৈছিল?",
   [
    "261 BCE",
-   "২৬১ খ্ৰীষ্টপূৰ্ব",
+   "261 খ্ৰীষ্টপূৰ্ব",
    "321 BCE",
-   "৩২১ খ্ৰীষ্টপূৰ্ব",
+   "321 খ্ৰীষ্টপূৰ্ব",
    "232 BCE",
-   "২৩২ খ্ৰীষ্টপূৰ্ব",
+   "232 খ্ৰীষ্টপূৰ্ব",
    "185 BCE",
-   "১৮৫ খ্ৰীষ্টপূৰ্ব"
+   "185 খ্ৰীষ্টপূৰ্ব"
   ],
   0,
   "The Kalinga war took place in about 261 BCE.",
-  "কলিঙ্গ যুদ্ধ প্ৰায় ২৬১ খ্ৰীষ্টপূৰ্বত হৈছিল।"
+  "কলিঙ্গ যুদ্ধ প্ৰায় 261 খ্ৰীষ্টপূৰ্বত হৈছিল।"
  ],
  [
   "Which Mauryan emperor sent missionaries to spread Buddhism abroad?",

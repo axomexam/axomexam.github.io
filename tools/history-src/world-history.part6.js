@@ -190,7 +190,7 @@ module.exports = [
  ],
  [
   "Who was the Arab traveller who visited India in the 14th century?",
-  "১৪ শতিকাত ভাৰত ভ্ৰমণ কৰা আৰব পৰিব্ৰাজক কোন আছিল?",
+  "14 শতিকাত ভাৰত ভ্ৰমণ কৰা আৰব পৰিব্ৰাজক কোন আছিল?",
   [
    "Ibn Battuta",
    "ইবনে বতুতা",
@@ -203,11 +203,11 @@ module.exports = [
   ],
   0,
   "Ibn Battuta, an Arab traveller, visited India in the 14th century.",
-  "ইবনে বতুতা, এজন আৰব পৰিব্ৰাজক, ১৪ শতিকাত ভাৰত ভ্ৰমণ কৰিছিল।"
+  "ইবনে বতুতা, এজন আৰব পৰিব্ৰাজক, 14 শতিকাত ভাৰত ভ্ৰমণ কৰিছিল।"
  ],
  [
   "Who was the Italian traveller who visited India in the 13th century?",
-  "১৩ শতিকাত ভাৰত ভ্ৰমণ কৰা ইটালীয় পৰিব্ৰাজক কোন আছিল?",
+  "13 শতিকাত ভাৰত ভ্ৰমণ কৰা ইটালীয় পৰিব্ৰাজক কোন আছিল?",
   [
    "Marco Polo",
    "মাৰ্কো পোলো",
@@ -220,7 +220,7 @@ module.exports = [
   ],
   0,
   "Marco Polo, an Italian traveller, visited India in the 13th century.",
-  "মাৰ্কো পোলো, এজন ইটালীয় পৰিব্ৰাজক, ১৩ শতিকাত ভাৰত ভ্ৰমণ কৰিছিল।"
+  "মাৰ্কো পোলো, এজন ইটালীয় পৰিব্ৰাজক, 13 শতিকাত ভাৰত ভ্ৰমণ কৰিছিল।"
  ],
  [
   "Which Indian empire was known as the 'Golden Age' of India?",
@@ -518,7 +518,7 @@ module.exports = [
    "Mount Everest",
    "মাউণ্ট এভাৰেষ্ট",
    "K2",
-   "কে-২",
+   "কে-2",
    "Kanchenjunga",
    "কাঞ্চনজঙ্ঘা",
    "Makalu",
@@ -870,7 +870,7 @@ module.exports = [
  ],
  [
   "Which document limited the power of the English king in 1215?",
-  "১২১৫ চনত কোন দস্তাবেজে ইংৰাজ ৰজাৰ ক্ষমতা সীমাবদ্ধ কৰিছিল?",
+  "1215 চনত কোন দস্তাবেজে ইংৰাজ ৰজাৰ ক্ষমতা সীমাবদ্ধ কৰিছিল?",
   [
    "The Magna Carta",
    "মেগনা কাৰ্টা",
@@ -883,7 +883,7 @@ module.exports = [
   ],
   0,
   "The Magna Carta limited the power of the English king in 1215.",
-  "মেগনা কাৰ্টাই ১২১৫ চনত ইংৰাজ ৰজাৰ ক্ষমতা সীমাবদ্ধ কৰিছিল।"
+  "মেগনা কাৰ্টাই 1215 চনত ইংৰাজ ৰজাৰ ক্ষমতা সীমাবদ্ধ কৰিছিল।"
  ],
  [
   "Which country's parliament is known as the 'Mother of Parliaments'?",
@@ -911,7 +911,7 @@ module.exports = [
    "The American Civil War",
    "আমেৰিকান গৃহযুদ্ধ",
    "The War of 1812",
-   "১৮১২ চনৰ যুদ্ধ",
+   "1812 চনৰ যুদ্ধ",
    "The Seven Years' War",
    "সাত বছৰৰ যুদ্ধ"
   ],
@@ -924,16 +924,16 @@ module.exports = [
   "আমেৰিকান গৃহযুদ্ধ কিমান চনত আৰম্ভ হৈছিল?",
   [
    "1861 CE",
-   "১৮৬১ খ্ৰীষ্টাব্দ",
+   "1861 খ্ৰীষ্টাব্দ",
    "1865 CE",
-   "১৮৬৫ খ্ৰীষ্টাব্দ",
+   "1865 খ্ৰীষ্টাব্দ",
    "1776 CE",
-   "১৭৭৬ খ্ৰীষ্টাব্দ",
+   "1776 খ্ৰীষ্টাব্দ",
    "1857 CE",
-   "১৮৫৭ খ্ৰীষ্টাব্দ"
+   "1857 খ্ৰীষ্টাব্দ"
   ],
   0,
   "The American Civil War began in 1861 CE.",
-  "আমেৰিকান গৃহযুদ্ধ ১৮৬১ খ্ৰীষ্টাব্দত আৰম্ভ হৈছিল।"
+  "আমেৰিকান গৃহযুদ্ধ 1861 খ্ৰীষ্টাব্দত আৰম্ভ হৈছিল।"
  ]
 ];

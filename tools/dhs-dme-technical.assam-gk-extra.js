@@ -449,25 +449,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1990",
-        "as": "১৯৯০"
+        "as": "1990"
       },
       {
         "en": "2010",
-        "as": "২০১০"
+        "as": "2010"
       },
       {
         "en": "2000",
-        "as": "২০০০"
+        "as": "2000"
       },
       {
         "en": "1985",
-        "as": "১৯৮৫"
+        "as": "1985"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The Sangeet Natak Akademi recognised it in 2000, which is why it is counted among the eight classical forms. The other years are wrong.",
-      "as": "সংগীত নাটক একাডেমীয়ে ২০০০ চনত স্বীকৃতি দিছিল, সেয়ে ইয়াক আঠ শাস্ত্ৰীয় ৰূপত গণনা কৰা হয়। বাকী বছৰ ভুল।"
+      "as": "সংগীত নাটক একাডেমীয়ে 2000 চনত স্বীকৃতি দিছিল, সেয়ে ইয়াক আঠ শাস্ত্ৰীয় ৰূপত গণনা কৰা হয়। বাকী বছৰ ভুল।"
     }
   },
   {
@@ -1782,19 +1782,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1 January",
-        "as": "১ জানুৱাৰী"
+        "as": "1 জানুৱাৰী"
       },
       {
         "en": "15 August",
-        "as": "১৫ আগষ্ট"
+        "as": "15 আগষ্ট"
       },
       {
         "en": "2 October",
-        "as": "২ অক্টোবৰ"
+        "as": "2 অক্টোবৰ"
       },
       {
         "en": "14 and 15 April",
-        "as": "১৪ আৰু ১৫ এপ্ৰিল"
+        "as": "14 আৰু 15 এপ্ৰিল"
       }
     ],
     "correct": 3,
@@ -1844,25 +1844,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2010",
-        "as": "২০১০"
+        "as": "2010"
       },
       {
         "en": "2023",
-        "as": "২০২৩"
+        "as": "2023"
       },
       {
         "en": "2015",
-        "as": "২০১৫"
+        "as": "2015"
       },
       {
         "en": "2019",
-        "as": "২০১৯"
+        "as": "2019"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The festival was recognised as intangible heritage in 2023, which is why it is widely cited. The other years are wrong.",
-      "as": "উৎসৱক ২০২৩ চনত অমূৰ্ত ঐতিহ্য হিচাপে স্বীকৃতি দিয়া হয়, সেয়ে ই বহুল উদ্ধৃত। বাকী বছৰ ভুল।"
+      "as": "উৎসৱক 2023 চনত অমূৰ্ত ঐতিহ্য হিচাপে স্বীকৃতি দিয়া হয়, সেয়ে ই বহুল উদ্ধৃত। বাকী বছৰ ভুল।"
     }
   },
   {
@@ -3084,25 +3084,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1826",
-        "as": "১৮২৬"
+        "as": "1826"
       },
       {
         "en": "1870",
-        "as": "১৮৭০"
+        "as": "1870"
       },
       {
         "en": "1839",
-        "as": "১৮৩৯"
+        "as": "1839"
       },
       {
         "en": "1857",
-        "as": "১৮৫৭"
+        "as": "1857"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The company was floated after the plant's discovery, which is why 1839 marks the industry's start. The other years belong to other events.",
-      "as": "গছৰ আৱিষ্কাৰৰ পিছত কোম্পানী গঠিত, সেয়ে ১৮৩৯ উদ্যোগৰ আৰম্ভণি। বাকী বছৰ আন ঘটনাৰ।"
+      "as": "গছৰ আৱিষ্কাৰৰ পিছত কোম্পানী গঠিত, সেয়ে 1839 উদ্যোগৰ আৰম্ভণি। বাকী বছৰ আন ঘটনাৰ।"
     }
   },
   {
@@ -4293,19 +4293,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "National Waterway 1 on the Ganga",
-        "as": "গংগাত ৰাষ্ট্ৰীয় জলপথ ১"
+        "as": "গংগাত ৰাষ্ট্ৰীয় জলপথ 1"
       },
       {
         "en": "National Waterway 3 on the west coast",
-        "as": "পশ্চিম উপকূলত ৰাষ্ট্ৰীয় জলপথ ৩"
+        "as": "পশ্চিম উপকূলত ৰাষ্ট্ৰীয় জলপথ 3"
       },
       {
         "en": "National Waterway 4 on the Godavari",
-        "as": "গোদাবৰীত ৰাষ্ট্ৰীয় জলপথ ৪"
+        "as": "গোদাবৰীত ৰাষ্ট্ৰীয় জলপথ 4"
       },
       {
         "en": "National Waterway 2 on the Brahmaputra",
-        "as": "ব্ৰহ্মপুত্ৰত ৰাষ্ট্ৰীয় জলপথ ২"
+        "as": "ব্ৰহ্মপুত্ৰত ৰাষ্ট্ৰীয় জলপথ 2"
       }
     ],
     "correct": 3,
@@ -6060,19 +6060,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 280",
-        "as": "অনুচ্ছেদ ২৮০"
+        "as": "অনুচ্ছেদ 280"
       },
       {
         "en": "Article 324",
-        "as": "অনুচ্ছেদ ৩২৪"
+        "as": "অনুচ্ছেদ 324"
       },
       {
         "en": "Article 293 of the Constitution",
-        "as": "সংবিধানৰ অনুচ্ছেদ ২৯৩"
+        "as": "সংবিধানৰ অনুচ্ছেদ 293"
       },
       {
         "en": "Article 356",
-        "as": "অনুচ্ছেদ ৩৫৬"
+        "as": "অনুচ্ছেদ 356"
       }
     ],
     "correct": 2,
@@ -6370,25 +6370,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "the 73rd",
-        "as": "৭৩ সংখ্যক"
+        "as": "73 সংখ্যক"
       },
       {
         "en": "the 86th",
-        "as": "৮৬ সংখ্যক"
+        "as": "86 সংখ্যক"
       },
       {
         "en": "the 92nd",
-        "as": "৯২ সংখ্যক"
+        "as": "92 সংখ্যক"
       },
       {
         "en": "the 52nd",
-        "as": "৫২ সংখ্যক"
+        "as": "52 সংখ্যক"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The 92nd Amendment is the one that listed Bodo, which is why it is asked. The 52nd covers defection, the 73rd panchayats and the 86th education.",
-      "as": "৯২ সংখ্যক সংশোধনীয়ে বড়ো তালিকাভুক্ত কৰিছিল, সেয়ে ইয়াক সোধা হয়। ৫২ সংখ্যক দলত্যাগ, ৭৩ সংখ্যক পঞ্চায়ত আৰু ৮৬ সংখ্যক শিক্ষা সামৰে।"
+      "as": "92 সংখ্যক সংশোধনীয়ে বড়ো তালিকাভুক্ত কৰিছিল, সেয়ে ইয়াক সোধা হয়। 52 সংখ্যক দলত্যাগ, 73 সংখ্যক পঞ্চায়ত আৰু 86 সংখ্যক শিক্ষা সামৰে।"
     }
   },
   {
@@ -6835,25 +6835,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1671",
-        "as": "১৬৭১"
+        "as": "1671"
       },
       {
         "en": "1826",
-        "as": "১৮২৬"
+        "as": "1826"
       },
       {
         "en": "1228",
-        "as": "১২২৮"
+        "as": "1228"
       },
       {
         "en": "1524",
-        "as": "১৫২৪"
+        "as": "1524"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The Ahom expansion ended it in that year, which is why the date is asked. 1671 is Saraighat, 1826 the Yandabo treaty and 1228 the Ahom arrival.",
-      "as": "সেই বছৰত আহোম বিস্তাৰে ইয়াক শেষ কৰিছিল, সেয়ে তাৰিখ সোধা হয়। ১৬৭১ শৰাইঘাট, ১৮২৬ য়াণ্ডাবু চুক্তি আৰু ১২২৮ আহোম আগমন।"
+      "as": "সেই বছৰত আহোম বিস্তাৰে ইয়াক শেষ কৰিছিল, সেয়ে তাৰিখ সোধা হয়। 1671 শৰাইঘাট, 1826 য়াণ্ডাবু চুক্তি আৰু 1228 আহোম আগমন।"
     }
   },
   {
@@ -7029,7 +7029,7 @@ module.exports = { questions: [
       },
       {
         "en": "a single migration in 1947",
-        "as": "১৯৪৭ চনৰ এটা প্ৰব্ৰজনৰ"
+        "as": "1947 চনৰ এটা প্ৰব্ৰজনৰ"
       },
       {
         "en": "only traders from Arabia",
@@ -7039,7 +7039,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "The community formed over a long period, which is why its history is layered. A single 1947 migration, Arabia only and Turkey only are wrong.",
-      "as": "সম্প্ৰদায়টো দীঘলীয়া কালত গঢ় লৈছিল, সেয়ে ইয়াৰ ইতিহাস স্তৰযুক্ত। কেৱল ১৯৪৭, কেৱল আৰব আৰু কেৱল তুৰ্কী ভুল।"
+      "as": "সম্প্ৰদায়টো দীঘলীয়া কালত গঢ় লৈছিল, সেয়ে ইয়াৰ ইতিহাস স্তৰযুক্ত। কেৱল 1947, কেৱল আৰব আৰু কেৱল তুৰ্কী ভুল।"
     }
   },
   {
@@ -7145,25 +7145,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1985",
-        "as": "১৯৮৫"
+        "as": "1985"
       },
       {
         "en": "1960",
-        "as": "১৯৬০"
+        "as": "1960"
       },
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       },
       {
         "en": "1972",
-        "as": "১৯৭২"
+        "as": "1972"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The Assembly passed the language Act in that year, which is why 1960 is cited. Independence, statehood and the Accord are other dates.",
-      "as": "সেই বছৰত বিধানসভাই ভাষা আইন গৃহীত কৰিছিল, সেয়ে ১৯৬০ উদ্ধৃত। স্বাধীনতা, ৰাজ্যত্ব আৰু চুক্তি আন তাৰিখ।"
+      "as": "সেই বছৰত বিধানসভাই ভাষা আইন গৃহীত কৰিছিল, সেয়ে 1960 উদ্ধৃত। স্বাধীনতা, ৰাজ্যত্ব আৰু চুক্তি আন তাৰিখ।"
     }
   },
   {
@@ -7171,7 +7171,7 @@ module.exports = { questions: [
     "leaf": "assam-tribes-communities",
     "q": {
       "en": "The Assamese language movement of 1960 protested against",
-      "as": "১৯৬০ চনৰ অসমীয়া ভাষা আন্দোলনে কাৰ বিৰোধিতা কৰিছিল"
+      "as": "1960 চনৰ অসমীয়া ভাষা আন্দোলনে কাৰ বিৰোধিতা কৰিছিল"
     },
     "options": [
       {
@@ -7207,25 +7207,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1985",
-        "as": "১৯৮৫"
+        "as": "1985"
       },
       {
         "en": "1993",
-        "as": "১৯৯৩"
+        "as": "1993"
       },
       {
         "en": "2020",
-        "as": "২০২০"
+        "as": "2020"
       },
       {
         "en": "2003",
-        "as": "২০০৩"
+        "as": "2003"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The 2003 accord created the council, which is why it is the main one. 1985 is the Assam Accord and 2020 a later Bodo agreement.",
-      "as": "২০০৩ চুক্তিয়ে পৰিষদ গঠন কৰিছিল, সেয়ে ই মূল। ১৯৮৫ অসম চুক্তি আৰু ২০২০ পিছৰ বড়ো চুক্তি।"
+      "as": "2003 চুক্তিয়ে পৰিষদ গঠন কৰিছিল, সেয়ে ই মূল। 1985 অসম চুক্তি আৰু 2020 পিছৰ বড়ো চুক্তি।"
     }
   },
   {
@@ -7233,7 +7233,7 @@ module.exports = { questions: [
     "leaf": "assam-tribes-communities",
     "q": {
       "en": "The 2020 Bodo agreement was signed to",
-      "as": "২০২০ বড়ো চুক্তি স্বাক্ষৰিত হৈছিল কাৰ বাবে"
+      "as": "2020 বড়ো চুক্তি স্বাক্ষৰিত হৈছিল কাৰ বাবে"
     },
     "options": [
       {
@@ -7300,25 +7300,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1995",
-        "as": "১৯৯৫"
+        "as": "1995"
       },
       {
         "en": "1985",
-        "as": "১৯৮৫"
+        "as": "1985"
       },
       {
         "en": "2003",
-        "as": "২০০৩"
+        "as": "2003"
       },
       {
         "en": "2010",
-        "as": "২০১০"
+        "as": "2010"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The council Act came in that year, which is why 1995 is cited. 1985 and 2003 belong to other accords and 2010 is later.",
-      "as": "সেই বছৰত পৰিষদ আইন আহিছিল, সেয়ে ১৯৯৫ উদ্ধৃত। ১৯৮৫ আৰু ২০০৩ আন চুক্তিৰ আৰু ২০১০ পিছৰ।"
+      "as": "সেই বছৰত পৰিষদ আইন আহিছিল, সেয়ে 1995 উদ্ধৃত। 1985 আৰু 2003 আন চুক্তিৰ আৰু 2010 পিছৰ।"
     }
   },
   {
@@ -7915,30 +7915,30 @@ module.exports = { questions: [
     "leaf": "assam-tribes-communities",
     "q": {
       "en": "The population of Assam according to the 2011 census was about",
-      "as": "২০১১ চনৰ লোকপিয়ল অনুসৰি অসমৰ জনসংখ্যা প্ৰায়"
+      "as": "2011 চনৰ লোকপিয়ল অনুসৰি অসমৰ জনসংখ্যা প্ৰায়"
     },
     "options": [
       {
         "en": "3.1 crore",
-        "as": "৩.১ কোটি"
+        "as": "3.1 কোটি"
       },
       {
         "en": "2.6 crore",
-        "as": "২.৬ কোটি"
+        "as": "2.6 কোটি"
       },
       {
         "en": "4.5 crore",
-        "as": "৪.৫ কোটি"
+        "as": "4.5 কোটি"
       },
       {
         "en": "1.8 crore",
-        "as": "১.৮ কোটি"
+        "as": "1.8 কোটি"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The count crossed three crore, which is why 3.1 crore is quoted. The other figures are too low or too high.",
-      "as": "গণনা তিন কোটি অতিক্ৰম কৰিছিল, সেয়ে ৩.১ কোটি উদ্ধৃত। বাকী সংখ্যা কম বা বেছি।"
+      "as": "গণনা তিন কোটি অতিক্ৰম কৰিছিল, সেয়ে 3.1 কোটি উদ্ধৃত। বাকী সংখ্যা কম বা বেছি।"
     }
   },
   {
@@ -7946,30 +7946,30 @@ module.exports = { questions: [
     "leaf": "assam-tribes-communities",
     "q": {
       "en": "The literacy rate of Assam according to the 2011 census was about",
-      "as": "২০১১ চনৰ লোকপিয়ল অনুসৰি অসমৰ সাক্ষৰতাৰ হাৰ প্ৰায়"
+      "as": "2011 চনৰ লোকপিয়ল অনুসৰি অসমৰ সাক্ষৰতাৰ হাৰ প্ৰায়"
     },
     "options": [
       {
         "en": "65 per cent",
-        "as": "৬৫ শতাংশ"
+        "as": "65 শতাংশ"
       },
       {
         "en": "85 per cent",
-        "as": "৮৫ শতাংশ"
+        "as": "85 শতাংশ"
       },
       {
         "en": "58 per cent",
-        "as": "৫৮ শতাংশ"
+        "as": "58 শতাংশ"
       },
       {
         "en": "72 per cent",
-        "as": "৭২ শতাংশ"
+        "as": "72 শতাংশ"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The rate was in the low seventies, which is why 72 is cited. 65, 85 and 58 are wrong.",
-      "as": "হাৰ সত্তৰৰ কিছু ওপৰত আছিল, সেয়ে ৭২ উদ্ধৃত। ৬৫, ৮৫ আৰু ৫৮ ভুল।"
+      "as": "হাৰ সত্তৰৰ কিছু ওপৰত আছিল, সেয়ে 72 উদ্ধৃত। 65, 85 আৰু 58 ভুল।"
     }
   },
   {
@@ -7977,30 +7977,30 @@ module.exports = { questions: [
     "leaf": "assam-tribes-communities",
     "q": {
       "en": "The sex ratio of Assam according to the 2011 census was about",
-      "as": "২০১১ চনৰ লোকপিয়ল অনুসৰি অসমৰ লিংগ অনুপাত প্ৰায়"
+      "as": "2011 চনৰ লোকপিয়ল অনুসৰি অসমৰ লিংগ অনুপাত প্ৰায়"
     },
     "options": [
       {
         "en": "900",
-        "as": "৯০০"
+        "as": "900"
       },
       {
         "en": "990",
-        "as": "৯৯০"
+        "as": "990"
       },
       {
         "en": "958",
-        "as": "৯৫৮"
+        "as": "958"
       },
       {
         "en": "940",
-        "as": "৯৪০"
+        "as": "940"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The ratio was in the high nine hundreds, which is why 958 is quoted. 940, 900 and 990 are wrong.",
-      "as": "অনুপাত নশ শৰ ওপৰত আছিল, সেয়ে ৯৫৮ উদ্ধৃত। ৯৪০, ৯০০ আৰু ৯৯০ ভুল।"
+      "as": "অনুপাত নশ শৰ ওপৰত আছিল, সেয়ে 958 উদ্ধৃত। 940, 900 আৰু 990 ভুল।"
     }
   },
   {
@@ -8008,7 +8008,7 @@ module.exports = { questions: [
     "leaf": "assam-tribes-communities",
     "q": {
       "en": "Which district of Assam had the largest population in 2011?",
-      "as": "২০১১ চনত অসমৰ কোনখন জিলাৰ জনসংখ্যা আটাইতকৈ বেছি আছিল?"
+      "as": "2011 চনত অসমৰ কোনখন জিলাৰ জনসংখ্যা আটাইতকৈ বেছি আছিল?"
     },
     "options": [
       {
@@ -10741,19 +10741,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2,600",
-        "as": "২,৬০০"
+        "as": "2,600"
       },
       {
         "en": "600",
-        "as": "৬০০"
+        "as": "600"
       },
       {
         "en": "10,000",
-        "as": "১০,০০০"
+        "as": "10,000"
       },
       {
         "en": "150",
-        "as": "১৫০"
+        "as": "150"
       }
     ],
     "correct": 0,
@@ -10772,25 +10772,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1905",
-        "as": "১৯০৫"
+        "as": "1905"
       },
       {
         "en": "1985",
-        "as": "১৯৮৫"
+        "as": "1985"
       },
       {
         "en": "1990",
-        "as": "১৯৯০"
+        "as": "1990"
       },
       {
         "en": "1974",
-        "as": "১৯৭৪"
+        "as": "1974"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The park status came in 1974, which is why the year is asked. 1905 is the reserve forest stage and the others are later.",
-      "as": "উদ্যানৰ মৰ্যাদা ১৯৭৪ চনত, সেয়ে বছৰটো সোধা হয়। ১৯০৫ সংৰক্ষিত বনৰ পৰ্যায় আৰু বাকীবোৰ পিছৰ।"
+      "as": "উদ্যানৰ মৰ্যাদা 1974 চনত, সেয়ে বছৰটো সোধা হয়। 1905 সংৰক্ষিত বনৰ পৰ্যায় আৰু বাকীবোৰ পিছৰ।"
     }
   },
   {
@@ -10803,25 +10803,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1995",
-        "as": "১৯৯৫"
+        "as": "1995"
       },
       {
         "en": "2000",
-        "as": "২০০০"
+        "as": "2000"
       },
       {
         "en": "1985",
-        "as": "১৯৮৫"
+        "as": "1985"
       },
       {
         "en": "1974",
-        "as": "১৯৭৪"
+        "as": "1974"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "UNESCO listed it in 1985, which is why the date is cited. 1974 is the park year and the rest are wrong.",
-      "as": "ইউনেস্কোৱে ১৯৮৫ চনত তালিকাভুক্ত কৰিছিল, সেয়ে তাৰিখ উদ্ধৃত। ১৯৭৪ উদ্যান বছৰ আৰু বাকীবোৰ ভুল।"
+      "as": "ইউনেস্কোৱে 1985 চনত তালিকাভুক্ত কৰিছিল, সেয়ে তাৰিখ উদ্ধৃত। 1974 উদ্যান বছৰ আৰু বাকীবোৰ ভুল।"
     }
   },
   {
@@ -11206,25 +11206,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2005",
-        "as": "২০০৫"
+        "as": "2005"
       },
       {
         "en": "2021",
-        "as": "২০২১"
+        "as": "2021"
       },
       {
         "en": "2010",
-        "as": "২০১০"
+        "as": "2010"
       },
       {
         "en": "1995",
-        "as": "১৯৯৫"
+        "as": "1995"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The park was notified recently, which is why 2021 is the year. The other years predate it.",
-      "as": "উদ্যান শেহতীয়াকৈ অধিসূচিত, সেয়ে ২০২১ চন। বাকী বছৰ ইয়াৰ আগৰ।"
+      "as": "উদ্যান শেহতীয়াকৈ অধিসূচিত, সেয়ে 2021 চন। বাকী বছৰ ইয়াৰ আগৰ।"
     }
   },
   {
@@ -11981,25 +11981,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2002",
-        "as": "২০০২"
+        "as": "2002"
       },
       {
         "en": "1990",
-        "as": "১৯৯০"
+        "as": "1990"
       },
       {
         "en": "2010",
-        "as": "২০১০"
+        "as": "2010"
       },
       {
         "en": "2015",
-        "as": "২০১৫"
+        "as": "2015"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The wetland was listed in that year, which is why 2002 is cited. The other years are wrong.",
-      "as": "জলাশয়টো সেই বছৰত তালিকাভুক্ত, সেয়ে ২০০২ উদ্ধৃত। বাকী বছৰ ভুল।"
+      "as": "জলাশয়টো সেই বছৰত তালিকাভুক্ত, সেয়ে 2002 উদ্ধৃত। বাকী বছৰ ভুল।"
     }
   },
   {
@@ -12162,7 +12162,7 @@ module.exports = { questions: [
     "leaf": "assam-wildlife-environment",
     "q": {
       "en": "The Assam earthquake of 1950 is known as the",
-      "as": "১৯৫০ চনৰ অসম ভূমিকম্পক বোলা হয়"
+      "as": "1950 চনৰ অসম ভূমিকম্পক বোলা হয়"
     },
     "options": [
       {
@@ -12193,7 +12193,7 @@ module.exports = { questions: [
     "leaf": "assam-wildlife-environment",
     "q": {
       "en": "The 1950 Assam earthquake changed the Brahmaputra's course mainly by",
-      "as": "১৯৫০ চনৰ অসম ভূমিকম্পই ব্ৰহ্মপুত্ৰৰ গতিপথ সলনি কৰিছিল মূলতঃ কাৰ জৰিয়তে"
+      "as": "1950 চনৰ অসম ভূমিকম্পই ব্ৰহ্মপুত্ৰৰ গতিপথ সলনি কৰিছিল মূলতঃ কাৰ জৰিয়তে"
     },
     "options": [
       {
@@ -14239,7 +14239,7 @@ module.exports = { questions: [
     "leaf": "assam-current-affairs",
     "q": {
       "en": "The Chief Minister of Assam as of 2025 is",
-      "as": "২০২৫ চনত অসমৰ মুখ্যমন্ত্ৰী"
+      "as": "2025 চনত অসমৰ মুখ্যমন্ত্ৰী"
     },
     "options": [
       {
@@ -14262,7 +14262,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "He has held the office since 2021, which is why he is current. The others are former chief ministers.",
-      "as": "তেওঁ ২০২১ চনৰপৰা পদত, সেয়ে তেওঁ বৰ্তমান। বাকীবোৰ পূৰ্বৰ মুখ্যমন্ত্ৰী।"
+      "as": "তেওঁ 2021 চনৰপৰা পদত, সেয়ে তেওঁ বৰ্তমান। বাকীবোৰ পূৰ্বৰ মুখ্যমন্ত্ৰী।"
     }
   },
   {
@@ -14270,7 +14270,7 @@ module.exports = { questions: [
     "leaf": "assam-current-affairs",
     "q": {
       "en": "The Governor of Assam as of 2025 is",
-      "as": "২০২৫ চনত অসমৰ ৰাজ্যপাল"
+      "as": "2025 চনত অসমৰ ৰাজ্যপাল"
     },
     "options": [
       {
@@ -14301,7 +14301,7 @@ module.exports = { questions: [
     "leaf": "assam-current-affairs",
     "q": {
       "en": "The Assam government's Orunodoi 2.0 scheme increased",
-      "as": "অসম চৰকাৰৰ অৰুণোদয় ২.০ আঁচনিয়ে বঢ়াইছিল"
+      "as": "অসম চৰকাৰৰ অৰুণোদয় 2.0 আঁচনিয়ে বঢ়াইছিল"
     },
     "options": [
       {
@@ -14363,7 +14363,7 @@ module.exports = { questions: [
     "leaf": "assam-current-affairs",
     "q": {
       "en": "The Assam government's Mission Basundhara 3.0 deals with",
-      "as": "অসম চৰকাৰৰ মিছন বাসুন্ধৰা ৩.০ কাৰ লগত জড়িত"
+      "as": "অসম চৰকাৰৰ মিছন বাসুন্ধৰা 3.0 কাৰ লগত জড়িত"
     },
     "options": [
       {
@@ -14487,7 +14487,7 @@ module.exports = { questions: [
     "leaf": "assam-current-affairs",
     "q": {
       "en": "The Assam government's Jal Jeevan Mission target for 2025 was",
-      "as": "২০২৫ চনৰ বাবে অসম চৰকাৰৰ জল জীৱন মিছনৰ লক্ষ্য আছিল"
+      "as": "2025 চনৰ বাবে অসম চৰকাৰৰ জল জীৱন মিছনৰ লক্ষ্য আছিল"
     },
     "options": [
       {
@@ -14740,25 +14740,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2023",
-        "as": "২০২৩"
+        "as": "2023"
       },
       {
         "en": "2011",
-        "as": "২০১১"
+        "as": "2011"
       },
       {
         "en": "2001",
-        "as": "২০০১"
+        "as": "2001"
       },
       {
         "en": "1991",
-        "as": "১৯৯১"
+        "as": "1991"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The exercise was notified recently, which is why 2023 is cited. The earlier years were census years.",
-      "as": "কামটো শেহতীয়াকৈ অধিসূচিত, সেয়ে ২০২৩ উদ্ধৃত। আগৰ বছৰবোৰ লোকপিয়ল বছৰ আছিল।"
+      "as": "কামটো শেহতীয়াকৈ অধিসূচিত, সেয়ে 2023 উদ্ধৃত। আগৰ বছৰবোৰ লোকপিয়ল বছৰ আছিল।"
     }
   },
   {
@@ -14766,12 +14766,12 @@ module.exports = { questions: [
     "leaf": "assam-current-affairs",
     "q": {
       "en": "The Assam government's move to merge four districts in 2023 was later",
-      "as": "২০২৩ চনত চাৰিখন জিলা একত্ৰিত কৰাৰ অসম চৰকাৰৰ সিদ্ধান্ত পিছত"
+      "as": "2023 চনত চাৰিখন জিলা একত্ৰিত কৰাৰ অসম চৰকাৰৰ সিদ্ধান্ত পিছত"
     },
     "options": [
       {
         "en": "fully abandoned in 2010",
-        "as": "২০১০ চনত সম্পূৰ্ণ বাতিল"
+        "as": "2010 চনত সম্পূৰ্ণ বাতিল"
       },
       {
         "en": "applied to all states",
@@ -14797,7 +14797,7 @@ module.exports = { questions: [
     "leaf": "assam-current-affairs",
     "q": {
       "en": "The Assam government's flood relief package after the 2022 floods included",
-      "as": "২০২২ চনৰ বানৰ পিছত অসম চৰকাৰৰ সাহায্য পেকেজত অন্তৰ্ভুক্ত"
+      "as": "2022 চনৰ বানৰ পিছত অসম চৰকাৰৰ সাহায্য পেকেজত অন্তৰ্ভুক্ত"
     },
     "options": [
       {
@@ -14828,7 +14828,7 @@ module.exports = { questions: [
     "leaf": "assam-current-affairs",
     "q": {
       "en": "The Assam government's flood of 2022 affected mainly the",
-      "as": "২০২২ চনৰ অসম চৰকাৰৰ বানত মূলতঃ ক্ষতিগ্ৰস্ত হৈছিল"
+      "as": "2022 চনৰ অসম চৰকাৰৰ বানত মূলতঃ ক্ষতিগ্ৰস্ত হৈছিল"
     },
     "options": [
       {
@@ -14859,7 +14859,7 @@ module.exports = { questions: [
     "leaf": "assam-current-affairs",
     "q": {
       "en": "The Assam government's 2023 Haflong landslide drew attention to",
-      "as": "২০২৩ চনৰ হাফলং ভূমিস্খলনে মনোযোগ আকৰ্ষণ কৰিছিল কাৰ প্ৰতি"
+      "as": "2023 চনৰ হাফলং ভূমিস্খলনে মনোযোগ আকৰ্ষণ কৰিছিল কাৰ প্ৰতি"
     },
     "options": [
       {
@@ -15696,7 +15696,7 @@ module.exports = { questions: [
     "leaf": "assam-current-affairs",
     "q": {
       "en": "The Assam government's flood of 2024 response included",
-      "as": "২০২৪ চনৰ বানৰ প্ৰতি অসম চৰকাৰৰ সঁহাৰিত অন্তৰ্ভুক্ত"
+      "as": "2024 চনৰ বানৰ প্ৰতি অসম চৰকাৰৰ সঁহাৰিত অন্তৰ্ভুক্ত"
     },
     "options": [
       {
@@ -15727,7 +15727,7 @@ module.exports = { questions: [
     "leaf": "assam-current-affairs",
     "q": {
       "en": "The Assam government's flood of 2024 affected the district of",
-      "as": "২০২৪ চনৰ বানত অসম চৰকাৰৰ কাৰ জিলা ক্ষতিগ্ৰস্ত হৈছিল"
+      "as": "2024 চনৰ বানত অসম চৰকাৰৰ কাৰ জিলা ক্ষতিগ্ৰস্ত হৈছিল"
     },
     "options": [
       {
@@ -15758,7 +15758,7 @@ module.exports = { questions: [
     "leaf": "assam-current-affairs",
     "q": {
       "en": "The Assam government's 2025 budget emphasised",
-      "as": "অসম চৰকাৰৰ ২০২৫ বাজেটে গুৰুত্ব দিছিল"
+      "as": "অসম চৰকাৰৰ 2025 বাজেটে গুৰুত্ব দিছিল"
     },
     "options": [
       {
@@ -15789,7 +15789,7 @@ module.exports = { questions: [
     "leaf": "assam-current-affairs",
     "q": {
       "en": "The Assam government's revenue mobilisation effort in 2025 focused on",
-      "as": "২০২৫ চনত অসম চৰকাৰৰ ৰাজহ সংগ্ৰহৰ প্ৰচেষ্টাই গুৰুত্ব দিছিল"
+      "as": "2025 চনত অসম চৰকাৰৰ ৰাজহ সংগ্ৰহৰ প্ৰচেষ্টাই গুৰুত্ব দিছিল"
     },
     "options": [
       {
@@ -16998,7 +16998,7 @@ module.exports = { questions: [
     "leaf": "assam-current-affairs",
     "q": {
       "en": "The Assam government's Bihu recognition by UNESCO in 2023 was for",
-      "as": "২০২৩ চনত ইউনেস্কোৱে বিহুক স্বীকৃতি দিছিল কাৰ বাবে"
+      "as": "2023 চনত ইউনেস্কোৱে বিহুক স্বীকৃতি দিছিল কাৰ বাবে"
     },
     "options": [
       {

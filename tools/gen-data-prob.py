@@ -27,7 +27,7 @@ for fav, desc in [(1, "getting a 3"), (2, "getting an even number"), (3, "gettin
         f"এটা ন্যায্য পাশা এবাৰ মেলা হয়। {desc} ৰ সম্ভাৱনা নিৰ্ণয় কৰা।",
         fr(F(fav, 6)), [fr(F(6 - fav, 6)), fr(F(1, 6)), fr(F(fav, 12)), fr(F(fav + 1, 6))],
         f"Favourable outcomes = {fav}, total = 6, so probability = {fav}/6 = {fr(F(fav,6))}.",
-        f"অনুকূল ফল {as_num(fav)}, মুঠ ৬; সম্ভাৱনা = {fr(F(fav,6))}।")
+        f"অনুকূল ফল {as_num(fav)}, মুঠ 6; সম্ভাৱনা = {fr(F(fav,6))}।")
 
 # 2. two dice
 for target, count in [(7, 6), (5, 4), (9, 4), (11, 2), (4, 3), (12, 1)]:
@@ -35,15 +35,15 @@ for target, count in [(7, 6), (5, 4), (9, 4), (11, 2), (4, 3), (12, 1)]:
         f"দুটা ন্যায্য পাশা মেলা হয়। সংখ্যা দুটাৰ যোগফল {as_num(target)} হোৱাৰ সম্ভাৱনা নিৰ্ণয় কৰা।",
         fr(F(count, 36)), [fr(F(6, 36)), fr(F(count, 12)), fr(F(36 - count, 36)), fr(F(1, 6))],
         f"There are {count} favourable pairs out of 36, so probability = {count}/36 = {fr(F(count,36))}.",
-        f"৩৬ টা ফলৰ {as_num(count)} টা অনুকূল; সম্ভাৱনা = {fr(F(count,36))}।")
+        f"36 টা ফলৰ {as_num(count)} টা অনুকূল; সম্ভাৱনা = {fr(F(count,36))}।")
 
 # 3. cards
 for count, desc in [(4, "an ace"), (13, "a spade"), (26, "a red card"), (12, "a face card"), (4, "a king")]:
     add(f"A card is drawn at random from a standard pack of 52 cards. Find the probability that it is {desc}.",
-        f"৫২ খন তাচৰ পৰা যাদৃচ্ছিকভাৱে এখন তাচ টনা হয়। সেয়া {desc} হোৱাৰ সম্ভাৱনা নিৰ্ণয় কৰা।",
+        f"52 খন তাচৰ পৰা যাদৃচ্ছিকভাৱে এখন তাচ টনা হয়। সেয়া {desc} হোৱাৰ সম্ভাৱনা নিৰ্ণয় কৰা।",
         fr(F(count, 52)), [fr(F(count, 13)), fr(F(52 - count, 52)), fr(F(1, 52)), fr(F(count, 26))],
         f"Favourable cards = {count} out of 52, so probability = {count}/52 = {fr(F(count,52))}.",
-        f"অনুকূল {as_num(count)}, মুঠ ৫২; সম্ভাৱনা = {fr(F(count,52))}।")
+        f"অনুকূল {as_num(count)}, মুঠ 52; সম্ভাৱনা = {fr(F(count,52))}।")
 
 # 4. coins
 for n, desc, fav in [(2, "two heads", 1), (2, "at least one head", 3), (3, "three heads", 1),
@@ -74,7 +74,7 @@ for num, den in [(1, 4), (2, 5), (3, 7), (5, 8), (2, 3)]:
         f"এটা ঘটনাৰ সম্ভাৱনা {as_num(num)}/{as_num(den)} হ'লে তাৰ পূরক ঘটনাৰ সম্ভাৱনা নিৰ্ণয় কৰা।",
         fr(F(den - num, den)), [fr(F(num, den)), fr(F(1, den)), fr(F(den, num)), fr(F(den - num, num))],
         f"P(not A) = 1 - {num}/{den} = {fr(F(den-num,den))}.",
-        f"P(not A) = ১ - {fr(F(num,den))} = {fr(F(den-num,den))}।")
+        f"P(not A) = 1 - {fr(F(num,den))} = {fr(F(den-num,den))}।")
 
 # 7. independent events
 for a_num, a_den, b_num, b_den in [(1, 2, 1, 3), (1, 4, 1, 2), (2, 5, 1, 2), (1, 3, 1, 4)]:
@@ -102,7 +102,7 @@ for p_num, p_den, trials in [(1, 2, 2), (1, 3, 2), (1, 4, 3), (2, 3, 2)]:
         f"এটা পৰীক্ষাত ঘটনা সংঘটিত হোৱাৰ সম্ভাৱনা {as_num(p_num)}/{as_num(p_den)}। {as_num(trials)} টা স্বাধীন পৰীক্ষাত কমেও এবাৰ সংঘটিত হোৱাৰ সম্ভাৱনা নিৰ্ণয় কৰা।",
         fr(v), [fr(p ** trials), fr(1 - p), fr(v / 2), fr(p * trials)],
         f"P(at least once) = 1 - P(none) = 1 - (1 - {fr(p)})^{trials} = {fr(v)}.",
-        f"P(কমেও এবাৰ) = ১ - (১ - {fr(p)})^{as_num(trials)} = {fr(v)}।")
+        f"P(কমেও এবাৰ) = 1 - (1 - {fr(p)})^{as_num(trials)} = {fr(v)}।")
 
 # 10. neither
 for a_num, a_den, b_num, b_den in [(1, 2, 1, 3), (1, 4, 1, 4), (1, 3, 1, 2)]:
@@ -132,7 +132,7 @@ for target, count in [(6, 5), (8, 5), (10, 3), (3, 2)]:
 
 for count, desc in [(13, "a heart"), (26, "a black card"), (4, "a jack"), (2, "a red king")]:
     add(f"A card is drawn at random from a standard pack of 52 cards. Find the probability that it is {desc}.",
-        f"৫২ খন তাচৰ পৰা এখন তাচ টনা হয়। সেয়া {desc} হোৱাৰ সম্ভাৱনা নিৰ্ণয় কৰা।",
+        f"52 খন তাচৰ পৰা এখন তাচ টনা হয়। সেয়া {desc} হোৱাৰ সম্ভাৱনা নিৰ্ণয় কৰা।",
         fr(F(count, 52)), [fr(F(count, 13)), fr(F(52 - count, 52)), fr(F(1, 52)), fr(F(count, 26))],
         f"Probability = {count}/52 = {fr(F(count,52))}.",
         f"সম্ভাৱনা = {fr(F(count,52))}।")
@@ -206,11 +206,11 @@ for count, desc in [(6, "both dice show the same number"), (11, "at least one si
         f"দুটা ন্যায্য পাশা মেলা হয়। {desc} হোৱাৰ সম্ভাৱনা নিৰ্ণয় কৰা।",
         fr(F(count, 36)), [fr(F(6, 36)), fr(F(count, 12)), fr(F(36-count, 36)), fr(F(1, 6))],
         f"Favourable outcomes = {count} out of 36, so probability = {fr(F(count,36))}.",
-        f"অনুকূল ফল {as_num(count)}/৩৬, সেয়ে সম্ভাৱনা = {fr(F(count,36))}।")
+        f"অনুকূল ফল {as_num(count)}/36, সেয়ে সম্ভাৱনা = {fr(F(count,36))}।")
 
 for count, desc in [(4, "a queen"), (2, "a black ace"), (13, "a diamond")]:
     add(f"A card is drawn at random from a standard pack of 52 cards. Find the probability that it is {desc}.",
-        f"৫২ খন তাচৰ পৰা এখন তাচ টনা হয়। সেয়া {desc} হোৱাৰ সম্ভাৱনা নিৰ্ণয় কৰা।",
+        f"52 খন তাচৰ পৰা এখন তাচ টনা হয়। সেয়া {desc} হোৱাৰ সম্ভাৱনা নিৰ্ণয় কৰা।",
         fr(F(count, 52)), [fr(F(count, 13)), fr(F(52-count, 52)), fr(F(1, 52)), fr(F(count, 26))],
         f"Probability = {count}/52 = {fr(F(count,52))}.",
         f"সম্ভাৱনা = {fr(F(count,52))}।")

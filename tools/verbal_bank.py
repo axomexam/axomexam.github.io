@@ -6,7 +6,7 @@ import re
 
 BANK = "tools/legacy-banks/dhs-dme-technical/logical-reasoning/verbal-reasoning/question-001.json"
 SLOTS = [0, 1, 2, 3, 2, 1, 0, 3, 1, 2, 3, 0]
-AS_DIGITS = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
+AS_DIGITS = str.maketrans("0123456789", "0123456789")
 
 
 def norm(s):

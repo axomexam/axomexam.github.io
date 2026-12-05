@@ -36,34 +36,34 @@ for h, m in [(3, 0), (6, 0), (9, 0), (4, 20), (5, 30), (7, 40), (2, 15), (8, 45)
         f"ঘড়ীত {as_num(h)}:{as_num(m):0>2} বজাত ঘণ্টা কাঁড় আৰু মিনিট কাঁড়ৰ মাজৰ কোণ নিৰ্ণয় কৰা।",
         fmt(v), [fmt((v + 15) % 360), fmt((v + 30) % 360), fmt((v + 45) % 360)],
         f"Angle = |30×{h} - 5.5×{m}| = {fmt(abs(30*(h%12)-5.5*m))}; taking the smaller angle gives {fmt(v)}.",
-        f"কোণ = |৩০×{as_num(h)} - ৫.৫×{as_num(m)}| = {fmt(abs(30*(h%12)-5.5*m))}; সৰু কোণ {fmt(v)}।")
+        f"কোণ = |30×{as_num(h)} - 5.5×{as_num(m)}| = {fmt(abs(30*(h%12)-5.5*m))}; সৰু কোণ {fmt(v)}।")
 
 # clock facts
 add("How many times do the hands of a clock coincide in 12 hours?",
-    "১২ ঘণ্টাত ঘড়ীৰ কাঁড় দুডাল কিমানবাৰ একেলগ হয়?",
+    "12 ঘণ্টাত ঘড়ীৰ কাঁড় দুডাল কিমানবাৰ একেলগ হয়?",
     11, [12, 10, 22],
     "The hands coincide 11 times in 12 hours (they are together 11 times, not 12).",
-    "১২ ঘণ্টাত কাঁড় দুডাল ১১ বাৰ একেলগ হয়।")
+    "12 ঘণ্টাত কাঁড় দুডাল 11 বাৰ একেলগ হয়।")
 add("How many times do the hands of a clock coincide in a day?",
     "এদিনত ঘড়ীৰ কাঁড় দুডাল কিমানবাৰ একেলগ হয়?",
     22, [24, 11, 20],
     "11 times in 12 hours, so 22 times in 24 hours.",
-    "১২ ঘণ্টাত ১১ বাৰ, সেয়ে ২৪ ঘণ্টাত ২২ বাৰ।")
+    "12 ঘণ্টাত 11 বাৰ, সেয়ে 24 ঘণ্টাত 22 বাৰ।")
 add("How many times do the hands of a clock make a right angle in 12 hours?",
-    "১২ ঘণ্টাত ঘড়ীৰ কাঁড় দুডাল কিমানবাৰ সমকোণ কৰে?",
+    "12 ঘণ্টাত ঘড়ীৰ কাঁড় দুডাল কিমানবাৰ সমকোণ কৰে?",
     22, [24, 11, 20],
     "The hands are at right angles 22 times in 12 hours.",
-    "১২ ঘণ্টাত কাঁড় দুডাল ২২ বাৰ সমকোণ কৰে।")
+    "12 ঘণ্টাত কাঁড় দুডাল 22 বাৰ সমকোণ কৰে।")
 add("How many times do the hands of a clock make a straight line in 12 hours?",
-    "১২ ঘণ্টাত ঘড়ীৰ কাঁড় দুডাল কিমানবাৰ সৰলৰেখা কৰে?",
+    "12 ঘণ্টাত ঘড়ীৰ কাঁড় দুডাল কিমানবাৰ সৰলৰেখা কৰে?",
     11, [12, 22, 10],
     "They are in a straight line 11 times in 12 hours.",
-    "১২ ঘণ্টাত কাঁড় দুডাল ১১ বাৰ সৰলৰেখাত থাকে।")
+    "12 ঘণ্টাত কাঁড় দুডাল 11 বাৰ সৰলৰেখাত থাকে।")
 add("At what time between 2 and 3 o'clock will the hands of a clock coincide?",
-    "২ আৰু ৩ বজাৰ মাজত কিমান বজাত ঘড়ীৰ কাঁড় দুডাল একেলগ হ'ব?",
+    "2 আৰু 3 বজাৰ মাজত কিমান বজাত ঘড়ীৰ কাঁড় দুডাল একেলগ হ'ব?",
     "2:10 10/11", ["2:12", "2:10", "2:11"],
     "Coincidence time = 60×2/11 = 120/11 = 10 10/11 minutes past 2.",
-    "একেলগ হোৱাৰ সময় = ৬০×২/১১ = ১০ ১০/১১ মিনিট, অৰ্থাৎ ২:১০ ১০/১১।")
+    "একেলগ হোৱাৰ সময় = 60×2/11 = 10 10/11 মিনিট, অৰ্থাৎ 2:10 10/11।")
 
 # day after n days
 for start, n in [(0, 45), (2, 100), (4, 60), (6, 15), (1, 90), (3, 75), (5, 33),
@@ -73,7 +73,7 @@ for start, n in [(0, 45), (2, 100), (4, 60), (6, 15), (1, 90), (3, 75), (5, 33),
         f"আজি {DAYS_AS[start]} হ'লে {as_num(n)} দিনৰ পিছত কি বাৰ হ'ব?",
         DAYS[v], [DAYS[(v + 1) % 7], DAYS[(v - 1) % 7], DAYS[(v + 2) % 7]],
         f"{n} ÷ 7 leaves remainder {n % 7}; {DAYS[start]} + {n%7} days = {DAYS[v]}.",
-        f"{as_num(n)} ÷ ৭ ৰ ভাগশেষ {as_num(n%7)}; {DAYS_AS[start]} + {as_num(n%7)} দিন = {DAYS_AS[v]}।")
+        f"{as_num(n)} ÷ 7 ৰ ভাগশেষ {as_num(n%7)}; {DAYS_AS[start]} + {as_num(n%7)} দিন = {DAYS_AS[v]}।")
 
 # date to day
 for y, m, d in [(2024, 1, 26), (2024, 8, 15), (2025, 1, 1), (2025, 4, 14),
@@ -135,7 +135,7 @@ for start, n in [(0, 10), (2, 25), (4, 40), (6, 8), (1, 50), (3, 33)]:
         f"আজি {DAYS_AS[start]} হ'লে {as_num(n)} দিন পূৰ্বে কি বাৰ আছিল?",
         DAYS[v], [DAYS[(v + 1) % 7], DAYS[(v - 1) % 7], DAYS[(v + 2) % 7]],
         f"{n} ÷ 7 leaves remainder {n % 7}; going back gives {DAYS[v]}.",
-        f"{as_num(n)} ÷ ৭ ৰ ভাগশেষ {as_num(n%7)}; পিছলৈ গ'লে {DAYS_AS[v]}।")
+        f"{as_num(n)} ÷ 7 ৰ ভাগশেষ {as_num(n%7)}; পিছলৈ গ'লে {DAYS_AS[v]}।")
 
 # more dates
 for y, m, d in [(2024, 3, 8), (2024, 6, 5), (2025, 10, 2), (2025, 12, 25), (2026, 8, 15)]:

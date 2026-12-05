@@ -7,7 +7,7 @@ import nv_geom as G
 import nv_shapes as S
 from nv_bank import append_nv
 
-AS = "০১২৩৪৫৬৭৮৯"
+AS = "0123456789"
 
 
 def A(n):
@@ -175,7 +175,7 @@ for m, n, cell in GRIDS:
     add("rect", g, rc,
         f"Choosing 2 of the {m + 1} vertical lines and 2 of the {n + 1} horizontal lines gives "
         f"{m + 1}C2 x {n + 1}C2 = {rc} rectangles.",
-        f"{A(m + 1)} টা উলম্ব ৰেখাৰপৰা ২ টা আৰু {A(n + 1)} টা অনুভূমিক ৰেখাৰপৰা ২ টা বাছিলে "
+        f"{A(m + 1)} টা উলম্ব ৰেখাৰপৰা 2 টা আৰু {A(n + 1)} টা অনুভূমিক ৰেখাৰপৰা 2 টা বাছিলে "
         f"{A(rc)} টা আয়ত পোৱা যায়।")
 
 for m, n, cell in [(2, 2, 26), (3, 3, 26), (2, 3, 26), (4, 4, 20)]:
@@ -235,7 +235,7 @@ for m, n, cell in [(1, 4, 20), (1, 6, 13), (2, 6, 13)]:
         f"{A(m)} বাই {A(n)} গ্ৰিডত প্ৰতিটো আকাৰ লৈ {A(sq)} টা বৰ্গ আছে।")
     add("rect", g, rc,
         f"Choosing 2 of the {m + 1} vertical and 2 of the {n + 1} horizontal lines gives {rc} rectangles.",
-        f"{A(m + 1)} টা উলম্ব আৰু {A(n + 1)} টা অনুভূমিক ৰেখাৰপৰা ২ টা ২ টাকৈ বাছিলে {A(rc)} টা আয়ত পোৱা যায়।")
+        f"{A(m + 1)} টা উলম্ব আৰু {A(n + 1)} টা অনুভূমিক ৰেখাৰপৰা 2 টা 2 টাকৈ বাছিলে {A(rc)} টা আয়ত পোৱা যায়।")
 
 for n in (9, 10):
     f = fan(n)

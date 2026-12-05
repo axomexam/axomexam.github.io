@@ -8,7 +8,7 @@ import re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = os.path.join(ROOT, "data", "exams", "assam-police-combo", "logical-reasoning", "analytical-reasoning")
 VERIFY = os.path.join(ROOT, "tools", "verification")
-AS_DIGITS = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
+AS_DIGITS = str.maketrans("0123456789", "0123456789")
 
 
 def as_num(x):

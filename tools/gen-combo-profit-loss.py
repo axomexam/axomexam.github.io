@@ -92,7 +92,7 @@ for cp, sp in [(1240, 987), (1850, 1489), (2460, 1907), (1720, 1359), (2850, 213
 for p in [17, 23, 28, 37, 42, 56]:
     v = Fraction(p * p, 100)
     put(f"Two articles are sold at Rs 1000 each, one at {p}% profit and the other at {p}% loss. Find the net loss percentage.",
-        f"দুটা বস্তু প্ৰতিটো ১০০০ টকাত বিক্ৰী কৰা হয়, এটা {p}% লাভত আৰু আনটো {p}% লোকচানত। মুঠ লোকচানৰ শতাংশ নিৰ্ণয় কৰা।",
+        f"দুটা বস্তু প্ৰতিটো 1000 টকাত বিক্ৰী কৰা হয়, এটা {p}% লাভত আৰু আনটো {p}% লোকচানত। মুঠ লোকচানৰ শতাংশ নিৰ্ণয় কৰা।",
         v, ("pl_two_items", [p]),
         f"Net loss % = p²/100 = {p}²/100 = {pct_str(v)}.",
         f"মুঠ লোকচান % = p²/100 = {p}²/100 = {pct_str(v)}।", pct=True)
@@ -101,7 +101,7 @@ for p in [17, 23, 28, 37, 42, 56]:
 for true_w, false_w in [(1000, 850), (1000, 875), (1200, 960), (1500, 1125), (900, 720), (800, 625)]:
     v = Fraction((true_w - false_w) * 100, false_w)
     put(f"A shopkeeper uses a {false_w} g weight instead of 1 kg. Find his profit percentage.",
-        f"এজন দোকানীয়ে ১ কিলোগ্ৰামৰ সলনি {false_w} গ্ৰাম ওজন ব্যৱহাৰ কৰে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।",
+        f"এজন দোকানীয়ে 1 কিলোগ্ৰামৰ সলনি {false_w} গ্ৰাম ওজন ব্যৱহাৰ কৰে। তেওঁৰ লাভৰ শতাংশ নিৰ্ণয় কৰা।",
         v, ("pl_false_weight", [true_w, false_w]),
         f"Profit % = ({true_w} - {false_w}) / {false_w} x 100 = {pct_str(v)}.",
         f"লাভ % = ({true_w} - {false_w}) / {false_w} x 100 = {pct_str(v)}।", pct=True)

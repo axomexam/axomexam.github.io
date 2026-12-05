@@ -11,7 +11,7 @@
 
    Same shape as the rest of the book: bilingual stem, four
    bilingual options, bilingual explanation. Assamese numerals
-   (০-৯) inside Assamese text.
+   (0-9) inside Assamese text.
    ============================================================ */
 
 const Q = [];
@@ -69,9 +69,9 @@ add("biology-174",
 add("biology-175",
   "In a prokaryotic cell the ribosome is of the",
   "প্ৰকাৰ্য'টিক কোষত ৰাইব'জ'ম কেনে ধৰণৰ",
-  [["70S type", "৭০S প্ৰকাৰ"], ["80S type", "৮০S প্ৰকাৰ"], ["60S type", "৬০S প্ৰকাৰ"], ["40S type", "৪০S প্ৰকাৰ"]], 0,
+  [["70S type", "70S প্ৰকাৰ"], ["80S type", "80S প্ৰকাৰ"], ["60S type", "60S প্ৰকাৰ"], ["40S type", "40S প্ৰকাৰ"]], 0,
   "Prokaryotes carry 70S ribosomes made of 50S and 30S subunits. Eukaryotic cytoplasmic ribosomes are 80S, built from 60S and 40S subunits.",
-  "প্ৰকাৰ্য'টত ৭০S ৰাইব'জ'ম থাকে, যি ৫০S আৰু ৩০S উপএককৰে গঠিত। ইউকাৰ্য'টিক চাইট'প্লাজমৰ ৰাইব'জ'ম ৮০S, যি ৬০S আৰু ৪০S উপএককৰে গঠিত।");
+  "প্ৰকাৰ্য'টত 70S ৰাইব'জ'ম থাকে, যি 50S আৰু 30S উপএককৰে গঠিত। ইউকাৰ্য'টিক চাইট'প্লাজমৰ ৰাইব'জ'ম 80S, যি 60S আৰু 40S উপএককৰে গঠিত।");
 
 add("biology-176",
   "Chromatin, the stained thread-like material of the interphase nucleus, consists of",
@@ -104,9 +104,9 @@ add("biology-179",
 add("biology-180",
   "During which phase of the cell cycle does DNA replication occur?",
   "কোষ চক্ৰৰ কোনটো দশাত DNA প্ৰতিলিপন হয়",
-  [["S phase", "S দশা"], ["G1 phase", "G১ দশা"], ["G2 phase", "G২ দশা"], ["M phase", "M দশা"]], 0,
+  [["S phase", "S দশা"], ["G1 phase", "G1 দশা"], ["G2 phase", "G2 দশা"], ["M phase", "M দশা"]], 0,
   "The S phase is the synthesis phase in which each chromosome is duplicated. G1 and G2 are gap phases of growth, and M phase is the actual division.",
-  "S দশা হ'ল সংশ্লেষণ দশা, য'ত প্ৰতিটো ক্ৰ'ম'জ'ম নকল হয়। G১ আৰু G২ বৃদ্ধিৰ অন্তৰাল দশা, আৰু M দশা প্ৰকৃত বিভাজন।");
+  "S দশা হ'ল সংশ্লেষণ দশা, য'ত প্ৰতিটো ক্ৰ'ম'জ'ম নকল হয়। G1 আৰু G2 বৃদ্ধিৰ অন্তৰাল দশা, আৰু M দশা প্ৰকৃত বিভাজন।");
 
 add("biology-181",
   "The intercellular junction that fuses neighbouring cell membranes into a seal and prevents leakage between them is the",
@@ -140,24 +140,24 @@ add("biology-184",
 
 add("biology-185",
   "A cross of an F1 hybrid with its recessive parent is called a",
-  "F১ সংকৰক তাৰ অৱশিষ্টাশ্ৰয়ী পিতৃ-মাতৃৰ লগত কৰা সংকৰণক কি বোলা হয়",
+  "F1 সংকৰক তাৰ অৱশিষ্টাশ্ৰয়ী পিতৃ-মাতৃৰ লগত কৰা সংকৰণক কি বোলা হয়",
   [["test cross", "পৰীক্ষা সংকৰণ"], ["back cross only", "কেৱল পশ্চাৎ সংকৰণ"], ["reciprocal cross", "পৰস্পৰ সংকৰণ"], ["dihybrid cross", "দ্বিসংকৰ সংকৰণ"]], 0,
   "Crossing with the recessive parent reveals the genotype of the hybrid, so it is a test cross. Every test cross is a back cross, but a back cross with the dominant parent would not reveal the genotype.",
   "অৱশিষ্টাশ্ৰয়ী পিতৃ-মাতৃৰ লগত সংকৰণে সংকৰৰ জিন'টাইপ প্ৰকাশ কৰে, সেয়ে ই পৰীক্ষা সংকৰণ। প্ৰতিটো পৰীক্ষা সংকৰণ পশ্চাৎ সংকৰণ, কিন্তু প্ৰভাৱী পিতৃ-মাতৃৰ লগত পশ্চাৎ সংকৰণে জিন'টাইপ নেদেখুৱায়।");
 
 add("biology-186",
   "The phenotypic ratio of the F2 generation in a dihybrid cross with complete dominance is",
-  "পূৰ্ণ প্ৰভুত্বৰ দ্বিসংকৰ সংকৰণত F২ বংশৰ ফিন'টাইপিক অনুপাত কিমান",
-  [["9 : 3 : 3 : 1", "৯ : ৩ : ৩ : ১"], ["3 : 1", "৩ : ১"], ["1 : 2 : 1", "১ : ২ : ১"], ["1 : 1 : 1 : 1", "১ : ১ : ১ : ১"]], 0,
+  "পূৰ্ণ প্ৰভুত্বৰ দ্বিসংকৰ সংকৰণত F2 বংশৰ ফিন'টাইপিক অনুপাত কিমান",
+  [["9 : 3 : 3 : 1", "9 : 3 : 3 : 1"], ["3 : 1", "3 : 1"], ["1 : 2 : 1", "1 : 2 : 1"], ["1 : 1 : 1 : 1", "1 : 1 : 1 : 1"]], 0,
   "Two independent gene pairs assorting freely give four phenotype classes in 9 : 3 : 3 : 1. The 3 : 1 ratio is monohybrid and 1 : 2 : 1 is a genotypic ratio.",
-  "দুটা স্বাধীন জিনযোৰ স্বাধীনভাৱে সজ্জিত হৈ ৯ : ৩ : ৩ : ১ অনুপাতত চাৰিটা ফিন'টাইপ শ্ৰেণী দিয়ে। ৩ : ১ একসংকৰ আৰু ১ : ২ : ১ জিন'টাইপিক অনুপাত।");
+  "দুটা স্বাধীন জিনযোৰ স্বাধীনভাৱে সজ্জিত হৈ 9 : 3 : 3 : 1 অনুপাতত চাৰিটা ফিন'টাইপ শ্ৰেণী দিয়ে। 3 : 1 একসংকৰ আৰু 1 : 2 : 1 জিন'টাইপিক অনুপাত।");
 
 add("biology-187",
   "How many autosomes are present in a normal human somatic cell?",
   "স্বাভাৱিক মানৱ দেহকোষত কিমানটা অট'ছ'ম থাকে",
-  [["44", "৪৪"], ["46", "৪৬"], ["23", "২৩"], ["22", "২২"]], 0,
+  [["44", "44"], ["46", "46"], ["23", "23"], ["22", "22"]], 0,
   "A somatic cell has 46 chromosomes of which 2 are sex chromosomes, leaving 44 autosomes arranged as 22 pairs. The number 23 is the haploid total including one sex chromosome.",
-  "দেহকোষত ৪৬ টা ক্ৰ'ম'জ'ম, তাৰ ২ টা যৌন ক্ৰ'ম'জ'ম, বাকী ৪৪ টা অট'ছ'ম যি ২২ যোৰত সজ্জিত। ২৩ সংখ্যাটো এটা যৌন ক্ৰ'ম'জ'মসহ হেপ্লইড মুঠ।");
+  "দেহকোষত 46 টা ক্ৰ'ম'জ'ম, তাৰ 2 টা যৌন ক্ৰ'ম'জ'ম, বাকী 44 টা অট'ছ'ম যি 22 যোৰত সজ্জিত। 23 সংখ্যাটো এটা যৌন ক্ৰ'ম'জ'মসহ হেপ্লইড মুঠ।");
 
 add("biology-188",
   "Alternative forms of the same gene occupying the same locus on homologous chromosomes are called",
@@ -211,9 +211,9 @@ add("biology-194",
 add("biology-195",
   "Down syndrome in humans is caused by trisomy of chromosome",
   "মানুহত ডাউন ছিণ্ড্ৰ'ম ক্ৰ'ম'জ'মৰ কিমান নম্বৰটোৰ ট্ৰাইছ'মিৰ বাবে হয়",
-  [["21", "২১"], ["18", "১৮"], ["13", "১৩"], ["23", "২৩"]], 0,
+  [["21", "21"], ["18", "18"], ["13", "13"], ["23", "23"]], 0,
   "Down syndrome is trisomy 21, an extra copy of chromosome 21. Trisomy 18 gives Edwards syndrome and trisomy 13 gives Patau syndrome.",
-  "ডাউন ছিণ্ড্ৰ'ম হ'ল ট্ৰাইছ'মি ২১, অৰ্থাৎ ২১ নম্বৰ ক্ৰ'ম'জ'মৰ এটা অতিৰিক্ত নকল। ট্ৰাইছ'মি ১৮ এ এডৱাৰ্ডছ আৰু ট্ৰাইছ'মি ১৩ এ পাটাউ ছিণ্ড্ৰ'ম দিয়ে।");
+  "ডাউন ছিণ্ড্ৰ'ম হ'ল ট্ৰাইছ'মি 21, অৰ্থাৎ 21 নম্বৰ ক্ৰ'ম'জ'মৰ এটা অতিৰিক্ত নকল। ট্ৰাইছ'মি 18 এ এডৱাৰ্ডছ আৰু ট্ৰাইছ'মি 13 এ পাটাউ ছিণ্ড্ৰ'ম দিয়ে।");
 
 add("biology-196",
   "Colour blindness in humans is inherited as",
@@ -260,9 +260,9 @@ add("biology-201",
 add("biology-202",
   "The haploid number of chromosomes in a human gamete is",
   "মানৱ গেমেটত ক্ৰ'ম'জ'মৰ হেপ্লইড সংখ্যা কিমান",
-  [["23", "২৩"], ["46", "৪৬"], ["44", "৪৪"], ["22", "২২"]], 0,
+  [["23", "23"], ["46", "46"], ["44", "44"], ["22", "22"]], 0,
   "Meiosis halves the diploid 46 to 23, so each gamete carries 22 autosomes plus one sex chromosome. Fusion at fertilisation restores 46.",
-  "মিঅ'ছিছে ডিপ্লইড ৪৬ ক ২৩ লৈ আধা কৰে, সেয়ে প্ৰতিটো গেমেটত ২২ টা অট'ছ'ম আৰু এটা যৌন ক্ৰ'ম'জ'ম থাকে। নিষেচনত মিলি পুনৰ ৪৬ হয়।");
+  "মিঅ'ছিছে ডিপ্লইড 46 ক 23 লৈ আধা কৰে, সেয়ে প্ৰতিটো গেমেটত 22 টা অট'ছ'ম আৰু এটা যৌন ক্ৰ'ম'জ'ম থাকে। নিষেচনত মিলি পুনৰ 46 হয়।");
 
 add("biology-203",
   "Which of the following is a chromosomal disorder rather than a single-gene disorder?",
@@ -348,7 +348,7 @@ add("biology-214",
   "অ্যাসিডিক pH ত কাম কৰা আৰু হাইড্ৰ'লিটিক এনজাইম থকা কোষ অংগাণুটো কি",
   [["lysosome", "লাইছ'জ'ম"], ["ribosome", "ৰাইব'জ'ম"], ["chloroplast", "ক্ল'ৰ'প্লাষ্ট"], ["nucleolus", "নিউক্লিঅ'লাছ"]], 0,
   "Lysosomes maintain a pH near 5 and hold acid hydrolases for intracellular digestion. Ribosomes build protein, chloroplasts photosynthesise and the nucleolus makes rRNA.",
-  "লাইছ'জ'মে pH প্ৰায় ৫ ৰাখে আৰু অন্তঃকোষীয় হজমৰ বাবে অ্যাসিড হাইড্ৰ'লেজ ধৰি ৰাখে। ৰাইব'জ'মে প্ৰ'টিন গঢ়ে, ক্ল'ৰ'প্লাষ্টে সালোক সংশ্লেষণ কৰে আৰু নিউক্লিঅ'লাছে rRNA বনায়।");
+  "লাইছ'জ'মে pH প্ৰায় 5 ৰাখে আৰু অন্তঃকোষীয় হজমৰ বাবে অ্যাসিড হাইড্ৰ'লেজ ধৰি ৰাখে। ৰাইব'জ'মে প্ৰ'টিন গঢ়ে, ক্ল'ৰ'প্লাষ্টে সালোক সংশ্লেষণ কৰে আৰু নিউক্লিঅ'লাছে rRNA বনায়।");
 
 add("biology-215",
   "Which property of water allows insects such as water striders to walk on its surface?",
@@ -402,9 +402,9 @@ add("biology-221",
 add("biology-222",
   "The number of chromosomes in a human gamete and in a human somatic cell respectively is",
   "মানৱ গেমেট আৰু মানৱ দেহকোষত ক্ৰ'ম'জ'মৰ সংখ্যা ক্ৰমে কিমান",
-  [["23 and 46", "২৩ আৰু ৪৬"], ["46 and 23", "৪৬ আৰু ২৩"], ["23 and 23", "২৩ আৰু ২৩"], ["46 and 92", "৪৬ আৰু ৯২"]], 0,
+  [["23 and 46", "23 আৰু 46"], ["46 and 23", "46 আৰু 23"], ["23 and 23", "23 আৰু 23"], ["46 and 92", "46 আৰু 92"]], 0,
   "A gamete is haploid with 23 and a somatic cell diploid with 46, so the zygote returns to 46 after fusion. The reverse order would make gametes diploid.",
-  "গেমেট হেপ্লইড ২৩ আৰু দেহকোষ ডিপ্লইড ৪৬, সেয়ে মিলনৰ পিছত জাইগ'ট পুনৰ ৪৬ হয়। ওলোটা ক্ৰমে গেমেটক ডিপ্লইড কৰি দিব।");
+  "গেমেট হেপ্লইড 23 আৰু দেহকোষ ডিপ্লইড 46, সেয়ে মিলনৰ পিছত জাইগ'ট পুনৰ 46 হয়। ওলোটা ক্ৰমে গেমেটক ডিপ্লইড কৰি দিব।");
 
 add("biology-223",
   "Which one of the following is a vestigial organ in humans?",
@@ -425,9 +425,9 @@ add("biology-224",
 add("biology-225",
   "Pasteurisation of milk involves",
   "গাখীৰৰ পেষ্টুৰীকৰণত কি কৰা হয়",
-  [["heating to about 63 degrees Celsius for 30 minutes then rapid cooling", "প্ৰায় ৬৩ ডিগ্ৰী ছেলছিয়াছত ৩০ মিনিট গৰম কৰি লগে লগে ঠাণ্ডা কৰা"], ["boiling at 121 degrees Celsius for 15 minutes", "১২১ ডিগ্ৰী ছেলছিয়াছত ১৫ মিনিট উতলোৱা"], ["freezing to minus 20 degrees Celsius", "মাইনাছ ২০ ডিগ্ৰী ছেলছিয়াছত জমা"], ["adding antibiotics", "এণ্টিবায়'টিক যোগ কৰা"]], 0,
+  [["heating to about 63 degrees Celsius for 30 minutes then rapid cooling", "প্ৰায় 63 ডিগ্ৰী ছেলছিয়াছত 30 মিনিট গৰম কৰি লগে লগে ঠাণ্ডা কৰা"], ["boiling at 121 degrees Celsius for 15 minutes", "121 ডিগ্ৰী ছেলছিয়াছত 15 মিনিট উতলোৱা"], ["freezing to minus 20 degrees Celsius", "মাইনাছ 20 ডিগ্ৰী ছেলছিয়াছত জমা"], ["adding antibiotics", "এণ্টিবায়'টিক যোগ কৰা"]], 0,
   "Pasteurisation is a mild heat treatment, holding milk near 63 degrees Celsius for half an hour or about 72 degrees Celsius briefly, which kills pathogens without spoiling taste. Autoclaving at 121 degrees Celsius sterilises completely.",
-  "পেষ্টুৰীকৰণ এটা মৃদু তাপ চিকিৎসা, গাখীৰ প্ৰায় ৬৩ ডিগ্ৰী ছেলছিয়াছত আধা ঘণ্টা বা ৭২ ডিগ্ৰী ছেলছিয়াছত কিছু সময় ৰখা হয়, যিয়ে ৰোগজীৱ মাৰে কিন্তু সোৱাদ নষ্ট নকৰে। ১২১ ডিগ্ৰী ছেলছিয়াছত অট'ক্লেভিঙে সম্পূৰ্ণ জীৱাণুমুক্ত কৰে।");
+  "পেষ্টুৰীকৰণ এটা মৃদু তাপ চিকিৎসা, গাখীৰ প্ৰায় 63 ডিগ্ৰী ছেলছিয়াছত আধা ঘণ্টা বা 72 ডিগ্ৰী ছেলছিয়াছত কিছু সময় ৰখা হয়, যিয়ে ৰোগজীৱ মাৰে কিন্তু সোৱাদ নষ্ট নকৰে। 121 ডিগ্ৰী ছেলছিয়াছত অট'ক্লেভিঙে সম্পূৰ্ণ জীৱাণুমুক্ত কৰে।");
 
 add("biology-226",
   "Penicillin, the first antibiotic discovered, was obtained from",
@@ -467,9 +467,9 @@ add("biology-230",
 add("biology-231",
   "Sterilisation by autoclave is achieved by",
   "অট'ক্লেভৰ দ্বাৰা জীৱাণুমুক্তকৰণ কিৰ দ্বাৰা হয়",
-  [["steam under pressure at 121 degrees Celsius", "১২১ ডিগ্ৰী ছেলছিয়াছত চাপযুক্ত ভাপ"], ["dry heat at 60 degrees Celsius", "৬০ ডিগ্ৰী ছেলছিয়াছত শুকান তাপ"], ["ultraviolet light alone", "কেৱল অতি-বেঙুনীয়া ৰশ্মি"], ["filtration through paper", "কাগজেৰে পৰিস্ৰাৱণ"]], 0,
+  [["steam under pressure at 121 degrees Celsius", "121 ডিগ্ৰী ছেলছিয়াছত চাপযুক্ত ভাপ"], ["dry heat at 60 degrees Celsius", "60 ডিগ্ৰী ছেলছিয়াছত শুকান তাপ"], ["ultraviolet light alone", "কেৱল অতি-বেঙুনীয়া ৰশ্মি"], ["filtration through paper", "কাগজেৰে পৰিস্ৰাৱণ"]], 0,
   "An autoclave uses saturated steam at about 121 degrees Celsius under pressure for 15 to 20 minutes, which kills spores as well as vegetative cells. Dry heat at 60 degrees or paper filtration does not sterilise reliably.",
-  "অট'ক্লেভে চাপৰ তলত প্ৰায় ১২১ ডিগ্ৰী ছেলছিয়াছৰ সম্পৃক্ত ভাপ ১৫ ৰপৰা ২০ মিনিট ব্যৱহাৰ কৰে, যিয়ে বীজাণু আৰু কাৰ্যকৰী কোষ দুয়ো মাৰে। ৬০ ডিগ্ৰী শুকান তাপ বা কাগজ পৰিস্ৰাৱণে নিৰ্ভৰযোগ্যভাৱে জীৱাণুমুক্ত নকৰে।");
+  "অট'ক্লেভে চাপৰ তলত প্ৰায় 121 ডিগ্ৰী ছেলছিয়াছৰ সম্পৃক্ত ভাপ 15 ৰপৰা 20 মিনিট ব্যৱহাৰ কৰে, যিয়ে বীজাণু আৰু কাৰ্যকৰী কোষ দুয়ো মাৰে। 60 ডিগ্ৰী শুকান তাপ বা কাগজ পৰিস্ৰাৱণে নিৰ্ভৰযোগ্যভাৱে জীৱাণুমুক্ত নকৰে।");
 
 add("biology-232",
   "In genetic engineering, the small circular DNA molecules used to carry a foreign gene into a host cell are called",
@@ -681,9 +681,9 @@ useLeaf("human-anatomy");
 add("biology-261",
   "The number of pairs of ribs in the human body is",
   "মানুহৰ শৰীৰত পঞ্জৰ কিমান যোৰ",
-  [["12", "১২"], ["10", "১০"], ["14", "১৪"], ["24", "২৪"]], 0,
+  [["12", "12"], ["10", "10"], ["14", "14"], ["24", "24"]], 0,
   "There are 12 pairs, that is 24 ribs in all, of which the last two pairs are floating ribs. Twenty-four is the count of individual ribs, not of pairs.",
-  "১২ যোৰ, অৰ্থাৎ মুঠ ২৪ খন পঞ্জৰ, যাৰ শেষৰ দুযোৰ ওপঙা পঞ্জৰ। ২৪ হ'ল পৃথক পঞ্জৰৰ সংখ্যা, যোৰৰ নহয়।");
+  "12 যোৰ, অৰ্থাৎ মুঠ 24 খন পঞ্জৰ, যাৰ শেষৰ দুযোৰ ওপঙা পঞ্জৰ। 24 হ'ল পৃথক পঞ্জৰৰ সংখ্যা, যোৰৰ নহয়।");
 
 add("biology-262",
   "The joint at the shoulder and the hip, which allows movement in all directions, is a",
@@ -702,9 +702,9 @@ add("biology-263",
 add("biology-264",
   "The total number of teeth in an adult human is",
   "এজন প্ৰাপ্তবয়স্ক মানুহৰ মুঠ দাঁতৰ সংখ্যা কিমান",
-  [["32", "৩২"], ["28", "২৮"], ["20", "২০"], ["36", "৩৬"]], 0,
+  [["32", "32"], ["28", "28"], ["20", "20"], ["36", "36"]], 0,
   "An adult has 32 permanent teeth including four wisdom teeth. The deciduous set has only 20, and 28 is the count before the wisdom teeth erupt.",
-  "প্ৰাপ্তবয়স্কৰ ৩২ টা স্থায়ী দাঁত থাকে, য'ত চাৰিটা জ্ঞান দাঁত। দুগ্ধ দাঁতৰ গোটত কেৱল ২০ টা, আৰু জ্ঞান দাঁত ওলোৱাৰ আগতে ২৮ টা।");
+  "প্ৰাপ্তবয়স্কৰ 32 টা স্থায়ী দাঁত থাকে, য'ত চাৰিটা জ্ঞান দাঁত। দুগ্ধ দাঁতৰ গোটত কেৱল 20 টা, আৰু জ্ঞান দাঁত ওলোৱাৰ আগতে 28 টা।");
 
 add("biology-265",
   "The membrane that covers the lungs is called the",
@@ -758,9 +758,9 @@ add("biology-271",
 add("biology-272",
   "The vertebral column of an adult human consists of",
   "প্ৰাপ্তবয়স্ক মানুহৰ মেৰুদণ্ডত কিমানটা কশেৰুক থাকে",
-  [["33 vertebrae in the child, fused to 26 in the adult", "শিশুত ৩৩ টা, প্ৰাপ্তবয়স্কত ২৬ টালৈ জোৰা লগা"], ["26 vertebrae at all ages", "সকলো বয়সত ২৬ টা"], ["12 vertebrae only", "কেৱল ১২ টা"], ["40 vertebrae", "৪০ টা"]], 0,
+  [["33 vertebrae in the child, fused to 26 in the adult", "শিশুত 33 টা, প্ৰাপ্তবয়স্কত 26 টালৈ জোৰা লগা"], ["26 vertebrae at all ages", "সকলো বয়সত 26 টা"], ["12 vertebrae only", "কেৱল 12 টা"], ["40 vertebrae", "40 টা"]], 0,
   "A child has 33 separate vertebrae, but the sacral and coccygeal ones fuse so the adult column counts as 26. Saying 26 at all ages ignores the fusion.",
-  "শিশুত ৩৩ টা পৃথক কশেৰুক থাকে, কিন্তু ত্ৰিকাস্থি আৰু অনুত্ৰিকাস্থিৰবোৰ জোৰা লাগে, সেয়ে প্ৰাপ্তবয়স্কৰ মেৰুদণ্ড ২৬ টা গণ্য হয়। সকলো বয়সতে ২৬ বুলিলে জোৰা লগাটো উপেক্ষা কৰে।");
+  "শিশুত 33 টা পৃথক কশেৰুক থাকে, কিন্তু ত্ৰিকাস্থি আৰু অনুত্ৰিকাস্থিৰবোৰ জোৰা লাগে, সেয়ে প্ৰাপ্তবয়স্কৰ মেৰুদণ্ড 26 টা গণ্য হয়। সকলো বয়সতে 26 বুলিলে জোৰা লগাটো উপেক্ষা কৰে।");
 
 /* ================= plant-botany ================= */
 useLeaf("plant-botany");
@@ -930,16 +930,16 @@ add("biology-295",
 add("biology-296",
   "Which vitamin deficiency makes a person more prone to infection because it is needed for antibody production?",
   "কোনটো ভিটামিনৰ অভাৱত এণ্টিবডি উৎপাদন কমি সংক্ৰমণৰ আশংকা বাঢ়ে",
-  [["Vitamin C", "ভিটামিন C"], ["Vitamin K", "ভিটামিন K"], ["Vitamin B12", "ভিটামিন B১২"], ["Vitamin E only", "কেৱল ভিটামিন E"]], 0,
+  [["Vitamin C", "ভিটামিন C"], ["Vitamin K", "ভিটামিন K"], ["Vitamin B12", "ভিটামিন B12"], ["Vitamin E only", "কেৱল ভিটামিন E"]], 0,
   "Vitamin C supports collagen formation and immune cell function, so deficiency lowers resistance. Vitamin K acts in clotting and B12 in nerve and red cell formation.",
-  "ভিটামিন C এ ক'লেজেন গঠন আৰু ৰোগ প্ৰতিৰক্ষা কোষৰ কাৰ্যত সহায় কৰে, সেয়ে অভাৱত প্ৰতিৰোধ কমে। ভিটামিন K ৰক্ত জমাৰ আৰু B১২ স্নায়ু তথা লোহিত কণিকা গঠনত কাম কৰে।");
+  "ভিটামিন C এ ক'লেজেন গঠন আৰু ৰোগ প্ৰতিৰক্ষা কোষৰ কাৰ্যত সহায় কৰে, সেয়ে অভাৱত প্ৰতিৰোধ কমে। ভিটামিন K ৰক্ত জমাৰ আৰু B12 স্নায়ু তথা লোহিত কণিকা গঠনত কাম কৰে।");
 
 add("biology-297",
   "The disease in which the body cannot produce enough insulin is",
   "যি ৰোগত শৰীৰে পৰ্যাপ্ত ইনছুলিন উৎপাদন কৰিব নোৱাৰে",
-  [["type 1 diabetes mellitus", "প্ৰকাৰ ১ মধুমেহ"], ["diabetes insipidus", "ডায়েবিটিছ ইনছিপিডাছ"], ["goitre", "গলগণ্ড"], ["kwashiorkor", "কোৱাছিঅৰ্কৰ"]], 0,
+  [["type 1 diabetes mellitus", "প্ৰকাৰ 1 মধুমেহ"], ["diabetes insipidus", "ডায়েবিটিছ ইনছিপিডাছ"], ["goitre", "গলগণ্ড"], ["kwashiorkor", "কোৱাছিঅৰ্কৰ"]], 0,
   "Type 1 diabetes follows destruction of the insulin-making beta cells of the pancreas. Diabetes insipidus is a kidney hormone problem, goitre a thyroid deficiency and kwashiorkor a protein deficiency.",
-  "প্ৰকাৰ ১ মধুমেহত অগ্ন্যাশয়ৰ ইনছুলিন বনোৱা বিটা কোষ নষ্ট হয়। ডায়েবিটিছ ইনছিপিডাছ বৃক্ক হৰম'নৰ সমস্যা, গলগণ্ড থাইৰয়ডৰ অভাৱ আৰু কোৱাছিঅৰ্কৰ প্ৰ'টিনৰ অভাৱ।");
+  "প্ৰকাৰ 1 মধুমেহত অগ্ন্যাশয়ৰ ইনছুলিন বনোৱা বিটা কোষ নষ্ট হয়। ডায়েবিটিছ ইনছিপিডাছ বৃক্ক হৰম'নৰ সমস্যা, গলগণ্ড থাইৰয়ডৰ অভাৱ আৰু কোৱাছিঅৰ্কৰ প্ৰ'টিনৰ অভাৱ।");
 
 add("biology-298",
   "Which of the following is a fungal disease of humans?",
@@ -1080,10 +1080,10 @@ add("biology-316",
 useLeaf("nutrition-vitamins");
 add("biology-317",
   "The deficiency of vitamin B1 causes",
-  "ভিটামিন B১ ৰ অভাৱত কি হয়",
+  "ভিটামিন B1 ৰ অভাৱত কি হয়",
   [["beriberi", "বেৰিবেৰি"], ["scurvy", "স্কাৰ্ভি"], ["rickets", "ৰিকেটছ"], ["pellagra", "পেলাগ্ৰা"]], 0,
   "Thiamine or B1 deficiency damages nerves and the heart, giving beriberi. Scurvy is vitamin C deficiency, rickets vitamin D and pellagra niacin deficiency.",
-  "থায়ামিন বা B১ ৰ অভাৱে স্নায়ু আৰু হৃদয়ৰ ক্ষতি কৰি বেৰিবেৰি কৰে। স্কাৰ্ভি ভিটামিন C, ৰিকেটছ ভিটামিন D আৰু পেলাগ্ৰা নিয়াচিনৰ অভাৱ।");
+  "থায়ামিন বা B1 ৰ অভাৱে স্নায়ু আৰু হৃদয়ৰ ক্ষতি কৰি বেৰিবেৰি কৰে। স্কাৰ্ভি ভিটামিন C, ৰিকেটছ ভিটামিন D আৰু পেলাগ্ৰা নিয়াচিনৰ অভাৱ।");
 
 add("biology-318",
   "Which mineral is essential for the formation of haemoglobin?",
@@ -1123,7 +1123,7 @@ add("biology-322",
 add("biology-323",
   "Which vitamin acts as an antioxidant and is also called tocopherol?",
   "কোনটো ভিটামিন এণ্টিঅক্সিডেণ্ট হিচাপে কাম কৰে আৰু ট'ক'ফেৰল বুলিও কোৱা হয়",
-  [["Vitamin E", "ভিটামিন E"], ["Vitamin C", "ভিটামিন C"], ["Vitamin B6", "ভিটামিন B৬"], ["Vitamin K", "ভিটামিন K"]], 0,
+  [["Vitamin E", "ভিটামিন E"], ["Vitamin C", "ভিটামিন C"], ["Vitamin B6", "ভিটামিন B6"], ["Vitamin K", "ভিটামিন K"]], 0,
   "Vitamin E is a family of tocopherols that protect membrane lipids from oxidation. Vitamin C is ascorbic acid and vitamin K is a clotting factor.",
   "ভিটামিন E ট'ক'ফেৰলৰ পৰিয়াল, যি পৰ্দা লিপিডক জাৰণৰপৰা ৰক্ষা কৰে। ভিটামিন C অ্যাস্কৰবিক অ্যাসিড আৰু ভিটামিন K ৰক্ত জমাৰ কাৰক।");
 
@@ -1137,7 +1137,7 @@ add("biology-324",
 add("biology-325",
   "Excess of which vitamin is stored in the liver and can become toxic if taken in very large doses?",
   "কোনটো ভিটামিন অতিৰিক্ত পৰিমাণত ল'লে যকৃতত জমা হৈ বিষক্ৰিয়া কৰিব পাৰে",
-  [["Vitamin A", "ভিটামিন A"], ["Vitamin C", "ভিটামিন C"], ["Vitamin B1", "ভিটামিন B১"], ["Vitamin B6", "ভিটামিন B৬"]], 0,
+  [["Vitamin A", "ভিটামিন A"], ["Vitamin C", "ভিটামিন C"], ["Vitamin B1", "ভিটামিন B1"], ["Vitamin B6", "ভিটামিন B6"]], 0,
   "Vitamin A is fat-soluble and the liver stores it, so very high doses accumulate and cause hypervitaminosis A. Vitamin C and the B group are water-soluble and any excess is excreted in urine.",
   "ভিটামিন A চৰ্বি-দ্ৰৱণীয় আৰু যকৃতত জমা হয়, সেয়ে অতিশয় বেছি পালে জমা হৈ হাইপাৰভিটামিন'ছিছ A কৰে। ভিটামিন C আৰু B গোট পানী-দ্ৰৱণীয় আৰু অতিৰিক্তখিনি প্ৰস্ৰাৱত ওলাই যায়।");
 
@@ -1160,9 +1160,9 @@ useLeaf("human-physiology");
 add("biology-328",
   "The normal resting heart rate of an adult human is about",
   "এজন প্ৰাপ্তবয়স্ক মানুহৰ স্বাভাৱিক বিশ্ৰামকালীন হৃৎস্পন্দনৰ হাৰ প্ৰায় কিমান",
-  [["72 beats per minute", "মিনিটত ৭২ বাৰ"], ["40 beats per minute", "মিনিটত ৪০ বাৰ"], ["120 beats per minute", "মিনিটত ১২০ বাৰ"], ["150 beats per minute", "মিনিটত ১৫০ বাৰ"]], 0,
+  [["72 beats per minute", "মিনিটত 72 বাৰ"], ["40 beats per minute", "মিনিটত 40 বাৰ"], ["120 beats per minute", "মিনিটত 120 বাৰ"], ["150 beats per minute", "মিনিটত 150 বাৰ"]], 0,
   "A healthy adult heart beats about seventy-two times a minute at rest. Forty is bradycardia, while 120 and 150 are rates seen during exercise or fever.",
-  "সুস্থ প্ৰাপ্তবয়স্কৰ হৃদয়ে বিশ্ৰামত মিনিটত প্ৰায় বাহাত্তৰ বাৰ স্পন্দন কৰে। চল্লিশ ব্ৰেডিকাৰ্ডিয়া, আৰু ১২০ তথা ১৫০ ব্যায়াম বা জ্বৰৰ হাৰ।");
+  "সুস্থ প্ৰাপ্তবয়স্কৰ হৃদয়ে বিশ্ৰামত মিনিটত প্ৰায় বাহাত্তৰ বাৰ স্পন্দন কৰে। চল্লিশ ব্ৰেডিকাৰ্ডিয়া, আৰু 120 তথা 150 ব্যায়াম বা জ্বৰৰ হাৰ।");
 
 add("biology-329",
   "The part of the nephron where most reabsorption of glucose and amino acids takes place is the",
@@ -1254,7 +1254,7 @@ useLeaf("nutrition-vitamins");
 add("biology-341",
   "Which vitamin is needed for the normal clotting of blood?",
   "ৰক্ত স্বাভাৱিকভাৱে জমিবলৈ কোনটো ভিটামিন প্ৰয়োজন",
-  [["Vitamin K", "ভিটামিন K"], ["Vitamin C", "ভিটামিন C"], ["Vitamin A", "ভিটামিন A"], ["Vitamin B2", "ভিটামিন B২"]], 0,
+  [["Vitamin K", "ভিটামিন K"], ["Vitamin C", "ভিটামিন C"], ["Vitamin A", "ভিটামিন A"], ["Vitamin B2", "ভিটামিন B2"]], 0,
   "Vitamin K is required by the liver to make prothrombin and other clotting factors, so its lack delays clotting. Vitamin C builds collagen and vitamin A supports vision.",
   "যকৃয়ে প্ৰথ্ৰম্বিন আৰু অন্য জমা কাৰক বনাবলৈ ভিটামিন K লাগে, সেয়ে অভাৱত জমা পলম হয়। ভিটামিন C এ ক'লেজেন আৰু ভিটামিন A এ দৃষ্টি সহায় কৰে।");
 
@@ -1268,7 +1268,7 @@ add("biology-342",
 add("biology-343",
   "Night blindness is an early sign of the deficiency of",
   "ৰাতি কণা হোৱা কিৰ অভাৱৰ প্ৰাৰম্ভিক চিন",
-  [["vitamin A", "ভিটামিন A"], ["vitamin D", "ভিটামিন D"], ["vitamin K", "ভিটামিন K"], ["vitamin B12", "ভিটামিন B১২"]], 0,
+  [["vitamin A", "ভিটামিন A"], ["vitamin D", "ভিটামিন D"], ["vitamin K", "ভিটামিন K"], ["vitamin B12", "ভিটামিন B12"]], 0,
   "Vitamin A forms the visual pigment rhodopsin, so a shortfall first shows as poor vision in dim light. Vitamin D deficiency causes rickets and K deficiency bleeding.",
   "ভিটামিন A এ দৃষ্টি ৰঞ্জক ৰ'ড'পছিন গঢ়ে, সেয়ে অভাৱত প্ৰথমে ম্লান পোহৰত কম দেখা যায়। ভিটামিন D ৰ অভাৱত ৰিকেটছ আৰু K ৰ অভাৱত ৰক্তক্ষৰণ হয়।");
 

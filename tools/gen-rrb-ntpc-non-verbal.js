@@ -852,7 +852,7 @@ const SERIES = [
     term: (k, v) => serHalfDisc(v.rot + 45 * k),
     variants: (() => { const a = []; for (let r = 0; r < 8; r++) a.push({ rot: 45 * r }); return a; })(),
     off: (v) => [v.rot + 45 * 5, v.rot + 45 * 3, v.rot + 45 * 2] },
-  { en: "Choose the figure that comes next in the series.", as: "শৃংখলাত পৰৱৰ্তী চিত্ৰটো বাছনি কৰক।", exEn: "The triangle turns by 90 degrees at each step, so the next figure is turned by 90 degrees again.", exAs: "ত্ৰিভুজটো প্ৰতিটো পদক্ষেপত ৯০ ডিগ্ৰী ঘূৰে, সেয়ে পৰৱৰ্তী চিত্ৰটো আকৌ ৯০ ডিগ্ৰী ঘূৰি থাকে।",
+  { en: "Choose the figure that comes next in the series.", as: "শৃংখলাত পৰৱৰ্তী চিত্ৰটো বাছনি কৰক।", exEn: "The triangle turns by 90 degrees at each step, so the next figure is turned by 90 degrees again.", exAs: "ত্ৰিভুজটো প্ৰতিটো পদক্ষেপত 90 ডিগ্ৰী ঘূৰে, সেয়ে পৰৱৰ্তী চিত্ৰটো আকৌ 90 ডিগ্ৰী ঘূৰি থাকে।",
     term: (k, v) => serTriRot(v.rot + 90 * k),
     variants: (() => { const a = []; for (let r = 0; r < 4; r++) a.push({ rot: 90 * r }); return a; })(),
     off: (v) => [v.rot + 90 * 5, v.rot + 90 * 3, v.rot + 180] },

@@ -294,25 +294,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2500 BCE",
-        "as": "খ্ৰীষ্টপূৰ্ব ২৫০০"
+        "as": "খ্ৰীষ্টপূৰ্ব 2500"
       },
       {
         "en": "1500 BCE",
-        "as": "খ্ৰীষ্টপূৰ্ব ১৫০০"
+        "as": "খ্ৰীষ্টপূৰ্ব 1500"
       },
       {
         "en": "1000 BCE",
-        "as": "খ্ৰীষ্টপূৰ্ব ১০০০"
+        "as": "খ্ৰীষ্টপূৰ্ব 1000"
       },
       {
         "en": "1900 BCE",
-        "as": "খ্ৰীষ্টপূৰ্ব ১৯০০"
+        "as": "খ্ৰীষ্টপূৰ্ব 1900"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The urban phase ends then, which is why the date is given. 2500 BCE is its mature peak and the others are later.",
-      "as": "নগৰীয় পৰ্যায় তেতিয়া শেষ হয়, সেয়ে তাৰিখ দিয়া হয়। খ্ৰীষ্টপূৰ্ব ২৫০০ ইয়াৰ পূৰ্ণ শিখৰ আৰু বাকীবোৰ পিছৰ।"
+      "as": "নগৰীয় পৰ্যায় তেতিয়া শেষ হয়, সেয়ে তাৰিখ দিয়া হয়। খ্ৰীষ্টপূৰ্ব 2500 ইয়াৰ পূৰ্ণ শিখৰ আৰু বাকীবোৰ পিছৰ।"
     }
   },
   {
@@ -3642,25 +3642,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1192",
-        "as": "১১৯২"
+        "as": "1192"
       },
       {
         "en": "1290",
-        "as": "১২৯০"
+        "as": "1290"
       },
       {
         "en": "1526",
-        "as": "১৫২৬"
+        "as": "1526"
       },
       {
         "en": "1206",
-        "as": "১২০৬"
+        "as": "1206"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Qutb-ud-din Aibak took the throne that year, which is why the date is asked. 1192 is Tarain and 1526 the first Panipat.",
-      "as": "সেই বছৰত কুতুবউদ্দিন আইবাকে সিংহাসন লৈছিল, সেয়ে তাৰিখ সোধা হয়। ১১৯২ তাৰাইন আৰু ১৫২৬ প্ৰথম পানিপথ।"
+      "as": "সেই বছৰত কুতুবউদ্দিন আইবাকে সিংহাসন লৈছিল, সেয়ে তাৰিখ সোধা হয়। 1192 তাৰাইন আৰু 1526 প্ৰথম পানিপথ।"
     }
   },
   {
@@ -3877,7 +3877,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "The Mughal victory in 1526 closed it, which is why Babur is named. Akbar, Sher Shah and Timur belong elsewhere.",
-      "as": "১৫২৬ চনৰ মোগল বিজয়ে ইয়াক শেষ কৰিছিল, সেয়ে বাবুৰৰ নাম। আকবৰ, শেৰ শাহ আৰু তৈমুৰ আন ঠাইৰ।"
+      "as": "1526 চনৰ মোগল বিজয়ে ইয়াক শেষ কৰিছিল, সেয়ে বাবুৰৰ নাম। আকবৰ, শেৰ শাহ আৰু তৈমুৰ আন ঠাইৰ।"
     }
   },
   {
@@ -3890,25 +3890,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1206",
-        "as": "১২০৬"
+        "as": "1206"
       },
       {
         "en": "1526",
-        "as": "১৫২৬"
+        "as": "1526"
       },
       {
         "en": "1565",
-        "as": "১৫৬৫"
+        "as": "1565"
       },
       {
         "en": "1336",
-        "as": "১৩৩৬"
+        "as": "1336"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Harihara and Bukka set it up that year, which is why the date is asked. 1206 and 1526 are Delhi dates and 1565 the fall.",
-      "as": "হৰিহৰ আৰু বুক্কাই সেই বছৰত ইয়াক স্থাপন কৰিছিল, সেয়ে তাৰিখ সোধা হয়। ১২০৬ আৰু ১৫২৬ দিল্লীৰ আৰু ১৫৬৫ পতন।"
+      "as": "হৰিহৰ আৰু বুক্কাই সেই বছৰত ইয়াক স্থাপন কৰিছিল, সেয়ে তাৰিখ সোধা হয়। 1206 আৰু 1526 দিল্লীৰ আৰু 1565 পতন।"
     }
   },
   {
@@ -3947,7 +3947,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The battle that ended Vijayanagara's dominance in 1565 was the battle of",
-      "as": "১৫৬৫ চনত বিজয়নগৰৰ প্ৰাধান্য শেষ কৰা যুদ্ধ"
+      "as": "1565 চনত বিজয়নগৰৰ প্ৰাধান্য শেষ কৰা যুদ্ধ"
     },
     "options": [
       {
@@ -4094,7 +4094,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "The 1526 victory founded Mughal rule, which is why it is named. Khanwa and Chausa were later battles.",
-      "as": "১৫২৬ ৰ বিজয়ে মোগল শাসন প্ৰতিষ্ঠা কৰিছিল, সেয়ে ইয়াৰ নাম। খানৱা আৰু চৌসা পিছৰ যুদ্ধ।"
+      "as": "1526 ৰ বিজয়ে মোগল শাসন প্ৰতিষ্ঠা কৰিছিল, সেয়ে ইয়াৰ নাম। খানৱা আৰু চৌসা পিছৰ যুদ্ধ।"
     }
   },
   {
@@ -4169,19 +4169,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1605 to 1627",
-        "as": "১৬০৫ ৰপৰা ১৬২৭"
+        "as": "1605 ৰপৰা 1627"
       },
       {
         "en": "1658 to 1707",
-        "as": "১৬৫৮ ৰপৰা ১৭০৭"
+        "as": "1658 ৰপৰা 1707"
       },
       {
         "en": "1556 to 1605",
-        "as": "১৫৫৬ ৰপৰা ১৬০৫"
+        "as": "1556 ৰপৰা 1605"
       },
       {
         "en": "1526 to 1530",
-        "as": "১৫২৬ ৰপৰা ১৫৩০"
+        "as": "1526 ৰপৰা 1530"
       }
     ],
     "correct": 2,
@@ -4350,7 +4350,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The second battle of Panipat in 1556 established the rule of",
-      "as": "১৫৫৬ চনৰ দ্বিতীয় পানিপথ যুদ্ধই কাৰ শাসন প্ৰতিষ্ঠা কৰিছিল"
+      "as": "1556 চনৰ দ্বিতীয় পানিপথ যুদ্ধই কাৰ শাসন প্ৰতিষ্ঠা কৰিছিল"
     },
     "options": [
       {
@@ -4466,7 +4466,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "He was crowned in 1674, which is why he is named. The others were later leaders of the confederacy.",
-      "as": "তেওঁ ১৬৭৪ চনত অভিষিক্ত হৈছিল, সেয়ে তেওঁৰ নাম। বাকীবোৰ সংঘৰ পিছৰ নেতা।"
+      "as": "তেওঁ 1674 চনত অভিষিক্ত হৈছিল, সেয়ে তেওঁৰ নাম। বাকীবোৰ সংঘৰ পিছৰ নেতা।"
     }
   },
   {
@@ -4505,7 +4505,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The Maratha power was checked at the third battle of Panipat in 1761 by",
-      "as": "১৭৬১ চনৰ তৃতীয় পানিপথ যুদ্ধত মাৰাঠা শক্তি ৰোধ কৰিছিল"
+      "as": "1761 চনৰ তৃতীয় পানিপথ যুদ্ধত মাৰাঠা শক্তি ৰোধ কৰিছিল"
     },
     "options": [
       {
@@ -4714,7 +4714,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "The 1527 battle broke Rajput resistance, which is why it is named. Panipat and Chausa were other battles.",
-      "as": "১৫২৭ ৰ যুদ্ধই ৰাজপুত প্ৰতিৰোধ ভাঙিছিল, সেয়ে ইয়াৰ নাম। পানিপথ আৰু চৌসা আন যুদ্ধ।"
+      "as": "1527 ৰ যুদ্ধই ৰাজপুত প্ৰতিৰোধ ভাঙিছিল, সেয়ে ইয়াৰ নাম। পানিপথ আৰু চৌসা আন যুদ্ধ।"
     }
   },
   {
@@ -5099,25 +5099,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1398",
-        "as": "১৩৯৮"
+        "as": "1398"
       },
       {
         "en": "1206",
-        "as": "১২০৬"
+        "as": "1206"
       },
       {
         "en": "1526",
-        "as": "১৫২৬"
+        "as": "1526"
       },
       {
         "en": "1739",
-        "as": "১৭৩৯"
+        "as": "1739"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The raid devastated the city, which is why the date is asked. 1206 and 1526 are Sultanate dates and 1739 Nadir Shah.",
-      "as": "আক্ৰমণে নগৰ ধ্বংস কৰিছিল, সেয়ে তাৰিখ সোধা হয়। ১২০৬ আৰু ১৫২৬ চুলতানীৰ আৰু ১৭৩৯ নাদিৰ শাহ।"
+      "as": "আক্ৰমণে নগৰ ধ্বংস কৰিছিল, সেয়ে তাৰিখ সোধা হয়। 1206 আৰু 1526 চুলতানীৰ আৰু 1739 নাদিৰ শাহ।"
     }
   },
   {
@@ -5130,19 +5130,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1398",
-        "as": "১৩৯৮"
+        "as": "1398"
       },
       {
         "en": "1761",
-        "as": "১৭৬১"
+        "as": "1761"
       },
       {
         "en": "1857",
-        "as": "১৮৫৭"
+        "as": "1857"
       },
       {
         "en": "1739",
-        "as": "১৭৩৯"
+        "as": "1739"
       }
     ],
     "correct": 3,
@@ -5272,7 +5272,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "He took power in 1290, which is why he is named. Alauddin was his successor.",
-      "as": "তেওঁ ১২৯০ চনত ক্ষমতা লৈছিল, সেয়ে তেওঁৰ নাম। আলাউদ্দিন তেওঁৰ উত্তৰাধিকাৰী।"
+      "as": "তেওঁ 1290 চনত ক্ষমতা লৈছিল, সেয়ে তেওঁৰ নাম। আলাউদ্দিন তেওঁৰ উত্তৰাধিকাৰী।"
     }
   },
   {
@@ -5303,7 +5303,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "They ruled until 1526, which is why they are last. The others came earlier.",
-      "as": "তেওঁলোকে ১৫২৬ লৈকে ৰাজত্ব কৰিছিল, সেয়ে তেওঁলোক শেষ। বাকীবোৰ আগতে আহিছিল।"
+      "as": "তেওঁলোকে 1526 লৈকে ৰাজত্ব কৰিছিল, সেয়ে তেওঁলোক শেষ। বাকীবোৰ আগতে আহিছিল।"
     }
   },
   {
@@ -5365,7 +5365,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "His rule ended in 1857, which is why he is last. The others describe different rulers.",
-      "as": "তেওঁৰ শাসন ১৮৫৭ ত শেষ হৈছিল, সেয়ে তেওঁ শেষ। বাকীয়ে আন শাসক বুজায়।"
+      "as": "তেওঁৰ শাসন 1857 ত শেষ হৈছিল, সেয়ে তেওঁ শেষ। বাকীয়ে আন শাসক বুজায়।"
     }
   },
   {
@@ -5564,19 +5564,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1526",
-        "as": "১৫২৬"
+        "as": "1526"
       },
       {
         "en": "1699",
-        "as": "১৬৯৯"
+        "as": "1699"
       },
       {
         "en": "1606",
-        "as": "১৬০৬"
+        "as": "1606"
       },
       {
         "en": "1708",
-        "as": "১৭০৮"
+        "as": "1708"
       }
     ],
     "correct": 1,
@@ -5892,7 +5892,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "The hill fort hosted it in 1674, which is why it is named. The others are other Maratha centres.",
-      "as": "পাহাৰীয়া দুৰ্গে ১৬৭৪ চনত ইয়াক ধৰিছিল, সেয়ে ইয়াৰ নাম। বাকীবোৰ আন মাৰাঠা কেন্দ্ৰ।"
+      "as": "পাহাৰীয়া দুৰ্গে 1674 চনত ইয়াক ধৰিছিল, সেয়ে ইয়াৰ নাম। বাকীবোৰ আন মাৰাঠা কেন্দ্ৰ।"
     }
   },
   {
@@ -5936,25 +5936,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1761",
-        "as": "১৭৬১"
+        "as": "1761"
       },
       {
         "en": "1398",
-        "as": "১৩৯৮"
+        "as": "1398"
       },
       {
         "en": "1526",
-        "as": "১৫২৬"
+        "as": "1526"
       },
       {
         "en": "1556",
-        "as": "১৫৫৬"
+        "as": "1556"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The 1526 battle opened Mughal rule, which is why the year is the answer. The others are other battles.",
-      "as": "১৫২৬ ৰ যুদ্ধই মোগল শাসন আৰম্ভ কৰিছিল, সেয়ে বছৰটো উত্তৰ। বাকীবোৰ আন যুদ্ধ।"
+      "as": "1526 ৰ যুদ্ধই মোগল শাসন আৰম্ভ কৰিছিল, সেয়ে বছৰটো উত্তৰ। বাকীবোৰ আন যুদ্ধ।"
     }
   },
   {
@@ -5967,19 +5967,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1556",
-        "as": "১৫৫৬"
+        "as": "1556"
       },
       {
         "en": "1526",
-        "as": "১৫২৬"
+        "as": "1526"
       },
       {
         "en": "1761",
-        "as": "১৭৬১"
+        "as": "1761"
       },
       {
         "en": "1857",
-        "as": "১৮৫৭"
+        "as": "1857"
       }
     ],
     "correct": 0,
@@ -5998,19 +5998,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1526",
-        "as": "১৫২৬"
+        "as": "1526"
       },
       {
         "en": "1556",
-        "as": "১৫৫৬"
+        "as": "1556"
       },
       {
         "en": "1707",
-        "as": "১৭০৭"
+        "as": "1707"
       },
       {
         "en": "1761",
-        "as": "১৭৬১"
+        "as": "1761"
       }
     ],
     "correct": 3,
@@ -6024,7 +6024,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The Mughal empire's decline after 1707 is linked to",
-      "as": "১৭০৭ চনৰ পিছত মোগল সাম্ৰাজ্যৰ পতন কাৰ লগত জড়িত"
+      "as": "1707 চনৰ পিছত মোগল সাম্ৰাজ্যৰ পতন কাৰ লগত জড়িত"
     },
     "options": [
       {
@@ -7300,25 +7300,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1707",
-        "as": "১৭০৭"
+        "as": "1707"
       },
       {
         "en": "1600",
-        "as": "১৬০০"
+        "as": "1600"
       },
       {
         "en": "1757",
-        "as": "১৭৫৭"
+        "as": "1757"
       },
       {
         "en": "1858",
-        "as": "১৮৫৮"
+        "as": "1858"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Elizabeth I gave the monopoly that year, which is why the date is asked. 1757 is Plassey and 1858 Crown rule.",
-      "as": "এলিজাবেথ প্ৰথমে সেই বছৰত একচেটিয়া অধিকাৰ দিছিল, সেয়ে তাৰিখ সোধা হয়। ১৭৫৭ পলাশী আৰু ১৮৫৮ ক্ৰাউন শাসন।"
+      "as": "এলিজাবেথ প্ৰথমে সেই বছৰত একচেটিয়া অধিকাৰ দিছিল, সেয়ে তাৰিখ সোধা হয়। 1757 পলাশী আৰু 1858 ক্ৰাউন শাসন।"
     }
   },
   {
@@ -7331,25 +7331,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1757",
-        "as": "১৭৫৭"
+        "as": "1757"
       },
       {
         "en": "1764",
-        "as": "১৭৬৪"
+        "as": "1764"
       },
       {
         "en": "1857",
-        "as": "১৮৫৭"
+        "as": "1857"
       },
       {
         "en": "1707",
-        "as": "১৭০৭"
+        "as": "1707"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The battle was fought in 1757, which is why the year is the answer. 1764 is Buxar and the others are other years.",
-      "as": "যুদ্ধ ১৭৫৭ চনত হৈছিল, সেয়ে বছৰটো উত্তৰ। ১৭৬৪ বক্সাৰ আৰু বাকীবোৰ আন বছৰ।"
+      "as": "যুদ্ধ 1757 চনত হৈছিল, সেয়ে বছৰটো উত্তৰ। 1764 বক্সাৰ আৰু বাকীবোৰ আন বছৰ।"
     }
   },
   {
@@ -7362,19 +7362,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1757",
-        "as": "১৭৫৭"
+        "as": "1757"
       },
       {
         "en": "1857",
-        "as": "১৮৫৭"
+        "as": "1857"
       },
       {
         "en": "1799",
-        "as": "১৭৯৯"
+        "as": "1799"
       },
       {
         "en": "1764",
-        "as": "১৭৬৪"
+        "as": "1764"
       }
     ],
     "correct": 3,
@@ -7424,19 +7424,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1793",
-        "as": "১৭৯৩"
+        "as": "1793"
       },
       {
         "en": "1765",
-        "as": "১৭৬৫"
+        "as": "1765"
       },
       {
         "en": "1757",
-        "as": "১৭৫৭"
+        "as": "1757"
       },
       {
         "en": "1773",
-        "as": "১৭৭৩"
+        "as": "1773"
       }
     ],
     "correct": 1,
@@ -7455,25 +7455,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1773",
-        "as": "১৭৭৩"
+        "as": "1773"
       },
       {
         "en": "1784",
-        "as": "১৭৮৪"
+        "as": "1784"
       },
       {
         "en": "1793",
-        "as": "১৭৯৩"
+        "as": "1793"
       },
       {
         "en": "1813",
-        "as": "১৮১৩"
+        "as": "1813"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The 1773 Act began parliamentary oversight, which is why that year is the answer. The others are later Acts.",
-      "as": "১৭৭৩ ৰ আইনে সংসদীয় নজৰদাৰী আৰম্ভ কৰিছিল, সেয়ে সেই বছৰ উত্তৰ। বাকীবোৰ পিছৰ আইন।"
+      "as": "1773 ৰ আইনে সংসদীয় নজৰদাৰী আৰম্ভ কৰিছিল, সেয়ে সেই বছৰ উত্তৰ। বাকীবোৰ পিছৰ আইন।"
     }
   },
   {
@@ -7535,7 +7535,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "The 1793 settlement was his, which is why he is named. The others introduced other policies.",
-      "as": "১৭৯৩ ৰ বন্দোৱস্ত তেওঁৰ, সেয়ে তেওঁৰ নাম। বাকীয়ে আন নীতি প্ৰৱৰ্তন কৰিছিল।"
+      "as": "1793 ৰ বন্দোৱস্ত তেওঁৰ, সেয়ে তেওঁৰ নাম। বাকীয়ে আন নীতি প্ৰৱৰ্তন কৰিছিল।"
     }
   },
   {
@@ -7680,7 +7680,7 @@ module.exports = { questions: [
       },
       {
         "en": "it rebelled in 1857",
-        "as": "ই ১৮৫৭ ত বিদ্ৰোহ কৰিছিল"
+        "as": "ই 1857 ত বিদ্ৰোহ কৰিছিল"
       },
       {
         "en": "it had no revenue",
@@ -7698,7 +7698,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The 1853 railway in India linked Bombay with",
-      "as": "১৮৫৩ চনৰ ভাৰতীয় ৰেলপথে বোম্বেক কাৰ লগত জুৰিছিল"
+      "as": "1853 চনৰ ভাৰতীয় ৰেলপথে বোম্বেক কাৰ লগত জুৰিছিল"
     },
     "options": [
       {
@@ -7729,7 +7729,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The sepoys first rose in May 1857 at",
-      "as": "মে ১৮৫৭ ত সৈনিকসকলে প্ৰথম বিদ্ৰোহ কৰিছিল ক'ত"
+      "as": "মে 1857 ত সৈনিকসকলে প্ৰথম বিদ্ৰোহ কৰিছিল ক'ত"
     },
     "options": [
       {
@@ -7760,7 +7760,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The nominal leader of the 1857 revolt at Delhi was",
-      "as": "দিল্লীত ১৮৫৭ বিদ্ৰোহৰ নামমাত্ৰ নেতা আছিল"
+      "as": "দিল্লীত 1857 বিদ্ৰোহৰ নামমাত্ৰ নেতা আছিল"
     },
     "options": [
       {
@@ -7791,7 +7791,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The leader of the 1857 revolt at Kanpur was",
-      "as": "কানপুৰত ১৮৫৭ বিদ্ৰোহৰ নেতা আছিল"
+      "as": "কানপুৰত 1857 বিদ্ৰোহৰ নেতা আছিল"
     },
     "options": [
       {
@@ -7822,7 +7822,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The leader of the 1857 revolt at Jhansi was",
-      "as": "ঝাঁসীত ১৮৫৭ বিদ্ৰোহৰ নেত্ৰী আছিল"
+      "as": "ঝাঁসীত 1857 বিদ্ৰোহৰ নেত্ৰী আছিল"
     },
     "options": [
       {
@@ -7853,7 +7853,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The leader of the 1857 revolt in Bihar was",
-      "as": "বিহাৰত ১৮৫৭ বিদ্ৰোহৰ নেতা আছিল"
+      "as": "বিহাৰত 1857 বিদ্ৰোহৰ নেতা আছিল"
     },
     "options": [
       {
@@ -7884,7 +7884,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The leader of the 1857 revolt at Lucknow was",
-      "as": "লক্ষ্ণৌত ১৮৫৭ বিদ্ৰোহৰ নেত্ৰী আছিল"
+      "as": "লক্ষ্ণৌত 1857 বিদ্ৰোহৰ নেত্ৰী আছিল"
     },
     "options": [
       {
@@ -7915,7 +7915,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The 1857 revolt was described as the first war of independence by",
-      "as": "১৮৫৭ বিদ্ৰোহক প্ৰথম স্বাধীনতা যুদ্ধ বুলি বৰ্ণনা কৰিছিল"
+      "as": "1857 বিদ্ৰোহক প্ৰথম স্বাধীনতা যুদ্ধ বুলি বৰ্ণনা কৰিছিল"
     },
     "options": [
       {
@@ -7946,7 +7946,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The Government of India Act of 1858 transferred power to the",
-      "as": "১৮৫৮ চনৰ ভাৰত শাসন আইনে ক্ষমতা হস্তান্তৰ কৰিছিল কাৰ ওপৰত"
+      "as": "1858 চনৰ ভাৰত শাসন আইনে ক্ষমতা হস্তান্তৰ কৰিছিল কাৰ ওপৰত"
     },
     "options": [
       {
@@ -7982,25 +7982,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1905",
-        "as": "১৯০৫"
+        "as": "1905"
       },
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       },
       {
         "en": "1885",
-        "as": "১৮৮৫"
+        "as": "1885"
       },
       {
         "en": "1857",
-        "as": "১৮৫৭"
+        "as": "1857"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The party was founded in 1885, which is why the year is the answer. The others are other years.",
-      "as": "দল ১৮৮৫ চনত প্ৰতিষ্ঠিত, সেয়ে বছৰটো উত্তৰ। বাকীবোৰ আন বছৰ।"
+      "as": "দল 1885 চনত প্ৰতিষ্ঠিত, সেয়ে বছৰটো উত্তৰ। বাকীবোৰ আন বছৰ।"
     }
   },
   {
@@ -8106,25 +8106,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1911",
-        "as": "১৯১১"
+        "as": "1911"
       },
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       },
       {
         "en": "1905",
-        "as": "১৯০৫"
+        "as": "1905"
       },
       {
         "en": "1885",
-        "as": "১৮৮৫"
+        "as": "1885"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The split took effect in 1905, which is why the year is the answer. 1911 saw the reversal.",
-      "as": "বিভাজন ১৯০৫ ত কাৰ্যকৰী, সেয়ে বছৰটো উত্তৰ। ১৯১১ ত প্ৰত্যাহাৰ।"
+      "as": "বিভাজন 1905 ত কাৰ্যকৰী, সেয়ে বছৰটো উত্তৰ। 1911 ত প্ৰত্যাহাৰ।"
     }
   },
   {
@@ -8168,25 +8168,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1940",
-        "as": "১৯৪০"
+        "as": "1940"
       },
       {
         "en": "1906",
-        "as": "১৯০৬"
+        "as": "1906"
       },
       {
         "en": "1885",
-        "as": "১৮৮৫"
+        "as": "1885"
       },
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "It was formed at Dacca that year, which is why the date is asked. 1940 is the Lahore resolution.",
-      "as": "সেই বছৰত ঢাকাত ই গঠিত হৈছিল, সেয়ে তাৰিখ সোধা হয়। ১৯৪০ লাহোৰ প্ৰস্তাৱ।"
+      "as": "সেই বছৰত ঢাকাত ই গঠিত হৈছিল, সেয়ে তাৰিখ সোধা হয়। 1940 লাহোৰ প্ৰস্তাৱ।"
     }
   },
   {
@@ -8199,25 +8199,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       },
       {
         "en": "1909",
-        "as": "১৯০৯"
+        "as": "1909"
       },
       {
         "en": "1935",
-        "as": "১৯৩৫"
+        "as": "1935"
       },
       {
         "en": "1942",
-        "as": "১৯৪২"
+        "as": "1942"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The Act was passed in 1919, which is why the year is the answer. The others are other laws.",
-      "as": "আইন ১৯১৯ চনত গৃহীত, সেয়ে বছৰটো উত্তৰ। বাকীবোৰ আন আইন।"
+      "as": "আইন 1919 চনত গৃহীত, সেয়ে বছৰটো উত্তৰ। বাকীবোৰ আন আইন।"
     }
   },
   {
@@ -8230,25 +8230,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1922",
-        "as": "১৯২২"
+        "as": "1922"
       },
       {
         "en": "1930",
-        "as": "১৯৩০"
+        "as": "1930"
       },
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       },
       {
         "en": "1905",
-        "as": "১৯০৫"
+        "as": "1905"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The firing happened in 1919, which is why the year is the answer. The others are other events.",
-      "as": "গুলিচালনা ১৯১৯ ত হৈছিল, সেয়ে বছৰটো উত্তৰ। বাকীবোৰ আন ঘটনা।"
+      "as": "গুলিচালনা 1919 ত হৈছিল, সেয়ে বছৰটো উত্তৰ। বাকীবোৰ আন ঘটনা।"
     }
   },
   {
@@ -8292,25 +8292,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1942",
-        "as": "১৯৪২"
+        "as": "1942"
       },
       {
         "en": "1920",
-        "as": "১৯২০"
+        "as": "1920"
       },
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       },
       {
         "en": "1930",
-        "as": "১৯৩০"
+        "as": "1930"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The campaign started in 1920, which is why the year is the answer. 1919 is Rowlatt and 1930 civil disobedience.",
-      "as": "অভিযান ১৯২০ চনত আৰম্ভ হৈছিল, সেয়ে বছৰটো উত্তৰ। ১৯১৯ ৰাউলাট আৰু ১৯৩০ আইন অমান্য।"
+      "as": "অভিযান 1920 চনত আৰম্ভ হৈছিল, সেয়ে বছৰটো উত্তৰ। 1919 ৰাউলাট আৰু 1930 আইন অমান্য।"
     }
   },
   {
@@ -8372,7 +8372,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "The salt law was broken in 1930, which is why the march is named. The others are other campaigns.",
-      "as": "১৯৩০ চনত লৱণ আইন ভঙা হৈছিল, সেয়ে যাত্ৰাৰ নাম। বাকীবোৰ আন অভিযান।"
+      "as": "1930 চনত লৱণ আইন ভঙা হৈছিল, সেয়ে যাত্ৰাৰ নাম। বাকীবোৰ আন অভিযান।"
     }
   },
   {
@@ -8385,19 +8385,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "500 miles",
-        "as": "৫০০ মাইল"
+        "as": "500 মাইল"
       },
       {
         "en": "50 miles",
-        "as": "৫০ মাইল"
+        "as": "50 মাইল"
       },
       {
         "en": "240 miles",
-        "as": "২৪০ মাইল"
+        "as": "240 মাইল"
       },
       {
         "en": "100 miles",
-        "as": "১০০ মাইল"
+        "as": "100 মাইল"
       }
     ],
     "correct": 2,
@@ -8416,19 +8416,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1942",
-        "as": "১৯৪২"
+        "as": "1942"
       },
       {
         "en": "1931",
-        "as": "১৯৩১"
+        "as": "1931"
       },
       {
         "en": "1930",
-        "as": "১৯৩০"
+        "as": "1930"
       },
       {
         "en": "1935",
-        "as": "১৯৩৫"
+        "as": "1935"
       }
     ],
     "correct": 1,
@@ -8504,7 +8504,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The reserved seats compromise of 1932 was agreed by Gandhi with",
-      "as": "১৯৩২ ৰ আৰক্ষিত আসনৰ আপোচ গান্ধীয়ে কাৰ লগত কৰিছিল"
+      "as": "1932 ৰ আৰক্ষিত আসনৰ আপোচ গান্ধীয়ে কাৰ লগত কৰিছিল"
     },
     "options": [
       {
@@ -8535,7 +8535,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The Government of India Act of 1935 introduced",
-      "as": "১৯৩৫ চনৰ ভাৰত শাসন আইনে প্ৰৱৰ্তন কৰিছিল"
+      "as": "1935 চনৰ ভাৰত শাসন আইনে প্ৰৱৰ্তন কৰিছিল"
     },
     "options": [
       {
@@ -8571,25 +8571,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1942",
-        "as": "১৯৪২"
+        "as": "1942"
       },
       {
         "en": "1930",
-        "as": "১৯৩০"
+        "as": "1930"
       },
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       },
       {
         "en": "1946",
-        "as": "১৯৪৬"
+        "as": "1946"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The campaign began in 1942, which is why the year is the answer. 1930 is civil disobedience.",
-      "as": "অভিযান ১৯৪২ ত আৰম্ভ, সেয়ে বছৰটো উত্তৰ। ১৯৩০ আইন অমান্য।"
+      "as": "অভিযান 1942 ত আৰম্ভ, সেয়ে বছৰটো উত্তৰ। 1930 আইন অমান্য।"
     }
   },
   {
@@ -8695,25 +8695,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1946",
-        "as": "১৯৪৬"
+        "as": "1946"
       },
       {
         "en": "1942",
-        "as": "১৯৪২"
+        "as": "1942"
       },
       {
         "en": "1935",
-        "as": "১৯৩৫"
+        "as": "1935"
       },
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The plan for the Assembly came with that mission in 1946, which is why the year is the answer. 1942 is Cripps.",
-      "as": "সভাৰ আঁচনি সেই মিছনৰ সৈতে ১৯৪৬ ত আহিছিল, সেয়ে বছৰটো উত্তৰ। ১৯৪২ ক্ৰিপছ।"
+      "as": "সভাৰ আঁচনি সেই মিছনৰ সৈতে 1946 ত আহিছিল, সেয়ে বছৰটো উত্তৰ। 1942 ক্ৰিপছ।"
     }
   },
   {
@@ -8726,19 +8726,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "26 January 1950",
-        "as": "২৬ জানুৱাৰী ১৯৫০"
+        "as": "26 জানুৱাৰী 1950"
       },
       {
         "en": "26 November 1949",
-        "as": "২৬ নৱেম্বৰ ১৯৪৯"
+        "as": "26 নৱেম্বৰ 1949"
       },
       {
         "en": "15 August 1946",
-        "as": "১৫ আগষ্ট ১৯৪৬"
+        "as": "15 আগষ্ট 1946"
       },
       {
         "en": "15 August 1947",
-        "as": "১৫ আগষ্ট ১৯৪৭"
+        "as": "15 আগষ্ট 1947"
       }
     ],
     "correct": 3,
@@ -8757,19 +8757,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "26 November 1949",
-        "as": "২৬ নৱেম্বৰ ১৯৪৯"
+        "as": "26 নৱেম্বৰ 1949"
       },
       {
         "en": "9 December 1946",
-        "as": "৯ ডিচেম্বৰ ১৯৪৬"
+        "as": "9 ডিচেম্বৰ 1946"
       },
       {
         "en": "26 January 1950",
-        "as": "২৬ জানুৱাৰী ১৯৫০"
+        "as": "26 জানুৱাৰী 1950"
       },
       {
         "en": "15 August 1947",
-        "as": "১৫ আগষ্ট ১৯৪৭"
+        "as": "15 আগষ্ট 1947"
       }
     ],
     "correct": 2,
@@ -8788,25 +8788,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "26 January 1949",
-        "as": "২৬ জানুৱাৰী ১৯৪৯"
+        "as": "26 জানুৱাৰী 1949"
       },
       {
         "en": "26 November 1949",
-        "as": "২৬ নৱেম্বৰ ১৯৪৯"
+        "as": "26 নৱেম্বৰ 1949"
       },
       {
         "en": "26 January 1950",
-        "as": "২৬ জানুৱাৰী ১৯৫০"
+        "as": "26 জানুৱাৰী 1950"
       },
       {
         "en": "15 August 1947",
-        "as": "১৫ আগষ্ট ১৯৪৭"
+        "as": "15 আগষ্ট 1947"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The Assembly adopted it that day, which is why it is the answer. 26 January 1950 is enforcement.",
-      "as": "সভাই সেই দিনা গৃহীত কৰিছিল, সেয়ে ই উত্তৰ। ২৬ জানুৱাৰী ১৯৫০ কাৰ্যকৰণ।"
+      "as": "সভাই সেই দিনা গৃহীত কৰিছিল, সেয়ে ই উত্তৰ। 26 জানুৱাৰী 1950 কাৰ্যকৰণ।"
     }
   },
   {
@@ -8819,19 +8819,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "9 December 1946",
-        "as": "৯ ডিচেম্বৰ ১৯৪৬"
+        "as": "9 ডিচেম্বৰ 1946"
       },
       {
         "en": "15 August 1947",
-        "as": "১৫ আগষ্ট ১৯৪৭"
+        "as": "15 আগষ্ট 1947"
       },
       {
         "en": "26 November 1949",
-        "as": "২৬ নৱেম্বৰ ১৯৪৯"
+        "as": "26 নৱেম্বৰ 1949"
       },
       {
         "en": "26 January 1950",
-        "as": "২৬ জানুৱাৰী ১৯৫০"
+        "as": "26 জানুৱাৰী 1950"
       }
     ],
     "correct": 0,
@@ -8899,7 +8899,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "He took office in 1950, which is why he is named. The others served later.",
-      "as": "তেওঁ ১৯৫০ চনত কাৰ্যভাৰ লৈছিল, সেয়ে তেওঁৰ নাম। বাকীয়ে পিছত কাৰ্যনিৰ্বাহ কৰিছিল।"
+      "as": "তেওঁ 1950 চনত কাৰ্যভাৰ লৈছিল, সেয়ে তেওঁৰ নাম। বাকীয়ে পিছত কাৰ্যনিৰ্বাহ কৰিছিল।"
     }
   },
   {
@@ -8930,7 +8930,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "Nehru took office in 1947, which is why he is the answer. The others held other posts.",
-      "as": "নেহৰু ১৯৪৭ ত কাৰ্যভাৰ লৈছিল, সেয়ে তেওঁ উত্তৰ। বাকীয়ে আন পদ লৈছিল।"
+      "as": "নেহৰু 1947 ত কাৰ্যভাৰ লৈছিল, সেয়ে তেওঁ উত্তৰ। বাকীয়ে আন পদ লৈছিল।"
     }
   },
   {
@@ -8974,25 +8974,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       },
       {
         "en": "1960",
-        "as": "১৯৬০"
+        "as": "1960"
       },
       {
         "en": "1966",
-        "as": "১৯৬৬"
+        "as": "1966"
       },
       {
         "en": "1956",
-        "as": "১৯৫৬"
+        "as": "1956"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The 1956 Act redrew the map, which is why that year is the answer. 1960 and 1966 saw later splits.",
-      "as": "১৯৫৬ ৰ আইনে মানচিত্ৰ সলনি কৰিছিল, সেয়ে সেই বছৰ উত্তৰ। ১৯৬০ আৰু ১৯৬৬ ত পিছৰ বিভাজন।"
+      "as": "1956 ৰ আইনে মানচিত্ৰ সলনি কৰিছিল, সেয়ে সেই বছৰ উত্তৰ। 1960 আৰু 1966 ত পিছৰ বিভাজন।"
     }
   },
   {
@@ -9005,25 +9005,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1956",
-        "as": "১৯৫৬"
+        "as": "1956"
       },
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       },
       {
         "en": "1961",
-        "as": "১৯৬১"
+        "as": "1961"
       },
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The military action ended Portuguese rule, which is why the year is asked. 1975 is Sikkim.",
-      "as": "সামৰিক কাৰ্য্যই পৰ্তুগীজ শাসন শেষ কৰিছিল, সেয়ে বছৰটো সোধা হয়। ১৯৭৫ চিক্কিম।"
+      "as": "সামৰিক কাৰ্য্যই পৰ্তুগীজ শাসন শেষ কৰিছিল, সেয়ে বছৰটো সোধা হয়। 1975 চিক্কিম।"
     }
   },
   {
@@ -9036,25 +9036,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1987",
-        "as": "১৯৮৭"
+        "as": "1987"
       },
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       },
       {
         "en": "1961",
-        "as": "১৯৬১"
+        "as": "1961"
       },
       {
         "en": "1956",
-        "as": "১৯৫৬"
+        "as": "1956"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The merger took effect that year, which is why the date is asked. 1987 is Mizoram and Arunachal.",
-      "as": "সংযুক্তি সেই বছৰত কাৰ্যকৰী হৈছিল, সেয়ে তাৰিখ সোধা হয়। ১৯৮৭ মিজোৰাম আৰু অৰুণাচল।"
+      "as": "সংযুক্তি সেই বছৰত কাৰ্যকৰী হৈছিল, সেয়ে তাৰিখ সোধা হয়। 1987 মিজোৰাম আৰু অৰুণাচল।"
     }
   },
   {
@@ -9085,7 +9085,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "He stayed on after 1947, which is why he is named. Rajagopalachari was the last and the others held other posts.",
-      "as": "তেওঁ ১৯৪৭ ৰ পিছত থাকিল, সেয়ে তেওঁৰ নাম। ৰাজাগোপালাচাৰী শেষ আৰু বাকীয়ে আন পদ লৈছিল।"
+      "as": "তেওঁ 1947 ৰ পিছত থাকিল, সেয়ে তেওঁৰ নাম। ৰাজাগোপালাচাৰী শেষ আৰু বাকীয়ে আন পদ লৈছিল।"
     }
   },
   {
@@ -9116,7 +9116,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "The office ended with him in 1950, which is why he is named. The others held the post earlier.",
-      "as": "১৯৫০ ত তেওঁৰ সৈতে পদ শেষ হৈছিল, সেয়ে তেওঁৰ নাম। বাকীয়ে আগতে পদ লৈছিল।"
+      "as": "1950 ত তেওঁৰ সৈতে পদ শেষ হৈছিল, সেয়ে তেওঁৰ নাম। বাকীয়ে আগতে পদ লৈছিল।"
     }
   },
   {
@@ -9217,7 +9217,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The Lahore session of the Congress in 1929 demanded",
-      "as": "১৯২৯ চনৰ কংগ্ৰেছ লাহোৰ অধিৱেশনত দাবী কৰা হৈছিল"
+      "as": "1929 চনৰ কংগ্ৰেছ লাহোৰ অধিৱেশনত দাবী কৰা হৈছিল"
     },
     "options": [
       {
@@ -9248,7 +9248,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The tricolour was hoisted on 31 December 1929 at",
-      "as": "৩১ ডিচেম্বৰ ১৯২৯ ত তিৰংগা উৰুৱা হৈছিল ক'ত"
+      "as": "31 ডিচেম্বৰ 1929 ত তিৰংগা উৰুৱা হৈছিল ক'ত"
     },
     "options": [
       {
@@ -9284,25 +9284,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1939",
-        "as": "১৯৩৯"
+        "as": "1939"
       },
       {
         "en": "1942",
-        "as": "১৯৪২"
+        "as": "1942"
       },
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1946",
-        "as": "১৯৪৬"
+        "as": "1946"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The offer was made in 1942, which is why the year is the answer. 1946 is the Cabinet Mission.",
-      "as": "প্ৰস্তাৱ ১৯৪২ ত দিয়া হৈছিল, সেয়ে বছৰটো উত্তৰ। ১৯৪৬ কেবিনেট মিছন।"
+      "as": "প্ৰস্তাৱ 1942 ত দিয়া হৈছিল, সেয়ে বছৰটো উত্তৰ। 1946 কেবিনেট মিছন।"
     }
   },
   {
@@ -9333,7 +9333,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "The 1945 conference took it up, which is why Simla is named. The others discussed other matters.",
-      "as": "১৯৪৫ ৰ সন্মিলনে সেয়া আলোচনা কৰিছিল, সেয়ে চিমলাৰ নাম। বাকীয়ে আন বিষয় আলোচনা কৰিছিল।"
+      "as": "1945 ৰ সন্মিলনে সেয়া আলোচনা কৰিছিল, সেয়ে চিমলাৰ নাম। বাকীয়ে আন বিষয় আলোচনা কৰিছিল।"
     }
   },
   {
@@ -9377,25 +9377,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       },
       {
         "en": "1946",
-        "as": "১৯৪৬"
+        "as": "1946"
       },
       {
         "en": "1950",
-        "as": "১৯৫০"
+        "as": "1950"
       },
       {
         "en": "1935",
-        "as": "১৯৩৫"
+        "as": "1935"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The Act came in 1947, which is why the year is the answer. The others are other laws or years.",
-      "as": "আইন ১৯৪৭ ত আহিছিল, সেয়ে বছৰটো উত্তৰ। বাকীবোৰ আন আইন বা বছৰ।"
+      "as": "আইন 1947 ত আহিছিল, সেয়ে বছৰটো উত্তৰ। বাকীবোৰ আন আইন বা বছৰ।"
     }
   },
   {
@@ -9426,7 +9426,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "The 1947 boundary was his work, which is why the line is named. The others were drawn later or separately.",
-      "as": "১৯৪৭ ৰ সীমা তেওঁৰ কাম, সেয়ে ৰেখাৰ নাম। বাকীবোৰ পিছত বা পৃথকে টনা হৈছিল।"
+      "as": "1947 ৰ সীমা তেওঁৰ কাম, সেয়ে ৰেখাৰ নাম। বাকীবোৰ পিছত বা পৃথকে টনা হৈছিল।"
     }
   },
   {
@@ -9439,19 +9439,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1951",
-        "as": "১৯৫১"
+        "as": "1951"
       },
       {
         "en": "1950",
-        "as": "১৯৫০"
+        "as": "1950"
       },
       {
         "en": "1956",
-        "as": "১৯৫৬"
+        "as": "1956"
       },
       {
         "en": "1962",
-        "as": "১৯৬২"
+        "as": "1962"
       }
     ],
     "correct": 0,
@@ -9470,19 +9470,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       },
       {
         "en": "1957",
-        "as": "১৯৫৭"
+        "as": "1957"
       },
       {
         "en": "1962",
-        "as": "১৯৬২"
+        "as": "1962"
       },
       {
         "en": "1951 to 1952",
-        "as": "১৯৫১ ৰপৰা ১৯৫২"
+        "as": "1951 ৰপৰা 1952"
       }
     ],
     "correct": 3,
@@ -9532,25 +9532,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1956",
-        "as": "১৯৫৬"
+        "as": "1956"
       },
       {
         "en": "1948",
-        "as": "১৯৪৮"
+        "as": "1948"
       },
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       },
       {
         "en": "1961",
-        "as": "১৯৬১"
+        "as": "1961"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Operation Polo ended the standoff, which is why the year is asked. 1961 is Goa and 1947 is independence.",
-      "as": "অপাৰেচন পোলোৱে অচল অৱস্থা শেষ কৰিছিল, সেয়ে বছৰটো সোধা হয়। ১৯৬১ গোৱা আৰু ১৯৪৭ স্বাধীনতা।"
+      "as": "অপাৰেচন পোলোৱে অচল অৱস্থা শেষ কৰিছিল, সেয়ে বছৰটো সোধা হয়। 1961 গোৱা আৰু 1947 স্বাধীনতা।"
     }
   },
   {
@@ -9563,19 +9563,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       },
       {
         "en": "1948",
-        "as": "১৯৪৮"
+        "as": "1948"
       },
       {
         "en": "1961",
-        "as": "১৯৬১"
+        "as": "1961"
       },
       {
         "en": "1950",
-        "as": "১৯৫০"
+        "as": "1950"
       }
     ],
     "correct": 0,
@@ -9620,7 +9620,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The Champaran Satyagraha of 1917 concerned",
-      "as": "১৯১৭ চনৰ চম্পাৰণ সত্যাগ্ৰহ কাৰ লগত জড়িত আছিল"
+      "as": "1917 চনৰ চম্পাৰণ সত্যাগ্ৰহ কাৰ লগত জড়িত আছিল"
     },
     "options": [
       {
@@ -9651,7 +9651,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The Ahmedabad mill strike of 1918 was led by Gandhi during",
-      "as": "১৯১৮ চনৰ আহমেদাবাদ কল হৰতাল গান্ধীয়ে কেতিয়া চলাইছিল"
+      "as": "1918 চনৰ আহমেদাবাদ কল হৰতাল গান্ধীয়ে কেতিয়া চলাইছিল"
     },
     "options": [
       {
@@ -9718,19 +9718,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1917",
-        "as": "১৯১৭"
+        "as": "1917"
       },
       {
         "en": "1920",
-        "as": "১৯২০"
+        "as": "1920"
       },
       {
         "en": "1930",
-        "as": "১৯৩০"
+        "as": "1930"
       },
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       }
     ],
     "correct": 3,
@@ -9749,19 +9749,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1930",
-        "as": "১৯৩০"
+        "as": "1930"
       },
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       },
       {
         "en": "1920",
-        "as": "১৯২০"
+        "as": "1920"
       },
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       }
     ],
     "correct": 2,
@@ -9899,7 +9899,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The Lucknow Pact of 1916 was an agreement between the Congress and the",
-      "as": "১৯১৬ চনৰ লক্ষ্ণৌ চুক্তি কংগ্ৰেছ আৰু কাৰ মাজত আছিল"
+      "as": "1916 চনৰ লক্ষ্ণৌ চুক্তি কংগ্ৰেছ আৰু কাৰ মাজত আছিল"
     },
     "options": [
       {
@@ -9935,25 +9935,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1940",
-        "as": "১৯৪০"
+        "as": "1940"
       },
       {
         "en": "1942",
-        "as": "১৯৪২"
+        "as": "1942"
       },
       {
         "en": "1946",
-        "as": "১৯৪৬"
+        "as": "1946"
       },
       {
         "en": "1935",
-        "as": "১৯৩৫"
+        "as": "1935"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The Viceroy promised dominion status later, which is why the year is asked. 1942 is the Cripps Mission.",
-      "as": "ভাইচৰয়ে পিছত ডমিনিয়ন মৰ্যাদা প্ৰতিশ্ৰুতি দিছিল, সেয়ে বছৰটো সোধা হয়। ১৯৪২ ক্ৰিপছ মিছন।"
+      "as": "ভাইচৰয়ে পিছত ডমিনিয়ন মৰ্যাদা প্ৰতিশ্ৰুতি দিছিল, সেয়ে বছৰটো সোধা হয়। 1942 ক্ৰিপছ মিছন।"
     }
   },
   {
@@ -9961,7 +9961,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The Individual Satyagraha of 1940 was launched against",
-      "as": "১৯৪০ চনৰ ব্যক্তিগত সত্যাগ্ৰহ কাৰ বিৰুদ্ধে আৰম্ভ হৈছিল"
+      "as": "1940 চনৰ ব্যক্তিগত সত্যাগ্ৰহ কাৰ বিৰুদ্ধে আৰম্ভ হৈছিল"
     },
     "options": [
       {
@@ -9997,19 +9997,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1946",
-        "as": "১৯৪৬"
+        "as": "1946"
       },
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       },
       {
         "en": "1943",
-        "as": "১৯৪৩"
+        "as": "1943"
       },
       {
         "en": "1942",
-        "as": "১৯৪২"
+        "as": "1942"
       }
     ],
     "correct": 2,
@@ -10059,19 +10059,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1946",
-        "as": "১৯৪৬"
+        "as": "1946"
       },
       {
         "en": "1942",
-        "as": "১৯৪২"
+        "as": "1942"
       },
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       },
       {
         "en": "1939",
-        "as": "১৯৩৯"
+        "as": "1939"
       }
     ],
     "correct": 0,
@@ -10085,7 +10085,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The Interim Government of 1946 was headed by",
-      "as": "১৯৪৬ চনৰ অন্তৰ্গত চৰকাৰৰ মুৰব্বী আছিল"
+      "as": "1946 চনৰ অন্তৰ্গত চৰকাৰৰ মুৰব্বী আছিল"
     },
     "options": [
       {
@@ -10121,7 +10121,7 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Government of India Act 1935",
-        "as": "১৯৩৫ চনৰ ভাৰত শাসন আইন"
+        "as": "1935 চনৰ ভাৰত শাসন আইন"
       },
       {
         "en": "Mountbatten Plan",
@@ -10170,7 +10170,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "He set out the aims in December 1946, which is why he is named. The others drafted or chaired.",
-      "as": "তেওঁ ১৯৪৬ চনৰ ডিচেম্বৰত লক্ষ্য ৰাখিছিল, সেয়ে তেওঁৰ নাম। বাকীয়ে খচৰা বা সভাপতিত্ব কৰিছিল।"
+      "as": "তেওঁ 1946 চনৰ ডিচেম্বৰত লক্ষ্য ৰাখিছিল, সেয়ে তেওঁৰ নাম। বাকীয়ে খচৰা বা সভাপতিত্ব কৰিছিল।"
     }
   },
   {
@@ -10183,19 +10183,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "42nd Amendment",
-        "as": "৪২ সংখ্যক সংশোধনীয়ে"
+        "as": "42 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "1st Amendment",
-        "as": "১ সংখ্যক সংশোধনীয়ে"
+        "as": "1 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "44th Amendment",
-        "as": "৪৪ সংখ্যক সংশোধনীয়ে"
+        "as": "44 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "52nd Amendment",
-        "as": "৫২ সংখ্যক সংশোধনীয়ে"
+        "as": "52 সংখ্যক সংশোধনীয়ে"
       }
     ],
     "correct": 0,
@@ -10209,7 +10209,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "Which woman took the office of President in 2007?",
-      "as": "২০০৭ চনত কোন মহিলাই ৰাষ্ট্ৰপতিৰ পদ লৈছিল?"
+      "as": "2007 চনত কোন মহিলাই ৰাষ্ট্ৰপতিৰ পদ লৈছিল?"
     },
     "options": [
       {
@@ -10263,7 +10263,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "She became Prime Minister in 1966, which is why she is named. Patil was President and the others held other posts.",
-      "as": "তেওঁ ১৯৬৬ চনত প্ৰধানমন্ত্ৰী হৈছিল, সেয়ে তেওঁৰ নাম। পাটিল ৰাষ্ট্ৰপতি আছিল আৰু বাকীয়ে আন পদ লৈছিল।"
+      "as": "তেওঁ 1966 চনত প্ৰধানমন্ত্ৰী হৈছিল, সেয়ে তেওঁৰ নাম। পাটিল ৰাষ্ট্ৰপতি আছিল আৰু বাকীয়ে আন পদ লৈছিল।"
     }
   },
   {
@@ -10276,25 +10276,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1962",
-        "as": "১৯৬২"
+        "as": "1962"
       },
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       },
       {
         "en": "1971",
-        "as": "১৯৭১"
+        "as": "1971"
       },
       {
         "en": "1977",
-        "as": "১৯৭৭"
+        "as": "1977"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Internal disturbance was cited that year, which is why the date is asked. 1977 is the election after it.",
-      "as": "সেই বছৰত আভ্যন্তৰীণ বিঘিনি উল্লেখ কৰা হৈছিল, সেয়ে তাৰিখ সোধা হয়। ১৯৭৭ ইয়াৰ পিছৰ নিৰ্বাচন।"
+      "as": "সেই বছৰত আভ্যন্তৰীণ বিঘিনি উল্লেখ কৰা হৈছিল, সেয়ে তাৰিখ সোধা হয়। 1977 ইয়াৰ পিছৰ নিৰ্বাচন।"
     }
   },
   {
@@ -10307,25 +10307,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1977",
-        "as": "১৯৭৭"
+        "as": "1977"
       },
       {
         "en": "1967",
-        "as": "১৯৬৭"
+        "as": "1967"
       },
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       },
       {
         "en": "1989",
-        "as": "১৯৮৯"
+        "as": "1989"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The Janata government took office then, which is why the year is asked. 1967 saw state level changes.",
-      "as": "জনতা চৰকাৰে তেতিয়া কাৰ্যভাৰ লৈছিল, সেয়ে বছৰটো সোধা হয়। ১৯৬৭ ত ৰাজ্য পৰ্যায়ত পৰিৱৰ্তন।"
+      "as": "জনতা চৰকাৰে তেতিয়া কাৰ্যভাৰ লৈছিল, সেয়ে বছৰটো সোধা হয়। 1967 ত ৰাজ্য পৰ্যায়ত পৰিৱৰ্তন।"
     }
   },
   {
@@ -10333,7 +10333,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The economic liberalisation of 1991 was introduced by the government of",
-      "as": "১৯৯১ চনৰ অৰ্থনৈতিক উদাৰীকৰণ কাৰ চৰকাৰে আনিছিল"
+      "as": "1991 চনৰ অৰ্থনৈতিক উদাৰীকৰণ কাৰ চৰকাৰে আনিছিল"
     },
     "options": [
       {
@@ -10387,7 +10387,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "He won the literature prize in 1913, which is why he is named. The others won later.",
-      "as": "তেওঁ ১৯১৩ চনত সাহিত্যৰ বঁটা পাইছিল, সেয়ে তেওঁৰ নাম। বাকীয়ে পিছত পাইছিল।"
+      "as": "তেওঁ 1913 চনত সাহিত্যৰ বঁটা পাইছিল, সেয়ে তেওঁৰ নাম। বাকীয়ে পিছত পাইছিল।"
     }
   },
   {
@@ -10480,7 +10480,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "The 1920 session set the course, which is why Nagpur is named. The others held other sessions.",
-      "as": "১৯২০ ৰ অধিৱেশনে পথ নিৰ্ধাৰণ কৰিছিল, সেয়ে নাগপুৰৰ নাম। বাকীবোৰে আন অধিৱেশন ধৰিছিল।"
+      "as": "1920 ৰ অধিৱেশনে পথ নিৰ্ধাৰণ কৰিছিল, সেয়ে নাগপুৰৰ নাম। বাকীবোৰে আন অধিৱেশন ধৰিছিল।"
     }
   },
   {
@@ -10493,19 +10493,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Karachi 1931",
-        "as": "কৰাচী ১৯৩১"
+        "as": "কৰাচী 1931"
       },
       {
         "en": "Tripuri 1939",
-        "as": "ত্ৰিপুৰী ১৯৩৯"
+        "as": "ত্ৰিপুৰী 1939"
       },
       {
         "en": "Lahore 1929",
-        "as": "লাহোৰ ১৯২৯"
+        "as": "লাহোৰ 1929"
       },
       {
         "en": "Nagpur 1920",
-        "as": "নাগপুৰ ১৯২০"
+        "as": "নাগপুৰ 1920"
       }
     ],
     "correct": 2,
@@ -10519,7 +10519,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The Karachi session of 1931 is remembered for the",
-      "as": "১৯৩১ চনৰ কৰাচী অধিৱেশন কাৰ বাবে স্মৰণীয়"
+      "as": "1931 চনৰ কৰাচী অধিৱেশন কাৰ বাবে স্মৰণীয়"
     },
     "options": [
       {
@@ -10550,7 +10550,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The Tripuri session of 1939 saw the election of",
-      "as": "১৯৩৯ চনৰ ত্ৰিপুৰী অধিৱেশনত কাক নিৰ্বাচিত কৰা হৈছিল"
+      "as": "1939 চনৰ ত্ৰিপুৰী অধিৱেশনত কাক নিৰ্বাচিত কৰা হৈছিল"
     },
     "options": [
       {
@@ -10710,19 +10710,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Lahore 1929",
-        "as": "লাহোৰ ১৯২৯"
+        "as": "লাহোৰ 1929"
       },
       {
         "en": "Karachi 1931",
-        "as": "কৰাচী ১৯৩১"
+        "as": "কৰাচী 1931"
       },
       {
         "en": "Tripuri 1939",
-        "as": "ত্ৰিপুৰী ১৯৩৯"
+        "as": "ত্ৰিপুৰী 1939"
       },
       {
         "en": "Bombay 1942",
-        "as": "বোম্বে ১৯৪২"
+        "as": "বোম্বে 1942"
       }
     ],
     "correct": 3,
@@ -10759,7 +10759,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "Gandhi gave the call in 1942, which is why the campaign is named. The others came earlier.",
-      "as": "গান্ধীয়ে ১৯৪২ চনত আহ্বান দিছিল, সেয়ে অভিযানৰ নাম। বাকীবোৰ আগতে আহিছিল।"
+      "as": "গান্ধীয়ে 1942 চনত আহ্বান দিছিল, সেয়ে অভিযানৰ নাম। বাকীবোৰ আগতে আহিছিল।"
     }
   },
   {
@@ -10790,7 +10790,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "Local leaders took over in 1942, which is why the campaign is named. The others were earlier.",
-      "as": "১৯৪২ ত স্থানীয় নেতাই দায়িত্ব লৈছিল, সেয়ে অভিযানৰ নাম। বাকীবোৰ আগৰ।"
+      "as": "1942 ত স্থানীয় নেতাই দায়িত্ব লৈছিল, সেয়ে অভিযানৰ নাম। বাকীবোৰ আগৰ।"
     }
   },
   {
@@ -11170,7 +11170,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The Temple Entry Proclamation of 1936 was issued in",
-      "as": "১৯৩৬ চনৰ মন্দিৰ প্ৰৱেশ ঘোষণা জাৰি হৈছিল ক'ত"
+      "as": "1936 চনৰ মন্দিৰ প্ৰৱেশ ঘোষণা জাৰি হৈছিল ক'ত"
     },
     "options": [
       {
@@ -11232,7 +11232,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The Poona Pact of 1932 replaced separate electorates with",
-      "as": "১৯৩২ চনৰ পুণা চুক্তিয়ে পৃথক নিৰ্বাচকমণ্ডলীৰ সলনি কি দিছিল"
+      "as": "1932 চনৰ পুণা চুক্তিয়ে পৃথক নিৰ্বাচকমণ্ডলীৰ সলনি কি দিছিল"
     },
     "options": [
       {
@@ -11263,7 +11263,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The Communal Award of 1932 provided separate electorates for",
-      "as": "১৯৩২ চনৰ সাম্প্ৰদায়িক বঁটাই কাৰ বাবে পৃথক নিৰ্বাচকমণ্ডলী দিছিল"
+      "as": "1932 চনৰ সাম্প্ৰদায়িক বঁটাই কাৰ বাবে পৃথক নিৰ্বাচকমণ্ডলী দিছিল"
     },
     "options": [
       {
@@ -11294,7 +11294,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The Government of India Act of 1919 is also called the",
-      "as": "১৯১৯ চনৰ ভাৰত শাসন আইনক এই নামেৰেও জনা যায়"
+      "as": "1919 চনৰ ভাৰত শাসন আইনক এই নামেৰেও জনা যায়"
     },
     "options": [
       {
@@ -11325,7 +11325,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The Government of India Act of 1909 is also called the",
-      "as": "১৯০৯ চনৰ ভাৰত শাসন আইনক এই নামেৰেও জনা যায়"
+      "as": "1909 চনৰ ভাৰত শাসন আইনক এই নামেৰেও জনা যায়"
     },
     "options": [
       {
@@ -11410,7 +11410,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "He won a London seat in 1892, which is why he is named. The others did not sit there.",
-      "as": "তেওঁ ১৮৯২ চনত লণ্ডনৰ আসন জিকিছিল, সেয়ে তেওঁৰ নাম। বাকীয়ে তাত আসন লোৱা নাই।"
+      "as": "তেওঁ 1892 চনত লণ্ডনৰ আসন জিকিছিল, সেয়ে তেওঁৰ নাম। বাকীয়ে তাত আসন লোৱা নাই।"
     }
   },
   {
@@ -11418,7 +11418,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The Indian Councils Act of 1861 is important because it",
-      "as": "১৮৬১ চনৰ ভাৰতীয় পৰিষদ আইন গুৰুত্বপূৰ্ণ কাৰণ ই"
+      "as": "1861 চনৰ ভাৰতীয় পৰিষদ আইন গুৰুত্বপূৰ্ণ কাৰণ ই"
     },
     "options": [
       {
@@ -11449,7 +11449,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The Ilbert Bill controversy of 1883 concerned",
-      "as": "১৮৮৩ চনৰ ইলবাৰ্ট বিল বিতৰ্ক কাৰ লগত জড়িত আছিল"
+      "as": "1883 চনৰ ইলবাৰ্ট বিল বিতৰ্ক কাৰ লগত জড়িত আছিল"
     },
     "options": [
       {
@@ -11485,19 +11485,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1909",
-        "as": "১৯০৯"
+        "as": "1909"
       },
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       },
       {
         "en": "1878",
-        "as": "১৮৭৮"
+        "as": "1878"
       },
       {
         "en": "1861",
-        "as": "১৮৬১"
+        "as": "1861"
       }
     ],
     "correct": 2,
@@ -11516,25 +11516,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1920",
-        "as": "১৯২০"
+        "as": "1920"
       },
       {
         "en": "1911",
-        "as": "১৯১১"
+        "as": "1911"
       },
       {
         "en": "1905",
-        "as": "১৯০৫"
+        "as": "1905"
       },
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The announcement came at the Delhi Durbar, which is why the year is asked. 1905 saw the partition.",
-      "as": "ঘোষণা দিল্লী দৰবাৰত হৈছিল, সেয়ে বছৰটো সোধা হয়। ১৯০৫ ত বিভাজন হৈছিল।"
+      "as": "ঘোষণা দিল্লী দৰবাৰত হৈছিল, সেয়ে বছৰটো সোধা হয়। 1905 ত বিভাজন হৈছিল।"
     }
   },
   {
@@ -11547,19 +11547,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1911",
-        "as": "১৯১১"
+        "as": "1911"
       },
       {
         "en": "1905",
-        "as": "১৯০৫"
+        "as": "1905"
       },
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       },
       {
         "en": "1935",
-        "as": "১৯৩৫"
+        "as": "1935"
       }
     ],
     "correct": 0,
@@ -11609,19 +11609,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1935",
-        "as": "১৯৩৫"
+        "as": "1935"
       },
       {
         "en": "1942",
-        "as": "১৯৪২"
+        "as": "1942"
       },
       {
         "en": "1928",
-        "as": "১৯২৮"
+        "as": "1928"
       },
       {
         "en": "1919",
-        "as": "১৯১৯"
+        "as": "1919"
       }
     ],
     "correct": 2,
@@ -11635,7 +11635,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The Nehru Report of 1928 was drafted mainly by",
-      "as": "১৯২৮ চনৰ নেহৰু প্ৰতিবেদন মূলতঃ কাৰ দ্বাৰা খচৰা কৰা হৈছিল"
+      "as": "1928 চনৰ নেহৰু প্ৰতিবেদন মূলতঃ কাৰ দ্বাৰা খচৰা কৰা হৈছিল"
     },
     "options": [
       {
@@ -11671,25 +11671,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1929",
-        "as": "১৯২৯"
+        "as": "1929"
       },
       {
         "en": "1916",
-        "as": "১৯১৬"
+        "as": "1916"
       },
       {
         "en": "1940",
-        "as": "১৯৪০"
+        "as": "1940"
       },
       {
         "en": "1946",
-        "as": "১৯৪৬"
+        "as": "1946"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The demands followed the Nehru Report, which is why the year is asked. 1940 is the Lahore resolution.",
-      "as": "দাবীবোৰ নেহৰু প্ৰতিবেদনৰ পিছত আহিছিল, সেয়ে বছৰটো সোধা হয়। ১৯৪০ লাহোৰ প্ৰস্তাৱ।"
+      "as": "দাবীবোৰ নেহৰু প্ৰতিবেদনৰ পিছত আহিছিল, সেয়ে বছৰটো সোধা হয়। 1940 লাহোৰ প্ৰস্তাৱ।"
     }
   },
   {
@@ -11697,7 +11697,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The Lahore Resolution of 1940 demanded",
-      "as": "১৯৪০ চনৰ লাহোৰ প্ৰস্তাৱে দাবী কৰিছিল"
+      "as": "1940 চনৰ লাহোৰ প্ৰস্তাৱে দাবী কৰিছিল"
     },
     "options": [
       {
@@ -11728,7 +11728,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The Cabinet Mission of 1946 consisted of",
-      "as": "১৯৪৬ চনৰ কেবিনেট মিছনত আছিল"
+      "as": "1946 চনৰ কেবিনেট মিছনত আছিল"
     },
     "options": [
       {
@@ -11764,19 +11764,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1945",
-        "as": "১৯৪৫"
+        "as": "1945"
       },
       {
         "en": "1946",
-        "as": "১৯৪৬"
+        "as": "1946"
       },
       {
         "en": "1942",
-        "as": "১৯৪২"
+        "as": "1942"
       },
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       }
     ],
     "correct": 1,
@@ -11795,25 +11795,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       },
       {
         "en": "1946",
-        "as": "১৯৪৬"
+        "as": "1946"
       },
       {
         "en": "1950",
-        "as": "১৯৫০"
+        "as": "1950"
       },
       {
         "en": "1965",
-        "as": "১৯৬৫"
+        "as": "1965"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The award came with partition, which is why 1947 is the answer. The others are other years.",
-      "as": "ৰায় বিভাজনৰ লগত আহিছিল, সেয়ে ১৯৪৭ উত্তৰ। বাকীবোৰ আন বছৰ।"
+      "as": "ৰায় বিভাজনৰ লগত আহিছিল, সেয়ে 1947 উত্তৰ। বাকীবোৰ আন বছৰ।"
     }
   },
   {
@@ -11826,19 +11826,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Sikkim in 1975",
-        "as": "১৯৭৫ ত চিক্কিমৰ সৈতে"
+        "as": "1975 ত চিক্কিমৰ সৈতে"
       },
       {
         "en": "Hyderabad in 1948",
-        "as": "১৯৪৮ ত হায়দৰাবাদৰ সৈতে"
+        "as": "1948 ত হায়দৰাবাদৰ সৈতে"
       },
       {
         "en": "Junagadh in 1947",
-        "as": "১৯৪৭ ত জুনাগড়ৰ সৈতে"
+        "as": "1947 ত জুনাগড়ৰ সৈতে"
       },
       {
         "en": "Goa in 1961",
-        "as": "১৯৬১ ত গোৱাৰ সৈতে"
+        "as": "1961 ত গোৱাৰ সৈতে"
       }
     ],
     "correct": 3,
@@ -11857,25 +11857,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1960",
-        "as": "১৯৬০"
+        "as": "1960"
       },
       {
         "en": "1972",
-        "as": "১৯৭২"
+        "as": "1972"
       },
       {
         "en": "1966",
-        "as": "১৯৬৬"
+        "as": "1966"
       },
       {
         "en": "1956",
-        "as": "১৯৫৬"
+        "as": "1956"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The two states were separated then, which is why the year is asked. 1960 is Gujarat and Maharashtra.",
-      "as": "দুয়ো ৰাজ্য তেতিয়া পৃথক হৈছিল, সেয়ে বছৰটো সোধা হয়। ১৯৬০ গুজৰাট আৰু মহাৰাষ্ট্ৰ।"
+      "as": "দুয়ো ৰাজ্য তেতিয়া পৃথক হৈছিল, সেয়ে বছৰটো সোধা হয়। 1960 গুজৰাট আৰু মহাৰাষ্ট্ৰ।"
     }
   },
   {
@@ -11888,19 +11888,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1972",
-        "as": "১৯৭২"
+        "as": "1972"
       },
       {
         "en": "1960",
-        "as": "১৯৬০"
+        "as": "1960"
       },
       {
         "en": "1956",
-        "as": "১৯৫৬"
+        "as": "1956"
       },
       {
         "en": "1966",
-        "as": "১৯৬৬"
+        "as": "1966"
       }
     ],
     "correct": 1,
@@ -11919,25 +11919,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1963",
-        "as": "১৯৬৩"
+        "as": "1963"
       },
       {
         "en": "1956",
-        "as": "১৯৫৬"
+        "as": "1956"
       },
       {
         "en": "1972",
-        "as": "১৯৭২"
+        "as": "1972"
       },
       {
         "en": "1987",
-        "as": "১৯৮৭"
+        "as": "1987"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The hill state was separated then, which is why the year is asked. 1972 saw the north east reorganisation.",
-      "as": "পাহাৰীয়া ৰাজ্য তেতিয়া পৃথক হৈছিল, সেয়ে বছৰটো সোধা হয়। ১৯৭২ ত উত্তৰ-পূব পুনৰ্গঠন।"
+      "as": "পাহাৰীয়া ৰাজ্য তেতিয়া পৃথক হৈছিল, সেয়ে বছৰটো সোধা হয়। 1972 ত উত্তৰ-পূব পুনৰ্গঠন।"
     }
   },
   {
@@ -11950,25 +11950,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1960",
-        "as": "১৯৬০"
+        "as": "1960"
       },
       {
         "en": "1963",
-        "as": "১৯৬৩"
+        "as": "1963"
       },
       {
         "en": "1987",
-        "as": "১৯৮৭"
+        "as": "1987"
       },
       {
         "en": "1972",
-        "as": "১৯৭২"
+        "as": "1972"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Statehood came in 1972, which is why the year is the answer. 1963 is Nagaland and 1987 Mizoram.",
-      "as": "ৰাজ্যত্ব ১৯৭২ ত আহিছিল, সেয়ে বছৰটো উত্তৰ। ১৯৬৩ নগালেণ্ড আৰু ১৯৮৭ মিজোৰাম।"
+      "as": "ৰাজ্যত্ব 1972 ত আহিছিল, সেয়ে বছৰটো উত্তৰ। 1963 নগালেণ্ড আৰু 1987 মিজোৰাম।"
     }
   },
   {
@@ -11981,19 +11981,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1963",
-        "as": "১৯৬৩"
+        "as": "1963"
       },
       {
         "en": "1990",
-        "as": "১৯৯০"
+        "as": "1990"
       },
       {
         "en": "1987",
-        "as": "১৯৮৭"
+        "as": "1987"
       },
       {
         "en": "1972",
-        "as": "১৯৭২"
+        "as": "1972"
       }
     ],
     "correct": 2,
@@ -12043,19 +12043,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1950",
-        "as": "১৯৫০"
+        "as": "1950"
       },
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       },
       {
         "en": "1962",
-        "as": "১৯৬২"
+        "as": "1962"
       },
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       }
     ],
     "correct": 0,
@@ -12074,25 +12074,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1948",
-        "as": "১৯৪৮"
+        "as": "1948"
       },
       {
         "en": "1960",
-        "as": "১৯৬০"
+        "as": "1960"
       },
       {
         "en": "1966",
-        "as": "১৯৬৬"
+        "as": "1966"
       },
       {
         "en": "1955",
-        "as": "১৯৫৫"
+        "as": "1955"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The report preceded the 1956 Act, which is why the year is asked. The others are other years.",
-      "as": "প্ৰতিবেদন ১৯৫৬ আইনৰ আগত আহিছিল, সেয়ে বছৰটো সোধা হয়। বাকীবোৰ আন বছৰ।"
+      "as": "প্ৰতিবেদন 1956 আইনৰ আগত আহিছিল, সেয়ে বছৰটো সোধা হয়। বাকীবোৰ আন বছৰ।"
     }
   },
   {
@@ -12105,25 +12105,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1956",
-        "as": "১৯৫৬"
+        "as": "1956"
       },
       {
         "en": "1967",
-        "as": "১৯৬৭"
+        "as": "1967"
       },
       {
         "en": "1963",
-        "as": "১৯৬৩"
+        "as": "1963"
       },
       {
         "en": "1950",
-        "as": "১৯৫০"
+        "as": "1950"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "English was to continue with Hindi, which is why the year is asked. 1967 saw an amendment to it.",
-      "as": "হিন্দীৰ লগত ইংৰাজী চলি থাকিব, সেয়ে বছৰটো সোধা হয়। ১৯৬৭ ত ইয়াৰ সংশোধনী।"
+      "as": "হিন্দীৰ লগত ইংৰাজী চলি থাকিব, সেয়ে বছৰটো সোধা হয়। 1967 ত ইয়াৰ সংশোধনী।"
     }
   },
   {
@@ -12131,7 +12131,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The anti Hindi agitation of 1965 was strongest in",
-      "as": "১৯৬৫ চনৰ হিন্দী বিৰোধী আন্দোলন আটাইতকৈ প্ৰবল আছিল ক'ত"
+      "as": "1965 চনৰ হিন্দী বিৰোধী আন্দোলন আটাইতকৈ প্ৰবল আছিল ক'ত"
     },
     "options": [
       {
@@ -12193,7 +12193,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The Shah Bano case of 1985 concerned",
-      "as": "১৯৮৫ চনৰ শাহ বানো গোচৰ কাৰ লগত জড়িত আছিল"
+      "as": "1985 চনৰ শাহ বানো গোচৰ কাৰ লগত জড়িত আছিল"
     },
     "options": [
       {
@@ -12229,19 +12229,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1991",
-        "as": "১৯৯১"
+        "as": "1991"
       },
       {
         "en": "1962",
-        "as": "১৯৬২"
+        "as": "1962"
       },
       {
         "en": "1984",
-        "as": "১৯৮৪"
+        "as": "1984"
       },
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       }
     ],
     "correct": 2,
@@ -12260,25 +12260,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1979",
-        "as": "১৯৭৯"
+        "as": "1979"
       },
       {
         "en": "1990",
-        "as": "১৯৯০"
+        "as": "1990"
       },
       {
         "en": "1985",
-        "as": "১৯৮৫"
+        "as": "1985"
       },
       {
         "en": "1972",
-        "as": "১৯৭২"
+        "as": "1972"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The Accord came in 1985, which is why the year is the answer. The others are other years.",
-      "as": "চুক্তি ১৯৮৫ ত আহিছিল, সেয়ে বছৰটো উত্তৰ। বাকীবোৰ আন বছৰ।"
+      "as": "চুক্তি 1985 ত আহিছিল, সেয়ে বছৰটো উত্তৰ। বাকীবোৰ আন বছৰ।"
     }
   },
   {
@@ -12309,7 +12309,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "He flew in 1984, which is why he is named. The others went later or were not Indian citizens at the time.",
-      "as": "তেওঁ ১৯৮৪ চনত উৰিছিল, সেয়ে তেওঁৰ নাম। বাকীয়ে পিছত গৈছিল বা তেতিয়া ভাৰতীয় নাগৰিক নাছিল।"
+      "as": "তেওঁ 1984 চনত উৰিছিল, সেয়ে তেওঁৰ নাম। বাকীয়ে পিছত গৈছিল বা তেতিয়া ভাৰতীয় নাগৰিক নাছিল।"
     }
   },
   {
@@ -12340,7 +12340,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "He reached the summit in 1953, which is why he is named. Pal was the first Indian woman and the others climbed later.",
-      "as": "তেওঁ ১৯৫৩ চনত শিখৰত উপনীত হৈছিল, সেয়ে তেওঁৰ নাম। পাল প্ৰথম ভাৰতীয় মহিলা আৰু বাকীয়ে পিছত আৰোহণ কৰিছিল।"
+      "as": "তেওঁ 1953 চনত শিখৰত উপনীত হৈছিল, সেয়ে তেওঁৰ নাম। পাল প্ৰথম ভাৰতীয় মহিলা আৰু বাকীয়ে পিছত আৰোহণ কৰিছিল।"
     }
   },
   {
@@ -12371,7 +12371,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "She summited in 1984, which is why she is named. Yadav climbed later and the others are unrelated.",
-      "as": "তেওঁ ১৯৮৪ চনত শিখৰত উপনীত হৈছিল, সেয়ে তেওঁৰ নাম। যাদৱে পিছত আৰোহণ কৰিছিল আৰু বাকীবোৰ অসম্পৰ্কিত।"
+      "as": "তেওঁ 1984 চনত শিখৰত উপনীত হৈছিল, সেয়ে তেওঁৰ নাম। যাদৱে পিছত আৰোহণ কৰিছিল আৰু বাকীবোৰ অসম্পৰ্কিত।"
     }
   },
   {
@@ -12402,7 +12402,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "He won the shooting event in 2008, which is why he is named. Chopra won later and the others were team or track athletes.",
-      "as": "তেওঁ ২০০৮ চনত শ্বুটিং জিকিছিল, সেয়ে তেওঁৰ নাম। চোপ্ৰাই পিছত জিকিছিল আৰু বাকীবোৰ দলীয় বা ট্ৰেক খেলুৱৈ আছিল।"
+      "as": "তেওঁ 2008 চনত শ্বুটিং জিকিছিল, সেয়ে তেওঁৰ নাম। চোপ্ৰাই পিছত জিকিছিল আৰু বাকীবোৰ দলীয় বা ট্ৰেক খেলুৱৈ আছিল।"
     }
   },
   {
@@ -12539,25 +12539,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1932",
-        "as": "১৯৩২"
+        "as": "1932"
       },
       {
         "en": "1930",
-        "as": "১৯৩০"
+        "as": "1930"
       },
       {
         "en": "1935",
-        "as": "১৯৩৫"
+        "as": "1935"
       },
       {
         "en": "1942",
-        "as": "১৯৪২"
+        "as": "1942"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The Pact was signed in 1932, which is why the year is the answer. The others are other years.",
-      "as": "চুক্তি ১৯৩২ ত স্বাক্ষৰিত, সেয়ে বছৰটো উত্তৰ। বাকীবোৰ আন বছৰ।"
+      "as": "চুক্তি 1932 ত স্বাক্ষৰিত, সেয়ে বছৰটো উত্তৰ। বাকীবোৰ আন বছৰ।"
     }
   },
   {
@@ -12596,7 +12596,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The Desai Liaquat proposals of 1950 concerned",
-      "as": "১৯৫০ চনৰ দেশাই লিয়াকত প্ৰস্তাৱ কাৰ লগত জড়িত আছিল"
+      "as": "1950 চনৰ দেশাই লিয়াকত প্ৰস্তাৱ কাৰ লগত জড়িত আছিল"
     },
     "options": [
       {
@@ -12632,19 +12632,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1971",
-        "as": "১৯৭১"
+        "as": "1971"
       },
       {
         "en": "1960",
-        "as": "১৯৬০"
+        "as": "1960"
       },
       {
         "en": "1948",
-        "as": "১৯৪৮"
+        "as": "1948"
       },
       {
         "en": "1965",
-        "as": "১৯৬৫"
+        "as": "1965"
       }
     ],
     "correct": 1,
@@ -12663,25 +12663,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1966",
-        "as": "১৯৬৬"
+        "as": "1966"
       },
       {
         "en": "1965",
-        "as": "১৯৬৫"
+        "as": "1965"
       },
       {
         "en": "1971",
-        "as": "১৯৭১"
+        "as": "1971"
       },
       {
         "en": "1972",
-        "as": "১৯৭২"
+        "as": "1972"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The agreement was signed in 1966, which is why the year is the answer. 1972 is Simla.",
-      "as": "চুক্তি ১৯৬৬ ত স্বাক্ষৰিত, সেয়ে বছৰটো উত্তৰ। ১৯৭২ চিমলা।"
+      "as": "চুক্তি 1966 ত স্বাক্ষৰিত, সেয়ে বছৰটো উত্তৰ। 1972 চিমলা।"
     }
   },
   {
@@ -12694,25 +12694,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1966",
-        "as": "১৯৬৬"
+        "as": "1966"
       },
       {
         "en": "1965",
-        "as": "১৯৬৫"
+        "as": "1965"
       },
       {
         "en": "1971",
-        "as": "১৯৭১"
+        "as": "1971"
       },
       {
         "en": "1972",
-        "as": "১৯৭২"
+        "as": "1972"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The post war settlement was reached there, which is why the year is asked. 1971 is the war itself.",
-      "as": "যুদ্ধৰ পিছৰ নিষ্পত্তি তাত হৈছিল, সেয়ে বছৰটো সোধা হয়। ১৯৭১ যুদ্ধ নিজেই।"
+      "as": "যুদ্ধৰ পিছৰ নিষ্পত্তি তাত হৈছিল, সেয়ে বছৰটো সোধা হয়। 1971 যুদ্ধ নিজেই।"
     }
   },
   {
@@ -12720,7 +12720,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The Pokhran nuclear test of 1974 was code named",
-      "as": "১৯৭৪ চনৰ পোখৰাণ পাৰমাণৱিক পৰীক্ষাৰ কোড নাম"
+      "as": "1974 চনৰ পোখৰাণ পাৰমাণৱিক পৰীক্ষাৰ কোড নাম"
     },
     "options": [
       {
@@ -12751,7 +12751,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The 1998 nuclear tests were conducted at",
-      "as": "১৯৯৮ চনৰ পাৰমাণৱিক পৰীক্ষা চলোৱা হৈছিল"
+      "as": "1998 চনৰ পাৰমাণৱিক পৰীক্ষা চলোৱা হৈছিল"
     },
     "options": [
       {
@@ -12880,25 +12880,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1956",
-        "as": "১৯৫৬"
+        "as": "1956"
       },
       {
         "en": "1961",
-        "as": "১৯৬১"
+        "as": "1961"
       },
       {
         "en": "1951",
-        "as": "১৯৫১"
+        "as": "1951"
       },
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The first plan began in 1951, which is why the year is the answer. The others are other plan years.",
-      "as": "প্ৰথম পৰিকল্পনা ১৯৫১ ত আৰম্ভ, সেয়ে বছৰটো উত্তৰ। বাকীবোৰ আন পৰিকল্পনা বছৰ।"
+      "as": "প্ৰথম পৰিকল্পনা 1951 ত আৰম্ভ, সেয়ে বছৰটো উত্তৰ। বাকীবোৰ আন পৰিকল্পনা বছৰ।"
     }
   },
   {
@@ -12929,7 +12929,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "The new body came in 2015, which is why it is named. The others are constitutional or statutory bodies.",
-      "as": "নতুন সংস্থা ২০১৫ ত আহিছিল, সেয়ে ইয়াৰ নাম। বাকীবোৰ সাংবিধানিক বা বিধিবদ্ধ সংস্থা।"
+      "as": "নতুন সংস্থা 2015 ত আহিছিল, সেয়ে ইয়াৰ নাম। বাকীবোৰ সাংবিধানিক বা বিধিবদ্ধ সংস্থা।"
     }
   },
   {
@@ -12942,25 +12942,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1935",
-        "as": "১৯৩৫"
+        "as": "1935"
       },
       {
         "en": "1955",
-        "as": "১৯৫৫"
+        "as": "1955"
       },
       {
         "en": "1969",
-        "as": "১৯৬৯"
+        "as": "1969"
       },
       {
         "en": "1949",
-        "as": "১৯৪৯"
+        "as": "1949"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The takeover came in 1949, which is why the year is the answer. 1935 is its founding and 1969 the bank nationalisation.",
-      "as": "অধিগ্ৰহণ ১৯৪৯ ত হৈছিল, সেয়ে বছৰটো উত্তৰ। ১৯৩৫ ইয়াৰ প্ৰতিষ্ঠা আৰু ১৯৬৯ বেংক ৰাষ্ট্ৰীয়কৰণ।"
+      "as": "অধিগ্ৰহণ 1949 ত হৈছিল, সেয়ে বছৰটো উত্তৰ। 1935 ইয়াৰ প্ৰতিষ্ঠা আৰু 1969 বেংক ৰাষ্ট্ৰীয়কৰণ।"
     }
   },
   {
@@ -12968,7 +12968,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The first bank to be nationalised in 1969 was among",
-      "as": "১৯৬৯ চনত ৰাষ্ট্ৰীয়কৰণ কৰা প্ৰথম বেংক আছিল কাৰ ভিতৰত"
+      "as": "1969 চনত ৰাষ্ট্ৰীয়কৰণ কৰা প্ৰথম বেংক আছিল কাৰ ভিতৰত"
     },
     "options": [
       {
@@ -13004,19 +13004,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2010",
-        "as": "২০১০"
+        "as": "2010"
       },
       {
         "en": "2017",
-        "as": "২০১৭"
+        "as": "2017"
       },
       {
         "en": "2015",
-        "as": "২০১৫"
+        "as": "2015"
       },
       {
         "en": "2019",
-        "as": "২০১৯"
+        "as": "2019"
       }
     ],
     "correct": 1,
@@ -13030,7 +13030,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The economic liberalisation of 1991 was triggered by",
-      "as": "১৯৯১ চনৰ অৰ্থনৈতিক উদাৰীকৰণ কাৰ বাবে আৰম্ভ হৈছিল"
+      "as": "1991 চনৰ অৰ্থনৈতিক উদাৰীকৰণ কাৰ বাবে আৰম্ভ হৈছিল"
     },
     "options": [
       {
@@ -13066,25 +13066,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1949",
-        "as": "১৯৪৯"
+        "as": "1949"
       },
       {
         "en": "1969",
-        "as": "১৯৬৯"
+        "as": "1969"
       },
       {
         "en": "1972",
-        "as": "১৯৭২"
+        "as": "1972"
       },
       {
         "en": "1956",
-        "as": "১৯৫৬"
+        "as": "1956"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "Life insurance was taken over then, which is why the year is asked. 1972 saw general insurance.",
-      "as": "জীৱন বীমা তেতিয়া অধিগ্ৰহণ কৰা হৈছিল, সেয়ে বছৰটো সোধা হয়। ১৯৭২ ত সাধাৰণ বীমা।"
+      "as": "জীৱন বীমা তেতিয়া অধিগ্ৰহণ কৰা হৈছিল, সেয়ে বছৰটো সোধা হয়। 1972 ত সাধাৰণ বীমা।"
     }
   },
   {
@@ -13128,25 +13128,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1980",
-        "as": "১৯৮০"
+        "as": "1980"
       },
       {
         "en": "1969",
-        "as": "১৯৬৯"
+        "as": "1969"
       },
       {
         "en": "1962",
-        "as": "১৯৬২"
+        "as": "1962"
       },
       {
         "en": "1975",
-        "as": "১৯৭৫"
+        "as": "1975"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The space agency took its present form then, which is why the year is asked. 1962 is the earlier committee.",
-      "as": "মহাকাশ সংস্থাই তেতিয়া বৰ্তমান ৰূপ লৈছিল, সেয়ে বছৰটো সোধা হয়। ১৯৬২ আগৰ সমিতি।"
+      "as": "মহাকাশ সংস্থাই তেতিয়া বৰ্তমান ৰূপ লৈছিল, সেয়ে বছৰটো সোধা হয়। 1962 আগৰ সমিতি।"
     }
   },
   {
@@ -13177,7 +13177,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "The 1975 satellite carried that name, which is why it is asked. The others followed later.",
-      "as": "১৯৭৫ ৰ উপগ্ৰহই সেই নাম ধৰিছিল, সেয়ে ইয়াক সোধা হয়। বাকীবোৰ পিছত আহিছিল।"
+      "as": "1975 ৰ উপগ্ৰহই সেই নাম ধৰিছিল, সেয়ে ইয়াক সোধা হয়। বাকীবোৰ পিছত আহিছিল।"
     }
   },
   {
@@ -13202,13 +13202,13 @@ module.exports = { questions: [
       },
       {
         "en": "Chandrayaan 1",
-        "as": "চন্দ্ৰযান ১"
+        "as": "চন্দ্ৰযান 1"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The 2008 orbiter carried that name, which is why it is asked. The others are later or other missions.",
-      "as": "২০০৮ ৰ কক্ষপথযানীয়ে সেই নাম ধৰিছিল, সেয়ে ইয়াক সোধা হয়। বাকীবোৰ পিছৰ বা আন অভিযান।"
+      "as": "2008 ৰ কক্ষপথযানীয়ে সেই নাম ধৰিছিল, সেয়ে ইয়াক সোধা হয়। বাকীবোৰ পিছৰ বা আন অভিযান।"
     }
   },
   {
@@ -13239,7 +13239,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "The 2013 orbiter carried that name, which is why it is asked. The others are other missions.",
-      "as": "২০১৩ ৰ কক্ষপথযানীয়ে সেই নাম ধৰিছিল, সেয়ে ইয়াক সোধা হয়। বাকীবোৰ আন অভিযান।"
+      "as": "2013 ৰ কক্ষপথযানীয়ে সেই নাম ধৰিছিল, সেয়ে ইয়াক সোধা হয়। বাকীবোৰ আন অভিযান।"
     }
   },
   {
@@ -13270,7 +13270,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "He received it in 1954 with two others, which is why he is named. The others received it later.",
-      "as": "তেওঁ ১৯৫৪ চনত আন দুজনৰ সৈতে পাইছিল, সেয়ে তেওঁৰ নাম। বাকীয়ে পিছত পাইছিল।"
+      "as": "তেওঁ 1954 চনত আন দুজনৰ সৈতে পাইছিল, সেয়ে তেওঁৰ নাম। বাকীয়ে পিছত পাইছিল।"
     }
   },
   {
@@ -13283,19 +13283,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1954",
-        "as": "১৯৫৪"
+        "as": "1954"
       },
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       },
       {
         "en": "1950",
-        "as": "১৯৫০"
+        "as": "1950"
       },
       {
         "en": "1961",
-        "as": "১৯৬১"
+        "as": "1961"
       }
     ],
     "correct": 0,
@@ -13363,7 +13363,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "He received it in 1947, which is why he is named. The others received it later.",
-      "as": "তেওঁ ১৯৪৭ চনত পাইছিল, সেয়ে তেওঁৰ নাম। বাকীয়ে পিছত পাইছিল।"
+      "as": "তেওঁ 1947 চনত পাইছিল, সেয়ে তেওঁৰ নাম। বাকীয়ে পিছত পাইছিল।"
     }
   },
   {
@@ -13562,19 +13562,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       },
       {
         "en": "1952",
-        "as": "১৯৫২"
+        "as": "1952"
       },
       {
         "en": "1962",
-        "as": "১৯৬২"
+        "as": "1962"
       },
       {
         "en": "1950",
-        "as": "১৯৫০"
+        "as": "1950"
       }
     ],
     "correct": 3,
@@ -13642,7 +13642,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "The work ran from 1946 to 1949, which is why the span is asked. The others are far off.",
-      "as": "কাম ১৯৪৬ ৰপৰা ১৯৪৯ লৈ চলিছিল, সেয়ে সময়ছোৱা সোধা হয়। বাকীবোৰ বহু আঁতৰ।"
+      "as": "কাম 1946 ৰপৰা 1949 লৈ চলিছিল, সেয়ে সময়ছোৱা সোধা হয়। বাকীবোৰ বহু আঁতৰ।"
     }
   },
   {
@@ -13655,25 +13655,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "395",
-        "as": "৩৯৫"
+        "as": "395"
       },
       {
         "en": "448",
-        "as": "৪৪৮"
+        "as": "448"
       },
       {
         "en": "356",
-        "as": "৩৫৬"
+        "as": "356"
       },
       {
         "en": "470",
-        "as": "৪৭০"
+        "as": "470"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The original text had that many, which is why the number is asked. 448 is the present count.",
-      "as": "মূল পাঠত সিমান আছিল, সেয়ে সংখ্যাটো সোধা হয়। ৪৪৮ বৰ্তমানৰ সংখ্যা।"
+      "as": "মূল পাঠত সিমান আছিল, সেয়ে সংখ্যাটো সোধা হয়। 448 বৰ্তমানৰ সংখ্যা।"
     }
   },
   {
@@ -13686,25 +13686,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "15 August 1947",
-        "as": "১৫ আগষ্ট ১৯৪৭"
+        "as": "15 আগষ্ট 1947"
       },
       {
         "en": "26 January 1950",
-        "as": "২৬ জানুৱাৰী ১৯৫০"
+        "as": "26 জানুৱাৰী 1950"
       },
       {
         "en": "26 November 1949",
-        "as": "২৬ নৱেম্বৰ ১৯৪৯"
+        "as": "26 নৱেম্বৰ 1949"
       },
       {
         "en": "22 July 1947",
-        "as": "২২ জুলাই ১৯৪৭"
+        "as": "22 জুলাই 1947"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The flag was adopted in July 1947, which is why the date is the answer. The others are other milestones.",
-      "as": "পতাকা ১৯৪৭ চনৰ জুলাইত গৃহীত হৈছিল, সেয়ে তাৰিখটো উত্তৰ। বাকীবোৰ আন মাইলৰ খুঁটি।"
+      "as": "পতাকা 1947 চনৰ জুলাইত গৃহীত হৈছিল, সেয়ে তাৰিখটো উত্তৰ। বাকীবোৰ আন মাইলৰ খুঁটি।"
     }
   },
   {
@@ -13774,7 +13774,7 @@ module.exports = { questions: [
     "leaf": "indian-history",
     "q": {
       "en": "The States Reorganisation Act created how many states and union territories in 1956?",
-      "as": "১৯৫৬ চনৰ ৰাজ্য পুনৰ্গঠন আইনে কিমান ৰাজ্য আৰু সংঘ শাসিত অঞ্চল সৃষ্টি কৰিছিল?"
+      "as": "1956 চনৰ ৰাজ্য পুনৰ্গঠন আইনে কিমান ৰাজ্য আৰু সংঘ শাসিত অঞ্চল সৃষ্টি কৰিছিল?"
     },
     "options": [
       {
@@ -13921,7 +13921,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "She presided in 1953, which is why she is named. The others held other posts.",
-      "as": "তেওঁ ১৯৫৩ চনত সভাপতিত্ব কৰিছিল, সেয়ে তেওঁৰ নাম। বাকীয়ে আন পদ লৈছিল।"
+      "as": "তেওঁ 1953 চনত সভাপতিত্ব কৰিছিল, সেয়ে তেওঁৰ নাম। বাকীয়ে আন পদ লৈছিল।"
     }
   },
   {
@@ -13952,7 +13952,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "The 1961 meeting was there, which is why the city is named. Bandung was an earlier Afro Asian gathering.",
-      "as": "১৯৬১ ৰ সভা তাত হৈছিল, সেয়ে নগৰখনৰ নাম। বান্দুং আগৰ আফ্ৰো-এছিয় সন্মিলন।"
+      "as": "1961 ৰ সভা তাত হৈছিল, সেয়ে নগৰখনৰ নাম। বান্দুং আগৰ আফ্ৰো-এছিয় সন্মিলন।"
     }
   },
   {
@@ -13983,7 +13983,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "The 1954 agreement was with Beijing, which is why China is named. The others came later or were not parties.",
-      "as": "১৯৫৪ চুক্তি বেইজিংৰ লগত আছিল, সেয়ে চীনৰ নাম। বাকীবোৰ পিছত বা পক্ষ নাছিল।"
+      "as": "1954 চুক্তি বেইজিংৰ লগত আছিল, সেয়ে চীনৰ নাম। বাকীবোৰ পিছত বা পক্ষ নাছিল।"
     }
   },
   {
@@ -14014,7 +14014,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "The two leaders signed in 1972, which is why they are named. The others signed other agreements.",
-      "as": "দুয়ো নেতাই ১৯৭২ চনত স্বাক্ষৰ কৰিছিল, সেয়ে সেই নাম। বাকীয়ে আন চুক্তি স্বাক্ষৰ কৰিছিল।"
+      "as": "দুয়ো নেতাই 1972 চনত স্বাক্ষৰ কৰিছিল, সেয়ে সেই নাম। বাকীয়ে আন চুক্তি স্বাক্ষৰ কৰিছিল।"
     }
   },
   {
@@ -14076,7 +14076,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "He won in 1930 for light scattering, which is why he is named. Chandrasekhar won later and the others did not win.",
-      "as": "তেওঁ ১৯৩০ চনত পোহৰৰ বিচ্ছুৰণৰ বাবে জিকিছিল, সেয়ে তেওঁৰ নাম। চন্দ্ৰশেখৰে পিছত জিকিছিল আৰু বাকীয়ে জিকা নাই।"
+      "as": "তেওঁ 1930 চনত পোহৰৰ বিচ্ছুৰণৰ বাবে জিকিছিল, সেয়ে তেওঁৰ নাম। চন্দ্ৰশেখৰে পিছত জিকিছিল আৰু বাকীয়ে জিকা নাই।"
     }
   },
   {
@@ -14107,7 +14107,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "He won in 1913, which is why he is named. The others won later or were not Indian at the time.",
-      "as": "তেওঁ ১৯১৩ চনত জিকিছিল, সেয়ে তেওঁৰ নাম। বাকীয়ে পিছত জিকিছিল বা তেতিয়া ভাৰতীয় নাছিল।"
+      "as": "তেওঁ 1913 চনত জিকিছিল, সেয়ে তেওঁৰ নাম। বাকীয়ে পিছত জিকিছিল বা তেতিয়া ভাৰতীয় নাছিল।"
     }
   },
   {
@@ -14138,7 +14138,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "She received the peace prize in 1979, which is why she is named. The others did not win one.",
-      "as": "তেওঁ ১৯৭৯ চনত শান্তিৰ বঁটা পাইছিল, সেয়ে তেওঁৰ নাম। বাকীয়ে বঁটা পোৱা নাই।"
+      "as": "তেওঁ 1979 চনত শান্তিৰ বঁটা পাইছিল, সেয়ে তেওঁৰ নাম। বাকীয়ে বঁটা পোৱা নাই।"
     }
   },
   {
@@ -14151,19 +14151,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "26 January 1950",
-        "as": "২৬ জানুৱাৰী ১৯৫০"
+        "as": "26 জানুৱাৰী 1950"
       },
       {
         "en": "15 August 1947",
-        "as": "১৫ আগষ্ট ১৯৪৭"
+        "as": "15 আগষ্ট 1947"
       },
       {
         "en": "26 November 1949",
-        "as": "২৬ নৱেম্বৰ ১৯৪৯"
+        "as": "26 নৱেম্বৰ 1949"
       },
       {
         "en": "9 December 1946",
-        "as": "৯ ডিচেম্বৰ ১৯৪৬"
+        "as": "9 ডিচেম্বৰ 1946"
       }
     ],
     "correct": 0,
@@ -14213,19 +14213,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "44th Amendment",
-        "as": "৪৪ সংখ্যক সংশোধনীয়ে"
+        "as": "44 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "73rd Amendment",
-        "as": "৭৩ সংখ্যক সংশোধনীয়ে"
+        "as": "73 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "52nd Amendment",
-        "as": "৫২ সংখ্যক সংশোধনীয়ে"
+        "as": "52 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "42nd Amendment",
-        "as": "৪২ সংখ্যক সংশোধনীয়ে"
+        "as": "42 সংখ্যক সংশোধনীয়ে"
       }
     ],
     "correct": 2,
@@ -14244,19 +14244,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "86th Amendment",
-        "as": "৮৬ সংখ্যক সংশোধনীয়ে"
+        "as": "86 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "73rd Amendment",
-        "as": "৭৩ সংখ্যক সংশোধনীয়ে"
+        "as": "73 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "52nd Amendment",
-        "as": "৫২ সংখ্যক সংশোধনীয়ে"
+        "as": "52 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "42nd Amendment",
-        "as": "৪২ সংখ্যক সংশোধনীয়ে"
+        "as": "42 সংখ্যক সংশোধনীয়ে"
       }
     ],
     "correct": 1,
@@ -14275,25 +14275,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "86th Amendment",
-        "as": "৮৬ সংখ্যক সংশোধনীয়ে"
+        "as": "86 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "73rd Amendment",
-        "as": "৭৩ সংখ্যক সংশোধনীয়ে"
+        "as": "73 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "42nd Amendment",
-        "as": "৪২ সংখ্যক সংশোধনীয়ে"
+        "as": "42 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "52nd Amendment",
-        "as": "৫২ সংখ্যক সংশোধনীয়ে"
+        "as": "52 সংখ্যক সংশোধনীয়ে"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Article 21A was inserted then, which is why it is named. The others touched other areas.",
-      "as": "তেতিয়া অনুচ্ছেদ ২১ক সন্নিবেশ কৰা হৈছিল, সেয়ে ইয়াৰ নাম। বাকীয়ে আন ক্ষেত্ৰ স্পৰ্শ কৰিছিল।"
+      "as": "তেতিয়া অনুচ্ছেদ 21ক সন্নিবেশ কৰা হৈছিল, সেয়ে ইয়াৰ নাম। বাকীয়ে আন ক্ষেত্ৰ স্পৰ্শ কৰিছিল।"
     }
   },
   {
@@ -14324,7 +14324,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "She held the chair from 2009, which is why she is named. Mahajan came later.",
-      "as": "তেওঁ ২০০৯ ৰপৰা আসনত আছিল, সেয়ে তেওঁৰ নাম। মহাজন পিছত আহিছিল।"
+      "as": "তেওঁ 2009 ৰপৰা আসনত আছিল, সেয়ে তেওঁৰ নাম। মহাজন পিছত আহিছিল।"
     }
   },
   {
@@ -14386,7 +14386,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "She was appointed in 1989, which is why she is named. The others served in High Courts first.",
-      "as": "তেওঁ ১৯৮৯ চনত নিযুক্ত হৈছিল, সেয়ে তেওঁৰ নাম। বাকীয়ে প্ৰথমে উচ্চ ন্যায়ালয়ত কাম কৰিছিল।"
+      "as": "তেওঁ 1989 চনত নিযুক্ত হৈছিল, সেয়ে তেওঁৰ নাম। বাকীয়ে প্ৰথমে উচ্চ ন্যায়ালয়ত কাম কৰিছিল।"
     }
   },
   {
@@ -14430,25 +14430,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1935",
-        "as": "১৯৩৫"
+        "as": "1935"
       },
       {
         "en": "1949",
-        "as": "১৯৪৯"
+        "as": "1949"
       },
       {
         "en": "1955",
-        "as": "১৯৫৫"
+        "as": "1955"
       },
       {
         "en": "1969",
-        "as": "১৯৬৯"
+        "as": "1969"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The bank opened before independence, which is why the year is asked. 1949 is nationalisation.",
-      "as": "বেংক স্বাধীনতাৰ আগতে খোলা হৈছিল, সেয়ে বছৰটো সোধা হয়। ১৯৪৯ ৰাষ্ট্ৰীয়কৰণ।"
+      "as": "বেংক স্বাধীনতাৰ আগতে খোলা হৈছিল, সেয়ে বছৰটো সোধা হয়। 1949 ৰাষ্ট্ৰীয়কৰণ।"
     }
   },
   {
@@ -14921,7 +14921,7 @@ module.exports = { questions: [
     "leaf": "indian-economy",
     "q": {
       "en": "The Nifty 50 index is maintained by",
-      "as": "নিফটি ৫০ সূচকাংক ৰক্ষণাবেক্ষণ কৰে"
+      "as": "নিফটি 50 সূচকাংক ৰক্ষণাবেক্ষণ কৰে"
     },
     "options": [
       {
@@ -14988,19 +14988,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2010",
-        "as": "২০১০"
+        "as": "2010"
       },
       {
         "en": "2017",
-        "as": "২০১৭"
+        "as": "2017"
       },
       {
         "en": "2003",
-        "as": "২০০৩"
+        "as": "2003"
       },
       {
         "en": "1991",
-        "as": "১৯৯১"
+        "as": "1991"
       }
     ],
     "correct": 2,
@@ -15174,19 +15174,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1 July 2017",
-        "as": "১ জুলাই ২০১৭"
+        "as": "1 জুলাই 2017"
       },
       {
         "en": "1 April 2015",
-        "as": "১ এপ্ৰিল ২০১৫"
+        "as": "1 এপ্ৰিল 2015"
       },
       {
         "en": "1 January 2019",
-        "as": "১ জানুৱাৰী ২০১৯"
+        "as": "1 জানুৱাৰী 2019"
       },
       {
         "en": "1 April 2020",
-        "as": "১ এপ্ৰিল ২০২০"
+        "as": "1 এপ্ৰিল 2020"
       }
     ],
     "correct": 0,
@@ -15453,19 +15453,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2005",
-        "as": "২০০৫"
+        "as": "2005"
       },
       {
         "en": "2016",
-        "as": "২০১৬"
+        "as": "2016"
       },
       {
         "en": "2019",
-        "as": "২০১৯"
+        "as": "2019"
       },
       {
         "en": "2013",
-        "as": "২০১৩"
+        "as": "2013"
       }
     ],
     "correct": 3,
@@ -15763,19 +15763,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1991",
-        "as": "১৯৯১"
+        "as": "1991"
       },
       {
         "en": "2011",
-        "as": "২০১১"
+        "as": "2011"
       },
       {
         "en": "2001",
-        "as": "২০০১"
+        "as": "2001"
       },
       {
         "en": "2021",
-        "as": "২০২১"
+        "as": "2021"
       }
     ],
     "correct": 1,
@@ -15856,19 +15856,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2004-05",
-        "as": "২০০৪-০৫"
+        "as": "2004-05"
       },
       {
         "en": "2015-16",
-        "as": "২০১৫-১৬"
+        "as": "2015-16"
       },
       {
         "en": "2011-12",
-        "as": "২০১১-১২"
+        "as": "2011-12"
       },
       {
         "en": "1993-94",
-        "as": "১৯৯৩-৯৪"
+        "as": "1993-94"
       }
     ],
     "correct": 2,
@@ -16104,19 +16104,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2019",
-        "as": "২০১৯"
+        "as": "2019"
       },
       {
         "en": "2010",
-        "as": "২০১০"
+        "as": "2010"
       },
       {
         "en": "2016",
-        "as": "২০১৬"
+        "as": "2016"
       },
       {
         "en": "2013",
-        "as": "২০১৩"
+        "as": "2013"
       }
     ],
     "correct": 2,
@@ -16166,19 +16166,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2016",
-        "as": "২০১৬"
+        "as": "2016"
       },
       {
         "en": "2014",
-        "as": "২০১৪"
+        "as": "2014"
       },
       {
         "en": "2019",
-        "as": "২০১৯"
+        "as": "2019"
       },
       {
         "en": "2012",
-        "as": "২০১২"
+        "as": "2012"
       }
     ],
     "correct": 0,
@@ -17158,19 +17158,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1 February",
-        "as": "১ ফেব্ৰুৱাৰীত"
+        "as": "1 ফেব্ৰুৱাৰীত"
       },
       {
         "en": "28 February",
-        "as": "২৮ ফেব্ৰুৱাৰীত"
+        "as": "28 ফেব্ৰুৱাৰীত"
       },
       {
         "en": "1 April",
-        "as": "১ এপ্ৰিলত"
+        "as": "1 এপ্ৰিলত"
       },
       {
         "en": "31 March",
-        "as": "৩১ মাৰ্চত"
+        "as": "31 মাৰ্চত"
       }
     ],
     "correct": 0,
@@ -17189,19 +17189,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1 January to 31 December",
-        "as": "১ জানুৱাৰীৰপৰা ৩১ ডিচেম্বৰলৈ"
+        "as": "1 জানুৱাৰীৰপৰা 31 ডিচেম্বৰলৈ"
       },
       {
         "en": "1 July to 30 June",
-        "as": "১ জুলাইৰপৰা ৩০ জুনলৈ"
+        "as": "1 জুলাইৰপৰা 30 জুনলৈ"
       },
       {
         "en": "1 October to 30 September",
-        "as": "১ অক্টোবৰৰপৰা ৩০ ছেপ্টেম্বৰলৈ"
+        "as": "1 অক্টোবৰৰপৰা 30 ছেপ্টেম্বৰলৈ"
       },
       {
         "en": "1 April to 31 March",
-        "as": "১ এপ্ৰিলৰপৰা ৩১ মাৰ্চলৈ"
+        "as": "1 এপ্ৰিলৰপৰা 31 মাৰ্চলৈ"
       }
     ],
     "correct": 3,
@@ -18522,19 +18522,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2020",
-        "as": "২০২০"
+        "as": "2020"
       },
       {
         "en": "2016",
-        "as": "২০১৬"
+        "as": "2016"
       },
       {
         "en": "2018",
-        "as": "২০১৮"
+        "as": "2018"
       },
       {
         "en": "2022",
-        "as": "২০২২"
+        "as": "2022"
       }
     ],
     "correct": 0,
@@ -18553,25 +18553,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2015",
-        "as": "২০১৫"
+        "as": "2015"
       },
       {
         "en": "2019",
-        "as": "২০১৯"
+        "as": "2019"
       },
       {
         "en": "2022",
-        "as": "২০২২"
+        "as": "2022"
       },
       {
         "en": "2020",
-        "as": "২০২০"
+        "as": "2020"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The new policy replaced the 1986 one, which is why the year is asked. The others are other years.",
-      "as": "নতুন নীতিয়ে ১৯৮৬ ৰ নীতিক প্ৰতিস্থাপন কৰিছিল, সেয়ে বছৰটো সোধা হয়। বাকীবোৰ আন বছৰ।"
+      "as": "নতুন নীতিয়ে 1986 ৰ নীতিক প্ৰতিস্থাপন কৰিছিল, সেয়ে বছৰটো সোধা হয়। বাকীবোৰ আন বছৰ।"
     }
   },
   {
@@ -18987,19 +18987,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1990",
-        "as": "১৯৯০"
+        "as": "1990"
       },
       {
         "en": "2040",
-        "as": "২০৪০"
+        "as": "2040"
       },
       {
         "en": "2000",
-        "as": "২০০০"
+        "as": "2000"
       },
       {
         "en": "2070",
-        "as": "২০৭০"
+        "as": "2070"
       }
     ],
     "correct": 1,
@@ -19239,7 +19239,7 @@ module.exports = { questions: [
       },
       {
         "en": "330 days for resolution",
-        "as": "সমাধানৰ বাবে ৩৩০ দিন"
+        "as": "সমাধানৰ বাবে 330 দিন"
       },
       {
         "en": "ten years",
@@ -22118,19 +22118,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1985",
-        "as": "১৯৮৫"
+        "as": "1985"
       },
       {
         "en": "1990",
-        "as": "১৯৯০"
+        "as": "1990"
       },
       {
         "en": "2010",
-        "as": "২০১০"
+        "as": "2010"
       },
       {
         "en": "2000",
-        "as": "২০০০"
+        "as": "2000"
       }
     ],
     "correct": 3,
@@ -27795,7 +27795,7 @@ module.exports = { questions: [
       },
       {
         "en": "Government of India Act 1935",
-        "as": "১৯৩৫ চনৰ ভাৰত শাসন আইন"
+        "as": "1935 চনৰ ভাৰত শাসন আইন"
       },
       {
         "en": "Constitution of the United States",
@@ -28070,25 +28070,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "552",
-        "as": "৫৫২"
+        "as": "552"
       },
       {
         "en": "500",
-        "as": "৫০০"
+        "as": "500"
       },
       {
         "en": "545",
-        "as": "৫৪৫"
+        "as": "545"
       },
       {
         "en": "600",
-        "as": "৬০০"
+        "as": "600"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The ceiling is 552, which is why the number is the answer. 545 is the present strength.",
-      "as": "সৰ্বোচ্চ সীমা ৫৫২, সেয়ে সংখ্যাটো উত্তৰ। ৫৪৫ বৰ্তমান সংখ্যা।"
+      "as": "সৰ্বোচ্চ সীমা 552, সেয়ে সংখ্যাটো উত্তৰ। 545 বৰ্তমান সংখ্যা।"
     }
   },
   {
@@ -28194,19 +28194,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "28 January 1950",
-        "as": "২৮ জানুৱাৰী ১৯৫০"
+        "as": "28 জানুৱাৰী 1950"
       },
       {
         "en": "26 January 1950",
-        "as": "২৬ জানুৱাৰী ১৯৫০"
+        "as": "26 জানুৱাৰী 1950"
       },
       {
         "en": "26 November 1949",
-        "as": "২৬ নৱেম্বৰ ১৯৪৯"
+        "as": "26 নৱেম্বৰ 1949"
       },
       {
         "en": "15 August 1947",
-        "as": "১৫ আগষ্ট ১৯৪৭"
+        "as": "15 আগষ্ট 1947"
       }
     ],
     "correct": 0,
@@ -28225,25 +28225,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 32",
-        "as": "অনুচ্ছেদ ৩২"
+        "as": "অনুচ্ছেদ 32"
       },
       {
         "en": "Article 226",
-        "as": "অনুচ্ছেদ ২২৬"
+        "as": "অনুচ্ছেদ 226"
       },
       {
         "en": "Article 131",
-        "as": "অনুচ্ছেদ ১৩১"
+        "as": "অনুচ্ছেদ 131"
       },
       {
         "en": "Article 143",
-        "as": "অনুচ্ছেদ ১৪৩"
+        "as": "অনুচ্ছেদ 143"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The advisory article is 143, which is why it is the answer. 32 and 226 are writ powers and 131 disputes.",
-      "as": "পৰামৰ্শমূলক অনুচ্ছেদ ১৪৩, সেয়ে ই উত্তৰ। ৩২ আৰু ২২৬ ৰিট ক্ষমতা আৰু ১৩১ বিবাদ।"
+      "as": "পৰামৰ্শমূলক অনুচ্ছেদ 143, সেয়ে ই উত্তৰ। 32 আৰু 226 ৰিট ক্ষমতা আৰু 131 বিবাদ।"
     }
   },
   {
@@ -28256,25 +28256,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 143",
-        "as": "অনুসূচেদ ১৪৩"
+        "as": "অনুসূচেদ 143"
       },
       {
         "en": "Article 131",
-        "as": "অনুচ্ছেদ ১৩১"
+        "as": "অনুচ্ছেদ 131"
       },
       {
         "en": "Article 226",
-        "as": "অনুচ্ছেদ ২২৬"
+        "as": "অনুচ্ছেদ 226"
       },
       {
         "en": "Article 32",
-        "as": "অনুচ্ছেদ ৩২"
+        "as": "অনুচ্ছেদ 32"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The High Courts issue writs under it, which is why the article is named. Article 32 covers the Supreme Court.",
-      "as": "উচ্চ ন্যায়ালয়ে ইয়াৰ অধীনত ৰিট জাৰি কৰে, সেয়ে অনুচ্ছেদটোৰ নাম। অনুচ্ছেদ ৩২ উচ্চতম ন্যায়ালয়ৰ।"
+      "as": "উচ্চ ন্যায়ালয়ে ইয়াৰ অধীনত ৰিট জাৰি কৰে, সেয়ে অনুচ্ছেদটোৰ নাম। অনুচ্ছেদ 32 উচ্চতম ন্যায়ালয়ৰ।"
     }
   },
   {
@@ -28287,25 +28287,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 21",
-        "as": "অনুচ্ছেদ ২১"
+        "as": "অনুচ্ছেদ 21"
       },
       {
         "en": "Article 32",
-        "as": "অনুচ্ছেদ ৩২"
+        "as": "অনুচ্ছেদ 32"
       },
       {
         "en": "Article 14",
-        "as": "অনুচ্ছেদ ১৪"
+        "as": "অনুচ্ছেদ 14"
       },
       {
         "en": "Article 19",
-        "as": "অনুচ্ছেদ ১৯"
+        "as": "অনুচ্ছেদ 19"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The writ article carries that praise, which is why 32 is the answer. The others cover equality, speech and life.",
-      "as": "ৰিট অনুচ্ছেদে সেই প্ৰশংসা পায়, সেয়ে ৩২ উত্তৰ। বাকীয়ে সমতা, বাক্ আৰু জীৱন সামৰে।"
+      "as": "ৰিট অনুচ্ছেদে সেই প্ৰশংসা পায়, সেয়ে 32 উত্তৰ। বাকীয়ে সমতা, বাক্ আৰু জীৱন সামৰে।"
     }
   },
   {
@@ -28318,25 +28318,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 324",
-        "as": "অনুচ্ছেদ ৩২৪"
+        "as": "অনুচ্ছেদ 324"
       },
       {
         "en": "Article 280",
-        "as": "অনুচ্ছেদ ২৮০"
+        "as": "অনুচ্ছেদ 280"
       },
       {
         "en": "Article 315",
-        "as": "অনুচ্ছেদ ৩১৫"
+        "as": "অনুচ্ছেদ 315"
       },
       {
         "en": "Article 148",
-        "as": "অনুচ্ছেদ ১৪৮"
+        "as": "অনুচ্ছেদ 148"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "Article 324 creates it, which is why it is the answer. The others cover finance, services and audit.",
-      "as": "অনুচ্ছেদ ৩২৪য়ে ইয়াক সৃষ্টি কৰে, সেয়ে ই উত্তৰ। বাকীয়ে বিত্ত, সেৱা আৰু হিচাপ পৰীক্ষা সামৰে।"
+      "as": "অনুচ্ছেদ 324য়ে ইয়াক সৃষ্টি কৰে, সেয়ে ই উত্তৰ। বাকীয়ে বিত্ত, সেৱা আৰু হিচাপ পৰীক্ষা সামৰে।"
     }
   },
   {
@@ -28349,19 +28349,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 324",
-        "as": "অনুচ্ছেদ ৩২৪"
+        "as": "অনুচ্ছেদ 324"
       },
       {
         "en": "Article 280",
-        "as": "অনুসূচেদ ২৮০"
+        "as": "অনুসূচেদ 280"
       },
       {
         "en": "Article 315",
-        "as": "অনুচ্ছেদ ৩১৫"
+        "as": "অনুচ্ছেদ 315"
       },
       {
         "en": "Article 148",
-        "as": "অনুচ্ছেদ ১৪৮"
+        "as": "অনুচ্ছেদ 148"
       }
     ],
     "correct": 3,
@@ -28380,19 +28380,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 148",
-        "as": "অনুচ্ছেদ ১৪৮"
+        "as": "অনুচ্ছেদ 148"
       },
       {
         "en": "Article 315",
-        "as": "অনুচ্ছেদ ৩১৫"
+        "as": "অনুচ্ছেদ 315"
       },
       {
         "en": "Article 280",
-        "as": "অনুচ্ছেদ ২৮০"
+        "as": "অনুচ্ছেদ 280"
       },
       {
         "en": "Article 324",
-        "as": "অনুচ্ছেদ ৩২৪"
+        "as": "অনুচ্ছেদ 324"
       }
     ],
     "correct": 2,
@@ -28411,19 +28411,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 148",
-        "as": "অনুচ্ছেদ ১৪৮"
+        "as": "অনুচ্ছেদ 148"
       },
       {
         "en": "Article 315",
-        "as": "অনুচ্ছেদ ৩১৫"
+        "as": "অনুচ্ছেদ 315"
       },
       {
         "en": "Article 280",
-        "as": "অনুচ্ছেদ ২৮০"
+        "as": "অনুচ্ছেদ 280"
       },
       {
         "en": "Article 324",
-        "as": "অনুচ্ছেদ ৩২৪"
+        "as": "অনুচ্ছেদ 324"
       }
     ],
     "correct": 1,
@@ -28592,7 +28592,7 @@ module.exports = { questions: [
     "leaf": "indian-governance",
     "q": {
       "en": "The 73rd Amendment deals with",
-      "as": "৭৩ সংখ্যক সংশোধনী কাৰ লগত জড়িত"
+      "as": "73 সংখ্যক সংশোধনী কাৰ লগত জড়িত"
     },
     "options": [
       {
@@ -28615,7 +28615,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "Rural local bodies were given constitutional status, which is why panchayats are named. Municipalities came with the 74th.",
-      "as": "গ্ৰামীণ স্থানীয় সংস্থাক সাংবিধানিক মৰ্যাদা দিয়া হৈছিল, সেয়ে পঞ্চায়তৰ নাম। নগৰপালিকা ৭৪ সংখ্যকত আহিছিল।"
+      "as": "গ্ৰামীণ স্থানীয় সংস্থাক সাংবিধানিক মৰ্যাদা দিয়া হৈছিল, সেয়ে পঞ্চায়তৰ নাম। নগৰপালিকা 74 সংখ্যকত আহিছিল।"
     }
   },
   {
@@ -28623,7 +28623,7 @@ module.exports = { questions: [
     "leaf": "indian-governance",
     "q": {
       "en": "The 74th Amendment deals with",
-      "as": "৭৪ সংখ্যক সংশোধনী কাৰ লগত জড়িত"
+      "as": "74 সংখ্যক সংশোধনী কাৰ লগত জড়িত"
     },
     "options": [
       {
@@ -28646,7 +28646,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "Urban local bodies were given constitutional status, which is why municipalities are named. Panchayats came with the 73rd.",
-      "as": "নগৰীয়া স্থানীয় সংস্থাক সাংবিধানিক মৰ্যাদা দিয়া হৈছিল, সেয়ে নগৰপালিকাৰ নাম। পঞ্চায়ত ৭৩ সংখ্যকত আহিছিল।"
+      "as": "নগৰীয়া স্থানীয় সংস্থাক সাংবিধানিক মৰ্যাদা দিয়া হৈছিল, সেয়ে নগৰপালিকাৰ নাম। পঞ্চায়ত 73 সংখ্যকত আহিছিল।"
     }
   },
   {
@@ -28809,7 +28809,7 @@ module.exports = { questions: [
     "leaf": "indian-governance",
     "q": {
       "en": "A constitutional amendment under Article 368 requires at least",
-      "as": "অনুচ্ছেদ ৩৬৮ৰ অধীনত সাংবিধানিক সংশোধনীৰ বাবে লাগে অন্ততঃ"
+      "as": "অনুচ্ছেদ 368ৰ অধীনত সাংবিধানিক সংশোধনীৰ বাবে লাগে অন্ততঃ"
     },
     "options": [
       {
@@ -28863,7 +28863,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "The 1973 judgment set it out, which is why the case is named. The others dealt with related but different questions.",
-      "as": "১৯৭৩ ৰ ৰায়ে ইয়াক ৰাখিছিল, সেয়ে গোচৰটোৰ নাম। বাকীয়ে সম্পৰ্কিত কিন্তু পৃথক প্ৰশ্ন চম্ভালিছিল।"
+      "as": "1973 ৰ ৰায়ে ইয়াক ৰাখিছিল, সেয়ে গোচৰটোৰ নাম। বাকীয়ে সম্পৰ্কিত কিন্তু পৃথক প্ৰশ্ন চম্ভালিছিল।"
     }
   },
   {
@@ -28894,7 +28894,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "The 1973 judgment settled it, which is why the case is named. Berubari had held otherwise and the others are later.",
-      "as": "১৯৭৩ ৰ ৰায়ে ইয়াক মিটাইছিল, সেয়ে গোচৰটোৰ নাম। বেৰুবাৰীয়ে বিপৰীত ৰায় দিছিল আৰু বাকীবোৰ পিছৰ।"
+      "as": "1973 ৰ ৰায়ে ইয়াক মিটাইছিল, সেয়ে গোচৰটোৰ নাম। বেৰুবাৰীয়ে বিপৰীত ৰায় দিছিল আৰু বাকীবোৰ পিছৰ।"
     }
   },
   {
@@ -28925,7 +28925,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "The 2017 judgment recognised it, which is why the case is named. The others dealt with other rights.",
-      "as": "২০১৭ ৰ ৰায়ে ইয়াক স্বীকৃতি দিছিল, সেয়ে গোচৰটোৰ নাম। বাকীয়ে আন অধিকাৰ চম্ভালিছিল।"
+      "as": "2017 ৰ ৰায়ে ইয়াক স্বীকৃতি দিছিল, সেয়ে গোচৰটোৰ নাম। বাকীয়ে আন অধিকাৰ চম্ভালিছিল।"
     }
   },
   {
@@ -28956,7 +28956,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "Procedure had to be fair and just, which is why Article 21 is named. The others were not its focus.",
-      "as": "পদ্ধতি ন্যায্য আৰু যুক্তিসংগত হ'ব লাগে, সেয়ে অনুচ্ছেদ ২১ৰ নাম। বাকীবোৰ ইয়াৰ কেন্দ্ৰ নাছিল।"
+      "as": "পদ্ধতি ন্যায্য আৰু যুক্তিসংগত হ'ব লাগে, সেয়ে অনুচ্ছেদ 21ৰ নাম। বাকীবোৰ ইয়াৰ কেন্দ্ৰ নাছিল।"
     }
   },
   {
@@ -28969,25 +28969,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "52nd Amendment",
-        "as": "৫২ সংখ্যক সংশোধনী"
+        "as": "52 সংখ্যক সংশোধনী"
       },
       {
         "en": "1st Amendment",
-        "as": "১ সংখ্যক সংশোধনী"
+        "as": "1 সংখ্যক সংশোধনী"
       },
       {
         "en": "42nd Amendment",
-        "as": "৪২ সংখ্যক সংশোধনী"
+        "as": "42 সংখ্যক সংশোধনী"
       },
       {
         "en": "44th Amendment",
-        "as": "৪৪ সংখ্যক সংশোধনী"
+        "as": "44 সংখ্যক সংশোধনী"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The 1976 amendment added them, which is why it is the answer. The others changed other provisions.",
-      "as": "১৯৭৬ ৰ সংশোধনীয়ে সেয়া যোগ কৰিছিল, সেয়ে ই উত্তৰ। বাকীয়ে আন ধাৰা সলনি কৰিছিল।"
+      "as": "1976 ৰ সংশোধনীয়ে সেয়া যোগ কৰিছিল, সেয়ে ই উত্তৰ। বাকীয়ে আন ধাৰা সলনি কৰিছিল।"
     }
   },
   {
@@ -29000,25 +29000,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1st Amendment",
-        "as": "১ সংখ্যক সংশোধনী"
+        "as": "1 সংখ্যক সংশোধনী"
       },
       {
         "en": "86th Amendment",
-        "as": "৮৬ সংখ্যক সংশোধনী"
+        "as": "86 সংখ্যক সংশোধনী"
       },
       {
         "en": "44th Amendment",
-        "as": "৪৪ সংখ্যক সংশোধনী"
+        "as": "44 সংখ্যক সংশোধনী"
       },
       {
         "en": "42nd Amendment",
-        "as": "৪২ সংখ্যক সংশোধনী"
+        "as": "42 সংখ্যক সংশোধনী"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The 1978 amendment made it a legal right, which is why it is named. The others dealt with other matters.",
-      "as": "১৯৭৮ ৰ সংশোধনীয়ে ইয়াক আইনী অধিকাৰ কৰিছিল, সেয়ে ইয়াৰ নাম। বাকীয়ে আন বিষয় সামৰিছিল।"
+      "as": "1978 ৰ সংশোধনীয়ে ইয়াক আইনী অধিকাৰ কৰিছিল, সেয়ে ইয়াৰ নাম। বাকীয়ে আন বিষয় সামৰিছিল।"
     }
   },
   {
@@ -29057,7 +29057,7 @@ module.exports = { questions: [
     "leaf": "indian-governance",
     "q": {
       "en": "The anti corruption watchdog set up in 1964 is a",
-      "as": "১৯৬৪ ত গঠিত দুৰ্নীতি বিৰোধী সংস্থা এটা"
+      "as": "1964 ত গঠিত দুৰ্নীতি বিৰোধী সংস্থা এটা"
     },
     "options": [
       {
@@ -29111,7 +29111,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "Article 324 creates it, which is why it is constitutional. Statutory bodies come from ordinary laws.",
-      "as": "অনুচ্ছেদ ৩২৪য়ে ইয়াক সৃষ্টি কৰে, সেয়ে ই সাংবিধানিক। বিধিবদ্ধ সংস্থা সাধাৰণ আইনৰপৰা আহে।"
+      "as": "অনুচ্ছেদ 324য়ে ইয়াক সৃষ্টি কৰে, সেয়ে ই সাংবিধানিক। বিধিবদ্ধ সংস্থা সাধাৰণ আইনৰপৰা আহে।"
     }
   },
   {
@@ -29142,7 +29142,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "Article 148 creates the post, which is why it is constitutional. Judicial, elected and statutory are other categories.",
-      "as": "অনুচ্ছেদ ১৪৮এ পদ সৃষ্টি কৰে, সেয়ে ই সাংবিধানিক। বিচাৰিক, নিৰ্বাচিত আৰু বিধিবদ্ধ আন শ্ৰেণী।"
+      "as": "অনুচ্ছেদ 148এ পদ সৃষ্টি কৰে, সেয়ে ই সাংবিধানিক। বিচাৰিক, নিৰ্বাচিত আৰু বিধিবদ্ধ আন শ্ৰেণী।"
     }
   },
   {
@@ -29173,7 +29173,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "Article 315 creates it, which is why it is constitutional. Statutory bodies come from statutes.",
-      "as": "অনুচ্ছেদ ৩১৫য়ে ইয়াক সৃষ্টি কৰে, সেয়ে ই সাংবিধানিক। বিধিবদ্ধ সংস্থা আইনৰপৰা আহে।"
+      "as": "অনুচ্ছেদ 315য়ে ইয়াক সৃষ্টি কৰে, সেয়ে ই সাংবিধানিক। বিধিবদ্ধ সংস্থা আইনৰপৰা আহে।"
     }
   },
   {
@@ -29204,7 +29204,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "Article 280 creates it, which is why it is constitutional. Statutory bodies are created by ordinary laws.",
-      "as": "অনুচ্ছেদ ২৮০য়ে ইয়াক সৃষ্টি কৰে, সেয়ে ই সাংবিধানিক। বিধিবদ্ধ সংস্থা সাধাৰণ আইনৰপৰা গঠিত।"
+      "as": "অনুচ্ছেদ 280য়ে ইয়াক সৃষ্টি কৰে, সেয়ে ই সাংবিধানিক। বিধিবদ্ধ সংস্থা সাধাৰণ আইনৰপৰা গঠিত।"
     }
   },
   {
@@ -29279,25 +29279,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 324",
-        "as": "অনুচ্ছেদ ৩২৪"
+        "as": "অনুচ্ছেদ 324"
       },
       {
         "en": "Article 263",
-        "as": "অনুচ্ছেদ ২৬৩"
+        "as": "অনুচ্ছেদ 263"
       },
       {
         "en": "Article 148",
-        "as": "অনুচ্ছেদ ১৪৮"
+        "as": "অনুচ্ছেদ 148"
       },
       {
         "en": "Article 280",
-        "as": "অনুচ্ছেদ ২৮০"
+        "as": "অনুচ্ছেদ 280"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The coordination article is 263, which is why it is the answer. 148 is audit, 280 finance and 324 elections.",
-      "as": "সমন্বয়ৰ অনুচ্ছেদ ২৬৩, সেয়ে ই উত্তৰ। ১৪৮ হিচাপ পৰীক্ষা, ২৮০ বিত্ত আৰু ৩২৪ নিৰ্বাচন।"
+      "as": "সমন্বয়ৰ অনুচ্ছেদ 263, সেয়ে ই উত্তৰ। 148 হিচাপ পৰীক্ষা, 280 বিত্ত আৰু 324 নিৰ্বাচন।"
     }
   },
   {
@@ -29376,7 +29376,7 @@ module.exports = { questions: [
       },
       {
         "en": "Police Act of 1861",
-        "as": "১৮৬১ ৰ আৰক্ষী আইন"
+        "as": "1861 ৰ আৰক্ষী আইন"
       },
       {
         "en": "Delhi Special Police Establishment Act",
@@ -29390,7 +29390,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "The 1946 Act gives it jurisdiction, which is why it is named. The others define offences or procedure.",
-      "as": "১৯৪৬ ৰ আইনে ইয়াক অধিকাৰক্ষেত্ৰ দিয়ে, সেয়ে ইয়াৰ নাম। বাকীয়ে অপৰাধ বা প্ৰক্ৰিয়া নিৰ্ধাৰণ কৰে।"
+      "as": "1946 ৰ আইনে ইয়াক অধিকাৰক্ষেত্ৰ দিয়ে, সেয়ে ইয়াৰ নাম। বাকীয়ে অপৰাধ বা প্ৰক্ৰিয়া নিৰ্ধাৰণ কৰে।"
     }
   },
   {
@@ -29403,19 +29403,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "the 1984 riots",
-        "as": "১৯৮৪ ৰ দাঙ্গা"
+        "as": "1984 ৰ দাঙ্গা"
       },
       {
         "en": "the 2008 Mumbai attacks",
-        "as": "২০০৮ ৰ মুম্বাই আক্ৰমণ"
+        "as": "2008 ৰ মুম্বাই আক্ৰমণ"
       },
       {
         "en": "the 1993 Bombay blasts",
-        "as": "১৯৯৩ ৰ বম্বে বিস্ফোৰণ"
+        "as": "1993 ৰ বম্বে বিস্ফোৰণ"
       },
       {
         "en": "the 1999 Kargil war",
-        "as": "১৯৯৯ ৰ কার্গিল যুদ্ধ"
+        "as": "1999 ৰ কার্গিল যুদ্ধ"
       }
     ],
     "correct": 1,
@@ -29589,25 +29589,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "245",
-        "as": "২৪৫"
+        "as": "245"
       },
       {
         "en": "238",
-        "as": "২৩৮"
+        "as": "238"
       },
       {
         "en": "300",
-        "as": "৩০০"
+        "as": "300"
       },
       {
         "en": "250",
-        "as": "২৫০"
+        "as": "250"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The cap includes nominated members, which is why the number is asked. 245 is the present strength.",
-      "as": "সৰ্বোচ্চ সীমাত মনোনীত সদস্য আছে, সেয়ে সংখ্যাটো সোধা হয়। ২৪৫ বৰ্তমান সংখ্যা।"
+      "as": "সৰ্বোচ্চ সীমাত মনোনীত সদস্য আছে, সেয়ে সংখ্যাটো সোধা হয়। 245 বৰ্তমান সংখ্যা।"
     }
   },
   {
@@ -29837,25 +29837,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 356",
-        "as": "অনুচ্ছেদ ৩৫৬"
+        "as": "অনুচ্ছেদ 356"
       },
       {
         "en": "Article 360",
-        "as": "অনুচ্ছেদ ৩৬০"
+        "as": "অনুচ্ছেদ 360"
       },
       {
         "en": "Article 368",
-        "as": "অনুচ্ছেদ ৩৬৮"
+        "as": "অনুচ্ছেদ 368"
       },
       {
         "en": "Article 352",
-        "as": "অনুচ্ছেদ ৩৫২"
+        "as": "অনুচ্ছেদ 352"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "War or external aggression grounds it, which is why the article is named. 356 is state emergency and 360 financial.",
-      "as": "যুদ্ধ বা বাহ্যিক আক্ৰমণ ইয়াৰ ভিত্তি, সেয়ে অনুচ্ছেদটোৰ নাম। ৩৫৬ ৰাজ্য জৰুৰীকাল আৰু ৩৬০ আৰ্থিক।"
+      "as": "যুদ্ধ বা বাহ্যিক আক্ৰমণ ইয়াৰ ভিত্তি, সেয়ে অনুচ্ছেদটোৰ নাম। 356 ৰাজ্য জৰুৰীকাল আৰু 360 আৰ্থিক।"
     }
   },
   {
@@ -29868,25 +29868,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 365",
-        "as": "অনুচ্ছেদ ৩৬৫"
+        "as": "অনুচ্ছেদ 365"
       },
       {
         "en": "Article 352",
-        "as": "অনুচ্ছেদ ৩৫২"
+        "as": "অনুচ্ছেদ 352"
       },
       {
         "en": "Article 356",
-        "as": "অনুচ্ছেদ ৩৫৬"
+        "as": "অনুচ্ছেদ 356"
       },
       {
         "en": "Article 360",
-        "as": "অনুচ্ছেদ ৩৬০"
+        "as": "অনুচ্ছেদ 360"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "Constitutional breakdown grounds it, which is why 356 is the answer. 352 and 360 are the other emergencies.",
-      "as": "সাংবিধানিক ভাঙন ইয়াৰ ভিত্তি, সেয়ে ৩৫৬ উত্তৰ। ৩৫২ আৰু ৩৬০ আন জৰুৰীকাল।"
+      "as": "সাংবিধানিক ভাঙন ইয়াৰ ভিত্তি, সেয়ে 356 উত্তৰ। 352 আৰু 360 আন জৰুৰীকাল।"
     }
   },
   {
@@ -29899,25 +29899,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 368",
-        "as": "অনুচ্ছেদ ৩৬৮"
+        "as": "অনুচ্ছেদ 368"
       },
       {
         "en": "Article 360",
-        "as": "অনুচ্ছেদ ৩৬০"
+        "as": "অনুচ্ছেদ 360"
       },
       {
         "en": "Article 352",
-        "as": "অনুচ্ছেদ ৩৫২"
+        "as": "অনুচ্ছেদ 352"
       },
       {
         "en": "Article 356",
-        "as": "অনুচ্ছেদ ৩৫৬"
+        "as": "অনুচ্ছেদ 356"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "Threat to financial stability grounds it, which is why the article is named. 352 and 356 are the other emergencies.",
-      "as": "আৰ্থিক স্থিৰতাৰ বিপদ ইয়াৰ ভিত্তি, সেয়ে অনুচ্ছেদটোৰ নাম। ৩৫২ আৰু ৩৫৬ আন জৰুৰীকাল।"
+      "as": "আৰ্থিক স্থিৰতাৰ বিপদ ইয়াৰ ভিত্তি, সেয়ে অনুচ্ছেদটোৰ নাম। 352 আৰু 356 আন জৰুৰীকাল।"
     }
   },
   {
@@ -29948,7 +29948,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "The 42nd Amendment changed it once, which is why the count is asked. The others are wrong counts.",
-      "as": "৪২ সংখ্যক সংশোধনীয়ে ইয়াক এবাৰ সলনি কৰিছিল, সেয়ে গণনা সোধা হয়। বাকীবোৰ ভুল গণনা।"
+      "as": "42 সংখ্যক সংশোধনীয়ে ইয়াক এবাৰ সলনি কৰিছিল, সেয়ে গণনা সোধা হয়। বাকীবোৰ ভুল গণনা।"
     }
   },
   {
@@ -29961,25 +29961,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "44th Amendment",
-        "as": "৪৪ সংখ্যক সংশোধনীয়ে"
+        "as": "44 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "1st Amendment",
-        "as": "১ সংখ্যক সংশোধনীয়ে"
+        "as": "1 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "52nd Amendment",
-        "as": "৫২ সংখ্যক সংশোধনীয়ে"
+        "as": "52 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "42nd Amendment",
-        "as": "৪২ সংখ্যক সংশোধনীয়ে"
+        "as": "42 সংখ্যক সংশোধনীয়ে"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The 1976 amendment inserted them, which is why it is named. The others changed other provisions.",
-      "as": "১৯৭৬ ৰ সংশোধনীয়ে সেয়া যোগ কৰিছিল, সেয়ে ইয়াৰ নাম। বাকীয়ে আন ধাৰা সলনি কৰিছিল।"
+      "as": "1976 ৰ সংশোধনীয়ে সেয়া যোগ কৰিছিল, সেয়ে ইয়াৰ নাম। বাকীয়ে আন ধাৰা সলনি কৰিছিল।"
     }
   },
   {
@@ -29987,7 +29987,7 @@ module.exports = { questions: [
     "leaf": "indian-governance",
     "q": {
       "en": "Article 338 creates a body for Scheduled Castes that is a",
-      "as": "অনুচ্ছেদ ৩৩৮এ অনুসূচিত জাতিৰ বাবে গঢ়া সংস্থা এটা"
+      "as": "অনুচ্ছেদ 338এ অনুসূচিত জাতিৰ বাবে গঢ়া সংস্থা এটা"
     },
     "options": [
       {
@@ -30023,25 +30023,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 341",
-        "as": "অনুচ্ছেদ ৩৪১"
+        "as": "অনুচ্ছেদ 341"
       },
       {
         "en": "Article 338A",
-        "as": "অনুচ্ছেদ ৩৩৮ক"
+        "as": "অনুচ্ছেদ 338ক"
       },
       {
         "en": "Article 338",
-        "as": "অনুচ্ছেদ ৩৩৮"
+        "as": "অনুচ্ছেদ 338"
       },
       {
         "en": "Article 340",
-        "as": "অনুচ্ছেদ ৩৪০"
+        "as": "অনুচ্ছেদ 340"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The separate article covers tribes, which is why it is named. 338 covers castes and the others deal with lists and commissions.",
-      "as": "পৃথক অনুচ্ছেদে জনজাতি সামৰে, সেয়ে ইয়াৰ নাম। ৩৩৮ জাতি সামৰে আৰু বাকীয়ে তালিকা তথা আয়োগ চম্ভালে।"
+      "as": "পৃথক অনুচ্ছেদে জনজাতি সামৰে, সেয়ে ইয়াৰ নাম। 338 জাতি সামৰে আৰু বাকীয়ে তালিকা তথা আয়োগ চম্ভালে।"
     }
   },
   {
@@ -30054,25 +30054,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "102nd Amendment",
-        "as": "১০২ সংখ্যক সংশোধনীয়ে"
+        "as": "102 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "73rd Amendment",
-        "as": "৭৩ সংখ্যক সংশোধনীয়ে"
+        "as": "73 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "42nd Amendment",
-        "as": "৪২ সংখ্যক সংশোধনীয়ে"
+        "as": "42 সংখ্যক সংশোধনীয়ে"
       },
       {
         "en": "86th Amendment",
-        "as": "৮৬ সংখ্যক সংশোধনীয়ে"
+        "as": "86 সংখ্যক সংশোধনীয়ে"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The 2018 amendment inserted Article 338B, which is why it is named. The others dealt with other subjects.",
-      "as": "২০১৮ ৰ সংশোধনীয়ে অনুচ্ছেদ ৩৩৮খ সন্নিবেশ কৰিছিল, সেয়ে ইয়াৰ নাম। বাকীয়ে আন বিষয় সামৰিছিল।"
+      "as": "2018 ৰ সংশোধনীয়ে অনুচ্ছেদ 338খ সন্নিবেশ কৰিছিল, সেয়ে ইয়াৰ নাম। বাকীয়ে আন বিষয় সামৰিছিল।"
     }
   },
   {
@@ -30165,7 +30165,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "The 2003 amendment added those four, which is why they are named. The others were listed earlier.",
-      "as": "২০০৩ ৰ সংশোধনীয়ে সেই চাৰিটা যোগ কৰিছিল, সেয়ে সেই নাম। বাকীবোৰ আগতে তালিকাভুক্ত।"
+      "as": "2003 ৰ সংশোধনীয়ে সেই চাৰিটা যোগ কৰিছিল, সেয়ে সেই নাম। বাকীবোৰ আগতে তালিকাভুক্ত।"
     }
   },
   {
@@ -30173,24 +30173,24 @@ module.exports = { questions: [
     "leaf": "indian-governance",
     "q": {
       "en": "The special status of Jammu and Kashmir under Article 370 was altered in",
-      "as": "অনুচ্ছেদ ৩৭০ৰ অধীনত জম্মু আৰু কাশ্মীৰৰ বিশেষ মৰ্যাদা সলনি কৰা হৈছিল"
+      "as": "অনুচ্ছেদ 370ৰ অধীনত জম্মু আৰু কাশ্মীৰৰ বিশেষ মৰ্যাদা সলনি কৰা হৈছিল"
     },
     "options": [
       {
         "en": "2019",
-        "as": "২০১৯"
+        "as": "2019"
       },
       {
         "en": "2014",
-        "as": "২০১৪"
+        "as": "2014"
       },
       {
         "en": "2016",
-        "as": "২০১৬"
+        "as": "2016"
       },
       {
         "en": "2020",
-        "as": "২০২০"
+        "as": "2020"
       }
     ],
     "correct": 0,
@@ -30302,19 +30302,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "500 members",
-        "as": "৫০০ সদস্য"
+        "as": "500 সদস্য"
       },
       {
         "en": "250 members",
-        "as": "২৫০ সদস্য"
+        "as": "250 সদস্য"
       },
       {
         "en": "552 members",
-        "as": "৫৫২ সদস্য"
+        "as": "552 সদস্য"
       },
       {
         "en": "100 members",
-        "as": "১০০ সদস্য"
+        "as": "100 সদস্য"
       }
     ],
     "correct": 0,
@@ -30545,7 +30545,7 @@ module.exports = { questions: [
     "leaf": "indian-governance",
     "q": {
       "en": "The body created by the 1990 Act for women's issues is a",
-      "as": "১৯৯০ ৰ আইনে মহিলাৰ বিষয়ত গঠন কৰা সংস্থা এটা"
+      "as": "1990 ৰ আইনে মহিলাৰ বিষয়ত গঠন কৰা সংস্থা এটা"
     },
     "options": [
       {
@@ -30581,19 +30581,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1995",
-        "as": "১৯৯৫"
+        "as": "1995"
       },
       {
         "en": "2000",
-        "as": "২০০০"
+        "as": "2000"
       },
       {
         "en": "2015",
-        "as": "২০১৫"
+        "as": "2015"
       },
       {
         "en": "2010",
-        "as": "২০১০"
+        "as": "2010"
       }
     ],
     "correct": 3,
@@ -30829,19 +30829,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 356",
-        "as": "অনুচ্ছেদ ৩৫৬"
+        "as": "অনুচ্ছেদ 356"
       },
       {
         "en": "Article 143",
-        "as": "অনুচ্ছেদ ১৪৩"
+        "as": "অনুচ্ছেদ 143"
       },
       {
         "en": "Article 324",
-        "as": "অনুচ্ছেদ ৩২৪"
+        "as": "অনুচ্ছেদ 324"
       },
       {
         "en": "Article 368",
-        "as": "অনুচ্ছেদ ৩৬৮"
+        "as": "অনুচ্ছেদ 368"
       }
     ],
     "correct": 3,
@@ -30971,7 +30971,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "The 2005 Act created it, which is why it is named. The others deal with secrecy, corruption and companies.",
-      "as": "২০০৫ ৰ আইনে ইয়াক সৃষ্টি কৰিছিল, সেয়ে ইয়াৰ নাম। বাকীয়ে গোপনীয়তা, দুৰ্নীতি আৰু কোম্পানী সামৰে।"
+      "as": "2005 ৰ আইনে ইয়াক সৃষ্টি কৰিছিল, সেয়ে ইয়াৰ নাম। বাকীয়ে গোপনীয়তা, দুৰ্নীতি আৰু কোম্পানী সামৰে।"
     }
   },
   {
@@ -31046,25 +31046,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2005",
-        "as": "২০০৫"
+        "as": "2005"
       },
       {
         "en": "2000",
-        "as": "২০০০"
+        "as": "2000"
       },
       {
         "en": "2010",
-        "as": "২০১০"
+        "as": "2010"
       },
       {
         "en": "2013",
-        "as": "২০১৩"
+        "as": "2013"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The Act came in 2005, which is why the year is the answer. The others are wrong years.",
-      "as": "আইন ২০০৫ ত আহিছিল, সেয়ে বছৰটো উত্তৰ। বাকীবোৰ ভুল বছৰ।"
+      "as": "আইন 2005 ত আহিছিল, সেয়ে বছৰটো উত্তৰ। বাকীবোৰ ভুল বছৰ।"
     }
   },
   {
@@ -31126,7 +31126,7 @@ module.exports = { questions: [
     "correct": 2,
     "explanation": {
       "en": "An Act of 1992 created it, which is why it is statutory. Constitutional bodies are named in the Constitution.",
-      "as": "১৯৯২ ৰ আইনে ইয়াক সৃষ্টি কৰিছিল, সেয়ে ই বিধিবদ্ধ। সাংবিধানিক সংস্থা সংবিধানত নাম থকা।"
+      "as": "1992 ৰ আইনে ইয়াক সৃষ্টি কৰিছিল, সেয়ে ই বিধিবদ্ধ। সাংবিধানিক সংস্থা সংবিধানত নাম থকা।"
     }
   },
   {
@@ -31480,25 +31480,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 155",
-        "as": "অনুচ্ছেদ ১৫৫"
+        "as": "অনুচ্ছেদ 155"
       },
       {
         "en": "Article 156",
-        "as": "অনুচ্ছেদ ১৫৬"
+        "as": "অনুচ্ছেদ 156"
       },
       {
         "en": "Article 153",
-        "as": "অনুচ্ছেদ ১৫৩"
+        "as": "অনুচ্ছেদ 153"
       },
       {
         "en": "Article 154",
-        "as": "অনুচ্ছেদ ১৫৪"
+        "as": "অনুচ্ছেদ 154"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The article creates the office, which is why it is named. 154 gives executive power and 155 appointment.",
-      "as": "অনুচ্ছেদে পদ সৃষ্টি কৰে, সেয়ে ইয়াৰ নাম। ১৫৪ কাৰ্যবাহী ক্ষমতা আৰু ১৫৫ নিয়োগ দিয়ে।"
+      "as": "অনুচ্ছেদে পদ সৃষ্টি কৰে, সেয়ে ইয়াৰ নাম। 154 কাৰ্যবাহী ক্ষমতা আৰু 155 নিয়োগ দিয়ে।"
     }
   },
   {
@@ -31506,7 +31506,7 @@ module.exports = { questions: [
     "leaf": "indian-governance",
     "q": {
       "en": "Article 53 places the Union's executive power with the",
-      "as": "অনুচ্ছেদ ৫৩য়ে সংঘৰ কাৰ্যবাহী ক্ষমতা কাৰ ওপৰত ন্যস্ত কৰে"
+      "as": "অনুচ্ছেদ 53য়ে সংঘৰ কাৰ্যবাহী ক্ষমতা কাৰ ওপৰত ন্যস্ত কৰে"
     },
     "options": [
       {
@@ -31560,7 +31560,7 @@ module.exports = { questions: [
     "correct": 0,
     "explanation": {
       "en": "Article 154 vests it there, which is why the office is named. The others exercise or advise but do not hold it.",
-      "as": "অনুচ্ছেদ ১৫৪য়ে তাত ন্যস্ত কৰে, সেয়ে পদটোৰ নাম। বাকীয়ে প্ৰয়োগ বা পৰামৰ্শ দিয়ে কিন্তু ধৰি নাৰাখে।"
+      "as": "অনুচ্ছেদ 154য়ে তাত ন্যস্ত কৰে, সেয়ে পদটোৰ নাম। বাকীয়ে প্ৰয়োগ বা পৰামৰ্শ দিয়ে কিন্তু ধৰি নাৰাখে।"
     }
   },
   {
@@ -31573,25 +31573,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 161",
-        "as": "অনুচ্ছেদ ১৬১"
+        "as": "অনুচ্ছেদ 161"
       },
       {
         "en": "Article 53",
-        "as": "অনুচ্ছেদ ৫৩"
+        "as": "অনুচ্ছেদ 53"
       },
       {
         "en": "Article 123",
-        "as": "অনুচ্ছেদ ১২৩"
+        "as": "অনুচ্ছেদ 123"
       },
       {
         "en": "Article 72",
-        "as": "অনুচ্ছেদ ৭২"
+        "as": "অনুচ্ছেদ 72"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The article covers the Union's power, which is why it is named. 161 gives the Governor's power and 123 ordinances.",
-      "as": "অনুচ্ছেদে সংঘৰ ক্ষমতা সামৰে, সেয়ে ইয়াৰ নাম। ১৬১ ৰাজ্যপালৰ ক্ষমতা আৰু ১২৩ অধ্যাদেশ দিয়ে।"
+      "as": "অনুচ্ছেদে সংঘৰ ক্ষমতা সামৰে, সেয়ে ইয়াৰ নাম। 161 ৰাজ্যপালৰ ক্ষমতা আৰু 123 অধ্যাদেশ দিয়ে।"
     }
   },
   {
@@ -31604,25 +31604,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 154",
-        "as": "অনুচ্ছেদ ১৫৪"
+        "as": "অনুচ্ছেদ 154"
       },
       {
         "en": "Article 213",
-        "as": "অনুচ্ছেদ ২১৩"
+        "as": "অনুচ্ছেদ 213"
       },
       {
         "en": "Article 161",
-        "as": "অনুচ্ছেদ ১৬১"
+        "as": "অনুচ্ছেদ 161"
       },
       {
         "en": "Article 72",
-        "as": "অনুচ্ছেদ ৭২"
+        "as": "অনুচ্ছেদ 72"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The article covers the state's power, which is why it is named. 72 gives the President's power and 213 ordinances.",
-      "as": "অনুচ্ছেদে ৰাজ্যৰ ক্ষমতা সামৰে, সেয়ে ইয়াৰ নাম। ৭২ ৰাষ্ট্ৰপতিৰ ক্ষমতা আৰু ২১৩ অধ্যাদেশ দিয়ে।"
+      "as": "অনুচ্ছেদে ৰাজ্যৰ ক্ষমতা সামৰে, সেয়ে ইয়াৰ নাম। 72 ৰাষ্ট্ৰপতিৰ ক্ষমতা আৰু 213 অধ্যাদেশ দিয়ে।"
     }
   },
   {
@@ -31661,7 +31661,7 @@ module.exports = { questions: [
     "leaf": "indian-governance",
     "q": {
       "en": "During a national emergency, the Fundamental Rights under Article 19 can be",
-      "as": "ৰাষ্ট্ৰীয় জৰুৰীকালত অনুচ্ছেদ ১৯ৰ মৌলিক অধিকাৰ কাৰ্যত পাৰে"
+      "as": "ৰাষ্ট্ৰীয় জৰুৰীকালত অনুচ্ছেদ 19ৰ মৌলিক অধিকাৰ কাৰ্যত পাৰে"
     },
     "options": [
       {
@@ -31692,7 +31692,7 @@ module.exports = { questions: [
     "leaf": "indian-governance",
     "q": {
       "en": "The right to move courts for enforcement of Article 21 cannot be suspended except during",
-      "as": "অনুচ্ছেদ ২১ বলবৎ কৰিবলৈ ন্যায়ালয়লৈ যোৱাৰ অধিকাৰ কেতিয়াৰ বাহিৰে স্থগিত কৰিব নোৱাৰি"
+      "as": "অনুচ্ছেদ 21 বলবৎ কৰিবলৈ ন্যায়ালয়লৈ যোৱাৰ অধিকাৰ কেতিয়াৰ বাহিৰে স্থগিত কৰিব নোৱাৰি"
     },
     "options": [
       {
@@ -31715,7 +31715,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "The safeguard allows only that exception, which is why it is named. The others do not suspend Article 21.",
-      "as": "সুৰক্ষাই কেৱল সেই ব্যতিক্ৰম দিয়ে, সেয়ে ইয়াৰ নাম। বাকীয়ে অনুচ্ছেদ ২১ স্থগিত নকৰে।"
+      "as": "সুৰক্ষাই কেৱল সেই ব্যতিক্ৰম দিয়ে, সেয়ে ইয়াৰ নাম। বাকীয়ে অনুচ্ছেদ 21 স্থগিত নকৰে।"
     }
   },
   {
@@ -31723,7 +31723,7 @@ module.exports = { questions: [
     "leaf": "indian-governance",
     "q": {
       "en": "The Constitution's Article 1 describes India as a",
-      "as": "সংবিধানৰ অনুচ্ছেদ ১এ ভাৰতক বৰ্ণনা কৰে হিচাপে"
+      "as": "সংবিধানৰ অনুচ্ছেদ 1এ ভাৰতক বৰ্ণনা কৰে হিচাপে"
     },
     "options": [
       {
@@ -31790,25 +31790,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 3",
-        "as": "অনুচ্ছেদ ৩"
+        "as": "অনুচ্ছেদ 3"
       },
       {
         "en": "Article 1",
-        "as": "অনুচ্ছেদ ১"
+        "as": "অনুচ্ছেদ 1"
       },
       {
         "en": "Article 2",
-        "as": "অনুচ্ছেদ ২"
+        "as": "অনুচ্ছেদ 2"
       },
       {
         "en": "Article 4",
-        "as": "অনুচ্ছেদ ৪"
+        "as": "অনুচ্ছেদ 4"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The article allows new states, which is why it is named. 2 covers admission of new territory and 4 explains its effect.",
-      "as": "অনুচ্ছেদে নতুন ৰাজ্য অনুমোদন কৰে, সেয়ে ইয়াৰ নাম। ২ নতুন ভূখণ্ড গ্ৰহণ আৰু ৪ ইয়াৰ প্ৰভাৱ বুজায়।"
+      "as": "অনুচ্ছেদে নতুন ৰাজ্য অনুমোদন কৰে, সেয়ে ইয়াৰ নাম। 2 নতুন ভূখণ্ড গ্ৰহণ আৰু 4 ইয়াৰ প্ৰভাৱ বুজায়।"
     }
   },
   {
@@ -32273,7 +32273,7 @@ module.exports = { questions: [
     "correct": 1,
     "explanation": {
       "en": "Article 252 allows that route, which is why the request is named. Governor, courts and President's rule are other routes.",
-      "as": "অনুচ্ছেদ ২৫২য়ে সেই পথ দিয়ে, সেয়ে অনুৰোধৰ নাম। ৰাজ্যপাল, ন্যায়ালয় আৰু ৰাষ্ট্ৰপতি শাসন আন পথ।"
+      "as": "অনুচ্ছেদ 252য়ে সেই পথ দিয়ে, সেয়ে অনুৰোধৰ নাম। ৰাজ্যপাল, ন্যায়ালয় আৰু ৰাষ্ট্ৰপতি শাসন আন পথ।"
     }
   },
   {
@@ -32635,11 +32635,11 @@ module.exports = { questions: [
       },
       {
         "en": "Article 368",
-        "as": "অনুচ্ছেদ ৩৬৮ৰ"
+        "as": "অনুচ্ছেদ 368ৰ"
       },
       {
         "en": "Article 263",
-        "as": "অনুচ্ছেদ ২৬৩ৰ"
+        "as": "অনুচ্ছেদ 263ৰ"
       }
     ],
     "correct": 1,
@@ -32813,7 +32813,7 @@ module.exports = { questions: [
     "options": [
       {
         "en": "five years or until 60",
-        "as": "পাঁচ বছৰ বা ৬০ বছৰলৈ"
+        "as": "পাঁচ বছৰ বা 60 বছৰলৈ"
       },
       {
         "en": "ten years",
@@ -32825,7 +32825,7 @@ module.exports = { questions: [
       },
       {
         "en": "six years or until 65",
-        "as": "ছয় বছৰ বা ৬৫ বছৰলৈ"
+        "as": "ছয় বছৰ বা 65 বছৰলৈ"
       }
     ],
     "correct": 3,
@@ -33247,19 +33247,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2004",
-        "as": "২০০৪"
+        "as": "2004"
       },
       {
         "en": "1993",
-        "as": "১৯৯৩"
+        "as": "1993"
       },
       {
         "en": "1952",
-        "as": "১৯৫২"
+        "as": "1952"
       },
       {
         "en": "1985",
-        "as": "১৯৮৫"
+        "as": "1985"
       }
     ],
     "correct": 1,
@@ -33304,7 +33304,7 @@ module.exports = { questions: [
     "leaf": "indian-governance",
     "q": {
       "en": "The Constitution's Article 105 deals with",
-      "as": "সংবিধানৰ অনুচ্ছেদ ১০৫ই কাৰ লগত কাম কৰে"
+      "as": "সংবিধানৰ অনুচ্ছেদ 105ই কাৰ লগত কাম কৰে"
     },
     "options": [
       {
@@ -33433,25 +33433,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "1947",
-        "as": "১৯৪৭"
+        "as": "1947"
       },
       {
         "en": "1950",
-        "as": "১৯৫০"
+        "as": "1950"
       },
       {
         "en": "2017",
-        "as": "২০১৭"
+        "as": "2017"
       },
       {
         "en": "1924",
-        "as": "১৯২৪"
+        "as": "1924"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The Acworth committee led to the split, which is why the year is asked. 2017 saw the merger back.",
-      "as": "একৱৰ্থ সমিতিয়ে বিভাজন আনিছিল, সেয়ে বছৰটো সোধা হয়। ২০১৭ ত পুনৰ একত্ৰীকৰণ।"
+      "as": "একৱৰ্থ সমিতিয়ে বিভাজন আনিছিল, সেয়ে বছৰটো সোধা হয়। 2017 ত পুনৰ একত্ৰীকৰণ।"
     }
   },
   {
@@ -33464,19 +33464,19 @@ module.exports = { questions: [
     "options": [
       {
         "en": "2019",
-        "as": "২০১৯"
+        "as": "2019"
       },
       {
         "en": "1991",
-        "as": "১৯৯১"
+        "as": "1991"
       },
       {
         "en": "2017",
-        "as": "২০১৭"
+        "as": "2017"
       },
       {
         "en": "2014",
-        "as": "২০১৪"
+        "as": "2014"
       }
     ],
     "correct": 2,
@@ -33575,7 +33575,7 @@ module.exports = { questions: [
     "correct": 3,
     "explanation": {
       "en": "Article 249 allows that route, which is why the Rajya Sabha is named. The others are not the procedure.",
-      "as": "অনুচ্ছেদ ২৪৯য়ে সেই পথ দিয়ে, সেয়ে ৰাজ্যসভাৰ নাম। বাকীবোৰ পদ্ধতি নহয়।"
+      "as": "অনুচ্ছেদ 249য়ে সেই পথ দিয়ে, সেয়ে ৰাজ্যসভাৰ নাম। বাকীবোৰ পদ্ধতি নহয়।"
     }
   },
   {
@@ -33588,25 +33588,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 72",
-        "as": "অনুচ্ছেদ ৭২ত"
+        "as": "অনুচ্ছেদ 72ত"
       },
       {
         "en": "Article 161",
-        "as": "অনুচ্ছেদ ১৬১ত"
+        "as": "অনুচ্ছেদ 161ত"
       },
       {
         "en": "Article 123",
-        "as": "অনুচ্ছেদ ১২৩ত"
+        "as": "অনুচ্ছেদ 123ত"
       },
       {
         "en": "Article 213",
-        "as": "অনুচ্ছেদ ২১৩ত"
+        "as": "অনুচ্ছেদ 213ত"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The article covers the Union, which is why it is named. 213 gives the Governor's power and 72 and 161 pardons.",
-      "as": "অনুচ্ছেদে সংঘ সামৰে, সেয়ে ইয়াৰ নাম। ২১৩ ৰাজ্যপালৰ ক্ষমতা আৰু ৭২ তথা ১৬১ ক্ষমাদান দিয়ে।"
+      "as": "অনুচ্ছেদে সংঘ সামৰে, সেয়ে ইয়াৰ নাম। 213 ৰাজ্যপালৰ ক্ষমতা আৰু 72 তথা 161 ক্ষমাদান দিয়ে।"
     }
   },
   {
@@ -33619,25 +33619,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 161",
-        "as": "অনুচ্ছেদ ১৬১ত"
+        "as": "অনুচ্ছেদ 161ত"
       },
       {
         "en": "Article 213",
-        "as": "অনুচ্ছেদ ২১৩ত"
+        "as": "অনুচ্ছেদ 213ত"
       },
       {
         "en": "Article 123",
-        "as": "অনুচ্ছেদ ১২৩ত"
+        "as": "অনুচ্ছেদ 123ত"
       },
       {
         "en": "Article 154",
-        "as": "অনুচ্ছেদ ১৫৪ত"
+        "as": "অনুচ্ছেদ 154ত"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The article covers the state, which is why it is named. 123 gives the President's power and 161 pardons.",
-      "as": "অনুচ্ছেদে ৰাজ্য সামৰে, সেয়ে ইয়াৰ নাম। ১২৩ ৰাষ্ট্ৰপতিৰ ক্ষমতা আৰু ১৬১ ক্ষমাদান দিয়ে।"
+      "as": "অনুচ্ছেদে ৰাজ্য সামৰে, সেয়ে ইয়াৰ নাম। 123 ৰাষ্ট্ৰপতিৰ ক্ষমতা আৰু 161 ক্ষমাদান দিয়ে।"
     }
   },
   {
@@ -33743,25 +33743,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 243B",
-        "as": "অনুচ্ছেদ ২৪৩বি"
+        "as": "অনুচ্ছেদ 243বি"
       },
       {
         "en": "Article 243ZD",
-        "as": "অনুচ্ছেদ ২৪৩জেডডি"
+        "as": "অনুচ্ছেদ 243জেডডি"
       },
       {
         "en": "Article 243W",
-        "as": "অনুচ্ছেদ ২৪৩ডব্লিউ"
+        "as": "অনুচ্ছেদ 243ডব্লিউ"
       },
       {
         "en": "Article 243G",
-        "as": "অনুচ্ছেদ ২৪৩জি"
+        "as": "অনুচ্ছেদ 243জি"
       }
     ],
     "correct": 1,
     "explanation": {
       "en": "The article provides for district planning, which is why it is named. 243W covers municipalities and 243G panchayat powers.",
-      "as": "অনুচ্ছেদে জিলা পৰিকল্পনা দিয়ে, সেয়ে ইয়াৰ নাম। ২৪৩ডব্লিউ নগৰপালিকা আৰু ২৪৩জি পঞ্চায়ত ক্ষমতা সামৰে।"
+      "as": "অনুচ্ছেদে জিলা পৰিকল্পনা দিয়ে, সেয়ে ইয়াৰ নাম। 243ডব্লিউ নগৰপালিকা আৰু 243জি পঞ্চায়ত ক্ষমতা সামৰে।"
     }
   },
   {
@@ -33774,25 +33774,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 243ZE",
-        "as": "অনুচ্ছেদ ২৪৩জেডই"
+        "as": "অনুচ্ছেদ 243জেডই"
       },
       {
         "en": "Article 243ZD",
-        "as": "অনুচ্ছেদ ২৪৩জেডডি"
+        "as": "অনুচ্ছেদ 243জেডডি"
       },
       {
         "en": "Article 243W",
-        "as": "অনুচ্ছেদ ২৪৩ডব্লিউ"
+        "as": "অনুচ্ছেদ 243ডব্লিউ"
       },
       {
         "en": "Article 243Q",
-        "as": "অনুচ্ছেদ ২৪৩কিউ"
+        "as": "অনুচ্ছেদ 243কিউ"
       }
     ],
     "correct": 0,
     "explanation": {
       "en": "The article covers metropolitan planning, which is why it is named. 243ZD covers districts and 243Q municipalities.",
-      "as": "অনুচ্ছেদে মহানগৰ পৰিকল্পনা সামৰে, সেয়ে ইয়াৰ নাম। ২৪৩জেডডিয়ে জিলা আৰু ২৪৩কিউৱে নগৰপালিকা সামৰে।"
+      "as": "অনুচ্ছেদে মহানগৰ পৰিকল্পনা সামৰে, সেয়ে ইয়াৰ নাম। 243জেডডিয়ে জিলা আৰু 243কিউৱে নগৰপালিকা সামৰে।"
     }
   },
   {
@@ -33929,25 +33929,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 280",
-        "as": "অনুচ্ছেদ ২৮০"
+        "as": "অনুচ্ছেদ 280"
       },
       {
         "en": "Article 243Y",
-        "as": "অনুচ্ছেদ ২৪৩ৱাই"
+        "as": "অনুচ্ছেদ 243ৱাই"
       },
       {
         "en": "Article 324",
-        "as": "অনুচ্ছেদ ৩২৪"
+        "as": "অনুচ্ছেদ 324"
       },
       {
         "en": "Article 243I",
-        "as": "অনুচ্ছেদ ২৪৩আই"
+        "as": "অনুচ্ছেদ 243আই"
       }
     ],
     "correct": 3,
     "explanation": {
       "en": "The panchayat finance article is 243I, which is why it is the answer. 280 is the Union body and 243Y municipalities.",
-      "as": "পঞ্চায়ত বিত্তৰ অনুচ্ছেদ ২৪৩আই, সেয়ে ই উত্তৰ। ২৮০ সংঘৰ সংস্থা আৰু ২৪৩ৱাই নগৰপালিকা।"
+      "as": "পঞ্চায়ত বিত্তৰ অনুচ্ছেদ 243আই, সেয়ে ই উত্তৰ। 280 সংঘৰ সংস্থা আৰু 243ৱাই নগৰপালিকা।"
     }
   },
   {
@@ -33960,25 +33960,25 @@ module.exports = { questions: [
     "options": [
       {
         "en": "Article 243ZA",
-        "as": "অনুচ্ছেদ ২৪৩জেডএ"
+        "as": "অনুচ্ছেদ 243জেডএ"
       },
       {
         "en": "Article 280",
-        "as": "অনুচ্ছেদ ২৮০"
+        "as": "অনুচ্ছেদ 280"
       },
       {
         "en": "Article 243K",
-        "as": "অনুচ্ছেদ ২৪৩কে"
+        "as": "অনুচ্ছেদ 243কে"
       },
       {
         "en": "Article 324",
-        "as": "অনুচ্ছেদ ৩২৪"
+        "as": "অনুচ্ছেদ 324"
       }
     ],
     "correct": 2,
     "explanation": {
       "en": "The article covers panchayat elections, which is why it is named. 324 is the national commission.",
-      "as": "অনুচ্ছেদে পঞ্চায়ত নিৰ্বাচন সামৰে, সেয়ে ইয়াৰ নাম। ৩২৪ ৰাষ্ট্ৰীয় আয়োগ।"
+      "as": "অনুচ্ছেদে পঞ্চায়ত নিৰ্বাচন সামৰে, সেয়ে ইয়াৰ নাম। 324 ৰাষ্ট্ৰীয় আয়োগ।"
     }
   },
   {
@@ -34203,7 +34203,7 @@ module.exports = { questions: [
     "leaf": "indian-governance",
     "q": {
       "en": "The Constitution's Article 40 directs the state to organise",
-      "as": "সংবিধানৰ অনুচ্ছেদ ৪০এ ৰাজ্যক নিৰ্দেশ দিয়ে কাক সংগঠিত কৰিবলৈ"
+      "as": "সংবিধানৰ অনুচ্ছেদ 40এ ৰাজ্যক নিৰ্দেশ দিয়ে কাক সংগঠিত কৰিবলৈ"
     },
     "options": [
       {
@@ -34234,24 +34234,24 @@ module.exports = { questions: [
     "leaf": "indian-governance",
     "q": {
       "en": "The 73rd Amendment came into force in",
-      "as": "৭৩ সংখ্যক সংশোধনী কাৰ্যকৰী হৈছিল"
+      "as": "73 সংখ্যক সংশোধনী কাৰ্যকৰী হৈছিল"
     },
     "options": [
       {
         "en": "2000",
-        "as": "২০০০"
+        "as": "2000"
       },
       {
         "en": "1993",
-        "as": "১৯৯৩"
+        "as": "1993"
       },
       {
         "en": "1992",
-        "as": "১৯৯২"
+        "as": "1992"
       },
       {
         "en": "1995",
-        "as": "১৯৯৫"
+        "as": "1995"
       }
     ],
     "correct": 1,
@@ -34265,24 +34265,24 @@ module.exports = { questions: [
     "leaf": "indian-governance",
     "q": {
       "en": "The 74th Amendment came into force in",
-      "as": "৭৪ সংখ্যক সংশোধনী কাৰ্যকৰী হৈছিল"
+      "as": "74 সংখ্যক সংশোধনী কাৰ্যকৰী হৈছিল"
     },
     "options": [
       {
         "en": "1993",
-        "as": "১৯৯৩"
+        "as": "1993"
       },
       {
         "en": "1992",
-        "as": "১৯৯২"
+        "as": "1992"
       },
       {
         "en": "1995",
-        "as": "১৯৯৫"
+        "as": "1995"
       },
       {
         "en": "2000",
-        "as": "২০০০"
+        "as": "2000"
       }
     ],
     "correct": 0,
@@ -34451,7 +34451,7 @@ module.exports = { questions: [
     "leaf": "indian-governance",
     "q": {
       "en": "The Constitution's Article 243G empowers panchayats to function as",
-      "as": "সংবিধানৰ অনুচ্ছেদ ২৪৩জিয়ে পঞ্চায়তক কাৰ ৰূপত কাম কৰাৰ ক্ষমতা দিয়ে"
+      "as": "সংবিধানৰ অনুচ্ছেদ 243জিয়ে পঞ্চায়তক কাৰ ৰূপত কাম কৰাৰ ক্ষমতা দিয়ে"
     },
     "options": [
       {

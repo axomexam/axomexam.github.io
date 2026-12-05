@@ -38,14 +38,14 @@ def rows3():
         [("IMF", "IMF"), ("WHO", "WHO"), ("UNESCO", "UNESCO"), ("WTO", "WTO")], 0,
         "The IMF promotes global monetary cooperation.", "IMF য়ে বিশ্ব মুদ্ৰা সহযোগিতা আগবঢ়ায়।"))
     A(R("Which day is observed as World Environment Day?", "বিশ্ব পৰিৱেশ দিৱস কোন তাৰিখে পালন কৰা হয়?",
-        [("5 June", "৫ জুন"), ("22 April", "২২ এপ্ৰিল"), ("16 September", "১৬ ছেপ্তেম্বৰ"), ("1 December", "১ ডিচেম্বৰ")], 0,
-        "World Environment Day is observed on 5 June.", "বিশ্ব পৰিৱেশ দিৱস ৫ জুন তাৰিখে পালন কৰা হয়।"))
+        [("5 June", "5 জুন"), ("22 April", "22 এপ্ৰিল"), ("16 September", "16 ছেপ্তেম্বৰ"), ("1 December", "1 ডিচেম্বৰ")], 0,
+        "World Environment Day is observed on 5 June.", "বিশ্ব পৰিৱেশ দিৱস 5 জুন তাৰিখে পালন কৰা হয়।"))
     A(R("The Kyoto Protocol is related to —", "কিয়'ট' প্ৰ'ট'কল কিসৰ সৈতে জড়িত —",
         [("climate change", "জলবায়ু পৰিৱৰ্তন"), ("trade", "বাণিজ্য"), ("nuclear weapons", "পাৰমাণৱিক অস্ত্ৰ"), ("health", "স্বাস্থ্য")], 0,
         "The Kyoto Protocol deals with climate change and greenhouse gases.", "কিয়'ট' প্ৰ'ট'কলে জলবায়ু পৰিৱৰ্তন আৰু গ্ৰীণহাউছ গেছৰ সৈতে কাম কৰে।"))
-    A(R("Which country hosted the 2020 Summer Olympics?", "২০২০ গ্ৰীষ্মকালীন অলিম্পিক কোন দেশে আয়োজন কৰিছিল?",
+    A(R("Which country hosted the 2020 Summer Olympics?", "2020 গ্ৰীষ্মকালীন অলিম্পিক কোন দেশে আয়োজন কৰিছিল?",
         [("Japan", "জাপান"), ("China", "চীন"), ("Brazil", "ব্ৰাজিল"), ("UK", "ইউকে")], 0,
-        "The 2020 Summer Olympics were held in Tokyo, Japan.", "২০২০ গ্ৰীষ্মকালীন অলিম্পিক জাপানৰ টকিঅ'ত অনুষ্ঠিত হৈছিল।"))
+        "The 2020 Summer Olympics were held in Tokyo, Japan.", "2020 গ্ৰীষ্মকালীন অলিম্পিক জাপানৰ টকিঅ'ত অনুষ্ঠিত হৈছিল।"))
     A(R("Which is the official language of the United Nations among these?", "এইবোৰৰ ভিতৰত কোনটো ৰাষ্ট্ৰসংঘৰ চৰকাৰী ভাষা?",
         [("Arabic", "আৰবী"), ("Hindi", "হিন্দী"), ("Bengali", "বঙালী"), ("Portuguese", "পৰ্তুগীজ")], 0,
         "Arabic is one of the six official UN languages.", "আৰবী ৰাষ্ট্ৰসংঘৰ ছয়টা চৰকাৰী ভাষাৰ এটা।"))
@@ -77,8 +77,8 @@ def rows3():
         [("Sahara", "চাহাৰা"), ("Gobi", "গোবি"), ("Thar", "থৰ"), ("Kalahari", "কালাহাৰী")], 0,
         "The Sahara is the largest hot desert.", "চাহাৰা আটাইতকৈ ডাঙৰ উষ্ণ মৰুভূমি।"))
     A(R("Which day is celebrated as International Yoga Day?", "আন্তৰ্জাতিক যোগ দিৱস কোন তাৰিখে পালন কৰা হয়?",
-        [("21 June", "২১ জুন"), ("5 June", "৫ জুন"), ("1 May", "১ মে"), ("8 March", "৮ মাৰ্চ")], 0,
-        "International Yoga Day is observed on 21 June.", "আন্তৰ্জাতিক যোগ দিৱস ২১ জুন তাৰিখে পালন কৰা হয়।"))
+        [("21 June", "21 জুন"), ("5 June", "5 জুন"), ("1 May", "1 মে"), ("8 March", "8 মাৰ্চ")], 0,
+        "International Yoga Day is observed on 21 June.", "আন্তৰ্জাতিক যোগ দিৱস 21 জুন তাৰিখে পালন কৰা হয়।"))
     A(R("Which organisation is the apex body for athletics worldwide?", "বিশ্বজুৰি এথলেটিক্সৰ সৰ্বোচ্চ সংস্থা কোনটো?",
         [("World Athletics", "ৱৰ্ল্ড এথলেটিক্স"), ("FIFA", "ফিফা"), ("ICC", "ICC"), ("BCCI", "BCCI")], 0,
         "World Athletics governs the sport of athletics.", "ৱৰ্ল্ড এথলেটিক্সে এথলেটিক্স ক্ৰীড়া পৰিচালনা কৰে।"))
@@ -97,17 +97,17 @@ def rows3():
 
     # ================= sports-awards (25) =================
     A(R("How many players are there in a football team on the field?", "মাঠত এটা ফুটবল দলত কিমানজন খেলুৱৈ থাকে?",
-        [("11", "১১"), ("10", "১০"), ("12", "১২"), ("9", "৯")], 0,
-        "A football team has 11 players on the field.", "ফুটবল দলত মাঠত ১১ জন খেলুৱৈ থাকে।"))
+        [("11", "11"), ("10", "10"), ("12", "12"), ("9", "9")], 0,
+        "A football team has 11 players on the field.", "ফুটবল দলত মাঠত 11 জন খেলুৱৈ থাকে।"))
     A(R("How many players are there in a cricket team?", "এটা ক্ৰিকেট দলত কিমানজন খেলুৱৈ থাকে?",
-        [("11", "১১"), ("12", "১২"), ("10", "১০"), ("9", "৯")], 0,
-        "A cricket team has 11 players.", "ক্ৰিকেট দলত ১১ জন খেলুৱৈ থাকে।"))
+        [("11", "11"), ("12", "12"), ("10", "10"), ("9", "9")], 0,
+        "A cricket team has 11 players.", "ক্ৰিকেট দলত 11 জন খেলুৱৈ থাকে।"))
     A(R("The Olympic Games are held once in how many years?", "অলিম্পিক ক্ৰীড়া কিমান বছৰৰ মূৰে মূৰে অনুষ্ঠিত হয়?",
-        [("4", "৪"), ("2", "২"), ("3", "৩"), ("5", "৫")], 0,
+        [("4", "4"), ("2", "2"), ("3", "3"), ("5", "5")], 0,
         "The Summer Olympics are held every four years.", "গ্ৰীষ্মকালীন অলিম্পিক প্ৰতি চাৰি বছৰৰ মূৰে অনুষ্ঠিত হয়।"))
-    A(R("Which country won the first Cricket World Cup in 1975?", "১৯৭৫ চনত প্ৰথম ক্ৰিকেট বিশ্বকাপ কোনে জিকিছিল?",
+    A(R("Which country won the first Cricket World Cup in 1975?", "1975 চনত প্ৰথম ক্ৰিকেট বিশ্বকাপ কোনে জিকিছিল?",
         [("West Indies", "ৱেষ্ট ইণ্ডিজ"), ("Australia", "অষ্ট্ৰেলিয়া"), ("England", "ইংলেণ্ড"), ("India", "ভাৰত")], 0,
-        "West Indies won the first Cricket World Cup in 1975.", "১৯৭৫ চনত প্ৰথম ক্ৰিকেট বিশ্বকাপ ৱেষ্ট ইণ্ডিজে জিকিছিল।"))
+        "West Indies won the first Cricket World Cup in 1975.", "1975 চনত প্ৰথম ক্ৰিকেট বিশ্বকাপ ৱেষ্ট ইণ্ডিজে জিকিছিল।"))
     A(R("The Bharat Ratna is India's highest award in which field?", "ভাৰত ৰত্ন ভাৰতৰ কোন ক্ষেত্ৰৰ সৰ্বোচ্চ সন্মান?",
         [("Any field of achievement", "যিকোনো ক্ষেত্ৰৰ কৃতিত্ব"), ("Sports only", "কেৱল ক্ৰীড়া"), ("Science only", "কেৱল বিজ্ঞান"), ("Literature only", "কেৱল সাহিত্য")], 0,
         "The Bharat Ratna is awarded for exceptional service in any field.", "ভাৰত ৰত্ন যিকোনো ক্ষেত্ৰত অসাধাৰণ সেৱাৰ বাবে প্ৰদান কৰা হয়।"))
@@ -115,14 +115,14 @@ def rows3():
         [("Tennis", "টেনিছ"), ("Football", "ফুটবল"), ("Cricket", "ক্ৰিকেট"), ("Hockey", "হকী")], 0,
         "'Love' means zero in tennis.", "টেনিছত 'love' ৰ অৰ্থ শূন্য।"))
     A(R("How many players are there in a volleyball team?", "এটা ভলীবল দলত কিমানজন খেলুৱৈ থাকে?",
-        [("6", "৬"), ("7", "৭"), ("5", "৫"), ("8", "৮")], 0,
-        "A volleyball team has 6 players on court.", "ভলীবল দলত কোৰ্টত ৬ জন খেলুৱৈ থাকে।"))
+        [("6", "6"), ("7", "7"), ("5", "5"), ("8", "8")], 0,
+        "A volleyball team has 6 players on court.", "ভলীবল দলত কোৰ্টত 6 জন খেলুৱৈ থাকে।"))
     A(R("The term 'hat-trick' is associated with which sport?", "হেট-ট্ৰিক শব্দ কোন ক্ৰীড়াৰ সৈতে জড়িত?",
         [("Football and hockey", "ফুটবল আৰু হকী"), ("Chess", "দবা"), ("Swimming", "সাঁতোৰ"), ("Athletics", "এথলেটিক্স")], 0,
         "A hat-trick is common in football and hockey.", "হেট-ট্ৰিক ফুটবল আৰু হকীত সাধাৰণ।"))
     A(R("Which Indian won the first individual Olympic gold medal?", "প্ৰথম ব্যক্তিগত অলিম্পিক স্বৰ্ণ পদক কোন ভাৰতীয়ই জিকিছিল?",
         [("Abhinav Bindra", "অভিনৱ বিন্দ্ৰা"), ("Neeraj Chopra", "নীৰজ চোপ্ৰা"), ("Milkha Singh", "মিলখা সিং"), ("P. T. Usha", "পি. টি. উষা")], 0,
-        "Abhinav Bindra won India's first individual Olympic gold in 2008.", "অভিনৱ বিন্দ্ৰাই ২০০৮ চনত ভাৰতৰ প্ৰথম ব্যক্তিগত অলিম্পিক স্বৰ্ণ জিকিছিল।"))
+        "Abhinav Bindra won India's first individual Olympic gold in 2008.", "অভিনৱ বিন্দ্ৰাই 2008 চনত ভাৰতৰ প্ৰথম ব্যক্তিগত অলিম্পিক স্বৰ্ণ জিকিছিল।"))
     A(R("The Ranji Trophy is associated with which sport?", "ৰঞ্জী ট্ৰফী কোন ক্ৰীড়াৰ সৈতে জৰিত?",
         [("Cricket", "ক্ৰিকেট"), ("Hockey", "হকী"), ("Football", "ফুটবল"), ("Badminton", "বেডমিণ্টন")], 0,
         "The Ranji Trophy is a domestic cricket tournament.", "ৰঞ্জী ট্ৰফী এখন ঘৰুৱা ক্ৰিকেট প্ৰতিযোগিতা।"))
@@ -130,7 +130,7 @@ def rows3():
         [("coaches", "প্ৰশিক্ষক"), ("players", "খেলুৱৈ"), ("referees", "ৰেফাৰী"), ("sports journalists", "ক্ৰীড়া সাংবাদিক")], 0,
         "The Dronacharya Award honours outstanding coaches.", "দ্ৰোণাচাৰ্য বঁটাই উৎকৃষ্ট প্ৰশিক্ষকসকলক সন্মান কৰে।"))
     A(R("How many rings are there in the Olympic symbol?", "অলিম্পিক প্ৰতীকত কিমানটা আঙুঠি থাকে?",
-        [("5", "৫"), ("4", "৪"), ("6", "৬"), ("3", "৩")], 0,
+        [("5", "5"), ("4", "4"), ("6", "6"), ("3", "3")], 0,
         "The Olympic symbol has five rings.", "অলিম্পিক প্ৰতীকত পাঁচটা আঙুঠি থাকে।"))
     A(R("Which sport is associated with the term 'smash'?", "স্মেশ শব্দ কোন ক্ৰীড়াৰ সৈতে জড়িত?",
         [("Badminton", "বেডমিণ্টন"), ("Cricket", "ক্ৰিকেট"), ("Chess", "দবা"), ("Boxing", "বক্সিং")], 0,
@@ -140,13 +140,13 @@ def rows3():
         "The Arjuna Award recognises excellence in sports.", "অৰ্জুন বঁটাই ক্ৰীড়াত উৎকৃষ্টতাক স্বীকৃতি দিয়ে।"))
     A(R("In which country did the modern Olympic Games begin?", "আধুনিক অলিম্পিক ক্ৰীড়া কোন দেশত আৰম্ভ হৈছিল?",
         [("Greece", "গ্ৰীছ"), ("Italy", "ইটালী"), ("France", "ফ্ৰান্স"), ("England", "ইংলেণ্ড")], 0,
-        "The modern Olympic Games began in Greece in 1896.", "আধুনিক অলিম্পিক ক্ৰীড়া ১৮৯৬ চনত গ্ৰীছত আৰম্ভ হৈছিল।"))
+        "The modern Olympic Games began in Greece in 1896.", "আধুনিক অলিম্পিক ক্ৰীড়া 1896 চনত গ্ৰীছত আৰম্ভ হৈছিল।"))
     A(R("Which is the national sport of India (as per common belief)?", "ভাৰতৰ ৰাষ্ট্ৰীয় ক্ৰীড়া (সাধাৰণ বিশ্বাস অনুসৰি) কি?",
         [("Hockey", "হকী"), ("Cricket", "ক্ৰিকেট"), ("Kabaddi", "কবাডী"), ("Football", "ফুটবল")], 0,
         "Field hockey is widely regarded as India's national sport.", "ফিল্ড হকীক ভাৰতৰ ৰাষ্ট্ৰীয় ক্ৰীড়া হিচাপে ব্যাপকভাৱে গণ্য কৰা হয়।"))
     A(R("How many players are there in a basketball team on court?", "কোৰ্টত এটা বাস্কেটবল দলত কিমানজন খেলুৱৈ থাকে?",
-        [("5", "৫"), ("6", "৬"), ("7", "৭"), ("4", "৪")], 0,
-        "A basketball team has 5 players on court.", "বাস্কেটবল দলত কোৰ্টত ৫ জন খেলুৱৈ থাকে।"))
+        [("5", "5"), ("6", "6"), ("7", "7"), ("4", "4")], 0,
+        "A basketball team has 5 players on court.", "বাস্কেটবল দলত কোৰ্টত 5 জন খেলুৱৈ থাকে।"))
     A(R("The term 'checkmate' belongs to which game?", "চেকমেট শব্দ কোন খেলৰ সৈতে জড়িত?",
         [("Chess", "দবা"), ("Carrom", "কেৰাম"), ("Ludo", "লুডু"), ("Polo", "প'ল'")], 0,
         "Checkmate is the winning move in chess.", "চেকমেট দবাৰ জয়ী চাল।"))
@@ -166,13 +166,13 @@ def rows3():
         [("England and Australia", "ইংলেণ্ড আৰু অষ্ট্ৰেলিয়া"), ("India and Pakistan", "ভাৰত আৰু পাকিস্তান"), ("India and Australia", "ভাৰত আৰু অষ্ট্ৰেলিয়া"), ("England and India", "ইংলেণ্ড আৰু ভাৰত")], 0,
         "The Ashes is played between England and Australia.", "এছেছ ইংলেণ্ড আৰু অষ্ট্ৰেলিয়াৰ মাজত খেলা হয়।"))
     A(R("How many players are there in a kabaddi team on court?", "কোৰ্টত এটা কবাডী দলত কিমানজন খেলুৱৈ থাকে?",
-        [("7", "৭"), ("6", "৬"), ("8", "৮"), ("5", "৫")], 0,
-        "A kabaddi team has 7 players on court.", "কবাডী দলত কোৰ্টত ৭ জন খেলুৱৈ থাকে।"))
+        [("7", "7"), ("6", "6"), ("8", "8"), ("5", "5")], 0,
+        "A kabaddi team has 7 players on court.", "কবাডী দলত কোৰ্টত 7 জন খেলুৱৈ থাকে।"))
 
     # ================= important-days-capitals-currencies (25) =================
     A(R("World Health Day is observed on which date?", "বিশ্ব স্বাস্থ্য দিৱস কোন তাৰিখে পালন কৰা হয়?",
-        [("7 April", "৭ এপ্ৰিল"), ("5 June", "৫ জুন"), ("1 December", "১ ডিচেম্বৰ"), ("21 June", "২১ জুন")], 0,
-        "World Health Day is observed on 7 April.", "বিশ্ব স্বাস্থ্য দিৱস ৭ এপ্ৰিল তাৰিখে পালন কৰা হয়।"))
+        [("7 April", "7 এপ্ৰিল"), ("5 June", "5 জুন"), ("1 December", "1 ডিচেম্বৰ"), ("21 June", "21 জুন")], 0,
+        "World Health Day is observed on 7 April.", "বিশ্ব স্বাস্থ্য দিৱস 7 এপ্ৰিল তাৰিখে পালন কৰা হয়।"))
     A(R("What is the capital of Australia?", "অষ্ট্ৰেলিয়াৰ ৰাজধানী কি?",
         [("Canberra", "কেনবেৰা"), ("Sydney", "ছিডনী"), ("Melbourne", "মেলবৰ্ণ"), ("Perth", "পাৰ্থ")], 0,
         "The capital of Australia is Canberra.", "অষ্ট্ৰেলিয়াৰ ৰাজধানী কেনবেৰা।"))
@@ -186,14 +186,14 @@ def rows3():
         [("Tokyo", "টকিঅ'"), ("Osaka", "ওচাকা"), ("Kyoto", "কিয়'ট'"), ("Nagoya", "নাগ'য়া")], 0,
         "The capital of Japan is Tokyo.", "জাপানৰ ৰাজধানী টকিঅ'।"))
     A(R("Independence Day of India is celebrated on —", "ভাৰতৰ স্বাধীনতা দিৱস কেতিয়া পালন কৰা হয় —",
-        [("15 August", "১৫ আগষ্ট"), ("26 January", "২৬ জানুৱাৰী"), ("2 October", "২ অক্টোবৰ"), ("14 November", "১৪ নৱেম্বৰ")], 0,
-        "India's Independence Day is on 15 August.", "ভাৰতৰ স্বাধীনতা দিৱস ১৫ আগষ্ট।"))
+        [("15 August", "15 আগষ্ট"), ("26 January", "26 জানুৱাৰী"), ("2 October", "2 অক্টোবৰ"), ("14 November", "14 নৱেম্বৰ")], 0,
+        "India's Independence Day is on 15 August.", "ভাৰতৰ স্বাধীনতা দিৱস 15 আগষ্ট।"))
     A(R("Republic Day of India is celebrated on —", "ভাৰতৰ গণতন্ত্ৰ দিৱস কেতিয়া পালন কৰা হয় —",
-        [("26 January", "২৬ জানুৱাৰী"), ("15 August", "১৫ আগষ্ট"), ("2 October", "২ অক্টোবৰ"), ("1 May", "১ মে")], 0,
-        "India's Republic Day is on 26 January.", "ভাৰতৰ গণতন্ত্ৰ দিৱস ২৬ জানুৱাৰী।"))
+        [("26 January", "26 জানুৱাৰী"), ("15 August", "15 আগষ্ট"), ("2 October", "2 অক্টোবৰ"), ("1 May", "1 মে")], 0,
+        "India's Republic Day is on 26 January.", "ভাৰতৰ গণতন্ত্ৰ দিৱস 26 জানুৱাৰী।"))
     A(R("World Water Day is observed on which date?", "বিশ্ব জল দিৱস কোন তাৰিখে পালন কৰা হয়?",
-        [("22 March", "২২ মাৰ্চ"), ("5 June", "৫ জুন"), ("7 April", "৭ এপ্ৰিল"), ("16 September", "১৬ ছেপ্তেম্বৰ")], 0,
-        "World Water Day is observed on 22 March.", "বিশ্ব জল দিৱস ২২ মাৰ্চ তাৰিখে পালন কৰা হয়।"))
+        [("22 March", "22 মাৰ্চ"), ("5 June", "5 জুন"), ("7 April", "7 এপ্ৰিল"), ("16 September", "16 ছেপ্তেম্বৰ")], 0,
+        "World Water Day is observed on 22 March.", "বিশ্ব জল দিৱস 22 মাৰ্চ তাৰিখে পালন কৰা হয়।"))
     A(R("What is the currency of China?", "চীনৰ মুদ্ৰা কি?",
         [("Yuan", "য়ুৱান"), ("Yen", "য়েন"), ("Won", "ৱন"), ("Ringgit", "ৰিংগিট")], 0,
         "The currency of China is the yuan.", "চীনৰ মুদ্ৰা য়ুৱান।"))
@@ -201,17 +201,17 @@ def rows3():
         [("Paris", "পেৰিছ"), ("Lyon", "লিয়ন"), ("Marseille", "মাৰ্চেইল"), ("Nice", "নিচ")], 0,
         "The capital of France is Paris.", "ফ্ৰান্সৰ ৰাজধানী পেৰিছ।"))
     A(R("International Women's Day is observed on —", "আন্তৰ্জাতিক নাৰী দিৱস কেতিয়া পালন কৰা হয় —",
-        [("8 March", "৮ মাৰ্চ"), ("1 May", "১ মে"), ("21 June", "২১ জুন"), ("5 June", "৫ জুন")], 0,
-        "International Women's Day is observed on 8 March.", "আন্তৰ্জাতিক নাৰী দিৱস ৮ মাৰ্চ তাৰিখে পালন কৰা হয়।"))
+        [("8 March", "8 মাৰ্চ"), ("1 May", "1 মে"), ("21 June", "21 জুন"), ("5 June", "5 জুন")], 0,
+        "International Women's Day is observed on 8 March.", "আন্তৰ্জাতিক নাৰী দিৱস 8 মাৰ্চ তাৰিখে পালন কৰা হয়।"))
     A(R("What is the capital of the United Kingdom?", "যুক্তৰাজ্যৰ ৰাজধানী কি?",
         [("London", "লণ্ডন"), ("Manchester", "মাঞ্চেষ্টাৰ"), ("Edinburgh", "এডিনবাৰ্গ"), ("Birmingham", "বাৰ্মিংহাম")], 0,
         "The capital of the UK is London.", "যুক্তৰাজ্যৰ ৰাজধানী লণ্ডন।"))
     A(R("World Teachers' Day is observed on —", "বিশ্ব শিক্ষক দিৱস কেতিয়া পালন কৰা হয় —",
-        [("5 October", "৫ অক্টোবৰ"), ("5 September", "৫ ছেপ্তেম্বৰ"), ("14 November", "১৪ নৱেম্বৰ"), ("15 January", "১৫ জানুৱাৰী")], 0,
-        "World Teachers' Day is observed on 5 October.", "বিশ্ব শিক্ষক দিৱস ৫ অক্টোবৰ তাৰিখে পালন কৰা হয়।"))
+        [("5 October", "5 অক্টোবৰ"), ("5 September", "5 ছেপ্তেম্বৰ"), ("14 November", "14 নৱেম্বৰ"), ("15 January", "15 জানুৱাৰী")], 0,
+        "World Teachers' Day is observed on 5 October.", "বিশ্ব শিক্ষক দিৱস 5 অক্টোবৰ তাৰিখে পালন কৰা হয়।"))
     A(R("Children's Day in India is celebrated on —", "ভাৰতত শিশু দিৱস কেতিয়া পালন কৰা হয় —",
-        [("14 November", "১৪ নৱেম্বৰ"), ("2 October", "২ অক্টোবৰ"), ("15 August", "১৫ আগষ্ট"), ("26 January", "২৬ জানুৱাৰী")], 0,
-        "Children's Day is celebrated on 14 November, Jawaharlal Nehru's birthday.", "শিশু দিৱস ১৪ নৱেম্বৰ, জৱাহৰলাল নেহৰুৰ জন্মদিনত পালন কৰা হয়।"))
+        [("14 November", "14 নৱেম্বৰ"), ("2 October", "2 অক্টোবৰ"), ("15 August", "15 আগষ্ট"), ("26 January", "26 জানুৱাৰী")], 0,
+        "Children's Day is celebrated on 14 November, Jawaharlal Nehru's birthday.", "শিশু দিৱস 14 নৱেম্বৰ, জৱাহৰলাল নেহৰুৰ জন্মদিনত পালন কৰা হয়।"))
     A(R("What is the currency of Russia?", "ৰাছিয়াৰ মুদ্ৰা কি?",
         [("Ruble", "ৰুবল"), ("Euro", "ইউৰো"), ("Dollar", "ডলাৰ"), ("Pound", "পাউণ্ড")], 0,
         "The currency of Russia is the ruble.", "ৰাছিয়াৰ মুদ্ৰা ৰুবল।"))
@@ -219,20 +219,20 @@ def rows3():
         [("Washington D.C.", "ৱাশিংটন ডি.চি."), ("New York", "নিউয়ৰ্ক"), ("Chicago", "চিকাগো"), ("Los Angeles", "লছ এঞ্জেলেছ")], 0,
         "The capital of the USA is Washington D.C.", "আমেৰিকাৰ ৰাজধানী ৱাশিংটন ডি.চি.।"))
     A(R("World AIDS Day is observed on —", "বিশ্ব এইডছ দিৱস কেতিয়া পালন কৰা হয় —",
-        [("1 December", "১ ডিচেম্বৰ"), ("5 June", "৫ জুন"), ("7 April", "৭ এপ্ৰিল"), ("21 June", "২১ জুন")], 0,
-        "World AIDS Day is observed on 1 December.", "বিশ্ব এইডছ দিৱস ১ ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"))
+        [("1 December", "1 ডিচেম্বৰ"), ("5 June", "5 জুন"), ("7 April", "7 এপ্ৰিল"), ("21 June", "21 জুন")], 0,
+        "World AIDS Day is observed on 1 December.", "বিশ্ব এইডছ দিৱস 1 ডিচেম্বৰ তাৰিখে পালন কৰা হয়।"))
     A(R("What is the currency of Germany?", "জাৰ্মানীৰ মুদ্ৰা কি?",
         [("Euro", "ইউৰো"), ("Mark", "মাৰ্ক"), ("Franc", "ফ্ৰেংক"), ("Pound", "পাউণ্ড")], 0,
         "Germany uses the euro.", "জাৰ্মানীয়ে ইউৰো ব্যৱহাৰ কৰে।"))
     A(R("National Science Day in India is observed on —", "ভাৰতত ৰাষ্ট্ৰীয় বিজ্ঞান দিৱস কেতিয়া পালন কৰা হয় —",
-        [("28 February", "২৮ ফেব্ৰুৱাৰী"), ("5 September", "৫ ছেপ্তেম্বৰ"), ("2 October", "২ অক্টোবৰ"), ("15 January", "১৫ জানুৱাৰী")], 0,
-        "National Science Day is observed on 28 February.", "ৰাষ্ট্ৰীয় বিজ্ঞান দিৱস ২৮ ফেব্ৰুৱাৰী তাৰিখে পালন কৰা হয়।"))
+        [("28 February", "28 ফেব্ৰুৱাৰী"), ("5 September", "5 ছেপ্তেম্বৰ"), ("2 October", "2 অক্টোবৰ"), ("15 January", "15 জানুৱাৰী")], 0,
+        "National Science Day is observed on 28 February.", "ৰাষ্ট্ৰীয় বিজ্ঞান দিৱস 28 ফেব্ৰুৱাৰী তাৰিখে পালন কৰা হয়।"))
     A(R("What is the capital of China?", "চীনৰ ৰাজধানী কি?",
         [("Beijing", "বেইজিং"), ("Shanghai", "ছাংহাই"), ("Hong Kong", "হংকং"), ("Guangzhou", "গুৱাংঝৌ")], 0,
         "The capital of China is Beijing.", "চীনৰ ৰাজধানী বেইজিং।"))
     A(R("Gandhi Jayanti is celebrated on —", "গান্ধী জয়ন্তী কেতিয়া পালন কৰা হয় —",
-        [("2 October", "২ অক্টোবৰ"), ("15 August", "১৫ আগষ্ট"), ("26 January", "২৬ জানুৱাৰী"), ("14 November", "১৪ নৱেম্বৰ")], 0,
-        "Gandhi Jayanti is celebrated on 2 October.", "গান্ধী জয়ন্তী ২ অক্টোবৰ তাৰিখে পালন কৰা হয়।"))
+        [("2 October", "2 অক্টোবৰ"), ("15 August", "15 আগষ্ট"), ("26 January", "26 জানুৱাৰী"), ("14 November", "14 নৱেম্বৰ")], 0,
+        "Gandhi Jayanti is celebrated on 2 October.", "গান্ধী জয়ন্তী 2 অক্টোবৰ তাৰিখে পালন কৰা হয়।"))
     A(R("What is the currency of Bangladesh?", "বাংলাদেশৰ মুদ্ৰা কি?",
         [("Taka", "টকা"), ("Rupee", "ৰুপী"), ("Dollar", "ডলাৰ"), ("Riel", "ৰিয়েল")], 0,
         "The currency of Bangladesh is the taka.", "বাংলাদেশৰ মুদ্ৰা টকা।"))
@@ -240,8 +240,8 @@ def rows3():
         [("Thimphu", "থিম্পু"), ("Paro", "পাৰো"), ("Punakha", "পুনাখা"), ("Gelephu", "গেলেফু")], 0,
         "The capital of Bhutan is Thimphu.", "ভূটানৰ ৰাজধানী থিম্পু।"))
     A(R("World Tourism Day is observed on —", "বিশ্ব পৰ্যটন দিৱস কেতিয়া পালন কৰা হয় —",
-        [("27 September", "২৭ ছেপ্তেম্বৰ"), ("5 June", "৫ জুন"), ("21 June", "২১ জুন"), ("1 December", "১ ডিচেম্বৰ")], 0,
-        "World Tourism Day is observed on 27 September.", "বিশ্ব পৰ্যটন দিৱস ২৭ ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"))
+        [("27 September", "27 ছেপ্তেম্বৰ"), ("5 June", "5 জুন"), ("21 June", "21 জুন"), ("1 December", "1 ডিচেম্বৰ")], 0,
+        "World Tourism Day is observed on 27 September.", "বিশ্ব পৰ্যটন দিৱস 27 ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।"))
     A(R("What is the currency of Nepal?", "নেপালৰ মুদ্ৰা কি?",
         [("Nepalese Rupee", "নেপালী ৰুপী"), ("Taka", "টকা"), ("Ngultrum", "গুলট্ৰাম"), ("Kyat", "ক্যাট")], 0,
         "The currency of Nepal is the Nepalese rupee.", "নেপালৰ মুদ্ৰা নেপালী ৰুপী।"))

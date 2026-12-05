@@ -604,7 +604,7 @@ def paper_fold_grid(q):
               f"{paper_cell_list(hole_cells)} - option {letter}.")
     as_fold = ("উলম্ব আৰু অনুভূমিক কেন্দ্ৰ ৰেখাৰে" if (v and h)
                else "উলম্ব কেন্দ্ৰ ৰেখাৰে" if v else "অনুভূমিক কেন্দ্ৰ ৰেখাৰে")
-    as_digits = str(len(holes)).translate(str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯"))
+    as_digits = str(len(holes)).translate(str.maketrans("0123456789", "0123456789"))
     if layered:
         as_ = (f"কাগজখন {as_fold} দুবাৰ ভাঁজ কৰা হৈছে, সেয়ে চাৰিটা স্তৰ ওপৰা-উপৰি হয়; এটা চতুৰ্থাংশত কৰা ফুটা "
                f"মেলিলে চাৰিও চতুৰ্থাংশতে পোৱা যায় — মুঠ {as_digits} টা ফুটা — বিকল্প {letter}।")
@@ -726,7 +726,7 @@ def paper_fold_panels(q):
     punches = paper_panel_punches(fig)
     letter = chr(65 + q["correct"])
     def as_num(txt):
-        return txt.translate(str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯"))
+        return txt.translate(str.maketrans("0123456789", "0123456789"))
 
     if slant:
         fold_text = "folded once along the slanting crease drawn from corner to corner"
@@ -885,7 +885,7 @@ def paper_fold_cut(q):
         word, as_word = "round hole", "গোল ফুটা"
     else:
         word, as_word = paper_piece_word(pieces[0])
-    as_num = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
+    as_num = str.maketrans("0123456789", "0123456789")
     count = len(opened)
     # count answers: the options carry numerals instead of drawings
     numerals = []
@@ -2478,7 +2478,7 @@ def paper_fold(q):
     en = (f"The sheet is {folds}, and the punch sits in the {quadrant} part of the folded paper. "
           f"Unfolding mirrors the hole across every crease, so the sheet carries {shape} - "
           f"option {letter}.")
-    as_digits = str(n).translate(str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯"))
+    as_digits = str(n).translate(str.maketrans("0123456789", "0123456789"))
     as_ = (f"ভাঁজ মেলি দিলে কাগজত {as_digits} টা ফুটা দেখা যায় — বিকল্প {letter}।"
            if n > 1 else f"ভাঁজ মেলি দিলে কাগজত এটা ফুটা দেখা যায় — বিকল্প {letter}।")
     return en, as_

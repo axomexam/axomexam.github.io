@@ -36,8 +36,8 @@ P("Which is the longest river of Assam?",
   "The Kolong flows through Nagaon.", "কলং নগাঁৱৰ মাজেৰে বৈ যায়।")
 P("Which national park of Assam is famous for the one-horned rhinoceros?",
   "In which year was Kaziranga declared a national park?", "কাজিৰঙাক কোন বছৰত ৰাষ্ট্ৰীয় উদ্যান ঘোষণা কৰা হৈছিল?",
-  [("1974", "১৯৭৪"), ("1985", "১৯৮৫"), ("1968", "১৯৬৮"), ("1990", "১৯৯০")], 0,
-  "Kaziranga was declared a national park in 1974.", "কাজিৰঙাক ১৯৭৪ চনত ৰাষ্ট্ৰীয় উদ্যান ঘোষণা কৰা হৈছিল।")
+  [("1974", "1974"), ("1985", "1985"), ("1968", "1968"), ("1990", "1990")], 0,
+  "Kaziranga was declared a national park in 1974.", "কাজিৰঙাক 1974 চনত ৰাষ্ট্ৰীয় উদ্যান ঘোষণা কৰা হৈছিল।")
 P("The Treaty of Yandabo was signed in which year?",
   "The Treaty of Yandabo was signed between the British and which country?", "য়াণ্ডাবু সন্ধি ব্ৰিটিছ আৰু কোন দেশৰ মাজত স্বাক্ষৰিত হৈছিল?",
   [("Burma", "বাৰ্মা"), ("Nepal", "নেপাল"), ("China", "চীন"), ("Bhutan", "ভূটান")], 0,
@@ -52,16 +52,16 @@ P("Which is the highest peak in Assam?",
   "Karbi Anglong is the home of the Karbi people.", "কাৰ্বি আংলং কাৰ্বি লোকসকলৰ ঘৰ।")
 P("Who was the Ahom king during the Battle of Saraighat?",
   "In which year did the Ahoms finally expel the Mughals from Guwahati?", "কোন বছৰত আহোমসকলে গুৱাহাটীৰপৰা মোগলক চূড়ান্তভাৱে খেদি পঠিয়াইছিল?",
-  [("1682", "১৬৮২"), ("1671", "১৬৭১"), ("1663", "১৬৬৩"), ("1615", "১৬১৫")], 0,
-  "The Ahoms retook Guwahati at the Battle of Itakhuli in 1682.", "১৬৮২ চনত ইটাখুলিৰ যুদ্ধত আহোমসকলে গুৱাহাটী পুনৰ দখল কৰিছিল।")
+  [("1682", "1682"), ("1671", "1671"), ("1663", "1663"), ("1615", "1615")], 0,
+  "The Ahoms retook Guwahati at the Battle of Itakhuli in 1682.", "1682 চনত ইটাখুলিৰ যুদ্ধত আহোমসকলে গুৱাহাটী পুনৰ দখল কৰিছিল।")
 P("Which is the largest district of Assam by area?",
-  "How many districts does Assam have (as of 2023)?", "অসমত কিমানখন জিলা আছে (২০২৩ চনলৈ)?",
-  [("35", "৩৫"), ("33", "৩৩"), ("27", "২৭"), ("31", "৩১")], 0,
-  "Assam has 35 districts.", "অসমত ৩৫ খন জিলা আছে।")
+  "How many districts does Assam have (as of 2023)?", "অসমত কিমানখন জিলা আছে (2023 চনলৈ)?",
+  [("35", "35"), ("33", "33"), ("27", "27"), ("31", "31")], 0,
+  "Assam has 35 districts.", "অসমত 35 খন জিলা আছে।")
 P("Which is the largest wetland of Assam?",
   "Deepor Beel was declared a Ramsar site in which year?", "দীপৰ বিলক কোন বছৰত ৰামছাৰ ক্ষেত্ৰ ঘোষণা কৰা হৈছিল?",
-  [("2002", "২০০২"), ("1985", "১৯৮৫"), ("1995", "১৯৯৫"), ("2010", "২০১০")], 0,
-  "Deepor Beel was declared a Ramsar site in 2002.", "দীপৰ বিলক ২০০২ চনত ৰামছাৰ ক্ষেত্ৰ ঘোষণা কৰা হৈছিল।")
+  [("2002", "2002"), ("1985", "1985"), ("1995", "1995"), ("2010", "2010")], 0,
+  "Deepor Beel was declared a Ramsar site in 2002.", "দীপৰ বিলক 2002 চনত ৰামছাৰ ক্ষেত্ৰ ঘোষণা কৰা হৈছিল।")
 P("Deepor Beel, a Ramsar site, is located near which city?",
   "Which wildlife sanctuary is located in the Sonitpur district of Assam?", "অসমৰ শোণিতপুৰ জিলাত কোন অভয়াৰণ্য অৱস্থিত?",
   [("Nameri", "নামেৰী"), ("Orang", "ওৰাং"), ("Pobitora", "পবিতৰা"), ("Bornadi", "বৰনদী")], 0,
@@ -92,24 +92,24 @@ P("Which is the largest tea-producing district of Assam?",
   "Sualkuchi lies in Kamrup district near Guwahati.", "সুৱালকুচি গুৱাহাটীৰ ওচৰত কামৰূপ জিলাত অৱস্থিত।")
 P("Who was the first Chief Minister of Assam?",
   "The Assam Sahitya Sabha was founded in which year?", "অসম সাহিত্য সভা কোন বছৰত প্ৰতিষ্ঠা হৈছিল?",
-  [("1917", "১৯১৭"), ("1903", "১৯০৩"), ("1921", "১৯২১"), ("1885", "১৮৮৫")], 0,
-  "The Assam Sahitya Sabha was founded in 1917.", "অসম সাহিত্য সভা ১৯১৭ চনত প্ৰতিষ্ঠা হৈছিল।")
+  [("1917", "1917"), ("1903", "1903"), ("1921", "1921"), ("1885", "1885")], 0,
+  "The Assam Sahitya Sabha was founded in 1917.", "অসম সাহিত্য সভা 1917 চনত প্ৰতিষ্ঠা হৈছিল।")
 P("The Assam Accord was signed in which year?",
   "Who was the Prime Minister of India when the Assam Accord was signed?", "অসম চুক্তি স্বাক্ষৰৰ সময়ত ভাৰতৰ প্ৰধানমন্ত্ৰী কোন আছিল?",
   [("Rajiv Gandhi", "ৰাজীৱ গান্ধী"), ("Indira Gandhi", "ইন্দিৰা গান্ধী"), ("Morarji Desai", "মোৰাৰজী দেশাই"), ("V. P. Singh", "ভি. পি. সিং")], 0,
-  "The Assam Accord (1985) was signed under Prime Minister Rajiv Gandhi.", "অসম চুক্তি (১৯৮৫) প্ৰধানমন্ত্ৰী ৰাজীৱ গান্ধীৰ সময়ত স্বাক্ষৰিত হৈছিল।")
+  "The Assam Accord (1985) was signed under Prime Minister Rajiv Gandhi.", "অসম চুক্তি (1985) প্ৰধানমন্ত্ৰী ৰাজীৱ গান্ধীৰ সময়ত স্বাক্ষৰিত হৈছিল।")
 P("Which river is called the 'Sorrow of Assam'?",
   "Which river is called the 'Sorrow of Bihar'?", "কোন নদীক 'বিহাৰৰ দুখ' বুলি কোৱা হয়?",
   [("Kosi", "কোছী"), ("Damodar", "দামোদৰ"), ("Yamuna", "যমুনা"), ("Gandak", "গণ্ডক")], 0,
   "The Kosi is called the Sorrow of Bihar.", "কোছীক বিহাৰৰ দুখ বোলা হয়।")
 P("Which district of Assam has the longest international border with Bangladesh?",
   "How many Indian states share a border with Assam?", "কিমানখন ভাৰতীয় ৰাজ্যই অসমৰ সৈতে সীমা ভাগ কৰে?",
-  [("7", "৭"), ("6", "৬"), ("8", "৮"), ("5", "৫")], 0,
+  [("7", "7"), ("6", "6"), ("8", "8"), ("5", "5")], 0,
   "Seven states share a border with Assam.", "সাতখন ৰাজ্যই অসমৰ সৈতে সীমা ভাগ কৰে।")
 P("Srimanta Sankardeva was born at which place?",
   "In which year was Srimanta Sankardeva born?", "শ্ৰীমন্ত শংকৰদেৱৰ জন্ম কোন বছৰত হৈছিল?",
-  [("1449", "১৪৪৯"), ("1489", "১৪৮৯"), ("1409", "১৪০৯"), ("1520", "১৫২০")], 0,
-  "Sankardeva was born in 1449 CE.", "শংকৰদেৱ ১৪৪৯ খ্ৰীষ্টাব্দত জন্মগ্ৰহণ কৰিছিল।")
+  [("1449", "1449"), ("1489", "1489"), ("1409", "1409"), ("1520", "1520")], 0,
+  "Sankardeva was born in 1449 CE.", "শংকৰদেৱ 1449 খ্ৰীষ্টাব্দত জন্মগ্ৰহণ কৰিছিল।")
 P("Which Bihu marks the Assamese New Year?",
   "Magh Bihu is also known by which other name?", "মাঘ বিহুক আন কোন নামেৰে জনা যায়?",
   [("Bhogali Bihu", "ভোগালী বিহু"), ("Rongali Bihu", "ৰঙালী বিহু"), ("Kongali Bihu", "কঙালী বিহু"), ("Bohag Bihu", "ব’হাগ বিহু")], 0,
@@ -121,31 +121,31 @@ P("The 'Rang Ghar' at Sivasagar was used for which purpose?",
 
 # ---------------- Elementary Mathematics ----------------
 P("Find the HCF of 48 and 60.",
-  "Find the HCF of 27 and 45.", "২৭ আৰু ৪৫ ৰ গ.সা.গু. নিৰ্ণয় কৰা।",
-  [("9", "৯"), ("3", "৩"), ("15", "১৫"), ("27", "২৭")], 0,
-  "27 = 3^3 and 45 = 3^2 x 5; HCF = 3^2 = 9.", "২৭ = ৩³ আৰু ৪৫ = ৩² × ৫; গ.সা.গু. = ৩² = ৯।")
+  "Find the HCF of 27 and 45.", "27 আৰু 45 ৰ গ.সা.গু. নিৰ্ণয় কৰা।",
+  [("9", "9"), ("3", "3"), ("15", "15"), ("27", "27")], 0,
+  "27 = 3^3 and 45 = 3^2 x 5; HCF = 3^2 = 9.", "27 = 3³ আৰু 45 = 3² × 5; গ.সা.গু. = 3² = 9।")
 P("If a : b = 2 : 3 and b : c = 4 : 5, find a : c.",
-  "If a : b = 3 : 4 and b : c = 2 : 5, find a : c.", "যদি a : b = ৩ : ৪ আৰু b : c = ২ : ৫ হয়, a : c নিৰ্ণয় কৰা।",
-  [("3 : 10", "৩ : ১০"), ("3 : 5", "৩ : ৫"), ("6 : 5", "৬ : ৫"), ("2 : 5", "২ : ৫")], 0,
-  "a : b : c = 6 : 8 : 20, so a : c = 6 : 20 = 3 : 10.", "a : b : c = ৬ : ৮ : ২০, গতিকে a : c = ৬ : ২০ = ৩ : ১০।")
+  "If a : b = 3 : 4 and b : c = 2 : 5, find a : c.", "যদি a : b = 3 : 4 আৰু b : c = 2 : 5 হয়, a : c নিৰ্ণয় কৰা।",
+  [("3 : 10", "3 : 10"), ("3 : 5", "3 : 5"), ("6 : 5", "6 : 5"), ("2 : 5", "2 : 5")], 0,
+  "a : b : c = 6 : 8 : 20, so a : c = 6 : 20 = 3 : 10.", "a : b : c = 6 : 8 : 20, গতিকে a : c = 6 : 20 = 3 : 10।")
 P("Find the mean proportional between 4 and 25.",
-  "Find the mean proportional between 9 and 16.", "৯ আৰু ১৬ ৰ মধ্যসমানুপাতী নিৰ্ণয় কৰা।",
-  [("12", "১২"), ("11", "১১"), ("13", "১৩"), ("144", "১৪৪")], 0,
-  "Mean proportional = square root of (9 x 16) = 12.", "মধ্যসমানুপাতী = √(৯ × ১৬) = ১২।")
+  "Find the mean proportional between 9 and 16.", "9 আৰু 16 ৰ মধ্যসমানুপাতী নিৰ্ণয় কৰা।",
+  [("12", "12"), ("11", "11"), ("13", "13"), ("144", "144")], 0,
+  "Mean proportional = square root of (9 x 16) = 12.", "মধ্যসমানুপাতী = √(9 × 16) = 12।")
 P("Find the third proportional to 4 and 12.",
-  "Find the third proportional to 6 and 18.", "৬ আৰু ১৮ ৰ তৃতীয় সমানুপাতী নিৰ্ণয় কৰা।",
-  [("54", "৫৪"), ("36", "৩৬"), ("24", "২৪"), ("48", "৪৮")], 0,
-  "Third proportional = 18 x 18 / 6 = 54.", "তৃতীয় সমানুপাতী = ১৮ × ১৮ ÷ ৬ = ৫৪।")
+  "Find the third proportional to 6 and 18.", "6 আৰু 18 ৰ তৃতীয় সমানুপাতী নিৰ্ণয় কৰা।",
+  [("54", "54"), ("36", "36"), ("24", "24"), ("48", "48")], 0,
+  "Third proportional = 18 x 18 / 6 = 54.", "তৃতীয় সমানুপাতী = 18 × 18 ÷ 6 = 54।")
 P("Find the compound interest on Rs 4000 at 10% per annum for 2 years.",
-  "Find the compound interest on Rs 5000 at 10% per annum for 2 years.", "৫০০০ টকাৰ ওপৰত বছৰি ১০% হাৰত ২ বছৰৰ চক্ৰবৃদ্ধি সুত নিৰ্ণয় কৰা।",
-  [("Rs 1050", "১০৫০ টকা"), ("Rs 1000", "১০০০ টকা"), ("Rs 1100", "১১০০ টকা"), ("Rs 950", "৯৫০ টকা")], 0,
-  "Amount = 5000 x 1.1^2 = 6050; CI = 6050 - 5000 = Rs 1050.", "পৰিমাণ = ৫০০০ × ১.১² = ৬০৫০; চক্ৰবৃদ্ধি = ৬০৫০ - ৫০০০ = ১০৫০ টকা।")
+  "Find the compound interest on Rs 5000 at 10% per annum for 2 years.", "5000 টকাৰ ওপৰত বছৰি 10% হাৰত 2 বছৰৰ চক্ৰবৃদ্ধি সুত নিৰ্ণয় কৰা।",
+  [("Rs 1050", "1050 টকা"), ("Rs 1000", "1000 টকা"), ("Rs 1100", "1100 টকা"), ("Rs 950", "950 টকা")], 0,
+  "Amount = 5000 x 1.1^2 = 6050; CI = 6050 - 5000 = Rs 1050.", "পৰিমাণ = 5000 × 1.1² = 6050; চক্ৰবৃদ্ধি = 6050 - 5000 = 1050 টকা।")
 
 # ---------------- Logical Reasoning ----------------
 P("Find the next number in the series: 3, 6, 11, 18, 27, ?",
-  "Find the next number in the series: 2, 6, 12, 20, 30, ?", "শ্ৰেণীটোৰ পৰৱৰ্তী সংখ্যা নিৰ্ণয় কৰা: ২, ৬, ১২, ২০, ৩০, ?",
-  [("42", "৪২"), ("40", "৪০"), ("44", "৪৪"), ("36", "৩৬")], 0,
-  "Differences are 4, 6, 8, 10, 12; next = 30 + 12 = 42.", "পাৰ্থক্য ৪, ৬, ৮, ১০, ১২; পৰৱৰ্তী = ৩০ + ১২ = ৪২।")
+  "Find the next number in the series: 2, 6, 12, 20, 30, ?", "শ্ৰেণীটোৰ পৰৱৰ্তী সংখ্যা নিৰ্ণয় কৰা: 2, 6, 12, 20, 30, ?",
+  [("42", "42"), ("40", "40"), ("44", "44"), ("36", "36")], 0,
+  "Differences are 4, 6, 8, 10, 12; next = 30 + 12 = 42.", "পাৰ্থক্য 4, 6, 8, 10, 12; পৰৱৰ্তী = 30 + 12 = 42।")
 P("A is the father of B. B is the sister of C. How is A related to C?",
   "P is the mother of Q. Q is the brother of R. How is P related to R?", "P, Q ৰ মাক। Q, R ৰ ভাই। P ৰ R ৰ সৈতে কি সম্পৰ্ক?",
   [("Mother", "মাক"), ("Aunt", "খুড়ী"), ("Sister", "ভগ্নী"), ("Grandmother", "আইতাক")], 0,
@@ -163,9 +163,9 @@ P("Pen : Write :: Knife : ?",
   [("Cut", "Cut"), ("Wood", "Wood"), ("Sharp", "Sharp"), ("Tool", "Tool")], 0,
   "A needle is used to sew as a saw is used to cut.", "যেনেকৈ বেজীয়ে চিলাই কৰে, কৰতে কাটে।")
 P("If today is Monday, what day will it be after 61 days?",
-  "If today is Friday, what day will it be after 50 days?", "আজি শুক্ৰবাৰ হ'লে ৫০ দিনৰ পিছত কি বাৰ হ'ব?",
+  "If today is Friday, what day will it be after 50 days?", "আজি শুক্ৰবাৰ হ'লে 50 দিনৰ পিছত কি বাৰ হ'ব?",
   [("Saturday", "শনিবাৰ"), ("Sunday", "দেওবাৰ"), ("Friday", "শুক্ৰবাৰ"), ("Monday", "সোমবাৰ")], 0,
-  "50 mod 7 = 1; Friday + 1 = Saturday.", "৫০ ÷ ৭ ৰ ভাগশেষ ১; শুক্ৰবাৰ + ১ = শনিবাৰ।")
+  "50 mod 7 = 1; Friday + 1 = Saturday.", "50 ÷ 7 ৰ ভাগশেষ 1; শুক্ৰবাৰ + 1 = শনিবাৰ।")
 
 # ---------------- General English: vocabulary (synonyms-antonyms) ----------------
 P("Choose the synonym of 'Abundant'.",
@@ -316,8 +316,8 @@ P("Who was the first President of India?",
   "Dr. S. Radhakrishnan was the first Vice-President of India.", "ড° এছ. ৰাধাকৃষ্ণন ভাৰতৰ প্ৰথম উপ-ৰাষ্ট্ৰপতি আছিল।")
 P("Where is the headquarters of the United Nations?",
   "In which year was the United Nations founded?", "ৰাষ্ট্ৰসংঘ কোন বছৰত প্ৰতিষ্ঠা হৈছিল?",
-  [("1945", "১৯৪৫"), ("1947", "১৯৪৭"), ("1950", "১৯৫০"), ("1919", "১৯১৯")], 0,
-  "The United Nations was founded in 1945.", "ৰাষ্ট্ৰসংঘ ১৯৪৫ চনত প্ৰতিষ্ঠা হৈছিল।")
+  [("1945", "1945"), ("1947", "1947"), ("1950", "1950"), ("1919", "1919")], 0,
+  "The United Nations was founded in 1945.", "ৰাষ্ট্ৰসংঘ 1945 চনত প্ৰতিষ্ঠা হৈছিল।")
 P("Which planet is known as the Red Planet?",
   "Which planet is known as the 'Evening Star'?", "কোন গ্ৰহক 'সন্ধিয়াৰ তৰা' বুলি জনা যায়?",
   [("Venus", "শুক্ৰ"), ("Mars", "মঙ্গল"), ("Mercury", "বুধ"), ("Jupiter", "বৃহস্পতি")], 0,
@@ -368,12 +368,12 @@ P("Who was the first Governor-General of independent India?",
   "C. Rajagopalachari was the first Indian Governor-General.", "চি. ৰাজাগোপালাচাৰী প্ৰথম ভাৰতীয় গৱৰ্ণৰ-জেনেৰেল আছিল।")
 P("The Nobel Prize is awarded in how many categories?",
   "In which year were the first Nobel Prizes awarded?", "প্ৰথম ন'বেল বঁটা কোন বছৰত প্ৰদান কৰা হৈছিল?",
-  [("1901", "১৯০১"), ("1895", "১৮৯৫"), ("1911", "১৯১১"), ("1921", "১৯২১")], 0,
-  "The first Nobel Prizes were awarded in 1901.", "প্ৰথম ন'বেল বঁটা ১৯০১ চনত প্ৰদান কৰা হৈছিল।")
+  [("1901", "1901"), ("1895", "1895"), ("1911", "1911"), ("1921", "1921")], 0,
+  "The first Nobel Prizes were awarded in 1901.", "প্ৰথম ন'বেল বঁটা 1901 চনত প্ৰদান কৰা হৈছিল।")
 P("The Quit India Movement was launched in which year?",
   "The Champaran Satyagraha was launched by Gandhi in which year?", "গান্ধীয়ে চম্পাৰণ সত্যাগ্ৰহ কোন বছৰত আৰম্ভ কৰিছিল?",
-  [("1917", "১৯১৭"), ("1920", "১৯২০"), ("1930", "১৯৩০"), ("1942", "১৯৪২")], 0,
-  "The Champaran Satyagraha began in 1917.", "চম্পাৰণ সত্যাগ্ৰহ ১৯১৭ চনত আৰম্ভ হৈছিল।")
+  [("1917", "1917"), ("1920", "1920"), ("1930", "1930"), ("1942", "1942")], 0,
+  "The Champaran Satyagraha began in 1917.", "চম্পাৰণ সত্যাগ্ৰহ 1917 চনত আৰম্ভ হৈছিল।")
 P("Which gas is most abundant in the Earth's atmosphere?",
   "Which gas is used by plants to make proteins?", "উদ্ভিদে প্ৰ'টিন তৈয়াৰ কৰিবলৈ কোন গেছ ব্যৱহাৰ কৰে?",
   [("Nitrogen", "নাইট্ৰজেন"), ("Oxygen", "অক্সিজেন"), ("Carbon dioxide", "কাৰ্বন ডাইঅক্সাইড"), ("Hydrogen", "হাইড্ৰজেন")], 0,
@@ -384,8 +384,8 @@ P("Who is known as the 'Iron Man of India'?",
   "Mahatma Gandhi is called the Father of the Nation.", "মহাত্মা গান্ধীক ৰাষ্ট্ৰপিতা বোলা হয়।")
 P("Which is the smallest bone in the human body?",
   "How many bones are there in the adult human body?", "প্ৰাপ্তবয়স্ক মানৱ শৰীৰত কিমানখন হাড় থাকে?",
-  [("206", "২০৬"), ("200", "২০০"), ("212", "২১২"), ("180", "১৮০")], 0,
-  "An adult human body has 206 bones.", "প্ৰাপ্তবয়স্ক মানৱ শৰীৰত ২০৬ খন হাড় থাকে।")
+  [("206", "206"), ("200", "200"), ("212", "212"), ("180", "180")], 0,
+  "An adult human body has 206 bones.", "প্ৰাপ্তবয়স্ক মানৱ শৰীৰত 206 খন হাড় থাকে।")
 P("The Kyoto Protocol is related to —",
   "The Montreal Protocol is related to —", "মণ্ট্ৰিয়েল প্ৰ'ট'কল কিসৰ সৈতে জড়িত —",
   [("the ozone layer", "অ'জন স্তৰ"), ("climate change", "জলবায়ু পৰিৱৰ্তন"), ("trade", "বাণিজ্য"), ("health", "স্বাস্থ্য")], 0,
@@ -395,9 +395,9 @@ P("Who was the first woman Prime Minister of India?",
   [("Sucheta Kripalani", "সুচেতা কৃপালানী"), ("Indira Gandhi", "ইন্দিৰা গান্ধী"), ("Sarojini Naidu", "সৰোজিনী নাইডু"), ("Vijaya Lakshmi Pandit", "বিজয়া লক্ষ্মী পণ্ডিত")], 0,
   "Sucheta Kripalani was the first woman Chief Minister in India.", "সুচেতা কৃপালানী ভাৰতৰ প্ৰথম মহিলা মুখ্যমন্ত্ৰী আছিল।")
 P("Which country hosted the 2020 Summer Olympics?",
-  "Which country will host the 2028 Summer Olympics?", "২০২৮ গ্ৰীষ্মকালীন অলিম্পিক কোন দেশে আয়োজন কৰিব?",
+  "Which country will host the 2028 Summer Olympics?", "2028 গ্ৰীষ্মকালীন অলিম্পিক কোন দেশে আয়োজন কৰিব?",
   [("USA", "আমেৰিকা"), ("France", "ফ্ৰান্স"), ("Australia", "অষ্ট্ৰেলিয়া"), ("Japan", "জাপান")], 0,
-  "The USA (Los Angeles) will host the 2028 Summer Olympics.", "আমেৰিকা (লছ এঞ্জেলেছ) য়ে ২০২৮ গ্ৰীষ্মকালীন অলিম্পিক আয়োজন কৰিব।")
+  "The USA (Los Angeles) will host the 2028 Summer Olympics.", "আমেৰিকা (লছ এঞ্জেলেছ) য়ে 2028 গ্ৰীষ্মকালীন অলিম্পিক আয়োজন কৰিব।")
 P("Who founded the Maurya Empire?",
   "Who wrote the ancient treatise 'Arthashastra'?", "প্ৰাচীন 'অৰ্থশাস্ত্ৰ' গ্ৰন্থ কোনে লিখিছিল?",
   [("Chanakya", "চাণক্য"), ("Ashoka", "অশোক"), ("Chandragupta Maurya", "চন্দ্ৰগুপ্ত মৌৰ্য"), ("Kalidasa", "কালিদাস")], 0,
@@ -416,8 +416,8 @@ P("Who built the Taj Mahal?",
   "Shah Jahan built the Red Fort in Delhi.", "শাহজাহানে দিল্লীৰ ৰঙা কিল্লা নিৰ্মাণ কৰিছিল।")
 P("Which article of the Constitution deals with the Right to Equality?",
   "Which article of the Constitution deals with the Right to Constitutional Remedies?", "সংবিধানৰ কোন অনুচ্ছেদ সাংবিধানিক প্ৰতিকাৰৰ অধিকাৰৰ সৈতে জড়িত?",
-  [("Article 32", "অনুচ্ছেদ ৩২"), ("Article 14", "অনুচ্ছেদ ১৪"), ("Article 19", "অনুচ্ছেদ ১৯"), ("Article 21", "অনুচ্ছেদ ২১")], 0,
-  "Article 32 provides the Right to Constitutional Remedies.", "অনুচ্ছেদ ৩২ সাংবিধানিক প্ৰতিকাৰৰ অধিকাৰ প্ৰদান কৰে।")
+  [("Article 32", "অনুচ্ছেদ 32"), ("Article 14", "অনুচ্ছেদ 14"), ("Article 19", "অনুচ্ছেদ 19"), ("Article 21", "অনুচ্ছেদ 21")], 0,
+  "Article 32 provides the Right to Constitutional Remedies.", "অনুচ্ছেদ 32 সাংবিধানিক প্ৰতিকাৰৰ অধিকাৰ প্ৰদান কৰে।")
 P("Which country is known as the 'Land of the Rising Sun'?",
   "Which country is known as the 'Land of the Midnight Sun'?", "কোন দেশক 'মাজনিশাৰ সূৰ্যৰ দেশ' বুলি জনা যায়?",
   [("Norway", "নৰৱে"), ("Japan", "জাপান"), ("Finland", "ফিনলেণ্ড"), ("Iceland", "আইচলেণ্ড")], 0,
@@ -428,8 +428,8 @@ P("Which Indian city is known as the 'Silicon Valley of India'?",
   "Jaipur is called the Pink City.", "জয়পুৰক গোলাপী চহৰ বোলা হয়।")
 P("The Reserve Bank of India was established in which year?",
   "The State Bank of India was established in which year?", "ভাৰতীয় ষ্টেট বেংক কোন বছৰত প্ৰতিষ্ঠা হৈছিল?",
-  [("1955", "১৯৫৫"), ("1935", "১৯৩৫"), ("1947", "১৯৪৭"), ("1969", "১৯৬৯")], 0,
-  "The State Bank of India was established in 1955.", "ভাৰতীয় ষ্টেট বেংক ১৯৫৫ চনত প্ৰতিষ্ঠা হৈছিল।")
+  [("1955", "1955"), ("1935", "1935"), ("1947", "1947"), ("1969", "1969")], 0,
+  "The State Bank of India was established in 1955.", "ভাৰতীয় ষ্টেট বেংক 1955 চনত প্ৰতিষ্ঠা হৈছিল।")
 P("Which is the largest organ of the human body?",
   "Which is the largest gland in the human body?", "মানৱ শৰীৰৰ আটাইতকৈ ডাঙৰ গ্ৰন্থি কোনটো?",
   [("Liver", "যকৃত"), ("Pancreas", "অগ্ন্যাশয়"), ("Thyroid", "থাইৰয়ড"), ("Skin", "ছাল")], 0,
@@ -456,12 +456,12 @@ P("Who wrote the national song 'Vande Mataram'?",
   "Rabindranath Tagore wrote 'Jana Gana Mana'.", "ৰবীন্দ্ৰনাথ ঠাকুৰে 'জন গণ মন' লিখিছিল।")
 P("Which day is celebrated as International Yoga Day?",
   "Which day is celebrated as World Population Day?", "বিশ্ব জনসংখ্যা দিৱস কোন তাৰিখে পালন কৰা হয়?",
-  [("11 July", "১১ জুলাই"), ("21 June", "২১ জুন"), ("5 June", "৫ জুন"), ("1 May", "১ মে")], 0,
-  "World Population Day is observed on 11 July.", "বিশ্ব জনসংখ্যা দিৱস ১১ জুলাই তাৰিখে পালন কৰা হয়।")
+  [("11 July", "11 জুলাই"), ("21 June", "21 জুন"), ("5 June", "5 জুন"), ("1 May", "1 মে")], 0,
+  "World Population Day is observed on 11 July.", "বিশ্ব জনসংখ্যা দিৱস 11 জুলাই তাৰিখে পালন কৰা হয়।")
 P("The Non-Cooperation Movement was launched by Gandhi in which year?",
   "The Dandi March took place in which year?", "ডাণ্ডি যাত্ৰা কোন বছৰত হৈছিল?",
-  [("1930", "১৯৩০"), ("1920", "১৯২০"), ("1942", "১৯৪২"), ("1919", "১৯১৯")], 0,
-  "The Dandi March took place in 1930.", "ডাণ্ডি যাত্ৰা ১৯৩০ চনত হৈছিল।")
+  [("1930", "1930"), ("1920", "1920"), ("1942", "1942"), ("1919", "1919")], 0,
+  "The Dandi March took place in 1930.", "ডাণ্ডি যাত্ৰা 1930 চনত হৈছিল।")
 P("Who was the last Viceroy of India?",
   "Who was the first Viceroy of India?", "ভাৰতৰ প্ৰথম ভাইচৰয় কোন আছিল?",
   [("Lord Canning", "লৰ্ড কেনিং"), ("Lord Mountbatten", "লৰ্ড মাউণ্টবেটেন"), ("Lord Curzon", "লৰ্ড কাৰ্জন"), ("Lord Dalhousie", "লৰ্ড ডেলহাউচি")], 0,
@@ -480,19 +480,19 @@ P("Which country gifted the Statue of Liberty to the USA?",
   "The Eiffel Tower is in France.", "আইফেল টাৱাৰ ফ্ৰান্সত অৱস্থিত।")
 P("The Right to Education was added as a fundamental right by which amendment?",
   "Which amendment is known as the 'Mini-Constitution' of India?", "ভাৰতৰ কোন সংশোধনীক 'ক্ষুদ্ৰ সংবিধান' বুলি জনা যায়?",
-  [("42nd Amendment", "৪২তম সংশোধনী"), ("44th Amendment", "৪৪তম সংশোধনী"), ("73rd Amendment", "৭৩তম সংশোধনী"), ("86th Amendment", "৮৬তম সংশোধনী")], 0,
-  "The 42nd Amendment (1976) is called the Mini-Constitution.", "৪২তম সংশোধনী (১৯৭৬) ক ক্ষুদ্ৰ সংবিধান বোলা হয়।")
+  [("42nd Amendment", "42তম সংশোধনী"), ("44th Amendment", "44তম সংশোধনী"), ("73rd Amendment", "73তম সংশোধনী"), ("86th Amendment", "86তম সংশোধনী")], 0,
+  "The 42nd Amendment (1976) is called the Mini-Constitution.", "42তম সংশোধনী (1976) ক ক্ষুদ্ৰ সংবিধান বোলা হয়।")
 P("How many players are there in a football team on the field?",
   "How many players are there in a hockey team on the field?", "মাঠত এটা হকী দলত কিমানজন খেলুৱৈ থাকে?",
-  [("11", "১১"), ("10", "১০"), ("12", "১২"), ("9", "৯")], 0,
-  "A hockey team has 11 players on the field.", "হকী দলত মাঠত ১১ জন খেলুৱৈ থাকে।")
+  [("11", "11"), ("10", "10"), ("12", "12"), ("9", "9")], 0,
+  "A hockey team has 11 players on the field.", "হকী দলত মাঠত 11 জন খেলুৱৈ থাকে।")
 P("How many players are there in a cricket team?",
   "How many players are there in a water polo team?", "এটা ৱাটাৰ প'ল' দলত কিমানজন খেলুৱৈ থাকে?",
-  [("7", "৭"), ("6", "৬"), ("11", "১১"), ("5", "৫")], 0,
-  "A water polo team has 7 players.", "ৱাটাৰ প'ল' দলত ৭ জন খেলুৱৈ থাকে।")
+  [("7", "7"), ("6", "6"), ("11", "11"), ("5", "5")], 0,
+  "A water polo team has 7 players.", "ৱাটাৰ প'ল' দলত 7 জন খেলুৱৈ থাকে।")
 P("The Olympic Games are held once in how many years?",
   "The FIFA World Cup is held once in how many years?", "ফিফা বিশ্বকাপ কিমান বছৰৰ মূৰে মূৰে অনুষ্ঠিত হয়?",
-  [("4", "৪"), ("2", "২"), ("3", "৩"), ("5", "৫")], 0,
+  [("4", "4"), ("2", "2"), ("3", "3"), ("5", "5")], 0,
   "The FIFA World Cup is held every four years.", "ফিফা বিশ্বকাপ প্ৰতি চাৰি বছৰৰ মূৰে অনুষ্ঠিত হয়।")
 P("Who is known as the 'Missile Man of India'?",
   "Who is known as the 'Father of the Indian Space Programme'?", "ভাৰতীয় মহাকাশ কাৰ্যসূচীৰ 'পিতৃ' কাক জনা যায়?",
@@ -516,33 +516,33 @@ P("In which sport is the Davis Cup played?",
   "The Thomas Cup is a men's badminton team event.", "থমাছ কাপ পুৰুষৰ বেডমিণ্টন দলীয় ইভেণ্ট।")
 P("Independence Day of India is celebrated on —",
   "On which date did India adopt its Constitution?", "ভাৰতে কোন তাৰিখে সংবিধান গ্ৰহণ কৰিছিল?",
-  [("26 November 1949", "২৬ নৱেম্বৰ ১৯৪৯"), ("26 January 1950", "২৬ জানুৱাৰী ১৯৫০"), ("15 August 1947", "১৫ আগষ্ট ১৯৪৭"), ("2 October 1950", "২ অক্টোবৰ ১৯৫০")], 0,
-  "India adopted its Constitution on 26 November 1949.", "ভাৰতে ২৬ নৱেম্বৰ ১৯৪৯ তাৰিখে সংবিধান গ্ৰহণ কৰিছিল।")
+  [("26 November 1949", "26 নৱেম্বৰ 1949"), ("26 January 1950", "26 জানুৱাৰী 1950"), ("15 August 1947", "15 আগষ্ট 1947"), ("2 October 1950", "2 অক্টোবৰ 1950")], 0,
+  "India adopted its Constitution on 26 November 1949.", "ভাৰতে 26 নৱেম্বৰ 1949 তাৰিখে সংবিধান গ্ৰহণ কৰিছিল।")
 P("World Water Day is observed on which date?",
   "World Ozone Day is observed on which date?", "বিশ্ব অ'জন দিৱস কোন তাৰিখে পালন কৰা হয়?",
-  [("16 September", "১৬ ছেপ্তেম্বৰ"), ("22 March", "২২ মাৰ্চ"), ("5 June", "৫ জুন"), ("1 December", "১ ডিচেম্বৰ")], 0,
-  "World Ozone Day is observed on 16 September.", "বিশ্ব অ'জন দিৱস ১৬ ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।")
+  [("16 September", "16 ছেপ্তেম্বৰ"), ("22 March", "22 মাৰ্চ"), ("5 June", "5 জুন"), ("1 December", "1 ডিচেম্বৰ")], 0,
+  "World Ozone Day is observed on 16 September.", "বিশ্ব অ'জন দিৱস 16 ছেপ্তেম্বৰ তাৰিখে পালন কৰা হয়।")
 P("International Women's Day is observed on —",
   "International Labour Day is observed on —", "আন্তৰ্জাতিক শ্ৰমিক দিৱস কেতিয়া পালন কৰা হয় —",
-  [("1 May", "১ মে"), ("8 March", "৮ মাৰ্চ"), ("5 June", "৫ জুন"), ("21 June", "২১ জুন")], 0,
-  "International Labour Day is observed on 1 May.", "আন্তৰ্জাতিক শ্ৰমিক দিৱস ১ মে তাৰিখে পালন কৰা হয়।")
+  [("1 May", "1 মে"), ("8 March", "8 মাৰ্চ"), ("5 June", "5 জুন"), ("21 June", "21 জুন")], 0,
+  "International Labour Day is observed on 1 May.", "আন্তৰ্জাতিক শ্ৰমিক দিৱস 1 মে তাৰিখে পালন কৰা হয়।")
 P("World Teachers' Day is observed on —",
   "National Education Day in India is observed on —", "ভাৰতত ৰাষ্ট্ৰীয় শিক্ষা দিৱস কেতিয়া পালন কৰা হয় —",
-  [("11 November", "১১ নৱেম্বৰ"), ("5 October", "৫ অক্টোবৰ"), ("5 September", "৫ ছেপ্তেম্বৰ"), ("15 January", "১৫ জানুৱাৰী")], 0,
-  "National Education Day is observed on 11 November.", "ৰাষ্ট্ৰীয় শিক্ষা দিৱস ১১ নৱেম্বৰ তাৰিখে পালন কৰা হয়।")
+  [("11 November", "11 নৱেম্বৰ"), ("5 October", "5 অক্টোবৰ"), ("5 September", "5 ছেপ্তেম্বৰ"), ("15 January", "15 জানুৱাৰী")], 0,
+  "National Education Day is observed on 11 November.", "ৰাষ্ট্ৰীয় শিক্ষা দিৱস 11 নৱেম্বৰ তাৰিখে পালন কৰা হয়।")
 P("Children's Day in India is celebrated on —",
   "National Youth Day in India is celebrated on —", "ভাৰতত ৰাষ্ট্ৰীয় যুৱ দিৱস কেতিয়া পালন কৰা হয় —",
-  [("12 January", "১২ জানুৱাৰী"), ("14 November", "১৪ নৱেম্বৰ"), ("2 October", "২ অক্টোবৰ"), ("15 August", "১৫ আগষ্ট")], 0,
-  "National Youth Day is celebrated on 12 January.", "ৰাষ্ট্ৰীয় যুৱ দিৱস ১২ জানুৱাৰী তাৰিখে পালন কৰা হয়।")
+  [("12 January", "12 জানুৱাৰী"), ("14 November", "14 নৱেম্বৰ"), ("2 October", "2 অক্টোবৰ"), ("15 August", "15 আগষ্ট")], 0,
+  "National Youth Day is celebrated on 12 January.", "ৰাষ্ট্ৰীয় যুৱ দিৱস 12 জানুৱাৰী তাৰিখে পালন কৰা হয়।")
 P("World AIDS Day is observed on —",
   "World Cancer Day is observed on —", "বিশ্ব কৰ্কট ৰোগ দিৱস কেতিয়া পালন কৰা হয় —",
-  [("4 February", "৪ ফেব্ৰুৱাৰী"), ("1 December", "১ ডিচেম্বৰ"), ("7 April", "৭ এপ্ৰিল"), ("5 June", "৫ জুন")], 0,
-  "World Cancer Day is observed on 4 February.", "বিশ্ব কৰ্কট ৰোগ দিৱস ৪ ফেব্ৰুৱাৰী তাৰিখে পালন কৰা হয়।")
+  [("4 February", "4 ফেব্ৰুৱাৰী"), ("1 December", "1 ডিচেম্বৰ"), ("7 April", "7 এপ্ৰিল"), ("5 June", "5 জুন")], 0,
+  "World Cancer Day is observed on 4 February.", "বিশ্ব কৰ্কট ৰোগ দিৱস 4 ফেব্ৰুৱাৰী তাৰিখে পালন কৰা হয়।")
 P("Gandhi Jayanti is celebrated on —",
   "National Sports Day in India is observed on —", "ভাৰতত ৰাষ্ট্ৰীয় ক্ৰীড়া দিৱস কেতিয়া পালন কৰা হয় —",
-  [("29 August", "২৯ আগষ্ট"), ("2 October", "২ অক্টোবৰ"), ("14 November", "১৪ নৱেম্বৰ"), ("15 January", "১৫ জানুৱাৰী")], 0,
-  "National Sports Day is observed on 29 August, Dhyan Chand's birthday.", "ৰাষ্ট্ৰীয় ক্ৰীড়া দিৱস ২৯ আগষ্ট, ধ্যানচাঁদৰ জন্মদিনত পালন কৰা হয়।")
+  [("29 August", "29 আগষ্ট"), ("2 October", "2 অক্টোবৰ"), ("14 November", "14 নৱেম্বৰ"), ("15 January", "15 জানুৱাৰী")], 0,
+  "National Sports Day is observed on 29 August, Dhyan Chand's birthday.", "ৰাষ্ট্ৰীয় ক্ৰীড়া দিৱস 29 আগষ্ট, ধ্যানচাঁদৰ জন্মদিনত পালন কৰা হয়।")
 P("World Tourism Day is observed on —",
   "World Heritage Day is observed on —", "বিশ্ব ঐতিহ্য দিৱস কেতিয়া পালন কৰা হয় —",
-  [("18 April", "১৮ এপ্ৰিল"), ("27 September", "২৭ ছেপ্তেম্বৰ"), ("5 June", "৫ জুন"), ("21 June", "২১ জুন")], 0,
-  "World Heritage Day is observed on 18 April.", "বিশ্ব ঐতিহ্য দিৱস ১৮ এপ্ৰিল তাৰিখে পালন কৰা হয়।")
+  [("18 April", "18 এপ্ৰিল"), ("27 September", "27 ছেপ্তেম্বৰ"), ("5 June", "5 জুন"), ("21 June", "21 জুন")], 0,
+  "World Heritage Day is observed on 18 April.", "বিশ্ব ঐতিহ্য দিৱস 18 এপ্ৰিল তাৰিখে পালন কৰা হয়।")

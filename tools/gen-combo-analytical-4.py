@@ -235,10 +235,10 @@ SC_OPTIONS = [
 CONDITIONS = [
     ("it rains", "the ground gets wet", "বৰষুণ দিয়ে", "মাটি তিতি যায়"),
     ("the switch is on", "the lamp glows", "স্বিচ অন থাকে", "চাকি জ্বলে"),
-    ("a number is divisible by 4", "it is even", "এটা সংখ্যা ৪ৰে বিভাজ্য", "সেইটো যুগ্ম"),
+    ("a number is divisible by 4", "it is even", "এটা সংখ্যা 4ৰে বিভাজ্য", "সেইটো যুগ্ম"),
     ("a student studies regularly", "the student passes", "এজন ছাত্ৰে নিয়মিত পঢ়ে", "ছাত্ৰজনে পাছ কৰে"),
     ("the door is locked", "the room is safe", "দুৱাৰ বন্ধ থাকে", "কোঠাটো সুৰক্ষিত থাকে"),
-    ("water is heated to 100°C", "it boils", "পানী ১০০°C লৈ গৰম কৰা হয়", "পানী উতলি যায়"),
+    ("water is heated to 100°C", "it boils", "পানী 100°C লৈ গৰম কৰা হয়", "পানী উতলি যায়"),
     ("a person is a doctor", "the person has a medical degree", "এজন ব্যক্তি চিকিৎসক", "ব্যক্তিজনৰ চিকিৎসা ডিগ্ৰী আছে"),
     ("the train is late", "the meeting is delayed", "ৰে'ল পলম হয়", "সভা পলম হয়"),
     ("a plant gets sunlight", "it grows", "এটা উদ্ভিদে সূৰ্যৰ পোহৰ পায়", "সেইটো বাঢ়ে"),
@@ -564,7 +564,7 @@ def ord_en(n):
 
 
 def ord_as(n):
-    return {1: "১ম", 2: "২য়", 3: "৩য়", 4: "৪ৰ্থ", 5: "৫ম", 6: "৬ষ্ঠ"}[n]
+    return {1: "1ম", 2: "2য়", 3: "3য়", 4: "4ৰ্থ", 5: "5ম", 6: "6ষ্ঠ"}[n]
 
 
 def clue_true(c, perm):
@@ -911,7 +911,7 @@ def puzzle_explanation(kind, order, answer, ask):
         answer_as = f"সেয়ে {answer} আটাইতকৈ {('ডাঙৰ' if ask == 'oldest' else 'সৰু')}।"
     else:
         order_line_en = f"The only order from floor 1 to floor 5 is {order_en}."
-        order_line_as = f"একমাত্ৰ ক্ৰম ১ম মজিয়াৰ পৰা ৫ম মজিয়ালৈ {order_en}।"
+        order_line_as = f"একমাত্ৰ ক্ৰম 1ম মজিয়াৰ পৰা 5ম মজিয়ালৈ {order_en}।"
         if ask == "top":
             answer_en = f"Therefore {answer} lives on the top floor."
             answer_as = f"সেয়ে আটাইতকৈ ওপৰৰ মজিয়াত {answer} থাকে।"
@@ -1057,7 +1057,7 @@ def gen_arithmetic():
                 q_en = f"What is {p}% of {N}?"
                 q_as = f"{as_num(N)} ৰ {as_num(p)}% কিমান?"
                 exp_en = f"{p}% of {N} = {N} x {p}/100 = {ans}."
-                exp_as = f"{as_num(N)} ৰ {as_num(p)}% = {as_num(N)} x {as_num(p)}/১০০ = {as_num(ans)}।"
+                exp_as = f"{as_num(N)} ৰ {as_num(p)}% = {as_num(N)} x {as_num(p)}/100 = {as_num(ans)}।"
                 correct = word_opt(str(ans), as_num(ans))
                 wrongs = [word_opt(str(v), as_num(v)) for v in pick_wrongs(ans, [N*p//10, N*p//1000, N*(p+5)//100, N*(p-5)//100])]
                 params = {"N": N, "p": p}
@@ -1067,7 +1067,7 @@ def gen_arithmetic():
                 q_en = f"A can do a piece of work in {x} days and B can do it in {y} days. Working together, in how many days will they finish it?"
                 q_as = f"A এ এটা কাম {as_num(x)} দিনত আৰু B এ {as_num(y)} দিনত কৰিব পাৰে। একেলগে কাম কৰিলে কিমান দিনত শেষ কৰিব?"
                 exp_en = f"In one day A does 1/{x} and B does 1/{y} of the work. Together they do 1/{x} + 1/{y} = {x+y}/{x*y}, so the time is {x*y}/{x+y} = {ans} days."
-                exp_as = f"এদিনত A এ ১/{as_num(x)} আৰু B এ ১/{as_num(y)} অংশ কৰে। একেলগে ১/{as_num(x)} + ১/{as_num(y)} = {as_num(x+y)}/{as_num(x*y)}, সেয়ে সময় {as_num(x*y)}/{as_num(x+y)} = {as_num(ans)} দিন।"
+                exp_as = f"এদিনত A এ 1/{as_num(x)} আৰু B এ 1/{as_num(y)} অংশ কৰে। একেলগে 1/{as_num(x)} + 1/{as_num(y)} = {as_num(x+y)}/{as_num(x*y)}, সেয়ে সময় {as_num(x*y)}/{as_num(x+y)} = {as_num(ans)} দিন।"
                 correct = word_opt(f"{ans} days", f"{as_num(ans)} দিন")
                 wrongs = [word_opt(f"{v} days", f"{as_num(v)} দিন") for v in pick_wrongs(ans, [x+y, abs(x-y), x, y])]
                 params = {"x": x, "y": y}
@@ -1092,7 +1092,7 @@ def gen_arithmetic():
                 q_en = f"Find the simple interest on Rs {P} at {R}% per annum for {T} years."
                 q_as = f"{as_num(P)} টকাৰ ওপৰত বছৰি {as_num(R)}% হাৰত {as_num(T)} বছৰৰ সৰল সুত নিৰ্ণয় কৰা।"
                 exp_en = f"Simple interest = P x R x T / 100 = {P} x {R} x {T} / 100 = Rs {ans}."
-                exp_as = f"সৰল সুত = P x R x T / ১০০ = {as_num(P)} x {as_num(R)} x {as_num(T)} / ১০০ = {as_num(ans)} টকা।"
+                exp_as = f"সৰল সুত = P x R x T / 100 = {as_num(P)} x {as_num(R)} x {as_num(T)} / 100 = {as_num(ans)} টকা।"
                 correct = word_opt(f"Rs {ans}", f"{as_num(ans)} টকা")
                 wrongs = [word_opt(f"Rs {v}", f"{as_num(v)} টকা") for v in pick_wrongs(ans, [P*R*T//1000, P*R//100, P*T, P*R*T//10])]
                 params = {"P": P, "R": R, "T": T}
@@ -1104,7 +1104,7 @@ def gen_arithmetic():
                 q_en = f"An article bought for Rs {CP} is sold at a profit of {p}%. What is the selling price?"
                 q_as = f"{as_num(CP)} টকাত কিনা এটা বস্তু {as_num(p)}% লাভত বিক্ৰী কৰা হয়। বিক্ৰী মূল্য কিমান?"
                 exp_en = f"Selling price = cost price x (100 + profit%)/100 = {CP} x {100+p}/100 = Rs {ans}."
-                exp_as = f"বিক্ৰী মূল্য = ক্ৰয় মূল্য x (১০০ + লাভ%)/১০০ = {as_num(CP)} x {as_num(100+p)}/১০০ = {as_num(ans)} টকা।"
+                exp_as = f"বিক্ৰী মূল্য = ক্ৰয় মূল্য x (100 + লাভ%)/100 = {as_num(CP)} x {as_num(100+p)}/100 = {as_num(ans)} টকা।"
                 correct = word_opt(f"Rs {ans}", f"{as_num(ans)} টকা")
                 wrongs = [word_opt(f"Rs {v}", f"{as_num(v)} টকা") for v in pick_wrongs(ans, [CP*(100-p)//100, CP+p, CP*(100+p)//100+10, CP*(100+p)//100-10])]
                 params = {"CP": CP, "p": p}

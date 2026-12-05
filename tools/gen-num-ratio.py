@@ -113,10 +113,10 @@ for a, b, c, T in [(3, 4, 5, 450), (2, 3, 4, 450), (5, 6, 7, 975), (4, 5, 6, 720
     unit = 1 * a + 0.5 * b + 0.25 * c
     x = T / unit
     add(f"A bag contains 1-rupee, 50-paise and 25-paise coins in the ratio {a} : {b} : {c}. If the total value is {T}, find the number of 1-rupee coins.",
-        f"এটা মোনাত ১ টকা, ৫০ পইচা আৰু ২৫ পইচাৰ মুদ্ৰা {as_num(a)} : {as_num(b)} : {as_num(c)} অনুপাতত আছে। মুঠ মূল্য {as_num(T)} হ'লে ১ টকাৰ মুদ্ৰাৰ সংখ্যা নিৰ্ণয় কৰা।",
+        f"এটা মোনাত 1 টকা, 50 পইচা আৰু 25 পইচাৰ মুদ্ৰা {as_num(a)} : {as_num(b)} : {as_num(c)} অনুপাতত আছে। মুঠ মূল্য {as_num(T)} হ'লে 1 টকাৰ মুদ্ৰাৰ সংখ্যা নিৰ্ণয় কৰা।",
         int(a * x), [int(b * x), int(c * x), int(x), int(a * x + b * x)],
         f"Value ratio = {a} : {b/2} : {c/4}; total parts = {unit}; 1-rupee coins = {int(a*x)}.",
-        f"মূল্যৰ অনুপাত = {as_num(a)} : {as_num(b/2)} : {as_num(c/4)}; ১ টকাৰ মুদ্ৰা = {as_num(int(a*x))}।")
+        f"মূল্যৰ অনুপাত = {as_num(a)} : {as_num(b/2)} : {as_num(c/4)}; 1 টকাৰ মুদ্ৰা = {as_num(int(a*x))}।")
 
 # 12. which is in proportion
 for good, bad1, bad2 in [("3 : 4 = 9 : 12", "2 : 3 = 5 : 7", "4 : 5 = 8 : 11"),
@@ -215,10 +215,10 @@ for a, b, c, T in [(6, 5, 4, 950), (3, 5, 7, 725), (2, 5, 6, 600), (7, 4, 3, 975
     unit = 1 * a + 0.5 * b + 0.25 * c
     x = T / unit
     add(f"A bag contains 1-rupee, 50-paise and 25-paise coins in the ratio {a} : {b} : {c}. If the total value is {T}, find the number of 1-rupee coins.",
-        f"এটা মোনাত ১ টকা, ৫০ পইচা আৰু ২৫ পইচাৰ মুদ্ৰা {as_num(a)} : {as_num(b)} : {as_num(c)} অনুপাতত আছে। মুঠ মূল্য {as_num(T)} হ'লে ১ টকাৰ মুদ্ৰাৰ সংখ্যা নিৰ্ণয় কৰা।",
+        f"এটা মোনাত 1 টকা, 50 পইচা আৰু 25 পইচাৰ মুদ্ৰা {as_num(a)} : {as_num(b)} : {as_num(c)} অনুপাতত আছে। মুঠ মূল্য {as_num(T)} হ'লে 1 টকাৰ মুদ্ৰাৰ সংখ্যা নিৰ্ণয় কৰা।",
         int(a * x), [int(b * x), int(c * x), int(x), int(a * x + b * x)],
         f"1-rupee coins = {int(a*x)}.",
-        f"১ টকাৰ মুদ্ৰা = {as_num(int(a*x))}।")
+        f"1 টকাৰ মুদ্ৰা = {as_num(int(a*x))}।")
 
 for good, bad1, bad2 in [("4 : 5 = 12 : 15", "3 : 7 = 6 : 13", "5 : 8 = 10 : 17"),
                           ("6 : 11 = 18 : 33", "4 : 9 = 8 : 19", "7 : 10 = 14 : 21"),

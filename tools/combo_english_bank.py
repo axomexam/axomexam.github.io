@@ -9,7 +9,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data", "exams", "assam-police-combo", "general-english", "grammar")
 VERIFY = os.path.join(ROOT, "tools", "verification")
 
-AS_DIGITS = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
+AS_DIGITS = str.maketrans("0123456789", "0123456789")
 
 _SLOTS = []
 for _start in (0, 2, 1, 3, 2, 0, 3, 1):

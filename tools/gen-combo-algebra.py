@@ -79,7 +79,7 @@ for S, D in [(184, 36), (250, 48), (312, 76), (425, 85), (560, 120), (690, 150)]
     put(f"The sum of two numbers is {S} and their difference is {D}. Find the larger number.",
         f"দুটা সংখ্যাৰ যোগফল {S} আৰু পাৰ্থক্য {D}। ডাঙৰ সংখ্যাটো নিৰ্ণয় কৰা।",
         v, ("alg_two_var_sum", [S, D]),
-        f"Larger = ({S} + {D}) / 2 = {num_str(v)}.", f"ডাঙৰ = ({S} + {D}) / ২ = {num_str(v)}।")
+        f"Larger = ({S} + {D}) / 2 = {num_str(v)}.", f"ডাঙৰ = ({S} + {D}) / 2 = {num_str(v)}।")
 
 # 7. a^2 + b^2 from sum and product
 for s, p in [(17, 60), (23, 120), (29, 180), (31, 220), (37, 300), (41, 360)]:
@@ -87,7 +87,7 @@ for s, p in [(17, 60), (23, 120), (29, 180), (31, 220), (37, 300), (41, 360)]:
     put(f"If a + b = {s} and ab = {p}, find a² + b².", f"যদি a + b = {s} আৰু ab = {p}, তেন্তে a² + b² নিৰ্ণয় কৰা।",
         v, ("alg_substitute", [s, p]),
         f"a² + b² = (a+b)² - 2ab = {s}² - 2x{p} = {v}.",
-        f"a² + b² = (a+b)² - ২ab = {s}² - ২x{p} = {v}।")
+        f"a² + b² = (a+b)² - 2ab = {s}² - 2x{p} = {v}।")
 
 # 8. a^2 - b^2 from sum and difference
 for s, d in [(35, 11), (48, 17), (64, 23), (75, 28), (92, 37), (110, 45)]:
@@ -127,14 +127,14 @@ for p, v0 in [(18, 270), (24, 312), (36, 468), (45, 540), (55, 715), (65, 845)]:
     v = Fraction(v0 * 100, p)
     put(f"If {p}% of x is {v0}, find x.", f"যদি x ৰ {p}% = {v0}, তেন্তে x নিৰ্ণয় কৰা।",
         v, ("alg_percent", [p, v0]),
-        f"x = {v0} x 100 / {p} = {num_str(v)}.", f"x = {v0} x ১০০ / {p} = {num_str(v)}।")
+        f"x = {v0} x 100 / {p} = {num_str(v)}.", f"x = {v0} x 100 / {p} = {num_str(v)}।")
 
 # 13. Average and sum
 for A in [46, 58, 67, 83, 95, 112]:
     v = 5 * A
-    put(f"The average of 5 numbers is {A}. Find their sum.", f"৫টা সংখ্যাৰ গড় {A}। সিহঁতৰ যোগফল নিৰ্ণয় কৰা।",
+    put(f"The average of 5 numbers is {A}. Find their sum.", f"5টা সংখ্যাৰ গড় {A}। সিহঁতৰ যোগফল নিৰ্ণয় কৰা।",
         v, ("alg_avg", [A]),
-        f"Sum = 5 x {A} = {v}.", f"যোগফল = ৫ x {A} = {v}।")
+        f"Sum = 5 x {A} = {v}.", f"যোগফল = 5 x {A} = {v}।")
 
 # 14. nth term of an AP
 for a, d, n in [(12, 7, 25), (18, 11, 30), (25, 9, 40), (31, 13, 35), (44, 17, 28), (57, 21, 33)]:
@@ -142,7 +142,7 @@ for a, d, n in [(12, 7, 25), (18, 11, 30), (25, 9, 40), (31, 13, 35), (44, 17, 2
     put(f"Find the {n}th term of the arithmetic sequence with first term {a} and common difference {d}.",
         f"প্ৰথম পদ {a} আৰু সাধাৰণ পাৰ্থক্য {d} থকা সমান্তৰ প্ৰগতিতৰ {n}তম পদ নিৰ্ণয় কৰা।",
         v, ("alg_sequence", [a, d, n]),
-        f"a_n = {a} + ({n}-1)x{d} = {v}.", f"a_n = {a} + ({n}-১)x{d} = {v}।")
+        f"a_n = {a} + ({n}-1)x{d} = {v}.", f"a_n = {a} + ({n}-1)x{d} = {v}।")
 
 # 15. Sum of an AP
 for a, d, n in [(7, 6, 25), (11, 9, 30), (15, 12, 20), (21, 15, 24), (9, 7, 35), (13, 11, 28)]:
@@ -151,7 +151,7 @@ for a, d, n in [(7, 6, 25), (11, 9, 30), (15, 12, 20), (21, 15, 24), (9, 7, 35),
         f"প্ৰথম পদ {a} আৰু সাধাৰণ পাৰ্থক্য {d} থকা সমান্তৰ প্ৰগতিতৰ প্ৰথম {n} টা পদৰ যোগফল নিৰ্ণয় কৰা।",
         v, ("alg_sum_sequence", [a, d, n]),
         f"S_n = {n}/2 x (2x{a} + ({n}-1)x{d}) = {num_str(v)}.",
-        f"S_n = {n}/২ x (২x{a} + ({n}-১)x{d}) = {num_str(v)}।")
+        f"S_n = {n}/2 x (2x{a} + ({n}-1)x{d}) = {num_str(v)}।")
 
 # Data Interpretation tables
 TABLES = [
@@ -183,7 +183,7 @@ for vals in TABLES:
     put(f"The table shows the number of books sold from Monday to Friday: {table(vals)}. Find the average number sold per day.",
         f"তালিকাত সোমবাৰৰ পৰা শুক্ৰবাৰলৈ বিক্ৰী হোৱা কিতাপৰ সংখ্যা দিয়া আছে: {table(vals)}। প্ৰতিদিনে বিক্ৰী হোৱা কিতাপৰ গড় নিৰ্ণয় কৰা।",
         v, ("di_average", vals),
-        f"Average = {sum(vals)} / 5 = {num_str(v)}.", f"গড় = {sum(vals)} / ৫ = {num_str(v)}।")
+        f"Average = {sum(vals)} / 5 = {num_str(v)}.", f"গড় = {sum(vals)} / 5 = {num_str(v)}।")
 
 # 18. Percentage on Tuesday
 for vals in TABLES:
@@ -192,7 +192,7 @@ for vals in TABLES:
         f"তালিকাত সোমবাৰৰ পৰা শুক্ৰবাৰলৈ বিক্ৰী হোৱা কিতাপৰ সংখ্যা দিয়া আছে: {table(vals)}। মুঠ বিক্ৰীৰ কিমান শতাংশ মঙ্গলবাৰে হৈছিল?",
         v, ("di_percent", vals),
         f"Tuesday = {vals[1]}; total = {sum(vals)}; percentage = {vals[1]}/{sum(vals)} x 100 = {num_str(v)}%.",
-        f"মঙ্গলবাৰ = {vals[1]}; মুঠ = {sum(vals)}; শতাংশ = {vals[1]}/{sum(vals)} x ১০০ = {num_str(v)}%।", pct=True)
+        f"মঙ্গলবাৰ = {vals[1]}; মুঠ = {sum(vals)}; শতাংশ = {vals[1]}/{sum(vals)} x 100 = {num_str(v)}%।", pct=True)
 
 # 19. Ratio Monday to Friday
 for vals in TABLES:

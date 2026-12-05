@@ -47,9 +47,9 @@ add("chemistry-141",
 add("chemistry-142",
   "The maximum number of electrons that the second shell can hold is",
   "দ্বিতীয় কক্ষে ধাৰণ কৰিব পৰা সৰ্বোচ্চ ইলেক্ট্ৰন সংখ্যা",
-  [["8", "৮"], ["2", "২"], ["18", "১৮"], ["32", "৩২"]], 0,
+  [["8", "8"], ["2", "2"], ["18", "18"], ["32", "32"]], 0,
   "The capacity of a shell is 2n squared, so the second shell holds 2 times 4, that is 8 electrons. Eighteen belongs to the third shell and thirty-two to the fourth.",
-  "কক্ষৰ ধাৰণ ক্ষমতা ২n বৰ্গ, সেয়ে দ্বিতীয় কক্ষত ২ গুণ ৪, অৰ্থাৎ ৮ ইলেক্ট্ৰন। ১৮ তৃতীয় কক্ষৰ আৰু ৩২ চতুৰ্থৰ।");
+  "কক্ষৰ ধাৰণ ক্ষমতা 2n বৰ্গ, সেয়ে দ্বিতীয় কক্ষত 2 গুণ 4, অৰ্থাৎ 8 ইলেক্ট্ৰন। 18 তৃতীয় কক্ষৰ আৰু 32 চতুৰ্থৰ।");
 
 add("chemistry-143",
   "Isotopes of an element differ in the number of",
@@ -68,7 +68,7 @@ add("chemistry-144",
 add("chemistry-145",
   "The number of electrons in the outermost shell of chlorine, atomic number seventeen, is",
   "ক্লৰিনৰ, পাৰমাণৱিক সংখ্যা সোতৰ, বহিঃস্ত কক্ষত ইলেক্ট্ৰন সংখ্যা",
-  [["7", "৭"], ["1", "১"], ["8", "৮"], ["17", "১৭"]], 0,
+  [["7", "7"], ["1", "1"], ["8", "8"], ["17", "17"]], 0,
   "Chlorine fills two in the first shell and eight in the second, leaving seven in the third. Seven outer electrons give it a valency of one.",
   "ক্লৰিনে প্ৰথম কক্ষত দুটা, দ্বিতীয়ত আঠটা ভৰে, তৃতীয়ত সাতটা ৰয়। সাতটা বহিঃস্ত ইলেক্ট্ৰনে ইয়াক এক যোজ্যতা দিয়ে।");
 
@@ -81,17 +81,17 @@ add("chemistry-146",
 
 add("chemistry-147",
   "The number of moles in 36 g of water is",
-  "৩৬ গ্ৰাম পানীত মৌল সংখ্যা",
-  [["2", "২"], ["1", "১"], ["18", "১৮"], ["0.5", "০.৫"]], 0,
+  "36 গ্ৰাম পানীত মৌল সংখ্যা",
+  [["2", "2"], ["1", "1"], ["18", "18"], ["0.5", "0.5"]], 0,
   "The molar mass of water is 18 g, so 36 g holds 36 divided by 18, that is two moles.",
-  "পানীৰ মৌলাৰ ভৰ ১৮ গ্ৰাম, সেয়ে ৩৬ গ্ৰামত ৩৬ ভাগ ১৮, অৰ্থাৎ দুটা মৌল।");
+  "পানীৰ মৌলাৰ ভৰ 18 গ্ৰাম, সেয়ে 36 গ্ৰামত 36 ভাগ 18, অৰ্থাৎ দুটা মৌল।");
 
 add("chemistry-148",
   "The volume occupied by one mole of any gas at standard temperature and pressure is about",
   "প্ৰামাণ্য উষ্ণতা আৰু চাপত যিকোনো গেছেৰ এক মৌলে ধাৰণ কৰা আয়তন প্ৰায়",
-  [["22.4 litre", "২২.৪ লিটাৰ"], ["11.2 litre", "১১.২ লিটাৰ"], ["44.8 litre", "৪৪.৮ লিটাৰ"], ["1 litre", "১ লিটাৰ"]], 0,
+  [["22.4 litre", "22.4 লিটাৰ"], ["11.2 litre", "11.2 লিটাৰ"], ["44.8 litre", "44.8 লিটাৰ"], ["1 litre", "1 লিটাৰ"]], 0,
   "Avogadro's law gives 22.4 litre for one mole of any gas at standard conditions, whatever the gas.",
-  "অ্যাভোগাড্ৰৰ নিয়মে প্ৰামাণ্য অৱস্থাত যিকোনো গেছেৰ এক মৌললৈ ২২.৪ লিটাৰ দিয়ে।");
+  "অ্যাভোগাড্ৰৰ নিয়মে প্ৰামাণ্য অৱস্থাত যিকোনো গেছেৰ এক মৌললৈ 22.4 লিটাৰ দিয়ে।");
 
 add("chemistry-149",
   "An orbital can hold a maximum of",
@@ -102,15 +102,15 @@ add("chemistry-149",
 
 add("chemistry-150",
   "The element with electron configuration 2, 8, 8, 1 belongs to",
-  "ইলেক্ট্ৰন বিন্যাস ২, ৮, ৮, ১ থকা মৌলিকটো কি শ্ৰেণীত পৰে",
+  "ইলেক্ট্ৰন বিন্যাস 2, 8, 8, 1 থকা মৌলিকটো কি শ্ৰেণীত পৰে",
   [["the fourth period", "চতুৰ্থ পিৰিয়ড"], ["the first period", "প্ৰথম পিৰিয়ড"], ["the third period", "তৃতীয় পিৰিয়ড"], ["the second period", "দ্বিতীয় পিৰিয়ড"]], 0,
   "Four shells are occupied, so the element sits in the fourth period, and the single outer electron marks it as an alkali metal.",
   "চাৰিটা কক্ষ ভৰা হৈছে, সেয়ে মৌলিকটো চতুৰ্থ পিৰিয়ডত, আৰু এটা বহিঃস্ত ইলেক্ট্ৰনে ইয়াক ক্ষাৰ ধাতু বুলি চিনায়।");
 
 add("chemistry-151",
   "The valency of an element with electron configuration 2, 6 is",
-  "ইলেক্ট্ৰন বিন্যাস ২, ৬ থকা মৌলিকৰ যোজ্যতা",
-  [["2", "২"], ["6", "৬"], ["8", "৮"], ["4", "৪"]], 0,
+  "ইলেক্ট্ৰন বিন্যাস 2, 6 থকা মৌলিকৰ যোজ্যতা",
+  [["2", "2"], ["6", "6"], ["8", "8"], ["4", "4"]], 0,
   "Six outer electrons need two more to complete the octet, so the valency is two.",
   "ছয় বহিঃস্ত ইলেক্ট্ৰনে অক্টেট পূৰ্ণ কৰিবলৈ আৰু দুটা বিচাৰে, সেয়ে যোজ্যতা দুই।");
 
@@ -138,7 +138,7 @@ add("chemistry-154",
 add("chemistry-155",
   "The number of electrons in the sodium ion formed when sodium loses one electron is",
   "ছডিয়ামে এটা ইলেক্ট্ৰন হেৰুৱাই গঠন কৰা আয়নত ইলেক্ট্ৰন সংখ্যা",
-  [["10", "১০"], ["11", "১১"], ["12", "১২"], ["23", "২৩"]], 0,
+  [["10", "10"], ["11", "11"], ["12", "12"], ["23", "23"]], 0,
   "A sodium atom has eleven electrons and loses one to become the positive ion, leaving ten.",
   "ছডিয়াম পৰমাণুত এঘাৰটা ইলেক্ট্ৰন থাকে আৰু এটা হেৰাই ধনাত্মক আয়ন হয়, দহটা ৰয়।");
 
@@ -151,10 +151,10 @@ add("chemistry-156",
 
 add("chemistry-157",
   "The formula mass of sodium chloride is 58.5. The number of moles in 117 g of it is",
-  "ছডিয়াম ক্লৰাইডৰ সূত্ৰ ভৰ ৫৮.৫। ১১৭ গ্ৰামত মৌল সংখ্যা",
-  [["2", "২"], ["1", "১"], ["0.5", "০.৫"], ["4", "৪"]], 0,
+  "ছডিয়াম ক্লৰাইডৰ সূত্ৰ ভৰ 58.5। 117 গ্ৰামত মৌল সংখ্যা",
+  [["2", "2"], ["1", "1"], ["0.5", "0.5"], ["4", "4"]], 0,
   "Dividing 117 by 58.5 gives exactly two moles.",
-  "১১৭ ক ৫৮.৫ ৰে ভাগ দিলে ঠিক দুটা মৌল পোৱা যায়।");
+  "117 ক 58.5 ৰে ভাগ দিলে ঠিক দুটা মৌল পোৱা যায়।");
 
 /* ================= periodic-table ================= */
 useLeaf("periodic-table");
@@ -169,14 +169,14 @@ add("chemistry-158",
 add("chemistry-159",
   "The number of periods in the modern periodic table is",
   "আধুনিক পিৰিয়ডিক তালিকাত পিৰিয়ডৰ সংখ্যা",
-  [["7", "৭"], ["8", "৮"], ["18", "১৮"], ["9", "৯"]], 0,
+  [["7", "7"], ["8", "8"], ["18", "18"], ["9", "9"]], 0,
   "There are seven periods, matching the seven shells that are filled in the known elements.",
   "সাতটা পিৰিয়ড আছে, যি জনা মৌলিকত ভৰা সাতটা কক্ষৰ সৈতে মিলে।");
 
 add("chemistry-160",
   "The number of groups in the modern periodic table is",
   "আধুনিক পিৰিয়ডিক তালিকাত শ্ৰেণীৰ সংখ্যা",
-  [["18", "১৮"], ["7", "৭"], ["8", "৮"], ["16", "১৬"]], 0,
+  [["18", "18"], ["7", "7"], ["8", "8"], ["16", "16"]], 0,
   "The table has eighteen vertical groups, of which eight are the main groups.",
   "তালিকাত আঠাৰটা উল্লম্ব শ্ৰেণী আছে, যাৰ আঠটা মুখ্য শ্ৰেণী।");
 
@@ -295,7 +295,7 @@ add("chemistry-176",
 add("chemistry-177",
   "The number of elements in the first period is",
   "প্ৰথম পিৰিয়ডত মৌলিকৰ সংখ্যা",
-  [["2", "২"], ["8", "৮"], ["1", "১"], ["18", "১৮"]], 0,
+  [["2", "2"], ["8", "8"], ["1", "1"], ["18", "18"]], 0,
   "Only hydrogen and helium fill the single shell of the first period, so there are two.",
   "কেৱল হাইড্ৰজেন আৰু হিলিয়ামে প্ৰথম পিৰিয়ডৰ এক কক্ষ ভৰে, সেয়ে দুটা।");
 
@@ -333,7 +333,7 @@ add("chemistry-181",
 add("chemistry-182",
   "The number of covalent bonds in a molecule of methane is",
   "মিথেন অণুত সমযোজী বন্ধনৰ সংখ্যা",
-  [["4", "৪"], ["2", "২"], ["3", "৩"], ["1", "১"]], 0,
+  [["4", "4"], ["2", "2"], ["3", "3"], ["1", "1"]], 0,
   "Carbon has four valency electrons and each hydrogen shares one, so four single bonds form a tetrahedron.",
   "কাৰ্বনৰ চাৰিটা যোজ্য ইলেক্ট্ৰন আৰু প্ৰতিটো হাইড্ৰজেনে এটা ভাগ কৰে, সেয়ে চাৰিটা একক বন্ধনে চতুস্তলক গঠন কৰে।");
 
@@ -389,7 +389,7 @@ add("chemistry-189",
 add("chemistry-190",
   "The valency of magnesium in magnesium chloride is",
   "মেগ্নেছিয়াম ক্লৰাইডত মেগ্নেছিয়ামৰ যোজ্যতা",
-  [["2", "২"], ["1", "১"], ["3", "৩"], ["4", "৪"]], 0,
+  [["2", "2"], ["1", "1"], ["3", "3"], ["4", "4"]], 0,
   "Magnesium has two outer electrons and gives both away, so it pairs with two chloride ions.",
   "মেগ্নেছিয়ামৰ দুটা বহিঃস্ত ইলেক্ট্ৰন আৰু দুয়োটা এৰি দিয়ে, সেয়ে ই দুটা ক্লৰাইড আয়নৰ সৈতে যোৰ বান্ধে।");
 
@@ -410,9 +410,9 @@ add("chemistry-192",
 add("chemistry-193",
   "The bond angle in a molecule of water is about",
   "পানী অণুত বন্ধন কোণ প্ৰায়",
-  [["104.5 degrees", "১০৪.৫ ডিগ্ৰী"], ["180 degrees", "১৮০ ডিগ্ৰী"], ["120 degrees", "১২০ ডিগ্ৰী"], ["90 degrees", "৯০ ডিগ্ৰী"]], 0,
+  [["104.5 degrees", "104.5 ডিগ্ৰী"], ["180 degrees", "180 ডিগ্ৰী"], ["120 degrees", "120 ডিগ্ৰী"], ["90 degrees", "90 ডিগ্ৰী"]], 0,
   "Two lone pairs on oxygen squeeze the two bonds closer than the tetrahedral angle. A linear 180 degrees would need no lone pairs.",
-  "অক্সিজেনৰ দুটা নিঃসংগ যোৰে দুটা বন্ধন চতুস্তলক কোণতকৈ ওচৰলৈ টানে। ৰৈখিক ১৮০ ডিগ্ৰীলৈ নিঃসংগ যোৰ নাথাকিব লাগে।");
+  "অক্সিজেনৰ দুটা নিঃসংগ যোৰে দুটা বন্ধন চতুস্তলক কোণতকৈ ওচৰলৈ টানে। ৰৈখিক 180 ডিগ্ৰীলৈ নিঃসংগ যোৰ নাথাকিব লাগে।");
 
 add("chemistry-194",
   "A molecule of carbon dioxide contains",
@@ -431,7 +431,7 @@ add("chemistry-195",
 add("chemistry-196",
   "The number of electron pairs shared between two oxygen atoms in an oxygen molecule is",
   "অক্সিজেন অণুত দুটা অক্সিজেন পৰমাণুৰ মাজত ভাগ কৰা ইলেক্ট্ৰন যোৰৰ সংখ্যা",
-  [["2", "২"], ["1", "১"], ["3", "৩"], ["4", "৪"]], 0,
+  [["2", "2"], ["1", "1"], ["3", "3"], ["4", "4"]], 0,
   "Each oxygen atom has six outer electrons and needs two more, so two pairs are shared.",
   "প্ৰতিটো অক্সিজেন পৰমাণুত ছটা বহিঃস্ত ইলেক্ট্ৰন আৰু আৰু দুটা বিচাৰে, সেয়ে দুযোৰ ভাগ হয়।");
 
@@ -480,7 +480,7 @@ add("chemistry-202",
 add("chemistry-203",
   "The number of lone pairs on the oxygen atom in a water molecule is",
   "পানী অণুত অক্সিজেন পৰমাণুত থকা নিঃসংগ যোৰৰ সংখ্যা",
-  [["2", "২"], ["1", "১"], ["3", "৩"], ["0", "০"]], 0,
+  [["2", "2"], ["1", "1"], ["3", "3"], ["0", "0"]], 0,
   "Oxygen has six outer electrons, two used in bonds to hydrogen, leaving two lone pairs. This is why water is bent.",
   "অক্সিজেনৰ ছটা বহিঃস্ত ইলেক্ট্ৰন, যাৰ দুটা বন্ধনত ব্যৱহৃত, বাকী দুটা নিঃসংগ যোৰ। সেয়ে পানী বেঁকা।");
 
@@ -515,7 +515,7 @@ add("chemistry-207",
 add("chemistry-208",
   "The bond order of the carbon to carbon bond in ethene is",
   "ইথিনত কাৰ্বনৰ পৰা কাৰ্বন বন্ধনৰ বন্ধন ক্ৰম",
-  [["2", "২"], ["1", "১"], ["3", "৩"], ["1.5", "১.৫"]], 0,
+  [["2", "2"], ["1", "1"], ["3", "3"], ["1.5", "1.5"]], 0,
   "Ethene is an alkene with a double bond between the two carbons. A bond order of one would make it ethane.",
   "ইথিন এটা এলকিন যাৰ দুটা কাৰ্বনৰ মাজত দ্বৈত বন্ধন। এক হ'লে ইথেন হ'ল হেতেন।");
 
@@ -531,10 +531,10 @@ add("chemistry-209",
 
 add("chemistry-210",
   "The pH of a solution with a hydrogen ion concentration of 0.001 mole per litre is",
-  "হাইড্ৰজেন আয়ন ঘনত্ব প্ৰতি লিটাৰত ০.০০১ মৌল থকা দ্ৰৱৰ pH",
-  [["3", "৩"], ["2", "২"], ["4", "৪"], ["11", "১১"]], 0,
+  "হাইড্ৰজেন আয়ন ঘনত্ব প্ৰতি লিটাৰত 0.001 মৌল থকা দ্ৰৱৰ pH",
+  [["3", "3"], ["2", "2"], ["4", "4"], ["11", "11"]], 0,
   "pH is the negative logarithm of the hydrogen ion concentration, and the logarithm of 0.001 is minus three.",
-  "pH হ'ল হাইড্ৰজেন আয়ন ঘনত্বৰ ঋণাত্মক লগাৰিদম, আৰু ০.০০১ ৰ লগাৰিদম মাইনাছ তিনি।");
+  "pH হ'ল হাইড্ৰজেন আয়ন ঘনত্বৰ ঋণাত্মক লগাৰিদম, আৰু 0.001 ৰ লগাৰিদম মাইনাছ তিনি।");
 
 add("chemistry-211",
   "When an acid reacts with a base, the products are",
@@ -587,7 +587,7 @@ add("chemistry-217",
 
 add("chemistry-218",
   "A solution with a pH of 9 is",
-  "pH ৯ থকা দ্ৰৱ এটা",
+  "pH 9 থকা দ্ৰৱ এটা",
   [["weakly basic", "দুৰ্বল ক্ষাৰীয়"], ["strongly acidic", "প্ৰবল এচিডীয়"], ["neutral", "প্ৰশান্ত"], ["strongly basic", "প্ৰবল ক্ষাৰীয়"]], 0,
   "A pH just above seven is mildly alkaline, so nine is weakly basic.",
   "সাতৰ অলপ ওপৰ pH দুৰ্বল ক্ষাৰীয়, সেয়ে ন দুৰ্বল ক্ষাৰক।");
@@ -623,7 +623,7 @@ add("chemistry-222",
 add("chemistry-223",
   "The pH scale usually ranges from",
   "pH মাপক সাধাৰণতে কিমানৰ পৰা কিমানলৈ",
-  [["0 to 14", "০ ৰ পৰা ১৪ লৈ"], ["1 to 10", "১ ৰ পৰা ১০ লৈ"], ["0 to 7", "০ ৰ পৰা ৭ লৈ"], ["7 to 14", "৭ ৰ পৰা ১৪ লৈ"]], 0,
+  [["0 to 14", "0 ৰ পৰা 14 লৈ"], ["1 to 10", "1 ৰ পৰা 10 লৈ"], ["0 to 7", "0 ৰ পৰা 7 লৈ"], ["7 to 14", "7 ৰ পৰা 14 লৈ"]], 0,
   "The usual scale runs from zero for a strong acid to fourteen for a strong base, with seven neutral.",
   "সাধাৰণ মাপক প্ৰবল এচিডৰ শূন্যৰপৰা প্ৰবল ক্ষাৰকৰ চৈদ্দলৈ, সাত প্ৰশান্ত।");
 
@@ -688,10 +688,10 @@ add("chemistry-231",
 
 add("chemistry-232",
   "The pH of a solution is 7 at 25 degrees Celsius. The solution is",
-  "২৫ ডিগ্ৰী ছেলছিয়াছত দ্ৰৱ এটাৰ pH ৭। দ্ৰৱটো",
+  "25 ডিগ্ৰী ছেলছিয়াছত দ্ৰৱ এটাৰ pH 7। দ্ৰৱটো",
   [["neutral", "প্ৰশান্ত"], ["acidic", "এচিডীয়"], ["basic", "ক্ষাৰীয়"], ["strongly acidic", "প্ৰবল এচিডীয়"]], 0,
   "At 25 degrees the hydrogen and hydroxide ion concentrations are equal at a pH of seven.",
-  "২৫ ডিগ্ৰীত pH সাতত হাইড্ৰজেন আৰু হাইড্ৰক্সাইড আয়ন ঘনত্ব সমান।");
+  "25 ডিগ্ৰীত pH সাতত হাইড্ৰজেন আৰু হাইড্ৰক্সাইড আয়ন ঘনত্ব সমান।");
 
 add("chemistry-233",
   "The gas released when sodium bicarbonate reacts with citric acid is",
@@ -811,9 +811,9 @@ useLeaf("organic-chemistry");
 add("chemistry-249",
   "The hybridisation of each carbon atom in a molecule of ethyne is",
   "ইথাইন অণুত প্ৰতিটো কাৰ্বন পৰমাণুৰ সংকৰণ",
-  [["sp", "sp"], ["sp2", "sp২"], ["sp3", "sp৩"], ["sp3d", "sp৩d"]], 0,
+  [["sp", "sp"], ["sp2", "sp2"], ["sp3", "sp3"], ["sp3d", "sp3d"]], 0,
   "Ethyne has a triple bond and each carbon uses two hybrid orbitals, so the hybridisation is sp. Ethene is sp2 and ethane sp3.",
-  "ইথাইনত তিনি বন্ধন আৰু প্ৰতিটো কাৰ্বনে দুটা সংকৰ অৰ্বিটেল ব্যৱহাৰ কৰে, সেয়ে সংকৰণ sp। ইথিন sp২ আৰু ইথেন sp৩।");
+  "ইথাইনত তিনি বন্ধন আৰু প্ৰতিটো কাৰ্বনে দুটা সংকৰ অৰ্বিটেল ব্যৱহাৰ কৰে, সেয়ে সংকৰণ sp। ইথিন sp2 আৰু ইথেন sp3।");
 
 add("chemistry-250",
   "The IUPAC name of the compound with formula CH3CHO is",
@@ -874,7 +874,7 @@ add("chemistry-257",
 add("chemistry-258",
   "The number of structural isomers of butane is",
   "বিউটেনৰ গাঠনিক সমাণুৰ সংখ্যা",
-  [["2", "২"], ["1", "১"], ["3", "৩"], ["4", "৪"]], 0,
+  [["2", "2"], ["1", "1"], ["3", "3"], ["4", "4"]], 0,
   "Butane has a straight chain and a branched form, so two isomers. Propane has only one structure.",
   "বিউটেনৰ এটা সৰল শৃংখল আৰু এটা শাখাযুক্ত ৰূপ, সেয়ে দুটা সমাণু। প্ৰপেনৰ কেবল এটা গঠন।");
 
@@ -928,7 +928,7 @@ add("chemistry-265",
   "নাইলন কিৰ ঘনীভৱনৰপৰা গঠিত পলিমাৰ",
   [["a diamine and a dicarboxylic acid", "ডাইএমিন আৰু ডাইকাৰ্বক্সিলিক এচিড"], ["two alkenes", "দুটা এলকিন"], ["glucose units", "গ্লুক'জ একক"], ["styrene units", "ষ্টাইৰিন একক"]], 0,
   "Hexamethylenediamine and adipic acid condense with loss of water to give nylon 6,6. Alkenes add rather than condense.",
-  "হেক্সামিথাইলিনডাইএমিন আৰু এডিপিক এচিডে পানী হেৰুৱাই ঘনীভূত হৈ নাইলন ৬,৬ দিয়ে। এলকিনে ঘনীভূত নহয়, যোগ দিয়ে।");
+  "হেক্সামিথাইলিনডাইএমিন আৰু এডিপিক এচিডে পানী হেৰুৱাই ঘনীভূত হৈ নাইলন 6,6 দিয়ে। এলকিনে ঘনীভূত নহয়, যোগ দিয়ে।");
 
 add("chemistry-266",
   "The process of vulcanisation of rubber involves heating it with",
@@ -1031,9 +1031,9 @@ add("chemistry-279",
 add("chemistry-280",
   "Which of the following is a copolymer?",
   "তলৰ কোনটো সহপলিমাৰ",
-  [["nylon 6,6", "নাইলন ৬,৬"], ["polythene", "পলিথিন"], ["PVC", "PVC"], ["polystyrene", "পলিষ্টাইৰিন"]], 0,
+  [["nylon 6,6", "নাইলন 6,6"], ["polythene", "পলিথিন"], ["PVC", "PVC"], ["polystyrene", "পলিষ্টাইৰিন"]], 0,
   "Nylon 6,6 is built from two different monomers, diamine and diacid, so it is a copolymer. The other three use a single monomer.",
-  "নাইলন ৬,৬ দুটা বেলেগ একক অণু, ডাইএমিন আৰু ডাইএচিডৰপৰা গঠিত, সেয়ে ই সহপলিমাৰ। বাকী তিনিটাত এটাই একক অণু।");
+  "নাইলন 6,6 দুটা বেলেগ একক অণু, ডাইএমিন আৰু ডাইএচিডৰপৰা গঠিত, সেয়ে ই সহপলিমাৰ। বাকী তিনিটাত এটাই একক অণু।");
 
 /* ================= fuels-combustion ================= */
 useLeaf("fuels-combustion");
@@ -1428,7 +1428,7 @@ add("chemistry-334",
 add("chemistry-335",
   "Plaster of Paris is obtained by heating gypsum at about",
   "প্লাষ্টাৰ অব পেৰিছ জিপছাম প্ৰায় কিমান তাপত গৰম কৰি পোৱা যায়",
-  [["100 degrees Celsius", "১০০ ডিগ্ৰী ছেলছিয়াছ"], ["300 degrees Celsius", "৩০০ ডিগ্ৰী ছেলছিয়াছ"], ["500 degrees Celsius", "৫০০ ডিগ্ৰী ছেলছিয়াছ"], ["1000 degrees Celsius", "১০০০ ডিগ্ৰী ছেলছিয়াছ"]], 0,
+  [["100 degrees Celsius", "100 ডিগ্ৰী ছেলছিয়াছ"], ["300 degrees Celsius", "300 ডিগ্ৰী ছেলছিয়াছ"], ["500 degrees Celsius", "500 ডিগ্ৰী ছেলছিয়াছ"], ["1000 degrees Celsius", "1000 ডিগ্ৰী ছেলছিয়াছ"]], 0,
   "Heating gypsum to about one hundred degrees drives off part of its water, giving the hemihydrate used for casts. Higher temperatures destroy it.",
   "জিপছামক প্ৰায় এশ ডিগ্ৰীলৈ গৰম কৰিলে ইয়াৰ কিছুমান পানী ওলাই আধা-জলযুক্ত ৰূপ দিয়ে, যি প্লাষ্টাৰত ব্যৱহৃত। বেছি তাপে ইয়াক নষ্ট কৰে।");
 
@@ -1578,28 +1578,28 @@ add("chemistry-355",
 add("chemistry-356",
   "The number of atoms present in one molecule of sulphuric acid is",
   "ছালফিউৰিক এচিডৰ এটা অণুত থকা পৰমাণুৰ সংখ্যা",
-  [["7", "৭"], ["6", "৬"], ["8", "৮"], ["5", "৫"]], 0,
+  [["7", "7"], ["6", "6"], ["8", "8"], ["5", "5"]], 0,
   "H2SO4 holds two hydrogen, one sulphur and four oxygen atoms, seven in all. Six would leave the formula unbalanced.",
   "H2SO4 ত দুটা হাইড্ৰজেন, এটা ছালফাৰ আৰু চাৰিটা অক্সিজেন, মুঠ সাতটা। ছয় হ'লে সূত্ৰ অসন্তুলিত হ'ব।");
 
 add("chemistry-357",
   "The relative molecular mass of carbon dioxide is",
   "কাৰ্বন ডাইঅক্সাইডৰ আপেক্ষিক আণৱিক ভৰ",
-  [["44", "৪৪"], ["28", "২৮"], ["32", "৩২"], ["12", "১২"]], 0,
+  [["44", "44"], ["28", "28"], ["32", "32"], ["12", "12"]], 0,
   "One carbon of twelve plus two oxygens of sixteen gives forty-four. Twenty-eight is carbon monoxide.",
   "বাৰৰ এটা কাৰ্বন আৰু ষোল্লৰ দুটা অক্সিজেনে চৌৱাল্লিছ দিয়ে। আঠাইশ কাৰ্বন মন'ক্সাইড।");
 
 add("chemistry-358",
   "Avogadro's number is approximately",
   "অ্যাভোগাড্ৰৰ সংখ্যা প্ৰায়",
-  [["6.022 times ten to the power twenty-three", "৬.০২২ গুণ দহৰ ঘাত তেইছ"], ["3.14 times ten to the power twenty-three", "৩.১৪ গুণ দহৰ ঘাত তেইছ"], ["9.8 times ten to the power twenty-three", "৯.৮ গুণ দহৰ ঘাত তেইছ"], ["1.6 times ten to the power nineteen", "১.৬ গুণ দহৰ ঘাত উনৈশ"]], 0,
+  [["6.022 times ten to the power twenty-three", "6.022 গুণ দহৰ ঘাত তেইছ"], ["3.14 times ten to the power twenty-three", "3.14 গুণ দহৰ ঘাত তেইছ"], ["9.8 times ten to the power twenty-three", "9.8 গুণ দহৰ ঘাত তেইছ"], ["1.6 times ten to the power nineteen", "1.6 গুণ দহৰ ঘাত উনৈশ"]], 0,
   "One mole contains about six point zero two two times ten to the power twenty-three particles. The other values belong to other constants.",
   "এক মৌলত প্ৰায় ছয় দশমিক শূন্য দুই দুই গুণ দহৰ ঘাত তেইছ কণিকা থাকে। বাকী মানবোৰ অন্য ধ্ৰুৱকৰ।");
 
 add("chemistry-359",
   "The number of significant figures in the measurement 0.00450 is",
-  "০.০০৪৫০ জোখত উল্লেখযোগ্য অংকৰ সংখ্যা",
-  [["3", "৩"], ["2", "২"], ["5", "৫"], ["6", "৬"]], 0,
+  "0.00450 জোখত উল্লেখযোগ্য অংকৰ সংখ্যা",
+  [["3", "3"], ["2", "2"], ["5", "5"], ["6", "6"]], 0,
   "Leading zeros are not significant, but the trailing zero after the five is, so three figures count. Only two would ignore that trailing zero.",
   "আগৰ শূন্যবোৰ উল্লেখযোগ্য নহয়, কিন্তু পাঁচৰ পিছৰ শূন্যটো হয়, সেয়ে তিনি অংক গণা হয়। দুই হ'লে শেষৰ শূন্যটো উপেক্ষা কৰিব।");
 
@@ -1676,7 +1676,7 @@ add("chemistry-369",
 add("chemistry-370",
   "The number of hydrogen atoms in one molecule of glucose is",
   "গ্লুক'জৰ এটা অণুত হাইড্ৰজেন পৰমাণুৰ সংখ্যা",
-  [["12", "১২"], ["6", "৬"], ["18", "১৮"], ["24", "২৪"]], 0,
+  [["12", "12"], ["6", "6"], ["18", "18"], ["24", "24"]], 0,
   "Glucose is C6H12O6, so it carries twelve hydrogen atoms. Six would be the carbon or oxygen count.",
   "গ্লুক'জ C6H12O6, সেয়ে ই বাৰটা হাইড্ৰজেন পৰমাণু ৰাখে। ছয় হ'ল কাৰ্বন বা অক্সিজেনৰ সংখ্যা।");
 

@@ -439,13 +439,13 @@ function gitDate(rel) {
 }
 
 function fmtDate(iso, lang) {
-  if (!iso) return lang === "as" ? "১০ নৱেম্বৰ ২০২৬" : "10 November 2026";
+  if (!iso) return lang === "as" ? "10 নৱেম্বৰ 2026" : "10 November 2026";
   const d = new Date(iso + "T00:00:00Z");
   const monthsEn = ["January","February","March","April","May","June","July","August","September","October","November","December"];
   const monthsAs = ["জানুৱাৰী","ফেব্ৰুৱাৰী","মাৰ্চ","এপ্ৰিল","মে","জুন","জুলাই","আগষ্ট","ছেপ্তেম্বৰ","অক্টোবৰ","নৱেম্বৰ","ডিচেম্বৰ"];
   if (lang === "as") {
-    const asDigits = String(d.getUTCDate()).replace(/\d/g, (x) => "০১২৩৪৫৬৭৮৯"[x]);
-    const asYear = String(d.getUTCFullYear()).replace(/\d/g, (x) => "০১২৩৪৫৬৭৮৯"[x]);
+    const asDigits = String(d.getUTCDate()).replace(/\d/g, (x) => "0123456789"[x]);
+    const asYear = String(d.getUTCFullYear()).replace(/\d/g, (x) => "0123456789"[x]);
     return `${asDigits} ${monthsAs[d.getUTCMonth()]} ${asYear}`;
   }
   return `${d.getUTCDate()} ${monthsEn[d.getUTCMonth()]} ${d.getUTCFullYear()}`;

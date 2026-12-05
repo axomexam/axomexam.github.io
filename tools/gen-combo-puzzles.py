@@ -98,9 +98,9 @@ for kind, idx, qen, qas, label_en, label_as in [
 
 # 7-10 floor
 for kind, fn, qen, qas, label_en, label_as in [
-    ("puz_floor_top", lambda o: o[-1], "Who lives on the top floor?", "আটাইতকৈ ওপৰৰ মহলাত কোন থাকে?", "from floor 1 to floor 5", "১ ৰ পৰা ৫ নম্বৰ মহলালৈ"),
-    ("puz_floor_bottom", lambda o: o[0], "Who lives on the bottom floor?", "সৰ্বনিম্ন মহলাত কোন থাকে?", "from floor 1 to floor 5", "১ ৰ পৰা ৫ নম্বৰ মহলালৈ"),
-    ("puz_floor_position", lambda o: o[2], "Who lives on floor 3?", "৩ নম্বৰ মহলাত কোন থাকে?", "from floor 1 to floor 5", "১ ৰ পৰা ৫ নম্বৰ মহলালৈ"),
+    ("puz_floor_top", lambda o: o[-1], "Who lives on the top floor?", "আটাইতকৈ ওপৰৰ মহলাত কোন থাকে?", "from floor 1 to floor 5", "1 ৰ পৰা 5 নম্বৰ মহলালৈ"),
+    ("puz_floor_bottom", lambda o: o[0], "Who lives on the bottom floor?", "সৰ্বনিম্ন মহলাত কোন থাকে?", "from floor 1 to floor 5", "1 ৰ পৰা 5 নম্বৰ মহলালৈ"),
+    ("puz_floor_position", lambda o: o[2], "Who lives on floor 3?", "3 নম্বৰ মহলাত কোন থাকে?", "from floor 1 to floor 5", "1 ৰ পৰা 5 নম্বৰ মহলালৈ"),
 ]:
     for order in next_orders():
         add_order(kind,
@@ -116,10 +116,10 @@ for order in next_orders():
     ans = abs(order.index(x) - order.index(y)) - 1
     add(rows,
         f"Five friends A, B, C, D and E live on floors 1 to 5. {c_en} How many floors are between {x} and {y}?",
-        f"পাঁচজন বন্ধু A, B, C, D আৰু E ১ ৰ পৰা ৫ নম্বৰ মহলাত থাকে। {c_as} {x} আৰু {y} ৰ মাজত কিমান মহলা আছে?",
+        f"পাঁচজন বন্ধু A, B, C, D আৰু E 1 ৰ পৰা 5 নম্বৰ মহলাত থাকে। {c_as} {x} আৰু {y} ৰ মাজত কিমান মহলা আছে?",
         ans, [v for v in (0, 1, 2, 3) if v != ans][:3],
         f"Floors 1 to 5: {', '.join(order)}. Between {x} and {y} there are {ans} floor(s).",
-        f"১ ৰ পৰা ৫ মহলা: {', '.join(order)}। {x} আৰু {y} ৰ মাজত {as_num(ans)} মহলা আছে।",
+        f"1 ৰ পৰা 5 মহলা: {', '.join(order)}। {x} আৰু {y} ৰ মাজত {as_num(ans)} মহলা আছে।",
         "puz_floor_between", [order], SRC)
 
 # 11-14 rank
@@ -229,10 +229,10 @@ for order in next_orders():
                        lambda a, b: f"{a} ৰ কিতাপ {b} ৰ কিতাপতকৈ ওপৰত।")
     add(rows,
         f"Five books A, B, C, D and E are kept on five shelves numbered 1 (bottom) to 5 (top). {c_en} Which book is on shelf 4?",
-        f"পাঁচখন কিতাপ A, B, C, D আৰু E ১ (তল) ৰ পৰা ৫ (ওপৰ) নম্বৰ তাকত ৰখা হৈছে। {c_as} ৪ নম্বৰ তাকত কোনখন কিতাপ?",
+        f"পাঁচখন কিতাপ A, B, C, D আৰু E 1 (তল) ৰ পৰা 5 (ওপৰ) নম্বৰ তাকত ৰখা হৈছে। {c_as} 4 নম্বৰ তাকত কোনখন কিতাপ?",
         order[3], others(order[3])[:3],
         f"Shelves 1 to 5: {', '.join(order)}. Shelf 4 has {order[3]}.",
-        f"১ ৰ পৰা ৫ তাক: {', '.join(order)}। ৪ নম্বৰ তাকত {order[3]}।",
+        f"1 ৰ পৰা 5 তাক: {', '.join(order)}। 4 নম্বৰ তাকত {order[3]}।",
         "puz_shelf_position", [order], SRC)
 
 write_bank("puzzles", rows)

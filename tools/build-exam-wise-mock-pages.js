@@ -921,7 +921,7 @@ function examColorHex(exam) {
 
 /* Render ASCII digits as Assamese digits for the Assamese twin lines, so the
    instruction rules read naturally instead of mixing scripts. */
-const AS_DIGITS = ["০", "১", "২", "৩", "৪", "৫", "৬", "৭", "৮", "৯"];
+const AS_DIGITS = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"];
 function asDigits(v) {
   return String(v).replace(/[0-9]/g, (d) => AS_DIGITS[+d]);
 }
@@ -974,7 +974,7 @@ function buildLiveSetPage(exam, setNumber, setData, bp) {
     [`This is a ${hours}-hour (${mins}-minute) timed test — a stopwatch tracks your total time.`,
       `এইটো এটা ${asDigits(hours)} ঘণ্টা (${asDigits(mins)} মিনিট)ৰ সময়বদ্ধ টেষ্ট — এটা ষ্টপৱাচে আপোনাৰ মুঠ সময় গণনা কৰে।`],
     [`There are ${nQ} questions, each carrying 4 options (A, B, C, D). Every correct answer scores ${per} mark, for a total of ${totalMarks} marks.`,
-      `মুঠ ${asDigits(nQ)} টা প্ৰশ্ন, প্ৰতিটোৰে ৪ টাকৈ বিকল্প (A, B, C, D)। প্ৰতিটো শুদ্ধ উত্তৰৰ বাবে ${asDigits(per)} নম্বৰ, মুঠ ${asDigits(totalMarks)} নম্বৰ।`],
+      `মুঠ ${asDigits(nQ)} টা প্ৰশ্ন, প্ৰতিটোৰে 4 টাকৈ বিকল্প (A, B, C, D)। প্ৰতিটো শুদ্ধ উত্তৰৰ বাবে ${asDigits(per)} নম্বৰ, মুঠ ${asDigits(totalMarks)} নম্বৰ।`],
     neg > 0
       ? [`There is a negative marking of ${neg} mark for every wrong answer — attempt with care and skip only when unsure.`,
           `প্ৰতিটো ভুল উত্তৰৰ বাবে ${asDigits(neg)} নম্বৰ ঋণাত্মক মাৰ্কিং আছে — সাৱধানে উত্তৰ দিয়ক আৰু নিশ্চিত নহ'লে এৰি যাওক।`]
@@ -1091,7 +1091,7 @@ function buildUpgradeSetPage(exam, setNumber) {
       <h1 class="upgrade-title">${escapeHtml(examEn)} — Full Paper Set ${setNumber}</h1>
       <p class="upgrade-as" lang="as">মক টেষ্ট প্ৰস্তুত কৰি থকা হৈছে</p>
       <p class="upgrade-msg">The exam-wise mock test system is being upgraded and the question bank is being prepared. The full paper sets will be available in about 1–2 hours. Please check back again after some time.</p>
-      <p class="upgrade-msg upgrade-as" lang="as" style="font-size:.86rem;">পৰীক্ষা-ভিত্তিক মক টেষ্ট ছিষ্টেমটো আপগ্ৰেড কৰি থকা হৈছে আৰু প্ৰশ্ন-ভাণ্ডাৰ প্ৰস্তুত কৰা হৈছে। সম্পূৰ্ণ পত্ৰৰ ছেটসমূহ প্ৰায় ১–২ ঘণ্টাৰ ভিতৰত উপলব্ধ হ'ব। অনুগ্ৰহ কৰি কিছু সময়ৰ পিছত পুনৰ চাওক।</p>
+      <p class="upgrade-msg upgrade-as" lang="as" style="font-size:.86rem;">পৰীক্ষা-ভিত্তিক মক টেষ্ট ছিষ্টেমটো আপগ্ৰেড কৰি থকা হৈছে আৰু প্ৰশ্ন-ভাণ্ডাৰ প্ৰস্তুত কৰা হৈছে। সম্পূৰ্ণ পত্ৰৰ ছেটসমূহ প্ৰায় 1–2 ঘণ্টাৰ ভিতৰত উপলব্ধ হ'ব। অনুগ্ৰহ কৰি কিছু সময়ৰ পিছত পুনৰ চাওক।</p>
       <span class="upgrade-eta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Expected in about 1–2 hours</span>
       <ul class="upgrade-steps">
         ${steps.map((s) => `<li class="upgrade-step ${s.cls}"><span class="upgrade-step-ico">${s.ico}</span><span>${escapeHtml(s.text)}</span></li>`).join("")}

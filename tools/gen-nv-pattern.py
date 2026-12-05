@@ -7,7 +7,7 @@ import nv_shapes as S
 from nv_bank import append_nv
 
 rows = []
-AS = "০১২৩৪৫৬৭৮৯"
+AS = "0123456789"
 
 
 def A(n):
@@ -68,7 +68,7 @@ for name in ("triangle", "pentagon"):
         add(Q_EN, Q_AS, matrix(cells), ans, wrongs,
             f"In every row the {name} turns 90 degrees clockwise from one column to the next, so the "
             f"missing cell holds it turned {90 * cc} degrees.",
-            f"প্ৰতিটো শাৰীত {NAMES[name]} পৰৱৰ্তী ঘৰলৈ ৯০ ডিগ্ৰী ঘূৰে, সেয়ে অনুপস্থিত ঘৰত {A(90 * cc)} ডিগ্ৰী ঘূৰোৱা ৰূপটো থাকিব।")
+            f"প্ৰতিটো শাৰীত {NAMES[name]} পৰৱৰ্তী ঘৰলৈ 90 ডিগ্ৰী ঘূৰে, সেয়ে অনুপস্থিত ঘৰত {A(90 * cc)} ডিগ্ৰী ঘূৰোৱা ৰূপটো থাকিব।")
 
 # ---- rule 2: the number of dots grows along each row ------------------
 for name in ("triangle", "square", "pentagon"):

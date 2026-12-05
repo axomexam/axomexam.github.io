@@ -20,8 +20,8 @@ def rows():
         [("Kaziranga", "কাজিৰঙা"), ("Manas", "মানস"), ("Nameri", "নামেৰী"), ("Dibru-Saikhowa", "ডিব্ৰু-ছৈখোৱা")], 0,
         "Kaziranga National Park is famous for the one-horned rhinoceros.", "কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যান এশিঙীয়া গঁড়ৰ বাবে বিখ্যাত।"))
     A(R("Kaziranga National Park was declared a World Heritage Site in which year?", "কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যান কোন বছৰত বিশ্ব ঐতিহ্য ক্ষেত্ৰ ঘোষণা কৰা হৈছিল?",
-        [("1985", "১৯৮৫"), ("1974", "১৯৭৪"), ("1990", "১৯৯০"), ("2000", "২০০০")], 0,
-        "Kaziranga was declared a UNESCO World Heritage Site in 1985.", "কাজিৰঙাক ১৯৮৫ চনত ইউনেস্কো বিশ্ব ঐতিহ্য ক্ষেত্ৰ ঘোষণা কৰা হয়।"))
+        [("1985", "1985"), ("1974", "1974"), ("1990", "1990"), ("2000", "2000")], 0,
+        "Kaziranga was declared a UNESCO World Heritage Site in 1985.", "কাজিৰঙাক 1985 চনত ইউনেস্কো বিশ্ব ঐতিহ্য ক্ষেত্ৰ ঘোষণা কৰা হয়।"))
     A(R("Which is the largest river island in the world, located in Assam?", "অসমত অৱস্থিত বিশ্বৰ আটাইতকৈ ডাঙৰ নদীদ্বীপ কোনটো?",
         [("Majuli", "মাজুলী"), ("Umananda", "উমানন্দ"), ("Peacock Island", "ময়ূৰ দ্বীপ"), ("Bhupen Dwip", "ভূপেন দ্বীপ")], 0,
         "Majuli in the Brahmaputra is the largest river island in the world.", "ব্ৰহ্মপুত্ৰৰ মাজুলী বিশ্বৰ আটাইতকৈ ডাঙৰ নদীদ্বীপ।"))
@@ -182,7 +182,7 @@ def rows():
         "Lakshminath Bezbaroa is regarded as the father of modern Assamese literature.", "লক্ষ্মীনাথ বেজবৰুৱাক আধুনিক অসমীয়া সাহিত্যৰ পিতৃ বুলি গণ্য কৰা হয়।"))
     A(R("The 'Orunodoi' was the first Assamese —", "'অৰুণোদয়' আছিল প্ৰথম অসমীয়া —",
         [("monthly magazine", "মাহেকীয়া আলোচনী"), ("newspaper", "বাতৰি কাকত"), ("novel", "উপন্যাস"), ("dictionary", "অভিধান")], 0,
-        "Orunodoi was the first Assamese monthly magazine, started in 1846.", "অৰুণোদয় ১৮৪৬ চনত আৰম্ভ হোৱা প্ৰথম অসমীয়া মাহেকীয়া আলোচনী।"))
+        "Orunodoi was the first Assamese monthly magazine, started in 1846.", "অৰুণোদয় 1846 চনত আৰম্ভ হোৱা প্ৰথম অসমীয়া মাহেকীয়া আলোচনী।"))
     A(R("Which is the traditional Assamese rice beer of the Bodo community?", "বড়ো জনগোষ্ঠীৰ পৰম্পৰাগত অসমীয়া চাউলৰ মদ কোনটো?",
         [("Zu", "জু"), ("Apong", "আপং"), ("Chako", "চাকো"), ("Xaj", "চাজ")], 0,
         "Zu is a traditional rice beer of the Bodo community.", "জু বড়ো জনগোষ্ঠীৰ পৰম্পৰাগত চাউলৰ মদ।"))

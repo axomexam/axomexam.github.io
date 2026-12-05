@@ -15,14 +15,14 @@ const SECTION = {
       "পাটিগণিতে কিমান সময় বাকী থাকিব সেইটো নিৰ্ধাৰণ কৰে। এই শিতানত {topics} টা বিষয় আৰু {questions} টা প্ৰশ্ন আছে — সৰলীকৰণৰপৰা পৰিমিতিলৈ — আৰু প্ৰতিটোৱেই কেলকুলেটৰ নোহোৱাকৈ সমাধান হয়।",
     ],
     tips: [
-      ["Memorise tables to 20, squares to 30, cubes to 15 and the common fraction-percentage pairs. Speed in this section is memory, not talent.", "২০ লৈকে পূৰণফল, ৩০ লৈকে বৰ্গ, ১৫ লৈকে ঘন আৰু সাধাৰণ ভগ্নাংশ-শতাংশৰ জোৰা মুখস্থ কৰা। এই শিতানৰ গতি স্মৃতিহে, প্ৰতিভা নহয়।"],
+      ["Memorise tables to 20, squares to 30, cubes to 15 and the common fraction-percentage pairs. Speed in this section is memory, not talent.", "20 লৈকে পূৰণফল, 30 লৈকে বৰ্গ, 15 লৈকে ঘন আৰু সাধাৰণ ভগ্নাংশ-শতাংশৰ জোৰা মুখস্থ কৰা। এই শিতানৰ গতি স্মৃতিহে, প্ৰতিভা নহয়।"],
       ["Practise each topic in a timed block of twenty questions. Untimed practice hides the only weakness that matters here: hesitation.", "প্ৰতিটো বিষয় বিশটা প্ৰশ্নৰ সময়বদ্ধ খণ্ডত অনুশীলন কৰা। সময় নোহোৱা অনুশীলনে ইয়াৰ একমাত্ৰ গুৰুত্বপূৰ্ণ দুৰ্বলতা — দ্বিধা — লুকুৱাই ৰাখে।"],
       ["Write the formula at the top of your rough sheet before solving, so one wrong formula cannot repeat across ten questions.", "সমাধান কৰাৰ আগতে ৰাফ শ্বীটৰ ওপৰত সূত্ৰটো লিখা, যাতে এটা ভুল সূত্ৰ দহটা প্ৰশ্নত পুনৰাবৃত্তি নহয়।"],
       ["Do data interpretation last in a practice set. It is accurate but slow, and it should not eat the time of five quick questions.", "অনুশীলন ছেটত তথ্য বিশ্লেষণ শেষত কৰা। ই নিৰ্ভুল কিন্তু লেহেমীয়া, আৰু ই পাঁচটা দ্ৰুত প্ৰশ্নৰ সময় খাই নোযোৱা উচিত।"],
     ],
     mistakes: [
-      ["Rounding too early. Keep the fraction until the final step; a 0.33 in the middle turns a clean answer into a wrong option.", "অকালতে ঘূৰণ কৰা। শেষ পদলৈকে ভগ্নাংশ ৰাখা; মাজত ০.৩৩ ল'লে শুদ্ধ উত্তৰ ভুল বিকল্পত পৰিণত হয়।"],
-      ["Solving every question in order. Leave a long one after 45 seconds and return only if time is left.", "প্ৰতিটো প্ৰশ্ন ক্ৰমে সমাধান কৰা। ৪৫ ছেকেণ্ডৰ পিছত দীঘল প্ৰশ্ন এৰি যোৱা, সময় থাকিলেহে ঘূৰি আহা।"],
+      ["Rounding too early. Keep the fraction until the final step; a 0.33 in the middle turns a clean answer into a wrong option.", "অকালতে ঘূৰণ কৰা। শেষ পদলৈকে ভগ্নাংশ ৰাখা; মাজত 0.33 ল'লে শুদ্ধ উত্তৰ ভুল বিকল্পত পৰিণত হয়।"],
+      ["Solving every question in order. Leave a long one after 45 seconds and return only if time is left.", "প্ৰতিটো প্ৰশ্ন ক্ৰমে সমাধান কৰা। 45 ছেকেণ্ডৰ পিছত দীঘল প্ৰশ্ন এৰি যোৱা, সময় থাকিলেহে ঘূৰি আহা।"],
       ["Ignoring units and the words 'approximately' and 'not'. Half the errors here are reading errors, not calculation errors.", "একক আৰু 'প্ৰায়' তথা 'নহয়' শব্দবোৰ অৱহেলা কৰা। ইয়াৰ আধা ভুল পঢ়াৰ ভুল, গণনাৰ নহয়।"],
     ],
   },
@@ -36,10 +36,10 @@ const SECTION = {
       ["Learn the pattern families: series (difference, product, square, alternating), seating (linear and circular), blood relations (draw a tree), syllogism (Venn circles).", "আৰ্হিৰ পৰিয়ালবোৰ শিকা: শ্ৰেণী (পাৰ্থক্য, গুণফল, বৰ্গ, পাল পাতি), বহা বিন্যাস (শাৰী আৰু বৃত্ত), ৰক্ত সম্পৰ্ক (গছ আঁকা), ন্যায়বাক্য (ভেন বৃত্ত)।"],
       ["Draw for every seating, direction and blood-relation question, even the easy ones. The drawing stops the second-guessing that costs marks.", "প্ৰতিটো বহা বিন্যাস, দিশ আৰু ৰক্ত সম্পৰ্কৰ প্ৰশ্নত আঁকা, সহজবোৰতো। আঁকিলে পিছত সন্দেহ কৰি নম্বৰ হেৰুওৱা নহয়।"],
       ["Do ten non-verbal questions every day. Figure series and mirror images are learnt by the eye, and the eye needs daily training.", "দৈনিক দহটা অ-মৌখিক প্ৰশ্ন কৰা। চিত্ৰ শ্ৰেণী আৰু দৰ্পণ প্ৰতিবিম্ব চকুৱে শিকে, আৰু চকুক দৈনিক অভ্যাস লাগে।"],
-      ["Cap each question at 90 seconds in practice. A reasoning question solved after three minutes has already cost you two others.", "অনুশীলনত প্ৰতিটো প্ৰশ্ন ৯০ ছেকেণ্ডত সীমাবদ্ধ কৰা। তিনি মিনিটৰ পিছত সমাধান হোৱা যুক্তি প্ৰশ্নই ইতিমধ্যে আন দুটা প্ৰশ্নৰ নম্বৰ খাই শেষ কৰিছে।"],
+      ["Cap each question at 90 seconds in practice. A reasoning question solved after three minutes has already cost you two others.", "অনুশীলনত প্ৰতিটো প্ৰশ্ন 90 ছেকেণ্ডত সীমাবদ্ধ কৰা। তিনি মিনিটৰ পিছত সমাধান হোৱা যুক্তি প্ৰশ্নই ইতিমধ্যে আন দুটা প্ৰশ্নৰ নম্বৰ খাই শেষ কৰিছে।"],
     ],
     mistakes: [
-      ["Guessing without eliminating. Two eliminated options turn a 25% guess into a 50% guess.", "বাদ দিয়া নোহোৱাকৈ অনুমান কৰা। দুটা বিকল্প বাদ দিলেও ২৫% অনুমান ৫০% হয়।"],
+      ["Guessing without eliminating. Two eliminated options turn a 25% guess into a 50% guess.", "বাদ দিয়া নোহোৱাকৈ অনুমান কৰা। দুটা বিকল্প বাদ দিলেও 25% অনুমান 50% হয়।"],
       ["Overlooking 'NOT' and 'except' in the stem. Underline them while reading.", "প্ৰশ্নত 'নহয়' আৰু 'বাহিৰে' শব্দ চকুৰপৰা পৰা। পঢ়ি থাকোঁতে তলত দাগ দিয়া।"],
       ["Practising only the topics you like. The paper picks from the whole list, including the ones you avoid.", "পচন্দৰ বিষয়বোৰহে অনুশীলন কৰা। প্ৰশ্নকাকতৱে গোটেই তালিকাৰপৰা বাছে, এৰি যোৱাবোৰসহ।"],
     ],
@@ -235,7 +235,7 @@ const ROOT = {
   tips: [
     ["Begin with the section that carries the most questions here: general awareness. It is also the section most candidates leave for the last week.", "ইয়াত আটাইতকৈ বেছি প্ৰশ্ন থকা শিতানৰপৰা আৰম্ভ কৰা: সাধাৰণ জ্ঞান। বেছিভাগ প্ৰাৰ্থীয়ে ইয়াক শেষ সপ্তাহলৈ এৰি ৰাখে।"],
     ["Take one topic a day: read the page intro, answer every question on it in one sitting, then read only the explanations you got wrong.", "দিনে এটা বিষয় লোৱা: পৃষ্ঠাৰ পৰিচয় পঢ়া, একে বহাত পৃষ্ঠাৰ সকলো প্ৰশ্ন উত্তৰ কৰা, শেষত কেৱল ভুল হোৱা প্ৰশ্নৰ ব্যাখ্যা পঢ়া।"],
-    ["Keep one rough sheet of formulas, squares to 30, cubes to 15 and the fraction-percentage table, and rewrite it from memory each Sunday.", "এপাতত সূত্ৰ, ৩০ লৈকে বৰ্গ, ১৫ লৈকে ঘন আৰু ভগ্নাংশ-শতাংশৰ তালিকা ৰাখা, আৰু প্ৰতি দেওবাৰে মনৰপৰা পুনৰ লিখা।"],
+    ["Keep one rough sheet of formulas, squares to 30, cubes to 15 and the fraction-percentage table, and rewrite it from memory each Sunday.", "এপাতত সূত্ৰ, 30 লৈকে বৰ্গ, 15 লৈকে ঘন আৰু ভগ্নাংশ-শতাংশৰ তালিকা ৰাখা, আৰু প্ৰতি দেওবাৰে মনৰপৰা পুনৰ লিখা।"],
     ["Sit the mock sets only after a section is complete. A mock on half-learned topics measures nothing.", "এটা শিতান সম্পূৰ্ণ হোৱাৰ পিছতহে মক ছেট দিয়া। আধা-শিকা বিষয়ত দিয়া মকে একো জোখে নাই।"],
   ],
   mistakes: [

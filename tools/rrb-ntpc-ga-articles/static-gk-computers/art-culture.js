@@ -80,7 +80,7 @@ module.exports = {
       q: { en: "Which classical dance belongs to Assam?", as: "কোন শাস্ত্ৰীয় নৃত্য অসমৰ?" },
       a: {
         en: "Sattriya belongs to Assam and grew out of the Vaishnavite satras founded by Srimanta Sankaradeva. It was performed in the satras as a part of religious practice and was recognised as a classical dance form in the year 2000.",
-        as: "সত্ৰীয়া অসমৰ আৰু ই শ্ৰীমন্ত শংকৰদেৱে প্ৰতিষ্ঠা কৰা বৈষ্ণৱ সত্ৰৰপৰা গঢ় লৈছিল। ই ধৰ্মীয় অনুশীলনৰ অংশ হিচাপে সত্ৰবোৰত পৰিবেশন কৰা হৈছিল আৰু ২০০০ চনত শাস্ত্ৰীয় নৃত্য ৰূপ হিচাপে স্বীকৃতি লাভ কৰিছিল।",
+        as: "সত্ৰীয়া অসমৰ আৰু ই শ্ৰীমন্ত শংকৰদেৱে প্ৰতিষ্ঠা কৰা বৈষ্ণৱ সত্ৰৰপৰা গঢ় লৈছিল। ই ধৰ্মীয় অনুশীলনৰ অংশ হিচাপে সত্ৰবোৰত পৰিবেশন কৰা হৈছিল আৰু 2000 চনত শাস্ত্ৰীয় নৃত্য ৰূপ হিচাপে স্বীকৃতি লাভ কৰিছিল।",
       },
     },
     {
