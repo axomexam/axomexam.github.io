@@ -919,7 +919,8 @@
 
   function applyStaticI18n() {
     const searchEl = $("#master-search");
-    if (searchEl) searchEl.placeholder = t("search.placeholder");
+    /* The desktop header search is always English, like the desktop nav. */
+    if (searchEl) searchEl.placeholder = tLang("search.placeholder", "en");
     $$("[aria-label]").forEach((el) => {
       const k = el.getAttribute("data-aria-i18n");
       if (k) el.setAttribute("aria-label", t(k));
