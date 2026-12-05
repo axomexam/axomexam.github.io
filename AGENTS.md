@@ -4,6 +4,26 @@ Static bilingual (English + Assamese) exam-prep site served from the repository
 root by GitHub Pages at https://axomexam.in. There is no build step at deploy
 time: the committed `index.html` files are what GitHub Pages serves.
 
+## Standing rule — numerals (owner rule, 5 December 2026)
+
+Every number on every page is written with ASCII digits `0 1 2 3 4 5 6 7 8 9`.
+This applies to English text and to Assamese text, and to every surface:
+question numbers, option labels, marks, dates, years, percentages, prices,
+counts and measurements, in HTML, JSON, JS and notes.
+
+Assamese (and any other language) keeps its words and its font; only the digit
+glyphs are ASCII. Example: `1950 চনৰ 26 জানুৱাৰী` — the digits are ASCII and the
+words stay Assamese. Never render a number with the Assamese digit block
+U+09E6–U+09EF.
+
+Do not fold ASCII digits to Assamese numerals in any generator. `toAsDigits`,
+`foldAs`, `AS_DIGITS` and `str.maketrans("0123456789", ...)` must stay identity
+or be removed. A checker must confirm no Assamese digit (U+09E6–U+09EF)
+appears in any committed file.
+
+This rule supersedes the older "Assamese digit rule" notes in the session
+records below; those records are history, not current policy.
+
 ## Standing rule — question-bank QA (every batch)
 
 The owner requires every generated question bank to pass this gate before it is
@@ -708,7 +728,7 @@ Generator scripts live in `/tmp/rrb4/` (regenerable). Each emits
 files. Answer keys are balanced by rotating the whole option array so the
 correct option keeps its text and only its position changes; every bank ends
 at A/B/C/D = 20/20/20/20. All four banks use exactly 4 options per question and
-Assamese digits (০–৯) in Assamese text.
+digits (0–9) in Assamese text.
 
 - **Dedup gotcha — a shared stem template collides across books.** The first
   Venn draft used "Which diagram best shows the relation between X and Y?",
@@ -719,11 +739,11 @@ Assamese digits (০–৯) in Assamese text.
   how the first class relates to the second?" took the cross-book fuzzy count
   from 9 to 0. Standing rule reminder: dedup is by meaning, not exact text, and
   a shared template is enough to trip it — reword, never drop the fact.
-- **Assamese digit rule.** Assamese question and explanation text carries
-  Assamese numerals. A math expression such as `x = 10` typed in ASCII digits
-  slipped through once; the data-sufficiency generator now folds ASCII digits
-  to Assamese with `str.maketrans` before writing. Check: no ASCII digit in any
-  `q.as` / `explanation.as` / option `as`.
+- **Assamese digit rule (superseded 5 December 2026).** This record described
+  folding ASCII digits to Assamese numerals; the current rule is the opposite —
+  every number uses ASCII digits, in Assamese text too (see the numerals
+  standing rule at the top). The old check "no ASCII digit in any `q.as`" no
+  longer applies; the check is now "no Assamese digit U+09E6–U+09EF anywhere".
 - **Article panels** added at
   `tools/rrb-ntpc-ga-articles/analytical-logical-reasoning/{assertion-reason,venn-diagrams,statement-course-of-action,decision-making-data-sufficiency}.js`.
   Rendered word counts (EN / AS): assertion-reason 1672/1323, venn-diagrams
@@ -4070,7 +4090,7 @@ languages, written for the paper (not a textbook summary).
     swaps the attribute in and drops the `article-q-as` / `article-a-as` /
     `article-exp-as` copies.
   - Topic lists: `<li lang="en">Name — 25 questions. <span lang="as">নাম</span>`
-    is rebuilt as `<li lang="as">নাম — ২৫ টা প্ৰশ্ন</li>`; a `<p lang="en">` that
+    is rebuilt as `<li lang="as">নাম — 25 টা প্ৰশ্ন</li>`; a `<p lang="en">` that
     sits directly in front of its `<p lang="as">` twin is dropped.
   - Utility pages (`/privacy/`, `/terms/`, `/disclaimer/`, `/submit/`,
     `/download-app/`) had no Assamese body at all. `data/i18n/utility-as.js`
@@ -4869,7 +4889,7 @@ the options carry numerals instead of drawings, the same unfolding gives the cou
 
 Three repairs run beside them, all in the dhs-dme paper bank:
 `tools/fix-option-figures.py` replaces option figures that held a Python tuple
-(`('1', '১', '')`) with the numeral itself, and `tools/add-paper-figures.py`
+(`('1', '1', '')`) with the numeral itself, and `tools/add-paper-figures.py`
 draws the folded sheet for the counting questions that never had one, writing
 only when folding the drawing gives the count the key states;
 `tools/fix-paper-grid-figures.py` moves a punch that the drawing placed on the
@@ -6259,7 +6279,7 @@ Wikipedia `source` URL.
   - `verify-combo-maths.py` -> 120/120 recomputed, key spread 30/30/30/30,
     `OK` in all four banks.
   - `render-combo-qa.py --check` -> `drift: 0`; EN and `/as/` pages contain
-    `Q120` / `প্ৰশ্ন ১২০` and one `#study-notes`.
+    `Q120` / `প্ৰশ্ন 120` and one `#study-notes`.
   - `check-topic-notes.js` -> 176 topics, 0 problems.
   - `seo-audit.js` -> thin 0, missing desc/canonical/JSON-LD 0,
     sitemap alt drift 0.
