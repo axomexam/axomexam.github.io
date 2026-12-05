@@ -20,7 +20,6 @@
 (function () {
   "use strict";
 
-  const LANG_KEY = "axomexam-ui-lang";
   const STATE_KEY = "axomexam-install";
   const QUIET_MS = 24 * 60 * 60 * 1000;
   const SHOW_DELAY_MS = 3500;
@@ -56,19 +55,11 @@
   let pill = null;
   let sheet = null;
 
-  function lang() {
-    const page = (document.documentElement.lang || "").slice(0, 2).toLowerCase();
-    if (page === "as" || page === "en") return page;
-    try {
-      return localStorage.getItem(LANG_KEY) === "as" ? "as" : "en";
-    } catch (e) {
-      return "en";
-    }
-  }
-
+  /* The install prompt is intentionally always English, regardless of the
+     page language or the interface toggle. */
   function t(key) {
     const entry = TEXT[key];
-    return (entry && (entry[lang()] || entry.en)) || "";
+    return (entry && entry.en) || "";
   }
 
   function readState() {
