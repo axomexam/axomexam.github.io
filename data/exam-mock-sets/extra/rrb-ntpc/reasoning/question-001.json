@@ -1,0 +1,4502 @@
+[
+  {
+    "id": "hard-reason-seating-linear-001",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F sit in a row facing north. A sits at the fourth position from the left end. The number of persons sitting between A and B is 1. The number of persons sitting between E and C is 2. B and C sit adjacent to each other. E sits at the second position from the left end. F sits immediately to the right of E. Who sits at the first position from the right end?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা শাৰীত উত্তৰমুখী হৈ বহে। A বাওঁৰ পৰা চতুৰ্থ স্থানত বহে। A আৰু B ৰ মাজত 1 জন বহে। E আৰু C ৰ মাজত 2 জন বহে। B আৰু C ওচৰা-উচৰিকৈ বহে। E বাওঁৰ পৰা দ্বিতীয় স্থানত বহে। F E ৰ ঠিক সোঁফালে বহে। সোঁমূৰৰ পৰা প্ৰথম স্থানত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order from left to right that satisfies every clue is D, E, F, A, C, B. Counting from the right end, the first position is held by B.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ D, E, F, A, C, B। সোঁমূৰৰ পৰা গণনা কৰিলে প্ৰথম স্থানত B বহে।"
+    }
+  },
+  {
+    "id": "hard-reason-seating-linear-002",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F sit in a row facing north. A and F sit adjacent to each other. A sits at the third position from the left end. C sits second to the right of F. E sits at one of the ends. A sits second to the right of E. D sits second to the right of A. A sits immediately to the left of F. Who sits immediately to the left of D?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা শাৰীত উত্তৰমুখী হৈ বহে। A আৰু F ওচৰা-উচৰিকৈ বহে। A বাওঁৰ পৰা তৃতীয় স্থানত বহে। C F ৰ পৰা দ্বিতীয় সোঁফালে বহে। E এটা মূৰত বহে। A E ৰ পৰা দ্বিতীয় সোঁফালে বহে। D A ৰ পৰা দ্বিতীয় সোঁফালে বহে। A F ৰ ঠিক বাওঁফালে বহে। D ৰ ঠিক বাওঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "F",
+        "as": "F"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order from left to right that satisfies every clue is E, B, A, F, D, C. D is at position 5, so the person immediately to the left is F.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ E, B, A, F, D, C। D য়ে 5 নম্বৰ স্থানত আছে, গতিকে ঠিক বাওঁফালে F বহে।"
+    }
+  },
+  {
+    "id": "hard-reason-seating-linear-003",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F sit in a row facing north. The number of persons sitting between C and D is 3. The number of persons sitting between B and C is 1. E sits at one of the ends. C sits second to the right of B. E sits immediately to the left of D. C and F sit adjacent to each other. Who sits second to the right of E?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা শাৰীত উত্তৰমুখী হৈ বহে। C আৰু D ৰ মাজত 3 জন বহে। B আৰু C ৰ মাজত 1 জন বহে। E এটা মূৰত বহে। C B ৰ পৰা দ্বিতীয় সোঁফালে বহে। E D ৰ ঠিক বাওঁফালে বহে। C আৰু F ওচৰা-উচৰিকৈ বহে। E ৰ পৰা দ্বিতীয় সোঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order from left to right that satisfies every clue is E, D, A, B, F, C. E is at position 1, so two places to the right is A.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ E, D, A, B, F, C। E য়ে 1 নম্বৰ স্থানত আছে, গতিকে দুখন ঠাই সোঁফালে A বহে।"
+    }
+  },
+  {
+    "id": "hard-reason-seating-linear-004",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F sit in a row facing north. D and B sit adjacent to each other. A sits somewhere to the left of E. E and F sit adjacent to each other. The number of persons sitting between E and C is 2. E sits immediately to the left of D. C sits somewhere to the left of A. Who sits at the second position from the right end?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা শাৰীত উত্তৰমুখী হৈ বহে। D আৰু B ওচৰা-উচৰিকৈ বহে। A E ৰ বাওঁফালে ক'ৰবাত বহে। E আৰু F ওচৰা-উচৰিকৈ বহে। E আৰু C ৰ মাজত 2 জন বহে। E D ৰ ঠিক বাওঁফালে বহে। C A ৰ বাওঁফালে ক'ৰবাত বহে। সোঁমূৰৰ পৰা দ্বিতীয় স্থানত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order from left to right that satisfies every clue is C, A, F, E, D, B. Counting from the right end, the second position is held by D.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ C, A, F, E, D, B। সোঁমূৰৰ পৰা গণনা কৰিলে দ্বিতীয় স্থানত D বহে।"
+    }
+  },
+  {
+    "id": "hard-reason-seating-linear-005",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F sit in a row facing north. A sits at the first position from the left end. F sits somewhere to the left of B. A sits third to the left of D. D sits somewhere to the left of B. F sits at the third position from the left end. C sits somewhere to the left of E. E sits immediately to the left of B. Who sits immediately to the left of B?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা শাৰীত উত্তৰমুখী হৈ বহে। A বাওঁৰ পৰা প্ৰথম স্থানত বহে। F B ৰ বাওঁফালে ক'ৰবাত বহে। A D ৰ পৰা তৃতীয় বাওঁফালে বহে। D B ৰ বাওঁফালে ক'ৰবাত বহে। F বাওঁৰ পৰা তৃতীয় স্থানত বহে। C E ৰ বাওঁফালে ক'ৰবাত বহে। E B ৰ ঠিক বাওঁফালে বহে। B ৰ ঠিক বাওঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order from left to right that satisfies every clue is A, C, F, D, E, B. B is at position 6, so the person immediately to the left is E.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ A, C, F, D, E, B। B য়ে 6 নম্বৰ স্থানত আছে, গতিকে ঠিক বাওঁফালে E বহে।"
+    }
+  },
+  {
+    "id": "hard-reason-seating-linear-006",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F sit in a row facing north. The number of persons sitting between C and E is 1. F sits somewhere to the left of A. B sits somewhere to the left of F. E sits third to the left of D. B and E sit adjacent to each other. The number of persons sitting between F and D is 1. D sits at the fifth position from the left end. Who sits second to the right of B?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা শাৰীত উত্তৰমুখী হৈ বহে। C আৰু E ৰ মাজত 1 জন বহে। F A ৰ বাওঁফালে ক'ৰবাত বহে। B F ৰ বাওঁফালে ক'ৰবাত বহে। E D ৰ পৰা তৃতীয় বাওঁফালে বহে। B আৰু E ওচৰা-উচৰিকৈ বহে। F আৰু D ৰ মাজত 1 জন বহে। D বাওঁৰ পৰা পঞ্চম স্থানত বহে। B ৰ পৰা দ্বিতীয় সোঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "F",
+        "as": "F"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order from left to right that satisfies every clue is B, E, F, C, D, A. B is at position 1, so two places to the right is F.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ B, E, F, C, D, A। B য়ে 1 নম্বৰ স্থানত আছে, গতিকে দুখন ঠাই সোঁফালে F বহে।"
+    }
+  },
+  {
+    "id": "hard-reason-seating-linear-007",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F sit in a row facing north. The number of persons sitting between A and C is 4. The number of persons sitting between A and F is 3. B sits somewhere to the left of F. B and E sit adjacent to each other. C sits second to the right of B. Who sits at the third position from the right end?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা শাৰীত উত্তৰমুখী হৈ বহে। A আৰু C ৰ মাজত 4 জন বহে। A আৰু F ৰ মাজত 3 জন বহে। B F ৰ বাওঁফালে ক'ৰবাত বহে। B আৰু E ওচৰা-উচৰিকৈ বহে। C B ৰ পৰা দ্বিতীয় সোঁফালে বহে। সোঁমূৰৰ পৰা তৃতীয় স্থানত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order from left to right that satisfies every clue is A, D, E, B, F, C. Counting from the right end, the third position is held by B.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ A, D, E, B, F, C। সোঁমূৰৰ পৰা গণনা কৰিলে তৃতীয় স্থানত B বহে।"
+    }
+  },
+  {
+    "id": "hard-reason-seating-linear-008",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F sit in a row facing north. The number of persons sitting between F and D is 2. The number of persons sitting between E and A is 2. A sits immediately to the right of D. B sits at one of the ends. E sits immediately to the left of C. C sits at the fourth position from the left end. Who sits immediately to the left of E?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা শাৰীত উত্তৰমুখী হৈ বহে। F আৰু D ৰ মাজত 2 জন বহে। E আৰু A ৰ মাজত 2 জন বহে। A D ৰ ঠিক সোঁফালে বহে। B এটা মূৰত বহে। E C ৰ ঠিক বাওঁফালে বহে। C বাওঁৰ পৰা চতুৰ্থ স্থানত বহে। E ৰ ঠিক বাওঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "F",
+        "as": "F"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only order from left to right that satisfies every clue is B, F, E, C, D, A. E is at position 3, so the person immediately to the left is F.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ B, F, E, C, D, A। E য়ে 3 নম্বৰ স্থানত আছে, গতিকে ঠিক বাওঁফালে F বহে।"
+    }
+  },
+  {
+    "id": "hard-reason-seating-linear-009",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F sit in a row facing north. D and E sit adjacent to each other. The number of persons sitting between D and C is 3. C sits second to the right of F. B sits immediately to the right of F. The number of persons sitting between A and F is 2. The number of persons sitting between A and E is 3. Who sits second to the right of F?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা শাৰীত উত্তৰমুখী হৈ বহে। D আৰু E ওচৰা-উচৰিকৈ বহে। D আৰু C ৰ মাজত 3 জন বহে। C F ৰ পৰা দ্বিতীয় সোঁফালে বহে। B F ৰ ঠিক সোঁফালে বহে। A আৰু F ৰ মাজত 2 জন বহে। A আৰু E ৰ মাজত 3 জন বহে। F ৰ পৰা দ্বিতীয় সোঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order from left to right that satisfies every clue is D, E, F, B, C, A. F is at position 3, so two places to the right is C.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ D, E, F, B, C, A। F য়ে 3 নম্বৰ স্থানত আছে, গতিকে দুখন ঠাই সোঁফালে C বহে।"
+    }
+  },
+  {
+    "id": "hard-reason-seating-linear-010",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F sit in a row facing north. F sits immediately to the left of D. The number of persons sitting between D and E is 1. D sits at the third position from the left end. The number of persons sitting between F and C is 1. B sits immediately to the right of E. Who sits at the fourth position from the right end?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা শাৰীত উত্তৰমুখী হৈ বহে। F D ৰ ঠিক বাওঁফালে বহে। D আৰু E ৰ মাজত 1 জন বহে। D বাওঁৰ পৰা তৃতীয় স্থানত বহে। F আৰু C ৰ মাজত 1 জন বহে। B E ৰ ঠিক সোঁফালে বহে। সোঁমূৰৰ পৰা চতুৰ্থ স্থানত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order from left to right that satisfies every clue is A, F, D, C, E, B. Counting from the right end, the fourth position is held by D.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ A, F, D, C, E, B। সোঁমূৰৰ পৰা গণনা কৰিলে চতুৰ্থ স্থানত D বহে।"
+    }
+  },
+  {
+    "id": "hard-reason-seating-linear-011",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F sit in a row facing north. B sits second to the right of C. C sits at the second position from the left end. The number of persons sitting between D and E is 1. E sits third to the left of F. E sits somewhere to the left of D. Who sits immediately to the left of F?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা শাৰীত উত্তৰমুখী হৈ বহে। B C ৰ পৰা দ্বিতীয় সোঁফালে বহে। C বাওঁৰ পৰা দ্বিতীয় স্থানত বহে। D আৰু E ৰ মাজত 1 জন বহে। E F ৰ পৰা তৃতীয় বাওঁফালে বহে। E D ৰ বাওঁফালে ক'ৰবাত বহে। F ৰ ঠিক বাওঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order from left to right that satisfies every clue is A, C, E, B, D, F. F is at position 6, so the person immediately to the left is D.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ A, C, E, B, D, F। F য়ে 6 নম্বৰ স্থানত আছে, গতিকে ঠিক বাওঁফালে D বহে।"
+    }
+  },
+  {
+    "id": "hard-reason-seating-linear-012",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F sit in a row facing north. The number of persons sitting between F and E is 2. D sits somewhere to the left of F. A does not sit at either end. A sits somewhere to the left of D. F sits second to the right of A. C sits somewhere to the left of F. B and C sit adjacent to each other. The number of persons sitting between C and D is 2. Who sits second to the right of A?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা শাৰীত উত্তৰমুখী হৈ বহে। F আৰু E ৰ মাজত 2 জন বহে। D F ৰ বাওঁফালে ক'ৰবাত বহে। A কোনো মূৰত নবহে। A D ৰ বাওঁফালে ক'ৰবাত বহে। F A ৰ পৰা দ্বিতীয় সোঁফালে বহে। C F ৰ বাওঁফালে ক'ৰবাত বহে। B আৰু C ওচৰা-উচৰিকৈ বহে। C আৰু D ৰ মাজত 2 জন বহে। A ৰ পৰা দ্বিতীয় সোঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "F",
+        "as": "F"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only order from left to right that satisfies every clue is B, C, E, A, D, F. A is at position 4, so two places to the right is F.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ B, C, E, A, D, F। A য়ে 4 নম্বৰ স্থানত আছে, গতিকে দুখন ঠাই সোঁফালে F বহে।"
+    }
+  },
+  {
+    "id": "hard-reason-seating-linear-013",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F sit in a row facing north. C sits at the second position from the left end. F and C sit adjacent to each other. The number of persons sitting between A and C is 3. D sits second to the right of F. The number of persons sitting between A and F is 2. The number of persons sitting between F and E is 1. Who sits at the fifth position from the right end?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা শাৰীত উত্তৰমুখী হৈ বহে। C বাওঁৰ পৰা দ্বিতীয় স্থানত বহে। F আৰু C ওচৰা-উচৰিকৈ বহে। A আৰু C ৰ মাজত 3 জন বহে। D F ৰ পৰা দ্বিতীয় সোঁফালে বহে। A আৰু F ৰ মাজত 2 জন বহে। F আৰু E ৰ মাজত 1 জন বহে। সোঁমূৰৰ পৰা পঞ্চম স্থানত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order from left to right that satisfies every clue is E, C, F, B, D, A. Counting from the right end, the fifth position is held by C.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ E, C, F, B, D, A। সোঁমূৰৰ পৰা গণনা কৰিলে পঞ্চম স্থানত C বহে।"
+    }
+  },
+  {
+    "id": "hard-reason-seating-linear-014",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F sit in a row facing north. B and F sit adjacent to each other. The number of persons sitting between E and F is 1. C sits at the fifth position from the left end. The number of persons sitting between E and C is 1. C sits immediately to the left of D. Who sits immediately to the left of C?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা শাৰীত উত্তৰমুখী হৈ বহে। B আৰু F ওচৰা-উচৰিকৈ বহে। E আৰু F ৰ মাজত 1 জন বহে। C বাওঁৰ পৰা পঞ্চম স্থানত বহে। E আৰু C ৰ মাজত 1 জন বহে। C D ৰ ঠিক বাওঁফালে বহে। C ৰ ঠিক বাওঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only order from left to right that satisfies every clue is F, B, E, A, C, D. C is at position 5, so the person immediately to the left is A.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ F, B, E, A, C, D। C য়ে 5 নম্বৰ স্থানত আছে, গতিকে ঠিক বাওঁফালে A বহে।"
+    }
+  },
+  {
+    "id": "hard-reason-seating-linear-015",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F sit in a row facing north. A sits somewhere to the left of B. The number of persons sitting between A and F is 1. F and D sit adjacent to each other. B sits second to the right of C. E sits somewhere to the left of D. F sits at the third position from the left end. Who sits second to the right of E?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা শাৰীত উত্তৰমুখী হৈ বহে। A B ৰ বাওঁফালে ক'ৰবাত বহে। A আৰু F ৰ মাজত 1 জন বহে। F আৰু D ওচৰা-উচৰিকৈ বহে। B C ৰ পৰা দ্বিতীয় সোঁফালে বহে। E D ৰ বাওঁফালে ক'ৰবাত বহে। F বাওঁৰ পৰা তৃতীয় স্থানত বহে। E ৰ পৰা দ্বিতীয় সোঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "F",
+        "as": "F"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only order from left to right that satisfies every clue is E, D, F, C, A, B. E is at position 1, so two places to the right is F.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ E, D, F, C, A, B। E য়ে 1 নম্বৰ স্থানত আছে, গতিকে দুখন ঠাই সোঁফালে F বহে।"
+    }
+  },
+  {
+    "id": "hard-reason-seating-circular-001",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F sit around a circular table facing the centre. F sits second to the right of E. D sits opposite F. A sits second to the right of F. D sits second to the right of C. Who sits opposite A?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা বৃত্তাকাৰ মেজৰ চাৰিওফালে কেন্দ্ৰৰ ফালে মুখ কৰি বহে। F E ৰ পৰা দ্বিতীয় সোঁফালে বহে। D F ৰ বিপৰীত বহে। A F ৰ পৰা দ্বিতীয় সোঁফালে বহে। D C ৰ পৰা দ্বিতীয় সোঁফালে বহে। A ৰ বিপৰীত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only clockwise arrangement that satisfies every clue is A, C, F, B, E, D. The person opposite A, three seats away, is B.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ঘড়ীৰ কাঁটাৰ দিশত ক্ৰম A, C, F, B, E, D। A ৰ তিনিখন আসন দূৰত, অৰ্থাৎ বিপৰীত B বহে।"
+    }
+  },
+  {
+    "id": "hard-reason-seating-circular-002",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F sit around a circular table facing the centre. A sits second to the right of C. F sits immediately to the right of B. C sits immediately to the right of F. F sits second to the left of E. Who sits second to the right of E?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা বৃত্তাকাৰ মেজৰ চাৰিওফালে কেন্দ্ৰৰ ফালে মুখ কৰি বহে। A C ৰ পৰা দ্বিতীয় সোঁফালে বহে। F B ৰ ঠিক সোঁফালে বহে। C F ৰ ঠিক সোঁফালে বহে। F E ৰ পৰা দ্বিতীয় বাওঁফালে বহে। E ৰ পৰা দ্বিতীয় সোঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only clockwise arrangement that satisfies every clue is A, E, C, F, B, D. Two seats to the right of E is D.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ঘড়ীৰ কাঁটাৰ দিশত ক্ৰম A, E, C, F, B, D। E ৰ পৰা দুখন আসন সোঁফালে D বহে।"
+    }
+  },
+  {
+    "id": "hard-reason-seating-circular-003",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F sit around a circular table facing the centre. B sits second to the right of E. E is not adjacent to D. B sits immediately to the left of A. F sits second to the left of C. Who sits opposite C?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা বৃত্তাকাৰ মেজৰ চাৰিওফালে কেন্দ্ৰৰ ফালে মুখ কৰি বহে। B E ৰ পৰা দ্বিতীয় সোঁফালে বহে। E D ৰ ওচৰত নবহে। B A ৰ ঠিক বাওঁফালে বহে। F C ৰ পৰা দ্বিতীয় বাওঁফালে বহে। C ৰ বিপৰীত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only clockwise arrangement that satisfies every clue is A, B, C, E, F, D. The person opposite C, three seats away, is D.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ঘড়ীৰ কাঁটাৰ দিশত ক্ৰম A, B, C, E, F, D। C ৰ তিনিখন আসন দূৰত, অৰ্থাৎ বিপৰীত D বহে।"
+    }
+  },
+  {
+    "id": "hard-reason-seating-circular-004",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F sit around a circular table facing the centre. A is not adjacent to B. B sits second to the right of D. E is not adjacent to C. C sits immediately to the right of A. A sits opposite E. Who sits second to the right of E?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা বৃত্তাকাৰ মেজৰ চাৰিওফালে কেন্দ্ৰৰ ফালে মুখ কৰি বহে। A B ৰ ওচৰত নবহে। B D ৰ পৰা দ্বিতীয় সোঁফালে বহে। E C ৰ ওচৰত নবহে। C A ৰ ঠিক সোঁফালে বহে। A E ৰ বিপৰীত বহে। E ৰ পৰা দ্বিতীয় সোঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "F",
+        "as": "F"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only clockwise arrangement that satisfies every clue is A, F, B, E, D, C. Two seats to the right of E is F.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ঘড়ীৰ কাঁটাৰ দিশত ক্ৰম A, F, B, E, D, C। E ৰ পৰা দুখন আসন সোঁফালে F বহে।"
+    }
+  },
+  {
+    "id": "hard-reason-seating-circular-005",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F sit around a circular table facing the centre. C is not adjacent to D. E is not adjacent to F. F sits second to the right of E. C is not adjacent to B. A sits second to the right of F. E sits opposite B. A sits opposite D. Who sits opposite E?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা বৃত্তাকাৰ মেজৰ চাৰিওফালে কেন্দ্ৰৰ ফালে মুখ কৰি বহে। C D ৰ ওচৰত নবহে। E F ৰ ওচৰত নবহে। F E ৰ পৰা দ্বিতীয় সোঁফালে বহে। C B ৰ ওচৰত নবহে। A F ৰ পৰা দ্বিতীয় সোঁফালে বহে। E B ৰ বিপৰীত বহে। A D ৰ বিপৰীত বহে। E ৰ বিপৰীত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only clockwise arrangement that satisfies every clue is A, B, F, D, E, C. The person opposite E, three seats away, is B.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ঘড়ীৰ কাঁটাৰ দিশত ক্ৰম A, B, F, D, E, C। E ৰ তিনিখন আসন দূৰত, অৰ্থাৎ বিপৰীত B বহে।"
+    }
+  },
+  {
+    "id": "hard-reason-seating-circular-006",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F sit around a circular table facing the centre. F sits second to the left of E. A sits second to the left of B. D sits immediately to the right of C. B sits opposite D. Who sits second to the right of F?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা বৃত্তাকাৰ মেজৰ চাৰিওফালে কেন্দ্ৰৰ ফালে মুখ কৰি বহে। F E ৰ পৰা দ্বিতীয় বাওঁফালে বহে। A B ৰ পৰা দ্বিতীয় বাওঁফালে বহে। D C ৰ ঠিক সোঁফালে বহে। B D ৰ বিপৰীত বহে। F ৰ পৰা দ্বিতীয় সোঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only clockwise arrangement that satisfies every clue is A, D, C, E, B, F. Two seats to the right of F is E.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ঘড়ীৰ কাঁটাৰ দিশত ক্ৰম A, D, C, E, B, F। F ৰ পৰা দুখন আসন সোঁফালে E বহে।"
+    }
+  },
+  {
+    "id": "hard-reason-seating-circular-007",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F sit around a circular table facing the centre. A sits immediately to the right of F. C sits immediately to the left of D. D is not adjacent to E. A sits second to the left of D. Who sits opposite A?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা বৃত্তাকাৰ মেজৰ চাৰিওফালে কেন্দ্ৰৰ ফালে মুখ কৰি বহে। A F ৰ ঠিক সোঁফালে বহে। C D ৰ ঠিক বাওঁফালে বহে। D E ৰ ওচৰত নবহে। A D ৰ পৰা দ্বিতীয় বাওঁফালে বহে। A ৰ বিপৰীত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only clockwise arrangement that satisfies every clue is A, F, E, B, D, C. The person opposite A, three seats away, is B.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ঘড়ীৰ কাঁটাৰ দিশত ক্ৰম A, F, E, B, D, C। A ৰ তিনিখন আসন দূৰত, অৰ্থাৎ বিপৰীত B বহে।"
+    }
+  },
+  {
+    "id": "hard-reason-seating-circular-008",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F sit around a circular table facing the centre. A sits opposite F. B sits second to the right of E. D sits immediately to the right of B. F sits second to the right of B. Who sits second to the right of E?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা বৃত্তাকাৰ মেজৰ চাৰিওফালে কেন্দ্ৰৰ ফালে মুখ কৰি বহে। A F ৰ বিপৰীত বহে। B E ৰ পৰা দ্বিতীয় সোঁফালে বহে। D B ৰ ঠিক সোঁফালে বহে। F B ৰ পৰা দ্বিতীয় সোঁফালে বহে। E ৰ পৰা দ্বিতীয় সোঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only clockwise arrangement that satisfies every clue is A, E, C, F, D, B. Two seats to the right of E is B.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ঘড়ীৰ কাঁটাৰ দিশত ক্ৰম A, E, C, F, D, B। E ৰ পৰা দুখন আসন সোঁফালে B বহে।"
+    }
+  },
+  {
+    "id": "hard-reason-seating-circular-009",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F sit around a circular table facing the centre. C sits opposite A. A is not adjacent to E. B is not adjacent to C. E sits second to the left of A. F sits opposite D. F sits second to the left of B. Who sits opposite E?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা বৃত্তাকাৰ মেজৰ চাৰিওফালে কেন্দ্ৰৰ ফালে মুখ কৰি বহে। C A ৰ বিপৰীত বহে। A E ৰ ওচৰত নবহে। B C ৰ ওচৰত নবহে। E A ৰ পৰা দ্বিতীয় বাওঁফালে বহে। F D ৰ বিপৰীত বহে। F B ৰ পৰা দ্বিতীয় বাওঁফালে বহে। E ৰ বিপৰীত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only clockwise arrangement that satisfies every clue is A, F, E, C, D, B. The person opposite E, three seats away, is B.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ঘড়ীৰ কাঁটাৰ দিশত ক্ৰম A, F, E, C, D, B। E ৰ তিনিখন আসন দূৰত, অৰ্থাৎ বিপৰীত B বহে।"
+    }
+  },
+  {
+    "id": "hard-reason-seating-circular-010",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F sit around a circular table facing the centre. E sits opposite A. F sits second to the left of D. D is not adjacent to A. F sits immediately to the right of B. Who sits second to the right of E?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা বৃত্তাকাৰ মেজৰ চাৰিওফালে কেন্দ্ৰৰ ফালে মুখ কৰি বহে। E A ৰ বিপৰীত বহে। F D ৰ পৰা দ্বিতীয় বাওঁফালে বহে। D A ৰ ওচৰত নবহে। F B ৰ ঠিক সোঁফালে বহে। E ৰ পৰা দ্বিতীয় সোঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The only clockwise arrangement that satisfies every clue is A, C, D, E, F, B. Two seats to the right of E is C.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ঘড়ীৰ কাঁটাৰ দিশত ক্ৰম A, C, D, E, F, B। E ৰ পৰা দুখন আসন সোঁফালে C বহে।"
+    }
+  },
+  {
+    "id": "hard-reason-seating-circular-011",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F sit around a circular table facing the centre. D sits immediately to the right of F. D sits second to the left of B. A sits immediately to the right of E. Who sits opposite D?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা বৃত্তাকাৰ মেজৰ চাৰিওফালে কেন্দ্ৰৰ ফালে মুখ কৰি বহে। D F ৰ ঠিক সোঁফালে বহে। D B ৰ পৰা দ্বিতীয় বাওঁফালে বহে। A E ৰ ঠিক সোঁফালে বহে। D ৰ বিপৰীত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only clockwise arrangement that satisfies every clue is A, E, B, C, D, F. The person opposite D, three seats away, is E.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ঘড়ীৰ কাঁটাৰ দিশত ক্ৰম A, E, B, C, D, F। D ৰ তিনিখন আসন দূৰত, অৰ্থাৎ বিপৰীত E বহে।"
+    }
+  },
+  {
+    "id": "hard-reason-seating-circular-012",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F sit around a circular table facing the centre. F sits immediately to the left of C. C sits second to the right of B. F sits opposite A. D sits immediately to the left of A. Who sits second to the right of E?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা বৃত্তাকাৰ মেজৰ চাৰিওফালে কেন্দ্ৰৰ ফালে মুখ কৰি বহে। F C ৰ ঠিক বাওঁফালে বহে। C B ৰ পৰা দ্বিতীয় সোঁফালে বহে। F A ৰ বিপৰীত বহে। D A ৰ ঠিক বাওঁফালে বহে। E ৰ পৰা দ্বিতীয় সোঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "F",
+        "as": "F"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The only clockwise arrangement that satisfies every clue is A, D, C, F, B, E. Two seats to the right of E is F.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ঘড়ীৰ কাঁটাৰ দিশত ক্ৰম A, D, C, F, B, E। E ৰ পৰা দুখন আসন সোঁফালে F বহে।"
+    }
+  },
+  {
+    "id": "hard-reason-seating-circular-013",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F sit around a circular table facing the centre. C sits immediately to the left of B. C sits opposite F. C sits second to the left of E. F sits immediately to the left of D. Who sits opposite A?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা বৃত্তাকাৰ মেজৰ চাৰিওফালে কেন্দ্ৰৰ ফালে মুখ কৰি বহে। C B ৰ ঠিক বাওঁফালে বহে। C F ৰ বিপৰীত বহে। C E ৰ পৰা দ্বিতীয় বাওঁফালে বহে। F D ৰ ঠিক বাওঁফালে বহে। A ৰ বিপৰীত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The only clockwise arrangement that satisfies every clue is A, D, F, E, B, C. The person opposite A, three seats away, is E.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ঘড়ীৰ কাঁটাৰ দিশত ক্ৰম A, D, F, E, B, C। A ৰ তিনিখন আসন দূৰত, অৰ্থাৎ বিপৰীত E বহে।"
+    }
+  },
+  {
+    "id": "hard-reason-seating-circular-014",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F sit around a circular table facing the centre. F is not adjacent to B. C is not adjacent to E. A sits opposite F. C sits opposite B. F sits second to the right of B. Who sits second to the right of D?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা বৃত্তাকাৰ মেজৰ চাৰিওফালে কেন্দ্ৰৰ ফালে মুখ কৰি বহে। F B ৰ ওচৰত নবহে। C E ৰ ওচৰত নবহে। A F ৰ বিপৰীত বহে। C B ৰ বিপৰীত বহে। F B ৰ পৰা দ্বিতীয় সোঁফালে বহে। D ৰ পৰা দ্বিতীয় সোঁফালে কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only clockwise arrangement that satisfies every clue is A, D, C, F, E, B. Two seats to the right of D is B.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ঘড়ীৰ কাঁটাৰ দিশত ক্ৰম A, D, C, F, E, B। D ৰ পৰা দুখন আসন সোঁফালে B বহে।"
+    }
+  },
+  {
+    "id": "hard-reason-seating-circular-015",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F sit around a circular table facing the centre. C is not adjacent to E. B sits immediately to the right of F. C sits immediately to the right of D. D sits second to the right of F. Who sits opposite D?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা বৃত্তাকাৰ মেজৰ চাৰিওফালে কেন্দ্ৰৰ ফালে মুখ কৰি বহে। C E ৰ ওচৰত নবহে। B F ৰ ঠিক সোঁফালে বহে। C D ৰ ঠিক সোঁফালে বহে। D F ৰ পৰা দ্বিতীয় সোঁফালে বহে। D ৰ বিপৰীত কোন বহে?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The only clockwise arrangement that satisfies every clue is A, C, D, B, F, E. The person opposite D, three seats away, is E.",
+      "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ঘড়ীৰ কাঁটাৰ দিশত ক্ৰম A, C, D, B, F, E। D ৰ তিনিখন আসন দূৰত, অৰ্থাৎ বিপৰীত E বহে।"
+    }
+  },
+  {
+    "id": "hard-reason-floor-puzzle-001",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F live on six different floors of a building, numbered 1 to 6 from the ground floor upwards. The number of floors between E and F is 3. E lives on floor 5. E lives immediately below D. B lives two floors above A. Who lives on floor 1?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা ছয়তলীয়া ঘৰৰ 1 ৰ পৰা 6 লৈ নম্বৰ কৰা বেলেগ বেলেগ তলাত থাকে। E আৰু F ৰ মাজত 3 টা তলা আছে। E য়ে 5 নম্বৰ তলাত থাকে। E D ৰ ঠিক তলৰ তলাত থাকে। B A ৰ দুতলা ওপৰত থাকে। 1 নম্বৰ তলাত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "F",
+        "as": "F"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Reading the floors from 1 (ground) to 6, the only order that satisfies every clue is F, A, C, B, E, D. Floor 1 is occupied by F.",
+      "as": "1 (ভূমি) ৰ পৰা 6 লৈ তলাবোৰ পঢ়িলে সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম F, A, C, B, E, D। 1 নম্বৰ তলাত F থাকে।"
+    }
+  },
+  {
+    "id": "hard-reason-floor-puzzle-002",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F live on six different floors of a building, numbered 1 to 6 from the ground floor upwards. The number of floors between A and F is 1. The number of floors between B and E is 1. D lives on floor 2. E lives above C. The number of floors between E and F is 2. E lives two floors above B. C lives above D. On which floor does A live?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা ছয়তলীয়া ঘৰৰ 1 ৰ পৰা 6 লৈ নম্বৰ কৰা বেলেগ বেলেগ তলাত থাকে। A আৰু F ৰ মাজত 1 টা তলা আছে। B আৰু E ৰ মাজত 1 টা তলা আছে। D য়ে 2 নম্বৰ তলাত থাকে। E C ৰ ওপৰত থাকে। E আৰু F ৰ মাজত 2 টা তলা আছে। E B ৰ দুতলা ওপৰত থাকে। C D ৰ ওপৰত থাকে। A কোন তলাত থাকে?"
+    },
+    "options": [
+      {
+        "en": "3",
+        "as": "3"
+      },
+      {
+        "en": "2",
+        "as": "2"
+      },
+      {
+        "en": "1",
+        "as": "1"
+      },
+      {
+        "en": "4",
+        "as": "4"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Reading the floors from 1 (ground) to 6, the only order that satisfies every clue is A, D, F, B, C, E. A is on floor 1.",
+      "as": "1 (ভূমি) ৰ পৰা 6 লৈ তলাবোৰ পঢ়িলে সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম A, D, F, B, C, E। A য়ে 1 নম্বৰ তলাত থাকে।"
+    }
+  },
+  {
+    "id": "hard-reason-floor-puzzle-003",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F live on six different floors of a building, numbered 1 to 6 from the ground floor upwards. The number of floors between E and B is 1. The number of floors between E and C is 2. C lives above E. F lives immediately above E. F lives on an even-numbered floor. C lives immediately below D. Who lives on floor 2?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা ছয়তলীয়া ঘৰৰ 1 ৰ পৰা 6 লৈ নম্বৰ কৰা বেলেগ বেলেগ তলাত থাকে। E আৰু B ৰ মাজত 1 টা তলা আছে। E আৰু C ৰ মাজত 2 টা তলা আছে। C E ৰ ওপৰত থাকে। F E ৰ ঠিক ওপৰৰ তলাত থাকে। F য়ে যুগ্ম নম্বৰৰ তলাত থাকে। C D ৰ ঠিক তলৰ তলাত থাকে। 2 নম্বৰ তলাত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "F",
+        "as": "F"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Reading the floors from 1 (ground) to 6, the only order that satisfies every clue is E, F, B, C, D, A. Floor 2 is occupied by F.",
+      "as": "1 (ভূমি) ৰ পৰা 6 লৈ তলাবোৰ পঢ়িলে সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম E, F, B, C, D, A। 2 নম্বৰ তলাত F থাকে।"
+    }
+  },
+  {
+    "id": "hard-reason-floor-puzzle-004",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F live on six different floors of a building, numbered 1 to 6 from the ground floor upwards. The number of floors between B and D is 1. F lives above A. A lives on an even-numbered floor. F lives above E. F lives immediately below B. The number of floors between E and C is 4. On which floor does A live?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা ছয়তলীয়া ঘৰৰ 1 ৰ পৰা 6 লৈ নম্বৰ কৰা বেলেগ বেলেগ তলাত থাকে। B আৰু D ৰ মাজত 1 টা তলা আছে। F A ৰ ওপৰত থাকে। A য়ে যুগ্ম নম্বৰৰ তলাত থাকে। F E ৰ ওপৰত থাকে। F B ৰ ঠিক তলৰ তলাত থাকে। E আৰু C ৰ মাজত 4 টা তলা আছে। A কোন তলাত থাকে?"
+    },
+    "options": [
+      {
+        "en": "3",
+        "as": "3"
+      },
+      {
+        "en": "4",
+        "as": "4"
+      },
+      {
+        "en": "1",
+        "as": "1"
+      },
+      {
+        "en": "2",
+        "as": "2"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Reading the floors from 1 (ground) to 6, the only order that satisfies every clue is E, A, D, F, B, C. A is on floor 2.",
+      "as": "1 (ভূমি) ৰ পৰা 6 লৈ তলাবোৰ পঢ়িলে সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম E, A, D, F, B, C। A য়ে 2 নম্বৰ তলাত থাকে।"
+    }
+  },
+  {
+    "id": "hard-reason-floor-puzzle-005",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F live on six different floors of a building, numbered 1 to 6 from the ground floor upwards. A lives on floor 5. The number of floors between E and A is 2. The number of floors between C and D is 2. E lives above D. B lives on floor 6. Who lives on floor 3?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা ছয়তলীয়া ঘৰৰ 1 ৰ পৰা 6 লৈ নম্বৰ কৰা বেলেগ বেলেগ তলাত থাকে। A য়ে 5 নম্বৰ তলাত থাকে। E আৰু A ৰ মাজত 2 টা তলা আছে। C আৰু D ৰ মাজত 2 টা তলা আছে। E D ৰ ওপৰত থাকে। B য়ে 6 নম্বৰ তলাত থাকে। 3 নম্বৰ তলাত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "F",
+        "as": "F"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Reading the floors from 1 (ground) to 6, the only order that satisfies every clue is D, E, F, C, A, B. Floor 3 is occupied by F.",
+      "as": "1 (ভূমি) ৰ পৰা 6 লৈ তলাবোৰ পঢ়িলে সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম D, E, F, C, A, B। 3 নম্বৰ তলাত F থাকে।"
+    }
+  },
+  {
+    "id": "hard-reason-floor-puzzle-006",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F live on six different floors of a building, numbered 1 to 6 from the ground floor upwards. The number of floors between B and A is 3. E lives above B. F lives on floor 1. D lives immediately below A. D lives immediately above C. On which floor does E live?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা ছয়তলীয়া ঘৰৰ 1 ৰ পৰা 6 লৈ নম্বৰ কৰা বেলেগ বেলেগ তলাত থাকে। B আৰু A ৰ মাজত 3 টা তলা আছে। E B ৰ ওপৰত থাকে। F য়ে 1 নম্বৰ তলাত থাকে। D A ৰ ঠিক তলৰ তলাত থাকে। D C ৰ ঠিক ওপৰৰ তলাত থাকে। E কোন তলাত থাকে?"
+    },
+    "options": [
+      {
+        "en": "1",
+        "as": "1"
+      },
+      {
+        "en": "4",
+        "as": "4"
+      },
+      {
+        "en": "2",
+        "as": "2"
+      },
+      {
+        "en": "3",
+        "as": "3"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Reading the floors from 1 (ground) to 6, the only order that satisfies every clue is F, B, E, C, D, A. E is on floor 3.",
+      "as": "1 (ভূমি) ৰ পৰা 6 লৈ তলাবোৰ পঢ়িলে সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম F, B, E, C, D, A। E য়ে 3 নম্বৰ তলাত থাকে।"
+    }
+  },
+  {
+    "id": "hard-reason-floor-puzzle-007",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F live on six different floors of a building, numbered 1 to 6 from the ground floor upwards. D lives above A. C lives immediately below E. D lives above F. B lives two floors above A. The number of floors between D and F is 3. B lives on floor 6. Who lives on floor 4?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা ছয়তলীয়া ঘৰৰ 1 ৰ পৰা 6 লৈ নম্বৰ কৰা বেলেগ বেলেগ তলাত থাকে। D A ৰ ওপৰত থাকে। C E ৰ ঠিক তলৰ তলাত থাকে। D F ৰ ওপৰত থাকে। B A ৰ দুতলা ওপৰত থাকে। D আৰু F ৰ মাজত 3 টা তলা আছে। B য়ে 6 নম্বৰ তলাত থাকে। 4 নম্বৰ তলাত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Reading the floors from 1 (ground) to 6, the only order that satisfies every clue is F, C, E, A, D, B. Floor 4 is occupied by A.",
+      "as": "1 (ভূমি) ৰ পৰা 6 লৈ তলাবোৰ পঢ়িলে সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম F, C, E, A, D, B। 4 নম্বৰ তলাত A থাকে।"
+    }
+  },
+  {
+    "id": "hard-reason-floor-puzzle-008",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F live on six different floors of a building, numbered 1 to 6 from the ground floor upwards. F lives above D. A lives two floors above B. D lives on floor 3. The number of floors between C and D is 1. E lives immediately below F. On which floor does A live?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা ছয়তলীয়া ঘৰৰ 1 ৰ পৰা 6 লৈ নম্বৰ কৰা বেলেগ বেলেগ তলাত থাকে। F D ৰ ওপৰত থাকে। A B ৰ দুতলা ওপৰত থাকে। D য়ে 3 নম্বৰ তলাত থাকে। C আৰু D ৰ মাজত 1 টা তলা আছে। E F ৰ ঠিক তলৰ তলাত থাকে। A কোন তলাত থাকে?"
+    },
+    "options": [
+      {
+        "en": "4",
+        "as": "4"
+      },
+      {
+        "en": "3",
+        "as": "3"
+      },
+      {
+        "en": "1",
+        "as": "1"
+      },
+      {
+        "en": "2",
+        "as": "2"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Reading the floors from 1 (ground) to 6, the only order that satisfies every clue is C, B, D, A, E, F. A is on floor 4.",
+      "as": "1 (ভূমি) ৰ পৰা 6 লৈ তলাবোৰ পঢ়িলে সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম C, B, D, A, E, F। A য়ে 4 নম্বৰ তলাত থাকে।"
+    }
+  },
+  {
+    "id": "hard-reason-floor-puzzle-009",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F live on six different floors of a building, numbered 1 to 6 from the ground floor upwards. F lives on floor 4. The number of floors between C and F is 2. F lives above E. F lives above D. A lives immediately below B. The number of floors between B and D is 3. Who lives on floor 5?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা ছয়তলীয়া ঘৰৰ 1 ৰ পৰা 6 লৈ নম্বৰ কৰা বেলেগ বেলেগ তলাত থাকে। F য়ে 4 নম্বৰ তলাত থাকে। C আৰু F ৰ মাজত 2 টা তলা আছে। F E ৰ ওপৰত থাকে। F D ৰ ওপৰত থাকে। A B ৰ ঠিক তলৰ তলাত থাকে। B আৰু D ৰ মাজত 3 টা তলা আছে। 5 নম্বৰ তলাত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Reading the floors from 1 (ground) to 6, the only order that satisfies every clue is C, D, E, F, A, B. Floor 5 is occupied by A.",
+      "as": "1 (ভূমি) ৰ পৰা 6 লৈ তলাবোৰ পঢ়িলে সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম C, D, E, F, A, B। 5 নম্বৰ তলাত A থাকে।"
+    }
+  },
+  {
+    "id": "hard-reason-floor-puzzle-010",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F live on six different floors of a building, numbered 1 to 6 from the ground floor upwards. E lives above B. The number of floors between F and A is 2. The number of floors between A and E is 4. A lives immediately below B. C lives two floors above D. On which floor does C live?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা ছয়তলীয়া ঘৰৰ 1 ৰ পৰা 6 লৈ নম্বৰ কৰা বেলেগ বেলেগ তলাত থাকে। E B ৰ ওপৰত থাকে। F আৰু A ৰ মাজত 2 টা তলা আছে। A আৰু E ৰ মাজত 4 টা তলা আছে। A B ৰ ঠিক তলৰ তলাত থাকে। C D ৰ দুতলা ওপৰত থাকে। C কোন তলাত থাকে?"
+    },
+    "options": [
+      {
+        "en": "3",
+        "as": "3"
+      },
+      {
+        "en": "2",
+        "as": "2"
+      },
+      {
+        "en": "5",
+        "as": "5"
+      },
+      {
+        "en": "1",
+        "as": "1"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Reading the floors from 1 (ground) to 6, the only order that satisfies every clue is A, B, D, F, C, E. C is on floor 5.",
+      "as": "1 (ভূমি) ৰ পৰা 6 লৈ তলাবোৰ পঢ়িলে সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম A, B, D, F, C, E। C য়ে 5 নম্বৰ তলাত থাকে।"
+    }
+  },
+  {
+    "id": "hard-reason-floor-puzzle-011",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F live on six different floors of a building, numbered 1 to 6 from the ground floor upwards. A lives immediately below E. E lives above C. A lives above F. The number of floors between C and E is 2. The number of floors between D and F is 1. The number of floors between A and B is 3. D lives immediately above C. Who lives on floor 6?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা ছয়তলীয়া ঘৰৰ 1 ৰ পৰা 6 লৈ নম্বৰ কৰা বেলেগ বেলেগ তলাত থাকে। A E ৰ ঠিক তলৰ তলাত থাকে। E C ৰ ওপৰত থাকে। A F ৰ ওপৰত থাকে। C আৰু E ৰ মাজত 2 টা তলা আছে। D আৰু F ৰ মাজত 1 টা তলা আছে। A আৰু B ৰ মাজত 3 টা তলা আছে। D C ৰ ঠিক ওপৰৰ তলাত থাকে। 6 নম্বৰ তলাত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "E",
+        "as": "E"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Reading the floors from 1 (ground) to 6, the only order that satisfies every clue is B, F, C, D, A, E. Floor 6 is occupied by E.",
+      "as": "1 (ভূমি) ৰ পৰা 6 লৈ তলাবোৰ পঢ়িলে সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম B, F, C, D, A, E। 6 নম্বৰ তলাত E থাকে।"
+    }
+  },
+  {
+    "id": "hard-reason-floor-puzzle-012",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F live on six different floors of a building, numbered 1 to 6 from the ground floor upwards. The number of floors between C and F is 1. C lives immediately above A. C lives above E. The number of floors between F and B is 1. B lives immediately below E. D lives above A. On which floor does D live?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা ছয়তলীয়া ঘৰৰ 1 ৰ পৰা 6 লৈ নম্বৰ কৰা বেলেগ বেলেগ তলাত থাকে। C আৰু F ৰ মাজত 1 টা তলা আছে। C A ৰ ঠিক ওপৰৰ তলাত থাকে। C E ৰ ওপৰত থাকে। F আৰু B ৰ মাজত 1 টা তলা আছে। B E ৰ ঠিক তলৰ তলাত থাকে। D A ৰ ওপৰত থাকে। D কোন তলাত থাকে?"
+    },
+    "options": [
+      {
+        "en": "3",
+        "as": "3"
+      },
+      {
+        "en": "6",
+        "as": "6"
+      },
+      {
+        "en": "1",
+        "as": "1"
+      },
+      {
+        "en": "2",
+        "as": "2"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Reading the floors from 1 (ground) to 6, the only order that satisfies every clue is B, E, F, A, C, D. D is on floor 6.",
+      "as": "1 (ভূমি) ৰ পৰা 6 লৈ তলাবোৰ পঢ়িলে সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম B, E, F, A, C, D। D য়ে 6 নম্বৰ তলাত থাকে।"
+    }
+  },
+  {
+    "id": "hard-reason-floor-puzzle-013",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F live on six different floors of a building, numbered 1 to 6 from the ground floor upwards. C lives on floor 1. The number of floors between C and D is 2. C lives immediately below A. The number of floors between A and E is 2. F lives on floor 3. Who lives on floor 1?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা ছয়তলীয়া ঘৰৰ 1 ৰ পৰা 6 লৈ নম্বৰ কৰা বেলেগ বেলেগ তলাত থাকে। C য়ে 1 নম্বৰ তলাত থাকে। C আৰু D ৰ মাজত 2 টা তলা আছে। C A ৰ ঠিক তলৰ তলাত থাকে। A আৰু E ৰ মাজত 2 টা তলা আছে। F য়ে 3 নম্বৰ তলাত থাকে। 1 নম্বৰ তলাত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "as": "A"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Reading the floors from 1 (ground) to 6, the only order that satisfies every clue is C, A, F, D, E, B. Floor 1 is occupied by C.",
+      "as": "1 (ভূমি) ৰ পৰা 6 লৈ তলাবোৰ পঢ়িলে সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম C, A, F, D, E, B। 1 নম্বৰ তলাত C থাকে।"
+    }
+  },
+  {
+    "id": "hard-reason-floor-puzzle-014",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F live on six different floors of a building, numbered 1 to 6 from the ground floor upwards. The number of floors between D and E is 2. E lives above D. The number of floors between C and F is 2. F lives above C. The number of floors between D and F is 3. F lives on an even-numbered floor. A lives two floors above D. On which floor does B live?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা ছয়তলীয়া ঘৰৰ 1 ৰ পৰা 6 লৈ নম্বৰ কৰা বেলেগ বেলেগ তলাত থাকে। D আৰু E ৰ মাজত 2 টা তলা আছে। E D ৰ ওপৰত থাকে। C আৰু F ৰ মাজত 2 টা তলা আছে। F C ৰ ওপৰত থাকে। D আৰু F ৰ মাজত 3 টা তলা আছে। F য়ে যুগ্ম নম্বৰৰ তলাত থাকে। A D ৰ দুতলা ওপৰত থাকে। B কোন তলাত থাকে?"
+    },
+    "options": [
+      {
+        "en": "3",
+        "as": "3"
+      },
+      {
+        "en": "2",
+        "as": "2"
+      },
+      {
+        "en": "1",
+        "as": "1"
+      },
+      {
+        "en": "4",
+        "as": "4"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Reading the floors from 1 (ground) to 6, the only order that satisfies every clue is B, D, C, A, E, F. B is on floor 1.",
+      "as": "1 (ভূমি) ৰ পৰা 6 লৈ তলাবোৰ পঢ়িলে সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম B, D, C, A, E, F। B য়ে 1 নম্বৰ তলাত থাকে।"
+    }
+  },
+  {
+    "id": "hard-reason-floor-puzzle-015",
+    "q": {
+      "en": "Six friends A, B, C, D, E and F live on six different floors of a building, numbered 1 to 6 from the ground floor upwards. A lives immediately below D. B lives on floor 4. The number of floors between C and D is 1. F lives immediately above C. Who lives on floor 2?",
+      "as": "ছয়জন বন্ধু A, B, C, D, E আৰু F এটা ছয়তলীয়া ঘৰৰ 1 ৰ পৰা 6 লৈ নম্বৰ কৰা বেলেগ বেলেগ তলাত থাকে। A D ৰ ঠিক তলৰ তলাত থাকে। B য়ে 4 নম্বৰ তলাত থাকে। C আৰু D ৰ মাজত 1 টা তলা আছে। F C ৰ ঠিক ওপৰৰ তলাত থাকে। 2 নম্বৰ তলাত কোন থাকে?"
+    },
+    "options": [
+      {
+        "en": "D",
+        "as": "D"
+      },
+      {
+        "en": "B",
+        "as": "B"
+      },
+      {
+        "en": "C",
+        "as": "C"
+      },
+      {
+        "en": "A",
+        "as": "A"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Reading the floors from 1 (ground) to 6, the only order that satisfies every clue is E, A, D, B, C, F. Floor 2 is occupied by A.",
+      "as": "1 (ভূমি) ৰ পৰা 6 লৈ তলাবোৰ পঢ়িলে সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম E, A, D, B, C, F। 2 নম্বৰ তলাত A থাকে।"
+    }
+  },
+  {
+    "id": "hard-reason-blood-relations-001",
+    "q": {
+      "en": "P is the son of Q. Q is the sister of R. R is the father of S. How is P related to R?",
+      "as": "P, Q ৰ পুত্ৰ। Q, R ৰ ভগী। R, S ৰ পিতৃ। P ৰ সৈতে R ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "uncle",
+        "as": "খুৰা"
+      },
+      {
+        "en": "cousin",
+        "as": "কাজিন"
+      },
+      {
+        "en": "nephew",
+        "as": "ভাগিন"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Work the chain one link at a time. The stated relations fix the family tree, so the only relation that fits is nephew. The other options would need a link the statements do not provide.",
+      "as": "শৃংখলাটো এটা এটা লিংকেৰে অনুসৰণ কৰক। দিয়া সম্পৰ্কবোৰে পৰিয়াল-বৃক্ষ নিৰ্ধাৰণ কৰে, গতিকে একমাত্ৰ সঠিক সম্পৰ্ক ভাগিন। আন বিকল্পবোৰৰ বাবে সূত্ৰত নথকা লিংক লাগিব।"
+    }
+  },
+  {
+    "id": "hard-reason-blood-relations-002",
+    "q": {
+      "en": "A is the father of B. B is the sister of C. C is the son of D. How is D related to A?",
+      "as": "A, B ৰ পিতৃ। B, C ৰ ভগী। C, D ৰ পুত্ৰ। A ৰ সৈতে D ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "wife",
+        "as": "পত্নী"
+      },
+      {
+        "en": "sister",
+        "as": "ভগী"
+      },
+      {
+        "en": "mother",
+        "as": "মাক"
+      },
+      {
+        "en": "daughter",
+        "as": "জীয়েক"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Work the chain one link at a time. The stated relations fix the family tree, so the only relation that fits is wife. The other options would need a link the statements do not provide.",
+      "as": "শৃংখলাটো এটা এটা লিংকেৰে অনুসৰণ কৰক। দিয়া সম্পৰ্কবোৰে পৰিয়াল-বৃক্ষ নিৰ্ধাৰণ কৰে, গতিকে একমাত্ৰ সঠিক সম্পৰ্ক পত্নী। আন বিকল্পবোৰৰ বাবে সূত্ৰত নথকা লিংক লাগিব।"
+    }
+  },
+  {
+    "id": "hard-reason-blood-relations-003",
+    "q": {
+      "en": "M is the mother of N. N is the brother of O. O is the daughter of P. How is M related to P?",
+      "as": "M, N ৰ মাক। N, O ৰ ভাই। O, P ৰ জীয়েক। P ৰ সৈতে M ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "sister",
+        "as": "ভগী"
+      },
+      {
+        "en": "mother",
+        "as": "মাক"
+      },
+      {
+        "en": "wife",
+        "as": "পত্নী"
+      },
+      {
+        "en": "daughter",
+        "as": "জীয়েক"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Work the chain one link at a time. The stated relations fix the family tree, so the only relation that fits is wife. The other options would need a link the statements do not provide.",
+      "as": "শৃংখলাটো এটা এটা লিংকেৰে অনুসৰণ কৰক। দিয়া সম্পৰ্কবোৰে পৰিয়াল-বৃক্ষ নিৰ্ধাৰণ কৰে, গতিকে একমাত্ৰ সঠিক সম্পৰ্ক পত্নী। আন বিকল্পবোৰৰ বাবে সূত্ৰত নথকা লিংক লাগিব।"
+    }
+  },
+  {
+    "id": "hard-reason-blood-relations-004",
+    "q": {
+      "en": "X is the brother of Y, and Y is the mother of Z. What is X to Z?",
+      "as": "X, Y ৰ ভাই। Y, Z ৰ মাক। Z ৰ সৈতে X ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "cousin",
+        "as": "কাজিন"
+      },
+      {
+        "en": "father",
+        "as": "পিতৃ"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "maternal uncle",
+        "as": "মোমাই"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Work the chain one link at a time. The stated relations fix the family tree, so the only relation that fits is maternal uncle. The other options would need a link the statements do not provide.",
+      "as": "শৃংখলাটো এটা এটা লিংকেৰে অনুসৰণ কৰক। দিয়া সম্পৰ্কবোৰে পৰিয়াল-বৃক্ষ নিৰ্ধাৰণ কৰে, গতিকে একমাত্ৰ সঠিক সম্পৰ্ক মোমাই। আন বিকল্পবোৰৰ বাবে সূত্ৰত নথকা লিংক লাগিব।"
+    }
+  },
+  {
+    "id": "hard-reason-blood-relations-005",
+    "q": {
+      "en": "G is the daughter of H. H is the son of I. I is the father of J. How is G related to J?",
+      "as": "G, H ৰ জীয়েক। H, I ৰ পুত্ৰ। I, J ৰ পিতৃ। J ৰ সৈতে G ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "cousin",
+        "as": "কাজিন"
+      },
+      {
+        "en": "daughter",
+        "as": "জীয়েক"
+      },
+      {
+        "en": "niece",
+        "as": "ভতিজী"
+      },
+      {
+        "en": "sister",
+        "as": "ভগী"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Work the chain one link at a time. The stated relations fix the family tree, so the only relation that fits is niece. The other options would need a link the statements do not provide.",
+      "as": "শৃংখলাটো এটা এটা লিংকেৰে অনুসৰণ কৰক। দিয়া সম্পৰ্কবোৰে পৰিয়াল-বৃক্ষ নিৰ্ধাৰণ কৰে, গতিকে একমাত্ৰ সঠিক সম্পৰ্ক ভতিজী। আন বিকল্পবোৰৰ বাবে সূত্ৰত নথকা লিংক লাগিব।"
+    }
+  },
+  {
+    "id": "hard-reason-blood-relations-006",
+    "q": {
+      "en": "K is the wife of L. L is the son of M. M is the mother of N. How is K related to N?",
+      "as": "K, L ৰ পত্নী। L, M ৰ পুত্ৰ। M, N ৰ মাক। N ৰ সৈতে K ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "cousin",
+        "as": "কাজিন"
+      },
+      {
+        "en": "mother",
+        "as": "মাক"
+      },
+      {
+        "en": "aunt",
+        "as": "পেহী"
+      },
+      {
+        "en": "sister-in-law",
+        "as": "ভাতৃবধূ"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Work the chain one link at a time. The stated relations fix the family tree, so the only relation that fits is sister-in-law. The other options would need a link the statements do not provide.",
+      "as": "শৃংখলাটো এটা এটা লিংকেৰে অনুসৰণ কৰক। দিয়া সম্পৰ্কবোৰে পৰিয়াল-বৃক্ষ নিৰ্ধাৰণ কৰে, গতিকে একমাত্ৰ সঠিক সম্পৰ্ক ভাতৃবধূ। আন বিকল্পবোৰৰ বাবে সূত্ৰত নথকা লিংক লাগিব।"
+    }
+  },
+  {
+    "id": "hard-reason-blood-relations-007",
+    "q": {
+      "en": "R is the father of S. S is the daughter of T. T is the mother of U. How is R related to U?",
+      "as": "R, S ৰ পিতৃ। S, T ৰ জীয়েক। T, U ৰ মাক। U ৰ সৈতে R ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "grandfather",
+        "as": "ককা"
+      },
+      {
+        "en": "father",
+        "as": "পিতৃ"
+      },
+      {
+        "en": "uncle",
+        "as": "খুৰা"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Work the chain one link at a time. The stated relations fix the family tree, so the only relation that fits is father. The other options would need a link the statements do not provide.",
+      "as": "শৃংখলাটো এটা এটা লিংকেৰে অনুসৰণ কৰক। দিয়া সম্পৰ্কবোৰে পৰিয়াল-বৃক্ষ নিৰ্ধাৰণ কৰে, গতিকে একমাত্ৰ সঠিক সম্পৰ্ক পিতৃ। আন বিকল্পবোৰৰ বাবে সূত্ৰত নথকা লিংক লাগিব।"
+    }
+  },
+  {
+    "id": "hard-reason-blood-relations-008",
+    "q": {
+      "en": "A is the grandfather of B. B is the son of C. C is the daughter of D. How is D related to A?",
+      "as": "A, B ৰ ককা। B, C ৰ পুত্ৰ। C, D ৰ জীয়েক। A ৰ সৈতে D ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "mother",
+        "as": "মাক"
+      },
+      {
+        "en": "daughter",
+        "as": "জীয়েক"
+      },
+      {
+        "en": "sister",
+        "as": "ভগী"
+      },
+      {
+        "en": "wife",
+        "as": "পত্নী"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Work the chain one link at a time. The stated relations fix the family tree, so the only relation that fits is wife. The other options would need a link the statements do not provide.",
+      "as": "শৃংখলাটো এটা এটা লিংকেৰে অনুসৰণ কৰক। দিয়া সম্পৰ্কবোৰে পৰিয়াল-বৃক্ষ নিৰ্ধাৰণ কৰে, গতিকে একমাত্ৰ সঠিক সম্পৰ্ক পত্নী। আন বিকল্পবোৰৰ বাবে সূত্ৰত নথকা লিংক লাগিব।"
+    }
+  },
+  {
+    "id": "hard-reason-blood-relations-009",
+    "q": {
+      "en": "P is the sister of Q. Q is the father of R. R is the son of S. How is S related to P?",
+      "as": "P, Q ৰ ভগী। Q, R ৰ পিতৃ। R, S ৰ পুত্ৰ। P ৰ সৈতে S ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "aunt",
+        "as": "পেহী"
+      },
+      {
+        "en": "mother",
+        "as": "মাক"
+      },
+      {
+        "en": "sister",
+        "as": "ভগী"
+      },
+      {
+        "en": "sister-in-law",
+        "as": "ভাতৃবধূ"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Work the chain one link at a time. The stated relations fix the family tree, so the only relation that fits is sister-in-law. The other options would need a link the statements do not provide.",
+      "as": "শৃংখলাটো এটা এটা লিংকেৰে অনুসৰণ কৰক। দিয়া সম্পৰ্কবোৰে পৰিয়াল-বৃক্ষ নিৰ্ধাৰণ কৰে, গতিকে একমাত্ৰ সঠিক সম্পৰ্ক ভাতৃবধূ। আন বিকল্পবোৰৰ বাবে সূত্ৰত নথকা লিংক লাগিব।"
+    }
+  },
+  {
+    "id": "hard-reason-blood-relations-010",
+    "q": {
+      "en": "E is the mother of F. F is the sister of G. G is the father of H. How is E related to H?",
+      "as": "E, F ৰ মাক। F, G ৰ ভগী। G, H ৰ পিতৃ। H ৰ সৈতে E ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "grandmother",
+        "as": "আইতা"
+      },
+      {
+        "en": "mother",
+        "as": "মাক"
+      },
+      {
+        "en": "sister",
+        "as": "ভগী"
+      },
+      {
+        "en": "aunt",
+        "as": "পেহী"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Work the chain one link at a time. The stated relations fix the family tree, so the only relation that fits is grandmother. The other options would need a link the statements do not provide.",
+      "as": "শৃংখলাটো এটা এটা লিংকেৰে অনুসৰণ কৰক। দিয়া সম্পৰ্কবোৰে পৰিয়াল-বৃক্ষ নিৰ্ধাৰণ কৰে, গতিকে একমাত্ৰ সঠিক সম্পৰ্ক আইতা। আন বিকল্পবোৰৰ বাবে সূত্ৰত নথকা লিংক লাগিব।"
+    }
+  },
+  {
+    "id": "hard-reason-blood-relations-011",
+    "q": {
+      "en": "M is the son of N. N is the daughter of O. O is the wife of P. How is M related to P?",
+      "as": "M, N ৰ পুত্ৰ। N, O ৰ জীয়েক। O, P ৰ পত্নী। P ৰ সৈতে M ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "nephew",
+        "as": "ভাগিন"
+      },
+      {
+        "en": "son",
+        "as": "পুত্ৰ"
+      },
+      {
+        "en": "grandson",
+        "as": "নাতি"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Work the chain one link at a time. The stated relations fix the family tree, so the only relation that fits is grandson. The other options would need a link the statements do not provide.",
+      "as": "শৃংখলাটো এটা এটা লিংকেৰে অনুসৰণ কৰক। দিয়া সম্পৰ্কবোৰে পৰিয়াল-বৃক্ষ নিৰ্ধাৰণ কৰে, গতিকে একমাত্ৰ সঠিক সম্পৰ্ক নাতি। আন বিকল্পবোৰৰ বাবে সূত্ৰত নথকা লিংক লাগিব।"
+    }
+  },
+  {
+    "id": "hard-reason-blood-relations-012",
+    "q": {
+      "en": "A is the brother of B. B is the wife of C. C is the father of D. How is A related to D?",
+      "as": "A, B ৰ ভাই। B, C ৰ পত্নী। C, D ৰ পিতৃ। D ৰ সৈতে A ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "father",
+        "as": "পিতৃ"
+      },
+      {
+        "en": "brother",
+        "as": "ভাই"
+      },
+      {
+        "en": "cousin",
+        "as": "কাজিন"
+      },
+      {
+        "en": "maternal uncle",
+        "as": "মোমাই"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Work the chain one link at a time. The stated relations fix the family tree, so the only relation that fits is maternal uncle. The other options would need a link the statements do not provide.",
+      "as": "শৃংখলাটো এটা এটা লিংকেৰে অনুসৰণ কৰক। দিয়া সম্পৰ্কবোৰে পৰিয়াল-বৃক্ষ নিৰ্ধাৰণ কৰে, গতিকে একমাত্ৰ সঠিক সম্পৰ্ক মোমাই। আন বিকল্পবোৰৰ বাবে সূত্ৰত নথকা লিংক লাগিব।"
+    }
+  },
+  {
+    "id": "hard-reason-blood-relations-013",
+    "q": {
+      "en": "X is the father of Y. Y is the sister of Z. Z is the son of W. How is W related to X?",
+      "as": "X, Y ৰ পিতৃ। Y, Z ৰ ভগী। Z, W ৰ পুত্ৰ। X ৰ সৈতে W ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "sister",
+        "as": "ভগী"
+      },
+      {
+        "en": "wife",
+        "as": "পত্নী"
+      },
+      {
+        "en": "mother",
+        "as": "মাক"
+      },
+      {
+        "en": "daughter",
+        "as": "জীয়েক"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Work the chain one link at a time. The stated relations fix the family tree, so the only relation that fits is wife. The other options would need a link the statements do not provide.",
+      "as": "শৃংখলাটো এটা এটা লিংকেৰে অনুসৰণ কৰক। দিয়া সম্পৰ্কবোৰে পৰিয়াল-বৃক্ষ নিৰ্ধাৰণ কৰে, গতিকে একমাত্ৰ সঠিক সম্পৰ্ক পত্নী। আন বিকল্পবোৰৰ বাবে সূত্ৰত নথকা লিংক লাগিব।"
+    }
+  },
+  {
+    "id": "hard-reason-blood-relations-014",
+    "q": {
+      "en": "K is the daughter of L. L is the brother of M. M is the mother of N. How is K related to N?",
+      "as": "K, L ৰ জীয়েক। L, M ৰ ভাই। M, N ৰ মাক। N ৰ সৈতে K ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "aunt",
+        "as": "পেহী"
+      },
+      {
+        "en": "cousin",
+        "as": "কাজিন"
+      },
+      {
+        "en": "sister",
+        "as": "ভগী"
+      },
+      {
+        "en": "niece",
+        "as": "ভতিজী"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Work the chain one link at a time. The stated relations fix the family tree, so the only relation that fits is cousin. The other options would need a link the statements do not provide.",
+      "as": "শৃংখলাটো এটা এটা লিংকেৰে অনুসৰণ কৰক। দিয়া সম্পৰ্কবোৰে পৰিয়াল-বৃক্ষ নিৰ্ধাৰণ কৰে, গতিকে একমাত্ৰ সঠিক সম্পৰ্ক কাজিন। আন বিকল্পবোৰৰ বাবে সূত্ৰত নথকা লিংক লাগিব।"
+    }
+  },
+  {
+    "id": "hard-reason-blood-relations-015",
+    "q": {
+      "en": "T is the father of U. U is the sister of R. S is the wife of T. How is S related to U?",
+      "as": "T, U ৰ পিতৃ। U, R ৰ ভগী। S, T ৰ পত্নী। U ৰ সৈতে S ৰ সম্পৰ্ক কি?"
+    },
+    "options": [
+      {
+        "en": "mother",
+        "as": "মাক"
+      },
+      {
+        "en": "aunt",
+        "as": "পেহী"
+      },
+      {
+        "en": "daughter",
+        "as": "জীয়েক"
+      },
+      {
+        "en": "sister",
+        "as": "ভগী"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Work the chain one link at a time. The stated relations fix the family tree, so the only relation that fits is mother. The other options would need a link the statements do not provide.",
+      "as": "শৃংখলাটো এটা এটা লিংকেৰে অনুসৰণ কৰক। দিয়া সম্পৰ্কবোৰে পৰিয়াল-বৃক্ষ নিৰ্ধাৰণ কৰে, গতিকে একমাত্ৰ সঠিক সম্পৰ্ক মাক। আন বিকল্পবোৰৰ বাবে সূত্ৰত নথকা লিংক লাগিব।"
+    }
+  },
+  {
+    "id": "hard-reason-direction-001",
+    "q": {
+      "en": "A man starts from a point, walks 4 km north, then turns left, then walks 9 km west, then turns left, then walks 16 km south, then turns left, then walks 9 km east. How far and in which direction is he from the starting point?",
+      "as": "এজন মানুহে এটা বিন্দুৰ পৰা আৰম্ভ কৰি 4 কিমি উত্তৰলৈ খোজ কাঢ়ে, তাৰ পিছত বাওঁফালে ঘূৰে, তাৰ পিছত 9 কিমি পশ্চিমলৈ খোজ কাঢ়ে, তাৰ পিছত বাওঁফালে ঘূৰে, তাৰ পিছত 16 কিমি দক্ষিণলৈ খোজ কাঢ়ে, তাৰ পিছত বাওঁফালে ঘূৰে, তাৰ পিছত 9 কিমি পূবলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি বিন্দুৰ পৰা কিমান দূৰত আৰু কোন দিশত আছে?"
+    },
+    "options": [
+      {
+        "en": "12 km South",
+        "as": "12 কিমি দক্ষিণ"
+      },
+      {
+        "en": "12 km North",
+        "as": "12 কিমি উত্তৰ"
+      },
+      {
+        "en": "14 km South",
+        "as": "14 কিমি দক্ষিণ"
+      },
+      {
+        "en": "13 km South",
+        "as": "13 কিমি দক্ষিণ"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Resolve the walk into north-south and east-west components: the final displacement is 0 km east-west and 12 km north-south. The straight distance is √(0² + 12²) = 12 km, so the answer is 12 km South. Simply adding all the distances is the trap.",
+      "as": "খোজবোৰ উত্তৰ-দক্ষিণ আৰু পূব-পশ্চিম উপাংশত ভাগ কৰক: শেষৰ সৰণ পূব-পশ্চিমে 0 কিমি আৰু উত্তৰ-দক্ষিণে 12 কিমি। পোন দূৰত্ব √(0² + 12²) = 12 কিমি, গতিকে উত্তৰ 12 কিমি দক্ষিণ। সকলো দূৰত্ব যোগ কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-direction-002",
+    "q": {
+      "en": "A man starts from a point, walks 5 km north, then turns right, then walks 6 km east, then turns right, then walks 5 km south, then turns right, then walks 15 km west. How far and in which direction is he from the starting point?",
+      "as": "এজন মানুহে এটা বিন্দুৰ পৰা আৰম্ভ কৰি 5 কিমি উত্তৰলৈ খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে, তাৰ পিছত 6 কিমি পূবলৈ খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে, তাৰ পিছত 5 কিমি দক্ষিণলৈ খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে, তাৰ পিছত 15 কিমি পশ্চিমলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি বিন্দুৰ পৰা কিমান দূৰত আৰু কোন দিশত আছে?"
+    },
+    "options": [
+      {
+        "en": "9 km East",
+        "as": "9 কিমি পূব"
+      },
+      {
+        "en": "9 km West",
+        "as": "9 কিমি পশ্চিম"
+      },
+      {
+        "en": "11 km West",
+        "as": "11 কিমি পশ্চিম"
+      },
+      {
+        "en": "10 km South",
+        "as": "10 কিমি দক্ষিণ"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Resolve the walk into north-south and east-west components: the final displacement is 9 km east-west and 0 km north-south. The straight distance is √(9² + 0²) = 9 km, so the answer is 9 km West. Simply adding all the distances is the trap.",
+      "as": "খোজবোৰ উত্তৰ-দক্ষিণ আৰু পূব-পশ্চিম উপাংশত ভাগ কৰক: শেষৰ সৰণ পূব-পশ্চিমে 9 কিমি আৰু উত্তৰ-দক্ষিণে 0 কিমি। পোন দূৰত্ব √(9² + 0²) = 9 কিমি, গতিকে উত্তৰ 9 কিমি পশ্চিম। সকলো দূৰত্ব যোগ কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-direction-003",
+    "q": {
+      "en": "A man starts from a point, walks 16 km north, then turns left, then walks 15 km west, then turns left, then walks 16 km south, then turns right, then walks 5 km west. How far and in which direction is he from the starting point?",
+      "as": "এজন মানুহে এটা বিন্দুৰ পৰা আৰম্ভ কৰি 16 কিমি উত্তৰলৈ খোজ কাঢ়ে, তাৰ পিছত বাওঁফালে ঘূৰে, তাৰ পিছত 15 কিমি পশ্চিমলৈ খোজ কাঢ়ে, তাৰ পিছত বাওঁফালে ঘূৰে, তাৰ পিছত 16 কিমি দক্ষিণলৈ খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে, তাৰ পিছত 5 কিমি পশ্চিমলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি বিন্দুৰ পৰা কিমান দূৰত আৰু কোন দিশত আছে?"
+    },
+    "options": [
+      {
+        "en": "22 km West",
+        "as": "22 কিমি পশ্চিম"
+      },
+      {
+        "en": "20 km West",
+        "as": "20 কিমি পশ্চিম"
+      },
+      {
+        "en": "21 km South",
+        "as": "21 কিমি দক্ষিণ"
+      },
+      {
+        "en": "20 km East",
+        "as": "20 কিমি পূব"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Resolve the walk into north-south and east-west components: the final displacement is 20 km east-west and 0 km north-south. The straight distance is √(20² + 0²) = 20 km, so the answer is 20 km West. Simply adding all the distances is the trap.",
+      "as": "খোজবোৰ উত্তৰ-দক্ষিণ আৰু পূব-পশ্চিম উপাংশত ভাগ কৰক: শেষৰ সৰণ পূব-পশ্চিমে 20 কিমি আৰু উত্তৰ-দক্ষিণে 0 কিমি। পোন দূৰত্ব √(20² + 0²) = 20 কিমি, গতিকে উত্তৰ 20 কিমি পশ্চিম। সকলো দূৰত্ব যোগ কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-direction-004",
+    "q": {
+      "en": "A man starts from a point, walks 15 km north, then turns left, then walks 12 km west, then turns left, then walks 3 km south, then turns left, then walks 3 km east. How far and in which direction is he from the starting point?",
+      "as": "এজন মানুহে এটা বিন্দুৰ পৰা আৰম্ভ কৰি 15 কিমি উত্তৰলৈ খোজ কাঢ়ে, তাৰ পিছত বাওঁফালে ঘূৰে, তাৰ পিছত 12 কিমি পশ্চিমলৈ খোজ কাঢ়ে, তাৰ পিছত বাওঁফালে ঘূৰে, তাৰ পিছত 3 কিমি দক্ষিণলৈ খোজ কাঢ়ে, তাৰ পিছত বাওঁফালে ঘূৰে, তাৰ পিছত 3 কিমি পূবলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি বিন্দুৰ পৰা কিমান দূৰত আৰু কোন দিশত আছে?"
+    },
+    "options": [
+      {
+        "en": "16 km South",
+        "as": "16 কিমি দক্ষিণ"
+      },
+      {
+        "en": "17 km North-West",
+        "as": "17 কিমি উত্তৰ-পশ্চিম"
+      },
+      {
+        "en": "15 km North-East",
+        "as": "15 কিমি উত্তৰ-পূব"
+      },
+      {
+        "en": "15 km North-West",
+        "as": "15 কিমি উত্তৰ-পশ্চিম"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Resolve the walk into north-south and east-west components: the final displacement is 9 km east-west and 12 km north-south. The straight distance is √(9² + 12²) = 15 km, so the answer is 15 km North-West. Simply adding all the distances is the trap.",
+      "as": "খোজবোৰ উত্তৰ-দক্ষিণ আৰু পূব-পশ্চিম উপাংশত ভাগ কৰক: শেষৰ সৰণ পূব-পশ্চিমে 9 কিমি আৰু উত্তৰ-দক্ষিণে 12 কিমি। পোন দূৰত্ব √(9² + 12²) = 15 কিমি, গতিকে উত্তৰ 15 কিমি উত্তৰ-পশ্চিম। সকলো দূৰত্ব যোগ কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-direction-005",
+    "q": {
+      "en": "A man starts from a point, walks 16 km north, then turns right, then walks 3 km east, then turns right, then walks 16 km south, then turns left, then walks 3 km east. How far and in which direction is he from the starting point?",
+      "as": "এজন মানুহে এটা বিন্দুৰ পৰা আৰম্ভ কৰি 16 কিমি উত্তৰলৈ খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে, তাৰ পিছত 3 কিমি পূবলৈ খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে, তাৰ পিছত 16 কিমি দক্ষিণলৈ খোজ কাঢ়ে, তাৰ পিছত বাওঁফালে ঘূৰে, তাৰ পিছত 3 কিমি পূবলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি বিন্দুৰ পৰা কিমান দূৰত আৰু কোন দিশত আছে?"
+    },
+    "options": [
+      {
+        "en": "8 km East",
+        "as": "8 কিমি পূব"
+      },
+      {
+        "en": "7 km South",
+        "as": "7 কিমি দক্ষিণ"
+      },
+      {
+        "en": "6 km West",
+        "as": "6 কিমি পশ্চিম"
+      },
+      {
+        "en": "6 km East",
+        "as": "6 কিমি পূব"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Resolve the walk into north-south and east-west components: the final displacement is 6 km east-west and 0 km north-south. The straight distance is √(6² + 0²) = 6 km, so the answer is 6 km East. Simply adding all the distances is the trap.",
+      "as": "খোজবোৰ উত্তৰ-দক্ষিণ আৰু পূব-পশ্চিম উপাংশত ভাগ কৰক: শেষৰ সৰণ পূব-পশ্চিমে 6 কিমি আৰু উত্তৰ-দক্ষিণে 0 কিমি। পোন দূৰত্ব √(6² + 0²) = 6 কিমি, গতিকে উত্তৰ 6 কিমি পূব। সকলো দূৰত্ব যোগ কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-direction-006",
+    "q": {
+      "en": "A man starts from a point, walks 12 km north, then turns right, then walks 6 km east, then turns right, then walks 16 km south, then turns left, then walks 4 km east, then turns right, then walks 20 km south. How far and in which direction is he from the starting point?",
+      "as": "এজন মানুহে এটা বিন্দুৰ পৰা আৰম্ভ কৰি 12 কিমি উত্তৰলৈ খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে, তাৰ পিছত 6 কিমি পূবলৈ খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে, তাৰ পিছত 16 কিমি দক্ষিণলৈ খোজ কাঢ়ে, তাৰ পিছত বাওঁফালে ঘূৰে, তাৰ পিছত 4 কিমি পূবলৈ খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে, তাৰ পিছত 20 কিমি দক্ষিণলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি বিন্দুৰ পৰা কিমান দূৰত আৰু কোন দিশত আছে?"
+    },
+    "options": [
+      {
+        "en": "26 km South-West",
+        "as": "26 কিমি দক্ষিণ-পশ্চিম"
+      },
+      {
+        "en": "26 km South-East",
+        "as": "26 কিমি দক্ষিণ-পূব"
+      },
+      {
+        "en": "28 km South-East",
+        "as": "28 কিমি দক্ষিণ-পূব"
+      },
+      {
+        "en": "27 km South",
+        "as": "27 কিমি দক্ষিণ"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Resolve the walk into north-south and east-west components: the final displacement is 10 km east-west and 24 km north-south. The straight distance is √(10² + 24²) = 26 km, so the answer is 26 km South-East. Simply adding all the distances is the trap.",
+      "as": "খোজবোৰ উত্তৰ-দক্ষিণ আৰু পূব-পশ্চিম উপাংশত ভাগ কৰক: শেষৰ সৰণ পূব-পশ্চিমে 10 কিমি আৰু উত্তৰ-দক্ষিণে 24 কিমি। পোন দূৰত্ব √(10² + 24²) = 26 কিমি, গতিকে উত্তৰ 26 কিমি দক্ষিণ-পূব। সকলো দূৰত্ব যোগ কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-direction-007",
+    "q": {
+      "en": "A man starts from a point, walks 4 km north, then turns right, then walks 3 km east, then turns left, then walks 5 km north, then turns left, then walks 3 km west. How far and in which direction is he from the starting point?",
+      "as": "এজন মানুহে এটা বিন্দুৰ পৰা আৰম্ভ কৰি 4 কিমি উত্তৰলৈ খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে, তাৰ পিছত 3 কিমি পূবলৈ খোজ কাঢ়ে, তাৰ পিছত বাওঁফালে ঘূৰে, তাৰ পিছত 5 কিমি উত্তৰলৈ খোজ কাঢ়ে, তাৰ পিছত বাওঁফালে ঘূৰে, তাৰ পিছত 3 কিমি পশ্চিমলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি বিন্দুৰ পৰা কিমান দূৰত আৰু কোন দিশত আছে?"
+    },
+    "options": [
+      {
+        "en": "9 km North",
+        "as": "9 কিমি উত্তৰ"
+      },
+      {
+        "en": "11 km North",
+        "as": "11 কিমি উত্তৰ"
+      },
+      {
+        "en": "9 km South",
+        "as": "9 কিমি দক্ষিণ"
+      },
+      {
+        "en": "10 km South",
+        "as": "10 কিমি দক্ষিণ"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Resolve the walk into north-south and east-west components: the final displacement is 0 km east-west and 9 km north-south. The straight distance is √(0² + 9²) = 9 km, so the answer is 9 km North. Simply adding all the distances is the trap.",
+      "as": "খোজবোৰ উত্তৰ-দক্ষিণ আৰু পূব-পশ্চিম উপাংশত ভাগ কৰক: শেষৰ সৰণ পূব-পশ্চিমে 0 কিমি আৰু উত্তৰ-দক্ষিণে 9 কিমি। পোন দূৰত্ব √(0² + 9²) = 9 কিমি, গতিকে উত্তৰ 9 কিমি উত্তৰ। সকলো দূৰত্ব যোগ কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-direction-008",
+    "q": {
+      "en": "A man starts from a point, walks 16 km north, then turns left, then walks 16 km west, then turns left, then walks 4 km south, then turns left, then walks 16 km east, then turns right, then walks 15 km south. How far and in which direction is he from the starting point?",
+      "as": "এজন মানুহে এটা বিন্দুৰ পৰা আৰম্ভ কৰি 16 কিমি উত্তৰলৈ খোজ কাঢ়ে, তাৰ পিছত বাওঁফালে ঘূৰে, তাৰ পিছত 16 কিমি পশ্চিমলৈ খোজ কাঢ়ে, তাৰ পিছত বাওঁফালে ঘূৰে, তাৰ পিছত 4 কিমি দক্ষিণলৈ খোজ কাঢ়ে, তাৰ পিছত বাওঁফালে ঘূৰে, তাৰ পিছত 16 কিমি পূবলৈ খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে, তাৰ পিছত 15 কিমি দক্ষিণলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি বিন্দুৰ পৰা কিমান দূৰত আৰু কোন দিশত আছে?"
+    },
+    "options": [
+      {
+        "en": "3 km South",
+        "as": "3 কিমি দক্ষিণ"
+      },
+      {
+        "en": "3 km North",
+        "as": "3 কিমি উত্তৰ"
+      },
+      {
+        "en": "4 km South",
+        "as": "4 কিমি দক্ষিণ"
+      },
+      {
+        "en": "5 km South",
+        "as": "5 কিমি দক্ষিণ"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Resolve the walk into north-south and east-west components: the final displacement is 0 km east-west and 3 km north-south. The straight distance is √(0² + 3²) = 3 km, so the answer is 3 km South. Simply adding all the distances is the trap.",
+      "as": "খোজবোৰ উত্তৰ-দক্ষিণ আৰু পূব-পশ্চিম উপাংশত ভাগ কৰক: শেষৰ সৰণ পূব-পশ্চিমে 0 কিমি আৰু উত্তৰ-দক্ষিণে 3 কিমি। পোন দূৰত্ব √(0² + 3²) = 3 কিমি, গতিকে উত্তৰ 3 কিমি দক্ষিণ। সকলো দূৰত্ব যোগ কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-direction-009",
+    "q": {
+      "en": "A man starts from a point, walks 5 km north, then turns left, then walks 16 km west, then turns left, then walks 5 km south, then turns right, then walks 8 km west. How far and in which direction is he from the starting point?",
+      "as": "এজন মানুহে এটা বিন্দুৰ পৰা আৰম্ভ কৰি 5 কিমি উত্তৰলৈ খোজ কাঢ়ে, তাৰ পিছত বাওঁফালে ঘূৰে, তাৰ পিছত 16 কিমি পশ্চিমলৈ খোজ কাঢ়ে, তাৰ পিছত বাওঁফালে ঘূৰে, তাৰ পিছত 5 কিমি দক্ষিণলৈ খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে, তাৰ পিছত 8 কিমি পশ্চিমলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি বিন্দুৰ পৰা কিমান দূৰত আৰু কোন দিশত আছে?"
+    },
+    "options": [
+      {
+        "en": "24 km West",
+        "as": "24 কিমি পশ্চিম"
+      },
+      {
+        "en": "26 km West",
+        "as": "26 কিমি পশ্চিম"
+      },
+      {
+        "en": "25 km South",
+        "as": "25 কিমি দক্ষিণ"
+      },
+      {
+        "en": "24 km East",
+        "as": "24 কিমি পূব"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Resolve the walk into north-south and east-west components: the final displacement is 24 km east-west and 0 km north-south. The straight distance is √(24² + 0²) = 24 km, so the answer is 24 km West. Simply adding all the distances is the trap.",
+      "as": "খোজবোৰ উত্তৰ-দক্ষিণ আৰু পূব-পশ্চিম উপাংশত ভাগ কৰক: শেষৰ সৰণ পূব-পশ্চিমে 24 কিমি আৰু উত্তৰ-দক্ষিণে 0 কিমি। পোন দূৰত্ব √(24² + 0²) = 24 কিমি, গতিকে উত্তৰ 24 কিমি পশ্চিম। সকলো দূৰত্ব যোগ কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-direction-010",
+    "q": {
+      "en": "A man starts from a point, walks 16 km north, then turns left, then walks 3 km west, then turns left, then walks 20 km south, then turns left, then walks 3 km east. How far and in which direction is he from the starting point?",
+      "as": "এজন মানুহে এটা বিন্দুৰ পৰা আৰম্ভ কৰি 16 কিমি উত্তৰলৈ খোজ কাঢ়ে, তাৰ পিছত বাওঁফালে ঘূৰে, তাৰ পিছত 3 কিমি পশ্চিমলৈ খোজ কাঢ়ে, তাৰ পিছত বাওঁফালে ঘূৰে, তাৰ পিছত 20 কিমি দক্ষিণলৈ খোজ কাঢ়ে, তাৰ পিছত বাওঁফালে ঘূৰে, তাৰ পিছত 3 কিমি পূবলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি বিন্দুৰ পৰা কিমান দূৰত আৰু কোন দিশত আছে?"
+    },
+    "options": [
+      {
+        "en": "4 km South",
+        "as": "4 কিমি দক্ষিণ"
+      },
+      {
+        "en": "5 km South",
+        "as": "5 কিমি দক্ষিণ"
+      },
+      {
+        "en": "6 km South",
+        "as": "6 কিমি দক্ষিণ"
+      },
+      {
+        "en": "4 km North",
+        "as": "4 কিমি উত্তৰ"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Resolve the walk into north-south and east-west components: the final displacement is 0 km east-west and 4 km north-south. The straight distance is √(0² + 4²) = 4 km, so the answer is 4 km South. Simply adding all the distances is the trap.",
+      "as": "খোজবোৰ উত্তৰ-দক্ষিণ আৰু পূব-পশ্চিম উপাংশত ভাগ কৰক: শেষৰ সৰণ পূব-পশ্চিমে 0 কিমি আৰু উত্তৰ-দক্ষিণে 4 কিমি। পোন দূৰত্ব √(0² + 4²) = 4 কিমি, গতিকে উত্তৰ 4 কিমি দক্ষিণ। সকলো দূৰত্ব যোগ কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-direction-011",
+    "q": {
+      "en": "A man starts from a point, walks 5 km north, then turns right, then walks 16 km east, then turns right, then walks 16 km south, then turns right, then walks 16 km west, then turns right, then walks 20 km north. How far and in which direction is he from the starting point?",
+      "as": "এজন মানুহে এটা বিন্দুৰ পৰা আৰম্ভ কৰি 5 কিমি উত্তৰলৈ খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে, তাৰ পিছত 16 কিমি পূবলৈ খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে, তাৰ পিছত 16 কিমি দক্ষিণলৈ খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে, তাৰ পিছত 16 কিমি পশ্চিমলৈ খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে, তাৰ পিছত 20 কিমি উত্তৰলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি বিন্দুৰ পৰা কিমান দূৰত আৰু কোন দিশত আছে?"
+    },
+    "options": [
+      {
+        "en": "9 km North",
+        "as": "9 কিমি উত্তৰ"
+      },
+      {
+        "en": "9 km South",
+        "as": "9 কিমি দক্ষিণ"
+      },
+      {
+        "en": "10 km South",
+        "as": "10 কিমি দক্ষিণ"
+      },
+      {
+        "en": "11 km North",
+        "as": "11 কিমি উত্তৰ"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Resolve the walk into north-south and east-west components: the final displacement is 0 km east-west and 9 km north-south. The straight distance is √(0² + 9²) = 9 km, so the answer is 9 km North. Simply adding all the distances is the trap.",
+      "as": "খোজবোৰ উত্তৰ-দক্ষিণ আৰু পূব-পশ্চিম উপাংশত ভাগ কৰক: শেষৰ সৰণ পূব-পশ্চিমে 0 কিমি আৰু উত্তৰ-দক্ষিণে 9 কিমি। পোন দূৰত্ব √(0² + 9²) = 9 কিমি, গতিকে উত্তৰ 9 কিমি উত্তৰ। সকলো দূৰত্ব যোগ কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-direction-012",
+    "q": {
+      "en": "A man starts from a point, walks 16 km north, then turns left, then walks 5 km west, then turns right, then walks 20 km north, then turns right, then walks 20 km east. How far and in which direction is he from the starting point?",
+      "as": "এজন মানুহে এটা বিন্দুৰ পৰা আৰম্ভ কৰি 16 কিমি উত্তৰলৈ খোজ কাঢ়ে, তাৰ পিছত বাওঁফালে ঘূৰে, তাৰ পিছত 5 কিমি পশ্চিমলৈ খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে, তাৰ পিছত 20 কিমি উত্তৰলৈ খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে, তাৰ পিছত 20 কিমি পূবলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি বিন্দুৰ পৰা কিমান দূৰত আৰু কোন দিশত আছে?"
+    },
+    "options": [
+      {
+        "en": "40 km South",
+        "as": "40 কিমি দক্ষিণ"
+      },
+      {
+        "en": "39 km North-West",
+        "as": "39 কিমি উত্তৰ-পশ্চিম"
+      },
+      {
+        "en": "39 km North-East",
+        "as": "39 কিমি উত্তৰ-পূব"
+      },
+      {
+        "en": "41 km North-East",
+        "as": "41 কিমি উত্তৰ-পূব"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Resolve the walk into north-south and east-west components: the final displacement is 15 km east-west and 36 km north-south. The straight distance is √(15² + 36²) = 39 km, so the answer is 39 km North-East. Simply adding all the distances is the trap.",
+      "as": "খোজবোৰ উত্তৰ-দক্ষিণ আৰু পূব-পশ্চিম উপাংশত ভাগ কৰক: শেষৰ সৰণ পূব-পশ্চিমে 15 কিমি আৰু উত্তৰ-দক্ষিণে 36 কিমি। পোন দূৰত্ব √(15² + 36²) = 39 কিমি, গতিকে উত্তৰ 39 কিমি উত্তৰ-পূব। সকলো দূৰত্ব যোগ কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-direction-013",
+    "q": {
+      "en": "A man starts from a point, walks 6 km north, then turns right, then walks 9 km east, then turns right, then walks 15 km south, then turns right, then walks 9 km west, then turns left, then walks 4 km south. How far and in which direction is he from the starting point?",
+      "as": "এজন মানুহে এটা বিন্দুৰ পৰা আৰম্ভ কৰি 6 কিমি উত্তৰলৈ খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে, তাৰ পিছত 9 কিমি পূবলৈ খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে, তাৰ পিছত 15 কিমি দক্ষিণলৈ খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে, তাৰ পিছত 9 কিমি পশ্চিমলৈ খোজ কাঢ়ে, তাৰ পিছত বাওঁফালে ঘূৰে, তাৰ পিছত 4 কিমি দক্ষিণলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি বিন্দুৰ পৰা কিমান দূৰত আৰু কোন দিশত আছে?"
+    },
+    "options": [
+      {
+        "en": "13 km North",
+        "as": "13 কিমি উত্তৰ"
+      },
+      {
+        "en": "14 km South",
+        "as": "14 কিমি দক্ষিণ"
+      },
+      {
+        "en": "15 km South",
+        "as": "15 কিমি দক্ষিণ"
+      },
+      {
+        "en": "13 km South",
+        "as": "13 কিমি দক্ষিণ"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Resolve the walk into north-south and east-west components: the final displacement is 0 km east-west and 13 km north-south. The straight distance is √(0² + 13²) = 13 km, so the answer is 13 km South. Simply adding all the distances is the trap.",
+      "as": "খোজবোৰ উত্তৰ-দক্ষিণ আৰু পূব-পশ্চিম উপাংশত ভাগ কৰক: শেষৰ সৰণ পূব-পশ্চিমে 0 কিমি আৰু উত্তৰ-দক্ষিণে 13 কিমি। পোন দূৰত্ব √(0² + 13²) = 13 কিমি, গতিকে উত্তৰ 13 কিমি দক্ষিণ। সকলো দূৰত্ব যোগ কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-direction-014",
+    "q": {
+      "en": "A man starts from a point, walks 9 km north, then turns left, then walks 12 km west, then turns right, then walks 5 km north, then turns right, then walks 12 km east, then turns right, then walks 20 km south. How far and in which direction is he from the starting point?",
+      "as": "এজন মানুহে এটা বিন্দুৰ পৰা আৰম্ভ কৰি 9 কিমি উত্তৰলৈ খোজ কাঢ়ে, তাৰ পিছত বাওঁফালে ঘূৰে, তাৰ পিছত 12 কিমি পশ্চিমলৈ খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে, তাৰ পিছত 5 কিমি উত্তৰলৈ খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে, তাৰ পিছত 12 কিমি পূবলৈ খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে, তাৰ পিছত 20 কিমি দক্ষিণলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি বিন্দুৰ পৰা কিমান দূৰত আৰু কোন দিশত আছে?"
+    },
+    "options": [
+      {
+        "en": "7 km South",
+        "as": "7 কিমি দক্ষিণ"
+      },
+      {
+        "en": "6 km South",
+        "as": "6 কিমি দক্ষিণ"
+      },
+      {
+        "en": "6 km North",
+        "as": "6 কিমি উত্তৰ"
+      },
+      {
+        "en": "8 km South",
+        "as": "8 কিমি দক্ষিণ"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Resolve the walk into north-south and east-west components: the final displacement is 0 km east-west and 6 km north-south. The straight distance is √(0² + 6²) = 6 km, so the answer is 6 km South. Simply adding all the distances is the trap.",
+      "as": "খোজবোৰ উত্তৰ-দক্ষিণ আৰু পূব-পশ্চিম উপাংশত ভাগ কৰক: শেষৰ সৰণ পূব-পশ্চিমে 0 কিমি আৰু উত্তৰ-দক্ষিণে 6 কিমি। পোন দূৰত্ব √(0² + 6²) = 6 কিমি, গতিকে উত্তৰ 6 কিমি দক্ষিণ। সকলো দূৰত্ব যোগ কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-direction-015",
+    "q": {
+      "en": "A man starts from a point, walks 4 km north, then turns right, then walks 15 km east, then turns left, then walks 12 km north, then turns right, then walks 16 km east, then turns right, then walks 16 km south. How far and in which direction is he from the starting point?",
+      "as": "এজন মানুহে এটা বিন্দুৰ পৰা আৰম্ভ কৰি 4 কিমি উত্তৰলৈ খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে, তাৰ পিছত 15 কিমি পূবলৈ খোজ কাঢ়ে, তাৰ পিছত বাওঁফালে ঘূৰে, তাৰ পিছত 12 কিমি উত্তৰলৈ খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে, তাৰ পিছত 16 কিমি পূবলৈ খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে, তাৰ পিছত 16 কিমি দক্ষিণলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণি বিন্দুৰ পৰা কিমান দূৰত আৰু কোন দিশত আছে?"
+    },
+    "options": [
+      {
+        "en": "32 km South",
+        "as": "32 কিমি দক্ষিণ"
+      },
+      {
+        "en": "31 km West",
+        "as": "31 কিমি পশ্চিম"
+      },
+      {
+        "en": "33 km East",
+        "as": "33 কিমি পূব"
+      },
+      {
+        "en": "31 km East",
+        "as": "31 কিমি পূব"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Resolve the walk into north-south and east-west components: the final displacement is 31 km east-west and 0 km north-south. The straight distance is √(31² + 0²) = 31 km, so the answer is 31 km East. Simply adding all the distances is the trap.",
+      "as": "খোজবোৰ উত্তৰ-দক্ষিণ আৰু পূব-পশ্চিম উপাংশত ভাগ কৰক: শেষৰ সৰণ পূব-পশ্চিমে 31 কিমি আৰু উত্তৰ-দক্ষিণে 0 কিমি। পোন দূৰত্ব √(31² + 0²) = 31 কিমি, গতিকে উত্তৰ 31 কিমি পূব। সকলো দূৰত্ব যোগ কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-number-series-001",
+    "q": {
+      "en": "Find the next term of the series: 2, 6, 12, 20, 30, ?",
+      "as": "শৃংখলাটোৰ পৰৱৰ্তী পদটো নিৰ্ণয় কৰক: 2, 6, 12, 20, 30, ?"
+    },
+    "options": [
+      {
+        "en": "84",
+        "as": "84"
+      },
+      {
+        "en": "44",
+        "as": "44"
+      },
+      {
+        "en": "42",
+        "as": "42"
+      },
+      {
+        "en": "40",
+        "as": "40"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "In this series differences grow 4, 6, 8, 10, so the next difference is 12, so the next term is 42. Choosing a term that only fits the last difference, without checking the earlier terms, is the trap.",
+      "as": "এই শৃংখলাত পাৰ্থক্য 4, 6, 8, 10 ৰ দৰে বাঢ়ে, গতিকে পৰৱৰ্তী পাৰ্থক্য 12, গতিকে পৰৱৰ্তী পদ 42। কেৱল শেষৰ পাৰ্থক্য মিলাই আগৰ পদবোৰ নপৰীক্ষা কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-number-series-002",
+    "q": {
+      "en": "Find the next term of the series: 1, 4, 9, 16, 25, ?",
+      "as": "শৃংখলাটোৰ পৰৱৰ্তী পদটো নিৰ্ণয় কৰক: 1, 4, 9, 16, 25, ?"
+    },
+    "options": [
+      {
+        "en": "36",
+        "as": "36"
+      },
+      {
+        "en": "72",
+        "as": "72"
+      },
+      {
+        "en": "34",
+        "as": "34"
+      },
+      {
+        "en": "38",
+        "as": "38"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "In this series the terms are 1², 2², 3², 4², 5², so the next is 6², so the next term is 36. Choosing a term that only fits the last difference, without checking the earlier terms, is the trap.",
+      "as": "এই শৃংখলাত পদবোৰ 1², 2², 3², 4², 5², গতিকে পৰৱৰ্তীটো 6², গতিকে পৰৱৰ্তী পদ 36। কেৱল শেষৰ পাৰ্থক্য মিলাই আগৰ পদবোৰ নপৰীক্ষা কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-number-series-003",
+    "q": {
+      "en": "Find the next term of the series: 1, 8, 27, 64, 125, ?",
+      "as": "শৃংখলাটোৰ পৰৱৰ্তী পদটো নিৰ্ণয় কৰক: 1, 8, 27, 64, 125, ?"
+    },
+    "options": [
+      {
+        "en": "218",
+        "as": "218"
+      },
+      {
+        "en": "214",
+        "as": "214"
+      },
+      {
+        "en": "432",
+        "as": "432"
+      },
+      {
+        "en": "216",
+        "as": "216"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "In this series the terms are 1³, 2³, 3³, 4³, 5³, so the next is 6³, so the next term is 216. Choosing a term that only fits the last difference, without checking the earlier terms, is the trap.",
+      "as": "এই শৃংখলাত পদবোৰ 1³, 2³, 3³, 4³, 5³, গতিকে পৰৱৰ্তীটো 6³, গতিকে পৰৱৰ্তী পদ 216। কেৱল শেষৰ পাৰ্থক্য মিলাই আগৰ পদবোৰ নপৰীক্ষা কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-number-series-004",
+    "q": {
+      "en": "Find the next term of the series: 3, 7, 15, 31, 63, ?",
+      "as": "শৃংখলাটোৰ পৰৱৰ্তী পদটো নিৰ্ণয় কৰক: 3, 7, 15, 31, 63, ?"
+    },
+    "options": [
+      {
+        "en": "125",
+        "as": "125"
+      },
+      {
+        "en": "254",
+        "as": "254"
+      },
+      {
+        "en": "127",
+        "as": "127"
+      },
+      {
+        "en": "129",
+        "as": "129"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "In this series each term is 2 × the previous term + 1, so the next term is 127. Choosing a term that only fits the last difference, without checking the earlier terms, is the trap.",
+      "as": "এই শৃংখলাত প্ৰতিটো পদ আগৰ পদৰ 2 গুণ + 1, গতিকে পৰৱৰ্তী পদ 127। কেৱল শেষৰ পাৰ্থক্য মিলাই আগৰ পদবোৰ নপৰীক্ষা কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-number-series-005",
+    "q": {
+      "en": "Find the next term of the series: 2, 3, 5, 9, 17, ?",
+      "as": "শৃংখলাটোৰ পৰৱৰ্তী পদটো নিৰ্ণয় কৰক: 2, 3, 5, 9, 17, ?"
+    },
+    "options": [
+      {
+        "en": "31",
+        "as": "31"
+      },
+      {
+        "en": "33",
+        "as": "33"
+      },
+      {
+        "en": "66",
+        "as": "66"
+      },
+      {
+        "en": "35",
+        "as": "35"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "In this series each term is 2 × the previous term − 1, so the next term is 33. Choosing a term that only fits the last difference, without checking the earlier terms, is the trap.",
+      "as": "এই শৃংখলাত প্ৰতিটো পদ আগৰ পদৰ 2 গুণ − 1, গতিকে পৰৱৰ্তী পদ 33। কেৱল শেষৰ পাৰ্থক্য মিলাই আগৰ পদবোৰ নপৰীক্ষা কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-number-series-006",
+    "q": {
+      "en": "Find the next term of the series: 5, 11, 23, 47, 95, ?",
+      "as": "শৃংখলাটোৰ পৰৱৰ্তী পদটো নিৰ্ণয় কৰক: 5, 11, 23, 47, 95, ?"
+    },
+    "options": [
+      {
+        "en": "193",
+        "as": "193"
+      },
+      {
+        "en": "189",
+        "as": "189"
+      },
+      {
+        "en": "191",
+        "as": "191"
+      },
+      {
+        "en": "382",
+        "as": "382"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "In this series each term is 2 × the previous term + 1, so the next term is 191. Choosing a term that only fits the last difference, without checking the earlier terms, is the trap.",
+      "as": "এই শৃংখলাত প্ৰতিটো পদ আগৰ পদৰ 2 গুণ + 1, গতিকে পৰৱৰ্তী পদ 191। কেৱল শেষৰ পাৰ্থক্য মিলাই আগৰ পদবোৰ নপৰীক্ষা কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-number-series-007",
+    "q": {
+      "en": "Find the next term of the series: 4, 9, 19, 39, 79, ?",
+      "as": "শৃংখলাটোৰ পৰৱৰ্তী পদটো নিৰ্ণয় কৰক: 4, 9, 19, 39, 79, ?"
+    },
+    "options": [
+      {
+        "en": "157",
+        "as": "157"
+      },
+      {
+        "en": "318",
+        "as": "318"
+      },
+      {
+        "en": "159",
+        "as": "159"
+      },
+      {
+        "en": "161",
+        "as": "161"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "In this series each term is 2 × the previous term + 1, so the next term is 159. Choosing a term that only fits the last difference, without checking the earlier terms, is the trap.",
+      "as": "এই শৃংখলাত প্ৰতিটো পদ আগৰ পদৰ 2 গুণ + 1, গতিকে পৰৱৰ্তী পদ 159। কেৱল শেষৰ পাৰ্থক্য মিলাই আগৰ পদবোৰ নপৰীক্ষা কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-number-series-008",
+    "q": {
+      "en": "Find the next term of the series: 1, 2, 6, 24, 120, ?",
+      "as": "শৃংখলাটোৰ পৰৱৰ্তী পদটো নিৰ্ণয় কৰক: 1, 2, 6, 24, 120, ?"
+    },
+    "options": [
+      {
+        "en": "718",
+        "as": "718"
+      },
+      {
+        "en": "722",
+        "as": "722"
+      },
+      {
+        "en": "720",
+        "as": "720"
+      },
+      {
+        "en": "1440",
+        "as": "1440"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "In this series the multipliers are 2, 3, 4, 5, so the next is × 6, so the next term is 720. Choosing a term that only fits the last difference, without checking the earlier terms, is the trap.",
+      "as": "এই শৃংখলাত গুণকবোৰ 2, 3, 4, 5, গতিকে পৰৱৰ্তীটো × 6, গতিকে পৰৱৰ্তী পদ 720। কেৱল শেষৰ পাৰ্থক্য মিলাই আগৰ পদবোৰ নপৰীক্ষা কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-number-series-009",
+    "q": {
+      "en": "Find the next term of the series: 2, 6, 30, 210, 2310, ?",
+      "as": "শৃংখলাটোৰ পৰৱৰ্তী পদটো নিৰ্ণয় কৰক: 2, 6, 30, 210, 2310, ?"
+    },
+    "options": [
+      {
+        "en": "30030",
+        "as": "30030"
+      },
+      {
+        "en": "60060",
+        "as": "60060"
+      },
+      {
+        "en": "30028",
+        "as": "30028"
+      },
+      {
+        "en": "30032",
+        "as": "30032"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "In this series the multipliers are the primes 3, 5, 7, 11, so the next is × 13, so the next term is 30030. Choosing a term that only fits the last difference, without checking the earlier terms, is the trap.",
+      "as": "এই শৃংখলাত গুণকবোৰ মৌলিক সংখ্যা 3, 5, 7, 11, গতিকে পৰৱৰ্তীটো × 13, গতিকে পৰৱৰ্তী পদ 30030। কেৱল শেষৰ পাৰ্থক্য মিলাই আগৰ পদবোৰ নপৰীক্ষা কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-number-series-010",
+    "q": {
+      "en": "Find the next term of the series: 7, 10, 16, 28, 52, ?",
+      "as": "শৃংখলাটোৰ পৰৱৰ্তী পদটো নিৰ্ণয় কৰক: 7, 10, 16, 28, 52, ?"
+    },
+    "options": [
+      {
+        "en": "102",
+        "as": "102"
+      },
+      {
+        "en": "100",
+        "as": "100"
+      },
+      {
+        "en": "98",
+        "as": "98"
+      },
+      {
+        "en": "200",
+        "as": "200"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "In this series each term is 2 × the previous term − 4, so the next term is 100. Choosing a term that only fits the last difference, without checking the earlier terms, is the trap.",
+      "as": "এই শৃংখলাত প্ৰতিটো পদ আগৰ পদৰ 2 গুণ − 4, গতিকে পৰৱৰ্তী পদ 100। কেৱল শেষৰ পাৰ্থক্য মিলাই আগৰ পদবোৰ নপৰীক্ষা কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-number-series-011",
+    "q": {
+      "en": "Find the next term of the series: 3, 10, 31, 94, 283, ?",
+      "as": "শৃংখলাটোৰ পৰৱৰ্তী পদটো নিৰ্ণয় কৰক: 3, 10, 31, 94, 283, ?"
+    },
+    "options": [
+      {
+        "en": "850",
+        "as": "850"
+      },
+      {
+        "en": "1700",
+        "as": "1700"
+      },
+      {
+        "en": "848",
+        "as": "848"
+      },
+      {
+        "en": "852",
+        "as": "852"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "In this series each term is 3 × the previous term + 1, so the next term is 850. Choosing a term that only fits the last difference, without checking the earlier terms, is the trap.",
+      "as": "এই শৃংখলাত প্ৰতিটো পদ আগৰ পদৰ 3 গুণ + 1, গতিকে পৰৱৰ্তী পদ 850। কেৱল শেষৰ পাৰ্থক্য মিলাই আগৰ পদবোৰ নপৰীক্ষা কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-number-series-012",
+    "q": {
+      "en": "Find the next term of the series: 1, 3, 7, 15, 31, ?",
+      "as": "শৃংখলাটোৰ পৰৱৰ্তী পদটো নিৰ্ণয় কৰক: 1, 3, 7, 15, 31, ?"
+    },
+    "options": [
+      {
+        "en": "65",
+        "as": "65"
+      },
+      {
+        "en": "126",
+        "as": "126"
+      },
+      {
+        "en": "63",
+        "as": "63"
+      },
+      {
+        "en": "61",
+        "as": "61"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "In this series each term is 2 × the previous term + 1, so the next term is 63. Choosing a term that only fits the last difference, without checking the earlier terms, is the trap.",
+      "as": "এই শৃংখলাত প্ৰতিটো পদ আগৰ পদৰ 2 গুণ + 1, গতিকে পৰৱৰ্তী পদ 63। কেৱল শেষৰ পাৰ্থক্য মিলাই আগৰ পদবোৰ নপৰীক্ষা কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-number-series-013",
+    "q": {
+      "en": "Find the next term of the series: 11, 13, 17, 19, 23, ?",
+      "as": "শৃংখলাটোৰ পৰৱৰ্তী পদটো নিৰ্ণয় কৰক: 11, 13, 17, 19, 23, ?"
+    },
+    "options": [
+      {
+        "en": "29",
+        "as": "29"
+      },
+      {
+        "en": "58",
+        "as": "58"
+      },
+      {
+        "en": "31",
+        "as": "31"
+      },
+      {
+        "en": "27",
+        "as": "27"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "In this series the terms are consecutive primes, so the next prime is 29, so the next term is 29. Choosing a term that only fits the last difference, without checking the earlier terms, is the trap.",
+      "as": "এই শৃংখলাত পদবোৰ ক্ৰমিক মৌলিক সংখ্যা, গতিকে পৰৱৰ্তী মৌলিক সংখ্যা 29, গতিকে পৰৱৰ্তী পদ 29। কেৱল শেষৰ পাৰ্থক্য মিলাই আগৰ পদবোৰ নপৰীক্ষা কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-number-series-014",
+    "q": {
+      "en": "Find the next term of the series: 8, 27, 64, 125, 216, ?",
+      "as": "শৃংখলাটোৰ পৰৱৰ্তী পদটো নিৰ্ণয় কৰক: 8, 27, 64, 125, 216, ?"
+    },
+    "options": [
+      {
+        "en": "341",
+        "as": "341"
+      },
+      {
+        "en": "343",
+        "as": "343"
+      },
+      {
+        "en": "686",
+        "as": "686"
+      },
+      {
+        "en": "345",
+        "as": "345"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "In this series the terms are 2³, 3³, 4³, 5³, 6³, so the next is 7³, so the next term is 343. Choosing a term that only fits the last difference, without checking the earlier terms, is the trap.",
+      "as": "এই শৃংখলাত পদবোৰ 2³, 3³, 4³, 5³, 6³, গতিকে পৰৱৰ্তীটো 7³, গতিকে পৰৱৰ্তী পদ 343। কেৱল শেষৰ পাৰ্থক্য মিলাই আগৰ পদবোৰ নপৰীক্ষা কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-number-series-015",
+    "q": {
+      "en": "Find the next term of the series: 2, 5, 11, 23, 47, ?",
+      "as": "শৃংখলাটোৰ পৰৱৰ্তী পদটো নিৰ্ণয় কৰক: 2, 5, 11, 23, 47, ?"
+    },
+    "options": [
+      {
+        "en": "95",
+        "as": "95"
+      },
+      {
+        "en": "190",
+        "as": "190"
+      },
+      {
+        "en": "97",
+        "as": "97"
+      },
+      {
+        "en": "93",
+        "as": "93"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "In this series each term is 2 × the previous term + 1, so the next term is 95. Choosing a term that only fits the last difference, without checking the earlier terms, is the trap.",
+      "as": "এই শৃংখলাত প্ৰতিটো পদ আগৰ পদৰ 2 গুণ + 1, গতিকে পৰৱৰ্তী পদ 95। কেৱল শেষৰ পাৰ্থক্য মিলাই আগৰ পদবোৰ নপৰীক্ষা কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-coding-001",
+    "q": {
+      "en": "In a certain code, CAT is written as DBU. How is DOG written in that code?",
+      "as": "এটা নিৰ্দিষ্ট সংকেতত CAT ক DBU বুলি লিখা হয়। সেই সংকেতত DOG ক কেনেকৈ লিখা হ'ব?"
+    },
+    "options": [
+      {
+        "en": "DOG",
+        "as": "DOG"
+      },
+      {
+        "en": "GRJ",
+        "as": "GRJ"
+      },
+      {
+        "en": "FQI",
+        "as": "FQI"
+      },
+      {
+        "en": "EPH",
+        "as": "EPH"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Comparing CAT with DBU, every letter moves 1 place(s) forward in the alphabet. Applying the same shift to DOG gives EPH; shifting in the opposite direction is the trap.",
+      "as": "CAT আৰু DBU তুলনা কৰিলে প্ৰতিটো আখৰ বৰ্ণমালাত 1 স্থান আগলৈ যায়। DOG ত সেই একে স্থানান্তৰ প্ৰয়োগ কৰিলে EPH পোৱা যায়; ওলোটা দিশত ঠেলাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-coding-002",
+    "q": {
+      "en": "In a certain code, PEN is written as RGP. How is INK written in that code?",
+      "as": "এটা নিৰ্দিষ্ট সংকেতত PEN ক RGP বুলি লিখা হয়। সেই সংকেতত INK ক কেনেকৈ লিখা হ'ব?"
+    },
+    "options": [
+      {
+        "en": "MRO",
+        "as": "MRO"
+      },
+      {
+        "en": "KPM",
+        "as": "KPM"
+      },
+      {
+        "en": "JOL",
+        "as": "JOL"
+      },
+      {
+        "en": "LQN",
+        "as": "LQN"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Comparing PEN with RGP, every letter moves 2 place(s) forward in the alphabet. Applying the same shift to INK gives KPM; shifting in the opposite direction is the trap.",
+      "as": "PEN আৰু RGP তুলনা কৰিলে প্ৰতিটো আখৰ বৰ্ণমালাত 2 স্থান আগলৈ যায়। INK ত সেই একে স্থানান্তৰ প্ৰয়োগ কৰিলে KPM পোৱা যায়; ওলোটা দিশত ঠেলাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-coding-003",
+    "q": {
+      "en": "In a certain code, TREE is written as WUHH. How is LEAF written in that code?",
+      "as": "এটা নিৰ্দিষ্ট সংকেতত TREE ক WUHH বুলি লিখা হয়। সেই সংকেতত LEAF ক কেনেকৈ লিখা হ'ব?"
+    },
+    "options": [
+      {
+        "en": "QJFK",
+        "as": "QJFK"
+      },
+      {
+        "en": "NGCH",
+        "as": "NGCH"
+      },
+      {
+        "en": "PIEJ",
+        "as": "PIEJ"
+      },
+      {
+        "en": "OHDI",
+        "as": "OHDI"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Comparing TREE with WUHH, every letter moves 3 place(s) forward in the alphabet. Applying the same shift to LEAF gives OHDI; shifting in the opposite direction is the trap.",
+      "as": "TREE আৰু WUHH তুলনা কৰিলে প্ৰতিটো আখৰ বৰ্ণমালাত 3 স্থান আগলৈ যায়। LEAF ত সেই একে স্থানান্তৰ প্ৰয়োগ কৰিলে OHDI পোৱা যায়; ওলোটা দিশত ঠেলাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-coding-004",
+    "q": {
+      "en": "In a certain code, MOON is written as NPPO. How is STAR written in that code?",
+      "as": "এটা নিৰ্দিষ্ট সংকেতত MOON ক NPPO বুলি লিখা হয়। সেই সংকেতত STAR ক কেনেকৈ লিখা হ'ব?"
+    },
+    "options": [
+      {
+        "en": "UVCT",
+        "as": "UVCT"
+      },
+      {
+        "en": "VWDU",
+        "as": "VWDU"
+      },
+      {
+        "en": "STAR",
+        "as": "STAR"
+      },
+      {
+        "en": "TUBS",
+        "as": "TUBS"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Comparing MOON with NPPO, every letter moves 1 place(s) forward in the alphabet. Applying the same shift to STAR gives TUBS; shifting in the opposite direction is the trap.",
+      "as": "MOON আৰু NPPO তুলনা কৰিলে প্ৰতিটো আখৰ বৰ্ণমালাত 1 স্থান আগলৈ যায়। STAR ত সেই একে স্থানান্তৰ প্ৰয়োগ কৰিলে TUBS পোৱা যায়; ওলোটা দিশত ঠেলাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-coding-005",
+    "q": {
+      "en": "In a certain code, FISH is written as HKUJ. How is BIRD written in that code?",
+      "as": "এটা নিৰ্দিষ্ট সংকেতত FISH ক HKUJ বুলি লিখা হয়। সেই সংকেতত BIRD ক কেনেকৈ লিখা হ'ব?"
+    },
+    "options": [
+      {
+        "en": "DKTF",
+        "as": "DKTF"
+      },
+      {
+        "en": "ELUG",
+        "as": "ELUG"
+      },
+      {
+        "en": "CJSE",
+        "as": "CJSE"
+      },
+      {
+        "en": "FMVH",
+        "as": "FMVH"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Comparing FISH with HKUJ, every letter moves 2 place(s) forward in the alphabet. Applying the same shift to BIRD gives DKTF; shifting in the opposite direction is the trap.",
+      "as": "FISH আৰু HKUJ তুলনা কৰিলে প্ৰতিটো আখৰ বৰ্ণমালাত 2 স্থান আগলৈ যায়। BIRD ত সেই একে স্থানান্তৰ প্ৰয়োগ কৰিলে DKTF পোৱা যায়; ওলোটা দিশত ঠেলাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-coding-006",
+    "q": {
+      "en": "In a certain code, GOLD is written as KSPH. How is ROSE written in that code?",
+      "as": "এটা নিৰ্দিষ্ট সংকেতত GOLD ক KSPH বুলি লিখা হয়। সেই সংকেতত ROSE ক কেনেকৈ লিখা হ'ব?"
+    },
+    "options": [
+      {
+        "en": "VSWI",
+        "as": "VSWI"
+      },
+      {
+        "en": "WTXJ",
+        "as": "WTXJ"
+      },
+      {
+        "en": "XUYK",
+        "as": "XUYK"
+      },
+      {
+        "en": "URVH",
+        "as": "URVH"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Comparing GOLD with KSPH, every letter moves 4 place(s) forward in the alphabet. Applying the same shift to ROSE gives VSWI; shifting in the opposite direction is the trap.",
+      "as": "GOLD আৰু KSPH তুলনা কৰিলে প্ৰতিটো আখৰ বৰ্ণমালাত 4 স্থান আগলৈ যায়। ROSE ত সেই একে স্থানান্তৰ প্ৰয়োগ কৰিলে VSWI পোৱা যায়; ওলোটা দিশত ঠেলাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-coding-007",
+    "q": {
+      "en": "In a certain code, MILK is written as PLON. How is SAND written in that code?",
+      "as": "এটা নিৰ্দিষ্ট সংকেতত MILK ক PLON বুলি লিখা হয়। সেই সংকেতত SAND ক কেনেকৈ লিখা হ'ব?"
+    },
+    "options": [
+      {
+        "en": "XFSI",
+        "as": "XFSI"
+      },
+      {
+        "en": "WERH",
+        "as": "WERH"
+      },
+      {
+        "en": "VDQG",
+        "as": "VDQG"
+      },
+      {
+        "en": "UCPF",
+        "as": "UCPF"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Comparing MILK with PLON, every letter moves 3 place(s) forward in the alphabet. Applying the same shift to SAND gives VDQG; shifting in the opposite direction is the trap.",
+      "as": "MILK আৰু PLON তুলনা কৰিলে প্ৰতিটো আখৰ বৰ্ণমালাত 3 স্থান আগলৈ যায়। SAND ত সেই একে স্থানান্তৰ প্ৰয়োগ কৰিলে VDQG পোৱা যায়; ওলোটা দিশত ঠেলাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-coding-008",
+    "q": {
+      "en": "In a certain code, WIND is written as YKPF. How is RAIN written in that code?",
+      "as": "এটা নিৰ্দিষ্ট সংকেতত WIND ক YKPF বুলি লিখা হয়। সেই সংকেতত RAIN ক কেনেকৈ লিখা হ'ব?"
+    },
+    "options": [
+      {
+        "en": "VEMR",
+        "as": "VEMR"
+      },
+      {
+        "en": "TCKP",
+        "as": "TCKP"
+      },
+      {
+        "en": "SBJO",
+        "as": "SBJO"
+      },
+      {
+        "en": "UDLQ",
+        "as": "UDLQ"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Comparing WIND with YKPF, every letter moves 2 place(s) forward in the alphabet. Applying the same shift to RAIN gives TCKP; shifting in the opposite direction is the trap.",
+      "as": "WIND আৰু YKPF তুলনা কৰিলে প্ৰতিটো আখৰ বৰ্ণমালাত 2 স্থান আগলৈ যায়। RAIN ত সেই একে স্থানান্তৰ প্ৰয়োগ কৰিলে TCKP পোৱা যায়; ওলোটা দিশত ঠেলাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-coding-009",
+    "q": {
+      "en": "In a certain code, BOOK is written as CPPL. How is LAMP written in that code?",
+      "as": "এটা নিৰ্দিষ্ট সংকেতত BOOK ক CPPL বুলি লিখা হয়। সেই সংকেতত LAMP ক কেনেকৈ লিখা হ'ব?"
+    },
+    "options": [
+      {
+        "en": "ODPS",
+        "as": "ODPS"
+      },
+      {
+        "en": "MBNQ",
+        "as": "MBNQ"
+      },
+      {
+        "en": "LAMP",
+        "as": "LAMP"
+      },
+      {
+        "en": "NCOR",
+        "as": "NCOR"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Comparing BOOK with CPPL, every letter moves 1 place(s) forward in the alphabet. Applying the same shift to LAMP gives MBNQ; shifting in the opposite direction is the trap.",
+      "as": "BOOK আৰু CPPL তুলনা কৰিলে প্ৰতিটো আখৰ বৰ্ণমালাত 1 স্থান আগলৈ যায়। LAMP ত সেই একে স্থানান্তৰ প্ৰয়োগ কৰিলে MBNQ পোৱা যায়; ওলোটা দিশত ঠেলাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-coding-010",
+    "q": {
+      "en": "In a certain code, CAT is written as UBD. How is DOG written in that code?",
+      "as": "এটা নিৰ্দিষ্ট সংকেতত CAT ক UBD বুলি লিখা হয়। সেই সংকেতত DOG ক কেনেকৈ লিখা হ'ব?"
+    },
+    "options": [
+      {
+        "en": "IQF",
+        "as": "IQF"
+      },
+      {
+        "en": "HPE",
+        "as": "HPE"
+      },
+      {
+        "en": "GOD",
+        "as": "GOD"
+      },
+      {
+        "en": "JRG",
+        "as": "JRG"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The word is first reversed and then each letter is moved 1 place(s) forward: CAT → TAC → UBD. Applying the same rule to DOG gives HPE. Applying the shift without reversing, or reversing without the shift, gives a wrong code.",
+      "as": "প্ৰথমে শব্দটো ওলোটা কৰি তাৰ পিছত প্ৰতিটো আখৰ 1 স্থান আগলৈ ঠেলি দিয়া হয়: CAT → TAC → UBD। DOG ত সেই একে নিয়ম প্ৰয়োগ কৰিলে HPE পোৱা যায়। ওলোটা নকৰি কেৱল ঠেলি দিয়া বা ঠেলি নিদিয়া ওলোটা কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-coding-011",
+    "q": {
+      "en": "In a certain code, PEN is written as PGR. How is INK written in that code?",
+      "as": "এটা নিৰ্দিষ্ট সংকেতত PEN ক PGR বুলি লিখা হয়। সেই সংকেতত INK ক কেনেকৈ লিখা হ'ব?"
+    },
+    "options": [
+      {
+        "en": "LOJ",
+        "as": "LOJ"
+      },
+      {
+        "en": "ORM",
+        "as": "ORM"
+      },
+      {
+        "en": "MPK",
+        "as": "MPK"
+      },
+      {
+        "en": "NQL",
+        "as": "NQL"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The word is first reversed and then each letter is moved 2 place(s) forward: PEN → NEP → PGR. Applying the same rule to INK gives MPK. Applying the shift without reversing, or reversing without the shift, gives a wrong code.",
+      "as": "প্ৰথমে শব্দটো ওলোটা কৰি তাৰ পিছত প্ৰতিটো আখৰ 2 স্থান আগলৈ ঠেলি দিয়া হয়: PEN → NEP → PGR। INK ত সেই একে নিয়ম প্ৰয়োগ কৰিলে MPK পোৱা যায়। ওলোটা নকৰি কেৱল ঠেলি দিয়া বা ঠেলি নিদিয়া ওলোটা কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-coding-012",
+    "q": {
+      "en": "In a certain code, TREE is written as FFSU. How is LEAF written in that code?",
+      "as": "এটা নিৰ্দিষ্ট সংকেতত TREE ক FFSU বুলি লিখা হয়। সেই সংকেতত LEAF ক কেনেকৈ লিখা হ'ব?"
+    },
+    "options": [
+      {
+        "en": "FAEL",
+        "as": "FAEL"
+      },
+      {
+        "en": "HCGN",
+        "as": "HCGN"
+      },
+      {
+        "en": "GBFM",
+        "as": "GBFM"
+      },
+      {
+        "en": "IDHO",
+        "as": "IDHO"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The word is first reversed and then each letter is moved 1 place(s) forward: TREE → EERT → FFSU. Applying the same rule to LEAF gives GBFM. Applying the shift without reversing, or reversing without the shift, gives a wrong code.",
+      "as": "প্ৰথমে শব্দটো ওলোটা কৰি তাৰ পিছত প্ৰতিটো আখৰ 1 স্থান আগলৈ ঠেলি দিয়া হয়: TREE → EERT → FFSU। LEAF ত সেই একে নিয়ম প্ৰয়োগ কৰিলে GBFM পোৱা যায়। ওলোটা নকৰি কেৱল ঠেলি দিয়া বা ঠেলি নিদিয়া ওলোটা কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-coding-013",
+    "q": {
+      "en": "In a certain code, MOON is written as QRRP. How is STAR written in that code?",
+      "as": "এটা নিৰ্দিষ্ট সংকেতত MOON ক QRRP বুলি লিখা হয়। সেই সংকেতত STAR ক কেনেকৈ লিখা হ'ব?"
+    },
+    "options": [
+      {
+        "en": "UDWV",
+        "as": "UDWV"
+      },
+      {
+        "en": "VEXW",
+        "as": "VEXW"
+      },
+      {
+        "en": "TCVU",
+        "as": "TCVU"
+      },
+      {
+        "en": "WFYX",
+        "as": "WFYX"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The word is first reversed and then each letter is moved 3 place(s) forward: MOON → NOOM → QRRP. Applying the same rule to STAR gives UDWV. Applying the shift without reversing, or reversing without the shift, gives a wrong code.",
+      "as": "প্ৰথমে শব্দটো ওলোটা কৰি তাৰ পিছত প্ৰতিটো আখৰ 3 স্থান আগলৈ ঠেলি দিয়া হয়: MOON → NOOM → QRRP। STAR ত সেই একে নিয়ম প্ৰয়োগ কৰিলে UDWV পোৱা যায়। ওলোটা নকৰি কেৱল ঠেলি দিয়া বা ঠেলি নিদিয়া ওলোটা কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-coding-014",
+    "q": {
+      "en": "In a certain code, FISH is written as ITJG. How is BIRD written in that code?",
+      "as": "এটা নিৰ্দিষ্ট সংকেতত FISH ক ITJG বুলি লিখা হয়। সেই সংকেতত BIRD ক কেনেকৈ লিখা হ'ব?"
+    },
+    "options": [
+      {
+        "en": "DRIB",
+        "as": "DRIB"
+      },
+      {
+        "en": "ESJC",
+        "as": "ESJC"
+      },
+      {
+        "en": "GULE",
+        "as": "GULE"
+      },
+      {
+        "en": "FTKD",
+        "as": "FTKD"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The word is first reversed and then each letter is moved 1 place(s) forward: FISH → HSIF → ITJG. Applying the same rule to BIRD gives ESJC. Applying the shift without reversing, or reversing without the shift, gives a wrong code.",
+      "as": "প্ৰথমে শব্দটো ওলোটা কৰি তাৰ পিছত প্ৰতিটো আখৰ 1 স্থান আগলৈ ঠেলি দিয়া হয়: FISH → HSIF → ITJG। BIRD ত সেই একে নিয়ম প্ৰয়োগ কৰিলে ESJC পোৱা যায়। ওলোটা নকৰি কেৱল ঠেলি দিয়া বা ঠেলি নিদিয়া ওলোটা কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-coding-015",
+    "q": {
+      "en": "In a certain code, GOLD is written as FNQI. How is ROSE written in that code?",
+      "as": "এটা নিৰ্দিষ্ট সংকেতত GOLD ক FNQI বুলি লিখা হয়। সেই সংকেতত ROSE ক কেনেকৈ লিখা হ'ব?"
+    },
+    "options": [
+      {
+        "en": "GUQT",
+        "as": "GUQT"
+      },
+      {
+        "en": "HVRU",
+        "as": "HVRU"
+      },
+      {
+        "en": "FTPS",
+        "as": "FTPS"
+      },
+      {
+        "en": "IWSV",
+        "as": "IWSV"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The word is first reversed and then each letter is moved 2 place(s) forward: GOLD → DLOG → FNQI. Applying the same rule to ROSE gives GUQT. Applying the shift without reversing, or reversing without the shift, gives a wrong code.",
+      "as": "প্ৰথমে শব্দটো ওলোটা কৰি তাৰ পিছত প্ৰতিটো আখৰ 2 স্থান আগলৈ ঠেলি দিয়া হয়: GOLD → DLOG → FNQI। ROSE ত সেই একে নিয়ম প্ৰয়োগ কৰিলে GUQT পোৱা যায়। ওলোটা নকৰি কেৱল ঠেলি দিয়া বা ঠেলি নিদিয়া ওলোটা কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-clock-calendar-001",
+    "q": {
+      "en": "What is the angle between the hour hand and the minute hand at 3:40?",
+      "as": "3:40 বজাত ঘণ্টাৰ কাঁটা আৰু মিনিটৰ কাঁটাৰ মাজৰ কোণ কিমান?"
+    },
+    "options": [
+      {
+        "en": "160",
+        "as": "160"
+      },
+      {
+        "en": "65",
+        "as": "65"
+      },
+      {
+        "en": "130",
+        "as": "130"
+      },
+      {
+        "en": "230",
+        "as": "230"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Hour hand = 30 × 3 + 0.5 × 40 = 110 degrees from 12; minute hand = 6 × 40 = 240 degrees. Their difference is 130 degrees, so the angle is 130 degrees. Taking the reflex angle instead of the smaller one is the trap.",
+      "as": "ঘণ্টাৰ কাঁটা = 30 × 3 + 0.5 × 40 = 110 ডিগ্ৰী; মিনিটৰ কাঁটা = 6 × 40 = 240 ডিগ্ৰী। পাৰ্থক্য 130 ডিগ্ৰী, গতিকে কোণ 130 ডিগ্ৰী। সৰু কোণৰ সলনি প্ৰতিবিম্ব কোণ লোৱাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-clock-calendar-002",
+    "q": {
+      "en": "What is the angle between the hour hand and the minute hand at 5:30?",
+      "as": "5:30 বজাত ঘণ্টাৰ কাঁটা আৰু মিনিটৰ কাঁটাৰ মাজৰ কোণ কিমান?"
+    },
+    "options": [
+      {
+        "en": "7.5",
+        "as": "7.5"
+      },
+      {
+        "en": "45",
+        "as": "45"
+      },
+      {
+        "en": "345",
+        "as": "345"
+      },
+      {
+        "en": "15",
+        "as": "15"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Hour hand = 30 × 5 + 0.5 × 30 = 165 degrees from 12; minute hand = 6 × 30 = 180 degrees. Their difference is 15 degrees, so the angle is 15 degrees. Taking the reflex angle instead of the smaller one is the trap.",
+      "as": "ঘণ্টাৰ কাঁটা = 30 × 5 + 0.5 × 30 = 165 ডিগ্ৰী; মিনিটৰ কাঁটা = 6 × 30 = 180 ডিগ্ৰী। পাৰ্থক্য 15 ডিগ্ৰী, গতিকে কোণ 15 ডিগ্ৰী। সৰু কোণৰ সলনি প্ৰতিবিম্ব কোণ লোৱাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-clock-calendar-003",
+    "q": {
+      "en": "What is the angle between the hour hand and the minute hand at 7:20?",
+      "as": "7:20 বজাত ঘণ্টাৰ কাঁটা আৰু মিনিটৰ কাঁটাৰ মাজৰ কোণ কিমান?"
+    },
+    "options": [
+      {
+        "en": "260",
+        "as": "260"
+      },
+      {
+        "en": "130",
+        "as": "130"
+      },
+      {
+        "en": "50",
+        "as": "50"
+      },
+      {
+        "en": "100",
+        "as": "100"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Hour hand = 30 × 7 + 0.5 × 20 = 220 degrees from 12; minute hand = 6 × 20 = 120 degrees. Their difference is 100 degrees, so the angle is 100 degrees. Taking the reflex angle instead of the smaller one is the trap.",
+      "as": "ঘণ্টাৰ কাঁটা = 30 × 7 + 0.5 × 20 = 220 ডিগ্ৰী; মিনিটৰ কাঁটা = 6 × 20 = 120 ডিগ্ৰী। পাৰ্থক্য 100 ডিগ্ৰী, গতিকে কোণ 100 ডিগ্ৰী। সৰু কোণৰ সলনি প্ৰতিবিম্ব কোণ লোৱাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-clock-calendar-004",
+    "q": {
+      "en": "What is the angle between the hour hand and the minute hand at 8:15?",
+      "as": "8:15 বজাত ঘণ্টাৰ কাঁটা আৰু মিনিটৰ কাঁটাৰ মাজৰ কোণ কিমান?"
+    },
+    "options": [
+      {
+        "en": "202.5",
+        "as": "202.5"
+      },
+      {
+        "en": "157.5",
+        "as": "157.5"
+      },
+      {
+        "en": "187.5",
+        "as": "187.5"
+      },
+      {
+        "en": "78.75",
+        "as": "78.75"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Hour hand = 30 × 8 + 0.5 × 15 = 247.5 degrees from 12; minute hand = 6 × 15 = 90 degrees. Their difference is 157.5 degrees, so the angle is 157.5 degrees. Taking the reflex angle instead of the smaller one is the trap.",
+      "as": "ঘণ্টাৰ কাঁটা = 30 × 8 + 0.5 × 15 = 247.5 ডিগ্ৰী; মিনিটৰ কাঁটা = 6 × 15 = 90 ডিগ্ৰী। পাৰ্থক্য 157.5 ডিগ্ৰী, গতিকে কোণ 157.5 ডিগ্ৰী। সৰু কোণৰ সলনি প্ৰতিবিম্ব কোণ লোৱাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-clock-calendar-005",
+    "q": {
+      "en": "What is the angle between the hour hand and the minute hand at 9:45?",
+      "as": "9:45 বজাত ঘণ্টাৰ কাঁটা আৰু মিনিটৰ কাঁটাৰ মাজৰ কোণ কিমান?"
+    },
+    "options": [
+      {
+        "en": "337.5",
+        "as": "337.5"
+      },
+      {
+        "en": "22.5",
+        "as": "22.5"
+      },
+      {
+        "en": "11.25",
+        "as": "11.25"
+      },
+      {
+        "en": "52.5",
+        "as": "52.5"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Hour hand = 30 × 9 + 0.5 × 45 = 292.5 degrees from 12; minute hand = 6 × 45 = 270 degrees. Their difference is 22.5 degrees, so the angle is 22.5 degrees. Taking the reflex angle instead of the smaller one is the trap.",
+      "as": "ঘণ্টাৰ কাঁটা = 30 × 9 + 0.5 × 45 = 292.5 ডিগ্ৰী; মিনিটৰ কাঁটা = 6 × 45 = 270 ডিগ্ৰী। পাৰ্থক্য 22.5 ডিগ্ৰী, গতিকে কোণ 22.5 ডিগ্ৰী। সৰু কোণৰ সলনি প্ৰতিবিম্ব কোণ লোৱাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-clock-calendar-006",
+    "q": {
+      "en": "What is the angle between the hour hand and the minute hand at 2:50?",
+      "as": "2:50 বজাত ঘণ্টাৰ কাঁটা আৰু মিনিটৰ কাঁটাৰ মাজৰ কোণ কিমান?"
+    },
+    "options": [
+      {
+        "en": "72.5",
+        "as": "72.5"
+      },
+      {
+        "en": "175",
+        "as": "175"
+      },
+      {
+        "en": "215",
+        "as": "215"
+      },
+      {
+        "en": "145",
+        "as": "145"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Hour hand = 30 × 2 + 0.5 × 50 = 85 degrees from 12; minute hand = 6 × 50 = 300 degrees. Their difference is 215 degrees, so the angle is 145 degrees. Taking the reflex angle instead of the smaller one is the trap.",
+      "as": "ঘণ্টাৰ কাঁটা = 30 × 2 + 0.5 × 50 = 85 ডিগ্ৰী; মিনিটৰ কাঁটা = 6 × 50 = 300 ডিগ্ৰী। পাৰ্থক্য 215 ডিগ্ৰী, গতিকে কোণ 145 ডিগ্ৰী। সৰু কোণৰ সলনি প্ৰতিবিম্ব কোণ লোৱাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-clock-calendar-007",
+    "q": {
+      "en": "What is the angle between the hour hand and the minute hand at 6:30?",
+      "as": "6:30 বজাত ঘণ্টাৰ কাঁটা আৰু মিনিটৰ কাঁটাৰ মাজৰ কোণ কিমান?"
+    },
+    "options": [
+      {
+        "en": "345",
+        "as": "345"
+      },
+      {
+        "en": "7.5",
+        "as": "7.5"
+      },
+      {
+        "en": "45",
+        "as": "45"
+      },
+      {
+        "en": "15",
+        "as": "15"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Hour hand = 30 × 6 + 0.5 × 30 = 195 degrees from 12; minute hand = 6 × 30 = 180 degrees. Their difference is 15 degrees, so the angle is 15 degrees. Taking the reflex angle instead of the smaller one is the trap.",
+      "as": "ঘণ্টাৰ কাঁটা = 30 × 6 + 0.5 × 30 = 195 ডিগ্ৰী; মিনিটৰ কাঁটা = 6 × 30 = 180 ডিগ্ৰী। পাৰ্থক্য 15 ডিগ্ৰী, গতিকে কোণ 15 ডিগ্ৰী। সৰু কোণৰ সলনি প্ৰতিবিম্ব কোণ লোৱাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-clock-calendar-008",
+    "q": {
+      "en": "What is the angle between the hour hand and the minute hand at 10:10?",
+      "as": "10:10 বজাত ঘণ্টাৰ কাঁটা আৰু মিনিটৰ কাঁটাৰ মাজৰ কোণ কিমান?"
+    },
+    "options": [
+      {
+        "en": "145",
+        "as": "145"
+      },
+      {
+        "en": "245",
+        "as": "245"
+      },
+      {
+        "en": "115",
+        "as": "115"
+      },
+      {
+        "en": "57.5",
+        "as": "57.5"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Hour hand = 30 × 10 + 0.5 × 10 = 305 degrees from 12; minute hand = 6 × 10 = 60 degrees. Their difference is 245 degrees, so the angle is 115 degrees. Taking the reflex angle instead of the smaller one is the trap.",
+      "as": "ঘণ্টাৰ কাঁটা = 30 × 10 + 0.5 × 10 = 305 ডিগ্ৰী; মিনিটৰ কাঁটা = 6 × 10 = 60 ডিগ্ৰী। পাৰ্থক্য 245 ডিগ্ৰী, গতিকে কোণ 115 ডিগ্ৰী। সৰু কোণৰ সলনি প্ৰতিবিম্ব কোণ লোৱাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-clock-calendar-009",
+    "q": {
+      "en": "If 1 January 2024 was a Monday, what day of the week was 1 January 2025?",
+      "as": "যদি 1 January 2024 তাৰিখে সোমবাৰ আছিল, তেন্তে 1 January 2025 তাৰিখে কি বাৰ আছিল?"
+    },
+    "options": [
+      {
+        "en": "Wednesday",
+        "as": "বুধবাৰ"
+      },
+      {
+        "en": "Thursday",
+        "as": "বৃহস্পতিবাৰ"
+      },
+      {
+        "en": "Saturday",
+        "as": "শনিবাৰ"
+      },
+      {
+        "en": "Friday",
+        "as": "শুক্ৰবাৰ"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "From 1 January 2024 to 1 January 2025 the number of odd days decides the weekday. Counting the leap year correctly gives Wednesday. The answer is Wednesday; counting February as 28 days in a leap year is the trap.",
+      "as": "1 January 2024 ৰ পৰা 1 January 2025 লৈ অযুগ্ম দিনৰ সংখ্যাই বাৰ নিৰ্ণয় কৰে। লিপ বছৰ শুদ্ধভাৱে গণনা কৰিলে বুধবাৰ পোৱা যায়। উত্তৰ বুধবাৰ; লিপ বছৰত ফেব্ৰুৱাৰীক 28 দিন ধৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-clock-calendar-010",
+    "q": {
+      "en": "If 15 August 2023 was a Tuesday, what day of the week was 15 August 2024?",
+      "as": "যদি 15 August 2023 তাৰিখে মঙ্গলবাৰ আছিল, তেন্তে 15 August 2024 তাৰিখে কি বাৰ আছিল?"
+    },
+    "options": [
+      {
+        "en": "Sunday",
+        "as": "দেওবাৰ"
+      },
+      {
+        "en": "Friday",
+        "as": "শুক্ৰবাৰ"
+      },
+      {
+        "en": "Thursday",
+        "as": "বৃহস্পতিবাৰ"
+      },
+      {
+        "en": "Saturday",
+        "as": "শনিবাৰ"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "From 15 August 2023 to 15 August 2024 the number of odd days decides the weekday. Counting the leap year correctly gives Thursday. The answer is Thursday; counting February as 28 days in a leap year is the trap.",
+      "as": "15 August 2023 ৰ পৰা 15 August 2024 লৈ অযুগ্ম দিনৰ সংখ্যাই বাৰ নিৰ্ণয় কৰে। লিপ বছৰ শুদ্ধভাৱে গণনা কৰিলে বৃহস্পতিবাৰ পোৱা যায়। উত্তৰ বৃহস্পতিবাৰ; লিপ বছৰত ফেব্ৰুৱাৰীক 28 দিন ধৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-clock-calendar-011",
+    "q": {
+      "en": "If 26 January 2022 was a Wednesday, what day of the week was 26 January 2023?",
+      "as": "যদি 26 January 2022 তাৰিখে বুধবাৰ আছিল, তেন্তে 26 January 2023 তাৰিখে কি বাৰ আছিল?"
+    },
+    "options": [
+      {
+        "en": "Friday",
+        "as": "শুক্ৰবাৰ"
+      },
+      {
+        "en": "Saturday",
+        "as": "শনিবাৰ"
+      },
+      {
+        "en": "Sunday",
+        "as": "দেওবাৰ"
+      },
+      {
+        "en": "Thursday",
+        "as": "বৃহস্পতিবাৰ"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "From 26 January 2022 to 26 January 2023 the number of odd days decides the weekday. Counting the leap year correctly gives Thursday. The answer is Thursday; counting February as 28 days in a leap year is the trap.",
+      "as": "26 January 2022 ৰ পৰা 26 January 2023 লৈ অযুগ্ম দিনৰ সংখ্যাই বাৰ নিৰ্ণয় কৰে। লিপ বছৰ শুদ্ধভাৱে গণনা কৰিলে বৃহস্পতিবাৰ পোৱা যায়। উত্তৰ বৃহস্পতিবাৰ; লিপ বছৰত ফেব্ৰুৱাৰীক 28 দিন ধৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-clock-calendar-012",
+    "q": {
+      "en": "If 1 March 2025 was a Saturday, what day of the week was 1 March 2026?",
+      "as": "যদি 1 March 2025 তাৰিখে শনিবাৰ আছিল, তেন্তে 1 March 2026 তাৰিখে কি বাৰ আছিল?"
+    },
+    "options": [
+      {
+        "en": "Tuesday",
+        "as": "মঙ্গলবাৰ"
+      },
+      {
+        "en": "Wednesday",
+        "as": "বুধবাৰ"
+      },
+      {
+        "en": "Monday",
+        "as": "সোমবাৰ"
+      },
+      {
+        "en": "Sunday",
+        "as": "দেওবাৰ"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "From 1 March 2025 to 1 March 2026 the number of odd days decides the weekday. Counting the leap year correctly gives Sunday. The answer is Sunday; counting February as 28 days in a leap year is the trap.",
+      "as": "1 March 2025 ৰ পৰা 1 March 2026 লৈ অযুগ্ম দিনৰ সংখ্যাই বাৰ নিৰ্ণয় কৰে। লিপ বছৰ শুদ্ধভাৱে গণনা কৰিলে দেওবাৰ পোৱা যায়। উত্তৰ দেওবাৰ; লিপ বছৰত ফেব্ৰুৱাৰীক 28 দিন ধৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-clock-calendar-013",
+    "q": {
+      "en": "If 25 December 2021 was a Saturday, what day of the week was 25 December 2022?",
+      "as": "যদি 25 December 2021 তাৰিখে শনিবাৰ আছিল, তেন্তে 25 December 2022 তাৰিখে কি বাৰ আছিল?"
+    },
+    "options": [
+      {
+        "en": "Monday",
+        "as": "সোমবাৰ"
+      },
+      {
+        "en": "Sunday",
+        "as": "দেওবাৰ"
+      },
+      {
+        "en": "Wednesday",
+        "as": "বুধবাৰ"
+      },
+      {
+        "en": "Tuesday",
+        "as": "মঙ্গলবাৰ"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "From 25 December 2021 to 25 December 2022 the number of odd days decides the weekday. Counting the leap year correctly gives Sunday. The answer is Sunday; counting February as 28 days in a leap year is the trap.",
+      "as": "25 December 2021 ৰ পৰা 25 December 2022 লৈ অযুগ্ম দিনৰ সংখ্যাই বাৰ নিৰ্ণয় কৰে। লিপ বছৰ শুদ্ধভাৱে গণনা কৰিলে দেওবাৰ পোৱা যায়। উত্তৰ দেওবাৰ; লিপ বছৰত ফেব্ৰুৱাৰীক 28 দিন ধৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-clock-calendar-014",
+    "q": {
+      "en": "If 29 February 2024 was a Thursday, what day of the week was 28 February 2025?",
+      "as": "যদি 29 February 2024 তাৰিখে বৃহস্পতিবাৰ আছিল, তেন্তে 28 February 2025 তাৰিখে কি বাৰ আছিল?"
+    },
+    "options": [
+      {
+        "en": "Monday",
+        "as": "সোমবাৰ"
+      },
+      {
+        "en": "Sunday",
+        "as": "দেওবাৰ"
+      },
+      {
+        "en": "Saturday",
+        "as": "শনিবাৰ"
+      },
+      {
+        "en": "Friday",
+        "as": "শুক্ৰবাৰ"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "From 29 February 2024 to 28 February 2025 the number of odd days decides the weekday. Counting the leap year correctly gives Friday. The answer is Friday; counting February as 28 days in a leap year is the trap.",
+      "as": "29 February 2024 ৰ পৰা 28 February 2025 লৈ অযুগ্ম দিনৰ সংখ্যাই বাৰ নিৰ্ণয় কৰে। লিপ বছৰ শুদ্ধভাৱে গণনা কৰিলে শুক্ৰবাৰ পোৱা যায়। উত্তৰ শুক্ৰবাৰ; লিপ বছৰত ফেব্ৰুৱাৰীক 28 দিন ধৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-clock-calendar-015",
+    "q": {
+      "en": "If 2 October 2020 was a Friday, what day of the week was 2 October 2021?",
+      "as": "যদি 2 October 2020 তাৰিখে শুক্ৰবাৰ আছিল, তেন্তে 2 October 2021 তাৰিখে কি বাৰ আছিল?"
+    },
+    "options": [
+      {
+        "en": "Monday",
+        "as": "সোমবাৰ"
+      },
+      {
+        "en": "Saturday",
+        "as": "শনিবাৰ"
+      },
+      {
+        "en": "Sunday",
+        "as": "দেওবাৰ"
+      },
+      {
+        "en": "Tuesday",
+        "as": "মঙ্গলবাৰ"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "From 2 October 2020 to 2 October 2021 the number of odd days decides the weekday. Counting the leap year correctly gives Saturday. The answer is Saturday; counting February as 28 days in a leap year is the trap.",
+      "as": "2 October 2020 ৰ পৰা 2 October 2021 লৈ অযুগ্ম দিনৰ সংখ্যাই বাৰ নিৰ্ণয় কৰে। লিপ বছৰ শুদ্ধভাৱে গণনা কৰিলে শনিবাৰ পোৱা যায়। উত্তৰ শনিবাৰ; লিপ বছৰত ফেব্ৰুৱাৰীক 28 দিন ধৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-syllogism-001",
+    "q": {
+      "en": "Statements: I. All roses are flowers. II. All flowers are plants. Conclusions: I. All roses are plants. II. All plants are roses. Which of the conclusions logically follows from the statements?",
+      "as": "বিবৃতি: I. সকলো গোলাপ ফুল। II. সকলো ফুল উদ্ভিদ। সিদ্ধান্ত: I. সকলো গোলাপ উদ্ভিদ। II. সকলো উদ্ভিদ গোলাপ। কোনটো সিদ্ধান্ত বিবৃতিবোৰৰ পৰা যুক্তিসংগতভাৱে অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "Only conclusion II follows",
+        "as": "কেৱল সিদ্ধান্ত II অনুসৰণ কৰে"
+      },
+      {
+        "en": "Neither conclusion I nor II follows",
+        "as": "সিদ্ধান্ত I আৰু II কোনোটোৱেই অনুসৰণ নকৰে"
+      },
+      {
+        "en": "Both conclusions I and II follow",
+        "as": "সিদ্ধান্ত I আৰু II দুয়োটাই অনুসৰণ কৰে"
+      },
+      {
+        "en": "Only conclusion I follows",
+        "as": "কেৱল সিদ্ধান্ত I অনুসৰণ কৰে"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Only conclusion I follows. The chain roses → flowers → plants proves conclusion I; conclusion II reverses the direction and is not valid.",
+      "as": "কেৱল সিদ্ধান্ত I অনুসৰণ কৰে। গোলাপ → ফুল → উদ্ভিদ শৃংখলাই সিদ্ধান্ত I প্ৰমাণ কৰে; সিদ্ধান্ত II য়ে দিশ ওলোটা কৰে, গতিকে বৈধ নহয়।"
+    }
+  },
+  {
+    "id": "hard-reason-syllogism-002",
+    "q": {
+      "en": "Statements: I. No cats are dogs. II. All dogs are animals. Conclusions: I. No dogs are cats. II. All animals are cats. Which of the conclusions logically follows from the statements?",
+      "as": "বিবৃতি: I. কোনো মেকুৰী কুকুৰ নহয়। II. সকলো কুকুৰ প্ৰাণী। সিদ্ধান্ত: I. কোনো কুকুৰ মেকুৰী নহয়। II. সকলো প্ৰাণী মেকুৰী। কোনটো সিদ্ধান্ত বিবৃতিবোৰৰ পৰা যুক্তিসংগতভাৱে অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "Only conclusion I follows",
+        "as": "কেৱল সিদ্ধান্ত I অনুসৰণ কৰে"
+      },
+      {
+        "en": "Both conclusions I and II follow",
+        "as": "সিদ্ধান্ত I আৰু II দুয়োটাই অনুসৰণ কৰে"
+      },
+      {
+        "en": "Neither conclusion I nor II follows",
+        "as": "সিদ্ধান্ত I আৰু II কোনোটোৱেই অনুসৰণ নকৰে"
+      },
+      {
+        "en": "Only conclusion II follows",
+        "as": "কেৱল সিদ্ধান্ত II অনুসৰণ কৰে"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Only conclusion I follows. Conclusion I is the valid conversion of 'No cats are dogs'. Conclusion II wrongly makes every animal a cat, which the statements do not say.",
+      "as": "কেৱল সিদ্ধান্ত I অনুসৰণ কৰে। সিদ্ধান্ত I 'কোনো মেকুৰী কুকুৰ নহয়' ৰ বৈধ পৰিৱৰ্তন। সিদ্ধান্ত II য়ে ভুলকৈ প্ৰতিটো প্ৰাণীক মেকুৰী কৰে, যি বিবৃতিত নাই।"
+    }
+  },
+  {
+    "id": "hard-reason-syllogism-003",
+    "q": {
+      "en": "Statements: I. All pens are tools. II. No tools are toys. Conclusions: I. No pens are toys. II. All toys are pens. Which of the conclusions logically follows from the statements?",
+      "as": "বিবৃতি: I. সকলো কলম সঁজুলি। II. কোনো সঁজুলি খেলনা নহয়। সিদ্ধান্ত: I. কোনো কলম খেলনা নহয়। II. সকলো খেলনা কলম। কোনটো সিদ্ধান্ত বিবৃতিবোৰৰ পৰা যুক্তিসংগতভাৱে অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "Only conclusion II follows",
+        "as": "কেৱল সিদ্ধান্ত II অনুসৰণ কৰে"
+      },
+      {
+        "en": "Only conclusion I follows",
+        "as": "কেৱল সিদ্ধান্ত I অনুসৰণ কৰে"
+      },
+      {
+        "en": "Both conclusions I and II follow",
+        "as": "সিদ্ধান্ত I আৰু II দুয়োটাই অনুসৰণ কৰে"
+      },
+      {
+        "en": "Neither conclusion I nor II follows",
+        "as": "সিদ্ধান্ত I আৰু II কোনোটোৱেই অনুসৰণ নকৰে"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Only conclusion I follows. Pens are tools and no tool is a toy, so no pen is a toy: conclusion I holds. Conclusion II reverses the subset relation and fails.",
+      "as": "কেৱল সিদ্ধান্ত I অনুসৰণ কৰে। কলম সঁজুলি আৰু কোনো সঁজুলি খেলনা নহয়, গতিকে কোনো কলম খেলনা নহয়: সিদ্ধান্ত I সত্য। সিদ্ধান্ত II য়ে উপগোটৰ সম্পৰ্ক ওলোটা কৰে, গতিকে ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-syllogism-004",
+    "q": {
+      "en": "Statements: I. Some actors are singers. II. All singers are artists. Conclusions: I. Some actors are artists. II. All artists are actors. Which of the conclusions logically follows from the statements?",
+      "as": "বিবৃতি: I. কিছু অভিনেতা গায়ক। II. সকলো গায়ক শিল্পী। সিদ্ধান্ত: I. কিছু অভিনেতা শিল্পী। II. সকলো শিল্পী অভিনেতা। কোনটো সিদ্ধান্ত বিবৃতিবোৰৰ পৰা যুক্তিসংগতভাৱে অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "Only conclusion II follows",
+        "as": "কেৱল সিদ্ধান্ত II অনুসৰণ কৰে"
+      },
+      {
+        "en": "Neither conclusion I nor II follows",
+        "as": "সিদ্ধান্ত I আৰু II কোনোটোৱেই অনুসৰণ নকৰে"
+      },
+      {
+        "en": "Only conclusion I follows",
+        "as": "কেৱল সিদ্ধান্ত I অনুসৰণ কৰে"
+      },
+      {
+        "en": "Both conclusions I and II follow",
+        "as": "সিদ্ধান্ত I আৰু II দুয়োটাই অনুসৰণ কৰে"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Only conclusion I follows. The actors who are singers are also artists, so conclusion I holds. Conclusion II claims every artist is an actor, which is not given.",
+      "as": "কেৱল সিদ্ধান্ত I অনুসৰণ কৰে। যিসকল অভিনেতা গায়ক তেওঁলোক শিল্পীও, গতিকে সিদ্ধান্ত I সত্য। সিদ্ধান্ত II য়ে প্ৰতিজন শিল্পীক অভিনেতা বুলি কয়, যি দিয়া নাই।"
+    }
+  },
+  {
+    "id": "hard-reason-syllogism-005",
+    "q": {
+      "en": "Statements: I. All birds are animals. II. Some animals are pets. Conclusions: I. All birds are pets. II. Some pets are animals. Which of the conclusions logically follows from the statements?",
+      "as": "বিবৃতি: I. সকলো চৰাই প্ৰাণী। II. কিছু প্ৰাণী পোহনীয়া জন্তু। সিদ্ধান্ত: I. সকলো চৰাই পোহনীয়া জন্তু। II. কিছু পোহনীয়া জন্তু প্ৰাণী। কোনটো সিদ্ধান্ত বিবৃতিবোৰৰ পৰা যুক্তিসংগতভাৱে অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "Only conclusion II follows",
+        "as": "কেৱল সিদ্ধান্ত II অনুসৰণ কৰে"
+      },
+      {
+        "en": "Both conclusions I and II follow",
+        "as": "সিদ্ধান্ত I আৰু II দুয়োটাই অনুসৰণ কৰে"
+      },
+      {
+        "en": "Neither conclusion I nor II follows",
+        "as": "সিদ্ধান্ত I আৰু II কোনোটোৱেই অনুসৰণ নকৰে"
+      },
+      {
+        "en": "Only conclusion I follows",
+        "as": "কেৱল সিদ্ধান্ত I অনুসৰণ কৰে"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Only conclusion II follows. Conclusion II is the valid conversion of 'Some animals are pets'. Conclusion I wrongly assumes the pet animals are the birds.",
+      "as": "কেৱল সিদ্ধান্ত II অনুসৰণ কৰে। সিদ্ধান্ত II 'কিছু প্ৰাণী পোহনীয়া জন্তু' ৰ বৈধ পৰিৱৰ্তন। সিদ্ধান্ত I য়ে ভুলকৈ পোহনীয়া জন্তুবোৰকে চৰাই বুলি ধৰি লয়।"
+    }
+  },
+  {
+    "id": "hard-reason-syllogism-006",
+    "q": {
+      "en": "Statements: I. No reptiles are mammals. II. All whales are mammals. Conclusions: I. All whales are reptiles. II. No whales are reptiles. Which of the conclusions logically follows from the statements?",
+      "as": "বিবৃতি: I. কোনো সৰীসৃপ স্তন্যপায়ী নহয়। II. সকলো তিমি স্তন্যপায়ী। সিদ্ধান্ত: I. সকলো তিমি সৰীসৃপ। II. কোনো তিমি সৰীসৃপ নহয়। কোনটো সিদ্ধান্ত বিবৃতিবোৰৰ পৰা যুক্তিসংগতভাৱে অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "Only conclusion II follows",
+        "as": "কেৱল সিদ্ধান্ত II অনুসৰণ কৰে"
+      },
+      {
+        "en": "Only conclusion I follows",
+        "as": "কেৱল সিদ্ধান্ত I অনুসৰণ কৰে"
+      },
+      {
+        "en": "Both conclusions I and II follow",
+        "as": "সিদ্ধান্ত I আৰু II দুয়োটাই অনুসৰণ কৰে"
+      },
+      {
+        "en": "Neither conclusion I nor II follows",
+        "as": "সিদ্ধান্ত I আৰু II কোনোটোৱেই অনুসৰণ নকৰে"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Only conclusion II follows. Whales are mammals and no reptile is a mammal, so no whale is a reptile: conclusion II holds. Conclusion I contradicts the premises.",
+      "as": "কেৱল সিদ্ধান্ত II অনুসৰণ কৰে। তিমি স্তন্যপায়ী আৰু কোনো সৰীসৃপ স্তন্যপায়ী নহয়, গতিকে কোনো তিমি সৰীসৃপ নহয়: সিদ্ধান্ত II সত্য। সিদ্ধান্ত I য়ে বিবৃতিক বিৰোধ কৰে।"
+    }
+  },
+  {
+    "id": "hard-reason-syllogism-007",
+    "q": {
+      "en": "Statements: I. Some students are players. II. All players are athletes. Conclusions: I. All students are athletes. II. Some students are athletes. Which of the conclusions logically follows from the statements?",
+      "as": "বিবৃতি: I. কিছু শিক্ষাৰ্থী খেলুৱৈ। II. সকলো খেলুৱৈ ক্ৰীড়াবিদ। সিদ্ধান্ত: I. সকলো শিক্ষাৰ্থী ক্ৰীড়াবিদ। II. কিছু শিক্ষাৰ্থী ক্ৰীড়াবিদ। কোনটো সিদ্ধান্ত বিবৃতিবোৰৰ পৰা যুক্তিসংগতভাৱে অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "Both conclusions I and II follow",
+        "as": "সিদ্ধান্ত I আৰু II দুয়োটাই অনুসৰণ কৰে"
+      },
+      {
+        "en": "Neither conclusion I nor II follows",
+        "as": "সিদ্ধান্ত I আৰু II কোনোটোৱেই অনুসৰণ নকৰে"
+      },
+      {
+        "en": "Only conclusion I follows",
+        "as": "কেৱল সিদ্ধান্ত I অনুসৰণ কৰে"
+      },
+      {
+        "en": "Only conclusion II follows",
+        "as": "কেৱল সিদ্ধান্ত II অনুসৰণ কৰে"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Only conclusion II follows. The students who are players are athletes, so conclusion II holds. Conclusion I generalises to every student, which the statements do not support.",
+      "as": "কেৱল সিদ্ধান্ত II অনুসৰণ কৰে। যিসকল শিক্ষাৰ্থী খেলুৱৈ তেওঁলোক ক্ৰীড়াবিদ, গতিকে সিদ্ধান্ত II সত্য। সিদ্ধান্ত I য়ে প্ৰতিজন শিক্ষাৰ্থীলৈ সাধাৰণীকৰণ কৰে, যি বিবৃতিত নাই।"
+    }
+  },
+  {
+    "id": "hard-reason-syllogism-008",
+    "q": {
+      "en": "Statements: I. All metals are conductors. II. No conductors are insulators. Conclusions: I. All insulators are metals. II. No metals are insulators. Which of the conclusions logically follows from the statements?",
+      "as": "বিবৃতি: I. সকলো ধাতু পৰিবাহী। II. কোনো পৰিবাহী অপৰিবাহী নহয়। সিদ্ধান্ত: I. সকলো অপৰিবাহী ধাতু। II. কোনো ধাতু অপৰিবাহী নহয়। কোনটো সিদ্ধান্ত বিবৃতিবোৰৰ পৰা যুক্তিসংগতভাৱে অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "Both conclusions I and II follow",
+        "as": "সিদ্ধান্ত I আৰু II দুয়োটাই অনুসৰণ কৰে"
+      },
+      {
+        "en": "Only conclusion I follows",
+        "as": "কেৱল সিদ্ধান্ত I অনুসৰণ কৰে"
+      },
+      {
+        "en": "Only conclusion II follows",
+        "as": "কেৱল সিদ্ধান্ত II অনুসৰণ কৰে"
+      },
+      {
+        "en": "Neither conclusion I nor II follows",
+        "as": "সিদ্ধান্ত I আৰু II কোনোটোৱেই অনুসৰণ নকৰে"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Only conclusion II follows. Metals are conductors and no conductor is an insulator, so no metal is an insulator: conclusion II holds. Conclusion I reverses the relation.",
+      "as": "কেৱল সিদ্ধান্ত II অনুসৰণ কৰে। ধাতু পৰিবাহী আৰু কোনো পৰিবাহী অপৰিবাহী নহয়, গতিকে কোনো ধাতু অপৰিবাহী নহয়: সিদ্ধান্ত II সত্য। সিদ্ধান্ত I য়ে সম্পৰ্ক ওলোটা কৰে।"
+    }
+  },
+  {
+    "id": "hard-reason-syllogism-009",
+    "q": {
+      "en": "Statements: I. No reptiles are mammals. II. All snakes are reptiles. Conclusions: I. No snakes are mammals. II. No mammals are snakes. Which of the conclusions logically follows from the statements?",
+      "as": "বিবৃতি: I. কোনো সৰীসৃপ স্তন্যপায়ী নহয়। II. সকলো সাপ সৰীসৃপ। সিদ্ধান্ত: I. কোনো সাপ স্তন্যপায়ী নহয়। II. কোনো স্তন্যপায়ী সাপ নহয়। কোনটো সিদ্ধান্ত বিবৃতিবোৰৰ পৰা যুক্তিসংগতভাৱে অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "Only conclusion I follows",
+        "as": "কেৱল সিদ্ধান্ত I অনুসৰণ কৰে"
+      },
+      {
+        "en": "Only conclusion II follows",
+        "as": "কেৱল সিদ্ধান্ত II অনুসৰণ কৰে"
+      },
+      {
+        "en": "Neither conclusion I nor II follows",
+        "as": "সিদ্ধান্ত I আৰু II কোনোটোৱেই অনুসৰণ নকৰে"
+      },
+      {
+        "en": "Both conclusions I and II follow",
+        "as": "সিদ্ধান্ত I আৰু II দুয়োটাই অনুসৰণ কৰে"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Both conclusions I and II follow. Snakes are reptiles and no reptile is a mammal, so no snake is a mammal. Conclusion II is the valid conversion of conclusion I, so both follow.",
+      "as": "সিদ্ধান্ত I আৰু II দুয়োটাই অনুসৰণ কৰে। সাপ সৰীসৃপ আৰু কোনো সৰীসৃপ স্তন্যপায়ী নহয়, গতিকে কোনো সাপ স্তন্যপায়ী নহয়। সিদ্ধান্ত II সিদ্ধান্ত I ৰ বৈধ পৰিৱৰ্তন, গতিকে দুয়োটাই অনুসৰণ কৰে।"
+    }
+  },
+  {
+    "id": "hard-reason-syllogism-010",
+    "q": {
+      "en": "Statements: I. All poets are writers. II. No writers are athletes. Conclusions: I. No poets are athletes. II. No athletes are poets. Which of the conclusions logically follows from the statements?",
+      "as": "বিবৃতি: I. সকলো কবি লেখক। II. কোনো লেখক ক্ৰীড়াবিদ নহয়। সিদ্ধান্ত: I. কোনো কবি ক্ৰীড়াবিদ নহয়। II. কোনো ক্ৰীড়াবিদ কবি নহয়। কোনটো সিদ্ধান্ত বিবৃতিবোৰৰ পৰা যুক্তিসংগতভাৱে অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "Neither conclusion I nor II follows",
+        "as": "সিদ্ধান্ত I আৰু II কোনোটোৱেই অনুসৰণ নকৰে"
+      },
+      {
+        "en": "Only conclusion II follows",
+        "as": "কেৱল সিদ্ধান্ত II অনুসৰণ কৰে"
+      },
+      {
+        "en": "Both conclusions I and II follow",
+        "as": "সিদ্ধান্ত I আৰু II দুয়োটাই অনুসৰণ কৰে"
+      },
+      {
+        "en": "Only conclusion I follows",
+        "as": "কেৱল সিদ্ধান্ত I অনুসৰণ কৰে"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Both conclusions I and II follow. Poets are writers and no writer is an athlete, so no poet is an athlete. Its conversion gives conclusion II, so both conclusions follow.",
+      "as": "সিদ্ধান্ত I আৰু II দুয়োটাই অনুসৰণ কৰে। কবি লেখক আৰু কোনো লেখক ক্ৰীড়াবিদ নহয়, গতিকে কোনো কবি ক্ৰীড়াবিদ নহয়। ইয়াৰ পৰিৱৰ্তনে সিদ্ধান্ত II দিয়ে, গতিকে দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে।"
+    }
+  },
+  {
+    "id": "hard-reason-syllogism-011",
+    "q": {
+      "en": "Statements: I. All keys are metal. II. No metal is plastic. Conclusions: I. No key is plastic. II. No plastic is a key. Which of the conclusions logically follows from the statements?",
+      "as": "বিবৃতি: I. সকলো চাবি ধাতু। II. কোনো ধাতু প্লাষ্টিক নহয়। সিদ্ধান্ত: I. কোনো চাবি প্লাষ্টিক নহয়। II. কোনো প্লাষ্টিক চাবি নহয়। কোনটো সিদ্ধান্ত বিবৃতিবোৰৰ পৰা যুক্তিসংগতভাৱে অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "Both conclusions I and II follow",
+        "as": "সিদ্ধান্ত I আৰু II দুয়োটাই অনুসৰণ কৰে"
+      },
+      {
+        "en": "Only conclusion II follows",
+        "as": "কেৱল সিদ্ধান্ত II অনুসৰণ কৰে"
+      },
+      {
+        "en": "Only conclusion I follows",
+        "as": "কেৱল সিদ্ধান্ত I অনুসৰণ কৰে"
+      },
+      {
+        "en": "Neither conclusion I nor II follows",
+        "as": "সিদ্ধান্ত I আৰু II কোনোটোৱেই অনুসৰণ নকৰে"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Both conclusions I and II follow. A key is metal and nothing metal is plastic, so no key is plastic. Conclusion II is the conversion of that, so both conclusions follow.",
+      "as": "সিদ্ধান্ত I আৰু II দুয়োটাই অনুসৰণ কৰে। চাবি ধাতু আৰু ধাতু প্লাষ্টিক নহয়, গতিকে কোনো চাবি প্লাষ্টিক নহয়। সিদ্ধান্ত II ইয়াৰ পৰিৱৰ্তন, গতিকে দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে।"
+    }
+  },
+  {
+    "id": "hard-reason-syllogism-012",
+    "q": {
+      "en": "Statements: I. All cats are animals. II. Some animals are wild. Conclusions: I. All cats are wild. II. Some cats are wild. Which of the conclusions logically follows from the statements?",
+      "as": "বিবৃতি: I. সকলো মেকুৰী প্ৰাণী। II. কিছু প্ৰাণী বনৰীয়া। সিদ্ধান্ত: I. সকলো মেকুৰী বনৰীয়া। II. কিছু মেকুৰী বনৰীয়া। কোনটো সিদ্ধান্ত বিবৃতিবোৰৰ পৰা যুক্তিসংগতভাৱে অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "Neither conclusion I nor II follows",
+        "as": "সিদ্ধান্ত I আৰু II কোনোটোৱেই অনুসৰণ নকৰে"
+      },
+      {
+        "en": "Both conclusions I and II follow",
+        "as": "সিদ্ধান্ত I আৰু II দুয়োটাই অনুসৰণ কৰে"
+      },
+      {
+        "en": "Only conclusion I follows",
+        "as": "কেৱল সিদ্ধান্ত I অনুসৰণ কৰে"
+      },
+      {
+        "en": "Only conclusion II follows",
+        "as": "কেৱল সিদ্ধান্ত II অনুসৰণ কৰে"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Neither conclusion I nor II follows. The wild animals mentioned need not be cats, so neither conclusion follows. Nothing connects the cats to the wild animals.",
+      "as": "সিদ্ধান্ত I আৰু II কোনোটোৱেই অনুসৰণ নকৰে। উল্লেখ কৰা বনৰীয়া প্ৰাণীবোৰ মেকুৰী নহ'বও পাৰে, গতিকে কোনো সিদ্ধান্তই অনুসৰণ নকৰে। মেকুৰী আৰু বনৰীয়া প্ৰাণীৰ মাজত কোনো সম্পৰ্ক দিয়া নাই।"
+    }
+  },
+  {
+    "id": "hard-reason-syllogism-013",
+    "q": {
+      "en": "Statements: I. Some birds are penguins. II. No penguins can fly. Conclusions: I. No birds can fly. II. All birds are penguins. Which of the conclusions logically follows from the statements?",
+      "as": "বিবৃতি: I. কিছু চৰাই পেংগুইন। II. কোনো পেংগুইন উৰিব নোৱাৰে। সিদ্ধান্ত: I. কোনো চৰাই উৰিব নোৱাৰে। II. সকলো চৰাই পেংগুইন। কোনটো সিদ্ধান্ত বিবৃতিবোৰৰ পৰা যুক্তিসংগতভাৱে অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "Neither conclusion I nor II follows",
+        "as": "সিদ্ধান্ত I আৰু II কোনোটোৱেই অনুসৰণ নকৰে"
+      },
+      {
+        "en": "Only conclusion II follows",
+        "as": "কেৱল সিদ্ধান্ত II অনুসৰণ কৰে"
+      },
+      {
+        "en": "Only conclusion I follows",
+        "as": "কেৱল সিদ্ধান্ত I অনুসৰণ কৰে"
+      },
+      {
+        "en": "Both conclusions I and II follow",
+        "as": "সিদ্ধান্ত I আৰু II দুয়োটাই অনুসৰণ কৰে"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Neither conclusion I nor II follows. Only some birds are penguins, so the other birds may fly: conclusion I fails. Conclusion II generalises the some to all and also fails.",
+      "as": "সিদ্ধান্ত I আৰু II কোনোটোৱেই অনুসৰণ নকৰে। কেৱল কিছু চৰাইহে পেংগুইন, গতিকে বাকী চৰাইবোৰে উৰিব পাৰে: সিদ্ধান্ত I ভুল। সিদ্ধান্ত II য়ে কিছুক সকলোলৈ সাধাৰণীকৰণ কৰে, গতিকে সিও ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-syllogism-014",
+    "q": {
+      "en": "Statements: I. All chairs are furniture. II. Some furniture is wooden. Conclusions: I. Some chairs are wooden. II. All wooden things are chairs. Which of the conclusions logically follows from the statements?",
+      "as": "বিবৃতি: I. সকলো চকী আচবাব। II. কিছু আচবাব কাঠৰ। সিদ্ধান্ত: I. কিছু চকী কাঠৰ। II. সকলো কাঠৰ বস্তু চকী। কোনটো সিদ্ধান্ত বিবৃতিবোৰৰ পৰা যুক্তিসংগতভাৱে অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "Only conclusion I follows",
+        "as": "কেৱল সিদ্ধান্ত I অনুসৰণ কৰে"
+      },
+      {
+        "en": "Both conclusions I and II follow",
+        "as": "সিদ্ধান্ত I আৰু II দুয়োটাই অনুসৰণ কৰে"
+      },
+      {
+        "en": "Neither conclusion I nor II follows",
+        "as": "সিদ্ধান্ত I আৰু II কোনোটোৱেই অনুসৰণ নকৰে"
+      },
+      {
+        "en": "Only conclusion II follows",
+        "as": "কেৱল সিদ্ধান্ত II অনুসৰণ কৰে"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Neither conclusion I nor II follows. The wooden furniture need not be chairs, and wooden things need not be furniture. Neither conclusion follows.",
+      "as": "সিদ্ধান্ত I আৰু II কোনোটোৱেই অনুসৰণ নকৰে। কাঠৰ আচবাববোৰ চকী নহ'বও পাৰে, আৰু কাঠৰ বস্তুবোৰ আচবাব নহ'বও পাৰে। কোনো সিদ্ধান্তই অনুসৰণ নকৰে।"
+    }
+  },
+  {
+    "id": "hard-reason-syllogism-015",
+    "q": {
+      "en": "Statements: I. All doctors are graduates. II. Some graduates are researchers. Conclusions: I. Some doctors are researchers. II. All researchers are doctors. Which of the conclusions logically follows from the statements?",
+      "as": "বিবৃতি: I. সকলো চিকিৎসক স্নাতক। II. কিছু স্নাতক গৱেষক। সিদ্ধান্ত: I. কিছু চিকিৎসক গৱেষক। II. সকলো গৱেষক চিকিৎসক। কোনটো সিদ্ধান্ত বিবৃতিবোৰৰ পৰা যুক্তিসংগতভাৱে অনুসৰণ কৰে?"
+    },
+    "options": [
+      {
+        "en": "Both conclusions I and II follow",
+        "as": "সিদ্ধান্ত I আৰু II দুয়োটাই অনুসৰণ কৰে"
+      },
+      {
+        "en": "Only conclusion II follows",
+        "as": "কেৱল সিদ্ধান্ত II অনুসৰণ কৰে"
+      },
+      {
+        "en": "Neither conclusion I nor II follows",
+        "as": "সিদ্ধান্ত I আৰু II কোনোটোৱেই অনুসৰণ নকৰে"
+      },
+      {
+        "en": "Only conclusion I follows",
+        "as": "কেৱল সিদ্ধান্ত I অনুসৰণ কৰে"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Neither conclusion I nor II follows. The researchers mentioned may be graduates who are not doctors, so conclusion I fails. Conclusion II reverses the subset relation and also fails.",
+      "as": "সিদ্ধান্ত I আৰু II কোনোটোৱেই অনুসৰণ নকৰে। উল্লেখ কৰা গৱেষকবোৰ চিকিৎসক নোহোৱা স্নাতক হ'ব পাৰে, গতিকে সিদ্ধান্ত I ভুল। সিদ্ধান্ত II য়ে উপগোটৰ সম্পৰ্ক ওলোটা কৰে, গতিকে সিও ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-mixed-001",
+    "q": {
+      "en": "A machine takes the input 4  7  2  9  5 and applies the rule: multiply each number by 3 and arrange the results in descending order. What is the output?",
+      "as": "এটা যন্ত্ৰই ইনপুট 4  7  2  9  5 লয় আৰু নিয়ম প্ৰয়োগ কৰে: প্ৰতিটো সংখ্যাক 3 ৰে পূৰণ কৰি ফলাফলবোৰ অৱৰোহী ক্ৰমত সজাই। আউটপুট কি?"
+    },
+    "options": [
+      {
+        "en": "27  21  15  12  6",
+        "as": "27  21  15  12  6"
+      },
+      {
+        "en": "6  12  15  21  27",
+        "as": "6  12  15  21  27"
+      },
+      {
+        "en": "28  22  16  13  7",
+        "as": "28  22  16  13  7"
+      },
+      {
+        "en": "4  7  2  9  5",
+        "as": "4  7  2  9  5"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Applying the rule step by step to 4, 7, 2, 9, 5 gives multiply each number by 3 and arrange the results in descending order. The output is 27  21  15  12  6. Skipping the reversal, or ordering before the arithmetic, is the trap.",
+      "as": "4, 7, 2, 9, 5 ত নিয়মটো এটা এটা পদক্ষেপে প্ৰয়োগ কৰিলে প্ৰতিটো সংখ্যাক 3 ৰে পূৰণ কৰি ফলাফলবোৰ অৱৰোহী ক্ৰমত সজাই পোৱা যায়। আউটপুট 27  21  15  12  6। ক্ৰম ওলোটা নকৰা বা প্ৰথমে সজোৱাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-mixed-002",
+    "q": {
+      "en": "A machine takes the input 6  3  8  1  5 and applies the rule: multiply each number by 3 and arrange the results in descending order. What is the output?",
+      "as": "এটা যন্ত্ৰই ইনপুট 6  3  8  1  5 লয় আৰু নিয়ম প্ৰয়োগ কৰে: প্ৰতিটো সংখ্যাক 3 ৰে পূৰণ কৰি ফলাফলবোৰ অৱৰোহী ক্ৰমত সজাই। আউটপুট কি?"
+    },
+    "options": [
+      {
+        "en": "25  19  16  10  4",
+        "as": "25  19  16  10  4"
+      },
+      {
+        "en": "6  3  8  1  5",
+        "as": "6  3  8  1  5"
+      },
+      {
+        "en": "3  9  15  18  24",
+        "as": "3  9  15  18  24"
+      },
+      {
+        "en": "24  18  15  9  3",
+        "as": "24  18  15  9  3"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Applying the rule step by step to 6, 3, 8, 1, 5 gives multiply each number by 3 and arrange the results in descending order. The output is 24  18  15  9  3. Skipping the reversal, or ordering before the arithmetic, is the trap.",
+      "as": "6, 3, 8, 1, 5 ত নিয়মটো এটা এটা পদক্ষেপে প্ৰয়োগ কৰিলে প্ৰতিটো সংখ্যাক 3 ৰে পূৰণ কৰি ফলাফলবোৰ অৱৰোহী ক্ৰমত সজাই পোৱা যায়। আউটপুট 24  18  15  9  3। ক্ৰম ওলোটা নকৰা বা প্ৰথমে সজোৱাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-mixed-003",
+    "q": {
+      "en": "A machine takes the input 7  4  9  2  6 and applies the rule: add 5 to every even number and subtract 3 from every odd number, then arrange ascending. What is the output?",
+      "as": "এটা যন্ত্ৰই ইনপুট 7  4  9  2  6 লয় আৰু নিয়ম প্ৰয়োগ কৰে: প্ৰতিটো যুগ্ম সংখ্যাক 5 যোগ আৰু অযুগ্ম সংখ্যাক 3 বিয়োগ কৰি ঊৰ্ধ্ব ক্ৰমত সজাই। আউটপুট কি?"
+    },
+    "options": [
+      {
+        "en": "5  7  8  10  12",
+        "as": "5  7  8  10  12"
+      },
+      {
+        "en": "7  4  9  2  6",
+        "as": "7  4  9  2  6"
+      },
+      {
+        "en": "11  9  7  6  4",
+        "as": "11  9  7  6  4"
+      },
+      {
+        "en": "4  6  7  9  11",
+        "as": "4  6  7  9  11"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Applying the rule step by step to 7, 4, 9, 2, 6 gives add 5 to every even number and subtract 3 from every odd number, then arrange ascending. The output is 4  6  7  9  11. Skipping the reversal, or ordering before the arithmetic, is the trap.",
+      "as": "7, 4, 9, 2, 6 ত নিয়মটো এটা এটা পদক্ষেপে প্ৰয়োগ কৰিলে প্ৰতিটো যুগ্ম সংখ্যাক 5 যোগ আৰু অযুগ্ম সংখ্যাক 3 বিয়োগ কৰি ঊৰ্ধ্ব ক্ৰমত সজাই পোৱা যায়। আউটপুট 4  6  7  9  11। ক্ৰম ওলোটা নকৰা বা প্ৰথমে সজোৱাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-mixed-004",
+    "q": {
+      "en": "A machine takes the input 3  8  5  10  7 and applies the rule: add 5 to every even number and subtract 3 from every odd number, then arrange ascending. What is the output?",
+      "as": "এটা যন্ত্ৰই ইনপুট 3  8  5  10  7 লয় আৰু নিয়ম প্ৰয়োগ কৰে: প্ৰতিটো যুগ্ম সংখ্যাক 5 যোগ আৰু অযুগ্ম সংখ্যাক 3 বিয়োগ কৰি ঊৰ্ধ্ব ক্ৰমত সজাই। আউটপুট কি?"
+    },
+    "options": [
+      {
+        "en": "0  2  4  13  15",
+        "as": "0  2  4  13  15"
+      },
+      {
+        "en": "15  13  4  2  0",
+        "as": "15  13  4  2  0"
+      },
+      {
+        "en": "3  8  5  10  7",
+        "as": "3  8  5  10  7"
+      },
+      {
+        "en": "1  3  5  14  16",
+        "as": "1  3  5  14  16"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Applying the rule step by step to 3, 8, 5, 10, 7 gives add 5 to every even number and subtract 3 from every odd number, then arrange ascending. The output is 0  2  4  13  15. Skipping the reversal, or ordering before the arithmetic, is the trap.",
+      "as": "3, 8, 5, 10, 7 ত নিয়মটো এটা এটা পদক্ষেপে প্ৰয়োগ কৰিলে প্ৰতিটো যুগ্ম সংখ্যাক 5 যোগ আৰু অযুগ্ম সংখ্যাক 3 বিয়োগ কৰি ঊৰ্ধ্ব ক্ৰমত সজাই পোৱা যায়। আউটপুট 0  2  4  13  15। ক্ৰম ওলোটা নকৰা বা প্ৰথমে সজোৱাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-mixed-005",
+    "q": {
+      "en": "A machine takes the input pen  book  tree  apple  mango and applies the rule: arrange the words in reverse alphabetical order and then interchange the first and last words. What is the output?",
+      "as": "এটা যন্ত্ৰই ইনপুট pen  book  tree  apple  mango লয় আৰু নিয়ম প্ৰয়োগ কৰে: শব্দবোৰ ওলোটা বৰ্ণমালা ক্ৰমত সজাই তাৰ পিছত প্ৰথম আৰু শেষ শব্দ সলনি কৰি। আউটপুট কি?"
+    },
+    "options": [
+      {
+        "en": "apple  pen  mango  book  tree",
+        "as": "apple  pen  mango  book  tree"
+      },
+      {
+        "en": "apple  book  mango  pen  tree",
+        "as": "apple  book  mango  pen  tree"
+      },
+      {
+        "en": "tree  book  mango  pen  apple",
+        "as": "tree  book  mango  pen  apple"
+      },
+      {
+        "en": "tree  pen  mango  book  apple",
+        "as": "tree  pen  mango  book  apple"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Applying the rule step by step to pen, book, tree, apple, mango gives arrange the words in reverse alphabetical order and then interchange the first and last words. The output is apple  pen  mango  book  tree. Skipping the reversal, or ordering before the arithmetic, is the trap.",
+      "as": "pen, book, tree, apple, mango ত নিয়মটো এটা এটা পদক্ষেপে প্ৰয়োগ কৰিলে শব্দবোৰ ওলোটা বৰ্ণমালা ক্ৰমত সজাই তাৰ পিছত প্ৰথম আৰু শেষ শব্দ সলনি কৰি পোৱা যায়। আউটপুট apple  pen  mango  book  tree। ক্ৰম ওলোটা নকৰা বা প্ৰথমে সজোৱাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-mixed-006",
+    "q": {
+      "en": "If a ★ b = a² − b, then the value of 5 ★ 3 is:",
+      "as": "যদি a ★ b = a² − b, তেন্তে 5 ★ 3 ৰ মান:"
+    },
+    "options": [
+      {
+        "en": "24",
+        "as": "24"
+      },
+      {
+        "en": "4",
+        "as": "4"
+      },
+      {
+        "en": "22",
+        "as": "22"
+      },
+      {
+        "en": "20",
+        "as": "20"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Substitute a = 5 and b = 3 into the definition: 5² − 3 = 25 − 3 = 22. Hence the answer is 22. Using ordinary multiplication or addition instead of the defined operation is the trap.",
+      "as": "সংজ্ঞাত a = 5 আৰু b = 3 বহুৱাওক: 5² − 3 = 25 − 3 = 22। গতিকে উত্তৰ 22। সংজ্ঞায়িত ক্ৰিয়াৰ সলনি সাধাৰণ পূৰণ বা যোগ ব্যৱহাৰ কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-mixed-007",
+    "q": {
+      "en": "If a ● b = (a + b) × (a − b), then the value of 7 ● 4 is:",
+      "as": "যদি a ● b = (a + b) × (a − b), তেন্তে 7 ● 4 ৰ মান:"
+    },
+    "options": [
+      {
+        "en": "35",
+        "as": "35"
+      },
+      {
+        "en": "31",
+        "as": "31"
+      },
+      {
+        "en": "-33",
+        "as": "-33"
+      },
+      {
+        "en": "33",
+        "as": "33"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Substitute a = 7 and b = 4 into the definition: 7 + 4 = 11 and 7 − 4 = 3, so the value is 11 × 3 = 33. Hence the answer is 33. Using ordinary multiplication or addition instead of the defined operation is the trap.",
+      "as": "সংজ্ঞাত a = 7 আৰু b = 4 বহুৱাওক: 7 + 4 = 11 and 7 − 4 = 3, so the value is 11 × 3 = 33। গতিকে উত্তৰ 33। সংজ্ঞায়িত ক্ৰিয়াৰ সলনি সাধাৰণ পূৰণ বা যোগ ব্যৱহাৰ কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-mixed-008",
+    "q": {
+      "en": "If a ▲ b = a³ − b², then the value of 4 ▲ 5 is:",
+      "as": "যদি a ▲ b = a³ − b², তেন্তে 4 ▲ 5 ৰ মান:"
+    },
+    "options": [
+      {
+        "en": "39",
+        "as": "39"
+      },
+      {
+        "en": "37",
+        "as": "37"
+      },
+      {
+        "en": "109",
+        "as": "109"
+      },
+      {
+        "en": "41",
+        "as": "41"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Substitute a = 4 and b = 5 into the definition: 4³ − 5² = 64 − 25 = 39. Hence the answer is 39. Using ordinary multiplication or addition instead of the defined operation is the trap.",
+      "as": "সংজ্ঞাত a = 4 আৰু b = 5 বহুৱাওক: 4³ − 5² = 64 − 25 = 39। গতিকে উত্তৰ 39। সংজ্ঞায়িত ক্ৰিয়াৰ সলনি সাধাৰণ পূৰণ বা যোগ ব্যৱহাৰ কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-mixed-009",
+    "q": {
+      "en": "If a ■ b = 2a + 3b, then the value of 3 ■ 4 is:",
+      "as": "যদি a ■ b = 2a + 3b, তেন্তে 3 ■ 4 ৰ মান:"
+    },
+    "options": [
+      {
+        "en": "16",
+        "as": "16"
+      },
+      {
+        "en": "18",
+        "as": "18"
+      },
+      {
+        "en": "17",
+        "as": "17"
+      },
+      {
+        "en": "20",
+        "as": "20"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Substitute a = 3 and b = 4 into the definition: 2 × 3 + 3 × 4 = 6 + 12 = 18. Hence the answer is 18. Using ordinary multiplication or addition instead of the defined operation is the trap.",
+      "as": "সংজ্ঞাত a = 3 আৰু b = 4 বহুৱাওক: 2 × 3 + 3 × 4 = 6 + 12 = 18। গতিকে উত্তৰ 18। সংজ্ঞায়িত ক্ৰিয়াৰ সলনি সাধাৰণ পূৰণ বা যোগ ব্যৱহাৰ কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-mixed-010",
+    "q": {
+      "en": "If a ♦ b = a² + b² − ab, then the value of 6 ♦ 2 is:",
+      "as": "যদি a ♦ b = a² + b² − ab, তেন্তে 6 ♦ 2 ৰ মান:"
+    },
+    "options": [
+      {
+        "en": "12",
+        "as": "12"
+      },
+      {
+        "en": "30",
+        "as": "30"
+      },
+      {
+        "en": "26",
+        "as": "26"
+      },
+      {
+        "en": "28",
+        "as": "28"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Substitute a = 6 and b = 2 into the definition: 6² + 2² − 6 × 2 = 36 + 4 − 12 = 28. Hence the answer is 28. Using ordinary multiplication or addition instead of the defined operation is the trap.",
+      "as": "সংজ্ঞাত a = 6 আৰু b = 2 বহুৱাওক: 6² + 2² − 6 × 2 = 36 + 4 − 12 = 28। গতিকে উত্তৰ 28। সংজ্ঞায়িত ক্ৰিয়াৰ সলনি সাধাৰণ পূৰণ বা যোগ ব্যৱহাৰ কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-reason-mixed-011",
+    "q": {
+      "en": "Statements: A > B, A ≤ E. Which of the following conclusions is definitely true?",
+      "as": "বিবৃতি: A > B, A ≤ E। তলৰ কোনটো সিদ্ধান্ত নিশ্চিতভাৱে সত্য?"
+    },
+    "options": [
+      {
+        "en": "D = A",
+        "as": "D = A"
+      },
+      {
+        "en": "B ≤ E",
+        "as": "B ≤ E"
+      },
+      {
+        "en": "D ≤ A",
+        "as": "D ≤ A"
+      },
+      {
+        "en": "D < A",
+        "as": "D < A"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Every ordering of the four persons that satisfies A > B, A ≤ E also satisfies B ≤ E, so it is the only definite conclusion. The other options fail in at least one consistent ordering, so they cannot be concluded.",
+      "as": "A > B, A ≤ E সন্তুষ্ট কৰা প্ৰতিটো ক্ৰমতে B ≤ E সত্য, গতিকে ইয়েই একমাত্ৰ নিশ্চিত সিদ্ধান্ত। আন বিকল্পবোৰ অন্ততঃ এটা সঙ্গত ক্ৰমত অসত্য, গতিকে সিদ্ধান্ত কৰিব নোৱাৰি।"
+    }
+  },
+  {
+    "id": "hard-reason-mixed-012",
+    "q": {
+      "en": "Statements: D = C, D < A. Which of the following conclusions is definitely true?",
+      "as": "বিবৃতি: D = C, D < A। তলৰ কোনটো সিদ্ধান্ত নিশ্চিতভাৱে সত্য?"
+    },
+    "options": [
+      {
+        "en": "A ≤ B",
+        "as": "A ≤ B"
+      },
+      {
+        "en": "B = C",
+        "as": "B = C"
+      },
+      {
+        "en": "C < A",
+        "as": "C < A"
+      },
+      {
+        "en": "C = A",
+        "as": "C = A"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Every ordering of the four persons that satisfies D = C, D < A also satisfies C < A, so it is the only definite conclusion. The other options fail in at least one consistent ordering, so they cannot be concluded.",
+      "as": "D = C, D < A সন্তুষ্ট কৰা প্ৰতিটো ক্ৰমতে C < A সত্য, গতিকে ইয়েই একমাত্ৰ নিশ্চিত সিদ্ধান্ত। আন বিকল্পবোৰ অন্ততঃ এটা সঙ্গত ক্ৰমত অসত্য, গতিকে সিদ্ধান্ত কৰিব নোৱাৰি।"
+    }
+  },
+  {
+    "id": "hard-reason-mixed-013",
+    "q": {
+      "en": "Statements: E > C, D > E. Which of the following conclusions is definitely true?",
+      "as": "বিবৃতি: E > C, D > E। তলৰ কোনটো সিদ্ধান্ত নিশ্চিতভাৱে সত্য?"
+    },
+    "options": [
+      {
+        "en": "A ≤ E",
+        "as": "A ≤ E"
+      },
+      {
+        "en": "A ≤ D",
+        "as": "A ≤ D"
+      },
+      {
+        "en": "A > E",
+        "as": "A > E"
+      },
+      {
+        "en": "D > C",
+        "as": "D > C"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Every ordering of the four persons that satisfies E > C, D > E also satisfies D > C, so it is the only definite conclusion. The other options fail in at least one consistent ordering, so they cannot be concluded.",
+      "as": "E > C, D > E সন্তুষ্ট কৰা প্ৰতিটো ক্ৰমতে D > C সত্য, গতিকে ইয়েই একমাত্ৰ নিশ্চিত সিদ্ধান্ত। আন বিকল্পবোৰ অন্ততঃ এটা সঙ্গত ক্ৰমত অসত্য, গতিকে সিদ্ধান্ত কৰিব নোৱাৰি।"
+    }
+  },
+  {
+    "id": "hard-reason-mixed-014",
+    "q": {
+      "en": "Statements: C > D, B < D. Which of the following conclusions is definitely true?",
+      "as": "বিবৃতি: C > D, B < D। তলৰ কোনটো সিদ্ধান্ত নিশ্চিতভাৱে সত্য?"
+    },
+    "options": [
+      {
+        "en": "E ≥ D",
+        "as": "E ≥ D"
+      },
+      {
+        "en": "E ≥ B",
+        "as": "E ≥ B"
+      },
+      {
+        "en": "D < E",
+        "as": "D < E"
+      },
+      {
+        "en": "B < C",
+        "as": "B < C"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Every ordering of the four persons that satisfies C > D, B < D also satisfies B < C, so it is the only definite conclusion. The other options fail in at least one consistent ordering, so they cannot be concluded.",
+      "as": "C > D, B < D সন্তুষ্ট কৰা প্ৰতিটো ক্ৰমতে B < C সত্য, গতিকে ইয়েই একমাত্ৰ নিশ্চিত সিদ্ধান্ত। আন বিকল্পবোৰ অন্ততঃ এটা সঙ্গত ক্ৰমত অসত্য, গতিকে সিদ্ধান্ত কৰিব নোৱাৰি।"
+    }
+  },
+  {
+    "id": "hard-reason-mixed-015",
+    "q": {
+      "en": "Statements: B = D, D ≥ E. Which of the following conclusions is definitely true?",
+      "as": "বিবৃতি: B = D, D ≥ E। তলৰ কোনটো সিদ্ধান্ত নিশ্চিতভাৱে সত্য?"
+    },
+    "options": [
+      {
+        "en": "B > A",
+        "as": "B > A"
+      },
+      {
+        "en": "B ≥ E",
+        "as": "B ≥ E"
+      },
+      {
+        "en": "B ≤ A",
+        "as": "B ≤ A"
+      },
+      {
+        "en": "A < D",
+        "as": "A < D"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Every ordering of the four persons that satisfies B = D, D ≥ E also satisfies B ≥ E, so it is the only definite conclusion. The other options fail in at least one consistent ordering, so they cannot be concluded.",
+      "as": "B = D, D ≥ E সন্তুষ্ট কৰা প্ৰতিটো ক্ৰমতে B ≥ E সত্য, গতিকে ইয়েই একমাত্ৰ নিশ্চিত সিদ্ধান্ত। আন বিকল্পবোৰ অন্ততঃ এটা সঙ্গত ক্ৰমত অসত্য, গতিকে সিদ্ধান্ত কৰিব নোৱাৰি।"
+    }
+  }
+]
