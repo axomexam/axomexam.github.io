@@ -296,7 +296,13 @@ function hardPoolOrder(groups, need, extraCount, usedKeys) {
    instead of the exam's own bank. That keeps the harder sets fully unique
    against the balanced sets (and against every other exam's mock sets, since
    the extra bank is authored fresh), while the balanced sets keep using the
-   exam bank exactly as before. */
+   exam bank exactly as before.
+
+   A blueprint may also carry `extraBankSets`. Those trailing sets are drawn
+   only from the dedicated extra bank, while the sets before them keep the
+   harder slice of the exam's own bank. That lets a book append authored hard
+   papers without regenerating (and so rewriting) the papers it already
+   published. */
 function buildBlueprintSets(exam, bp, dir) {
   const groupsBySection = bp.sections.map((s) => {
     const sec = (exam.sections || []).find((x) => x.id === s.id);
@@ -318,21 +324,39 @@ function buildBlueprintSets(exam, bp, dir) {
   /* Prefer the dedicated extra bank for the harder sets when it covers every
      section with enough questions; otherwise fall back to the harder slice of
      the exam's own bank. */
-  const requestedExtra = bp.sets && bp.sets > balanced ? bp.sets - balanced : 0;
   const extraBySection = bp.sections.map((s) => {
     const sec = (exam.sections || []).find((x) => x.id === s.id);
     return sec ? readExtraGroups(exam.id, sec) : [];
   });
-  const useExtraBank = requestedExtra > 0 && extraBySection.every((groups, i) => {
-    const pool = deDupe(roundRobin(groups));
-    return pool.length >= perSection[i].need * requestedExtra;
-  });
+  const extraBankPools = extraBySection.map((groups) => deDupe(roundRobin(groups)));
 
-  const extraCapacity = useExtraBank
-    ? requestedExtra
-    : Math.min(...perSection.map((ps) => Math.floor((ps.order.length - balanced * ps.need) / ps.need)));
-  const wanted = bp.sets && bp.sets > balanced ? Math.min(bp.sets, balanced + extraCapacity) : balanced;
-  const extraCount = wanted - balanced;
+  /* A blueprint that names `extraBankSets` reserves that many trailing sets for
+     the authored extra bank and leaves the sets before them on the exam bank's
+     harder slice, so already-published papers keep their exact questions.
+     Without the field every extra set takes the old single-source path. */
+  let mainExtraCount = 0;
+  let extraBankCount = 0;
+  if (bp.extraBankSets === undefined) {
+    const requestedExtra = bp.sets && bp.sets > balanced ? bp.sets - balanced : 0;
+    const useExtraBank = requestedExtra > 0 && extraBankPools.every((pool, i) =>
+      pool.length >= perSection[i].need * requestedExtra);
+    const extraCapacity = useExtraBank
+      ? requestedExtra
+      : Math.min(...perSection.map((ps) => Math.floor((ps.order.length - balanced * ps.need) / ps.need)));
+    const wanted = bp.sets && bp.sets > balanced ? Math.min(bp.sets, balanced + extraCapacity) : balanced;
+    if (useExtraBank) extraBankCount = wanted - balanced;
+    else mainExtraCount = wanted - balanced;
+  } else {
+    const requestedExtra = Math.max(0, (bp.sets || balanced) - balanced);
+    const bankRequested = Math.max(0, Math.min(bp.extraBankSets, requestedExtra));
+    extraBankCount = extraBankPools.every((pool, i) =>
+      pool.length >= perSection[i].need * bankRequested) ? bankRequested : 0;
+    mainExtraCount = Math.min(
+      requestedExtra - bankRequested,
+      Math.min(...perSection.map((ps) => Math.floor((ps.order.length - balanced * ps.need) / ps.need)))
+    );
+  }
+  const wanted = balanced + mainExtraCount + extraBankCount;
   const meta = blueprintMeta(bp);
 
   let changed = 0;
@@ -345,23 +369,31 @@ function buildBlueprintSets(exam, bp, dir) {
     if (writeSet(dir, n, { setNumber: n, title: `Full Paper Set ${n}`, exam: exam.id, blueprint: meta, questions })) changed++;
   }
 
-  if (extraCount > 0) {
-    let hardBySection;
-    if (useExtraBank) {
-      hardBySection = bp.sections.map((s, i) => {
-        const pool = deDupe(roundRobin(extraBySection[i]));
-        return shuffleInPlace(pool, mulberry32(seedFor(`${exam.id}:extra:${s.id}`))).slice(0, perSection[i].need * extraCount);
-      });
-    } else {
-      hardBySection = bp.sections.map((s, i) =>
-        hardPoolOrder(groupsBySection[i], perSection[i].need, extraCount, usedKeys));
-    }
-    for (let k = 1; k <= extraCount; k++) {
+  if (mainExtraCount > 0) {
+    const hardBySection = bp.sections.map((s, i) =>
+      hardPoolOrder(groupsBySection[i], perSection[i].need, mainExtraCount, usedKeys));
+    for (let k = 1; k <= mainExtraCount; k++) {
       const n = balanced + k;
       const questions = [];
       for (let i = 0; i < bp.sections.length; i++) {
         const pool = hardBySection[i];
-        for (let j = k - 1; j < pool.length; j += extraCount) questions.push(pool[j]);
+        for (let j = k - 1; j < pool.length; j += mainExtraCount) questions.push(pool[j]);
+      }
+      shuffleInPlace(questions, mulberry32(seedFor(`${exam.id}:set:${n}`)));
+      if (writeSet(dir, n, { setNumber: n, title: `Full Paper Set ${n}`, exam: exam.id, blueprint: meta, questions })) changed++;
+    }
+  }
+
+  if (extraBankCount > 0) {
+    const hardBySection = bp.sections.map((s, i) =>
+      shuffleInPlace(extraBankPools[i].slice(), mulberry32(seedFor(`${exam.id}:extra:${s.id}`)))
+        .slice(0, perSection[i].need * extraBankCount));
+    for (let k = 1; k <= extraBankCount; k++) {
+      const n = balanced + mainExtraCount + k;
+      const questions = [];
+      for (let i = 0; i < bp.sections.length; i++) {
+        const pool = hardBySection[i];
+        for (let j = k - 1; j < pool.length; j += extraBankCount) questions.push(pool[j]);
       }
       shuffleInPlace(questions, mulberry32(seedFor(`${exam.id}:set:${n}`)));
       if (writeSet(dir, n, { setNumber: n, title: `Full Paper Set ${n}`, exam: exam.id, blueprint: meta, questions })) changed++;
@@ -369,8 +401,10 @@ function buildBlueprintSets(exam, bp, dir) {
   }
 
   const detail = perSection.map((ps) => `${ps.id}=${ps.need}`).join(", ");
-  const src = useExtraBank && extraCount > 0 ? " (extra bank)" : "";
-  return { sets: wanted, changed, questions: total, note: `blueprint [${detail}]${extraCount ? ` + ${extraCount} harder${src}` : ""}` };
+  const notes = [];
+  if (mainExtraCount) notes.push(`${mainExtraCount} harder`);
+  if (extraBankCount) notes.push(`${extraBankCount} authored hard (extra bank)`);
+  return { sets: wanted, changed, questions: total, note: `blueprint [${detail}]${notes.length ? " + " + notes.join(" + ") : ""}` };
 }
 
 /* ---------- legacy mode (no blueprint) ---------- */

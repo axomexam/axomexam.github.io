@@ -1,0 +1,4502 @@
+[
+  {
+    "id": "hard-math-percentage-001",
+    "q": {
+      "en": "A number is increased by 20%, then decreased by 25%, and finally increased by 10%. What is the net percentage change?",
+      "as": "এটা সংখ্যা প্ৰথমে 20% বৃদ্ধি কৰা হয়, তাৰ পিছত 25% হ্ৰাস কৰা হয় আৰু শেষত 10% বৃদ্ধি কৰা হয়। মুঠ শতাংশ পৰিৱৰ্তন কিমান?"
+    },
+    "options": [
+      {
+        "en": "5% decrease",
+        "as": "5% হ্ৰাস"
+      },
+      {
+        "en": "1% decrease",
+        "as": "1% হ্ৰাস"
+      },
+      {
+        "en": "5% increase",
+        "as": "5% বৃদ্ধি"
+      },
+      {
+        "en": "1% increase",
+        "as": "1% বৃদ্ধি"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Net factor = 1.20 × 0.75 × 1.10 = 0.99, so the change is 1% decrease. Percentage changes multiply; adding them (20 − 25 + 10 = 5%) is the trap and is not the answer.",
+      "as": "মুঠ গুণক = 1.20 × 0.75 × 1.10 = 0.99, গতিকে 1% হ্ৰাস। শতাংশ পৰিৱৰ্তনবোৰ গুণ কৰিব লাগে; যোগ কৰিলে (20 − 25 + 10 = 5%) ভুল উত্তৰ পোৱা যায়।"
+    }
+  },
+  {
+    "id": "hard-math-percentage-002",
+    "q": {
+      "en": "A number is increased by 25%, then decreased by 20%, and finally increased by 20%. What is the net percentage change?",
+      "as": "এটা সংখ্যা প্ৰথমে 25% বৃদ্ধি কৰা হয়, তাৰ পিছত 20% হ্ৰাস কৰা হয় আৰু শেষত 20% বৃদ্ধি কৰা হয়। মুঠ শতাংশ পৰিৱৰ্তন কিমান?"
+    },
+    "options": [
+      {
+        "en": "25% increase",
+        "as": "25% বৃদ্ধি"
+      },
+      {
+        "en": "20% increase",
+        "as": "20% বৃদ্ধি"
+      },
+      {
+        "en": "22% increase",
+        "as": "22% বৃদ্ধি"
+      },
+      {
+        "en": "25% decrease",
+        "as": "25% হ্ৰাস"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Net factor = 1.25 × 0.80 × 1.20 = 1.2, so the change is 20% increase. Percentage changes multiply; adding them (25 − 20 + 20 = 25%) is the trap and is not the answer.",
+      "as": "মুঠ গুণক = 1.25 × 0.80 × 1.20 = 1.2, গতিকে 20% বৃদ্ধি। শতাংশ পৰিৱৰ্তনবোৰ গুণ কৰিব লাগে; যোগ কৰিলে (25 − 20 + 20 = 25%) ভুল উত্তৰ পোৱা যায়।"
+    }
+  },
+  {
+    "id": "hard-math-percentage-003",
+    "q": {
+      "en": "A number is increased by 10%, then decreased by 50%, and finally increased by 20%. What is the net percentage change?",
+      "as": "এটা সংখ্যা প্ৰথমে 10% বৃদ্ধি কৰা হয়, তাৰ পিছত 50% হ্ৰাস কৰা হয় আৰু শেষত 20% বৃদ্ধি কৰা হয়। মুঠ শতাংশ পৰিৱৰ্তন কিমান?"
+    },
+    "options": [
+      {
+        "en": "32% decrease",
+        "as": "32% হ্ৰাস"
+      },
+      {
+        "en": "20% increase",
+        "as": "20% বৃদ্ধি"
+      },
+      {
+        "en": "34% decrease",
+        "as": "34% হ্ৰাস"
+      },
+      {
+        "en": "20% decrease",
+        "as": "20% হ্ৰাস"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Net factor = 1.10 × 0.50 × 1.20 = 0.66, so the change is 34% decrease. Percentage changes multiply; adding them (10 − 50 + 20 = -20%) is the trap and is not the answer.",
+      "as": "মুঠ গুণক = 1.10 × 0.50 × 1.20 = 0.66, গতিকে 34% হ্ৰাস। শতাংশ পৰিৱৰ্তনবোৰ গুণ কৰিব লাগে; যোগ কৰিলে (10 − 50 + 20 = -20%) ভুল উত্তৰ পোৱা যায়।"
+    }
+  },
+  {
+    "id": "hard-math-percentage-004",
+    "q": {
+      "en": "A number is increased by 40%, then decreased by 25%, and finally increased by 20%. What is the net percentage change?",
+      "as": "এটা সংখ্যা প্ৰথমে 40% বৃদ্ধি কৰা হয়, তাৰ পিছত 25% হ্ৰাস কৰা হয় আৰু শেষত 20% বৃদ্ধি কৰা হয়। মুঠ শতাংশ পৰিৱৰ্তন কিমান?"
+    },
+    "options": [
+      {
+        "en": "35% increase",
+        "as": "35% বৃদ্ধি"
+      },
+      {
+        "en": "28% increase",
+        "as": "28% বৃদ্ধি"
+      },
+      {
+        "en": "26% increase",
+        "as": "26% বৃদ্ধি"
+      },
+      {
+        "en": "35% decrease",
+        "as": "35% হ্ৰাস"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Net factor = 1.40 × 0.75 × 1.20 = 1.26, so the change is 26% increase. Percentage changes multiply; adding them (40 − 25 + 20 = 35%) is the trap and is not the answer.",
+      "as": "মুঠ গুণক = 1.40 × 0.75 × 1.20 = 1.26, গতিকে 26% বৃদ্ধি। শতাংশ পৰিৱৰ্তনবোৰ গুণ কৰিব লাগে; যোগ কৰিলে (40 − 25 + 20 = 35%) ভুল উত্তৰ পোৱা যায়।"
+    }
+  },
+  {
+    "id": "hard-math-percentage-005",
+    "q": {
+      "en": "A number is increased by 15%, then decreased by 20%, and finally increased by 25%. What is the net percentage change?",
+      "as": "এটা সংখ্যা প্ৰথমে 15% বৃদ্ধি কৰা হয়, তাৰ পিছত 20% হ্ৰাস কৰা হয় আৰু শেষত 25% বৃদ্ধি কৰা হয়। মুঠ শতাংশ পৰিৱৰ্তন কিমান?"
+    },
+    "options": [
+      {
+        "en": "17% increase",
+        "as": "17% বৃদ্ধি"
+      },
+      {
+        "en": "20% increase",
+        "as": "20% বৃদ্ধি"
+      },
+      {
+        "en": "15% increase",
+        "as": "15% বৃদ্ধি"
+      },
+      {
+        "en": "20% decrease",
+        "as": "20% হ্ৰাস"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Net factor = 1.15 × 0.80 × 1.25 = 1.15, so the change is 15% increase. Percentage changes multiply; adding them (15 − 20 + 25 = 20%) is the trap and is not the answer.",
+      "as": "মুঠ গুণক = 1.15 × 0.80 × 1.25 = 1.15, গতিকে 15% বৃদ্ধি। শতাংশ পৰিৱৰ্তনবোৰ গুণ কৰিব লাগে; যোগ কৰিলে (15 − 20 + 25 = 20%) ভুল উত্তৰ পোৱা যায়।"
+    }
+  },
+  {
+    "id": "hard-math-percentage-006",
+    "q": {
+      "en": "A number is increased by 30%, then decreased by 10%, and finally increased by 25%. What is the net percentage change?",
+      "as": "এটা সংখ্যা প্ৰথমে 30% বৃদ্ধি কৰা হয়, তাৰ পিছত 10% হ্ৰাস কৰা হয় আৰু শেষত 25% বৃদ্ধি কৰা হয়। মুঠ শতাংশ পৰিৱৰ্তন কিমান?"
+    },
+    "options": [
+      {
+        "en": "45% increase",
+        "as": "45% বৃদ্ধি"
+      },
+      {
+        "en": "46.25% increase",
+        "as": "46.25% বৃদ্ধি"
+      },
+      {
+        "en": "48.25% increase",
+        "as": "48.25% বৃদ্ধি"
+      },
+      {
+        "en": "45% decrease",
+        "as": "45% হ্ৰাস"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Net factor = 1.30 × 0.90 × 1.25 = 1.463, so the change is 46.25% increase. Percentage changes multiply; adding them (30 − 10 + 25 = 45%) is the trap and is not the answer.",
+      "as": "মুঠ গুণক = 1.30 × 0.90 × 1.25 = 1.463, গতিকে 46.25% বৃদ্ধি। শতাংশ পৰিৱৰ্তনবোৰ গুণ কৰিব লাগে; যোগ কৰিলে (30 − 10 + 25 = 45%) ভুল উত্তৰ পোৱা যায়।"
+    }
+  },
+  {
+    "id": "hard-math-percentage-007",
+    "q": {
+      "en": "A number is increased by 12%, then decreased by 25%, and finally increased by 20%. What is the net percentage change?",
+      "as": "এটা সংখ্যা প্ৰথমে 12% বৃদ্ধি কৰা হয়, তাৰ পিছত 25% হ্ৰাস কৰা হয় আৰু শেষত 20% বৃদ্ধি কৰা হয়। মুঠ শতাংশ পৰিৱৰ্তন কিমান?"
+    },
+    "options": [
+      {
+        "en": "7% decrease",
+        "as": "7% হ্ৰাস"
+      },
+      {
+        "en": "7% increase",
+        "as": "7% বৃদ্ধি"
+      },
+      {
+        "en": "2.8% increase",
+        "as": "2.8% বৃদ্ধি"
+      },
+      {
+        "en": "0.8% increase",
+        "as": "0.8% বৃদ্ধি"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Net factor = 1.12 × 0.75 × 1.20 = 1.008, so the change is 0.8% increase. Percentage changes multiply; adding them (12 − 25 + 20 = 7%) is the trap and is not the answer.",
+      "as": "মুঠ গুণক = 1.12 × 0.75 × 1.20 = 1.008, গতিকে 0.8% বৃদ্ধি। শতাংশ পৰিৱৰ্তনবোৰ গুণ কৰিব লাগে; যোগ কৰিলে (12 − 25 + 20 = 7%) ভুল উত্তৰ পোৱা যায়।"
+    }
+  },
+  {
+    "id": "hard-math-percentage-008",
+    "q": {
+      "en": "A number is increased by 50%, then decreased by 20%, and finally increased by 10%. What is the net percentage change?",
+      "as": "এটা সংখ্যা প্ৰথমে 50% বৃদ্ধি কৰা হয়, তাৰ পিছত 20% হ্ৰাস কৰা হয় আৰু শেষত 10% বৃদ্ধি কৰা হয়। মুঠ শতাংশ পৰিৱৰ্তন কিমান?"
+    },
+    "options": [
+      {
+        "en": "40% increase",
+        "as": "40% বৃদ্ধি"
+      },
+      {
+        "en": "40% decrease",
+        "as": "40% হ্ৰাস"
+      },
+      {
+        "en": "32% increase",
+        "as": "32% বৃদ্ধি"
+      },
+      {
+        "en": "34% increase",
+        "as": "34% বৃদ্ধি"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Net factor = 1.50 × 0.80 × 1.10 = 1.32, so the change is 32% increase. Percentage changes multiply; adding them (50 − 20 + 10 = 40%) is the trap and is not the answer.",
+      "as": "মুঠ গুণক = 1.50 × 0.80 × 1.10 = 1.32, গতিকে 32% বৃদ্ধি। শতাংশ পৰিৱৰ্তনবোৰ গুণ কৰিব লাগে; যোগ কৰিলে (50 − 20 + 10 = 40%) ভুল উত্তৰ পোৱা যায়।"
+    }
+  },
+  {
+    "id": "hard-math-percentage-009",
+    "q": {
+      "en": "A number is increased by 5%, then decreased by 40%, and finally increased by 25%. What is the net percentage change?",
+      "as": "এটা সংখ্যা প্ৰথমে 5% বৃদ্ধি কৰা হয়, তাৰ পিছত 40% হ্ৰাস কৰা হয় আৰু শেষত 25% বৃদ্ধি কৰা হয়। মুঠ শতাংশ পৰিৱৰ্তন কিমান?"
+    },
+    "options": [
+      {
+        "en": "21.25% decrease",
+        "as": "21.25% হ্ৰাস"
+      },
+      {
+        "en": "10% increase",
+        "as": "10% বৃদ্ধি"
+      },
+      {
+        "en": "19.25% decrease",
+        "as": "19.25% হ্ৰাস"
+      },
+      {
+        "en": "10% decrease",
+        "as": "10% হ্ৰাস"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Net factor = 1.05 × 0.60 × 1.25 = 0.7875, so the change is 21.25% decrease. Percentage changes multiply; adding them (5 − 40 + 25 = -10%) is the trap and is not the answer.",
+      "as": "মুঠ গুণক = 1.05 × 0.60 × 1.25 = 0.7875, গতিকে 21.25% হ্ৰাস। শতাংশ পৰিৱৰ্তনবোৰ গুণ কৰিব লাগে; যোগ কৰিলে (5 − 40 + 25 = -10%) ভুল উত্তৰ পোৱা যায়।"
+    }
+  },
+  {
+    "id": "hard-math-percentage-010",
+    "q": {
+      "en": "A number is increased by 60%, then decreased by 25%, and finally increased by 20%. What is the net percentage change?",
+      "as": "এটা সংখ্যা প্ৰথমে 60% বৃদ্ধি কৰা হয়, তাৰ পিছত 25% হ্ৰাস কৰা হয় আৰু শেষত 20% বৃদ্ধি কৰা হয়। মুঠ শতাংশ পৰিৱৰ্তন কিমান?"
+    },
+    "options": [
+      {
+        "en": "55% increase",
+        "as": "55% বৃদ্ধি"
+      },
+      {
+        "en": "46% increase",
+        "as": "46% বৃদ্ধি"
+      },
+      {
+        "en": "55% decrease",
+        "as": "55% হ্ৰাস"
+      },
+      {
+        "en": "44% increase",
+        "as": "44% বৃদ্ধি"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Net factor = 1.60 × 0.75 × 1.20 = 1.44, so the change is 44% increase. Percentage changes multiply; adding them (60 − 25 + 20 = 55%) is the trap and is not the answer.",
+      "as": "মুঠ গুণক = 1.60 × 0.75 × 1.20 = 1.44, গতিকে 44% বৃদ্ধি। শতাংশ পৰিৱৰ্তনবোৰ গুণ কৰিব লাগে; যোগ কৰিলে (60 − 25 + 20 = 55%) ভুল উত্তৰ পোৱা যায়।"
+    }
+  },
+  {
+    "id": "hard-math-percentage-011",
+    "q": {
+      "en": "A number is increased by 20%, then decreased by 10%, and finally increased by 50%. What is the net percentage change?",
+      "as": "এটা সংখ্যা প্ৰথমে 20% বৃদ্ধি কৰা হয়, তাৰ পিছত 10% হ্ৰাস কৰা হয় আৰু শেষত 50% বৃদ্ধি কৰা হয়। মুঠ শতাংশ পৰিৱৰ্তন কিমান?"
+    },
+    "options": [
+      {
+        "en": "62% increase",
+        "as": "62% বৃদ্ধি"
+      },
+      {
+        "en": "60% increase",
+        "as": "60% বৃদ্ধি"
+      },
+      {
+        "en": "64% increase",
+        "as": "64% বৃদ্ধি"
+      },
+      {
+        "en": "60% decrease",
+        "as": "60% হ্ৰাস"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Net factor = 1.20 × 0.90 × 1.50 = 1.62, so the change is 62% increase. Percentage changes multiply; adding them (20 − 10 + 50 = 60%) is the trap and is not the answer.",
+      "as": "মুঠ গুণক = 1.20 × 0.90 × 1.50 = 1.62, গতিকে 62% বৃদ্ধি। শতাংশ পৰিৱৰ্তনবোৰ গুণ কৰিব লাগে; যোগ কৰিলে (20 − 10 + 50 = 60%) ভুল উত্তৰ পোৱা যায়।"
+    }
+  },
+  {
+    "id": "hard-math-percentage-012",
+    "q": {
+      "en": "A number is increased by 35%, then decreased by 20%, and finally increased by 25%. What is the net percentage change?",
+      "as": "এটা সংখ্যা প্ৰথমে 35% বৃদ্ধি কৰা হয়, তাৰ পিছত 20% হ্ৰাস কৰা হয় আৰু শেষত 25% বৃদ্ধি কৰা হয়। মুঠ শতাংশ পৰিৱৰ্তন কিমান?"
+    },
+    "options": [
+      {
+        "en": "35% increase",
+        "as": "35% বৃদ্ধি"
+      },
+      {
+        "en": "37% increase",
+        "as": "37% বৃদ্ধি"
+      },
+      {
+        "en": "40% decrease",
+        "as": "40% হ্ৰাস"
+      },
+      {
+        "en": "40% increase",
+        "as": "40% বৃদ্ধি"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Net factor = 1.35 × 0.80 × 1.25 = 1.35, so the change is 35% increase. Percentage changes multiply; adding them (35 − 20 + 25 = 40%) is the trap and is not the answer.",
+      "as": "মুঠ গুণক = 1.35 × 0.80 × 1.25 = 1.35, গতিকে 35% বৃদ্ধি। শতাংশ পৰিৱৰ্তনবোৰ গুণ কৰিব লাগে; যোগ কৰিলে (35 − 20 + 25 = 40%) ভুল উত্তৰ পোৱা যায়।"
+    }
+  },
+  {
+    "id": "hard-math-percentage-013",
+    "q": {
+      "en": "A number is increased by 45%, then decreased by 20%, and finally increased by 10%. What is the net percentage change?",
+      "as": "এটা সংখ্যা প্ৰথমে 45% বৃদ্ধি কৰা হয়, তাৰ পিছত 20% হ্ৰাস কৰা হয় আৰু শেষত 10% বৃদ্ধি কৰা হয়। মুঠ শতাংশ পৰিৱৰ্তন কিমান?"
+    },
+    "options": [
+      {
+        "en": "29.6% increase",
+        "as": "29.6% বৃদ্ধি"
+      },
+      {
+        "en": "35% decrease",
+        "as": "35% হ্ৰাস"
+      },
+      {
+        "en": "27.6% increase",
+        "as": "27.6% বৃদ্ধি"
+      },
+      {
+        "en": "35% increase",
+        "as": "35% বৃদ্ধি"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Net factor = 1.45 × 0.80 × 1.10 = 1.276, so the change is 27.6% increase. Percentage changes multiply; adding them (45 − 20 + 10 = 35%) is the trap and is not the answer.",
+      "as": "মুঠ গুণক = 1.45 × 0.80 × 1.10 = 1.276, গতিকে 27.6% বৃদ্ধি। শতাংশ পৰিৱৰ্তনবোৰ গুণ কৰিব লাগে; যোগ কৰিলে (45 − 20 + 10 = 35%) ভুল উত্তৰ পোৱা যায়।"
+    }
+  },
+  {
+    "id": "hard-math-percentage-014",
+    "q": {
+      "en": "A number is increased by 8%, then decreased by 25%, and finally increased by 50%. What is the net percentage change?",
+      "as": "এটা সংখ্যা প্ৰথমে 8% বৃদ্ধি কৰা হয়, তাৰ পিছত 25% হ্ৰাস কৰা হয় আৰু শেষত 50% বৃদ্ধি কৰা হয়। মুঠ শতাংশ পৰিৱৰ্তন কিমান?"
+    },
+    "options": [
+      {
+        "en": "23.5% increase",
+        "as": "23.5% বৃদ্ধি"
+      },
+      {
+        "en": "21.5% increase",
+        "as": "21.5% বৃদ্ধি"
+      },
+      {
+        "en": "33% increase",
+        "as": "33% বৃদ্ধি"
+      },
+      {
+        "en": "33% decrease",
+        "as": "33% হ্ৰাস"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Net factor = 1.08 × 0.75 × 1.50 = 1.215, so the change is 21.5% increase. Percentage changes multiply; adding them (8 − 25 + 50 = 33%) is the trap and is not the answer.",
+      "as": "মুঠ গুণক = 1.08 × 0.75 × 1.50 = 1.215, গতিকে 21.5% বৃদ্ধি। শতাংশ পৰিৱৰ্তনবোৰ গুণ কৰিব লাগে; যোগ কৰিলে (8 − 25 + 50 = 33%) ভুল উত্তৰ পোৱা যায়।"
+    }
+  },
+  {
+    "id": "hard-math-percentage-015",
+    "q": {
+      "en": "A number is increased by 75%, then decreased by 20%, and finally increased by 20%. What is the net percentage change?",
+      "as": "এটা সংখ্যা প্ৰথমে 75% বৃদ্ধি কৰা হয়, তাৰ পিছত 20% হ্ৰাস কৰা হয় আৰু শেষত 20% বৃদ্ধি কৰা হয়। মুঠ শতাংশ পৰিৱৰ্তন কিমান?"
+    },
+    "options": [
+      {
+        "en": "68% increase",
+        "as": "68% বৃদ্ধি"
+      },
+      {
+        "en": "75% decrease",
+        "as": "75% হ্ৰাস"
+      },
+      {
+        "en": "75% increase",
+        "as": "75% বৃদ্ধি"
+      },
+      {
+        "en": "70% increase",
+        "as": "70% বৃদ্ধি"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Net factor = 1.75 × 0.80 × 1.20 = 1.68, so the change is 68% increase. Percentage changes multiply; adding them (75 − 20 + 20 = 75%) is the trap and is not the answer.",
+      "as": "মুঠ গুণক = 1.75 × 0.80 × 1.20 = 1.68, গতিকে 68% বৃদ্ধি। শতাংশ পৰিৱৰ্তনবোৰ গুণ কৰিব লাগে; যোগ কৰিলে (75 − 20 + 20 = 75%) ভুল উত্তৰ পোৱা যায়।"
+    }
+  },
+  {
+    "id": "hard-math-profit-and-loss-001",
+    "q": {
+      "en": "A trader sells two articles, each for ₹990. On one he gains 10% and on the other he loses 10%. What is his overall loss percentage?",
+      "as": "এজন ব্যৱসায়ীয়ে দুটা বস্তু প্ৰতিটো ₹990 ত বিক্ৰী কৰে। এটাত 10% লাভ আৰু আনটোত 10% লোকচান হয়। তেওঁৰ মুঠ লোকচান শতাংশ কিমান?"
+    },
+    "options": [
+      {
+        "en": "1% loss",
+        "as": "1% লোকচান"
+      },
+      {
+        "en": "5% loss",
+        "as": "5% লোকচান"
+      },
+      {
+        "en": "no profit, no loss",
+        "as": "ন লাভ, ন লোকচান"
+      },
+      {
+        "en": "10% loss",
+        "as": "10% লোকচান"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Equal selling prices with equal gain and loss per cent always give 1% loss, because x²/100 = 10²/100 = 1. The two cost prices are ₹900 and ₹1100, so they differ and the percentages cannot cancel; 'no profit, no loss' is the trap.",
+      "as": "সমান বিক্ৰী মূল্য আৰু সমান শতাংশ লাভ-লোকচানে সদায় 1% লোকচান দিয়ে, কাৰণ x²/100 = 10²/100 = 1। দুটা ক্ৰয়মূল্য ₹900 আৰু ₹1100, গতিকে সিহঁত বেলেগ আৰু শতাংশবোৰ কটাকটি নহয়; 'ন লাভ, ন লোকচান' ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-profit-and-loss-002",
+    "q": {
+      "en": "A trader sells two articles, each for ₹1120. On one he gains 15% and on the other he loses 15%. What is his overall loss percentage?",
+      "as": "এজন ব্যৱসায়ীয়ে দুটা বস্তু প্ৰতিটো ₹1120 ত বিক্ৰী কৰে। এটাত 15% লাভ আৰু আনটোত 15% লোকচান হয়। তেওঁৰ মুঠ লোকচান শতাংশ কিমান?"
+    },
+    "options": [
+      {
+        "en": "15% loss",
+        "as": "15% লোকচান"
+      },
+      {
+        "en": "7.5% loss",
+        "as": "7.5% লোকচান"
+      },
+      {
+        "en": "no profit, no loss",
+        "as": "ন লাভ, ন লোকচান"
+      },
+      {
+        "en": "2.25% loss",
+        "as": "2.25% লোকচান"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Equal selling prices with equal gain and loss per cent always give 2.25% loss, because x²/100 = 15²/100 = 2.25. The two cost prices are ₹973.91 and ₹1317.65, so they differ and the percentages cannot cancel; 'no profit, no loss' is the trap.",
+      "as": "সমান বিক্ৰী মূল্য আৰু সমান শতাংশ লাভ-লোকচানে সদায় 2.25% লোকচান দিয়ে, কাৰণ x²/100 = 15²/100 = 2.25। দুটা ক্ৰয়মূল্য ₹973.91 আৰু ₹1317.65, গতিকে সিহঁত বেলেগ আৰু শতাংশবোৰ কটাকটি নহয়; 'ন লাভ, ন লোকচান' ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-profit-and-loss-003",
+    "q": {
+      "en": "A trader sells two articles, each for ₹1440. On one he gains 20% and on the other he loses 20%. What is his overall loss percentage?",
+      "as": "এজন ব্যৱসায়ীয়ে দুটা বস্তু প্ৰতিটো ₹1440 ত বিক্ৰী কৰে। এটাত 20% লাভ আৰু আনটোত 20% লোকচান হয়। তেওঁৰ মুঠ লোকচান শতাংশ কিমান?"
+    },
+    "options": [
+      {
+        "en": "no profit, no loss",
+        "as": "ন লাভ, ন লোকচান"
+      },
+      {
+        "en": "4% loss",
+        "as": "4% লোকচান"
+      },
+      {
+        "en": "10% loss",
+        "as": "10% লোকচান"
+      },
+      {
+        "en": "20% loss",
+        "as": "20% লোকচান"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Equal selling prices with equal gain and loss per cent always give 4% loss, because x²/100 = 20²/100 = 4. The two cost prices are ₹1200 and ₹1800, so they differ and the percentages cannot cancel; 'no profit, no loss' is the trap.",
+      "as": "সমান বিক্ৰী মূল্য আৰু সমান শতাংশ লাভ-লোকচানে সদায় 4% লোকচান দিয়ে, কাৰণ x²/100 = 20²/100 = 4। দুটা ক্ৰয়মূল্য ₹1200 আৰু ₹1800, গতিকে সিহঁত বেলেগ আৰু শতাংশবোৰ কটাকটি নহয়; 'ন লাভ, ন লোকচান' ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-profit-and-loss-004",
+    "q": {
+      "en": "A trader sells two articles, each for ₹2000. On one he gains 25% and on the other he loses 25%. What is his overall loss percentage?",
+      "as": "এজন ব্যৱসায়ীয়ে দুটা বস্তু প্ৰতিটো ₹2000 ত বিক্ৰী কৰে। এটাত 25% লাভ আৰু আনটোত 25% লোকচান হয়। তেওঁৰ মুঠ লোকচান শতাংশ কিমান?"
+    },
+    "options": [
+      {
+        "en": "25% loss",
+        "as": "25% লোকচান"
+      },
+      {
+        "en": "12.5% loss",
+        "as": "12.5% লোকচান"
+      },
+      {
+        "en": "no profit, no loss",
+        "as": "ন লাভ, ন লোকচান"
+      },
+      {
+        "en": "6.25% loss",
+        "as": "6.25% লোকচান"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Equal selling prices with equal gain and loss per cent always give 6.25% loss, because x²/100 = 25²/100 = 6.25. The two cost prices are ₹1600 and ₹2666.67, so they differ and the percentages cannot cancel; 'no profit, no loss' is the trap.",
+      "as": "সমান বিক্ৰী মূল্য আৰু সমান শতাংশ লাভ-লোকচানে সদায় 6.25% লোকচান দিয়ে, কাৰণ x²/100 = 25²/100 = 6.25। দুটা ক্ৰয়মূল্য ₹1600 আৰু ₹2666.67, গতিকে সিহঁত বেলেগ আৰু শতাংশবোৰ কটাকটি নহয়; 'ন লাভ, ন লোকচান' ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-profit-and-loss-005",
+    "q": {
+      "en": "A trader sells two articles, each for ₹2250. On one he gains 30% and on the other he loses 30%. What is his overall loss percentage?",
+      "as": "এজন ব্যৱসায়ীয়ে দুটা বস্তু প্ৰতিটো ₹2250 ত বিক্ৰী কৰে। এটাত 30% লাভ আৰু আনটোত 30% লোকচান হয়। তেওঁৰ মুঠ লোকচান শতাংশ কিমান?"
+    },
+    "options": [
+      {
+        "en": "9% loss",
+        "as": "9% লোকচান"
+      },
+      {
+        "en": "15% loss",
+        "as": "15% লোকচান"
+      },
+      {
+        "en": "no profit, no loss",
+        "as": "ন লাভ, ন লোকচান"
+      },
+      {
+        "en": "30% loss",
+        "as": "30% লোকচান"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Equal selling prices with equal gain and loss per cent always give 9% loss, because x²/100 = 30²/100 = 9. The two cost prices are ₹1730.77 and ₹3214.29, so they differ and the percentages cannot cancel; 'no profit, no loss' is the trap.",
+      "as": "সমান বিক্ৰী মূল্য আৰু সমান শতাংশ লাভ-লোকচানে সদায় 9% লোকচান দিয়ে, কাৰণ x²/100 = 30²/100 = 9। দুটা ক্ৰয়মূল্য ₹1730.77 আৰু ₹3214.29, গতিকে সিহঁত বেলেগ আৰু শতাংশবোৰ কটাকটি নহয়; 'ন লাভ, ন লোকচান' ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-profit-and-loss-006",
+    "q": {
+      "en": "A trader sells two articles, each for ₹1320. On one he gains 12% and on the other he loses 12%. What is his overall loss percentage?",
+      "as": "এজন ব্যৱসায়ীয়ে দুটা বস্তু প্ৰতিটো ₹1320 ত বিক্ৰী কৰে। এটাত 12% লাভ আৰু আনটোত 12% লোকচান হয়। তেওঁৰ মুঠ লোকচান শতাংশ কিমান?"
+    },
+    "options": [
+      {
+        "en": "no profit, no loss",
+        "as": "ন লাভ, ন লোকচান"
+      },
+      {
+        "en": "1.44% loss",
+        "as": "1.44% লোকচান"
+      },
+      {
+        "en": "6% loss",
+        "as": "6% লোকচান"
+      },
+      {
+        "en": "12% loss",
+        "as": "12% লোকচান"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Equal selling prices with equal gain and loss per cent always give 1.44% loss, because x²/100 = 12²/100 = 1.44. The two cost prices are ₹1178.57 and ₹1500, so they differ and the percentages cannot cancel; 'no profit, no loss' is the trap.",
+      "as": "সমান বিক্ৰী মূল্য আৰু সমান শতাংশ লাভ-লোকচানে সদায় 1.44% লোকচান দিয়ে, কাৰণ x²/100 = 12²/100 = 1.44। দুটা ক্ৰয়মূল্য ₹1178.57 আৰু ₹1500, গতিকে সিহঁত বেলেগ আৰু শতাংশবোৰ কটাকটি নহয়; 'ন লাভ, ন লোকচান' ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-profit-and-loss-007",
+    "q": {
+      "en": "A trader sells two articles, each for ₹880. On one he gains 8% and on the other he loses 8%. What is his overall loss percentage?",
+      "as": "এজন ব্যৱসায়ীয়ে দুটা বস্তু প্ৰতিটো ₹880 ত বিক্ৰী কৰে। এটাত 8% লাভ আৰু আনটোত 8% লোকচান হয়। তেওঁৰ মুঠ লোকচান শতাংশ কিমান?"
+    },
+    "options": [
+      {
+        "en": "no profit, no loss",
+        "as": "ন লাভ, ন লোকচান"
+      },
+      {
+        "en": "8% loss",
+        "as": "8% লোকচান"
+      },
+      {
+        "en": "4% loss",
+        "as": "4% লোকচান"
+      },
+      {
+        "en": "0.64% loss",
+        "as": "0.64% লোকচান"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Equal selling prices with equal gain and loss per cent always give 0.64% loss, because x²/100 = 8²/100 = 0.64. The two cost prices are ₹814.81 and ₹956.52, so they differ and the percentages cannot cancel; 'no profit, no loss' is the trap.",
+      "as": "সমান বিক্ৰী মূল্য আৰু সমান শতাংশ লাভ-লোকচানে সদায় 0.64% লোকচান দিয়ে, কাৰণ x²/100 = 8²/100 = 0.64। দুটা ক্ৰয়মূল্য ₹814.81 আৰু ₹956.52, গতিকে সিহঁত বেলেগ আৰু শতাংশবোৰ কটাকটি নহয়; 'ন লাভ, ন লোকচান' ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-profit-and-loss-008",
+    "q": {
+      "en": "A trader sells two articles, each for ₹2600. On one he gains 40% and on the other he loses 40%. What is his overall loss percentage?",
+      "as": "এজন ব্যৱসায়ীয়ে দুটা বস্তু প্ৰতিটো ₹2600 ত বিক্ৰী কৰে। এটাত 40% লাভ আৰু আনটোত 40% লোকচান হয়। তেওঁৰ মুঠ লোকচান শতাংশ কিমান?"
+    },
+    "options": [
+      {
+        "en": "no profit, no loss",
+        "as": "ন লাভ, ন লোকচান"
+      },
+      {
+        "en": "20% loss",
+        "as": "20% লোকচান"
+      },
+      {
+        "en": "16% loss",
+        "as": "16% লোকচান"
+      },
+      {
+        "en": "40% loss",
+        "as": "40% লোকচান"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Equal selling prices with equal gain and loss per cent always give 16% loss, because x²/100 = 40²/100 = 16. The two cost prices are ₹1857.14 and ₹4333.33, so they differ and the percentages cannot cancel; 'no profit, no loss' is the trap.",
+      "as": "সমান বিক্ৰী মূল্য আৰু সমান শতাংশ লাভ-লোকচানে সদায় 16% লোকচান দিয়ে, কাৰণ x²/100 = 40²/100 = 16। দুটা ক্ৰয়মূল্য ₹1857.14 আৰু ₹4333.33, গতিকে সিহঁত বেলেগ আৰু শতাংশবোৰ কটাকটি নহয়; 'ন লাভ, ন লোকচান' ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-profit-and-loss-009",
+    "q": {
+      "en": "A trader sells two articles, each for ₹3500. On one he gains 50% and on the other he loses 50%. What is his overall loss percentage?",
+      "as": "এজন ব্যৱসায়ীয়ে দুটা বস্তু প্ৰতিটো ₹3500 ত বিক্ৰী কৰে। এটাত 50% লাভ আৰু আনটোত 50% লোকচান হয়। তেওঁৰ মুঠ লোকচান শতাংশ কিমান?"
+    },
+    "options": [
+      {
+        "en": "12.5% loss",
+        "as": "12.5% লোকচান"
+      },
+      {
+        "en": "no profit, no loss",
+        "as": "ন লাভ, ন লোকচান"
+      },
+      {
+        "en": "25% loss",
+        "as": "25% লোকচান"
+      },
+      {
+        "en": "50% loss",
+        "as": "50% লোকচান"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Equal selling prices with equal gain and loss per cent always give 25% loss, because x²/100 = 50²/100 = 25. The two cost prices are ₹2333.33 and ₹7000, so they differ and the percentages cannot cancel; 'no profit, no loss' is the trap.",
+      "as": "সমান বিক্ৰী মূল্য আৰু সমান শতাংশ লাভ-লোকচানে সদায় 25% লোকচান দিয়ে, কাৰণ x²/100 = 50²/100 = 25। দুটা ক্ৰয়মূল্য ₹2333.33 আৰু ₹7000, গতিকে সিহঁত বেলেগ আৰু শতাংশবোৰ কটাকটি নহয়; 'ন লাভ, ন লোকচান' ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-profit-and-loss-010",
+    "q": {
+      "en": "A trader sells two articles, each for ₹660. On one he gains 5% and on the other he loses 5%. What is his overall loss percentage?",
+      "as": "এজন ব্যৱসায়ীয়ে দুটা বস্তু প্ৰতিটো ₹660 ত বিক্ৰী কৰে। এটাত 5% লাভ আৰু আনটোত 5% লোকচান হয়। তেওঁৰ মুঠ লোকচান শতাংশ কিমান?"
+    },
+    "options": [
+      {
+        "en": "2.5% loss",
+        "as": "2.5% লোকচান"
+      },
+      {
+        "en": "no profit, no loss",
+        "as": "ন লাভ, ন লোকচান"
+      },
+      {
+        "en": "5% loss",
+        "as": "5% লোকচান"
+      },
+      {
+        "en": "0.25% loss",
+        "as": "0.25% লোকচান"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Equal selling prices with equal gain and loss per cent always give 0.25% loss, because x²/100 = 5²/100 = 0.25. The two cost prices are ₹628.57 and ₹694.74, so they differ and the percentages cannot cancel; 'no profit, no loss' is the trap.",
+      "as": "সমান বিক্ৰী মূল্য আৰু সমান শতাংশ লাভ-লোকচানে সদায় 0.25% লোকচান দিয়ে, কাৰণ x²/100 = 5²/100 = 0.25। দুটা ক্ৰয়মূল্য ₹628.57 আৰু ₹694.74, গতিকে সিহঁত বেলেগ আৰু শতাংশবোৰ কটাকটি নহয়; 'ন লাভ, ন লোকচান' ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-profit-and-loss-011",
+    "q": {
+      "en": "A trader sells two articles, each for ₹1920. On one he gains 16% and on the other he loses 16%. What is his overall loss percentage?",
+      "as": "এজন ব্যৱসায়ীয়ে দুটা বস্তু প্ৰতিটো ₹1920 ত বিক্ৰী কৰে। এটাত 16% লাভ আৰু আনটোত 16% লোকচান হয়। তেওঁৰ মুঠ লোকচান শতাংশ কিমান?"
+    },
+    "options": [
+      {
+        "en": "16% loss",
+        "as": "16% লোকচান"
+      },
+      {
+        "en": "no profit, no loss",
+        "as": "ন লাভ, ন লোকচান"
+      },
+      {
+        "en": "2.56% loss",
+        "as": "2.56% লোকচান"
+      },
+      {
+        "en": "8% loss",
+        "as": "8% লোকচান"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Equal selling prices with equal gain and loss per cent always give 2.56% loss, because x²/100 = 16²/100 = 2.56. The two cost prices are ₹1655.17 and ₹2285.71, so they differ and the percentages cannot cancel; 'no profit, no loss' is the trap.",
+      "as": "সমান বিক্ৰী মূল্য আৰু সমান শতাংশ লাভ-লোকচানে সদায় 2.56% লোকচান দিয়ে, কাৰণ x²/100 = 16²/100 = 2.56। দুটা ক্ৰয়মূল্য ₹1655.17 আৰু ₹2285.71, গতিকে সিহঁত বেলেগ আৰু শতাংশবোৰ কটাকটি নহয়; 'ন লাভ, ন লোকচান' ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-profit-and-loss-012",
+    "q": {
+      "en": "A trader sells two articles, each for ₹2880. On one he gains 24% and on the other he loses 24%. What is his overall loss percentage?",
+      "as": "এজন ব্যৱসায়ীয়ে দুটা বস্তু প্ৰতিটো ₹2880 ত বিক্ৰী কৰে। এটাত 24% লাভ আৰু আনটোত 24% লোকচান হয়। তেওঁৰ মুঠ লোকচান শতাংশ কিমান?"
+    },
+    "options": [
+      {
+        "en": "5.76% loss",
+        "as": "5.76% লোকচান"
+      },
+      {
+        "en": "24% loss",
+        "as": "24% লোকচান"
+      },
+      {
+        "en": "12% loss",
+        "as": "12% লোকচান"
+      },
+      {
+        "en": "no profit, no loss",
+        "as": "ন লাভ, ন লোকচান"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Equal selling prices with equal gain and loss per cent always give 5.76% loss, because x²/100 = 24²/100 = 5.76. The two cost prices are ₹2322.58 and ₹3789.47, so they differ and the percentages cannot cancel; 'no profit, no loss' is the trap.",
+      "as": "সমান বিক্ৰী মূল্য আৰু সমান শতাংশ লাভ-লোকচানে সদায় 5.76% লোকচান দিয়ে, কাৰণ x²/100 = 24²/100 = 5.76। দুটা ক্ৰয়মূল্য ₹2322.58 আৰু ₹3789.47, গতিকে সিহঁত বেলেগ আৰু শতাংশবোৰ কটাকটি নহয়; 'ন লাভ, ন লোকচান' ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-profit-and-loss-013",
+    "q": {
+      "en": "A trader sells two articles, each for ₹2450. On one he gains 35% and on the other he loses 35%. What is his overall loss percentage?",
+      "as": "এজন ব্যৱসায়ীয়ে দুটা বস্তু প্ৰতিটো ₹2450 ত বিক্ৰী কৰে। এটাত 35% লাভ আৰু আনটোত 35% লোকচান হয়। তেওঁৰ মুঠ লোকচান শতাংশ কিমান?"
+    },
+    "options": [
+      {
+        "en": "no profit, no loss",
+        "as": "ন লাভ, ন লোকচান"
+      },
+      {
+        "en": "12.25% loss",
+        "as": "12.25% লোকচান"
+      },
+      {
+        "en": "35% loss",
+        "as": "35% লোকচান"
+      },
+      {
+        "en": "17.5% loss",
+        "as": "17.5% লোকচান"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Equal selling prices with equal gain and loss per cent always give 12.25% loss, because x²/100 = 35²/100 = 12.25. The two cost prices are ₹1814.81 and ₹3769.23, so they differ and the percentages cannot cancel; 'no profit, no loss' is the trap.",
+      "as": "সমান বিক্ৰী মূল্য আৰু সমান শতাংশ লাভ-লোকচানে সদায় 12.25% লোকচান দিয়ে, কাৰণ x²/100 = 35²/100 = 12.25। দুটা ক্ৰয়মূল্য ₹1814.81 আৰু ₹3769.23, গতিকে সিহঁত বেলেগ আৰু শতাংশবোৰ কটাকটি নহয়; 'ন লাভ, ন লোকচান' ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-profit-and-loss-014",
+    "q": {
+      "en": "A trader sells two articles, each for ₹3150. On one he gains 45% and on the other he loses 45%. What is his overall loss percentage?",
+      "as": "এজন ব্যৱসায়ীয়ে দুটা বস্তু প্ৰতিটো ₹3150 ত বিক্ৰী কৰে। এটাত 45% লাভ আৰু আনটোত 45% লোকচান হয়। তেওঁৰ মুঠ লোকচান শতাংশ কিমান?"
+    },
+    "options": [
+      {
+        "en": "20.25% loss",
+        "as": "20.25% লোকচান"
+      },
+      {
+        "en": "22.5% loss",
+        "as": "22.5% লোকচান"
+      },
+      {
+        "en": "45% loss",
+        "as": "45% লোকচান"
+      },
+      {
+        "en": "no profit, no loss",
+        "as": "ন লাভ, ন লোকচান"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Equal selling prices with equal gain and loss per cent always give 20.25% loss, because x²/100 = 45²/100 = 20.25. The two cost prices are ₹2172.41 and ₹5727.27, so they differ and the percentages cannot cancel; 'no profit, no loss' is the trap.",
+      "as": "সমান বিক্ৰী মূল্য আৰু সমান শতাংশ লাভ-লোকচানে সদায় 20.25% লোকচান দিয়ে, কাৰণ x²/100 = 45²/100 = 20.25। দুটা ক্ৰয়মূল্য ₹2172.41 আৰু ₹5727.27, গতিকে সিহঁত বেলেগ আৰু শতাংশবোৰ কটাকটি নহয়; 'ন লাভ, ন লোকচান' ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-profit-and-loss-015",
+    "q": {
+      "en": "A trader sells two articles, each for ₹4200. On one he gains 60% and on the other he loses 60%. What is his overall loss percentage?",
+      "as": "এজন ব্যৱসায়ীয়ে দুটা বস্তু প্ৰতিটো ₹4200 ত বিক্ৰী কৰে। এটাত 60% লাভ আৰু আনটোত 60% লোকচান হয়। তেওঁৰ মুঠ লোকচান শতাংশ কিমান?"
+    },
+    "options": [
+      {
+        "en": "36% loss",
+        "as": "36% লোকচান"
+      },
+      {
+        "en": "30% loss",
+        "as": "30% লোকচান"
+      },
+      {
+        "en": "60% loss",
+        "as": "60% লোকচান"
+      },
+      {
+        "en": "no profit, no loss",
+        "as": "ন লাভ, ন লোকচান"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Equal selling prices with equal gain and loss per cent always give 36% loss, because x²/100 = 60²/100 = 36. The two cost prices are ₹2625 and ₹10500, so they differ and the percentages cannot cancel; 'no profit, no loss' is the trap.",
+      "as": "সমান বিক্ৰী মূল্য আৰু সমান শতাংশ লাভ-লোকচানে সদায় 36% লোকচান দিয়ে, কাৰণ x²/100 = 60²/100 = 36। দুটা ক্ৰয়মূল্য ₹2625 আৰু ₹10500, গতিকে সিহঁত বেলেগ আৰু শতাংশবোৰ কটাকটি নহয়; 'ন লাভ, ন লোকচান' ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-interest-001",
+    "q": {
+      "en": "The difference between compound interest and simple interest on ₹4000 at 10% per annum for 2 years is:",
+      "as": "₹4000 ৰ ওপৰত বছৰি 10% হাৰত 2 বছৰৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য:"
+    },
+    "options": [
+      {
+        "en": "400",
+        "as": "400"
+      },
+      {
+        "en": "80",
+        "as": "80"
+      },
+      {
+        "en": "40",
+        "as": "40"
+      },
+      {
+        "en": "20",
+        "as": "20"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "For 2 years, CI − SI = P(r/100)² = 4000 × (10/100)² = 40. The trap is to use P × r/100, which gives one year's interest instead.",
+      "as": "2 বছৰৰ বাবে CI − SI = P(r/100)² = 4000 × (10/100)² = 40। P × r/100 ব্যৱহাৰ কৰিলে এক বছৰৰ সুত পোৱা যায়, যি ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-interest-002",
+    "q": {
+      "en": "The difference between compound interest and simple interest on ₹6250 at 12% per annum for 2 years is:",
+      "as": "₹6250 ৰ ওপৰত বছৰি 12% হাৰত 2 বছৰৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য:"
+    },
+    "options": [
+      {
+        "en": "90",
+        "as": "90"
+      },
+      {
+        "en": "45",
+        "as": "45"
+      },
+      {
+        "en": "180",
+        "as": "180"
+      },
+      {
+        "en": "750",
+        "as": "750"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "For 2 years, CI − SI = P(r/100)² = 6250 × (12/100)² = 90. The trap is to use P × r/100, which gives one year's interest instead.",
+      "as": "2 বছৰৰ বাবে CI − SI = P(r/100)² = 6250 × (12/100)² = 90। P × r/100 ব্যৱহাৰ কৰিলে এক বছৰৰ সুত পোৱা যায়, যি ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-interest-003",
+    "q": {
+      "en": "The difference between compound interest and simple interest on ₹8000 at 15% per annum for 2 years is:",
+      "as": "₹8000 ৰ ওপৰত বছৰি 15% হাৰত 2 বছৰৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য:"
+    },
+    "options": [
+      {
+        "en": "90",
+        "as": "90"
+      },
+      {
+        "en": "360",
+        "as": "360"
+      },
+      {
+        "en": "180",
+        "as": "180"
+      },
+      {
+        "en": "1200",
+        "as": "1200"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "For 2 years, CI − SI = P(r/100)² = 8000 × (15/100)² = 180. The trap is to use P × r/100, which gives one year's interest instead.",
+      "as": "2 বছৰৰ বাবে CI − SI = P(r/100)² = 8000 × (15/100)² = 180। P × r/100 ব্যৱহাৰ কৰিলে এক বছৰৰ সুত পোৱা যায়, যি ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-interest-004",
+    "q": {
+      "en": "The difference between compound interest and simple interest on ₹12500 at 20% per annum for 2 years is:",
+      "as": "₹12500 ৰ ওপৰত বছৰি 20% হাৰত 2 বছৰৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য:"
+    },
+    "options": [
+      {
+        "en": "500",
+        "as": "500"
+      },
+      {
+        "en": "250",
+        "as": "250"
+      },
+      {
+        "en": "1000",
+        "as": "1000"
+      },
+      {
+        "en": "2500",
+        "as": "2500"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "For 2 years, CI − SI = P(r/100)² = 12500 × (20/100)² = 500. The trap is to use P × r/100, which gives one year's interest instead.",
+      "as": "2 বছৰৰ বাবে CI − SI = P(r/100)² = 12500 × (20/100)² = 500। P × r/100 ব্যৱহাৰ কৰিলে এক বছৰৰ সুত পোৱা যায়, যি ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-interest-005",
+    "q": {
+      "en": "The difference between compound interest and simple interest on ₹16000 at 8% per annum for 2 years is:",
+      "as": "₹16000 ৰ ওপৰত বছৰি 8% হাৰত 2 বছৰৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য:"
+    },
+    "options": [
+      {
+        "en": "204.8",
+        "as": "204.8"
+      },
+      {
+        "en": "1280",
+        "as": "1280"
+      },
+      {
+        "en": "51.2",
+        "as": "51.2"
+      },
+      {
+        "en": "102.4",
+        "as": "102.4"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "For 2 years, CI − SI = P(r/100)² = 16000 × (8/100)² = 102.4. The trap is to use P × r/100, which gives one year's interest instead.",
+      "as": "2 বছৰৰ বাবে CI − SI = P(r/100)² = 16000 × (8/100)² = 102.4। P × r/100 ব্যৱহাৰ কৰিলে এক বছৰৰ সুত পোৱা যায়, যি ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-interest-006",
+    "q": {
+      "en": "The difference between compound interest and simple interest on ₹25000 at 25% per annum for 2 years is:",
+      "as": "₹25000 ৰ ওপৰত বছৰি 25% হাৰত 2 বছৰৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য:"
+    },
+    "options": [
+      {
+        "en": "3125",
+        "as": "3125"
+      },
+      {
+        "en": "781.25",
+        "as": "781.25"
+      },
+      {
+        "en": "1562.5",
+        "as": "1562.5"
+      },
+      {
+        "en": "6250",
+        "as": "6250"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "For 2 years, CI − SI = P(r/100)² = 25000 × (25/100)² = 1562.5. The trap is to use P × r/100, which gives one year's interest instead.",
+      "as": "2 বছৰৰ বাবে CI − SI = P(r/100)² = 25000 × (25/100)² = 1562.5। P × r/100 ব্যৱহাৰ কৰিলে এক বছৰৰ সুত পোৱা যায়, যি ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-interest-007",
+    "q": {
+      "en": "The difference between compound interest and simple interest on ₹6400 at 12% per annum for 2 years is:",
+      "as": "₹6400 ৰ ওপৰত বছৰি 12% হাৰত 2 বছৰৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য:"
+    },
+    "options": [
+      {
+        "en": "768",
+        "as": "768"
+      },
+      {
+        "en": "92.16",
+        "as": "92.16"
+      },
+      {
+        "en": "184.32",
+        "as": "184.32"
+      },
+      {
+        "en": "46.08",
+        "as": "46.08"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "For 2 years, CI − SI = P(r/100)² = 6400 × (12/100)² = 92.16. The trap is to use P × r/100, which gives one year's interest instead.",
+      "as": "2 বছৰৰ বাবে CI − SI = P(r/100)² = 6400 × (12/100)² = 92.16। P × r/100 ব্যৱহাৰ কৰিলে এক বছৰৰ সুত পোৱা যায়, যি ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-interest-008",
+    "q": {
+      "en": "The difference between compound interest and simple interest on ₹9000 at 10% per annum for 2 years is:",
+      "as": "₹9000 ৰ ওপৰত বছৰি 10% হাৰত 2 বছৰৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য:"
+    },
+    "options": [
+      {
+        "en": "90",
+        "as": "90"
+      },
+      {
+        "en": "45",
+        "as": "45"
+      },
+      {
+        "en": "180",
+        "as": "180"
+      },
+      {
+        "en": "900",
+        "as": "900"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "For 2 years, CI − SI = P(r/100)² = 9000 × (10/100)² = 90. The trap is to use P × r/100, which gives one year's interest instead.",
+      "as": "2 বছৰৰ বাবে CI − SI = P(r/100)² = 9000 × (10/100)² = 90। P × r/100 ব্যৱহাৰ কৰিলে এক বছৰৰ সুত পোৱা যায়, যি ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-interest-009",
+    "q": {
+      "en": "The difference between compound interest and simple interest on ₹5000 at 10% per annum for 3 years is:",
+      "as": "₹5000 ৰ ওপৰত বছৰি 10% হাৰত 3 বছৰৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য:"
+    },
+    "options": [
+      {
+        "en": "50",
+        "as": "50"
+      },
+      {
+        "en": "232.5",
+        "as": "232.5"
+      },
+      {
+        "en": "310",
+        "as": "310"
+      },
+      {
+        "en": "155",
+        "as": "155"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "For 3 years, CI − SI = P(r/100)²(3 + r/100) = 5000 × (10/100)² × (3 + 10/100) = 155.",
+      "as": "3 বছৰৰ বাবে CI − SI = P(r/100)²(3 + r/100) = 5000 × (10/100)² × (3 + 10/100) = 155।"
+    }
+  },
+  {
+    "id": "hard-math-interest-010",
+    "q": {
+      "en": "The difference between compound interest and simple interest on ₹8000 at 12% per annum for 3 years is:",
+      "as": "₹8000 ৰ ওপৰত বছৰি 12% হাৰত 3 বছৰৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য:"
+    },
+    "options": [
+      {
+        "en": "539.14",
+        "as": "539.14"
+      },
+      {
+        "en": "115.2",
+        "as": "115.2"
+      },
+      {
+        "en": "359.42",
+        "as": "359.42"
+      },
+      {
+        "en": "718.85",
+        "as": "718.85"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "For 3 years, CI − SI = P(r/100)²(3 + r/100) = 8000 × (12/100)² × (3 + 12/100) = 359.42.",
+      "as": "3 বছৰৰ বাবে CI − SI = P(r/100)²(3 + r/100) = 8000 × (12/100)² × (3 + 12/100) = 359.42।"
+    }
+  },
+  {
+    "id": "hard-math-interest-011",
+    "q": {
+      "en": "The difference between compound interest and simple interest on ₹12000 at 15% per annum for 3 years is:",
+      "as": "₹12000 ৰ ওপৰত বছৰি 15% হাৰত 3 বছৰৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য:"
+    },
+    "options": [
+      {
+        "en": "270",
+        "as": "270"
+      },
+      {
+        "en": "1275.75",
+        "as": "1275.75"
+      },
+      {
+        "en": "1701",
+        "as": "1701"
+      },
+      {
+        "en": "850.5",
+        "as": "850.5"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "For 3 years, CI − SI = P(r/100)²(3 + r/100) = 12000 × (15/100)² × (3 + 15/100) = 850.5.",
+      "as": "3 বছৰৰ বাবে CI − SI = P(r/100)²(3 + r/100) = 12000 × (15/100)² × (3 + 15/100) = 850.5।"
+    }
+  },
+  {
+    "id": "hard-math-interest-012",
+    "q": {
+      "en": "The difference between compound interest and simple interest on ₹10000 at 20% per annum for 3 years is:",
+      "as": "₹10000 ৰ ওপৰত বছৰি 20% হাৰত 3 বছৰৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য:"
+    },
+    "options": [
+      {
+        "en": "2560",
+        "as": "2560"
+      },
+      {
+        "en": "1280",
+        "as": "1280"
+      },
+      {
+        "en": "1920",
+        "as": "1920"
+      },
+      {
+        "en": "400",
+        "as": "400"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "For 3 years, CI − SI = P(r/100)²(3 + r/100) = 10000 × (20/100)² × (3 + 20/100) = 1280.",
+      "as": "3 বছৰৰ বাবে CI − SI = P(r/100)²(3 + r/100) = 10000 × (20/100)² × (3 + 20/100) = 1280।"
+    }
+  },
+  {
+    "id": "hard-math-interest-013",
+    "q": {
+      "en": "The difference between compound interest and simple interest on a sum at 8% per annum for 2 years is ₹64. The sum is:",
+      "as": "বছৰি 8% হাৰত 2 বছৰত এটা ৰাশিৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য ₹64 হ'লে ৰাশিটো হ'ল:"
+    },
+    "options": [
+      {
+        "en": "800",
+        "as": "800"
+      },
+      {
+        "en": "5000",
+        "as": "5000"
+      },
+      {
+        "en": "10000",
+        "as": "10000"
+      },
+      {
+        "en": "20000",
+        "as": "20000"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "P = D ÷ (r/100)² = 64 ÷ (8/100)² = ₹10000. Dividing by r/100 instead of its square is the usual mistake.",
+      "as": "P = D ÷ (r/100)² = 64 ÷ (8/100)² = ₹10000। r/100 ৰ বৰ্গৰ সলনি r/100 ৰে হৰণ কৰাটো সাধাৰণ ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-interest-014",
+    "q": {
+      "en": "The difference between compound interest and simple interest on a sum at 15% per annum for 2 years is ₹90. The sum is:",
+      "as": "বছৰি 15% হাৰত 2 বছৰত এটা ৰাশিৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য ₹90 হ'লে ৰাশিটো হ'ল:"
+    },
+    "options": [
+      {
+        "en": "2000",
+        "as": "2000"
+      },
+      {
+        "en": "4000",
+        "as": "4000"
+      },
+      {
+        "en": "8000",
+        "as": "8000"
+      },
+      {
+        "en": "600",
+        "as": "600"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "P = D ÷ (r/100)² = 90 ÷ (15/100)² = ₹4000. Dividing by r/100 instead of its square is the usual mistake.",
+      "as": "P = D ÷ (r/100)² = 90 ÷ (15/100)² = ₹4000। r/100 ৰ বৰ্গৰ সলনি r/100 ৰে হৰণ কৰাটো সাধাৰণ ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-interest-015",
+    "q": {
+      "en": "The difference between compound interest and simple interest on a sum at 25% per annum for 2 years is ₹250. The sum is:",
+      "as": "বছৰি 25% হাৰত 2 বছৰত এটা ৰাশিৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য ₹250 হ'লে ৰাশিটো হ'ল:"
+    },
+    "options": [
+      {
+        "en": "1000",
+        "as": "1000"
+      },
+      {
+        "en": "4000",
+        "as": "4000"
+      },
+      {
+        "en": "8000",
+        "as": "8000"
+      },
+      {
+        "en": "2000",
+        "as": "2000"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "P = D ÷ (r/100)² = 250 ÷ (25/100)² = ₹4000. Dividing by r/100 instead of its square is the usual mistake.",
+      "as": "P = D ÷ (r/100)² = 250 ÷ (25/100)² = ₹4000। r/100 ৰ বৰ্গৰ সলনি r/100 ৰে হৰণ কৰাটো সাধাৰণ ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-time-and-work-001",
+    "q": {
+      "en": "A and B can finish a work in 6 days, B and C in 7 days, and C and A in 14 days. In how many days can A alone finish it?",
+      "as": "A আৰু B এ কামটো 6 দিনত, B আৰু C এ 7 দিনত, C আৰু A এ 14 দিনত কৰিব পাৰে। A য়ে অকলে কিমান দিনত কৰিব?"
+    },
+    "options": [
+      {
+        "en": "21",
+        "as": "21"
+      },
+      {
+        "en": "10.5",
+        "as": "10.5"
+      },
+      {
+        "en": "27",
+        "as": "27"
+      },
+      {
+        "en": "42",
+        "as": "42"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Add the three pair rates and halve the total to isolate A: 2A = 1/6 + 1/14 − 1/7, so A = 1/21 per day and A alone takes 21 days. Treating 6 + 7 + 14 as the answer ignores that each worker appears twice.",
+      "as": "তিনিটা যোৰৰ হাৰ যোগ কৰি আধা কৰিলে A ৰ হাৰ পোৱা যায়: 2A = 1/6 + 1/14 − 1/7, গতিকে A = দিনে 1/21 আৰু অকলে 21 দিন লাগে। 6 + 7 + 14 কৰাটো ভুল, কাৰণ প্ৰতিজন শ্ৰমিক দুবাৰকৈ আহে।"
+    }
+  },
+  {
+    "id": "hard-math-time-and-work-002",
+    "q": {
+      "en": "A and B can finish a work in 6 days, B and C in 9 days, and C and A in 18 days. In how many days can A alone finish it?",
+      "as": "A আৰু B এ কামটো 6 দিনত, B আৰু C এ 9 দিনত, C আৰু A এ 18 দিনত কৰিব পাৰে। A য়ে অকলে কিমান দিনত কৰিব?"
+    },
+    "options": [
+      {
+        "en": "9",
+        "as": "9"
+      },
+      {
+        "en": "18",
+        "as": "18"
+      },
+      {
+        "en": "33",
+        "as": "33"
+      },
+      {
+        "en": "36",
+        "as": "36"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Add the three pair rates and halve the total to isolate A: 2A = 1/6 + 1/18 − 1/9, so A = 1/18 per day and A alone takes 18 days. Treating 6 + 9 + 18 as the answer ignores that each worker appears twice.",
+      "as": "তিনিটা যোৰৰ হাৰ যোগ কৰি আধা কৰিলে A ৰ হাৰ পোৱা যায়: 2A = 1/6 + 1/18 − 1/9, গতিকে A = দিনে 1/18 আৰু অকলে 18 দিন লাগে। 6 + 9 + 18 কৰাটো ভুল, কাৰণ প্ৰতিজন শ্ৰমিক দুবাৰকৈ আহে।"
+    }
+  },
+  {
+    "id": "hard-math-time-and-work-003",
+    "q": {
+      "en": "A and B can finish a work in 6 days, B and C in 12 days, and C and A in 24 days. In how many days can A alone finish it?",
+      "as": "A আৰু B এ কামটো 6 দিনত, B আৰু C এ 12 দিনত, C আৰু A এ 24 দিনত কৰিব পাৰে। A য়ে অকলে কিমান দিনত কৰিব?"
+    },
+    "options": [
+      {
+        "en": "8",
+        "as": "8"
+      },
+      {
+        "en": "16",
+        "as": "16"
+      },
+      {
+        "en": "32",
+        "as": "32"
+      },
+      {
+        "en": "42",
+        "as": "42"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Add the three pair rates and halve the total to isolate A: 2A = 1/6 + 1/24 − 1/12, so A = 1/16 per day and A alone takes 16 days. Treating 6 + 12 + 24 as the answer ignores that each worker appears twice.",
+      "as": "তিনিটা যোৰৰ হাৰ যোগ কৰি আধা কৰিলে A ৰ হাৰ পোৱা যায়: 2A = 1/6 + 1/24 − 1/12, গতিকে A = দিনে 1/16 আৰু অকলে 16 দিন লাগে। 6 + 12 + 24 কৰাটো ভুল, কাৰণ প্ৰতিজন শ্ৰমিক দুবাৰকৈ আহে।"
+    }
+  },
+  {
+    "id": "hard-math-time-and-work-004",
+    "q": {
+      "en": "A and B can finish a work in 7 days, B and C in 10 days, and C and A in 35 days. In how many days can A alone finish it?",
+      "as": "A আৰু B এ কামটো 7 দিনত, B আৰু C এ 10 দিনত, C আৰু A এ 35 দিনত কৰিব পাৰে। A য়ে অকলে কিমান দিনত কৰিব?"
+    },
+    "options": [
+      {
+        "en": "52",
+        "as": "52"
+      },
+      {
+        "en": "14",
+        "as": "14"
+      },
+      {
+        "en": "56",
+        "as": "56"
+      },
+      {
+        "en": "28",
+        "as": "28"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Add the three pair rates and halve the total to isolate A: 2A = 1/7 + 1/35 − 1/10, so A = 1/28 per day and A alone takes 28 days. Treating 7 + 10 + 35 as the answer ignores that each worker appears twice.",
+      "as": "তিনিটা যোৰৰ হাৰ যোগ কৰি আধা কৰিলে A ৰ হাৰ পোৱা যায়: 2A = 1/7 + 1/35 − 1/10, গতিকে A = দিনে 1/28 আৰু অকলে 28 দিন লাগে। 7 + 10 + 35 কৰাটো ভুল, কাৰণ প্ৰতিজন শ্ৰমিক দুবাৰকৈ আহে।"
+    }
+  },
+  {
+    "id": "hard-math-time-and-work-005",
+    "q": {
+      "en": "A and B can finish a work in 8 days, B and C in 10 days, and C and A in 40 days. In how many days can A alone finish it?",
+      "as": "A আৰু B এ কামটো 8 দিনত, B আৰু C এ 10 দিনত, C আৰু A এ 40 দিনত কৰিব পাৰে। A য়ে অকলে কিমান দিনত কৰিব?"
+    },
+    "options": [
+      {
+        "en": "58",
+        "as": "58"
+      },
+      {
+        "en": "40",
+        "as": "40"
+      },
+      {
+        "en": "80",
+        "as": "80"
+      },
+      {
+        "en": "20",
+        "as": "20"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Add the three pair rates and halve the total to isolate A: 2A = 1/8 + 1/40 − 1/10, so A = 1/40 per day and A alone takes 40 days. Treating 8 + 10 + 40 as the answer ignores that each worker appears twice.",
+      "as": "তিনিটা যোৰৰ হাৰ যোগ কৰি আধা কৰিলে A ৰ হাৰ পোৱা যায়: 2A = 1/8 + 1/40 − 1/10, গতিকে A = দিনে 1/40 আৰু অকলে 40 দিন লাগে। 8 + 10 + 40 কৰাটো ভুল, কাৰণ প্ৰতিজন শ্ৰমিক দুবাৰকৈ আহে।"
+    }
+  },
+  {
+    "id": "hard-math-time-and-work-006",
+    "q": {
+      "en": "A and B can finish a work in 8 days, B and C in 18 days, and C and A in 24 days. In how many days can A alone finish it?",
+      "as": "A আৰু B এ কামটো 8 দিনত, B আৰু C এ 18 দিনত, C আৰু A এ 24 দিনত কৰিব পাৰে। A য়ে অকলে কিমান দিনত কৰিব?"
+    },
+    "options": [
+      {
+        "en": "36",
+        "as": "36"
+      },
+      {
+        "en": "18",
+        "as": "18"
+      },
+      {
+        "en": "9",
+        "as": "9"
+      },
+      {
+        "en": "50",
+        "as": "50"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Add the three pair rates and halve the total to isolate A: 2A = 1/8 + 1/24 − 1/18, so A = 1/18 per day and A alone takes 18 days. Treating 8 + 18 + 24 as the answer ignores that each worker appears twice.",
+      "as": "তিনিটা যোৰৰ হাৰ যোগ কৰি আধা কৰিলে A ৰ হাৰ পোৱা যায়: 2A = 1/8 + 1/24 − 1/18, গতিকে A = দিনে 1/18 আৰু অকলে 18 দিন লাগে। 8 + 18 + 24 কৰাটো ভুল, কাৰণ প্ৰতিজন শ্ৰমিক দুবাৰকৈ আহে।"
+    }
+  },
+  {
+    "id": "hard-math-time-and-work-007",
+    "q": {
+      "en": "A and B can finish a work in 9 days, B and C in 12 days, and C and A in 36 days. In how many days can A alone finish it?",
+      "as": "A আৰু B এ কামটো 9 দিনত, B আৰু C এ 12 দিনত, C আৰু A এ 36 দিনত কৰিব পাৰে। A য়ে অকলে কিমান দিনত কৰিব?"
+    },
+    "options": [
+      {
+        "en": "57",
+        "as": "57"
+      },
+      {
+        "en": "72",
+        "as": "72"
+      },
+      {
+        "en": "36",
+        "as": "36"
+      },
+      {
+        "en": "18",
+        "as": "18"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Add the three pair rates and halve the total to isolate A: 2A = 1/9 + 1/36 − 1/12, so A = 1/36 per day and A alone takes 36 days. Treating 9 + 12 + 36 as the answer ignores that each worker appears twice.",
+      "as": "তিনিটা যোৰৰ হাৰ যোগ কৰি আধা কৰিলে A ৰ হাৰ পোৱা যায়: 2A = 1/9 + 1/36 − 1/12, গতিকে A = দিনে 1/36 আৰু অকলে 36 দিন লাগে। 9 + 12 + 36 কৰাটো ভুল, কাৰণ প্ৰতিজন শ্ৰমিক দুবাৰকৈ আহে।"
+    }
+  },
+  {
+    "id": "hard-math-time-and-work-008",
+    "q": {
+      "en": "A and B can finish a work in 10 days, B and C in 12 days, and C and A in 30 days. In how many days can A alone finish it?",
+      "as": "A আৰু B এ কামটো 10 দিনত, B আৰু C এ 12 দিনত, C আৰু A এ 30 দিনত কৰিব পাৰে। A য়ে অকলে কিমান দিনত কৰিব?"
+    },
+    "options": [
+      {
+        "en": "40",
+        "as": "40"
+      },
+      {
+        "en": "52",
+        "as": "52"
+      },
+      {
+        "en": "80",
+        "as": "80"
+      },
+      {
+        "en": "20",
+        "as": "20"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Add the three pair rates and halve the total to isolate A: 2A = 1/10 + 1/30 − 1/12, so A = 1/40 per day and A alone takes 40 days. Treating 10 + 12 + 30 as the answer ignores that each worker appears twice.",
+      "as": "তিনিটা যোৰৰ হাৰ যোগ কৰি আধা কৰিলে A ৰ হাৰ পোৱা যায়: 2A = 1/10 + 1/30 − 1/12, গতিকে A = দিনে 1/40 আৰু অকলে 40 দিন লাগে। 10 + 12 + 30 কৰাটো ভুল, কাৰণ প্ৰতিজন শ্ৰমিক দুবাৰকৈ আহে।"
+    }
+  },
+  {
+    "id": "hard-math-time-and-work-009",
+    "q": {
+      "en": "A and B can finish a work in 10 days, B and C in 15 days, and C and A in 30 days. In how many days can A alone finish it?",
+      "as": "A আৰু B এ কামটো 10 দিনত, B আৰু C এ 15 দিনত, C আৰু A এ 30 দিনত কৰিব পাৰে। A য়ে অকলে কিমান দিনত কৰিব?"
+    },
+    "options": [
+      {
+        "en": "55",
+        "as": "55"
+      },
+      {
+        "en": "30",
+        "as": "30"
+      },
+      {
+        "en": "60",
+        "as": "60"
+      },
+      {
+        "en": "15",
+        "as": "15"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Add the three pair rates and halve the total to isolate A: 2A = 1/10 + 1/30 − 1/15, so A = 1/30 per day and A alone takes 30 days. Treating 10 + 15 + 30 as the answer ignores that each worker appears twice.",
+      "as": "তিনিটা যোৰৰ হাৰ যোগ কৰি আধা কৰিলে A ৰ হাৰ পোৱা যায়: 2A = 1/10 + 1/30 − 1/15, গতিকে A = দিনে 1/30 আৰু অকলে 30 দিন লাগে। 10 + 15 + 30 কৰাটো ভুল, কাৰণ প্ৰতিজন শ্ৰমিক দুবাৰকৈ আহে।"
+    }
+  },
+  {
+    "id": "hard-math-time-and-work-010",
+    "q": {
+      "en": "A and B can finish a work in 12 days, B and C in 15 days, and C and A in 20 days. In how many days can A alone finish it?",
+      "as": "A আৰু B এ কামটো 12 দিনত, B আৰু C এ 15 দিনত, C আৰু A এ 20 দিনত কৰিব পাৰে। A য়ে অকলে কিমান দিনত কৰিব?"
+    },
+    "options": [
+      {
+        "en": "60",
+        "as": "60"
+      },
+      {
+        "en": "15",
+        "as": "15"
+      },
+      {
+        "en": "47",
+        "as": "47"
+      },
+      {
+        "en": "30",
+        "as": "30"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Add the three pair rates and halve the total to isolate A: 2A = 1/12 + 1/20 − 1/15, so A = 1/30 per day and A alone takes 30 days. Treating 12 + 15 + 20 as the answer ignores that each worker appears twice.",
+      "as": "তিনিটা যোৰৰ হাৰ যোগ কৰি আধা কৰিলে A ৰ হাৰ পোৱা যায়: 2A = 1/12 + 1/20 − 1/15, গতিকে A = দিনে 1/30 আৰু অকলে 30 দিন লাগে। 12 + 15 + 20 কৰাটো ভুল, কাৰণ প্ৰতিজন শ্ৰমিক দুবাৰকৈ আহে।"
+    }
+  },
+  {
+    "id": "hard-math-time-and-work-011",
+    "q": {
+      "en": "A and B can finish a work in 12 days, B and C in 20 days, and C and A in 30 days. In how many days can A alone finish it?",
+      "as": "A আৰু B এ কামটো 12 দিনত, B আৰু C এ 20 দিনত, C আৰু A এ 30 দিনত কৰিব পাৰে। A য়ে অকলে কিমান দিনত কৰিব?"
+    },
+    "options": [
+      {
+        "en": "30",
+        "as": "30"
+      },
+      {
+        "en": "15",
+        "as": "15"
+      },
+      {
+        "en": "62",
+        "as": "62"
+      },
+      {
+        "en": "60",
+        "as": "60"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Add the three pair rates and halve the total to isolate A: 2A = 1/12 + 1/30 − 1/20, so A = 1/30 per day and A alone takes 30 days. Treating 12 + 20 + 30 as the answer ignores that each worker appears twice.",
+      "as": "তিনিটা যোৰৰ হাৰ যোগ কৰি আধা কৰিলে A ৰ হাৰ পোৱা যায়: 2A = 1/12 + 1/30 − 1/20, গতিকে A = দিনে 1/30 আৰু অকলে 30 দিন লাগে। 12 + 20 + 30 কৰাটো ভুল, কাৰণ প্ৰতিজন শ্ৰমিক দুবাৰকৈ আহে।"
+    }
+  },
+  {
+    "id": "hard-math-time-and-work-012",
+    "q": {
+      "en": "A and B can finish a work in 14 days, B and C in 20 days, and C and A in 28 days. In how many days can A alone finish it?",
+      "as": "A আৰু B এ কামটো 14 দিনত, B আৰু C এ 20 দিনত, C আৰু A এ 28 দিনত কৰিব পাৰে। A য়ে অকলে কিমান দিনত কৰিব?"
+    },
+    "options": [
+      {
+        "en": "35",
+        "as": "35"
+      },
+      {
+        "en": "17.5",
+        "as": "17.5"
+      },
+      {
+        "en": "70",
+        "as": "70"
+      },
+      {
+        "en": "62",
+        "as": "62"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Add the three pair rates and halve the total to isolate A: 2A = 1/14 + 1/28 − 1/20, so A = 1/35 per day and A alone takes 35 days. Treating 14 + 20 + 28 as the answer ignores that each worker appears twice.",
+      "as": "তিনিটা যোৰৰ হাৰ যোগ কৰি আধা কৰিলে A ৰ হাৰ পোৱা যায়: 2A = 1/14 + 1/28 − 1/20, গতিকে A = দিনে 1/35 আৰু অকলে 35 দিন লাগে। 14 + 20 + 28 কৰাটো ভুল, কাৰণ প্ৰতিজন শ্ৰমিক দুবাৰকৈ আহে।"
+    }
+  },
+  {
+    "id": "hard-math-time-and-work-013",
+    "q": {
+      "en": "A and B can finish a work in 15 days, B and C in 20 days, and C and A in 36 days. In how many days can A alone finish it?",
+      "as": "A আৰু B এ কামটো 15 দিনত, B আৰু C এ 20 দিনত, C আৰু A এ 36 দিনত কৰিব পাৰে। A য়ে অকলে কিমান দিনত কৰিব?"
+    },
+    "options": [
+      {
+        "en": "22.5",
+        "as": "22.5"
+      },
+      {
+        "en": "45",
+        "as": "45"
+      },
+      {
+        "en": "90",
+        "as": "90"
+      },
+      {
+        "en": "71",
+        "as": "71"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Add the three pair rates and halve the total to isolate A: 2A = 1/15 + 1/36 − 1/20, so A = 1/45 per day and A alone takes 45 days. Treating 15 + 20 + 36 as the answer ignores that each worker appears twice.",
+      "as": "তিনিটা যোৰৰ হাৰ যোগ কৰি আধা কৰিলে A ৰ হাৰ পোৱা যায়: 2A = 1/15 + 1/36 − 1/20, গতিকে A = দিনে 1/45 আৰু অকলে 45 দিন লাগে। 15 + 20 + 36 কৰাটো ভুল, কাৰণ প্ৰতিজন শ্ৰমিক দুবাৰকৈ আহে।"
+    }
+  },
+  {
+    "id": "hard-math-time-and-work-014",
+    "q": {
+      "en": "A and B can finish a work in 18 days, B and C in 24 days, and C and A in 36 days. In how many days can A alone finish it?",
+      "as": "A আৰু B এ কামটো 18 দিনত, B আৰু C এ 24 দিনত, C আৰু A এ 36 দিনত কৰিব পাৰে। A য়ে অকলে কিমান দিনত কৰিব?"
+    },
+    "options": [
+      {
+        "en": "24",
+        "as": "24"
+      },
+      {
+        "en": "96",
+        "as": "96"
+      },
+      {
+        "en": "48",
+        "as": "48"
+      },
+      {
+        "en": "78",
+        "as": "78"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Add the three pair rates and halve the total to isolate A: 2A = 1/18 + 1/36 − 1/24, so A = 1/48 per day and A alone takes 48 days. Treating 18 + 24 + 36 as the answer ignores that each worker appears twice.",
+      "as": "তিনিটা যোৰৰ হাৰ যোগ কৰি আধা কৰিলে A ৰ হাৰ পোৱা যায়: 2A = 1/18 + 1/36 − 1/24, গতিকে A = দিনে 1/48 আৰু অকলে 48 দিন লাগে। 18 + 24 + 36 কৰাটো ভুল, কাৰণ প্ৰতিজন শ্ৰমিক দুবাৰকৈ আহে।"
+    }
+  },
+  {
+    "id": "hard-math-time-and-work-015",
+    "q": {
+      "en": "A and B can finish a work in 20 days, B and C in 28 days, and C and A in 30 days. In how many days can A alone finish it?",
+      "as": "A আৰু B এ কামটো 20 দিনত, B আৰু C এ 28 দিনত, C আৰু A এ 30 দিনত কৰিব পাৰে। A য়ে অকলে কিমান দিনত কৰিব?"
+    },
+    "options": [
+      {
+        "en": "84",
+        "as": "84"
+      },
+      {
+        "en": "21",
+        "as": "21"
+      },
+      {
+        "en": "42",
+        "as": "42"
+      },
+      {
+        "en": "78",
+        "as": "78"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Add the three pair rates and halve the total to isolate A: 2A = 1/20 + 1/30 − 1/28, so A = 1/42 per day and A alone takes 42 days. Treating 20 + 28 + 30 as the answer ignores that each worker appears twice.",
+      "as": "তিনিটা যোৰৰ হাৰ যোগ কৰি আধা কৰিলে A ৰ হাৰ পোৱা যায়: 2A = 1/20 + 1/30 − 1/28, গতিকে A = দিনে 1/42 আৰু অকলে 42 দিন লাগে। 20 + 28 + 30 কৰাটো ভুল, কাৰণ প্ৰতিজন শ্ৰমিক দুবাৰকৈ আহে।"
+    }
+  },
+  {
+    "id": "hard-math-pipes-and-cisterns-001",
+    "q": {
+      "en": "Two inlet pipes fill a tank in 6 and 8 minutes, while a waste pipe empties the full tank in 24 minutes. If all three are opened together, in how many minutes will the empty tank be filled?",
+      "as": "দুটা ইনলেট পাইপে এটা টেংক 6 আৰু 8 মিনিটত ভৰ্তি কৰে, আনহাতে এটা বৰ্জ্য পাইপে ভৰ্তি টেংক 24 মিনিটত খালী কৰে। তিনিওটো একেলগে খুলিলে খালী টেংক কিমান মিনিটত ভৰ্তি হ'ব?"
+    },
+    "options": [
+      {
+        "en": "7",
+        "as": "7"
+      },
+      {
+        "en": "8",
+        "as": "8"
+      },
+      {
+        "en": "4",
+        "as": "4"
+      },
+      {
+        "en": "9",
+        "as": "9"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Net rate = 1/6 + 1/8 − 1/24 = 1/4 of the tank per minute, so the tank fills in 4 minutes. Adding all three rates without subtracting the outlet is the trap.",
+      "as": "মুঠ হাৰ = 1/6 + 1/8 − 1/24 = প্ৰতি মিনিটত টেংকৰ 1/4, গতিকে টেংক 4 মিনিটত ভৰ্তি হয়। বৰ্জ্য পাইপৰ হাৰ নবিয়োগ কৰাটো ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-pipes-and-cisterns-002",
+    "q": {
+      "en": "Two inlet pipes fill a tank in 6 and 24 minutes, while a waste pipe empties the full tank in 12 minutes. If all three are opened together, in how many minutes will the empty tank be filled?",
+      "as": "দুটা ইনলেট পাইপে এটা টেংক 6 আৰু 24 মিনিটত ভৰ্তি কৰে, আনহাতে এটা বৰ্জ্য পাইপে ভৰ্তি টেংক 12 মিনিটত খালী কৰে। তিনিওটো একেলগে খুলিলে খালী টেংক কিমান মিনিটত ভৰ্তি হ'ব?"
+    },
+    "options": [
+      {
+        "en": "11",
+        "as": "11"
+      },
+      {
+        "en": "16",
+        "as": "16"
+      },
+      {
+        "en": "13",
+        "as": "13"
+      },
+      {
+        "en": "8",
+        "as": "8"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Net rate = 1/6 + 1/24 − 1/12 = 1/8 of the tank per minute, so the tank fills in 8 minutes. Adding all three rates without subtracting the outlet is the trap.",
+      "as": "মুঠ হাৰ = 1/6 + 1/24 − 1/12 = প্ৰতি মিনিটত টেংকৰ 1/8, গতিকে টেংক 8 মিনিটত ভৰ্তি হয়। বৰ্জ্য পাইপৰ হাৰ নবিয়োগ কৰাটো ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-pipes-and-cisterns-003",
+    "q": {
+      "en": "Two inlet pipes fill a tank in 8 and 24 minutes, while a waste pipe empties the full tank in 15 minutes. If all three are opened together, in how many minutes will the empty tank be filled?",
+      "as": "দুটা ইনলেট পাইপে এটা টেংক 8 আৰু 24 মিনিটত ভৰ্তি কৰে, আনহাতে এটা বৰ্জ্য পাইপে ভৰ্তি টেংক 15 মিনিটত খালী কৰে। তিনিওটো একেলগে খুলিলে খালী টেংক কিমান মিনিটত ভৰ্তি হ'ব?"
+    },
+    "options": [
+      {
+        "en": "10",
+        "as": "10"
+      },
+      {
+        "en": "13",
+        "as": "13"
+      },
+      {
+        "en": "20",
+        "as": "20"
+      },
+      {
+        "en": "15",
+        "as": "15"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Net rate = 1/8 + 1/24 − 1/15 = 1/10 of the tank per minute, so the tank fills in 10 minutes. Adding all three rates without subtracting the outlet is the trap.",
+      "as": "মুঠ হাৰ = 1/8 + 1/24 − 1/15 = প্ৰতি মিনিটত টেংকৰ 1/10, গতিকে টেংক 10 মিনিটত ভৰ্তি হয়। বৰ্জ্য পাইপৰ হাৰ নবিয়োগ কৰাটো ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-pipes-and-cisterns-004",
+    "q": {
+      "en": "Two inlet pipes fill a tank in 9 and 24 minutes, while a waste pipe empties the full tank in 8 minutes. If all three are opened together, in how many minutes will the empty tank be filled?",
+      "as": "দুটা ইনলেট পাইপে এটা টেংক 9 আৰু 24 মিনিটত ভৰ্তি কৰে, আনহাতে এটা বৰ্জ্য পাইপে ভৰ্তি টেংক 8 মিনিটত খালী কৰে। তিনিওটো একেলগে খুলিলে খালী টেংক কিমান মিনিটত ভৰ্তি হ'ব?"
+    },
+    "options": [
+      {
+        "en": "36",
+        "as": "36"
+      },
+      {
+        "en": "41",
+        "as": "41"
+      },
+      {
+        "en": "39",
+        "as": "39"
+      },
+      {
+        "en": "72",
+        "as": "72"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Net rate = 1/9 + 1/24 − 1/8 = 1/36 of the tank per minute, so the tank fills in 36 minutes. Adding all three rates without subtracting the outlet is the trap.",
+      "as": "মুঠ হাৰ = 1/9 + 1/24 − 1/8 = প্ৰতি মিনিটত টেংকৰ 1/36, গতিকে টেংক 36 মিনিটত ভৰ্তি হয়। বৰ্জ্য পাইপৰ হাৰ নবিয়োগ কৰাটো ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-pipes-and-cisterns-005",
+    "q": {
+      "en": "Two inlet pipes fill a tank in 10 and 20 minutes, while a waste pipe empties the full tank in 8 minutes. If all three are opened together, in how many minutes will the empty tank be filled?",
+      "as": "দুটা ইনলেট পাইপে এটা টেংক 10 আৰু 20 মিনিটত ভৰ্তি কৰে, আনহাতে এটা বৰ্জ্য পাইপে ভৰ্তি টেংক 8 মিনিটত খালী কৰে। তিনিওটো একেলগে খুলিলে খালী টেংক কিমান মিনিটত ভৰ্তি হ'ব?"
+    },
+    "options": [
+      {
+        "en": "43",
+        "as": "43"
+      },
+      {
+        "en": "80",
+        "as": "80"
+      },
+      {
+        "en": "45",
+        "as": "45"
+      },
+      {
+        "en": "40",
+        "as": "40"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Net rate = 1/10 + 1/20 − 1/8 = 1/40 of the tank per minute, so the tank fills in 40 minutes. Adding all three rates without subtracting the outlet is the trap.",
+      "as": "মুঠ হাৰ = 1/10 + 1/20 − 1/8 = প্ৰতি মিনিটত টেংকৰ 1/40, গতিকে টেংক 40 মিনিটত ভৰ্তি হয়। বৰ্জ্য পাইপৰ হাৰ নবিয়োগ কৰাটো ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-pipes-and-cisterns-006",
+    "q": {
+      "en": "Two inlet pipes fill a tank in 10 and 30 minutes, while a waste pipe empties the full tank in 12 minutes. If all three are opened together, in how many minutes will the empty tank be filled?",
+      "as": "দুটা ইনলেট পাইপে এটা টেংক 10 আৰু 30 মিনিটত ভৰ্তি কৰে, আনহাতে এটা বৰ্জ্য পাইপে ভৰ্তি টেংক 12 মিনিটত খালী কৰে। তিনিওটো একেলগে খুলিলে খালী টেংক কিমান মিনিটত ভৰ্তি হ'ব?"
+    },
+    "options": [
+      {
+        "en": "25",
+        "as": "25"
+      },
+      {
+        "en": "40",
+        "as": "40"
+      },
+      {
+        "en": "23",
+        "as": "23"
+      },
+      {
+        "en": "20",
+        "as": "20"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Net rate = 1/10 + 1/30 − 1/12 = 1/20 of the tank per minute, so the tank fills in 20 minutes. Adding all three rates without subtracting the outlet is the trap.",
+      "as": "মুঠ হাৰ = 1/10 + 1/30 − 1/12 = প্ৰতি মিনিটত টেংকৰ 1/20, গতিকে টেংক 20 মিনিটত ভৰ্তি হয়। বৰ্জ্য পাইপৰ হাৰ নবিয়োগ কৰাটো ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-pipes-and-cisterns-007",
+    "q": {
+      "en": "Two inlet pipes fill a tank in 12 and 16 minutes, while a waste pipe empties the full tank in 8 minutes. If all three are opened together, in how many minutes will the empty tank be filled?",
+      "as": "দুটা ইনলেট পাইপে এটা টেংক 12 আৰু 16 মিনিটত ভৰ্তি কৰে, আনহাতে এটা বৰ্জ্য পাইপে ভৰ্তি টেংক 8 মিনিটত খালী কৰে। তিনিওটো একেলগে খুলিলে খালী টেংক কিমান মিনিটত ভৰ্তি হ'ব?"
+    },
+    "options": [
+      {
+        "en": "51",
+        "as": "51"
+      },
+      {
+        "en": "53",
+        "as": "53"
+      },
+      {
+        "en": "48",
+        "as": "48"
+      },
+      {
+        "en": "96",
+        "as": "96"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Net rate = 1/12 + 1/16 − 1/8 = 1/48 of the tank per minute, so the tank fills in 48 minutes. Adding all three rates without subtracting the outlet is the trap.",
+      "as": "মুঠ হাৰ = 1/12 + 1/16 − 1/8 = প্ৰতি মিনিটত টেংকৰ 1/48, গতিকে টেংক 48 মিনিটত ভৰ্তি হয়। বৰ্জ্য পাইপৰ হাৰ নবিয়োগ কৰাটো ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-pipes-and-cisterns-008",
+    "q": {
+      "en": "Two inlet pipes fill a tank in 12 and 20 minutes, while a waste pipe empties the full tank in 30 minutes. If all three are opened together, in how many minutes will the empty tank be filled?",
+      "as": "দুটা ইনলেট পাইপে এটা টেংক 12 আৰু 20 মিনিটত ভৰ্তি কৰে, আনহাতে এটা বৰ্জ্য পাইপে ভৰ্তি টেংক 30 মিনিটত খালী কৰে। তিনিওটো একেলগে খুলিলে খালী টেংক কিমান মিনিটত ভৰ্তি হ'ব?"
+    },
+    "options": [
+      {
+        "en": "10",
+        "as": "10"
+      },
+      {
+        "en": "15",
+        "as": "15"
+      },
+      {
+        "en": "13",
+        "as": "13"
+      },
+      {
+        "en": "20",
+        "as": "20"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Net rate = 1/12 + 1/20 − 1/30 = 1/10 of the tank per minute, so the tank fills in 10 minutes. Adding all three rates without subtracting the outlet is the trap.",
+      "as": "মুঠ হাৰ = 1/12 + 1/20 − 1/30 = প্ৰতি মিনিটত টেংকৰ 1/10, গতিকে টেংক 10 মিনিটত ভৰ্তি হয়। বৰ্জ্য পাইপৰ হাৰ নবিয়োগ কৰাটো ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-pipes-and-cisterns-009",
+    "q": {
+      "en": "Two inlet pipes fill a tank in 12 and 30 minutes, while a waste pipe empties the full tank in 10 minutes. If all three are opened together, in how many minutes will the empty tank be filled?",
+      "as": "দুটা ইনলেট পাইপে এটা টেংক 12 আৰু 30 মিনিটত ভৰ্তি কৰে, আনহাতে এটা বৰ্জ্য পাইপে ভৰ্তি টেংক 10 মিনিটত খালী কৰে। তিনিওটো একেলগে খুলিলে খালী টেংক কিমান মিনিটত ভৰ্তি হ'ব?"
+    },
+    "options": [
+      {
+        "en": "65",
+        "as": "65"
+      },
+      {
+        "en": "60",
+        "as": "60"
+      },
+      {
+        "en": "63",
+        "as": "63"
+      },
+      {
+        "en": "120",
+        "as": "120"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Net rate = 1/12 + 1/30 − 1/10 = 1/60 of the tank per minute, so the tank fills in 60 minutes. Adding all three rates without subtracting the outlet is the trap.",
+      "as": "মুঠ হাৰ = 1/12 + 1/30 − 1/10 = প্ৰতি মিনিটত টেংকৰ 1/60, গতিকে টেংক 60 মিনিটত ভৰ্তি হয়। বৰ্জ্য পাইপৰ হাৰ নবিয়োগ কৰাটো ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-pipes-and-cisterns-010",
+    "q": {
+      "en": "Two inlet pipes fill a tank in 14 and 21 minutes, while a waste pipe empties the full tank in 28 minutes. If all three are opened together, in how many minutes will the empty tank be filled?",
+      "as": "দুটা ইনলেট পাইপে এটা টেংক 14 আৰু 21 মিনিটত ভৰ্তি কৰে, আনহাতে এটা বৰ্জ্য পাইপে ভৰ্তি টেংক 28 মিনিটত খালী কৰে। তিনিওটো একেলগে খুলিলে খালী টেংক কিমান মিনিটত ভৰ্তি হ'ব?"
+    },
+    "options": [
+      {
+        "en": "17",
+        "as": "17"
+      },
+      {
+        "en": "12",
+        "as": "12"
+      },
+      {
+        "en": "24",
+        "as": "24"
+      },
+      {
+        "en": "15",
+        "as": "15"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Net rate = 1/14 + 1/21 − 1/28 = 1/12 of the tank per minute, so the tank fills in 12 minutes. Adding all three rates without subtracting the outlet is the trap.",
+      "as": "মুঠ হাৰ = 1/14 + 1/21 − 1/28 = প্ৰতি মিনিটত টেংকৰ 1/12, গতিকে টেংক 12 মিনিটত ভৰ্তি হয়। বৰ্জ্য পাইপৰ হাৰ নবিয়োগ কৰাটো ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-pipes-and-cisterns-011",
+    "q": {
+      "en": "Two inlet pipes fill a tank in 15 and 21 minutes, while a waste pipe empties the full tank in 10 minutes. If all three are opened together, in how many minutes will the empty tank be filled?",
+      "as": "দুটা ইনলেট পাইপে এটা টেংক 15 আৰু 21 মিনিটত ভৰ্তি কৰে, আনহাতে এটা বৰ্জ্য পাইপে ভৰ্তি টেংক 10 মিনিটত খালী কৰে। তিনিওটো একেলগে খুলিলে খালী টেংক কিমান মিনিটত ভৰ্তি হ'ব?"
+    },
+    "options": [
+      {
+        "en": "140",
+        "as": "140"
+      },
+      {
+        "en": "70",
+        "as": "70"
+      },
+      {
+        "en": "73",
+        "as": "73"
+      },
+      {
+        "en": "75",
+        "as": "75"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Net rate = 1/15 + 1/21 − 1/10 = 1/70 of the tank per minute, so the tank fills in 70 minutes. Adding all three rates without subtracting the outlet is the trap.",
+      "as": "মুঠ হাৰ = 1/15 + 1/21 − 1/10 = প্ৰতি মিনিটত টেংকৰ 1/70, গতিকে টেংক 70 মিনিটত ভৰ্তি হয়। বৰ্জ্য পাইপৰ হাৰ নবিয়োগ কৰাটো ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-pipes-and-cisterns-012",
+    "q": {
+      "en": "Two inlet pipes fill a tank in 15 and 30 minutes, while a waste pipe empties the full tank in 35 minutes. If all three are opened together, in how many minutes will the empty tank be filled?",
+      "as": "দুটা ইনলেট পাইপে এটা টেংক 15 আৰু 30 মিনিটত ভৰ্তি কৰে, আনহাতে এটা বৰ্জ্য পাইপে ভৰ্তি টেংক 35 মিনিটত খালী কৰে। তিনিওটো একেলগে খুলিলে খালী টেংক কিমান মিনিটত ভৰ্তি হ'ব?"
+    },
+    "options": [
+      {
+        "en": "19",
+        "as": "19"
+      },
+      {
+        "en": "14",
+        "as": "14"
+      },
+      {
+        "en": "28",
+        "as": "28"
+      },
+      {
+        "en": "17",
+        "as": "17"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Net rate = 1/15 + 1/30 − 1/35 = 1/14 of the tank per minute, so the tank fills in 14 minutes. Adding all three rates without subtracting the outlet is the trap.",
+      "as": "মুঠ হাৰ = 1/15 + 1/30 − 1/35 = প্ৰতি মিনিটত টেংকৰ 1/14, গতিকে টেংক 14 মিনিটত ভৰ্তি হয়। বৰ্জ্য পাইপৰ হাৰ নবিয়োগ কৰাটো ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-pipes-and-cisterns-013",
+    "q": {
+      "en": "Two inlet pipes fill a tank in 18 and 27 minutes, while a waste pipe empties the full tank in 12 minutes. If all three are opened together, in how many minutes will the empty tank be filled?",
+      "as": "দুটা ইনলেট পাইপে এটা টেংক 18 আৰু 27 মিনিটত ভৰ্তি কৰে, আনহাতে এটা বৰ্জ্য পাইপে ভৰ্তি টেংক 12 মিনিটত খালী কৰে। তিনিওটো একেলগে খুলিলে খালী টেংক কিমান মিনিটত ভৰ্তি হ'ব?"
+    },
+    "options": [
+      {
+        "en": "216",
+        "as": "216"
+      },
+      {
+        "en": "108",
+        "as": "108"
+      },
+      {
+        "en": "113",
+        "as": "113"
+      },
+      {
+        "en": "111",
+        "as": "111"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Net rate = 1/18 + 1/27 − 1/12 = 1/108 of the tank per minute, so the tank fills in 108 minutes. Adding all three rates without subtracting the outlet is the trap.",
+      "as": "মুঠ হাৰ = 1/18 + 1/27 − 1/12 = প্ৰতি মিনিটত টেংকৰ 1/108, গতিকে টেংক 108 মিনিটত ভৰ্তি হয়। বৰ্জ্য পাইপৰ হাৰ নবিয়োগ কৰাটো ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-pipes-and-cisterns-014",
+    "q": {
+      "en": "Two inlet pipes fill a tank in 20 and 30 minutes, while a waste pipe empties the full tank in 14 minutes. If all three are opened together, in how many minutes will the empty tank be filled?",
+      "as": "দুটা ইনলেট পাইপে এটা টেংক 20 আৰু 30 মিনিটত ভৰ্তি কৰে, আনহাতে এটা বৰ্জ্য পাইপে ভৰ্তি টেংক 14 মিনিটত খালী কৰে। তিনিওটো একেলগে খুলিলে খালী টেংক কিমান মিনিটত ভৰ্তি হ'ব?"
+    },
+    "options": [
+      {
+        "en": "87",
+        "as": "87"
+      },
+      {
+        "en": "89",
+        "as": "89"
+      },
+      {
+        "en": "168",
+        "as": "168"
+      },
+      {
+        "en": "84",
+        "as": "84"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Net rate = 1/20 + 1/30 − 1/14 = 1/84 of the tank per minute, so the tank fills in 84 minutes. Adding all three rates without subtracting the outlet is the trap.",
+      "as": "মুঠ হাৰ = 1/20 + 1/30 − 1/14 = প্ৰতি মিনিটত টেংকৰ 1/84, গতিকে টেংক 84 মিনিটত ভৰ্তি হয়। বৰ্জ্য পাইপৰ হাৰ নবিয়োগ কৰাটো ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-pipes-and-cisterns-015",
+    "q": {
+      "en": "Two inlet pipes fill a tank in 21 and 24 minutes, while a waste pipe empties the full tank in 14 minutes. If all three are opened together, in how many minutes will the empty tank be filled?",
+      "as": "দুটা ইনলেট পাইপে এটা টেংক 21 আৰু 24 মিনিটত ভৰ্তি কৰে, আনহাতে এটা বৰ্জ্য পাইপে ভৰ্তি টেংক 14 মিনিটত খালী কৰে। তিনিওটো একেলগে খুলিলে খালী টেংক কিমান মিনিটত ভৰ্তি হ'ব?"
+    },
+    "options": [
+      {
+        "en": "56",
+        "as": "56"
+      },
+      {
+        "en": "112",
+        "as": "112"
+      },
+      {
+        "en": "61",
+        "as": "61"
+      },
+      {
+        "en": "59",
+        "as": "59"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Net rate = 1/21 + 1/24 − 1/14 = 1/56 of the tank per minute, so the tank fills in 56 minutes. Adding all three rates without subtracting the outlet is the trap.",
+      "as": "মুঠ হাৰ = 1/21 + 1/24 − 1/14 = প্ৰতি মিনিটত টেংকৰ 1/56, গতিকে টেংক 56 মিনিটত ভৰ্তি হয়। বৰ্জ্য পাইপৰ হাৰ নবিয়োগ কৰাটো ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-speed-distance-time-001",
+    "q": {
+      "en": "A car covers the first half of a journey at 30 km/h and the second half at 60 km/h. Its average speed for the whole journey is:",
+      "as": "এখন গাড়ীয়ে যাত্ৰাৰ প্ৰথম আধা 30 km/h আৰু দ্বিতীয় আধা 60 km/h বেগেৰে যায়। সমগ্ৰ যাত্ৰাৰ গড় বেগ:"
+    },
+    "options": [
+      {
+        "en": "45",
+        "as": "45"
+      },
+      {
+        "en": "40",
+        "as": "40"
+      },
+      {
+        "en": "80",
+        "as": "80"
+      },
+      {
+        "en": "90",
+        "as": "90"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "For equal distances the average speed is the harmonic mean, 2uv/(u+v) = 2 × 30 × 60 ÷ (30 + 60) = 40 km/h. The arithmetic mean 45 km/h is the trap.",
+      "as": "সমান দূৰত্বৰ বাবে গড় বেগ হাৰমনিক মিন, 2uv/(u+v) = 2 × 30 × 60 ÷ (30 + 60) = 40 km/h। সাধাৰণ মিন 45 km/h ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-speed-distance-time-002",
+    "q": {
+      "en": "A car covers the first half of a journey at 40 km/h and the second half at 60 km/h. Its average speed for the whole journey is:",
+      "as": "এখন গাড়ীয়ে যাত্ৰাৰ প্ৰথম আধা 40 km/h আৰু দ্বিতীয় আধা 60 km/h বেগেৰে যায়। সমগ্ৰ যাত্ৰাৰ গড় বেগ:"
+    },
+    "options": [
+      {
+        "en": "96",
+        "as": "96"
+      },
+      {
+        "en": "48",
+        "as": "48"
+      },
+      {
+        "en": "100",
+        "as": "100"
+      },
+      {
+        "en": "50",
+        "as": "50"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "For equal distances the average speed is the harmonic mean, 2uv/(u+v) = 2 × 40 × 60 ÷ (40 + 60) = 48 km/h. The arithmetic mean 50 km/h is the trap.",
+      "as": "সমান দূৰত্বৰ বাবে গড় বেগ হাৰমনিক মিন, 2uv/(u+v) = 2 × 40 × 60 ÷ (40 + 60) = 48 km/h। সাধাৰণ মিন 50 km/h ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-speed-distance-time-003",
+    "q": {
+      "en": "A car covers the first half of a journey at 20 km/h and the second half at 30 km/h. Its average speed for the whole journey is:",
+      "as": "এখন গাড়ীয়ে যাত্ৰাৰ প্ৰথম আধা 20 km/h আৰু দ্বিতীয় আধা 30 km/h বেগেৰে যায়। সমগ্ৰ যাত্ৰাৰ গড় বেগ:"
+    },
+    "options": [
+      {
+        "en": "25",
+        "as": "25"
+      },
+      {
+        "en": "24",
+        "as": "24"
+      },
+      {
+        "en": "48",
+        "as": "48"
+      },
+      {
+        "en": "50",
+        "as": "50"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "For equal distances the average speed is the harmonic mean, 2uv/(u+v) = 2 × 20 × 30 ÷ (20 + 30) = 24 km/h. The arithmetic mean 25 km/h is the trap.",
+      "as": "সমান দূৰত্বৰ বাবে গড় বেগ হাৰমনিক মিন, 2uv/(u+v) = 2 × 20 × 30 ÷ (20 + 30) = 24 km/h। সাধাৰণ মিন 25 km/h ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-speed-distance-time-004",
+    "q": {
+      "en": "A car covers the first half of a journey at 45 km/h and the second half at 90 km/h. Its average speed for the whole journey is:",
+      "as": "এখন গাড়ীয়ে যাত্ৰাৰ প্ৰথম আধা 45 km/h আৰু দ্বিতীয় আধা 90 km/h বেগেৰে যায়। সমগ্ৰ যাত্ৰাৰ গড় বেগ:"
+    },
+    "options": [
+      {
+        "en": "67.5",
+        "as": "67.5"
+      },
+      {
+        "en": "60",
+        "as": "60"
+      },
+      {
+        "en": "135",
+        "as": "135"
+      },
+      {
+        "en": "120",
+        "as": "120"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "For equal distances the average speed is the harmonic mean, 2uv/(u+v) = 2 × 45 × 90 ÷ (45 + 90) = 60 km/h. The arithmetic mean 67.5 km/h is the trap.",
+      "as": "সমান দূৰত্বৰ বাবে গড় বেগ হাৰমনিক মিন, 2uv/(u+v) = 2 × 45 × 90 ÷ (45 + 90) = 60 km/h। সাধাৰণ মিন 67.5 km/h ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-speed-distance-time-005",
+    "q": {
+      "en": "A car covers the first half of a journey at 24 km/h and the second half at 36 km/h. Its average speed for the whole journey is:",
+      "as": "এখন গাড়ীয়ে যাত্ৰাৰ প্ৰথম আধা 24 km/h আৰু দ্বিতীয় আধা 36 km/h বেগেৰে যায়। সমগ্ৰ যাত্ৰাৰ গড় বেগ:"
+    },
+    "options": [
+      {
+        "en": "57.6",
+        "as": "57.6"
+      },
+      {
+        "en": "60",
+        "as": "60"
+      },
+      {
+        "en": "30",
+        "as": "30"
+      },
+      {
+        "en": "28.8",
+        "as": "28.8"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "For equal distances the average speed is the harmonic mean, 2uv/(u+v) = 2 × 24 × 36 ÷ (24 + 36) = 28.8 km/h. The arithmetic mean 30 km/h is the trap.",
+      "as": "সমান দূৰত্বৰ বাবে গড় বেগ হাৰমনিক মিন, 2uv/(u+v) = 2 × 24 × 36 ÷ (24 + 36) = 28.8 km/h। সাধাৰণ মিন 30 km/h ভুল উত্তৰ।"
+    }
+  },
+  {
+    "id": "hard-math-speed-distance-time-011",
+    "q": {
+      "en": "A train 180 m long is running at 54 km/h. How many seconds will it take to cross a platform 120 m long?",
+      "as": "180 মিটাৰ দীঘল এখন ৰে'লগাড়ী 54 km/h বেগেৰে গৈ আছে। 120 মিটাৰ দীঘল প্লেটফৰ্ম পাৰ হ'বলৈ কিমান ছেকেণ্ড লাগিব?"
+    },
+    "options": [
+      {
+        "en": "40",
+        "as": "40"
+      },
+      {
+        "en": "10",
+        "as": "10"
+      },
+      {
+        "en": "20",
+        "as": "20"
+      },
+      {
+        "en": "12",
+        "as": "12"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Distance to cover = train + platform = 180 + 120 = 300 m. Speed = 54 × 5/18 = 15 m/s, so time = 300 ÷ 15 = 20 seconds. Using only the train length is the trap.",
+      "as": "পাৰ হ'বলগীয়া দূৰত্ব = ৰে'ল + প্লেটফৰ্ম = 180 + 120 = 300 মিটাৰ। বেগ = 54 × 5/18 = 15 m/s, গতিকে সময় = 300 ÷ 15 = 20 ছেকেণ্ড। কেৱল ৰে'লৰ দৈৰ্ঘ্য লোৱাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-speed-distance-time-012",
+    "q": {
+      "en": "A train 240 m long is running at 72 km/h. How many seconds will it take to cross a platform 160 m long?",
+      "as": "240 মিটাৰ দীঘল এখন ৰে'লগাড়ী 72 km/h বেগেৰে গৈ আছে। 160 মিটাৰ দীঘল প্লেটফৰ্ম পাৰ হ'বলৈ কিমান ছেকেণ্ড লাগিব?"
+    },
+    "options": [
+      {
+        "en": "20",
+        "as": "20"
+      },
+      {
+        "en": "40",
+        "as": "40"
+      },
+      {
+        "en": "12",
+        "as": "12"
+      },
+      {
+        "en": "10",
+        "as": "10"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Distance to cover = train + platform = 240 + 160 = 400 m. Speed = 72 × 5/18 = 20 m/s, so time = 400 ÷ 20 = 20 seconds. Using only the train length is the trap.",
+      "as": "পাৰ হ'বলগীয়া দূৰত্ব = ৰে'ল + প্লেটফৰ্ম = 240 + 160 = 400 মিটাৰ। বেগ = 72 × 5/18 = 20 m/s, গতিকে সময় = 400 ÷ 20 = 20 ছেকেণ্ড। কেৱল ৰে'লৰ দৈৰ্ঘ্য লোৱাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-speed-distance-time-013",
+    "q": {
+      "en": "A train 150 m long is running at 60 km/h. How many seconds will it take to cross a platform 250 m long?",
+      "as": "150 মিটাৰ দীঘল এখন ৰে'লগাড়ী 60 km/h বেগেৰে গৈ আছে। 250 মিটাৰ দীঘল প্লেটফৰ্ম পাৰ হ'বলৈ কিমান ছেকেণ্ড লাগিব?"
+    },
+    "options": [
+      {
+        "en": "24",
+        "as": "24"
+      },
+      {
+        "en": "12",
+        "as": "12"
+      },
+      {
+        "en": "9",
+        "as": "9"
+      },
+      {
+        "en": "48",
+        "as": "48"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Distance to cover = train + platform = 150 + 250 = 400 m. Speed = 60 × 5/18 = 16.67 m/s, so time = 400 ÷ 16.67 = 24 seconds. Using only the train length is the trap.",
+      "as": "পাৰ হ'বলগীয়া দূৰত্ব = ৰে'ল + প্লেটফৰ্ম = 150 + 250 = 400 মিটাৰ। বেগ = 60 × 5/18 = 16.67 m/s, গতিকে সময় = 400 ÷ 16.67 = 24 ছেকেণ্ড। কেৱল ৰে'লৰ দৈৰ্ঘ্য লোৱাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-speed-distance-time-014",
+    "q": {
+      "en": "A train 300 m long is running at 90 km/h. How many seconds will it take to cross a platform 200 m long?",
+      "as": "300 মিটাৰ দীঘল এখন ৰে'লগাড়ী 90 km/h বেগেৰে গৈ আছে। 200 মিটাৰ দীঘল প্লেটফৰ্ম পাৰ হ'বলৈ কিমান ছেকেণ্ড লাগিব?"
+    },
+    "options": [
+      {
+        "en": "12",
+        "as": "12"
+      },
+      {
+        "en": "40",
+        "as": "40"
+      },
+      {
+        "en": "10",
+        "as": "10"
+      },
+      {
+        "en": "20",
+        "as": "20"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Distance to cover = train + platform = 300 + 200 = 500 m. Speed = 90 × 5/18 = 25 m/s, so time = 500 ÷ 25 = 20 seconds. Using only the train length is the trap.",
+      "as": "পাৰ হ'বলগীয়া দূৰত্ব = ৰে'ল + প্লেটফৰ্ম = 300 + 200 = 500 মিটাৰ। বেগ = 90 × 5/18 = 25 m/s, গতিকে সময় = 500 ÷ 25 = 20 ছেকেণ্ড। কেৱল ৰে'লৰ দৈৰ্ঘ্য লোৱাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-speed-distance-time-015",
+    "q": {
+      "en": "A train 120 m long is running at 36 km/h. How many seconds will it take to cross a platform 180 m long?",
+      "as": "120 মিটাৰ দীঘল এখন ৰে'লগাড়ী 36 km/h বেগেৰে গৈ আছে। 180 মিটাৰ দীঘল প্লেটফৰ্ম পাৰ হ'বলৈ কিমান ছেকেণ্ড লাগিব?"
+    },
+    "options": [
+      {
+        "en": "60",
+        "as": "60"
+      },
+      {
+        "en": "30",
+        "as": "30"
+      },
+      {
+        "en": "15",
+        "as": "15"
+      },
+      {
+        "en": "12",
+        "as": "12"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Distance to cover = train + platform = 120 + 180 = 300 m. Speed = 36 × 5/18 = 10 m/s, so time = 300 ÷ 10 = 30 seconds. Using only the train length is the trap.",
+      "as": "পাৰ হ'বলগীয়া দূৰত্ব = ৰে'ল + প্লেটফৰ্ম = 120 + 180 = 300 মিটাৰ। বেগ = 36 × 5/18 = 10 m/s, গতিকে সময় = 300 ÷ 10 = 30 ছেকেণ্ড। কেৱল ৰে'লৰ দৈৰ্ঘ্য লোৱাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-speed-distance-time-016",
+    "q": {
+      "en": "The units sold by a shop in five months are: 120, 150, 90, 180, 160. The largest figure is what percentage of the total?",
+      "as": "units sold by a shop in five months: 120, 150, 90, 180, 160। আটাইতকৈ ডাঙৰ সংখ্যাটো মুঠৰ কিমান শতাংশ?"
+    },
+    "options": [
+      {
+        "en": "25.71",
+        "as": "25.71"
+      },
+      {
+        "en": "3600",
+        "as": "3600"
+      },
+      {
+        "en": "74.29",
+        "as": "74.29"
+      },
+      {
+        "en": "12.86",
+        "as": "12.86"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Total = 700 and the largest figure = 180, so the required percentage is 180 × 100 ÷ 700 = 25.71%. Dividing by the number of items instead of the total is the trap.",
+      "as": "মুঠ = 700 আৰু আটাইতকৈ ডাঙৰ সংখ্যা = 180, গতিকে নিৰ্ণেয় শতাংশ = 180 × 100 ÷ 700 = 25.71%. মুঠৰ সলনি সংখ্যাৰ সংখ্যাৰে হৰণ কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-speed-distance-time-017",
+    "q": {
+      "en": "The runs scored in five innings are: 45, 60, 30, 75, 90. The largest figure is what percentage of the total?",
+      "as": "runs scored in five innings: 45, 60, 30, 75, 90। আটাইতকৈ ডাঙৰ সংখ্যাটো মুঠৰ কিমান শতাংশ?"
+    },
+    "options": [
+      {
+        "en": "1800",
+        "as": "1800"
+      },
+      {
+        "en": "70",
+        "as": "70"
+      },
+      {
+        "en": "30",
+        "as": "30"
+      },
+      {
+        "en": "15",
+        "as": "15"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Total = 300 and the largest figure = 90, so the required percentage is 90 × 100 ÷ 300 = 30%. Dividing by the number of items instead of the total is the trap.",
+      "as": "মুঠ = 300 আৰু আটাইতকৈ ডাঙৰ সংখ্যা = 90, গতিকে নিৰ্ণেয় শতাংশ = 90 × 100 ÷ 300 = 30%. মুঠৰ সলনি সংখ্যাৰ সংখ্যাৰে হৰণ কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-speed-distance-time-018",
+    "q": {
+      "en": "The students in five sections are: 40, 48, 32, 56, 64. The largest figure is what percentage of the total?",
+      "as": "students in five sections: 40, 48, 32, 56, 64। আটাইতকৈ ডাঙৰ সংখ্যাটো মুঠৰ কিমান শতাংশ?"
+    },
+    "options": [
+      {
+        "en": "13.33",
+        "as": "13.33"
+      },
+      {
+        "en": "73.33",
+        "as": "73.33"
+      },
+      {
+        "en": "26.67",
+        "as": "26.67"
+      },
+      {
+        "en": "1280",
+        "as": "1280"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Total = 240 and the largest figure = 64, so the required percentage is 64 × 100 ÷ 240 = 26.67%. Dividing by the number of items instead of the total is the trap.",
+      "as": "মুঠ = 240 আৰু আটাইতকৈ ডাঙৰ সংখ্যা = 64, গতিকে নিৰ্ণেয় শতাংশ = 64 × 100 ÷ 240 = 26.67%. মুঠৰ সলনি সংখ্যাৰ সংখ্যাৰে হৰণ কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-speed-distance-time-019",
+    "q": {
+      "en": "The books issued on five days are: 25, 35, 20, 40, 30. The largest figure is what percentage of the total?",
+      "as": "books issued on five days: 25, 35, 20, 40, 30। আটাইতকৈ ডাঙৰ সংখ্যাটো মুঠৰ কিমান শতাংশ?"
+    },
+    "options": [
+      {
+        "en": "13.33",
+        "as": "13.33"
+      },
+      {
+        "en": "800",
+        "as": "800"
+      },
+      {
+        "en": "73.33",
+        "as": "73.33"
+      },
+      {
+        "en": "26.67",
+        "as": "26.67"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Total = 150 and the largest figure = 40, so the required percentage is 40 × 100 ÷ 150 = 26.67%. Dividing by the number of items instead of the total is the trap.",
+      "as": "মুঠ = 150 আৰু আটাইতকৈ ডাঙৰ সংখ্যা = 40, গতিকে নিৰ্ণেয় শতাংশ = 40 × 100 ÷ 150 = 26.67%. মুঠৰ সলনি সংখ্যাৰ সংখ্যাৰে হৰণ কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-speed-distance-time-020",
+    "q": {
+      "en": "The cars produced in five weeks are: 300, 450, 250, 500, 400. The largest figure is what percentage of the total?",
+      "as": "cars produced in five weeks: 300, 450, 250, 500, 400। আটাইতকৈ ডাঙৰ সংখ্যাটো মুঠৰ কিমান শতাংশ?"
+    },
+    "options": [
+      {
+        "en": "73.68",
+        "as": "73.68"
+      },
+      {
+        "en": "26.32",
+        "as": "26.32"
+      },
+      {
+        "en": "10000",
+        "as": "10000"
+      },
+      {
+        "en": "13.16",
+        "as": "13.16"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Total = 1900 and the largest figure = 500, so the required percentage is 500 × 100 ÷ 1900 = 26.32%. Dividing by the number of items instead of the total is the trap.",
+      "as": "মুঠ = 1900 আৰু আটাইতকৈ ডাঙৰ সংখ্যা = 500, গতিকে নিৰ্ণেয় শতাংশ = 500 × 100 ÷ 1900 = 26.32%. মুঠৰ সলনি সংখ্যাৰ সংখ্যাৰে হৰণ কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-boats-and-streams-001",
+    "q": {
+      "en": "A boat covers 45 km downstream and returns to the starting point in 8 hours. If the speed of the stream is 3 km/h, the speed of the boat in still water is:",
+      "as": "এখন নাৱে 45 km সোঁতৰ দিশত গৈ উভতি আহি মুঠ 8 ঘণ্টা লয়। সোঁতৰ বেগ 3 km/h হ'লে স্থিৰ পানীত নাৱৰ বেগ:"
+    },
+    "options": [
+      {
+        "en": "24",
+        "as": "24"
+      },
+      {
+        "en": "12",
+        "as": "12"
+      },
+      {
+        "en": "15",
+        "as": "15"
+      },
+      {
+        "en": "9",
+        "as": "9"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Downstream time = 45/(b + 3) and upstream time = 45/(b − 3); their sum is 8. Solving gives b = 12 km/h. Taking the stream speed as the boat speed, or ignoring the return trip, is the trap.",
+      "as": "সোঁতৰ দিশত সময় = 45/(b + 3) আৰু বিপৰীত দিশত 45/(b − 3); যোগফল 8। সমাধান কৰিলে b = 12 km/h পোৱা যায়। সোঁতৰ বেগক নাৱৰ বেগ ধৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-boats-and-streams-002",
+    "q": {
+      "en": "A boat covers 60 km downstream and returns to the starting point in 9 hours. If the speed of the stream is 5 km/h, the speed of the boat in still water is:",
+      "as": "এখন নাৱে 60 km সোঁতৰ দিশত গৈ উভতি আহি মুঠ 9 ঘণ্টা লয়। সোঁতৰ বেগ 5 km/h হ'লে স্থিৰ পানীত নাৱৰ বেগ:"
+    },
+    "options": [
+      {
+        "en": "30",
+        "as": "30"
+      },
+      {
+        "en": "10",
+        "as": "10"
+      },
+      {
+        "en": "15",
+        "as": "15"
+      },
+      {
+        "en": "20",
+        "as": "20"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Downstream time = 60/(b + 5) and upstream time = 60/(b − 5); their sum is 9. Solving gives b = 15 km/h. Taking the stream speed as the boat speed, or ignoring the return trip, is the trap.",
+      "as": "সোঁতৰ দিশত সময় = 60/(b + 5) আৰু বিপৰীত দিশত 60/(b − 5); যোগফল 9। সমাধান কৰিলে b = 15 km/h পোৱা যায়। সোঁতৰ বেগক নাৱৰ বেগ ধৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-boats-and-streams-003",
+    "q": {
+      "en": "A boat covers 36 km downstream and returns to the starting point in 7.5 hours. If the speed of the stream is 2 km/h, the speed of the boat in still water is:",
+      "as": "এখন নাৱে 36 km সোঁতৰ দিশত গৈ উভতি আহি মুঠ 7.5 ঘণ্টা লয়। সোঁতৰ বেগ 2 km/h হ'লে স্থিৰ পানীত নাৱৰ বেগ:"
+    },
+    "options": [
+      {
+        "en": "8",
+        "as": "8"
+      },
+      {
+        "en": "20",
+        "as": "20"
+      },
+      {
+        "en": "12",
+        "as": "12"
+      },
+      {
+        "en": "10",
+        "as": "10"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Downstream time = 36/(b + 2) and upstream time = 36/(b − 2); their sum is 7.5. Solving gives b = 10 km/h. Taking the stream speed as the boat speed, or ignoring the return trip, is the trap.",
+      "as": "সোঁতৰ দিশত সময় = 36/(b + 2) আৰু বিপৰীত দিশত 36/(b − 2); যোগফল 7.5। সমাধান কৰিলে b = 10 km/h পোৱা যায়। সোঁতৰ বেগক নাৱৰ বেগ ধৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-boats-and-streams-004",
+    "q": {
+      "en": "A boat covers 72 km downstream and returns to the starting point in 9 hours. If the speed of the stream is 6 km/h, the speed of the boat in still water is:",
+      "as": "এখন নাৱে 72 km সোঁতৰ দিশত গৈ উভতি আহি মুঠ 9 ঘণ্টা লয়। সোঁতৰ বেগ 6 km/h হ'লে স্থিৰ পানীত নাৱৰ বেগ:"
+    },
+    "options": [
+      {
+        "en": "36",
+        "as": "36"
+      },
+      {
+        "en": "12",
+        "as": "12"
+      },
+      {
+        "en": "18",
+        "as": "18"
+      },
+      {
+        "en": "24",
+        "as": "24"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Downstream time = 72/(b + 6) and upstream time = 72/(b − 6); their sum is 9. Solving gives b = 18 km/h. Taking the stream speed as the boat speed, or ignoring the return trip, is the trap.",
+      "as": "সোঁতৰ দিশত সময় = 72/(b + 6) আৰু বিপৰীত দিশত 72/(b − 6); যোগফল 9। সমাধান কৰিলে b = 18 km/h পোৱা যায়। সোঁতৰ বেগক নাৱৰ বেগ ধৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-boats-and-streams-005",
+    "q": {
+      "en": "A boat covers 96 km downstream and returns to the starting point in 10 hours. If the speed of the stream is 4 km/h, the speed of the boat in still water is:",
+      "as": "এখন নাৱে 96 km সোঁতৰ দিশত গৈ উভতি আহি মুঠ 10 ঘণ্টা লয়। সোঁতৰ বেগ 4 km/h হ'লে স্থিৰ পানীত নাৱৰ বেগ:"
+    },
+    "options": [
+      {
+        "en": "16",
+        "as": "16"
+      },
+      {
+        "en": "40",
+        "as": "40"
+      },
+      {
+        "en": "24",
+        "as": "24"
+      },
+      {
+        "en": "20",
+        "as": "20"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Downstream time = 96/(b + 4) and upstream time = 96/(b − 4); their sum is 10. Solving gives b = 20 km/h. Taking the stream speed as the boat speed, or ignoring the return trip, is the trap.",
+      "as": "সোঁতৰ দিশত সময় = 96/(b + 4) আৰু বিপৰীত দিশত 96/(b − 4); যোগফল 10। সমাধান কৰিলে b = 20 km/h পোৱা যায়। সোঁতৰ বেগক নাৱৰ বেগ ধৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-boats-and-streams-006",
+    "q": {
+      "en": "A boat covers 48 km downstream and returns to the starting point in 7 hours. If the speed of the stream is 2 km/h, the speed of the boat in still water is:",
+      "as": "এখন নাৱে 48 km সোঁতৰ দিশত গৈ উভতি আহি মুঠ 7 ঘণ্টা লয়। সোঁতৰ বেগ 2 km/h হ'লে স্থিৰ পানীত নাৱৰ বেগ:"
+    },
+    "options": [
+      {
+        "en": "28",
+        "as": "28"
+      },
+      {
+        "en": "16",
+        "as": "16"
+      },
+      {
+        "en": "14",
+        "as": "14"
+      },
+      {
+        "en": "12",
+        "as": "12"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Downstream time = 48/(b + 2) and upstream time = 48/(b − 2); their sum is 7. Solving gives b = 14 km/h. Taking the stream speed as the boat speed, or ignoring the return trip, is the trap.",
+      "as": "সোঁতৰ দিশত সময় = 48/(b + 2) আৰু বিপৰীত দিশত 48/(b − 2); যোগফল 7। সমাধান কৰিলে b = 14 km/h পোৱা যায়। সোঁতৰ বেগক নাৱৰ বেগ ধৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-boats-and-streams-007",
+    "q": {
+      "en": "A boat covers 60 km downstream and returns to the starting point in 8 hours. If the speed of the stream is 4 km/h, the speed of the boat in still water is:",
+      "as": "এখন নাৱে 60 km সোঁতৰ দিশত গৈ উভতি আহি মুঠ 8 ঘণ্টা লয়। সোঁতৰ বেগ 4 km/h হ'লে স্থিৰ পানীত নাৱৰ বেগ:"
+    },
+    "options": [
+      {
+        "en": "16",
+        "as": "16"
+      },
+      {
+        "en": "20",
+        "as": "20"
+      },
+      {
+        "en": "12",
+        "as": "12"
+      },
+      {
+        "en": "32",
+        "as": "32"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Downstream time = 60/(b + 4) and upstream time = 60/(b − 4); their sum is 8. Solving gives b = 16 km/h. Taking the stream speed as the boat speed, or ignoring the return trip, is the trap.",
+      "as": "সোঁতৰ দিশত সময় = 60/(b + 4) আৰু বিপৰীত দিশত 60/(b − 4); যোগফল 8। সমাধান কৰিলে b = 16 km/h পোৱা যায়। সোঁতৰ বেগক নাৱৰ বেগ ধৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-boats-and-streams-008",
+    "q": {
+      "en": "A boat covers 90 km downstream and returns to the starting point in 8 hours. If the speed of the stream is 6 km/h, the speed of the boat in still water is:",
+      "as": "এখন নাৱে 90 km সোঁতৰ দিশত গৈ উভতি আহি মুঠ 8 ঘণ্টা লয়। সোঁতৰ বেগ 6 km/h হ'লে স্থিৰ পানীত নাৱৰ বেগ:"
+    },
+    "options": [
+      {
+        "en": "48",
+        "as": "48"
+      },
+      {
+        "en": "24",
+        "as": "24"
+      },
+      {
+        "en": "30",
+        "as": "30"
+      },
+      {
+        "en": "18",
+        "as": "18"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Downstream time = 90/(b + 6) and upstream time = 90/(b − 6); their sum is 8. Solving gives b = 24 km/h. Taking the stream speed as the boat speed, or ignoring the return trip, is the trap.",
+      "as": "সোঁতৰ দিশত সময় = 90/(b + 6) আৰু বিপৰীত দিশত 90/(b − 6); যোগফল 8। সমাধান কৰিলে b = 24 km/h পোৱা যায়। সোঁতৰ বেগক নাৱৰ বেগ ধৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-boats-and-streams-009",
+    "q": {
+      "en": "A boat covers 24 km downstream and returns to the starting point in 6 hours. If the speed of the stream is 3 km/h, the speed of the boat in still water is:",
+      "as": "এখন নাৱে 24 km সোঁতৰ দিশত গৈ উভতি আহি মুঠ 6 ঘণ্টা লয়। সোঁতৰ বেগ 3 km/h হ'লে স্থিৰ পানীত নাৱৰ বেগ:"
+    },
+    "options": [
+      {
+        "en": "12",
+        "as": "12"
+      },
+      {
+        "en": "18",
+        "as": "18"
+      },
+      {
+        "en": "6",
+        "as": "6"
+      },
+      {
+        "en": "9",
+        "as": "9"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Downstream time = 24/(b + 3) and upstream time = 24/(b − 3); their sum is 6. Solving gives b = 9 km/h. Taking the stream speed as the boat speed, or ignoring the return trip, is the trap.",
+      "as": "সোঁতৰ দিশত সময় = 24/(b + 3) আৰু বিপৰীত দিশত 24/(b − 3); যোগফল 6। সমাধান কৰিলে b = 9 km/h পোৱা যায়। সোঁতৰ বেগক নাৱৰ বেগ ধৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-boats-and-streams-010",
+    "q": {
+      "en": "A boat travels 120 km downstream and returns the same distance upstream. If the boat's speed in still water is 25 km/h and the stream is 5 km/h, its average speed for the round trip is:",
+      "as": "এখন নাৱে 120 km সোঁতৰ দিশত আৰু একে দূৰত্ব উভতি যায়। স্থিৰ পানীত নাৱৰ বেগ 25 km/h আৰু সোঁতৰ বেগ 5 km/h হ'লে সমগ্ৰ যাত্ৰাৰ গড় বেগ:"
+    },
+    "options": [
+      {
+        "en": "25",
+        "as": "25"
+      },
+      {
+        "en": "30",
+        "as": "30"
+      },
+      {
+        "en": "24",
+        "as": "24"
+      },
+      {
+        "en": "20",
+        "as": "20"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Round-trip average speed is (b² − s²)/b = (25² − 5²)/25 = 24 km/h. Using (b + s + b − s)/2 = b would wrongly ignore the longer upstream time.",
+      "as": "উভতি অহা যাত্ৰাৰ গড় বেগ = (b² − s²)/b = (25² − 5²)/25 = 24 km/h। (b + s + b − s)/2 = b ল'লে ওপৰৰ দীঘল সময় আওকাণ হয়, যি ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-boats-and-streams-011",
+    "q": {
+      "en": "A boat travels 72 km downstream and returns the same distance upstream. If the boat's speed in still water is 21 km/h and the stream is 3 km/h, its average speed for the round trip is:",
+      "as": "এখন নাৱে 72 km সোঁতৰ দিশত আৰু একে দূৰত্ব উভতি যায়। স্থিৰ পানীত নাৱৰ বেগ 21 km/h আৰু সোঁতৰ বেগ 3 km/h হ'লে সমগ্ৰ যাত্ৰাৰ গড় বেগ:"
+    },
+    "options": [
+      {
+        "en": "18",
+        "as": "18"
+      },
+      {
+        "en": "21",
+        "as": "21"
+      },
+      {
+        "en": "24",
+        "as": "24"
+      },
+      {
+        "en": "20.57",
+        "as": "20.57"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Round-trip average speed is (b² − s²)/b = (21² − 3²)/21 = 20.57 km/h. Using (b + s + b − s)/2 = b would wrongly ignore the longer upstream time.",
+      "as": "উভতি অহা যাত্ৰাৰ গড় বেগ = (b² − s²)/b = (21² − 3²)/21 = 20.57 km/h। (b + s + b − s)/2 = b ল'লে ওপৰৰ দীঘল সময় আওকাণ হয়, যি ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-boats-and-streams-012",
+    "q": {
+      "en": "A boat travels 96 km downstream and returns the same distance upstream. If the boat's speed in still water is 30 km/h and the stream is 6 km/h, its average speed for the round trip is:",
+      "as": "এখন নাৱে 96 km সোঁতৰ দিশত আৰু একে দূৰত্ব উভতি যায়। স্থিৰ পানীত নাৱৰ বেগ 30 km/h আৰু সোঁতৰ বেগ 6 km/h হ'লে সমগ্ৰ যাত্ৰাৰ গড় বেগ:"
+    },
+    "options": [
+      {
+        "en": "36",
+        "as": "36"
+      },
+      {
+        "en": "24",
+        "as": "24"
+      },
+      {
+        "en": "28.8",
+        "as": "28.8"
+      },
+      {
+        "en": "30",
+        "as": "30"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Round-trip average speed is (b² − s²)/b = (30² − 6²)/30 = 28.8 km/h. Using (b + s + b − s)/2 = b would wrongly ignore the longer upstream time.",
+      "as": "উভতি অহা যাত্ৰাৰ গড় বেগ = (b² − s²)/b = (30² − 6²)/30 = 28.8 km/h। (b + s + b − s)/2 = b ল'লে ওপৰৰ দীঘল সময় আওকাণ হয়, যি ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-boats-and-streams-013",
+    "q": {
+      "en": "A boat travels 30 km downstream and returns the same distance upstream. If the boat's speed in still water is 8 km/h and the stream is 2 km/h, its average speed for the round trip is:",
+      "as": "এখন নাৱে 30 km সোঁতৰ দিশত আৰু একে দূৰত্ব উভতি যায়। স্থিৰ পানীত নাৱৰ বেগ 8 km/h আৰু সোঁতৰ বেগ 2 km/h হ'লে সমগ্ৰ যাত্ৰাৰ গড় বেগ:"
+    },
+    "options": [
+      {
+        "en": "6",
+        "as": "6"
+      },
+      {
+        "en": "8",
+        "as": "8"
+      },
+      {
+        "en": "7.5",
+        "as": "7.5"
+      },
+      {
+        "en": "10",
+        "as": "10"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Round-trip average speed is (b² − s²)/b = (8² − 2²)/8 = 7.5 km/h. Using (b + s + b − s)/2 = b would wrongly ignore the longer upstream time.",
+      "as": "উভতি অহা যাত্ৰাৰ গড় বেগ = (b² − s²)/b = (8² − 2²)/8 = 7.5 km/h। (b + s + b − s)/2 = b ল'লে ওপৰৰ দীঘল সময় আওকাণ হয়, যি ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-boats-and-streams-014",
+    "q": {
+      "en": "A boat travels 60 km downstream and returns the same distance upstream. If the boat's speed in still water is 11 km/h and the stream is 1 km/h, its average speed for the round trip is:",
+      "as": "এখন নাৱে 60 km সোঁতৰ দিশত আৰু একে দূৰত্ব উভতি যায়। স্থিৰ পানীত নাৱৰ বেগ 11 km/h আৰু সোঁতৰ বেগ 1 km/h হ'লে সমগ্ৰ যাত্ৰাৰ গড় বেগ:"
+    },
+    "options": [
+      {
+        "en": "10.91",
+        "as": "10.91"
+      },
+      {
+        "en": "10",
+        "as": "10"
+      },
+      {
+        "en": "12",
+        "as": "12"
+      },
+      {
+        "en": "11",
+        "as": "11"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Round-trip average speed is (b² − s²)/b = (11² − 1²)/11 = 10.91 km/h. Using (b + s + b − s)/2 = b would wrongly ignore the longer upstream time.",
+      "as": "উভতি অহা যাত্ৰাৰ গড় বেগ = (b² − s²)/b = (11² − 1²)/11 = 10.91 km/h। (b + s + b − s)/2 = b ল'লে ওপৰৰ দীঘল সময় আওকাণ হয়, যি ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-boats-and-streams-015",
+    "q": {
+      "en": "A boat travels 36 km downstream and returns the same distance upstream. If the boat's speed in still water is 13 km/h and the stream is 5 km/h, its average speed for the round trip is:",
+      "as": "এখন নাৱে 36 km সোঁতৰ দিশত আৰু একে দূৰত্ব উভতি যায়। স্থিৰ পানীত নাৱৰ বেগ 13 km/h আৰু সোঁতৰ বেগ 5 km/h হ'লে সমগ্ৰ যাত্ৰাৰ গড় বেগ:"
+    },
+    "options": [
+      {
+        "en": "11.08",
+        "as": "11.08"
+      },
+      {
+        "en": "8",
+        "as": "8"
+      },
+      {
+        "en": "13",
+        "as": "13"
+      },
+      {
+        "en": "18",
+        "as": "18"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Round-trip average speed is (b² − s²)/b = (13² − 5²)/13 = 11.08 km/h. Using (b + s + b − s)/2 = b would wrongly ignore the longer upstream time.",
+      "as": "উভতি অহা যাত্ৰাৰ গড় বেগ = (b² − s²)/b = (13² − 5²)/13 = 11.08 km/h। (b + s + b − s)/2 = b ল'লে ওপৰৰ দীঘল সময় আওকাণ হয়, যি ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-mixture-001",
+    "q": {
+      "en": "A vessel holds 100 litres of pure milk. 20 litres are drawn out and replaced by water, and this is repeated 2 times in all. How much milk is left in the vessel?",
+      "as": "এটা পাত্ৰত 100 লিটাৰ খাটি গাখীৰ আছে। 20 লিটাৰ উলিয়াই পানী দিয়া হয় আৰু এই ক্ৰিয়া মুঠ 2 বাৰ কৰা হয়। পাত্ৰত কিমান গাখীৰ থাকিব?"
+    },
+    "options": [
+      {
+        "en": "60",
+        "as": "60"
+      },
+      {
+        "en": "32",
+        "as": "32"
+      },
+      {
+        "en": "64",
+        "as": "64"
+      },
+      {
+        "en": "80",
+        "as": "80"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Each operation leaves (1 − 20/100) of the milk, so after 2 operations the milk is 100 × (80/100)^2 = 64 litres. Subtracting 20 × 2 litres is the trap, because the amount removed shrinks with the mixture.",
+      "as": "প্ৰতিবাৰ ক্ৰিয়াৰ পিছত গাখীৰৰ (1 − 20/100) অংশ থাকে, গতিকে 2 বাৰৰ পিছত গাখীৰ = 100 × (80/100)^2 = 64 লিটাৰ। 20 × 2 লিটাৰ বিয়োগ কৰাটো ভুল, কাৰণ উলিওৱা পৰিমাণ মিশ্ৰণৰ লগত কমি যায়।"
+    }
+  },
+  {
+    "id": "hard-math-mixture-002",
+    "q": {
+      "en": "A vessel holds 80 litres of milk. 16 litres are removed and replaced by water, and the process is repeated 2 times. What is the final ratio of milk to water?",
+      "as": "এটা পাত্ৰত 80 লিটাৰ গাখীৰ আছে। 16 লিটাৰ উলিয়াই পানী দিয়া হয় আৰু ক্ৰিয়াটো 2 বাৰ কৰা হয়। শেষত গাখীৰ আৰু পানীৰ অনুপাত কিমান?"
+    },
+    "options": [
+      {
+        "en": "16 : 9",
+        "as": "16 : 9"
+      },
+      {
+        "en": "17 : 8",
+        "as": "17 : 8"
+      },
+      {
+        "en": "16 : 64",
+        "as": "16 : 64"
+      },
+      {
+        "en": "9 : 16",
+        "as": "9 : 16"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Milk left = 80 × (64/80)^2 = 51.2 litres, so water = 80 − 51.2 = 28.8 litres and the ratio is 16 : 9. Comparing with the original ratio, or with n : m, ignores the compounding of the replacement.",
+      "as": "থকা গাখীৰ = 80 × (64/80)^2 = 51.2 লিটাৰ, গতিকে পানী = 80 − 51.2 = 28.8 লিটাৰ আৰু অনুপাত 16 : 9। মূল অনুপাত বা n : m ৰ লগত তুলনা কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-mixture-003",
+    "q": {
+      "en": "A vessel holds 120 litres of pure milk. 30 litres are drawn out and replaced by water, and this is repeated 2 times in all. How much milk is left in the vessel?",
+      "as": "এটা পাত্ৰত 120 লিটাৰ খাটি গাখীৰ আছে। 30 লিটাৰ উলিয়াই পানী দিয়া হয় আৰু এই ক্ৰিয়া মুঠ 2 বাৰ কৰা হয়। পাত্ৰত কিমান গাখীৰ থাকিব?"
+    },
+    "options": [
+      {
+        "en": "90",
+        "as": "90"
+      },
+      {
+        "en": "33.75",
+        "as": "33.75"
+      },
+      {
+        "en": "60",
+        "as": "60"
+      },
+      {
+        "en": "67.5",
+        "as": "67.5"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Each operation leaves (1 − 30/120) of the milk, so after 2 operations the milk is 120 × (90/120)^2 = 67.5 litres. Subtracting 30 × 2 litres is the trap, because the amount removed shrinks with the mixture.",
+      "as": "প্ৰতিবাৰ ক্ৰিয়াৰ পিছত গাখীৰৰ (1 − 30/120) অংশ থাকে, গতিকে 2 বাৰৰ পিছত গাখীৰ = 120 × (90/120)^2 = 67.5 লিটাৰ। 30 × 2 লিটাৰ বিয়োগ কৰাটো ভুল, কাৰণ উলিওৱা পৰিমাণ মিশ্ৰণৰ লগত কমি যায়।"
+    }
+  },
+  {
+    "id": "hard-math-mixture-004",
+    "q": {
+      "en": "A vessel holds 200 litres of milk. 40 litres are removed and replaced by water, and the process is repeated 2 times. What is the final ratio of milk to water?",
+      "as": "এটা পাত্ৰত 200 লিটাৰ গাখীৰ আছে। 40 লিটাৰ উলিয়াই পানী দিয়া হয় আৰু ক্ৰিয়াটো 2 বাৰ কৰা হয়। শেষত গাখীৰ আৰু পানীৰ অনুপাত কিমান?"
+    },
+    "options": [
+      {
+        "en": "9 : 16",
+        "as": "9 : 16"
+      },
+      {
+        "en": "17 : 8",
+        "as": "17 : 8"
+      },
+      {
+        "en": "40 : 160",
+        "as": "40 : 160"
+      },
+      {
+        "en": "16 : 9",
+        "as": "16 : 9"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Milk left = 200 × (160/200)^2 = 128 litres, so water = 200 − 128 = 72 litres and the ratio is 16 : 9. Comparing with the original ratio, or with n : m, ignores the compounding of the replacement.",
+      "as": "থকা গাখীৰ = 200 × (160/200)^2 = 128 লিটাৰ, গতিকে পানী = 200 − 128 = 72 লিটাৰ আৰু অনুপাত 16 : 9। মূল অনুপাত বা n : m ৰ লগত তুলনা কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-mixture-005",
+    "q": {
+      "en": "A vessel holds 150 litres of pure milk. 30 litres are drawn out and replaced by water, and this is repeated 3 times in all. How much milk is left in the vessel?",
+      "as": "এটা পাত্ৰত 150 লিটাৰ খাটি গাখীৰ আছে। 30 লিটাৰ উলিয়াই পানী দিয়া হয় আৰু এই ক্ৰিয়া মুঠ 3 বাৰ কৰা হয়। পাত্ৰত কিমান গাখীৰ থাকিব?"
+    },
+    "options": [
+      {
+        "en": "38.4",
+        "as": "38.4"
+      },
+      {
+        "en": "60",
+        "as": "60"
+      },
+      {
+        "en": "120",
+        "as": "120"
+      },
+      {
+        "en": "76.8",
+        "as": "76.8"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Each operation leaves (1 − 30/150) of the milk, so after 3 operations the milk is 150 × (120/150)^3 = 76.8 litres. Subtracting 30 × 3 litres is the trap, because the amount removed shrinks with the mixture.",
+      "as": "প্ৰতিবাৰ ক্ৰিয়াৰ পিছত গাখীৰৰ (1 − 30/150) অংশ থাকে, গতিকে 3 বাৰৰ পিছত গাখীৰ = 150 × (120/150)^3 = 76.8 লিটাৰ। 30 × 3 লিটাৰ বিয়োগ কৰাটো ভুল, কাৰণ উলিওৱা পৰিমাণ মিশ্ৰণৰ লগত কমি যায়।"
+    }
+  },
+  {
+    "id": "hard-math-mixture-006",
+    "q": {
+      "en": "A vessel holds 250 litres of milk. 50 litres are removed and replaced by water, and the process is repeated 2 times. What is the final ratio of milk to water?",
+      "as": "এটা পাত্ৰত 250 লিটাৰ গাখীৰ আছে। 50 লিটাৰ উলিয়াই পানী দিয়া হয় আৰু ক্ৰিয়াটো 2 বাৰ কৰা হয়। শেষত গাখীৰ আৰু পানীৰ অনুপাত কিমান?"
+    },
+    "options": [
+      {
+        "en": "50 : 200",
+        "as": "50 : 200"
+      },
+      {
+        "en": "9 : 16",
+        "as": "9 : 16"
+      },
+      {
+        "en": "17 : 8",
+        "as": "17 : 8"
+      },
+      {
+        "en": "16 : 9",
+        "as": "16 : 9"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Milk left = 250 × (200/250)^2 = 160 litres, so water = 250 − 160 = 90 litres and the ratio is 16 : 9. Comparing with the original ratio, or with n : m, ignores the compounding of the replacement.",
+      "as": "থকা গাখীৰ = 250 × (200/250)^2 = 160 লিটাৰ, গতিকে পানী = 250 − 160 = 90 লিটাৰ আৰু অনুপাত 16 : 9। মূল অনুপাত বা n : m ৰ লগত তুলনা কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-mixture-007",
+    "q": {
+      "en": "A vessel holds 90 litres of pure milk. 18 litres are drawn out and replaced by water, and this is repeated 2 times in all. How much milk is left in the vessel?",
+      "as": "এটা পাত্ৰত 90 লিটাৰ খাটি গাখীৰ আছে। 18 লিটাৰ উলিয়াই পানী দিয়া হয় আৰু এই ক্ৰিয়া মুঠ 2 বাৰ কৰা হয়। পাত্ৰত কিমান গাখীৰ থাকিব?"
+    },
+    "options": [
+      {
+        "en": "72",
+        "as": "72"
+      },
+      {
+        "en": "54",
+        "as": "54"
+      },
+      {
+        "en": "57.6",
+        "as": "57.6"
+      },
+      {
+        "en": "28.8",
+        "as": "28.8"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Each operation leaves (1 − 18/90) of the milk, so after 2 operations the milk is 90 × (72/90)^2 = 57.6 litres. Subtracting 18 × 2 litres is the trap, because the amount removed shrinks with the mixture.",
+      "as": "প্ৰতিবাৰ ক্ৰিয়াৰ পিছত গাখীৰৰ (1 − 18/90) অংশ থাকে, গতিকে 2 বাৰৰ পিছত গাখীৰ = 90 × (72/90)^2 = 57.6 লিটাৰ। 18 × 2 লিটাৰ বিয়োগ কৰাটো ভুল, কাৰণ উলিওৱা পৰিমাণ মিশ্ৰণৰ লগত কমি যায়।"
+    }
+  },
+  {
+    "id": "hard-math-mixture-008",
+    "q": {
+      "en": "A vessel holds 180 litres of milk. 36 litres are removed and replaced by water, and the process is repeated 2 times. What is the final ratio of milk to water?",
+      "as": "এটা পাত্ৰত 180 লিটাৰ গাখীৰ আছে। 36 লিটাৰ উলিয়াই পানী দিয়া হয় আৰু ক্ৰিয়াটো 2 বাৰ কৰা হয়। শেষত গাখীৰ আৰু পানীৰ অনুপাত কিমান?"
+    },
+    "options": [
+      {
+        "en": "36 : 144",
+        "as": "36 : 144"
+      },
+      {
+        "en": "16 : 9",
+        "as": "16 : 9"
+      },
+      {
+        "en": "17 : 8",
+        "as": "17 : 8"
+      },
+      {
+        "en": "9 : 16",
+        "as": "9 : 16"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Milk left = 180 × (144/180)^2 = 115.2 litres, so water = 180 − 115.2 = 64.8 litres and the ratio is 16 : 9. Comparing with the original ratio, or with n : m, ignores the compounding of the replacement.",
+      "as": "থকা গাখীৰ = 180 × (144/180)^2 = 115.2 লিটাৰ, গতিকে পানী = 180 − 115.2 = 64.8 লিটাৰ আৰু অনুপাত 16 : 9। মূল অনুপাত বা n : m ৰ লগত তুলনা কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-mixture-009",
+    "q": {
+      "en": "A vessel holds 300 litres of pure milk. 60 litres are drawn out and replaced by water, and this is repeated 2 times in all. How much milk is left in the vessel?",
+      "as": "এটা পাত্ৰত 300 লিটাৰ খাটি গাখীৰ আছে। 60 লিটাৰ উলিয়াই পানী দিয়া হয় আৰু এই ক্ৰিয়া মুঠ 2 বাৰ কৰা হয়। পাত্ৰত কিমান গাখীৰ থাকিব?"
+    },
+    "options": [
+      {
+        "en": "192",
+        "as": "192"
+      },
+      {
+        "en": "240",
+        "as": "240"
+      },
+      {
+        "en": "180",
+        "as": "180"
+      },
+      {
+        "en": "96",
+        "as": "96"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Each operation leaves (1 − 60/300) of the milk, so after 2 operations the milk is 300 × (240/300)^2 = 192 litres. Subtracting 60 × 2 litres is the trap, because the amount removed shrinks with the mixture.",
+      "as": "প্ৰতিবাৰ ক্ৰিয়াৰ পিছত গাখীৰৰ (1 − 60/300) অংশ থাকে, গতিকে 2 বাৰৰ পিছত গাখীৰ = 300 × (240/300)^2 = 192 লিটাৰ। 60 × 2 লিটাৰ বিয়োগ কৰাটো ভুল, কাৰণ উলিওৱা পৰিমাণ মিশ্ৰণৰ লগত কমি যায়।"
+    }
+  },
+  {
+    "id": "hard-math-mixture-010",
+    "q": {
+      "en": "A vessel holds 160 litres of milk. 40 litres are removed and replaced by water, and the process is repeated 3 times. What is the final ratio of milk to water?",
+      "as": "এটা পাত্ৰত 160 লিটাৰ গাখীৰ আছে। 40 লিটাৰ উলিয়াই পানী দিয়া হয় আৰু ক্ৰিয়াটো 3 বাৰ কৰা হয়। শেষত গাখীৰ আৰু পানীৰ অনুপাত কিমান?"
+    },
+    "options": [
+      {
+        "en": "28 : 36",
+        "as": "28 : 36"
+      },
+      {
+        "en": "37 : 27",
+        "as": "37 : 27"
+      },
+      {
+        "en": "40 : 120",
+        "as": "40 : 120"
+      },
+      {
+        "en": "27 : 37",
+        "as": "27 : 37"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Milk left = 160 × (120/160)^3 = 67.5 litres, so water = 160 − 67.5 = 92.5 litres and the ratio is 27 : 37. Comparing with the original ratio, or with n : m, ignores the compounding of the replacement.",
+      "as": "থকা গাখীৰ = 160 × (120/160)^3 = 67.5 লিটাৰ, গতিকে পানী = 160 − 67.5 = 92.5 লিটাৰ আৰু অনুপাত 27 : 37। মূল অনুপাত বা n : m ৰ লগত তুলনা কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-mixture-011",
+    "q": {
+      "en": "A vessel holds 60 litres of pure milk. 12 litres are drawn out and replaced by water, and this is repeated 2 times in all. How much milk is left in the vessel?",
+      "as": "এটা পাত্ৰত 60 লিটাৰ খাটি গাখীৰ আছে। 12 লিটাৰ উলিয়াই পানী দিয়া হয় আৰু এই ক্ৰিয়া মুঠ 2 বাৰ কৰা হয়। পাত্ৰত কিমান গাখীৰ থাকিব?"
+    },
+    "options": [
+      {
+        "en": "19.2",
+        "as": "19.2"
+      },
+      {
+        "en": "36",
+        "as": "36"
+      },
+      {
+        "en": "48",
+        "as": "48"
+      },
+      {
+        "en": "38.4",
+        "as": "38.4"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Each operation leaves (1 − 12/60) of the milk, so after 2 operations the milk is 60 × (48/60)^2 = 38.4 litres. Subtracting 12 × 2 litres is the trap, because the amount removed shrinks with the mixture.",
+      "as": "প্ৰতিবাৰ ক্ৰিয়াৰ পিছত গাখীৰৰ (1 − 12/60) অংশ থাকে, গতিকে 2 বাৰৰ পিছত গাখীৰ = 60 × (48/60)^2 = 38.4 লিটাৰ। 12 × 2 লিটাৰ বিয়োগ কৰাটো ভুল, কাৰণ উলিওৱা পৰিমাণ মিশ্ৰণৰ লগত কমি যায়।"
+    }
+  },
+  {
+    "id": "hard-math-mixture-012",
+    "q": {
+      "en": "A vessel holds 240 litres of milk. 60 litres are removed and replaced by water, and the process is repeated 2 times. What is the final ratio of milk to water?",
+      "as": "এটা পাত্ৰত 240 লিটাৰ গাখীৰ আছে। 60 লিটাৰ উলিয়াই পানী দিয়া হয় আৰু ক্ৰিয়াটো 2 বাৰ কৰা হয়। শেষত গাখীৰ আৰু পানীৰ অনুপাত কিমান?"
+    },
+    "options": [
+      {
+        "en": "60 : 180",
+        "as": "60 : 180"
+      },
+      {
+        "en": "7 : 9",
+        "as": "7 : 9"
+      },
+      {
+        "en": "9 : 7",
+        "as": "9 : 7"
+      },
+      {
+        "en": "10 : 6",
+        "as": "10 : 6"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Milk left = 240 × (180/240)^2 = 135 litres, so water = 240 − 135 = 105 litres and the ratio is 9 : 7. Comparing with the original ratio, or with n : m, ignores the compounding of the replacement.",
+      "as": "থকা গাখীৰ = 240 × (180/240)^2 = 135 লিটাৰ, গতিকে পানী = 240 − 135 = 105 লিটাৰ আৰু অনুপাত 9 : 7। মূল অনুপাত বা n : m ৰ লগত তুলনা কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-mixture-013",
+    "q": {
+      "en": "A vessel holds 400 litres of pure milk. 80 litres are drawn out and replaced by water, and this is repeated 2 times in all. How much milk is left in the vessel?",
+      "as": "এটা পাত্ৰত 400 লিটাৰ খাটি গাখীৰ আছে। 80 লিটাৰ উলিয়াই পানী দিয়া হয় আৰু এই ক্ৰিয়া মুঠ 2 বাৰ কৰা হয়। পাত্ৰত কিমান গাখীৰ থাকিব?"
+    },
+    "options": [
+      {
+        "en": "240",
+        "as": "240"
+      },
+      {
+        "en": "256",
+        "as": "256"
+      },
+      {
+        "en": "320",
+        "as": "320"
+      },
+      {
+        "en": "128",
+        "as": "128"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Each operation leaves (1 − 80/400) of the milk, so after 2 operations the milk is 400 × (320/400)^2 = 256 litres. Subtracting 80 × 2 litres is the trap, because the amount removed shrinks with the mixture.",
+      "as": "প্ৰতিবাৰ ক্ৰিয়াৰ পিছত গাখীৰৰ (1 − 80/400) অংশ থাকে, গতিকে 2 বাৰৰ পিছত গাখীৰ = 400 × (320/400)^2 = 256 লিটাৰ। 80 × 2 লিটাৰ বিয়োগ কৰাটো ভুল, কাৰণ উলিওৱা পৰিমাণ মিশ্ৰণৰ লগত কমি যায়।"
+    }
+  },
+  {
+    "id": "hard-math-mixture-014",
+    "q": {
+      "en": "A vessel holds 125 litres of milk. 25 litres are removed and replaced by water, and the process is repeated 3 times. What is the final ratio of milk to water?",
+      "as": "এটা পাত্ৰত 125 লিটাৰ গাখীৰ আছে। 25 লিটাৰ উলিয়াই পানী দিয়া হয় আৰু ক্ৰিয়াটো 3 বাৰ কৰা হয়। শেষত গাখীৰ আৰু পানীৰ অনুপাত কিমান?"
+    },
+    "options": [
+      {
+        "en": "25 : 100",
+        "as": "25 : 100"
+      },
+      {
+        "en": "61 : 64",
+        "as": "61 : 64"
+      },
+      {
+        "en": "64 : 61",
+        "as": "64 : 61"
+      },
+      {
+        "en": "65 : 60",
+        "as": "65 : 60"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Milk left = 125 × (100/125)^3 = 64 litres, so water = 125 − 64 = 61 litres and the ratio is 64 : 61. Comparing with the original ratio, or with n : m, ignores the compounding of the replacement.",
+      "as": "থকা গাখীৰ = 125 × (100/125)^3 = 64 লিটাৰ, গতিকে পানী = 125 − 64 = 61 লিটাৰ আৰু অনুপাত 64 : 61। মূল অনুপাত বা n : m ৰ লগত তুলনা কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-mixture-015",
+    "q": {
+      "en": "A vessel holds 500 litres of pure milk. 100 litres are drawn out and replaced by water, and this is repeated 3 times in all. How much milk is left in the vessel?",
+      "as": "এটা পাত্ৰত 500 লিটাৰ খাটি গাখীৰ আছে। 100 লিটাৰ উলিয়াই পানী দিয়া হয় আৰু এই ক্ৰিয়া মুঠ 3 বাৰ কৰা হয়। পাত্ৰত কিমান গাখীৰ থাকিব?"
+    },
+    "options": [
+      {
+        "en": "400",
+        "as": "400"
+      },
+      {
+        "en": "128",
+        "as": "128"
+      },
+      {
+        "en": "256",
+        "as": "256"
+      },
+      {
+        "en": "200",
+        "as": "200"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Each operation leaves (1 − 100/500) of the milk, so after 3 operations the milk is 500 × (400/500)^3 = 256 litres. Subtracting 100 × 3 litres is the trap, because the amount removed shrinks with the mixture.",
+      "as": "প্ৰতিবাৰ ক্ৰিয়াৰ পিছত গাখীৰৰ (1 − 100/500) অংশ থাকে, গতিকে 3 বাৰৰ পিছত গাখীৰ = 500 × (400/500)^3 = 256 লিটাৰ। 100 × 3 লিটাৰ বিয়োগ কৰাটো ভুল, কাৰণ উলিওৱা পৰিমাণ মিশ্ৰণৰ লগত কমি যায়।"
+    }
+  },
+  {
+    "id": "hard-math-mensuration-001",
+    "q": {
+      "en": "A solid sphere of radius 6 cm is melted and recast into small spheres of radius 2 cm. How many small spheres are obtained?",
+      "as": "6 cm ব্যাসাৰ্ধৰ এটা ঘন গোলক গলাই 2 cm ব্যাসাৰ্ধৰ সৰু গোলক বনোৱা হয়। কিমানটা সৰু গোলক পোৱা যাব?"
+    },
+    "options": [
+      {
+        "en": "13.5",
+        "as": "13.5"
+      },
+      {
+        "en": "54",
+        "as": "54"
+      },
+      {
+        "en": "27",
+        "as": "27"
+      },
+      {
+        "en": "3",
+        "as": "3"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Volume is conserved, so n = (R/r)³ = (6/2)³ = 27. Comparing surface areas, or using R/r = 3, is the trap.",
+      "as": "আয়তন সংৰক্ষিত থাকে, গতিকে n = (R/r)³ = (6/2)³ = 27। পৃষ্ঠকালি তুলনা কৰা বা R/r = 3 লোৱাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-mensuration-002",
+    "q": {
+      "en": "A solid sphere of radius 9 cm is melted and recast into small spheres of radius 3 cm. How many small spheres are obtained?",
+      "as": "9 cm ব্যাসাৰ্ধৰ এটা ঘন গোলক গলাই 3 cm ব্যাসাৰ্ধৰ সৰু গোলক বনোৱা হয়। কিমানটা সৰু গোলক পোৱা যাব?"
+    },
+    "options": [
+      {
+        "en": "27",
+        "as": "27"
+      },
+      {
+        "en": "54",
+        "as": "54"
+      },
+      {
+        "en": "13.5",
+        "as": "13.5"
+      },
+      {
+        "en": "3",
+        "as": "3"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Volume is conserved, so n = (R/r)³ = (9/3)³ = 27. Comparing surface areas, or using R/r = 3, is the trap.",
+      "as": "আয়তন সংৰক্ষিত থাকে, গতিকে n = (R/r)³ = (9/3)³ = 27। পৃষ্ঠকালি তুলনা কৰা বা R/r = 3 লোৱাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-mensuration-003",
+    "q": {
+      "en": "A solid sphere of radius 8 cm is melted and recast into small spheres of radius 2 cm. How many small spheres are obtained?",
+      "as": "8 cm ব্যাসাৰ্ধৰ এটা ঘন গোলক গলাই 2 cm ব্যাসাৰ্ধৰ সৰু গোলক বনোৱা হয়। কিমানটা সৰু গোলক পোৱা যাব?"
+    },
+    "options": [
+      {
+        "en": "128",
+        "as": "128"
+      },
+      {
+        "en": "64",
+        "as": "64"
+      },
+      {
+        "en": "32",
+        "as": "32"
+      },
+      {
+        "en": "4",
+        "as": "4"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Volume is conserved, so n = (R/r)³ = (8/2)³ = 64. Comparing surface areas, or using R/r = 4, is the trap.",
+      "as": "আয়তন সংৰক্ষিত থাকে, গতিকে n = (R/r)³ = (8/2)³ = 64। পৃষ্ঠকালি তুলনা কৰা বা R/r = 4 লোৱাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-mensuration-004",
+    "q": {
+      "en": "A solid sphere of radius 12 cm is melted and recast into small spheres of radius 3 cm. How many small spheres are obtained?",
+      "as": "12 cm ব্যাসাৰ্ধৰ এটা ঘন গোলক গলাই 3 cm ব্যাসাৰ্ধৰ সৰু গোলক বনোৱা হয়। কিমানটা সৰু গোলক পোৱা যাব?"
+    },
+    "options": [
+      {
+        "en": "32",
+        "as": "32"
+      },
+      {
+        "en": "128",
+        "as": "128"
+      },
+      {
+        "en": "4",
+        "as": "4"
+      },
+      {
+        "en": "64",
+        "as": "64"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Volume is conserved, so n = (R/r)³ = (12/3)³ = 64. Comparing surface areas, or using R/r = 4, is the trap.",
+      "as": "আয়তন সংৰক্ষিত থাকে, গতিকে n = (R/r)³ = (12/3)³ = 64। পৃষ্ঠকালি তুলনা কৰা বা R/r = 4 লোৱাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-mensuration-005",
+    "q": {
+      "en": "A solid sphere of radius 10 cm is melted and recast into small spheres of radius 2 cm. How many small spheres are obtained?",
+      "as": "10 cm ব্যাসাৰ্ধৰ এটা ঘন গোলক গলাই 2 cm ব্যাসাৰ্ধৰ সৰু গোলক বনোৱা হয়। কিমানটা সৰু গোলক পোৱা যাব?"
+    },
+    "options": [
+      {
+        "en": "250",
+        "as": "250"
+      },
+      {
+        "en": "5",
+        "as": "5"
+      },
+      {
+        "en": "62.5",
+        "as": "62.5"
+      },
+      {
+        "en": "125",
+        "as": "125"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Volume is conserved, so n = (R/r)³ = (10/2)³ = 125. Comparing surface areas, or using R/r = 5, is the trap.",
+      "as": "আয়তন সংৰক্ষিত থাকে, গতিকে n = (R/r)³ = (10/2)³ = 125। পৃষ্ঠকালি তুলনা কৰা বা R/r = 5 লোৱাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-mensuration-006",
+    "q": {
+      "en": "A cylindrical vessel of radius 7 cm and height 20 cm is full of water. The water is poured into a cuboidal tank of base 22 cm × 14 cm. The water level in the tank rises by:",
+      "as": "7 cm ব্যাসাৰ্ধ আৰু 20 cm উচ্চতাৰ এটা চুঙা পাত্ৰ পানীৰে ভৰ্তি। পানীখিনি 22 cm × 14 cm ভূমিৰ এটা ঘনকীয় টেংকত ঢালিলে পানীৰ স্তৰ কিমান ওপৰলৈ উঠিব?"
+    },
+    "options": [
+      {
+        "en": "5",
+        "as": "5"
+      },
+      {
+        "en": "10",
+        "as": "10"
+      },
+      {
+        "en": "154",
+        "as": "154"
+      },
+      {
+        "en": "20",
+        "as": "20"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Cylinder volume = πr²h = 22/7 × 7² × 20 = 3080 cm³. The tank's rise is volume ÷ base area = 3080 ÷ (22 × 14) = 10 cm. Dividing by the cylinder's height instead of the tank's base area is the trap.",
+      "as": "চুঙাৰ আয়তন = πr²h = 22/7 × 7² × 20 = 3080 cm³। টেংকত উচ্চতা = আয়তন ÷ ভূমি কালি = 3080 ÷ (22 × 14) = 10 cm। টেঙকৰ ভূমি কালিৰ সলনি চুঙাৰ উচ্চতাৰে হৰণ কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-mensuration-007",
+    "q": {
+      "en": "A cylindrical vessel of radius 14 cm and height 10 cm is full of water. The water is poured into a cuboidal tank of base 44 cm × 20 cm. The water level in the tank rises by:",
+      "as": "14 cm ব্যাসাৰ্ধ আৰু 10 cm উচ্চতাৰ এটা চুঙা পাত্ৰ পানীৰে ভৰ্তি। পানীখিনি 44 cm × 20 cm ভূমিৰ এটা ঘনকীয় টেংকত ঢালিলে পানীৰ স্তৰ কিমান ওপৰলৈ উঠিব?"
+    },
+    "options": [
+      {
+        "en": "14",
+        "as": "14"
+      },
+      {
+        "en": "616",
+        "as": "616"
+      },
+      {
+        "en": "3.5",
+        "as": "3.5"
+      },
+      {
+        "en": "7",
+        "as": "7"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Cylinder volume = πr²h = 22/7 × 14² × 10 = 6160 cm³. The tank's rise is volume ÷ base area = 6160 ÷ (44 × 20) = 7 cm. Dividing by the cylinder's height instead of the tank's base area is the trap.",
+      "as": "চুঙাৰ আয়তন = πr²h = 22/7 × 14² × 10 = 6160 cm³। টেংকত উচ্চতা = আয়তন ÷ ভূমি কালি = 6160 ÷ (44 × 20) = 7 cm। টেঙকৰ ভূমি কালিৰ সলনি চুঙাৰ উচ্চতাৰে হৰণ কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-mensuration-008",
+    "q": {
+      "en": "A cylindrical vessel of radius 21 cm and height 6 cm is full of water. The water is poured into a cuboidal tank of base 33 cm × 14 cm. The water level in the tank rises by:",
+      "as": "21 cm ব্যাসাৰ্ধ আৰু 6 cm উচ্চতাৰ এটা চুঙা পাত্ৰ পানীৰে ভৰ্তি। পানীখিনি 33 cm × 14 cm ভূমিৰ এটা ঘনকীয় টেংকত ঢালিলে পানীৰ স্তৰ কিমান ওপৰলৈ উঠিব?"
+    },
+    "options": [
+      {
+        "en": "1386",
+        "as": "1386"
+      },
+      {
+        "en": "9",
+        "as": "9"
+      },
+      {
+        "en": "36",
+        "as": "36"
+      },
+      {
+        "en": "18",
+        "as": "18"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Cylinder volume = πr²h = 22/7 × 21² × 6 = 8316 cm³. The tank's rise is volume ÷ base area = 8316 ÷ (33 × 14) = 18 cm. Dividing by the cylinder's height instead of the tank's base area is the trap.",
+      "as": "চুঙাৰ আয়তন = πr²h = 22/7 × 21² × 6 = 8316 cm³। টেংকত উচ্চতা = আয়তন ÷ ভূমি কালি = 8316 ÷ (33 × 14) = 18 cm। টেঙকৰ ভূমি কালিৰ সলনি চুঙাৰ উচ্চতাৰে হৰণ কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-mensuration-009",
+    "q": {
+      "en": "A cylindrical vessel of radius 3.5 cm and height 40 cm is full of water. The water is poured into a cuboidal tank of base 11 cm × 10 cm. The water level in the tank rises by:",
+      "as": "3.5 cm ব্যাসাৰ্ধ আৰু 40 cm উচ্চতাৰ এটা চুঙা পাত্ৰ পানীৰে ভৰ্তি। পানীখিনি 11 cm × 10 cm ভূমিৰ এটা ঘনকীয় টেংকত ঢালিলে পানীৰ স্তৰ কিমান ওপৰলৈ উঠিব?"
+    },
+    "options": [
+      {
+        "en": "28",
+        "as": "28"
+      },
+      {
+        "en": "7",
+        "as": "7"
+      },
+      {
+        "en": "38.5",
+        "as": "38.5"
+      },
+      {
+        "en": "14",
+        "as": "14"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Cylinder volume = πr²h = 22/7 × 3.5² × 40 = 1540 cm³. The tank's rise is volume ÷ base area = 1540 ÷ (11 × 10) = 14 cm. Dividing by the cylinder's height instead of the tank's base area is the trap.",
+      "as": "চুঙাৰ আয়তন = πr²h = 22/7 × 3.5² × 40 = 1540 cm³। টেংকত উচ্চতা = আয়তন ÷ ভূমি কালি = 1540 ÷ (11 × 10) = 14 cm। টেঙকৰ ভূমি কালিৰ সলনি চুঙাৰ উচ্চতাৰে হৰণ কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-mensuration-010",
+    "q": {
+      "en": "A cylindrical vessel of radius 7 cm and height 30 cm is full of water. The water is poured into a cuboidal tank of base 22 cm × 21 cm. The water level in the tank rises by:",
+      "as": "7 cm ব্যাসাৰ্ধ আৰু 30 cm উচ্চতাৰ এটা চুঙা পাত্ৰ পানীৰে ভৰ্তি। পানীখিনি 22 cm × 21 cm ভূমিৰ এটা ঘনকীয় টেংকত ঢালিলে পানীৰ স্তৰ কিমান ওপৰলৈ উঠিব?"
+    },
+    "options": [
+      {
+        "en": "10",
+        "as": "10"
+      },
+      {
+        "en": "20",
+        "as": "20"
+      },
+      {
+        "en": "5",
+        "as": "5"
+      },
+      {
+        "en": "154",
+        "as": "154"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Cylinder volume = πr²h = 22/7 × 7² × 30 = 4620 cm³. The tank's rise is volume ÷ base area = 4620 ÷ (22 × 21) = 10 cm. Dividing by the cylinder's height instead of the tank's base area is the trap.",
+      "as": "চুঙাৰ আয়তন = πr²h = 22/7 × 7² × 30 = 4620 cm³। টেংকত উচ্চতা = আয়তন ÷ ভূমি কালি = 4620 ÷ (22 × 21) = 10 cm। টেঙকৰ ভূমি কালিৰ সলনি চুঙাৰ উচ্চতাৰে হৰণ কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-mensuration-011",
+    "q": {
+      "en": "A cube is painted on all faces and then cut into 4³ = 64 small cubes of equal size. How many small cubes have exactly two faces painted?",
+      "as": "এটা ঘনকৰ সকলো পৃষ্ঠত ৰং কৰি সমান আকাৰৰ 4³ = 64 সৰু ঘনকলৈ কাটা হ'ল। ঠিক দুটা পৃষ্ঠত ৰং থকা সৰু ঘনক কিমানটা?"
+    },
+    "options": [
+      {
+        "en": "48",
+        "as": "48"
+      },
+      {
+        "en": "36",
+        "as": "36"
+      },
+      {
+        "en": "8",
+        "as": "8"
+      },
+      {
+        "en": "24",
+        "as": "24"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Two-face cubes lie on the edges, excluding the corners: 12 edges × (n − 2) = 12 × (4 − 2) = 24. Using 12n counts the corners twice, and 6(n − 2)² counts the one-face cubes.",
+      "as": "দুটা পৃষ্ঠত ৰঙ থকা ঘনকবোৰ কাষত থাকে, চুকবোৰ বাদ দি: 12 কাষ × (n − 2) = 12 × (4 − 2) = 24। 12n ল'লে চুকবোৰ দুবাৰ গণনা হয়, 6(n − 2)² এ এক পৃষ্ঠৰ ঘনক গণনা কৰে।"
+    }
+  },
+  {
+    "id": "hard-math-mensuration-012",
+    "q": {
+      "en": "A cube is painted on all faces and then cut into 5³ = 125 small cubes of equal size. How many small cubes have exactly two faces painted?",
+      "as": "এটা ঘনকৰ সকলো পৃষ্ঠত ৰং কৰি সমান আকাৰৰ 5³ = 125 সৰু ঘনকলৈ কাটা হ'ল। ঠিক দুটা পৃষ্ঠত ৰং থকা সৰু ঘনক কিমানটা?"
+    },
+    "options": [
+      {
+        "en": "36",
+        "as": "36"
+      },
+      {
+        "en": "60",
+        "as": "60"
+      },
+      {
+        "en": "8",
+        "as": "8"
+      },
+      {
+        "en": "54",
+        "as": "54"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Two-face cubes lie on the edges, excluding the corners: 12 edges × (n − 2) = 12 × (5 − 2) = 36. Using 12n counts the corners twice, and 6(n − 2)² counts the one-face cubes.",
+      "as": "দুটা পৃষ্ঠত ৰঙ থকা ঘনকবোৰ কাষত থাকে, চুকবোৰ বাদ দি: 12 কাষ × (n − 2) = 12 × (5 − 2) = 36। 12n ল'লে চুকবোৰ দুবাৰ গণনা হয়, 6(n − 2)² এ এক পৃষ্ঠৰ ঘনক গণনা কৰে।"
+    }
+  },
+  {
+    "id": "hard-math-mensuration-013",
+    "q": {
+      "en": "A cube is painted on all faces and then cut into 6³ = 216 small cubes of equal size. How many small cubes have exactly two faces painted?",
+      "as": "এটা ঘনকৰ সকলো পৃষ্ঠত ৰং কৰি সমান আকাৰৰ 6³ = 216 সৰু ঘনকলৈ কাটা হ'ল। ঠিক দুটা পৃষ্ঠত ৰং থকা সৰু ঘনক কিমানটা?"
+    },
+    "options": [
+      {
+        "en": "72",
+        "as": "72"
+      },
+      {
+        "en": "8",
+        "as": "8"
+      },
+      {
+        "en": "48",
+        "as": "48"
+      },
+      {
+        "en": "96",
+        "as": "96"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Two-face cubes lie on the edges, excluding the corners: 12 edges × (n − 2) = 12 × (6 − 2) = 48. Using 12n counts the corners twice, and 6(n − 2)² counts the one-face cubes.",
+      "as": "দুটা পৃষ্ঠত ৰঙ থকা ঘনকবোৰ কাষত থাকে, চুকবোৰ বাদ দি: 12 কাষ × (n − 2) = 12 × (6 − 2) = 48। 12n ল'লে চুকবোৰ দুবাৰ গণনা হয়, 6(n − 2)² এ এক পৃষ্ঠৰ ঘনক গণনা কৰে।"
+    }
+  },
+  {
+    "id": "hard-math-mensuration-014",
+    "q": {
+      "en": "A cube is painted on all faces and then cut into 7³ = 343 small cubes of equal size. How many small cubes have exactly two faces painted?",
+      "as": "এটা ঘনকৰ সকলো পৃষ্ঠত ৰং কৰি সমান আকাৰৰ 7³ = 343 সৰু ঘনকলৈ কাটা হ'ল। ঠিক দুটা পৃষ্ঠত ৰং থকা সৰু ঘনক কিমানটা?"
+    },
+    "options": [
+      {
+        "en": "84",
+        "as": "84"
+      },
+      {
+        "en": "60",
+        "as": "60"
+      },
+      {
+        "en": "8",
+        "as": "8"
+      },
+      {
+        "en": "150",
+        "as": "150"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Two-face cubes lie on the edges, excluding the corners: 12 edges × (n − 2) = 12 × (7 − 2) = 60. Using 12n counts the corners twice, and 6(n − 2)² counts the one-face cubes.",
+      "as": "দুটা পৃষ্ঠত ৰঙ থকা ঘনকবোৰ কাষত থাকে, চুকবোৰ বাদ দি: 12 কাষ × (n − 2) = 12 × (7 − 2) = 60। 12n ল'লে চুকবোৰ দুবাৰ গণনা হয়, 6(n − 2)² এ এক পৃষ্ঠৰ ঘনক গণনা কৰে।"
+    }
+  },
+  {
+    "id": "hard-math-mensuration-015",
+    "q": {
+      "en": "A cube is painted on all faces and then cut into 8³ = 512 small cubes of equal size. How many small cubes have exactly two faces painted?",
+      "as": "এটা ঘনকৰ সকলো পৃষ্ঠত ৰং কৰি সমান আকাৰৰ 8³ = 512 সৰু ঘনকলৈ কাটা হ'ল। ঠিক দুটা পৃষ্ঠত ৰং থকা সৰু ঘনক কিমানটা?"
+    },
+    "options": [
+      {
+        "en": "96",
+        "as": "96"
+      },
+      {
+        "en": "8",
+        "as": "8"
+      },
+      {
+        "en": "216",
+        "as": "216"
+      },
+      {
+        "en": "72",
+        "as": "72"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Two-face cubes lie on the edges, excluding the corners: 12 edges × (n − 2) = 12 × (8 − 2) = 72. Using 12n counts the corners twice, and 6(n − 2)² counts the one-face cubes.",
+      "as": "দুটা পৃষ্ঠত ৰঙ থকা ঘনকবোৰ কাষত থাকে, চুকবোৰ বাদ দি: 12 কাষ × (n − 2) = 12 × (8 − 2) = 72। 12n ল'লে চুকবোৰ দুবাৰ গণনা হয়, 6(n − 2)² এ এক পৃষ্ঠৰ ঘনক গণনা কৰে।"
+    }
+  },
+  {
+    "id": "hard-math-algebra-001",
+    "q": {
+      "en": "Given x + 1/x = 3, what is the value of x² + 1/x²?",
+      "as": "x + 1/x = 3 দিয়া আছে; x² + 1/x² ৰ মান নিৰ্ণয় কৰক।"
+    },
+    "options": [
+      {
+        "en": "7",
+        "as": "7"
+      },
+      {
+        "en": "5",
+        "as": "5"
+      },
+      {
+        "en": "11",
+        "as": "11"
+      },
+      {
+        "en": "9",
+        "as": "9"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Square the given relation: (x + 1/x)² = x² + 2 + 1/x², so x² + 1/x² = 3² − 2 = 7. Forgetting to subtract the middle term 2 is the trap.",
+      "as": "দিয়া সম্পৰ্কৰ বৰ্গ কৰিলে: (x + 1/x)² = x² + 2 + 1/x², গতিকে x² + 1/x² = 3² − 2 = 7। মাজৰ পদ 2 নবিয়োগ কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-algebra-002",
+    "q": {
+      "en": "Given x + 1/x = 4, what is the value of x² + 1/x²?",
+      "as": "x + 1/x = 4 দিয়া আছে; x² + 1/x² ৰ মান নিৰ্ণয় কৰক।"
+    },
+    "options": [
+      {
+        "en": "18",
+        "as": "18"
+      },
+      {
+        "en": "14",
+        "as": "14"
+      },
+      {
+        "en": "12",
+        "as": "12"
+      },
+      {
+        "en": "16",
+        "as": "16"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Square the given relation: (x + 1/x)² = x² + 2 + 1/x², so x² + 1/x² = 4² − 2 = 14. Forgetting to subtract the middle term 2 is the trap.",
+      "as": "দিয়া সম্পৰ্কৰ বৰ্গ কৰিলে: (x + 1/x)² = x² + 2 + 1/x², গতিকে x² + 1/x² = 4² − 2 = 14। মাজৰ পদ 2 নবিয়োগ কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-algebra-003",
+    "q": {
+      "en": "Given x + 1/x = 5, what is the value of x² + 1/x²?",
+      "as": "x + 1/x = 5 দিয়া আছে; x² + 1/x² ৰ মান নিৰ্ণয় কৰক।"
+    },
+    "options": [
+      {
+        "en": "27",
+        "as": "27"
+      },
+      {
+        "en": "23",
+        "as": "23"
+      },
+      {
+        "en": "25",
+        "as": "25"
+      },
+      {
+        "en": "21",
+        "as": "21"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Square the given relation: (x + 1/x)² = x² + 2 + 1/x², so x² + 1/x² = 5² − 2 = 23. Forgetting to subtract the middle term 2 is the trap.",
+      "as": "দিয়া সম্পৰ্কৰ বৰ্গ কৰিলে: (x + 1/x)² = x² + 2 + 1/x², গতিকে x² + 1/x² = 5² − 2 = 23। মাজৰ পদ 2 নবিয়োগ কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-algebra-004",
+    "q": {
+      "en": "Given x + 1/x = 6, what is the value of x² + 1/x²?",
+      "as": "x + 1/x = 6 দিয়া আছে; x² + 1/x² ৰ মান নিৰ্ণয় কৰক।"
+    },
+    "options": [
+      {
+        "en": "32",
+        "as": "32"
+      },
+      {
+        "en": "36",
+        "as": "36"
+      },
+      {
+        "en": "34",
+        "as": "34"
+      },
+      {
+        "en": "38",
+        "as": "38"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Square the given relation: (x + 1/x)² = x² + 2 + 1/x², so x² + 1/x² = 6² − 2 = 34. Forgetting to subtract the middle term 2 is the trap.",
+      "as": "দিয়া সম্পৰ্কৰ বৰ্গ কৰিলে: (x + 1/x)² = x² + 2 + 1/x², গতিকে x² + 1/x² = 6² − 2 = 34। মাজৰ পদ 2 নবিয়োগ কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-algebra-005",
+    "q": {
+      "en": "Given x + 1/x = 7, what is the value of x² + 1/x²?",
+      "as": "x + 1/x = 7 দিয়া আছে; x² + 1/x² ৰ মান নিৰ্ণয় কৰক।"
+    },
+    "options": [
+      {
+        "en": "45",
+        "as": "45"
+      },
+      {
+        "en": "49",
+        "as": "49"
+      },
+      {
+        "en": "51",
+        "as": "51"
+      },
+      {
+        "en": "47",
+        "as": "47"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Square the given relation: (x + 1/x)² = x² + 2 + 1/x², so x² + 1/x² = 7² − 2 = 47. Forgetting to subtract the middle term 2 is the trap.",
+      "as": "দিয়া সম্পৰ্কৰ বৰ্গ কৰিলে: (x + 1/x)² = x² + 2 + 1/x², গতিকে x² + 1/x² = 7² − 2 = 47। মাজৰ পদ 2 নবিয়োগ কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-algebra-006",
+    "q": {
+      "en": "When x + 1/x = 3, find the value of x³ + 1/x³.",
+      "as": "x + 1/x = 3 দিয়া আছে; x³ + 1/x³ ৰ মান নিৰ্ণয় কৰক।"
+    },
+    "options": [
+      {
+        "en": "27",
+        "as": "27"
+      },
+      {
+        "en": "24",
+        "as": "24"
+      },
+      {
+        "en": "18",
+        "as": "18"
+      },
+      {
+        "en": "21",
+        "as": "21"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Use a³ + b³ = (a + b)³ − 3ab(a + b) with ab = 1: x³ + 1/x³ = 3³ − 3 × 3 = 18. Cubing the sum without subtracting 3(x + 1/x) overcounts.",
+      "as": "a³ + b³ = (a + b)³ − 3ab(a + b) ব্যৱহাৰ কৰি, ab = 1: x³ + 1/x³ = 3³ − 3 × 3 = 18। 3(x + 1/x) নবিয়োগ কৰিলে বেছি পোৱা যায়।"
+    }
+  },
+  {
+    "id": "hard-math-algebra-007",
+    "q": {
+      "en": "When x + 1/x = 4, find the value of x³ + 1/x³.",
+      "as": "x + 1/x = 4 দিয়া আছে; x³ + 1/x³ ৰ মান নিৰ্ণয় কৰক।"
+    },
+    "options": [
+      {
+        "en": "55",
+        "as": "55"
+      },
+      {
+        "en": "52",
+        "as": "52"
+      },
+      {
+        "en": "64",
+        "as": "64"
+      },
+      {
+        "en": "60",
+        "as": "60"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Use a³ + b³ = (a + b)³ − 3ab(a + b) with ab = 1: x³ + 1/x³ = 4³ − 3 × 4 = 52. Cubing the sum without subtracting 3(x + 1/x) overcounts.",
+      "as": "a³ + b³ = (a + b)³ − 3ab(a + b) ব্যৱহাৰ কৰি, ab = 1: x³ + 1/x³ = 4³ − 3 × 4 = 52। 3(x + 1/x) নবিয়োগ কৰিলে বেছি পোৱা যায়।"
+    }
+  },
+  {
+    "id": "hard-math-algebra-008",
+    "q": {
+      "en": "When x + 1/x = 5, find the value of x³ + 1/x³.",
+      "as": "x + 1/x = 5 দিয়া আছে; x³ + 1/x³ ৰ মান নিৰ্ণয় কৰক।"
+    },
+    "options": [
+      {
+        "en": "110",
+        "as": "110"
+      },
+      {
+        "en": "120",
+        "as": "120"
+      },
+      {
+        "en": "113",
+        "as": "113"
+      },
+      {
+        "en": "125",
+        "as": "125"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Use a³ + b³ = (a + b)³ − 3ab(a + b) with ab = 1: x³ + 1/x³ = 5³ − 3 × 5 = 110. Cubing the sum without subtracting 3(x + 1/x) overcounts.",
+      "as": "a³ + b³ = (a + b)³ − 3ab(a + b) ব্যৱহাৰ কৰি, ab = 1: x³ + 1/x³ = 5³ − 3 × 5 = 110। 3(x + 1/x) নবিয়োগ কৰিলে বেছি পোৱা যায়।"
+    }
+  },
+  {
+    "id": "hard-math-algebra-009",
+    "q": {
+      "en": "The value of 1/(√7 + √3), after rationalising the denominator, is:",
+      "as": "হৰ পৰিমেয় কৰাৰ পিছত 1/(√7 + √3) ৰ মান:"
+    },
+    "options": [
+      {
+        "en": "√7 − √3",
+        "as": "√7 − √3"
+      },
+      {
+        "en": "(√3 − √7)/4",
+        "as": "(√3 − √7)/4"
+      },
+      {
+        "en": "(√7 + √3)/4",
+        "as": "(√7 + √3)/4"
+      },
+      {
+        "en": "(√7 − √3)/4",
+        "as": "(√7 − √3)/4"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Multiply by (√7 − √3)/(√7 − √3): the denominator becomes 7 − 3 = 4, so the value is (√7 − √3)/4. Rationalising with a plus sign leaves the surd in the denominator and is wrong.",
+      "as": "(√7 − √3)/(√7 − √3) ৰে পূৰণ কৰিলে হৰ 7 − 3 = 4 হয়, গতিকে মান (√7 − √3)/4। যোগ চিহ্নৰে পৰিমেয় কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-algebra-010",
+    "q": {
+      "en": "The value of 1/(√7 + √5), after rationalising the denominator, is:",
+      "as": "হৰ পৰিমেয় কৰাৰ পিছত 1/(√7 + √5) ৰ মান:"
+    },
+    "options": [
+      {
+        "en": "(√7 − √5)/2",
+        "as": "(√7 − √5)/2"
+      },
+      {
+        "en": "√7 − √5",
+        "as": "√7 − √5"
+      },
+      {
+        "en": "(√5 − √7)/2",
+        "as": "(√5 − √7)/2"
+      },
+      {
+        "en": "(√7 + √5)/2",
+        "as": "(√7 + √5)/2"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Multiply by (√7 − √5)/(√7 − √5): the denominator becomes 7 − 5 = 2, so the value is (√7 − √5)/2. Rationalising with a plus sign leaves the surd in the denominator and is wrong.",
+      "as": "(√7 − √5)/(√7 − √5) ৰে পূৰণ কৰিলে হৰ 7 − 5 = 2 হয়, গতিকে মান (√7 − √5)/2। যোগ চিহ্নৰে পৰিমেয় কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-algebra-011",
+    "q": {
+      "en": "The value of 1/(√11 + √7), after rationalising the denominator, is:",
+      "as": "হৰ পৰিমেয় কৰাৰ পিছত 1/(√11 + √7) ৰ মান:"
+    },
+    "options": [
+      {
+        "en": "(√11 + √7)/4",
+        "as": "(√11 + √7)/4"
+      },
+      {
+        "en": "(√11 − √7)/4",
+        "as": "(√11 − √7)/4"
+      },
+      {
+        "en": "(√7 − √11)/4",
+        "as": "(√7 − √11)/4"
+      },
+      {
+        "en": "√11 − √7",
+        "as": "√11 − √7"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Multiply by (√11 − √7)/(√11 − √7): the denominator becomes 11 − 7 = 4, so the value is (√11 − √7)/4. Rationalising with a plus sign leaves the surd in the denominator and is wrong.",
+      "as": "(√11 − √7)/(√11 − √7) ৰে পূৰণ কৰিলে হৰ 11 − 7 = 4 হয়, গতিকে মান (√11 − √7)/4। যোগ চিহ্নৰে পৰিমেয় কৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-algebra-012",
+    "q": {
+      "en": "If tan θ = 5/3, then the value of (sin θ + cos θ)/(sin θ − cos θ) is:",
+      "as": "যদি tan θ = 5/3, তেন্তে (sin θ + cos θ)/(sin θ − cos θ) ৰ মান:"
+    },
+    "options": [
+      {
+        "en": "4",
+        "as": "4"
+      },
+      {
+        "en": "1.6",
+        "as": "1.6"
+      },
+      {
+        "en": "1.67",
+        "as": "1.67"
+      },
+      {
+        "en": "0.25",
+        "as": "0.25"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Divide numerator and denominator by cos θ: (tan θ + 1)/(tan θ − 1) = (5/3 + 1)/(5/3 − 1) = 4. Using sin θ = 5 and cos θ = 3 directly is wrong unless the hypotenuse is handled.",
+      "as": "লৱ আৰু হৰক cos θ ৰে হৰণ কৰিলে: (tan θ + 1)/(tan θ − 1) = (5/3 + 1)/(5/3 − 1) = 4। hypotenuse নধৰি sin θ = 5, cos θ = 3 লোৱাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-algebra-013",
+    "q": {
+      "en": "If tan θ = 4/3, then the value of (sin θ + cos θ)/(sin θ − cos θ) is:",
+      "as": "যদি tan θ = 4/3, তেন্তে (sin θ + cos θ)/(sin θ − cos θ) ৰ মান:"
+    },
+    "options": [
+      {
+        "en": "0.14",
+        "as": "0.14"
+      },
+      {
+        "en": "7",
+        "as": "7"
+      },
+      {
+        "en": "1.33",
+        "as": "1.33"
+      },
+      {
+        "en": "1.75",
+        "as": "1.75"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Divide numerator and denominator by cos θ: (tan θ + 1)/(tan θ − 1) = (4/3 + 1)/(4/3 − 1) = 7. Using sin θ = 4 and cos θ = 3 directly is wrong unless the hypotenuse is handled.",
+      "as": "লৱ আৰু হৰক cos θ ৰে হৰণ কৰিলে: (tan θ + 1)/(tan θ − 1) = (4/3 + 1)/(4/3 − 1) = 7। hypotenuse নধৰি sin θ = 4, cos θ = 3 লোৱাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-algebra-014",
+    "q": {
+      "en": "If sin θ + cos θ = 1.4, then the value of sin θ cos θ is:",
+      "as": "যদি sin θ + cos θ = 1.4, তেন্তে sin θ cos θ ৰ মান:"
+    },
+    "options": [
+      {
+        "en": "0.7",
+        "as": "0.7"
+      },
+      {
+        "en": "1.48",
+        "as": "1.48"
+      },
+      {
+        "en": "1.96",
+        "as": "1.96"
+      },
+      {
+        "en": "0.48",
+        "as": "0.48"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Square the relation: sin²θ + cos²θ + 2 sin θ cos θ = 1.4², so 1 + 2 sin θ cos θ = 1.96 and sin θ cos θ = (1.96 − 1)/2 = 0.48. Forgetting that sin²θ + cos²θ = 1 is the trap.",
+      "as": "সম্পৰ্কৰ বৰ্গ কৰিলে: sin²θ + cos²θ + 2 sin θ cos θ = 1.4², গতিকে 1 + 2 sin θ cos θ = 1.96 আৰু sin θ cos θ = (1.96 − 1)/2 = 0.48। sin²θ + cos²θ = 1 পাহৰাটো ভুল।"
+    }
+  },
+  {
+    "id": "hard-math-algebra-015",
+    "q": {
+      "en": "If sin θ + cos θ = 1.2, then the value of sin θ cos θ is:",
+      "as": "যদি sin θ + cos θ = 1.2, তেন্তে sin θ cos θ ৰ মান:"
+    },
+    "options": [
+      {
+        "en": "1.22",
+        "as": "1.22"
+      },
+      {
+        "en": "1.44",
+        "as": "1.44"
+      },
+      {
+        "en": "0.6",
+        "as": "0.6"
+      },
+      {
+        "en": "0.22",
+        "as": "0.22"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Square the relation: sin²θ + cos²θ + 2 sin θ cos θ = 1.2², so 1 + 2 sin θ cos θ = 1.44 and sin θ cos θ = (1.44 − 1)/2 = 0.22. Forgetting that sin²θ + cos²θ = 1 is the trap.",
+      "as": "সম্পৰ্কৰ বৰ্গ কৰিলে: sin²θ + cos²θ + 2 sin θ cos θ = 1.2², গতিকে 1 + 2 sin θ cos θ = 1.44 আৰু sin θ cos θ = (1.44 − 1)/2 = 0.22। sin²θ + cos²θ = 1 পাহৰাটো ভুল।"
+    }
+  }
+]
