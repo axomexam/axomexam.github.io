@@ -35,6 +35,12 @@ ANSWER_RE = re.compile(
     r'<div class="qs6"[^>]*>.*?<div class="qs9" lang="as">.*?</div>', re.S)
 AS_ONLY_RE = re.compile(
     r'<div class="qs6"[^>]*>\s*<strong>উত্তৰ:</strong>.*?</span>\s*</div>', re.S)
+EN_EXPL_RE = re.compile(
+    r'<div class="qs7"[^>]*>\s*<strong>Explanation:</strong>.*?</div>\s*'
+    r'<div class="qs9"[^>]*>.*?</div>', re.S)
+AS_EXPL_RE = re.compile(
+    r'(<div class="qs6"[^>]*>\s*<strong>উত্তৰ:</strong>.*?</span>\s*</div>)\s*'
+    r'<div class="qs9"[^>]*>.*?</div>', re.S)
 
 
 def split_items(doc):
@@ -43,6 +49,9 @@ def split_items(doc):
 
 
 def inject(doc, mapping):
+    """Put exactly the explanation the data file asks for after each answer.
+    Any block an earlier run left behind is removed first, so the tool is
+    idempotent and repairs its own output."""
     head, items = split_items(doc)
     done = missed = 0
     for idx, chunk in enumerate(items, 1):
@@ -50,21 +59,21 @@ def inject(doc, mapping):
         if not entry:
             missed += 1
             continue
-        if "Explanation:" in chunk:
-            done += 1
-            continue
-        m = ANSWER_RE.search(chunk)
-        if m:
+        clean = AS_EXPL_RE.sub(r"\1", EN_EXPL_RE.sub("", chunk))
+        # The two page shapes differ: the English page answers in qs6 + qs9 and
+        # explains in qs7 + qs9, the Assamese twin answers in qs6 alone.
+        if 'lang="en"' in clean:
+            m = ANSWER_RE.search(clean)
             block = ('<div class="qs7" lang="en"><strong>Explanation:</strong> '
                      f'{html.escape(entry["en"], quote=False)}</div>'
                      f'<div class="qs9" lang="as">{html.escape(entry["as"], quote=False)}</div>')
         else:
-            m = AS_ONLY_RE.search(chunk)
-            if not m:
-                missed += 1
-                continue
+            m = AS_ONLY_RE.search(clean)
             block = f'<div class="qs9" lang="as">{html.escape(entry["as"], quote=False)}</div>'
-        items[idx - 1] = chunk[:m.end()] + block + chunk[m.end():]
+        if not m:
+            missed += 1
+            continue
+        items[idx - 1] = clean[:m.end()] + block + clean[m.end():]
         done += 1
     doc = head + "".join('<div class="qa-item' + c for c in items)
     if done == len(items) and missed == 0 and items:
