@@ -33,6 +33,8 @@ AS_STRONG = "প্ৰতিটো প্ৰশ্ন দ্বিভাষি�
 
 ANSWER_RE = re.compile(
     r'<div class="qs6"[^>]*>.*?<div class="qs9" lang="as">.*?</div>', re.S)
+EN_PLAIN_ANSWER_RE = re.compile(
+    r'<div class="qs6"[^>]*>.*?</div>', re.S)
 AS_ONLY_RE = re.compile(
     r'<div class="qs6"[^>]*>\s*<strong>উত্তৰ:</strong>.*?</span>\s*</div>', re.S)
 EN_EXPL_RE = re.compile(
@@ -63,7 +65,7 @@ def inject(doc, mapping):
         # The two page shapes differ: the English page answers in qs6 + qs9 and
         # explains in qs7 + qs9, the Assamese twin answers in qs6 alone.
         if 'lang="en"' in clean:
-            m = ANSWER_RE.search(clean)
+            m = ANSWER_RE.search(clean) or EN_PLAIN_ANSWER_RE.search(clean)
             block = ('<div class="qs7" lang="en"><strong>Explanation:</strong> '
                      f'{html.escape(entry["en"], quote=False)}</div>'
                      f'<div class="qs9" lang="as">{html.escape(entry["as"], quote=False)}</div>')
