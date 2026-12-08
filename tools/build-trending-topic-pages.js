@@ -516,6 +516,8 @@ function main() {
 
     const shortTitle = titleFromTopic(d);
     const twin = TWIN_TOPICS.has(id);
+    /* A set with no explanation cannot claim one in its credit line. */
+    const hasExplanation = qs.some((q) => q.ex && (q.ex.en || q.ex.as));
     const seo = {
       name: shortTitle,
       title: `${shortTitle} Questions with Answers — ADRE, APSC`,
@@ -526,8 +528,16 @@ function main() {
         ? "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
         : "noindex, follow",
       twin,
-      credit: `${loc(d.title, "en")} is a high-demand revision set for Assam competitive exams. The questions are arranged to be read quickly and revised often, and each one is followed by the answer and a plain-language explanation. Facts are checked against standard reference material and publicly available sources, and any correction reported by a reader is reviewed and applied.`,
-      creditAs: `${loc(d.title, "as")} অসমৰ প্ৰতিযোগিতামূলক পৰীক্ষাৰ বাবে এটা অতি চাহিদাসম্পন্ন পুনৰালোচনা সংগ্ৰহ। প্ৰতিটো প্ৰশ্ন দ্বিভাষিক আৰু প্ৰতিটো উত্তৰ চমুকৈ ব্যাখ্যা কৰা হৈছে। তথ্য মানক প্ৰসংগ পুথি আৰু বিশ্বাসযোগ্য অনলাইন উৎসৰ সৈতে মিলাই পৰীক্ষা কৰা হয়।`,
+      credit: `${loc(d.title, "en")} is a high-demand revision set for Assam competitive exams. The questions are arranged to be read quickly and revised often, ${
+        hasExplanation
+          ? "and each one is followed by the answer and a plain-language explanation."
+          : "and each one is followed by the answer, while the notes above explain the concepts the questions test."
+      } Facts are checked against standard reference material and publicly available sources, and any correction reported by a reader is reviewed and applied.`,
+      creditAs: `${loc(d.title, "as")} অসমৰ প্ৰতিযোগিতামূলক পৰীক্ষাৰ বাবে এটা অতি চাহিদাসম্পন্ন পুনৰালোচনা সংগ্ৰহ। ${
+        hasExplanation
+          ? "প্ৰতিটো প্ৰশ্ন দ্বিভাষিক আৰু প্ৰতিটো উত্তৰ চমুকৈ ব্যাখ্যা কৰা হৈছে।"
+          : "প্ৰতিটো প্ৰশ্ন দ্বিভাষিক আৰু প্ৰতিটো প্ৰশ্নৰ উত্তৰ দিয়া হৈছে; ওপৰৰ টোকাত প্ৰশ্নই পৰীক্ষা কৰা ধাৰণাসমূহ ব্যাখ্যা কৰা হৈছে।"
+      } তথ্য মানক প্ৰসংগ পুথি আৰু বিশ্বাসযোগ্য অনলাইন উৎসৰ সৈতে মিলাই পৰীক্ষা কৰা হয়।`,
     };
     const iso = gitDate(`data/trending-topics/${f}`);
     const today = new Date().toISOString().slice(0, 10);

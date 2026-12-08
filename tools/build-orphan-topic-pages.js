@@ -525,11 +525,25 @@ function buildPage(spec, qs) {
     </div>
   </section>`;
 
+  /* The credit line must describe what the page actually contains: a page
+     with no per-question explanation cannot promise one. */
+  const hasExplanation = qs.some((q) => {
+    const ex = q.explanation;
+    return Boolean(
+      (ex && (typeof ex === "object" ? ex.en || ex.as : ex)) ||
+        q.explanation_en ||
+        q.explanation_as
+    );
+  });
   const credit = applySourcesLine(
     shell.credit.replace(
       /<p style="margin:0 0 12px;">[\s\S]*?<\/p>/,
       `<p style="margin:0 0 12px;">${escapeHtml(
-        `${spec.h1} is a scoring area in almost every Assam recruitment examination. The questions on this page are arranged to be read quickly and revised often, and each one is followed by the answer and a plain-language explanation. Facts are checked against standard reference material and publicly available sources.`
+        `${spec.h1} is a scoring area in almost every Assam recruitment examination. The questions on this page are arranged to be read quickly and revised often, ${
+          hasExplanation
+            ? "and each one is followed by the answer and a plain-language explanation."
+            : "and each one is followed by the answer, while the notes above explain the concepts the questions test."
+        } Facts are checked against standard reference material and publicly available sources.`
       )}</p>`
     ),
     spec.route
