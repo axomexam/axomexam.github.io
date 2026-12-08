@@ -91,6 +91,19 @@ def targets():
             yield page, os.path.join(base, name)
 
 
+def strip_explanations(doc):
+    return AS_EXPL_RE.sub(r"\1", EN_EXPL_RE.sub("", doc))
+
+
+def same_apart_from_explanations(old, new):
+    """True when the only difference between the two documents is the
+    explanation blocks (and the sentence that introduces them)."""
+    def normalise(doc):
+        doc = strip_explanations(doc)
+        return doc.replace(EN_STRONG, EN_WEAK).replace(AS_STRONG, AS_WEAK)
+    return normalise(old) == normalise(new)
+
+
 changed = total = 0
 for page, datafile in sorted(targets()):
     mapping = json.load(open(datafile, encoding="utf-8"))
@@ -102,6 +115,9 @@ for page, datafile in sorted(targets()):
         new, done = inject(doc, mapping)
         if not done and new == doc:
             continue
+        if not same_apart_from_explanations(doc, new):
+            raise SystemExit(f"refusing to write {path}: text outside the "
+                             "explanation blocks would change")
         total += done
         changed += 1
         print(f"{'would update' if CHECK else 'updated'}: {path} (+{done})")
