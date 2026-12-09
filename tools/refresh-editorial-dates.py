@@ -82,19 +82,23 @@ def main():
         if 'data-axo-editorial-credit="1"' not in s:
             skipped += 1
             continue
-        assamese = f.startswith("as/")
-        label = "শেহতীয়া আপডেট:" if assamese else "Last updated:"
-        pat = re.compile(r"(<strong>%s</strong>\s*)([^<]+)" % re.escape(label))
-        hit = pat.search(s)
         true = dates.get(f)
-        if not hit or not true:
+        if not true:
             skipped += 1
             continue
-        printed = parse_printed(hit.group(2))
+        # English topic pages carry an Assamese copy of the credit block and vice
+        # versa, so both labels are refreshed in their own language.
         new_s = s
-        if printed is None or true > printed:
-            new_s = pat.sub(lambda m: m.group(1) + render(true, assamese), s, count=1)
-            moved += 1
+        for label, assamese in (("Last updated:", False),
+                                ("শেহতীয়া আপডেট:", True)):
+            pat = re.compile(r"(<strong>%s</strong>\s*)([^<]+)" % re.escape(label))
+            hit = pat.search(new_s)
+            if not hit:
+                continue
+            printed = parse_printed(hit.group(2))
+            if printed is None or true > printed:
+                new_s = pat.sub(lambda m: m.group(1) + render(true, assamese), new_s, count=1)
+                moved += 1
         # schema dates, once per page
         if '"dateModified"' not in new_s:
             pub = None
@@ -102,8 +106,9 @@ def main():
             pm = pubpat.search(new_s)
             if pm:
                 pub = parse_printed(pm.group(1))
-            if not pub and printed:
-                pub = printed
+            if not pub:
+                pm2 = re.search(r"<strong>(?:Published|প্ৰকাশিত):</strong>\s*([^<]+)", new_s)
+                pub = parse_printed(pm2.group(1)) if pm2 else None
             ins = ""
             if pub:
                 ins += '"datePublished":"%s",' % pub
