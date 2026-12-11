@@ -232,7 +232,7 @@ const UI = {
     tip: "Exam tip",
     hubTitle: "Short Notes for Assam Competitive Exams",
     hubDesc:
-      "Free bilingual short notes for ADRE, Assam Police, APSC, SSC and Railway exams — one-page revision of Assam history, geography, polity and science.",
+      "Free bilingual short notes for ADRE, Assam Police, APSC, SSC and Railway exams — one-page revision of Assam and world history, geography, polity and science.",
     hubIntro:
       "Short Notes are one-page revision sheets, not full chapters. Each note keeps only what an objective paper asks: the dates, names, articles, units and one-line reasons you need in the last week before the exam.",
     credit:
@@ -290,7 +290,7 @@ const UI = {
     tip: "পৰীক্ষাৰ টিপছ",
     hubTitle: "অসম প্ৰতিযোগিতামূলক পৰীক্ষাৰ বাবে চমু টোকা",
     hubDesc:
-      "ADRE, অসম আৰক্ষী, APSC, SSC আৰু ৰে’লৱে পৰীক্ষাৰ বাবে বিনামূলীয়া দ্বিভাষিক চমু টোকা — অসম ইতিহাস, ভূগোল, ৰাজনীতি আৰু বিজ্ঞানৰ এক-পৃষ্ঠাৰ পুনৰালোচনা।",
+      "ADRE, অসম আৰক্ষী, APSC, SSC আৰু ৰে’লৱে পৰীক্ষাৰ বাবে বিনামূলীয়া দ্বিভাষিক চমু টোকা — অসম আৰু বিশ্ব ইতিহাস, ভূগোল, ৰাজনীতি আৰু বিজ্ঞানৰ এক-পৃষ্ঠাৰ পুনৰালোচনা।",
     hubIntro:
       "চমু টোকা সম্পূৰ্ণ অধ্যায় নহয় — এক-পৃষ্ঠাৰ পুনৰালোচনা পত্ৰ। প্ৰতিটো টোকাত বস্তুনিষ্ঠ প্ৰশ্নপত্ৰই সোধা কথাখিনিহে ৰখা হয়: তাৰিখ, নাম, অনুচ্ছেদ, একক আৰু এশাৰী কাৰণ — পৰীক্ষাৰ আগৰ শেষ সপ্তাহত যিখিনি প্ৰয়োজন।",
     credit:
