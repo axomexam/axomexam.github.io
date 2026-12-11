@@ -434,7 +434,7 @@ function faqBlock(lang, faq) {
 function noteHTML(note, lang, cat) {
   const u = UI[lang];
   const n = note[lang];
-  const facts = n.facts
+  const facts = (n.facts || [])
     .map(([k, v]) => `<div class="sn-fact"><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`)
     .join("");
 
@@ -460,7 +460,7 @@ function noteHTML(note, lang, cat) {
     : "";
 
   const table = n.table
-    ? `<div class="sn-table-wrap"><table class="sn-table"><thead><tr>${n.table.head
+    ? `<div class="sn-table-wrap"><table class="sn-table">${n.table.caption ? `<caption>${esc(n.table.caption)}</caption>` : ""}<thead><tr>${n.table.head
         .map((h) => `<th scope="col">${esc(h)}</th>`)
         .join("")}</tr></thead><tbody>${n.table.rows
         .map((row) => `<tr>${row.map((c) => `<td>${esc(c)}</td>`).join("")}</tr>`)
@@ -476,10 +476,9 @@ function noteHTML(note, lang, cat) {
   return `<article class="sn-note" id="note-${note.slug}" style="--c:${cat.color}">
       <h2>${esc(n.title)}</h2>
       <p class="sn-intro">${esc(n.intro)}</p>
-      <dl class="sn-facts">${facts}</dl>
+      ${facts ? `<dl class="sn-facts">${facts}</dl>` : ""}
       ${chart}
-      ${sections}
-      ${table}
+      ${note.tableFirst ? `${table}${sections}` : `${sections}${table}`}
       ${tip}
       ${sources ? `<p class="sn-src">${u.sources}: ${sources}</p>` : ""}
       <p class="sn-src">${u.updated}: ${esc(dateLabel(note.updated, lang))}</p>
