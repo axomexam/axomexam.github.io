@@ -6698,6 +6698,12 @@ Wiring that must stay in place:
   load instead of a stale SPA render.
 - `tools/build-as-twins.js` — skips `short-notes*`; this feature owns its own
   Assamese pages and must not be overwritten by the twin generator.
+- The six group names (Assam History, Indian History, World History, Assam
+  Geography, Indian Geography, World Geography) are **filters only** — they are
+  not subjects and must not appear as cards (owner rule, 11 Dec 2026). A group
+  with no subject yet renders as a dimmed, non-clickable chip.
+- The grid holds exactly the 55 subjects the owner listed. `build-short-notes.js`
+  deletes `short-notes/<slug>/` directories that no longer map to a subject.
 - Hub filter row: `categories.json` has a `groups` array (Assam History, Indian
   History, World History, Assam Geography, Indian Geography, World Geography,
   Polity & Constitution, Science, Awards & Culture, Others) and every category

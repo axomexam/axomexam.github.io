@@ -60,7 +60,8 @@ Commit the JSON **and** the regenerated HTML. The build is idempotent.
 ## Sections (the filter row)
 
 `categories.json` also carries `groups` — the filter chips shown above the card
-grid (Assam History, Indian History, World History, Assam Geography, Indian
+grid. A group is never a subject: do not add a category whose slug equals a
+group slug, or it will show up as a card as well. (Assam History, Indian History, World History, Assam Geography, Indian
 Geography, World Geography, Polity & Constitution, Science, Awards & Culture,
 Others). Each category picks one with its `group`
 field; anything unset falls back to `others`. Filters are client-side only:

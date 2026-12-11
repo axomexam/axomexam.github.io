@@ -374,11 +374,15 @@ function langBar(lang, slug) {
    crawler or from a reader with scripts off. */
 function filterBar(lang) {
   const u = UI[lang];
+  const chip = (g) => {
+    const label = esc(g[lang].name);
+    const has = CATEGORIES.some((c) => c.group === g.slug);
+    if (!has) return `<span class="sn-filter is-empty" title="${u.soon}">${label}</span>`;
+    return `<button type="button" class="sn-filter" data-sn-filter="${g.slug}" aria-pressed="false">${label}</button>`;
+  };
   const chips = [
     `<button type="button" class="sn-filter is-active" data-sn-filter="all" aria-pressed="true">${u.filterAll}</button>`,
-    ...GROUPS.map(
-      (g) => `<button type="button" class="sn-filter" data-sn-filter="${g.slug}" aria-pressed="false">${esc(g[lang].name)}</button>`
-    ),
+    ...GROUPS.map(chip),
   ];
   return `<div class="sn-filters" role="group" aria-label="${u.filterLabel}">${chips.join("")}</div>`;
 }
@@ -692,6 +696,22 @@ for (const [rel, html] of out) {
   if (!CHECK) {
     fs.mkdirSync(path.dirname(file), { recursive: true });
     fs.writeFileSync(file, html);
+  }
+}
+
+/* drop pages for subjects that no longer exist or no longer have notes */
+if (!CHECK) {
+  const keep = new Set(catsWithNotes.map((c) => c.slug));
+  for (const base of ["short-notes", "as/short-notes"]) {
+    const dir = path.join(ROOT, base);
+    if (!fs.existsSync(dir)) continue;
+    for (const name of fs.readdirSync(dir)) {
+      const p = path.join(dir, name);
+      if (!fs.statSync(p).isDirectory() || keep.has(name)) continue;
+      if (!fs.existsSync(path.join(p, "index.html"))) continue;
+      fs.rmSync(p, { recursive: true, force: true });
+      changedFiles.push(`${base}/${name}/ (removed)`);
+    }
   }
 }
 
