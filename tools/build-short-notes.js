@@ -460,10 +460,15 @@ function noteHTML(note, lang, cat) {
     : "";
 
   const table = n.table
-    ? `<div class="sn-table-wrap"><table class="sn-table">${n.table.caption ? `<caption>${esc(n.table.caption)}</caption>` : ""}<thead><tr>${n.table.head
+    ? `<div class="sn-table-wrap"><table class="sn-table${n.table.serial ? " sn-table-serial" : ""}">${n.table.caption ? `<caption>${esc(n.table.caption)}</caption>` : ""}<thead><tr>${n.table.head
         .map((h) => `<th scope="col">${esc(h)}</th>`)
         .join("")}</tr></thead><tbody>${n.table.rows
-        .map((row) => `<tr>${row.map((c) => `<td>${esc(c)}</td>`).join("")}</tr>`)
+        .map(
+          (row) =>
+            `<tr>${row
+              .map((c, i) => `<td data-label="${esc(n.table.head[i] || "")}">${esc(c)}</td>`)
+              .join("")}</tr>`
+        )
         .join("")}</tbody></table></div>`
     : "";
 

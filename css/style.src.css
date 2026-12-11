@@ -3748,9 +3748,47 @@ body[data-lang="as"] .sn-page { font-family: var(--font-as); }
   .sn-filters::-webkit-scrollbar { display: none; }
   .sn-filter { flex: 0 0 auto; padding: 8px 14px; font-size: .84rem; white-space: nowrap; }
   .sn-chart { padding: 12px 12px 10px; }
-  .sn-chart-row { grid-template-columns: 92px 1fr 64px; gap: 8px; }
-  .sn-chart-label { font-size: .72rem; }
-  .sn-chart-val { font-size: .68rem; }
+  /* Label and value share the first line, the bar takes the full width below:
+     a three-column grid squeezes the bars too hard on a phone. */
+  .sn-chart-row {
+    grid-template-columns: 1fr auto; gap: 3px 8px; padding: 6px 0 3px;
+    grid-template-areas: "label val" "bar bar";
+  }
+  .sn-chart-label { grid-area: label; font-size: .76rem; }
+  .sn-chart-val { grid-area: val; font-size: .7rem; }
+  .sn-chart-track { grid-area: bar; height: 9px; }
+
+  /* Stack the table into one card per row so nothing is cut off sideways. */
+  .sn-table-wrap { overflow: visible; border: 0; border-radius: 0; margin: 16px 0 6px; }
+  .sn-table { min-width: 0; width: 100%; font-size: .84rem; display: block; }
+  .sn-table thead { display: none; }
+  .sn-table caption { display: block; width: 100%; padding: 0 0 8px; font-size: .8rem; }
+  .sn-table tbody { display: block; }
+  .sn-table tr {
+    display: block; position: relative; margin-bottom: 8px;
+    padding: 10px 12px 8px; border: 1px solid var(--line); border-radius: 10px;
+    background: var(--card);
+  }
+  .sn-table td {
+    display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 10px;
+    padding: 4px 0 0; border: 0; font-size: .78rem;
+  }
+  .sn-table td::before {
+    content: attr(data-label); flex: 0 0 auto; font-size: .66rem; font-weight: 800;
+    letter-spacing: .4px; text-transform: uppercase; color: var(--ink-faint);
+  }
+  .sn-table td:last-child { font-weight: 700; color: var(--ink); }
+  /* A serial column is furniture on a phone: show the number as a corner badge
+     and promote the next cell to the card title. */
+  .sn-table-serial td:first-child {
+    display: block; position: absolute; top: 10px; right: 12px; padding: 0;
+    font-size: .7rem; font-weight: 800; color: var(--ink-faint);
+  }
+  .sn-table-serial td:first-child::before { content: "#"; }
+  .sn-table-serial td:nth-child(2) {
+    padding: 0 34px 0 0; font-size: .88rem; font-weight: 700; color: var(--ink);
+  }
+  .sn-table-serial td:nth-child(2)::before { display: none; }
   .sn-head { padding: 16px 16px 14px; border-radius: 14px; margin: 2px 0 16px; }
   .sn-head h1 { font-size: clamp(1.5rem, 6.6vw, 1.95rem); }
   .sn-head h1::after { margin-top: 11px; height: 3px; width: 48px; }
