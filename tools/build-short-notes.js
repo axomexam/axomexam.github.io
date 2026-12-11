@@ -369,19 +369,16 @@ function langBar(lang, slug) {
   const en = langPath("en", slug);
   const as = langPath("as", slug);
   return `<div class="sn-toolbar">
-      <div class="sn-lang" role="group" aria-label="${u.readIn}">
-        <span class="sn-lang-label">${u.readIn}</span>
+      <div class="lang-switch sn-lang-switch" role="group" aria-label="${u.readIn}">
         ${
           lang === "en"
-            ? `<span class="sn-lang-btn is-active" lang="en" aria-current="true">English</span><a class="sn-lang-btn" href="${as}" hreflang="as" lang="as">অসমীয়া</a>`
-            : `<a class="sn-lang-btn" href="${en}" hreflang="en" lang="en">English</a><span class="sn-lang-btn is-active" lang="as" aria-current="true">অসমীয়া</span>`
+            ? `<span class="lang-btn active" lang="en" aria-current="true">English</span><a class="lang-btn" href="${as}" hreflang="as" lang="as">অসমীয়া</a>`
+            : `<a class="lang-btn" href="${en}" hreflang="en" lang="en">English</a><span class="lang-btn active" lang="as" aria-current="true">অসমীয়া</span>`
         }
       </div>
     </div>`;
 }
 
-/* Keep the active chip in view on a long subject list without needing a
-   user scroll. Purely cosmetic: the page reads fine with the script off. */
 /* Filters sit above the flat card grid: pick a section to narrow the list.
    Without JavaScript every card stays visible, so nothing is hidden from a
    crawler or from a reader with scripts off. */
