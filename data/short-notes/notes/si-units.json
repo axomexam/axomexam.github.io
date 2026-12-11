@@ -7,28 +7,197 @@
     "title": "SI Units and Symbols",
     "intro": "The International System of Units (SI) has 7 base units, and every other unit is built from them. Questions usually ask either a base unit or the unit named after a scientist.",
     "facts": [
-      ["Number of base units", "7"],
-      ["Unit of length", "metre (m)"],
-      ["Unit of mass", "kilogram (kg)"],
-      ["Unit of time", "second (s)"],
-      ["Unit of temperature", "kelvin (K)"],
-      ["Base unit with a prefix", "kilogram"]
+      [
+        "Number of base units",
+        "7"
+      ],
+      [
+        "Unit of length",
+        "metre (m)"
+      ],
+      [
+        "Unit of mass",
+        "kilogram (kg)"
+      ],
+      [
+        "Unit of time",
+        "second (s)"
+      ],
+      [
+        "Unit of temperature",
+        "kelvin (K)"
+      ],
+      [
+        "Base unit with a prefix",
+        "kilogram"
+      ]
     ],
     "table": {
-      "head": ["Quantity", "SI unit", "Symbol"],
+      "head": [
+        "Quantity",
+        "SI unit",
+        "Symbol"
+      ],
       "rows": [
-        ["Length", "metre", "m"],
-        ["Mass", "kilogram", "kg"],
-        ["Time", "second", "s"],
-        ["Electric current", "ampere", "A"],
-        ["Thermodynamic temperature", "kelvin", "K"],
-        ["Amount of substance", "mole", "mol"],
-        ["Luminous intensity", "candela", "cd"]
+        [
+          "Length",
+          "metre",
+          "m"
+        ],
+        [
+          "Mass",
+          "kilogram",
+          "kg"
+        ],
+        [
+          "Time",
+          "second",
+          "s"
+        ],
+        [
+          "Electric current",
+          "ampere",
+          "A"
+        ],
+        [
+          "Thermodynamic temperature",
+          "kelvin",
+          "K"
+        ],
+        [
+          "Amount of substance",
+          "mole",
+          "mol"
+        ],
+        [
+          "Luminous intensity",
+          "candela",
+          "cd"
+        ]
       ]
     },
     "sections": [
       {
-        "h": "Derived units with special names",
+        "h": "The Seven Base Units",
+        "table": {
+          "head": [
+            "Quantity",
+            "Unit",
+            "Symbol"
+          ],
+          "rows": [
+            [
+              "Length",
+              "metre",
+              "m"
+            ],
+            [
+              "Mass",
+              "kilogram",
+              "kg"
+            ],
+            [
+              "Time",
+              "second",
+              "s"
+            ],
+            [
+              "Electric current",
+              "ampere",
+              "A"
+            ],
+            [
+              "Temperature",
+              "kelvin",
+              "K"
+            ],
+            [
+              "Amount of substance",
+              "mole",
+              "mol"
+            ],
+            [
+              "Luminous intensity",
+              "candela",
+              "cd"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Prefixes and Their Powers",
+        "table": {
+          "head": [
+            "Prefix",
+            "Symbol",
+            "Power"
+          ],
+          "rows": [
+            [
+              "tera",
+              "T",
+              "10¹²"
+            ],
+            [
+              "giga",
+              "G",
+              "10⁹"
+            ],
+            [
+              "mega",
+              "M",
+              "10⁶"
+            ],
+            [
+              "kilo",
+              "k",
+              "10³"
+            ],
+            [
+              "hecto",
+              "h",
+              "10²"
+            ],
+            [
+              "deca",
+              "da",
+              "10¹"
+            ],
+            [
+              "deci",
+              "d",
+              "10⁻¹"
+            ],
+            [
+              "centi",
+              "c",
+              "10⁻²"
+            ],
+            [
+              "milli",
+              "m",
+              "10⁻³"
+            ],
+            [
+              "micro",
+              "µ",
+              "10⁻⁶"
+            ],
+            [
+              "nano",
+              "n",
+              "10⁻⁹"
+            ],
+            [
+              "pico",
+              "p",
+              "10⁻¹²"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Derived Units with Special Names",
         "points": [
           "Force — newton (N), named after Isaac Newton.",
           "Energy and work — joule (J), named after James Prescott Joule.",
@@ -41,6 +210,17 @@
           "Radioactivity — becquerel (Bq); absorbed dose — gray (Gy); equivalent dose — sievert (Sv).",
           "Illuminance — lux (lx); luminous flux — lumen (lm); catalytic activity — katal (kat)."
         ]
+      },
+      {
+        "h": "Exam Facts & Common Traps",
+        "points": [
+          "The kilogram is the only base unit that already carries a prefix, so a thousand kilograms is a megagram, never a kilokilogram.",
+          "Force is the newton and pressure the pascal, which is one newton per square metre; the two names are swapped in papers more than any other pair here.",
+          "The kelvin takes no degree sign and no word of degree; zero kelvin is absolute zero, about minus 273.15 Celsius.",
+          "The mole counts particles, 6.022 times ten to the 23 of them, and it is not a unit of mass.",
+          "Candela is luminous intensity, lumen the flux and lux the flux per square metre; three light units, three different jobs.",
+          "Hertz is one cycle per second and the becquerel one decay per second, so both read as per second but they measure different things."
+        ]
       }
     ],
     "tip": "The kilogram is the only base unit that already carries a prefix. Remember it with the seven: m, kg, s, A, K, mol, cd."
@@ -49,28 +229,197 @@
     "title": "SI একক আৰু সংকেত",
     "intro": "আন্তঃৰাষ্ট্ৰীয় একক ব্যৱস্থা (SI) ত 7 টা মূল একক আছে, আৰু বাকী সকলো একক এইবোৰৰ পৰাই গঠিত। প্ৰশ্নত সাধাৰণতে মূল একক বা বিজ্ঞানীৰ নামত থকা একক সোধা হয়।",
     "facts": [
-      ["মূল এককৰ সংখ্যা", "7"],
-      ["দীঘৰ একক", "মিটাৰ (m)"],
-      ["ভৰৰ একক", "কিলোগ্ৰাম (kg)"],
-      ["সময়ৰ একক", "ছেকেণ্ড (s)"],
-      ["উষ্ণতাৰ একক", "কেলভিন (K)"],
-      ["উপসৰ্গ থকা মূল একক", "কিলোগ্ৰাম"]
+      [
+        "মূল এককৰ সংখ্যা",
+        "7"
+      ],
+      [
+        "দীঘৰ একক",
+        "মিটাৰ (m)"
+      ],
+      [
+        "ভৰৰ একক",
+        "কিলোগ্ৰাম (kg)"
+      ],
+      [
+        "সময়ৰ একক",
+        "ছেকেণ্ড (s)"
+      ],
+      [
+        "উষ্ণতাৰ একক",
+        "কেলভিন (K)"
+      ],
+      [
+        "উপসৰ্গ থকা মূল একক",
+        "কিলোগ্ৰাম"
+      ]
     ],
     "table": {
-      "head": ["ৰাশি", "SI একক", "সংকেত"],
+      "head": [
+        "ৰাশি",
+        "SI একক",
+        "সংকেত"
+      ],
       "rows": [
-        ["দীঘ", "মিটাৰ", "m"],
-        ["ভৰ", "কিলোগ্ৰাম", "kg"],
-        ["সময়", "ছেকেণ্ড", "s"],
-        ["বিদ্যুৎ প্ৰৱাহ", "এম্পিয়াৰ", "A"],
-        ["তাপগতীয় উষ্ণতা", "কেলভিন", "K"],
-        ["পদাৰ্থৰ পৰিমাণ", "ম’ল", "mol"],
-        ["দীপ্তি তীব্ৰতা", "কেণ্ডেলা", "cd"]
+        [
+          "দীঘ",
+          "মিটাৰ",
+          "m"
+        ],
+        [
+          "ভৰ",
+          "কিলোগ্ৰাম",
+          "kg"
+        ],
+        [
+          "সময়",
+          "ছেকেণ্ড",
+          "s"
+        ],
+        [
+          "বিদ্যুৎ প্ৰৱাহ",
+          "এম্পিয়াৰ",
+          "A"
+        ],
+        [
+          "তাপগতীয় উষ্ণতা",
+          "কেলভিন",
+          "K"
+        ],
+        [
+          "পদাৰ্থৰ পৰিমাণ",
+          "ম’ল",
+          "mol"
+        ],
+        [
+          "দীপ্তি তীব্ৰতা",
+          "কেণ্ডেলা",
+          "cd"
+        ]
       ]
     },
     "sections": [
       {
-        "h": "বিশেষ নাম থকা উৎপন্ন একক",
+        "h": "সাতটা মূল একক",
+        "table": {
+          "head": [
+            "ৰাশি",
+            "একক",
+            "সংকেত"
+          ],
+          "rows": [
+            [
+              "দৈৰ্ঘ্য",
+              "মিটাৰ",
+              "m"
+            ],
+            [
+              "ভৰ",
+              "কিলোগ্ৰাম",
+              "kg"
+            ],
+            [
+              "সময়",
+              "ছেকেণ্ড",
+              "s"
+            ],
+            [
+              "বিদ্যুৎ প্ৰৱাহ",
+              "এম্পিয়াৰ",
+              "A"
+            ],
+            [
+              "উষ্ণতা",
+              "কেলভিন",
+              "K"
+            ],
+            [
+              "পদাৰ্থৰ পৰিমাণ",
+              "ম’ল",
+              "mol"
+            ],
+            [
+              "দীপ্তি তীব্ৰতা",
+              "কেণ্ডেলা",
+              "cd"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "উপসৰ্গ আৰু তাৰ ঘাত",
+        "table": {
+          "head": [
+            "উপসৰ্গ",
+            "সংকেত",
+            "ঘাত"
+          ],
+          "rows": [
+            [
+              "টেৰা",
+              "T",
+              "১০¹²"
+            ],
+            [
+              "গিগা",
+              "G",
+              "১০⁹"
+            ],
+            [
+              "মেগা",
+              "M",
+              "১০⁶"
+            ],
+            [
+              "কিল’",
+              "k",
+              "১০³"
+            ],
+            [
+              "হেক্ট’",
+              "h",
+              "১০²"
+            ],
+            [
+              "ডেকা",
+              "da",
+              "১০¹"
+            ],
+            [
+              "ডেচি",
+              "d",
+              "১০⁻¹"
+            ],
+            [
+              "চেণ্টি",
+              "c",
+              "১০⁻²"
+            ],
+            [
+              "মিলি",
+              "m",
+              "১০⁻³"
+            ],
+            [
+              "মাইক্ৰ’",
+              "µ",
+              "১০⁻⁶"
+            ],
+            [
+              "নেন’",
+              "n",
+              "১০⁻⁹"
+            ],
+            [
+              "পিক’",
+              "p",
+              "১০⁻¹²"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "বিশেষ নাম থকা যৌগিক একক",
         "points": [
           "বল — নিউটন (N), আইজাক নিউটনৰ নামত।",
           "শক্তি আৰু কাৰ্য — জুল (J), জেমছ প্ৰেছকট জুলৰ নামত।",
@@ -83,12 +432,29 @@
           "তেজস্ক্রিয়তা — বেকেৰেল (Bq); শোষিত মাত্ৰা — গ্ৰে (Gy); সমতুল্য মাত্ৰা — ছিভাৰ্ট (Sv)।",
           "দীপ্তি — লাক্স (lx); দীপ্তি ফ্লাক্স — লুমেন (lm); অনুঘটক সক্ৰিয়তা — কেটাল (kat)।"
         ]
+      },
+      {
+        "h": "পৰীক্ষাৰ তথ্য আৰু সতৰ্কতা",
+        "points": [
+          "কিলোগ্ৰামেই একমাত্ৰ মূল একক যাৰ আগতে উপসৰ্গ আছে; গতিকে হাজাৰ কিলোগ্ৰাম মেগাগ্ৰাম, কেতিয়াও ‘কিলোকিলোগ্ৰাম’ নহয়।",
+          "বল নিউটন আৰু চাপ পাস্কেল — পাস্কেল হৈছে প্ৰতি বৰ্গমিটাৰত এক নিউটন; এই দুটা নাম প্ৰশ্নত আটাইতকৈ বেছি ওলোটাই দিয়া হয়।",
+          "কেলভিনৰ লগত ডিগ্ৰীৰ চিহ্নও নাই, ‘ডিগ্ৰী’ শব্দও নাই; শূন্য কেলভিন হৈছে পৰম শূন্য, প্ৰায় ঋণাত্মক ২৭৩.১৫ ছেলছিয়াছ।",
+          "ম’লে কণা গণে — ৬.০২২ গুণ ১০ ৰ ২৩ টা — ভৰ নহয়।",
+          "কেণ্ডেলা দীপ্তি তীব্ৰতা, লুমেন ফ্লাক্স আৰু লাক্স প্ৰতি বৰ্গমিটাৰত ফ্লাক্স; তিনিটা পোহৰৰ একক, তিনিটা বেলেগ কাম।",
+          "হাৰ্টজ প্ৰতি ছেকেণ্ডত এটা চক্ৰ আৰু বেকেৰেল প্ৰতি ছেকেণ্ডত এটা ক্ষয় — দুয়োটা ‘প্ৰতি ছেকেণ্ড’ শুনায়, কিন্তু বেলেগ বেলেগ জোখ।"
+        ]
       }
     ],
     "tip": "কিলোগ্ৰামেই একমাত্ৰ মূল একক যাৰ আগতে উপসৰ্গ আছে। সাতটাসহ মনত ৰাখক: m, kg, s, A, K, mol, cd।"
   },
   "sources": [
-    { "title": "International System of Units", "url": "https://en.wikipedia.org/wiki/International_System_of_Units" },
-    { "title": "SI base unit", "url": "https://en.wikipedia.org/wiki/SI_base_unit" }
+    {
+      "title": "International System of Units",
+      "url": "https://en.wikipedia.org/wiki/International_System_of_Units"
+    },
+    {
+      "title": "SI base unit",
+      "url": "https://en.wikipedia.org/wiki/SI_base_unit"
+    }
   ]
 }
