@@ -206,7 +206,6 @@ const UI = {
     filterLabel: "Filter subjects",
     soon: "Notes coming soon",
     soonShort: "Soon",
-    noteCount: (n) => `${n} note${n === 1 ? "" : "s"}`,
     sources: "Source",
     updated: "Last updated",
     next: "Next subject",
@@ -264,7 +263,6 @@ const UI = {
     filterLabel: "বিষয় বাছনি কৰক",
     soon: "টোকা সোনকালে আহিব",
     soonShort: "শীঘ্ৰে",
-    noteCount: (n) => `${n} টা টোকা`,
     sources: "উৎস",
     updated: "শেহতীয়া আপডেট",
     next: "পৰৱৰ্তী বিষয়",
@@ -406,14 +404,15 @@ function subjectCards(lang, activeSlug) {
   const card = (cat, isLink, on) => {
     const name = esc(cat[lang].name);
     const count = byCategory.get(cat.slug);
-    const meta = count ? u.noteCount(count.length) : u.soonShort;
+    const meta = count ? "" : u.soonShort;
     const cls = `sn-subject${on ? " is-active" : ""}${isLink ? " has-notes" : " is-soon"}`;
     const inner =
       `<span class="sn-subject-ico">${icon(cat.icon)}</span>` +
       `<span class="sn-subject-text"><span class="sn-subject-name">${name}</span>` +
-      `<span class="sn-subject-meta">${esc(meta)}</span></span>`;
+      (meta ? `<span class="sn-subject-meta">${esc(meta)}</span>` : "") +
+      `</span>`;
     if (!isLink) {
-      return `<span class="${cls}" data-sn-group="${cat.group || "others"}" title="${esc(meta)}" style="--c:${cat.color}">${inner}</span>`;
+      return `<span class="${cls}" data-sn-group="${cat.group || "others"}" title="${name}" style="--c:${cat.color}">${inner}</span>`;
     }
     return `<a class="${cls}" data-sn-group="${cat.group || "others"}" href="${langPath(lang, cat.slug)}"${on ? ' aria-current="page"' : ""} style="--c:${cat.color}">${inner}</a>`;
   };
@@ -632,7 +631,7 @@ function categoryPage(lang, cat) {
   const title =
     lang === "as" ? `${name} — চমু টোকা আৰু মূল তথ্য` : `${name} Short Notes for Assam Exams`;
   const desc = clamp(
-    `${blurb} ${u.noteCount(list.length)}. ${
+    `${blurb} ${
       lang === "as" ? "ইংৰাজী আৰু অসমীয়া দুয়ো ভাষাত বিনামূলীয়া চমু টোকা।" : "Free bilingual revision notes in English and Assamese."
     }`,
     158
@@ -650,8 +649,8 @@ function categoryPage(lang, cat) {
     [
       lang === "as" ? `${name}ৰ চমু টোকা কিমানখন?` : `How many ${name} notes are there?`,
       lang === "as"
-        ? `এই পৃষ্ঠাত ${u.noteCount(list.length)} আছে, আৰু নতুন তথ্য যোগ হ’লে পৃষ্ঠাখন স্বয়ংক্ৰিয়ভাৱে বাঢ়ি যায়।`
-        : `This page carries ${u.noteCount(list.length)} today, and grows automatically as new notes are added.`,
+        ? "এই বিষয়ৰ আটাইবোৰ টোকা এই পৃষ্ঠাতেই আছে; নতুন টোকা যোগ হ’লে পৃষ্ঠাখন স্বয়ংক্ৰিয়ভাৱে বাঢ়ি যায়।"
+        : "Every note we have on this subject sits on this page, and it grows automatically as new notes are added.",
     ],
     [
       lang === "as" ? "এই টোকাবোৰ ক’ৰ পৰা সংকলিত?" : `Where do the ${name} notes come from?`,
