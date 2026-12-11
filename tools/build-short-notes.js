@@ -201,6 +201,7 @@ const UI = {
     assamese: "অসমীয়া",
     all: "All subjects",
     soon: "Notes coming soon",
+    soonShort: "Soon",
     noteCount: (n) => `${n} note${n === 1 ? "" : "s"}`,
     sources: "Source",
     updated: "Last updated",
@@ -254,6 +255,7 @@ const UI = {
     assamese: "অসমীয়া",
     all: "সকলো বিষয়",
     soon: "টোকা সোনকালে আহিব",
+    soonShort: "শীঘ্ৰে",
     noteCount: (n) => `${n} টা টোকা`,
     sources: "উৎস",
     updated: "শেহতীয়া আপডেট",
@@ -348,27 +350,30 @@ function langBar(lang, slug) {
 
 /* Keep the active chip in view on a long subject list without needing a
    user scroll. Purely cosmetic: the page reads fine with the script off. */
-const CHIP_SCROLL = `<script>(function(){var n=document.querySelector(".sn-chips");if(!n)return;var a=n.querySelector(".sn-chip.is-active");if(a&&a.offsetLeft+a.offsetWidth>n.clientWidth-24)n.scrollLeft=Math.max(0,a.offsetLeft-16);})();</script>`;
+const CHIP_SCROLL = `<script>(function(){var n=document.querySelector(".sn-subjects.is-row");if(!n)return;var a=n.querySelector(".sn-subject.is-active");if(a&&a.offsetLeft+a.offsetWidth>n.clientWidth-24)n.scrollLeft=Math.max(0,a.offsetLeft-16);})();</script>`;
 
-function chipBar(lang, activeSlug) {
+/* The subject list is flat by design: one small card per name, no
+   category/sub-category tree. On the hub the cards form a grid; on a subject
+   page the same cards sit in one scrollable row so the notes stay near the top. */
+function subjectCards(lang, activeSlug, row) {
   const u = UI[lang];
-  const items = [
-    `<a class="sn-chip${activeSlug ? "" : " is-active"}" href="${langPath(lang, "")}">${u.all}</a>`,
-  ];
-  for (const cat of CATEGORIES) {
+  const card = (cat, isLink, on) => {
     const name = esc(cat[lang].name);
-    if (byCategory.has(cat.slug)) {
-      const on = cat.slug === activeSlug;
-      items.push(
-        `<a class="sn-chip${on ? " is-active" : ""}" href="${langPath(lang, cat.slug)}"${on ? ' aria-current="page"' : ""} style="--c:${cat.color}">${icon(cat.icon)}<span>${name}</span></a>`
-      );
-    } else {
-      items.push(
-        `<span class="sn-chip is-soon" title="${u.soon}" style="--c:${cat.color}">${icon(cat.icon)}<span>${name}</span></span>`
-      );
+    const count = byCategory.get(cat.slug);
+    const meta = count ? u.noteCount(count.length) : u.soonShort;
+    const cls = `sn-subject${on ? " is-active" : ""}${isLink ? " has-notes" : " is-soon"}`;
+    const inner =
+      `<span class="sn-subject-ico">${icon(cat.icon)}</span>` +
+      `<span class="sn-subject-text"><span class="sn-subject-name">${name}</span>` +
+      `<span class="sn-subject-meta">${esc(meta)}</span></span>`;
+    if (!isLink) {
+      return `<span class="${cls}" title="${esc(meta)}" style="--c:${cat.color}">${inner}</span>`;
     }
-  }
-  return `<nav class="sn-chips" aria-label="${u.hub}">${items.join("")}</nav>`;
+    return `<a class="${cls}" href="${langPath(lang, cat.slug)}"${on ? ' aria-current="page"' : ""} style="--c:${cat.color}">${inner}</a>`;
+  };
+
+  const items = CATEGORIES.map((cat) => card(cat, byCategory.has(cat.slug), cat.slug === activeSlug));
+  return `<nav class="sn-subjects${row ? " is-row" : ""}" aria-label="${u.hub}">${items.join("")}</nav>`;
 }
 
 function faqBlock(lang, faq) {
@@ -505,20 +510,6 @@ ${CHROME[lang].footer}`;
 function hubPage(lang) {
   const u = UI[lang];
   const latest = NOTES.map((n) => n.updated).sort().pop() || "2026-12-11";
-  const cards = catsWithNotes
-    .map((cat) => {
-      const list = byCategory.get(cat.slug);
-      return `<a class="sn-card" href="${langPath(lang, cat.slug)}" style="--c:${cat.color}">
-        <span class="sn-card-ico">${icon(cat.icon)}</span>
-        <span class="sn-card-body">
-          <span class="sn-card-name">${esc(cat[lang].name)}</span>
-          <span class="sn-card-blurb">${esc(cat[lang].blurb || u.catIntro(cat[lang].name))}</span>
-          <span class="sn-card-count">${u.noteCount(list.length)}</span>
-        </span>
-      </a>`;
-    })
-    .join("");
-
   const body = `<div class="sn-page">
     <div class="page-head sn-head">
       <nav class="breadcrumb"><a href="${lang === "as" ? "/as/" : "/"}">${u.home}</a><span class="bc-sep">/</span><span>${u.hub}</span></nav>
@@ -527,9 +518,7 @@ function hubPage(lang) {
       ${editorialMeta(lang, latest)}
     </div>
     ${langBar(lang, null)}
-    ${chipBar(lang, null)}
-    ${CHIP_SCROLL}
-    <section class="sn-grid" aria-label="${u.hub}">${cards}</section>
+    ${subjectCards(lang, null, false)}
     <section class="section sn-about">
       <div class="info-panel">
         <h2>${u.hubTitle}</h2>
@@ -609,7 +598,7 @@ function categoryPage(lang, cat) {
       ${editorialMeta(lang, latest)}
     </div>
     ${langBar(lang, cat.slug)}
-    ${chipBar(lang, cat.slug)}
+    ${subjectCards(lang, cat.slug, true)}
     ${CHIP_SCROLL}
     <section class="sn-notes" aria-label="${esc(name)}">
       ${list.map((n) => noteHTML(n, lang, cat)).join("\n")}

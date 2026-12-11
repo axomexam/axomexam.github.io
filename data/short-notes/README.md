@@ -67,8 +67,8 @@ Commit the JSON **and** the regenerated HTML. The build is idempotent.
   "as": { "name": "অসমৰ ইতিহাস", "blurb": "…" } }
 ```
 
-A category with no note files still appears in the chip bar, greyed out as
-"Notes coming soon", but gets no page. Adding the first note for it creates the
+A category with no note files still appears in the card grid as a dashed
+"Soon" card, but gets no page. Adding the first note for it creates the
 page on the next build. `icon` is a key from the `ICONS` map in
 `tools/build-short-notes.js` (`landmark`, `book`, `globe`, `river`, `mountain`,
 `coins`, `leaf`, `crown`, `scale`, `music`, `calendar`, `flag`, `map`, `users`,

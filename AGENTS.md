@@ -6728,5 +6728,6 @@ Verification at the time of writing:
 
 Content state: 61 categories declared, 8 with notes (Assam History, Capital &
 Currency, National Parks, Brahmaputra River, World Organizations, Fundamental
-Rights, Vitamins, SI Units). Empty categories show as "Notes coming soon"
-chips and get no page, so no thin pages are published.
+Rights, Vitamins, SI Units). The subject list is flat — one small card per
+name, no category/sub-category tree. Subjects without notes show a dashed
+"Soon" card and get no page, so no thin pages are published.
