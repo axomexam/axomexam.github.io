@@ -348,7 +348,12 @@ they outrank any cleanup, refactor or "nice to have" an agent might want to do.
   never re-acquire the footprint, and `scripts/inject-adsense-meta.js` skips
   `/as/`. To clean the committed tree after changing the rule, run
   `node tools/strip-adsense-from-as.js` (idempotent; a clean tree reports
-  `changed: 0`). Only indexable English content pages carry the loader. The
+  `changed: 0`). Only indexable English content pages carry the loader.
+  `node tools/add-adsense-en.js` fills in the rest of the footprint — the
+  `dns-prefetch`, the comment, the reserve block and the loader — on every
+  English page that has indexable content of its own, and skips the `/as/`
+  tree, redirect stubs, `noindex` pages and the legal/utility pages;
+  `--check` must report `Missing: 0 page(s)`. The
   Google Analytics tag (below) is a separate thing and **does** go on every
   page, `/as/` included.
 - **Every published page carries the Google Analytics tag — `/as/` too.**
