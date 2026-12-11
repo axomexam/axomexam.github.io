@@ -47,11 +47,21 @@ const esc = (s) =>
     .replace(/"/g, "&quot;")
     .replace(/'/g, "&#39;");
 
+/* Search engines cut a description at the first sentence that does not fit,
+   so an ellipsis only advertises truncation. End on a sentence where one fits,
+   otherwise on a word, and always close with a full stop. */
 const clamp = (s, n) => {
   s = String(s || "").replace(/\s+/g, " ").trim();
   if (s.length <= n) return s;
-  const cut = s.slice(0, n - 1);
-  return cut.slice(0, cut.lastIndexOf(" ")).replace(/[,;:]$/, "") + "…";
+  const cut = s.slice(0, n);
+  const sentence = Math.max(
+    cut.lastIndexOf(". "),
+    cut.lastIndexOf("? "),
+    cut.lastIndexOf("! "),
+    cut.lastIndexOf("। ")
+  );
+  if (sentence > n * 0.45) return cut.slice(0, sentence + 1);
+  return cut.slice(0, cut.lastIndexOf(" ")).replace(/[,;:.\-–—]$/, "") + ".";
 };
 
 /* ------------------------------------------------------------------ */
@@ -209,6 +219,7 @@ const UI = {
     sources: "Source",
     updated: "Last updated",
     next: "Next subject",
+    related: "Related short notes",
     published: "Published",
     author: "Author",
     reviewer: "Reviewed by",
@@ -266,6 +277,7 @@ const UI = {
     sources: "উৎস",
     updated: "শেহতীয়া আপডেট",
     next: "পৰৱৰ্তী বিষয়",
+    related: "সম্পৰ্কীয় চমু টোকা",
     published: "প্ৰকাশ",
     author: "লেখক",
     reviewer: "পৰ্যালোচনা",
@@ -421,6 +433,28 @@ function subjectCards(lang, activeSlug) {
   return `<nav class="sn-subjects" aria-label="${u.hub}">${items.join("")}</nav>`;
 }
 
+/* Each subject linked only to the next one, so the note pages formed a single
+   ring. Four siblings from the same section give crawlers and readers a real
+   cluster, and the section name is the anchor text. */
+function relatedBlock(lang, cat) {
+  const u = UI[lang];
+  const pool = CATEGORIES.filter((c) => c.slug !== cat.slug && byCategory.has(c.slug));
+  const pick = [
+    ...pool.filter((c) => c.group === cat.group),
+    ...pool.filter((c) => c.group !== cat.group),
+  ].slice(0, 4);
+  if (!pick.length) return "";
+  const items = pick
+    .map(
+      (c) =>
+        `<a class="sn-subject has-notes" href="${langPath(lang, c.slug)}" style="--c:${c.color}">` +
+        `<span class="sn-subject-ico">${icon(c.icon)}</span>` +
+        `<span class="sn-subject-text"><span class="sn-subject-name">${esc(c[lang].name)}</span></span></a>`
+    )
+    .join("");
+  return `<section class="sn-related"><h2 class="sn-sub">${esc(u.related)}</h2><nav class="sn-subjects" aria-label="${esc(u.related)}">${items}</nav></section>`;
+}
+
 function faqBlock(lang, faq) {
   return faq
     .map(
@@ -500,7 +534,7 @@ function noteHTML(note, lang, cat) {
 /* JSON-LD                                                             */
 /* ------------------------------------------------------------------ */
 
-function jsonldFor({ lang, title, desc, urlEn, urlAs, crumbs, faq, items }) {
+function jsonldFor({ lang, title, desc, urlEn, urlAs, crumbs, faq, items, article }) {
   const url = lang === "as" ? urlAs : urlEn;
   const graph = [
     {
@@ -535,6 +569,31 @@ function jsonldFor({ lang, title, desc, urlEn, urlAs, crumbs, faq, items }) {
       })),
     },
   ];
+  if (article) {
+    graph.push({
+      "@type": ["Article", "LearningResource"],
+      "@id": `${url}#article`,
+      headline: article.headline,
+      name: article.headline,
+      description: desc,
+      url,
+      mainEntityOfPage: { "@id": `${url}#webpage` },
+      inLanguage: lang === "as" ? "as-IN" : "en-IN",
+      dateModified: article.updated,
+      datePublished: article.updated,
+      learningResourceType: "Exam preparation notes",
+      educationalUse: "self study",
+      audience: {
+        "@type": "EducationalAudience",
+        educationalRole: "student",
+      },
+      about: article.about.map((a) => ({ "@type": "Thing", name: a })),
+      isPartOf: { "@id": `${url}#webpage` },
+      author: { "@id": `${BASE}/#organization` },
+      publisher: { "@id": `${BASE}/#organization` },
+      isAccessibleForFree: true,
+    });
+  }
   if (items && items.length) {
     graph.push({
       "@type": "ItemList",
@@ -632,12 +691,12 @@ function categoryPage(lang, cat) {
   const blurb = (first && first[lang].intro) || cat[lang].blurb || u.catIntro(name);
   const title =
     lang === "as" ? `${name} — চমু টোকা আৰু মূল তথ্য` : `${name} Short Notes for Assam Exams`;
-  const desc = clamp(
-    `${blurb} ${
-      lang === "as" ? "ইংৰাজী আৰু অসমীয়া দুয়ো ভাষাত বিনামূলীয়া চমু টোকা।" : "Free bilingual revision notes in English and Assamese."
-    }`,
-    158
-  );
+  const tail =
+    lang === "as"
+      ? "ইংৰাজী আৰু অসমীয়া দুয়ো ভাষাত বিনামূলীয়া চমু টোকা।"
+      : "Free bilingual revision notes in English and Assamese.";
+  let desc = clamp(blurb, 158);
+  if (desc.length + tail.length + 1 <= 158) desc = `${desc} ${tail}`;
   const latest = list.map((n) => n.updated).sort().pop() || "2026-12-11";
 
   const idx = catsWithNotes.findIndex((c) => c.slug === cat.slug);
@@ -673,6 +732,7 @@ function categoryPage(lang, cat) {
     <section class="sn-notes" aria-label="${esc(name)}">
       ${list.map((n) => noteHTML(n, lang, cat)).join("\n")}
     </section>
+    ${relatedBlock(lang, cat)}
     ${nextBlock}
     <section class="section sn-about">
       <div class="info-panel">
@@ -706,6 +766,11 @@ function categoryPage(lang, cat) {
       ],
       faq,
       items: list.map((n) => ({ name: n[lang].title, url: `${abs(langPath(lang, cat.slug))}#note-${n.slug}` })),
+      article: {
+        headline: title,
+        updated: latest,
+        about: [name, ...list.flatMap((n) => n[lang].sections.slice(0, 3).map((s) => s.h))].slice(0, 8),
+      },
     }),
   });
 }
