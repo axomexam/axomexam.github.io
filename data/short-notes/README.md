@@ -59,7 +59,9 @@ Commit the JSON **and** the regenerated HTML. The build is idempotent.
   first cell then becomes a bold title line and the second the body text.
 - A table with `"serial": true` marks its first column as a serial number: on a
   phone that column becomes a `#1` badge and the second column becomes the card
-  title.
+  title. Without `kv` or `serial`, the first column becomes the card title and
+  the rest read as label/value pairs — right for a table like the state symbols,
+  where the first cell names the row.
 - `chart` is optional and draws a horizontal bar chart above the sections. Use
   it when the numbers themselves are the lesson (areas, lengths, populations):
 
