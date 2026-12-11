@@ -370,7 +370,7 @@
       "as": {
         "name": "নোবেল বঁটা"
       },
-      "group": "others"
+      "group": "awards-culture"
     },
     {
       "slug": "bharat-ratna",
@@ -382,7 +382,7 @@
       "as": {
         "name": "ভাৰত ৰত্ন"
       },
-      "group": "others"
+      "group": "awards-culture"
     },
     {
       "slug": "classical-dances",
@@ -394,7 +394,7 @@
       "as": {
         "name": "শাস্ত্ৰীয় নৃত্য"
       },
-      "group": "others"
+      "group": "awards-culture"
     },
     {
       "slug": "folk-dances",
@@ -406,7 +406,7 @@
       "as": {
         "name": "লোকনৃত্য"
       },
-      "group": "others"
+      "group": "awards-culture"
     },
     {
       "slug": "unesco-sites",
@@ -418,7 +418,7 @@
       "as": {
         "name": "ইউনেস্কো বিশ্ব ঐতিহ্য স্থান"
       },
-      "group": "others"
+      "group": "awards-culture"
     },
     {
       "slug": "world-organizations",
@@ -636,7 +636,7 @@
       "as": {
         "name": "সংবিধানৰ উৎস"
       },
-      "group": "others"
+      "group": "polity"
     },
     {
       "slug": "fundamental-rights",
@@ -650,7 +650,7 @@
         "name": "মৌলিক অধিকাৰ",
         "blurb": "ছয়টা মৌলিক অধিকাৰ, সেইবোৰৰ অনুচ্ছেদ আৰু পৰীক্ষাত সোধা গোচৰসমূহ।"
       },
-      "group": "others"
+      "group": "polity"
     },
     {
       "slug": "important-articles",
@@ -662,7 +662,7 @@
       "as": {
         "name": "গুৰুত্বপূৰ্ণ অনুচ্ছেদ"
       },
-      "group": "others"
+      "group": "polity"
     },
     {
       "slug": "amendments",
@@ -674,7 +674,7 @@
       "as": {
         "name": "সংবিধান সংশোধনী"
       },
-      "group": "others"
+      "group": "polity"
     },
     {
       "slug": "schedules",
@@ -686,7 +686,7 @@
       "as": {
         "name": "অনুসূচী"
       },
-      "group": "others"
+      "group": "polity"
     },
     {
       "slug": "vitamins",
@@ -700,7 +700,7 @@
         "name": "ভিটামিন",
         "blurb": "ভিটামিনৰ নাম, ৰাসায়নিক নাম আৰু প্ৰতিটোৰ অভাৱজনিত ৰোগ।"
       },
-      "group": "others"
+      "group": "science"
     },
     {
       "slug": "human-blood",
@@ -712,7 +712,7 @@
       "as": {
         "name": "মানৱ ৰক্ত"
       },
-      "group": "others"
+      "group": "science"
     },
     {
       "slug": "chemical-formulas",
@@ -724,7 +724,7 @@
       "as": {
         "name": "ৰাসায়নিক সংকেত"
       },
-      "group": "others"
+      "group": "science"
     },
     {
       "slug": "si-units",
@@ -738,7 +738,7 @@
         "name": "SI একক",
         "blurb": "সাতটা মূল একক আৰু বিজ্ঞানৰ প্ৰশ্নপত্ৰত সোধা উৎপন্ন এককসমূহ।"
       },
-      "group": "others"
+      "group": "science"
     },
     {
       "slug": "human-diseases",
@@ -750,7 +750,7 @@
       "as": {
         "name": "মানৱ ৰোগ"
       },
-      "group": "others"
+      "group": "science"
     }
   ],
   "groups": [
@@ -806,6 +806,33 @@
       },
       "as": {
         "name": "বিশ্বৰ ভূগোল"
+      }
+    },
+    {
+      "slug": "polity",
+      "en": {
+        "name": "Polity & Constitution"
+      },
+      "as": {
+        "name": "ৰাজনীতি আৰু সংবিধান"
+      }
+    },
+    {
+      "slug": "science",
+      "en": {
+        "name": "Science"
+      },
+      "as": {
+        "name": "বিজ্ঞান"
+      }
+    },
+    {
+      "slug": "awards-culture",
+      "en": {
+        "name": "Awards & Culture"
+      },
+      "as": {
+        "name": "বঁটা আৰু সংস্কৃতি"
       }
     },
     {

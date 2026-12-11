@@ -3557,9 +3557,20 @@ a.axo-email:hover { color: #1e3a8a; background: #dbeafe; text-decoration: none; 
    must work with JavaScript off.
    ============================================================ */
 .sn-page { padding-bottom: 34px; }
+.sn-head {
+  margin: 6px 0 22px; padding: 22px 24px 20px; border-radius: 16px;
+  border: 1px solid var(--line); box-shadow: var(--card-shadow);
+  background: linear-gradient(180deg, color-mix(in srgb, var(--primary) 7%, var(--card)), var(--card));
+}
+.sn-head h1 {
+  font-size: clamp(1.7rem, 3.6vw, 2.45rem); line-height: 1.14; letter-spacing: -.9px;
+  margin-top: 8px;
+}
+.sn-head .page-desc { font-size: 1rem; line-height: 1.6; max-width: 68ch; margin-top: 9px; }
+.sn-head .editorial-meta { margin-top: 12px; }
 body[data-lang="as"] .sn-page { font-family: var(--font-as); }
 
-.sn-toolbar { display: flex; justify-content: flex-end; margin: 2px 0 14px; }
+.sn-toolbar { display: flex; justify-content: flex-start; margin: 0 0 18px; }
 .sn-lang {
   display: inline-flex; align-items: center; gap: 3px; padding: 4px;
   border: 1px solid var(--line); border-radius: 99px; background: var(--card);
@@ -3579,10 +3590,10 @@ body[data-lang="as"] .sn-page { font-family: var(--font-as); }
   box-shadow: 0 6px 16px -8px rgba(79, 70, 229, .85);
 }
 
-.sn-filters { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; }
+.sn-filters { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 16px; }
 .sn-filter {
-  padding: 6px 12px; border: 1px solid var(--line); border-radius: 99px;
-  background: var(--card); color: var(--ink-soft); font-size: .78rem; font-weight: 700;
+  padding: 5px 11px; border: 1px solid var(--line); border-radius: 99px;
+  background: var(--card); color: var(--ink-soft); font-size: .75rem; font-weight: 700;
   line-height: 1.2; cursor: pointer; transition: all var(--transition);
 }
 .sn-filter:hover { border-color: var(--primary); color: var(--primary); }
@@ -3590,20 +3601,13 @@ body[data-lang="as"] .sn-page { font-family: var(--font-as); }
 .sn-filter:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
 
 .sn-subjects {
-  display: grid; grid-template-columns: repeat(auto-fill, minmax(126px, 1fr));
-  gap: 6px; margin: 0 0 26px;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(152px, 1fr));
+  gap: 9px; margin: 0 0 28px;
 }
-/* One scrollable row of the same cards on a subject page, so the notes stay
-   near the top instead of sitting below a 61-card grid. */
-.sn-subjects.is-row {
-  display: flex; gap: 6px; overflow-x: auto; margin: 2px 0 16px;
-  padding: 2px 2px 10px; scrollbar-width: thin; -webkit-overflow-scrolling: touch;
-}
-.sn-subjects.is-row .sn-subject { flex: 0 0 auto; }
 
 .sn-subject {
-  display: flex; align-items: center; gap: 7px; padding: 6px 8px; min-height: 40px;
-  border: 1px solid var(--line); border-radius: 10px; background: var(--card);
+  display: flex; align-items: center; gap: 9px; padding: 9px 11px; min-height: 50px;
+  border: 1px solid var(--line); border-radius: 11px; background: var(--card);
   box-shadow: var(--card-shadow); transition: all var(--transition);
 }
 .sn-subject[hidden] { display: none; }
@@ -3612,15 +3616,15 @@ body[data-lang="as"] .sn-page { font-family: var(--font-as); }
   transform: translateY(-1px);
 }
 .sn-subject-ico {
-  width: 22px; height: 22px; flex: 0 0 22px; display: grid; place-items: center;
-  border-radius: 7px; color: var(--c, var(--primary));
+  width: 26px; height: 26px; flex: 0 0 26px; display: grid; place-items: center;
+  border-radius: 8px; color: var(--c, var(--primary));
   background: color-mix(in srgb, var(--c, var(--primary)) 13%, transparent);
 }
-.sn-subject-ico svg { width: 13px; height: 13px; }
+.sn-subject-ico svg { width: 15px; height: 15px; }
 .sn-subject-text { min-width: 0; }
-.sn-subject-name { display: block; font-size: .73rem; font-weight: 700; line-height: 1.2; color: var(--ink); }
+.sn-subject-name { display: block; font-size: .8rem; font-weight: 700; line-height: 1.22; color: var(--ink); }
 .sn-subject-meta {
-  display: block; margin-top: 1px; font-size: .54rem; font-weight: 800; letter-spacing: .35px;
+  display: block; margin-top: 2px; font-size: .58rem; font-weight: 800; letter-spacing: .4px;
   text-transform: uppercase; color: var(--ink-faint);
 }
 .sn-subject.is-active {
@@ -3706,11 +3710,13 @@ body[data-lang="as"] .sn-page { font-family: var(--font-as); }
   .sn-lang-btn { flex: 1; text-align: center; }
   .sn-note { padding: 18px 16px 15px; }
   .sn-note > h2 { font-size: 1.1rem; }
-  .sn-subjects { grid-template-columns: repeat(2, 1fr); gap: 6px; }
-  .sn-subjects.is-row { display: flex; }
-  .sn-subject { padding: 6px 7px; min-height: 38px; }
-  .sn-subject-name { font-size: .7rem; }
+  .sn-subjects { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+  .sn-subject { padding: 8px 9px; min-height: 48px; }
+  .sn-subject-name { font-size: .78rem; }
   .sn-filter { padding: 5px 10px; font-size: .74rem; }
+  .sn-head { padding: 16px 16px 14px; border-radius: 14px; margin: 2px 0 16px; }
+  .sn-head h1 { font-size: clamp(1.5rem, 7vw, 1.95rem); }
+  .sn-head .page-desc { font-size: .93rem; }
 }
 
 /* Short Notes call to action on the mock-test result screen */

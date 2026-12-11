@@ -6671,9 +6671,9 @@ configured.
 
 ## Session record — 11 Dec 2026 Short Notes feature (new)
 
-A new "Short Notes" (চমু টোকা) section sits in the second nav line, right
-after Exam-wise Mock Test, and is promoted from the home feature grid and from
-the mock-test result screen.
+A new "Short Notes" (চমু টোকা) section lives in the **More** dropdown (it was
+in the second nav line first, the owner asked for it to move), and is promoted
+from the home feature grid and from the mock-test result screen.
 
 Routes and ownership:
 
@@ -6700,8 +6700,13 @@ Wiring that must stay in place:
   Assamese pages and must not be overwritten by the twin generator.
 - Hub filter row: `categories.json` has a `groups` array (Assam History, Indian
   History, World History, Assam Geography, Indian Geography, World Geography,
-  Others) and every category carries a `group`. The buttons only toggle
-  `hidden` on cards, so with scripts off the full grid is still there.
+  Polity & Constitution, Science, Awards & Culture, Others) and every category
+  carries a `group`. The buttons only toggle `hidden` on cards, so with scripts
+  off the full grid is still there.
+- The language toggle is only on a subject page, directly above the note
+  content. The hub has no toggle: the site header already switches language.
+  A subject page goes header → toggle → notes, with no card row in between,
+  because a card must open content directly (owner rule).
 - `js/i18n.src.js` — `nav.shortNotes`, `mock.result.shortNotes`,
   `mock.result.shortNotesSub` in both dictionaries.
 - Static nav in every page carries the new `<li>` after the Exam-wise item;

@@ -356,8 +356,6 @@ function langBar(lang, slug) {
 
 /* Keep the active chip in view on a long subject list without needing a
    user scroll. Purely cosmetic: the page reads fine with the script off. */
-const CHIP_SCROLL = `<script>(function(){var n=document.querySelector(".sn-subjects.is-row");if(!n)return;var a=n.querySelector(".sn-subject.is-active");if(a&&a.offsetLeft+a.offsetWidth>n.clientWidth-24)n.scrollLeft=Math.max(0,a.offsetLeft-16);})();</script>`;
-
 /* Filters sit above the flat card grid: pick a section to narrow the list.
    Without JavaScript every card stays visible, so nothing is hidden from a
    crawler or from a reader with scripts off. */
@@ -374,10 +372,9 @@ function filterBar(lang) {
 
 const FILTER_SCRIPT = `<script>(function(){var bar=document.querySelector(".sn-filters");if(!bar)return;var btns=bar.querySelectorAll(".sn-filter"),cards=document.querySelectorAll(".sn-subject");bar.addEventListener("click",function(e){var b=e.target.closest(".sn-filter");if(!b)return;var f=b.getAttribute("data-sn-filter");btns.forEach(function(x){var on=x===b;x.classList.toggle("is-active",on);x.setAttribute("aria-pressed",on?"true":"false");});cards.forEach(function(c){c.hidden=f!=="all"&&c.getAttribute("data-sn-group")!==f;});});})();</script>`;
 
-/* The subject list is flat by design: one small card per name, no
-   category/sub-category tree. On the hub the cards form a grid; on a subject
-   page the same cards sit in one scrollable row so the notes stay near the top. */
-function subjectCards(lang, activeSlug, row) {
+/* The subject list is flat by design: one card per name, no sub-category
+   level. A card opens its content directly. */
+function subjectCards(lang, activeSlug) {
   const u = UI[lang];
   const card = (cat, isLink, on) => {
     const name = esc(cat[lang].name);
@@ -395,7 +392,7 @@ function subjectCards(lang, activeSlug, row) {
   };
 
   const items = CATEGORIES.map((cat) => card(cat, byCategory.has(cat.slug), cat.slug === activeSlug));
-  return `<nav class="sn-subjects${row ? " is-row" : ""}" aria-label="${u.hub}">${items.join("")}</nav>`;
+  return `<nav class="sn-subjects" aria-label="${u.hub}">${items.join("")}</nav>`;
 }
 
 function faqBlock(lang, faq) {
@@ -539,9 +536,8 @@ function hubPage(lang) {
       <p class="page-desc">${esc(u.hubDesc)}</p>
       ${editorialMeta(lang, latest)}
     </div>
-    ${langBar(lang, null)}
     ${filterBar(lang)}
-    ${subjectCards(lang, null, false)}
+    ${subjectCards(lang, null)}
     ${FILTER_SCRIPT}
     <section class="section sn-about">
       <div class="info-panel">
@@ -622,8 +618,6 @@ function categoryPage(lang, cat) {
       ${editorialMeta(lang, latest)}
     </div>
     ${langBar(lang, cat.slug)}
-    ${subjectCards(lang, cat.slug, true)}
-    ${CHIP_SCROLL}
     <section class="sn-notes" aria-label="${esc(name)}">
       ${list.map((n) => noteHTML(n, lang, cat)).join("\n")}
     </section>

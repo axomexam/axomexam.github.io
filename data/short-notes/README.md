@@ -61,7 +61,8 @@ Commit the JSON **and** the regenerated HTML. The build is idempotent.
 
 `categories.json` also carries `groups` — the filter chips shown above the card
 grid (Assam History, Indian History, World History, Assam Geography, Indian
-Geography, World Geography, Others). Each category picks one with its `group`
+Geography, World Geography, Polity & Constitution, Science, Awards & Culture,
+Others). Each category picks one with its `group`
 field; anything unset falls back to `others`. Filters are client-side only:
 with JavaScript off every card stays visible.
 
