@@ -6707,6 +6707,10 @@ Wiring that must stay in place:
   content. The hub has no toggle: the site header already switches language.
   A subject page goes header → toggle → notes, with no card row in between,
   because a card must open content directly (owner rule).
+- The Author / Reviewed by / Last updated / How we review line is **not** in
+  the header. It sits in a bottom `sn-credit` panel with
+  `data-axo-editorial-credit="1"`, the same pattern as every other content page
+  (owner asked for it to move there on 11 Dec 2026).
 - `js/i18n.src.js` — `nav.shortNotes`, `mock.result.shortNotes`,
   `mock.result.shortNotesSub` in both dictionaries.
 - Static nav in every page carries the new `<li>` after the Exam-wise item;

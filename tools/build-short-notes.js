@@ -220,6 +220,8 @@ const UI = {
       "Free bilingual short notes for ADRE, Assam Police, APSC, SSC and Railway exams — one-page revision of Assam history, geography, polity and science.",
     hubIntro:
       "Short Notes are one-page revision sheets, not full chapters. Each note keeps only what an objective paper asks: the dates, names, articles, units and one-line reasons you need in the last week before the exam.",
+    credit:
+      "Every note on this page is written from standard reference works, checked by the editorial team before publication, and dated so you can see how current it is.",
     hubHow: "How to use Short Notes",
     hubHowPoints: [
       "Filter by section, then pick a subject card. Every subject page holds one or more notes, shortest first.",
@@ -276,6 +278,8 @@ const UI = {
       "ADRE, অসম আৰক্ষী, APSC, SSC আৰু ৰে’লৱে পৰীক্ষাৰ বাবে বিনামূলীয়া দ্বিভাষিক চমু টোকা — অসম ইতিহাস, ভূগোল, ৰাজনীতি আৰু বিজ্ঞানৰ এক-পৃষ্ঠাৰ পুনৰালোচনা।",
     hubIntro:
       "চমু টোকা সম্পূৰ্ণ অধ্যায় নহয় — এক-পৃষ্ঠাৰ পুনৰালোচনা পত্ৰ। প্ৰতিটো টোকাত বস্তুনিষ্ঠ প্ৰশ্নপত্ৰই সোধা কথাখিনিহে ৰখা হয়: তাৰিখ, নাম, অনুচ্ছেদ, একক আৰু এশাৰী কাৰণ — পৰীক্ষাৰ আগৰ শেষ সপ্তাহত যিখিনি প্ৰয়োজন।",
+    credit:
+      "এই পৃষ্ঠাৰ প্ৰতিটো টোকা প্ৰামাণ্য গ্ৰন্থৰ পৰা লিখা, প্ৰকাশৰ আগতে সম্পাদকীয় দলে পৰীক্ষা কৰা, আৰু তাৰিখ দিয়া থাকে যাতে আপুনি ই কিমান শেহতীয়া দেখিব পাৰে।",
     hubHow: "চমু টোকা কেনেকৈ ব্যৱহাৰ কৰিব",
     hubHowPoints: [
       "শাখা অনুসৰি ফিল্টাৰ কৰি এটা বিষয়ৰ কাৰ্ড বাছক। প্ৰতিটো বিষয়ৰ পৃষ্ঠাত এখন বা ততোধিক টোকা আছে।",
@@ -336,6 +340,15 @@ function editorialMeta(lang, updated) {
   const team = lang === "as" ? "/as/editorial-team/" : "/editorial-team/";
   const policy = lang === "as" ? "/as/editorial-policy/" : "/editorial-policy/";
   return `<div class="editorial-meta"><span class="editorial-meta-item"><strong>${u.author}:</strong> <a href="${team}#axomexam-team">axomexam team</a></span><span class="editorial-meta-item"><strong>${u.reviewer}:</strong> <a href="${team}">Axomexam Editorial Team</a></span><span class="editorial-meta-item"><strong>${u.updated}:</strong> ${esc(dateLabel(updated, lang))}</span><span class="editorial-meta-item"><a href="${policy}">${u.howWeReview}</a></span></div>`;
+}
+
+function creditBlock(lang, updated) {
+  return `<section class="section sn-credit" data-axo-editorial-credit="1">
+      <div class="info-panel">
+        <p>${esc(UI[lang].credit)}</p>
+        ${editorialMeta(lang, updated)}
+      </div>
+    </section>`;
 }
 
 function langBar(lang, slug) {
@@ -534,7 +547,6 @@ function hubPage(lang) {
       <nav class="breadcrumb"><a href="${lang === "as" ? "/as/" : "/"}">${u.home}</a><span class="bc-sep">/</span><span>${u.hub}</span></nav>
       <h1>${esc(u.hubTitle)}</h1>
       <p class="page-desc">${esc(u.hubDesc)}</p>
-      ${editorialMeta(lang, latest)}
     </div>
     ${filterBar(lang)}
     ${subjectCards(lang, null)}
@@ -549,6 +561,7 @@ function hubPage(lang) {
         <div class="sn-faq-wrap">${faqBlock(lang, u.faq)}</div>
       </div>
     </section>
+    ${creditBlock(lang, latest)}
   </div>`;
 
   return page({
@@ -615,7 +628,6 @@ function categoryPage(lang, cat) {
       <nav class="breadcrumb"><a href="${lang === "as" ? "/as/" : "/"}">${u.home}</a><span class="bc-sep">/</span><a href="${langPath(lang, null)}">${u.hub}</a><span class="bc-sep">/</span><span>${esc(name)}</span></nav>
       <h1>${esc(name)} — ${lang === "as" ? "চমু টোকা" : "Short Notes"}</h1>
       <p class="page-desc">${esc(desc)}</p>
-      ${editorialMeta(lang, latest)}
     </div>
     ${langBar(lang, cat.slug)}
     <section class="sn-notes" aria-label="${esc(name)}">
@@ -632,6 +644,7 @@ function categoryPage(lang, cat) {
         <div class="sn-faq-wrap">${faqBlock(lang, faq)}</div>
       </div>
     </section>
+    ${creditBlock(lang, latest)}
   </div>`;
 
   return page({
