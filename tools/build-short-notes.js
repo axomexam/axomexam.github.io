@@ -50,10 +50,9 @@ const esc = (s) =>
 /* Search engines cut a description at the first sentence that does not fit,
    so an ellipsis only advertises truncation. End on a sentence where one fits,
    otherwise on a word, and always close with a full stop. */
-/* Assamese pages use Assamese numerals throughout, so a count spliced into
-   Assamese prose has to be converted or it reads as a foreign figure. */
-const num = (lang, v) =>
-  lang === "as" ? String(v).replace(/[0-9]/g, (d) => "০১২৩৪৫৬৭৮৯"[+d]) : String(v);
+/* Owner rule: every figure stays in ASCII digits, Assamese text included.
+   The helper survives so call sites do not change, but it no longer converts. */
+const num = (lang, v) => String(v);
 
 const clamp = (s, n) => {
   s = String(s || "").replace(/\s+/g, " ").trim();

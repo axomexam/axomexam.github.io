@@ -11,8 +11,7 @@
    survives close reading.
 
    Same shape as the rest of the book: bilingual stem, four bilingual
-   options, bilingual explanation. Assamese numerals (0-9) inside
-   Assamese text.
+   options, bilingual explanation. ASCII digits (0-9) inside Assamese text.
    ============================================================ */
 
 const Q = [];

@@ -13,7 +13,7 @@
    a bilingual explanation that shows the working, because the
    technical cadre is examined on method rather than recall.
 
-   Assamese numerals (0-9) are used inside Assamese text, matching
+   ASCII digits (0-9) are used inside Assamese text, matching
    the rest of the book.
    ============================================================ */
 

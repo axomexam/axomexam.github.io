@@ -10,8 +10,8 @@
    the builder reads.
 
    Same shape as the rest of the book: bilingual stem, four
-   bilingual options, bilingual explanation. Assamese numerals
-   (0-9) inside Assamese text.
+   bilingual options, bilingual explanation. Digits stay ASCII (0-9)
+   inside Assamese text, per the owner's numeral rule.
    ============================================================ */
 
 const Q = [];

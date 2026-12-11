@@ -112,7 +112,7 @@ page on the next build. `icon` is a key from the `ICONS` map in
 
 ## Owner rules that apply here
 
-- **ASCII digits only, in both languages.** `7`, not `৭`. Every number in a
+- **ASCII digits only, in both languages.** `7`, not `7`. Every number in a
   note, table cell or fact value.
 - No Assamese text in the English object and no English body text in the
   Assamese object (proper nouns and SI symbols are fine).

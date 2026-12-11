@@ -12,7 +12,7 @@
 
    Same shape as the rest of the book: bilingual stem, four bilingual
    options, bilingual explanation naming why the other three fail.
-   Assamese numerals (0-9) inside Assamese text.
+   ASCII digits (0-9) inside Assamese text.
    =========================================================== */
 
 const Q = [];

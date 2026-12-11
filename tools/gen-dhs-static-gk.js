@@ -16,8 +16,8 @@
    slot taken from a deterministic balanced list, so the published key
    is spread across A/B/C/D with no long run in one slot.
 
-   Assamese fields are folded to Assamese numerals, because the site's
-   bilingual rule is that no ASCII digit appears in an Assamese field.
+   Assamese fields keep ASCII digits, because the owner's numeral rule is
+   that every figure on the site is written 0-9 whatever the language.
 
    Run:  node tools/gen-dhs-static-gk.js
    ============================================================ */
