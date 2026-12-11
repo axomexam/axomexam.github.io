@@ -53,6 +53,20 @@ Commit the JSON **and** the regenerated HTML. The build is idempotent.
 - `facts` is the highlighted box at the top: label → value pairs only, no
   sentences. Keep it to about 5–7 pairs.
 - `sections` and `table` are optional; a note needs `facts` or `sections`.
+- `chart` is optional and draws a horizontal bar chart above the sections. Use
+  it when the numbers themselves are the lesson (areas, lengths, populations):
+
+```json
+"chart": {
+  "title": "Area of each national park (sq km)",
+  "max": 1090,
+  "bars": [{ "label": "Kaziranga", "value": 1090, "text": "~1,090" }]
+}
+```
+
+  `max` is the value that fills the full bar; `text` is what the reader sees, so
+  keep the `~` and the units there. Order the bars the way you want them read —
+  usually descending.
 - `sources` is rendered at the end of the note, so cite the reference the
   facts came from.
 - `order` sorts notes inside a category (default 100).

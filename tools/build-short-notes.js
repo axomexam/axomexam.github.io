@@ -447,6 +447,18 @@ function noteHTML(note, lang, cat) {
     )
     .join("");
 
+  const chart = n.chart
+    ? `<figure class="sn-chart">
+        <figcaption>${esc(n.chart.title)}</figcaption>
+        ${n.chart.bars
+          .map((b) => {
+            const pct = Math.max(3, Math.round((b.value / n.chart.max) * 100));
+            return `<div class="sn-chart-row"><span class="sn-chart-label">${esc(b.label)}</span><span class="sn-chart-track"><span class="sn-chart-bar" style="width:${pct}%"></span></span><span class="sn-chart-val">${esc(b.text)}</span></div>`;
+          })
+          .join("")}
+      </figure>`
+    : "";
+
   const table = n.table
     ? `<div class="sn-table-wrap"><table class="sn-table"><thead><tr>${n.table.head
         .map((h) => `<th scope="col">${esc(h)}</th>`)
@@ -465,6 +477,7 @@ function noteHTML(note, lang, cat) {
       <h2>${esc(n.title)}</h2>
       <p class="sn-intro">${esc(n.intro)}</p>
       <dl class="sn-facts">${facts}</dl>
+      ${chart}
       ${sections}
       ${table}
       ${tip}
