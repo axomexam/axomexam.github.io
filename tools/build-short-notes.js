@@ -431,6 +431,20 @@ function faqBlock(lang, faq) {
     .join("");
 }
 
+function tableHTML(t) {
+  if (!t || !t.rows || !t.rows.length) return "";
+  return `<div class="sn-table-wrap"><table class="sn-table${t.serial ? " sn-table-serial" : ""}">${t.caption ? `<caption>${esc(t.caption)}</caption>` : ""}<thead><tr>${t.head
+    .map((h) => `<th scope="col">${esc(h)}</th>`)
+    .join("")}</tr></thead><tbody>${t.rows
+    .map(
+      (row) =>
+        `<tr>${row
+          .map((c, i) => `<td data-label="${esc(t.head[i] || "")}">${esc(c)}</td>`)
+          .join("")}</tr>`
+    )
+    .join("")}</tbody></table></div>`;
+}
+
 function noteHTML(note, lang, cat) {
   const u = UI[lang];
   const n = note[lang];
@@ -438,12 +452,14 @@ function noteHTML(note, lang, cat) {
     .map(([k, v]) => `<div class="sn-fact"><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`)
     .join("");
 
-  const sections = n.sections
+  const sections = (n.sections || [])
     .map(
       (s) =>
-        `<h3 class="sn-sub">${esc(s.h)}</h3><ul class="sn-list">${s.points
-          .map((p) => `<li>${esc(p)}</li>`)
-          .join("")}</ul>`
+        `<h3 class="sn-sub">${esc(s.h)}</h3>${tableHTML(s.table)}${
+          s.points
+            ? `<ul class="sn-list">${s.points.map((p) => `<li>${esc(p)}</li>`).join("")}</ul>`
+            : ""
+        }`
     )
     .join("");
 
@@ -459,18 +475,7 @@ function noteHTML(note, lang, cat) {
       </figure>`
     : "";
 
-  const table = n.table
-    ? `<div class="sn-table-wrap"><table class="sn-table${n.table.serial ? " sn-table-serial" : ""}">${n.table.caption ? `<caption>${esc(n.table.caption)}</caption>` : ""}<thead><tr>${n.table.head
-        .map((h) => `<th scope="col">${esc(h)}</th>`)
-        .join("")}</tr></thead><tbody>${n.table.rows
-        .map(
-          (row) =>
-            `<tr>${row
-              .map((c, i) => `<td data-label="${esc(n.table.head[i] || "")}">${esc(c)}</td>`)
-              .join("")}</tr>`
-        )
-        .join("")}</tbody></table></div>`
-    : "";
+  const table = tableHTML(n.table);
 
   const tip = n.tip ? `<p class="sn-tip"><strong>${u.tip}:</strong> ${esc(n.tip)}</p>` : "";
 

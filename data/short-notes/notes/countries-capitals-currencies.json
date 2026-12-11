@@ -4,107 +4,515 @@
   "order": 10,
   "updated": "2026-12-11",
   "en": {
-    "title": "Countries, Capitals and Currencies",
-    "intro": "One table for the countries whose capitals and currencies are asked most often in Assam recruitment papers. Read a row, cover the currency column and recall it.",
-    "facts": [
-      ["Number of rows", "22 countries"],
-      ["Currency of India", "Indian Rupee"],
-      ["Currency of Japan", "Yen"],
-      ["Currency of the United Kingdom", "Pound Sterling"]
-    ],
-    "table": {
-      "head": ["Country", "Capital", "Currency"],
-      "rows": [
-        ["India", "New Delhi", "Indian Rupee"],
-        ["Japan", "Tokyo", "Yen"],
-        ["China", "Beijing", "Renminbi (yuan)"],
-        ["United States", "Washington, D.C.", "US Dollar"],
-        ["United Kingdom", "London", "Pound Sterling"],
-        ["France", "Paris", "Euro"],
-        ["Germany", "Berlin", "Euro"],
-        ["Russia", "Moscow", "Russian Ruble"],
-        ["Australia", "Canberra", "Australian Dollar"],
-        ["Canada", "Ottawa", "Canadian Dollar"],
-        ["Brazil", "Brasília", "Real"],
-        ["South Africa", "Pretoria (administrative)", "Rand"],
-        ["Nepal", "Kathmandu", "Nepalese Rupee"],
-        ["Bhutan", "Thimphu", "Ngultrum"],
-        ["Bangladesh", "Dhaka", "Taka"],
-        ["Sri Lanka", "Sri Jayawardenepura Kotte", "Sri Lankan Rupee"],
-        ["Myanmar", "Naypyidaw", "Kyat"],
-        ["United Arab Emirates", "Abu Dhabi", "Dirham"],
-        ["Saudi Arabia", "Riyadh", "Riyal"],
-        ["Switzerland", "Bern", "Swiss Franc"],
-        ["Singapore", "Singapore", "Singapore Dollar"],
-        ["Maldives", "Malé", "Rufiyaa"]
-      ]
-    },
+    "title": "Countries, Capitals & Currencies",
+    "intro": "Questions on countries, capitals and currencies are a staple in the Static GK section of Assam and Indian competitive exams such as ADRE, APSC, Assam Police, SSC and RRB. Examiners focus mainly on India's immediate neighbours, South-East Asian nations (because of India's Act East policy and Assam's proximity) and the major global economies.",
     "sections": [
       {
-        "h": "Traps to watch",
+        "h": "1. India's Neighbouring Countries (Must-Know)",
+        "table": {
+          "serial": true,
+          "head": [
+            "Sl. No.",
+            "Country",
+            "Capital",
+            "Currency"
+          ],
+          "rows": [
+            [
+              "1",
+              "Bangladesh",
+              "Dhaka",
+              "Bangladeshi Taka (BDT)"
+            ],
+            [
+              "2",
+              "Bhutan",
+              "Thimphu",
+              "Bhutanese Ngultrum (BTN)"
+            ],
+            [
+              "3",
+              "Myanmar",
+              "Naypyidaw",
+              "Burmese Kyat (MMK)"
+            ],
+            [
+              "4",
+              "Nepal",
+              "Kathmandu",
+              "Nepalese Rupee (NPR)"
+            ],
+            [
+              "5",
+              "China",
+              "Beijing",
+              "Renminbi / Yuan (CNY)"
+            ],
+            [
+              "6",
+              "Pakistan",
+              "Islamabad",
+              "Pakistani Rupee (PKR)"
+            ],
+            [
+              "7",
+              "Afghanistan",
+              "Kabul",
+              "Afghan Afghani (AFN)"
+            ],
+            [
+              "8",
+              "Sri Lanka",
+              "Sri Jayawardenepura Kotte (Legislative) / Colombo (Executive)",
+              "Sri Lankan Rupee (LKR)"
+            ],
+            [
+              "9",
+              "Maldives",
+              "Malé",
+              "Maldivian Rufiyaa (MVR)"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "2. ASEAN & Important Asian Countries (High Priority for Assam Exams)",
+        "table": {
+          "serial": true,
+          "head": [
+            "Sl. No.",
+            "Country",
+            "Capital",
+            "Currency"
+          ],
+          "rows": [
+            [
+              "10",
+              "Thailand",
+              "Bangkok",
+              "Thai Baht (THB)"
+            ],
+            [
+              "11",
+              "Vietnam",
+              "Hanoi",
+              "Vietnamese Dong (VND)"
+            ],
+            [
+              "12",
+              "Malaysia",
+              "Kuala Lumpur",
+              "Malaysian Ringgit (MYR)"
+            ],
+            [
+              "13",
+              "Indonesia",
+              "Jakarta (Nusantara planned)",
+              "Indonesian Rupiah (IDR)"
+            ],
+            [
+              "14",
+              "Singapore",
+              "Singapore",
+              "Singapore Dollar (SGD)"
+            ],
+            [
+              "15",
+              "Philippines",
+              "Manila",
+              "Philippine Peso (PHP)"
+            ],
+            [
+              "16",
+              "Cambodia",
+              "Phnom Penh",
+              "Cambodian Riel (KHR)"
+            ],
+            [
+              "17",
+              "Laos",
+              "Vientiane",
+              "Lao Kip (LAK)"
+            ],
+            [
+              "18",
+              "Japan",
+              "Tokyo",
+              "Japanese Yen (JPY)"
+            ],
+            [
+              "19",
+              "South Korea",
+              "Seoul",
+              "South Korean Won (KRW)"
+            ],
+            [
+              "20",
+              "United Arab Emirates (UAE)",
+              "Abu Dhabi",
+              "UAE Dirham (AED)"
+            ],
+            [
+              "21",
+              "Saudi Arabia",
+              "Riyadh",
+              "Saudi Riyal (SAR)"
+            ],
+            [
+              "22",
+              "Israel",
+              "Jerusalem",
+              "Israeli New Shekel (ILS)"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "3. Major Global Countries (Frequently Asked in SSC & RRB)",
+        "table": {
+          "serial": true,
+          "head": [
+            "Sl. No.",
+            "Country",
+            "Capital",
+            "Currency"
+          ],
+          "rows": [
+            [
+              "23",
+              "United States (USA)",
+              "Washington, D.C.",
+              "US Dollar (USD)"
+            ],
+            [
+              "24",
+              "United Kingdom (UK)",
+              "London",
+              "Pound Sterling (GBP)"
+            ],
+            [
+              "25",
+              "Russia",
+              "Moscow",
+              "Russian Ruble (RUB)"
+            ],
+            [
+              "26",
+              "France",
+              "Paris",
+              "Euro (EUR)"
+            ],
+            [
+              "27",
+              "Germany",
+              "Berlin",
+              "Euro (EUR)"
+            ],
+            [
+              "28",
+              "Australia",
+              "Canberra",
+              "Australian Dollar (AUD)"
+            ],
+            [
+              "29",
+              "Canada",
+              "Ottawa",
+              "Canadian Dollar (CAD)"
+            ],
+            [
+              "30",
+              "Brazil",
+              "Brasília",
+              "Brazilian Real (BRL)"
+            ],
+            [
+              "31",
+              "South Africa",
+              "Pretoria (Executive), Cape Town (Legislative), Bloemfontein (Judicial)",
+              "South African Rand (ZAR)"
+            ],
+            [
+              "32",
+              "Switzerland",
+              "Bern",
+              "Swiss Franc (CHF)"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Important Exam Facts & Common Traps",
         "points": [
-          "South Africa has three capitals: Pretoria (executive), Cape Town (legislative) and Bloemfontein (judicial).",
-          "Sri Lanka's official capital is Sri Jayawardenepura Kotte; Colombo is the commercial capital.",
-          "Australia's capital is Canberra, not Sydney; Canada's is Ottawa, not Toronto.",
-          "Switzerland's capital is Bern, not Zurich; Brazil's is Brasília, not Rio de Janeiro.",
-          "The yuan is the currency; renminbi is the name of the currency system."
+          "Tricky capitals: aspirants often mark Sydney for Australia (correct: Canberra), Toronto for Canada (correct: Ottawa), Dubai for UAE (correct: Abu Dhabi) and Zurich or Geneva for Switzerland (correct: Bern).",
+          "Indian subcontinent borders: Assam shares an international border directly with Bhutan (Ngultrum) and Bangladesh (Taka), so their capitals and currencies matter most in state-level papers.",
+          "Currency groups: more than 20 European Union countries (France, Germany, Italy and Spain among them) use the Euro, while India, Pakistan, Nepal, Sri Lanka, Maldives, Mauritius, Seychelles and Indonesia use versions of the Rupee.",
+          "Recent changes: Myanmar moved its capital from Yangon to Naypyidaw in 2005, and Kazakhstan restored the name Astana in place of Nur-Sultan (currency: Kazakhstani Tenge)."
         ]
       }
-    ],
-    "tip": "Write the capitals you keep confusing on a single sheet — Canberra, Ottawa, Bern, Brasília, Naypyidaw — and revise that sheet, not the whole table."
+    ]
   },
   "as": {
     "title": "দেশ, ৰাজধানী আৰু মুদ্ৰা",
-    "intro": "অসমৰ নিযুক্তি পৰীক্ষাত সৰ্বাধিক সোধা দেশসমূহৰ ৰাজধানী আৰু মুদ্ৰা এখন তালিকাত। এটা শাৰী পঢ়ি, মুদ্ৰাৰ স্তম্ভ ঢাকি মনত পেলাওক।",
-    "facts": [
-      ["শাৰীৰ সংখ্যা", "22 টা দেশ"],
-      ["ভাৰতৰ মুদ্ৰা", "ভাৰতীয় টকা"],
-      ["জাপানৰ মুদ্ৰা", "য়েন"],
-      ["যুক্তৰাজ্যৰ মুদ্ৰা", "পাউণ্ড ষ্টাৰ্লিং"]
-    ],
-    "table": {
-      "head": ["দেশ", "ৰাজধানী", "মুদ্ৰা"],
-      "rows": [
-        ["ভাৰত", "নতুন দিল্লী", "ভাৰতীয় টকা"],
-        ["জাপান", "টকিঅ’", "য়েন"],
-        ["চীন", "বেইজিং", "ৰেনমিনবি (য়ুৱান)"],
-        ["আমেৰিকা যুক্তৰাষ্ট্ৰ", "ৱাশ্বিংটন ডি.চি.", "আমেৰিকান ডলাৰ"],
-        ["যুক্তৰাজ্য", "লণ্ডন", "পাউণ্ড ষ্টাৰ্লিং"],
-        ["ফ্ৰান্স", "পেৰিছ", "ইউৰো"],
-        ["জাৰ্মানী", "বাৰ্লিন", "ইউৰো"],
-        ["ৰাছিয়া", "মস্কো", "ৰাছিয়ান ৰুবল"],
-        ["অষ্ট্ৰেলিয়া", "কেনবেৰা", "অষ্ট্ৰেলিয়ান ডলাৰ"],
-        ["কানাডা", "অট্টাৱা", "কানাডিয়ান ডলাৰ"],
-        ["ব্ৰাজিল", "ব্ৰাচিলিয়া", "ৰিয়েল"],
-        ["দক্ষিণ আফ্ৰিকা", "প্ৰিট’ৰিয়া (প্ৰশাসনিক)", "ৰেণ্ড"],
-        ["নেপাল", "কাঠমাণ্ডু", "নেপালী ৰূপী"],
-        ["ভূটান", "থিম্ফু", "ঙুলট্ৰুম"],
-        ["বাংলাদেশ", "ঢাকা", "টকা"],
-        ["শ্ৰীলংকা", "শ্ৰী জয়ৱৰ্ধনেপুৰা কোট্টে", "শ্ৰীলংকান ৰূপী"],
-        ["ম্যানমাৰ", "নেপিড’", "ক্যাট"],
-        ["সংযুক্ত আৰব আমিৰশ্বাহী", "আবু ধাবি", "দিৰহাম"],
-        ["চৌদি আৰব", "ৰিয়াধ", "ৰিয়াল"],
-        ["ছুইজাৰলেণ্ড", "বাৰ্ণ", "ছুইচ ফ্ৰাংক"],
-        ["ছিংগাপুৰ", "ছিংগাপুৰ", "ছিংগাপুৰ ডলাৰ"],
-        ["মালদ্বীপ", "মালে", "ৰুফিয়া"]
-      ]
-    },
+    "intro": "দেশ, ৰাজধানী আৰু মুদ্ৰাৰ প্ৰশ্ন ADRE, APSC, অসম আৰক্ষী, SSC আৰু RRB আদি পৰীক্ষাৰ স্থিৰ সাধাৰণ জ্ঞান অংশত সদায় সোধা হয়। পৰীক্ষকে মূলত ভাৰতৰ চুবুৰীয়া দেশ, দক্ষিণ-পূব এছিয়াৰ দেশ (এক্ট ইষ্ট নীতি আৰু অসমৰ ভৌগোলিক নৈকট্যৰ বাবে) আৰু প্ৰধান অৰ্থনীতিবোৰত গুৰুত্ব দিয়ে।",
     "sections": [
       {
-        "h": "সাৱধানতাৰ কথা",
+        "h": "১. ভাৰতৰ চুবুৰীয়া দেশসমূহ (অৱশ্যে জনা উচিত)",
+        "table": {
+          "serial": true,
+          "head": [
+            "ক্ৰমিক নং",
+            "দেশ",
+            "ৰাজধানী",
+            "মুদ্ৰা"
+          ],
+          "rows": [
+            [
+              "1",
+              "বাংলাদেশ",
+              "ঢাকা",
+              "বাংলাদেশী টাকা (BDT)"
+            ],
+            [
+              "2",
+              "ভূটান",
+              "থিম্পু",
+              "ভূটানীজ ঙুলট্ৰুম (BTN)"
+            ],
+            [
+              "3",
+              "ম্যানমাৰ",
+              "নেপিড'",
+              "ম্যানমাৰ ক্যাট (MMK)"
+            ],
+            [
+              "4",
+              "নেপাল",
+              "কাঠমাণ্ডু",
+              "নেপালী ৰুপী (NPR)"
+            ],
+            [
+              "5",
+              "চীন",
+              "বেইজিং",
+              "ৰেনমিনবি / য়ুৱান (CNY)"
+            ],
+            [
+              "6",
+              "পাকিস্তান",
+              "ইছলামাবাদ",
+              "পাকিস্তানী ৰুপী (PKR)"
+            ],
+            [
+              "7",
+              "আফগানিস্তান",
+              "কাবুল",
+              "আফগানী (AFN)"
+            ],
+            [
+              "8",
+              "শ্ৰীলংকা",
+              "শ্ৰী জয়ৱৰ্ধনেপুৰ কোট্টে (আইনসভা) / কলম্বো (কাৰ্যবাহী)",
+              "শ্ৰীলংকান ৰুপী (LKR)"
+            ],
+            [
+              "9",
+              "মালদ্বীপ",
+              "মালে",
+              "মালদ্বীপী ৰুফিয়া (MVR)"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "২. ASEAN আৰু গুৰুত্বপূৰ্ণ এছিয়াৰ দেশসমূহ (অসমৰ পৰীক্ষাৰ বাবে উচ্চ অগ্ৰাধিকাৰ)",
+        "table": {
+          "serial": true,
+          "head": [
+            "ক্ৰমিক নং",
+            "দেশ",
+            "ৰাজধানী",
+            "মুদ্ৰা"
+          ],
+          "rows": [
+            [
+              "10",
+              "থাইলেণ্ড",
+              "বেংকক",
+              "থাই বাট (THB)"
+            ],
+            [
+              "11",
+              "ভিয়েটনাম",
+              "হানয়",
+              "ভিয়েটনামী ডং (VND)"
+            ],
+            [
+              "12",
+              "মালে'ছিয়া",
+              "কুৱালা লামপুৰ",
+              "মালে'ছিয়ান ৰিংগিট (MYR)"
+            ],
+            [
+              "13",
+              "ইণ্ডোনেছিয়া",
+              "জাকাৰ্টা (নুছানতৰা প্ৰস্তাৱিত)",
+              "ইণ্ডোনেছিয়ান ৰুপিয়া (IDR)"
+            ],
+            [
+              "14",
+              "ছিংগাপুৰ",
+              "ছিংগাপুৰ",
+              "ছিংগাপুৰ ডলাৰ (SGD)"
+            ],
+            [
+              "15",
+              "ফিলিপাইনছ",
+              "মেনিলা",
+              "ফিলিপাইন পেছো (PHP)"
+            ],
+            [
+              "16",
+              "কম্বোডিয়া",
+              "নম পেন",
+              "কম্বোডিয়ান ৰিয়েল (KHR)"
+            ],
+            [
+              "17",
+              "লাওছ",
+              "ভিয়েনটিয়েন",
+              "লাও কিপ (LAK)"
+            ],
+            [
+              "18",
+              "জাপান",
+              "টকিঅ'",
+              "জাপানী য়েন (JPY)"
+            ],
+            [
+              "19",
+              "দক্ষিণ কোৰিয়া",
+              "ছিউল",
+              "দক্ষিণ কোৰিয়ান ৱন (KRW)"
+            ],
+            [
+              "20",
+              "সংযুক্ত আৰব আমিৰশ্বাহী (UAE)",
+              "আবু ধাবি",
+              "UAE দিৰহাম (AED)"
+            ],
+            [
+              "21",
+              "ছৌদি আৰব",
+              "ৰিয়াদ",
+              "ছৌদি ৰিয়াল (SAR)"
+            ],
+            [
+              "22",
+              "ইজৰাইল",
+              "জেৰুজালেম",
+              "ইজৰাইলী নিউ শ্বেকেল (ILS)"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "৩. প্ৰধান বিশ্বৰ দেশসমূহ (SSC আৰু RRB-ত সোধা হয়)",
+        "table": {
+          "serial": true,
+          "head": [
+            "ক্ৰমিক নং",
+            "দেশ",
+            "ৰাজধানী",
+            "মুদ্ৰা"
+          ],
+          "rows": [
+            [
+              "23",
+              "আমেৰিকা যুক্তৰাষ্ট্ৰ (USA)",
+              "ৱাছিংটন, ডি.ছি.",
+              "আমেৰিকান ডলাৰ (USD)"
+            ],
+            [
+              "24",
+              "যুক্তৰাজ্য (UK)",
+              "লণ্ডন",
+              "পাউণ্ড ষ্টাৰ্লিং (GBP)"
+            ],
+            [
+              "25",
+              "ৰাছিয়া",
+              "মস্কো",
+              "ৰাছিয়ান ৰুবল (RUB)"
+            ],
+            [
+              "26",
+              "ফ্ৰান্স",
+              "পেৰিছ",
+              "ইউৰো (EUR)"
+            ],
+            [
+              "27",
+              "জাৰ্মানী",
+              "বাৰ্লিন",
+              "ইউৰো (EUR)"
+            ],
+            [
+              "28",
+              "অষ্ট্ৰেলিয়া",
+              "কেনবেৰা",
+              "অষ্ট্ৰেলিয়ান ডলাৰ (AUD)"
+            ],
+            [
+              "29",
+              "কানাডা",
+              "অটৱা",
+              "কানাডিয়ান ডলাৰ (CAD)"
+            ],
+            [
+              "30",
+              "ব্ৰাজিল",
+              "ব্ৰাছিলিয়া",
+              "ব্ৰাজিলিয়ান ৰিয়েল (BRL)"
+            ],
+            [
+              "31",
+              "দক্ষিণ আফ্ৰিকা",
+              "প্ৰিটোৰিয়া (কাৰ্যবাহী), কেপ টাউন (আইনসভা), ব্লুমফণ্টেইন (ন্যায়িক)",
+              "দক্ষিণ আফ্ৰিকান ৰেণ্ড (ZAR)"
+            ],
+            [
+              "32",
+              "ছুইজাৰলেণ্ড",
+              "বাৰ্ণ",
+              "ছুইছ ফ্ৰাংক (CHF)"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "গুৰুত্বপূৰ্ণ তথ্য আৰু সাধাৰণ ভুল",
         "points": [
-          "দক্ষিণ আফ্ৰিকাৰ তিনিটা ৰাজধানী: প্ৰিট’ৰিয়া (কাৰ্যবাহী), কেপ টাউন (বিধানিক) আৰু ব্লুমফণ্টেইন (ন্যায়িক)।",
-          "শ্ৰীলংকাৰ চৰকাৰী ৰাজধানী শ্ৰী জয়ৱৰ্ধনেপুৰা কোট্টে; কলম্বো বাণিজ্যিক ৰাজধানী।",
-          "অষ্ট্ৰেলিয়াৰ ৰাজধানী কেনবেৰা, ছিডনী নহয়; কানাডাৰ ৰাজধানী অট্টাৱা, টৰণ্টো নহয়।",
-          "ছুইজাৰলেণ্ডৰ ৰাজধানী বাৰ্ণ, জুৰিখ নহয়; ব্ৰাজিলৰ ৰাজধানী ব্ৰাচিলিয়া, ৰিঅ’ ডি জেনেৰো নহয়।",
-          "য়ুৱান হৈছে মুদ্ৰা; ৰেনমিনবি হৈছে মুদ্ৰা ব্যৱস্থাৰ নাম।"
+          "ভুল ধাৰণা: অষ্ট্ৰেলিয়াৰ ৰাজধানী ছিডনী বুলি ভবা হয় (শুদ্ধ: কেনবেৰা), কানাডাৰ টৰন্টো (শুদ্ধ: অটৱা), UAEৰ দুবাই (শুদ্ধ: আবু ধাবি) আৰু ছুইজাৰলেণ্ডৰ জুৰিখ বা জেনেভা (শুদ্ধ: বাৰ্ণ)।",
+          "ভাৰতীয় উপমহাদেশ: অসমে ভূটান (ঙুলট্ৰুম) আৰু বাংলাদেশ (টাকা)ৰ সৈতে পোনপটীয়া আন্তৰ্জাতিক সীমা ভাগ কৰে — সেয়ে ৰাজ্যিক পৰীক্ষাত এই দুখন দেশৰ ৰাজধানী আৰু মুদ্ৰা বিশেষ গুৰুত্বপূৰ্ণ।",
+          "মুদ্ৰাৰ গোট: ইউৰোপীয় সংঘৰ 20 তকৈ অধিক দেশে (ফ্ৰান্স, জাৰ্মানী, ইটালী, স্পেইন আদি) ইউৰো ব্যৱহাৰ কৰে; আনহাতে ভাৰত, পাকিস্তান, নেপাল, শ্ৰীলংকা, মালদ্বীপ, মৰিছাছ, চেছেলছ আৰু ইণ্ডোনেছিয়াই ৰুপীৰ ভিন্ন ৰূপ ব্যৱহাৰ কৰে।",
+          "শেহতীয়া পৰিৱৰ্তন: 2005 চনত ম্যানমাৰে ৰাজধানী ইয়াংগুনৰ পৰা নেপিড'লৈ স্থানান্তৰ কৰে; কাজাখস্তানে নুৰ-ছুল্টানৰ সলনি পুনৰ আস্তানা নাম ঘূৰাই আনে (মুদ্ৰা: কাজাখস্তানী টেংগে)।"
         ]
       }
-    ],
-    "tip": "যিবোৰ ৰাজধানী সঘনাই মিলাই যায় — কেনবেৰা, অট্টাৱা, বাৰ্ণ, ব্ৰাচিলিয়া, নেপিড’ — সেইবোৰ এখন কাগজত লিখি ৰাখক আৰু গোটেই তালিকাৰ পৰিৱৰ্তে সেইখনেই পুনৰালোচনা কৰক।"
+    ]
   },
   "sources": [
-    { "title": "List of national capitals", "url": "https://en.wikipedia.org/wiki/List_of_national_capitals" },
-    { "title": "List of circulating currencies", "url": "https://en.wikipedia.org/wiki/List_of_circulating_currencies" }
+    {
+      "title": "List of national capitals",
+      "url": "https://en.wikipedia.org/wiki/List_of_national_capitals"
+    },
+    {
+      "title": "List of circulating currencies",
+      "url": "https://en.wikipedia.org/wiki/List_of_circulating_currencies"
+    },
+    {
+      "title": "ASEAN",
+      "url": "https://en.wikipedia.org/wiki/ASEAN"
+    }
   ]
 }
