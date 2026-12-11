@@ -3698,6 +3698,7 @@ body[data-lang="as"] .sn-page { font-family: var(--font-as); }
 }
 .sn-table th:not(:last-child), .sn-table td:not(:last-child) { border-right: 1px solid var(--line); }
 .sn-table-serial th:first-child, .sn-table-serial td:first-child { white-space: nowrap; }
+.sn-table-serial th:nth-child(2), .sn-table-serial td:nth-child(2) { min-width: 8.5rem; }
 .sn-table td { padding: 9px 12px; color: var(--ink-soft); border-bottom: 1px solid var(--line); line-height: 1.5; }
 .sn-table tbody tr:last-child td { border-bottom: 0; }
 .sn-table tbody tr:hover td { background: var(--bg-soft); }
