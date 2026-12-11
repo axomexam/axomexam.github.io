@@ -58,7 +58,9 @@ const clamp = (s, n) => {
 /* data                                                                */
 /* ------------------------------------------------------------------ */
 
-const CATEGORIES = readJSON(path.join(DATA_DIR, "categories.json")).categories;
+const CATEGORY_FILE = readJSON(path.join(DATA_DIR, "categories.json"));
+const CATEGORIES = CATEGORY_FILE.categories;
+const GROUPS = CATEGORY_FILE.groups || [];
 
 const NOTES = fs
   .readdirSync(NOTES_DIR)
@@ -200,6 +202,8 @@ const UI = {
     english: "English",
     assamese: "অসমীয়া",
     all: "All subjects",
+    filterAll: "All",
+    filterLabel: "Filter subjects",
     soon: "Notes coming soon",
     soonShort: "Soon",
     noteCount: (n) => `${n} note${n === 1 ? "" : "s"}`,
@@ -218,7 +222,7 @@ const UI = {
       "Short Notes are one-page revision sheets, not full chapters. Each note keeps only what an objective paper asks: the dates, names, articles, units and one-line reasons you need in the last week before the exam.",
     hubHow: "How to use Short Notes",
     hubHowPoints: [
-      "Pick a subject from the chips above. Every subject page holds one or more notes, shortest first.",
+      "Filter by section, then pick a subject card. Every subject page holds one or more notes, shortest first.",
       "Read the fact box, then cover the right-hand column and recall it. That is the whole revision.",
       "Switch to অসমীয়া with the language button above the notes if you read faster in Assamese.",
       "Use the exam tip at the end of each note to see how the fact is turned into a question."
@@ -254,6 +258,8 @@ const UI = {
     english: "English",
     assamese: "অসমীয়া",
     all: "সকলো বিষয়",
+    filterAll: "সকলো",
+    filterLabel: "বিষয় বাছনি কৰক",
     soon: "টোকা সোনকালে আহিব",
     soonShort: "শীঘ্ৰে",
     noteCount: (n) => `${n} টা টোকা`,
@@ -272,7 +278,7 @@ const UI = {
       "চমু টোকা সম্পূৰ্ণ অধ্যায় নহয় — এক-পৃষ্ঠাৰ পুনৰালোচনা পত্ৰ। প্ৰতিটো টোকাত বস্তুনিষ্ঠ প্ৰশ্নপত্ৰই সোধা কথাখিনিহে ৰখা হয়: তাৰিখ, নাম, অনুচ্ছেদ, একক আৰু এশাৰী কাৰণ — পৰীক্ষাৰ আগৰ শেষ সপ্তাহত যিখিনি প্ৰয়োজন।",
     hubHow: "চমু টোকা কেনেকৈ ব্যৱহাৰ কৰিব",
     hubHowPoints: [
-      "ওপৰৰ চিপৰ পৰা এটা বিষয় বাছক। প্ৰতিটো বিষয়ৰ পৃষ্ঠাত এখন বা ততোধিক টোকা আছে।",
+      "শাখা অনুসৰি ফিল্টাৰ কৰি এটা বিষয়ৰ কাৰ্ড বাছক। প্ৰতিটো বিষয়ৰ পৃষ্ঠাত এখন বা ততোধিক টোকা আছে।",
       "তথ্য-বাকচটো পঢ়ি সোঁফালৰ স্তম্ভ ঢাকি মনত পেলাওক। এইটোৱেই গোটেই পুনৰালোচনা।",
       "অসমীয়াত বেগী পঢ়িলে টোকাৰ ওপৰৰ ভাষা বুটামেৰে অসমীয়ালৈ সলনি কৰক।",
       "প্ৰতিটো টোকাৰ শেষত থকা পৰীক্ষাৰ টিপছত তথ্যটো কেনেকৈ প্ৰশ্ন হয় চাওক।"
@@ -352,6 +358,22 @@ function langBar(lang, slug) {
    user scroll. Purely cosmetic: the page reads fine with the script off. */
 const CHIP_SCROLL = `<script>(function(){var n=document.querySelector(".sn-subjects.is-row");if(!n)return;var a=n.querySelector(".sn-subject.is-active");if(a&&a.offsetLeft+a.offsetWidth>n.clientWidth-24)n.scrollLeft=Math.max(0,a.offsetLeft-16);})();</script>`;
 
+/* Filters sit above the flat card grid: pick a section to narrow the list.
+   Without JavaScript every card stays visible, so nothing is hidden from a
+   crawler or from a reader with scripts off. */
+function filterBar(lang) {
+  const u = UI[lang];
+  const chips = [
+    `<button type="button" class="sn-filter is-active" data-sn-filter="all" aria-pressed="true">${u.filterAll}</button>`,
+    ...GROUPS.map(
+      (g) => `<button type="button" class="sn-filter" data-sn-filter="${g.slug}" aria-pressed="false">${esc(g[lang].name)}</button>`
+    ),
+  ];
+  return `<div class="sn-filters" role="group" aria-label="${u.filterLabel}">${chips.join("")}</div>`;
+}
+
+const FILTER_SCRIPT = `<script>(function(){var bar=document.querySelector(".sn-filters");if(!bar)return;var btns=bar.querySelectorAll(".sn-filter"),cards=document.querySelectorAll(".sn-subject");bar.addEventListener("click",function(e){var b=e.target.closest(".sn-filter");if(!b)return;var f=b.getAttribute("data-sn-filter");btns.forEach(function(x){var on=x===b;x.classList.toggle("is-active",on);x.setAttribute("aria-pressed",on?"true":"false");});cards.forEach(function(c){c.hidden=f!=="all"&&c.getAttribute("data-sn-group")!==f;});});})();</script>`;
+
 /* The subject list is flat by design: one small card per name, no
    category/sub-category tree. On the hub the cards form a grid; on a subject
    page the same cards sit in one scrollable row so the notes stay near the top. */
@@ -367,9 +389,9 @@ function subjectCards(lang, activeSlug, row) {
       `<span class="sn-subject-text"><span class="sn-subject-name">${name}</span>` +
       `<span class="sn-subject-meta">${esc(meta)}</span></span>`;
     if (!isLink) {
-      return `<span class="${cls}" title="${esc(meta)}" style="--c:${cat.color}">${inner}</span>`;
+      return `<span class="${cls}" data-sn-group="${cat.group || "others"}" title="${esc(meta)}" style="--c:${cat.color}">${inner}</span>`;
     }
-    return `<a class="${cls}" href="${langPath(lang, cat.slug)}"${on ? ' aria-current="page"' : ""} style="--c:${cat.color}">${inner}</a>`;
+    return `<a class="${cls}" data-sn-group="${cat.group || "others"}" href="${langPath(lang, cat.slug)}"${on ? ' aria-current="page"' : ""} style="--c:${cat.color}">${inner}</a>`;
   };
 
   const items = CATEGORIES.map((cat) => card(cat, byCategory.has(cat.slug), cat.slug === activeSlug));
@@ -518,7 +540,9 @@ function hubPage(lang) {
       ${editorialMeta(lang, latest)}
     </div>
     ${langBar(lang, null)}
+    ${filterBar(lang)}
     ${subjectCards(lang, null, false)}
+    ${FILTER_SCRIPT}
     <section class="section sn-about">
       <div class="info-panel">
         <h2>${u.hubTitle}</h2>

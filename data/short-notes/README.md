@@ -57,6 +57,14 @@ Commit the JSON **and** the regenerated HTML. The build is idempotent.
   facts came from.
 - `order` sorts notes inside a category (default 100).
 
+## Sections (the filter row)
+
+`categories.json` also carries `groups` — the filter chips shown above the card
+grid (Assam History, Indian History, World History, Assam Geography, Indian
+Geography, World Geography, Others). Each category picks one with its `group`
+field; anything unset falls back to `others`. Filters are client-side only:
+with JavaScript off every card stays visible.
+
 ## Category file
 
 `categories.json` holds the subject chips, in display order:

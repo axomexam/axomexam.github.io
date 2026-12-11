@@ -6698,6 +6698,10 @@ Wiring that must stay in place:
   load instead of a stale SPA render.
 - `tools/build-as-twins.js` — skips `short-notes*`; this feature owns its own
   Assamese pages and must not be overwritten by the twin generator.
+- Hub filter row: `categories.json` has a `groups` array (Assam History, Indian
+  History, World History, Assam Geography, Indian Geography, World Geography,
+  Others) and every category carries a `group`. The buttons only toggle
+  `hidden` on cards, so with scripts off the full grid is still there.
 - `js/i18n.src.js` — `nav.shortNotes`, `mock.result.shortNotes`,
   `mock.result.shortNotesSub` in both dictionaries.
 - Static nav in every page carries the new `<li>` after the Exam-wise item;
