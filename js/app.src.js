@@ -1279,6 +1279,7 @@
         ...NAV_ROW2_CATS.map(catLink),
         extraLink("/current-affairs", t("nav.currentAffairsShort"), activePath),
         extraLink("/exam-wise-mock-test", t("nav.examMock"), activePath),
+        extraLink("/short-notes", t("nav.shortNotes"), activePath),
         extraLink("/previous-year", t("nav.previousYear"), activePath),
         extraLink("/contact", t("nav.contact"), activePath),
         moreDropdownHTML(activePath),
@@ -1301,10 +1302,10 @@
   function moreDropdownHTML(activePath) {
     const root = activePath.split("/")[0];
     /* Only the destinations that actually live in this dropdown: Articles,
-       Submit Q&A and E-Books. Anything else (Contact Us,
-       Previous Year papers, Your Exams, Exam-wise Mock Test) has its own nav
+       Submit Q&A and E-Books. Anything else (Contact Us, Previous Year
+       papers, Your Exams, Exam-wise Mock Test, Short Notes) has its own nav
        item, so highlighting "More" for those would light two items at once. */
-    const isInside = ["ebooks", "submit", "articles", "short-notes"].includes(root);
+    const isInside = ["ebooks", "submit", "articles"].includes(root);
 
     /* "More" holds the destinations that are not on the two nav lines: the
        Articles category (with its sub-topics), Submit Q&A and E-Books. */
@@ -1321,7 +1322,6 @@
           </div>` : "";
 
     const extraLinks = [
-      ["/short-notes", t("nav.shortNotes")],
       ["/submit", t("nav.submit")],
       ["/ebooks", t("nav.ebooks")]
     ].map(([href, label]) => {
