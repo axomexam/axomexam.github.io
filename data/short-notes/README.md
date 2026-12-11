@@ -55,6 +55,8 @@ Commit the JSON **and** the regenerated HTML. The build is idempotent.
 - `sections` and `table` are optional; a note needs `facts` or `sections`. A
   section may carry its own `table` (heading, table, then any bullets), which is
   how one note holds several lists — see the countries note.
+- A two-column table of feature/value pairs can set `"kv": true`; on a phone the
+  first cell then becomes a bold title line and the second the body text.
 - A table with `"serial": true` marks its first column as a serial number: on a
   phone that column becomes a `#1` badge and the second column becomes the card
   title.

@@ -3780,6 +3780,15 @@ body[data-lang="as"] .sn-page { font-family: var(--font-as); }
     letter-spacing: .4px; text-transform: uppercase; color: var(--ink-faint);
   }
   .sn-table td:last-child { font-weight: 700; color: var(--ink); }
+  /* A key/value table reads better as a titled block than as label pairs. */
+  .sn-table-kv td::before { display: none; }
+  .sn-table-kv td:first-child {
+    display: block; padding-top: 0; font-size: .84rem; font-weight: 700; color: var(--ink);
+  }
+  .sn-table-kv td:last-child {
+    display: block; padding-top: 2px; font-size: .8rem; font-weight: 400;
+    color: var(--ink-soft); text-align: left;
+  }
   /* A serial column is furniture on a phone: show the number as a corner badge
      and promote the next cell to the card title. */
   .sn-table-serial td:first-child {

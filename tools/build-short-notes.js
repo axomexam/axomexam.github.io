@@ -433,7 +433,7 @@ function faqBlock(lang, faq) {
 
 function tableHTML(t) {
   if (!t || !t.rows || !t.rows.length) return "";
-  return `<div class="sn-table-wrap"><table class="sn-table${t.serial ? " sn-table-serial" : ""}">${t.caption ? `<caption>${esc(t.caption)}</caption>` : ""}<thead><tr>${t.head
+  return `<div class="sn-table-wrap"><table class="sn-table${t.serial ? " sn-table-serial" : ""}${t.kv ? " sn-table-kv" : ""}">${t.caption ? `<caption>${esc(t.caption)}</caption>` : ""}<thead><tr>${t.head
     .map((h) => `<th scope="col">${esc(h)}</th>`)
     .join("")}</tr></thead><tbody>${t.rows
     .map(
