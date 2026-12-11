@@ -3696,6 +3696,7 @@ body[data-lang="as"] .sn-page { font-family: var(--font-as); }
   letter-spacing: .5px; text-transform: uppercase; color: var(--ink);
   background: var(--bg-soft); border-bottom: 1px solid var(--line);
 }
+.sn-table th:not(:last-child), .sn-table td:not(:last-child) { border-right: 1px solid var(--line); }
 .sn-table td { padding: 9px 12px; color: var(--ink-soft); border-bottom: 1px solid var(--line); line-height: 1.5; }
 .sn-table tbody tr:last-child td { border-bottom: 0; }
 .sn-table tbody tr:hover td { background: var(--bg-soft); }
@@ -3773,6 +3774,7 @@ body[data-lang="as"] .sn-page { font-family: var(--font-as); }
     display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 10px;
     padding: 4px 0 0; border: 0; font-size: .78rem;
   }
+  .sn-table td:not(:last-child), .sn-table th:not(:last-child) { border-right: 0; }
   .sn-table td::before {
     content: attr(data-label); flex: 0 0 auto; font-size: .66rem; font-weight: 800;
     letter-spacing: .4px; text-transform: uppercase; color: var(--ink-faint);
