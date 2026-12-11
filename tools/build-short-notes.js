@@ -432,13 +432,15 @@ function faqBlock(lang, faq) {
 
 function tableHTML(t) {
   if (!t || !t.rows || !t.rows.length) return "";
+  const nowrap = t.nowrap || [];
+  const cell = (i) => (nowrap.includes(i) ? " sn-nw" : "");
   return `<div class="sn-table-wrap"><table class="sn-table${t.serial ? " sn-table-serial" : ""}${t.kv ? " sn-table-kv" : ""}">${t.caption ? `<caption>${esc(t.caption)}</caption>` : ""}<thead><tr>${t.head
-    .map((h) => `<th scope="col">${esc(h)}</th>`)
+    .map((h, i) => `<th scope="col"${cell(i) ? ` class="${cell(i).trim()}"` : ""}>${esc(h)}</th>`)
     .join("")}</tr></thead><tbody>${t.rows
     .map(
       (row) =>
         `<tr>${row
-          .map((c, i) => `<td data-label="${esc(t.head[i] || "")}">${esc(c)}</td>`)
+          .map((c, i) => `<td data-label="${esc(t.head[i] || "")}"${cell(i) ? ` class="${cell(i).trim()}"` : ""}>${esc(c)}</td>`)
           .join("")}</tr>`
     )
     .join("")}</tbody></table></div>`;

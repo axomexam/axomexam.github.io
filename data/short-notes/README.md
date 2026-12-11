@@ -62,6 +62,9 @@ Commit the JSON **and** the regenerated HTML. The build is idempotent.
   title. Without `kv` or `serial`, the first column becomes the card title and
   the rest read as label/value pairs — right for a table like the state symbols,
   where the first cell names the row.
+- A table can set `"nowrap": [3]` to stop the listed columns (zero-based) from
+  wrapping. Use it for short values such as lengths or years that look wrong
+  split over two lines.
 - `chart` is optional and draws a horizontal bar chart above the sections. Use
   it when the numbers themselves are the lesson (areas, lengths, populations):
 
