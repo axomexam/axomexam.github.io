@@ -3590,10 +3590,10 @@ body[data-lang="as"] .sn-page { font-family: var(--font-as); }
   box-shadow: 0 6px 16px -8px rgba(79, 70, 229, .85);
 }
 
-.sn-filters { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 16px; }
+.sn-filters { display: flex; flex-wrap: wrap; gap: 5px; margin: 0 0 18px; }
 .sn-filter {
-  padding: 5px 11px; border: 1px solid var(--line); border-radius: 99px;
-  background: var(--card); color: var(--ink-soft); font-size: .75rem; font-weight: 700;
+  padding: 6px 9px; border: 1px solid var(--line); border-radius: 99px;
+  background: var(--card); color: var(--ink-soft); font-size: .8rem; font-weight: 800;
   line-height: 1.2; cursor: pointer; transition: all var(--transition);
 }
 .sn-filter:hover { border-color: var(--primary); color: var(--primary); }
@@ -3602,13 +3602,13 @@ body[data-lang="as"] .sn-page { font-family: var(--font-as); }
 .sn-filter.is-empty { opacity: .5; border-style: dashed; cursor: not-allowed; }
 
 .sn-subjects {
-  display: grid; grid-template-columns: repeat(auto-fill, minmax(176px, 1fr));
-  gap: 10px; margin: 0 0 28px;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(196px, 1fr));
+  gap: 11px; margin: 0 0 30px;
 }
 
 .sn-subject {
-  display: flex; align-items: center; gap: 10px; padding: 11px 13px; min-height: 58px;
-  border: 1px solid var(--line); border-radius: 12px; background: var(--card);
+  display: flex; align-items: center; gap: 11px; padding: 13px 15px; min-height: 64px;
+  border: 1px solid var(--line); border-radius: 13px; background: var(--card);
   box-shadow: var(--card-shadow); transition: all var(--transition);
 }
 .sn-subject[hidden] { display: none; }
@@ -3617,15 +3617,15 @@ body[data-lang="as"] .sn-page { font-family: var(--font-as); }
   transform: translateY(-1px);
 }
 .sn-subject-ico {
-  width: 30px; height: 30px; flex: 0 0 30px; display: grid; place-items: center;
-  border-radius: 9px; color: var(--c, var(--primary));
+  width: 34px; height: 34px; flex: 0 0 34px; display: grid; place-items: center;
+  border-radius: 10px; color: var(--c, var(--primary));
   background: color-mix(in srgb, var(--c, var(--primary)) 13%, transparent);
 }
-.sn-subject-ico svg { width: 17px; height: 17px; }
+.sn-subject-ico svg { width: 19px; height: 19px; }
 .sn-subject-text { min-width: 0; }
-.sn-subject-name { display: block; font-size: .87rem; font-weight: 700; line-height: 1.22; color: var(--ink); }
+.sn-subject-name { display: block; font-size: .95rem; font-weight: 700; line-height: 1.24; color: var(--ink); }
 .sn-subject-meta {
-  display: block; margin-top: 2px; font-size: .62rem; font-weight: 800; letter-spacing: .4px;
+  display: block; margin-top: 3px; font-size: .66rem; font-weight: 800; letter-spacing: .45px;
   text-transform: uppercase; color: var(--ink-faint);
 }
 .sn-subject.is-active {
@@ -3711,17 +3711,17 @@ body[data-lang="as"] .sn-page { font-family: var(--font-as); }
   .sn-lang-btn { flex: 1; text-align: center; }
   .sn-note { padding: 18px 16px 15px; }
   .sn-note > h2 { font-size: 1.1rem; }
-  .sn-subjects { grid-template-columns: repeat(2, 1fr); gap: 8px; }
-  .sn-subject { padding: 9px 10px; min-height: 54px; gap: 8px; }
-  .sn-subject-ico { width: 26px; height: 26px; flex: 0 0 26px; }
-  .sn-subject-ico svg { width: 15px; height: 15px; }
-  .sn-subject-name { font-size: .82rem; }
+  .sn-subjects { grid-template-columns: repeat(2, 1fr); gap: 9px; }
+  .sn-subject { padding: 11px 12px; min-height: 62px; gap: 9px; }
+  .sn-subject-ico { width: 30px; height: 30px; flex: 0 0 30px; }
+  .sn-subject-ico svg { width: 17px; height: 17px; }
+  .sn-subject-name { font-size: .9rem; }
   .sn-filters {
     flex-wrap: nowrap; overflow-x: auto; gap: 6px; padding-bottom: 6px;
     scrollbar-width: none; -webkit-overflow-scrolling: touch;
   }
   .sn-filters::-webkit-scrollbar { display: none; }
-  .sn-filter { flex: 0 0 auto; padding: 6px 12px; font-size: .76rem; white-space: nowrap; }
+  .sn-filter { flex: 0 0 auto; padding: 8px 14px; font-size: .84rem; white-space: nowrap; }
   .sn-head { padding: 16px 16px 14px; border-radius: 14px; margin: 2px 0 16px; }
   .sn-head h1 { font-size: clamp(1.62rem, 7.4vw, 2.1rem); }
   .sn-head .page-desc { font-size: .93rem; }
