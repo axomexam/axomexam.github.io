@@ -1279,6 +1279,7 @@
         ...NAV_ROW2_CATS.map(catLink),
         extraLink("/current-affairs", t("nav.currentAffairsShort"), activePath),
         extraLink("/exam-wise-mock-test", t("nav.examMock"), activePath),
+        extraLink("/short-notes", t("nav.shortNotes"), activePath),
         extraLink("/previous-year", t("nav.previousYear"), activePath),
         extraLink("/contact", t("nav.contact"), activePath),
         moreDropdownHTML(activePath),
@@ -1419,6 +1420,7 @@
     const tiles = [
       { href: "/mock-test", key: "nav.mock", color: "#0ea5e9", svg: `<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5"/><path d="M9 2h6"/>` },
       { href: "/exam-wise-mock-test", key: "nav.examMock", color: "#6366f1", svg: `<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>`, isNew: true },
+      { href: "/short-notes", key: "nav.shortNotes", color: "#0d9488", svg: `<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/><path d="M8 7h8M8 11h5"/>` },
       { href: "/ebooks", key: "nav.ebooks", color: "#f59e0b", svg: `<path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/>` },
       { href: "/exams", key: "nav.exams", color: "#8b5cf6", svg: `<path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>` },
       { href: "/downloads", key: "nav.downloads", color: "#0d9488", svg: `<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/>` },
@@ -1583,6 +1585,9 @@
   function updateSEO() {
     try {
       const segs = parsePath();
+      /* Short Notes pages are pre-rendered static HTML with their own title,
+         description, canonical and JSON-LD; leave that head untouched. */
+      if (segs[0] === "short-notes") return;
       let title = "axomexam | Assam Exam Preparation – Mock Tests, Previous Papers & PDF Notes";
       let desc = "Free bilingual (Assamese & English) Q&A, mock tests and PDF notes for Assam exam, ADRE, APSC and Assam Police preparation.";
 
@@ -1964,6 +1969,10 @@
     if (segs[0] === "mock-test") {
       return handleMockRouting(main, segs);
     }
+    /* Short Notes ships as static, pre-rendered pages (English and /as/).
+       Their links do a full page load, so the router only ever sees this
+       route on a fresh load, where the markup is already in place. */
+    if (segs[0] === "short-notes") return;
     return render404(main);
   }
 
@@ -2056,6 +2065,10 @@
             <span class="feat-new-badge"><span class="fnb-dot"></span>${contentAs ? "নতুন" : "NEW"}</span>
             <span class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
             <span class="feat-body"><b>${contentAs ? "পৰীক্ষা-ভিত্তিক মক টেষ্ট" : "Exam-wise Mock Test"}</b><span>${contentAs ? "অসম আৰক্ষী, ADRE, APSC আৰু TET" : "Assam Police, ADRE, APSC & TET"}</span></span>
+          </a>
+          <a class="feat-card reveal" href="/short-notes" style="--fc:#0d9488">
+            <span class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/><path d="M8 7h8M8 11h5"/></svg></span>
+            <span class="feat-body"><b>${contentAs ? "চমু টোকা" : "Short Notes"}</b><span>${contentAs ? "বিষয়ভিত্তিক এক-পৃষ্ঠাৰ পুনৰালোচনা" : "One-page revision by subject"}</span></span>
           </a>
           <a class="feat-card reveal" href="/categories/" style="--fc:#4f46e5">
             <span class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span>
@@ -9071,6 +9084,11 @@
             <div class="rstat skip"><b>${skipped}</b><span>${t("mock.result.skipped")}</span></div>
             <div class="rstat"><b>${fmtTime(timeTaken)}</b><span>Total Time Taken</span></div>
           </div>
+          <a class="result-sn-cta" href="${state.lang === "as" ? "/as/short-notes" : "/short-notes"}" data-axo-full-load>
+            <span class="rsn-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/><path d="M8 7h8M8 11h5"/></svg></span>
+            <span class="rsn-body"><b>${t("mock.result.shortNotes")}</b><span>${t("mock.result.shortNotesSub")}</span></span>
+            <span class="rsn-arrow" aria-hidden="true">→</span>
+          </a>
           <div class="result-actions">
             <a class="btn btn-accent" href="${lbHref}">🏆 ${t("mock.result.leaderboard")}</a>
             <button class="btn btn-outline" id="mock-share-btn">${svgShareIcon()} ${t("mock.result.share")}</button>
@@ -9627,6 +9645,9 @@
       if (a.closest(".desktop-lang-toggle") || a.classList.contains("lang-link") || a.hasAttribute("hreflang")) return;
       const href = a.getAttribute("href");
       if (!href) return;
+      /* Pre-rendered pages (Short Notes) ask for a real navigation. */
+      if (a.hasAttribute("data-axo-full-load")) return;
+      if (/^\/as\/short-notes(\/|$)|^\/short-notes(\/|$)/.test(href)) return;
       if (href.startsWith("/topic/")) return;
       if (href.startsWith("#")) {
         /* In-page anchor: scroll without writing the fragment into the URL,

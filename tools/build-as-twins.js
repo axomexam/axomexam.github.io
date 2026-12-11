@@ -1266,6 +1266,9 @@ for (const { rel, file } of enPages) {
   if (seen.has(rel)) continue;
   seen.add(rel);
   if (SKIP_ROUTES.has(rel)) continue;
+  /* Short Notes is generated in both languages by tools/build-short-notes.js,
+     which owns its Assamese pages; never overwrite them from here. */
+  if (rel === "short-notes" || rel.startsWith("short-notes/")) continue;
   if (ONLY && rel !== ONLY) continue;
   if (PREFIX && rel !== PREFIX && !rel.startsWith(PREFIX + "/")) continue;
   /* A page that is deliberately noindex (a duplicate stub or a redirect)

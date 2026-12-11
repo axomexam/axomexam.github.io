@@ -1,0 +1,83 @@
+# Short Notes — data contract
+
+Short Notes are the quick-revision pages at `/short-notes/` (English) and
+`/as/short-notes/` (Assamese). They are **pre-rendered static HTML**: the data
+in this folder is compiled into committed pages by
+`node tools/build-short-notes.js`, which is what GitHub Pages serves. Editing
+a JSON file here does nothing on the live site until that script is run.
+
+## Adding a note
+
+1. Create `data/short-notes/notes/<slug>.json`. The file name is the slug used
+   in the URL (`/short-notes/<category>/` groups notes by category; the slug
+   is the anchor `#note-<slug>`).
+2. `category` must be a `slug` from `categories.json`.
+3. Write both languages. Missing Assamese text is a review blocker, not a
+   fallback — the two pages must say the same thing.
+4. Regenerate and check:
+
+```bash
+node tools/build-short-notes.js          # writes pages + sitemap entries
+node tools/build-short-notes.js --check  # exits 1 if a page is out of date
+node tools/seo-audit.js                  # titles, descriptions, duplicates
+```
+
+Commit the JSON **and** the regenerated HTML. The build is idempotent.
+
+## Note file shape
+
+```json
+{
+  "slug": "vitamins",
+  "category": "vitamins",
+  "order": 10,
+  "updated": "2026-12-11",
+  "sources": [
+    { "title": "Vitamin", "url": "https://en.wikipedia.org/wiki/Vitamin" }
+  ],
+  "en": {
+    "title": "Vitamins and Deficiency Diseases",
+    "intro": "One short paragraph: what this note covers and why it is asked.",
+    "facts": [["Fat-soluble vitamins", "A, D, E, K"]],
+    "sections": [{ "h": "Good sources", "points": ["Vitamin A — milk, butter…"] }],
+    "table": {
+      "head": ["Vitamin", "Chemical name", "Deficiency disease"],
+      "rows": [["A", "Retinol", "Night blindness"]]
+    },
+    "tip": "One line on how the examiner turns this into a question."
+  },
+  "as": { "…same keys, Assamese text…": "" }
+}
+```
+
+- `facts` is the highlighted box at the top: label → value pairs only, no
+  sentences. Keep it to about 5–7 pairs.
+- `sections` and `table` are optional; a note needs `facts` or `sections`.
+- `sources` is rendered at the end of the note, so cite the reference the
+  facts came from.
+- `order` sorts notes inside a category (default 100).
+
+## Category file
+
+`categories.json` holds the subject chips, in display order:
+
+```json
+{ "slug": "assam-history", "icon": "landmark", "color": "#7c3aed",
+  "en": { "name": "Assam History", "blurb": "One sentence shown on the card." },
+  "as": { "name": "অসমৰ ইতিহাস", "blurb": "…" } }
+```
+
+A category with no note files still appears in the chip bar, greyed out as
+"Notes coming soon", but gets no page. Adding the first note for it creates the
+page on the next build. `icon` is a key from the `ICONS` map in
+`tools/build-short-notes.js` (`landmark`, `book`, `globe`, `river`, `mountain`,
+`coins`, `leaf`, `crown`, `scale`, `music`, `calendar`, `flag`, `map`, `users`,
+`bridge`, `droplet`, `sun`, `award`, `flask`, `plane`, `paw`, `lotus`).
+
+## Owner rules that apply here
+
+- **ASCII digits only, in both languages.** `7`, not `৭`. Every number in a
+  note, table cell or fact value.
+- No Assamese text in the English object and no English body text in the
+  Assamese object (proper nouns and SI symbols are fine).
+- Every fact needs a source the note can link to.

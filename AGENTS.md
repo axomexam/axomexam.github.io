@@ -6668,3 +6668,65 @@ policy's EEA/UK/CH claim is true and AdSense's own audit sees a certified CMP.
 A custom banner is not a Google-certified CMP, so third-party scanners that
 only recognise known CMPs will keep saying "no CMP" until a certified one is
 configured.
+
+## Session record — 11 Dec 2026 Short Notes feature (new)
+
+A new "Short Notes" (চমু টোকা) section sits in the second nav line, right
+after Exam-wise Mock Test, and is promoted from the home feature grid and from
+the mock-test result screen.
+
+Routes and ownership:
+
+- `/short-notes/` and `/short-notes/<category>/` (English)
+- `/as/short-notes/` and `/as/short-notes/<category>/` (Assamese)
+
+Both languages are **pre-rendered static HTML** written by
+`tools/build-short-notes.js` from `data/short-notes/`. The data contract is
+documented in `data/short-notes/README.md`; read that before adding notes.
+
+Why static instead of an SPA route: the whole point of Short Notes is text a
+crawler and a reviewer can read, and the AdSense review is the constraint on
+this site. Rendering them client-side would have made them invisible to both.
+
+Wiring that must stay in place:
+
+- `js/app.src.js` — `updateSEO()` returns early for `short-notes` so the
+  pre-rendered `<title>`, description, canonical, hreflang and JSON-LD survive
+  a client-side boot; `renderRouteInner()` returns without touching `#app` for
+  the same reason; the delegated link handler skips `data-axo-full-load` and
+  any `/short-notes` or `/as/short-notes` href so those links do a real page
+  load instead of a stale SPA render.
+- `tools/build-as-twins.js` — skips `short-notes*`; this feature owns its own
+  Assamese pages and must not be overwritten by the twin generator.
+- `js/i18n.src.js` — `nav.shortNotes`, `mock.result.shortNotes`,
+  `mock.result.shortNotesSub` in both dictionaries.
+- Static nav in every page carries the new `<li>` after the Exam-wise item;
+  the same insertion was applied across all 3,245 committed pages.
+
+Regeneration order after any change to the data or to the feature CSS/JS:
+
+```bash
+node tools/build-short-notes.js     # pages + sitemap entries (idempotent)
+node scripts/optimize-render-path.js
+node scripts/minify-assets.js
+node scripts/stamp-assets.js
+node scripts/inject-ga.js .
+node scripts/inject-push.js .
+```
+
+Verification at the time of writing:
+
+- `node tools/build-short-notes.js --check` → 0 files out of date;
+  `node scripts/stamp-assets.js --check` → Drift: 0.
+- `node tools/seo-audit.js` matches the pre-change baseline exactly
+  (dup titles 0, dup descriptions 0, title >60 88, desc >160 34, title <30 3)
+  while adding 9 English pages and 18 sitemap URLs; hreflang drift 0.
+- `node tools/scan-404.js` → no broken link pointing at the new pages.
+- No Assamese digit (U+09E6–U+09EF) anywhere under `data/short-notes/` or the
+  generated pages, per the standing numerals rule.
+- Assamese pages carry no AdSense loader (same as every other `/as/` page).
+
+Content state: 61 categories declared, 8 with notes (Assam History, Capital &
+Currency, National Parks, Brahmaputra River, World Organizations, Fundamental
+Rights, Vitamins, SI Units). Empty categories show as "Notes coming soon"
+chips and get no page, so no thin pages are published.
