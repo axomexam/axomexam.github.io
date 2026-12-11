@@ -736,13 +736,16 @@ function categoryPage(lang, cat) {
     }))
   );
   const plain = secInfo.filter((x) => !x.trap);
-  const biggest = [...plain].sort((a, b) => b.n - a.n).find((x) => x !== plain[0]) || plain[1];
+  /* A two-row opener is a poor "read this first", so take the first section
+     that actually carries a block of facts. */
+  const firstBig = plain.find((x) => x.n >= 4) || plain[0];
+  const biggest = [...plain].sort((a, b) => b.n - a.n).find((x) => x !== firstBig) || plain[1];
   const trapSec = secInfo.find((x) => x.trap);
   const howTo = [
     plain[0]
       ? lang === "as"
-        ? `প্ৰথমে “${plain[0].h}” পঢ়ক — ${num(lang, plain[0].n)} টা তথ্য, আৰু পৰীক্ষাত সোধাৰ সম্ভাৱনা আটাইতকৈ বেছি।`
-        : `Read “${plain[0].h}” first: ${num(lang, plain[0].n)} entries, and the ones a paper is most likely to test.`
+        ? `প্ৰথমে “${firstBig.h}” পঢ়ক — ${num(lang, firstBig.n)} টা তথ্য, আৰু পৰীক্ষাত সোধাৰ সম্ভাৱনা আটাইতকৈ বেছি।`
+        : `Read “${firstBig.h}” first: ${num(lang, firstBig.n)} entries, and the ones a paper is most likely to test.`
       : null,
     biggest && biggest !== plain[0]
       ? lang === "as"
