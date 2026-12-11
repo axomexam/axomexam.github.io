@@ -342,6 +342,19 @@ function editorialMeta(lang, updated) {
   return `<div class="editorial-meta"><span class="editorial-meta-item"><strong>${u.author}:</strong> <a href="${team}#axomexam-team">axomexam team</a></span><span class="editorial-meta-item"><strong>${u.reviewer}:</strong> <a href="${team}">Axomexam Editorial Team</a></span><span class="editorial-meta-item"><strong>${u.updated}:</strong> ${esc(dateLabel(updated, lang))}</span><span class="editorial-meta-item"><a href="${policy}">${u.howWeReview}</a></span></div>`;
 }
 
+const BOOK_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>';
+
+/* Small label above the title. It says where the reader is: the section on the
+   hub, the section name on a subject page. */
+function eyebrow(text) {
+  return `<span class="sn-eyebrow">${BOOK_ICON}${esc(text)}</span>`;
+}
+
+function groupName(lang, slug) {
+  const g = GROUPS.find((x) => x.slug === slug);
+  return g ? g[lang].name : "";
+}
+
 function creditBlock(lang, updated) {
   return `<section class="section sn-credit" data-axo-editorial-credit="1">
       <div class="info-panel">
@@ -549,6 +562,7 @@ function hubPage(lang) {
   const body = `<div class="sn-page">
     <div class="page-head sn-head">
       <nav class="breadcrumb"><a href="${lang === "as" ? "/as/" : "/"}">${u.home}</a><span class="bc-sep">/</span><span>${u.hub}</span></nav>
+      ${eyebrow(u.hub)}
       <h1>${esc(u.hubTitle)}</h1>
       <p class="page-desc">${esc(u.hubDesc)}</p>
     </div>
@@ -630,6 +644,7 @@ function categoryPage(lang, cat) {
   const body = `<div class="sn-page">
     <div class="page-head sn-head">
       <nav class="breadcrumb"><a href="${lang === "as" ? "/as/" : "/"}">${u.home}</a><span class="bc-sep">/</span><a href="${langPath(lang, null)}">${u.hub}</a><span class="bc-sep">/</span><span>${esc(name)}</span></nav>
+      ${eyebrow(groupName(lang, cat.group) || u.hub)}
       <h1>${esc(name)} — ${lang === "as" ? "চমু টোকা" : "Short Notes"}</h1>
       <p class="page-desc">${esc(desc)}</p>
     </div>

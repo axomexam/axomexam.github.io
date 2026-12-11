@@ -3562,9 +3562,22 @@ a.axo-email:hover { color: #1e3a8a; background: #dbeafe; text-decoration: none; 
   border: 1px solid var(--line); box-shadow: var(--card-shadow);
   background: linear-gradient(180deg, color-mix(in srgb, var(--primary) 7%, var(--card)), var(--card));
 }
+.sn-eyebrow {
+  display: inline-flex; align-items: center; gap: 7px; margin-top: 12px;
+  padding: 5px 12px 5px 10px; border-radius: 99px; font-size: .68rem;
+  font-weight: 800; letter-spacing: 1.1px; text-transform: uppercase;
+  color: var(--primary); background: color-mix(in srgb, var(--primary) 10%, var(--card));
+  border: 1px solid color-mix(in srgb, var(--primary) 26%, transparent);
+}
+.sn-eyebrow svg { width: 13px; height: 13px; }
 .sn-head h1 {
-  font-size: clamp(1.95rem, 4.1vw, 2.9rem); font-weight: 800; line-height: 1.1;
-  letter-spacing: -1.1px; margin-top: 8px;
+  font-size: clamp(1.7rem, 3.2vw, 2.35rem); font-weight: 800; line-height: 1.14;
+  letter-spacing: -.75px; margin-top: 12px;
+}
+.sn-head h1::after {
+  content: ""; display: block; width: 58px; height: 4px; margin-top: 13px;
+  border-radius: 99px;
+  background: linear-gradient(90deg, var(--primary), #14b8a6);
 }
 .sn-head .page-desc { font-size: 1.03rem; line-height: 1.6; max-width: 68ch; margin-top: 10px; }
 .sn-credit { margin-top: 26px; }
@@ -3723,7 +3736,9 @@ body[data-lang="as"] .sn-page { font-family: var(--font-as); }
   .sn-filters::-webkit-scrollbar { display: none; }
   .sn-filter { flex: 0 0 auto; padding: 8px 14px; font-size: .84rem; white-space: nowrap; }
   .sn-head { padding: 16px 16px 14px; border-radius: 14px; margin: 2px 0 16px; }
-  .sn-head h1 { font-size: clamp(1.62rem, 7.4vw, 2.1rem); }
+  .sn-head h1 { font-size: clamp(1.5rem, 6.6vw, 1.95rem); }
+  .sn-head h1::after { margin-top: 11px; height: 3px; width: 48px; }
+  .sn-eyebrow { font-size: .64rem; padding: 4px 10px 4px 9px; }
   .sn-head .page-desc { font-size: .93rem; }
 }
 
