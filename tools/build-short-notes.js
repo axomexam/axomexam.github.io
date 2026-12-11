@@ -50,6 +50,11 @@ const esc = (s) =>
 /* Search engines cut a description at the first sentence that does not fit,
    so an ellipsis only advertises truncation. End on a sentence where one fits,
    otherwise on a word, and always close with a full stop. */
+/* Assamese pages use Assamese numerals throughout, so a count spliced into
+   Assamese prose has to be converted or it reads as a foreign figure. */
+const num = (lang, v) =>
+  lang === "as" ? String(v).replace(/[0-9]/g, (d) => "০১২৩৪৫৬৭৮৯"[+d]) : String(v);
+
 const clamp = (s, n) => {
   s = String(s || "").replace(/\s+/g, " ").trim();
   if (s.length <= n) return s;
@@ -706,18 +711,69 @@ function categoryPage(lang, cat) {
       ? `<a class="sn-next" href="${langPath(lang, next.slug)}" style="--c:${next.color}"><span><small>${u.next}</small><b>${esc(next[lang].name)}</b></span>${icon(next.icon)}</a>`
       : "";
 
+  /* The about panel and the FAQ used to be the same text on all 55 subjects
+     with only the name changed. Both now carry something the subject owns:
+     its own section headings and its own count of entries. */
+  const coverage = [...new Set(list.flatMap((n) => n[lang].sections.map((s) => s.h)))];
+  const srcNames = [...new Set(list.flatMap((n) => (n.sources || []).map((x) => x.title)))].slice(0, 4).join(", ");
+  const srcCount = list.reduce((a, n) => a + (n.sources || []).length, 0);
+  const rowCount = list.reduce(
+    (a, n) => a + n[lang].sections.reduce((b, s) => b + ((s.table && s.table.rows.length) || 0), 0),
+    0
+  );
+  const pointCount = list.reduce(
+    (a, n) => a + n[lang].sections.reduce((b, s) => b + ((s.points && s.points.length) || 0), 0),
+    0
+  );
+
+  /* Generic revision advice was the same three bullets on every subject.
+     These point at the note's own sections instead. */
+  const secInfo = list.flatMap((n) =>
+    n[lang].sections.map((s) => ({
+      h: s.h,
+      n: (s.table && s.table.rows.length) || (s.points && s.points.length) || 0,
+      trap: /Trap|সতৰ্কতা/.test(s.h),
+    }))
+  );
+  const plain = secInfo.filter((x) => !x.trap);
+  const biggest = [...plain].sort((a, b) => b.n - a.n).find((x) => x !== plain[0]) || plain[1];
+  const trapSec = secInfo.find((x) => x.trap);
+  const howTo = [
+    plain[0]
+      ? lang === "as"
+        ? `প্ৰথমে “${plain[0].h}” পঢ়ক — ${num(lang, plain[0].n)} টা তথ্য, আৰু পৰীক্ষাত সোধাৰ সম্ভাৱনা আটাইতকৈ বেছি।`
+        : `Read “${plain[0].h}” first: ${num(lang, plain[0].n)} entries, and the ones a paper is most likely to test.`
+      : null,
+    biggest && biggest !== plain[0]
+      ? lang === "as"
+        ? `তাৰ পিছত “${biggest.h}” — পৰৱৰ্তী ডাঙৰ অংশ, ${num(lang, biggest.n)} টা তথ্য।`
+        : `Then “${biggest.h}”, the next big block at ${num(lang, biggest.n)} entries.`
+      : null,
+    trapSec
+      ? lang === "as"
+        ? `শেষত “${trapSec.h}” — ${num(lang, trapSec.n)} টা সতৰ্কতা, যিয়ে আধা নম্বৰ আৰু সম্পূৰ্ণ নম্বৰৰ পাৰ্থক্য ৰাখে।`
+        : `Close with “${trapSec.h}”: ${num(lang, trapSec.n)} points that separate a half mark from a full one.`
+      : null,
+  ].filter(Boolean);
+
   const faq = [
     [
-      lang === "as" ? `${name}ৰ চমু টোকা কিমানখন?` : `How many ${name} notes are there?`,
+      lang === "as" ? `${name} টোকাত কি কি সোমাইছে?` : `What does the ${name} note cover?`,
       lang === "as"
-        ? "এই বিষয়ৰ আটাইবোৰ টোকা এই পৃষ্ঠাতেই আছে; নতুন টোকা যোগ হ’লে পৃষ্ঠাখন স্বয়ংক্ৰিয়ভাৱে বাঢ়ি যায়।"
-        : "Every note we have on this subject sits on this page, and it grows automatically as new notes are added.",
+        ? `${name} টোকাত ${coverage.slice(0, 6).join("; ")} আদি সোমাইছে।`
+        : `It covers ${coverage.slice(0, 6).join("; ")} and the exam traps that follow from them.`,
+    ],
+    [
+      lang === "as" ? `${name} টোকাত কিমানটা তথ্য আছে?` : `How many facts are in the ${name} note?`,
+      lang === "as"
+        ? `${num(lang, rowCount)} টা শাৰী আৰু ${num(lang, pointCount)} টা বিন্দু — মুঠ ${num(lang, rowCount + pointCount)} টা তথ্য।`
+        : `${num(lang, rowCount)} table rows and ${num(lang, pointCount)} bullet points, ${num(lang, rowCount + pointCount)} entries in all.`,
     ],
     [
       lang === "as" ? "এই টোকাবোৰ ক’ৰ পৰা সংকলিত?" : `Where do the ${name} notes come from?`,
       lang === "as"
-        ? "প্ৰতিটো টোকা প্ৰামাণ্য উৎসৰ পৰা সংকলিত, আৰু টোকাৰ শেষত সেই উৎসৰ লিংক দিয়া থাকে।"
-        : "Each note is compiled from a cited reference, and the source article is linked at the end of the note.",
+        ? `প্ৰতিটো টোকা প্ৰামাণ্য উৎসৰ পৰা সংকলিত। এই বিষয়ত ${num(lang, srcCount)} টা উৎস ব্যৱহাৰ কৰা হৈছে — ${srcNames} — আৰু টোকাৰ শেষত লিংক দিয়া থাকে।`
+        : `Each note is compiled from a cited reference. This subject draws on ${num(lang, srcCount)} sources — ${srcNames} — linked at the end of each note.`,
     ],
   ];
 
@@ -737,9 +793,10 @@ function categoryPage(lang, cat) {
     <section class="section sn-about">
       <div class="info-panel">
         <h2>${esc(name)}</h2>
-        <p>${esc(u.catIntro(name))}</p>
+        <h3>${lang === "as" ? "এই পৃষ্ঠাই কি সামৰে" : "What this page covers"}</h3>
+        <ul>${coverage.slice(0, 8).map((h) => `<li>${esc(h)}</li>`).join("")}</ul>
         <h3>${u.catHow}</h3>
-        <ul class="sn-list">${u.catHowPoints.map((p) => `<li>${esc(p)}</li>`).join("")}</ul>
+        <ul>${howTo.map((p) => `<li>${esc(p)}</li>`).join("")}</ul>
         <h3>${u.faqTitle}</h3>
         <div class="sn-faq-wrap">${faqBlock(lang, faq)}</div>
       </div>
