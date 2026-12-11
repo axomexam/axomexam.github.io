@@ -245,7 +245,7 @@ const UI = {
       ]
     ],
     catIntro: (name) =>
-      `Every ${name} note on axomexam keeps only what an objective paper asks, with the source article linked at the end of the note.`,
+      `Free ${name} short notes for ADRE, APSC and Assam Police, written in English and Assamese, each one keeping only what an objective paper asks and linked to its source.`,
     catHow: "How to revise this subject",
     catHowPoints: [
       "Read the fact box first — those are the values a question is most likely to test.",
@@ -303,7 +303,7 @@ const UI = {
       ]
     ],
     catIntro: (name) =>
-      `axomexam ৰ ${name}ৰ প্ৰতিটো টোকাত বস্তুনিষ্ঠ প্ৰশ্নপত্ৰই সোধা কথাখিনিহে ৰখা হয়, আৰু টোকাৰ শেষত উৎস প্ৰবন্ধৰ লিংক থাকে।`,
+      `${name}ৰ বাবে ADRE, APSC আৰু অসম আৰক্ষীৰ বিনামূলীয়া চমু টোকা — ইংৰাজী আৰু অসমীয়া দুয়ো ভাষাত, প্ৰতিটো টোকাত কেৱল বস্তুনিষ্ঠ প্ৰশ্নপত্ৰই সোধা কথাখিনি আৰু শেষত উৎসৰ লিংক।`,
     catHow: "এই বিষয় কেনেকৈ পুনৰালোচনা কৰিব",
     catHowPoints: [
       "প্ৰথমে তথ্য-বাকচটো পঢ়ক — প্ৰশ্নত সোধাৰ সম্ভাৱনা তাতেই সৰ্বাধিক।",
@@ -627,7 +627,8 @@ function categoryPage(lang, cat) {
   const u = UI[lang];
   const list = byCategory.get(cat.slug);
   const name = cat[lang].name;
-  const blurb = cat[lang].blurb || u.catIntro(name);
+  const first = list[0];
+  const blurb = (first && first[lang].intro) || cat[lang].blurb || u.catIntro(name);
   const title =
     lang === "as" ? `${name} — চমু টোকা আৰু মূল তথ্য` : `${name} Short Notes for Assam Exams`;
   const desc = clamp(
