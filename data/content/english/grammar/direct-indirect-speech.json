@@ -24,12 +24,12 @@
       },
       "options": [
         {
-          "en": "He said that he was busy",
-          "as": "He said that he was busy"
-        },
-        {
           "en": "He said that I am busy",
           "as": "He said that I am busy"
+        },
+        {
+          "en": "He said that he was busy",
+          "as": "He said that he was busy"
         },
         {
           "en": "He says that he was busy",
@@ -40,7 +40,7 @@
           "as": "He told that he is busy"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "Simple present 'am' changes to simple past 'was', and 'I' changes to 'he'.",
         "as": "simple present 'am' → simple past 'was', আৰু 'I' → 'he' হয়।"
@@ -90,12 +90,12 @@
       },
       "options": [
         {
-          "en": "She said that they were going then",
-          "as": "She said that they were going then"
-        },
-        {
           "en": "She said that we are going now",
           "as": "She said that we are going now"
+        },
+        {
+          "en": "She said that they were going then",
+          "as": "She said that they were going then"
         },
         {
           "en": "She said that they are going now",
@@ -106,7 +106,7 @@
           "as": "She said that they had been going then"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "'We' changes to 'they', 'are going' to 'were going', and 'now' to 'then'.",
         "as": "'we' → 'they', 'are going' → 'were going', 'now' → 'then' হয়।"
@@ -156,10 +156,6 @@
       },
       "options": [
         {
-          "en": "He told me that he would help me",
-          "as": "He told me that he would help me"
-        },
-        {
           "en": "He told me that he will help me",
           "as": "He told me that he will help me"
         },
@@ -168,11 +164,15 @@
           "as": "He said to me that he would help you"
         },
         {
+          "en": "He told me that he would help me",
+          "as": "He told me that he would help me"
+        },
+        {
           "en": "He told me that I would help him",
           "as": "He told me that I would help him"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "'Said to' becomes 'told', 'will' becomes 'would', 'I'→'he' and 'you'→'me'.",
         "as": "'said to' → 'told', 'will' → 'would', 'I' → 'he', 'you' → 'me'।"
@@ -189,10 +189,6 @@
       },
       "options": [
         {
-          "en": "He said that he had finished his work",
-          "as": "He said that he had finished his work"
-        },
-        {
           "en": "He said that he has finished his work",
           "as": "He said that he has finished his work"
         },
@@ -203,9 +199,13 @@
         {
           "en": "He said that I had finished my work",
           "as": "He said that I had finished my work"
+        },
+        {
+          "en": "He said that he had finished his work",
+          "as": "He said that he had finished his work"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "Present perfect 'have finished' becomes past perfect 'had finished'.",
         "as": "present perfect 'have finished' → past perfect 'had finished' হয়।"
@@ -222,10 +222,6 @@
       },
       "options": [
         {
-          "en": "She said that she had gone to the market the previous day",
-          "as": "She said that she had gone to the market the previous day"
-        },
-        {
           "en": "She said that she went to the market yesterday",
           "as": "She said that she went to the market yesterday"
         },
@@ -234,11 +230,15 @@
           "as": "She said that she had went to the market the previous day"
         },
         {
+          "en": "She said that she had gone to the market the previous day",
+          "as": "She said that she had gone to the market the previous day"
+        },
+        {
           "en": "She said that she has gone to the market the day before",
           "as": "She said that she has gone to the market the day before"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "Simple past 'went' becomes past perfect 'had gone'; 'yesterday' becomes 'the previous day/the day before'.",
         "as": "simple past 'went' → past perfect 'had gone'; 'yesterday' → 'the previous day/the day before'।"
@@ -288,10 +288,6 @@
       },
       "options": [
         {
-          "en": "She said that she was reading a novel",
-          "as": "She said that she was reading a novel"
-        },
-        {
           "en": "She said that she is reading a novel",
           "as": "She said that she is reading a novel"
         },
@@ -300,11 +296,15 @@
           "as": "She said that she had been reading a novel"
         },
         {
+          "en": "She said that she was reading a novel",
+          "as": "She said that she was reading a novel"
+        },
+        {
           "en": "She said that I was reading a novel",
           "as": "She said that I was reading a novel"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "Present continuous 'am reading' becomes past continuous 'was reading'.",
         "as": "present continuous 'am reading' → past continuous 'was reading'।"
@@ -321,10 +321,6 @@
       },
       "options": [
         {
-          "en": "They said that they had been living there for ten years",
-          "as": "They said that they had been living there for ten years"
-        },
-        {
           "en": "They said that they have been living there for ten years",
           "as": "They said that they have been living there for ten years"
         },
@@ -335,9 +331,13 @@
         {
           "en": "They said that they had living there for ten years",
           "as": "They said that they had living there for ten years"
+        },
+        {
+          "en": "They said that they had been living there for ten years",
+          "as": "They said that they had been living there for ten years"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "Present perfect continuous becomes past perfect continuous, and 'here' becomes 'there'.",
         "as": "present perfect continuous → past perfect continuous; 'here' → 'there'।"
@@ -354,10 +354,6 @@
       },
       "options": [
         {
-          "en": "He said that he could swim",
-          "as": "He said that he could swim"
-        },
-        {
           "en": "He said that he can swim",
           "as": "He said that he can swim"
         },
@@ -368,9 +364,13 @@
         {
           "en": "He said that he might swim",
           "as": "He said that he might swim"
+        },
+        {
+          "en": "He said that he could swim",
+          "as": "He said that he could swim"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "'Can' changes to 'could' in indirect speech.",
         "as": "indirect speechত 'can' → 'could' হয়।"
@@ -420,12 +420,12 @@
       },
       "options": [
         {
-          "en": "He said that he would help me",
-          "as": "He said that he would help me"
-        },
-        {
           "en": "He said that he shall help me",
           "as": "He said that he shall help me"
+        },
+        {
+          "en": "He said that he would help me",
+          "as": "He said that he would help me"
         },
         {
           "en": "He said that he should help me",
@@ -436,7 +436,7 @@
           "as": "He said that I would help him"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "'Shall' (future with I/we) becomes 'would' after a past reporting verb.",
         "as": "past reporting verbৰ পিছত 'shall' → 'would' হয়।"
@@ -453,12 +453,12 @@
       },
       "options": [
         {
-          "en": "She said that she had to go then",
-          "as": "She said that she had to go then"
-        },
-        {
           "en": "She said that she must go now",
           "as": "She said that she must go now"
+        },
+        {
+          "en": "She said that she had to go then",
+          "as": "She said that she had to go then"
         },
         {
           "en": "She said that she has to go now",
@@ -469,7 +469,7 @@
           "as": "She said that she would go then"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "In indirect speech 'must' often becomes 'had to'.",
         "as": "indirect speechত 'must' প্ৰায়ে 'had to' হয়।"
@@ -552,12 +552,12 @@
       },
       "options": [
         {
-          "en": "He requested me to help him",
-          "as": "He requested me to help him"
-        },
-        {
           "en": "He told me to help him",
           "as": "He told me to help him"
+        },
+        {
+          "en": "He requested me to help him",
+          "as": "He requested me to help him"
         },
         {
           "en": "He asked me that help him",
@@ -568,7 +568,7 @@
           "as": "He requested me to helped him"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "A request with 'please' becomes 'requested + object + to + verb'.",
         "as": "'please' থকা অনুৰোধ 'requested + object + to + verb' হয়।"
@@ -585,12 +585,12 @@
       },
       "options": [
         {
-          "en": "The teacher advised the boys to work hard",
-          "as": "The teacher advised the boys to work hard"
-        },
-        {
           "en": "The teacher told the boys that work hard",
           "as": "The teacher told the boys that work hard"
+        },
+        {
+          "en": "The teacher advised the boys to work hard",
+          "as": "The teacher advised the boys to work hard"
         },
         {
           "en": "The teacher said to the boys to work hard",
@@ -601,7 +601,7 @@
           "as": "The teacher advised the boys that work hard"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "An advice-like command becomes 'advised + object + to + verb'.",
         "as": "উপদেশমূলক আদেশ 'advised + object + to + verb' হয়।"
@@ -618,10 +618,6 @@
       },
       "options": [
         {
-          "en": "He asked me what I was doing",
-          "as": "He asked me what I was doing"
-        },
-        {
           "en": "He asked me what was I doing",
           "as": "He asked me what was I doing"
         },
@@ -630,11 +626,15 @@
           "as": "He asked me what am I doing"
         },
         {
+          "en": "He asked me what I was doing",
+          "as": "He asked me what I was doing"
+        },
+        {
           "en": "He asked me that what I was doing",
           "as": "He asked me that what I was doing"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "Wh-questions keep the question word; the sentence becomes statement order with the tense changed.",
         "as": "wh-প্ৰশ্নত question word থাকে; বাক্য statement ক্ৰমত tense সলনি হয়।"
@@ -651,12 +651,12 @@
       },
       "options": [
         {
-          "en": "He asked me if I was ill",
-          "as": "He asked me if I was ill"
-        },
-        {
           "en": "He asked me that was I ill",
           "as": "He asked me that was I ill"
+        },
+        {
+          "en": "He asked me if I was ill",
+          "as": "He asked me if I was ill"
         },
         {
           "en": "He asked me if I am ill",
@@ -667,7 +667,7 @@
           "as": "He said to me if I was ill"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "Yes/no questions use 'if/whether' and statement order.",
         "as": "yes/no প্ৰশ্নত 'if/whether' আৰু statement ক্ৰম হয়।"
@@ -684,10 +684,6 @@
       },
       "options": [
         {
-          "en": "He said that he would go",
-          "as": "He said that he would go"
-        },
-        {
           "en": "He said that he will go",
           "as": "He said that he will go"
         },
@@ -696,11 +692,15 @@
           "as": "He said that he shall go"
         },
         {
+          "en": "He said that he would go",
+          "as": "He said that he would go"
+        },
+        {
           "en": "He told that he would go",
           "as": "He told that he would go"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "'Said' has no object here, and 'will' changes to 'would'. 'Told' needs an object.",
         "as": "'said'ৰ কোনো object নাই; 'will' → 'would'। 'told'ত object লাগে।"
@@ -717,10 +717,6 @@
       },
       "options": [
         {
-          "en": "He says that he is fine",
-          "as": "He says that he is fine"
-        },
-        {
           "en": "He says that he was fine",
           "as": "He says that he was fine"
         },
@@ -731,9 +727,13 @@
         {
           "en": "He says that I am fine",
           "as": "He says that I am fine"
+        },
+        {
+          "en": "He says that he is fine",
+          "as": "He says that he is fine"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "When the reporting verb is in the present tense ('says'), the tense of the speech does not change.",
         "as": "reporting verb present tense ('says') হ'লে উক্তিৰ কাল সলনি নহয়।"
@@ -783,10 +783,6 @@
       },
       "options": [
         {
-          "en": "The boy exclaimed with joy that they had won the match",
-          "as": "The boy exclaimed with joy that they had won the match"
-        },
-        {
           "en": "The boy said hurrah that they have won the match",
           "as": "The boy said hurrah that they have won the match"
         },
@@ -797,9 +793,13 @@
         {
           "en": "The boy told that they had won the match",
           "as": "The boy told that they had won the match"
+        },
+        {
+          "en": "The boy exclaimed with joy that they had won the match",
+          "as": "The boy exclaimed with joy that they had won the match"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "'Hurrah!' (joy) becomes 'exclaimed with joy that...'.",
         "as": "'hurrah!' (আনন্দ) → 'exclaimed with joy that...'।"
@@ -816,10 +816,6 @@
       },
       "options": [
         {
-          "en": "He exclaimed with sorrow that he had lost his purse",
-          "as": "He exclaimed with sorrow that he had lost his purse"
-        },
-        {
           "en": "He exclaimed with joy that he had lost his purse",
           "as": "He exclaimed with joy that he had lost his purse"
         },
@@ -828,11 +824,15 @@
           "as": "He said alas that he has lost his purse"
         },
         {
+          "en": "He exclaimed with sorrow that he had lost his purse",
+          "as": "He exclaimed with sorrow that he had lost his purse"
+        },
+        {
           "en": "He exclaimed that he lost his purse",
           "as": "He exclaimed that he lost his purse"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "'Alas!' (sorrow) becomes 'exclaimed with sorrow that...'.",
         "as": "'alas!' (দুখ) → 'exclaimed with sorrow that...'।"
@@ -849,10 +849,6 @@
       },
       "options": [
         {
-          "en": "She asked me where I lived",
-          "as": "She asked me where I lived"
-        },
-        {
           "en": "She asked me where do I live",
           "as": "She asked me where do I live"
         },
@@ -863,9 +859,13 @@
         {
           "en": "She told me where I lived",
           "as": "She told me where I lived"
+        },
+        {
+          "en": "She asked me where I lived",
+          "as": "She asked me where I lived"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "The question becomes a statement: 'where I lived' (no 'do').",
         "as": "প্ৰশ্নটো statement হয়: 'where I lived' ('do' নাই)।"
@@ -882,12 +882,12 @@
       },
       "options": [
         {
-          "en": "He asked me if I had seen the movie",
-          "as": "He asked me if I had seen the movie"
-        },
-        {
           "en": "He asked me if I saw the movie",
           "as": "He asked me if I saw the movie"
+        },
+        {
+          "en": "He asked me if I had seen the movie",
+          "as": "He asked me if I had seen the movie"
         },
         {
           "en": "He asked me did I see the movie",
@@ -898,7 +898,7 @@
           "as": "He asked me whether did I see the movie"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "Past simple question becomes past perfect: 'if I had seen'.",
         "as": "past simple প্ৰশ্ন past perfect হয়: 'if I had seen'।"
@@ -915,10 +915,6 @@
       },
       "options": [
         {
-          "en": "The teacher asked me why I had been late",
-          "as": "The teacher asked me why I had been late"
-        },
-        {
           "en": "The teacher asked me why was I late",
           "as": "The teacher asked me why was I late"
         },
@@ -929,9 +925,13 @@
         {
           "en": "The teacher asked me why had I been late",
           "as": "The teacher asked me why had I been late"
+        },
+        {
+          "en": "The teacher asked me why I had been late",
+          "as": "The teacher asked me why I had been late"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "'Were' becomes 'had been' and the word order becomes statement order.",
         "as": "'were' → 'had been'; শব্দক্ৰম statement ৰ দৰে হয়।"
@@ -948,10 +948,6 @@
       },
       "options": [
         {
-          "en": "Ram said that he went to school by bus",
-          "as": "Ram said that he went to school by bus"
-        },
-        {
           "en": "Ram said that he goes to school by bus",
           "as": "Ram said that he goes to school by bus"
         },
@@ -960,11 +956,15 @@
           "as": "Ram said that I go to school by bus"
         },
         {
+          "en": "Ram said that he went to school by bus",
+          "as": "Ram said that he went to school by bus"
+        },
+        {
           "en": "Ram said that he had gone to school by bus",
           "as": "Ram said that he had gone to school by bus"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "Simple present 'go' becomes simple past 'went' in indirect speech.",
         "as": "indirect speechত simple present 'go' → simple past 'went' হয়।"
@@ -1014,10 +1014,6 @@
       },
       "options": [
         {
-          "en": "He asked her when she would return",
-          "as": "He asked her when she would return"
-        },
-        {
           "en": "He asked her when will she return",
           "as": "He asked her when will she return"
         },
@@ -1028,9 +1024,13 @@
         {
           "en": "He asked her when would she return",
           "as": "He asked her when would she return"
+        },
+        {
+          "en": "He asked her when she would return",
+          "as": "He asked her when she would return"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "'Will' becomes 'would', and the word order becomes statement order.",
         "as": "'will' → 'would'; শব্দক্ৰম statement হয়।"
@@ -1080,12 +1080,12 @@
       },
       "options": [
         {
-          "en": "told",
-          "as": "told"
-        },
-        {
           "en": "asked",
           "as": "asked"
+        },
+        {
+          "en": "told",
+          "as": "told"
         },
         {
           "en": "requested",
@@ -1096,7 +1096,7 @@
           "as": "advised"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "In a plain statement, 'said to' becomes 'told' when an object follows.",
         "as": "সাধাৰণ statementত object থাকিলে 'said to' → 'told' হয়।"
@@ -1113,10 +1113,6 @@
       },
       "options": [
         {
-          "en": "He told her that he had met her brother",
-          "as": "He told her that he had met her brother"
-        },
-        {
           "en": "He told her that he met her brother",
           "as": "He told her that he met her brother"
         },
@@ -1127,9 +1123,13 @@
         {
           "en": "He said to her that he had met your brother",
           "as": "He said to her that he had met your brother"
+        },
+        {
+          "en": "He told her that he had met her brother",
+          "as": "He told her that he had met her brother"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "'I'→'he', 'your'→'her', and 'met'→'had met' (past perfect).",
         "as": "'I' → 'he', 'your' → 'her', 'met' → 'had met'।"
@@ -1146,10 +1146,6 @@
       },
       "options": [
         {
-          "en": "She said that that was her book",
-          "as": "She said that that was her book"
-        },
-        {
           "en": "She said that this was my book",
           "as": "She said that this was my book"
         },
@@ -1158,11 +1154,15 @@
           "as": "She said that that is her book"
         },
         {
+          "en": "She said that that was her book",
+          "as": "She said that that was her book"
+        },
+        {
           "en": "She said that it is her book",
           "as": "She said that it is her book"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "'This' becomes 'that', 'my' becomes 'her', and 'is' becomes 'was'.",
         "as": "'this' → 'that', 'my' → 'her', 'is' → 'was'।"
@@ -1179,10 +1179,6 @@
       },
       "options": [
         {
-          "en": "They said that those flowers were fresh",
-          "as": "They said that those flowers were fresh"
-        },
-        {
           "en": "They said that these flowers are fresh",
           "as": "They said that these flowers are fresh"
         },
@@ -1191,11 +1187,15 @@
           "as": "They said that those flowers are fresh"
         },
         {
+          "en": "They said that those flowers were fresh",
+          "as": "They said that those flowers were fresh"
+        },
+        {
           "en": "They said that these flowers were fresh",
           "as": "They said that these flowers were fresh"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "'These' becomes 'those' and 'are' becomes 'were'.",
         "as": "'these' → 'those', 'are' → 'were'।"
@@ -1212,12 +1212,12 @@
       },
       "options": [
         {
-          "en": "He said that he had been ill the previous day",
-          "as": "He said that he had been ill the previous day"
-        },
-        {
           "en": "He said that he was ill the previous day",
           "as": "He said that he was ill the previous day"
+        },
+        {
+          "en": "He said that he had been ill the previous day",
+          "as": "He said that he had been ill the previous day"
         },
         {
           "en": "He said that he had ill the previous day",
@@ -1228,7 +1228,7 @@
           "as": "He said that he was ill yesterday"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "'Was' becomes 'had been' and 'yesterday' becomes 'the previous day'.",
         "as": "'was' → 'had been'; 'yesterday' → 'the previous day'।"
@@ -1245,10 +1245,6 @@
       },
       "options": [
         {
-          "en": "The teacher told us to sit down",
-          "as": "The teacher told us to sit down"
-        },
-        {
           "en": "The teacher told us that sit down",
           "as": "The teacher told us that sit down"
         },
@@ -1259,9 +1255,13 @@
         {
           "en": "The teacher said us to sit down",
           "as": "The teacher said us to sit down"
+        },
+        {
+          "en": "The teacher told us to sit down",
+          "as": "The teacher told us to sit down"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "An imperative becomes 'told + object + to + infinitive'.",
         "as": "আদেশাত্মক বাক্য 'told + object + to + infinitive' হয়।"
@@ -1278,12 +1278,12 @@
       },
       "options": [
         {
-          "en": "He proposed that he should be allowed to go home",
-          "as": "He proposed that he should be allowed to go home"
-        },
-        {
           "en": "He said let me go home",
           "as": "He said let me go home"
+        },
+        {
+          "en": "He proposed that he should be allowed to go home",
+          "as": "He proposed that he should be allowed to go home"
         },
         {
           "en": "He told that let him go home",
@@ -1294,7 +1294,7 @@
           "as": "He said that he let me go home"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "'Let me' (a wish/suggestion) is reported with 'proposed/expressed a wish that...'.",
         "as": "'let me' (ইচ্ছা/প্ৰস্তাৱ) 'proposed/expressed a wish that...'ৰে ব্যক্ত হয়।"
@@ -1311,12 +1311,12 @@
       },
       "options": [
         {
-          "en": "He proposed that they should play cricket",
-          "as": "He proposed that they should play cricket"
-        },
-        {
           "en": "He said that let us play cricket",
           "as": "He said that let us play cricket"
+        },
+        {
+          "en": "He proposed that they should play cricket",
+          "as": "He proposed that they should play cricket"
         },
         {
           "en": "He proposed that we should play cricket",
@@ -1327,7 +1327,7 @@
           "as": "He told us to play cricket"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "'Let us' (suggestion) becomes 'proposed/suggested that we should...'.",
         "as": "'let us' (পৰামৰ্শ) → 'proposed/suggested that we should...'।"
@@ -1344,10 +1344,6 @@
       },
       "options": [
         {
-          "en": "He exclaimed that I was a very clever boy",
-          "as": "He exclaimed that I was a very clever boy"
-        },
-        {
           "en": "He said what a clever boy I was",
           "as": "He said what a clever boy I was"
         },
@@ -1358,9 +1354,13 @@
         {
           "en": "He asked that I was a clever boy",
           "as": "He asked that I was a clever boy"
+        },
+        {
+          "en": "He exclaimed that I was a very clever boy",
+          "as": "He exclaimed that I was a very clever boy"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "Exclamations with 'what/how' become 'exclaimed that...' and 'very' replaces the exclamation.",
         "as": "'what/how' থকা আবেগাত্মক বাক্য 'exclaimed that...' আৰু 'very' ব্যৱহাৰ হয়।"
@@ -1410,12 +1410,12 @@
       },
       "options": [
         {
-          "en": "He asked me if I had finished my homework",
-          "as": "He asked me if I had finished my homework"
-        },
-        {
           "en": "He asked me if I have finished my homework",
           "as": "He asked me if I have finished my homework"
+        },
+        {
+          "en": "He asked me if I had finished my homework",
+          "as": "He asked me if I had finished my homework"
         },
         {
           "en": "He asked me if had I finished my homework",
@@ -1426,7 +1426,7 @@
           "as": "He asked me that I had finished my homework"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "Present perfect question becomes past perfect with 'if': 'if I had finished'.",
         "as": "present perfect প্ৰশ্ন past perfect হয়: 'if I had finished'।"
@@ -1443,12 +1443,12 @@
       },
       "options": [
         {
-          "en": "She said that she did not like mangoes",
-          "as": "She said that she did not like mangoes"
-        },
-        {
           "en": "She said that she does not like mangoes",
           "as": "She said that she does not like mangoes"
+        },
+        {
+          "en": "She said that she did not like mangoes",
+          "as": "She said that she did not like mangoes"
         },
         {
           "en": "She said that she had not liked mangoes",
@@ -1459,7 +1459,7 @@
           "as": "She said that I did not like mangoes"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "'Do not like' (simple present) becomes 'did not like' (simple past).",
         "as": "'do not like' → 'did not like' হয়।"
@@ -1476,10 +1476,6 @@
       },
       "options": [
         {
-          "en": "He told me that he was my friend",
-          "as": "He told me that he was my friend"
-        },
-        {
           "en": "He told me that he is my friend",
           "as": "He told me that he is my friend"
         },
@@ -1488,11 +1484,15 @@
           "as": "He told me that I was his friend"
         },
         {
+          "en": "He told me that he was my friend",
+          "as": "He told me that he was my friend"
+        },
+        {
           "en": "He told me that he was your friend",
           "as": "He told me that he was your friend"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "'I'→'he' (speaker), 'your'→'my' (listener), 'am'→'was' (tense backshift).",
         "as": "'I' → 'he', 'your' → 'my', 'am' → 'was' হয়।"
@@ -1509,10 +1509,6 @@
       },
       "options": [
         {
-          "en": "The old man prayed that I might live long",
-          "as": "The old man prayed that I might live long"
-        },
-        {
           "en": "The old man said that I may live long",
           "as": "The old man said that I may live long"
         },
@@ -1521,11 +1517,15 @@
           "as": "The old man prayed that I may live long"
         },
         {
+          "en": "The old man prayed that I might live long",
+          "as": "The old man prayed that I might live long"
+        },
+        {
           "en": "The old man told me to live long",
           "as": "The old man told me to live long"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "A blessing ('may you') becomes 'prayed that + subject + might + verb'.",
         "as": "আশীৰ্বাদ ('may you') → 'prayed that + subject + might + verb'।"
@@ -1575,10 +1575,6 @@
       },
       "options": [
         {
-          "en": "He thanked me for my help",
-          "as": "He thanked me for my help"
-        },
-        {
           "en": "He said thanks to my help",
           "as": "He said thanks to my help"
         },
@@ -1589,9 +1585,13 @@
         {
           "en": "He thanked that I helped him",
           "as": "He thanked that I helped him"
+        },
+        {
+          "en": "He thanked me for my help",
+          "as": "He thanked me for my help"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "'Thank you' becomes 'thanked + object', and 'your' changes to 'my'.",
         "as": "'thank you' → 'thanked + object'; 'your' → 'my'।"
@@ -1641,10 +1641,6 @@
       },
       "options": [
         {
-          "en": "He said that he had seen the Taj Mahal the previous year",
-          "as": "He said that he had seen the Taj Mahal the previous year"
-        },
-        {
           "en": "He said that he saw the Taj Mahal last year",
           "as": "He said that he saw the Taj Mahal last year"
         },
@@ -1655,9 +1651,13 @@
         {
           "en": "He said that he has seen the Taj Mahal last year",
           "as": "He said that he has seen the Taj Mahal last year"
+        },
+        {
+          "en": "He said that he had seen the Taj Mahal the previous year",
+          "as": "He said that he had seen the Taj Mahal the previous year"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "'Saw' becomes 'had seen' and 'last year' becomes 'the previous year'.",
         "as": "'saw' → 'had seen'; 'last year' → 'the previous year'।"
@@ -1674,10 +1674,6 @@
       },
       "options": [
         {
-          "en": "She asked him who he was",
-          "as": "She asked him who he was"
-        },
-        {
           "en": "She asked him who was he",
           "as": "She asked him who was he"
         },
@@ -1686,11 +1682,15 @@
           "as": "She asked him who are you"
         },
         {
+          "en": "She asked him who he was",
+          "as": "She asked him who he was"
+        },
+        {
           "en": "She asked him that who he was",
           "as": "She asked him that who he was"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "'Who' question keeps the question word but takes statement order: 'who he was'.",
         "as": "'who' প্ৰশ্নত question word থাকে, statement ক্ৰম হয়: 'who he was'।"
@@ -1707,10 +1707,6 @@
       },
       "options": [
         {
-          "en": "He said that he had come there the previous day",
-          "as": "He said that he had come there the previous day"
-        },
-        {
           "en": "He said that he came here yesterday",
           "as": "He said that he came here yesterday"
         },
@@ -1721,9 +1717,13 @@
         {
           "en": "He said that he had came there the previous day",
           "as": "He said that he had came there the previous day"
+        },
+        {
+          "en": "He said that he had come there the previous day",
+          "as": "He said that he had come there the previous day"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "'Came'→'had come', 'here'→'there', and 'yesterday'→'the previous day'.",
         "as": "'came' → 'had come', 'here' → 'there', 'yesterday' → 'the previous day'।"
@@ -1773,12 +1773,12 @@
       },
       "options": [
         {
-          "en": "He said that he would like a cup of tea",
-          "as": "He said that he would like a cup of tea"
-        },
-        {
           "en": "He said that he liked a cup of tea",
           "as": "He said that he liked a cup of tea"
+        },
+        {
+          "en": "He said that he would like a cup of tea",
+          "as": "He said that he would like a cup of tea"
         },
         {
           "en": "He said that I would like a cup of tea",
@@ -1789,7 +1789,7 @@
           "as": "He said that he will like a cup of tea"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "'Would' does not change after a past reporting verb.",
         "as": "past reporting verbৰ পিছত 'would' সলনি নহয়।"
@@ -1806,10 +1806,6 @@
       },
       "options": [
         {
-          "en": "The doctor advised me to take that medicine twice a day",
-          "as": "The doctor advised me to take that medicine twice a day"
-        },
-        {
           "en": "The doctor advised me to took that medicine twice a day",
           "as": "The doctor advised me to took that medicine twice a day"
         },
@@ -1818,11 +1814,15 @@
           "as": "The doctor advised me that take this medicine twice a day"
         },
         {
+          "en": "The doctor advised me to take that medicine twice a day",
+          "as": "The doctor advised me to take that medicine twice a day"
+        },
+        {
           "en": "The doctor told me take that medicine twice a day",
           "as": "The doctor told me take that medicine twice a day"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "'This' becomes 'that' and the imperative becomes 'advised + me + to + take'.",
         "as": "'this' → 'that'; আদেশাত্মক 'advised + me + to + take' হয়।"
@@ -1839,10 +1839,6 @@
       },
       "options": [
         {
-          "en": "He asked me if I had eaten my lunch",
-          "as": "He asked me if I had eaten my lunch"
-        },
-        {
           "en": "He asked me if I ate my lunch",
           "as": "He asked me if I ate my lunch"
         },
@@ -1851,11 +1847,15 @@
           "as": "He asked me did I eat my lunch"
         },
         {
+          "en": "He asked me if I had eaten my lunch",
+          "as": "He asked me if I had eaten my lunch"
+        },
+        {
           "en": "He asked me if I have eaten my lunch",
           "as": "He asked me if I have eaten my lunch"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "'Did you eat' (simple past question) becomes 'if I had eaten' (past perfect).",
         "as": "'did you eat' → 'if I had eaten' হয়।"
@@ -1905,10 +1905,6 @@
       },
       "options": [
         {
-          "en": "if or whether",
-          "as": "if বা whether"
-        },
-        {
           "en": "that",
           "as": "that"
         },
@@ -1917,11 +1913,15 @@
           "as": "what"
         },
         {
+          "en": "if or whether",
+          "as": "if বা whether"
+        },
+        {
           "en": "to",
           "as": "to"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "Yes/no questions are reported with 'if' or 'whether'.",
         "as": "yes/no প্ৰশ্ন 'if' বা 'whether'ৰে ব্যক্ত হয়।"
@@ -1971,10 +1971,6 @@
       },
       "options": [
         {
-          "en": "He requested me not to disturb him",
-          "as": "He requested me not to disturb him"
-        },
-        {
           "en": "He requested me to not disturb him",
           "as": "He requested me to not disturb him"
         },
@@ -1985,9 +1981,13 @@
         {
           "en": "He requested me not to disturbed him",
           "as": "He requested me not to disturbed him"
+        },
+        {
+          "en": "He requested me not to disturb him",
+          "as": "He requested me not to disturb him"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "A polite negative request becomes 'requested + me + not + to + disturb'.",
         "as": "সৌজন্য নেতিবাচক অনুৰোধ 'requested + me + not + to + disturb' হয়।"
@@ -2004,12 +2004,12 @@
       },
       "options": [
         {
-          "en": "asked me",
-          "as": "asked me"
-        },
-        {
           "en": "told me",
           "as": "told me"
+        },
+        {
+          "en": "asked me",
+          "as": "asked me"
         },
         {
           "en": "said me",
@@ -2020,7 +2020,7 @@
           "as": "requested to me"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "Interrogative sentences are reported with 'ask/enquire/inquire'.",
         "as": "প্ৰশ্নবোধক বাক্য 'ask/enquire/inquire'ৰে ব্যক্ত হয়।"

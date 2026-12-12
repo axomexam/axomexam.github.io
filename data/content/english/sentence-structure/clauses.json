@@ -27,10 +27,6 @@
       },
       "options": [
         {
-          "en": "Clause",
-          "as": "উপবাক্য"
-        },
-        {
           "en": "Phrase",
           "as": "বাক্যাংশ"
         },
@@ -41,9 +37,13 @@
         {
           "en": "Word",
           "as": "শব্দ"
+        },
+        {
+          "en": "Clause",
+          "as": "উপবাক্য"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "A clause has its own subject and verb.",
         "as": "Clause ৰ নিজস্ব subject আৰু verb থাকে।"
@@ -159,10 +159,6 @@
       },
       "options": [
         {
-          "en": "that he is honest",
-          "as": "that he is honest"
-        },
-        {
           "en": "I know",
           "as": "I know"
         },
@@ -173,9 +169,13 @@
         {
           "en": "honest",
           "as": "honest"
+        },
+        {
+          "en": "that he is honest",
+          "as": "that he is honest"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "'That he is honest' cannot stand alone; it is the object of 'know'.",
         "as": "'That he is honest' অকলে থিয় নহয়; ই 'know' ৰ কৰ্ম।"
@@ -192,10 +192,6 @@
       },
       "options": [
         {
-          "en": "He returned home",
-          "as": "He returned home"
-        },
-        {
           "en": "before it rained",
           "as": "before it rained"
         },
@@ -204,11 +200,15 @@
           "as": "returned home"
         },
         {
+          "en": "He returned home",
+          "as": "He returned home"
+        },
+        {
           "en": "it rained",
           "as": "it rained"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "'He returned home' makes complete sense by itself.",
         "as": "'He returned home' অকলে সম্পূৰ্ণ অৰ্থ দিয়ে।"
@@ -225,12 +225,12 @@
       },
       "options": [
         {
-          "en": "I know that he is honest.",
-          "as": "I know that he is honest."
-        },
-        {
           "en": "This is the book that I bought.",
           "as": "This is the book that I bought."
+        },
+        {
+          "en": "I know that he is honest.",
+          "as": "I know that he is honest."
         },
         {
           "en": "He came when it rained.",
@@ -241,7 +241,7 @@
           "as": "The boy who came is my friend."
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "'That he is honest' works as the object of 'know' (a noun clause).",
         "as": "'That he is honest'  noun clause হিচাপে 'know' ৰ কৰ্ম।"
@@ -324,10 +324,6 @@
       },
       "options": [
         {
-          "en": "Adjective",
-          "as": "Adjective"
-        },
-        {
           "en": "Adverb",
           "as": "Adverb"
         },
@@ -336,11 +332,15 @@
           "as": "Noun"
         },
         {
+          "en": "Adjective",
+          "as": "Adjective"
+        },
+        {
           "en": "Main",
           "as": "মুখ্য"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "An adjective clause is also called a relative clause.",
         "as": "Adjective clause ক relative clause ও বোলে।"
@@ -357,10 +357,6 @@
       },
       "options": [
         {
-          "en": "who stood first",
-          "as": "who stood first"
-        },
-        {
           "en": "The boy",
           "as": "The boy"
         },
@@ -371,9 +367,13 @@
         {
           "en": "The boy who stood first",
           "as": "The boy who stood first"
+        },
+        {
+          "en": "who stood first",
+          "as": "who stood first"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "The clause qualifies the noun 'boy'.",
         "as": "ই clause টোৱে 'boy' বিশেষ্যৰ বিশেষণ কৰিছে।"
@@ -390,12 +390,12 @@
       },
       "options": [
         {
-          "en": "Adjective (Relative)",
-          "as": "Adjective (Relative)"
-        },
-        {
           "en": "Noun",
           "as": "Noun"
+        },
+        {
+          "en": "Adjective (Relative)",
+          "as": "Adjective (Relative)"
         },
         {
           "en": "Adverb",
@@ -406,7 +406,7 @@
           "as": "মুখ্য"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "It is introduced by the relative pronoun 'who'.",
         "as": "ই relative pronoun 'who' ৰে আৰম্ভ হৈছে।"
@@ -423,10 +423,6 @@
       },
       "options": [
         {
-          "en": "Adverb",
-          "as": "Adverb"
-        },
-        {
           "en": "Adjective",
           "as": "Adjective"
         },
@@ -437,9 +433,13 @@
         {
           "en": "Main",
           "as": "মুখ্য"
+        },
+        {
+          "en": "Adverb",
+          "as": "Adverb"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "An adverb clause does the work of an adverb.",
         "as": "Adverb clause  adverb ৰ দৰে কাম কৰে।"
@@ -456,10 +456,6 @@
       },
       "options": [
         {
-          "en": "so that he may pass",
-          "as": "so that he may pass"
-        },
-        {
           "en": "He works hard",
           "as": "He works hard"
         },
@@ -468,11 +464,15 @@
           "as": "works hard"
         },
         {
+          "en": "so that he may pass",
+          "as": "so that he may pass"
+        },
+        {
           "en": "he may pass",
           "as": "he may pass"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "The clause shows the purpose of working hard.",
         "as": "clause টোৱে কঠোৰ পৰিশ্ৰমৰ উদ্দেশ্য দেখুৱাইছে।"
@@ -489,10 +489,6 @@
       },
       "options": [
         {
-          "en": "Purpose",
-          "as": "উদ্দেশ্য"
-        },
-        {
           "en": "Reason",
           "as": "কাৰণ"
         },
@@ -501,11 +497,15 @@
           "as": "সময়"
         },
         {
+          "en": "Purpose",
+          "as": "উদ্দেশ্য"
+        },
+        {
           "en": "Place",
           "as": "স্থান"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "'So that' introduces an adverb clause of purpose.",
         "as": "'So that' উদ্দেশ্যবোধক adverb clause ৰ সূচনা কৰে।"
@@ -526,19 +526,19 @@
           "as": "সময়"
         },
         {
-          "en": "Reason",
-          "as": "কাৰণ"
-        },
-        {
           "en": "Place",
           "as": "স্থান"
         },
         {
           "en": "Contrast",
           "as": "বিৰোধ"
+        },
+        {
+          "en": "Reason",
+          "as": "কাৰণ"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "a": {
         "en": "'As' (meaning because) shows the reason.",
         "as": "'As' (অৰ্থ because) কাৰণ দেখুৱায়।"
@@ -588,10 +588,6 @@
       },
       "options": [
         {
-          "en": "I will go where you go.",
-          "as": "I will go where you go."
-        },
-        {
           "en": "I will go after you come.",
           "as": "I will go after you come."
         },
@@ -600,11 +596,15 @@
           "as": "I will go because you go."
         },
         {
+          "en": "I will go where you go.",
+          "as": "I will go where you go."
+        },
+        {
           "en": "If you go, I will go.",
           "as": "If you go, I will go."
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "'Where you go' shows the place of going.",
         "as": "'Where you go' যোৱাৰ স্থান দেখুৱাইছে।"
@@ -654,10 +654,6 @@
       },
       "options": [
         {
-          "en": "that he cannot walk",
-          "as": "that he cannot walk"
-        },
-        {
           "en": "He is so weak",
           "as": "He is so weak"
         },
@@ -668,9 +664,13 @@
         {
           "en": "so weak that",
           "as": "so weak that"
+        },
+        {
+          "en": "that he cannot walk",
+          "as": "that he cannot walk"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "'So...that' expresses result/consequence.",
         "as": "'So...that' ফলাফল প্ৰকাশ কৰে।"
@@ -687,12 +687,12 @@
       },
       "options": [
         {
-          "en": "She is not as clever as her sister.",
-          "as": "She is not as clever as her sister."
-        },
-        {
           "en": "She will come when she can.",
           "as": "She will come when she can."
+        },
+        {
+          "en": "She is not as clever as her sister.",
+          "as": "She is not as clever as her sister."
         },
         {
           "en": "He ran so fast that he won.",
@@ -703,7 +703,7 @@
           "as": "He failed because he was careless."
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "'As...as' shows comparison.",
         "as": "'As...as' তুলনা দেখুৱায়।"
@@ -720,10 +720,6 @@
       },
       "options": [
         {
-          "en": "Although he is poor",
-          "as": "Although he is poor"
-        },
-        {
           "en": "he is honest",
           "as": "he is honest"
         },
@@ -734,9 +730,13 @@
         {
           "en": "Although he is",
           "as": "Although he is"
+        },
+        {
+          "en": "Although he is poor",
+          "as": "Although he is poor"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "'Although' introduces a clause of concession (contrast).",
         "as": "'Although'  বিৰোধ/স্বীকৃতি বুজোৱা clause আনে।"
@@ -819,12 +819,12 @@
       },
       "options": [
         {
-          "en": "whether",
-          "as": "whether"
-        },
-        {
           "en": "that",
           "as": "that"
+        },
+        {
+          "en": "whether",
+          "as": "whether"
         },
         {
           "en": "who",
@@ -835,7 +835,7 @@
           "as": "which"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "After 'doubt' (in doubt), 'whether/if' is used.",
         "as": "'doubt' ৰ পিছত 'whether/if' ব্যৱহাৰ হয়।"
@@ -852,10 +852,6 @@
       },
       "options": [
         {
-          "en": "what",
-          "as": "what"
-        },
-        {
           "en": "who",
           "as": "who"
         },
@@ -864,11 +860,15 @@
           "as": "when"
         },
         {
+          "en": "what",
+          "as": "what"
+        },
+        {
           "en": "where",
           "as": "where"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "'What you want' is the object of 'tell'.",
         "as": "'What you want' 'tell' ৰ object।"
@@ -918,10 +918,6 @@
       },
       "options": [
         {
-          "en": "whom",
-          "as": "whom"
-        },
-        {
           "en": "who",
           "as": "who"
         },
@@ -932,9 +928,13 @@
         {
           "en": "which",
           "as": "which"
+        },
+        {
+          "en": "whom",
+          "as": "whom"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "'Whom' is the object of 'met'.",
         "as": "'met' ৰ object হৈছে 'whom'।"
@@ -951,10 +951,6 @@
       },
       "options": [
         {
-          "en": "whose",
-          "as": "whose"
-        },
-        {
           "en": "who",
           "as": "who"
         },
@@ -963,11 +959,15 @@
           "as": "whom"
         },
         {
+          "en": "whose",
+          "as": "whose"
+        },
+        {
           "en": "which",
           "as": "which"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "'Whose' shows possession.",
         "as": "'Whose'  অধিকাৰ দেখুৱায়।"
@@ -984,12 +984,12 @@
       },
       "options": [
         {
-          "en": "I have a friend who lives in Guwahati.",
-          "as": "I have a friend who lives in Guwahati."
-        },
-        {
           "en": "I have a friend and he lives in Guwahati.",
           "as": "I have a friend and he lives in Guwahati."
+        },
+        {
+          "en": "I have a friend who lives in Guwahati.",
+          "as": "I have a friend who lives in Guwahati."
         },
         {
           "en": "I have a friend living in Guwahati and I have him.",
@@ -1000,7 +1000,7 @@
           "as": "I have a friend; he lives in Guwahati."
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "The pronoun 'he' is replaced by the relative 'who'.",
         "as": "'he' সৰ্বনামটো relative 'who' ৰে সলনি হয়।"
@@ -1017,12 +1017,12 @@
       },
       "options": [
         {
-          "en": "This is the house where Rabindranath was born.",
-          "as": "This is the house where Rabindranath was born."
-        },
-        {
           "en": "This is the house who Rabindranath was born.",
           "as": "This is the house who Rabindranath was born."
+        },
+        {
+          "en": "This is the house where Rabindranath was born.",
+          "as": "This is the house where Rabindranath was born."
         },
         {
           "en": "This is the house when Rabindranath was born.",
@@ -1033,7 +1033,7 @@
           "as": "This is the house whose Rabindranath was born."
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "The relative adverb 'where' joins the clauses.",
         "as": "relative adverb 'where'  ৰে clause দুটা যুক্ত হয়।"
@@ -1050,10 +1050,6 @@
       },
       "options": [
         {
-          "en": "Adjective",
-          "as": "Adjective"
-        },
-        {
           "en": "Adverb",
           "as": "Adverb"
         },
@@ -1062,11 +1058,15 @@
           "as": "Noun"
         },
         {
+          "en": "Adjective",
+          "as": "Adjective"
+        },
+        {
           "en": "Main",
           "as": "মুখ্য"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "It qualifies the noun 'house'.",
         "as": "ই 'house' বিশেষ্যটোৰ বিশেষণ কৰিছে।"
@@ -1083,10 +1083,6 @@
       },
       "options": [
         {
-          "en": "Noun",
-          "as": "Noun"
-        },
-        {
           "en": "Adjective",
           "as": "Adjective"
         },
@@ -1097,9 +1093,13 @@
         {
           "en": "Main",
           "as": "মুখ্য"
+        },
+        {
+          "en": "Noun",
+          "as": "Noun"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "It is the object of the verb 'said'.",
         "as": "ই 'said' verb ৰ object।"
@@ -1116,10 +1116,6 @@
       },
       "options": [
         {
-          "en": "Noun",
-          "as": "Noun"
-        },
-        {
           "en": "Adjective",
           "as": "Adjective"
         },
@@ -1128,11 +1124,15 @@
           "as": "Adverb"
         },
         {
+          "en": "Noun",
+          "as": "Noun"
+        },
+        {
           "en": "Main",
           "as": "মুখ্য"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "It is the object of 'know' (indirect question).",
         "as": "ই 'know' ৰ object (indirect question)।"
@@ -1215,12 +1215,12 @@
       },
       "options": [
         {
-          "en": "Though he is poor, he is happy.",
-          "as": "Though he is poor, he is happy."
-        },
-        {
           "en": "Though he is happy, he is poor.",
           "as": "Though he is happy, he is poor."
+        },
+        {
+          "en": "Though he is poor, he is happy.",
+          "as": "Though he is poor, he is happy."
         },
         {
           "en": "He is poor though he is happy.",
@@ -1231,7 +1231,7 @@
           "as": "Though he is poor and he is happy."
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "'Though' joins them as an adverb clause of concession.",
         "as": "'though'  য়ে বিৰোধ বুজোৱা adverb clause ৰূপে যুক্ত কৰে।"
@@ -1248,10 +1248,6 @@
       },
       "options": [
         {
-          "en": "He failed because he was careless.",
-          "as": "He failed because he was careless."
-        },
-        {
           "en": "He was careless because he failed.",
           "as": "He was careless because he failed."
         },
@@ -1260,11 +1256,15 @@
           "as": "Because he failed he was careless."
         },
         {
+          "en": "He failed because he was careless.",
+          "as": "He failed because he was careless."
+        },
+        {
           "en": "He failed and he was careless.",
           "as": "He failed and he was careless."
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "'Because' shows the reason for his failure.",
         "as": "'because'  য়ে ব্যৰ্থতাৰ কাৰণ দেখুৱায়।"
@@ -1281,10 +1281,6 @@
       },
       "options": [
         {
-          "en": "Compound",
-          "as": "যৌগিক"
-        },
-        {
           "en": "Complex",
           "as": "জটিল"
         },
@@ -1295,9 +1291,13 @@
         {
           "en": "Declarative",
           "as": "ঘোষণামূলক"
+        },
+        {
+          "en": "Compound",
+          "as": "যৌগিক"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "Two main clauses are joined by 'but'.",
         "as": "'but'  ৰে দুটা main clause যুক্ত হৈছে।"
