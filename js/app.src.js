@@ -9903,6 +9903,11 @@
      language toggle through applyStaticI18n(). */
   const NOTIFICATIONS = [
     {
+      title: { en: "New Short Notes: Delhi Sultanate and Mughal Empire", as: "নতুন চমু টোকা: দিল্লী চুলতানী আৰু মোগল সাম্ৰাজ্য" },
+      desc: { en: "Two new one-page notes cover the five Sultanate dynasties and the six great Mughals, with the battles, revenue terms and buildings the papers ask about. Both are bilingual.", as: "দুইখন নতুন এক-পৃষ্ঠাৰ টোকাত চুলতানীৰ পাঁচ ৰাজবংশ আৰু মোগলৰ ছয়গৰাকী প্ৰধান শাসক, লগতে পৰীক্ষাত সোধা যুদ্ধ, ৰাজহৰ পৰিভাষা আৰু অট্টালিকাসমূহ সন্নিবিষ্ট। দুয়োখন দ্বিভাষিক।" },
+      href: "/short-notes/",
+    },
+    {
       title: { en: "Free DHS & DME Technical Grade III book is live", as: "বিনামূলীয়া DHS আৰু DME কাৰিকৰী তৃতীয় শ্ৰেণীৰ পৰীক্ষা-বহী উপলব্ধ" },
       desc: { en: "Complete technical science and reasoning notes, topic-wise questions with bilingual answers, and free mock tests — in English and Assamese.", as: "সম্পূৰ্ণ কাৰিকৰী বিজ্ঞান আৰু যুক্তিৰ টোকা, দ্বিভাষিক উত্তৰৰ সৈতে বিষয়ভিত্তিক প্ৰশ্ন, আৰু বিনামূলীয়া মক টেষ্ট — ইংৰাজী আৰু অসমীয়া দুয়োতেই।" },
       href: "/exams/dhs-dme-technical/",
