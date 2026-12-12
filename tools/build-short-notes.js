@@ -220,6 +220,7 @@ const UI = {
     filterLabel: "Filter subjects",
     soon: "Notes coming soon",
     soonShort: "Soon",
+    newBadge: "NEW",
     sources: "Source",
     updated: "Last updated",
     next: "Next subject",
@@ -278,6 +279,7 @@ const UI = {
     filterLabel: "বিষয় বাছনি কৰক",
     soon: "টোকা সোনকালে আহিব",
     soonShort: "শীঘ্ৰে",
+    newBadge: "নতুন",
     sources: "উৎস",
     updated: "শেহতীয়া আপডেট",
     next: "পৰৱৰ্তী বিষয়",
@@ -423,6 +425,7 @@ function subjectCards(lang, activeSlug) {
     const meta = count ? "" : u.soonShort;
     const cls = `sn-subject${on ? " is-active" : ""}${isLink ? " has-notes" : " is-soon"}`;
     const inner =
+      (cat.new ? `<span class="sn-subject-new">${esc(u.newBadge)}</span>` : "") +
       `<span class="sn-subject-ico">${icon(cat.icon)}</span>` +
       `<span class="sn-subject-text"><span class="sn-subject-name">${name}</span>` +
       (meta ? `<span class="sn-subject-meta">${esc(meta)}</span>` : "") +

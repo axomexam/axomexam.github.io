@@ -2066,7 +2066,8 @@
             <span class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
             <span class="feat-body"><b>${contentAs ? "পৰীক্ষা-ভিত্তিক মক টেষ্ট" : "Exam-wise Mock Test"}</b><span>${contentAs ? "অসম আৰক্ষী, ADRE, APSC আৰু TET" : "Assam Police, ADRE, APSC & TET"}</span></span>
           </a>
-          <a class="feat-card reveal" href="/short-notes" style="--fc:#0d9488">
+          <a class="feat-card feat-new reveal" href="/short-notes" style="--fc:#0d9488">
+            <span class="feat-new-badge"><span class="fnb-dot"></span>${contentAs ? "নতুন" : "NEW"}</span>
             <span class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/><path d="M8 7h8M8 11h5"/></svg></span>
             <span class="feat-body"><b>${contentAs ? "চমু টোকা" : "Short Notes"}</b><span>${contentAs ? "বিষয়ভিত্তিক এক-পৃষ্ঠাৰ পুনৰালোচনা" : "One-page revision by subject"}</span></span>
           </a>
