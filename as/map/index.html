@@ -1,0 +1,710 @@
+<!doctype html>
+<html lang="as" data-base="/map/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>অসমৰ মেপ — জিলা, নদী আৰু সীমা | ADRE, APSC ৰ বাবে | axomexam</title>
+<meta name="description" content="প্ৰতিযোগিতামূলক পৰীক্ষাৰ বাবে অসমৰ ইণ্টাৰেক্টিভ মেপ: ৩৫ খন জিলা, ১২ খন নদী, ৭ খন ৰাষ্ট্ৰীয় উদ্যান, ১৫ খন অভয়াৰণ্য, ২৬ টা ঐতিহ্যস্থল আৰু সাতখন ভগ্নী ৰাজ্য — অসমীয়া আৰু ইংৰাজীত তথ্যৰ সৈতে।">
+<meta name="theme-color" content="#4f46e5">
+<!-- the site stores the theme choice under this key; reading it before the
+     stylesheets paint keeps a dark-mode visitor from seeing a white flash -->
+<script>try{if(localStorage.getItem("axomexam-theme")==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(e){}</script>
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+
+<!-- Canonical + hreflang, written by scripts/build-page.js from the paths in
+     data/page-copy.json. Change the path there, not here. -->
+<link rel="canonical" href="https://axomexam.in/as/map/">
+<link rel="alternate" hreflang="en" href="https://axomexam.in/map/">
+<link rel="alternate" hreflang="as" href="https://axomexam.in/as/map/">
+<link rel="alternate" hreflang="x-default" href="https://axomexam.in/map/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="axomexam">
+<meta property="og:url" content="https://axomexam.in/as/map/">
+<meta property="og:title" content="প্ৰতিযোগিতামূলক পৰীক্ষাৰ বাবে অসমৰ মেপ: জিলা, নদী আৰু সীমা">
+<meta property="og:description" content="প্ৰতিযোগিতামূলক পৰীক্ষাৰ বাবে অসমৰ ইণ্টাৰেক্টিভ মেপ: ৩৫ খন জিলা, ১২ খন নদী, ৭ খন ৰাষ্ট্ৰীয় উদ্যান, ১৫ খন অভয়াৰণ্য, ২৬ টা ঐতিহ্যস্থল আৰু সাতখন ভগ্নী ৰাজ্য — অসমীয়া আৰু ইংৰাজীত তথ্যৰ সৈতে।">
+<meta property="og:image" content="https://axomexam.in/map/assets/og-map.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Axom Map showing the districts and rivers of Assam">
+<meta property="og:locale" content="as_IN">
+<meta property="og:locale:alternate" content="en_IN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://axomexam.in/map/assets/og-map.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/map/assets/fonts/assamese.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/style.css?v=8050385b">
+<link rel="stylesheet" href="/map/vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="/map/vendor/leaflet/MarkerCluster.css">
+<link rel="stylesheet" href="/map/vendor/leaflet/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/map/css/styles.css?v=42">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://axomexam.in/as/map/#webpage",
+      "url": "https://axomexam.in/as/map/",
+      "name": "অসমৰ মেপ — জিলা, নদী আৰু সীমা | ADRE, APSC ৰ বাবে | axomexam",
+      "description": "প্ৰতিযোগিতামূলক পৰীক্ষাৰ বাবে অসমৰ ইণ্টাৰেক্টিভ মেপ: ৩৫ খন জিলা, ১২ খন নদী, ৭ খন ৰাষ্ট্ৰীয় উদ্যান, ১৫ খন অভয়াৰণ্য, ২৬ টা ঐতিহ্যস্থল আৰু সাতখন ভগ্নী ৰাজ্য — অসমীয়া আৰু ইংৰাজীত তথ্যৰ সৈতে।",
+      "inLanguage": "as",
+      "isPartOf": {
+        "@id": "https://axomexam.in/#website"
+      },
+      "publisher": {
+        "@id": "https://axomexam.in/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://axomexam.in/as/map/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://axomexam.in/as/map/#axm-app"
+      },
+      "dateModified": "2026-12-12",
+      "about": {
+        "@type": "Place",
+        "name": "অসম",
+        "containedInPlace": {
+          "@type": "Country",
+          "name": "ভাৰত"
+        }
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://axomexam.in/map/assets/og-map.png",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://axomexam.in/as/map/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "মূল পৃষ্ঠা",
+          "item": "https://axomexam.in/as/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "অসমৰ মেপ",
+          "item": "https://axomexam.in/as/map/"
+        }
+      ]
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://axomexam.in/as/map/#axm-app",
+      "name": "অসম মেপ",
+      "url": "https://axomexam.in/as/map/",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "isAccessibleForFree": true,
+      "inLanguage": [
+        "en",
+        "as"
+      ],
+      "publisher": {
+        "@id": "https://axomexam.in/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR"
+      },
+      "featureList": [
+        "অসমত কিমানখন জিলা আছে?",
+        "মাটিকালিৰ ফালৰ পৰা আটাইতকৈ ডাঙৰ জিলা কোনখন?",
+        "অসমৰ আটাইতকৈ বেছি জনসংখ্যা থকা জিলা কোনখন?",
+        "অসমৰ সীমাত কোনবোৰ ৰাজ্য আৰু দেশ আছে?",
+        "অসমৰ কোনবোৰ ৰাষ্ট্ৰীয় উদ্যান ইউনেস্ক'ৰ বিশ্ব ঐতিহ্য স্থান?",
+        "অসমৰ জীৱন-ৰেখা বুলি কোনখন নদীক কোৱা হয়?",
+        "অসমৰ ৰাজধানী কোনখন জিলাত আছে?",
+        "এই মেপ কিয় দ্বিভাষিক?"
+      ]
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://axomexam.in/as/map/#faqpage",
+  "inLanguage": "as",
+  "isPartOf": {
+    "@id": "https://axomexam.in/as/map/#webpage"
+  },
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "অসমত কিমানখন জিলা আছে?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "২০২৩ চনৰ পুনৰ্গঠনৰ পিছত অসমত ৩৫ খন জিলা আছে। এই মেপত ৩৫ খন জিলাই দেখুওৱা হৈছে — পশ্চিমে বজালী, বাক্সাৰ পৰা পূবে তিনিচুকীয়া, শিৱসাগৰলৈকে।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "মাটিকালিৰ ফালৰ পৰা আটাইতকৈ ডাঙৰ জিলা কোনখন?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "কাৰ্বি আংলং (এই তথ্যত প্ৰায় ৭,৩৬৬ বৰ্গ কিমি), তাৰ পিছত ডিমা হাছাও। দুয়োখন ষষ্ঠ অনুসূচীৰ পাহাৰীয়া জিলা।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "অসমৰ আটাইতকৈ বেছি জনসংখ্যা থকা জিলা কোনখন?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "নগাঁও — ২০১১ চনৰ লোকপিয়ল অনুসৰি প্ৰায় ২৮.২ লাখ লোক, তাৰ পিছত শোণিতপুৰ আৰু কাছাৰ।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "অসমৰ সীমাত কোনবোৰ ৰাজ্য আৰু দেশ আছে?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "সাতখন ৰাজ্য — অৰুণাচল প্ৰদেশ, নাগালেণ্ড, মণিপুৰ, মিজোৰাম, ত্ৰিপুৰা, মেঘালয় আৰু পশ্চিম বংগ; দুখন দেশ — ভূটান আৰু বাংলাদেশ। শিলিগুৰি কৰিডৰে সমগ্ৰ উত্তৰ-পূবক ভাৰতৰ বাকী অংশৰ সৈতে সংযোগ কৰে।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "অসমৰ কোনবোৰ ৰাষ্ট্ৰীয় উদ্যান ইউনেস্ক'ৰ বিশ্ব ঐতিহ্য স্থান?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "কাজিৰঙা আৰু মানাহ। অসমত মুঠ সাতখন ৰাষ্ট্ৰীয় উদ্যান আছে: কাজিৰঙা, মানাহ, নামেৰি, ওৰাং, ডিব্ৰু-চৈখোৱা, দেহিং পাটকাই আৰু ৰাইমনা।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "অসমৰ জীৱন-ৰেখা বুলি কোনখন নদীক কোৱা হয়?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ব্ৰহ্মপুত্ৰ — সাধিয়াৰ পৰা ধুবুৰীলৈকে সমগ্ৰ উপত্যকাৰ মাজেৰে বৈ যায়। বৰাক উপত্যকাৰ মূল নদী বৰাক, যি সূৰ্মা আৰু কুশিয়াৰাত বিভক্ত হয়।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "অসমৰ ৰাজধানী কোনখন জিলাত আছে?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "দিছপুৰ — কামৰূপ মহানগৰ জিলাত। অসমৰ আটাইতকৈ ডাঙৰ চহৰ গুৱাহাটীও এই জিলাতে।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "এই মেপ কিয় দ্বিভাষিক?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ADRE, APSC আৰু অসম আৰক্ষীৰ প্ৰশ্নপত্ৰ অসমীয়া আৰু ইংৰাজী দুয়োটাতে ছপা হয়, সেয়ে একেখন ঠাই দুটা নামেৰে সোধা হয়। ইয়াত প্ৰতিটো তথ্য দুয়ো ভাষাত দিয়া হৈছে, আৰু ইংৰাজী সংস্কৰণ /map/ ত আছে।"
+      }
+    }
+  ]
+}
+</script>
+<!-- no ad code on Assamese pages -->
+</head>
+<body class="axm-page">
+<div id="preloader" aria-hidden="true">
+    <div class="loader-logo">axomexam</div>
+    <div class="loader-bar"><span></span></div>
+  </div>
+<header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand" aria-label="axomexam home">
+        <span class="brand-mark">A</span>
+        <span class="brand-text">axomexam.in</span>
+      </a>
+
+      <!-- Master Search + theme toggle (desktop) -->
+      <div class="header-center">
+        <div class="search-wrap" role="search">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+          <input id="master-search" type="search" autocomplete="off" spellcheck="false"
+                 placeholder="Search questions, topics, keywords..." aria-label="Search" />
+          <div id="search-results" class="search-results" hidden></div>
+        </div>
+
+        <!-- Theme toggle (desktop) -->
+        <div class="desktop-lang-toggle" data-lang-switch="1"><span class="lang-link is-active" lang="as">অসমীয়া</span><a class="lang-link" href="/map/" hreflang="en" lang="en" title="Read in English">EN</a></div>
+        <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg>
+        </button>
+      </div>
+
+      <!-- Hamburger -->
+      <button id="hamburger" class="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Desktop Navigation -->
+    <nav class="main-nav" aria-label="Primary navigation">
+      <div class="container nav-inner">
+        <ul class="nav-list" id="nav-list"><li><a class="nav-link" href="/">Home</a></li><li class="has-drop"><a class="nav-link" href="/category/gk/"><span>General Knowledge</span><span class="caret"></span></a></li><li class="has-drop"><a class="nav-link" href="/category/math/"><span>Mathematics</span><span class="caret"></span></a></li><li class="has-drop"><a class="nav-link" href="/category/science/"><span>General Science</span><span class="caret"></span></a></li><li class="has-drop"><a class="nav-link" href="/category/reasoning/"><span>Reasoning Ability</span><span class="caret"></span></a></li><li><a class="nav-link" href="/mock-test/">Mock Test</a></li><li><a class="nav-link" href="/exams/">Your Exams</a></li><li><a class="nav-link" href="/downloads/">Downloads</a></li><li><a class="nav-link" href="/leaderboard/">Leaderboard</a></li><li><a class="nav-link" href="/as/map/" aria-current="page">Assam Map</a></li><li class="nav-break" aria-hidden="true"></li><li class="has-drop"><a class="nav-link" href="/category/english/"><span>General English</span><span class="caret"></span></a></li><li class="has-drop"><a class="nav-link" href="/category/computer/"><span>Computer Awareness</span><span class="caret"></span></a></li><li><a class="nav-link" href="/current-affairs/">Current Affairs</a></li><li><a class="nav-link" href="/exam-wise-mock-test/">Exam-wise Mock Test</a></li><li><a class="nav-link" href="/short-notes/">Short Notes</a></li><li><a class="nav-link" href="/previous-year/">Previous Year papers</a></li><li><a class="nav-link" href="/contact/">Contact Us</a></li><li class="has-drop"><a class="nav-link" href="/categories/"><span>More</span><span class="caret"></span></a><div class="dropdown"><div class="has-drop"><a href="/category/articles/"><span>Articles</span><span class="d-caret"></span></a><div class="dropdown"><a href="/category/articles/gk/"><span>General Knowledge</span></a><a href="/category/articles/math/"><span>Mathematics</span></a><a href="/category/articles/science/"><span>General Science</span></a><a href="/category/articles/reasoning/"><span>Reasoning Ability</span></a><a href="/category/articles/english/"><span>General English</span></a><a href="/category/articles/computer/"><span>Computer Awareness</span></a></div></div><a href="/submit/">Submit Q&amp;A</a><a href="/ebooks/">E-Books</a></div></li></ul>
+      </div>
+    </nav>
+
+    <!-- Mobile App Tab Bar (in header, mobile only) -->
+    <nav class="tabbar" id="tabbar" aria-label="App navigation">
+      <a href="/" class="tab-item" data-tab="home">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg>
+        <span data-i18n="tab.home">Home</span>
+      </a>
+      <a href="/mock-test/" class="tab-item" data-tab="mock">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v7.31"/><path d="M14 9.3V2"/><path d="M8.5 2h7"/><path d="M14 9.3a6.5 6.5 0 1 1-4 0"/></svg>
+        <span data-i18n="tab.mock">Mock Test</span>
+      </a>
+      <a href="/categories/" class="tab-item" data-tab="categories">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>
+        <span data-i18n="tab.categories">Practice</span>
+      </a>
+      <a href="/search/" class="tab-item" id="tab-search" data-tab="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+        <span data-i18n="tab.search">Search</span>
+      </a>
+      <button class="tab-item" id="tab-menu" data-tab="menu" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 4h16"/><path d="M4 12h16"/><path d="M4 20h16"/></svg>
+        <span data-i18n="tab.menu">Menu</span>
+      </button>
+    </nav>
+  </header>
+<div id="mobile-menu" class="mobile-menu" hidden>
+    <div class="mobile-menu-head">
+      <span class="brand-mark">A</span>
+      <span class="brand-text">axomexam</span>
+      <button class="theme-toggle m-theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg>
+      </button>
+      <button id="mobile-close" class="m-close" type="button" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+    <ul class="mobile-nav" id="mobile-nav">
+<li><a href="/">Home</a></li>
+        <li><a href="/category/gk/">General Knowledge</a></li>
+        <li><a href="/category/math/">Mathematics</a></li>
+        <li><a href="/category/science/">General Science</a></li>
+        <li><a href="/category/reasoning/">Reasoning Ability</a></li>
+        <li><a href="/mock-test/">Mock Test</a></li>
+        <li><a href="/exams/">Your Exams</a></li>
+        <li><a href="/downloads/">Downloads</a></li>
+        <li><a href="/leaderboard/">Leaderboard</a></li>
+        <li><a href="/category/english/">General English</a></li>
+        <li><a href="/category/computer/">Computer Awareness</a></li>
+        <li><a href="/current-affairs/">Current Affairs</a></li>
+    </ul>
+  </div>
+  <div id="mobile-backdrop" class="mobile-backdrop" hidden></div>
+<main class="container axm-main" id="axm">
+    <nav class="axm-crumbs" aria-label="Breadcrumb">
+      <a href="https://axomexam.in/as/">মূল পৃষ্ঠা</a><span aria-hidden="true">›</span><span aria-current="page">অসমৰ মেপ</span>
+    </nav>
+
+    <header class="axm-intro">
+      <h1>প্ৰতিযোগিতামূলক পৰীক্ষাৰ বাবে অসমৰ মেপ: জিলা, নদী আৰু সীমা</h1>
+      <p>সাধাৰণ জ্ঞানৰ মেপৰ প্ৰশ্নই সহজ নম্বৰ — ADRE ২.০ আৰু ৩.০, APSC CCE, অসম আৰক্ষী, SSC আৰু ৰে'লৱে পৰীক্ষাত। জিলা, নদী আৰু সীমাৰ নাম মনত থাকিলেই সেই নম্বৰ পোৱা যায়। যিকোনো জিলা, নদী, উদ্যান, অভয়াৰণ্য, ঐতিহ্যস্থল, পাহাৰ বা দলংত টিপি তথ্য আৰু পৰীক্ষাৰ পইণ্ট পঢ়ক।</p>
+      <p>‘অসম + সীমা’ বাছনিত সাতখন ভগ্নী ৰাজ্য, চাৰিখন চুবুৰীয়া দেশ আৰু আঠটা সীমান্ত চৌকি দেখা যায়। প্ৰতিটো তথ্য তলৰ তালিকাতো আছে — মেপত টিপিব নালাগি সন্ধান কৰি পুনৰালোচনা কৰিব পাৰি।</p>
+    </header>
+
+    <div class="axm-card" id="mapCard">
+
+  <div class="toolbar" aria-label="Layers and search">
+    <div class="toolbar-row">
+      <div class="region-switch" role="group" aria-label="Region">
+        <button data-region="ne" class="is-active">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.6" y="4.4" width="18.8" height="15.2" rx="2.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="3.2 2.4"/><rect x="8.4" y="8.4" width="7.2" height="7.2" rx="1.4" fill="currentColor"/></svg>
+          <span data-t="region.ne">Assam &amp; borders</span>
+        </button>
+        <button data-region="assam">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+          <span data-t="region.assam">Assam only</span>
+        </button>
+      </div>
+
+      <button class="reset-map" id="resetMap" type="button" aria-label="Reset map view" title="Reset map view">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="1.7" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <span data-t="map.reset">Reset map</span>
+      </button>
+
+      <div class="axm-search">
+        <label class="axm-searchbox" for="searchInput">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <input id="searchInput" type="search" autocomplete="off"
+                 placeholder="Search a place, district, river…" data-t-placeholder="search.placeholder">
+          <kbd>/</kbd>
+        </label>
+        <div class="axm-suggest" id="searchResults" role="list" hidden></div>
+      </div>
+    </div>
+
+    <div class="layers" id="layerToggles" role="group" aria-label="Map layers"></div>
+  </div>
+
+<div class="axm-app" id="axm-app">
+
+  <section class="map-wrap" aria-label="Map">
+    <div id="map"></div>
+
+    <noscript>
+      <div class="axm-nojs">
+        <strong>Assam map / অসমৰ মেপ</strong>
+        <span>The interactive map needs JavaScript. Every place and exam point is listed in the table below.</span>
+        <span lang="as">ইণ্টাৰেক্টিভ মেপৰ বাবে জাভাস্ক্ৰিপ্ট প্ৰয়োজন। তলৰ তালিকাত প্ৰতিটো ঠাই আৰু পৰীক্ষাৰ পইণ্ট আছে।</span>
+        <a href="#factsView">Jump to the table / তালিকালৈ যাওক</a>
+      </div>
+    </noscript>
+
+    <div class="map-hint" id="mapHint">
+      <span data-t="map.hint">Tap a district, state or marker to read its facts</span>
+    </div>
+
+    <button class="reset-view" id="resetView" aria-label="Reset map view" title="Reset view">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v4M12 16v4M4 12h4M16 12h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="12" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+    </button>
+
+    <div class="compass" aria-hidden="true" title="North up · east right">
+      <svg viewBox="0 0 64 64">
+        <circle cx="32" cy="32" r="22.5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+        <path d="M32 13 38 33 32 29 26 33Z" fill="#4f46e5"/>
+        <path d="M32 51 26 33 32 37 38 33Z" fill="#cbd5e1"/>
+        <circle cx="32" cy="32" r="2" fill="#4f46e5"/>
+        <text x="32" y="8.5" text-anchor="middle" font-size="10.5" font-weight="800" fill="#4f46e5">N</text>
+        <text x="32" y="62" text-anchor="middle" font-size="10.5" font-weight="800" fill="#94a3b8">S</text>
+        <text x="59" y="36" text-anchor="middle" font-size="10.5" font-weight="800" fill="#94a3b8">E</text>
+        <text x="5" y="36" text-anchor="middle" font-size="10.5" font-weight="800" fill="#94a3b8">W</text>
+      </svg>
+    </div>
+
+    <button class="fs-toggle" id="fsToggle" type="button" aria-pressed="false"
+            aria-label="Full screen" title="Full screen">
+      <svg class="fs-icon-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <svg class="fs-icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9H4m5 0V4M15 9h5m-5 0V4M9 15H4m5 0v5M15 15h5m-5 0v5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="fs-label" id="fsLabel">Exit full screen</span>
+      <span class="fs-label-short" id="fsLabelShort">Exit</span>
+    </button>
+
+    <div class="legend" id="legend" aria-hidden="true"></div>
+
+  </section>
+
+  <aside class="detail" id="detail" aria-label="Place details" hidden>
+    <button class="detail-close" id="detailClose" aria-label="Close">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <div id="detailBody"></div>
+  </aside>
+</div>
+</div>
+
+
+<section class="facts-view" id="factsView" aria-label="সকলো মেপ তথ্য এখন তালিকাত">
+  <div class="facts-shell">
+    <div class="facts-head">
+      <div>
+        <h2>সকলো মেপ তথ্য এখন তালিকাত</h2>
+        <p>১৪২ টা ঠাই — ৩৫ খন জিলা, ১২ খন নদী, ৭ খন ৰাষ্ট্ৰীয় উদ্যান, ১৫ খন অভয়াৰণ্য আৰু জলাশয়, ২৬ টা ঐতিহ্যস্থল, ১৫ খন নগৰ, ৬ টা পাহাৰ, ৫ খন দলং, ৩ টা ভৌগোলিক বৈশিষ্ট্য, ৬ খন ভগ্নী ৰাজ্য, ৪ খন চুবুৰীয়া দেশ আৰু ৮ টা সীমান্ত চৌকি। সন্ধান বা বাছনি কৰি যিকোনো শাৰীত টিপিলে মেপত সেই ঠাই খুলি যায়।</p>
+      </div>
+    </div>
+    <div class="facts-tools">
+      <label class="axm-searchbox small" for="factsSearch">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <input id="factsSearch" type="search" placeholder="Search facts…" data-t-placeholder="search.facts">
+      </label>
+      <select id="factsLayer" aria-label="Filter by type"></select>
+    </div>
+    <div class="facts-table-wrap">
+      <table class="facts-table">
+        <thead>
+          <tr>
+            <th>ঠাই</th>
+            <th>ধৰণ</th>
+            <th>জিলা</th>
+            <th>পৰীক্ষাৰ পইণ্ট</th>
+          </tr>
+        </thead>
+        <tbody id="factsBody">          <tr data-id="d-bajali"><td class="nm">বজালী</td><td class="type"><span class="pill" style="--c:#b45309">জিলা</span></td><td data-label="জিলা">বজালী</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">২০২১ চনত বৰপেটাৰ পৰা গঠিত; মাটিকালিৰে আটাইতকৈ সৰু জিলাসমূহৰ এটা।</td></tr>
+          <tr data-id="d-baksa"><td class="nm">বাক্সা</td><td class="type"><span class="pill" style="--c:#b45309">জিলা</span></td><td data-label="জিলা">বাক্সা</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">বড়োলেণ্ড টেৰিটৰিয়েল ৰিজনৰ অন্তৰ্গত; সদৰ মুশালপুৰ।</td></tr>
+          <tr data-id="d-barpeta"><td class="nm">বৰপেটা</td><td class="type"><span class="pill" style="--c:#b45309">জিলা</span></td><td data-label="জিলা">বৰপেটা</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">সত্ৰৰ ভূমি; ১৫৮৩ চনত মাধৱদেৱে ইয়াত বৰপেটা সত্ৰ প্ৰতিষ্ঠা কৰিছিল।</td></tr>
+          <tr data-id="d-biswanath"><td class="nm">বিশ্বনাথ</td><td class="type"><span class="pill" style="--c:#b45309">জিলা</span></td><td data-label="জিলা">বিশ্বনাথ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">ব্ৰহ্মপুত্ৰৰ পাৰত অৱস্থিত বিশ্বনাথ ঘাট শিৱ মন্দিৰৰ বাবে বিখ্যাত।</td></tr>
+          <tr data-id="d-bongaigaon"><td class="nm">বঙাইগাঁও</td><td class="type"><span class="pill" style="--c:#b45309">জিলা</span></td><td data-label="জিলা">বঙাইগাঁও</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">উদ্যোগিক চহৰ; বঙাইগাঁও শোধনাগাৰ ইয়াত অৱস্থিত।</td></tr>
+          <tr data-id="d-cachar"><td class="nm">কাছাৰ</td><td class="type"><span class="pill" style="--c:#b45309">জিলা</span></td><td data-label="জিলা">কাছাৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">বৰাক উপত্যকাৰ জিলা; শিলচৰ অসমৰ দ্বিতীয় বৃহত্তম চহৰ।</td></tr>
+          <tr data-id="d-charaideo"><td class="nm">চৰাইদেউ</td><td class="type"><span class="pill" style="--c:#b45309">জিলা</span></td><td data-label="জিলা">চৰাইদেউ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">আহোমসকলৰ প্ৰথম ৰাজধানী (১২৫৩); চৰাইদেউৰ মৈদাম ইউনেস্কো বিশ্ব ঐতিহ্যবাহী স্থান।</td></tr>
+          <tr data-id="d-chirang"><td class="nm">চিৰাং</td><td class="type"><span class="pill" style="--c:#b45309">জিলা</span></td><td data-label="জিলা">চিৰাং</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">বড়োলেণ্ড টেৰিটৰিয়েল ৰিজনৰ জিলা; সদৰ কাজলগাঁও।</td></tr>
+          <tr data-id="d-darrang"><td class="nm">দৰং</td><td class="type"><span class="pill" style="--c:#b45309">জিলা</span></td><td data-label="জিলা">দৰং</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">অবিভক্ত অসমৰ ঐতিহাসিক জিলা; সদৰ মঙ্গলদৈ।</td></tr>
+          <tr data-id="d-dhemaji"><td class="nm">ধেমাজি</td><td class="type"><span class="pill" style="--c:#b45309">জিলা</span></td><td data-label="জিলা">ধেমাজি</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">বানপ্ৰবণপ্ৰৱণ জিলা; সুবানসিৰি নদী ইয়াৰ মাজেৰে বৈ গৈছে; বগীবিল দলঙে ইয়াক ডিব্ৰুগড়ৰ সৈতে সংযোগ কৰিছে।</td></tr>
+          <tr data-id="d-dhubri"><td class="nm">ধুবুৰী</td><td class="type"><span class="pill" style="--c:#b45309">জিলা</span></td><td data-label="জিলা">ধুবুৰী</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">আটাইতকৈ পশ্চিমৰ জিলা; ইয়াত ব্ৰহ্মপুত্ৰই গদাধৰ নদীৰ সৈতে মিলিছে; বাংলাদেশৰ সীমা।</td></tr>
+          <tr data-id="d-dibrugarh"><td class="nm">ডিব্ৰুগড়</td><td class="type"><span class="pill" style="--c:#b45309">জিলা</span></td><td data-label="জিলা">ডিব্ৰুগড়</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">অসমৰ চাহ নগৰী; ২০২৪ চনত অসমৰ দ্বিতীয় ৰাজধানী ঘোষণা কৰা হয়।</td></tr>
+          <tr data-id="d-dima-hasao"><td class="nm">ডিমা হাচাও</td><td class="type"><span class="pill" style="--c:#b45309">জিলা</span></td><td data-label="জিলা">ডিমা হাচাও</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">পাৰ্বত্য জিলা; হাফলং অসমৰ একমাত্ৰ পাহাৰীয়া ষ্টেচন; আটাইতকৈ কম জনসংখ্যাৰ জিলা।</td></tr>
+          <tr data-id="d-goalpara"><td class="nm">গোৱালপাৰা</td><td class="type"><span class="pill" style="--c:#b45309">জিলা</span></td><td data-label="জিলা">গোৱালপাৰা</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">প্ৰাচীন পুৰাতাত্ত্বিক স্থান শ্ৰী সূৰ্য পাহাৰ ইয়াত অৱস্থিত।</td></tr>
+          <tr data-id="d-golaghat"><td class="nm">গোলাঘাট</td><td class="type"><span class="pill" style="--c:#b45309">জিলা</span></td><td data-label="জিলা">গোলাঘাট</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যান আৰু ধনসিৰি নদী; চাহ বাগিচা।</td></tr>
+          <tr data-id="d-hailakandi"><td class="nm">হাইলাকান্দি</td><td class="type"><span class="pill" style="--c:#b45309">জিলা</span></td><td data-label="জিলা">হাইলাকান্দি</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">বৰাক উপত্যকাৰ জিলা; মাটিকালিৰে বৰাক উপত্যকাৰ তিনিখন জিলাৰ ভিতৰত আটাইতকৈ সৰু।</td></tr>
+          <tr data-id="d-hojai"><td class="nm">হোজাই</td><td class="type"><span class="pill" style="--c:#b45309">জিলা</span></td><td data-label="জিলা">হোজাই</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">২০১৫ চনত নগাঁৱৰ পৰা গঠিত; ২০২২ চনত একত্ৰিত আৰু ২০২৩ চনত পুনৰ স্থাপিত।</td></tr>
+          <tr data-id="d-jorhat"><td class="nm">যোৰহাট</td><td class="type"><span class="pill" style="--c:#b45309">জিলা</span></td><td data-label="জিলা">যোৰহাট</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">অসমৰ সাংস্কৃতিক ৰাজধানী; টক্লাই চাহ গৱেষণা কেন্দ্ৰ; মাজুলীৰ প্ৰৱেশদ্বাৰ।</td></tr>
+          <tr data-id="d-kamrup"><td class="nm">কামৰূপ</td><td class="type"><span class="pill" style="--c:#b45309">জিলা</span></td><td data-label="জিলা">কামৰূপ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">হাজো আৰু মদন কামদেৱ ইয়াত অৱস্থিত; সদৰ আমিনগাঁও।</td></tr>
+          <tr data-id="d-kamrup-metropolitan"><td class="nm">কামৰূপ মহানগৰ</td><td class="type"><span class="pill" style="--c:#b45309">জিলা</span></td><td data-label="জিলা">কামৰূপ মহানগৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">গুৱাহাটী আৰু ৰাজধানী দিছপুৰ ইয়াৰ অন্তৰ্গত।</td></tr>
+          <tr data-id="d-karbi-anglong"><td class="nm">কাৰ্বি আংলং</td><td class="type"><span class="pill" style="--c:#b45309">জিলা</span></td><td data-label="জিলা">কাৰ্বি আংলং</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">মাটিকালিৰে অসমৰ আটাইতকৈ ডাঙৰ জিলা (৭,৩৬৬ বৰ্গ কিমি); সদৰ ডিফু।</td></tr>
+          <tr data-id="d-kokrajhar"><td class="nm">কোকৰাঝাৰ</td><td class="type"><span class="pill" style="--c:#b45309">জিলা</span></td><td data-label="জিলা">কোকৰাঝাৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">বড়োলেণ্ড টেৰিটৰিয়েল ৰিজনৰ সদৰ; চক্ৰশিলা অভয়াৰণ্য।</td></tr>
+          <tr data-id="d-lakhimpur"><td class="nm">লখিমপুৰ</td><td class="type"><span class="pill" style="--c:#b45309">জিলা</span></td><td data-label="জিলা">লখিমপুৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">সুবানসিৰি নদী; উত্তৰ লখিমপুৰ চহৰ।</td></tr>
+          <tr data-id="d-majuli"><td class="nm">মাজুলী</td><td class="type"><span class="pill" style="--c:#b45309">জিলা</span></td><td data-label="জিলা">মাজুলী</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">বিশ্বৰ আটাইতকৈ ডাঙৰ নদীদ্বীপ; ভাৰতৰ প্ৰথম দ্বীপ জিলা (২০১৬)।</td></tr>
+          <tr data-id="d-morigaon"><td class="nm">মৰিগাঁও</td><td class="type"><span class="pill" style="--c:#b45309">জিলা</span></td><td data-label="জিলা">মৰিগাঁও</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">পবিতৰা অভয়াৰণ্য; পৰম্পৰাগত মন্ত্ৰ-বিদ্যাৰ বাবে বিখ্যাত মায়ং।</td></tr>
+          <tr data-id="d-nagaon"><td class="nm">নগাঁও</td><td class="type"><span class="pill" style="--c:#b45309">জিলা</span></td><td data-label="জিলা">নগাঁও</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">অসমৰ আটাইতকৈ জনবহুল জিলা; কাজিৰঙাৰ নগাঁও অংশ।</td></tr>
+          <tr data-id="d-nalbari"><td class="nm">নলবাৰী</td><td class="type"><span class="pill" style="--c:#b45309">জিলা</span></td><td data-label="জিলা">নলবাৰী</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">প্ৰাচীন কামৰূপৰ অংশ; নলবাৰী চহৰ।</td></tr>
+          <tr data-id="d-sivasagar"><td class="nm">শিৱসাগৰ</td><td class="type"><span class="pill" style="--c:#b45309">জিলা</span></td><td data-label="জিলা">শিৱসাগৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">আহোম ৰাজধানী (ৰংপুৰ); ৰংঘৰ, তালাতল ঘৰ আৰু শিৱদৌল।</td></tr>
+          <tr data-id="d-sonitpur"><td class="nm">শোণিতপুৰ</td><td class="type"><span class="pill" style="--c:#b45309">জিলা</span></td><td data-label="জিলা">শোণিতপুৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">সাংস্কৃতিক নগৰী তেজপুৰ; নামেৰি ৰাষ্ট্ৰীয় উদ্যান; অগ্নিগড়।</td></tr>
+          <tr data-id="d-south-salmara-mankachar"><td class="nm">দক্ষিণ শালমাৰা-মানকাচৰ</td><td class="type"><span class="pill" style="--c:#b45309">জিলা</span></td><td data-label="জিলা">দক্ষিণ শালমাৰা-মানকাচৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">চৰ অঞ্চলৰ জিলা; সদৰ হাটশিঙিমাৰি; বাংলাদেশৰ সীমা।</td></tr>
+          <tr data-id="d-sribhumi"><td class="nm">শ্ৰীভূমি</td><td class="type"><span class="pill" style="--c:#b45309">জিলা</span></td><td data-label="জিলা">শ্ৰীভূমি</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">আনুষ্ঠানিকভাৱে শ্ৰীভূমি (পূৰ্বে কৰিমগঞ্জ); কুশিয়াৰা নদী; বাংলাদেশ আৰু ত্ৰিপুৰাৰ সীমা।</td></tr>
+          <tr data-id="d-tamulpur"><td class="nm">তামুলপুৰ</td><td class="type"><span class="pill" style="--c:#b45309">জিলা</span></td><td data-label="জিলা">তামুলপুৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">আটাইতকৈ নতুন জিলা (২০২২), বাক্সাৰ পৰা গঠিত।</td></tr>
+          <tr data-id="d-tinsukia"><td class="nm">তিনিচুকীয়া</td><td class="type"><span class="pill" style="--c:#b45309">জিলা</span></td><td data-label="জিলা">তিনিচুকীয়া</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">আটাইতকৈ পূবৰ জিলা; ডিব্ৰু-চৈখোৱা ৰাষ্ট্ৰীয় উদ্যান; ডিগবৈ তেল শোধনাগাৰ।</td></tr>
+          <tr data-id="d-udalguri"><td class="nm">ওদালগুৰি</td><td class="type"><span class="pill" style="--c:#b45309">জিলা</span></td><td data-label="জিলা">ওদালগুৰি</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">বড়োলেণ্ড টেৰিটৰিয়েল ৰিজনৰ জিলা; ভৈৰৱকুণ্ড; ভূটানৰ সীমা।</td></tr>
+          <tr data-id="d-west-karbi-anglong"><td class="nm">পশ্চিম কাৰ্বি আংলং</td><td class="type"><span class="pill" style="--c:#b45309">জিলা</span></td><td data-label="জিলা">পশ্চিম কাৰ্বি আংলং</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">২০১৬ চনত গঠিত; সদৰ হামৰেণ।</td></tr>
+          <tr data-id="r-barak"><td class="nm">বৰাক</td><td class="type"><span class="pill" style="--c:#0369a1">নদী</span></td><td data-label="জিলা">হাইলাকান্দি</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">বৰাক উপত্যকাৰ নাম এই নদীৰ পৰা; ৰাষ্ট্ৰীয় জলপথ ১৬।</td></tr>
+          <tr data-id="r-brahmaputra"><td class="nm">ব্ৰহ্মপুত্ৰ</td><td class="type"><span class="pill" style="--c:#0369a1">নদী</span></td><td data-label="জিলা">Marigaon</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">অসমৰ আটাইতকৈ ডাঙৰ নদী; গুৱাহাটীত আটাইতকৈ সংকীৰ্ণ, প্ৰায় ১ কিমি।</td></tr>
+          <tr data-id="r-burhi-dihing"><td class="nm">বুঢ়ী দিহিং</td><td class="type"><span class="pill" style="--c:#0369a1">নদী</span></td><td data-label="জিলা">ডিব্ৰুগড়</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">ওপৰ অসমত ব্ৰহ্মপুত্ৰৰ আটাইতকৈ ডাঙৰ উপনদী।</td></tr>
+          <tr data-id="r-dhansiri"><td class="nm">ধনসিৰি</td><td class="type"><span class="pill" style="--c:#0369a1">নদী</span></td><td data-label="জিলা">কাৰ্বি আংলং</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">ধনসিৰিমুখত ধনসিৰি ব্ৰহ্মপুত্ৰত মিলিত হয়।</td></tr>
+          <tr data-id="r-dihang-siang"><td class="nm">দিহাং (সিয়াং)</td><td class="type"><span class="pill" style="--c:#0369a1">নদী</span></td><td data-label="জিলা">—</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">শদিয়াত ব্ৰহ্মপুত্ৰ = দিহাং + লোহিত + দিবাং।</td></tr>
+          <tr data-id="r-jia-bharali"><td class="nm">জিয়া ভৰলী</td><td class="type"><span class="pill" style="--c:#0369a1">নদী</span></td><td data-label="জিলা">শোণিতপুৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">জিয়া ভৰলী নামেৰি ৰাষ্ট্ৰীয় উদ্যানৰ জীৱনৰেখা।</td></tr>
+          <tr data-id="r-kopili"><td class="nm">কপিলী</td><td class="type"><span class="pill" style="--c:#0369a1">নদী</span></td><td data-label="জিলা">পশ্চিম কাৰ্বি আংলং</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">কপিলী মেঘালয়ৰ পৰা আহি কামৰূপত ব্ৰহ্মপুত্ৰত মিলিত হয়।</td></tr>
+          <tr data-id="r-kushiyara"><td class="nm">কুশিয়াৰা</td><td class="type"><span class="pill" style="--c:#0369a1">নদী</span></td><td data-label="জিলা">—</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">কুশিয়াৰা কৰিমগঞ্জ (শ্ৰীভূমি) সীমাৰে বৈ যায়।</td></tr>
+          <tr data-id="r-lohit"><td class="nm">লোহিত</td><td class="type"><span class="pill" style="--c:#0369a1">নদী</span></td><td data-label="জিলা">—</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">লোহিতে শদিয়াত ব্ৰহ্মপুত্ৰত মিলিত হয়।</td></tr>
+          <tr data-id="r-manas"><td class="nm">মানস</td><td class="type"><span class="pill" style="--c:#0369a1">নদী</span></td><td data-label="জিলা">বাক্সা</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">মানস ভূটানৰ সৈতে অংশীদাৰী সীমান্তৱৰ্তী নদী।</td></tr>
+          <tr data-id="r-sankosh"><td class="nm">সংকোষ</td><td class="type"><span class="pill" style="--c:#0369a1">নদী</span></td><td data-label="জিলা">কোকৰাঝাৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">সংকোষে পশ্চিমবংগৰ সৈতে অসমৰ সীমাৰ অংশ নিৰ্ধাৰণ কৰে।</td></tr>
+          <tr data-id="r-subansiri"><td class="nm">সুবানসিৰি</td><td class="type"><span class="pill" style="--c:#0369a1">নদী</span></td><td data-label="জিলা">লখিমপুৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">ব্ৰহ্মপুত্ৰৰ আটাইতকৈ ডাঙৰ উপনদী।</td></tr>
+          <tr data-id="p-dehing-patkai"><td class="nm">দেহিং পাটকাই</td><td class="type"><span class="pill" style="--c:#15803d">ৰাষ্ট্ৰীয় উদ্যান</span></td><td data-label="জিলা">তিনিচুকীয়া</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">দেহিং পাটকাইক পূবৰ আমাজন বোলা হয়।</td></tr>
+          <tr data-id="p-dibru-saikhowa"><td class="nm">ডিব্ৰু-চৈখোৱা</td><td class="type"><span class="pill" style="--c:#15803d">ৰাষ্ট্ৰীয় উদ্যান</span></td><td data-label="জিলা">তিনিচুকীয়া</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">ডিব্ৰু-চৈখোৱা বনৰীয়া ঘোঁৰাৰ বাবে বিখ্যাত।</td></tr>
+          <tr data-id="p-kaziranga"><td class="nm">কাজিৰঙা</td><td class="type"><span class="pill" style="--c:#15803d">ৰাষ্ট্ৰীয় উদ্যান</span></td><td data-label="জিলা">গোলাঘাট</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">বিশ্বৰ দুই-তৃতীয়াংশ এশিঙীয়া গঁড় কাজিৰঙাত বাস কৰে।</td></tr>
+          <tr data-id="p-manas"><td class="nm">মানাহ</td><td class="type"><span class="pill" style="--c:#15803d">ৰাষ্ট্ৰীয় উদ্যান</span></td><td data-label="জিলা">বাক্সা</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">পিগমি হগৰ একমাত্ৰ জনাজাত বনৰীয়া জনসংখ্যা মানাহত আছে।</td></tr>
+          <tr data-id="p-nameri"><td class="nm">নামেৰি</td><td class="type"><span class="pill" style="--c:#15803d">ৰাষ্ট্ৰীয় উদ্যান</span></td><td data-label="জিলা">শোণিতপুৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">নামেৰি অসমৰ দ্বিতীয় বাঘ সংৰক্ষিত বনাঞ্চল।</td></tr>
+          <tr data-id="p-orang"><td class="nm">ওৰাং</td><td class="type"><span class="pill" style="--c:#15803d">ৰাষ্ট্ৰীয় উদ্যান</span></td><td data-label="জিলা">শোণিতপুৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">গঁড়ৰ জনসংখ্যাৰ বাবে ওৰাংক ক্ষুদ্ৰ কাজিৰঙা বোলে।</td></tr>
+          <tr data-id="p-raimona"><td class="nm">ৰাইমনা</td><td class="type"><span class="pill" style="--c:#15803d">ৰাষ্ট্ৰীয় উদ্যান</span></td><td data-label="জিলা">কোকৰাঝাৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">২০২১ চনত ৰাইমনা অসমৰ সপ্তম ৰাষ্ট্ৰীয় উদ্যান হয়।</td></tr>
+          <tr data-id="s-amchang"><td class="nm">আমচাং</td><td class="type"><span class="pill" style="--c:#4d7c0f">অভয়াৰণ্য / জলাশয়</span></td><td data-label="জিলা">কামৰূপ মহানগৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">আমচাং গুৱাহাটীৰ নিজৰ অভয়াৰণ্য।</td></tr>
+          <tr data-id="s-bornadi"><td class="nm">বৰনদী</td><td class="type"><span class="pill" style="--c:#4d7c0f">অভয়াৰণ্য / জলাশয়</span></td><td data-label="জিলা">ওদালগুৰি</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">বৰনদী হিস্পিড হেয়াৰৰ বাবে জনাজাত।</td></tr>
+          <tr data-id="s-bura-chapori"><td class="nm">বুঢ়া চাপৰি</td><td class="type"><span class="pill" style="--c:#4d7c0f">অভয়াৰণ্য / জলাশয়</span></td><td data-label="জিলা">শোণিতপুৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">বুঢ়া চাপৰি ব্ৰহ্মপুত্ৰৰ এটা তৃণভূমি অভয়াৰণ্য।</td></tr>
+          <tr data-id="s-chakrashila"><td class="nm">চক্ৰশিলা</td><td class="type"><span class="pill" style="--c:#4d7c0f">অভয়াৰণ্য / জলাশয়</span></td><td data-label="জিলা">কোকৰাঝাৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">চক্ৰশিলা গোল্ডেন লাংগুৰৰ বাবে জনাজাত।</td></tr>
+          <tr data-id="s-chandubi-lake"><td class="nm">চান্দুবী হ্ৰদ</td><td class="type"><span class="pill" style="--c:#4d7c0f">অভয়াৰণ্য / জলাশয়</span></td><td data-label="জিলা">কামৰূপ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">চান্দুবী ১৮৯৭ চনৰ মহা অসম ভূমিকম্পত সৃষ্টি হৈছিল।</td></tr>
+          <tr data-id="s-deepor-beel"><td class="nm">দীপৰ বিল</td><td class="type"><span class="pill" style="--c:#4d7c0f">অভয়াৰণ্য / জলাশয়</span></td><td data-label="জিলা">কামৰূপ মহানগৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">দীপৰ বিল গুৱাহাটীত অৱস্থিত অসমৰ ৰামছাৰ জলাশয়।</td></tr>
+          <tr data-id="s-garampani"><td class="nm">গৰমপানী</td><td class="type"><span class="pill" style="--c:#4d7c0f">অভয়াৰণ্য / জলাশয়</span></td><td data-label="জিলা">কাৰ্বি আংলং</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">গৰমপানীৰ অৰ্থ 'উষ্ণ পানী' - ইয়াত উষ্ণ ঝৰ্ণা আছে।</td></tr>
+          <tr data-id="s-hollongapar-gibbon"><td class="nm">হলংপাৰ গিবন</td><td class="type"><span class="pill" style="--c:#4d7c0f">অভয়াৰণ্য / জলাশয়</span></td><td data-label="জিলা">যোৰহাট</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">হলংপাৰ হুলক গিবনৰ ঘৰ।</td></tr>
+          <tr data-id="s-laokhowa"><td class="nm">লাওখোৱা</td><td class="type"><span class="pill" style="--c:#4d7c0f">অভয়াৰণ্য / জলাশয়</span></td><td data-label="জিলা">নগাঁও</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">লাওখোৱা নগাঁও জিলাৰ ব্ৰহ্মপুত্ৰ প্লাৱনভূমিত অৱস্থিত।</td></tr>
+          <tr data-id="s-maguri-motapung"><td class="nm">মাগুৰী-মটাপুং</td><td class="type"><span class="pill" style="--c:#4d7c0f">অভয়াৰণ্য / জলাশয়</span></td><td data-label="জিলা">তিনিচুকীয়া</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">মাগুৰী-মটাপুং তিনিচুকীয়াৰ বিখ্যাত চৰাই জলাশয়।</td></tr>
+          <tr data-id="s-nambor"><td class="nm">নাম্বৰ</td><td class="type"><span class="pill" style="--c:#4d7c0f">অভয়াৰণ্য / জলাশয়</span></td><td data-label="জিলা">গোলাঘাট</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">নাম্বৰ এটা হাতী কৰিডৰ।</td></tr>
+          <tr data-id="s-panidihing"><td class="nm">পানীদিহিং</td><td class="type"><span class="pill" style="--c:#4d7c0f">অভয়াৰণ্য / জলাশয়</span></td><td data-label="জিলা">শিৱসাগৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">পানীদিহিং চৰাই অভয়াৰণ্য হিচাপে বিখ্যাত।</td></tr>
+          <tr data-id="s-pobitora"><td class="nm">পবিতৰা</td><td class="type"><span class="pill" style="--c:#4d7c0f">অভয়াৰণ্য / জলাশয়</span></td><td data-label="জিলা">Marigaon</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">পবিতৰাত বিশ্বৰ আটাইতকৈ বেছি গঁড়ৰ ঘনত্ব।</td></tr>
+          <tr data-id="s-son-beel"><td class="nm">সোণ বিল</td><td class="type"><span class="pill" style="--c:#4d7c0f">অভয়াৰণ্য / জলাশয়</span></td><td data-label="জিলা">Karimganj</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">সোণ বিল বৰাক উপত্যকাৰ আটাইতকৈ ডাঙৰ জলাশয়।</td></tr>
+          <tr data-id="s-sonai-rupai"><td class="nm">সোণাই ৰূপাই</td><td class="type"><span class="pill" style="--c:#4d7c0f">অভয়াৰণ্য / জলাশয়</span></td><td data-label="জিলা">শোণিতপুৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">সোণাই ৰূপাই নামেৰি বাঘ সংৰক্ষিত বনাঞ্চলৰ অংশ।</td></tr>
+          <tr data-id="h-agnigarh"><td class="nm">অগ্নিগড়</td><td class="type"><span class="pill" style="--c:#9d174d">ঐতিহ্য স্থান</span></td><td data-label="জিলা">শোণিতপুৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">অগ্নিগড়ৰ অৰ্থ 'অগ্নিৰ দুৰ্গ'।</td></tr>
+          <tr data-id="h-auniati-satra"><td class="nm">আউনীআটী সত্ৰ</td><td class="type"><span class="pill" style="--c:#9d174d">ঐতিহ্য স্থান</span></td><td data-label="জিলা">মাজুলী</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">আউনীআটী মাজুলীৰ এটা প্ৰধান সত্ৰ।</td></tr>
+          <tr data-id="h-barpeta-satra"><td class="nm">বৰপেটা সত্ৰ</td><td class="type"><span class="pill" style="--c:#9d174d">ঐতিহ্য স্থান</span></td><td data-label="জিলা">বৰপেটা</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">বৰপেটা সত্ৰ মাধৱদেৱে প্ৰতিষ্ঠা কৰিছিল।</td></tr>
+          <tr data-id="h-basistha-temple"><td class="nm">বশিষ্ঠ মন্দিৰ</td><td class="type"><span class="pill" style="--c:#9d174d">ঐতিহ্য স্থান</span></td><td data-label="জিলা">—</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">বশিষ্ঠ মুনিৰ সৈতে বশিষ্ঠ মন্দিৰ জড়িত।</td></tr>
+          <tr data-id="h-bhairabi-temple"><td class="nm">ভৈৰৱী মন্দিৰ</td><td class="type"><span class="pill" style="--c:#9d174d">ঐতিহ্য স্থান</span></td><td data-label="জিলা">শোণিতপুৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">ভৈৰৱীক কামাখ্যাৰ ভগ্নী মন্দিৰ বোলা হয়।</td></tr>
+          <tr data-id="h-charaideo-maidam"><td class="nm">চৰাইদেউ মৈদাম</td><td class="type"><span class="pill" style="--c:#9d174d">ঐতিহ্য স্থান</span></td><td data-label="জিলা">চৰাইদেউ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">চৰাইদেউৰ মৈদাম ২০২৩ চনত ইউনেস্কো বিশ্ব ঐতিহ্যবাহী স্থান হয়।</td></tr>
+          <tr data-id="h-da-parbatia"><td class="nm">দ-পৰ্বতীয়া</td><td class="type"><span class="pill" style="--c:#9d174d">ঐতিহ্য স্থান</span></td><td data-label="জিলা">শোণিতপুৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">দ-পৰ্বতীয়া অসমৰ আটাইতকৈ পুৰণি মন্দিৰ স্থান।</td></tr>
+          <tr data-id="h-dhekiakhowa-bornamghar"><td class="nm">ঢেকীয়াখোৱা বৰনামঘৰ</td><td class="type"><span class="pill" style="--c:#9d174d">ঐতিহ্য স্থান</span></td><td data-label="জিলা">শোণিতপুৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">ঢেকীয়াখোৱাৰ চাকি প্ৰায় ৫০০ বছৰ ধৰি জ্বলি আছে।</td></tr>
+          <tr data-id="h-digboi"><td class="nm">ডিগবৈ</td><td class="type"><span class="pill" style="--c:#9d174d">ঐতিহ্য স্থান</span></td><td data-label="জিলা">তিনিচুকীয়া</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">ডিগবৈত এছিয়াৰ আটাইতকৈ পুৰণি তেল শোধনাগাৰ (১৯০১) আছে।</td></tr>
+          <tr data-id="h-haflong"><td class="nm">হাফলং</td><td class="type"><span class="pill" style="--c:#9d174d">ঐতিহ্য স্থান</span></td><td data-label="জিলা">ডিমা হাচাও</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">হাফলং অসমৰ একমাত্ৰ পাহাৰীয়া ষ্টেচন।</td></tr>
+          <tr data-id="h-hajo"><td class="nm">হাজো</td><td class="type"><span class="pill" style="--c:#9d174d">ঐতিহ্য স্থান</span></td><td data-label="জিলা">কামৰূপ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">হাজো তিনিটা ধৰ্মৰ বিৰল তীৰ্থস্থান।</td></tr>
+          <tr data-id="h-jatinga"><td class="nm">জাটিংগা</td><td class="type"><span class="pill" style="--c:#9d174d">ঐতিহ্য স্থান</span></td><td data-label="জিলা">কাছাৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">জাটিংগা ৰহস্যময় চৰাই পৰিঘটনাৰ বাবে জনাজাত।</td></tr>
+          <tr data-id="h-kamakhya-temple"><td class="nm">কামাখ্যা মন্দিৰ</td><td class="type"><span class="pill" style="--c:#9d174d">ঐতিহ্য স্থান</span></td><td data-label="জিলা">কামৰূপ মহানগৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">কামাখ্যা অসমৰ আটাইতকৈ বিখ্যাত শক্তি পীঠ।</td></tr>
+          <tr data-id="h-kareng-ghar"><td class="nm">কাৰেং ঘৰ</td><td class="type"><span class="pill" style="--c:#9d174d">ঐতিহ্য স্থান</span></td><td data-label="জিলা">চৰাইদেউ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">কাৰেং ঘৰ গড়গাঁৱৰ ৰাজপ্ৰাসাদ আছিল।</td></tr>
+          <tr data-id="h-madan-kamdev"><td class="nm">মদন কামদেৱ</td><td class="type"><span class="pill" style="--c:#9d174d">ঐতিহ্য স্থান</span></td><td data-label="জিলা">কামৰূপ মহানগৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">মদন কামদেৱক অসমৰ খাজুৰাহো বোলা হয়।</td></tr>
+          <tr data-id="h-mayong"><td class="nm">মায়ং</td><td class="type"><span class="pill" style="--c:#9d174d">ঐতিহ্য স্থান</span></td><td data-label="জিলা">Marigaon</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">মায়ং পৰম্পৰাগত মন্ত্ৰ-বিদ্যাৰ বাবে বিখ্যাত।</td></tr>
+          <tr data-id="h-negheriting-shiva-doul"><td class="nm">নেঘেৰিটিং শিৱদৌল</td><td class="type"><span class="pill" style="--c:#9d174d">ঐতিহ্য স্থান</span></td><td data-label="জিলা">গোলাঘাট</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">নেঘেৰিটিং ডেৰগাঁৱৰ এটা প্ৰাচীন শিৱ মন্দিৰ।</td></tr>
+          <tr data-id="h-rang-ghar"><td class="nm">ৰংঘৰ</td><td class="type"><span class="pill" style="--c:#9d174d">ঐতিহ্য স্থান</span></td><td data-label="জিলা">শিৱসাগৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">ৰংঘৰ এছিয়াৰ আটাইতকৈ পুৰণি জীৱিত ৰংমঞ্চ।</td></tr>
+          <tr data-id="h-sadiya"><td class="nm">শদিয়া</td><td class="type"><span class="pill" style="--c:#9d174d">ঐতিহ্য স্থান</span></td><td data-label="জিলা">তিনিচুকীয়া</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">শদিয়াত ব্ৰহ্মপুত্ৰই অসমত প্ৰৱেশ কৰে।</td></tr>
+          <tr data-id="h-saraighat"><td class="nm">শৰাইঘাট</td><td class="type"><span class="pill" style="--c:#9d174d">ঐতিহ্য স্থান</span></td><td data-label="জিলা">কামৰূপ মহানগৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">১৬৭১ চনৰ শৰাইঘাট যুদ্ধ লাচিত বৰফুকনে জিকিছিল।</td></tr>
+          <tr data-id="h-sivasagar-sivadol"><td class="nm">শিৱসাগৰ শিৱদৌল</td><td class="type"><span class="pill" style="--c:#9d174d">ঐতিহ্য স্থান</span></td><td data-label="জিলা">শিৱসাগৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">শিৱদৌল অসমৰ আটাইতকৈ ওখ শিৱ মন্দিৰ।</td></tr>
+          <tr data-id="h-sri-surya-pahar"><td class="nm">শ্ৰী সূৰ্য পাহাৰ</td><td class="type"><span class="pill" style="--c:#9d174d">ঐতিহ্য স্থান</span></td><td data-label="জিলা">গোৱালপাৰা</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">শ্ৰী সূৰ্য পাহাৰত হিন্দু, বৌদ্ধ আৰু জৈন ঐতিহ্য একেলগে দেখা যায়।</td></tr>
+          <tr data-id="h-sualkuchi"><td class="nm">সুৱালকুচি</td><td class="type"><span class="pill" style="--c:#9d174d">ঐতিহ্য স্থান</span></td><td data-label="জিলা">কামৰূপ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">সুৱালকুচি অসমৰ ৰেচম গাঁও।</td></tr>
+          <tr data-id="h-talatal-ghar"><td class="nm">তালাতল ঘৰ</td><td class="type"><span class="pill" style="--c:#9d174d">ঐতিহ্য স্থান</span></td><td data-label="জিলা">শিৱসাগৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">তালাতল ঘৰ আটাইতকৈ ডাঙৰ আহোম স্মৃতিস্তম্ভ।</td></tr>
+          <tr data-id="h-umananda-temple"><td class="nm">উমানন্দ মন্দিৰ</td><td class="type"><span class="pill" style="--c:#9d174d">ঐতিহ্য স্থান</span></td><td data-label="জিলা">কামৰূপ মহানগৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">উমানন্দ বিশ্বৰ আটাইতকৈ সৰু জনবসতিপূৰ্ণ নদীদ্বীপত অৱস্থিত।</td></tr>
+          <tr data-id="h-umrangso"><td class="nm">উমৰাংছ'</td><td class="type"><span class="pill" style="--c:#9d174d">ঐতিহ্য স্থান</span></td><td data-label="জিলা">ডিমা হাচাও</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">উমৰাংছ'ত এটা ডাঙৰ জলবিদ্যুৎ প্ৰকল্প আছে।</td></tr>
+          <tr data-id="c-bongaigaon"><td class="nm">বঙাইগাঁও</td><td class="type"><span class="pill" style="--c:#334155">চহৰ / নগৰ</span></td><td data-label="জিলা">বঙাইগাঁও</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">বঙাইগাঁও এটা তেল শোধনাগাৰ চহৰ।</td></tr>
+          <tr data-id="c-dhubri"><td class="nm">ধুবুৰী</td><td class="type"><span class="pill" style="--c:#334155">চহৰ / নগৰ</span></td><td data-label="জিলা">ধুবুৰী</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">ধুবুৰী অসমৰ পশ্চিম প্ৰান্তত।</td></tr>
+          <tr data-id="c-dibrugarh"><td class="nm">ডিব্ৰুগড়</td><td class="type"><span class="pill" style="--c:#334155">চহৰ / নগৰ</span></td><td data-label="জিলা">ডিব্ৰুগড়</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">ডিব্ৰুগড় অসমৰ চাহ ৰাজধানী আৰু দ্বিতীয় ৰাজধানী।</td></tr>
+          <tr data-id="c-diphu"><td class="nm">ডিফু</td><td class="type"><span class="pill" style="--c:#334155">চহৰ / নগৰ</span></td><td data-label="জিলা">কাৰ্বি আংলং</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">ডিফু অসমৰ আটাইতকৈ ডাঙৰ জিলাৰ সদৰ।</td></tr>
+          <tr data-id="c-dispur"><td class="nm">দিছপুৰ</td><td class="type"><span class="pill" style="--c:#334155">চহৰ / নগৰ</span></td><td data-label="জিলা">কামৰূপ মহানগৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">১৯৭৩ চনত দিছপুৰ অসমৰ ৰাজধানী হয়।</td></tr>
+          <tr data-id="c-goalpara"><td class="nm">গোৱালপাৰা</td><td class="type"><span class="pill" style="--c:#334155">চহৰ / নগৰ</span></td><td data-label="জিলা">গোৱালপাৰা</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">গোৱালপাৰা শ্ৰী সূৰ্য পাহাৰৰ ওচৰত।</td></tr>
+          <tr data-id="c-guwahati"><td class="nm">গুৱাহাটী</td><td class="type"><span class="pill" style="--c:#334155">চহৰ / নগৰ</span></td><td data-label="জিলা">কামৰূপ মহানগৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">গুৱাহাটী উত্তৰ-পূব ভাৰতৰ আটাইতকৈ ডাঙৰ চহৰ।</td></tr>
+          <tr data-id="c-jorhat"><td class="nm">যোৰহাট</td><td class="type"><span class="pill" style="--c:#334155">চহৰ / নগৰ</span></td><td data-label="জিলা">যোৰহাট</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">যোৰহাট মাজুলীৰ প্ৰৱেশদ্বাৰ।</td></tr>
+          <tr data-id="c-karimganj"><td class="nm">কৰিমগঞ্জ</td><td class="type"><span class="pill" style="--c:#334155">চহৰ / নগৰ</span></td><td data-label="জিলা">Karimganj</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">কৰিমগঞ্জ চহৰ শ্ৰীভূমি জিলাৰ সদৰ।</td></tr>
+          <tr data-id="c-nagaon"><td class="nm">নগাঁও</td><td class="type"><span class="pill" style="--c:#334155">চহৰ / নগৰ</span></td><td data-label="জিলা">নগাঁও</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">নগাঁও জিলা অসমৰ আটাইতকৈ জনবহুল।</td></tr>
+          <tr data-id="c-north-lakhimpur"><td class="nm">উত্তৰ লখিমপুৰ</td><td class="type"><span class="pill" style="--c:#334155">চহৰ / নগৰ</span></td><td data-label="জিলা">লখিমপুৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">উত্তৰ লখিমপুৰ লখিমপুৰ জিলাৰ সদৰ।</td></tr>
+          <tr data-id="c-silchar"><td class="nm">শিলচৰ</td><td class="type"><span class="pill" style="--c:#334155">চহৰ / নগৰ</span></td><td data-label="জিলা">কাছাৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">শিলচৰ বৰাক উপত্যকাৰ আটাইতকৈ ডাঙৰ চহৰ।</td></tr>
+          <tr data-id="c-sivasagar"><td class="nm">শিৱসাগৰ</td><td class="type"><span class="pill" style="--c:#334155">চহৰ / নগৰ</span></td><td data-label="জিলা">শিৱসাগৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">শিৱসাগৰে আহোম ৰাজকীয় স্মৃতিস্তম্ভ সংৰক্ষণ কৰিছে।</td></tr>
+          <tr data-id="c-tezpur"><td class="nm">তেজপুৰ</td><td class="type"><span class="pill" style="--c:#334155">চহৰ / নগৰ</span></td><td data-label="জিলা">শোণিতপুৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">তেজপুৰক চিৰ-প্ৰেমৰ নগৰী বোলা হয়।</td></tr>
+          <tr data-id="c-tinsukia"><td class="nm">তিনিচুকীয়া</td><td class="type"><span class="pill" style="--c:#334155">চহৰ / নগৰ</span></td><td data-label="জিলা">তিনিচুকীয়া</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">তিনিচুকীয়া অসমৰ আটাইতকৈ পূবৰ প্ৰধান চহৰ।</td></tr>
+          <tr data-id="g-barail-range"><td class="nm">বৰাইল শ্ৰেণী</td><td class="type"><span class="pill" style="--c:#7c2d12">পাহাৰ / শ্ৰেণী</span></td><td data-label="জিলা">ডিমা হাচাও</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">বৰাইল অসমৰ আটাইতকৈ ওখ শ্ৰেণী।</td></tr>
+          <tr data-id="g-himalayan-foothills"><td class="nm">হিমালয়ৰ পাদদেশ</td><td class="type"><span class="pill" style="--c:#7c2d12">পাহাৰ / শ্ৰেণী</span></td><td data-label="জিলা">—</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">হিমালয়ে অসম উপত্যকাৰ উত্তৰ দেৱাল গঠন কৰে।</td></tr>
+          <tr data-id="g-karbi-anglong-plateau"><td class="nm">কাৰ্বি আংলং মালভূমি</td><td class="type"><span class="pill" style="--c:#7c2d12">পাহাৰ / শ্ৰেণী</span></td><td data-label="জিলা">কাৰ্বি আংলং</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">কাৰ্বি আংলং মালভূমি মেঘালয় মালভূমিৰ সম্প্ৰসাৰণ।</td></tr>
+          <tr data-id="g-meghalaya-plateau"><td class="nm">মেঘালয় মালভূমি</td><td class="type"><span class="pill" style="--c:#7c2d12">পাহাৰ / শ্ৰেণী</span></td><td data-label="জিলা">—</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">গুৱাহাটীত ব্ৰহ্মপুত্ৰই মেঘালয় মালভূমিৰ শিল কাটি যায়।</td></tr>
+          <tr data-id="g-naga-hills"><td class="nm">নাগা পাহাৰ</td><td class="type"><span class="pill" style="--c:#7c2d12">পাহাৰ / শ্ৰেণী</span></td><td data-label="জিলা">—</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">নাগা পাহাৰে অসমক নাগালেণ্ডৰ পৰা পৃথক কৰে।</td></tr>
+          <tr data-id="g-nilachal-hill"><td class="nm">নীলাচল পাহাৰ</td><td class="type"><span class="pill" style="--c:#7c2d12">পাহাৰ / শ্ৰেণী</span></td><td data-label="জিলা">কামৰূপ মহানগৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">নীলাচলৰ অৰ্থ 'নীলা পাহাৰ'।</td></tr>
+          <tr data-id="b-bogibeel-bridge"><td class="nm">বগীবিল দলং</td><td class="type"><span class="pill" style="--c:#0f766e">দলং</span></td><td data-label="জিলা">ডিব্ৰুগড়</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">বগীবিল ভাৰতৰ আটাইতকৈ দীঘল ৰে'ল-পথ দলং।</td></tr>
+          <tr data-id="b-dhola-sadiya-bridge"><td class="nm">ধলা-শদিয়া দলং</td><td class="type"><span class="pill" style="--c:#0f766e">দলং</span></td><td data-label="জিলা">ধেমাজি</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">ধলা-শদিয়া ভাৰতৰ আটাইতকৈ দীঘল নদী দলং।</td></tr>
+          <tr data-id="b-kolia-bhomora-setu"><td class="nm">কলীয়া ভোমোৰা সেতু</td><td class="type"><span class="pill" style="--c:#0f766e">দলং</span></td><td data-label="জিলা">শোণিতপুৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">কলীয়া ভোমোৰা সেতুৱে তেজপুৰ আৰু কলিয়াবৰক সংযোগ কৰে।</td></tr>
+          <tr data-id="b-naranarayan-setu"><td class="nm">নাৰায়ণ সেতু</td><td class="type"><span class="pill" style="--c:#0f766e">দলং</span></td><td data-label="জিলা">বঙাইগাঁও</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">নাৰায়ণ সেতু জোগীঘোপাত এটা দুমহলীয়া দলং।</td></tr>
+          <tr data-id="b-saraighat-bridge"><td class="nm">শৰাইঘাট দলং</td><td class="type"><span class="pill" style="--c:#0f766e">দলং</span></td><td data-label="জিলা">কামৰূপ মহানগৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">শৰাইঘাট অসমৰ প্ৰথম ৰে'ল-পথ দলং আছিল।</td></tr>
+          <tr data-id="x-bangladesh-border"><td class="nm">বাংলাদেশ সীমা</td><td class="type"><span class="pill" style="--c:#6d28d9">সীমা / পথ</span></td><td data-label="জিলা">—</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">অসমে পশ্চিম আৰু দক্ষিণ-পশ্চিমত বাংলাদেশৰ সীমা।</td></tr>
+          <tr data-id="x-bhutan-border"><td class="nm">ভূটান সীমা</td><td class="type"><span class="pill" style="--c:#6d28d9">সীমা / পথ</span></td><td data-label="জিলা">তামুলপুৰ</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">অসমে উত্তৰ-পশ্চিমত ভূটানৰ সীমা।</td></tr>
+          <tr data-id="x-siliguri-corridor"><td class="nm">শিলিগুৰি কৰিডৰ</td><td class="type"><span class="pill" style="--c:#6d28d9">সীমা / পথ</span></td><td data-label="জিলা">—</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">শিলিগুৰি কৰিডৰক চিকেন নেক বোলা হয়।</td></tr>
+          <tr data-id="n-arunachal-pradesh"><td class="nm">অৰুণাচল প্ৰদেশ</td><td class="type"><span class="pill" style="--c:#2f6f4f">ৰাজ্য</span></td><td data-label="জিলা">—</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">মেকমহন ৰেখাই অৰুণাচল প্ৰদেশক চীনৰ পৰা পৃথক কৰে।</td></tr>
+          <tr data-id="n-manipur"><td class="nm">মণিপুৰ</td><td class="type"><span class="pill" style="--c:#2f6f4f">ৰাজ্য</span></td><td data-label="জিলা">—</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">পৃথিৱীৰ একমাত্ৰ ভাঁহি থকা ৰাষ্ট্ৰীয় উদ্যান কেইবুল লামজাও লোকটকত।</td></tr>
+          <tr data-id="n-meghalaya"><td class="nm">মেঘালয়</td><td class="type"><span class="pill" style="--c:#2f6f4f">ৰাজ্য</span></td><td data-label="জিলা">—</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">শ্বিলংক পূবৰ স্কটলেণ্ড বোলা হয়।</td></tr>
+          <tr data-id="n-mizoram"><td class="nm">মিজোৰাম</td><td class="type"><span class="pill" style="--c:#2f6f4f">ৰাজ্য</span></td><td data-label="জিলা">—</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">ভাৰতত মিজোৰামৰ সাক্ষৰতা হাৰ আটাইতকৈ বেছি (৯১.৩%, ২০১১)।</td></tr>
+          <tr data-id="n-nagaland"><td class="nm">নাগালেণ্ড</td><td class="type"><span class="pill" style="--c:#2f6f4f">ৰাজ্য</span></td><td data-label="জিলা">—</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">হৰ্ণবিল উৎসৱ ডিচেম্বৰত কহিমাৰ ওচৰৰ কিসামাত অনুষ্ঠিত হয়।</td></tr>
+          <tr data-id="n-tripura"><td class="nm">ত্ৰিপুৰা</td><td class="type"><span class="pill" style="--c:#2f6f4f">ৰাজ্য</span></td><td data-label="জিলা">—</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">ত্ৰিপুৰা তিনিফালে বাংলাদেশেৰে আগুৰি আছে।</td></tr>
+          <tr data-id="c-bangladesh"><td class="nm">বাংলাদেশ</td><td class="type"><span class="pill" style="--c:#7c5a3a">দেশ</span></td><td data-label="জিলা">—</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">ভাৰতৰ আটাইতকৈ দীঘল আন্তৰ্জাতিক সীমা বাংলাদেশৰ সৈতে।</td></tr>
+          <tr data-id="c-bhutan"><td class="nm">ভূটান</td><td class="type"><span class="pill" style="--c:#7c5a3a">দেশ</span></td><td data-label="জিলা">—</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">শিলিগুৰি কৰিডৰ ভূটান সীমাৰ কাষেৰে যায়।</td></tr>
+          <tr data-id="c-china"><td class="nm">চীন (তিব্বত)</td><td class="type"><span class="pill" style="--c:#7c5a3a">দেশ</span></td><td data-label="জিলা">—</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">তৱাং আৰু মেকমহন ৰেখা চীন সীমাত অৱস্থিত।</td></tr>
+          <tr data-id="c-myanmar"><td class="nm">ম্যানমাৰ</td><td class="type"><span class="pill" style="--c:#7c5a3a">দেশ</span></td><td data-label="জিলা">—</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">ম্যানমাৰে উত্তৰ-পূবৰ চাৰিখন ৰাজ্যৰ সৈতে সীমা ভাগ কৰা একমাত্ৰ দেশ।</td></tr>
+          <tr data-id="x-darranga"><td class="nm">দৰংগা</td><td class="type"><span class="pill" style="--c:#b3261e">সীমান্ত চৌকি</span></td><td data-label="জিলা">—</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">দৰংগা–সামদ্ৰুপ জংখাৰ অসম–ভূটানৰ আটাইতকৈ ব্যস্ত পথ।</td></tr>
+          <tr data-id="x-dhubri"><td class="nm">ধুবুৰী ঘাট</td><td class="type"><span class="pill" style="--c:#b3261e">সীমান্ত চৌকি</span></td><td data-label="জিলা">ধুবুৰী</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">ধুবুৰী নগৰ বাংলাদেশ সীমাত ব্ৰহ্মপুত্ৰৰ পাৰত অৱস্থিত।</td></tr>
+          <tr data-id="x-gelephu"><td class="nm">গেলেফু পথ</td><td class="type"><span class="pill" style="--c:#b3261e">সীমান্ত চৌকি</span></td><td data-label="জিলা">চিৰাং</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">গেলেফু কোকৰাঝাৰ আৰু চিৰাঙৰ আটাইতকৈ ওচৰৰ ভূটান প্ৰৱেশদ্বাৰ।</td></tr>
+          <tr data-id="x-mankachar"><td class="nm">মানকাচৰ</td><td class="type"><span class="pill" style="--c:#b3261e">সীমান্ত চৌকি</span></td><td data-label="জিলা">—</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">মানকাচৰ অসমৰ আটাইতকৈ পশ্চিমৰ অংশ, বাংলাদেশৰ কাষত।</td></tr>
+          <tr data-id="x-moreh"><td class="nm">মোৰেহ</td><td class="type"><span class="pill" style="--c:#b3261e">সীমান্ত চৌকি</span></td><td data-label="জিলা">—</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">মোৰেহ মণিপুৰত, অসমত নহয় — উত্তৰ-পূবৰ ম্যানমাৰ দুৱাৰ।</td></tr>
+          <tr data-id="x-sutarkandi"><td class="nm">সুতৰকান্দি</td><td class="type"><span class="pill" style="--c:#b3261e">সীমান্ত চৌকি</span></td><td data-label="জিলা">Karimganj</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">সুতৰকান্দি কৰিমগঞ্জ (শ্ৰীভূমি) জিলাত, বাংলাদেশ সীমাত অৱস্থিত।</td></tr>
+          <tr data-id="x-tawang"><td class="nm">তৱাং / মেকমহন ৰেখা</td><td class="type"><span class="pill" style="--c:#b3261e">সীমান্ত চৌকি</span></td><td data-label="জিলা">—</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">মেকমহন ৰেখাই অৰুণাচল প্ৰদেশক চীনৰ পৰা পৃথক কৰে।</td></tr>
+          <tr data-id="x-zokhawthar"><td class="nm">জখৱথাৰ</td><td class="type"><span class="pill" style="--c:#b3261e">সীমান্ত চৌকি</span></td><td data-label="জিলা">—</td><td class="exam-cell" data-label="পৰীক্ষাৰ পইণ্ট">জখৱথাৰ ম্যানমাৰৰ সৈতে মিজোৰামৰ সীমান্ত বাণিজ্য কেন্দ্ৰ।</td></tr></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="axm-faq" id="faq" aria-labelledby="faq-h">
+      <h2 id="faq-h">সঘনাই সোধা প্ৰশ্ন</h2>
+      <details>
+        <summary>অসমত কিমানখন জিলা আছে?</summary>
+        <p>২০২৩ চনৰ পুনৰ্গঠনৰ পিছত অসমত ৩৫ খন জিলা আছে। এই মেপত ৩৫ খন জিলাই দেখুওৱা হৈছে — পশ্চিমে বজালী, বাক্সাৰ পৰা পূবে তিনিচুকীয়া, শিৱসাগৰলৈকে।</p>
+      </details>
+      <details>
+        <summary>মাটিকালিৰ ফালৰ পৰা আটাইতকৈ ডাঙৰ জিলা কোনখন?</summary>
+        <p>কাৰ্বি আংলং (এই তথ্যত প্ৰায় ৭,৩৬৬ বৰ্গ কিমি), তাৰ পিছত ডিমা হাছাও। দুয়োখন ষষ্ঠ অনুসূচীৰ পাহাৰীয়া জিলা।</p>
+      </details>
+      <details>
+        <summary>অসমৰ আটাইতকৈ বেছি জনসংখ্যা থকা জিলা কোনখন?</summary>
+        <p>নগাঁও — ২০১১ চনৰ লোকপিয়ল অনুসৰি প্ৰায় ২৮.২ লাখ লোক, তাৰ পিছত শোণিতপুৰ আৰু কাছাৰ।</p>
+      </details>
+      <details>
+        <summary>অসমৰ সীমাত কোনবোৰ ৰাজ্য আৰু দেশ আছে?</summary>
+        <p>সাতখন ৰাজ্য — অৰুণাচল প্ৰদেশ, নাগালেণ্ড, মণিপুৰ, মিজোৰাম, ত্ৰিপুৰা, মেঘালয় আৰু পশ্চিম বংগ; দুখন দেশ — ভূটান আৰু বাংলাদেশ। শিলিগুৰি কৰিডৰে সমগ্ৰ উত্তৰ-পূবক ভাৰতৰ বাকী অংশৰ সৈতে সংযোগ কৰে।</p>
+      </details>
+      <details>
+        <summary>অসমৰ কোনবোৰ ৰাষ্ট্ৰীয় উদ্যান ইউনেস্ক'ৰ বিশ্ব ঐতিহ্য স্থান?</summary>
+        <p>কাজিৰঙা আৰু মানাহ। অসমত মুঠ সাতখন ৰাষ্ট্ৰীয় উদ্যান আছে: কাজিৰঙা, মানাহ, নামেৰি, ওৰাং, ডিব্ৰু-চৈখোৱা, দেহিং পাটকাই আৰু ৰাইমনা।</p>
+      </details>
+      <details>
+        <summary>অসমৰ জীৱন-ৰেখা বুলি কোনখন নদীক কোৱা হয়?</summary>
+        <p>ব্ৰহ্মপুত্ৰ — সাধিয়াৰ পৰা ধুবুৰীলৈকে সমগ্ৰ উপত্যকাৰ মাজেৰে বৈ যায়। বৰাক উপত্যকাৰ মূল নদী বৰাক, যি সূৰ্মা আৰু কুশিয়াৰাত বিভক্ত হয়।</p>
+      </details>
+      <details>
+        <summary>অসমৰ ৰাজধানী কোনখন জিলাত আছে?</summary>
+        <p>দিছপুৰ — কামৰূপ মহানগৰ জিলাত। অসমৰ আটাইতকৈ ডাঙৰ চহৰ গুৱাহাটীও এই জিলাতে।</p>
+      </details>
+      <details>
+        <summary>এই মেপ কিয় দ্বিভাষিক?</summary>
+        <p>ADRE, APSC আৰু অসম আৰক্ষীৰ প্ৰশ্নপত্ৰ অসমীয়া আৰু ইংৰাজী দুয়োটাতে ছপা হয়, সেয়ে একেখন ঠাই দুটা নামেৰে সোধা হয়। ইয়াত প্ৰতিটো তথ্য দুয়ো ভাষাত দিয়া হৈছে, আৰু ইংৰাজী সংস্কৰণ /map/ ত আছে।</p>
+      </details>
+    </section>
+<section class="axm-sources" id="sources" aria-labelledby="src-h">
+      <h2 id="src-h">উৎস আৰু হালনাগাদ</h2>
+      <ul>
+        <li>জিলাৰ মাটিকালি, জনসংখ্যা আৰু সদৰ: ভাৰতৰ লোকপিয়ল ২০১১ আৰু অসম চৰকাৰৰ জিলা পুনৰ্গঠন অধিসূচনা (২০২৩)।</li>
+        <li>ৰাষ্ট্ৰীয় উদ্যান, অভয়াৰণ্য আৰু জলাশয়: অসম বন বিভাগ আৰু ইউনেস্ক' বিশ্ব ঐতিহ্য কেন্দ্ৰ।</li>
+        <li>সীমা আৰু নদীৰ ৰেখা: OpenStreetMap (ODbL) আৰু Natural Earth।</li>
+        <li>পৰীক্ষাৰ পইণ্ট axomexam সম্পাদনা দলে আগৰ বছৰৰ প্ৰশ্নপত্ৰৰ পৰা লিখিছে; আমাৰ সম্পাদনা নীতি আৰু উৎসৰ তালিকা চাওক।</li>
+      </ul>
+      <p class="axm-meta"><time datetime="2026-12-12">শেষ হালনাগাদ: 2026-12-12</time> · axomexam সম্পাদনা দলে পৰীক্ষা কৰিছে · <a href="/as/editorial-policy/">সম্পাদনা নীতি</a> · <a href="/as/sources/">উৎস</a> · <a href="/as/editorial-team/">সম্পাদনা দল</a></p>
+    </section>
+
+
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark">A</span>
+        <span class="brand-text">axomexam</span>
+        <p id="footer-tagline" class="footer-tagline">Comprehensive Preparation Portal for Assam Competitive Exams</p>
+        <p class="footer-contact">Contact: <a href="mailto:contact@axomexam.in">contact@axomexam.in</a></p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4 data-i18n="footer.exam">Exams</h4>
+          <ul>
+            <li><a href="/previous-year/ssc/">SSC</a></li>
+            <li><a href="/previous-year/railway/">Railway</a></li>
+            <li><a href="/previous-year/assam-police/">Assam Police</a></li>
+            <li><a href="/previous-year/guwahati-hc/">Guwahati High Court</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footer.quick">Quick Links</h4>
+          <ul>
+            <li><a href="/" data-i18n="footer.home">Home</a></li>
+            <li><a href="/previous-year/">Previous Papers</a></li>
+            <li><a href="/editorial-policy/" class="axo-editorial-link">Editorial Policy</a></li>
+            <li><a href="/editorial-team/" class="axo-editorial-link">Editorial Team</a></li>
+            <li><a href="/sources/" class="axo-editorial-link">Official Sources</a></li>
+            <li><a href="/updates/" class="axo-editorial-link">Content Updates</a></li>
+            <li><a href="/exams/" data-i18n="nav.exams">Your Exams</a></li>
+            <li><a href="/submit/" data-i18n="nav.submit">Submit Q&A</a></li>
+            <li><a href="/trending/" data-i18n="footer.trending">Trending Topics</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footer.legal">Legal & Info</h4>
+          <ul>
+            <li><a href="/about/" data-i18n="footer.about">About Us</a></li>
+            <li><a href="/contact/" data-i18n="footer.contact">Contact Us</a></li>
+            <li><a href="/privacy/">Privacy Policy</a></li>
+            <li><a href="/terms/">Terms & Conditions</a></li>
+            <li><a href="/disclaimer/">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <div class="footer-bottom-bar">
+        <span class="fbb-made">Made for Assam Competitive Aspirants</span>
+        <span class="fbb-contact">Contact us : <a href="mailto:contact@axomexam.in">contact@axomexam.in</a></span>
+        <span class="fbb-copy">&copy; 2026 <strong>axomexam.in</strong>. All Rights Reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* The site's own bundle clears the preloader; this keeps the page visible if
+   that bundle is slow or blocked. */
+(function () {
+  function hide() {
+    var p = document.getElementById("preloader");
+    if (p) p.classList.add("done");
+  }
+  window.addEventListener("load", function () { setTimeout(hide, 400); });
+  setTimeout(hide, 3000);
+})();
+</script>
+
+<script src="/map/vendor/leaflet/leaflet.js"></script>
+<script src="/map/vendor/leaflet/leaflet.markercluster.js"></script>
+<script>
+window.addEventListener("error", (e) => console.error("[AxomMap]", e.message, e.filename + ":" + e.lineno));
+window.addEventListener("unhandledrejection", (e) => console.error("[AxomMap]", e.reason));
+</script>
+<script src="/map/js/i18n.js?v=11"></script>
+<script src="/map/js/app.js?v=58"></script>
+<script src="/js/config.js?v=114ec96d" defer></script>
+<script src="/map/js/shell.js?v=3" defer></script>
+</body>
+</html>
