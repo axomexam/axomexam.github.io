@@ -1,0 +1,725 @@
+<!doctype html>
+<html lang="en" data-base="/map/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Assam Map — Districts, Rivers &amp; Borders for ADRE, APSC | axomexam</title>
+<meta name="description" content="Interactive Assam map for competitive exams: all 35 districts, 12 rivers, 7 national parks, 15 sanctuaries, 26 heritage sites and the seven sister states, with facts in English and Assamese.">
+<meta name="theme-color" content="#4f46e5">
+<!-- the site stores the theme choice under this key; reading it before the
+     stylesheets paint keeps a dark-mode visitor from seeing a white flash -->
+<script>try{if(localStorage.getItem("axomexam-theme")==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(e){}</script>
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+
+<!-- Canonical + hreflang, written by scripts/build-page.js from the paths in
+     data/page-copy.json. Change the path there, not here. -->
+<link rel="canonical" href="https://axomexam.in/map/">
+<link rel="alternate" hreflang="en" href="https://axomexam.in/map/">
+<link rel="alternate" hreflang="as" href="https://axomexam.in/as/map/">
+<link rel="alternate" hreflang="x-default" href="https://axomexam.in/map/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="axomexam">
+<meta property="og:url" content="https://axomexam.in/map/">
+<meta property="og:title" content="Assam map for competitive exams: districts, rivers and borders">
+<meta property="og:description" content="Interactive Assam map for competitive exams: all 35 districts, 12 rivers, 7 national parks, 15 sanctuaries, 26 heritage sites and the seven sister states, with facts in English and Assamese.">
+<meta property="og:image" content="https://axomexam.in/map/assets/og-map.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Axom Map showing the districts and rivers of Assam">
+<meta property="og:locale" content="en_IN">
+<meta property="og:locale:alternate" content="as_IN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://axomexam.in/map/assets/og-map.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/map/assets/fonts/assamese.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/style.css?v=8050385b">
+<link rel="stylesheet" href="/map/vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="/map/vendor/leaflet/MarkerCluster.css">
+<link rel="stylesheet" href="/map/vendor/leaflet/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/map/css/styles.css?v=42">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://axomexam.in/map/#webpage",
+      "url": "https://axomexam.in/map/",
+      "name": "Assam Map — Districts, Rivers & Borders for ADRE, APSC | axomexam",
+      "description": "Interactive Assam map for competitive exams: all 35 districts, 12 rivers, 7 national parks, 15 sanctuaries, 26 heritage sites and the seven sister states, with facts in English and Assamese.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://axomexam.in/#website"
+      },
+      "publisher": {
+        "@id": "https://axomexam.in/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://axomexam.in/map/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://axomexam.in/map/#axm-app"
+      },
+      "dateModified": "2026-12-12",
+      "about": {
+        "@type": "Place",
+        "name": "Assam",
+        "containedInPlace": {
+          "@type": "Country",
+          "name": "India"
+        }
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://axomexam.in/map/assets/og-map.png",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://axomexam.in/map/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://axomexam.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Assam map",
+          "item": "https://axomexam.in/map/"
+        }
+      ]
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://axomexam.in/map/#axm-app",
+      "name": "Axom Map",
+      "url": "https://axomexam.in/map/",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "isAccessibleForFree": true,
+      "inLanguage": [
+        "en",
+        "as"
+      ],
+      "publisher": {
+        "@id": "https://axomexam.in/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR"
+      },
+      "featureList": [
+        "How many districts does Assam have?",
+        "Which is the largest district of Assam by area?",
+        "Which district of Assam is the most populous?",
+        "Which states and countries share a border with Assam?",
+        "Which national parks of Assam are UNESCO World Heritage Sites?",
+        "Which river is called the lifeline of Assam?",
+        "What is the capital of Assam and in which district is it?",
+        "Why is this map bilingual?"
+      ]
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://axomexam.in/map/#faqpage",
+  "inLanguage": "en",
+  "isPartOf": {
+    "@id": "https://axomexam.in/map/#webpage"
+  },
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How many districts does Assam have?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Assam has 35 districts after the 2023 reorganisation. All 35 are drawn on this map, from Bajali and Baksa in the west to Tinsukia and Sivasagar in the east."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which is the largest district of Assam by area?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Karbi Anglong is the largest district by area (about 7,366 km² in this dataset), followed by Dima Hasao. Both are hill districts under the sixth schedule."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which district of Assam is the most populous?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nagaon is the most populous district, with about 28.2 lakh people in the 2011 Census, followed by Sonitpur and Cachar."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which states and countries share a border with Assam?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Seven states — Arunachal Pradesh, Nagaland, Manipur, Mizoram, Tripura, Meghalaya and West Bengal — and two countries, Bhutan and Bangladesh. The Siliguri Corridor is the narrow strip that links the whole north-east to the rest of India."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which national parks of Assam are UNESCO World Heritage Sites?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kaziranga National Park and Manas National Park. Assam has seven national parks in all: Kaziranga, Manas, Nameri, Orang, Dibru-Saikhowa, Dehing Patkai and Raimona."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which river is called the lifeline of Assam?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Brahmaputra, which flows across the whole valley from Sadiya to Dhubri. In the Barak Valley the main river is the Barak, which splits into the Surma and the Kushiyara."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the capital of Assam and in which district is it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dispur is the capital, inside Kamrup Metropolitan district. Guwahati, the largest city, is in the same district."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is this map bilingual?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ADRE, APSC and Assam Police papers are printed in both Assamese and English, so the same place is often asked under two names. Every fact here is given in both languages, and the whole page has an Assamese version at /as/map/."
+      }
+    }
+  ]
+}
+</script>
+<!-- Google AdSense: the site runs Auto Ads only, so this page just loads the
+     loader and reserves height for the placements, exactly like every other
+     page. The Assamese twin /as/map/ carries no ad code at all. -->
+<style id="axo-layout-reserve">
+  ins.adsbygoogle:not(.adsbygoogle-noablate):not([data-anchor-status]),
+  .google-auto-placed { min-height: 280px; }
+  @media (min-width: 768px) {
+    ins.adsbygoogle:not(.adsbygoogle-noablate):not([data-anchor-status]),
+    .google-auto-placed { min-height: 250px; }
+  }
+</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4574824794620382" crossorigin="anonymous"></script>
+<!-- Cookie consent (DPDP Act 2023 / GDPR): GA4 and AdSense stay cookieless
+     until the visitor chooses. Logic lives in js/consent.src.js. -->
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"denied",wait_for_update:500});gtag("set","ads_data_redaction",true);gtag("set","url_passthrough",true);</script>
+<script src="/js/consent.js?v=a2766afa" defer></script>
+</head>
+<body class="axm-page">
+<div id="preloader" aria-hidden="true">
+    <div class="loader-logo">axomexam</div>
+    <div class="loader-bar"><span></span></div>
+  </div>
+<header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand" aria-label="axomexam home">
+        <span class="brand-mark">A</span>
+        <span class="brand-text">axomexam.in</span>
+      </a>
+
+      <!-- Master Search + theme toggle (desktop) -->
+      <div class="header-center">
+        <div class="search-wrap" role="search">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+          <input id="master-search" type="search" autocomplete="off" spellcheck="false"
+                 placeholder="Search questions, topics, keywords..." aria-label="Search" />
+          <div id="search-results" class="search-results" hidden></div>
+        </div>
+
+        <!-- Theme toggle (desktop) -->
+        <div class="desktop-lang-toggle" data-lang-switch="1"><span class="lang-link is-active" lang="en">EN</span><a class="lang-link" href="/as/map/" hreflang="as" lang="as" title="অসমীয়াত পঢ়ক">অসমীয়া</a></div>
+        <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg>
+        </button>
+      </div>
+
+      <!-- Hamburger -->
+      <button id="hamburger" class="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Desktop Navigation -->
+    <nav class="main-nav" aria-label="Primary navigation">
+      <div class="container nav-inner">
+        <ul class="nav-list" id="nav-list"><li><a class="nav-link" href="/">Home</a></li><li class="has-drop"><a class="nav-link" href="/category/gk/"><span>General Knowledge</span><span class="caret"></span></a></li><li class="has-drop"><a class="nav-link" href="/category/math/"><span>Mathematics</span><span class="caret"></span></a></li><li class="has-drop"><a class="nav-link" href="/category/science/"><span>General Science</span><span class="caret"></span></a></li><li class="has-drop"><a class="nav-link" href="/category/reasoning/"><span>Reasoning Ability</span><span class="caret"></span></a></li><li><a class="nav-link" href="/mock-test/">Mock Test</a></li><li><a class="nav-link" href="/exams/">Your Exams</a></li><li><a class="nav-link" href="/downloads/">Downloads</a></li><li><a class="nav-link" href="/leaderboard/">Leaderboard</a></li><li><a class="nav-link" href="/map/" aria-current="page">Assam Map</a></li><li class="nav-break" aria-hidden="true"></li><li class="has-drop"><a class="nav-link" href="/category/english/"><span>General English</span><span class="caret"></span></a></li><li class="has-drop"><a class="nav-link" href="/category/computer/"><span>Computer Awareness</span><span class="caret"></span></a></li><li><a class="nav-link" href="/current-affairs/">Current Affairs</a></li><li><a class="nav-link" href="/exam-wise-mock-test/">Exam-wise Mock Test</a></li><li><a class="nav-link" href="/short-notes/">Short Notes</a></li><li><a class="nav-link" href="/previous-year/">Previous Year papers</a></li><li><a class="nav-link" href="/contact/">Contact Us</a></li><li class="has-drop"><a class="nav-link" href="/categories/"><span>More</span><span class="caret"></span></a><div class="dropdown"><div class="has-drop"><a href="/category/articles/"><span>Articles</span><span class="d-caret"></span></a><div class="dropdown"><a href="/category/articles/gk/"><span>General Knowledge</span></a><a href="/category/articles/math/"><span>Mathematics</span></a><a href="/category/articles/science/"><span>General Science</span></a><a href="/category/articles/reasoning/"><span>Reasoning Ability</span></a><a href="/category/articles/english/"><span>General English</span></a><a href="/category/articles/computer/"><span>Computer Awareness</span></a></div></div><a href="/submit/">Submit Q&amp;A</a><a href="/ebooks/">E-Books</a></div></li></ul>
+      </div>
+    </nav>
+
+    <!-- Mobile App Tab Bar (in header, mobile only) -->
+    <nav class="tabbar" id="tabbar" aria-label="App navigation">
+      <a href="/" class="tab-item" data-tab="home">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg>
+        <span data-i18n="tab.home">Home</span>
+      </a>
+      <a href="/mock-test/" class="tab-item" data-tab="mock">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v7.31"/><path d="M14 9.3V2"/><path d="M8.5 2h7"/><path d="M14 9.3a6.5 6.5 0 1 1-4 0"/></svg>
+        <span data-i18n="tab.mock">Mock Test</span>
+      </a>
+      <a href="/categories/" class="tab-item" data-tab="categories">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>
+        <span data-i18n="tab.categories">Practice</span>
+      </a>
+      <a href="/search/" class="tab-item" id="tab-search" data-tab="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+        <span data-i18n="tab.search">Search</span>
+      </a>
+      <button class="tab-item" id="tab-menu" data-tab="menu" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 4h16"/><path d="M4 12h16"/><path d="M4 20h16"/></svg>
+        <span data-i18n="tab.menu">Menu</span>
+      </button>
+    </nav>
+  </header>
+<div id="mobile-menu" class="mobile-menu" hidden>
+    <div class="mobile-menu-head">
+      <span class="brand-mark">A</span>
+      <span class="brand-text">axomexam</span>
+      <button class="theme-toggle m-theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg>
+      </button>
+      <button id="mobile-close" class="m-close" type="button" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+    <ul class="mobile-nav" id="mobile-nav">
+<li><a href="/">Home</a></li>
+        <li><a href="/category/gk/">General Knowledge</a></li>
+        <li><a href="/category/math/">Mathematics</a></li>
+        <li><a href="/category/science/">General Science</a></li>
+        <li><a href="/category/reasoning/">Reasoning Ability</a></li>
+        <li><a href="/mock-test/">Mock Test</a></li>
+        <li><a href="/exams/">Your Exams</a></li>
+        <li><a href="/downloads/">Downloads</a></li>
+        <li><a href="/leaderboard/">Leaderboard</a></li>
+        <li><a href="/category/english/">General English</a></li>
+        <li><a href="/category/computer/">Computer Awareness</a></li>
+        <li><a href="/current-affairs/">Current Affairs</a></li>
+    </ul>
+  </div>
+  <div id="mobile-backdrop" class="mobile-backdrop" hidden></div>
+<main class="container axm-main" id="axm">
+    <nav class="axm-crumbs" aria-label="Breadcrumb">
+      <a href="https://axomexam.in/">Home</a><span aria-hidden="true">›</span><span aria-current="page">Assam map</span>
+    </nav>
+
+    <header class="axm-intro">
+      <h1>Assam map for competitive exams: districts, rivers and borders</h1>
+      <p>Map questions carry easy marks in ADRE 2.0 and 3.0, APSC CCE, Assam Police, SSC and Railway exams — if the district, river and border names are clear. Tap any district, river, park, sanctuary, heritage site, hill or bridge for its facts and the exam point.</p>
+      <p>Switch to Assam &amp; borders for the seven sister states, four neighbouring countries and eight border crossings. Every fact is in the table below too, so you can search and revise without tapping the map.</p>
+    </header>
+
+    <div class="axm-card" id="mapCard">
+
+  <div class="toolbar" aria-label="Layers and search">
+    <div class="toolbar-row">
+      <div class="region-switch" role="group" aria-label="Region">
+        <button data-region="ne" class="is-active">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.6" y="4.4" width="18.8" height="15.2" rx="2.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="3.2 2.4"/><rect x="8.4" y="8.4" width="7.2" height="7.2" rx="1.4" fill="currentColor"/></svg>
+          <span data-t="region.ne">Assam &amp; borders</span>
+        </button>
+        <button data-region="assam">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+          <span data-t="region.assam">Assam only</span>
+        </button>
+      </div>
+
+      <button class="reset-map" id="resetMap" type="button" aria-label="Reset map view" title="Reset map view">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="1.7" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <span data-t="map.reset">Reset map</span>
+      </button>
+
+      <div class="axm-search">
+        <label class="axm-searchbox" for="searchInput">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <input id="searchInput" type="search" autocomplete="off"
+                 placeholder="Search a place, district, river…" data-t-placeholder="search.placeholder">
+          <kbd>/</kbd>
+        </label>
+        <div class="axm-suggest" id="searchResults" role="list" hidden></div>
+      </div>
+    </div>
+
+    <div class="layers" id="layerToggles" role="group" aria-label="Map layers"></div>
+  </div>
+
+<div class="axm-app" id="axm-app">
+
+  <section class="map-wrap" aria-label="Map">
+    <div id="map"></div>
+
+    <noscript>
+      <div class="axm-nojs">
+        <strong>Assam map / অসমৰ মেপ</strong>
+        <span>The interactive map needs JavaScript. Every place and exam point is listed in the table below.</span>
+        <span lang="as">ইণ্টাৰেক্টিভ মেপৰ বাবে জাভাস্ক্ৰিপ্ট প্ৰয়োজন। তলৰ তালিকাত প্ৰতিটো ঠাই আৰু পৰীক্ষাৰ পইণ্ট আছে।</span>
+        <a href="#factsView">Jump to the table / তালিকালৈ যাওক</a>
+      </div>
+    </noscript>
+
+    <div class="map-hint" id="mapHint">
+      <span data-t="map.hint">Tap a district, state or marker to read its facts</span>
+    </div>
+
+    <button class="reset-view" id="resetView" aria-label="Reset map view" title="Reset view">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v4M12 16v4M4 12h4M16 12h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="12" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+    </button>
+
+    <div class="compass" aria-hidden="true" title="North up · east right">
+      <svg viewBox="0 0 64 64">
+        <circle cx="32" cy="32" r="22.5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+        <path d="M32 13 38 33 32 29 26 33Z" fill="#4f46e5"/>
+        <path d="M32 51 26 33 32 37 38 33Z" fill="#cbd5e1"/>
+        <circle cx="32" cy="32" r="2" fill="#4f46e5"/>
+        <text x="32" y="8.5" text-anchor="middle" font-size="10.5" font-weight="800" fill="#4f46e5">N</text>
+        <text x="32" y="62" text-anchor="middle" font-size="10.5" font-weight="800" fill="#94a3b8">S</text>
+        <text x="59" y="36" text-anchor="middle" font-size="10.5" font-weight="800" fill="#94a3b8">E</text>
+        <text x="5" y="36" text-anchor="middle" font-size="10.5" font-weight="800" fill="#94a3b8">W</text>
+      </svg>
+    </div>
+
+    <button class="fs-toggle" id="fsToggle" type="button" aria-pressed="false"
+            aria-label="Full screen" title="Full screen">
+      <svg class="fs-icon-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <svg class="fs-icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9H4m5 0V4M15 9h5m-5 0V4M9 15H4m5 0v5M15 15h5m-5 0v5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="fs-label" id="fsLabel">Exit full screen</span>
+      <span class="fs-label-short" id="fsLabelShort">Exit</span>
+    </button>
+
+    <div class="legend" id="legend" aria-hidden="true"></div>
+
+  </section>
+
+  <aside class="detail" id="detail" aria-label="Place details" hidden>
+    <button class="detail-close" id="detailClose" aria-label="Close">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <div id="detailBody"></div>
+  </aside>
+</div>
+</div>
+
+
+<section class="facts-view" id="factsView" aria-label="All map facts in one table">
+  <div class="facts-shell">
+    <div class="facts-head">
+      <div>
+        <h2>All map facts in one table</h2>
+        <p>142 places — 35 districts, 12 rivers, 7 national parks, 15 sanctuaries and wetlands, 26 heritage sites, 15 cities and towns, 6 hills and ranges, 5 bridges, 3 geography features, 6 sister states, 4 neighbouring countries and 8 border crossings. Search or filter, then tap a row to open it on the map.</p>
+      </div>
+    </div>
+    <div class="facts-tools">
+      <label class="axm-searchbox small" for="factsSearch">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <input id="factsSearch" type="search" placeholder="Search facts…" data-t-placeholder="search.facts">
+      </label>
+      <select id="factsLayer" aria-label="Filter by type"></select>
+    </div>
+    <div class="facts-table-wrap">
+      <table class="facts-table">
+        <thead>
+          <tr>
+            <th>Place</th>
+            <th>Type</th>
+            <th>District</th>
+            <th>Exam point</th>
+          </tr>
+        </thead>
+        <tbody id="factsBody">          <tr data-id="d-bajali"><td class="nm">Bajali</td><td class="type"><span class="pill" style="--c:#b45309">District</span></td><td data-label="District">Bajali</td><td class="exam-cell" data-label="Exam point">Carved out of Barpeta in 2021; one of the smallest districts by area.</td></tr>
+          <tr data-id="d-baksa"><td class="nm">Baksa</td><td class="type"><span class="pill" style="--c:#b45309">District</span></td><td data-label="District">Baksa</td><td class="exam-cell" data-label="Exam point">Part of the Bodoland Territorial Region; Mushalpur is the headquarters.</td></tr>
+          <tr data-id="d-barpeta"><td class="nm">Barpeta</td><td class="type"><span class="pill" style="--c:#b45309">District</span></td><td data-label="District">Barpeta</td><td class="exam-cell" data-label="Exam point">Land of satras; Madhavdeva founded Barpeta Satra here in 1583.</td></tr>
+          <tr data-id="d-biswanath"><td class="nm">Biswanath</td><td class="type"><span class="pill" style="--c:#b45309">District</span></td><td data-label="District">Biswanath</td><td class="exam-cell" data-label="Exam point">Biswanath Ghat on the Brahmaputra is famous for its Shiva temple.</td></tr>
+          <tr data-id="d-bongaigaon"><td class="nm">Bongaigaon</td><td class="type"><span class="pill" style="--c:#b45309">District</span></td><td data-label="District">Bongaigaon</td><td class="exam-cell" data-label="Exam point">Industrial town; home to the Bongaigaon Refinery.</td></tr>
+          <tr data-id="d-cachar"><td class="nm">Cachar</td><td class="type"><span class="pill" style="--c:#b45309">District</span></td><td data-label="District">Cachar</td><td class="exam-cell" data-label="Exam point">Barak Valley district; Silchar is the second largest city of Assam.</td></tr>
+          <tr data-id="d-charaideo"><td class="nm">Charaideo</td><td class="type"><span class="pill" style="--c:#b45309">District</span></td><td data-label="District">Charaideo</td><td class="exam-cell" data-label="Exam point">First Ahom capital (1253); Charaideo Maidams are a UNESCO World Heritage Site.</td></tr>
+          <tr data-id="d-chirang"><td class="nm">Chirang</td><td class="type"><span class="pill" style="--c:#b45309">District</span></td><td data-label="District">Chirang</td><td class="exam-cell" data-label="Exam point">Bodoland Territorial Region district; headquarters at Kajalgaon.</td></tr>
+          <tr data-id="d-darrang"><td class="nm">Darrang</td><td class="type"><span class="pill" style="--c:#b45309">District</span></td><td data-label="District">Darrang</td><td class="exam-cell" data-label="Exam point">Historic district of undivided Assam; headquarters Mangaldai.</td></tr>
+          <tr data-id="d-dhemaji"><td class="nm">Dhemaji</td><td class="type"><span class="pill" style="--c:#b45309">District</span></td><td data-label="District">Dhemaji</td><td class="exam-cell" data-label="Exam point">Flood-prone district; the Subansiri flows through it; Bogibeel bridge links it with Dibrugarh.</td></tr>
+          <tr data-id="d-dhubri"><td class="nm">Dhubri</td><td class="type"><span class="pill" style="--c:#b45309">District</span></td><td data-label="District">Dhubri</td><td class="exam-cell" data-label="Exam point">Westernmost district; the Brahmaputra meets the Gadadhar here; border with Bangladesh.</td></tr>
+          <tr data-id="d-dibrugarh"><td class="nm">Dibrugarh</td><td class="type"><span class="pill" style="--c:#b45309">District</span></td><td data-label="District">Dibrugarh</td><td class="exam-cell" data-label="Exam point">Tea capital of Assam; declared the second capital of Assam in 2024.</td></tr>
+          <tr data-id="d-dima-hasao"><td class="nm">Dima Hasao</td><td class="type"><span class="pill" style="--c:#b45309">District</span></td><td data-label="District">Dima Hasao</td><td class="exam-cell" data-label="Exam point">Hill district; Haflong is Assam's only hill station; least populous district.</td></tr>
+          <tr data-id="d-goalpara"><td class="nm">Goalpara</td><td class="type"><span class="pill" style="--c:#b45309">District</span></td><td data-label="District">Goalpara</td><td class="exam-cell" data-label="Exam point">Sri Surya Pahar, an ancient archaeological site, is here.</td></tr>
+          <tr data-id="d-golaghat"><td class="nm">Golaghat</td><td class="type"><span class="pill" style="--c:#b45309">District</span></td><td data-label="District">Golaghat</td><td class="exam-cell" data-label="Exam point">Kaziranga National Park and the Dhansiri river; tea gardens.</td></tr>
+          <tr data-id="d-hailakandi"><td class="nm">Hailakandi</td><td class="type"><span class="pill" style="--c:#b45309">District</span></td><td data-label="District">Hailakandi</td><td class="exam-cell" data-label="Exam point">Barak Valley district; smallest of the three Barak Valley districts by area.</td></tr>
+          <tr data-id="d-hojai"><td class="nm">Hojai</td><td class="type"><span class="pill" style="--c:#b45309">District</span></td><td data-label="District">Hojai</td><td class="exam-cell" data-label="Exam point">Formed in 2015 from Nagaon; merged back in 2022 and restored in 2023.</td></tr>
+          <tr data-id="d-jorhat"><td class="nm">Jorhat</td><td class="type"><span class="pill" style="--c:#b45309">District</span></td><td data-label="District">Jorhat</td><td class="exam-cell" data-label="Exam point">Cultural capital of Assam; Tocklai Tea Research Institute; gateway to Majuli.</td></tr>
+          <tr data-id="d-kamrup"><td class="nm">Kamrup</td><td class="type"><span class="pill" style="--c:#b45309">District</span></td><td data-label="District">Kamrup</td><td class="exam-cell" data-label="Exam point">Hajo and Madan Kamdev are here; headquarters Amingaon.</td></tr>
+          <tr data-id="d-kamrup-metropolitan"><td class="nm">Kamrup Metropolitan</td><td class="type"><span class="pill" style="--c:#b45309">District</span></td><td data-label="District">Kamrup Metropolitan</td><td class="exam-cell" data-label="Exam point">Contains Guwahati and Dispur, the state capital.</td></tr>
+          <tr data-id="d-karbi-anglong"><td class="nm">Karbi Anglong</td><td class="type"><span class="pill" style="--c:#b45309">District</span></td><td data-label="District">Karbi Anglong</td><td class="exam-cell" data-label="Exam point">Largest district of Assam by area (7,366 km²); headquarters Diphu.</td></tr>
+          <tr data-id="d-kokrajhar"><td class="nm">Kokrajhar</td><td class="type"><span class="pill" style="--c:#b45309">District</span></td><td data-label="District">Kokrajhar</td><td class="exam-cell" data-label="Exam point">Headquarters of the Bodoland Territorial Region; Chakrashila Wildlife Sanctuary.</td></tr>
+          <tr data-id="d-lakhimpur"><td class="nm">Lakhimpur</td><td class="type"><span class="pill" style="--c:#b45309">District</span></td><td data-label="District">Lakhimpur</td><td class="exam-cell" data-label="Exam point">Subansiri river; North Lakhimpur town.</td></tr>
+          <tr data-id="d-majuli"><td class="nm">Majuli</td><td class="type"><span class="pill" style="--c:#b45309">District</span></td><td data-label="District">Majuli</td><td class="exam-cell" data-label="Exam point">World's largest river island; India's first island district (2016).</td></tr>
+          <tr data-id="d-morigaon"><td class="nm">Morigaon</td><td class="type"><span class="pill" style="--c:#b45309">District</span></td><td data-label="District">Morigaon</td><td class="exam-cell" data-label="Exam point">Pobitora Wildlife Sanctuary; Mayong, known for traditional magic.</td></tr>
+          <tr data-id="d-nagaon"><td class="nm">Nagaon</td><td class="type"><span class="pill" style="--c:#b45309">District</span></td><td data-label="District">Nagaon</td><td class="exam-cell" data-label="Exam point">Most populous district of Assam; Kaziranga's Nagaon range.</td></tr>
+          <tr data-id="d-nalbari"><td class="nm">Nalbari</td><td class="type"><span class="pill" style="--c:#b45309">District</span></td><td data-label="District">Nalbari</td><td class="exam-cell" data-label="Exam point">Part of ancient Kamarupa; Nalbari town.</td></tr>
+          <tr data-id="d-sivasagar"><td class="nm">Sivasagar</td><td class="type"><span class="pill" style="--c:#b45309">District</span></td><td data-label="District">Sivasagar</td><td class="exam-cell" data-label="Exam point">Ahom capital (Rangpur); Rang Ghar, Talatal Ghar and Sivadol.</td></tr>
+          <tr data-id="d-sonitpur"><td class="nm">Sonitpur</td><td class="type"><span class="pill" style="--c:#b45309">District</span></td><td data-label="District">Sonitpur</td><td class="exam-cell" data-label="Exam point">Tezpur, the cultural capital; Nameri National Park; Agnigarh.</td></tr>
+          <tr data-id="d-south-salmara-mankachar"><td class="nm">South Salmara-Mankachar</td><td class="type"><span class="pill" style="--c:#b45309">District</span></td><td data-label="District">South Salmara-Mankachar</td><td class="exam-cell" data-label="Exam point">Char (riverine) district; headquarters Hatsingimari; Bangladesh border.</td></tr>
+          <tr data-id="d-sribhumi"><td class="nm">Sribhumi</td><td class="type"><span class="pill" style="--c:#b45309">District</span></td><td data-label="District">Sribhumi</td><td class="exam-cell" data-label="Exam point">Officially Sribhumi (formerly Karimganj); Kushiyara river; borders Bangladesh and Tripura.</td></tr>
+          <tr data-id="d-tamulpur"><td class="nm">Tamulpur</td><td class="type"><span class="pill" style="--c:#b45309">District</span></td><td data-label="District">Tamulpur</td><td class="exam-cell" data-label="Exam point">Newest district (2022), carved out of Baksa.</td></tr>
+          <tr data-id="d-tinsukia"><td class="nm">Tinsukia</td><td class="type"><span class="pill" style="--c:#b45309">District</span></td><td data-label="District">Tinsukia</td><td class="exam-cell" data-label="Exam point">Easternmost district; Dibru-Saikhowa National Park; Digboi oil refinery.</td></tr>
+          <tr data-id="d-udalguri"><td class="nm">Udalguri</td><td class="type"><span class="pill" style="--c:#b45309">District</span></td><td data-label="District">Udalguri</td><td class="exam-cell" data-label="Exam point">Bodoland Territorial Region district; Bhairabkunda; border with Bhutan.</td></tr>
+          <tr data-id="d-west-karbi-anglong"><td class="nm">West Karbi Anglong</td><td class="type"><span class="pill" style="--c:#b45309">District</span></td><td data-label="District">West Karbi Anglong</td><td class="exam-cell" data-label="Exam point">Formed in 2016; headquarters Hamren.</td></tr>
+          <tr data-id="r-barak"><td class="nm">Barak</td><td class="type"><span class="pill" style="--c:#0369a1">River</span></td><td data-label="District">Hailakandi</td><td class="exam-cell" data-label="Exam point">The Barak Valley is named after this river; National Waterway 16.</td></tr>
+          <tr data-id="r-brahmaputra"><td class="nm">Brahmaputra</td><td class="type"><span class="pill" style="--c:#0369a1">River</span></td><td data-label="District">Marigaon</td><td class="exam-cell" data-label="Exam point">Largest river of Assam; narrowest at Guwahati, about 1 km wide.</td></tr>
+          <tr data-id="r-burhi-dihing"><td class="nm">Burhi Dihing</td><td class="type"><span class="pill" style="--c:#0369a1">River</span></td><td data-label="District">Dibrugarh</td><td class="exam-cell" data-label="Exam point">Largest tributary of the Brahmaputra in Upper Assam.</td></tr>
+          <tr data-id="r-dhansiri"><td class="nm">Dhansiri</td><td class="type"><span class="pill" style="--c:#0369a1">River</span></td><td data-label="District">Karbi Anglong</td><td class="exam-cell" data-label="Exam point">Dhansirimukh is where the Dhansiri meets the Brahmaputra.</td></tr>
+          <tr data-id="r-dihang-siang"><td class="nm">Dihang (Siang)</td><td class="type"><span class="pill" style="--c:#0369a1">River</span></td><td data-label="District">—</td><td class="exam-cell" data-label="Exam point">Brahmaputra = Dihang + Lohit + Dibang at Sadiya.</td></tr>
+          <tr data-id="r-jia-bharali"><td class="nm">Jia Bharali</td><td class="type"><span class="pill" style="--c:#0369a1">River</span></td><td data-label="District">Sonitpur</td><td class="exam-cell" data-label="Exam point">Jia Bharali is the lifeline of Nameri National Park.</td></tr>
+          <tr data-id="r-kopili"><td class="nm">Kopili</td><td class="type"><span class="pill" style="--c:#0369a1">River</span></td><td data-label="District">West Karbi Anglong</td><td class="exam-cell" data-label="Exam point">Kopili comes from Meghalaya and meets the Brahmaputra in Kamrup.</td></tr>
+          <tr data-id="r-kushiyara"><td class="nm">Kushiyara</td><td class="type"><span class="pill" style="--c:#0369a1">River</span></td><td data-label="District">—</td><td class="exam-cell" data-label="Exam point">Kushiyara flows along the Karimganj (Sribhumi) border.</td></tr>
+          <tr data-id="r-lohit"><td class="nm">Lohit</td><td class="type"><span class="pill" style="--c:#0369a1">River</span></td><td data-label="District">—</td><td class="exam-cell" data-label="Exam point">Lohit joins the Brahmaputra at Sadiya.</td></tr>
+          <tr data-id="r-manas"><td class="nm">Manas</td><td class="type"><span class="pill" style="--c:#0369a1">River</span></td><td data-label="District">Baksa</td><td class="exam-cell" data-label="Exam point">Manas is a trans-boundary river shared with Bhutan.</td></tr>
+          <tr data-id="r-sankosh"><td class="nm">Sankosh</td><td class="type"><span class="pill" style="--c:#0369a1">River</span></td><td data-label="District">Kokrajhar</td><td class="exam-cell" data-label="Exam point">Sankosh marks part of Assam's boundary with West Bengal.</td></tr>
+          <tr data-id="r-subansiri"><td class="nm">Subansiri</td><td class="type"><span class="pill" style="--c:#0369a1">River</span></td><td data-label="District">Lakhimpur</td><td class="exam-cell" data-label="Exam point">Largest tributary of the Brahmaputra.</td></tr>
+          <tr data-id="p-dehing-patkai"><td class="nm">Dehing Patkai</td><td class="type"><span class="pill" style="--c:#15803d">National park</span></td><td data-label="District">Tinsukia</td><td class="exam-cell" data-label="Exam point">Dehing Patkai is called the Amazon of the East.</td></tr>
+          <tr data-id="p-dibru-saikhowa"><td class="nm">Dibru-Saikhowa</td><td class="type"><span class="pill" style="--c:#15803d">National park</span></td><td data-label="District">Tinsukia</td><td class="exam-cell" data-label="Exam point">Dibru-Saikhowa is known for its feral horses.</td></tr>
+          <tr data-id="p-kaziranga"><td class="nm">Kaziranga</td><td class="type"><span class="pill" style="--c:#15803d">National park</span></td><td data-label="District">Golaghat</td><td class="exam-cell" data-label="Exam point">Two-thirds of the world's one-horned rhinos live in Kaziranga.</td></tr>
+          <tr data-id="p-manas"><td class="nm">Manas</td><td class="type"><span class="pill" style="--c:#15803d">National park</span></td><td data-label="District">Baksa</td><td class="exam-cell" data-label="Exam point">Only known wild population of the pygmy hog lives in Manas.</td></tr>
+          <tr data-id="p-nameri"><td class="nm">Nameri</td><td class="type"><span class="pill" style="--c:#15803d">National park</span></td><td data-label="District">Sonitpur</td><td class="exam-cell" data-label="Exam point">Nameri is Assam's second tiger reserve.</td></tr>
+          <tr data-id="p-orang"><td class="nm">Orang</td><td class="type"><span class="pill" style="--c:#15803d">National park</span></td><td data-label="District">Sonitpur</td><td class="exam-cell" data-label="Exam point">Orang is called Mini Kaziranga for its rhino population.</td></tr>
+          <tr data-id="p-raimona"><td class="nm">Raimona</td><td class="type"><span class="pill" style="--c:#15803d">National park</span></td><td data-label="District">Kokrajhar</td><td class="exam-cell" data-label="Exam point">Raimona became Assam's 7th national park in 2021.</td></tr>
+          <tr data-id="s-amchang"><td class="nm">Amchang</td><td class="type"><span class="pill" style="--c:#4d7c0f">Sanctuary / wetland</span></td><td data-label="District">Kamrup Metropolitan</td><td class="exam-cell" data-label="Exam point">Amchang is Guwahati's own wildlife sanctuary.</td></tr>
+          <tr data-id="s-bornadi"><td class="nm">Bornadi</td><td class="type"><span class="pill" style="--c:#4d7c0f">Sanctuary / wetland</span></td><td data-label="District">Udalguri</td><td class="exam-cell" data-label="Exam point">Bornadi is known for the hispid hare.</td></tr>
+          <tr data-id="s-bura-chapori"><td class="nm">Bura Chapori</td><td class="type"><span class="pill" style="--c:#4d7c0f">Sanctuary / wetland</span></td><td data-label="District">Sonitpur</td><td class="exam-cell" data-label="Exam point">Bura Chapori is a grassland sanctuary on the Brahmaputra.</td></tr>
+          <tr data-id="s-chakrashila"><td class="nm">Chakrashila</td><td class="type"><span class="pill" style="--c:#4d7c0f">Sanctuary / wetland</span></td><td data-label="District">Kokrajhar</td><td class="exam-cell" data-label="Exam point">Chakrashila is known for the golden langur.</td></tr>
+          <tr data-id="s-chandubi-lake"><td class="nm">Chandubi Lake</td><td class="type"><span class="pill" style="--c:#4d7c0f">Sanctuary / wetland</span></td><td data-label="District">Kamrup</td><td class="exam-cell" data-label="Exam point">Chandubi was formed by the Great Assam Earthquake of 1897.</td></tr>
+          <tr data-id="s-deepor-beel"><td class="nm">Deepor Beel</td><td class="type"><span class="pill" style="--c:#4d7c0f">Sanctuary / wetland</span></td><td data-label="District">Kamrup Metropolitan</td><td class="exam-cell" data-label="Exam point">Deepor Beel is Assam's Ramsar wetland in Guwahati.</td></tr>
+          <tr data-id="s-garampani"><td class="nm">Garampani</td><td class="type"><span class="pill" style="--c:#4d7c0f">Sanctuary / wetland</span></td><td data-label="District">Karbi Anglong</td><td class="exam-cell" data-label="Exam point">Garampani means 'hot water' - it has hot springs.</td></tr>
+          <tr data-id="s-hollongapar-gibbon"><td class="nm">Hollongapar Gibbon</td><td class="type"><span class="pill" style="--c:#4d7c0f">Sanctuary / wetland</span></td><td data-label="District">Jorhat</td><td class="exam-cell" data-label="Exam point">Hollongapar is the home of the hoolock gibbon.</td></tr>
+          <tr data-id="s-laokhowa"><td class="nm">Laokhowa</td><td class="type"><span class="pill" style="--c:#4d7c0f">Sanctuary / wetland</span></td><td data-label="District">Nagaon</td><td class="exam-cell" data-label="Exam point">Laokhowa lies on the Brahmaputra floodplain in Nagaon.</td></tr>
+          <tr data-id="s-maguri-motapung"><td class="nm">Maguri-Motapung</td><td class="type"><span class="pill" style="--c:#4d7c0f">Sanctuary / wetland</span></td><td data-label="District">Tinsukia</td><td class="exam-cell" data-label="Exam point">Maguri-Motapung is a famous birding wetland in Tinsukia.</td></tr>
+          <tr data-id="s-nambor"><td class="nm">Nambor</td><td class="type"><span class="pill" style="--c:#4d7c0f">Sanctuary / wetland</span></td><td data-label="District">Golaghat</td><td class="exam-cell" data-label="Exam point">Nambor is an elephant corridor.</td></tr>
+          <tr data-id="s-panidihing"><td class="nm">Panidihing</td><td class="type"><span class="pill" style="--c:#4d7c0f">Sanctuary / wetland</span></td><td data-label="District">Sivasagar</td><td class="exam-cell" data-label="Exam point">Panidihing is famous as a bird sanctuary.</td></tr>
+          <tr data-id="s-pobitora"><td class="nm">Pobitora</td><td class="type"><span class="pill" style="--c:#4d7c0f">Sanctuary / wetland</span></td><td data-label="District">Marigaon</td><td class="exam-cell" data-label="Exam point">Pobitora has the world's highest rhino density.</td></tr>
+          <tr data-id="s-son-beel"><td class="nm">Son Beel</td><td class="type"><span class="pill" style="--c:#4d7c0f">Sanctuary / wetland</span></td><td data-label="District">Karimganj</td><td class="exam-cell" data-label="Exam point">Son Beel is the largest wetland of the Barak Valley.</td></tr>
+          <tr data-id="s-sonai-rupai"><td class="nm">Sonai Rupai</td><td class="type"><span class="pill" style="--c:#4d7c0f">Sanctuary / wetland</span></td><td data-label="District">Sonitpur</td><td class="exam-cell" data-label="Exam point">Sonai Rupai is part of the Nameri Tiger Reserve.</td></tr>
+          <tr data-id="h-agnigarh"><td class="nm">Agnigarh</td><td class="type"><span class="pill" style="--c:#9d174d">Heritage site</span></td><td data-label="District">Sonitpur</td><td class="exam-cell" data-label="Exam point">Agnigarh means 'fort of fire'.</td></tr>
+          <tr data-id="h-auniati-satra"><td class="nm">Auniati Satra</td><td class="type"><span class="pill" style="--c:#9d174d">Heritage site</span></td><td data-label="District">Majuli</td><td class="exam-cell" data-label="Exam point">Auniati is a major satra of Majuli.</td></tr>
+          <tr data-id="h-barpeta-satra"><td class="nm">Barpeta Satra</td><td class="type"><span class="pill" style="--c:#9d174d">Heritage site</span></td><td data-label="District">Barpeta</td><td class="exam-cell" data-label="Exam point">Barpeta Satra was founded by Madhavdeva.</td></tr>
+          <tr data-id="h-basistha-temple"><td class="nm">Basistha Temple</td><td class="type"><span class="pill" style="--c:#9d174d">Heritage site</span></td><td data-label="District">—</td><td class="exam-cell" data-label="Exam point">Basistha is linked to sage Vasishtha.</td></tr>
+          <tr data-id="h-bhairabi-temple"><td class="nm">Bhairabi Temple</td><td class="type"><span class="pill" style="--c:#9d174d">Heritage site</span></td><td data-label="District">Sonitpur</td><td class="exam-cell" data-label="Exam point">Bhairabi is known as the sister temple of Kamakhya.</td></tr>
+          <tr data-id="h-charaideo-maidam"><td class="nm">Charaideo Maidam</td><td class="type"><span class="pill" style="--c:#9d174d">Heritage site</span></td><td data-label="District">Charaideo</td><td class="exam-cell" data-label="Exam point">Charaideo Maidams became a UNESCO World Heritage Site in 2023.</td></tr>
+          <tr data-id="h-da-parbatia"><td class="nm">Da Parbatia</td><td class="type"><span class="pill" style="--c:#9d174d">Heritage site</span></td><td data-label="District">Sonitpur</td><td class="exam-cell" data-label="Exam point">Da Parbatia is the oldest temple site of Assam.</td></tr>
+          <tr data-id="h-dhekiakhowa-bornamghar"><td class="nm">Dhekiakhowa Bornamghar</td><td class="type"><span class="pill" style="--c:#9d174d">Heritage site</span></td><td data-label="District">Sonitpur</td><td class="exam-cell" data-label="Exam point">Dhekiakhowa's lamp has burned for nearly 500 years.</td></tr>
+          <tr data-id="h-digboi"><td class="nm">Digboi</td><td class="type"><span class="pill" style="--c:#9d174d">Heritage site</span></td><td data-label="District">Tinsukia</td><td class="exam-cell" data-label="Exam point">Digboi has Asia's oldest oil refinery (1901).</td></tr>
+          <tr data-id="h-haflong"><td class="nm">Haflong</td><td class="type"><span class="pill" style="--c:#9d174d">Heritage site</span></td><td data-label="District">Dima Hasao</td><td class="exam-cell" data-label="Exam point">Haflong is Assam's only hill station.</td></tr>
+          <tr data-id="h-hajo"><td class="nm">Hajo</td><td class="type"><span class="pill" style="--c:#9d174d">Heritage site</span></td><td data-label="District">Kamrup</td><td class="exam-cell" data-label="Exam point">Hajo is a rare place of pilgrimage for three religions.</td></tr>
+          <tr data-id="h-jatinga"><td class="nm">Jatinga</td><td class="type"><span class="pill" style="--c:#9d174d">Heritage site</span></td><td data-label="District">Cachar</td><td class="exam-cell" data-label="Exam point">Jatinga is known for its mysterious bird phenomenon.</td></tr>
+          <tr data-id="h-kamakhya-temple"><td class="nm">Kamakhya Temple</td><td class="type"><span class="pill" style="--c:#9d174d">Heritage site</span></td><td data-label="District">Kamrup Metropolitan</td><td class="exam-cell" data-label="Exam point">Kamakhya is the most famous Shakti Peetha of Assam.</td></tr>
+          <tr data-id="h-kareng-ghar"><td class="nm">Kareng Ghar</td><td class="type"><span class="pill" style="--c:#9d174d">Heritage site</span></td><td data-label="District">Charaideo</td><td class="exam-cell" data-label="Exam point">Kareng Ghar was the royal palace at Garhgaon.</td></tr>
+          <tr data-id="h-madan-kamdev"><td class="nm">Madan Kamdev</td><td class="type"><span class="pill" style="--c:#9d174d">Heritage site</span></td><td data-label="District">Kamrup Metropolitan</td><td class="exam-cell" data-label="Exam point">Madan Kamdev is called the Khajuraho of Assam.</td></tr>
+          <tr data-id="h-mayong"><td class="nm">Mayong</td><td class="type"><span class="pill" style="--c:#9d174d">Heritage site</span></td><td data-label="District">Marigaon</td><td class="exam-cell" data-label="Exam point">Mayong is famous for its traditional magic.</td></tr>
+          <tr data-id="h-negheriting-shiva-doul"><td class="nm">Negheriting Shiva Doul</td><td class="type"><span class="pill" style="--c:#9d174d">Heritage site</span></td><td data-label="District">Golaghat</td><td class="exam-cell" data-label="Exam point">Negheriting is an ancient Shiva temple at Dergaon.</td></tr>
+          <tr data-id="h-rang-ghar"><td class="nm">Rang Ghar</td><td class="type"><span class="pill" style="--c:#9d174d">Heritage site</span></td><td data-label="District">Sivasagar</td><td class="exam-cell" data-label="Exam point">Rang Ghar is Asia's oldest surviving amphitheatre.</td></tr>
+          <tr data-id="h-sadiya"><td class="nm">Sadiya</td><td class="type"><span class="pill" style="--c:#9d174d">Heritage site</span></td><td data-label="District">Tinsukia</td><td class="exam-cell" data-label="Exam point">Sadiya is where the Brahmaputra enters Assam.</td></tr>
+          <tr data-id="h-saraighat"><td class="nm">Saraighat</td><td class="type"><span class="pill" style="--c:#9d174d">Heritage site</span></td><td data-label="District">Kamrup Metropolitan</td><td class="exam-cell" data-label="Exam point">The 1671 Battle of Saraighat was won by Lachit Borphukan.</td></tr>
+          <tr data-id="h-sivasagar-sivadol"><td class="nm">Sivasagar Sivadol</td><td class="type"><span class="pill" style="--c:#9d174d">Heritage site</span></td><td data-label="District">Sivasagar</td><td class="exam-cell" data-label="Exam point">Sivadol is the tallest Shiva temple of Assam.</td></tr>
+          <tr data-id="h-sri-surya-pahar"><td class="nm">Sri Surya Pahar</td><td class="type"><span class="pill" style="--c:#9d174d">Heritage site</span></td><td data-label="District">Goalpara</td><td class="exam-cell" data-label="Exam point">Sri Surya Pahar shows Hindu, Buddhist and Jain heritage together.</td></tr>
+          <tr data-id="h-sualkuchi"><td class="nm">Sualkuchi</td><td class="type"><span class="pill" style="--c:#9d174d">Heritage site</span></td><td data-label="District">Kamrup</td><td class="exam-cell" data-label="Exam point">Sualkuchi is the silk village of Assam.</td></tr>
+          <tr data-id="h-talatal-ghar"><td class="nm">Talatal Ghar</td><td class="type"><span class="pill" style="--c:#9d174d">Heritage site</span></td><td data-label="District">Sivasagar</td><td class="exam-cell" data-label="Exam point">Talatal Ghar is the largest Ahom monument.</td></tr>
+          <tr data-id="h-umananda-temple"><td class="nm">Umananda Temple</td><td class="type"><span class="pill" style="--c:#9d174d">Heritage site</span></td><td data-label="District">Kamrup Metropolitan</td><td class="exam-cell" data-label="Exam point">Umananda is on the smallest inhabited river island in the world.</td></tr>
+          <tr data-id="h-umrangso"><td class="nm">Umrangso</td><td class="type"><span class="pill" style="--c:#9d174d">Heritage site</span></td><td data-label="District">Dima Hasao</td><td class="exam-cell" data-label="Exam point">Umrangso is home to a major hydel project.</td></tr>
+          <tr data-id="c-bongaigaon"><td class="nm">Bongaigaon</td><td class="type"><span class="pill" style="--c:#334155">City / town</span></td><td data-label="District">Bongaigaon</td><td class="exam-cell" data-label="Exam point">Bongaigaon is an oil refinery town.</td></tr>
+          <tr data-id="c-dhubri"><td class="nm">Dhubri</td><td class="type"><span class="pill" style="--c:#334155">City / town</span></td><td data-label="District">Dhubri</td><td class="exam-cell" data-label="Exam point">Dhubri is at the western edge of Assam.</td></tr>
+          <tr data-id="c-dibrugarh"><td class="nm">Dibrugarh</td><td class="type"><span class="pill" style="--c:#334155">City / town</span></td><td data-label="District">Dibrugarh</td><td class="exam-cell" data-label="Exam point">Dibrugarh is the tea capital and second capital of Assam.</td></tr>
+          <tr data-id="c-diphu"><td class="nm">Diphu</td><td class="type"><span class="pill" style="--c:#334155">City / town</span></td><td data-label="District">Karbi Anglong</td><td class="exam-cell" data-label="Exam point">Diphu is the HQ of Assam's largest district.</td></tr>
+          <tr data-id="c-dispur"><td class="nm">Dispur</td><td class="type"><span class="pill" style="--c:#334155">City / town</span></td><td data-label="District">Kamrup Metropolitan</td><td class="exam-cell" data-label="Exam point">Dispur became the capital of Assam in 1973.</td></tr>
+          <tr data-id="c-goalpara"><td class="nm">Goalpara</td><td class="type"><span class="pill" style="--c:#334155">City / town</span></td><td data-label="District">Goalpara</td><td class="exam-cell" data-label="Exam point">Goalpara is close to Sri Surya Pahar.</td></tr>
+          <tr data-id="c-guwahati"><td class="nm">Guwahati</td><td class="type"><span class="pill" style="--c:#334155">City / town</span></td><td data-label="District">Kamrup Metropolitan</td><td class="exam-cell" data-label="Exam point">Guwahati is the largest city of North-East India.</td></tr>
+          <tr data-id="c-jorhat"><td class="nm">Jorhat</td><td class="type"><span class="pill" style="--c:#334155">City / town</span></td><td data-label="District">Jorhat</td><td class="exam-cell" data-label="Exam point">Jorhat is the gateway to Majuli.</td></tr>
+          <tr data-id="c-karimganj"><td class="nm">Karimganj</td><td class="type"><span class="pill" style="--c:#334155">City / town</span></td><td data-label="District">Karimganj</td><td class="exam-cell" data-label="Exam point">Karimganj town is the HQ of Sribhumi district.</td></tr>
+          <tr data-id="c-nagaon"><td class="nm">Nagaon</td><td class="type"><span class="pill" style="--c:#334155">City / town</span></td><td data-label="District">Nagaon</td><td class="exam-cell" data-label="Exam point">Nagaon district is the most populous in Assam.</td></tr>
+          <tr data-id="c-north-lakhimpur"><td class="nm">North Lakhimpur</td><td class="type"><span class="pill" style="--c:#334155">City / town</span></td><td data-label="District">Lakhimpur</td><td class="exam-cell" data-label="Exam point">North Lakhimpur is the HQ of Lakhimpur district.</td></tr>
+          <tr data-id="c-silchar"><td class="nm">Silchar</td><td class="type"><span class="pill" style="--c:#334155">City / town</span></td><td data-label="District">Cachar</td><td class="exam-cell" data-label="Exam point">Silchar is the biggest city of the Barak Valley.</td></tr>
+          <tr data-id="c-sivasagar"><td class="nm">Sivasagar</td><td class="type"><span class="pill" style="--c:#334155">City / town</span></td><td data-label="District">Sivasagar</td><td class="exam-cell" data-label="Exam point">Sivasagar preserves the Ahom royal monuments.</td></tr>
+          <tr data-id="c-tezpur"><td class="nm">Tezpur</td><td class="type"><span class="pill" style="--c:#334155">City / town</span></td><td data-label="District">Sonitpur</td><td class="exam-cell" data-label="Exam point">Tezpur is called the City of Eternal Romance.</td></tr>
+          <tr data-id="c-tinsukia"><td class="nm">Tinsukia</td><td class="type"><span class="pill" style="--c:#334155">City / town</span></td><td data-label="District">Tinsukia</td><td class="exam-cell" data-label="Exam point">Tinsukia is the easternmost major town of Assam.</td></tr>
+          <tr data-id="g-barail-range"><td class="nm">Barail Range</td><td class="type"><span class="pill" style="--c:#7c2d12">Hill / range</span></td><td data-label="District">Dima Hasao</td><td class="exam-cell" data-label="Exam point">Barail is the highest range in Assam.</td></tr>
+          <tr data-id="g-himalayan-foothills"><td class="nm">Himalayan Foothills</td><td class="type"><span class="pill" style="--c:#7c2d12">Hill / range</span></td><td data-label="District">—</td><td class="exam-cell" data-label="Exam point">The Himalayas form the northern wall of the Assam valley.</td></tr>
+          <tr data-id="g-karbi-anglong-plateau"><td class="nm">Karbi Anglong Plateau</td><td class="type"><span class="pill" style="--c:#7c2d12">Hill / range</span></td><td data-label="District">Karbi Anglong</td><td class="exam-cell" data-label="Exam point">Karbi Anglong plateau is an extension of the Meghalaya plateau.</td></tr>
+          <tr data-id="g-meghalaya-plateau"><td class="nm">Meghalaya Plateau</td><td class="type"><span class="pill" style="--c:#7c2d12">Hill / range</span></td><td data-label="District">—</td><td class="exam-cell" data-label="Exam point">At Guwahati the Brahmaputra cuts through the Meghalaya plateau.</td></tr>
+          <tr data-id="g-naga-hills"><td class="nm">Naga Hills</td><td class="type"><span class="pill" style="--c:#7c2d12">Hill / range</span></td><td data-label="District">—</td><td class="exam-cell" data-label="Exam point">The Naga Hills separate Assam from Nagaland.</td></tr>
+          <tr data-id="g-nilachal-hill"><td class="nm">Nilachal Hill</td><td class="type"><span class="pill" style="--c:#7c2d12">Hill / range</span></td><td data-label="District">Kamrup Metropolitan</td><td class="exam-cell" data-label="Exam point">Nilachal means 'blue hill'.</td></tr>
+          <tr data-id="b-bogibeel-bridge"><td class="nm">Bogibeel Bridge</td><td class="type"><span class="pill" style="--c:#0f766e">Bridge</span></td><td data-label="District">Dibrugarh</td><td class="exam-cell" data-label="Exam point">Bogibeel is India's longest rail-cum-road bridge.</td></tr>
+          <tr data-id="b-dhola-sadiya-bridge"><td class="nm">Dhola-Sadiya Bridge</td><td class="type"><span class="pill" style="--c:#0f766e">Bridge</span></td><td data-label="District">Dhemaji</td><td class="exam-cell" data-label="Exam point">Dhola-Sadiya is India's longest river bridge.</td></tr>
+          <tr data-id="b-kolia-bhomora-setu"><td class="nm">Kolia Bhomora Setu</td><td class="type"><span class="pill" style="--c:#0f766e">Bridge</span></td><td data-label="District">Sonitpur</td><td class="exam-cell" data-label="Exam point">Kolia Bhomora Setu links Tezpur and Kaliabor.</td></tr>
+          <tr data-id="b-naranarayan-setu"><td class="nm">Naranarayan Setu</td><td class="type"><span class="pill" style="--c:#0f766e">Bridge</span></td><td data-label="District">Bongaigaon</td><td class="exam-cell" data-label="Exam point">Naranarayan Setu is a double-deck bridge at Jogighopa.</td></tr>
+          <tr data-id="b-saraighat-bridge"><td class="nm">Saraighat Bridge</td><td class="type"><span class="pill" style="--c:#0f766e">Bridge</span></td><td data-label="District">Kamrup Metropolitan</td><td class="exam-cell" data-label="Exam point">Saraighat was the first rail-cum-road bridge in Assam.</td></tr>
+          <tr data-id="x-bangladesh-border"><td class="nm">Bangladesh Border</td><td class="type"><span class="pill" style="--c:#6d28d9">Border / passage</span></td><td data-label="District">—</td><td class="exam-cell" data-label="Exam point">Assam borders Bangladesh in the west and south-west.</td></tr>
+          <tr data-id="x-bhutan-border"><td class="nm">Bhutan Border</td><td class="type"><span class="pill" style="--c:#6d28d9">Border / passage</span></td><td data-label="District">Tamulpur</td><td class="exam-cell" data-label="Exam point">Assam borders Bhutan in the north-west.</td></tr>
+          <tr data-id="x-siliguri-corridor"><td class="nm">Siliguri Corridor</td><td class="type"><span class="pill" style="--c:#6d28d9">Border / passage</span></td><td data-label="District">—</td><td class="exam-cell" data-label="Exam point">Siliguri Corridor is called the Chicken's Neck.</td></tr>
+          <tr data-id="n-arunachal-pradesh"><td class="nm">Arunachal Pradesh</td><td class="type"><span class="pill" style="--c:#2f6f4f">State</span></td><td data-label="District">—</td><td class="exam-cell" data-label="Exam point">The McMahon Line separates Arunachal Pradesh from China.</td></tr>
+          <tr data-id="n-manipur"><td class="nm">Manipur</td><td class="type"><span class="pill" style="--c:#2f6f4f">State</span></td><td data-label="District">—</td><td class="exam-cell" data-label="Exam point">Keibul Lamjao, the world's only floating national park, is on Loktak.</td></tr>
+          <tr data-id="n-meghalaya"><td class="nm">Meghalaya</td><td class="type"><span class="pill" style="--c:#2f6f4f">State</span></td><td data-label="District">—</td><td class="exam-cell" data-label="Exam point">Shillong is called the Scotland of the East.</td></tr>
+          <tr data-id="n-mizoram"><td class="nm">Mizoram</td><td class="type"><span class="pill" style="--c:#2f6f4f">State</span></td><td data-label="District">—</td><td class="exam-cell" data-label="Exam point">Mizoram has the highest literacy rate in India (91.3%, 2011).</td></tr>
+          <tr data-id="n-nagaland"><td class="nm">Nagaland</td><td class="type"><span class="pill" style="--c:#2f6f4f">State</span></td><td data-label="District">—</td><td class="exam-cell" data-label="Exam point">The Hornbill Festival is held at Kisama near Kohima in December.</td></tr>
+          <tr data-id="n-tripura"><td class="nm">Tripura</td><td class="type"><span class="pill" style="--c:#2f6f4f">State</span></td><td data-label="District">—</td><td class="exam-cell" data-label="Exam point">Tripura is surrounded by Bangladesh on three sides.</td></tr>
+          <tr data-id="c-bangladesh"><td class="nm">Bangladesh</td><td class="type"><span class="pill" style="--c:#7c5a3a">Country</span></td><td data-label="District">—</td><td class="exam-cell" data-label="Exam point">India's longest international border is with Bangladesh.</td></tr>
+          <tr data-id="c-bhutan"><td class="nm">Bhutan</td><td class="type"><span class="pill" style="--c:#7c5a3a">Country</span></td><td data-label="District">—</td><td class="exam-cell" data-label="Exam point">The Siliguri Corridor runs along the Bhutan border.</td></tr>
+          <tr data-id="c-china"><td class="nm">China (Tibet)</td><td class="type"><span class="pill" style="--c:#7c5a3a">Country</span></td><td data-label="District">—</td><td class="exam-cell" data-label="Exam point">Tawang and the McMahon Line are on the China border.</td></tr>
+          <tr data-id="c-myanmar"><td class="nm">Myanmar</td><td class="type"><span class="pill" style="--c:#7c5a3a">Country</span></td><td data-label="District">—</td><td class="exam-cell" data-label="Exam point">Myanmar is the only country bordering four North-East states.</td></tr>
+          <tr data-id="x-darranga"><td class="nm">Darranga</td><td class="type"><span class="pill" style="--c:#b3261e">Border crossing</span></td><td data-label="District">—</td><td class="exam-cell" data-label="Exam point">Darranga–Samdrup Jongkhar is the busiest Assam–Bhutan crossing.</td></tr>
+          <tr data-id="x-dhubri"><td class="nm">Dhubri ghat</td><td class="type"><span class="pill" style="--c:#b3261e">Border crossing</span></td><td data-label="District">Dhubri</td><td class="exam-cell" data-label="Exam point">Dhubri town stands on the bank of the Brahmaputra at the Bangladesh border.</td></tr>
+          <tr data-id="x-gelephu"><td class="nm">Gelephu road</td><td class="type"><span class="pill" style="--c:#b3261e">Border crossing</span></td><td data-label="District">Chirang</td><td class="exam-cell" data-label="Exam point">Gelephu is the Bhutan entry point nearest Kokrajhar and Chirang.</td></tr>
+          <tr data-id="x-mankachar"><td class="nm">Mankachar</td><td class="type"><span class="pill" style="--c:#b3261e">Border crossing</span></td><td data-label="District">—</td><td class="exam-cell" data-label="Exam point">Mankachar is the westernmost part of Assam, beside Bangladesh.</td></tr>
+          <tr data-id="x-moreh"><td class="nm">Moreh</td><td class="type"><span class="pill" style="--c:#b3261e">Border crossing</span></td><td data-label="District">—</td><td class="exam-cell" data-label="Exam point">Moreh is in Manipur, not Assam — it is the North-East's Myanmar gate.</td></tr>
+          <tr data-id="x-sutarkandi"><td class="nm">Sutarkandi</td><td class="type"><span class="pill" style="--c:#b3261e">Border crossing</span></td><td data-label="District">Karimganj</td><td class="exam-cell" data-label="Exam point">Sutarkandi is in Karimganj (Sribhumi) district, on the Bangladesh border.</td></tr>
+          <tr data-id="x-tawang"><td class="nm">Tawang / McMahon Line</td><td class="type"><span class="pill" style="--c:#b3261e">Border crossing</span></td><td data-label="District">—</td><td class="exam-cell" data-label="Exam point">The McMahon Line separates Arunachal Pradesh from China.</td></tr>
+          <tr data-id="x-zokhawthar"><td class="nm">Zokhawthar</td><td class="type"><span class="pill" style="--c:#b3261e">Border crossing</span></td><td data-label="District">—</td><td class="exam-cell" data-label="Exam point">Zokhawthar is Mizoram's border trade point with Myanmar.</td></tr></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="axm-faq" id="faq" aria-labelledby="faq-h">
+      <h2 id="faq-h">Frequently asked questions</h2>
+      <details>
+        <summary>How many districts does Assam have?</summary>
+        <p>Assam has 35 districts after the 2023 reorganisation. All 35 are drawn on this map, from Bajali and Baksa in the west to Tinsukia and Sivasagar in the east.</p>
+      </details>
+      <details>
+        <summary>Which is the largest district of Assam by area?</summary>
+        <p>Karbi Anglong is the largest district by area (about 7,366 km² in this dataset), followed by Dima Hasao. Both are hill districts under the sixth schedule.</p>
+      </details>
+      <details>
+        <summary>Which district of Assam is the most populous?</summary>
+        <p>Nagaon is the most populous district, with about 28.2 lakh people in the 2011 Census, followed by Sonitpur and Cachar.</p>
+      </details>
+      <details>
+        <summary>Which states and countries share a border with Assam?</summary>
+        <p>Seven states — Arunachal Pradesh, Nagaland, Manipur, Mizoram, Tripura, Meghalaya and West Bengal — and two countries, Bhutan and Bangladesh. The Siliguri Corridor is the narrow strip that links the whole north-east to the rest of India.</p>
+      </details>
+      <details>
+        <summary>Which national parks of Assam are UNESCO World Heritage Sites?</summary>
+        <p>Kaziranga National Park and Manas National Park. Assam has seven national parks in all: Kaziranga, Manas, Nameri, Orang, Dibru-Saikhowa, Dehing Patkai and Raimona.</p>
+      </details>
+      <details>
+        <summary>Which river is called the lifeline of Assam?</summary>
+        <p>The Brahmaputra, which flows across the whole valley from Sadiya to Dhubri. In the Barak Valley the main river is the Barak, which splits into the Surma and the Kushiyara.</p>
+      </details>
+      <details>
+        <summary>What is the capital of Assam and in which district is it?</summary>
+        <p>Dispur is the capital, inside Kamrup Metropolitan district. Guwahati, the largest city, is in the same district.</p>
+      </details>
+      <details>
+        <summary>Why is this map bilingual?</summary>
+        <p>ADRE, APSC and Assam Police papers are printed in both Assamese and English, so the same place is often asked under two names. Every fact here is given in both languages, and the whole page has an Assamese version at /as/map/.</p>
+      </details>
+    </section>
+<section class="axm-sources" id="sources" aria-labelledby="src-h">
+      <h2 id="src-h">Sources and update notes</h2>
+      <ul>
+        <li>District area, population and headquarters: Census of India 2011 and Assam government district reorganisation notifications (2023).</li>
+        <li>National parks, sanctuaries and wetlands: Assam Forest Department and the UNESCO World Heritage Centre.</li>
+        <li>Boundaries and river lines: OpenStreetMap contributors (ODbL) and Natural Earth (public domain).</li>
+        <li>Exam points are written by the axomexam editorial team from previous year papers; see our editorial policy and list of sources.</li>
+      </ul>
+      <p class="axm-meta"><time datetime="2026-12-12">Last updated: 2026-12-12</time> · Reviewed by the axomexam editorial team · <a href="/editorial-policy/">editorial policy</a> · <a href="/sources/">sources</a> · <a href="/editorial-team/">editorial team</a></p>
+    </section>
+
+
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark">A</span>
+        <span class="brand-text">axomexam</span>
+        <p id="footer-tagline" class="footer-tagline">Comprehensive Preparation Portal for Assam Competitive Exams</p>
+        <p class="footer-contact">Contact: <a href="mailto:contact@axomexam.in">contact@axomexam.in</a></p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4 data-i18n="footer.exam">Exams</h4>
+          <ul>
+            <li><a href="/previous-year/ssc/">SSC</a></li>
+            <li><a href="/previous-year/railway/">Railway</a></li>
+            <li><a href="/previous-year/assam-police/">Assam Police</a></li>
+            <li><a href="/previous-year/guwahati-hc/">Guwahati High Court</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footer.quick">Quick Links</h4>
+          <ul>
+            <li><a href="/" data-i18n="footer.home">Home</a></li>
+            <li><a href="/previous-year/">Previous Papers</a></li>
+            <li><a href="/editorial-policy/" class="axo-editorial-link">Editorial Policy</a></li>
+            <li><a href="/editorial-team/" class="axo-editorial-link">Editorial Team</a></li>
+            <li><a href="/sources/" class="axo-editorial-link">Official Sources</a></li>
+            <li><a href="/updates/" class="axo-editorial-link">Content Updates</a></li>
+            <li><a href="/exams/" data-i18n="nav.exams">Your Exams</a></li>
+            <li><a href="/submit/" data-i18n="nav.submit">Submit Q&A</a></li>
+            <li><a href="/trending/" data-i18n="footer.trending">Trending Topics</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footer.legal">Legal & Info</h4>
+          <ul>
+            <li><a href="/about/" data-i18n="footer.about">About Us</a></li>
+            <li><a href="/contact/" data-i18n="footer.contact">Contact Us</a></li>
+            <li><a href="/privacy/">Privacy Policy</a></li>
+            <li><a href="/terms/">Terms & Conditions</a></li>
+            <li><a href="/disclaimer/">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <div class="footer-bottom-bar">
+        <span class="fbb-made">Made for Assam Competitive Aspirants</span>
+        <span class="fbb-contact">Contact us : <a href="mailto:contact@axomexam.in">contact@axomexam.in</a></span>
+        <span class="fbb-copy">&copy; 2026 <strong>axomexam.in</strong>. All Rights Reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* The site's own bundle clears the preloader; this keeps the page visible if
+   that bundle is slow or blocked. */
+(function () {
+  function hide() {
+    var p = document.getElementById("preloader");
+    if (p) p.classList.add("done");
+  }
+  window.addEventListener("load", function () { setTimeout(hide, 400); });
+  setTimeout(hide, 3000);
+})();
+</script>
+
+<script src="/map/vendor/leaflet/leaflet.js"></script>
+<script src="/map/vendor/leaflet/leaflet.markercluster.js"></script>
+<script>
+window.addEventListener("error", (e) => console.error("[AxomMap]", e.message, e.filename + ":" + e.lineno));
+window.addEventListener("unhandledrejection", (e) => console.error("[AxomMap]", e.reason));
+</script>
+<script src="/map/js/i18n.js?v=11"></script>
+<script src="/map/js/app.js?v=58"></script>
+<script src="/js/config.js?v=114ec96d" defer></script>
+<script src="/map/js/shell.js?v=3" defer></script>
+</body>
+</html>
