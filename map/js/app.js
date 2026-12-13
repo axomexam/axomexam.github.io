@@ -799,7 +799,7 @@ const App = (() => {
     if (!opts || opts.fly !== false) {
       store.map.flyTo([f.lat, f.lng], Math.max(store.map.getZoom(), 9), { duration: 0.6 });
     }
-    history.replaceState(null, "", "#/place/" + id);
+    syncUrl();
   }
 
   function hideDetail() {
@@ -815,7 +815,7 @@ const App = (() => {
     const detail = $("#detail");
     detail.classList.remove("is-open");
     setTimeout(() => { if (!state.selected) detail.hidden = true; }, 300);
-    history.replaceState(null, "", "#/");
+    syncUrl();
     renderList();
   }
 
@@ -883,7 +883,16 @@ const App = (() => {
     const el = $(target);
     if (el && !(opts && opts.silent)) el.scrollIntoView({ behavior: "smooth", block: "start" });
     if (view === "facts") renderFacts();
-    history.replaceState(null, "", view === "facts" ? "#facts" : state.selected ? "#/place/" + state.selected : "#/");
+    syncUrl();
+  }
+
+  /* Only a selected place and the facts table are worth a hash. The plain map
+     is the page itself, so it keeps the clean /map/ URL that gets shared. */
+  function syncUrl() {
+    const url = state.view === "facts" ? "#facts"
+      : state.selected ? "#/place/" + state.selected
+      : location.pathname + location.search;
+    history.replaceState(null, "", url);
   }
 
   /* ------------------------------------------------------------ facts --- */
@@ -1148,7 +1157,7 @@ const App = (() => {
         setView("explore");
         select(id, { fly: true });
       }
-    } else if (h === "#/facts") {
+    } else if (h === "#facts" || h === "#/facts") {
       setView("facts");
     }
   }
