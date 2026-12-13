@@ -103,7 +103,7 @@ function main() {
     const before = fs.readFileSync(file, "utf8");
     let after = before;
     for (const rel of ASSETS) {
-      const re = new RegExp("((?:\\.?/)?)" + escapeRegExp(rel) + "\\?v=[0-9A-Za-z]+", "g");
+      const re = new RegExp("((?<![^\"'\\s=(])(?:\\./|/)?)" + escapeRegExp(rel) + "\\?v=[0-9A-Za-z]+", "g");
       after = after.replace(re, "$1" + rel + "?v=" + versions[rel]);
     }
     writeIfChanged(file, before, after);
@@ -115,7 +115,7 @@ function main() {
     const before = fs.readFileSync(swFile, "utf8");
     let after = before;
     for (const rel of ASSETS) {
-      const re = new RegExp("((?:\\.?/)?)" + escapeRegExp(rel) + "\\?v=[0-9A-Za-z]+", "g");
+      const re = new RegExp("((?<![^\"'\\s=(])(?:\\./|/)?)" + escapeRegExp(rel) + "\\?v=[0-9A-Za-z]+", "g");
       after = after.replace(re, "$1" + rel + "?v=" + versions[rel]);
     }
     after = after.replace(
