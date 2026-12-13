@@ -1189,6 +1189,15 @@ const App = (() => {
     bindEvents();
     setLang(state.lang);
 
+    /* The page shares the site header, whose height changes with the nav rows
+       and the viewport. The facts overlay starts below it, so track it. */
+    const siteHeader = document.querySelector(".site-header");
+    if (siteHeader) {
+      const syncHeader = () => document.documentElement.style.setProperty("--site-header-h", siteHeader.offsetHeight + "px");
+      syncHeader();
+      new ResizeObserver(syncHeader).observe(siteHeader);
+    }
+
     if (initialHash && initialHash !== "#/") {
       history.replaceState(null, "", initialHash);
       route();
