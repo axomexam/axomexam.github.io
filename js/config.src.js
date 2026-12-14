@@ -62,7 +62,7 @@ const CONFIG = {
     PYEAR: {
       ssc: { "2023": ["ssc-cgl-2023.pdf"], "2024": ["ssc-cgl-2024.pdf"] },
       railway: {
-        "rrb-ntpc": { "2026": ["rrb-ntpc-2026-cbt1.pdf", "rrb-ntpc-2026.pdf"], "2025": ["rrb-ntpc-2025-cbt2.pdf", "rrb-ntpc-2025.pdf"] },
+        "rrb-ntpc": { "2026": ["rrb-ntpc-2026-cbt1.pdf"], "2025": ["rrb-ntpc-2025-cbt2.pdf"] },
         "rrb-group-d": { "2024": ["rrb-group-d-2024.pdf"], "2025": ["rrb-group-d-2025.pdf"] },
         "rrb-alp": { "2024": ["rrb-alp-2024.pdf"], "2025": ["rrb-alp-2025.pdf"] },
       },
