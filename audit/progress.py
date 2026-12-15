@@ -4,9 +4,16 @@
 
 The running counter between pushes.
 
-Every batch ledger records how many questions it fixed. This tool adds them up
-and reports how far the current push cycle has got. The owner pushes once the
-count passes the threshold; after that the counter starts again from zero.
+Only a wrong answer counts. The owner's rule is that the threshold is reached
+on real question errors - an answer or a fact that is wrong on the page - and
+not on explanation work, however much of it a batch needs. Rewriting a
+tautological explanation improves the site but does not move the counter, and
+neither does aligning an answer with its option.
+
+Every batch ledger records how many questions it fixed. This tool adds up the
+wrong answers and reports how far the current push cycle has got. The owner
+pushes once the count passes the threshold; after that the counter starts
+again from zero.
 
     python3 audit/progress.py                 # status + push reminder
     python3 audit/progress.py --mark-pushed   # call AFTER the owner pushes
@@ -68,7 +75,9 @@ def load_ledgers():
             'edited': s.get('total_corrections', 0),
             'already': s.get('already_correct', 0),
             'removed': s.get('removed', 0),
-            'counted': s.get('factual_wrong', 0) + s.get('structural_fixes', 0),
+            # Only a wrong answer moves the counter. Structural repairs and
+            # explanation rewrites are reported but never counted.
+            'counted': s.get('factual_wrong', 0),
         })
     out.sort(key=lambda r: (r['batch'] is None, r['batch']))
     return out
@@ -109,9 +118,9 @@ def main():
         print(f"| {r['batch']} | `{name}` | {r['scanned']} | **{r['factual']}** "
               f"| {r['structural']} | {r['explanations']} | {r['edited']} |")
     print()
-    print('Factual errors = a wrong answer or wrong fact. Structural = the answer text did')
-    print('not match the chosen option. Explanations = the fact was already right and only')
-    print('the explanation was a tautology or too short.')
+    print('Only the Factual errors column moves the counter. Structural repairs (answer text')
+    print('did not match the chosen option) and explanation rewrites are reported for the')
+    print('record but do not count toward the push threshold.')
     print()
 
     total_scanned = sum(r['scanned'] for r in rows)
@@ -127,14 +136,15 @@ def main():
     print(f'  structural fixes     : {total_struct}')
     print(f'  explanations improved: {total_expl} (quality only, does not count)')
     print(f'Settled by push  : {sorted(settled) if settled else "none"}')
-    print(f'SINCE LAST PUSH  : {pending} / {threshold}   (factual + structural)')
+    print(f'SINCE LAST PUSH  : {pending} / {threshold}   (wrong answers only)')
     print()
 
     if pending >= threshold:
         print('>>> PUSH TIME. The owner should push now.')
         print('>>> After pushing, run: python3 audit/progress.py --mark-pushed')
     else:
-        print(f'>>> {threshold - pending} more corrections needed before the next push.')
+        print(f'>>> {threshold - pending} more wrong answers needed before the next push.')
+        print('>>> Explanation and structural work does not count; keep auditing.')
     return 0
 
 

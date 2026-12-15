@@ -17,7 +17,7 @@ Repo root: the site repo. Working area: `audit/`.
 | R3 | **Answer and explanation are audited together.** A correct answer with a stale, tautological or wrong explanation is a failure. Never report a question as fixed if its explanation was not checked. |
 | R4 | **Never push.** No `git push`, no PR, no remote write. Leave changes in the working tree. The owner pushes. |
 | R5 | **Every batch ends with a report**: how many questions were audited, corrected, left alone, and removed (must be 0), plus a row per fix saying what was wrong and what it became. |
-| R6 | **Push cadence is the owner's call.** He pushes after roughly 100 corrections accumulate. Do not push on his behalf. |
+| R6 | **Push cadence is the owner's call.** He pushes after 100 **wrong answers** accumulate. Only a question whose answer or fact is wrong counts. Rewriting an explanation, aligning an answer with its option or fixing Assamese digits does not count, however many of them a batch needs. Do not push on his behalf. |
 | R7 | **Both languages or nothing, on every file.** English and Assamese question, options, answer and explanation must all be present and **equally correct**. A fix made in one language and not the other is an unfinished fix, not a smaller one. Tested by R12. |
 | R8 | **Source every factual change.** No correction without a citable source. If no source supports the claim, do not invent one — rewrite the explanation to say what is traditional and what is sourced, or ask the owner. |
 | R9 | **Never change the file format.** Key order, indent, escaping and the trailing newline stay exactly as in git HEAD. The prerendered pages and Googlebot read these files. Content changes only. |
@@ -296,7 +296,7 @@ Every batch ends with this, in this order. No other shape.
 
 ### Running total
 
-SINCE LAST PUSH: T / 100
+SINCE LAST PUSH: T / 100     (wrong answers only)
 ```
 
 Rules for the numbers:
@@ -326,7 +326,7 @@ python3 audit/progress.py      # shows the counter and the push reminder
 
 | Step | Action |
 |---|---|
-| 1 | `progress.py` prints `PUSH TIME` once the count passes 100 |
+| 1 | `progress.py` prints `PUSH TIME` once the count of **wrong answers** passes 100. Structural repairs and explanation rewrites are printed for the record and never added to the counter. |
 | 2 | Tell the owner to push. Do not push. |
 | 3 | Owner pushes |
 | 4 | `python3 audit/progress.py --mark-pushed` |
