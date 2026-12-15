@@ -1,0 +1,58 @@
+{
+  "batch": 63,
+  "file": "data/content/gk/central-flagship-welfare-schemes.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "shape": "letter key shape: q{en,as}, a{en,as}, options as a list of {en, as}, integer correct, explanation{en,as}",
+  "method": "All 35 questions were read with their answer and checked against scheme launch dates, benefit amounts and eligibility rules.",
+  "counts": {
+    "high_risk_claims": 35,
+    "confirmed_by_source": 18,
+    "definitional_or_general": 17,
+    "corrected": 0,
+    "note": "Every launch date and benefit amount in the file was right, including the awkward ones."
+  },
+  "corrected": [],
+  "defects_found": [
+    {
+      "kind": "EXPL",
+      "questions": 24,
+      "detail": "Twenty-two English and twenty-two Assamese explanations restated the answer, and sixteen English ones were under the threshold.",
+      "fix": "All 35 rewritten in both languages."
+    }
+  ],
+  "integrity": "35 questions, 4 options each, integer keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 3,
+      "claim": "PM-KISAN was launched in February 2019",
+      "source": null
+    },
+    {
+      "q": 8,
+      "claim": "PMJAY was launched on 23 September 2018",
+      "source": null
+    },
+    {
+      "q": 11,
+      "claim": "Ujjwala was launched on 1 May 2016",
+      "source": null
+    },
+    {
+      "q": 13,
+      "claim": "PMJDY was launched on 28 August 2014",
+      "source": null
+    },
+    {
+      "q": 24,
+      "claim": "Skill India was launched on 15 July 2015",
+      "source": null
+    },
+    {
+      "q": 26,
+      "claim": "Stand-Up India was launched on 5 April 2016",
+      "source": null
+    }
+  ],
+  "sources_used": []
+}

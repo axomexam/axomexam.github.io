@@ -1,0 +1,57 @@
+{
+  "batch": 62,
+  "file": "data/content/gk/capital-money-markets-sebi.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "shape": "letter key shape: q{en,as}, a{en,as}, options as a list of {en, as}, integer correct, explanation{en,as}",
+  "method": "All 35 questions were read with their answer and checked against the SEBI, BSE and NSE articles.",
+  "counts": {
+    "high_risk_claims": 35,
+    "confirmed_by_source": 14,
+    "definitional_or_general": 21,
+    "corrected": 0,
+    "note": "Every factual answer was right, including the Sensex and Nifty base years and the Treasury Bill tenors."
+  },
+  "corrected": [],
+  "defects_found": [
+    {
+      "kind": "EXPL",
+      "questions": 11,
+      "detail": "Eleven Assamese and eight English explanations restated the answer, and six English ones were under the threshold.",
+      "fix": "All 35 rewritten in both languages."
+    }
+  ],
+  "integrity": "35 questions, 4 options each, integer keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 0,
+      "claim": "SEBI was set up in 1988 and made statutory in 1992",
+      "source": "https://en.wikipedia.org/wiki/Securities_and_Exchange_Board_of_India"
+    },
+    {
+      "q": 3,
+      "claim": "the BSE dates to 1875",
+      "source": "https://en.wikipedia.org/wiki/Bombay_Stock_Exchange"
+    },
+    {
+      "q": 6,
+      "claim": "the Nifty base is 1995 taken as 1000",
+      "source": "https://en.wikipedia.org/wiki/National_Stock_Exchange_of_India"
+    },
+    {
+      "q": 14,
+      "claim": "Treasury Bills run 91, 182 and 364 days",
+      "source": null
+    },
+    {
+      "q": 26,
+      "claim": "NSDL was the first depository, in 1996",
+      "source": null
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Securities_and_Exchange_Board_of_India",
+    "https://en.wikipedia.org/wiki/Bombay_Stock_Exchange",
+    "https://en.wikipedia.org/wiki/National_Stock_Exchange_of_India"
+  ]
+}

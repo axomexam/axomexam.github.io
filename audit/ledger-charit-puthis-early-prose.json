@@ -1,0 +1,49 @@
+{
+  "batch": 64,
+  "file": "data/content/gk/charit-puthis-early-prose.json",
+  "questions": 37,
+  "shape": "letter keys, options as a list of {en, as} objects",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/charit-puthis-early-prose.json --check -> PASS (37/37 clean)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS (A=10 27%, B=10 27%, C=8 22%, D=9 24%, longest run 2)",
+  "summary": {
+    "scanned": 37,
+    "wrong_found": 2,
+    "fixed": 2,
+    "already_correct": 35,
+    "removed": 0,
+    "factual_wrong": 2,
+    "structural_fixes": 37,
+    "question_level_fixes": 2,
+    "explanation_rewrites": 37,
+    "total_corrections": 39,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "The earliest Assamese prose is not the Katha Guru Charit. Gopala Charana Dwija's Bhaktiratnakar-katha, an Assamese rendering of Sankardev's Sanskrit Bhaktiratnakar, came first, and the Bhattadeva article treats his and Dwija's sixteenth-century works as the earliest prose in any Indian language. The second error was a question about a Katha Guru, a title no source carries, rebuilt around Dwija's translation. Everything else held, including Bhattadeva as the father of Assamese prose and the Bhakti Ratnakar as Sankardev's own Sanskrit treatise."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bhattadeva",
+    "https://en.wikipedia.org/wiki/Assamese_literature",
+    "https://en.wikipedia.org/wiki/Sankardev"
+  ],
+  "factual_fixes": [
+    {
+      "q": 3,
+      "was": "Katha Guru Charit is the earliest prose",
+      "now": "Bhaktiratnakar-katha by Gopala Charana Dwija"
+    },
+    {
+      "q": 36,
+      "was": "Katha Guru by Rama Saraswati or the Thakurs",
+      "now": "Dwija's Bhaktiratnakar-katha"
+    }
+  ],
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "verification": {
+    "file": "audit/verified-charit-puthis-early-prose.json",
+    "high_risk": 37,
+    "confirmed_by_source": 15,
+    "corrected": 2
+  }
+}
