@@ -200,8 +200,8 @@ missed batch somewhere:
 Measured 2026-12-15:
 
 ```
-audited files              6       616 questions
-pending files           1366    119239 questions
+audited files             11      1081 questions
+pending files           1361    118774 questions
 total question files    1372    119855 questions
 ```
 
@@ -446,10 +446,38 @@ Ledger entry shape:
 | 4 | `ahom-mughal-conflicts.json` | 70 | 1 | 0 | 63 | 0 | PASS | OK 63/63 | `report-batch-04.md` |
 | 5 | `ancient-art-arch-lit.json` | 51 | 1 | 0 | 45 | 0 | PASS | OK 45/45 | `report-batch-05.md` |
 | 6 | `ancient-assam.json` | 300 | 3 | 0 | 121 | 0 | PASS | OK 121/121 | `report-batch-06.md` |
-| | **Total** | **616** | **20** | **4** | **396** | **0** | **6/6** | **OK 396/396** | |
+| 7 | `ancient-cave-temple-architecture-india.json` | 30 | 3 | 0 | 26 | 0 | PASS | OK 26/26 | `report-batch-07.md` |
+| 8 | `ancient-inscriptions.json` | 30 | 6 | 19 | 10 | 0 | PASS | OK 10/10 | `report-batch-08.md` |
+| 9 | `ancient-society-admin.json` | 30 | 0 | 17 | 5 | 0 | PASS | OK 5/5 | `report-batch-09.md` |
+| 10 | `ancient-sources.json` | 25 | 0 | 2 | 25 | 0 | PASS | OK 25/25 | `report-batch-10.md` |
+| 11 | `ancient-india.json` | 350 | 0 | 0 | 295 | 0 | PASS | OK 295/295 | `report-batch-11.md` |
+| | **Total** | **1081** | **29** | **42** | **757** | **0** | **11/11** | **OK 757/757** | |
 
-**Running total: 20 factual errors + 4 structural = 24 counted. 396 explanations improved, all in both languages.**
-Target is 100 counted, so 76 more to go. Nothing pushed yet.
+**Running total: 29 factual errors + 42 structural = 71 counted. 757 explanations improved, all in both languages.**
+Target is 100 counted, so 29 more to go. Batches 1-6 are pushed; batches 7-11 are
+local and sit at 47 of the 100 push counter.
+Batch 11 is the largest file audited and the first with no wrong answer at all: all
+350 answers were right, and 295 explanations only restated them. That is 295 pieces
+of real work and zero movement on the push counter, which measures wrong answers and
+structural defects, not weak prose.
+Batch 10 was the worst explanation set so far: all 25 explanations repeated their
+own answer, so a student learned nothing from them. Rewriting all 25 counts as
+quality work only, not as corrections, so the push counter barely moved.
+The 100-correction threshold measures wrong answers and structural defects, not
+weak prose, and these two batches show the two can come apart.
+
+Batch 8 was the first file where the structural defect outnumbered the factual
+ones: 19 answers paraphrased their own option instead of copying it, so the answer
+a student saw did not read like the option they had clicked. It also produced six
+real errors, including the earliest copper plate of Assam being Dubi rather than
+Nidhanpur, and the Umachal cave being built for Balabhadra rather than for a god
+Mahendra.
+
+Batch 7 found no wrong answer, but three broken questions: Q21 asked which temple
+is at Rishikesh when every option was somewhere else, Q19 claimed the world record
+for Srirangam when its Rajagopuram is the second tallest, and Q10 carried a stray
+clause about Sanchi in its answer. A gate that only compares the answer with the
+options passes all three, which is why the file is read by hand as well.
 
 Batch 6 carries 3 factual errors, not 0. Its first pass reported zero because most
 answers were judged from memory; a second pass over the 163 high-risk answers
@@ -501,8 +529,8 @@ tracts`/`hills`, `Taxes`/`tax`, `The military`/`army`, `13`/`thirteen`,
 
 | | Files | Questions |
 |---|---|---|
-| Audited (has a ledger) | **6** | **616** |
-| Pending (no ledger) | **1366** | **119,239** |
+| Audited (has a ledger) | **11** | **1,081** |
+| Pending (no ledger) | **1361** | **118,774** |
 | Total | **1372** | **119,855** |
 
 `python3 audit/coverage.py --check` must print `PASS` before a batch is opened

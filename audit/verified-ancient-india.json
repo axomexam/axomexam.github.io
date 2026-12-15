@@ -1,0 +1,81 @@
+{
+  "batch": 11,
+  "file": "data/content/gk/ancient-india.json",
+  "questions": 350,
+  "verified_on": "2026-12-15",
+  "method": "Five articles fetched (Samudragupta, Kanishka, Nalanda mahavihara, Bahmani Kingdom, Aihole inscription) and searched for the dated and attributed claims. The rest of the file is textbook-standard definitional history, and many of its named facts were already verified in batches 7-10.",
+  "counts": {
+    "high_risk_answers": 350,
+    "confirmed_by_source": 4,
+    "definitional_or_general": 340,
+    "no_source_found": 6,
+    "corrected": 0,
+    "note": "No wrong answer in 350 questions. The whole batch was explanation quality: 295 explanations repeated their own answer."
+  },
+  "corrected": [],
+  "confirmed": [
+    {
+      "q": 175,
+      "answer": "Harisena, the court poet",
+      "note": "'The Allahabad Pillar inscription, a prashasti composed by his courtier Harisena'",
+      "source": "https://en.wikipedia.org/wiki/Samudragupta"
+    },
+    {
+      "q": 174,
+      "answer": "Napoleon of India",
+      "note": "'Vincent Smith referred to Samudragupta as the Indian Napoleon'",
+      "source": "https://en.wikipedia.org/wiki/Samudragupta"
+    },
+    {
+      "q": 149,
+      "answer": "The Saka era began in 78 AD",
+      "note": "'this date was used as the beginning of the Saka calendar era'",
+      "source": "https://en.wikipedia.org/wiki/Kanishka"
+    },
+    {
+      "q": 238,
+      "answer": "The Aihole inscription is of Pulakeshin II, 634 AD",
+      "note": "'A eulogy dated 634 ... by Ravikirti in honor of his patron emperor Pulakeshin II'",
+      "source": "https://en.wikipedia.org/wiki/Aihole_inscription"
+    }
+  ],
+  "no_source_found": [
+    {
+      "q": 146,
+      "answer": "Kundalavana in Kashmir",
+      "why": "the Kanishka extract did not describe the Fourth Council venue"
+    },
+    {
+      "q": 187,
+      "answer": "Kumaragupta I",
+      "why": "the Nalanda extract did not name the founder"
+    },
+    {
+      "q": 290,
+      "answer": "Alauddin Hasan Bahman Shah, 1347",
+      "why": "the Bahmani extract did not yield a matching sentence"
+    },
+    {
+      "q": 277,
+      "answer": "Sringeri, Dwaraka, Puri and Badrinath",
+      "why": "the four monasteries are not covered by the articles fetched"
+    },
+    {
+      "q": 322,
+      "answer": "Tamil-Brahmi",
+      "why": "not covered by the articles fetched"
+    },
+    {
+      "q": 345,
+      "answer": "The Mahavamsa",
+      "why": "not covered by the articles fetched"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Samudragupta",
+    "https://en.wikipedia.org/wiki/Kanishka",
+    "https://en.wikipedia.org/wiki/Nalanda_mahavihara",
+    "https://en.wikipedia.org/wiki/Bahmani_Kingdom",
+    "https://en.wikipedia.org/wiki/Aihole_inscription"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "batch": 7,
+  "file": "data/content/gk/ancient-cave-temple-architecture-india.json",
+  "questions": 30,
+  "shape": "split (q{en,as} / a{en,as} / options{en[],as[]})",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/ancient-cave-temple-architecture-india.json --check -> PASS (30/30 clean)",
+  "summary": {
+    "scanned": 30,
+    "wrong_found": 3,
+    "fixed": 3,
+    "already_correct": 3,
+    "removed": 0,
+    "factual_wrong": 3,
+    "structural_fixes": 0,
+    "question_level_fixes": 3,
+    "explanation_rewrites": 26,
+    "total_corrections": 29,
+    "note": "26 explanations rewritten and 3 questions repaired. Two of the three were not answer errors but broken questions: Q21 asked which temple is at Rishikesh while every option was elsewhere, and Q19 claimed the world record for Srirangam when the Rajagopuram is the second tallest. Q10 carried a stray clause about Sanchi in its answer. No correct index changed, so the four options of every question still test the same thing."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Borobudur",
+    "https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangam",
+    "https://en.wikipedia.org/wiki/Konark_Sun_Temple",
+    "https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora",
+    "https://en.wikipedia.org/wiki/Brihadisvara_Temple",
+    "https://en.wikipedia.org/wiki/Sun_Temple,_Modhera",
+    "https://en.wikipedia.org/wiki/Group_of_Monuments_at_Mahabalipuram",
+    "https://en.wikipedia.org/wiki/Chennakeshava_Temple,_Belur",
+    "https://en.wikipedia.org/wiki/Elephanta_Caves",
+    "https://en.wikipedia.org/wiki/Sanchi_Stupa",
+    "https://en.wikipedia.org/wiki/Khajuraho_Group_of_Monuments"
+  ],
+  "factual_fixes": [
+    {
+      "q": 21,
+      "was": "Which temple is at the hill station of Rishikesh?",
+      "now": "Which of these is a Jyotirlinga temple at Nashik?",
+      "why": "no option was at Rishikesh, so the question had no correct answer"
+    },
+    {
+      "q": 19,
+      "was": "answer said 'tallest gopuram in India'",
+      "now": "tallest in Tamil Nadu and second tallest in the world",
+      "why": "the world record is not held by any of the four options"
+    },
+    {
+      "q": 10,
+      "was": "answer carried a 'but in India, Sanchi...' clause",
+      "now": "states the Borobudur claim only",
+      "why": "the aside answered a different question"
+    }
+  ],
+  "verification": {
+    "file": "audit/verified-ancient-cave-temple-architecture-india.json",
+    "high_risk": 30,
+    "confirmed_by_source": 17,
+    "definitional": 13,
+    "corrected": 3
+  },
+  "checked_and_correct": 3
+}

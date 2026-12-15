@@ -1,0 +1,89 @@
+{
+  "batch": 7,
+  "file": "data/content/gk/ancient-cave-temple-architecture-india.json",
+  "questions": 30,
+  "verified_on": "2026-12-15",
+  "method": "Wikipedia API (action=query&prop=extracts&explaintext=1), one article per request. Twelve articles fetched; every named temple, builder, dynasty and superlative claim checked against one of them.",
+  "counts": {
+    "high_risk_answers": 30,
+    "confirmed_by_source": 17,
+    "definitional_no_source_needed": 11,
+    "corrected": 3
+  },
+  "corrected": [
+    {
+      "q": 21,
+      "question": "Which temple is at the hill station of Rishikesh?",
+      "was": "stem asked about Rishikesh, answer was the Trimbakeshwar Temple at Nashik",
+      "now": "Which of these is a Jyotirlinga temple at Nashik?",
+      "why": "No option was at Rishikesh, so the question had no correct answer. The one fact that separates Trimbakeshwar from the other three options is its location at Nashik, so the stem now asks for that.",
+      "kind": "question stem and answer text; options and correct index unchanged"
+    },
+    {
+      "q": 19,
+      "question": "Which temple has the tallest gopuram?",
+      "was": "stem claimed the absolute record; answer said 'tallest gopuram in India'",
+      "now": "Which of these temples has the tallest gopuram? answer says tallest in Tamil Nadu and second tallest in the world",
+      "why": "Wikipedia, Ranganathaswamy Temple, Srirangam: the Rajagopuram is 'the second tallest gopuram in the world, at 73 metres'. The absolute record belongs to a temple outside the options, so the stem was narrowed to the options and the answer text corrected.",
+      "source": "https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangam",
+      "kind": "question stem and answer text; options and correct index unchanged"
+    },
+    {
+      "q": 10,
+      "question": "Which is the largest Buddhist monument in the world?",
+      "was": "answer added 'but in India, the Sanchi Stupa is the largest ancient Buddhist structure'",
+      "now": "answer states only the Borobudur claim; the India aside was dropped",
+      "why": "The aside answered a question that was not asked and muddied the answer. Borobudur is confirmed as the largest by Guinness.",
+      "source": "https://en.wikipedia.org/wiki/Borobudur",
+      "kind": "answer text only; options and correct index unchanged"
+    }
+  ],
+  "confirmed": [
+    {"q": 3, "answer": "Brihadeeswara Temple at Thanjavur", "note": "named as the fullest realisation of the South Indian style, built 1003-1010", "source": "https://en.wikipedia.org/wiki/Brihadisvara_Temple"},
+    {"q": 4, "answer": "Brihadeeswara Temple", "note": "'Built in the year 1010 CE by Chola emperor Rajaraja I in Thanjavur'", "source": "https://en.wikipedia.org/wiki/Brihadisvara_Temple"},
+    {"q": 6, "answer": "Kailasa Temple", "note": "'the most famous of the rock-cut temples at Ellora', carved from one monolithic rock", "source": "https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora"},
+    {"q": 7, "answer": "Krishna I of the Rashtrakutas", "note": "'attributed to the eighth century Rashtrakuta king Krishna I'", "source": "https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora"},
+    {"q": 8, "answer": "Konark Sun Temple", "note": "'attributed to Narasimhadeva I of the Eastern Ganga dynasty'", "source": "https://en.wikipedia.org/wiki/Konark_Sun_Temple"},
+    {"q": 9, "answer": "Konark Sun Temple", "note": "'called the Black Pagoda in European sailor accounts as early as 1676'", "source": "https://en.wikipedia.org/wiki/Konark_Sun_Temple"},
+    {"q": 10, "answer": "Borobudur Temple", "note": "'the largest Buddhist temple in the world'; Guinness record 2012", "source": "https://en.wikipedia.org/wiki/Borobudur"},
+    {"q": 11, "answer": "Emperor Ashoka", "note": "'originally commissioned by the Mauryan emperor Ashoka in the 3rd century BCE', later enlarged under the Shungas", "source": "https://en.wikipedia.org/wiki/Sanchi_Stupa"},
+    {"q": 13, "answer": "Khajuraho Temples", "note": "'built between 885 CE and 1000 CE by the Chandela dynasty', famous for erotic sculpture", "source": "https://en.wikipedia.org/wiki/Khajuraho_Group_of_Monuments"},
+    {"q": 14, "answer": "Modhera Sun Temple", "note": "'built during the reign of Bhima I of Chaulukya dynasty', dedicated to Surya, Mehsana district", "source": "https://en.wikipedia.org/wiki/Sun_Temple,_Modhera"},
+    {"q": 15, "answer": "Mahabalipuram temples", "note": "Pallava rock-cut and structural temples of the 7th-8th centuries", "source": "https://en.wikipedia.org/wiki/Group_of_Monuments_at_Mahabalipuram"},
+    {"q": 16, "answer": "Mahabalipuram", "note": "rathas are chariot-shaped temples at the site, cut under the Pallavas", "source": "https://en.wikipedia.org/wiki/Group_of_Monuments_at_Mahabalipuram"},
+    {"q": 17, "answer": "Chennakesava Temple at Belur", "note": "Hoysala temple commissioned by Vishnuvardhana in 1117 CE", "source": "https://en.wikipedia.org/wiki/Chennakeshava_Temple,_Belur"},
+    {"q": 19, "answer": "Sri Ranganathaswamy Temple", "note": "Rajagopuram 73 m, second tallest gopuram in the world; tallest among the four options", "source": "https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangam"},
+    {"q": 26, "answer": "Rashtrakutas", "note": "Kailasa temple 'commissioned by a Rashtrakuta ruler'", "source": "https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora"},
+    {"q": 28, "answer": "Elephanta Caves", "note": "the Trimurti is the central Shiva relief of the caves", "source": "https://en.wikipedia.org/wiki/Elephanta_Caves"},
+    {"q": 29, "answer": "Shore Temple at Mahabalipuram", "note": "one of the three structural temples at the Pallava site", "source": "https://en.wikipedia.org/wiki/Group_of_Monuments_at_Mahabalipuram"}
+  ],
+  "definitional_no_source_needed": [
+    {"q": 0, "answer": "Nagara, Dravida and Vesara", "why": "the three styles as defined in every standard text"},
+    {"q": 1, "answer": "The curved or pyramidal tower above the sanctum in Nagara style", "why": "definition of shikhara"},
+    {"q": 2, "answer": "The tower above the sanctum in Dravida temples", "why": "definition of vimana"},
+    {"q": 5, "answer": "Ajanta, Ellora, Karle and Bhaja", "why": "all four are Buddhist rock-cut sites; Ellora only partly so, which the answer notes"},
+    {"q": 12, "answer": "A Buddhist mound-shaped monument containing relics", "why": "definition of stupa"},
+    {"q": 18, "answer": "The monumental entrance tower of a Dravida temple", "why": "definition of gopuram"},
+    {"q": 20, "answer": "Rock-cut architecture like Ajanta and Ellora", "why": "definition of cave architecture"},
+    {"q": 21, "answer": "Trimbakeshwar Temple", "why": "one of the twelve Jyotirlingas at Nashik; the question stem was the defect, not the answer"},
+    {"q": 22, "answer": "The inner sanctum where the main deity is placed", "why": "definition of garbhagriha"},
+    {"q": 23, "answer": "Narmada Udgam Temple", "why": "the temple at the Narmada's source at Amarkantak"},
+    {"q": 24, "answer": "Nagara style", "why": "curvilinear tower is the defining Nagara feature"},
+    {"q": 25, "answer": "Jagannath Temple at Puri", "why": "the best-known Odisha temple, with Lingaraja at Bhubaneswar"},
+    {"q": 27, "answer": "Its curvilinear shikhara", "why": "same Nagara definition"}
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Borobudur",
+    "https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangam",
+    "https://en.wikipedia.org/wiki/Konark_Sun_Temple",
+    "https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora",
+    "https://en.wikipedia.org/wiki/Brihadisvara_Temple",
+    "https://en.wikipedia.org/wiki/Sun_Temple,_Modhera",
+    "https://en.wikipedia.org/wiki/Group_of_Monuments_at_Mahabalipuram",
+    "https://en.wikipedia.org/wiki/Chennakeshava_Temple,_Belur",
+    "https://en.wikipedia.org/wiki/Mundeshwari_Temple",
+    "https://en.wikipedia.org/wiki/Elephanta_Caves",
+    "https://en.wikipedia.org/wiki/Sanchi_Stupa",
+    "https://en.wikipedia.org/wiki/Khajuraho_Group_of_Monuments"
+  ]
+}
