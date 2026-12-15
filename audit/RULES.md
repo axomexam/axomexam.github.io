@@ -1,0 +1,532 @@
+# Question-bank audit rules
+
+Single source of truth for the content audit of **axomexam** (`axomexam.github.io`).
+This project runs for many days across many sessions. Read this file before doing
+anything, and update the progress table at the bottom when a batch closes.
+
+Repo root: the site repo. Working area: `audit/`.
+
+---
+
+## 1. Hard rules — never break these
+
+| # | Rule |
+|---|---|
+| R1 | **One file = one batch.** A batch is not finished until the whole file passes the gate, however many questions it holds (largest file is 629). |
+| R2 | **No question is ever removed.** Do not delete a question, do not reduce the count, do not swap one question for an unrelated one. Fix in place. |
+| R3 | **Answer and explanation are audited together.** A correct answer with a stale, tautological or wrong explanation is a failure. Never report a question as fixed if its explanation was not checked. |
+| R4 | **Never push.** No `git push`, no PR, no remote write. Leave changes in the working tree. The owner pushes. |
+| R5 | **Every batch ends with a report**: how many questions were audited, corrected, left alone, and removed (must be 0), plus a row per fix saying what was wrong and what it became. |
+| R6 | **Push cadence is the owner's call.** He pushes after roughly 100 corrections accumulate. Do not push on his behalf. |
+| R7 | **Both languages or nothing, on every file.** English and Assamese question, options, answer and explanation must all be present and **equally correct**. A fix made in one language and not the other is an unfinished fix, not a smaller one. Tested by R12. |
+| R8 | **Source every factual change.** No correction without a citable source. If no source supports the claim, do not invent one — rewrite the explanation to say what is traditional and what is sourced, or ask the owner. |
+| R9 | **Never change the file format.** Key order, indent, escaping and the trailing newline stay exactly as in git HEAD. The prerendered pages and Googlebot read these files. Content changes only. |
+| R10 | **"Wrong" means factually wrong.** A short or tautological explanation is not a wrong question. Never report edited as wrong. Count factual errors separately from explanation quality, or the owner cannot trust the numbers. |
+| R11 | **Order of work: answer first, explanation second.** Fix the answer if it is wrong, then make sure the explanation argues for *that* answer. The first sentence of an explanation states the claim of the stored correct answer. A wrong option may appear only as an explicit contrast ("Mula Gabharu, by contrast, fought the Mughals"). An explanation that is long, non-tautological and still describes a different option is a failure. Checked by `EXPL.*_year_conflict` (hard fail) and `--advice` (human review). |
+| R12 | **Bilingual parity, every question, every file.** The `en` and `as` sides carry the same claim, the same facts and the same source. Assamese is written as Assamese, not as a shortened translation of the English. In every batch `EN changed` must equal `AS changed`; a mismatch means one side was skipped. Verify with the command in section 3.1, never from memory. |
+| R13 | **No file and no question is skipped.** Every JSON file that holds questions ends up with exactly one ledger, and every question inside it is looked at — the gate walks the whole file, so `PASS` means all of them, never a sample. Pending work is never reported as done. |
+| R15 | **High-risk answers are verified against a source, and the check is recorded.** An answer that is a year, a number, a proper noun, or a "first / largest / only / oldest" claim must be confirmed in a fetched source, not from memory. Write the result to `audit/verified-<file-stem>.json` with the URL and a one-line note. "It looked right" is not verification: batch 6 passed its first pass with 0 errors and then yielded 3 real ones once the 163 high-risk answers were actually checked. |
+| R14 | **Check coverage before choosing a batch, and after closing one.** `python3 audit/coverage.py --next` names the next file; `--check` proves no file was audited twice, no ledger went stale and no file named by a ledger has vanished. Never re-audit a file that already has a ledger. If a second pass is genuinely needed, say why in the ledger and raise its batch number. |
+
+---
+
+## 2. Batch workflow
+
+```bash
+# 0. pick the next file from the registry, never from memory
+python3 audit/coverage.py --next
+python3 audit/coverage.py --check      # exit 1 if a file was done twice
+
+# 1. see what is broken in the file
+python3 audit/audit_file.py <path> --check
+
+# 2. fix answers, options, explanations — in place, no deletions
+#    write a small throwaway script in /tmp, run it, delete it
+
+# 3. re-run the gate until it exits 0
+python3 audit/audit_file.py <path> --check
+
+# 4. generate the report (diff against git HEAD, never hand-written)
+python3 audit/report.py <path> --batch <N> > audit/report-batch-<NN>.md
+
+# 5. verify the high-risk answers and record it (R15)
+#    audit/verified-<file-stem>.json
+
+# 6. write the ledger entry
+#    audit/ledger-<file-stem>.json
+
+# 7. update the progress table at the bottom of this file
+
+# 8. prove the registry is still honest
+python3 audit/coverage.py --check
+```
+
+Do not close a batch with the gate failing. Do not report a batch from memory —
+the report must come from `report.py` so it matches the diff exactly.
+
+---
+
+## 3. The gate (`audit/audit_file.py`)
+
+```bash
+python3 audit/audit_file.py <file>          # report only
+python3 audit/audit_file.py <file> --check  # exit 1 if anything fails
+```
+
+### Checks
+
+| Code | Meaning |
+|---|---|
+| `STRUCT.options_N` | option count is not 4 |
+| `STRUCT.option_as_missing` | an option has no Assamese text |
+| `STRUCT.correct_unresolved` | `correct` index missing or out of range |
+| `STRUCT.answer_en_ne_option` | `answer_en` does not equal the chosen option text |
+| `STRUCT.answer_as_ne_option` | `answer_as` does not equal the chosen option text |
+| `EXPL.en_missing` / `EXPL.as_missing` | explanation missing in that language |
+| `EXPL.en_tautology` / `EXPL.as_tautology` | explanation restates the answer and is under 100 chars |
+| `EXPL.en_too_short` | English explanation under 90 chars |
+| `EXPL.as_too_short` | Assamese explanation under 70 chars |
+| `EXPL.as_stub_of_en` | Assamese explanation under 50% of the English length |
+| `EXPL.en_year_conflict` / `EXPL.as_year_conflict` | the explanation is dated differently from the answer |
+| `EXPL.en_off_topic` | **advisory** — the explanation may not be about the answer |
+| `EXPL.en_credits_wrong_option` | **advisory** — the explanation may be arguing for a wrong option |
+| `LANG.question_en_missing` / `LANG.question_as_missing` | question text missing |
+| `LANG.option_N_untranslated` | option Assamese is identical to English and is not numeric |
+| `LANG.as_stray_matra_*` | a combining mark sits after a space (broken Assamese) |
+| `LANG.as_non_ascii_digits` | Assamese text uses ০–৯ instead of ASCII 0–9 (owner rule) |
+| `META.total_questions` | `total_questions` field disagrees with the real count |
+| `FORMAT.serialization_differs` | indent, escaping or trailing newline differs from git HEAD |
+| `FORMAT.top_level_keys` | top-level key order changed |
+| `FORMAT.question_keys` | per-question key order changed |
+| `FORMAT.option_keys` | option key order changed |
+
+### Writing files back
+
+Never `json.dump` with your own settings. Use the helper, which reuses the
+indent and trailing newline the file already had:
+
+```python
+import sys
+sys.path.insert(0, 'audit')
+from write_json import write
+
+doc = json.load(open(path, encoding='utf8'))
+# ...edit doc['questions']...
+write(path, doc)
+```
+
+### Advisory mode
+
+Some questions are worth a human look but cannot decide pass or fail on their
+own: a keyword test cannot tell "X, not Y" from "Y", and short answers like
+`Rice` or `Ahom` have no distinctive word to match. Those two codes are
+advisory. They never fail the gate; they print only when asked:
+
+```bash
+python3 audit/audit_file.py <file> --check --advice
+```
+
+Read that list by hand every batch and answer one question for each entry:
+**does the explanation argue for the stored correct answer?** Batch 2 Q69 was
+found this way — the answer was "secretary of the royal government" while the
+explanation described "commander-in-chief".
+
+A gate that cries wolf gets ignored, and then the real bug slips through. That
+is why these are advisory and not failures.
+
+### 3.1 Bilingual parity — run before closing any batch
+
+Same condition, same correctness, both languages, every file. Two layers:
+
+**Layer 1 — the gate.** It already fails on an Assamese explanation that is
+missing, too short, a tautology or a stub of the English (`EXPL.as_*`), on an
+untranslated option (`LANG.option_N_untranslated`), on a broken matra
+(`LANG.as_stray_matra_*`), on Bangla digits (`LANG.as_non_ascii_digits`) and on
+a year conflict (`EXPL.as_year_conflict`).
+
+**Layer 2 — parity of the edit itself.** The gate cannot know whether a fix was
+applied to both sides, because after a one-sided edit the untouched side may
+still be valid. So measure it:
+
+```bash
+python3 - <<'EOF'
+import json, subprocess
+P = '<file>'
+old = json.loads(subprocess.check_output(['git', 'show', f'HEAD:{P}']).decode())['questions']
+new = json.load(open(P, encoding='utf8'))['questions']
+en = sum(1 for o, q in zip(old, new) if o['explanation']['en'] != q['explanation']['en'])
+as_ = sum(1 for o, q in zip(old, new) if o['explanation']['as'] != q['explanation']['as'])
+print('EN changed', en, '| AS changed', as_,
+      '| parity', 'OK' if en == as_ else 'BROKEN')
+EOF
+```
+
+`parity BROKEN` means one language was left behind. Never close a batch on
+BROKEN, and never report it as done.
+
+An Assamese tautology is not a translation problem, it is a content problem:
+the Assamese answer string is often nearly identical to a one-line Assamese
+explanation, so a literal translation of a thin English sentence fails again.
+Write the Assamese side with its own supporting fact. In batch 6, 14 questions
+had to be fixed twice for exactly this reason, and only the Assamese check
+caught it.
+
+### 3.2 Coverage — no file skipped, no question skipped
+
+The gate proves a *file* is finished. It says nothing about whether the file was
+ever opened. That is what the registry is for, and it reads only the ledgers:
+
+```bash
+python3 audit/coverage.py             # audited vs pending, and the next files
+python3 audit/coverage.py --done      # which files are closed, with batch numbers
+python3 audit/coverage.py --next      # the next file to open
+python3 audit/coverage.py --check     # exit 1 on duplicates or stale ledgers
+```
+
+A file counts as audited when a ledger names it **and** the ledger's question
+count still matches the file. That second condition matters: if a file grows
+after it was audited, the ledger goes `STALE` and the file returns to pending,
+because the new questions were never looked at.
+
+`--check` fails on three things, each of which has already caused a repeated or
+missed batch somewhere:
+
+| Problem | Why it matters |
+|---|---|
+| `DUPLICATE ledger` | two ledgers claim the same file — the batch was redone |
+| `STALE ledger` | the file changed after the audit — questions were added unseen |
+| `MISSING file` | a ledger points at a path that no longer exists |
+
+Measured 2026-12-15:
+
+```
+audited files              6       616 questions
+pending files           1366    119239 questions
+total question files    1372    119855 questions
+```
+
+The total matches the repo inventory in section 6, which is the check that the
+registry is reading the whole library and not a corner of it.
+
+### A good explanation
+
+State the reason, then a supporting fact the reader did not have. Roughly 130–200
+characters. Example:
+
+> Charaideo, near present-day Sibsagar, was built as the capital in 1253. Even
+> after the Ahom kings shifted their capital many times, Charaideo stayed the
+> symbolic centre of Ahom rule.
+
+Not acceptable:
+
+> Charaideo was the first capital of the Ahom kingdom.
+
+---
+
+## 4. Report (`audit/report.py`)
+
+```bash
+python3 audit/report.py <file> --batch <N> > audit/report-batch-<NN>.md
+```
+
+Diffs the working file against `git HEAD` and emits: summary counts, every
+answer/option change, every explanation change with old and new text, and the
+verification command. **`Questions removed` must always read 0.**
+
+---
+
+## 5. The batch report — fixed format
+
+Every batch ends with this, in this order. No other shape.
+
+```markdown
+## Batch N — <file>
+
+| | |
+|---|---|
+| Scanned | X questions |
+| **Factual errors** | **Y** |
+| Structural (answer ≠ option) | S |
+| Explanations improved (quality only) | E |
+| Questions edited | Y+S+E overlap |
+| Already correct | Z |
+| Removed | 0 |
+| Bilingual parity | EN E / AS E — OK |
+
+### What was wrong
+
+| Problem | Count |
+
+### What I fixed
+
+| Q# | Was | Now | Source |
+
+### Running total
+
+SINCE LAST PUSH: T / 100
+```
+
+Rules for the numbers:
+
+- **Scanned** = every question in the file, always the full count.
+- **Factual errors** = the answer or a stated fact was wrong. This is the only
+  number the owner cares about, and the only one that counts toward the push.
+- **Structural** = `answer_en`/`answer_as` did not equal the chosen option.
+- **Explanations improved** = the fact was already right; the explanation was a
+  tautology or too short. Useful work, but not an error.
+- **Questions edited** = how many questions changed, whichever category. This is
+  NOT the error count. Reporting it as "wrong" is the mistake that was made in
+  batch 3.
+- **Already correct** = passed the gate with no edit.
+- **Removed** must be 0.
+- **Bilingual parity** comes from the command in section 3.1. Both numbers must
+  match. `BROKEN` means one language was left behind and the batch is not done.
+- **SINCE LAST PUSH** comes from `python3 audit/progress.py`, never from memory.
+
+Then close the batch:
+
+```bash
+python3 audit/progress.py      # shows the counter and the push reminder
+```
+
+### Push cycle
+
+| Step | Action |
+|---|---|
+| 1 | `progress.py` prints `PUSH TIME` once the count passes 100 |
+| 2 | Tell the owner to push. Do not push. |
+| 3 | Owner pushes |
+| 4 | `python3 audit/progress.py --mark-pushed` |
+| 5 | Counter resets to 0, work continues with the next batch |
+
+A batch already carried by a push stops counting toward the next threshold, so
+the counter always shows only the work not yet pushed.
+
+---
+
+## 6. Repo facts (measured 2026-12-15)
+
+| Library | Path | Files | Questions |
+|---|---|---|---|
+| Practice Q&A | `data/content` | 335 | 20,891 |
+| Exam books | `data/exams` | 637 | 78,638 |
+| Current affairs | `data/current-affairs` | 45 | 2,702 |
+| Trending | `data/trending-topics` | 2 | 250 |
+| Mock test | `data/mock-test` | 248 | 6,200 |
+| Exam mock sets | `data/exam-mock-sets` | 105 | 11,174 |
+| **Total** | | **1,372** | **119,855** |
+
+Deduplicated site total: **107,762**.
+
+### File size distribution
+
+| Size | Files |
+|---|---|
+| 1–50 | 636 |
+| 51–100 | 386 |
+| 101–200 | 222 |
+| 201–400 | 115 |
+| 400+ | 13 |
+
+Median 56, max 629 (`data/exams/adre-grade-4/social-studies/indian-history/question-001.json`).
+
+### Five JSON shapes — the audit must handle all of them
+
+| Shape | Where | Format |
+|---|---|---|
+| Flat | `data/content` (16,868) | `question_en/as`, `answer_en/as`, `options:[{en,as}]`, `correct: int` |
+| Split | `data/content` (2,680) | `q{en,as}`, `a{en,as}`, `options:{en:[],as:[]}`, `correct:"a"` |
+| Exam | `data/exams`, `data/mock-test`, `data/exam-mock-sets` (96,007) | `q{en,as}`, `options:[{en,as}]`, `correct: int`, **no answer field — the option at `correct` is the answer** |
+| Reasoning | `data/content/reasoning` (1,481) | `options:[{option:"A",en,as}]`, `a:"A"` |
+| Flashcard | `data/current-affairs` (2,702) | `question_en/as`, `answer_en/as`, no options |
+
+Most files wrap the list: `{ title, subject, language_pair, total_questions, question_format, generated, questions: [...] }`.
+**Preserve the wrapper when writing.** Only replace the `questions` array and update `total_questions`.
+
+---
+
+## 7. Sources
+
+| Priority | Source |
+|---|---|
+| 1 | `en.wikipedia.org` via the API — `action=query&prop=extracts&explaintext=1` |
+| 2 | `as.wikipedia.org` for Assamese-specific topics |
+| 3 | Official sites (`assam.gov.in`), NCERT, Britannica |
+| 4 | Owner-provided books or PDFs |
+
+Notes:
+- Tavily web search quota runs out. Wikipedia's API is free and unlimited — prefer it, and it gives an exact citable URL per fix.
+- Assam-specific facts (Ahom history, Assamese literature) are thin on English Wikipedia. If a fact cannot be sourced, say so in the explanation instead of asserting it.
+
+---
+
+## 8. Assamese — mistakes made before, do not repeat
+
+| Mistake | Correct |
+|---|---|
+| `সুকাফা ে` — e-kar detached after a space | `সুকাফাই` |
+| Writing `১২২৮`, `১৯৯৬`, `১৮২৬` in Assamese text | ASCII digits everywhere: `1228`, `1996`, `1826`. Owner rule, see `AGENTS.md` |
+| Changing English option text but leaving the old Assamese label | Always write **all four** Assamese option labels fresh when options change |
+| Translating a proper noun inconsistently across a file | Pick one form and reuse it |
+| Assamese explanation much shorter than the English one | Same facts in both, roughly the same length. `AS_RATIO` fails anything under half the English length |
+| Editing the English explanation and leaving the Assamese one alone | Run the parity check in 3.1. `EN changed` must equal `AS changed` |
+| Translating a thin English sentence literally into Assamese | A literal translation inherits the thinness and fails `EXPL.as_tautology` again. Give the Assamese side its own supporting fact |
+| Translating an answer's spelling inconsistently (`Barbarua` / `Borbarua`, `হিউৱেন` / `হিউয়েন`) | Pick one form per file and reuse it in question, options, answer and explanation |
+
+The gate now catches the stray-matra case. It cannot catch a wrong-but-valid
+Assamese label, so **re-read every option pair after changing options**.
+
+---
+
+## 9. Things that already went wrong (avoid a repeat)
+
+| What happened | Lesson |
+|---|---|
+| Replaced 5 questions instead of fixing them | Violates R2. Restored them; fix in place, always. |
+| Wrote only the `questions` array and lost the file wrapper | Preserve the document wrapper. |
+| Left 19 questions with tautological explanations and called the batch done | That is exactly what R3 exists for. Run the gate, not your memory. |
+| Reported "batch complete" before running the gate | The report comes from `report.py`, never from memory. |
+| Ran a heredoc that silently failed to create the script | Verify the script exists before trusting its output. |
+| Used Assamese digits `১২২৮` in 25 rewrites, breaking the owner's numeral rule that was already in `AGENTS.md` | **Read `AGENTS.md` before editing content.** The gate now checks it too. |
+| Added a trailing newline to every file rewritten, changing the byte layout Googlebot reads | Use `audit/write_json.py`. The gate now fails on any serialisation difference. |
+| Batch 2 Q69 had a correct answer ("secretary of the royal government") but an explanation describing "commander-in-chief", a duty that was not even an option | R11. The agreement checks now flag it, and the explanation was rewritten to argue for the stored answer. |
+| Reported "20 wrong out of 35" in batch 3 when only 4 answers were actually wrong; the other 16 were short or tautological explanations plus added dates | R10. Separate factual errors from explanation quality. The owner verified with Google and found 5, not 20, which destroyed trust in the whole report. |
+
+---
+
+## 10. Where things live
+
+```
+audit/
+  RULES.md                  this file
+  audit_file.py             the gate
+  report.py                 report generator (git diff based)
+  write_json.py             format-preserving writer — use this, never json.dump
+  coverage.py               file registry: audited vs pending, no repeats
+  progress.py               running counter between pushes
+  progress.json             push cycle state (threshold, cycles, settled batches)
+  ledger-<file-stem>.json   machine-readable record per file
+  verified-<file-stem>.json high-risk answers checked against a source, with URLs
+  report-batch-<NN>.md      human-readable report per batch
+```
+
+Ledger entry shape:
+
+```json
+{
+  "batch": 1,
+  "file": "data/content/gk/ahom-foundation.json",
+  "questions": 70,
+  "gate": "PASS (70/70)",
+  "summary": {
+    "scanned": 70,
+    "wrong_found": 3,
+    "fixed": 3,
+    "already_correct": 6,
+    "removed": 0,
+    "factual_wrong": 3,
+    "structural_fixes": 1,
+    "question_level_fixes": 4,
+    "explanation_rewrites": 63,
+    "total_corrections": 64
+  },
+  "sources": ["https://en.wikipedia.org/wiki/Sukapha"]
+}
+```
+
+---
+
+## 11. Progress
+
+| Batch | File | Q | Factual | Structural | Explan. | Removed | Gate | Parity | Report |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | `ahom-foundation.json` | 70 | 3 | 1 | 63 | 0 | PASS | OK 63/63 | `report-batch-01.md` |
+| 2 | `ahom-administration.json` | 90 | 8 | 3 | 84 | 0 | PASS | OK 84/84 | `report-batch-02.md` |
+| 3 | `ahom-dynasty-architecture-assam.json` | 35 | 4 | 0 | 20 | 0 | PASS | OK 20/20 | `report-batch-03.md` |
+| 4 | `ahom-mughal-conflicts.json` | 70 | 1 | 0 | 63 | 0 | PASS | OK 63/63 | `report-batch-04.md` |
+| 5 | `ancient-art-arch-lit.json` | 51 | 1 | 0 | 45 | 0 | PASS | OK 45/45 | `report-batch-05.md` |
+| 6 | `ancient-assam.json` | 300 | 3 | 0 | 121 | 0 | PASS | OK 121/121 | `report-batch-06.md` |
+| | **Total** | **616** | **20** | **4** | **396** | **0** | **6/6** | **OK 396/396** | |
+
+**Running total: 20 factual errors + 4 structural = 24 counted. 396 explanations improved, all in both languages.**
+Target is 100 counted, so 76 more to go. Nothing pushed yet.
+
+Batch 6 carries 3 factual errors, not 0. Its first pass reported zero because most
+answers were judged from memory; a second pass over the 163 high-risk answers
+found three (Q186, Q294, Q157). The record is in `audit/verified-ancient-assam.json`:
+163 high-risk answers, 148 confirmed against a source, 3 corrected, 12 with no
+source found and left as they were.
+Run `python3 audit/progress.py` for the live number, never count from memory.
+
+### Bilingual coverage of the six closed batches
+
+Measured on 2026-12-15. Every figure is per question, and every file covers both
+languages completely.
+
+| File | Q | AS explanation present | AS/EN min ratio | Untranslated option | EN-only edits |
+|---|---|---|---|---|---|
+| ahom-foundation | 70 | 70/70 | 0.73 | 0 | 0 |
+| ahom-administration | 90 | 90/90 | 0.63 | 0 | 0 |
+| ahom-dynasty-architecture-assam | 35 | 35/35 | 0.54 | 0 | 0 |
+| ahom-mughal-conflicts | 70 | 70/70 | 0.71 | 0 | 0 |
+| ancient-art-arch-lit | 51 | 51/51 | 0.67 | 0 | 0 |
+| ancient-assam | 300 | 300/300 | 0.60 | 0 | 0 |
+| **Total** | **616** | **616/616** | **0.54** | **0** | **0** |
+
+An option with no Assamese text is allowed only when it carries no words — a
+year like `1639`, or `(iv), (ii), (i), (iii)`. Those are language neutral and the
+gate skips them. Any option holding real English words must be translated.
+
+### Explanation is always about the stored correct answer
+
+Measured with the gate's `mentions()` helper, which matches a distinctive word,
+a 6-character stem, or the digits of the answer:
+
+| File | Explanation names the correct answer |
+|---|---|
+| ahom-foundation | 69/70 |
+| ahom-administration | 83/90 |
+| ahom-dynasty-architecture-assam | 35/35 |
+| ahom-mughal-conflicts | 70/70 |
+| ancient-art-arch-lit | 51/51 |
+| ancient-assam | 295/300 |
+| **Total** | **603/616 (97.9%)** |
+
+The remaining 13 are spelling and synonym variants, each checked by hand and
+confirmed to describe the correct answer: `Barbarua`/`Borbarua`, `Hilly
+tracts`/`hills`, `Taxes`/`tax`, `The military`/`army`, `13`/`thirteen`,
+`Yoni (womb)`/`yoni`. No question argues for a wrong option.
+
+### Coverage status (measured 2026-12-15)
+
+| | Files | Questions |
+|---|---|---|
+| Audited (has a ledger) | **6** | **616** |
+| Pending (no ledger) | **1366** | **119,239** |
+| Total | **1372** | **119,855** |
+
+`python3 audit/coverage.py --check` must print `PASS` before a batch is opened
+and again after it is closed. The audited count only goes up: a file that has a
+ledger is never opened again unless its ledger goes `STALE`.
+
+### Next batch
+
+Continue alphabetically through `data/content/gk/`. After `ahom-*`, the next
+stems in the same folder follow the same pattern. `python3 audit/coverage.py
+--next` prints the pending file with the smallest question count; use it rather
+than guessing. Check the size first:
+
+```bash
+python3 -c "
+import json,sys
+d=json.load(open(sys.argv[1],encoding='utf8'))
+print(len(d['questions'] if isinstance(d,dict) else d))" <file>
+```
+
+### Decisions already made by the owner
+
+- Duplicates across exam books are normal and expected — do not chase them.
+- Do not remove questions.
+- One file per batch, complete regardless of size.
+- Report per batch with counts and details.
+- The owner pushes, not the agent.
