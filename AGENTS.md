@@ -186,15 +186,16 @@ carry all of them:
 1. **Hero card** — icon, version, size, updated date, format, package name,
    minimum Android version, price, developer, the download button and the
    "Official app of axomexam.in" note.
-2. **"This is axomexam.in's own app"** (`#about`) — the first-party statement:
+2. **What the app looks like** (`#screenshots`) — four phone screenshots with
+   captions: home, mock test, and the same question in English and in Assamese.
+   Sits directly under the download card, so a reader sees the app before
+   reading about it. `images/app/app-*.webp`, 560x1244, one per file. They must
+   be regenerated whenever the UI changes (recipe below).
+3. **"This is axomexam.in's own app"** (`#about`) — the first-party statement:
    who publishes it, where it is hosted, what it is built from, who signed it,
    the package name, and its relationship (none) to Google Play and to
    government bodies. Plus the "what this page guarantees" list.
-3. **What's inside the app** — the feature grid.
-4. **What the app looks like** (`#screenshots`) — four phone screenshots with
-   captions: home, mock test, and the same question in English and in Assamese.
-   `images/app/app-*.webp`, 560x1244, one per file. They must be regenerated
-   whenever the UI changes (recipe below).
+4. **What's inside the app** — the feature grid.
 5. **How to install** (`#install`) — the step-by-step, including the
    "Install unknown apps" permission and the Play Protect explanation.
 6. **If the install does not work** (`#troubleshooting`) — the error table:
