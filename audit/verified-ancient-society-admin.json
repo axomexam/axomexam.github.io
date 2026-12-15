@@ -1,0 +1,94 @@
+{
+  "batch": 9,
+  "file": "data/content/gk/ancient-society-admin.json",
+  "questions": 30,
+  "verified_on": "2026-12-15",
+  "method": "Wikipedia API extracts. Three articles fetched (Kamarupa, Kamakhya Temple, Varman dynasty) plus the Bhaskaravarman extract already on file. This file is mostly definitional social history, so most answers need no source; the dated and titled claims were checked.",
+  "counts": {
+    "high_risk_answers": 30,
+    "confirmed_by_source": 8,
+    "definitional_or_general": 22,
+    "corrected": 0,
+    "note": "No wrong answer in this batch. The defects were structural: 17 Assamese answer strings paraphrased their option instead of copying it."
+  },
+  "corrected": [],
+  "confirmed": [
+    {
+      "q": 1,
+      "answer": "The king (Maharajadhiraja)",
+      "note": "Mahendravarman 'assumed the title of Maharajadhiraja (king-of-kings)' in the late fifth century",
+      "source": "https://en.wikipedia.org/wiki/Varman_dynasty"
+    },
+    {
+      "q": 3,
+      "answer": "Mantriparishad",
+      "note": "'The king was advised by a council of ministers (Mantriparisada), and Xuanzang mentions a meeting Bhaskaravarman had with his ministers'",
+      "source": "https://en.wikipedia.org/wiki/Kamarupa"
+    },
+    {
+      "q": 8,
+      "answer": "Monasteries and pilgrims like Xuanzang's visits",
+      "note": "'Xuanzang wrote that Bhaskaravarman followed Hindu religious traditions and was not Buddhist'",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 9,
+      "answer": "Goddess Kamakhya (Shakti)",
+      "note": "Kamakhya is the Shakti shrine of Kamarupa on Nilachal hill",
+      "source": "https://en.wikipedia.org/wiki/Kamakhya_Temple"
+    },
+    {
+      "q": 10,
+      "answer": "The cult of the Mother Goddess (Kamakhya)",
+      "note": "worship of Kamakhya predates the Kamarupa kingdom",
+      "source": "https://en.wikipedia.org/wiki/Kamakhya_Temple"
+    },
+    {
+      "q": 15,
+      "answer": "The goddess Kamakhya",
+      "note": "Kalika Purana and Yogini Tantra treat Kamakhya as the tutelary shrine",
+      "source": "https://en.wikipedia.org/wiki/Kamakhya_Temple"
+    },
+    {
+      "q": 16,
+      "answer": "Guwahati (Gauhati) area",
+      "note": "the old capital is presumed to be Pragjyotishpura, near Dispur and Guwahati",
+      "source": "https://en.wikipedia.org/wiki/Varman_dynasty"
+    },
+    {
+      "q": 25,
+      "answer": "Vedic sacrifices like asvamedha and rajasuya",
+      "note": "'Mahendravarman (470-494) performed two horse sacrifices'",
+      "source": "https://en.wikipedia.org/wiki/Varman_dynasty"
+    },
+    {
+      "q": 26,
+      "answer": "The Gupta administration",
+      "note": "'The Varman's modeled themselves after the Gupta's'",
+      "source": "https://en.wikipedia.org/wiki/Varman_dynasty"
+    }
+  ],
+  "no_source_found": [
+    {
+      "q": 13,
+      "answer": "China, Tibet and Southeast Asian regions",
+      "why": "trade routes are described generally, not for Kamarupa specifically"
+    },
+    {
+      "q": 17,
+      "answer": "Comparatively respected but within a patriarchal society",
+      "why": "social position of women is not summarised in the articles fetched"
+    },
+    {
+      "q": 18,
+      "answer": "A standing army with elephants and cavalry",
+      "why": "military organisation not described in the extracts"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Kamarupa",
+    "https://en.wikipedia.org/wiki/Varman_dynasty",
+    "https://en.wikipedia.org/wiki/Kamakhya_Temple",
+    "https://en.wikipedia.org/wiki/Bhaskaravarman"
+  ]
+}

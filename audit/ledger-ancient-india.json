@@ -1,0 +1,35 @@
+{
+  "batch": 11,
+  "file": "data/content/gk/ancient-india.json",
+  "questions": 350,
+  "shape": "split (q{en,as} / a{en,as} / options{en[],as[]})",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/ancient-india.json --check -> PASS (350/350 clean)",
+  "summary": {
+    "scanned": 350,
+    "wrong_found": 0,
+    "fixed": 0,
+    "already_correct": 55,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "question_level_fixes": 0,
+    "explanation_rewrites": 295,
+    "total_corrections": 295,
+    "note": "The largest file so far, and the first with no wrong answer at all. 295 of 350 explanations simply restated their own answer, so a student reading one learned nothing beyond the option they had already picked. Every one now carries a fact: a date, a place, a source, or the reason the answer is what it is. No answer, option or correct index was touched, so all 350 questions still test exactly what they did."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Samudragupta",
+    "https://en.wikipedia.org/wiki/Kanishka",
+    "https://en.wikipedia.org/wiki/Nalanda_mahavihara",
+    "https://en.wikipedia.org/wiki/Bahmani_Kingdom",
+    "https://en.wikipedia.org/wiki/Aihole_inscription"
+  ],
+  "factual_fixes": [],
+  "verification": {
+    "file": "audit/verified-ancient-india.json",
+    "high_risk": 350,
+    "confirmed_by_source": 4,
+    "corrected": 0
+  }
+}

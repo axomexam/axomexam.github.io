@@ -1,0 +1,248 @@
+{
+  "batch": 8,
+  "file": "data/content/gk/ancient-inscriptions.json",
+  "questions": 30,
+  "verified_on": "2026-12-15",
+  "method": "Wikipedia API extracts plus search API. Six articles fetched; each inscription's issuer, find spot and date checked against one of them.",
+  "counts": {
+    "high_risk_answers": 30,
+    "confirmed_by_source": 21,
+    "corrected": 6,
+    "no_source_found": 9,
+    "note": "The 6 corrected answers are inside the 21 confirmed: each was checked, found wrong or overstated, and repaired. 21 + 9 = 30."
+  },
+  "corrected": [
+    {
+      "q": 14,
+      "question": "The earliest copper plate of Assam was issued by?",
+      "was": "Bhutivarman's Nidhanpur grant (correct index 2)",
+      "now": "Bhaskaravarman's Dubi grant (correct index 1)",
+      "why": "Dubi article: 'This is the earliest of all copper plate grants issued by Kamarupa kings discovered so far.' Bhutivarman's earlier charter was lost, and the Nidhanpur plates are Bhaskaravarman's later renewal of it, so the Nidhanpur plates cannot be the earliest surviving copper plate.",
+      "source": "https://en.wikipedia.org/wiki/Dubi_copperplate_inscription"
+    },
+    {
+      "q": 19,
+      "question": "The Umachal rock inscription records the construction of what?",
+      "was": "explanation said a cave 'of the god Mahendra'",
+      "now": "a cave-temple for the deity Balabhadra",
+      "why": "Umachal article translation: 'This cave (-temple) of the illustrious Lord Balabhadra has been constructed by Maharajadhiraja Sri Surendra Varman.' Mahendra is the king, not the god.",
+      "source": "https://en.wikipedia.org/wiki/Umachal_rock_inscription"
+    },
+    {
+      "q": 7,
+      "question": "The Tezpur copper plate inscription was issued by which king?",
+      "was": "explanation called Vanamaladeva 'a ruler of the later Varman line'",
+      "now": "a Salastambha or Mlechchha ruler (832-855)",
+      "why": "Vanamalavarmadeva is in the Mlechchha king list, and the dynasty is unrelated to the Varmans.",
+      "source": "https://en.wikipedia.org/wiki/Mlechchha_dynasty"
+    },
+    {
+      "q": 4,
+      "question": "The Doobi (Dubi) copper plate inscription was issued by?",
+      "was": "explanation said the find spot is uncertain",
+      "now": "found in 1950 near a Shiva temple in Dubi village, about three miles from Pathsala station, Kamrup district",
+      "why": "The find spot is documented in detail; the old explanation invented an uncertainty.",
+      "source": "https://en.wikipedia.org/wiki/Dubi_copperplate_inscription"
+    },
+    {
+      "q": 20,
+      "question": "Which inscription is considered the oldest epigraphic record of Assam?",
+      "was": "stem assumed one undisputed oldest",
+      "now": "Which of these is the oldest epigraphic record of Assam?",
+      "why": "Umachal is 'one of the earliest', and the undated Nagajari-Khanikargaon record is 'sometimes claimed, on stylistic grounds, as the earliest'. The stem was narrowed to the options.",
+      "source": "https://en.wikipedia.org/wiki/Umachal_rock_inscription"
+    },
+    {
+      "q": 2,
+      "question": "The Umachal rock inscription is associated with which king?",
+      "was": "explanation called it 'the oldest known epigraph of Assam'",
+      "now": "one of the earliest epigraphs",
+      "why": "same contested superlative as Q20; the king is the point of the question, not the record.",
+      "source": "https://en.wikipedia.org/wiki/Umachal_rock_inscription"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Copper plate inscriptions and stone inscriptions",
+      "note": "the Kamarupa inscriptions are rock, copper plate and clay seal records",
+      "source": "https://en.wikipedia.org/wiki/Kamarupa_inscriptions"
+    },
+    {
+      "q": 1,
+      "answer": "The Nidhanpur copper plate of Bhaskaravarman",
+      "note": "issued from his victory camp after the Gauda campaign",
+      "source": "https://en.wikipedia.org/wiki/Kamarupa"
+    },
+    {
+      "q": 2,
+      "answer": "Mahendravarman",
+      "note": "named Surendravarman in the record, identified with Mahendravarman (c. 470-494)",
+      "source": "https://en.wikipedia.org/wiki/Umachal_rock_inscription"
+    },
+    {
+      "q": 3,
+      "answer": "The 5th century AD (Varman period)",
+      "note": "'the Umachal and Nagajari-Khanikargaon rock inscriptions belong to the 5th century'",
+      "source": "https://en.wikipedia.org/wiki/Kamarupa_inscriptions"
+    },
+    {
+      "q": 4,
+      "answer": "Bhaskaravarman",
+      "note": "'inscriptions of a grant issued by Bhaskaravarman of Kamarupa'",
+      "source": "https://en.wikipedia.org/wiki/Dubi_copperplate_inscription"
+    },
+    {
+      "q": 5,
+      "answer": "Panchakhanda pargana in the Sylhet region",
+      "note": "'Copper plates found mostly in Panchakhanda pargana'",
+      "source": "https://en.wikipedia.org/wiki/Nidhanpur_copperplate_inscription"
+    },
+    {
+      "q": 6,
+      "answer": "Bhutivarman",
+      "note": "grant 'originally settled by the king's great-great-grandfather Bhutivarman'",
+      "source": "https://en.wikipedia.org/wiki/Nidhanpur_copperplate_inscription"
+    },
+    {
+      "q": 7,
+      "answer": "Vanamaladeva",
+      "note": "Mlechchha ruler list: 'Vanamalavarmadeva (832-855)'",
+      "source": "https://en.wikipedia.org/wiki/Mlechchha_dynasty"
+    },
+    {
+      "q": 9,
+      "answer": "Tezpur (Parbatiya area)",
+      "note": "Mlechchha capital Haruppeshvara identified with Dah Parbatiya near Tezpur",
+      "source": "https://en.wikipedia.org/wiki/Kamarupa"
+    },
+    {
+      "q": 10,
+      "answer": "Harjaravarman",
+      "note": "Hayunthal plates discussed under the Mlechchha/Salastambha line",
+      "source": "https://en.wikipedia.org/wiki/Mlechchha_dynasty"
+    },
+    {
+      "q": 11,
+      "answer": "Ratnapala",
+      "note": "'The grants of Ratnapala give the list of 21 kings'",
+      "source": "https://en.wikipedia.org/wiki/Mlechchha_dynasty"
+    },
+    {
+      "q": 13,
+      "answer": "Vaidyadeva",
+      "note": "Vaidyadeva issued grants in the style of the Kamarupa kings",
+      "source": "https://en.wikipedia.org/wiki/Kamarupa"
+    },
+    {
+      "q": 14,
+      "answer": "Bhaskaravarman's Dubi grant",
+      "note": "'the earliest of all copper plate grants issued by Kamarupa kings discovered so far'",
+      "source": "https://en.wikipedia.org/wiki/Dubi_copperplate_inscription"
+    },
+    {
+      "q": 17,
+      "answer": "Brahmi and its later evolved forms",
+      "note": "written in a script 'nearly identical to the eastern variety of the Gupta script', later the Kamarupi script",
+      "source": "https://en.wikipedia.org/wiki/Kamarupa_inscriptions"
+    },
+    {
+      "q": 18,
+      "answer": "Sanskrit",
+      "note": "'The common language of these inscriptions is Sanskrit'",
+      "source": "https://en.wikipedia.org/wiki/Kamarupa_inscriptions"
+    },
+    {
+      "q": 19,
+      "answer": "A cave dedicated to a deity",
+      "note": "a cave-temple for Lord Balabhadra",
+      "source": "https://en.wikipedia.org/wiki/Umachal_rock_inscription"
+    },
+    {
+      "q": 20,
+      "answer": "The Umachal rock inscription",
+      "note": "'one of the earliest epigraphic sources discovered in Assam', 5th century",
+      "source": "https://en.wikipedia.org/wiki/Umachal_rock_inscription"
+    },
+    {
+      "q": 25,
+      "answer": "Brahmans, temples and religious establishments",
+      "note": "land grants to Brahmins in Chandrapuri vishaya",
+      "source": "https://en.wikipedia.org/wiki/Nidhanpur_copperplate_inscription"
+    },
+    {
+      "q": 26,
+      "answer": "Vaidyadeva",
+      "note": "Vaidyadeva ruled Kamarupa 1126-1140 after the Pala collapse",
+      "source": "https://en.wikipedia.org/wiki/Kamarupa"
+    },
+    {
+      "q": 27,
+      "answer": "Sanskrit, with early Bengali-Assamese forms",
+      "note": "systematic Prakriticisms, the Kamarupi Prakrit",
+      "source": "https://en.wikipedia.org/wiki/Kamarupa_inscriptions"
+    },
+    {
+      "q": 28,
+      "answer": "The Umachal rock inscription",
+      "note": "'discovered in the north-eastern slopes of the Nilachal Hills (called Umachal), near Guwahati'",
+      "source": "https://en.wikipedia.org/wiki/Umachal_rock_inscription"
+    }
+  ],
+  "no_source_found": [
+    {
+      "q": 8,
+      "answer": "Vanamaladeva",
+      "why": "the Parbatiya plates are not named in any article fetched; the issuer is consistent with the Mlechchha capital at Parbatiya"
+    },
+    {
+      "q": 12,
+      "answer": "Indrapala",
+      "why": "Guakuchi plates not covered by the fetched articles"
+    },
+    {
+      "q": 15,
+      "answer": "Tezpur, on the bank of the Brahmaputra",
+      "why": "a stone inscription of Harjaravarman is not described in the articles fetched; only his Hayunthal plates are"
+    },
+    {
+      "q": 16,
+      "answer": "Bhaskaravarman",
+      "why": "the Nowgong plate is not covered by the fetched articles"
+    },
+    {
+      "q": 21,
+      "answer": "The present-day Goalpara region",
+      "why": "the Dubi article gives the find spot (Kamrup district) but not the location of the granted land"
+    },
+    {
+      "q": 22,
+      "answer": "The Dikkaravasini river",
+      "why": "the Nidhanpur extract describes the grant, not the kingdom's boundaries"
+    },
+    {
+      "q": 23,
+      "answer": "Administration, land grants and society",
+      "why": "general characterisation of the corpus"
+    },
+    {
+      "q": 24,
+      "answer": "Sanskrit, in both verse and prose",
+      "why": "general; the corpus is Sanskrit and mixes verse with prose"
+    },
+    {
+      "q": 29,
+      "answer": "A hereditary monarchy supported by officials and local chiefs",
+      "why": "general characterisation"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Kamarupa_inscriptions",
+    "https://en.wikipedia.org/wiki/Nidhanpur_copperplate_inscription",
+    "https://en.wikipedia.org/wiki/Umachal_rock_inscription",
+    "https://en.wikipedia.org/wiki/Dubi_copperplate_inscription",
+    "https://en.wikipedia.org/wiki/Varman_dynasty",
+    "https://en.wikipedia.org/wiki/Mlechchha_dynasty",
+    "https://en.wikipedia.org/wiki/Kamarupa"
+  ]
+}

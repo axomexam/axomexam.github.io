@@ -1,0 +1,123 @@
+{
+  "batch": 10,
+  "file": "data/content/gk/ancient-sources.json",
+  "questions": 25,
+  "verified_on": "2026-12-15",
+  "method": "Wikipedia API extracts (Kamarupa, Bhaskaravarman, Varman dynasty, Kamakhya Temple). Each source-attribution claim checked for the text it names.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 9,
+    "definitional_or_general": 16,
+    "corrected": 1,
+    "note": "No wrong answer. Every explanation was a restatement of its own answer, so all 25 were rewritten. One over-claim was trimmed: Wang Xuance was not documented as visiting Kamarupa in the source used."
+  },
+  "corrected": [
+    {
+      "q": 18,
+      "was": "explanation said Wang Xuance 'reached Kamarupa' and was helped on his way by Bhaskaravarman",
+      "now": "says his account mentions Kamarupa",
+      "why": "the Bhaskaravarman article documents Wang Xuance's visit to Harshavardhana's court after 648 CE, not a Kamarupa visit",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 4,
+      "answer": "643 AD",
+      "note": "'Xuanzang visited Bhaskaravarman's court around 643 CE'",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 5,
+      "answer": "The Harshacharita",
+      "note": "'Bhaskaravarman sent an envoy, Hangsavega, to Thaneswar to form an alliance'; the event is recorded by Bana",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 8,
+      "answer": "The Allahabad pillar inscription of Samudragupta",
+      "note": "'Samudragupta's pillar inscription mentions it as a frontier kingdom'",
+      "source": "https://en.wikipedia.org/wiki/Kamarupa"
+    },
+    {
+      "q": 9,
+      "answer": "Samudragupta",
+      "note": "the Allahabad pillar inscription is Samudragupta's prashasti",
+      "source": "https://en.wikipedia.org/wiki/Kamarupa"
+    },
+    {
+      "q": 14,
+      "answer": "The Varman dynasty period",
+      "note": "Nidhanpur is Bhaskaravarman's renewal of Bhutivarman's grant",
+      "source": "https://en.wikipedia.org/wiki/Kamarupa"
+    },
+    {
+      "q": 15,
+      "answer": "Bhaskaravarman",
+      "note": "the Hangsavega embassy formed the alliance against Gauda",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 17,
+      "answer": "Guwahati",
+      "note": "capital presumed to be Pragjyotishpura, near Guwahati and Dispur",
+      "source": "https://en.wikipedia.org/wiki/Varman_dynasty"
+    },
+    {
+      "q": 18,
+      "answer": "Wang-Hiuen-tse",
+      "note": "'the envoy Wang Xuance visited Harshavardhana's court'",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 22,
+      "answer": "Pushyavarman",
+      "note": "'established by Pushyavarman, a contemporary of Samudragupta'",
+      "source": "https://en.wikipedia.org/wiki/Varman_dynasty"
+    },
+    {
+      "q": 1,
+      "answer": "Kamarupa (ancient Assam)",
+      "note": "Kamakhya on Nilachal hill is the Shakti shrine of Kamarupa",
+      "source": "https://en.wikipedia.org/wiki/Kamakhya_Temple"
+    }
+  ],
+  "no_source_found": [
+    {
+      "q": 2,
+      "answer": "The Mahabharata and the Puranas",
+      "why": "Pragjyotisha in the epics is standard, but the fetched articles do not treat it"
+    },
+    {
+      "q": 7,
+      "answer": "Ramacharita",
+      "why": "Sandhyakar Nandi's Ramacharitam is not covered in the articles fetched"
+    },
+    {
+      "q": 11,
+      "answer": "The Bhauma (Naraka) dynasty",
+      "why": "the Bhauma line is not discussed in the fetched extracts"
+    },
+    {
+      "q": 19,
+      "answer": "The Dikkaravasini (Dikshu) river in the east",
+      "why": "the Yogini Tantra boundary formula is not in the articles fetched"
+    },
+    {
+      "q": 23,
+      "answer": "The legend of Kamadeva",
+      "why": "the etymology is standard but not in the fetched extracts"
+    },
+    {
+      "q": 24,
+      "answer": "Ambari",
+      "why": "the Ambari excavations are not covered in the articles fetched"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Kamarupa",
+    "https://en.wikipedia.org/wiki/Bhaskaravarman",
+    "https://en.wikipedia.org/wiki/Varman_dynasty",
+    "https://en.wikipedia.org/wiki/Kamakhya_Temple"
+  ]
+}
