@@ -1,0 +1,46 @@
+{
+  "batch": 14,
+  "file": "data/content/gk/advent-of-europeans.json",
+  "questions": 50,
+  "shape": "split (q{en,as} / a{en,as} / options{en[],as[]})",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/advent-of-europeans.json --check -> PASS (50/50 clean)",
+  "summary": {
+    "scanned": 50,
+    "wrong_found": 2,
+    "fixed": 2,
+    "already_correct": 0,
+    "removed": 0,
+    "factual_wrong": 2,
+    "structural_fixes": 0,
+    "question_level_fixes": 2,
+    "language_fixes": 1,
+    "explanation_rewrites": 50,
+    "total_corrections": 52,
+    "note": "Two wrong answers. The Dutch factory at Masulipatnam is 1605, not 1610. And Q35 said the Danes were the last Europeans to arrive 'followed by the French', which defeats itself: if the French came after the Danes, the French were last. No French option existed, so the stem now asks which of the four listed powers came last, and the explanation carries the caveat. Q44's four Latin and French mottoes had no Assamese at all; each now has a gloss. All fifty explanations were rewritten, since the file had almost none worth reading."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dutch_East_India_Company",
+    "https://en.wikipedia.org/wiki/East_India_Company"
+  ],
+  "factual_fixes": [
+    {
+      "q": 9,
+      "was": "Masulipatnam (1610 AD)",
+      "now": "Masulipatnam (1605 AD)",
+      "why": "first Dutch factory on Indian soil, 1605"
+    },
+    {
+      "q": 35,
+      "was": "The Danish, followed by the French",
+      "now": "The Danish, among the four listed",
+      "why": "the original answer contradicted itself"
+    }
+  ],
+  "verification": {
+    "file": "audit/verified-advent-of-europeans.json",
+    "high_risk": 50,
+    "confirmed_by_source": 4,
+    "corrected": 2
+  }
+}

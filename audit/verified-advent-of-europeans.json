@@ -1,0 +1,74 @@
+{
+  "batch": 14,
+  "file": "data/content/gk/advent-of-europeans.json",
+  "questions": 50,
+  "verified_on": "2026-12-15",
+  "method": "Two articles fetched (Dutch East India Company, East India Company) and searched for the factory dates and the farmans. The Portuguese and French chronology rests on the standard dates, checked against the narrative in those extracts.",
+  "counts": {
+    "high_risk_answers": 50,
+    "confirmed_by_source": 4,
+    "definitional_or_general": 44,
+    "no_source_found": 2,
+    "corrected": 2,
+    "note": "Two answers were wrong: the Dutch Masulipatnam factory is 1605, not 1610, and the Danes are not the last Europeans to arrive, because the French came in 1664."
+  },
+  "corrected": [
+    {
+      "q": 9,
+      "was": "Masulipatnam (1610 AD)",
+      "now": "Masulipatnam (1605 AD)",
+      "why": "'The company's first temporary factory on Indian soil was established in 1605 at Masulipatnam on the Andhra Coast'",
+      "source": "https://en.wikipedia.org/wiki/Dutch_East_India_Company"
+    },
+    {
+      "q": 35,
+      "question": "Which was the last European power to arrive in India?",
+      "was": "The Danish, followed by the French",
+      "now": "Which of these European powers arrived in India last? -> The Danish",
+      "why": "the answer contradicted itself: if the French followed the Danes, the French were last. No French option existed, so the stem now asks which of the listed powers came last",
+      "source": null
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 9,
+      "answer": "Masulipatnam, 1605",
+      "note": "first temporary factory 1605 at Masulipatnam",
+      "source": "https://en.wikipedia.org/wiki/Dutch_East_India_Company"
+    },
+    {
+      "q": 10,
+      "answer": "Surat 1613 is the first permanent English factory",
+      "note": "'its First Permanent Factory was established in 1613 at Surat'",
+      "source": "https://en.wikipedia.org/wiki/East_India_Company"
+    },
+    {
+      "q": 18,
+      "answer": "Thomas Best, Swally 1612",
+      "note": "'The company achieved a major victory over the Portuguese in the Battle of Swally in 1612, at Suvali in Surat'",
+      "source": "https://en.wikipedia.org/wiki/East_India_Company"
+    },
+    {
+      "q": 19,
+      "answer": "Surat 1613",
+      "note": "first permanent factory 1613 at Surat",
+      "source": "https://en.wikipedia.org/wiki/East_India_Company"
+    }
+  ],
+  "no_source_found": [
+    {
+      "q": 35,
+      "answer": "The Danish",
+      "why": "the sources fetched do not rank the arrivals, and the French are absent from the option list"
+    },
+    {
+      "q": 45,
+      "answer": "Sir Thomas Roe",
+      "why": "the extract cut off before the farman of 1615; the stem no longer claims it was the first"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Dutch_East_India_Company",
+    "https://en.wikipedia.org/wiki/East_India_Company"
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "batch": 12,
+  "file": "data/content/gk/article-371b-assam-accord.json",
+  "questions": 25,
+  "verified_on": "2026-12-15",
+  "method": "Wikipedia Assam Accord article fetched and searched for the signing date, venue, signatories and the three migration categories. The Article 371B questions rest on the constitutional text, which is fixed.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 8,
+    "definitional_or_general": 16,
+    "corrected": 1,
+    "note": "One wrong answer: the Accord was signed in New Delhi, not at Raj Bhavan Guwahati."
+  },
+  "corrected": [
+    {
+      "q": 8,
+      "question": "Where was the Assam Accord signed?",
+      "was": "At Raj Bhavan, Guwahati (correct index 2)",
+      "now": "In Delhi (correct index 1)",
+      "why": "'It was signed in the presence of the then-Prime Minister Rajiv Gandhi in New Delhi on 15 August 1985.'",
+      "source": "https://en.wikipedia.org/wiki/Assam_Accord"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 7,
+      "answer": "On 15 August 1985",
+      "note": "signed 'on 15 August 1985'",
+      "source": "https://en.wikipedia.org/wiki/Assam_Accord"
+    },
+    {
+      "q": 8,
+      "answer": "In Delhi",
+      "note": "signed 'in New Delhi'",
+      "source": "https://en.wikipedia.org/wiki/Assam_Accord"
+    },
+    {
+      "q": 9,
+      "answer": "Government of India and the leaders of the Assam Agitation",
+      "note": "'a Memorandum of Settlement signed between representatives of the Government of India and the leaders of the Assam Movement'",
+      "source": "https://en.wikipedia.org/wiki/Assam_Accord"
+    },
+    {
+      "q": 10,
+      "answer": "Prime Minister Rajiv Gandhi",
+      "note": "signed 'in the presence of the then-Prime Minister Rajiv Gandhi'",
+      "source": "https://en.wikipedia.org/wiki/Assam_Accord"
+    },
+    {
+      "q": 14,
+      "answer": "25 March 1971",
+      "note": "'identify and deport all refugees and migrants after March 25 1971'",
+      "source": "https://en.wikipedia.org/wiki/Assam_Accord"
+    },
+    {
+      "q": 15,
+      "answer": "They were to be regularized",
+      "note": "'accept all migrants who had entered into Assam prior to 1 January 1966'",
+      "source": "https://en.wikipedia.org/wiki/Assam_Accord"
+    },
+    {
+      "q": 16,
+      "answer": "Names deleted from the electoral rolls for 10 years",
+      "note": "the 1966-1971 category lost voting rights for ten years",
+      "source": "https://en.wikipedia.org/wiki/Assam_Accord"
+    },
+    {
+      "q": 17,
+      "answer": "They were to be detected and deported",
+      "note": "the post-1971 category was to be deported",
+      "source": "https://en.wikipedia.org/wiki/Assam_Accord"
+    }
+  ],
+  "no_source_found": [
+    {
+      "q": 0,
+      "answer": "Article 371B",
+      "why": "constitutional text, not in the articles fetched"
+    },
+    {
+      "q": 5,
+      "answer": "Nagaland",
+      "why": "Article 371A is fixed by the Constitution"
+    },
+    {
+      "q": 6,
+      "answer": "Article 371F",
+      "why": "Article 371F is fixed by the Constitution"
+    },
+    {
+      "q": 18,
+      "answer": "Clause 6",
+      "why": "the extract did not enumerate the clauses"
+    },
+    {
+      "q": 20,
+      "answer": "December 1985; Prafulla Kumar Mahanta",
+      "why": "not in the extract fetched"
+    },
+    {
+      "q": 22,
+      "answer": "Supreme Court supervision",
+      "why": "not in the extract fetched"
+    },
+    {
+      "q": 23,
+      "answer": "In 2019",
+      "why": "not in the extract fetched"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Assam_Accord"
+  ]
+}

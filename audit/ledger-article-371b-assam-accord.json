@@ -1,0 +1,38 @@
+{
+  "batch": 12,
+  "file": "data/content/gk/article-371b-assam-accord.json",
+  "questions": 25,
+  "shape": "flat (question_en/as, answer_en/as, options[list of {en,as}])",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/article-371b-assam-accord.json --check -> PASS (25/25 clean)",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 1,
+    "fixed": 1,
+    "already_correct": 3,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 3,
+    "question_level_fixes": 1,
+    "explanation_rewrites": 22,
+    "total_corrections": 23,
+    "note": "One wrong answer, and it was the kind that matters: the file placed the signing of the Assam Accord at Raj Bhavan in Guwahati, while it was signed in New Delhi. The correct index moved from 2 to 1. Three answers paraphrased their option and now copy it. Twenty-two explanations were rewritten, several of them on the three migration categories, which are the part of the Accord a candidate is most likely to be tested on."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Assam_Accord"
+  ],
+  "factual_fixes": [
+    {
+      "q": 8,
+      "was": "At Raj Bhavan, Guwahati (index 2)",
+      "now": "In Delhi (index 1)",
+      "why": "the Accord was signed in New Delhi on 15 August 1985"
+    }
+  ],
+  "verification": {
+    "file": "audit/verified-article-371b-assam-accord.json",
+    "high_risk": 25,
+    "confirmed_by_source": 8,
+    "corrected": 1
+  }
+}

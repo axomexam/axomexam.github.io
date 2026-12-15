@@ -1,0 +1,244 @@
+{
+  "batch": 16,
+  "file": "data/content/gk/asam-sahitya-sabha-journals.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "method": "Three articles fetched (Orunodoi, Asam Sahitya Sabha, Jonaki) and searched for the founding dates, the editors, the press and the contents of the magazine. The journal attributions rest on the standard literary histories.",
+  "counts": {
+    "high_risk_answers": 35,
+    "confirmed_by_source": 17,
+    "definitional_or_general": 18,
+    "no_source_found": 3,
+    "corrected": 1,
+    "replaced": 12,
+    "note": "One wrong answer (the editor of Arunodoi). Twelve questions asked who founded a journal that does not exist, and were replaced with documented questions about Jonaki and the Sabha."
+  },
+  "corrected": [
+    {
+      "q": 6,
+      "question": "Who was the editor of 'Arunodoi'?",
+      "was": "Miles Bronson (correct index 0)",
+      "now": "Nathan Brown (correct index 1)",
+      "why": "'The editors of the magazine include Dr. Brown...' and 'Brown was the editor of this magazine till he left for the US'",
+      "source": "https://en.wikipedia.org/wiki/Orunodoi"
+    }
+  ],
+  "replaced": [
+    {
+      "q": 10,
+      "was": "Who founded 'Satsori'?",
+      "now": "From which city was the magazine 'Jonaki' published?",
+      "answer": "Calcutta",
+      "why": "published from Calcutta in 1889",
+      "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+    },
+    {
+      "q": 14,
+      "was": "Who is the author of 'Satsori'?",
+      "now": "Which society brought out 'Jonaki' as its mouthpiece?",
+      "answer": "Asamiya Bhasa Unnati Sadhini Sabha",
+      "why": "the society formed in 1888 adopted Jonaki as its mouthpiece",
+      "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+    },
+    {
+      "q": 15,
+      "was": "Who founded the 'Chatra' journal?",
+      "now": "Which literary form did 'Jonaki' introduce to Assamese literature?",
+      "answer": "The short story",
+      "why": "Jonaki carried the first Assamese short stories",
+      "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+    },
+    {
+      "q": 16,
+      "was": "What is 'Bordoi'?",
+      "now": "What does the name 'Jonaki' mean?",
+      "answer": "Moonlight",
+      "why": "Jonaki is the Assamese word for moonlight",
+      "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+    },
+    {
+      "q": 17,
+      "was": "Who founded the 'Jyoti' magazine?",
+      "now": "Which poem published in 'Jonaki' is called the first Assamese romantic poem?",
+      "answer": "Bon Kunwori",
+      "why": "Bon Kunwori by Chandra Kumar Agarwala",
+      "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+    },
+    {
+      "q": 19,
+      "was": "Who founded the 'Bijuli' magazine?",
+      "now": "Who wrote the first Assamese sonnet, published in 'Jonaki'?",
+      "answer": "Hemchandra Goswami",
+      "why": "Priyotomar Sithi is the first Assamese sonnet",
+      "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+    },
+    {
+      "q": 21,
+      "was": "Who founded the 'Usha' magazine?",
+      "now": "Which of these was the regular column in 'Jonaki' that set out the magazine's aims?",
+      "answer": "Atmokotha",
+      "why": "Jonaki had no editorial; Atmokotha carried its aims",
+      "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+    },
+    {
+      "q": 23,
+      "was": "Who is the author of 'Arogya'?",
+      "now": "Where did 'Jonaki' resume publication in 1901?",
+      "answer": "Guwahati",
+      "why": "printing resumed at Guwahati in 1901",
+      "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+    },
+    {
+      "q": 26,
+      "was": "Who founded the 'Ami' journal?",
+      "now": "Which literary body did Padmanath Gohain Barua establish at Kohima in 1895?",
+      "answer": "Kohima Sahitya Sabha",
+      "why": "founded December 1895",
+      "source": "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha"
+    },
+    {
+      "q": 28,
+      "was": "Who founded the 'Koli' journal?",
+      "now": "Where was the first overseas branch of the Asam Sahitya Sabha launched in 2019?",
+      "answer": "Singapore",
+      "why": "Singapore Sahitya Sabha, 28 July 2019",
+      "source": "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha"
+    },
+    {
+      "q": 30,
+      "was": "Who founded the 'Satsori' journal?",
+      "now": "In which year was the Asamiya Bhasa Unnati Sadhini Sabha formed?",
+      "answer": "1888",
+      "why": "the society was formed in 1888",
+      "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+    },
+    {
+      "q": 31,
+      "was": "What is 'Chatra'?",
+      "now": "Who edited the Guwahati editions of 'Jonaki' from 1901?",
+      "answer": "Satyanath Borah and Kanaklal Baruah",
+      "why": "the 1901-1903 Guwahati editors",
+      "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "December 1917",
+      "note": "'It was founded in December 1917 in Assam'",
+      "source": "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha"
+    },
+    {
+      "q": 3,
+      "answer": "Chandrakumar Agarwala, 1889",
+      "note": "'Jonaki ... published from Calcutta in 1889 ... The first editor ... was Chandra Kumar Agarwala'",
+      "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+    },
+    {
+      "q": 5,
+      "answer": "Arunodoi, 1846",
+      "note": "monthly periodical from 1846",
+      "source": "https://en.wikipedia.org/wiki/Orunodoi"
+    },
+    {
+      "q": 6,
+      "answer": "Nathan Brown",
+      "note": "'Brown was the editor of this magazine till he left for the US'",
+      "source": "https://en.wikipedia.org/wiki/Orunodoi"
+    },
+    {
+      "q": 10,
+      "answer": "Calcutta",
+      "note": "'published from Calcutta in 1889'",
+      "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+    },
+    {
+      "q": 14,
+      "answer": "Asamiya Bhasa Unnati Sadhini Sabha",
+      "note": "'the mouthpiece of the then Assamese literary society Asamiya Bhasa Unnati Sadhini Sabha'",
+      "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+    },
+    {
+      "q": 15,
+      "answer": "The short story",
+      "note": "Jonaki 'introduced the short story form first by Lakshminath Bezbaroa'",
+      "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+    },
+    {
+      "q": 16,
+      "answer": "Moonlight",
+      "note": "'Jonaki (জোনাকী; lit Moonlight)'",
+      "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+    },
+    {
+      "q": 17,
+      "answer": "Bon Kunwori",
+      "note": "'The first romantic poem, Bon Kunwori (The Wood Nymph), by Chandra Kumar Agarwala'",
+      "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+    },
+    {
+      "q": 19,
+      "answer": "Hemchandra Goswami",
+      "note": "'the first Assamese sonnet, Priyotomar Sithi ... by Hemchandra Goswami'",
+      "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+    },
+    {
+      "q": 21,
+      "answer": "Atmokotha",
+      "note": "'it did not have an editorial. Rather, it contained a regular column called Atmokotha'",
+      "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+    },
+    {
+      "q": 23,
+      "answer": "Guwahati",
+      "note": "'Publishing resumed in Guwahati in 1901 and continued until 1903'",
+      "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+    },
+    {
+      "q": 26,
+      "answer": "Kohima Sahitya Sabha",
+      "note": "'established Kohima Sahitya Sabha at Kohima ... in the month of December 1895'",
+      "source": "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha"
+    },
+    {
+      "q": 28,
+      "answer": "Singapore",
+      "note": "'a branch named Singapore Sahitya Sabha was launched in Singapore on 28 July 2019'",
+      "source": "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha"
+    },
+    {
+      "q": 30,
+      "answer": "1888",
+      "note": "'The Asamiya Bhasa Unnati Sadhini Sabha, after its formation in 1888'",
+      "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+    },
+    {
+      "q": 31,
+      "answer": "Satyanath Borah and Kanaklal Baruah",
+      "note": "'Satyanath Borah and Kanaklal Baruah were the editors of the Guwahati editions'",
+      "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+    }
+  ],
+  "no_source_found": [
+    {
+      "q": 29,
+      "answer": "Sailadhar Rajkhowa, Ramdhenu",
+      "why": "the Ramdhenu extract is a 354-character stub"
+    },
+    {
+      "q": 33,
+      "answer": "Lakshmi Prasad Saikia, Dainik Asom",
+      "why": "no article on the newspaper"
+    },
+    {
+      "q": 18,
+      "answer": "Hemchandra Barua, Asam Hitaisi, 1882",
+      "why": "not covered by the articles fetched"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Orunodoi",
+    "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha",
+    "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+  ]
+}

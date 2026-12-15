@@ -1,0 +1,46 @@
+{
+  "batch": 17,
+  "file": "data/content/gk/assam-act-east-border-trade.json",
+  "questions": 35,
+  "shape": "split (q{en,as} / a{en,as} / options{en[],as[]})",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/assam-act-east-border-trade.json --check -> PASS (35/35 clean)",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 2,
+    "fixed": 2,
+    "already_correct": 26,
+    "removed": 0,
+    "factual_wrong": 2,
+    "structural_fixes": 0,
+    "question_level_fixes": 1,
+    "explanation_rewrites": 7,
+    "total_corrections": 10,
+    "note": "Two border answers were wrong. Assam's border with Bhutan runs 267 km against 262 km with Bangladesh, so Bhutan, not Bangladesh, is the longer; the correct index moves from 2 to 0. And the Bhutan-border district list included Sivasagar, which lies in Upper Assam and does not touch Bhutan, while the correct option already held the four Bodoland districts. Q31 asked about exports to China and Russia while its answer spoke of Russia and the Middle East, so the stem now matches the answer."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Assam",
+    "https://en.wikipedia.org/wiki/Bangladesh%E2%80%93India_border",
+    "https://en.wikipedia.org/wiki/Bhutan%E2%80%93India_border"
+  ],
+  "factual_fixes": [
+    {
+      "q": 4,
+      "was": "Bangladesh (index 2)",
+      "now": "Bhutan (index 0)",
+      "why": "267 km against 262 km"
+    },
+    {
+      "q": 5,
+      "was": "...and Sivasagar (in part)",
+      "now": "Baksa, Udalguri, Kokrajhar and Chirang",
+      "why": "Sivasagar does not border Bhutan"
+    }
+  ],
+  "verification": {
+    "file": "audit/verified-assam-act-east-border-trade.json",
+    "high_risk": 35,
+    "confirmed_by_source": 5,
+    "corrected": 2
+  }
+}

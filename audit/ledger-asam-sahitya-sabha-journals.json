@@ -1,0 +1,114 @@
+{
+  "batch": 16,
+  "file": "data/content/gk/asam-sahitya-sabha-journals.json",
+  "questions": 35,
+  "shape": "split (q{en,as} / a{en,as} / options{en[],as[]})",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/asam-sahitya-sabha-journals.json --check -> PASS (35/35 clean)",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 1,
+    "fixed": 1,
+    "already_correct": 6,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 12,
+    "question_level_fixes": 12,
+    "explanation_rewrites": 33,
+    "total_corrections": 46,
+    "note": "Two kinds of repair. One wrong answer: the file made Miles Bronson the editor of Arunodoi, when the source names Dr. Brown and gives Bronson the 1867 dictionary; the correct index moves from 0 to 1. Then twelve questions asked who founded a journal that does not exist, Satsori, Bordoi, Chatra, Jyoti, Bijuli, Usha, Arogya, Ami, Koli, and two more Satsori and Chatra repeats. Those were replaced with documented questions about Jonaki and the Sabha, drawn from the Jonaki and Asam Sahitya Sabha articles: the Calcutta publication, the Sadhini Sabha, the 1889 date, the meaning of the name, Bon Kunwori, Priyotomar Sithi, Atmokotha, the 1901 Guwahati editions, Kohima Sahitya Sabha, the Singapore branch, the 1888 formation and the Guwahati editors. Nothing was removed: 35 questions in, 35 out, same keys, same order."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Orunodoi",
+    "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha",
+    "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+  ],
+  "factual_fixes": [
+    {
+      "q": 6,
+      "was": "Miles Bronson (index 0)",
+      "now": "Nathan Brown (index 1)",
+      "why": "Brown edited Arunodoi; Bronson compiled the 1867 dictionary"
+    }
+  ],
+  "structural_fixes": [
+    {
+      "q": 10,
+      "was": "Who founded 'Satsori'?",
+      "now": "From which city was the magazine 'Jonaki' published?",
+      "why": "the original asked who founded a journal that does not exist"
+    },
+    {
+      "q": 14,
+      "was": "Who is the author of 'Satsori'?",
+      "now": "Which society brought out 'Jonaki' as its mouthpiece?",
+      "why": "the original asked who founded a journal that does not exist"
+    },
+    {
+      "q": 15,
+      "was": "Who founded the 'Chatra' journal?",
+      "now": "Which literary form did 'Jonaki' introduce to Assamese literature?",
+      "why": "the original asked who founded a journal that does not exist"
+    },
+    {
+      "q": 16,
+      "was": "What is 'Bordoi'?",
+      "now": "What does the name 'Jonaki' mean?",
+      "why": "the original asked who founded a journal that does not exist"
+    },
+    {
+      "q": 17,
+      "was": "Who founded the 'Jyoti' magazine?",
+      "now": "Which poem published in 'Jonaki' is called the first Assamese romantic poem?",
+      "why": "the original asked who founded a journal that does not exist"
+    },
+    {
+      "q": 19,
+      "was": "Who founded the 'Bijuli' magazine?",
+      "now": "Who wrote the first Assamese sonnet, published in 'Jonaki'?",
+      "why": "the original asked who founded a journal that does not exist"
+    },
+    {
+      "q": 21,
+      "was": "Who founded the 'Usha' magazine?",
+      "now": "Which of these was the regular column in 'Jonaki' that set out the magazine's aims?",
+      "why": "the original asked who founded a journal that does not exist"
+    },
+    {
+      "q": 23,
+      "was": "Who is the author of 'Arogya'?",
+      "now": "Where did 'Jonaki' resume publication in 1901?",
+      "why": "the original asked who founded a journal that does not exist"
+    },
+    {
+      "q": 26,
+      "was": "Who founded the 'Ami' journal?",
+      "now": "Which literary body did Padmanath Gohain Barua establish at Kohima in 1895?",
+      "why": "the original asked who founded a journal that does not exist"
+    },
+    {
+      "q": 28,
+      "was": "Who founded the 'Koli' journal?",
+      "now": "Where was the first overseas branch of the Asam Sahitya Sabha launched in 2019?",
+      "why": "the original asked who founded a journal that does not exist"
+    },
+    {
+      "q": 30,
+      "was": "Who founded the 'Satsori' journal?",
+      "now": "In which year was the Asamiya Bhasa Unnati Sadhini Sabha formed?",
+      "why": "the original asked who founded a journal that does not exist"
+    },
+    {
+      "q": 31,
+      "was": "What is 'Chatra'?",
+      "now": "Who edited the Guwahati editions of 'Jonaki' from 1901?",
+      "why": "the original asked who founded a journal that does not exist"
+    }
+  ],
+  "verification": {
+    "file": "audit/verified-asam-sahitya-sabha-journals.json",
+    "high_risk": 35,
+    "confirmed_by_source": 17,
+    "corrected": 1
+  }
+}

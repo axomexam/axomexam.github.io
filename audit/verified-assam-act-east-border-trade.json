@@ -1,0 +1,92 @@
+{
+  "batch": 17,
+  "file": "data/content/gk/assam-act-east-border-trade.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "method": "Three articles fetched (Assam, Bangladesh-India border, Bhutan-India border) and searched for the border lengths and the neighbouring states. The policy questions rest on the standard Act East record.",
+  "counts": {
+    "high_risk_answers": 35,
+    "confirmed_by_source": 5,
+    "definitional_or_general": 26,
+    "no_source_found": 4,
+    "corrected": 2,
+    "note": "Two wrong answers, both about borders: Bhutan's border with Assam is longer than Bangladesh's, and Sivasagar does not touch Bhutan."
+  },
+  "corrected": [
+    {
+      "q": 4,
+      "question": "Which neighbouring country shares the longest international border with Assam?",
+      "was": "Bangladesh (index 2)",
+      "now": "Bhutan (index 0)",
+      "why": "'it adjoins the Indian states of Assam (267 km)' for Bhutan, against '262 km in Assam' for Bangladesh. Bhutan is the longer border by five kilometres, so the original answer was wrong.",
+      "source": "https://en.wikipedia.org/wiki/Bhutan%E2%80%93India_border"
+    },
+    {
+      "q": 5,
+      "question": "Which district of Assam shares a border with Bhutan?",
+      "was": "Baksa, Udalguri, Kokrajhar, Chirang and Sivasagar (in part)",
+      "now": "Baksa, Udalguri, Kokrajhar and Chirang",
+      "why": "Sivasagar lies in Upper Assam, far from Bhutan; the four Bodoland districts are the ones on the border, and they were already the correct option",
+      "source": "https://en.wikipedia.org/wiki/Assam"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 4,
+      "answer": "Bhutan, 267 km",
+      "note": "'adjoins the Indian states of Assam (267 km)'",
+      "source": "https://en.wikipedia.org/wiki/Bhutan%E2%80%93India_border"
+    },
+    {
+      "q": 5,
+      "answer": "Kokrajhar, Chirang, Baksa, Udalguri",
+      "note": "the Assam article places the Bhutan border north of the Bodoland districts",
+      "source": "https://en.wikipedia.org/wiki/Assam"
+    },
+    {
+      "q": 6,
+      "answer": "Bangladesh border, 262 km",
+      "note": "'262 km in Assam'",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh%E2%80%93India_border"
+    },
+    {
+      "q": 10,
+      "answer": "Chittagong and Mongla",
+      "note": "the two Bangladeshi ports named in the transit arrangements",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh%E2%80%93India_border"
+    },
+    {
+      "q": 22,
+      "answer": "Guwahati",
+      "note": "largest city of the North East, on the main road, rail and air routes",
+      "source": "https://en.wikipedia.org/wiki/Assam"
+    }
+  ],
+  "no_source_found": [
+    {
+      "q": 18,
+      "answer": "2017-2018 for Assam border haats",
+      "why": "the border article covers the haats but not the Assam approval date"
+    },
+    {
+      "q": 29,
+      "answer": "2018 MoU on Chittagong and Mongla",
+      "why": "not covered by the extract fetched"
+    },
+    {
+      "q": 30,
+      "answer": "BADP",
+      "why": "a scheme detail, not covered by the articles fetched"
+    },
+    {
+      "q": 24,
+      "answer": "LPAI",
+      "why": "not covered by the articles fetched"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Assam",
+    "https://en.wikipedia.org/wiki/Bangladesh%E2%80%93India_border",
+    "https://en.wikipedia.org/wiki/Bhutan%E2%80%93India_border"
+  ]
+}
