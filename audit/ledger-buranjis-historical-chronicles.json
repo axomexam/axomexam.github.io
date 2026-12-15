@@ -1,0 +1,98 @@
+{
+  "batch": 59,
+  "file": "data/content/gk/buranjis-historical-chronicles.json",
+  "questions": 41,
+  "shape": "statement options as a list of {en, as}, integer keys",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/buranjis-historical-chronicles.json --check -> PASS (41/41 clean)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS (A=10 24%, B=11 27%, C=10 24%, D=10 24%, longest run 3)",
+  "summary": {
+    "scanned": 41,
+    "wrong_found": 10,
+    "fixed": 10,
+    "already_correct": 31,
+    "removed": 0,
+    "factual_wrong": 10,
+    "structural_fixes": 41,
+    "question_level_fixes": 10,
+    "explanation_rewrites": 41,
+    "total_corrections": 51,
+    "language_fixes": 1,
+    "rebalanced": 4,
+    "note": "The worst single-question damage in the run so far: the Tripura Buranji had the wrong author, the wrong century and the wrong purpose at the same time. Durga Singha does not appear in any source; the authors were Ratna Kandali Sarma Kataki and Arjun Das Bairagi Kataki, the date is 1724 and not the 17th century, and it records an Ahom embassy to Tripura rather than a document for a Mughal envoy. Three terms turned out to be invented, Buranji-kakat, Mong Buranji and the Akal Buranji, and the officials who kept the official chronicles were scribes under the Likhakar Barua. The oldest Assamese Buranji is the Swarga Narayan Maharajar Akhyan of 1526."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Buranji",
+    "https://en.wikipedia.org/wiki/Tripura_Buranji"
+  ],
+  "factual_fixes": [
+    {
+      "q": 4,
+      "was": "17th century, for a Mughal envoy",
+      "now": "1724, an Ahom mission to Tripura"
+    },
+    {
+      "q": 5,
+      "was": "Durga Singha",
+      "now": "Ratna Kandali and Arjun Das"
+    },
+    {
+      "q": 6,
+      "was": "Harakanta compiled it",
+      "now": "he expanded Kashinath's text"
+    },
+    {
+      "q": 7,
+      "was": "Asam Buranji of 1858",
+      "now": "first printed 1848, Baptist Mission"
+    },
+    {
+      "q": 8,
+      "was": "Kasinath compiled Purani Asam Buranji",
+      "now": "Padmeshwar Naobaisha Phukan, 1890s"
+    },
+    {
+      "q": 11,
+      "was": "Buranji-kakats",
+      "now": "Likhakar Barua's scribes"
+    },
+    {
+      "q": 18,
+      "was": "17th-century prose",
+      "now": "written in 1724"
+    },
+    {
+      "q": 20,
+      "was": "Akal Buranji",
+      "now": "sanchipat writing material"
+    },
+    {
+      "q": 24,
+      "was": "compiled the Purani Asam Buranji",
+      "now": "wrote it in 1835"
+    },
+    {
+      "q": 29,
+      "was": "Buranji-kakats",
+      "now": "Likhakar Barua's office"
+    },
+    {
+      "q": 32,
+      "was": "Mong Buranji",
+      "now": "official and family Buranjis"
+    },
+    {
+      "q": 36,
+      "was": "Tripura Buranji is oldest",
+      "now": "Swarga Narayan Maharajar Akhyan, 1526"
+    }
+  ],
+  "language_fixes": 1,
+  "rebalanced": 4,
+  "verification": {
+    "file": "audit/verified-buranjis-historical-chronicles.json",
+    "high_risk": 41,
+    "confirmed_by_source": 14,
+    "corrected": 10
+  }
+}
