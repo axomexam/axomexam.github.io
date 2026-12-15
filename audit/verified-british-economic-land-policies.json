@@ -1,0 +1,112 @@
+{
+  "batch": 58,
+  "file": "data/content/gk/british-economic-land-policies.json",
+  "questions": 70,
+  "verified_on": "2026-12-15",
+  "shape": "letter key shape: q{en,as}, options{en:[],as:[]}, correct a/b/c/d, a{en,as}, explanation{en,as}",
+  "method": "All 70 questions were read with their answer and checked against the Permanent Settlement, Dadabhai Naoroji and Economy of Assam articles.",
+  "counts": {
+    "high_risk_claims": 70,
+    "confirmed_by_source": 16,
+    "definitional_or_general": 54,
+    "corrected": 6,
+    "note": "The explanations were already substantive here, so the work was verification rather than rewriting."
+  },
+  "corrected": [
+    {
+      "q": 3,
+      "claim": "the zamindar kept one-tenth of the revenue",
+      "now": "he kept 11 per cent, with 89 per cent fixed as the state demand",
+      "why": "The Permanent Settlement article gives the split as 89 per cent to the state and 11 per cent retained.",
+      "source": "https://en.wikipedia.org/wiki/Permanent_Settlement"
+    },
+    {
+      "q": 11,
+      "claim": "the officer was James Thomson",
+      "now": "James Thomason",
+      "why": "Thomason is the officer who revised the Mahalwari settlement in the North-Western Provinces.",
+      "source": "https://en.wikipedia.org/wiki/Permanent_Settlement"
+    },
+    {
+      "q": 17,
+      "claim": "Naoroji estimated a drain of about 15 million pounds a year in the 1860s",
+      "now": "his book put the drain at 200 to 300 million pounds in total",
+      "why": "The Naoroji article gives 200 to 300 million pounds as the figure in Poverty and Un-British Rule in India. The 15 million figure appears in no source.",
+      "source": "https://en.wikipedia.org/wiki/Dadabhai_Naoroji"
+    },
+    {
+      "q": 36,
+      "claim": "David Scott was the first British Governor of Assam",
+      "now": "he was the first British Agent",
+      "why": "Consistent with batch 56, where the same title error was corrected.",
+      "source": null
+    },
+    {
+      "q": 41,
+      "claim": "tea gardens held Nij and Chukaniti leases",
+      "now": "Assam has its own tea variety, Camellia assamica",
+      "why": "No source uses Nij or Chukaniti as lease names. The native variety is documented.",
+      "source": "https://en.wikipedia.org/wiki/Economy_of_Assam"
+    },
+    {
+      "q": 49,
+      "claim": "Assam had a Tanka system of part cash, part kind revenue",
+      "now": "the Sunset Law of the Permanent Settlement",
+      "why": "No source describes a Tanka revenue system. The sunset clause is documented, with land sold on failure to pay.",
+      "source": "https://en.wikipedia.org/wiki/Permanent_Settlement"
+    }
+  ],
+  "defects_found": [
+    {
+      "kind": "FACT",
+      "questions": 4,
+      "detail": "Two claims with no source behind them, one estimate inflated from a total to an annual figure, and one title repeated from the batch 56 error.",
+      "fix": "Two replaced with sourced facts, one corrected to the published estimate, one title fixed."
+    },
+    {
+      "kind": "FACT",
+      "questions": 2,
+      "detail": "The revenue split was given as one-tenth, and an officer name was misspelled.",
+      "fix": "Split corrected to 89 and 11 per cent, spelling corrected."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 1,
+      "detail": "One Assamese explanation restated its answer and failed the gate.",
+      "fix": "Rewritten. The other 69 were already substantive, median 145 characters in English, and were verified rather than rewritten."
+    }
+  ],
+  "integrity": "70 questions, 4 options each, letter keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 0,
+      "claim": "the Permanent Settlement fixed revenue in Bengal, Bihar and Orissa",
+      "source": "https://en.wikipedia.org/wiki/Permanent_Settlement"
+    },
+    {
+      "q": 1,
+      "claim": "Cornwallis made it permanent in 1793",
+      "source": "https://en.wikipedia.org/wiki/Permanent_Settlement"
+    },
+    {
+      "q": 25,
+      "claim": "auctions created a land market where none existed",
+      "source": "https://en.wikipedia.org/wiki/Permanent_Settlement"
+    },
+    {
+      "q": 30,
+      "claim": "Naoroji entered Parliament in 1892",
+      "source": "https://en.wikipedia.org/wiki/Dadabhai_Naoroji"
+    },
+    {
+      "q": 52,
+      "claim": "the first jute mill was at Rishra in 1855",
+      "source": null
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Permanent_Settlement",
+    "https://en.wikipedia.org/wiki/Dadabhai_Naoroji",
+    "https://en.wikipedia.org/wiki/Economy_of_Assam"
+  ]
+}

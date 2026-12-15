@@ -1,0 +1,59 @@
+{
+  "batch": 60,
+  "file": "data/content/gk/burmese-invasions.json",
+  "questions": 55,
+  "shape": "named keys, options as a list of {en, as} objects",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/burmese-invasions.json --check -> PASS (54 clean, 1 advisory)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS (A=15 27%, B=16 29%, C=11 20%, D=13 24%, longest run 2)",
+  "summary": {
+    "scanned": 55,
+    "wrong_found": 4,
+    "fixed": 4,
+    "already_correct": 51,
+    "removed": 0,
+    "factual_wrong": 4,
+    "structural_fixes": 55,
+    "question_level_fixes": 4,
+    "explanation_rewrites": 55,
+    "total_corrections": 59,
+    "language_fixes": 1,
+    "rebalanced": 0,
+    "note": "The 1819 coup had been read backwards. The Burmese removed Purandar Singha and reinstated Chandrakanta on 9 March 1819, but the file had Chandrakanta deposed in 1819 and an unnamed candidate installed, which made two questions wrong in opposite directions. Chandrakanta's exile was also moved to 1819 when it came after 1821, first at Kaliabor and then at Guwahati. One question gave Purnananda Burhagohain a cause of death no source mentions, and was rebuilt around the documented coup of February 1818 by his son Ruchinath."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Burmese_invasions_of_Assam",
+    "https://en.wikipedia.org/wiki/Chandrakanta_Singha",
+    "https://en.wikipedia.org/wiki/Jogeswar_Singha"
+  ],
+  "factual_fixes": [
+    {
+      "q": 16,
+      "was": "Chandrakanta deposed in 1819",
+      "now": "Purandar deposed, Chandrakanta reinstated"
+    },
+    {
+      "q": 17,
+      "was": "fled to Guwahati in 1819",
+      "now": "exile at Kaliabor then Guwahati after 1821"
+    },
+    {
+      "q": 41,
+      "was": "their own candidate",
+      "now": "Chandrakanta Singha"
+    },
+    {
+      "q": 50,
+      "was": "Purnananda died fleeing",
+      "now": "Ruchinath's coup of February 1818"
+    }
+  ],
+  "language_fixes": 1,
+  "rebalanced": 0,
+  "verification": {
+    "file": "audit/verified-burmese-invasions.json",
+    "high_risk": 55,
+    "confirmed_by_source": 22,
+    "corrected": 4
+  }
+}

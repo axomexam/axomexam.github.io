@@ -1,0 +1,98 @@
+{
+  "batch": 60,
+  "file": "data/content/gk/burmese-invasions.json",
+  "questions": 55,
+  "verified_on": "2026-12-15",
+  "shape": "named-key shape: question_en/as, answer_en/as, options as a list of {en, as}, integer correct, explanation{en,as}",
+  "method": "All 55 questions were read with their answer and checked against the Burmese invasions of Assam, Chandrakanta Singha and Jogeswar Singha articles.",
+  "counts": {
+    "high_risk_claims": 55,
+    "confirmed_by_source": 22,
+    "definitional_or_general": 33,
+    "corrected": 4,
+    "note": "The file had the 1819 coup the wrong way round, which flipped two questions at once."
+  },
+  "corrected": [
+    {
+      "q": 16,
+      "claim": "Chandrakanta Singha was deposed by the Burmese in 1819",
+      "now": "Purandar Singha was deposed, and Chandrakanta was reinstated",
+      "why": "The article records that Chandrakanta was reinstated on 9 March 1819 after the Burmese beat the Ahom force at Phulpanisiga. The king removed was Purandar.",
+      "source": "https://en.wikipedia.org/wiki/Burmese_invasions_of_Assam"
+    },
+    {
+      "q": 17,
+      "claim": "Chandrakanta fled to Guwahati during the second invasion",
+      "now": "he lived in exile at Kaliabor and later at Guwahati after 1821",
+      "why": "Chandrakanta was on the throne in 1819, not fleeing. The exile came after 1821, first at Kaliabor and then at Guwahati, where he died in 1839.",
+      "source": "https://en.wikipedia.org/wiki/Chandrakanta_Singha"
+    },
+    {
+      "q": 41,
+      "claim": "the Burmese placed their own candidate on the throne in 1819",
+      "now": "they restored Chandrakanta Singha",
+      "why": "Same event as Q16, seen from the other side. The candidate was Chandrakanta, an Ahom king and not an outsider.",
+      "source": "https://en.wikipedia.org/wiki/Burmese_invasions_of_Assam"
+    },
+    {
+      "q": 50,
+      "claim": "Purnananda Burhagohain died while fleeing the Burmese",
+      "now": "the question asks who deposed Chandrakanta in February 1818",
+      "why": "No source describes Purnananda dying while fleeing. The 1818 coup by his son Ruchinath is documented, so the question was rebuilt around it.",
+      "source": "https://en.wikipedia.org/wiki/Jogeswar_Singha"
+    }
+  ],
+  "defects_found": [
+    {
+      "kind": "FACT",
+      "questions": 4,
+      "detail": "The 1819 reinstatement was read backwards, so the king deposed and the king installed were both wrong. One exile location was misplaced in time, and one death was given a cause no source supports.",
+      "fix": "All four corrected from the three articles."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 55,
+      "detail": "Forty-seven English and forty-eight Assamese explanations were one line that restated the answer.",
+      "fix": "All 55 rewritten in both languages, with the chronology spelled out."
+    },
+    {
+      "kind": "LANG",
+      "questions": 1,
+      "detail": "Assamese text carried Bengali numerals.",
+      "fix": "Normalised to ASCII."
+    }
+  ],
+  "integrity": "55 questions, 4 options each, integer keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 1,
+      "claim": "the invasions ran from 1817 to 1826",
+      "source": "https://en.wikipedia.org/wiki/Burmese_invasions_of_Assam"
+    },
+    {
+      "q": 2,
+      "claim": "the Burmese king was of the Konbaung dynasty",
+      "source": "https://en.wikipedia.org/wiki/Burmese_invasions_of_Assam"
+    },
+    {
+      "q": 10,
+      "claim": "the treaty was signed on 24 February 1826",
+      "source": "https://en.wikipedia.org/wiki/Burmese_invasions_of_Assam"
+    },
+    {
+      "q": 20,
+      "claim": "Jogeswar was installed in 1821",
+      "source": "https://en.wikipedia.org/wiki/Jogeswar_Singha"
+    },
+    {
+      "q": 35,
+      "claim": "Sudingpha was Chandrakanta's original name",
+      "source": "https://en.wikipedia.org/wiki/Chandrakanta_Singha"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Burmese_invasions_of_Assam",
+    "https://en.wikipedia.org/wiki/Chandrakanta_Singha",
+    "https://en.wikipedia.org/wiki/Jogeswar_Singha"
+  ]
+}

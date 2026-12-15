@@ -1,0 +1,153 @@
+{
+  "batch": 59,
+  "file": "data/content/gk/buranjis-historical-chronicles.json",
+  "questions": 41,
+  "verified_on": "2026-12-15",
+  "shape": "statement-option shape: q{en,as}, a{en,as}, options as a list of {en, as}, integer correct, explanation{en,as}",
+  "method": "All 41 questions were read with their answer and checked against the Buranji and Tripura Buranji articles.",
+  "counts": {
+    "high_risk_claims": 41,
+    "confirmed_by_source": 14,
+    "definitional_or_general": 27,
+    "corrected": 10,
+    "note": "The Tripura Buranji was wrong in three separate ways at once: the author, the century and the reason it was written."
+  },
+  "corrected": [
+    {
+      "q": 4,
+      "claim": "the Tripura Buranji is a 17th-century chronicle composed for a Mughal envoy",
+      "now": "an Assamese account of an Ahom mission to Tripura, written in 1724",
+      "why": "The article dates it to 1724 and describes it as the record of an Ahom embassy, not a document for a Mughal envoy.",
+      "source": "https://en.wikipedia.org/wiki/Tripura_Buranji"
+    },
+    {
+      "q": 5,
+      "claim": "written by a scholar named Durga Singha",
+      "now": "written by Ratna Kandali Sarma Kataki and Arjun Das Bairagi Kataki",
+      "why": "The article names the two Ahom envoys as the authors. No Durga Singha appears.",
+      "source": "https://en.wikipedia.org/wiki/Tripura_Buranji"
+    },
+    {
+      "q": 6,
+      "claim": "Harakanta Barua compiled the Asam Buranji",
+      "now": "he expanded Kashinath Tamuli-Phukan's earlier Assam Buranji",
+      "why": "The article says Harakanta Barua expanded the existing text rather than writing a new chronicle.",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 7,
+      "claim": "the Asam Buranji of 1858",
+      "now": "Kashinath Tamuli-Phukan's Assam Buranji was the first to be printed, in 1848",
+      "why": "1848 is the printing date, by the American Baptist Mission. The 1858 date appears in no source.",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 8,
+      "claim": "the Purani Asam Buranji was compiled by Kasinath Tamuli Phukan",
+      "now": "Padmeshwar Naobaisha Phukan wrote the last Buranji of the older tradition, in the 1890s",
+      "why": "The article credits the 1890s Assam Buranji to Padmeshwar Naobaisha Phukan.",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 11,
+      "claim": "Buranji-kakats maintained the chronicles",
+      "now": "scribes under the Likhakar Barua wrote the official Buranjis",
+      "why": "The article names the Likhakar Barua's office. Buranji-kakat is not a term the source uses.",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 18,
+      "claim": "the Tripura Buranji shows 17th-century Assamese",
+      "now": "it was written in 1724",
+      "why": "Same dating error as Q4.",
+      "source": "https://en.wikipedia.org/wiki/Tripura_Buranji"
+    },
+    {
+      "q": 20,
+      "claim": "the Akal Buranji is a later chronicle about untimely events",
+      "now": "Buranjis were written on sanchipat, strips of sanchi bark",
+      "why": "No source describes an Akal Buranji. The writing material is documented.",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 24,
+      "claim": "Kasinath Tamuli Phukan compiled the Purani Asam Buranji",
+      "now": "he wrote the Assam Buranji in 1835",
+      "why": "The article dates his Assam Buranji to 1835, with printing in 1848.",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 29,
+      "claim": "Buranji-kakats were the officials",
+      "now": "the office of the Likhakar Barua produced them",
+      "why": "Same term error as Q11.",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 32,
+      "claim": "the Mong Buranji is a type of Buranji",
+      "now": "there were two kinds, official and family Buranjis",
+      "why": "No source describes a Mong Buranji. The two kinds are documented.",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 36,
+      "claim": "the Tripura Buranji is among the oldest Buranjis",
+      "now": "the Swarga Narayan Maharajar Akhyan of 1526 is the oldest",
+      "why": "The article names the 1526 manuscript as the oldest Assamese Buranji, which also corrects the dating.",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    }
+  ],
+  "defects_found": [
+    {
+      "kind": "FACT",
+      "questions": 10,
+      "detail": "The Tripura Buranji carried the wrong author, the wrong century and the wrong purpose. Two invented terms, Buranji-kakat and Mong Buranji, and one invented text, the Akal Buranji, had no source. Two Buranji dates were swapped and one attribution was wrong.",
+      "fix": "Each replaced or corrected from the two articles."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 22,
+      "detail": "Twenty-two Assamese and six English explanations restated the answer, five English and three Assamese were under the threshold.",
+      "fix": "All 41 rewritten in both languages."
+    },
+    {
+      "kind": "LANG",
+      "questions": 1,
+      "detail": "Assamese text carried Bengali numerals.",
+      "fix": "Normalised to ASCII across the whole file."
+    }
+  ],
+  "integrity": "41 questions, 4 options each, integer keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 0,
+      "claim": "Buranjis are the Ahom state chronicles",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 2,
+      "claim": "the earliest were in the Ahom language",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 3,
+      "claim": "their war accounts match the Mughal chronicles",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 19,
+      "claim": "Sukaphaa crossed the Patkai in 1228",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 31,
+      "claim": "the king and officials consulted them",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Buranji",
+    "https://en.wikipedia.org/wiki/Tripura_Buranji"
+  ]
+}

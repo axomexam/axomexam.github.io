@@ -28,6 +28,10 @@ Repo root: the site repo. Working area: `audit/`.
 | R15 | **High-risk answers are verified against a source, and the check is recorded.** An answer that is a year, a number, a proper noun, or a "first / largest / only / oldest" claim must be confirmed in a fetched source, not from memory. Write the result to `audit/verified-<file-stem>.json` with the URL and a one-line note. "It looked right" is not verification: batch 6 passed its first pass with 0 errors and then yielded 3 real ones once the 163 high-risk answers were actually checked. |
 | R14 | **Check coverage before choosing a batch, and after closing one.** `python3 audit/coverage.py --next` names the next file; `--check` proves no file was audited twice, no ledger went stale and no file named by a ledger has vanished. Never re-audit a file that already has a ledger. If a second pass is genuinely needed, say why in the ledger and raise its batch number. |
 | R22 | **A title, epithet or founder claim needs a source before it stays.** Two titles in `bhakti-sufi-movements.json` - "Sultan-ul-Tariqat" and "Malik-ul-Ulama" for Bahauddin Zakariya - appear in no source I could find, while the record shows Iltutmish gave him "Shaikh-ul-Islam". Sufi hagiography is full of invented titles, so a title that cannot be sourced is replaced with one that can, not kept on the assumption that an exam book once said it. The same applies to founders: Radhasoami was keyed to Tulsi Sahib, but the movement was founded by Shiv Dayal Singh in Agra in 1861. |
+| R35 | **An estimate has a unit and a period.** `british-economic-land-policies.json` gave Naoroji's drain as 15 million pounds a year; his book gives 200 to 300 million in total. A total turned into an annual figure is a different claim, and a wrong one. |
+| R38 | **A coup read backwards flips two questions.** `burmese-invasions.json` had Chandrakanta deposed in 1819 when the Burmese had removed Purandar and put Chandrakanta back. One event, two questions wrong in opposite directions. When a sequence reverses who lost and who gained, check both sides. |
+| R37 | **One wrong entity can be wrong in three ways.** The Tripura Buranji had the wrong author, the wrong century and the wrong purpose in the same question. When a question names a text, a person and a date, check all three: finding one error does not mean the rest are right. |
+| R36 | **Some terms are invented.** Two entries in `british-economic-land-policies.json`, the Nij and Chukaniti tea leases and a Tanka revenue system, appear in no source at all. If a term cannot be found, it did not exist: replace the question rather than polishing it. |
 | R34 | **A ruler is not a period.** `british-conquest-plassey-buxar.json` said one Burmese king fought all three Anglo-Burmese Wars; the three wars fell under three different reigns. Check that the person named was actually in power at each date the question covers. |
 | R33 | **Count the true options, not just the keyed one.** `british-annexation.json` asked when Upper Assam came under British rule and offered both "later than 1828" and "after 1838", which were both true. A question with two true options is broken even when the key points at one of them. |
 | R32 | **North and south bank are not interchangeable.** `brahmaputra-barak-valley.json` put the Manas on the south bank and said the north bank had fewer tributaries, when the Subansiri, Manas and Sankosh all enter from the north. For any river question, ask which bank before asking which river. |
@@ -225,8 +229,8 @@ missed batch somewhere:
 Measured 2026-12-15:
 
 ```
-audited files             57      2890 questions
-pending files           1315    116965 questions
+audited files             60      3056 questions
+pending files           1312    116799 questions
 total question files    1372    119855 questions
 ```
 
@@ -522,7 +526,10 @@ Ledger entry shape:
 | 55 | `gk/brahmaputra-river.json` | 50 | 0 | 50 | 0 | 50 | PASS | OK 50/50 | `report-batch-55.md` |
 | 56 | `gk/british-annexation.json` | 50 | 2 | 50 | 0 | 50 | PASS | OK 50/50 | `report-batch-56.md` |
 | 57 | `gk/british-conquest-plassey-buxar.json` | 70 | 1 | 70 | 0 | 70 | PASS | OK 70/70 | `report-batch-57.md` |
-| | **Total** | **2890** | **174** | **508** | **1960** | **0** | **57/57** | **OK 2431/2439** | |
+| 58 | `gk/british-economic-land-policies.json` | 70 | 6 | 1 | 0 | 5 | PASS | OK 69/70 | `report-batch-58.md` |
+| 59 | `gk/buranjis-historical-chronicles.json` | 41 | 10 | 41 | 0 | 41 | PASS | OK 41/41 | `report-batch-59.md` |
+| 60 | `gk/burmese-invasions.json` | 55 | 4 | 55 | 0 | 55 | PASS | OK 54/55 | `report-batch-60.md` |
+| | **Total** | **3056** | **194** | **605** | **2061** | **0** | **60/60** | **OK 2595/2605** | |
 
 **Running total: 106 factual errors + 57 structural = 163 counted. 1,302 explanations improved, all in both languages.**
 The first 100 target is met. Batches 1-22 are pushed, and batches 23-30 went in with PR #88.
@@ -642,8 +649,8 @@ tracts`/`hills`, `Taxes`/`tax`, `The military`/`army`, `13`/`thirteen`,
 
 | | Files | Questions |
 |---|---|---|
-| Audited (has a ledger) | **57** | **2,890** |
-| Pending (no ledger) | **1315** | **116,965** |
+| Audited (has a ledger) | **60** | **3,056** |
+| Pending (no ledger) | **1312** | **116,799** |
 | Total | **1372** | **119,855** |
 
 `python3 audit/coverage.py --check` must print `PASS` before a batch is opened
