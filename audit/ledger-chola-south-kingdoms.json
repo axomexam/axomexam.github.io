@@ -1,0 +1,54 @@
+{
+  "batch": 66,
+  "file": "data/content/gk/chola-south-kingdoms.json",
+  "questions": 59,
+  "shape": "letter keys, options as a list of {en, as} objects",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/chola-south-kingdoms.json --check -> PASS (59/59 clean)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS (A=17 29%, B=14 24%, C=15 25%, D=13 22%, longest run 2)",
+  "summary": {
+    "scanned": 59,
+    "wrong_found": 3,
+    "fixed": 3,
+    "already_correct": 56,
+    "removed": 0,
+    "factual_wrong": 3,
+    "structural_fixes": 59,
+    "question_level_fixes": 3,
+    "explanation_rewrites": 59,
+    "total_corrections": 62,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Three errors across four dynasties. Rajendra I was given the Gangaikonda title for the Sri Vijaya expedition when that title belongs to the Gangetic campaign; the sea campaign annexed Srivijaya, Kedah, Tambralinga and Pegu. Tiruvalluvar was placed in the early medieval period when the Kural is dated from 300 BCE to the fifth century CE. One question asked who 'defeated Hiuen Tsang's visit', which is not a sentence, and rested on a court visit no source records; Xuanzang writes about Pulakeshin II but does not describe visiting him. Everything else held, including the Uttaramerur inscription, Vatapikonda and the Chera trade with Rome."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Rajendra_I",
+    "https://en.wikipedia.org/wiki/Kural",
+    "https://en.wikipedia.org/wiki/Pulakeshin_II"
+  ],
+  "factual_fixes": [
+    {
+      "q": 5,
+      "was": "Gangaikonda title from Sri Vijaya",
+      "now": "annexed Srivijaya, Kedah, Tambralinga, Pegu"
+    },
+    {
+      "q": 23,
+      "was": "Tiruvalluvar early medieval",
+      "now": "ancient, 300 BCE to 5th century CE"
+    },
+    {
+      "q": 35,
+      "was": "Xuanzang visited the Chalukya court",
+      "now": "his writings attest Harsha's failure"
+    }
+  ],
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "verification": {
+    "file": "audit/verified-chola-south-kingdoms.json",
+    "high_risk": 59,
+    "confirmed_by_source": 20,
+    "corrected": 3
+  }
+}

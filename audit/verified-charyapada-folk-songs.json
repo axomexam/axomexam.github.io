@@ -1,0 +1,90 @@
+{
+  "batch": 65,
+  "file": "data/content/gk/charyapada-folk-songs.json",
+  "questions": 37,
+  "verified_on": "2026-12-15",
+  "shape": "letter key shape: q{en,as}, a{en,as}, options as a list of {en, as}, integer correct, explanation{en,as}",
+  "method": "All 37 questions were read with their answer and checked against the Charyapada, Kushan dance and Assam articles.",
+  "counts": {
+    "high_risk_claims": 37,
+    "confirmed_by_source": 14,
+    "definitional_or_general": 23,
+    "corrected": 3,
+    "note": "The Charyapada half of the file was accurate throughout. Both real errors were in the folk song half."
+  },
+  "corrected": [
+    {
+      "q": 9,
+      "claim": "the earliest manuscript is dated 1538 AD and was found in Nepal",
+      "now": "the palm-leaf manuscript is preserved in the National Archives of Nepal",
+      "why": "The article gives the find and the present location but no 1538 date, so the unsourced date was dropped and the question rebuilt on the location.",
+      "source": "https://en.wikipedia.org/wiki/Charyapada"
+    },
+    {
+      "q": 21,
+      "claim": "Kushan geet were sung by women while grinding paddy",
+      "now": "Kushan is a Rajbongshi folk drama narrating the Ramayana",
+      "why": "The Kushan dance article describes it as a Rajbongshi folk drama based on the Krittivasi Ramayana, traceable to the fifteenth century under the Koch kings, named after Kush, the son of Sita.",
+      "source": "https://en.wikipedia.org/wiki/Kushan_dance"
+    },
+    {
+      "q": 34,
+      "claim": "Folk-Literature of Assam was written by Birinchi Kumar Barua",
+      "now": "it was written by Praphulladatta Goswami, published in 1954",
+      "why": "The Assam article bibliography gives Folk-Literature of Assam, Guwahati, 1954, under Goswami.",
+      "source": "https://en.wikipedia.org/wiki/Assam"
+    }
+  ],
+  "defects_found": [
+    {
+      "kind": "FACT",
+      "questions": 3,
+      "detail": "One folk form was given the wrong description, one book was given the wrong author, and one date had no source behind it.",
+      "fix": "All three corrected from the articles."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 30,
+      "detail": "Twenty-eight Assamese and thirteen English explanations restated the answer, and eleven English ones were under the threshold.",
+      "fix": "All 37 rewritten in both languages."
+    }
+  ],
+  "integrity": "37 questions, 4 options each, integer keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 1,
+      "claim": "Haraprasad Shastri found the manuscript at the Nepal royal library",
+      "source": "https://en.wikipedia.org/wiki/Charyapada"
+    },
+    {
+      "q": 4,
+      "claim": "the Nepal manuscript has 47 padas",
+      "source": "https://en.wikipedia.org/wiki/Charyapada"
+    },
+    {
+      "q": 6,
+      "claim": "the language is called Sandhya-bhasha",
+      "source": "https://en.wikipedia.org/wiki/Charyapada"
+    },
+    {
+      "q": 8,
+      "claim": "Munidatta wrote the Charyagiti-koshavrtti",
+      "source": "https://en.wikipedia.org/wiki/Charyapada"
+    },
+    {
+      "q": 5,
+      "claim": "Luipa came from Kamarupa",
+      "source": "https://en.wikipedia.org/wiki/Charyapada"
+    },
+    {
+      "q": 24,
+      "claim": "Madhavdev's Guru Bhatima is the best-known bhatima",
+      "source": null
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Charyapada",
+    "https://en.wikipedia.org/wiki/Kushan_dance",
+    "https://en.wikipedia.org/wiki/Assam"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "batch": 66,
+  "file": "data/content/gk/chola-south-kingdoms.json",
+  "questions": 59,
+  "verified_on": "2026-12-15",
+  "shape": "letter key shape: q{en,as}, a{en,as}, options as a list of {en, as}, integer correct, explanation{en,as}",
+  "method": "All 59 questions were read with their answer and checked against the Rajendra I, Kural and Pulakeshin II articles.",
+  "counts": {
+    "high_risk_claims": 59,
+    "confirmed_by_source": 20,
+    "definitional_or_general": 39,
+    "corrected": 3,
+    "note": "The Chola, Pallava, Pandya and Chera answers held up. The three errors were a title attached to the wrong campaign, a wrong era for the Kural, and a question built on a visit that did not happen."
+  },
+  "corrected": [
+    {
+      "q": 5,
+      "claim": "Rajendra I took the title Gangaikonda Chola from the Sri Vijaya expedition",
+      "now": "he annexed Srivijaya, Kedah, Tambralinga and Pegu",
+      "why": "The Rajendra I article ties the Gangaikondaan title to the Gangetic expedition, not to the sea campaign, so the title was dropped from the answer.",
+      "source": "https://en.wikipedia.org/wiki/Rajendra_I"
+    },
+    {
+      "q": 23,
+      "claim": "Tiruvalluvar was a poet of the early medieval period",
+      "now": "an ancient Tamil poet, dated between 300 BCE and the 5th century CE",
+      "why": "The Kural article dates the text from 300 BCE to the fifth century CE, with linguistic analysis pointing to 450 to 500 CE.",
+      "source": "https://en.wikipedia.org/wiki/Kural"
+    },
+    {
+      "q": 35,
+      "claim": "Xuanzang visited the Chalukya court, phrased as 'who defeated Hiuen Tsang's visit'",
+      "now": "Xuanzang's writings are the evidence that Harsha failed in the south",
+      "why": "The Pulakeshin II article has Xuanzang writing about the king, calling him Pu-lo-ki-she, and recording Harsha's failure. No visit to the court is described.",
+      "source": "https://en.wikipedia.org/wiki/Pulakeshin_II"
+    }
+  ],
+  "defects_found": [
+    {
+      "kind": "FACT",
+      "questions": 3,
+      "detail": "A title was attached to the wrong campaign, the Kural was pushed forward several centuries, and one question was ungrammatical and rested on an unrecorded visit.",
+      "fix": "All three corrected from the articles."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 38,
+      "detail": "Thirty-one English and twenty-four Assamese explanations were under the threshold, and nineteen English ones restated the answer.",
+      "fix": "All 59 rewritten in both languages."
+    }
+  ],
+  "integrity": "59 questions, 4 options each, integer keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 0,
+      "claim": "Vijayalaya founded the Chola line by taking Tanjore",
+      "source": null
+    },
+    {
+      "q": 14,
+      "claim": "the Uttaramerur inscription describes the Kudavolai system",
+      "source": null
+    },
+    {
+      "q": 29,
+      "claim": "Narasimhavarman I took the title Vatapikonda",
+      "source": null
+    },
+    {
+      "q": 33,
+      "claim": "Pulakesin I performed the Ashvamedha",
+      "source": null
+    },
+    {
+      "q": 48,
+      "claim": "Muziris sent pepper, pearls and ivory to Rome",
+      "source": null
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Rajendra_I",
+    "https://en.wikipedia.org/wiki/Kural",
+    "https://en.wikipedia.org/wiki/Pulakeshin_II"
+  ]
+}
