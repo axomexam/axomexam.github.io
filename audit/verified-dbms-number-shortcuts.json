@@ -1,0 +1,113 @@
+{
+  "batch": 38,
+  "file": "data/content/computer/dbms-number-shortcuts.json",
+  "questions": 68,
+  "verified_on": "2026-12-15",
+  "shape": "multiple-choice bank: database basics, SQL commands, number systems and Windows keyboard shortcuts",
+  "method": "Every number-system conversion and every storage unit was recomputed in Python. The database terms and SQL commands were checked against their articles.",
+  "counts": {
+    "high_risk_claims": 68,
+    "confirmed_by_computation": 22,
+    "confirmed_by_source": 6,
+    "definitional_or_general": 40,
+    "corrected": 0,
+    "note": "No factual error. The file was the worst shape defect so far: 39 questions carried English-only options, and 46 explanations were too thin to teach anything, many of them just restating the answer."
+  },
+  "defects_found": [
+    {
+      "kind": "LANG",
+      "questions": 39,
+      "options": 96,
+      "detail": "Product names, key names, SQL keywords and number-system terms sat in the Assamese option field in English.",
+      "fix": "Transliterated with the English kept in brackets, for example মাইএছকিউএল (MySQL), প্ৰাইমাৰী কী (Primary key), ডিলিট (Delete). Key chords such as Ctrl + C are data and were left as they are."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 46,
+      "detail": "36 English and 42 Assamese explanations were under the teaching threshold, and 36 of them only restated the answer. Examples: 'Ctrl + S saves the current document or file.'",
+      "fix": "All 46 rewritten in both languages to explain the mechanism and contrast the neighbouring key or command, for example Ctrl + S versus Save As, Ctrl + C versus Ctrl + X, INSERT versus SELECT and UPDATE."
+    },
+    {
+      "kind": "R16",
+      "questions": 51,
+      "detail": "All 68 answers sat at index A, a run of 68.",
+      "fix": "Rebalanced to A=17, B=17, C=17, D=17 with the longest run at 1."
+    }
+  ],
+  "integrity_after_rebalance": "Option sets unchanged, answer text unchanged, question text and explanations unchanged, 68 questions, nothing removed.",
+  "computed": [
+    {
+      "claim": "binary to decimal",
+      "result": "1010=10, 1111=15, 1001=9, 1100=12, 0111=7"
+    },
+    {
+      "claim": "decimal to binary",
+      "result": "5=101, 10=1010, 2=10, 8=1000"
+    },
+    {
+      "claim": "hexadecimal",
+      "result": "A=10, F=15, one hex digit is 4 bits because 16 = 2 to the power 4"
+    },
+    {
+      "claim": "octal",
+      "result": "111 binary = 7 octal, and 7 is below the base 8 so the digit is unchanged"
+    },
+    {
+      "claim": "bit groups",
+      "result": "nibble 4 bits, byte 8 bits, 2 to the power 8 = 256 values"
+    },
+    {
+      "claim": "storage",
+      "result": "1 KB = 1024 bytes, 1 MB = 1024 KB"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 8,
+      "claim": "a primary key uniquely identifies each record",
+      "source": "https://en.wikipedia.org/wiki/Primary_key"
+    },
+    {
+      "q": 9,
+      "claim": "a foreign key references another table's primary key",
+      "source": "https://en.wikipedia.org/wiki/Primary_key"
+    },
+    {
+      "q": 10,
+      "claim": "SQL is the language for relational databases",
+      "source": "https://en.wikipedia.org/wiki/SQL"
+    },
+    {
+      "q": 12,
+      "claim": "SELECT retrieves rows",
+      "source": "https://en.wikipedia.org/wiki/SQL"
+    },
+    {
+      "q": 14,
+      "claim": "UPDATE modifies existing rows",
+      "source": "https://en.wikipedia.org/wiki/SQL"
+    },
+    {
+      "q": 15,
+      "claim": "DELETE removes rows",
+      "source": "https://en.wikipedia.org/wiki/SQL"
+    },
+    {
+      "q": 19,
+      "claim": "computers use binary internally",
+      "source": "https://en.wikipedia.org/wiki/Binary_number"
+    },
+    {
+      "q": 33,
+      "claim": "a byte is 8 bits",
+      "source": "https://en.wikipedia.org/wiki/Byte"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Database",
+    "https://en.wikipedia.org/wiki/Primary_key",
+    "https://en.wikipedia.org/wiki/SQL",
+    "https://en.wikipedia.org/wiki/Binary_number",
+    "https://en.wikipedia.org/wiki/Byte"
+  ]
+}

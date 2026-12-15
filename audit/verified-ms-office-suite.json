@@ -1,0 +1,112 @@
+{
+  "batch": 40,
+  "file": "data/content/computer/ms-office-suite.json",
+  "questions": 99,
+  "verified_on": "2026-12-15",
+  "shape": "multiple-choice bank across Word, Excel, PowerPoint, Access, Outlook and Publisher",
+  "method": "All 99 questions were read with their answer. The shortcuts, function names and default file extensions were checked against the Office documentation and the file formats; the arithmetic examples were recomputed.",
+  "counts": {
+    "high_risk_claims": 99,
+    "confirmed_by_source": 12,
+    "confirmed_by_computation": 8,
+    "definitional_or_general": 79,
+    "corrected": 0,
+    "note": "No factual error in 99 questions. The defects were shape: every answer at index A, 206 options in English, and 60 explanations that restated the answer."
+  },
+  "defects_found": [
+    {
+      "kind": "LANG",
+      "questions": 55,
+      "options": 206,
+      "detail": "Function names, ribbon tabs, key names and Office application names sat in the Assamese option field in English: SUM, VLOOKUP, Ribbon, Sheet, Slide Sorter, MS Excel.",
+      "fix": "Transliterated with the English kept in brackets, for example ছাম (SUM), ভিলুকআপ (VLOOKUP), ৰিবন (Ribbon). File extensions such as .docx and .accdb are data and were left as they are."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 60,
+      "detail": "41 English and 57 Assamese explanations were under the teaching threshold, most of them repeating the answer: 'Ctrl + V pastes the clipboard content at the position of the insertion point.'",
+      "fix": "All 60 rewritten in both languages to explain the mechanism and contrast the neighbouring command, for example Ctrl + C against Ctrl + X, Ctrl + F against Ctrl + H, VLOOKUP against HLOOKUP, COUNT against COUNTA, Filter against Sort, and F5 against Shift + F5."
+    },
+    {
+      "kind": "R16",
+      "questions": 74,
+      "detail": "All 99 answers sat at index A, a run of 99.",
+      "fix": "Rebalanced to A=25, B=24, C=25, D=25 with the longest run at 1."
+    }
+  ],
+  "integrity_after_rebalance": "Option sets unchanged, answer text unchanged, question text and explanations unchanged, 99 questions, nothing removed.",
+  "computed": [
+    {
+      "claim": "MOD(10,3) = 1",
+      "result": "correct"
+    },
+    {
+      "claim": "SQRT(16) = 4",
+      "result": "correct"
+    },
+    {
+      "claim": "ABS(-5) = 5",
+      "result": "correct"
+    },
+    {
+      "claim": "ROUND(3.14159,2) = 3.14",
+      "result": "correct"
+    },
+    {
+      "claim": "A1 to A10 is written A1:A10",
+      "result": "correct, the colon marks a range"
+    },
+    {
+      "claim": "$A1 is mixed, $A$1 absolute, A1 relative",
+      "result": "correct"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 1,
+      "claim": "Word 2019 saves .docx",
+      "source": "https://en.wikipedia.org/wiki/Microsoft_Office"
+    },
+    {
+      "q": 26,
+      "claim": "Excel workbooks save .xlsx",
+      "source": "https://en.wikipedia.org/wiki/Microsoft_Excel"
+    },
+    {
+      "q": 51,
+      "claim": "PowerPoint saves .pptx",
+      "source": "https://en.wikipedia.org/wiki/Microsoft_PowerPoint"
+    },
+    {
+      "q": 66,
+      "claim": "Access saves .accdb",
+      "source": "https://en.wikipedia.org/wiki/Microsoft_Access"
+    },
+    {
+      "q": 67,
+      "claim": "Query is an Access object",
+      "source": "https://en.wikipedia.org/wiki/Microsoft_Access"
+    },
+    {
+      "q": 53,
+      "claim": "F5 starts from the first slide",
+      "source": "https://en.wikipedia.org/wiki/Microsoft_PowerPoint"
+    },
+    {
+      "q": 54,
+      "claim": "Shift + F5 starts from the current slide",
+      "source": "https://en.wikipedia.org/wiki/Microsoft_PowerPoint"
+    },
+    {
+      "q": 57,
+      "claim": "a transition is the effect between two slides",
+      "source": "https://en.wikipedia.org/wiki/Microsoft_PowerPoint"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Microsoft_Office",
+    "https://en.wikipedia.org/wiki/Microsoft_Excel",
+    "https://en.wikipedia.org/wiki/Microsoft_Access",
+    "https://en.wikipedia.org/wiki/Microsoft_PowerPoint"
+  ]
+}

@@ -23,23 +23,23 @@
       },
       "options": [
         {
-          "en": "MS Word",
-          "as": "MS Word"
+          "en": "MS PowerPoint",
+          "as": "এমএছ পাৱাৰপইণ্ট (MS PowerPoint)"
         },
         {
           "en": "MS Excel",
-          "as": "MS Excel"
+          "as": "এমএছ এক্সেল (MS Excel)"
         },
         {
-          "en": "MS PowerPoint",
-          "as": "MS PowerPoint"
+          "en": "MS Word",
+          "as": "এমএছ ৱৰ্ড (MS Word)"
         },
         {
           "en": "MS Access",
-          "as": "MS Access"
+          "as": "এমএছ এক্সেছ (MS Access)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "MS Word is a word processor used to create text documents.",
         "as": "MS Word হৈছে word processor, ইয়াত text দলিল সৃষ্টি হয়।"
@@ -56,8 +56,8 @@
       },
       "options": [
         {
-          "en": ".docx",
-          "as": ".docx"
+          "en": ".dotx",
+          "as": ".dotx"
         },
         {
           "en": ".doc",
@@ -68,11 +68,11 @@
           "as": ".txt"
         },
         {
-          "en": ".dotx",
-          "as": ".dotx"
+          "en": ".docx",
+          "as": ".docx"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "Word 2007 onwards saves documents with the '.docx' extension.",
         "as": "Word 2007 ৰ পৰা দলিল '.docx' extension ত সংৰক্ষিত হয়।"
@@ -90,19 +90,19 @@
       "options": [
         {
           "en": "Status bar",
-          "as": "Status bar"
+          "as": "ষ্টেটাছ বাৰ (Status bar)"
         },
         {
           "en": "Ribbon",
-          "as": "Ribbon"
+          "as": "ৰিবন (Ribbon)"
         },
         {
           "en": "Title bar",
-          "as": "Title bar"
+          "as": "টাইটেল বাৰ (Title bar)"
         },
         {
           "en": "Scroll bar",
-          "as": "Scroll bar"
+          "as": "স্ক্ৰল বাৰ (Scroll bar)"
         }
       ],
       "correct": 0,
@@ -122,23 +122,23 @@
       },
       "options": [
         {
-          "en": "Insertion point / cursor",
-          "as": "Insertion point / cursor"
+          "en": "Pointer",
+          "as": "পইণ্টাৰ (Pointer)"
         },
         {
-          "en": "Pointer",
-          "as": "Pointer"
+          "en": "Insertion point / cursor",
+          "as": "ইনছাৰ্শন পইণ্ট / কাৰ্ছৰ (Insertion point / cursor)"
         },
         {
           "en": "Anchor",
-          "as": "Anchor"
+          "as": "এংকৰ (Anchor)"
         },
         {
           "en": "Caret bar",
-          "as": "Caret bar"
+          "as": "কেৰেট বাৰ (Caret bar)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "The blinking cursor is called the insertion point.",
         "as": "জিলিকি থকা cursor ক insertion point বোলে।"
@@ -155,30 +155,30 @@
       },
       "options": [
         {
-          "en": "Ctrl + C",
-          "as": "Ctrl + C"
+          "en": "Ctrl + V",
+          "as": "Ctrl + V"
         },
         {
           "en": "Ctrl + X",
           "as": "Ctrl + X"
         },
         {
-          "en": "Ctrl + V",
-          "as": "Ctrl + V"
+          "en": "Ctrl + C",
+          "as": "Ctrl + C"
         },
         {
           "en": "Ctrl + P",
           "as": "Ctrl + P"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "Ctrl + C copies the selected text to the clipboard.",
         "as": "Ctrl + C য়ে বাছনি কৰা text clipboard লৈ কপি কৰে।"
       },
       "explanation": {
-        "en": "Ctrl + C copies the selected text or object to the clipboard while keeping the original unchanged.",
-        "as": "Ctrl + C য়ে বাছনি কৰা text বা object মূল অৱস্থাতে ৰাখি clipboard-লৈ কপি কৰে।"
+        "en": "Ctrl + C copies the selected text or object to the clipboard while keeping the original unchanged, so the same content can be pasted again. Ctrl + X is the variant that removes the original.",
+        "as": "Ctrl + C য়ে বাছনি কৰা text বা object মূল ঠাইতে ৰাখি clipboard লৈ কপি কৰে, সেয়ে একেই content পুনৰ paste কৰিব পাৰি। Ctrl + X য়ে মূলটো আঁতৰাই লৈ যায়।"
       }
     },
     {
@@ -188,8 +188,8 @@
       },
       "options": [
         {
-          "en": "Ctrl + V",
-          "as": "Ctrl + V"
+          "en": "Ctrl + Z",
+          "as": "Ctrl + Z"
         },
         {
           "en": "Ctrl + C",
@@ -200,18 +200,18 @@
           "as": "Ctrl + X"
         },
         {
-          "en": "Ctrl + Z",
-          "as": "Ctrl + Z"
+          "en": "Ctrl + V",
+          "as": "Ctrl + V"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "Ctrl + V pastes the copied content at the cursor.",
         "as": "Ctrl + V য়ে কপি কৰা content cursor ত paste কৰে।"
       },
       "explanation": {
-        "en": "Ctrl + V pastes the clipboard content at the position of the insertion point.",
-        "as": "Ctrl + V য়ে insertion point ৰ স্থানত clipboard ৰ content paste কৰে।"
+        "en": "Ctrl + V pastes the clipboard content at the position of the insertion point, and the clipboard keeps the content so it can be pasted many times. Ctrl + X is used to move rather than copy.",
+        "as": "Ctrl + V য়ে insertion point ৰ স্থানত clipboard ৰ content paste কৰে, আৰু clipboard ত content থাকি যায় সেয়ে বাৰে বাৰে paste কৰিব পাৰি। স্থানান্তৰ কৰিবলৈ Ctrl + X ব্যৱহাৰ কৰা হয়।"
       }
     },
     {
@@ -254,12 +254,12 @@
       },
       "options": [
         {
-          "en": "Ctrl + Z",
-          "as": "Ctrl + Z"
-        },
-        {
           "en": "Ctrl + Y",
           "as": "Ctrl + Y"
+        },
+        {
+          "en": "Ctrl + Z",
+          "as": "Ctrl + Z"
         },
         {
           "en": "Ctrl + X",
@@ -270,14 +270,14 @@
           "as": "Ctrl + A"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "Ctrl + Z undoes the last action.",
         "as": "Ctrl + Z য়ে শেষ কাৰ্য undo কৰে।"
       },
       "explanation": {
-        "en": "Ctrl + Z undoes the last action performed in Word, such as typing, deleting or formatting.",
-        "as": "Ctrl + Z য়ে Word ত কৰা শেহতীয়া কাৰ্য, যেনে টাইপিং, মচা বা ফৰ্মেটিং, ওলোটা কৰে।"
+        "en": "Ctrl + Z undoes the last action performed in Word, such as typing, deleting or formatting, and pressing it repeatedly steps further back through the history. Ctrl + Y reverses the undo.",
+        "as": "Ctrl + Z য়ে Word ত কৰা শেহতীয়া কাৰ্য, যেনে টাইপিং, মচা বা ফৰ্মেটিং, ওলোটা কৰে, আৰু বাৰে বাৰে চাপিলে ইতিহাসত আৰু পিছলৈ যাব পাৰি। Ctrl + Y য়ে undo টো ঘূৰাই আনে।"
       }
     },
     {
@@ -287,30 +287,30 @@
       },
       "options": [
         {
-          "en": "Ctrl + Y",
-          "as": "Ctrl + Y"
+          "en": "Ctrl + U",
+          "as": "Ctrl + U"
         },
         {
           "en": "Ctrl + Z",
           "as": "Ctrl + Z"
         },
         {
-          "en": "Ctrl + U",
-          "as": "Ctrl + U"
+          "en": "Ctrl + Y",
+          "as": "Ctrl + Y"
         },
         {
           "en": "Ctrl + I",
           "as": "Ctrl + I"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "Ctrl + Y redoes the last undone action.",
         "as": "Ctrl + Y য়ে শেষ undo হোৱা কাৰ্য পুনৰায় কৰে।"
       },
       "explanation": {
-        "en": "Ctrl + Y redoes an action that was just undone with Ctrl + Z, repeating it again.",
-        "as": "Ctrl + Y য়ে Ctrl + Z ৰে ওলোটা কৰা কাৰ্য পুনৰায় কৰে।"
+        "en": "Ctrl + Y redoes an action that was just undone with Ctrl + Z, repeating it again. The two keys work as a pair, and if nothing has been undone Ctrl + Y does nothing.",
+        "as": "Ctrl + Y য়ে Ctrl + Z ৰে এইমাত্ৰ ওলোটা কৰা কাৰ্য পুনৰ কৰে। দুয়োটা key জোৰ হিচাপে কাম কৰে, আৰু একো undo কৰা নাথাকিলে Ctrl + Y য়ে একো নকৰে।"
       }
     },
     {
@@ -320,8 +320,8 @@
       },
       "options": [
         {
-          "en": "Ctrl + A",
-          "as": "Ctrl + A"
+          "en": "Ctrl + E",
+          "as": "Ctrl + E"
         },
         {
           "en": "Ctrl + S",
@@ -332,18 +332,18 @@
           "as": "Ctrl + D"
         },
         {
-          "en": "Ctrl + E",
-          "as": "Ctrl + E"
+          "en": "Ctrl + A",
+          "as": "Ctrl + A"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "Ctrl + A selects the whole document.",
         "as": "Ctrl + A য়ে সম্পূৰ্ণ দলিল বাছনি কৰে।"
       },
       "explanation": {
-        "en": "Ctrl + A selects all the text and objects in the whole document in one step.",
-        "as": "Ctrl + A য়ে গোটেই দলিলৰ সকলো text আৰু object এক পদক্ষেপতে বাছনি কৰে।"
+        "en": "Ctrl + A selects all the text and objects in the whole document in one step, so a following command such as copy, delete or a font change applies to everything at once.",
+        "as": "Ctrl + A য়ে গোটেই দলিলৰ সকলো text আৰু object এটা স্তৰত বাছনি কৰে, সেয়ে তাৰ পিছত দিয়া copy, delete বা font পৰিবৰ্তন একে সময়তে সকলোতে প্ৰযোজ্য হয়।"
       }
     },
     {
@@ -375,8 +375,8 @@
         "as": "Ctrl + B য়ে text ত bold প্ৰয়োগ কৰে।"
       },
       "explanation": {
-        "en": "Ctrl + B toggles bold formatting on the selected text, making it appear thicker and darker.",
-        "as": "Ctrl + B য়ে বাছনি কৰা text ত bold ফৰ্মেটিং অন-অফ কৰে, ফলত আখৰ ডাঠ আৰু গাঢ় দেখা যায়।"
+        "en": "Ctrl + B toggles bold formatting on the selected text, making it appear thicker and darker, and pressing it again removes the bold. It works like a switch, not a one-way command.",
+        "as": "Ctrl + B য়ে বাছনি কৰা text ত bold ফৰ্মেটিং সলনি কৰে, যি ডাঠ আৰু গাঢ় দেখায়, আৰু পুনৰ চাপিলে bold আঁতৰি যায়। ই switch ৰ দৰে কাম কৰে, একমুখী আদেশ নহয়।"
       }
     },
     {
@@ -386,12 +386,12 @@
       },
       "options": [
         {
-          "en": "Ctrl + I",
-          "as": "Ctrl + I"
-        },
-        {
           "en": "Ctrl + B",
           "as": "Ctrl + B"
+        },
+        {
+          "en": "Ctrl + I",
+          "as": "Ctrl + I"
         },
         {
           "en": "Ctrl + U",
@@ -402,14 +402,14 @@
           "as": "Ctrl + G"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "Ctrl + I makes the selected text italic.",
         "as": "Ctrl + I য়ে text ইটালিক কৰে।"
       },
       "explanation": {
-        "en": "Ctrl + I makes the selected text italic, that is, slanted to the right for emphasis.",
-        "as": "Ctrl + I য়ে বাছনি কৰা text ক italic কৰে, অৰ্থাৎ গুৰুত্ব দিবলৈ সোঁফালে হালি যায়।"
+        "en": "Ctrl + I makes the selected text italic, that is, slanted to the right for emphasis, and pressing it again returns the text to upright. Italics are used for titles and foreign words.",
+        "as": "Ctrl + I য়ে বাছনি কৰা text ক italic কৰে, অৰ্থাৎ গুৰুত্ব দিবলৈ সোঁফালে হাউলি যায়, আৰু পুনৰ চাপিলে text পোন হয়। শিৰোনাম আৰু বিদেশী শব্দত italic ব্যৱহাৰ হয়।"
       }
     },
     {
@@ -419,30 +419,30 @@
       },
       "options": [
         {
-          "en": "Ctrl + U",
-          "as": "Ctrl + U"
+          "en": "Ctrl + B",
+          "as": "Ctrl + B"
         },
         {
           "en": "Ctrl + I",
           "as": "Ctrl + I"
         },
         {
-          "en": "Ctrl + B",
-          "as": "Ctrl + B"
+          "en": "Ctrl + U",
+          "as": "Ctrl + U"
         },
         {
           "en": "Ctrl + O",
           "as": "Ctrl + O"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "Ctrl + U underlines the selected text.",
         "as": "Ctrl + U য়ে text ৰ তলত দাগ দিয়ে।"
       },
       "explanation": {
-        "en": "Ctrl + U underlines the selected text with a line drawn below the characters.",
-        "as": "Ctrl + U য়ে বাছনি কৰা text ৰ আখৰবোৰৰ তলত এডাল ৰেখা টানি underline কৰে।"
+        "en": "Ctrl + U underlines the selected text with a line drawn below the characters, and pressing it again removes the underline. Bold, italic and underline can be combined on the same word.",
+        "as": "Ctrl + U য়ে বাছনি কৰা text ৰ আখৰবোৰৰ তলত এডাল ৰেখা টানি underline কৰে, আৰু পুনৰ চাপিলে underline আঁতৰি যায়। একেই শব্দত bold, italic আৰু underline একেলগে দিব পাৰি।"
       }
     },
     {
@@ -452,8 +452,8 @@
       },
       "options": [
         {
-          "en": "Ctrl + P",
-          "as": "Ctrl + P"
+          "en": "Ctrl + O",
+          "as": "Ctrl + O"
         },
         {
           "en": "Ctrl + S",
@@ -464,18 +464,18 @@
           "as": "Ctrl + N"
         },
         {
-          "en": "Ctrl + O",
-          "as": "Ctrl + O"
+          "en": "Ctrl + P",
+          "as": "Ctrl + P"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "Ctrl + P opens the print dialog.",
         "as": "Ctrl + P য়ে print dialog খোলে।"
       },
       "explanation": {
-        "en": "Ctrl + P opens the print settings to print the document or to open a print preview.",
-        "as": "Ctrl + P য়ে দলিল print কৰিবলৈ বা print preview খুলিবলৈ print setting খোলে।"
+        "en": "Ctrl + P opens the print settings to print the document or to open a print preview, where the printer, the page range and the number of copies are chosen.",
+        "as": "Ctrl + P য়ে দলিল ছপা কৰিবলৈ print settings খোলে বা print preview দেখুৱায়, য'ত printer, পৃষ্ঠাৰ পৰিসৰ আৰু প্ৰতিলিপিৰ সংখ্যা বাছনি কৰা হয়।"
       }
     },
     {
@@ -507,8 +507,8 @@
         "as": "Ctrl + S য়ে বৰ্তমান দলিল save কৰে।"
       },
       "explanation": {
-        "en": "Ctrl + S saves the current document to disk. If it is a new file, the Save As dialog appears.",
-        "as": "Ctrl + S য়ে বৰ্তমান দলিল disk ত save কৰে। নতুন ফাইল হ'লে Save As dialog ওলায়।"
+        "en": "Ctrl + S saves the current document to disk. If it is a new file, the Save As dialog appears so a name and folder can be chosen; for an existing file it overwrites silently.",
+        "as": "Ctrl + S য়ে বৰ্তমান দলিল disk ত save কৰে। নতুন ফাইল হ'লে Save As dialog ওলায় যাতে নাম আৰু folder বাছনি কৰিব পাৰি; থকা ফাইল হ'লে মনে মনে সলনি হয়।"
       }
     },
     {
@@ -518,12 +518,12 @@
       },
       "options": [
         {
-          "en": "Ctrl + O",
-          "as": "Ctrl + O"
-        },
-        {
           "en": "Ctrl + N",
           "as": "Ctrl + N"
+        },
+        {
+          "en": "Ctrl + O",
+          "as": "Ctrl + O"
         },
         {
           "en": "Ctrl + S",
@@ -534,14 +534,14 @@
           "as": "Ctrl + W"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "Ctrl + O opens the Open dialog to open an existing file.",
         "as": "Ctrl + O য়ে Open dialog খুলি আগৰ ফাইল খোলে।"
       },
       "explanation": {
-        "en": "Ctrl + O opens the Open dialog from which an existing document can be selected and opened.",
-        "as": "Ctrl + O য়ে Open dialog খোলে, য'ৰ পৰা বৰ্তমান থকা দলিল বাছনি কৰি খুলিব পাৰি।"
+        "en": "Ctrl + O opens the Open dialog from which an existing document can be selected and opened. Ctrl + N instead creates a blank document.",
+        "as": "Ctrl + O য়ে Open dialog খোলে, যাৰ পৰা থকা দলিল বাছনি কৰি খোলিব পাৰি। Ctrl + N য়ে ইয়াৰ পৰিৱৰ্তে নতুন খালী দলিল সৃষ্টি কৰে।"
       }
     },
     {
@@ -551,30 +551,30 @@
       },
       "options": [
         {
-          "en": "Ctrl + N",
-          "as": "Ctrl + N"
+          "en": "Ctrl + S",
+          "as": "Ctrl + S"
         },
         {
           "en": "Ctrl + O",
           "as": "Ctrl + O"
         },
         {
-          "en": "Ctrl + S",
-          "as": "Ctrl + S"
+          "en": "Ctrl + N",
+          "as": "Ctrl + N"
         },
         {
           "en": "Ctrl + C",
           "as": "Ctrl + C"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "Ctrl + N creates a new blank document.",
         "as": "Ctrl + N য়ে নতুন খালী দলিল সৃষ্টি কৰে।"
       },
       "explanation": {
-        "en": "Ctrl + N creates a new blank document based on the default Word template.",
-        "as": "Ctrl + N য়ে ডিফল্ট Word template ৰ ওপৰত নতুন খালী দলিল সৃষ্টি কৰে।"
+        "en": "Ctrl + N creates a new blank document based on the default Word template, so the new file inherits the default font and margins. Ctrl + O opens an existing file instead.",
+        "as": "Ctrl + N য়ে Word ৰ default template ৰ আধাৰত নতুন খালী দলিল সৃষ্টি কৰে, সেয়ে নতুন ফাইলে default font আৰু margin পায়। থকা ফাইল খুলিবলৈ Ctrl + O ব্যৱহাৰ কৰা হয়।"
       }
     },
     {
@@ -584,8 +584,8 @@
       },
       "options": [
         {
-          "en": "Ctrl + E",
-          "as": "Ctrl + E"
+          "en": "Ctrl + J",
+          "as": "Ctrl + J"
         },
         {
           "en": "Ctrl + L",
@@ -596,18 +596,18 @@
           "as": "Ctrl + R"
         },
         {
-          "en": "Ctrl + J",
-          "as": "Ctrl + J"
+          "en": "Ctrl + E",
+          "as": "Ctrl + E"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "Ctrl + E centers the selected text.",
         "as": "Ctrl + E য়ে text মাজলৈ লগায়।"
       },
       "explanation": {
-        "en": "Ctrl + E centers the selected paragraph horizontally between the left and right margins.",
-        "as": "Ctrl + E য়ে বাছনি কৰা অনুচ্ছেদক বাঁও আৰু সোঁ margin ৰ মাজত অনুভূমিকভাৱে মাজত ৰাখে।"
+        "en": "Ctrl + E centers the selected paragraph horizontally between the left and right margins. Ctrl + L aligns left, Ctrl + R aligns right and Ctrl + J justifies both edges.",
+        "as": "Ctrl + E য়ে বাছনি কৰা paragraph ক বাওঁ আৰু সোঁ margin ৰ মাজত ৰাখে। Ctrl + L য়ে বাওঁফালে, Ctrl + R য়ে সোঁফালে আৰু Ctrl + J য়ে দুয়ো কাষ সমান কৰে।"
       }
     },
     {
@@ -639,8 +639,8 @@
         "as": "Ctrl + L য়ে text বাঁওফালে লগায়।"
       },
       "explanation": {
-        "en": "Ctrl + L aligns the selected paragraph to the left margin, which is the default alignment in Word.",
-        "as": "Ctrl + L য়ে বাছনি কৰা অনুচ্ছেদক বাঁও margin লৈ সজায়, যি Word ৰ ডিফল্ট alignment।"
+        "en": "Ctrl + L aligns the selected paragraph to the left margin, which is the default alignment in Word, so the right edge stays uneven. Ctrl + R aligns to the right instead.",
+        "as": "Ctrl + L য়ে বাছনি কৰা paragraph ক বাওঁ margin লৈ সমান কৰে, যি Word ৰ default, সেয়ে সোঁ কাষ অসম হৈ থাকে। Ctrl + R য়ে ইয়াৰ পৰিৱৰ্তে সোঁফালে সমান কৰে।"
       }
     },
     {
@@ -650,12 +650,12 @@
       },
       "options": [
         {
-          "en": "Ctrl + R",
-          "as": "Ctrl + R"
-        },
-        {
           "en": "Ctrl + L",
           "as": "Ctrl + L"
+        },
+        {
+          "en": "Ctrl + R",
+          "as": "Ctrl + R"
         },
         {
           "en": "Ctrl + E",
@@ -666,14 +666,14 @@
           "as": "Ctrl + M"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "Ctrl + R right-aligns the selected text.",
         "as": "Ctrl + R য়ে text সোঁফালে লগায়।"
       },
       "explanation": {
-        "en": "Ctrl + R aligns the selected paragraph to the right margin.",
-        "as": "Ctrl + R য়ে বাছনি কৰা অনুচ্ছেদক সোঁ margin লৈ সজায়।"
+        "en": "Ctrl + R aligns the selected paragraph to the right margin, leaving the left edge uneven, which suits dates and page numbers. Ctrl + L brings it back to the left.",
+        "as": "Ctrl + R য়ে বাছনি কৰা paragraph ক সোঁ margin লৈ সমান কৰে, বাওঁ কাষ অসম হৈ থাকে, যি তাৰিখ আৰু পৃষ্ঠা সংখ্যাৰ বাবে উপযুক্ত। Ctrl + L য়ে পুনৰ বাওঁফালে আনে।"
       }
     },
     {
@@ -683,23 +683,23 @@
       },
       "options": [
         {
-          "en": "Ctrl + J",
-          "as": "Ctrl + J"
+          "en": "Ctrl + L",
+          "as": "Ctrl + L"
         },
         {
           "en": "Ctrl + E",
           "as": "Ctrl + E"
         },
         {
-          "en": "Ctrl + L",
-          "as": "Ctrl + L"
+          "en": "Ctrl + J",
+          "as": "Ctrl + J"
         },
         {
           "en": "Ctrl + D",
           "as": "Ctrl + D"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "Ctrl + J justifies text on both sides.",
         "as": "Ctrl + J য়ে text দুয়োফালে সমানভাৱে লগায়।"
@@ -716,8 +716,8 @@
       },
       "options": [
         {
-          "en": "Ctrl + F",
-          "as": "Ctrl + F"
+          "en": "Ctrl + P",
+          "as": "Ctrl + P"
         },
         {
           "en": "Ctrl + H",
@@ -728,18 +728,18 @@
           "as": "Ctrl + G"
         },
         {
-          "en": "Ctrl + P",
-          "as": "Ctrl + P"
+          "en": "Ctrl + F",
+          "as": "Ctrl + F"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "Ctrl + F opens the Find feature.",
         "as": "Ctrl + F য়ে Find বৈশিষ্ট্য খোলে।"
       },
       "explanation": {
-        "en": "Ctrl + F opens the Navigation pane to find a word or phrase in the document.",
-        "as": "Ctrl + F য়ে Navigation pane খোলে, দলিলত শব্দ বা বাক্যাংশ বিচাৰিবলৈ।"
+        "en": "Ctrl + F opens the Navigation pane to find a word or phrase in the document, and the matches are highlighted as they are typed. Ctrl + H opens find and replace.",
+        "as": "Ctrl + F য়ে Navigation pane খোলে দলিলত শব্দ বা বাক্যাংশ বিচাৰিবলৈ, আৰু টাইপ কৰাৰ লগে লগে পোৱা অংশ হাইলাইট হয়। Ctrl + H য়ে find আৰু replace খোলে।"
       }
     },
     {
@@ -771,8 +771,8 @@
         "as": "Ctrl + H য়ে Replace dialog box খোলে।"
       },
       "explanation": {
-        "en": "Ctrl + H opens the Find and Replace dialog, which can also replace every occurrence of a word.",
-        "as": "Ctrl + H য়ে Find and Replace dialog খোলে, যিয়ে এটা শব্দৰ সকলো occurrence প্ৰতিস্থাপনও কৰিব পাৰে।"
+        "en": "Ctrl + H opens the Find and Replace dialog, which can also replace every occurrence of a word at once. Ctrl + F only finds text and does not change it.",
+        "as": "Ctrl + H য়ে Find and Replace dialog খোলে, যি এটা শব্দৰ সকলো ঠাই একে সময়তে সলনি কৰিব পাৰে। Ctrl + F য়ে কেৱল text বিচাৰে, সলনি নকৰে।"
       }
     },
     {
@@ -782,23 +782,23 @@
       },
       "options": [
         {
-          "en": "Ribbon",
-          "as": "Ribbon"
+          "en": "Status bar",
+          "as": "ষ্টেটাছ বাৰ (Status bar)"
         },
         {
-          "en": "Status bar",
-          "as": "Status bar"
+          "en": "Ribbon",
+          "as": "ৰিবন (Ribbon)"
         },
         {
           "en": "Taskbar",
-          "as": "Taskbar"
+          "as": "টাস্কবাৰ (Taskbar)"
         },
         {
           "en": "Menu box",
-          "as": "Menu box"
+          "as": "মেনু বক্স (Menu box)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "The Ribbon contains tabs (Home, Insert, etc.) and their command groups.",
         "as": "Ribbon ত tab (Home, Insert আদি) আৰু command group থাকে।"
@@ -815,23 +815,23 @@
       },
       "options": [
         {
-          "en": "Increase font size",
-          "as": "ফন্ট আকাৰ বৃদ্ধি"
+          "en": "Bold the text",
+          "as": "text ডাঠ কৰা"
         },
         {
           "en": "Decrease font size",
           "as": "ফন্ট আকাৰ হ্রাস"
         },
         {
-          "en": "Bold the text",
-          "as": "text ডাঠ কৰা"
+          "en": "Increase font size",
+          "as": "ফন্ট আকাৰ বৃদ্ধি"
         },
         {
           "en": "Underline text",
           "as": "text ৰ তলত দাগ দিয়া"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "Ctrl + ] increases font size; Ctrl + [ decreases it.",
         "as": "Ctrl + ] য়ে ফন্ট আকাৰ বঢ়ায়; Ctrl + [ য়ে কমায়।"
@@ -848,23 +848,23 @@
       },
       "options": [
         {
-          "en": "MS Excel",
-          "as": "MS Excel"
+          "en": "MS OneNote",
+          "as": "এমএছ ৱাননোট (MS OneNote)"
         },
         {
           "en": "MS Word",
-          "as": "MS Word"
+          "as": "এমএছ ৱৰ্ড (MS Word)"
         },
         {
           "en": "MS PowerPoint",
-          "as": "MS PowerPoint"
+          "as": "এমএছ পাৱাৰপইণ্ট (MS PowerPoint)"
         },
         {
-          "en": "MS OneNote",
-          "as": "MS OneNote"
+          "en": "MS Excel",
+          "as": "এমএছ এক্সেল (MS Excel)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "MS Excel is a spreadsheet program for calculations and data analysis.",
         "as": "MS Excel হৈছে গণনা আৰু তথ্য বিশ্লেষণৰ spreadsheet program।"
@@ -903,8 +903,8 @@
         "as": "Excel 2007 ৰ পৰা ফাইল '.xlsx' extension ত সংৰক্ষিত হয়।"
       },
       "explanation": {
-        "en": "From Excel 2007 onwards workbooks are saved with the '.xlsx' extension; the older versions used '.xls'.",
-        "as": "Excel 2007 ৰ পৰা workbook '.xlsx' extension ৰে save হয়; পুৰণি সংস্কৰণে '.xls' ব্যৱহাৰ কৰিছিল।"
+        "en": "From Excel 2007 onwards workbooks are saved with the '.xlsx' extension, which is the XML-based format, while the older versions used '.xls'.",
+        "as": "Excel 2007 ৰ পৰা workbook বোৰ '.xlsx' এক্সটেনশ্যনত save হয়, যি XML ভিত্তিক ফৰ্মেট, আনহাতে পুৰণি সংস্কৰণে '.xls' ব্যৱহাৰ কৰিছিল।"
       }
     },
     {
@@ -914,30 +914,30 @@
       },
       "options": [
         {
-          "en": "Workbook",
-          "as": "Workbook"
+          "en": "Worksheet",
+          "as": "ৱৰ্কছীট (Worksheet)"
         },
         {
-          "en": "Worksheet",
-          "as": "Worksheet"
+          "en": "Workbook",
+          "as": "ৱৰ্কবুক (Workbook)"
         },
         {
           "en": "Workpaper",
-          "as": "Workpaper"
+          "as": "ৱৰ্কপেপাৰ (Workpaper)"
         },
         {
           "en": "Workframe",
-          "as": "Workframe"
+          "as": "ৱৰ্কফ্ৰেম (Workframe)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "An Excel file is called a workbook, which contains one or more worksheets.",
         "as": "Excel ফাইলক workbook বোলে, ইয়াত এক বা একাধিক worksheet থাকে।"
       },
       "explanation": {
-        "en": "An Excel file is called a workbook. One workbook can contain many worksheets (sheets).",
-        "as": "Excel ফাইলক workbook বোলে। এটা workbook ত বহু worksheet (sheet) থাকিব পাৰে।"
+        "en": "An Excel file is called a workbook, and one workbook can contain many worksheets or sheets, each with its own grid of cells and its own name tab at the bottom.",
+        "as": "Excel ৰ ফাইলক workbook বোলে, আৰু এটা workbook ত কেইবাখনো worksheet বা sheet থাকিব পাৰে, প্ৰতিখনৰ নিজা cell grid আৰু তলত নিজা নামৰ টেব থাকে।"
       }
     },
     {
@@ -947,30 +947,30 @@
       },
       "options": [
         {
-          "en": "Cell",
-          "as": "Cell"
+          "en": "Field",
+          "as": "ফিল্ড (Field)"
         },
         {
           "en": "Box",
-          "as": "Box"
+          "as": "বক্স (Box)"
         },
         {
-          "en": "Field",
-          "as": "Field"
+          "en": "Cell",
+          "as": "চেল (Cell)"
         },
         {
           "en": "Table",
-          "as": "Table"
+          "as": "টেবুল (Table)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "The intersection of a row and column is called a cell.",
         "as": "row আৰু column ৰ সংযোগস্থলক cell বোলে।"
       },
       "explanation": {
-        "en": "The cell is the basic unit of a worksheet, formed by the intersection of a row and a column, where data is entered.",
-        "as": "Cell হৈছে worksheet ৰ মৌলিক একক, যি row আৰু column ৰ ছেদত গঠিত, য'ত তথ্য দিয়া হয়।"
+        "en": "The cell is the basic unit of a worksheet, formed by the intersection of a row and a column, and every cell has a unique address such as C5 where data is entered.",
+        "as": "cell হৈছে worksheet ৰ মূল একক, যি এটা row আৰু এটা column ৰ ছেদত গঠিত হয়, আৰু প্ৰতিটো cell ৰ C5 ৰ দৰে এটা অদ্বিতীয় ঠিকনা থাকে য'ত তথ্য লিখা হয়।"
       }
     },
     {
@@ -980,8 +980,8 @@
       },
       "options": [
         {
-          "en": "C5",
-          "as": "C5"
+          "en": "C:R5",
+          "as": "C:R5"
         },
         {
           "en": "5C",
@@ -992,18 +992,18 @@
           "as": "R5C3"
         },
         {
-          "en": "C:R5",
-          "as": "C:R5"
+          "en": "C5",
+          "as": "C5"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "Column letter comes first and row number after, so the cell is C5.",
         "as": "আগে column আখৰ আৰু পিছত row সংখ্যা হয়, গতিকে cell C5।"
       },
       "explanation": {
-        "en": "A cell reference is written with the column letter first and then the row number, so column C and row 5 give C5.",
-        "as": "Cell reference ত আগে column আখৰ আৰু পিছত row নম্বৰ লিখা হয়, সেয়ে column C আৰু row 5 ৰ বাবে C5।"
+        "en": "A cell reference is written with the column letter first and then the row number, so column C and row 5 give C5. The dollar sign in $C$5 fixes the reference when copied.",
+        "as": "cell ৰ উল্লেখত প্ৰথমে column ৰ আখৰ আৰু পিছত row ৰ সংখ্যা লিখা হয়, সেয়ে column C আৰু row 5 ৰ বাবে C5 হয়। $C$5 ত থকা dollar চিহ্নই কপি কৰোঁতে উল্লেখটো স্থিৰ ৰাখে।"
       }
     },
     {
@@ -1014,19 +1014,19 @@
       "options": [
         {
           "en": "Worksheet",
-          "as": "Worksheet"
+          "as": "ৱৰ্কছীট (Worksheet)"
         },
         {
           "en": "Workbook",
-          "as": "Workbook"
+          "as": "ৱৰ্কবুক (Workbook)"
         },
         {
           "en": "Sheet set",
-          "as": "Sheet set"
+          "as": "ছীট ছেট (Sheet set)"
         },
         {
           "en": "Data page",
-          "as": "Data page"
+          "as": "ডেটা পেজ (Data page)"
         }
       ],
       "correct": 0,
@@ -1035,8 +1035,8 @@
         "as": "workbook ৰ প্ৰতিটো spreadsheet পৃষ্ঠাক worksheet বোলে।"
       },
       "explanation": {
-        "en": "Each individual spreadsheet page inside a workbook is called a worksheet, and it is made of a grid of cells.",
-        "as": "Workbook ৰ ভিতৰত থকা প্ৰতিটো spreadsheet পৃষ্ঠাক worksheet বোলে, যি cell ৰ জালিকাৰে গঠিত।"
+        "en": "Each individual spreadsheet page inside a workbook is called a worksheet, and it is made of a grid of cells with column letters across the top and row numbers down the side.",
+        "as": "workbook ৰ ভিতৰত থকা প্ৰতিখন spreadsheet পৃষ্ঠাক worksheet বোলে, আৰু ই cell ৰ grid ৰে গঠিত, ওপৰত column ৰ আখৰ আৰু কাষত row ৰ সংখ্যা থাকে।"
       }
     },
     {
@@ -1046,12 +1046,12 @@
       },
       "options": [
         {
-          "en": "=",
-          "as": "="
-        },
-        {
           "en": "+",
           "as": "+"
+        },
+        {
+          "en": "=",
+          "as": "="
         },
         {
           "en": "-",
@@ -1062,7 +1062,7 @@
           "as": "&"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "Every Excel formula begins with the equals sign (=).",
         "as": "প্ৰতিটো Excel formula চিহ্ন (=) ৰে আৰম্ভ হয়।"
@@ -1079,30 +1079,30 @@
       },
       "options": [
         {
-          "en": "SUM",
-          "as": "SUM"
+          "en": "AVERAGE",
+          "as": "এভাৰেজ (AVERAGE)"
         },
         {
           "en": "COUNT",
-          "as": "COUNT"
+          "as": "কাউণ্ট (COUNT)"
         },
         {
-          "en": "AVERAGE",
-          "as": "AVERAGE"
+          "en": "SUM",
+          "as": "ছাম (SUM)"
         },
         {
           "en": "MAX",
-          "as": "MAX"
+          "as": "মেক্স (MAX)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "The SUM function adds all numbers in a selected range.",
         "as": "SUM function য়ে বাছনি range ৰ সকলো সংখ্যা যোগ কৰে।"
       },
       "explanation": {
-        "en": "The SUM function adds all the numbers in the given range, for example =SUM(A1:A10).",
-        "as": "SUM function য়ে দিয়া range ৰ সকলো সংখ্যা যোগ কৰে, যেনে =SUM(A1:A10)।"
+        "en": "The SUM function adds all the numbers in the given range, for example =SUM(A1:A10), and it ignores blank cells and text. MAX and MIN return the largest and smallest values instead.",
+        "as": "SUM ফাংচনে দিয়া range ৰ সকলো সংখ্যা যোগ কৰে, যেনে =SUM(A1:A10), আৰু খালী cell বা text আওকাণ কৰে। MAX আৰু MIN য়ে ইয়াৰ পৰিৱৰ্তে ডাঙৰ আৰু সৰু মান দিয়ে।"
       }
     },
     {
@@ -1112,30 +1112,30 @@
       },
       "options": [
         {
-          "en": "MAX",
-          "as": "MAX"
+          "en": "HIGH",
+          "as": "উচ্চ (HIGH)"
         },
         {
           "en": "MIN",
-          "as": "MIN"
+          "as": "মিন (MIN)"
         },
         {
           "en": "LARGE",
-          "as": "LARGE"
+          "as": "লাৰ্জ (LARGE)"
         },
         {
-          "en": "HIGH",
-          "as": "HIGH"
+          "en": "MAX",
+          "as": "মেক্স (MAX)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "MAX returns the largest value in a range of cells.",
         "as": "MAX য়ে cell range ৰ সবাতোকৈ ডাঙৰ মান দিয়ে।"
       },
       "explanation": {
-        "en": "The MAX function returns the largest numeric value from a range, for example =MAX(A1:A10).",
-        "as": "MAX function য়ে range ৰ পৰা সৰ্বাধিক সংখ্যা ঘূৰাই দিয়ে, যেনে =MAX(A1:A10)।"
+        "en": "The MAX function returns the largest numeric value from a range, for example =MAX(A1:A10). Its partner MIN returns the smallest value, and MAX ignores text and blanks.",
+        "as": "MAX ফাংচনে range ৰ পৰা আটাইতকৈ ডাঙৰ সংখ্যাসূচক মান দিয়ে, যেনে =MAX(A1:A10)। ইয়াৰ সহযোগী MIN য়ে সৰু মান দিয়ে, আৰু MAX য়ে text আৰু খালী cell আওকাণ কৰে।"
       }
     },
     {
@@ -1146,19 +1146,19 @@
       "options": [
         {
           "en": "MIN",
-          "as": "MIN"
+          "as": "মিন (MIN)"
         },
         {
           "en": "MAX",
-          "as": "MAX"
+          "as": "মেক্স (MAX)"
         },
         {
           "en": "SMALL",
-          "as": "SMALL"
+          "as": "স্মল (SMALL)"
         },
         {
           "en": "LOW",
-          "as": "LOW"
+          "as": "নিম্ন (LOW)"
         }
       ],
       "correct": 0,
@@ -1167,8 +1167,8 @@
         "as": "MIN য়ে cell range ৰ সবাতোকৈ সৰু মান দিয়ে।"
       },
       "explanation": {
-        "en": "The MIN function returns the smallest numeric value from a range.",
-        "as": "MIN function য়ে range ৰ পৰা সৰ্বনিম্ন সংখ্যা ঘূৰাই দিয়ে।"
+        "en": "The MIN function returns the smallest numeric value from a range, for example =MIN(A1:A10), and it skips blank cells and text. MAX returns the largest value instead.",
+        "as": "MIN ফাংচনে range ৰ পৰা আটাইতকৈ সৰু সংখ্যাসূচক মান দিয়ে, যেনে =MIN(A1:A10), আৰু খালী cell বা text এৰি যায়। MAX য়ে ইয়াৰ পৰিৱৰ্তে ডাঙৰ মান দিয়ে।"
       }
     },
     {
@@ -1178,30 +1178,30 @@
       },
       "options": [
         {
-          "en": "AVERAGE",
-          "as": "AVERAGE"
+          "en": "SUM",
+          "as": "ছাম (SUM)"
         },
         {
-          "en": "SUM",
-          "as": "SUM"
+          "en": "AVERAGE",
+          "as": "এভাৰেজ (AVERAGE)"
         },
         {
           "en": "MEDIAN",
-          "as": "MEDIAN"
+          "as": "মিডিয়ান (MEDIAN)"
         },
         {
           "en": "TOTAL",
-          "as": "TOTAL"
+          "as": "ট'টেল (TOTAL)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "AVERAGE calculates the arithmetic mean of the given numbers.",
         "as": "AVERAGE য়ে দিয়া সংখ্যাৰ পাটীগণিতীয় গড় গণনা কৰে।"
       },
       "explanation": {
-        "en": "The AVERAGE function calculates the arithmetic mean by adding the numbers and dividing by their count.",
-        "as": "AVERAGE function য়ে সংখ্যাবোৰ যোগ কৰি সিহঁতৰ সংখ্যাৰে হৰণ কৰি গাণিতিক গড় নিৰ্ণয় কৰে।"
+        "en": "The AVERAGE function calculates the arithmetic mean by adding the numbers and dividing by their count, so =AVERAGE(A1:A10) is the SUM divided by the COUNT of numeric cells.",
+        "as": "AVERAGE ফাংচনে সংখ্যাবোৰ যোগ কৰি সিহঁতৰ সংখ্যাৰে ভাগ কৰি গাণিতিক গড় উলিয়ায়, সেয়ে =AVERAGE(A1:A10) হৈছে SUM ক সংখ্যাসূচক cell ৰ COUNT ৰে ভাগ কৰা।"
       }
     },
     {
@@ -1211,30 +1211,30 @@
       },
       "options": [
         {
-          "en": "COUNT",
-          "as": "COUNT"
+          "en": "COUNTA",
+          "as": "কাউণ্টএ (COUNTA)"
         },
         {
           "en": "SUM",
-          "as": "SUM"
+          "as": "ছাম (SUM)"
         },
         {
-          "en": "COUNTA",
-          "as": "COUNTA"
+          "en": "COUNT",
+          "as": "কাউণ্ট (COUNT)"
         },
         {
           "en": "TOTAL",
-          "as": "TOTAL"
+          "as": "ট'টেল (TOTAL)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "COUNT counts only the cells that contain numbers.",
         "as": "COUNT য়ে কেৱল সংখ্যা থকা cell গণনা কৰে।"
       },
       "explanation": {
-        "en": "COUNT counts only the cells that contain numbers, ignoring blank cells and text. COUNTA counts all non-empty cells.",
-        "as": "COUNT য়ে কেৱল সংখ্যা থকা cell গণে, খালী cell আৰু text উপেক্ষা কৰে। COUNTA য়ে সকলো অখালী cell গণে।"
+        "en": "COUNT counts only the cells that contain numbers, ignoring blank cells and text, while COUNTA counts every non-empty cell whether it holds a number or text.",
+        "as": "COUNT য়ে কেৱল সংখ্যা থকা cell গণে, খালী cell আৰু text আওকাণ কৰে, আনহাতে COUNTA য়ে সংখ্যা বা text যিয়েই নহওক, খালী নোহোৱা প্ৰতিটো cell গণে।"
       }
     },
     {
@@ -1244,23 +1244,23 @@
       },
       "options": [
         {
-          "en": "IF",
-          "as": "IF"
+          "en": "MATCH",
+          "as": "মেটচ (MATCH)"
         },
         {
           "en": "TRUE",
-          "as": "TRUE"
+          "as": "ট্ৰু (TRUE)"
         },
         {
           "en": "WHEN",
-          "as": "WHEN"
+          "as": "ৱেন (WHEN)"
         },
         {
-          "en": "MATCH",
-          "as": "MATCH"
+          "en": "IF",
+          "as": "ইফ (IF)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "The IF function returns one value when a condition is true and another when false.",
         "as": "IF function য়ে চৰ্ত সঁচা হ'লে এটা আৰু মিছা হ'লে আনটো মান দিয়ে।"
@@ -1278,19 +1278,19 @@
       "options": [
         {
           "en": "CONCATENATE",
-          "as": "CONCATENATE"
+          "as": "কনকেটেনেট (CONCATENATE)"
         },
         {
           "en": "JOIN",
-          "as": "JOIN"
+          "as": "জইন (JOIN)"
         },
         {
           "en": "MERGE",
-          "as": "MERGE"
+          "as": "মাৰ্জ (MERGE)"
         },
         {
           "en": "LINK",
-          "as": "LINK"
+          "as": "লিংক (LINK)"
         }
       ],
       "correct": 0,
@@ -1310,30 +1310,30 @@
       },
       "options": [
         {
-          "en": "VLOOKUP",
-          "as": "VLOOKUP"
+          "en": "HLOOKUP",
+          "as": "এইচলুকআপ (HLOOKUP)"
         },
         {
-          "en": "HLOOKUP",
-          "as": "HLOOKUP"
+          "en": "VLOOKUP",
+          "as": "ভিলুকআপ (VLOOKUP)"
         },
         {
           "en": "LOOKAT",
-          "as": "LOOKAT"
+          "as": "লুকএট (LOOKAT)"
         },
         {
           "en": "FIND",
-          "as": "FIND"
+          "as": "ফাইণ্ড (FIND)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "VLOOKUP searches the first column of a table and returns a value from a given column.",
         "as": "VLOOKUP য়ে তালিকাৰ প্ৰথম column ত বিচাৰি দিয়া column ৰ পৰা মান দিয়ে।"
       },
       "explanation": {
-        "en": "VLOOKUP searches for a value in the first column of a table and returns a value from a specified column of the same row.",
-        "as": "VLOOKUP য়ে table ৰ প্ৰথম column ত এটা মান বিচাৰি একে row ৰ নিৰ্দিষ্ট column ৰ পৰা মান ঘূৰাই দিয়ে।"
+        "en": "VLOOKUP searches for a value in the first column of a table and returns a value from a specified column of the same row. HLOOKUP does the same search across the first row.",
+        "as": "VLOOKUP য়ে table ৰ প্ৰথম column ত এটা মান বিচাৰি একেই row ৰ নিৰ্দিষ্ট column ৰ পৰা মান ঘূৰাই দিয়ে। HLOOKUP য়ে প্ৰথম row জুৰি একেই কাম কৰে।"
       }
     },
     {
@@ -1343,23 +1343,23 @@
       },
       "options": [
         {
-          "en": "TODAY",
-          "as": "TODAY"
+          "en": "DATE",
+          "as": "ডেট (DATE)"
         },
         {
           "en": "NOW",
-          "as": "NOW"
+          "as": "নাও (NOW)"
         },
         {
-          "en": "DATE",
-          "as": "DATE"
+          "en": "TODAY",
+          "as": "টুডে (TODAY)"
         },
         {
           "en": "DAY",
-          "as": "DAY"
+          "as": "ডে (DAY)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "TODAY returns the current date; NOW returns date and time.",
         "as": "TODAY য়ে বৰ্তমান তাৰিখ; NOW য়ে তাৰিখ আৰু সময় দিয়ে।"
@@ -1376,8 +1376,8 @@
       },
       "options": [
         {
-          "en": "*",
-          "as": "*"
+          "en": "×",
+          "as": "×"
         },
         {
           "en": "x",
@@ -1388,18 +1388,18 @@
           "as": "^"
         },
         {
-          "en": "×",
-          "as": "×"
+          "en": "*",
+          "as": "*"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "The asterisk (*) is used for multiplication in Excel.",
         "as": "Excel ত গুণনৰ বাবে asterisk (*) ব্যৱহাৰ হয়।"
       },
       "explanation": {
-        "en": "The asterisk (*) is the multiplication operator in Excel, for example =A1*B1.",
-        "as": "Excel ত asterisk (*) হৈছে গুণৰ operator, যেনে =A1*B1।"
+        "en": "The asterisk (*) is the multiplication operator in Excel, for example =A1*B1. A plus sign adds, a minus sign subtracts and a forward slash divides.",
+        "as": "asterisk (*) হৈছে Excel ত পূৰণৰ চিহ্ন, যেনে =A1*B1। যোগৰ বাবে plus, বিয়োগৰ বাবে minus আৰু হৰণৰ বাবে forward slash ব্যৱহাৰ হয়।"
       }
     },
     {
@@ -1431,8 +1431,8 @@
         "as": "Excel ত ভাগৰ বাবে forward slash (/) ব্যৱহাৰ হয়।"
       },
       "explanation": {
-        "en": "The forward slash (/) is the division operator in Excel, for example =A1/B1.",
-        "as": "Excel ত forward slash (/) হৈছে হৰণৰ operator, যেনে =A1/B1।"
+        "en": "The forward slash (/) is the division operator in Excel, for example =A1/B1. If the divisor is zero the formula returns the #DIV/0! error.",
+        "as": "forward slash (/) হৈছে Excel ত হৰণৰ চিহ্ন, যেনে =A1/B1। হৰণকাৰী শূন্য হ'লে ফাংচনে #DIV/0! ত্ৰুটি দিয়ে।"
       }
     },
     {
@@ -1442,23 +1442,23 @@
       },
       "options": [
         {
-          "en": "Column",
-          "as": "Column"
+          "en": "Row",
+          "as": "ৰ' (Row)"
         },
         {
-          "en": "Row",
-          "as": "Row"
+          "en": "Column",
+          "as": "কলাম (Column)"
         },
         {
           "en": "Chart",
-          "as": "Chart"
+          "as": "চাৰ্ট (Chart)"
         },
         {
           "en": "Range",
-          "as": "Range"
+          "as": "ৰেঞ্জ (Range)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "A vertical group of cells is a column; horizontal is a row.",
         "as": "উলম্ব cell সমষ্টি column; অনুভূমিক সমষ্টি row।"
@@ -1475,30 +1475,30 @@
       },
       "options": [
         {
-          "en": "A1:A10",
-          "as": "A1:A10"
+          "en": "A1 to A10",
+          "as": "A1 ৰ পৰা A10"
         },
         {
           "en": "A1-A10",
           "as": "A1-A10"
         },
         {
-          "en": "A1 to A10",
-          "as": "A1 to A10"
+          "en": "A1:A10",
+          "as": "A1:A10"
         },
         {
           "en": "A1;A10",
           "as": "A1;A10"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "A range is written with a colon, e.g., A1:A10.",
         "as": "Range colon ৰে লিখা হয়, যেনে A1:A10।"
       },
       "explanation": {
-        "en": "A range is written using a colon between the first and last cell, so A1 to A10 is written as A1:A10.",
-        "as": "Range ত প্ৰথম আৰু শেষ cell ৰ মাজত colon দি লিখা হয়, সেয়ে A1 ৰ পৰা A10 ক A1:A10 লিখা হয়।"
+        "en": "A range is written using a colon between the first and last cell, so A1 to A10 is written as A1:A10, and SUM over that range adds ten cells.",
+        "as": "range লিখোঁতে প্ৰথম আৰু শেষ cell ৰ মাজত colon দিয়া হয়, সেয়ে A1 ৰ পৰা A10 ক A1:A10 লিখা হয়, আৰু সেই range ৰ SUM য়ে দহটা cell যোগ কৰে।"
       }
     },
     {
@@ -1508,23 +1508,23 @@
       },
       "options": [
         {
-          "en": "Absolute",
-          "as": "Absolute"
+          "en": "Circular",
+          "as": "ছাৰ্কুলাৰ (Circular)"
         },
         {
           "en": "Relative",
-          "as": "Relative"
+          "as": "ৰিলেটিভ (Relative)"
         },
         {
           "en": "Mixed",
-          "as": "Mixed"
+          "as": "মিক্সড (Mixed)"
         },
         {
-          "en": "Circular",
-          "as": "Circular"
+          "en": "Absolute",
+          "as": "এবছ'লিউট (Absolute)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "In $A$1 both column and row are fixed, so it is an absolute reference.",
         "as": "$A$1 ত column আৰু row দুয়োটা স্থিৰ, গতিকে ই absolute reference।"
@@ -1542,19 +1542,19 @@
       "options": [
         {
           "en": "Relative",
-          "as": "Relative"
+          "as": "ৰিলেটিভ (Relative)"
         },
         {
           "en": "Absolute",
-          "as": "Absolute"
+          "as": "এবছ'লিউট (Absolute)"
         },
         {
           "en": "Fixed",
-          "as": "Fixed"
+          "as": "ফিক্সড (Fixed)"
         },
         {
           "en": "Global",
-          "as": "Global"
+          "as": "গ্লোবেল (Global)"
         }
       ],
       "correct": 0,
@@ -1574,30 +1574,30 @@
       },
       "options": [
         {
-          "en": "Mixed",
-          "as": "Mixed"
+          "en": "Absolute",
+          "as": "এবছ'লিউট (Absolute)"
         },
         {
-          "en": "Absolute",
-          "as": "Absolute"
+          "en": "Mixed",
+          "as": "মিক্সড (Mixed)"
         },
         {
           "en": "Relative",
-          "as": "Relative"
+          "as": "ৰিলেটিভ (Relative)"
         },
         {
           "en": "Circular",
-          "as": "Circular"
+          "as": "ছাৰ্কুলাৰ (Circular)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "$A1 fixes only the column, so it is a mixed reference.",
         "as": "$A1 ত কেৱল column স্থিৰ, গতিকে ই mixed reference।"
       },
       "explanation": {
-        "en": "In $A1 only the column is fixed with the dollar sign while the row remains relative, so it is a mixed reference.",
-        "as": "$A1 ত কেৱল column dollar চিনেৰে স্থিৰ, আনহাতে row relative ৰয়, সেয়ে ই mixed reference।"
+        "en": "In $A1 only the column is fixed with the dollar sign while the row remains relative, so it is a mixed reference. $A$1 is absolute and A1 is fully relative.",
+        "as": "$A1 ত কেৱল column dollar চিহ্নৰে স্থিৰ আৰু row আপেক্ষিক হৈ থাকে, সেয়ে ই mixed reference। $A$1 absolute আৰু A1 সম্পূৰ্ণ আপেক্ষিক।"
       }
     },
     {
@@ -1607,30 +1607,30 @@
       },
       "options": [
         {
-          "en": "F2",
-          "as": "F2"
+          "en": "F5",
+          "as": "F5"
         },
         {
           "en": "F4",
           "as": "F4"
         },
         {
-          "en": "F5",
-          "as": "F5"
+          "en": "F2",
+          "as": "F2"
         },
         {
           "en": "F6",
           "as": "F6"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "Pressing F2 lets you edit the active cell directly.",
         "as": "F2 চাপিলে active cell পোনপটীয়াকৈ সম্পাদনা কৰিব পাৰি।"
       },
       "explanation": {
-        "en": "Pressing F2 while a cell is selected puts Excel into edit mode so the cell content can be changed directly.",
-        "as": "cell বাছনি কৰি F2 চাপিলে Excel edit mode লৈ যায়, যাতে cell ৰ content পোনপটীয়াকৈ সলনি কৰিব পাৰি।"
+        "en": "Pressing F2 while a cell is selected puts Excel into edit mode so the cell content can be changed directly, instead of typing over it and replacing the whole entry.",
+        "as": "cell বাছনি কৰি থকা অৱস্থাত F2 চাপিলে Excel edit mode লৈ যায়, যাতে cell ৰ content পোনপটীয়াকৈ সলনি কৰিব পাৰি, ওপৰত টাইপ কৰি গোটেই লিখাটো নমচাকৈ।"
       }
     },
     {
@@ -1640,8 +1640,8 @@
       },
       "options": [
         {
-          "en": "F4",
-          "as": "F4"
+          "en": "F5",
+          "as": "F5"
         },
         {
           "en": "F2",
@@ -1652,11 +1652,11 @@
           "as": "F3"
         },
         {
-          "en": "F5",
-          "as": "F5"
+          "en": "F4",
+          "as": "F4"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "F4 toggles a reference between relative, absolute and mixed.",
         "as": "F4 য়ে reference relative, absolute আৰু mixed ৰ মাজত সলনি কৰে।"
@@ -1674,19 +1674,19 @@
       "options": [
         {
           "en": "MS PowerPoint",
-          "as": "MS PowerPoint"
+          "as": "এমএছ পাৱাৰপইণ্ট (MS PowerPoint)"
         },
         {
           "en": "MS Excel",
-          "as": "MS Excel"
+          "as": "এমএছ এক্সেল (MS Excel)"
         },
         {
           "en": "MS Word",
-          "as": "MS Word"
+          "as": "এমএছ ৱৰ্ড (MS Word)"
         },
         {
           "en": "MS Publisher",
-          "as": "MS Publisher"
+          "as": "এমএছ পাব্লিছাৰ (MS Publisher)"
         }
       ],
       "correct": 0,
@@ -1706,12 +1706,12 @@
       },
       "options": [
         {
-          "en": ".pptx",
-          "as": ".pptx"
-        },
-        {
           "en": ".ppt",
           "as": ".ppt"
+        },
+        {
+          "en": ".pptx",
+          "as": ".pptx"
         },
         {
           "en": ".pps",
@@ -1722,7 +1722,7 @@
           "as": ".ptx"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "PowerPoint 2007 onwards saves files with the '.pptx' extension.",
         "as": "PowerPoint 2007 ৰ পৰা ফাইল '.pptx' extension ত সংৰক্ষিত হয়।"
@@ -1739,30 +1739,30 @@
       },
       "options": [
         {
-          "en": "Slide",
-          "as": "Slide"
+          "en": "Frame",
+          "as": "ফ্ৰেম (Frame)"
         },
         {
           "en": "Sheet",
-          "as": "Sheet"
+          "as": "ছীট (Sheet)"
         },
         {
-          "en": "Frame",
-          "as": "Frame"
+          "en": "Slide",
+          "as": "স্লাইড (Slide)"
         },
         {
           "en": "Panel",
-          "as": "Panel"
+          "as": "পেনেল (Panel)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "Each page of a presentation is called a slide.",
         "as": "উপস্থাপনাৰ প্ৰতিটো পৃষ্ঠাক slide বোলে।"
       },
       "explanation": {
-        "en": "Each individual page of a PowerPoint presentation is called a slide; a presentation is a collection of slides.",
-        "as": "PowerPoint presentation ৰ প্ৰতিটো পৃথক পৃষ্ঠাক slide বোলে; এটা presentation হৈছে slide ৰ সমষ্টি।"
+        "en": "Each individual page of a PowerPoint presentation is called a slide, and a presentation is a collection of slides shown one after another during the slide show.",
+        "as": "PowerPoint প্ৰচেণ্টেচনৰ প্ৰতিখন পৃষ্ঠাক slide বোলে, আৰু প্ৰচেণ্টেচন হৈছে slide ৰ সংগ্ৰহ যি slide show ত এটাৰ পিছত এটাকৈ দেখুওৱা হয়।"
       }
     },
     {
@@ -1772,8 +1772,8 @@
       },
       "options": [
         {
-          "en": "F5",
-          "as": "F5"
+          "en": "F1",
+          "as": "F1"
         },
         {
           "en": "F2",
@@ -1784,11 +1784,11 @@
           "as": "F7"
         },
         {
-          "en": "F1",
-          "as": "F1"
+          "en": "F5",
+          "as": "F5"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "Pressing F5 starts the slide show from the first slide.",
         "as": "F5 চাপিলে প্ৰথম slide ৰ পৰা slide show আৰম্ভ হয়।"
@@ -1827,8 +1827,8 @@
         "as": "Shift + F5 য়ে বৰ্তমান slide ৰ পৰা show আৰম্ভ কৰে।"
       },
       "explanation": {
-        "en": "Shift + F5 starts the slide show from the currently selected slide instead of the beginning.",
-        "as": "Shift + F5 য়ে আৰম্ভণিৰ পৰিৱৰ্তে বৰ্তমান বাছনি কৰা slide ৰ পৰা slide show আৰম্ভ কৰে।"
+        "en": "Shift + F5 starts the slide show from the currently selected slide instead of the beginning, which is handy while editing a long presentation. F5 starts from the first slide.",
+        "as": "Shift + F5 য়ে আৰম্ভণিৰ পৰা নহৈ বৰ্তমান বাছনি কৰা slide ৰ পৰা slide show আৰম্ভ কৰে, যি দীঘল প্ৰচেণ্টেচন সম্পাদনা কৰোঁতে সুবিধাজনক। F5 য়ে প্ৰথম slide ৰ পৰা আৰম্ভ কৰে।"
       }
     },
     {
@@ -1838,12 +1838,12 @@
       },
       "options": [
         {
-          "en": "Ctrl + M",
-          "as": "Ctrl + M"
-        },
-        {
           "en": "Ctrl + N",
           "as": "Ctrl + N"
+        },
+        {
+          "en": "Ctrl + M",
+          "as": "Ctrl + M"
         },
         {
           "en": "Ctrl + S",
@@ -1854,14 +1854,14 @@
           "as": "Ctrl + D"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "Ctrl + M inserts a new blank slide.",
         "as": "Ctrl + M য়ে নতুন খালী slide সৃষ্টি কৰে।"
       },
       "explanation": {
-        "en": "Ctrl + M inserts a new blank slide after the currently selected slide in PowerPoint.",
-        "as": "Ctrl + M য়ে PowerPoint ত বৰ্তমান বাছনি কৰা slide ৰ পিছত নতুন খালী slide সুমুৱায়।"
+        "en": "Ctrl + M inserts a new blank slide after the currently selected slide in PowerPoint, using the same layout. Ctrl + D duplicates a slide with all its content instead.",
+        "as": "Ctrl + M য়ে PowerPoint ত বৰ্তমান বাছনি কৰা slide ৰ পিছত একেই layout ৰ নতুন খালী slide সুমুৱায়। Ctrl + D য়ে ইয়াৰ পৰিৱৰ্তে content সহ slide ৰ প্ৰতিলিপি বনায়।"
       }
     },
     {
@@ -1871,23 +1871,23 @@
       },
       "options": [
         {
-          "en": "Animations",
-          "as": "Animations"
+          "en": "Designs",
+          "as": "ডিজাইন (Designs)"
         },
         {
           "en": "Transitions",
-          "as": "Transitions"
+          "as": "ট্ৰাঞ্জিচন (Transitions)"
         },
         {
-          "en": "Designs",
-          "as": "Designs"
+          "en": "Animations",
+          "as": "এনিমেচন (Animations)"
         },
         {
           "en": "Effects",
-          "as": "Effects"
+          "as": "এফেক্ট (Effects)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "Animations are effects applied to objects within a slide.",
         "as": "Animation হৈছে slide ৰ ভিতৰত object ত দিয়া প্রভাৱ।"
@@ -1904,23 +1904,23 @@
       },
       "options": [
         {
-          "en": "Transition",
-          "as": "Transition"
+          "en": "Slide layout",
+          "as": "স্লাইড লে আউট (Slide layout)"
         },
         {
           "en": "Animation",
-          "as": "Animation"
+          "as": "এনিমেচন (Animation)"
         },
         {
           "en": "Slide design",
-          "as": "Slide design"
+          "as": "স্লাইড ডিজাইন (Slide design)"
         },
         {
-          "en": "Slide layout",
-          "as": "Slide layout"
+          "en": "Transition",
+          "as": "ট্ৰাঞ্জিচন (Transition)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "Transitions are motion effects applied between slides during the show.",
         "as": "Transition হৈছে show চলোতে slide ৰ মাজত দিয়া গতি প্রভাৱ।"
@@ -1938,19 +1938,19 @@
       "options": [
         {
           "en": "Design",
-          "as": "Design"
+          "as": "ডিজাইন (Design)"
         },
         {
           "en": "Home",
-          "as": "Home"
+          "as": "হোম (Home)"
         },
         {
           "en": "View",
-          "as": "View"
+          "as": "ভিউ (View)"
         },
         {
           "en": "Review",
-          "as": "Review"
+          "as": "ৰিভিউ (Review)"
         }
       ],
       "correct": 0,
@@ -1970,30 +1970,30 @@
       },
       "options": [
         {
-          "en": "View",
-          "as": "View"
+          "en": "Home",
+          "as": "হোম (Home)"
         },
         {
-          "en": "Home",
-          "as": "Home"
+          "en": "View",
+          "as": "ভিউ (View)"
         },
         {
           "en": "Insert",
-          "as": "Insert"
+          "as": "ইনছাৰ্ট (Insert)"
         },
         {
           "en": "Slide Show",
-          "as": "Slide Show"
+          "as": "স্লাইড শ্বো (Slide Show)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "Different presentation views are available under the View tab.",
         "as": "View tab ত বিভিন্ন উপস্থাপনা view থাকে।"
       },
       "explanation": {
-        "en": "Normal, Outline, Slide Sorter, Notes Page and Reading views are all available under the View tab.",
-        "as": "Normal, Outline, Slide Sorter, Notes Page আৰু Reading view সকলো View tab ৰ অধীনত উপলব্ধ।"
+        "en": "Normal, Outline, Slide Sorter, Notes Page and Reading views are all available under the View tab, and each shows the presentation in a different way for editing or reviewing.",
+        "as": "Normal, Outline, Slide Sorter, Notes Page আৰু Reading view সকলো View টেবৰ অধীনত পোৱা যায়, আৰু প্ৰতিটোৱে সম্পাদনা বা পৰ্যালোচনাৰ বাবে প্ৰচেণ্টেচন বেলেগ ধৰণে দেখুৱায়।"
       }
     },
     {
@@ -2003,23 +2003,23 @@
       },
       "options": [
         {
-          "en": "Slide Sorter",
-          "as": "Slide Sorter"
+          "en": "Outline",
+          "as": "আউটলাইন (Outline)"
         },
         {
           "en": "Normal",
-          "as": "Normal"
+          "as": "নৰ্মেল (Normal)"
         },
         {
-          "en": "Outline",
-          "as": "Outline"
+          "en": "Slide Sorter",
+          "as": "স্লাইড ছৰ্টাৰ (Slide Sorter)"
         },
         {
           "en": "Reading",
-          "as": "Reading"
+          "as": "ৰিডিং (Reading)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "Slide Sorter view shows all slides as small thumbnails.",
         "as": "Slide Sorter view ত সকলো slide সৰু থাম্বনেইল হিচাপে দেখা যায়।"
@@ -2036,8 +2036,8 @@
       },
       "options": [
         {
-          "en": "Increase",
-          "as": "বঢ়াবলৈ"
+          "en": "Copy",
+          "as": "কপি"
         },
         {
           "en": "Decrease",
@@ -2048,11 +2048,11 @@
           "as": "পুনৰায়"
         },
         {
-          "en": "Copy",
-          "as": "কপি"
+          "en": "Increase",
+          "as": "বঢ়াবলৈ"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "Ctrl + Shift + > increases the font size of selected text.",
         "as": "Ctrl + Shift + > য়ে বাছনি text ৰ ফন্ট আকাৰ বঢ়ায়।"
@@ -2091,8 +2091,8 @@
         "as": "Ctrl + D য়ে বাছনি slide ৰ অনুলিপি সৃষ্টি কৰে।"
       },
       "explanation": {
-        "en": "Ctrl + D duplicates the selected slide (or object) immediately after it.",
-        "as": "Ctrl + D য়ে বাছনি কৰা slide (বা object) ৰ ঠিক পিছতেই নকল সৃষ্টি কৰে।"
+        "en": "Ctrl + D duplicates the selected slide (or object) immediately after it, keeping all its text and formatting, which is quicker than creating a new slide and copying the content.",
+        "as": "Ctrl + D য়ে বাছনি কৰা slide (বা object) ৰ ঠিক পিছত তাৰ সকলো text আৰু ফৰ্মেটিং সহ প্ৰতিলিপি বনায়, যি নতুন slide বনাই content কপি কৰাতকৈ দ্ৰুত।"
       }
     },
     {
@@ -2102,23 +2102,23 @@
       },
       "options": [
         {
-          "en": "Spacebar / Page Down",
-          "as": "Spacebar / Page Down"
+          "en": "Backspace",
+          "as": "বেকস্পেছ (Backspace)"
         },
         {
-          "en": "Backspace",
-          "as": "Backspace"
+          "en": "Spacebar / Page Down",
+          "as": "স্পেচবাৰ / পেজ ডাউন (Spacebar / Page Down)"
         },
         {
           "en": "Page Up",
-          "as": "Page Up"
+          "as": "পেজ আপ (Page Up)"
         },
         {
           "en": "Home",
-          "as": "Home"
+          "as": "হোম (Home)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "Spacebar or Page Down advances to the next slide.",
         "as": "Spacebar বা Page Down য়ে পৰৱৰ্তী slide লৈ আগবঢ়ায়।"
@@ -2135,30 +2135,30 @@
       },
       "options": [
         {
-          "en": "Esc",
-          "as": "Esc"
+          "en": "Tab",
+          "as": "টেব (Tab)"
         },
         {
           "en": "Enter",
-          "as": "Enter"
+          "as": "এণ্টাৰ (Enter)"
         },
         {
-          "en": "Tab",
-          "as": "Tab"
+          "en": "Esc",
+          "as": "এস্ক (Esc)"
         },
         {
           "en": "Ctrl + End",
           "as": "Ctrl + End"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "Pressing Esc exits the running slide show.",
         "as": "Esc চাপিলে চলি থকা slide show ৰ পৰা ওলায়।"
       },
       "explanation": {
-        "en": "Pressing Esc ends the running slide show and returns to the normal editing view.",
-        "as": "Esc চাপিলে চলি থকা slide show বন্ধ হৈ স্বাভাৱিক editing view লৈ উভতি যায়।"
+        "en": "Pressing Esc ends the running slide show and returns to the normal editing view. The same key also cancels a dialog box or an operation that is in progress.",
+        "as": "Esc চাপিলে চলি থকা slide show শেষ হৈ সাধাৰণ সম্পাদনা view লৈ ঘূৰি যায়। একেই key এ dialog box বা চলি থকা কাৰ্যও বাতিল কৰে।"
       }
     },
     {
@@ -2168,23 +2168,23 @@
       },
       "options": [
         {
-          "en": "MS Access",
-          "as": "MS Access"
+          "en": "MS Publisher",
+          "as": "এমএছ পাব্লিছাৰ (MS Publisher)"
         },
         {
           "en": "MS Outlook",
-          "as": "MS Outlook"
+          "as": "এমএছ আউটলুক (MS Outlook)"
         },
         {
           "en": "MS OneNote",
-          "as": "MS OneNote"
+          "as": "এমএছ ৱাননোট (MS OneNote)"
         },
         {
-          "en": "MS Publisher",
-          "as": "MS Publisher"
+          "en": "MS Access",
+          "as": "এমএছ এক্সেছ (MS Access)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "MS Access is the database management application of MS Office.",
         "as": "MS Access হৈছে MS Office ৰ ডেটাবেছ ব্যৱস্থাপনা application।"
@@ -2223,8 +2223,8 @@
         "as": "Access 2007 ৰ পৰা '.accdb' extension ব্যৱহাৰ হয়।"
       },
       "explanation": {
-        "en": "From Access 2007 onwards databases are saved with the '.accdb' extension; older versions used '.mdb'.",
-        "as": "Access 2007 ৰ পৰা database '.accdb' extension ৰে save হয়; পুৰণি সংস্কৰণে '.mdb' ব্যৱহাৰ কৰিছিল।"
+        "en": "From Access 2007 onwards databases are saved with the '.accdb' extension, while older versions used '.mdb'. The extension tells Access which file format to expect.",
+        "as": "Access 2007 ৰ পৰা database বোৰ '.accdb' এক্সটেনশ্যনত save হয়, আনহাতে পুৰণি সংস্কৰণে '.mdb' ব্যৱহাৰ কৰিছিল। এক্সটেনশ্যনে Access ক কোনটো ফৰ্মেট বুলি জনায়।"
       }
     },
     {
@@ -2234,23 +2234,23 @@
       },
       "options": [
         {
-          "en": "Query",
-          "as": "Query"
+          "en": "Slide",
+          "as": "স্লাইড (Slide)"
         },
         {
-          "en": "Slide",
-          "as": "Slide"
+          "en": "Query",
+          "as": "কুৱেৰী (Query)"
         },
         {
           "en": "Chart sheet",
-          "as": "Chart sheet"
+          "as": "চাৰ্ট ছীট (Chart sheet)"
         },
         {
           "en": "Mail",
-          "as": "Mail"
+          "as": "মেইল (Mail)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "Tables, Queries, Forms and Reports are the main Access objects.",
         "as": "Table, Query, Form আৰু Report হৈছে Access ৰ মূল অবজেক্ট।"
@@ -2267,23 +2267,23 @@
       },
       "options": [
         {
-          "en": "MS Outlook",
-          "as": "MS Outlook"
+          "en": "MS Excel",
+          "as": "এমএছ এক্সেল (MS Excel)"
         },
         {
           "en": "MS Access",
-          "as": "MS Access"
+          "as": "এমএছ এক্সেছ (MS Access)"
         },
         {
-          "en": "MS Excel",
-          "as": "MS Excel"
+          "en": "MS Outlook",
+          "as": "এমএছ আউটলুক (MS Outlook)"
         },
         {
           "en": "MS Publisher",
-          "as": "MS Publisher"
+          "as": "এমএছ পাব্লিছাৰ (MS Publisher)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "MS Outlook manages email, contacts, tasks and calendar.",
         "as": "MS Outlook য়ে ইমেইল, ঠিকনা, কাৰ্য আৰু calendar ব্যৱস্থাপনা কৰে।"
@@ -2300,23 +2300,23 @@
       },
       "options": [
         {
-          "en": "MS Publisher",
-          "as": "MS Publisher"
+          "en": "MS Notepad",
+          "as": "এমএছ নোটপেড (MS Notepad)"
         },
         {
           "en": "MS Word",
-          "as": "MS Word"
+          "as": "এমএছ ৱৰ্ড (MS Word)"
         },
         {
           "en": "MS Paint",
-          "as": "MS Paint"
+          "as": "এমএছ পেইণ্ট (MS Paint)"
         },
         {
-          "en": "MS Notepad",
-          "as": "MS Notepad"
+          "en": "MS Publisher",
+          "as": "এমএছ পাব্লিছাৰ (MS Publisher)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "MS Publisher is used for desktop publishing documents.",
         "as": "MS Publisher desktop publishing দলিলৰ বাবে ব্যৱহাৰ হয়।"
@@ -2334,19 +2334,19 @@
       "options": [
         {
           "en": "MS OneNote",
-          "as": "MS OneNote"
+          "as": "এমএছ ৱাননোট (MS OneNote)"
         },
         {
           "en": "MS Teams",
-          "as": "MS Teams"
+          "as": "এমএছ টিমছ (MS Teams)"
         },
         {
           "en": "MS Visio",
-          "as": "MS Visio"
+          "as": "এমএছ ভিজিঅ' (MS Visio)"
         },
         {
           "en": "MS Project",
-          "as": "MS Project"
+          "as": "এমএছ প্ৰজেক্ট (MS Project)"
         }
       ],
       "correct": 0,
@@ -2366,23 +2366,23 @@
       },
       "options": [
         {
-          "en": "Handles / sizing handles",
-          "as": "Handles / sizing handles"
+          "en": "Buttons",
+          "as": "বুটাম (Buttons)"
         },
         {
-          "en": "Buttons",
-          "as": "Buttons"
+          "en": "Handles / sizing handles",
+          "as": "হেণ্ডেল / ছাইজিং হেণ্ডেল (Handles / sizing handles)"
         },
         {
           "en": "Anchors",
-          "as": "Anchors"
+          "as": "এংকৰ (Anchors)"
         },
         {
           "en": "Marks",
-          "as": "Marks"
+          "as": "মাৰ্ক (Marks)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "Sizing handles are the small squares used to resize an object.",
         "as": "sizing handle হৈছে object ৰ আকাৰ সলনি কৰা সৰু কোঠা।"
@@ -2399,30 +2399,30 @@
       },
       "options": [
         {
-          "en": "Ctrl + D",
-          "as": "Ctrl + D"
+          "en": "Ctrl + T",
+          "as": "Ctrl + T"
         },
         {
           "en": "Ctrl + F",
           "as": "Ctrl + F"
         },
         {
-          "en": "Ctrl + T",
-          "as": "Ctrl + T"
+          "en": "Ctrl + D",
+          "as": "Ctrl + D"
         },
         {
           "en": "Ctrl + K",
           "as": "Ctrl + K"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "Ctrl + D opens the Font dialog in MS Word.",
         "as": "Ctrl + D য়ে MS Word ত Font dialog খোলে।"
       },
       "explanation": {
-        "en": "In MS Word Ctrl + D opens the Font dialog box for changing font, style, size and effects.",
-        "as": "MS Word ত Ctrl + D য়ে ফন্ট, style, size আৰু effect সলনি কৰিবলৈ Font dialog box খোলে।"
+        "en": "In MS Word Ctrl + D opens the Font dialog box for changing font, style, size and effects, which gives more control than the Bold and Italic buttons on the ribbon.",
+        "as": "MS Word ত Ctrl + D য়ে Font dialog box খোলে font, style, size আৰু effects সলনি কৰিবলৈ, যি ribbon ৰ Bold আৰু Italic বুটামতকৈ বেছি নিয়ন্ত্ৰণ দিয়ে।"
       }
     },
     {
@@ -2432,8 +2432,8 @@
       },
       "options": [
         {
-          "en": "Ctrl + K",
-          "as": "Ctrl + K"
+          "en": "Ctrl + J",
+          "as": "Ctrl + J"
         },
         {
           "en": "Ctrl + H",
@@ -2444,18 +2444,18 @@
           "as": "Ctrl + L"
         },
         {
-          "en": "Ctrl + J",
-          "as": "Ctrl + J"
+          "en": "Ctrl + K",
+          "as": "Ctrl + K"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "Ctrl + K inserts a hyperlink in MS Word.",
         "as": "Ctrl + K য়ে MS Word ত hyperlink সন্নিবেশ কৰে।"
       },
       "explanation": {
-        "en": "Ctrl + K inserts a hyperlink in MS Word, linking the selected text to a web page, file or location.",
-        "as": "Ctrl + K য়ে MS Word ত hyperlink সুমুৱায়, বাছনি কৰা text ক ৱেব পৃষ্ঠা, ফাইল বা স্থানৰ সৈতে সংযোগ কৰে।"
+        "en": "Ctrl + K inserts a hyperlink in MS Word, linking the selected text to a web page, file or location. The linked text usually appears underlined and in blue.",
+        "as": "Ctrl + K য়ে MS Word ত hyperlink সুমুৱায়, বাছনি কৰা text ক ৱেব পৃষ্ঠা, ফাইল বা স্থানৰ সৈতে সংযোগ কৰে। সংযোগ কৰা text সাধাৰণতে underline আৰু নীলা দেখায়।"
       }
     },
     {
@@ -2487,8 +2487,8 @@
         "as": "F7 য়ে MS Word ত বানান আৰু ব্যাকৰণ পৰীক্ষক খোলে।"
       },
       "explanation": {
-        "en": "F7 starts the Spelling and Grammar check in MS Word, highlighting possible errors.",
-        "as": "F7 য়ে MS Word ত Spelling and Grammar check আৰম্ভ কৰি সম্ভাব্য ভুল দেখুৱায়।"
+        "en": "F7 starts the Spelling and Grammar check in MS Word, highlighting possible errors, and Shift + F7 opens the thesaurus for the selected word.",
+        "as": "F7 য়ে MS Word ত Spelling আৰু Grammar পৰীক্ষা আৰম্ভ কৰে সম্ভাৱ্য ভুল দেখুৱাই, আৰু Shift + F7 য়ে বাছনি কৰা শব্দৰ সমাৰ্থক শব্দৰ তালিকা খোলে।"
       }
     },
     {
@@ -2498,23 +2498,23 @@
       },
       "options": [
         {
-          "en": "Word processor",
-          "as": "Word processor"
+          "en": "Spreadsheet",
+          "as": "স্প্ৰেডশ্বীট (Spreadsheet)"
         },
         {
-          "en": "Spreadsheet",
-          "as": "Spreadsheet"
+          "en": "Word processor",
+          "as": "ৱৰ্ড প্ৰচেছৰ (Word processor)"
         },
         {
           "en": "Database",
-          "as": "Database"
+          "as": "ডেটাবেছ (Database)"
         },
         {
           "en": "Presentation",
-          "as": "Presentation"
+          "as": "প্ৰচেণ্টেচন (Presentation)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "MS Word is word processing software.",
         "as": "MS Word হৈছে word processing ছফ্টৱেৰ।"
@@ -2531,30 +2531,30 @@
       },
       "options": [
         {
-          "en": "Insert",
-          "as": "Insert"
+          "en": "File",
+          "as": "ফাইল (File)"
         },
         {
           "en": "Home",
-          "as": "Home"
+          "as": "হোম (Home)"
         },
         {
-          "en": "File",
-          "as": "File"
+          "en": "Insert",
+          "as": "ইনছাৰ্ট (Insert)"
         },
         {
           "en": "Review",
-          "as": "Review"
+          "as": "ৰিভিউ (Review)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "Page numbers are inserted from the Insert tab.",
         "as": "Insert tab ৰ পৰা পৃষ্ঠা নম্বৰ সন্নিবেশ কৰা হয়।"
       },
       "explanation": {
-        "en": "Page numbers, headers, footers, tables, pictures and symbols are added from the Insert tab.",
-        "as": "পৃষ্ঠা নম্বৰ, header, footer, table, ছবি আৰু symbol Insert tab ৰ পৰা যোগ কৰা হয়।"
+        "en": "Page numbers, headers, footers, tables, pictures and symbols are added from the Insert tab, while font and paragraph settings live on the Home tab.",
+        "as": "পৃষ্ঠা সংখ্যা, header, footer, table, ছবি আৰু চিহ্ন Insert টেবৰ পৰা যোগ কৰা হয়, আনহাতে font আৰু paragraph ৰ ছেটিংছ Home টেবত থাকে।"
       }
     },
     {
@@ -2564,23 +2564,23 @@
       },
       "options": [
         {
-          "en": "MS Word",
-          "as": "MS Word"
+          "en": "MS Access",
+          "as": "এমএছ এক্সেছ (MS Access)"
         },
         {
           "en": "MS Excel",
-          "as": "MS Excel"
+          "as": "এমএছ এক্সেল (MS Excel)"
         },
         {
           "en": "MS PowerPoint",
-          "as": "MS PowerPoint"
+          "as": "এমএছ পাৱাৰপইণ্ট (MS PowerPoint)"
         },
         {
-          "en": "MS Access",
-          "as": "MS Access"
+          "en": "MS Word",
+          "as": "এমএছ ৱৰ্ড (MS Word)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "Mail Merge is a feature of MS Word to send many letters with one template.",
         "as": "Mail Merge হৈছে MS Word ৰ বৈশিষ্ট্য, এটা template ৰে বহু চিঠি পঠাবলৈ।"
@@ -2598,19 +2598,19 @@
       "options": [
         {
           "en": "Window",
-          "as": "Window"
+          "as": "উইণ্ড' (Window)"
         },
         {
           "en": "Ribbon",
-          "as": "Ribbon"
+          "as": "ৰিবন (Ribbon)"
         },
         {
           "en": "Taskbar",
-          "as": "Taskbar"
+          "as": "টাস্কবাৰ (Taskbar)"
         },
         {
           "en": "Toolbox",
-          "as": "Toolbox"
+          "as": "টুলবক্স (Toolbox)"
         }
       ],
       "correct": 0,
@@ -2619,8 +2619,8 @@
         "as": "Scroll bar হৈছে document window ৰ অংশ।"
       },
       "explanation": {
-        "en": "Vertical and horizontal scroll bars belong to the document window; they are used to move the view up, down, left or right.",
-        "as": "Vertical আৰু horizontal scroll bar দলিল window ৰ অংশ; ইয়াৰে view ক ওপৰ-তল বা বাঁও-সোঁ লৈ যাব পাৰি।"
+        "en": "Vertical and horizontal scroll bars belong to the document window, and they are used to move the view up, down, left or right without moving the cursor.",
+        "as": "উলম্ব আৰু অনুভূমিক scroll bar দলিল window ৰ অংশ, আৰু cursor নলৰাকৈ view ক ওপৰ, তল, বাওঁ বা সোঁফালে লৈ যাবলৈ ইহঁত ব্যৱহাৰ হয়।"
       }
     },
     {
@@ -2630,30 +2630,30 @@
       },
       "options": [
         {
-          "en": "Print Layout",
-          "as": "Print Layout"
+          "en": "Web Layout",
+          "as": "ৱেব লে আউট (Web Layout)"
         },
         {
-          "en": "Web Layout",
-          "as": "Web Layout"
+          "en": "Print Layout",
+          "as": "প্ৰিণ্ট লে আউট (Print Layout)"
         },
         {
           "en": "Draft",
-          "as": "Draft"
+          "as": "ড্ৰাফ্ট (Draft)"
         },
         {
           "en": "Outline",
-          "as": "Outline"
+          "as": "আউটলাইন (Outline)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "Print Layout view shows the document exactly as it will be printed.",
         "as": "Print Layout view ত দলিল প্ৰিন্ট হোৱাৰ দৰে দেখা যায়।"
       },
       "explanation": {
-        "en": "Print Layout view shows the document exactly as it will appear on paper, including margins, headers and page breaks.",
-        "as": "Print Layout view য়ে দলিল কাগজত যেনেকৈ ওলাব তেনেকৈ দেখুৱায়, margin, header আৰু page break সহ।"
+        "en": "Print Layout view shows the document exactly as it will appear on paper, including margins, headers and page breaks, which is why it is the default view in Word.",
+        "as": "Print Layout view য়ে দলিল কাগজত যেনেকুৱা দেখাব তেনেকুৱাই দেখুৱায়, margin, header আৰু page break সহ, সেয়ে ইয়েই Word ৰ default view।"
       }
     },
     {
@@ -2663,23 +2663,23 @@
       },
       "options": [
         {
-          "en": "Shift + Enter",
-          "as": "Shift + Enter"
+          "en": "Alt + Enter",
+          "as": "Alt + Enter"
         },
         {
           "en": "Ctrl + Enter",
           "as": "Ctrl + Enter"
         },
         {
-          "en": "Alt + Enter",
-          "as": "Alt + Enter"
+          "en": "Shift + Enter",
+          "as": "Shift + Enter"
         },
         {
           "en": "Enter",
-          "as": "Enter"
+          "as": "এণ্টাৰ (Enter)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "Shift + Enter inserts a soft line break within a paragraph.",
         "as": "Shift + Enter য়ে paragraph ৰ ভিতৰত line break দিয়ে।"
@@ -2696,30 +2696,30 @@
       },
       "options": [
         {
-          "en": "Home",
-          "as": "Home"
+          "en": "Ctrl + Home",
+          "as": "Ctrl + Home"
         },
         {
           "en": "End",
-          "as": "End"
+          "as": "এণ্ড (End)"
         },
         {
           "en": "Page Up",
-          "as": "Page Up"
+          "as": "পেজ আপ (Page Up)"
         },
         {
-          "en": "Ctrl + Home",
-          "as": "Ctrl + Home"
+          "en": "Home",
+          "as": "হোম (Home)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "Home moves the cursor to the start of the current line.",
         "as": "Home য়ে cursor বৰ্তমান ৰেখাৰ আৰম্ভণিলৈ নিয়ে।"
       },
       "explanation": {
-        "en": "The Home key moves the cursor to the beginning of the current line.",
-        "as": "Home key য়ে cursor ক বৰ্তমান শাৰীৰ আৰম্ভণিলৈ নিয়ে।"
+        "en": "The Home key moves the cursor to the beginning of the current line, while Ctrl + Home moves it to the very beginning of the document. End does the opposite.",
+        "as": "Home key য়ে cursor ক বৰ্তমান শাৰীৰ আৰম্ভণিলৈ নিয়ে, আনহাতে Ctrl + Home য়ে দলিলৰ আটাইতকৈ আৰম্ভণিলৈ নিয়ে। End য়ে ইয়াৰ ওলোটা কৰে।"
       }
     },
     {
@@ -2734,7 +2734,7 @@
         },
         {
           "en": "Home",
-          "as": "Home"
+          "as": "হোম (Home)"
         },
         {
           "en": "Ctrl + End",
@@ -2751,8 +2751,8 @@
         "as": "Ctrl + Home য়ে cursor দলিলৰ একদম আৰম্ভণিলৈ নিয়ে।"
       },
       "explanation": {
-        "en": "Ctrl + Home moves the cursor directly to the very beginning of the document.",
-        "as": "Ctrl + Home য়ে cursor ক পোনপটীয়াকৈ দলিলৰ একেবাৰে আৰম্ভণিলৈ নিয়ে।"
+        "en": "Ctrl + Home moves the cursor directly to the very beginning of the document, which saves scrolling through a long file. Ctrl + End goes to the very end.",
+        "as": "Ctrl + Home য়ে cursor ক পোনপটীয়াকৈ দলিলৰ আৰম্ভণিলৈ নিয়ে, যি দীঘল ফাইলত scroll কৰাৰ পৰিশ্ৰম বচায়। Ctrl + End য়ে একেবাৰে শেষলৈ যায়।"
       }
     },
     {
@@ -2762,12 +2762,12 @@
       },
       "options": [
         {
-          "en": "Ctrl + End",
-          "as": "Ctrl + End"
+          "en": "End",
+          "as": "এণ্ড (End)"
         },
         {
-          "en": "End",
-          "as": "End"
+          "en": "Ctrl + End",
+          "as": "Ctrl + End"
         },
         {
           "en": "Ctrl + Home",
@@ -2778,14 +2778,14 @@
           "as": "Ctrl + Down"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "Ctrl + End moves the cursor to the end of the document.",
         "as": "Ctrl + End য়ে cursor দলিলৰ শেষলৈ নিয়ে।"
       },
       "explanation": {
-        "en": "Ctrl + End moves the cursor to the very end of the document.",
-        "as": "Ctrl + End য়ে cursor ক দলিলৰ একেবাৰে শেষলৈ নিয়ে।"
+        "en": "Ctrl + End moves the cursor to the very end of the document, while Ctrl + Home jumps to the beginning and End alone goes to the end of the current line.",
+        "as": "Ctrl + End য়ে cursor ক দলিলৰ একেবাৰে শেষলৈ নিয়ে, আনহাতে Ctrl + Home য়ে আৰম্ভণিলৈ যায় আৰু কেৱল End য়ে বৰ্তমান শাৰীৰ শেষলৈ যায়।"
       }
     },
     {
@@ -2795,30 +2795,30 @@
       },
       "options": [
         {
-          "en": "ROUND",
-          "as": "ROUND"
+          "en": "CEIL",
+          "as": "ছিল (CEIL)"
         },
         {
           "en": "FLOOR",
-          "as": "FLOOR"
+          "as": "ফ্লৰ (FLOOR)"
         },
         {
-          "en": "CEIL",
-          "as": "CEIL"
+          "en": "ROUND",
+          "as": "ৰাউণ্ড (ROUND)"
         },
         {
           "en": "TRIM",
-          "as": "TRIM"
+          "as": "ট্ৰিম (TRIM)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "ROUND rounds a number to the specified number of decimal places.",
         "as": "ROUND য়ে সংখ্যা নিৰ্দিষ্ট দশমিক স্থানলৈ ঘূৰণীয়া কৰে।"
       },
       "explanation": {
-        "en": "ROUND rounds a number to a specified number of digits, for example =ROUND(3.14159,2) gives 3.14.",
-        "as": "ROUND য়ে এটা সংখ্যাক নিৰ্দিষ্ট অংকসংখ্যালৈ ঘূৰাই দিয়ে, যেনে =ROUND(3.14159,2) এ 3.14 দিয়ে।"
+        "en": "ROUND rounds a number to a specified number of digits, for example =ROUND(3.14159,2) gives 3.14, and the second argument decides how many decimal places are kept.",
+        "as": "ROUND য়ে সংখ্যা এটা নিৰ্দিষ্ট অংকসংখ্যালৈ ঘূৰণীয়া কৰে, যেনে =ROUND(3.14159,2) য়ে 3.14 দিয়ে, আৰু দ্বিতীয় argument এ কেইটা দশমিক স্থান ৰাখিব নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -2828,30 +2828,30 @@
       },
       "options": [
         {
-          "en": "MOD",
-          "as": "MOD"
+          "en": "QUOTIENT",
+          "as": "কুৱেছেণ্ট (QUOTIENT)"
         },
         {
           "en": "DIV",
-          "as": "DIV"
+          "as": "ডিভ (DIV)"
         },
         {
           "en": "REMAIN",
-          "as": "REMAIN"
+          "as": "ৰিমেইন (REMAIN)"
         },
         {
-          "en": "QUOTIENT",
-          "as": "QUOTIENT"
+          "en": "MOD",
+          "as": "মড (MOD)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "MOD returns the remainder of a division, e.g., MOD(10,3) = 1.",
         "as": "MOD য়ে ভাগৰ ভাগশেষ দিয়ে, যেনে MOD(10,3) = 1।"
       },
       "explanation": {
-        "en": "MOD returns the remainder after one number is divided by another, for example MOD(10,3) = 1.",
-        "as": "MOD য়ে এটা সংখ্যাক আন এটাৰে হৰণ কৰাৰ পিছৰ ভাগশেষ ঘূৰাই দিয়ে, যেনে MOD(10,3) = 1।"
+        "en": "MOD returns the remainder after one number is divided by another, for example MOD(10,3) = 1, which is useful for testing whether a number is even or odd.",
+        "as": "MOD য়ে এটা সংখ্যাক আন এটাৰে ভাগ কৰাৰ পিছত ভাগশেষ দিয়ে, যেনে MOD(10,3) = 1, যি সংখ্যা যুগ্ম নে অযুগ্ম পৰীক্ষা কৰিবলৈ উপযোগী।"
       }
     },
     {
@@ -2862,19 +2862,19 @@
       "options": [
         {
           "en": "SQRT",
-          "as": "SQRT"
+          "as": "এছকিউআৰটি (SQRT)"
         },
         {
           "en": "ROOT",
-          "as": "ROOT"
+          "as": "ৰুট (ROOT)"
         },
         {
           "en": "POWER",
-          "as": "POWER"
+          "as": "পাৱাৰ (POWER)"
         },
         {
           "en": "ABS",
-          "as": "ABS"
+          "as": "এবিএছ (ABS)"
         }
       ],
       "correct": 0,
@@ -2883,8 +2883,8 @@
         "as": "SQRT য়ে বৰ্গমূল দিয়ে, যেনে SQRT(16) = 4।"
       },
       "explanation": {
-        "en": "SQRT returns the square root of a non-negative number, for example SQRT(16) = 4.",
-        "as": "SQRT য়ে এটা অ-ঋণাত্মক সংখ্যাৰ বৰ্গমূল ঘূৰাই দিয়ে, যেনে SQRT(16) = 4।"
+        "en": "SQRT returns the square root of a non-negative number, for example SQRT(16) = 4, and a negative argument gives the #NUM! error.",
+        "as": "SQRT য়ে ঋণাত্মক নোহোৱা সংখ্যাৰ বৰ্গমূল দিয়ে, যেনে SQRT(16) = 4, আৰু ঋণাত্মক argument দিলে #NUM! ত্ৰুটি আহে।"
       }
     },
     {
@@ -2894,30 +2894,30 @@
       },
       "options": [
         {
-          "en": "ABS",
-          "as": "ABS"
+          "en": "MOD",
+          "as": "মড (MOD)"
         },
         {
-          "en": "MOD",
-          "as": "MOD"
+          "en": "ABS",
+          "as": "এবিএছ (ABS)"
         },
         {
           "en": "INT",
-          "as": "INT"
+          "as": "ইণ্ট (INT)"
         },
         {
           "en": "SIGN",
-          "as": "SIGN"
+          "as": "ছাইন (SIGN)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "ABS returns the absolute value, e.g., ABS(-5) = 5.",
         "as": "ABS য়ে পৰম মান দিয়ে, যেনে ABS(-5) = 5।"
       },
       "explanation": {
-        "en": "ABS returns the absolute (positive) value of a number, removing its sign, for example ABS(-5) = 5.",
-        "as": "ABS য়ে এটা সংখ্যাৰ নিখুঁত (ধনাত্মক) মান ঘূৰাই দিয়ে, চিন আঁতৰাই, যেনে ABS(-5) = 5।"
+        "en": "ABS returns the absolute (positive) value of a number, removing its sign, for example ABS(-5) = 5, which is useful when only the size of a difference matters.",
+        "as": "ABS য়ে সংখ্যা এটাৰ চিহ্ন আঁতৰাই নিৰপেক্ষ (ধনাত্মক) মান দিয়ে, যেনে ABS(-5) = 5, যি কেৱল পাৰ্থক্যৰ পৰিমাণ লাগিলে উপযোগী।"
       }
     },
     {
@@ -2927,30 +2927,30 @@
       },
       "options": [
         {
-          "en": "SUMIF",
-          "as": "SUMIF"
+          "en": "IFSUM",
+          "as": "ইফছাম (IFSUM)"
         },
         {
           "en": "COUNTIF",
-          "as": "COUNTIF"
+          "as": "কাউণ্টইফ (COUNTIF)"
         },
         {
-          "en": "IFSUM",
-          "as": "IFSUM"
+          "en": "SUMIF",
+          "as": "ছামইফ (SUMIF)"
         },
         {
           "en": "TOTALIF",
-          "as": "TOTALIF"
+          "as": "ট'টেলইফ (TOTALIF)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "SUMIF adds only the cells that meet a given condition.",
         "as": "SUMIF য়ে কেৱল দিয়া চৰ্ত পূৰণ কৰা cell যোগ কৰে।"
       },
       "explanation": {
-        "en": "SUMIF adds only those cells in a range that meet a given condition, for example =SUMIF(A1:A10,\">50\").",
-        "as": "SUMIF য়ে range ৰ কেৱল নিৰ্দিষ্ট চৰ্ত পূৰণ কৰা cell যোগ কৰে, যেনে =SUMIF(A1:A10,\">50\")।"
+        "en": "SUMIF adds only those cells in a range that meet a given condition, for example =SUMIF(A1:A10,\">50\") adds the numbers greater than 50 and ignores the rest.",
+        "as": "SUMIF য়ে range ত দিয়া চৰ্ত পূৰণ কৰা cell বোৰহে যোগ কৰে, যেনে =SUMIF(A1:A10,\">50\") য়ে 50 তকৈ ডাঙৰ সংখ্যাবোৰ যোগ কৰি বাকীবোৰ এৰি দিয়ে।"
       }
     },
     {
@@ -2960,30 +2960,30 @@
       },
       "options": [
         {
-          "en": "COUNTIF",
-          "as": "COUNTIF"
+          "en": "IFCOUNT",
+          "as": "ইফকাউণ্ট (IFCOUNT)"
         },
         {
           "en": "SUMIF",
-          "as": "SUMIF"
+          "as": "ছামইফ (SUMIF)"
         },
         {
           "en": "COUNT",
-          "as": "COUNT"
+          "as": "কাউণ্ট (COUNT)"
         },
         {
-          "en": "IFCOUNT",
-          "as": "IFCOUNT"
+          "en": "COUNTIF",
+          "as": "কাউণ্টইফ (COUNTIF)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "COUNTIF counts cells that satisfy a given condition.",
         "as": "COUNTIF য়ে দিয়া চৰ্ত পূৰণ কৰা cell গণনা কৰে।"
       },
       "explanation": {
-        "en": "COUNTIF counts the number of cells in a range that satisfy a given condition, for example =COUNTIF(A1:A10,\">50\").",
-        "as": "COUNTIF য়ে range ৰ নিৰ্দিষ্ট চৰ্ত পূৰণ কৰা cell ৰ সংখ্যা গণে, যেনে =COUNTIF(A1:A10,\">50\")।"
+        "en": "COUNTIF counts the number of cells in a range that satisfy a given condition, for example =COUNTIF(A1:A10,\">50\") counts how many numbers are above 50.",
+        "as": "COUNTIF য়ে range ত দিয়া চৰ্ত পূৰণ কৰা cell কেইটা তাক গণে, যেনে =COUNTIF(A1:A10,\">50\") য়ে 50 তকৈ ওপৰৰ কেইটা সংখ্যা আছে গণে।"
       }
     },
     {
@@ -2994,19 +2994,19 @@
       "options": [
         {
           "en": "LOWER",
-          "as": "LOWER"
+          "as": "ল'ৱাৰ (LOWER)"
         },
         {
           "en": "UPPER",
-          "as": "UPPER"
+          "as": "আপাৰ (UPPER)"
         },
         {
           "en": "PROPER",
-          "as": "PROPER"
+          "as": "প্ৰপাৰ (PROPER)"
         },
         {
           "en": "CASE",
-          "as": "CASE"
+          "as": "কেছ (CASE)"
         }
       ],
       "correct": 0,
@@ -3015,8 +3015,8 @@
         "as": "LOWER য়ে text সৰু আখৰলৈ; UPPER য়ে ডাঙৰ আখৰলৈ কৰে।"
       },
       "explanation": {
-        "en": "LOWER converts all letters in a text string to lowercase, while UPPER converts them to uppercase.",
-        "as": "LOWER য়ে text string ৰ সকলো আখৰ lowercase লৈ ৰূপান্তৰ কৰে, আনহাতে UPPER য়ে uppercase লৈ।"
+        "en": "LOWER converts all letters in a text string to lowercase, while UPPER converts them to uppercase and PROPER capitalises only the first letter of each word.",
+        "as": "LOWER য়ে text ৰ সকলো আখৰ সৰু আখৰলৈ সলনি কৰে, আনহাতে UPPER য়ে ডাঙৰ আখৰলৈ আৰু PROPER য়ে প্ৰতিটো শব্দৰ কেৱল প্ৰথম আখৰ ডাঙৰ কৰে।"
       }
     },
     {
@@ -3026,12 +3026,12 @@
       },
       "options": [
         {
-          "en": "Sheet1",
-          "as": "Sheet1"
-        },
-        {
           "en": "Work1",
           "as": "Work1"
+        },
+        {
+          "en": "Sheet1",
+          "as": "Sheet1"
         },
         {
           "en": "Book1",
@@ -3042,7 +3042,7 @@
           "as": "Page1"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "New worksheets are named Sheet1, Sheet2 and so on.",
         "as": "নতুন worksheet Sheet1, Sheet2 ইত্যাদি নামে থাকে।"
@@ -3059,30 +3059,30 @@
       },
       "options": [
         {
-          "en": "Alt + Shift + D",
-          "as": "Alt + Shift + D"
+          "en": "Alt + D",
+          "as": "Alt + D"
         },
         {
           "en": "Ctrl + D",
           "as": "Ctrl + D"
         },
         {
-          "en": "Alt + D",
-          "as": "Alt + D"
+          "en": "Alt + Shift + D",
+          "as": "Alt + Shift + D"
         },
         {
           "en": "Ctrl + Shift + D",
           "as": "Ctrl + Shift + D"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "Alt + Shift + D inserts the current date in MS Word.",
         "as": "Alt + Shift + D য়ে MS Word ত বৰ্তমান তাৰিখ সন্নিবেশ কৰে।"
       },
       "explanation": {
-        "en": "Alt + Shift + D inserts the current date as a field, which updates automatically.",
-        "as": "Alt + Shift + D য়ে বৰ্তমান তাৰিখ field হিচাপে সুমুৱায়, যি স্বয়ংক্ৰিয়ভাৱে আপডেট হয়।"
+        "en": "Alt + Shift + D inserts the current date as a field, which updates automatically when the document is reopened, unlike a date typed by hand.",
+        "as": "Alt + Shift + D য়ে বৰ্তমান তাৰিখ field হিচাপে সুমুৱায়, যি দলিল পুনৰ খোলোঁতে নিজে নিজে আপডেট হয়, হাতেৰে টাইপ কৰা তাৰিখৰ দৰে নহয়।"
       }
     },
     {
@@ -3092,8 +3092,8 @@
       },
       "options": [
         {
-          "en": "Alt + Shift + T",
-          "as": "Alt + Shift + T"
+          "en": "Ctrl + Alt + T",
+          "as": "Ctrl + Alt + T"
         },
         {
           "en": "Ctrl + Shift + T",
@@ -3104,18 +3104,18 @@
           "as": "Alt + T"
         },
         {
-          "en": "Ctrl + Alt + T",
-          "as": "Ctrl + Alt + T"
+          "en": "Alt + Shift + T",
+          "as": "Alt + Shift + T"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "Alt + Shift + T inserts the current time in MS Word.",
         "as": "Alt + Shift + T য়ে MS Word ত বৰ্তমান সময় সন্নিবেশ কৰে।"
       },
       "explanation": {
-        "en": "Alt + Shift + T inserts the current time as a field in the document.",
-        "as": "Alt + Shift + T য়ে বৰ্তমান সময় দলিলত field হিচাপে সুমুৱায়।"
+        "en": "Alt + Shift + T inserts the current time as a field in the document, and like the date field it can refresh itself, so it is not a fixed typed value.",
+        "as": "Alt + Shift + T য়ে বৰ্তমান সময় field হিচাপে দলিলত সুমুৱায়, আৰু তাৰিখ field ৰ দৰেই ই নিজে নিজে সতেজ হ'ব পাৰে, সেয়ে ই স্থিৰ টাইপ কৰা মান নহয়।"
       }
     },
     {
@@ -3158,30 +3158,30 @@
       },
       "options": [
         {
-          "en": "Filter",
-          "as": "Filter"
+          "en": "Sort",
+          "as": "ছৰ্ট (Sort)"
         },
         {
-          "en": "Sort",
-          "as": "Sort"
+          "en": "Filter",
+          "as": "ফিল্টাৰ (Filter)"
         },
         {
           "en": "Paste",
-          "as": "Paste"
+          "as": "পেষ্ট (Paste)"
         },
         {
           "en": "Format",
-          "as": "Format"
+          "as": "ফৰ্মেট (Format)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "Filter shows only the rows that meet the selected criteria.",
         "as": "Filter য়ে কেৱল নিৰ্দিষ্ট চৰ্ত পূৰণ হোৱা row দেখুৱায়।"
       },
       "explanation": {
-        "en": "The Filter feature temporarily hides rows that do not meet the given criteria, showing only the matching data.",
-        "as": "Filter বৈশিষ্ট্যই নিৰ্দিষ্ট চৰ্ত পূৰণ নকৰা row অস্থায়ীভাৱে লুকুৱাই কেৱল মিলা তথ্য দেখুৱায়।"
+        "en": "The Filter feature temporarily hides rows that do not meet the given criteria, showing only the matching data, while Sort rearranges the rows instead of hiding them.",
+        "as": "Filter য়ে দিয়া চৰ্ত পূৰণ নকৰা row বোৰ সাময়িকভাৱে লুকুৱাই কেৱল মিলা তথ্য দেখুৱায়, আনহাতে Sort য়ে row লুকুৱাই নৰাখি সলনি সজায়।"
       }
     },
     {
@@ -3191,30 +3191,30 @@
       },
       "options": [
         {
-          "en": "Sort",
-          "as": "Sort"
+          "en": "Group",
+          "as": "গ্ৰুপ (Group)"
         },
         {
           "en": "Filter",
-          "as": "Filter"
+          "as": "ফিল্টাৰ (Filter)"
         },
         {
-          "en": "Group",
-          "as": "Group"
+          "en": "Sort",
+          "as": "ছৰ্ট (Sort)"
         },
         {
           "en": "Format",
-          "as": "Format"
+          "as": "ফৰ্মেট (Format)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "Sort arranges data in ascending or descending order.",
         "as": "Sort য়ে data ঊর্ধ্ব বা অধঃক্রমত সজায়।"
       },
       "explanation": {
-        "en": "Sort arranges the rows of data in ascending or descending order based on one or more columns.",
-        "as": "Sort য়ে এটা বা অধিক column ৰ ভিত্তিত তথ্যৰ row বোৰক বৰ্ধমান বা হ্ৰাসমান ক্ৰমত সজায়।"
+        "en": "Sort arranges the rows of data in ascending or descending order based on one or more columns, while Filter only hides the rows that do not match a condition.",
+        "as": "Sort য়ে এটা বা ততোধিক column ৰ আধাৰত তথ্যৰ row বোৰ ঊৰ্ধ্ব বা অধঃ ক্ৰমত সজায়, আনহাতে Filter য়ে কেৱল চৰ্ত নমিলা row বোৰ লুকুৱায়।"
       }
     },
     {
@@ -3224,8 +3224,8 @@
       },
       "options": [
         {
-          "en": "Proportions of a whole",
-          "as": "সম্পূৰ্ণৰ ভাগ"
+          "en": "Relationship of variables",
+          "as": "চলকৰ সম্পর্ক"
         },
         {
           "en": "Trends over time",
@@ -3236,11 +3236,11 @@
           "as": "বহু শৃংখলাৰ তুলনা"
         },
         {
-          "en": "Relationship of variables",
-          "as": "চলকৰ সম্পর্ক"
+          "en": "Proportions of a whole",
+          "as": "সম্পূৰ্ণৰ ভাগ"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "A pie chart shows parts of a whole as slices.",
         "as": "pie chart য়ে সম্পূৰ্ণৰ ভাগ slice হিচাপে দেখুৱায়।"

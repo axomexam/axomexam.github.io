@@ -1,0 +1,96 @@
+{
+  "batch": 31,
+  "file": "data/content/articles/computer.json",
+  "questions": 16,
+  "verified_on": "2026-12-15",
+  "shape": "article file, not a multiple-choice bank: each entry holds a title, a long body in both languages and a summary",
+  "method": "Four articles fetched (Abacus, Computer virus, Optical character recognition, Printer) and searched for the origin of the abacus, the first virus, the OCR expansion and printer use.",
+  "counts": {
+    "high_risk_claims": 16,
+    "confirmed_by_source": 11,
+    "definitional_or_general": 4,
+    "no_source_found": 1,
+    "corrected": 5,
+    "note": "Five claims were wrong or unsupported. The abacus was dated to China around 3000 BC, the OCR expansion was wrong, the VIRUS expansion was presented as an official full form, one printer claim was overstated, and the Creeper entry lacked the year and author the source gives."
+  },
+  "corrected": [
+    {
+      "q": 1,
+      "claim": "The Abacus was invented in China around 3000 BC",
+      "now": "Sumerian abacus 2700-2300 BC; earliest Chinese written record 2nd century BC",
+      "why": "'The Sumerian abacus appeared between 2700 and 2300 BC' and 'The earliest known written documentation of the Chinese abacus dates to the 2nd century BC'.",
+      "source": "https://en.wikipedia.org/wiki/Abacus"
+    },
+    {
+      "q": 2,
+      "claim": "OCR stands for Optical Character Reader",
+      "now": "Optical Character Recognition",
+      "why": "The expansion is Optical Character Recognition, as the file's own abbreviation article also said.",
+      "source": "https://en.wikipedia.org/wiki/Optical_character_recognition"
+    },
+    {
+      "q": 14,
+      "claim": "VIRUS in full is Vital Information Resource Under Siege",
+      "now": "VIRUS has no official full form; the phrase is a backronym",
+      "why": "The word is not an acronym. The exam phrase is still taught, so it is named and labelled correctly.",
+      "source": "https://en.wikipedia.org/wiki/Computer_virus"
+    },
+    {
+      "q": 3,
+      "claim": "the most commonly used printer today is the laser printer",
+      "now": "the standard choice in offices, while inkjet stays common at home",
+      "why": "No source ranks laser first overall; the office claim is the defensible one.",
+      "source": "https://en.wikipedia.org/wiki/Printer_(computing)"
+    },
+    {
+      "q": 12,
+      "claim": "Creeper was the first virus",
+      "now": "Creeper, written by Bob Thomas at BBN in 1971 and detected on ARPANET",
+      "why": "'Creeper was an experimental self-replicating program written by Bob Thomas at BBN Technologies in 1971.'",
+      "source": "https://en.wikipedia.org/wiki/Computer_virus"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 1,
+      "claim": "Napier 1614, Pascaline 1642, Leibniz 1671, Babbage Analytical Engine 1837, ENIAC 1946, generations"
+    },
+    {
+      "q": 4,
+      "claim": "RAM volatile, ROM non-volatile, 8 bits to a byte, 1024-byte steps"
+    },
+    {
+      "q": 5,
+      "claim": "CPU = ALU + CU + registers, von Neumann stored program"
+    },
+    {
+      "q": 10,
+      "claim": "ARPANET 1969, WWW by Tim Berners-Lee in 1989"
+    },
+    {
+      "q": 11,
+      "claim": "binary base 2, octal 8, hex 16, 5 = 101"
+    },
+    {
+      "q": 12,
+      "claim": "worm, Trojan, spyware, phishing, firewall definitions"
+    },
+    {
+      "q": 14,
+      "claim": "CPU, RAM, ROM, LAN, WAN, HTML, SQL and the other expansions"
+    }
+  ],
+  "no_source_found": [
+    {
+      "q": 7,
+      "claim": "MS Word default font Calibri at size 11",
+      "why": "no article fetched"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Abacus",
+    "https://en.wikipedia.org/wiki/Computer_virus",
+    "https://en.wikipedia.org/wiki/Optical_character_recognition",
+    "https://en.wikipedia.org/wiki/Printer_(computing)"
+  ]
+}

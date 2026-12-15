@@ -1,0 +1,40 @@
+{
+  "batch": 38,
+  "file": "data/content/computer/dbms-number-shortcuts.json",
+  "questions": 68,
+  "shape": "multiple choice, four options, correct index",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/computer/dbms-number-shortcuts.json --check -> PASS (68/68 clean)",
+  "answer_positions": "python3 audit/answer_positions.py --rebalance -> PASS (A=17, B=17, C=17, D=17, longest run 1; was A=68)",
+  "summary": {
+    "scanned": 68,
+    "wrong_found": 0,
+    "fixed": 0,
+    "already_correct": 68,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "question_level_fixes": 0,
+    "explanation_rewrites": 46,
+    "total_corrections": 142,
+    "language_fixes": 96,
+    "rebalanced": 51,
+    "note": "No factual error: all 22 conversions and storage units recompute correctly. The defects were shape. Ninety-six options across 39 questions were still English in the Assamese field, and 46 explanations were too thin to teach, 36 of them simply repeating the answer - 'Ctrl + S saves the current document or file' teaches nothing. All 46 were rewritten in both languages to explain the mechanism and to contrast the neighbouring key or command. The answer key was entirely at A, a run of 68, and was rebalanced to 17 per option."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Database",
+    "https://en.wikipedia.org/wiki/Primary_key",
+    "https://en.wikipedia.org/wiki/SQL",
+    "https://en.wikipedia.org/wiki/Binary_number",
+    "https://en.wikipedia.org/wiki/Byte"
+  ],
+  "factual_fixes": [],
+  "language_fixes": 96,
+  "rebalanced": 51,
+  "verification": {
+    "file": "audit/verified-dbms-number-shortcuts.json",
+    "high_risk": 68,
+    "confirmed_by_computation": 22,
+    "corrected": 0
+  }
+}

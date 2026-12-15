@@ -23,23 +23,23 @@
       },
       "options": [
         {
-          "en": "Network",
-          "as": "Network"
+          "en": "Group",
+          "as": "গ্ৰুপ (Group)"
         },
         {
-          "en": "Group",
-          "as": "Group"
+          "en": "Network",
+          "as": "নেটৱৰ্ক (Network)"
         },
         {
           "en": "System",
-          "as": "System"
+          "as": "ছিষ্টেম (System)"
         },
         {
           "en": "Cluster",
-          "as": "Cluster"
+          "as": "ক্লাষ্টাৰ (Cluster)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "A network connects computers to share data and resources.",
         "as": "network য়ে তথ্য আৰু সম্পদ ভাগ-বতৰা কৰিবলৈ কম্পিউটাৰ সংযোগ কৰে।"
@@ -56,23 +56,23 @@
       },
       "options": [
         {
-          "en": "LAN",
-          "as": "LAN"
+          "en": "MAN",
+          "as": "মেন (MAN)"
         },
         {
           "en": "WAN",
-          "as": "WAN"
+          "as": "ৱেন (WAN)"
         },
         {
-          "en": "MAN",
-          "as": "MAN"
+          "en": "LAN",
+          "as": "লেন (LAN)"
         },
         {
           "en": "PAN",
-          "as": "PAN"
+          "as": "পেন (PAN)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "LAN (Local Area Network) covers a small area like an office or building.",
         "as": "LAN (Local Area Network) এ অফিচ বা অট্টালিকাৰ দৰে সৰু অঞ্চল জুৰে।"
@@ -89,23 +89,23 @@
       },
       "options": [
         {
-          "en": "WAN",
-          "as": "WAN"
+          "en": "CAN",
+          "as": "কেন (CAN)"
         },
         {
           "en": "LAN",
-          "as": "LAN"
+          "as": "লেন (LAN)"
         },
         {
           "en": "MAN",
-          "as": "MAN"
+          "as": "মেন (MAN)"
         },
         {
-          "en": "CAN",
-          "as": "CAN"
+          "en": "WAN",
+          "as": "ৱেন (WAN)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "WAN (Wide Area Network) covers a large geographical area; the internet is the largest WAN.",
         "as": "WAN (Wide Area Network) এ ডাঙৰ ভৌগোলিক অঞ্চল জুৰে; ইন্টারনেটেই সবাতোকৈ ডাঙৰ WAN।"
@@ -123,19 +123,19 @@
       "options": [
         {
           "en": "MAN",
-          "as": "MAN"
+          "as": "মেন (MAN)"
         },
         {
           "en": "LAN",
-          "as": "LAN"
+          "as": "লেন (LAN)"
         },
         {
           "en": "WAN",
-          "as": "WAN"
+          "as": "ৱেন (WAN)"
         },
         {
           "en": "PAN",
-          "as": "PAN"
+          "as": "পেন (PAN)"
         }
       ],
       "correct": 0,
@@ -155,30 +155,30 @@
       },
       "options": [
         {
-          "en": "Local Area Network",
-          "as": "Local Area Network"
+          "en": "Large Area Network",
+          "as": "লাৰ্জ এৰিয়া নেটৱৰ্ক (Large Area Network)"
         },
         {
-          "en": "Large Area Network",
-          "as": "Large Area Network"
+          "en": "Local Area Network",
+          "as": "লোকেল এৰিয়া নেটৱৰ্ক (Local Area Network)"
         },
         {
           "en": "Long Area Network",
-          "as": "Long Area Network"
+          "as": "লং এৰিয়া নেটৱৰ্ক (Long Area Network)"
         },
         {
           "en": "Linked Area Network",
-          "as": "Linked Area Network"
+          "as": "লিংকড এৰিয়া নেটৱৰ্ক (Linked Area Network)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "LAN stands for Local Area Network.",
         "as": "LAN ৰ অৰ্থ Local Area Network।"
       },
       "explanation": {
         "en": "LAN stands for Local Area Network, a privately owned network limited to a small area with high speed.",
-        "as": "LAN ৰ অৰ্থ Local Area Network, এটা ব্যক্তিগত মালিকানাধীন নেটৱৰ্ক, সৰু এলেকাত সীমিত আৰু উচ্চ গতিৰ।"
+        "as": "LAN ৰ অৰ্থ Local Area Network, এটা ব্যক্তিগত মালিকানাধীন নেটৱৰ্ক, সৰু এলেকা যেনে এটা অফিচ বা ঘৰত সীমিত, আৰু ইয়াৰ গতি WAN তকৈ বেছি।"
       }
     },
     {
@@ -188,23 +188,23 @@
       },
       "options": [
         {
-          "en": "Wide Area Network",
-          "as": "Wide Area Network"
+          "en": "World Area Network",
+          "as": "ৱৰ্ল্ড এৰিয়া নেটৱৰ্ক (World Area Network)"
         },
         {
           "en": "Web Area Network",
-          "as": "Web Area Network"
+          "as": "ৱেব এৰিয়া নেটৱৰ্ক (Web Area Network)"
         },
         {
-          "en": "World Area Network",
-          "as": "World Area Network"
+          "en": "Wide Area Network",
+          "as": "ৱাইড এৰিয়া নেটৱৰ্ক (Wide Area Network)"
         },
         {
           "en": "Wireless Area Network",
-          "as": "Wireless Area Network"
+          "as": "ৱায়াৰলেছ এৰিয়া নেটৱৰ্ক (Wireless Area Network)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "WAN stands for Wide Area Network.",
         "as": "WAN ৰ অৰ্থ Wide Area Network।"
@@ -221,23 +221,23 @@
       },
       "options": [
         {
-          "en": "Internet",
-          "as": "Internet"
+          "en": "Modem",
+          "as": "মডেম (Modem)"
         },
         {
           "en": "Intranet",
-          "as": "Intranet"
+          "as": "ইণ্ট্ৰানেট (Intranet)"
         },
         {
           "en": "Extranet",
-          "as": "Extranet"
+          "as": "এক্সট্ৰানেট (Extranet)"
         },
         {
-          "en": "Modem",
-          "as": "Modem"
+          "en": "Internet",
+          "as": "ইণ্টাৰনেট (Internet)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "The Internet is the global network of interconnected computers.",
         "as": "ইন্টারনেট হৈছে বিশ্বব্যাপী সংযুক্ত কম্পিউটাৰ network।"
@@ -255,19 +255,19 @@
       "options": [
         {
           "en": "Intranet",
-          "as": "Intranet"
+          "as": "ইণ্ট্ৰানেট (Intranet)"
         },
         {
           "en": "Internet",
-          "as": "Internet"
+          "as": "ইণ্টাৰনেট (Internet)"
         },
         {
           "en": "Extranet",
-          "as": "Extranet"
+          "as": "এক্সট্ৰানেট (Extranet)"
         },
         {
           "en": "Hypernet",
-          "as": "Hypernet"
+          "as": "হাইপাৰনেট (Hypernet)"
         }
       ],
       "correct": 0,
@@ -287,23 +287,23 @@
       },
       "options": [
         {
-          "en": "Extranet",
-          "as": "Extranet"
+          "en": "Intranet",
+          "as": "ইণ্ট্ৰানেট (Intranet)"
         },
         {
-          "en": "Intranet",
-          "as": "Intranet"
+          "en": "Extranet",
+          "as": "এক্সট্ৰানেট (Extranet)"
         },
         {
           "en": "Internet",
-          "as": "Internet"
+          "as": "ইণ্টাৰনেট (Internet)"
         },
         {
           "en": "Localnet",
-          "as": "Localnet"
+          "as": "লোকেলনেট (Localnet)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "An extranet is a controlled extension of an intranet to outside partners.",
         "as": "extranet হৈছে বাহিৰৰ অংশীদাৰলৈ intranet ৰ নিয়ন্ত্ৰিত বিস্তাৰ।"
@@ -320,23 +320,23 @@
       },
       "options": [
         {
-          "en": "Modem",
-          "as": "Modem"
+          "en": "Scanner",
+          "as": "স্কেনাৰ (Scanner)"
         },
         {
           "en": "Printer",
-          "as": "Printer"
+          "as": "প্ৰিণ্টাৰ (Printer)"
         },
         {
-          "en": "Scanner",
-          "as": "Scanner"
+          "en": "Modem",
+          "as": "মডেম (Modem)"
         },
         {
           "en": "Joystick",
-          "as": "Joystick"
+          "as": "জয়ষ্টিক (Joystick)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "A modem modulates and demodulates signals to connect to the internet.",
         "as": "modem য়ে সংকেত মডুলেট/ডিমডুলেট কৰি ইন্টারনেট সংযোগ দিয়ে।"
@@ -353,23 +353,23 @@
       },
       "options": [
         {
-          "en": "Switch / Hub",
-          "as": "Switch / Hub"
+          "en": "Repeater",
+          "as": "ৰিপিটাৰ (Repeater)"
         },
         {
           "en": "Modem",
-          "as": "Modem"
+          "as": "মডেম (Modem)"
         },
         {
           "en": "Router over modem",
-          "as": "Router over modem"
+          "as": "মডেমৰ ওপৰত ৰাউটাৰ (Router over modem)"
         },
         {
-          "en": "Repeater",
-          "as": "Repeater"
+          "en": "Switch / Hub",
+          "as": "স্বিচ / হাব (Switch / Hub)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "A switch (or hub) connects computers within a LAN.",
         "as": "switch (বা hub) য়ে LAN ত কম্পিউটাৰ সংযোগ কৰে।"
@@ -387,19 +387,19 @@
       "options": [
         {
           "en": "Router",
-          "as": "Router"
+          "as": "ৰাউটাৰ (Router)"
         },
         {
           "en": "Switch",
-          "as": "Switch"
+          "as": "স্বিচ (Switch)"
         },
         {
           "en": "Hub",
-          "as": "Hub"
+          "as": "হাব (Hub)"
         },
         {
           "en": "Modem",
-          "as": "Modem"
+          "as": "মডেম (Modem)"
         }
       ],
       "correct": 0,
@@ -419,23 +419,23 @@
       },
       "options": [
         {
-          "en": "IP address",
-          "as": "IP address"
+          "en": "CPU number",
+          "as": "চিপিইউ নম্বৰ (CPU number)"
         },
         {
-          "en": "CPU number",
-          "as": "CPU number"
+          "en": "IP address",
+          "as": "আইপি ঠিকনা (IP address)"
         },
         {
           "en": "Port name",
-          "as": "Port name"
+          "as": "প'ৰ্ট নাম (Port name)"
         },
         {
           "en": "File ID",
-          "as": "File ID"
+          "as": "ফাইল আইডি (File ID)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "An IP address uniquely identifies a device on a network.",
         "as": "IP address য়ে network ত যন্ত্ৰ এটা চিনাক্ত কৰে।"
@@ -452,23 +452,23 @@
       },
       "options": [
         {
-          "en": "Internet Protocol",
-          "as": "Internet Protocol"
+          "en": "Internal Protocol",
+          "as": "ইণ্টাৰনেল প্ৰট'কল (Internal Protocol)"
         },
         {
           "en": "Internet Process",
-          "as": "Internet Process"
+          "as": "ইণ্টাৰনেট প্ৰচেছ (Internet Process)"
         },
         {
-          "en": "Internal Protocol",
-          "as": "Internal Protocol"
+          "en": "Internet Protocol",
+          "as": "ইণ্টাৰনেট প্ৰট'কল (Internet Protocol)"
         },
         {
           "en": "Input Protocol",
-          "as": "Input Protocol"
+          "as": "ইনপুট প্ৰট'কল (Input Protocol)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "IP stands for Internet Protocol.",
         "as": "IP ৰ অৰ্থ Internet Protocol।"
@@ -485,8 +485,8 @@
       },
       "options": [
         {
-          "en": "32",
-          "as": "32"
+          "en": "128",
+          "as": "128"
         },
         {
           "en": "64",
@@ -497,11 +497,11 @@
           "as": "16"
         },
         {
-          "en": "128",
-          "as": "128"
+          "en": "32",
+          "as": "32"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "An IPv4 address has 32 bits (e.g., 192.168.1.1).",
         "as": "IPv4 address ত 32 bit থাকে (যেনে 192.168.1.1)।"
@@ -551,23 +551,23 @@
       },
       "options": [
         {
-          "en": "Uniform Resource Locator",
-          "as": "Uniform Resource Locator"
+          "en": "Universal Resource Link",
+          "as": "ইউনিভাৰ্ছেল ৰিছ'ৰ্ছ লিংক (Universal Resource Link)"
         },
         {
-          "en": "Universal Resource Link",
-          "as": "Universal Resource Link"
+          "en": "Uniform Resource Locator",
+          "as": "ইউনিফৰ্ম ৰিছ'ৰ্ছ লোকেটৰ (Uniform Resource Locator)"
         },
         {
           "en": "Uniform Research Locator",
-          "as": "Uniform Research Locator"
+          "as": "ইউনিফৰ্ম ৰিছাৰ্চ লোকেটৰ (Uniform Research Locator)"
         },
         {
           "en": "United Resource Locator",
-          "as": "United Resource Locator"
+          "as": "ইউনাইটেড ৰিছ'ৰ্ছ লোকেটৰ (United Resource Locator)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "URL stands for Uniform Resource Locator, the address of a web page.",
         "as": "URL ৰ অৰ্থ Uniform Resource Locator, web page ৰ ঠিকনা।"
@@ -584,23 +584,23 @@
       },
       "options": [
         {
-          "en": "Hyper Text Transfer Protocol",
-          "as": "Hyper Text Transfer Protocol"
+          "en": "Hyper Test Transmission Protocol",
+          "as": "হাইপাৰ টেষ্ট ট্ৰান্সমিছন প্ৰট'কল (Hyper Test Transmission Protocol)"
         },
         {
           "en": "High Text Transfer Protocol",
-          "as": "High Text Transfer Protocol"
+          "as": "হাই টেক্সট ট্ৰান্সফাৰ প্ৰট'কল (High Text Transfer Protocol)"
         },
         {
-          "en": "Hyper Test Transmission Protocol",
-          "as": "Hyper Test Transmission Protocol"
+          "en": "Hyper Text Transfer Protocol",
+          "as": "হাইপাৰ টেক্সট ট্ৰান্সফাৰ প্ৰট'কল (Hyper Text Transfer Protocol)"
         },
         {
           "en": "Hyper Text Transmission Process",
-          "as": "Hyper Text Transmission Process"
+          "as": "হাইপাৰ টেক্সট ট্ৰান্সমিছন প্ৰচেছ (Hyper Text Transmission Process)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "HTTP stands for Hyper Text Transfer Protocol.",
         "as": "HTTP ৰ অৰ্থ Hyper Text Transfer Protocol।"
@@ -617,23 +617,23 @@
       },
       "options": [
         {
-          "en": "Secure",
-          "as": "Secure"
+          "en": "Server",
+          "as": "ছাৰ্ভাৰ (Server)"
         },
         {
           "en": "System",
-          "as": "System"
+          "as": "ছিষ্টেম (System)"
         },
         {
           "en": "Simple",
-          "as": "Simple"
+          "as": "সৰল (Simple)"
         },
         {
-          "en": "Server",
-          "as": "Server"
+          "en": "Secure",
+          "as": "সুৰক্ষিত (Secure)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "HTTPS = HTTP Secure; data is encrypted.",
         "as": "HTTPS = HTTP Secure; তথ্য এনক্রিপ্টেড থাকে।"
@@ -651,15 +651,15 @@
       "options": [
         {
           "en": "SMTP",
-          "as": "SMTP"
+          "as": "এছএমটিপি (SMTP)"
         },
         {
           "en": "FTP",
-          "as": "FTP"
+          "as": "এফটিপি (FTP)"
         },
         {
           "en": "HTTP",
-          "as": "HTTP"
+          "as": "এইচটিটিপি (HTTP)"
         },
         {
           "en": "POP3",
@@ -683,23 +683,23 @@
       },
       "options": [
         {
-          "en": "POP3 / IMAP",
-          "as": "POP3 / IMAP"
+          "en": "SMTP",
+          "as": "এছএমটিপি (SMTP)"
         },
         {
-          "en": "SMTP",
-          "as": "SMTP"
+          "en": "POP3 / IMAP",
+          "as": "পপ3 / আইএমএপি (POP3 / IMAP)"
         },
         {
           "en": "FTP",
-          "as": "FTP"
+          "as": "এফটিপি (FTP)"
         },
         {
           "en": "Telnet",
-          "as": "Telnet"
+          "as": "টেলনেট (Telnet)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "POP3 and IMAP are used to receive email from a server.",
         "as": "POP3 আৰু IMAP server ৰ পৰা ইমেইল ল'বলৈ ব্যৱহাৰ হয়।"
@@ -716,23 +716,23 @@
       },
       "options": [
         {
-          "en": "FTP",
-          "as": "FTP"
+          "en": "SMTP",
+          "as": "এছএমটিপি (SMTP)"
         },
         {
           "en": "HTTP",
-          "as": "HTTP"
+          "as": "এইচটিটিপি (HTTP)"
         },
         {
-          "en": "SMTP",
-          "as": "SMTP"
+          "en": "FTP",
+          "as": "এফটিপি (FTP)"
         },
         {
           "en": "DNS",
-          "as": "DNS"
+          "as": "ডিএনএছ (DNS)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "FTP (File Transfer Protocol) transfers files between computers.",
         "as": "FTP (File Transfer Protocol) য়ে কম্পিউটাৰৰ মাজত ফাইল স্থানান্তৰ কৰে।"
@@ -749,23 +749,23 @@
       },
       "options": [
         {
-          "en": "DNS",
-          "as": "DNS"
+          "en": "POP",
+          "as": "পপ (POP)"
         },
         {
           "en": "FTP",
-          "as": "FTP"
+          "as": "এফটিপি (FTP)"
         },
         {
           "en": "SMTP",
-          "as": "SMTP"
+          "as": "এছএমটিপি (SMTP)"
         },
         {
-          "en": "POP",
-          "as": "POP"
+          "en": "DNS",
+          "as": "ডিএনএছ (DNS)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "DNS (Domain Name System) resolves domain names to IP addresses.",
         "as": "DNS (Domain Name System) য়ে domain name ক IP address লৈ সমাধান কৰে।"
@@ -783,19 +783,19 @@
       "options": [
         {
           "en": "Web browser",
-          "as": "Web browser"
+          "as": "ৱেব ব্ৰাউজাৰ (Web browser)"
         },
         {
           "en": "Word processor",
-          "as": "Word processor"
+          "as": "ৱৰ্ড প্ৰচেছৰ (Word processor)"
         },
         {
           "en": "Spreadsheet",
-          "as": "Spreadsheet"
+          "as": "স্প্ৰেডশ্বীট (Spreadsheet)"
         },
         {
           "en": "Antivirus",
-          "as": "Antivirus"
+          "as": "এণ্টিভাইৰাছ (Antivirus)"
         }
       ],
       "correct": 0,
@@ -815,23 +815,23 @@
       },
       "options": [
         {
-          "en": "Website",
-          "as": "Website"
+          "en": "Webpage",
+          "as": "ৱেবপেজ (Webpage)"
         },
         {
-          "en": "Webpage",
-          "as": "Webpage"
+          "en": "Website",
+          "as": "ৱেবছাইট (Website)"
         },
         {
           "en": "Web server",
-          "as": "Web server"
+          "as": "ৱেব ছাৰ্ভাৰ (Web server)"
         },
         {
           "en": "Web link",
-          "as": "Web link"
+          "as": "ৱেব লিংক (Web link)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "A website is a collection of related web pages under one domain.",
         "as": "website হৈছে এটা domain ৰ তলত থকা সম্পর্কিত web page ৰ সংগ্ৰহ।"
@@ -848,30 +848,30 @@
       },
       "options": [
         {
-          "en": "Home page",
-          "as": "Home page"
+          "en": "Header page",
+          "as": "হেডাৰ পেজ (Header page)"
         },
         {
           "en": "Index page only",
-          "as": "Index page only"
+          "as": "কেৱল ইনডেক্স পেজ (Index page only)"
         },
         {
-          "en": "Header page",
-          "as": "Header page"
+          "en": "Home page",
+          "as": "হোম পেজ (Home page)"
         },
         {
           "en": "Main view",
-          "as": "Main view"
+          "as": "মেইন ভিউ (Main view)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "The home page is the first or main page of a website.",
         "as": "home page হৈছে website ৰ প্ৰথম বা মূল পৃষ্ঠা।"
       },
       "explanation": {
         "en": "The home page is the first or main page of a website, which is displayed when the site's address is opened.",
-        "as": "Home page হৈছে ৱেবছাইটৰ প্ৰথম বা মূল পৃষ্ঠা, যি ছাইটৰ ঠিকনা খুলিলে দেখা যায়।"
+        "as": "Home page হৈছে ৱেবছাইটৰ প্ৰথম বা মূল পৃষ্ঠা, যি ছাইটৰ ঠিকনা খোলিলে দেখা যায়, আৰু ইয়াৰ পৰা বাকী পৃষ্ঠালৈ link থাকে।"
       }
     },
     {
@@ -881,30 +881,30 @@
       },
       "options": [
         {
-          "en": "Web page",
-          "as": "Web page"
+          "en": "Web portal",
+          "as": "ৱেব প'ৰ্টেল (Web portal)"
         },
         {
           "en": "Website",
-          "as": "Website"
+          "as": "ৱেবছাইট (Website)"
         },
         {
           "en": "Web service",
-          "as": "Web service"
+          "as": "ৱেব ছাৰ্ভিছ (Web service)"
         },
         {
-          "en": "Web portal",
-          "as": "Web portal"
+          "en": "Web page",
+          "as": "ৱেব পেজ (Web page)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "A web page is a single document displayed by a browser.",
         "as": "web page হৈছে browser ত দেখা এটা দলিল।"
       },
       "explanation": {
         "en": "A web page is a single hypertext document on the World Wide Web, usually written in HTML and viewed in a browser.",
-        "as": "Web page হৈছে World Wide Web ত থকা এটা hypertext দলিল, সাধাৰণতে HTML ত লিখা আৰু browser ত চোৱা হয়।"
+        "as": "Web page হৈছে World Wide Web ত থকা এটা hypertext দলিল, সাধাৰণতে HTML ত লিখা আৰু browser ত চোৱা হয়, আৰু বহুতো web page মিলি এটা website হয়।"
       }
     },
     {
@@ -915,19 +915,19 @@
       "options": [
         {
           "en": "World Wide Web",
-          "as": "World Wide Web"
+          "as": "ৱৰ্ল্ড ৱাইড ৱেব (World Wide Web)"
         },
         {
           "en": "World Web Wide",
-          "as": "World Web Wide"
+          "as": "ৱৰ্ল্ড ৱেব ৱাইড (World Web Wide)"
         },
         {
           "en": "Wide World Web",
-          "as": "Wide World Web"
+          "as": "ৱাইড ৱৰ্ল্ড ৱেব (Wide World Web)"
         },
         {
           "en": "Web World Wide",
-          "as": "Web World Wide"
+          "as": "ৱেব ৱৰ্ল্ড ৱাইড (Web World Wide)"
         }
       ],
       "correct": 0,
@@ -937,7 +937,7 @@
       },
       "explanation": {
         "en": "WWW stands for World Wide Web, the collection of linked hypertext documents accessed through the internet.",
-        "as": "WWW ৰ অৰ্থ World Wide Web, ইন্টাৰনেটৰ জৰিয়তে প্ৰৱেশ কৰা সংযুক্ত hypertext দলিলৰ সমষ্টি।"
+        "as": "WWW ৰ অৰ্থ World Wide Web, ইন্টাৰনেটৰ জৰিয়তে প্ৰৱেশ কৰা সংযুক্ত hypertext দলিলৰ সমষ্টি, যি টিম বাৰ্ণাৰ্ছ-লীয়ে 1989 ত প্ৰস্তাৱ কৰিছিল।"
       }
     },
     {
@@ -947,23 +947,23 @@
       },
       "options": [
         {
-          "en": "Tim Berners-Lee",
-          "as": "Tim Berners-Lee"
+          "en": "Bill Gates",
+          "as": "বিল গেটছ (Bill Gates)"
         },
         {
-          "en": "Bill Gates",
-          "as": "Bill Gates"
+          "en": "Tim Berners-Lee",
+          "as": "টিম বাৰ্ণাৰ্ছ-লী (Tim Berners-Lee)"
         },
         {
           "en": "Charles Babbage",
-          "as": "Charles Babbage"
+          "as": "চাৰ্লছ বেবেজ (Charles Babbage)"
         },
         {
           "en": "Alan Turing",
-          "as": "Alan Turing"
+          "as": "এলান টিউৰিং (Alan Turing)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "Tim Berners-Lee invented the World Wide Web in 1989.",
         "as": "Tim Berners-Lee য়ে 1989 ত World Wide Web উদ্ভাৱন কৰিছিল।"
@@ -980,30 +980,30 @@
       },
       "options": [
         {
-          "en": "Google",
-          "as": "Google"
+          "en": "Mozilla",
+          "as": "মজিলা (Mozilla)"
         },
         {
           "en": "Microsoft",
-          "as": "Microsoft"
+          "as": "মাইক্ৰ'ছফ্ট (Microsoft)"
         },
         {
-          "en": "Mozilla",
-          "as": "Mozilla"
+          "en": "Google",
+          "as": "গুগল (Google)"
         },
         {
           "en": "Apple",
-          "as": "Apple"
+          "as": "এপল (Apple)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "Google developed the Chrome browser.",
         "as": "Google য়ে Chrome browser বনাইছিল।"
       },
       "explanation": {
         "en": "Google Chrome is a web browser developed by Google. It is based on the open-source Chromium project.",
-        "as": "Google Chrome হৈছে Google য়ে বিকশিত কৰা web browser। ই open-source Chromium project ৰ ওপৰত আধাৰিত।"
+        "as": "Google Chrome হৈছে Google য়ে বিকশিত কৰা web browser। ই open-source Chromium project ৰ ওপৰত আধাৰিত, আৰু 2008 চনত মুক্তি পাইছিল।"
       }
     },
     {
@@ -1013,30 +1013,30 @@
       },
       "options": [
         {
-          "en": "Edge",
-          "as": "Edge"
+          "en": "Opera",
+          "as": "অপেৰা (Opera)"
         },
         {
           "en": "Chrome",
-          "as": "Chrome"
+          "as": "ক্ৰম (Chrome)"
         },
         {
           "en": "Safari",
-          "as": "Safari"
+          "as": "ছাফাৰি (Safari)"
         },
         {
-          "en": "Opera",
-          "as": "Opera"
+          "en": "Edge",
+          "as": "এজ (Edge)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "Microsoft Edge is the browser made by Microsoft.",
         "as": "Microsoft Edge হৈছে Microsoft ৰ বনোৱা browser।"
       },
       "explanation": {
-        "en": "Microsoft Edge is the default browser shipped with Windows. It replaced Internet Explorer.",
-        "as": "Microsoft Edge হৈছে Windows ৰ সৈতে অহা ডিফল্ট browser। ই Internet Explorer ৰ ঠাই লৈছে।"
+        "en": "Microsoft Edge is the default browser shipped with Windows 10 and 11, and it replaced Internet Explorer, which Microsoft retired in 2022.",
+        "as": "Microsoft Edge হৈছে Windows 10 আৰু 11 ৰ সৈতে অহা ডিফল্ট browser। ই Internet Explorer ৰ ঠাই লৈছে, যি Microsoft এ 2022 ত বন্ধ কৰিছিল।"
       }
     },
     {
@@ -1047,19 +1047,19 @@
       "options": [
         {
           "en": "Safari",
-          "as": "Safari"
+          "as": "ছাফাৰি (Safari)"
         },
         {
           "en": "Chrome",
-          "as": "Chrome"
+          "as": "ক্ৰম (Chrome)"
         },
         {
           "en": "Firefox",
-          "as": "Firefox"
+          "as": "ফায়াৰফক্স (Firefox)"
         },
         {
           "en": "Edge",
-          "as": "Edge"
+          "as": "এজ (Edge)"
         }
       ],
       "correct": 0,
@@ -1068,8 +1068,8 @@
         "as": "Safari হৈছে Apple ৰ বনোৱা web browser।"
       },
       "explanation": {
-        "en": "Safari is Apple's web browser, available on macOS, iOS and iPadOS devices.",
-        "as": "Safari হৈছে Apple ৰ web browser, macOS, iOS আৰু iPadOS ডিভাইচত উপলব্ধ।"
+        "en": "Safari is Apple's own web browser, available on macOS, iOS and iPadOS devices, and it is the default browser on the iPhone and the iPad.",
+        "as": "Safari হৈছে Apple ৰ নিজা web browser, macOS, iOS আৰু iPadOS ডিভাইচত উপলব্ধ, আৰু iPhone আৰু iPad ত ই ডিফল্ট browser।"
       }
     },
     {
@@ -1079,30 +1079,30 @@
       },
       "options": [
         {
-          "en": "Firefox",
-          "as": "Firefox"
+          "en": "Chrome",
+          "as": "ক্ৰম (Chrome)"
         },
         {
-          "en": "Chrome",
-          "as": "Chrome"
+          "en": "Firefox",
+          "as": "ফায়াৰফক্স (Firefox)"
         },
         {
           "en": "Safari",
-          "as": "Safari"
+          "as": "ছাফাৰি (Safari)"
         },
         {
           "en": "Opera",
-          "as": "Opera"
+          "as": "অপেৰা (Opera)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "Mozilla Firefox is developed by the Mozilla Foundation.",
         "as": "Mozilla Firefox হৈছে Mozilla Foundation ৰ browser।"
       },
       "explanation": {
-        "en": "Mozilla Firefox is a free, open-source browser developed by the Mozilla Foundation.",
-        "as": "Mozilla Firefox হৈছে Mozilla Foundation য়ে বিকশিত কৰা বিনামূলীয়া, open-source browser।"
+        "en": "Mozilla Firefox is a free, open-source browser developed by the Mozilla Foundation, and its rendering engine is called Gecko.",
+        "as": "Mozilla Firefox হৈছে Mozilla Foundation য়ে বিকশিত কৰা বিনামূলীয়া, open-source browser, আৰু ইয়াৰ rendering engine ৰ নাম Gecko।"
       }
     },
     {
@@ -1112,23 +1112,23 @@
       },
       "options": [
         {
-          "en": "Type the URL of a website",
-          "as": "website ৰ URL টাইপ"
+          "en": "Print the page",
+          "as": "পৃষ্ঠা প্ৰিন্ট"
         },
         {
           "en": "Change the volume",
           "as": "ভলিউম সলনি"
         },
         {
-          "en": "Print the page",
-          "as": "পৃষ্ঠা প্ৰিন্ট"
+          "en": "Type the URL of a website",
+          "as": "website ৰ URL টাইপ"
         },
         {
           "en": "Save the file",
           "as": "ফাইল save"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "The address bar is where you type a website's URL.",
         "as": "address bar ত website ৰ URL টাইপ কৰা হয়।"
@@ -1145,23 +1145,23 @@
       },
       "options": [
         {
-          "en": "Google",
-          "as": "Google"
+          "en": "Windows",
+          "as": "উইণ্ড'জ (Windows)"
         },
         {
           "en": "Chrome",
-          "as": "Chrome"
+          "as": "ক্ৰম (Chrome)"
         },
         {
           "en": "Firefox",
-          "as": "Firefox"
+          "as": "ফায়াৰফক্স (Firefox)"
         },
         {
-          "en": "Windows",
-          "as": "Windows"
+          "en": "Google",
+          "as": "গুগল (Google)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "Google is a search engine; Chrome and Firefox are browsers.",
         "as": "Google হৈছে search engine; Chrome আৰু Firefox browser।"
@@ -1179,19 +1179,19 @@
       "options": [
         {
           "en": "Apache",
-          "as": "Apache"
+          "as": "এপাচি (Apache)"
         },
         {
           "en": "Chrome",
-          "as": "Chrome"
+          "as": "ক্ৰম (Chrome)"
         },
         {
           "en": "Photoshop",
-          "as": "Photoshop"
+          "as": "ফটোশ্বপ (Photoshop)"
         },
         {
           "en": "Excel",
-          "as": "Excel"
+          "as": "এক্সেল (Excel)"
         }
       ],
       "correct": 0,
@@ -1211,12 +1211,12 @@
       },
       "options": [
         {
-          "en": "Internet",
-          "as": "ইন্টারনেট"
-        },
-        {
           "en": "Post office",
           "as": "পোষ্ট অফিচ"
+        },
+        {
+          "en": "Internet",
+          "as": "ইন্টারনেট"
         },
         {
           "en": "Telephone",
@@ -1227,7 +1227,7 @@
           "as": "ৰেডিঅ' "
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "E-mail is electronic mail sent over the internet.",
         "as": "ই-মেইল হৈছে ইন্টারনেটত পঠোৱা ইলেক্ট্রনিক ডাক।"
@@ -1244,23 +1244,23 @@
       },
       "options": [
         {
-          "en": "@",
-          "as": "@"
+          "en": "&",
+          "as": "&"
         },
         {
           "en": "#",
           "as": "#"
         },
         {
-          "en": "&",
-          "as": "&"
+          "en": "@",
+          "as": "@"
         },
         {
           "en": "%",
           "as": "%"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "The '@' (at) symbol separates username and domain, e.g., name@domain.com.",
         "as": "'@' চিহ্নই ইউজারনেম আৰু domain পৃথক কৰে, যেনে name@domain.com।"
@@ -1277,23 +1277,23 @@
       },
       "options": [
         {
-          "en": "Domain name",
-          "as": "Domain name"
+          "en": "Server code",
+          "as": "ছাৰ্ভাৰ ক'ড (Server code)"
         },
         {
           "en": "Username",
-          "as": "Username"
+          "as": "ইউজাৰনেম (Username)"
         },
         {
           "en": "Password",
-          "as": "Password"
+          "as": "পাছৱৰ্ড (Password)"
         },
         {
-          "en": "Server code",
-          "as": "Server code"
+          "en": "Domain name",
+          "as": "ডমেইন নাম (Domain name)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "'xyz.com' is the domain name of the email provider.",
         "as": "'xyz.com' হৈছে ইমেইল প্ৰদানকাৰীৰ domain name।"
@@ -1311,19 +1311,19 @@
       "options": [
         {
           "en": "Carbon Copy",
-          "as": "Carbon Copy"
+          "as": "কাৰ্বন কপি (Carbon Copy)"
         },
         {
           "en": "Computer Copy",
-          "as": "Computer Copy"
+          "as": "কম্পিউটাৰ কপি (Computer Copy)"
         },
         {
           "en": "Copy Center",
-          "as": "Copy Center"
+          "as": "কপি চেণ্টাৰ (Copy Center)"
         },
         {
           "en": "Common Copy",
-          "as": "Common Copy"
+          "as": "কমন কপি (Common Copy)"
         }
       ],
       "correct": 0,
@@ -1343,23 +1343,23 @@
       },
       "options": [
         {
-          "en": "Blind Carbon Copy",
-          "as": "Blind Carbon Copy"
+          "en": "Basic Carbon Copy",
+          "as": "বেচিক কাৰ্বন কপি (Basic Carbon Copy)"
         },
         {
-          "en": "Basic Carbon Copy",
-          "as": "Basic Carbon Copy"
+          "en": "Blind Carbon Copy",
+          "as": "ব্লাইণ্ড কাৰ্বন কপি (Blind Carbon Copy)"
         },
         {
           "en": "Backup Copy",
-          "as": "Backup Copy"
+          "as": "বেকআপ কপি (Backup Copy)"
         },
         {
           "en": "Best Copy",
-          "as": "Best Copy"
+          "as": "বেষ্ট কপি (Best Copy)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "BCC (Blind Carbon Copy) sends a copy without others seeing the address.",
         "as": "BCC (Blind Carbon Copy) ত ঠিকনা আনৰ চকুত নপৰাকৈ কপি যায়।"
@@ -1376,23 +1376,23 @@
       },
       "options": [
         {
-          "en": "Spam",
-          "as": "Spam"
+          "en": "Draft",
+          "as": "ড্ৰাফ্ট (Draft)"
         },
         {
           "en": "Virus",
-          "as": "Virus"
+          "as": "ভাইৰাছ (Virus)"
         },
         {
-          "en": "Draft",
-          "as": "Draft"
+          "en": "Spam",
+          "as": "স্পাম (Spam)"
         },
         {
           "en": "Bounce",
-          "as": "Bounce"
+          "as": "বাউন্স (Bounce)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "Unwanted bulk email sent to many people is called spam.",
         "as": "বহু লোকলৈ পঠোৱা অবাঞ্ছিত ইমেইলক spam বোলে।"
@@ -1409,23 +1409,23 @@
       },
       "options": [
         {
-          "en": "Gmail",
-          "as": "Gmail"
+          "en": "Skype",
+          "as": "স্কাইপ (Skype)"
         },
         {
           "en": "Google Drive",
-          "as": "Google Drive"
+          "as": "গুগল ড্ৰাইভ (Google Drive)"
         },
         {
           "en": "YouTube",
-          "as": "YouTube"
+          "as": "ইউটিউব (YouTube)"
         },
         {
-          "en": "Skype",
-          "as": "Skype"
+          "en": "Gmail",
+          "as": "জিমেইল (Gmail)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "Gmail is a free email service by Google.",
         "as": "Gmail হৈছে Google ৰ বিনামূলীয়া ইমেইল সেৱা।"
@@ -1443,19 +1443,19 @@
       "options": [
         {
           "en": "Downloading",
-          "as": "Downloading"
+          "as": "ডাউনলোডিং (Downloading)"
         },
         {
           "en": "Uploading",
-          "as": "Uploading"
+          "as": "আপলোডিং (Uploading)"
         },
         {
           "en": "Streaming",
-          "as": "Streaming"
+          "as": "ষ্ট্ৰিমিং (Streaming)"
         },
         {
           "en": "Browsing",
-          "as": "Browsing"
+          "as": "ব্ৰাউজিং (Browsing)"
         }
       ],
       "correct": 0,
@@ -1465,7 +1465,7 @@
       },
       "explanation": {
         "en": "Downloading is the process of receiving a file from a remote server or the internet onto your own computer.",
-        "as": "Downloading হৈছে দূৰৰ server বা ইন্টাৰনেটৰ পৰা নিজৰ কম্পিউটাৰলৈ ফাইল লাভ কৰাৰ প্ৰক্ৰিয়া।"
+        "as": "Downloading হৈছে দূৰৰ server বা ইন্টাৰনেটৰ পৰা নিজৰ কম্পিউটাৰলৈ ফাইল লাভ কৰাৰ প্ৰক্ৰিয়া, আনহাতে Uploading য়ে নিজৰ পৰা server লৈ পঠিওৱাক বুজায়।"
       }
     },
     {
@@ -1475,30 +1475,30 @@
       },
       "options": [
         {
-          "en": "Uploading",
-          "as": "Uploading"
+          "en": "Downloading",
+          "as": "ডাউনলোডিং (Downloading)"
         },
         {
-          "en": "Downloading",
-          "as": "Downloading"
+          "en": "Uploading",
+          "as": "আপলোডিং (Uploading)"
         },
         {
           "en": "Installing",
-          "as": "Installing"
+          "as": "ইনষ্টল কৰা (Installing)"
         },
         {
           "en": "Copying",
-          "as": "Copying"
+          "as": "কপি কৰা (Copying)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "Uploading means sending a file from your computer to a server.",
         "as": "Uploading অৰ্থ কম্পিউটাৰৰ পৰা server লৈ ফাইল পঠোৱা।"
       },
       "explanation": {
-        "en": "Uploading is the process of sending a file from your computer to a remote server or the internet.",
-        "as": "Uploading হৈছে নিজৰ কম্পিউটাৰৰ পৰা দূৰৰ server বা ইন্টাৰনেটলৈ ফাইল পঠোৱাৰ প্ৰক্ৰিয়া।"
+        "en": "Uploading is the process of sending a file from your computer to a remote server or the internet, the opposite of downloading.",
+        "as": "Uploading হৈছে নিজৰ কম্পিউটাৰৰ পৰা দূৰৰ server বা ইন্টাৰনেটলৈ ফাইল পঠোৱাৰ প্ৰক্ৰিয়া, যি downloading ৰ ওলোটা।"
       }
     },
     {
@@ -1508,23 +1508,23 @@
       },
       "options": [
         {
-          "en": "Zoom",
-          "as": "Zoom"
+          "en": "Notepad",
+          "as": "নোটপেড (Notepad)"
         },
         {
           "en": "Gmail",
-          "as": "Gmail"
+          "as": "জিমেইল (Gmail)"
         },
         {
-          "en": "Notepad",
-          "as": "Notepad"
+          "en": "Zoom",
+          "as": "জুম (Zoom)"
         },
         {
           "en": "Excel",
-          "as": "Excel"
+          "as": "এক্সেল (Excel)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "Zoom is a popular video calling/conferencing application.",
         "as": "Zoom হৈছে জনপ্ৰিয় ভিডিঅ' কলিং/কনফারেন্সিং application।"
@@ -1541,23 +1541,23 @@
       },
       "options": [
         {
-          "en": "Wireless Fidelity",
-          "as": "Wireless Fidelity"
+          "en": "Wire Frame",
+          "as": "ৱায়াৰ ফ্ৰেম (Wire Frame)"
         },
         {
           "en": "Wireless File",
-          "as": "Wireless File"
+          "as": "ৱায়াৰলেছ ফাইল (Wireless File)"
         },
         {
           "en": "Wide Fidelity",
-          "as": "Wide Fidelity"
+          "as": "ৱাইড ফিডেলিটি (Wide Fidelity)"
         },
         {
-          "en": "Wire Frame",
-          "as": "Wire Frame"
+          "en": "Wireless Fidelity",
+          "as": "ৱায়াৰলেছ ফিডেলিটি (Wireless Fidelity)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "Wi-Fi stands for Wireless Fidelity.",
         "as": "Wi-Fi ৰ অৰ্থ Wireless Fidelity।"
@@ -1575,19 +1575,19 @@
       "options": [
         {
           "en": "Wi-Fi",
-          "as": "Wi-Fi"
+          "as": "ৱাই-ফাই (Wi-Fi)"
         },
         {
           "en": "LAN cable",
-          "as": "LAN cable"
+          "as": "লেন কেবল (LAN cable)"
         },
         {
           "en": "USB cable",
-          "as": "USB cable"
+          "as": "ইউএছবি কেবল (USB cable)"
         },
         {
           "en": "Coaxial cable",
-          "as": "Coaxial cable"
+          "as": "ক'এক্সিয়েল কেবল (Coaxial cable)"
         }
       ],
       "correct": 0,
@@ -1607,23 +1607,23 @@
       },
       "options": [
         {
-          "en": "Bluetooth",
-          "as": "Bluetooth"
+          "en": "Fiber optic",
+          "as": "ফাইবাৰ অপ্টিক (Fiber optic)"
         },
         {
-          "en": "Fiber optic",
-          "as": "Fiber optic"
+          "en": "Bluetooth",
+          "as": "ব্লুটুথ (Bluetooth)"
         },
         {
           "en": "Ethernet",
-          "as": "Ethernet"
+          "as": "ইথাৰনেট (Ethernet)"
         },
         {
           "en": "Coaxial",
-          "as": "Coaxial"
+          "as": "ক'এক্সিয়েল (Coaxial)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "Bluetooth is used for short-range wireless data exchange.",
         "as": "Bluetooth কম দূৰত্বৰ তৰহীন তথ্য বিনিময়ত ব্যৱহাৰ হয়।"
@@ -1640,23 +1640,23 @@
       },
       "options": [
         {
-          "en": "Optical fiber",
-          "as": "Optical fiber"
+          "en": "Coaxial cable",
+          "as": "ক'এক্সিয়েল কেবল (Coaxial cable)"
         },
         {
           "en": "Twisted pair cable",
-          "as": "Twisted pair cable"
+          "as": "টুইষ্টেড পেয়াৰ কেবল (Twisted pair cable)"
         },
         {
-          "en": "Coaxial cable",
-          "as": "Coaxial cable"
+          "en": "Optical fiber",
+          "as": "অপ্টিকেল ফাইবাৰ (Optical fiber)"
         },
         {
           "en": "Radio waves only",
-          "as": "Radio waves only"
+          "as": "কেৱল ৰেডিঅ' তৰংগ (Radio waves only)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "Optical fiber transmits data as pulses of light at very high speed.",
         "as": "Optical fiber ত তথ্য পোহৰ স্পন্দন হিচাপে বহুত উচ্চ গতিৰে যায়।"
@@ -1673,30 +1673,30 @@
       },
       "options": [
         {
-          "en": "Twisted pair (Ethernet) cable",
-          "as": "Twisted pair (Ethernet) cable"
+          "en": "Power cable",
+          "as": "পাৱাৰ কেবল (Power cable)"
         },
         {
           "en": "HDMI cable",
-          "as": "HDMI cable"
+          "as": "এইচডিএমআই কেবল (HDMI cable)"
         },
         {
           "en": "VGA cable",
-          "as": "VGA cable"
+          "as": "ভিজিএ কেবল (VGA cable)"
         },
         {
-          "en": "Power cable",
-          "as": "Power cable"
+          "en": "Twisted pair (Ethernet) cable",
+          "as": "টুইষ্টেড পেয়াৰ ইথাৰনেট কেবল (Twisted pair Ethernet cable)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "Ethernet twisted pair cables (RJ-45) are commonly used in LANs.",
         "as": "LAN ত সাধাৰণতে Ethernet twisted pair cable (RJ-45) ব্যৱহাৰ হয়।"
       },
       "explanation": {
         "en": "A twisted pair Ethernet cable with an RJ-45 connector is the standard cable used to connect computers to a wired LAN.",
-        "as": "RJ-45 connector থকা twisted pair Ethernet cable হৈছে wired LAN লৈ কম্পিউটাৰ সংযোগ কৰাৰ মানক cable।"
+        "as": "RJ-45 connector থকা twisted pair Ethernet cable হৈছে wired LAN লৈ কম্পিউটাৰ সংযোগ কৰাৰ মানক cable, আৰু ইয়াৰ সৰ্বোচ্চ গতি সাধাৰণতে 100 Mbps বা 1 Gbps।"
       }
     },
     {
@@ -1707,19 +1707,19 @@
       "options": [
         {
           "en": "Global System for Mobile communication",
-          "as": "Global System for Mobile communication"
+          "as": "গ্লোবেল ছিষ্টেম ফৰ মোবাইল কমিউনিকেচন (Global System for Mobile communication)"
         },
         {
           "en": "General System for Mobile",
-          "as": "General System for Mobile"
+          "as": "জেনেৰেল ছিষ্টেম ফৰ মোবাইল (General System for Mobile)"
         },
         {
           "en": "Global Service Mobile",
-          "as": "Global Service Mobile"
+          "as": "গ্লোবেল ছাৰ্ভিছ মোবাইল (Global Service Mobile)"
         },
         {
           "en": "Group System Mobile",
-          "as": "Group System Mobile"
+          "as": "গ্ৰুপ ছিষ্টেম মোবাইল (Group System Mobile)"
         }
       ],
       "correct": 0,
@@ -1739,12 +1739,12 @@
       },
       "options": [
         {
-          "en": "3G",
-          "as": "3G"
-        },
-        {
           "en": "1G",
           "as": "1G"
+        },
+        {
+          "en": "3G",
+          "as": "3G"
         },
         {
           "en": "2G",
@@ -1752,10 +1752,10 @@
         },
         {
           "en": "5G only",
-          "as": "5G only"
+          "as": "কেৱল 5G (5G only)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "3G networks brought mobile broadband, video calling and better data speed.",
         "as": "3G network য়ে মোবাইল broadband, ভিডিঅ' কল আৰু উন্নত data গতি আনিছিল।"
@@ -1772,23 +1772,23 @@
       },
       "options": [
         {
-          "en": "5G",
-          "as": "5G"
+          "en": "3G",
+          "as": "3G"
         },
         {
           "en": "4G",
           "as": "4G"
         },
         {
-          "en": "3G",
-          "as": "3G"
+          "en": "5G",
+          "as": "5G"
         },
         {
           "en": "2G",
           "as": "2G"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "5G is the fifth-generation mobile network standard.",
         "as": "5G হৈছে পঞ্চম প্ৰজন্মৰ মোবাইল network মান।"
@@ -1805,23 +1805,23 @@
       },
       "options": [
         {
-          "en": "Subscriber Identity Module",
-          "as": "Subscriber Identity Module"
+          "en": "Signal Identification Module",
+          "as": "ছিগনেল আইডেনটিফিকেশ্যন মডিউল (Signal Identification Module)"
         },
         {
           "en": "System Identity Module",
-          "as": "System Identity Module"
+          "as": "ছিষ্টেম আইডেনটিটি মডিউল (System Identity Module)"
         },
         {
           "en": "Subscriber Information Module",
-          "as": "Subscriber Information Module"
+          "as": "ছাবস্ক্ৰাইবাৰ ইনফৰ্মেশ্যন মডিউল (Subscriber Information Module)"
         },
         {
-          "en": "Signal Identification Module",
-          "as": "Signal Identification Module"
+          "en": "Subscriber Identity Module",
+          "as": "ছাবস্ক্ৰাইবাৰ আইডেনটিটি মডিউল (Subscriber Identity Module)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "SIM stands for Subscriber Identity Module.",
         "as": "SIM ৰ অৰ্থ Subscriber Identity Module।"
@@ -1871,23 +1871,23 @@
       },
       "options": [
         {
-          "en": "Facebook",
-          "as": "Facebook"
+          "en": "Gmail",
+          "as": "জিমেইল (Gmail)"
         },
         {
-          "en": "Gmail",
-          "as": "Gmail"
+          "en": "Facebook",
+          "as": "ফেচবুক (Facebook)"
         },
         {
           "en": "Hotmail",
-          "as": "Hotmail"
+          "as": "হটমেইল (Hotmail)"
         },
         {
           "en": "Outlook",
-          "as": "Outlook"
+          "as": "আউটলুক (Outlook)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "Facebook is a social networking website.",
         "as": "Facebook হৈছে social networking website।"
@@ -1904,30 +1904,30 @@
       },
       "options": [
         {
-          "en": "TikTok",
-          "as": "TikTok"
+          "en": "GitHub",
+          "as": "গিটহাব (GitHub)"
         },
         {
           "en": "LinkedIn",
-          "as": "LinkedIn"
+          "as": "লিংকডইন (LinkedIn)"
         },
         {
-          "en": "GitHub",
-          "as": "GitHub"
+          "en": "TikTok",
+          "as": "টিকটক (TikTok)"
         },
         {
           "en": "Stack Overflow",
-          "as": "Stack Overflow"
+          "as": "ষ্টেক অভাৰফ্ল' (Stack Overflow)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "TikTok is mainly used for sharing short videos.",
         "as": "TikTok চুটি ভিডিঅ' ভাগ-বতৰা কৰিবলৈ ব্যৱহাৰ হয়।"
       },
       "explanation": {
-        "en": "TikTok is a social media platform designed mainly for creating and sharing short videos.",
-        "as": "TikTok হৈছে এটা social media মঞ্চ, মূলতঃ চুটি video সৃষ্টি আৰু share কৰিবলৈ ডিজাইন কৰা।"
+        "en": "TikTok is a social media platform designed mainly for creating and sharing short videos, usually under a minute long.",
+        "as": "TikTok হৈছে এটা social media মঞ্চ, মূলতঃ এক মিনিটতকৈ চুটি video সৃষ্টি আৰু share কৰিবলৈ ডিজাইন কৰা।"
       }
     },
     {
@@ -1937,23 +1937,23 @@
       },
       "options": [
         {
-          "en": "LinkedIn",
-          "as": "LinkedIn"
+          "en": "Twitter",
+          "as": "টুইটাৰ (Twitter)"
         },
         {
           "en": "Facebook",
-          "as": "Facebook"
+          "as": "ফেচবুক (Facebook)"
         },
         {
           "en": "Instagram",
-          "as": "Instagram"
+          "as": "ইনষ্টাগ্ৰাম (Instagram)"
         },
         {
-          "en": "Twitter",
-          "as": "Twitter"
+          "en": "LinkedIn",
+          "as": "লিংকডইন (LinkedIn)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "LinkedIn is the largest professional networking website.",
         "as": "LinkedIn হৈছে বৃহত্তম ব্যৱসায়িক networking website।"
@@ -2003,23 +2003,23 @@
       },
       "options": [
         {
-          "en": "Webinar",
-          "as": "Webinar"
+          "en": "Podcast",
+          "as": "পডকাষ্ট (Podcast)"
         },
         {
-          "en": "Podcast",
-          "as": "Podcast"
+          "en": "Webinar",
+          "as": "ৱেবিনাৰ (Webinar)"
         },
         {
           "en": "Blog",
-          "as": "Blog"
+          "as": "ব্লগ (Blog)"
         },
         {
           "en": "Vlog",
-          "as": "Vlog"
+          "as": "ভ্লগ (Vlog)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "A webinar is a seminar or lecture conducted over the internet.",
         "as": "webinar হৈছে ইন্টারনেটত অনুষ্ঠিত seminar বা বক্তৃতা।"
@@ -2036,23 +2036,23 @@
       },
       "options": [
         {
-          "en": "Buying and selling over the internet",
-          "as": "ইন্টারনেটত কিনা-বেচা"
+          "en": "Email communication",
+          "as": "ইমেইল যোগাযোগ"
         },
         {
           "en": "Electronic machines",
           "as": "ইলেক্ট্রনিক মেচিন"
         },
         {
-          "en": "Email communication",
-          "as": "ইমেইল যোগাযোগ"
+          "en": "Buying and selling over the internet",
+          "as": "ইন্টারনেটত কিনা-বেচা"
         },
         {
           "en": "Computer hardware",
           "as": "কম্পিউটাৰ হাৰ্ডৱেৰ"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "E-commerce means buying and selling goods and services online.",
         "as": "ই-কমার্স অৰ্থ অনলাইনত সামগ্রী আৰু সেৱা কিনা-বেচা।"
@@ -2069,23 +2069,23 @@
       },
       "options": [
         {
-          "en": "Amazon",
-          "as": "Amazon"
+          "en": "Google",
+          "as": "গুগল (Google)"
         },
         {
           "en": "Wikipedia",
-          "as": "Wikipedia"
+          "as": "ৱিকিপিডিয়া (Wikipedia)"
         },
         {
           "en": "Facebook",
-          "as": "Facebook"
+          "as": "ফেচবুক (Facebook)"
         },
         {
-          "en": "Google",
-          "as": "Google"
+          "en": "Amazon",
+          "as": "এমাজন (Amazon)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "Amazon is an e-commerce (online shopping) website.",
         "as": "Amazon হৈছে ই-কমার্স (অনলাইন বজাৰ) website।"
@@ -2103,19 +2103,19 @@
       "options": [
         {
           "en": "Net banking / e-banking",
-          "as": "Net banking / e-banking"
+          "as": "নেট বেংকিং / ই-বেংকিং (Net banking / e-banking)"
         },
         {
           "en": "Hard banking",
-          "as": "Hard banking"
+          "as": "হাৰ্ড বেংকিং (Hard banking)"
         },
         {
           "en": "Paper banking",
-          "as": "Paper banking"
+          "as": "কাগজ বেংকিং (Paper banking)"
         },
         {
           "en": "Cash banking",
-          "as": "Cash banking"
+          "as": "নগদ বেংকিং (Cash banking)"
         }
       ],
       "correct": 0,
@@ -2136,29 +2136,29 @@
       "options": [
         {
           "en": "UPI",
-          "as": "UPI"
-        },
-        {
-          "en": "IMPS",
-          "as": "IMPS"
-        },
-        {
-          "en": "RTGS",
-          "as": "RTGS"
+          "as": "ইউপিআই (UPI)"
         },
         {
           "en": "All of the above",
           "as": "ওপৰৰ সকলো"
+        },
+        {
+          "en": "RTGS",
+          "as": "আৰটিজিএছ (RTGS)"
+        },
+        {
+          "en": "IMPS",
+          "as": "আইএমপিএছ (IMPS)"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "a": {
         "en": "UPI, IMPS and RTGS are all digital/electronic payment systems in India.",
         "as": "UPI, IMPS আৰু RTGS সকলো ভাৰতৰ digital/ইলেক্ট্রনিক পেমেন্ট ব্যৱস্থা।"
       },
       "explanation": {
-        "en": "UPI, IMPS and RTGS are all electronic payment systems in India: UPI for instant small payments, IMPS for immediate transfers and RTGS for large real-time settlements.",
-        "as": "UPI, IMPS আৰু RTGS সবো ভাৰতৰ electronic payment system: UPI তাৎক্ষণিক সৰু payment, IMPS তৎক্ষণাৎ transfer আৰু RTGS ডাঙৰ real-time settlement ৰ বাবে।"
+        "en": "All of the above is correct: UPI, IMPS and RTGS are all electronic payment systems in India, with UPI for instant small payments, IMPS for immediate transfers and RTGS for large real-time settlements.",
+        "as": "সবোৱেই শুদ্ধ: UPI, IMPS আৰু RTGS সবো ভাৰতৰ electronic payment system, UPI তাৎক্ষণিক সৰু payment, IMPS তৎক্ষণাৎ transfer আৰু RTGS ডাঙৰ real-time settlement ৰ বাবে।"
       }
     },
     {
@@ -2168,23 +2168,23 @@
       },
       "options": [
         {
-          "en": "Unified Payments Interface",
-          "as": "Unified Payments Interface"
+          "en": "United Payment Index",
+          "as": "ইউনাইটেড পেমেণ্ট ইণ্ডেক্স (United Payment Index)"
         },
         {
           "en": "Universal Payment Interface",
-          "as": "Universal Payment Interface"
+          "as": "ইউনিভাৰ্ছেল পেমেণ্ট ইণ্টাৰফেচ (Universal Payment Interface)"
         },
         {
-          "en": "United Payment Index",
-          "as": "United Payment Index"
+          "en": "Unified Payments Interface",
+          "as": "ইউনিফাইড পেমেণ্টছ ইণ্টাৰফেচ (Unified Payments Interface)"
         },
         {
           "en": "Unique Payments Internet",
-          "as": "Unique Payments Internet"
+          "as": "ইউনিক পেমেণ্টছ ইণ্টাৰনেট (Unique Payments Internet)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "UPI stands for Unified Payments Interface.",
         "as": "UPI ৰ অৰ্থ Unified Payments Interface।"
@@ -2201,8 +2201,8 @@
       },
       "options": [
         {
-          "en": "Storing and accessing data over the internet",
-          "as": "ইন্টারনেটত তথ্য সংৰক্ষণ আৰু প্রবেশ"
+          "en": "Printing documents",
+          "as": "দলিল প্ৰিন্ট"
         },
         {
           "en": "Storing data in rain clouds",
@@ -2213,11 +2213,11 @@
           "as": "কেৱল স্থানীয় hard disk ব্যৱহাৰ"
         },
         {
-          "en": "Printing documents",
-          "as": "দলিল প্ৰিন্ট"
+          "en": "Storing and accessing data over the internet",
+          "as": "ইন্টারনেটত তথ্য সংৰক্ষণ আৰু প্রবেশ"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "Cloud computing delivers computing services over the internet.",
         "as": "cloud computing য়ে ইন্টারনেটত কম্পিউটাৰ সেৱা দিয়ে।"
@@ -2235,19 +2235,19 @@
       "options": [
         {
           "en": "Google Drive",
-          "as": "Google Drive"
+          "as": "গুগল ড্ৰাইভ (Google Drive)"
         },
         {
           "en": "OneDrive",
-          "as": "OneDrive"
+          "as": "ৱানড্ৰাইভ (OneDrive)"
         },
         {
           "en": "Dropbox",
-          "as": "Dropbox"
+          "as": "ড্ৰপবক্স (Dropbox)"
         },
         {
           "en": "iCloud",
-          "as": "iCloud"
+          "as": "আইক্লাউড (iCloud)"
         }
       ],
       "correct": 0,
@@ -2267,30 +2267,30 @@
       },
       "options": [
         {
-          "en": "OneDrive",
-          "as": "OneDrive"
+          "en": "Google Drive",
+          "as": "গুগল ড্ৰাইভ (Google Drive)"
         },
         {
-          "en": "Google Drive",
-          "as": "Google Drive"
+          "en": "OneDrive",
+          "as": "ৱানড্ৰাইভ (OneDrive)"
         },
         {
           "en": "iCloud",
-          "as": "iCloud"
+          "as": "আইক্লাউড (iCloud)"
         },
         {
           "en": "Mega",
-          "as": "Mega"
+          "as": "মেগা (Mega)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "OneDrive is Microsoft's cloud storage service.",
         "as": "OneDrive হৈছে Microsoft ৰ cloud storage সেৱা।"
       },
       "explanation": {
-        "en": "OneDrive is Microsoft's cloud storage service, tightly integrated with Windows and the Office apps.",
-        "as": "OneDrive হৈছে Microsoft ৰ cloud storage সেৱা, Windows আৰু Office app ৰ সৈতে ঘনিষ্ঠভাৱে সংযুক্ত।"
+        "en": "OneDrive is Microsoft's cloud storage service, tightly integrated with Windows and the Office apps, and it gives free storage with a Microsoft account.",
+        "as": "OneDrive হৈছে Microsoft ৰ cloud storage সেৱা, Windows আৰু Office app ৰ সৈতে ঘনিষ্ঠভাৱে সংযুক্ত, আৰু Microsoft account ৰ সৈতে বিনামূলীয়া সংৰক্ষণ দিয়ে।"
       }
     },
     {
@@ -2300,23 +2300,23 @@
       },
       "options": [
         {
-          "en": "Hyper Text Markup Language",
-          "as": "Hyper Text Markup Language"
+          "en": "Hyper Transfer Markup Language",
+          "as": "হাইপাৰ ট্ৰান্সফাৰ মাৰ্কআপ লেংগুৱেজ (Hyper Transfer Markup Language)"
         },
         {
           "en": "High Text Machine Language",
-          "as": "High Text Machine Language"
+          "as": "হাই টেক্সট মেচিন লেংগুৱেজ (High Text Machine Language)"
         },
         {
-          "en": "Hyper Transfer Markup Language",
-          "as": "Hyper Transfer Markup Language"
+          "en": "Hyper Text Markup Language",
+          "as": "হাইপাৰ টেক্সট মাৰ্কআপ লেংগুৱেজ (Hyper Text Markup Language)"
         },
         {
           "en": "Hyper Tool Markup Language",
-          "as": "Hyper Tool Markup Language"
+          "as": "হাইপাৰ টুল মাৰ্কআপ লেংগুৱেজ (Hyper Tool Markup Language)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "HTML stands for Hyper Text Markup Language, used to create web pages.",
         "as": "HTML ৰ অৰ্থ Hyper Text Markup Language, web page সৃষ্টিৰ বাবে।"
@@ -2333,23 +2333,23 @@
       },
       "options": [
         {
-          "en": "HTML",
-          "as": "HTML"
+          "en": "Assembly",
+          "as": "এছেম্বলি (Assembly)"
         },
         {
           "en": "COBOL",
-          "as": "COBOL"
+          "as": "কোবল (COBOL)"
         },
         {
           "en": "FORTRAN",
-          "as": "FORTRAN"
+          "as": "ফৰ্ট্ৰান (FORTRAN)"
         },
         {
-          "en": "Assembly",
-          "as": "Assembly"
+          "en": "HTML",
+          "as": "এইচটিএমএল (HTML)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "HTML is the standard language for creating web pages.",
         "as": "HTML web page সৃষ্টিৰ মান ভাষা।"
@@ -2367,19 +2367,19 @@
       "options": [
         {
           "en": "Internet Service Provider",
-          "as": "Internet Service Provider"
+          "as": "ইণ্টাৰনেট ছাৰ্ভিছ প্ৰভাইডাৰ (Internet Service Provider)"
         },
         {
           "en": "Internet Server Provider",
-          "as": "Internet Server Provider"
+          "as": "ইণ্টাৰনেট ছাৰ্ভাৰ প্ৰভাইডাৰ (Internet Server Provider)"
         },
         {
           "en": "International Service Provider",
-          "as": "International Service Provider"
+          "as": "ইণ্টাৰনেশ্যনেল ছাৰ্ভিছ প্ৰভাইডাৰ (International Service Provider)"
         },
         {
           "en": "Internet Signal Provider",
-          "as": "Internet Signal Provider"
+          "as": "ইণ্টাৰনেট ছিগনেল প্ৰভাইডাৰ (Internet Signal Provider)"
         }
       ],
       "correct": 0,
@@ -2399,23 +2399,23 @@
       },
       "options": [
         {
-          "en": "BSNL",
-          "as": "BSNL"
+          "en": "Jio",
+          "as": "জিঅ' (Jio)"
         },
         {
-          "en": "Jio",
-          "as": "Jio"
+          "en": "BSNL",
+          "as": "বিএছএনএল (BSNL)"
         },
         {
           "en": "Airtel",
-          "as": "Airtel"
+          "as": "এয়াৰটেল (Airtel)"
         },
         {
           "en": "Vodafone Idea",
-          "as": "Vodafone Idea"
+          "as": "ভোডাফোন আইডিয়া (Vodafone Idea)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "BSNL (Bharat Sanchar Nigam Limited) is a government-owned ISP.",
         "as": "BSNL (Bharat Sanchar Nigam Limited) হৈছে চৰকাৰী মালিকানাধীন ISP।"
@@ -2432,23 +2432,23 @@
       },
       "options": [
         {
-          "en": "Voice over Internet Protocol",
-          "as": "Voice over Internet Protocol"
+          "en": "Voice on Internet Process",
+          "as": "ভইছ অন ইণ্টাৰনেট প্ৰচেছ (Voice on Internet Process)"
         },
         {
           "en": "Video over Internet Protocol",
-          "as": "Video over Internet Protocol"
+          "as": "ভিডিঅ' অভাৰ ইণ্টাৰনেট প্ৰট'কল (Video over Internet Protocol)"
         },
         {
-          "en": "Voice on Internet Process",
-          "as": "Voice on Internet Process"
+          "en": "Voice over Internet Protocol",
+          "as": "ভইছ অভাৰ ইণ্টাৰনেট প্ৰট'কল (Voice over Internet Protocol)"
         },
         {
           "en": "Voice over Integrated Process",
-          "as": "Voice over Integrated Process"
+          "as": "ভইছ অভাৰ ইণ্টিগ্ৰেটেড প্ৰচেছ (Voice over Integrated Process)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "VoIP sends voice calls over the internet, e.g., WhatsApp calls.",
         "as": "VoIP য়ে ইন্টারনেটত কণ্ঠ কল পঠায়, যেনে WhatsApp কল।"
@@ -2465,23 +2465,23 @@
       },
       "options": [
         {
-          "en": "VoIP / Video conferencing",
-          "as": "VoIP / video conferencing"
+          "en": "Downloading",
+          "as": "ডাউনলোডিং (Downloading)"
         },
         {
           "en": "FTP",
-          "as": "FTP"
+          "as": "এফটিপি (FTP)"
         },
         {
           "en": "DNS",
-          "as": "DNS"
+          "as": "ডিএনএছ (DNS)"
         },
         {
-          "en": "Downloading",
-          "as": "Downloading"
+          "en": "VoIP / Video conferencing",
+          "as": "VoIP / video conferencing"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "Internet video calls use VoIP or video conferencing technology.",
         "as": "ইন্টারনেট ভিডিঅ' কলত VoIP বা video conferencing প্রযুক্তি ব্যৱহাৰ হয়।"
@@ -2499,19 +2499,19 @@
       "options": [
         {
           "en": "Virtual Private Network",
-          "as": "Virtual Private Network"
+          "as": "ভাৰ্চুৱেল প্ৰাইভেট নেটৱৰ্ক (Virtual Private Network)"
         },
         {
           "en": "Very Private Network",
-          "as": "Very Private Network"
+          "as": "ভেৰী প্ৰাইভেট নেটৱৰ্ক (Very Private Network)"
         },
         {
           "en": "Virtual Public Network",
-          "as": "Virtual Public Network"
+          "as": "ভাৰ্চুৱেল পাব্লিক নেটৱৰ্ক (Virtual Public Network)"
         },
         {
           "en": "Visual Private Network",
-          "as": "Visual Private Network"
+          "as": "ভিজুৱেল প্ৰাইভেট নেটৱৰ্ক (Visual Private Network)"
         }
       ],
       "correct": 0,
@@ -2531,12 +2531,12 @@
       },
       "options": [
         {
-          "en": "Secure and private internet access",
-          "as": "নিৰাপদ আৰু ব্যক্তিগত ইন্টারনেট"
-        },
-        {
           "en": "Faster printing",
           "as": "দ্রুত প্ৰিন্টিং"
+        },
+        {
+          "en": "Secure and private internet access",
+          "as": "নিৰাপদ আৰু ব্যক্তিগত ইন্টারনেট"
         },
         {
           "en": "Playing games offline",
@@ -2547,7 +2547,7 @@
           "as": "RAM বৃদ্ধি"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "A VPN encrypts traffic and hides the user's identity for privacy and security.",
         "as": "VPN য়ে traffic এনক্রিপ্ট আৰু ইউজাৰৰ পৰিচয় লুকুৱাই ব্যক্তিগততা আৰু সুৰক্ষা দিয়ে।"
@@ -2564,23 +2564,23 @@
       },
       "options": [
         {
-          "en": "Firewall",
-          "as": "Firewall"
+          "en": "Compiler",
+          "as": "কম্পাইলাৰ (Compiler)"
         },
         {
           "en": "Antivirus",
-          "as": "Antivirus"
+          "as": "এণ্টিভাইৰাছ (Antivirus)"
         },
         {
-          "en": "Compiler",
-          "as": "Compiler"
+          "en": "Firewall",
+          "as": "ফায়াৰৱাল (Firewall)"
         },
         {
           "en": "Driver",
-          "as": "Driver"
+          "as": "ড্ৰাইভাৰ (Driver)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "A firewall blocks unauthorized access to and from a network.",
         "as": "firewall য়ে অবৈধ প্রবেশ আৰু বাহিৰলৈ যোৱা প্রতিরোধ কৰে।"
@@ -2597,23 +2597,23 @@
       },
       "options": [
         {
-          "en": "Commercial",
-          "as": "Commercial"
+          "en": "Communication",
+          "as": "যোগাযোগ (Communication)"
         },
         {
           "en": "Computer",
-          "as": "Computer"
+          "as": "কম্পিউটাৰ (Computer)"
         },
         {
           "en": "Common",
-          "as": "Common"
+          "as": "সাধাৰণ (Common)"
         },
         {
-          "en": "Communication",
-          "as": "Communication"
+          "en": "Commercial",
+          "as": "বাণিজ্যিক (Commercial)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "'.com' is used for commercial organizations.",
         "as": "'.com' ব্যৱসায়িক সংস্থাৰ বাবে ব্যৱহাৰ হয়।"
@@ -2652,8 +2652,8 @@
         "as": "ভাৰতীয় শিক্ষানুষ্ঠানে '.ac.in' (বা '.edu.in') ব্যৱহাৰ কৰে।"
       },
       "explanation": {
-        "en": "In India, academic and educational institutions use the '.ac.in' (or '.edu.in') domain extension.",
-        "as": "ভাৰতত শিক্ষা আৰু academic প্ৰতিষ্ঠানে '.ac.in' (বা '.edu.in') domain extension ব্যৱহাৰ কৰে।"
+        "en": "In India, academic and educational institutions use the '.ac.in' domain extension, while '.edu.in' is used by some universities and '.gov.in' by government sites.",
+        "as": "ভাৰতত শিক্ষা আৰু academic প্ৰতিষ্ঠানে '.ac.in' domain extension ব্যৱহাৰ কৰে, আনহাতে কিছুমান বিশ্ববিদ্যালয়ে '.edu.in' আৰু চৰকাৰী ছাইটে '.gov.in' ব্যৱহাৰ কৰে।"
       }
     },
     {
@@ -2663,12 +2663,12 @@
       },
       "options": [
         {
-          "en": "A company that stores your website's files on its servers",
-          "as": "আপোনাৰ website ৰ ফাইল নিজৰ server ত ৰখা কোম্পানী"
-        },
-        {
           "en": "A company that makes CPUs",
           "as": "CPU বনোৱা কোম্পানী"
+        },
+        {
+          "en": "A company that stores your website's files on its servers",
+          "as": "আপোনাৰ website ৰ ফাইল নিজৰ server ত ৰখা কোম্পানী"
         },
         {
           "en": "A browser maker",
@@ -2679,7 +2679,7 @@
           "as": "প্ৰিন্টাৰ বিক্রেতা"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "Web hosting companies store and serve the files of your website.",
         "as": "web hosting কোম্পানীয়ে আপোনাৰ website ৰ ফাইল সংৰক্ষণ আৰু সেৱা দিয়ে।"
@@ -2696,23 +2696,23 @@
       },
       "options": [
         {
-          "en": "Server",
-          "as": "Server"
+          "en": "Node only",
+          "as": "কেৱল ন'ড (Node only)"
         },
         {
           "en": "Client",
-          "as": "Client"
+          "as": "ক্লায়েণ্ট (Client)"
         },
         {
-          "en": "Node only",
-          "as": "Node only"
+          "en": "Server",
+          "as": "ছাৰ্ভাৰ (Server)"
         },
         {
           "en": "Router",
-          "as": "Router"
+          "as": "ৰাউটাৰ (Router)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "A server provides services (web pages, files) to client computers.",
         "as": "server য়ে client কম্পিউটাৰলৈ সেৱা (web page, ফাইল) দিয়ে।"
@@ -2729,30 +2729,30 @@
       },
       "options": [
         {
-          "en": "Client",
-          "as": "Client"
+          "en": "Gateway",
+          "as": "গেটৱে (Gateway)"
         },
         {
           "en": "Server",
-          "as": "Server"
+          "as": "ছাৰ্ভাৰ (Server)"
         },
         {
           "en": "Host",
-          "as": "Host"
+          "as": "হষ্ট (Host)"
         },
         {
-          "en": "Gateway",
-          "as": "Gateway"
+          "en": "Client",
+          "as": "ক্লায়েণ্ট (Client)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "A client is a computer that requests services from a server.",
         "as": "client হৈছে server ৰ পৰা সেৱা বিচৰা কম্পিউটাৰ।"
       },
       "explanation": {
-        "en": "A client is a computer or program that requests and uses services or data provided by a server.",
-        "as": "Client হৈছে এনে কম্পিউটাৰ বা program, যি server এ যোগান ধৰা সেৱা বা তথ্য অনুৰোধ কৰি ব্যৱহাৰ কৰে।"
+        "en": "A client is a computer or program that requests and uses services or data provided by a server, as a browser does when it asks a web server for a page.",
+        "as": "Client হৈছে এনে কম্পিউটাৰ বা program, যি server এ যোগান ধৰা সেৱা বা তথ্য অনুৰোধ কৰি ব্যৱহাৰ কৰে, যেনে browser এ web server ৰ পৰা পৃষ্ঠা বিচৰাৰ দৰে।"
       }
     },
     {
@@ -2763,19 +2763,19 @@
       "options": [
         {
           "en": "Internet",
-          "as": "Internet"
+          "as": "ইণ্টাৰনেট (Internet)"
         },
         {
           "en": "Intranet",
-          "as": "Intranet"
+          "as": "ইণ্ট্ৰানেট (Intranet)"
         },
         {
           "en": "Ethernet",
-          "as": "Ethernet"
+          "as": "ইথাৰনেট (Ethernet)"
         },
         {
           "en": "Internetwork node",
-          "as": "Internetwork node"
+          "as": "ইণ্টাৰনেটৱৰ্ক ন'ড (Internetwork node)"
         }
       ],
       "correct": 0,
@@ -2790,17 +2790,17 @@
     },
     {
       "q": {
-        "en": "What is the full form of HTTPs port 443 used for?",
+        "en": "Which port does HTTPS use by default?",
         "as": "HTTPS সাধাৰণতে কোন port ব্যৱহাৰ কৰে?"
       },
       "options": [
         {
-          "en": "443",
-          "as": "443"
-        },
-        {
           "en": "80",
           "as": "80"
+        },
+        {
+          "en": "443",
+          "as": "443"
         },
         {
           "en": "8080",
@@ -2811,7 +2811,7 @@
           "as": "21"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "HTTPS uses port 443; HTTP uses port 80.",
         "as": "HTTPS এ port 443; HTTP এ port 80 ব্যৱহাৰ কৰে।"
@@ -2828,30 +2828,30 @@
       },
       "options": [
         {
-          "en": "21",
-          "as": "21"
+          "en": "25",
+          "as": "25"
         },
         {
           "en": "80",
           "as": "80"
         },
         {
-          "en": "25",
-          "as": "25"
+          "en": "21",
+          "as": "21"
         },
         {
           "en": "443",
           "as": "443"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "FTP uses port 21 for control (and 20 for data).",
         "as": "FTP য়ে নিয়ন্ত্ৰণৰ বাবে port 21 (তথ্যৰ বাবে 20) ব্যৱহাৰ কৰে।"
       },
       "explanation": {
-        "en": "FTP uses port 21 for control commands and port 20 for data transfer by default.",
-        "as": "FTP য়ে ডিফল্টভাৱে control command ৰ বাবে port 21 আৰু data transfer ৰ বাবে port 20 ব্যৱহাৰ কৰে।"
+        "en": "FTP uses port 21 for control commands and port 20 for data transfer by default, while HTTP uses port 80 and HTTPS uses port 443.",
+        "as": "FTP য়ে ডিফল্টভাৱে control command ৰ বাবে port 21 আৰু data transfer ৰ বাবে port 20 ব্যৱহাৰ কৰে, আনহাতে HTTP য়ে port 80 আৰু HTTPS য়ে port 443 ব্যৱহাৰ কৰে।"
       }
     },
     {
@@ -2861,23 +2861,23 @@
       },
       "options": [
         {
-          "en": "ICMP (ping)",
-          "as": "ICMP (ping)"
+          "en": "FTP",
+          "as": "এফটিপি (FTP)"
         },
         {
           "en": "HTTP",
-          "as": "HTTP"
+          "as": "এইচটিটিপি (HTTP)"
         },
         {
           "en": "SMTP",
-          "as": "SMTP"
+          "as": "এছএমটিপি (SMTP)"
         },
         {
-          "en": "FTP",
-          "as": "FTP"
+          "en": "ICMP (ping)",
+          "as": "আইচিএমপি (ICMP ping)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "The ping command uses ICMP to test connectivity with a remote host.",
         "as": "ping command য়ে ICMP যোগে দূৰৱৰ্তী host ৰ সংযোগ পৰীক্ষা কৰে।"
@@ -2927,12 +2927,12 @@
       },
       "options": [
         {
-          "en": "Small data file stored by a website on your browser",
-          "as": "website য়ে browser ত ৰখা সৰু data ফাইল"
-        },
-        {
           "en": "Virus that deletes files",
           "as": "ফাইল মচা ভাইৰাছ"
+        },
+        {
+          "en": "Small data file stored by a website on your browser",
+          "as": "website য়ে browser ত ৰখা সৰু data ফাইল"
         },
         {
           "en": "Type of biscuit sold online",
@@ -2943,7 +2943,7 @@
           "as": "হাৰ্ডৱেৰ অংশ"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "Cookies are small text files that store browsing information on the user's computer.",
         "as": "cookie হৈছে ইউজাৰৰ কম্পিউটাৰত ব্ৰাউজিং তথ্য ৰখা সৰু text ফাইল।"
@@ -2960,23 +2960,23 @@
       },
       "options": [
         {
-          "en": "Steganography",
-          "as": "Steganography"
+          "en": "Decryption",
+          "as": "ডিক্ৰিপশ্যন (Decryption)"
         },
         {
           "en": "Encryption",
-          "as": "Encryption"
+          "as": "এনক্ৰিপশ্যন (Encryption)"
         },
         {
-          "en": "Decryption",
-          "as": "Decryption"
+          "en": "Steganography",
+          "as": "ষ্টেগেনোগ্ৰাফী (Steganography)"
         },
         {
           "en": "Compression",
-          "as": "Compression"
+          "as": "সংকোচন (Compression)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "Steganography hides secret data within ordinary files like images.",
         "as": "steganography য়ে গোপন তথ্য ছবি আদি ফাইলৰ ভিতৰত লুকুৱায়।"
@@ -2993,23 +2993,23 @@
       },
       "options": [
         {
-          "en": "Bus topology",
-          "as": "Bus topology"
+          "en": "Mesh topology",
+          "as": "মেশ ট'পলজি (Mesh topology)"
         },
         {
           "en": "Star topology",
-          "as": "Star topology"
+          "as": "ষ্টাৰ ট'পলজি (Star topology)"
         },
         {
           "en": "Ring topology",
-          "as": "Ring topology"
+          "as": "ৰিং ট'পলজি (Ring topology)"
         },
         {
-          "en": "Mesh topology",
-          "as": "Mesh topology"
+          "en": "Bus topology",
+          "as": "বাছ ট'পলজি (Bus topology)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "In bus topology all nodes connect to a single backbone cable.",
         "as": "bus topology ত সকলো node এটা একক backbone cable ৰ সৈতে সংযুক্ত থাকে।"
@@ -3027,19 +3027,19 @@
       "options": [
         {
           "en": "Star topology",
-          "as": "Star topology"
+          "as": "ষ্টাৰ ট'পলজি (Star topology)"
         },
         {
           "en": "Bus topology",
-          "as": "Bus topology"
+          "as": "বাছ ট'পলজি (Bus topology)"
         },
         {
           "en": "Ring topology",
-          "as": "Ring topology"
+          "as": "ৰিং ট'পলজি (Ring topology)"
         },
         {
           "en": "Tree topology",
-          "as": "Tree topology"
+          "as": "ট্ৰি ট'পলজি (Tree topology)"
         }
       ],
       "correct": 0,

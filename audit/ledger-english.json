@@ -1,0 +1,55 @@
+{
+  "batch": 32,
+  "file": "data/content/articles/english.json",
+  "questions": 20,
+  "shape": "article, questions hold q/a/explanation only, no options and no correct index",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/articles/english.json --check -> PASS (20/20 clean, 0 advisory)",
+  "answer_positions": "python3 audit/answer_positions.py -> NOT APPLICABLE (no multiple-choice index in this file)",
+  "summary": {
+    "scanned": 20,
+    "wrong_found": 4,
+    "fixed": 4,
+    "already_correct": 16,
+    "removed": 0,
+    "factual_wrong": 4,
+    "structural_fixes": 0,
+    "question_level_fixes": 0,
+    "explanation_rewrites": 0,
+    "total_corrections": 4,
+    "note": "Four grammar notes taught a rule wrongly. The relative pronoun note said 'the man whom I know' is wrong when the opposite is true: whom is the object of know, so 'the man who I know' is the error. The sentence type note gave 'He worked hard and passed' as a simple sentence, but it joins two clauses and is therefore compound. The correlative note said neither...nor always takes a singular verb, which contradicts the rule it states for either...or. The one word substitution list gave illiterate twice. Sixteen notes were correct and their summaries already passed the length and tautology checks, so they were left alone."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sentence_clause_structure",
+    "https://en.wikipedia.org/wiki/English_relative_clauses",
+    "https://en.wikipedia.org/wiki/Conjunction_(grammar)"
+  ],
+  "factual_fixes": [
+    {
+      "q": 9,
+      "was": "neither...nor always singular",
+      "now": "verb follows the nearer subject"
+    },
+    {
+      "q": 13,
+      "was": "illiterate twice",
+      "now": "duplicate dropped"
+    },
+    {
+      "q": 15,
+      "was": "whom I know called wrong",
+      "now": "who I know called wrong, whom is correct"
+    },
+    {
+      "q": 16,
+      "was": "two-clause sentence as simple example",
+      "now": "He worked hard to pass"
+    }
+  ],
+  "verification": {
+    "file": "audit/verified-english.json",
+    "high_risk": 20,
+    "confirmed_by_source": 12,
+    "corrected": 4
+  }
+}

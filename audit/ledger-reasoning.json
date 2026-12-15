@@ -1,0 +1,47 @@
+{
+  "batch": 35,
+  "file": "data/content/articles/reasoning.json",
+  "questions": 14,
+  "shape": "article, questions hold q/a/explanation only, no options and no correct index",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/articles/reasoning.json --check -> PASS (14/14 clean, 0 advisory)",
+  "answer_positions": "python3 audit/answer_positions.py -> NOT APPLICABLE (no multiple-choice index in this file)",
+  "summary": {
+    "scanned": 14,
+    "wrong_found": 2,
+    "fixed": 2,
+    "already_correct": 12,
+    "removed": 0,
+    "factual_wrong": 2,
+    "structural_fixes": 0,
+    "question_level_fixes": 0,
+    "explanation_rewrites": 0,
+    "total_corrections": 2,
+    "note": "Two procedural rules were wrong. The circular seating note said that a person facing the centre has their right hand on the right of the page; facing the centre turns the body towards the reader, so the right hand points anticlockwise. The sign interchange note listed three trials for '5 ? 4 ? 2 = 13' that give 11, 18 and 14 and never reached 13, so the example never answered its own question; the working pair is 5 + 4 x 2 = 13 with multiplication first. The other twenty-six worked examples were recomputed and all came out right, including the calendar date 1 January 2000, which is a Saturday."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Order_of_operations",
+    "https://en.wikipedia.org/wiki/Clock_angle_problem",
+    "https://en.wikipedia.org/wiki/Leap_year",
+    "https://en.wikipedia.org/wiki/Venn_diagram",
+    "https://en.wikipedia.org/wiki/Circular_seating"
+  ],
+  "factual_fixes": [
+    {
+      "q": 7,
+      "was": "right hand on the right of the diagram when facing the centre",
+      "now": "right hand anticlockwise when facing the centre"
+    },
+    {
+      "q": 10,
+      "was": "trials of 11, 18 and 14 for a target of 13",
+      "now": "5 + 4 x 2 = 13 named as the working pair"
+    }
+  ],
+  "verification": {
+    "file": "audit/verified-reasoning.json",
+    "high_risk": 14,
+    "confirmed_by_computation": 13,
+    "corrected": 2
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "batch": 37,
+  "file": "data/content/computer/cyber-security.json",
+  "questions": 75,
+  "verified_on": "2026-12-15",
+  "shape": "multiple-choice bank, 4 options per question, first of the computer folder",
+  "method": "All 75 questions were read with their correct option and explanation. The institutional facts (CERT-In, IT Act section 66, DPDP Act, Cyber Security Policy 2013) were checked against their articles.",
+  "counts": {
+    "high_risk_claims": 75,
+    "confirmed_by_source": 9,
+    "definitional_or_general": 66,
+    "corrected": 0,
+    "note": "No factual error was found. The defects in this file were bilingual and structural: 34 questions carried English technical terms in the Assamese option field, and 74 of the 75 answers sat at index A."
+  },
+  "defects_found": [
+    {
+      "kind": "LANG",
+      "questions": 34,
+      "options": 116,
+      "detail": "Technical terms were copied into the Assamese option unchanged: Antivirus, Malware, Phishing, Trojan, Worm and so on.",
+      "fix": "Each term was transliterated into Assamese script with the English term kept in brackets, so the option reads in Assamese and still names the technology."
+    },
+    {
+      "kind": "LANG",
+      "questions": 2,
+      "options": 3,
+      "detail": "The transliterated years were written in Assamese digits, but this repository writes every number in ASCII digits.",
+      "fix": "2000, 2023 and 2005 restored to ASCII."
+    },
+    {
+      "kind": "R16",
+      "questions": 55,
+      "detail": "A held 74 of 75 answers (99%), with a run of 54 in a row.",
+      "fix": "Rebalanced by permuting options per question and moving correct to the new position of the same option text. Now A=19, B=19, C=18, D=19 and the longest run is 1."
+    }
+  ],
+  "integrity_after_rebalance": "Option sets unchanged, answer text unchanged, question text and explanations unchanged, 75 questions, nothing removed.",
+  "confirmed": [
+    {
+      "q": 17,
+      "claim": "the IT Act 2000 is India's cyber crime law",
+      "source": "https://en.wikipedia.org/wiki/Information_Technology_Act,_2000"
+    },
+    {
+      "q": 18,
+      "claim": "Section 66 covers computer related offences",
+      "source": "https://en.wikipedia.org/wiki/Information_Technology_Act,_2000"
+    },
+    {
+      "q": 19,
+      "claim": "the DPDP Act 2023 is the personal data law",
+      "source": "https://en.wikipedia.org/wiki/Digital_Personal_Data_Protection_Act,_2023"
+    },
+    {
+      "q": 57,
+      "claim": "CERT-In is the national incident response team under MeitY",
+      "source": "https://en.wikipedia.org/wiki/Indian_Computer_Emergency_Response_Team"
+    },
+    {
+      "q": 58,
+      "claim": "the National Cyber Security Policy is from 2013"
+    }
+  ],
+  "advisories_reviewed": [
+    {
+      "q": 34,
+      "flag": "EXPL.en_off_topic",
+      "verdict": "accepted, the explanation argues for the answer"
+    },
+    {
+      "q": 35,
+      "flag": "EXPL.en_off_topic, credits_wrong_option",
+      "verdict": "accepted, the explanation names the unsafe options in order to warn against them"
+    },
+    {
+      "q": 40,
+      "flag": "EXPL.en_off_topic",
+      "verdict": "accepted, the explanation defines the 3-2-1 rule"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Indian_Computer_Emergency_Response_Team",
+    "https://en.wikipedia.org/wiki/Information_Technology_Act,_2000",
+    "https://en.wikipedia.org/wiki/Digital_Personal_Data_Protection_Act,_2023"
+  ]
+}

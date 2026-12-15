@@ -120,6 +120,13 @@ def norm(s):
 
 def options_of(q):
     o = q.get('options')
+    if o is None:
+        # flat shape: options_en / options_as stored as parallel lists
+        oe = q.get('options_en')
+        if isinstance(oe, list):
+            return ([txt(x) for x in oe],
+                    [txt(x) for x in (q.get('options_as') or [])], True)
+        return [], [], False
     if isinstance(o, list):
         if o and isinstance(o[0], dict):
             return [txt(x.get('en')) for x in o], [txt(x.get('as')) for x in o], True
@@ -145,7 +152,10 @@ def explanation_of(q):
     e = q.get('explanation')
     if isinstance(e, dict):
         return txt(e.get('en')), txt(e.get('as'))
-    return txt(e), ''
+    if e is not None:
+        return txt(e), ''
+    # flat shape: explanation_en / explanation_as
+    return txt(q.get('explanation_en')), txt(q.get('explanation_as'))
 
 
 def audit_question(q):
@@ -161,6 +171,10 @@ def audit_question(q):
 
     ans_en = txt(q.get('answer_en'))
     ans_as = txt(q.get('answer_as'))
+    body = q.get('a')
+    if not is_mcq and isinstance(body, dict):
+        ans_en = ans_en or txt(body.get('en'))
+        ans_as = ans_as or txt(body.get('as'))
     if not ans_en and idx is not None:
         ans_en = opts_en[idx]
     if not ans_as and idx is not None and idx < len(opts_as):
@@ -201,6 +215,16 @@ def audit_question(q):
             # language neutral, not an untranslated string.
             letters = re.sub(r'[^A-Za-z\u0980-\u09FF]', '', o)
             if not letters or set(letters.lower()) <= set('ivx'):
+                continue
+            # A token with a digit and no spaces is data - "3G", "F12", "POP3",
+            # ".mp3", a sample password - not a sentence that needs translating.
+            if ' ' not in o and re.search(r'\d', o):
+                continue
+            # A key chord - "Ctrl + C", "Alt + F4", "Shift + Tab" - is data too.
+            if '+' in o:
+                continue
+            # A file extension - ".docx", ".accdb", ".csv" - is data as well.
+            if o.startswith('.') and ' ' not in o:
                 continue
             issues.append(f'LANG.option_{i}_untranslated')
             break

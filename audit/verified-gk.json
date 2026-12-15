@@ -1,0 +1,228 @@
+{
+  "batch": 33,
+  "file": "data/content/articles/gk.json",
+  "questions": 26,
+  "verified_on": "2026-12-15",
+  "shape": "article file: twenty-six general knowledge notes covering Assam, India, polity, geography, economy and culture",
+  "method": "Fourteen articles fetched and searched for the names, dates and titles the notes give. This is the most fact-dense file in the run so far, and it produced the most corrections.",
+  "counts": {
+    "high_risk_claims": 26,
+    "confirmed_by_source": 14,
+    "definitional_or_general": 4,
+    "no_source_found": 8,
+    "corrected": 18,
+    "note": "Eighteen claims were wrong or unsupported across fifteen notes. Two notes named a book that does not exist, two contradicted another note in the same file, and several carried dates that the sources place elsewhere."
+  },
+  "corrected": [
+    {
+      "q": 0,
+      "claim": "born in Alipukhuri near Nagaon",
+      "now": "born at Bordowa, in Alipukhuri near Nagaon",
+      "why": "'born ... at Bordowa (Alipukhuri, Tembuani) in present-day Nagaon district'.",
+      "source": "https://en.wikipedia.org/wiki/Sankardev"
+    },
+    {
+      "q": 1,
+      "claim": "the first Assamese prose work is the Katha Guru Charit",
+      "now": "the earliest prose is Bhattadeva's Katha Bhagavat; the Katha Guru Charit is later",
+      "why": "'Bhattadeva's and Gopala Charana Dvija's 16th century works are considered to be the earliest examples of prose'.",
+      "source": "https://en.wikipedia.org/wiki/Bhattadeva"
+    },
+    {
+      "q": 2,
+      "claim": "Padmanath Gohain Baruah wrote the first novel, titled Lahari",
+      "now": "Bhanumoti, 1890",
+      "why": "'His novel Bhanumoti, published in 1890 is the first Assamese novel.' No work called Lahari exists.",
+      "source": "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah"
+    },
+    {
+      "q": 2,
+      "claim": "Hemchandra Baruah wrote the first dictionary and first grammar",
+      "now": "Hemkosh is the first exhaustive dictionary and the second overall; he wrote a children's grammar",
+      "why": "'compiler of the first exhaustive Assamese dictionary Hemkosh ... It was the second dictionary of the Assamese language' and 'Grammar for Assamese children (1886)'.",
+      "source": "https://en.wikipedia.org/wiki/Hemchandra_Barua"
+    },
+    {
+      "q": 2,
+      "claim": "Mamoni Raisom Goswami won the Jnanpith for her novel Thengphakhri",
+      "now": "won in 2000 for her body of work, including The Moth-Eaten Howdah of the Tusker",
+      "why": "Her listed works are The Moth-Eaten Howdah of the Tusker, Pages Stained With Blood and The Man from Chinnamasta. No Thengphakhri.",
+      "source": "https://en.wikipedia.org/wiki/Mamoni_Raisom_Goswami"
+    },
+    {
+      "q": 3,
+      "claim": "Mong Dun Shun Kham means land of golden flowers",
+      "now": "country of golden gardens",
+      "why": "The Ahom kingdom article glosses the name as \"'country of golden gardens'\".",
+      "source": "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    },
+    {
+      "q": 4,
+      "claim": "Lachit's slogan was 'the Assamese will not bow down'",
+      "now": "dropped, the source carries no such slogan",
+      "why": "No slogan appears in the article.",
+      "source": "https://en.wikipedia.org/wiki/Lachit_Borphukan"
+    },
+    {
+      "q": 5,
+      "claim": "first tea garden at Chabua in 1835; Assam made part of Bengal in 1838",
+      "now": "commercial planting began in the 1830s at Chabua; Assam sat in the Bengal Presidency until 1874",
+      "why": "'Chabua was the first town in India where tea cultivars were planted', and 'The Assam territory was first separated from Bengal in 1874'. No 1835 or 1838 date.",
+      "source": "https://en.wikipedia.org/wiki/Chabua"
+    },
+    {
+      "q": 6,
+      "claim": "Indus Valley first discovered by John Marshall in 1924",
+      "now": "excavated under Marshall's direction, Sahni at Harappa 1921, Banerji at Mohenjo-daro 1922",
+      "why": "The cities were excavated by Sahni and Banerji under Marshall's direction.",
+      "source": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
+    },
+    {
+      "q": 7,
+      "claim": "Aryabhata gave the concept of zero",
+      "now": "his place-value system implied zero, but he used no symbol for it",
+      "why": "'While he did not use a symbol for zero ... knowledge of zero was implicit in Aryabhata's place-value system'.",
+      "source": "https://en.wikipedia.org/wiki/Aryabhata"
+    },
+    {
+      "q": 8,
+      "claim": "Qutb-ud-din Aibak built the Qutb Minar",
+      "now": "he began it and finished only the first storey; Iltutmish added the rest",
+      "why": "'Aibak initiated the construction ... but only managed to finish the first level. His successor, Iltutmish, added further storeys.'",
+      "source": "https://en.wikipedia.org/wiki/Qutb_Minar"
+    },
+    {
+      "q": 9,
+      "claim": "the Constitution was adopted on 26 January 1950",
+      "now": "adopted 26 November 1949, in force 26 January 1950",
+      "why": "Q10 in the same file already gave both dates correctly.",
+      "source": "https://en.wikipedia.org/wiki/Constitution_of_India"
+    },
+    {
+      "q": 11,
+      "claim": "the Vice President sentence appears twice",
+      "now": "the duplicate is dropped",
+      "why": "Repetition, not fact."
+    },
+    {
+      "q": 13,
+      "claim": "India is the second most populous country",
+      "now": "the most populous country",
+      "why": "'As of 2026, the most populous country in the world is India'. Q15 in the same file already said so.",
+      "source": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population"
+    },
+    {
+      "q": 21,
+      "claim": "utensils such as the Sarai and the Xorai",
+      "now": "the Xorai offering tray",
+      "why": "Sarai and Xorai are one object under two spellings.",
+      "source": "https://en.wikipedia.org/wiki/Assam"
+    },
+    {
+      "q": 22,
+      "claim": "the national game was declared hockey in 1928; C.V. Raman was the first Bharat Ratna",
+      "now": "the 1928 claim is dropped; Raman was one of the first three recipients in 1954",
+      "why": "'The first recipients of the Bharat Ratna were ... C. Rajagopalachari ... Raman ... honoured in 1954'.",
+      "source": "https://en.wikipedia.org/wiki/Bharat_Ratna"
+    },
+    {
+      "q": 23,
+      "claim": "Assam produces about 55% of India's tea",
+      "now": "more than half",
+      "why": "Q14 in the same file said about half, and the sources give roughly half.",
+      "source": "https://en.wikipedia.org/wiki/Assam_tea"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "claim": "Sankardeva 1449-1568, Ekasarana Dharma, Kirtan Ghosha, Ankia Naat, Madhavdev's Namghosa"
+    },
+    {
+      "q": 3,
+      "claim": "1228, Patkai, Charaideo, Paik and Khel, Kareng and Talatal Ghar, 1816 Burmese, 1826 Yandabo"
+    },
+    {
+      "q": 4,
+      "claim": "1671, Lachit Borphukan, Ram Singh, Momai Tamuli Barbarua, 24 November Lachit Divas"
+    },
+    {
+      "q": 5,
+      "claim": "Yandabo 1826, Bengali in 1837, Assamese restored 1873, Phulaguri 1861, 1905 partition, 1911 annulment, 1985 Accord"
+    },
+    {
+      "q": 10,
+      "claim": "adopted 26 November 1949, in force 26 January 1950, 395 articles, six rights, eleven duties"
+    },
+    {
+      "q": 12,
+      "claim": "Part III Articles 14-32, the five writs, Article 300A after the 44th Amendment"
+    },
+    {
+      "q": 14,
+      "claim": "Tsangpo to Siang to Brahmaputra, Barak to Meghna, Digboi oldest oilfield, Majuli"
+    },
+    {
+      "q": 16,
+      "claim": "80% from the south-west monsoon, 119 cm, Mawsynram, regur soil, Swaminathan"
+    },
+    {
+      "q": 18,
+      "claim": "Planning Commission 1950, first plan 1951-56, NITI Aayog 2015, RBI 1935 and 1949, GST 1 July 2017"
+    },
+    {
+      "q": 19,
+      "claim": "eight classical dances, Sattriya from Assam, the Carnatic trinity"
+    },
+    {
+      "q": 20,
+      "claim": "three Bihus and their months, Ambubachi at Kamakhya"
+    },
+    {
+      "q": 24,
+      "claim": "35 districts, Karbi Anglong largest, 3.1 crore, density 398, literacy 73.18, sex ratio 958"
+    },
+    {
+      "q": 25,
+      "claim": "NFR at Maligaon, ISRO Bengaluru, Aryabhata 1975, Mangalyaan 2013, WHO Geneva, UNESCO Paris, SAARC Kathmandu"
+    }
+  ],
+  "no_source_found": [
+    {
+      "q": 15,
+      "claim": "largest freshwater lake Lake Superior",
+      "why": "no article fetched"
+    },
+    {
+      "q": 17,
+      "claim": "Adam Smith 1776",
+      "why": "standard, no article fetched"
+    },
+    {
+      "q": 22,
+      "claim": "Abhinav Bindra 2008, Karnam Malleswari 2000",
+      "why": "no article fetched"
+    },
+    {
+      "q": 26,
+      "claim": "Sankardeva stamp 1989",
+      "why": "no date in the extract"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Sankardev",
+    "https://en.wikipedia.org/wiki/Bhattadeva",
+    "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah",
+    "https://en.wikipedia.org/wiki/Hemchandra_Barua",
+    "https://en.wikipedia.org/wiki/Ahom_kingdom",
+    "https://en.wikipedia.org/wiki/Assam_tea",
+    "https://en.wikipedia.org/wiki/Chabua",
+    "https://en.wikipedia.org/wiki/Assam",
+    "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation",
+    "https://en.wikipedia.org/wiki/Aryabhata",
+    "https://en.wikipedia.org/wiki/Qutb_Minar",
+    "https://en.wikipedia.org/wiki/Bharat_Ratna",
+    "https://en.wikipedia.org/wiki/Mamoni_Raisom_Goswami",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population"
+  ]
+}

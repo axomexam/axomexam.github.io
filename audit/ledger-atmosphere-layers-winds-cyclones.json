@@ -1,0 +1,40 @@
+{
+  "batch": 43,
+  "file": "data/content/gk/atmosphere-layers-winds-cyclones.json",
+  "questions": 30,
+  "shape": "multiple choice, four options, correct index",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/atmosphere-layers-winds-cyclones.json --check -> PASS (29 clean, 0 failing, 1 advisory)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS (A=8, B=8, C=7, D=7, longest run 2) - no rebalance needed",
+  "summary": {
+    "scanned": 30,
+    "wrong_found": 0,
+    "fixed": 0,
+    "already_correct": 30,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "question_level_fixes": 0,
+    "explanation_rewrites": 30,
+    "total_corrections": 30,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "No factual error and no shape defect. This is the first GK file of the run and it shows a different generator from the computer folder: the answer key was already spread 8/8/7/7 with a run of 2, and the options were already in Assamese. The one defect was teaching value. All 30 explanations were one-line restatements - 'The troposphere is the lowest layer of the atmosphere' - so each was rewritten in both languages with the figures and the mechanism, such as 8 km at the poles against 18 km at the equator, the horse latitudes and the roaring forties, and the 27 degree sea temperature a cyclone needs."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Atmosphere_of_Earth",
+    "https://en.wikipedia.org/wiki/Tropical_cyclone",
+    "https://en.wikipedia.org/wiki/Trade_winds",
+    "https://en.wikipedia.org/wiki/Troposphere",
+    "https://en.wikipedia.org/wiki/Westerlies"
+  ],
+  "factual_fixes": [],
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "verification": {
+    "file": "audit/verified-atmosphere-layers-winds-cyclones.json",
+    "high_risk": 30,
+    "confirmed_by_source": 12,
+    "corrected": 0
+  }
+}

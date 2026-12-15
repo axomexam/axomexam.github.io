@@ -1,0 +1,122 @@
+{
+  "batch": 32,
+  "file": "data/content/articles/english.json",
+  "questions": 20,
+  "verified_on": "2026-12-15",
+  "shape": "article file: twenty grammar notes, each with a body in both languages and a summary",
+  "method": "Three grammar articles fetched (Sentence clause structure, English relative clauses, Conjunction) and checked against the rules the notes teach.",
+  "counts": {
+    "high_risk_claims": 20,
+    "confirmed_by_source": 12,
+    "definitional_or_general": 5,
+    "no_source_found": 3,
+    "corrected": 4,
+    "note": "Four notes taught a rule wrongly. The note on relative pronouns reversed its own example, the note on sentence types used a two-clause sentence as its simple example, the note on correlatives claimed neither...nor always takes a singular verb, and the one-word substitution list gave illiterate twice."
+  },
+  "corrected": [
+    {
+      "q": 9,
+      "claim": "neither...nor always takes a singular verb",
+      "now": "the verb follows the nearer subject; the documented pair examples are kept",
+      "why": "The claim contradicts the standard rule and the note itself said either...or follows the nearer subject. The article gives 'She's either a singer or an actress' and 'Neither the caller's name nor the number was visible'.",
+      "source": "https://en.wikipedia.org/wiki/Conjunction_(grammar)"
+    },
+    {
+      "q": 13,
+      "claim": "illiterate listed twice, as 'cannot read or write' and 'unable to read or write at all'",
+      "now": "the duplicate is dropped",
+      "why": "One word substitution means one entry per phrase; the second added nothing.",
+      "source": "https://en.wikipedia.org/wiki/Sentence_clause_structure"
+    },
+    {
+      "q": 15,
+      "claim": "'This is the man whom I know' is wrong, should be 'This is the man I know'",
+      "now": "'This is the man who I know' is wrong, should be 'whom I know'",
+      "why": "'The officer nabbed the thief whom I saw' - the relative pronoun is the object of the clause verb, so whom is required.",
+      "source": "https://en.wikipedia.org/wiki/English_relative_clauses"
+    },
+    {
+      "q": 16,
+      "claim": "simple sentence example 'He worked hard and passed'",
+      "now": "'He worked hard to pass'",
+      "why": "'A simple sentence consists of only one clause'; the old example joins two clauses with and, which makes it compound.",
+      "source": "https://en.wikipedia.org/wiki/Sentence_clause_structure"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "claim": "twelve tenses, since/for with perfect tenses"
+    },
+    {
+      "q": 1,
+      "claim": "at a point of time, in months, on days; fixed prepositions"
+    },
+    {
+      "q": 2,
+      "claim": "a university, an hour, a European, an honest man by sound"
+    },
+    {
+      "q": 3,
+      "claim": "eight parts of speech; the same word can change class"
+    },
+    {
+      "q": 4,
+      "claim": "five noun types; subjective, objective, possessive pronouns"
+    },
+    {
+      "q": 5,
+      "claim": "comparative with than, superlative with the"
+    },
+    {
+      "q": 6,
+      "claim": "each/every take singular; a number of takes plural"
+    },
+    {
+      "q": 7,
+      "claim": "passive patterns is/am/are + V3, has been + V3"
+    },
+    {
+      "q": 8,
+      "claim": "backshift of tense, universal truths unchanged"
+    },
+    {
+      "q": 10,
+      "claim": "opposite sign tag, aren't I, shall we, will you"
+    },
+    {
+      "q": 11,
+      "claim": "three degrees and the any other / most other transformations"
+    },
+    {
+      "q": 12,
+      "claim": "sixteen idioms with correct meanings"
+    },
+    {
+      "q": 14,
+      "claim": "synonym and antonym sets, invent against discover"
+    }
+  ],
+  "no_source_found": [
+    {
+      "q": 17,
+      "claim": "punctuation marks and the misspelt word list",
+      "why": "standard usage, no single article"
+    },
+    {
+      "q": 18,
+      "claim": "reading comprehension strategy",
+      "why": "advice, not fact"
+    },
+    {
+      "q": 19,
+      "claim": "letter and essay format",
+      "why": "convention, no single article"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Sentence_clause_structure",
+    "https://en.wikipedia.org/wiki/English_relative_clauses",
+    "https://en.wikipedia.org/wiki/Conjunction_(grammar)"
+  ]
+}

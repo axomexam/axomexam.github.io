@@ -1,0 +1,61 @@
+{
+  "batch": 47,
+  "file": "data/content/gk/danava-dynasty.json",
+  "questions": 18,
+  "verified_on": "2026-12-15",
+  "shape": "multiple-choice bank in the question_en/answer_en shape: 18 questions on the legendary Danava line of Pragjyotisha",
+  "method": "All 18 questions were read with their answer and checked against the Bhauma dynasty and Kalika Purana articles.",
+  "counts": {
+    "high_risk_claims": 18,
+    "confirmed_by_source": 7,
+    "definitional_or_general": 11,
+    "corrected": 0,
+    "note": "No factual error in this file, unlike its neighbour bhauma-asura-dynasty. The five king list, the Ghataka succession and the Sakta setting all match the sources. The work here was structural: eight answer fields carried an alias and fifteen explanations were thin."
+  },
+  "defects_found": [
+    {
+      "kind": "STRUCT",
+      "questions": 8,
+      "detail": "answer_en and answer_as carried an alias the options do not have, for example 'Mahiranga (a Danava)' against the option 'Mahiranga', and 'Ghatakasura (Ghatak), the last Danava king' against 'Ghatakasura'.",
+      "fix": "All answer fields now repeat the keyed option exactly, and the alias stays in the explanation."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 15,
+      "detail": "Five English and eleven Assamese explanations restated the answer, and six English ones were under the threshold.",
+      "fix": "All 18 rewritten in both languages, for example the succession note now names the full order Mahiranga, Hataka, Sambar, Ratna and Ghatak, and the Varman note says that line is the one attested by inscriptions and copper-plate grants."
+    }
+  ],
+  "integrity": "18 questions, 4 options each, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 0,
+      "claim": "the Danava line is the first legendary dynasty of Pragjyotisha, before the Bhauma line",
+      "source": "https://en.wikipedia.org/wiki/Bhauma_dynasty"
+    },
+    {
+      "q": 4,
+      "claim": "the Danava kings are Mahiranga, Hataka, Sambar, Ratna and Ghatak",
+      "source": "https://en.wikipedia.org/wiki/Bhauma_dynasty"
+    },
+    {
+      "q": 5,
+      "claim": "Naraka removed Ghataka, the last of the Danava dynasty",
+      "source": "https://en.wikipedia.org/wiki/Bhauma_dynasty"
+    },
+    {
+      "q": 6,
+      "claim": "the Kalika Purana carries the Danava and Naraka legends",
+      "source": "https://en.wikipedia.org/wiki/Kalika_Purana"
+    },
+    {
+      "q": 7,
+      "claim": "no tenable evidence supports these rulers",
+      "source": "https://en.wikipedia.org/wiki/Bhauma_dynasty"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Bhauma_dynasty",
+    "https://en.wikipedia.org/wiki/Kalika_Purana"
+  ]
+}

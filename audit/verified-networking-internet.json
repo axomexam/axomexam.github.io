@@ -1,0 +1,91 @@
+{
+  "batch": 41,
+  "file": "data/content/computer/networking-internet.json",
+  "questions": 92,
+  "verified_on": "2026-12-15",
+  "shape": "multiple-choice bank: networks, protocols, email, web, mobile networks, cloud and Indian digital payments",
+  "method": "All 92 questions were read with their answer. The protocol ports, address sizes and acronym expansions were checked against their articles.",
+  "counts": {
+    "high_risk_claims": 92,
+    "confirmed_by_source": 14,
+    "definitional_or_general": 78,
+    "corrected": 1,
+    "note": "One question text was corrupted and repaired. No answer was wrong. The file also carried the same shape defects as the rest of the computer folder."
+  },
+  "corrected": [
+    {
+      "q": 84,
+      "claim": "the English question read 'What is the full form of HTTPs port 443 used for?', which asks nothing",
+      "now": "Which port does HTTPS use by default?",
+      "why": "The Assamese question was already correct and the answer 443 was already correct; only the English stem was mangled.",
+      "source": "https://en.wikipedia.org/wiki/HTTPS"
+    }
+  ],
+  "defects_found": [
+    {
+      "kind": "LANG",
+      "questions": 74,
+      "options": 294,
+      "detail": "Network acronyms, protocol names, browser and brand names, and the wrong full forms used as distractors all sat in the Assamese field in English.",
+      "fix": "Transliterated with the English kept in brackets, for example লেন (LAN), ৱৰ্ল্ড ৱাইড ৱেব (World Wide Web), টিম বাৰ্ণাৰ্ছ-লী (Tim Berners-Lee), গুগল (Google)."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 17,
+      "detail": "Nine English and sixteen Assamese explanations were too thin or restated the answer.",
+      "fix": "Extended in both languages with the neighbouring fact: HTTP 80 against HTTPS 443, UPI against IMPS and RTGS, .ac.in against .edu.in and .gov.in, F5 against Shift + F5 equivalents in the browser section."
+    },
+    {
+      "kind": "R16",
+      "questions": 69,
+      "detail": "A held 91 of 92 answers with a run of 64.",
+      "fix": "Rebalanced to 23 per option with the longest run at 1."
+    }
+  ],
+  "integrity_after_rebalance": "Option sets unchanged, answer text unchanged, question text and explanations unchanged apart from the Q84 repair, 92 questions, nothing removed.",
+  "confirmed": [
+    {
+      "q": 14,
+      "claim": "IPv4 addresses are 32 bits",
+      "source": "https://en.wikipedia.org/wiki/IPv4"
+    },
+    {
+      "q": 15,
+      "claim": "IPv6 addresses are 128 bits",
+      "source": "https://en.wikipedia.org/wiki/IPv6"
+    },
+    {
+      "q": 84,
+      "claim": "HTTPS uses port 443, HTTP uses port 80",
+      "source": "https://en.wikipedia.org/wiki/HTTPS"
+    },
+    {
+      "q": 65,
+      "claim": "UPI is the Unified Payments Interface, run by NPCI",
+      "source": "https://en.wikipedia.org/wiki/Unified_Payments_Interface"
+    },
+    {
+      "q": 46,
+      "claim": "Wi-Fi stands for Wireless Fidelity",
+      "source": "https://en.wikipedia.org/wiki/Wi-Fi"
+    },
+    {
+      "q": 28,
+      "claim": "Tim Berners-Lee invented the World Wide Web",
+      "source": "https://en.wikipedia.org/wiki/Tim_Berners-Lee"
+    },
+    {
+      "q": 85,
+      "claim": "FTP uses port 21",
+      "source": "https://en.wikipedia.org/wiki/HTTPS"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/IPv4",
+    "https://en.wikipedia.org/wiki/IPv6",
+    "https://en.wikipedia.org/wiki/HTTPS",
+    "https://en.wikipedia.org/wiki/Unified_Payments_Interface",
+    "https://en.wikipedia.org/wiki/Wi-Fi",
+    "https://en.wikipedia.org/wiki/Tim_Berners-Lee"
+  ]
+}

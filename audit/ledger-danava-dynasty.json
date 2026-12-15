@@ -1,0 +1,37 @@
+{
+  "batch": 47,
+  "file": "data/content/gk/danava-dynasty.json",
+  "questions": 18,
+  "shape": "multiple choice, four options, integer key",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/danava-dynasty.json --check -> PASS (18/18 clean)",
+  "answer_positions": "python3 audit/answer_positions.py -> REPORT ONLY (fewer than 20 questions). Spread before and after: A=6 (33%), B=10 (56%), C=1 (6%), D=1 (6%), run 2. No rebalance applied because R16 exempts banks under 20 questions, but the B skew is recorded here for review.",
+  "summary": {
+    "scanned": 18,
+    "wrong_found": 8,
+    "fixed": 8,
+    "already_correct": 10,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 8,
+    "question_level_fixes": 0,
+    "explanation_rewrites": 18,
+    "total_corrections": 26,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "No factual error here, which is the opposite of its neighbour bhauma-asura-dynasty: the five king list, the Ghataka succession and the Sakta setting all match the sources. The defects were structural. Eight answer fields carried an alias the option does not have, so the answer statement and the option read differently. Fifteen explanations restated the answer. All 18 explanations were rewritten in both languages and every answer field now matches its keyed option."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bhauma_dynasty",
+    "https://en.wikipedia.org/wiki/Kalika_Purana"
+  ],
+  "factual_fixes": [],
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "verification": {
+    "file": "audit/verified-danava-dynasty.json",
+    "high_risk": 18,
+    "confirmed_by_source": 7,
+    "corrected": 0
+  }
+}

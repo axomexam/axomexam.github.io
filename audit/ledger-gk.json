@@ -1,0 +1,131 @@
+{
+  "batch": 33,
+  "file": "data/content/articles/gk.json",
+  "questions": 26,
+  "shape": "article, questions hold q/a/explanation only, no options and no correct index",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/articles/gk.json --check -> PASS (26/26 clean, 0 advisory)",
+  "answer_positions": "python3 audit/answer_positions.py -> NOT APPLICABLE (no multiple-choice index in this file)",
+  "summary": {
+    "scanned": 26,
+    "wrong_found": 18,
+    "fixed": 18,
+    "already_correct": 8,
+    "removed": 0,
+    "factual_wrong": 18,
+    "structural_fixes": 0,
+    "question_level_fixes": 0,
+    "explanation_rewrites": 0,
+    "total_corrections": 18,
+    "note": "Eighteen claims were wrong across fifteen notes, the highest count of the run. Two notes named books that do not exist: Padmanath Gohain Baruah's first novel is Bhanumoti, not Lahari, and Indira Goswami's Jnanpith was not for a novel called Thengphakhri. Two notes contradicted another note in the same file: Q9 put the Constitution's adoption on 26 January 1950 when Q10 has both dates right, and Q13 called India the second most populous country when Q15 already said first. Aryabhata was credited with the concept of zero when he used no symbol for it, Aibak was credited with building the Qutb Minar when he finished one storey, and the Indus Valley discovery was credited to Marshall alone. Three claims had no source at all and were dropped or reworded: Lachit's slogan, the 1928 hockey declaration and the 1835 Chabua date."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sankardev",
+    "https://en.wikipedia.org/wiki/Bhattadeva",
+    "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah",
+    "https://en.wikipedia.org/wiki/Hemchandra_Barua",
+    "https://en.wikipedia.org/wiki/Ahom_kingdom",
+    "https://en.wikipedia.org/wiki/Assam_tea",
+    "https://en.wikipedia.org/wiki/Chabua",
+    "https://en.wikipedia.org/wiki/Assam",
+    "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation",
+    "https://en.wikipedia.org/wiki/Aryabhata",
+    "https://en.wikipedia.org/wiki/Qutb_Minar",
+    "https://en.wikipedia.org/wiki/Bharat_Ratna",
+    "https://en.wikipedia.org/wiki/Mamoni_Raisom_Goswami",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population"
+  ],
+  "factual_fixes": [
+    {
+      "q": 0,
+      "was": "Alipukhuri",
+      "now": "Bordowa, in Alipukhuri"
+    },
+    {
+      "q": 1,
+      "was": "Katha Guru Charit first prose",
+      "now": "Bhattadeva's Katha Bhagavat"
+    },
+    {
+      "q": 2,
+      "was": "novel Lahari",
+      "now": "Bhanumoti 1890"
+    },
+    {
+      "q": 2,
+      "was": "first dictionary and first grammar",
+      "now": "first exhaustive dictionary, second overall"
+    },
+    {
+      "q": 2,
+      "was": "Jnanpith for Thengphakhri",
+      "now": "for her body of work, 2000"
+    },
+    {
+      "q": 3,
+      "was": "golden flowers",
+      "now": "golden gardens"
+    },
+    {
+      "q": 4,
+      "was": "Lachit slogan",
+      "now": "dropped"
+    },
+    {
+      "q": 5,
+      "was": "1835 Chabua, 1838 Bengal",
+      "now": "1830s Chabua, Bengal Presidency until 1874"
+    },
+    {
+      "q": 6,
+      "was": "Marshall 1924",
+      "now": "Sahni 1921, Banerji 1922, Marshall directed"
+    },
+    {
+      "q": 7,
+      "was": "gave the concept of zero",
+      "now": "implied zero, no symbol"
+    },
+    {
+      "q": 8,
+      "was": "Aibak built the Qutb Minar",
+      "now": "began it, Iltutmish finished it"
+    },
+    {
+      "q": 9,
+      "was": "adopted 26 January 1950",
+      "now": "adopted 26 November 1949"
+    },
+    {
+      "q": 11,
+      "was": "duplicate Vice President sentence",
+      "now": "dropped"
+    },
+    {
+      "q": 13,
+      "was": "second most populous",
+      "now": "most populous"
+    },
+    {
+      "q": 21,
+      "was": "Sarai and Xorai",
+      "now": "the Xorai"
+    },
+    {
+      "q": 22,
+      "was": "hockey 1928, Raman first Bharat Ratna",
+      "now": "dropped, one of the first three in 1954"
+    },
+    {
+      "q": 23,
+      "was": "55 percent of tea",
+      "now": "more than half"
+    }
+  ],
+  "verification": {
+    "file": "audit/verified-gk.json",
+    "high_risk": 26,
+    "confirmed_by_source": 14,
+    "corrected": 18
+  }
+}

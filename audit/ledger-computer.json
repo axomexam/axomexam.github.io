@@ -1,0 +1,65 @@
+{
+  "batch": 31,
+  "file": "data/content/articles/computer.json",
+  "questions": 16,
+  "shape": "article, questions hold q/a/explanation only, no options and no correct index",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/articles/computer.json --check -> PASS (16/16 clean, 0 advisory)",
+  "answer_positions": "python3 audit/answer_positions.py -> NOT APPLICABLE (no multiple-choice index in this file)",
+  "summary": {
+    "scanned": 16,
+    "wrong_found": 5,
+    "fixed": 5,
+    "already_correct": 11,
+    "removed": 0,
+    "factual_wrong": 5,
+    "structural_fixes": 0,
+    "question_level_fixes": 0,
+    "explanation_rewrites": 0,
+    "total_corrections": 5,
+    "note": "This is the first article file in the run, so the gate and the position checker were extended first: the gate now reads the answer body from q.a for files without options, and the position checker reports NOT APPLICABLE instead of failing. Five claims were wrong. The abacus was dated to China around 3000 BC when the Sumerian abacus is older and the Chinese written record is 2nd century BC. OCR was expanded wrongly. The VIRUS expansion was presented as an official full form when it is a backronym. One printer claim was overstated. The Creeper entry gained the year and author the source gives. The sixteen summaries already met the length and tautology rules and were left alone."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Abacus",
+    "https://en.wikipedia.org/wiki/Computer_virus",
+    "https://en.wikipedia.org/wiki/Optical_character_recognition",
+    "https://en.wikipedia.org/wiki/Printer_(computing)"
+  ],
+  "factual_fixes": [
+    {
+      "q": 1,
+      "was": "Abacus invented in China around 3000 BC",
+      "now": "Sumerian 2700-2300 BC, Chinese record 2nd century BC"
+    },
+    {
+      "q": 2,
+      "was": "OCR = Optical Character Reader",
+      "now": "OCR = Optical Character Recognition"
+    },
+    {
+      "q": 3,
+      "was": "most commonly used printer today",
+      "now": "standard choice in offices"
+    },
+    {
+      "q": 12,
+      "was": "Creeper unnamed",
+      "now": "Creeper, Bob Thomas, BBN, 1971, ARPANET"
+    },
+    {
+      "q": 14,
+      "was": "VIRUS in full is ...",
+      "now": "no official full form, the phrase is a backronym"
+    }
+  ],
+  "tooling": {
+    "audit_file.py": "reads q.a for files without options; MCQ-only checks still skipped for articles",
+    "answer_positions.py": "reports NOT APPLICABLE when a file has no correct index"
+  },
+  "verification": {
+    "file": "audit/verified-computer.json",
+    "high_risk": 16,
+    "confirmed_by_source": 11,
+    "corrected": 5
+  }
+}

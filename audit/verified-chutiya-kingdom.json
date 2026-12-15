@@ -1,0 +1,138 @@
+{
+  "batch": 48,
+  "file": "data/content/gk/chutiya-kingdom.json",
+  "questions": 40,
+  "verified_on": "2026-12-15",
+  "shape": "flat multiple-choice bank: question_en/as, options_en/as, correct index, explanation_en/as",
+  "method": "All 40 questions were read with their answer and checked against the Chutia kingdom, Suhungmung and Sadiya articles.",
+  "counts": {
+    "high_risk_claims": 40,
+    "confirmed_by_source": 12,
+    "definitional_or_general": 28,
+    "corrected": 14,
+    "note": "The worst file so far. Five factual defects plus a cluster of nine questions built on names from manuscripts the sources call spurious."
+  },
+  "corrected": [
+    {
+      "q": 2,
+      "claim": "the last king was Nitipal",
+      "now": "the last king attested by inscriptions is Dhirnarayan; Nitipal is a late manuscript name",
+      "why": "The Chutia kingdom article says the extant Buranjis do not mention Nitipal at all and record instead that the king and his son were killed, while the last historically known king is Dhirnarayan.",
+      "source": "https://en.wikipedia.org/wiki/Chutia_kingdom"
+    },
+    {
+      "q": 19,
+      "claim": "the stem named Nitipal as the last king",
+      "now": "the stem names no king",
+      "why": "Same reason: the name is not in the Buranjis.",
+      "source": "https://en.wikipedia.org/wiki/Chutia_kingdom"
+    },
+    {
+      "q": 20,
+      "claim": "Nitipal was the king in 1523",
+      "now": "Dhirnarayan was the king in 1523",
+      "why": "The article places Dhirnarayan at Dikhowmukh in 1513 and at the end of the war in 1523.",
+      "source": "https://en.wikipedia.org/wiki/Chutia_kingdom"
+    },
+    {
+      "q": 31,
+      "claim": "the year 1536 is associated with the Kachari conquest",
+      "now": "the year 1526 is associated with it",
+      "why": "The Suhungmung article dates the march against the Kachari kingdom to 1526, when Khunkhara fled to Dimapur and Detsung was installed.",
+      "source": "https://en.wikipedia.org/wiki/Suhungmung"
+    },
+    {
+      "q": 22,
+      "claim": "Kechai-khati was primarily a deity of war",
+      "now": "she is described as a powerful tribal deity, or a form of Tara adopted for tribal worship",
+      "why": "The article describes the deity as the non-brahmanised Dikkaravasini or Kechai-khati, either a powerful tribal deity or a form of the Buddhist Tara. Nothing makes her a war goddess.",
+      "source": "https://en.wikipedia.org/wiki/Chutia_kingdom"
+    },
+    {
+      "q": 6,
+      "claim": "the Chutiyas claimed descent from Bhima",
+      "now": "the Chutiyas are held to be a grouping of Bodo-Kachari cognate groups",
+      "why": "The article contains no Pandava descent claim for the Chutiyas; it does say they were a grouping of Bodo-Kachari cognate groups. The Pandava descent belongs to other royal families.",
+      "source": "https://en.wikipedia.org/wiki/Chutia_kingdom"
+    },
+    {
+      "q": 9,
+      "claim": "the Chutiyas claimed descent through Ghatotkacha",
+      "now": "the origin accounts are legendary and disagree with each other",
+      "why": "The article says the manuscript accounts do not agree and are legendary, naming the Birpal and Asambhinna legends.",
+      "source": "https://en.wikipedia.org/wiki/Chutia_kingdom"
+    },
+    {
+      "q": 28,
+      "claim": "the traditional descent claim was from Bhima through Ghatotkacha",
+      "now": "the Chutiya state stood around Sadiya before the Ahoms arrived in 1228",
+      "why": "Same as Q6 and Q9: the descent claim is not in the sources, and the dated origin is.",
+      "source": "https://en.wikipedia.org/wiki/Chutia_kingdom"
+    },
+    {
+      "q": 11,
+      "claim": "the Chutiyas were especially known for wet-rice Sali cultivation",
+      "now": "they are believed to have been settled cultivators",
+      "why": "The article says the agricultural system is not exactly known but that they are believed to have been settled cultivators, and that wet rice cultivation came with Ahom resettlement.",
+      "source": "https://en.wikipedia.org/wiki/Chutia_kingdom"
+    }
+  ],
+  "defects_found": [
+    {
+      "kind": "FACT",
+      "questions": 9,
+      "detail": "Wrong last king and a wrong name cluster, 1536 instead of 1526, a war goddess that is not one, and three questions on a Pandava descent the sources do not support.",
+      "fix": "Each replaced with the sourced claim."
+    },
+    {
+      "kind": "QUESTION",
+      "questions": 5,
+      "detail": "Questions resting on the late Vamsavali names were reframed with 'according to tradition' so the answer is true of the tradition, and the 1523 question was de-circularised.",
+      "fix": "Stems rewritten; the spurious-name question now asks what the late manuscripts say, which is a true question about a text."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 40,
+      "detail": "All forty explanations were one-line restatements of the answer, and all forty Assamese answer fields differed from the option text.",
+      "fix": "All 40 rewritten in both languages; answer fields now repeat the keyed option."
+    }
+  ],
+  "integrity": "40 questions, 4 options each, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 1,
+      "claim": "the Chutiya capital was Sadiya, also called Sadhyapuri",
+      "source": "https://en.wikipedia.org/wiki/Chutia_kingdom"
+    },
+    {
+      "q": 3,
+      "claim": "Chutiya rule ended in 1523-24",
+      "source": "https://en.wikipedia.org/wiki/Chutia_kingdom"
+    },
+    {
+      "q": 4,
+      "claim": "Suhungmung annexed Habung in 1512 and the rest in 1523-24",
+      "source": "https://en.wikipedia.org/wiki/Suhungmung"
+    },
+    {
+      "q": 12,
+      "claim": "Chutiya artisans included blacksmiths and iron workers",
+      "source": "https://en.wikipedia.org/wiki/Chutia_kingdom"
+    },
+    {
+      "q": 17,
+      "claim": "the Dikhow marked the frontier, with the 1513 stockade at Dikhowmukh",
+      "source": "https://en.wikipedia.org/wiki/Chutia_kingdom"
+    },
+    {
+      "q": 31,
+      "claim": "the Kachari campaign was in 1526",
+      "source": "https://en.wikipedia.org/wiki/Suhungmung"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Chutia_kingdom",
+    "https://en.wikipedia.org/wiki/Suhungmung",
+    "https://en.wikipedia.org/wiki/Sadiya"
+  ]
+}

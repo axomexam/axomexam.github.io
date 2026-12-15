@@ -1,0 +1,48 @@
+{
+  "batch": 42,
+  "file": "data/content/computer/software-os.json",
+  "questions": 70,
+  "shape": "multiple choice, four options, correct index",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/computer/software-os.json --check -> PASS (70/70 clean)",
+  "answer_positions": "python3 audit/answer_positions.py --rebalance -> PASS (A=18, B=17, C=17, D=18, longest run 1; was A=70)",
+  "summary": {
+    "scanned": 70,
+    "wrong_found": 1,
+    "fixed": 1,
+    "already_correct": 69,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "question_level_fixes": 1,
+    "explanation_rewrites": 9,
+    "total_corrections": 232,
+    "language_fixes": 220,
+    "rebalanced": 52,
+    "note": "One repair and no wrong answer key. Q33 asked for 'software that is free to use but with limited features' and keyed freeware, while its own answer statement described shareware; the stem could honestly be answered either way. The stem now asks for software that is free of cost but whose source code is not shared, so freeware is the only answer and the explanation contrasts it with open source. The rest was shape: 220 options across 55 questions were English in the Assamese field, 9 explanations were too thin, and all 70 answers sat at A. The answer key is now 18/17/17/18."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Freeware",
+    "https://en.wikipedia.org/wiki/Shareware",
+    "https://en.wikipedia.org/wiki/Kernel_(operating_system)",
+    "https://en.wikipedia.org/wiki/Ubuntu",
+    "https://en.wikipedia.org/wiki/Android_(operating_system)"
+  ],
+  "factual_fixes": [],
+  "question_fixes": [
+    {
+      "q": 33,
+      "was": "Software that is free to use but with limited features is called ___",
+      "now": "Software that is free of cost to use but whose source code is not shared is called ___",
+      "also": "answer statement and explanation rewritten to describe freeware"
+    }
+  ],
+  "language_fixes": 220,
+  "rebalanced": 52,
+  "verification": {
+    "file": "audit/verified-software-os.json",
+    "high_risk": 70,
+    "confirmed_by_source": 10,
+    "corrected": 1
+  }
+}
