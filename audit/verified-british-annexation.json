@@ -1,0 +1,93 @@
+{
+  "batch": 56,
+  "file": "data/content/gk/british-annexation.json",
+  "questions": 50,
+  "verified_on": "2026-12-15",
+  "shape": "named-key shape: question_en/as, answer_en/as, options as a list of {en, as}, integer correct, explanation{en,as}",
+  "method": "All 50 questions were read with their answer and checked against the Treaty of Yandabo and Assam Province articles, plus the Maniram Dewan article for David Scott's designation.",
+  "counts": {
+    "high_risk_claims": 50,
+    "confirmed_by_source": 20,
+    "definitional_or_general": 30,
+    "corrected": 2,
+    "note": "A well built file: half of it is deliberately written as trap questions, and the traps are correctly labelled."
+  },
+  "corrected": [
+    {
+      "q": 13,
+      "claim": "David Scott's later title was Commissioner",
+      "now": "he was Agent to the Governor-General",
+      "why": "The sources describe Scott as the Agent to the Governor-General for Assam and the north-east frontier. The first Commissioner-level officer in Assam came in 1874.",
+      "source": "https://en.wikipedia.org/wiki/Maniram_Dewan"
+    },
+    {
+      "q": 15,
+      "claim": "Upper Assam came under British administration later than Lower Assam, after 1828",
+      "now": "Upper Assam came under direct administration in 1838",
+      "why": "Two options were true at once: later than 1828, and after 1838. The question now names the specific year so only one option holds.",
+      "source": "https://en.wikipedia.org/wiki/Assam_Province"
+    }
+  ],
+  "defects_found": [
+    {
+      "kind": "FACT",
+      "questions": 2,
+      "detail": "One title attached to the wrong officer, and one question with two correct answers because two of its options were both true.",
+      "fix": "The title now matches the sources; the ambiguous question was narrowed to a single year."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 50,
+      "detail": "Forty-six English and thirty-two Assamese explanations were under the threshold, twenty-eight English ones restated the answer.",
+      "fix": "All 50 rewritten in both languages, with the trap questions explaining what the trap is."
+    }
+  ],
+  "integrity": "50 questions, 4 options each, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 0,
+      "claim": "the First Anglo-Burmese War ran 1824 to 1826",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 2,
+      "claim": "the treaty was signed on 24 February 1826",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 6,
+      "claim": "the indemnity was one million pounds, about one crore rupees",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 8,
+      "claim": "Burma ceded Assam, Manipur, Arakan and Tenasserim",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 9,
+      "claim": "Burma ceased interfering in Cachar and the Jaintia hills",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 10,
+      "claim": "Burma had to receive a British Resident at Ava",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 21,
+      "claim": "Assam was severed from Bengal on 6 February 1874",
+      "source": "https://en.wikipedia.org/wiki/Assam_Province"
+    },
+    {
+      "q": 22,
+      "claim": "Shillong became the capital in September 1874",
+      "source": "https://en.wikipedia.org/wiki/Assam_Province"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Treaty_of_Yandabo",
+    "https://en.wikipedia.org/wiki/Assam_Province",
+    "https://en.wikipedia.org/wiki/Maniram_Dewan"
+  ]
+}
