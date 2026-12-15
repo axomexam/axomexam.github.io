@@ -1,0 +1,147 @@
+"""Answer-position balance check (rule R16).
+
+A bank whose correct answer sits at the same index for most questions can be
+gamed without knowing the subject. This reports how the stored `correct` index
+is spread over A/B/C/D and, with --rebalance, moves the options of a file so the
+answers are spread again. Rebalancing permutes the options of a question and
+rewrites `correct` to the new position of the same option text, so no question,
+answer or explanation changes.
+
+    python3 audit/answer_positions.py <file.json> [more.json ...]      # report
+    python3 audit/answer_positions.py <file.json> --rebalance          # apply
+    python3 audit/answer_positions.py <file.json> --rebalance --dry-run
+
+Verdict: a file with 20 or more questions passes when no single index holds more
+than 40% of the answers, every index holds at least 10%, and no index repeats
+more than 5 times in a row. Smaller files are only reported.
+"""
+
+import argparse
+import hashlib
+import json
+import sys
+
+LETTERS = 'ABCD'
+MIN_QUESTIONS = 20
+MAX_SHARE = 0.40
+MIN_SHARE = 0.10
+MAX_RUN = 5
+
+
+def option_texts(q):
+    o = q['options']
+    if isinstance(o, dict):
+        return list(zip(o['en'], o['as']))
+    out = []
+    for x in o:
+        out.append((x['en'], x['as']) if isinstance(x, dict) else (x, x))
+    return out
+
+
+def set_option_texts(q, pairs):
+    o = q['options']
+    if isinstance(o, dict):
+        q['options'] = {'en': [p[0] for p in pairs], 'as': [p[1] for p in pairs]}
+    else:
+        q['options'] = [{'en': p[0], 'as': p[1]} for p in pairs]
+
+
+def longest_run(idxs):
+    best = cur = 1
+    for a, b in zip(idxs, idxs[1:]):
+        cur = cur + 1 if a == b else 1
+        best = max(best, cur)
+    return best if idxs else 0
+
+
+def report(path, doc):
+    qs = doc['questions']
+    idxs = [q['correct'] for q in qs]
+    n = len(idxs)
+    counts = {i: idxs.count(i) for i in range(len(LETTERS))}
+    run = longest_run(idxs)
+    shares = {i: counts[i] / n for i in range(len(LETTERS))} if n else {}
+    print(f'{path}')
+    print(f'  questions : {n}')
+    print('  spread    : ' + '  '.join(
+        f'{LETTERS[i]}={counts[i]} ({shares[i] * 100:.0f}%)' for i in range(len(LETTERS))))
+    print(f'  longest run of one index : {run}')
+    if n < MIN_QUESTIONS:
+        print('  verdict   : REPORT ONLY (fewer than %d questions)' % MIN_QUESTIONS)
+        return True
+    problems = []
+    for i in range(len(LETTERS)):
+        if shares[i] > MAX_SHARE:
+            problems.append(f'{LETTERS[i]} holds {shares[i] * 100:.0f}% of the answers')
+        if shares[i] < MIN_SHARE:
+            problems.append(f'{LETTERS[i]} holds only {shares[i] * 100:.0f}%')
+    if run > MAX_RUN:
+        problems.append(f'{run} answers in a row at one index')
+    if problems:
+        print('  verdict   : FAIL')
+        for p in problems:
+            print(f'    - {p}')
+        return False
+    print('  verdict   : PASS')
+    return True
+
+
+def rebalance(doc, seed_extra=''):
+    """Move each question's correct option to a target index, spread round-robin.
+
+    The target order is derived from a hash of the question text so the same file
+    always rebalances the same way, and the first question does not always start
+    at A.
+    """
+    qs = doc['questions']
+    n = len(qs)
+    if n < len(LETTERS):
+        return 0
+    order = list(range(len(LETTERS))) * (n // len(LETTERS) + 1)
+    start = int(hashlib.sha256((seed_extra + qs[0]['q']['en']).encode()).hexdigest(), 16) % len(LETTERS)
+    order = order[start:] + order[:start]
+    moved = 0
+    for q, target in zip(qs, order):
+        pairs = option_texts(q)
+        cur = q['correct']
+        if cur == target or target >= len(pairs):
+            continue
+        pairs[cur], pairs[target] = pairs[target], pairs[cur]
+        set_option_texts(q, pairs)
+        q['correct'] = target
+        moved += 1
+    return moved
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('files', nargs='+')
+    ap.add_argument('--rebalance', action='store_true')
+    ap.add_argument('--dry-run', action='store_true')
+    args = ap.parse_args()
+
+    ok = True
+    for path in args.files:
+        doc = json.load(open(path, encoding='utf8'))
+        if args.rebalance:
+            before = [q['correct'] for q in doc['questions']]
+            moved = rebalance(doc, seed_extra=path)
+            after = [q['correct'] for q in doc['questions']]
+            print(f'{path}: {moved} questions moved')
+            if not args.dry_run:
+                sys.path.insert(0, 'audit')
+                from write_json import write
+                write(path, doc)
+                print('  written')
+            else:
+                print('  dry run, nothing written')
+            del before, after
+        ok = report(path, doc) and ok
+    print()
+    print('RESULT:', 'PASS - answers are spread across A, B, C and D.' if ok
+          else 'FAIL - rebalance this file before closing the batch.')
+    return 0 if ok else 1
+
+
+if __name__ == '__main__':
+    sys.exit(main())

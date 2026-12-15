@@ -1,0 +1,158 @@
+{
+  "batch": 25,
+  "file": "data/content/gk/assam-power-energy-sector.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "method": "Three articles fetched (Kopili Hydro Electric Project, Subansiri Lower Dam, Bongaigaon Thermal Power Station) and searched for capacities, locations and the operator.",
+  "counts": {
+    "high_risk_answers": 35,
+    "confirmed_by_source": 12,
+    "definitional_or_general": 14,
+    "no_source_found": 9,
+    "corrected": 4,
+    "note": "Four questions were wrong. The Kopili capacity was understated by half, Khandong was attributed to Meghalaya when it is part of the Kopili project itself, the Subansiri dam was placed inside Assam, and two questions rested on plants no source describes."
+  },
+  "corrected": [
+    {
+      "q": 0,
+      "question": "Which is the largest hydroelectric project in Assam?",
+      "was": "'largest hydroelectric project in Assam', dam implied to be in Assam",
+      "now": "Which project on the Subansiri is India's largest under construction, at 2,000 MW? -> Lower Subansiri (index 1, unchanged)",
+      "why": "The dam stands in Arunachal Pradesh: 'upstream of Subansiri River in Arunachal Pradesh'.",
+      "source": "https://en.wikipedia.org/wiki/Subansiri_Lower_Dam"
+    },
+    {
+      "q": 7,
+      "question": "Which project supplies power to the Kopili system from Meghalaya?",
+      "was": "'The Khandong and Umiam (Barapani) projects of Meghalaya' (index 2)",
+      "now": "Which dam of the Kopili project impounds the Umrong stream? -> Umrong dam (index 1)",
+      "why": "'The Khandong dam impounds Kopili river and Umrong dam impounds Umrong river'. Khandong belongs to the Kopili project, not to Meghalaya.",
+      "source": "https://en.wikipedia.org/wiki/Kopili_Hydro_Electric_Project"
+    },
+    {
+      "q": 8,
+      "question": "What is the installed capacity of the Kopili project?",
+      "was": "about 150 MW (index 1)",
+      "now": "about 275 MW (index 1, options rewritten to 150/275/405/2000 MW)",
+      "why": "'Kopili Hydro Electric Project is a 275 megawatts ... hydroelectric power project'.",
+      "source": "https://en.wikipedia.org/wiki/Kopili_Hydro_Electric_Project"
+    },
+    {
+      "q": 32,
+      "question": "Which central PSU commissioned the 120 MW Lower Kopili project?",
+      "was": "NHPC (index 0)",
+      "now": "Which organisation develops and operates the Kopili Hydro Electric Project? -> NEEPCO (index 3)",
+      "why": "'The project is developed and operated by North Eastern Electric Power Corporation Limited.' Lower Kopili is an APGCL project, not an NHPC one.",
+      "source": "https://en.wikipedia.org/wiki/Kopili_Hydro_Electric_Project"
+    },
+    {
+      "q": 11,
+      "question": "Which is the only thermal power station owned by APGCL?",
+      "was": "Bongaigaon at Salakati (index 2), described as the only one",
+      "now": "Which thermal power station of Assam stands at Salakati in Kokrajhar district? (index 2)",
+      "why": "Namrup is also an APGCL thermal plant, so 'only' was false. The location is what the source states: 'located at Salakati near Bongaigaon in Kokrajhar district'.",
+      "source": "https://en.wikipedia.org/wiki/Bongaigaon_Thermal_Power_Station"
+    },
+    {
+      "q": 26,
+      "question": "Which organisation owns the Umrangso thermal power station?",
+      "was": "private cement companies as a captive plant (index 2)",
+      "now": "The Kopili reservoir partly falls in which state besides Assam? -> Meghalaya (index 0)",
+      "why": "No source describes an Umrangso thermal station. 'Kopili reservoir partially falls in Meghalaya state.'",
+      "source": "https://en.wikipedia.org/wiki/Kopili_Hydro_Electric_Project"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Lower Subansiri 2,000 MW",
+      "note": "'expected to supply 2,000 MW of power when fully operational'",
+      "source": "https://en.wikipedia.org/wiki/Subansiri_Lower_Dam"
+    },
+    {
+      "q": 7,
+      "answer": "Umrong dam holds the Umrong stream",
+      "note": "'Umrong dam impounds Umrong river'",
+      "source": "https://en.wikipedia.org/wiki/Kopili_Hydro_Electric_Project"
+    },
+    {
+      "q": 8,
+      "answer": "Kopili 275 MW",
+      "note": "'a 275 megawatts ... hydroelectric power project'",
+      "source": "https://en.wikipedia.org/wiki/Kopili_Hydro_Electric_Project"
+    },
+    {
+      "q": 9,
+      "answer": "Salakati, Kokrajhar",
+      "note": "'located at Salakati near Bongaigaon in Kokrajhar district'",
+      "source": "https://en.wikipedia.org/wiki/Bongaigaon_Thermal_Power_Station"
+    },
+    {
+      "q": 11,
+      "answer": "Salakati",
+      "note": "same sentence",
+      "source": "https://en.wikipedia.org/wiki/Bongaigaon_Thermal_Power_Station"
+    },
+    {
+      "q": 12,
+      "answer": "Subansiri at the Arunachal border",
+      "note": "the dam is on the Subansiri upstream in Arunachal Pradesh",
+      "source": "https://en.wikipedia.org/wiki/Subansiri_Lower_Dam"
+    },
+    {
+      "q": 13,
+      "answer": "NHPC",
+      "note": "'Described as a run-of-the-river project by NHPC Limited'",
+      "source": "https://en.wikipedia.org/wiki/Subansiri_Lower_Dam"
+    },
+    {
+      "q": 26,
+      "answer": "Meghalaya",
+      "note": "'Kopili reservoir partially falls in Meghalaya state'",
+      "source": "https://en.wikipedia.org/wiki/Kopili_Hydro_Electric_Project"
+    },
+    {
+      "q": 32,
+      "answer": "NEEPCO",
+      "note": "'developed and operated by North Eastern Electric Power Corporation Limited'",
+      "source": "https://en.wikipedia.org/wiki/Kopili_Hydro_Electric_Project"
+    }
+  ],
+  "no_source_found": [
+    {
+      "q": 1,
+      "answer": "ASEB established 1958",
+      "why": "no article fetched"
+    },
+    {
+      "q": 10,
+      "answer": "Bongaigaon TPS 250 MW (3x60 + 1x70)",
+      "why": "the extract mixes this plant with the NTPC Kokrajhar project"
+    },
+    {
+      "q": 16,
+      "answer": "AERC established 2001",
+      "why": "no article fetched"
+    },
+    {
+      "q": 19,
+      "answer": "Assam capacity 1500-2000 MW",
+      "why": "no figure in the sources fetched"
+    },
+    {
+      "q": 21,
+      "answer": "Kathalguri 291 MW",
+      "why": "no article fetched"
+    },
+    {
+      "q": 25,
+      "answer": "NERPSIP",
+      "why": "no article fetched"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Kopili_Hydro_Electric_Project",
+    "https://en.wikipedia.org/wiki/Subansiri_Lower_Dam",
+    "https://en.wikipedia.org/wiki/Bongaigaon_Thermal_Power_Station"
+  ]
+}

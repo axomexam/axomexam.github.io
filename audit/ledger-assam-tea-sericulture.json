@@ -1,0 +1,60 @@
+{
+  "batch": 26,
+  "file": "data/content/gk/assam-tea-sericulture.json",
+  "questions": 35,
+  "shape": "split, options as a list of {en,as} objects",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/assam-tea-sericulture.json --check -> PASS (35/35 clean, 0 advisory)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS (A=10, B=8, C=9, D=8; longest run 2)",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 4,
+    "fixed": 4,
+    "already_correct": 0,
+    "removed": 0,
+    "factual_wrong": 4,
+    "structural_fixes": 0,
+    "question_level_fixes": 4,
+    "explanation_rewrites": 35,
+    "total_corrections": 35,
+    "note": "Four questions were wrong. The first-garden year of 1837 has no support, so the question now asks the documented 1838 shipment to London. The muga GI was dated 2008 when it was granted in 2007. Muga was described as reared across the North East when the source says only in Assam. The tea institute answer named NIFTEM while its option said Tocklai, so the question now asks which association runs Tocklai. All thirty-five explanations were rewritten. This is the first batch under R16 and the answer positions pass without rebalancing."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Assam_tea",
+    "https://en.wikipedia.org/wiki/Tocklai_Tea_Research_Institute",
+    "https://en.wikipedia.org/wiki/Guwahati_Tea_Auction_Centre",
+    "https://en.wikipedia.org/wiki/Muga_silk"
+  ],
+  "factual_fixes": [
+    {
+      "q": 4,
+      "was": "1837 (index 2)",
+      "now": "1838 shipment to London (index 2)",
+      "why": "no source gives 1837"
+    },
+    {
+      "q": 18,
+      "was": "Muga across the North East (index 1)",
+      "now": "Muga only in Assam (index 0)",
+      "why": "the source says only in Assam"
+    },
+    {
+      "q": 22,
+      "was": "Muga GI 2008 (index 2)",
+      "now": "Muga GI 2007 (index 2)",
+      "why": "the GI was granted in 2007"
+    },
+    {
+      "q": 33,
+      "was": "NIFTEM answer text with a Tocklai option (index 0)",
+      "now": "which association runs Tocklai (index 0)",
+      "why": "answer text did not match the option"
+    }
+  ],
+  "verification": {
+    "file": "audit/verified-assam-tea-sericulture.json",
+    "high_risk": 35,
+    "confirmed_by_source": 10,
+    "corrected": 4
+  }
+}

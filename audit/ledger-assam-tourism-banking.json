@@ -1,0 +1,48 @@
+{
+  "batch": 27,
+  "file": "data/content/gk/assam-tourism-banking.json",
+  "questions": 35,
+  "shape": "split, options as a list of {en,as} objects",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/assam-tourism-banking.json --check -> PASS (35/35 clean, 0 advisory)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS (A=9, B=9, C=9, D=8; longest run 2)",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 2,
+    "fixed": 2,
+    "already_correct": 0,
+    "removed": 0,
+    "factual_wrong": 2,
+    "structural_fixes": 0,
+    "question_level_fixes": 1,
+    "explanation_rewrites": 35,
+    "total_corrections": 35,
+    "note": "Two questions were wrong. Kaziranga's district list left out Sonitpur and Biswanath. The Majuli stem claimed a world record that the source itself disputes, since Britannica names Bananal Island in Brazil, so the stem now uses the claim the source makes without qualification. All thirty-five explanations were rewritten; most were one-line restatements of the answer."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+    "https://en.wikipedia.org/wiki/Manas_National_Park",
+    "https://en.wikipedia.org/wiki/Majuli",
+    "https://en.wikipedia.org/wiki/Pobitora_Wildlife_Sanctuary"
+  ],
+  "factual_fixes": [
+    {
+      "q": 2,
+      "was": "Golaghat and Nagaon only",
+      "now": "Golaghat, Nagaon, Sonitpur and Biswanath",
+      "why": "the park spans four districts"
+    },
+    {
+      "q": 7,
+      "was": "stem asserted the world record",
+      "now": "largest river island in Assam",
+      "why": "the world record is disputed"
+    }
+  ],
+  "verification": {
+    "file": "audit/verified-assam-tourism-banking.json",
+    "high_risk": 35,
+    "confirmed_by_source": 9,
+    "corrected": 2
+  }
+}

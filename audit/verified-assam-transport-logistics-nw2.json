@@ -1,0 +1,139 @@
+{
+  "batch": 28,
+  "file": "data/content/gk/assam-transport-logistics-nw2.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "method": "Six articles fetched (Bogibeel, Dhola-Sadiya, Saraighat, Kolia Bhomora, National Waterway 2, Silchar Airport) and searched for bridge lengths, endpoints and airport status.",
+  "counts": {
+    "high_risk_answers": 35,
+    "confirmed_by_source": 8,
+    "definitional_or_general": 14,
+    "no_source_found": 13,
+    "corrected": 4,
+    "note": "Four questions were wrong. Bogibeel was called the longest bridge in India when the Dhola-Sadiya bridge is longer, two bridges were given the wrong endpoints, and a domestic airport was called an international one."
+  },
+  "corrected": [
+    {
+      "q": 3,
+      "question": "Which is the longest bridge in India, located on the Brahmaputra in Assam?",
+      "was": "Bogibeel as the longest bridge (index 2)",
+      "now": "Which is the longest rail-cum-road bridge in India? -> Bogibeel (index 2)",
+      "why": "'It is the longest rail-cum-road bridge in India', but the Dhola-Sadiya bridge at 9.15 km is longer overall.",
+      "source": "https://en.wikipedia.org/wiki/Bogibeel_Bridge"
+    },
+    {
+      "q": 7,
+      "question": "Which is the second international airport in Assam, located in the Barak valley?",
+      "was": "Kumbhirgram as a second international airport (index 3)",
+      "now": "The airport serving Silchar is located at which place? -> Kumbhirgram (index 3)",
+      "why": "'Silchar Airport ... is a domestic airport serving city of Silchar', located at Kumbhirgram.",
+      "source": "https://en.wikipedia.org/wiki/Silchar_Airport"
+    },
+    {
+      "q": 22,
+      "question": "Which bridge over the Brahmaputra connects Tezpur and Dholpur?",
+      "was": "Kolia Bhomora Setu, with Dholpur as the south end (index 0)",
+      "now": "Which bridge connects Tezpur with Kaliabor? -> Kolia Bhomora Setu (index 0)",
+      "why": "'the bridge connects Tezpur in Sonitpur district on the northern bank with Kaliabor in Nagaon District on the south bank'.",
+      "source": "https://en.wikipedia.org/wiki/Kolia_Bhomora_Setu"
+    },
+    {
+      "q": 23,
+      "question": "Which is the new bridge connecting Numaligarh and Jorhat across the Brahmaputra?",
+      "was": "Bogibeel, said to link Numaligarh and Jorhat (index 3)",
+      "now": "Which bridge connects Dhemaji with Dibrugarh? -> Bogibeel (index 3)",
+      "why": "'between Dhemaji city in Dhemaji district on north bank and Dibrugarh city in Dibrugarh district on south bank'.",
+      "source": "https://en.wikipedia.org/wiki/Bogibeel_Bridge"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 1,
+      "answer": "NW-2 891 km Dhubri to Sadiya",
+      "note": "the waterway runs Dhubri to Sadiya",
+      "source": "https://en.wikipedia.org/wiki/National_Waterway_2"
+    },
+    {
+      "q": 3,
+      "answer": "Bogibeel longest rail-cum-road",
+      "note": "'the longest rail-cum-road bridge in India'",
+      "source": "https://en.wikipedia.org/wiki/Bogibeel_Bridge"
+    },
+    {
+      "q": 4,
+      "answer": "Saraighat links Guwahati and North Guwahati",
+      "note": "first bridge over the Brahmaputra at Guwahati",
+      "source": "https://en.wikipedia.org/wiki/Saraighat_Bridge"
+    },
+    {
+      "q": 5,
+      "answer": "Saraighat commissioned 1962",
+      "note": "the bridge opened in 1962",
+      "source": "https://en.wikipedia.org/wiki/Saraighat_Bridge"
+    },
+    {
+      "q": 7,
+      "answer": "Kumbhirgram, domestic",
+      "note": "'a domestic airport ... located at Kumbhirgram'",
+      "source": "https://en.wikipedia.org/wiki/Silchar_Airport"
+    },
+    {
+      "q": 22,
+      "answer": "Tezpur to Kaliabor, 1987",
+      "note": "'Completed in 1987 ... connects Tezpur ... with Kaliabor'",
+      "source": "https://en.wikipedia.org/wiki/Kolia_Bhomora_Setu"
+    },
+    {
+      "q": 23,
+      "answer": "Dhemaji to Dibrugarh",
+      "note": "'between Dhemaji city ... and Dibrugarh city'",
+      "source": "https://en.wikipedia.org/wiki/Bogibeel_Bridge"
+    },
+    {
+      "q": 27,
+      "answer": "Dhubri is the western end",
+      "note": "NW-2 runs from Dhubri eastwards",
+      "source": "https://en.wikipedia.org/wiki/National_Waterway_2"
+    }
+  ],
+  "no_source_found": [
+    {
+      "q": 9,
+      "answer": "broad gauge 1676 mm",
+      "why": "no gauge figure in the sources fetched"
+    },
+    {
+      "q": 11,
+      "answer": "Jogighopa-Chittagong rail link",
+      "why": "no article fetched"
+    },
+    {
+      "q": 12,
+      "answer": "Jogighopa multimodal park",
+      "why": "no article fetched"
+    },
+    {
+      "q": 17,
+      "answer": "NH-27 longest in Assam",
+      "why": "no article fetched"
+    },
+    {
+      "q": 25,
+      "answer": "road density below national average",
+      "why": "no figure in the sources fetched"
+    },
+    {
+      "q": 29,
+      "answer": "Mohanbari one of the oldest airfields",
+      "why": "no article fetched"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Bogibeel_Bridge",
+    "https://en.wikipedia.org/wiki/Dhola%E2%80%93Sadiya_Bridge",
+    "https://en.wikipedia.org/wiki/Saraighat_Bridge",
+    "https://en.wikipedia.org/wiki/Kolia_Bhomora_Setu",
+    "https://en.wikipedia.org/wiki/National_Waterway_2",
+    "https://en.wikipedia.org/wiki/Silchar_Airport"
+  ]
+}

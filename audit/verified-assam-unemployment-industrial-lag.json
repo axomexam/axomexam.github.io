@@ -1,0 +1,84 @@
+{
+  "batch": 29,
+  "file": "data/content/gk/assam-unemployment-industrial-lag.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "method": "Two articles fetched (Economy of Assam, Assam) and searched for the workforce share, the GSDP structure and the per capita income claim.",
+  "counts": {
+    "high_risk_answers": 35,
+    "confirmed_by_source": 4,
+    "definitional_or_general": 21,
+    "no_source_found": 10,
+    "corrected": 2,
+    "note": "Two questions were wrong. The agriculture share of the workforce was understated by about twenty-five points, and a hydro project in Arunachal Pradesh was described as a project of Assam."
+  },
+  "corrected": [
+    {
+      "q": 8,
+      "question": "What is the share of agriculture in Assam's workforce?",
+      "was": "Around 40-45% (index 0)",
+      "now": "Around 65-70% (index 2, options rewritten)",
+      "why": "'agriculture ... employs 69 percent of total workforce'.",
+      "source": "https://en.wikipedia.org/wiki/Economy_of_Assam"
+    },
+    {
+      "q": 23,
+      "question": "Which mega project of Assam is expected to boost employment in the power sector?",
+      "was": "Lower Subansiri described as a project of Assam (index 0)",
+      "now": "Which mega hydro project near the Assam border...? -> Lower Subansiri (index 0)",
+      "why": "The Lower Subansiri dam stands in Arunachal Pradesh; batch 25 corrected the same error in the power file.",
+      "source": "https://en.wikipedia.org/wiki/Assam"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 7,
+      "answer": "agriculture largest employer",
+      "note": "'employs 69 percent of total workforce'",
+      "source": "https://en.wikipedia.org/wiki/Economy_of_Assam"
+    },
+    {
+      "q": 8,
+      "answer": "69 percent in agriculture",
+      "note": "same sentence",
+      "source": "https://en.wikipedia.org/wiki/Economy_of_Assam"
+    },
+    {
+      "q": 22,
+      "answer": "per capita income fell behind",
+      "note": "'per capita income had dropped 41 percent below the national average'",
+      "source": "https://en.wikipedia.org/wiki/Economy_of_Assam"
+    }
+  ],
+  "no_source_found": [
+    {
+      "q": 0,
+      "answer": "unemployment above the national average",
+      "why": "no rate in the sources fetched"
+    },
+    {
+      "q": 15,
+      "answer": "tea employs 7-8 lakh directly",
+      "why": "no figure in the extract"
+    },
+    {
+      "q": 21,
+      "answer": "services 50-55% of GSDP",
+      "why": "no sector split in the extract"
+    },
+    {
+      "q": 31,
+      "answer": "SVAYEM seed capital",
+      "why": "no article fetched"
+    },
+    {
+      "q": 24,
+      "answer": "NEIDS 2017 incentives",
+      "why": "no article fetched"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Economy_of_Assam",
+    "https://en.wikipedia.org/wiki/Assam"
+  ]
+}

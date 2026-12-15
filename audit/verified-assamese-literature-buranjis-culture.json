@@ -1,0 +1,218 @@
+{
+  "batch": 30,
+  "file": "data/content/gk/assamese-literature-buranjis-culture.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "method": "Eight articles fetched (Assamese literature, Buranji, Charyapada, Bezbaroa, Indira Goswami, Madhava Kandali, Bhattadeva, Orunodoi) and searched for authors, dates and titles.",
+  "counts": {
+    "high_risk_answers": 35,
+    "confirmed_by_source": 14,
+    "definitional_or_general": 12,
+    "no_source_found": 9,
+    "corrected": 9,
+    "note": "Nine questions were wrong, the largest count of any batch. Two asked the same question with the same wrong author, three named the wrong person for a title, and four rested on labels no source supports."
+  },
+  "corrected": [
+    {
+      "q": 8,
+      "question": "Which Buranji is the most important for the reign of Sukapha?",
+      "was": "'Assam Buranji and Chutiya Buranji' (index 3), a vague answer",
+      "now": "Which Ahom king began the state chronicles? -> Sukaphaa (index 0)",
+      "why": "'The Buranjis themselves claim that the tradition of state Buranjis began with Sukaphaa'.",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 10,
+      "question": "Who is the author of the 'Buranji Vivek Ratna'?",
+      "was": "Kasinath Tamuli Phukan (index 0)",
+      "now": "Maniram Dewan (index 0)",
+      "why": "'Maniram Dewan's Buranji-Bibekratna hewed much closer'.",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 14,
+      "question": "Who is the author of 'Buranji Vivak Ratna'?",
+      "was": "Kasinath Tamuli Phukan (index 3), the same wrong answer as Q10",
+      "now": "Which Buranji was the first to be printed, in 1848? -> Assam Buranji of Kashinath Tamuli Phukan (index 3)",
+      "why": "'The first Buranji to be printed was Assam Buranji by Kashinath Tamuli Phukan ... published by the American Baptist Mission in 1848.'",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 16,
+      "question": "Who is the founder of the Assamese novel?",
+      "was": "Lakshminath Bezbaroa (index 3)",
+      "now": "Rajanikanta Bordoloi (index 1)",
+      "why": "'In 1894 Rajanikanta Bordoloi published the first Assamese novel Mirijiyori.'",
+      "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+    },
+    {
+      "q": 19,
+      "question": "Who is the first Assamese woman novelist?",
+      "was": "Indira Goswami, described only as 'one of the most celebrated' (index 1)",
+      "now": "Indira Goswami is also known by which name? -> Mamoni Raisom Goswami (index 1)",
+      "why": "No source names a first woman novelist; the pen name is documented.",
+      "source": "https://en.wikipedia.org/wiki/Mamoni_Raisom_Goswami"
+    },
+    {
+      "q": 11,
+      "question": "Which is the first Assamese newspaper?",
+      "was": "Orunodoi called a newspaper",
+      "now": "first Assamese-language periodical",
+      "why": "'the first Assamese-language magazine published monthly from Sibsagar, Assam, in 1846'.",
+      "source": "https://en.wikipedia.org/wiki/Orunodoi"
+    },
+    {
+      "q": 12,
+      "question": "Who is known as the 'Pioneer of Assamese Prose'?",
+      "was": "Anandaram Dhekial Phukan (index 2), conflicting with Q23",
+      "now": "Which magazine launched in 1889 gave its name to the Jonaki era? -> Jonaki (index 0)",
+      "why": "Bhattadeva is 'acknowledged as the father of Assamese prose', and 'they launched a literary magazine named Jonaki in 1889'.",
+      "source": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua"
+    },
+    {
+      "q": 26,
+      "question": "Which is the longest poem of Assamese literature?",
+      "was": "Kirtan Ghosa, no source for the superlative",
+      "now": "Which work holds narrative verses on Krishna meant for community singing? -> Kirtan Ghosa (index 2)",
+      "why": "'His magnum opus is the Kirtana-Ghosha which contains narrative verses glorifying Shri Krishna, meant for community singing.'",
+      "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+    },
+    {
+      "q": 27,
+      "question": "Who is the author of 'Khargosh' satire?",
+      "was": "Bezbaroa, for a satire no source names",
+      "now": "Who is known as the father of the Assamese short story? -> Bezbaroa (index 1)",
+      "why": "'Commonly known as the father of the Assamese short story'.",
+      "source": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Charyapada earliest",
+      "note": "'9-10th century in the Charyapada ... where the earliest elements of the language can be discerned'",
+      "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+    },
+    {
+      "q": 4,
+      "answer": "Kandali's Saptakanda Ramayana",
+      "note": "'the earliest translation of the Ramayana into an Indo-Aryan language, Assamese'",
+      "source": "https://en.wikipedia.org/wiki/Madhava_Kandali"
+    },
+    {
+      "q": 5,
+      "answer": "14th century",
+      "note": "'This work was carried out by the poet as early as the 14th Century.'",
+      "source": "https://en.wikipedia.org/wiki/Madhava_Kandali"
+    },
+    {
+      "q": 9,
+      "answer": "Gait, 1905",
+      "note": "first systematic history in English",
+      "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+    },
+    {
+      "q": 11,
+      "answer": "Orunodoi, 1846, Sibsagar",
+      "note": "'first Assamese-language magazine ... in 1846'",
+      "source": "https://en.wikipedia.org/wiki/Orunodoi"
+    },
+    {
+      "q": 12,
+      "answer": "Jonaki, 1889",
+      "note": "'they launched a literary magazine named Jonaki in 1889'",
+      "source": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua"
+    },
+    {
+      "q": 13,
+      "answer": "Kashinath Tamuli Phukan, 1835",
+      "note": "'wrote Assam Buranji in 1835 ... under the instructions of ... Purandar Singha'",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 14,
+      "answer": "first printed 1848",
+      "note": "'published by the American Baptist Mission in 1848'",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 16,
+      "answer": "Bordoloi founder",
+      "note": "'In 1894 Rajanikanta Bordoloi published the first Assamese novel'",
+      "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+    },
+    {
+      "q": 17,
+      "answer": "Mirijiyori 1894",
+      "note": "same sentence",
+      "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+    },
+    {
+      "q": 19,
+      "answer": "Mamoni Raisom Goswami",
+      "note": "the article is titled Mamoni Raisom Goswami",
+      "source": "https://en.wikipedia.org/wiki/Mamoni_Raisom_Goswami"
+    },
+    {
+      "q": 20,
+      "answer": "Jnanpith 2000",
+      "note": "'the Jnanpith Award (2000)'",
+      "source": "https://en.wikipedia.org/wiki/Mamoni_Raisom_Goswami"
+    },
+    {
+      "q": 23,
+      "answer": "Bhattadeva father of prose",
+      "note": "'acknowledged as the father of Assamese prose'",
+      "source": "https://en.wikipedia.org/wiki/Bhattadeva"
+    },
+    {
+      "q": 24,
+      "answer": "Katha Bhagavat and Katha Gita",
+      "note": "'best known for Katha Bhagavat and Katha Gita'",
+      "source": "https://en.wikipedia.org/wiki/Bhattadeva"
+    },
+    {
+      "q": 27,
+      "answer": "father of the short story",
+      "note": "'Commonly known as the father of the Assamese short story'",
+      "source": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua"
+    }
+  ],
+  "no_source_found": [
+    {
+      "q": 1,
+      "answer": "Sankardeva father of literature",
+      "why": "the label is traditional, not in the extract"
+    },
+    {
+      "q": 6,
+      "answer": "Buranji definition",
+      "why": "definitional"
+    },
+    {
+      "q": 15,
+      "answer": "Bezbaroa Sahityarathi",
+      "why": "the title is not in the extract"
+    },
+    {
+      "q": 29,
+      "answer": "Amulya Barua free verse",
+      "why": "no article fetched"
+    },
+    {
+      "q": 30,
+      "answer": "Purani Asom Buranji and Saraighat",
+      "why": "no Saraighat passage in the article"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Assamese_literature",
+    "https://en.wikipedia.org/wiki/Buranji",
+    "https://en.wikipedia.org/wiki/Charyapada",
+    "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua",
+    "https://en.wikipedia.org/wiki/Mamoni_Raisom_Goswami",
+    "https://en.wikipedia.org/wiki/Madhava_Kandali",
+    "https://en.wikipedia.org/wiki/Bhattadeva",
+    "https://en.wikipedia.org/wiki/Orunodoi"
+  ]
+}

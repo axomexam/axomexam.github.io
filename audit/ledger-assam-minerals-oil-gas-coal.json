@@ -1,0 +1,72 @@
+{
+  "batch": 24,
+  "file": "data/content/gk/assam-minerals-oil-gas-coal.json",
+  "questions": 35,
+  "shape": "split, options as a list of {en,as} objects",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/assam-minerals-oil-gas-coal.json --check -> PASS (35/35 clean)",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 6,
+    "fixed": 6,
+    "already_correct": 0,
+    "removed": 0,
+    "factual_wrong": 6,
+    "structural_fixes": 0,
+    "question_level_fixes": 4,
+    "explanation_rewrites": 35,
+    "total_corrections": 35,
+    "note": "Six questions were wrong, the most so far. Oil India was founded in 1959 and became fully government owned in 1982, not in 1889 and 1961. There is no refinery in the Barak valley, so that question now asks about the Guwahati refinery's Romanian collaboration. Oil India, not ONGC, is the larger crude producer in Assam, with about 80% of North East output. Two questions rested on claims no source supports, an Assam share of national crude and Geleky as India's largest onshore gas field, so both now ask figures the sources do give. All thirty-five explanations were rewritten."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Oil_India",
+    "https://en.wikipedia.org/wiki/Digboi",
+    "https://en.wikipedia.org/wiki/Digboi_Refinery",
+    "https://en.wikipedia.org/wiki/Guwahati_Refinery",
+    "https://en.wikipedia.org/wiki/Numaligarh_Refinery"
+  ],
+  "factual_fixes": [
+    {
+      "q": 3,
+      "was": "OIL founded 1889, nationalised 1961",
+      "now": "founded 18 February 1959",
+      "why": "founded 1959 as a Burmah Oil joint venture"
+    },
+    {
+      "q": 4,
+      "was": "1961 (index 0)",
+      "now": "1982 (index 2)",
+      "why": "Burmah transferred its shares in 1982"
+    },
+    {
+      "q": 15,
+      "was": "a Silchar refinery under NRL (index 2)",
+      "now": "Guwahati, Romanian collaboration (index 0)",
+      "why": "no Barak valley refinery exists"
+    },
+    {
+      "q": 20,
+      "was": "ONGC (index 2)",
+      "now": "Oil India Limited (index 1)",
+      "why": "OIL produces about 80% of North East oil and gas"
+    },
+    {
+      "q": 28,
+      "was": "Assam 3-4% of India's crude (index 3)",
+      "now": "OIL's 80% share of NE output (index 2)",
+      "why": "no source for the national share"
+    },
+    {
+      "q": 31,
+      "was": "Geleky as India's largest onshore gas field (index 1)",
+      "now": "Duliajan gas plant, 1961 (index 0)",
+      "why": "no source for the Geleky claim"
+    }
+  ],
+  "verification": {
+    "file": "audit/verified-assam-minerals-oil-gas-coal.json",
+    "high_risk": 35,
+    "confirmed_by_source": 11,
+    "corrected": 6
+  }
+}

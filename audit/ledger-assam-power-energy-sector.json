@@ -1,0 +1,70 @@
+{
+  "batch": 25,
+  "file": "data/content/gk/assam-power-energy-sector.json",
+  "questions": 35,
+  "shape": "split, options as a list of {en,as} objects",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/assam-power-energy-sector.json --check -> PASS (35/35 clean, 0 advisory)",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 4,
+    "fixed": 4,
+    "already_correct": 0,
+    "removed": 0,
+    "factual_wrong": 4,
+    "structural_fixes": 0,
+    "question_level_fixes": 4,
+    "explanation_rewrites": 35,
+    "total_corrections": 35,
+    "note": "Four questions were wrong. Kopili is a 275 MW project, not 150 MW. Khandong is a dam of the Kopili project, not a Meghalaya scheme. The Subansiri dam stands in Arunachal Pradesh, so the project is no longer described as being in Assam. Lower Kopili is an APGCL project, so the question now asks who runs the Kopili project. Two questions about plants no source describes, the Umrangso thermal station and the 'only' APGCL thermal plant, were rewritten around facts the sources give. All thirty-five explanations were rewritten and nineteen bare acronym options expanded in Assamese."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kopili_Hydro_Electric_Project",
+    "https://en.wikipedia.org/wiki/Subansiri_Lower_Dam",
+    "https://en.wikipedia.org/wiki/Bongaigaon_Thermal_Power_Station"
+  ],
+  "factual_fixes": [
+    {
+      "q": 0,
+      "was": "largest hydro project in Assam",
+      "now": "largest under construction on the Subansiri, 2,000 MW",
+      "why": "the dam is in Arunachal Pradesh"
+    },
+    {
+      "q": 7,
+      "was": "Khandong as a Meghalaya project (index 2)",
+      "now": "Umrong dam question (index 1)",
+      "why": "Khandong is part of Kopili"
+    },
+    {
+      "q": 8,
+      "was": "about 150 MW (index 1)",
+      "now": "about 275 MW (index 1)",
+      "why": "the project is 275 MW"
+    },
+    {
+      "q": 11,
+      "was": "only APGCL thermal plant (index 2)",
+      "now": "which plant stands at Salakati (index 2)",
+      "why": "Namrup is also APGCL's"
+    },
+    {
+      "q": 26,
+      "was": "Umrangso captive cement plant (index 2)",
+      "now": "Kopili reservoir in Meghalaya (index 0)",
+      "why": "no source for an Umrangso thermal station"
+    },
+    {
+      "q": 32,
+      "was": "NHPC built Lower Kopili (index 0)",
+      "now": "NEEPCO runs the Kopili project (index 3)",
+      "why": "NEEPCO develops and operates Kopili"
+    }
+  ],
+  "verification": {
+    "file": "audit/verified-assam-power-energy-sector.json",
+    "high_risk": 35,
+    "confirmed_by_source": 12,
+    "corrected": 4
+  }
+}
