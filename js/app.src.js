@@ -891,6 +891,7 @@
                 <li><a href="/editorial-team/" class="axo-editorial-link">${isAs ? "সম্পাদকীয় দল" : "Editorial Team"}</a></li>
                 <li><a href="/sources/" class="axo-editorial-link">${isAs ? "চৰকাৰী উৎস" : "Official Sources"}</a></li>
                 <li><a href="/updates/" class="axo-editorial-link">${isAs ? "সমল হালনাগাদ" : "Content Updates"}</a></li>
+                <li><a href="${isAs ? "/as/download-app/" : "/download-app/"}" style="color:#ffffff; text-decoration:none; font-weight:500; transition:opacity 0.2s;">${isAs ? "এপ ডাউনলোড" : "Download App"}</a></li>
                 <li><a href="/submit" style="color:#ffffff; text-decoration:none; font-weight:500; transition:opacity 0.2s;">${isAs ? "প্ৰশ্ন প্ৰেৰণ কৰক" : "Submit Q&A"}</a></li>
               </ul>
             </div>
@@ -1305,7 +1306,7 @@
        Submit Q&A and E-Books. Anything else (Contact Us, Previous Year
        papers, Your Exams, Exam-wise Mock Test, Short Notes) has its own nav
        item, so highlighting "More" for those would light two items at once. */
-    const isInside = ["ebooks", "submit", "articles"].includes(root);
+    const isInside = ["ebooks", "submit", "articles", "download-app"].includes(root);
 
     /* "More" holds the destinations that are not on the two nav lines: the
        Articles category (with its sub-topics), Submit Q&A and E-Books. */
@@ -1323,7 +1324,8 @@
 
     const extraLinks = [
       ["/submit", t("nav.submit")],
-      ["/ebooks", t("nav.ebooks")]
+      ["/ebooks", t("nav.ebooks")],
+      ["/download-app", t("nav.downloadApp")]
     ].map(([href, label]) => {
       const on = root === href.replace(/^\//, "");
       return `<a class="${on ? "active" : ""}" href="${href}">${escapeHtml(label)}</a>`;
@@ -1437,6 +1439,7 @@
     const moreItems = [
       { href: "/previous-year", key: "nav.previousYear", color: "#10b981", svg: `<path d="M9 12h6"/><path d="M9 16h4"/><path d="M7 3v3"/><path d="M17 3v3"/><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 9h8a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1z"/>` },
       { href: "/submit", key: "nav.submit", color: "#e11d48", svg: `<path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>` },
+      { href: "/download-app", key: "nav.downloadApp", color: "#16a34a", svg: `<rect x="7" y="2" width="10" height="20" rx="2.2"/><path d="M12 7v7"/><path d="m9.5 11.5 2.5 2.5 2.5-2.5"/>` },
       { href: "/contact", label: state.uiLang === "as" ? "যোগাযোগ" : "Contact Us", color: "#64748b", svg: `<path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>` },
     ];
     const moreParts = moreItems.map((it) => `
@@ -1585,9 +1588,11 @@
   function updateSEO() {
     try {
       const segs = parsePath();
-      /* Short Notes pages are pre-rendered static HTML with their own title,
-         description, canonical and JSON-LD; leave that head untouched. */
+      /* Short Notes and Download App pages are pre-rendered static HTML with
+         their own title, description, canonical and JSON-LD; leave that head
+         untouched. */
       if (segs[0] === "short-notes") return;
+      if (segs[0] === "download-app") return;
       let title = "axomexam | Assam Exam Preparation – Mock Tests, Previous Papers & PDF Notes";
       let desc = "Free bilingual (Assamese & English) Q&A, mock tests and PDF notes for Assam exam, ADRE, APSC and Assam Police preparation.";
 
@@ -1969,10 +1974,12 @@
     if (segs[0] === "mock-test") {
       return handleMockRouting(main, segs);
     }
-    /* Short Notes ships as static, pre-rendered pages (English and /as/).
-       Their links do a full page load, so the router only ever sees this
-       route on a fresh load, where the markup is already in place. */
+    /* Short Notes and the app download page ship as static, pre-rendered
+       pages (English and /as/). Their links do a full page load, so the
+       router only ever sees these routes on a fresh load, where the markup
+       is already in place. */
     if (segs[0] === "short-notes") return;
+    if (segs[0] === "download-app") return;
     return render404(main);
   }
 
@@ -2103,6 +2110,10 @@
           <a class="feat-card reveal" href="/ebooks" style="--fc:#f59e0b">
             <span class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/></svg></span>
             <span class="feat-body"><b>${contentAs ? "বিনামূলীয়া ই-বুক" : "Free eBooks"}</b><span>${contentAs ? "যিকোনো সময়ত অনলাইন পঢ়ক" : "Read online, anytime"}</span></span>
+          </a>
+          <a class="feat-card reveal" href="${contentAs ? "/as/download-app/" : "/download-app/"}" data-axo-full-load style="--fc:#16a34a">
+            <span class="feat-ico feat-ico-app"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2.2"/><path d="M12 7v7"/><path d="m9.5 11.5 2.5 2.5 2.5-2.5"/></svg></span>
+            <span class="feat-body"><b>${contentAs ? "এণ্ড্ৰইড এপ ডাউনলোড" : "Android App"}</b><span>${contentAs ? "APK • v2.6 • 1.68 MB" : "APK • v2.6 • 1.68 MB"}</span></span>
           </a>
           <a class="feat-card feat-new reveal" href="/leaderboard" style="--fc:#d97706">
             <span class="feat-new-badge"><span class="fnb-dot"></span>${contentAs ? "নতুন" : "NEW"}</span>
@@ -9654,6 +9665,8 @@
       /* Pre-rendered pages (Short Notes) ask for a real navigation. */
       if (a.hasAttribute("data-axo-full-load")) return;
       if (/^\/as\/short-notes(\/|$)|^\/short-notes(\/|$)/.test(href)) return;
+      /* The app download page is fully pre-rendered static HTML too. */
+      if (/^\/as\/download-app(\/|$)|^\/download-app(\/|$)/.test(href)) return;
       if (href.startsWith("/topic/")) return;
       if (href.startsWith("#")) {
         /* In-page anchor: scroll without writing the fragment into the URL,
