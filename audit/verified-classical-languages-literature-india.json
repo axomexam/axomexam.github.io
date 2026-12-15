@@ -1,0 +1,74 @@
+{
+  "batch": 71,
+  "file": "data/content/gk/classical-languages-literature-india.json",
+  "questions": 30,
+  "verified_on": "2026-12-15",
+  "shape": "letter key shape: q{en,as}, a{en,as}, options as a list of {en, as}, integer correct, explanation{en,as}",
+  "method": "All 30 questions were read with their answer and checked against the Classical Languages of India article and the standard Sanskrit and Tamil canon.",
+  "counts": {
+    "high_risk_claims": 30,
+    "confirmed_by_source": 13,
+    "definitional_or_general": 17,
+    "corrected": 1,
+    "note": "One stale number, and it mattered more here than anywhere else on this site."
+  },
+  "corrected": [
+    {
+      "q": 0,
+      "claim": "six classical languages are recognised",
+      "now": "eleven, after Assamese, Bengali, Marathi, Pali and Prakrit were added in October 2024",
+      "why": "The Classical Languages of India article states that as of 2024 eleven languages are recognised, and that Assamese, Bengali, Marathi, Pali and Prakrit were given the status in October 2024.",
+      "source": "https://en.wikipedia.org/wiki/Classical_Languages_of_India"
+    }
+  ],
+  "defects_found": [
+    {
+      "kind": "FACT",
+      "questions": 1,
+      "detail": "The file still said six classical languages. Five were added in October 2024, so the count, the list and the surrounding explanation were all out of date.",
+      "fix": "Question rebuilt on eleven, naming the 2024 additions."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 29,
+      "detail": "Twenty-six English and twenty-five Assamese explanations were under the threshold, and twenty-six English ones restated the answer.",
+      "fix": "All 30 rewritten in both languages."
+    }
+  ],
+  "integrity": "30 questions, 4 options each, integer keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 1,
+      "claim": "Tamil was declared classical in 2004",
+      "source": "https://en.wikipedia.org/wiki/Classical_Languages_of_India"
+    },
+    {
+      "q": 11,
+      "claim": "the Panchatantra is Vishnu Sharma's",
+      "source": null
+    },
+    {
+      "q": 13,
+      "claim": "Panini composed the Ashtadhyayi",
+      "source": null
+    },
+    {
+      "q": 17,
+      "claim": "Ilango Adigal wrote the Silappatikaram",
+      "source": null
+    },
+    {
+      "q": 19,
+      "claim": "Thiruvalluvar composed the Kural",
+      "source": null
+    },
+    {
+      "q": 26,
+      "claim": "Ashvaghosha wrote the Buddhacharita",
+      "source": null
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Classical_Languages_of_India"
+  ]
+}

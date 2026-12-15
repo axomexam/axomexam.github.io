@@ -1,0 +1,36 @@
+{
+  "batch": 97,
+  "file": "data/content/gk/executive-president-governor-pm-cm.json",
+  "questions": 25,
+  "shape": "q{en,as}, a{en,as}, options:[{en,as}], integer correct, explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (25/25 clean, 0 advisory)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 0,
+    "fixed": 0,
+    "already_correct": 25,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "question_level_fixes": 0,
+    "explanation_rewrites": 22,
+    "total_corrections": 22,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Every answer matches the fetched articles: Article 52, the age of 35, the five year terms for President and Governor, the electoral college, the Chief Justice administering the oath, the Supreme Commander role, impeachment, the order of precedence, the appointments of Prime Minister and Governor, Articles 72 and 153, the Vice-President chairing the Rajya Sabha and the 25 year age floor for the House of the People. Twenty-two explanations were rewritten in both languages."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/President_of_India",
+    "https://en.wikipedia.org/wiki/Governor_%28India%29",
+    "https://en.wikipedia.org/wiki/Vice_President_of_India",
+    "https://en.wikipedia.org/wiki/Prime_Minister_of_India"
+  ],
+  "verification": {
+    "file": "audit/verified-executive-president-governor-pm-cm.json",
+    "high_risk": 12,
+    "confirmed_by_source": 12,
+    "corrected": 0
+  }
+}

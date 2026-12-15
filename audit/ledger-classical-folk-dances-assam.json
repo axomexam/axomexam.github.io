@@ -1,0 +1,64 @@
+{
+  "batch": 69,
+  "file": "data/content/gk/classical-folk-dances-assam.json",
+  "questions": 35,
+  "shape": "letter keys, options as a list of {en, as} objects",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/classical-folk-dances-assam.json --check -> PASS (35/35 clean)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS (A=8 23%, B=9 26%, C=9 26%, D=9 26%, longest run 2)",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 5,
+    "fixed": 5,
+    "already_correct": 30,
+    "removed": 0,
+    "factual_wrong": 5,
+    "structural_fixes": 35,
+    "question_level_fixes": 5,
+    "explanation_rewrites": 35,
+    "total_corrections": 40,
+    "language_fixes": 0,
+    "rebalanced": 5,
+    "note": "Five questions named tribal dances that no source carries: Ajoi and Bairang for the Karbi, Chorchori and Kham for the Rabha, Boro or Bathow for the Sonowal Kachari, Nrikri for the Tiwa. Bathow is a Bodo deity and Deori is a community, so those answers were mixing up names outright. The worst was Deodhani, credited to a Maroi community when Maroi is the snake goddess the dance worships and the dance itself is of Bodo origin. Each was rebuilt on a documented form from the same three articles: Bhortal, Jhumura, the 1694 Bihu record, and the Daina Pali. Everything documented held, including Sattriya's recognition on 15 November 2000, Bagurumba at Bwisagu and Jhumur among the tea tribes. Keys were rebalanced after the rebuild."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Folk_dances_of_Assam",
+    "https://en.wikipedia.org/wiki/Deodhani_dance",
+    "https://en.wikipedia.org/wiki/Sattriya"
+  ],
+  "factual_fixes": [
+    {
+      "q": 11,
+      "was": "Maroi community performs Deodhani",
+      "now": "Bodo origin, three or four women"
+    },
+    {
+      "q": 13,
+      "was": "Karbi Ajoi and Bairang",
+      "now": "Bhortal by Narahari Burha Bhakat"
+    },
+    {
+      "q": 14,
+      "was": "Rabha Chorchori and Kham",
+      "now": "Jhumura, plays by Madhavdeva"
+    },
+    {
+      "q": 18,
+      "was": "Sonowal Kachari Boro/Bathow",
+      "now": "first Bihu record about 1694"
+    },
+    {
+      "q": 20,
+      "was": "Tiwa Nrikri and Deori",
+      "now": "the Daina Pali in Ojapali"
+    }
+  ],
+  "language_fixes": 0,
+  "rebalanced": 5,
+  "verification": {
+    "file": "audit/verified-classical-folk-dances-assam.json",
+    "high_risk": 35,
+    "confirmed_by_source": 19,
+    "corrected": 5
+  }
+}

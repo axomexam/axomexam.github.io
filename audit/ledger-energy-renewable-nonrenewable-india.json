@@ -1,0 +1,58 @@
+{
+  "batch": 96,
+  "file": "data/content/gk/energy-renewable-nonrenewable-india.json",
+  "questions": 35,
+  "shape": "q{en,as}, a{en,as}, options:[{en,as}], integer correct, explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (35/35 clean, 2 advisory)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 4,
+    "fixed": 4,
+    "already_correct": 31,
+    "removed": 0,
+    "factual_wrong": 4,
+    "structural_fixes": 0,
+    "question_level_fixes": 2,
+    "explanation_rewrites": 35,
+    "total_corrections": 39,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Four wrong answers. Tehri was called the largest hydropower station when it is 1,000 MW and Koyna, already the answer to Q4, is the largest completed plant; the question now asks for the tallest dam, which the Tehri article supports at 260.5 m. The Tehri capacity was given as 2,400 MW when that is the planned complex figure and the installed plant is 1,000 MW. Wind capacity was 45,000 MW when the source gives 56 GW for 2026. Nuclear capacity was 7,000 MW when the fleet is near 8,900 MW. Two share questions are flagged as contested because the figure depends on the definition and the date."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bhadla_Solar_Park",
+    "https://en.wikipedia.org/wiki/Electricity_sector_in_India",
+    "https://en.wikipedia.org/wiki/Hydroelectric_power_in_India",
+    "https://en.wikipedia.org/wiki/International_Solar_Alliance",
+    "https://en.wikipedia.org/wiki/Kudankulam_Nuclear_Power_Plant",
+    "https://en.wikipedia.org/wiki/Nuclear_power_in_India",
+    "https://en.wikipedia.org/wiki/Solar_power_in_China",
+    "https://en.wikipedia.org/wiki/Solar_power_in_India",
+    "https://en.wikipedia.org/wiki/Subansiri_Lower_Dam",
+    "https://en.wikipedia.org/wiki/Tarapur_Atomic_Power_Station",
+    "https://en.wikipedia.org/wiki/Tehri_Dam",
+    "https://en.wikipedia.org/wiki/Wind_power_in_India"
+  ],
+  "flagged_contested": [
+    {
+      "q": 3,
+      "claim": "thermal share is 60 to 70 per cent",
+      "why": "The share depends on the date and on whether gas and diesel are counted with coal. India reached 50 per cent non-fossil capacity in June 2025, so the thermal block is now near half rather than two thirds. Left unchanged pending an owner decision, because changing it means rewriting the option set.",
+      "url": "https://en.wikipedia.org/wiki/Electricity_sector_in_India"
+    },
+    {
+      "q": 27,
+      "claim": "renewable share is 30 to 35 per cent",
+      "why": "On the CEA definition that counts solar, wind, small hydro and biomass the figure is nearer 38 per cent, and with large hydro added it is close to half. Left unchanged pending an owner decision for the same reason.",
+      "url": "https://en.wikipedia.org/wiki/Electricity_sector_in_India"
+    }
+  ],
+  "verification": {
+    "file": "audit/verified-energy-renewable-nonrenewable-india.json",
+    "high_risk": 19,
+    "confirmed_by_source": 19,
+    "corrected": 4
+  }
+}

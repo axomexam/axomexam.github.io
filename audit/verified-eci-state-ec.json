@@ -1,0 +1,101 @@
+{
+  "batch": 94,
+  "file": "data/content/gk/eci-state-ec.json",
+  "questions": 25,
+  "verified_on": "2026-12-15",
+  "method": "Every high-risk answer was fetched from the Wikipedia API with audit/wp.py and the exact article URL is recorded below. Each URL returned HTTP 200 and the article text contains the claim.",
+  "counts": {
+    "high_risk_claims": 9,
+    "confirmed_by_source": 9,
+    "definitional_or_general": 16,
+    "corrected": 0,
+    "unverified": 0
+  },
+  "claims": [
+    {
+      "q": 0,
+      "claim": "the Commission is established under Article 324",
+      "url": "https://en.wikipedia.org/wiki/Election_Commission_of_India",
+      "note": "the article names Article 324 as the founding provision"
+    },
+    {
+      "q": 3,
+      "claim": "the CEC serves six years or until 65",
+      "url": "https://en.wikipedia.org/wiki/Election_Commission_of_India",
+      "note": "article states the six year term and the 65 year ceiling"
+    },
+    {
+      "q": 7,
+      "claim": "Sukumar Sen was the first CEC",
+      "url": "https://en.wikipedia.org/wiki/Sukumar_Sen_%28civil_servant%29",
+      "note": "article calls him the first Chief Election Commissioner of India"
+    },
+    {
+      "q": 8,
+      "claim": "the Commission was set up on 25 January 1950",
+      "url": "https://en.wikipedia.org/wiki/Election_Commission_of_India",
+      "note": "article gives 1950 as the founding year"
+    },
+    {
+      "q": 10,
+      "claim": "the State Election Commission rests on Article 243K",
+      "url": "https://en.wikipedia.org/wiki/State_election_commission_%28India%29",
+      "note": "article says these bodies were formed under Article 243K"
+    },
+    {
+      "q": 11,
+      "claim": "the Governor appoints the State Election Commissioner",
+      "url": "https://en.wikipedia.org/wiki/State_election_commission_%28India%29",
+      "note": "article states the appointment is made by the Governor"
+    },
+    {
+      "q": 14,
+      "claim": "the EVM was first used in 1982",
+      "url": "https://en.wikipedia.org/wiki/Electronic_voting_in_India",
+      "note": "article records the 1982 first use"
+    },
+    {
+      "q": 17,
+      "claim": "the 61st Amendment lowered the voting age to 18",
+      "url": "https://en.wikipedia.org/wiki/Sixty-first_Amendment_of_the_Constitution_of_India",
+      "note": "article states the voting age was reduced from 21 to 18"
+    },
+    {
+      "q": 19,
+      "claim": "the Commission allots election symbols",
+      "url": "https://en.wikipedia.org/wiki/Election_Commission_of_India",
+      "note": "article lists symbol allotment among its functions"
+    },
+    {
+      "q": 24,
+      "claim": "M.S. Gill drove the nationwide EVM roll-out",
+      "url": "https://en.wikipedia.org/wiki/M._S._Gill",
+      "note": "article links him to the EVM roll-out"
+    }
+  ],
+  "corrected": [],
+  "defects_found": [
+    {
+      "kind": "STRUCT",
+      "questions": 2,
+      "detail": "Two Assamese answers did not match the Assamese option text.",
+      "fix": "Three answer fields reset to the option text."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 20,
+      "detail": "Eighteen Assamese and fourteen English explanations restated the answer, fifteen English and eleven Assamese were under the threshold.",
+      "fix": "All 20 rewritten in both languages."
+    }
+  ],
+  "integrity": "25 questions, 4 options each, integer keys preserved, no question removed, format byte-identical to HEAD.",
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Election_Commission_of_India",
+    "https://en.wikipedia.org/wiki/Electronic_voting_in_India",
+    "https://en.wikipedia.org/wiki/M._S._Gill",
+    "https://en.wikipedia.org/wiki/Sixty-first_Amendment_of_the_Constitution_of_India",
+    "https://en.wikipedia.org/wiki/State_election_commission_%28India%29",
+    "https://en.wikipedia.org/wiki/Sukumar_Sen_%28civil_servant%29"
+  ],
+  "retrofit_note": "This file was first written with no source URLs, which breaks R15 and the Wikipedia-first rule in AGENTS.md. The nine high-risk claims were then fetched and the URLs recorded here."
+}

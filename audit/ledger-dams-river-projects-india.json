@@ -1,0 +1,58 @@
+{
+  "batch": 80,
+  "file": "data/content/gk/dams-river-projects-india.json",
+  "questions": 35,
+  "shape": "letter keys, options as a list of {en, as} objects",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/dams-river-projects-india.json --check -> PASS (35/35 clean)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS (A=12 34%, B=8 23%, C=8 23%, D=7 20%, longest run 3)",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 4,
+    "fixed": 4,
+    "already_correct": 31,
+    "removed": 0,
+    "factual_wrong": 4,
+    "structural_fixes": 35,
+    "question_level_fixes": 4,
+    "explanation_rewrites": 35,
+    "total_corrections": 39,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "The file contradicted itself. Question 8 said Tehri has the largest reservoir capacity and question 29 said Nagarjuna Sagar does, and both are wrong: Indira Sagar on the Narmada holds 12.22 billion cubic metres, more than either. Question 12 also overstated Nagarjuna Sagar as the largest masonry dam in the world when the documented claim is that it was the tallest at the time it was built. Question 18's largest multipurpose project of Assam could not be sourced, so it now asks for the district. Hirakud's 4,801 metres, Bhakra at 226 metres, Tehri at 260, Idukki as the highest arch dam and Banasura Sagar as the largest earthen dam were all right."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Indirasagar_Dam",
+    "https://en.wikipedia.org/wiki/Nagarjuna_Sagar_Dam"
+  ],
+  "factual_fixes": [
+    {
+      "q": 8,
+      "was": "Tehri largest capacity",
+      "now": "Indira Sagar"
+    },
+    {
+      "q": 29,
+      "was": "Nagarjuna Sagar largest storage",
+      "now": "Indira Sagar on the Narmada"
+    },
+    {
+      "q": 12,
+      "was": "largest masonry dam",
+      "now": "tallest masonry dam at the time"
+    },
+    {
+      "q": 18,
+      "was": "largest Assam project",
+      "now": "Karbi Langpi in Karbi Anglong"
+    }
+  ],
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "verification": {
+    "file": "audit/verified-dams-river-projects-india.json",
+    "high_risk": 35,
+    "confirmed_by_source": 12,
+    "corrected": 4
+  }
+}

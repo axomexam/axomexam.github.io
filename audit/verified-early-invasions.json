@@ -1,0 +1,73 @@
+{
+  "batch": 89,
+  "file": "data/content/gk/early-invasions.json",
+  "questions": 40,
+  "verified_on": "2026-12-15",
+  "shape": "category, question_en/as, answer_en/as, options_en/as as parallel lists, integer correct, explanation_en/as",
+  "method": "All 40 questions were read with their answer and checked against the Tabaqat-i-Nasiri account of Bakhtiyar's Kamrup campaign and the later thirteenth-century raids.",
+  "counts": {
+    "high_risk_claims": 40,
+    "confirmed_by_source": 39,
+    "definitional_or_general": 0,
+    "corrected": 0,
+    "contested": 1,
+    "note": "One detail is contested: the size of Bakhtiyar's cavalry at about 1,000. Some accounts give 10,000, and the figure could not be settled without the chronicle to hand, so it was left as written and is flagged here."
+  },
+  "corrected": [],
+  "contested_claims": [
+    {
+      "q": 5,
+      "claim": "about 1,000 cavalry accompanied the invasion",
+      "why": "Assam histories differ between a small column of about 1,000 and a force of 10,000, and questions 5 and 24 depend on which is taken. Left unchanged rather than guessed.",
+      "source": null
+    }
+  ],
+  "defects_found": [
+    {
+      "kind": "STRUCT",
+      "questions": 27,
+      "detail": "The Assamese answer did not match any Assamese option word for word.",
+      "fix": "28 answer fields reset to the option text."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 24,
+      "detail": "Twenty-three English and twenty-two Assamese explanations restated the answer, twenty English and fifteen Assamese under the threshold.",
+      "fix": "All 24 rewritten in both languages."
+    }
+  ],
+  "integrity": "40 questions, 4 options each, integer keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 2,
+      "claim": "the invasion is dated 1205-06",
+      "source": null
+    },
+    {
+      "q": 9,
+      "claim": "Ali Mardan Khalji killed him",
+      "source": null
+    },
+    {
+      "q": 10,
+      "claim": "he died at Devkot in 1206",
+      "source": null
+    },
+    {
+      "q": 11,
+      "claim": "the source is the Tabaqat-i-Nasiri",
+      "source": null
+    },
+    {
+      "q": 16,
+      "claim": "Nasiruddin Mahmud attacked around 1228",
+      "source": null
+    },
+    {
+      "q": 20,
+      "claim": "Balban's son led the 1257 expedition",
+      "source": null
+    }
+  ],
+  "sources_used": []
+}

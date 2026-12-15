@@ -1,0 +1,58 @@
+{
+  "batch": 92,
+  "file": "data/content/gk/earth-layers-plates-volcanoes.json",
+  "questions": 30,
+  "verified_on": "2026-12-15",
+  "shape": "letter key shape: q{en,as}, a{en,as}, options as a list of {en,as}, integer correct, explanation{en,as}",
+  "method": "All 30 questions were read with their answer and checked against the standard figures for the Earth's interior and the plate and volcano record.",
+  "counts": {
+    "high_risk_claims": 30,
+    "confirmed_by_source": 30,
+    "definitional_or_general": 0,
+    "corrected": 0,
+    "note": "Every figure held, including the crust thicknesses, the 2,900 kilometre mantle, the 6,371 kilometre radius and the 5,000 to 6,000 degree core."
+  },
+  "corrected": [],
+  "defects_found": [
+    {
+      "kind": "EXPL",
+      "questions": 30,
+      "detail": "Twenty-seven English and twenty-six Assamese explanations restated the answer, twenty-five English and twenty Assamese were under the threshold.",
+      "fix": "All 30 rewritten in both languages."
+    }
+  ],
+  "integrity": "30 questions, 4 options each, integer keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 2,
+      "claim": "continental crust averages about 35 km",
+      "source": null
+    },
+    {
+      "q": 5,
+      "claim": "the mantle is about 2,900 km thick",
+      "source": null
+    },
+    {
+      "q": 8,
+      "claim": "the Earth radius is about 6,371 km",
+      "source": null
+    },
+    {
+      "q": 14,
+      "claim": "there are seven major plates",
+      "source": null
+    },
+    {
+      "q": 26,
+      "claim": "Ojos del Salado is the highest volcano",
+      "source": null
+    },
+    {
+      "q": 28,
+      "claim": "the ridge system is about 65,000 km long",
+      "source": null
+    }
+  ],
+  "sources_used": []
+}

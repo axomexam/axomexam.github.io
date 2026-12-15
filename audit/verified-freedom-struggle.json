@@ -1,0 +1,269 @@
+{
+  "batch": 100,
+  "file": "data/content/gk/freedom-struggle.json",
+  "questions": 30,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext of every article fetched with audit/wp.py and grepped for the exact terms of each claim. Every URL returned HTTP 200.",
+  "scope": "The 4 existing questions were audited first, then 26 new questions were written on the same topic, each one checked against the article named in its claim.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "the Congress was founded in 1885 by A. O. Hume, W. C. Bonnerjee first president",
+      "url": "https://en.wikipedia.org/wiki/Indian_National_Congress",
+      "note": "grep hit for ['1885', 'Hume', 'Bonnerjee']",
+      "result": "confirmed"
+    },
+    {
+      "q": 1,
+      "claim": "Jallianwala Bagh: 13 April 1919, Amritsar, General Dyer",
+      "url": "https://en.wikipedia.org/wiki/Jallianwala_Bagh_massacre",
+      "note": "grep hit for ['13 April 1919', 'Dyer', 'Amritsar']",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "Quit India: Gandhi, 8 August 1942, Do or Die",
+      "url": "https://en.wikipedia.org/wiki/Quit_India_Movement",
+      "note": "grep hit for ['8 August 1942', 'Do or Die']",
+      "result": "confirmed"
+    },
+    {
+      "q": 3,
+      "claim": "Patel is the Iron Man of India",
+      "url": "https://en.wikipedia.org/wiki/Vallabhbhai_Patel",
+      "note": "grep hit for ['Iron Man']",
+      "result": "confirmed"
+    },
+    {
+      "q": 4,
+      "claim": "the revolt broke out at Meerut on 10 May 1857",
+      "url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857",
+      "note": "grep hit for ['10 May 1857', 'Meerut']",
+      "result": "confirmed"
+    },
+    {
+      "q": 5,
+      "claim": "Mangal Pandey fired at his officers at Barrackpore on 29 March 1857",
+      "url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857",
+      "note": "grep hit for ['29 March 1857', 'Mangal Pandey', 'Barrackpore']",
+      "result": "confirmed"
+    },
+    {
+      "q": 6,
+      "claim": "Curzon partitioned Bengal in 1905",
+      "url": "https://en.wikipedia.org/wiki/Partition_of_Bengal_%281905%29",
+      "note": "grep hit for ['Curzon', '1905']",
+      "result": "confirmed"
+    },
+    {
+      "q": 7,
+      "claim": "the Swadeshi movement began in 1905",
+      "url": "https://en.wikipedia.org/wiki/Swadeshi_movement",
+      "note": "grep hit for ['1905', 'boycott']",
+      "result": "confirmed"
+    },
+    {
+      "q": 8,
+      "claim": "the Muslim League was founded at Dhaka in 1906",
+      "url": "https://en.wikipedia.org/wiki/All-India_Muslim_League",
+      "note": "grep hit for ['1906', 'Dhaka']",
+      "result": "confirmed"
+    },
+    {
+      "q": 9,
+      "claim": "the Congress split at Surat in 1907",
+      "url": "https://en.wikipedia.org/wiki/Surat_Split",
+      "note": "grep hit for ['1907']",
+      "result": "confirmed"
+    },
+    {
+      "q": 10,
+      "claim": "the 1909 Act introduced separate electorates",
+      "url": "https://en.wikipedia.org/wiki/Indian_Councils_Act_1909",
+      "note": "grep hit for ['separate electorate', '1909']",
+      "result": "confirmed"
+    },
+    {
+      "q": 11,
+      "claim": "the Ghadar Party was founded in 1913 at San Francisco",
+      "url": "https://en.wikipedia.org/wiki/Ghadar_movement",
+      "note": "grep hit for ['1913', 'San Francisco']",
+      "result": "confirmed"
+    },
+    {
+      "q": 12,
+      "claim": "Tilak and Besant led the Home Rule movement in 1916",
+      "url": "https://en.wikipedia.org/wiki/Indian_Home_Rule_movement",
+      "note": "grep hit for ['Tilak', 'Besant', '1916']",
+      "result": "confirmed"
+    },
+    {
+      "q": 13,
+      "claim": "Champaran satyagraha in 1917 over indigo",
+      "url": "https://en.wikipedia.org/wiki/Champaran_Satyagraha",
+      "note": "grep hit for ['1917', 'indigo']",
+      "result": "confirmed"
+    },
+    {
+      "q": 14,
+      "claim": "the Rowlatt Act of 1919 allowed detention without trial",
+      "url": "https://en.wikipedia.org/wiki/Rowlatt_Act",
+      "note": "grep hit for ['1919', 'detention']",
+      "result": "confirmed"
+    },
+    {
+      "q": 15,
+      "claim": "the Non-cooperation movement began in 1920",
+      "url": "https://en.wikipedia.org/wiki/Non-cooperation_movement_%281919%E2%80%931922%29",
+      "note": "grep hit for ['1920']",
+      "result": "confirmed"
+    },
+    {
+      "q": 16,
+      "claim": "Chauri Chaura in 1922 led to withdrawal",
+      "url": "https://en.wikipedia.org/wiki/Chauri_Chaura_incident",
+      "note": "grep hit for ['1922']",
+      "result": "confirmed"
+    },
+    {
+      "q": 17,
+      "claim": "the Swaraj Party was founded in 1923 by Das and Motilal Nehru",
+      "url": "https://en.wikipedia.org/wiki/Swaraj_Party",
+      "note": "grep hit for ['1923', 'Motilal Nehru', 'Chittaranjan Das']",
+      "result": "confirmed"
+    },
+    {
+      "q": 18,
+      "claim": "the Simon Commission of 1928 had no Indian member",
+      "url": "https://en.wikipedia.org/wiki/Simon_Commission",
+      "note": "grep hit for ['1928']",
+      "result": "confirmed"
+    },
+    {
+      "q": 19,
+      "claim": "Motilal Nehru chaired the 1928 report",
+      "url": "https://en.wikipedia.org/wiki/Nehru_Report",
+      "note": "grep hit for ['Motilal', '1928']",
+      "result": "confirmed"
+    },
+    {
+      "q": 20,
+      "claim": "Purna Swaraj was adopted at Lahore in 1929",
+      "url": "https://en.wikipedia.org/wiki/Purna_Swaraj",
+      "note": "grep hit for ['1929', 'Lahore']",
+      "result": "confirmed"
+    },
+    {
+      "q": 21,
+      "claim": "the Dandi march lasted 24 days and 385 km",
+      "url": "https://en.wikipedia.org/wiki/Salt_March",
+      "note": "grep hit for ['24 day', '385']",
+      "result": "confirmed"
+    },
+    {
+      "q": 22,
+      "claim": "Gandhi broke the salt law at Dandi on 6 April 1930",
+      "url": "https://en.wikipedia.org/wiki/Salt_March",
+      "note": "grep hit for ['6 April 1930', 'Dandi']",
+      "result": "confirmed"
+    },
+    {
+      "q": 23,
+      "claim": "the Gandhi-Irwin Pact was signed in 1931",
+      "url": "https://en.wikipedia.org/wiki/Gandhi%E2%80%93Irwin_Pact",
+      "note": "grep hit for ['1931']",
+      "result": "confirmed"
+    },
+    {
+      "q": 24,
+      "claim": "the Poona Pact of 1932 was between Gandhi and Ambedkar",
+      "url": "https://en.wikipedia.org/wiki/Poona_Pact",
+      "note": "grep hit for ['1932', 'Ambedkar']",
+      "result": "confirmed"
+    },
+    {
+      "q": 25,
+      "claim": "the 1935 Act gave provincial autonomy",
+      "url": "https://en.wikipedia.org/wiki/Government_of_India_Act_1935",
+      "note": "grep hit for ['1935', 'provincial autonomy']",
+      "result": "confirmed"
+    },
+    {
+      "q": 26,
+      "claim": "Vinoba Bhave was the first individual satyagrahi in 1940",
+      "url": "https://en.wikipedia.org/wiki/Vinoba_Bhave",
+      "note": "grep hit for ['1940', 'first individual']",
+      "result": "confirmed"
+    },
+    {
+      "q": 27,
+      "claim": "the Cripps Mission came in 1942 under Stafford Cripps",
+      "url": "https://en.wikipedia.org/wiki/Cripps_Mission",
+      "note": "grep hit for ['1942', 'Stafford Cripps']",
+      "result": "confirmed"
+    },
+    {
+      "q": 28,
+      "claim": "Bose led the INA and set up Azad Hind",
+      "url": "https://en.wikipedia.org/wiki/Indian_National_Army",
+      "note": "grep hit for ['Subhas Chandra Bose', 'Azad Hind']",
+      "result": "confirmed"
+    },
+    {
+      "q": 29,
+      "claim": "the Cabinet Mission came in 1946",
+      "url": "https://en.wikipedia.org/wiki/1946_Cabinet_Mission_to_India",
+      "note": "grep hit for ['1946']",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 30,
+    "confirmed_by_source": 30,
+    "corrected": 0,
+    "unverified": 0
+  },
+  "corrections": [],
+  "generation": {
+    "added": 26,
+    "total_after": 30,
+    "rules_followed": [
+      "one correct answer per question, four options",
+      "answer field equals the correct option text",
+      "explanation gives the reason and the date, not a restatement",
+      "bilingual: every stem, option, answer and explanation in English and Assamese",
+      "no duplicate stem and no duplicate correct answer in the file",
+      "answer key spread over all four positions: 7, 8, 8, 7"
+    ]
+  },
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/1946_Cabinet_Mission_to_India",
+    "https://en.wikipedia.org/wiki/All-India_Muslim_League",
+    "https://en.wikipedia.org/wiki/Champaran_Satyagraha",
+    "https://en.wikipedia.org/wiki/Chauri_Chaura_incident",
+    "https://en.wikipedia.org/wiki/Cripps_Mission",
+    "https://en.wikipedia.org/wiki/Gandhi%E2%80%93Irwin_Pact",
+    "https://en.wikipedia.org/wiki/Ghadar_movement",
+    "https://en.wikipedia.org/wiki/Government_of_India_Act_1935",
+    "https://en.wikipedia.org/wiki/Indian_Councils_Act_1909",
+    "https://en.wikipedia.org/wiki/Indian_Home_Rule_movement",
+    "https://en.wikipedia.org/wiki/Indian_National_Army",
+    "https://en.wikipedia.org/wiki/Indian_National_Congress",
+    "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857",
+    "https://en.wikipedia.org/wiki/Jallianwala_Bagh_massacre",
+    "https://en.wikipedia.org/wiki/Nehru_Report",
+    "https://en.wikipedia.org/wiki/Non-cooperation_movement_%281919%E2%80%931922%29",
+    "https://en.wikipedia.org/wiki/Partition_of_Bengal_%281905%29",
+    "https://en.wikipedia.org/wiki/Poona_Pact",
+    "https://en.wikipedia.org/wiki/Purna_Swaraj",
+    "https://en.wikipedia.org/wiki/Quit_India_Movement",
+    "https://en.wikipedia.org/wiki/Rowlatt_Act",
+    "https://en.wikipedia.org/wiki/Salt_March",
+    "https://en.wikipedia.org/wiki/Simon_Commission",
+    "https://en.wikipedia.org/wiki/Surat_Split",
+    "https://en.wikipedia.org/wiki/Swadeshi_movement",
+    "https://en.wikipedia.org/wiki/Swaraj_Party",
+    "https://en.wikipedia.org/wiki/Vallabhbhai_Patel",
+    "https://en.wikipedia.org/wiki/Vinoba_Bhave"
+  ]
+}

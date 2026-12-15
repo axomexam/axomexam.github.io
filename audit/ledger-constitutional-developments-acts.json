@@ -1,0 +1,42 @@
+{
+  "batch": 75,
+  "file": "data/content/gk/constitutional-developments-acts.json",
+  "questions": 70,
+  "shape": "letter keys, options as a list of {en, as} objects",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/constitutional-developments-acts.json --check -> PASS (70/70 clean)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS (A=19 27%, B=18 26%, C=17 24%, D=16 23%, longest run 2)",
+  "summary": {
+    "scanned": 70,
+    "wrong_found": 1,
+    "fixed": 1,
+    "already_correct": 69,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 70,
+    "question_level_fixes": 1,
+    "explanation_rewrites": 70,
+    "total_corrections": 71,
+    "language_fixes": 1,
+    "rebalanced": 0,
+    "note": "One error in seventy, and it is the one worth having found: the file said the Congress formed ministries in seven provinces after 1937. The count is eight, and the missing province was Assam, where Gopinath Bordoloi became premier. Everything else in a file thick with dates held: 1909, the Montagu Declaration on 20 August 1917, the 1918 report, 1919, the Simon Commission, all three Round Table Conferences, August 1935, October 1939, the August Offer, Cripps, Wavell, the Cabinet Mission's three members and its A, B, C groups, and 9 December 1946."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/1937_Indian_provincial_elections"
+  ],
+  "factual_fixes": [
+    {
+      "q": 34,
+      "was": "seven provinces",
+      "now": "eight provinces, Assam included under Bordoloi"
+    }
+  ],
+  "language_fixes": 1,
+  "rebalanced": 0,
+  "verification": {
+    "file": "audit/verified-constitutional-developments-acts.json",
+    "high_risk": 70,
+    "confirmed_by_source": 70,
+    "corrected": 1
+  }
+}

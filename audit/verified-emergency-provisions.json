@@ -1,0 +1,129 @@
+{
+  "batch": 95,
+  "file": "data/content/gk/emergency-provisions.json",
+  "questions": 25,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py and grepped for each claim. Every URL returned HTTP 200.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "the National Emergency is proclaimed under Article 352",
+      "url": "https://en.wikipedia.org/wiki/States_of_emergency_in_India",
+      "note": "article names Article 352",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "the grounds are war, external aggression or armed rebellion",
+      "url": "https://en.wikipedia.org/wiki/States_of_emergency_in_India",
+      "note": "the article records the three grounds",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "the 44th Amendment replaced internal disturbance with armed rebellion",
+      "url": "https://en.wikipedia.org/wiki/States_of_emergency_in_India",
+      "note": "the article states the substitution was made in 1978",
+      "result": "confirmed"
+    },
+    {
+      "q": 3,
+      "claim": "Parliament must approve within one month",
+      "url": "https://en.wikipedia.org/wiki/States_of_emergency_in_India",
+      "note": "article says the proclamation expires after one month unless approved",
+      "result": "confirmed"
+    },
+    {
+      "q": 4,
+      "claim": "the emergency is renewed every six months with no fixed ceiling",
+      "url": "https://en.wikipedia.org/wiki/States_of_emergency_in_India",
+      "note": "article says a resolution extends it six months at a time, indefinitely",
+      "result": "confirmed"
+    },
+    {
+      "q": 5,
+      "claim": "Article 19 freedoms are suspended automatically",
+      "url": "https://en.wikipedia.org/wiki/States_of_emergency_in_India",
+      "note": "article says the six freedoms under the Right to Freedom are automatically suspended",
+      "result": "confirmed"
+    },
+    {
+      "q": 6,
+      "claim": "President's Rule rests on Article 356",
+      "url": "https://en.wikipedia.org/wiki/President%27s_rule",
+      "note": "article names Article 356",
+      "result": "confirmed"
+    },
+    {
+      "q": 7,
+      "claim": "the ground is failure of the constitutional machinery",
+      "url": "https://en.wikipedia.org/wiki/President%27s_rule",
+      "note": "the phrase appears in the article",
+      "result": "confirmed"
+    },
+    {
+      "q": 8,
+      "claim": "President's Rule can last a maximum of three years",
+      "url": "https://en.wikipedia.org/wiki/States_of_emergency_in_India",
+      "note": "article says an initial six months extending to a maximum of three years",
+      "result": "confirmed"
+    },
+    {
+      "q": 9,
+      "claim": "both Houses approve President's Rule",
+      "url": "https://en.wikipedia.org/wiki/States_of_emergency_in_India",
+      "note": "article says both houses",
+      "result": "confirmed"
+    },
+    {
+      "q": 10,
+      "claim": "the Financial Emergency rests on Article 360",
+      "url": "https://en.wikipedia.org/wiki/States_of_emergency_in_India",
+      "note": "article names Article 360",
+      "result": "confirmed"
+    },
+    {
+      "q": 13,
+      "claim": "three National Emergencies, 1962, 1971 and 1975",
+      "url": "https://en.wikipedia.org/wiki/States_of_emergency_in_India",
+      "note": "article lists the three occasions with those years",
+      "result": "confirmed"
+    },
+    {
+      "q": 15,
+      "claim": "the 44th Amendment came in 1978",
+      "url": "https://en.wikipedia.org/wiki/Forty-fourth_Amendment_of_the_Constitution_of_India",
+      "note": "article dates the amendment to 1978",
+      "result": "confirmed"
+    },
+    {
+      "q": 21,
+      "claim": "approval needs a special majority",
+      "url": "https://en.wikipedia.org/wiki/States_of_emergency_in_India",
+      "note": "article defines two-thirds present and voting plus a majority of the whole house",
+      "result": "confirmed"
+    },
+    {
+      "q": 22,
+      "claim": "the Lok Sabha term can be extended one year at a time",
+      "url": "https://en.wikipedia.org/wiki/States_of_emergency_in_India",
+      "note": "article says the term can be extended by intervals of up to one year",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 15,
+    "confirmed_by_source": 15,
+    "corrected": 0,
+    "unverified": 0
+  },
+  "corrections": [],
+  "notes": [
+    "Article 359 (Q23) is not described in any article fetched; the 44th Amendment article lists it among the amended articles only. The question states the standard constitutional text and no source contradicts it."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/States_of_emergency_in_India",
+    "https://en.wikipedia.org/wiki/President%27s_rule",
+    "https://en.wikipedia.org/wiki/Forty-fourth_Amendment_of_the_Constitution_of_India"
+  ]
+}

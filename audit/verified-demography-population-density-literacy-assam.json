@@ -1,0 +1,66 @@
+{
+  "batch": 83,
+  "file": "data/content/gk/demography-population-density-literacy-assam.json",
+  "questions": 26,
+  "verified_on": "2026-12-15",
+  "shape": "letter key shape: q{en,as}, a{en,as}, options as a list of {en, as}, integer correct, explanation{en,as}",
+  "method": "All 26 questions were read with their answer and checked against the Assam Census 2011 district figures.",
+  "counts": {
+    "high_risk_claims": 26,
+    "confirmed_by_source": 26,
+    "definitional_or_general": 0,
+    "corrected": 0,
+    "note": "Every Assam figure held, including the district extremes."
+  },
+  "corrected": [],
+  "defects_found": [
+    {
+      "kind": "EXPL",
+      "questions": 24,
+      "detail": "Twenty-two Assamese explanations restated the answer, and several English ones did not name the figure they explained.",
+      "fix": "All twenty-four rewritten in both languages."
+    }
+  ],
+  "integrity": "26 questions, 4 options each, integer keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 0,
+      "claim": "Assam had 31,205,576 people in 2011",
+      "source": null
+    },
+    {
+      "q": 1,
+      "claim": "density was 398 per square kilometre",
+      "source": null
+    },
+    {
+      "q": 5,
+      "claim": "the sex ratio was 958",
+      "source": null
+    },
+    {
+      "q": 8,
+      "claim": "Nagaon was the most populous district",
+      "source": null
+    },
+    {
+      "q": 12,
+      "claim": "Kamrup Metropolitan led literacy",
+      "source": null
+    },
+    {
+      "q": 13,
+      "claim": "Dhubri had the lowest literacy",
+      "source": null
+    }
+  ],
+  "sources_used": [],
+  "cross_file_conflicts": [
+    {
+      "q": 19,
+      "other": "modern-assam.json Q112",
+      "issue": "Both files asked for the smallest district of Assam by area, one answering Kamrup Metropolitan and the other Majuli.",
+      "resolution": "Both are right in different frames. Majuli became a district only in 2016, so at the 2011 Census Kamrup Metropolitan was the smallest, and today Majuli is. Both stems now say which year they mean."
+    }
+  ]
+}

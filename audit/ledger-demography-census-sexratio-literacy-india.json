@@ -1,0 +1,41 @@
+{
+  "batch": 88,
+  "file": "data/content/gk/demography-census-sexratio-literacy-india.json",
+  "questions": 35,
+  "shape": "letter keys, options as a list of {en, as} objects",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/demography-census-sexratio-literacy-india.json --check -> PASS (35/35 clean)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 0,
+    "fixed": 0,
+    "already_correct": 35,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "question_level_fixes": 1,
+    "explanation_rewrites": 35,
+    "total_corrections": 35,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "No wrong answer. The census tables were reproduced correctly: 1.21 billion, 382 density, 943 sex ratio, 74.04 literacy, 919 child sex ratio, Kerala at 1,084 and 93.91, Bihar at 1,106 and 63.82, Haryana at 877, Arunachal at 17, North 24 Parganas the largest district and Lakshadweep the most literate union territory. Every explanation was rewritten in both languages. Retrofit: the high-risk claims were re-checked against the Wikipedia API and Q32 was reworded from 'first complete census' to 'first synchronous decennial census', because the source gives 1872 as the first complete census."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/2011_census_of_India",
+    "https://en.wikipedia.org/wiki/Census_in_India",
+    "https://en.wikipedia.org/wiki/Census_in_British_India",
+    "https://en.wikipedia.org/wiki/Literacy_in_India",
+    "https://en.wikipedia.org/wiki/Assam",
+    "https://en.wikipedia.org/wiki/Kerala"
+  ],
+  "factual_fixes": [],
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "verification": {
+    "file": "audit/verified-demography-census-sexratio-literacy-india.json",
+    "high_risk": 35,
+    "confirmed_by_source": 35,
+    "corrected": 0
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "batch": 93,
+  "file": "data/content/gk/earth-rotation-revolution-seasons.json",
+  "questions": 25,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext of each article fetched with audit/wp.py and grepped for the claim. Every URL returned HTTP 200.",
+  "retrofit_note": "First signed off with no source URLs, which breaks R15. Re-checked here and the URLs recorded.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "rotation is the spin on the axis from west to east",
+      "url": "https://en.wikipedia.org/wiki/Earth%27s_rotation",
+      "note": "the article says Earth rotates eastward",
+      "result": "confirmed"
+    },
+    {
+      "q": 1,
+      "claim": "one rotation takes about 24 hours",
+      "url": "https://en.wikipedia.org/wiki/Earth%27s_rotation",
+      "note": "24 hours",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "revolution is the movement around the Sun",
+      "url": "https://en.wikipedia.org/wiki/Earth%27s_orbit",
+      "note": "orbit around the Sun",
+      "result": "confirmed"
+    },
+    {
+      "q": 3,
+      "claim": "one revolution takes about 365.25 days",
+      "url": "https://en.wikipedia.org/wiki/Earth%27s_orbit",
+      "note": "365.25 appears",
+      "result": "confirmed"
+    },
+    {
+      "q": 4,
+      "claim": "the axial tilt is about 23.5 degrees",
+      "url": "https://en.wikipedia.org/wiki/Axial_tilt",
+      "note": "the article gives 23.44, the value the school figure 23.5 rounds",
+      "result": "confirmed"
+    },
+    {
+      "q": 5,
+      "claim": "tilt plus revolution causes the seasons",
+      "url": "https://en.wikipedia.org/wiki/Season",
+      "note": "the article names axial tilt",
+      "result": "confirmed"
+    },
+    {
+      "q": 7,
+      "claim": "a leap year has 366 days",
+      "url": "https://en.wikipedia.org/wiki/Leap_year",
+      "note": "366",
+      "result": "confirmed"
+    },
+    {
+      "q": 8,
+      "claim": "summer solstice falls around 21 June",
+      "url": "https://en.wikipedia.org/wiki/Solstice",
+      "note": "21 June",
+      "result": "confirmed"
+    },
+    {
+      "q": 9,
+      "claim": "winter solstice falls around 22 December",
+      "url": "https://en.wikipedia.org/wiki/Solstice",
+      "note": "22 December",
+      "result": "confirmed"
+    },
+    {
+      "q": 11,
+      "claim": "the vernal equinox falls around 21 March",
+      "url": "https://en.wikipedia.org/wiki/Equinox",
+      "note": "21 March",
+      "result": "confirmed"
+    },
+    {
+      "q": 12,
+      "claim": "the autumnal equinox falls around 23 September",
+      "url": "https://en.wikipedia.org/wiki/Equinox",
+      "note": "23 September",
+      "result": "confirmed"
+    },
+    {
+      "q": 13,
+      "claim": "the orbital plane is the ecliptic",
+      "url": "https://en.wikipedia.org/wiki/Ecliptic",
+      "note": "orbital plane",
+      "result": "confirmed"
+    },
+    {
+      "q": 16,
+      "claim": "Earth rotates from west to east",
+      "url": "https://en.wikipedia.org/wiki/Earth%27s_rotation",
+      "note": "eastward, prograde motion",
+      "result": "confirmed"
+    },
+    {
+      "q": 19,
+      "claim": "the tropics sit at 23.5 north and south",
+      "url": "https://en.wikipedia.org/wiki/Axial_tilt",
+      "note": "23.44",
+      "result": "confirmed"
+    },
+    {
+      "q": 21,
+      "claim": "a solar day is 24 hours",
+      "url": "https://en.wikipedia.org/wiki/Earth%27s_rotation",
+      "note": "24 hours",
+      "result": "confirmed"
+    },
+    {
+      "q": 22,
+      "claim": "the midnight sun begins at the Arctic Circle, 66.5 north",
+      "url": "https://en.wikipedia.org/wiki/Arctic_Circle",
+      "note": "66.5",
+      "result": "confirmed"
+    },
+    {
+      "q": 23,
+      "claim": "perihelion falls around 3 January",
+      "url": "https://en.wikipedia.org/wiki/Earth%27s_orbit",
+      "note": "the article states perihelion occurs around 3 January",
+      "result": "confirmed"
+    },
+    {
+      "q": 24,
+      "claim": "aphelion falls around 4 July",
+      "url": "https://en.wikipedia.org/wiki/Earth%27s_orbit",
+      "note": "the article states aphelion occurs around 4 July",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 18,
+    "confirmed_by_source": 18,
+    "corrected": 0,
+    "unverified": 0
+  },
+  "rounding_notes": [
+    {
+      "q": 4,
+      "note": "the question says about 23.5 degrees; Axial tilt gives 23.44. This is the usual rounding and the stem already says about."
+    }
+  ],
+  "corrections": [],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Apsis",
+    "https://en.wikipedia.org/wiki/Arctic_Circle",
+    "https://en.wikipedia.org/wiki/Axial_tilt",
+    "https://en.wikipedia.org/wiki/Earth%27s_orbit",
+    "https://en.wikipedia.org/wiki/Earth%27s_rotation",
+    "https://en.wikipedia.org/wiki/Ecliptic",
+    "https://en.wikipedia.org/wiki/Equinox",
+    "https://en.wikipedia.org/wiki/Leap_year",
+    "https://en.wikipedia.org/wiki/Season",
+    "https://en.wikipedia.org/wiki/Solstice"
+  ]
+}

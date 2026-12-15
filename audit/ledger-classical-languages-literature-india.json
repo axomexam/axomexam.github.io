@@ -1,0 +1,42 @@
+{
+  "batch": 71,
+  "file": "data/content/gk/classical-languages-literature-india.json",
+  "questions": 30,
+  "shape": "letter keys, options as a list of {en, as} objects",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/classical-languages-literature-india.json --check -> PASS (30/30 clean)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS (A=9 30%, B=7 23%, C=7 23%, D=7 23%, longest run 2)",
+  "summary": {
+    "scanned": 30,
+    "wrong_found": 1,
+    "fixed": 1,
+    "already_correct": 29,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 30,
+    "question_level_fixes": 1,
+    "explanation_rewrites": 30,
+    "total_corrections": 31,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "One error, and it is the one that matters most on an Assamese site: the file said India has six classical languages. Assamese, Bengali, Marathi, Pali and Prakrit were given the status in October 2024, so the count is eleven and Assamese is on the list. The question was rebuilt around that, naming the five additions and the month. Everything else held: Tamil in 2004, the Sangam dates, Tolkappiyam, the five Tamil epics, Kalidasa's four plays and poems, Panini, Kautilya, Bharata Muni, Vishnu Sharma, Jayadeva and Ashvaghosha."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Classical_Languages_of_India"
+  ],
+  "factual_fixes": [
+    {
+      "q": 0,
+      "was": "six classical languages",
+      "now": "eleven, five added October 2024 including Assamese"
+    }
+  ],
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "verification": {
+    "file": "audit/verified-classical-languages-literature-india.json",
+    "high_risk": 30,
+    "confirmed_by_source": 13,
+    "corrected": 1
+  }
+}

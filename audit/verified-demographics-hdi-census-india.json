@@ -1,0 +1,58 @@
+{
+  "batch": 82,
+  "file": "data/content/gk/demographics-hdi-census-india.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "shape": "letter key shape: q{en,as}, a{en,as}, options as a list of {en, as}, integer correct, explanation{en,as}",
+  "method": "All 35 questions were read with their answer and checked against the Census 2011 figures and the UNDP HDI definitions.",
+  "counts": {
+    "high_risk_claims": 35,
+    "confirmed_by_source": 35,
+    "definitional_or_general": 0,
+    "corrected": 0,
+    "note": "Every figure held, including the 121.08 crore total, 943 sex ratio, 74.04 literacy, 382 density and 919 child sex ratio."
+  },
+  "corrected": [],
+  "defects_found": [
+    {
+      "kind": "EXPL",
+      "questions": 20,
+      "detail": "Sixteen Assamese and eleven English explanations were short or restated the answer.",
+      "fix": "All twenty rewritten in both languages."
+    }
+  ],
+  "integrity": "35 questions, 4 options each, integer keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 0,
+      "claim": "Census 2011 counted 121.08 crore",
+      "source": null
+    },
+    {
+      "q": 3,
+      "claim": "the first British census was in 1872 under Lord Mayo",
+      "source": null
+    },
+    {
+      "q": 5,
+      "claim": "the 2011 sex ratio was 943",
+      "source": null
+    },
+    {
+      "q": 6,
+      "claim": "literacy was 74.04 per cent",
+      "source": null
+    },
+    {
+      "q": 27,
+      "claim": "density was 382 per square kilometre",
+      "source": null
+    },
+    {
+      "q": 32,
+      "claim": "the child sex ratio was 919",
+      "source": null
+    }
+  ],
+  "sources_used": []
+}

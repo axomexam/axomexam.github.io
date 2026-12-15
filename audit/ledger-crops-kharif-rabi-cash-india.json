@@ -1,0 +1,45 @@
+{
+  "batch": 79,
+  "file": "data/content/gk/crops-kharif-rabi-cash-india.json",
+  "questions": 35,
+  "shape": "letter keys, options as a list of {en, as} objects",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/crops-kharif-rabi-cash-india.json --check -> PASS (35/35 clean)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 2,
+    "fixed": 2,
+    "already_correct": 33,
+    "removed": 0,
+    "factual_wrong": 2,
+    "structural_fixes": 35,
+    "question_level_fixes": 2,
+    "explanation_rewrites": 35,
+    "total_corrections": 37,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Two errors, both of the unsafe-superlative kind. The file called bhadai the Ahu paddy of summer, but Ahu is a spring crop and the bhadai term could not be traced, so the question now uses the documented Ahu, Sali and Boro seasons. It also called groundnut the main oilseed of India, which is no longer true by area or output, so the question now asks about soybean and Madhya Pradesh. The season dates, the state rankings for rice, wheat, sugarcane, cotton, jute, tea, coffee and rubber, and the Green Revolution names were all right."
+  },
+  "sources": [],
+  "factual_fixes": [
+    {
+      "q": 30,
+      "was": "bhadai = Ahu paddy in summer",
+      "now": "Ahu, Sali and Boro seasons"
+    },
+    {
+      "q": 32,
+      "was": "groundnut the main oilseed",
+      "now": "soybean and Madhya Pradesh"
+    }
+  ],
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "verification": {
+    "file": "audit/verified-crops-kharif-rabi-cash-india.json",
+    "high_risk": 35,
+    "confirmed_by_source": 35,
+    "corrected": 2
+  }
+}

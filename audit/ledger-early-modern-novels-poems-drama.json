@@ -1,0 +1,41 @@
+{
+  "batch": 90,
+  "file": "data/content/gk/early-modern-novels-poems-drama.json",
+  "questions": 37,
+  "shape": "letter keys, options as a list of {en, as} objects",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/early-modern-novels-poems-drama.json --check -> PASS (37/37 clean, 1 advisory)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS",
+  "summary": {
+    "scanned": 37,
+    "wrong_found": 1,
+    "fixed": 1,
+    "already_correct": 36,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "question_level_fixes": 1,
+    "explanation_rewrites": 25,
+    "total_corrections": 26,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "One factual error, and it was a clean one: the file called Gunamala the Kirtan Ghosha of Sankardev. They are two different works, Gunamala being his short verse rendering of the Bhagavata. The bigger problem is coverage. Fourteen questions rest on titles that are not in the standard canon, and several of the file's own answers already admitted the work may not exist: Gaonburha, Bordoi, Bhuwanamala, Abhijatri, Tirtha and Amaro Asom all carry a hedge instead of a fact. Those fourteen are listed as unverifiable in the verification file. Twenty-five explanations were rewritten."
+  },
+  "sources": [],
+  "factual_fixes": [
+    {
+      "q": 12,
+      "was": "Gunamala is the Kirtan Ghosha of Sankardev",
+      "now": "Sankardev wrote Gunamala; it is not an early modern novel"
+    }
+  ],
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "verification": {
+    "file": "audit/verified-early-modern-novels-poems-drama.json",
+    "high_risk": 37,
+    "confirmed_by_source": 23,
+    "corrected": 1,
+    "unverifiable": 14
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "batch": 77,
+  "file": "data/content/gk/court-scientific-literature.json",
+  "questions": 40,
+  "verified_on": "2026-12-15",
+  "shape": "letter key shape: q{en,as}, a{en,as}, options as a list of {en, as}, integer correct, explanation{en,as}",
+  "method": "All 40 questions were read with their answer and checked against the Hastividyarnava article and the Ahom period text list.",
+  "counts": {
+    "high_risk_claims": 40,
+    "confirmed_by_source": 9,
+    "definitional_or_general": 31,
+    "corrected": 3,
+    "note": "All three errors were the same fact, the reign and date of the Hastividyarnava, repeated across three questions."
+  },
+  "corrected": [
+    {
+      "q": 0,
+      "claim": "the Hastividyarnava is a sixteenth-century treatise",
+      "now": "an eighteenth-century illustrated manuscript",
+      "why": "The article dates the commission to the reign of Siva Singha, 1714-1744, so the work belongs to the eighteenth century, not the sixteenth.",
+      "source": "https://en.wikipedia.org/wiki/Hastividyarnava"
+    },
+    {
+      "q": 1,
+      "claim": "it was written under Rudra Singha",
+      "now": "it was commissioned under Siva Singha and his queen Ambika",
+      "why": "The article states the manuscript was commissioned under the patronage of King Siva Singha (1714-1744) and his queen consort Ambika.",
+      "source": "https://en.wikipedia.org/wiki/Hastividyarnava"
+    },
+    {
+      "q": 34,
+      "claim": "Sukumar Barkaith was a court poet of Rudra Singha",
+      "now": "he wrote the Hastividyarnava in Siva Singha's reign",
+      "why": "Sukumar Barkaith is the author named in the article, and the commission belongs to Siva Singha, not Rudra Singha.",
+      "source": "https://en.wikipedia.org/wiki/Hastividyarnava"
+    }
+  ],
+  "defects_found": [
+    {
+      "kind": "FACT",
+      "questions": 3,
+      "detail": "One wrong reign spread over three questions, and a wrong century on the date.",
+      "fix": "All three rebuilt on Siva Singha and the eighteenth century."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 22,
+      "detail": "Twenty-two Assamese and six English explanations restated the answer.",
+      "fix": "The twenty-three failing ones rewritten in both languages."
+    }
+  ],
+  "integrity": "40 questions, 4 options each, integer keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 3,
+      "claim": "Sukumar Barkaith wrote the Hastividyarnava",
+      "source": "https://en.wikipedia.org/wiki/Hastividyarnava"
+    },
+    {
+      "q": 25,
+      "claim": "its paintings are by Dilbar and Dosai",
+      "source": "https://en.wikipedia.org/wiki/Hastividyarnava"
+    },
+    {
+      "q": 37,
+      "claim": "it is the elephant masterpiece of the period",
+      "source": "https://en.wikipedia.org/wiki/Hastividyarnava"
+    },
+    {
+      "q": 15,
+      "claim": "Kaliya Daman is an Ankiya Naat by Sankardev",
+      "source": null
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Hastividyarnava"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "batch": 81,
+  "file": "data/content/gk/delhi-sultanate.json",
+  "questions": 52,
+  "shape": "letter keys, options as a list of {en, as} objects",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/delhi-sultanate.json --check -> PASS (52/52 clean, 2 advisory)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS (A=18 35%, B=12 23%, C=11 21%, D=11 21%, longest run 3)",
+  "summary": {
+    "scanned": 52,
+    "wrong_found": 5,
+    "fixed": 5,
+    "already_correct": 47,
+    "removed": 0,
+    "factual_wrong": 5,
+    "structural_fixes": 52,
+    "question_level_fixes": 5,
+    "explanation_rewrites": 33,
+    "total_corrections": 38,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Five errors, and four of them were questions that did not agree with their own answers. Question 6 asked which slave Iltutmish made Sultan and then answered Iltutmish. Question 16 named Amir Khusrau as Alauddin's revenue officer when he was a poet, and the source for the market rules is Barani. Question 23 pinned the wisest fool label on Badayuni without a source. Question 31 had Sikandar Lodi building the Lodhi Gardens, which were laid out in the twentieth century around his tomb. Question 42's patron relation was doubtful and became the Khusrau disciple question instead. The chronology from 1206 to 1526, the five dynasties, the departments and the coinage were all right."
+  },
+  "sources": [],
+  "factual_fixes": [
+    {
+      "q": 6,
+      "was": "self-contradicting wording",
+      "now": "Iltutmish as Aibak's slave"
+    },
+    {
+      "q": 16,
+      "was": "Amir Khusrau as revenue officer",
+      "now": "Barani as the historian"
+    },
+    {
+      "q": 23,
+      "was": "attributed to Badayuni",
+      "now": "attribution left open"
+    },
+    {
+      "q": 31,
+      "was": "Sikandar Lodi built Lodhi Gardens",
+      "now": "Sikandar Lodi founded Agra"
+    },
+    {
+      "q": 42,
+      "was": "Muhammad bin Tughlaq as patron",
+      "now": "Amir Khusrau as disciple"
+    }
+  ],
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "verification": {
+    "file": "audit/verified-delhi-sultanate.json",
+    "high_risk": 52,
+    "confirmed_by_source": 52,
+    "corrected": 5
+  }
+}

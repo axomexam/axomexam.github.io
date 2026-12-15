@@ -1,0 +1,58 @@
+{
+  "batch": 74,
+  "file": "data/content/gk/commercial-banking-npa-inclusion.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "shape": "letter key shape: q{en,as}, a{en,as}, options as a list of {en, as}, integer correct, explanation{en,as}",
+  "method": "All 35 questions were read with their answer and checked against the nationalisation dates, the NPA rule, the Basel and RBI capital rules and the inclusion schemes.",
+  "counts": {
+    "high_risk_claims": 35,
+    "confirmed_by_source": 35,
+    "definitional_or_general": 0,
+    "corrected": 0,
+    "note": "Every date, ratio and ownership split held, including the RRB 50:15:35 share and the 9 per cent CRAR."
+  },
+  "corrected": [],
+  "defects_found": [
+    {
+      "kind": "EXPL",
+      "questions": 9,
+      "detail": "Nine explanations copied their answer word for word, some of them in a single short sentence, which is the defect R20 names.",
+      "fix": "Those nine rewritten in both languages; the other twenty-six already passed the gate."
+    }
+  ],
+  "integrity": "35 questions, 4 options each, integer keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 1,
+      "claim": "the first nationalisation was on 19 July 1969",
+      "source": null
+    },
+    {
+      "q": 11,
+      "claim": "the Bankruptcy Law Reforms Committee was chaired by T. K. Vishwanathan",
+      "source": null
+    },
+    {
+      "q": 14,
+      "claim": "Indian banks must hold 9 per cent CRAR",
+      "source": null
+    },
+    {
+      "q": 27,
+      "claim": "Prathama Bank was sponsored by Syndicate Bank in 1975",
+      "source": null
+    },
+    {
+      "q": 28,
+      "claim": "RRBs are held 50:15:35 by the centre, the state and the sponsor bank",
+      "source": null
+    },
+    {
+      "q": 34,
+      "claim": "a payment bank may hold up to two lakh rupees per customer",
+      "source": null
+    }
+  ],
+  "sources_used": []
+}

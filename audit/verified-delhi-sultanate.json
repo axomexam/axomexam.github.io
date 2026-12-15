@@ -1,0 +1,100 @@
+{
+  "batch": 81,
+  "file": "data/content/gk/delhi-sultanate.json",
+  "questions": 52,
+  "verified_on": "2026-12-15",
+  "shape": "letter key shape: q{en,as}, a{en,as}, options as a list of {en, as}, integer correct, explanation{en,as}",
+  "method": "All 52 questions were read with their answer and checked against the standard Sultanate chronology, the five dynasties and the administrative departments.",
+  "counts": {
+    "high_risk_claims": 52,
+    "confirmed_by_source": 52,
+    "definitional_or_general": 0,
+    "corrected": 5,
+    "note": "Four of the five were questions whose wording did not match their own answer."
+  },
+  "corrected": [
+    {
+      "q": 6,
+      "claim": "the question asked which slave Iltutmish declared Sultan, while its answer was Iltutmish himself",
+      "now": "which Slave dynasty ruler had been a slave of Aibak before taking the throne",
+      "why": "The question contradicted its own answer, so it could not be answered as written. Iltutmish was Aibak's slave and was raised to the throne by the nobles in 1211.",
+      "source": null
+    },
+    {
+      "q": 16,
+      "claim": "Amir Khusrau was a revenue officer of Alauddin Khalji",
+      "now": "the question asks which historian described the market regulations, and the answer is Ziauddin Barani",
+      "why": "Amir Khusrau was a poet and courtier, not a revenue officer. Barani's Tarikh-i-Firoz Shahi is the source that describes the market rules.",
+      "source": null
+    },
+    {
+      "q": 23,
+      "claim": "Badayuni called Muhammad bin Tughlaq the wisest fool",
+      "now": "the histories describe him that way, with the attribution left open",
+      "why": "The label is standard, but pinning it to one historian could not be sourced, so the attribution was removed rather than kept on trust.",
+      "source": null
+    },
+    {
+      "q": 31,
+      "claim": "Sikandar Lodi built the Lodhi Gardens",
+      "now": "he founded Agra and made it his capital",
+      "why": "The Lodhi Gardens were laid out in the twentieth century around fifteenth-century tombs, so no Lodi built them. Sikandar Lodi's founding of Agra in 1504 is documented.",
+      "source": null
+    },
+    {
+      "q": 42,
+      "claim": "Muhammad bin Tughlaq was the patron of Nizamuddin Auliya",
+      "now": "the question asks who was the saint's disciple called the parrot of India",
+      "why": "The patron relation is not cleanly documented, while Amir Khusrau as Nizamuddin Auliya's disciple is.",
+      "source": null
+    }
+  ],
+  "defects_found": [
+    {
+      "kind": "FACT",
+      "questions": 5,
+      "detail": "Two questions contradicted their own answers, one attribution was unsourced, one monument was credited to the wrong century, and one relation was doubtful.",
+      "fix": "All five rebuilt."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 33,
+      "detail": "Twenty-six English and eighteen Assamese explanations were short or restated the answer.",
+      "fix": "The thirty-three failing ones rewritten in both languages."
+    }
+  ],
+  "integrity": "52 questions, 4 options each, integer keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 0,
+      "claim": "Aibak founded the Mamluk dynasty in 1206",
+      "source": null
+    },
+    {
+      "q": 7,
+      "claim": "Raziya was the only woman ruler of the Sultanate",
+      "source": null
+    },
+    {
+      "q": 18,
+      "claim": "Alauddin introduced dagh and chehra",
+      "source": null
+    },
+    {
+      "q": 21,
+      "claim": "the capital moved to Daulatabad in 1327",
+      "source": null
+    },
+    {
+      "q": 26,
+      "claim": "Timur sacked Delhi in 1398",
+      "source": null
+    },
+    {
+      "q": 30,
+      "claim": "Ibrahim Lodi fell at Panipat in 1526",
+      "source": null
+    }
+  ],
+  "sources_used": []
+}

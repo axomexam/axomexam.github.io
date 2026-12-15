@@ -1,0 +1,64 @@
+{
+  "check": "cross-file contradiction scan",
+  "run_on": "2026-12-15",
+  "scope": "all gk files",
+  "method": "Normalised every question stem across the corpus and grouped identical stems. Then flagged groups whose answers carried different years, or whose answers shared no content word, which separates real contradictions from spelling variants.",
+  "groups_with_identical_stem": 176,
+  "genuine_contradictions": 3,
+  "findings": [
+    {
+      "id": "gupta-founder",
+      "files": [
+        "ancient-india.json Q171",
+        "gupta-empire.json Q0"
+      ],
+      "conflict": "One file answered Sri Gupta, the other Chandragupta I, to the same question.",
+      "verdict": "Sri Gupta is right. He founded the Gupta dynasty around 240 AD. Chandragupta I was the first powerful ruler, took the title Maharajadhiraja and began the Gupta era about 319-20 AD.",
+      "action": "gupta-empire.json Q0 stem changed to ask for the first powerful ruler who took the title, so its existing options stay valid. The answer is now correct as written."
+    },
+    {
+      "id": "assam-smallest-district",
+      "files": [
+        "demography-population-density-literacy-assam.json Q19",
+        "modern-assam.json Q112"
+      ],
+      "conflict": "Kamrup Metropolitan in one file, Majuli in the other.",
+      "verdict": "Both right, different years. Majuli was carved out of Jorhat in 2016, so it was not a district at the 2011 Census.",
+      "action": "Both stems now state their year, 2011 in one and today in the other."
+    },
+    {
+      "id": "bhagavata-translator",
+      "files": [
+        "early-poets-translations.json Q16",
+        "medieval-assam.json Q228"
+      ],
+      "conflict": "Ananta Kandali in one file, Sankardeva in the other, for the same question.",
+      "verdict": "Unsettled. The attribution could not be confirmed either way from the material available.",
+      "action": "Flagged, not changed. One of the two answers is wrong and a source is needed to say which."
+    }
+  ],
+  "not_conflicts": [
+    {
+      "why": "spelling only",
+      "examples": [
+        "Sukapha / Sukaphaa",
+        "Vishnusharma / Vishnu Sharma",
+        "Rigveda / Rig Veda",
+        "Brahma Pala / Brahmapala"
+      ]
+    },
+    {
+      "why": "different facts, both true",
+      "examples": [
+        "Digboi oil struck 1867 and commercial production 1889",
+        "Montagu-Chelmsford report 1918 and Act 1919"
+      ]
+    },
+    {
+      "why": "generic stems reused with different options",
+      "examples": [
+        "Which of the following pairs is correctly matched"
+      ]
+    }
+  ]
+}

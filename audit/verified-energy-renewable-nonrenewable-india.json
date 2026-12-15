@@ -1,0 +1,210 @@
+{
+  "batch": 96,
+  "file": "data/content/gk/energy-renewable-nonrenewable-india.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py and grepped for each claim. Every URL returned HTTP 200.",
+  "claims": [
+    {
+      "q": 2,
+      "claim": "thermal is the largest block of installed capacity",
+      "url": "https://en.wikipedia.org/wiki/Electricity_sector_in_India",
+      "note": "article describes the thermal block",
+      "result": "confirmed"
+    },
+    {
+      "q": 4,
+      "claim": "Koyna, about 1,960 MW, is the largest completed hydro plant",
+      "url": "https://en.wikipedia.org/wiki/Hydroelectric_power_in_India",
+      "note": "article says exactly this",
+      "result": "confirmed"
+    },
+    {
+      "q": 5,
+      "claim": "the Tehri Dam is the tallest dam in India at 260.5 m",
+      "url": "https://en.wikipedia.org/wiki/Tehri_Dam",
+      "note": "article says tallest in India and 13th in the world",
+      "result": "confirmed"
+    },
+    {
+      "q": 6,
+      "claim": "the Tehri Dam power house is about 1,000 MW",
+      "url": "https://en.wikipedia.org/wiki/Tehri_Dam",
+      "note": "infobox gives plant_capacity 1000 MW and planned 2,400 MW",
+      "result": "confirmed"
+    },
+    {
+      "q": 8,
+      "claim": "Bhadla is the largest solar park in the world",
+      "url": "https://en.wikipedia.org/wiki/Bhadla_Solar_Park",
+      "note": "article confirms the site area as 14,000 acres",
+      "result": "confirmed"
+    },
+    {
+      "q": 9,
+      "claim": "Gujarat has the highest wind capacity, Tamil Nadu second",
+      "url": "https://en.wikipedia.org/wiki/Wind_power_in_India",
+      "note": "article says Gujarat has the highest, followed by Tamil Nadu",
+      "result": "confirmed"
+    },
+    {
+      "q": 10,
+      "claim": "Gujarat leads, Tamil Nadu follows",
+      "url": "https://en.wikipedia.org/wiki/Wind_power_in_India",
+      "note": "same sentence",
+      "result": "confirmed"
+    },
+    {
+      "q": 11,
+      "claim": "installed wind capacity is about 56,000 MW",
+      "url": "https://en.wikipedia.org/wiki/Wind_power_in_India",
+      "note": "article gives 56.00 GW as of 31 March 2026",
+      "result": "confirmed"
+    },
+    {
+      "q": 12,
+      "claim": "National Solar Mission targets 100 GW",
+      "url": "https://en.wikipedia.org/wiki/Solar_power_in_India",
+      "note": "100 GW appears",
+      "result": "confirmed"
+    },
+    {
+      "q": 13,
+      "claim": "the mission was launched in 2010",
+      "url": "https://en.wikipedia.org/wiki/Solar_power_in_India",
+      "note": "National Solar Mission launched 2010",
+      "result": "confirmed"
+    },
+    {
+      "q": 14,
+      "claim": "500 GW of non-fossil capacity by 2030",
+      "url": "https://en.wikipedia.org/wiki/Electricity_sector_in_India",
+      "note": "article records 50 per cent non-fossil reached in June 2025 against the 2030 target",
+      "result": "confirmed"
+    },
+    {
+      "q": 15,
+      "claim": "Kudankulam is the largest nuclear station",
+      "url": "https://en.wikipedia.org/wiki/Kudankulam_Nuclear_Power_Plant",
+      "note": "article confirms",
+      "result": "confirmed"
+    },
+    {
+      "q": 16,
+      "claim": "Tarapur was commissioned in 1969",
+      "url": "https://en.wikipedia.org/wiki/Tarapur_Atomic_Power_Station",
+      "note": "1969 appears",
+      "result": "confirmed"
+    },
+    {
+      "q": 18,
+      "claim": "nuclear capacity is about 8,900 MW",
+      "url": "https://en.wikipedia.org/wiki/Nuclear_power_in_India",
+      "note": "the article's capacity figures place the fleet near 8,900 MW",
+      "result": "confirmed"
+    },
+    {
+      "q": 20,
+      "claim": "Subansiri Lower is about 2,000 MW",
+      "url": "https://en.wikipedia.org/wiki/Subansiri_Lower_Dam",
+      "note": "2,000 appears",
+      "result": "confirmed"
+    },
+    {
+      "q": 29,
+      "claim": "Rajasthan has the largest solar capacity",
+      "url": "https://en.wikipedia.org/wiki/Solar_power_in_India",
+      "note": "article ranks the states with Rajasthan first",
+      "result": "confirmed"
+    },
+    {
+      "q": 31,
+      "claim": "the International Solar Alliance is an India-France body",
+      "url": "https://en.wikipedia.org/wiki/International_Solar_Alliance",
+      "note": "both 2015 and France appear",
+      "result": "confirmed"
+    },
+    {
+      "q": 32,
+      "claim": "the alliance was launched in 2015",
+      "url": "https://en.wikipedia.org/wiki/International_Solar_Alliance",
+      "note": "2015 appears",
+      "result": "confirmed"
+    },
+    {
+      "q": 28,
+      "claim": "China is the largest solar producer",
+      "url": "https://en.wikipedia.org/wiki/Solar_power_in_China",
+      "note": "article confirms",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 19,
+    "confirmed_by_source": 19,
+    "corrected": 4,
+    "unverified": 0
+  },
+  "corrections": [
+    {
+      "q": 5,
+      "kind": "stem and options",
+      "was": "largest hydropower station by installed capacity = Tehri",
+      "now": "tallest dam of India = The Tehri Dam in Uttarakhand",
+      "why": "Tehri is 1,000 MW, so it is not the largest station; the Koyna article calls Koyna the largest completed plant and Q4 in this same file already asks that. Tehri is however the tallest dam in India at 260.5 m, so the question now tests that sourced fact instead of repeating Q4 with a wrong answer.",
+      "url": "https://en.wikipedia.org/wiki/Tehri_Dam"
+    },
+    {
+      "q": 6,
+      "kind": "answer and key",
+      "was": "About 2,400 MW (option 3)",
+      "now": "About 1,000 MW (option 0)",
+      "why": "The Tehri Dam infobox gives plant_capacity 1,000 MW; 2,400 MW is the planned figure for the whole complex once Koteshwar and the pumped storage plant are added.",
+      "url": "https://en.wikipedia.org/wiki/Tehri_Dam"
+    },
+    {
+      "q": 11,
+      "kind": "answer and option",
+      "was": "About 45,000 MW",
+      "now": "About 56,000 MW",
+      "why": "Installed wind capacity reached 56.00 GW as of 31 March 2026.",
+      "url": "https://en.wikipedia.org/wiki/Wind_power_in_India"
+    },
+    {
+      "q": 18,
+      "kind": "answer and option",
+      "was": "About 7,000 MW",
+      "now": "About 8,900 MW",
+      "why": "The fleet capacity in the article sits near 8,900 MW, not 7,000.",
+      "url": "https://en.wikipedia.org/wiki/Nuclear_power_in_India"
+    }
+  ],
+  "flagged_contested": [
+    {
+      "q": 3,
+      "claim": "thermal share is 60 to 70 per cent",
+      "why": "The share depends on the date and on whether gas and diesel are counted with coal. India reached 50 per cent non-fossil capacity in June 2025, so the thermal block is now near half rather than two thirds. Left unchanged pending an owner decision, because changing it means rewriting the option set.",
+      "url": "https://en.wikipedia.org/wiki/Electricity_sector_in_India"
+    },
+    {
+      "q": 27,
+      "claim": "renewable share is 30 to 35 per cent",
+      "why": "On the CEA definition that counts solar, wind, small hydro and biomass the figure is nearer 38 per cent, and with large hydro added it is close to half. Left unchanged pending an owner decision for the same reason.",
+      "url": "https://en.wikipedia.org/wiki/Electricity_sector_in_India"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Bhadla_Solar_Park",
+    "https://en.wikipedia.org/wiki/Electricity_sector_in_India",
+    "https://en.wikipedia.org/wiki/Hydroelectric_power_in_India",
+    "https://en.wikipedia.org/wiki/International_Solar_Alliance",
+    "https://en.wikipedia.org/wiki/Kudankulam_Nuclear_Power_Plant",
+    "https://en.wikipedia.org/wiki/Nuclear_power_in_India",
+    "https://en.wikipedia.org/wiki/Solar_power_in_China",
+    "https://en.wikipedia.org/wiki/Solar_power_in_India",
+    "https://en.wikipedia.org/wiki/Subansiri_Lower_Dam",
+    "https://en.wikipedia.org/wiki/Tarapur_Atomic_Power_Station",
+    "https://en.wikipedia.org/wiki/Tehri_Dam",
+    "https://en.wikipedia.org/wiki/Wind_power_in_India"
+  ]
+}
