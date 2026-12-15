@@ -191,25 +191,37 @@ carry all of them:
    the package name, and its relationship (none) to Google Play and to
    government bodies. Plus the "what this page guarantees" list.
 3. **What's inside the app** — the feature grid.
-4. **How to install** (`#install`) — the step-by-step, including the
+4. **What the app looks like** (`#screenshots`) — four phone screenshots with
+   captions: home, mock test, and the same question in English and in Assamese.
+   `images/app/app-*.webp`, 560x1244, one per file. They must be regenerated
+   whenever the UI changes (recipe below).
+5. **How to install** (`#install`) — the step-by-step, including the
    "Install unknown apps" permission and the Play Protect explanation.
-5. **App permissions** (`#permissions`) — the complete table, one row per
+6. **If the install does not work** (`#troubleshooting`) — the error table:
+   what you see / why / fix, one row per real Android message. Keep the exact
+   wording Android uses ("There was a problem parsing the package"), because
+   that is what people search for.
+7. **App permissions** (`#permissions`) — the complete table, one row per
    permission with *when it is asked* and *what it is used for*, followed by the
    explicit list of permissions the app does **not** ask for.
-6. **What the app stores** (`#data`) — no account, local-only storage, opt-in
+8. **What the app stores** (`#data`) — no account, local-only storage, opt-in
    leaderboard, the same AdSense/GA4 measurement as the site, what server logs
    hold.
-7. **Verify the download** (`#verify`) — file name, byte size, SHA-256, MD5 and
+9. **Verify the download** (`#verify`) — file name, byte size, SHA-256, MD5 and
    the signing identity.
-8. **Why it is not on Google Play** — including the "install the site as a PWA
+10. **Why it is not on Google Play** — including the "install the site as a PWA
    instead" alternative.
-9. **System requirements** — platform, target, version code, size, languages.
-10. **Release notes** — what changed in the current version.
-11. **Version history and updates** (`#versions`) — the version table, the
+11. **System requirements** — platform, target, version code, size, languages.
+12. **Changelog** (`#whats-new`) — "What's new in version X": what changed
+    in this version, then "also in this build", then one line saying whether
+    earlier builds were ever published. Never invent earlier versions; the
+    repository has no history before 2.6.
+13. **Version history and updates** (`#versions`) — the version table, the
     update policy, the uninstall instructions and where to report a problem.
-12. **FAQ** — free? safe? Play Protect? permissions? offline? data? updates?
-    uninstall? official app? official government app? iOS?
-13. **Safety and disclaimer strip** — download only from this page, not an
+14. **FAQ** — official app? free? safe? data safety? Play Protect?
+    permissions? offline use? data use? updates? uninstall? scores on a new
+    phone? official government app? iOS? The JSON-LD carries all of them.
+15. **Safety and disclaimer strip** — download only from this page, not an
     official app of any exam body, verify against the official notification.
 
 The JSON-LD `FAQPage` must mirror the visible FAQ **exactly** — same questions,
@@ -226,7 +238,12 @@ two by hand.
 - A claim that the app is on Google Play, or a Play Store badge.
 - Any promise about exam results, ranks or selection.
 - Ads placed to look like part of the download button. The Auto Ads loader is
-  the only ad code on the page; do not add a manual unit near the button.
+  the only ad code on the page; do not add a manual unit anywhere on these
+  pages. `.appdl-hero` keeps a 40 px bottom margin and `.appdl-note` a 20 px top
+  margin for exactly this reason — do not shrink them. A click that lands on an
+  ad instead of the download button is an accidental-click policy violation, and
+  it is the one AdSense problem that can suspend an account rather than just
+  reject a site.
 - A second copy of the APK under a different file name. One file, one version.
 
 ### Release checklist — what the owner supplies, and what to change
@@ -254,23 +271,66 @@ without any of these the page cannot be updated safely.
    the exact byte size.
 3. Update both pages: the `<title>`/description/`og`/`twitter` version strings,
    the hero card, the download button `href` and label, the checksum block, the
-   release notes, the version-history table, the "last updated" line and the
+   changelog section, the version-history table, the "last updated" line and the
    `datePublished`/`dateModified`/`softwareVersion`/`fileSize`/`downloadUrl`
    values in the `SoftwareApplication` JSON-LD.
-4. If the signing key changed, update `sha256_cert_fingerprints` in
+4. Write the changelog: the new version's heading and its own bullet list, and
+   move the previous version's list under a "Previous versions" sub-heading.
+   Keep at most two versions of notes; anything older lives only as a row in
+   the version-history table. The owner supplies these notes — do not invent
+   fixes or features that are not in the release.
+5. If the UI changed, regenerate the four screenshots (recipe below) and update
+   the `screenshot` array in the `SoftwareApplication` JSON-LD if the file
+   names changed.
+6. If the signing key changed, update `sha256_cert_fingerprints` in
    `.well-known/assetlinks.json`.
-5. Add a `data/notifications.json` entry with a new unique `id`, bilingual
+7. Add a `data/notifications.json` entry with a new unique `id`, bilingual
    `title` and `body`, and `"url": "/download-app/"`.
-6. Add an item to `feed.xml` if the feed is being kept current.
-7. Bump `lastmod` for both `/download-app/` URLs in `sitemap.xml`.
-8. Rebuild and stamp: `node scripts/minify-assets.js` then
-   `node scripts/stamp-assets.js`. `--check` must print `Drift: 0 file(s)`.
-9. Run `node tools/seo-audit.js` — `missing H1 / description / canonical /
-   JSON-LD`, `thin pages`, `dup titles`, `dup H1` must all stay `0`, and
-   `/download-app/` must not appear in the `title >60 chars` list.
-10. Open both pages in a browser and confirm the hero, the permission table and
-    the FAQ render, and that the download link returns the file
+8. Add an item to `feed.xml` if the feed is being kept current.
+9. Bump `lastmod` for both `/download-app/` URLs in `sitemap.xml`.
+10. Rebuild and stamp: `node scripts/minify-assets.js` then
+    `node scripts/stamp-assets.js`. `--check` must print `Drift: 0 file(s)`.
+11. Run `node tools/seo-audit.js` — `missing H1 / description / canonical /
+    JSON-LD`, `thin pages`, `dup titles`, `dup H1` must all stay `0`, and
+    `/download-app/` must not appear in the `title >60 chars` list.
+12. Open both pages in a browser and confirm the hero, the screenshot gallery,
+    the error table, the permission table and the FAQ render, and that the
+    download link returns the file
     (`curl -sI https://axomexam.in/app/axomexam-v<version>.apk`).
+
+### Regenerating the screenshots
+
+The app is a WebView around the site, so the screenshots are phone-width
+captures of the pages the app opens. They are taken from the local copy, never
+from a phone, and nothing is mocked up.
+
+```bash
+python3 -m http.server 8099 --bind 127.0.0.1 &     # serve the repo root
+/usr/bin/chromium --headless=new --no-sandbox --disable-gpu --hide-scrollbars \
+  --force-device-scale-factor=2 --window-size=412,1500 \
+  --virtual-time-budget=15000 --user-data-dir=/tmp/shot-p \
+  --screenshot=/tmp/raw.png "http://127.0.0.1:8099/"
+```
+
+Capture `/` (home), `/mock-test/`, a leaf question page such as
+`/topic/gk/assam-history/ancient-assam-sec/ancient-assam/`, and the same leaf
+page under `/as/`. The 412x1500 window keeps the cookie banner and the PWA
+install prompt out of the crop; crop to the top 915 logical pixels (1830 at
+2x), resize to 560 px wide and save as WebP quality 80 into `images/app/`:
+
+```python
+from PIL import Image
+im = Image.open('/tmp/raw.png').convert('RGB').crop((0, 0, 824, 1830))
+w = 560
+im = im.resize((w, round(im.height * w / im.width)), Image.LANCZOS)
+im.save('images/app/app-home.webp', 'WEBP', quality=80, method=6)
+```
+
+Assamese text renders as empty boxes unless a Bengali font is installed. The
+site loads Noto Sans/Serif Bengali from Google Fonts, but a headless browser
+with no font cache shows tofu, so install `NotoSansBengali.ttf` and
+`NotoSerifBengali.ttf` into `~/.fonts` and run `fc-cache -f` first. Check the
+Assamese capture before committing it.
 
 **Never** publish a version number, size or checksum that does not match the
 file actually sitting in `app/`. A mismatch is worse than a stale page: it tells
