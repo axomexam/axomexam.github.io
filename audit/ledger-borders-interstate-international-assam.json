@@ -1,0 +1,80 @@
+{
+  "batch": 53,
+  "file": "data/content/gk/borders-interstate-international-assam.json",
+  "questions": 26,
+  "shape": "letter key, options as {en, as} lists",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/borders-interstate-international-assam.json --check -> PASS (26/26 clean)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS (A=6 23%, B=7 27%, C=8 31%, D=5 19%, longest run 2)",
+  "summary": {
+    "scanned": 26,
+    "wrong_found": 8,
+    "fixed": 8,
+    "already_correct": 18,
+    "removed": 0,
+    "factual_wrong": 8,
+    "structural_fixes": 26,
+    "question_level_fixes": 0,
+    "explanation_rewrites": 26,
+    "total_corrections": 34,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "The file gave the Assam-Bangladesh border as 21 to 22 km; the India-Bangladesh border article puts Assam's share at 262 km out of 4,096. That error then propagated into the total, which was given as 288 km instead of 529. Hailakandi was named as the district bordering Tripura when it is Karimganj. The Simsang river was given a boundary role no source supports, Buxa in West Bengal was offered as an Assam route, and the Darrang district was confused with the Darranga checkpoint."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Assam",
+    "https://en.wikipedia.org/wiki/Bangladesh%E2%80%93India_border",
+    "https://en.wikipedia.org/wiki/Bhutan%E2%80%93India_border",
+    "https://en.wikipedia.org/wiki/Karimganj_district"
+  ],
+  "factual_fixes": [
+    {
+      "q": 8,
+      "was": "Hailakandi borders Tripura",
+      "now": "Karimganj borders Tripura"
+    },
+    {
+      "q": 12,
+      "was": "288 km total",
+      "now": "about 529 km"
+    },
+    {
+      "q": 14,
+      "was": "21-22 km with Bangladesh",
+      "now": "about 262 km"
+    },
+    {
+      "q": 15,
+      "was": "Simsang forms the Meghalaya boundary",
+      "now": "Meghalaya carved out of Assam in 1972"
+    },
+    {
+      "q": 16,
+      "was": "Siang and Dibang mark the boundary",
+      "now": "they are tributaries inside Arunachal"
+    },
+    {
+      "q": 17,
+      "was": "Darrang district faces Samdrup Jongkhar",
+      "now": "the Darranga checkpoint does"
+    },
+    {
+      "q": 20,
+      "was": "Buxa route links Assam with Bhutan",
+      "now": "the duars"
+    },
+    {
+      "q": 3,
+      "was": "Dhubri and Karimganj are the only two",
+      "now": "stem narrowed to the pair"
+    }
+  ],
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "verification": {
+    "file": "audit/verified-borders-interstate-international-assam.json",
+    "high_risk": 26,
+    "confirmed_by_source": 9,
+    "corrected": 8
+  }
+}

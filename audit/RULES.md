@@ -28,6 +28,8 @@ Repo root: the site repo. Working area: `audit/`.
 | R15 | **High-risk answers are verified against a source, and the check is recorded.** An answer that is a year, a number, a proper noun, or a "first / largest / only / oldest" claim must be confirmed in a fetched source, not from memory. Write the result to `audit/verified-<file-stem>.json` with the URL and a one-line note. "It looked right" is not verification: batch 6 passed its first pass with 0 errors and then yielded 3 real ones once the 163 high-risk answers were actually checked. |
 | R14 | **Check coverage before choosing a batch, and after closing one.** `python3 audit/coverage.py --next` names the next file; `--check` proves no file was audited twice, no ledger went stale and no file named by a ledger has vanished. Never re-audit a file that already has a ledger. If a second pass is genuinely needed, say why in the ledger and raise its batch number. |
 | R22 | **A title, epithet or founder claim needs a source before it stays.** Two titles in `bhakti-sufi-movements.json` - "Sultan-ul-Tariqat" and "Malik-ul-Ulama" for Bahauddin Zakariya - appear in no source I could find, while the record shows Iltutmish gave him "Shaikh-ul-Islam". Sufi hagiography is full of invented titles, so a title that cannot be sourced is replaced with one that can, not kept on the assumption that an exam book once said it. The same applies to founders: Radhasoami was keyed to Tulsi Sahib, but the movement was founded by Shiv Dayal Singh in Agra in 1861. |
+| R32 | **North and south bank are not interchangeable.** `brahmaputra-barak-valley.json` put the Manas on the south bank and said the north bank had fewer tributaries, when the Subansiri, Manas and Sankosh all enter from the north. For any river question, ask which bank before asking which river. |
+| R31 | **A wrong number at one level feeds every total above it.** The Assam-Bangladesh border was given as 21 km, so the state's international total came out as 288 km. The real figures are 262 km and 529 km. Fix the input before you fix the sum. |
 | R30 | **Check which committee did what.** Two questions credited the Tarapore Committee with current account convertibility. Its mandate was capital account convertibility, and India took on the current account in 1994 through the IMF Article VIII obligations. Committee names are the easiest thing in economics to attach to the wrong reform. |
 | R29 | **Check the father against the son.** Five questions in `koch-kingdom.json` gave Biswa Singha the birth name Haria Mandal. Hariya Mandal was his father; the king was born Bisu. A name attached to the wrong generation survives because it looks like the right family. |
 | R28 | **A story can survive in exam books while appearing in no source.** `kamata-khen-kingdom.json` had six questions on Hari Mandal killing the governor Danyal. Danyal is documented and so is his appointment; Hari Mandal appears nowhere, and the sourced account has Danyal's son succeeding him. When a cluster names a person no source mentions, the cluster is the defect. |
@@ -221,8 +223,8 @@ missed batch somewhere:
 Measured 2026-12-15:
 
 ```
-audited files             52      2668 questions
-pending files           1320    117187 questions
+audited files             55      2770 questions
+pending files           1317    117085 questions
 total question files    1372    119855 questions
 ```
 
@@ -513,7 +515,10 @@ Ledger entry shape:
 | 50 | `gk/kamata-khen-kingdom.json` | 40 | 11 | 40 | 0 | 40 | PASS | OK 40/40 | `report-batch-50.md` |
 | 51 | `gk/koch-kingdom.json` | 60 | 8 | 60 | 0 | 60 | PASS | OK 59/60 | `report-batch-51.md` |
 | 52 | `gk/bop-forex-reserves-india.json` | 35 | 2 | 35 | 0 | 35 | PASS | OK 32/35 | `report-batch-52.md` |
-| | **Total** | **2668** | **158** | **286** | **1738** | **0** | **52/52** | **OK 2209/2217** | |
+| 53 | `gk/borders-interstate-international-assam.json` | 26 | 8 | 26 | 0 | 26 | PASS | OK 26/26 | `report-batch-53.md` |
+| 54 | `gk/brahmaputra-barak-valley.json` | 26 | 5 | 26 | 0 | 26 | PASS | OK 26/26 | `report-batch-54.md` |
+| 55 | `gk/brahmaputra-river.json` | 50 | 0 | 50 | 0 | 50 | PASS | OK 50/50 | `report-batch-55.md` |
+| | **Total** | **2770** | **171** | **388** | **1840** | **0** | **55/55** | **OK 2311/2319** | |
 
 **Running total: 106 factual errors + 57 structural = 163 counted. 1,302 explanations improved, all in both languages.**
 The first 100 target is met. Batches 1-22 are pushed, and batches 23-30 went in with PR #88.
@@ -538,6 +543,7 @@ batch 38 was worse still: all 68 answers sat at A. Rebalanced to 17 per option. 
 batch 39 repeated batch 38 exactly: all 69 answers at A, 256 options in English, 6 explanations rewritten. The whole `computer` folder is coming from one generator with these three defects and clean facts.
 batch 40 is the largest file so far, 99 questions, and it held the same three defects: all 99 answers at A with a run of 99, 206 options in English, 60 explanations rewritten. Four files, 311 questions, zero factual errors and 674 options translated.
 batch 41 added the fifth computer file, 92 questions, with 294 options translated and 69 answers rebalanced. It also carried one corrupted English stem at Q84 that asked nothing, which was repaired. Five files, 403 questions, 968 options translated, still zero wrong answers.
+batch 53 is a reminder that geography files are not automatically safe. It gave the Assam-Bangladesh border as 21 km against a real 262 km, which pushed the state total from 529 down to 288, and named Hailakandi for a Tripura border that belongs to Karimganj.
 batch 52 was the cleanest file in the run: two errors in 35 questions, and both the same one, the Tarapore Committee credited with the wrong account. Economics files hold up far better than history files, which is worth remembering when choosing what to audit next.
 batch 51 was a father and son swap: five questions called Haria Mandal the birth name of Biswa Singha, when Hariya Mandal was the father and the king was born Bisu. It also turned three questions that described the 1562 Ahom campaign as a plundering raid into the Treaty of Majuli, which is what the sources record.
 batch 50 moved the founding date of the Kamata kingdom by thirty years, from 1228 to about 1257, and found a six question cluster built on a person who appears in no source. 1228 is the year the Ahoms arrived, which is how the error slipped in.
@@ -632,8 +638,8 @@ tracts`/`hills`, `Taxes`/`tax`, `The military`/`army`, `13`/`thirteen`,
 
 | | Files | Questions |
 |---|---|---|
-| Audited (has a ledger) | **52** | **2,668** |
-| Pending (no ledger) | **1320** | **117,187** |
+| Audited (has a ledger) | **55** | **2,770** |
+| Pending (no ledger) | **1317** | **117,085** |
 | Total | **1372** | **119,855** |
 
 `python3 audit/coverage.py --check` must print `PASS` before a batch is opened

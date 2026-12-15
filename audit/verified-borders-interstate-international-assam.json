@@ -1,0 +1,116 @@
+{
+  "batch": 53,
+  "file": "data/content/gk/borders-interstate-international-assam.json",
+  "questions": 26,
+  "verified_on": "2026-12-15",
+  "shape": "letter key shape: q{en,as}, options{en:[],as:[]}, correct a/b/c/d, a{en,as}, explanation{en,as}",
+  "method": "All 26 questions were read with their answer and checked against the Assam, Bangladesh-India border, Bhutan-India border and Karimganj district articles.",
+  "counts": {
+    "high_risk_claims": 26,
+    "confirmed_by_source": 9,
+    "definitional_or_general": 17,
+    "corrected": 8,
+    "note": "Two border lengths were off by a factor of twelve and a half, and one district was named for a border it does not touch."
+  },
+  "corrected": [
+    {
+      "q": 8,
+      "claim": "Hailakandi shares the border with Tripura",
+      "now": "Karimganj does",
+      "why": "The Karimganj article lists Tripura to its southwest. The Hailakandi article lists no Tripura border at all.",
+      "source": "https://en.wikipedia.org/wiki/Karimganj_district"
+    },
+    {
+      "q": 12,
+      "claim": "Assam's international border is about 288 km",
+      "now": "about 529 km",
+      "why": "267 km with Bhutan plus 262 km with Bangladesh. The 288 figure came from the wrong Bangladesh length.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh%E2%80%93India_border"
+    },
+    {
+      "q": 14,
+      "claim": "the Assam-Bangladesh border is 21 to 22 km",
+      "now": "about 262 km",
+      "why": "The India-Bangladesh border article gives 262 km in Assam out of the 4,096 km total.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh%E2%80%93India_border"
+    },
+    {
+      "q": 15,
+      "claim": "the Simsang river forms part of the Assam-Meghalaya boundary",
+      "now": "Meghalaya was carved out of Assam in 1972",
+      "why": "No source connects the Simsang with the state boundary; it flows inside the Garo hills. Meghalaya's separation on 21 January 1972 is documented.",
+      "source": "https://en.wikipedia.org/wiki/Assam"
+    },
+    {
+      "q": 16,
+      "claim": "the Siang and Dibang mark parts of the Assam-Arunachal boundary",
+      "now": "they are tributaries the Brahmaputra receives in Arunachal",
+      "why": "The rivers are inside Arunachal, not on the boundary line.",
+      "source": "https://en.wikipedia.org/wiki/Assam"
+    },
+    {
+      "q": 17,
+      "claim": "the Darrang district border areas face Samdrup Jongkhar",
+      "now": "the Darranga checkpoint does",
+      "why": "The Bhutan-India border article names the Darranga immigration checkpoint, which is a place, not the Darrang district.",
+      "source": "https://en.wikipedia.org/wiki/Bhutan%E2%80%93India_border"
+    },
+    {
+      "q": 20,
+      "claim": "the Buxa area route links Assam with Bhutan",
+      "now": "the duars, or door passes",
+      "why": "Buxa lies in West Bengal. The Assam routes ran through the duars, which is where the Duars take their name.",
+      "source": "https://en.wikipedia.org/wiki/Bhutan%E2%80%93India_border"
+    },
+    {
+      "q": 3,
+      "claim": "Dhubri and Karimganj are the only districts on the Bangladesh line",
+      "now": "they touch it, but South Salmara-Mankachar does too",
+      "why": "The stem was narrowed so the pair remains correct without claiming completeness.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh%E2%80%93India_border"
+    }
+  ],
+  "defects_found": [
+    {
+      "kind": "FACT",
+      "questions": 8,
+      "detail": "A district credited with a border it does not touch, two border lengths derived from the same wrong figure, a river given a boundary role it does not have, a place confused with a district, and a West Bengal route offered as an Assam one.",
+      "fix": "Each replaced with the sourced claim."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 26,
+      "detail": "Seven English and ten Assamese explanations were under the threshold, six English and ten Assamese restated the answer.",
+      "fix": "All 26 rewritten in both languages."
+    }
+  ],
+  "integrity": "26 questions, 4 options each, letter keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 0,
+      "claim": "Assam borders Bhutan and Bangladesh",
+      "source": "https://en.wikipedia.org/wiki/Assam"
+    },
+    {
+      "q": 1,
+      "claim": "seven states border Assam",
+      "source": "https://en.wikipedia.org/wiki/Assam"
+    },
+    {
+      "q": 13,
+      "claim": "the Assam-Bhutan border is 267 km",
+      "source": "https://en.wikipedia.org/wiki/Bhutan%E2%80%93India_border"
+    },
+    {
+      "q": 22,
+      "claim": "the Barak becomes the Surma in Bangladesh",
+      "source": "https://en.wikipedia.org/wiki/Assam"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Assam",
+    "https://en.wikipedia.org/wiki/Bangladesh%E2%80%93India_border",
+    "https://en.wikipedia.org/wiki/Bhutan%E2%80%93India_border",
+    "https://en.wikipedia.org/wiki/Karimganj_district"
+  ]
+}
