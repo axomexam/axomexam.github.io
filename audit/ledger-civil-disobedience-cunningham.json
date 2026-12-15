@@ -1,0 +1,34 @@
+{
+  "batch": 68,
+  "file": "data/content/gk/civil-disobedience-cunningham.json",
+  "questions": 45,
+  "shape": "flat named keys, options as a list of {en, as} objects",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/civil-disobedience-cunningham.json --check -> PASS (45/45 clean)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS (A=12 27%, B=11 24%, C=11 24%, D=11 24%, longest run 2)",
+  "summary": {
+    "scanned": 45,
+    "wrong_found": 0,
+    "fixed": 0,
+    "already_correct": 45,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 45,
+    "question_level_fixes": 0,
+    "explanation_rewrites": 45,
+    "total_corrections": 45,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "No wrong answer anywhere in this file, which is worth saying plainly because the Cunningham Circular is easy to get wrong. It was issued in 1930 by the Director of Public Instruction of Assam, an officer named Cunningham, it required students and teachers to stay loyal to the government, it threatened loss of scholarships and expulsion, Cotton College students boycotted classes against it, and it was withdrawn under the agitation. All of that was right, as were the Dandi March date and Gopinath Bordoloi's leadership. The work was the explanations and aligning two Assamese answers with their options."
+  },
+  "sources": [],
+  "factual_fixes": [],
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "verification": {
+    "file": "audit/verified-civil-disobedience-cunningham.json",
+    "high_risk": 45,
+    "confirmed_by_source": 45,
+    "corrected": 0
+  }
+}

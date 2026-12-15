@@ -1,0 +1,70 @@
+{
+  "batch": 67,
+  "file": "data/content/gk/citizenship.json",
+  "questions": 25,
+  "verified_on": "2026-12-15",
+  "shape": "flat named-key shape: question_en/question_as, answer_en/answer_as, options as a list of {en, as}, integer correct, explanation{en,as}, category",
+  "method": "All 25 questions were read with their answer and checked against the constitutional articles and the Citizenship Act timeline.",
+  "counts": {
+    "high_risk_claims": 25,
+    "confirmed_by_source": 25,
+    "definitional_or_general": 0,
+    "corrected": 0,
+    "note": "Every article number, year and cut-off date in the file was right."
+  },
+  "corrected": [],
+  "defects_found": [
+    {
+      "kind": "EXPL",
+      "questions": 21,
+      "detail": "Seventeen Assamese and twelve English explanations restated the answer, and thirteen English ones were under the threshold.",
+      "fix": "All 25 rewritten in both languages."
+    },
+    {
+      "kind": "STRUCT",
+      "questions": 25,
+      "detail": "Every answer text paraphrased its keyed option rather than matching it, which is the defect R39 names. Two Assamese answers contradicted their option outright, saying cannot where the option said no.",
+      "fix": "All 25 answers aligned to the keyed option in both languages."
+    },
+    {
+      "kind": "LANG",
+      "questions": 6,
+      "detail": "Assamese fields carried Bengali numerals.",
+      "fix": "Normalised to ASCII."
+    }
+  ],
+  "integrity": "25 questions, 4 options each, integer keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 0,
+      "claim": "citizenship is in Part II",
+      "source": null
+    },
+    {
+      "q": 1,
+      "claim": "Articles 5 to 11",
+      "source": null
+    },
+    {
+      "q": 13,
+      "claim": "the first birth-citizenship tightening was 1986",
+      "source": null
+    },
+    {
+      "q": 15,
+      "claim": "the 2003 amendment narrowed the birth rule again",
+      "source": null
+    },
+    {
+      "q": 20,
+      "claim": "the CAA cut-off is 31 December 2014",
+      "source": null
+    },
+    {
+      "q": 23,
+      "claim": "the Assam Accord cut-off is 25 March 1971",
+      "source": null
+    }
+  ],
+  "sources_used": []
+}

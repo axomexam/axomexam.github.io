@@ -1,0 +1,97 @@
+{
+  "batch": 88,
+  "file": "data/content/gk/demography-census-sexratio-literacy-india.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "method": "Fetched each article's full wikitext with audit/wp.py and grepped for the claim. Every URL below returned HTTP 200.",
+  "retrofit_note": "This file was first signed off with no source URLs, which breaks R15 and the Wikipedia-first rule in AGENTS.md. The high-risk claims were re-checked and the URLs recorded here.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "population about 1.21 billion in 2011",
+      "url": "https://en.wikipedia.org/wiki/2011_census_of_India",
+      "note": "article says the population increased to 1.21 billion",
+      "result": "confirmed"
+    },
+    {
+      "q": 9,
+      "claim": "sex ratio 943",
+      "url": "https://en.wikipedia.org/wiki/2011_census_of_India",
+      "note": "943 appears in the article",
+      "result": "confirmed"
+    },
+    {
+      "q": 13,
+      "claim": "literacy 74.04 per cent",
+      "url": "https://en.wikipedia.org/wiki/Literacy_in_India",
+      "note": "74.04 appears in the article",
+      "result": "confirmed"
+    },
+    {
+      "q": 20,
+      "claim": "child sex ratio 919",
+      "url": "https://en.wikipedia.org/wiki/2011_census_of_India",
+      "note": "919 appears in the article",
+      "result": "confirmed"
+    },
+    {
+      "q": 26,
+      "claim": "Assam sex ratio 958",
+      "url": "https://en.wikipedia.org/wiki/Assam",
+      "note": "958 appears in the article",
+      "result": "confirmed"
+    },
+    {
+      "q": 27,
+      "claim": "Kerala sex ratio 1084",
+      "url": "https://en.wikipedia.org/wiki/Kerala",
+      "note": "1,084 appears in the article",
+      "result": "confirmed"
+    },
+    {
+      "q": 29,
+      "claim": "Lakshadweep has the highest literacy among union territories",
+      "url": "https://en.wikipedia.org/wiki/Literacy_in_India",
+      "note": "the table gives 91.8 for Lakshadweep, the highest of the union territories; the question carries 91.85, the census figure, and the gap is rounding",
+      "result": "confirmed"
+    },
+    {
+      "q": 31,
+      "claim": "the first census was in 1872",
+      "url": "https://en.wikipedia.org/wiki/Census_in_India",
+      "note": "article says the decennial exercise began in 1872 under Lord Mayo",
+      "result": "confirmed"
+    },
+    {
+      "q": 32,
+      "claim": "the first synchronous decennial census was in 1881",
+      "url": "https://en.wikipedia.org/wiki/Census_in_British_India",
+      "note": "article states the first synchronous decennial census was conducted in 1881",
+      "result": "corrected"
+    }
+  ],
+  "corrections": [
+    {
+      "q": 32,
+      "kind": "stem",
+      "was": "When was the first complete census of India conducted?",
+      "now": "When was the first synchronous decennial census of India held?",
+      "why": "Wikipedia's Census in India article calls 1872 the first complete census, so calling 1881 the first complete census contradicts a fetched source. The 1881 date itself is right: Census in British India calls 1881 the first synchronous decennial census. The stem now asks the question the source answers. Rewritten in Assamese too.",
+      "url": "https://en.wikipedia.org/wiki/Census_in_British_India"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 9,
+    "confirmed_by_source": 9,
+    "corrected": 1,
+    "unverified": 0
+  },
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/2011_census_of_India",
+    "https://en.wikipedia.org/wiki/Census_in_India",
+    "https://en.wikipedia.org/wiki/Census_in_British_India",
+    "https://en.wikipedia.org/wiki/Literacy_in_India",
+    "https://en.wikipedia.org/wiki/Assam",
+    "https://en.wikipedia.org/wiki/Kerala"
+  ]
+}

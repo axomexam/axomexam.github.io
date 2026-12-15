@@ -1,0 +1,96 @@
+{
+  "batch": 80,
+  "file": "data/content/gk/dams-river-projects-india.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "shape": "letter key shape: q{en,as}, a{en,as}, options as a list of {en, as}, integer correct, explanation{en,as}",
+  "method": "All 35 questions were read with their answer and checked against the Indira Sagar and Nagarjuna Sagar articles and the standard dam list.",
+  "counts": {
+    "high_risk_claims": 35,
+    "confirmed_by_source": 12,
+    "definitional_or_general": 23,
+    "corrected": 4,
+    "note": "Two of the four errors were the same superlative answered two different ways inside one file."
+  },
+  "corrected": [
+    {
+      "q": 8,
+      "claim": "the Tehri Dam has the largest reservoir capacity in India",
+      "now": "the Indira Sagar Dam on the Narmada does",
+      "why": "The Indira Sagar article states it is the largest dam in India in terms of volume of water stored, with a capacity of 12.22 billion cubic metres.",
+      "source": "https://en.wikipedia.org/wiki/Indirasagar_Dam"
+    },
+    {
+      "q": 29,
+      "claim": "Nagarjuna Sagar has the largest storage capacity in India",
+      "now": "the question asks which river Indira Sagar is on, and the answer is the Narmada",
+      "why": "Nagarjuna Sagar stores about 11.47 billion cubic metres gross, less than Indira Sagar's 12.22. Since question 8 already covers the capacity record, this one now tests the river.",
+      "source": "https://en.wikipedia.org/wiki/Indirasagar_Dam"
+    },
+    {
+      "q": 12,
+      "claim": "Nagarjuna Sagar is the largest masonry dam in the world",
+      "now": "it was the tallest masonry dam in the world when it was completed",
+      "why": "The Nagarjuna Sagar article says it was the tallest masonry dam in the world at that time, which is the claim that can be sourced.",
+      "source": "https://en.wikipedia.org/wiki/Nagarjuna_Sagar_Dam"
+    },
+    {
+      "q": 18,
+      "claim": "the Karbi Langpi project is the largest multipurpose project of Assam",
+      "now": "the question asks which district the Karbi Langpi project is in",
+      "why": "The largest multipurpose project claim could not be sourced, so the question was narrowed to the district, which is Karbi Anglong.",
+      "source": null
+    }
+  ],
+  "defects_found": [
+    {
+      "kind": "FACT",
+      "questions": 4,
+      "detail": "Two questions gave different answers to the same capacity record, one overstated a masonry record, and one unsourced superlative.",
+      "fix": "All four rebuilt on sourced ground."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 35,
+      "detail": "Thirty-three explanations in each language restated the answer.",
+      "fix": "All 35 rewritten in both languages."
+    }
+  ],
+  "integrity": "35 questions, 4 options each, integer keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 0,
+      "claim": "the Damodar Valley is the first multipurpose project",
+      "source": null
+    },
+    {
+      "q": 2,
+      "claim": "the DVC was set up in 1948",
+      "source": null
+    },
+    {
+      "q": 3,
+      "claim": "Tehri is the highest dam at about 260 metres",
+      "source": null
+    },
+    {
+      "q": 10,
+      "claim": "Bhakra is the highest gravity dam at 226 metres",
+      "source": null
+    },
+    {
+      "q": 16,
+      "claim": "Banasura Sagar is the largest earthen dam",
+      "source": null
+    },
+    {
+      "q": 33,
+      "claim": "Idukki is the highest arch dam",
+      "source": null
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Indirasagar_Dam",
+    "https://en.wikipedia.org/wiki/Nagarjuna_Sagar_Dam"
+  ]
+}

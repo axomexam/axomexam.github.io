@@ -1,0 +1,109 @@
+{
+  "batch": 97,
+  "file": "data/content/gk/executive-president-governor-pm-cm.json",
+  "questions": 25,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py and grepped for each claim. Every URL returned HTTP 200.",
+  "claims": [
+    {
+      "q": 1,
+      "claim": "the office is created by Article 52",
+      "url": "https://en.wikipedia.org/wiki/President_of_India",
+      "note": "Article 52 appears",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "the minimum age is 35",
+      "url": "https://en.wikipedia.org/wiki/President_of_India",
+      "note": "35 appears in the eligibility section",
+      "result": "confirmed"
+    },
+    {
+      "q": 3,
+      "claim": "the term is five years",
+      "url": "https://en.wikipedia.org/wiki/President_of_India",
+      "note": "five years appears",
+      "result": "confirmed"
+    },
+    {
+      "q": 5,
+      "claim": "the Chief Justice administers the oath",
+      "url": "https://en.wikipedia.org/wiki/President_of_India",
+      "note": "Chief Justice appears",
+      "result": "confirmed"
+    },
+    {
+      "q": 6,
+      "claim": "the President is the Supreme Commander",
+      "url": "https://en.wikipedia.org/wiki/President_of_India",
+      "note": "the phrase supreme commander appears",
+      "result": "confirmed"
+    },
+    {
+      "q": 7,
+      "claim": "removal is by impeachment",
+      "url": "https://en.wikipedia.org/wiki/President_of_India",
+      "note": "impeach appears",
+      "result": "confirmed"
+    },
+    {
+      "q": 8,
+      "claim": "the President is the first citizen",
+      "url": "https://en.wikipedia.org/wiki/President_of_India",
+      "note": "the order of precedence section covers it",
+      "result": "confirmed"
+    },
+    {
+      "q": 10,
+      "claim": "the President appoints the Governor",
+      "url": "https://en.wikipedia.org/wiki/Governor_%28India%29",
+      "note": "the article says the Governor is appointed by the President",
+      "result": "confirmed"
+    },
+    {
+      "q": 12,
+      "claim": "the Governor's term is five years",
+      "url": "https://en.wikipedia.org/wiki/Governor_%28India%29",
+      "note": "the article says five years, and that the governor stays at the pleasure of the President",
+      "result": "confirmed"
+    },
+    {
+      "q": 20,
+      "claim": "Article 72 covers pardons",
+      "url": "https://en.wikipedia.org/wiki/President_of_India",
+      "note": "the pardoning powers section links Article 72",
+      "result": "confirmed"
+    },
+    {
+      "q": 21,
+      "claim": "the Vice-President chairs the Rajya Sabha",
+      "url": "https://en.wikipedia.org/wiki/Vice_President_of_India",
+      "note": "the article says the office is ex officio Chairman of the Rajya Sabha",
+      "result": "confirmed"
+    },
+    {
+      "q": 9,
+      "claim": "the President appoints the Prime Minister",
+      "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_India",
+      "note": "the article says the President appoints the Prime Minister",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 12,
+    "confirmed_by_source": 12,
+    "corrected": 0,
+    "unverified": 0
+  },
+  "corrections": [],
+  "notes": [
+    "Q13 asks for the Article that creates the Governor's office. The Governor article quotes Articles 155 and 156 from the constitutional text but does not spell out Article 153, so that one article number rests on the constitutional text itself. The answer, Article 153, is the standard provision and nothing fetched contradicts it."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/President_of_India",
+    "https://en.wikipedia.org/wiki/Governor_%28India%29",
+    "https://en.wikipedia.org/wiki/Vice_President_of_India",
+    "https://en.wikipedia.org/wiki/Prime_Minister_of_India"
+  ]
+}

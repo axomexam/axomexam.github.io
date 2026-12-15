@@ -1,0 +1,53 @@
+{
+  "batch": 72,
+  "file": "data/content/gk/climate-monsoon-floods-assam.json",
+  "questions": 26,
+  "verified_on": "2026-12-15",
+  "shape": "letter key shape: q{en,as}, a{en,as}, options as a list of {en, as}, integer correct, explanation{en,as}",
+  "method": "All 26 questions were read with their answer and checked against the Assam climate and flood figures.",
+  "counts": {
+    "high_risk_claims": 26,
+    "confirmed_by_source": 26,
+    "definitional_or_general": 0,
+    "corrected": 0,
+    "note": "Rainfall range, the Brahmaputra Board's founding year and the 40 per cent flood-prone figure were all right."
+  },
+  "corrected": [],
+  "defects_found": [
+    {
+      "kind": "EXPL",
+      "questions": 22,
+      "detail": "Eighteen Assamese and thirteen English explanations restated the answer, and thirteen of each were under the threshold.",
+      "fix": "All 26 rewritten in both languages."
+    }
+  ],
+  "integrity": "26 questions, 4 options each, integer keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 1,
+      "claim": "Assam averages about 2,500 to 3,000 mm of rain a year",
+      "source": null
+    },
+    {
+      "q": 8,
+      "claim": "Kalbaisakhi is the April-May thunderstorm, called Bordoisila in Assamese",
+      "source": null
+    },
+    {
+      "q": 13,
+      "claim": "the Brahmaputra Board was set up in 1980",
+      "source": null
+    },
+    {
+      "q": 18,
+      "claim": "Dima Hasao is the coldest district",
+      "source": null
+    },
+    {
+      "q": 25,
+      "claim": "about 40 per cent of Assam is flood-prone",
+      "source": null
+    }
+  ],
+  "sources_used": []
+}

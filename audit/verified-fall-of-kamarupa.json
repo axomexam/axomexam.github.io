@@ -1,0 +1,107 @@
+{
+  "batch": 99,
+  "file": "data/content/gk/fall-of-kamarupa.json",
+  "questions": 15,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py and grepped for each claim. Every URL returned HTTP 200.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "Kamarupa ends around the twelfth century",
+      "url": "https://en.wikipedia.org/wiki/Kamarupa",
+      "note": "12th appears",
+      "result": "confirmed"
+    },
+    {
+      "q": 4,
+      "claim": "Vaidyadeva was the last effective Pala ruler",
+      "url": "https://en.wikipedia.org/wiki/Kamarupa",
+      "note": "Vaidyadeva appears with the Pala dynasty",
+      "result": "confirmed"
+    },
+    {
+      "q": 6,
+      "claim": "Chutiya and Kachari kingdoms rose in the east",
+      "url": "https://en.wikipedia.org/wiki/Kamarupa",
+      "note": "both names appear",
+      "result": "confirmed"
+    },
+    {
+      "q": 7,
+      "claim": "the Khen dynasty ruled Kamata",
+      "url": "https://en.wikipedia.org/wiki/Kamata_Kingdom",
+      "note": "both articles name the Khen dynasty",
+      "result": "confirmed"
+    },
+    {
+      "q": 10,
+      "claim": "the later capital was Kamatapur, identified with Gosanimari",
+      "url": "https://en.wikipedia.org/wiki/Kamata_Kingdom",
+      "note": "the infobox gives Kamatapur, present-day Gosanimari",
+      "result": "confirmed"
+    },
+    {
+      "q": 11,
+      "claim": "Niladhwaj founded the Khen dynasty",
+      "url": "https://en.wikipedia.org/wiki/Kamata_Kingdom",
+      "note": "the timeline says Niladhwaj establishes the Khen dynasty",
+      "result": "confirmed"
+    },
+    {
+      "q": 11,
+      "claim": "the last Khen ruler fell to Alauddin Hussain Shah in 1498",
+      "url": "https://en.wikipedia.org/wiki/Kamata_Kingdom",
+      "note": "the timeline gives 1498",
+      "result": "confirmed"
+    },
+    {
+      "q": 14,
+      "claim": "Kamrup continues the name Kamarupa",
+      "url": "https://en.wikipedia.org/wiki/Kamrup_region",
+      "note": "the infobox gives other_name Kamarupa",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 8,
+    "confirmed_by_source": 8,
+    "corrected": 2,
+    "unverified": 0
+  },
+  "corrections": [
+    {
+      "q": 11,
+      "kind": "answer and key",
+      "was": "Which ruler of the Khen dynasty later revived the name Kamata? = Prithu (option 1)",
+      "now": "Who founded the Khen dynasty of Kamata? = Niladhwaj (option 0)",
+      "why": "Neither the Kamata Kingdom article nor the Khen dynasty article mentions a ruler called Prithu; the Khen line runs Niladhwaj, Chakradhwaj and Nilambar, and the timeline says Niladhwaj establishes the dynasty. The question was rewritten around the founder, whose name was already option 0.",
+      "url": "https://en.wikipedia.org/wiki/Kamata_Kingdom"
+    },
+    {
+      "q": 14,
+      "kind": "stem",
+      "was": "The name Kamata later gave rise to which modern region? = Kamrup",
+      "now": "The name Kamarupa later gave rise to which modern region? = Kamrup",
+      "why": "Kamrup continues Kamarupa, as the Kamrup region infobox shows (other_name Kamarupa). Kamata did not give the region its name; that kingdom came after Kamarupa and its line ended in 1498.",
+      "url": "https://en.wikipedia.org/wiki/Kamrup_region"
+    }
+  ],
+  "structural_fixes": [
+    {
+      "q": [
+        3,
+        7,
+        10,
+        5
+      ],
+      "kind": "answer text",
+      "note": "answer_en and answer_as were longer than the matching option, which the gate flags as STRUCT.answer_ne_option. Both were set equal to the option text."
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Kamarupa",
+    "https://en.wikipedia.org/wiki/Kamata_Kingdom",
+    "https://en.wikipedia.org/wiki/Khen_dynasty",
+    "https://en.wikipedia.org/wiki/Kamrup_region"
+  ]
+}

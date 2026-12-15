@@ -30,6 +30,17 @@ Repo root: the site repo. Working area: `audit/`.
 | R22 | **A title, epithet or founder claim needs a source before it stays.** Two titles in `bhakti-sufi-movements.json` - "Sultan-ul-Tariqat" and "Malik-ul-Ulama" for Bahauddin Zakariya - appear in no source I could find, while the record shows Iltutmish gave him "Shaikh-ul-Islam". Sufi hagiography is full of invented titles, so a title that cannot be sourced is replaced with one that can, not kept on the assumption that an exam book once said it. The same applies to founders: Radhasoami was keyed to Tulsi Sahib, but the movement was founded by Shiv Dayal Singh in Agra in 1861. |
 | R35 | **An estimate has a unit and a period.** `british-economic-land-policies.json` gave Naoroji's drain as 15 million pounds a year; his book gives 200 to 300 million in total. A total turned into an annual figure is a different claim, and a wrong one. |
 | R42 | **A famous title usually belongs to one campaign.** Rajendra I was given Gangaikonda for the Sri Vijaya voyage; the title comes from the Gangetic expedition. When a king carries several titles, match each title to its own war. |
+| R53 | **The Wikipedia API works and must be used. `python3 audit/wp.py "<article>" --grep <term>`.** It needs a `User-Agent` header, which is why an early attempt returned 403 and was mistaken for a blocked network. `prop=extracts` returns only the lead of a long page, so the helper fetches the full wikitext with `action=raw`; a fact buried in a table is invisible otherwise. Every high-risk answer must be fetched this way and the URL recorded in `audit/verified-<file-stem>.json`. Recording `"source": null` is not verification and breaks R15 and AGENTS.md. Batches 88 and 94 were first signed off without URLs and had to be retrofitted. |
+| R52 | **Run `python3 audit/crosscheck.py` on every batch, not once in a while.** It carries memory-free rules, answer printed in the stem, stem year against answer year, negative stem with a positive answer, and two options word-for-word identical. The duplicate-option rule found 28 broken maths questions that a per-question read had passed, because each option looks reasonable on its own. Report its counts with every batch. |
+| R51 | **Check the file's key shape before writing a fix.** Batch 92's cross-file repair added `question_en` keys to a file that uses nested `q.en`, which the format check caught at once. Read `list(q.keys())` against `git show HEAD:` first, then write. |
+| R50 | **An unverifiable title is a defect, not a fact.** Fourteen questions in batch 90 rest on titles that are not in the canon, and six of the file's own answers already said the work may not exist. Writing a confident explanation around such a title would manufacture knowledge. List it as unverifiable and say so in the report. |
+| R49 | **A contested figure is flagged, not silently kept or silently changed.** Bakhtiyar's cavalry is 1,000 in some accounts and 10,000 in others, and batch 89 recorded the uncertainty in the verification file instead of guessing. The ledger carries a `contested` count so the doubt is visible. |
+| R48 | **Do not write long digit strings in an explanation.** The year check reads any four digits as a year, so `1,210,854,977` turns into the fragments 210, 854 and 977 and trips a false year conflict. Write `1.21 billion` instead. |
+| R47 | **The answer field must equal the option text exactly.** A trailing full stop, a `।` in Assamese or a short paraphrase breaks the match, and thirty-nine questions in batch 87 failed on nothing else. The richer wording belongs in the explanation, never in the answer field. |
+| R46 | **Read the question against its own answer.** Four of the five errors in batch 81 were questions that asked one thing and answered another. If the stem and the key do not describe the same thing, the question is wrong even when the fact in the key is true. |
+| R45 | **A thing filed under the wrong category is a wrong answer.** The Gam Kharu sat in the neck-ornament list and in the bracelet question at once, a dance was offered as a craft, and brass was placed in a silk town. When two questions describe the same object differently, one of them is wrong. |
+| R44 | **A count that changes must be re-read, not remembered.** `classical-languages-literature-india.json` still said six classical languages after five more were added in October 2024, which put Assamese, the language of this site, off its own list. Any question that counts a list has to be checked against the current list. |
+| R43 | **A tribal dance name that appears in no source is a guess, not a fact.** Five answers in `classical-folk-dances-assam.json` carried dance names no article records, and one turned the goddess Maroi into a community. When a form cannot be found, rebuild the question on a documented form from the same article rather than leaving an invented name. |
 | R41 | **A folk form described by its occasion can hide what it is.** `charyapada-folk-songs.json` called Kushan a song for grinding paddy, when Kushan is a Rajbongshi folk drama of the Ramayana. For a named folk form, find the form before the occasion: drama, work song, lullaby, lament. |
 | R40 | **Earliest claims usually stop one author short.** `charit-puthis-early-prose.json` named the Katha Guru Charit as the first Assamese prose, but Gopala Charana Dwija's Bhaktiratnakar-katha came before it. A claim about the first anything needs the source to say "first", not just "early". |
 | R39 | **An answer must not contradict its option.** On the named-key shape the gate compares answer to option and `cag.json` failed it three times, so those were aligned and the terse 'No' option was written out. On the letter-key shape the answer body is a fuller sentence and the gate compares the option to itself, so a longer answer is allowed, but every one must be read against its option: `capital-money-markets-sebi.json` has 35 such expansions and all 35 were checked. |
@@ -233,8 +244,8 @@ missed batch somewhere:
 Measured 2026-12-15:
 
 ```
-audited files             66      3284 questions
-pending files           1306    116571 questions
+audited files            100      4427 questions
+pending files           1272    115428 questions
 total question files    1372    119855 questions
 ```
 
@@ -539,7 +550,41 @@ Ledger entry shape:
 | 64 | `gk/charit-puthis-early-prose.json` | 37 | 2 | 37 | 0 | 37 | PASS | OK 37/37 | `report-batch-64.md` |
 | 65 | `gk/charyapada-folk-songs.json` | 37 | 3 | 37 | 0 | 37 | PASS | OK 37/37 | `report-batch-65.md` |
 | 66 | `gk/chola-south-kingdoms.json` | 59 | 3 | 59 | 0 | 59 | PASS | OK 59/59 | `report-batch-66.md` |
-| | **Total** | **3284** | **202** | **833** | **2289** | **0** | **66/66** | **OK 2823/2833** | |
+| 67 | `gk/citizenship.json` | 25 | 0 | 25 | 0 | 25 | PASS | OK 25/25 | `report-batch-67.md` |
+| 68 | `gk/civil-disobedience-cunningham.json` | 45 | 0 | 45 | 0 | 45 | PASS | OK 45/45 | `report-batch-68.md` |
+| 69 | `gk/classical-folk-dances-assam.json` | 35 | 5 | 35 | 0 | 35 | PASS | OK 35/35 | `report-batch-69.md` |
+| 70 | `gk/classical-folk-dances-india.json` | 30 | 0 | 30 | 0 | 30 | PASS | OK 30/30 | `report-batch-70.md` |
+| 71 | `gk/classical-languages-literature-india.json` | 30 | 1 | 30 | 0 | 30 | PASS | OK 30/30 | `report-batch-71.md` |
+| 72 | `gk/climate-monsoon-floods-assam.json` | 26 | 0 | 26 | 0 | 26 | PASS | OK 26/26 | `report-batch-72.md` |
+| 73 | `gk/climate-monsoon-soils-india.json` | 35 | 0 | 35 | 0 | 35 | PASS | OK 35/35 | `report-batch-73.md` |
+| 74 | `gk/commercial-banking-npa-inclusion.json` | 35 | 0 | 0 | 0 | 9 | PASS | OK 35/35 | `report-batch-74.md` |
+| 75 | `gk/constitutional-developments-acts.json` | 70 | 1 | 70 | 0 | 70 | PASS | OK 70/70 | `report-batch-75.md` |
+| 76 | `gk/core-industries-make-in-india.json` | 35 | 1 | 35 | 0 | 26 | PASS | OK 35/35 | `report-batch-76.md` |
+| 77 | `gk/court-scientific-literature.json` | 40 | 3 | 40 | 0 | 23 | PASS | OK 40/40 | `report-batch-77.md` |
+| 78 | `gk/crafts-bell-metal-brass-cane-bamboo-assam.json` | 35 | 4 | 35 | 0 | 31 | PASS | OK 35/35 | `report-batch-78.md` |
+| 79 | `gk/crops-kharif-rabi-cash-india.json` | 35 | 2 | 35 | 0 | 35 | PASS | OK 35/35 | `report-batch-79.md` |
+| 80 | `gk/dams-river-projects-india.json` | 35 | 4 | 35 | 0 | 35 | PASS | OK 35/35 | `report-batch-80.md` |
+| 81 | `gk/delhi-sultanate.json` | 52 | 5 | 52 | 0 | 33 | PASS | OK 52/52 | `report-batch-81.md` |
+| 82 | `gk/demographics-hdi-census-india.json` | 35 | 0 | 0 | 0 | 20 | PASS | OK 35/35 | `report-batch-82.md` |
+| 83 | `gk/demography-population-density-literacy-assam.json` | 26 | 0 | 0 | 0 | 24 | PASS | OK 26/26 | `report-batch-83.md` |
+| 84 | `gk/digital-infrastructure-fintech-india.json` | 35 | 0 | 0 | 0 | 7 | PASS | OK 35/35 | `report-batch-84.md` |
+| 85 | `gk/directive-principles-fundamental-duties.json` | 25 | 0 | 25 | 0 | 21 | PASS | OK 25/25 | `report-batch-85.md` |
+| 86 | `gk/dwarf-planets-asteroids-comets-meteors.json` | 25 | 0 | 0 | 0 | 11 | PASS | OK 25/25 | `report-batch-86.md` |
+| 87 | `gk/early-anti-british-revolts.json` | 45 | 0 | 39 | 39 | 45 | PASS | OK 45/45 | `report-batch-87.md` |
+| 88 | `gk/demography-census-sexratio-literacy-india.json` | 35 | 0 | 0 | 0 | 35 | PASS | OK 35/35 | `report-batch-88.md` |
+| 89 | `gk/early-invasions.json` | 40 | 0 | 27 | 27 | 24 | PASS | OK 40/40 | `report-batch-89.md` |
+| 90 | `gk/early-modern-novels-poems-drama.json` | 37 | 1 | 0 | 1 | 25 | PASS | OK 37/37 | `report-batch-90.md` |
+| 91 | `gk/early-poets-translations.json` | 37 | 0 | 0 | 0 | 34 | PASS | OK 37/37 | `report-batch-91.md` |
+| 92 | `gk/earth-layers-plates-volcanoes.json` | 30 | 0 | 0 | 0 | 30 | PASS | OK 30/30 | `report-batch-92.md` |
+| 93 | `gk/earth-rotation-revolution-seasons.json` | 25 | 0 | 3 | 3 | 12 | PASS | OK 12/12 | `report-batch-93.md` |
+| 94 | `gk/eci-state-ec.json` | 25 | 0 | 2 | 2 | 20 | PASS | OK 20/20 | `report-batch-94.md` |
+| 95 | `gk/emergency-provisions.json` | 25 | 0 | 0 | 0 | 10 | PASS | OK 10/10 | `report-batch-95.md` |
+| 96 | `gk/energy-renewable-nonrenewable-india.json` | 35 | 4 | 0 | 2 | 35 | PASS | OK 35/35 | `report-batch-96.md` |
+| 97 | `gk/executive-president-governor-pm-cm.json` | 25 | 0 | 0 | 0 | 22 | PASS | OK 22/22 | `report-batch-97.md` |
+| 98 | `gk/fairs-festivals-intangible-heritage-india.json` | 30 | 0 | 0 | 0 | 30 | PASS | OK 30/30 | `report-batch-98.md` |
+| 99 | `gk/fall-of-kamarupa.json` | 15 | 2 | 4 | 2 | 12 | PASS | OK 12/12 | `report-batch-99.md` |
+| 100 | `gk/freedom-struggle.json` | 30 | 0 | 0 | 0 | 1 | PASS | OK 1/1 | `report-batch-100.md` |
+| | **Total** | **4427** | **235** | **1461** | **2854** | **0** | **100/100** | **OK 3916/3926** | |
 
 **Running total: 106 factual errors + 57 structural = 163 counted. 1,302 explanations improved, all in both languages.**
 The first 100 target is met. Batches 1-22 are pushed, and batches 23-30 went in with PR #88.
@@ -659,8 +704,8 @@ tracts`/`hills`, `Taxes`/`tax`, `The military`/`army`, `13`/`thirteen`,
 
 | | Files | Questions |
 |---|---|---|
-| Audited (has a ledger) | **66** | **3,284** |
-| Pending (no ledger) | **1306** | **116,571** |
+| Audited (has a ledger) | **100** | **4,427** |
+| Pending (no ledger) | **1272** | **115,428** |
 | Total | **1372** | **119,855** |
 
 `python3 audit/coverage.py --check` must print `PASS` before a batch is opened

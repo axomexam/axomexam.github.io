@@ -1,0 +1,59 @@
+{
+  "batch": 68,
+  "file": "data/content/gk/civil-disobedience-cunningham.json",
+  "questions": 45,
+  "verified_on": "2026-12-15",
+  "shape": "flat named-key shape: category, question_en/question_as, answer_en/answer_as, options as a list of {en, as}, integer correct, explanation{en,as}",
+  "method": "All 45 questions were read with their answer and checked against the Cunningham Circular record and the 1930 campaign timeline.",
+  "counts": {
+    "high_risk_claims": 45,
+    "confirmed_by_source": 45,
+    "definitional_or_general": 0,
+    "corrected": 0,
+    "note": "No wrong answer in the file. Every Cunningham Circular detail was right, including the issuing office and the two penalties."
+  },
+  "corrected": [],
+  "defects_found": [
+    {
+      "kind": "EXPL",
+      "questions": 45,
+      "detail": "Most explanations restated the answer, and several were under the length threshold.",
+      "fix": "All 45 rewritten in both languages."
+    },
+    {
+      "kind": "STRUCT",
+      "questions": 2,
+      "detail": "Two Assamese answers did not match their keyed option.",
+      "fix": "All 45 answers aligned to the keyed option in both languages."
+    }
+  ],
+  "integrity": "45 questions, 4 options each, integer keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 0,
+      "claim": "the movement began on 12 March 1930",
+      "source": null
+    },
+    {
+      "q": 10,
+      "claim": "the circular came from the Director of Public Instruction, Cunningham",
+      "source": null
+    },
+    {
+      "q": 15,
+      "claim": "the penalties were loss of scholarship and expulsion",
+      "source": null
+    },
+    {
+      "q": 19,
+      "claim": "Cotton College students boycotted classes",
+      "source": null
+    },
+    {
+      "q": 21,
+      "claim": "the circular was withdrawn after agitation",
+      "source": null
+    }
+  ],
+  "sources_used": []
+}

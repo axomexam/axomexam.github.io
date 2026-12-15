@@ -1,0 +1,34 @@
+{
+  "batch": 67,
+  "file": "data/content/gk/citizenship.json",
+  "questions": 25,
+  "shape": "flat named keys, options as a list of {en, as} objects",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/citizenship.json --check -> PASS (25/25 clean)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS (A=7 28%, B=6 24%, C=6 24%, D=6 24%, longest run 2)",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 0,
+    "fixed": 0,
+    "already_correct": 25,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 25,
+    "question_level_fixes": 0,
+    "explanation_rewrites": 25,
+    "total_corrections": 25,
+    "language_fixes": 6,
+    "rebalanced": 0,
+    "note": "Clean file. Part II, Articles 5 to 11, the British single-citizenship model, the five ways of acquiring and three of losing citizenship, the 1986 and 2003 birth amendments, OCI in 2005, CAA 2019 with six communities from three countries and the 31 December 2014 cut-off, and the Assam Accord date of 25 March 1971 were all right. The gate failure was structural: all 25 answers paraphrased their keyed option instead of matching it, and two Assamese answers said 'cannot' where the option said 'no'. Every answer was aligned to its option, and six Assamese fields with Bengali numerals were normalised."
+  },
+  "sources": [],
+  "factual_fixes": [],
+  "language_fixes": 6,
+  "rebalanced": 0,
+  "verification": {
+    "file": "audit/verified-citizenship.json",
+    "high_risk": 25,
+    "confirmed_by_source": 25,
+    "corrected": 0
+  }
+}

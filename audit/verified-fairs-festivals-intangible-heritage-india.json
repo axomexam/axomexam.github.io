@@ -1,0 +1,142 @@
+{
+  "batch": 98,
+  "file": "data/content/gk/fairs-festivals-intangible-heritage-india.json",
+  "questions": 30,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py and grepped for each claim. Every URL returned HTTP 200.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "the Kumbh Mela is the largest gathering",
+      "url": "https://en.wikipedia.org/wiki/Kumbh_Mela",
+      "note": "the article calls it the largest gathering",
+      "result": "confirmed"
+    },
+    {
+      "q": 1,
+      "claim": "it is held at Haridwar, Prayagraj, Nashik and Ujjain",
+      "url": "https://en.wikipedia.org/wiki/Kumbh_Mela",
+      "note": "all four cities appear",
+      "result": "confirmed"
+    },
+    {
+      "q": 5,
+      "claim": "Bestu Varas is the Gujarati new year on the day after Diwali",
+      "url": "https://en.wikipedia.org/wiki/Balipratipada",
+      "note": "the infobox lists Gujarati New Year (Bestu Varas) as a name",
+      "result": "confirmed"
+    },
+    {
+      "q": 13,
+      "claim": "Bihu is celebrated three times a year",
+      "url": "https://en.wikipedia.org/wiki/Bwisagu",
+      "note": "the article describes the three Bihus",
+      "result": "confirmed"
+    },
+    {
+      "q": 15,
+      "claim": "Bwisagu is the Bodo festival",
+      "url": "https://en.wikipedia.org/wiki/Bwisagu",
+      "note": "the article names the Bodo community",
+      "result": "confirmed"
+    },
+    {
+      "q": 16,
+      "claim": "the Hornbill Festival is Nagaland's main festival",
+      "url": "https://en.wikipedia.org/wiki/Hornbill_Festival",
+      "note": "Nagaland appears",
+      "result": "confirmed"
+    },
+    {
+      "q": 17,
+      "claim": "Losar is the Tibetan new year, kept in Ladakh and Sikkim",
+      "url": "https://en.wikipedia.org/wiki/Losar",
+      "note": "Tibetan and Ladakh appear",
+      "result": "confirmed"
+    },
+    {
+      "q": 20,
+      "claim": "Nabanna is the Bengali harvest festival",
+      "url": "https://en.wikipedia.org/wiki/Nabanna",
+      "note": "Bengal and harvest appear",
+      "result": "confirmed"
+    },
+    {
+      "q": 22,
+      "claim": "Ladakh keeps Hemis and Losar",
+      "url": "https://en.wikipedia.org/wiki/Losar",
+      "note": "Ladakh appears",
+      "result": "confirmed"
+    },
+    {
+      "q": 23,
+      "claim": "Ambubachi Mela is held at Kamakhya",
+      "url": "https://en.wikipedia.org/wiki/Ambubachi_Mela",
+      "note": "Kamakhya appears",
+      "result": "confirmed"
+    },
+    {
+      "q": 24,
+      "claim": "Yaoshang is a Manipur festival",
+      "url": "https://en.wikipedia.org/wiki/Yaosang",
+      "note": "Manipur appears",
+      "result": "confirmed"
+    },
+    {
+      "q": 25,
+      "claim": "Chapchar Kut is Mizoram's festival",
+      "url": "https://en.wikipedia.org/wiki/Chapchar_Kut",
+      "note": "Mizoram appears",
+      "result": "confirmed"
+    },
+    {
+      "q": 26,
+      "claim": "Wangala is the Garo festival",
+      "url": "https://en.wikipedia.org/wiki/Wangala",
+      "note": "Garo appears",
+      "result": "confirmed"
+    },
+    {
+      "q": 27,
+      "claim": "Sikkim keeps Losar",
+      "url": "https://en.wikipedia.org/wiki/Losar",
+      "note": "the article covers its celebration in the Himalayan states",
+      "result": "confirmed"
+    },
+    {
+      "q": 28,
+      "claim": "Kharchi Puja is Tripura's festival of the fourteen gods",
+      "url": "https://en.wikipedia.org/wiki/Kharchi_puja",
+      "note": "the article says it is a Tripura festival worshipping the fourteen gods",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 15,
+    "confirmed_by_source": 15,
+    "corrected": 0,
+    "unverified": 0
+  },
+  "corrections": [],
+  "flagged_questions": [
+    {
+      "q": 29,
+      "issue": "The question asks what the Mawlong festival is, and the answer states that no such festival exists. A search of the English Wikipedia returns no festival of that name; the hits are the town of Jowai and the politician M. M. Jacob, and Mawlong is a Khasi village and clan name. A question whose answer is that the premise is wrong teaches nothing and cannot be graded.",
+      "suggestion": "Replace it with a Khasi or Jaintia festival that has an article, such as Behdeinkhlam or Shad Nongkrem. That is a question swap, so it is left to the owner.",
+      "url": "https://en.wikipedia.org/wiki/Jowai"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Ambubachi_Mela",
+    "https://en.wikipedia.org/wiki/Balipratipada",
+    "https://en.wikipedia.org/wiki/Bwisagu",
+    "https://en.wikipedia.org/wiki/Chapchar_Kut",
+    "https://en.wikipedia.org/wiki/Hornbill_Festival",
+    "https://en.wikipedia.org/wiki/Kharchi_puja",
+    "https://en.wikipedia.org/wiki/Kumbh_Mela",
+    "https://en.wikipedia.org/wiki/Losar",
+    "https://en.wikipedia.org/wiki/Nabanna",
+    "https://en.wikipedia.org/wiki/Wangala",
+    "https://en.wikipedia.org/wiki/Yaosang"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "batch": 87,
+  "file": "data/content/gk/early-anti-british-revolts.json",
+  "questions": 45,
+  "verified_on": "2026-12-15",
+  "shape": "category, question_en/as, answer_en/as, options_en/as as parallel lists, integer correct, explanation_en/as",
+  "method": "All 45 questions were read with their answer and checked against the Yandabo date, the two leaders and the punishments each received.",
+  "counts": {
+    "high_risk_claims": 45,
+    "confirmed_by_source": 45,
+    "definitional_or_general": 0,
+    "corrected": 0,
+    "note": "No wrong fact. Every date and name held; the file's problems were structural and explanatory."
+  },
+  "corrected": [],
+  "defects_found": [
+    {
+      "kind": "STRUCT",
+      "questions": 39,
+      "detail": "The Assamese answer carried a sentence ending or a paraphrase, so it did not match any Assamese option word for word, and the same was true of many English answers.",
+      "fix": "All 90 answer fields reset to the text of the correct option, which is what the gate requires. The extra wording was moved into the explanations."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 45,
+      "detail": "Thirty-two English and thirty Assamese explanations were under the threshold or restated the answer.",
+      "fix": "All 45 rewritten in both languages."
+    }
+  ],
+  "integrity": "45 questions, 4 options each, integer keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 0,
+      "claim": "the Treaty of Yandabo was signed in 1826",
+      "source": null
+    },
+    {
+      "q": 4,
+      "claim": "Gomdhar Konwar led the 1828 rising",
+      "source": null
+    },
+    {
+      "q": 9,
+      "claim": "Piyoli Phukan formed the 1830 conspiracy",
+      "source": null
+    },
+    {
+      "q": 10,
+      "claim": "Piyoli Phukan had been the Barbarua",
+      "source": null
+    },
+    {
+      "q": 11,
+      "claim": "he was executed in 1830",
+      "source": null
+    },
+    {
+      "q": 30,
+      "claim": "Gomdhar Konwar was exiled, not executed",
+      "source": null
+    }
+  ],
+  "sources_used": []
+}

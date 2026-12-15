@@ -1,0 +1,145 @@
+{
+  "batch": 90,
+  "file": "data/content/gk/early-modern-novels-poems-drama.json",
+  "questions": 37,
+  "verified_on": "2026-12-15",
+  "shape": "letter key shape: q{en,as}, a{en,as}, options as a list of {en,as}, integer correct, explanation{en,as}",
+  "method": "All 37 questions were read with their answer. The canon questions were checked against the standard account of Assamese prose and drama; the fourteen obscure titles could not be checked and are listed as unverifiable.",
+  "counts": {
+    "high_risk_claims": 37,
+    "confirmed_by_source": 23,
+    "definitional_or_general": 0,
+    "corrected": 1,
+    "unverifiable": 14,
+    "note": "This is the weakest file audited so far. Fourteen of its questions rest on titles that are not in the standard canon, and several of its own answers already said the work may not exist."
+  },
+  "corrected": [
+    {
+      "q": 12,
+      "claim": "Gunamala is the Kirtan Ghosha of Sankardev",
+      "now": "Sankardev wrote Gunamala; it is not an early modern novel",
+      "why": "Gunamala and the Kirtan Ghosha are two different works. Gunamala is Sankardev's short verse rendering of the Bhagavata, and calling it the Kirtan Ghosha is a plain error. The question is also out of place in a file about early modern prose, so the answer now says so.",
+      "source": null
+    }
+  ],
+  "unverifiable_claims": [
+    {
+      "q": 15,
+      "title": "Padum Kunwari",
+      "why": "Not in the standard lists of Bezbaroa's works that could be checked."
+    },
+    {
+      "q": 16,
+      "title": "Sadanand",
+      "why": "Could not be confirmed as one of Bezbaroa's plays."
+    },
+    {
+      "q": 17,
+      "title": "Kiyan",
+      "why": "Could not be confirmed among his one-act plays."
+    },
+    {
+      "q": 19,
+      "title": "Bin Baragi",
+      "why": "Could not be confirmed as a Bezbaroa novel."
+    },
+    {
+      "q": 20,
+      "title": "Amaro Asom",
+      "why": "Author not established, and the answer itself only says it is associated with the Jonaki spirit."
+    },
+    {
+      "q": 21,
+      "title": "Jyotikunwar",
+      "why": "Could not be confirmed among Padmanath Gohain Barua's dramas."
+    },
+    {
+      "q": 22,
+      "title": "Lakhimi",
+      "why": "Could not be confirmed among his dramas."
+    },
+    {
+      "q": 23,
+      "title": "Gaonburha",
+      "why": "The answer itself says no major work carries this title."
+    },
+    {
+      "q": 24,
+      "title": "Tirtha",
+      "why": "Author not established."
+    },
+    {
+      "q": 25,
+      "title": "Bordoi",
+      "why": "The answer itself says no such novel is known."
+    },
+    {
+      "q": 32,
+      "title": "Bhuwanamala",
+      "why": "The answer itself says it is not a well-known work."
+    },
+    {
+      "q": 33,
+      "title": "Kumala Kowori",
+      "why": "Could not be confirmed as a poem by Raghunath Chaudhury."
+    },
+    {
+      "q": 35,
+      "title": "Abhijatri",
+      "why": "Author not established."
+    },
+    {
+      "q": 36,
+      "title": "Teton Tamaruli",
+      "why": "The answer hedges between two periods and names no author."
+    }
+  ],
+  "defects_found": [
+    {
+      "kind": "FACT",
+      "questions": 1,
+      "detail": "Gunamala was described as the Kirtan Ghosha.",
+      "fix": "Answer rewritten and the option changed with it."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 25,
+      "detail": "Twenty-four Assamese and nineteen English explanations restated the answer, nineteen English and fifteen Assamese were under the threshold.",
+      "fix": "All 25 rewritten in both languages."
+    }
+  ],
+  "integrity": "37 questions, 4 options each, integer keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 0,
+      "claim": "Bhanumati (1890) is the first Assamese novel",
+      "source": null
+    },
+    {
+      "q": 2,
+      "claim": "Bordoloi is called the Scott of Assam",
+      "source": null
+    },
+    {
+      "q": 9,
+      "claim": "Padmanath Gohain Barua was the first president of the Asam Sahitya Sabha",
+      "source": null
+    },
+    {
+      "q": 10,
+      "claim": "Ram-Navami (1857) is the first printed Assamese drama",
+      "source": null
+    },
+    {
+      "q": 18,
+      "claim": "Chandrakumar Agarwala led the Jonaki poets",
+      "source": null
+    },
+    {
+      "q": 30,
+      "claim": "Sewti is by Bhabendranath Saikia",
+      "source": null
+    }
+  ],
+  "sources_used": []
+}

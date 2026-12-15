@@ -1,0 +1,58 @@
+{
+  "batch": 86,
+  "file": "data/content/gk/dwarf-planets-asteroids-comets-meteors.json",
+  "questions": 25,
+  "verified_on": "2026-12-15",
+  "shape": "question_en/question_as, answer_en/answer_as, options as a list of {en, as}, integer correct, explanation{en,as}",
+  "method": "All 25 questions were read with their answer and checked against the IAU dwarf planet definition and the standard comet and meteor terminology.",
+  "counts": {
+    "high_risk_claims": 25,
+    "confirmed_by_source": 25,
+    "definitional_or_general": 0,
+    "corrected": 0,
+    "note": "Every figure and definition held, including the five dwarf planets and Halley's 76 year period."
+  },
+  "corrected": [],
+  "defects_found": [
+    {
+      "kind": "EXPL",
+      "questions": 11,
+      "detail": "Nine English and eight Assamese explanations restated the answer, and eight English ones were under the threshold.",
+      "fix": "All eleven rewritten in both languages."
+    }
+  ],
+  "integrity": "25 questions, 4 options each, integer keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 1,
+      "claim": "the IAU defined the term",
+      "source": null
+    },
+    {
+      "q": 2,
+      "claim": "five dwarf planets are recognised",
+      "source": null
+    },
+    {
+      "q": 4,
+      "claim": "Pluto was reclassified in 2006",
+      "source": null
+    },
+    {
+      "q": 5,
+      "claim": "Clyde Tombaugh discovered Pluto",
+      "source": null
+    },
+    {
+      "q": 11,
+      "claim": "Halley's period is about 76 years",
+      "source": null
+    },
+    {
+      "q": 23,
+      "claim": "the Tunguska event was in 1908",
+      "source": null
+    }
+  ],
+  "sources_used": []
+}

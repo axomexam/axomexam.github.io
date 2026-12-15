@@ -1,0 +1,110 @@
+{
+  "batch": 69,
+  "file": "data/content/gk/classical-folk-dances-assam.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "shape": "letter key shape: q{en,as}, a{en,as}, options as a list of {en, as}, integer correct, explanation{en,as}",
+  "method": "All 35 questions were read with their answer and checked against the Folk dances of Assam, Deodhani dance and Sattriya articles.",
+  "counts": {
+    "high_risk_claims": 35,
+    "confirmed_by_source": 19,
+    "definitional_or_general": 16,
+    "corrected": 5,
+    "note": "Five answers named folk dances that no source carries, or named a goddess as a community."
+  },
+  "corrected": [
+    {
+      "q": 11,
+      "claim": "Deodhani is performed by the Maroi community",
+      "now": "Deodhani is of Bodo origin, performed by three or four women to Ojapali songs",
+      "why": "The Deodhani article says the dance is of Bodo origin, consists of three or four women, and is associated with the worship of the snake goddess Marei or Maroi. Maroi is the goddess, not a community.",
+      "source": "https://en.wikipedia.org/wiki/Deodhani_dance"
+    },
+    {
+      "q": 13,
+      "claim": "the Karbi community performs the Ajoi and Bairang dances",
+      "now": "rebuilt on the Bhortal Nritya, credited to Narahari Burha Bhakat of Barpeta",
+      "why": "No source records Karbi dances under those names. The Bhortal is documented in the folk dances article, with its author and its six or seven dancers.",
+      "source": "https://en.wikipedia.org/wiki/Folk_dances_of_Assam"
+    },
+    {
+      "q": 14,
+      "claim": "the Rabha community performs the Chorchori and Kham dances",
+      "now": "rebuilt on Jhumura, a class of Sattriya with plays by Madhavdeva",
+      "why": "No source records Rabha dances under those names. Jhumura, its plays Chordhara and Pimpara Gusuwa, and the satras where it is performed are all documented.",
+      "source": "https://en.wikipedia.org/wiki/Folk_dances_of_Assam"
+    },
+    {
+      "q": 18,
+      "claim": "the Sonowal Kachari community performs the Boro or Bathow dance",
+      "now": "rebuilt on the first official record of the Bihu dance, about 1694 under Rudra Singha",
+      "why": "Bathow is a Bodo deity and festival, not a Sonowal Kachari dance. The 1694 Rang Ghar record is documented.",
+      "source": "https://en.wikipedia.org/wiki/Folk_dances_of_Assam"
+    },
+    {
+      "q": 20,
+      "claim": "the Tiwa community performs the Nrikri and Deori dances",
+      "now": "rebuilt on the Daina Pali, the principal assistant in Ojapali",
+      "why": "Deori is a community, not a Tiwa dance, and no source records Nrikri. The Daina Pali is documented in the Ojapali section.",
+      "source": "https://en.wikipedia.org/wiki/Folk_dances_of_Assam"
+    }
+  ],
+  "defects_found": [
+    {
+      "kind": "FACT",
+      "questions": 5,
+      "detail": "Five tribal dance names could not be found in any source, and one answer turned the goddess Maroi into a community.",
+      "fix": "Each rebuilt on a documented form from the same articles."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 26,
+      "detail": "Explanations restated the answer or fell under the length threshold.",
+      "fix": "All 35 rewritten in both languages."
+    },
+    {
+      "kind": "STRUCT",
+      "questions": 35,
+      "detail": "Answers were aligned to the keyed option after the rebuild.",
+      "fix": "Aligned in both languages, then keys rebalanced."
+    }
+  ],
+  "integrity": "35 questions, 4 options each, integer keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 2,
+      "claim": "Sattriya was recognised as classical on 15 November 2000",
+      "source": "https://en.wikipedia.org/wiki/Sattriya"
+    },
+    {
+      "q": 7,
+      "claim": "Bagurumba is the Bodo dance of Bwisagu",
+      "source": "https://en.wikipedia.org/wiki/Folk_dances_of_Assam"
+    },
+    {
+      "q": 8,
+      "claim": "Jhumur is the dance of the Adivasi and tea tribes",
+      "source": "https://en.wikipedia.org/wiki/Folk_dances_of_Assam"
+    },
+    {
+      "q": 10,
+      "claim": "Deodhani belongs to the Manasa worship",
+      "source": "https://en.wikipedia.org/wiki/Deodhani_dance"
+    },
+    {
+      "q": 13,
+      "claim": "the Bhortal is credited to Narahari Burha Bhakat",
+      "source": "https://en.wikipedia.org/wiki/Folk_dances_of_Assam"
+    },
+    {
+      "q": 18,
+      "claim": "the first Bihu record is about 1694 under Rudra Singha",
+      "source": "https://en.wikipedia.org/wiki/Folk_dances_of_Assam"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Folk_dances_of_Assam",
+    "https://en.wikipedia.org/wiki/Deodhani_dance",
+    "https://en.wikipedia.org/wiki/Sattriya"
+  ]
+}

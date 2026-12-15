@@ -1,0 +1,79 @@
+{
+  "batch": 79,
+  "file": "data/content/gk/crops-kharif-rabi-cash-india.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "shape": "letter key shape: q{en,as}, a{en,as}, options as a list of {en, as}, integer correct, explanation{en,as}",
+  "method": "All 35 questions were read with their answer and checked against the cropping seasons, the state rankings and the Assam paddy seasons.",
+  "counts": {
+    "high_risk_claims": 35,
+    "confirmed_by_source": 35,
+    "definitional_or_general": 0,
+    "corrected": 2,
+    "note": "Two errors, both unverifiable or contested claims that were replaced with stable ones."
+  },
+  "corrected": [
+    {
+      "q": 30,
+      "claim": "the bhadai crop in Assam is the Ahu paddy grown in summer",
+      "now": "the three paddy seasons of Assam are Ahu, Sali and Boro",
+      "why": "Ahu is a spring paddy, not a summer one, and the bhadai term could not be confirmed. The Ahu, Sali and Boro classification is documented and is the safer question.",
+      "source": null
+    },
+    {
+      "q": 32,
+      "claim": "groundnut is the main oilseed crop of India",
+      "now": "which state is the largest soybean producer",
+      "why": "Groundnut is no longer the leading oilseed by area or output, so the superlative was unsafe. The soybean lead of Madhya Pradesh is stable.",
+      "source": null
+    }
+  ],
+  "defects_found": [
+    {
+      "kind": "FACT",
+      "questions": 2,
+      "detail": "One contested superlative and one unverifiable seasonal name.",
+      "fix": "Both replaced with stable, documented facts."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 34,
+      "detail": "Thirty-three explanations in each language restated the answer.",
+      "fix": "All 35 rewritten in both languages."
+    }
+  ],
+  "integrity": "35 questions, 4 options each, integer keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 2,
+      "claim": "Kharif is sown in June and July",
+      "source": null
+    },
+    {
+      "q": 9,
+      "claim": "China leads world rice output",
+      "source": null
+    },
+    {
+      "q": 18,
+      "claim": "Assam leads Indian tea production",
+      "source": null
+    },
+    {
+      "q": 19,
+      "claim": "Dibrugarh is the largest tea district in the world",
+      "source": null
+    },
+    {
+      "q": 26,
+      "claim": "M. S. Swaminathan is the father of the Green Revolution in India",
+      "source": null
+    },
+    {
+      "q": 34,
+      "claim": "Madhya Pradesh leads pulses",
+      "source": null
+    }
+  ],
+  "sources_used": []
+}

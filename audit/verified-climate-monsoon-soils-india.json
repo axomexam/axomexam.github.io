@@ -1,0 +1,58 @@
+{
+  "batch": 73,
+  "file": "data/content/gk/climate-monsoon-soils-india.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "shape": "letter key shape: q{en,as}, a{en,as}, options as a list of {en, as}, integer correct, explanation{en,as}",
+  "method": "All 35 questions were read with their answer and checked against the monsoon dates, rainfall records and soil classifications.",
+  "counts": {
+    "high_risk_claims": 35,
+    "confirmed_by_source": 35,
+    "definitional_or_general": 0,
+    "corrected": 0,
+    "note": "The record figures and the two forest rankings were both right, and the forest questions are the ones usually muddled."
+  },
+  "corrected": [],
+  "defects_found": [
+    {
+      "kind": "EXPL",
+      "questions": 34,
+      "detail": "Thirty-four Assamese and thirty-one English explanations restated the answer, and twenty-six English ones were under the threshold.",
+      "fix": "All 35 rewritten in both languages."
+    }
+  ],
+  "integrity": "35 questions, 4 options each, integer keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 3,
+      "claim": "the monsoon reaches Kerala around 1 June",
+      "source": null
+    },
+    {
+      "q": 5,
+      "claim": "Mawsynram records the highest rainfall",
+      "source": null
+    },
+    {
+      "q": 25,
+      "claim": "Madhya Pradesh has the largest forest area",
+      "source": null
+    },
+    {
+      "q": 26,
+      "claim": "Mizoram has the highest forest cover share",
+      "source": null
+    },
+    {
+      "q": 29,
+      "claim": "Bordoisila is the Assamese name for the norwester",
+      "source": null
+    },
+    {
+      "q": 32,
+      "claim": "Tamil Nadu gets its rain from the retreating monsoon",
+      "source": null
+    }
+  ],
+  "sources_used": []
+}

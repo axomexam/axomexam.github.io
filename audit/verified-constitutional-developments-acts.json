@@ -1,0 +1,74 @@
+{
+  "batch": 75,
+  "file": "data/content/gk/constitutional-developments-acts.json",
+  "questions": 70,
+  "verified_on": "2026-12-15",
+  "shape": "letter key shape: q{en,as}, a{en,as}, options as a list of {en, as}, integer correct, explanation{en,as}",
+  "method": "All 70 questions were read with their answer and checked against the act dates, the mission and conference chronology and the 1937 election record.",
+  "counts": {
+    "high_risk_claims": 70,
+    "confirmed_by_source": 70,
+    "definitional_or_general": 0,
+    "corrected": 1,
+    "note": "Sixty-nine of seventy were right, which is a good hit rate for a file this dense in dates."
+  },
+  "corrected": [
+    {
+      "q": 34,
+      "claim": "the Congress formed ministries in seven of the eleven provinces in 1937",
+      "now": "eight of the eleven, Assam among them under Gopinath Bordoloi",
+      "why": "The 1937 provincial elections article lists the Congress in power in Bombay, Madras, the Central Provinces, the United Provinces, the North-West Frontier Province, Bihar and Orissa, and the Congress also formed a ministry in Assam under Bordoloi, which makes eight.",
+      "source": "https://en.wikipedia.org/wiki/1937_Indian_provincial_elections"
+    }
+  ],
+  "defects_found": [
+    {
+      "kind": "FACT",
+      "questions": 1,
+      "detail": "The province count was one short, and the missing province was Assam, which matters on this site.",
+      "fix": "Question rebuilt on eight and Assam named in the answer."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 35,
+      "detail": "Twenty-nine Assamese and twenty-two English explanations restated the answer, and twenty-two English ones were under the threshold.",
+      "fix": "All 70 rewritten in both languages for consistency across the file."
+    }
+  ],
+  "integrity": "70 questions, 4 options each, integer keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 0,
+      "claim": "the Morley-Minto Reforms are the Indian Councils Act of 1909",
+      "source": null
+    },
+    {
+      "q": 11,
+      "claim": "the 1919 Act followed the Montagu-Chelmsford Report of 1918",
+      "source": null
+    },
+    {
+      "q": 25,
+      "claim": "the 1935 Act received assent in August 1935",
+      "source": null
+    },
+    {
+      "q": 46,
+      "claim": "the Cabinet Mission was Pethick-Lawrence, Cripps and Alexander",
+      "source": null
+    },
+    {
+      "q": 48,
+      "claim": "the Constituent Assembly first met on 9 December 1946",
+      "source": null
+    },
+    {
+      "q": 59,
+      "claim": "the Montagu Declaration was made on 20 August 1917",
+      "source": null
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/1937_Indian_provincial_elections"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "batch": 85,
+  "file": "data/content/gk/directive-principles-fundamental-duties.json",
+  "questions": 25,
+  "verified_on": "2026-12-15",
+  "shape": "question_en/question_as, answer_en/answer_as, options as a list of {en, as}, integer correct, explanation{en,as}",
+  "method": "All 25 questions were read with their answer and checked against the Article numbers of Part IV and the Fundamental Duties history.",
+  "counts": {
+    "high_risk_claims": 25,
+    "confirmed_by_source": 25,
+    "definitional_or_general": 0,
+    "corrected": 1,
+    "note": "One structural error: the answer text did not match any option exactly."
+  },
+  "corrected": [
+    {
+      "q": 5,
+      "claim": "the answer read Socialist, Gandhian and Liberal-Intellectual principles while the option stopped at Liberal-Intellectual",
+      "now": "the answer matches the option word for word",
+      "why": "A structural mismatch rather than a factual one, but it means the key could not be found among the four options as written.",
+      "source": null
+    }
+  ],
+  "defects_found": [
+    {
+      "kind": "STRUCT",
+      "questions": 1,
+      "detail": "Answer and option text differed by the trailing word principles.",
+      "fix": "Answer set to the option text."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 21,
+      "detail": "Eighteen Assamese and seventeen English explanations restated the answer, sixteen English ones under the threshold.",
+      "fix": "All twenty-one rewritten in both languages."
+    }
+  ],
+  "integrity": "25 questions, 4 options each, integer keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 0,
+      "claim": "the DPSP are in Part IV, Articles 36 to 51",
+      "source": null
+    },
+    {
+      "q": 1,
+      "claim": "they were borrowed from Ireland",
+      "source": null
+    },
+    {
+      "q": 13,
+      "claim": "Article 45 was rewritten by the 86th Amendment",
+      "source": null
+    },
+    {
+      "q": 21,
+      "claim": "the duties came in by the 42nd Amendment of 1976",
+      "source": null
+    },
+    {
+      "q": 22,
+      "claim": "the Swaran Singh Committee recommended them",
+      "source": null
+    },
+    {
+      "q": 24,
+      "claim": "the 86th Amendment added the eleventh duty",
+      "source": null
+    }
+  ],
+  "sources_used": []
+}

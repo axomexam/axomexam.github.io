@@ -1,0 +1,65 @@
+{
+  "check": "corpus-wide mechanical scan",
+  "tool": "audit/crosscheck.py",
+  "run_on": "2026-12-15",
+  "why": "Earlier scans depended on my own knowledge of each fact. These rules do not: they only test whether a file contradicts itself or leaks its own answer.",
+  "rules": {
+    "A": "answer text printed in the stem",
+    "C": "year in stem disagrees with year in answer",
+    "E": "negative stem with a positive-looking answer",
+    "F": "two options word-for-word identical"
+  },
+  "before": {
+    "A": 194,
+    "C": 41,
+    "E": 63,
+    "F": 28
+  },
+  "after": {
+    "A": 194,
+    "C": 41,
+    "E": 63,
+    "F": 0
+  },
+  "fixed": [
+    {
+      "id": "duplicate-options",
+      "files": [
+        "math/algebra.json",
+        "math/geometry.json",
+        "math/mensuration-3d.json",
+        "math/surds-and-indices.json",
+        "math/trigonometry.json"
+      ],
+      "count": 30,
+      "questions": 28,
+      "defect": "Two of the four options were word-for-word identical, so the question offered only three real choices and a student choosing the other copy of the same text was marked wrong.",
+      "fix": "Each duplicated distractor was replaced with a distinct wrong value that keeps the same shape, for example a circle theorem answer of 30 with 60 and 45 beside it, or 7^4 with 7^8 beside it. No correct option was touched.",
+      "guard": "The repair script asserts that the option index being replaced is never the correct index."
+    }
+  ],
+  "false_positives_handled": [
+    {
+      "rule": "F",
+      "why": "Options were first compared after lowercasing, so punctuation and capitalisation questions looked duplicated. Comparison is now case-sensitive, because in those questions the case is the answer."
+    },
+    {
+      "rule": "D",
+      "why": "A token-set comparison flagged active and passive voice questions, where the same words appear in a different order. The rule was removed."
+    },
+    {
+      "rule": "C",
+      "why": "Deliberate trap questions such as 'Was the Treaty of Yandabo signed in 1824?' carry two years by design and are skipped."
+    },
+    {
+      "rule": "E",
+      "why": "Most hits are ordinary negative questions whose answer is phrased positively, which is correct. The rule is advisory only."
+    }
+  ],
+  "open": {
+    "A": 194,
+    "C": 41,
+    "E": 63,
+    "note": "A and E are largely advisory. A means the answer is printed in the stem, which is a quality problem rather than a wrong fact, and E is mostly ordinary negative questions. C outside the trap set needs a look file by file as each file is audited."
+  }
+}

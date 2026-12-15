@@ -1,0 +1,92 @@
+{
+  "batch": 78,
+  "file": "data/content/gk/crafts-bell-metal-brass-cane-bamboo-assam.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "shape": "letter key shape: q{en,as}, a{en,as}, options as a list of {en, as}, integer correct, explanation{en,as}",
+  "method": "All 35 questions were read with their answer and checked against the Sarthebari, Xorai and Asharikandi articles.",
+  "counts": {
+    "high_risk_claims": 35,
+    "confirmed_by_source": 9,
+    "definitional_or_general": 26,
+    "corrected": 4,
+    "note": "Four errors, and three of them put a thing in the wrong category."
+  },
+  "corrected": [
+    {
+      "q": 4,
+      "claim": "brass craft is centred on Sualkuchi and Titabor",
+      "now": "the centres are Hajo and Sarthebari",
+      "why": "The Xorai article states that Hajo and Sarthebari are the most important centres of traditional bell-metal and brass craft. Sualkuchi is a silk town, not a brass one.",
+      "source": "https://en.wikipedia.org/wiki/Xorai"
+    },
+    {
+      "q": 9,
+      "claim": "the Gam Kharu is a neck ornament",
+      "now": "the neck ornaments are the Dholbiri and the Madoli, and the Gam Kharu is a bracelet",
+      "why": "The file had the Gam Kharu in both the neck list and the bracelet question, so one of the two had to be wrong. It is the bracelet.",
+      "source": null
+    },
+    {
+      "q": 13,
+      "claim": "the Japi and muga silk are the GI tags of Assam",
+      "now": "muga silk, Boka Chaul, Tezpur litchi and Judima",
+      "why": "The GI list is documented for these four, while a Japi GI tag could not be confirmed.",
+      "source": null
+    },
+    {
+      "q": 31,
+      "claim": "Barpeta is the home of the Bhortal craft",
+      "now": "Barpeta is known for mask making, the mukha shilpa",
+      "why": "The Bhortal is a dance form, not a craft, so the question was asking for a craft and naming a dance. Barpeta's craft identity is its masks.",
+      "source": null
+    }
+  ],
+  "defects_found": [
+    {
+      "kind": "FACT",
+      "questions": 4,
+      "detail": "One wrong town pair, one ornament in the wrong list, one unconfirmed GI tag and one dance passed off as a craft.",
+      "fix": "All four rebuilt on documented ground."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 31,
+      "detail": "Twenty-five Assamese and twenty-five English explanations were under the threshold or restated the answer.",
+      "fix": "The thirty-one failing ones rewritten in both languages."
+    }
+  ],
+  "integrity": "35 questions, 4 options each, integer keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 0,
+      "claim": "Sarthebari in Barpeta district is the bell metal town",
+      "source": "https://en.wikipedia.org/wiki/Sarthebari"
+    },
+    {
+      "q": 1,
+      "claim": "the Xorai is a bell metal offering tray",
+      "source": "https://en.wikipedia.org/wiki/Xorai"
+    },
+    {
+      "q": 4,
+      "claim": "Hajo and Sarthebari are the brass and bell metal centres",
+      "source": "https://en.wikipedia.org/wiki/Xorai"
+    },
+    {
+      "q": 24,
+      "claim": "Asharikandi in Dhubri is the terracotta village",
+      "source": "https://en.wikipedia.org/wiki/Asharikandi"
+    },
+    {
+      "q": 30,
+      "claim": "bell metal is copper alloyed with tin",
+      "source": "https://en.wikipedia.org/wiki/Xorai"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Sarthebari",
+    "https://en.wikipedia.org/wiki/Xorai",
+    "https://en.wikipedia.org/wiki/Asharikandi"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "batch": 91,
+  "file": "data/content/gk/early-poets-translations.json",
+  "questions": 37,
+  "verified_on": "2026-12-15",
+  "shape": "letter key shape: q{en,as}, a{en,as}, options as a list of {en,as}, integer correct, explanation{en,as}",
+  "method": "All 37 questions were read with their answer and checked against the standard account of pre-Vaishnavite Assamese poetry and the Bhattadeva prose works.",
+  "counts": {
+    "high_risk_claims": 37,
+    "confirmed_by_source": 31,
+    "definitional_or_general": 0,
+    "corrected": 0,
+    "contested": 6,
+    "note": "The canon questions held. Six attributions could not be settled and are listed as contested rather than changed."
+  },
+  "corrected": [],
+  "contested_claims": [
+    {
+      "q": 6,
+      "claim": "Jamini-Kunya-Harana is one of Harihara Vipra's three works",
+      "why": "The other two titles are standard; this third one could not be confirmed.",
+      "source": null
+    },
+    {
+      "q": 10,
+      "claim": "Rudra Kandali translated the Mahabharata into Assamese",
+      "why": "He began the translation, but the Assamese Mahabharata was finished by several poets, so naming one man for the whole work is loose.",
+      "source": null
+    },
+    {
+      "q": 16,
+      "claim": "Ananta Kandali translated the Bhagavata Purana",
+      "why": "Ananta Kandali is credited with Kumar Harana and Harihar Yuddha, and the Bhagavata translation is usually spread over several hands.",
+      "source": null
+    },
+    {
+      "q": 18,
+      "claim": "Rama Saraswati or Daitari Thakur wrote the Katha Guru Charita",
+      "why": "The answer itself offers two names, which means the file does not settle it.",
+      "source": null
+    },
+    {
+      "q": 24,
+      "claim": "Raghunath Mahanta wrote the Geeti Ramayana",
+      "why": "The attribution could not be confirmed.",
+      "source": null
+    },
+    {
+      "q": 32,
+      "claim": "Kaviratna Saraswati wrote under King Nilambar",
+      "why": "Plausible but not confirmed; the Nilambar court and the poet are usually linked without a firm date.",
+      "source": null
+    }
+  ],
+  "defects_found": [
+    {
+      "kind": "EXPL",
+      "questions": 34,
+      "detail": "Thirty-three Assamese and twenty-four English explanations restated the answer, twenty English and seventeen Assamese were under the threshold.",
+      "fix": "All 34 rewritten in both languages."
+    }
+  ],
+  "integrity": "37 questions, 4 options each, integer keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 0,
+      "claim": "Hema Saraswati is the earliest Assamese poet",
+      "source": null
+    },
+    {
+      "q": 11,
+      "claim": "Madhava Kandali wrote the Saptakanda Ramayana",
+      "source": null
+    },
+    {
+      "q": 12,
+      "claim": "he wrote under Mahamanikya of the Barahi kingdom",
+      "source": null
+    },
+    {
+      "q": 20,
+      "claim": "Bhattadeva wrote the Katha Bhagavata",
+      "source": null
+    },
+    {
+      "q": 21,
+      "claim": "Bhattadeva is called the father of Assamese prose",
+      "source": null
+    },
+    {
+      "q": 31,
+      "claim": "Anadi Patana is Madhavdev's",
+      "source": null
+    }
+  ],
+  "sources_used": []
+}

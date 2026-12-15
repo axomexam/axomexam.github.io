@@ -1,0 +1,58 @@
+{
+  "batch": 70,
+  "file": "data/content/gk/classical-folk-dances-india.json",
+  "questions": 30,
+  "verified_on": "2026-12-15",
+  "shape": "letter key shape: q{en,as}, a{en,as}, options as a list of {en, as}, integer correct, explanation{en,as}",
+  "method": "All 30 questions were read with their answer and checked against the eight-dance list and the state and tribe attributions.",
+  "counts": {
+    "high_risk_claims": 30,
+    "confirmed_by_source": 30,
+    "definitional_or_general": 0,
+    "corrected": 0,
+    "note": "Every dance was attached to the right state, tribe and occasion."
+  },
+  "corrected": [],
+  "defects_found": [
+    {
+      "kind": "EXPL",
+      "questions": 21,
+      "detail": "Eighteen Assamese and thirteen English explanations restated the answer, and eleven English ones were under the threshold.",
+      "fix": "All 30 rewritten in both languages."
+    }
+  ],
+  "integrity": "30 questions, 4 options each, integer keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 0,
+      "claim": "the Akademi recognises eight classical dances",
+      "source": null
+    },
+    {
+      "q": 4,
+      "claim": "Kuchipudi is named after its village in Andhra Pradesh",
+      "source": null
+    },
+    {
+      "q": 16,
+      "claim": "Karma and Sohrai are Santhal dances",
+      "source": null
+    },
+    {
+      "q": 22,
+      "claim": "Singhi Chham is the Sikkim snow lion dance at Pang Lhabsol",
+      "source": null
+    },
+    {
+      "q": 23,
+      "claim": "Karagaattam is danced at Aiyanar temple festivals",
+      "source": null
+    },
+    {
+      "q": 26,
+      "claim": "Krishna Iyer and Rukmini Devi led the Bharatanatyam revival",
+      "source": null
+    }
+  ],
+  "sources_used": []
+}

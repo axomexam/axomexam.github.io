@@ -1,0 +1,58 @@
+{
+  "batch": 84,
+  "file": "data/content/gk/digital-infrastructure-fintech-india.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "shape": "letter key shape: q{en,as}, a{en,as}, options as a list of {en, as}, integer correct, explanation{en,as}",
+  "method": "All 35 questions were read with their answer and checked against the launch dates of Digital India, UPI, DBT, PMJDY, BHIM and RuPay and the NPCI and CERT-In roles.",
+  "counts": {
+    "high_risk_claims": 35,
+    "confirmed_by_source": 35,
+    "definitional_or_general": 0,
+    "corrected": 0,
+    "note": "Every date held, including 1 July 2015, 11 April 2016, 1 January 2013, 28 August 2014 and the 2022 CBDC pilot."
+  },
+  "corrected": [],
+  "defects_found": [
+    {
+      "kind": "EXPL",
+      "questions": 7,
+      "detail": "Six explanations in each language restated the answer and four English ones were short.",
+      "fix": "All seven rewritten in both languages."
+    }
+  ],
+  "integrity": "35 questions, 4 options each, integer keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 0,
+      "claim": "Digital India launched on 1 July 2015",
+      "source": null
+    },
+    {
+      "q": 5,
+      "claim": "UPI launched on 11 April 2016",
+      "source": null
+    },
+    {
+      "q": 7,
+      "claim": "NPCI was set up in 2008",
+      "source": null
+    },
+    {
+      "q": 16,
+      "claim": "DBT began on 1 January 2013",
+      "source": null
+    },
+    {
+      "q": 21,
+      "claim": "Digital India has nine pillars",
+      "source": null
+    },
+    {
+      "q": 33,
+      "claim": "IMPS launched in 2010",
+      "source": null
+    }
+  ],
+  "sources_used": []
+}

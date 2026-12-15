@@ -1,0 +1,41 @@
+{
+  "batch": 94,
+  "file": "data/content/gk/eci-state-ec.json",
+  "questions": 25,
+  "shape": "question_en/as, answer_en/as, options as a list of {en, as} objects",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/eci-state-ec.json --check -> PASS (25/25 clean, 1 advisory)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 0,
+    "fixed": 0,
+    "already_correct": 25,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 2,
+    "question_level_fixes": 2,
+    "explanation_rewrites": 20,
+    "total_corrections": 22,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "No wrong answer. Article 324 for the Commission, 243K for the State Election Commission, six years or 65 for the CEC, removal on the same footing as a Supreme Court judge, 25 January 1950 for the founding and for National Voters' Day, Sukumar Sen as the first CEC, the 61st Amendment for the voting age, 1982 for the first EVM use and M.S. Gill for the nationwide roll-out, all as written. Two Assamese answers were reset to their option text and twenty explanations were rewritten. All nine high-risk claims were checked against the Wikipedia API and the URLs are recorded in the verification file."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Election_Commission_of_India",
+    "https://en.wikipedia.org/wiki/Electronic_voting_in_India",
+    "https://en.wikipedia.org/wiki/M._S._Gill",
+    "https://en.wikipedia.org/wiki/Sixty-first_Amendment_of_the_Constitution_of_India",
+    "https://en.wikipedia.org/wiki/State_election_commission_%28India%29",
+    "https://en.wikipedia.org/wiki/Sukumar_Sen_%28civil_servant%29"
+  ],
+  "factual_fixes": [],
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "verification": {
+    "file": "audit/verified-eci-state-ec.json",
+    "high_risk": 25,
+    "confirmed_by_source": 25,
+    "corrected": 0
+  }
+}

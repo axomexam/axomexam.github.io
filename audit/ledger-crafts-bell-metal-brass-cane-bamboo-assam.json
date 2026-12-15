@@ -1,0 +1,59 @@
+{
+  "batch": 78,
+  "file": "data/content/gk/crafts-bell-metal-brass-cane-bamboo-assam.json",
+  "questions": 35,
+  "shape": "letter keys, options as a list of {en, as} objects",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/crafts-bell-metal-brass-cane-bamboo-assam.json --check -> PASS (35/35 clean)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS (A=12 34%, B=9 26%, C=8 23%, D=6 17%, longest run 2)",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 4,
+    "fixed": 4,
+    "already_correct": 31,
+    "removed": 0,
+    "factual_wrong": 4,
+    "structural_fixes": 35,
+    "question_level_fixes": 4,
+    "explanation_rewrites": 31,
+    "total_corrections": 35,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Four errors, three of them category mistakes. Brass craft was placed in Sualkuchi and Titabor when the documented centres are Hajo and Sarthebari. The Gam Kharu appeared as a neck ornament and again as a bracelet, so one had to go, and it is a bracelet. A Japi GI tag could not be confirmed, so the question now names muga silk, Boka Chaul, Tezpur litchi and Judima. And Barpeta was credited with a Bhortal craft when the Bhortal is a dance and the district is known for mask making. Sarthebari, the Xorai, the copper and tin alloy, the Bota and Asharikandi were all right."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sarthebari",
+    "https://en.wikipedia.org/wiki/Xorai",
+    "https://en.wikipedia.org/wiki/Asharikandi"
+  ],
+  "factual_fixes": [
+    {
+      "q": 4,
+      "was": "Sualkuchi and Titabor",
+      "now": "Hajo and Sarthebari"
+    },
+    {
+      "q": 9,
+      "was": "Gam Kharu as neck ornament",
+      "now": "Dholbiri and Madoli"
+    },
+    {
+      "q": 13,
+      "was": "Japi and muga silk",
+      "now": "muga, Boka Chaul, Tezpur litchi, Judima"
+    },
+    {
+      "q": 31,
+      "was": "Bhortal craft",
+      "now": "mask making"
+    }
+  ],
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "verification": {
+    "file": "audit/verified-crafts-bell-metal-brass-cane-bamboo-assam.json",
+    "high_risk": 35,
+    "confirmed_by_source": 9,
+    "corrected": 4
+  }
+}

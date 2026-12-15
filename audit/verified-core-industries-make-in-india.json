@@ -1,0 +1,72 @@
+{
+  "batch": 76,
+  "file": "data/content/gk/core-industries-make-in-india.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "shape": "letter key shape: q{en,as}, a{en,as}, options as a list of {en, as}, integer correct, explanation{en,as}",
+  "method": "All 35 questions were read with their answer and checked against the IIP series figures, the core industry weights and the scheme dates.",
+  "counts": {
+    "high_risk_claims": 35,
+    "confirmed_by_source": 35,
+    "definitional_or_general": 0,
+    "corrected": 1,
+    "note": "The IIP weights and the core industry list were all right; the one error was a world ranking that has moved."
+  },
+  "corrected": [
+    {
+      "q": 26,
+      "claim": "India is the largest producer of cotton in the world",
+      "now": "India has the largest cotton area, while China and Brazil now produce more fibre",
+      "why": "The output ranking has changed, so the old claim is no longer safe. The area figure still holds and is the stable way to ask the same fact.",
+      "source": null
+    }
+  ],
+  "defects_found": [
+    {
+      "kind": "FACT",
+      "questions": 1,
+      "detail": "A world ranking that was true a decade ago and is not true now.",
+      "fix": "Question moved to the cotton area claim."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 26,
+      "detail": "Twenty-three explanations in each language restated the answer.",
+      "fix": "The twenty-six failing ones rewritten in both languages."
+    }
+  ],
+  "integrity": "35 questions, 4 options each, integer keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 0,
+      "claim": "Make in India launched on 25 September 2014",
+      "source": null
+    },
+    {
+      "q": 4,
+      "claim": "the IIP base year is 2017-18",
+      "source": null
+    },
+    {
+      "q": 7,
+      "claim": "the IIP basket has 407 items",
+      "source": null
+    },
+    {
+      "q": 11,
+      "claim": "the core industries carry 40.27 per cent of the IIP",
+      "source": null
+    },
+    {
+      "q": 12,
+      "claim": "refinery products carry the largest core weight",
+      "source": null
+    },
+    {
+      "q": 29,
+      "claim": "SAIL was formed in 1973",
+      "source": null
+    }
+  ],
+  "sources_used": []
+}

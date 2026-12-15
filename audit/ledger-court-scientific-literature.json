@@ -1,0 +1,52 @@
+{
+  "batch": 77,
+  "file": "data/content/gk/court-scientific-literature.json",
+  "questions": 40,
+  "shape": "letter keys, options as a list of {en, as} objects",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/court-scientific-literature.json --check -> PASS (40/40 clean)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS (A=13 32%, B=10 25%, C=8 20%, D=9 22%, longest run 3)",
+  "summary": {
+    "scanned": 40,
+    "wrong_found": 3,
+    "fixed": 3,
+    "already_correct": 37,
+    "removed": 0,
+    "factual_wrong": 3,
+    "structural_fixes": 40,
+    "question_level_fixes": 3,
+    "explanation_rewrites": 23,
+    "total_corrections": 26,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Three wrong answers, and all three are the same mistake repeated. The file dated the Hastividyarnava to the sixteenth century and put it under Rudra Singha, then made Sukumar Barkaith a court poet of Rudra Singha. The manuscript was commissioned under Siva Singha, who reigned 1714 to 1744, with his queen Ambika, so it is an eighteenth-century work and Barkaith served Siva Singha. The paintings are by Dilbar and Dosai, which the file had right. The rest of the technical literature list, Ghoranidhan, Dhanvantari, Narada Silpa Sastra, Asva Sastra, Chikitsa Ratnamala, Yoga Ratnakar and Rasasastra, was left as it stood."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hastividyarnava"
+  ],
+  "factual_fixes": [
+    {
+      "q": 0,
+      "was": "sixteenth century",
+      "now": "eighteenth century"
+    },
+    {
+      "q": 1,
+      "was": "Rudra Singha",
+      "now": "Siva Singha and Ambika"
+    },
+    {
+      "q": 34,
+      "was": "court poet of Rudra Singha",
+      "now": "worked under Siva Singha"
+    }
+  ],
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "verification": {
+    "file": "audit/verified-court-scientific-literature.json",
+    "high_risk": 40,
+    "confirmed_by_source": 9,
+    "corrected": 3
+  }
+}

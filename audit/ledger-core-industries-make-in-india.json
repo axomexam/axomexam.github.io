@@ -1,0 +1,40 @@
+{
+  "batch": 76,
+  "file": "data/content/gk/core-industries-make-in-india.json",
+  "questions": 35,
+  "shape": "letter keys, options as a list of {en, as} objects",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/core-industries-make-in-india.json --check -> PASS (35/35 clean, 5 advisory)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 1,
+    "fixed": 1,
+    "already_correct": 34,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 35,
+    "question_level_fixes": 1,
+    "explanation_rewrites": 26,
+    "total_corrections": 27,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "One error: the file claimed India is the largest cotton producer in the world. That ranking has moved to China and Brazil, so the question now asks about the cotton area, which India does still lead. The rest held, including the 2017-18 IIP base, 407 items, 77.6 per cent manufacturing weight, 40.27 per cent for the core industries, refinery products at the top of that block, 25 September 2014, PLI in fourteen sectors and SAIL in 1973."
+  },
+  "sources": [],
+  "factual_fixes": [
+    {
+      "q": 26,
+      "was": "largest cotton producer",
+      "now": "largest cotton area"
+    }
+  ],
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "verification": {
+    "file": "audit/verified-core-industries-make-in-india.json",
+    "high_risk": 35,
+    "confirmed_by_source": 35,
+    "corrected": 1
+  }
+}

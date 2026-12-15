@@ -1,0 +1,115 @@
+#!/usr/bin/env python3
+"""Memory-free consistency checks across the whole question corpus.
+
+These rules never need a fact checked against a source. They only ask whether
+the file contradicts itself, or whether the answer is already printed in the
+stem. They catch a different class of defect from audit_file.py, which works
+one question at a time.
+
+Usage:
+    python3 audit/crosscheck.py              # summary for all files
+    python3 audit/crosscheck.py --file X     # one file
+    python3 audit/crosscheck.py --show A     # list hits for rule A
+"""
+import argparse
+import collections
+import glob
+import json
+import re
+
+YEAR = re.compile(r'\b(1[0-9]{3}|20[0-2][0-9])\b')
+NEG = re.compile(r'\b(NOT|INCORRECT|FALSE|EXCEPT)\b')
+NEG_ANS = re.compile(r'\b(not|no|never|cannot|false|except)\b')
+STOP = {'the', 'a', 'an', 'of', 'in', 'and', 'is', 'was', 'by', 'to', 'his', 'at', 'on', 'for', 'it', 'with'}
+
+
+def norm(s):
+    return re.sub(r'\s+', ' ', re.sub(r'[^a-z0-9 ]', ' ', str(s).lower())).strip()
+
+
+def tokens(s):
+    return set(norm(s).split()) - STOP
+
+
+def correct_index(q):
+    c = q['correct']
+    return 'abcd'.index(c.lower()) if isinstance(c, str) else c
+
+
+def options(q):
+    if 'options_en' in q:
+        return q['options_en'], q['options_as']
+    o = q['options']
+    if isinstance(o, dict):
+        return o['en'], o['as']
+    return [x['en'] for x in o], [x['as'] for x in o]
+
+
+def stem(q):
+    return q.get('question_en') or q['q']['en']
+
+
+def answer(q):
+    en, _ = options(q)
+    return en[correct_index(q)]
+
+
+def check_file(path):
+    """Return a list of (rule, index, detail) for one file."""
+    out = []
+    try:
+        d = json.load(open(path, encoding='utf8'))
+    except Exception:
+        return out
+    for i, q in enumerate(d['questions']):
+        if 'correct' not in q or not ('options' in q or 'options_en' in q):
+            continue
+        s = stem(q)
+        a = answer(q)
+        en, _ = options(q)
+        ns, na = norm(s), norm(a)
+
+        if len(na) > 3 and na in ns:
+            out.append(('A', i, f'answer text is printed in the stem: {a}'))
+        sy, ay = set(YEAR.findall(s)), set(YEAR.findall(str(a)))
+        if sy and ay and not (sy & ay) and 'trap' not in s.lower():
+            out.append(('C', i, f'stem says {sorted(sy)} but answer says {sorted(ay)}: {a}'))
+        # Options are compared case-sensitively: in punctuation and capitalisation
+        # questions the case is the point, so folding it creates false duplicates.
+        exact = [re.sub(r'\s+', ' ', o).strip() for o in en]
+        if len(en) != len(set(exact)):
+            out.append(('F', i, 'two options are word-for-word identical'))
+        if NEG.search(s) and not NEG_ANS.search(str(a)):
+            out.append(('E', i, f'negative stem, answer reads positive: {a}'))
+    return out
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--file')
+    ap.add_argument('--show')
+    args = ap.parse_args()
+
+    paths = [args.file] if args.file else sorted(glob.glob('data/content/**/*.json', recursive=True))
+    totals = collections.Counter()
+    hits = collections.defaultdict(list)
+
+    for p in paths:
+        for rule, i, detail in check_file(p):
+            totals[rule] += 1
+            hits[rule].append((p.split('/')[-1], i, detail))
+
+    names = {'A': 'answer printed in stem', 'C': 'stem year vs answer year',
+             'E': 'negative stem, positive answer',
+             'F': 'duplicate option text'}
+    for rule in sorted(names):
+        print(f'{rule}. {names[rule]:<32} {totals[rule]}')
+
+    if args.show:
+        print()
+        for f, i, detail in hits[args.show][:40]:
+            print(f'  {f:<44} Q{i:<5} {detail[:90]}')
+
+
+if __name__ == '__main__':
+    main()
