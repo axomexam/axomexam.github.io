@@ -1,0 +1,104 @@
+{
+  "batch": 13,
+  "file": "data/content/gk/arunodoi-era-missionaries.json",
+  "questions": 43,
+  "verified_on": "2026-12-15",
+  "method": "Four articles fetched (Orunodoi, Nathan Brown, Miles Bronson, Assamese literature) and searched for the publication dates, editors, press and the titles of the missionary reference works.",
+  "counts": {
+    "high_risk_answers": 43,
+    "confirmed_by_source": 6,
+    "definitional_or_general": 31,
+    "no_source_found": 6,
+    "corrected": 1,
+    "note": "One wrong answer, and its question had a false premise: Nathan Brown is credited with an Assamese-English dictionary of 1848, but his 1848 works were the New Testament and a grammar."
+  },
+  "corrected": [
+    {
+      "q": 6,
+      "question": "What dictionary did Nathan Brown compile?",
+      "was": "Nathan Brown compiled the 'Assamese-English Dictionary' published in 1848 (correct index 2)",
+      "now": "Which is the correct title of the Assamese-English dictionary compiled by Miles Bronson in 1867? -> A Dictionary in Assamese and English (correct index 3)",
+      "why": "'His work Grammatical Notices of the Assamese Language was published ... in 1848' and the 1848 Assamese New Testament are Brown's reference works; the dictionary belongs to Bronson: 'The Missionaries published the first Assamese-English Dictionary compiled by M. Bronson in 1867.'",
+      "source": [
+        "https://en.wikipedia.org/wiki/Nathan_Brown_(missionary)",
+        "https://en.wikipedia.org/wiki/Assamese_literature"
+      ]
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "January 1846",
+      "note": "'first published in January 1846, printed by the Baptist Missionary Press in Sibsagar'",
+      "source": "https://en.wikipedia.org/wiki/Orunodoi"
+    },
+    {
+      "q": 1,
+      "answer": "first Assamese periodical, monthly, from 1846",
+      "note": "'the first Assamese-language magazine published monthly from Sibsagar, Assam, in 1846'",
+      "source": "https://en.wikipedia.org/wiki/Orunodoi"
+    },
+    {
+      "q": 2,
+      "answer": "Nathan Brown",
+      "note": "'Brown did the editorial work whereas Oliver Cutter was involved in printing and publishing'",
+      "source": "https://en.wikipedia.org/wiki/Orunodoi"
+    },
+    {
+      "q": 3,
+      "answer": "Sibsagar",
+      "note": "published monthly from Sibsagar; printed by the Baptist Missionary Press there",
+      "source": "https://en.wikipedia.org/wiki/Orunodoi"
+    },
+    {
+      "q": 13,
+      "answer": "Brown's 1848 grammar",
+      "note": "'Grammatical Notices of the Assamese Language was published by the American Baptist Mission Press in 1848'",
+      "source": "https://en.wikipedia.org/wiki/Nathan_Brown_(missionary)"
+    },
+    {
+      "q": 7,
+      "answer": "Miles Bronson, 1867",
+      "note": "'the first Assamese-English Dictionary compiled by M. Bronson in 1867'",
+      "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+    }
+  ],
+  "no_source_found": [
+    {
+      "q": 15,
+      "answer": "Jaduram Deka Baruah",
+      "why": "the articles fetched do not name the Assamese assistants"
+    },
+    {
+      "q": 22,
+      "answer": "Asam Bilashini by Jagneswar Sarma",
+      "why": "not covered by the articles fetched"
+    },
+    {
+      "q": 31,
+      "answer": "Assamese restored in 1873",
+      "why": "not covered by the articles fetched"
+    },
+    {
+      "q": 33,
+      "answer": "Hemkosh, 1900",
+      "why": "the Hemchandra Barua extract is a stub"
+    },
+    {
+      "q": 42,
+      "answer": "Gunabhiram Barua, Ram-Navami",
+      "why": "not covered by the articles fetched"
+    },
+    {
+      "q": 23,
+      "answer": "'Orunodoi' spelling used in English",
+      "why": "the article gives the Assamese form only"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Orunodoi",
+    "https://en.wikipedia.org/wiki/Nathan_Brown_(missionary)",
+    "https://en.wikipedia.org/wiki/Miles_Bronson",
+    "https://en.wikipedia.org/wiki/Assamese_literature"
+  ]
+}

@@ -200,8 +200,8 @@ missed batch somewhere:
 Measured 2026-12-15:
 
 ```
-audited files             11      1081 questions
-pending files           1361    118774 questions
+audited files             17      1295 questions
+pending files           1355    118560 questions
 total question files    1372    119855 questions
 ```
 
@@ -451,11 +451,27 @@ Ledger entry shape:
 | 9 | `ancient-society-admin.json` | 30 | 0 | 17 | 5 | 0 | PASS | OK 5/5 | `report-batch-09.md` |
 | 10 | `ancient-sources.json` | 25 | 0 | 2 | 25 | 0 | PASS | OK 25/25 | `report-batch-10.md` |
 | 11 | `ancient-india.json` | 350 | 0 | 0 | 295 | 0 | PASS | OK 295/295 | `report-batch-11.md` |
-| | **Total** | **1081** | **29** | **42** | **757** | **0** | **11/11** | **OK 757/757** | |
+| 12 | `article-371b-assam-accord.json` | 25 | 1 | 3 | 22 | 0 | PASS | OK 22/22 | `report-batch-12.md` |
+| 13 | `arunodoi-era-missionaries.json` | 43 | 1 | 0 | 16 | 0 | PASS | OK 16/16 | `report-batch-13.md` |
+| 14 | `advent-of-europeans.json` | 50 | 2 | 0 | 50 | 0 | PASS | OK 50/50 | `report-batch-14.md` |
+| 15 | `agriculture-tea-rice-jute-silk.json` | 26 | 0 | 0 | 24 | 0 | PASS | OK 24/24 | `report-batch-15.md` |
+| 16 | `asam-sahitya-sabha-journals.json` | 35 | 1 | 12 | 33 | 0 | PASS | OK 33/33 | `report-batch-16.md` |
+| 17 | `assam-act-east-border-trade.json` | 35 | 2 | 0 | 7 | 0 | PASS | OK 7/7 | `report-batch-17.md` |
+| | **Total** | **1295** | **36** | **57** | **909** | **0** | **17/17** | **OK 909/909** | |
 
-**Running total: 29 factual errors + 42 structural = 71 counted. 757 explanations improved, all in both languages.**
-Target is 100 counted, so 29 more to go. Batches 1-6 are pushed; batches 7-11 are
-local and sit at 47 of the 100 push counter.
+**Running total: 36 factual errors + 57 structural = 93 counted. 909 explanations improved, all in both languages.**
+Batches 1-17 are pushed. The counter restarted at 0 after the batches 12-17 push,
+so 100 more corrections are needed before the next one.
+Batch 16 shows the same Arunodoi confusion as batch 13, from the other side: there
+Bronson was given Brown's dictionary, here Bronson was given Brown's editorship.
+It also held twelve questions asking who founded a journal that does not exist
+(Satsori, Bordoi, Chatra, Jyoti, Bijuli, Usha, Arogya, Ami, Koli). Those were
+replaced, not deleted, with documented questions about Jonaki and the Sabha, so the
+file still has 35 questions with the same keys in the same order.
+Two batches in a row turned up an answer that was not merely imprecise but wrong on a
+point a candidate would be marked on. Batch 12 moved the signing of the Assam Accord
+from Raj Bhavan, Guwahati to New Delhi. Batch 13 removed a dictionary from Nathan
+Brown's record and gave it back to Miles Bronson, where it belongs.
 Batch 11 is the largest file audited and the first with no wrong answer at all: all
 350 answers were right, and 295 explanations only restated them. That is 295 pieces
 of real work and zero movement on the push counter, which measures wrong answers and
@@ -529,8 +545,8 @@ tracts`/`hills`, `Taxes`/`tax`, `The military`/`army`, `13`/`thirteen`,
 
 | | Files | Questions |
 |---|---|---|
-| Audited (has a ledger) | **11** | **1,081** |
-| Pending (no ledger) | **1361** | **118,774** |
+| Audited (has a ledger) | **17** | **1,295** |
+| Pending (no ledger) | **1355** | **118,560** |
 | Total | **1372** | **119,855** |
 
 `python3 audit/coverage.py --check` must print `PASS` before a batch is opened
