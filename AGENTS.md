@@ -141,6 +141,205 @@ This is a blocking gate for every leaf, not a suggestion.
    be appointed" items and unconfirmed 2026 events are not allowed. Only
    confirmed facts with a source may ship.
 
+## Standing rule — the Android app and the APK download page (owner rule, 15 December 2026)
+
+`/download-app/` and `/as/download-app/` are the only place the site offers the
+Android app, and the only place an APK is served from. The pages exist so that a
+reader, a security-conscious user and an AdSense reviewer all get the same
+answer: this is axomexam.in's own app, here is exactly what it asks for, and
+here is how to check the file. Never strip a section from these pages without an
+explicit owner instruction.
+
+### What the app is, in one paragraph
+
+`in.axomexam.app` is a thin Android wrapper around the website. It opens
+axomexam.in in a `WebView`, so the app and the site show the same question bank,
+mock tests, e-books and papers — the APK ships no copy of the content and no
+advertising, analytics or crash-reporting SDK. It is built from the `android/`
+source in this repository, signed with the project's own self-signed release key
+(`CN=axomexam`) and served from this domain. It is not on Google Play, it is not
+affiliated with APSC, SLPRB, ADRE, SSC or Railway, and the site is not
+affiliated with Google either.
+
+### The files
+
+| Path | What it is |
+|---|---|
+| `download-app/index.html` | English page (static, pre-rendered) |
+| `as/download-app/index.html` | Assamese page, same sections in the same order |
+| `app/axomexam-v<version>.apk` | the published build, one version at a time |
+| `app/axomexam-icon.png` | 104 px icon used by the hero card |
+| `.well-known/assetlinks.json` | package name + signing-cert SHA-256 for App Links |
+| `android/` | the Android source the APK is built from |
+
+Both pages are **static**. The SPA must leave them alone: `js/app.src.js`
+returns early from link interception, `updateSEO()`, `renderRouteInner()` and the
+nav/footer builders for `download-app`, the same way it already does for
+`short-notes`. If any of those four bypasses is removed, the router overwrites
+the page's own `<title>`/canonical or renders a 404 over the markup.
+
+### The page contract — sections that must stay
+
+Every one of these is a compliance requirement, not decoration. Both languages
+carry all of them:
+
+1. **Hero card** — icon, version, size, updated date, format, package name,
+   minimum Android version, price, developer, the download button and the
+   "Official app of axomexam.in" note.
+2. **"This is axomexam.in's own app"** (`#about`) — the first-party statement:
+   who publishes it, where it is hosted, what it is built from, who signed it,
+   the package name, and its relationship (none) to Google Play and to
+   government bodies. Plus the "what this page guarantees" list.
+3. **What's inside the app** — the feature grid.
+4. **How to install** (`#install`) — the step-by-step, including the
+   "Install unknown apps" permission and the Play Protect explanation.
+5. **App permissions** (`#permissions`) — the complete table, one row per
+   permission with *when it is asked* and *what it is used for*, followed by the
+   explicit list of permissions the app does **not** ask for.
+6. **What the app stores** (`#data`) — no account, local-only storage, opt-in
+   leaderboard, the same AdSense/GA4 measurement as the site, what server logs
+   hold.
+7. **Verify the download** (`#verify`) — file name, byte size, SHA-256, MD5 and
+   the signing identity.
+8. **Why it is not on Google Play** — including the "install the site as a PWA
+   instead" alternative.
+9. **System requirements** — platform, target, version code, size, languages.
+10. **Release notes** — what changed in the current version.
+11. **Version history and updates** (`#versions`) — the version table, the
+    update policy, the uninstall instructions and where to report a problem.
+12. **FAQ** — free? safe? Play Protect? permissions? offline? data? updates?
+    uninstall? official app? official government app? iOS?
+13. **Safety and disclaimer strip** — download only from this page, not an
+    official app of any exam body, verify against the official notification.
+
+The JSON-LD `FAQPage` must mirror the visible FAQ **exactly** — same questions,
+same wording. If a visible question is edited, rebuild the JSON-LD from the
+markup (see the sync snippet at the end of this section) instead of editing the
+two by hand.
+
+### What must never appear on these pages
+
+- A link to any APK that is not served from `/app/` on this domain. No mirrors,
+  no file-hosting links, no "download from our Telegram/Drive" buttons.
+- A claim that the app is official, approved or endorsed by APSC, SLPRB, ADRE,
+  SSC, Railway, the Government of Assam or Google.
+- A claim that the app is on Google Play, or a Play Store badge.
+- Any promise about exam results, ranks or selection.
+- Ads placed to look like part of the download button. The Auto Ads loader is
+  the only ad code on the page; do not add a manual unit near the button.
+- A second copy of the APK under a different file name. One file, one version.
+
+### Release checklist — what the owner supplies, and what to change
+
+The owner provides the new build and its details. Ask for all of it in one go;
+without any of these the page cannot be updated safely.
+
+**Owner supplies:**
+
+1. The signed `.apk` file.
+2. Version name and version code (for example `2.7` / `27`).
+3. Release date.
+4. Short release notes, English and Assamese (what changed for the user).
+5. Confirmation that the permission list has not changed — or the new list if it
+   has. Check it against the manifest, do not take it on trust.
+6. Whether the signing key is unchanged. If the key was replaced, the SHA-256
+   fingerprint of the new certificate is needed.
+
+**Then, in this order:**
+
+1. Put the file in `app/` as `axomexam-v<version>.apk` and delete the previous
+   APK. One version is published at a time; old builds are withdrawn.
+2. Compute the checksums:
+   `sha256sum app/axomexam-v<version>.apk`, `md5sum …`, and `stat -c %s …` for
+   the exact byte size.
+3. Update both pages: the `<title>`/description/`og`/`twitter` version strings,
+   the hero card, the download button `href` and label, the checksum block, the
+   release notes, the version-history table, the "last updated" line and the
+   `datePublished`/`dateModified`/`softwareVersion`/`fileSize`/`downloadUrl`
+   values in the `SoftwareApplication` JSON-LD.
+4. If the signing key changed, update `sha256_cert_fingerprints` in
+   `.well-known/assetlinks.json`.
+5. Add a `data/notifications.json` entry with a new unique `id`, bilingual
+   `title` and `body`, and `"url": "/download-app/"`.
+6. Add an item to `feed.xml` if the feed is being kept current.
+7. Bump `lastmod` for both `/download-app/` URLs in `sitemap.xml`.
+8. Rebuild and stamp: `node scripts/minify-assets.js` then
+   `node scripts/stamp-assets.js`. `--check` must print `Drift: 0 file(s)`.
+9. Run `node tools/seo-audit.js` — `missing H1 / description / canonical /
+   JSON-LD`, `thin pages`, `dup titles`, `dup H1` must all stay `0`, and
+   `/download-app/` must not appear in the `title >60 chars` list.
+10. Open both pages in a browser and confirm the hero, the permission table and
+    the FAQ render, and that the download link returns the file
+    (`curl -sI https://axomexam.in/app/axomexam-v<version>.apk`).
+
+**Never** publish a version number, size or checksum that does not match the
+file actually sitting in `app/`. A mismatch is worse than a stale page: it tells
+every reader the download is not the one we published.
+
+### Verifying the app's claims against the binary
+
+The permission table, the SDK claims and the size on the page are claims about a
+binary, so they are checked against the binary, not against memory:
+
+```bash
+python3 - <<'PY'
+import zipfile, re
+z = zipfile.ZipFile('app/axomexam-v<version>.apk')
+dex = z.read('classes.dex')
+for p in [b'com/google/android/gms/ads', b'com/google/firebase', b'com/crashlytics',
+          b'com/facebook/ads', b'com/applovin', b'com/unity3d']:
+    print(p.decode(), dex.count(p))          # every one must be 0
+PY
+```
+
+Extract the signing certificate and its fingerprint (the value that goes in
+`assetlinks.json`):
+
+```bash
+python3 -c "import zipfile;open('/tmp/cert.p7b','wb').write(zipfile.ZipFile('app/axomexam-v<version>.apk').read('META-INF/CERT.RSA'))"
+openssl pkcs7 -in /tmp/cert.p7b -inform DER -print_certs -out /tmp/cert.pem
+openssl x509 -in /tmp/cert.pem -noout -subject -fingerprint -sha256 -dates
+```
+
+Current values, for reference: package `in.axomexam.app`, `minSdk 21`,
+`targetSdk 34`, version `2.6` / code `26`, 1,766,179 bytes, SHA-256
+`e2d5d0f53190fb029aa1428901df0de22553f47c6cd681e339ed6cb5fb8948de`, cert
+`7E:3D:8C:49:A6:01:6A:3D:DE:EB:BA:F9:73:D8:84:AB:49:D7:67:59:63:5C:AD:B2:3A:9E:B8:52:B8:02:4E:8D`.
+
+Rebuild the FAQ JSON-LD from the visible markup after any FAQ edit:
+
+```bash
+python3 - <<'PY'
+import json, re, pathlib, html
+for path in ['download-app/index.html', 'as/download-app/index.html']:
+    p = pathlib.Path(path); t = p.read_text(encoding='utf-8')
+    block = re.search(r'<div class="appdl-faqs">(.*?)</div>\s*</section>', t, re.S).group(1)
+    clean = lambda s: re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', s))).strip()
+    items = [(clean(m.group(1)), clean(m.group(2))) for m in re.finditer(
+        r'<details class="appdl-faq">\s*<summary>(.*?)</summary>\s*<p>(.*?)</p>\s*</details>', block, re.S)]
+    m = re.search(r'(<script type="application/ld\+json">)(.*?)(</script>)', t, re.S)
+    data = json.loads(m.group(2))
+    faq = next(n for n in data['@graph'] if n['@type'] == 'FAQPage')
+    faq['mainEntity'] = [{'@type': 'Question', 'name': q,
+                          'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in items]
+    p.write_text(t[:m.start(2)] + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + t[m.end(2):], encoding='utf-8')
+    print(path, len(items))
+PY
+```
+
+### Why this matters for AdSense
+
+The site is waiting on an AdSense re-review after a "low-value content"
+rejection. An APK download page is not against AdSense policy — distributing
+your own app is a normal thing for a site to do — but three things on such a
+page do get sites into trouble, and all three are handled above: unexplained
+software asking for permissions, a download that cannot be verified, and a page
+that is thin or duplicated. Keep the disclosure sections intact, keep the
+checksum current, and never add a second APK download surface elsewhere on the
+site. If the app is ever listed on Google Play, add the Play link *next to* the
+direct download and keep the direct download working; do not replace the page
+with a Play badge.
+
 ## Session record — 29 Nov 2026 combo hero count
 
 The Assam Police Combo book is still `status: "coming-soon"` in
@@ -6548,7 +6747,11 @@ and page. All three are done and the assets are rebuilt and stamped.
    opt-out rules, the `.axo-copy-pop` styles and the three guard scripts/workflow
    are deleted. Nothing blocks `copy`, `cut`, `contextmenu`, `selectstart` or
    `dragstart` any more.
-3. **APK distribution removed.** `download-app/`, `as/download-app/` and
+3. **APK distribution removed.** *(Superseded on 15 December 2026 — see
+   "Standing rule — the Android app and the APK download page". The pages
+   and the APK are back, with the first-party statement, the permission
+   table and the checksum published. The list below is history only.)*
+   `download-app/`, `as/download-app/` and
    `app/axomexam-v2.6.apk` are deleted along with the whole `app/` directory.
    The links are gone from the header dropdown, the footer, the homepage
    feature grid, `feed.xml`, `sitemap.xml`, `data/notifications.json`, the SPA
