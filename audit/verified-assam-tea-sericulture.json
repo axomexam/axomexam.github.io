@@ -1,0 +1,148 @@
+{
+  "batch": 26,
+  "file": "data/content/gk/assam-tea-sericulture.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "method": "Four articles fetched (Assam tea, Tocklai Tea Research Institute, Guwahati Tea Auction Centre, Muga silk) and searched for the dates, the GI year and the production claims.",
+  "counts": {
+    "high_risk_answers": 35,
+    "confirmed_by_source": 10,
+    "definitional_or_general": 15,
+    "no_source_found": 10,
+    "corrected": 4,
+    "note": "Four questions were wrong. The first-garden year had no support, the muga GI was dated a year late, muga was said to be reared across the North East when it is reared only in Assam, and one answer named an institute that does not match its option."
+  },
+  "corrected": [
+    {
+      "q": 4,
+      "question": "In which year was the first commercial tea garden of Assam established?",
+      "was": "1837 (index 2)",
+      "now": "In which year was the first batch of Assam tea shipped to London? -> 1838 (index 2)",
+      "why": "No source gives 1837. 'It was cultivated in the company's experimental garden with the first batch shipped to London in 1838 and auctioned in January 1839.'",
+      "source": "https://en.wikipedia.org/wiki/Assam_tea"
+    },
+    {
+      "q": 18,
+      "question": "Which silk is also known as 'endangered silk' and produced in parts of NE besides Assam?",
+      "was": "Muga, produced across the North East (index 1)",
+      "now": "Muga silk is produced in which part of India? -> Only in Assam (index 0)",
+      "why": "'muga, the golden fibre is produced only in Assam'. No source calls muga the 'endangered silk'.",
+      "source": "https://en.wikipedia.org/wiki/Muga_silk"
+    },
+    {
+      "q": 22,
+      "question": "Which silk received the GI tag in the same year as Bhut Jolokia (2008)?",
+      "was": "Muga, 2008 (index 2)",
+      "now": "Which silk of Assam was the first to receive a GI tag? -> Muga, 2007 (index 2)",
+      "why": "'Muga silk was recognized as a protected geographical indication (GI) in 2007.' The 2008 premise was wrong.",
+      "source": "https://en.wikipedia.org/wiki/Muga_silk"
+    },
+    {
+      "q": 33,
+      "question": "Which national institute for tea and coffee in Assam imparts training?",
+      "was": "answer text named NIFTEM while the option was Tocklai (index 0)",
+      "now": "Which association runs the Tocklai Tea Research Institute at Jorhat? -> The Tea Research Association (index 0)",
+      "why": "'The Tocklai Tea Research Institute ... of Tea Research Association (TRA)'. No source links NIFTEM to a tea institute in Assam.",
+      "source": "https://en.wikipedia.org/wiki/Tocklai_Tea_Research_Institute"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 8,
+      "answer": "Tocklai, 1911, world's oldest",
+      "note": "'Founded in 1911, it is the world's oldest tea research institute.'",
+      "source": "https://en.wikipedia.org/wiki/Tocklai_Tea_Research_Institute"
+    },
+    {
+      "q": 12,
+      "answer": "GTAC one of the busiest",
+      "note": "'one of the busiest tea trading facilities in the world'",
+      "source": "https://en.wikipedia.org/wiki/Guwahati_Tea_Auction_Centre"
+    },
+    {
+      "q": 13,
+      "answer": "GTAC established 1970",
+      "note": "'It was established in 1970.'",
+      "source": "https://en.wikipedia.org/wiki/Guwahati_Tea_Auction_Centre"
+    },
+    {
+      "q": 5,
+      "answer": "Jorhat, TRA and Tocklai",
+      "note": "the institute is 'located in Jorhat, Assam'",
+      "source": "https://en.wikipedia.org/wiki/Tocklai_Tea_Research_Institute"
+    },
+    {
+      "q": 3,
+      "answer": "Charles Alexander Bruce",
+      "note": "'Through his brother, Charles Alexander Bruce who was in Sadiya'",
+      "source": "https://en.wikipedia.org/wiki/Assam_tea"
+    },
+    {
+      "q": 4,
+      "answer": "1838 shipment",
+      "note": "'first batch shipped to London in 1838'",
+      "source": "https://en.wikipedia.org/wiki/Assam_tea"
+    },
+    {
+      "q": 14,
+      "answer": "Muga golden, GI",
+      "note": "'natural yellowish-golden tint' and the 2007 GI",
+      "source": "https://en.wikipedia.org/wiki/Muga_silk"
+    },
+    {
+      "q": 18,
+      "answer": "Only in Assam",
+      "note": "'produced only in Assam'",
+      "source": "https://en.wikipedia.org/wiki/Muga_silk"
+    },
+    {
+      "q": 22,
+      "answer": "Muga GI 2007",
+      "note": "'recognized as a protected geographical indication (GI) in 2007'",
+      "source": "https://en.wikipedia.org/wiki/Muga_silk"
+    }
+  ],
+  "no_source_found": [
+    {
+      "q": 0,
+      "answer": "Assam 50-55% of India's tea",
+      "why": "no share figure in the extract"
+    },
+    {
+      "q": 2,
+      "answer": "Dibrugarh tea capital",
+      "why": "not in the sources fetched"
+    },
+    {
+      "q": 9,
+      "answer": "10-12 lakh workers",
+      "why": "no figure in the extract"
+    },
+    {
+      "q": 15,
+      "answer": "Antheraea assamensis on som and soalu",
+      "why": "not in the sources fetched"
+    },
+    {
+      "q": 21,
+      "answer": "Assam Silk Outreach Mission, AINSTTM",
+      "why": "no article fetched"
+    },
+    {
+      "q": 29,
+      "answer": "Dibrugarh largest tea area",
+      "why": "not in the sources fetched"
+    },
+    {
+      "q": 32,
+      "answer": "700-750 million kg a year",
+      "why": "no figure in the extract"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Assam_tea",
+    "https://en.wikipedia.org/wiki/Tocklai_Tea_Research_Institute",
+    "https://en.wikipedia.org/wiki/Guwahati_Tea_Auction_Centre",
+    "https://en.wikipedia.org/wiki/Muga_silk"
+  ]
+}

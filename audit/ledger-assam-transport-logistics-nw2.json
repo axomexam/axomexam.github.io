@@ -1,0 +1,62 @@
+{
+  "batch": 28,
+  "file": "data/content/gk/assam-transport-logistics-nw2.json",
+  "questions": 35,
+  "shape": "split, options as a list of {en,as} objects",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/assam-transport-logistics-nw2.json --check -> PASS (35/35 clean, 0 advisory)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS (A=9, B=9, C=9, D=8; longest run 2)",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 4,
+    "fixed": 4,
+    "already_correct": 0,
+    "removed": 0,
+    "factual_wrong": 4,
+    "structural_fixes": 0,
+    "question_level_fixes": 4,
+    "explanation_rewrites": 35,
+    "total_corrections": 35,
+    "note": "Four questions were wrong. Bogibeel was described as the longest bridge in India when it is only the longest rail-cum-road bridge and the Dhola-Sadiya bridge is longer. The Kolia Bhomora bridge was given Dholpur as its south end when it is Kaliabor. Bogibeel was said to join Numaligarh and Jorhat when it joins Dhemaji and Dibrugarh. Silchar's Kumbhirgram airport was called a second international airport when it is domestic. All thirty-five explanations were rewritten and thirteen bare road, waterway and organisation acronyms expanded in Assamese."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bogibeel_Bridge",
+    "https://en.wikipedia.org/wiki/Dhola%E2%80%93Sadiya_Bridge",
+    "https://en.wikipedia.org/wiki/Saraighat_Bridge",
+    "https://en.wikipedia.org/wiki/Kolia_Bhomora_Setu",
+    "https://en.wikipedia.org/wiki/National_Waterway_2",
+    "https://en.wikipedia.org/wiki/Silchar_Airport"
+  ],
+  "factual_fixes": [
+    {
+      "q": 3,
+      "was": "Bogibeel, longest bridge in India",
+      "now": "longest rail-cum-road bridge in India",
+      "why": "Dhola-Sadiya at 9.15 km is longer"
+    },
+    {
+      "q": 7,
+      "was": "second international airport",
+      "now": "Silchar's airport at Kumbhirgram",
+      "why": "it is a domestic airport"
+    },
+    {
+      "q": 22,
+      "was": "Tezpur and Dholpur",
+      "now": "Tezpur and Kaliabor",
+      "why": "the south end is Kaliabor"
+    },
+    {
+      "q": 23,
+      "was": "Numaligarh and Jorhat",
+      "now": "Dhemaji and Dibrugarh",
+      "why": "those are the two ends of Bogibeel"
+    }
+  ],
+  "verification": {
+    "file": "audit/verified-assam-transport-logistics-nw2.json",
+    "high_risk": 35,
+    "confirmed_by_source": 8,
+    "corrected": 4
+  }
+}

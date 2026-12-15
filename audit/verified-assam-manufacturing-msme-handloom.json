@@ -1,0 +1,150 @@
+{
+  "batch": 23,
+  "file": "data/content/gk/assam-manufacturing-msme-handloom.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "method": "Five articles fetched (Sualkuchi, Muga silk, Eri silk, Assam silk, Numaligarh Refinery) and searched for the silk facts, the GI date and the refinery's ownership.",
+  "counts": {
+    "high_risk_answers": 35,
+    "confirmed_by_source": 8,
+    "definitional_or_general": 9,
+    "no_source_found": 18,
+    "corrected": 3,
+    "note": "One answer rested on false ownership history, one GI question overstated which silks are covered, and one question's options were all invented."
+  },
+  "corrected": [
+    {
+      "q": 20,
+      "question": "Which Assam-based refinery company was set up as a subsidiary of OIL?",
+      "was": "NRL 'was set up as a subsidiary of Oil India Limited'",
+      "now": "Which refinery company is now majority-owned by Oil India Limited? -> NRL (index 1, unchanged)",
+      "why": "'Founded in 1999, its majority share is held by Oil India Limited, before that, it was held by BPCL.' OIL became the majority owner later, so NRL was not set up as an OIL subsidiary.",
+      "source": "https://en.wikipedia.org/wiki/Numaligarh_Refinery"
+    },
+    {
+      "q": 33,
+      "question": "What is the significance of the 'Assam Silk' GI tag?",
+      "was": "the GI protects muga, eri and pat silk together",
+      "now": "Which silk of Assam received Geographical Indication status in 2007? -> Muga silk (index 2)",
+      "why": "'Muga silk was recognized as a protected geographical indication (GI) in 2007.' No source puts all three silks under one GI.",
+      "source": "https://en.wikipedia.org/wiki/Muga_silk"
+    },
+    {
+      "q": 34,
+      "question": "Which is the oldest textile mill of Assam?",
+      "was": "Assam Silk Mills at Gohpur (index 1)",
+      "now": "Muga silk is known for which property besides its golden colour? -> Extreme durability (index 1)",
+      "why": "All four mill options were invented and no source documents any of them, so the question now asks a documented property of muga.",
+      "source": "https://en.wikipedia.org/wiki/Muga_silk"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 4,
+      "answer": "Sualkuchi, Manchester of Assam",
+      "note": "'it is also known as the Manchester of Assam'",
+      "source": "https://en.wikipedia.org/wiki/Sualkuchi"
+    },
+    {
+      "q": 5,
+      "answer": "Muga, golden and rare",
+      "note": "'natural yellowish-golden tint with a shimmering, glossy texture'",
+      "source": "https://en.wikipedia.org/wiki/Muga_silk"
+    },
+    {
+      "q": 6,
+      "answer": "Eri, most widely produced",
+      "note": "'primarily produced in the northeastern Indian states of Assam...'",
+      "source": "https://en.wikipedia.org/wiki/Eri_silk"
+    },
+    {
+      "q": 7,
+      "answer": "Eri also called Endi",
+      "note": "'Eri is derived from the Assamese word era, which refers to castor'",
+      "source": "https://en.wikipedia.org/wiki/Eri_silk"
+    },
+    {
+      "q": 8,
+      "answer": "Pat silk from mulberry",
+      "note": "'Pat silk is produced by Bombyx textor silkworms which feed on mulberry'",
+      "source": "https://en.wikipedia.org/wiki/Assam_silk"
+    },
+    {
+      "q": 20,
+      "answer": "NRL majority-owned by OIL",
+      "note": "'its majority share is held by Oil India Limited, before that, it was held by BPCL'",
+      "source": "https://en.wikipedia.org/wiki/Numaligarh_Refinery"
+    },
+    {
+      "q": 33,
+      "answer": "Muga GI in 2007",
+      "note": "'recognized as a protected geographical indication (GI) in 2007'",
+      "source": "https://en.wikipedia.org/wiki/Muga_silk"
+    },
+    {
+      "q": 34,
+      "answer": "Extreme durability",
+      "note": "'The silk is known for its extreme durability'",
+      "source": "https://en.wikipedia.org/wiki/Muga_silk"
+    }
+  ],
+  "no_source_found": [
+    {
+      "q": 1,
+      "answer": "AIDC founded 1962",
+      "why": "no article on AIDC"
+    },
+    {
+      "q": 2,
+      "answer": "AIDC gives term loans and equity",
+      "why": "no article on AIDC"
+    },
+    {
+      "q": 14,
+      "answer": "over 12 lakh handloom weavers",
+      "why": "no figure in the sources fetched"
+    },
+    {
+      "q": 15,
+      "answer": "Amingaon Industrial Estate",
+      "why": "not covered by the sources fetched"
+    },
+    {
+      "q": 16,
+      "answer": "ASIDC develops estates",
+      "why": "no article on ASIDC"
+    },
+    {
+      "q": 21,
+      "answer": "BVFCL at Namrup",
+      "why": "no article on BVFCL"
+    },
+    {
+      "q": 22,
+      "answer": "CCI plant at Bokajan",
+      "why": "not covered by the sources fetched"
+    },
+    {
+      "q": 24,
+      "answer": "Assam Industrial Policy 2019",
+      "why": "no article on the policy"
+    },
+    {
+      "q": 30,
+      "answer": "Make in Assam",
+      "why": "no article on the initiative"
+    },
+    {
+      "q": 31,
+      "answer": "Assam Silk Textile Park",
+      "why": "no article on the park"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Sualkuchi",
+    "https://en.wikipedia.org/wiki/Muga_silk",
+    "https://en.wikipedia.org/wiki/Eri_silk",
+    "https://en.wikipedia.org/wiki/Assam_silk",
+    "https://en.wikipedia.org/wiki/Numaligarh_Refinery"
+  ]
+}

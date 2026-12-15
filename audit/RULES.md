@@ -27,6 +27,7 @@ Repo root: the site repo. Working area: `audit/`.
 | R13 | **No file and no question is skipped.** Every JSON file that holds questions ends up with exactly one ledger, and every question inside it is looked at — the gate walks the whole file, so `PASS` means all of them, never a sample. Pending work is never reported as done. |
 | R15 | **High-risk answers are verified against a source, and the check is recorded.** An answer that is a year, a number, a proper noun, or a "first / largest / only / oldest" claim must be confirmed in a fetched source, not from memory. Write the result to `audit/verified-<file-stem>.json` with the URL and a one-line note. "It looked right" is not verification: batch 6 passed its first pass with 0 errors and then yielded 3 real ones once the 163 high-risk answers were actually checked. |
 | R14 | **Check coverage before choosing a batch, and after closing one.** `python3 audit/coverage.py --next` names the next file; `--check` proves no file was audited twice, no ledger went stale and no file named by a ledger has vanished. Never re-audit a file that already has a ledger. If a second pass is genuinely needed, say why in the ledger and raise its batch number. |
+| R16 | **The correct answer must be spread across A, B, C and D.** A bank whose answer is always the same letter can be scored without knowing the subject. Every file audited **from batch 26 onward** is checked with `python3 audit/answer_positions.py <file>`, and the batch does not close until it passes: with 20 or more questions, no index may hold more than 40% of the answers, every index must hold at least 10%, and no index may repeat more than 5 times in a row. If a file fails, run `--rebalance`, which permutes the options of a question and moves `correct` to the new position of the same option text — the question, the answer text and the explanation never change, only the order of the choices. Batches 1-25 were closed before this rule existed and are **not** reopened for it. |
 
 ---
 
@@ -44,7 +45,13 @@ python3 audit/audit_file.py <path> --check
 #    write a small throwaway script in /tmp, run it, delete it
 
 # 3. re-run the gate until it exits 0
-python3 audit/audit_file.py <path> --check
+python3 audit/audit_file.py <file> --check --advice
+
+# 3b. answer positions must be spread (R16, batch 26 onward)
+python3 audit/answer_positions.py <file>            # add --rebalance if it fails
+
+# 3c. after a rebalance the gate must still pass
+python3 audit/audit_file.py <file> --check
 
 # 4. generate the report (diff against git HEAD, never hand-written)
 python3 audit/report.py <path> --batch <N> > audit/report-batch-<NN>.md
@@ -200,8 +207,8 @@ missed batch somewhere:
 Measured 2026-12-15:
 
 ```
-audited files             22      1470 questions
-pending files           1350    118385 questions
+audited files             30      1750 questions
+pending files           1342    118105 questions
 total question files    1372    119855 questions
 ```
 
@@ -462,11 +469,26 @@ Ledger entry shape:
 | 20 | `assam-budget-flagship-schemes.json` | 35 | 1 | 0 | 33 | 0 | PASS | OK 33/33 | `report-batch-20.md` |
 | 21 | `assam-floods-erosion-ecology.json` | 35 | 0 | 0 | 31 | 0 | PASS | OK 31/31 | `report-batch-21.md` |
 | 22 | `assam-macro-profile-demographics.json` | 35 | 3 | 0 | 21 | 0 | PASS | OK 21/21 | `report-batch-22.md` |
-| | **Total** | **1470** | **45** | **57** | **1027** | **0** | **22/22** | **OK 1027/1027** | |
+| 23 | `assam-manufacturing-msme-handloom.json` | 35 | 3 | 0 | 30 | 0 | PASS | OK 30/30 | `report-batch-23.md` |
+| 24 | `assam-minerals-oil-gas-coal.json` | 35 | 6 | 0 | 35 | 0 | PASS | OK 35/35 | `report-batch-24.md` |
+| 25 | `assam-power-energy-sector.json` | 35 | 4 | 0 | 35 | 0 | PASS | OK 35/35 | `report-batch-25.md` |
+| 26 | `assam-tea-sericulture.json` | 35 | 4 | 0 | 35 | 0 | PASS | OK 35/35 | `report-batch-26.md` |
+| 27 | `assam-tourism-banking.json` | 35 | 2 | 0 | 35 | 0 | PASS | OK 35/35 | `report-batch-27.md` |
+| 28 | `assam-transport-logistics-nw2.json` | 35 | 4 | 0 | 35 | 0 | PASS | OK 35/35 | `report-batch-28.md` |
+| 29 | `assam-unemployment-industrial-lag.json` | 35 | 2 | 0 | 35 | 0 | PASS | OK 35/35 | `report-batch-29.md` |
+| 30 | `assamese-literature-buranjis-culture.json` | 35 | 9 | 0 | 35 | 0 | PASS | OK 35/35 | `report-batch-30.md` |
+| | **Total** | **1750** | **79** | **57** | **1302** | **0** | **30/30** | **OK 1302/1302** | |
 
-**Running total: 45 factual errors + 57 structural = 102 counted. 1,027 explanations improved, all in both languages.**
-The 100 target is passed and batches 1-22 are pushed. The counter restarted at 0 after
-the batches 18-22 push, so 100 more corrections are needed before the next one.
+**Running total: 79 factual errors + 57 structural = 136 counted. 1,302 explanations improved, all in both languages.**
+The first 100 target is met and batches 1-22 are pushed. The counter restarted at 0 after
+that push and stands at 34 with batches 23 to 30, so 66 more corrections are needed before the next push.
+
+**R16 (answer positions), added at batch 26 and not applied to batches 1-25:**
+batch 26 passes without a rebalance — A=10, B=8, C=9, D=8, longest run 2.
+batch 27 passes without a rebalance — A=9, B=9, C=9, D=8, longest run 2.
+batch 28 passes without a rebalance — A=9, B=9, C=9, D=8, longest run 2.
+batch 29 passes without a rebalance — A=9, B=9, C=9, D=8, longest run 2.
+batch 30 passes without a rebalance — A=11, B=10, C=8, D=6, longest run 3.
 Batch 16 shows the same Arunodoi confusion as batch 13, from the other side: there
 Bronson was given Brown's dictionary, here Bronson was given Brown's editorship.
 It also held twelve questions asking who founded a journal that does not exist
@@ -550,8 +572,8 @@ tracts`/`hills`, `Taxes`/`tax`, `The military`/`army`, `13`/`thirteen`,
 
 | | Files | Questions |
 |---|---|---|
-| Audited (has a ledger) | **22** | **1,470** |
-| Pending (no ledger) | **1350** | **118,385** |
+| Audited (has a ledger) | **30** | **1,750** |
+| Pending (no ledger) | **1342** | **118,105** |
 | Total | **1372** | **119,855** |
 
 `python3 audit/coverage.py --check` must print `PASS` before a batch is opened

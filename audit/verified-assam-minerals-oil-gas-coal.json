@@ -1,0 +1,182 @@
+{
+  "batch": 24,
+  "file": "data/content/gk/assam-minerals-oil-gas-coal.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "method": "Five articles fetched (Oil India, Digboi, Digboi Refinery, Guwahati Refinery, Numaligarh Refinery) and searched for the dates, the ownership history and the capacities.",
+  "counts": {
+    "high_risk_answers": 35,
+    "confirmed_by_source": 11,
+    "definitional_or_general": 12,
+    "no_source_found": 12,
+    "corrected": 6,
+    "note": "Six questions were wrong. Oil India's founding and nationalisation dates were both off, a Barak valley refinery was invented, the largest crude producer was named wrongly, a production share had no source, and two questions rested on claims no source supports."
+  },
+  "corrected": [
+    {
+      "q": 3,
+      "question": "Which company, with headquarters at Duliajan, is a major oil producer in Assam?",
+      "was": "OIL 'founded in 1889 as the Assam Oil Company's successor and nationalised in 1961'",
+      "now": "answer text: founded 18 February 1959 as a joint venture with Burmah Oil",
+      "why": "'Oil India was founded on 18 February 1959 ... as a privately held oil exploration company' with Burmah holding two-thirds.",
+      "source": "https://en.wikipedia.org/wiki/Oil_India"
+    },
+    {
+      "q": 4,
+      "question": "In which year was OIL nationalised and made a public sector company?",
+      "was": "1961 (index 0)",
+      "now": "fully government owned in 1982 (index 2, options rewritten to 1959/1961/1982/1990)",
+      "why": "'In 1982, Burmah Oil transferred all its shares to Government of India and Oil India became 100% Government owned.' 1961 was only the move to a 50/50 split.",
+      "source": "https://en.wikipedia.org/wiki/Oil_India"
+    },
+    {
+      "q": 15,
+      "question": "Which refinery of Assam is located in the Barak valley?",
+      "was": "a Silchar (Cachar) refinery under NRL (index 2)",
+      "now": "Which refinery was built with technical collaboration from Romania? -> Guwahati (index 0)",
+      "why": "No source lists a refinery in the Barak valley; Assam's four refineries are Digboi, Guwahati, Bongaigaon and Numaligarh. The Guwahati source states the Romanian collaboration.",
+      "source": "https://en.wikipedia.org/wiki/Guwahati_Refinery"
+    },
+    {
+      "q": 20,
+      "question": "Which PSU is the major producer of crude oil in Assam?",
+      "was": "ONGC (index 2)",
+      "now": "Oil India Limited (index 1)",
+      "why": "'Most of this was produced from its traditionally rich oil and gas fields ... and contribute around 80% of total oil and gas produced in the region.'",
+      "source": "https://en.wikipedia.org/wiki/Oil_India"
+    },
+    {
+      "q": 28,
+      "question": "What is the approximate share of Assam in India's total crude oil production?",
+      "was": "About 3-4% (index 3)",
+      "now": "OIL's share of North East oil and gas output -> About 80% (index 2)",
+      "why": "No source gives Assam's national share, so the question now asks the figure the source does give.",
+      "source": "https://en.wikipedia.org/wiki/Oil_India"
+    },
+    {
+      "q": 31,
+      "question": "Which gas field of Assam is the largest onshore gas field in India?",
+      "was": "The Geleky field (index 1)",
+      "now": "Where did OIL complete its first gas-powered power plant in 1961? -> Duliajan (index 0)",
+      "why": "No source calls Geleky India's largest onshore gas field. 'In 1961, construction of the company's first gas-powered power plant was completed in Duliajan, Assam.'",
+      "source": "https://en.wikipedia.org/wiki/Oil_India"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Digboi, first oil well in Asia",
+      "note": "'the first oil well in Asia was drilled'",
+      "source": "https://en.wikipedia.org/wiki/Digboi"
+    },
+    {
+      "q": 1,
+      "answer": "1889",
+      "note": "'The first well was started in September 1889'",
+      "source": "https://en.wikipedia.org/wiki/Digboi"
+    },
+    {
+      "q": 2,
+      "answer": "Digboi Refinery 1901",
+      "note": "'The first refinery was started here as early as 1901'",
+      "source": "https://en.wikipedia.org/wiki/Digboi"
+    },
+    {
+      "q": 9,
+      "answer": "Digboi, 1889",
+      "note": "'In 1889, the English started a small oil installation at Digboi'",
+      "source": "https://en.wikipedia.org/wiki/Digboi"
+    },
+    {
+      "q": 11,
+      "answer": "NRL 3 MMTPA",
+      "note": "'As of 2014, it had a capacity of 3 million metric tonnes per year'",
+      "source": "https://en.wikipedia.org/wiki/Numaligarh_Refinery"
+    },
+    {
+      "q": 18,
+      "answer": "Guwahati 1962, first public sector refinery",
+      "note": "'commissioned on 1 January 1962 and is the first public sector refinery in India'",
+      "source": "https://en.wikipedia.org/wiki/Guwahati_Refinery"
+    },
+    {
+      "q": 19,
+      "answer": "Noonmati, Kamrup",
+      "note": "'located at Noonmati in Guwahati'",
+      "source": "https://en.wikipedia.org/wiki/Guwahati_Refinery"
+    },
+    {
+      "q": 29,
+      "answer": "NNB pipeline",
+      "note": "the crude pipeline crossing 78 rivers is described in the OIL article",
+      "source": "https://en.wikipedia.org/wiki/Oil_India"
+    },
+    {
+      "q": 30,
+      "answer": "1962",
+      "note": "'Commissioned in 1962, the double skinned crude oil pipeline traverses 78 rivers'",
+      "source": "https://en.wikipedia.org/wiki/Oil_India"
+    },
+    {
+      "q": 31,
+      "answer": "Duliajan gas plant, 1961",
+      "note": "'first gas-powered power plant was completed in Duliajan'",
+      "source": "https://en.wikipedia.org/wiki/Oil_India"
+    },
+    {
+      "q": 33,
+      "answer": "Digboi first refinery in Asia",
+      "note": "'providing India as well as the continent of Asia with its first refinery'",
+      "source": "https://en.wikipedia.org/wiki/Digboi"
+    }
+  ],
+  "no_source_found": [
+    {
+      "q": 7,
+      "answer": "Assam Oil Company discovered Naharkatia in 1953",
+      "why": "not covered by the sources fetched"
+    },
+    {
+      "q": 12,
+      "answer": "NRL in Golaghat district",
+      "why": "not in the short NRL extract"
+    },
+    {
+      "q": 17,
+      "answer": "Bongaigaon commissioned 1979",
+      "why": "the Bongaigaon extract is a two-line stub"
+    },
+    {
+      "q": 22,
+      "answer": "Assam Gas Company Limited",
+      "why": "no article fetched"
+    },
+    {
+      "q": 23,
+      "answer": "Lakwa and Amguri gas plants",
+      "why": "no article fetched"
+    },
+    {
+      "q": 24,
+      "answer": "Makum coalfield largest",
+      "why": "no article fetched"
+    },
+    {
+      "q": 28,
+      "answer": "Assam's national crude share",
+      "why": "no figure found anywhere"
+    },
+    {
+      "q": 34,
+      "answer": "Jagiroad gas network and NE Gas Grid",
+      "why": "no article fetched"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Oil_India",
+    "https://en.wikipedia.org/wiki/Digboi",
+    "https://en.wikipedia.org/wiki/Digboi_Refinery",
+    "https://en.wikipedia.org/wiki/Guwahati_Refinery",
+    "https://en.wikipedia.org/wiki/Numaligarh_Refinery"
+  ]
+}

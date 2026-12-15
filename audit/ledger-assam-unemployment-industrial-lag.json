@@ -1,0 +1,46 @@
+{
+  "batch": 29,
+  "file": "data/content/gk/assam-unemployment-industrial-lag.json",
+  "questions": 35,
+  "shape": "split, options as a list of {en,as} objects",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/assam-unemployment-industrial-lag.json --check -> PASS (35/35 clean, 0 advisory)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS (A=9, B=9, C=9, D=8; longest run 2)",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 2,
+    "fixed": 2,
+    "already_correct": 0,
+    "removed": 0,
+    "factual_wrong": 2,
+    "structural_fixes": 0,
+    "question_level_fixes": 2,
+    "explanation_rewrites": 35,
+    "total_corrections": 35,
+    "note": "Two questions were wrong. Agriculture was said to employ 40-45 percent of the workforce when the state's own figure is 69 percent, so the options were rewritten around the correct band. The Lower Subansiri project was called a project of Assam when the dam stands in Arunachal Pradesh, which batch 25 had already corrected in the power file. All thirty-five explanations were rewritten."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Economy_of_Assam",
+    "https://en.wikipedia.org/wiki/Assam"
+  ],
+  "factual_fixes": [
+    {
+      "q": 8,
+      "was": "40-45% of the workforce",
+      "now": "65-70%, close to 69%",
+      "why": "the source gives 69 percent"
+    },
+    {
+      "q": 23,
+      "was": "Lower Subansiri as a project of Assam",
+      "now": "project near the Assam border, in Arunachal Pradesh",
+      "why": "the dam is in Arunachal Pradesh"
+    }
+  ],
+  "verification": {
+    "file": "audit/verified-assam-unemployment-industrial-lag.json",
+    "high_risk": 35,
+    "confirmed_by_source": 4,
+    "corrected": 2
+  }
+}

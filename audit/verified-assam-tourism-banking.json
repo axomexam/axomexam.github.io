@@ -1,0 +1,115 @@
+{
+  "batch": 27,
+  "file": "data/content/gk/assam-tourism-banking.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "method": "Four articles fetched (Kaziranga, Manas, Majuli, Pobitora) and searched for the districts, the World Heritage years and the island claims.",
+  "counts": {
+    "high_risk_answers": 35,
+    "confirmed_by_source": 9,
+    "definitional_or_general": 16,
+    "no_source_found": 10,
+    "corrected": 2,
+    "note": "Two questions were wrong. Kaziranga's district list was short by two districts, and the Majuli stem repeated a world record the source itself disputes."
+  },
+  "corrected": [
+    {
+      "q": 2,
+      "question": "Kaziranga National Park is located in which districts of Assam?",
+      "was": "Golaghat and Nagaon districts (index 3)",
+      "now": "Golaghat, Nagaon, Sonitpur and Biswanath districts (index 3)",
+      "why": "'a national park and World Heritage Site in the Golaghat, Sonitpur, Biswanath and Nagaon districts'.",
+      "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
+    },
+    {
+      "q": 7,
+      "question": "Majuli is the largest river island in the world. On which river is it situated?",
+      "was": "stem asserted the world record",
+      "now": "Majuli, the largest river island in Assam, is situated on which river? (index 1, unchanged)",
+      "why": "'Majuli ... is the largest river island in Assam', but 'Encyclopaedia Britannica cites Bananal Island in Brazil as the largest river island in the world', so the world record is disputed.",
+      "source": "https://en.wikipedia.org/wiki/Majuli"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Kaziranga World Heritage Site",
+      "note": "'a national park and World Heritage Site'",
+      "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
+    },
+    {
+      "q": 2,
+      "answer": "four districts",
+      "note": "'in the Golaghat, Sonitpur, Biswanath and Nagaon districts'",
+      "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
+    },
+    {
+      "q": 4,
+      "answer": "Manas is a World Heritage Site",
+      "note": "'Manas National Park is a biosphere reserve and a UNESCO World Heritage Site'",
+      "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+    },
+    {
+      "q": 5,
+      "answer": "Manas, pygmy hog and golden langur",
+      "note": "'the only known population of pygmy hogs in the world'",
+      "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+    },
+    {
+      "q": 6,
+      "answer": "Bhutan",
+      "note": "'it borders the Royal Manas National Park in Bhutan'",
+      "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+    },
+    {
+      "q": 7,
+      "answer": "Brahmaputra",
+      "note": "'bordered by the Brahmaputra River to the south and east'",
+      "source": "https://en.wikipedia.org/wiki/Majuli"
+    },
+    {
+      "q": 8,
+      "answer": "Vaishnavite sattras",
+      "note": "Majuli is the seat of the sattra tradition",
+      "source": "https://en.wikipedia.org/wiki/Majuli"
+    }
+  ],
+  "no_source_found": [
+    {
+      "q": 17,
+      "answer": "ATDC 1988",
+      "why": "no article fetched"
+    },
+    {
+      "q": 19,
+      "answer": "Hojai carved out of Nagaon in 2016",
+      "why": "no article fetched"
+    },
+    {
+      "q": 21,
+      "answer": "Tourism Policy 2017",
+      "why": "no article fetched"
+    },
+    {
+      "q": 25,
+      "answer": "AGVB sponsored by PNB",
+      "why": "no article fetched"
+    },
+    {
+      "q": 27,
+      "answer": "Assam Co-operative Apex Bank 1948",
+      "why": "no article fetched"
+    },
+    {
+      "q": 32,
+      "answer": "credit-deposit ratio below the national average",
+      "why": "no figure in the sources fetched"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+    "https://en.wikipedia.org/wiki/Manas_National_Park",
+    "https://en.wikipedia.org/wiki/Majuli",
+    "https://en.wikipedia.org/wiki/Pobitora_Wildlife_Sanctuary"
+  ]
+}

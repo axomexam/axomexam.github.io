@@ -1,0 +1,54 @@
+{
+  "batch": 23,
+  "file": "data/content/gk/assam-manufacturing-msme-handloom.json",
+  "questions": 35,
+  "shape": "split, options as a list of {en,as} objects",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/assam-manufacturing-msme-handloom.json --check -> PASS (35/35 clean, 0 advisory)",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 3,
+    "fixed": 3,
+    "already_correct": 4,
+    "removed": 0,
+    "factual_wrong": 3,
+    "structural_fixes": 0,
+    "question_level_fixes": 2,
+    "explanation_rewrites": 30,
+    "total_corrections": 31,
+    "note": "Three questions were wrong. NRL was not set up as an Oil India subsidiary, since BPCL held the majority until OIL took over. The GI tag question named three silks when the 2007 GI was granted to muga. And the 'oldest textile mill' question had four invented mills as options, so it now asks a documented property of muga silk. Thirty explanations were rewritten and nineteen bare acronym options were expanded in Assamese."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sualkuchi",
+    "https://en.wikipedia.org/wiki/Muga_silk",
+    "https://en.wikipedia.org/wiki/Eri_silk",
+    "https://en.wikipedia.org/wiki/Assam_silk",
+    "https://en.wikipedia.org/wiki/Numaligarh_Refinery"
+  ],
+  "factual_fixes": [
+    {
+      "q": 20,
+      "was": "NRL as an OIL subsidiary",
+      "now": "NRL now majority-owned by OIL",
+      "why": "BPCL held the majority at the start"
+    },
+    {
+      "q": 33,
+      "was": "GI covers muga, eri and pat",
+      "now": "Muga GI in 2007 (index 2)",
+      "why": "the GI was granted to muga"
+    },
+    {
+      "q": 34,
+      "was": "Assam Silk Mills at Gohpur (invented options)",
+      "now": "Muga durability (index 1)",
+      "why": "no source documents any of the four mills"
+    }
+  ],
+  "verification": {
+    "file": "audit/verified-assam-manufacturing-msme-handloom.json",
+    "high_risk": 35,
+    "confirmed_by_source": 8,
+    "corrected": 3
+  }
+}

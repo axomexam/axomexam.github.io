@@ -1,0 +1,94 @@
+{
+  "batch": 30,
+  "file": "data/content/gk/assamese-literature-buranjis-culture.json",
+  "questions": 35,
+  "shape": "split, options as a list of {en,as} objects",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/assamese-literature-buranjis-culture.json --check -> PASS (35/35 clean, 0 advisory)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS (A=11, B=10, C=8, D=6; longest run 3)",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 9,
+    "fixed": 9,
+    "already_correct": 0,
+    "removed": 0,
+    "factual_wrong": 9,
+    "structural_fixes": 0,
+    "question_level_fixes": 6,
+    "explanation_rewrites": 35,
+    "total_corrections": 35,
+    "note": "Nine questions were wrong, the most in any batch. Two questions asked the same thing with the same wrong author: the Buranji-Bibekratna is Maniram Dewan's, not Kasinath Tamuli Phukan's, so the second one moved to the first printed Buranji of 1848. Bezbaroa was called the founder of the novel when Bordoloi wrote the first one. Indira Goswami was called the first woman novelist, a title no source supports, so the question asks for her pen name. Anandaram Dhekial Phukan was given a prose title that Bhattadeva holds, so that question moved to the Jonaki magazine. Three labels with no source behind them were replaced with documented facts. All thirty-five explanations were rewritten."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Assamese_literature",
+    "https://en.wikipedia.org/wiki/Buranji",
+    "https://en.wikipedia.org/wiki/Charyapada",
+    "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua",
+    "https://en.wikipedia.org/wiki/Mamoni_Raisom_Goswami",
+    "https://en.wikipedia.org/wiki/Madhava_Kandali",
+    "https://en.wikipedia.org/wiki/Bhattadeva",
+    "https://en.wikipedia.org/wiki/Orunodoi"
+  ],
+  "factual_fixes": [
+    {
+      "q": 8,
+      "was": "vague buranji answer",
+      "now": "Sukaphaa began the chronicles",
+      "why": "the Buranjis say so"
+    },
+    {
+      "q": 10,
+      "was": "Kasinath Tamuli Phukan",
+      "now": "Maniram Dewan",
+      "why": "the Bibekratna is Maniram Dewan's"
+    },
+    {
+      "q": 14,
+      "was": "duplicate of Q10 with the same wrong author",
+      "now": "first printed Buranji, 1848",
+      "why": "removed the duplicate"
+    },
+    {
+      "q": 16,
+      "was": "Bezbaroa as founder of the novel",
+      "now": "Rajanikanta Bordoloi",
+      "why": "Bordoloi wrote the first novel"
+    },
+    {
+      "q": 19,
+      "was": "Indira Goswami as first woman novelist",
+      "now": "her pen name Mamoni Raisom",
+      "why": "no source for the title"
+    },
+    {
+      "q": 11,
+      "was": "newspaper",
+      "now": "periodical",
+      "why": "Orunodoi was a magazine"
+    },
+    {
+      "q": 12,
+      "was": "Anandaram as pioneer of prose",
+      "now": "Jonaki, 1889",
+      "why": "Bhattadeva holds the prose title"
+    },
+    {
+      "q": 26,
+      "was": "longest poem",
+      "now": "verses for community singing",
+      "why": "no source for the superlative"
+    },
+    {
+      "q": 27,
+      "was": "Khargosh satire",
+      "now": "father of the short story",
+      "why": "no source names that satire"
+    }
+  ],
+  "verification": {
+    "file": "audit/verified-assamese-literature-buranjis-culture.json",
+    "high_risk": 35,
+    "confirmed_by_source": 14,
+    "corrected": 9
+  }
+}
