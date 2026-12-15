@@ -1,0 +1,78 @@
+{
+  "batch": 6,
+  "file": "data/content/gk/ancient-assam.json",
+  "questions": 300,
+  "shape": "flat (question_en / answer_en / options[{en,as}])",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/ancient-assam.json --check -> PASS (300/300 clean)",
+  "summary": {
+    "scanned": 300,
+    "wrong_found": 0,
+    "fixed": 3,
+    "already_correct": 181,
+    "removed": 0,
+    "factual_wrong": 3,
+    "structural_fixes": 0,
+    "question_level_fixes": 2,
+    "explanation_rewrites": 121,
+    "total_corrections": 122,
+    "note": "Zero wrong answers in the first pass. A second, source-verified pass over the 163 high-risk answers (years and proper nouns) found 3 real defects: Q186 named Prithu as founder of the Khen dynasty when it was Niladhwaj, Q294 had Pralambha as Salasthambha's successor when it was Vijaya, and Q157 named Brahma Pala as the king who moved the Pala capital to Durjaya when it was Ratna Pala. All three corrected. See audit/verified-ancient-assam.json."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Daojali_Hading",
+    "https://en.wikipedia.org/wiki/Varman_dynasty",
+    "https://en.wikipedia.org/wiki/Salasthamba_dynasty",
+    "https://en.wikipedia.org/wiki/Khen_dynasty",
+    "https://en.wikipedia.org/wiki/Bhagadatta",
+    "https://en.wikipedia.org/wiki/Xuanzang",
+    "https://en.wikipedia.org/wiki/Kamakhya_Temple"
+  ],
+  "factual_fixes": [
+    {
+      "q": 186,
+      "was": "Prithu",
+      "now": "Niladhwaj",
+      "source": "https://en.wikipedia.org/wiki/Niladhwaj_of_Kamata"
+    },
+    {
+      "q": 294,
+      "was": "Pralambha (index 1)",
+      "now": "Vijaya (index 0)",
+      "source": "https://en.wikipedia.org/wiki/Mlechchha_dynasty"
+    },
+    {
+      "q": 157,
+      "was": "explanation: Brahma Pala moved capital to Durjaya",
+      "now": "explanation: Ratna Pala did",
+      "source": "https://en.wikipedia.org/wiki/Kamarupa"
+    }
+  ],
+  "checked_and_correct": [
+    "Daojali Hading is in Dima Hasao district, on the Daojali stream, excavated 1961-63",
+    "Daojali Hading is the first stratified Neolithic site of the north-east",
+    "Varman dynasty 350-650 CE, founded by Pushyavarman, contemporary of Samudragupta",
+    "Bhaskaravarman's Parama-bhagavata title = Vishnu; Nidhanpur grant in Sylhet, Bangladesh",
+    "Hiuen Tsang: 10,000 li circuit, king a Brahmin, called Kumararaja, Buddhists few",
+    "Salasthambha (Mlechchha) dynasty c. 655-900, capital Haruppesvara = Tezpur area",
+    "Tyagasimha last Mlechchha, overthrown by Brahma Pala",
+    "Pala order: Brahma, Ratna, Indra, Gopala, Harsha, Dharma, Jaya; capital Durjaya near Guwahati",
+    "Sandhya moved the capital to Kamatapur c. 1257; Khen line later ruled Kamata",
+    "Nilambar last Khen king, defeated by Alauddin Hussain Shah in 1498",
+    "Kamatapur = Gosanimari near Cooch Behar",
+    "Arjuna conquered Bhagadatta in the Rajasuya digvijaya (Sabha Parva)",
+    "Kalika Purana boundaries: Karatoya west, Dikshu east, Himalaya north, Kalang south",
+    "Yogini Tantra divides Kamarupa into four pithas",
+    "Kamakhya = yoni pitha, Nilanchal hill, Ambubachi festival"
+  ],
+  "open_question_noted": {
+    "issue": "The early Mlechchha succession is thinly documented in popular retellings, which is why Pralambha had been accepted. The Ratna Pala grant list settles it.",
+    "action": "Corrected to Vijaya; the explanation now names the source list."
+  },
+  "verification": {
+    "file": "audit/verified-ancient-assam.json",
+    "high_risk": 163,
+    "confirmed": 148,
+    "corrected": 3,
+    "no_source": 12
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "batch": 4,
+  "file": "data/content/gk/ahom-mughal-conflicts.json",
+  "questions": 70,
+  "shape": "flat (question_en / answer_en / options[{en,as}])",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/ahom-mughal-conflicts.json --check -> PASS (70/70 clean)",
+  "summary": {
+    "scanned": 70,
+    "wrong_found": 1,
+    "fixed": 1,
+    "already_correct": 7,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "question_level_fixes": 1,
+    "explanation_rewrites": 63,
+    "total_corrections": 63,
+    "note": "63 questions were edited but only 1 was factually wrong. The other 62 had short or tautological explanations and correct answers."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Battle_of_Samdhara",
+    "https://en.wikipedia.org/wiki/Battle_of_Saraighat",
+    "https://en.wikipedia.org/wiki/Battle_of_Itakhuli",
+    "https://en.wikipedia.org/wiki/Mir_Jumla_II",
+    "https://en.wikipedia.org/wiki/Treaty_of_Ghilajharighat",
+    "https://en.wikipedia.org/wiki/Ahom%E2%80%93Mughal_conflicts"
+  ],
+  "factual_fixes": [
+    {
+      "id": "#4",
+      "severity": "high",
+      "old": "The Battle of Samdhara was fought near which present-day city? Guwahati",
+      "new": "Tezpur",
+      "reason": "Wikipedia (Battle of Samdhara): 'the Ahoms fortified Samdhara, a strategically located fort near the confluence of the Bharali and Brahmaputra rivers.' That confluence is in present-day Sonitpur district, close to Tezpur, about 200 km east of Guwahati.",
+      "confidence": "high"
+    }
+  ],
+  "explanation_rewrites": {
+    "count": 63,
+    "problem": "54 Assamese and 53 English explanations were tautologies that restated the answer; 46 English and 34 Assamese were under the minimum length. Most were one short sentence repeating the question.",
+    "fix": "Rewritten with the date, the commander, the river and the consequence, from the Wikipedia battle articles listed above."
+  },
+  "source_discrepancy_noted": {
+    "issue": "The Battle of Samdhara is dated 1615 by the Treaty of Ghilajharighat article ('The Ahom-Mughal conflicts began in the year 1615') but 1616 by the Battle of Samdhara article and the List of battles 1601-1800.",
+    "action": "Kept 1615, which is the date Assam competitive exams expect, and stated the 1616 variant openly in the Q2 and Q54 explanations instead of hiding it."
+  },
+  "tooling": {
+    "gate": "The LANG untranslated check flagged Q56, whose options are '(iv), (ii), (i), (iii)' in both languages. Those carry no words, so the gate now treats options with no letters, or only roman numerals, as language neutral."
+  }
+}

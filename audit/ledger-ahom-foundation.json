@@ -1,0 +1,80 @@
+{
+  "batch": 1,
+  "file": "data/content/gk/ahom-foundation.json",
+  "questions": 70,
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/ahom-foundation.json --check -> PASS (70/70 clean)",
+  "summary": {
+    "scanned": 70,
+    "wrong_found": 64,
+    "fixed": 64,
+    "already_correct": 6,
+    "removed": 0,
+    "question_level_fixes": 4,
+    "explanation_rewrites": 63,
+    "total_corrections": 64,
+    "factual_wrong": 3,
+    "structural_fixes": 1,
+    "note": "factual_wrong = answers/facts that were wrong. structural_fixes = answer text did not match the option. explanation_rewrites = quality only, the fact was already right."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sukapha",
+    "https://en.wikipedia.org/wiki/Ahom_kingdom",
+    "https://en.wikipedia.org/wiki/Ahom_religion"
+  ],
+  "factual_fixes": [
+    {
+      "id": "#28",
+      "severity": "high",
+      "old": "Namrup, Tipam, Habung and Abhayapuri",
+      "new": "Namrup, Tipam, Abhoipur and Habung",
+      "reason": "Abhayapuri is a town in Bongaigaon district (lower Assam) and is not a Sukapha stop. The source has him at Mungklang (Abhoipur) in 1236 and Habung in 1240, so the order was wrong too.",
+      "confidence": "high"
+    },
+    {
+      "id": "#31",
+      "severity": "high",
+      "old": "Father was a prince of Mong Mao (correct index 2)",
+      "new": "Father was a prince of Mong-Ri Mong-Ram (correct index 0)",
+      "reason": "Source citing Phukan 1992: Chao Chang-Nyeu was 'a prince from Mong-Ri Mong-Ram who had travelled to Mong Mao'.",
+      "confidence": "medium",
+      "note": "Some Assamese secondary sources say 'prince of Mong Mao'."
+    },
+    {
+      "id": "#15",
+      "severity": "medium",
+      "old": "Hinduism / Animism / Islam / Buddhism",
+      "new": "Hinduism / Traditional Ahom religion (ancestor and Phi worship) / Islam / Christianity",
+      "reason": "The Ahom kingdom article says the early Ahoms practised forms of Buddhism and the Ahom religion, so Buddhism was a defensible distractor and the question was ambiguous. Distractor replaced and the religion named precisely.",
+      "confidence": "high"
+    },
+    {
+      "id": "#30",
+      "severity": "low",
+      "old": "answer_as said 'gradually' but the option did not",
+      "new": "option text and answer aligned",
+      "reason": "Structural: answer must equal the chosen option text.",
+      "confidence": "high"
+    },
+    {
+      "id": "#6, #13, #22, #43, #63",
+      "severity": "medium",
+      "old": "Explanations asserted the 'su = great, kha = tiger' etymology as settled fact",
+      "new": "Explanations kept the questions intact and now state that this is the traditional gloss, while the sourced etymology is Chaolung = Chao (lord) + Lung (great)",
+      "reason": "No encyclopedic source supports the su/kha split; the Sukapha article records only the alternate name Siu-Ka-Pha with no meaning. Questions were restored to their original wording after an earlier attempt had replaced them, which broke the no-removal rule.",
+      "confidence": "high"
+    }
+  ],
+  "explanation_rewrites": {
+    "count": 63,
+    "problem": "44 of 70 explanations were tautologies restating the question and answer, 10 were also under 45 characters, and 9 more were simply too short to teach anything. Average 67 characters (EN) and 61 (AS).",
+    "fix": "Rewritten with the reason plus a supporting fact. Average 170 characters (EN) and 153 (AS).",
+    "example_before": "Sukapha died in 1268 AD.",
+    "example_after": "Sukapha ruled from 1228 to 1268. At the time of his death his kingdom was bounded by the Brahmaputra in the west, the Disang in the north, the Dikhow in the south and the Naga Hills in the east."
+  },
+  "also_fixed": {
+    "assamese_typo": "15 occurrences of 'সুকাফা ে' (detached e-kar) corrected to 'সুকাফাই'.",
+    "assamese_digits": "25 explanations used ১২২৮ style digits; converted to ASCII 1228 per the owner's numeral rule.",
+    "option_labels": "Q28 and Q31 kept stale Assamese option labels after the English options changed; both corrected."
+  }
+}

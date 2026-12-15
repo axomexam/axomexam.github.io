@@ -1,0 +1,84 @@
+{
+  "batch": 2,
+  "file": "data/content/gk/ahom-administration.json",
+  "questions": 90,
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/ahom-administration.json --check -> PASS (90/90 clean)",
+  "summary": {
+    "scanned": 90,
+    "wrong_found": 84,
+    "fixed": 84,
+    "already_correct": 6,
+    "removed": 0,
+    "question_level_fixes": 11,
+    "explanation_rewrites": 84,
+    "total_corrections": 84,
+    "factual_wrong": 8,
+    "structural_fixes": 3,
+    "note": "factual_wrong = answers/facts that were wrong. structural_fixes = answer text did not match the option. explanation_rewrites = quality only, the fact was already right."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ahom_kingdom",
+    "https://en.wikipedia.org/wiki/Paiks"
+  ],
+  "factual_fixes": [
+    {
+      "id": "#18, #37",
+      "severity": "high",
+      "old": "A Got was a group of 3-4 paiks",
+      "new": "A Got was a group of four paiks",
+      "reason": "Wikipedia (Ahom kingdom): 'Every common subject was a paik, and four paiks formed a got.' Wikipedia (Paiks): 'The paiks were organized into four-member groups called gots.'",
+      "confidence": "high"
+    },
+    {
+      "id": "#49",
+      "severity": "high",
+      "old": "Traditionally, how many paiks was a Baruah in charge of? About 20 paiks",
+      "new": "Traditionally, how many paiks was a Bora in charge of? About 20 paiks",
+      "reason": "Wikipedia: 'A Bora was in charge of 20 paiks, a Saikia of 100 and a Hazarika of 1000. A Rajkhowa commanded three thousand and a Phukan commanded six thousand paiks.' A Barua was a deputy of a Phukan, not a 20-man post.",
+      "confidence": "high"
+    },
+    {
+      "id": "#7",
+      "severity": "high",
+      "old": "Who was the commander-in-chief of the Ahom army? Barbarua",
+      "new": "Who, along with the Borphukan, held military and judicial responsibilities in the Ahom state? Barbarua",
+      "reason": "No source calls the Borbarua commander-in-chief. Wikipedia: 'The Borbarua and the Borphukan had military and judicial responsibilities.' Question reworded to the sourced claim; no question removed.",
+      "confidence": "high"
+    },
+    {
+      "id": "#8, #69, #86",
+      "severity": "high",
+      "old": "The Barbarua was the most important officer after the king and commander-in-chief",
+      "new": "The Barbarua was the secretary of the royal government",
+      "reason": "Wikipedia: 'the Borbarua (the \"secretary\" of the royal government)'. The 'most important officer after the king' claim is contested, since the Burhagohain was the first Gohain and the great Gohains could even elect a king.",
+      "confidence": "high"
+    },
+    {
+      "id": "#52",
+      "severity": "medium",
+      "old": "Commander-in-chief and chief administrator",
+      "new": "Military and judicial responsibilities",
+      "reason": "Same source. The Borbarua held military and judicial duties and was secretary of the royal government; 'commander-in-chief' is not supported.",
+      "confidence": "high"
+    },
+    {
+      "id": "#34, #35, #53",
+      "severity": "low",
+      "old": "answer string carried extra words and did not equal the chosen option",
+      "new": "answer strings synced to the option text",
+      "reason": "Structural: answer_en/answer_as must equal the selected option so the site can render them interchangeably.",
+      "confidence": "high"
+    }
+  ],
+  "explanation_rewrites": {
+    "count": 83,
+    "problem": "71 English and 65 Assamese explanations were tautologies restating the answer; 64 English and 46 Assamese were under the minimum length. Average length before: 78 chars (EN) and 70 (AS).",
+    "fix": "Rewritten with the reason plus a supporting fact, using the sourced officer grades (Bora 20, Saikia 100, Hazarika 1,000, Rajkhowa 3,000, Phukan 6,000), the 1608 Momai Tamuli reorganisation, the four-man got, gaa mati of 2 puras, and the five Patra Mantris under Pratap Singha."
+  },
+  "running_total": {
+    "corrections_so_far": 148,
+    "target_before_push": 100,
+    "status": "target reached - owner can push"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "batch": 5,
+  "file": "data/content/gk/ancient-art-arch-lit.json",
+  "questions": 51,
+  "shape": "split (q{en,as} / a{en,as} / options{en[],as[]})",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/ancient-art-arch-lit.json --check -> PASS (51/51 clean)",
+  "summary": {
+    "scanned": 51,
+    "wrong_found": 1,
+    "fixed": 1,
+    "already_correct": 6,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "question_level_fixes": 1,
+    "explanation_rewrites": 45,
+    "total_corrections": 45,
+    "note": "45 questions edited, 1 factually wrong. The other 44 had correct answers with one-line explanations."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sanchi",
+    "https://en.wikipedia.org/wiki/Bharhut",
+    "https://en.wikipedia.org/wiki/Amaravati_Stupa",
+    "https://en.wikipedia.org/wiki/Gandhara_art",
+    "https://en.wikipedia.org/wiki/Mathura_art",
+    "https://en.wikipedia.org/wiki/Ajanta_Caves",
+    "https://en.wikipedia.org/wiki/Ellora_Caves",
+    "https://en.wikipedia.org/wiki/Elephanta_Caves"
+  ],
+  "factual_fixes": [
+    {
+      "id": "#2",
+      "severity": "medium",
+      "old": "The Sungas, who added the stone railing and the gateways.",
+      "new": "The Sungas, who enlarged the stupa and gave it its stone casing and balustrade.",
+      "reason": "Wikipedia (Sanchi): 'the highly decorated gateways, which are from the following Satavahana period, as known from inscriptions' and 'four elaborately carved toranas ... In the 1st century BCE'. The enlargement is Sunga, the four toranas are Satavahana, so the answer credited the wrong dynasty with the gateways.",
+      "confidence": "high"
+    }
+  ],
+  "explanation_rewrites": {
+    "count": 45,
+    "problem": "Most explanations were one short sentence repeating the answer, often under 60 characters, e.g. 'The Gandhara school is known for its Greco-Roman influence on Buddhist art.'",
+    "fix": "Rewritten to name the dynasty, the date, the material or the location that makes the answer true, and to add one fact the student did not have."
+  },
+  "checked_and_correct": [
+    "Ashoka built the original Sanchi stupa in the 3rd century BCE (brick)",
+    "Bharhut sculpture is Sunga, 2nd century BCE",
+    "Amaravati stupa is Satavahana",
+    "Gandhara used grey-blue schist; Mathura used red sandstone",
+    "Kanishka patronised both Gandhara and Mathura",
+    "Ajanta discovered 1819 by John Smith; Padmapani is in cave 1",
+    "Bagh caves are in Madhya Pradesh, not Maharashtra",
+    "Kailasa temple at Ellora by Rashtrakuta Krishna I, monolithic",
+    "Trimurti at Elephanta is three-faced Shiva",
+    "Mahabharata has 18 parvas and is called the fifth Veda",
+    "Sangam literature is Tamil, c. 300 BCE - 300 CE",
+    "Brahmasphutasiddhanta by Brahmagupta, 628 CE"
+  ]
+}

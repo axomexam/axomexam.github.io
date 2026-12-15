@@ -1,0 +1,80 @@
+{
+  "batch": 3,
+  "file": "data/content/gk/ahom-dynasty-architecture-assam.json",
+  "questions": 35,
+  "shape": "split (q{en,as} / a{en,as} / options{en[],as[]})",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/ahom-dynasty-architecture-assam.json --check -> PASS (35/35 clean)",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 20,
+    "fixed": 20,
+    "already_correct": 15,
+    "removed": 0,
+    "question_level_fixes": 4,
+    "explanation_rewrites": 20,
+    "total_corrections": 20,
+    "factual_wrong": 4,
+    "structural_fixes": 0,
+    "note": "factual_wrong = answers/facts that were wrong. structural_fixes = answer text did not match the option. explanation_rewrites = quality only, the fact was already right."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kareng_Ghar",
+    "https://en.wikipedia.org/wiki/Rang_Ghar",
+    "https://en.wikipedia.org/wiki/Talatal_Ghar",
+    "https://en.wikipedia.org/wiki/Sivasagar",
+    "https://en.wikipedia.org/wiki/Charaideo",
+    "https://en.wikipedia.org/wiki/Rudra_Singha"
+  ],
+  "factual_fixes": [
+    {
+      "id": "#23",
+      "severity": "high",
+      "old": "King Gadadhar Singha rebuilt the Gargaon Palace with a seven-storeyed (Kareng) design",
+      "new": "King Rajeswar Singha rebuilt it as the present seven-storeyed Kareng Ghar around 1752",
+      "reason": "Wikipedia (Kareng Ghar): 'After the destruction of the old palace it was rebuilt around 1752 as the present seven-storied structure by Suremphaa (1751-1769).' Suremphaa is Rajeswar Singha.",
+      "confidence": "high"
+    },
+    {
+      "id": "#10",
+      "severity": "high",
+      "old": "Which Ahom king constructed the Kareng Ghar at Gargaon with bricks? Suklenmung",
+      "new": "Which Ahom king first built the palace at Gargaon (Kareng Ghar)? Suklenmung",
+      "reason": "Suklenmung built the original palace in 1540, but the brick seven-storeyed structure is the 1752 rebuild by Rajeswar Singha, so the 'with bricks' framing credited the wrong king. Question reworded, no question removed.",
+      "confidence": "high"
+    },
+    {
+      "id": "#28",
+      "severity": "high",
+      "old": "Which Ahom king built the Fakuwa Doul? 'The Ahom kings during their reign'",
+      "new": "Rudra Singha, built in 1703-04",
+      "reason": "Wikipedia (Rudra Singha): 'Before the Ranganath Dol, a pyramid-shaped temple named Fakuwa Dol was constructed in 1703-04.' The old answer was not an answer at all and was replaced in the option list by Siva Singha.",
+      "confidence": "high"
+    },
+    {
+      "id": "#30",
+      "severity": "medium",
+      "old": "Which Ahom monument is a World Heritage site (tentative)? ... inscribed in 2024",
+      "new": "Which Ahom monument was inscribed as a UNESCO World Heritage Site in 2024?",
+      "reason": "The question said tentative while the answer said inscribed, which contradict each other. The Moidams were inscribed in 2024, so the question now asks that.",
+      "confidence": "high"
+    },
+    {
+      "id": "#2, #7, #20, #21",
+      "severity": "low",
+      "old": "capital shift 'in the early 18th century'; Rang Ghar 'built by Pramatta Singha in 1746'; tank 'in the 18th century'",
+      "new": "1707 for the capital shift; Rudra Singha's bamboo-and-wood Rang Ghar rebuilt in brick by Pramatta Singha 1744-1751; tank dug in 1733",
+      "reason": "Wikipedia gives the exact years. The Rang Ghar explanation now credits both kings, because Rudra Singha built the first structure and Pramatta Singha the brick one.",
+      "confidence": "high"
+    }
+  ],
+  "explanation_rewrites": {
+    "count": 20,
+    "problem": "11 Assamese and 7 English explanations were tautologies, and 4 English ones were under the minimum length. Several carried the same wrong fact as the wrong answer.",
+    "fix": "Rewritten with the date, the builder and the location, using the Wikipedia articles listed above."
+  },
+  "tooling": {
+    "report.py": "Rewritten to handle the split q/a shape as well as the flat shape. Options are now reported per language instead of as one blob.",
+    "format": "write_json.py used, so key order, indent and the trailing newline stayed as in git HEAD."
+  }
+}
