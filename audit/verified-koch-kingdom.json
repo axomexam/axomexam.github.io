@@ -1,0 +1,143 @@
+{
+  "batch": 51,
+  "file": "data/content/gk/koch-kingdom.json",
+  "questions": 60,
+  "verified_on": "2026-12-15",
+  "shape": "split shape: options as a list of {en, as} objects, explanation as a dict",
+  "method": "All 60 questions were read with their answer and checked against the Koch dynasty, Biswa Singha, Nara Narayan and Chilarai articles.",
+  "counts": {
+    "high_risk_claims": 60,
+    "confirmed_by_source": 22,
+    "definitional_or_general": 38,
+    "corrected": 8,
+    "note": "The headline error is a father and son swap: five questions called Haria Mandal the original name of Biswa Singha, but Hariya Mandal was his father and the king was born Bisu."
+  },
+  "corrected": [
+    {
+      "q": 2,
+      "claim": "Biswa Singha's original name was Haria Mandal",
+      "now": "his birth name was Bisu, son of Hariya Mandal",
+      "why": "The Biswa Singha article says Bisu was born to Hariya Mandal of Mount Chikna, and that he took the Hindu name Biswa Singha when he claimed kshatriya status.",
+      "source": "https://en.wikipedia.org/wiki/Biswa_Singha"
+    },
+    {
+      "q": 33,
+      "claim": "his original name was Haria Mandal",
+      "now": "his birth name was Bisu, son of Hariya Mandal",
+      "why": "Same passage.",
+      "source": "https://en.wikipedia.org/wiki/Biswa_Singha"
+    },
+    {
+      "q": 51,
+      "claim": "Biswa Singha matched with Haria Mandal",
+      "now": "matched with Bisu",
+      "why": "Same passage.",
+      "source": "https://en.wikipedia.org/wiki/Biswa_Singha"
+    },
+    {
+      "q": 52,
+      "claim": "Biswa Singha - Haria Mandal listed as a correct pair",
+      "now": "Biswa Singha - Bisu",
+      "why": "Same passage. Without the change the question would have had two incorrect pairs.",
+      "source": "https://en.wikipedia.org/wiki/Biswa_Singha"
+    },
+    {
+      "q": 35,
+      "claim": "Mount Chikna lies near Cooch Behar",
+      "now": "it lies in Kokrajhar district",
+      "why": "The article places Mount Chikna in present-day Kokrajhar district of Assam, not in the Cooch Behar area.",
+      "source": "https://en.wikipedia.org/wiki/Biswa_Singha"
+    },
+    {
+      "q": 25,
+      "claim": "Malladeva succeeded Biswa Singha directly",
+      "now": "Nara Singha ruled briefly, then Malladeva took over",
+      "why": "The article records that another brother, Nara Singha, succeeded on their father's death while Naranarayan and Chilarai were in Varanasi.",
+      "source": "https://en.wikipedia.org/wiki/Nara_Narayan"
+    },
+    {
+      "q": 27,
+      "claim": "the Kochs withdrew after plundering the Ahom kingdom",
+      "now": "they settled the Treaty of Majuli and returned",
+      "why": "The Nara Narayan article describes the Treaty of Majuli, Koch hegemony in the valley and a frontier extended to Narayanpur, not a plundering raid.",
+      "source": "https://en.wikipedia.org/wiki/Nara_Narayan"
+    },
+    {
+      "q": 45,
+      "claim": "the war ended with a Koch withdrawal after plunder",
+      "now": "it ended with the Treaty of Majuli",
+      "why": "Same passage.",
+      "source": "https://en.wikipedia.org/wiki/Nara_Narayan"
+    },
+    {
+      "q": 58,
+      "claim": "the Kochs withdrew after plundering",
+      "now": "they occupied the Ahom capital and settled the Treaty of Majuli",
+      "why": "Same passage; the Ahom king abandoned his capital by April 1563 and the Koch army occupied it.",
+      "source": "https://en.wikipedia.org/wiki/Nara_Narayan"
+    }
+  ],
+  "defects_found": [
+    {
+      "kind": "FACT",
+      "questions": 8,
+      "detail": "A father-and-son name swap across five questions, a district in the wrong part of Assam, a succession that skipped a brother, and three questions describing a treaty campaign as a plundering raid.",
+      "fix": "Each replaced with the sourced claim."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 60,
+      "detail": "Fifty-three English explanations were under the length threshold, fifty-one Assamese ones too, and forty-six English plus fifty Assamese merely restated the answer.",
+      "fix": "All 60 rewritten in both languages."
+    }
+  ],
+  "integrity": "60 questions, 4 options each, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 1,
+      "claim": "1515 is taken as the start of Koch rule",
+      "source": "https://en.wikipedia.org/wiki/Biswa_Singha"
+    },
+    {
+      "q": 4,
+      "claim": "Nara Narayan was born Malladeva",
+      "source": "https://en.wikipedia.org/wiki/Nara_Narayan"
+    },
+    {
+      "q": 5,
+      "claim": "Chilarai was born Sukladhwaj",
+      "source": "https://en.wikipedia.org/wiki/Nara_Narayan"
+    },
+    {
+      "q": 8,
+      "claim": "Chilarai marched with 60,000 men in late 1562",
+      "source": "https://en.wikipedia.org/wiki/Nara_Narayan"
+    },
+    {
+      "q": 9,
+      "claim": "Sukhaamphaa ruled 1552-1603",
+      "source": "https://en.wikipedia.org/wiki/Nara_Narayan"
+    },
+    {
+      "q": 22,
+      "claim": "Chilarai campaigned against Tripura and Manipur",
+      "source": "https://en.wikipedia.org/wiki/Chilarai"
+    },
+    {
+      "q": 23,
+      "claim": "the Ahom capital was abandoned by April 1563",
+      "source": "https://en.wikipedia.org/wiki/Nara_Narayan"
+    },
+    {
+      "q": 31,
+      "claim": "the Mughals took Kamrup in the 1630s",
+      "source": "https://en.wikipedia.org/wiki/Koch_dynasty"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Koch_dynasty",
+    "https://en.wikipedia.org/wiki/Biswa_Singha",
+    "https://en.wikipedia.org/wiki/Nara_Narayan",
+    "https://en.wikipedia.org/wiki/Chilarai"
+  ]
+}

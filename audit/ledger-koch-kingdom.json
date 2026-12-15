@@ -1,0 +1,85 @@
+{
+  "batch": 51,
+  "file": "data/content/gk/koch-kingdom.json",
+  "questions": 60,
+  "shape": "split, four options as {en, as} objects, integer key",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/koch-kingdom.json --check -> PASS (59 clean, 0 failing, 1 advisory)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS (A=15, B=15, C=15, D=15, longest run 1)",
+  "summary": {
+    "scanned": 60,
+    "wrong_found": 8,
+    "fixed": 8,
+    "already_correct": 52,
+    "removed": 0,
+    "factual_wrong": 8,
+    "structural_fixes": 60,
+    "question_level_fixes": 0,
+    "explanation_rewrites": 60,
+    "total_corrections": 68,
+    "language_fixes": 2,
+    "rebalanced": 0,
+    "note": "Five questions called Haria Mandal the original name of Biswa Singha. Hariya Mandal was his father; the king was born Bisu. Mount Chikna is in Kokrajhar, not near Cooch Behar. Nara Singha, not Naranarayan, held the throne first after Biswa Singha died. And the 1562-63 Ahom campaign was not a plundering raid: the Kochs occupied the Ahom capital and settled the Treaty of Majuli, which gave them hegemony in the Brahmaputra valley."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Koch_dynasty",
+    "https://en.wikipedia.org/wiki/Biswa_Singha",
+    "https://en.wikipedia.org/wiki/Nara_Narayan",
+    "https://en.wikipedia.org/wiki/Chilarai"
+  ],
+  "factual_fixes": [
+    {
+      "q": 2,
+      "was": "original name Haria Mandal",
+      "now": "birth name Bisu"
+    },
+    {
+      "q": 33,
+      "was": "original name Haria Mandal",
+      "now": "birth name Bisu, son of Hariya Mandal"
+    },
+    {
+      "q": 51,
+      "was": "Biswa Singha -> Haria Mandal",
+      "now": "Biswa Singha -> Bisu"
+    },
+    {
+      "q": 52,
+      "was": "Biswa Singha - Haria Mandal",
+      "now": "Biswa Singha - Bisu"
+    },
+    {
+      "q": 35,
+      "was": "Chikna near Cooch Behar",
+      "now": "Mount Chikna in Kokrajhar district"
+    },
+    {
+      "q": 25,
+      "was": "Malladeva succeeded Biswa Singha",
+      "now": "Nara Singha ruled briefly first"
+    },
+    {
+      "q": 27,
+      "was": "withdrew after plundering",
+      "now": "Treaty of Majuli"
+    },
+    {
+      "q": 45,
+      "was": "withdrew after plundering",
+      "now": "Treaty of Majuli"
+    },
+    {
+      "q": 58,
+      "was": "withdrew after plundering",
+      "now": "occupied the capital and settled the treaty"
+    }
+  ],
+  "language_fixes": 2,
+  "rebalanced": 0,
+  "verification": {
+    "file": "audit/verified-koch-kingdom.json",
+    "high_risk": 60,
+    "confirmed_by_source": 22,
+    "corrected": 8
+  }
+}
