@@ -1,0 +1,65 @@
+{
+  "batch": 19,
+  "file": "data/content/gk/assam-allied-primary-activities.json",
+  "questions": 35,
+  "shape": "split (q{en,as} / a{en,as} / options{en[],as[]})",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/assam-allied-primary-activities.json --check -> PASS (35/35 clean)",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 4,
+    "fixed": 4,
+    "already_correct": 18,
+    "removed": 0,
+    "factual_wrong": 4,
+    "structural_fixes": 0,
+    "question_level_fixes": 5,
+    "explanation_rewrites": 13,
+    "total_corrections": 17,
+    "note": "Four answers did not hold. Deepor Beel is not the settled largest beel, since Son Beel is described as one of the largest lakes in southern Assam. Manas has the golden langur but is not a river island forest. The sanctuary question mixed three unrelated claims and is now the documented Nameri tiger reserve fact. And no source confirmed a second Assam Ramsar site, so that question now uses the Deepor Beel flood extent. Two answer texts also lost unverified detail."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Son_Beel",
+    "https://en.wikipedia.org/wiki/Dipor_Bil",
+    "https://en.wikipedia.org/wiki/Nameri_National_Park",
+    "https://en.wikipedia.org/wiki/Assam"
+  ],
+  "factual_fixes": [
+    {
+      "q": 1,
+      "was": "Deepor Beel as largest (index 0)",
+      "now": "Sone Beel, southern Assam (index 1)",
+      "why": "the largest-beel claim is contested"
+    },
+    {
+      "q": 5,
+      "was": "Pabho/Putitor Mahseer (index 3)",
+      "now": "Gangetic river dolphin (index 0)",
+      "why": "the stem had no true answer"
+    },
+    {
+      "q": 12,
+      "was": "Manas, 'largest river island forest'",
+      "now": "Manas, UNESCO site",
+      "why": "Manas is not a river island forest"
+    },
+    {
+      "q": 13,
+      "was": "Sonai-Rupai (index 3)",
+      "now": "Nameri, second Tiger Reserve 2000 (index 2)",
+      "why": "the old stem mixed three claims"
+    },
+    {
+      "q": 33,
+      "was": "Urpad Beel as a second Ramsar site (index 3)",
+      "now": "Deepor Beel flood extent, about 40 km² (index 2)",
+      "why": "no source confirmed a second Ramsar site"
+    }
+  ],
+  "verification": {
+    "file": "audit/verified-assam-allied-primary-activities.json",
+    "high_risk": 35,
+    "confirmed_by_source": 6,
+    "corrected": 4
+  }
+}

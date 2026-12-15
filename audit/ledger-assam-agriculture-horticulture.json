@@ -1,0 +1,40 @@
+{
+  "batch": 18,
+  "file": "data/content/gk/assam-agriculture-horticulture.json",
+  "questions": 35,
+  "shape": "split (q{en,as} / a{en,as} / options{en[],as[]})",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/assam-agriculture-horticulture.json --check -> PASS (35/35 clean)",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 1,
+    "fixed": 1,
+    "already_correct": 15,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "question_level_fixes": 1,
+    "explanation_rewrites": 20,
+    "total_corrections": 21,
+    "note": "One question had no true answer: it asked which scheme gives free fertiliser and seed to Assam's farmers and named a 'Pradhan Mantri Krishi Samman', which does not exist. PM-KISAN, the real scheme with a similar name, pays income support and hands out no inputs. The slot now holds a documented question about the Bhut Jolokia's heat rating. Twenty explanations were rewritten. Seven district-level claims could not be checked and are listed in the verification log rather than asserted."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Assam_Agricultural_University",
+    "https://en.wikipedia.org/wiki/Ghost_pepper",
+    "https://en.wikipedia.org/wiki/Jonbeel_Mela"
+  ],
+  "factual_fixes": [
+    {
+      "q": 34,
+      "was": "Pradhan Mantri Krishi Samman (index 2)",
+      "now": "Bhut Jolokia heat rating, >1 million SHU (index 0)",
+      "why": "the named scheme does not exist and no scheme supplies free inputs"
+    }
+  ],
+  "verification": {
+    "file": "audit/verified-assam-agriculture-horticulture.json",
+    "high_risk": 35,
+    "confirmed_by_source": 4,
+    "corrected": 1
+  }
+}

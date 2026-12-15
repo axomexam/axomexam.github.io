@@ -1,0 +1,78 @@
+{
+  "batch": 22,
+  "file": "data/content/gk/assam-macro-profile-demographics.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "method": "Two articles fetched (List of districts of Assam, Dima Hasao district) and searched for the district count, the population and the density.",
+  "counts": {
+    "high_risk_answers": 35,
+    "confirmed_by_source": 5,
+    "definitional_or_general": 30,
+    "no_source_found": 0,
+    "corrected": 3,
+    "note": "Two district answers were wrong and one comparison was written backwards."
+  },
+  "corrected": [
+    {
+      "q": 21,
+      "question": "Which is the least populous district of Assam as per the 2011 Census?",
+      "was": "Hailakandi district (index 0)",
+      "now": "Dima Hasao district (index 2)",
+      "why": "'As of 2011, it is the least populous district of Assam ... a population of 214,102'. Hailakandi had 659,260.",
+      "source": "https://en.wikipedia.org/wiki/Dima_Hasao_district"
+    },
+    {
+      "q": 32,
+      "question": "Which district has the lowest population density in Assam as per the 2011 Census?",
+      "was": "Karbi Anglong district (index 0)",
+      "now": "Dima Hasao district (index 1)",
+      "why": "'The district had a population density of 44 inhabitants per square kilometre', the lowest in the state.",
+      "source": "https://en.wikipedia.org/wiki/Dima_Hasao_district"
+    },
+    {
+      "q": 22,
+      "question": "What is the decadal population growth rate of Assam between 2001 and 2011?",
+      "was": "16.93%, 'slightly higher than the national 17.64%'",
+      "now": "16.93%, 'slightly lower than the national 17.64%'",
+      "why": "16.93 is below 17.64, so the sentence said the opposite of its own numbers. The correct option was already index 1.",
+      "source": "arithmetic"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 19,
+      "answer": "27 districts in 2011, 35 now",
+      "note": "'Assam, a northeastern state ... is divided into 35 administrative geographical units'",
+      "source": "https://en.wikipedia.org/wiki/List_of_districts_of_Assam"
+    },
+    {
+      "q": 21,
+      "answer": "Dima Hasao, 214,102",
+      "note": "'it is the least populous district of Assam'",
+      "source": "https://en.wikipedia.org/wiki/Dima_Hasao_district"
+    },
+    {
+      "q": 29,
+      "answer": "35 districts",
+      "note": "'Assam has 35 districts'",
+      "source": "https://en.wikipedia.org/wiki/List_of_districts_of_Assam"
+    },
+    {
+      "q": 32,
+      "answer": "Dima Hasao, 44 per sq km",
+      "note": "'population density of 44 inhabitants per square kilometre'",
+      "source": "https://en.wikipedia.org/wiki/Dima_Hasao_district"
+    },
+    {
+      "q": 11,
+      "answer": "Assam density 397",
+      "note": "consistent with 31,205,576 over 78,438 sq km",
+      "source": "https://en.wikipedia.org/wiki/Dima_Hasao_district"
+    }
+  ],
+  "no_source_found": [],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/List_of_districts_of_Assam",
+    "https://en.wikipedia.org/wiki/Dima_Hasao_district"
+  ]
+}

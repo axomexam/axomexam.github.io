@@ -1,0 +1,44 @@
+{
+  "batch": 20,
+  "file": "data/content/gk/assam-budget-flagship-schemes.json",
+  "questions": 35,
+  "shape": "split (q{en,as} / a{en,as} / options{en[],as[]})",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/assam-budget-flagship-schemes.json --check -> PASS (35/35 clean)",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 1,
+    "fixed": 1,
+    "already_correct": 2,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "question_level_fixes": 2,
+    "explanation_rewrites": 33,
+    "total_corrections": 34,
+    "note": "The worst file so far: thirty-one questions failed on explanation quality, most of them one-line restatements of the answer. All thirty-three explanations were rewritten to say how the scheme works, who runs it and what the money buys. One question asked for a monthly amount that changes every budget, so it now asks about the settled step from Rs 830 to Rs 1,000. One option was left in Latin script and is now in Assamese. Twenty-one facts could not be checked against a source and are listed in the verification log; no answer was shown to be wrong."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Orunodoi"
+  ],
+  "factual_fixes": [
+    {
+      "q": 1,
+      "was": "current monthly amount, Rs 1,000",
+      "now": "the step from Rs 830 to Rs 1,000",
+      "why": "a current figure has no fixed answer"
+    },
+    {
+      "q": 2,
+      "was": "'In which year', answered with a month and year",
+      "now": "'In which month and year'",
+      "why": "stem and answer did not agree"
+    }
+  ],
+  "verification": {
+    "file": "audit/verified-assam-budget-flagship-schemes.json",
+    "high_risk": 35,
+    "confirmed_by_source": 2,
+    "corrected": 1
+  }
+}

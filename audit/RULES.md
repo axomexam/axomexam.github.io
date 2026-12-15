@@ -200,8 +200,8 @@ missed batch somewhere:
 Measured 2026-12-15:
 
 ```
-audited files             17      1295 questions
-pending files           1355    118560 questions
+audited files             22      1470 questions
+pending files           1350    118385 questions
 total question files    1372    119855 questions
 ```
 
@@ -457,11 +457,16 @@ Ledger entry shape:
 | 15 | `agriculture-tea-rice-jute-silk.json` | 26 | 0 | 0 | 24 | 0 | PASS | OK 24/24 | `report-batch-15.md` |
 | 16 | `asam-sahitya-sabha-journals.json` | 35 | 1 | 12 | 33 | 0 | PASS | OK 33/33 | `report-batch-16.md` |
 | 17 | `assam-act-east-border-trade.json` | 35 | 2 | 0 | 7 | 0 | PASS | OK 7/7 | `report-batch-17.md` |
-| | **Total** | **1295** | **36** | **57** | **909** | **0** | **17/17** | **OK 909/909** | |
+| 18 | `assam-agriculture-horticulture.json` | 35 | 1 | 0 | 20 | 0 | PASS | OK 20/20 | `report-batch-18.md` |
+| 19 | `assam-allied-primary-activities.json` | 35 | 4 | 0 | 13 | 0 | PASS | OK 13/13 | `report-batch-19.md` |
+| 20 | `assam-budget-flagship-schemes.json` | 35 | 1 | 0 | 33 | 0 | PASS | OK 33/33 | `report-batch-20.md` |
+| 21 | `assam-floods-erosion-ecology.json` | 35 | 0 | 0 | 31 | 0 | PASS | OK 31/31 | `report-batch-21.md` |
+| 22 | `assam-macro-profile-demographics.json` | 35 | 3 | 0 | 21 | 0 | PASS | OK 21/21 | `report-batch-22.md` |
+| | **Total** | **1470** | **45** | **57** | **1027** | **0** | **22/22** | **OK 1027/1027** | |
 
-**Running total: 36 factual errors + 57 structural = 93 counted. 909 explanations improved, all in both languages.**
-Batches 1-17 are pushed. The counter restarted at 0 after the batches 12-17 push,
-so 100 more corrections are needed before the next one.
+**Running total: 45 factual errors + 57 structural = 102 counted. 1,027 explanations improved, all in both languages.**
+The 100 target is passed and batches 1-22 are pushed. The counter restarted at 0 after
+the batches 18-22 push, so 100 more corrections are needed before the next one.
 Batch 16 shows the same Arunodoi confusion as batch 13, from the other side: there
 Bronson was given Brown's dictionary, here Bronson was given Brown's editorship.
 It also held twelve questions asking who founded a journal that does not exist
@@ -545,8 +550,8 @@ tracts`/`hills`, `Taxes`/`tax`, `The military`/`army`, `13`/`thirteen`,
 
 | | Files | Questions |
 |---|---|---|
-| Audited (has a ledger) | **17** | **1,295** |
-| Pending (no ledger) | **1355** | **118,560** |
+| Audited (has a ledger) | **22** | **1,470** |
+| Pending (no ledger) | **1350** | **118,385** |
 | Total | **1372** | **119,855** |
 
 `python3 audit/coverage.py --check` must print `PASS` before a batch is opened

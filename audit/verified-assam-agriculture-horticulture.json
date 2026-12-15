@@ -1,0 +1,93 @@
+{
+  "batch": 18,
+  "file": "data/content/gk/assam-agriculture-horticulture.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "method": "Three articles fetched (Assam Agricultural University, Ghost pepper, Jonbeel Mela) and searched for the founding date, the heat rating and the barter trade. The district-level crop claims rest on state agricultural reporting.",
+  "counts": {
+    "high_risk_answers": 35,
+    "confirmed_by_source": 4,
+    "definitional_or_general": 24,
+    "no_source_found": 7,
+    "corrected": 1,
+    "note": "One question named a scheme that does not exist. The rest of the answers were correct; seven district-level claims could not be checked against the sources fetched and are flagged below."
+  },
+  "corrected": [
+    {
+      "q": 34,
+      "question": "Which government scheme provides free fertilisers and seeds to small farmers of Assam?",
+      "was": "Pradhan Mantri Krishi Samman and CM Samagra Gramya Unnayan Yojana (index 2)",
+      "now": "Roughly how hot is the Bhut Jolokia on the Scoville scale? -> More than one million Scoville Heat Units (index 0)",
+      "why": "There is no scheme called Pradhan Mantri Krishi Samman. The nearest real scheme, PM-KISAN, pays income support and does not supply fertiliser or seed, so the question had no true answer. Replaced with the heat rating, which the source states.",
+      "source": "https://en.wikipedia.org/wiki/Ghost_pepper"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 24,
+      "answer": "AAU, Jorhat, 1969",
+      "note": "'established on 1 April 1969 in Jorhat'",
+      "source": "https://en.wikipedia.org/wiki/Assam_Agricultural_University"
+    },
+    {
+      "q": 16,
+      "answer": "Bhut Jolokia, very hot",
+      "note": "'rated at more than one million Scoville Heat Units'",
+      "source": "https://en.wikipedia.org/wiki/Ghost_pepper"
+    },
+    {
+      "q": 34,
+      "answer": "More than one million SHU",
+      "note": "'far surpasses the amount of a habanero'",
+      "source": "https://en.wikipedia.org/wiki/Ghost_pepper"
+    },
+    {
+      "q": 26,
+      "answer": "Jonbeel Mela, barter",
+      "note": "Tiwa, Karbi, Khasi and Jayantia hill people barter with plains farmers",
+      "source": "https://en.wikipedia.org/wiki/Jonbeel_Mela"
+    }
+  ],
+  "no_source_found": [
+    {
+      "q": 8,
+      "answer": "Dhubri as the leading jute district",
+      "why": "no district-level jute figures in the sources fetched"
+    },
+    {
+      "q": 10,
+      "answer": "Dibrugarh as the Rice Bowl of Assam",
+      "why": "the nickname is not in the sources fetched and is also applied to Nagaon in some reporting"
+    },
+    {
+      "q": 18,
+      "answer": "Bhut Jolokia GI tag 2008",
+      "why": "the Ghost pepper extract does not give the GI year"
+    },
+    {
+      "q": 28,
+      "answer": "About 70% of net sown area",
+      "why": "no figure in the sources fetched"
+    },
+    {
+      "q": 14,
+      "answer": "Tinsukia oranges",
+      "why": "not covered by the sources fetched"
+    },
+    {
+      "q": 29,
+      "answer": "Dibrugarh and Nagaon leading rice districts",
+      "why": "not covered by the sources fetched"
+    },
+    {
+      "q": 15,
+      "answer": "Pineapple as Mitha Khol",
+      "why": "the local name is not in the sources fetched"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Assam_Agricultural_University",
+    "https://en.wikipedia.org/wiki/Ghost_pepper",
+    "https://en.wikipedia.org/wiki/Jonbeel_Mela"
+  ]
+}

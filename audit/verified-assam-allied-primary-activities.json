@@ -1,0 +1,143 @@
+{
+  "batch": 19,
+  "file": "data/content/gk/assam-allied-primary-activities.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "method": "Four articles fetched (Son Beel, Dipor Bil, Nameri National Park, Assam) and searched for the wetland sizes, the Ramsar designation and the tiger reserve order.",
+  "counts": {
+    "high_risk_answers": 35,
+    "confirmed_by_source": 6,
+    "definitional_or_general": 21,
+    "no_source_found": 8,
+    "corrected": 4,
+    "note": "Four answers were wrong or rested on a false premise: the largest beel, a river island forest at Manas, a garbled sanctuary question, and a second Ramsar site that could not be confirmed."
+  },
+  "corrected": [
+    {
+      "q": 1,
+      "question": "Which is the largest beel (wetland) of Assam?",
+      "was": "Deepor Beel (index 0)",
+      "now": "Which beel lies in the Sribhumi (Karimganj) district of southern Assam? -> Sone Beel (index 1)",
+      "why": "Son Beel is described as one of the largest lakes in southern Assam, so calling Deepor Beel the largest is not settled. The question now asks a location instead.",
+      "source": "https://en.wikipedia.org/wiki/Son_Beel"
+    },
+    {
+      "q": 5,
+      "question": "Which fish species, known as the 'river dolphin's companion' name, is culturally significant in Assam?",
+      "was": "Pabho/Putitor Mahseer (index 3)",
+      "now": "Which of these is a mammal, not a fish, that lives in the Brahmaputra? -> Gangetic river dolphin (index 0)",
+      "why": "No fish is called the river dolphin's companion, and the old answer mixed a fish with a dolphin. The new stem is answerable from the species itself.",
+      "source": "https://en.wikipedia.org/wiki/Assam"
+    },
+    {
+      "q": 12,
+      "question": "Which national park of Assam is home to the golden langur and is the largest river island forest?",
+      "was": "Manas National Park (index 1)",
+      "now": "Which national park of Assam is home to the golden langur and is a UNESCO World Heritage Site? -> Manas (index 1)",
+      "why": "Manas does hold the golden langur, but it is not a river island forest, so half the premise was false. The answer is unchanged.",
+      "source": "https://en.wikipedia.org/wiki/Assam"
+    },
+    {
+      "q": 13,
+      "question": "Which wildlife sanctuary of Assam is the largest and famous for elephants and was historically a royal hunting ground?",
+      "was": "Sonai-Rupai Wildlife Sanctuary (index 3)",
+      "now": "Which national park became the second Tiger Reserve of Assam, after Manas, in 2000? -> Nameri (index 2)",
+      "why": "The old stem mixed three unrelated claims. The source states Nameri 'was declared as the second Tiger Reserve in the year 2000'.",
+      "source": "https://en.wikipedia.org/wiki/Nameri_National_Park"
+    },
+    {
+      "q": 33,
+      "question": "Which wetland of Assam has been included in the Ramsar list besides Deepor Beel?",
+      "was": "Urpad Beel (index 3)",
+      "now": "About how large does the water spread of Deepor Beel become during the monsoon floods? -> About 40 km² (index 2)",
+      "why": "No source confirmed a second Assam Ramsar site. The question now uses the flood extent the source gives.",
+      "source": "https://en.wikipedia.org/wiki/Dipor_Bil"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 1,
+      "answer": "Sone Beel, southern Assam",
+      "note": "'one of the largest lakes in southern Assam'",
+      "source": "https://en.wikipedia.org/wiki/Son_Beel"
+    },
+    {
+      "q": 2,
+      "answer": "Deepor Beel, Ramsar",
+      "note": "'designated the lake as a Ramsar Site in November 2002'",
+      "source": "https://en.wikipedia.org/wiki/Dipor_Bil"
+    },
+    {
+      "q": 13,
+      "answer": "Nameri, second Tiger Reserve",
+      "note": "'second Tiger Reserve in the year 2000 ... after Manas'",
+      "source": "https://en.wikipedia.org/wiki/Nameri_National_Park"
+    },
+    {
+      "q": 32,
+      "answer": "Manas first Tiger Reserve",
+      "note": "Nameri is called the second, 'after Manas Tiger Reserve'",
+      "source": "https://en.wikipedia.org/wiki/Nameri_National_Park"
+    },
+    {
+      "q": 29,
+      "answer": "White-winged wood duck",
+      "note": "'For the state bird, the white-winged wood duck, Assam is a globally important area'",
+      "source": "https://en.wikipedia.org/wiki/Assam"
+    },
+    {
+      "q": 33,
+      "answer": "About 40 km² in flood",
+      "note": "'extends up to 40.1 km2 during floods'",
+      "source": "https://en.wikipedia.org/wiki/Dipor_Bil"
+    }
+  ],
+  "no_source_found": [
+    {
+      "q": 8,
+      "answer": "35-36% forest area",
+      "why": "no figure in the sources fetched"
+    },
+    {
+      "q": 15,
+      "answer": "Assam Hill cattle as the state breed",
+      "why": "no breed registry entry found"
+    },
+    {
+      "q": 21,
+      "answer": "Assam local goat breed",
+      "why": "no breed registry entry found"
+    },
+    {
+      "q": 27,
+      "answer": "Pabho as the state fish",
+      "why": "the Assam extract names only the bird"
+    },
+    {
+      "q": 30,
+      "answer": "3-4% of GSDP from forestry",
+      "why": "no figure in the sources fetched"
+    },
+    {
+      "q": 14,
+      "answer": "Nagaon highest livestock",
+      "why": "not covered by the sources fetched"
+    },
+    {
+      "q": 17,
+      "answer": "Pig rearing in Karbi Anglong and Dima Hasao",
+      "why": "not covered by the sources fetched"
+    },
+    {
+      "q": 25,
+      "answer": "Chandubi Lake near the Meghalaya border",
+      "why": "no article fetched"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Son_Beel",
+    "https://en.wikipedia.org/wiki/Dipor_Bil",
+    "https://en.wikipedia.org/wiki/Nameri_National_Park",
+    "https://en.wikipedia.org/wiki/Assam"
+  ]
+}

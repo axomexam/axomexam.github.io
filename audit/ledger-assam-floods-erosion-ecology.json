@@ -1,0 +1,31 @@
+{
+  "batch": 21,
+  "file": "data/content/gk/assam-floods-erosion-ecology.json",
+  "questions": 35,
+  "shape": "split (q{en,as} / a{en,as} / options{en[],as[]})",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/assam-floods-erosion-ecology.json --check -> PASS (35/35 clean, 0 advisory)",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 0,
+    "fixed": 0,
+    "already_correct": 4,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "question_level_fixes": 0,
+    "explanation_rewrites": 31,
+    "total_corrections": 31,
+    "note": "No answer was wrong in this file. The defect was explanation quality: thirty-one of thirty-five explanations only restated the answer, and fifteen Assamese ones were under the length floor. All thirty-one were rewritten to explain the mechanism, so the embankment answer now says why the bed rises behind it and the Kaziranga answer says where the animals go. Three bare acronym options in Assamese were also expanded."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dipor_Bil"
+  ],
+  "factual_fixes": [],
+  "verification": {
+    "file": "audit/verified-assam-floods-erosion-ecology.json",
+    "high_risk": 35,
+    "confirmed_by_source": 2,
+    "corrected": 0
+  }
+}
