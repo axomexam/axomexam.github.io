@@ -1,0 +1,48 @@
+{
+  "batch": 41,
+  "file": "data/content/computer/networking-internet.json",
+  "questions": 92,
+  "shape": "multiple choice, four options, correct index",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/computer/networking-internet.json --check -> PASS (92/92 clean)",
+  "answer_positions": "python3 audit/answer_positions.py --rebalance -> PASS (A=23, B=23, C=23, D=23, longest run 1; was A=91)",
+  "summary": {
+    "scanned": 92,
+    "wrong_found": 1,
+    "fixed": 1,
+    "already_correct": 91,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "question_level_fixes": 1,
+    "explanation_rewrites": 17,
+    "total_corrections": 312,
+    "language_fixes": 294,
+    "rebalanced": 69,
+    "note": "One repair and no wrong answers. The English stem of Q84 read 'What is the full form of HTTPs port 443 used for?', which asks nothing; it now reads 'Which port does HTTPS use by default?', matching the Assamese stem that was already correct. The rest was shape: 294 options across 74 questions were English in the Assamese field, 17 explanations were too thin, and 91 of 92 answers sat at A with a run of 64. The answer key is now 23 per option."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/IPv4",
+    "https://en.wikipedia.org/wiki/IPv6",
+    "https://en.wikipedia.org/wiki/HTTPS",
+    "https://en.wikipedia.org/wiki/Unified_Payments_Interface",
+    "https://en.wikipedia.org/wiki/Wi-Fi",
+    "https://en.wikipedia.org/wiki/Tim_Berners-Lee"
+  ],
+  "factual_fixes": [],
+  "question_fixes": [
+    {
+      "q": 84,
+      "was": "What is the full form of HTTPs port 443 used for?",
+      "now": "Which port does HTTPS use by default?"
+    }
+  ],
+  "language_fixes": 294,
+  "rebalanced": 69,
+  "verification": {
+    "file": "audit/verified-networking-internet.json",
+    "high_risk": 92,
+    "confirmed_by_source": 14,
+    "corrected": 1
+  }
+}

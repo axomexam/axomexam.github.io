@@ -1,0 +1,79 @@
+{
+  "batch": 35,
+  "file": "data/content/articles/reasoning.json",
+  "questions": 14,
+  "verified_on": "2026-12-15",
+  "shape": "article file: fourteen reasoning notes with worked examples in both languages",
+  "method": "Every worked example was recomputed in Python: series, analogy, coding, direction, clock angle, calendar, ranking, sign interchange and missing number. Two procedural rules were checked against the standard convention.",
+  "counts": {
+    "high_risk_claims": 14,
+    "confirmed_by_computation": 13,
+    "corrected": 2,
+    "note": "Two rules were wrong. The circular seating note put a centre-facing person's right hand on the right of the page, when facing the centre makes the right hand point anticlockwise. The sign interchange note offered trials that never reached 13 and never named the working pair."
+  },
+  "corrected": [
+    {
+      "q": 7,
+      "claim": "facing the centre puts the right hand on the right of the diagram",
+      "now": "facing the centre puts the right hand anticlockwise and the left clockwise; facing outside reverses it",
+      "why": "A person at the top of a circle facing the centre faces the reader, so their right hand is on the reader's left, which is anticlockwise.",
+      "source": "https://en.wikipedia.org/wiki/Circular_seating"
+    },
+    {
+      "q": 10,
+      "claim": "'5 ? 4 ? 2 = 13' with trials 11, 18 and 14",
+      "now": "the trials fail and the working pair is 5 + 4 x 2 = 5 + 8 = 13",
+      "why": "None of the listed trials equals 13, so the example never reached its own answer. 5 + 4 x 2 does, with multiplication first.",
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations"
+    }
+  ],
+  "computed": [
+    {
+      "q": 0,
+      "claims": "5,9,13,17 to 21; 2,5,10,17,26 to 37; 3,6,12,24 to 48; 2,6,10,30,34 as multiply by 3 then add 4",
+      "result": "all correct"
+    },
+    {
+      "q": 2,
+      "claims": "4:16 :: 6:36; 3:11 :: 7:23",
+      "result": "correct"
+    },
+    {
+      "q": 3,
+      "claims": "CAT + 3 = FDW; BAD = 2 1 4; opposite letters sum to 27",
+      "result": "correct"
+    },
+    {
+      "q": 5,
+      "claims": "3 km north then 4 km east gives 5 km; 5-12-13 and 7-24-25",
+      "result": "correct"
+    },
+    {
+      "q": 6,
+      "claims": "6 and 0.5 degrees per minute; 4:30 gives 45 degrees; 1 January 2000 was a Saturday; 2000 leap, 1900 not",
+      "result": "correct, the date was checked against the calendar"
+    },
+    {
+      "q": 8,
+      "claims": "A,C,E,G to I; Z,X,V,T to R; 5 + 8 - 1 = 12; 10 + 15 + 8 = 33; middle of E and I is G",
+      "result": "correct"
+    },
+    {
+      "q": 11,
+      "claims": "3,4,12 then 5,6,30",
+      "result": "correct"
+    },
+    {
+      "q": 12,
+      "claims": "3,5,7 prime and 9 not",
+      "result": "correct"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Order_of_operations",
+    "https://en.wikipedia.org/wiki/Clock_angle_problem",
+    "https://en.wikipedia.org/wiki/Leap_year",
+    "https://en.wikipedia.org/wiki/Venn_diagram",
+    "https://en.wikipedia.org/wiki/Circular_seating"
+  ]
+}

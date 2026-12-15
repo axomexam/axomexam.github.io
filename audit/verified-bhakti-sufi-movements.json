@@ -1,0 +1,127 @@
+{
+  "batch": 44,
+  "file": "data/content/gk/bhakti-sufi-movements.json",
+  "questions": 50,
+  "verified_on": "2026-12-15",
+  "shape": "multiple-choice bank with letter keys: options stored as {en:[],as:[]}, correct stored as a/b/c/d",
+  "method": "All 50 questions were read with their answer and the saints, orders and titles were checked against their articles. Five factual defects were found and repaired, plus two broken questions.",
+  "counts": {
+    "high_risk_claims": 50,
+    "confirmed_by_source": 14,
+    "definitional_or_general": 36,
+    "corrected": 7,
+    "note": "This is the first file in the run with real factual defects: three unverifiable titles, a wrong founder, and two questions that could not be answered as written."
+  },
+  "corrected": [
+    {
+      "q": 29,
+      "claim": "the file asked which saint was 'Sultan-ul-Tariqat' and keyed Bahauddin Zakariya",
+      "now": "the file asks which saint was given the title 'Shaikh-ul-Islam' by Sultan Iltutmish, still Zakariya",
+      "why": "The Bahauddin Zakariya article records that Iltutmish awarded him the title Shaikh-ul-Islam, and it contains no mention of Sultan-ul-Tariqat.",
+      "source": "https://en.wikipedia.org/wiki/Bahauddin_Zakariya"
+    },
+    {
+      "q": 31,
+      "claim": "the file asked which saint was 'Malik-ul-Ulama' and keyed Zakariya",
+      "now": "the file asks which saint was 'Mahbub-e-Ilahi' and keys Nizamuddin Auliya",
+      "why": "Malik-ul-Ulama is not recorded for Zakariya, while Mahbub-e-Ilahi is documented for Nizamuddin Auliya.",
+      "source": "https://en.wikipedia.org/wiki/Nizamuddin_Auliya"
+    },
+    {
+      "q": 39,
+      "claim": "the keyed option read 'Tulsi Sahib, though the movement became famous under Shiv Dayal Singh'",
+      "now": "the option reads 'Shiv Dayal Singh, who founded the movement in Agra in 1861'",
+      "why": "The Radha Soami article states the tradition was founded by Shiv Dayal Singh in January 1861 in Agra, and that he accompanied Tulsi Sahib but did not take initiation from him. The old key named the wrong founder.",
+      "source": "https://en.wikipedia.org/wiki/Radha_Soami"
+    },
+    {
+      "q": 28,
+      "claim": "the stem said Zakariya founded the Suhrawardi order",
+      "now": "the stem says he established it in India",
+      "why": "The order was founded in Baghdad and Zakariya established it in South Asia, which is what the article records.",
+      "source": "https://en.wikipedia.org/wiki/Bahauddin_Zakariya"
+    },
+    {
+      "q": 32,
+      "claim": "the stem asked 'Who composed the Hamzanama' and the keyed answer described a collection rather than a person",
+      "now": "the stem asks 'What is the Hamzanama'",
+      "why": "The Hamzanama is a Persian epic cycle, not a work with a single known author, so the question could not be answered as written.",
+      "source": "https://en.wikipedia.org/wiki/Hamzanama"
+    },
+    {
+      "q": 37,
+      "claim": "the stem called the Chishti music ceremony 'Samma'",
+      "now": "the stem calls it 'Sama'",
+      "why": "The practice is Sama, and the explanation already used that spelling.",
+      "source": "https://en.wikipedia.org/wiki/Sama_(Sufism)"
+    },
+    {
+      "q": 47,
+      "claim": "the stem asked which saint is linked to the 'Dasamukha' doctrine, which does not exist, and the keyed answer admitted it",
+      "now": "the stem asks which scripture is attributed to Guru Gobind Singh and is separate from the Guru Granth Sahib, keyed to the Dasam Granth",
+      "why": "There is no Dasamukha doctrine. The Dasam Granth article records the scripture as a collection attributed to Guru Gobind Singh and differentiated from the Guru Granth Sahib.",
+      "source": "https://en.wikipedia.org/wiki/Dasam_Granth"
+    }
+  ],
+  "defects_found": [
+    {
+      "kind": "FACT",
+      "questions": 3,
+      "detail": "Two unverifiable titles and one wrong founder.",
+      "fix": "Replaced with documented titles and the documented founder, all sourced."
+    },
+    {
+      "kind": "QUESTION",
+      "questions": 2,
+      "detail": "Q32 asked who composed a work with no single author; Q47 asked about a doctrine that does not exist.",
+      "fix": "Both stems rewritten so the keyed answer is a real answer."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 14,
+      "detail": "Ten English and eight Assamese explanations restated the answer or were under the threshold.",
+      "fix": "Rewritten in both languages with the supporting detail, for example the Qadiriya note now says the order reached India in the medieval period and the Mirabai note quotes a bhajan."
+    }
+  ],
+  "integrity": "50 questions, 4 options each, letter keys, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 24,
+      "claim": "Muin-ud-din Chishti founded the Chishti order in India and is at Ajmer",
+      "source": "https://en.wikipedia.org/wiki/Moinuddin_Chishti"
+    },
+    {
+      "q": 29,
+      "claim": "Iltutmish gave Zakariya the title Shaikh-ul-Islam",
+      "source": "https://en.wikipedia.org/wiki/Bahauddin_Zakariya"
+    },
+    {
+      "q": 31,
+      "claim": "Nizamuddin Auliya is called Mahbub-e-Ilahi",
+      "source": "https://en.wikipedia.org/wiki/Nizamuddin_Auliya"
+    },
+    {
+      "q": 39,
+      "claim": "Shiv Dayal Singh founded Radhasoami in 1861",
+      "source": "https://en.wikipedia.org/wiki/Radha_Soami"
+    },
+    {
+      "q": 47,
+      "claim": "the Dasam Granth is attributed to Guru Gobind Singh",
+      "source": "https://en.wikipedia.org/wiki/Dasam_Granth"
+    },
+    {
+      "q": 37,
+      "claim": "Sama is the Chishti music ceremony",
+      "source": "https://en.wikipedia.org/wiki/Sama_(Sufism)"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Bahauddin_Zakariya",
+    "https://en.wikipedia.org/wiki/Radha_Soami",
+    "https://en.wikipedia.org/wiki/Nizamuddin_Auliya",
+    "https://en.wikipedia.org/wiki/Dasam_Granth",
+    "https://en.wikipedia.org/wiki/Hamzanama",
+    "https://en.wikipedia.org/wiki/Sama_(Sufism)"
+  ]
+}

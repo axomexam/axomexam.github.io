@@ -1,0 +1,92 @@
+{
+  "batch": 34,
+  "file": "data/content/articles/math.json",
+  "questions": 14,
+  "verified_on": "2026-12-15",
+  "shape": "article file: fourteen formula notes, each with a worked example in both languages",
+  "method": "Every formula was checked by recomputing it, and every worked example was evaluated in Python. Formula tokens (squares, cubes, roots, pi terms) were compared between the English and Assamese bodies so a mistranslated formula would show up.",
+  "counts": {
+    "high_risk_claims": 14,
+    "confirmed_by_computation": 14,
+    "corrected": 0,
+    "note": "No error was found. All sixteen worked examples evaluate correctly, all formulas match the standard forms, and the English and Assamese bodies carry the same numbers and the same formula tokens."
+  },
+  "computed": [
+    {
+      "q": 0,
+      "claims": "1/4=25%, 1/3=33.33%, 1/8=12.5%, 20% of 50 = 10, p% up then p% down = p squared over 100",
+      "result": "all correct"
+    },
+    {
+      "q": 1,
+      "claims": "54 km/h = 15 m/s, average speed 2xy/(x+y)",
+      "result": "correct"
+    },
+    {
+      "q": 2,
+      "claims": "SI 2000 at 5% for 3 years = 300, CI 1000 at 10% for 2 years = 210, CI-SI for two years = P(R/100)^2",
+      "result": "correct, the difference is 10 either way"
+    },
+    {
+      "q": 3,
+      "claims": "400 to 500 is 25%, 250 at 20% is 300, successive 10% and 20% = 28%",
+      "result": "correct"
+    },
+    {
+      "q": 4,
+      "claims": "2:3:5 of 100 gives 20, 30, 50; 4:6 = x:9 gives x=6",
+      "result": "correct"
+    },
+    {
+      "q": 5,
+      "claims": "average of 10, 20, 30 is 20; weighted (3x80 + 2x50)/5 = 68",
+      "result": "correct"
+    },
+    {
+      "q": 6,
+      "claims": "12345 divisible by 3 not by 9; all divisibility rules",
+      "result": "correct, digit sum 15"
+    },
+    {
+      "q": 7,
+      "claims": "HCF 12,18 = 6, LCM = 36, HCF x LCM = product, HCF never exceeds the difference",
+      "result": "correct, the HCF divides the difference so it cannot be larger"
+    },
+    {
+      "q": 8,
+      "claims": "1/10 + 1/15 = 1/6 so 6 days; B alone = xz/(x-z)",
+      "result": "correct"
+    },
+    {
+      "q": 9,
+      "claims": "all mensuration formulas and the 1 hectare and 1 square metre conversions",
+      "result": "correct"
+    },
+    {
+      "q": 10,
+      "claims": "all seven identities, quadratic formula and discriminant cases",
+      "result": "correct"
+    },
+    {
+      "q": 11,
+      "claims": "standard sine, cosine and tangent values; height = distance x tan theta",
+      "result": "correct"
+    },
+    {
+      "q": 12,
+      "claims": "12 + 6/3 - 2x2 = 10; bracket order round, curly, square",
+      "result": "correct, the order of operations article gives O as Order, exponent or root"
+    },
+    {
+      "q": 13,
+      "claims": "90 degrees of 1000 is 250; percentage increase formula",
+      "result": "correct"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Order_of_operations",
+    "https://en.wikipedia.org/wiki/Compound_interest",
+    "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "https://en.wikipedia.org/wiki/Trigonometric_functions"
+  ]
+}

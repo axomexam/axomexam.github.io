@@ -1,0 +1,39 @@
+{
+  "batch": 37,
+  "file": "data/content/computer/cyber-security.json",
+  "questions": 75,
+  "shape": "multiple choice, four options, correct index",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/computer/cyber-security.json --check -> PASS (72 clean, 0 failing, 3 advisory reviewed)",
+  "answer_positions": "python3 audit/answer_positions.py --rebalance -> PASS (A=19, B=19, C=18, D=19, longest run 1; was A=74)",
+  "summary": {
+    "scanned": 75,
+    "wrong_found": 0,
+    "fixed": 0,
+    "already_correct": 75,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "question_level_fixes": 0,
+    "explanation_rewrites": 0,
+    "total_corrections": 119,
+    "language_fixes": 116,
+    "digit_fixes": 3,
+    "rebalanced": 55,
+    "note": "No factual error. The work was bilingual and structural. Thirty-four questions had English technical terms sitting in the Assamese option field untouched - Antivirus, Malware, Phishing, Trojan and the rest - so 116 options were transliterated into Assamese script with the English term kept in brackets. Three of those carried years in Assamese digits, which this repository does not allow, so they went back to ASCII. The answer key was also badly skewed: 74 of 75 answers sat at A with a run of 54, so the file was rebalanced to A=19, B=19, C=18, D=19. Rebalancing permutes options only, and the integrity check confirms the option sets, the answer text, the questions and the explanations are all unchanged."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Indian_Computer_Emergency_Response_Team",
+    "https://en.wikipedia.org/wiki/Information_Technology_Act,_2000",
+    "https://en.wikipedia.org/wiki/Digital_Personal_Data_Protection_Act,_2023"
+  ],
+  "factual_fixes": [],
+  "language_fixes": 116,
+  "rebalanced": 55,
+  "verification": {
+    "file": "audit/verified-cyber-security.json",
+    "high_risk": 75,
+    "confirmed_by_source": 9,
+    "corrected": 0
+  }
+}

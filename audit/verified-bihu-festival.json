@@ -1,0 +1,66 @@
+{
+  "batch": 46,
+  "file": "data/content/gk/bihu-festival.json",
+  "questions": 4,
+  "verified_on": "2026-12-15",
+  "shape": "small multiple-choice bank in the question_en/answer_en shape: 4 questions on the Bihu festival",
+  "method": "All 4 questions were read with their answer and checked against the Bihu, Bohag Bihu and Magh Bihu articles.",
+  "counts": {
+    "high_risk_claims": 4,
+    "confirmed_by_source": 4,
+    "definitional_or_general": 0,
+    "corrected": 1,
+    "note": "Only one factual defect, in the Kati Bihu question, plus three answer fields that carried an alias the options do not have."
+  },
+  "corrected": [
+    {
+      "q": 3,
+      "claim": "the stem said Kati Bihu is observed at the time of transplantation of paddy",
+      "now": "the stem says it is observed when the paddy is growing and the granaries are almost empty",
+      "why": "The Bihu article describes Kati Bihu as falling when 'the paddy in the fields are in the growing stage and the granaries of the farmers are almost empty'. Transplanting is over by mid-October.",
+      "source": "https://en.wikipedia.org/wiki/Bihu"
+    }
+  ],
+  "defects_found": [
+    {
+      "kind": "FACT",
+      "questions": 1,
+      "detail": "Kati Bihu was tied to transplantation instead of the growing stage.",
+      "fix": "Stem and both explanations corrected."
+    },
+    {
+      "kind": "STRUCT",
+      "questions": 3,
+      "detail": "answer_en and answer_as carried an alias the option does not have, for example 'Bohag Bihu (Rongali Bihu)' against the option 'Bohag Bihu (Rongali)'.",
+      "fix": "Answer fields now repeat the keyed option exactly."
+    }
+  ],
+  "integrity": "4 questions, 4 options each, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 0,
+      "claim": "Assam has three Bihus, Rongali in April, Kongali in October or November and Bhogali in January",
+      "source": "https://en.wikipedia.org/wiki/Bihu"
+    },
+    {
+      "q": 1,
+      "claim": "Rongali or Bohag Bihu celebrates the onset of the Assamese New Year around 14 to 15 April",
+      "source": "https://en.wikipedia.org/wiki/Bihu"
+    },
+    {
+      "q": 2,
+      "claim": "Uruka is the night before Magh Bihu, with Meji and community feasts",
+      "source": "https://en.wikipedia.org/wiki/Magh_Bihu"
+    },
+    {
+      "q": 3,
+      "claim": "Kati Bihu is the sombre Kongali Bihu of short supplies",
+      "source": "https://en.wikipedia.org/wiki/Bihu"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Bihu",
+    "https://en.wikipedia.org/wiki/Bohag_Bihu",
+    "https://en.wikipedia.org/wiki/Magh_Bihu"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "batch": 52,
+  "file": "data/content/gk/bop-forex-reserves-india.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "shape": "letter key shape: q{en,as}, options{en:[],as:[]}, correct a/b/c/d, a{en,as}, explanation{en,as}",
+  "method": "All 35 questions were read with their answer and checked against the capital account convertibility and Reserve Bank of India articles, and against standard BoP definitions.",
+  "counts": {
+    "high_risk_claims": 35,
+    "confirmed_by_source": 9,
+    "definitional_or_general": 26,
+    "corrected": 2,
+    "note": "A clean file: two errors, both the same mistake, and both about which committee did what."
+  },
+  "corrected": [
+    {
+      "q": 11,
+      "claim": "the current account is fully convertible as per the Tarapore Committee",
+      "now": "the current account is fully convertible, without the Tarapore attribution",
+      "why": "The Tarapore Committee was appointed to draw a road map for capital account convertibility, not the current account. India accepted current account convertibility in 1994 under the IMF Article VIII obligations.",
+      "source": "https://en.wikipedia.org/wiki/Capital_account_convertibility"
+    },
+    {
+      "q": 16,
+      "claim": "current account convertibility was adopted in 1994 on the Tarapore Committee's recommendations",
+      "now": "the Tarapore Committee drew the road map for capital account convertibility",
+      "why": "The RBI article describes the committee's mandate as a road map to capital account convertibility, with a three year time frame.",
+      "source": "https://en.wikipedia.org/wiki/Reserve_Bank_of_India"
+    }
+  ],
+  "defects_found": [
+    {
+      "kind": "FACT",
+      "questions": 2,
+      "detail": "The Tarapore Committee was credited with current account convertibility, which it never covered.",
+      "fix": "Q11 no longer attributes it to the committee; Q16 now asks what the committee was actually for."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 35,
+      "detail": "Four English and six Assamese explanations restated the answer, five English and three Assamese were under the threshold.",
+      "fix": "All 35 rewritten in both languages."
+    }
+  ],
+  "integrity": "35 questions, 4 options each, letter keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 5,
+      "claim": "reserves are held as FCA, gold, SDRs and the reserve tranche position",
+      "source": "https://en.wikipedia.org/wiki/Reserve_Bank_of_India"
+    },
+    {
+      "q": 12,
+      "claim": "FEMA replaced FERA",
+      "source": "https://en.wikipedia.org/wiki/Reserve_Bank_of_India"
+    },
+    {
+      "q": 19,
+      "claim": "SDRs are an IMF reserve asset",
+      "source": "https://en.wikipedia.org/wiki/Reserve_Bank_of_India"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Capital_account_convertibility",
+    "https://en.wikipedia.org/wiki/Reserve_Bank_of_India"
+  ]
+}

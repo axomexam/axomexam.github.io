@@ -1,0 +1,65 @@
+{
+  "batch": 45,
+  "file": "data/content/gk/bhauma-asura-dynasty.json",
+  "questions": 20,
+  "shape": "multiple choice, four options, integer key",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/bhauma-asura-dynasty.json --check -> PASS (20/20 clean)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS (A=5, B=5, C=4, D=6, longest run 1)",
+  "summary": {
+    "scanned": 20,
+    "wrong_found": 5,
+    "fixed": 5,
+    "already_correct": 15,
+    "removed": 0,
+    "factual_wrong": 4,
+    "structural_fixes": 3,
+    "question_level_fixes": 5,
+    "explanation_rewrites": 20,
+    "total_corrections": 32,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Assam history is where the wrong facts are. Four stems made claims no source supports: a fourteen generation count, a Bhauma land grant described in the Kalika Purana, Vajradatta as the last king when the article names Suparna, and Bhagadatta as Duryodhana's friend when the epic makes him Indra's friend and Duryodhana's war ally. The Vajradatta question also placed his fight in the Kurukshetra war, while the source puts it in the ashvamedha. Three answer fields carried an alias the option did not have. All 20 explanations were rewritten in both languages."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bhauma_dynasty",
+    "https://en.wikipedia.org/wiki/Bhagadatta",
+    "https://en.wikipedia.org/wiki/Kalika_Purana",
+    "https://en.wikipedia.org/wiki/Kamarupa"
+  ],
+  "factual_fixes": [
+    {
+      "q": 7,
+      "was": "Bhagadatta was a friend of Duryodhana",
+      "now": "he fought as Duryodhana's ally; his friendship was with Indra"
+    },
+    {
+      "q": 9,
+      "was": "Vajradatta fought in the Mahabharata war",
+      "now": "he fought Arjuna during the ashvamedha"
+    },
+    {
+      "q": 10,
+      "was": "the dynasty ruled fourteen generations",
+      "now": "Naraka came from Videha"
+    },
+    {
+      "q": 11,
+      "was": "Vajradatta was the last king",
+      "now": "Suparna was the last ruler"
+    },
+    {
+      "q": 15,
+      "was": "Bhauma land grants are described in the Kalika Purana",
+      "now": "the Kalika Purana carries the Naraka legend and the Kamarupa landmarks"
+    }
+  ],
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "verification": {
+    "file": "audit/verified-bhauma-asura-dynasty.json",
+    "high_risk": 20,
+    "confirmed_by_source": 11,
+    "corrected": 5
+  }
+}

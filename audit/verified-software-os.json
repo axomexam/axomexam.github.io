@@ -1,0 +1,86 @@
+{
+  "batch": 42,
+  "file": "data/content/computer/software-os.json",
+  "questions": 70,
+  "verified_on": "2026-12-15",
+  "shape": "multiple-choice bank: system and application software, operating systems, Windows utilities, MS-DOS commands, licensing",
+  "method": "All 70 questions were read with their answer. The licensing terms were checked against their articles, which is where the one repair came from.",
+  "counts": {
+    "high_risk_claims": 70,
+    "confirmed_by_source": 10,
+    "definitional_or_general": 60,
+    "corrected": 1,
+    "note": "One answer statement contradicted its own answer key, and one question was ambiguous about freeware against shareware. No wrong answer key."
+  },
+  "corrected": [
+    {
+      "q": 33,
+      "claim": "the answer statement said 'Shareware is free to try, usually for a limited time' while the key said Freeware, and the stem said 'free to use but with limited features', which fits shareware just as well",
+      "now": "the stem asks for software that is free of cost but whose source code is not shared, the answer statement describes freeware, and the explanation contrasts freeware with open source",
+      "why": "The Freeware article defines freeware as software distributed at no monetary cost, while the Shareware article defines shareware as software with limited functionality until payment. The old stem could honestly be answered either way, so it was made specific rather than flipping the key.",
+      "source": "https://en.wikipedia.org/wiki/Freeware"
+    }
+  ],
+  "defects_found": [
+    {
+      "kind": "LANG",
+      "questions": 55,
+      "options": 220,
+      "detail": "OS names, version names, utility names, MS-DOS commands and application names sat in the Assamese option field in English: Windows 10, Ubuntu, DIR, Task Manager, Dynamic Link Libraries.",
+      "fix": "Transliterated with the English kept in brackets, for example উইণ্ড'জ 10 (Windows 10), ডিৰ (DIR), টাস্ক মেনেজাৰ (Task Manager)."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 9,
+      "detail": "Six English and seven Assamese explanations were too thin or restated the answer.",
+      "fix": "Extended in both languages, for example the DIR note now mentions the /P switch, the F5 note mentions the browser reload, and the multitasking note explains the rapid CPU switching."
+    },
+    {
+      "kind": "A",
+      "questions": 1,
+      "detail": "The answer statement of Q33 described shareware while the key said freeware.",
+      "fix": "The stem, the answer statement and the explanation were rewritten so all three say freeware and the contrast is drawn with open source."
+    },
+    {
+      "kind": "R16",
+      "questions": 52,
+      "detail": "All 70 answers sat at index A, a run of 70.",
+      "fix": "Rebalanced to A=18, B=17, C=17, D=18 with the longest run at 1."
+    }
+  ],
+  "integrity_after_rebalance": "Option sets unchanged, answer text unchanged, question text and explanations unchanged apart from the Q33 repair, 70 questions, nothing removed.",
+  "confirmed": [
+    {
+      "q": 8,
+      "claim": "the kernel is the core of the operating system",
+      "source": "https://en.wikipedia.org/wiki/Kernel_(operating_system)"
+    },
+    {
+      "q": 33,
+      "claim": "freeware is free of cost but its source is not shared",
+      "source": "https://en.wikipedia.org/wiki/Freeware"
+    },
+    {
+      "q": 34,
+      "claim": "shareware is a free trial that later needs payment",
+      "source": "https://en.wikipedia.org/wiki/Shareware"
+    },
+    {
+      "q": 3,
+      "claim": "Ubuntu is a desktop and server OS, not a mobile OS",
+      "source": "https://en.wikipedia.org/wiki/Ubuntu"
+    },
+    {
+      "q": 17,
+      "claim": "Android is developed by Google",
+      "source": "https://en.wikipedia.org/wiki/Android_(operating_system)"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Freeware",
+    "https://en.wikipedia.org/wiki/Shareware",
+    "https://en.wikipedia.org/wiki/Kernel_(operating_system)",
+    "https://en.wikipedia.org/wiki/Ubuntu",
+    "https://en.wikipedia.org/wiki/Android_(operating_system)"
+  ]
+}

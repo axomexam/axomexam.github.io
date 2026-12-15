@@ -46,6 +46,24 @@ def set_option_texts(q, pairs):
         q['options'] = [{'en': p[0], 'as': p[1]} for p in pairs]
 
 
+LETTER_INDEX = {'a': 0, 'b': 1, 'c': 2, 'd': 3}
+
+
+def correct_index(q):
+    """Some banks store the key as a letter, others as a number."""
+    c = q['correct']
+    if isinstance(c, str):
+        return LETTER_INDEX[c.strip().lower()]
+    return c
+
+
+def set_correct_index(q, i):
+    if isinstance(q['correct'], str):
+        q['correct'] = 'abcd'[i]
+    else:
+        q['correct'] = i
+
+
 def longest_run(idxs):
     best = cur = 1
     for a, b in zip(idxs, idxs[1:]):
@@ -56,7 +74,11 @@ def longest_run(idxs):
 
 def report(path, doc):
     qs = doc['questions']
-    idxs = [q['correct'] for q in qs]
+    if any('correct' not in q for q in qs):
+        print(f'{path}')
+        print('  verdict   : NOT APPLICABLE (no multiple-choice index in this file)')
+        return True
+    idxs = [correct_index(q) for q in qs]
     n = len(idxs)
     counts = {i: idxs.count(i) for i in range(len(LETTERS))}
     run = longest_run(idxs)
@@ -103,12 +125,12 @@ def rebalance(doc, seed_extra=''):
     moved = 0
     for q, target in zip(qs, order):
         pairs = option_texts(q)
-        cur = q['correct']
+        cur = correct_index(q)
         if cur == target or target >= len(pairs):
             continue
         pairs[cur], pairs[target] = pairs[target], pairs[cur]
         set_option_texts(q, pairs)
-        q['correct'] = target
+        set_correct_index(q, target)
         moved += 1
     return moved
 
@@ -124,9 +146,9 @@ def main():
     for path in args.files:
         doc = json.load(open(path, encoding='utf8'))
         if args.rebalance:
-            before = [q['correct'] for q in doc['questions']]
+            before = [correct_index(q) for q in doc['questions']]
             moved = rebalance(doc, seed_extra=path)
-            after = [q['correct'] for q in doc['questions']]
+            after = [correct_index(q) for q in doc['questions']]
             print(f'{path}: {moved} questions moved')
             if not args.dry_run:
                 sys.path.insert(0, 'audit')

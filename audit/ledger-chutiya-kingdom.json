@@ -1,0 +1,119 @@
+{
+  "batch": 48,
+  "file": "data/content/gk/chutiya-kingdom.json",
+  "questions": 40,
+  "shape": "flat multiple choice, four options, integer key",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/chutiya-kingdom.json --check -> PASS (38 clean, 0 failing, 2 advisory)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS (A=13 32%, B=10 25%, C=8 20%, D=9 22%, longest run 4)",
+  "summary": {
+    "scanned": 40,
+    "wrong_found": 14,
+    "fixed": 14,
+    "already_correct": 26,
+    "removed": 0,
+    "factual_wrong": 9,
+    "structural_fixes": 40,
+    "question_level_fixes": 5,
+    "explanation_rewrites": 40,
+    "total_corrections": 54,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "The worst file so far. Five factual defects and a cluster of nine questions resting on names from manuscripts the sources call spurious. Nitipal is not in the Buranjis, which record that the king and his son were killed, and the last king attested by inscriptions is Dhirnarayan; the Kachari campaign was 1526, not 1536; Kechai-khati is a tribal deity or a form of Tara, not a war goddess; and the Bhima-Ghatotkacha descent claim does not appear in the sources at all. The file also had forty one-line explanations and forty Assamese answer fields that did not match their options."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Chutia_kingdom",
+    "https://en.wikipedia.org/wiki/Suhungmung",
+    "https://en.wikipedia.org/wiki/Sadiya"
+  ],
+  "factual_fixes": [
+    {
+      "q": 2,
+      "was": "last king Nitipal",
+      "now": "last king attested by inscriptions: Dhirnarayan"
+    },
+    {
+      "q": 19,
+      "was": "stem named Nitipal",
+      "now": "stem names no king; the Buranjis say the king and his son were killed"
+    },
+    {
+      "q": 20,
+      "was": "Nitipal ruled in 1523",
+      "now": "Dhirnarayan ruled in 1523"
+    },
+    {
+      "q": 31,
+      "was": "1536 Kachari conquest",
+      "now": "1526 Kachari conquest"
+    },
+    {
+      "q": 22,
+      "was": "Kechai-khati was a war goddess",
+      "now": "a tribal deity, or a form of Tara"
+    },
+    {
+      "q": 6,
+      "was": "descent from Bhima",
+      "now": "a grouping of Bodo-Kachari cognate groups"
+    },
+    {
+      "q": 9,
+      "was": "descent through Ghatotkacha",
+      "now": "the origin accounts are legendary and disagree"
+    },
+    {
+      "q": 28,
+      "was": "descent claim from Bhima through Ghatotkacha",
+      "now": "the state stood around Sadiya before 1228"
+    },
+    {
+      "q": 11,
+      "was": "known for Sali wet-rice cultivation",
+      "now": "believed to have been settled cultivators"
+    }
+  ],
+  "question_fixes": [
+    {
+      "q": 5,
+      "now": "'According to the later Chutiya traditions' added, because Ratnadhwajpal and Ratnapur come from the late Vamsavali"
+    },
+    {
+      "q": 10,
+      "now": "'According to tradition' added for the same reason"
+    },
+    {
+      "q": 18,
+      "now": "'According to tradition' added"
+    },
+    {
+      "q": 24,
+      "now": "'According to tradition' added"
+    },
+    {
+      "q": 33,
+      "now": "'According to tradition' added"
+    },
+    {
+      "q": 34,
+      "now": "circular stem replaced with 'Which of these did the Ahoms accomplish in 1523?'"
+    },
+    {
+      "q": 38,
+      "now": "asks what the late manuscripts name, which is a true question about a text"
+    },
+    {
+      "q": 30,
+      "now": "association with the Chutiyas dropped; the Sali definition stands on its own"
+    }
+  ],
+  "tooling": "audit/audit_file.py gained support for the flat shape (options_en/options_as and explanation_en/explanation_as). Before the fix it reported EXPL.en_missing on all 40 questions even though the explanations were present.",
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "verification": {
+    "file": "audit/verified-chutiya-kingdom.json",
+    "high_risk": 40,
+    "confirmed_by_source": 12,
+    "corrected": 14
+  }
+}

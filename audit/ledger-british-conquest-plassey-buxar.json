@@ -1,0 +1,45 @@
+{
+  "batch": 57,
+  "file": "data/content/gk/british-conquest-plassey-buxar.json",
+  "questions": 70,
+  "shape": "letter key, options as {en, as} lists",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/british-conquest-plassey-buxar.json --check -> PASS (70/70 clean)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS (A=18 26%, B=18 26%, C=17 24%, D=17 24%, longest run 1)",
+  "summary": {
+    "scanned": 70,
+    "wrong_found": 1,
+    "fixed": 1,
+    "already_correct": 69,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 70,
+    "question_level_fixes": 0,
+    "explanation_rewrites": 70,
+    "total_corrections": 71,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "One error in seventy, which is the lowest factual rate of any history file so far: King Thibaw was credited with fighting all three Anglo-Burmese Wars when he ruled only in the third. The chronology held up throughout, Plassey 1757, Buxar 1764, Allahabad 1765, the Dual Government to 1772, the Carnatic treaties, the four Mysore wars, the Maratha treaties and the Sikh wars. The file does repeat itself, with eleven pairs asking the same fact twice, but the rules forbid removing questions, so the duplication is recorded rather than fixed."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Battle_of_Plassey",
+    "https://en.wikipedia.org/wiki/Battle_of_Buxar",
+    "https://en.wikipedia.org/wiki/Treaty_of_Allahabad",
+    "https://en.wikipedia.org/wiki/Anglo-Mysore_Wars"
+  ],
+  "factual_fixes": [
+    {
+      "q": 51,
+      "was": "one king fought all three Burmese wars",
+      "now": "Thibaw was deposed in the third"
+    }
+  ],
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "verification": {
+    "file": "audit/verified-british-conquest-plassey-buxar.json",
+    "high_risk": 70,
+    "confirmed_by_source": 24,
+    "corrected": 1
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "batch": 39,
+  "file": "data/content/computer/fundamentals-hardware.json",
+  "questions": 69,
+  "verified_on": "2026-12-15",
+  "shape": "multiple-choice bank: computer history, CPU and memory, input and output devices, storage and ports",
+  "method": "All 69 questions were read with their answer. The historical claims were checked against their articles and the storage and bit-unit claims were recomputed.",
+  "counts": {
+    "high_risk_claims": 69,
+    "confirmed_by_source": 10,
+    "confirmed_by_computation": 8,
+    "definitional_or_general": 51,
+    "corrected": 0,
+    "note": "No factual error. The defects were the same shape defects as the previous two computer files: every answer at index A, and 256 options left in English."
+  },
+  "defects_found": [
+    {
+      "kind": "LANG",
+      "questions": 64,
+      "options": 256,
+      "detail": "Device names, acronyms, historical names and number-system units sat in the Assamese option field in English: RAM, ROM, Plotter, Dot matrix printer, Charles Babbage, 1024 bytes.",
+      "fix": "Transliterated with the English kept in brackets, for example ৰেম (RAM), চাৰ্লছ বেবেজ (Charles Babbage), 1024 বাইট (bytes). The ordering options such as KB < MB < GB < TB were written in Assamese letters."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 6,
+      "detail": "Three English and four Assamese explanations were under the teaching threshold, and one named a competing option before naming the answer.",
+      "fix": "Rewritten so the answer phrase appears first and the mechanism is explained, for example the VGA note now opens with 'A VGA port carries the video signal...' and the CPU note explains the ALU, the control unit and the registers."
+    },
+    {
+      "kind": "R16",
+      "questions": 52,
+      "detail": "All 69 answers sat at index A, a run of 69.",
+      "fix": "Rebalanced to A=17, B=17, C=17, D=18 with the longest run at 1."
+    }
+  ],
+  "integrity_after_rebalance": "Option sets unchanged, answer text unchanged, question text and explanations unchanged, 69 questions, nothing removed.",
+  "computed": [
+    {
+      "claim": "1 KB = 1024 bytes and 1 MB = 1024 KB",
+      "result": "correct, each step is 2 to the power 10"
+    },
+    {
+      "claim": "one byte is 8 bits, a nibble is 4 bits",
+      "result": "correct"
+    },
+    {
+      "claim": "KB < MB < GB < TB",
+      "result": "correct order of increasing size"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "claim": "Charles Babbage is called the father of the computer",
+      "source": "https://en.wikipedia.org/wiki/Charles_Babbage"
+    },
+    {
+      "q": 1,
+      "claim": "ENIAC was the first programmable electronic general-purpose computer",
+      "source": "https://en.wikipedia.org/wiki/ENIAC"
+    },
+    {
+      "q": 20,
+      "claim": "an EPROM is erased with ultraviolet light",
+      "source": "https://en.wikipedia.org/wiki/EPROM"
+    },
+    {
+      "q": 48,
+      "claim": "Intel made the 4004, the first microprocessor",
+      "source": "https://en.wikipedia.org/wiki/Intel_4004"
+    },
+    {
+      "q": 66,
+      "claim": "CMOS holds the BIOS settings",
+      "source": "https://en.wikipedia.org/wiki/CMOS"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/ENIAC",
+    "https://en.wikipedia.org/wiki/Intel_4004",
+    "https://en.wikipedia.org/wiki/EPROM",
+    "https://en.wikipedia.org/wiki/CMOS",
+    "https://en.wikipedia.org/wiki/Charles_Babbage"
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "batch": 49,
+  "file": "data/content/gk/kachari-kingdom.json",
+  "questions": 40,
+  "verified_on": "2026-12-15",
+  "shape": "flat multiple-choice bank: question_en/as, options_en/as, correct index, explanation_en/as",
+  "method": "All 40 questions were read with their answer and checked against the Dimasa Kingdom and Maibang articles.",
+  "counts": {
+    "high_risk_claims": 40,
+    "confirmed_by_source": 14,
+    "definitional_or_general": 26,
+    "corrected": 12,
+    "note": "Five factual defects. The year 1536 turned out to be right, but for a different reason than the file gave, and the king it named was the wrong one."
+  },
+  "corrected": [
+    {
+      "q": 3,
+      "claim": "Suhungmung defeated the Kacharis and killed their king in 1536",
+      "now": "Suhungmung occupied Dimapur in 1536",
+      "why": "The year is right, but the 1536 event is the occupation of Dimapur after the killing of Detchung, not the defeat of a reigning king.",
+      "source": "https://en.wikipedia.org/wiki/Dimasa_Kingdom"
+    },
+    {
+      "q": 18,
+      "claim": "the Kachari king was killed during the 1536 attack",
+      "now": "Detchung, the Ahom-installed vassal, was captured and killed",
+      "why": "Khunkhara, the reigning king, fled with his son; the king who died was Detchung, whom the Ahoms had installed and who then rebelled.",
+      "source": "https://en.wikipedia.org/wiki/Dimasa_Kingdom"
+    },
+    {
+      "q": 19,
+      "claim": "Khunkhara was the king killed in 1536",
+      "now": "Detchung was the king killed before Dimapur fell",
+      "why": "Same passage: Khunkhara fled, Detchung was captured and killed.",
+      "source": "https://en.wikipedia.org/wiki/Dimasa_Kingdom"
+    },
+    {
+      "q": 33,
+      "claim": "the killed king was Khunkhara, also written Khu-dong-pung",
+      "now": "the killed king was Detchung, the Ahom-installed king who rebelled",
+      "why": "Same passage, and no source gives the variant Khu-dong-pung.",
+      "source": "https://en.wikipedia.org/wiki/Dimasa_Kingdom"
+    },
+    {
+      "q": 16,
+      "claim": "territory up to the Doyang river was annexed",
+      "now": "the boundary fixed after the war was the Dhansiri",
+      "why": "The article records the Dhansiri as the agreed boundary and places Dimapur on it. The Doyang is not mentioned.",
+      "source": "https://en.wikipedia.org/wiki/Dimasa_Kingdom"
+    },
+    {
+      "q": 34,
+      "claim": "the Doyang marked the annexed boundary",
+      "now": "the Dhansiri did",
+      "why": "Same passage.",
+      "source": "https://en.wikipedia.org/wiki/Dimasa_Kingdom"
+    },
+    {
+      "q": 14,
+      "claim": "the kings used the title Sengya Dharmadhwaj",
+      "now": "the kings took Hindu royal names such as Nirbhaya Narayana",
+      "why": "No source carries Sengya Dharmadhwaj; the documented case is Madanakumara taking the name Nirbhaya Narayana.",
+      "source": "https://en.wikipedia.org/wiki/Dimasa_Kingdom"
+    },
+    {
+      "q": 29,
+      "claim": "the kings used royal titles such as Sengya Dharmadhwaj",
+      "now": "Madanakumara took the name Nirbhaya Narayana and founded Maibang",
+      "why": "Same reason.",
+      "source": "https://en.wikipedia.org/wiki/Dimasa_Kingdom"
+    },
+    {
+      "q": 21,
+      "claim": "Krishnachandra ruled c. 1774-1813",
+      "now": "his reign ended in 1813",
+      "why": "The article gives 1790-1813, and other sources give 1774, so the question now keys on the end year, which they agree on.",
+      "source": "https://en.wikipedia.org/wiki/Dimasa_Kingdom"
+    },
+    {
+      "q": 31,
+      "claim": "the reign is given as c. 1774-1813",
+      "now": "the reign ended in 1813",
+      "why": "Same reason.",
+      "source": "https://en.wikipedia.org/wiki/Dimasa_Kingdom"
+    },
+    {
+      "q": 26,
+      "claim": "Hidimba was the wife of Bhima",
+      "now": "Hidimbi was the wife of Bhima, and Hidimba was her brother",
+      "why": "The article has Bhima marrying Hidimbi, the sister of the rakshasa Hidimba, and their son Ghatotkacha. The dynasty took its name from Hidimba.",
+      "source": "https://en.wikipedia.org/wiki/Dimasa_Kingdom"
+    },
+    {
+      "q": 5,
+      "claim": "the capital shifted to Maibang straight after the 1536 defeat",
+      "now": "Maibang was founded in 1559, after a 22-year interregnum",
+      "why": "The article records a 22-year interregnum after the fall of Dimapur, and Maibang founded by Madanakumara in 1559.",
+      "source": "https://en.wikipedia.org/wiki/Dimasa_Kingdom"
+    }
+  ],
+  "defects_found": [
+    {
+      "kind": "FACT",
+      "questions": 8,
+      "detail": "The wrong king was named as the one killed in 1536, the wrong river was given as the boundary, an unsourced royal title was used twice, and Bhima's wife was misnamed.",
+      "fix": "Each replaced with the sourced claim."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 40,
+      "detail": "Thirty-three English explanations restated the answer, twenty-seven were under the threshold, and twenty-two Assamese answer fields differed from the option text.",
+      "fix": "All 40 rewritten in both languages; answer fields now repeat the keyed option."
+    }
+  ],
+  "integrity": "40 questions, 4 options each, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 0,
+      "claim": "an 18th century Hindu origin named Hidimba was constructed for the dynasty",
+      "source": "https://en.wikipedia.org/wiki/Dimasa_Kingdom"
+    },
+    {
+      "q": 2,
+      "claim": "Dimapur lies in Nagaland",
+      "source": "https://en.wikipedia.org/wiki/Dimasa_Kingdom"
+    },
+    {
+      "q": 6,
+      "claim": "Maibang lies in the North Cachar hills, now Dima Hasao",
+      "source": "https://en.wikipedia.org/wiki/Maibang"
+    },
+    {
+      "q": 7,
+      "claim": "Khaspur was the last capital, near Silchar",
+      "source": "https://en.wikipedia.org/wiki/Dimasa_Kingdom"
+    },
+    {
+      "q": 10,
+      "claim": "Govinda Chandra Hasnu was the last independent king",
+      "source": "https://en.wikipedia.org/wiki/Dimasa_Kingdom"
+    },
+    {
+      "q": 11,
+      "claim": "the British annexed the plains in 1832 and the hills in 1834",
+      "source": "https://en.wikipedia.org/wiki/Dimasa_Kingdom"
+    },
+    {
+      "q": 17,
+      "claim": "Suhungmung was called Dihingia Raja",
+      "source": "https://en.wikipedia.org/wiki/Dimasa_Kingdom"
+    },
+    {
+      "q": 25,
+      "claim": "Govinda Chandra was restored after the treaty of Yandabo in 1826",
+      "source": "https://en.wikipedia.org/wiki/Dimasa_Kingdom"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Dimasa_Kingdom",
+    "https://en.wikipedia.org/wiki/Maibang"
+  ]
+}

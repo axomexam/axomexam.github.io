@@ -1,0 +1,63 @@
+{
+  "batch": 54,
+  "file": "data/content/gk/brahmaputra-barak-valley.json",
+  "questions": 26,
+  "shape": "letter key, options as {en, as} lists",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/brahmaputra-barak-valley.json --check -> PASS (26/26 clean)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS (A=7 27%, B=7 27%, C=6 23%, D=6 23%, longest run 1)",
+  "summary": {
+    "scanned": 26,
+    "wrong_found": 5,
+    "fixed": 5,
+    "already_correct": 21,
+    "removed": 0,
+    "factual_wrong": 5,
+    "structural_fixes": 26,
+    "question_level_fixes": 0,
+    "explanation_rewrites": 26,
+    "total_corrections": 31,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "The two banks of the Brahmaputra were swapped: the Manas was placed on the south bank and the north bank was said to have fewer tributaries, when the Subansiri, Manas and Sankosh are all Himalayan rivers entering from the north. The Dhansiri was listed as a north-bank river when the sources call it the Disang and place it on the south bank. The river was also said to enter India near Sadiya, which is 200 km downstream of the actual crossing at Gelling."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Brahmaputra_River",
+    "https://en.wikipedia.org/wiki/Barak_River"
+  ],
+  "factual_fixes": [
+    {
+      "q": 2,
+      "was": "enters India near Sadiya",
+      "now": "enters near Gelling"
+    },
+    {
+      "q": 4,
+      "was": "900 km of the total in Assam",
+      "now": "2,900 km total, Assam as the middle stretch"
+    },
+    {
+      "q": 12,
+      "was": "Manas joins from the south",
+      "now": "from the north"
+    },
+    {
+      "q": 15,
+      "was": "north bank has fewer tributaries",
+      "now": "north bank has the large Himalayan tributaries"
+    },
+    {
+      "q": 24,
+      "was": "Dhansiri listed as north bank",
+      "now": "Manas listed instead"
+    }
+  ],
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "verification": {
+    "file": "audit/verified-brahmaputra-barak-valley.json",
+    "high_risk": 26,
+    "confirmed_by_source": 12,
+    "corrected": 5
+  }
+}

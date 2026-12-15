@@ -1,0 +1,78 @@
+{
+  "batch": 44,
+  "file": "data/content/gk/bhakti-sufi-movements.json",
+  "questions": 50,
+  "shape": "multiple choice, four options, letter key a/b/c/d",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/bhakti-sufi-movements.json --check -> PASS (50/50 clean)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS (A=14, B=13, C=13, D=10, longest run 2)",
+  "summary": {
+    "scanned": 50,
+    "wrong_found": 7,
+    "fixed": 7,
+    "already_correct": 43,
+    "removed": 0,
+    "factual_wrong": 3,
+    "structural_fixes": 0,
+    "question_level_fixes": 2,
+    "explanation_rewrites": 14,
+    "total_corrections": 21,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "The first file in the run with real factual defects. Two titles were not in the sources at all: 'Sultan-ul-Tariqat' and 'Malik-ul-Ulama' for Bahauddin Zakariya, where the record shows Iltutmish gave him the title Shaikh-ul-Islam. The Radhasoami question keyed Tulsi Sahib as founder, but the movement was founded by Shiv Dayal Singh in Agra in 1861 and he never took initiation from Tulsi Sahib. Two questions could not be answered as written: one asked who composed the Hamzanama, which has no single author, and one asked about a 'Dasamukha' doctrine that does not exist. Both stems were rewritten. Fourteen explanations were rewritten in both languages."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bahauddin_Zakariya",
+    "https://en.wikipedia.org/wiki/Radha_Soami",
+    "https://en.wikipedia.org/wiki/Nizamuddin_Auliya",
+    "https://en.wikipedia.org/wiki/Dasam_Granth"
+  ],
+  "factual_fixes": [
+    {
+      "q": 29,
+      "was": "'Sultan-ul-Tariqat' keyed to Bahauddin Zakariya",
+      "now": "'Shaikh-ul-Islam' awarded by Iltutmish, still Zakariya"
+    },
+    {
+      "q": 31,
+      "was": "'Malik-ul-Ulama' keyed to Bahauddin Zakariya",
+      "now": "'Mahbub-e-Ilahi' keyed to Nizamuddin Auliya"
+    },
+    {
+      "q": 39,
+      "was": "Tulsi Sahib named as founder of Radhasoami",
+      "now": "Shiv Dayal Singh named as founder, Agra 1861"
+    }
+  ],
+  "question_fixes": [
+    {
+      "q": 28,
+      "was": "Which Sufi order was founded by Bahauddin Zakariya?",
+      "now": "Which Sufi order was established in India by Bahauddin Zakariya?"
+    },
+    {
+      "q": 32,
+      "was": "Who composed the 'Hamzanama'?",
+      "now": "What is the 'Hamzanama'?"
+    },
+    {
+      "q": 37,
+      "was": "What was the Samma ceremony in the Chishti order?",
+      "now": "What was the Sama ceremony in the Chishti order?"
+    },
+    {
+      "q": 47,
+      "was": "Which Bhakti saint is associated with the doctrine of 'Dasamukha'?",
+      "now": "Which scripture is attributed to Guru Gobind Singh and is separate from the Guru Granth Sahib?"
+    }
+  ],
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "tooling": "audit/answer_positions.py gained support for banks that store the key as a letter instead of an index; it was reporting 0/0/0/0 on this file before the fix.",
+  "verification": {
+    "file": "audit/verified-bhakti-sufi-movements.json",
+    "high_risk": 50,
+    "confirmed_by_source": 14,
+    "corrected": 7
+  }
+}

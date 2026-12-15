@@ -1,0 +1,56 @@
+{
+  "batch": 36,
+  "file": "data/content/articles/science.json",
+  "questions": 18,
+  "shape": "article, questions hold q/a/explanation only, no options and no correct index",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/articles/science.json --check -> PASS (18/18 clean, 0 advisory)",
+  "answer_positions": "python3 audit/answer_positions.py -> NOT APPLICABLE (no multiple-choice index in this file)",
+  "summary": {
+    "scanned": 18,
+    "wrong_found": 4,
+    "fixed": 4,
+    "already_correct": 14,
+    "removed": 0,
+    "factual_wrong": 4,
+    "structural_fixes": 0,
+    "question_level_fixes": 0,
+    "explanation_rewrites": 0,
+    "total_corrections": 4,
+    "note": "Four errors. The sound note called the quality of a sound 'timber', which is wood; the word is timbre, and the Assamese body already had it right. The matter note said about 92 elements occur naturally when the first 94 do. The metals note said silver does not tarnish, but silver darkens with hydrogen sulphide over time, so only gold carries that claim. The human body note called the skeletal system the 'skeleton system'. The other fourteen notes held up, including the units, the constants, the disease-pathogen pairs and the plant reproduction sequence."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Timbre",
+    "https://en.wikipedia.org/wiki/Chemical_element",
+    "https://en.wikipedia.org/wiki/Tarnish",
+    "https://en.wikipedia.org/wiki/Human_skeleton"
+  ],
+  "factual_fixes": [
+    {
+      "q": 3,
+      "was": "timber",
+      "now": "timbre"
+    },
+    {
+      "q": 6,
+      "was": "about 92 natural elements",
+      "now": "the first 94 occur naturally"
+    },
+    {
+      "q": 10,
+      "was": "gold and silver do not tarnish",
+      "now": "gold does not tarnish, silver darkens"
+    },
+    {
+      "q": 14,
+      "was": "skeleton system",
+      "now": "skeletal system"
+    }
+  ],
+  "verification": {
+    "file": "audit/verified-science.json",
+    "high_risk": 18,
+    "confirmed_by_source": 14,
+    "corrected": 4
+  }
+}

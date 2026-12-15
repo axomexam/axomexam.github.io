@@ -1,0 +1,70 @@
+{
+  "batch": 55,
+  "file": "data/content/gk/brahmaputra-river.json",
+  "questions": 50,
+  "verified_on": "2026-12-15",
+  "shape": "letter key shape: q{en,as}, options{en:[],as:[]}, correct a/b/c/d, a{en,as}, explanation{en,as}",
+  "method": "All 50 questions were read with their answer and checked against the Brahmaputra River article, and the physical and historical claims cross-checked against batch 54's findings.",
+  "counts": {
+    "high_risk_claims": 50,
+    "confirmed_by_source": 14,
+    "definitional_or_general": 36,
+    "corrected": 0,
+    "note": "No factual error found. The only defect was that every explanation restated its answer in one line."
+  },
+  "corrected": [],
+  "defects_found": [
+    {
+      "kind": "EXPL",
+      "questions": 50,
+      "detail": "Twenty-five English and twenty-two Assamese explanations were under the length threshold, twenty-three English and twenty-four Assamese merely restated the answer. Two questions also carried Bengali numerals inside Assamese text.",
+      "fix": "All 50 rewritten in both languages; numerals normalised to ASCII."
+    }
+  ],
+  "integrity": "50 questions, 4 options each, letter keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 2,
+      "claim": "tsangpo means purifier",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River"
+    },
+    {
+      "q": 6,
+      "claim": "the headstreams meet near Sadiya",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River"
+    },
+    {
+      "q": 10,
+      "claim": "about 2,900 km total, about 916 km in India",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River"
+    },
+    {
+      "q": 15,
+      "claim": "Saraighat was the first combined road and rail bridge",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River"
+    },
+    {
+      "q": 24,
+      "claim": "the north bank tributaries are Himalayan",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River"
+    },
+    {
+      "q": 30,
+      "claim": "NW-2 is the 891 km Sadiya-Dhubri stretch",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River"
+    },
+    {
+      "q": 31,
+      "claim": "Saraighat was fought in March 1671",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River"
+    },
+    {
+      "q": 49,
+      "claim": "the channel pattern is braided",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Brahmaputra_River"
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "batch": 45,
+  "file": "data/content/gk/bhauma-asura-dynasty.json",
+  "questions": 20,
+  "verified_on": "2026-12-15",
+  "shape": "multiple-choice bank in the question_en/answer_en shape: 20 questions on the legendary Bhauma (Asura) line of Pragjyotisha",
+  "method": "All 20 questions were read with their answer and checked against the Bhauma dynasty, Bhagadatta, Kalika Purana and Kamarupa articles. Four factual defects and one answer-field mismatch were found.",
+  "counts": {
+    "high_risk_claims": 20,
+    "confirmed_by_source": 11,
+    "definitional_or_general": 9,
+    "corrected": 5,
+    "note": "Assam history is where the wrong facts are. This file had an unsourced generation count, an unsourced land-grant claim, the wrong last ruler and a friendship the epic does not support."
+  },
+  "corrected": [
+    {
+      "q": 7,
+      "claim": "the stem asked which great king Bhagadatta was a friend of, keyed Duryodhana",
+      "now": "the stem asks which king he fought as an ally of, still Duryodhana",
+      "why": "The Bhagadatta article calls him a friend of Indra and an ally of Jarasandha, and has Arjuna pay respects to 'his father's friend'. Duryodhana is his war alliance, not a friendship, so the stem now says ally.",
+      "source": "https://en.wikipedia.org/wiki/Bhagadatta"
+    },
+    {
+      "q": 9,
+      "claim": "the stem said Vajradatta fought in the Mahabharata war",
+      "now": "the stem says he fought Arjuna during Yudhishthira's ashvamedha",
+      "why": "The article places their fight in the ashvamedha, after the Kurukshetra war, not in the war itself.",
+      "source": "https://en.wikipedia.org/wiki/Bhagadatta"
+    },
+    {
+      "q": 10,
+      "claim": "the stem claimed the dynasty ruled for fourteen generations",
+      "now": "the stem asks which region Naraka came from, keyed Videha",
+      "why": "No source gives a generation count. The Kalika Purana does record that the dynasty was established by Naraka of Videha, so the question was rebuilt on that fact.",
+      "source": "https://en.wikipedia.org/wiki/Bhauma_dynasty"
+    },
+    {
+      "q": 11,
+      "claim": "the stem keyed Vajradatta as the last king",
+      "now": "the stem keys Suparna as the last ruler",
+      "why": "The Bhauma dynasty article states 'The last ruler, Suparna, was killed by his ministers'.",
+      "source": "https://en.wikipedia.org/wiki/Bhauma_dynasty"
+    },
+    {
+      "q": 15,
+      "claim": "the stem said the Bhauma land grants to Brahmans are described in the Kalika Purana",
+      "now": "the stem asks which text carries the fullest early account of the Naraka legend and the landmarks of Kamarupa, keyed Kalika Purana",
+      "why": "The Kalika Purana article describes the text as giving the Naraka legend and the landmarks of Kamarupa; it does not describe Bhauma land grants.",
+      "source": "https://en.wikipedia.org/wiki/Kalika_Purana"
+    }
+  ],
+  "defects_found": [
+    {
+      "kind": "FACT",
+      "questions": 4,
+      "detail": "Unsourced generation count, unsourced sasan claim, wrong last ruler, and a friendship that belongs to Indra rather than Duryodhana.",
+      "fix": "Each replaced with the sourced claim from the same article."
+    },
+    {
+      "kind": "STRUCT",
+      "questions": 3,
+      "detail": "The answer field carried an alias the option does not have, for example 'Naraka (Narakasura)' against the option 'Naraka'.",
+      "fix": "Answer fields now repeat the keyed option exactly, and the alias stays in the explanation."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 20,
+      "detail": "Fourteen English and seventeen Assamese explanations restated the answer.",
+      "fix": "All 20 rewritten in both languages with the source detail, for example the twelfth-day death of Bhagadatta and the Videha origin of Naraka."
+    }
+  ],
+  "integrity": "20 questions, 4 options each, no question removed, format byte-identical to HEAD, answer field equals the keyed option in both languages.",
+  "confirmed": [
+    {
+      "q": 0,
+      "claim": "Naraka founded the Bhauma dynasty, the second legendary line after the Danava dynasty",
+      "source": "https://en.wikipedia.org/wiki/Bhauma_dynasty"
+    },
+    {
+      "q": 12,
+      "claim": "Naraka removed Ghataka, the Kirata chief and last of the Danava line",
+      "source": "https://en.wikipedia.org/wiki/Bhauma_dynasty"
+    },
+    {
+      "q": 11,
+      "claim": "Suparna was the last ruler",
+      "source": "https://en.wikipedia.org/wiki/Bhauma_dynasty"
+    },
+    {
+      "q": 19,
+      "claim": "the dynasty is legendary and unsupported by tenable evidence",
+      "source": "https://en.wikipedia.org/wiki/Bhauma_dynasty"
+    },
+    {
+      "q": 3,
+      "claim": "Pragjyotishpura was the legendary city from which Naraka reigned",
+      "source": "https://en.wikipedia.org/wiki/Kamarupa"
+    },
+    {
+      "q": 15,
+      "claim": "the Kalika Purana carries the Naraka legend and the Kamarupa landmarks",
+      "source": "https://en.wikipedia.org/wiki/Kalika_Purana"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Bhauma_dynasty",
+    "https://en.wikipedia.org/wiki/Bhagadatta",
+    "https://en.wikipedia.org/wiki/Kalika_Purana",
+    "https://en.wikipedia.org/wiki/Kamarupa"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "batch": 46,
+  "file": "data/content/gk/bihu-festival.json",
+  "questions": 4,
+  "shape": "multiple choice, four options, integer key",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/bihu-festival.json --check -> PASS (4/4 clean)",
+  "answer_positions": "python3 audit/answer_positions.py -> REPORT ONLY (fewer than 20 questions; B=2, C=2, run 2)",
+  "summary": {
+    "scanned": 4,
+    "wrong_found": 4,
+    "fixed": 4,
+    "already_correct": 0,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 3,
+    "question_level_fixes": 1,
+    "explanation_rewrites": 1,
+    "total_corrections": 5,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "A four question file, and the content is sound: three Bihus, Rongali as the Assamese New Year, Uruka before Magh Bihu. The single factual defect was Kati Bihu being tied to transplantation, when the source places it in the growing season with empty granaries. Three answer fields carried an alias the options do not have. This file is short because it is a stub, not because it was damaged: the four questions cover the three Bihus and Uruka, which is the minimum a student needs."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bihu",
+    "https://en.wikipedia.org/wiki/Bohag_Bihu",
+    "https://en.wikipedia.org/wiki/Magh_Bihu"
+  ],
+  "factual_fixes": [
+    {
+      "q": 3,
+      "was": "Kati Bihu is observed at the time of transplantation of paddy",
+      "now": "it is observed when the paddy is growing and the granaries are almost empty"
+    }
+  ],
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "verification": {
+    "file": "audit/verified-bihu-festival.json",
+    "high_risk": 4,
+    "confirmed_by_source": 4,
+    "corrected": 1
+  }
+}

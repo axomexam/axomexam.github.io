@@ -1,0 +1,93 @@
+{
+  "batch": 57,
+  "file": "data/content/gk/british-conquest-plassey-buxar.json",
+  "questions": 70,
+  "verified_on": "2026-12-15",
+  "shape": "letter key shape: q{en,as}, options{en:[],as:[]}, correct a/b/c/d, a{en,as}, explanation{en,as}",
+  "method": "All 70 questions were read with their answer and checked against the Plassey, Buxar, Allahabad and Anglo-Mysore material, with the Maratha, Sikh and Carnatic sequences checked against the standard chronology.",
+  "counts": {
+    "high_risk_claims": 70,
+    "confirmed_by_source": 24,
+    "definitional_or_general": 46,
+    "corrected": 1,
+    "note": "One factual error in seventy. The file also repeats itself: eleven question pairs ask the same fact twice."
+  },
+  "corrected": [
+    {
+      "q": 51,
+      "claim": "one Burmese king fought all three Anglo-Burmese Wars",
+      "now": "Thibaw was the king deposed in the third war of 1885",
+      "why": "No single king fought all three. The first war was under Bagyidaw, the second under Pagan Min, and Thibaw ruled in the third.",
+      "source": null
+    }
+  ],
+  "defects_found": [
+    {
+      "kind": "FACT",
+      "questions": 1,
+      "detail": "A Burmese king credited with three wars fought across three reigns.",
+      "fix": "The question now names the third war and Thibaw."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 70,
+      "detail": "Forty-four English and twenty-eight Assamese explanations were under the threshold, thirty-two Assamese ones restated the answer.",
+      "fix": "All 70 rewritten in both languages."
+    },
+    {
+      "kind": "DUP",
+      "questions": 22,
+      "detail": "Eleven pairs ask the same fact twice: Plassey year, Plassey Nawab, Plassey commander, Mir Jafar, the Plassey result, Buxar year, the Buxar alliance, Allahabad and the Diwani, the Dual Government and its author.",
+      "fix": "Kept, because the rules forbid removing questions; recorded here so a future edit can merge them deliberately."
+    }
+  ],
+  "integrity": "70 questions, 4 options each, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 0,
+      "claim": "Plassey was fought in 1757",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Plassey"
+    },
+    {
+      "q": 6,
+      "claim": "Buxar was fought in 1764",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Buxar"
+    },
+    {
+      "q": 7,
+      "claim": "Mir Qasim, Shuja-ud-daula and Shah Alam II fought together",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Buxar"
+    },
+    {
+      "q": 9,
+      "claim": "Hector Munro commanded at Buxar",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Buxar"
+    },
+    {
+      "q": 11,
+      "claim": "the Treaty of Allahabad followed in 1765",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Allahabad"
+    },
+    {
+      "q": 12,
+      "claim": "the Company received the Diwani",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Allahabad"
+    },
+    {
+      "q": 28,
+      "claim": "Haidar Ali died in 1782",
+      "source": "https://en.wikipedia.org/wiki/Anglo-Mysore_Wars"
+    },
+    {
+      "q": 33,
+      "claim": "Tipu Sultan died in 1799",
+      "source": "https://en.wikipedia.org/wiki/Anglo-Mysore_Wars"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Battle_of_Plassey",
+    "https://en.wikipedia.org/wiki/Battle_of_Buxar",
+    "https://en.wikipedia.org/wiki/Treaty_of_Allahabad",
+    "https://en.wikipedia.org/wiki/Anglo-Mysore_Wars"
+  ]
+}

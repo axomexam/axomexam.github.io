@@ -1,0 +1,49 @@
+{
+  "batch": 56,
+  "file": "data/content/gk/british-annexation.json",
+  "questions": 50,
+  "shape": "named keys, options as a list of {en, as} objects",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/british-annexation.json --check -> PASS (50/50 clean)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS (A=13 26%, B=14 28%, C=12 24%, D=11 22%, longest run 2)",
+  "summary": {
+    "scanned": 50,
+    "wrong_found": 2,
+    "fixed": 2,
+    "already_correct": 48,
+    "removed": 0,
+    "factual_wrong": 2,
+    "structural_fixes": 50,
+    "question_level_fixes": 0,
+    "explanation_rewrites": 50,
+    "total_corrections": 52,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Half this file is written as trap questions, each asking whether a common error is true, and the traps are correctly labelled. Two real defects: David Scott was given the title Commissioner when the sources call him Agent to the Governor-General, and one question about Upper Assam had two true options because 1838 and after 1828 were both offered. The treaty terms, the cession list, the 1874 separation and the Shillong capital all check out."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Treaty_of_Yandabo",
+    "https://en.wikipedia.org/wiki/Assam_Province",
+    "https://en.wikipedia.org/wiki/Maniram_Dewan"
+  ],
+  "factual_fixes": [
+    {
+      "q": 13,
+      "was": "Scott's title was Commissioner",
+      "now": "Agent to the Governor-General"
+    },
+    {
+      "q": 15,
+      "was": "two options both true",
+      "now": "narrowed to 1838"
+    }
+  ],
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "verification": {
+    "file": "audit/verified-british-annexation.json",
+    "high_risk": 50,
+    "confirmed_by_source": 20,
+    "corrected": 2
+  }
+}

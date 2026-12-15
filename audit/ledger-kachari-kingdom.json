@@ -1,0 +1,98 @@
+{
+  "batch": 49,
+  "file": "data/content/gk/kachari-kingdom.json",
+  "questions": 40,
+  "shape": "flat multiple choice, four options, integer key",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/kachari-kingdom.json --check -> PASS (39 clean, 0 failing, 1 advisory)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS (A=12 30%, B=9 22%, C=9 22%, D=10 25%, longest run 2)",
+  "summary": {
+    "scanned": 40,
+    "wrong_found": 12,
+    "fixed": 12,
+    "already_correct": 28,
+    "removed": 0,
+    "factual_wrong": 8,
+    "structural_fixes": 40,
+    "question_level_fixes": 4,
+    "explanation_rewrites": 40,
+    "total_corrections": 52,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "The year 1536 is right, but the file had the wrong king: Khunkhara fled with his son, and the king the Ahoms captured and killed was Detchung, the vassal they had installed. The boundary after the war was the Dhansiri, not the Doyang. 'Sengya Dharmadhwaj' appears in no source, while the documented Hindu name is Nirbhaya Narayana. Bhima's wife was Hidimbi, the sister of Hidimba, not Hidimba. Krishnachandra's dates differ between sources, so the two questions that used them now key on 1813, the year they agree on."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dimasa_Kingdom",
+    "https://en.wikipedia.org/wiki/Maibang"
+  ],
+  "factual_fixes": [
+    {
+      "q": 3,
+      "was": "1536 killed the Kachari king",
+      "now": "1536 is the occupation of Dimapur"
+    },
+    {
+      "q": 18,
+      "was": "the king was killed",
+      "now": "Detchung was captured and killed; Khunkhara fled"
+    },
+    {
+      "q": 19,
+      "was": "Khunkhara killed",
+      "now": "Detchung killed"
+    },
+    {
+      "q": 33,
+      "was": "Khunkhara, also written Khu-dong-pung",
+      "now": "Detchung, the Ahom-installed king"
+    },
+    {
+      "q": 16,
+      "was": "Doyang boundary",
+      "now": "Dhansiri boundary"
+    },
+    {
+      "q": 34,
+      "was": "Doyang boundary",
+      "now": "Dhansiri boundary"
+    },
+    {
+      "q": 14,
+      "was": "title Sengya Dharmadhwaj",
+      "now": "royal name Nirbhaya Narayana"
+    },
+    {
+      "q": 29,
+      "was": "title Sengya Dharmadhwaj",
+      "now": "Madanakumara took the name Nirbhaya Narayana"
+    },
+    {
+      "q": 21,
+      "was": "c. 1774-1813",
+      "now": "reign ended 1813"
+    },
+    {
+      "q": 31,
+      "was": "c. 1774-1813",
+      "now": "reign ended 1813"
+    },
+    {
+      "q": 26,
+      "was": "Hidimba was Bhima's wife",
+      "now": "Hidimbi was Bhima's wife; Hidimba was her brother"
+    },
+    {
+      "q": 5,
+      "was": "Maibang right after 1536",
+      "now": "Maibang founded in 1559 after the interregnum"
+    }
+  ],
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "verification": {
+    "file": "audit/verified-kachari-kingdom.json",
+    "high_risk": 40,
+    "confirmed_by_source": 14,
+    "corrected": 12
+  }
+}

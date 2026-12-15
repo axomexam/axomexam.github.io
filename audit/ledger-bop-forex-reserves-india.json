@@ -1,0 +1,48 @@
+{
+  "batch": 52,
+  "file": "data/content/gk/bop-forex-reserves-india.json",
+  "questions": 35,
+  "shape": "letter key, options as {en, as} lists",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/bop-forex-reserves-india.json --check -> PASS (32 clean, 0 failing, 3 advisory)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS (A=9 26%, B=10 29%, C=9 26%, D=7 20%, longest run 1)",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 2,
+    "fixed": 2,
+    "already_correct": 33,
+    "removed": 0,
+    "factual_wrong": 2,
+    "structural_fixes": 35,
+    "question_level_fixes": 0,
+    "explanation_rewrites": 35,
+    "total_corrections": 37,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "The cleanest file in the run so far, and the two errors are the same error twice: the Tarapore Committee was credited with current account convertibility when its mandate was the capital account. India took on current account convertibility in 1994 through the IMF Article VIII obligations. The rest of the file held up: the four reserve components, FEMA, the managed float, the 1997 crisis and the Thai Baht all check out."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Capital_account_convertibility",
+    "https://en.wikipedia.org/wiki/Reserve_Bank_of_India"
+  ],
+  "factual_fixes": [
+    {
+      "q": 11,
+      "was": "current account convertible per the Tarapore Committee",
+      "now": "current account convertible, attribution removed"
+    },
+    {
+      "q": 16,
+      "was": "1994 current account convertibility on Tarapore's advice",
+      "now": "Tarapore drew the capital account road map"
+    }
+  ],
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "verification": {
+    "file": "audit/verified-bop-forex-reserves-india.json",
+    "high_risk": 35,
+    "confirmed_by_source": 9,
+    "corrected": 2
+  }
+}

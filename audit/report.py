@@ -61,6 +61,8 @@ def _pair(q, key):
 
 def opts(q, lang):
     o = q.get('options')
+    if o is None:
+        return list(q.get('options_en' if lang == 'en' else 'options_as') or [])
     if isinstance(o, dict):
         return o.get(lang) or []
     return [(x.get(lang) if isinstance(x, dict) else x) for x in (o or [])]
@@ -69,7 +71,11 @@ def opts(q, lang):
 def norm(q):
     """Flatten either shape into one comparable dict."""
     exp = q.get('explanation')
-    exp = exp if isinstance(exp, dict) else {}
+    if isinstance(exp, dict):
+        e_en, e_as = exp.get('en'), exp.get('as')
+    else:
+        e_en = q.get('explanation_en', exp)
+        e_as = q.get('explanation_as')
     return {
         'question_en': q.get('question_en', _pair(q, 'q').get('en')),
         'question_as': q.get('question_as', _pair(q, 'q').get('as')),
@@ -78,8 +84,8 @@ def norm(q):
         'correct': q.get('correct'),
         'options_en': opts(q, 'en'),
         'options_as': opts(q, 'as'),
-        'explanation_en': exp.get('en'),
-        'explanation_as': exp.get('as'),
+        'explanation_en': e_en,
+        'explanation_as': e_as,
     }
 
 

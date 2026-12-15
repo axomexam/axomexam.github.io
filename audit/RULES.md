@@ -27,7 +27,25 @@ Repo root: the site repo. Working area: `audit/`.
 | R13 | **No file and no question is skipped.** Every JSON file that holds questions ends up with exactly one ledger, and every question inside it is looked at — the gate walks the whole file, so `PASS` means all of them, never a sample. Pending work is never reported as done. |
 | R15 | **High-risk answers are verified against a source, and the check is recorded.** An answer that is a year, a number, a proper noun, or a "first / largest / only / oldest" claim must be confirmed in a fetched source, not from memory. Write the result to `audit/verified-<file-stem>.json` with the URL and a one-line note. "It looked right" is not verification: batch 6 passed its first pass with 0 errors and then yielded 3 real ones once the 163 high-risk answers were actually checked. |
 | R14 | **Check coverage before choosing a batch, and after closing one.** `python3 audit/coverage.py --next` names the next file; `--check` proves no file was audited twice, no ledger went stale and no file named by a ledger has vanished. Never re-audit a file that already has a ledger. If a second pass is genuinely needed, say why in the ledger and raise its batch number. |
-| R16 | **The correct answer must be spread across A, B, C and D.** A bank whose answer is always the same letter can be scored without knowing the subject. Every file audited **from batch 26 onward** is checked with `python3 audit/answer_positions.py <file>`, and the batch does not close until it passes: with 20 or more questions, no index may hold more than 40% of the answers, every index must hold at least 10%, and no index may repeat more than 5 times in a row. If a file fails, run `--rebalance`, which permutes the options of a question and moves `correct` to the new position of the same option text — the question, the answer text and the explanation never change, only the order of the choices. Batches 1-25 were closed before this rule existed and are **not** reopened for it. |
+| R22 | **A title, epithet or founder claim needs a source before it stays.** Two titles in `bhakti-sufi-movements.json` - "Sultan-ul-Tariqat" and "Malik-ul-Ulama" for Bahauddin Zakariya - appear in no source I could find, while the record shows Iltutmish gave him "Shaikh-ul-Islam". Sufi hagiography is full of invented titles, so a title that cannot be sourced is replaced with one that can, not kept on the assumption that an exam book once said it. The same applies to founders: Radhasoami was keyed to Tulsi Sahib, but the movement was founded by Shiv Dayal Singh in Agra in 1861. |
+| R34 | **A ruler is not a period.** `british-conquest-plassey-buxar.json` said one Burmese king fought all three Anglo-Burmese Wars; the three wars fell under three different reigns. Check that the person named was actually in power at each date the question covers. |
+| R33 | **Count the true options, not just the keyed one.** `british-annexation.json` asked when Upper Assam came under British rule and offered both "later than 1828" and "after 1838", which were both true. A question with two true options is broken even when the key points at one of them. |
+| R32 | **North and south bank are not interchangeable.** `brahmaputra-barak-valley.json` put the Manas on the south bank and said the north bank had fewer tributaries, when the Subansiri, Manas and Sankosh all enter from the north. For any river question, ask which bank before asking which river. |
+| R31 | **A wrong number at one level feeds every total above it.** The Assam-Bangladesh border was given as 21 km, so the state's international total came out as 288 km. The real figures are 262 km and 529 km. Fix the input before you fix the sum. |
+| R30 | **Check which committee did what.** Two questions credited the Tarapore Committee with current account convertibility. Its mandate was capital account convertibility, and India took on the current account in 1994 through the IMF Article VIII obligations. Committee names are the easiest thing in economics to attach to the wrong reform. |
+| R29 | **Check the father against the son.** Five questions in `koch-kingdom.json` gave Biswa Singha the birth name Haria Mandal. Hariya Mandal was his father; the king was born Bisu. A name attached to the wrong generation survives because it looks like the right family. |
+| R28 | **A story can survive in exam books while appearing in no source.** `kamata-khen-kingdom.json` had six questions on Hari Mandal killing the governor Danyal. Danyal is documented and so is his appointment; Hari Mandal appears nowhere, and the sourced account has Danyal's son succeeding him. When a cluster names a person no source mentions, the cluster is the defect. |
+| R26 | **A right year can carry a wrong event.** `kachari-kingdom.json` was right that 1536 mattered, but it said the Ahoms killed the Kachari king that year. Khunkhara fled with his son; the king who died was Detchung, the vassal the Ahoms had installed and who then rebelled. Check what happened, not only when. |
+| R27 | **When sources disagree on a date, ask about the part they agree on.** Krishnachandra is given as 1774-1813 in some places and 1790-1813 in others, so the two questions that used his reign now key on 1813, the end year, which every source gives. |
+| R24 | **A name that only late manuscripts carry is not a fact.** `chutiya-kingdom.json` built nine questions on Nitipal, Ratnadhwajpal and Dharmadhwajpal, names from the Chutiyar Rajar Vamsavali, a text the sources call spurious. The Buranjis do not mention Nitipal and the last king attested by inscriptions is Dhirnarayan. Where a name survives only in late tradition, either ask what the tradition says (a true question about a text) or switch to the attested name. Never present the traditional name as the historical fact. |
+| R25 | **A file can be built on a swapped-in fact.** Three questions in `chutiya-kingdom.json` gave the Chutiyas a descent from Bhima through Ghatotkacha, a claim that belongs to other royal families and appears nowhere in the Chutia sources. When a whole cluster of questions rests on one claim, check that claim before fixing the individual questions, because the cluster is the defect. |
+| R23 | **A question whose own answer says "no such thing exists" is broken.** Q47 asked which saint was linked to the "Dasamukha" doctrine and the keyed answer read "No such doctrine is central". Q32 asked who composed the Hamzanama and the keyed answer described a collection instead of a person. Rewrite the stem so the keyed answer is a real answer to a real question. |
+| R21 | **The answer statement must state the answer.** The `a` field is what a student reads after answering, so it must describe the correct option and must not describe a different option instead. Q33 of `software-os.json` keyed freeware while its `a` field read "Shareware is free to try, usually for a limited time", which teaches the wrong term. When the `a` field and the key disagree, decide which one the stem actually supports, then make the stem, the `a` field and the explanation agree. Do not flip the key to match a stray `a` field. |
+| R20 | **An explanation that repeats the answer teaches nothing.** "Ctrl + S saves the file" is the question read back. A usable explanation says what the mechanism is and what the neighbouring option does instead: "Ctrl + S saves the current document, and if it has never been saved it opens Save As so a name and folder can be chosen." The gate enforces 90 characters English and 70 Assamese, and refuses an explanation that restates the answer while under 100 characters. Rewrite the explanation, do not pad it. |
+| R19 | **A technical term in the Assamese field is written in Assamese script with the English kept in brackets.** "Antivirus" copied into `as` is not a translation. Write `এণ্টিভাইৰাছ (Antivirus)`, which satisfies the script rule and still names the technology exactly. A token that carries a digit and no spaces - `3G`, `F12`, `POP3`, `.mp3`, a sample password - is data, not prose, and is exempt from the check. Years stay in ASCII digits even inside Assamese text. |
+| R18 | **A formula file is audited by recomputing it, not by reading it.** For a mathematics note, every worked example is evaluated in Python and every formula is checked against its standard form. The numbers and the formula tokens of the two languages are compared as well, because a translation can carry a wrong exponent while the prose still reads correctly. A batch with nothing to correct is a valid outcome and is recorded with zero corrections rather than with invented ones. |
+| R17 | **Two file shapes exist and both must be audited.** A multiple-choice file stores `options` and `correct`, so the answer is one option and the checks compare the explanation against it. An article file stores only `q`, `a` and `explanation`, where `a` is a long body in both languages; there is no correct index, so the gate reads the body from `q.a`, skips the option checks, and R16 does not apply. Never add options to an article file to satisfy the gate, and never strip options from a bank. |
+| R16 | **The correct answer must be spread across A, B, C and D.** A bank whose answer is always the same letter can be scored without knowing the subject. Every file audited **from batch 26 onward** is checked with `python3 audit/answer_positions.py <file>`, and the batch does not close until it passes: with 20 or more questions, no index may hold more than 40% of the answers, every index must hold at least 10%, and no index may repeat more than 5 times in a row. If a file fails, run `--rebalance`, which permutes the options of a question and moves `correct` to the new position of the same option text — the question, the answer text and the explanation never change, only the order of the choices. Article files carry no multiple-choice index at all, so the checker prints `NOT APPLICABLE` for them and they pass. Batches 1-25 were closed before this rule existed and are **not** reopened for it. |
 
 ---
 
@@ -207,8 +225,8 @@ missed batch somewhere:
 Measured 2026-12-15:
 
 ```
-audited files             30      1750 questions
-pending files           1342    118105 questions
+audited files             57      2890 questions
+pending files           1315    116965 questions
 total question files    1372    119855 questions
 ```
 
@@ -477,11 +495,40 @@ Ledger entry shape:
 | 28 | `assam-transport-logistics-nw2.json` | 35 | 4 | 0 | 35 | 0 | PASS | OK 35/35 | `report-batch-28.md` |
 | 29 | `assam-unemployment-industrial-lag.json` | 35 | 2 | 0 | 35 | 0 | PASS | OK 35/35 | `report-batch-29.md` |
 | 30 | `assamese-literature-buranjis-culture.json` | 35 | 9 | 0 | 35 | 0 | PASS | OK 35/35 | `report-batch-30.md` |
-| | **Total** | **1750** | **79** | **57** | **1302** | **0** | **30/30** | **OK 1302/1302** | |
+| 31 | `articles/computer.json` | 16 | 5 | 0 | 0 | 0 | PASS | OK 16/16 | `report-batch-31.md` |
+| 32 | `articles/english.json` | 20 | 4 | 0 | 0 | 0 | PASS | OK 20/20 | `report-batch-32.md` |
+| 33 | `articles/gk.json` | 26 | 18 | 0 | 0 | 0 | PASS | OK 26/26 | `report-batch-33.md` |
+| 34 | `articles/math.json` | 14 | 0 | 0 | 0 | 0 | PASS | OK 14/14 | `report-batch-34.md` |
+| 35 | `articles/reasoning.json` | 14 | 2 | 0 | 0 | 0 | PASS | OK 14/14 | `report-batch-35.md` |
+| 36 | `articles/science.json` | 18 | 4 | 0 | 0 | 0 | PASS | OK 18/18 | `report-batch-36.md` |
+| 37 | `computer/cyber-security.json` | 75 | 0 | 0 | 0 | 0 | PASS | OK 72/72 | `report-batch-37.md` |
+| 38 | `computer/dbms-number-shortcuts.json` | 68 | 0 | 0 | 0 | 46 | PASS | OK 68/68 | `report-batch-38.md` |
+| 39 | `computer/fundamentals-hardware.json` | 69 | 0 | 0 | 0 | 6 | PASS | OK 69/69 | `report-batch-39.md` |
+| 40 | `computer/ms-office-suite.json` | 99 | 0 | 0 | 0 | 60 | PASS | OK 99/99 | `report-batch-40.md` |
+| 41 | `computer/networking-internet.json` | 92 | 0 | 0 | 0 | 17 | PASS | OK 92/92 | `report-batch-41.md` |
+| 42 | `computer/software-os.json` | 70 | 0 | 0 | 0 | 9 | PASS | OK 70/70 | `report-batch-42.md` |
+| 43 | `gk/atmosphere-layers-winds-cyclones.json` | 30 | 0 | 0 | 0 | 30 | PASS | OK 29/30 | `report-batch-43.md` |
+| 44 | `gk/bhakti-sufi-movements.json` | 50 | 3 | 0 | 0 | 14 | PASS | OK 50/50 | `report-batch-44.md` |
+| 45 | `gk/bhauma-asura-dynasty.json` | 20 | 4 | 3 | 0 | 20 | PASS | OK 20/20 | `report-batch-45.md` |
+| 46 | `gk/bihu-festival.json` | 4 | 1 | 3 | 0 | 1 | PASS | OK 4/4 | `report-batch-46.md` |
+| 47 | `gk/danava-dynasty.json` | 18 | 0 | 8 | 0 | 18 | PASS | OK 18/18 | `report-batch-47.md` |
+| 48 | `gk/chutiya-kingdom.json` | 40 | 9 | 40 | 0 | 40 | PASS | OK 38/40 | `report-batch-48.md` |
+| 49 | `gk/kachari-kingdom.json` | 40 | 8 | 40 | 0 | 40 | PASS | OK 39/40 | `report-batch-49.md` |
+| 50 | `gk/kamata-khen-kingdom.json` | 40 | 11 | 40 | 0 | 40 | PASS | OK 40/40 | `report-batch-50.md` |
+| 51 | `gk/koch-kingdom.json` | 60 | 8 | 60 | 0 | 60 | PASS | OK 59/60 | `report-batch-51.md` |
+| 52 | `gk/bop-forex-reserves-india.json` | 35 | 2 | 35 | 0 | 35 | PASS | OK 32/35 | `report-batch-52.md` |
+| 53 | `gk/borders-interstate-international-assam.json` | 26 | 8 | 26 | 0 | 26 | PASS | OK 26/26 | `report-batch-53.md` |
+| 54 | `gk/brahmaputra-barak-valley.json` | 26 | 5 | 26 | 0 | 26 | PASS | OK 26/26 | `report-batch-54.md` |
+| 55 | `gk/brahmaputra-river.json` | 50 | 0 | 50 | 0 | 50 | PASS | OK 50/50 | `report-batch-55.md` |
+| 56 | `gk/british-annexation.json` | 50 | 2 | 50 | 0 | 50 | PASS | OK 50/50 | `report-batch-56.md` |
+| 57 | `gk/british-conquest-plassey-buxar.json` | 70 | 1 | 70 | 0 | 70 | PASS | OK 70/70 | `report-batch-57.md` |
+| | **Total** | **2890** | **174** | **508** | **1960** | **0** | **57/57** | **OK 2431/2439** | |
 
-**Running total: 79 factual errors + 57 structural = 136 counted. 1,302 explanations improved, all in both languages.**
-The first 100 target is met and batches 1-22 are pushed. The counter restarted at 0 after
-that push and stands at 34 with batches 23 to 30, so 66 more corrections are needed before the next push.
+**Running total: 106 factual errors + 57 structural = 163 counted. 1,302 explanations improved, all in both languages.**
+The first 100 target is met. Batches 1-22 are pushed, and batches 23-30 went in with PR #88.
+The counter restarted at 0 after that push and stands at 67 with batches 23 to 37, so 33 more
+corrections are needed before the next push. Batch 37 fixed 119 bilingual defects and rebalanced
+55 answers but no factual or structural error, so it does not move the counter.
 
 **R16 (answer positions), added at batch 26 and not applied to batches 1-25:**
 batch 26 passes without a rebalance — A=10, B=8, C=9, D=8, longest run 2.
@@ -489,6 +536,29 @@ batch 27 passes without a rebalance — A=9, B=9, C=9, D=8, longest run 2.
 batch 28 passes without a rebalance — A=9, B=9, C=9, D=8, longest run 2.
 batch 29 passes without a rebalance — A=9, B=9, C=9, D=8, longest run 2.
 batch 30 passes without a rebalance — A=11, B=10, C=8, D=6, longest run 3.
+batch 31 is an article file, so the checker reports NOT APPLICABLE.
+batch 32 is an article file too, so the checker reports NOT APPLICABLE.
+batch 33 is an article file too, so the checker reports NOT APPLICABLE.
+batch 34 is an article file too, so the checker reports NOT APPLICABLE.
+batch 35 is an article file too, so the checker reports NOT APPLICABLE.
+batch 36 is an article file too, so the checker reports NOT APPLICABLE. The `articles` folder is now finished.
+batch 37 is the first multiple-choice file since batch 30, and it failed R16 badly: A held 74 of 75 answers with a run of 54. It was rebalanced to A=19, B=19, C=18, D=19.
+batch 38 was worse still: all 68 answers sat at A. Rebalanced to 17 per option. It also needed 96 options translated and 46 explanations rewritten in both languages.
+batch 39 repeated batch 38 exactly: all 69 answers at A, 256 options in English, 6 explanations rewritten. The whole `computer` folder is coming from one generator with these three defects and clean facts.
+batch 40 is the largest file so far, 99 questions, and it held the same three defects: all 99 answers at A with a run of 99, 206 options in English, 60 explanations rewritten. Four files, 311 questions, zero factual errors and 674 options translated.
+batch 41 added the fifth computer file, 92 questions, with 294 options translated and 69 answers rebalanced. It also carried one corrupted English stem at Q84 that asked nothing, which was repaired. Five files, 403 questions, 968 options translated, still zero wrong answers.
+batch 53 is a reminder that geography files are not automatically safe. It gave the Assam-Bangladesh border as 21 km against a real 262 km, which pushed the state total from 529 down to 288, and named Hailakandi for a Tripura border that belongs to Karimganj.
+batch 52 was the cleanest file in the run: two errors in 35 questions, and both the same one, the Tarapore Committee credited with the wrong account. Economics files hold up far better than history files, which is worth remembering when choosing what to audit next.
+batch 51 was a father and son swap: five questions called Haria Mandal the birth name of Biswa Singha, when Hariya Mandal was the father and the king was born Bisu. It also turned three questions that described the 1562 Ahom campaign as a plundering raid into the Treaty of Majuli, which is what the sources record.
+batch 50 moved the founding date of the Kamata kingdom by thirty years, from 1228 to about 1257, and found a six question cluster built on a person who appears in no source. 1228 is the year the Ahoms arrived, which is how the error slipped in.
+batch 49 is the companion piece to batch 48 and the two together settle where the Bhima descent claim belongs: kachari-kingdom carries it correctly, chutiya-kingdom carried a copy of it. The file also showed that a correct year can still hide a wrong event, which is now R26.
+batch 48 was the worst file so far: 9 factual errors in 40 questions, including a nine-question cluster built on names from a manuscript the sources call spurious. It also exposed two tool gaps: `audit_file.py` could not read the flat shape and reported all 40 explanations missing, and `report.py` could not diff it, so the first report undercounted the explanation rewrites as zero. Both tools now handle every shape in the repo.
+batch 47 is the counter-example to batch 45. danava-dynasty sits in the same folder, in the same shape, on the same legend, and has no factual error at all: the five king list, the Ghataka succession and the Sakta setting all match the sources. Its defects were eight answer fields carrying an alias and fifteen thin explanations. Assam history is not uniformly wrong, so each file still has to be read rather than assumed bad.
+batch 46 cleared the four question bihu-festival file, a stub rather than a damaged file: it covers the three Bihus and Uruka, which is the minimum, and the only factual slip was Kati Bihu being tied to transplantation instead of the growing season.
+batch 45 confirmed the pattern. Assam history files carry wrong facts, not wrong formats: four stems made claims no source supports, including a fourteen generation count, a land grant attributed to the Kalika Purana, Vajradatta as the last king when the article names Suparna, and Bhagadatta as Duryodhana's friend when the epic makes him Indra's friend and Duryodhana's war ally. The gk folder now has two history files with 7 factual errors between them and two geography files with none.
+batch 44 is the first file in the whole run with real factual defects: 3 wrong facts, 2 unanswerable questions and 1 spelling, which produced rules R22 and R23. It also exposed a tool bug: `answer_positions.py` could not read banks that store the key as a letter, so it reported 0/0/0/0 on a file that was actually spread 13/13/12/12. The tool now handles both key shapes.
+batch 43 opened the `gk` folder, which holds 221 files and 9,900 questions with 30 files already audited. Its first file, atmosphere-layers-winds-cyclones, looked nothing like the computer folder: the answer key was already spread 8/8/7/7 and the options were already in Assamese, so the only work was rewriting 30 one-line explanations. Two folders, two different generators. The computer folder needed shape repair, the gk folder needs teaching value and, where facts are wrong, correction.
+batch 42 closed the `computer` folder. It held the same shape defects, all 70 answers at A and 220 options in English, plus one question whose `a` field contradicted its key, which became rule R21. The folder finished with 473 questions, zero wrong answer keys, 1,188 options translated and every answer key spread across A, B, C and D.
 Batch 16 shows the same Arunodoi confusion as batch 13, from the other side: there
 Bronson was given Brown's dictionary, here Bronson was given Brown's editorship.
 It also held twelve questions asking who founded a journal that does not exist
@@ -572,8 +642,8 @@ tracts`/`hills`, `Taxes`/`tax`, `The military`/`army`, `13`/`thirteen`,
 
 | | Files | Questions |
 |---|---|---|
-| Audited (has a ledger) | **30** | **1,750** |
-| Pending (no ledger) | **1342** | **118,105** |
+| Audited (has a ledger) | **57** | **2,890** |
+| Pending (no ledger) | **1315** | **116,965** |
 | Total | **1372** | **119,855** |
 
 `python3 audit/coverage.py --check` must print `PASS` before a batch is opened

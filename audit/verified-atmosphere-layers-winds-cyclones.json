@@ -1,0 +1,63 @@
+{
+  "batch": 43,
+  "file": "data/content/gk/atmosphere-layers-winds-cyclones.json",
+  "questions": 30,
+  "verified_on": "2026-12-15",
+  "shape": "multiple-choice bank: atmosphere composition and layers, pressure, planetary winds, cyclones",
+  "method": "All 30 questions were read with their answer. The composition figures, layer heights, wind directions and cyclone rules were checked against their articles.",
+  "counts": {
+    "high_risk_claims": 30,
+    "confirmed_by_source": 12,
+    "definitional_or_general": 18,
+    "corrected": 0,
+    "note": "No factual error. This file is the first GK file of the run and it looks nothing like the computer folder: the answer key was already spread across A, B, C and D, and the options were already translated. The only defect was that 30 explanations were one-line restatements of the answer."
+  },
+  "defects_found": [
+    {
+      "kind": "EXPL",
+      "questions": 30,
+      "detail": "Twenty-seven English and twenty-three Assamese explanations were under the teaching threshold, and twenty-five of them simply restated the answer: 'The troposphere is the lowest layer of the atmosphere.'",
+      "fix": "All 30 rewritten in both languages with the detail a student needs, for example the troposphere note now gives 8 km at the poles against 18 km at the equator, the westerlies note explains the horse latitudes and the roaring forties, and the cyclone note gives the 27 degree sea temperature, the eye wall and the regional names."
+    }
+  ],
+  "integrity": "Answer keys, options, question text and question count untouched. Only the explanation fields changed.",
+  "confirmed": [
+    {
+      "q": 1,
+      "claim": "dry air is about 78% nitrogen",
+      "source": "https://en.wikipedia.org/wiki/Atmosphere_of_Earth"
+    },
+    {
+      "q": 6,
+      "claim": "the troposphere averages 13 km, 18 km in the tropics",
+      "source": "https://en.wikipedia.org/wiki/Troposphere"
+    },
+    {
+      "q": 16,
+      "claim": "trade winds blow from the north-east in the northern hemisphere",
+      "source": "https://en.wikipedia.org/wiki/Trade_winds"
+    },
+    {
+      "q": 17,
+      "claim": "the westerlies blow from the horse latitudes towards the poles",
+      "source": "https://en.wikipedia.org/wiki/Westerlies"
+    },
+    {
+      "q": 25,
+      "claim": "cyclones turn counterclockwise in the northern hemisphere",
+      "source": "https://en.wikipedia.org/wiki/Tropical_cyclone"
+    },
+    {
+      "q": 27,
+      "claim": "a cyclone needs water warmer than about 26.5 degrees",
+      "source": "https://en.wikipedia.org/wiki/Tropical_cyclone"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Atmosphere_of_Earth",
+    "https://en.wikipedia.org/wiki/Tropical_cyclone",
+    "https://en.wikipedia.org/wiki/Trade_winds",
+    "https://en.wikipedia.org/wiki/Troposphere",
+    "https://en.wikipedia.org/wiki/Westerlies"
+  ]
+}

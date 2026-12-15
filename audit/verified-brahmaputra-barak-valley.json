@@ -1,0 +1,98 @@
+{
+  "batch": 54,
+  "file": "data/content/gk/brahmaputra-barak-valley.json",
+  "questions": 26,
+  "verified_on": "2026-12-15",
+  "shape": "letter key shape: q{en,as}, options{en:[],as:[]}, correct a/b/c/d, a{en,as}, explanation{en,as}",
+  "method": "All 26 questions were read with their answer and checked against the Brahmaputra River and Barak River articles.",
+  "counts": {
+    "high_risk_claims": 26,
+    "confirmed_by_source": 12,
+    "definitional_or_general": 14,
+    "corrected": 5,
+    "note": "The file had the two banks of the Brahmaputra the wrong way round, and put the entry point 200 km downstream of where the river actually crosses."
+  },
+  "corrected": [
+    {
+      "q": 2,
+      "claim": "the river enters India near Sadiya",
+      "now": "it enters near Gelling in Arunachal Pradesh",
+      "why": "The Brahmaputra article places the entry at Gelling. Sadiya is where the Siang, Dibang and Lohit meet, far downstream.",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River"
+    },
+    {
+      "q": 4,
+      "claim": "about 900 km of the 2,900 km lies in Assam",
+      "now": "about 2,900 km in total, with Assam as the middle stretch",
+      "why": "900 km is closer to the whole Indian stretch than to Assam alone, and the option is safer without the split.",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River"
+    },
+    {
+      "q": 12,
+      "claim": "the Manas joins from the south",
+      "now": "it joins from the north",
+      "why": "The Manas comes down from Bhutan. The article lists the south-bank tributaries as the Burhi Dihing, Disang, Dikhow and Kopili.",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River"
+    },
+    {
+      "q": 15,
+      "claim": "the north bank has fewer tributaries",
+      "now": "the north bank carries the large Himalayan tributaries",
+      "why": "The Subansiri, Manas and Sankosh all come from the north; the north bank is the one with the big tributaries.",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River"
+    },
+    {
+      "q": 24,
+      "claim": "the Dhansiri is a north-bank tributary",
+      "now": "the Manas is listed instead",
+      "why": "The Dhansiri, called the Disang, is listed among the south-bank rivers.",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River"
+    }
+  ],
+  "defects_found": [
+    {
+      "kind": "FACT",
+      "questions": 5,
+      "detail": "Both banks of the river reversed in two questions, the entry point placed 200 km downstream, and an Indian-stretch figure presented as an Assam one.",
+      "fix": "Each replaced with the sourced claim."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 26,
+      "detail": "Six English and six Assamese explanations were under the threshold, five English and eight Assamese restated the answer.",
+      "fix": "All 26 rewritten in both languages."
+    }
+  ],
+  "integrity": "26 questions, 4 options each, letter keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 0,
+      "claim": "the source is placed at the Chemayungdung glacier",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River"
+    },
+    {
+      "q": 3,
+      "claim": "Siang or Dihang in Arunachal",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River"
+    },
+    {
+      "q": 11,
+      "claim": "the Barak divides into the Surma and Kushiyara",
+      "source": "https://en.wikipedia.org/wiki/Barak_River"
+    },
+    {
+      "q": 21,
+      "claim": "the Lohit joins the Siang and Dibang",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River"
+    },
+    {
+      "q": 22,
+      "claim": "narrowest at Guwahati, about 1 km",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Brahmaputra_River",
+    "https://en.wikipedia.org/wiki/Barak_River"
+  ]
+}

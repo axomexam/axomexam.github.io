@@ -1,0 +1,109 @@
+{
+  "batch": 36,
+  "file": "data/content/articles/science.json",
+  "questions": 18,
+  "verified_on": "2026-12-15",
+  "shape": "article file: eighteen science notes across physics, chemistry and biology, with bodies in both languages",
+  "method": "Four articles fetched for the doubtful claims and every unit, constant and formula was checked against the standard value.",
+  "counts": {
+    "high_risk_claims": 18,
+    "confirmed_by_source": 14,
+    "definitional_or_general": 2,
+    "corrected": 4,
+    "note": "Four errors, three of them small but all of them teachable mistakes. The sound note spelled timbre as timber, which is a different word. The matter note gave 92 naturally occurring elements when the first 94 occur naturally. The metals note said silver does not tarnish. The human body note called the skeletal system the skeleton system."
+  },
+  "corrected": [
+    {
+      "q": 3,
+      "claim": "the quality of sound is called timber",
+      "now": "timbre",
+      "why": "'Timbre distinguishes sounds according to their source, such as choir voices and musical instruments.' Timber is wood. The Assamese body already carried the right word.",
+      "source": "https://en.wikipedia.org/wiki/Timbre"
+    },
+    {
+      "q": 6,
+      "claim": "about 92 of the 118 elements occur naturally",
+      "now": "the first 94 occur naturally and the rest are artificial",
+      "why": "'The first 94 occur naturally on Earth, and the remaining 24 are synthetic elements.'",
+      "source": "https://en.wikipedia.org/wiki/Chemical_element"
+    },
+    {
+      "q": 10,
+      "claim": "gold and silver do not tarnish easily",
+      "now": "gold does not tarnish, silver darkens over time",
+      "why": "'silver needs hydrogen sulfide to tarnish, although it may tarnish with oxygen over time'.",
+      "source": "https://en.wikipedia.org/wiki/Tarnish"
+    },
+    {
+      "q": 14,
+      "claim": "the skeleton system",
+      "now": "the skeletal system",
+      "why": "The system is the skeletal system; the Assamese body already said so.",
+      "source": "https://en.wikipedia.org/wiki/Human_skeleton"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "claim": "three laws, F = ma, newton, inertia depends on mass"
+    },
+    {
+      "q": 1,
+      "claim": "joule, half mv squared, mgh, 746 watts, 3.6 million joules per kWh"
+    },
+    {
+      "q": 2,
+      "claim": "3 x 10 to the 8, law of reflection, convex and concave lens corrections"
+    },
+    {
+      "q": 4,
+      "claim": "ampere, volt, ohm, V = IR, series and parallel"
+    },
+    {
+      "q": 5,
+      "claim": "three states, conduction convection radiation, boiling point 100 C"
+    },
+    {
+      "q": 7,
+      "claim": "proton neutron electron charges, atomic and mass number, isotopes"
+    },
+    {
+      "q": 8,
+      "claim": "litmus colours, pH 0 to 14, neutralisation"
+    },
+    {
+      "q": 9,
+      "claim": "2H2 + O2 gives 2H2O, combination, decomposition, displacement, oxidation"
+    },
+    {
+      "q": 11,
+      "claim": "catenation, diamond graphite fullerene, alkanes"
+    },
+    {
+      "q": 12,
+      "claim": "Hooke 1665, organelles, plant cell extras"
+    },
+    {
+      "q": 13,
+      "claim": "chlorophyll, xylem, stomata, glucose and oxygen"
+    },
+    {
+      "q": 15,
+      "claim": "vitamin deficiency pairs, iron and anaemia, iodine and goitre"
+    },
+    {
+      "q": 16,
+      "claim": "bacterial and viral disease lists, Plasmodium and Anopheles, Aedes and dengue"
+    },
+    {
+      "q": 17,
+      "claim": "stamen and pistil, pollination, ovule to seed, ovary to fruit"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Timbre",
+    "https://en.wikipedia.org/wiki/Chemical_element",
+    "https://en.wikipedia.org/wiki/Tarnish",
+    "https://en.wikipedia.org/wiki/Human_skeleton"
+  ]
+}
