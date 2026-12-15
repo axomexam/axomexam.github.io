@@ -1,0 +1,105 @@
+{
+  "batch": 20,
+  "file": "data/content/gk/assam-budget-flagship-schemes.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "method": "One article fetched (Orunodoi, the 1846 magazine) for the meaning of the name. No encyclopaedia article exists for the Orunodoi scheme, SVAYEM, Mission Basundhara, Nijut Moina, Atal Amrit Abhiyan or Amrit Brikhya Andolan, so the scheme details are unverified and flagged below.",
+  "counts": {
+    "high_risk_answers": 35,
+    "confirmed_by_source": 2,
+    "definitional_or_general": 12,
+    "no_source_found": 21,
+    "corrected": 1,
+    "note": "No answer was shown to be wrong, but most of the file could not be checked against a source, and one question asked for a figure that changes every budget."
+  },
+  "corrected": [
+    {
+      "q": 1,
+      "question": "What is the current monthly amount provided under the Orunodoi scheme?",
+      "was": "Rs 1,000 (index 1)",
+      "now": "What monthly amount did Orunodoi pay after it was raised from the initial Rs 830? -> Rs 1,000 (index 1)",
+      "why": "The monthly amount has been revised more than once, so 'current' has no fixed answer. The question now asks about the step from Rs 830 to Rs 1,000, which does not change.",
+      "source": "unverified"
+    },
+    {
+      "q": 2,
+      "question": "In which year was the Orunodoi scheme launched?",
+      "was": "December 2020, answering a question about a year",
+      "now": "In which month and year was the scheme launched? -> December 2020",
+      "why": "The stem asked for a year but the answer and the options carried a month and year, so the two now agree."
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 33,
+      "answer": "Sunrise",
+      "note": "'Orunodoi ... English: Sunrise'",
+      "source": "https://en.wikipedia.org/wiki/Orunodoi"
+    }
+  ],
+  "no_source_found": [
+    {
+      "q": 1,
+      "answer": "Rs 1,000 after Rs 830",
+      "why": "no source for the scheme amounts"
+    },
+    {
+      "q": 2,
+      "answer": "December 2020",
+      "why": "no article on the scheme"
+    },
+    {
+      "q": 4,
+      "answer": "Kanaklata Barua, Gohpur 1942",
+      "why": "not covered by the article fetched"
+    },
+    {
+      "q": 10,
+      "answer": "SVAYEM 2018",
+      "why": "no article on the scheme"
+    },
+    {
+      "q": 14,
+      "answer": "Atal Amrit Abhiyan 2018",
+      "why": "no article on the scheme; some reporting gives 2016, so this needs a state notification"
+    },
+    {
+      "q": 17,
+      "answer": "Jyotisman Aru Arogya as a health scheme",
+      "why": "the scheme name could not be found at all"
+    },
+    {
+      "q": 19,
+      "answer": "Mission Basundhara 2021",
+      "why": "no article on the scheme"
+    },
+    {
+      "q": 21,
+      "answer": "Amrit Brikhya Andolan 2021",
+      "why": "no article on the scheme"
+    },
+    {
+      "q": 24,
+      "answer": "Ajanta Neog, 2024-25 budget",
+      "why": "no article on the budget"
+    },
+    {
+      "q": 26,
+      "answer": "Rs 2.99 lakh crore",
+      "why": "no article on the budget"
+    },
+    {
+      "q": 29,
+      "answer": "Assam FRBM Act 2005",
+      "why": "no article fetched"
+    },
+    {
+      "q": 30,
+      "answer": "Nijut Moina",
+      "why": "no article on the scheme"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Orunodoi"
+  ]
+}
