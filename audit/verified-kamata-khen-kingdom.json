@@ -1,0 +1,152 @@
+{
+  "batch": 50,
+  "file": "data/content/gk/kamata-khen-kingdom.json",
+  "questions": 40,
+  "verified_on": "2026-12-15",
+  "shape": "flat multiple-choice bank: question_en/as, options_en/as, correct index, explanation_en/as",
+  "method": "All 40 questions were read with their answer and checked against the Kamata Kingdom, Khen dynasty, Nilambar and Alauddin Husain Shah articles.",
+  "counts": {
+    "high_risk_claims": 40,
+    "confirmed_by_source": 16,
+    "definitional_or_general": 24,
+    "corrected": 11,
+    "note": "Eleven defects, and the biggest one moved the founding date of the kingdom by thirty years."
+  },
+  "corrected": [
+    {
+      "q": 3,
+      "claim": "Sandhya shifted his capital in 1228",
+      "now": "about 1257",
+      "why": "The Kamata and Khen articles both date the move to about 1257, after Sandhya withstood Iuzbak's attack.",
+      "source": "https://en.wikipedia.org/wiki/Kamata_Kingdom"
+    },
+    {
+      "q": 4,
+      "claim": "Nasir-ud-din Mahmud attacked Kamarupa and forced the shift",
+      "now": "he led a campaign into the Bengal region in the 1220s; the attack that forced the shift was Iuzbak's",
+      "why": "The king whose attack Sandhya withstood was Malik Ikhtiyaruddin Iuzbak, killed in 1257. Nasir-ud-din Mahmud is a different figure, a son of Iltutmish.",
+      "source": "https://en.wikipedia.org/wiki/Kamata_Kingdom"
+    },
+    {
+      "q": 12,
+      "claim": "Nasir-ud-din Mahmud attacked Kamarupa around 1228",
+      "now": "Malik Ikhtiyaruddin Iuzbak attacked in 1257",
+      "why": "Same passage.",
+      "source": "https://en.wikipedia.org/wiki/Kamata_Kingdom"
+    },
+    {
+      "q": 33,
+      "claim": "Nasir-ud-din Mahmud's invasion was around 1228",
+      "now": "Iuzbak's invasion was in 1257",
+      "why": "Same passage, and the answer key was also pointing at the wrong option.",
+      "source": "https://en.wikipedia.org/wiki/Kamata_Kingdom"
+    },
+    {
+      "q": 14,
+      "claim": "the kingdom ran westward from the Karatoya",
+      "now": "the Karatoya was its western boundary",
+      "why": "The Karatoya is the western limit, not a point the kingdom extended westward from.",
+      "source": "https://en.wikipedia.org/wiki/Kamata_Kingdom"
+    },
+    {
+      "q": 11,
+      "claim": "Hari Mandal killed Daniyal",
+      "now": "Danyal was succeeded as governor by his son Musunder Ghazi",
+      "why": "No source carries Hari Mandal. The Assam Buranji account in the Husain Shah article has Danyal's son succeeding him.",
+      "source": "https://en.wikipedia.org/wiki/Alauddin_Husain_Shah"
+    },
+    {
+      "q": 21,
+      "claim": "Daniyal was killed around 1502",
+      "now": "Danyal's son had died before 1515",
+      "why": "Same reason: the succession account replaces the killing story.",
+      "source": "https://en.wikipedia.org/wiki/Alauddin_Husain_Shah"
+    },
+    {
+      "q": 29,
+      "claim": "Hari Mandal was a Koch chieftain",
+      "now": "an Afghan colony was left at Hajo to administer the conquest",
+      "why": "Hari Mandal appears in none of the sources; the Hajo colony does.",
+      "source": "https://en.wikipedia.org/wiki/Alauddin_Husain_Shah"
+    },
+    {
+      "q": 36,
+      "claim": "Daniyal was later killed by Hari Mandal",
+      "now": "Danyal was appointed viceregent of Kamatapur",
+      "why": "The appointment is documented, the killing is not.",
+      "source": "https://en.wikipedia.org/wiki/Alauddin_Husain_Shah"
+    },
+    {
+      "q": 20,
+      "claim": "Nilambar fell partly through betrayal",
+      "now": "the capital fell after a long siege by 24,000 men and a war flotilla",
+      "why": "The Husain Shah article gives the size of the force and the siege, and mentions no betrayal.",
+      "source": "https://en.wikipedia.org/wiki/Alauddin_Husain_Shah"
+    },
+    {
+      "q": 39,
+      "claim": "Nilambar fell because of betrayal within his ranks",
+      "now": "because of the scale of the Bengal army and the siege",
+      "why": "Same reason.",
+      "source": "https://en.wikipedia.org/wiki/Alauddin_Husain_Shah"
+    }
+  ],
+  "defects_found": [
+    {
+      "kind": "FACT",
+      "questions": 11,
+      "detail": "A wrong founding date, a wrong invader for the capital shift, a river used in the wrong direction, and a six question cluster built on a Hari Mandal who appears in no source.",
+      "fix": "Each replaced with the sourced claim; the Daniyal cluster was rebuilt on the documented succession and the Hajo colony."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 40,
+      "detail": "Twenty-nine English explanations restated the answer, twenty-seven Assamese ones did too, and fourteen Assamese answer fields differed from the option text.",
+      "fix": "All 40 rewritten in both languages."
+    }
+  ],
+  "integrity": "40 questions, 4 options each, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 0,
+      "claim": "Kamata emerged after the fall of the Kamarupa Pala dynasty",
+      "source": "https://en.wikipedia.org/wiki/Kamata_Kingdom"
+    },
+    {
+      "q": 2,
+      "claim": "the capital moved from Kamarupanagara to Kamatapur",
+      "source": "https://en.wikipedia.org/wiki/Kamata_Kingdom"
+    },
+    {
+      "q": 8,
+      "claim": "Alauddin Husain Shah ended the Khen dynasty in 1498",
+      "source": "https://en.wikipedia.org/wiki/Nilambar"
+    },
+    {
+      "q": 10,
+      "claim": "Danyal was appointed viceregent of Kamatapur",
+      "source": "https://en.wikipedia.org/wiki/Alauddin_Husain_Shah"
+    },
+    {
+      "q": 13,
+      "claim": "Kamarupanagara stood near North Guwahati",
+      "source": "https://en.wikipedia.org/wiki/Kamata_Kingdom"
+    },
+    {
+      "q": 23,
+      "claim": "Biswa Singha founded the Koch dynasty in 1515",
+      "source": "https://en.wikipedia.org/wiki/Kamata_Kingdom"
+    },
+    {
+      "q": 25,
+      "claim": "the Khen line ran from about the 1430s to 1498",
+      "source": "https://en.wikipedia.org/wiki/Khen_dynasty"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Kamata_Kingdom",
+    "https://en.wikipedia.org/wiki/Khen_dynasty",
+    "https://en.wikipedia.org/wiki/Nilambar",
+    "https://en.wikipedia.org/wiki/Alauddin_Husain_Shah"
+  ]
+}

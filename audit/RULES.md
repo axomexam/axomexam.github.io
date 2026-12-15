@@ -28,6 +28,9 @@ Repo root: the site repo. Working area: `audit/`.
 | R15 | **High-risk answers are verified against a source, and the check is recorded.** An answer that is a year, a number, a proper noun, or a "first / largest / only / oldest" claim must be confirmed in a fetched source, not from memory. Write the result to `audit/verified-<file-stem>.json` with the URL and a one-line note. "It looked right" is not verification: batch 6 passed its first pass with 0 errors and then yielded 3 real ones once the 163 high-risk answers were actually checked. |
 | R14 | **Check coverage before choosing a batch, and after closing one.** `python3 audit/coverage.py --next` names the next file; `--check` proves no file was audited twice, no ledger went stale and no file named by a ledger has vanished. Never re-audit a file that already has a ledger. If a second pass is genuinely needed, say why in the ledger and raise its batch number. |
 | R22 | **A title, epithet or founder claim needs a source before it stays.** Two titles in `bhakti-sufi-movements.json` - "Sultan-ul-Tariqat" and "Malik-ul-Ulama" for Bahauddin Zakariya - appear in no source I could find, while the record shows Iltutmish gave him "Shaikh-ul-Islam". Sufi hagiography is full of invented titles, so a title that cannot be sourced is replaced with one that can, not kept on the assumption that an exam book once said it. The same applies to founders: Radhasoami was keyed to Tulsi Sahib, but the movement was founded by Shiv Dayal Singh in Agra in 1861. |
+| R28 | **A story can survive in exam books while appearing in no source.** `kamata-khen-kingdom.json` had six questions on Hari Mandal killing the governor Danyal. Danyal is documented and so is his appointment; Hari Mandal appears nowhere, and the sourced account has Danyal's son succeeding him. When a cluster names a person no source mentions, the cluster is the defect. |
+| R26 | **A right year can carry a wrong event.** `kachari-kingdom.json` was right that 1536 mattered, but it said the Ahoms killed the Kachari king that year. Khunkhara fled with his son; the king who died was Detchung, the vassal the Ahoms had installed and who then rebelled. Check what happened, not only when. |
+| R27 | **When sources disagree on a date, ask about the part they agree on.** Krishnachandra is given as 1774-1813 in some places and 1790-1813 in others, so the two questions that used his reign now key on 1813, the end year, which every source gives. |
 | R24 | **A name that only late manuscripts carry is not a fact.** `chutiya-kingdom.json` built nine questions on Nitipal, Ratnadhwajpal and Dharmadhwajpal, names from the Chutiyar Rajar Vamsavali, a text the sources call spurious. The Buranjis do not mention Nitipal and the last king attested by inscriptions is Dhirnarayan. Where a name survives only in late tradition, either ask what the tradition says (a true question about a text) or switch to the attested name. Never present the traditional name as the historical fact. |
 | R25 | **A file can be built on a swapped-in fact.** Three questions in `chutiya-kingdom.json` gave the Chutiyas a descent from Bhima through Ghatotkacha, a claim that belongs to other royal families and appears nowhere in the Chutia sources. When a whole cluster of questions rests on one claim, check that claim before fixing the individual questions, because the cluster is the defect. |
 | R23 | **A question whose own answer says "no such thing exists" is broken.** Q47 asked which saint was linked to the "Dasamukha" doctrine and the keyed answer read "No such doctrine is central". Q32 asked who composed the Hamzanama and the keyed answer described a collection instead of a person. Rewrite the stem so the keyed answer is a real answer to a real question. |
@@ -216,8 +219,8 @@ missed batch somewhere:
 Measured 2026-12-15:
 
 ```
-audited files             48      2493 questions
-pending files           1324    117362 questions
+audited files             50      2573 questions
+pending files           1322    117282 questions
 total question files    1372    119855 questions
 ```
 
@@ -504,7 +507,9 @@ Ledger entry shape:
 | 46 | `gk/bihu-festival.json` | 4 | 1 | 3 | 0 | 1 | PASS | OK 4/4 | `report-batch-46.md` |
 | 47 | `gk/danava-dynasty.json` | 18 | 0 | 8 | 0 | 18 | PASS | OK 18/18 | `report-batch-47.md` |
 | 48 | `gk/chutiya-kingdom.json` | 40 | 9 | 40 | 0 | 40 | PASS | OK 38/40 | `report-batch-48.md` |
-| | **Total** | **2493** | **129** | **111** | **1563** | **0** | **48/48** | **OK 2039/2042** | |
+| 49 | `gk/kachari-kingdom.json` | 40 | 8 | 40 | 0 | 40 | PASS | OK 39/40 | `report-batch-49.md` |
+| 50 | `gk/kamata-khen-kingdom.json` | 40 | 11 | 40 | 0 | 40 | PASS | OK 40/40 | `report-batch-50.md` |
+| | **Total** | **2573** | **148** | **191** | **1643** | **0** | **50/50** | **OK 2118/2122** | |
 
 **Running total: 106 factual errors + 57 structural = 163 counted. 1,302 explanations improved, all in both languages.**
 The first 100 target is met. Batches 1-22 are pushed, and batches 23-30 went in with PR #88.
@@ -529,6 +534,8 @@ batch 38 was worse still: all 68 answers sat at A. Rebalanced to 17 per option. 
 batch 39 repeated batch 38 exactly: all 69 answers at A, 256 options in English, 6 explanations rewritten. The whole `computer` folder is coming from one generator with these three defects and clean facts.
 batch 40 is the largest file so far, 99 questions, and it held the same three defects: all 99 answers at A with a run of 99, 206 options in English, 60 explanations rewritten. Four files, 311 questions, zero factual errors and 674 options translated.
 batch 41 added the fifth computer file, 92 questions, with 294 options translated and 69 answers rebalanced. It also carried one corrupted English stem at Q84 that asked nothing, which was repaired. Five files, 403 questions, 968 options translated, still zero wrong answers.
+batch 50 moved the founding date of the Kamata kingdom by thirty years, from 1228 to about 1257, and found a six question cluster built on a person who appears in no source. 1228 is the year the Ahoms arrived, which is how the error slipped in.
+batch 49 is the companion piece to batch 48 and the two together settle where the Bhima descent claim belongs: kachari-kingdom carries it correctly, chutiya-kingdom carried a copy of it. The file also showed that a correct year can still hide a wrong event, which is now R26.
 batch 48 was the worst file so far: 9 factual errors in 40 questions, including a nine-question cluster built on names from a manuscript the sources call spurious. It also exposed two tool gaps: `audit_file.py` could not read the flat shape and reported all 40 explanations missing, and `report.py` could not diff it, so the first report undercounted the explanation rewrites as zero. Both tools now handle every shape in the repo.
 batch 47 is the counter-example to batch 45. danava-dynasty sits in the same folder, in the same shape, on the same legend, and has no factual error at all: the five king list, the Ghataka succession and the Sakta setting all match the sources. Its defects were eight answer fields carrying an alias and fifteen thin explanations. Assam history is not uniformly wrong, so each file still has to be read rather than assumed bad.
 batch 46 cleared the four question bihu-festival file, a stub rather than a damaged file: it covers the three Bihus and Uruka, which is the minimum, and the only factual slip was Kati Bihu being tied to transplantation instead of the growing season.
@@ -619,8 +626,8 @@ tracts`/`hills`, `Taxes`/`tax`, `The military`/`army`, `13`/`thirteen`,
 
 | | Files | Questions |
 |---|---|---|
-| Audited (has a ledger) | **48** | **2,493** |
-| Pending (no ledger) | **1324** | **117,362** |
+| Audited (has a ledger) | **50** | **2,573** |
+| Pending (no ledger) | **1322** | **117,282** |
 | Total | **1372** | **119,855** |
 
 `python3 audit/coverage.py --check` must print `PASS` before a batch is opened

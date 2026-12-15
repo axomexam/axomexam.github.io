@@ -1,0 +1,105 @@
+{
+  "batch": 50,
+  "file": "data/content/gk/kamata-khen-kingdom.json",
+  "questions": 40,
+  "shape": "flat multiple choice, four options, integer key",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/kamata-khen-kingdom.json --check -> PASS (40/40 clean)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS (A=10 25%, B=11 28%, C=8 20%, D=11 28%, longest run 3)",
+  "summary": {
+    "scanned": 40,
+    "wrong_found": 11,
+    "fixed": 11,
+    "already_correct": 29,
+    "removed": 0,
+    "factual_wrong": 11,
+    "structural_fixes": 40,
+    "question_level_fixes": 5,
+    "explanation_rewrites": 40,
+    "total_corrections": 56,
+    "language_fixes": 4,
+    "rebalanced": 0,
+    "note": "The founding date was thirty years off: Sandhya moved his capital about 1257, after withstanding Malik Ikhtiyaruddin Iuzbak, and not in 1228, which is the year the Ahoms arrived. The file credited the attack to Nasir-ud-din Mahmud, a different man. A six question cluster also rested on Hari Mandal killing the governor Danyal, a story none of the sources carry; the documented account has Danyal's son succeeding him as governor and an Afghan colony left at Hajo. Nilambar's defeat was put down to betrayal, where the sources describe a long siege by 24,000 men and a war flotilla."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kamata_Kingdom",
+    "https://en.wikipedia.org/wiki/Khen_dynasty",
+    "https://en.wikipedia.org/wiki/Nilambar",
+    "https://en.wikipedia.org/wiki/Alauddin_Husain_Shah"
+  ],
+  "factual_fixes": [
+    {
+      "q": 3,
+      "was": "capital shifted 1228",
+      "now": "about 1257"
+    },
+    {
+      "q": 4,
+      "was": "Nasir-ud-din Mahmud attacked Kamarupa",
+      "now": "he campaigned into Bengal; Iuzbak attacked Kamarupa"
+    },
+    {
+      "q": 12,
+      "was": "Nasir-ud-din Mahmud, 1228",
+      "now": "Malik Ikhtiyaruddin Iuzbak, 1257"
+    },
+    {
+      "q": 33,
+      "was": "Nasir-ud-din Mahmud, 1228",
+      "now": "Iuzbak, 1257"
+    },
+    {
+      "q": 14,
+      "was": "from the Karatoya westward",
+      "now": "the Karatoya was the western boundary"
+    },
+    {
+      "q": 11,
+      "was": "Hari Mandal killed Daniyal",
+      "now": "Musunder Ghazi succeeded his father"
+    },
+    {
+      "q": 21,
+      "was": "Daniyal killed c. 1502",
+      "now": "his son had died before 1515"
+    },
+    {
+      "q": 29,
+      "was": "Hari Mandal was a Koch chieftain",
+      "now": "an Afghan colony at Hajo"
+    },
+    {
+      "q": 36,
+      "was": "Daniyal killed by Hari Mandal",
+      "now": "Danyal appointed viceregent"
+    },
+    {
+      "q": 20,
+      "was": "betrayal",
+      "now": "a long siege by a large army and flotilla"
+    },
+    {
+      "q": 39,
+      "was": "betrayal within his ranks",
+      "now": "the scale of the Bengal army and the siege"
+    }
+  ],
+  "question_fixes": [
+    {
+      "q": 33,
+      "now": "answer key moved from 1228 to 1257, the option the corrected stem points at"
+    },
+    {
+      "q": 37,
+      "now": "option text still carried the old 1228 date and was corrected to 1257"
+    }
+  ],
+  "language_fixes": 4,
+  "rebalanced": 0,
+  "verification": {
+    "file": "audit/verified-kamata-khen-kingdom.json",
+    "high_risk": 40,
+    "confirmed_by_source": 16,
+    "corrected": 11
+  }
+}
