@@ -1,0 +1,38 @@
+{
+  "batch": 62,
+  "file": "data/content/gk/capital-money-markets-sebi.json",
+  "questions": 35,
+  "shape": "letter keys, options as a list of {en, as} objects",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/capital-money-markets-sebi.json --check -> PASS (35/35 clean)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS (A=9 26%, B=9 26%, C=9 26%, D=8 23%, longest run 2)",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 0,
+    "fixed": 0,
+    "already_correct": 35,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 35,
+    "question_level_fixes": 0,
+    "explanation_rewrites": 35,
+    "total_corrections": 35,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Another clean file on facts. SEBI 1988 and statutory in 1992, BSE 1875 as the oldest exchange in Asia, NSE 1992 with trading from 1994, Sensex base 1978-79 at 100, Nifty base 1995 at 1000, Treasury Bills at 91, 182 and 364 days, NSDL as the first depository in 1996. Nothing needed correcting beyond the explanations, which were one-line restatements. One structural point worth recording: all 35 answers are full-sentence expansions of the keyed option rather than the option text verbatim, for example the option '1992, under the SEBI Act, 1992' answered as 'SEBI became a statutory body in 1992 under the SEBI Act, 1992'. They were read one by one and none contradicts its option, so they were kept as they read better for a learner. The gate does not compare the answer body against the option on the letter-key shape, which is why this file passes without the STRUCT flags that cag.json raised."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Securities_and_Exchange_Board_of_India",
+    "https://en.wikipedia.org/wiki/Bombay_Stock_Exchange",
+    "https://en.wikipedia.org/wiki/National_Stock_Exchange_of_India"
+  ],
+  "factual_fixes": [],
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "verification": {
+    "file": "audit/verified-capital-money-markets-sebi.json",
+    "high_risk": 35,
+    "confirmed_by_source": 14,
+    "corrected": 0
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "batch": 64,
+  "file": "data/content/gk/charit-puthis-early-prose.json",
+  "questions": 37,
+  "verified_on": "2026-12-15",
+  "shape": "letter key shape: q{en,as}, a{en,as}, options as a list of {en, as}, integer correct, explanation{en,as}",
+  "method": "All 37 questions were read with their answer and checked against the Bhattadeva, Assamese literature and Sankardev articles.",
+  "counts": {
+    "high_risk_claims": 37,
+    "confirmed_by_source": 15,
+    "definitional_or_general": 22,
+    "corrected": 2,
+    "note": "The earliest-prose answer was one author too late, and one question rested on a title no source carries."
+  },
+  "corrected": [
+    {
+      "q": 3,
+      "claim": "the Katha Guru Charit is the earliest prose work in Assamese",
+      "now": "Bhaktiratnakar-katha by Gopala Charana Dwija is the earliest",
+      "why": "The Bhattadeva article says Bhaktiratnakar-katha preceded Bhattadeva's works and that his and Gopala Charana Dvija's sixteenth-century works are the earliest prose in Indian languages.",
+      "source": "https://en.wikipedia.org/wiki/Bhattadeva"
+    },
+    {
+      "q": 36,
+      "claim": "the Katha Guru was written by Rama Saraswati or the Thakur brothers",
+      "now": "Gopala Charana Dwija translated the Sanskrit Bhaktiratnakar into Assamese prose",
+      "why": "No source records a text called Katha Guru, and Rama Saraswati is not linked to it. The documented prose rendering is Gopala Charana Dwija's.",
+      "source": "https://en.wikipedia.org/wiki/Bhattadeva"
+    }
+  ],
+  "defects_found": [
+    {
+      "kind": "FACT",
+      "questions": 2,
+      "detail": "The earliest-prose claim stopped one author short, at the Katha Guru Charit, when Gopala Charana Dwija's Bhaktiratnakar-katha came first. A second question asked about a Katha Guru that no source lists.",
+      "fix": "Both rebuilt around the documented text and its author."
+    },
+    {
+      "kind": "EXPL",
+      "questions": 19,
+      "detail": "Eighteen Assamese and eleven English explanations restated the answer, and eleven Assamese ones were under the threshold.",
+      "fix": "All 37 rewritten in both languages."
+    }
+  ],
+  "integrity": "37 questions, 4 options each, integer keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 10,
+      "claim": "Bhattadeva is called the father of Assamese prose",
+      "source": "https://en.wikipedia.org/wiki/Bhattadeva"
+    },
+    {
+      "q": 11,
+      "claim": "his works are the first substantial Assamese prose",
+      "source": "https://en.wikipedia.org/wiki/Bhattadeva"
+    },
+    {
+      "q": 16,
+      "claim": "the Bhakti Ratnakar is Sankardev's Sanskrit treatise",
+      "source": "https://en.wikipedia.org/wiki/Sankardev"
+    },
+    {
+      "q": 25,
+      "claim": "the Saptakanda Ramayana of Madhava Kandali is in verse",
+      "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Bhattadeva",
+    "https://en.wikipedia.org/wiki/Assamese_literature",
+    "https://en.wikipedia.org/wiki/Sankardev"
+  ]
+}

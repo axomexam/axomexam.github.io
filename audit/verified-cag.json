@@ -1,0 +1,67 @@
+{
+  "batch": 61,
+  "file": "data/content/gk/cag.json",
+  "questions": 25,
+  "verified_on": "2026-12-15",
+  "shape": "named-key shape: question_en/as, answer_en/as, options as a list of {en, as}, integer correct, explanation{en,as}",
+  "method": "All 25 questions were read with their answer and checked against the Comptroller and Auditor General of India article.",
+  "counts": {
+    "high_risk_claims": 25,
+    "confirmed_by_source": 12,
+    "definitional_or_general": 13,
+    "corrected": 0,
+    "note": "Every factual answer here was already right. The work was the explanations and the answer text."
+  },
+  "corrected": [],
+  "defects_found": [
+    {
+      "kind": "EXPL",
+      "questions": 22,
+      "detail": "Sixteen English and fifteen Assamese explanations were under the threshold, and thirteen Assamese ones restated the answer.",
+      "fix": "All 25 rewritten in both languages, with the article and clause behind each answer."
+    },
+    {
+      "kind": "STRUCT",
+      "questions": 3,
+      "detail": "Three answers were paraphrases of the keyed option instead of the option text, so the answer and the option disagreed word for word.",
+      "fix": "Answers aligned to the keyed option, and the terse 'No' option on Q19 was written out in full."
+    },
+    {
+      "kind": "LANG",
+      "questions": 2,
+      "detail": "Assamese carried Bengali numerals.",
+      "fix": "Normalised to ASCII across the file."
+    }
+  ],
+  "integrity": "25 questions, 4 options each, integer keys preserved, no question removed, format byte-identical to HEAD.",
+  "confirmed": [
+    {
+      "q": 0,
+      "claim": "Article 148 establishes the office",
+      "source": "https://en.wikipedia.org/wiki/Comptroller_and_Auditor_General_of_India"
+    },
+    {
+      "q": 3,
+      "claim": "six years or the age of 65",
+      "source": "https://en.wikipedia.org/wiki/Comptroller_and_Auditor_General_of_India"
+    },
+    {
+      "q": 4,
+      "claim": "removal follows a Supreme Court judge",
+      "source": "https://en.wikipedia.org/wiki/Comptroller_and_Auditor_General_of_India"
+    },
+    {
+      "q": 10,
+      "claim": "V. Narahari Rao was the first CAG",
+      "source": "https://en.wikipedia.org/wiki/Comptroller_and_Auditor_General_of_India"
+    },
+    {
+      "q": 24,
+      "claim": "Article 149 sets out the duties",
+      "source": "https://en.wikipedia.org/wiki/Comptroller_and_Auditor_General_of_India"
+    }
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Comptroller_and_Auditor_General_of_India"
+  ]
+}
