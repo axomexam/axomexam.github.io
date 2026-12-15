@@ -1,0 +1,54 @@
+{
+  "batch": 65,
+  "file": "data/content/gk/charyapada-folk-songs.json",
+  "questions": 37,
+  "shape": "letter keys, options as a list of {en, as} objects",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py data/content/gk/charyapada-folk-songs.json --check -> PASS (37/37 clean)",
+  "answer_positions": "python3 audit/answer_positions.py -> PASS (A=9 24%, B=10 27%, C=9 24%, D=9 24%, longest run 2)",
+  "summary": {
+    "scanned": 37,
+    "wrong_found": 3,
+    "fixed": 3,
+    "already_correct": 34,
+    "removed": 0,
+    "factual_wrong": 3,
+    "structural_fixes": 37,
+    "question_level_fixes": 3,
+    "explanation_rewrites": 37,
+    "total_corrections": 40,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "The Charyapada questions were all right, down to the detail that Luipa came from Kamarupa and wrote two charyas. The errors were in the folk song half. Kushan geet was described as a grinding song when Kushan is a Rajbongshi folk drama of the Ramayana named after Kush, and Folk-Literature of Assam was credited to Birinchi Kumar Barua when it is Praphulladatta Goswami's 1954 survey. One manuscript date, 1538, appears in no source and the question was rebuilt on the manuscript's present home."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Charyapada",
+    "https://en.wikipedia.org/wiki/Kushan_dance",
+    "https://en.wikipedia.org/wiki/Assam"
+  ],
+  "factual_fixes": [
+    {
+      "q": 9,
+      "was": "manuscript dated 1538 AD",
+      "now": "preserved in the National Archives of Nepal"
+    },
+    {
+      "q": 21,
+      "was": "Kushan = grinding song",
+      "now": "Rajbongshi folk drama of the Ramayana"
+    },
+    {
+      "q": 34,
+      "was": "Folk-Literature of Assam by Barua",
+      "now": "by Praphulladatta Goswami, 1954"
+    }
+  ],
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "verification": {
+    "file": "audit/verified-charyapada-folk-songs.json",
+    "high_risk": 37,
+    "confirmed_by_source": 14,
+    "corrected": 3
+  }
+}

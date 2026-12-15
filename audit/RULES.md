@@ -29,6 +29,8 @@ Repo root: the site repo. Working area: `audit/`.
 | R14 | **Check coverage before choosing a batch, and after closing one.** `python3 audit/coverage.py --next` names the next file; `--check` proves no file was audited twice, no ledger went stale and no file named by a ledger has vanished. Never re-audit a file that already has a ledger. If a second pass is genuinely needed, say why in the ledger and raise its batch number. |
 | R22 | **A title, epithet or founder claim needs a source before it stays.** Two titles in `bhakti-sufi-movements.json` - "Sultan-ul-Tariqat" and "Malik-ul-Ulama" for Bahauddin Zakariya - appear in no source I could find, while the record shows Iltutmish gave him "Shaikh-ul-Islam". Sufi hagiography is full of invented titles, so a title that cannot be sourced is replaced with one that can, not kept on the assumption that an exam book once said it. The same applies to founders: Radhasoami was keyed to Tulsi Sahib, but the movement was founded by Shiv Dayal Singh in Agra in 1861. |
 | R35 | **An estimate has a unit and a period.** `british-economic-land-policies.json` gave Naoroji's drain as 15 million pounds a year; his book gives 200 to 300 million in total. A total turned into an annual figure is a different claim, and a wrong one. |
+| R42 | **A famous title usually belongs to one campaign.** Rajendra I was given Gangaikonda for the Sri Vijaya voyage; the title comes from the Gangetic expedition. When a king carries several titles, match each title to its own war. |
+| R41 | **A folk form described by its occasion can hide what it is.** `charyapada-folk-songs.json` called Kushan a song for grinding paddy, when Kushan is a Rajbongshi folk drama of the Ramayana. For a named folk form, find the form before the occasion: drama, work song, lullaby, lament. |
 | R40 | **Earliest claims usually stop one author short.** `charit-puthis-early-prose.json` named the Katha Guru Charit as the first Assamese prose, but Gopala Charana Dwija's Bhaktiratnakar-katha came before it. A claim about the first anything needs the source to say "first", not just "early". |
 | R39 | **An answer must not contradict its option.** On the named-key shape the gate compares answer to option and `cag.json` failed it three times, so those were aligned and the terse 'No' option was written out. On the letter-key shape the answer body is a fuller sentence and the gate compares the option to itself, so a longer answer is allowed, but every one must be read against its option: `capital-money-markets-sebi.json` has 35 such expansions and all 35 were checked. |
 | R38 | **A coup read backwards flips two questions.** `burmese-invasions.json` had Chandrakanta deposed in 1819 when the Burmese had removed Purandar and put Chandrakanta back. One event, two questions wrong in opposite directions. When a sequence reverses who lost and who gained, check both sides. |
@@ -231,8 +233,8 @@ missed batch somewhere:
 Measured 2026-12-15:
 
 ```
-audited files             64      3188 questions
-pending files           1308    116667 questions
+audited files             66      3284 questions
+pending files           1306    116571 questions
 total question files    1372    119855 questions
 ```
 
@@ -535,7 +537,9 @@ Ledger entry shape:
 | 62 | `gk/capital-money-markets-sebi.json` | 35 | 0 | 35 | 0 | 35 | PASS | OK 35/35 | `report-batch-62.md` |
 | 63 | `gk/central-flagship-welfare-schemes.json` | 35 | 0 | 35 | 0 | 35 | PASS | OK 35/35 | `report-batch-63.md` |
 | 64 | `gk/charit-puthis-early-prose.json` | 37 | 2 | 37 | 0 | 37 | PASS | OK 37/37 | `report-batch-64.md` |
-| | **Total** | **3188** | **196** | **737** | **2193** | **0** | **64/64** | **OK 2727/2737** | |
+| 65 | `gk/charyapada-folk-songs.json` | 37 | 3 | 37 | 0 | 37 | PASS | OK 37/37 | `report-batch-65.md` |
+| 66 | `gk/chola-south-kingdoms.json` | 59 | 3 | 59 | 0 | 59 | PASS | OK 59/59 | `report-batch-66.md` |
+| | **Total** | **3284** | **202** | **833** | **2289** | **0** | **66/66** | **OK 2823/2833** | |
 
 **Running total: 106 factual errors + 57 structural = 163 counted. 1,302 explanations improved, all in both languages.**
 The first 100 target is met. Batches 1-22 are pushed, and batches 23-30 went in with PR #88.
@@ -655,8 +659,8 @@ tracts`/`hills`, `Taxes`/`tax`, `The military`/`army`, `13`/`thirteen`,
 
 | | Files | Questions |
 |---|---|---|
-| Audited (has a ledger) | **64** | **3,188** |
-| Pending (no ledger) | **1308** | **116,667** |
+| Audited (has a ledger) | **66** | **3,284** |
+| Pending (no ledger) | **1306** | **116,571** |
 | Total | **1372** | **119,855** |
 
 `python3 audit/coverage.py --check` must print `PASS` before a batch is opened
