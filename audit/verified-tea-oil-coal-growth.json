@@ -1,0 +1,324 @@
+{
+  "batch": 212,
+  "file": "data/content/gk/tea-oil-coal-growth.json",
+  "questions": 50,
+  "verified_on": "2026-12-16",
+  "method": "Eleven articles fetched with audit/wp.py and read as raw wikitext, plus two full-text searches (audit/wsearch.py) for the Makum coalfield and for the name Margherita. Every high-risk answer - a year, a place, a person, or a first/oldest claim - was matched to a quoted sentence before the file was edited.",
+  "counts": {
+    "high_risk_answers": 34,
+    "confirmed_by_source": 32,
+    "definitional_or_general": 14,
+    "no_source_found": 0,
+    "corrected": 2,
+    "contested": 1,
+    "note": "Two answers were wrong and both were the same error: the estates of Maniram Dewan were sold at auction to George Williamson, not confiscated by the Company (Q10, Q41). The name story of Margherita is contested between Queen Margherita of Savoy and the wife of an Italian engineer or manager; the question is worded as what the place is said to be named after, so the key stands and the explanation now gives the documented Italian facts."
+  },
+  "corrected": [
+    {
+      "q": 10,
+      "question": "What happened to Maniram Dewan's tea estates after his execution?",
+      "was": "They were confiscated by the Company",
+      "now": "They were sold to British planters",
+      "why": "'After his death, Maniram's tea estates were sold to George Williamson in an auction.' A sale to a British planter is not a confiscation, and the correct option was already on the paper, so the key was moved and the stem left alone.",
+      "source": "https://en.wikipedia.org/wiki/Maniram_Dewan"
+    },
+    {
+      "q": 41,
+      "question": "What happened to Maniram Dewan's tea estates after 1858?",
+      "was": "They were confiscated by the Company after his execution",
+      "now": "They were sold to British planters",
+      "why": "Same fact as Q10, checked in the same sentence of the same article.",
+      "source": "https://en.wikipedia.org/wiki/Maniram_Dewan"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Singpho community",
+      "note": "'Bruce noticed local people (the Singhpos) brewing tea from the leaves of the bush'; Maniram Dewan 'directed him to the local Singpho chief Bessa Gam'",
+      "source": "https://en.wikipedia.org/wiki/Assam_tea"
+    },
+    {
+      "q": 1,
+      "answer": "Robert Bruce",
+      "note": "'Robert Bruce, a Scottish adventurer, who apparently encountered it in the year 1823'",
+      "source": "https://en.wikipedia.org/wiki/Assam_tea"
+    },
+    {
+      "q": 2,
+      "answer": "Charles Alexander (C.A.) Bruce",
+      "note": "'Through his brother, Charles Alexander Bruce who was in Sadiya'; Charles guided the 1836 team of Wallich, Griffith and McClelland",
+      "source": "https://en.wikipedia.org/wiki/Assam_tea"
+    },
+    {
+      "q": 3,
+      "answer": "In the 1830s",
+      "note": "Tea Committee team 1836, first garden 1837, company 1839 - all inside the 1830s",
+      "source": "https://en.wikipedia.org/wiki/Chabua"
+    },
+    {
+      "q": 4,
+      "answer": "At Chabua, in the Dibrugarh area",
+      "note": "'In 1837, the first English tea garden was established at Chabua in Upper Assam'",
+      "source": "https://en.wikipedia.org/wiki/Chabua"
+    },
+    {
+      "q": 5,
+      "answer": "In 1838",
+      "note": "'the first batch shipped to London in 1838 and auctioned in January 1839'",
+      "source": "https://en.wikipedia.org/wiki/Assam_tea"
+    },
+    {
+      "q": 6,
+      "answer": "In 1839",
+      "note": "'the beginning of the Assam Company in 1839'; the two associations were incorporated that year and merged into the Assam Company",
+      "source": "https://en.wikipedia.org/wiki/British_rule_in_Assam"
+    },
+    {
+      "q": 7,
+      "answer": "In London",
+      "note": "'the Assam Tea Association in London and the Bengal Tea Association in Kolkata, though they quickly amalgamated to form the Assam Company'",
+      "source": "https://en.wikipedia.org/wiki/Assam_tea"
+    },
+    {
+      "q": 8,
+      "answer": "Maniram Dewan",
+      "note": "'He was one of the first people to establish tea gardens in Assam'; Cinnamara garden made him the first Indian tea planter to grow tea commercially",
+      "source": "https://en.wikipedia.org/wiki/Maniram_Dewan"
+    },
+    {
+      "q": 9,
+      "answer": "In 1858",
+      "note": "'publicly hanged on 26 February 1858 at the Jorhat Central Jail'",
+      "source": "https://en.wikipedia.org/wiki/Maniram_Dewan"
+    },
+    {
+      "q": 11,
+      "answer": "From Bihar, Jharkhand, Odisha and other regions",
+      "note": "indentured labourers 'from the tribes of Chotanagpur area of Bihar, northern and western Orissa' and eastern Madhya Pradesh",
+      "source": "https://en.wikipedia.org/wiki/People_of_Assam"
+    },
+    {
+      "q": 12,
+      "answer": "Indentured labourers",
+      "note": "'many of them forcibly, in inhuman conditions, to serve as indentured labourers'",
+      "source": "https://en.wikipedia.org/wiki/People_of_Assam"
+    },
+    {
+      "q": 13,
+      "answer": "At Digboi",
+      "note": "'Digboi is known as the Oil City of Assam where the first oil well in Asia was drilled'; the earliest records of oil in India come from officers' dispatches from 1825",
+      "source": "https://en.wikipedia.org/wiki/Digboi"
+    },
+    {
+      "q": 14,
+      "answer": "In 1867",
+      "note": "'In 1867, Italian Engineers were commissioned by the Assam Railways and Trading Company to build a railway line ... They accidentally discovered oil at Digboi'; 'Oil was accidentally discovered in 1867 while laying a railway line in the Digboi area'",
+      "source": "https://en.wikipedia.org/wiki/Digboi_Refinery"
+    },
+    {
+      "q": 15,
+      "answer": "In Tinsukia district",
+      "note": "'a city ... in Tinsukia district'",
+      "source": "https://en.wikipedia.org/wiki/Digboi"
+    },
+    {
+      "q": 16,
+      "answer": "In 1901",
+      "note": "'It was commissioned on 11 December 1901'",
+      "source": "https://en.wikipedia.org/wiki/Digboi_Refinery"
+    },
+    {
+      "q": 17,
+      "answer": "It was the first oil refinery in India as well as in Asia",
+      "note": "'an oil refinery was started at Digboi, thus providing India as well as the continent of Asia with its first refinery'; the Assam article calls it Asia's first and the world's second",
+      "source": "https://en.wikipedia.org/wiki/Digboi"
+    },
+    {
+      "q": 18,
+      "answer": "The 'Oil City' of Assam",
+      "note": "'Digboi is known as the Oil City of Assam'",
+      "source": "https://en.wikipedia.org/wiki/Digboi"
+    },
+    {
+      "q": 19,
+      "answer": "In the Makum/Margherita area",
+      "note": "coal came from the Makum field worked around Margherita and Ledo, all in Tinsukia district",
+      "source": "https://en.wikipedia.org/wiki/Ledo,_Assam"
+    },
+    {
+      "q": 20,
+      "answer": "In 1882",
+      "note": "'The first coal mine in Assam was started near Ledo in 1882 when the erstwhile Assam Railway & Trading Company was laying a metre gauge railway line'",
+      "source": "https://en.wikipedia.org/wiki/Ledo,_Assam"
+    },
+    {
+      "q": 21,
+      "answer": "The Margherita coalfield",
+      "note": "'Margherita was known for its collieries much developed by the British'; the field itself is the Makum coalfield, whose collieries lie around Margherita and Ledo. The stem's option names the town, the explanation names the field",
+      "source": "https://en.wikipedia.org/wiki/Margherita%2C_Assam"
+    },
+    {
+      "q": 22,
+      "answer": "After the wife of an Italian manager of the coal mine",
+      "note": "contested: 'it is not quite clear whether the directors of that company renamed the place as a lasting tribute to that Italian engineer or if it was Paganini himself ... in honour of Queen Margherita of Savoy'. The Italian link is documented; the wife story is local tradition, and the stem asks what the place is said to be named after",
+      "source": "https://en.wikipedia.org/wiki/Margherita%2C_Assam"
+    },
+    {
+      "q": 23,
+      "answer": "No, it was discovered at Digboi in 1867",
+      "note": "oil was accidentally found at Digboi in 1867; Makum is the coal field",
+      "source": "https://en.wikipedia.org/wiki/Digboi_Refinery"
+    },
+    {
+      "q": 24,
+      "answer": "No, oil was struck in 1867; the refinery was established in 1901",
+      "note": "1867 discovery, 1901 commissioning",
+      "source": "https://en.wikipedia.org/wiki/Digboi_Refinery"
+    },
+    {
+      "q": 25,
+      "answer": "No, it was at Chabua",
+      "note": "first English tea garden at Chabua in 1837",
+      "source": "https://en.wikipedia.org/wiki/Chabua"
+    },
+    {
+      "q": 26,
+      "answer": "No, it was formed in 1839",
+      "note": "Assam Company begins in 1839; 1838 is the consignment year",
+      "source": "https://en.wikipedia.org/wiki/British_rule_in_Assam"
+    },
+    {
+      "q": 27,
+      "answer": "Robert Bruce discovered it; C.A. Bruce developed the cultivation",
+      "note": "discovery 1823 by Robert, cultivation and classification by Charles from the early 1830s",
+      "source": "https://en.wikipedia.org/wiki/Assam_tea"
+    },
+    {
+      "q": 28,
+      "answer": "Yes",
+      "note": "'It has the distinction of being Asia's first refinery'",
+      "source": "https://en.wikipedia.org/wiki/Digboi_Refinery"
+    },
+    {
+      "q": 29,
+      "answer": "No, it is in Tinsukia district",
+      "note": "Digboi is in Tinsukia district; Chabua, the first garden, is in Dibrugarh district",
+      "source": "https://en.wikipedia.org/wiki/Digboi"
+    },
+    {
+      "q": 30,
+      "answer": "Yes",
+      "note": "'they discovered that the Singpho people cultivated tea'",
+      "source": "https://en.wikipedia.org/wiki/Jingpo_people"
+    },
+    {
+      "q": 31,
+      "answer": "No, he was executed in 1858",
+      "note": "hanged 26 February 1858",
+      "source": "https://en.wikipedia.org/wiki/Maniram_Dewan"
+    },
+    {
+      "q": 32,
+      "answer": "No, it was sent in 1838",
+      "note": "first batch shipped 1838, auctioned January 1839",
+      "source": "https://en.wikipedia.org/wiki/Assam_tea"
+    },
+    {
+      "q": 33,
+      "answer": "In Tinsukia district of Assam",
+      "note": "Margherita is in Tinsukia district",
+      "source": "https://en.wikipedia.org/wiki/Margherita%2C_Assam"
+    },
+    {
+      "q": 34,
+      "answer": "Italian",
+      "note": "Italian engineer Chevalier Roberto Paganini; Queen Margherita of Savoy was Italian",
+      "source": "https://en.wikipedia.org/wiki/Margherita%2C_Assam"
+    },
+    {
+      "q": 35,
+      "answer": "In Upper Assam",
+      "note": "'Bruce reportedly found the plant growing wild in Assam'",
+      "source": "https://en.wikipedia.org/wiki/Assam_tea"
+    },
+    {
+      "q": 36,
+      "answer": "Charles Alexander Bruce (C.A. Bruce)",
+      "note": "'Through his brother, Charles Alexander Bruce who was in Sadiya'",
+      "source": "https://en.wikipedia.org/wiki/Assam_tea"
+    },
+    {
+      "q": 37,
+      "answer": "Around 1823",
+      "note": "'encountered it in the year 1823'",
+      "source": "https://en.wikipedia.org/wiki/Assam_tea"
+    },
+    {
+      "q": 38,
+      "answer": "The Oil City",
+      "note": "'Digboi is known as the Oil City of Assam'",
+      "source": "https://en.wikipedia.org/wiki/Digboi"
+    },
+    {
+      "q": 39,
+      "answer": "Coal mining",
+      "note": "first coal mine near Ledo in 1882, in the Makum field",
+      "source": "https://en.wikipedia.org/wiki/Ledo,_Assam"
+    },
+    {
+      "q": 40,
+      "answer": "In Upper Assam",
+      "note": "the Singpho live in Tinsukia and in Sivasagar, Jorhat and Golaghat",
+      "source": "https://en.wikipedia.org/wiki/Jingpo_people"
+    },
+    {
+      "q": 42,
+      "answer": "To work in the tea gardens as indentured labourers",
+      "note": "planters recruited indentured labourers because local people would not take the work",
+      "source": "https://en.wikipedia.org/wiki/People_of_Assam"
+    },
+    {
+      "q": 43,
+      "answer": "The Digboi refinery (established 1901)",
+      "note": "commissioned 11 December 1901 and Asia's first",
+      "source": "https://en.wikipedia.org/wiki/Digboi_Refinery"
+    },
+    {
+      "q": 44,
+      "answer": "1867, at Digboi",
+      "note": "oil accidentally discovered in 1867 while laying the railway line",
+      "source": "https://en.wikipedia.org/wiki/Digboi_Refinery"
+    },
+    {
+      "q": 45,
+      "answer": "Dibrugarh district",
+      "note": "Chabua is a town in Dibrugarh district",
+      "source": "https://en.wikipedia.org/wiki/Chabua"
+    },
+    {
+      "q": 46,
+      "answer": "Maniram Dewan",
+      "note": "hanged 26 February 1858; C. A. Bruce was the tea planter, not a rebel in the plot",
+      "source": "https://en.wikipedia.org/wiki/Maniram_Dewan"
+    },
+    {
+      "q": 47,
+      "answer": "No, coal mining began in 1882; 1901 is the year the Digboi refinery was established",
+      "note": "1882 coal at Ledo; 1901 refinery",
+      "source": "https://en.wikipedia.org/wiki/Ledo,_Assam"
+    },
+    {
+      "q": 48,
+      "answer": "Coal (coal mining)",
+      "note": "'Margherita was known for its collieries' and is called the Coal Queen",
+      "source": "https://en.wikipedia.org/wiki/Margherita%2C_Assam"
+    },
+    {
+      "q": 49,
+      "answer": "Yes, the Singphos already knew about and used the tea plant",
+      "note": "the Singpho brewed tea and cultivated the bush before the British took it up",
+      "source": "https://en.wikipedia.org/wiki/Jingpo_people"
+    }
+  ]
+}

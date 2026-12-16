@@ -1,0 +1,47 @@
+{
+  "batch": 215,
+  "file": "data/content/gk/tiger-biosphere-reserves-assam.json",
+  "questions": 26,
+  "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}; no total_questions key",
+  "audited_at": "2026-12-16",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (26/26 clean, no advisory)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "positions": "python3 audit/answer_positions.py -> PASS (A 7/27%, B 7/27%, C 6/23%, D 6/23%, longest run 2)",
+  "removal": "python3 audit/no_removal.py -> PASS (26 questions, 104 options, none removed)",
+  "dup": "python3 audit/dup_answers.py -> no group involves this file",
+  "superlatives": "Q15 (largest tiger reserve of Assam by area) survives with the NTCA table as its source: Manas 2,837.10 sq km against Kaziranga 1,173.58, Orang 492.46 and Nameri 464.00. Q25 ('highest priority reserve') was a ranking no source gives and was rewritten as the UNESCO World Heritage question.",
+  "summary": {
+    "scanned": 26,
+    "wrong_found": 2,
+    "fixed": 26,
+    "already_correct": 0,
+    "removed": 0,
+    "factual_wrong": 2,
+    "structural_fixes": 6,
+    "question_level_fixes": 8,
+    "explanation_rewrites": 26,
+    "total_corrections": 8,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Two answers were wrong. Q1 keyed the set Manas, Nameri, Orang and Dehing-Patkai, which leaves out Kaziranga and adds a park that is not a tiger reserve; the NTCA table lists Assam's four as Manas (1973-74), Nameri (1999-2000), Kaziranga (2008-09) and Orang (2016), so the key moved to the option that names those four. Q12 asked for the 'key protected animal' of Nameri and keyed the tiger while the white-winged wood duck sat on the same paper as a Nameri specialty; the stem now asks which of the four is a bird, and the key is the wood duck. Six more stems had to move because Dehing-Patkai is a national park and not a tiger reserve (Q5, Q6), because the Manas figures are the tiger reserve's and not the biosphere reserve's (Q19), because the reserve borders Bhutan and not Arunachal Pradesh (Q20), because all four reserves were once sanctuaries so Q24 had four true options until it was pinned to the 13 April 1999 national park notification, and because Q25 asked for a 'highest priority' ranking no source publishes. All twenty-six explanations were tautologies or under the floor and were rewritten in both languages."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tiger_reserves_of_India - Assam rows: Manas 1973-74, core 526.22 + buffer 2,310.88 = 2,837.10 sq km; Nameri 1999-00, 464.00; Kaziranga 2008-09, 1,173.58; Orang 2016, 79.28 + 413.18 = 492.46; 'the smallest is Orang in Assam, with an area of 492 km2'; 58 reserves as of 2025",
+    "https://en.wikipedia.org/wiki/Manas_National_Park - 'Manas Biosphere Reserve was declared in 1989'; 'declared a World Heritage Site in 1985'; 'borders the Royal Manas National Park in Bhutan'; 'declared as a world heritage site in danger' in 1992; alt name 'Manas biosphere Reserve'; Manas Wildlife Sanctuary declared 1 October 1928; golden langur and pygmy hog among the endemics",
+    "https://en.wikipedia.org/wiki/Nameri_National_Park - habitat for Bengal tiger, white winged wood duck, great pied hornbill, ibisbill",
+    "https://en.wikipedia.org/wiki/Orang_National_Park - 'established as a sanctuary in 1985 and declared a national park on 13 April 1999'; Orang Game Reserve 1919; northern bank of the Brahmaputra in Darrang and Sonitpur",
+    "https://en.wikipedia.org/wiki/Dehing_Patkai_National_Park - national park of 231.65 sq km in 2020; 'Dibrugarh, Tinsukia and Charaideo districts'; forest continues into Tirap and Changlang in Arunachal Pradesh; hoolock gibbon, Bengal tiger, Asian elephant; 'Upper Assam valley tropical evergreen forest' per Champion and Seth; hollong as the state tree",
+    "https://en.wikipedia.org/wiki/Project_Tiger - 'formed 1 April 1973'; initiated by the Department of Environment",
+    "https://en.wikipedia.org/wiki/National_Tiger_Conservation_Authority - 'formed December 2005'; section 38 of the amended Wild Life (Protection) Act, 1972; administers Project Tiger and the tiger reserves"
+  ],
+  "verification": {
+    "method": "Fetched the NTCA-derived Tiger reserves of India table and read the Assam rows one by one, then the Manas, Nameri, Orang and Dehing Patkai articles, then Project Tiger and the NTCA. Every date, area and district was matched to a table cell or a quoted sentence before editing.",
+    "unverified": 0,
+    "contested": 2,
+    "detail": "audit/report-batch-215.md",
+    "open_items": [
+      "Q11 says the core of the Manas biosphere reserve is the national park. No article states it in one sentence; the park's own infobox carries 'Manas biosphere Reserve' as its alternate name, which is the evidence used. Flagged, not hidden.",
+      "Q17's option names the Indo-Burma biodiversity hotspot, which the Dehing Patkai article does not say in those words. The forest type in the option is the article's own ('Upper Assam valley tropical evergreen forest'), so the key stands on that."
+    ]
+  }
+}

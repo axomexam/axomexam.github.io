@@ -1,0 +1,47 @@
+{
+  "batch": 212,
+  "file": "data/content/gk/tea-oil-coal-growth.json",
+  "questions": 50,
+  "shape": "question_en/as, answer_en/as, options[{en,as}], correct (index), explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (50/50 clean, no advisory)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 1, C 3, E 0, F 0 (all four hits are by design: Q46 is an either-or stem that prints both options, Q26, Q31 and Q32 are negative stems asking whether a year is right)",
+  "positions": "python3 audit/answer_positions.py -> PASS (A 15/30%, B 12/24%, C 11/22%, D 12/24%, longest run 2)",
+  "removal": "python3 audit/no_removal.py -> PASS (50 questions, 200 options, none removed)",
+  "dup": "python3 audit/dup_answers.py -> no group involves this file",
+  "superlatives": "python3 audit/superlatives.py -> no superlative stem in this file; the first/oldest claims (first tea garden, first refinery in Asia, first coal mine) were each checked against an article quote instead",
+  "summary": {
+    "scanned": 50,
+    "wrong_found": 2,
+    "fixed": 46,
+    "already_correct": 4,
+    "removed": 0,
+    "factual_wrong": 2,
+    "structural_fixes": 4,
+    "question_level_fixes": 6,
+    "explanation_rewrites": 46,
+    "total_corrections": 46,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Two answers were wrong and both were the same error in two places. Q10 and Q41 keyed 'confiscated by the Company' for Maniram Dewan's tea estates after his execution; the Maniram Dewan article says 'After his death, Maniram's tea estates were sold to George Williamson in an auction', so both keys were moved to the option that says the estates were sold to British planters. The stems were not touched, because the question could be answered as asked and the correct option was already on the paper. Four answers did not equal their own option text (Q0 carried a leading 'The', Q2 added 'brother of Robert Bruce', Q18 and Q38 carried a trailing 'বুলি'); those were aligned to the option text. Forty-six explanations were tautologies or under the ninety character floor and were rewritten in both languages with a supporting fact. The high-risk claims were checked one by one against fetched articles: 1823 and Robert Bruce, the Singpho brewing tea and Bessa Gam, the 1836 Tea Committee team, the 1837 Chabua garden, the 1838 shipment auctioned in January 1839, the 1839 London and Kolkata associations merging into the Assam Company, the 26 February 1858 hanging, the Chotanagpur recruitment and indentured contract, the 1867 accidental oil discovery while laying the Dibrugarh line, the 11 December 1901 refinery and Asia's first, the 1882 first coal mine near Ledo in the Makum field, and the Italian origin of the name Margherita. Nothing was removed and nothing was parked as unverified."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Assam_tea - Robert Bruce met the plant in 1823; the Singpho brewed tea and Maniram Dewan directed Bruce to chief Bessa Gam; first batch shipped to London in 1838 and auctioned January 1839; in 1839 the Assam Tea Association in London and the Bengal Tea Association in Kolkata merged into the Assam Company",
+    "https://en.wikipedia.org/wiki/Chabua - 'In 1837, the first English tea garden was established at Chabua in Upper Assam'; Chabua is in Dibrugarh district and is called the motherland of tea",
+    "https://en.wikipedia.org/wiki/Maniram_Dewan - 'one of the first people to establish tea gardens in Assam'; Cinnamara garden, first Indian tea planter to grow tea commercially; hanged 26 February 1858 at Jorhat Central Jail; 'After his death, Maniram's tea estates were sold to George Williamson in an auction'",
+    "https://en.wikipedia.org/wiki/People_of_Assam - planters recruited indentured labourers from the Chotanagpur area of Bihar, northern and western Orissa and eastern Madhya Pradesh; recruitment from 1841 and coercive after 1859",
+    "https://en.wikipedia.org/wiki/British_rule_in_Assam - 'the beginning of the Assam Company in 1839'; central Indian labour imported from 1859 on an unbreakable contract",
+    "https://en.wikipedia.org/wiki/Digboi - Tinsukia district; 'Oil City of Assam'; in 1867 Italian engineers of the Assam Railways and Trading Company accidentally discovered oil at Digboi; first refinery started 1901; first oil well in Asia",
+    "https://en.wikipedia.org/wiki/Digboi_Refinery - commissioned 11 December 1901; 'Asia's first refinery'; 'Oil was accidentally discovered in 1867 while laying a railway line in the Digboi area'",
+    "https://en.wikipedia.org/wiki/Ledo,_Assam - 'The first coal mine in Assam was started near Ledo in 1882 when the erstwhile Assam Railway & Trading Company was laying a metre gauge railway line'",
+    "https://en.wikipedia.org/wiki/Dibru%E2%80%93Sadiya_Railway - AR&TC incorporated for coal, tea and public traffic; first section opened 1882, Makum reached in 1883",
+    "https://en.wikipedia.org/wiki/Margherita%2C_Assam - Tinsukia district; known for its collieries and called the Coal Queen; name traced to the Italian engineer Chevalier Roberto Paganini and Queen Margherita of Savoy",
+    "https://en.wikipedia.org/wiki/Jingpo_people - the Singpho in Assam live in Tinsukia and in Sivasagar, Jorhat and Golaghat; the British found that the Singpho already cultivated tea"
+  ],
+  "verification": {
+    "method": "Fetched the raw wikitext of Assam tea, Chabua, Maniram Dewan, People of Assam, British rule in Assam, Digboi, Digboi Refinery, Ledo, Dibru-Sadiya Railway, Margherita and Jingpo people through the Wikipedia API and matched each claim to a quoted sentence before the file was edited.",
+    "unverified": 0,
+    "contested": 1,
+    "detail": "audit/report-batch-212.md"
+  }
+}

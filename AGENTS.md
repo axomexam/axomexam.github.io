@@ -7073,16 +7073,349 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 199 (batches 1 to 211) |
-| Left | 22 files, 802 questions |
-| Questions scanned | 9,689 |
-| Wrong answers fixed | 419 |
-| Structural fixes (answer text did not match its option) | 3,007 |
-| Explanations improved | 7,572 |
-| Next file, alphabetically | `tea-oil-coal-growth.json` |
+| Audited with a ledger | 218 (batches 1 to 230) |
+| Left | 3 files, 100 questions |
+| Questions scanned | 10,391 |
+| Wrong answers fixed | 529 |
+| Structural fixes (answer text did not match its option) | 3,091 |
+| Explanations improved | 8,270 |
+| Next file, alphabetically | `upcoming-missions-space-telescopes.json` |
+
+The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
+216 was started on a guessed name (`tourism-places-assam.json`) that does not
+exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
-batches 175 to 211 are settled and the push counter is back to 0.
+batches 175 to 211 are settled and the push counter is back to 0. Batches 212
+to 230 are committed and waiting, past the push threshold.
+
+### Batch 230, the facts were right and the form was wrong
+
+Not one answer in this file was factually wrong. All 50 explanations were
+tautologies or too short, and 34 Assamese answers did not match their option
+text, which this file's gate requires exactly.
+
+The crosscheck rules C and E both fired on wording, not facts. C fires when a
+stem carries one year and the answer another, so "fought from 1824 to which
+year?" answering 1826 trips it; the stem must not carry the year. E fires on
+capitalised NOT and FALSE in a stem whose answer reads positive, so writing "was
+not ceded" in lower case clears it. Both rewrites leave the question intact.
+
+Two numbers worth keeping straight. The treaty's indemnity is one million pounds
+sterling in four installments, and the one crore rupees in Assamese accounts is
+that figure converted. The cession list has five territories, and Tripura is one
+of them; the options had left it out.
+
+### Batch 229, read the traveller's own text before trusting the summary
+
+The Bhaskaravarman article carries Xuanzang's account of Kamarupa with page
+citations to Beal's Si-Yu-Ki, and it contradicts the textbook on four points.
+The circuit was 1,700 miles for the country and 30 li for the capital, not 1000
+li for both. The people were of yellow complexion, not dark. The crops were
+regular, and what grew abundantly was coconuts and jackfruits, not rice. And
+Bhaskaravarman was a Brahmana by caste in Xuanzang's account, with Kshatriya
+appearing only in the She-Kia-Fang-Che variant.
+
+Two questions had drifted onto the wrong event. The "grand assembly" in Kamarupa
+does not appear in any article, and the 18 days had no source; the assembly was
+Harsha's at Kanyakubja, held at his request. The next stop after Kamarupa was
+not Pundravardhana either, that is where he came from.
+
+This file's gate also demands that answer text equal the correct option exactly,
+and seventeen questions failed on that alone before any wording was touched.
+
+### Batch 228, exam attributions drift away from the sources
+
+Nine answers here were wrong, and three of them were the same kind of error: a
+fact everyone repeats that no article actually states. Nuniz was credited with
+calling Vijayanagara the richest kingdom, but the article gives Paes "as large as
+Rome ... the best provided city in the world" and gives Razzak the seven layers
+of forts; nothing supports the Nuniz line. Krishnadevaraya was credited with
+building the Vitthala temple, while the Hampi article says plainly that it is
+unclear who built it and that the work ran across several reigns. Amaruka is not
+a Vijayanagara title; the titles in the article are Andhra Bhoja, Mooru Rayara
+Ganda and Kannada Rajya Rama Ramana.
+
+Three more were origin stories. The Tuluvas are not tied to Kolar in any article;
+Narasa Nayaka was the regent, and Vira Narasimha was the first Tuluva ruler in
+1503. The Qutb Shahis did not found Golconda; the Kakatiyas built the fort in the
+11th century and Sultan Quli built the present stone fortification in 1518.
+
+When a count is contested, ask what the thing was instead of how many there were.
+The Bahmani article says five provincial governors, the textbooks say four
+tarafs, so Q17 now asks what a taraf was, which both agree on.
+
+### Batch 227, "latest report" answers rot, and so do superlatives
+
+Two answers were the previous survey's numbers: forest cover 21.71 percent and
+forest plus tree cover 24.62 percent are ISFR 2021, against 21.76 and 25.17 in
+ISFR 2023. The stem now names the report, so the figure and its question expire
+together instead of drifting apart.
+
+Two answers claimed more than the source says. Dehing Patkai is "the largest
+stretch of lowland rainforests in India", not the largest rainforest; Mizoram is
+where 44 percent of the area is bamboo bearing, not the country's main bamboo
+producer. Both stems were rewritten to the sourced fact.
+
+The Forestry in India article carries the ISFR forest type table, which is the
+best source in the corpus for type shares: moist deciduous 37.0, dry deciduous
+28.6, wet evergreen 8.0, semi evergreen 4.1, thorn 2.6, littoral 0.6. That table
+settles the 65 percent deciduous question as 37.0 plus 28.6.
+
+The Forest cover by state in India table is the source for state percentages:
+Assam 35.83 is the lowest in the North-East, Sikkim 47.13 next, all others above
+73. Summing the eight states gives about 65 percent forested.
+
+### Batch 226, a file can be right and still fail the gate
+
+Not one answer in `vedic-period.json` was wrong. All 50 explanations were
+tautologies or under length, in both languages, and two stems printed their own
+answers. A batch is not finished until the gate passes even when the facts hold,
+so expect batches like this: 50 explanation rewrites, 2 stems, no key changes.
+
+This file stores options as flat arrays, `options.en` and `options.as`, not as a
+list of `{en, as}` objects. The patch script has to read and write that shape or
+it will silently corrupt the file. Check the shape before writing the patch.
+
+Six items here rest on NCERT rather than Wikipedia: the kula-grama-vis-jana
+ladder, sabha as elders against samiti as the general assembly, the vidatha,
+shyama ayas for iron, the decline in women's position, and thirteen principal
+Upanishads against the article's "a dozen or so". They are listed as unverified
+in the ledger instead of being described as sourced.
+
+Watch Assamese explanation length. Nine of them sat just under 100 characters,
+which the tautology rule catches even when the sentence is fine.
+
+### Batch 225, astronomy numbers go stale quietly
+
+Three of the four corrections were counts and dates that were right when they
+were written. The galaxy count was 100 to 200 billion, the pre-2016 figure; the
+Galaxy article now says between 200 billion and 2 trillion. The Local Group was
+"about 80 galaxies" against a documented 134 members. The CMB discovery was
+dated 1965, while the article dates the accidental discovery to 1964 and the
+paper to 1965.
+
+For any count that a survey produced, quote the range the article gives rather
+than a single remembered number. The galaxy question now says 200 billion to 2
+trillion, so the next survey moves the range instead of breaking the answer.
+
+The dark sector split is a good cross-check pair: 27 percent dark matter, 68
+percent dark energy, 5 percent ordinary matter, all from the Lambda-CDM line in
+the Dark matter article. If one of the three ever changes, the other two
+questions are wrong too.
+
+### Batch 224, policy files run on committees that do not exist
+
+Two questions named committees that no Wikipedia article carries: the E.A.S.
+Sarma Committee behind the FRBM framework and the B.K. Chaturvedi Committee
+behind the end of plan and non-plan expenditure. Both are textbook names. Both
+were replaced with facts the articles do state, the 3 percent ceiling dated 31
+March 2008 and the N.K. Singh review committee.
+
+The vote on account question claimed a two-month duration that no article gives.
+The budget article does say how a vote on account differs from an interim
+budget, so the question asks that instead. Prefer the contrast the article
+actually draws over the number you remember.
+
+Check the agent of a verb. "Who administers the Contingency Fund?" answered "the
+President" reads fine, but the article says the fund is administered by the
+Finance Secretary on behalf of the President. The question now says "on whose
+behalf".
+
+Policy files go stale. The GST slabs changed in September 2025, so questions on
+slabs and rates now carry "when GST was introduced in 2017" in the stem, and the
+explanation records the change. Do the same for any rate, limit or slab.
+
+### Batch 223, the invader files hide errors in the story, not the names
+
+Dates and names in this file were mostly right, so the gate passed them. What was
+wrong was the story wrapped around them. The Shahnameh was called a Ghaznavid
+epic that records Ghaznavid conquests, but Firdausi finished it in 995, three
+years before Mahmud took the throne, and later wrote a satire against him.
+Muhammad Ghori was said to have been killed by a Khokhar tribe, while the
+Khokhars were the revolt he crushed and his death came from Isma'ili emissaries
+at Dhamiak. Bakhtiyar's capital was given as Nadia, the city he sacked and could
+not hold, instead of Lakhnauti. Read the article's own narrative sentence before
+trusting a familiar story.
+
+Founder questions split again: Alptigin took Ghazna in 962, but the Ghaznavid
+article and its infobox make Sabuktigin the founder in 977. Follow the infobox
+ruler list.
+
+The Somnath question asked what the destruction "demonstrated" about Hindu
+disunity. That is an argument, not a fact, and no article carries it. Ask instead
+which dynasty rebuilt the temple: the Chaulukyas of Gujarat.
+
+Watch the answer key when an option list is rebuilt. Q40's correct option moved
+from index 1 to index 0 and the key stayed behind, so the gate read the Chandela
+option as the answer. Same trap as Q44 in batch 222. Grep every rebuilt option
+list for its new index before running the gate.
+
+### Batch 222, five superlatives out of nine were unsourced
+
+Dynasty files are full of "greatest ruler" questions, and the articles rarely
+say it. Of nine superlative stems here, four had a source and five did not.
+Prithviraj Chauhan's own article says there is "no ground to suppose that he was
+either the most powerful Indian king or the greatest general of his age". The
+Chaulukya article puts the zenith on two rulers at once, so a question offering
+both has two right answers. When the superlative fails, ask for the documented
+title, battle or building instead: Uttarapathasvamin, Tarain, the Teli ka
+Mandir, the Jagannath temple at Puri.
+
+Founder questions are the other trap, because the sources genuinely split. Who
+founded the Gurjara-Pratiharas depends on whether you mean the Mandavyapura
+line (Harichandra, about 600) or the imperial house (Nagabhata I). The Paramara
+infobox lists Siyaka as first while the genealogy begins with Upendra. Odantapuri
+has three attributions in one article. Ask what the article's own list or table
+says, and name the variant in the explanation.
+
+Watch the answer key when you rewrite an option list. Q44's answer moved to
+index 0 but the key stayed at 3, so the gate read "Swargadeo" as the answer and
+flagged the explanation as off topic. After any option reorder, check
+`correct` against the new position.
+
+### Batch 221, a tributary is not a distributary
+
+The Barak question was wrong twice in one file: the Kushiyara was listed as a
+tributary (it is one of the two channels the Barak splits into in Bangladesh)
+and then called its longest tributary. Read the Barak article's own sentence:
+the Katakhal, Jiri, Chiri, Modhura, Longai, Sonai, Rukni and Singla are the
+tributaries, and the Surma and Kushiyara are what the river becomes downstream.
+
+Superlatives about wetlands need both candidate articles read. "Largest wetland
+of Assam" cannot be settled from the Deepor Beel article, which only says "one
+of the largest beels in the Brahmaputra valley"; the Son Beel article carries a
+report calling Son Beel "Assam's largest wetland". Narrow the question until one
+answer survives, as Q13 now does by asking about southern Assam.
+
+Invented numbers are the third trap here: "about 100 tributaries, 40 of them
+major" appears in no article. Where a count has no source, ask about the
+article's own list instead.
+
+### Batch 220, festivals and dances belong to one tribe each
+
+A festival question is only safe when the tribe's own article names the
+festival. This batch had three that did not: "all tribes celebrate Bihu" (false
+for the hill tribes, who keep Rongker, Chomangkan and Busu Dima), "the Deori are
+known for the Moirang dance" (Moirang is a town in Manipur and no Assam tribe is
+attached to it), and a "Wan dance" stem whose own options were about Bagurumba.
+Rebuild these around what the article says: Busu Dima on 27 January for the
+Dimasa, Sadiya as the Deori homeland, the temple-start Husori tradition kept by
+Deoris, some Sonowals, Chutias and Morans.
+
+Tribe size is another trap, because no article ranks the tribes. Only the Mising
+article states a rank ("the second largest tribe after the Bodos"). For the rest,
+compare the census figures in the infoboxes: Boro 1.41 million in Assam, Mising
+587,310, Karbi 421,156, Dimasa 142,961 in the hill districts, and the Rabha
+article's own "third largest Scheduled Tribe outside the two hill districts".
+
+### Batch 219, old highway numbers are a trap
+
+Questions that pair an old number with a new one ("NH 31, now renumbered as
+NH 27") are usually wrong in this corpus, because the 2010 renumbering did not
+map one road to one number. Only the NH 6 article states its old numbers
+outright ("variously numbered as old national highways 40, 44, 154 & 54"). For
+the rest, ask about the route instead: NH 27 is the highway that crosses Assam
+from Bongaigaon through Guwahati and Lumding to Silchar, NH 15 is the one that
+passes Dibrugarh and Tinsukia, and NH 2 starts at Dibrugarh and runs to Tuipang.
+Read the destination list in the current article; do not reconstruct the old
+numbering from memory.
+
+Two superlatives also failed for want of a source. "Oldest airport of Assam" has
+no article ranking the state's airports by age (Mohanbari was "established in
+the early 1950s", which cannot beat the wartime airfields), and Assam's road
+length is not on Wikipedia at all. Both questions were rebuilt around facts that
+are written down: which city Mohanbari serves, and the Ledo Road.
+
+### Batch 218, the figures that moved
+
+Transport and ports is where numbers age fastest. Seven keys in one file were
+wrong for the same reason: the question was written when the figure was
+different. The road network is 67 lakh km and the largest in the world, not 63
+lakh and second; NH 44 is 4,112 km, not 3,745; the railway route length is
+69,181 km, not 68,000; the longest platform is Hubballi's 1,507 m, not
+Gorakhpur's 1,366 m; there are 14 major ports, not 13; the largest port is
+Mundra, not Mumbai/Nhava Sheva; and JNPT has been second since Mundra passed it
+in 2021. Assume every count and every "largest" in a transport file is stale
+until the article says otherwise.
+
+Two more traps worth naming. Q22 offered PAIRS of ports for a singular
+superlative ("the easternmost major port" against "Kolkata and Paradip"), which
+cannot be answered cleanly. Q23 asked for the "newest" major port in a year when
+two were notified (Galathea Bay the 13th, Vadhavan after it), so it now asks
+about Vadhavan's own distinguishing feature instead.
+
+### Batch 217, the explanation is matched against the option, not the a field
+
+In a four-option question the gate does not read `a` when it asks whether the
+explanation is on topic. `audit_file.audit_question` skips the `a` field whenever
+`is_mcq` is true and falls back to `opts_en[idx]`, so the explanation has to carry
+a distinctive word of the OPTION text, five letters or more. Q8 said "the hours
+that match their longitude" and was marked off topic against the option's
+"difference"; Q20 said "gain a day" and was marked off topic against "forward".
+Write the option's own word into the sentence and the advisory clears.
+
+### Batch 216, the table against the textbook
+
+Four answers in this file came from exam books rather than from the table, and the
+table won every time. "Bor is the smallest reserve" is wrong: Orang totals 492.46
+sq km against Bor's 816.27. "Orang is Assam's second reserve" is wrong: the order
+is Manas, Nameri, Kaziranga, Orang. "Manas was established in 2008" is wrong: that
+is the re-notification year. "Kaziranga has the highest tiger density in the world"
+is wrong: the tiger survey gives Tadoba Andhari the highest density in India.
+
+The same file also carried two counts that had gone stale - 55 tiger reserves and
+85 Ramsar sites, when the current figures are 58 and 103. A count is a fact with a
+date on it; re-read it every time.
+
+### Batch 215, the list that dropped the famous one
+
+The count and the list disagreed with each other. Q0 said Assam has four tiger
+reserves and Q1 then named Manas, Nameri, Orang and Dehing-Patkai, which drops
+Kaziranga and adds a national park. The NTCA table settles it: four rows for
+Assam, and they are Manas (1973-74), Nameri (1999-2000), Kaziranga (2008-09) and
+Orang (2016). Dehing Patkai became a national park in 2020 and is not a reserve,
+so three questions that called it one had to move to the park.
+
+When a number and a list live in two questions, check them against each other.
+
+### Batch 214, the trap that was in the stem
+
+A stem can contradict its own key. Q24 asked for "the martial art associated with
+the Mughal period" and keyed Mardani Khel, which the article ties to the Maratha
+units of the early 1600s; the answer was right and the question was wrong, so the
+stem moved to Maratha. Two more stems carried claims no source settles: "oldest
+martial art of India" (the Kerala government says "one of the oldest", and the
+article dates the art to the eleventh century) and "the folk theatre of
+Rajasthan" with both Khyal and Swang on the paper, when the Saang article puts
+Swang in Rajasthan too. Check the options against the key, not only the key
+against the options.
+
+### Batch 213, the two new traps
+
+A shape can hide a swapped pair. In `theatre-ankiya-naat-bhaona-assam.json` the
+Gayan and the Bayan had changed places, and the option that told the truth was
+sitting next to the key, so nothing looked broken until the Bhaona article was
+read: "The baayans play the khols ... accompanied by a chorus of gaayans".
+
+The other trap is a play that does not exist. Q13 keyed a "Putana Badh" by
+Madhavdeva, and neither the English nor the Assamese list of his dramas has such
+a work, so the stem had to be rewritten and the option replaced with a real
+Jhumura. When a named work cannot be found, the work is the problem, not the
+key.
+
+### Batch 212, the one new rule it taught
+
+One wrong fact can sit in two questions. The estates of Maniram Dewan were
+"confiscated by the Company" in Q10 and in Q41, and Wikipedia says they were
+"sold to George Williamson in an auction". Both keys were wrong, both had the
+correct option on the paper, and both stems stayed as they were. When a fact
+turns out wrong, grep the file for the same fact before closing the batch,
+because a duplicated claim is a duplicated error. The other trap in this file
+was the name of Margherita: the Italian link is documented (the engineer
+Chevalier Roberto Paganini, Queen Margherita of Savoy), while the wife of the
+manager is local tradition. The stem asks what the place is *said* to be named
+after, so the key stands and the explanation now separates the two.
 
 ### The six checks, in this order
 

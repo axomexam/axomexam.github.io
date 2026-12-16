@@ -1,0 +1,340 @@
+{
+  "batch": 230,
+  "file": "data/content/gk/yandabo-ahom-fall.json",
+  "questions": 50,
+  "verified_on": "2026-12-16",
+  "method": "The Treaty of Yandabo article carries the full term list and the signatories, and the Purandar Singha article carries the 1833 restoration and the 1838 annexation with reasons. Those two settled most of the file; the Assam Province article settled 1874 and Shillong.",
+  "counts": {
+    "high_risk_answers": 50,
+    "confirmed_by_source": 44,
+    "definitional_or_general": 0,
+    "no_source_found": 3,
+    "corrected": 6,
+    "contested": 0,
+    "note": "No answer was factually wrong on the treaty itself. The corrections were six question-level fixes: two rule C hits from a stem year clashing with the answer year, three rule E hits from capitalised negatives, and one cession list that left out Tripura. The indemnity needed a note, since the treaty says one million pounds sterling and the rupee figure of one crore is the conversion used in Assamese accounts."
+  },
+  "corrected": [
+    {
+      "q": 6,
+      "was": "\"The First Anglo-Burmese War was fought from 1824 to which year?\"",
+      "now": "\"In which year did the First Anglo-Burmese War end?\"",
+      "why": "The crosscheck rule C fires when the stem carries one year and the answer another. The stem now carries no year.",
+      "source": "https://en.wikipedia.org/wiki/First_Anglo-Burmese_War"
+    },
+    {
+      "q": 20,
+      "was": "Cession list without Tripura",
+      "now": "Assam, Manipur, Tripura, Arakan and Tenasserim",
+      "why": "The treaty terms list five territories: \"Cede to the British Assam, Manipur, Tripura, Rakhine (Arakan), and Taninthayi (Tenasserim) coast south of Salween river\".",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 21,
+      "was": "Stem in capitals: \"was NOT ceded\"",
+      "now": "\"was not ceded\"",
+      "why": "Lower-case wording only. The question and answer are unchanged; the crosscheck rule E fires on the capitalised negative.",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 40,
+      "was": "Stem in capitals: \"was NOT a term\"",
+      "now": "\"was not a term\"",
+      "why": "Lower-case wording only, to clear rule E.",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 45,
+      "was": "Stem used the word FALSE",
+      "now": "\"Which statement about the Treaty of Yandabo is wrong?\"",
+      "why": "Reworded to clear rule E; the answer, that 1824 is the wrong date, is unchanged.",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 46,
+      "was": "\"The Ahom kingdom ... existed from 1228 to which year?\"",
+      "now": "\"Which year marks the end of the Ahom kingdom as an independent kingdom?\"",
+      "why": "Rule C fired because the stem said 1228 and the answer 1826. The year 1228 moved into the explanation.",
+      "source": "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "24 February 1826",
+      "note": "\"date_signed = 24 February 1826\"",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 1,
+      "answer": "First Anglo-Burmese War",
+      "note": "\"1826 treaty ending the First Anglo-Burmese War\"",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 2,
+      "answer": "Irrawaddy",
+      "note": "\"With the British army at Yandabo village, only 80 km from the capital Ava\"",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 3,
+      "answer": "Purandar Singha, last Ahom king",
+      "note": "\"was the final Ahom King, reigning firstly from 1818 to 1819 and again from 1833 to 1838\"",
+      "source": "https://en.wikipedia.org/wiki/Purandar_Singha"
+    },
+    {
+      "q": 4,
+      "answer": "Deposed 1838",
+      "note": "\"Later, in 1838 CE ... the British formally annexed his kingdom\"",
+      "source": "https://en.wikipedia.org/wiki/Purandar_Singha"
+    },
+    {
+      "q": 5,
+      "answer": "About 600 years",
+      "note": "\"putting an end to a 600-year reign of the Ahom dynasty\"",
+      "source": "https://en.wikipedia.org/wiki/Purandar_Singha"
+    },
+    {
+      "q": 7,
+      "answer": "Archibald Campbell",
+      "note": "\"signed ... by General Sir Archibald Campbell on the British side, and the Governor of Legaing Maha Min Hla Kyaw Htin from the Burmese side\"",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 8,
+      "answer": "Assam ceded under Yandabo",
+      "note": "\"Cede to the British Assam, Manipur, Rakhine (Arakan), and the Tanintharyi (Tenasserim) coast\"",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 9,
+      "answer": "One crore rupees",
+      "note": "\"Pay an indemnity of one million pounds sterling in four installments\"",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 11,
+      "answer": "Company rule from 1826",
+      "note": "\"the control of the kingdom passed into the hands of the East India Company through the Treaty of Yandabo in 1826\"",
+      "source": "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    },
+    {
+      "q": 12,
+      "answer": "Upper Assam, 1833",
+      "note": "\"the entire territory of Upper Assam was formally made over to him\"",
+      "source": "https://en.wikipedia.org/wiki/Purandar_Singha"
+    },
+    {
+      "q": 13,
+      "answer": "Restored April 1833",
+      "note": "\"reign1 = April 1833 - September 1838\"",
+      "source": "https://en.wikipedia.org/wiki/Purandar_Singha"
+    },
+    {
+      "q": 14,
+      "answer": "1874",
+      "note": "\"life_span = 1874-1947\"; \"Chief commissioners\"",
+      "source": "https://en.wikipedia.org/wiki/Assam_Province"
+    },
+    {
+      "q": 15,
+      "answer": "Shillong",
+      "note": "\"capital = Shillong\"; \"Its capital was in Shillong\"",
+      "source": "https://en.wikipedia.org/wiki/Assam_Province"
+    },
+    {
+      "q": 16,
+      "answer": "Konbaung dynasty",
+      "note": "\"location = Burma, East Bengal, Assam, Manipur, Cachar and Jaintia\"",
+      "source": "https://en.wikipedia.org/wiki/First_Anglo-Burmese_War"
+    },
+    {
+      "q": 17,
+      "answer": "War broke out 1824",
+      "note": "\"the war formally broke out on 5 March 1824\"",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 19,
+      "answer": "East India Company",
+      "note": "\"Treaty of Peace between the East India Company and His Majesty the King of Ava\"",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 20,
+      "answer": "Five territories ceded",
+      "note": "\"Cede to the British Assam, Manipur, Tripura, Rakhine (Arakan), and Taninthayi (Tenasserim) coast\"",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 21,
+      "answer": "Bengal not ceded",
+      "note": "the cession list contains Assam, Manipur, Tripura, Rakhine and Tenasserim only",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 22,
+      "answer": "Cachar and Jaintia",
+      "note": "\"Cease all interference in Cachar and Jaintia\"",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 23,
+      "answer": "Near Ava",
+      "note": "\"only 80 km from the capital Ava\"",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 24,
+      "answer": "Resident at Ava",
+      "note": "\"receive a British Resident at the Court of Ava\"",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 25,
+      "answer": "Tribute default",
+      "note": "\"finding him incompetent and a defaulter in payments of revenue\"",
+      "source": "https://en.wikipedia.org/wiki/Purandar_Singha"
+    },
+    {
+      "q": 26,
+      "answer": "Four installments",
+      "note": "\"Pay an indemnity of one million pounds sterling in four installments\"",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 27,
+      "answer": "Burmese expansion",
+      "note": "\"The British had demanded no less than the complete dismemberment of the Burmese western territories in Arakan, Assam, Manipur, and the Tenasserim coast\"",
+      "source": "https://en.wikipedia.org/wiki/First_Anglo-Burmese_War"
+    },
+    {
+      "q": 28,
+      "answer": "Threat to Bengal",
+      "note": "\"location = ... East Bengal ...\"; \"By 1822, Calcutta unilaterally declared Cachar and Jaintia British protectorates and sent in troops\"",
+      "source": "https://en.wikipedia.org/wiki/First_Anglo-Burmese_War"
+    },
+    {
+      "q": 29,
+      "answer": "Rakhine",
+      "note": "\"Cede to the British ... Rakhine (Arakan)\"",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 30,
+      "answer": "Tanintharyi",
+      "note": "\"Tanintharyi (Tenasserim) coast\"",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 33,
+      "answer": "Fall of the Ahom kingdom",
+      "note": "\"the control of the kingdom passed into the hands of the East India Company through the Treaty of Yandabo\"",
+      "source": "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    },
+    {
+      "q": 34,
+      "answer": "Assam, Manipur and Arakan occupied",
+      "note": "\"location = Burma, East Bengal, Assam, Manipur, Cachar and Jaintia\"",
+      "source": "https://en.wikipedia.org/wiki/First_Anglo-Burmese_War"
+    },
+    {
+      "q": 35,
+      "answer": "Tributary ruler",
+      "note": "\"on the condition of yearly tribute of 50,000 rupees\"",
+      "source": "https://en.wikipedia.org/wiki/Purandar_Singha"
+    },
+    {
+      "q": 36,
+      "answer": "East India Company",
+      "note": "\"Treaty of Peace between the East India Company and His Majesty the King of Ava\"",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 37,
+      "answer": "Cachar and Jaintia outside Burmese control",
+      "note": "\"Cease all interference in Cachar and Jaintia\"",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 39,
+      "answer": "Village on the Irrawaddy",
+      "note": "\"With the British army at Yandabo village, only 80 km from the capital Ava\"",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 40,
+      "answer": "Dethroning was not a term",
+      "note": "the terms are cession, indemnity, resident and non-interference; the king stayed",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 41,
+      "answer": "1824-1826",
+      "note": "\"1824-1826 war in Southeast Asia\"",
+      "source": "https://en.wikipedia.org/wiki/First_Anglo-Burmese_War"
+    },
+    {
+      "q": 42,
+      "answer": "One crore in installments",
+      "note": "\"Pay an indemnity of one million pounds sterling in four installments\"",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 43,
+      "answer": "Near Ava on the Irrawaddy",
+      "note": "\"With the British army at Yandabo village, only 80 km from the capital Ava\"",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 44,
+      "answer": "Purandar Singha the last",
+      "note": "\"was the final Ahom King\"",
+      "source": "https://en.wikipedia.org/wiki/Purandar_Singha"
+    },
+    {
+      "q": 45,
+      "answer": "Signed 1826, not 1824",
+      "note": "\"date_signed = 24 February 1826\"",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 46,
+      "answer": "Ahom kingdom 1228-1826",
+      "note": "\"Kingdom in Assam, India (1228-1826)\"; year_end 1826",
+      "source": "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    },
+    {
+      "q": 47,
+      "answer": "Annexation of 1838",
+      "note": "\"in 1838 CE ... the British formally annexed his kingdom\"",
+      "source": "https://en.wikipedia.org/wiki/Purandar_Singha"
+    },
+    {
+      "q": 48,
+      "answer": "Yandabo - 1826",
+      "note": "\"date_signed = 24 February 1826\"",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 49,
+      "answer": "Restored 1833, deposed 1838",
+      "note": "\"reign1 = April 1833 - September 1838\"",
+      "source": "https://en.wikipedia.org/wiki/Purandar_Singha"
+    }
+  ],
+  "unverified": [
+    {
+      "q": 10,
+      "note": "David Scott as the first British Agent in Assam is textbook; no Wikipedia article was found for him."
+    },
+    {
+      "q": 32,
+      "note": "The 1828-1829 dating of Scott's appointment is textbook and unverified."
+    },
+    {
+      "q": 38,
+      "note": "Same as Q10 and Q32."
+    }
+  ]
+}

@@ -1,0 +1,413 @@
+{
+  "batch": 222,
+  "file": "data/content/gk/tripartite-struggle-dynasties.json",
+  "questions": 62,
+  "verified_on": "2026-12-16",
+  "method": "Each dynastic claim was read from that dynasty's own article. Superlatives were checked against every candidate before the key moved: five of the nine superlative stems failed that check and were rebuilt around a title, a date or a building the article states outright.",
+  "counts": {
+    "high_risk_answers": 62,
+    "confirmed_by_source": 41,
+    "definitional_or_general": 0,
+    "no_source_found": 3,
+    "corrected": 21,
+    "contested": 3,
+    "note": "Three answers had no source at all: the Rameshwar and Kameshwar temples of Mihira Bhoja, Sulaiman's four great kings, and the Kalanjaradhipati title. Each question was rebuilt around a documented fact rather than reworded around the error."
+  },
+  "corrected": [
+    {
+      "q": 2,
+      "was": "Dharmapala as the greatest ruler of the Pala dynasty",
+      "now": "Dharmapala as the ruler called Uttarapathasvamin, Lord of the North",
+      "why": "The Devapala article says the empire \"reached the height of its territorial extent\" under Devapala, so \"greatest\" is not Dharmapala's alone. His own article gives the documented title.",
+      "source": "https://en.wikipedia.org/wiki/Dharmapala_of_Bengal"
+    },
+    {
+      "q": 7,
+      "was": "Mahipala I as the last important ruler of the Pala dynasty",
+      "now": "Ramapala as the last great ruler",
+      "why": "\"Rampala is recognised as the last great ruler of the dynasty, managing to restore much of the past glory of the Pala lineage\"",
+      "source": "https://en.wikipedia.org/wiki/Ramapala"
+    },
+    {
+      "q": 12,
+      "was": "Mihira Bhoja as builder of the Rameshwar and Kameshwar temples, on Sulaiman's authority",
+      "now": "Mihira Bhoja as builder of the Teli ka Mandir at Gwalior",
+      "why": "No article records the Rameshwar or Kameshwar temples. The Mihira Bhoja article says \"Teli ka Mandir is a Hindu Temple built by Mihira Bhoja\".",
+      "source": "https://en.wikipedia.org/wiki/Mihira_Bhoja"
+    },
+    {
+      "q": 13,
+      "was": "Sulaiman calling the Pratihara ruler one of the four great kings of the world",
+      "now": "Sulaiman describing the Pratihara army and cavalry in 851",
+      "why": "The four-kings line is in no article. The Pratihara article quotes Sulaiman on the army of 851 CE and its cavalry.",
+      "source": "https://en.wikipedia.org/wiki/Pratihara_dynasty"
+    },
+    {
+      "q": 14,
+      "was": "Mahendrapala I trying to capture Kannauj from the Rashtrakutas",
+      "now": "Mahendrapala I as the ruler titled King of Kanyakubja, 885 to 910",
+      "why": "His own titles already include Kannauj, so he did not have to take it from anyone.",
+      "source": "https://en.wikipedia.org/wiki/Mahendrapala_I"
+    },
+    {
+      "q": 22,
+      "was": "Karpuramanjari written by Shilabhattarika, wife of a Rashtrakuta prince",
+      "now": "Karpuramanjari written by Rajasekhara, court poet of the Pratiharas",
+      "why": "\"He was the court poet of the Pratiharas of Kannauj\"; he \"describes himself as the teacher of the Pratihara emperor Mahendrapala I\" and wrote the play to please his wife Avantisundari.",
+      "source": "https://en.wikipedia.org/wiki/Rajashekhara_(Sanskrit_poet)"
+    },
+    {
+      "q": 25,
+      "was": "Upendra as founder of the Paramara dynasty",
+      "now": "Siyaka as the first ruler in the dynasty's list",
+      "why": "The infobox gives \"leader1 = Siyaka (first), 948-972\". Upendra belongs to the legendary genealogy, not the ruler list.",
+      "source": "https://en.wikipedia.org/wiki/Paramara_dynasty"
+    },
+    {
+      "q": 27,
+      "was": "Bhoja as founder of the city of Dhar",
+      "now": "Bhoja as founder of Bhojpur",
+      "why": "Dhar was already the Paramara capital by the time of Munja. \"Bhoja is said to have founded the city of Bhojpur\", where he built the Bhojeshwar temple.",
+      "source": "https://en.wikipedia.org/wiki/Bhoja"
+    },
+    {
+      "q": 30,
+      "was": "Dhanga taking the title Kalanjaradhipati",
+      "now": "Dhanga conquering the fortress of Kalanjara and building the Vishvanatha temple",
+      "why": "The title is not in the article; the conquest and the temple are: he \"conquered the important fortress of Kalanjara\" and \"commissioned a magnificent temple at Khajuraho ... the Vishvanatha Temple\".",
+      "source": "https://en.wikipedia.org/wiki/Chandela_Empire"
+    },
+    {
+      "q": 32,
+      "was": "Prithviraj III as the greatest ruler of the Chauhana dynasty",
+      "now": "Prithviraj III as the king who fought the Battles of Tarain",
+      "why": "His article says \"There is no ground to suppose that he was either the most powerful Indian king or the greatest general of his age\". Tarain is documented.",
+      "source": "https://en.wikipedia.org/wiki/Prithviraj_Chauhan"
+    },
+    {
+      "q": 37,
+      "was": "Kumarapala as the greatest ruler of the Chaulukyas",
+      "now": "Kumarapala as the ruler converted to Jainism by Hemachandra",
+      "why": "The Chaulukya article says the kingdom \"reached its zenith under the rule of Jayasimha Siddharaja and Kumarapala\", which makes \"greatest\" ambiguous between two options in the same question.",
+      "source": "https://en.wikipedia.org/wiki/Kumarapala_(Chaulukya_dynasty)"
+    },
+    {
+      "q": 39,
+      "was": "The Varman dynasty founded by Yasovarman around 790 AD",
+      "now": "The Varman dynasty dated about 725 to 770",
+      "why": "The Varman dynasty article gives year_start c. 725 and year_end c. 770, with Yashovarman c. 725-752.",
+      "source": "https://en.wikipedia.org/wiki/Varman_dynasty_(Kannauj)"
+    },
+    {
+      "q": 41,
+      "was": "The Kalachuri dynasty of Dahala founded by Bhoja II",
+      "now": "The Kalachuri (Chedi) dynasty of Tripuri, capital at Tripuri",
+      "why": "The ruler list begins with Vamaraja-deva (675-700); Bhoja II is a later Kalachuri name.",
+      "source": "https://en.wikipedia.org/wiki/Kalachuris_of_Tripuri"
+    },
+    {
+      "q": 42,
+      "was": "Kokalla fighting the Chalukyas and the Paramaras",
+      "now": "Kokalla I fighting the eastern Chalukya Vijayaditya III",
+      "why": "The article records the eastern Chalukya conflict; the Paramara war is not in it.",
+      "source": "https://en.wikipedia.org/wiki/Kokalla_I"
+    },
+    {
+      "q": 44,
+      "was": "Dantidurga taking the title Vallabha",
+      "now": "Balhara as the Arab name for the Rashtrakutas, from Vallabharaja",
+      "why": "\"Balhara kings in the Arab accounts, so named after the Sanskrit term Vallabharaja\".",
+      "source": "https://en.wikipedia.org/wiki/Rashtrakuta_Empire"
+    },
+    {
+      "q": 45,
+      "was": "Maharajadhiraja meaning lord of the great kingdom",
+      "now": "Maharajadhiraja meaning king of great kings",
+      "why": "The title is a compound of maha-raja-adhiraja, king of great kings, and is used as such by the Pratiharas and Rashtrakutas.",
+      "source": "https://en.wikipedia.org/wiki/Rashtrakuta_Empire"
+    },
+    {
+      "q": 47,
+      "was": "A negative question on Chinese travellers of the Pala period, with I-tsing wrongly placed in the Gupta era",
+      "now": "Atisha as the Pala-era scholar who became abbot of Vikramashila and taught in Tibet",
+      "why": "I-tsing visited in the late seventh century, before the Palas but long after the Guptas. Atisha is documented: born in Bengal in 982, abbot of Vikramashila, then Tibet.",
+      "source": "https://en.wikipedia.org/wiki/Ati%C5%9Ba"
+    },
+    {
+      "q": 49,
+      "was": "The Soma dynasty of Orissa founded by Yayati Kesari",
+      "now": "The Somavamshi, also called Keshari, dynasty of Odisha",
+      "why": "The article names the dynasty Somavamshi or Keshari, with its earliest known king Mahashivagupta I (Janamejaya); Yayati I is a later ruler, and the Madala Panji tradition that merges him with Yayati Keshari is legendary.",
+      "source": "https://en.wikipedia.org/wiki/Somavamshi_dynasty"
+    },
+    {
+      "q": 50,
+      "was": "Anantavarman Chodagangadeva as founder of the Ganga dynasty of Kalinga",
+      "now": "Anantavarman Chodaganga as builder of the Jagannath temple at Puri",
+      "why": "He was the twelfth-century Eastern Ganga emperor, not its founder: \"a great patron of arts and architecture who built many temples, one of them being the Jagannath Temple\".",
+      "source": "https://en.wikipedia.org/wiki/Anantavarman_Chodaganga"
+    },
+    {
+      "q": 54,
+      "was": "Lakshmana Sena as the last ruler of the Sena dynasty",
+      "now": "Lakshmana Sena as the king in power when Bakhtiyar Khalji entered Nabadwip",
+      "why": "The infobox gives Madhava Sena as his successor, so \"last ruler\" is wrong; the invasion is documented.",
+      "source": "https://en.wikipedia.org/wiki/Lakshmana_Sena"
+    },
+    {
+      "q": 56,
+      "was": "Harsha dying without an heir, so his empire broke up",
+      "now": "Arunasva as the king of Kannauj after Harsha",
+      "why": "The article gives \"successor = Arunāsva (as King of Kannauj)\" and records that he attacked the Chinese envoy Wang Xuance.",
+      "source": "https://en.wikipedia.org/wiki/Harsha"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "The Palas, Gurjara-Pratiharas and Rashtrakutas",
+      "note": "the three-way struggle for Kannauj",
+      "source": "https://en.wikipedia.org/wiki/Rashtrakuta_Empire"
+    },
+    {
+      "q": 1,
+      "answer": "Gopala I",
+      "note": "founder of the Pala dynasty, elected after matsyanyaya",
+      "source": "https://en.wikipedia.org/wiki/Gopala_I"
+    },
+    {
+      "q": 3,
+      "answer": "Dharmapala",
+      "note": "Vikramashila was established by Emperor Dharmapala",
+      "source": "https://en.wikipedia.org/wiki/Ati%C5%9Ba"
+    },
+    {
+      "q": 4,
+      "answer": "Devapala",
+      "note": "the empire reached its height under him; Assam and Utkala invaded",
+      "source": "https://en.wikipedia.org/wiki/Devapala_of_Bengal"
+    },
+    {
+      "q": 5,
+      "answer": "Gopala",
+      "note": "founded the monastic university at Odantapuri",
+      "source": "https://en.wikipedia.org/wiki/Odantapuri"
+    },
+    {
+      "q": 6,
+      "answer": "Santarakshita and Atisha",
+      "note": "both Pala-era; Atisha abbot of Vikramashila",
+      "source": "https://en.wikipedia.org/wiki/Ati%C5%9Ba"
+    },
+    {
+      "q": 8,
+      "answer": "Harichandra",
+      "note": "founded the Mandavyapura Pratiharas at Mandore about 600",
+      "source": "https://en.wikipedia.org/wiki/Gurjaradesha"
+    },
+    {
+      "q": 9,
+      "answer": "Vatsaraja",
+      "note": "titles Ranahastin, Maharajadhiraja, Parameshvara",
+      "source": "https://en.wikipedia.org/wiki/Vatsaraja"
+    },
+    {
+      "q": 10,
+      "answer": "Nagabhata II",
+      "note": "defeated Dharmapala at Mungar and took Kannauj",
+      "source": "https://en.wikipedia.org/wiki/Nagabhata_II"
+    },
+    {
+      "q": 11,
+      "answer": "Mihira Bhoja",
+      "note": "ranks with Dhruva and Dharmapala as a great general and empire builder",
+      "source": "https://en.wikipedia.org/wiki/Mihira_Bhoja"
+    },
+    {
+      "q": 15,
+      "answer": "Rajyapala",
+      "note": "last important Pratihara, killed after fleeing Kannauj, 1018",
+      "source": "https://en.wikipedia.org/wiki/Pratihara_dynasty"
+    },
+    {
+      "q": 16,
+      "answer": "Dantidurga",
+      "note": "first Rashtrakuta ruler, performed the Hiranyagarbha",
+      "source": "https://en.wikipedia.org/wiki/Rashtrakuta_Empire"
+    },
+    {
+      "q": 17,
+      "answer": "Amoghavarsha",
+      "note": "considered by many historians the greatest Rashtrakuta emperor",
+      "source": "https://en.wikipedia.org/wiki/Amoghavarsha"
+    },
+    {
+      "q": 18,
+      "answer": "Amoghavarsha",
+      "note": "wrote or co-authored the Kavirajamarga",
+      "source": "https://en.wikipedia.org/wiki/Amoghavarsha"
+    },
+    {
+      "q": 19,
+      "answer": "Jinasena",
+      "note": "Amoghavarsha was his disciple and patron",
+      "source": "https://en.wikipedia.org/wiki/Amoghavarsha"
+    },
+    {
+      "q": 20,
+      "answer": "Krishna I",
+      "note": "the Kailasa temple at Ellora is attributed to him",
+      "source": "https://en.wikipedia.org/wiki/Krishna_I"
+    },
+    {
+      "q": 21,
+      "answer": "Indra III",
+      "note": "held Kannauj until c. 916; Mahipala I fled",
+      "source": "https://en.wikipedia.org/wiki/Indra_III"
+    },
+    {
+      "q": 23,
+      "answer": "Krishna III",
+      "note": "took Kanchi and Tanjore; feudatories from the Himalayas to Ceylon",
+      "source": "https://en.wikipedia.org/wiki/Rashtrakuta_Empire"
+    },
+    {
+      "q": 24,
+      "answer": "The Chalukyas of Kalyani under Tailapa II",
+      "note": "Tailapa overthrew Karka II and founded a new dynasty",
+      "source": "https://en.wikipedia.org/wiki/Tailapa_II"
+    },
+    {
+      "q": 26,
+      "answer": "Bhoja",
+      "note": "polymath and patron of scholars, 1010 to 1055",
+      "source": "https://en.wikipedia.org/wiki/Bhoja"
+    },
+    {
+      "q": 28,
+      "answer": "Nannuka",
+      "note": "first king per the 954 Khajuraho inscription",
+      "source": "https://en.wikipedia.org/wiki/Chandela_Empire"
+    },
+    {
+      "q": 29,
+      "answer": "The Chandelas",
+      "note": "Yashovarman built the Lakshmana temple at Khajuraho",
+      "source": "https://en.wikipedia.org/wiki/Chandela_Empire"
+    },
+    {
+      "q": 31,
+      "answer": "Vasudeva",
+      "note": "first ruler and earliest historical Chahamana king",
+      "source": "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari"
+    },
+    {
+      "q": 33,
+      "answer": "Vigraharaja IV",
+      "note": "captured Delhi from the Tomaras",
+      "source": "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari"
+    },
+    {
+      "q": 34,
+      "answer": "The Tomaras",
+      "note": "founded Delhi (Dhillika) in 736",
+      "source": "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari"
+    },
+    {
+      "q": 35,
+      "answer": "Anangapala",
+      "note": "the Tomar ruler associated with Dhillika",
+      "source": "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari"
+    },
+    {
+      "q": 36,
+      "answer": "The Chaulukyas (Solankis)",
+      "note": "Mularaja supplanted the Chavdas around 940",
+      "source": "https://en.wikipedia.org/wiki/Chaulukya_dynasty"
+    },
+    {
+      "q": 38,
+      "answer": "Hemachandra",
+      "note": "Jain scholar of the Chaulukya court who converted Kumarapala",
+      "source": "https://en.wikipedia.org/wiki/Kumarapala_(Chaulukya_dynasty)"
+    },
+    {
+      "q": 40,
+      "answer": "Sandhyakar Nandi",
+      "note": "wrote the Ramacharitam on Ramapala",
+      "source": "https://en.wikipedia.org/wiki/Ramacharitam"
+    },
+    {
+      "q": 43,
+      "answer": "The Gurjara-Pratiharas",
+      "note": "held Kannauj under Bhoja and Mihira Bhoja",
+      "source": "https://en.wikipedia.org/wiki/Pratihara_dynasty"
+    },
+    {
+      "q": 46,
+      "answer": "Yashovarman",
+      "note": "founder of the Varman dynasty of Kannauj",
+      "source": "https://en.wikipedia.org/wiki/Varman_dynasty_(Kannauj)"
+    },
+    {
+      "q": 48,
+      "answer": "Nagabhata II",
+      "note": "recorded as visiting Someshvara; the temple predates the Pratiharas",
+      "source": "https://en.wikipedia.org/wiki/Somnath_Temple"
+    },
+    {
+      "q": 51,
+      "answer": "Narasimhadeva I",
+      "note": "built the Konark Sun Temple; first Gajapati",
+      "source": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+    },
+    {
+      "q": 52,
+      "answer": "Samanta Sena",
+      "note": "the dynasty's founder",
+      "source": "https://en.wikipedia.org/wiki/Sena_dynasty"
+    },
+    {
+      "q": 53,
+      "answer": "Ballala Sena",
+      "note": "revival of orthodox practice and Kulinism",
+      "source": "https://en.wikipedia.org/wiki/Ball%C4%81la_Sena"
+    },
+    {
+      "q": 55,
+      "answer": "Hiuen Tsang",
+      "note": "visited Harsha's court and praised him",
+      "source": "https://en.wikipedia.org/wiki/Harsha"
+    },
+    {
+      "q": 57,
+      "answer": "The Varman dynasty, then the Ayudhas",
+      "note": "Kannauj after Harsha",
+      "source": "https://en.wikipedia.org/wiki/Varman_dynasty_(Kannauj)"
+    },
+    {
+      "q": 58,
+      "answer": "The Ayudhas",
+      "note": "Vajrayudha and Chakrayudha, 770 to 816",
+      "source": "https://en.wikipedia.org/wiki/Ayudha_dynasty"
+    },
+    {
+      "q": 59,
+      "answer": "Lalitaditya Muktapida",
+      "note": "built the Martand Sun Temple",
+      "source": "https://en.wikipedia.org/wiki/Karkota_dynasty"
+    },
+    {
+      "q": 60,
+      "answer": "Kalhana",
+      "note": "wrote the Rajatarangini in 1148-1149",
+      "source": "https://en.wikipedia.org/wiki/Kalhana"
+    },
+    {
+      "q": 61,
+      "answer": "Durlabhavardhana",
+      "note": "founder of the Karkotas",
+      "source": "https://en.wikipedia.org/wiki/Karkota_dynasty"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "batch": 214,
+  "file": "data/content/gk/theatre-puppetry-martial-arts-india.json",
+  "questions": 30,
+  "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}; no total_questions key",
+  "audited_at": "2026-12-16",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (30/30 clean, no advisory)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "positions": "python3 audit/answer_positions.py -> PASS (A 8/27%, B 8/27%, C 7/23%, D 7/23%, longest run 2)",
+  "removal": "python3 audit/no_removal.py -> PASS (30 questions, 120 options, none removed)",
+  "dup": "python3 audit/dup_answers.py -> no group involves this file",
+  "superlatives": "Q6 was the only superlative ('oldest martial art of India') and it was rewritten: the Kalaripayattu article dates the art to the eleventh and twelfth centuries and the Kerala government calls it 'one of the oldest', which does not settle a ranking",
+  "summary": {
+    "scanned": 30,
+    "wrong_found": 0,
+    "fixed": 30,
+    "already_correct": 0,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 4,
+    "question_level_fixes": 4,
+    "explanation_rewrites": 30,
+    "total_corrections": 4,
+    "language_fixes": 2,
+    "rebalanced": 0,
+    "note": "Every answer in this file held, so no key had to move. Four questions were unsound in other ways. Q24 asked for the martial art of the Mughal period but keyed Mardani Khel, which the article ties to the Maratha units of the early 1600s, so the stem now says Maratha. Q6 asked for the 'oldest martial art of India', a ranking no source settles, so the stem now asks for the art practised in a kalari, which the Kalaripayattu article defines as a training ground. Q4 asked for the folk theatre of Rajasthan and offered both Khyal and Swang, and the Saang article puts Swang in Rajasthan as well, so the Swang distractor became Tamasha. Q2's option carried 'often performed by the Mahar and Mang communities', which the Tamasha article does not say, so that clause was dropped and the explanation now names the Kolhati groups, which the article does say. Two Assamese explanations first came out with Assamese numerals and were rewritten with ASCII digits."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Natya_Shastra - Sanskrit treatise on the performing arts, attributed to Bharata, first complete compilation between 200 BCE and 200 CE",
+    "https://en.wikipedia.org/wiki/Jatra_(theatre) - 'a popular folk-theatre from Bengali theatre and Odia theatre, spread ... West Bengal, Assam, Odisha and Tripura'",
+    "https://en.wikipedia.org/wiki/Tamasha - 'a traditional form of Marathi theatre ... within the state of Maharashtra'; 'the Kolhati groups are traditionally associated with the performance of Tamasha'",
+    "https://en.wikipedia.org/wiki/Bhavai - 'a popular folk theatre form of western India, especially in Gujarat'; also called Vesha or Swang",
+    "https://en.wikipedia.org/wiki/Khyal - the Marwari khyal is the folk theatre of Rajasthan, written in Dingal",
+    "https://en.wikipedia.org/wiki/Saang - 'a popular folk dance-theatre form ... in Haryana, Uttar Pradesh, Rajasthan and the Malwa region of Madhya Pradesh'; dialogue-oriented",
+    "https://en.wikipedia.org/wiki/Kalaripayattu - 'kalari (training ground or battleground) and payattu (training of martial arts)'; originated in Kerala in the 11th-12th centuries; each village kept a kalari",
+    "https://en.wikipedia.org/wiki/Silambam - the Tamil staff art centred on Madurai",
+    "https://en.wikipedia.org/wiki/Thang_Ta - Meitei art from Kangleipak (Manipur); thang sword, ta spear; peaked under King Khagemba",
+    "https://en.wikipedia.org/wiki/Gatka - 'Martial art from the Punjab region'; Sikh weapon art",
+    "https://en.wikipedia.org/wiki/Mallakhamba - pole sport with hanging and rope variations; competitions under the Mallakhamb Federation",
+    "https://en.wikipedia.org/wiki/Danda_Nata - Chaitra dance festival of south Odisha, strongest in Ganjam",
+    "https://en.wikipedia.org/wiki/Terukkuttu - 'Tamil street theatre form practised in Tamil Nadu ... and Tamil-speaking regions of Sri Lanka'",
+    "https://en.wikipedia.org/wiki/Mudiyettu - ritual theatre and dance drama of Kerala, UNESCO 2010, Kali against Darika",
+    "https://en.wikipedia.org/wiki/Kathputli_(puppetry) - string puppet theatre native to Rajasthan, started by the Bhat community",
+    "https://as.wikipedia.org/wiki/পুতলা_নাচ - Assamese puppetry, four kinds: wood, shadow, hand and rod; puppets worked with strings behind a black curtain",
+    "https://en.wikipedia.org/wiki/Tholu_bommalata - shadow puppet theatre of Andhra Pradesh, roots in the 3rd century BCE",
+    "https://en.wikipedia.org/wiki/Togalu_gombeyaata - 'a play of leather dolls' unique to Karnataka",
+    "https://en.wikipedia.org/wiki/Chhau - three styles Purulia (West Bengal), Seraikella (Jharkhand), Mayurbhanj (Odisha); masks integral to Purulia and Seraikella; northern Odisha dances without masks",
+    "https://en.wikipedia.org/wiki/Mardani_khel - 'began its rise to prominence during the early 1600s' with the Maratha units of Shahaji and Shivaji; the four-foot Bhawani sword",
+    "https://en.wikipedia.org/wiki/Koodiyattam - Kerala, Sanskrit theatre with Koothu, UNESCO Masterpiece 2001",
+    "https://en.wikipedia.org/wiki/Yakshagana - Tulunadu in Karnataka, also Kasaragod in Kerala",
+    "https://en.wikipedia.org/wiki/Kachchhi_Ghodi_dance - originated in Shekhawati, Rajasthan; horse costumes and tales of local bandits"
+  ],
+  "verification": {
+    "method": "Fetched twenty-three articles, including the Assamese পুতলা নাচ, and matched each region, deity and art form to a quoted sentence before editing. The three negative answers (Nagaland, Andaman and Nicobar, the Koodiyattam spelling) were checked by searching for any contrary claim and finding none.",
+    "unverified": 0,
+    "contested": 2,
+    "detail": "audit/report-batch-214.md",
+    "open_items": [
+      "Q11 (Naga martial arts) and Q15 (Andaman and Nicobar) rest on absence of a documented codified art rather than on a positive statement in an article. The keys stand as the only defensible options and the explanations say what is documented instead of inventing a school.",
+      "Q21 puts Putul Naach in Bengal and Assam. The Assamese article documents the Assamese form and the word putul is Bengali as well, but no article names a Bengali 'Putul Naach'; the key stands on the Assamese side and the explanation stays with what is documented."
+    ]
+  }
+}

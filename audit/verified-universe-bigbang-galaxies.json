@@ -1,0 +1,172 @@
+{
+  "batch": 225,
+  "file": "data/content/gk/universe-bigbang-galaxies.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Every number was read from the article that carries it: the age from Age of the universe, the dark sector split from Dark matter and Dark energy, the galaxy count from Galaxy and Observable universe, the Local Group membership from Local Group. Three figures were out of date or wrong and were corrected.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 20,
+    "definitional_or_general": 0,
+    "no_source_found": 0,
+    "corrected": 4,
+    "contested": 0,
+    "note": "This file was in good shape. Three numbers were wrong: the galaxy count was the pre-2016 range of 100 to 200 billion, the Local Group was given as about 80 galaxies against a documented 134, and the CMB discovery was dated 1965 rather than 1964. The Great Attractor answer was reworded to the article's own definition."
+  },
+  "corrected": [
+    {
+      "q": 3,
+      "was": "The CMB \"discovered by Penzias and Wilson in 1965\"",
+      "now": "The CMB discovered by Penzias and Wilson in 1964",
+      "why": "The CMB article dates the accidental discovery to 1964, with the measurement paper in 1965. All three options and the answer now say 1964.",
+      "source": "https://en.wikipedia.org/wiki/Cosmic_microwave_background"
+    },
+    {
+      "q": 6,
+      "was": "\"More than 100 billion to 200 billion galaxies\"",
+      "now": "Between about 200 billion and 2 trillion galaxies",
+      "why": "The old range is the pre-2016 figure. \"It is estimated that there are between 200 billion (2x10^11) and 2 trillion galaxies in the observable universe\".",
+      "source": "https://en.wikipedia.org/wiki/Galaxy"
+    },
+    {
+      "q": 12,
+      "was": "A Local Group of \"about 80 galaxies\"",
+      "now": "A Local Group of 134 known galaxies",
+      "why": "\"The exact number of galaxies in the Local Group is unknown ... however, a current total of 134 members is known within 1 megaparsec\".",
+      "source": "https://en.wikipedia.org/wiki/Local_Group"
+    },
+    {
+      "q": 23,
+      "was": "The Great Attractor as a \"massive gravitational anomaly\"",
+      "now": "A region of enhanced gravitational attraction 150 to 250 million light-years away",
+      "why": "The article defines it as \"a region of enhanced gravitational attraction in the local universe\", inferred from peculiar motions. The answer now uses that wording and the distance.",
+      "source": "https://en.wikipedia.org/wiki/Great_Attractor"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "13.8 billion years",
+      "note": "\"Using the latest models and the data from the Planck project, the age of the universe is 13.8 billion years\"",
+      "source": "https://en.wikipedia.org/wiki/Age_of_the_universe"
+    },
+    {
+      "q": 1,
+      "answer": "Lemaitre proposed it, Hoyle named it",
+      "note": "\"in 1931 ... Georges Lemaitre proposed that the universe emerged from a primeval atom\"; \"Fred Hoyle is credited with coining the term in a March 1949 BBC Third Programme broadcast\"",
+      "source": "https://en.wikipedia.org/wiki/Big_Bang"
+    },
+    {
+      "q": 2,
+      "answer": "CMB, redshift, light elements",
+      "note": "the Big Bang article gives these three as the evidence",
+      "source": "https://en.wikipedia.org/wiki/Big_Bang"
+    },
+    {
+      "q": 4,
+      "answer": "A gravitationally bound system of stars, gas, dust and dark matter",
+      "note": "galaxies \"range in size from dwarfs with less than a thousand stars\" to supergiants with a hundred trillion",
+      "source": "https://en.wikipedia.org/wiki/Galaxy"
+    },
+    {
+      "q": 5,
+      "answer": "Barred spiral",
+      "note": "\"The Milky Way is a barred spiral galaxy\"",
+      "source": "https://en.wikipedia.org/wiki/Milky_Way"
+    },
+    {
+      "q": 7,
+      "answer": "Spiral, elliptical and irregular",
+      "note": "the Hubble sequence classes used in the Galaxy article",
+      "source": "https://en.wikipedia.org/wiki/Galaxy"
+    },
+    {
+      "q": 8,
+      "answer": "Recession velocity proportional to distance",
+      "note": "the distance-velocity relation named for Hubble",
+      "source": "https://en.wikipedia.org/wiki/Big_Bang"
+    },
+    {
+      "q": 9,
+      "answer": "Edwin Hubble, 1929",
+      "note": "the 1929 distance-velocity relation",
+      "source": "https://en.wikipedia.org/wiki/Big_Bang"
+    },
+    {
+      "q": 10,
+      "answer": "Dark matter about 27 percent",
+      "note": "\"5% ordinary matter, 26.8% dark matter, and 68% dark energy\"",
+      "source": "https://en.wikipedia.org/wiki/Dark_matter"
+    },
+    {
+      "q": 11,
+      "answer": "Dark energy about 68 percent",
+      "note": "\"dark energy ... contributing 68% of the total mass-energy ... while dark matter and ordinary matter contribute 27% and 5%\"",
+      "source": "https://en.wikipedia.org/wiki/Dark_energy"
+    },
+    {
+      "q": 13,
+      "answer": "Andromeda, 2.5 million light-years",
+      "note": "the Andromeda distance in the article",
+      "source": "https://en.wikipedia.org/wiki/Andromeda_Galaxy"
+    },
+    {
+      "q": 14,
+      "answer": "A bright galactic nucleus powered by a supermassive black hole",
+      "note": "quasars are the luminous nuclei of distant galaxies",
+      "source": "https://en.wikipedia.org/wiki/Galaxy"
+    },
+    {
+      "q": 16,
+      "answer": "13.8 billion years",
+      "note": "\"the age of the universe is 13.8 billion years\"; the 2018 Planck value is 13.787",
+      "source": "https://en.wikipedia.org/wiki/Age_of_the_universe"
+    },
+    {
+      "q": 17,
+      "answer": "A hot, dense singularity",
+      "note": "the Big Bang begins from a state where space and time as usually described break down",
+      "source": "https://en.wikipedia.org/wiki/Big_Bang"
+    },
+    {
+      "q": 18,
+      "answer": "Hydrogen and helium, hydrogen most abundant",
+      "note": "big bang nucleosynthesis produced the light elements",
+      "source": "https://en.wikipedia.org/wiki/Big_Bang"
+    },
+    {
+      "q": 19,
+      "answer": "Supermassive black hole at the centre of most large galaxies",
+      "note": "the Milky Way's centre holds Sagittarius A*",
+      "source": "https://en.wikipedia.org/wiki/Sagittarius_A*"
+    },
+    {
+      "q": 20,
+      "answer": "Increase in wavelength of receding light",
+      "note": "redshift is the stretching of light with recession",
+      "source": "https://en.wikipedia.org/wiki/Big_Bang"
+    },
+    {
+      "q": 21,
+      "answer": "Sagittarius A*",
+      "note": "\"Supermassive black hole at the center of the Milky Way\"",
+      "source": "https://en.wikipedia.org/wiki/Sagittarius_A*"
+    },
+    {
+      "q": 22,
+      "answer": "The Magellanic Clouds",
+      "note": "the two bright satellite galaxies of the Milky Way",
+      "source": "https://en.wikipedia.org/wiki/Milky_Way"
+    },
+    {
+      "q": 24,
+      "answer": "Distances between galaxies grow",
+      "note": "expansion stretches space, so separations grow",
+      "source": "https://en.wikipedia.org/wiki/Big_Bang"
+    }
+  ],
+  "cross_file_duplicate": {
+    "q": 1,
+    "note": "solar-system.json Q2 asks 'Who proposed the Big Bang Theory?' with the answer Georges Lemaitre. Both questions stay because nothing may be removed; recorded for the push review."
+  }
+}

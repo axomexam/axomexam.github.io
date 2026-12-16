@@ -1,0 +1,189 @@
+{
+  "batch": 229,
+  "file": "data/content/gk/xuanzang-visit.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "The Bhaskaravarman article carries a long section on Xuanzang's account, quoting Samuel Beal's Si-Yu-Ki, and that section settled most of these questions. The Xuanzang article supplied the Nalanda and Kanyakubja details, and the Kamarupa article the Pundravardhana distance.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 13,
+    "definitional_or_general": 0,
+    "no_source_found": 0,
+    "corrected": 12,
+    "contested": 1,
+    "note": "Twelve answers did not match the source. The two that matter most are the circuit of Kamarupa, which the source gives as 1,700 miles for the country and 30 li for the capital rather than the textbook 1000 li, and Bhaskaravarman's caste, which Xuanzang gives as Brahmana, with a Kshatriya variant in a second Chinese account. Four description answers had drifted: dark complexion, abundant crops, rice, and honesty were all replaced with what the text says."
+  },
+  "corrected": [
+    {
+      "q": 5,
+      "was": "Capital circuit asked as about 1000 li",
+      "now": "About 30 li",
+      "why": "The article records the capital's circumference as thirty li, about nine miles. The 1000 li figure is the old textbook figure for the country and does not match the source.",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 6,
+      "was": "People \"short, dark complexion, fierce\"",
+      "now": "Short stature, yellow complexion, violent in disposition",
+      "why": "The article says \"the inhabitants were of short stature and described them as having a yellow complexion\", and calls them \"violent in disposition\".",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 8,
+      "was": "\"Only a few Buddhist monasteries, with about a hundred temples\"",
+      "now": "Buddhism not widely practised, hundreds of deva temples",
+      "why": "\"Buddhism was not widely practised, noting the presence of hundreds of temples and multiple religious systems\"; Buddhists \"practised their devotion discreetly\".",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 9,
+      "was": "\"Learning, both Buddhism and scholarship\"",
+      "now": "Buddhism and learning, though he was not a Buddhist",
+      "why": "\"patronized Buddhism, although he was not a Buddhist himself\"; \"primarily a worshiper of Shiva but showed respect towards Buddhist monks and scholars\".",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 12,
+      "was": "\"Fertile with abundant crops\"",
+      "now": "Low and moist, with regular crops",
+      "why": "\"Xuanzang notes that Kamarupa was low and moist and that the crops were regular\"; the word used is regular, not abundant.",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 15,
+      "was": "\"Bhaskaravarman held a grand assembly at Pragjyotishpur\"",
+      "now": "Harshavardhana requested Xuanzang to attend the assembly at Kanyakubja",
+      "why": "\"Xuanzang was welcomed to Kanyakubja at the request of the Emperor Harshavardhana, who was an ally of Kumar Bhaskaravarman, to attend a great Buddhist Sangha there\".",
+      "source": "https://en.wikipedia.org/wiki/Xuanzang"
+    },
+    {
+      "q": 16,
+      "was": "\"How many days did the assembly last?\" answered as eighteen days",
+      "now": "The circumference of Kamarupa, about 1,700 miles",
+      "why": "No article gives a length in days for an assembly in Kamarupa. The article does give the country's circuit: \"the circumference of Kamarupa was about 1,700 miles (2,735.88 km)\".",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 17,
+      "was": "The same 1000 li question as Q5",
+      "now": "Xuanzang entered Kamarupa after crossing the Karatoya",
+      "why": "\"According to the travel account of Xuanzang, Kamarupa was entered after crossing the Karatoya River.\" Q5 already covers the circuit, so this became the river.",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 18,
+      "was": "\"Honest but fierce and prone to violence\"",
+      "now": "Violent in disposition but diligent in learning",
+      "why": "\"characterized them as both violent in disposition and diligent in learning\"; the article does not call them honest.",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 20,
+      "was": "\"Rice, fruits and other agricultural products\"",
+      "now": "Coconuts, jackfruits and regular crops",
+      "why": "\"Coconuts and jackfruits grew abundantly and were appreciated by the people\"; rice is not named in the account.",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 22,
+      "was": "\"Kshatriya origin, the Varmans\"",
+      "now": "A Brahmin, of the Varman dynasty",
+      "why": "\"He described Bhaskaravarman as descendant of Narayana and a Brahmana by caste who patronized Buddhism\". A second Chinese account in She-Kia-Fang-Che calls him a Kshatriya of Chinese ancestry, and the explanation says so. The key moved from D to A.",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 24,
+      "was": "\"After leaving Kamarupa he went to Pundravardhana\"",
+      "now": "His record is a source for the archaeology of Bengal",
+      "why": "Pundravardhana is where he came from, not where he went next. The article says his record of \"Raktamrittika near Karnasuvarna, Pundranagara and its environs, Samatata, Tamralipti and Harikela\" has helped record the archaeological history of Bengal.",
+      "source": "https://en.wikipedia.org/wiki/Xuanzang"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Xuanzang visited Kamarupa, 643",
+      "note": "\"the Chinese pilgrim Xuanzang who visited Bhaskarbarman's court during his reign around 643 CE\"",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 1,
+      "answer": "China",
+      "note": "Chinese monk of the Tang dynasty who travelled to India",
+      "source": "https://en.wikipedia.org/wiki/Xuanzang"
+    },
+    {
+      "q": 2,
+      "answer": "Bhaskaravarman",
+      "note": "visited Bhaskaravarman's court around 643 CE",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 3,
+      "answer": "Bhaskaravarman invited him",
+      "note": "the visit to Bhaskaravarman's court is recorded by Xuanzang",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 4,
+      "answer": "Si-yu-ki",
+      "note": "\"Beal, Samuel. Si-Yu-Ki\"; the Kamarupa passages are cited from Si-Yu-Ki, volume II, page 196",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 7,
+      "answer": "Speech differed little from Central India",
+      "note": "\"He observed that their speech differed little from that of Central India\"",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 10,
+      "answer": "Nalanda",
+      "note": "\"He visited ... the famed Nalanda University in modern-day Bihar, India, where he studied with the monk Silabhadra\"",
+      "source": "https://en.wikipedia.org/wiki/Xuanzang"
+    },
+    {
+      "q": 11,
+      "answer": "Pragjyotishpur",
+      "note": "Pragjyotishpura \"is claimed to be an ancient city and capital of the Varman dynasty (350 - 650 A.D)\", now within Guwahati",
+      "source": "https://en.wikipedia.org/wiki/Pragjyotishpura"
+    },
+    {
+      "q": 13,
+      "answer": "East of Pundravardhana",
+      "note": "\"He travelled from Pun-na-fa-tan-na (Pundravardhana) on the east more than 900 li or 150 miles; crossed a large river and reached Kia-no-leu-po (Kamarupa)\"",
+      "source": "https://en.wikipedia.org/wiki/Kamarupa"
+    },
+    {
+      "q": 14,
+      "answer": "Through Bengal, via Karnasuvarna",
+      "note": "\"His record of the places visited by him in Bengal - mainly Raktamrittika near Karnasuvarna, Pundranagara and its environs, Samatata, Tamralipti and Harikela\"",
+      "source": "https://en.wikipedia.org/wiki/Xuanzang"
+    },
+    {
+      "q": 19,
+      "answer": "Geography, society, religion, economy",
+      "note": "the account covers the country's extent, its people, its temples and sects, and its crops",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 21,
+      "answer": "Harshavardhana, his ally",
+      "note": "\"allied with Harshavardhana of Thaneswar\"; the two kings attended the assembly at Kanyakubja together",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 23,
+      "answer": "7th century, Varman period",
+      "note": "the visit is dated to around 643 CE, in the reign of Bhaskaravarman of the Varman dynasty",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    }
+  ],
+  "unverified": [],
+  "contested": [
+    {
+      "q": 22,
+      "note": "Xuanzang calls Bhaskaravarman a Brahmana; She-Kia-Fang-Che calls him a Kshatriya of Chinese ancestry. The answer follows the account the article states first and the explanation names the variant."
+    }
+  ]
+}

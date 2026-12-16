@@ -1,0 +1,55 @@
+{
+  "batch": 224,
+  "file": "data/content/gk/union-budget-gst-fiscal-policy.json",
+  "questions": 35,
+  "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (35/35 clean)",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0 (A was 1 at the start: Q32 printed the answer in its stem)",
+  "positions": "answer_positions.py -> PASS (A 9/26%, B 9/26%, C 9/26%, D 8/23%, longest run 2)",
+  "removal": "no_removal.py -> PASS (35 questions, 140 options, none removed)",
+  "dup": "dup_answers.py -> no group touches this file",
+  "superlatives": "None. The two 'first' claims (first FRBM ceiling, first GST slabs) are now dated to 2008 and 2017.",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 6,
+    "fixed": 35,
+    "already_correct": 0,
+    "removed": 0,
+    "factual_wrong": 6,
+    "structural_fixes": 2,
+    "question_level_fixes": 4,
+    "explanation_rewrites": 35,
+    "total_corrections": 12,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Six answers were wrong or unsourced. Revenue expenditure was defined as spending that reduces liabilities, which is the definition of capital expenditure. Two committee questions named bodies that no Wikipedia article carries (E.A.S. Sarma for FRBM, B.K. Chaturvedi for plan expenditure) and were rebuilt around the 2008 FRBM ceiling and the N.K. Singh review committee. The vote on account question claimed a two-month duration that no article states and now asks how it differs from an interim budget. The Contingency Fund question said the President administers the fund, while the fund is administered by the Finance Secretary on his behalf. The Kelkar Task Force was called the FRBM task force when the GST article records it as the tax reform task force. Two stems printed their own answers (Q3 and Q32) and were rewritten."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Union_budget_of_India - 'also known as the Annual Financial Statement under Article 112 of the Indian Constitution'; presented 1 February since 2017; 'a Vote on Account addresses only the expenditure side ... an interim budget provides a complete set of accounts'",
+    "https://en.wikipedia.org/wiki/Capital_expenditure - 'the money ... spent to buy or improve its fixed assets, such as buildings, vehicles, equipment or land'",
+    "https://en.wikipedia.org/wiki/Government_budget - 'A deficit can be of 3 types: revenue, fiscal and primary deficit'",
+    "https://en.wikipedia.org/wiki/Government_budget_balance - 'The total deficit ... is the primary deficit plus interest payments on the debt'",
+    "https://en.wikipedia.org/wiki/Deficit_(economics) - 'Primary deficit, the pure deficit derived after deducting the interest payments'",
+    "https://en.wikipedia.org/wiki/Fiscal_Responsibility_and_Budget_Management_Act,_2003 - 'Ceiling - 3% of the GDP by 31 March 2008'; 'N.K. Singh is currently the Chairman of the review committee for Fiscal Responsibility and Budget Management Act, 2003'",
+    "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(India) - 'The tax took effect on 1 July 2017 through the 101st Amendment'; 'GST was initially introduced with five tax slabs-0%, 5%, 12%, 18%, and 28%'; 'The GST Council, which includes the union finance minister and their state counterparts, recommends tax rates'; 'a task force under Vijay Kelkar ... In 2005, the Kelkar committee recommended rolling out GST'; 'On 3 September 2025, the GST Council approved a GST 2.0'",
+    "https://en.wikipedia.org/wiki/One_Hundred_and_First_Amendment_of_the_Constitution_of_India - date_passed 8 August 2016; created the GST Council",
+    "https://en.wikipedia.org/wiki/New_Tax_Regime - slab table, NIL for 0 to 3 lakh, 5% from 3 to 7 lakh; section 115BAC",
+    "https://en.wikipedia.org/wiki/Income_tax_in_India - 'Income tax is also paid by tax deduction at source (TDS)'; 'Surcharges and cesses, including a four-percent health-and-education cess'; 'About one percent of the population, the upper class, falls under the 30-percent slab'",
+    "https://en.wikipedia.org/wiki/Taxation_in_India - 'Goods and Services Tax is an indirect tax collected on supply of goods or service'",
+    "https://en.wikipedia.org/wiki/Consolidated_Fund#India - 'Article 266(1) ... requires revenues received ... to be part of consolidated fund'",
+    "https://en.wikipedia.org/wiki/Contingency_fund - 'Article 267(1) of the Indian Constitution authorised the establishment of a Contingency Fund of India'; 'administered by the Finance Secretary ... on behalf of the President of India'",
+    "https://en.wikipedia.org/wiki/President_of_India - 'The president can take advances out of the Contingency Fund of India to meet unforeseen expenses'"
+  ],
+  "verification": {
+    "method": "Every article number and date was read from the article that carries it. Four claims had no Wikipedia backing and three of them were replaced rather than reworded.",
+    "unverified": 1,
+    "contested": 0,
+    "detail": "audit/report-batch-224.md",
+    "open_items": [
+      "The rule that cess proceeds stay out of the divisible pool has no Wikipedia article. The answer is kept because it is the constitutional position, and the explanation rests on the health and education cess example; it is flagged here rather than counted as source-confirmed.",
+      "Q16 and Q17 are anchored to 2017 because the GST Council approved a two-slab structure in September 2025. A future audit should re-check both against the post-2025 rates.",
+      "Article 279A is named in the Q14 explanation but the GST article does not spell the article number out; it is confirmed only indirectly, through the Amendment of the Constitution of India article, which lists article 279A among the provisions needing state ratification."
+    ]
+  }
+}

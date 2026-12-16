@@ -1,0 +1,50 @@
+{
+  "batch": 217,
+  "file": "data/content/gk/timezones-standard-time-calculation.json",
+  "questions": 25,
+  "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}; no total_questions key",
+  "audited_at": "2026-12-16",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (25/25 clean, no advisory)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "positions": "python3 audit/answer_positions.py -> PASS (A 6/24%, B 6/24%, C 7/28%, D 6/24%, longest run 2)",
+  "removal": "python3 audit/no_removal.py -> PASS (25 questions, 100 options, none removed)",
+  "dup": "python3 audit/dup_answers.py -> no group involves this file",
+  "superlatives": "One superlative stem, Q15 ('which country spans the most time zones'). It survives on the list of time zones by country: 'France, including its overseas territories, has the most time zones with 12 (13 including its claim in Antarctica)', and Russia has 11.",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 0,
+    "fixed": 25,
+    "already_correct": 0,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "question_level_fixes": 0,
+    "explanation_rewrites": 25,
+    "total_corrections": 0,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "No key was wrong in this file; every date, offset and direction was checked against an article and matched. The work was in the explanations: twelve failed the gate outright as tautologies or stubs, and four more were flagged as advisory (off topic, or crediting a wrong option) because the gate matches an explanation against the OPTION text rather than the a field in a four-option question. Q8 and Q20 were rewritten to name the option's own words ('difference', 'local time', 'forward') and Q4, Q20 and Q21 to name the words of their option, so the explanation now argues for the printed answer. All twenty-five explanations were rewritten in both languages."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Time_zone - 'A time zone is an area which observes a uniform standard time for legal, commercial, and social purposes'; zones follow country boundaries rather than longitude; the list of UTC offsets runs from UTC−12:00 to UTC+14:00, about 40 rows",
+    "https://en.wikipedia.org/wiki/Indian_Standard_Time - offset +05:30, 'dst use = none', 'India does not observe daylight saving time or other seasonal adjustments'; \"calculated from the reference longitude of IST at 82°30'E passing near Vindhyachal of Mirzapur district in Uttar Pradesh\"; Asia/Kolkata; the two-hour sunrise gap between Anjaw and the Rann of Kutch",
+    "https://en.wikipedia.org/wiki/Coordinated_Universal_Time - the atomic time standard every offset is written against",
+    "https://en.wikipedia.org/wiki/Greenwich_Mean_Time - 'On 1 January 1972, GMT as the international civil time standard was superseded by Coordinated Universal Time (UTC), maintained by an ensemble of atomic clocks'",
+    "https://en.wikipedia.org/wiki/International_Date_Line - 'roughly following the 180.0° line of longitude'; 'Crossing the date line eastbound decreases the date by one day, while crossing the date line westbound increases the date'; 'The IDL circumscribes Kiribati by swinging far to the east, almost reaching the 150°W meridian'",
+    "https://en.wikipedia.org/wiki/List_of_time_zones_by_country - 'France, including its overseas territories, has the most time zones with 12 (13 including its claim in Antarctica)'; Russia 11",
+    "https://en.wikipedia.org/wiki/Time_in_China - 'a single standard time offset of UTC+08:00 ... even though the country spans five geographical time zones'; 'the largest sovereign nation in the world that officially observes only one time zone'",
+    "https://en.wikipedia.org/wiki/Japan_Standard_Time - 'On January 1, 1888, 135 degrees east longitude will be set as the standard meridian for all of Japan'",
+    "https://en.wikipedia.org/wiki/Eastern_Time_Zone - EST 'five hours behind Coordinated Universal Time (UTC−05:00)'; EDT 'four hours behind Coordinated Universal Time (UTC−04:00)'",
+    "https://en.wikipedia.org/wiki/Daylight_saving_time - clocks advanced by one hour in the local summer",
+    "https://en.wikipedia.org/wiki/Local_mean_time - mean solar time at one longitude"
+  ],
+  "verification": {
+    "method": "Every quantitative claim was matched to a table cell or a quoted sentence: the 40-row offset table for the count of zones, the IST infobox and Calculation section for 82°30'E and Mirzapur, the GMT article for the 1972 handover to UTC, the date line article for the direction rule, the list of time zones by country for the France and Russia counts, and the China and Japan articles for their single offsets.",
+    "unverified": 0,
+    "contested": 0,
+    "detail": "audit/report-batch-217.md",
+    "open_items": [
+      "Q1's 'about 40 in practice' is supported by counting the rows of the list of UTC offsets (UTC−12:00 to UTC+14:00), not by a sentence that gives the number. The explanation says so plainly rather than dressing the figure up as a published count."
+    ]
+  }
+}

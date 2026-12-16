@@ -1,0 +1,169 @@
+{
+  "batch": 217,
+  "file": "data/content/gk/timezones-standard-time-calculation.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Time zone facts come from articles that state the offset, the meridian or the direction rule in words, so each answer was matched to a quoted sentence or an infobox field. No answer needed correcting.",
+  "counts": {
+    "high_risk_answers": 18,
+    "confirmed_by_source": 25,
+    "definitional_or_general": 3,
+    "no_source_found": 0,
+    "corrected": 0,
+    "contested": 0,
+    "note": "Zero wrong keys. Every claim in the file held up, including the two that usually go wrong: the date-line direction rule and the France/Russia time zone count."
+  },
+  "corrected": [],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "A region with one standard time, 15-degree steps",
+      "note": "'A time zone is an area which observes a uniform standard time for legal, commercial, and social purposes'",
+      "source": "https://en.wikipedia.org/wiki/Time_zone"
+    },
+    {
+      "q": 1,
+      "answer": "24 nominal, about 40 in practice",
+      "note": "the list of UTC offsets runs from UTC−12:00 to UTC+14:00, about 40 rows, because of half-hour and quarter-hour offsets",
+      "source": "https://en.wikipedia.org/wiki/Time_zone"
+    },
+    {
+      "q": 2,
+      "answer": "82.5 degrees East, through Mirzapur",
+      "note": "'the reference longitude of IST at 82°30'E passing near Vindhyachal of Mirzapur district in Uttar Pradesh'",
+      "source": "https://en.wikipedia.org/wiki/Indian_Standard_Time"
+    },
+    {
+      "q": 3,
+      "answer": "UTC+5:30",
+      "note": "the IST infobox gives offset +05:30 and the IANA name Asia/Kolkata",
+      "source": "https://en.wikipedia.org/wiki/Indian_Standard_Time"
+    },
+    {
+      "q": 4,
+      "answer": "UTC, the global time standard",
+      "note": "UTC is 'maintained by an ensemble of atomic clocks around the world'",
+      "source": "https://en.wikipedia.org/wiki/Coordinated_Universal_Time"
+    },
+    {
+      "q": 5,
+      "answer": "One meridian, one clock for the country",
+      "note": "the IST article describes the single reference meridian and the two-hour sunrise spread it has to cover",
+      "source": "https://en.wikipedia.org/wiki/Indian_Standard_Time"
+    },
+    {
+      "q": 6,
+      "answer": "Divide the longitude difference by 15",
+      "note": "15 degrees of longitude to one hour of time",
+      "source": "https://en.wikipedia.org/wiki/Time_zone"
+    },
+    {
+      "q": 7,
+      "answer": "1:00 PM at 15°E",
+      "note": "'Forward by one hour for every 15° of longitude crossed' when travelling east",
+      "source": "https://en.wikipedia.org/wiki/International_Date_Line"
+    },
+    {
+      "q": 8,
+      "answer": "Add the difference for places east",
+      "note": "eastbound travel sets clocks forward one hour per 15 degrees",
+      "source": "https://en.wikipedia.org/wiki/International_Date_Line"
+    },
+    {
+      "q": 9,
+      "answer": "Subtract the difference for places west",
+      "note": "'Back by one hour for every 15° of longitude crossed' when travelling west",
+      "source": "https://en.wikipedia.org/wiki/International_Date_Line"
+    },
+    {
+      "q": 10,
+      "answer": "Multiply the hours by 15 degrees",
+      "note": "the inverse of the 15 degrees per hour rule",
+      "source": "https://en.wikipedia.org/wiki/Time_zone"
+    },
+    {
+      "q": 11,
+      "answer": "Daylight saving, one hour in summer",
+      "note": "clocks are advanced by one hour in the local summer to lengthen evening daylight",
+      "source": "https://en.wikipedia.org/wiki/Daylight_saving_time"
+    },
+    {
+      "q": 12,
+      "answer": "India does not observe DST",
+      "note": "'India does not observe daylight saving time or other seasonal adjustments'; infobox 'dst use = none'",
+      "source": "https://en.wikipedia.org/wiki/Indian_Standard_Time"
+    },
+    {
+      "q": 13,
+      "answer": "GMT is mean solar time at 0 degrees",
+      "note": "GMT is the mean solar time on the Greenwich meridian, superseded as civil time in 1972",
+      "source": "https://en.wikipedia.org/wiki/Greenwich_Mean_Time"
+    },
+    {
+      "q": 14,
+      "answer": "GMT astronomical, UTC atomic",
+      "note": "atomic clocks 'constitute a much more stable timebase'; UTC is 'maintained by an ensemble of atomic clocks'",
+      "source": "https://en.wikipedia.org/wiki/Greenwich_Mean_Time"
+    },
+    {
+      "q": 15,
+      "answer": "France, 12 zones",
+      "note": "'France, including its overseas territories, has the most time zones with 12 (13 including its claim in Antarctica)'; Russia 11",
+      "source": "https://en.wikipedia.org/wiki/List_of_time_zones_by_country"
+    },
+    {
+      "q": 16,
+      "answer": "EST UTC-5, EDT UTC-4",
+      "note": "EST 'five hours behind Coordinated Universal Time (UTC−05:00)'; EDT 'four hours behind (UTC−04:00)'",
+      "source": "https://en.wikipedia.org/wiki/Eastern_Time_Zone"
+    },
+    {
+      "q": 17,
+      "answer": "5:30 PM in India at noon GMT",
+      "note": "IST offset +05:30 applied to 12:00 GMT",
+      "source": "https://en.wikipedia.org/wiki/Indian_Standard_Time"
+    },
+    {
+      "q": 18,
+      "answer": "Average solar time at a longitude",
+      "note": "local mean time is the mean solar time at one meridian",
+      "source": "https://en.wikipedia.org/wiki/Local_mean_time"
+    },
+    {
+      "q": 19,
+      "answer": "180 degrees",
+      "note": "'roughly following the 180.0° line of longitude'",
+      "source": "https://en.wikipedia.org/wiki/International_Date_Line"
+    },
+    {
+      "q": 20,
+      "answer": "Add a day going east to west",
+      "note": "'Crossing the date line eastbound decreases the date by one day, while crossing the date line westbound increases the date'",
+      "source": "https://en.wikipedia.org/wiki/International_Date_Line"
+    },
+    {
+      "q": 21,
+      "answer": "3:00 PM at 45°E",
+      "note": "45 divided by 15 is 3 hours, and the place is east, so the clock is ahead",
+      "source": "https://en.wikipedia.org/wiki/Time_zone"
+    },
+    {
+      "q": 22,
+      "answer": "China, one zone at UTC+8",
+      "note": "'a single standard time offset of UTC+08:00 ... even though the country spans five geographical time zones'",
+      "source": "https://en.wikipedia.org/wiki/Time_in_China"
+    },
+    {
+      "q": 23,
+      "answer": "Japan, UTC+9 from 135°E",
+      "note": "'On January 1, 1888, 135 degrees east longitude will be set as the standard meridian for all of Japan'",
+      "source": "https://en.wikipedia.org/wiki/Japan_Standard_Time"
+    },
+    {
+      "q": 24,
+      "answer": "Neighbours on different dates",
+      "note": "'The IDL circumscribes Kiribati by swinging far to the east, almost reaching the 150°W meridian', so nearby islands sit on different dates",
+      "source": "https://en.wikipedia.org/wiki/International_Date_Line"
+    }
+  ]
+}

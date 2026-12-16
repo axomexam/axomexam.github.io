@@ -1,0 +1,50 @@
+{
+  "batch": 230,
+  "file": "data/content/gk/yandabo-ahom-fall.json",
+  "questions": 50,
+  "shape": "question_en/as, answer_en/as, options_en/as as plain string lists, correct, explanation_en/as (answer text must equal the correct option)",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (50/50 clean; all 50 failed at the start, 34 of them on STRUCT.answer_as_ne_option)",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0 (C was 2 and E was 3 at the start, all from wording rather than from the facts)",
+  "positions": "answer_positions.py -> PASS (A 13/26%, B 13/26%, C 12/24%, D 12/24%, longest run 2)",
+  "removal": "no_removal.py -> PASS (50 questions, 200 options, none removed)",
+  "dup": "dup_answers.py -> one duplicate pair involves this file, noted below",
+  "superlatives": "The only large claim is that the Ahom kingdom lasted about 600 years, which the Purandar Singha article states directly: the 1838 annexation put an end to a 600-year reign of the dynasty. The 1228 to 1826 span in the Ahom kingdom article agrees.",
+  "summary": {
+    "scanned": 50,
+    "wrong_found": 6,
+    "fixed": 50,
+    "already_correct": 44,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 36,
+    "question_level_fixes": 5,
+    "explanation_rewrites": 50,
+    "total_corrections": 41,
+    "language_fixes": 2,
+    "rebalanced": 1,
+    "note": "This file was right on the facts and wrong on the form. All 50 explanations were tautologies or too short, and 34 answers in Assamese did not match their option text. Two rule C hits came from stems carrying a year that clashed with the answer, and three rule E hits from capitalised NOT and FALSE in the stems. One cession list was incomplete, leaving out Tripura, which the treaty terms include."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Treaty_of_Yandabo - 'date_signed = 24 February 1826'; 'The treaty was signed on 24 February 1826, nearly two years after the war formally broke out on 5 March 1824, by General Sir Archibald Campbell on the British side, and the Governor of Legaing Maha Min Hla Kyaw Htin from the Burmese side'",
+    "https://en.wikipedia.org/wiki/Treaty_of_Yandabo - 'Cede to the British Assam, Manipur, Tripura, Rakhine (Arakan), and Taninthayi (Tenasserim) coast south of Salween river'; 'Cease all interference in Cachar and Jaintia'; 'Pay an indemnity of one million pounds sterling in four installments'; 'receive a British Resident at the Court of Ava'",
+    "https://en.wikipedia.org/wiki/Treaty_of_Yandabo - 'With the British army at Yandabo village, only 80 km from the capital Ava, the Burmese were forced to accept the British terms without discussion'; 'long_name = Treaty of Peace between the East India Company and His Majesty the King of Ava'",
+    "https://en.wikipedia.org/wiki/Purandar_Singha - 'was the final Ahom King, reigning firstly from 1818 to 1819 and again from 1833 to 1838'; 'reign1 = April 1833 - September 1838'",
+    "https://en.wikipedia.org/wiki/Purandar_Singha - 'in April 1833 CE, except for Sadiya and Matak rajya, the entire territory of Upper Assam was formally made over to him, on the condition of yearly tribute of 50,000 rupees'",
+    "https://en.wikipedia.org/wiki/Purandar_Singha - 'Later, in 1838 CE, finding him incompetent and a defaulter in payments of revenue, the British formally annexed his kingdom, putting an end to a 600-year reign of the Ahom dynasty'",
+    "https://en.wikipedia.org/wiki/Ahom_kingdom - 'Kingdom in Assam, India (1228-1826)'; 'the control of the kingdom passed into the hands of the East India Company through the Treaty of Yandabo in 1826'",
+    "https://en.wikipedia.org/wiki/Assam_Province - 'life_span = 1874-1947'; 'capital = Shillong'; 'Its capital was in Shillong'",
+    "https://en.wikipedia.org/wiki/First_Anglo-Burmese_War - '1824-1826 war in Southeast Asia'; 'location = Burma, East Bengal, Assam, Manipur, Cachar and Jaintia'; 'By 1822, Calcutta unilaterally declared Cachar and Jaintia British protectorates and sent in troops'"
+  ],
+  "verification": {
+    "method": "The treaty's own term list was the source for every term question, and the Purandar Singha article for every question about the 1833 restoration and the 1838 annexation. Nothing in this file needed a textbook answer to stand in for a source except David Scott.",
+    "unverified": 3,
+    "contested": 0,
+    "detail": "audit/report-batch-230.md",
+    "open_items": [
+      "The indemnity is one million pounds sterling in the treaty. The one crore rupees in the options is the conversion used in Assamese accounts, and the explanations now give both.",
+      "David Scott as the first Agent in Assam, and the 1828-1829 date for his appointment, have no Wikipedia article. Three questions rest on that and are listed as unverified.",
+      "Tripura is in the treaty's cession list and was missing from the options; Q20 now includes it."
+    ]
+  }
+}
