@@ -1,0 +1,38 @@
+{
+  "batch": 168,
+  "file": "data/content/gk/origin-names-assam.json",
+  "questions": 20,
+  "shape": "question_en/as, answer_en/as, options[{en,as}], correct (index), explanation{en,as}, category",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (20/20 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "positions": "python3 audit/answer_positions.py -> PASS (A 5, B 5, C 5, D 5)",
+  "removal": "python3 audit/no_removal.py -> PASS (20 questions, 80 options, none removed)",
+  "summary": {
+    "scanned": 20,
+    "wrong_found": 0,
+    "fixed": 20,
+    "already_correct": 20,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 13,
+    "question_level_fixes": 3,
+    "explanation_rewrites": 20,
+    "total_corrections": 36,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "No wrong answer. Two boundary questions named the wrong text, the Dikkaravasini line belonging to the Yogini Tantra, and one question derived Kamata from the Kamata kingdom. Thirteen answers did not copy their option text."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Etymology_of_Assam",
+    "https://en.wikipedia.org/wiki/Kamarupa",
+    "https://en.wikipedia.org/wiki/Sonitpur"
+  ],
+  "verification": {
+    "file": "audit/verified-origin-names-assam.json",
+    "high_risk": 10,
+    "confirmed_by_source": 10,
+    "corrected": 1,
+    "unverified": 3
+  }
+}

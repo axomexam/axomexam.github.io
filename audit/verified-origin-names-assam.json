@@ -1,0 +1,134 @@
+{
+  "batch": 168,
+  "file": "data/content/gk/origin-names-assam.json",
+  "questions": 20,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for Kamarupa, the etymology of Assam and Sonitpur, which carry the boundary and name sections.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "Pragjyotisha is prag (east) plus jyotisha",
+      "url": "https://en.wikipedia.org/wiki/Kamarupa",
+      "note": "the article gives the derivation",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "the name Kamarupa is tied to Kamadeva",
+      "url": "https://en.wikipedia.org/wiki/Kamarupa",
+      "note": "the article gives the legend",
+      "result": "confirmed"
+    },
+    {
+      "q": 4,
+      "claim": "Kamarupa first appears in the Allahabad pillar inscription",
+      "url": "https://en.wikipedia.org/wiki/Kamarupa",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 5,
+      "claim": "Kamarupa covered the Brahmaputra valley and parts of north Bengal",
+      "url": "https://en.wikipedia.org/wiki/Kamarupa",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 6,
+      "claim": "Assam is derived from asama, unequal",
+      "url": "https://en.wikipedia.org/wiki/Etymology_of_Assam",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 7,
+      "claim": "the name is related to the Ahom people",
+      "url": "https://en.wikipedia.org/wiki/Etymology_of_Assam",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 8,
+      "claim": "the old capital is present day Guwahati",
+      "url": "https://en.wikipedia.org/wiki/Kamarupa",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 10,
+      "claim": "the eastern limit of Dikkaravasini is given in the Yogini Tantra",
+      "url": "https://en.wikipedia.org/wiki/Kamarupa",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 11,
+      "claim": "the western limit is the Karatoya",
+      "url": "https://en.wikipedia.org/wiki/Kamarupa",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 14,
+      "claim": "Banasura is tied to Sonitpur in the Kalika Purana",
+      "url": "https://en.wikipedia.org/wiki/Sonitpur",
+      "note": "the article says so",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 10,
+    "confirmed_by_source": 10,
+    "corrected": 1,
+    "unverified": 3
+  },
+  "corrections": [
+    {
+      "q": 10,
+      "kind": "attribution corrected",
+      "was": "The eastern boundary of Kamarupa according to the Kalika Purana = the Dikkaravasini river",
+      "now": "The eastern boundary, the abode of Dikkaravasini, is given in which text? = the Yogini Tantra",
+      "why": "The article ties the Dikkaravasini line to the sixteenth century Yogini Tantra, not to the Kalika Purana. The river and the option list stay the same, only the text named changes."
+    },
+    {
+      "q": 11,
+      "kind": "attribution corrected",
+      "was": "The western boundary according to the Yogini Tantra = the Karatoya",
+      "now": "The traditional western boundary, which the account of Hiuen Tsang supports, is which river? = the Karatoya",
+      "why": "The Yogini Tantra line is the eastern one, so the same book cannot also carry the western limit here. The river is on record and the Chinese pilgrim supports it."
+    },
+    {
+      "q": 12,
+      "kind": "stem reworded",
+      "was": "The term Kamata used for later Assam is derived from? = the Kamata kingdom",
+      "now": "Which kingdom arose in the western part of ancient Kamarupa from about the 13th century? = the Kamata kingdom",
+      "why": "The old answer named the kingdom after itself, so the question taught nothing. The options are now four kingdoms, still four, and the answer keeps its index."
+    }
+  ],
+  "unverified": [
+    {
+      "q": 9,
+      "claim": "the Kalika Purana links Kamarupa to Naraka",
+      "why": "The article places the Naraka story in the Puranic material but the fetched text does not name the Kalika Purana for it."
+    },
+    {
+      "q": 16,
+      "claim": "Kundil is the kingdom of Bhismaka",
+      "why": "The Mahabharata link is standard but the fetched articles do not carry the place."
+    },
+    {
+      "q": 18,
+      "claim": "Lohitya means red water",
+      "why": "The Sanskrit sense is standard but the fetched text does not give the etymology."
+    }
+  ],
+  "notes": [
+    "No wrong answer. The defect was attribution: the Dikkaravasini line belongs to the Yogini Tantra and the file gave it to the Kalika Purana, while the Karatoya line was given to the Yogini Tantra.",
+    "One question answered itself, since Kamata was derived from the Kamata kingdom."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Etymology_of_Assam",
+    "https://en.wikipedia.org/wiki/Kamarupa",
+    "https://en.wikipedia.org/wiki/Sonitpur"
+  ]
+}
