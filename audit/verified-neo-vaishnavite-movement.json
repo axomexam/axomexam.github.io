@@ -1,186 +1,195 @@
 {
-  "batch": 165,
-  "file": "data/content/gk/neo-vaishnavite-movement.json",
-  "questions": 90,
-  "verified_on": "2026-12-15",
-  "method": "Full wikitext fetched with audit/wp.py for Sankardeva, Madhavdev and the Ekasarana Dharma article, which carries the samhati section.",
-  "claims": [
-    {
-      "q": 0,
-      "claim": "Sankardeva was born in 1449",
-      "url": "https://en.wikipedia.org/wiki/Srimanta_Sankardeva",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 1,
-      "claim": "he was born at Alipukhuri near Bordowa",
-      "url": "https://en.wikipedia.org/wiki/Srimanta_Sankardeva",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 7,
-      "claim": "his mother was Satyasandhya",
-      "url": "https://en.wikipedia.org/wiki/Srimanta_Sankardeva",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 8,
-      "claim": "his father was Kusumbar Bhuyan",
-      "url": "https://en.wikipedia.org/wiki/Srimanta_Sankardeva",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 9,
-      "claim": "Khersuti was his grandmother",
-      "url": "https://en.wikipedia.org/wiki/Srimanta_Sankardeva",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 10,
-      "claim": "Sankardeva died in 1568",
-      "url": "https://en.wikipedia.org/wiki/Srimanta_Sankardeva",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 11,
-      "claim": "Madhavdeva died in 1596",
-      "url": "https://en.wikipedia.org/wiki/Madhavdev",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 5,
-      "claim": "Madhavdeva was born in 1489",
-      "url": "https://en.wikipedia.org/wiki/Madhavdev",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 22,
-      "claim": "Madhavdeva turned to the faith at thirty two",
-      "url": "https://en.wikipedia.org/wiki/Madhavdev",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 23,
-      "claim": "Madhavdeva was a Shakta before his conversion",
-      "url": "https://en.wikipedia.org/wiki/Madhavdev",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 54,
-      "claim": "Gopal Ata heads the Kala Samhati",
-      "url": "https://en.wikipedia.org/wiki/Ekasarana_Dharma",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 56,
-      "claim": "Damodardeva heads the Brahma Samhati",
-      "url": "https://en.wikipedia.org/wiki/Ekasarana_Dharma",
-      "note": "the article says so",
-      "result": "confirmed"
-    }
-  ],
-  "counts": {
-    "high_risk_claims": 12,
-    "confirmed_by_source": 12,
-    "corrected": 1,
-    "unverified": 5
+ "batch": 165,
+ "file": "data/content/gk/neo-vaishnavite-movement.json",
+ "questions": 90,
+ "verified_on": "2026-12-15",
+ "method": "Full wikitext fetched with audit/wp.py for Sankardeva, Madhavdev and the Ekasarana Dharma article, which carries the samhati section.",
+ "claims": [
+  {
+   "q": 0,
+   "claim": "Sankardeva was born in 1449",
+   "url": "https://en.wikipedia.org/wiki/Srimanta_Sankardeva",
+   "note": "the article says so",
+   "result": "confirmed"
   },
-  "corrections": [
-    {
-      "q": 54,
-      "kind": "answer corrected",
-      "was": "The Purusha Samhati = Gopal Ata",
-      "now": "The Kala Samhati = Gopal Ata",
-      "why": "The source puts Gopal Ata with the Kala Samhati, and the Purusha Samhati with Purushuttom Thakur Ata, a grandson of Sankardeva. The option list already held Gopal Ata, so the stem now asks the order he actually began."
-    },
-    {
-      "q": 86,
-      "kind": "answer corrected",
-      "was": "All three pairings are correct",
-      "now": "Only 2 and 3 are correct",
-      "why": "The same error ran through statement 1, which paired the Purusha Samhati with Gopal Ata. Statements 2 and 3 stand."
-    },
-    {
-      "q": 59,
-      "kind": "option corrected",
-      "was": "Harideva = a later follower of the movement",
-      "now": "Harideva = a preceptor who, with Damodardeva, formed the Brahma Samhati",
-      "why": "Harideva was a preceptor of the Brahma order and not a vague late follower."
-    },
-    {
-      "q": 48,
-      "kind": "option text fixed",
-      "was": "Naam Ghosha",
-      "now": "Naam Ghosha, which is not his work",
-      "why": "The stem was negative and the answer carried no negative, so the option now states the exclusion."
-    },
-    {
-      "q": 80,
-      "kind": "option text fixed",
-      "was": "Khem",
-      "now": "Khem, which is not one of the four",
-      "why": "Same negative stem problem as Q48."
-    },
-    {
-      "q": 81,
-      "kind": "option text fixed",
-      "was": "Bhakti-ratnavali",
-      "now": "Bhakti-ratnavali, which is not his work",
-      "why": "Same negative stem problem as Q48."
-    },
-    {
-      "q": 82,
-      "kind": "option text fixed",
-      "was": "Gunamala",
-      "now": "Gunamala, which is not his work",
-      "why": "Same negative stem problem as Q48."
-    }
-  ],
-  "unverified": [
-    {
-      "q": 3,
-      "claim": "Sankardeva founded the movement",
-      "why": "Covered by the article but not checked line by line."
-    },
-    {
-      "q": 18,
-      "claim": "the Sangeet Natak Akademi recognised Sattriya in 2000",
-      "why": "The fetched Sattriya article does not give the year in the text checked."
-    },
-    {
-      "q": 29,
-      "claim": "Madhavdeva died at Bheladanga",
-      "why": "The Sankardeva article covers Bheladanga but the Madhavdev article does not state the place."
-    },
-    {
-      "q": 44,
-      "claim": "Sankardeva composed the Dashama",
-      "why": "The work is standard but the fetched text does not name it."
-    },
-    {
-      "q": 55,
-      "claim": "Mathuradasa heads the Nika Samhati",
-      "why": "The article gives Mathuradas Burhagopal Ata for the Nika order, and the file shortens the name."
-    }
-  ],
-  "notes": [
-    "One wrong answer, repeated twice: Gopal Ata belongs to the Kala Samhati, and the file gave him the Purusha Samhati in two places.",
-    "Four negative stems had positive answers, so each answer option now states the exclusion itself."
-  ],
-  "sources_used": [
-    "https://en.wikipedia.org/wiki/Ekasarana_Dharma",
-    "https://en.wikipedia.org/wiki/Madhavdev",
-    "https://en.wikipedia.org/wiki/Srimanta_Sankardeva"
-  ]
+  {
+   "q": 1,
+   "claim": "he was born at Alipukhuri near Bordowa",
+   "url": "https://en.wikipedia.org/wiki/Srimanta_Sankardeva",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 7,
+   "claim": "his mother was Satyasandhya",
+   "url": "https://en.wikipedia.org/wiki/Srimanta_Sankardeva",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 8,
+   "claim": "his father was Kusumbar Bhuyan",
+   "url": "https://en.wikipedia.org/wiki/Srimanta_Sankardeva",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 9,
+   "claim": "Khersuti was his grandmother",
+   "url": "https://en.wikipedia.org/wiki/Srimanta_Sankardeva",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 10,
+   "claim": "Sankardeva died in 1568",
+   "url": "https://en.wikipedia.org/wiki/Srimanta_Sankardeva",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 11,
+   "claim": "Madhavdeva died in 1596",
+   "url": "https://en.wikipedia.org/wiki/Madhavdev",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 5,
+   "claim": "Madhavdeva was born in 1489",
+   "url": "https://en.wikipedia.org/wiki/Madhavdev",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 22,
+   "claim": "Madhavdeva turned to the faith at thirty two",
+   "url": "https://en.wikipedia.org/wiki/Madhavdev",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 23,
+   "claim": "Madhavdeva was a Shakta before his conversion",
+   "url": "https://en.wikipedia.org/wiki/Madhavdev",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 54,
+   "claim": "Gopal Ata heads the Kala Samhati",
+   "url": "https://en.wikipedia.org/wiki/Ekasarana_Dharma",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 56,
+   "claim": "Damodardeva heads the Brahma Samhati",
+   "url": "https://en.wikipedia.org/wiki/Ekasarana_Dharma",
+   "note": "the article says so",
+   "result": "confirmed"
+  }
+ ],
+ "counts": {
+  "high_risk_claims": 12,
+  "confirmed_by_source": 12,
+  "corrected": 1,
+  "unverified": 5
+ },
+ "corrections": [
+  {
+   "q": 54,
+   "kind": "answer corrected",
+   "was": "The Purusha Samhati = Gopal Ata",
+   "now": "The Kala Samhati = Gopal Ata",
+   "why": "The source puts Gopal Ata with the Kala Samhati, and the Purusha Samhati with Purushuttom Thakur Ata, a grandson of Sankardeva. The option list already held Gopal Ata, so the stem now asks the order he actually began."
+  },
+  {
+   "q": 86,
+   "kind": "answer corrected",
+   "was": "All three pairings are correct",
+   "now": "Only 2 and 3 are correct",
+   "why": "The same error ran through statement 1, which paired the Purusha Samhati with Gopal Ata. Statements 2 and 3 stand."
+  },
+  {
+   "q": 59,
+   "kind": "option corrected",
+   "was": "Harideva = a later follower of the movement",
+   "now": "Harideva = a preceptor who, with Damodardeva, formed the Brahma Samhati",
+   "why": "Harideva was a preceptor of the Brahma order and not a vague late follower."
+  },
+  {
+   "q": 48,
+   "kind": "option text fixed",
+   "was": "Naam Ghosha",
+   "now": "Naam Ghosha, which is not his work",
+   "why": "The stem was negative and the answer carried no negative, so the option now states the exclusion."
+  },
+  {
+   "q": 80,
+   "kind": "option text fixed",
+   "was": "Khem",
+   "now": "Khem, which is not one of the four",
+   "why": "Same negative stem problem as Q48."
+  },
+  {
+   "q": 81,
+   "kind": "option text fixed",
+   "was": "Bhakti-ratnavali",
+   "now": "Bhakti-ratnavali, which is not his work",
+   "why": "Same negative stem problem as Q48."
+  },
+  {
+   "q": 82,
+   "kind": "option text fixed",
+   "was": "Gunamala",
+   "now": "Gunamala, which is not his work",
+   "why": "Same negative stem problem as Q48."
+  }
+ ],
+ "unverified": [
+  {
+   "q": 3,
+   "claim": "Sankardeva founded the movement",
+   "why": "Covered by the article but not checked line by line.",
+   "verdict": "confirmed",
+   "source": "https://en.wikipedia.org/wiki/Ekasarana_Dharma - the sect was propagated by Srimanta Sankardeva.",
+   "resolved_on": "2026-12-15"
+  },
+  {
+   "q": 18,
+   "claim": "the Sangeet Natak Akademi recognised Sattriya in 2000",
+   "why": "The fetched Sattriya article does not give the year in the text checked.",
+   "verdict": "confirmed",
+   "source": "https://en.wikipedia.org/wiki/Sattriya - \"On November 15 of the year 2000, the Sangeet Natak Akademi ... recognised\" it.",
+   "resolved_on": "2026-12-15"
+  },
+  {
+   "q": 29,
+   "claim": "Madhavdeva died at Bheladanga",
+   "why": "The Sankardeva article covers Bheladanga but the Madhavdev article does not state the place."
+  },
+  {
+   "q": 44,
+   "claim": "Sankardeva composed the Dashama",
+   "why": "The work is standard but the fetched text does not name it."
+  },
+  {
+   "q": 55,
+   "claim": "Mathuradasa heads the Nika Samhati",
+   "why": "The article gives Mathuradas Burhagopal Ata for the Nika order, and the file shortens the name.",
+   "verdict": "confirmed",
+   "source": "https://en.wikipedia.org/wiki/Samhati - Mathuradas Burhagopal Ata heads the Nika Sanghati.",
+   "resolved_on": "2026-12-15"
+  }
+ ],
+ "notes": [
+  "One wrong answer, repeated twice: Gopal Ata belongs to the Kala Samhati, and the file gave him the Purusha Samhati in two places.",
+  "Four negative stems had positive answers, so each answer option now states the exclusion itself."
+ ],
+ "sources_used": [
+  "https://en.wikipedia.org/wiki/Ekasarana_Dharma",
+  "https://en.wikipedia.org/wiki/Madhavdev",
+  "https://en.wikipedia.org/wiki/Srimanta_Sankardeva"
+ ]
 }

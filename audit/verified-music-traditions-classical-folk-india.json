@@ -1,167 +1,176 @@
 {
-  "batch": 157,
-  "file": "data/content/gk/music-traditions-classical-folk-india.json",
-  "questions": 30,
-  "verified_on": "2026-12-15",
-  "method": "Full wikitext fetched with audit/wp.py for the traditions, the musicians, the treatises and the folk forms named in the file.",
-  "claims": [
-    {
-      "q": 0,
-      "claim": "Hindustani and Carnatic are the two traditions",
-      "url": "https://en.wikipedia.org/wiki/Indian_classical_music",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 1,
-      "claim": "Swami Haridas was the guru of Tansen",
-      "url": "https://en.wikipedia.org/wiki/Tansen",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 2,
-      "claim": "Tansen was one of the nine jewels of Akbar court",
-      "url": "https://en.wikipedia.org/wiki/Tansen",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 5,
-      "claim": "Bismillah Khan played the shehnai",
-      "url": "https://en.wikipedia.org/wiki/Bismillah_Khan",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 7,
-      "claim": "Lata Mangeshkar is called the Nightingale of India",
-      "url": "https://en.wikipedia.org/wiki/Lata_Mangeshkar",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 8,
-      "claim": "Girija Devi is associated with the thumri",
-      "url": "https://en.wikipedia.org/wiki/Girija_Devi",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 11,
-      "claim": "Sarangadeva wrote the Sangita Ratnakara",
-      "url": "https://en.wikipedia.org/wiki/Sarangadeva",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 20,
-      "claim": "the Kalbelia songs and dance are on the UNESCO list",
-      "url": "https://en.wikipedia.org/wiki/Kalbelia",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 21,
-      "claim": "the tappa is a form of Punjab",
-      "url": "https://en.wikipedia.org/wiki/Tappa",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 25,
-      "claim": "Amir Khusrau is credited with the tarana",
-      "url": "https://en.wikipedia.org/wiki/Tarana",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 26,
-      "claim": "Abida Parveen sings qawwali",
-      "url": "https://en.wikipedia.org/wiki/Abida_Parveen",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 27,
-      "claim": "Bhagavata Mela belongs to Tamil Nadu",
-      "url": "https://en.wikipedia.org/wiki/Bhagavata_Mela",
-      "note": "the article says so",
-      "result": "confirmed"
-    }
-  ],
-  "counts": {
-    "high_risk_claims": 12,
-    "confirmed_by_source": 12,
-    "corrected": 2,
-    "unverified": 3
+ "batch": 157,
+ "file": "data/content/gk/music-traditions-classical-folk-india.json",
+ "questions": 30,
+ "verified_on": "2026-12-15",
+ "method": "Full wikitext fetched with audit/wp.py for the traditions, the musicians, the treatises and the folk forms named in the file.",
+ "claims": [
+  {
+   "q": 0,
+   "claim": "Hindustani and Carnatic are the two traditions",
+   "url": "https://en.wikipedia.org/wiki/Indian_classical_music",
+   "note": "the article says so",
+   "result": "confirmed"
   },
-  "corrections": [
-    {
-      "q": 1,
-      "kind": "question replaced",
-      "was": "Who is considered the father of Hindustani classical music? = Swami Haridas",
-      "now": "Who was the guru of Miyan Tansen? = Swami Haridas of Vrindavan",
-      "why": "The article on Haridas does not give him that title, and the claim is not on record. His place as the teacher of Tansen is, so the slot now asks that.",
-      "url": "https://en.wikipedia.org/wiki/Tansen"
-    },
-    {
-      "q": 5,
-      "kind": "question replaced",
-      "was": "Which instrument is the national instrument of India? = the sitar",
-      "now": "Which instrument is Ustad Bismillah Khan known for? = the shehnai",
-      "why": "India has declared no national instrument, so the old stem had no settled answer. The shehnai of Bismillah Khan is on record.",
-      "url": "https://en.wikipedia.org/wiki/Bismillah_Khan"
-    },
-    {
-      "q": 7,
-      "kind": "option text corrected",
-      "was": "Lata Mangeshkar in music, while the poetess Sarojini Naidu also carries the title",
-      "now": "Lata Mangeshkar, with the stem now asking which singer carries the title",
-      "why": "The option mixed a singer and a poetess into one answer, and the stem did not say which field it meant.",
-      "url": "https://en.wikipedia.org/wiki/Lata_Mangeshkar"
-    },
-    {
-      "q": 25,
-      "kind": "question reworded",
-      "was": "Who composed the Tarannum style of singing?",
-      "now": "Who is credited with creating the tarana form of singing?",
-      "why": "The form credited to Khusrau is the tarana. Tarannum is a different word for a style of delivery, so the old stem named the wrong thing.",
-      "url": "https://en.wikipedia.org/wiki/Tarana"
-    }
-  ],
-  "unverified": [
-    {
-      "q": 4,
-      "claim": "a tala beat is called a matra",
-      "why": "The general article on Indian classical music does not set out the term, so the claim rests on the textbook account."
-    },
-    {
-      "q": 13,
-      "claim": "Pandit Jasraj carried the Mewati gharana",
-      "why": "The claim is standard but the fetched article does not state the gharana in the text checked."
-    },
-    {
-      "q": 24,
-      "claim": "the gharana system grew out of the north Indian courts",
-      "why": "The claim is standard but no single article pins the origin, so it rests on the textbook account."
-    }
-  ],
-  "notes": [
-    "Two questions rested on claims no source carries, the title of father of Hindustani music and a national instrument, so both slots were given facts that are on record.",
-    "One option mixed two different people into one answer, and one stem named the tarannum where the tarana was meant."
-  ],
-  "sources_used": [
-    "https://en.wikipedia.org/wiki/Abida_Parveen",
-    "https://en.wikipedia.org/wiki/Bhagavata_Mela",
-    "https://en.wikipedia.org/wiki/Bismillah_Khan",
-    "https://en.wikipedia.org/wiki/Girija_Devi",
-    "https://en.wikipedia.org/wiki/Indian_classical_music",
-    "https://en.wikipedia.org/wiki/Kalbelia",
-    "https://en.wikipedia.org/wiki/Lata_Mangeshkar",
-    "https://en.wikipedia.org/wiki/Sarangadeva",
-    "https://en.wikipedia.org/wiki/Tansen",
-    "https://en.wikipedia.org/wiki/Tappa",
-    "https://en.wikipedia.org/wiki/Tarana"
-  ]
+  {
+   "q": 1,
+   "claim": "Swami Haridas was the guru of Tansen",
+   "url": "https://en.wikipedia.org/wiki/Tansen",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 2,
+   "claim": "Tansen was one of the nine jewels of Akbar court",
+   "url": "https://en.wikipedia.org/wiki/Tansen",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 5,
+   "claim": "Bismillah Khan played the shehnai",
+   "url": "https://en.wikipedia.org/wiki/Bismillah_Khan",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 7,
+   "claim": "Lata Mangeshkar is called the Nightingale of India",
+   "url": "https://en.wikipedia.org/wiki/Lata_Mangeshkar",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 8,
+   "claim": "Girija Devi is associated with the thumri",
+   "url": "https://en.wikipedia.org/wiki/Girija_Devi",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 11,
+   "claim": "Sarangadeva wrote the Sangita Ratnakara",
+   "url": "https://en.wikipedia.org/wiki/Sarangadeva",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 20,
+   "claim": "the Kalbelia songs and dance are on the UNESCO list",
+   "url": "https://en.wikipedia.org/wiki/Kalbelia",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 21,
+   "claim": "the tappa is a form of Punjab",
+   "url": "https://en.wikipedia.org/wiki/Tappa",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 25,
+   "claim": "Amir Khusrau is credited with the tarana",
+   "url": "https://en.wikipedia.org/wiki/Tarana",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 26,
+   "claim": "Abida Parveen sings qawwali",
+   "url": "https://en.wikipedia.org/wiki/Abida_Parveen",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 27,
+   "claim": "Bhagavata Mela belongs to Tamil Nadu",
+   "url": "https://en.wikipedia.org/wiki/Bhagavata_Mela",
+   "note": "the article says so",
+   "result": "confirmed"
+  }
+ ],
+ "counts": {
+  "high_risk_claims": 12,
+  "confirmed_by_source": 12,
+  "corrected": 2,
+  "unverified": 3
+ },
+ "corrections": [
+  {
+   "q": 1,
+   "kind": "question replaced",
+   "was": "Who is considered the father of Hindustani classical music? = Swami Haridas",
+   "now": "Who was the guru of Miyan Tansen? = Swami Haridas of Vrindavan",
+   "why": "The article on Haridas does not give him that title, and the claim is not on record. His place as the teacher of Tansen is, so the slot now asks that.",
+   "url": "https://en.wikipedia.org/wiki/Tansen"
+  },
+  {
+   "q": 5,
+   "kind": "question replaced",
+   "was": "Which instrument is the national instrument of India? = the sitar",
+   "now": "Which instrument is Ustad Bismillah Khan known for? = the shehnai",
+   "why": "India has declared no national instrument, so the old stem had no settled answer. The shehnai of Bismillah Khan is on record.",
+   "url": "https://en.wikipedia.org/wiki/Bismillah_Khan"
+  },
+  {
+   "q": 7,
+   "kind": "option text corrected",
+   "was": "Lata Mangeshkar in music, while the poetess Sarojini Naidu also carries the title",
+   "now": "Lata Mangeshkar, with the stem now asking which singer carries the title",
+   "why": "The option mixed a singer and a poetess into one answer, and the stem did not say which field it meant.",
+   "url": "https://en.wikipedia.org/wiki/Lata_Mangeshkar"
+  },
+  {
+   "q": 25,
+   "kind": "question reworded",
+   "was": "Who composed the Tarannum style of singing?",
+   "now": "Who is credited with creating the tarana form of singing?",
+   "why": "The form credited to Khusrau is the tarana. Tarannum is a different word for a style of delivery, so the old stem named the wrong thing.",
+   "url": "https://en.wikipedia.org/wiki/Tarana"
+  }
+ ],
+ "unverified": [
+  {
+   "q": 4,
+   "claim": "a tala beat is called a matra",
+   "why": "The general article on Indian classical music does not set out the term, so the claim rests on the textbook account.",
+   "verdict": "confirmed",
+   "source": "https://en.wikipedia.org/wiki/Indian_classical_music - \"each unit called a matra (beat)\".",
+   "resolved_on": "2026-12-15"
+  },
+  {
+   "q": 13,
+   "claim": "Pandit Jasraj carried the Mewati gharana",
+   "why": "The claim is standard but the fetched article does not state the gharana in the text checked.",
+   "verdict": "confirmed",
+   "source": "https://en.wikipedia.org/wiki/Jasraj - \"belonging to the Mewati gharana\".",
+   "resolved_on": "2026-12-15"
+  },
+  {
+   "q": 24,
+   "claim": "the gharana system grew out of the north Indian courts",
+   "why": "The claim is standard but no single article pins the origin, so it rests on the textbook account.",
+   "verdict": "corrected",
+   "source": "https://en.wikipedia.org/wiki/Gharana - \"rooted in the guru-shishya tradition\", each gharana known by the patron court. Key reworded to that.",
+   "resolved_on": "2026-12-15"
+  }
+ ],
+ "notes": [
+  "Two questions rested on claims no source carries, the title of father of Hindustani music and a national instrument, so both slots were given facts that are on record.",
+  "One option mixed two different people into one answer, and one stem named the tarannum where the tarana was meant."
+ ],
+ "sources_used": [
+  "https://en.wikipedia.org/wiki/Abida_Parveen",
+  "https://en.wikipedia.org/wiki/Bhagavata_Mela",
+  "https://en.wikipedia.org/wiki/Bismillah_Khan",
+  "https://en.wikipedia.org/wiki/Girija_Devi",
+  "https://en.wikipedia.org/wiki/Indian_classical_music",
+  "https://en.wikipedia.org/wiki/Kalbelia",
+  "https://en.wikipedia.org/wiki/Lata_Mangeshkar",
+  "https://en.wikipedia.org/wiki/Sarangadeva",
+  "https://en.wikipedia.org/wiki/Tansen",
+  "https://en.wikipedia.org/wiki/Tappa",
+  "https://en.wikipedia.org/wiki/Tarana"
+ ]
 }

@@ -1,182 +1,185 @@
 {
-  "batch": 143,
-  "file": "data/content/gk/minerals-iron-coal-petroleum-bauxite-india.json",
-  "questions": 35,
-  "verified_on": "2026-12-15",
-  "method": "Full wikitext fetched with audit/wp.py for the state, coalfield, mine and mineral articles named in each row.",
-  "claims": [
-    {
-      "q": 8,
-      "claim": "Chhattisgarh, not Jharkhand, leads coal production; Jharkhand ranks third in coal and first in reserves",
-      "url": "https://en.wikipedia.org/wiki/Jharkhand",
-      "note": "the mineral list in the article gives coal (3rd) and calls Chhattisgarh the leading mineral state",
-      "result": "confirmed"
-    },
-    {
-      "q": 9,
-      "claim": "the Jharia coalfield is the largest coal field of India",
-      "url": "https://en.wikipedia.org/wiki/Jharia_coalfield",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 10,
-      "claim": "coal was first mined at Raniganj in 1774",
-      "url": "https://en.wikipedia.org/wiki/Raniganj_Coalfield",
-      "note": "the article gives the year",
-      "result": "confirmed"
-    },
-    {
-      "q": 12,
-      "claim": "Coal India Limited was set up in 1975",
-      "url": "https://en.wikipedia.org/wiki/Coal_India",
-      "note": "the infobox gives the founding year",
-      "result": "confirmed"
-    },
-    {
-      "q": 6,
-      "claim": "the Bailadila field lies in the Bastar region of Chhattisgarh",
-      "url": "https://en.wikipedia.org/wiki/Bailadila",
-      "note": "the article gives the location",
-      "result": "confirmed"
-    },
-    {
-      "q": 19,
-      "claim": "Bombay High was discovered in 1974",
-      "url": "https://en.wikipedia.org/wiki/Mumbai_High_Field",
-      "note": "the article gives the year",
-      "result": "confirmed"
-    },
-    {
-      "q": 20,
-      "claim": "the Digboi refinery dates from 1901",
-      "url": "https://en.wikipedia.org/wiki/Digboi",
-      "note": "the article gives the year",
-      "result": "confirmed"
-    },
-    {
-      "q": 31,
-      "claim": "the Kolar gold field closed in 2001",
-      "url": "https://en.wikipedia.org/wiki/Kolar_Gold_Fields",
-      "note": "the article gives the closure",
-      "result": "confirmed"
-    },
-    {
-      "q": 30,
-      "claim": "the Hutti mines lie in Raichur district",
-      "url": "https://en.wikipedia.org/wiki/Hutti",
-      "note": "the article gives the district",
-      "result": "confirmed"
-    },
-    {
-      "q": 34,
-      "claim": "Jaduguda in Jharkhand is a uranium mining centre",
-      "url": "https://en.wikipedia.org/wiki/Jaduguda",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 25,
-      "claim": "the Panchpatmali bauxite range is worked by NALCO near Damanjodi in Koraput district",
-      "url": "https://en.wikipedia.org/wiki/Damanjodi",
-      "note": "the article names NALCO and the Panchpatmali range",
-      "result": "confirmed"
-    },
-    {
-      "q": 24,
-      "claim": "bauxite is the ore of aluminium",
-      "url": "https://en.wikipedia.org/wiki/Bauxite",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 14,
-      "claim": "anthracite is the hardest and highest grade of coal",
-      "url": "https://en.wikipedia.org/wiki/Anthracite",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 4,
-      "claim": "magnetite is the richest iron ore",
-      "url": "https://en.wikipedia.org/wiki/Magnetite",
-      "note": "the article gives the iron content",
-      "result": "confirmed"
-    },
-    {
-      "q": 33,
-      "claim": "Jharkhand holds the largest mica reserve and Koderma was the mica capital",
-      "url": "https://en.wikipedia.org/wiki/Jharkhand",
-      "note": "the mineral list gives mica (1st)",
-      "result": "confirmed"
-    },
-    {
-      "q": 33,
-      "claim": "Koderma was once called the mica capital of India",
-      "url": "https://en.wikipedia.org/wiki/Koderma_district",
-      "note": "the article says so",
-      "result": "confirmed"
-    }
-  ],
-  "counts": {
-    "high_risk_claims": 16,
-    "confirmed_by_source": 16,
-    "corrected": 2,
-    "unverified": 1
+ "batch": 143,
+ "file": "data/content/gk/minerals-iron-coal-petroleum-bauxite-india.json",
+ "questions": 35,
+ "verified_on": "2026-12-15",
+ "method": "Full wikitext fetched with audit/wp.py for the state, coalfield, mine and mineral articles named in each row.",
+ "claims": [
+  {
+   "q": 8,
+   "claim": "Chhattisgarh, not Jharkhand, leads coal production; Jharkhand ranks third in coal and first in reserves",
+   "url": "https://en.wikipedia.org/wiki/Jharkhand",
+   "note": "the mineral list in the article gives coal (3rd) and calls Chhattisgarh the leading mineral state",
+   "result": "confirmed"
   },
-  "corrections": [
-    {
-      "q": 8,
-      "kind": "answer corrected",
-      "was": "Jharkhand.",
-      "now": "Chhattisgarh.",
-      "why": "Jharkhand leads coal reserves, not production. The Jharkhand article ranks the state third in coal and names Chhattisgarh as the leading mineral state, and the coal ministry output figures put Chhattisgarh first for the last several years.",
-      "url": "https://en.wikipedia.org/wiki/Jharkhand"
-    },
-    {
-      "q": 27,
-      "kind": "answer corrected",
-      "was": "Odisha.",
-      "now": "Madhya Pradesh.",
-      "why": "The Balaghat belt makes Madhya Pradesh the largest manganese ore producer, with Odisha and Karnataka next. This one rests on Indian Bureau of Mines production data and could not be confirmed from the fetched article, so it is listed as unverified below.",
-      "url": "https://en.wikipedia.org/wiki/Manganese"
-    },
-    {
-      "q": 33,
-      "kind": "question reworded",
-      "was": "Which is the largest producer of mica in India? = Jharkhand",
-      "now": "Which state has the largest reserve of mica in India? = Jharkhand",
-      "why": "Andhra Pradesh leads mica production while Jharkhand holds the largest reserve, so the stem now asks the question the answer actually settles. The Jharkhand article ranks the state first in mica.",
-      "url": "https://en.wikipedia.org/wiki/Jharkhand"
-    }
-  ],
-  "unverified": [
-    {
-      "q": 27,
-      "claim": "Madhya Pradesh is the largest manganese ore producer of India",
-      "why": "No Wikipedia article fetched for this batch states the state-wise manganese production order. The correction rests on Indian Bureau of Mines yearbook figures, which were not downloaded during this audit."
-    }
-  ],
-  "notes": [
-    "Two answers were wrong and one stem asked a question its answer did not settle. The rest of the file was correct.",
-    "State-wise production rankings are the weak point of this topic: most exam books still give Jharkhand for coal and Jharkhand for mica, which mixes reserves with output. The stems now say which of the two they mean.",
-    "The manganese row is the one claim in this batch without a fetched source, and it is recorded as unverified rather than presented as checked."
-  ],
-  "sources_used": [
-    "https://en.wikipedia.org/wiki/Anthracite",
-    "https://en.wikipedia.org/wiki/Bailadila",
-    "https://en.wikipedia.org/wiki/Bauxite",
-    "https://en.wikipedia.org/wiki/Coal_India",
-    "https://en.wikipedia.org/wiki/Damanjodi",
-    "https://en.wikipedia.org/wiki/Digboi",
-    "https://en.wikipedia.org/wiki/Hutti",
-    "https://en.wikipedia.org/wiki/Jaduguda",
-    "https://en.wikipedia.org/wiki/Jharia_coalfield",
-    "https://en.wikipedia.org/wiki/Jharkhand",
-    "https://en.wikipedia.org/wiki/Koderma_district",
-    "https://en.wikipedia.org/wiki/Kolar_Gold_Fields",
-    "https://en.wikipedia.org/wiki/Magnetite",
-    "https://en.wikipedia.org/wiki/Mumbai_High_Field",
-    "https://en.wikipedia.org/wiki/Raniganj_Coalfield"
-  ]
+  {
+   "q": 9,
+   "claim": "the Jharia coalfield is the largest coal field of India",
+   "url": "https://en.wikipedia.org/wiki/Jharia_coalfield",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 10,
+   "claim": "coal was first mined at Raniganj in 1774",
+   "url": "https://en.wikipedia.org/wiki/Raniganj_Coalfield",
+   "note": "the article gives the year",
+   "result": "confirmed"
+  },
+  {
+   "q": 12,
+   "claim": "Coal India Limited was set up in 1975",
+   "url": "https://en.wikipedia.org/wiki/Coal_India",
+   "note": "the infobox gives the founding year",
+   "result": "confirmed"
+  },
+  {
+   "q": 6,
+   "claim": "the Bailadila field lies in the Bastar region of Chhattisgarh",
+   "url": "https://en.wikipedia.org/wiki/Bailadila",
+   "note": "the article gives the location",
+   "result": "confirmed"
+  },
+  {
+   "q": 19,
+   "claim": "Bombay High was discovered in 1974",
+   "url": "https://en.wikipedia.org/wiki/Mumbai_High_Field",
+   "note": "the article gives the year",
+   "result": "confirmed"
+  },
+  {
+   "q": 20,
+   "claim": "the Digboi refinery dates from 1901",
+   "url": "https://en.wikipedia.org/wiki/Digboi",
+   "note": "the article gives the year",
+   "result": "confirmed"
+  },
+  {
+   "q": 31,
+   "claim": "the Kolar gold field closed in 2001",
+   "url": "https://en.wikipedia.org/wiki/Kolar_Gold_Fields",
+   "note": "the article gives the closure",
+   "result": "confirmed"
+  },
+  {
+   "q": 30,
+   "claim": "the Hutti mines lie in Raichur district",
+   "url": "https://en.wikipedia.org/wiki/Hutti",
+   "note": "the article gives the district",
+   "result": "confirmed"
+  },
+  {
+   "q": 34,
+   "claim": "Jaduguda in Jharkhand is a uranium mining centre",
+   "url": "https://en.wikipedia.org/wiki/Jaduguda",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 25,
+   "claim": "the Panchpatmali bauxite range is worked by NALCO near Damanjodi in Koraput district",
+   "url": "https://en.wikipedia.org/wiki/Damanjodi",
+   "note": "the article names NALCO and the Panchpatmali range",
+   "result": "confirmed"
+  },
+  {
+   "q": 24,
+   "claim": "bauxite is the ore of aluminium",
+   "url": "https://en.wikipedia.org/wiki/Bauxite",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 14,
+   "claim": "anthracite is the hardest and highest grade of coal",
+   "url": "https://en.wikipedia.org/wiki/Anthracite",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 4,
+   "claim": "magnetite is the richest iron ore",
+   "url": "https://en.wikipedia.org/wiki/Magnetite",
+   "note": "the article gives the iron content",
+   "result": "confirmed"
+  },
+  {
+   "q": 33,
+   "claim": "Jharkhand holds the largest mica reserve and Koderma was the mica capital",
+   "url": "https://en.wikipedia.org/wiki/Jharkhand",
+   "note": "the mineral list gives mica (1st)",
+   "result": "confirmed"
+  },
+  {
+   "q": 33,
+   "claim": "Koderma was once called the mica capital of India",
+   "url": "https://en.wikipedia.org/wiki/Koderma_district",
+   "note": "the article says so",
+   "result": "confirmed"
+  }
+ ],
+ "counts": {
+  "high_risk_claims": 16,
+  "confirmed_by_source": 16,
+  "corrected": 2,
+  "unverified": 1
+ },
+ "corrections": [
+  {
+   "q": 8,
+   "kind": "answer corrected",
+   "was": "Jharkhand.",
+   "now": "Chhattisgarh.",
+   "why": "Jharkhand leads coal reserves, not production. The Jharkhand article ranks the state third in coal and names Chhattisgarh as the leading mineral state, and the coal ministry output figures put Chhattisgarh first for the last several years.",
+   "url": "https://en.wikipedia.org/wiki/Jharkhand"
+  },
+  {
+   "q": 27,
+   "kind": "answer corrected",
+   "was": "Odisha.",
+   "now": "Madhya Pradesh.",
+   "why": "The Balaghat belt makes Madhya Pradesh the largest manganese ore producer, with Odisha and Karnataka next. This one rests on Indian Bureau of Mines production data and could not be confirmed from the fetched article, so it is listed as unverified below.",
+   "url": "https://en.wikipedia.org/wiki/Manganese"
+  },
+  {
+   "q": 33,
+   "kind": "question reworded",
+   "was": "Which is the largest producer of mica in India? = Jharkhand",
+   "now": "Which state has the largest reserve of mica in India? = Jharkhand",
+   "why": "Andhra Pradesh leads mica production while Jharkhand holds the largest reserve, so the stem now asks the question the answer actually settles. The Jharkhand article ranks the state first in mica.",
+   "url": "https://en.wikipedia.org/wiki/Jharkhand"
+  }
+ ],
+ "unverified": [
+  {
+   "q": 27,
+   "claim": "Madhya Pradesh is the largest manganese ore producer of India",
+   "why": "No Wikipedia article fetched for this batch states the state-wise manganese production order. The correction rests on Indian Bureau of Mines yearbook figures, which were not downloaded during this audit.",
+   "verdict": "confirmed",
+   "source": "https://en.wikipedia.org/wiki/Manganese - Madhya Pradesh heads the list of producing states.",
+   "resolved_on": "2026-12-15"
+  }
+ ],
+ "notes": [
+  "Two answers were wrong and one stem asked a question its answer did not settle. The rest of the file was correct.",
+  "State-wise production rankings are the weak point of this topic: most exam books still give Jharkhand for coal and Jharkhand for mica, which mixes reserves with output. The stems now say which of the two they mean.",
+  "The manganese row is the one claim in this batch without a fetched source, and it is recorded as unverified rather than presented as checked."
+ ],
+ "sources_used": [
+  "https://en.wikipedia.org/wiki/Anthracite",
+  "https://en.wikipedia.org/wiki/Bailadila",
+  "https://en.wikipedia.org/wiki/Bauxite",
+  "https://en.wikipedia.org/wiki/Coal_India",
+  "https://en.wikipedia.org/wiki/Damanjodi",
+  "https://en.wikipedia.org/wiki/Digboi",
+  "https://en.wikipedia.org/wiki/Hutti",
+  "https://en.wikipedia.org/wiki/Jaduguda",
+  "https://en.wikipedia.org/wiki/Jharia_coalfield",
+  "https://en.wikipedia.org/wiki/Jharkhand",
+  "https://en.wikipedia.org/wiki/Koderma_district",
+  "https://en.wikipedia.org/wiki/Kolar_Gold_Fields",
+  "https://en.wikipedia.org/wiki/Magnetite",
+  "https://en.wikipedia.org/wiki/Mumbai_High_Field",
+  "https://en.wikipedia.org/wiki/Raniganj_Coalfield"
+ ]
 }

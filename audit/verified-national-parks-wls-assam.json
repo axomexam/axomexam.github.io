@@ -1,158 +1,164 @@
 {
-  "batch": 160,
-  "file": "data/content/gk/national-parks-wls-assam.json",
-  "questions": 26,
-  "verified_on": "2026-12-15",
-  "method": "Full wikitext fetched with audit/wp.py for each park and sanctuary named in the file, including the area figures from the infoboxes.",
-  "claims": [
-    {
-      "q": 1,
-      "claim": "Kaziranga is the oldest national park of Assam",
-      "url": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 3,
-      "claim": "Kaziranga is known for the one-horned rhinoceros",
-      "url": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 5,
-      "claim": "Kaziranga was listed by UNESCO in 1985",
-      "url": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
-      "note": "the article gives the year",
-      "result": "confirmed"
-    },
-    {
-      "q": 6,
-      "claim": "Manas National Park lies on the Manas river",
-      "url": "https://en.wikipedia.org/wiki/Manas_National_Park",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 7,
-      "claim": "Manas was listed by UNESCO in 1985",
-      "url": "https://en.wikipedia.org/wiki/Manas_National_Park",
-      "note": "the article gives the year",
-      "result": "confirmed"
-    },
-    {
-      "q": 13,
-      "claim": "Manas is the home of the pygmy hog",
-      "url": "https://en.wikipedia.org/wiki/Manas_National_Park",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 16,
-      "claim": "Dibru-Saikhowa is a river island park",
-      "url": "https://en.wikipedia.org/wiki/Dibru-Saikhowa_National_Park",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 18,
-      "claim": "Sonai Rupai covers 175 square kilometres",
-      "url": "https://en.wikipedia.org/wiki/Sonai_Rupai_Wildlife_Sanctuary",
-      "note": "the article gives the figure",
-      "result": "confirmed"
-    },
-    {
-      "q": 20,
-      "claim": "Chakrashila is known for the golden langur",
-      "url": "https://en.wikipedia.org/wiki/Chakrashila_Wildlife_Sanctuary",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 23,
-      "claim": "Deepor Beel is a Ramsar site near Guwahati",
-      "url": "https://en.wikipedia.org/wiki/Deepor_Beel",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 24,
-      "claim": "Pobitora is known for the rhino",
-      "url": "https://en.wikipedia.org/wiki/Pobitora_Wildlife_Sanctuary",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 25,
-      "claim": "Garampani covers 6.05 square kilometres",
-      "url": "https://en.wikipedia.org/wiki/Garampani_Wildlife_Sanctuary",
-      "note": "the article gives the figure",
-      "result": "confirmed"
-    }
-  ],
-  "counts": {
-    "high_risk_claims": 12,
-    "confirmed_by_source": 12,
-    "corrected": 3,
-    "unverified": 2
+ "batch": 160,
+ "file": "data/content/gk/national-parks-wls-assam.json",
+ "questions": 26,
+ "verified_on": "2026-12-15",
+ "method": "Full wikitext fetched with audit/wp.py for each park and sanctuary named in the file, including the area figures from the infoboxes.",
+ "claims": [
+  {
+   "q": 1,
+   "claim": "Kaziranga is the oldest national park of Assam",
+   "url": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+   "note": "the article says so",
+   "result": "confirmed"
   },
-  "corrections": [
-    {
-      "q": 18,
-      "kind": "answer corrected",
-      "was": "The Nambor-Doigrung sanctuary complex",
-      "now": "Sonai Rupai Wildlife Sanctuary, about 175 square kilometres",
-      "why": "Sonai Rupai carries 175 square kilometres in its infobox, which is larger than the complex the old answer named.",
-      "url": "https://en.wikipedia.org/wiki/Sonai_Rupai_Wildlife_Sanctuary"
-    },
-    {
-      "q": 25,
-      "kind": "answer corrected",
-      "was": "Bornadi Wildlife Sanctuary",
-      "now": "Garampani Wildlife Sanctuary, about six square kilometres",
-      "why": "Garampani covers 6.05 square kilometres, so it is the smallest, not Bornadi at about 26.",
-      "url": "https://en.wikipedia.org/wiki/Garampani_Wildlife_Sanctuary"
-    },
-    {
-      "q": 13,
-      "kind": "question replaced",
-      "was": "Which national park of Assam is a tiger reserve? = Manas and Nameri",
-      "now": "Which national park of Assam is the last home of the pygmy hog? = Manas",
-      "why": "Four parks of the state are tiger reserves, so the old pair could not be the answer. The pygmy hog belongs to Manas alone.",
-      "url": "https://en.wikipedia.org/wiki/Manas_National_Park"
-    },
-    {
-      "q": 23,
-      "kind": "answer cleaned",
-      "was": "Pobitora is a wildlife sanctuary; the Deepor Beel Bird Sanctuary...",
-      "now": "Deepor Beel, asked as the Ramsar wetland and bird sanctuary near Guwahati",
-      "why": "The old answer line argued with itself and named a park that is not a bird sanctuary."
-    }
-  ],
-  "unverified": [
-    {
-      "q": 19,
-      "claim": "Assam has about eighteen wildlife sanctuaries",
-      "why": "No list article could be fetched, so the count rests on the state forest department figures."
-    },
-    {
-      "q": 0,
-      "claim": "Assam has seven national parks",
-      "why": "No list article could be fetched, though the seven named parks each have an article."
-    }
-  ],
-  "notes": [
-    "Two area answers were wrong. Sonai Rupai, not the Nambor-Doigrung complex, is the largest sanctuary, and Garampani, not Bornadi, is the smallest.",
-    "One question had four valid answers, since Kaziranga, Manas, Nameri and Orang are all tiger reserves, so it now asks about the pygmy hog."
-  ],
-  "sources_used": [
-    "https://en.wikipedia.org/wiki/Chakrashila_Wildlife_Sanctuary",
-    "https://en.wikipedia.org/wiki/Deepor_Beel",
-    "https://en.wikipedia.org/wiki/Dibru-Saikhowa_National_Park",
-    "https://en.wikipedia.org/wiki/Garampani_Wildlife_Sanctuary",
-    "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
-    "https://en.wikipedia.org/wiki/Manas_National_Park",
-    "https://en.wikipedia.org/wiki/Pobitora_Wildlife_Sanctuary",
-    "https://en.wikipedia.org/wiki/Sonai_Rupai_Wildlife_Sanctuary"
-  ]
+  {
+   "q": 3,
+   "claim": "Kaziranga is known for the one-horned rhinoceros",
+   "url": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 5,
+   "claim": "Kaziranga was listed by UNESCO in 1985",
+   "url": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+   "note": "the article gives the year",
+   "result": "confirmed"
+  },
+  {
+   "q": 6,
+   "claim": "Manas National Park lies on the Manas river",
+   "url": "https://en.wikipedia.org/wiki/Manas_National_Park",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 7,
+   "claim": "Manas was listed by UNESCO in 1985",
+   "url": "https://en.wikipedia.org/wiki/Manas_National_Park",
+   "note": "the article gives the year",
+   "result": "confirmed"
+  },
+  {
+   "q": 13,
+   "claim": "Manas is the home of the pygmy hog",
+   "url": "https://en.wikipedia.org/wiki/Manas_National_Park",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 16,
+   "claim": "Dibru-Saikhowa is a river island park",
+   "url": "https://en.wikipedia.org/wiki/Dibru-Saikhowa_National_Park",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 18,
+   "claim": "Sonai Rupai covers 175 square kilometres",
+   "url": "https://en.wikipedia.org/wiki/Sonai_Rupai_Wildlife_Sanctuary",
+   "note": "the article gives the figure",
+   "result": "confirmed"
+  },
+  {
+   "q": 20,
+   "claim": "Chakrashila is known for the golden langur",
+   "url": "https://en.wikipedia.org/wiki/Chakrashila_Wildlife_Sanctuary",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 23,
+   "claim": "Deepor Beel is a Ramsar site near Guwahati",
+   "url": "https://en.wikipedia.org/wiki/Deepor_Beel",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 24,
+   "claim": "Pobitora is known for the rhino",
+   "url": "https://en.wikipedia.org/wiki/Pobitora_Wildlife_Sanctuary",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 25,
+   "claim": "Garampani covers 6.05 square kilometres",
+   "url": "https://en.wikipedia.org/wiki/Garampani_Wildlife_Sanctuary",
+   "note": "the article gives the figure",
+   "result": "confirmed"
+  }
+ ],
+ "counts": {
+  "high_risk_claims": 12,
+  "confirmed_by_source": 12,
+  "corrected": 3,
+  "unverified": 2
+ },
+ "corrections": [
+  {
+   "q": 18,
+   "kind": "answer corrected",
+   "was": "The Nambor-Doigrung sanctuary complex",
+   "now": "Sonai Rupai Wildlife Sanctuary, about 175 square kilometres",
+   "why": "Sonai Rupai carries 175 square kilometres in its infobox, which is larger than the complex the old answer named.",
+   "url": "https://en.wikipedia.org/wiki/Sonai_Rupai_Wildlife_Sanctuary"
+  },
+  {
+   "q": 25,
+   "kind": "answer corrected",
+   "was": "Bornadi Wildlife Sanctuary",
+   "now": "Garampani Wildlife Sanctuary, about six square kilometres",
+   "why": "Garampani covers 6.05 square kilometres, so it is the smallest, not Bornadi at about 26.",
+   "url": "https://en.wikipedia.org/wiki/Garampani_Wildlife_Sanctuary"
+  },
+  {
+   "q": 13,
+   "kind": "question replaced",
+   "was": "Which national park of Assam is a tiger reserve? = Manas and Nameri",
+   "now": "Which national park of Assam is the last home of the pygmy hog? = Manas",
+   "why": "Four parks of the state are tiger reserves, so the old pair could not be the answer. The pygmy hog belongs to Manas alone.",
+   "url": "https://en.wikipedia.org/wiki/Manas_National_Park"
+  },
+  {
+   "q": 23,
+   "kind": "answer cleaned",
+   "was": "Pobitora is a wildlife sanctuary; the Deepor Beel Bird Sanctuary...",
+   "now": "Deepor Beel, asked as the Ramsar wetland and bird sanctuary near Guwahati",
+   "why": "The old answer line argued with itself and named a park that is not a bird sanctuary."
+  }
+ ],
+ "unverified": [
+  {
+   "q": 19,
+   "claim": "Assam has about eighteen wildlife sanctuaries",
+   "why": "No list article could be fetched, so the count rests on the state forest department figures.",
+   "verdict": "corrected",
+   "source": "https://en.wikipedia.org/wiki/Protected_areas_of_Assam - seven national parks and 17 wildlife sanctuaries. Key said 18.",
+   "resolved_on": "2026-12-15"
+  },
+  {
+   "q": 0,
+   "claim": "Assam has seven national parks",
+   "why": "No list article could be fetched, though the seven named parks each have an article.",
+   "verdict": "confirmed",
+   "source": "https://en.wikipedia.org/wiki/Protected_areas_of_Assam - seven national parks.",
+   "resolved_on": "2026-12-15"
+  }
+ ],
+ "notes": [
+  "Two area answers were wrong. Sonai Rupai, not the Nambor-Doigrung complex, is the largest sanctuary, and Garampani, not Bornadi, is the smallest.",
+  "One question had four valid answers, since Kaziranga, Manas, Nameri and Orang are all tiger reserves, so it now asks about the pygmy hog."
+ ],
+ "sources_used": [
+  "https://en.wikipedia.org/wiki/Chakrashila_Wildlife_Sanctuary",
+  "https://en.wikipedia.org/wiki/Deepor_Beel",
+  "https://en.wikipedia.org/wiki/Dibru-Saikhowa_National_Park",
+  "https://en.wikipedia.org/wiki/Garampani_Wildlife_Sanctuary",
+  "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+  "https://en.wikipedia.org/wiki/Manas_National_Park",
+  "https://en.wikipedia.org/wiki/Pobitora_Wildlife_Sanctuary",
+  "https://en.wikipedia.org/wiki/Sonai_Rupai_Wildlife_Sanctuary"
+ ]
 }

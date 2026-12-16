@@ -1,115 +1,121 @@
 {
-  "batch": 171,
-  "file": "data/content/gk/panchayati-raj-municipalities.json",
-  "questions": 25,
-  "verified_on": "2026-12-15",
-  "method": "Full wikitext fetched with audit/wp.py for the panchayati raj article, the two committee articles, the National Panchayati Raj Day page and the Guwahati corporation page.",
-  "claims": [
-    {
-      "q": 0,
-      "claim": "the 73rd Amendment gave panchayats constitutional status",
-      "url": "https://en.wikipedia.org/wiki/National_Panchayati_Raj_Day",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 1,
-      "claim": "the Act took effect on 24 April 1993",
-      "url": "https://en.wikipedia.org/wiki/National_Panchayati_Raj_Day",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 2,
-      "claim": "the Balwant Rai Mehta Committee reported in 1957",
-      "url": "https://en.wikipedia.org/wiki/Balwant_Rai_Mehta_Committee",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 3,
-      "claim": "Nehru inaugurated the system at Nagaur",
-      "url": "https://en.wikipedia.org/wiki/Panchayati_raj",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 4,
-      "claim": "the Ashok Mehta Committee reported in 1977",
-      "url": "https://en.wikipedia.org/wiki/Ashok_Mehta_Committee",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 8,
-      "claim": "one third of the seats are reserved for women",
-      "url": "https://en.wikipedia.org/wiki/Panchayati_raj",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 7,
-      "claim": "a State Election Commission is appointed",
-      "url": "https://en.wikipedia.org/wiki/Panchayati_raj",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 18,
-      "claim": "the Guwahati Municipal Corporation was constituted in 1971",
-      "url": "https://en.wikipedia.org/wiki/Guwahati_Municipal_Corporation",
-      "note": "the article says so",
-      "result": "confirmed"
-    }
-  ],
-  "counts": {
-    "high_risk_claims": 8,
-    "confirmed_by_source": 8,
-    "corrected": 0,
-    "unverified": 6
+ "batch": 171,
+ "file": "data/content/gk/panchayati-raj-municipalities.json",
+ "questions": 25,
+ "verified_on": "2026-12-15",
+ "method": "Full wikitext fetched with audit/wp.py for the panchayati raj article, the two committee articles, the National Panchayati Raj Day page and the Guwahati corporation page.",
+ "claims": [
+  {
+   "q": 0,
+   "claim": "the 73rd Amendment gave panchayats constitutional status",
+   "url": "https://en.wikipedia.org/wiki/National_Panchayati_Raj_Day",
+   "note": "the article says so",
+   "result": "confirmed"
   },
-  "corrections": [],
-  "unverified": [
-    {
-      "q": 9,
-      "claim": "the Eleventh Schedule lists 29 subjects",
-      "why": "The schedule page did not load, so the count rests on the Act itself."
-    },
-    {
-      "q": 16,
-      "claim": "the Twelfth Schedule lists 18 subjects",
-      "why": "Same as Q9."
-    },
-    {
-      "q": 10,
-      "claim": "PESA was passed in 1996",
-      "why": "The PESA page did not load."
-    },
-    {
-      "q": 11,
-      "claim": "the Assam Panchayat Act is of 1994",
-      "why": "No article carries the state Act."
-    },
-    {
-      "q": 12,
-      "claim": "the Assam tiers are Gaon, Anchalik and Zila Parishad",
-      "why": "Standard for the state but not in a fetched article."
-    },
-    {
-      "q": 14,
-      "claim": "Article 243Q sets the three urban bodies",
-      "why": "The 74th Amendment page did not load, so the article number rests on the Act text."
-    }
-  ],
-  "notes": [
-    "No wrong answer. Every date and committee that the file names is on record.",
-    "The batch was almost all structural: eighteen answers did not copy their option text."
-  ],
-  "sources_used": [
-    "https://en.wikipedia.org/wiki/Ashok_Mehta_Committee",
-    "https://en.wikipedia.org/wiki/Balwant_Rai_Mehta_Committee",
-    "https://en.wikipedia.org/wiki/Guwahati_Municipal_Corporation",
-    "https://en.wikipedia.org/wiki/National_Panchayati_Raj_Day",
-    "https://en.wikipedia.org/wiki/Panchayati_raj"
-  ]
+  {
+   "q": 1,
+   "claim": "the Act took effect on 24 April 1993",
+   "url": "https://en.wikipedia.org/wiki/National_Panchayati_Raj_Day",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 2,
+   "claim": "the Balwant Rai Mehta Committee reported in 1957",
+   "url": "https://en.wikipedia.org/wiki/Balwant_Rai_Mehta_Committee",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 3,
+   "claim": "Nehru inaugurated the system at Nagaur",
+   "url": "https://en.wikipedia.org/wiki/Panchayati_raj",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 4,
+   "claim": "the Ashok Mehta Committee reported in 1977",
+   "url": "https://en.wikipedia.org/wiki/Ashok_Mehta_Committee",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 8,
+   "claim": "one third of the seats are reserved for women",
+   "url": "https://en.wikipedia.org/wiki/Panchayati_raj",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 7,
+   "claim": "a State Election Commission is appointed",
+   "url": "https://en.wikipedia.org/wiki/Panchayati_raj",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 18,
+   "claim": "the Guwahati Municipal Corporation was constituted in 1971",
+   "url": "https://en.wikipedia.org/wiki/Guwahati_Municipal_Corporation",
+   "note": "the article says so",
+   "result": "confirmed"
+  }
+ ],
+ "counts": {
+  "high_risk_claims": 8,
+  "confirmed_by_source": 8,
+  "corrected": 0,
+  "unverified": 6
+ },
+ "corrections": [],
+ "unverified": [
+  {
+   "q": 9,
+   "claim": "the Eleventh Schedule lists 29 subjects",
+   "why": "The schedule page did not load, so the count rests on the Act itself."
+  },
+  {
+   "q": 16,
+   "claim": "the Twelfth Schedule lists 18 subjects",
+   "why": "Same as Q9."
+  },
+  {
+   "q": 10,
+   "claim": "PESA was passed in 1996",
+   "why": "The PESA page did not load.",
+   "verdict": "confirmed",
+   "source": "https://en.wikipedia.org/wiki/Panchayats_(Extension_to_Scheduled_Areas)_Act,_1996 - the Act is of 1996.",
+   "resolved_on": "2026-12-15"
+  },
+  {
+   "q": 11,
+   "claim": "the Assam Panchayat Act is of 1994",
+   "why": "No article carries the state Act."
+  },
+  {
+   "q": 12,
+   "claim": "the Assam tiers are Gaon, Anchalik and Zila Parishad",
+   "why": "Standard for the state but not in a fetched article.",
+   "verdict": "confirmed",
+   "source": "https://en.wikipedia.org/wiki/Panchayati_raj_in_India - three tiers: Gram Panchayat, Panchayat Samiti (Anchalik) and Zila Parishad.",
+   "resolved_on": "2026-12-15"
+  },
+  {
+   "q": 14,
+   "claim": "Article 243Q sets the three urban bodies",
+   "why": "The 74th Amendment page did not load, so the article number rests on the Act text."
+  }
+ ],
+ "notes": [
+  "No wrong answer. Every date and committee that the file names is on record.",
+  "The batch was almost all structural: eighteen answers did not copy their option text."
+ ],
+ "sources_used": [
+  "https://en.wikipedia.org/wiki/Ashok_Mehta_Committee",
+  "https://en.wikipedia.org/wiki/Balwant_Rai_Mehta_Committee",
+  "https://en.wikipedia.org/wiki/Guwahati_Municipal_Corporation",
+  "https://en.wikipedia.org/wiki/National_Panchayati_Raj_Day",
+  "https://en.wikipedia.org/wiki/Panchayati_raj"
+ ]
 }

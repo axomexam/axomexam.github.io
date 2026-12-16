@@ -1,186 +1,198 @@
 {
-  "batch": 169,
-  "file": "data/content/gk/paintings-murals-miniatures-india.json",
-  "questions": 30,
-  "verified_on": "2026-12-15",
-  "method": "Full wikitext fetched with audit/wp.py for every painting tradition the file names.",
-  "claims": [
-    {
-      "q": 0,
-      "claim": "Bhimbetka carries Mesolithic paintings",
-      "url": "https://en.wikipedia.org/wiki/Bhimbetka_rock_shelters",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 1,
-      "claim": "Bhimbetka is near Bhopal and on the UNESCO list",
-      "url": "https://en.wikipedia.org/wiki/Bhimbetka_rock_shelters",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 3,
-      "claim": "the Ajanta paintings show the Jataka tales",
-      "url": "https://en.wikipedia.org/wiki/Ajanta_Caves",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 5,
-      "claim": "Pattachitra is an Odisha tradition",
-      "url": "https://en.wikipedia.org/wiki/Pattachitra",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 6,
-      "claim": "Madhubani belongs to Bihar and Mithila",
-      "url": "https://en.wikipedia.org/wiki/Madhubani_art",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 12,
-      "claim": "Warli is a tribal art of Maharashtra",
-      "url": "https://en.wikipedia.org/wiki/Warli_painting",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 14,
-      "claim": "Kalighat painting belongs to Bengal",
-      "url": "https://en.wikipedia.org/wiki/Kalighat_painting",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 15,
-      "claim": "Kerala murals use natural pigments",
-      "url": "https://en.wikipedia.org/wiki/Kerala_mural_painting",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 16,
-      "claim": "Thanjavur painting uses gesso and gold",
-      "url": "https://en.wikipedia.org/wiki/Tanjore_painting",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 18,
-      "claim": "Phad is a Rajasthan scroll of Pabuji",
-      "url": "https://en.wikipedia.org/wiki/Phad_painting",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 22,
-      "claim": "Sittanavasal has Jain murals in Tamil Nadu",
-      "url": "https://en.wikipedia.org/wiki/Sittanavasal",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 20,
-      "claim": "Basohli is a Pahari school",
-      "url": "https://en.wikipedia.org/wiki/Basohli",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 10,
-      "claim": "Kangra is a Pahari school",
-      "url": "https://en.wikipedia.org/wiki/Kangra_painting",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 11,
-      "claim": "Bani Thani belongs to Kishangarh",
-      "url": "https://en.wikipedia.org/wiki/Bani_Thani",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 23,
-      "claim": "Kalamkari is an Andhra art",
-      "url": "https://en.wikipedia.org/wiki/Kalamkari",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 4,
-      "claim": "the Bagh Caves carry Buddhist murals",
-      "url": "https://en.wikipedia.org/wiki/Bagh_Caves",
-      "note": "the article says so",
-      "result": "confirmed"
-    }
-  ],
-  "counts": {
-    "high_risk_claims": 16,
-    "confirmed_by_source": 16,
-    "corrected": 2,
-    "unverified": 4
+ "batch": 169,
+ "file": "data/content/gk/paintings-murals-miniatures-india.json",
+ "questions": 30,
+ "verified_on": "2026-12-15",
+ "method": "Full wikitext fetched with audit/wp.py for every painting tradition the file names.",
+ "claims": [
+  {
+   "q": 0,
+   "claim": "Bhimbetka carries Mesolithic paintings",
+   "url": "https://en.wikipedia.org/wiki/Bhimbetka_rock_shelters",
+   "note": "the article says so",
+   "result": "confirmed"
   },
-  "corrections": [
-    {
-      "q": 4,
-      "kind": "option corrected and stem narrowed",
-      "was": "Which cave paintings depict the life of Krishna? = the Bagh Caves and the Krishna Mandapa at Hampi",
-      "now": "Which murals depict scenes from the life of Krishna? = the Krishna Mandapa murals at Hampi",
-      "why": "The Bagh Caves carry Buddhist murals, and the article gives no Krishna there, so the keyed option was half wrong while a second option was half right. Bagh stays in the list as an accurately described distractor, the Krishna Mandapa keeps the answer, and the position of the answer is unchanged."
-    },
-    {
-      "q": 11,
-      "kind": "stem corrected",
-      "was": "Which school of Pahari painting is known for Bani Thani? = the Kishangarh school",
-      "now": "Which Rajput school of painting is known for Bani Thani? = the Kishangarh school",
-      "why": "Kishangarh is a Rajput court in Rajasthan and not a Pahari one, so the stem named the wrong family of schools. The answer option already said Rajput painting."
-    }
-  ],
-  "unverified": [
-    {
-      "q": 13,
-      "claim": "Gond painting is built from dots",
-      "why": "No article is available at Gond painting or Gondi art, so the dot technique rests on museum catalogues."
-    },
-    {
-      "q": 26,
-      "claim": "Manjusha is a Bihar art tied to Bishahari",
-      "why": "The Manjusha page carries no usable text."
-    },
-    {
-      "q": 27,
-      "claim": "Pithora is a Rathwa wall painting of Gujarat",
-      "why": "The Pithora page carries no usable text."
-    },
-    {
-      "q": 29,
-      "claim": "Cheriyal is an Andhra scroll",
-      "why": "No article was fetched for it."
-    }
-  ],
-  "notes": [
-    "No wrong answer among the traditions that carry an article.",
-    "The one real defect was the Bagh claim, since those caves are Buddhist."
-  ],
-  "sources_used": [
-    "https://en.wikipedia.org/wiki/Ajanta_Caves",
-    "https://en.wikipedia.org/wiki/Bagh_Caves",
-    "https://en.wikipedia.org/wiki/Bani_Thani",
-    "https://en.wikipedia.org/wiki/Basohli",
-    "https://en.wikipedia.org/wiki/Bhimbetka_rock_shelters",
-    "https://en.wikipedia.org/wiki/Kalamkari",
-    "https://en.wikipedia.org/wiki/Kalighat_painting",
-    "https://en.wikipedia.org/wiki/Kangra_painting",
-    "https://en.wikipedia.org/wiki/Kerala_mural_painting",
-    "https://en.wikipedia.org/wiki/Madhubani_art",
-    "https://en.wikipedia.org/wiki/Pattachitra",
-    "https://en.wikipedia.org/wiki/Phad_painting",
-    "https://en.wikipedia.org/wiki/Sittanavasal",
-    "https://en.wikipedia.org/wiki/Tanjore_painting",
-    "https://en.wikipedia.org/wiki/Warli_painting"
-  ]
+  {
+   "q": 1,
+   "claim": "Bhimbetka is near Bhopal and on the UNESCO list",
+   "url": "https://en.wikipedia.org/wiki/Bhimbetka_rock_shelters",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 3,
+   "claim": "the Ajanta paintings show the Jataka tales",
+   "url": "https://en.wikipedia.org/wiki/Ajanta_Caves",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 5,
+   "claim": "Pattachitra is an Odisha tradition",
+   "url": "https://en.wikipedia.org/wiki/Pattachitra",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 6,
+   "claim": "Madhubani belongs to Bihar and Mithila",
+   "url": "https://en.wikipedia.org/wiki/Madhubani_art",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 12,
+   "claim": "Warli is a tribal art of Maharashtra",
+   "url": "https://en.wikipedia.org/wiki/Warli_painting",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 14,
+   "claim": "Kalighat painting belongs to Bengal",
+   "url": "https://en.wikipedia.org/wiki/Kalighat_painting",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 15,
+   "claim": "Kerala murals use natural pigments",
+   "url": "https://en.wikipedia.org/wiki/Kerala_mural_painting",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 16,
+   "claim": "Thanjavur painting uses gesso and gold",
+   "url": "https://en.wikipedia.org/wiki/Tanjore_painting",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 18,
+   "claim": "Phad is a Rajasthan scroll of Pabuji",
+   "url": "https://en.wikipedia.org/wiki/Phad_painting",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 22,
+   "claim": "Sittanavasal has Jain murals in Tamil Nadu",
+   "url": "https://en.wikipedia.org/wiki/Sittanavasal",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 20,
+   "claim": "Basohli is a Pahari school",
+   "url": "https://en.wikipedia.org/wiki/Basohli",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 10,
+   "claim": "Kangra is a Pahari school",
+   "url": "https://en.wikipedia.org/wiki/Kangra_painting",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 11,
+   "claim": "Bani Thani belongs to Kishangarh",
+   "url": "https://en.wikipedia.org/wiki/Bani_Thani",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 23,
+   "claim": "Kalamkari is an Andhra art",
+   "url": "https://en.wikipedia.org/wiki/Kalamkari",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 4,
+   "claim": "the Bagh Caves carry Buddhist murals",
+   "url": "https://en.wikipedia.org/wiki/Bagh_Caves",
+   "note": "the article says so",
+   "result": "confirmed"
+  }
+ ],
+ "counts": {
+  "high_risk_claims": 16,
+  "confirmed_by_source": 16,
+  "corrected": 2,
+  "unverified": 4
+ },
+ "corrections": [
+  {
+   "q": 4,
+   "kind": "option corrected and stem narrowed",
+   "was": "Which cave paintings depict the life of Krishna? = the Bagh Caves and the Krishna Mandapa at Hampi",
+   "now": "Which murals depict scenes from the life of Krishna? = the Krishna Mandapa murals at Hampi",
+   "why": "The Bagh Caves carry Buddhist murals, and the article gives no Krishna there, so the keyed option was half wrong while a second option was half right. Bagh stays in the list as an accurately described distractor, the Krishna Mandapa keeps the answer, and the position of the answer is unchanged."
+  },
+  {
+   "q": 11,
+   "kind": "stem corrected",
+   "was": "Which school of Pahari painting is known for Bani Thani? = the Kishangarh school",
+   "now": "Which Rajput school of painting is known for Bani Thani? = the Kishangarh school",
+   "why": "Kishangarh is a Rajput court in Rajasthan and not a Pahari one, so the stem named the wrong family of schools. The answer option already said Rajput painting."
+  }
+ ],
+ "unverified": [
+  {
+   "q": 13,
+   "claim": "Gond painting is built from dots",
+   "why": "No article is available at Gond painting or Gondi art, so the dot technique rests on museum catalogues.",
+   "verdict": "confirmed",
+   "source": "https://en.wikipedia.org/wiki/Jangarh_Singh_Shyam - \"lines of coloured dots to create shapes and patterns in his paintings\".",
+   "resolved_on": "2026-12-15"
+  },
+  {
+   "q": 26,
+   "claim": "Manjusha is a Bihar art tied to Bishahari",
+   "why": "The Manjusha page carries no usable text.",
+   "verdict": "confirmed",
+   "source": "https://en.wikipedia.org/wiki/Manjusha_Art - Goddess Bishahari, celebrated in Bhagalpur and the Anga region.",
+   "resolved_on": "2026-12-15"
+  },
+  {
+   "q": 27,
+   "claim": "Pithora is a Rathwa wall painting of Gujarat",
+   "why": "The Pithora page carries no usable text.",
+   "verdict": "confirmed",
+   "source": "https://en.wikipedia.org/wiki/Pithora_(painting) - ritualistic wall painting of the Rathwa, Bhils and Bhilala.",
+   "resolved_on": "2026-12-15"
+  },
+  {
+   "q": 29,
+   "claim": "Cheriyal is an Andhra scroll",
+   "why": "No article was fetched for it.",
+   "verdict": "corrected",
+   "source": "https://en.wikipedia.org/wiki/Cheriyal_scroll_painting - Cheriyal is a town in Siddipet district, Telangana. Stem no longer calls it an Andhra painting.",
+   "resolved_on": "2026-12-15"
+  }
+ ],
+ "notes": [
+  "No wrong answer among the traditions that carry an article.",
+  "The one real defect was the Bagh claim, since those caves are Buddhist."
+ ],
+ "sources_used": [
+  "https://en.wikipedia.org/wiki/Ajanta_Caves",
+  "https://en.wikipedia.org/wiki/Bagh_Caves",
+  "https://en.wikipedia.org/wiki/Bani_Thani",
+  "https://en.wikipedia.org/wiki/Basohli",
+  "https://en.wikipedia.org/wiki/Bhimbetka_rock_shelters",
+  "https://en.wikipedia.org/wiki/Kalamkari",
+  "https://en.wikipedia.org/wiki/Kalighat_painting",
+  "https://en.wikipedia.org/wiki/Kangra_painting",
+  "https://en.wikipedia.org/wiki/Kerala_mural_painting",
+  "https://en.wikipedia.org/wiki/Madhubani_art",
+  "https://en.wikipedia.org/wiki/Pattachitra",
+  "https://en.wikipedia.org/wiki/Phad_painting",
+  "https://en.wikipedia.org/wiki/Sittanavasal",
+  "https://en.wikipedia.org/wiki/Tanjore_painting",
+  "https://en.wikipedia.org/wiki/Warli_painting"
+ ]
 }

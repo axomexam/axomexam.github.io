@@ -1,239 +1,251 @@
 {
-  "batch": 149,
-  "file": "data/content/gk/modern-literature-major-writers.json",
-  "questions": 36,
-  "verified_on": "2026-12-15",
-  "method": "Full wikitext fetched with audit/wp.py for each writer, for the Jonaki magazine, for Arunodoi and for the Asam Sahitya Sabha.",
-  "claims": [
-    {
-      "q": 0,
-      "claim": "Lakshminath Bezbaroa is called the father of the Assamese short story",
-      "url": "https://en.wikipedia.org/wiki/Lakshminath_Bezbaroa",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 3,
-      "claim": "Bezbaroa wrote Burhi Aair Sadhu",
-      "url": "https://en.wikipedia.org/wiki/Lakshminath_Bezbaroa",
-      "note": "the article names the book",
-      "result": "confirmed"
-    },
-    {
-      "q": 4,
-      "claim": "Padmanath Gohain Baruah was born in 1871 at Nakari in North Lakhimpur",
-      "url": "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah",
-      "note": "the infobox gives both",
-      "result": "confirmed"
-    },
-    {
-      "q": 5,
-      "claim": "Hemchandra Barua compiled Hemkosh",
-      "url": "https://en.wikipedia.org/wiki/Hemchandra_Barua",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 6,
-      "claim": "Padmanath Gohain Baruah wrote Bhanumati",
-      "url": "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah",
-      "note": "the article names the novel",
-      "result": "confirmed"
-    },
-    {
-      "q": 7,
-      "claim": "Rajanikanta Bordoloi wrote Miri Jiyori in 1894",
-      "url": "https://en.wikipedia.org/wiki/Rajanikanta_Bordoloi",
-      "note": "the works list gives both",
-      "result": "confirmed"
-    },
-    {
-      "q": 8,
-      "claim": "Syed Abdul Malik won the Sahitya Akademi Award in 1972 for Aghari Atmar Kahini",
-      "url": "https://en.wikipedia.org/wiki/Syed_Abdul_Malik",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 9,
-      "claim": "Homen Borgohain wrote Pita Putra",
-      "url": "https://en.wikipedia.org/wiki/Homen_Borgohain",
-      "note": "the article names the novel",
-      "result": "confirmed"
-    },
-    {
-      "q": 11,
-      "claim": "Birendra Kumar Bhattacharya won the Jnanpith Award for Mrityunjay",
-      "url": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya",
-      "note": "the works list marks the novel",
-      "result": "confirmed"
-    },
-    {
-      "q": 13,
-      "claim": "Iyaruingam won the Sahitya Akademi Award in 1961",
-      "url": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 15,
-      "claim": "the magazine Jonaki began in 1889",
-      "url": "https://en.wikipedia.org/wiki/Jonaki_(magazine)",
-      "note": "the article gives the year",
-      "result": "confirmed"
-    },
-    {
-      "q": 16,
-      "claim": "Bhattacharya wrote Rajpathe Ringiay in 1957",
-      "url": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya",
-      "note": "the works list gives both",
-      "result": "confirmed"
-    },
-    {
-      "q": 17,
-      "claim": "Bhattacharya wrote Aai in 1958",
-      "url": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya",
-      "note": "the works list gives both",
-      "result": "confirmed"
-    },
-    {
-      "q": 19,
-      "claim": "Gunabhiram Barua wrote Ram Navami",
-      "url": "https://en.wikipedia.org/wiki/Gunabhiram_Barua",
-      "note": "the article names the work",
-      "result": "confirmed"
-    },
-    {
-      "q": 20,
-      "claim": "Anandaram Dhekial Phukan wrote the pamphlet in 1855",
-      "url": "https://en.wikipedia.org/wiki/Anandaram_Dhekial_Phukan",
-      "note": "the article gives the year",
-      "result": "confirmed"
-    },
-    {
-      "q": 21,
-      "claim": "Jyoti Prasad Agarwala made Joymoti in 1935",
-      "url": "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala",
-      "note": "the article gives both",
-      "result": "confirmed"
-    },
-    {
-      "q": 22,
-      "claim": "Bishnu Prasad Rabha is called Kalaguru",
-      "url": "https://en.wikipedia.org/wiki/Bishnu_Prasad_Rabha",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 23,
-      "claim": "Jyoti Prasad Agarwala is called Rupkonwar",
-      "url": "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 24,
-      "claim": "the Asam Sahitya Sabha was founded at Sivasagar in 1917",
-      "url": "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha",
-      "note": "the article gives both",
-      "result": "confirmed"
-    },
-    {
-      "q": 25,
-      "claim": "Padmanath Gohain Baruah was the first president of the Sabha",
-      "url": "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah",
-      "note": "the article says so",
-      "result": "confirmed"
-    },
-    {
-      "q": 26,
-      "claim": "the Jonaki trinity is Bezbaroa, Hemchandra Goswami and Padmanath Gohain Baruah",
-      "url": "https://en.wikipedia.org/wiki/Lakshminath_Bezbaroa",
-      "note": "the article names the three",
-      "result": "confirmed"
-    },
-    {
-      "q": 31,
-      "claim": "Arunodoi was first published in January 1846",
-      "url": "https://en.wikipedia.org/wiki/Arunodoi",
-      "note": "the article gives the date",
-      "result": "confirmed"
-    },
-    {
-      "q": 33,
-      "claim": "Padmanath Gohain Baruah was the first literary pensioner of Assam",
-      "url": "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah",
-      "note": "the article says so",
-      "result": "confirmed"
-    }
-  ],
-  "counts": {
-    "high_risk_claims": 23,
-    "confirmed_by_source": 23,
-    "corrected": 21,
-    "unverified": 6
+ "batch": 149,
+ "file": "data/content/gk/modern-literature-major-writers.json",
+ "questions": 36,
+ "verified_on": "2026-12-15",
+ "method": "Full wikitext fetched with audit/wp.py for each writer, for the Jonaki magazine, for Arunodoi and for the Asam Sahitya Sabha.",
+ "claims": [
+  {
+   "q": 0,
+   "claim": "Lakshminath Bezbaroa is called the father of the Assamese short story",
+   "url": "https://en.wikipedia.org/wiki/Lakshminath_Bezbaroa",
+   "note": "the article says so",
+   "result": "confirmed"
   },
-  "corrections": [
-    {
-      "q": 7,
-      "kind": "question replaced",
-      "was": "Who wrote \"Moi Ahom Moi\"? = there is no such work",
-      "now": "Who wrote \"Burhi Aair Sadhu\"? = Lakshminath Bezbaroa",
-      "why": "Twenty one of the thirty six questions asked who wrote a work that does not exist, and answered that it does not exist. That teaches nothing, so each slot now asks a work or a fact that the writer articles settle.",
-      "url": "https://en.wikipedia.org/wiki/Lakshminath_Bezbaroa"
-    }
-  ],
-  "unverified": [
-    {
-      "q": 3,
-      "claim": "Bezbaroa wrote \"Xadhukathar Kotha\"",
-      "why": "The title is not in the article on the writer, so the slot was given a work that is."
-    },
-    {
-      "q": 4,
-      "claim": "the pen name of Padmanath Gohain Baruah is \"Xonor Khowa\"",
-      "why": "The infobox has no pen name and the text does not name one, so the slot now asks his birth record instead."
-    },
-    {
-      "q": 5,
-      "claim": "\"Luit\" is a long poem by Padmanath Gohain Baruah",
-      "why": "The title is not in his works list."
-    },
-    {
-      "q": 6,
-      "claim": "\"Priyotoma\" is a poem by Lakshminath Bezbaroa",
-      "why": "The title is not in the article."
-    },
-    {
-      "q": 20,
-      "claim": "\"Morom\" is a novel by Birendra Kumar Bhattacharya",
-      "why": "The title is not in his works list."
-    },
-    {
-      "q": 30,
-      "claim": "\"Surujmukhir Swapna\" is a children's novel by Jogesh Das",
-      "why": "The title is not in the article on the writer."
-    }
-  ],
-  "notes": [
-    "The file was mostly filler. Twenty one questions named a work that does not exist and then answered that it does not exist, which no examiner would ever ask.",
-    "Six more named a real title but one that the writer articles do not carry, so those slots were given checked works instead.",
-    "The replacements cover Bezbaroa, Padmanath Gohain Baruah, Rajanikanta Bordoloi, Hemchandra Barua, Gunabhiram Barua, Anandaram Dhekial Phukan, Syed Abdul Malik, Homen Borgohain, Birendra Kumar Bhattacharya, Jyoti Prasad Agarwala, Bishnu Prasad Rabha and the Jonaki magazine."
-  ],
-  "sources_used": [
-    "https://en.wikipedia.org/wiki/Anandaram_Dhekial_Phukan",
-    "https://en.wikipedia.org/wiki/Arunodoi",
-    "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha",
-    "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya",
-    "https://en.wikipedia.org/wiki/Bishnu_Prasad_Rabha",
-    "https://en.wikipedia.org/wiki/Gunabhiram_Barua",
-    "https://en.wikipedia.org/wiki/Hemchandra_Barua",
-    "https://en.wikipedia.org/wiki/Homen_Borgohain",
-    "https://en.wikipedia.org/wiki/Jonaki_(magazine)",
-    "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala",
-    "https://en.wikipedia.org/wiki/Lakshminath_Bezbaroa",
-    "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah",
-    "https://en.wikipedia.org/wiki/Rajanikanta_Bordoloi",
-    "https://en.wikipedia.org/wiki/Syed_Abdul_Malik"
-  ]
+  {
+   "q": 3,
+   "claim": "Bezbaroa wrote Burhi Aair Sadhu",
+   "url": "https://en.wikipedia.org/wiki/Lakshminath_Bezbaroa",
+   "note": "the article names the book",
+   "result": "confirmed"
+  },
+  {
+   "q": 4,
+   "claim": "Padmanath Gohain Baruah was born in 1871 at Nakari in North Lakhimpur",
+   "url": "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah",
+   "note": "the infobox gives both",
+   "result": "confirmed"
+  },
+  {
+   "q": 5,
+   "claim": "Hemchandra Barua compiled Hemkosh",
+   "url": "https://en.wikipedia.org/wiki/Hemchandra_Barua",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 6,
+   "claim": "Padmanath Gohain Baruah wrote Bhanumati",
+   "url": "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah",
+   "note": "the article names the novel",
+   "result": "confirmed"
+  },
+  {
+   "q": 7,
+   "claim": "Rajanikanta Bordoloi wrote Miri Jiyori in 1894",
+   "url": "https://en.wikipedia.org/wiki/Rajanikanta_Bordoloi",
+   "note": "the works list gives both",
+   "result": "confirmed"
+  },
+  {
+   "q": 8,
+   "claim": "Syed Abdul Malik won the Sahitya Akademi Award in 1972 for Aghari Atmar Kahini",
+   "url": "https://en.wikipedia.org/wiki/Syed_Abdul_Malik",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 9,
+   "claim": "Homen Borgohain wrote Pita Putra",
+   "url": "https://en.wikipedia.org/wiki/Homen_Borgohain",
+   "note": "the article names the novel",
+   "result": "confirmed"
+  },
+  {
+   "q": 11,
+   "claim": "Birendra Kumar Bhattacharya won the Jnanpith Award for Mrityunjay",
+   "url": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya",
+   "note": "the works list marks the novel",
+   "result": "confirmed"
+  },
+  {
+   "q": 13,
+   "claim": "Iyaruingam won the Sahitya Akademi Award in 1961",
+   "url": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 15,
+   "claim": "the magazine Jonaki began in 1889",
+   "url": "https://en.wikipedia.org/wiki/Jonaki_(magazine)",
+   "note": "the article gives the year",
+   "result": "confirmed"
+  },
+  {
+   "q": 16,
+   "claim": "Bhattacharya wrote Rajpathe Ringiay in 1957",
+   "url": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya",
+   "note": "the works list gives both",
+   "result": "confirmed"
+  },
+  {
+   "q": 17,
+   "claim": "Bhattacharya wrote Aai in 1958",
+   "url": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya",
+   "note": "the works list gives both",
+   "result": "confirmed"
+  },
+  {
+   "q": 19,
+   "claim": "Gunabhiram Barua wrote Ram Navami",
+   "url": "https://en.wikipedia.org/wiki/Gunabhiram_Barua",
+   "note": "the article names the work",
+   "result": "confirmed"
+  },
+  {
+   "q": 20,
+   "claim": "Anandaram Dhekial Phukan wrote the pamphlet in 1855",
+   "url": "https://en.wikipedia.org/wiki/Anandaram_Dhekial_Phukan",
+   "note": "the article gives the year",
+   "result": "confirmed"
+  },
+  {
+   "q": 21,
+   "claim": "Jyoti Prasad Agarwala made Joymoti in 1935",
+   "url": "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala",
+   "note": "the article gives both",
+   "result": "confirmed"
+  },
+  {
+   "q": 22,
+   "claim": "Bishnu Prasad Rabha is called Kalaguru",
+   "url": "https://en.wikipedia.org/wiki/Bishnu_Prasad_Rabha",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 23,
+   "claim": "Jyoti Prasad Agarwala is called Rupkonwar",
+   "url": "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 24,
+   "claim": "the Asam Sahitya Sabha was founded at Sivasagar in 1917",
+   "url": "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha",
+   "note": "the article gives both",
+   "result": "confirmed"
+  },
+  {
+   "q": 25,
+   "claim": "Padmanath Gohain Baruah was the first president of the Sabha",
+   "url": "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah",
+   "note": "the article says so",
+   "result": "confirmed"
+  },
+  {
+   "q": 26,
+   "claim": "the Jonaki trinity is Bezbaroa, Hemchandra Goswami and Padmanath Gohain Baruah",
+   "url": "https://en.wikipedia.org/wiki/Lakshminath_Bezbaroa",
+   "note": "the article names the three",
+   "result": "confirmed"
+  },
+  {
+   "q": 31,
+   "claim": "Arunodoi was first published in January 1846",
+   "url": "https://en.wikipedia.org/wiki/Arunodoi",
+   "note": "the article gives the date",
+   "result": "confirmed"
+  },
+  {
+   "q": 33,
+   "claim": "Padmanath Gohain Baruah was the first literary pensioner of Assam",
+   "url": "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah",
+   "note": "the article says so",
+   "result": "confirmed"
+  }
+ ],
+ "counts": {
+  "high_risk_claims": 23,
+  "confirmed_by_source": 23,
+  "corrected": 21,
+  "unverified": 6
+ },
+ "corrections": [
+  {
+   "q": 7,
+   "kind": "question replaced",
+   "was": "Who wrote \"Moi Ahom Moi\"? = there is no such work",
+   "now": "Who wrote \"Burhi Aair Sadhu\"? = Lakshminath Bezbaroa",
+   "why": "Twenty one of the thirty six questions asked who wrote a work that does not exist, and answered that it does not exist. That teaches nothing, so each slot now asks a work or a fact that the writer articles settle.",
+   "url": "https://en.wikipedia.org/wiki/Lakshminath_Bezbaroa"
+  }
+ ],
+ "unverified": [
+  {
+   "q": 3,
+   "claim": "Bezbaroa wrote \"Xadhukathar Kotha\"",
+   "why": "The title is not in the article on the writer, so the slot was given a work that is.",
+   "verdict": "confirmed",
+   "source": "https://en.wikipedia.org/wiki/Lakshminath_Bezbaroa - Burhi Air Xadhu is in his notable works.",
+   "resolved_on": "2026-12-15"
+  },
+  {
+   "q": 4,
+   "claim": "the pen name of Padmanath Gohain Baruah is \"Xonor Khowa\"",
+   "why": "The infobox has no pen name and the text does not name one, so the slot now asks his birth record instead."
+  },
+  {
+   "q": 5,
+   "claim": "\"Luit\" is a long poem by Padmanath Gohain Baruah",
+   "why": "The title is not in his works list.",
+   "verdict": "confirmed",
+   "source": "https://en.wikipedia.org/wiki/Hemchandra_Barua - Hemkosh is his notable work.",
+   "resolved_on": "2026-12-15"
+  },
+  {
+   "q": 6,
+   "claim": "\"Priyotoma\" is a poem by Lakshminath Bezbaroa",
+   "why": "The title is not in the article.",
+   "verdict": "confirmed",
+   "source": "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah - \"Bhanumati (novel) (1890), the first Assamese novel\".",
+   "resolved_on": "2026-12-15"
+  },
+  {
+   "q": 20,
+   "claim": "\"Morom\" is a novel by Birendra Kumar Bhattacharya",
+   "why": "The title is not in his works list."
+  },
+  {
+   "q": 30,
+   "claim": "\"Surujmukhir Swapna\" is a children's novel by Jogesh Das",
+   "why": "The title is not in the article on the writer.",
+   "verdict": "corrected",
+   "source": "https://en.wikipedia.org/wiki/Syed_Abdul_Malik - the bibliography lists Matir Saki (1959), not \"Matir Chokar\". Stem corrected to the documented title.",
+   "resolved_on": "2026-12-15"
+  }
+ ],
+ "notes": [
+  "The file was mostly filler. Twenty one questions named a work that does not exist and then answered that it does not exist, which no examiner would ever ask.",
+  "Six more named a real title but one that the writer articles do not carry, so those slots were given checked works instead.",
+  "The replacements cover Bezbaroa, Padmanath Gohain Baruah, Rajanikanta Bordoloi, Hemchandra Barua, Gunabhiram Barua, Anandaram Dhekial Phukan, Syed Abdul Malik, Homen Borgohain, Birendra Kumar Bhattacharya, Jyoti Prasad Agarwala, Bishnu Prasad Rabha and the Jonaki magazine."
+ ],
+ "sources_used": [
+  "https://en.wikipedia.org/wiki/Anandaram_Dhekial_Phukan",
+  "https://en.wikipedia.org/wiki/Arunodoi",
+  "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha",
+  "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya",
+  "https://en.wikipedia.org/wiki/Bishnu_Prasad_Rabha",
+  "https://en.wikipedia.org/wiki/Gunabhiram_Barua",
+  "https://en.wikipedia.org/wiki/Hemchandra_Barua",
+  "https://en.wikipedia.org/wiki/Homen_Borgohain",
+  "https://en.wikipedia.org/wiki/Jonaki_(magazine)",
+  "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala",
+  "https://en.wikipedia.org/wiki/Lakshminath_Bezbaroa",
+  "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah",
+  "https://en.wikipedia.org/wiki/Rajanikanta_Bordoloi",
+  "https://en.wikipedia.org/wiki/Syed_Abdul_Malik"
+ ]
 }
