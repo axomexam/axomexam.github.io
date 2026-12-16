@@ -1,0 +1,225 @@
+{
+  "batch": 170,
+  "file": "data/content/gk/pala-dynasty.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the Pala dynasty of Kamarupa, which carries the ruler list, the three capitals and the end of the line.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "the first Pala ruler of Kamarupa was elected",
+      "url": "https://en.wikipedia.org/wiki/Pala_dynasty_(Kamarupa)",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 1,
+      "claim": "the dynasty begins in 900 CE",
+      "url": "https://en.wikipedia.org/wiki/Pala_dynasty_(Kamarupa)",
+      "note": "the infobox says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 5,
+      "claim": "Durjaya is present-day North Guwahati",
+      "url": "https://en.wikipedia.org/wiki/Pala_dynasty_(Kamarupa)",
+      "note": "the infobox says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 10,
+      "claim": "Haruppeswara is present-day Tezpur",
+      "url": "https://en.wikipedia.org/wiki/Pala_dynasty_(Kamarupa)",
+      "note": "the infobox says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 31,
+      "claim": "Kamarupanagara is present-day North Guwahati",
+      "url": "https://en.wikipedia.org/wiki/Pala_dynasty_(Kamarupa)",
+      "note": "the infobox says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 6,
+      "claim": "Ratnapala followed Brahmapala",
+      "url": "https://en.wikipedia.org/wiki/Pala_dynasty_(Kamarupa)",
+      "note": "the ruler list says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 11,
+      "claim": "Indrapala followed Ratnapala",
+      "url": "https://en.wikipedia.org/wiki/Pala_dynasty_(Kamarupa)",
+      "note": "the ruler list says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 15,
+      "claim": "Go Pala ruled 990 to 1015",
+      "url": "https://en.wikipedia.org/wiki/Pala_dynasty_(Kamarupa)",
+      "note": "the ruler list says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 18,
+      "claim": "Jaya Pala closes the ruler list",
+      "url": "https://en.wikipedia.org/wiki/Pala_dynasty_(Kamarupa)",
+      "note": "the ruler list says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 25,
+      "claim": "Devapala belongs to the Pala Empire of Bengal",
+      "url": "https://en.wikipedia.org/wiki/Pala_dynasty_(Kamarupa)",
+      "note": "the article separates the two houses",
+      "result": "confirmed"
+    },
+    {
+      "q": 26,
+      "claim": "Ramapala of Gauda ended the dynasty",
+      "url": "https://en.wikipedia.org/wiki/Pala_dynasty_(Kamarupa)",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 19,
+      "claim": "Vaidyadeva replaced Timgyadeva and ruled 1126 to 1140",
+      "url": "https://en.wikipedia.org/wiki/Pala_dynasty_(Kamarupa)",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 27,
+      "claim": "the dynasty runs from 900 to 1100",
+      "url": "https://en.wikipedia.org/wiki/Pala_dynasty_(Kamarupa)",
+      "note": "the infobox says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 33,
+      "claim": "the Palas were the last dynasty of Kamarupa",
+      "url": "https://en.wikipedia.org/wiki/Pala_dynasty_(Kamarupa)",
+      "note": "the article says so",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 14,
+    "confirmed_by_source": 14,
+    "corrected": 3,
+    "unverified": 9
+  },
+  "corrections": [
+    {
+      "q": 18,
+      "kind": "answer corrected",
+      "was": "The last ruler was Vaidyadeva (or his successors)",
+      "now": "Which ruler stands last in the list of Pala kings? = Jaya Pala",
+      "why": "Vaidyadeva was not of the dynasty. He was the Gauda appointee who ruled 1126 to 1140 after the line had fallen, and the ruler list of the dynasty closes with Jaya Pala at c.1100."
+    },
+    {
+      "q": 26,
+      "kind": "stem and options corrected",
+      "was": "The dynasty was overthrown by Vaidyadeva and later the Khen dynasty",
+      "now": "It ended when the kingdom was invaded by which Gauda king? = Ramapala",
+      "why": "The article ends the dynasty with the invasion of Ramapala of Gauda around 1110, and the Khen dynasty belongs three centuries later, so the old answer mixed two periods."
+    },
+    {
+      "q": 21,
+      "kind": "option corrected",
+      "was": "The Brahmapala dynasty (or the later Varman lineage)",
+      "now": "The Brahmapala dynasty",
+      "why": "The article says the line is unrelated to the Varman and Mlechchha houses, so the Varman clause was wrong."
+    },
+    {
+      "q": 25,
+      "kind": "stem reshaped",
+      "was": "Which Pala king is mentioned in the Nalanda inscription? = No Kamarupa king",
+      "now": "The Nalanda inscription naming Devapala belongs to which dynasty? = the Pala Empire of Bengal",
+      "why": "The old key was a denial rather than an answer. The inscription belongs to the Bengal house, and the slot now asks that."
+    },
+    {
+      "q": 5,
+      "kind": "stem reshaped",
+      "was": "The capital of Brahmapala was? = Durjaya",
+      "now": "Durjaya is identified with which present-day place? = North Guwahati",
+      "why": "The article lists three capitals without tying one to Brahmapala alone, so the slot now asks the identification the source does give."
+    },
+    {
+      "q": 10,
+      "kind": "stem reshaped",
+      "was": "Which king ruled from Haruppeswara? = Ratnapala",
+      "now": "Haruppeswara is identified with which present-day city? = Tezpur",
+      "why": "Same reason as Q5. The source gives the identification, not a king for that capital."
+    },
+    {
+      "q": 31,
+      "kind": "stem reshaped",
+      "was": "Which king shifted the capital back from Durjaya? = Ratnapala",
+      "now": "Kamarupanagara is identified with which present-day place? = North Guwahati",
+      "why": "No source carries a move back to Haruppeswara. The third capital is on record, so the slot asks that."
+    },
+    {
+      "q": 14,
+      "kind": "stem reshaped",
+      "was": "The Kamauli grant of Vaidyadeva is associated with which dynasty?",
+      "now": "Vaidyadeva issued his grants in the style of which kings? = the Kamarupa kings",
+      "why": "Vaidyadeva was an outsider, so tying his grant to the dynasty was muddled. The article says he copied the Kamarupa grant form, with three plates on a ring."
+    }
+  ],
+  "unverified": [
+    {
+      "q": 7,
+      "claim": "Ratnapala was the most powerful ruler",
+      "why": "A judgement no fetched text carries, though his forty year reign is the longest."
+    },
+    {
+      "q": 8,
+      "claim": "the Bargaon grant belongs to Ratnapala",
+      "why": "The grant is standard in Assam histories but the fetched article does not name it."
+    },
+    {
+      "q": 9,
+      "claim": "the Bargaon grant was issued from Durjaya",
+      "why": "Same as Q8."
+    },
+    {
+      "q": 12,
+      "claim": "the Guakuchi grant belongs to Indrapala",
+      "why": "Not in the fetched article."
+    },
+    {
+      "q": 13,
+      "claim": "Ratnapala fought the Gauda kings",
+      "why": "Plausible from his records but not in the fetched text."
+    },
+    {
+      "q": 16,
+      "claim": "Gopala II gave land to the Hatakeswara temple at Hajo",
+      "why": "The temple grants are known from Assam histories but not from the fetched article."
+    },
+    {
+      "q": 22,
+      "claim": "Ratnapala patronised Sanskrit learning",
+      "why": "A judgement, not a documented line."
+    },
+    {
+      "q": 24,
+      "claim": "the Pala boundaries ran from the Karatoya to the Dikrang",
+      "why": "That pair describes Kamarupa in general; the fetched article does not fix the Pala line."
+    },
+    {
+      "q": 4,
+      "claim": "Brahmapala founded Durjaya",
+      "why": "Dynastic tradition carries it but the fetched article only lists Durjaya as a capital."
+    }
+  ],
+  "notes": [
+    "No wrong answer on the king list. The errors were in the framing: Vaidyadeva was given the last place in a dynasty he never belonged to, and the Khen dynasty was dragged into the fall of the Palas three centuries early.",
+    "Three capitals are on record, and three slots now ask for their present-day identifications instead of guessing which king sat in which."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Pala_dynasty_(Kamarupa)"
+  ]
+}

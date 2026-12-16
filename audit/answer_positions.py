@@ -120,7 +120,8 @@ def rebalance(doc, seed_extra=''):
     if n < len(LETTERS):
         return 0
     order = list(range(len(LETTERS))) * (n // len(LETTERS) + 1)
-    start = int(hashlib.sha256((seed_extra + qs[0]['q']['en']).encode()).hexdigest(), 16) % len(LETTERS)
+    first = qs[0].get('question_en') or qs[0]['q']['en']
+    start = int(hashlib.sha256((seed_extra + first).encode()).hexdigest(), 16) % len(LETTERS)
     order = order[start:] + order[:start]
     moved = 0
     for q, target in zip(qs, order):
