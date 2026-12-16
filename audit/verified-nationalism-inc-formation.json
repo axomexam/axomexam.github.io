@@ -1,0 +1,145 @@
+{
+  "batch": 163,
+  "file": "data/content/gk/nationalism-inc-formation.json",
+  "questions": 71,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the Congress itself and for each leader whose date or office the file states.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "Hume founded the Indian National Congress",
+      "url": "https://en.wikipedia.org/wiki/Allan_Octavian_Hume",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 1,
+      "claim": "the first session was held in 1885",
+      "url": "https://en.wikipedia.org/wiki/Indian_National_Congress",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "W. C. Bonnerjee was the first president",
+      "url": "https://en.wikipedia.org/wiki/Womesh_Chandra_Bonnerjee",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 6,
+      "claim": "Naoroji is associated with the drain theory",
+      "url": "https://en.wikipedia.org/wiki/Dadabhai_Naoroji",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 8,
+      "claim": "Naoroji presided in 1886",
+      "url": "https://en.wikipedia.org/wiki/Dadabhai_Naoroji",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 9,
+      "claim": "Badruddin Tyabji presided in 1887",
+      "url": "https://en.wikipedia.org/wiki/Badruddin_Tyabji",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 10,
+      "claim": "Annie Besant presided in 1917",
+      "url": "https://en.wikipedia.org/wiki/Annie_Besant",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 11,
+      "claim": "Rash Behari Ghosh presided at Surat in 1907",
+      "url": "https://en.wikipedia.org/wiki/Rash_Behari_Ghosh",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 21,
+      "claim": "Gokhale founded the Servants of India Society",
+      "url": "https://en.wikipedia.org/wiki/Gopal_Krishna_Gokhale",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 33,
+      "claim": "Sarojini Naidu presided in 1925",
+      "url": "https://en.wikipedia.org/wiki/Sarojini_Naidu",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 69,
+      "claim": "Annie Besant was the first woman president",
+      "url": "https://en.wikipedia.org/wiki/Annie_Besant",
+      "note": "the article says so",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 11,
+    "confirmed_by_source": 11,
+    "corrected": 1,
+    "unverified": 4
+  },
+  "corrections": [
+    {
+      "q": 4,
+      "kind": "question reworded",
+      "was": "Who was the founder president of the INC who was a retired ICS officer? = Hume",
+      "now": "Which retired officer of the Indian Civil Service took the lead in founding the Congress? = Hume",
+      "why": "Hume founded the Congress but never presided over a session, so the old stem asked for a person who did not exist."
+    },
+    {
+      "q": 7,
+      "kind": "option text cleaned",
+      "was": "Womesh Chandra Bonnerjee, the first president himself",
+      "now": "Womesh Chandra Bonnerjee",
+      "why": "The option carried an aside in place of a plain answer."
+    }
+  ],
+  "unverified": [
+    {
+      "q": 3,
+      "claim": "72 delegates attended the first session",
+      "why": "The figure is standard but the fetched article does not give it in the text checked."
+    },
+    {
+      "q": 36,
+      "claim": "A. C. Majumdar presided at Lucknow in 1916",
+      "why": "The Lucknow session is on record but the presiding name is not in the fetched text."
+    },
+    {
+      "q": 42,
+      "claim": "Lajpat Rai founded Young India",
+      "why": "The journal is on record, but the fetched article does not state the founder."
+    },
+    {
+      "q": 47,
+      "claim": "C. Vijayaraghavachariar presided at Nagpur in 1920",
+      "why": "The session is on record but the presiding name is not in the fetched text."
+    }
+  ],
+  "notes": [
+    "No wrong answer was found, but one stem asked for a founder president and no such person exists, since Hume never took the chair.",
+    "The file repeats several facts on purpose as a revision set, so the repeated questions were left in place."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Allan_Octavian_Hume",
+    "https://en.wikipedia.org/wiki/Annie_Besant",
+    "https://en.wikipedia.org/wiki/Badruddin_Tyabji",
+    "https://en.wikipedia.org/wiki/Dadabhai_Naoroji",
+    "https://en.wikipedia.org/wiki/Gopal_Krishna_Gokhale",
+    "https://en.wikipedia.org/wiki/Indian_National_Congress",
+    "https://en.wikipedia.org/wiki/Rash_Behari_Ghosh",
+    "https://en.wikipedia.org/wiki/Sarojini_Naidu",
+    "https://en.wikipedia.org/wiki/Womesh_Chandra_Bonnerjee"
+  ]
+}

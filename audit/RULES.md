@@ -244,8 +244,8 @@ missed batch somewhere:
 Measured 2026-12-15:
 
 ```
-audited files            162      7600 questions
-pending files           1210    112255 questions
+audited files            163      7671 questions
+pending files           1209    112184 questions
 total question files    1372    119855 questions
 ```
 
@@ -259,7 +259,7 @@ batch once 100 wrong answers have piled up since the previous push.
 
 ```
 wrong answers since the last push    55 of 100
-batches waiting to be pushed         18   (batches 145 to 162)
+batches waiting to be pushed         19   (batches 145 to 163)
 last push                             8cf09f6d (batch 144)
 ```
 
@@ -657,7 +657,8 @@ Ledger entry shape:
 | 160 | `gk/national-parks-wls-assam.json` | 26 | 3 | 0 | 4 | 26 | PASS | OK 26/26 | `report-batch-160.md` |
 | 161 | `gk/national-parks-wls-biosphere-india.json` | 35 | 1 | 0 | 4 | 35 | PASS | OK 35/35 | `report-batch-161.md` |
 | 162 | `gk/national-parks.json` | 60 | 0 | 0 | 0 | 60 | PASS | OK 60/60 | `report-batch-162.md` |
-| | **Total** | **7600** | **364** | **1713** | **3080** | **470** | **162/162** | **OK 7089/7099** | |
+| 163 | `gk/nationalism-inc-formation.json` | 71 | 0 | 1 | 2 | 71 | PASS | OK 71/71 | `report-batch-163.md` |
+| | **Total** | **7671** | **364** | **1714** | **3082** | **541** | **163/163** | **OK 7160/7170** | |
 
 **Running total: 106 factual errors + 57 structural = 163 counted. 1,302 explanations improved, all in both languages.**
 The first 100 target is met. Batches 1-22 are pushed, and batches 23-30 went in with PR #88.
@@ -777,8 +778,8 @@ tracts`/`hills`, `Taxes`/`tax`, `The military`/`army`, `13`/`thirteen`,
 
 | | Files | Questions |
 |---|---|---|
-| Audited (has a ledger) | **162** | **7,600** |
-| Pending (no ledger) | **1210** | **112,255** |
+| Audited (has a ledger) | **163** | **7,671** |
+| Pending (no ledger) | **1209** | **112,184** |
 | Total | **1372** | **119,855** |
 
 `python3 audit/coverage.py --check` must print `PASS` before a batch is opened
