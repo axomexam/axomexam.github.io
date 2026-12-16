@@ -7073,17 +7073,29 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 201 (batches 1 to 213) |
-| Left | 20 files, 717 questions |
-| Questions scanned | 9,774 |
+| Audited with a ledger | 202 (batches 1 to 214) |
+| Left | 19 files, 687 questions |
+| Questions scanned | 9,804 |
 | Wrong answers fixed | 425 |
-| Structural fixes (answer text did not match its option) | 3,013 |
-| Explanations improved | 7,653 |
-| Next file, alphabetically | `theatre-puppetry-martial-arts-india.json` |
+| Structural fixes (answer text did not match its option) | 3,017 |
+| Explanations improved | 7,683 |
+| Next file, alphabetically | `tiger-biosphere-reserves-assam.json` |
 
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
-batches 175 to 211 are settled and the push counter is back to 0. Batches 212
-and 213 are committed and waiting, so the counter reads 6 of 100.
+batches 175 to 211 are settled and the push counter is back to 0. Batches 212,
+213 and 214 are committed and waiting, so the counter reads 6 of 100.
+
+### Batch 214, the trap that was in the stem
+
+A stem can contradict its own key. Q24 asked for "the martial art associated with
+the Mughal period" and keyed Mardani Khel, which the article ties to the Maratha
+units of the early 1600s; the answer was right and the question was wrong, so the
+stem moved to Maratha. Two more stems carried claims no source settles: "oldest
+martial art of India" (the Kerala government says "one of the oldest", and the
+article dates the art to the eleventh century) and "the folk theatre of
+Rajasthan" with both Khyal and Swang on the paper, when the Saang article puts
+Swang in Rajasthan too. Check the options against the key, not only the key
+against the options.
 
 ### Batch 213, the two new traps
 
