@@ -1,0 +1,41 @@
+{
+  "batch": 160,
+  "file": "data/content/gk/national-parks-wls-assam.json",
+  "questions": 26,
+  "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (26/26 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 26,
+    "wrong_found": 3,
+    "fixed": 26,
+    "already_correct": 23,
+    "removed": 0,
+    "factual_wrong": 3,
+    "structural_fixes": 0,
+    "question_level_fixes": 4,
+    "explanation_rewrites": 26,
+    "total_corrections": 33,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Three wrong answers: the largest sanctuary is Sonai Rupai, the smallest is Garampani, and four parks are tiger reserves so that question had no single answer."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Chakrashila_Wildlife_Sanctuary",
+    "https://en.wikipedia.org/wiki/Deepor_Beel",
+    "https://en.wikipedia.org/wiki/Dibru-Saikhowa_National_Park",
+    "https://en.wikipedia.org/wiki/Garampani_Wildlife_Sanctuary",
+    "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+    "https://en.wikipedia.org/wiki/Manas_National_Park",
+    "https://en.wikipedia.org/wiki/Pobitora_Wildlife_Sanctuary",
+    "https://en.wikipedia.org/wiki/Sonai_Rupai_Wildlife_Sanctuary"
+  ],
+  "verification": {
+    "file": "audit/verified-national-parks-wls-assam.json",
+    "high_risk": 12,
+    "confirmed_by_source": 12,
+    "corrected": 3,
+    "unverified": 2
+  }
+}
