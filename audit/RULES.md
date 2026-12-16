@@ -244,8 +244,8 @@ missed batch somewhere:
 Measured 2026-12-15:
 
 ```
-audited files            140      6215 questions
-pending files           1232    113640 questions
+audited files            141      6565 questions
+pending files           1231    113290 questions
 total question files    1372    119855 questions
 ```
 
@@ -624,7 +624,8 @@ Ledger entry shape:
 | 138 | `gk/maratha-empire-peshwas.json` | 51 | 4 | 0 | 7 | 41 | PASS | OK 51/51 | `report-batch-138.md` |
 | 139 | `gk/mauryan-empire.json` | 51 | 0 | 0 | 0 | 37 | PASS | OK 51/51 | `report-batch-139.md` |
 | 140 | `gk/medieval-assam.json` | 300 | 1 | 92 | 1 | 245 | PASS | OK 300/300 | `report-batch-140.md` |
-| | **Total** | **6215** | **306** | **1676** | **2999** | **0** | **140/140** | **OK 5704/5714** | |
+| 141 | `gk/medieval-india.json` | 350 | 0 | 3 | 2 | 152 | PASS | OK 350/350 | `report-batch-141.md` |
+| | **Total** | **6565** | **306** | **1679** | **3001** | **0** | **141/141** | **OK 6054/6064** | |
 
 **Running total: 106 factual errors + 57 structural = 163 counted. 1,302 explanations improved, all in both languages.**
 The first 100 target is met. Batches 1-22 are pushed, and batches 23-30 went in with PR #88.
@@ -744,8 +745,8 @@ tracts`/`hills`, `Taxes`/`tax`, `The military`/`army`, `13`/`thirteen`,
 
 | | Files | Questions |
 |---|---|---|
-| Audited (has a ledger) | **140** | **6,215** |
-| Pending (no ledger) | **1232** | **113,640** |
+| Audited (has a ledger) | **141** | **6,565** |
+| Pending (no ledger) | **1231** | **113,290** |
 | Total | **1372** | **119,855** |
 
 `python3 audit/coverage.py --check` must print `PASS` before a batch is opened
