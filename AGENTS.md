@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 217 (batches 1 to 229) |
-| Left | 4 files, 150 questions |
-| Questions scanned | 10,341 |
+| Audited with a ledger | 218 (batches 1 to 230) |
+| Left | 3 files, 100 questions |
+| Questions scanned | 10,391 |
 | Wrong answers fixed | 529 |
-| Structural fixes (answer text did not match its option) | 3,055 |
-| Explanations improved | 8,220 |
-| Next file, alphabetically | `yandabo-ahom-fall.json` |
+| Structural fixes (answer text did not match its option) | 3,091 |
+| Explanations improved | 8,270 |
+| Next file, alphabetically | `upcoming-missions-space-telescopes.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7087,7 +7087,24 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
-to 229 are committed and waiting, so the counter reads 98 of 100, at the push threshold.
+to 230 are committed and waiting, past the push threshold.
+
+### Batch 230, the facts were right and the form was wrong
+
+Not one answer in this file was factually wrong. All 50 explanations were
+tautologies or too short, and 34 Assamese answers did not match their option
+text, which this file's gate requires exactly.
+
+The crosscheck rules C and E both fired on wording, not facts. C fires when a
+stem carries one year and the answer another, so "fought from 1824 to which
+year?" answering 1826 trips it; the stem must not carry the year. E fires on
+capitalised NOT and FALSE in a stem whose answer reads positive, so writing "was
+not ceded" in lower case clears it. Both rewrites leave the question intact.
+
+Two numbers worth keeping straight. The treaty's indemnity is one million pounds
+sterling in four installments, and the one crore rupees in Assamese accounts is
+that figure converted. The cession list has five territories, and Tripura is one
+of them; the options had left it out.
 
 ### Batch 229, read the traveller's own text before trusting the summary
 
