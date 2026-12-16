@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 209 (batches 1 to 221) |
-| Left | 12 files, 488 questions |
-| Questions scanned | 10,003 |
-| Wrong answers fixed | 461 |
-| Structural fixes (answer text did not match its option) | 3,043 |
-| Explanations improved | 7,882 |
-| Next file, alphabetically | `tripartite-struggle-dynasties.json` |
+| Audited with a ledger | 210 (batches 1 to 222) |
+| Left | 11 files, 426 questions |
+| Questions scanned | 10,065 |
+| Wrong answers fixed | 482 |
+| Structural fixes (answer text did not match its option) | 3,045 |
+| Explanations improved | 7,944 |
+| Next file, alphabetically | `turkish-invasions.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7087,7 +7087,30 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
-to 221 are committed and waiting, so the counter reads 42 of 100.
+to 222 are committed and waiting, so the counter reads 63 of 100.
+
+### Batch 222, five superlatives out of nine were unsourced
+
+Dynasty files are full of "greatest ruler" questions, and the articles rarely
+say it. Of nine superlative stems here, four had a source and five did not.
+Prithviraj Chauhan's own article says there is "no ground to suppose that he was
+either the most powerful Indian king or the greatest general of his age". The
+Chaulukya article puts the zenith on two rulers at once, so a question offering
+both has two right answers. When the superlative fails, ask for the documented
+title, battle or building instead: Uttarapathasvamin, Tarain, the Teli ka
+Mandir, the Jagannath temple at Puri.
+
+Founder questions are the other trap, because the sources genuinely split. Who
+founded the Gurjara-Pratiharas depends on whether you mean the Mandavyapura
+line (Harichandra, about 600) or the imperial house (Nagabhata I). The Paramara
+infobox lists Siyaka as first while the genealogy begins with Upendra. Odantapuri
+has three attributions in one article. Ask what the article's own list or table
+says, and name the variant in the explanation.
+
+Watch the answer key when you rewrite an option list. Q44's answer moved to
+index 0 but the key stayed at 3, so the gate read "Swargadeo" as the answer and
+flagged the explanation as off topic. After any option reorder, check
+`correct` against the new position.
 
 ### Batch 221, a tributary is not a distributary
 
