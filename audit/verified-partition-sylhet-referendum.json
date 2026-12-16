@@ -1,0 +1,137 @@
+{
+  "batch": 173,
+  "file": "data/content/gk/partition-sylhet-referendum.json",
+  "questions": 50,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the 1947 Sylhet referendum and the Sylhet district.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "the Mountbatten Plan was announced on 3 June 1947",
+      "url": "https://en.wikipedia.org/wiki/Mountbatten_Plan",
+      "note": "the plan page says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 3,
+      "claim": "Bengal and Punjab were the two provinces to be partitioned",
+      "url": "https://en.wikipedia.org/wiki/Mountbatten_Plan",
+      "note": "the page says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 4,
+      "claim": "Sylhet was the district of Assam given a referendum",
+      "url": "https://en.wikipedia.org/wiki/1947_Sylhet_referendum",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 6,
+      "claim": "the vote was on staying with Assam or joining East Bengal",
+      "url": "https://en.wikipedia.org/wiki/1947_Sylhet_referendum",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 7,
+      "claim": "the referendum was held on 6 July 1947",
+      "url": "https://en.wikipedia.org/wiki/1947_Sylhet_referendum",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 10,
+      "claim": "the turnout favoured joining Pakistan",
+      "url": "https://en.wikipedia.org/wiki/1947_Sylhet_referendum",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 12,
+      "claim": "the district went to East Bengal",
+      "url": "https://en.wikipedia.org/wiki/1947_Sylhet_referendum",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 15,
+      "claim": "Karimganj stayed with India",
+      "url": "https://en.wikipedia.org/wiki/1947_Sylhet_referendum",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 19,
+      "claim": "the hill districts stayed in Assam",
+      "url": "https://en.wikipedia.org/wiki/1947_Sylhet_referendum",
+      "note": "the article says so",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 9,
+    "confirmed_by_source": 9,
+    "corrected": 0,
+    "unverified": 5
+  },
+  "corrections": [
+    {
+      "q": 11,
+      "kind": "stem corrected",
+      "was": "Did the majority vote for India or Pakistan? = Pakistan",
+      "now": "Which side did the majority of voters choose? = Pakistan",
+      "why": "The stem printed the key, which the crosscheck flags as rule A."
+    },
+    {
+      "q": 42,
+      "kind": "stem corrected",
+      "was": "Did the result lead to Sylhet being transferred to Pakistan or to India? = To Pakistan",
+      "now": "As a result of the referendum, which side did Sylhet join? = To Pakistan",
+      "why": "Same defect as Q11."
+    },
+    {
+      "q": 23,
+      "kind": "stem corrected",
+      "was": "Was the Mountbatten Plan announced in 1946? = No, it was announced on 3 June 1947",
+      "now": "Which came first, the Mountbatten Plan or the Sylhet Referendum? = the plan, on 3 June 1947",
+      "why": "The stem carried 1946 while the key carried 1947, which the crosscheck flags as rule C. The slot now asks the order of the two events, and the four options are dates."
+    }
+  ],
+  "unverified": [
+    {
+      "q": 18,
+      "claim": "the Assamese speaking share rose after the loss",
+      "why": "The arithmetic follows from the transfer but no fetched line states it."
+    },
+    {
+      "q": 21,
+      "claim": "the leaders drew the lesson of protecting Assams integrity",
+      "why": "A reading of the period, not a documented line."
+    },
+    {
+      "q": 22,
+      "claim": "the grouping issue came from the Cabinet Mission",
+      "why": "The Cabinet Mission page was not fetched in this batch."
+    },
+    {
+      "q": 33,
+      "claim": "the named hill districts stayed with India",
+      "why": "The article covers Sylhet and not the hill districts in detail."
+    },
+    {
+      "q": 44,
+      "claim": "both area and population of Assam shrank",
+      "why": "Follows from the transfer but not stated in the fetched text."
+    }
+  ],
+  "notes": [
+    "No wrong answer. The Sylhet transfer, its date, the two options on the ballot and the Karimganj exception all match the article.",
+    "Two stems printed their own key and one carried a year that its key contradicted, which the crosscheck caught as rules A and C.",
+    "The Karimganj subdivision stayed in Assam, and the explanations now say so wherever the transfer is described."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/1947_Sylhet_referendum",
+    "https://en.wikipedia.org/wiki/Mountbatten_Plan"
+  ]
+}

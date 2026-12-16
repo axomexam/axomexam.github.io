@@ -1,0 +1,37 @@
+{
+  "batch": 173,
+  "file": "data/content/gk/partition-sylhet-referendum.json",
+  "questions": 50,
+  "shape": "category, question_en/as, answer_en/as, options_en/as[], correct (index), explanation_en/as",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (50/50 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "positions": "python3 audit/answer_positions.py -> PASS",
+  "removal": "python3 audit/no_removal.py -> PASS (50 questions, 200 options, none removed)",
+  "summary": {
+    "scanned": 50,
+    "wrong_found": 0,
+    "fixed": 50,
+    "already_correct": 50,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 40,
+    "question_level_fixes": 3,
+    "explanation_rewrites": 50,
+    "total_corrections": 93,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "No wrong answer. Forty Assamese answers were full sentences against short options. Two stems printed their own key and one carried a year its key contradicted."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/1947_Sylhet_referendum",
+    "https://en.wikipedia.org/wiki/Mountbatten_Plan"
+  ],
+  "verification": {
+    "file": "audit/verified-partition-sylhet-referendum.json",
+    "high_risk": 9,
+    "confirmed_by_source": 9,
+    "corrected": 0,
+    "unverified": 5
+  }
+}
