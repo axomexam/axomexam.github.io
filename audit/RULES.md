@@ -13,6 +13,7 @@ Repo root: the site repo. Working area: `audit/`.
 | # | Rule |
 |---|---|
 | R1 | **One file = one batch.** A batch is not finished until the whole file passes the gate, however many questions it holds (largest file is 629). |
+| R54 | **Nothing leaves the site. Correct, never delete.** A question, an option, a file or a count is never removed, and a defective stem is fixed in its own slot: same topic, same four options, same position. The old wording is not lost either, because every stem rewrite is written to `audit/verified-<stem>.json` under `corrections[]` with `was` and `now`. Prove it with `python3 audit/no_removal.py --base <rev>`, which fails if any file lost a question or an option. Batches 157-167: 11 files, 27 stems rewritten, 0 questions and 0 options lost. |
 | R2 | **No question is ever removed.** Do not delete a question, do not reduce the count, do not swap one question for an unrelated one. Fix in place. |
 | R3 | **Answer and explanation are audited together.** A correct answer with a stale, tautological or wrong explanation is a failure. Never report a question as fixed if its explanation was not checked. |
 | R4 | **Never push.** No `git push`, no PR, no remote write. Leave changes in the working tree. The owner pushes. |
@@ -103,6 +104,9 @@ python3 audit/report.py <path> --batch <N> > audit/report-batch-<NN>.md
 
 # 8. prove the registry is still honest
 python3 audit/coverage.py --check
+
+# 9. prove nothing was removed (R54) — same file counts, same option counts
+python3 audit/no_removal.py --file <path> --base HEAD
 ```
 
 Do not close a batch with the gate failing. Do not report a batch from memory —
