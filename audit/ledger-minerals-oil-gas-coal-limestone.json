@@ -1,0 +1,42 @@
+{
+  "batch": 145,
+  "file": "data/content/gk/minerals-oil-gas-coal-limestone.json",
+  "questions": 26,
+  "shape": "q{en,as}, a{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (26/26 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 26,
+    "wrong_found": 3,
+    "fixed": 26,
+    "already_correct": 23,
+    "removed": 0,
+    "factual_wrong": 3,
+    "structural_fixes": 2,
+    "question_level_fixes": 1,
+    "explanation_rewrites": 26,
+    "total_corrections": 29,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "The Digboi well date was wrong in two questions (1867 for a well spudded in 1889), and Assam crude output was understated at 3 million tonnes against a documented 15 per cent share of Indian output."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Assam",
+    "https://en.wikipedia.org/wiki/Brahmaputra_Cracker_and_Polymer_Limited",
+    "https://en.wikipedia.org/wiki/Dibrugarh_district",
+    "https://en.wikipedia.org/wiki/Digboi",
+    "https://en.wikipedia.org/wiki/Guwahati_Refinery",
+    "https://en.wikipedia.org/wiki/Karbi_Anglong",
+    "https://en.wikipedia.org/wiki/Makum",
+    "https://en.wikipedia.org/wiki/Naharkatiya",
+    "https://en.wikipedia.org/wiki/Oil_India"
+  ],
+  "verification": {
+    "file": "audit/verified-minerals-oil-gas-coal-limestone.json",
+    "high_risk": 13,
+    "confirmed_by_source": 13,
+    "corrected": 3,
+    "unverified": 1
+  }
+}

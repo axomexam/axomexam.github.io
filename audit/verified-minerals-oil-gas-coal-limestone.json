@@ -1,0 +1,155 @@
+{
+  "batch": 145,
+  "file": "data/content/gk/minerals-oil-gas-coal-limestone.json",
+  "questions": 26,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the Digboi, Oil India, district and refinery articles named in each row.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "the Digboi oil field is the oldest in India and lies in Tinsukia district",
+      "url": "https://en.wikipedia.org/wiki/Digboi",
+      "note": "the article gives the district and the age",
+      "result": "confirmed"
+    },
+    {
+      "q": 1,
+      "claim": "the first oil well at Digboi was started in September 1889",
+      "url": "https://en.wikipedia.org/wiki/Digboi",
+      "note": "the history section gives the month and year",
+      "result": "confirmed"
+    },
+    {
+      "q": 1,
+      "claim": "crude oil was discovered in India in 1889",
+      "url": "https://en.wikipedia.org/wiki/Oil_India",
+      "note": "the company history gives the year",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "the Digboi refinery started in 1901",
+      "url": "https://en.wikipedia.org/wiki/Digboi",
+      "note": "the article gives the year",
+      "result": "confirmed"
+    },
+    {
+      "q": 5,
+      "claim": "Oil India is headquartered at Duliajan",
+      "url": "https://en.wikipedia.org/wiki/Oil_India",
+      "note": "the article gives the headquarters",
+      "result": "confirmed"
+    },
+    {
+      "q": 6,
+      "claim": "the first oil well of Asia was drilled at Digboi",
+      "url": "https://en.wikipedia.org/wiki/Digboi",
+      "note": "the lead says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 7,
+      "claim": "the Naharkatia field lies in Dibrugarh district",
+      "url": "https://en.wikipedia.org/wiki/Naharkatiya",
+      "note": "the article gives the district",
+      "result": "confirmed"
+    },
+    {
+      "q": 7,
+      "claim": "Dibrugarh district holds oil and gas rigs of OIL and ONGC and the OIL headquarters",
+      "url": "https://en.wikipedia.org/wiki/Dibrugarh_district",
+      "note": "the economy section says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 9,
+      "claim": "the Makum coalfield lies near Margherita in Tinsukia district",
+      "url": "https://en.wikipedia.org/wiki/Makum",
+      "note": "the article gives the location",
+      "result": "confirmed"
+    },
+    {
+      "q": 15,
+      "claim": "Bokajan in Karbi Anglong has a cement plant",
+      "url": "https://en.wikipedia.org/wiki/Karbi_Anglong",
+      "note": "the article names the plant",
+      "result": "confirmed"
+    },
+    {
+      "q": 18,
+      "claim": "the Assam Gas Cracker Project is at Lepetkata",
+      "url": "https://en.wikipedia.org/wiki/Brahmaputra_Cracker_and_Polymer_Limited",
+      "note": "the article gives the site",
+      "result": "confirmed"
+    },
+    {
+      "q": 23,
+      "claim": "Assam gives about 15 per cent of the crude oil of India",
+      "url": "https://en.wikipedia.org/wiki/Assam",
+      "note": "the article gives the share",
+      "result": "confirmed"
+    },
+    {
+      "q": 24,
+      "claim": "the Guwahati refinery dates from 1962",
+      "url": "https://en.wikipedia.org/wiki/Guwahati_Refinery",
+      "note": "the article gives the year",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 13,
+    "confirmed_by_source": 13,
+    "corrected": 3,
+    "unverified": 1
+  },
+  "corrections": [
+    {
+      "q": 1,
+      "kind": "question replaced",
+      "was": "When was oil first struck at Digboi? = In 1867, and commercial production began in 1889",
+      "now": "When was the first oil well drilled at Digboi? = 1889",
+      "why": "The Digboi history says the first well was started in September 1889, and the Oil India article dates the discovery of crude in India to 1889. The 1867 in the old answer is the year Italian engineers were commissioned to build the railway, not the year of the strike. The old option set paired every year with a wrong second half, so the options were rewritten with 1889 as the answer.",
+      "url": "https://en.wikipedia.org/wiki/Digboi"
+    },
+    {
+      "q": 6,
+      "kind": "answer corrected",
+      "was": "The Digboi well No.1, drilled in 1867",
+      "now": "The Digboi well No.1, drilled in 1889",
+      "why": "Same wrong year. Option 0 already carried the right one, so only the answer field and the key moved.",
+      "url": "https://en.wikipedia.org/wiki/Digboi"
+    },
+    {
+      "q": 23,
+      "kind": "answer and options corrected",
+      "was": "About 3 million tonnes annually",
+      "now": "About 4 to 5 million tonnes annually",
+      "why": "The Assam article says the state gives about 15 per cent of India crude output, and 15 per cent of roughly 30 million tonnes is 4.5 million tonnes, not 3.",
+      "url": "https://en.wikipedia.org/wiki/Assam"
+    }
+  ],
+  "unverified": [
+    {
+      "q": 7,
+      "claim": "Dibrugarh is the largest oil producing district of Assam",
+      "why": "The article confirms the district holds the Naharkatia and Moran fields and the OIL headquarters, but no fetched source ranks the districts by output. Kept as the standard answer."
+    }
+  ],
+  "notes": [
+    "Three wrong answers, all in the same corner of the file: the Digboi year and the size of Assam crude output.",
+    "The 1867 date is repeated in many local study notes, but the Digboi article shows it belongs to the railway survey, while the well was spudded in 1889.",
+    "The crude output figure was checked by arithmetic against the documented 15 per cent share rather than taken from memory."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Assam",
+    "https://en.wikipedia.org/wiki/Brahmaputra_Cracker_and_Polymer_Limited",
+    "https://en.wikipedia.org/wiki/Dibrugarh_district",
+    "https://en.wikipedia.org/wiki/Digboi",
+    "https://en.wikipedia.org/wiki/Guwahati_Refinery",
+    "https://en.wikipedia.org/wiki/Karbi_Anglong",
+    "https://en.wikipedia.org/wiki/Makum",
+    "https://en.wikipedia.org/wiki/Naharkatiya",
+    "https://en.wikipedia.org/wiki/Oil_India"
+  ]
+}
