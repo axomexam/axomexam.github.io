@@ -1,0 +1,38 @@
+{
+ "batch": 178,
+ "file": "data/content/gk/planning-history-niti-aayog.json",
+ "questions": 35,
+ "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+ "audited_at": "2026-12-15",
+ "gate": "python3 audit/audit_file.py ... --check -> PASS (35/35 clean)",
+ "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+ "positions": "python3 audit/answer_positions.py -> PASS (A 8, B 10, C 8, D 9)",
+ "removal": "python3 audit/no_removal.py -> PASS (35 questions, 140 options, none removed)",
+ "summary": {
+  "scanned": 35,
+  "wrong_found": 3,
+  "fixed": 35,
+  "already_correct": 0,
+  "removed": 0,
+  "factual_wrong": 3,
+  "structural_fixes": 68,
+  "question_level_fixes": 4,
+  "explanation_rewrites": 35,
+  "total_corrections": 110,
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "note": "Three answers could not stand. No source calls the Third Plan the 'Gadgil Plan', so that slot now asks which plan was built on the Gadgil formula, and the Fourth Plan is the answer the source gives. 'Food, Work and Productivity' is traceable to no source, so the slot now asks the Seventh Plan's industrial productivity line, which is. Mahalanobis was a member of the Commission but never its Deputy Chairman, so the slot now names D.R. Gadgil, who held the post from 1967 to 1971. One false premise: no committee recommended abolition, the government announced it."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Five-Year_plans_of_India - 'based on the Gadgil formula focusing on growth with stability', Gadgil formula introduced 1969, Seventh Plan 'laid stress on improving the productivity level of industries by upgrading technology'",
+  "https://en.wikipedia.org/wiki/Gadgil_formula - 60 per cent population, 25 per cent per capita income, 7.5 per cent tax effort",
+  "https://en.wikipedia.org/wiki/D._R._Gadgil - Deputy chairman of the Planning Commission",
+  "https://en.wikipedia.org/wiki/Prasanta_Chandra_Mahalanobis - 'one of the members of the first economic Planning Commission'",
+  "https://en.wikipedia.org/wiki/Moons_of_Jupiter"
+ ],
+ "verification": {
+  "method": "Full wikitext fetched with audit/wp.py for the five-year plans article, the Gadgil formula, D.R. Gadgil and Mahalanobis. Two claims were searched for and not found, so the slots were reshaped onto facts the sources do carry.",
+  "unverified": 0,
+  "detail": "audit/report-batch-178.md"
+ }
+}
