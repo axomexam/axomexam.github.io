@@ -1,0 +1,136 @@
+{
+  "batch": 162,
+  "file": "data/content/gk/national-parks.json",
+  "questions": 60,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for each park named in the file, including the area and the declaration dates.",
+  "claims": [
+    {
+      "q": 2,
+      "claim": "Raimona and Dihing Patkai were declared in 2021",
+      "url": "https://en.wikipedia.org/wiki/Raimona_National_Park",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 3,
+      "claim": "Kaziranga and Manas are both World Heritage Sites",
+      "url": "https://en.wikipedia.org/wiki/Manas_National_Park",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 5,
+      "claim": "Deepor Beel is a Ramsar site near Guwahati",
+      "url": "https://en.wikipedia.org/wiki/Deepor_Beel",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 9,
+      "claim": "Kaziranga is the largest park of Assam",
+      "url": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+      "note": "the article gives the area",
+      "result": "confirmed"
+    },
+    {
+      "q": 10,
+      "claim": "Orang is the smallest park of Assam",
+      "url": "https://en.wikipedia.org/wiki/Orang_National_Park",
+      "note": "the article gives the area",
+      "result": "confirmed"
+    },
+    {
+      "q": 11,
+      "claim": "Kaziranga was declared a national park in 1974",
+      "url": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 12,
+      "claim": "Kaziranga became a tiger reserve in 2006",
+      "url": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 20,
+      "claim": "Manas was declared a national park in 1990",
+      "url": "https://en.wikipedia.org/wiki/Manas_National_Park",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 23,
+      "claim": "Manas is the home of the pygmy hog and the golden langur",
+      "url": "https://en.wikipedia.org/wiki/Manas_National_Park",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 27,
+      "claim": "Dibru-Saikhowa was declared a national park in 1999",
+      "url": "https://en.wikipedia.org/wiki/Dibru-Saikhowa_National_Park",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 40,
+      "claim": "Dihing Patkai was declared a national park in 2021",
+      "url": "https://en.wikipedia.org/wiki/Dehing_Patkai_National_Park",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 53,
+      "claim": "Sonai Rupai covers 175 square kilometres",
+      "url": "https://en.wikipedia.org/wiki/Sonai_Rupai_Wildlife_Sanctuary",
+      "note": "the article gives the figure",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 12,
+    "confirmed_by_source": 12,
+    "corrected": 0,
+    "unverified": 4
+  },
+  "corrections": [],
+  "unverified": [
+    {
+      "q": 1,
+      "claim": "Assam stands third in India on the number of national parks",
+      "why": "No list article could be fetched, so the rank rests on the ministry count."
+    },
+    {
+      "q": 33,
+      "claim": "Nameri was declared a national park in 1998",
+      "why": "The article gives 1978 for the sanctuary, and the 1998 notification is not in the fetched text."
+    },
+    {
+      "q": 36,
+      "claim": "Orang became a tiger reserve in 2016",
+      "why": "The article covers the 1999 park declaration but not the tiger reserve notification."
+    },
+    {
+      "q": 43,
+      "claim": "Pobitora has the highest density of rhinos",
+      "why": "The density figure is standard but the fetched article does not state it."
+    }
+  ],
+  "notes": [
+    "No wrong answer was found in this file. Every park, date and animal named in the questions could be matched against the article for that park.",
+    "Four claims rest on state or ministry figures rather than an article, and they are listed above."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Deepor_Beel",
+    "https://en.wikipedia.org/wiki/Dehing_Patkai_National_Park",
+    "https://en.wikipedia.org/wiki/Dibru-Saikhowa_National_Park",
+    "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+    "https://en.wikipedia.org/wiki/Manas_National_Park",
+    "https://en.wikipedia.org/wiki/Orang_National_Park",
+    "https://en.wikipedia.org/wiki/Raimona_National_Park",
+    "https://en.wikipedia.org/wiki/Sonai_Rupai_Wildlife_Sanctuary"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "batch": 162,
+  "file": "data/content/gk/national-parks.json",
+  "questions": 60,
+  "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (60/60 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 60,
+    "wrong_found": 0,
+    "fixed": 60,
+    "already_correct": 60,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "question_level_fixes": 0,
+    "explanation_rewrites": 60,
+    "total_corrections": 60,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "No wrong answer. Every explanation was a restatement of the answer, so all 60 were rewritten."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Deepor_Beel",
+    "https://en.wikipedia.org/wiki/Dehing_Patkai_National_Park",
+    "https://en.wikipedia.org/wiki/Dibru-Saikhowa_National_Park",
+    "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+    "https://en.wikipedia.org/wiki/Manas_National_Park",
+    "https://en.wikipedia.org/wiki/Orang_National_Park",
+    "https://en.wikipedia.org/wiki/Raimona_National_Park",
+    "https://en.wikipedia.org/wiki/Sonai_Rupai_Wildlife_Sanctuary"
+  ],
+  "verification": {
+    "file": "audit/verified-national-parks.json",
+    "high_risk": 12,
+    "confirmed_by_source": 12,
+    "corrected": 0,
+    "unverified": 4
+  }
+}
