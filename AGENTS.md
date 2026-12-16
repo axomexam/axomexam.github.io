@@ -7073,17 +7073,34 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 203 (batches 1 to 215) |
-| Left | 18 files, 661 questions |
-| Questions scanned | 9,830 |
-| Wrong answers fixed | 427 |
-| Structural fixes (answer text did not match its option) | 3,023 |
-| Explanations improved | 7,709 |
-| Next file, alphabetically | `tourism-places-assam.json` |
+| Audited with a ledger | 204 (batches 1 to 216) |
+| Left | 17 files, 626 questions |
+| Questions scanned | 9,865 |
+| Wrong answers fixed | 431 |
+| Structural fixes (answer text did not match its option) | 3,028 |
+| Explanations improved | 7,744 |
+| Next file, alphabetically | `timezones-standard-time-calculation.json` |
+
+The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
+216 was started on a guessed name (`tourism-places-assam.json`) that does not
+exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
-to 215 are committed and waiting, so the counter reads 8 of 100.
+to 216 are committed and waiting, so the counter reads 12 of 100.
+
+### Batch 216, the table against the textbook
+
+Four answers in this file came from exam books rather than from the table, and the
+table won every time. "Bor is the smallest reserve" is wrong: Orang totals 492.46
+sq km against Bor's 816.27. "Orang is Assam's second reserve" is wrong: the order
+is Manas, Nameri, Kaziranga, Orang. "Manas was established in 2008" is wrong: that
+is the re-notification year. "Kaziranga has the highest tiger density in the world"
+is wrong: the tiger survey gives Tadoba Andhari the highest density in India.
+
+The same file also carried two counts that had gone stale - 55 tiger reserves and
+85 Ramsar sites, when the current figures are 58 and 103. A count is a fact with a
+date on it; re-read it every time.
 
 ### Batch 215, the list that dropped the famous one
 

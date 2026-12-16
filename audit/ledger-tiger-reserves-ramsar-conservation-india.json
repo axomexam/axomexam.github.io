@@ -1,0 +1,51 @@
+{
+  "batch": 216,
+  "file": "data/content/gk/tiger-reserves-ramsar-conservation-india.json",
+  "questions": 35,
+  "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}; no total_questions key",
+  "audited_at": "2026-12-16",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (35/35 clean, no advisory)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "positions": "python3 audit/answer_positions.py -> PASS (A 9/26%, B 9/26%, C 9/26%, D 8/23%, longest run 2)",
+  "removal": "python3 audit/no_removal.py -> PASS (35 questions, 140 options, none removed)",
+  "dup": "python3 audit/dup_answers.py -> no group involves this file",
+  "superlatives": "Eleven superlative stems survive, each with a table cell behind it: Nagarjunsagar-Srisailam 3,296.31 sq km largest (Q3), Orang 492.46 smallest (Q4), Kaziranga 104 tigers most in Assam (Q5), Tadoba highest density (Q8), Madhya Pradesh 785 tigers (Q9), Sundarban Wetland 4,230 sq km largest Ramsar site (Q19), Tamil Nadu 20 sites (Q23), Wular largest freshwater lake (Q25), Sone Beel in the Barak valley (Q27, no article - see open items), Sundarbans largest mangrove (Q31), Assam 181 tigers in the North-East (Q34). Q8's old claim that Kaziranga has the highest density in the world was wrong and is now Tadoba.",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 4,
+    "fixed": 35,
+    "already_correct": 0,
+    "removed": 0,
+    "factual_wrong": 4,
+    "structural_fixes": 5,
+    "question_level_fixes": 12,
+    "explanation_rewrites": 35,
+    "total_corrections": 12,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Four answers were wrong. Q4 called the Bor reserve the smallest in India, but the reserve table gives Orang a total of 492.46 sq km against Bor's 816.27, and the article says in words that 'the smallest is Orang in Assam'. Q7 called Orang the second reserve of Assam, but the order in the table is Manas, Nameri, Kaziranga, Orang, so Nameri is second. Q30 dated the Manas reserve to 2008, the year of its re-notification, when the table's creation column says 1973-74. Q8 gave Kaziranga the highest tiger density in the world, and the tiger survey credits Tadoba Andhari with the highest density in the country, so the option and the answer now name Tadoba. Five more questions were unsound without being wrong: Q5 offered two pairs of genuine Assam reserves for a 'famous for tigers' stem and now asks which reserve has the largest tiger population; Q16 offered both of India's first two Ramsar sites (Chilika and Keoladeo were designated the same day, 1 October 1981) and now names the lagoon in Odisha; Q26 asked which wetland is famous for migratory birds with four wetlands on the paper and now sets the beel against a grassland, a river and a forest; Q31 repeated Q19's answer word for word and now asks for the world's largest mangrove forest; Q33 asked for the 'highest peak of the tiger conservation areas' with regions as options and now asks where Corbett lies. Two counts had gone stale and were refreshed: 58 tiger reserves (2025) and 103 Ramsar sites (October 2026) instead of 55 and 85. All thirty-five explanations were tautologies or under the floor and were rewritten in both languages."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tiger_reserves_of_India - 58 reserves as of 2025; Nagarjunsagar-Srisailam 3,296.31 sq km largest; 'the smallest is Orang in Assam, with an area of 492 km2'; Bor 138.12 + 678.15 = 816.27; Orang 79.28 + 413.18 = 492.46; Kaziranga 104 tigers, Manas 58, Orang 16, Nameri 3; Namdapha 1, Pakke 6, Kamlang 0, Dampa 0",
+    "https://en.wikipedia.org/wiki/Tigers_in_India - 'Madhya Pradesh (785), Karnataka (563), Uttarakhand (560), Maharashtra (444), and Tamil Nadu (306) have the highest tiger populations'; 'Tadoba Andhari Tiger Reserve with 115 tigers in the 625 km2 reserve, has the highest population density'; 3,682 tigers, about 75 per cent of the world population",
+    "https://en.wikipedia.org/wiki/Project_Tiger - formed 1 April 1973 under the Department of Environment; nine reserves in the first batch",
+    "https://en.wikipedia.org/wiki/National_Tiger_Conservation_Authority - formed December 2005; administers Project Tiger and the reserves",
+    "https://en.wikipedia.org/wiki/Kaziranga_National_Park - 'Kaziranga adds another feather - declared tiger reserve', 10 August 2006; world's largest population of the Indian rhinoceros",
+    "https://en.wikipedia.org/wiki/Orang_National_Park - sanctuary 1985, national park 13 April 1999; rhino, pygmy hog, tiger on the northern bank of the Brahmaputra",
+    "https://en.wikipedia.org/wiki/Nagpur - 'It has been called the Tiger Capital of India ... as many tiger reserves are located in and around the city and also hosts the regional office of National Tiger Conservation Authority'",
+    "https://en.wikipedia.org/wiki/List_of_Ramsar_sites_in_India - 103 sites as of 16 October 2026; Tamil Nadu highest with 20 sites covering 1,008.81 sq km; Keoladeo 'became the first Ramsar site along with Chilka Lake' on 1 October 1981; Chilika 'a brackish water lagoon, spread over the districts of Puri, Khordha and Ganjam'; Sundarban Wetland 4,230 sq km; Deepor Beel 19 August 2002; Wular 'the largest freshwater lake in India'; Renuka Lake in Himachal Pradesh; Sambhar 'India's largest inland salt lake'",
+    "https://en.wikipedia.org/wiki/Chilika_Lake - India's largest brackish water lagoon, Ramsar site of 1981",
+    "https://en.wikipedia.org/wiki/Dipor_Bil - south-west of Guwahati; '219 species of birds including more than 70 migratory species'; winter congregations of 19,000 waterbirds in a day; spot-billed pelican, lesser and greater adjutant stork, Baer's pochard",
+    "https://en.wikipedia.org/wiki/Wular_Lake - the largest freshwater lake in India",
+    "https://en.wikipedia.org/wiki/Jim_Corbett_National_Park - terai at the foot of the Himalaya in Uttarakhand, the first tiger reserve"
+  ],
+  "verification": {
+    "method": "Read the Assam and other state rows of the NTCA-derived Tiger reserves of India table (creation year, notification year, tiger count, core, buffer, total), then the Tigers in India article for state totals and density, then the Ramsar list row by row, then each wetland article. Every area, year and count in an answer or an explanation is copied from a table cell or a quoted sentence.",
+    "unverified": 0,
+    "contested": 1,
+    "detail": "audit/report-batch-216.md",
+    "open_items": [
+      "Q27 says Sone Beel is the largest wetland of the Barak valley. No English Wikipedia article covers Sone Beel (the page is missing) and the Karimganj district article does not mention it, so the key rests on the district and valley facts that are documented - Sone Beel lies in Karimganj in the Barak valley while the other three options are in the Brahmaputra valley. Flagged, not hidden."
+    ]
+  }
+}

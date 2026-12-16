@@ -1,0 +1,238 @@
+{
+  "batch": 216,
+  "file": "data/content/gk/tiger-reserves-ramsar-conservation-india.json",
+  "questions": 35,
+  "verified_on": "2026-12-16",
+  "method": "The NTCA-derived reserve table carries creation year, notification year, tiger count, core, buffer and total area for every reserve, so the superlatives were settled from table cells. The Ramsar list gives designation dates and areas for every site, and the wetland articles supplied the bird counts and lake descriptions.",
+  "counts": {
+    "high_risk_answers": 24,
+    "confirmed_by_source": 30,
+    "definitional_or_general": 4,
+    "no_source_found": 1,
+    "corrected": 4,
+    "contested": 1,
+    "note": "Four keys moved: Q4 (smallest reserve is Orang, not Bor), Q7 (second Assam reserve is Nameri, not Orang), Q30 (Manas was created in 1973-74, not 2008) and Q8 (highest density is Tadoba, not Kaziranga). Q27 has no article behind it and is flagged."
+  },
+  "corrected": [
+    {
+      "q": 4,
+      "question": "Which is the smallest tiger reserve of India?",
+      "was": "The Bor Tiger Reserve in Maharashtra (correct 2)",
+      "now": "The Orang Tiger Reserve in Assam (correct 0)",
+      "why": "The table gives Orang 79.28 core + 413.18 buffer = 492.46 sq km and Bor 138.12 + 678.15 = 816.27 sq km, and the article says in words that 'the smallest is Orang in Assam, with an area of 492 km2'. Orang is smaller on the core figure too.",
+      "source": "https://en.wikipedia.org/wiki/Tiger_reserves_of_India"
+    },
+    {
+      "q": 7,
+      "question": "Which is the second tiger reserve of Assam?",
+      "was": "The Orang Tiger Reserve (correct 3)",
+      "now": "The Nameri Tiger Reserve (correct 1)",
+      "why": "The Assam rows run Manas 1973-74, Nameri 1999-2000, Kaziranga 2008-09, Orang 2016, so Nameri is the second and Orang the fourth.",
+      "source": "https://en.wikipedia.org/wiki/Tiger_reserves_of_India"
+    },
+    {
+      "q": 30,
+      "question": "When was the Manas Tiger Reserve established?",
+      "was": "In 2008 (correct 0)",
+      "now": "In 1973 (correct 1)",
+      "why": "The Manas row reads '1973–74 || 2008': the reserve was created in 1973-74 with the first batch under Project Tiger, and 2008 is the year of its re-notification.",
+      "source": "https://en.wikipedia.org/wiki/Tiger_reserves_of_India"
+    },
+    {
+      "q": 8,
+      "question": "Which tiger reserve has the highest tiger density in India?",
+      "was": "The Kaziranga Tiger Reserve (correct 0)",
+      "now": "The Tadoba Andhari Tiger Reserve in Maharashtra (correct 0)",
+      "why": "'Tadoba Andhari Tiger Reserve with 115 tigers in the 625 km2 reserve, has the highest population density.' The Kaziranga option and answer were replaced, and the stem dropped 'in the world' because the source ranks reserves inside India.",
+      "source": "https://en.wikipedia.org/wiki/Tigers_in_India"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "1 April 1973",
+      "note": "Project Tiger 'formed 1 April 1973'",
+      "source": "https://en.wikipedia.org/wiki/Project_Tiger"
+    },
+    {
+      "q": 1,
+      "answer": "Jim Corbett, first reserve",
+      "note": "Corbett heads the reserve table with a 1973-74 creation year",
+      "source": "https://en.wikipedia.org/wiki/Tiger_reserves_of_India"
+    },
+    {
+      "q": 2,
+      "answer": "About 58 tiger reserves",
+      "note": "'As of 2025, there are 58 tiger reserves'",
+      "source": "https://en.wikipedia.org/wiki/Tiger_reserves_of_India"
+    },
+    {
+      "q": 3,
+      "answer": "Nagarjunsagar-Srisailam, largest",
+      "note": "3,296.31 sq km against Manas 2,837.10 and the Sundarbans 2,584.89",
+      "source": "https://en.wikipedia.org/wiki/Tiger_reserves_of_India"
+    },
+    {
+      "q": 5,
+      "answer": "Kaziranga, most tigers in Assam",
+      "note": "104 tigers against Manas 58, Orang 16 and Nameri 3",
+      "source": "https://en.wikipedia.org/wiki/Tiger_reserves_of_India"
+    },
+    {
+      "q": 6,
+      "answer": "Kaziranga declared 2006",
+      "note": "'Kaziranga adds another feather - declared tiger reserve', Indo-Asian News Service, 10 August 2006",
+      "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
+    },
+    {
+      "q": 9,
+      "answer": "Madhya Pradesh, most tigers",
+      "note": "'Madhya Pradesh (785), Karnataka (563), Uttarakhand (560), Maharashtra (444), and Tamil Nadu (306) have the highest tiger populations'",
+      "source": "https://en.wikipedia.org/wiki/Tigers_in_India"
+    },
+    {
+      "q": 10,
+      "answer": "Nagpur, tiger capital",
+      "note": "'It has been called the Tiger Capital of India ... as many tiger reserves are located in and around the city'",
+      "source": "https://en.wikipedia.org/wiki/Nagpur"
+    },
+    {
+      "q": 11,
+      "answer": "NTCA runs Project Tiger",
+      "note": "the NTCA was formed 'for the management of Project Tiger and the various tiger reserves'",
+      "source": "https://en.wikipedia.org/wiki/National_Tiger_Conservation_Authority"
+    },
+    {
+      "q": 12,
+      "answer": "All India Tiger Estimation",
+      "note": "the four-yearly national survey whose 2022 round counted 3,682 tigers",
+      "source": "https://en.wikipedia.org/wiki/Tigers_in_India"
+    },
+    {
+      "q": 13,
+      "answer": "2022, released 2023",
+      "note": "the 2022 estimation was published in 2023 with 3,682 tigers",
+      "source": "https://en.wikipedia.org/wiki/Tigers_in_India"
+    },
+    {
+      "q": 14,
+      "answer": "3,682 tigers",
+      "note": "3,682 in 2022, about 75 per cent of the world total",
+      "source": "https://en.wikipedia.org/wiki/Tigers_in_India"
+    },
+    {
+      "q": 15,
+      "answer": "Sundarbans Tiger Reserve",
+      "note": "the West Bengal reserve inside the world's largest mangrove forest",
+      "source": "https://en.wikipedia.org/wiki/Sundarbans_National_Park"
+    },
+    {
+      "q": 16,
+      "answer": "Chilika, the Odisha lagoon",
+      "note": "Keoladeo 'became the first Ramsar site along with Chilka Lake' on 1 October 1981; Chilika is 'a brackish water lagoon'",
+      "source": "https://en.wikipedia.org/wiki/List_of_Ramsar_sites_in_India"
+    },
+    {
+      "q": 17,
+      "answer": "1981",
+      "note": "Chilika designated 1 October 1981",
+      "source": "https://en.wikipedia.org/wiki/List_of_Ramsar_sites_in_India"
+    },
+    {
+      "q": 18,
+      "answer": "About 103 Ramsar sites",
+      "note": "'There are 103 Ramsar sites covering 1,387,981 hectares ... as of 16 October 2026'",
+      "source": "https://en.wikipedia.org/wiki/List_of_Ramsar_sites_in_India"
+    },
+    {
+      "q": 19,
+      "answer": "Sundarban Wetland, largest site",
+      "note": "4,230 sq km against Chilika's 1,165",
+      "source": "https://en.wikipedia.org/wiki/List_of_Ramsar_sites_in_India"
+    },
+    {
+      "q": 20,
+      "answer": "Deepor Beel, Assam's site",
+      "note": "the only Assam row on the Ramsar list",
+      "source": "https://en.wikipedia.org/wiki/List_of_Ramsar_sites_in_India"
+    },
+    {
+      "q": 21,
+      "answer": "19 August 2002",
+      "note": "'Deepor Beel || Assam || 19 August 2002 || 30'",
+      "source": "https://en.wikipedia.org/wiki/List_of_Ramsar_sites_in_India"
+    },
+    {
+      "q": 22,
+      "answer": "Migratory birds",
+      "note": "'219 species of birds including more than 70 migratory species'; winter count of 19,000 waterbirds in a day",
+      "source": "https://en.wikipedia.org/wiki/Dipor_Bil"
+    },
+    {
+      "q": 23,
+      "answer": "Tamil Nadu, most Ramsar sites",
+      "note": "'Tamil Nadu has the highest number of Ramsar sites in India. It has 20 protected wetlands covering 1008.81 km2'",
+      "source": "https://en.wikipedia.org/wiki/List_of_Ramsar_sites_in_India"
+    },
+    {
+      "q": 24,
+      "answer": "Ramsar Convention, wetlands, 1971",
+      "note": "signed at Ramsar in Iran in 1971 for wetlands of international importance",
+      "source": "https://en.wikipedia.org/wiki/Ramsar_Convention"
+    },
+    {
+      "q": 25,
+      "answer": "Wular, largest freshwater lake",
+      "note": "'The largest freshwater lake in India with extensive marshes'",
+      "source": "https://en.wikipedia.org/wiki/List_of_Ramsar_sites_in_India"
+    },
+    {
+      "q": 26,
+      "answer": "Deepor Beel, the wetland with the birds",
+      "note": "the Ramsar beel south-west of Guwahati with 70+ migratory species",
+      "source": "https://en.wikipedia.org/wiki/Dipor_Bil"
+    },
+    {
+      "q": 27,
+      "answer": "Sone Beel in Karimganj",
+      "note": "no article covers Sone Beel; the district and valley facts place it in Karimganj while the other options are in the Brahmaputra valley",
+      "source": null
+    },
+    {
+      "q": 28,
+      "answer": "Poaching, habitat loss, prey decline",
+      "note": "the pressures the tiger programme was set up against, per Project Tiger and the habitat sections of Tigers in India",
+      "source": "https://en.wikipedia.org/wiki/Tigers_in_India"
+    },
+    {
+      "q": 29,
+      "answer": "Manas Tiger Reserve",
+      "note": "the reserve takes the name of the Manas river that passes through the park",
+      "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+    },
+    {
+      "q": 31,
+      "answer": "Sundarbans, largest mangrove",
+      "note": "'Located within the largest mangrove forest in the world'",
+      "source": "https://en.wikipedia.org/wiki/List_of_Ramsar_sites_in_India"
+    },
+    {
+      "q": 32,
+      "answer": "Wular and Renuka",
+      "note": "Wular in Jammu and Kashmir and Renuka in Himachal Pradesh are the Himalayan sites named",
+      "source": "https://en.wikipedia.org/wiki/List_of_Ramsar_sites_in_India"
+    },
+    {
+      "q": 33,
+      "answer": "Corbett in the Himalayan foothills",
+      "note": "Corbett sits in the terai at the foot of the Himalaya in Uttarakhand",
+      "source": "https://en.wikipedia.org/wiki/Jim_Corbett_National_Park"
+    },
+    {
+      "q": 34,
+      "answer": "Assam, most tigers in the North-East",
+      "note": "181 tigers across Assam's four reserves against 7 in Arunachal Pradesh's three and 0 at Dampa in Mizoram",
+      "source": "https://en.wikipedia.org/wiki/Tiger_reserves_of_India"
+    }
+  ]
+}
