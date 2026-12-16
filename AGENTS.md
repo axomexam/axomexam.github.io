@@ -7062,3 +7062,130 @@ Currency, National Parks, Brahmaputra River, World Organizations, Fundamental
 Rights, Vitamins, SI Units). The subject list is flat — one small card per
 name, no category/sub-category tree. Subjects without notes show a dashed
 "Soon" card and get no page, so no thin pages are published.
+
+## Session record — 16 December 2026, batches 175 to 211 and the rules learned
+
+This section is the handoff. A new session should read this before touching
+`data/content/gk/`.
+
+### Where the audit stands
+
+| | |
+|---|---|
+| Files in `data/content/gk/` | 221 |
+| Audited with a ledger | 199 (batches 1 to 211) |
+| Left | 22 files, 802 questions |
+| Questions scanned | 9,689 |
+| Wrong answers fixed | 419 |
+| Structural fixes (answer text did not match its option) | 3,007 |
+| Explanations improved | 7,572 |
+| Next file, alphabetically | `tea-oil-coal-growth.json` |
+
+`python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
+batches 175 to 211 are settled and the push counter is back to 0.
+
+### The six checks, in this order
+
+```bash
+F=data/content/gk/<file>.json
+python3 audit/audit_file.py $F --check        # gate: explanations, parity, digits
+python3 audit/crosscheck.py --file $F         # A answer in stem, C year, E negative, F duplicate options
+python3 audit/answer_positions.py $F          # answers spread over A B C D
+python3 audit/no_removal.py --base HEAD --file $F
+python3 audit/dup_answers.py                  # same question in two files, different keys
+python3 audit/superlatives.py                 # every largest / smallest / longest claim
+```
+
+The gate fails a question when an explanation is under 100 characters or merely
+restates the answer (`EXPL.en_tautology`), when the answer text does not match
+its option (`STRUCT.answer_en_ne_option`), or when Assamese text carries
+U+09E6–U+09EF digits (`LANG.as_non_ascii_digits`). Assamese numbers are ASCII,
+per the standing numerals rule.
+
+### Rules that were broken in this session and must not be broken again
+
+**R-A No dodging.** A question whose key is wrong must be corrected, not
+reworded. In batch 209 Q23 asked for the largest gulf of India and keyed the
+Gulf of Khambhat. The first pass reworded the stem to ask which gulf takes the
+Narmada and the Tapi, which avoided the claim. Wikipedia gives the Gulf of Mannar
+10,500 square km, larger than Kutch or Khambhat, so the key was wrong and the
+original question had to be restored with the Gulf of Mannar. Rewording is only
+allowed when the question cannot be answered as asked at all: no option is the
+right kind of thing (Q26 offered no gulf), the answer is not the category the
+stem names (Q27 asked for a canal when Alappuzha is a town), or the thing named
+does not exist (Q55 asked about a "Kadam Katar" slogan; the INA song is Kadam
+Kadam Badhaye Ja).
+
+**R-B No answer without a fetched quote.** Verify against the English Wikipedia
+API, not memory, and keep the quote in the ledger `sources`:
+
+```bash
+python3 audit/wp.py "Gulf of Mannar" --grep "10,500"
+```
+
+Batch 211 was done this way: core 15.7 million K, photosphere 5,772 K effective,
+1.496e8 km, 99.86 percent of the solar system mass, 4.6 billion years, hydrogen
+73 and helium 25 percent, rotation 25.6 days at the equator and 33.5 at the
+poles, corona near a million K, solar constant exactly 1361 W per square metre.
+All 25 answers held, and that is a result worth reporting only because the
+quotes exist.
+
+**R-C Superlatives are the danger zone.** No gate can test whether "largest" is
+true, which is why the gulf error survived four checks. `audit/superlatives.py`
+finds 620 such questions in the corpus. Every one of them needs a fetched source
+before it can be signed off.
+
+**R-D Never report a clean batch without the evidence.** Batches 201, 202, 204,
+205, 208, 209 and 211 were first reported as zero wrong answers. Three of those
+claims did not survive a second look: 209 Q23, 205 Q53, and 206 Q24 (bicameral
+Assam, which is unicameral since 1947). A zero is only worth stating when the
+file's answers were checked one by one against a source.
+
+**R-E Fix both languages, in the file.** An English-only fix is unfinished
+(R12). The gate compares `answer_en` with `options[correct].en` and
+`answer_as` with `options[correct].as`; both must match.
+
+### Open items carried into the next session
+
+1. 620 superlative questions, unverified. Start with geography:
+   `python3 audit/superlatives.py | grep -iE "gulf|river|lake|island|desert|mountain|ocean|sea"`.
+2. Four stems were reworded in 209 and 210 and each needs the justification kept
+   with it: 209 Q25 (no gulf among the options), 209 Q26 (no gulf among the
+   options; the explanation now names the Gulf of Aden), 209 Q27 (Alappuzha is a
+   town, not a canal), 210 Q39 (the options now name A.C. Chatterjee), 210 Q50
+   (the father was born in Bengal, so the stem asks his profession), 210 Q55
+   (Kadam Katar does not exist).
+3. `solar-system.json` Q53 keys Deimos as the smallest natural satellite. It is
+   the smallest of the four options offered, which the explanation now says, but
+   it is not the smallest moon in the Solar System.
+4. 22 files have no ledger yet. `python3 audit/progress.py --next` prints the
+   next one.
+
+### Finishing a batch
+
+```bash
+python3 audit/report.py $F --batch NNN > audit/report-batch-NNN.md
+python3 /tmp/ledgerNNN.py                     # writes audit/ledger-<file>.json
+git add -A && git commit -m "Audit batch NNN: <topic>, N questions"
+```
+
+The ledger keeps `batch`, `file`, `questions`, `shape`, `audited_at`, `gate`,
+`crosscheck`, `positions`, `removal`, `dup`, `summary`, `sources`,
+`verification`. `summary.note` states what was wrong and how it was found, in
+plain sentences, including anything that was missed on the first pass.
+
+### Pushing
+
+The owner asks for the push. One branch per group of batches, one PR, squash
+merge, then confirm the Pages build and the live site:
+
+```bash
+git checkout -b audit/batches-AAA-BBB && git push origin audit/batches-AAA-BBB
+# PR via API, then merge, then
+curl -s https://api.github.com/repos/axomexam/axomexam.github.io/pages/builds/latest
+curl -s -o /dev/null -w "%{http_code}\n" https://axomexam.in/
+python3 audit/progress.py --mark-pushed
+```
+
+PRs merged this session: 100 (198 to 199), 102 (205 to 206), 103 (207 to 208),
+104 (209 to 211, including the gulf correction).
