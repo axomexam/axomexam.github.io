@@ -1,0 +1,35 @@
+{
+ "batch": 195,
+ "file": "data/content/gk/salastambha-dynasty.json",
+ "questions": 35,
+ "shape": "category, question_en/as, answer_en/as, options[{en,as}], correct (index), explanation{en,as}",
+ "audited_at": "2026-12-15",
+ "gate": "python3 audit/audit_file.py ... --check -> PASS (31 clean, 4 advisory)",
+ "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+ "positions": "python3 audit/answer_positions.py -> PASS",
+ "removal": "python3 audit/no_removal.py -> PASS (35 questions, 140 options, none removed)",
+ "summary": {
+  "scanned": 35,
+  "wrong_found": 3,
+  "fixed": 35,
+  "already_correct": 0,
+  "removed": 0,
+  "factual_wrong": 3,
+  "structural_fixes": 34,
+  "question_level_fixes": 4,
+  "explanation_rewrites": 35,
+  "total_corrections": 73,
+  "language_fixes": 1,
+  "rebalanced": 0,
+  "note": "Three wrong answers. Q3 called Salastambha an adopted son of Bhaskaravarman, but he was a Mech chief who overthrew Avantivarman, the last Varman king, and the question now asks that. Q24 said about 15 rulers where the records give twenty one. Q15 paired Vanamalavarman with Gopala, who ruled a lifetime earlier, so the question now asks about Pala pressure on Kamarupa instead. Q0 printed its answer in the stem and was reworded. Thirty four answers did not match their option text, and all 35 explanations were tautologies or under the floor. A stray explanation_as key on Q15 was removed so the nested explanation is the only one."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Mlechchha_dynasty - c. 650-900, capital Harruppesvar at Tezpur, twenty one rulers, Salastambha a Mech chief, king list with Harjjaravarman 815-832, Vanamalavarmadeva 832-855, Tyagasimha 890-900",
+  "https://en.wikipedia.org/wiki/Kamarupa - Varman, Mlechchha and Pala sequence, Naraka lineage claims"
+ ],
+ "verification": {
+  "method": "The Mlechchha article was read in full for the origin of Salastambha, the capital, the number of rulers and the king list with dates, and the Kamarupa article for the dynastic sequence.",
+  "unverified": 0,
+  "detail": "audit/report-batch-195.md"
+ }
+}
