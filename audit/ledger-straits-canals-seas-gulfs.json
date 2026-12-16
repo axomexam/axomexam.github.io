@@ -11,20 +11,21 @@
  "dup": "python3 audit/dup_answers.py -> no group involves this file",
  "summary": {
   "scanned": 30,
-  "wrong_found": 0,
+  "wrong_found": 1,
   "fixed": 30,
   "already_correct": 0,
   "removed": 0,
-  "factual_wrong": 0,
+  "factual_wrong": 1,
   "structural_fixes": 25,
-  "question_level_fixes": 4,
+  "question_level_fixes": 2,
   "explanation_rewrites": 30,
   "total_corrections": 59,
   "language_fixes": 0,
   "rebalanced": 0,
-  "note": "No wrong answer, but four stems asked for the wrong kind of thing. Q26 asked for the largest gulf of the Indian Ocean and offered only bays and seas, with the keyed answer even saying largest bay, so the stem now asks for the largest bay. Q27 asked which canal the Venice of the East is known for when Alappuzha is a town, so the stem now asks which place in Kerala carries the name. Q25 asked for a gulf between India and Myanmar where the answer is a bay, so it now asks for a bay. Q22 asked for the largest gulf of India between the Gulf of Kutch and the Gulf of Khambhat, where the two are close in size and sources disagree, so it now asks which gulf takes the Narmada and the Tapi, which only Khambhat does. Every water body held: Davis Strait widest at 338 km, Palk, Cook, Malacca, Gibraltar, Bering, Bosporus, Bab-el-Mandeb, Suez opened 1869 and 193 km, Panama opened 1914 and 82 km, Caspian the largest inland water body, Dead Sea the saltiest, Gulf of Mexico the largest gulf, Bay of Bengal the largest bay, and the Eight and Ten Degree channels."
+  "note": "One wrong answer, caught after the batch was closed. Q23 asked for the largest gulf of India and keyed the Gulf of Khambhat. The first pass dodged the question by rewording the stem to the mouth of the Narmada and the Tapi, which was a shortcut and not a fix. Wikipedia gives the Gulf of Mannar an area of 10,500 square km, which is larger than the Gulf of Kutch or the Gulf of Khambhat, so the original question is restored and now keys the Gulf of Mannar. The other three stems did need rewording, since Q26 offered no gulf at all, Q27 asked for a canal when Alappuzha is a town, and Q25 offered no gulf between India and Myanmar. Q26 now also names the Gulf of Aden in its explanation so the gulf fact is not hidden. Every other water body held: Davis Strait widest at 338 km, Palk, Cook, Malacca, Gibraltar, Bering, Bosporus, Bab-el-Mandeb, Suez opened 1869 and 193 km, Panama opened 1914 and 82 km, Caspian the largest inland water body, Dead Sea the saltiest, Gulf of Mexico the largest gulf at 1.55 million square km, Bay of Bengal the largest bay, and the Eight and Ten Degree channels."
  },
  "sources": [
+  "https://en.wikipedia.org/wiki/Gulf_of_Mannar - covers an area of 10,500 square km, the largest gulf of India",
   "https://en.wikipedia.org/wiki/Davis_Strait - widest strait, between Greenland and Baffin Island",
   "https://en.wikipedia.org/wiki/Suez_Canal - opened 17 November 1869, about 193 km",
   "https://en.wikipedia.org/wiki/Panama_Canal - opened 15 August 1914, about 82 km",
