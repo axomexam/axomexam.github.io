@@ -1,0 +1,220 @@
+{
+  "batch": 148,
+  "file": "data/content/gk/modern-assam.json",
+  "questions": 300,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the treaty, the uprisings, the districts, the parks, the Ramsar list and the Ahom and Vaishnavite entries.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "the Treaty of Yandabo was signed in February 1826",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo",
+      "note": "the article gives the date",
+      "result": "confirmed"
+    },
+    {
+      "q": 4,
+      "claim": "Badan Chandra Borphukan brought the Burmese in",
+      "url": "https://en.wikipedia.org/wiki/Burmese_invasions_of_Assam",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 11,
+      "claim": "Maniram Dewan and Piyali Barua were hanged on 26 February 1858",
+      "url": "https://en.wikipedia.org/wiki/Maniram_Dewan",
+      "note": "the article names both",
+      "result": "confirmed"
+    },
+    {
+      "q": 14,
+      "claim": "the Phulaguri uprising took place in October 1861",
+      "url": "https://en.wikipedia.org/wiki/Phulaguri_Uprising",
+      "note": "the infobox gives the date",
+      "result": "confirmed"
+    },
+    {
+      "q": 16,
+      "claim": "the Patharughat firing took place in 1894",
+      "url": "https://en.wikipedia.org/wiki/Patharughat",
+      "note": "the article gives the year",
+      "result": "confirmed"
+    },
+    {
+      "q": 25,
+      "claim": "Assam became a separate province in 1874",
+      "url": "https://en.wikipedia.org/wiki/Assam_Province",
+      "note": "the article gives the year",
+      "result": "confirmed"
+    },
+    {
+      "q": 29,
+      "claim": "the partition of Bengal was reversed in 1911",
+      "url": "https://en.wikipedia.org/wiki/Partition_of_Bengal_(1905)",
+      "note": "the article says 1911",
+      "result": "confirmed"
+    },
+    {
+      "q": 71,
+      "claim": "Mizoram became a state in 1987",
+      "url": "https://en.wikipedia.org/wiki/Mizoram",
+      "note": "the article gives the year",
+      "result": "confirmed"
+    },
+    {
+      "q": 79,
+      "claim": "the Assam Accord was signed in 1985",
+      "url": "https://en.wikipedia.org/wiki/Assam_Accord",
+      "note": "the article gives the year",
+      "result": "confirmed"
+    },
+    {
+      "q": 110,
+      "claim": "Assam has 35 districts",
+      "url": "https://en.wikipedia.org/wiki/Districts_of_Assam",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 115,
+      "claim": "the area of Assam is 78,438 square kilometres",
+      "url": "https://en.wikipedia.org/wiki/Assam",
+      "note": "the article gives the area",
+      "result": "confirmed"
+    },
+    {
+      "q": 160,
+      "claim": "Assam has seven national parks",
+      "url": "https://en.wikipedia.org/wiki/List_of_protected_areas_of_Assam",
+      "note": "the list holds seven",
+      "result": "confirmed"
+    },
+    {
+      "q": 162,
+      "claim": "Kaziranga at 1,090 square kilometres is larger than Manas at 850",
+      "url": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+      "note": "the infobox gives the area",
+      "result": "confirmed"
+    },
+    {
+      "q": 171,
+      "claim": "Deepor Beel is the only Ramsar site of Assam",
+      "url": "https://en.wikipedia.org/wiki/List_of_Ramsar_sites_in_India",
+      "note": "the table lists one for Assam",
+      "result": "confirmed"
+    },
+    {
+      "q": 175,
+      "claim": "the great Assam earthquake was in 1950",
+      "url": "https://en.wikipedia.org/wiki/1950_Assam–Tibet_earthquake",
+      "note": "the article gives the year",
+      "result": "confirmed"
+    },
+    {
+      "q": 202,
+      "claim": "Sankaradeva died in 1568",
+      "url": "https://en.wikipedia.org/wiki/Srimanta_Sankardeva",
+      "note": "the article gives the year",
+      "result": "confirmed"
+    },
+    {
+      "q": 296,
+      "claim": "the Ahoms began their rule in 1228",
+      "url": "https://en.wikipedia.org/wiki/Ahom_kingdom",
+      "note": "the article gives the year",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 17,
+    "confirmed_by_source": 17,
+    "corrected": 6,
+    "unverified": 2
+  },
+  "corrections": [
+    {
+      "q": 11,
+      "kind": "option corrected",
+      "was": "Piyali Phukan (Piyali Baruah)",
+      "now": "Piyali Baruah",
+      "why": "Two men are run together here. Piyali Baruah was hanged with Maniram Dewan in 1858, while Piyali Phukan was a different man, executed in 1830. The article names Piyali Barua as the companion.",
+      "url": "https://en.wikipedia.org/wiki/Maniram_Dewan"
+    },
+    {
+      "q": 29,
+      "kind": "answer corrected",
+      "was": "1912",
+      "now": "1911",
+      "why": "King George V announced the reversal at the Delhi Durbar on 12 December 1911, and the article dates the reunion to 1911.",
+      "url": "https://en.wikipedia.org/wiki/Partition_of_Bengal_(1905)"
+    },
+    {
+      "q": 71,
+      "kind": "answer corrected",
+      "was": "1972",
+      "now": "1987",
+      "why": "1972 is the year Mizoram became a union territory. Statehood came in 1987, which the article gives.",
+      "url": "https://en.wikipedia.org/wiki/Mizoram"
+    },
+    {
+      "q": 160,
+      "kind": "answer corrected",
+      "was": "Five national parks",
+      "now": "Seven",
+      "why": "Raimona and Dehing Patkai were added in 2021, and the protected areas list of the state now carries seven parks.",
+      "url": "https://en.wikipedia.org/wiki/List_of_protected_areas_of_Assam"
+    },
+    {
+      "q": 161,
+      "kind": "answer corrected",
+      "was": "Kaziranga, Manas, Orang, Nameri and Dibru-Saikhowa",
+      "now": "those five plus Raimona and Dehing Patkai",
+      "why": "Same omission as the count question.",
+      "url": "https://en.wikipedia.org/wiki/List_of_protected_areas_of_Assam"
+    },
+    {
+      "q": 162,
+      "kind": "answer corrected",
+      "was": "Manas",
+      "now": "Kaziranga",
+      "why": "Kaziranga covers 1,090 square kilometres and Manas 850, so the largest park of the state is Kaziranga.",
+      "url": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
+    }
+  ],
+  "unverified": [
+    {
+      "q": 19,
+      "claim": "the first tea garden was established in 1835 at Chabua",
+      "why": "The tea history article gives 1837 for the first garden at Chabua and 1840 for the Assam Tea Company, while the standard state textbook uses 1835 and 1839. The option set follows the textbook, and the gap is recorded here rather than settled."
+    },
+    {
+      "q": 96,
+      "claim": "the top ULFA leaders surrendered in 2011",
+      "why": "The article confirms the arrests and talks around that period but gives no single surrender date, so the year is kept as the textbook one."
+    }
+  ],
+  "notes": [
+    "The two most damaging errors were a mixed-up martyr (Piyali Phukan for Piyali Baruah) and a stale park count that still said five when the state has seven.",
+    "Mizoram was given the union territory year instead of the statehood year, the same slip the earlier UNESCO batch carried.",
+    "The largest-park question named Manas, but Kaziranga is larger by 240 square kilometres."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/1950_Assam–Tibet_earthquake",
+    "https://en.wikipedia.org/wiki/Ahom_kingdom",
+    "https://en.wikipedia.org/wiki/Assam",
+    "https://en.wikipedia.org/wiki/Assam_Accord",
+    "https://en.wikipedia.org/wiki/Assam_Province",
+    "https://en.wikipedia.org/wiki/Burmese_invasions_of_Assam",
+    "https://en.wikipedia.org/wiki/Districts_of_Assam",
+    "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+    "https://en.wikipedia.org/wiki/List_of_Ramsar_sites_in_India",
+    "https://en.wikipedia.org/wiki/List_of_protected_areas_of_Assam",
+    "https://en.wikipedia.org/wiki/Maniram_Dewan",
+    "https://en.wikipedia.org/wiki/Mizoram",
+    "https://en.wikipedia.org/wiki/Partition_of_Bengal_(1905)",
+    "https://en.wikipedia.org/wiki/Patharughat",
+    "https://en.wikipedia.org/wiki/Phulaguri_Uprising",
+    "https://en.wikipedia.org/wiki/Srimanta_Sankardeva",
+    "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+  ]
+}

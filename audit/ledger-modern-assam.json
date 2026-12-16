@@ -1,0 +1,50 @@
+{
+  "batch": 148,
+  "file": "data/content/gk/modern-assam.json",
+  "questions": 300,
+  "shape": "id, q{en,as}, a{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (300/300 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 300,
+    "wrong_found": 6,
+    "fixed": 300,
+    "already_correct": 294,
+    "removed": 0,
+    "factual_wrong": 6,
+    "structural_fixes": 0,
+    "question_level_fixes": 1,
+    "explanation_rewrites": 151,
+    "total_corrections": 158,
+    "language_fixes": 9,
+    "rebalanced": 0,
+    "note": "Six wrong answers: Piyali Phukan was named for Piyali Baruah, the Bengal partition reversal was dated 1912, Mizoram was given 1972 for statehood, and the park count, park list and largest-park answer were all one revision behind the state."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/1950_Assam–Tibet_earthquake",
+    "https://en.wikipedia.org/wiki/Ahom_kingdom",
+    "https://en.wikipedia.org/wiki/Assam",
+    "https://en.wikipedia.org/wiki/Assam_Accord",
+    "https://en.wikipedia.org/wiki/Assam_Province",
+    "https://en.wikipedia.org/wiki/Burmese_invasions_of_Assam",
+    "https://en.wikipedia.org/wiki/Districts_of_Assam",
+    "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+    "https://en.wikipedia.org/wiki/List_of_Ramsar_sites_in_India",
+    "https://en.wikipedia.org/wiki/List_of_protected_areas_of_Assam",
+    "https://en.wikipedia.org/wiki/Maniram_Dewan",
+    "https://en.wikipedia.org/wiki/Mizoram",
+    "https://en.wikipedia.org/wiki/Partition_of_Bengal_(1905)",
+    "https://en.wikipedia.org/wiki/Patharughat",
+    "https://en.wikipedia.org/wiki/Phulaguri_Uprising",
+    "https://en.wikipedia.org/wiki/Srimanta_Sankardeva",
+    "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+  ],
+  "verification": {
+    "file": "audit/verified-modern-assam.json",
+    "high_risk": 17,
+    "confirmed_by_source": 17,
+    "corrected": 6,
+    "unverified": 2
+  }
+}
