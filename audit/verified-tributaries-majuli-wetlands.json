@@ -1,0 +1,193 @@
+{
+  "batch": 221,
+  "file": "data/content/gk/tributaries-majuli-wetlands.json",
+  "questions": 26,
+  "verified_on": "2026-12-16",
+  "method": "River facts were taken from the river's own article. Wetland and island superlatives were checked against every candidate article before the key was touched, which is how the Son Beel and Umananda corrections were found.",
+  "counts": {
+    "high_risk_answers": 11,
+    "confirmed_by_source": 16,
+    "definitional_or_general": 0,
+    "no_source_found": 1,
+    "corrected": 11,
+    "contested": 2,
+    "note": "One answer had no source at all: the claim of about 100 Brahmaputra tributaries with 40 major. The question now tests the article's own north-bank list."
+  },
+  "corrected": [
+    {
+      "q": 1,
+      "was": "About 442 km, originating in Tibet",
+      "now": "About 518 km, originating in Tibet",
+      "why": "The Subansiri is 'approximately 518 km long, with a drainage basin 32,640 km2'",
+      "source": "https://en.wikipedia.org/wiki/Subansiri_River"
+    },
+    {
+      "q": 2,
+      "was": "The Manas river as the boundary between Assam and Meghalaya",
+      "now": "Bhutan as the country the Manas enters Assam from",
+      "why": "The Manas is 'known in Bhutan as the Drangme Chhu ... between southern Bhutan, India, and China'. No article makes it the Meghalaya boundary.",
+      "source": "https://en.wikipedia.org/wiki/Manas_River"
+    },
+    {
+      "q": 5,
+      "was": "The Dhansiri (south) through Golaghat and Dima Hasao",
+      "now": "Laisang Peak in Nagaland as its source",
+      "why": "'source1_location = Laisang Peak (Nagaland)'; the river runs through Golaghat and Dimapur, and as the boundary between Karbi Anglong and Nagaland. Dima Hasao is not on its course.",
+      "source": "https://en.wikipedia.org/wiki/Dhansiri_River"
+    },
+    {
+      "q": 7,
+      "was": "The Kushiyara, Jiri, Sonai and Chiri as Barak tributaries",
+      "now": "The Jiri, the Sonai and the Chiri",
+      "why": "'The Katakhal(Dhaleshwari), Jiri, Chiri, Modhura, Longai, Sonai, Rukni and Singla are the main tributaries of the valley'. The Kushiyara is one of the two channels the Barak splits into in Bangladesh.",
+      "source": "https://en.wikipedia.org/wiki/Barak_River"
+    },
+    {
+      "q": 13,
+      "was": "Deepor Beel as the largest wetland of Assam",
+      "now": "The Son Beel as the largest lake of southern Assam",
+      "why": "Deepor Beel is only 'one of the largest beels in the Brahmaputra valley', while the Son Beel article carries a report headlined 'Assam's largest wetland Sonbeel'.",
+      "source": "https://en.wikipedia.org/wiki/Son_Beel"
+    },
+    {
+      "q": 17,
+      "was": "Chandubi beel as the beel of the Sualkuchi silk village",
+      "now": "Kamrup district as the district of Chandubi lake",
+      "why": "No article ties Chandubi to Sualkuchi. The Chandubi article places the lake in Kamrup district.",
+      "source": "https://en.wikipedia.org/wiki/Chandubi_Lake"
+    },
+    {
+      "q": 19,
+      "was": "The Dhansiri as the river along Kaziranga's boundary",
+      "now": "The Brahmaputra as the northern and eastern boundary",
+      "why": "'The park area is circumscribed by the Brahmaputra River, which forms the northern and eastern boundaries, and the Mora Diphlu, which forms the southern boundary'. The Mora Dhansiri only flows inside the park.",
+      "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
+    },
+    {
+      "q": 20,
+      "was": "About 100 tributaries, of which over 40 are major",
+      "now": "Which river joins the Brahmaputra from the north bank (the Subansiri)",
+      "why": "No article gives a tributary count. The Brahmaputra infobox lists the right-bank tributaries as Kameng, Jia Bhoroli, Manas, Beki, Raidak, Jaldhaka, Teesta and Subansiri.",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River"
+    },
+    {
+      "q": 22,
+      "was": "The Brahmaputra system 'and beels like the Bordoibam-Bilmukh bird sanctuary area'",
+      "now": "The Brahmaputra, where 584 dolphins live in the mainstream",
+      "why": "'About 584 live in the Brahmaputra mainstream and 51 in its tributaries'; the dolphin lives along the Ganges-Brahmaputra-Meghna system and is called xihu in Assamese.",
+      "source": "https://en.wikipedia.org/wiki/Ganges_river_dolphin"
+    },
+    {
+      "q": 23,
+      "was": "The Kushiyara as the longest tributary of the Barak",
+      "now": "The Surma and the Kushiyara as the two rivers the Barak splits into",
+      "why": "'It flows into Bangladesh where it bifurcates into the Surma River and the Kushiyara River which converge again to become the Meghna River'",
+      "source": "https://en.wikipedia.org/wiki/Barak_River"
+    },
+    {
+      "q": 25,
+      "was": "Umananda as the second largest river island in the world, with a hedging answer",
+      "now": "Umananda as the smallest inhabited riverine island in the world",
+      "why": "The temple article calls Umananda island 'the smallest inhabited riverine island in the world'. No article supports a 'second largest river island' claim.",
+      "source": "https://en.wikipedia.org/wiki/Umananda_Temple"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "The Subansiri river",
+      "note": "'the largest tributary of the Brahmaputra contributing 7.92% of the Brahmaputra's total flow'",
+      "source": "https://en.wikipedia.org/wiki/Subansiri_River"
+    },
+    {
+      "q": 3,
+      "answer": "The Manas river",
+      "note": "Manas National Park lies in the Manas valley",
+      "source": "https://en.wikipedia.org/wiki/Manas_River"
+    },
+    {
+      "q": 4,
+      "answer": "The Kolong river",
+      "note": "diverts at Jakhalabandha in Nagaon and flows through Nagaon, Morigaon and Kamrup",
+      "source": "https://en.wikipedia.org/wiki/Kolong_River"
+    },
+    {
+      "q": 6,
+      "answer": "The Bharalu river",
+      "note": "tributary of the Brahmaputra in Guwahati, mouth at Bharalumukh",
+      "source": "https://en.wikipedia.org/wiki/Bharalu_River"
+    },
+    {
+      "q": 8,
+      "answer": "Majuli",
+      "note": "'the world's largest inland river island' per Guinness",
+      "source": "https://en.wikipedia.org/wiki/Majuli"
+    },
+    {
+      "q": 9,
+      "answer": "Majuli district, carved out of Jorhat in 2016",
+      "note": "'carved out of the Northern parts of Jorhat' on 8 September 2016",
+      "source": "https://en.wikipedia.org/wiki/Majuli_district"
+    },
+    {
+      "q": 10,
+      "answer": "Brahmaputra in the south, Subansiri in the north",
+      "note": "the Guinness sentence gives the Subansiri to the north and the Brahmaputra to the south",
+      "source": "https://en.wikipedia.org/wiki/Majuli"
+    },
+    {
+      "q": 11,
+      "answer": "Erosion by the Brahmaputra",
+      "note": "'severe erosion' over the 19th and 20th centuries, area down to about 880 km2 by 2024",
+      "source": "https://en.wikipedia.org/wiki/Majuli"
+    },
+    {
+      "q": 12,
+      "answer": "Majuli, with its satras",
+      "note": "Sankardev established satras, turning Majuli into a hub of Vaishnavism",
+      "source": "https://en.wikipedia.org/wiki/Majuli"
+    },
+    {
+      "q": 14,
+      "answer": "A lake-like wetland of still water",
+      "note": "'a lake-like wetland with static water'",
+      "source": "https://en.wikipedia.org/wiki/Beel"
+    },
+    {
+      "q": 15,
+      "answer": "Deepor Beel",
+      "note": "Ramsar site number 1207",
+      "source": "https://en.wikipedia.org/wiki/Dipor_Bil"
+    },
+    {
+      "q": 16,
+      "answer": "Deepor Beel",
+      "note": "219 bird species including more than 70 migratory ones; largest winter congregations",
+      "source": "https://en.wikipedia.org/wiki/Dipor_Bil"
+    },
+    {
+      "q": 18,
+      "answer": "Chandubi beel, 1897 earthquake",
+      "note": "'formed on 12 June 1897 in the evening by an earthquake that hit Assam'",
+      "source": "https://en.wikipedia.org/wiki/Chandubi_Lake"
+    },
+    {
+      "q": 21,
+      "answer": "The Dhansiri river",
+      "note": "'flowing as the boundary between Karbi Anglong and Nagaland'",
+      "source": "https://en.wikipedia.org/wiki/Dhansiri_River"
+    },
+    {
+      "q": 24,
+      "answer": "Flood water trapped in low land",
+      "note": "'beels are formed by inundation of low-lying lands during flooding, where some water gets trapped'",
+      "source": "https://en.wikipedia.org/wiki/Beel"
+    },
+    {
+      "q": 25,
+      "answer": "Umananda, the Peacock Island",
+      "note": "'the smallest inhabited riverine island in the world'",
+      "source": "https://en.wikipedia.org/wiki/Umananda_Temple"
+    }
+  ]
+}

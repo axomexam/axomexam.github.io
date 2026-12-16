@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 208 (batches 1 to 220) |
-| Left | 13 files, 514 questions |
-| Questions scanned | 9,977 |
-| Wrong answers fixed | 451 |
-| Structural fixes (answer text did not match its option) | 3,040 |
-| Explanations improved | 7,856 |
-| Next file, alphabetically | `tributaries-majuli-wetlands.json` |
+| Audited with a ledger | 209 (batches 1 to 221) |
+| Left | 12 files, 488 questions |
+| Questions scanned | 10,003 |
+| Wrong answers fixed | 461 |
+| Structural fixes (answer text did not match its option) | 3,043 |
+| Explanations improved | 7,882 |
+| Next file, alphabetically | `tripartite-struggle-dynasties.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7087,7 +7087,25 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
-to 220 are committed and waiting, so the counter reads 32 of 100.
+to 221 are committed and waiting, so the counter reads 42 of 100.
+
+### Batch 221, a tributary is not a distributary
+
+The Barak question was wrong twice in one file: the Kushiyara was listed as a
+tributary (it is one of the two channels the Barak splits into in Bangladesh)
+and then called its longest tributary. Read the Barak article's own sentence:
+the Katakhal, Jiri, Chiri, Modhura, Longai, Sonai, Rukni and Singla are the
+tributaries, and the Surma and Kushiyara are what the river becomes downstream.
+
+Superlatives about wetlands need both candidate articles read. "Largest wetland
+of Assam" cannot be settled from the Deepor Beel article, which only says "one
+of the largest beels in the Brahmaputra valley"; the Son Beel article carries a
+report calling Son Beel "Assam's largest wetland". Narrow the question until one
+answer survives, as Q13 now does by asking about southern Assam.
+
+Invented numbers are the third trap here: "about 100 tributaries, 40 of them
+major" appears in no article. Where a count has no source, ask about the
+article's own list instead.
 
 ### Batch 220, festivals and dances belong to one tribe each
 

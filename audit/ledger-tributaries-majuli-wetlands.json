@@ -1,0 +1,56 @@
+{
+  "batch": 221,
+  "file": "data/content/gk/tributaries-majuli-wetlands.json",
+  "questions": 26,
+  "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}; no total_questions key",
+  "audited_at": "2026-12-16",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (26/26 clean, no advisory)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "positions": "python3 audit/answer_positions.py -> PASS (A 6/23%, B 8/31%, C 7/27%, D 5/19%, longest run 2)",
+  "removal": "python3 audit/no_removal.py -> PASS (26 questions, 104 options, none removed)",
+  "dup": "python3 audit/dup_answers.py -> no group involves this file",
+  "superlatives": "Five superlative stems. Q0 held: the Subansiri article says outright that it is 'the largest tributary of the Brahmaputra contributing 7.92% of the Brahmaputra's total flow'. Q8 held: Guinness recognises Majuli as the world's largest inland river island. Q13 failed: Deepor Beel is 'one of the largest beels in the Brahmaputra valley', while a report in the Son Beel article calls Son Beel 'Assam's largest wetland', so the question now asks about southern Assam and the answer is the Son Beel. Q23 failed: the Kushiyara is a distributary of the Barak, not a tributary, so the question now asks what the Barak splits into. Q25 failed: the second largest river island is not identifiable from any article, so it now asks about Umananda, 'the smallest inhabited riverine island in the world'.",
+  "summary": {
+    "scanned": 26,
+    "wrong_found": 11,
+    "fixed": 26,
+    "already_correct": 0,
+    "removed": 0,
+    "factual_wrong": 11,
+    "structural_fixes": 2,
+    "question_level_fixes": 4,
+    "explanation_rewrites": 26,
+    "total_corrections": 13,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Eleven answers were wrong. Q1 gave the Subansiri as 442 km; the article says 'approximately 518 km'. Q2 said the Manas forms the Assam-Meghalaya boundary; it is the Drangme Chhu of Bhutan, a river between Bhutan, India and China, so the question now asks which country it comes from. Q5 put the Dhansiri through Golaghat and Dima Hasao; it rises at Laisang Peak in Nagaland and runs as the Karbi Anglong-Nagaland boundary, so the question now asks for its source. Q7 listed the Kushiyara as a Barak tributary; the Barak's tributaries are the Katakhal, Jiri, Chiri, Modhura, Longai, Sonai, Rukni and Singla, and the Kushiyara is a distributary, so the answer is now the Jiri, Sonai and Chiri. Q13 named Deepor Beel the largest wetland of Assam, but the Son Beel article carries a report calling Son Beel 'Assam's largest wetland'. Q17 tied Chandubi to the Sualkuchi silk village, which no article supports, so it now asks the district (Kamrup). Q19 said the Dhansiri flows along Kaziranga's boundary; the Kaziranga article gives the Brahmaputra as the northern and eastern boundary. Q20 claimed about 100 tributaries with 40 major, a figure no article carries, so it now asks which river joins from the north bank. Q22 asked about a wetland but offered river systems and attached the answer to Bordoibam-Bilmukh; the dolphin figures are 584 in the Brahmaputra mainstream and 51 in its tributaries. Q23 called the Kushiyara the longest Barak tributary, which misreads a distributary. Q25's answer text hedged ('Some sources consider...'), so the question now asks about Umananda's documented record."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Subansiri_River - 'approximately 518 km long, with a drainage basin 32,640 km2'; 'It is the largest tributary of the Brahmaputra contributing 7.92% of the Brahmaputra's total flow'; source Mount Porom; 'Chayul Chu in Tibet'",
+    "https://en.wikipedia.org/wiki/Manas_River - 'known in Bhutan as the Drangme Chhu, is a transboundary river in the Himalayan foothills between southern Bhutan, India, and China'",
+    "https://en.wikipedia.org/wiki/Dhansiri_River - 'source1_location = Laisang Peak (Nagaland)'; 'While flowing as the boundary between Karbi Anglong and Nagaland'; 'a river of Golaghat District of Assam and the Chümoukedima District and Dimapur District of Nagaland'",
+    "https://en.wikipedia.org/wiki/Kolong_River - 'an anabranch of the Brahmaputra River, which diverts out ... in Hatimura region of Jakhalabandha (Nagaon district)'; 'about 250 km long and flows through the districts of Nagaon, Morigaon and Kamrup'",
+    "https://en.wikipedia.org/wiki/Bharalu_River - 'a tributary of the Brahmaputra River'; mouth at Bharalumukh, Guwahati",
+    "https://en.wikipedia.org/wiki/Barak_River - 'The Katakhal(Dhaleshwari), Jiri, Chiri, Modhura, Longai, Sonai, Rukni and Singla are the main tributaries of the valley'; 'It flows into Bangladesh where it bifurcates into the Surma River and the Kushiyara River'",
+    "https://en.wikipedia.org/wiki/Majuli - 'recognized by Guinness World Records as the world's largest inland river island'; 'bordered by the Brahmaputra River to the south and east, the Subansiri River to the west, and an anabranch of the Brahmaputra to the north'; 'As of 2024, continuous erosion had reduced Majuli's area to approximately 880 km2'; Sankardev and the satras",
+    "https://en.wikipedia.org/wiki/Majuli_district - 'On September 8, 2016 ... Majuli was carved out of the Northern parts of Jorhat', taking the district count from 32 to 33",
+    "https://en.wikipedia.org/wiki/Dipor_Bil - Ramsar site number 1207; 'Considered one of the largest beels in the Brahmaputra valley of Lower Assam'; '219 species of birds including more than 70 migratory species'; winter congregations",
+    "https://en.wikipedia.org/wiki/Son_Beel - 'one of the largest lakes in southern Assam'; Sribhumi district; cited report 'Assam's largest wetland Sonbeel to be promoted as tourist destination'",
+    "https://en.wikipedia.org/wiki/Chandubi_Lake - Kamrup district; 'This lake was formed on 12 June 1897 in the evening by an earthquake that hit Assam'; Chandubi festival in the first week of January",
+    "https://en.wikipedia.org/wiki/Kaziranga_National_Park - 'The park area is circumscribed by the Brahmaputra River, which forms the northern and eastern boundaries, and the Mora Diphlu, which forms the southern boundary'",
+    "https://en.wikipedia.org/wiki/Brahmaputra_River - 'tributaries_right = Kameng, Jia Bhoroli, Manas, Beki, Raidak, Jaldhaka, Teesta, Subansiri, ...'",
+    "https://en.wikipedia.org/wiki/Ganges_river_dolphin - 'lives along the Ganges-Brahmaputra-Meghna and Karnaphuli-Sangu river systems'; 'About 584 live in the Brahmaputra mainstream and 51 in its tributaries'; Assamese name Xihu",
+    "https://en.wikipedia.org/wiki/Umananda_Temple - 'a Shiva temple located on the Umananda Island (Peacock Island) in the middle of the river Brahmaputra, Assam'; 'known as the smallest inhabited riverine island in the world'",
+    "https://en.wikipedia.org/wiki/Beel - 'a lake-like wetland with static water'; 'Typically, beels are formed by inundation of low-lying lands during flooding, where some water gets trapped even after flood waters recede'"
+  ],
+  "verification": {
+    "method": "Each river fact came from that river's own article, and the two wetland superlatives were checked against both candidate articles rather than assumed. Where the corpus asserted a count (100 tributaries, 40 major) that no article carries, the question was rebuilt around the article's own tributary list instead of inventing a source.",
+    "unverified": 0,
+    "contested": 2,
+    "detail": "audit/report-batch-221.md",
+    "open_items": [
+      "Largest wetland is genuinely contested in the sources: Deepor Beel is 'one of the largest beels in the Brahmaputra valley', while a report carried by the Son Beel article calls Son Beel 'Assam's largest wetland'. Q13 now asks about southern Assam, where only the Son Beel competes.",
+      "The Majuli article contradicts itself on the Subansiri: 'to the west' in one sentence and 'to its north' in the Guinness sentence. Q10 keeps the north/south framing that the Guinness sentence supports and the explanation notes both."
+    ]
+  }
+}
