@@ -1,0 +1,42 @@
+{
+  "batch": 161,
+  "file": "data/content/gk/national-parks-wls-biosphere-india.json",
+  "questions": 35,
+  "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (35/35 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 1,
+    "fixed": 35,
+    "already_correct": 34,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "question_level_fixes": 4,
+    "explanation_rewrites": 35,
+    "total_corrections": 39,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "One wrong answer: the swamp deer is at Kaziranga, not Dibru-Saikhowa. Three questions rested on claims no source carries, so each now asks a dated fact."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dehing_Patkai_National_Park",
+    "https://en.wikipedia.org/wiki/Hemis_National_Park",
+    "https://en.wikipedia.org/wiki/Indian_Wild_Ass_Sanctuary",
+    "https://en.wikipedia.org/wiki/Jim_Corbett_National_Park",
+    "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+    "https://en.wikipedia.org/wiki/Keibul_Lamjao_National_Park",
+    "https://en.wikipedia.org/wiki/Nagarjunsagar-Srisailam_Tiger_Reserve",
+    "https://en.wikipedia.org/wiki/Nilgiri_Biosphere_Reserve",
+    "https://en.wikipedia.org/wiki/South_Button_Island_National_Park"
+  ],
+  "verification": {
+    "file": "audit/verified-national-parks-wls-biosphere-india.json",
+    "high_risk": 10,
+    "confirmed_by_source": 10,
+    "corrected": 2,
+    "unverified": 2
+  }
+}

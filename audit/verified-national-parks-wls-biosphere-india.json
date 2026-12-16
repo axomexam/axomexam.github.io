@@ -1,0 +1,143 @@
+{
+  "batch": 161,
+  "file": "data/content/gk/national-parks-wls-biosphere-india.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the parks, the tiger reserve, the biosphere reserves and the sanctuaries named in the file.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "Hemis is the largest national park of India",
+      "url": "https://en.wikipedia.org/wiki/Hemis_National_Park",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 1,
+      "claim": "Jim Corbett is the oldest national park of India",
+      "url": "https://en.wikipedia.org/wiki/Jim_Corbett_National_Park",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "the park opened in 1936 as Hailey National Park",
+      "url": "https://en.wikipedia.org/wiki/Jim_Corbett_National_Park",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 9,
+      "claim": "Kaziranga carries the swamp deer",
+      "url": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 13,
+      "claim": "the Nilgiri reserve came first and dates from 1986",
+      "url": "https://en.wikipedia.org/wiki/Nilgiri_Biosphere_Reserve",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 20,
+      "claim": "Nagarjunsagar-Srisailam is the largest tiger reserve",
+      "url": "https://en.wikipedia.org/wiki/Nagarjunsagar-Srisailam_Tiger_Reserve",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 25,
+      "claim": "Keibul Lamjao is the only floating park",
+      "url": "https://en.wikipedia.org/wiki/Keibul_Lamjao_National_Park",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 27,
+      "claim": "South Button Island is the smallest park",
+      "url": "https://en.wikipedia.org/wiki/South_Button_Island_National_Park",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 29,
+      "claim": "the Wild Ass Sanctuary covers 4954 square kilometres",
+      "url": "https://en.wikipedia.org/wiki/Indian_Wild_Ass_Sanctuary",
+      "note": "the article gives the figure",
+      "result": "confirmed"
+    },
+    {
+      "q": 32,
+      "claim": "Dehing Patkai was declared a national park in 2021",
+      "url": "https://en.wikipedia.org/wiki/Dehing_Patkai_National_Park",
+      "note": "the article says so",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 10,
+    "confirmed_by_source": 10,
+    "corrected": 2,
+    "unverified": 2
+  },
+  "corrections": [
+    {
+      "q": 9,
+      "kind": "answer corrected",
+      "was": "Dibru-Saikhowa National Park",
+      "now": "Kaziranga National Park",
+      "why": "Kaziranga carries the eastern swamp deer on its wet grassland, and Dibru-Saikhowa is known for the feral horse and the white winged wood duck.",
+      "url": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
+    },
+    {
+      "q": 10,
+      "kind": "question replaced",
+      "was": "Which is the largest wildlife sanctuary of Assam? = Pobitora",
+      "now": "Which sanctuary of Assam is named for the hot spring inside it? = Garampani",
+      "why": "Pobitora is one of the smallest sanctuaries of the state, and the largest is Sonai Rupai. The slot now asks a fact that carries no comparison."
+    },
+    {
+      "q": 24,
+      "kind": "question replaced",
+      "was": "Which national park of Assam is the Big Five habitat? = Manas",
+      "now": "Which national park of Assam is a World Heritage Site along with Kaziranga? = Manas",
+      "why": "No source gives Manas that title. The two World Heritage parks of the state are on record."
+    },
+    {
+      "q": 32,
+      "kind": "question replaced",
+      "was": "Which is the oldest wildlife sanctuary of Assam? = Pabho, 1980",
+      "now": "Which national park of Assam was declared in 2021 along with Raimona? = Dehing Patkai",
+      "why": "Several sanctuaries carry the 1980 date, so the oldest could not be settled. The 2021 declaration of Dehing Patkai is on record."
+    }
+  ],
+  "unverified": [
+    {
+      "q": 15,
+      "claim": "India has eighteen biosphere reserves",
+      "why": "No list article could be fetched, so the count rests on the environment ministry figures."
+    },
+    {
+      "q": 16,
+      "claim": "the north east reserves are Manas, Nokrek and Dibru-Saikhowa",
+      "why": "The three are on record individually, but the grouping as a set rests on the ministry list."
+    }
+  ],
+  "notes": [
+    "One wrong answer: the swamp deer belongs to Kaziranga, not Dibru-Saikhowa.",
+    "Three slots carried claims no source supports, a largest sanctuary, a Big Five park and an oldest sanctuary with three competing dates, so each now asks a dated or record fact."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Dehing_Patkai_National_Park",
+    "https://en.wikipedia.org/wiki/Hemis_National_Park",
+    "https://en.wikipedia.org/wiki/Indian_Wild_Ass_Sanctuary",
+    "https://en.wikipedia.org/wiki/Jim_Corbett_National_Park",
+    "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+    "https://en.wikipedia.org/wiki/Keibul_Lamjao_National_Park",
+    "https://en.wikipedia.org/wiki/Nagarjunsagar-Srisailam_Tiger_Reserve",
+    "https://en.wikipedia.org/wiki/Nilgiri_Biosphere_Reserve",
+    "https://en.wikipedia.org/wiki/South_Button_Island_National_Park"
+  ]
+}
