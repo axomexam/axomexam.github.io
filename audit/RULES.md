@@ -252,6 +252,17 @@ total question files    1372    119855 questions
 The total matches the repo inventory in section 6, which is the check that the
 registry is reading the whole library and not a corner of it.
 
+### Wrong answers since the last push
+
+The owner's rule: nothing is pushed per batch. One push carries every finished
+batch once 100 wrong answers have piled up since the previous push.
+
+```
+wrong answers since the last push     0 of 100
+batches waiting to be pushed          0
+last push                             8cf09f6d (batch 144)
+```
+
 ### A good explanation
 
 State the reason, then a supporting fact the reader did not have. Roughly 130–200
