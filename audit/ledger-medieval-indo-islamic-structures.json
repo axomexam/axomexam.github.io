@@ -1,0 +1,51 @@
+{
+  "batch": 142,
+  "file": "data/content/gk/medieval-indo-islamic-structures.json",
+  "questions": 30,
+  "shape": "q{en,as}, a{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (30/30 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 30,
+    "wrong_found": 0,
+    "fixed": 30,
+    "already_correct": 30,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "question_level_fixes": 0,
+    "explanation_rewrites": 30,
+    "total_corrections": 30,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "No wrong fact in 30 questions. Every explanation repeated its answer word for word, so all 30 were rewritten to say why the answer is right."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Agra_Fort",
+    "https://en.wikipedia.org/wiki/Alai_Darwaza",
+    "https://en.wikipedia.org/wiki/Bara_Imambara",
+    "https://en.wikipedia.org/wiki/Bibi_Ka_Maqbara",
+    "https://en.wikipedia.org/wiki/Buland_Darwaza",
+    "https://en.wikipedia.org/wiki/Charminar",
+    "https://en.wikipedia.org/wiki/Fatehpur_Sikri",
+    "https://en.wikipedia.org/wiki/Gol_Gumbaz",
+    "https://en.wikipedia.org/wiki/Golconda_Fort",
+    "https://en.wikipedia.org/wiki/Hawa_Mahal",
+    "https://en.wikipedia.org/wiki/Humayun%27s_Tomb",
+    "https://en.wikipedia.org/wiki/Jaisalmer_Fort",
+    "https://en.wikipedia.org/wiki/Jama_Masjid,_Delhi",
+    "https://en.wikipedia.org/wiki/Jantar_Mantar,_Jaipur",
+    "https://en.wikipedia.org/wiki/Kashi_Vishwanath_Temple",
+    "https://en.wikipedia.org/wiki/Qutb_Minar",
+    "https://en.wikipedia.org/wiki/Red_Fort",
+    "https://en.wikipedia.org/wiki/Taj-ul-Masajid",
+    "https://en.wikipedia.org/wiki/Taj_Mahal"
+  ],
+  "verification": {
+    "file": "audit/verified-medieval-indo-islamic-structures.json",
+    "high_risk": 22,
+    "confirmed_by_source": 22,
+    "corrected": 0
+  }
+}
