@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 205 (batches 1 to 217) |
-| Left | 16 files, 601 questions |
-| Questions scanned | 9,890 |
-| Wrong answers fixed | 431 |
-| Structural fixes (answer text did not match its option) | 3,028 |
-| Explanations improved | 7,769 |
-| Next file, alphabetically | `transport-highways-railways-ports-india.json` |
+| Audited with a ledger | 206 (batches 1 to 218) |
+| Left | 15 files, 566 questions |
+| Questions scanned | 9,925 |
+| Wrong answers fixed | 438 |
+| Structural fixes (answer text did not match its option) | 3,034 |
+| Explanations improved | 7,804 |
+| Next file, alphabetically | `transport-nh-railways-waterways-assam.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7087,8 +7087,25 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
-to 217 are committed and waiting, so the counter reads 12 of 100 (batch 217 had
-no wrong answer).
+to 218 are committed and waiting, so the counter reads 19 of 100.
+
+### Batch 218, the figures that moved
+
+Transport and ports is where numbers age fastest. Seven keys in one file were
+wrong for the same reason: the question was written when the figure was
+different. The road network is 67 lakh km and the largest in the world, not 63
+lakh and second; NH 44 is 4,112 km, not 3,745; the railway route length is
+69,181 km, not 68,000; the longest platform is Hubballi's 1,507 m, not
+Gorakhpur's 1,366 m; there are 14 major ports, not 13; the largest port is
+Mundra, not Mumbai/Nhava Sheva; and JNPT has been second since Mundra passed it
+in 2021. Assume every count and every "largest" in a transport file is stale
+until the article says otherwise.
+
+Two more traps worth naming. Q22 offered PAIRS of ports for a singular
+superlative ("the easternmost major port" against "Kolkata and Paradip"), which
+cannot be answered cleanly. Q23 asked for the "newest" major port in a year when
+two were notified (Galathea Bay the 13th, Vadhavan after it), so it now asks
+about Vadhavan's own distinguishing feature instead.
 
 ### Batch 217, the explanation is matched against the option, not the a field
 
