@@ -1,0 +1,162 @@
+{
+  "batch": 153,
+  "file": "data/content/gk/mountbatten-partition-independence.json",
+  "questions": 71,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the viceroys, the June plan, the Independence Act, the Radcliffe Line, Hyderabad and Kashmir, the Lahore and Objectives resolutions, and the Constituent Assembly.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "Mountbatten was the last Viceroy of India",
+      "url": "https://en.wikipedia.org/wiki/Louis_Mountbatten,_1st_Earl_Mountbatten_of_Burma",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "the Mountbatten Plan was announced on 3 June 1947",
+      "url": "https://en.wikipedia.org/wiki/3_June_1947_plan",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 8,
+      "claim": "the Indian Independence Act was passed on 18 July 1947",
+      "url": "https://en.wikipedia.org/wiki/Indian_Independence_Act_1947",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 17,
+      "claim": "Radcliffe chaired the boundary commission",
+      "url": "https://en.wikipedia.org/wiki/Radcliffe_Line",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 25,
+      "claim": "Operation Polo brought Hyderabad in during 1948",
+      "url": "https://en.wikipedia.org/wiki/Operation_Polo",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 26,
+      "claim": "Mir Osman Ali Khan was the Nizam of Hyderabad",
+      "url": "https://en.wikipedia.org/wiki/Mir_Osman_Ali_Khan",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 28,
+      "claim": "Hyderabad was annexed in September 1948, after the Kashmir accession of 26 October 1947",
+      "url": "https://en.wikipedia.org/wiki/Annexation_of_Hyderabad",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 29,
+      "claim": "Maharaja Hari Singh signed the instrument on 26 October 1947",
+      "url": "https://en.wikipedia.org/wiki/Instrument_of_Accession_(Jammu_and_Kashmir)",
+      "note": "the article gives both",
+      "result": "confirmed"
+    },
+    {
+      "q": 38,
+      "claim": "Lord Linlithgow was Viceroy from 1936 to 1943",
+      "url": "https://en.wikipedia.org/wiki/Victor_Hope,_2nd_Marquess_of_Linlithgow",
+      "note": "the article gives both",
+      "result": "confirmed"
+    },
+    {
+      "q": 40,
+      "claim": "the Lahore Resolution was passed on 23 March 1940",
+      "url": "https://en.wikipedia.org/wiki/Lahore_Resolution",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 41,
+      "claim": "A.K. Fazlul Huq moved the Lahore Resolution",
+      "url": "https://en.wikipedia.org/wiki/Lahore_Resolution",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 57,
+      "claim": "the Objective Resolution was passed on 22 January 1947",
+      "url": "https://en.wikipedia.org/wiki/Objectives_Resolution",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 60,
+      "claim": "Rajagopalachari was the last Governor-General of India",
+      "url": "https://en.wikipedia.org/wiki/C._Rajagopalachari",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 64,
+      "claim": "the Constituent Assembly had 389 members",
+      "url": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 69,
+      "claim": "there were 562 princely states",
+      "url": "https://en.wikipedia.org/wiki/Political_integration_of_India",
+      "note": "the article gives the figure",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 15,
+    "confirmed_by_source": 15,
+    "corrected": 1,
+    "unverified": 2
+  },
+  "corrections": [
+    {
+      "q": 28,
+      "kind": "answer corrected",
+      "was": "Jammu and Kashmir, in October 1947",
+      "now": "Hyderabad, annexed in September 1948",
+      "why": "Kashmir signed on 26 October 1947, but Hyderabad held out until the police action of September 1948, so Hyderabad is the last of the princely states to come in.",
+      "url": "https://en.wikipedia.org/wiki/Annexation_of_Hyderabad"
+    }
+  ],
+  "unverified": [
+    {
+      "q": 38,
+      "claim": "Jinnah gave the slogan \"Pakistan or death\" in his Lahore speech of March 1940",
+      "why": "The Lahore Resolution article does not carry the slogan, and the cry is usually tied to the Direct Action Day of 1946 instead. The slot now asks who the Viceroy was in 1940, which the Linlithgow article settles."
+    },
+    {
+      "q": 69,
+      "claim": "the 25th anniversary of independence was called the Silver Jubilee of freedom",
+      "why": "No record of that name could be found. The slot now asks how many princely states there were, which the integration article answers with 562."
+    }
+  ],
+  "notes": [
+    "One wrong answer. Kashmir was not the last state to come in, because Hyderabad was annexed in September 1948, nearly a year later.",
+    "Two questions rested on claims that could not be sourced, so both slots were given questions the articles settle."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/3_June_1947_plan",
+    "https://en.wikipedia.org/wiki/Annexation_of_Hyderabad",
+    "https://en.wikipedia.org/wiki/C._Rajagopalachari",
+    "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+    "https://en.wikipedia.org/wiki/Indian_Independence_Act_1947",
+    "https://en.wikipedia.org/wiki/Instrument_of_Accession_(Jammu_and_Kashmir)",
+    "https://en.wikipedia.org/wiki/Lahore_Resolution",
+    "https://en.wikipedia.org/wiki/Louis_Mountbatten,_1st_Earl_Mountbatten_of_Burma",
+    "https://en.wikipedia.org/wiki/Mir_Osman_Ali_Khan",
+    "https://en.wikipedia.org/wiki/Objectives_Resolution",
+    "https://en.wikipedia.org/wiki/Operation_Polo",
+    "https://en.wikipedia.org/wiki/Political_integration_of_India",
+    "https://en.wikipedia.org/wiki/Radcliffe_Line",
+    "https://en.wikipedia.org/wiki/Victor_Hope,_2nd_Marquess_of_Linlithgow"
+  ]
+}

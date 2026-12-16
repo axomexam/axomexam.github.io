@@ -1,0 +1,47 @@
+{
+  "batch": 153,
+  "file": "data/content/gk/mountbatten-partition-independence.json",
+  "questions": 71,
+  "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (71/71 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 71,
+    "wrong_found": 1,
+    "fixed": 71,
+    "already_correct": 70,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "question_level_fixes": 3,
+    "explanation_rewrites": 71,
+    "total_corrections": 74,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "One wrong answer: Kashmir was not the last princely state to come in, because Hyderabad was annexed in September 1948. Two questions rested on claims that could not be sourced and were replaced."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/3_June_1947_plan",
+    "https://en.wikipedia.org/wiki/Annexation_of_Hyderabad",
+    "https://en.wikipedia.org/wiki/C._Rajagopalachari",
+    "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+    "https://en.wikipedia.org/wiki/Indian_Independence_Act_1947",
+    "https://en.wikipedia.org/wiki/Instrument_of_Accession_(Jammu_and_Kashmir)",
+    "https://en.wikipedia.org/wiki/Lahore_Resolution",
+    "https://en.wikipedia.org/wiki/Louis_Mountbatten,_1st_Earl_Mountbatten_of_Burma",
+    "https://en.wikipedia.org/wiki/Mir_Osman_Ali_Khan",
+    "https://en.wikipedia.org/wiki/Objectives_Resolution",
+    "https://en.wikipedia.org/wiki/Operation_Polo",
+    "https://en.wikipedia.org/wiki/Political_integration_of_India",
+    "https://en.wikipedia.org/wiki/Radcliffe_Line",
+    "https://en.wikipedia.org/wiki/Victor_Hope,_2nd_Marquess_of_Linlithgow"
+  ],
+  "verification": {
+    "file": "audit/verified-mountbatten-partition-independence.json",
+    "high_risk": 15,
+    "confirmed_by_source": 15,
+    "corrected": 1,
+    "unverified": 2
+  }
+}
