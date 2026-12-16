@@ -1,0 +1,56 @@
+{
+  "batch": 229,
+  "file": "data/content/gk/xuanzang-visit.json",
+  "questions": 25,
+  "shape": "question_en/as, answer_en/as, options[{en,as}], correct, explanation{en,as} (answer text must equal the correct option)",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25 clean; 24 failed at the start, 17 of them on STRUCT.answer_en_ne_option because the answer text did not match its option)",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> PASS (A 7/28%, B 6/24%, C 7/28%, D 5/20%, longest run 2)",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed)",
+  "dup": "dup_answers.py -> no group touches this file",
+  "superlatives": "No largest or smallest claim in this file. The numeric claims were the circuit of Kamarupa, the circuit of the capital, the distance from Pundravardhana and the years, and all four were taken from the article rather than from memory.",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 12,
+    "fixed": 25,
+    "already_correct": 13,
+    "removed": 0,
+    "factual_wrong": 9,
+    "structural_fixes": 3,
+    "question_level_fixes": 6,
+    "explanation_rewrites": 25,
+    "total_corrections": 19,
+    "language_fixes": 0,
+    "rebalanced": 3,
+    "note": "Twelve answers were wrong. The circuit question was 1000 li in two places where the source gives 1,700 miles for the country and 30 li for the capital. Bhaskaravarman's caste was given as Kshatriya where Xuanzang says Brahmana. Four description answers had drifted from the text: dark complexion became yellow, abundant crops became regular, rice became coconuts and jackfruits, and honesty dropped out. The assembly question named Bhaskaravarman where the assembly was Harsha's at Kanyakubja, and its 18-day answer had no source at all. Every answer text now equals its option, which is what this file's gate demands."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bhaskaravarman - 'Chinese pilgrim, Xuanzang visited Bhaskaravarman's court around 643 CE, describing the capital's circumference as thirty Li (~9 miles (14.48 km))'",
+    "https://en.wikipedia.org/wiki/Bhaskaravarman - 'He described Bhaskaravarman as descendant of Narayana and a Brahmana by caste who patronized Buddhism, although he was not a Buddhist himself'",
+    "https://en.wikipedia.org/wiki/Bhaskaravarman - 'He noted that the inhabitants were of short stature and described them as having a yellow complexion ... He observed that their speech differed little from that of Central India and characterized them as both violent in disposition and diligent in learning'",
+    "https://en.wikipedia.org/wiki/Bhaskaravarman - 'Buddhism was not widely practiced, noting the presence of hundreds of temples and multiple religious systems with many adherents ... Buddhists were present in the kingdom but practiced their devotion discreetly'",
+    "https://en.wikipedia.org/wiki/Bhaskaravarman - 'Xuanzang notes that Kamarupa was low and moist and that the crops were regular. Coconuts and jackfruits grew abundantly and were appreciated by the people'",
+    "https://en.wikipedia.org/wiki/Bhaskaravarman - 'According to the travel account of Xuanzang, Kamarupa was entered after crossing the Karatoya River'",
+    "https://en.wikipedia.org/wiki/Bhaskaravarman - 'the circumference of Kamarupa was about 1,700 miles (2,735.88 km). As Edward Albert Gait has pointed out, this circumference must have included the whole of the Assam valley, Surma valley, parts of North Bengal, and parts of Mymensingh'",
+    "https://en.wikipedia.org/wiki/Bhaskaravarman - 'Bhaskaravarman was primarily a worshiper of Shiva but showed respect towards Buddhist monks and scholars'; 'allied with Harshavardhana of Thaneswar'",
+    "https://en.wikipedia.org/wiki/Bhaskaravarman - 'The event is recorded by Bana and Xuanzang'; 'Origin myth mentioned by Xuanzang diverges from the account presented in the book She-Kia-Fang-Che, which describes Bhaskaravarman as a Kshatriya of Chinese ancestry'",
+    "https://en.wikipedia.org/wiki/Xuanzang - 'He visited ... the famed Nalanda University in modern-day Bihar, India, where he studied with the monk Silabhadra'",
+    "https://en.wikipedia.org/wiki/Xuanzang - 'Xuanzang was welcomed to Kanyakubja at the request of the Emperor Harshavardhana, who was an ally of Kumar Bhaskaravarman of Kamarupa, to attend a great Buddhist Sangha there'",
+    "https://en.wikipedia.org/wiki/Xuanzang - 'His record of the places visited by him in Bengal - mainly Raktamrittika near Karnasuvarna, Pundranagara and its environs, Samatata, Tamralipti and Harikela - have been very helpful in the recording of the archaeological history of Bengal'",
+    "https://en.wikipedia.org/wiki/Xuanzang - 'He visited Kamarupa (present-day Assam and northeastern India), Samatata, Tamralipti, Kalinga and other regions, which Xuanzang calls as \"domain of east India\"'",
+    "https://en.wikipedia.org/wiki/Kamarupa - 'He travelled from Pun-na-fa-tan-na (Pundravardhana) on the east more than 900 li or 150 miles; crossed a large river and reached Kia-no-leu-po (Kamarupa)'",
+    "https://en.wikipedia.org/wiki/Pragjyotishpura - 'Pragjyotishpura ... is claimed to be an ancient city and capital of the Varman dynasty (350 - 650 A.D)', now within modern Guwahati"
+  ],
+  "verification": {
+    "method": "The Bhaskaravarman article reproduces Xuanzang's account of Kamarupa with page citations to Beal's Si-Yu-Ki, so each descriptive answer was checked against that text. Where the textbook and the text disagreed, the text won and the question was reworded.",
+    "unverified": 0,
+    "contested": 1,
+    "detail": "audit/report-batch-229.md",
+    "open_items": [
+      "Bhaskaravarman's caste: Xuanzang says Brahmana, She-Kia-Fang-Che says Kshatriya of Chinese ancestry. The answer follows Xuanzang and the explanation names the variant.",
+      "The old 1000 li figure for Kamarupa does not appear in any article. If a later source is found for it, the capital and country circuits should be checked again together.",
+      "Q14's route through Bengal rests on the list of Bengal sites in the Xuanzang article, not on a stated itinerary."
+    ]
+  }
+}

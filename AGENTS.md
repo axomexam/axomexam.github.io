@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 216 (batches 1 to 228) |
-| Left | 5 files, 175 questions |
-| Questions scanned | 10,316 |
-| Wrong answers fixed | 517 |
-| Structural fixes (answer text did not match its option) | 3,052 |
-| Explanations improved | 8,195 |
-| Next file, alphabetically | `xuanzang-visit.json` |
+| Audited with a ledger | 217 (batches 1 to 229) |
+| Left | 4 files, 150 questions |
+| Questions scanned | 10,341 |
+| Wrong answers fixed | 529 |
+| Structural fixes (answer text did not match its option) | 3,055 |
+| Explanations improved | 8,220 |
+| Next file, alphabetically | `yandabo-ahom-fall.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7087,7 +7087,25 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
-to 228 are committed and waiting, so the counter reads 98 of 100.
+to 229 are committed and waiting, so the counter reads 98 of 100, at the push threshold.
+
+### Batch 229, read the traveller's own text before trusting the summary
+
+The Bhaskaravarman article carries Xuanzang's account of Kamarupa with page
+citations to Beal's Si-Yu-Ki, and it contradicts the textbook on four points.
+The circuit was 1,700 miles for the country and 30 li for the capital, not 1000
+li for both. The people were of yellow complexion, not dark. The crops were
+regular, and what grew abundantly was coconuts and jackfruits, not rice. And
+Bhaskaravarman was a Brahmana by caste in Xuanzang's account, with Kshatriya
+appearing only in the She-Kia-Fang-Che variant.
+
+Two questions had drifted onto the wrong event. The "grand assembly" in Kamarupa
+does not appear in any article, and the 18 days had no source; the assembly was
+Harsha's at Kanyakubja, held at his request. The next stop after Kamarupa was
+not Pundravardhana either, that is where he came from.
+
+This file's gate also demands that answer text equal the correct option exactly,
+and seventeen questions failed on that alone before any wording was touched.
 
 ### Batch 228, exam attributions drift away from the sources
 
