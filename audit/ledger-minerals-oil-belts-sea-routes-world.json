@@ -1,0 +1,53 @@
+{
+  "batch": 144,
+  "file": "data/content/gk/minerals-oil-belts-sea-routes-world.json",
+  "questions": 30,
+  "shape": "q{en,as}, a{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (30/30 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 30,
+    "wrong_found": 1,
+    "fixed": 30,
+    "already_correct": 29,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "question_level_fixes": 1,
+    "explanation_rewrites": 30,
+    "total_corrections": 31,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "One question asked for the largest port by area and answered King Abdullah Port, a claim no source settles. The stem now asks for the largest seaport of Europe, which the Rotterdam article confirms. The rest of the file was correct."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Diamond",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_bauxite_production",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_coal_production",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_copper_production",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_gold_production",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_iron_ore_production",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_manganese_production",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_natural_gas_production",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_oil_imports",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_oil_production",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_proven_oil_reserves",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_silver_production",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_tin_production",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_uranium_production",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_zinc_production",
+    "https://en.wikipedia.org/wiki/OPEC",
+    "https://en.wikipedia.org/wiki/Port_of_Rotterdam",
+    "https://en.wikipedia.org/wiki/Sea_lane",
+    "https://en.wikipedia.org/wiki/Shanghai_Port",
+    "https://en.wikipedia.org/wiki/Strait_of_Hormuz"
+  ],
+  "verification": {
+    "file": "audit/verified-minerals-oil-belts-sea-routes-world.json",
+    "high_risk": 22,
+    "confirmed_by_source": 22,
+    "corrected": 1,
+    "unverified": 0
+  }
+}

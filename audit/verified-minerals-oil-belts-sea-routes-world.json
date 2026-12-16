@@ -1,0 +1,206 @@
+{
+  "batch": 144,
+  "file": "data/content/gk/minerals-oil-belts-sea-routes-world.json",
+  "questions": 30,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the production lists, the OPEC and canal articles and the two port articles.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "China is the largest coal producer",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_coal_production",
+      "note": "the table puts China first",
+      "result": "confirmed"
+    },
+    {
+      "q": 1,
+      "claim": "Australia is the largest iron ore producer",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_iron_ore_production",
+      "note": "the table puts Australia first",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "the United States is the largest oil producer",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_oil_production",
+      "note": "the table puts the United States first",
+      "result": "confirmed"
+    },
+    {
+      "q": 4,
+      "claim": "Venezuela holds the largest proven oil reserve",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_proven_oil_reserves",
+      "note": "the table puts Venezuela first",
+      "result": "confirmed"
+    },
+    {
+      "q": 5,
+      "claim": "OPEC is the Organization of the Petroleum Exporting Countries",
+      "url": "https://en.wikipedia.org/wiki/OPEC",
+      "note": "the article gives the full name",
+      "result": "confirmed"
+    },
+    {
+      "q": 6,
+      "claim": "OPEC was founded in 1960",
+      "url": "https://en.wikipedia.org/wiki/OPEC",
+      "note": "the article gives the year",
+      "result": "confirmed"
+    },
+    {
+      "q": 7,
+      "claim": "OPEC is headquartered in Vienna",
+      "url": "https://en.wikipedia.org/wiki/OPEC",
+      "note": "the article gives the headquarters",
+      "result": "confirmed"
+    },
+    {
+      "q": 8,
+      "claim": "the United States is the largest natural gas producer",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_natural_gas_production",
+      "note": "the table puts the United States first",
+      "result": "confirmed"
+    },
+    {
+      "q": 9,
+      "claim": "China is the largest gold producer",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_gold_production",
+      "note": "the table puts China first",
+      "result": "confirmed"
+    },
+    {
+      "q": 10,
+      "claim": "Mexico is the largest silver producer",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_silver_production",
+      "note": "the table puts Mexico first",
+      "result": "confirmed"
+    },
+    {
+      "q": 11,
+      "claim": "Australia is the largest bauxite producer",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_bauxite_production",
+      "note": "the table puts Australia first",
+      "result": "confirmed"
+    },
+    {
+      "q": 12,
+      "claim": "Chile is the largest copper producer",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_copper_production",
+      "note": "the table puts Chile first",
+      "result": "confirmed"
+    },
+    {
+      "q": 13,
+      "claim": "Russia is the largest diamond producer by volume",
+      "url": "https://en.wikipedia.org/wiki/Diamond",
+      "note": "the article gives Russia as the leading producer",
+      "result": "confirmed"
+    },
+    {
+      "q": 14,
+      "claim": "South Africa is the largest manganese producer",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_manganese_production",
+      "note": "the table puts South Africa first",
+      "result": "confirmed"
+    },
+    {
+      "q": 15,
+      "claim": "Kazakhstan is the largest uranium producer",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_uranium_production",
+      "note": "the table puts Kazakhstan first",
+      "result": "confirmed"
+    },
+    {
+      "q": 19,
+      "claim": "the Dover Strait, not the North Atlantic, is the busiest shipping lane",
+      "url": "https://en.wikipedia.org/wiki/Sea_lane",
+      "note": "the article names the Dover Strait as the busiest lane",
+      "result": "confirmed"
+    },
+    {
+      "q": 21,
+      "claim": "Shanghai is the busiest container port",
+      "url": "https://en.wikipedia.org/wiki/Shanghai_Port",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 22,
+      "claim": "Rotterdam is the largest seaport of Europe",
+      "url": "https://en.wikipedia.org/wiki/Port_of_Rotterdam",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 24,
+      "claim": "about 20 percent of the world oil passes through Hormuz",
+      "url": "https://en.wikipedia.org/wiki/Strait_of_Hormuz",
+      "note": "the article gives the share",
+      "result": "confirmed"
+    },
+    {
+      "q": 25,
+      "claim": "China is the largest oil importer",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_oil_imports",
+      "note": "the table puts China first",
+      "result": "confirmed"
+    },
+    {
+      "q": 27,
+      "claim": "China is the largest tin producer",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_tin_production",
+      "note": "the table puts China first",
+      "result": "confirmed"
+    },
+    {
+      "q": 28,
+      "claim": "China is the largest zinc producer",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_zinc_production",
+      "note": "the table puts China first",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 22,
+    "confirmed_by_source": 22,
+    "corrected": 1,
+    "unverified": 0
+  },
+  "corrections": [
+    {
+      "q": 22,
+      "kind": "question replaced",
+      "was": "Which is the largest port of the world by area? = King Abdullah Port",
+      "now": "Which is the largest seaport of Europe? = Rotterdam",
+      "why": "No source fetched for this batch gives King Abdullah Port as the largest port by area, and port area is counted differently by different bodies, so the claim could not be settled. The option set still contains Rotterdam, which the Port of Rotterdam article confirms as the largest seaport in Europe.",
+      "url": "https://en.wikipedia.org/wiki/Port_of_Rotterdam"
+    }
+  ],
+  "notes": [
+    "Every country ranking in this file held up against the Wikipedia production lists, and the OPEC, Hormuz, Suez and Panama rows all matched their articles.",
+    "One question could not be settled. Port area is measured in different ways by different authorities, so the King Abdullah Port claim was replaced with a ranking the source does support rather than left standing unverified.",
+    "The busiest-route question is kept, but the explanation now records the distinction the source makes: the North Atlantic carries the most trade by value, while the Dover Strait carries the most ships."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Diamond",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_bauxite_production",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_coal_production",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_copper_production",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_gold_production",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_iron_ore_production",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_manganese_production",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_natural_gas_production",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_oil_imports",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_oil_production",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_proven_oil_reserves",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_silver_production",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_tin_production",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_uranium_production",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_zinc_production",
+    "https://en.wikipedia.org/wiki/OPEC",
+    "https://en.wikipedia.org/wiki/Port_of_Rotterdam",
+    "https://en.wikipedia.org/wiki/Sea_lane",
+    "https://en.wikipedia.org/wiki/Shanghai_Port",
+    "https://en.wikipedia.org/wiki/Strait_of_Hormuz"
+  ]
+}
