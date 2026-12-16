@@ -1,0 +1,39 @@
+{
+ "batch": 181,
+ "file": "data/content/gk/post-mauryan-period.json",
+ "questions": 55,
+ "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+ "audited_at": "2026-12-15",
+ "gate": "python3 audit/audit_file.py ... --check -> PASS (55/55 clean)",
+ "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+ "positions": "python3 audit/answer_positions.py -> PASS",
+ "removal": "python3 audit/no_removal.py -> PASS (55 questions, 220 options, none removed)",
+ "summary": {
+  "scanned": 55,
+  "wrong_found": 2,
+  "fixed": 45,
+  "already_correct": 10,
+  "removed": 0,
+  "factual_wrong": 2,
+  "structural_fixes": 2,
+  "question_level_fixes": 3,
+  "explanation_rewrites": 45,
+  "total_corrections": 50,
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "note": "Two claims could not stand. The Yavanajataka was versified in Sanskrit by Sphujidhvaja in 269-270 AD, and Yavaneshvara is only credited with the Greek original behind it, so the stem now asks about the tradition rather than the composition. Kanishka's option carried the old 78-144 AD dating while the source gives about 127-150 AD, so the dates came out of the option and into the explanation. The Gautamiputra title was garbled as Trisamudraya-pita-vahana and is now Trisamudra-toya-pita-vahana. Forty five explanations were tautologies or under the floor."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Yavanajataka - 'versification composed in 269/270 CE by Sphujidhvaja ... based on an earlier Greek prose original written by Yavaneshvara'",
+  "https://en.wikipedia.org/wiki/Kanishka - reign to about 150 CE, Bactrian adopted around 127 CE",
+  "https://en.wikipedia.org/wiki/Gautamiputra_Satakarni - 'lord of Dakshinapatha', matronymics",
+  "https://en.wikipedia.org/wiki/Pushyamitra_Sunga",
+  "https://en.wikipedia.org/wiki/Indo-Greek_Kingdom",
+  "https://en.wikipedia.org/wiki/Satavahana_dynasty"
+ ],
+ "verification": {
+  "method": "Full wikitext fetched with audit/wp.py for the Yavanajataka, Kanishka and Gautamiputra Satakarni articles; the Sunga, Indo-Greek and Satavahana dates were checked against the figures the file already carried.",
+  "unverified": 0,
+  "detail": "audit/report-batch-181.md"
+ }
+}
