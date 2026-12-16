@@ -1,0 +1,39 @@
+{
+ "batch": 194,
+ "file": "data/content/gk/rivers-indus-ganga-brahmaputra-peninsular.json",
+ "questions": 35,
+ "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+ "audited_at": "2026-12-15",
+ "gate": "python3 audit/audit_file.py ... --check -> PASS (33 clean, 2 advisory)",
+ "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+ "positions": "python3 audit/answer_positions.py -> PASS",
+ "removal": "python3 audit/no_removal.py -> PASS (35 questions, 140 options, none removed)",
+ "summary": {
+  "scanned": 35,
+  "wrong_found": 2,
+  "fixed": 35,
+  "already_correct": 0,
+  "removed": 0,
+  "factual_wrong": 2,
+  "structural_fixes": 0,
+  "question_level_fixes": 2,
+  "explanation_rewrites": 35,
+  "total_corrections": 37,
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "note": "Two answers were not answers. Q8 asked for the largest Ganga tributary by discharge and the option named two rivers as merely major; the Ghaghara carries the most water and now says so. Q19 called the Kaveri the southernmost river of India, which is not true, since the Thamirabarani lies further south, so the stem now asks which of the four given rivers is the southernmost. The rest held: the Ganga at 2,525 km, the Indus at 3,180, the Yamuna as longest tributary, Devprayag, the Tsangpo, Dihang, the Barak to Surma and Meghna, the Godavari at 1,465, Mahabaleshwar, Talakaveri on the Brahmagiri, Jog on the Sharavati, the Subansiri, Damodar and Kosi as the two sorrows, and the Luni."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ganges - 2,525 km, Gangotri, Devprayag, Sundarbans delta",
+  "https://en.wikipedia.org/wiki/Ghaghara - largest tributary of the Ganga by volume",
+  "https://en.wikipedia.org/wiki/Yamuna - 1,376 km, longest tributary",
+  "https://en.wikipedia.org/wiki/Brahmaputra_River - Chemayungdung, Tsangpo, Dihang, Namcha Barwa",
+  "https://en.wikipedia.org/wiki/Godavari_River - 1,465 km, Trimbakeshwar",
+  "https://en.wikipedia.org/wiki/Thamirabarani_River - southernmost river of India"
+ ],
+ "verification": {
+  "method": "Lengths, sources and names were checked against the river articles, and the two weak questions were settled against the Ghaghara and Thamirabarani articles.",
+  "unverified": 0,
+  "detail": "audit/report-batch-194.md"
+ }
+}
