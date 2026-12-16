@@ -1,0 +1,48 @@
+{
+  "batch": 143,
+  "file": "data/content/gk/minerals-iron-coal-petroleum-bauxite-india.json",
+  "questions": 35,
+  "shape": "q{en,as}, a{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (35/35 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 2,
+    "fixed": 35,
+    "already_correct": 33,
+    "removed": 0,
+    "factual_wrong": 2,
+    "structural_fixes": 1,
+    "question_level_fixes": 1,
+    "explanation_rewrites": 35,
+    "total_corrections": 38,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Two wrong answers: coal production was credited to Jharkhand, which leads reserves but ranks third in output, and manganese was credited to Odisha instead of Madhya Pradesh. One stem asked for the largest mica producer while its answer was the largest reserve, so it now asks about reserves."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Anthracite",
+    "https://en.wikipedia.org/wiki/Bailadila",
+    "https://en.wikipedia.org/wiki/Bauxite",
+    "https://en.wikipedia.org/wiki/Coal_India",
+    "https://en.wikipedia.org/wiki/Damanjodi",
+    "https://en.wikipedia.org/wiki/Digboi",
+    "https://en.wikipedia.org/wiki/Hutti",
+    "https://en.wikipedia.org/wiki/Jaduguda",
+    "https://en.wikipedia.org/wiki/Jharia_coalfield",
+    "https://en.wikipedia.org/wiki/Jharkhand",
+    "https://en.wikipedia.org/wiki/Koderma_district",
+    "https://en.wikipedia.org/wiki/Kolar_Gold_Fields",
+    "https://en.wikipedia.org/wiki/Magnetite",
+    "https://en.wikipedia.org/wiki/Mumbai_High_Field",
+    "https://en.wikipedia.org/wiki/Raniganj_Coalfield"
+  ],
+  "verification": {
+    "file": "audit/verified-minerals-iron-coal-petroleum-bauxite-india.json",
+    "high_risk": 16,
+    "confirmed_by_source": 16,
+    "corrected": 2,
+    "unverified": 1
+  }
+}
