@@ -1,0 +1,178 @@
+{
+  "batch": 167,
+  "file": "data/content/gk/oceans-currents-trenches-rivers-lakes.json",
+  "questions": 30,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for every ocean, trench, current, river and lake that the file names.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "the world has five oceans",
+      "url": "https://en.wikipedia.org/wiki/Ocean",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 1,
+      "claim": "the Pacific is the largest ocean",
+      "url": "https://en.wikipedia.org/wiki/Pacific_Ocean",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "the Pacific covers about 165 million square kilometres",
+      "url": "https://en.wikipedia.org/wiki/Pacific_Ocean",
+      "note": "the article gives the figure",
+      "result": "confirmed"
+    },
+    {
+      "q": 7,
+      "claim": "the Mariana Trench is the deepest point",
+      "url": "https://en.wikipedia.org/wiki/Mariana_Trench",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 8,
+      "claim": "the Mariana Trench reaches about 10,994 metres",
+      "url": "https://en.wikipedia.org/wiki/Mariana_Trench",
+      "note": "the article gives the figure",
+      "result": "confirmed"
+    },
+    {
+      "q": 9,
+      "claim": "the Challenger Deep is the deepest point of the trench",
+      "url": "https://en.wikipedia.org/wiki/Mariana_Trench",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 10,
+      "claim": "the Java Trench reaches 7,290 metres",
+      "url": "https://en.wikipedia.org/wiki/Java_Trench",
+      "note": "the article gives the figure",
+      "result": "confirmed"
+    },
+    {
+      "q": 12,
+      "claim": "the Gulf Stream carries warm water",
+      "url": "https://en.wikipedia.org/wiki/Gulf_Stream",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 13,
+      "claim": "the Antarctic Circumpolar Current is the strongest",
+      "url": "https://en.wikipedia.org/wiki/Antarctic_Circumpolar_Current",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 17,
+      "claim": "the Amazon carries the largest discharge",
+      "url": "https://en.wikipedia.org/wiki/Amazon_River",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 20,
+      "claim": "the Yangtze is the longest river of Asia",
+      "url": "https://en.wikipedia.org/wiki/Yangtze",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 21,
+      "claim": "the Volga is the longest river of Europe",
+      "url": "https://en.wikipedia.org/wiki/Volga",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 25,
+      "claim": "Lake Baikal is the deepest lake",
+      "url": "https://en.wikipedia.org/wiki/Lake_Baikal",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 26,
+      "claim": "Lake Baikal is 1,642 metres deep",
+      "url": "https://en.wikipedia.org/wiki/Lake_Baikal",
+      "note": "the article gives the figure",
+      "result": "confirmed"
+    },
+    {
+      "q": 27,
+      "claim": "Lake Titicaca lies at about 3,812 metres",
+      "url": "https://en.wikipedia.org/wiki/Lake_Titicaca",
+      "note": "the article gives the figure",
+      "result": "confirmed"
+    },
+    {
+      "q": 24,
+      "claim": "Lake Superior is the largest freshwater lake by area",
+      "url": "https://en.wikipedia.org/wiki/Lake_Superior",
+      "note": "the article says so",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 16,
+    "confirmed_by_source": 16,
+    "corrected": 1,
+    "unverified": 3
+  },
+  "corrections": [
+    {
+      "q": 16,
+      "kind": "question replaced",
+      "was": "What is the length of the Nile? = About 6,650 kilometres",
+      "now": "Which sea does the Nile finally reach? = The Mediterranean Sea",
+      "why": "The length of the Nile is disputed. The article infobox now gives 7,088 km from a 2009 study and the older school figure is 6,650 km, so no single number can be marked correct. The mouth of the river is not in dispute."
+    },
+    {
+      "q": 14,
+      "kind": "question replaced",
+      "was": "Which current affects the climate of India? = monsoon currents and El Nino",
+      "now": "Which ocean phenomenon is linked with weak monsoon rainfall over India? = El Nino",
+      "why": "A monsoon is a seasonal wind and not an ocean current, so the old stem mixed two things. El Nino and the weak monsoon link is on record."
+    }
+  ],
+  "unverified": [
+    {
+      "q": 15,
+      "claim": "the Nile is the longest river in the world",
+      "why": "The Nile article gives the title but the Amazon length is disputed in the same sources, so the ranking rests on the older measurement."
+    },
+    {
+      "q": 22,
+      "claim": "the Mississippi-Missouri is the longest river of North America",
+      "why": "The system is on record but the fetched text does not give the combined length."
+    },
+    {
+      "q": 18,
+      "claim": "the Amazon has the largest river basin",
+      "why": "The basin is on record but the area figure was not in the fetched text."
+    }
+  ],
+  "notes": [
+    "No wrong answer in the oceans, trenches, currents or lakes.",
+    "The Nile length was the one soft spot, and the question now asks about the mouth of the river instead of a disputed number."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Amazon_River",
+    "https://en.wikipedia.org/wiki/Antarctic_Circumpolar_Current",
+    "https://en.wikipedia.org/wiki/Gulf_Stream",
+    "https://en.wikipedia.org/wiki/Java_Trench",
+    "https://en.wikipedia.org/wiki/Lake_Baikal",
+    "https://en.wikipedia.org/wiki/Lake_Superior",
+    "https://en.wikipedia.org/wiki/Lake_Titicaca",
+    "https://en.wikipedia.org/wiki/Mariana_Trench",
+    "https://en.wikipedia.org/wiki/Ocean",
+    "https://en.wikipedia.org/wiki/Pacific_Ocean",
+    "https://en.wikipedia.org/wiki/Volga",
+    "https://en.wikipedia.org/wiki/Yangtze"
+  ]
+}

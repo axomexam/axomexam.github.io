@@ -244,8 +244,8 @@ missed batch somewhere:
 Measured 2026-12-15:
 
 ```
-audited files            166      7831 questions
-pending files           1206    112024 questions
+audited files            167      7861 questions
+pending files           1205    111994 questions
 total question files    1372    119855 questions
 ```
 
@@ -259,7 +259,7 @@ batch once 100 wrong answers have piled up since the previous push.
 
 ```
 wrong answers since the last push    56 of 100
-batches waiting to be pushed         22   (batches 145 to 166)
+batches waiting to be pushed         23   (batches 145 to 167)
 last push                             8cf09f6d (batch 144)
 ```
 
@@ -661,7 +661,8 @@ Ledger entry shape:
 | 164 | `gk/nebulae-blackholes-supernovae.json` | 25 | 0 | 0 | 2 | 25 | PASS | OK 25/25 | `report-batch-164.md` |
 | 165 | `gk/neo-vaishnavite-movement.json` | 90 | 1 | 24 | 6 | 90 | PASS | OK 90/90 | `report-batch-165.md` |
 | 166 | `gk/non-cooperation-assam.json` | 45 | 0 | 31 | 4 | 45 | PASS | OK 45/45 | `report-batch-166.md` |
-| | **Total** | **7831** | **365** | **1769** | **3094** | **701** | **166/166** | **OK 7320/7330** | |
+| 167 | `gk/oceans-currents-trenches-rivers-lakes.json` | 30 | 0 | 0 | 2 | 30 | PASS | OK 30/30 | `report-batch-167.md` |
+| | **Total** | **7861** | **365** | **1769** | **3096** | **731** | **167/167** | **OK 7350/7360** | |
 
 **Running total: 106 factual errors + 57 structural = 163 counted. 1,302 explanations improved, all in both languages.**
 The first 100 target is met. Batches 1-22 are pushed, and batches 23-30 went in with PR #88.
@@ -781,8 +782,8 @@ tracts`/`hills`, `Taxes`/`tax`, `The military`/`army`, `13`/`thirteen`,
 
 | | Files | Questions |
 |---|---|---|
-| Audited (has a ledger) | **166** | **7,831** |
-| Pending (no ledger) | **1206** | **112,024** |
+| Audited (has a ledger) | **167** | **7,861** |
+| Pending (no ledger) | **1205** | **111,994** |
 | Total | **1372** | **119,855** |
 
 `python3 audit/coverage.py --check` must print `PASS` before a batch is opened

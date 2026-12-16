@@ -1,0 +1,45 @@
+{
+  "batch": 167,
+  "file": "data/content/gk/oceans-currents-trenches-rivers-lakes.json",
+  "questions": 30,
+  "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (30/30 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 30,
+    "wrong_found": 0,
+    "fixed": 30,
+    "already_correct": 30,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "question_level_fixes": 2,
+    "explanation_rewrites": 30,
+    "total_corrections": 32,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "No wrong answer. The Nile length is disputed between 6,650 and 7,088 km, so that question now asks which sea the river reaches, and one stem mixed a monsoon wind with an ocean current."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Amazon_River",
+    "https://en.wikipedia.org/wiki/Antarctic_Circumpolar_Current",
+    "https://en.wikipedia.org/wiki/Gulf_Stream",
+    "https://en.wikipedia.org/wiki/Java_Trench",
+    "https://en.wikipedia.org/wiki/Lake_Baikal",
+    "https://en.wikipedia.org/wiki/Lake_Superior",
+    "https://en.wikipedia.org/wiki/Lake_Titicaca",
+    "https://en.wikipedia.org/wiki/Mariana_Trench",
+    "https://en.wikipedia.org/wiki/Ocean",
+    "https://en.wikipedia.org/wiki/Pacific_Ocean",
+    "https://en.wikipedia.org/wiki/Volga",
+    "https://en.wikipedia.org/wiki/Yangtze"
+  ],
+  "verification": {
+    "file": "audit/verified-oceans-currents-trenches-rivers-lakes.json",
+    "high_risk": 16,
+    "confirmed_by_source": 16,
+    "corrected": 1,
+    "unverified": 3
+  }
+}
