@@ -1,0 +1,88 @@
+{
+  "batch": 220,
+  "file": "data/content/gk/tribes-distribution-assam.json",
+  "questions": 26,
+  "verified_on": "2026-12-16",
+  "method": "Every tribal claim was traced to that tribe's own article. Size claims use the census figures in the infoboxes, festival ownership uses the tribe's article, and the two dance questions were rebuilt after the dance articles named a different tribe than the corpus did.",
+  "counts": {
+    "high_risk_answers": 7,
+    "confirmed_by_source": 19,
+    "definitional_or_general": 0,
+    "no_source_found": 2,
+    "corrected": 7,
+    "contested": 2,
+    "note": "Two answers had no source at all: the 'Moirang dance' of the Deori (Moirang is a town in Manipur) and the 'Wan dance' in Q22's stem (its own options were about Bagurumba). Both questions were rebuilt around documented dances and places."
+  },
+  "corrected": [
+    {
+      "q": 12,
+      "was": "The Dimasa and the Hmar as the main tribes of the North Cachar Hills",
+      "now": "The Kuki and the Hmar as the tribes listed for Dima Hasao",
+      "why": "The Dima Hasao tables list Dimasa, Kuki and Hmar, but the language figures put Zeme at 9% against Hmar's 7%, so 'Dimasa and Hmar' was not the whole picture.",
+      "source": "https://en.wikipedia.org/wiki/Dima_Hasao_district"
+    },
+    {
+      "q": 13,
+      "was": "The Muttock (Matak) community in the Sivasagar area",
+      "now": "The Moamoria (Matak) community of the Mayamara Satra",
+      "why": "'The Moamoria (also known as Mataks) were the adherents of the Mayamara Satra ... who initiated the Moamoria rebellion against the Ahom kingdom in the 18th century'. No district is attached to them.",
+      "source": "https://en.wikipedia.org/wiki/Matak_people"
+    },
+    {
+      "q": 14,
+      "was": "All the tribes of Assam celebrate Bihu, especially the Misings with Ali-Ai-Ligang",
+      "now": "Busu Dima on 27 January, celebrated by the Dimasa",
+      "why": "The hill tribes keep their own festivals, so 'all the tribes' is false. The Dimasa article records that Dima Hasao 'had officially declared 27 January as Busu Dima festival day' in 1994.",
+      "source": "https://en.wikipedia.org/wiki/Dimasa_people"
+    },
+    {
+      "q": 15,
+      "was": "The Deuri tribe as performers of the Moirang dance",
+      "now": "Sadiya as the historical home of the Deori",
+      "why": "Moirang is a town in Manipur with no Assam tribal dance attached; the Deori article says 'They historically lived in the area of Sadiya, Joidaam, Patkai foothills and in the upper plains'.",
+      "source": "https://en.wikipedia.org/wiki/Deori_people"
+    },
+    {
+      "q": 16,
+      "was": "The Bodos and the other plains tribes practise Husori and Bihu",
+      "now": "The Deoris, some Sonowals, Chutias and Morans keep the temple-start Husori tradition",
+      "why": "'This old tradition of starting Husori from the temple is still followed by the Deoris, some Sonowals, Chutias and Morans as well as the people of Sadiya'",
+      "source": "https://en.wikipedia.org/wiki/Bihu#The_Seven_days"
+    },
+    {
+      "q": 17,
+      "was": "The Bodo and the Rabha tribes in Baksa district",
+      "now": "The Rabha as the third largest Scheduled Tribe outside the hill districts",
+      "why": "The Baksa article mentions neither Rabha nor Bodo settlement detail. The Rabha article states: 'Excluding the two autonomous districts of Karbi Anglong and Dima Hasao, Rabhas are the third largest Scheduled Tribe (ST) in Assam'.",
+      "source": "https://en.wikipedia.org/wiki/Rabha_people"
+    },
+    {
+      "q": 19,
+      "was": "The Hmar, the Kuki and the Dimasa as the tribes of the Barak valley",
+      "now": "The Mizo as the tribe closest to the Hmar",
+      "why": "No article ties that trio to the Barak valley as a set. The Hmar article lists the Mizo as the related group: 'Hmar people are a scheduled tribe ethnic group ... related_groups = Mizo people'.",
+      "source": "https://en.wikipedia.org/wiki/Hmar_people"
+    }
+  ],
+  "confirmed": [
+    {"q": 0, "answer": "The Bodo tribe", "note": "the Mising article makes the Misings second 'after the Bodos', so the Bodos are first; 1.41 million Boro speakers in Assam (2011)", "source": "https://en.wikipedia.org/wiki/Boro_people"},
+    {"q": 1, "answer": "The Mising tribe", "note": "'the second largest tribe after the Bodos'", "source": "https://en.wikipedia.org/wiki/Mising_people"},
+    {"q": 2, "answer": "The Bodoland Territorial Region", "note": "Kokrajhar, Chirang, Baksa and Udalguri, seat Kokrajhar", "source": "https://en.wikipedia.org/wiki/Bodoland_Territorial_Region"},
+    {"q": 3, "answer": "The Bodo tribe", "note": "Bwisagu is the Bodo New Year, observed by the Boros", "source": "https://en.wikipedia.org/wiki/Bwisagu"},
+    {"q": 4, "answer": "The Mising tribe", "note": "Ali Aye Ligang and Po:rag are the two chief Mising festivals", "source": "https://en.wikipedia.org/wiki/Mising_people"},
+    {"q": 5, "answer": "The Karbi tribe", "note": "421,156 Karbi against 142,961 Dimasa in the hill districts", "source": "https://en.wikipedia.org/wiki/Karbi_people"},
+    {"q": 6, "answer": "Karbi Anglong district", "note": "the Karbi heartland, the district's largest community", "source": "https://en.wikipedia.org/wiki/Karbi_Anglong_district"},
+    {"q": 7, "answer": "The Rongker festival", "note": "'held annually, typically in April before the jhum season begins'", "source": "https://en.wikipedia.org/wiki/Karbi_people"},
+    {"q": 8, "answer": "Dima Hasao district", "note": "'Dima Hasao' means 'Dimasa Hills'", "source": "https://en.wikipedia.org/wiki/Dima_Hasao_district"},
+    {"q": 9, "answer": "A Kachari group of Upper Assam", "note": "Tibeto-Burman, associated with the Kachari groups, in Dhemaji, Lakhimpur, Tinsukia and Dibrugarh", "source": "https://en.wikipedia.org/wiki/Sonowal_Kachari_people"},
+    {"q": 10, "answer": "The Tiwa (Lalung) tribe", "note": "language spoken in Morigaon and Nagaon districts in the plains", "source": "https://en.wikipedia.org/wiki/Tiwa_people_(Asia)"},
+    {"q": 11, "answer": "The Deori tribe", "note": "historically in Sadiya and the upper plains", "source": "https://en.wikipedia.org/wiki/Deori_people"},
+    {"q": 18, "answer": "Goalpara, Kamrup and lower Assam", "note": "Rabha communities around the Goalpara Baida-Rongsai region", "source": "https://en.wikipedia.org/wiki/Rabha_people"},
+    {"q": 20, "answer": "The Tai-Ahom community", "note": "Me-Dam-Me-Phi, the Ahom ancestor-worship festival", "source": "https://en.wikipedia.org/wiki/Ahom_people"},
+    {"q": 21, "answer": "The Dimasa tribe", "note": "the district is named after them and Dimasa is its most spoken language", "source": "https://en.wikipedia.org/wiki/Dima_Hasao_district"},
+    {"q": 22, "answer": "The Bodo tribe", "note": "Bagurumba is the traditional dance of the Boro people", "source": "https://en.wikipedia.org/wiki/Bagurumba"},
+    {"q": 23, "answer": "The hills are predominantly tribal", "note": "Karbi Anglong tribal share 65 per cent in 1971, 56 per cent in 2011", "source": "https://en.wikipedia.org/wiki/Karbi_Anglong_district"},
+    {"q": 24, "answer": "The Karbi tribe", "note": "Chomangkan, also thi-karhi, the most important Karbi ceremony", "source": "https://en.wikipedia.org/wiki/Karbi_people"},
+    {"q": 25, "answer": "Bwisagu in April", "note": "Bodo New Year on 1st Baisakh", "source": "https://en.wikipedia.org/wiki/Bwisagu"}
+  ]
+}

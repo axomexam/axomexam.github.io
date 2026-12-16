@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 207 (batches 1 to 219) |
-| Left | 14 files, 540 questions |
-| Questions scanned | 9,951 |
-| Wrong answers fixed | 444 |
-| Structural fixes (answer text did not match its option) | 3,038 |
-| Explanations improved | 7,830 |
-| Next file, alphabetically | `tribes-distribution-assam.json` |
+| Audited with a ledger | 208 (batches 1 to 220) |
+| Left | 13 files, 514 questions |
+| Questions scanned | 9,977 |
+| Wrong answers fixed | 451 |
+| Structural fixes (answer text did not match its option) | 3,040 |
+| Explanations improved | 7,856 |
+| Next file, alphabetically | `tributaries-majuli-wetlands.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7087,7 +7087,24 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
-to 219 are committed and waiting, so the counter reads 25 of 100.
+to 220 are committed and waiting, so the counter reads 32 of 100.
+
+### Batch 220, festivals and dances belong to one tribe each
+
+A festival question is only safe when the tribe's own article names the
+festival. This batch had three that did not: "all tribes celebrate Bihu" (false
+for the hill tribes, who keep Rongker, Chomangkan and Busu Dima), "the Deori are
+known for the Moirang dance" (Moirang is a town in Manipur and no Assam tribe is
+attached to it), and a "Wan dance" stem whose own options were about Bagurumba.
+Rebuild these around what the article says: Busu Dima on 27 January for the
+Dimasa, Sadiya as the Deori homeland, the temple-start Husori tradition kept by
+Deoris, some Sonowals, Chutias and Morans.
+
+Tribe size is another trap, because no article ranks the tribes. Only the Mising
+article states a rank ("the second largest tribe after the Bodos"). For the rest,
+compare the census figures in the infoboxes: Boro 1.41 million in Assam, Mising
+587,310, Karbi 421,156, Dimasa 142,961 in the hill districts, and the Rabha
+article's own "third largest Scheduled Tribe outside the two hill districts".
 
 ### Batch 219, old highway numbers are a trap
 

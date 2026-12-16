@@ -1,0 +1,57 @@
+{
+  "batch": 220,
+  "file": "data/content/gk/tribes-distribution-assam.json",
+  "questions": 26,
+  "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}; no total_questions key",
+  "audited_at": "2026-12-16",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (26/26 clean, no advisory)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "positions": "python3 audit/answer_positions.py -> PASS (A 8/31%, B 6/23%, C 6/23%, D 6/23%, longest run 2)",
+  "removal": "python3 audit/no_removal.py -> PASS (26 questions, 104 options, none removed)",
+  "dup": "python3 audit/dup_answers.py -> no group involves this file",
+  "superlatives": "Three: Q0 and Q1 on tribe size, Q5 on the largest hill tribe, plus Q17's third-largest. Q0 and Q1 are settled outright by the Mising article ('the second largest tribe after the Bodos'). Q5 has no article that says 'largest hill tribe', so the key is carried by the census counts: Karbi 421,156 against 142,961 Dimasa in the Assam hill districts. Q17 is stated by the Rabha article.",
+  "summary": {
+    "scanned": 26,
+    "wrong_found": 7,
+    "fixed": 26,
+    "already_correct": 0,
+    "removed": 0,
+    "factual_wrong": 7,
+    "structural_fixes": 2,
+    "question_level_fixes": 7,
+    "explanation_rewrites": 26,
+    "total_corrections": 9,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Seven answers did not survive the sources. Q12 named the Dimasa and the Hmar as the tribes of the North Cachar Hills, but the Dima Hasao tables put Zeme (9%) ahead of Hmar (7%), so the question now asks which listed tribes live in the district and the answer is the Kuki and the Hmar. Q13 placed the Mataks in the Sivasagar area; the Matak people article describes them as the Moamoria, followers of the Mayamara Satra who rebelled against the Ahom kingdom, with no district attached. Q14 said all Assam tribes celebrate Bihu, which is false for the hill tribes, and now asks about Busu Dima, the Dimasa festival observed on 27 January. Q15 credited the Moirang dance to the Deori; Moirang is a town in Manipur and no Assam tribe is attached to it, so the question now asks where the Deori historically lived (Sadiya). Q16 credited Husori to the Bodos and plains tribes generally; the Bihu article says the temple-start tradition is followed by the Deoris, some Sonowals, Chutias and Morans. Q17 put the Bodo and the Rabha in Baksa district, which the Baksa article does not support, so it now asks the Rabha article's own statement that the Rabhas are the third largest Scheduled Tribe outside the hill districts. Q19 attached the Hmar, Kuki and Dimasa to the Barak valley, which no article says; the Hmar article lists the Mizo as their related group instead. Q22 asked about a 'Wan' dance while its options discussed Bagurumba, so the stem now names Bagurumba, which is the Boro folk dance."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mising_people - 'The Misings are a major ethnic group of Assam, and the second largest tribe after the Bodos'; 587,310 in Assam (2001); 'the two chief traditional festivals of the Misings are the Ali Aye Ligang and the Po:rag'",
+    "https://en.wikipedia.org/wiki/Boro_people - 1.41 million in Assam (2011); 'Boro bwisagu dance' image; Bara",
+    "https://en.wikipedia.org/wiki/Karbi_people - 421,156 (2011 census); 'Rongker is held annually, typically in April before the jhum season begins'; 'The Chomangkan, also called thi-karhi, is the most important and elaborate of all Karbi ceremonies'; 'including Hacha Kekan'",
+    "https://en.wikipedia.org/wiki/Dimasa_people - 262,413 (2011), 142,961 in the Assam hill districts; 'Dima Hasao had officially declared 27 January as Busu Dima festival day' in 1994",
+    "https://en.wikipedia.org/wiki/Deori_people - 'They historically lived in the area of Sadiya, Joidaam, Patkai foothills and in the upper plains'; related groups Chutias, Morans, Sonowal Kacharis",
+    "https://en.wikipedia.org/wiki/Sonowal_Kachari_people - 'of Tibeto-Burman origin and are closely associated with the other ethnic groups of Assam, which are commonly referred to as Kachari'; 'predominantly inhabitants of Dhemaji, North Lakhimpur, Tinsukia, and Dibrugarh'; council headquarters at Dibrugarh",
+    "https://en.wikipedia.org/wiki/Tiwa_people_(Asia) - 'also known as Lalung'; language 'spoken in northwestern Karbi Anglong district and further north in parts of Morigaon District / Nagaon District in the plains of Assam'",
+    "https://en.wikipedia.org/wiki/Rabha_people - 'Excluding the two autonomous districts of Karbi Anglong and Dima Hasao, Rabhas are the third largest Scheduled Tribe (ST) in Assam'; Goalpara Baida-Rongsai region",
+    "https://en.wikipedia.org/wiki/Hmar_people - 'a scheduled tribe ethnic group'; related_groups = Mizo people",
+    "https://en.wikipedia.org/wiki/Bwisagu - 'Bodo New Year', observed by the Boros, date '1st Baisakh'",
+    "https://en.wikipedia.org/wiki/Bagurumba - 'Main traditional dance of Bodo people', inventor Boro people, origin Bodoland",
+    "https://en.wikipedia.org/wiki/Bihu#The_Seven_days - 'This old tradition of starting Husori from the temple is still followed by the Deoris, some Sonowals, Chutias and Morans as well as the people of Sadiya'",
+    "https://en.wikipedia.org/wiki/Ahom_people - 'Me-Dam-Me-Phi, the communal ancestor-worship festival, continues to be widely celebrated and is now observed annually on 31 January'",
+    "https://en.wikipedia.org/wiki/Matak_people - 'The Moamoria (also known as Mataks) were the adherents of the Mayamara Satra ... who initiated the Moamoria rebellion against the Ahom kingdom in the 18th century'",
+    "https://en.wikipedia.org/wiki/Bodoland_Territorial_Region - districts Kokrajhar, Chirang, Baksa, Udalguri; seat Kokrajhar",
+    "https://en.wikipedia.org/wiki/Dima_Hasao_district - 'Dima Hasao' means 'Dimasa Hills'; tribe table Dimasa, Kuki, Hmar; language shares Dimasa, Zeme 9%, Hmar 7%, Kuki-Chin 5%",
+    "https://en.wikipedia.org/wiki/Karbi_Anglong_district - 'In 1971 Census, the Tribal population was at 65%, as of 2011, it stand at 56%'"
+  ],
+  "verification": {
+    "method": "Tribe-size claims were checked against the census figures in each tribe's infobox rather than against a ranking article, because only the Mising article states its rank outright. Festival ownership was read from the tribe's own article, and the two dance questions were rebuilt after the dance articles showed the corpus had the wrong tribe.",
+    "unverified": 0,
+    "contested": 2,
+    "detail": "audit/report-batch-220.md",
+    "open_items": [
+      "No article ranks Assam's hill tribes by size, so Q5 rests on the 2011 counts (Karbi 421,156 against Dimasa 142,961 in the hill districts).",
+      "Dima Hasao gives two different Dimasa shares in its tables (35% in the tribe chart, 72% in the language line). Q21 avoids the number and says only that Dimasa is the most widely spoken language of the district, which both figures support."
+    ]
+  }
+}
