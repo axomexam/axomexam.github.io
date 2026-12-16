@@ -244,8 +244,8 @@ missed batch somewhere:
 Measured 2026-12-15:
 
 ```
-audited files            150      7132 questions
-pending files           1222    112723 questions
+audited files            151      7167 questions
+pending files           1221    112688 questions
 total question files    1372    119855 questions
 ```
 
@@ -258,8 +258,8 @@ The owner's rule: nothing is pushed per batch. One push carries every finished
 batch once 100 wrong answers have piled up since the previous push.
 
 ```
-wrong answers since the last push    40 of 100
-batches waiting to be pushed          6   (batches 145 to 150)
+wrong answers since the last push    45 of 100
+batches waiting to be pushed          7   (batches 145 to 151)
 last push                             8cf09f6d (batch 144)
 ```
 
@@ -645,7 +645,8 @@ Ledger entry shape:
 | 148 | `gk/modern-assam.json` | 300 | 6 | 0 | 1 | 300 | PASS | OK 300/300 | `report-batch-148.md` |
 | 149 | `gk/modern-literature-major-writers.json` | 36 | 21 | 0 | 27 | 36 | PASS | OK 36/36 | `report-batch-149.md` |
 | 150 | `gk/moon-phases-eclipses-tides.json` | 25 | 0 | 0 | 0 | 2 | PASS | OK 25/25 | `report-batch-150.md` |
-| | **Total** | **7132** | **349** | **1702** | **3042** | **2** | **150/150** | **OK 6621/6631** | |
+| 151 | `gk/mountain-peaks-passes-india.json` | 35 | 5 | 0 | 6 | 35 | PASS | OK 35/35 | `report-batch-151.md` |
+| | **Total** | **7167** | **354** | **1702** | **3048** | **37** | **151/151** | **OK 6656/6666** | |
 
 **Running total: 106 factual errors + 57 structural = 163 counted. 1,302 explanations improved, all in both languages.**
 The first 100 target is met. Batches 1-22 are pushed, and batches 23-30 went in with PR #88.
@@ -765,8 +766,8 @@ tracts`/`hills`, `Taxes`/`tax`, `The military`/`army`, `13`/`thirteen`,
 
 | | Files | Questions |
 |---|---|---|
-| Audited (has a ledger) | **150** | **7,132** |
-| Pending (no ledger) | **1222** | **112,723** |
+| Audited (has a ledger) | **151** | **7,167** |
+| Pending (no ledger) | **1221** | **112,688** |
 | Total | **1372** | **119,855** |
 
 `python3 audit/coverage.py --check` must print `PASS` before a batch is opened

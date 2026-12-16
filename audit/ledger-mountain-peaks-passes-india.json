@@ -1,0 +1,47 @@
+{
+  "batch": 151,
+  "file": "data/content/gk/mountain-peaks-passes-india.json",
+  "questions": 35,
+  "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (35/35 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 5,
+    "fixed": 35,
+    "already_correct": 30,
+    "removed": 0,
+    "factual_wrong": 5,
+    "structural_fixes": 0,
+    "question_level_fixes": 6,
+    "explanation_rewrites": 35,
+    "total_corrections": 41,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Five wrong answers: two ranges were given the wrong summit, one answer came from a different range altogether, the highest motorable pass answer was out of date, and one pass question placed two Uttarakhand passes on a Nainital route."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Anamudi",
+    "https://en.wikipedia.org/wiki/Eastern_Ghats",
+    "https://en.wikipedia.org/wiki/Indrasan",
+    "https://en.wikipedia.org/wiki/Jelep_La",
+    "https://en.wikipedia.org/wiki/K2",
+    "https://en.wikipedia.org/wiki/Kangto",
+    "https://en.wikipedia.org/wiki/Khardung_La",
+    "https://en.wikipedia.org/wiki/Mount_Everest",
+    "https://en.wikipedia.org/wiki/Mount_Saramati",
+    "https://en.wikipedia.org/wiki/Nanda_Devi",
+    "https://en.wikipedia.org/wiki/Nathu_La",
+    "https://en.wikipedia.org/wiki/Rohtang_Pass",
+    "https://en.wikipedia.org/wiki/Vindhya_Range",
+    "https://en.wikipedia.org/wiki/Zoji_La"
+  ],
+  "verification": {
+    "file": "audit/verified-mountain-peaks-passes-india.json",
+    "high_risk": 14,
+    "confirmed_by_source": 14,
+    "corrected": 5,
+    "unverified": 1
+  }
+}
