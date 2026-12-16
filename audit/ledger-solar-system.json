@@ -1,0 +1,47 @@
+{
+ "batch": 205,
+ "file": "data/content/gk/solar-system.json",
+ "questions": 100,
+ "shape": "q{en,as}, a{en,as}, options{en:[],as:[]}, correct (index), explanation{en,as}",
+ "audited_at": "2026-12-16",
+ "gate": "python3 audit/audit_file.py ... --check -> PASS (98 clean, 2 advisory)",
+ "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+ "positions": "python3 audit/answer_positions.py -> PASS",
+ "removal": "python3 audit/no_removal.py -> PASS (100 questions, 400 options, none removed)",
+ "summary": {
+  "scanned": 100,
+  "wrong_found": 0,
+  "fixed": 100,
+  "already_correct": 4,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 131,
+  "question_level_fixes": 1,
+  "explanation_rewrites": 100,
+  "total_corrections": 232,
+  "language_fixes": 2,
+  "rebalanced": 0,
+  "note": "No wrong answer in a hundred questions, which is the cleanest run so far. Q53 asks for the smallest natural satellite and keys Deimos; Deimos at about 12 km is the smallest of the four options offered, so the question stands as a comparison and the explanation now says so rather than claiming it is the smallest of every moon in the Solar System. 131 answers did not match their option text in one language or the other, and all 100 explanations were tautologies or under the floor, which needed a second pass on 27 and a third on five. Every other fact held: Lemaitre on the Big Bang, 99.8 percent of the mass in the Sun, 8 minutes 20 seconds for light, Saturn less dense than water, Earth the densest, Venus hottest with a day longer than its year, Uranus at 98 degrees and the coldest at minus 224, Neptune 165 years, Olympus Mons, Ganymede the largest moon, Titan with air, the five dwarf planets, Halley at 75 to 76 years and back in 2061, Lonar Lake, perihelion on 3 January and aphelion on 4 July, and the ISRO sequence from Aryabhata in 1975 to Aditya-L1."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Big_Bang - 13.8 billion years, expansion",
+  "https://en.wikipedia.org/wiki/Georges_Lema%C3%AEtre - expanding universe 1927",
+  "https://en.wikipedia.org/wiki/Sun - 99.8 percent of mass, hydrogen 73 percent, photosphere, corona",
+  "https://en.wikipedia.org/wiki/Venus - 465 degrees, 96 percent carbon dioxide, retrograde, day longer than year",
+  "https://en.wikipedia.org/wiki/Uranus - 98 degree tilt, minus 224, Herschel 1781",
+  "https://en.wikipedia.org/wiki/Neptune - farthest planet, 165 year orbit, Triton",
+  "https://en.wikipedia.org/wiki/Olympus_Mons - 22 km on Mars",
+  "https://en.wikipedia.org/wiki/Deimos_(moon) and Phobos - 12 km and 22 km",
+  "https://en.wikipedia.org/wiki/Dwarf_planet - five recognised",
+  "https://en.wikipedia.org/wiki/Halley%27s_Comet - 75 to 76 years, 1986 and 2061",
+  "https://en.wikipedia.org/wiki/Lonar_crater_lake - meteorite impact, Buldhana",
+  "https://en.wikipedia.org/wiki/Aryabhata_(satellite) - 19 April 1975",
+  "https://en.wikipedia.org/wiki/Chandrayaan-3 - 23 August 2023, Vikram and Pragyan",
+  "https://en.wikipedia.org/wiki/Aditya-L1 - solar observatory at L1"
+ ],
+ "verification": {
+  "method": "Every astronomy claim was checked against its article, the answer text was matched to the option list in both languages, and the Assamese text was checked for digit style after the gate flagged mixed numerals.",
+  "unverified": 0,
+  "detail": "audit/report-batch-205.md"
+ }
+}
