@@ -1,0 +1,56 @@
+{
+  "batch": 219,
+  "file": "data/content/gk/transport-nh-railways-waterways-assam.json",
+  "questions": 26,
+  "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}; no total_questions key",
+  "audited_at": "2026-12-16",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (26/26 clean, no advisory)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "positions": "python3 audit/answer_positions.py -> PASS (A 9/35%, B 6/23%, C 6/23%, D 5/19%, longest run 3); Q25 moved from A to C to even the spread",
+  "removal": "python3 audit/no_removal.py -> PASS (26 questions, 104 options, none removed)",
+  "dup": "python3 audit/dup_answers.py -> no group involves this file",
+  "superlatives": "Six superlative stems. Q0, Q1, Q12 and Q20 were wrong or unanswerable and are rebuilt below. Q6 and Q8 were checked and held: Bogibeel is 4.94 km across the Brahmaputra itself while Dhola-Sadiya's 9.15 km crosses the Lohit, so the two claims do not collide, and Dhola-Sadiya is described as India's longest river bridge. Q19's 'largest river port' was confirmed by the Guwahati article: 'Pandu Port ... the largest river port in Assam'.",
+  "summary": {
+    "scanned": 26,
+    "wrong_found": 6,
+    "fixed": 26,
+    "already_correct": 0,
+    "removed": 0,
+    "factual_wrong": 6,
+    "structural_fixes": 4,
+    "question_level_fixes": 3,
+    "explanation_rewrites": 26,
+    "total_corrections": 10,
+    "language_fixes": 1,
+    "rebalanced": 1,
+    "note": "Six keys were wrong. Q0 and Q1 hung on old-to-new highway numbers that the articles do not support: NH 27 (Porbandar-Silchar) is the highway that crosses Assam from Bongaigaon to Silchar, and NH 6 is what absorbed old NH 44, not 'NH 31 renumbered as NH 27'. Q5 called the Narengi-Kuruwa bridge the new Saraighat; the New Saraighat is the parallel bridge between Pandu and Amingaon, opened 28 January 2017, and Narengi-Kuruwa is a different bridge. Q20 called Mohanbari the oldest airport of Assam, but the Dibrugarh article says it was 'established in the early 1950s', which cannot be older than the wartime airfields at Tezpur and Jorhat, and no source ranks them, so the question now asks which city Mohanbari serves. Q23 gave the Dibrugarh-Tinsukia stretch to NH 27 when the NH 15 route list puts both towns on NH 15. Q25 gave the Assam road network as 92,000 to 94,000 km, a figure no Wikipedia article carries, so it now asks about the Ledo Road, which the article documents from the railhead at Ledo to Kunming. Q12's 'biggest station' and Q21's 'biggest airport' became sourced statements: Guwahati's seven platforms and 800,000 passengers a day, and the busiest airport in Assam and the North-East."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/National_Highway_27_(India) - 3,507 km, Porbandar to Silchar; Assam route Bongaigaon, Bijni, Howly, Patacharkuchi, Nalbari, Rangiya, Guwahati, Nagaon, Hojai, Lanka, Lumding, Haflong, Silchar",
+    "https://en.wikipedia.org/wiki/National_Highway_6_(India) - 667 km, Jorabat to Zokhawthar; 'NH6 links Jorabat, Shillong, Jowai, Badarpur, Panchgram ... Aizawl ... Champhai'; 'Before renumbering of national highways NH-6 was variously numbered as old national highways 40, 44, 154 & 54'; Jorabat-Shillong is part of AH1 and AH2",
+    "https://en.wikipedia.org/wiki/National_Highway_15_(India) - 664 km, Baihata to Wakro; 'It traverse through Mangaldai, Dhekiajuli, Tezpur, Banderdeva, North Lakhimpur, Kulajan, Dibrugarh, Tinsukia and Namsai'",
+    "https://en.wikipedia.org/wiki/National_Highway_2_(India) - 1,325 km, Dibrugarh to Tuipang, via Sivasagar, Mokokchung, Kohima, Imphal, Churachandpur",
+    "https://en.wikipedia.org/wiki/Saraighat_Bridge - the first bridge across the Brahmaputra at Guwahati, opened 1962, Pandu to Amingaon",
+    "https://en.wikipedia.org/wiki/New_Saraighat_Bridge - 'Second Saraighat Bridge', crosses the Brahmaputra between Pandu and Amingaon, open 28 January 2017, length 1.49 km",
+    "https://en.wikipedia.org/wiki/Bogibeel_Bridge - 4.94 km, India's longest rail-road bridge; construction inaugurated 2002; inaugurated 25 December 2018",
+    "https://en.wikipedia.org/wiki/Dhola-Sadiya_Bridge - 9.15 km, 'India's longest river bridge', 'second longest bridge in India over water'; inaugurated 26 May 2017 by Narendra Modi with Nitin Gadkari present; crosses the Lohit",
+    "https://en.wikipedia.org/wiki/Dibru-Sadiya_Railway - 'the first railway service of Assam'; first section opened 1882 from the Brahmaputra steamer ghat at Dibrugarh",
+    "https://en.wikipedia.org/wiki/Guwahati_railway_station - opened 1900, 7 platforms, 24 tracks, about 800,000 passengers a day",
+    "https://en.wikipedia.org/wiki/Northeast_Frontier_Railway_zone - headquarters Maligaon, Guwahati; serves Assam, West Bengal, Nagaland, Tripura, Sikkim, Manipur, Mizoram, Arunachal Pradesh, Meghalaya and Bihar",
+    "https://en.wikipedia.org/wiki/National_Waterway_2 - 891 km, Sadiya to the Bangladesh border, opened 1 September 1988",
+    "https://en.wikipedia.org/wiki/National_Waterway_6 - 'a waterway between Lakhipur and Bhanga of the Barak River', 121 km",
+    "https://en.wikipedia.org/wiki/Guwahati - 'The Inland Water Transport Department is headquartered at Pandu Port in Guwahati, the largest river port in Assam'; Pandu port falls under NW-2; LGBI airport 'the 10th busiest in India, and the busiest in the Assam and North-East'",
+    "https://en.wikipedia.org/wiki/Dibrugarh_Airport - Dr Bhupen Hazarika Airport, at Mohanbari, Dibrugarh; 'The airport was established in the early 1950s'; new terminal opened February 2009",
+    "https://en.wikipedia.org/wiki/Lokpriya_Gopinath_Bordoloi_International_Airport - international airport serving Guwahati and Dispur; terminal 'the largest airport terminal in Northeast India'",
+    "https://en.wikipedia.org/wiki/Ledo_Road - 'built during World War II', 'from the railhead at Ledo, Assam', route Ledo-Pangsau Pass-Tanai-Myitkyina-Bhamo-Mansi-Namhkam-Kunming; renamed the Stilwell Road; known in India as NH 315 from Makum to Pangsau Pass"
+  ],
+  "verification": {
+    "method": "Old-to-new highway numbers were read off the current NH articles rather than inferred: NH 27 for the Assam crossing, NH 6 for the old 40/44/154/54 road, NH 15 for Dibrugarh and Tinsukia. Bridge lengths and dates come from each bridge's own infobox. The two airport questions were rebuilt because no article ranks the state's airports by age.",
+    "unverified": 0,
+    "contested": 1,
+    "detail": "audit/report-batch-219.md",
+    "open_items": [
+      "The old numbering of the Assam highways is only partly documented. The NH 6 article states its old numbers outright, but for NH 27 and NH 15 the articles give the current route without a full mapping, which is why both questions now ask about the current numbers and the towns on the route instead of the old-to-new pairs."
+    ]
+  }
+}

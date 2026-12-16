@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 206 (batches 1 to 218) |
-| Left | 15 files, 566 questions |
-| Questions scanned | 9,925 |
-| Wrong answers fixed | 438 |
-| Structural fixes (answer text did not match its option) | 3,034 |
-| Explanations improved | 7,804 |
-| Next file, alphabetically | `transport-nh-railways-waterways-assam.json` |
+| Audited with a ledger | 207 (batches 1 to 219) |
+| Left | 14 files, 540 questions |
+| Questions scanned | 9,951 |
+| Wrong answers fixed | 444 |
+| Structural fixes (answer text did not match its option) | 3,038 |
+| Explanations improved | 7,830 |
+| Next file, alphabetically | `tribes-distribution-assam.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7087,7 +7087,25 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
-to 218 are committed and waiting, so the counter reads 19 of 100.
+to 219 are committed and waiting, so the counter reads 25 of 100.
+
+### Batch 219, old highway numbers are a trap
+
+Questions that pair an old number with a new one ("NH 31, now renumbered as
+NH 27") are usually wrong in this corpus, because the 2010 renumbering did not
+map one road to one number. Only the NH 6 article states its old numbers
+outright ("variously numbered as old national highways 40, 44, 154 & 54"). For
+the rest, ask about the route instead: NH 27 is the highway that crosses Assam
+from Bongaigaon through Guwahati and Lumding to Silchar, NH 15 is the one that
+passes Dibrugarh and Tinsukia, and NH 2 starts at Dibrugarh and runs to Tuipang.
+Read the destination list in the current article; do not reconstruct the old
+numbering from memory.
+
+Two superlatives also failed for want of a source. "Oldest airport of Assam" has
+no article ranking the state's airports by age (Mohanbari was "established in
+the early 1950s", which cannot beat the wartime airfields), and Assam's road
+length is not on Wikipedia at all. Both questions were rebuilt around facts that
+are written down: which city Mohanbari serves, and the Ledo Road.
 
 ### Batch 218, the figures that moved
 

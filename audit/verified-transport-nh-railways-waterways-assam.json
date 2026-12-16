@@ -1,0 +1,82 @@
+{
+  "batch": 219,
+  "file": "data/content/gk/transport-nh-railways-waterways-assam.json",
+  "questions": 26,
+  "verified_on": "2026-12-16",
+  "method": "Assam transport facts are spread thinly over many short articles, so each claim was traced to the article that owns it: the NH articles for road numbers, the bridge infoboxes for lengths and dates, the Guwahati article for the Pandu port and the airport ranking, and the Ledo Road article for the wartime road.",
+  "counts": {
+    "high_risk_answers": 6,
+    "confirmed_by_source": 20,
+    "definitional_or_general": 0,
+    "no_source_found": 1,
+    "corrected": 6,
+    "contested": 1,
+    "note": "The one answer with no source was Q25's road-length range; the question was rebuilt around the Ledo Road rather than left with a number nobody can check."
+  },
+  "corrected": [
+    {
+      "q": 0,
+      "was": "National Highway 31, now renumbered as NH 27",
+      "now": "NH 27, the Porbandar-Silchar highway",
+      "why": "The NH 27 article gives its Assam route as Bongaigaon, Nalbari, Guwahati, Nagaon, Lumding, Haflong and Silchar over 3,507 km. No article says old NH 31 became NH 27, and the question is now asked about the route instead of the mapping.",
+      "source": "https://en.wikipedia.org/wiki/National_Highway_27_(India)"
+    },
+    {
+      "q": 1,
+      "was": "National Highway 44, now NH 6, via Silchar",
+      "now": "NH 6",
+      "why": "'Before renumbering of national highways NH-6 was variously numbered as old national highways 40, 44, 154 & 54', and NH 6 passes Badarpur and Panchgram in the Barak valley. NH 27 also reaches Silchar, so the stem now asks which highway absorbed old NH 44.",
+      "source": "https://en.wikipedia.org/wiki/National_Highway_6_(India)"
+    },
+    {
+      "q": 5,
+      "was": "The Narengi-Kuruwa bridge, the new Saraighat",
+      "now": "The New Saraighat bridge, parallel to the old one",
+      "why": "The New Saraighat Bridge is the second bridge at Guwahati, between Pandu and Amingaon, open 28 January 2017 and 1.49 km long. Narengi-Kuruwa is a separate bridge.",
+      "source": "https://en.wikipedia.org/wiki/New_Saraighat_Bridge"
+    },
+    {
+      "q": 20,
+      "was": "The Mohanbari airport at Dibrugarh as the oldest airport of Assam",
+      "now": "Which city the Dr Bhupen Hazarika Airport at Mohanbari serves (Dibrugarh)",
+      "why": "The Dibrugarh article says the airport was 'established in the early 1950s', which cannot make it older than the wartime airfields at Tezpur and Jorhat, and no article ranks the state's airports by age.",
+      "source": "https://en.wikipedia.org/wiki/Dibrugarh_Airport"
+    },
+    {
+      "q": 23,
+      "was": "NH 27, earlier NH 37",
+      "now": "NH 15",
+      "why": "The NH 15 article: 'It traverse through Mangaldai, Dhekiajuli, Tezpur, Banderdeva, North Lakhimpur, Kulajan, Dibrugarh, Tinsukia and Namsai', so both towns sit on NH 15.",
+      "source": "https://en.wikipedia.org/wiki/National_Highway_15_(India)"
+    },
+    {
+      "q": 25,
+      "was": "About 92,000 to 94,000 kilometres of Assam roads",
+      "now": "The Ledo Road, also called the Stilwell Road",
+      "why": "No Wikipedia article gives Assam's road length. The Ledo Road is documented: built during the Second World War from the railhead at Ledo in Assam towards Myitkyina and Kunming, renamed after General Stilwell.",
+      "source": "https://en.wikipedia.org/wiki/Ledo_Road"
+    }
+  ],
+  "confirmed": [
+    {"q": 2, "answer": "NH 6, earlier NH 40", "note": "Jorabat to Shillong is NH 6; old NH 40 is among its former numbers", "source": "https://en.wikipedia.org/wiki/National_Highway_6_(India)"},
+    {"q": 3, "answer": "The Saraighat bridge", "note": "the first bridge across the Brahmaputra at Guwahati, Pandu to Amingaon", "source": "https://en.wikipedia.org/wiki/Saraighat_Bridge"},
+    {"q": 4, "answer": "In 1962", "note": "opened 1962", "source": "https://en.wikipedia.org/wiki/Saraighat_Bridge"},
+    {"q": 6, "answer": "The Bogibeel bridge", "note": "4.94 km across the Brahmaputra itself", "source": "https://en.wikipedia.org/wiki/Bogibeel_Bridge"},
+    {"q": 7, "answer": "On 25 December 2018", "note": "inaugurated 25 December 2018", "source": "https://en.wikipedia.org/wiki/Bogibeel_Bridge"},
+    {"q": 8, "answer": "The Bhupen Hazarika Setu", "note": "9.15 km, 'India's longest river bridge'", "source": "https://en.wikipedia.org/wiki/Dhola-Sadiya_Bridge"},
+    {"q": 9, "answer": "On 26 May 2017", "note": "inaugurated 26 May 2017", "source": "https://en.wikipedia.org/wiki/Dhola-Sadiya_Bridge"},
+    {"q": 10, "answer": "The Lohit river", "note": "the bridge crosses the Lohit", "source": "https://en.wikipedia.org/wiki/Dhola-Sadiya_Bridge"},
+    {"q": 11, "answer": "Dibrugarh, 1882", "note": "first section of the Dibru-Sadiya Railway opened 1882 from the Dibrugarh steamer ghat", "source": "https://en.wikipedia.org/wiki/Dibru-Sadiya_Railway"},
+    {"q": 12, "answer": "The Guwahati railway station", "note": "opened 1900, 7 platforms, 24 tracks, about 800,000 passengers a day", "source": "https://en.wikipedia.org/wiki/Guwahati_railway_station"},
+    {"q": 13, "answer": "The North-East Frontier Railway", "note": "Assam is listed among the states the zone serves", "source": "https://en.wikipedia.org/wiki/Northeast_Frontier_Railway_zone"},
+    {"q": 14, "answer": "Maligaon, Guwahati", "note": "headquarters at Maligaon", "source": "https://en.wikipedia.org/wiki/Northeast_Frontier_Railway_zone"},
+    {"q": 15, "answer": "The Brahmaputra", "note": "carries NW-2 for 891 km", "source": "https://en.wikipedia.org/wiki/National_Waterway_2"},
+    {"q": 16, "answer": "Sadiya to Dhubri", "note": "NW-2 runs 891 km from Sadiya to the Bangladesh border", "source": "https://en.wikipedia.org/wiki/National_Waterway_2"},
+    {"q": 17, "answer": "In 1988", "note": "opened 1 September 1988", "source": "https://en.wikipedia.org/wiki/National_Waterway_2"},
+    {"q": 18, "answer": "The Barak from Lakhipur to Bhanga", "note": "NW-6 is 'a waterway between Lakhipur and Bhanga of the Barak River'", "source": "https://en.wikipedia.org/wiki/National_Waterway_6"},
+    {"q": 19, "answer": "Pandu port", "note": "'the largest river port in Assam', headquarters of the Inland Water Transport Department", "source": "https://en.wikipedia.org/wiki/Guwahati"},
+    {"q": 21, "answer": "LGBI airport, Guwahati", "note": "'the 10th busiest in India, and the busiest in the Assam and North-East'", "source": "https://en.wikipedia.org/wiki/Guwahati"},
+    {"q": 22, "answer": "About 891 kilometres", "note": "NW-2 infobox length 891 km", "source": "https://en.wikipedia.org/wiki/National_Waterway_2"},
+    {"q": 24, "answer": "The Barak into the Surma", "note": "the Barak continues into Bangladesh as the Surma, which joins the Meghna", "source": "https://en.wikipedia.org/wiki/Barak_River"}
+  ]
+}
