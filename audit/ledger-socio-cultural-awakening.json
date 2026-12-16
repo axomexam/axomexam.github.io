@@ -1,0 +1,38 @@
+{
+ "batch": 202,
+ "file": "data/content/gk/socio-cultural-awakening.json",
+ "questions": 55,
+ "shape": "category, question_en/as, answer_en/as, options_en/as[], correct (index), explanation_en/as",
+ "audited_at": "2026-12-16",
+ "gate": "python3 audit/audit_file.py ... --check -> PASS (54 clean, 1 advisory)",
+ "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+ "positions": "python3 audit/answer_positions.py -> PASS",
+ "removal": "python3 audit/no_removal.py -> PASS (55 questions, 220 options, none removed)",
+ "summary": {
+  "scanned": 55,
+  "wrong_found": 0,
+  "fixed": 55,
+  "already_correct": 1,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 39,
+  "question_level_fixes": 1,
+  "explanation_rewrites": 55,
+  "total_corrections": 95,
+  "language_fixes": 2,
+  "rebalanced": 0,
+  "note": "No wrong answer. Q6 asked whether the Orunodoi was monthly or weekly and printed the answer word in the stem, so it now asks how often it was published. Thirty nine answers did not match their option text and every one of the 55 explanations was a tautology or under the floor; 28 of them needed a second pass after the first rewrite came in too short. Every fact held: Orunodoi from January 1846 at the Sibsagar mission press under Nathan Brown, Oliver Cutter and Miles Bronson, closing around 1880; Jonaki in 1889 from the Asamiya Bhasha Unnati Sadhini Sabha of 1888 in Calcutta, edited first by Chandrakumar Agarwala with Lakshminath Bezbaroa as the era's greatest writer and the romantic movement as its gift; and the Asam Sahitya Sabha founded at Sivasagar in December 1917 with Padmanath Gohain Baruah as founder and first president."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Orunodoi - first Assamese periodical, January 1846, Sibsagar mission press, American Baptist Mission",
+  "https://en.wikipedia.org/wiki/Nathan_Brown_(missionary) - editor, Assamese grammar and dictionary",
+  "https://en.wikipedia.org/wiki/Jonaki_(magazine) - 1889, Asamiya Bhasha Unnati Sadhini Sabha, Chandrakumar Agarwala",
+  "https://en.wikipedia.org/wiki/Lakshminath_Bezbaroa - Sahityarathi, Jonaki era",
+  "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha - 1917, Sivasagar, Padmanath Gohain Baruah"
+ ],
+ "verification": {
+  "method": "Each periodical and each society was checked against its article for the year, the place, the founder and the first editor, and the trap questions were checked against the same facts.",
+  "unverified": 0,
+  "detail": "audit/report-batch-202.md"
+ }
+}
