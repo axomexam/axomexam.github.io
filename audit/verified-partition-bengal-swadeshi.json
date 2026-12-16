@@ -1,0 +1,203 @@
+{
+  "batch": 172,
+  "file": "data/content/gk/partition-bengal-swadeshi.json",
+  "questions": 70,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the partition of Bengal, the Swadeshi movement, Bampfylde Fuller, Brahmabandhab Upadhyay and the Simla deputation.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "the partition was announced on 16 October 1905 by Curzon",
+      "url": "https://en.wikipedia.org/wiki/Partition_of_Bengal_(1905)",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "the stated reason was administrative efficiency",
+      "url": "https://en.wikipedia.org/wiki/Partition_of_Bengal_(1905)",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 3,
+      "claim": "the division was read as a divide and rule policy",
+      "url": "https://en.wikipedia.org/wiki/Partition_of_Bengal_(1905)",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 15,
+      "claim": "Bengal was reunited in 1911",
+      "url": "https://en.wikipedia.org/wiki/Partition_of_Bengal_(1905)",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 25,
+      "claim": "Bampfylde Fuller was Lieutenant Governor of East Bengal and Assam",
+      "url": "https://en.wikipedia.org/wiki/Bampfylde_Fuller",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 22,
+      "claim": "Brahmabandhab Upadhyay edited Sandhya",
+      "url": "https://en.wikipedia.org/wiki/Brahmabandhab_Upadhyay",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 48,
+      "claim": "the 1906 deputation asked for separate electorates",
+      "url": "https://en.wikipedia.org/wiki/Simla_Deputation",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 54,
+      "claim": "the Swadeshi Shipping Company was named in October 1906",
+      "url": "https://en.wikipedia.org/wiki/Swadeshi_movement",
+      "note": "the article says so",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 8,
+    "confirmed_by_source": 8,
+    "corrected": 1,
+    "unverified": 8
+  },
+  "corrections": [
+    {
+      "q": 22,
+      "kind": "answer corrected",
+      "was": "Braj Kishore Ghosh edited Sandhya, and Yugantar was edited by Bhupendranath Dutt and Barindra Kumar Ghosh",
+      "now": "Who edited the Bengali daily Sandhya? = Brahmabandhab Upadhyay",
+      "why": "Sandhya was edited by Brahmabandhab Upadhyay till the end of his life, and no Braj Kishore Ghosh appears in the record. Yugantar stays as a separate question with its two editors."
+    },
+    {
+      "q": 14,
+      "kind": "stem corrected",
+      "was": "Who called the partition a settled fact? = Lord Morley",
+      "now": "Which Secretary of State for India, in office from 1905, defended the partition in Parliament? = Lord Morley",
+      "why": "The settled fact line is given to Curzon in some accounts and to Morley in others, so the slot no longer rests on it. Morley was Secretary of State from 1905 to 1910 and defended the partition in the Commons."
+    },
+    {
+      "q": 25,
+      "kind": "stem corrected",
+      "was": "Who was the first president of East Bengal and Assam? = J. Bamfylde Fuller",
+      "now": "Who was the first Lieutenant Governor of the province? = Bampfylde Fuller",
+      "why": "The head of the province was a Lieutenant Governor, not a president, and the name is spelt Bampfylde."
+    },
+    {
+      "q": 32,
+      "kind": "answer cleaned",
+      "was": "Kingsford, who was saved, but the bomb killed the two Barrister wives of Mrs ...",
+      "now": "Kingsford",
+      "why": "The key carried a broken sentence. The name stands alone and the detail about the two dead women moved into the explanation."
+    },
+    {
+      "q": 47,
+      "kind": "stem corrected",
+      "was": "Who was the Bengal partition annulled by which announcement?",
+      "now": "By which announcement was the partition of Bengal annulled?",
+      "why": "The stem was not a sentence."
+    },
+    {
+      "q": 48,
+      "kind": "stem corrected",
+      "was": "Which two leaders of the INC met Lord Minto in 1906? = Aga Khan and Gokhale",
+      "now": "Who led the Muslim deputation that met Lord Minto in 1906? = Aga Khan",
+      "why": "Gokhale was not part of the Simla deputation, and the delegation was a Muslim body led by the Aga Khan."
+    },
+    {
+      "q": 11,
+      "kind": "stem reshaped",
+      "was": "Who wrote the book Swadeshi Andolan? = no single author",
+      "now": "Which two leaders spread the Swadeshi idea? = Aurobindo Ghosh and Bipin Chandra Pal",
+      "why": "The old key denied the premise instead of answering. The slot now asks a fact the record carries."
+    },
+    {
+      "q": 50,
+      "kind": "stem reshaped",
+      "was": "Who started the Arya Samaj in Assam? = no major Arya Samaj was founded then",
+      "now": "Why did the British argue that Bengal was too large to govern? = it held about 78.5 million people",
+      "why": "Same defect as Q11. The article gives the population and the argument, so the slot uses them."
+    },
+    {
+      "q": 54,
+      "kind": "stem reshaped",
+      "was": "Who organised the Swadeshi mela? = the first mela was held in 1901",
+      "now": "What did the leaders name their shipping company in 1906? = the Swadeshi Shipping Company",
+      "why": "No source carries a Swadeshi mela of 1901. The shipping company of October 1906 is on record."
+    },
+    {
+      "q": 45,
+      "kind": "stem corrected",
+      "was": "Who established the Bangabhanga protest at the Hindu Mela?",
+      "now": "Who founded the Hindu Mela? = Nabagopal Mitra",
+      "why": "The answer was about the founder of the Mela while the stem asked about a protest, so the two did not meet."
+    },
+    {
+      "q": 30,
+      "kind": "stem corrected",
+      "was": "Who resigned from the Anushilan Samiti to join the mainstream?",
+      "now": "Which leader withdrew from politics after the Alipore case? = Aurobindo Ghosh",
+      "why": "Aurobindo was arrested in the case and withdrew from politics after his acquittal; he did not resign from a samiti."
+    }
+  ],
+  "unverified": [
+    {
+      "q": 26,
+      "claim": "the Assam valley welcomed the partition",
+      "why": "A common statement in Assam histories but not in the fetched articles."
+    },
+    {
+      "q": 27,
+      "claim": "Manik Chandra Baruah led the opposition in Assam",
+      "why": "Not in the fetched articles."
+    },
+    {
+      "q": 10,
+      "claim": "Ashwini Kumar Dutta founded the Swadeshi Bandhav Samiti at Barisal",
+      "why": "The samiti is standard in Assam and Bengal histories but not in a fetched article."
+    },
+    {
+      "q": 23,
+      "claim": "the Barisal conference of 1906",
+      "why": "Not in the fetched articles."
+    },
+    {
+      "q": 37,
+      "claim": "the 1909 Act introduced separate electorates",
+      "why": "The Indian Councils Act page did not load."
+    },
+    {
+      "q": 41,
+      "claim": "the National Council of Education was founded in 1906",
+      "why": "The council page did not load."
+    },
+    {
+      "q": 29,
+      "claim": "Pulin Behari Das founded the Dacca Anushilan Samiti",
+      "why": "Not in the fetched articles."
+    },
+    {
+      "q": 49,
+      "claim": "swadeshi banks and mills came up in Bengal",
+      "why": "The direction is right but no fetched line carries the list."
+    }
+  ],
+  "notes": [
+    "One wrong answer, the editor of Sandhya. The rest were malformed stems, denial keys and a broken key text.",
+    "The file repeats its own early questions later in the list, so the same facts were explained twice in different words."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Bampfylde_Fuller",
+    "https://en.wikipedia.org/wiki/Brahmabandhab_Upadhyay",
+    "https://en.wikipedia.org/wiki/Partition_of_Bengal_(1905)",
+    "https://en.wikipedia.org/wiki/Simla_Deputation",
+    "https://en.wikipedia.org/wiki/Swadeshi_movement"
+  ]
+}

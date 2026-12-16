@@ -1,0 +1,40 @@
+{
+  "batch": 172,
+  "file": "data/content/gk/partition-bengal-swadeshi.json",
+  "questions": 70,
+  "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (70/70 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "positions": "python3 audit/answer_positions.py -> PASS",
+  "removal": "python3 audit/no_removal.py -> PASS (70 questions, 280 options, none removed)",
+  "summary": {
+    "scanned": 70,
+    "wrong_found": 1,
+    "fixed": 70,
+    "already_correct": 69,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "question_level_fixes": 11,
+    "explanation_rewrites": 70,
+    "total_corrections": 81,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "One wrong answer: the editor of Sandhya was Brahmabandhab Upadhyay, not the man the key named. Three keys denied their own premise, one key was a broken sentence, and six stems asked something other than what the key answered."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bampfylde_Fuller",
+    "https://en.wikipedia.org/wiki/Brahmabandhab_Upadhyay",
+    "https://en.wikipedia.org/wiki/Partition_of_Bengal_(1905)",
+    "https://en.wikipedia.org/wiki/Simla_Deputation",
+    "https://en.wikipedia.org/wiki/Swadeshi_movement"
+  ],
+  "verification": {
+    "file": "audit/verified-partition-bengal-swadeshi.json",
+    "high_risk": 8,
+    "confirmed_by_source": 8,
+    "corrected": 1,
+    "unverified": 8
+  }
+}
