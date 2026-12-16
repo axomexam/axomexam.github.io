@@ -1,0 +1,41 @@
+{
+  "batch": 159,
+  "file": "data/content/gk/national-income-gdp-gnp-nnp.json",
+  "questions": 35,
+  "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (35/35 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 1,
+    "fixed": 35,
+    "already_correct": 34,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 2,
+    "question_level_fixes": 4,
+    "explanation_rewrites": 35,
+    "total_corrections": 41,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "One wrong answer: India is the fourth largest economy, not the fifth. Two base year questions repeated each other and one leaned on an unnamed committee, so both slots were rewritten."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/GDP_deflator",
+    "https://en.wikipedia.org/wiki/Gross_domestic_product",
+    "https://en.wikipedia.org/wiki/Gross_national_product",
+    "https://en.wikipedia.org/wiki/Gross_value_added",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)",
+    "https://en.wikipedia.org/wiki/Net_national_product",
+    "https://en.wikipedia.org/wiki/Prasanta_Chandra_Mahalanobis",
+    "https://en.wikipedia.org/wiki/V._K._R._V._Rao"
+  ],
+  "verification": {
+    "file": "audit/verified-national-income-gdp-gnp-nnp.json",
+    "high_risk": 8,
+    "confirmed_by_source": 8,
+    "corrected": 2,
+    "unverified": 3
+  }
+}

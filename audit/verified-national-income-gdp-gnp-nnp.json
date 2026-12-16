@@ -1,0 +1,135 @@
+{
+  "batch": 159,
+  "file": "data/content/gk/national-income-gdp-gnp-nnp.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the aggregates, the deflator, GVA, the two statisticians and the ranking table.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "GDP is the money value of final goods and services produced in a year",
+      "url": "https://en.wikipedia.org/wiki/Gross_domestic_product",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 6,
+      "claim": "GNP is GDP plus net factor income from abroad",
+      "url": "https://en.wikipedia.org/wiki/Gross_national_product",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 7,
+      "claim": "NNP is GNP minus depreciation",
+      "url": "https://en.wikipedia.org/wiki/Net_national_product",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 13,
+      "claim": "the GDP deflator is nominal GDP over real GDP",
+      "url": "https://en.wikipedia.org/wiki/GDP_deflator",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 22,
+      "claim": "GVA is output minus intermediate consumption",
+      "url": "https://en.wikipedia.org/wiki/Gross_value_added",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 32,
+      "claim": "India is the fourth largest economy by nominal GDP",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)",
+      "note": "the list puts India fourth",
+      "result": "confirmed"
+    },
+    {
+      "q": 3,
+      "claim": "V. K. R. V. Rao worked on national income",
+      "url": "https://en.wikipedia.org/wiki/V._K._R._V._Rao",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "P. C. Mahalanobis chaired the first National Income Committee",
+      "url": "https://en.wikipedia.org/wiki/Prasanta_Chandra_Mahalanobis",
+      "note": "the article covers the committee",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 8,
+    "confirmed_by_source": 8,
+    "corrected": 2,
+    "unverified": 3
+  },
+  "corrections": [
+    {
+      "q": 32,
+      "kind": "answer corrected",
+      "was": "India is the world's fifth largest economy by nominal GDP",
+      "now": "India is the world's fourth largest economy by nominal GDP",
+      "why": "India moved past Japan, and the ranking table now puts it fourth, behind the United States, China and Germany.",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)"
+    },
+    {
+      "q": 4,
+      "kind": "question reworded",
+      "was": "Which is the current base year used by India for national income? = 2011-12",
+      "now": "Which base year did India adopt in the revision that introduced GVA at basic prices? = 2011-12",
+      "why": "A \"current\" base year changes with every revision, and a new series has been announced. Tied to the revision itself, the answer stays true.",
+      "url": "https://en.wikipedia.org/wiki/Gross_value_added"
+    },
+    {
+      "q": 20,
+      "kind": "question replaced",
+      "was": "Which year data is used as the base for the current GDP series? = 2011-12",
+      "now": "What is the difference between GDP and GVA?",
+      "why": "The slot repeated the base year question next to Q4, so it now asks the gap between the two measures, which is GVA plus product taxes minus product subsidies."
+    },
+    {
+      "q": 30,
+      "kind": "question replaced",
+      "was": "Which committee recommended the shift to the 2011-12 base year? = the Abhijit Sen committee",
+      "now": "Which of these is a stock and not a flow? = the national wealth",
+      "why": "No source ties that revision to the Sen committee, so the claim could not stand. The stock and flow distinction is standard and needs no attribution."
+    }
+  ],
+  "unverified": [
+    {
+      "q": 1,
+      "claim": "the NSO prepares the national income estimates",
+      "why": "The article for the office could not be fetched, so the claim rests on the ministry page and the textbook account."
+    },
+    {
+      "q": 18,
+      "claim": "the NSO was formed by merging the CSO and the NSSO",
+      "why": "No article could be fetched for the merger, so the claim rests on the textbook account."
+    },
+    {
+      "q": 23,
+      "claim": "services contribute the largest share of GVA",
+      "why": "The share moves with every quarterly release, so no article pins it."
+    }
+  ],
+  "notes": [
+    "One wrong answer: India is now the fourth largest economy, not the fifth.",
+    "Two questions on the base year repeated each other, and one of them leaned on a committee that no source names. Both slots were rewritten.",
+    "Two negative stems were paired with answers that did not carry the negative, so the wording now matches the question."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/GDP_deflator",
+    "https://en.wikipedia.org/wiki/Gross_domestic_product",
+    "https://en.wikipedia.org/wiki/Gross_national_product",
+    "https://en.wikipedia.org/wiki/Gross_value_added",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)",
+    "https://en.wikipedia.org/wiki/Net_national_product",
+    "https://en.wikipedia.org/wiki/Prasanta_Chandra_Mahalanobis",
+    "https://en.wikipedia.org/wiki/V._K._R._V._Rao"
+  ]
+}
