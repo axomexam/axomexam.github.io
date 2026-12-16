@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 210 (batches 1 to 222) |
-| Left | 11 files, 426 questions |
-| Questions scanned | 10,065 |
-| Wrong answers fixed | 482 |
-| Structural fixes (answer text did not match its option) | 3,045 |
-| Explanations improved | 7,944 |
-| Next file, alphabetically | `turkish-invasions.json` |
+| Audited with a ledger | 211 (batches 1 to 223) |
+| Left | 10 files, 370 questions |
+| Questions scanned | 10,121 |
+| Wrong answers fixed | 497 |
+| Structural fixes (answer text did not match its option) | 3,046 |
+| Explanations improved | 8,000 |
+| Next file, alphabetically | `union-budget-gst-fiscal-policy.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7087,7 +7087,32 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
-to 222 are committed and waiting, so the counter reads 63 of 100.
+to 223 are committed and waiting, so the counter reads 78 of 100.
+
+### Batch 223, the invader files hide errors in the story, not the names
+
+Dates and names in this file were mostly right, so the gate passed them. What was
+wrong was the story wrapped around them. The Shahnameh was called a Ghaznavid
+epic that records Ghaznavid conquests, but Firdausi finished it in 995, three
+years before Mahmud took the throne, and later wrote a satire against him.
+Muhammad Ghori was said to have been killed by a Khokhar tribe, while the
+Khokhars were the revolt he crushed and his death came from Isma'ili emissaries
+at Dhamiak. Bakhtiyar's capital was given as Nadia, the city he sacked and could
+not hold, instead of Lakhnauti. Read the article's own narrative sentence before
+trusting a familiar story.
+
+Founder questions split again: Alptigin took Ghazna in 962, but the Ghaznavid
+article and its infobox make Sabuktigin the founder in 977. Follow the infobox
+ruler list.
+
+The Somnath question asked what the destruction "demonstrated" about Hindu
+disunity. That is an argument, not a fact, and no article carries it. Ask instead
+which dynasty rebuilt the temple: the Chaulukyas of Gujarat.
+
+Watch the answer key when an option list is rebuilt. Q40's correct option moved
+from index 1 to index 0 and the key stayed behind, so the gate read the Chandela
+option as the answer. Same trap as Q44 in batch 222. Grep every rebuilt option
+list for its new index before running the gate.
 
 ### Batch 222, five superlatives out of nine were unsourced
 

@@ -1,0 +1,57 @@
+{
+  "batch": 223,
+  "file": "data/content/gk/turkish-invasions.json",
+  "questions": 56,
+  "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}; no total_questions key",
+  "audited_at": "2026-12-16",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (56/56 clean, no advisory)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "positions": "python3 audit/answer_positions.py -> PASS (A 16/29%, B 12/21%, C 14/25%, D 14/25%, longest run 3)",
+  "removal": "python3 audit/no_removal.py -> PASS (56 questions, 224 options, none removed)",
+  "dup": "python3 audit/dup_answers.py -> one cross-file group with medieval-india.json Q19 ('Who won the First Battle of Tarain?'). Recorded, not removed.",
+  "superlatives": "Three superlative or 'last' claims. Q3 (seventeen invasions) holds: 'In total, he invaded India seventeen times'. Q32 ('last major Hindu king defeated by Ghori') and Q55 ('last great Hindu king of North India') did not hold and were rebuilt around Chandwar 1194 and Tarain 1192.",
+  "summary": {
+    "scanned": 56,
+    "wrong_found": 15,
+    "fixed": 56,
+    "already_correct": 0,
+    "removed": 0,
+    "factual_wrong": 15,
+    "structural_fixes": 1,
+    "question_level_fixes": 5,
+    "explanation_rewrites": 56,
+    "total_corrections": 16,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Fifteen answers were wrong. The Ghaznavid founder was given as Alptigin while the article makes Sabuktigin the founder and the infobox lists him first. Multan was dated 1010 instead of 1006. Two questions treated the Shahnameh as a Ghaznavid epic that records Ghaznavid conquests, when Firdausi completed it in 995, before Mahmud's accession, and wrote a satire against him. Jayachandra was said to have refused an alliance with Prithviraj, while the article's only record of that story is the Prithviraj Raso legend that he allied with the Ghurids. Muhammad Ghori's death was given to a Khokhar tribe, but he was killed by Isma'ili emissaries at Dhamiak. A Tomara ruler was placed at Nagarkot, which was Katoch territory, and the fort was taken by storm, not by submission. Lahore was called Ghori's Indian headquarters, and Aibak was credited with conquering it; the articles record Ghori's own siege and Aibak's Qutb Minar. Bakhtiyar's capital was given as Nadia, which he sacked and could not hold, rather than Lakhnauti. Mahmud's title was translated as 'Sword of the State' instead of Right Hand of the State. The Somnath question asked what the destruction 'demonstrated' about Hindu disunity, a reading no article supports, and now asks which dynasty rebuilt the temple."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ghaznavid_Empire - 'The dynasty was founded by Sabuktigin upon his succession to the rule of Ghazna after the death of his father-in-law, Alp Tigin'; 'leader1 = Sabuktigin (first)'; capital Ghazni 977-1163, Lahore 1163-1186; year_end 1186",
+    "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni - reign March 998 to 30 April 1030; 'In total, he invaded India seventeen times'; Multan taken March-April 1006; Nagarkot siege 1009; sack of Somnath 1025; 'Yamin al-Dawla wa Amin al-Milla (Right Hand of the State and Helper of the Religious Community)'",
+    "https://en.wikipedia.org/wiki/Jayapala - reign 964 to 27 November 1001; Battle of Peshawar (1001); funeral pyre",
+    "https://en.wikipedia.org/wiki/Hindu_Shahis - Jayapala and Anandapala",
+    "https://en.wikipedia.org/wiki/Pratihara_dynasty - Rajyapala fled Kannauj and surrendered to Mahmud in 1018",
+    "https://en.wikipedia.org/wiki/Ferdowsi - 'Ferdowsi completed the Shahnameh in 995, three years before Sultan Mahmud of Ghazni's accession'; satire against Mahmud",
+    "https://en.wikipedia.org/wiki/Al-Biruni - 'From 1017 he lived at Ghazni under Mahmud ... the resulting Tarikh al-Hind, finished around 1030'",
+    "https://en.wikipedia.org/wiki/Ghurid_dynasty - Shansabani family; Ghiyath at Ghur, Muizzuddin at Ghazni",
+    "https://en.wikipedia.org/wiki/Muhammad_of_Ghor - 'assassinated, on the bank of Indus at Dhamiak on 15 March 1206, by the Isma'ili emissaries'; 'he took the title of Muizzuddin'; sieges of Lahore 1180 and 1185",
+    "https://en.wikipedia.org/wiki/Gahadavala_dynasty - Chandradeva first monarch; 'In 1194 ... Jayachandra was defeated by the Ghurid army under Qutbuddin Aibak, which effectively ended the dynasty's imperial power'",
+    "https://en.wikipedia.org/wiki/Prithviraj_Chauhan - reign 1177-1192; 'captured and summarily executed'; first and second battles of Tarain",
+    "https://en.wikipedia.org/wiki/Qutb_Minar - 'Started in 1199 by Qutb ud-Din Aibak / completed in ~1220 by ... Iltutmish'",
+    "https://en.wikipedia.org/wiki/Muhammad_Bakhtiyar_Khalji - 'Bathtiyar Khalji could not retain his hold over Nadia and made Lakhnauti or Gaur as his capital'; 'Nalanda, together with the colleges at Vikramasila and Odantapuri, suffered gravely'; octogenarian Lakshmana Sena",
+    "https://en.wikipedia.org/wiki/Nalanda_mahavihara - destruction during Bakhtiyar's conquest of Bihar",
+    "https://en.wikipedia.org/wiki/Somnath_Temple - rebuilt in the twelfth century; Mahmud's raid 1025",
+    "https://en.wikipedia.org/wiki/Qutb_ud-Din_Aibak - Ghori's deputy, founder of the Mamluk dynasty; Aram Shah then Iltutmish"
+  ],
+  "verification": {
+    "method": "Every date and name was read from the article of the person it belongs to, not from the file's own explanation. Four claims had no source and were replaced rather than reworded.",
+    "unverified": 0,
+    "contested": 1,
+    "detail": "audit/report-batch-223.md",
+    "open_items": [
+      "The Ghaznavid founder is split in the sources: Alptigin took Ghazna in 962, but the article and its infobox make Sabuktigin the founder of the dynasty in 977. Q0 now follows the article's own list.",
+      "Q19 duplicates medieval-india.json Q19. Nothing may be removed, so the duplication is recorded in the verified file for the push review.",
+      "The claim that Jayachandra refused to ally with Prithviraj comes from the Prithviraj Raso, which the Gahadavala article marks as legend and which says the opposite (Jayachandra allied with the Ghurids). The question no longer relies on it."
+    ]
+  }
+}

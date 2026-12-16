@@ -1,0 +1,375 @@
+{
+  "batch": 223,
+  "file": "data/content/gk/turkish-invasions.json",
+  "questions": 56,
+  "verified_on": "2026-12-16",
+  "method": "Each claim was read from the article of the person or dynasty it names. The 1025 date, the seventeen invasions, the Tarain years and the 1206 assassination were all confirmed from the Mahmud, Prithviraj and Muhammad of Ghor articles before anything moved.",
+  "counts": {
+    "high_risk_answers": 56,
+    "confirmed_by_source": 41,
+    "definitional_or_general": 0,
+    "no_source_found": 4,
+    "corrected": 15,
+    "contested": 1,
+    "note": "Four claims had no source at all: Lahore as Ghori's Indian headquarters, the Khokhar-tribe assassination, the 'last great Hindu king of North India' epithet, and a Tomara or Chauhana ruler at Nagarkot. Each question was rebuilt around a documented fact instead of being reworded around the error."
+  },
+  "corrected": [
+    {
+      "q": 0,
+      "was": "Alptigin as founder of the Ghaznavid dynasty, with Subuktigin only as the power behind it",
+      "now": "Sabuktigin as founder, with Alptigin as the general who took Ghazna in 962",
+      "why": "\"The dynasty was founded by Sabuktigin upon his succession to the rule of Ghazna after the death of his father-in-law, Alp Tigin\"; the infobox gives leader1 = Sabuktigin.",
+      "source": "https://en.wikipedia.org/wiki/Ghaznavid_Empire"
+    },
+    {
+      "q": 6,
+      "was": "Mahmud capturing Multan in 1010",
+      "now": "Mahmud capturing Multan in 1006",
+      "why": "\"In March-April 1006 ... He then laid siege on Multan and captured within a week\", from the Qarmatian ruler Fateh Daud.",
+      "source": "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni"
+    },
+    {
+      "q": 9,
+      "was": "The Shahnameh as \"an epic of the Ghaznavids\"",
+      "now": "The Shahnameh as the Persian epic of the kings of Iran",
+      "why": "Firdausi \"completed the Shahnameh in 995, three years before Sultan Mahmud of Ghazni's accession\", so it cannot be a Ghaznavid epic; he later wrote a satire against Mahmud.",
+      "source": "https://en.wikipedia.org/wiki/Ferdowsi"
+    },
+    {
+      "q": 28,
+      "was": "Jayachandra refusing to ally with Prithviraj",
+      "now": "Jayachandra whose defeat in 1194 ended the dynasty's imperial power",
+      "why": "The Prithviraj Raso legend says the opposite, that Jayachandra allied with the Ghurids against Prithviraj, and the article marks it legendary. The documented fact is the 1194 defeat.",
+      "source": "https://en.wikipedia.org/wiki/Gahadavala_dynasty"
+    },
+    {
+      "q": 29,
+      "was": "Muhammad Ghori killed by a Khokhar tribe in 1206",
+      "now": "Muhammad Ghori assassinated by Isma'ili emissaries at Dhamiak on the Indus",
+      "why": "\"Muhammad of Ghor was assassinated, on the bank of Indus at Dhamiak on 15 March 1206, by the Isma'ili emissaries while offering evening prayers.\" The Khokhar revolt was a separate campaign he crushed.",
+      "source": "https://en.wikipedia.org/wiki/Muhammad_of_Ghor"
+    },
+    {
+      "q": 32,
+      "was": "Jayachandra as \"the last major Hindu king defeated by Ghori\"",
+      "now": "Jayachandra defeated by the Ghurid army at Chandwar in 1194",
+      "why": "The superlative is not in any article; the defeat and its consequence are: it \"effectively ended the dynasty's imperial power\".",
+      "source": "https://en.wikipedia.org/wiki/Gahadavala_dynasty"
+    },
+    {
+      "q": 35,
+      "was": "The Shahnameh as a work that \"mentions the Ghaznavid conquests\"",
+      "now": "The Shahnameh as the work Firdausi completed in 995",
+      "why": "The epic predates Mahmud's reign and describes the kings of Iran, not Ghaznavid campaigns.",
+      "source": "https://en.wikipedia.org/wiki/Ferdowsi"
+    },
+    {
+      "q": 36,
+      "was": "A hedge that the work is \"really\" called Tahqiq-i-Hind",
+      "now": "Al-Biruni's Tarikh al-Hind, also called Tahqiq-i-Hind",
+      "why": "\"the resulting Tarikh al-Hind, finished around 1030, is the work on which his reputation as an Indologist chiefly rests\" - both names are correct, so the answer now gives both.",
+      "source": "https://en.wikipedia.org/wiki/Al-Biruni"
+    },
+    {
+      "q": 38,
+      "was": "A Tomara or Chauhana ruler of Nagarkot submitting and paying tribute",
+      "now": "The fort of Nagarkot falling after three days of resistance",
+      "why": "Nagarkot was held by the Katoch line, not the Tomaras, and the article says \"laid siege on the fort, which fell after three days of resistance\".",
+      "source": "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni"
+    },
+    {
+      "q": 40,
+      "was": "The destruction of Somnath as proof of Hindu disunity",
+      "now": "The Chaulukyas of Gujarat as the dynasty that rebuilt Somnath in the twelfth century",
+      "why": "The disunity reading is not in any article. The Somnath article records that the temple was rebuilt in the twelfth century by the Chaulukyas, and the Kumarapala article names him as the restorer.",
+      "source": "https://en.wikipedia.org/wiki/Somnath_Temple"
+    },
+    {
+      "q": 41,
+      "was": "Lahore as Ghori's \"Indian headquarters\"",
+      "now": "Lahore as the city Ghori took from the Ghaznavids in 1186",
+      "why": "No article calls Lahore his headquarters. The sieges of Lahore in 1180 and 1185 and its capture in 1186 are documented, and the Ghaznavid dynasty is dated to 1186.",
+      "source": "https://en.wikipedia.org/wiki/Muhammad_of_Ghor"
+    },
+    {
+      "q": 46,
+      "was": "Aibak famous for conquering Lahore",
+      "now": "Aibak beginning the Qutb Minar in 1199",
+      "why": "Lahore in 1186 was Ghori's own conquest. \"Construction of the tower began under Qutb ud-Din Aibak around 1199\".",
+      "source": "https://en.wikipedia.org/wiki/Qutb_Minar"
+    },
+    {
+      "q": 51,
+      "was": "Nadia as the capital Bakhtiyar made in Bengal",
+      "now": "Gaur or Lakhnauti as his capital, with Nadia the city he sacked",
+      "why": "\"Bathtiyar Khalji could not retain his hold over Nadia and made Lakhnauti or Gaur as his capital.\"",
+      "source": "https://en.wikipedia.org/wiki/Muhammad_Bakhtiyar_Khalji"
+    },
+    {
+      "q": 54,
+      "was": "Yamin-ud-Daula translated as \"the Sword of the State and Faith\"",
+      "now": "Yamin-ud-Daula wa Amin-ul-Milla as Right Hand of the State and Helper of the Religious Community",
+      "why": "\"The caliph also conferred upon him the title of Yamin al-Dawla wa Amin al-Milla (Right Hand of the State and Helper of the Religious Community)\".",
+      "source": "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni"
+    },
+    {
+      "q": 55,
+      "was": "Prithviraj III as \"the last great Hindu king of North India\"",
+      "now": "Prithviraj III as the ruler whose defeat at Tarain in 1192 opened North India",
+      "why": "His own article denies the superlative outright; the defeat, capture and execution are documented.",
+      "source": "https://en.wikipedia.org/wiki/Prithviraj_Chauhan"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 1,
+      "answer": "Subuktigin",
+      "note": "father of Mahmud",
+      "source": "https://en.wikipedia.org/wiki/Ghaznavid_Empire"
+    },
+    {
+      "q": 2,
+      "answer": "998 AD",
+      "note": "Mahmud ruled March 998 to 30 April 1030",
+      "source": "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni"
+    },
+    {
+      "q": 3,
+      "answer": "Seventeen invasions",
+      "note": "\"In total, he invaded India seventeen times\"",
+      "source": "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni"
+    },
+    {
+      "q": 4,
+      "answer": "Jayapala and Anandapala",
+      "note": "Hindu Shahi kings of Afghanistan and the Punjab",
+      "source": "https://en.wikipedia.org/wiki/Hindu_Shahis"
+    },
+    {
+      "q": 5,
+      "answer": "Battle of Peshawar, 1001",
+      "note": "Jayapala reigned to 27 November 1001 and was taken prisoner",
+      "source": "https://en.wikipedia.org/wiki/Jayapala"
+    },
+    {
+      "q": 7,
+      "answer": "Rajyapala",
+      "note": "fled Kannauj and surrendered to Mahmud in 1018",
+      "source": "https://en.wikipedia.org/wiki/Pratihara_dynasty"
+    },
+    {
+      "q": 8,
+      "answer": "Somnath temple, 1025",
+      "note": "the sack of Somnath",
+      "source": "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni"
+    },
+    {
+      "q": 10,
+      "answer": "Al-Biruni",
+      "note": "court astrologer at Ghazni from 1017, author of the Tarikh al-Hind",
+      "source": "https://en.wikipedia.org/wiki/Al-Biruni"
+    },
+    {
+      "q": 11,
+      "answer": "An account of Indian religion, philosophy, science and society",
+      "note": "the Tarikh al-Hind finished around 1030",
+      "source": "https://en.wikipedia.org/wiki/Al-Biruni"
+    },
+    {
+      "q": 12,
+      "answer": "Plundering raids, above all Somnath",
+      "note": "\"plundered the richest cities and temple towns\"",
+      "source": "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni"
+    },
+    {
+      "q": 13,
+      "answer": "To plunder wealth",
+      "note": "booty used to build his capital at Ghazni",
+      "source": "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni"
+    },
+    {
+      "q": 14,
+      "answer": "The Shansabani family",
+      "note": "the Ghurids were Shansabanis of Ghor",
+      "source": "https://en.wikipedia.org/wiki/Ghurid_dynasty"
+    },
+    {
+      "q": 15,
+      "answer": "Ghiyasuddin, elder brother",
+      "note": "regent, ruling at Ghur while Muizzuddin held Ghazni",
+      "source": "https://en.wikipedia.org/wiki/Muhammad_of_Ghor"
+    },
+    {
+      "q": 16,
+      "answer": "Jayachandra, 1194",
+      "note": "defeated by the Ghurid army in 1194",
+      "source": "https://en.wikipedia.org/wiki/Gahadavala_dynasty"
+    },
+    {
+      "q": 17,
+      "answer": "Prithviraj III",
+      "note": "Chauhan king of Ajmer and Delhi, first Tarain 1191",
+      "source": "https://en.wikipedia.org/wiki/Prithviraj_Chauhan"
+    },
+    {
+      "q": 18,
+      "answer": "1191",
+      "note": "first battle of Tarain",
+      "source": "https://en.wikipedia.org/wiki/Prithviraj_Chauhan"
+    },
+    {
+      "q": 19,
+      "answer": "Prithviraj III won",
+      "note": "first battle of Tarain, 1191",
+      "source": "https://en.wikipedia.org/wiki/Prithviraj_Chauhan"
+    },
+    {
+      "q": 20,
+      "answer": "1192",
+      "note": "second battle of Tarain",
+      "source": "https://en.wikipedia.org/wiki/Prithviraj_Chauhan"
+    },
+    {
+      "q": 21,
+      "answer": "Muhammad Ghori won",
+      "note": "Prithviraj captured and executed after the second battle",
+      "source": "https://en.wikipedia.org/wiki/Prithviraj_Chauhan"
+    },
+    {
+      "q": 22,
+      "answer": "Qutb-ud-din Aibak",
+      "note": "Ghori's deputy, later founder of the Delhi Sultanate",
+      "source": "https://en.wikipedia.org/wiki/Qutb_ud-Din_Aibak"
+    },
+    {
+      "q": 23,
+      "answer": "Bakhtiyar Khalji",
+      "note": "Turko-Afghan general who took Bihar and Bengal",
+      "source": "https://en.wikipedia.org/wiki/Muhammad_Bakhtiyar_Khalji"
+    },
+    {
+      "q": 24,
+      "answer": "Nalanda",
+      "note": "\"Nalanda, together with the colleges at Vikramasila and Odantapuri, suffered gravely\"",
+      "source": "https://en.wikipedia.org/wiki/Nalanda_mahavihara"
+    },
+    {
+      "q": 25,
+      "answer": "Lakshmana Sena",
+      "note": "octogenarian Sena emperor; Nadia sacked",
+      "source": "https://en.wikipedia.org/wiki/Muhammad_Bakhtiyar_Khalji"
+    },
+    {
+      "q": 26,
+      "answer": "1194",
+      "note": "Jayachandra defeated by the Ghurid army",
+      "source": "https://en.wikipedia.org/wiki/Gahadavala_dynasty"
+    },
+    {
+      "q": 27,
+      "answer": "The Gahadavalas of Kannauj",
+      "note": "Chandradeva the first monarch, sovereign before 1090",
+      "source": "https://en.wikipedia.org/wiki/Gahadavala_dynasty"
+    },
+    {
+      "q": 30,
+      "answer": "Qutb-ud-din Aibak",
+      "note": "founded the Mamluk dynasty after 1206",
+      "source": "https://en.wikipedia.org/wiki/Qutb_ud-Din_Aibak"
+    },
+    {
+      "q": 31,
+      "answer": "Aram Shah",
+      "note": "succeeded Aibak, soon displaced by Iltutmish",
+      "source": "https://en.wikipedia.org/wiki/Qutb_ud-Din_Aibak"
+    },
+    {
+      "q": 33,
+      "answer": "Buddhism declined",
+      "note": "the monastic universities were destroyed",
+      "source": "https://en.wikipedia.org/wiki/Nalanda_mahavihara"
+    },
+    {
+      "q": 34,
+      "answer": "Gold, silver, jewels and slaves",
+      "note": "booty carried to Ghazni",
+      "source": "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni"
+    },
+    {
+      "q": 37,
+      "answer": "Nagarkot, 1009",
+      "note": "\"marched to Nagarkot ... laid siege on the fort\"",
+      "source": "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni"
+    },
+    {
+      "q": 39,
+      "answer": "1025",
+      "note": "the sack of Somnath",
+      "source": "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni"
+    },
+    {
+      "q": 42,
+      "answer": "Qutb-ud-din Aibak",
+      "note": "established Ghurid rule in Delhi and began the Qutb Minar",
+      "source": "https://en.wikipedia.org/wiki/Qutb_Minar"
+    },
+    {
+      "q": 43,
+      "answer": "Muiz-ud-din Muhammad bin Sam",
+      "note": "\"he took the title of Muizzuddin\"",
+      "source": "https://en.wikipedia.org/wiki/Muhammad_of_Ghor"
+    },
+    {
+      "q": 44,
+      "answer": "The Ghaznavid kingdom",
+      "note": "the dynasty ends in 1186 with Ghori's conquest",
+      "source": "https://en.wikipedia.org/wiki/Ghaznavid_Empire"
+    },
+    {
+      "q": 45,
+      "answer": "Ghazni",
+      "note": "capital 977 to 1163, then Lahore to 1186",
+      "source": "https://en.wikipedia.org/wiki/Ghaznavid_Empire"
+    },
+    {
+      "q": 47,
+      "answer": "Rajput states fell one by one",
+      "note": "Prithviraj 1192 and Jayachandra 1194 fought and fell separately",
+      "source": "https://en.wikipedia.org/wiki/Prithviraj_Chauhan"
+    },
+    {
+      "q": 48,
+      "answer": "South India was not a target",
+      "note": "no raid into the south is recorded",
+      "source": "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni"
+    },
+    {
+      "q": 49,
+      "answer": "India divided among warring kingdoms",
+      "note": "Chauhans, Gahadavalas, Senas and Chandellas each held their own territory",
+      "source": "https://en.wikipedia.org/wiki/Gahadavala_dynasty"
+    },
+    {
+      "q": 50,
+      "answer": "Lakshmana Sena",
+      "note": "the Sena emperor when Nadia fell",
+      "source": "https://en.wikipedia.org/wiki/Lakshmana_Sena"
+    },
+    {
+      "q": 52,
+      "answer": "Tahqiq-i-Hind",
+      "note": "the Tarikh al-Hind of Al-Biruni",
+      "source": "https://en.wikipedia.org/wiki/Al-Biruni"
+    },
+    {
+      "q": 53,
+      "answer": "Prithviraj defeated and killed",
+      "note": "captured and summarily executed",
+      "source": "https://en.wikipedia.org/wiki/Prithviraj_Chauhan"
+    }
+  ],
+  "cross_file_duplicate": {
+    "q": 19,
+    "note": "medieval-india.json Q19 asks the same thing, 'Who won the First Battle of Tarain?'. Both files keep the question because nothing may be removed; this is recorded so the duplication is visible at push time."
+  }
+}
