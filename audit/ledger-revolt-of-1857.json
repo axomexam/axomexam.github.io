@@ -1,0 +1,37 @@
+{
+ "batch": 192,
+ "file": "data/content/gk/revolt-of-1857.json",
+ "questions": 70,
+ "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+ "audited_at": "2026-12-15",
+ "gate": "python3 audit/audit_file.py ... --check -> PASS (70/70 clean)",
+ "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 1 reviewed, E 0, F 0",
+ "positions": "python3 audit/answer_positions.py -> PASS",
+ "removal": "python3 audit/no_removal.py -> PASS (70 questions, 280 options, none removed)",
+ "summary": {
+  "scanned": 70,
+  "wrong_found": 1,
+  "fixed": 45,
+  "already_correct": 25,
+  "removed": 0,
+  "factual_wrong": 1,
+  "structural_fixes": 0,
+  "question_level_fixes": 1,
+  "explanation_rewrites": 45,
+  "total_corrections": 46,
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "note": "One doubtful answer: Q49 said the Satara rising was led by the followers of Nana Saheb, which no source supports. Satara's ruling house was deposed in 1848 under the Doctrine of Lapse and the 1857 rising there came from those circles, so the option now says local rebels of the deposed Maratha house. Everything else held: Meerut on 10 May 1857, Mangal Pandey of the 34th, Canning as Governor-General and first Viceroy, Colin Campbell, Hugh Rose at Jhansi and Kotah ki Serai, 17 June 1858 at Gwalior, Ramachandra Pandurang Tope, the Act in August 1858 and Rangoon in 1862. Forty five explanations were tautologies or under the floor. The crosscheck year flag on Q40 is Tilak's 1856 birth year in a question about 1857, which is the point of that option."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857 - Meerut 10 May 1857, leaders by centre, suppression, results",
+  "https://en.wikipedia.org/wiki/Mangal_Pandey - 34th Native Infantry, hanged at Barrackpore 8 April 1857",
+  "https://en.wikipedia.org/wiki/Government_of_India_Act_1858 - Crown rule, Secretary of State, Viceroy",
+  "https://en.wikipedia.org/wiki/Doctrine_of_Lapse - Satara 1848, Jhansi and Nagpur 1854"
+ ],
+ "verification": {
+  "method": "The rebellion article was read for the outbreak, the leaders by centre and the suppression, and the Doctrine of Lapse article for the annexed states and dates. The Satara claim could not be supported and was replaced.",
+  "unverified": 0,
+  "detail": "audit/report-batch-192.md"
+ }
+}
