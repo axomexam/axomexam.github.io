@@ -1,0 +1,42 @@
+{
+ "batch": 177,
+ "file": "data/content/gk/planetary-moons-titan-ganymede-europa.json",
+ "questions": 25,
+ "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+ "audited_at": "2026-12-15",
+ "gate": "python3 audit/audit_file.py ... --check -> PASS (24 clean, 1 advisory)",
+ "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+ "positions": "python3 audit/answer_positions.py -> PASS",
+ "removal": "python3 audit/no_removal.py -> PASS (25 questions, 100 options, none removed)",
+ "summary": {
+  "scanned": 25,
+  "wrong_found": 2,
+  "fixed": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "factual_wrong": 2,
+  "structural_fixes": 50,
+  "question_level_fixes": 2,
+  "explanation_rewrites": 25,
+  "total_corrections": 79,
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "note": "Two moon counts had moved: Jupiter 115 and Saturn 274 as of June 2026, against 90 and 140 in the key. Both questions also used nested 'over X' options, where every higher threshold was true as well, so they now ask for an exclusive band. Fifty answer fields repeated the option as a sentence."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Moons_of_Saturn - 274 confirmed moons as of June 2026, 128 added in 2025",
+  "https://en.wikipedia.org/wiki/Moons_of_Jupiter - 115 known moons (111 besides the Galilean four)",
+  "https://en.wikipedia.org/wiki/Titan_(moon)",
+  "https://en.wikipedia.org/wiki/Ganymede_(moon)",
+  "https://en.wikipedia.org/wiki/Europa_(moon)",
+  "https://en.wikipedia.org/wiki/Callisto_(moon)",
+  "https://en.wikipedia.org/wiki/Enceladus",
+  "https://en.wikipedia.org/wiki/Triton_(moon)",
+  "https://en.wikipedia.org/wiki/Titania_(moon)"
+ ],
+ "verification": {
+  "method": "Full wikitext fetched with audit/wp.py for the two moon-count articles and the individual moons; sizes, discovery dates and mission years were checked against the figures the file already carried.",
+  "unverified": 0,
+  "detail": "audit/report-batch-177.md"
+ }
+}
