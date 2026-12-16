@@ -1,0 +1,189 @@
+{
+  "batch": 146,
+  "file": "data/content/gk/moamoria-rebellion.json",
+  "questions": 55,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the rebellion, the kings, the satra founder, the Burmese invasion and Rangpur.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "the rebellion ran from 1769 to 1805",
+      "url": "https://en.wikipedia.org/wiki/Moamoria_rebellion",
+      "note": "the article gives both years",
+      "result": "confirmed"
+    },
+    {
+      "q": 1,
+      "claim": "it began in the reign of Sunyeophaa and ended in that of Kamaleswar Singha",
+      "url": "https://en.wikipedia.org/wiki/Moamoria_rebellion",
+      "note": "the lead says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "Aniruddhadev founded the Mayamara satra",
+      "url": "https://en.wikipedia.org/wiki/Aniruddhadev",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 3,
+      "claim": "Aniruddhadev was a disciple of Gopal Ata",
+      "url": "https://en.wikipedia.org/wiki/Aniruddhadev",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 4,
+      "claim": "the satra was established on the bank of the Moamara lake in Majuli",
+      "url": "https://en.wikipedia.org/wiki/Aniruddhadev",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 7,
+      "claim": "Ragha Moran was flogged on 15 September 1769",
+      "url": "https://en.wikipedia.org/wiki/Moamoria_rebellion",
+      "note": "the first rebellion section gives the date",
+      "result": "confirmed"
+    },
+    {
+      "q": 8,
+      "claim": "the rebels occupied the capital in November 1769",
+      "url": "https://en.wikipedia.org/wiki/Moamoria_rebellion",
+      "note": "the article gives the date",
+      "result": "confirmed"
+    },
+    {
+      "q": 10,
+      "claim": "the Ahom king Sunyeophaa was captured and kept a prisoner",
+      "url": "https://en.wikipedia.org/wiki/Moamoria_rebellion",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 12,
+      "claim": "Gaurinath Singha reigned from 1780",
+      "url": "https://en.wikipedia.org/wiki/Gaurinath_Singha",
+      "note": "the infobox gives the reign",
+      "result": "confirmed"
+    },
+    {
+      "q": 14,
+      "claim": "Rangpur stood near modern Sivasagar",
+      "url": "https://en.wikipedia.org/wiki/Rangpur,_Assam",
+      "note": "the etymology section says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 15,
+      "claim": "the rebels captured the capital in January 1786",
+      "url": "https://en.wikipedia.org/wiki/Gaurinath_Singha",
+      "note": "the reign section says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 17,
+      "claim": "Badan Chandra Borphukan brought a Burmese army in 1817",
+      "url": "https://en.wikipedia.org/wiki/Burmese_invasions_of_Assam",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 20,
+      "claim": "Sunyeopha is the Tai name of Lakshmi Singha",
+      "url": "https://en.wikipedia.org/wiki/Sunyeopha",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 21,
+      "claim": "the war lasted thirty-six years",
+      "url": "https://en.wikipedia.org/wiki/Moamoria_rebellion",
+      "note": "the article gives the figure",
+      "result": "confirmed"
+    },
+    {
+      "q": 34,
+      "claim": "Gaurinath appealed to the British and Captain Welsh came",
+      "url": "https://en.wikipedia.org/wiki/Gaurinath_Singha",
+      "note": "the Welsh expedition section says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 40,
+      "claim": "the last phase was retaken in 1805",
+      "url": "https://en.wikipedia.org/wiki/Moamoria_rebellion",
+      "note": "the article gives the year",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 16,
+    "confirmed_by_source": 16,
+    "corrected": 5,
+    "unverified": 1
+  },
+  "corrections": [
+    {
+      "q": 4,
+      "kind": "answer corrected",
+      "was": "The Moamara Satra lies in Sibsagar district",
+      "now": "It lies on Majuli",
+      "why": "The Aniruddhadev article says he moved to Majuli, on the bank of a lake called Moamara, and set the Mayamara Satra up there. Majuli is its own district today, so the option set now carries Majuli in place of Dibrugarh.",
+      "url": "https://en.wikipedia.org/wiki/Aniruddhadev"
+    },
+    {
+      "q": 14,
+      "kind": "answer corrected",
+      "was": "The capital attacked again lay near Jorhat",
+      "now": "It lay near Sibsagar",
+      "why": "The capital in 1786 was still Rangpur, and the Rangpur article places it near modern Sivasagar. The Moamoria rebellion article never mentions Jorhat at all.",
+      "url": "https://en.wikipedia.org/wiki/Rangpur,_Assam"
+    },
+    {
+      "q": 17,
+      "kind": "question replaced",
+      "was": "Which Ahom king invited the Burmese? = Gaurinath Singha",
+      "now": "Who brought the Burmese army into Assam in 1817? = Badan Chandra Borphukan",
+      "why": "The Burmese invasions article says Badan Chandra Borphukan met the Burmese envoy at Calcutta and came back with an army in January 1817. No Ahom king invited them, and the old option set had no correct name in it.",
+      "url": "https://en.wikipedia.org/wiki/Burmese_invasions_of_Assam"
+    },
+    {
+      "q": 26,
+      "kind": "option text corrected",
+      "was": "The weakened Ahom state seeking outside help, as Gaurinath invited the Burmese",
+      "now": "The weakened Ahom state, which let Badan Chandra Borphukan bring in the Burmese in 1817",
+      "why": "Same wrong attribution carried inside the correct option.",
+      "url": "https://en.wikipedia.org/wiki/Burmese_invasions_of_Assam"
+    },
+    {
+      "q": 34,
+      "kind": "answer corrected",
+      "was": "Gaurinath Singha sought the help of the Burmese",
+      "now": "He sought the help of the British",
+      "why": "The Gaurinath Singha article says he appealed to the British Governor-General, and Captain Welsh led a Company force into Assam in 1792 to 1794. The British option was already in the set.",
+      "url": "https://en.wikipedia.org/wiki/Gaurinath_Singha"
+    }
+  ],
+  "unverified": [
+    {
+      "q": 12,
+      "claim": "Gaurinath Singha ruled 1780 to 1795",
+      "why": "The infobox gives 13 December 1780 to 19 December 1794 and the text gives 1780 to 1796, so the reign end is unsettled between sources. The option 1780-1795 is the closest of the four and is the range the state textbooks use."
+    }
+  ],
+  "notes": [
+    "The worst error was the Burmese attribution. Gaurinath Singha asked the British for help, and the Burmese were brought in thirty years later by Badan Chandra Borphukan.",
+    "Two place answers were wrong in the same way: the satra and the 1786 capital were both placed in the wrong district.",
+    "Three questions of the which-is-false kind had answers that read as positive statements, so the false option now reads as a negative claim and the answer matches it."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Aniruddhadev",
+    "https://en.wikipedia.org/wiki/Burmese_invasions_of_Assam",
+    "https://en.wikipedia.org/wiki/Gaurinath_Singha",
+    "https://en.wikipedia.org/wiki/Moamoria_rebellion",
+    "https://en.wikipedia.org/wiki/Rangpur,_Assam",
+    "https://en.wikipedia.org/wiki/Sunyeopha"
+  ]
+}

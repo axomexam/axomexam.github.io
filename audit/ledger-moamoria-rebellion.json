@@ -1,0 +1,39 @@
+{
+  "batch": 146,
+  "file": "data/content/gk/moamoria-rebellion.json",
+  "questions": 55,
+  "shape": "question_en/as, answer_en/as, options_en/as, correct, explanation_en/as",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (55/55 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 55,
+    "wrong_found": 5,
+    "fixed": 55,
+    "already_correct": 50,
+    "removed": 0,
+    "factual_wrong": 5,
+    "structural_fixes": 20,
+    "question_level_fixes": 3,
+    "explanation_rewrites": 55,
+    "total_corrections": 58,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Five wrong answers: the Burmese invitation was pinned on Gaurinath Singha instead of Badan Chandra Borphukan, Gaurinath was said to have sought Burmese help instead of British, the satra was placed in Sibsagar instead of Majuli, and the 1786 capital was placed near Jorhat instead of Sivasagar."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Aniruddhadev",
+    "https://en.wikipedia.org/wiki/Burmese_invasions_of_Assam",
+    "https://en.wikipedia.org/wiki/Gaurinath_Singha",
+    "https://en.wikipedia.org/wiki/Moamoria_rebellion",
+    "https://en.wikipedia.org/wiki/Rangpur,_Assam",
+    "https://en.wikipedia.org/wiki/Sunyeopha"
+  ],
+  "verification": {
+    "file": "audit/verified-moamoria-rebellion.json",
+    "high_risk": 16,
+    "confirmed_by_source": 16,
+    "corrected": 5,
+    "unverified": 1
+  }
+}
