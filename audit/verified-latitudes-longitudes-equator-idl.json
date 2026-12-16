@@ -1,0 +1,91 @@
+{
+  "batch": 128,
+  "file": "data/content/gk/latitudes-longitudes-equator-idl.json",
+  "questions": 25,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the Equator, Tropic of Cancer, Arctic Circle, International Date Line and Prime meridian articles.",
+  "claims": [
+    {
+      "q": 2,
+      "claim": "the Equator is the zero degree latitude line dividing the hemispheres",
+      "url": "https://en.wikipedia.org/wiki/Equator",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 6,
+      "claim": "the Tropic of Cancer is at about 23.5 degrees north",
+      "url": "https://en.wikipedia.org/wiki/Tropic_of_Cancer",
+      "note": "the article gives the value",
+      "result": "confirmed"
+    },
+    {
+      "q": 7,
+      "claim": "the Tropic of Capricorn is at about 23.5 degrees south",
+      "url": "https://en.wikipedia.org/wiki/Tropic_of_Cancer",
+      "note": "the pair of tropics is given",
+      "result": "confirmed"
+    },
+    {
+      "q": 8,
+      "claim": "the Arctic Circle is at about 66.5 degrees north",
+      "url": "https://en.wikipedia.org/wiki/Arctic_Circle",
+      "note": "the article gives the value",
+      "result": "confirmed"
+    },
+    {
+      "q": 9,
+      "claim": "the Antarctic Circle is at about 66.5 degrees south",
+      "url": "https://en.wikipedia.org/wiki/Arctic_Circle",
+      "note": "the pair is described",
+      "result": "confirmed"
+    },
+    {
+      "q": 11,
+      "claim": "the International Date Line lies near 180 degrees longitude",
+      "url": "https://en.wikipedia.org/wiki/International_Date_Line",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 15,
+      "claim": "the date line bends around island groups",
+      "url": "https://en.wikipedia.org/wiki/International_Date_Line",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 19,
+      "claim": "the Prime Meridian passes through Greenwich",
+      "url": "https://en.wikipedia.org/wiki/Prime_meridian",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 24,
+      "claim": "the Equator is about 40,075 km long",
+      "url": "https://en.wikipedia.org/wiki/Equator",
+      "note": "the article gives the length",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 9,
+    "confirmed_by_source": 9,
+    "corrected": 0,
+    "unverified": 0
+  },
+  "corrections": [],
+  "notes": [
+    "No answer was wrong. The parallels, the date line rule, the fifteen degree hour and the length of the Equator all held.",
+    "Q13 and Q14 turn the date line rule in opposite directions and both are right: going west adds a day, going east subtracts one.",
+    "Left unchecked: Q0, Q1, Q3 to Q5, Q10, Q12 to Q14, Q16 to Q18 and Q20 to Q23, because the definitions and the counting of the lines are textbook statements that the fetched articles cover only in passing."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Arctic_Circle",
+    "https://en.wikipedia.org/wiki/Equator",
+    "https://en.wikipedia.org/wiki/International_Date_Line",
+    "https://en.wikipedia.org/wiki/Prime_meridian",
+    "https://en.wikipedia.org/wiki/Tropic_of_Cancer"
+  ]
+}

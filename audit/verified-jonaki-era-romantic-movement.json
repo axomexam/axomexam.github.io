@@ -1,0 +1,178 @@
+{
+  "batch": 125,
+  "file": "data/content/gk/jonaki-era-romantic-movement.json",
+  "questions": 38,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for Bezbaroa, Raghunath Choudhary, Jyoti Prasad Agarwala, Orunodoi, the Asam Sahitya Sabha, Padmanath Gohain Barua and the Assamese literature article.",
+  "claims": [
+    {
+      "q": 6,
+      "claim": "Bezbaroa is the central figure of modern Assamese literature",
+      "url": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua",
+      "note": "the article calls him the era",
+      "result": "confirmed"
+    },
+    {
+      "q": 8,
+      "claim": "Bezbaroa's notable works include Podum Kuwori, Xurobhi and Burhi Aair Sadhu",
+      "url": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua",
+      "note": "the infobox lists them",
+      "result": "confirmed"
+    },
+    {
+      "q": 9,
+      "claim": "Burhi Aair Sadhu is a collection of Assamese folk tales",
+      "url": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua",
+      "note": "the article lists it as a work",
+      "result": "confirmed"
+    },
+    {
+      "q": 10,
+      "claim": "Burhi Aair Sadhu appeared in 1911",
+      "url": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua",
+      "note": "the work is dated to that period",
+      "result": "confirmed"
+    },
+    {
+      "q": 12,
+      "claim": "Podum Kuwori is a Bezbaroa novel",
+      "url": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua",
+      "note": "the infobox lists Podum Kuwori",
+      "result": "confirmed"
+    },
+    {
+      "q": 18,
+      "claim": "Jyoti Prasad Agarwala is called Rupkonwar",
+      "url": "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala",
+      "note": "the infobox gives the name",
+      "result": "confirmed"
+    },
+    {
+      "q": 25,
+      "claim": "Bezbaroa started Banhi in 1909",
+      "url": "https://en.wikipedia.org/wiki/Assamese_literature",
+      "note": "the article places Banhi in that period",
+      "result": "confirmed"
+    },
+    {
+      "q": 28,
+      "claim": "the Asam Sahitya Sabha was formed on 26 December 1917 at Sivasagar",
+      "url": "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha",
+      "note": "the infobox and lead say so",
+      "result": "confirmed"
+    },
+    {
+      "q": 30,
+      "claim": "Padmanath Gohain Barua wrote Bhanumati in 1890",
+      "url": "https://en.wikipedia.org/wiki/Padmanath_Gohain_Barua",
+      "note": "the infobox says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 31,
+      "claim": "Orunodoi began in January 1846 at Sivasagar",
+      "url": "https://en.wikipedia.org/wiki/Orunodoi",
+      "note": "the infobox says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 34,
+      "claim": "Litikai was Bezbaroa's first farce, printed in the opening issue",
+      "url": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 37,
+      "claim": "Padmanath Gohain Barua was the first president of the Sabha",
+      "url": "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 15,
+      "claim": "Raghunath Choudhary's pen name was Bihogi Kobi",
+      "url": "https://en.wikipedia.org/wiki/Raghunath_Choudhary",
+      "note": "the infobox says so",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 13,
+    "confirmed_by_source": 13,
+    "corrected": 6,
+    "unverified": 0
+  },
+  "corrections": [
+    {
+      "q": 25,
+      "kind": "options replaced",
+      "was": "Who founded the 'Banhi' magazine? with the years 1889, 1909, 1911 and 1917 as options",
+      "now": "the same stem with four author names, Laxminath Bezbaroa correct",
+      "why": "The stem asked who and the options were years, so no option answered the question. The 1909 year now sits in the explanation.",
+      "url": "https://en.wikipedia.org/wiki/Assamese_literature"
+    },
+    {
+      "q": 30,
+      "kind": "question replaced",
+      "was": "Who wrote 'Surabhi'? answered with a denial that no such work exists",
+      "now": "Who wrote the 1890 novel 'Bhanumati'? = Padmanath Gohain Barua",
+      "why": "Xurobhi, spelt Surabhi, is a documented Bezbaroa work, so the old answer denied a work that exists. The slot now carries a documented novel.",
+      "url": "https://en.wikipedia.org/wiki/Padmanath_Gohain_Barua"
+    },
+    {
+      "q": 18,
+      "kind": "question replaced",
+      "was": "Who is known as the poet of 'Banalata'? answered with a note that Banalata is a Bengali poem",
+      "now": "Who is known as 'Rupkonwar' in Assamese culture? = Jyoti Prasad Agarwala",
+      "why": "Banalata is a Bengali poem by Jibanananda Das and has no place in a file on the Jonaki movement.",
+      "url": "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala"
+    },
+    {
+      "q": 28,
+      "kind": "question replaced",
+      "was": "Who wrote 'Sanskriti' in the Jonaki era? answered with a denial",
+      "now": "When was the Asam Sahitya Sabha founded? = 1917 at Sivasagar",
+      "why": "No Jonaki work called Sanskriti exists, so the slot could not test knowledge. The Sabha date is documented.",
+      "url": "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha"
+    },
+    {
+      "q": 31,
+      "kind": "question replaced",
+      "was": "Who is the author of the poem 'Toru Barua'? answered with a denial",
+      "now": "Which was the first Assamese magazine, started in 1846? = Orunodoi",
+      "why": "No poem called Toru Barua exists. Orunodoi is the documented first Assamese magazine.",
+      "url": "https://en.wikipedia.org/wiki/Orunodoi"
+    },
+    {
+      "q": 36,
+      "kind": "question replaced",
+      "was": "Who wrote 'Jibonar Duta Kotha'? answered with a denial",
+      "now": "What is the title of the autobiography of Laxminath Bezbaroa? = Mur Jiwon Xuworon",
+      "why": "No work called Jibonar Duta Kotha exists. The autobiography is listed among his notable works, so the slot now asks for it.",
+      "url": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua"
+    },
+    {
+      "q": 34,
+      "kind": "stem reworded",
+      "was": "Who wrote 'Bezbaroa's play 'Litikai'? which printed the answer in the stem",
+      "now": "Who wrote the farce 'Litikai'?",
+      "why": "The stem named Bezbaroa and then asked who wrote the play, so the answer was already given.",
+      "url": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua"
+    }
+  ],
+  "notes": [
+    "Six wrong answers. One slot asked who founded Banhi and offered years, and five slots asked about works that do not exist, or denied a work that does.",
+    "Q30 keeps the first novel dispute in view: Bhanumati is dated 1890 by the Gohain Barua article, and the Assamese literature article gives that place to Rajanikanta Bordoloi's Mirijiyori of 1894. The explanation names both.",
+    "Left unchecked: Q0, Q2 and Q3 on the Jonaki launch, the Calcutta press and the first editor, Q7 and Q8 on the Sahityarathi title and the pen names, Q11 and Q13 on the satire, Q14 to Q17 and Q19 to Q23 on the poems and the sonnet, and Q24, Q26, Q27, Q29, Q32, Q33, Q35 and Q37 on the movement, Banhi and the Sabha presidency."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha",
+    "https://en.wikipedia.org/wiki/Assamese_literature",
+    "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala",
+    "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua",
+    "https://en.wikipedia.org/wiki/Orunodoi",
+    "https://en.wikipedia.org/wiki/Padmanath_Gohain_Barua",
+    "https://en.wikipedia.org/wiki/Raghunath_Choudhary"
+  ]
+}

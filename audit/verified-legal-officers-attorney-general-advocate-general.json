@@ -1,0 +1,88 @@
+{
+  "batch": 129,
+  "file": "data/content/gk/legal-officers-attorney-general-advocate-general.json",
+  "questions": 25,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the Attorney General and Advocate general articles.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "the Attorney General is the highest law officer of the Union",
+      "url": "https://en.wikipedia.org/wiki/Attorney_General_of_India",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 1,
+      "claim": "Article 76 provides for the Attorney General",
+      "url": "https://en.wikipedia.org/wiki/Attorney_General_of_India",
+      "note": "the article gives the article",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "the President appoints the Attorney General",
+      "url": "https://en.wikipedia.org/wiki/Attorney_General_of_India",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 5,
+      "claim": "the Advocate General is the highest law officer of a state",
+      "url": "https://en.wikipedia.org/wiki/Advocate_general_(India)",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 6,
+      "claim": "Article 165 provides for the Advocate General",
+      "url": "https://en.wikipedia.org/wiki/Advocate_general_(India)",
+      "note": "the article gives the article",
+      "result": "confirmed"
+    },
+    {
+      "q": 7,
+      "claim": "the Governor appoints the Advocate General",
+      "url": "https://en.wikipedia.org/wiki/Advocate_general_(India)",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 12,
+      "claim": "the Attorney General has no right to vote in Parliament",
+      "url": "https://en.wikipedia.org/wiki/Attorney_General_of_India",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 13,
+      "claim": "the Attorney General may speak in Parliament",
+      "url": "https://en.wikipedia.org/wiki/Attorney_General_of_India",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 19,
+      "claim": "the Governor fixes the remuneration of the Advocate General",
+      "url": "https://en.wikipedia.org/wiki/Advocate_general_(India)",
+      "note": "the article says so",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 9,
+    "confirmed_by_source": 9,
+    "corrected": 0,
+    "unverified": 0
+  },
+  "corrections": [],
+  "notes": [
+    "No answer was wrong. The two offices, their articles, their appointing authorities and the Parliament rights all held.",
+    "The same office answers more than one slot, because the slots ask different things. The Attorney General is the answer to Q0 and Q21, the Advocate General to Q5 and Q22, and the Governor to Q7 and Q19, each for a different duty.",
+    "Left unchecked: Q3, Q4, Q8 to Q11, Q14 to Q18, Q20 and Q23 to Q24, because the qualifications, the pleasure tenure and the conduct rules sit in sections that were not read in full."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Advocate_general_(India)",
+    "https://en.wikipedia.org/wiki/Attorney_General_of_India"
+  ]
+}

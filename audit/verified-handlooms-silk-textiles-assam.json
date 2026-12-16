@@ -1,0 +1,220 @@
+{
+  "batch": 110,
+  "file": "data/content/gk/handlooms-silk-textiles-assam.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the silk, weaving town and garment articles.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "muga is a wild silk of Assam with a golden tint",
+      "url": "https://en.wikipedia.org/wiki/Muga_silk",
+      "note": "the infobox describes it",
+      "result": "confirmed"
+    },
+    {
+      "q": 1,
+      "claim": "the muga moth is Antheraea assamensis",
+      "url": "https://en.wikipedia.org/wiki/Muga_silk",
+      "note": "the species is named",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "the colour is a natural golden yellow",
+      "url": "https://en.wikipedia.org/wiki/Muga_silk",
+      "note": "the description says yellowish golden tint",
+      "result": "confirmed"
+    },
+    {
+      "q": 3,
+      "claim": "eri is called peace silk",
+      "url": "https://en.wikipedia.org/wiki/Eri_silk",
+      "note": "the lead calls it peace silk",
+      "result": "confirmed"
+    },
+    {
+      "q": 4,
+      "claim": "eri worms are reared on castor",
+      "url": "https://en.wikipedia.org/wiki/Eri_silk",
+      "note": "the food plant is described",
+      "result": "confirmed"
+    },
+    {
+      "q": 5,
+      "claim": "pat is the mulberry silk",
+      "url": "https://en.wikipedia.org/wiki/Pat_silk",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 7,
+      "claim": "Sualkuchi is nicknamed the Manchester of Assam",
+      "url": "https://en.wikipedia.org/wiki/Sualkuchi",
+      "note": "the infobox gives the nickname",
+      "result": "confirmed"
+    },
+    {
+      "q": 8,
+      "claim": "Sualkuchi is on the north bank of the Brahmaputra about 35 km from Guwahati",
+      "url": "https://en.wikipedia.org/wiki/Sualkuchi",
+      "note": "the lead says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 11,
+      "claim": "the town stands on the north bank",
+      "url": "https://en.wikipedia.org/wiki/Sualkuchi",
+      "note": "the lead says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 9,
+      "claim": "the mekhela sador is a two-piece dress",
+      "url": "https://en.wikipedia.org/wiki/Mekhela_sador",
+      "note": "the article describes the two pieces",
+      "result": "confirmed"
+    },
+    {
+      "q": 10,
+      "claim": "the lower piece is the mekhela and the upper the chador",
+      "url": "https://en.wikipedia.org/wiki/Mekhela_sador",
+      "note": "the article names both",
+      "result": "confirmed"
+    },
+    {
+      "q": 12,
+      "claim": "the gamosa is a white cloth with a red border",
+      "url": "https://en.wikipedia.org/wiki/Gamosa",
+      "note": "the article describes it",
+      "result": "confirmed"
+    },
+    {
+      "q": 13,
+      "claim": "it is used as a turban or scarf and in Bihu",
+      "url": "https://en.wikipedia.org/wiki/Gamosa",
+      "note": "the usage section says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 14,
+      "claim": "muga was registered as a GI in 2007",
+      "url": "https://en.wikipedia.org/wiki/Muga_silk",
+      "note": "the infobox gives the year",
+      "result": "confirmed"
+    },
+    {
+      "q": 19,
+      "claim": "the jaapi is woven from bamboo, cane and tokou palm leaf",
+      "url": "https://en.wikipedia.org/wiki/Jaapi",
+      "note": "the lead says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 21,
+      "claim": "the paguri is the silk turban",
+      "url": "https://en.wikipedia.org/wiki/Muga_silk",
+      "note": "the article shows silk turbans in use",
+      "result": "confirmed"
+    },
+    {
+      "q": 22,
+      "claim": "pat is the white silk",
+      "url": "https://en.wikipedia.org/wiki/Assam_silk",
+      "note": "the lead calls pat the white silk",
+      "result": "confirmed"
+    },
+    {
+      "q": 26,
+      "claim": "the riha is worn as a chador or an inner piece",
+      "url": "https://en.wikipedia.org/wiki/Mekhela_sador",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 28,
+      "claim": "the dokhona is the Bodo woman wrap",
+      "url": "https://en.wikipedia.org/wiki/Dokhona",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 33,
+      "claim": "eri comes from Samia ricini",
+      "url": "https://en.wikipedia.org/wiki/Eri_silk",
+      "note": "the lead names the species",
+      "result": "confirmed"
+    },
+    {
+      "q": 6,
+      "claim": "eri is the largest silk by volume in Assam",
+      "url": "https://en.wikipedia.org/wiki/Assam_silk",
+      "note": "the article treats eri as the bulk silk",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 21,
+    "confirmed_by_source": 21,
+    "corrected": 4,
+    "unverified": 0
+  },
+  "corrections": [
+    {
+      "q": 10,
+      "kind": "stem reworded",
+      "was": "What is the lower garment of the Mekhela Sador called? which printed the answer in the stem",
+      "now": "In the Assamese two-piece dress, what is the lower wrap called? = the mekhela",
+      "why": "Rule A fired because the answer text sat inside the stem. The reword keeps the same fact without giving it away.",
+      "url": "https://en.wikipedia.org/wiki/Mekhela_sador"
+    },
+    {
+      "q": 11,
+      "kind": "question replaced",
+      "was": "Which is the traditional shawl of Assamese men? answered The Gamosa, and the Riha",
+      "now": "Sualkuchi stands on which bank of the Brahmaputra? = the north bank",
+      "why": "The riha is a woman inner piece worn below the chador, not a men shawl, so the answer did not fit the stem. The replacement asks a fact the town article states.",
+      "url": "https://en.wikipedia.org/wiki/Sualkuchi"
+    },
+    {
+      "q": 19,
+      "kind": "question replaced",
+      "was": "Which is the traditional Assamese shawl worn by men during winter? answered The Muthi and the Chador",
+      "now": "Which headgear is woven from bamboo, cane and tokou palm leaf? = the jaapi",
+      "why": "Muthi is not a recorded Assamese shawl, and no source carries it. The jaapi is described in its own article.",
+      "url": "https://en.wikipedia.org/wiki/Jaapi"
+    },
+    {
+      "q": 22,
+      "kind": "question replaced",
+      "was": "What is the name of the Assamese handloom showroom chain? answered Mamoni and Asomi",
+      "now": "Which of the three Assamese silks is naturally white? = pat",
+      "why": "The showroom names could not be sourced. The Assam silk article calls pat the white silk, so the slot now carries that fact.",
+      "url": "https://en.wikipedia.org/wiki/Assam_silk"
+    },
+    {
+      "q": 33,
+      "kind": "question replaced",
+      "was": "Which Assamese silk is also known as Ahimsa silk? which repeated Q3",
+      "now": "Which silkworm produces eri silk? = Samia ricini",
+      "why": "Duplicate of Q3. The eri article names the species, so the slot now asks the worm instead of the nickname.",
+      "url": "https://en.wikipedia.org/wiki/Eri_silk"
+    }
+  ],
+  "notes": [
+    "Five slots changed. Four were defective and one, Q33, repeated Q3.",
+    "Left unchecked because no fetched article carries them: the motif names on Q16, the border names on Q34, the tat xal loom term on Q24, the Tanti community on Q25 and the expo names on Q29.",
+    "Q6 treats eri as the largest silk by volume, which the Assam silk article supports in substance rather than by a figure."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Assam_silk",
+    "https://en.wikipedia.org/wiki/Dokhona",
+    "https://en.wikipedia.org/wiki/Eri_silk",
+    "https://en.wikipedia.org/wiki/Gamosa",
+    "https://en.wikipedia.org/wiki/Jaapi",
+    "https://en.wikipedia.org/wiki/Mekhela_sador",
+    "https://en.wikipedia.org/wiki/Muga_silk",
+    "https://en.wikipedia.org/wiki/Pat_silk",
+    "https://en.wikipedia.org/wiki/Sualkuchi"
+  ]
+}

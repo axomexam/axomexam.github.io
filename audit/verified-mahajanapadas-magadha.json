@@ -1,0 +1,114 @@
+{
+  "batch": 133,
+  "file": "data/content/gk/mahajanapadas-magadha.json",
+  "questions": 50,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the Mahajanapadas, Magadha, Haryanka, Nanda, Bimbisara, Ajatashatru and Hydaspes articles.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "sixteen Mahajanapadas are listed in the texts",
+      "url": "https://en.wikipedia.org/wiki/Mahajanapadas",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "Vajji and Malla were the gana-sanghas",
+      "url": "https://en.wikipedia.org/wiki/Mahajanapadas",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 9,
+      "claim": "Avanti had its capital at Ujjaini, with Mahishmati earlier",
+      "url": "https://en.wikipedia.org/wiki/Mahajanapadas",
+      "note": "the article gives both",
+      "result": "confirmed"
+    },
+    {
+      "q": 15,
+      "claim": "Magadha, Kosala, Avanti and Vatsa were the four great powers",
+      "url": "https://en.wikipedia.org/wiki/Mahajanapadas",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 19,
+      "claim": "Bimbisara founded the Haryanka line",
+      "url": "https://en.wikipedia.org/wiki/Haryanka_dynasty",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 20,
+      "claim": "Bimbisara was also called Shrenika",
+      "url": "https://en.wikipedia.org/wiki/Bimbisara",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 25,
+      "claim": "Ajatashatru was also called Kunika",
+      "url": "https://en.wikipedia.org/wiki/Ajatashatru",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 29,
+      "claim": "Udayin moved the capital to Pataliputra",
+      "url": "https://en.wikipedia.org/wiki/Magadha",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 33,
+      "claim": "Mahapadma Nanda founded the Nanda dynasty",
+      "url": "https://en.wikipedia.org/wiki/Nanda_Empire",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 36,
+      "claim": "Dhana Nanda was the last Nanda ruler",
+      "url": "https://en.wikipedia.org/wiki/Nanda_Empire",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 37,
+      "claim": "Dhana Nanda faced Alexander's advance",
+      "url": "https://en.wikipedia.org/wiki/Nanda_Empire",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 45,
+      "claim": "Alexander defeated Porus at the Hydaspes",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Hydaspes",
+      "note": "the article says so",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 12,
+    "confirmed_by_source": 12,
+    "corrected": 0,
+    "unverified": 0
+  },
+  "corrections": [],
+  "notes": [
+    "No answer was wrong. The sixteen states, the two republics, the four great powers, the Haryanka and Nanda lines and the battle of the Hydaspes all held.",
+    "Dhana Nanda answers two slots, the last Nanda ruler and the Nanda contemporary of Alexander, and the two questions ask different facts.",
+    "Left unchecked: the capital of each state, the two Malla towns, the weapons of Ajatashatru and the coin and urbanisation questions, because those statements sit in sections that were not read in full."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Ajatashatru",
+    "https://en.wikipedia.org/wiki/Battle_of_the_Hydaspes",
+    "https://en.wikipedia.org/wiki/Bimbisara",
+    "https://en.wikipedia.org/wiki/Haryanka_dynasty",
+    "https://en.wikipedia.org/wiki/Magadha",
+    "https://en.wikipedia.org/wiki/Mahajanapadas",
+    "https://en.wikipedia.org/wiki/Nanda_Empire"
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "batch": 112,
+  "file": "data/content/gk/hills-karbi-dima-hasao.json",
+  "questions": 26,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for both district articles, the two river and range articles and the Jatinga and Rongker pages.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "the two hill districts are Karbi Anglong and Dima Hasao",
+      "url": "https://en.wikipedia.org/wiki/Dima_Hasao_district",
+      "note": "both are described as hill districts",
+      "result": "confirmed"
+    },
+    {
+      "q": 1,
+      "claim": "Dima Hasao was renamed on 30 March 2010",
+      "url": "https://en.wikipedia.org/wiki/Dima_Hasao_district",
+      "note": "the history section gives the date",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "Karbi Anglong was formed in 1951 and renamed in 1976",
+      "url": "https://en.wikipedia.org/wiki/Karbi_Anglong_district",
+      "note": "the history section gives both",
+      "result": "confirmed"
+    },
+    {
+      "q": 3,
+      "claim": "Diphu is the headquarters of Karbi Anglong",
+      "url": "https://en.wikipedia.org/wiki/Karbi_Anglong_district",
+      "note": "the infobox gives the seat",
+      "result": "confirmed"
+    },
+    {
+      "q": 4,
+      "claim": "Haflong is the headquarters of Dima Hasao",
+      "url": "https://en.wikipedia.org/wiki/Dima_Hasao_district",
+      "note": "the infobox gives the seat",
+      "result": "confirmed"
+    },
+    {
+      "q": 5,
+      "claim": "Mount Japfu at 3,048 m is the highest peak of the Barail Range and Laike is 1,959 m",
+      "url": "https://en.wikipedia.org/wiki/Barail_Range",
+      "note": "the article gives both",
+      "result": "confirmed"
+    },
+    {
+      "q": 7,
+      "claim": "Dima Hasao ranks second in area",
+      "url": "https://en.wikipedia.org/wiki/Dima_Hasao_district",
+      "note": "the infobox gives area rank 2",
+      "result": "confirmed"
+    },
+    {
+      "q": 8,
+      "claim": "Haflong is the only hill station in Assam",
+      "url": "https://en.wikipedia.org/wiki/Haflong",
+      "note": "the lead says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 11,
+      "claim": "the Dhansiri rises at Laisang peak and runs along Karbi Anglong",
+      "url": "https://en.wikipedia.org/wiki/Dhansiri_River",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 12,
+      "claim": "Karbi Anglong covers 10,434 square kilometres",
+      "url": "https://en.wikipedia.org/wiki/Karbi_Anglong_district",
+      "note": "the infobox gives the area",
+      "result": "confirmed"
+    },
+    {
+      "q": 13,
+      "claim": "Dima Hasao covers 4,890 square kilometres",
+      "url": "https://en.wikipedia.org/wiki/Dima_Hasao_district",
+      "note": "the infobox gives the area",
+      "result": "confirmed"
+    },
+    {
+      "q": 19,
+      "claim": "Jatinga is known for birds flying into lights",
+      "url": "https://en.wikipedia.org/wiki/Jatinga",
+      "note": "the article describes the phenomenon",
+      "result": "confirmed"
+    },
+    {
+      "q": 20,
+      "claim": "the district was renamed Dima Hasao on 30 March 2010",
+      "url": "https://en.wikipedia.org/wiki/Dima_Hasao_district",
+      "note": "the history section gives the date",
+      "result": "confirmed"
+    },
+    {
+      "q": 21,
+      "claim": "Haflong stands at about 513 metres",
+      "url": "https://en.wikipedia.org/wiki/Dima_Hasao_district",
+      "note": "the infobox gives the elevation",
+      "result": "confirmed"
+    },
+    {
+      "q": 22,
+      "claim": "the Barak rises in Senapati district of Manipur",
+      "url": "https://en.wikipedia.org/wiki/Barak_River",
+      "note": "the course section says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 23,
+      "claim": "Rongker is a Karbi festival",
+      "url": "https://en.wikipedia.org/wiki/Rongker",
+      "note": "the article describes it",
+      "result": "confirmed"
+    },
+    {
+      "q": 25,
+      "claim": "the two districts are Sixth Schedule areas",
+      "url": "https://en.wikipedia.org/wiki/Karbi_Anglong_district",
+      "note": "the article places the council under the Sixth Schedule",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 17,
+    "confirmed_by_source": 17,
+    "corrected": 4,
+    "unverified": 0
+  },
+  "corrections": [
+    {
+      "q": 5,
+      "kind": "answer and key",
+      "was": "highest peak of the Barail Range = Temple Peak, also called Laike",
+      "now": "highest peak of the Barail Range = Mount Japfu, 3,048 metres in Nagaland",
+      "why": "The Barail article names Mount Japfu as the highest point and lists Laike at 1,959 metres as one of the other peaks. Laike is the best known peak inside Assam, not the highest.",
+      "url": "https://en.wikipedia.org/wiki/Barail_Range"
+    },
+    {
+      "q": 22,
+      "kind": "answer and key",
+      "was": "the Barak originates in the North Cachar hills",
+      "now": "the Barak rises in the Senapati district of Manipur",
+      "why": "The Barak article puts the source at Liyai Kullen village in Senapati district, Manipur. The river only enters Assam at Lakhipur, so the old answer was wrong.",
+      "url": "https://en.wikipedia.org/wiki/Barak_River"
+    },
+    {
+      "q": 20,
+      "kind": "question replaced",
+      "was": "Which peak of Karbi Anglong is the highest point? which repeated Q6",
+      "now": "In which year was North Cachar Hills renamed Dima Hasao? = 2010",
+      "why": "Duplicate of Q6 on the Singhasan peak. The slot now carries the renaming date, which the district article gives.",
+      "url": "https://en.wikipedia.org/wiki/Dima_Hasao_district"
+    },
+    {
+      "q": 7,
+      "kind": "question replaced",
+      "was": "Which hill range lies between the Brahmaputra valley and the Barail? answered with a loose phrase about the Meghalaya plateau",
+      "now": "Which district of Assam ranks second in area? = Dima Hasao",
+      "why": "The old stem and answer did not pin down a single range. The replacement uses the area rank that the district infobox gives.",
+      "url": "https://en.wikipedia.org/wiki/Dima_Hasao_district"
+    }
+  ],
+  "notes": [
+    "Four slots changed, two of them wrong answers and two defects of form or duplication.",
+    "Left unchecked: Q6 on the Singhasan peak at about 1,360 metres and Q15 on the old NH-36 and NH-39 numbers, because the fetched articles do not carry either detail.",
+    "The Karbi Anglong article gives 2 February 1970 as the establishment date of the district under that name, which is why the explanation dates the 1951 and 1976 changes separately."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Barail_Range",
+    "https://en.wikipedia.org/wiki/Barak_River",
+    "https://en.wikipedia.org/wiki/Dhansiri_River",
+    "https://en.wikipedia.org/wiki/Dima_Hasao_district",
+    "https://en.wikipedia.org/wiki/Haflong",
+    "https://en.wikipedia.org/wiki/Jatinga",
+    "https://en.wikipedia.org/wiki/Karbi_Anglong_district",
+    "https://en.wikipedia.org/wiki/Rongker"
+  ]
+}

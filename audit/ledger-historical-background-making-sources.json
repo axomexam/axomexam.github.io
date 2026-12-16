@@ -1,0 +1,35 @@
+{
+  "batch": 113,
+  "file": "data/content/gk/historical-background-making-sources.json",
+  "questions": 25,
+  "shape": "flat keys: category, question_en/as, answer_en/as, options_en/as, integer correct, explanation_en/as",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (25/25 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 0,
+    "fixed": 0,
+    "already_correct": 25,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 26,
+    "question_level_fixes": 0,
+    "explanation_rewrites": 25,
+    "total_corrections": 51,
+    "language_fixes": 25,
+    "rebalanced": 0,
+    "note": "No wrong answer. Every borrowed feature, date and office holder held against the Constitution article. Twenty-six answers were out of step with their own option text, twenty-five in Assamese and one in English, and all twenty-five explanations were rewritten in both languages."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/B._R._Ambedkar",
+    "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+    "https://en.wikipedia.org/wiki/Constitution_of_India"
+  ],
+  "verification": {
+    "file": "audit/verified-historical-background-making-sources.json",
+    "high_risk": 20,
+    "confirmed_by_source": 20,
+    "corrected": 0
+  }
+}

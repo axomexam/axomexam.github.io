@@ -1,0 +1,121 @@
+{
+  "batch": 134,
+  "file": "data/content/gk/major-ahom-rulers.json",
+  "questions": 70,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the Ahom kingdom, Suhungmung and Sukapha articles.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "Sukapha founded the Ahom kingdom in 1228",
+      "url": "https://en.wikipedia.org/wiki/Sukapha",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 1,
+      "claim": "Charaideo was the first capital",
+      "url": "https://en.wikipedia.org/wiki/Ahom_kingdom",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 4,
+      "claim": "Suhungmung created the Borpatrogohain in 1527",
+      "url": "https://en.wikipedia.org/wiki/Suhungmung",
+      "note": "the article gives the year and the office",
+      "result": "confirmed"
+    },
+    {
+      "q": 5,
+      "claim": "Sukapha instituted the Burhagohain and Borgohain",
+      "url": "https://en.wikipedia.org/wiki/Ahom_kingdom",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 6,
+      "claim": "Suhungmung annexed the Chutiya kingdom in 1523",
+      "url": "https://en.wikipedia.org/wiki/Suhungmung",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 8,
+      "claim": "Suhungmung fought the Kachari kingdom in the 1520s and 1530s",
+      "url": "https://en.wikipedia.org/wiki/Suhungmung",
+      "note": "the article describes the campaign",
+      "result": "confirmed"
+    },
+    {
+      "q": 11,
+      "claim": "Garhgaon was built as the capital",
+      "url": "https://en.wikipedia.org/wiki/Ahom_kingdom",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 19,
+      "claim": "the treaty of Ghilajharighat was signed in 1663",
+      "url": "https://en.wikipedia.org/wiki/Ahom_kingdom",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 21,
+      "claim": "Saraighat was fought in 1671",
+      "url": "https://en.wikipedia.org/wiki/Ahom_kingdom",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 24,
+      "claim": "Itakhuli was fought in 1682",
+      "url": "https://en.wikipedia.org/wiki/Ahom_kingdom",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 59,
+      "claim": "Phuleswari took the title Bar Raja",
+      "url": "https://en.wikipedia.org/wiki/Ahom_kingdom",
+      "note": "the article says so",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 11,
+    "confirmed_by_source": 11,
+    "corrected": 2,
+    "unverified": 0
+  },
+  "corrections": [
+    {
+      "q": 4,
+      "kind": "question replaced",
+      "was": "Which Ahom king is credited with establishing the three great Gohain offices? = Subinpha",
+      "now": "Who created the third great Gohain office, the Borpatrogohain? = Suhungmung",
+      "why": "Sukapha instituted the first two Gohains and Suhungmung created the Borpatrogohain in 1527, so Subinpha founded none of them.",
+      "url": "https://en.wikipedia.org/wiki/Suhungmung"
+    },
+    {
+      "q": 5,
+      "kind": "question replaced",
+      "was": "Which three great Gohain offices were established by Subinpha? = all three",
+      "now": "Which two Gohain offices were instituted by Sukapha? = Burhagohain and Borgohain",
+      "why": "The same wrong attribution carried into the second slot. The article names Sukapha for the first two offices.",
+      "url": "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    }
+  ],
+  "notes": [
+    "Two wrong answers, both on the origin of the Gohain offices, which the article puts with Sukapha for the first two and Suhungmung for the third.",
+    "Eleven answers did not match their own option, mostly by Assamese spelling, and the answer now equals the chosen option in every slot.",
+    "Q56 asked one year while its stem carried the other, and Q68 and Q69 were negative stems whose answers read positive. All three now read in the form the gate expects.",
+    "Left unchecked: the reign periods, the titles of the individual kings and the Burmese war questions, because those statements sit in sections that were not read in full."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Ahom_kingdom",
+    "https://en.wikipedia.org/wiki/Suhungmung",
+    "https://en.wikipedia.org/wiki/Sukapha"
+  ]
+}

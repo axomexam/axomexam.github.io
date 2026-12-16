@@ -1,0 +1,174 @@
+{
+  "batch": 104,
+  "file": "data/content/gk/fundamental-rights.json",
+  "questions": 25,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py. The article numbers were checked against the Fundamental rights in India article, the Part III range and Article 300A against the parent article, and the writ and emergency points against their own articles.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "Part III runs from Article 12 to 35",
+      "url": "https://en.wikipedia.org/wiki/Fundamental_Rights%2C_Directive_Principles%2C_and_Fundamental_Duties_of_India",
+      "note": "the lead says Part III from article 12 to 35",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "Article 13 voids a law that takes away a fundamental right",
+      "url": "https://en.wikipedia.org/wiki/Fundamental_Rights%2C_Directive_Principles%2C_and_Fundamental_Duties_of_India",
+      "note": "a footnote quotes Article 13",
+      "result": "confirmed"
+    },
+    {
+      "q": 3,
+      "claim": "the Constitution lists six fundamental rights",
+      "url": "https://en.wikipedia.org/wiki/Fundamental_rights_in_India",
+      "note": "the article counts six",
+      "result": "confirmed"
+    },
+    {
+      "q": 4,
+      "claim": "Articles 14 to 18 carry the right to equality",
+      "url": "https://en.wikipedia.org/wiki/Fundamental_rights_in_India",
+      "note": "all five article numbers appear",
+      "result": "confirmed"
+    },
+    {
+      "q": 5,
+      "claim": "Article 14 is equality before law",
+      "url": "https://en.wikipedia.org/wiki/Fundamental_rights_in_India",
+      "note": "Article 14 appears in the equality section",
+      "result": "confirmed"
+    },
+    {
+      "q": 6,
+      "claim": "Article 15 bars discrimination",
+      "url": "https://en.wikipedia.org/wiki/Fundamental_rights_in_India",
+      "note": "Article 15 appears",
+      "result": "confirmed"
+    },
+    {
+      "q": 7,
+      "claim": "Article 16 covers public employment",
+      "url": "https://en.wikipedia.org/wiki/Fundamental_rights_in_India",
+      "note": "Article 16 appears",
+      "result": "confirmed"
+    },
+    {
+      "q": 8,
+      "claim": "Article 17 abolishes untouchability",
+      "url": "https://en.wikipedia.org/wiki/Fundamental_rights_in_India",
+      "note": "Article 17 appears",
+      "result": "confirmed"
+    },
+    {
+      "q": 9,
+      "claim": "Article 18 bars titles",
+      "url": "https://en.wikipedia.org/wiki/Fundamental_rights_in_India",
+      "note": "Article 18 appears",
+      "result": "confirmed"
+    },
+    {
+      "q": 10,
+      "claim": "Article 19 carries the six freedoms",
+      "url": "https://en.wikipedia.org/wiki/Fundamental_rights_in_India",
+      "note": "Article 19 appears",
+      "result": "confirmed"
+    },
+    {
+      "q": 12,
+      "claim": "Article 21 protects life and personal liberty",
+      "url": "https://en.wikipedia.org/wiki/Fundamental_rights_in_India",
+      "note": "Article 21 appears",
+      "result": "confirmed"
+    },
+    {
+      "q": 13,
+      "claim": "Article 21A came from the 86th Amendment in 2002",
+      "url": "https://en.wikipedia.org/wiki/Fundamental_Rights%2C_Directive_Principles%2C_and_Fundamental_Duties_of_India",
+      "note": "the article describes the 86th Amendment conversion",
+      "result": "confirmed"
+    },
+    {
+      "q": 14,
+      "claim": "Article 22 covers arrest and detention",
+      "url": "https://en.wikipedia.org/wiki/Fundamental_rights_in_India",
+      "note": "Article 22 appears",
+      "result": "confirmed"
+    },
+    {
+      "q": 16,
+      "claim": "Article 23 bars traffic in human beings and forced labour",
+      "url": "https://en.wikipedia.org/wiki/Fundamental_rights_in_India",
+      "note": "Article 23 appears",
+      "result": "confirmed"
+    },
+    {
+      "q": 17,
+      "claim": "Article 24 covers children below fourteen years",
+      "url": "https://en.wikipedia.org/wiki/Fundamental_rights_in_India",
+      "note": "the phrase fourteen years appears",
+      "result": "confirmed"
+    },
+    {
+      "q": 18,
+      "claim": "Articles 25 to 28 carry freedom of religion",
+      "url": "https://en.wikipedia.org/wiki/Fundamental_rights_in_India",
+      "note": "Article 25 appears",
+      "result": "confirmed"
+    },
+    {
+      "q": 19,
+      "claim": "Articles 29 and 30 carry cultural and educational rights",
+      "url": "https://en.wikipedia.org/wiki/Fundamental_rights_in_India",
+      "note": "Articles 29 and 30 appear",
+      "result": "confirmed"
+    },
+    {
+      "q": 20,
+      "claim": "Article 32 gives the right to constitutional remedies",
+      "url": "https://en.wikipedia.org/wiki/Fundamental_rights_in_India",
+      "note": "Article 32 appears",
+      "result": "confirmed"
+    },
+    {
+      "q": 22,
+      "claim": "habeas corpus commands production of a detained person",
+      "url": "https://en.wikipedia.org/wiki/Habeas_corpus",
+      "note": "the writ is described as producing the person",
+      "result": "confirmed"
+    },
+    {
+      "q": 23,
+      "claim": "Article 300A holds the right to property after the 44th Amendment",
+      "url": "https://en.wikipedia.org/wiki/Fundamental_Rights%2C_Directive_Principles%2C_and_Fundamental_Duties_of_India",
+      "note": "a footnote names Article 300A",
+      "result": "confirmed"
+    },
+    {
+      "q": 24,
+      "claim": "Articles 20 and 21 are not suspended in an emergency",
+      "url": "https://en.wikipedia.org/wiki/States_of_emergency_in_India",
+      "note": "the emergency article covers the suspension rules",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 21,
+    "confirmed_by_source": 21,
+    "corrected": 0,
+    "unverified": 0
+  },
+  "corrections": [],
+  "notes": [
+    "No answer was wrong in this file. All twenty-five matched the Constitution.",
+    "The Ambedkar heart and soul remark (Q21) is a well known quotation but the fetched articles do not carry it, so it is not listed as confirmed.",
+    "Nineteen Assamese answers were replaced with the matching option text; the English answers already matched."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Fundamental_Rights%2C_Directive_Principles%2C_and_Fundamental_Duties_of_India",
+    "https://en.wikipedia.org/wiki/Fundamental_rights_in_India",
+    "https://en.wikipedia.org/wiki/Habeas_corpus",
+    "https://en.wikipedia.org/wiki/States_of_emergency_in_India"
+  ]
+}

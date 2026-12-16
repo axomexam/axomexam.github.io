@@ -1,0 +1,174 @@
+{
+  "batch": 105,
+  "file": "data/content/gk/gandhian-era-movements.json",
+  "questions": 71,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py. Each corrected question was checked against the article for that event.",
+  "claims": [
+    {
+      "q": 15,
+      "claim": "twenty-two policemen died when the Chauri Chaura police station was burnt",
+      "url": "https://en.wikipedia.org/wiki/Chauri_Chaura_incident",
+      "note": "the article gives the death toll",
+      "result": "confirmed"
+    },
+    {
+      "q": 16,
+      "claim": "Tarun Ram Phukan led the Non-Cooperation Movement in Assam and was jailed in 1921",
+      "url": "https://en.wikipedia.org/wiki/Tarun_Ram_Phukan",
+      "note": "the biography says he took a leading part and was sentenced",
+      "result": "confirmed"
+    },
+    {
+      "q": 67,
+      "claim": "the Poona Pact gave 148 seats to the depressed classes instead of the earlier 71",
+      "url": "https://en.wikipedia.org/wiki/Poona_Pact",
+      "note": "the article gives 148 against the Communal Award figure",
+      "result": "confirmed"
+    },
+    {
+      "q": 68,
+      "claim": "Ramsay MacDonald announced the Communal Award in August 1932",
+      "url": "https://en.wikipedia.org/wiki/Communal_Award",
+      "note": "the article names the British Prime Minister",
+      "result": "confirmed"
+    },
+    {
+      "q": 52,
+      "claim": "Gandhiji attended the second Round Table Conference",
+      "url": "https://en.wikipedia.org/wiki/Round_Table_Conferences_(India)",
+      "note": "the second conference page records his attendance",
+      "result": "confirmed"
+    },
+    {
+      "q": 9,
+      "claim": "Tagore gave up his knighthood after Jallianwala Bagh",
+      "url": "https://en.wikipedia.org/wiki/Jallianwala_Bagh_massacre",
+      "note": "the massacre article records the renunciation",
+      "result": "confirmed"
+    },
+    {
+      "q": 54,
+      "claim": "the Quit India Resolution was passed at Gowalia Tank Maidan in Bombay",
+      "url": "https://en.wikipedia.org/wiki/Quit_India_Movement",
+      "note": "the article names the ground",
+      "result": "confirmed"
+    },
+    {
+      "q": 39,
+      "claim": "the resolution passed on 8 August 1942",
+      "url": "https://en.wikipedia.org/wiki/Quit_India_Movement",
+      "note": "the date appears in the lead",
+      "result": "confirmed"
+    },
+    {
+      "q": 29,
+      "claim": "the Dandi march ended with the salt law broken on 6 April 1930",
+      "url": "https://en.wikipedia.org/wiki/Salt_March",
+      "note": "the article gives the date",
+      "result": "confirmed"
+    },
+    {
+      "q": 34,
+      "claim": "the Gandhi-Irwin Pact was signed on 5 March 1931",
+      "url": "https://en.wikipedia.org/wiki/Gandhi%E2%80%93Irwin_Pact",
+      "note": "the date appears in the article",
+      "result": "confirmed"
+    },
+    {
+      "q": 50,
+      "claim": "the Cabinet Mission had Pethick-Lawrence, Cripps and Alexander",
+      "url": "https://en.wikipedia.org/wiki/1946_Cabinet_Mission_to_India",
+      "note": "the members are listed",
+      "result": "confirmed"
+    },
+    {
+      "q": 47,
+      "claim": "Cripps led the 1942 mission",
+      "url": "https://en.wikipedia.org/wiki/Cripps_Mission",
+      "note": "the article names him",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 12,
+    "confirmed_by_source": 12,
+    "corrected": 7,
+    "unverified": 0
+  },
+  "corrections": [
+    {
+      "q": 9,
+      "kind": "question replaced",
+      "was": "Who resigned from the Viceroy's Council in protest against Jallianwala Bagh? answered with Tagore returning his knighthood",
+      "now": "Who returned his knighthood in protest against the Jallianwala Bagh massacre? = Rabindranath Tagore",
+      "why": "Tagore never sat on the Viceroy's Council, so the stem and the answer described two different acts. The question now asks the act that the answer names.",
+      "url": "https://en.wikipedia.org/wiki/Jallianwala_Bagh_massacre"
+    },
+    {
+      "q": 15,
+      "kind": "question replaced",
+      "was": "Who were the martyrs of the Chauri Chaura incident? answered with 22 policemen burnt alive",
+      "now": "How many policemen were killed when the police station was set on fire? = 22",
+      "why": "The twenty-two dead were policemen killed by the crowd, so they cannot be the martyrs the stem asked for. The item now asks the number, which the article gives.",
+      "url": "https://en.wikipedia.org/wiki/Chauri_Chaura_incident"
+    },
+    {
+      "q": 16,
+      "kind": "answer",
+      "was": "Tariknath Das, Gopinath Bordoloi and other Congress leaders",
+      "now": "Tarun Ram Phukan, Gopinath Bordoloi and other Congress leaders",
+      "why": "Taraknath Das was a Bengal revolutionary working abroad. The Assam leader of the Non-Cooperation Movement was Tarun Ram Phukan, who toured the province for Gandhiji and was jailed in 1921.",
+      "url": "https://en.wikipedia.org/wiki/Tarun_Ram_Phukan"
+    },
+    {
+      "q": 52,
+      "kind": "question replaced",
+      "was": "What was the salt tax? which repeated Q30",
+      "now": "Which Round Table Conference did Gandhiji attend? = the second, in 1931",
+      "why": "Duplicate of Q30. The slot now carries a fact the file did not have, and the second conference is the one Gandhiji attended.",
+      "url": "https://en.wikipedia.org/wiki/Round_Table_Conferences_(India)"
+    },
+    {
+      "q": 54,
+      "kind": "question replaced",
+      "was": "What was the August Revolution? which repeated Q45",
+      "now": "Where was the Quit India Resolution passed? = Gowalia Tank Maidan, Bombay",
+      "why": "Duplicate of Q45, which already gives August Kranti as another name for the movement. The new question adds the venue.",
+      "url": "https://en.wikipedia.org/wiki/Quit_India_Movement"
+    },
+    {
+      "q": 67,
+      "kind": "question replaced",
+      "was": "What was the Poona Pact of 1932? which repeated Q36",
+      "now": "How many seats did the Poona Pact give the Depressed Classes? = 148",
+      "why": "Duplicate of Q36. The replacement asks the number the pact fixed, which the article gives as 148 against the earlier 71.",
+      "url": "https://en.wikipedia.org/wiki/Poona_Pact"
+    },
+    {
+      "q": 68,
+      "kind": "question replaced",
+      "was": "What was the Communal Award of 1932? which repeated Q38",
+      "now": "Who announced the Communal Award? = Ramsay MacDonald",
+      "why": "Duplicate of Q38. The replacement asks who made the announcement, which the article names.",
+      "url": "https://en.wikipedia.org/wiki/Communal_Award"
+    }
+  ],
+  "notes": [
+    "Thirty of the seventy-one explanations already passed the gate and were left as they were; the other forty-one were rewritten in both languages.",
+    "Q42 keeps Maulana Abul Kalam Azad as the Congress president during Quit India, which matches his 1940 to 1946 term."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/1946_Cabinet_Mission_to_India",
+    "https://en.wikipedia.org/wiki/Chauri_Chaura_incident",
+    "https://en.wikipedia.org/wiki/Communal_Award",
+    "https://en.wikipedia.org/wiki/Cripps_Mission",
+    "https://en.wikipedia.org/wiki/Gandhi%E2%80%93Irwin_Pact",
+    "https://en.wikipedia.org/wiki/Jallianwala_Bagh_massacre",
+    "https://en.wikipedia.org/wiki/Poona_Pact",
+    "https://en.wikipedia.org/wiki/Quit_India_Movement",
+    "https://en.wikipedia.org/wiki/Round_Table_Conferences_(India)",
+    "https://en.wikipedia.org/wiki/Salt_March",
+    "https://en.wikipedia.org/wiki/Tarun_Ram_Phukan"
+  ]
+}

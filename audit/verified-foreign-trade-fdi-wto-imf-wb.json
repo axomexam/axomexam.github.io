@@ -1,0 +1,193 @@
+{
+  "batch": 102,
+  "file": "data/content/gk/foreign-trade-fdi-wto-imf-wb.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py and grepped for each claim. Every URL returned HTTP 200.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "the WTO began on 1 January 1995",
+      "url": "https://en.wikipedia.org/wiki/World_Trade_Organization",
+      "note": "grep hit for ['1995']",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "the MFN rule applies the same conditions to all members",
+      "url": "https://en.wikipedia.org/wiki/World_Trade_Organization",
+      "note": "grep hit for ['MFN rule requires']",
+      "result": "confirmed"
+    },
+    {
+      "q": 3,
+      "claim": "the headquarters is in Geneva",
+      "url": "https://en.wikipedia.org/wiki/World_Trade_Organization",
+      "note": "grep hit for ['Geneva']",
+      "result": "confirmed"
+    },
+    {
+      "q": 34,
+      "claim": "the Dispute Settlement Body handles disputes",
+      "url": "https://en.wikipedia.org/wiki/World_Trade_Organization",
+      "note": "grep hit for ['Dispute Settlement Body']",
+      "result": "confirmed"
+    },
+    {
+      "q": 1,
+      "claim": "GATT was signed in 1947 by 23 countries",
+      "url": "https://en.wikipedia.org/wiki/General_Agreement_on_Tariffs_and_Trade",
+      "note": "grep hit for ['1947', '23']",
+      "result": "confirmed"
+    },
+    {
+      "q": 4,
+      "claim": "44 allied nations met at Bretton Woods in July 1944",
+      "url": "https://en.wikipedia.org/wiki/Bretton_Woods_Conference",
+      "note": "grep hit for ['44', '1944']",
+      "result": "confirmed"
+    },
+    {
+      "q": 5,
+      "claim": "the IFC lends to the private sector",
+      "url": "https://en.wikipedia.org/wiki/International_Finance_Corporation",
+      "note": "grep hit for ['1956', 'private']",
+      "result": "confirmed"
+    },
+    {
+      "q": 6,
+      "claim": "the IDA gives concessional credit",
+      "url": "https://en.wikipedia.org/wiki/International_Development_Association",
+      "note": "grep hit for ['1960']",
+      "result": "confirmed"
+    },
+    {
+      "q": 8,
+      "claim": "the IMF supports balance of payments",
+      "url": "https://en.wikipedia.org/wiki/International_Monetary_Fund",
+      "note": "grep hit for ['balance of payments']",
+      "result": "confirmed"
+    },
+    {
+      "q": 9,
+      "claim": "the ADB was founded in 1966 at Manila",
+      "url": "https://en.wikipedia.org/wiki/Asian_Development_Bank",
+      "note": "grep hit for ['1966', 'Manila']",
+      "result": "confirmed"
+    },
+    {
+      "q": 10,
+      "claim": "the BRICS set up the New Development Bank",
+      "url": "https://en.wikipedia.org/wiki/New_Development_Bank",
+      "note": "grep hit for ['BRICS']",
+      "result": "confirmed"
+    },
+    {
+      "q": 11,
+      "claim": "the NDB is headquartered in Shanghai",
+      "url": "https://en.wikipedia.org/wiki/New_Development_Bank",
+      "note": "grep hit for ['Shanghai']",
+      "result": "confirmed"
+    },
+    {
+      "q": 12,
+      "claim": "SAARC was signed at Dhaka in 1985",
+      "url": "https://en.wikipedia.org/wiki/South_Asian_Association_for_Regional_Cooperation",
+      "note": "grep hit for ['1985', 'Dhaka']",
+      "result": "confirmed"
+    },
+    {
+      "q": 19,
+      "claim": "Make in India was launched on 25 September 2014",
+      "url": "https://en.wikipedia.org/wiki/Make_in_India",
+      "note": "grep hit for ['25 September 2014']",
+      "result": "confirmed"
+    },
+    {
+      "q": 27,
+      "claim": "FDI in defence was raised to 74%",
+      "url": "https://en.wikipedia.org/wiki/Foreign_direct_investment_in_India",
+      "note": "grep hit for ['74%']",
+      "result": "confirmed"
+    },
+    {
+      "q": 28,
+      "claim": "FDI in insurance is now 100%",
+      "url": "https://en.wikipedia.org/wiki/Insurance_in_India",
+      "note": "grep hit for ['100%']",
+      "result": "confirmed"
+    },
+    {
+      "q": 33,
+      "claim": "BRICS founding members are Brazil, Russia, India and China; Egypt, Iran and Ethiopia joined in 2024",
+      "url": "https://en.wikipedia.org/wiki/BRICS",
+      "note": "grep hit for ['Egypt', 'Ethiopia', 'Iran']",
+      "result": "confirmed"
+    },
+    {
+      "q": 21,
+      "claim": "the United States is India's largest export destination",
+      "url": "https://en.wikipedia.org/wiki/Economy_of_India",
+      "note": "grep hit for ['United States']",
+      "result": "confirmed"
+    },
+    {
+      "q": 32,
+      "claim": "crude petroleum is India's largest import",
+      "url": "https://en.wikipedia.org/wiki/Economy_of_India",
+      "note": "grep hit for ['crude']",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 19,
+    "confirmed_by_source": 19,
+    "corrected": 3,
+    "unverified": 0
+  },
+  "corrections": [
+    {
+      "q": 28,
+      "kind": "answer and key",
+      "was": "FDI limit in insurance = 74% (option 1)",
+      "now": "FDI limit in insurance = 100% (option 2)",
+      "why": "The limit went 26% to 49% in 2014, to 74% in 2021 and to 100% in December 2025, so 74% had gone stale. The Insurance in India and IRDAI articles both give 100%.",
+      "url": "https://en.wikipedia.org/wiki/Insurance_in_India"
+    },
+    {
+      "q": 33,
+      "kind": "options and stem",
+      "was": "Which of these is NOT a member of BRICS? with three options that were all true statements (Japan is a member, Germany is a member, Australia is a member) and a fourth that restated the membership list",
+      "now": "Which of these countries was a founding member of the BRICS group? = India, against Egypt, Iran and Ethiopia",
+      "why": "Three of the four options answered the question correctly, so the item had three right answers and one non-option. The rewrite keeps one answer and uses the 2024 joiners as distractors.",
+      "url": "https://en.wikipedia.org/wiki/BRICS"
+    },
+    {
+      "q": 14,
+      "kind": "stem",
+      "was": "Which sector allows 100% FDI through the automatic route? answered by a statement about many sectors",
+      "now": "Which statement about 100% FDI through the automatic route is correct?",
+      "why": "The answer was a sentence, not a sector, and once insurance reached 100% in December 2025 the distractor Only the insurance sector allows 100% stopped being clearly false. Asking which statement is correct keeps one answer and makes the other three false.",
+      "url": "https://en.wikipedia.org/wiki/Foreign_direct_investment_in_India"
+    }
+  ],
+  "notes": [
+    "Q30 (basmati rice and marine products) and Q22 (Singapore as the largest FDI source) rest on trade data that the fetched articles do not state, so they are listed here as unchecked rather than confirmed."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Asian_Development_Bank",
+    "https://en.wikipedia.org/wiki/BRICS",
+    "https://en.wikipedia.org/wiki/Bretton_Woods_Conference",
+    "https://en.wikipedia.org/wiki/Economy_of_India",
+    "https://en.wikipedia.org/wiki/Foreign_direct_investment_in_India",
+    "https://en.wikipedia.org/wiki/General_Agreement_on_Tariffs_and_Trade",
+    "https://en.wikipedia.org/wiki/Insurance_in_India",
+    "https://en.wikipedia.org/wiki/International_Development_Association",
+    "https://en.wikipedia.org/wiki/International_Finance_Corporation",
+    "https://en.wikipedia.org/wiki/International_Monetary_Fund",
+    "https://en.wikipedia.org/wiki/Make_in_India",
+    "https://en.wikipedia.org/wiki/New_Development_Bank",
+    "https://en.wikipedia.org/wiki/South_Asian_Association_for_Regional_Cooperation",
+    "https://en.wikipedia.org/wiki/World_Trade_Organization"
+  ]
+}

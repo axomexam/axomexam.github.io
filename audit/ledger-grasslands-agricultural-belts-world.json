@@ -1,0 +1,38 @@
+{
+  "batch": 106,
+  "file": "data/content/gk/grasslands-agricultural-belts-world.json",
+  "questions": 30,
+  "shape": "q{en,as}, a{en,as}, options:[{en,as}], integer correct, explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (30/30 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 30,
+    "wrong_found": 2,
+    "fixed": 2,
+    "already_correct": 28,
+    "removed": 0,
+    "factual_wrong": 2,
+    "structural_fixes": 0,
+    "question_level_fixes": 2,
+    "explanation_rewrites": 30,
+    "total_corrections": 32,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Two wrong answers, both crop rankings that had gone stale. The 2022 FAOSTAT table puts India first in paddy rice and China second, and the cotton article names India as the largest producer, so China was wrong in both. All thirty explanations were rewritten in both languages."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Coffee",
+    "https://en.wikipedia.org/wiki/Cotton",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_milk_production",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_rice_production",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_wheat_production",
+    "https://en.wikipedia.org/wiki/Sugarcane"
+  ],
+  "verification": {
+    "file": "audit/verified-grasslands-agricultural-belts-world.json",
+    "high_risk": 6,
+    "confirmed_by_source": 6,
+    "corrected": 2
+  }
+}

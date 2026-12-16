@@ -1,0 +1,35 @@
+{
+  "batch": 101,
+  "file": "data/content/gk/finance-commission-state-fc.json",
+  "questions": 25,
+  "shape": "q{en,as}, a{en,as}, options:[{en,as}], integer correct, explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (25/25 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 2,
+    "fixed": 2,
+    "already_correct": 23,
+    "removed": 0,
+    "factual_wrong": 2,
+    "structural_fixes": 0,
+    "question_level_fixes": 2,
+    "explanation_rewrites": 25,
+    "total_corrections": 27,
+    "language_fixes": 25,
+    "rebalanced": 0,
+    "note": "Two wrong answers. The State Finance Commission composition was copied from the Union body, but Article 243-I leaves the number of members to the Governor, so the question now asks which amendment created it. GST was listed as a tax devolved by the commission, which it is not. All twenty-five explanations were rewritten in both languages, and Assamese digits were normalised to ASCII."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Finance_Commission",
+    "https://en.wikipedia.org/wiki/Seventy-third_Amendment_of_the_Constitution_of_India",
+    "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(India)"
+  ],
+  "verification": {
+    "file": "audit/verified-finance-commission-state-fc.json",
+    "high_risk": 13,
+    "confirmed_by_source": 13,
+    "corrected": 2
+  }
+}

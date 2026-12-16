@@ -1,0 +1,149 @@
+{
+  "batch": 138,
+  "file": "data/content/gk/maratha-empire-peshwas.json",
+  "questions": 51,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the Shaniwar Wada, Ashta Pradhan, Afzal Khan, Kanhoji Angre, Bajirao I and Shivaji articles.",
+  "claims": [
+    {
+      "q": 50,
+      "claim": "Shaniwar Wada was built in 1732",
+      "url": "https://en.wikipedia.org/wiki/Shaniwar_Wada",
+      "note": "the infobox gives the date",
+      "result": "confirmed"
+    },
+    {
+      "q": 50,
+      "claim": "Shaniwar Wada was the Peshwa seat under Baji Rao I",
+      "url": "https://en.wikipedia.org/wiki/Bajirao_I",
+      "note": "the caption says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 17,
+      "claim": "the Waqia-Navis handled intelligence and espionage",
+      "url": "https://en.wikipedia.org/wiki/Ashta_Pradhan",
+      "note": "the office list says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 16,
+      "claim": "the Amatya was the finance minister",
+      "url": "https://en.wikipedia.org/wiki/Ashta_Pradhan",
+      "note": "the office list says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 15,
+      "claim": "Moropant Trimbak Pingle was the first Peshwa",
+      "url": "https://en.wikipedia.org/wiki/Ashta_Pradhan",
+      "note": "the office list says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 5,
+      "claim": "Afzal Khan was a Bijapur Sultanate general",
+      "url": "https://en.wikipedia.org/wiki/Afzal_Khan_(general)",
+      "note": "the short description says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 13,
+      "claim": "Kanhoji Angre was an eighteenth century Maratha admiral",
+      "url": "https://en.wikipedia.org/wiki/Kanhoji_Angre",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 9,
+      "claim": "Shivaji was crowned in 1674",
+      "url": "https://en.wikipedia.org/wiki/Shivaji",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 19,
+      "claim": "Chauth was a quarter of the revenue",
+      "url": "https://en.wikipedia.org/wiki/Shivaji",
+      "note": "the article says so",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 9,
+    "confirmed_by_source": 9,
+    "corrected": 5,
+    "unverified": 0
+  },
+  "corrections": [
+    {
+      "q": 30,
+      "kind": "answer corrected",
+      "was": "Balaji Baji Rao made Pune the Peshwa capital",
+      "now": "Baji Rao I made Pune the Peshwa capital",
+      "why": "The Shaniwar Wada article dates the seat to 1732 and the Bajirao I article calls it the seat during his reign, so the credit belongs to Baji Rao I.",
+      "url": "https://en.wikipedia.org/wiki/Bajirao_I"
+    },
+    {
+      "q": 50,
+      "kind": "answer corrected",
+      "was": "Balaji Baji Rao (Nana Saheb) built the Shaniwar Wada",
+      "now": "Baji Rao I built the Shaniwar Wada",
+      "why": "Same error as Q30, and the option for Baji Rao I already carried the right name.",
+      "url": "https://en.wikipedia.org/wiki/Shaniwar_Wada"
+    },
+    {
+      "q": 13,
+      "kind": "answer corrected",
+      "was": "Kanhoji Angre was the naval chief appointed by Shivaji",
+      "now": "Mainak Bhandari, appointed by Shivaji",
+      "why": "Kanhoji Angre commanded two generations later under Shahu, so he could not have been Shivaji's appointment.",
+      "url": "https://en.wikipedia.org/wiki/Kanhoji_Angre"
+    },
+    {
+      "q": 17,
+      "kind": "answer corrected",
+      "was": "The Pandit Rao was the chief of intelligence",
+      "now": "The Waqia-Navis, the interior minister, handled intelligence and espionage",
+      "why": "The office list gives intelligence and espionage to the Waqia-Navis, and the Panditrao was the high priest.",
+      "url": "https://en.wikipedia.org/wiki/Ashta_Pradhan"
+    },
+    {
+      "q": 5,
+      "kind": "stem corrected",
+      "was": "Which Mughal general was defeated at Pratapgarh?",
+      "now": "Which general of the Bijapur Sultanate was defeated at Pratapgarh?",
+      "why": "Afzal Khan served Bijapur, so the stem named the wrong power even though the answer text was right.",
+      "url": "https://en.wikipedia.org/wiki/Afzal_Khan_(general)"
+    },
+    {
+      "q": 24,
+      "kind": "stem corrected",
+      "was": "Which Mughal emperor appointed Balaji Vishwanath as Peshwa?",
+      "now": "Which Maratha ruler appointed Balaji Vishwanath as Peshwa?",
+      "why": "Shahu was a Maratha Chhatrapati, not a Mughal emperor.",
+      "url": "https://en.wikipedia.org/wiki/Shivaji"
+    },
+    {
+      "q": 45,
+      "kind": "question reworded",
+      "was": "Which Maratha chief defeated the English in the First Anglo-Maratha War? answered with a treaty",
+      "now": "How did the First Anglo-Maratha War end? = the treaty of Salbai in 1782",
+      "why": "The answer described the treaty while the stem asked for a name, so the two did not match.",
+      "url": "https://en.wikipedia.org/wiki/Shivaji"
+    }
+  ],
+  "notes": [
+    "Four wrong answers. Shaniwar Wada and the Pune seat belong to Baji Rao I, Shivaji's naval chief was Mainak Bhandari and not the later Kanhoji Angre, and intelligence sat with the Waqia-Navis and not the Panditrao.",
+    "Two stems named the wrong power, calling Afzal Khan a Mughal general and Shahu a Mughal emperor, and one question asked for a name while its answer gave a treaty.",
+    "Left unchecked: the Sardeshmukhi, Chauth, Sardar families and Anglo-Maratha war questions beyond the points listed above."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Afzal_Khan_(general)",
+    "https://en.wikipedia.org/wiki/Ashta_Pradhan",
+    "https://en.wikipedia.org/wiki/Bajirao_I",
+    "https://en.wikipedia.org/wiki/Kanhoji_Angre",
+    "https://en.wikipedia.org/wiki/Shaniwar_Wada",
+    "https://en.wikipedia.org/wiki/Shivaji"
+  ]
+}

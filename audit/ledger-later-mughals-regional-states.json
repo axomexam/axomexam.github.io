@@ -1,0 +1,38 @@
+{
+  "batch": 127,
+  "file": "data/content/gk/later-mughals-regional-states.json",
+  "questions": 51,
+  "shape": "q{en,as}, a{en,as}, options:[{en,as}], integer correct, explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (51/51 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 51,
+    "wrong_found": 8,
+    "fixed": 8,
+    "already_correct": 43,
+    "removed": 0,
+    "factual_wrong": 8,
+    "structural_fixes": 0,
+    "question_level_fixes": 8,
+    "explanation_rewrites": 40,
+    "total_corrections": 48,
+    "language_fixes": 1,
+    "rebalanced": 0,
+    "note": "Eight wrong answers. Four slots asked about rulers or events that do not exist as stated, two credited the wrong actor, one named the wrong generation of Bhonsle, and one name was misspelt. Forty explanations were rewritten in both languages."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Azim-ush-Shan",
+    "https://en.wikipedia.org/wiki/Bahadur_Shah_I",
+    "https://en.wikipedia.org/wiki/Kingdom_of_Nagpur",
+    "https://en.wikipedia.org/wiki/Marthanda_Varma",
+    "https://en.wikipedia.org/wiki/Sukerchakia_Misl",
+    "https://en.wikipedia.org/wiki/Treaty_of_Salbai"
+  ],
+  "verification": {
+    "file": "audit/verified-later-mughals-regional-states.json",
+    "high_risk": 7,
+    "confirmed_by_source": 7,
+    "corrected": 8
+  }
+}

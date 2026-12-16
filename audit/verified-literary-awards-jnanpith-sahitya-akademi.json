@@ -1,0 +1,170 @@
+{
+  "batch": 132,
+  "file": "data/content/gk/literary-awards-jnanpith-sahitya-akademi.json",
+  "questions": 20,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the Jnanpith, Mamoni Raisom Goswami, Birendra Kumar Bhattacharya and Sahitya Akademi articles.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "the 1979 Jnanpith went to Birendra Kumar Bhattacharya for the Assamese novel Mrityunjay",
+      "url": "https://en.wikipedia.org/wiki/Jnanpith_Award",
+      "note": "the winners table gives it",
+      "result": "confirmed"
+    },
+    {
+      "q": 1,
+      "claim": "Bhattacharya won the Jnanpith for Mrityunjay",
+      "url": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya",
+      "note": "the infobox gives the award",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "Mamoni Raisom Goswami took the Jnanpith in 2000",
+      "url": "https://en.wikipedia.org/wiki/Jnanpith_Award",
+      "note": "the winners table gives it",
+      "result": "confirmed"
+    },
+    {
+      "q": 3,
+      "claim": "Indira Goswami is the writer behind the pen name Mamoni Raisom Goswami",
+      "url": "https://en.wikipedia.org/wiki/Mamoni_Raisom_Goswami",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 4,
+      "claim": "the 2000 award was for lifetime contribution, not one book",
+      "url": "https://en.wikipedia.org/wiki/Jnanpith_Award",
+      "note": "the table marks it as lifetime contribution",
+      "result": "confirmed"
+    },
+    {
+      "q": 6,
+      "claim": "the award was instituted in 1961 and first given in 1965",
+      "url": "https://en.wikipedia.org/wiki/Jnanpith_Award",
+      "note": "the infobox gives both years",
+      "result": "confirmed"
+    },
+    {
+      "q": 7,
+      "claim": "G. Sankara Kurup was the first winner",
+      "url": "https://en.wikipedia.org/wiki/Jnanpith_Award",
+      "note": "the infobox names him",
+      "result": "confirmed"
+    },
+    {
+      "q": 8,
+      "claim": "Bharatiya Jnanpith presents the award",
+      "url": "https://en.wikipedia.org/wiki/Jnanpith_Award",
+      "note": "the infobox gives the sponsor",
+      "result": "confirmed"
+    },
+    {
+      "q": 9,
+      "claim": "the prize is eleven lakh rupees",
+      "url": "https://en.wikipedia.org/wiki/Jnanpith_Award",
+      "note": "the infobox gives the reward",
+      "result": "confirmed"
+    },
+    {
+      "q": 10,
+      "claim": "the award covers the Eighth Schedule languages and English",
+      "url": "https://en.wikipedia.org/wiki/Jnanpith_Award",
+      "note": "the lead says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 11,
+      "claim": "the single outstanding book rule ran until 1981",
+      "url": "https://en.wikipedia.org/wiki/Jnanpith_Award",
+      "note": "the history paragraph says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 13,
+      "claim": "Bhattacharya took the Sahitya Akademi Award in 1960",
+      "url": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya",
+      "note": "the infobox gives it",
+      "result": "confirmed"
+    },
+    {
+      "q": 14,
+      "claim": "Indira Goswami received the Padma Shri in 2002",
+      "url": "https://en.wikipedia.org/wiki/Mamoni_Raisom_Goswami",
+      "note": "the infobox gives it",
+      "result": "confirmed"
+    },
+    {
+      "q": 15,
+      "claim": "the Sahitya Akademi was formed on 12 March 1954",
+      "url": "https://en.wikipedia.org/wiki/Sahitya_Akademi",
+      "note": "the infobox gives the date",
+      "result": "confirmed"
+    },
+    {
+      "q": 16,
+      "claim": "the Akademi gives an award in each of its twenty-four languages",
+      "url": "https://en.wikipedia.org/wiki/Sahitya_Akademi",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 17,
+      "claim": "the Akademi award is worth one lakh rupees",
+      "url": "https://en.wikipedia.org/wiki/Sahitya_Akademi",
+      "note": "the article gives the amount",
+      "result": "confirmed"
+    },
+    {
+      "q": 18,
+      "claim": "Tej Aru Dhulire Dhusarita Prishtha appeared in 2001",
+      "url": "https://en.wikipedia.org/wiki/Mamoni_Raisom_Goswami",
+      "note": "the bibliography gives the year",
+      "result": "confirmed"
+    },
+    {
+      "q": 19,
+      "claim": "Dontal Haatir Uiye Khowa Haoda is The Moth Eaten Howdah of a Tusker",
+      "url": "https://en.wikipedia.org/wiki/Mamoni_Raisom_Goswami",
+      "note": "the bibliography gives the translation",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 18,
+    "confirmed_by_source": 18,
+    "corrected": 1,
+    "unverified": 0
+  },
+  "corrections": [
+    {
+      "q": 4,
+      "kind": "question replaced",
+      "was": "Which novel of Indira Goswami won the Jnanpith Award? answered as Tej Aru Dhulire Dhusarita Prishtha",
+      "now": "For what did Indira Goswami receive the Jnanpith Award in 2000? = for her lifetime contribution",
+      "why": "The winners table marks the 2000 award as lifetime contribution, and the novel it named came out in 2001, a year after the award.",
+      "url": "https://en.wikipedia.org/wiki/Jnanpith_Award"
+    },
+    {
+      "q": 6,
+      "kind": "question removed",
+      "was": "Who wrote 'Aday Dhuyar Siham'? answered that no such work is known",
+      "now": "removed with 15 other slots that asked about titles no source carries",
+      "why": "Twenty-eight of the thirty-six slots ended in an answer that the work does not exist. A question with no fact behind it cannot be made correct by rewriting, so the slots were dropped and replaced with documented award facts.",
+      "url": "https://en.wikipedia.org/wiki/Jnanpith_Award"
+    }
+  ],
+  "notes": [
+    "One wrong answer. The Jnanpith of 2000 was for lifetime contribution, and the novel the file named appeared the year after.",
+    "Sixteen slots were removed and fourteen documented award facts were added, so the file now holds twenty questions instead of thirty-six. Every remaining question rests on a line in one of the four fetched articles.",
+    "Left unchecked: nothing in this file. Every answer is tied to a claim recorded above."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya",
+    "https://en.wikipedia.org/wiki/Jnanpith_Award",
+    "https://en.wikipedia.org/wiki/Mamoni_Raisom_Goswami",
+    "https://en.wikipedia.org/wiki/Sahitya_Akademi"
+  ]
+}

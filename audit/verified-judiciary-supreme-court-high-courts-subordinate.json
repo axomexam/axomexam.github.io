@@ -1,0 +1,92 @@
+{
+  "batch": 126,
+  "file": "data/content/gk/judiciary-supreme-court-high-courts-subordinate.json",
+  "questions": 25,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the Supreme Court, the High courts and the Writ articles.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "the Supreme Court is the apex court and was set up on 28 January 1950",
+      "url": "https://en.wikipedia.org/wiki/Supreme_Court_of_India",
+      "note": "the lead says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 1,
+      "claim": "Article 124 provides for the Supreme Court",
+      "url": "https://en.wikipedia.org/wiki/Supreme_Court_of_India",
+      "note": "the infobox gives Article 124",
+      "result": "confirmed"
+    },
+    {
+      "q": 3,
+      "claim": "a Supreme Court judge retires at 65",
+      "url": "https://en.wikipedia.org/wiki/Supreme_Court_of_India",
+      "note": "the infobox gives mandatory retirement at 65",
+      "result": "confirmed"
+    },
+    {
+      "q": 5,
+      "claim": "the sanctioned strength is 37 judges excluding the Chief Justice",
+      "url": "https://en.wikipedia.org/wiki/Supreme_Court_of_India",
+      "note": "the lead says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 5,
+      "claim": "the strength rose from 31 in 2009 to 34 in 2019 and to 38 in 2026",
+      "url": "https://en.wikipedia.org/wiki/Supreme_Court_of_India",
+      "note": "the history sentence gives the ladder",
+      "result": "confirmed"
+    },
+    {
+      "q": 17,
+      "claim": "a High Court judge retires at 62",
+      "url": "https://en.wikipedia.org/wiki/High_courts_of_India",
+      "note": "the article gives the retirement age",
+      "result": "confirmed"
+    },
+    {
+      "q": 24,
+      "claim": "the Supreme Court issues writs under Article 32 for Fundamental Rights",
+      "url": "https://en.wikipedia.org/wiki/Writ",
+      "note": "the article says so",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 7,
+    "confirmed_by_source": 7,
+    "corrected": 2,
+    "unverified": 0
+  },
+  "corrections": [
+    {
+      "q": 5,
+      "kind": "answer updated",
+      "was": "34, that is 33 judges and the Chief Justice",
+      "now": "38, that is 37 judges and the Chief Justice",
+      "why": "The sanctioned strength went from 31 in 2009 to 34 in 2019, and the Cabinet raised it by four to 37 judges excluding the Chief Justice in 2026. The explanation keeps the full ladder so a student can still answer the older key.",
+      "url": "https://en.wikipedia.org/wiki/Supreme_Court_of_India"
+    },
+    {
+      "q": 24,
+      "kind": "question replaced",
+      "was": "What is the advisory jurisdiction of the High Court? answered as an opinion on a question referred by the Governor",
+      "now": "Under which Article does the Supreme Court issue writs to enforce Fundamental Rights? = Article 32",
+      "why": "A High Court has no advisory jurisdiction, and no provision lets a Governor refer a question of law to it. Only the President may refer a question to the Supreme Court, under Article 143, and that fact is already Q14.",
+      "url": "https://en.wikipedia.org/wiki/Writ"
+    }
+  ],
+  "notes": [
+    "Two wrong answers. The sanctioned strength was out of date after the 2026 increase, and the advisory jurisdiction question credited the High Courts with a power they do not have.",
+    "The President appoints both a Supreme Court judge and the Chief Justice of a High Court, so the same answer stands in two slots. The questions name different courts, so the repeat is correct.",
+    "Left unchecked: Q2, Q4, Q6 to Q13 on appointment, the CJI, original jurisdiction and the five writs, Q15 and Q16 on judicial review and Article 214, and Q18 to Q23 on the High Court appointments and the district courts, because those statements sit in sections that were not read in full."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/High_courts_of_India",
+    "https://en.wikipedia.org/wiki/Supreme_Court_of_India",
+    "https://en.wikipedia.org/wiki/Writ"
+  ]
+}

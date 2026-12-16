@@ -1,0 +1,44 @@
+{
+  "batch": 115,
+  "file": "data/content/gk/india-agriculture-cropping-patterns.json",
+  "questions": 35,
+  "shape": "q{en,as}, a{en,as}, options:[{en,as}], integer correct, explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (35/35 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 1,
+    "fixed": 1,
+    "already_correct": 34,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 2,
+    "question_level_fixes": 3,
+    "explanation_rewrites": 21,
+    "total_corrections": 24,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "One wrong answer. The jowar nickname the king of coarse grains is not in any source, so the slot now asks the documented millet fact. Two negative stems were rewritten as positive questions without changing the facts. Twenty-one explanations were rewritten in both languages."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Agriculture_in_India",
+    "https://en.wikipedia.org/wiki/Cotton",
+    "https://en.wikipedia.org/wiki/Green_Revolution_in_India",
+    "https://en.wikipedia.org/wiki/Jute",
+    "https://en.wikipedia.org/wiki/Maize",
+    "https://en.wikipedia.org/wiki/National_Bank_for_Agriculture_and_Rural_Development",
+    "https://en.wikipedia.org/wiki/Pearl_millet",
+    "https://en.wikipedia.org/wiki/Pradhan_Mantri_Fasal_Bima_Yojana",
+    "https://en.wikipedia.org/wiki/Rice",
+    "https://en.wikipedia.org/wiki/Sugarcane",
+    "https://en.wikipedia.org/wiki/Tea",
+    "https://en.wikipedia.org/wiki/Wheat"
+  ],
+  "verification": {
+    "file": "audit/verified-india-agriculture-cropping-patterns.json",
+    "high_risk": 21,
+    "confirmed_by_source": 21,
+    "corrected": 3
+  }
+}

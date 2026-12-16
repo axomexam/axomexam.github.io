@@ -1,0 +1,39 @@
+{
+  "batch": 133,
+  "file": "data/content/gk/mahajanapadas-magadha.json",
+  "questions": 50,
+  "shape": "q{en,as}, a{en,as}, options:[{en,as}], integer correct, explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (50/50 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 50,
+    "wrong_found": 0,
+    "fixed": 0,
+    "already_correct": 50,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "question_level_fixes": 0,
+    "explanation_rewrites": 41,
+    "total_corrections": 41,
+    "language_fixes": 4,
+    "rebalanced": 0,
+    "note": "No wrong answer. The sixteen states, the republics, the four great powers, the Haryanka and Nanda lines and the Hydaspes battle all held. Forty-one explanations were rewritten in both languages."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ajatashatru",
+    "https://en.wikipedia.org/wiki/Battle_of_the_Hydaspes",
+    "https://en.wikipedia.org/wiki/Bimbisara",
+    "https://en.wikipedia.org/wiki/Haryanka_dynasty",
+    "https://en.wikipedia.org/wiki/Magadha",
+    "https://en.wikipedia.org/wiki/Mahajanapadas",
+    "https://en.wikipedia.org/wiki/Nanda_Empire"
+  ],
+  "verification": {
+    "file": "audit/verified-mahajanapadas-magadha.json",
+    "high_risk": 12,
+    "confirmed_by_source": 12,
+    "corrected": 0
+  }
+}

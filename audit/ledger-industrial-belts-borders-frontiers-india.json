@@ -1,0 +1,37 @@
+{
+  "batch": 119,
+  "file": "data/content/gk/industrial-belts-borders-frontiers-india.json",
+  "questions": 70,
+  "shape": "q{en,as}, a{en,as}, options:[{en,as}], integer correct, explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (70/70 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 70,
+    "wrong_found": 2,
+    "fixed": 2,
+    "already_correct": 68,
+    "removed": 0,
+    "factual_wrong": 2,
+    "structural_fixes": 0,
+    "question_level_fixes": 3,
+    "explanation_rewrites": 70,
+    "total_corrections": 73,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Two wrong answers. The Bangladesh-Myanmar trijunction was placed in a Tripura corner that cannot touch Myanmar, and the closest island to Sri Lanka was answered with a point on an island rather than the island. One slot repeated its neighbour. All seventy explanations were rewritten in both languages."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ahmedabad",
+    "https://en.wikipedia.org/wiki/Bengaluru",
+    "https://en.wikipedia.org/wiki/Borders_of_India",
+    "https://en.wikipedia.org/wiki/Diphu_Pass",
+    "https://en.wikipedia.org/wiki/Jamshedpur"
+  ],
+  "verification": {
+    "file": "audit/verified-industrial-belts-borders-frontiers-india.json",
+    "high_risk": 19,
+    "confirmed_by_source": 17,
+    "corrected": 3
+  }
+}

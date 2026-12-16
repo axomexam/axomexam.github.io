@@ -1,0 +1,41 @@
+{
+  "batch": 110,
+  "file": "data/content/gk/handlooms-silk-textiles-assam.json",
+  "questions": 35,
+  "shape": "q{en,as}, a{en,as}, options:[{en,as}], integer correct, explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (35/35 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 4,
+    "fixed": 4,
+    "already_correct": 31,
+    "removed": 0,
+    "factual_wrong": 4,
+    "structural_fixes": 0,
+    "question_level_fixes": 5,
+    "explanation_rewrites": 35,
+    "total_corrections": 40,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Four wrong answers. Riha was called a men shawl although it is a woman inner piece, Muthi is not an Assamese shawl at all, the showroom names could not be sourced, and Q10 printed its answer in the stem. Q33 repeated Q3 on the Ahimsa name and was rewritten. All thirty-five explanations were rewritten in both languages."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Assam_silk",
+    "https://en.wikipedia.org/wiki/Dokhona",
+    "https://en.wikipedia.org/wiki/Eri_silk",
+    "https://en.wikipedia.org/wiki/Gamosa",
+    "https://en.wikipedia.org/wiki/Jaapi",
+    "https://en.wikipedia.org/wiki/Mekhela_sador",
+    "https://en.wikipedia.org/wiki/Muga_silk",
+    "https://en.wikipedia.org/wiki/Pat_silk",
+    "https://en.wikipedia.org/wiki/Sualkuchi"
+  ],
+  "verification": {
+    "file": "audit/verified-handlooms-silk-textiles-assam.json",
+    "high_risk": 21,
+    "confirmed_by_source": 21,
+    "corrected": 4
+  }
+}

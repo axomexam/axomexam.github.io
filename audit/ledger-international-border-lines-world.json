@@ -1,0 +1,39 @@
+{
+  "batch": 123,
+  "file": "data/content/gk/international-border-lines-world.json",
+  "questions": 30,
+  "shape": "q{en,as}, a{en,as}, options:[{en,as}], integer correct, explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (30/30 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 30,
+    "wrong_found": 3,
+    "fixed": 3,
+    "already_correct": 27,
+    "removed": 0,
+    "factual_wrong": 3,
+    "structural_fixes": 0,
+    "question_level_fixes": 3,
+    "explanation_rewrites": 30,
+    "total_corrections": 33,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Three wrong answers. The Attaturk Line, the Black Line and the Sixth Parallel are names no source carries, and each was replaced by a documented line. All thirty explanations were rewritten in both languages."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Blue_Line_(withdrawal_line)",
+    "https://en.wikipedia.org/wiki/Curzon_Line",
+    "https://en.wikipedia.org/wiki/Egypt%E2%80%93Sudan_border",
+    "https://en.wikipedia.org/wiki/Gothic_Line",
+    "https://en.wikipedia.org/wiki/Mannerheim_Line",
+    "https://en.wikipedia.org/wiki/Mason%E2%80%93Dixon_line",
+    "https://en.wikipedia.org/wiki/Stalin_Line"
+  ],
+  "verification": {
+    "file": "audit/verified-international-border-lines-world.json",
+    "high_risk": 14,
+    "confirmed_by_source": 7,
+    "corrected": 3
+  }
+}

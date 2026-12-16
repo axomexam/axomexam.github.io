@@ -1,0 +1,87 @@
+{
+  "batch": 106,
+  "file": "data/content/gk/grasslands-agricultural-belts-world.json",
+  "questions": 30,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py and the production tables read row by row for the 2022 FAOSTAT figures.",
+  "claims": [
+    {
+      "q": 11,
+      "claim": "China led wheat in 2022 with 137.7 million tonnes, ahead of India at 107.7 and Russia at 104.2",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_wheat_production",
+      "note": "the 2022 column of the table",
+      "result": "confirmed"
+    },
+    {
+      "q": 12,
+      "claim": "India led paddy rice in 2022 with 265 million tonnes and China followed at 255",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_rice_production",
+      "note": "the 2022 FAOSTAT table rows",
+      "result": "confirmed"
+    },
+    {
+      "q": 28,
+      "claim": "India produced 213 million tonnes of milk, ahead of the United States at 102 and Pakistan at 62",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_milk_production",
+      "note": "the table rows",
+      "result": "confirmed"
+    },
+    {
+      "q": 14,
+      "claim": "India is named the largest cotton producer and the United States the largest exporter",
+      "url": "https://en.wikipedia.org/wiki/Cotton",
+      "note": "one sentence in the article",
+      "result": "confirmed"
+    },
+    {
+      "q": 16,
+      "claim": "Brazil became the largest coffee producer by 1852 and still leads",
+      "url": "https://en.wikipedia.org/wiki/Coffee",
+      "note": "the history section says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 17,
+      "claim": "Brazil is the largest sugarcane producer",
+      "url": "https://en.wikipedia.org/wiki/Sugarcane",
+      "note": "the image caption calls Brazil the largest producer",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 6,
+    "confirmed_by_source": 6,
+    "corrected": 2,
+    "unverified": 0
+  },
+  "corrections": [
+    {
+      "q": 12,
+      "kind": "answer and key",
+      "was": "largest rice producer = China (option 3)",
+      "now": "largest rice producer = India (option 0)",
+      "why": "The 2022 FAOSTAT table gives India 265 million tonnes and China 255 million, so China is second. India was already sitting in the options as the distractor.",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_rice_production"
+    },
+    {
+      "q": 14,
+      "kind": "answer and key",
+      "was": "largest cotton producer = China (option 1)",
+      "now": "largest cotton producer = India (option 0)",
+      "why": "The cotton article states that India is the largest producer and that the United States has been the largest exporter for years. The China answer was out of date.",
+      "url": "https://en.wikipedia.org/wiki/Cotton"
+    }
+  ],
+  "notes": [
+    "Left unchecked because the fetched articles do not state the ranking: tea (Q15), maize (Q20), rubber (Q23) and pulses (Q26). The answers there match the standard FAO ranking but no source was read for them.",
+    "Q13 rice bowl is a descriptive term rather than a ranking, so it is explained rather than sourced."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Coffee",
+    "https://en.wikipedia.org/wiki/Cotton",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_milk_production",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_rice_production",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_wheat_production",
+    "https://en.wikipedia.org/wiki/Sugarcane"
+  ]
+}

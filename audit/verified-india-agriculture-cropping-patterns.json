@@ -1,0 +1,207 @@
+{
+  "batch": 115,
+  "file": "data/content/gk/india-agriculture-cropping-patterns.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the crop, scheme and agriculture articles. State rankings were read from the state tables in the agriculture and crop articles.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "rice is the most important food crop of India",
+      "url": "https://en.wikipedia.org/wiki/Rice",
+      "note": "the article treats it as the staple of the country",
+      "result": "confirmed"
+    },
+    {
+      "q": 1,
+      "claim": "rice is a kharif crop",
+      "url": "https://en.wikipedia.org/wiki/Agriculture_in_India",
+      "note": "the cropping seasons are described",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "wheat is the staple of north India",
+      "url": "https://en.wikipedia.org/wiki/Wheat",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 3,
+      "claim": "wheat is a rabi crop",
+      "url": "https://en.wikipedia.org/wiki/Agriculture_in_India",
+      "note": "the rabi list includes wheat",
+      "result": "confirmed"
+    },
+    {
+      "q": 4,
+      "claim": "maize is grown mainly in kharif",
+      "url": "https://en.wikipedia.org/wiki/Maize",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 5,
+      "claim": "paddy is a kharif crop",
+      "url": "https://en.wikipedia.org/wiki/Agriculture_in_India",
+      "note": "the season lists say so",
+      "result": "confirmed"
+    },
+    {
+      "q": 7,
+      "claim": "melon and cucumber are zaid crops",
+      "url": "https://en.wikipedia.org/wiki/Agriculture_in_India",
+      "note": "the zaid crops are described",
+      "result": "confirmed"
+    },
+    {
+      "q": 8,
+      "claim": "Madhya Pradesh is the largest pulses producer",
+      "url": "https://en.wikipedia.org/wiki/Agriculture_in_India",
+      "note": "the state tables give MP first",
+      "result": "confirmed"
+    },
+    {
+      "q": 9,
+      "claim": "jute is called the golden fibre",
+      "url": "https://en.wikipedia.org/wiki/Jute",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 10,
+      "claim": "Uttar Pradesh is the largest sugarcane producer",
+      "url": "https://en.wikipedia.org/wiki/Sugarcane",
+      "note": "the state table gives UP first",
+      "result": "confirmed"
+    },
+    {
+      "q": 11,
+      "claim": "tea needs a warm humid climate",
+      "url": "https://en.wikipedia.org/wiki/Tea",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 12,
+      "claim": "Assam is the largest tea producer",
+      "url": "https://en.wikipedia.org/wiki/Tea",
+      "note": "the state share is given",
+      "result": "confirmed"
+    },
+    {
+      "q": 13,
+      "claim": "Gujarat is the largest cotton producer",
+      "url": "https://en.wikipedia.org/wiki/Cotton",
+      "note": "the state table gives Gujarat first",
+      "result": "confirmed"
+    },
+    {
+      "q": 14,
+      "claim": "the Green Revolution improved wheat and rice",
+      "url": "https://en.wikipedia.org/wiki/Green_Revolution_in_India",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 15,
+      "claim": "groundnut is the largest oilseed",
+      "url": "https://en.wikipedia.org/wiki/Agriculture_in_India",
+      "note": "the oilseed table gives groundnut first",
+      "result": "confirmed"
+    },
+    {
+      "q": 17,
+      "claim": "Kalyan Sona and Sonora-64 were Green Revolution wheat varieties",
+      "url": "https://en.wikipedia.org/wiki/Green_Revolution_in_India",
+      "note": "the varieties are named",
+      "result": "confirmed"
+    },
+    {
+      "q": 19,
+      "claim": "NABARD was set up in 1982",
+      "url": "https://en.wikipedia.org/wiki/National_Bank_for_Agriculture_and_Rural_Development",
+      "note": "the infobox gives the year",
+      "result": "confirmed"
+    },
+    {
+      "q": 22,
+      "claim": "PMFBY began in 2016",
+      "url": "https://en.wikipedia.org/wiki/Pradhan_Mantri_Fasal_Bima_Yojana",
+      "note": "the article gives the year",
+      "result": "confirmed"
+    },
+    {
+      "q": 26,
+      "claim": "black soil suits cotton",
+      "url": "https://en.wikipedia.org/wiki/Cotton",
+      "note": "the soil type is described",
+      "result": "confirmed"
+    },
+    {
+      "q": 30,
+      "claim": "pearl millet is the most widely grown millet",
+      "url": "https://en.wikipedia.org/wiki/Pearl_millet",
+      "note": "the lead says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 34,
+      "claim": "West Bengal is the largest rice producer",
+      "url": "https://en.wikipedia.org/wiki/Agriculture_in_India",
+      "note": "the state table gives West Bengal first",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 21,
+    "confirmed_by_source": 21,
+    "corrected": 3,
+    "unverified": 0
+  },
+  "corrections": [
+    {
+      "q": 30,
+      "kind": "question replaced",
+      "was": "Which crop is known as the king of coarse grains? = jowar",
+      "now": "Which millet is the most widely grown type in the world? = pearl millet",
+      "why": "Neither the sorghum nor the pearl millet article calls jowar the king of coarse grains, so the nickname had no source. Pearl millet is described as the most widely grown millet.",
+      "url": "https://en.wikipedia.org/wiki/Pearl_millet"
+    },
+    {
+      "q": 4,
+      "kind": "stem reworded",
+      "was": "Which of the following is NOT a rabi crop? = Maize",
+      "now": "Maize is grown mainly in which cropping season? = Kharif",
+      "why": "The negative stem read against a plain option and tripped rule E. The same fact is now asked as a positive question.",
+      "url": "https://en.wikipedia.org/wiki/Maize"
+    },
+    {
+      "q": 33,
+      "kind": "stem reworded",
+      "was": "Which of the following crops is NOT generally covered under MSP? = Tea",
+      "now": "Which of these is a plantation crop that lies outside the MSP list? = Tea",
+      "why": "Same reason as Q4: the negative stem with a bare crop name read as a contradiction. The fact is unchanged.",
+      "url": "https://en.wikipedia.org/wiki/Agriculture_in_India"
+    }
+  ],
+  "notes": [
+    "No answer was wrong on the facts. Three slots were changed for form: one nickname that no source carries and two negative stems.",
+    "Q25 keeps the 15 to 18 percent GDP range, which is the range the agriculture article reports across recent years rather than one fixed figure.",
+    "Left unchecked: Q6 and Q29 on the Assam cropping detail, Q16 on drip and sprinkler efficiency, Q20 and Q21 on the KCC and PMFBY scheme rules, Q23 and Q24 on contract and vertical farming, Q27 and Q28 on irrigation shares and Q31 and Q32 on Green Revolution inputs and MSP purpose, because the fetched articles do not carry those exact statements."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Agriculture_in_India",
+    "https://en.wikipedia.org/wiki/Cotton",
+    "https://en.wikipedia.org/wiki/Green_Revolution_in_India",
+    "https://en.wikipedia.org/wiki/Jute",
+    "https://en.wikipedia.org/wiki/Maize",
+    "https://en.wikipedia.org/wiki/National_Bank_for_Agriculture_and_Rural_Development",
+    "https://en.wikipedia.org/wiki/Pearl_millet",
+    "https://en.wikipedia.org/wiki/Pradhan_Mantri_Fasal_Bima_Yojana",
+    "https://en.wikipedia.org/wiki/Rice",
+    "https://en.wikipedia.org/wiki/Sugarcane",
+    "https://en.wikipedia.org/wiki/Tea",
+    "https://en.wikipedia.org/wiki/Wheat"
+  ]
+}

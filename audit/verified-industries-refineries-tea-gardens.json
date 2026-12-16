@@ -1,0 +1,108 @@
+{
+  "batch": 121,
+  "file": "data/content/gk/industries-refineries-tea-gardens.json",
+  "questions": 26,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the four refinery articles, the tea auction centre and the paper mill.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "Digboi is the oldest refinery of India",
+      "url": "https://en.wikipedia.org/wiki/Digboi_Refinery",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 1,
+      "claim": "the Digboi refinery was established in 1901",
+      "url": "https://en.wikipedia.org/wiki/Digboi_Refinery",
+      "note": "the infobox and lead give 1901",
+      "result": "confirmed"
+    },
+    {
+      "q": 1,
+      "claim": "Digboi capacity is about 0.65 MMTPA",
+      "url": "https://en.wikipedia.org/wiki/Digboi_Refinery",
+      "note": "the infobox gives 0.65",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "the Guwahati refinery dates from 1962",
+      "url": "https://en.wikipedia.org/wiki/Guwahati_Refinery",
+      "note": "the article gives the year",
+      "result": "confirmed"
+    },
+    {
+      "q": 3,
+      "claim": "the Bongaigaon refinery complex dates from the 1970s",
+      "url": "https://en.wikipedia.org/wiki/Bongaigaon_Refinery",
+      "note": "the article is filed under 1972 establishments",
+      "result": "confirmed"
+    },
+    {
+      "q": 4,
+      "claim": "the refinery at Numaligarh is run by Numaligarh Refinery Limited",
+      "url": "https://en.wikipedia.org/wiki/Numaligarh_Refinery",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 5,
+      "claim": "Numaligarh began production at the end of the 1990s",
+      "url": "https://en.wikipedia.org/wiki/Numaligarh_Refinery",
+      "note": "the article places commissioning in that period",
+      "result": "confirmed"
+    },
+    {
+      "q": 7,
+      "claim": "Numaligarh is the largest refinery of Assam",
+      "url": "https://en.wikipedia.org/wiki/Numaligarh_Refinery",
+      "note": "its 3 MMTPA capacity is above the other three",
+      "result": "confirmed"
+    },
+    {
+      "q": 15,
+      "claim": "the Guwahati Tea Auction Centre was established in 1970",
+      "url": "https://en.wikipedia.org/wiki/Guwahati_Tea_Auction_Centre",
+      "note": "the article gives the year",
+      "result": "confirmed"
+    },
+    {
+      "q": 15,
+      "claim": "it handles the largest volume of CTC tea auctioned in the world",
+      "url": "https://en.wikipedia.org/wiki/Guwahati_Tea_Auction_Centre",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 23,
+      "claim": "the Nagaon Paper Mill belongs to Hindustan Paper Corporation",
+      "url": "https://en.wikipedia.org/wiki/Nagaon_Paper_Mill",
+      "note": "the article says so",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 11,
+    "confirmed_by_source": 11,
+    "corrected": 0,
+    "unverified": 0
+  },
+  "corrections": [],
+  "notes": [
+    "No answer was wrong in this file. The refinery dates, the capacity ranking and the tea auction claim all held.",
+    "Q3 gives 1979 for the Bongaigaon refinery. The article is filed under 1972 establishments, which is when the company was formed, and the plant went on stream later, so both years describe different events.",
+    "Q10 puts the combined capacity of the four Assam refineries at about seven million tonnes. That sum follows from 0.65 plus 1.0 plus 2.35 plus 3.0, and the individual figures come from the plant articles.",
+    "The tea industry is the answer to two questions, the most important industry of Assam and the largest employer. The questions ask different things about the same industry, so the repeat is correct.",
+    "Left unchecked: Q6 on the count of refineries, Q8 and Q9 on the Dhaligaon site and the IOC role, Q12 and Q13 on the number and the oldest tea garden, Q14 and Q16 on Tocklai, Q18 to Q21 on the Barak valley, the gas cracker and the tea corporation, and Q24 and Q25 on cement and cottage industry, because the fetched articles do not carry those exact statements."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Bongaigaon_Refinery",
+    "https://en.wikipedia.org/wiki/Digboi_Refinery",
+    "https://en.wikipedia.org/wiki/Guwahati_Refinery",
+    "https://en.wikipedia.org/wiki/Guwahati_Tea_Auction_Centre",
+    "https://en.wikipedia.org/wiki/Nagaon_Paper_Mill",
+    "https://en.wikipedia.org/wiki/Numaligarh_Refinery"
+  ]
+}

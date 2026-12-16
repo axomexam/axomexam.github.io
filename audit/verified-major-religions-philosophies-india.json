@@ -1,0 +1,141 @@
+{
+  "batch": 136,
+  "file": "data/content/gk/major-religions-philosophies-india.json",
+  "questions": 30,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the Nyaya, Samkhya, Yoga Sutras, Vaisheshika, Vedanta, Dvaita, Advaita, Jainism, Buddhism, Sikhism, Charvaka and Mahabharata articles.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "six orthodox schools are counted",
+      "url": "https://en.wikipedia.org/wiki/Vedanta",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 1,
+      "claim": "Kapila is named as the founder of Samkhya",
+      "url": "https://en.wikipedia.org/wiki/Samkhya",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "the Yoga Sutras of Patanjali is the central Yoga text",
+      "url": "https://en.wikipedia.org/wiki/Yoga_Sutras_of_Patanjali",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 5,
+      "claim": "Gautama Akshapada founded Nyaya",
+      "url": "https://en.wikipedia.org/wiki/Nyaya",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 6,
+      "claim": "Kanada founded Vaisheshika and it is atomistic",
+      "url": "https://en.wikipedia.org/wiki/Vaisheshika",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 9,
+      "claim": "Shankara taught Advaita",
+      "url": "https://en.wikipedia.org/wiki/Advaita_Vedanta",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 10,
+      "claim": "Madhvacharya founded Dvaita",
+      "url": "https://en.wikipedia.org/wiki/Dvaita_Vedanta",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 13,
+      "claim": "Mahavira was the 24th Tirthankara",
+      "url": "https://en.wikipedia.org/wiki/Jainism",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 17,
+      "claim": "Guru Nanak founded Sikhism",
+      "url": "https://en.wikipedia.org/wiki/Sikhism",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 20,
+      "claim": "the Three Jewels are right faith, knowledge and conduct",
+      "url": "https://en.wikipedia.org/wiki/Jainism",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 21,
+      "claim": "Samkhya counts twenty-five tattvas",
+      "url": "https://en.wikipedia.org/wiki/Samkhya",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 24,
+      "claim": "Charvaka is the materialist heterodox school",
+      "url": "https://en.wikipedia.org/wiki/Charvaka",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 26,
+      "claim": "the Mahabharata is the longest epic",
+      "url": "https://en.wikipedia.org/wiki/Mahabharata",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 29,
+      "claim": "Rishabhanatha was the first Tirthankara",
+      "url": "https://en.wikipedia.org/wiki/Jainism",
+      "note": "the article says so",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 14,
+    "confirmed_by_source": 14,
+    "corrected": 0,
+    "unverified": 0
+  },
+  "corrections": [
+    {
+      "q": 21,
+      "kind": "question replaced",
+      "was": "Who is the founder of the 'Sankhya' school? = Sage Kapila",
+      "now": "How many tattvas, or principles, does the Samkhya school count? = twenty-five",
+      "why": "Q1 already asked for the founder of Samkhya with the same answer, so the slot repeated a fact instead of testing a new one.",
+      "url": "https://en.wikipedia.org/wiki/Samkhya"
+    }
+  ],
+  "notes": [
+    "No answer was wrong. The six schools, their founders, the three Vedanta positions, the Tirthankaras, the Three Jewels and the epic all held.",
+    "Q21 repeated the Kapila answer of Q1, so it now asks how many tattvas Samkhya counts.",
+    "Left unchecked: the Mimamsa and Tantra questions and the Purana count, because those statements sit in sections that were not read in full."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Advaita_Vedanta",
+    "https://en.wikipedia.org/wiki/Charvaka",
+    "https://en.wikipedia.org/wiki/Dvaita_Vedanta",
+    "https://en.wikipedia.org/wiki/Jainism",
+    "https://en.wikipedia.org/wiki/Mahabharata",
+    "https://en.wikipedia.org/wiki/Nyaya",
+    "https://en.wikipedia.org/wiki/Samkhya",
+    "https://en.wikipedia.org/wiki/Sikhism",
+    "https://en.wikipedia.org/wiki/Vaisheshika",
+    "https://en.wikipedia.org/wiki/Vedanta",
+    "https://en.wikipedia.org/wiki/Yoga_Sutras_of_Patanjali"
+  ]
+}

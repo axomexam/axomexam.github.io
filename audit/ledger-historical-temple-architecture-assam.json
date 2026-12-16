@@ -1,0 +1,43 @@
+{
+  "batch": 114,
+  "file": "data/content/gk/historical-temple-architecture-assam.json",
+  "questions": 35,
+  "shape": "q{en,as}, a{en,as}, options:[{en,as}], integer correct, explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (35/35 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 5,
+    "fixed": 5,
+    "already_correct": 30,
+    "removed": 0,
+    "factual_wrong": 5,
+    "structural_fixes": 0,
+    "question_level_fixes": 7,
+    "explanation_rewrites": 35,
+    "total_corrections": 42,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Five wrong answers. The Negheriting temple was dated to the tenth century against a source that says 1765, Ugratara was called a Durga temple, the Doul Govinda temple was placed at Nalbari, a Numaligarh Buddhist temple could not be sourced, and the Goalpara Shakti answer named two sites that are not Shakti temples. Two more slots were duplicates or garbled. All thirty-five explanations were rewritten in both languages."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Barpeta_Satra",
+    "https://en.wikipedia.org/wiki/Charaideo",
+    "https://en.wikipedia.org/wiki/Dah_Parvatiya",
+    "https://en.wikipedia.org/wiki/Dirgheshwari_temple",
+    "https://en.wikipedia.org/wiki/Hajo",
+    "https://en.wikipedia.org/wiki/Kamakhya_Temple",
+    "https://en.wikipedia.org/wiki/Madan_Kamdev",
+    "https://en.wikipedia.org/wiki/Negheriting_Shiva_Doul",
+    "https://en.wikipedia.org/wiki/Sivasagar_Sivadol",
+    "https://en.wikipedia.org/wiki/Sri_Surya_Pahar",
+    "https://en.wikipedia.org/wiki/Ugratara_Devalaya"
+  ],
+  "verification": {
+    "file": "audit/verified-historical-temple-architecture-assam.json",
+    "high_risk": 31,
+    "confirmed_by_source": 30,
+    "corrected": 7
+  }
+}

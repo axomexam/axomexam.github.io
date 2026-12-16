@@ -1,0 +1,40 @@
+{
+  "batch": 112,
+  "file": "data/content/gk/hills-karbi-dima-hasao.json",
+  "questions": 26,
+  "shape": "q{en,as}, a{en,as}, options:[{en,as}], integer correct, explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (26/26 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 26,
+    "wrong_found": 2,
+    "fixed": 2,
+    "already_correct": 24,
+    "removed": 0,
+    "factual_wrong": 2,
+    "structural_fixes": 0,
+    "question_level_fixes": 4,
+    "explanation_rewrites": 26,
+    "total_corrections": 30,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Two wrong answers. Laike was called the highest peak of the Barail Range when the range article gives Mount Japfu at 3,048 metres, and the Barak was said to rise in the North Cachar hills when it rises in Senapati district of Manipur. Two more slots were a duplicate and a vague stem. All twenty-six explanations were rewritten in both languages."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Barail_Range",
+    "https://en.wikipedia.org/wiki/Barak_River",
+    "https://en.wikipedia.org/wiki/Dhansiri_River",
+    "https://en.wikipedia.org/wiki/Dima_Hasao_district",
+    "https://en.wikipedia.org/wiki/Haflong",
+    "https://en.wikipedia.org/wiki/Jatinga",
+    "https://en.wikipedia.org/wiki/Karbi_Anglong_district",
+    "https://en.wikipedia.org/wiki/Rongker"
+  ],
+  "verification": {
+    "file": "audit/verified-hills-karbi-dima-hasao.json",
+    "high_risk": 17,
+    "confirmed_by_source": 17,
+    "corrected": 4
+  }
+}

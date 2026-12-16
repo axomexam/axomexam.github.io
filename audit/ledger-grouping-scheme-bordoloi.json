@@ -1,0 +1,35 @@
+{
+  "batch": 108,
+  "file": "data/content/gk/grouping-scheme-bordoloi.json",
+  "questions": 50,
+  "shape": "flat keys: category, question_en/as, answer_en/as, options_en/as, integer correct, explanation_en/as",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (50/50 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 50,
+    "wrong_found": 1,
+    "fixed": 1,
+    "already_correct": 49,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 23,
+    "question_level_fixes": 27,
+    "explanation_rewrites": 50,
+    "total_corrections": 77,
+    "language_fixes": 23,
+    "rebalanced": 0,
+    "note": "One wrong answer. The Trap slot said the Muslim League rejected the Cabinet Mission Plan, but the League accepted it on 6 June 1946 and withdrew only after Nehru speech of 10 July. Twenty-six slots were duplicates of facts already in the file and were rewritten from the mission article and the Bordoloi biography. Twenty-three Assamese answers were out of step with their option text and were synced. All fifty explanations were rewritten in both languages."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/1946_Cabinet_Mission_to_India",
+    "https://en.wikipedia.org/wiki/Direct_Action_Day",
+    "https://en.wikipedia.org/wiki/Gopinath_Bordoloi"
+  ],
+  "verification": {
+    "file": "audit/verified-grouping-scheme-bordoloi.json",
+    "high_risk": 33,
+    "confirmed_by_source": 33,
+    "corrected": 27
+  }
+}

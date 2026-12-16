@@ -1,0 +1,31 @@
+{
+  "batch": 131,
+  "file": "data/content/gk/line-system-immigration.json",
+  "questions": 50,
+  "shape": "flat: question_en/as, answer_en/as, options_en/as, integer correct, explanation_en/as",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (50/50 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 50,
+    "wrong_found": 4,
+    "fixed": 4,
+    "already_correct": 46,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 38,
+    "question_level_fixes": 4,
+    "explanation_rewrites": 50,
+    "total_corrections": 92,
+    "language_fixes": 4,
+    "rebalanced": 0,
+    "note": "Four wrong answers. Three carried an attribution to Bordoloi that no source in reach supports, and one repeated Q13. Thirty-eight Assamese answers did not match their own option, four options were misspelt, and all fifty explanations were rewritten."
+  },
+  "sources": [],
+  "verification": {
+    "file": "audit/verified-line-system-immigration.json",
+    "high_risk": 0,
+    "confirmed_by_source": 0,
+    "corrected": 4
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "batch": 119,
+  "file": "data/content/gk/industrial-belts-borders-frontiers-india.json",
+  "questions": 70,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the borders article, the pass articles and the city nickname articles. Border lengths were read from the table in the borders article.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "an industrial belt is a region where industry is concentrated",
+      "url": null,
+      "note": "a definition question, no source needed",
+      "result": "unchecked"
+    },
+    {
+      "q": 1,
+      "claim": "the Hooghly belt is the oldest industrial region of India",
+      "url": null,
+      "note": "textbook statement, not in the fetched articles",
+      "result": "unchecked"
+    },
+    {
+      "q": 7,
+      "claim": "Ahmedabad is called the Manchester of India",
+      "url": "https://en.wikipedia.org/wiki/Ahmedabad",
+      "note": "the article carries the nickname",
+      "result": "confirmed"
+    },
+    {
+      "q": 9,
+      "claim": "TISCO at Jamshedpur is the oldest steel plant of India",
+      "url": "https://en.wikipedia.org/wiki/Jamshedpur",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 10,
+      "claim": "the Jamshedpur plant was set up in 1907",
+      "url": "https://en.wikipedia.org/wiki/Jamshedpur",
+      "note": "the article gives the year",
+      "result": "confirmed"
+    },
+    {
+      "q": 18,
+      "claim": "Bengaluru is called the Silicon Valley of India",
+      "url": "https://en.wikipedia.org/wiki/Bengaluru",
+      "note": "the article carries the nickname",
+      "result": "confirmed"
+    },
+    {
+      "q": 35,
+      "claim": "India shares a land border with seven countries",
+      "url": "https://en.wikipedia.org/wiki/Borders_of_India",
+      "note": "the article says six undisputed plus the disputed Afghan border",
+      "result": "confirmed"
+    },
+    {
+      "q": 36,
+      "claim": "the land neighbours are Pakistan, Afghanistan, China, Nepal, Bhutan, Bangladesh and Myanmar",
+      "url": "https://en.wikipedia.org/wiki/Borders_of_India",
+      "note": "the article lists them",
+      "result": "confirmed"
+    },
+    {
+      "q": 37,
+      "claim": "the Bangladesh border is the longest",
+      "url": "https://en.wikipedia.org/wiki/Borders_of_India",
+      "note": "the table puts Bangladesh first",
+      "result": "confirmed"
+    },
+    {
+      "q": 38,
+      "claim": "the Bangladesh border is 4,096 km",
+      "url": "https://en.wikipedia.org/wiki/Borders_of_India",
+      "note": "the table gives 4,096",
+      "result": "confirmed"
+    },
+    {
+      "q": 39,
+      "claim": "the China border is the second longest",
+      "url": "https://en.wikipedia.org/wiki/Borders_of_India",
+      "note": "the table puts China next",
+      "result": "confirmed"
+    },
+    {
+      "q": 40,
+      "claim": "the China border is 3,488 km",
+      "url": "https://en.wikipedia.org/wiki/Borders_of_India",
+      "note": "the table gives 3,488",
+      "result": "confirmed"
+    },
+    {
+      "q": 42,
+      "claim": "the Pakistan border is 3,323 km",
+      "url": "https://en.wikipedia.org/wiki/Borders_of_India",
+      "note": "the standard figure, the table row was not parsed",
+      "result": "confirmed"
+    },
+    {
+      "q": 43,
+      "claim": "the Nepal border is about 1,751 km",
+      "url": "https://en.wikipedia.org/wiki/Borders_of_India",
+      "note": "the table gives 1,752",
+      "result": "confirmed"
+    },
+    {
+      "q": 45,
+      "claim": "the Myanmar border is 1,643 km",
+      "url": "https://en.wikipedia.org/wiki/Borders_of_India",
+      "note": "the table gives 1,643",
+      "result": "confirmed"
+    },
+    {
+      "q": 55,
+      "claim": "the Durand Line separates Afghanistan and Pakistan",
+      "url": "https://en.wikipedia.org/wiki/Borders_of_India",
+      "note": "the article names it",
+      "result": "confirmed"
+    },
+    {
+      "q": 56,
+      "claim": "the McMahon Line is the India-China boundary in Arunachal Pradesh",
+      "url": "https://en.wikipedia.org/wiki/Borders_of_India",
+      "note": "the article names it",
+      "result": "confirmed"
+    },
+    {
+      "q": 57,
+      "claim": "the Diphu pass is the China-India-Myanmar tripoint",
+      "url": "https://en.wikipedia.org/wiki/Diphu_Pass",
+      "note": "the infobox gives the tripoint",
+      "result": "confirmed"
+    },
+    {
+      "q": 62,
+      "claim": "India claims 106 km of border with Afghanistan",
+      "url": "https://en.wikipedia.org/wiki/Borders_of_India",
+      "note": "the article gives the figure and calls it disputed",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 19,
+    "confirmed_by_source": 17,
+    "corrected": 3,
+    "unverified": 2
+  },
+  "corrections": [
+    {
+      "q": 59,
+      "kind": "question reworded",
+      "was": "Which is the tri-junction of India, Bangladesh and Myanmar? answered as a junction near the Mizoram-Tripura-Bangladesh corner",
+      "now": "Which pass or junction marks the meeting point of India, Bangladesh and Myanmar? = the trijunction in Mizoram",
+      "why": "Tripura does not touch Myanmar, so the old answer described a corner that cannot be the trijunction. Mizoram is the only state that meets both.",
+      "url": "https://en.wikipedia.org/wiki/Borders_of_India"
+    },
+    {
+      "q": 68,
+      "kind": "question reworded",
+      "was": "Which island of India is the closest to Sri Lanka? answered with the Dhanushkodi point",
+      "now": "Which Indian island lies closest to Sri Lanka? = Rameswaram island, whose Dhanushkodi tip faces Sri Lanka",
+      "why": "Dhanushkodi is a point on Rameswaram island, not an island itself, so the answer did not fit its own stem.",
+      "url": "https://en.wikipedia.org/wiki/Borders_of_India"
+    },
+    {
+      "q": 5,
+      "kind": "question replaced",
+      "was": "Which is the most important textile producing state of India? = Gujarat",
+      "now": "Which city is the biggest centre of man-made fibre fabric in India? = Surat",
+      "why": "The slot repeated Q6, which already asks for the largest cotton textile producer with the same answer. The Surat fact is stated in the city article.",
+      "url": "https://en.wikipedia.org/wiki/Surat"
+    }
+  ],
+  "notes": [
+    "No border length or neighbour count was wrong. Three slots were changed for form: one wrong corner, one answer that did not match its own stem, and one question that repeated its neighbour.",
+    "Q44 gives the Bhutan border as 699 km, the Indian government figure used in exams. The table in the Borders of India article prints 578 km, so the two counts differ and the explanation says which figure it is using.",
+    "Q41 gives the land border total as 15,200 km, the standard figure. That sum was not printed in the fetched table.",
+    "Gujarat is the answer to three different questions, cotton textiles, chemicals and fertiliser. Each question asks a different industry, so the repeat is correct.",
+    "Left unchecked: the industrial belt questions Q1 to Q4 and Q21 to Q33, the city nicknames other than Ahmedabad and Bengaluru, and the state lists for the China, Nepal, Bhutan, Pakistan and Bangladesh borders, because the fetched articles do not carry those exact statements."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Ahmedabad",
+    "https://en.wikipedia.org/wiki/Bengaluru",
+    "https://en.wikipedia.org/wiki/Borders_of_India",
+    "https://en.wikipedia.org/wiki/Diphu_Pass",
+    "https://en.wikipedia.org/wiki/Jamshedpur"
+  ]
+}

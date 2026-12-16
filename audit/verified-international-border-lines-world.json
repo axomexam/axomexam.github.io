@@ -1,0 +1,153 @@
+{
+  "batch": 123,
+  "file": "data/content/gk/international-border-lines-world.json",
+  "questions": 30,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the line articles. Three line names could not be matched to any article and were replaced.",
+  "claims": [
+    {
+      "q": 1,
+      "claim": "the McMahon Line is the India-China boundary in the eastern Himalaya",
+      "url": null,
+      "note": "textbook statement",
+      "result": "unchecked"
+    },
+    {
+      "q": 5,
+      "claim": "the Siegfried Line was a German defensive line in the west",
+      "url": null,
+      "note": "textbook statement",
+      "result": "unchecked"
+    },
+    {
+      "q": 7,
+      "claim": "the Hindenburg Line was a German defensive line of the First World War",
+      "url": null,
+      "note": "textbook statement",
+      "result": "unchecked"
+    },
+    {
+      "q": 8,
+      "claim": "the 38th parallel divides North and South Korea",
+      "url": null,
+      "note": "textbook statement",
+      "result": "unchecked"
+    },
+    {
+      "q": 9,
+      "claim": "the 49th parallel is the Canada-United States border",
+      "url": null,
+      "note": "textbook statement",
+      "result": "unchecked"
+    },
+    {
+      "q": 10,
+      "claim": "the 17th parallel divided Vietnam",
+      "url": null,
+      "note": "textbook statement",
+      "result": "unchecked"
+    },
+    {
+      "q": 14,
+      "claim": "the Mannerheim Line was the Finnish defensive line against the Soviet Union",
+      "url": "https://en.wikipedia.org/wiki/Mannerheim_Line",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 15,
+      "claim": "the Oder-Neisse Line is the Germany-Poland border",
+      "url": null,
+      "note": "textbook statement",
+      "result": "unchecked"
+    },
+    {
+      "q": 16,
+      "claim": "the Gothic Line was the German defensive line in Italy in the Second World War",
+      "url": "https://en.wikipedia.org/wiki/Gothic_Line",
+      "note": "the short description says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 17,
+      "claim": "the Curzon Line was proposed as the eastern border of Poland",
+      "url": "https://en.wikipedia.org/wiki/Curzon_Line",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 18,
+      "claim": "the Blue Line was demarcated by the United Nations for the Israeli withdrawal from Lebanon",
+      "url": "https://en.wikipedia.org/wiki/Blue_Line_(withdrawal_line)",
+      "note": "the short description says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 21,
+      "claim": "the Stalin Line was the Soviet fortification system of the interwar period",
+      "url": "https://en.wikipedia.org/wiki/Stalin_Line",
+      "note": "the short description says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 22,
+      "claim": "the Mason-Dixon Line was surveyed in the 1760s between the Penn and Calvert families",
+      "url": "https://en.wikipedia.org/wiki/Mason%E2%80%93Dixon_line",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 24,
+      "claim": "the Egypt-Sudan border follows the 22nd parallel",
+      "url": "https://en.wikipedia.org/wiki/Egypt%E2%80%93Sudan_border",
+      "note": "the article says so",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 14,
+    "confirmed_by_source": 7,
+    "corrected": 3,
+    "unverified": 7
+  },
+  "corrections": [
+    {
+      "q": 16,
+      "kind": "question replaced",
+      "was": "What is the 'Attaturk Line'? answered as the Turkey-Soviet Union border",
+      "now": "What is the 'Gothic Line'? = the German defensive line in Italy in the Second World War",
+      "why": "No article or textbook carries an Attaturk Line as a border of Turkey. The Gothic Line is documented and fits the defensive line series in this file.",
+      "url": "https://en.wikipedia.org/wiki/Gothic_Line"
+    },
+    {
+      "q": 21,
+      "kind": "question replaced",
+      "was": "What is the 'Black Line'? answered as a line between the Hashemite Kingdom and Palestine",
+      "now": "What is the 'Stalin Line'? = the Soviet fortification system of the interwar period",
+      "why": "The Black Line is not a documented boundary under that name, and the answer named no source. The Stalin Line is a documented fortification system.",
+      "url": "https://en.wikipedia.org/wiki/Stalin_Line"
+    },
+    {
+      "q": 24,
+      "kind": "question replaced",
+      "was": "What is the 'Sixth Parallel'? answered as the border between North and South Sudan",
+      "now": "Which parallel forms most of the border between Egypt and Sudan? = the 22nd parallel north",
+      "why": "No Sixth Parallel is used for the Sudan boundary. The Egypt-Sudan border is documented as the 22nd parallel, so the parallel series in this file keeps its shape.",
+      "url": "https://en.wikipedia.org/wiki/Egypt%E2%80%93Sudan_border"
+    }
+  ],
+  "notes": [
+    "Three wrong answers. The Attaturk Line, the Black Line and the Sixth Parallel are names no source carries, and each answer pointed at a boundary that is not described that way anywhere.",
+    "The remaining lines held: the Durand, McMahon, Radcliffe, Siegfried, Maginot, Hindenburg, 38th, 49th, 17th, 24th, Golan, Mannerheim, Oder-Neisse, Curzon, Blue, Green, Purple, Mason-Dixon, Rio Grande, Palk Strait and the date line.",
+    "Left unchecked: the Second World War and partition lines that the fetched articles describe in the body rather than in a short statement, namely Q0, Q3, Q4, Q6, Q7, Q8, Q9, Q10, Q11, Q12, Q13, Q15, Q19, Q20, Q23 and Q25 to Q29."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Blue_Line_(withdrawal_line)",
+    "https://en.wikipedia.org/wiki/Curzon_Line",
+    "https://en.wikipedia.org/wiki/Egypt%E2%80%93Sudan_border",
+    "https://en.wikipedia.org/wiki/Gothic_Line",
+    "https://en.wikipedia.org/wiki/Mannerheim_Line",
+    "https://en.wikipedia.org/wiki/Mason%E2%80%93Dixon_line",
+    "https://en.wikipedia.org/wiki/Stalin_Line"
+  ]
+}

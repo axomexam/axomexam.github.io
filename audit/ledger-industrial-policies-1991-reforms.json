@@ -1,0 +1,34 @@
+{
+  "batch": 120,
+  "file": "data/content/gk/industrial-policies-1991-reforms.json",
+  "questions": 35,
+  "shape": "q{en,as}, a{en,as}, options:[{en,as}], integer correct, explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (35/35 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 1,
+    "fixed": 1,
+    "already_correct": 34,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 1,
+    "question_level_fixes": 3,
+    "explanation_rewrites": 17,
+    "total_corrections": 21,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "One wrong answer. The question on reserved industries asked about the present day while its answer described the 1991 list. Two more slots had a year in the stem that the answer did not carry. Seventeen explanations were rewritten in both languages."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Economic_liberalisation_in_India",
+    "https://en.wikipedia.org/wiki/Licence_Raj"
+  ],
+  "verification": {
+    "file": "audit/verified-industrial-policies-1991-reforms.json",
+    "high_risk": 10,
+    "confirmed_by_source": 10,
+    "corrected": 3
+  }
+}

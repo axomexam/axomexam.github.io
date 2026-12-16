@@ -1,0 +1,35 @@
+{
+  "batch": 130,
+  "file": "data/content/gk/legislature-parliament-state-legislature.json",
+  "questions": 25,
+  "shape": "q{en,as}, a{en,as}, options:[{en,as}], integer correct, explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (25/25 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 1,
+    "fixed": 1,
+    "already_correct": 24,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "question_level_fixes": 1,
+    "explanation_rewrites": 21,
+    "total_corrections": 22,
+    "language_fixes": 6,
+    "rebalanced": 0,
+    "note": "One wrong answer. The Lok Sabha ceiling still included the two Anglo-Indian seats that ended in 2020. Twenty-one explanations were rewritten in both languages, and six Assamese lines were reworked so they no longer repeat the answer."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lok_Sabha",
+    "https://en.wikipedia.org/wiki/Rajya_Sabha",
+    "https://en.wikipedia.org/wiki/State_Legislative_Councils_of_India"
+  ],
+  "verification": {
+    "file": "audit/verified-legislature-parliament-state-legislature.json",
+    "high_risk": 8,
+    "confirmed_by_source": 8,
+    "corrected": 1
+  }
+}

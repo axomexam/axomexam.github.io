@@ -1,0 +1,43 @@
+{
+  "batch": 105,
+  "file": "data/content/gk/gandhian-era-movements.json",
+  "questions": 71,
+  "shape": "q{en,as}, a{en,as}, options:[{en,as}], integer correct, explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (71/71 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 71,
+    "wrong_found": 3,
+    "fixed": 3,
+    "already_correct": 68,
+    "removed": 0,
+    "factual_wrong": 3,
+    "structural_fixes": 0,
+    "question_level_fixes": 7,
+    "explanation_rewrites": 41,
+    "total_corrections": 48,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Three wrong answers. Tagore returning his knighthood was attached to a question about resigning from the Viceroy's Council, the Chauri Chaura martyrs question was answered with the policemen who died, and Taraknath Das was named where the Assam leader was Tarun Ram Phukan. Four questions repeated others already in the file (salt tax, August Revolution, Poona Pact, Communal Award) and were replaced with new facts. Forty-one explanations were rewritten in both languages."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/1946_Cabinet_Mission_to_India",
+    "https://en.wikipedia.org/wiki/Chauri_Chaura_incident",
+    "https://en.wikipedia.org/wiki/Communal_Award",
+    "https://en.wikipedia.org/wiki/Cripps_Mission",
+    "https://en.wikipedia.org/wiki/Gandhi%E2%80%93Irwin_Pact",
+    "https://en.wikipedia.org/wiki/Jallianwala_Bagh_massacre",
+    "https://en.wikipedia.org/wiki/Poona_Pact",
+    "https://en.wikipedia.org/wiki/Quit_India_Movement",
+    "https://en.wikipedia.org/wiki/Round_Table_Conferences_(India)",
+    "https://en.wikipedia.org/wiki/Salt_March",
+    "https://en.wikipedia.org/wiki/Tarun_Ram_Phukan"
+  ],
+  "verification": {
+    "file": "audit/verified-gandhian-era-movements.json",
+    "high_risk": 12,
+    "confirmed_by_source": 12,
+    "corrected": 7
+  }
+}

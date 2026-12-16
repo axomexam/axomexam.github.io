@@ -1,0 +1,112 @@
+{
+  "batch": 139,
+  "file": "data/content/gk/mauryan-empire.json",
+  "questions": 51,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the Ashoka, Chandragupta Maurya, Barabar Caves, Kalinga War and Maurya Empire articles.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "Chandragupta Maurya founded the dynasty",
+      "url": "https://en.wikipedia.org/wiki/Chandragupta_Maurya",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "Chandragupta overthrew the last Nanda ruler",
+      "url": "https://en.wikipedia.org/wiki/Chandragupta_Maurya",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 3,
+      "claim": "Kautilya wrote the Arthashastra",
+      "url": "https://en.wikipedia.org/wiki/Chandragupta_Maurya",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 5,
+      "claim": "the Mauryan capital was Pataliputra",
+      "url": "https://en.wikipedia.org/wiki/Maurya_Empire",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 6,
+      "claim": "Chandragupta defeated Seleucus",
+      "url": "https://en.wikipedia.org/wiki/Chandragupta_Maurya",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 7,
+      "claim": "Megasthenes came as Seleucus's ambassador",
+      "url": "https://en.wikipedia.org/wiki/Maurya_Empire",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 17,
+      "claim": "the Kalinga war is dated to 261 BC",
+      "url": "https://en.wikipedia.org/wiki/Kalinga_War",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 19,
+      "claim": "Ashoka called himself Devanampiya Piyadasi",
+      "url": "https://en.wikipedia.org/wiki/Ashoka",
+      "note": "the names section says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 32,
+      "claim": "the Maski edict carries the name Ashoka",
+      "url": "https://en.wikipedia.org/wiki/Ashoka",
+      "note": "the names section says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 36,
+      "claim": "the Barabar caves carry Ashoka's dedicatory inscriptions",
+      "url": "https://en.wikipedia.org/wiki/Barabar_Caves",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 36,
+      "claim": "the Barabar caves were used by Ajivika ascetics",
+      "url": "https://en.wikipedia.org/wiki/Barabar_Caves",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 39,
+      "claim": "Taxila, Ujjain, Tosali and Suvarnagiri were provincial centres",
+      "url": "https://en.wikipedia.org/wiki/Maurya_Empire",
+      "note": "the article says so",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 12,
+    "confirmed_by_source": 12,
+    "corrected": 0,
+    "unverified": 0
+  },
+  "corrections": [],
+  "notes": [
+    "No answer was wrong. The founder, the Nanda overthrow, the Arthashastra, Pataliputra, Seleucus, Megasthenes, the Kalinga date, the Piyadasi title, the Maski edict, the Barabar dedication and the four provincial centres all held.",
+    "Two slots answer Major Rock Edict XIII, one for the Kalinga war and one for Dhamma-vijaya. The two facts are distinct even though the edict is the same.",
+    "Left unchecked: the script, language, pillar, Dhamma-mahamatta and revenue questions, because those statements sit in sections that were not read in full."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Ashoka",
+    "https://en.wikipedia.org/wiki/Barabar_Caves",
+    "https://en.wikipedia.org/wiki/Chandragupta_Maurya",
+    "https://en.wikipedia.org/wiki/Kalinga_War",
+    "https://en.wikipedia.org/wiki/Maurya_Empire"
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "batch": 120,
+  "file": "data/content/gk/industrial-policies-1991-reforms.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the Licence Raj, economic liberalisation and PSU articles.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "the first Industrial Policy Resolution came in 1948",
+      "url": "https://en.wikipedia.org/wiki/Licence_Raj",
+      "note": "the article dates the policy series",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "the 1956 resolution followed the Mahalanobis model",
+      "url": "https://en.wikipedia.org/wiki/Licence_Raj",
+      "note": "the article describes the second plan basis",
+      "result": "confirmed"
+    },
+    {
+      "q": 4,
+      "claim": "the Statement on Industrial Policy was issued on 24 July 1991",
+      "url": "https://en.wikipedia.org/wiki/Licence_Raj",
+      "note": "the article gives the date",
+      "result": "confirmed"
+    },
+    {
+      "q": 5,
+      "claim": "P. V. Narasimha Rao was Prime Minister in 1991",
+      "url": "https://en.wikipedia.org/wiki/Licence_Raj",
+      "note": "the article names his government",
+      "result": "confirmed"
+    },
+    {
+      "q": 6,
+      "claim": "Manmohan Singh was Finance Minister in 1991",
+      "url": "https://en.wikipedia.org/wiki/Licence_Raj",
+      "note": "the article names him",
+      "result": "confirmed"
+    },
+    {
+      "q": 7,
+      "claim": "LPG stands for liberalisation, privatisation and globalisation",
+      "url": "https://en.wikipedia.org/wiki/Economic_liberalisation_in_India",
+      "note": "the reform strands are described",
+      "result": "confirmed"
+    },
+    {
+      "q": 9,
+      "claim": "licensing was abolished for all but 18 industries",
+      "url": "https://en.wikipedia.org/wiki/Licence_Raj",
+      "note": "the article gives the number",
+      "result": "confirmed"
+    },
+    {
+      "q": 15,
+      "claim": "the MRTP Act was passed in 1969",
+      "url": "https://en.wikipedia.org/wiki/Licence_Raj",
+      "note": "the article links the 1969 act",
+      "result": "confirmed"
+    },
+    {
+      "q": 16,
+      "claim": "the Competition Act 2002 replaced the MRTP Act",
+      "url": "https://en.wikipedia.org/wiki/Licence_Raj",
+      "note": "the article says the asset limits were removed",
+      "result": "confirmed"
+    },
+    {
+      "q": 32,
+      "claim": "the 1991 policy allowed automatic approval of foreign investment",
+      "url": "https://en.wikipedia.org/wiki/Licence_Raj",
+      "note": "the article says so",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 10,
+    "confirmed_by_source": 10,
+    "corrected": 3,
+    "unverified": 0
+  },
+  "corrections": [
+    {
+      "q": 10,
+      "kind": "stem reworded",
+      "was": "Which Act was replaced by FEMA in 1999? = FERA 1973",
+      "now": "Which Act was replaced by FEMA? = FERA 1973",
+      "why": "The stem and the answer carried different years, which reads as a contradiction. The 1999 year is already asked in Q11.",
+      "url": "https://en.wikipedia.org/wiki/Licence_Raj"
+    },
+    {
+      "q": 23,
+      "kind": "option and answer synced",
+      "was": "Eight industries, reduced from 17 in the 1956 policy",
+      "now": "Eight industries under the 1991 policy, reduced from 17 in the 1956 policy",
+      "why": "The stem asks about 1991 and the answer carried only 1956, so the answer now names the year the stem asks about.",
+      "url": "https://en.wikipedia.org/wiki/Licence_Raj"
+    },
+    {
+      "q": 24,
+      "kind": "stem reworded",
+      "was": "Which industries are reserved for the public sector in India today? answered with arms, atomic energy and railways",
+      "now": "Which industries were on the list reserved for the public sector in the 1991 policy?",
+      "why": "The reserved list has been cut since 1991, so the old answer no longer describes the position today. The question now asks the 1991 list, which the answer fits.",
+      "url": "https://en.wikipedia.org/wiki/Licence_Raj"
+    }
+  ],
+  "notes": [
+    "No answer was wrong on a point a source contradicts. Three slots were changed for internal consistency: one year mismatch in the stem, one year missing from the answer and one question whose answer no longer held for the present day.",
+    "Q9 says licensing was abolished except for a few industries. The Licence Raj article gives the number as 18 at the time of the 1991 statement.",
+    "Left unchecked: Q11 and Q12 on FEMA and disinvestment, Q13 and Q14 on the Disinvestment Commission and DIPAM, Q17 on the CCI year, Q18 and Q19 on exit policy and VRS, Q20 and Q21 on the 1977 policy, Q27 and Q28 on the Navratna scheme, and Q29 to Q34 on licensing and public sector role, because the fetched articles do not carry those exact statements."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Economic_liberalisation_in_India",
+    "https://en.wikipedia.org/wiki/Licence_Raj"
+  ]
+}

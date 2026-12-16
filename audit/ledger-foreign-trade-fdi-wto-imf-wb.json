@@ -1,0 +1,46 @@
+{
+  "batch": 102,
+  "file": "data/content/gk/foreign-trade-fdi-wto-imf-wb.json",
+  "questions": 35,
+  "shape": "q{en,as}, a{en,as}, options:[{en,as}], integer correct, explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (35/35 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 2,
+    "fixed": 2,
+    "already_correct": 33,
+    "removed": 0,
+    "factual_wrong": 2,
+    "structural_fixes": 0,
+    "question_level_fixes": 3,
+    "explanation_rewrites": 35,
+    "total_corrections": 38,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Two wrong answers. Insurance FDI is 100% since December 2025, not 74%. The BRICS question had three correct options, so it now asks for a founding member with the 2024 joiners as distractors. Q14 was reworded because its answer was a sentence and because insurance reaching 100% broke its main distractor. All thirty-five explanations were rewritten in both languages."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Asian_Development_Bank",
+    "https://en.wikipedia.org/wiki/BRICS",
+    "https://en.wikipedia.org/wiki/Bretton_Woods_Conference",
+    "https://en.wikipedia.org/wiki/Economy_of_India",
+    "https://en.wikipedia.org/wiki/Foreign_direct_investment_in_India",
+    "https://en.wikipedia.org/wiki/General_Agreement_on_Tariffs_and_Trade",
+    "https://en.wikipedia.org/wiki/Insurance_in_India",
+    "https://en.wikipedia.org/wiki/International_Development_Association",
+    "https://en.wikipedia.org/wiki/International_Finance_Corporation",
+    "https://en.wikipedia.org/wiki/International_Monetary_Fund",
+    "https://en.wikipedia.org/wiki/Make_in_India",
+    "https://en.wikipedia.org/wiki/New_Development_Bank",
+    "https://en.wikipedia.org/wiki/South_Asian_Association_for_Regional_Cooperation",
+    "https://en.wikipedia.org/wiki/World_Trade_Organization"
+  ],
+  "verification": {
+    "file": "audit/verified-foreign-trade-fdi-wto-imf-wb.json",
+    "high_risk": 19,
+    "confirmed_by_source": 19,
+    "corrected": 3
+  }
+}

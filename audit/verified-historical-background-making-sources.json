@@ -1,0 +1,167 @@
+{
+  "batch": 113,
+  "file": "data/content/gk/historical-background-making-sources.json",
+  "questions": 25,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the Constituent Assembly, the Constitution, B. N. Rau and Ambedkar. The borrowed features were read from the source table in the Constitution article.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "the Constituent Assembly was formed under the Cabinet Mission Plan",
+      "url": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+      "note": "the lead says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 1,
+      "claim": "the first sitting was on 9 December 1946",
+      "url": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+      "note": "the session list gives the date",
+      "result": "confirmed"
+    },
+    {
+      "q": 3,
+      "claim": "Rajendra Prasad was president of the Assembly",
+      "url": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+      "note": "the infobox gives the president",
+      "result": "confirmed"
+    },
+    {
+      "q": 4,
+      "claim": "Ambedkar chaired the Constitution Drafting Committee from 29 August 1947",
+      "url": "https://en.wikipedia.org/wiki/B._R._Ambedkar",
+      "note": "the infobox gives the office and dates",
+      "result": "confirmed"
+    },
+    {
+      "q": 6,
+      "claim": "Nehru presented the Objective Resolution on 13 December 1946",
+      "url": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+      "note": "the session list gives the date",
+      "result": "confirmed"
+    },
+    {
+      "q": 8,
+      "claim": "the Constitution was adopted on 26 November 1949",
+      "url": "https://en.wikipedia.org/wiki/Constitution_of_India",
+      "note": "the article gives the date",
+      "result": "confirmed"
+    },
+    {
+      "q": 9,
+      "claim": "it came into force on 26 January 1950",
+      "url": "https://en.wikipedia.org/wiki/Constitution_of_India",
+      "note": "the article gives the date",
+      "result": "confirmed"
+    },
+    {
+      "q": 11,
+      "claim": "the draft was submitted on 4 November 1948",
+      "url": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+      "note": "the session list gives the date",
+      "result": "confirmed"
+    },
+    {
+      "q": 12,
+      "claim": "B. N. Rau was the Constitutional Advisor",
+      "url": "https://en.wikipedia.org/wiki/Constitution_of_India",
+      "note": "the article names him in Ambedkar quotation",
+      "result": "confirmed"
+    },
+    {
+      "q": 14,
+      "claim": "the Government of India Act 1935 is the basis of the Constitution",
+      "url": "https://en.wikipedia.org/wiki/Constitution_of_India",
+      "note": "the article says so in the drafting section",
+      "result": "confirmed"
+    },
+    {
+      "q": 15,
+      "claim": "Britain gave the parliamentary system and rule of law",
+      "url": "https://en.wikipedia.org/wiki/Constitution_of_India",
+      "note": "the borrowed features table lists them",
+      "result": "confirmed"
+    },
+    {
+      "q": 16,
+      "claim": "the United States gave fundamental rights and judicial review",
+      "url": "https://en.wikipedia.org/wiki/Constitution_of_India",
+      "note": "the table lists them",
+      "result": "confirmed"
+    },
+    {
+      "q": 17,
+      "claim": "Ireland gave the Directive Principles and the presidential election method",
+      "url": "https://en.wikipedia.org/wiki/Constitution_of_India",
+      "note": "the table lists them",
+      "result": "confirmed"
+    },
+    {
+      "q": 18,
+      "claim": "Canada gave the strong centre and residuary powers",
+      "url": "https://en.wikipedia.org/wiki/Constitution_of_India",
+      "note": "the table lists them",
+      "result": "confirmed"
+    },
+    {
+      "q": 19,
+      "claim": "Australia gave the Concurrent List and freedom of trade",
+      "url": "https://en.wikipedia.org/wiki/Constitution_of_India",
+      "note": "the table lists them",
+      "result": "confirmed"
+    },
+    {
+      "q": 20,
+      "claim": "Germany gave the suspension of fundamental rights in an emergency",
+      "url": "https://en.wikipedia.org/wiki/Constitution_of_India",
+      "note": "the Weimar row of the table",
+      "result": "confirmed"
+    },
+    {
+      "q": 21,
+      "claim": "the Soviet Union gave the Fundamental Duties",
+      "url": "https://en.wikipedia.org/wiki/Constitution_of_India",
+      "note": "the Soviet row of the table",
+      "result": "confirmed"
+    },
+    {
+      "q": 22,
+      "claim": "France gave liberty, equality and fraternity",
+      "url": "https://en.wikipedia.org/wiki/Constitution_of_India",
+      "note": "the France row of the table",
+      "result": "confirmed"
+    },
+    {
+      "q": 23,
+      "claim": "South Africa gave the amendment procedure",
+      "url": "https://en.wikipedia.org/wiki/Constitution_of_India",
+      "note": "the South Africa row of the table",
+      "result": "confirmed"
+    },
+    {
+      "q": 24,
+      "claim": "the Preamble describes India as a sovereign socialist secular democratic republic",
+      "url": "https://en.wikipedia.org/wiki/Constitution_of_India",
+      "note": "the article quotes the Preamble",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 20,
+    "confirmed_by_source": 20,
+    "corrected": 0,
+    "unverified": 0
+  },
+  "corrections": [],
+  "notes": [
+    "No answer was wrong in this file.",
+    "Q7 says 2 years, 11 months and 18 days, the figure used in Indian exam books. The Constituent Assembly article caption counts 2 years, 11 months and 17 days, so the answer follows the standard textbook figure rather than the caption.",
+    "Left unchecked: Q2 on the M. N. Roy proposal of 1934, which the fetched Roy article does not date, and Q5 on the seven members of the Drafting Committee, which no fetched article lists in full.",
+    "Twenty-five Assamese answers were out of step with their own option text and were synced, and one English answer was synced the same way."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/B._R._Ambedkar",
+    "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+    "https://en.wikipedia.org/wiki/Constitution_of_India"
+  ]
+}

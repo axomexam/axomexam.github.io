@@ -244,8 +244,8 @@ missed batch somewhere:
 Measured 2026-12-15:
 
 ```
-audited files            100      4427 questions
-pending files           1272    115428 questions
+audited files            140      6215 questions
+pending files           1232    113640 questions
 total question files    1372    119855 questions
 ```
 
@@ -584,7 +584,47 @@ Ledger entry shape:
 | 98 | `gk/fairs-festivals-intangible-heritage-india.json` | 30 | 0 | 0 | 0 | 30 | PASS | OK 30/30 | `report-batch-98.md` |
 | 99 | `gk/fall-of-kamarupa.json` | 15 | 2 | 4 | 2 | 12 | PASS | OK 12/12 | `report-batch-99.md` |
 | 100 | `gk/freedom-struggle.json` | 30 | 0 | 0 | 0 | 1 | PASS | OK 1/1 | `report-batch-100.md` |
-| | **Total** | **4427** | **235** | **1461** | **2854** | **0** | **100/100** | **OK 3916/3926** | |
+| 101 | `gk/finance-commission-state-fc.json` | 25 | 2 | 0 | 2 | 25 | PASS | OK 25/25 | `report-batch-101.md` |
+| 102 | `gk/foreign-trade-fdi-wto-imf-wb.json` | 35 | 2 | 0 | 3 | 35 | PASS | OK 35/35 | `report-batch-102.md` |
+| 103 | `gk/forest-types-area-assam.json` | 26 | 4 | 0 | 4 | 26 | PASS | OK 26/26 | `report-batch-103.md` |
+| 104 | `gk/fundamental-rights.json` | 25 | 0 | 19 | 19 | 25 | PASS | OK 25/25 | `report-batch-104.md` |
+| 105 | `gk/gandhian-era-movements.json` | 71 | 3 | 0 | 7 | 41 | PASS | OK 71/71 | `report-batch-105.md` |
+| 106 | `gk/grasslands-agricultural-belts-world.json` | 30 | 2 | 0 | 2 | 30 | PASS | OK 30/30 | `report-batch-106.md` |
+| 107 | `gk/green-revolution-msp-pds-subsidies.json` | 35 | 0 | 0 | 0 | 15 | PASS | OK 35/35 | `report-batch-107.md` |
+| 108 | `gk/grouping-scheme-bordoloi.json` | 50 | 1 | 23 | 27 | 50 | PASS | OK 50/50 | `report-batch-108.md` |
+| 109 | `gk/gupta-empire.json` | 50 | 0 | 0 | 0 | 33 | PASS | OK 50/50 | `report-batch-109.md` |
+| 110 | `gk/handlooms-silk-textiles-assam.json` | 35 | 4 | 0 | 5 | 35 | PASS | OK 35/35 | `report-batch-110.md` |
+| 111 | `gk/handlooms-textiles-crafts-india.json` | 30 | 0 | 0 | 0 | 30 | PASS | OK 30/30 | `report-batch-111.md` |
+| 112 | `gk/hills-karbi-dima-hasao.json` | 26 | 2 | 0 | 4 | 26 | PASS | OK 26/26 | `report-batch-112.md` |
+| 113 | `gk/historical-background-making-sources.json` | 25 | 0 | 26 | 0 | 25 | PASS | OK 25/25 | `report-batch-113.md` |
+| 114 | `gk/historical-temple-architecture-assam.json` | 35 | 5 | 0 | 7 | 35 | PASS | OK 35/35 | `report-batch-114.md` |
+| 115 | `gk/india-agriculture-cropping-patterns.json` | 35 | 1 | 2 | 3 | 21 | PASS | OK 35/35 | `report-batch-115.md` |
+| 116 | `gk/india-allied-sectors-dairy-fisheries.json` | 35 | 2 | 0 | 2 | 35 | PASS | OK 35/35 | `report-batch-116.md` |
+| 117 | `gk/indigenous-tribal-traditions-customs-assam.json` | 35 | 4 | 0 | 5 | 35 | PASS | OK 35/35 | `report-batch-117.md` |
+| 118 | `gk/indus-valley-civilization.json` | 53 | 0 | 0 | 0 | 43 | PASS | OK 53/53 | `report-batch-118.md` |
+| 119 | `gk/industrial-belts-borders-frontiers-india.json` | 70 | 2 | 0 | 3 | 70 | PASS | OK 70/70 | `report-batch-119.md` |
+| 120 | `gk/industrial-policies-1991-reforms.json` | 35 | 1 | 1 | 3 | 17 | PASS | OK 35/35 | `report-batch-120.md` |
+| 121 | `gk/industries-refineries-tea-gardens.json` | 26 | 0 | 0 | 0 | 23 | PASS | OK 26/26 | `report-batch-121.md` |
+| 122 | `gk/inflation-price-indices-cpi-wpi.json` | 35 | 1 | 1 | 2 | 13 | PASS | OK 35/35 | `report-batch-122.md` |
+| 123 | `gk/international-border-lines-world.json` | 30 | 3 | 0 | 3 | 30 | PASS | OK 30/30 | `report-batch-123.md` |
+| 124 | `gk/jainism-buddhism.json` | 55 | 0 | 0 | 0 | 55 | PASS | OK 55/55 | `report-batch-124.md` |
+| 125 | `gk/jonaki-era-romantic-movement.json` | 38 | 6 | 1 | 7 | 26 | PASS | OK 38/38 | `report-batch-125.md` |
+| 126 | `gk/judiciary-supreme-court-high-courts-subordinate.json` | 25 | 2 | 0 | 2 | 21 | PASS | OK 25/25 | `report-batch-126.md` |
+| 127 | `gk/later-mughals-regional-states.json` | 51 | 8 | 0 | 8 | 40 | PASS | OK 51/51 | `report-batch-127.md` |
+| 128 | `gk/latitudes-longitudes-equator-idl.json` | 25 | 0 | 0 | 0 | 15 | PASS | OK 25/25 | `report-batch-128.md` |
+| 129 | `gk/legal-officers-attorney-general-advocate-general.json` | 25 | 0 | 0 | 0 | 17 | PASS | OK 25/25 | `report-batch-129.md` |
+| 130 | `gk/legislature-parliament-state-legislature.json` | 25 | 1 | 0 | 1 | 21 | PASS | OK 25/25 | `report-batch-130.md` |
+| 131 | `gk/line-system-immigration.json` | 50 | 4 | 38 | 4 | 50 | PASS | OK 50/50 | `report-batch-131.md` |
+| 132 | `gk/literary-awards-jnanpith-sahitya-akademi.json` | 20 | 1 | 0 | 1 | 20 | PASS | OK 20/20 | `report-batch-132.md` |
+| 133 | `gk/mahajanapadas-magadha.json` | 50 | 0 | 0 | 0 | 41 | PASS | OK 50/50 | `report-batch-133.md` |
+| 134 | `gk/major-ahom-rulers.json` | 70 | 2 | 11 | 7 | 70 | PASS | OK 70/70 | `report-batch-134.md` |
+| 135 | `gk/major-festivals-fairs-assam.json` | 35 | 0 | 0 | 0 | 32 | PASS | OK 35/35 | `report-batch-135.md` |
+| 136 | `gk/major-religions-philosophies-india.json` | 30 | 0 | 1 | 1 | 29 | PASS | OK 30/30 | `report-batch-136.md` |
+| 137 | `gk/manuscript-paintings-mask-making-assam.json` | 35 | 3 | 0 | 5 | 26 | PASS | OK 35/35 | `report-batch-137.md` |
+| 138 | `gk/maratha-empire-peshwas.json` | 51 | 4 | 0 | 7 | 41 | PASS | OK 51/51 | `report-batch-138.md` |
+| 139 | `gk/mauryan-empire.json` | 51 | 0 | 0 | 0 | 37 | PASS | OK 51/51 | `report-batch-139.md` |
+| 140 | `gk/medieval-assam.json` | 300 | 1 | 92 | 1 | 245 | PASS | OK 300/300 | `report-batch-140.md` |
+| | **Total** | **6215** | **306** | **1676** | **2999** | **0** | **140/140** | **OK 5704/5714** | |
 
 **Running total: 106 factual errors + 57 structural = 163 counted. 1,302 explanations improved, all in both languages.**
 The first 100 target is met. Batches 1-22 are pushed, and batches 23-30 went in with PR #88.
@@ -704,8 +744,8 @@ tracts`/`hills`, `Taxes`/`tax`, `The military`/`army`, `13`/`thirteen`,
 
 | | Files | Questions |
 |---|---|---|
-| Audited (has a ledger) | **100** | **4,427** |
-| Pending (no ledger) | **1272** | **115,428** |
+| Audited (has a ledger) | **140** | **6,215** |
+| Pending (no ledger) | **1232** | **113,640** |
 | Total | **1372** | **119,855** |
 
 `python3 audit/coverage.py --check` must print `PASS` before a batch is opened

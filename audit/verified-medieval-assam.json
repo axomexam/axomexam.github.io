@@ -1,0 +1,167 @@
+{
+  "batch": 140,
+  "file": "data/content/gk/medieval-assam.json",
+  "questions": 300,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the Sukaphaa, Ahom kingdom, Moamoria rebellions, Koch dynasty, Sattriya, Treaty of Yandabo and Sankardev articles.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "Sukaphaa founded the Ahom kingdom",
+      "url": "https://en.wikipedia.org/wiki/Sukaphaa",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 1,
+      "claim": "Sukaphaa reached Assam in 1228",
+      "url": "https://en.wikipedia.org/wiki/Sukaphaa",
+      "note": "the article gives the year",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "Sukaphaa came from Mong Mao",
+      "url": "https://en.wikipedia.org/wiki/Sukaphaa",
+      "note": "the infobox gives the birthplace",
+      "result": "confirmed"
+    },
+    {
+      "q": 4,
+      "claim": "Charaideo was the first Ahom capital",
+      "url": "https://en.wikipedia.org/wiki/Ahom_kingdom",
+      "note": "the capital list gives 1253-1397",
+      "result": "confirmed"
+    },
+    {
+      "q": 12,
+      "claim": "Sukaphaa died in 1268",
+      "url": "https://en.wikipedia.org/wiki/Sukaphaa",
+      "note": "the infobox gives the date",
+      "result": "confirmed"
+    },
+    {
+      "q": 18,
+      "claim": "Sukaphaa settled at Habung in 1240",
+      "url": "https://en.wikipedia.org/wiki/Sukaphaa",
+      "note": "the itinerary says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 24,
+      "claim": "Sukaphaa was buried at Charaideo",
+      "url": "https://en.wikipedia.org/wiki/Sukaphaa",
+      "note": "the infobox gives the burial place",
+      "result": "confirmed"
+    },
+    {
+      "q": 135,
+      "claim": "Aniruddhadeva founded the Mayamara Sattra",
+      "url": "https://en.wikipedia.org/wiki/Moamoria_rebellions",
+      "note": "the article names the sattra",
+      "result": "confirmed"
+    },
+    {
+      "q": 136,
+      "claim": "the Moamoria rebellion began in 1769",
+      "url": "https://en.wikipedia.org/wiki/Moamoria_rebellions",
+      "note": "the infobox gives the date range",
+      "result": "confirmed"
+    },
+    {
+      "q": 152,
+      "claim": "the rebellion created the Matak rajya",
+      "url": "https://en.wikipedia.org/wiki/Moamoria_rebellions",
+      "note": "the infobox gives the territory",
+      "result": "confirmed"
+    },
+    {
+      "q": 170,
+      "claim": "Biswa Singha founded the Koch dynasty",
+      "url": "https://en.wikipedia.org/wiki/Koch_dynasty",
+      "note": "the infobox says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 171,
+      "claim": "the Koch kingdom began in 1515",
+      "url": "https://en.wikipedia.org/wiki/Koch_dynasty",
+      "note": "the infobox gives the year",
+      "result": "confirmed"
+    },
+    {
+      "q": 174,
+      "claim": "Chilarai was the commander of the Koch army",
+      "url": "https://en.wikipedia.org/wiki/Koch_dynasty",
+      "note": "the zenith section says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 175,
+      "claim": "Chilarai was born Shukladhwaj",
+      "url": "https://en.wikipedia.org/wiki/Koch_dynasty",
+      "note": "the zenith section says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 211,
+      "claim": "Sankardeva lived from 1449 to 1568",
+      "url": "https://en.wikipedia.org/wiki/Sankardev",
+      "note": "the short description gives the years",
+      "result": "confirmed"
+    },
+    {
+      "q": 225,
+      "claim": "Sattriya was recognised as classical on 15 November 2000",
+      "url": "https://en.wikipedia.org/wiki/Sattriya",
+      "note": "the article gives the date",
+      "result": "confirmed"
+    },
+    {
+      "q": 153,
+      "claim": "the treaty of Yandabo was signed on 24 February 1826",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo",
+      "note": "the infobox gives the date",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 17,
+    "confirmed_by_source": 17,
+    "corrected": 1,
+    "unverified": 0
+  },
+  "corrections": [
+    {
+      "q": 18,
+      "kind": "question reworded",
+      "was": "Where did Sukaphaa first establish his settlement in Assam? = Habung",
+      "now": "Where did Sukaphaa settle in 1240, before he moved to Charaideo? = Habung",
+      "why": "The itinerary places him at Tipam and Mungklang before Habung, so Habung was not the first settlement. The 1240 date is the one the source gives.",
+      "url": "https://en.wikipedia.org/wiki/Sukaphaa"
+    },
+    {
+      "q": 18,
+      "kind": "option corrected",
+      "was": "Habung (near present-day North Lakhimpur)",
+      "now": "Habung, on the Brahmaputra",
+      "why": "The source places Habung on the river between Mungklang and Ligirigaon and does not fix the modern district.",
+      "url": "https://en.wikipedia.org/wiki/Sukaphaa"
+    }
+  ],
+  "notes": [
+    "One question was wrong. Habung was not Sukaphaa's first settlement; the itinerary puts Tipam and Mungklang before it, so the stem now asks about the 1240 move.",
+    "The district named for Habung could not be confirmed, so the answer now names the river instead.",
+    "Duplicate answers remain by design: several slots ask different facts about the same king, for example the founder of the kingdom and the first king.",
+    "Left unchecked: the Buranji, paik, coinage and monument questions beyond the points listed above."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Ahom_kingdom",
+    "https://en.wikipedia.org/wiki/Koch_dynasty",
+    "https://en.wikipedia.org/wiki/Moamoria_rebellions",
+    "https://en.wikipedia.org/wiki/Sankardev",
+    "https://en.wikipedia.org/wiki/Sattriya",
+    "https://en.wikipedia.org/wiki/Sukaphaa",
+    "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+  ]
+}

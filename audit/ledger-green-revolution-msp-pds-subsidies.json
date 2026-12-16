@@ -1,0 +1,40 @@
+{
+  "batch": 107,
+  "file": "data/content/gk/green-revolution-msp-pds-subsidies.json",
+  "questions": 35,
+  "shape": "q{en,as}, a{en,as}, options:[{en,as}], integer correct, explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (35/35 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 0,
+    "fixed": 0,
+    "already_correct": 35,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "question_level_fixes": 0,
+    "explanation_rewrites": 15,
+    "total_corrections": 15,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "No wrong answer. Dates, agencies and issue prices all held: 1960s start, Borlaug 1970, FCI 1965, CACP for MSP, NFSA wheat at 2 rupees and rice at 3 rupees, Antyodaya 35 kg, PM-KISAN from February 2019. Fifteen explanations were rewritten in both languages."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Antyodaya_Anna_Yojana",
+    "https://en.wikipedia.org/wiki/Buffer_stock_scheme",
+    "https://en.wikipedia.org/wiki/Food_Corporation_of_India",
+    "https://en.wikipedia.org/wiki/Green_Revolution_in_India",
+    "https://en.wikipedia.org/wiki/Minimum_support_price_(India)",
+    "https://en.wikipedia.org/wiki/Norman_Borlaug",
+    "https://en.wikipedia.org/wiki/Pradhan_Mantri_Kisan_Samman_Nidhi",
+    "https://en.wikipedia.org/wiki/Public_Distribution_System_(India)"
+  ],
+  "verification": {
+    "file": "audit/verified-green-revolution-msp-pds-subsidies.json",
+    "high_risk": 12,
+    "confirmed_by_source": 12,
+    "corrected": 0
+  }
+}

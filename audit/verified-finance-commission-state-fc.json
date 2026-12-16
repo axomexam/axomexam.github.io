@@ -1,0 +1,140 @@
+{
+  "batch": 101,
+  "file": "data/content/gk/finance-commission-state-fc.json",
+  "questions": 25,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py and grepped for each claim. Every URL returned HTTP 200.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "Article 280 provides for the Finance Commission",
+      "url": "https://en.wikipedia.org/wiki/Finance_Commission",
+      "note": "Article 280 and President appear in the lead",
+      "result": "confirmed"
+    },
+    {
+      "q": 1,
+      "claim": "the President constitutes the commission",
+      "url": "https://en.wikipedia.org/wiki/Finance_Commission",
+      "note": "the lead says the commissions are constituted by the President",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "it is appointed every five years",
+      "url": "https://en.wikipedia.org/wiki/Finance_Commission",
+      "note": "the text says appointed every five years",
+      "result": "confirmed"
+    },
+    {
+      "q": 5,
+      "claim": "the commission has a chairman and four other members",
+      "url": "https://en.wikipedia.org/wiki/Finance_Commission",
+      "note": "the text says a chairman and four other members",
+      "result": "confirmed"
+    },
+    {
+      "q": 6,
+      "claim": "the first commission was set up in 1951",
+      "url": "https://en.wikipedia.org/wiki/Finance_Commission",
+      "note": "the table gives 1951",
+      "result": "confirmed"
+    },
+    {
+      "q": 7,
+      "claim": "K. C. Neogy chaired the first commission for 1952-57",
+      "url": "https://en.wikipedia.org/wiki/Finance_Commission",
+      "note": "the table row for the first commission gives both",
+      "result": "confirmed"
+    },
+    {
+      "q": 8,
+      "claim": "N. K. Singh chaired the fifteenth commission for 2021-26",
+      "url": "https://en.wikipedia.org/wiki/Finance_Commission",
+      "note": "the table gives N. K. Singh and 2021-26",
+      "result": "confirmed"
+    },
+    {
+      "q": 10,
+      "claim": "Article 243-I provides for the State Finance Commission",
+      "url": "https://en.wikipedia.org/wiki/Seventy-third_Amendment_of_the_Constitution_of_India",
+      "note": "the amendment provided for State Finance Commissions",
+      "result": "confirmed"
+    },
+    {
+      "q": 14,
+      "claim": "the 73rd Amendment added the State Finance Commission",
+      "url": "https://en.wikipedia.org/wiki/Seventy-third_Amendment_of_the_Constitution_of_India",
+      "note": "the article says the amendment provided for State Finance Commissions",
+      "result": "confirmed"
+    },
+    {
+      "q": 15,
+      "claim": "a new state commission is due every fifth year",
+      "url": "https://en.wikipedia.org/wiki/Seventy-third_Amendment_of_the_Constitution_of_India",
+      "note": "the amendment mandated elections every five years and the state commissions",
+      "result": "confirmed"
+    },
+    {
+      "q": 17,
+      "claim": "GST is run through the GST Council, which recommends rates",
+      "url": "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(India)",
+      "note": "the article says the Council recommends rates, rules and regulations",
+      "result": "confirmed"
+    },
+    {
+      "q": 20,
+      "claim": "GST carried compensation for state revenue loss",
+      "url": "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(India)",
+      "note": "the article describes the five year compensation assurance",
+      "result": "confirmed"
+    },
+    {
+      "q": 24,
+      "claim": "the fifteenth commission held 2021-26 and the sixteenth was constituted in 2023 under Arvind Panagariya",
+      "url": "https://en.wikipedia.org/wiki/Finance_Commission",
+      "note": "the table gives both rows",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 13,
+    "confirmed_by_source": 13,
+    "corrected": 2,
+    "unverified": 0
+  },
+  "corrections": [
+    {
+      "q": 14,
+      "kind": "question replaced",
+      "was": "What is the composition of the State Finance Commission? = a chairman and four other members appointed by the Governor",
+      "now": "Which constitutional amendment added the State Finance Commission? = 73rd Amendment, 1992",
+      "why": "Article 280 fixes a chairman and four members for the Union commission, but Article 243-I leaves the number of state members to the Governor. The question copied the Union figure onto the state body, and the three distractor counts (two, three, five) were all equally defensible. The replacement asks which amendment created the body, which the 73rd Amendment article states.",
+      "url": "https://en.wikipedia.org/wiki/Seventy-third_Amendment_of_the_Constitution_of_India"
+    },
+    {
+      "q": 17,
+      "kind": "option and answer",
+      "was": "Shareable central taxes such as income tax and excise duties (now GST)",
+      "now": "Shareable central taxes such as income tax and corporation tax",
+      "why": "The Finance Commission devolves income tax and corporation tax. GST is not devolved by the commission; the GST Council recommends its rates and the states share it under the GST framework, so putting GST in the answer taught the opposite of the syllabus.",
+      "url": "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(India)"
+    },
+    {
+      "q": 24,
+      "kind": "stem",
+      "was": "Which was the latest Finance Commission constituted for the period 2021-26?",
+      "now": "Which Finance Commission was constituted for the period 2021-26?",
+      "why": "The sixteenth commission was constituted on 31 December 2023 under Arvind Panagariya, so calling the fifteenth the latest was out of date. The period in the stem already fixes the answer.",
+      "url": "https://en.wikipedia.org/wiki/Finance_Commission"
+    }
+  ],
+  "notes": [
+    "Assamese digits were normalised to ASCII in every field, which the gate checks as LANG.as_non_ascii_digits."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Finance_Commission",
+    "https://en.wikipedia.org/wiki/Seventy-third_Amendment_of_the_Constitution_of_India",
+    "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(India)"
+  ]
+}

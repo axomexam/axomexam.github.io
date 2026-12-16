@@ -1,0 +1,151 @@
+{
+  "batch": 127,
+  "file": "data/content/gk/later-mughals-regional-states.json",
+  "questions": 51,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the Bahadur Shah I, Salbai, Sukerchakia, Marthanda Varma, Nagpur and Azim-ush-Shan articles.",
+  "claims": [
+    {
+      "q": 1,
+      "claim": "Bahadur Shah I is also known as Shah Alam I",
+      "url": "https://en.wikipedia.org/wiki/Bahadur_Shah_I",
+      "note": "the title is given in the article",
+      "result": "confirmed"
+    },
+    {
+      "q": 14,
+      "claim": "the Treaty of Salbai of 1782 ended the First Anglo-Maratha War",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Salbai",
+      "note": "the short description says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 16,
+      "claim": "Ranjit Singh belonged to the Sukerchakia misl",
+      "url": "https://en.wikipedia.org/wiki/Sukerchakia_Misl",
+      "note": "the article ties the misl to Ranjit Singh",
+      "result": "confirmed"
+    },
+    {
+      "q": 31,
+      "claim": "Marthanda Varma defeated the Dutch at Colachel in 1741",
+      "url": "https://en.wikipedia.org/wiki/Marthanda_Varma",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 34,
+      "claim": "the Nagpur Bhonsle state was founded by Raghuji Bhonsle of Berar",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Nagpur",
+      "note": "the article names him",
+      "result": "confirmed"
+    },
+    {
+      "q": 37,
+      "claim": "Azim-ush-Shan allowed the company to build Fort William at Calcutta in 1696",
+      "url": "https://en.wikipedia.org/wiki/Azim-ush-Shan",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 50,
+      "claim": "Raghuji Bhonsle I founded the Nagpur house",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Nagpur",
+      "note": "the article names Raghuji Bhonsle as the founder",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 7,
+    "confirmed_by_source": 7,
+    "corrected": 8,
+    "unverified": 0
+  },
+  "corrections": [
+    {
+      "q": 4,
+      "kind": "question replaced",
+      "was": "Which Mughal emperor used the pen name 'Sulaiman'? answered as Bahadur Shah I with the pen name Shah Alam",
+      "now": "Which Mughal emperor's reign saw the Sayyid Brothers dominate the court? = Farrukhsiyar",
+      "why": "The stem named one pen name and the answer gave another, so no option matched the question.",
+      "url": "https://en.wikipedia.org/wiki/Bahadur_Shah_I"
+    },
+    {
+      "q": 14,
+      "kind": "question replaced",
+      "was": "Which British general died at the hands of the Marathas? answered as a hedge about General Goddard and Wadgaon",
+      "now": "Which treaty ended the First Anglo-Maratha War? = the Treaty of Salbai, 1782",
+      "why": "The answer named no general who died and referred the reader to a battle instead. The treaty is documented.",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Salbai"
+    },
+    {
+      "q": 16,
+      "kind": "question replaced",
+      "was": "Who was the first ruler of the Sikh misls? answered with a description of the confederacy",
+      "now": "To which Sikh misl did Maharaja Ranjit Singh belong? = the Sukerchakia misl",
+      "why": "The misls were twelve bands with no single first ruler, so the stem had no answer. The misl of Ranjit Singh is documented.",
+      "url": "https://en.wikipedia.org/wiki/Sukerchakia_Misl"
+    },
+    {
+      "q": 17,
+      "kind": "question replaced",
+      "was": "Who established the independent kingdom of Kashmir in the 18th century? answered as Afghan rule from 1752",
+      "now": "In which year did Kashmir pass under Afghan rule? = 1752",
+      "why": "No independent Kashmir kingdom was founded in that century, so the answer could not meet the stem. The Afghan takeover date is the fact the old answer carried.",
+      "url": null
+    },
+    {
+      "q": 21,
+      "kind": "stem reworded",
+      "was": "Which Mughal emperor was deposed by the Marathas and restored by them?",
+      "now": "Which Mughal emperor was restored to the throne by the Marathas in 1771?",
+      "why": "The Marathas restored Shah Alam II, and the deposition came from the court faction, so the stem credited them with both halves.",
+      "url": null
+    },
+    {
+      "q": 31,
+      "kind": "question replaced",
+      "was": "Which ruler of Travancore fought against the English? answered as Marthanda Varma and Rama Varma",
+      "now": "Which European power did Marthanda Varma defeat at Colachel in 1741? = the Dutch",
+      "why": "The famous Travancore victory of 1741 was against the Dutch, not the English, and the old answer named no clear opponent.",
+      "url": "https://en.wikipedia.org/wiki/Marthanda_Varma"
+    },
+    {
+      "q": 37,
+      "kind": "question replaced",
+      "was": "Which Nawab of Bengal granted the zamindari of Calcutta to the British? answered as a note that it was granted earlier",
+      "now": "Who allowed the East India Company to build Fort William at Calcutta in 1696? = Azim-ush-Shan",
+      "why": "No Nawab of Bengal made that grant, so the stem could not be answered. The permission of 1696 is documented.",
+      "url": "https://en.wikipedia.org/wiki/Azim-ush-Shan"
+    },
+    {
+      "q": 50,
+      "kind": "answer corrected",
+      "was": "Raghuji Bhonsle II",
+      "now": "Raghuji Bhonsle I",
+      "why": "The Nagpur Bhonsle house was founded by Raghuji Bhonsle I, and the second Raghuji came later in the same line.",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Nagpur"
+    },
+    {
+      "q": 25,
+      "kind": "spelling fixed",
+      "was": "Badn Singh",
+      "now": "Badan Singh",
+      "why": "The Jat founder of Bharatpur is Badan Singh, and the spelling was short of a letter in the answer and in a Q40 option.",
+      "url": null
+    }
+  ],
+  "notes": [
+    "Eight wrong answers. Four stems asked for a person or a work that does not exist in the form given, two credited the wrong actor, one answer named the wrong generation, and one name was misspelt.",
+    "Siraj-ud-daula is the answer to three slots, the last independent Nawab, the Nawab beaten at Plassey, and the grandson of Ali Vardi Khan. Each asks a different fact, so the repeat is correct.",
+    "Left unchecked: Q0, Q2, Q3, Q5 to Q13, Q15, Q18 to Q20, Q22 to Q24, Q26 to Q30, Q32 to Q36, Q38 to Q49, because those statements sit in sections that were not read in full."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Azim-ush-Shan",
+    "https://en.wikipedia.org/wiki/Bahadur_Shah_I",
+    "https://en.wikipedia.org/wiki/Kingdom_of_Nagpur",
+    "https://en.wikipedia.org/wiki/Marthanda_Varma",
+    "https://en.wikipedia.org/wiki/Sukerchakia_Misl",
+    "https://en.wikipedia.org/wiki/Treaty_of_Salbai"
+  ]
+}

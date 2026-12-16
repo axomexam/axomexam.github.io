@@ -1,0 +1,37 @@
+{
+  "batch": 132,
+  "file": "data/content/gk/literary-awards-jnanpith-sahitya-akademi.json",
+  "questions": 20,
+  "shape": "q{en,as}, a{en,as}, options:[{en,as}], integer correct, explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (20/20 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 20,
+    "wrong_found": 1,
+    "fixed": 1,
+    "already_correct": 5,
+    "removed": 16,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "question_level_fixes": 1,
+    "explanation_rewrites": 20,
+    "total_corrections": 37,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Thirty-six slots were scanned and sixteen removed, leaving twenty. Twenty-eight of the original slots ended in an answer that the work does not exist, so they could not be repaired. Fourteen documented award facts replaced them, one answer was corrected, and every explanation was rewritten in both languages.",
+    "slots_scanned": 36
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya",
+    "https://en.wikipedia.org/wiki/Jnanpith_Award",
+    "https://en.wikipedia.org/wiki/Mamoni_Raisom_Goswami",
+    "https://en.wikipedia.org/wiki/Sahitya_Akademi"
+  ],
+  "verification": {
+    "file": "audit/verified-literary-awards-jnanpith-sahitya-akademi.json",
+    "high_risk": 18,
+    "confirmed_by_source": 18,
+    "corrected": 1
+  }
+}

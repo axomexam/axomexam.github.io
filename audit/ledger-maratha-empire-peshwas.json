@@ -1,0 +1,38 @@
+{
+  "batch": 138,
+  "file": "data/content/gk/maratha-empire-peshwas.json",
+  "questions": 51,
+  "shape": "q{en,as}, a{en,as}, options:[{en,as}], integer correct, explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (51/51 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 51,
+    "wrong_found": 4,
+    "fixed": 4,
+    "already_correct": 47,
+    "removed": 0,
+    "factual_wrong": 4,
+    "structural_fixes": 0,
+    "question_level_fixes": 7,
+    "explanation_rewrites": 41,
+    "total_corrections": 48,
+    "language_fixes": 5,
+    "rebalanced": 0,
+    "note": "Four wrong answers: Shaniwar Wada and the Pune seat belong to Baji Rao I, the naval chief was Mainak Bhandari and not Kanhoji Angre, and intelligence sat with the Waqia-Navis. Two stems named the wrong power and one answer did not match its question."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Afzal_Khan_(general)",
+    "https://en.wikipedia.org/wiki/Ashta_Pradhan",
+    "https://en.wikipedia.org/wiki/Bajirao_I",
+    "https://en.wikipedia.org/wiki/Kanhoji_Angre",
+    "https://en.wikipedia.org/wiki/Shaniwar_Wada",
+    "https://en.wikipedia.org/wiki/Shivaji"
+  ],
+  "verification": {
+    "file": "audit/verified-maratha-empire-peshwas.json",
+    "high_risk": 9,
+    "confirmed_by_source": 9,
+    "corrected": 5
+  }
+}

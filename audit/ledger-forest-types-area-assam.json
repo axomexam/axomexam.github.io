@@ -1,0 +1,39 @@
+{
+  "batch": 103,
+  "file": "data/content/gk/forest-types-area-assam.json",
+  "questions": 26,
+  "shape": "q{en,as}, a{en,as}, options:[{en,as}], integer correct, explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (26/26 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 26,
+    "wrong_found": 4,
+    "fixed": 4,
+    "already_correct": 22,
+    "removed": 0,
+    "factual_wrong": 4,
+    "structural_fixes": 0,
+    "question_level_fixes": 4,
+    "explanation_rewrites": 26,
+    "total_corrections": 30,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Four wrong answers. Khair is a tree, not a word for grassland, so that question now asks about beels. The largest forest division question had four hedged options and no single answer, so it now asks for the forest cover in square kilometres. Teak was dropped from the sal answer, and Nameri was replaced by Goalpara and Kamrup, since Nameri is semi-evergreen. All twenty-six explanations were rewritten in both languages."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dehing_Patkai_National_Park",
+    "https://en.wikipedia.org/wiki/Dipterocarpus_retusus",
+    "https://en.wikipedia.org/wiki/Forest_cover_by_state_in_India",
+    "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+    "https://en.wikipedia.org/wiki/Manas_National_Park",
+    "https://en.wikipedia.org/wiki/Nameri_National_Park",
+    "https://en.wikipedia.org/wiki/Shorea_robusta"
+  ],
+  "verification": {
+    "file": "audit/verified-forest-types-area-assam.json",
+    "high_risk": 10,
+    "confirmed_by_source": 10,
+    "corrected": 4
+  }
+}

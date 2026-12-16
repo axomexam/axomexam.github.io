@@ -1,0 +1,115 @@
+{
+  "batch": 107,
+  "file": "data/content/gk/green-revolution-msp-pds-subsidies.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py. Scheme dates and prices were read from the lead or infobox of each article.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "the Green Revolution in India began in the 1960s",
+      "url": "https://en.wikipedia.org/wiki/Green_Revolution_in_India",
+      "note": "the lead dates the period from the 1960s",
+      "result": "confirmed"
+    },
+    {
+      "q": 1,
+      "claim": "Borlaug bred the dwarf wheat that the revolution used",
+      "url": "https://en.wikipedia.org/wiki/Norman_Borlaug",
+      "note": "the biography covers the wheat programme",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "Swaminathan led the Indian programme",
+      "url": "https://en.wikipedia.org/wiki/Green_Revolution_in_India",
+      "note": "the lead says the period was mainly led by him in India",
+      "result": "confirmed"
+    },
+    {
+      "q": 3,
+      "claim": "high-yielding varieties were the main instrument",
+      "url": "https://en.wikipedia.org/wiki/Green_Revolution_in_India",
+      "note": "the lead names high-yielding varieties",
+      "result": "confirmed"
+    },
+    {
+      "q": 5,
+      "claim": "Punjab led the revolution and became the breadbasket",
+      "url": "https://en.wikipedia.org/wiki/Green_Revolution_in_India",
+      "note": "the image caption says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 10,
+      "claim": "the MSP is fixed on the recommendation of the CACP",
+      "url": "https://en.wikipedia.org/wiki/Minimum_support_price_(India)",
+      "note": "the lead sentence says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 15,
+      "claim": "the Food Corporation of India was founded in 1965",
+      "url": "https://en.wikipedia.org/wiki/Food_Corporation_of_India",
+      "note": "the infobox gives 14 January 1965",
+      "result": "confirmed"
+    },
+    {
+      "q": 23,
+      "claim": "PM-KISAN was announced on 1 February 2019 with 6000 rupees a year",
+      "url": "https://en.wikipedia.org/wiki/Pradhan_Mantri_Kisan_Samman_Nidhi",
+      "note": "the lead gives both",
+      "result": "confirmed"
+    },
+    {
+      "q": 30,
+      "claim": "Antyodaya households get 35 kg a month",
+      "url": "https://en.wikipedia.org/wiki/Antyodaya_Anna_Yojana",
+      "note": "the article gives 35 kilograms",
+      "result": "confirmed"
+    },
+    {
+      "q": 31,
+      "claim": "AAY rice is 3 rupees a kg and wheat 2 rupees a kg",
+      "url": "https://en.wikipedia.org/wiki/Antyodaya_Anna_Yojana",
+      "note": "the article gives both prices",
+      "result": "confirmed"
+    },
+    {
+      "q": 14,
+      "claim": "the buffer stock is grain held for emergencies",
+      "url": "https://en.wikipedia.org/wiki/Buffer_stock_scheme",
+      "note": "the article describes the stock",
+      "result": "confirmed"
+    },
+    {
+      "q": 12,
+      "claim": "the PDS is the food distribution system",
+      "url": "https://en.wikipedia.org/wiki/Public_Distribution_System_(India)",
+      "note": "the article describes it",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 12,
+    "confirmed_by_source": 12,
+    "corrected": 0,
+    "unverified": 0
+  },
+  "corrections": [],
+  "notes": [
+    "No answer was wrong in this file.",
+    "One source conflict to watch. The National Food Security Act article says priority households get 35 kg a month, but the Act gives 5 kg per person per month to priority households and 35 kg per family to Antyodaya households. Q17 keeps 5 kg, which matches the Act and the AAY article, so the Wikipedia sentence is the loose one.",
+    "Fifteen explanations were rewritten in both languages; the other twenty already passed the gate."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Antyodaya_Anna_Yojana",
+    "https://en.wikipedia.org/wiki/Buffer_stock_scheme",
+    "https://en.wikipedia.org/wiki/Food_Corporation_of_India",
+    "https://en.wikipedia.org/wiki/Green_Revolution_in_India",
+    "https://en.wikipedia.org/wiki/Minimum_support_price_(India)",
+    "https://en.wikipedia.org/wiki/Norman_Borlaug",
+    "https://en.wikipedia.org/wiki/Pradhan_Mantri_Kisan_Samman_Nidhi",
+    "https://en.wikipedia.org/wiki/Public_Distribution_System_(India)"
+  ]
+}

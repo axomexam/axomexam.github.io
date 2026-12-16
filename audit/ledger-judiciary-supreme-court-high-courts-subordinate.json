@@ -1,0 +1,35 @@
+{
+  "batch": 126,
+  "file": "data/content/gk/judiciary-supreme-court-high-courts-subordinate.json",
+  "questions": 25,
+  "shape": "q{en,as}, a{en,as}, options:[{en,as}], integer correct, explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (25/25 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 2,
+    "fixed": 2,
+    "already_correct": 23,
+    "removed": 0,
+    "factual_wrong": 2,
+    "structural_fixes": 0,
+    "question_level_fixes": 2,
+    "explanation_rewrites": 21,
+    "total_corrections": 23,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Two wrong answers. The sanctioned strength was stale after the 2026 increase to 38, and the advisory jurisdiction slot credited the High Courts with a power they do not hold. Twenty-one explanations were rewritten in both languages."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/High_courts_of_India",
+    "https://en.wikipedia.org/wiki/Supreme_Court_of_India",
+    "https://en.wikipedia.org/wiki/Writ"
+  ],
+  "verification": {
+    "file": "audit/verified-judiciary-supreme-court-high-courts-subordinate.json",
+    "high_risk": 7,
+    "confirmed_by_source": 7,
+    "corrected": 2
+  }
+}

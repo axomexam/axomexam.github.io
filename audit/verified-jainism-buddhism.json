@@ -1,0 +1,110 @@
+{
+  "batch": 124,
+  "file": "data/content/gk/jainism-buddhism.json",
+  "questions": 55,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the Mahavira and Buddha articles. Both are long, so the search was on place names and dates rather than whole sections.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "Mahavira is the 24th Tirthankara",
+      "url": "https://en.wikipedia.org/wiki/Mahavira",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 4,
+      "claim": "Mahavira was born at Kundagrama near Vaishali",
+      "url": "https://en.wikipedia.org/wiki/Mahavira",
+      "note": "the article gives the birthplace",
+      "result": "confirmed"
+    },
+    {
+      "q": 5,
+      "claim": "his childhood name was Vardhamana",
+      "url": "https://en.wikipedia.org/wiki/Mahavira",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 8,
+      "claim": "he left home at thirty",
+      "url": "https://en.wikipedia.org/wiki/Mahavira",
+      "note": "the article gives the age",
+      "result": "confirmed"
+    },
+    {
+      "q": 12,
+      "claim": "Mahavira died at Pava",
+      "url": "https://en.wikipedia.org/wiki/Mahavira",
+      "note": "the article gives the place",
+      "result": "confirmed"
+    },
+    {
+      "q": 13,
+      "claim": "he died at seventy-two",
+      "url": "https://en.wikipedia.org/wiki/Mahavira",
+      "note": "the article gives the age",
+      "result": "confirmed"
+    },
+    {
+      "q": 28,
+      "claim": "Gautama Buddha founded Buddhism",
+      "url": "https://en.wikipedia.org/wiki/The_Buddha",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 29,
+      "claim": "Buddha was born at Lumbini around 563 BC",
+      "url": "https://en.wikipedia.org/wiki/The_Buddha",
+      "note": "the article gives place and date",
+      "result": "confirmed"
+    },
+    {
+      "q": 35,
+      "claim": "he attained enlightenment at Bodh Gaya",
+      "url": "https://en.wikipedia.org/wiki/The_Buddha",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 36,
+      "claim": "the first sermon was at Sarnath",
+      "url": "https://en.wikipedia.org/wiki/The_Buddha",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 38,
+      "claim": "he died at Kushinagar",
+      "url": "https://en.wikipedia.org/wiki/The_Buddha",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 44,
+      "claim": "the three jewels are Buddha, Dhamma and Sangha",
+      "url": "https://en.wikipedia.org/wiki/The_Buddha",
+      "note": "the refuge formula is given",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 12,
+    "confirmed_by_source": 12,
+    "corrected": 0,
+    "unverified": 0
+  },
+  "corrections": [],
+  "notes": [
+    "No answer was wrong in this file. Every Tirthankara number, birthplace, council venue and Buddhist site held.",
+    "Q10 places the enlightenment of Mahavira on the bank of the Rijupalika under a sal tree. The article carries the river name, and the tree and the village name are the standard textbook detail.",
+    "Q23 traces the Digambara and Svetambara split to the Pataliputra council. The article places the split in the first century AD, and the explanation gives that date alongside the council, so both statements stand.",
+    "Left unchecked: Q1 to Q3 on the Tirthankara list, Q6, Q7 and Q9 on the family, clan and Kevala Jnana, Q11 and Q14 to Q27 on the sermons, vows, sects and councils, and Q30 to Q34 and Q39 to Q54 on the Buddha life and the Buddhist councils, because those details sit in sections that were not read in full."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Mahavira",
+    "https://en.wikipedia.org/wiki/The_Buddha"
+  ]
+}

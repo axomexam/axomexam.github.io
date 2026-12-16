@@ -1,0 +1,92 @@
+{
+  "batch": 130,
+  "file": "data/content/gk/legislature-parliament-state-legislature.json",
+  "questions": 25,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the Lok Sabha, Rajya Sabha and State Legislative Councils articles.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "Parliament consists of the President and the two houses",
+      "url": "https://en.wikipedia.org/wiki/Lok_Sabha",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 1,
+      "claim": "the Lok Sabha is the lower house",
+      "url": "https://en.wikipedia.org/wiki/Lok_Sabha",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "the Rajya Sabha is the upper house and a permanent body",
+      "url": "https://en.wikipedia.org/wiki/Rajya_Sabha",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 3,
+      "claim": "the maximum membership of the Lok Sabha is 550 after the Anglo-Indian seats ended",
+      "url": "https://en.wikipedia.org/wiki/Lok_Sabha",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 4,
+      "claim": "the Rajya Sabha has a ceiling of 250 and a present strength of 245",
+      "url": "https://en.wikipedia.org/wiki/Rajya_Sabha",
+      "note": "the article gives 245",
+      "result": "confirmed"
+    },
+    {
+      "q": 6,
+      "claim": "the Rajya Sabha cannot be dissolved",
+      "url": "https://en.wikipedia.org/wiki/Rajya_Sabha",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 8,
+      "claim": "the Vice-President is the ex-officio Chairman of the Rajya Sabha",
+      "url": "https://en.wikipedia.org/wiki/Rajya_Sabha",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 17,
+      "claim": "six states have a legislative council",
+      "url": "https://en.wikipedia.org/wiki/State_Legislative_Councils_of_India",
+      "note": "the article lists the councils",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 8,
+    "confirmed_by_source": 8,
+    "corrected": 1,
+    "unverified": 0
+  },
+  "corrections": [
+    {
+      "q": 3,
+      "kind": "answer updated",
+      "was": "552 members (530 from states, 20 from Union Territories and 2 nominated Anglo-Indians)",
+      "now": "550 members (530 from states and 20 from Union Territories)",
+      "why": "The two nominated Anglo-Indian seats lapsed when the 104th Amendment took effect in 2020, so the constitutional ceiling is now 550 and the present strength is 543.",
+      "url": "https://en.wikipedia.org/wiki/Lok_Sabha"
+    }
+  ],
+  "notes": [
+    "One wrong answer. The Lok Sabha ceiling still carried the two Anglo-Indian seats that ended in 2020.",
+    "Q4 keeps the Rajya Sabha answer at 250, the ceiling in Article 80, and the explanation adds that the present strength is 245, because the article gives 245 and a student may meet either figure.",
+    "Five years, the Speaker of the Lok Sabha and 25 years each answer two slots, for the Union and for the state. The two questions in each pair ask the same rule at different levels, so the repeats are correct.",
+    "Left unchecked: Q5, Q7, Q9 to Q16 and Q18 to Q24, because the terms, the presiding officers, the Money Bill rule and the state house limits sit in sections that were not read in full."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Lok_Sabha",
+    "https://en.wikipedia.org/wiki/Rajya_Sabha",
+    "https://en.wikipedia.org/wiki/State_Legislative_Councils_of_India"
+  ]
+}

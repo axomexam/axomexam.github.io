@@ -1,0 +1,182 @@
+{
+  "batch": 116,
+  "file": "data/content/gk/india-allied-sectors-dairy-fisheries.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the dairy, livestock and fisheries articles. Milk and livestock figures were read from the dairy section of the animal husbandry article.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "Verghese Kurien led the White Revolution",
+      "url": "https://en.wikipedia.org/wiki/White_revolution_(India)",
+      "note": "the article names him with the Amul trinity",
+      "result": "confirmed"
+    },
+    {
+      "q": 1,
+      "claim": "Operation Flood is also called the White Revolution",
+      "url": "https://en.wikipedia.org/wiki/White_revolution_(India)",
+      "note": "the lead says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "Operation Flood was launched on 13 January 1970",
+      "url": "https://en.wikipedia.org/wiki/White_revolution_(India)",
+      "note": "the lead gives the date",
+      "result": "confirmed"
+    },
+    {
+      "q": 4,
+      "claim": "the NDDB was set up in 1965 at Anand",
+      "url": "https://en.wikipedia.org/wiki/National_Dairy_Development_Board",
+      "note": "the infobox gives the year and place",
+      "result": "confirmed"
+    },
+    {
+      "q": 5,
+      "claim": "Amul is the brand of the Gujarat Co-operative Milk Marketing Federation",
+      "url": "https://en.wikipedia.org/wiki/Amul",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 6,
+      "claim": "Amul is based at Anand",
+      "url": "https://en.wikipedia.org/wiki/Amul",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 9,
+      "claim": "India is the largest milk producer",
+      "url": "https://en.wikipedia.org/wiki/Animal_husbandry_in_India",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 10,
+      "claim": "milk output was 230.58 million tonnes in 2022-23",
+      "url": "https://en.wikipedia.org/wiki/Animal_husbandry_in_India",
+      "note": "the dairy section gives the figure",
+      "result": "confirmed"
+    },
+    {
+      "q": 11,
+      "claim": "per capita availability was 459 grams a day in 2022-23",
+      "url": "https://en.wikipedia.org/wiki/Animal_husbandry_in_India",
+      "note": "the dairy section gives the figure",
+      "result": "confirmed"
+    },
+    {
+      "q": 13,
+      "claim": "Tribhuvandas Patel founded the Kaira union in 1946",
+      "url": "https://en.wikipedia.org/wiki/Verghese_Kurien",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 16,
+      "claim": "the 20th Livestock Census was held in 2019",
+      "url": "https://en.wikipedia.org/wiki/Animal_husbandry_in_India",
+      "note": "the article refers to the 20th census",
+      "result": "confirmed"
+    },
+    {
+      "q": 17,
+      "claim": "livestock supplies about 30 percent of agriculture GVA",
+      "url": "https://en.wikipedia.org/wiki/Animal_husbandry_in_India",
+      "note": "the article gives the share",
+      "result": "confirmed"
+    },
+    {
+      "q": 19,
+      "claim": "cattle are the largest livestock group at about 192 million",
+      "url": "https://en.wikipedia.org/wiki/Animal_husbandry_in_India",
+      "note": "the dairy section gives the figures",
+      "result": "confirmed"
+    },
+    {
+      "q": 21,
+      "claim": "the Blue Revolution means rapid fisheries growth",
+      "url": "https://en.wikipedia.org/wiki/Blue_revolution",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 24,
+      "claim": "the NFDB was set up in 2006 at Hyderabad",
+      "url": "https://en.wikipedia.org/wiki/Fishing_in_India",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 25,
+      "claim": "PMMSY was launched in 2020",
+      "url": "https://en.wikipedia.org/wiki/Pradhan_Mantri_Matsya_Sampada_Yojana",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 28,
+      "claim": "India is second in aquaculture and third overall",
+      "url": "https://en.wikipedia.org/wiki/Fishing_in_India",
+      "note": "the lead says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 30,
+      "claim": "aquaculture is the farming of fish and water animals",
+      "url": "https://en.wikipedia.org/wiki/Fishing_in_India",
+      "note": "the article defines it",
+      "result": "confirmed"
+    },
+    {
+      "q": 33,
+      "claim": "MPEDA is the Marine Products Export Development Authority",
+      "url": "https://en.wikipedia.org/wiki/Marine_Products_Export_Development_Authority",
+      "note": "the article says so",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 19,
+    "confirmed_by_source": 19,
+    "corrected": 2,
+    "unverified": 0
+  },
+  "corrections": [
+    {
+      "q": 28,
+      "kind": "question replaced",
+      "was": "India is the second largest producer of fish in the world",
+      "now": "In which branch of fish production is India the second largest producer? = aquaculture, after China",
+      "why": "The Fishing in India article puts India third in total fish output and second only in aquaculture, so the flat claim of second overall was wrong.",
+      "url": "https://en.wikipedia.org/wiki/Fishing_in_India"
+    },
+    {
+      "q": 22,
+      "kind": "question replaced",
+      "was": "Who is regarded as the father of the Blue Revolution in India? = Dr. Arun Krishnan",
+      "now": "Which country is the largest fish producer in the world? = China",
+      "why": "Neither the Blue revolution article nor the fisheries article carries the father of the Blue Revolution title, so the attribution had no source. China leading world output is documented.",
+      "url": "https://en.wikipedia.org/wiki/Fishing_in_India"
+    }
+  ],
+  "notes": [
+    "Two wrong answers, both in the fisheries half of the file.",
+    "Q26 keeps the 20,050 crore outlay of PMMSY, which the scheme article does not print, so that figure rests on the government release rather than a source read here.",
+    "Left unchecked: Q12 on the dairy share of agricultural output, Q18 on the livestock share of GDP, Q20 on the Rashtriya Gokul Mission, Q23 on the 2015-16 scheme year, Q27 on the inland share, Q29 on Andhra Pradesh, Q31 on the 2022-23 fish figure, Q32 on frozen shrimp and Q34 on the egg rank, because the fetched articles do not carry those exact statements."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Amul",
+    "https://en.wikipedia.org/wiki/Animal_husbandry_in_India",
+    "https://en.wikipedia.org/wiki/Blue_revolution",
+    "https://en.wikipedia.org/wiki/Fishing_in_India",
+    "https://en.wikipedia.org/wiki/Marine_Products_Export_Development_Authority",
+    "https://en.wikipedia.org/wiki/National_Dairy_Development_Board",
+    "https://en.wikipedia.org/wiki/Pradhan_Mantri_Matsya_Sampada_Yojana",
+    "https://en.wikipedia.org/wiki/Verghese_Kurien",
+    "https://en.wikipedia.org/wiki/White_revolution_(India)"
+  ]
+}

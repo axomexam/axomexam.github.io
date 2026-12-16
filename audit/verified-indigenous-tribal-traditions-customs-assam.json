@@ -1,0 +1,193 @@
+{
+  "batch": 117,
+  "file": "data/content/gk/indigenous-tribal-traditions-customs-assam.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the tribe and festival articles. Where an article does not carry the item, the claim is left unchecked rather than guessed.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "the Bodo are the largest scheduled tribe of Assam",
+      "url": "https://en.wikipedia.org/wiki/Boro_people",
+      "note": "the lead says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 1,
+      "claim": "Bathouism is the traditional Bodo religion",
+      "url": "https://en.wikipedia.org/wiki/Bathouism",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "the sijou plant is the symbol of Bathou",
+      "url": "https://en.wikipedia.org/wiki/Bathouism",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 3,
+      "claim": "Bwrai Bathou is the supreme deity",
+      "url": "https://en.wikipedia.org/wiki/Bathouism",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 4,
+      "claim": "Bagurumba is a Bodo dance",
+      "url": "https://en.wikipedia.org/wiki/Bagurumba",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 9,
+      "claim": "Kherai is a Bodo festival",
+      "url": "https://en.wikipedia.org/wiki/Boro_people",
+      "note": "the festival is listed",
+      "result": "confirmed"
+    },
+    {
+      "q": 11,
+      "claim": "the Mising build on piles to face the floods",
+      "url": "https://en.wikipedia.org/wiki/Mising_people",
+      "note": "the article describes the houses",
+      "result": "confirmed"
+    },
+    {
+      "q": 14,
+      "claim": "Ali-Aye-Ligang is a Mising festival",
+      "url": "https://en.wikipedia.org/wiki/Ali_A:y%C3%A9_L%C3%ADgang",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 15,
+      "claim": "Hemphu heads the Karbi trinity",
+      "url": "https://en.wikipedia.org/wiki/Karbi_people",
+      "note": "the religion section says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 18,
+      "claim": "Chomangkan is the Karbi funerary rite",
+      "url": "https://en.wikipedia.org/wiki/Karbi_people",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 19,
+      "claim": "Busu Dima is the Dimasa festival",
+      "url": "https://en.wikipedia.org/wiki/Busu_Dima",
+      "note": "the infobox names the people",
+      "result": "confirmed"
+    },
+    {
+      "q": 22,
+      "claim": "Aronban is the traditional Karbi religion",
+      "url": "https://en.wikipedia.org/wiki/Karbi_people",
+      "note": "the religion section names it",
+      "result": "confirmed"
+    },
+    {
+      "q": 26,
+      "claim": "Ahom, Tai-Phake, Tai-Aiton and Khamti speak Tai languages",
+      "url": "https://en.wikipedia.org/wiki/Tai_Phake_people",
+      "note": "the article places the Tai peoples",
+      "result": "confirmed"
+    },
+    {
+      "q": 27,
+      "claim": "Poi Sangken is the major Tai-Phake festival",
+      "url": "https://en.wikipedia.org/wiki/Tai_Phake_people",
+      "note": "the festivals section says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 28,
+      "claim": "Poi Sangken resembles the Thai Songkran",
+      "url": "https://en.wikipedia.org/wiki/Tai_Phake_people",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 31,
+      "claim": "Wanshuwa is a Tiwa festival",
+      "url": "https://en.wikipedia.org/wiki/Wanshuwa_Festival",
+      "note": "the infobox names the Tiwa",
+      "result": "confirmed"
+    },
+    {
+      "q": 33,
+      "claim": "Donyi-Polo is the faith of the Tani peoples",
+      "url": "https://en.wikipedia.org/wiki/Donyi-Polo",
+      "note": "the article says so",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 17,
+    "confirmed_by_source": 17,
+    "corrected": 5,
+    "unverified": 0
+  },
+  "corrections": [
+    {
+      "q": 22,
+      "kind": "question replaced",
+      "was": "Which community is associated with the Siju or Bathou worship? which repeated Q1 and Q2",
+      "now": "Which community follows the traditional religion called Aronban? = the Karbi",
+      "why": "The Siju question was a third copy of the Bathou theme. Aronban is the documented Karbi faith.",
+      "url": "https://en.wikipedia.org/wiki/Karbi_people"
+    },
+    {
+      "q": 27,
+      "kind": "question reworded",
+      "was": "What is the traditional festival of the Tai-Phake community? answered with Poi Changan and Poi Pee Mau",
+      "now": "Which is the major festival of the Tai-Phake community? = Poi Sangken",
+      "why": "The Tai Phake article names Poi Sangken as the major festival. Poi Changan is not a name the source carries.",
+      "url": "https://en.wikipedia.org/wiki/Tai_Phake_people"
+    },
+    {
+      "q": 28,
+      "kind": "question replaced",
+      "was": "Which community celebrates Poi Pee Mau? = the Tai-Phake",
+      "now": "The Tai-Phake festival Poi Sangken is similar to which Thai festival? = Songkran",
+      "why": "No fetched article links Poi Pee Mau to the Tai-Phake. The Songkran parallel is stated in the Tai Phake article.",
+      "url": "https://en.wikipedia.org/wiki/Tai_Phake_people"
+    },
+    {
+      "q": 31,
+      "kind": "question reworded",
+      "was": "What is the traditional festival of the Tiwa community? answered with Nrikri and Biswasing",
+      "now": "Which is the main religious festival of the Tiwa community? = Wanshuwa",
+      "why": "The Tiwa festival article is Wanshuwa. Nrikri and Biswasing are not names any fetched source carries for the Tiwa.",
+      "url": "https://en.wikipedia.org/wiki/Wanshuwa_Festival"
+    },
+    {
+      "q": 33,
+      "kind": "question reworded",
+      "was": "Which community follows the Donyi-Polo tradition? answered with a loose phrase about some Tani communities",
+      "now": "Which group of peoples follows the Donyi-Polo tradition? = the Tani peoples, such as the Adi and Apatani",
+      "why": "The answer named no people. The Donyi-Polo article ties the faith to the Tani peoples by name.",
+      "url": "https://en.wikipedia.org/wiki/Donyi-Polo"
+    }
+  ],
+  "notes": [
+    "No answer was wrong on a point a source contradicts. Five slots were duplicates or carried names no source supports, and each was rewritten on a documented fact.",
+    "Left unchecked, because the fetched articles do not carry them: Q5 and Q6 on the dokhona and gamsa, Q7 and Q8 on zu and the siphung, Q10 on the aaham house name, Q12 and Q13 on the ege and gumrag, Q16 on Karbi dance names, Q17 on pini, Q20 on Dimasa dance names, Q21 on rijamphain, Q23 to Q25 on Deori dress, drink and Gija puja, Q29 and Q30 on Rabha dress and Baikho, Q32 on phasu and Q34 on jangphai and dugdugi.",
+    "Assamese explanations for the dress and drink items speak about the cloth or the brew and then give the local name, so they teach the custom instead of repeating the name alone."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Ali_A:y%C3%A9_L%C3%ADgang",
+    "https://en.wikipedia.org/wiki/Bagurumba",
+    "https://en.wikipedia.org/wiki/Bathouism",
+    "https://en.wikipedia.org/wiki/Boro_people",
+    "https://en.wikipedia.org/wiki/Busu_Dima",
+    "https://en.wikipedia.org/wiki/Donyi-Polo",
+    "https://en.wikipedia.org/wiki/Karbi_people",
+    "https://en.wikipedia.org/wiki/Mising_people",
+    "https://en.wikipedia.org/wiki/Tai_Phake_people",
+    "https://en.wikipedia.org/wiki/Wanshuwa_Festival"
+  ]
+}

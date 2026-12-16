@@ -1,0 +1,131 @@
+{
+  "batch": 103,
+  "file": "data/content/gk/forest-types-area-assam.json",
+  "questions": 26,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py. The forest cover figures come from the state table, the rest from the park and species articles.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "Assam forest cover is 28,312 sq km, 36.09% of the geographical area",
+      "url": "https://en.wikipedia.org/wiki/Forest_cover_by_state_in_India",
+      "note": "the Assam row gives both figures",
+      "result": "confirmed"
+    },
+    {
+      "q": 9,
+      "claim": "the same figure is about 28,300 square kilometres",
+      "url": "https://en.wikipedia.org/wiki/Forest_cover_by_state_in_India",
+      "note": "the Assam row gives 28,312",
+      "result": "confirmed"
+    },
+    {
+      "q": 24,
+      "claim": "the share is about 36 percent",
+      "url": "https://en.wikipedia.org/wiki/Forest_cover_by_state_in_India",
+      "note": "the row gives 36.09%",
+      "result": "confirmed"
+    },
+    {
+      "q": 8,
+      "claim": "the Kaziranga floodplain carries marshland around numerous beels",
+      "url": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+      "note": "the lead says marshland surrounding numerous beels",
+      "result": "confirmed"
+    },
+    {
+      "q": 11,
+      "claim": "Kaziranga mixes alluvial grassland, savanna woodland, moist mixed deciduous and semi-evergreen forest",
+      "url": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+      "note": "the flora section lists all four",
+      "result": "confirmed"
+    },
+    {
+      "q": 7,
+      "claim": "the hollong is the state tree and stands 20 to 30 metres tall",
+      "url": "https://en.wikipedia.org/wiki/Dipterocarpus_retusus",
+      "note": "the caption calls it the state tree of Assam and the text gives the height",
+      "result": "confirmed"
+    },
+    {
+      "q": 15,
+      "claim": "sal grows in Assam",
+      "url": "https://en.wikipedia.org/wiki/Shorea_robusta",
+      "note": "the Assam range is named in the habitat section",
+      "result": "confirmed"
+    },
+    {
+      "q": 13,
+      "claim": "Nameri lies in the Brahmaputra valley semi-evergreen belt",
+      "url": "https://en.wikipedia.org/wiki/Nameri_National_Park",
+      "note": "the page categories name the belt",
+      "result": "confirmed"
+    },
+    {
+      "q": 19,
+      "claim": "Manas carries moist deciduous forest with grassland and bamboo",
+      "url": "https://en.wikipedia.org/wiki/Manas_National_Park",
+      "note": "the park description gives the mix",
+      "result": "confirmed"
+    },
+    {
+      "q": 20,
+      "claim": "Dehing-Patkai is a lowland rainforest",
+      "url": "https://en.wikipedia.org/wiki/Dehing_Patkai_National_Park",
+      "note": "the article describes the rainforest",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 10,
+    "confirmed_by_source": 10,
+    "corrected": 4,
+    "unverified": 0
+  },
+  "corrections": [
+    {
+      "q": 8,
+      "kind": "question replaced",
+      "was": "What are the grassland areas of Assam called? = khayer or floodplain grasslands",
+      "now": "What are the shallow lakes and marshes of the Assam floodplain called? = beels",
+      "why": "Khair is a tree of the floodplain that gives the khair-sissoo forest its name, not a word for grassland, and the beels option was sitting there as a wrong answer. The Kaziranga article describes marshland around numerous beels, so the question now asks for that.",
+      "url": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
+    },
+    {
+      "q": 9,
+      "kind": "question replaced",
+      "was": "Which is the largest forest division of Assam? with all four options reading that division is among the largest in area",
+      "now": "What is Assam's total forest cover in square kilometres? = about 28,300",
+      "why": "Every option was hedged with among the largest, so the item had no single answer. The replacement uses the forest cover table figure of 28,312 square kilometres.",
+      "url": "https://en.wikipedia.org/wiki/Forest_cover_by_state_in_India"
+    },
+    {
+      "q": 15,
+      "kind": "option and answer",
+      "was": "Sal, Shorea robusta, and Teak",
+      "now": "Sal (Shorea robusta) and its associates",
+      "why": "Teak is a plantation species in Assam, not a natural associate of the moist deciduous sal stands, and the sal article places the natural range in the state without teak.",
+      "url": "https://en.wikipedia.org/wiki/Shorea_robusta"
+    },
+    {
+      "q": 22,
+      "kind": "option and answer",
+      "was": "The Sal forests of the western districts like the Nameri area",
+      "now": "The Sal forests of the western districts such as Goalpara and Kamrup",
+      "why": "Nameri sits in the Brahmaputra valley semi-evergreen belt, so it is not a sal area. Sal stands in Assam are in the western districts, which is where the sal range enters the state.",
+      "url": "https://en.wikipedia.org/wiki/Nameri_National_Park"
+    }
+  ],
+  "notes": [
+    "These were not confirmed by the fetched articles and are left unchecked: the recorded forest area of about 26,000 square kilometres (Q10), the naming of muli and jati bamboo (Q12), Karbi Anglong as the district with the most forest (Q17), the recent forest cover trend (Q21) and the Barail species list (Q25)."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Dehing_Patkai_National_Park",
+    "https://en.wikipedia.org/wiki/Dipterocarpus_retusus",
+    "https://en.wikipedia.org/wiki/Forest_cover_by_state_in_India",
+    "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+    "https://en.wikipedia.org/wiki/Manas_National_Park",
+    "https://en.wikipedia.org/wiki/Nameri_National_Park",
+    "https://en.wikipedia.org/wiki/Shorea_robusta"
+  ]
+}

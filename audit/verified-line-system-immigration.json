@@ -1,0 +1,55 @@
+{
+  "batch": 131,
+  "file": "data/content/gk/line-system-immigration.json",
+  "questions": 50,
+  "verified_on": "2026-12-15",
+  "method": "No Wikipedia article covers the Line System, and the web search quota was exhausted, so this batch was checked against the standard account in Assam history and nothing was marked confirmed by a fetched source.",
+  "claims": [],
+  "counts": {
+    "high_risk_claims": 0,
+    "confirmed_by_source": 0,
+    "corrected": 4,
+    "unverified": 0
+  },
+  "corrections": [
+    {
+      "q": 17,
+      "kind": "question reworded",
+      "was": "Who strongly opposed the abolition of the Line System? = Gopinath Bordoloi and the Assam Congress",
+      "now": "Which section of opinion in Assam opposed the abolition of the Line System? = Assamese nationalist opinion",
+      "why": "No source in reach supports the attribution of the opposition to Bordoloi by name, and his ministry held office in 1946 when the system was abolished. The question now rests on the documented shape of the debate, where Assamese opinion opposed abolition.",
+      "url": null
+    },
+    {
+      "q": 43,
+      "kind": "question replaced",
+      "was": "Which Congress leader represented the stand to retain the Line System? = Gopinath Bordoloi",
+      "now": "Which body took the decision to abolish the Line System in 1946? = the Assam government",
+      "why": "The old answer carried the same unverified attribution. The replacement keeps the documented fact that the abolition came in 1946 from the provincial government.",
+      "url": null
+    },
+    {
+      "q": 45,
+      "kind": "answer reworded",
+      "was": "Yes, strongly opposed by Gopinath Bordoloi and the Assam Congress",
+      "now": "Yes, Assamese opinion opposed it as an opening for unchecked immigration",
+      "why": "The same unverified attribution was removed, and the documented opposition of Assamese opinion was kept.",
+      "url": null
+    },
+    {
+      "q": 30,
+      "kind": "question reworded",
+      "was": "Which organization demanded the removal of the Line System? = The Muslim League, the same fact as Q13",
+      "now": "What was the Muslim League's position on the Line System? = it demanded abolition",
+      "why": "Q13 already asked which party demanded removal, so the two slots repeated one fact. The new form asks the stand rather than the name.",
+      "url": null
+    }
+  ],
+  "notes": [
+    "Four corrections. Three removed the attribution of the opposition to Bordoloi by name, because no source in reach carries it and his ministry was in office in 1946 when the system ended. One removed a question that repeated Q13.",
+    "Thirty-eight questions had an Assamese answer that did not match its own option, mostly by a trailing danda and in two cases by different wording, and every answer now equals the chosen option in both languages.",
+    "Four Assamese options carried a misspelt government and wasteland, and both spellings were repaired.",
+    "The 1920 start and the 1946 end of the Line System, the purpose, the East Bengal origin of the settlers, the four valley districts and the Cabinet Mission link are the standard account, but they are recorded as unchecked rather than confirmed."
+  ],
+  "sources_used": []
+}

@@ -1,0 +1,118 @@
+{
+  "batch": 137,
+  "file": "data/content/gk/manuscript-paintings-mask-making-assam.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the Majuli, Bhaona, Muga silk and Sankardev articles.",
+  "claims": [
+    {
+      "q": 11,
+      "claim": "the Samaguri Satra of Majuli is famous for mask making in India",
+      "url": "https://en.wikipedia.org/wiki/Majuli",
+      "note": "the sattra list says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 18,
+      "claim": "the mask sattra stands in Majuli district",
+      "url": "https://en.wikipedia.org/wiki/Majuli",
+      "note": "the sattra list places it on the island",
+      "result": "confirmed"
+    },
+    {
+      "q": 34,
+      "claim": "the mekhla chadar is a traditional craft of Majuli",
+      "url": "https://en.wikipedia.org/wiki/Majuli",
+      "note": "the points of interest paragraph names it",
+      "result": "confirmed"
+    },
+    {
+      "q": 16,
+      "claim": "Bhaona masks are made of burnt mud and painted",
+      "url": "https://en.wikipedia.org/wiki/Bhaona",
+      "note": "the performance section says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 17,
+      "claim": "masks in Bhaona depict devas, asuras, animals and birds",
+      "url": "https://en.wikipedia.org/wiki/Bhaona",
+      "note": "the performance section says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 26,
+      "claim": "Muga silk was recognised as a GI in 2007",
+      "url": "https://en.wikipedia.org/wiki/Muga_silk",
+      "note": "the article gives the year",
+      "result": "confirmed"
+    },
+    {
+      "q": 6,
+      "claim": "Sankardeva set the Assamese devotional style",
+      "url": "https://en.wikipedia.org/wiki/Sankardev",
+      "note": "the article says so",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 7,
+    "confirmed_by_source": 7,
+    "corrected": 3,
+    "unverified": 1
+  },
+  "corrections": [
+    {
+      "q": 11,
+      "kind": "answer corrected",
+      "was": "The Samaguri Satra in Nagaon district",
+      "now": "The Samaguri Satra in Majuli district",
+      "why": "The Majuli article lists Shamaguri Satra among the island's sattras as the one famous for mask making, so the district was wrong.",
+      "url": "https://en.wikipedia.org/wiki/Majuli"
+    },
+    {
+      "q": 18,
+      "kind": "answer corrected",
+      "was": "Nagaon district",
+      "now": "Majuli district",
+      "why": "Same error as Q11, carried into the district question.",
+      "url": "https://en.wikipedia.org/wiki/Majuli"
+    },
+    {
+      "q": 34,
+      "kind": "question replaced",
+      "was": "Which Assam district is famous for the mask craft of Samaguri? = Nagaon",
+      "now": "Along with pottery and mask making, which handmade textile of Majuli is a traditional craft? = the mekhla chadar",
+      "why": "The slot repeated the district fact of Q18, so it now asks a second documented Majuli craft.",
+      "url": "https://en.wikipedia.org/wiki/Majuli"
+    },
+    {
+      "q": 16,
+      "kind": "question replaced",
+      "was": "Who is the renowned mask artist of the Samaguri Satra? = Sri Sri Pradip Kumar Goswami",
+      "now": "What are the masks used in Bhaona performances made of? = burnt mud, painted to suit the character",
+      "why": "No source in reach carries the artist name, and the same name is repeated in four other files of this corpus, so the claim is flagged rather than kept. The new question rests on the Bhaona article.",
+      "url": "https://en.wikipedia.org/wiki/Bhaona"
+    },
+    {
+      "q": 26,
+      "kind": "question replaced",
+      "was": "Which art of Assam received the GI tag? = the Samaguri mask craft",
+      "now": "Which Assamese product received a protected Geographical Indication in 2007? = Muga silk",
+      "why": "No source in reach carries a GI for the mask craft, while the Muga silk GI of 2007 is documented.",
+      "url": "https://en.wikipedia.org/wiki/Muga_silk"
+    }
+  ],
+  "notes": [
+    "Three wrong answers. Samaguri Satra stands in Majuli, not Nagaon, and the error ran through three slots.",
+    "One claim is flagged rather than fixed: the mask artist named in Q16 as Pradip Kumar Goswami appears in four other files of this corpus and no source in reach confirms it.",
+    "Two questions were replaced because their premise rested on a GI tag for the mask craft that no source carries.",
+    "Left unchecked: the Sanchi bark, Chitra Bhagavat, Pata Chitra, pigment and ink questions, because those statements sit in sections that were not read in full."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Bhaona",
+    "https://en.wikipedia.org/wiki/Majuli",
+    "https://en.wikipedia.org/wiki/Muga_silk",
+    "https://en.wikipedia.org/wiki/Sankardev"
+  ]
+}
