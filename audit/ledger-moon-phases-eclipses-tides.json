@@ -1,0 +1,40 @@
+{
+  "batch": 150,
+  "file": "data/content/gk/moon-phases-eclipses-tides.json",
+  "questions": 25,
+  "shape": "q{en,as}, options{en[],as[]}, correct (letter), a{en,as}, explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (25/25 clean, no advisories)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 0,
+    "fixed": 25,
+    "already_correct": 25,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "question_level_fixes": 0,
+    "explanation_rewrites": 2,
+    "total_corrections": 2,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "No wrong answers. Two explanations rewritten, for the synodic month and the partial solar eclipse."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Eclipse_season",
+    "https://en.wikipedia.org/wiki/Lunar_eclipse",
+    "https://en.wikipedia.org/wiki/Lunar_month",
+    "https://en.wikipedia.org/wiki/Moon",
+    "https://en.wikipedia.org/wiki/Orbit_of_the_Moon",
+    "https://en.wikipedia.org/wiki/Saros_(astronomy)",
+    "https://en.wikipedia.org/wiki/Solar_eclipse"
+  ],
+  "verification": {
+    "file": "audit/verified-moon-phases-eclipses-tides.json",
+    "high_risk": 11,
+    "confirmed_by_source": 11,
+    "corrected": 0,
+    "unverified": 0
+  }
+}

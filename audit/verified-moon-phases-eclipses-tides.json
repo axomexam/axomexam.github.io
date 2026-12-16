@@ -1,0 +1,106 @@
+{
+  "batch": 150,
+  "file": "data/content/gk/moon-phases-eclipses-tides.json",
+  "questions": 25,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the Moon, the lunar month, the orbit, both eclipse types, the eclipse season and the Saros cycle.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "the Moon is a natural satellite with an orbital period of about 27.3 days",
+      "url": "https://en.wikipedia.org/wiki/Moon",
+      "note": "the article gives both",
+      "result": "confirmed"
+    },
+    {
+      "q": 5,
+      "claim": "the synodic month is about 29.5 days",
+      "url": "https://en.wikipedia.org/wiki/Lunar_month",
+      "note": "the article gives the figure",
+      "result": "confirmed"
+    },
+    {
+      "q": 6,
+      "claim": "the sidereal month is about 27.3 days",
+      "url": "https://en.wikipedia.org/wiki/Lunar_month",
+      "note": "the article gives the figure",
+      "result": "confirmed"
+    },
+    {
+      "q": 13,
+      "claim": "an annular eclipse happens when the Moon is too far to cover the Sun",
+      "url": "https://en.wikipedia.org/wiki/Solar_eclipse",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 16,
+      "claim": "the Moon looks red because the atmosphere bends red light into the shadow",
+      "url": "https://en.wikipedia.org/wiki/Lunar_eclipse",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 17,
+      "claim": "eclipses come in pairs about two weeks apart",
+      "url": "https://en.wikipedia.org/wiki/Eclipse_season",
+      "note": "the season runs about 35 days",
+      "result": "confirmed"
+    },
+    {
+      "q": 18,
+      "claim": "the lunar orbit is tilted about 5 degrees",
+      "url": "https://en.wikipedia.org/wiki/Orbit_of_the_Moon",
+      "note": "the article gives the figure",
+      "result": "confirmed"
+    },
+    {
+      "q": 19,
+      "claim": "the Saros cycle is 18 years 11 days and 8 hours",
+      "url": "https://en.wikipedia.org/wiki/Saros_(astronomy)",
+      "note": "the article gives the figure",
+      "result": "confirmed"
+    },
+    {
+      "q": 22,
+      "claim": "the Moon orbits counterclockwise seen from the north pole",
+      "url": "https://en.wikipedia.org/wiki/Orbit_of_the_Moon",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 23,
+      "claim": "the mean distance is 384,399 kilometres",
+      "url": "https://en.wikipedia.org/wiki/Moon",
+      "note": "the infobox gives the figure",
+      "result": "confirmed"
+    },
+    {
+      "q": 24,
+      "claim": "the Moon turns once per orbit, so one side always faces Earth",
+      "url": "https://en.wikipedia.org/wiki/Moon",
+      "note": "the article says so",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 11,
+    "confirmed_by_source": 11,
+    "corrected": 0,
+    "unverified": 0
+  },
+  "corrections": [],
+  "notes": [
+    "The file needed no answer changes. The figures it carries - 27.3 days, 29.5 days, 5 degrees, 18 years 11 days, 384,400 kilometres - all match the articles.",
+    "Two explanations were rewritten for length and for a missing keyword, one on the synodic month and one on the partial solar eclipse."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Eclipse_season",
+    "https://en.wikipedia.org/wiki/Lunar_eclipse",
+    "https://en.wikipedia.org/wiki/Lunar_month",
+    "https://en.wikipedia.org/wiki/Moon",
+    "https://en.wikipedia.org/wiki/Orbit_of_the_Moon",
+    "https://en.wikipedia.org/wiki/Saros_(astronomy)",
+    "https://en.wikipedia.org/wiki/Solar_eclipse"
+  ]
+}

@@ -244,8 +244,8 @@ missed batch somewhere:
 Measured 2026-12-15:
 
 ```
-audited files            149      7107 questions
-pending files           1223    112748 questions
+audited files            150      7132 questions
+pending files           1222    112723 questions
 total question files    1372    119855 questions
 ```
 
@@ -259,7 +259,7 @@ batch once 100 wrong answers have piled up since the previous push.
 
 ```
 wrong answers since the last push    40 of 100
-batches waiting to be pushed          5   (batches 145 to 149)
+batches waiting to be pushed          6   (batches 145 to 150)
 last push                             8cf09f6d (batch 144)
 ```
 
@@ -644,7 +644,8 @@ Ledger entry shape:
 | 147 | `gk/modern-architecture-unesco-sites-india.json` | 30 | 5 | 0 | 7 | 30 | PASS | OK 30/30 | `report-batch-147.md` |
 | 148 | `gk/modern-assam.json` | 300 | 6 | 0 | 1 | 300 | PASS | OK 300/300 | `report-batch-148.md` |
 | 149 | `gk/modern-literature-major-writers.json` | 36 | 21 | 0 | 27 | 36 | PASS | OK 36/36 | `report-batch-149.md` |
-| | **Total** | **7107** | **349** | **1702** | **3042** | **0** | **149/149** | **OK 6596/6606** | |
+| 150 | `gk/moon-phases-eclipses-tides.json` | 25 | 0 | 0 | 0 | 2 | PASS | OK 25/25 | `report-batch-150.md` |
+| | **Total** | **7132** | **349** | **1702** | **3042** | **2** | **150/150** | **OK 6621/6631** | |
 
 **Running total: 106 factual errors + 57 structural = 163 counted. 1,302 explanations improved, all in both languages.**
 The first 100 target is met. Batches 1-22 are pushed, and batches 23-30 went in with PR #88.
@@ -764,8 +765,8 @@ tracts`/`hills`, `Taxes`/`tax`, `The military`/`army`, `13`/`thirteen`,
 
 | | Files | Questions |
 |---|---|---|
-| Audited (has a ledger) | **149** | **7,107** |
-| Pending (no ledger) | **1223** | **112,748** |
+| Audited (has a ledger) | **150** | **7,132** |
+| Pending (no ledger) | **1222** | **112,723** |
 | Total | **1372** | **119,855** |
 
 `python3 audit/coverage.py --check` must print `PASS` before a batch is opened
