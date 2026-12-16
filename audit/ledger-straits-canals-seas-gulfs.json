@@ -1,0 +1,46 @@
+{
+ "batch": 209,
+ "file": "data/content/gk/straits-canals-seas-gulfs.json",
+ "questions": 30,
+ "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+ "audited_at": "2026-12-16",
+ "gate": "python3 audit/audit_file.py ... --check -> PASS (28 clean, 2 advisory)",
+ "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+ "positions": "python3 audit/answer_positions.py -> PASS",
+ "removal": "python3 audit/no_removal.py -> PASS (30 questions, 120 options, none removed)",
+ "dup": "python3 audit/dup_answers.py -> no group involves this file",
+ "summary": {
+  "scanned": 30,
+  "wrong_found": 1,
+  "fixed": 30,
+  "already_correct": 0,
+  "removed": 0,
+  "factual_wrong": 1,
+  "structural_fixes": 25,
+  "question_level_fixes": 2,
+  "explanation_rewrites": 30,
+  "total_corrections": 59,
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "note": "One wrong answer, caught after the batch was closed. Q23 asked for the largest gulf of India and keyed the Gulf of Khambhat. The first pass dodged the question by rewording the stem to the mouth of the Narmada and the Tapi, which was a shortcut and not a fix. Wikipedia gives the Gulf of Mannar an area of 10,500 square km, which is larger than the Gulf of Kutch or the Gulf of Khambhat, so the original question is restored and now keys the Gulf of Mannar. The other three stems did need rewording, since Q26 offered no gulf at all, Q27 asked for a canal when Alappuzha is a town, and Q25 offered no gulf between India and Myanmar. Q26 now also names the Gulf of Aden in its explanation so the gulf fact is not hidden. Every other water body held: Davis Strait widest at 338 km, Palk, Cook, Malacca, Gibraltar, Bering, Bosporus, Bab-el-Mandeb, Suez opened 1869 and 193 km, Panama opened 1914 and 82 km, Caspian the largest inland water body, Dead Sea the saltiest, Gulf of Mexico the largest gulf at 1.55 million square km, Bay of Bengal the largest bay, and the Eight and Ten Degree channels."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Gulf_of_Mannar - covers an area of 10,500 square km, the largest gulf of India",
+  "https://en.wikipedia.org/wiki/Davis_Strait - widest strait, between Greenland and Baffin Island",
+  "https://en.wikipedia.org/wiki/Suez_Canal - opened 17 November 1869, about 193 km",
+  "https://en.wikipedia.org/wiki/Panama_Canal - opened 15 August 1914, about 82 km",
+  "https://en.wikipedia.org/wiki/South_China_Sea - largest marginal sea at about 3.5 million square km",
+  "https://en.wikipedia.org/wiki/Caspian_Sea - largest inland water body",
+  "https://en.wikipedia.org/wiki/Dead_Sea - saltiest large water body, lowest land point",
+  "https://en.wikipedia.org/wiki/Gulf_of_Mexico - largest gulf",
+  "https://en.wikipedia.org/wiki/Bay_of_Bengal - largest bay, between India and Myanmar",
+  "https://en.wikipedia.org/wiki/Gulf_of_Khambhat - Narmada and Tapi mouth, also called Cambay",
+  "https://en.wikipedia.org/wiki/Alappuzha - Venice of the East",
+  "https://en.wikipedia.org/wiki/Eight_Degree_Channel and Ten_Degree_Channel - Minicoy and the Andaman Nicobar split"
+ ],
+ "verification": {
+  "method": "Each strait, canal and sea was checked against its article, and the two Gujarat gulfs were compared before the ambiguous stem was replaced with a decisive one. The duplicate checker was run across all 221 files.",
+  "unverified": 0,
+  "detail": "audit/report-batch-209.md"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "batch": 211,
+ "file": "data/content/gk/sun-structure-core-flares.json",
+ "questions": 25,
+ "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+ "audited_at": "2026-12-16",
+ "gate": "python3 audit/audit_file.py ... --check -> PASS (25/25 clean)",
+ "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+ "positions": "python3 audit/answer_positions.py -> PASS",
+ "removal": "python3 audit/no_removal.py -> PASS (25 questions, 100 options, none removed)",
+ "dup": "python3 audit/dup_answers.py -> no group involves this file",
+ "summary": {
+  "scanned": 25,
+  "wrong_found": 0,
+  "fixed": 25,
+  "already_correct": 8,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 49,
+  "question_level_fixes": 0,
+  "explanation_rewrites": 25,
+  "total_corrections": 74,
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "note": "Every number was checked against the English Wikipedia article for the Sun before the file was touched, as asked. The core temperature came back as close to 15.7 million kelvins, the photosphere as 5,772 K effective or 5,499 degrees Celsius, the mean distance as 1.496 times ten to the eighth kilometres, the mass as 99.86 percent of the solar system, the age as 4.6 billion years, the composition as hydrogen 73 percent and helium 25 percent, the rotation as 25.6 days at the equator and 33.5 days at the poles, and the corona as rising to about one million kelvins at its base. The solar constant article gives the nominal total solar irradiance as exactly 1361 watts per square metre. All 25 answers held. Forty nine answers were shortened forms of their option and all 25 explanations were tautologies or under the floor."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Sun - core 15.7 million K, photosphere 5,772 K, 1.496e8 km, 99.86 percent, 4.6 billion years, hydrogen 73 percent and helium 25 percent, rotation 25.6 and 33.5 days, corona base near 1,000,000 K",
+  "https://en.wikipedia.org/wiki/Photosphere - 4,400 to 6,600 K, effective 5,772 K",
+  "https://en.wikipedia.org/wiki/Solar_constant - nominal total solar irradiance exactly 1361 W per square metre",
+  "https://en.wikipedia.org/wiki/Sunspot - cooler regions from magnetic flux inhibiting convection, 11 year cycle",
+  "https://en.wikipedia.org/wiki/Solar_flare - intense localized emission of electromagnetic radiation",
+  "https://en.wikipedia.org/wiki/Coronal_mass_ejection - plasma and magnetic field",
+  "https://en.wikipedia.org/wiki/Solar_wind - charged particles from the corona",
+  "https://en.wikipedia.org/wiki/Solar_cycle - 11 year change in sunspot number"
+ ],
+ "verification": {
+  "method": "Fetched the plain text of the Sun, Photosphere, Solar constant, Sunspot, Solar flare, Coronal mass ejection, Solar wind and Solar cycle articles from the Wikipedia API and matched each figure in the file against a quoted sentence. No answer needed changing.",
+  "unverified": 0,
+  "detail": "audit/report-batch-211.md"
+ }
+}

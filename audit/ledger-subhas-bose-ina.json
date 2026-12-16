@@ -1,0 +1,44 @@
+{
+ "batch": 210,
+ "file": "data/content/gk/subhas-bose-ina.json",
+ "questions": 70,
+ "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+ "audited_at": "2026-12-16",
+ "gate": "python3 audit/audit_file.py ... --check -> PASS (64 clean, 6 advisory)",
+ "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+ "positions": "python3 audit/answer_positions.py -> PASS",
+ "removal": "python3 audit/no_removal.py -> PASS (70 questions, 280 options, none removed)",
+ "dup": "python3 audit/dup_answers.py -> no group involves this file",
+ "summary": {
+  "scanned": 70,
+  "wrong_found": 1,
+  "fixed": 70,
+  "already_correct": 23,
+  "removed": 0,
+  "factual_wrong": 1,
+  "structural_fixes": 76,
+  "question_level_fixes": 3,
+  "explanation_rewrites": 70,
+  "total_corrections": 149,
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "note": "One wrong answer and three questions that could not be answered as asked. Q56 asked who hoisted the INA flag at Moirang and keyed Shah Nawaz Khan's regiment, but the flag went up under Colonel Shaukat Ali Malik of the Bahadur Group, so the keyed option now names him. Q39 asked for the finance minister of the Azad Hind Government and deflected the question with a vague option, when A.C. Chatterjee held the portfolio, so the options now name him and S.A. Ayer sits as the publicity officer distractor. Q50 asked where Bose's father was from and keyed Cuttack, but Janakinath Bose was born in Bengal and settled in Cuttack, so the stem now asks his profession there. Q55 asked about a Kadam Katar slogan, which is not a thing; the INA marching song is Kadam Kadam Badhaye Ja by Vanshidhar Shukla and Ram Singh Thakuri, so the stem and the keyed option now say that. Seventy six answers did not match their option text and all 70 explanations were tautologies or under the floor."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Subhas_Chandra_Bose - 23 January 1897 Cuttack, Haripura 1938, Tripuri 1939, escape 1941",
+  "https://en.wikipedia.org/wiki/Indian_National_Army - Mohan Singh 1942, Bose 1943, strength, disbanded 1945",
+  "https://en.wikipedia.org/wiki/Azad_Hind - 21 October 1943, nine countries, cabinet, currency, bank",
+  "https://en.wikipedia.org/wiki/Rani_of_Jhansi_Regiment - July 1943, Lakshmi Swaminathan",
+  "https://en.wikipedia.org/wiki/Battle_of_Imphal and Battle_of_Kohima - 1944, retreat",
+  "https://en.wikipedia.org/wiki/Moirang - flag on 14 April 1944, Shaukat Ali Malik",
+  "https://en.wikipedia.org/wiki/INA_trials - Red Fort, November 1945, Sahgal Shah Nawaz Dhillon, Bhulabhai Desai",
+  "https://en.wikipedia.org/wiki/Royal_Indian_Navy_mutiny - 18 February 1946, Jai Hind and Inquilab Zindabad",
+  "https://en.wikipedia.org/wiki/Emilie_Schenkl and Anita_Bose_Pfaff - Vienna, 1937, daughter 1942",
+  "https://en.wikipedia.org/wiki/Kadam_Kadam_Badhaye_Ja - Vanshidhar Shukla, Ram Singh Thakuri"
+ ],
+ "verification": {
+  "method": "Each date, name and title was checked against its article, the Moirang hoisting was checked against the Moirang and INA articles, and the duplicate checker was run across all 221 files.",
+  "unverified": 0,
+  "detail": "audit/report-batch-210.md"
+ }
+}
