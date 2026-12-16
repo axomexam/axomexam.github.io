@@ -1,0 +1,38 @@
+{
+  "batch": 174,
+  "file": "data/content/gk/peasant-uprisings.json",
+  "questions": 45,
+  "shape": "category, question_en/as, answer_en/as, options_en/as[], correct (index), explanation_en/as",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (45/45 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "positions": "python3 audit/answer_positions.py -> PASS",
+  "removal": "python3 audit/no_removal.py -> PASS (45 questions, 180 options, none removed)",
+  "summary": {
+    "scanned": 45,
+    "wrong_found": 0,
+    "fixed": 45,
+    "already_correct": 45,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 39,
+    "question_level_fixes": 3,
+    "explanation_rewrites": 45,
+    "total_corrections": 87,
+    "language_fixes": 1,
+    "rebalanced": 0,
+    "note": "No wrong answer. Thirty nine Assamese answers were full sentences against short options. Two stems carried the other uprisings year, and one key said scores dead where the record gives fifteen."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Patharughat",
+    "https://en.wikipedia.org/wiki/Phulaguri_Dhewa",
+    "https://en.wikipedia.org/wiki/Raijmel"
+  ],
+  "verification": {
+    "file": "audit/verified-peasant-uprisings.json",
+    "high_risk": 9,
+    "confirmed_by_source": 9,
+    "corrected": 1,
+    "unverified": 5
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "batch": 174,
+  "file": "data/content/gk/peasant-uprisings.json",
+  "questions": 45,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for Phulaguri Dhewa, Patharughat and Raijmel.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "the Phulaguri rising came in October 1861",
+      "url": "https://en.wikipedia.org/wiki/Phulaguri_Dhewa",
+      "note": "the infobox says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 3,
+      "claim": "Lieutenant G B Singer was the officer at Phulaguri",
+      "url": "https://en.wikipedia.org/wiki/Phulaguri_Dhewa",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 4,
+      "claim": "poppy cultivation and its tax were at issue",
+      "url": "https://en.wikipedia.org/wiki/Phulaguri_Dhewa",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 11,
+      "claim": "a raijmel is a village assembly",
+      "url": "https://en.wikipedia.org/wiki/Raijmel",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 12,
+      "claim": "the Patharughat firing came on 28 January 1894",
+      "url": "https://en.wikipedia.org/wiki/Patharughat",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 14,
+      "claim": "the Indian Imperial Police opened fire",
+      "url": "https://en.wikipedia.org/wiki/Patharughat",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 22,
+      "claim": "the official count is fifteen dead",
+      "url": "https://en.wikipedia.org/wiki/Patharughat",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 9,
+      "claim": "Patharughat is in Darrang district",
+      "url": "https://en.wikipedia.org/wiki/Patharughat",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 10,
+      "claim": "the raijmel name is used for the 1894 events",
+      "url": "https://en.wikipedia.org/wiki/Raijmel",
+      "note": "the article lists Patharughat 1894",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 9,
+    "confirmed_by_source": 9,
+    "corrected": 1,
+    "unverified": 5
+  },
+  "corrections": [
+    {
+      "q": 22,
+      "kind": "option corrected",
+      "was": "A large number (scores) of people were killed",
+      "now": "Fifteen by the official count, though Assamese accounts put it far higher",
+      "why": "The article gives fifteen dead in the firing. Assamese accounts carry a far larger figure, so the key now states both instead of the vague word scores."
+    },
+    {
+      "q": 26,
+      "kind": "stem corrected",
+      "was": "Did the Phulaguri Dhewa take place in 1894? = No, it took place in 1861",
+      "now": "Did the Phulaguri Dhewa take place in the same year as the Patharughat uprising? = No, 1861",
+      "why": "The stem carried the other uprising year, which the crosscheck flags as rule C. The four options now compare the two years."
+    },
+    {
+      "q": 27,
+      "kind": "stem corrected",
+      "was": "Did the Patharughat uprising take place in 1861? = No, it took place in 1894",
+      "now": "Did the Patharughat uprising take place in the same year as the Phulaguri Dhewa? = No, 1894",
+      "why": "Same defect as Q26."
+    }
+  ],
+  "unverified": [
+    {
+      "q": 1,
+      "claim": "Phulaguri is a village of the Nagaon district",
+      "why": "The article places the event in Nagaon but the fetched text does not describe the village."
+    },
+    {
+      "q": 13,
+      "claim": "the Darrang revenue was raised sharply before 1894",
+      "why": "The revenue settlement is standard in Assam histories but not in the fetched text."
+    },
+    {
+      "q": 18,
+      "claim": "the peasants put their demand in writing",
+      "why": "Not in the fetched text."
+    },
+    {
+      "q": 37,
+      "claim": "dhewa means a mass upheaval",
+      "why": "The sense is standard in Assamese but the article does not gloss the word."
+    },
+    {
+      "q": 42,
+      "claim": "Singer was Magistrate and Assistant Commissioner",
+      "why": "The article gives the name and rank but not the office in that form."
+    }
+  ],
+  "notes": [
+    "No wrong answer. The two dates, the two districts, the officers name, the raijmel and the firing all match the record.",
+    "The dead of Patharughat are fifteen in the official count and far more in Assamese accounts, so that key now carries both."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Patharughat",
+    "https://en.wikipedia.org/wiki/Phulaguri_Dhewa",
+    "https://en.wikipedia.org/wiki/Raijmel"
+  ]
+}

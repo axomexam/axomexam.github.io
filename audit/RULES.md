@@ -248,8 +248,8 @@ missed batch somewhere:
 Measured 2026-12-15:
 
 ```
-audited files            173      8091 questions
-pending files           1199    111764 questions
+audited files            174      8136 questions
+pending files           1198    111719 questions
 total question files    1372    119855 questions
 ```
 
@@ -263,7 +263,7 @@ batch once 100 wrong answers have piled up since the previous push.
 
 ```
 wrong answers since the last push    60 of 100
-batches waiting to be pushed         29   (batches 145 to 173)
+batches waiting to be pushed         30   (batches 145 to 174)
 last push                             8cf09f6d (batch 144)
 ```
 
@@ -672,7 +672,8 @@ Ledger entry shape:
 | 171 | `gk/panchayati-raj-municipalities.json` | 25 | 0 | 18 | 0 | 25 | PASS | OK 25/25 | `report-batch-171.md` |
 | 172 | `gk/partition-bengal-swadeshi.json` | 70 | 1 | 0 | 11 | 70 | PASS | OK 70/70 | `report-batch-172.md` |
 | 173 | `gk/partition-sylhet-referendum.json` | 50 | 0 | 40 | 3 | 50 | PASS | OK 50/50 | `report-batch-173.md` |
-| | **Total** | **8091** | **369** | **1866** | **3123** | **961** | **173/173** | **OK 7580/7590** | |
+| 174 | `gk/peasant-uprisings.json` | 45 | 0 | 39 | 3 | 45 | PASS | OK 45/45 | `report-batch-174.md` |
+| | **Total** | **8136** | **369** | **1905** | **3126** | **1006** | **174/174** | **OK 7625/7635** | |
 
 **Running total: 106 factual errors + 57 structural = 163 counted. 1,302 explanations improved, all in both languages.**
 The first 100 target is met. Batches 1-22 are pushed, and batches 23-30 went in with PR #88.
@@ -792,8 +793,8 @@ tracts`/`hills`, `Taxes`/`tax`, `The military`/`army`, `13`/`thirteen`,
 
 | | Files | Questions |
 |---|---|---|
-| Audited (has a ledger) | **173** | **8,091** |
-| Pending (no ledger) | **1199** | **111,764** |
+| Audited (has a ledger) | **174** | **8,136** |
+| Pending (no ledger) | **1198** | **111,719** |
 | Total | **1372** | **119,855** |
 
 `python3 audit/coverage.py --check` must print `PASS` before a batch is opened
