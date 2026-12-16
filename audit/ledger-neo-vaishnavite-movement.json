@@ -1,0 +1,36 @@
+{
+  "batch": 165,
+  "file": "data/content/gk/neo-vaishnavite-movement.json",
+  "questions": 90,
+  "shape": "question_en/as, answer_en/as, options_en/as[], correct (index), explanation_en/as",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (90/90 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 90,
+    "wrong_found": 1,
+    "fixed": 90,
+    "already_correct": 89,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 24,
+    "question_level_fixes": 6,
+    "explanation_rewrites": 90,
+    "total_corrections": 120,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "One wrong answer counted twice: Gopal Ata belongs to the Kala Samhati, not the Purusha. Twenty four answers did not match their option text, and four negative stems carried positive answers."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ekasarana_Dharma",
+    "https://en.wikipedia.org/wiki/Madhavdev",
+    "https://en.wikipedia.org/wiki/Srimanta_Sankardeva"
+  ],
+  "verification": {
+    "file": "audit/verified-neo-vaishnavite-movement.json",
+    "high_risk": 12,
+    "confirmed_by_source": 12,
+    "corrected": 1,
+    "unverified": 5
+  }
+}
