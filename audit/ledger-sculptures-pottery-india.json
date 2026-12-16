@@ -1,0 +1,41 @@
+{
+ "batch": 199,
+ "file": "data/content/gk/sculptures-pottery-india.json",
+ "questions": 30,
+ "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+ "audited_at": "2026-12-16",
+ "gate": "python3 audit/audit_file.py ... --check -> PASS (29 clean, 1 advisory)",
+ "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+ "positions": "python3 audit/answer_positions.py -> PASS",
+ "removal": "python3 audit/no_removal.py -> PASS (30 questions, 120 options, none removed)",
+ "summary": {
+  "scanned": 30,
+  "wrong_found": 3,
+  "fixed": 30,
+  "already_correct": 0,
+  "removed": 0,
+  "factual_wrong": 3,
+  "structural_fixes": 57,
+  "question_level_fixes": 3,
+  "explanation_rewrites": 30,
+  "total_corrections": 90,
+  "language_fixes": 1,
+  "rebalanced": 0,
+  "note": "Three questions keyed the answer that no such work exists. Q14 asked what the Hindustan Ka Darwaza is, Q17 asked what Khadilkar is, and Q26 asked which sculptor made Woman Bathing. A question whose answer is that the thing does not exist teaches nothing, so all three were rebuilt on the same theme: Buland Darwaza at Fatehpur Sikri, the Triumph of Labour by Debi Prasad Roy Chowdhury, and the Santhal Family by Ramkinkar Baij. Everything else held, including the Dancing Girl in bronze from Mohenjo-daro, the steatite Priest-King, the Sarnath capital in polished Chunar sandstone, the 351 foot Statue of Belief as the tallest Shiva, PGW for the later Vedic and NBPW for the Mahajanapadas, and the women potters of Andro. Fifty seven answers did not match their option text and all 30 explanations were tautologies or under the floor."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Dancing_Girl_of_Mohenjo-daro - bronze, Harappan, National Museum",
+  "https://en.wikipedia.org/wiki/Priest-King_(Mohenjo-daro) - steatite bust",
+  "https://en.wikipedia.org/wiki/Lion_Capital_of_Ashoka - Sarnath, Chunar sandstone, national emblem",
+  "https://en.wikipedia.org/wiki/Statue_of_Belief - 351 ft Shiva at Nathdwara",
+  "https://en.wikipedia.org/wiki/Buland_Darwaza - Fatehpur Sikri, Gujarat victory",
+  "https://en.wikipedia.org/wiki/Debi_Prasad_Roy_Chowdhury - Triumph of Labour, Marina Beach",
+  "https://en.wikipedia.org/wiki/Ramkinkar_Baij - Santhal Family, 1938",
+  "https://en.wikipedia.org/wiki/Painted_Grey_Ware_culture and Northern_Black_Polished_Ware"
+ ],
+ "verification": {
+  "method": "Each sculpture and each pottery type was checked against its article, and the three rebuilt questions were chosen so that the answer is a documented work and maker.",
+  "unverified": 0,
+  "detail": "audit/report-batch-199.md"
+ }
+}

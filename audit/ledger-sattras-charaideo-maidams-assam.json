@@ -1,0 +1,38 @@
+{
+ "batch": 198,
+ "file": "data/content/gk/sattras-charaideo-maidams-assam.json",
+ "questions": 35,
+ "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+ "audited_at": "2026-12-16",
+ "gate": "python3 audit/audit_file.py ... --check -> PASS (34 clean, 1 advisory)",
+ "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+ "positions": "python3 audit/answer_positions.py -> PASS",
+ "removal": "python3 audit/no_removal.py -> PASS (35 questions, 140 options, none removed)",
+ "summary": {
+  "scanned": 35,
+  "wrong_found": 3,
+  "fixed": 35,
+  "already_correct": 0,
+  "removed": 0,
+  "factual_wrong": 3,
+  "structural_fixes": 58,
+  "question_level_fixes": 6,
+  "explanation_rewrites": 33,
+  "total_corrections": 97,
+  "language_fixes": 1,
+  "rebalanced": 0,
+  "note": "Three wrong answers. Q10 placed the Samaguri Sattra near Majuli at Nagaon, when it is on Majuli itself, the mask making house of the island. Q17 asked for a Sattra on the south bank near Jorhat and then keyed a pair it called Majuli, and Madhupur is in Cooch Behar, so the question now asks which pair is on Majuli and keys Dakhinpat and Samaguri. Q33 asked about a Nirvana style of worship that no source carries, and now asks which Ahom king set up the Auniati Sattra, which is Jayadhwaj Singha in 1653. Q25 printed 2024 in the stem while the options were years, and Q6 called the offered pair the oldest Sattra when they are only among the oldest, so both stems were narrowed. Fifty eight answers did not match their option text and thirty three explanations were tautologies or under the floor."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Auniati_Satra - established 1653 on the initiative of Jayadhwaj Singha, first Satradhikar Niranjana Deva Goswami, first satra under royal patronage, one of the four rajsatras",
+  "https://en.wikipedia.org/wiki/Dakhinpat_Satra - established 1654 by Banamali Dev Goswami under Jayadhwaj Singha, south-east corner of Majuli",
+  "https://en.wikipedia.org/wiki/Majuli - Sattra cluster, Raas, mask making",
+  "https://en.wikipedia.org/wiki/Moidam - Ahom burial mounds, UNESCO 2024",
+  "https://en.wikipedia.org/wiki/Sukapha - first Ahom king, buried at Charaideo"
+ ],
+ "verification": {
+  "method": "The Auniati and Dakhinpat articles were read for founders and dates, which settled Q33 and Q17, and the Majuli and Moidam articles for the Raas, the masks and the 2024 listing.",
+  "unverified": 0,
+  "detail": "audit/report-batch-198.md"
+ }
+}
