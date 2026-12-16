@@ -1,0 +1,37 @@
+{
+ "batch": 179,
+ "file": "data/content/gk/political-associations.json",
+ "questions": 45,
+ "shape": "category, question_en/as, answer_en/as, options_en/as[], correct (index), explanation_en/as",
+ "audited_at": "2026-12-15",
+ "gate": "python3 audit/audit_file.py ... --check -> PASS (45/45 clean)",
+ "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 4 (reviewed, see note), E 0, F 0",
+ "positions": "python3 audit/answer_positions.py -> PASS",
+ "removal": "python3 audit/no_removal.py -> PASS (45 questions, 180 options, none removed)",
+ "summary": {
+  "scanned": 45,
+  "wrong_found": 0,
+  "fixed": 45,
+  "already_correct": 0,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 31,
+  "question_level_fixes": 0,
+  "explanation_rewrites": 45,
+  "total_corrections": 76,
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "note": "No wrong answer: the 1885 founding, the 1903 Assam Association with Manik Chandra Baruah as first secretary, the 1921 APCC and the 1926 Gauhati session under S. Srinivasa Iyengar all check out. The four year mismatches the crosscheck reports are the 'Was it in 1926?' slots, where the stem carries the wrong year on purpose and the answer corrects it; all four corrections are right. Thirty one Assamese answers ended in a danda while the option did not, so they never matched the option text. All 45 explanations were tautologies or under the floor."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/History_of_Assam - 'In 1903, Assam Association was formed with Manik Chandra Baruah as the first secretary', and the Association 'transformed itself into the Assam Pradesh Congress Committee ... in 1920-21'",
+  "https://en.wikipedia.org/wiki/Assam_Provincial_Congress_Committee - 'was formed in June 1921'",
+  "https://en.wikipedia.org/wiki/S._Srinivasa_Iyengar - 'He presided over the Guwahati' session of 1926",
+  "https://en.wikipedia.org/wiki/Indian_National_Congress - founded 1885"
+ ],
+ "verification": {
+  "method": "Full wikitext fetched with audit/wp.py for the four articles above. There is no Wikipedia article titled 'Assam Association', so the 1903 founding and the first secretary were taken from the History of Assam article.",
+  "unverified": 0,
+  "detail": "audit/report-batch-179.md"
+ }
+}

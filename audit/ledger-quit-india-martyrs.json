@@ -1,0 +1,37 @@
+{
+ "batch": 187,
+ "file": "data/content/gk/quit-india-martyrs.json",
+ "questions": 60,
+ "shape": "category, question_en/as, answer_en/as, options_en/as[], correct (index), explanation_en/as",
+ "audited_at": "2026-12-15",
+ "gate": "python3 audit/audit_file.py ... --check -> PASS (56 clean, 4 advisory)",
+ "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 4 reviewed, E 0, F 0",
+ "positions": "python3 audit/answer_positions.py -> PASS",
+ "removal": "python3 audit/no_removal.py -> PASS (60 questions, 240 options, none removed)",
+ "summary": {
+  "scanned": 60,
+  "wrong_found": 6,
+  "fixed": 60,
+  "already_correct": 0,
+  "removed": 0,
+  "factual_wrong": 6,
+  "structural_fixes": 27,
+  "question_level_fixes": 8,
+  "explanation_rewrites": 60,
+  "total_corrections": 95,
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "note": "Bhogeswari Phukanani was of Nagaon district, not Kamrup: the article has her born there in 1885 and active in Berhampur, Babajia and Barpujia, all in Nagaon, so four questions carried the wrong district. Kushal Konwar was hanged in Jorhat jail at 4.30 am on 15 June 1943, not tortured to death or starved, and nothing links him to railway work, so that slot now asks about his clerkship at the Balijan Tea Estate. Gohpur has been in Biswanath district since 2015, not Sonitpur. The Assamese rendering of Do or Die is kari moru, mori moru, and the old transliteration was not Assamese at all. Twenty seven answers did not match their option text."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Bhogeswari_Phukanani - born in Nagaon district 1885, active in Berhampur, Babajia and Barpujia in Nagaon, shot 20 September 1942",
+  "https://en.wikipedia.org/wiki/Kushal_Konwar - 'At dawn on 15 June 1943 at 4:30 am, Kushal Konwar was hanged in Jorhat Jail', clerk at the Balijan Tea Estate, train derailed near Sarupathar 10 October 1942",
+  "https://en.wikipedia.org/wiki/Kanaklata_Barua - born 22 December 1924, shot 20 September 1942 while leading a procession with the national flag",
+  "https://en.wikipedia.org/wiki/Biswanath_district - 'created amalgamating Gohpur and most part of Biswanath Sub division on earlier Sonitpur district'"
+ ],
+ "verification": {
+  "method": "The three martyr biographies were read in full from Wikipedia wikitext, and the district of Gohpur was settled from the Biswanath district article. The four crosscheck year flags are the deliberate wrong years in negative stems, so they stay.",
+  "unverified": 0,
+  "detail": "audit/report-batch-187.md"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "batch": 184,
+ "file": "data/content/gk/pre-proto-history.json",
+ "questions": 25,
+ "shape": "category, question_en/as, answer_en/as, options_en/as[], correct (index), explanation_en/as",
+ "audited_at": "2026-12-15",
+ "gate": "python3 audit/audit_file.py ... --check -> PASS (25/25 clean)",
+ "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+ "positions": "python3 audit/answer_positions.py -> PASS",
+ "removal": "python3 audit/no_removal.py -> PASS (25 questions, 100 options, none removed)",
+ "summary": {
+  "scanned": 25,
+  "wrong_found": 0,
+  "fixed": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 25,
+  "question_level_fixes": 0,
+  "explanation_rewrites": 25,
+  "total_corrections": 50,
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "note": "No wrong answer. Daojali Hading is in Dima Hasao and is dated to about 2,700 years before present, and Madan Kamdev does run from the 9th to the 10th century under the Palas, both as the file had them. Twenty five answer fields did not match the option they pointed at, five of them on the English side and twenty on the Assamese, and the Assamese pair for Sarutaru was spelled two ways. All 25 explanations were tautologies or under the floor."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Daojali_Hading - 'a Neolithic site in Dima Hasao District of Assam', excavated 1961-63, 'dated to about 2,700 years before present'",
+  "https://en.wikipedia.org/wiki/Madan_Kamdev - 'dates back to the 9th and 10th century A.D. ... dated back to the Pala dynasty'",
+  "https://en.wikipedia.org/wiki/Ambari",
+  "https://en.wikipedia.org/wiki/Kamrupa"
+ ],
+ "verification": {
+  "method": "Full wikitext fetched with audit/wp.py for Daojali Hading and Madan Kamdev, the two claims with a date attached. Bhaitbari and Ambari have no article, so those entries were left on the figures the file carried and no change was made to them.",
+  "unverified": 0,
+  "detail": "audit/report-batch-184.md"
+ }
+}

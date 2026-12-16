@@ -1,0 +1,37 @@
+{
+ "batch": 188,
+ "file": "data/content/gk/ramsar-endemic-flora-fauna-assam.json",
+ "questions": 26,
+ "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+ "audited_at": "2026-12-15",
+ "gate": "python3 audit/audit_file.py ... --check -> PASS (26/26 clean)",
+ "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+ "positions": "python3 audit/answer_positions.py -> PASS",
+ "removal": "python3 audit/no_removal.py -> PASS (26 questions, 104 options, none removed)",
+ "summary": {
+  "scanned": 26,
+  "wrong_found": 3,
+  "fixed": 26,
+  "already_correct": 0,
+  "removed": 0,
+  "factual_wrong": 3,
+  "structural_fixes": 0,
+  "question_level_fixes": 7,
+  "explanation_rewrites": 26,
+  "total_corrections": 33,
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "note": "The Bengal florican is a grassland bird and is not on the Deepor Beel list, which carries the greater adjutant, the lesser adjutant, the spot-billed pelican and Baer's pochard, so the pelican took its place. The sambar, not the barasingha, is the largest deer in India and it occurs in Assam. Three questions called a species endemic when it is only resident, the dolphin in the Brahmaputra, the river fish and the two butterflies, so the wording was corrected. Kaziranga carries moist deciduous and semi-evergreen forest, not wet evergreen. Assam still has exactly one Ramsar site, Deepor Beel, listed on 19 August 2002."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_Ramsar_sites_in_India - Assam 1, Deepor Beel, 19 August 2002",
+  "https://en.wikipedia.org/wiki/Deepor_Beel - Kamrup Metropolitan district, 13 km south-west of Guwahati, greater adjutant, lesser adjutant, spot-billed pelican, Baer's pochard",
+  "https://en.wikipedia.org/wiki/Barasingha",
+  "https://en.wikipedia.org/wiki/Sambar_deer"
+ ],
+ "verification": {
+  "method": "The Ramsar list and the Deepor Beel article were read in full for the site count and the species list. The deer claim was settled against the two species articles.",
+  "unverified": 0,
+  "detail": "audit/report-batch-188.md"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "batch": 196,
+ "file": "data/content/gk/sankardev-madhavdev-works.json",
+ "questions": 37,
+ "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+ "audited_at": "2026-12-15",
+ "gate": "python3 audit/audit_file.py ... --check -> PASS (37/37 clean)",
+ "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+ "positions": "python3 audit/answer_positions.py -> PASS",
+ "removal": "python3 audit/no_removal.py -> PASS (37 questions, 148 options, none removed)",
+ "summary": {
+  "scanned": 37,
+  "wrong_found": 0,
+  "fixed": 26,
+  "already_correct": 11,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "question_level_fixes": 3,
+  "explanation_rewrites": 23,
+  "total_corrections": 26,
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "note": "No wrong answer. The name of Q20's work was mangled into Janam Rash and is Janma Rahasya, Madhavdev's poem on Krishna's birth, so the question was corrected. Q23 and Q24 called the Kirtan Ghosha and the Gunamala the same text; the Gunamala is the condensed garland drawn from the Kirtan Ghosha, and both options now say so. Twenty three explanations were tautologies or under the floor, and Q18 was lengthened a second time to clear the floor in Assamese. Everything else held: 1449 at Bordowa, the 26 kirtans, Narayan Kirtan first, Chinhayatra as the first Ankiya Naat, Madhavdev 1489-1596, the 746 verses of the Naam Ghosha, Anadi Patana, Bhatimas, Kansa Vadha and Patni Prasad."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Srimanta_Sankardev - 1449-1568, Bordowa, Kirtan Ghosha, Ankiya Naat, Bhaona, Sattra",
+  "https://en.wikipedia.org/wiki/Madhavdev - 1489-1596, Naam Ghosha, Janma Rahasya, Anadi Patana, Bhatima",
+  "https://en.wikipedia.org/wiki/Kirtan_Ghosha",
+  "https://en.wikipedia.org/wiki/Borgeet",
+  "https://en.wikipedia.org/wiki/Sattriya"
+ ],
+ "verification": {
+  "method": "The two saint articles were read for dates, works and the sattra institutions, and the Kirtan Ghosha and Borgeet articles for the structure and the split between the two composers.",
+  "unverified": 0,
+  "detail": "audit/report-batch-196.md"
+ }
+}

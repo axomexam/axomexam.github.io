@@ -1,0 +1,37 @@
+{
+ "batch": 182,
+ "file": "data/content/gk/poverty-inequality-unemployment-india.json",
+ "questions": 35,
+ "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+ "audited_at": "2026-12-15",
+ "gate": "python3 audit/audit_file.py ... --check -> PASS (34 clean, 1 advisory)",
+ "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+ "positions": "python3 audit/answer_positions.py -> PASS",
+ "removal": "python3 audit/no_removal.py -> PASS (35 questions, 140 options, none removed)",
+ "summary": {
+  "scanned": 35,
+  "wrong_found": 1,
+  "fixed": 22,
+  "already_correct": 13,
+  "removed": 0,
+  "factual_wrong": 1,
+  "structural_fixes": 1,
+  "question_level_fixes": 2,
+  "explanation_rewrites": 22,
+  "total_corrections": 25,
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "note": "Q2 gave the Tendulkar line as 33 rupees rural and 47 urban. Those are not Tendulkar's figures: at 2011-12 prices Tendulkar gives 27 and 33, while 32 and 47 are the Rangarajan line of 2014. The stem now names Rangarajan and the option carries his 32 and 47. Q32 printed the answer inside the stem, because the stem listed the dimensions with the answer first, so the list is gone. Twenty two explanations were tautologies or under the floor."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Poverty_in_India - 'The new poverty threshold for rural areas was fixed at Rs 972 per month or Rs 32 per day. For urban areas ... Rs 1407 per month or Rs 47 per day', Tendulkar 21.9 per cent in 2011-12 and 29.6 per cent in 2009-10",
+  "https://en.wikipedia.org/wiki/Multidimensional_Poverty_Index - three dimensions and 12 indicators",
+  "https://en.wikipedia.org/wiki/Gini_coefficient",
+  "https://en.wikipedia.org/wiki/Periodic_Labour_Force_Survey"
+ ],
+ "verification": {
+  "method": "Full wikitext fetched with audit/wp.py for Poverty in India and the Multidimensional Poverty Index; the per-day figures for both committees were read from the same article so the two lines could be told apart.",
+  "unverified": 0,
+  "detail": "audit/report-batch-182.md"
+ }
+}

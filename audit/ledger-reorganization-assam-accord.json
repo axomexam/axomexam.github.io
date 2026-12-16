@@ -1,0 +1,39 @@
+{
+ "batch": 190,
+ "file": "data/content/gk/reorganization-assam-accord.json",
+ "questions": 50,
+ "shape": "category, question_en/as, answer_en/as, options_en/as[], correct (index), explanation_en/as",
+ "audited_at": "2026-12-15",
+ "gate": "python3 audit/audit_file.py ... --check -> PASS (42 clean, 8 advisory)",
+ "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 2 reviewed, E 0, F 0",
+ "positions": "python3 audit/answer_positions.py -> PASS",
+ "removal": "python3 audit/no_removal.py -> PASS (50 questions, 200 options, none removed)",
+ "summary": {
+  "scanned": 50,
+  "wrong_found": 0,
+  "fixed": 50,
+  "already_correct": 0,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 29,
+  "question_level_fixes": 9,
+  "explanation_rewrites": 50,
+  "total_corrections": 88,
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "note": "No wrong answer. Sylhet in 1947, Nagaland on 1 December 1963, Meghalaya on 21 January 1972, the capital moving from Shillong to Dispur, 25 March 1971 as the base date, ten years off the rolls for the 1966 to 1971 arrivals, Rajiv Gandhi on 15 August 1985 and the AGP in December 1985 are all as the file had them. Nine true or false stems printed their own answer, because the words True or false sat in the stem, so each now opens with 'Is this statement correct?'. Twenty nine answers did not match their option text and all 50 explanations were tautologies or under the floor. The two crosscheck year flags are the deliberate wrong years in Q34 and Q35."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Assam_Accord - 15 August 1985, 25 March 1971, 1966 and 1971 categories, ten years off the rolls",
+  "https://en.wikipedia.org/wiki/Assam_Movement - 1979 to 1985, AASU and AAGSP",
+  "https://en.wikipedia.org/wiki/Sylhet_referendum,_1947",
+  "https://en.wikipedia.org/wiki/Meghalaya - state on 21 January 1972",
+  "https://en.wikipedia.org/wiki/Nagaland - state on 1 December 1963",
+  "https://en.wikipedia.org/wiki/Asom_Gana_Parishad"
+ ],
+ "verification": {
+  "method": "The Accord and the movement articles were read for the dates and the three categories of entrant, and the state formation dates were checked against the Meghalaya, Nagaland and Sylhet referendum articles.",
+  "unverified": 0,
+  "detail": "audit/report-batch-190.md"
+ }
+}

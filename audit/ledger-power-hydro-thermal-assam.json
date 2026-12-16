@@ -1,0 +1,37 @@
+{
+ "batch": 183,
+ "file": "data/content/gk/power-hydro-thermal-assam.json",
+ "questions": 26,
+ "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+ "audited_at": "2026-12-15",
+ "gate": "python3 audit/audit_file.py ... --check -> PASS (25 clean, 1 advisory)",
+ "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+ "positions": "python3 audit/answer_positions.py -> PASS (A 7, B 9, C 5, D 5)",
+ "removal": "python3 audit/no_removal.py -> PASS (26 questions, 104 options, none removed)",
+ "summary": {
+  "scanned": 26,
+  "wrong_found": 3,
+  "fixed": 22,
+  "already_correct": 4,
+  "removed": 0,
+  "factual_wrong": 3,
+  "structural_fixes": 4,
+  "question_level_fixes": 4,
+  "explanation_rewrites": 22,
+  "total_corrections": 26,
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "note": "The APGCL project pages settled the numbers. Namrup Thermal Power Station is 41 MW, not 226 MW, and the 98.4 MW next door belongs to the Namrup Replacement project. Coal from Makum goes to NTPC's Bongaigaon plant, not to a Margherita plant, so Q24 pointed at the wrong station. There is no Chandrapur thermal project in Assam on the APGCL list, so that slot now asks how many 250 MW units Bongaigaon has. APGCL's own stations add to about 406 MW, so the 600 to 700 MW figure became about 400 MW. The Umtru commissioning year could not be sourced anywhere, so the slot now asks the dam type at Karbi Langpi, which the project page states."
+ },
+ "sources": [
+  "https://www.apgcl.org/en/projects/hydro-plants - Karbi Langpi 2x50 MW, West Karbi Anglong, 125 km from Guwahati, concrete gravity dam with gated spillways, 4,430 m tunnel",
+  "https://www.apgcl.org/en/projects/thermal-plants - NTPS 41 MW gas, Dibrugarh; NRPP 98.4 MW combined cycle from 16-07-2021; Lakwa 97.2 MW, Charaideo; LRPP 69.76 MW",
+  "https://en.wikipedia.org/wiki/Bongaigaon_Thermal_Power_Station - 3x250 MW at Salakati, Kokrajhar, coal from Makum mines at Margherita",
+  "https://en.wikipedia.org/wiki/List_of_power_stations_in_India - Umiam-Umtru listed in the Khasi Hills"
+ ],
+ "verification": {
+  "method": "Wikipedia wikitext via audit/wp.py for Bongaigaon and the power station list, then the official APGCL project pages fetched directly for the Assam-specific capacities, since Wikipedia carries no article for Karbi Langpi, Namrup or Lakwa.",
+  "unverified": 0,
+  "detail": "audit/report-batch-183.md"
+ }
+}

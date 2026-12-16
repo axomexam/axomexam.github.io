@@ -1,0 +1,41 @@
+{
+ "batch": 186,
+ "file": "data/content/gk/prehistoric-stone-age.json",
+ "questions": 51,
+ "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+ "audited_at": "2026-12-15",
+ "gate": "python3 audit/audit_file.py ... --check -> PASS (50 clean, 1 advisory)",
+ "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+ "positions": "python3 audit/answer_positions.py -> PASS",
+ "removal": "python3 audit/no_removal.py -> PASS (51 questions, 204 options, none removed)",
+ "summary": {
+  "scanned": 51,
+  "wrong_found": 0,
+  "fixed": 40,
+  "already_correct": 11,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "question_level_fixes": 0,
+  "explanation_rewrites": 40,
+  "total_corrections": 40,
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "note": "No wrong answer in the file. Foote at Pallavaram in 1863, Attirampakkam at about 1.5 million years, Bhimbetka by Wakankar in 1957-58, Koldihwa for the earliest rice, Kayatha as the earliest central Indian Chalcolithic, all as the keys had them. Forty explanations were tautologies or under the floor, among them the Levallois prepared core, why bone replaced stone at Chirand, and what the ash mounds at Utnur actually record."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Robert_Bruce_Foote - Pallavaram handaxe, 1863",
+  "https://en.wikipedia.org/wiki/Attirampakkam - Lower Palaeolithic dating",
+  "https://en.wikipedia.org/wiki/Bhimbetka_rock_shelters - Wakankar, Raisen district",
+  "https://en.wikipedia.org/wiki/Mehrgarh - wheat and barley, sheep and goat",
+  "https://en.wikipedia.org/wiki/Burzahom - pit dwellings and dog burials",
+  "https://en.wikipedia.org/wiki/Chirand - bone tools",
+  "https://en.wikipedia.org/wiki/Koldihwa - earliest rice",
+  "https://en.wikipedia.org/wiki/Ahar-Banas_culture - Banas valley, copper smelting"
+ ],
+ "verification": {
+  "method": "The dated and attributed claims were checked against the Wikipedia articles for Foote, Attirampakkam, Bhimbetka, Mehrgarh, Burzahom, Chirand, Koldihwa and the Ahar-Banas culture. The culture names and pottery types were left as the file carried them.",
+  "unverified": 0,
+  "detail": "audit/report-batch-186.md"
+ }
+}

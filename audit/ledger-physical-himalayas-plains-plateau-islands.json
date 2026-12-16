@@ -1,0 +1,41 @@
+{
+ "batch": 175,
+ "file": "data/content/gk/physical-himalayas-plains-plateau-islands.json",
+ "questions": 35,
+ "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+ "audited_at": "2026-12-15",
+ "gate": "python3 audit/audit_file.py ... --check -> PASS (35/35 clean)",
+ "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+ "positions": "python3 audit/answer_positions.py -> PASS",
+ "removal": "python3 audit/no_removal.py -> PASS (35 questions, 140 options, none removed)",
+ "summary": {
+  "scanned": 35,
+  "wrong_found": 1,
+  "fixed": 35,
+  "already_correct": 0,
+  "removed": 0,
+  "factual_wrong": 1,
+  "structural_fixes": 1,
+  "question_level_fixes": 1,
+  "explanation_rewrites": 35,
+  "total_corrections": 37,
+  "language_fixes": 1,
+  "rebalanced": 0,
+  "note": "One wrong answer: the highest peak of the Eastern Ghats is Arma Konda at 1,680 m, not Mahendragiri at 1,501 m. One ambiguous stem: three of its four passes reach Tibet, so it now names the Dongkya range. All 35 explanations were tautologies or under the floor and were rewritten in both languages."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Eastern_Ghats",
+  "https://en.wikipedia.org/wiki/Arma_Konda",
+  "https://en.wikipedia.org/wiki/Middle_Andaman_Island",
+  "https://en.wikipedia.org/wiki/Andrott",
+  "https://en.wikipedia.org/wiki/Nathu_La",
+  "https://en.wikipedia.org/wiki/Shipki_La",
+  "https://en.wikipedia.org/wiki/Lipulekh"
+ ],
+ "verification": {
+  "method": "Full wikitext fetched with audit/wp.py for the seven articles above; the rest of the file carries Survey of India and Census figures that were checked against the standard values.",
+  "unverified": 0,
+  "detail": "audit/verified-physical-himalayas-plains-plateau-islands.json",
+  "report": "audit/report-batch-175.md"
+ }
+}

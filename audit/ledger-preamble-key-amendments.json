@@ -1,0 +1,38 @@
+{
+ "batch": 185,
+ "file": "data/content/gk/preamble-key-amendments.json",
+ "questions": 25,
+ "shape": "category, question_en/as, answer_en/as, options_en/as[], correct (index), explanation_en/as",
+ "audited_at": "2026-12-15",
+ "gate": "python3 audit/audit_file.py ... --check -> PASS (25/25 clean)",
+ "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 1 reviewed, E 1 reviewed, F 0",
+ "positions": "python3 audit/answer_positions.py -> PASS",
+ "removal": "python3 audit/no_removal.py -> PASS (25 questions, 100 options, none removed)",
+ "summary": {
+  "scanned": 25,
+  "wrong_found": 0,
+  "fixed": 18,
+  "already_correct": 7,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 13,
+  "question_level_fixes": 0,
+  "explanation_rewrites": 19,
+  "total_corrections": 32,
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "note": "Every amendment number checked out: 42nd for the Preamble words and the duties, 44th for the right to property, 52nd for defection, 61st for the vote at 18, 73rd and 74th for the local bodies, 86th for Article 21A and the eleventh duty, 101st for GST, 103rd for EWS and 106th for women's reservation. Thirteen Assamese answers carried a danda the option did not, or used a different notation for the article, so they never matched the option text. The crosscheck flags on Q24 are the deliberate wrong year in a TRUE or FALSE stem."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Preamble_to_the_Constitution_of_India - Objective Resolution, 42nd Amendment words",
+  "https://en.wikipedia.org/wiki/Forty-second_Amendment_of_the_Constitution_of_India",
+  "https://en.wikipedia.org/wiki/Forty-fourth_Amendment_of_the_Constitution_of_India",
+  "https://en.wikipedia.org/wiki/Fundamental_Duties_of_India",
+  "https://en.wikipedia.org/wiki/One_hundred_and_sixth_Amendment_of_the_Constitution_of_India"
+ ],
+ "verification": {
+  "method": "Amendment numbers and article numbers were read against the Wikipedia articles for the Preamble, the 42nd and 44th amendments, the Fundamental Duties and the 106th amendment.",
+  "unverified": 0,
+  "detail": "audit/report-batch-185.md"
+ }
+}
