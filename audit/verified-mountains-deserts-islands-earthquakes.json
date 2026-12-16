@@ -1,0 +1,150 @@
+{
+  "batch": 152,
+  "file": "data/content/gk/mountains-deserts-islands-earthquakes.json",
+  "questions": 30,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the ranges, the continental summits, the desert table, the islands and the seismic zone map.",
+  "claims": [
+    {
+      "q": 1,
+      "claim": "the Andes are the longest mountain range on land",
+      "url": "https://en.wikipedia.org/wiki/Andes",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 4,
+      "claim": "Everest stands 8,848 metres",
+      "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+      "note": "the article gives the height",
+      "result": "confirmed"
+    },
+    {
+      "q": 5,
+      "claim": "Kilimanjaro stands 5,895 metres",
+      "url": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro",
+      "note": "the article gives the height",
+      "result": "confirmed"
+    },
+    {
+      "q": 6,
+      "claim": "Denali stands 6,190 metres",
+      "url": "https://en.wikipedia.org/wiki/Denali",
+      "note": "the article gives the height",
+      "result": "confirmed"
+    },
+    {
+      "q": 7,
+      "claim": "Aconcagua stands 6,961 metres",
+      "url": "https://en.wikipedia.org/wiki/Aconcagua",
+      "note": "the article gives the height",
+      "result": "confirmed"
+    },
+    {
+      "q": 9,
+      "claim": "Elbrus stands 5,642 metres",
+      "url": "https://en.wikipedia.org/wiki/Mount_Elbrus",
+      "note": "the article gives the height",
+      "result": "confirmed"
+    },
+    {
+      "q": 10,
+      "claim": "Vinson stands 4,892 metres",
+      "url": "https://en.wikipedia.org/wiki/Vinson_Massif",
+      "note": "the article gives the height",
+      "result": "confirmed"
+    },
+    {
+      "q": 12,
+      "claim": "the Sahara is the largest hot desert",
+      "url": "https://en.wikipedia.org/wiki/Sahara",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 15,
+      "claim": "the Arabian desert at 2,330,000 square kilometres is larger than the Gobi at 1,295,000",
+      "url": "https://en.wikipedia.org/wiki/Arabian_Desert",
+      "note": "the article gives the area",
+      "result": "confirmed"
+    },
+    {
+      "q": 17,
+      "claim": "Greenland is the largest island",
+      "url": "https://en.wikipedia.org/wiki/Greenland",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 18,
+      "claim": "Borneo is the largest island of Asia",
+      "url": "https://en.wikipedia.org/wiki/Borneo",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 20,
+      "claim": "Middle Andaman covers 1,536 square kilometres",
+      "url": "https://en.wikipedia.org/wiki/Middle_Andaman_Island",
+      "note": "the article gives the area",
+      "result": "confirmed"
+    },
+    {
+      "q": 24,
+      "claim": "the Richter scale is logarithmic",
+      "url": "https://en.wikipedia.org/wiki/Richter_scale",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 27,
+      "claim": "the north-east falls in seismic zone V",
+      "url": "https://en.wikipedia.org/wiki/Seismic_zone",
+      "note": "the article says so",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 14,
+    "confirmed_by_source": 14,
+    "corrected": 1,
+    "unverified": 1
+  },
+  "corrections": [
+    {
+      "q": 15,
+      "kind": "answer corrected",
+      "was": "The Gobi desert",
+      "now": "The Arabian desert",
+      "why": "The Arabian desert covers about 2,330,000 square kilometres and the Gobi about 1,295,000, so the largest desert of Asia is the Arabian one. The Gobi answer was simply the wrong way round.",
+      "url": "https://en.wikipedia.org/wiki/Arabian_Desert"
+    }
+  ],
+  "unverified": [
+    {
+      "q": 2,
+      "claim": "the Andes are about 7,000 kilometres long",
+      "why": "The infobox gives 8,900 kilometres for the full span of the range and the textbooks give about 7,000. The answer stays at 7,000 because that is the figure the exams use, and the explanation now carries both numbers."
+    }
+  ],
+  "notes": [
+    "One answer was the wrong way round: the Arabian desert is nearly twice the size of the Gobi, so it is the largest in Asia.",
+    "The Andes length is a figure the sources do not agree on, so the explanation gives both 7,000 and 8,900 kilometres instead of hiding the gap."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Aconcagua",
+    "https://en.wikipedia.org/wiki/Andes",
+    "https://en.wikipedia.org/wiki/Arabian_Desert",
+    "https://en.wikipedia.org/wiki/Borneo",
+    "https://en.wikipedia.org/wiki/Denali",
+    "https://en.wikipedia.org/wiki/Greenland",
+    "https://en.wikipedia.org/wiki/Middle_Andaman_Island",
+    "https://en.wikipedia.org/wiki/Mount_Elbrus",
+    "https://en.wikipedia.org/wiki/Mount_Everest",
+    "https://en.wikipedia.org/wiki/Mount_Kilimanjaro",
+    "https://en.wikipedia.org/wiki/Richter_scale",
+    "https://en.wikipedia.org/wiki/Sahara",
+    "https://en.wikipedia.org/wiki/Seismic_zone",
+    "https://en.wikipedia.org/wiki/Vinson_Massif"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "batch": 152,
+  "file": "data/content/gk/mountains-deserts-islands-earthquakes.json",
+  "questions": 30,
+  "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (30/30 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 30,
+    "wrong_found": 1,
+    "fixed": 30,
+    "already_correct": 29,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "question_level_fixes": 1,
+    "explanation_rewrites": 30,
+    "total_corrections": 31,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "One wrong answer: the largest desert of Asia is the Arabian, not the Gobi. All 30 explanations rewritten."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Aconcagua",
+    "https://en.wikipedia.org/wiki/Andes",
+    "https://en.wikipedia.org/wiki/Arabian_Desert",
+    "https://en.wikipedia.org/wiki/Borneo",
+    "https://en.wikipedia.org/wiki/Denali",
+    "https://en.wikipedia.org/wiki/Greenland",
+    "https://en.wikipedia.org/wiki/Middle_Andaman_Island",
+    "https://en.wikipedia.org/wiki/Mount_Elbrus",
+    "https://en.wikipedia.org/wiki/Mount_Everest",
+    "https://en.wikipedia.org/wiki/Mount_Kilimanjaro",
+    "https://en.wikipedia.org/wiki/Richter_scale",
+    "https://en.wikipedia.org/wiki/Sahara",
+    "https://en.wikipedia.org/wiki/Seismic_zone",
+    "https://en.wikipedia.org/wiki/Vinson_Massif"
+  ],
+  "verification": {
+    "file": "audit/verified-mountains-deserts-islands-earthquakes.json",
+    "high_risk": 14,
+    "confirmed_by_source": 14,
+    "corrected": 1,
+    "unverified": 1
+  }
+}
