@@ -1,0 +1,39 @@
+{
+ "batch": 201,
+ "file": "data/content/gk/sixth-schedule-autonomous-councils.json",
+ "questions": 25,
+ "shape": "category, question_en/as, answer_en/as, options_en/as[], correct (index), explanation_en/as",
+ "audited_at": "2026-12-16",
+ "gate": "python3 audit/audit_file.py ... --check -> PASS (24 clean, 1 advisory)",
+ "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 1 reviewed, F 0",
+ "positions": "python3 audit/answer_positions.py -> PASS",
+ "removal": "python3 audit/no_removal.py -> PASS (25 questions, 100 options, none removed)",
+ "summary": {
+  "scanned": 25,
+  "wrong_found": 0,
+  "fixed": 25,
+  "already_correct": 1,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 18,
+  "question_level_fixes": 1,
+  "explanation_rewrites": 24,
+  "total_corrections": 43,
+  "language_fixes": 2,
+  "rebalanced": 0,
+  "note": "No wrong answer. Q20 printed the three states it asked about in the stem, one of them the answer, so it now reads which of these states is not covered. Eighteen answers did not match their option text in Assamese and twenty four explanations were tautologies or under the floor. Every fact held: the Schedule read with Articles 244(2) and 275(1), four states today with Ladakh asking, reserved forests outside council control, Karbi Anglong and Dima Hasao and BTAD as the three Assam areas, BTC in 2003 under the Bodo Accord, Upendra Nath Brahma as Bodofa, the Deori, Mising, Tiwa and Rabha Hasong councils under state acts, and Nagaland under Article 371A. The one crosscheck E flag on Q20 is the not-covered question keying the state that is not covered, which is what the question asks."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Sixth_Schedule_to_the_Constitution_of_India - Articles 244(2) and 275(1), four states, subjects, reserved forests excluded",
+  "https://en.wikipedia.org/wiki/Bodoland_Territorial_Council - 2003 Bodo Accord, BTAD, renamed Bodoland Territorial Region in 2020",
+  "https://en.wikipedia.org/wiki/Karbi_Anglong_Autonomous_Council - Diphu, 26 members",
+  "https://en.wikipedia.org/wiki/Dima_Hasao_district - North Cachar Hills until 2010",
+  "https://en.wikipedia.org/wiki/Upendra_Nath_Brahma - Bodofa, died 1990",
+  "https://en.wikipedia.org/wiki/All_Bodo_Students_Union - led the statehood movement"
+ ],
+ "verification": {
+  "method": "The Sixth Schedule article was read for the articles, the state list and the excluded forests, and the BTC, KAAC and Dima Hasao pages for the dates and names.",
+  "unverified": 0,
+  "detail": "audit/report-batch-201.md"
+ }
+}

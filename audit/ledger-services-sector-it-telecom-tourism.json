@@ -1,0 +1,41 @@
+{
+ "batch": 200,
+ "file": "data/content/gk/services-sector-it-telecom-tourism.json",
+ "questions": 35,
+ "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+ "audited_at": "2026-12-16",
+ "gate": "python3 audit/audit_file.py ... --check -> PASS (32 clean, 3 advisory)",
+ "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+ "positions": "python3 audit/answer_positions.py -> PASS",
+ "removal": "python3 audit/no_removal.py -> PASS (35 questions, 140 options, none removed)",
+ "summary": {
+  "scanned": 35,
+  "wrong_found": 2,
+  "fixed": 35,
+  "already_correct": 0,
+  "removed": 0,
+  "factual_wrong": 2,
+  "structural_fixes": 65,
+  "question_level_fixes": 2,
+  "explanation_rewrites": 30,
+  "total_corrections": 97,
+  "language_fixes": 2,
+  "rebalanced": 0,
+  "note": "Two wrong answers. Q34 keyed 1967 as the year the Union Ministry of Tourism was created as a separate ministry, but 1967 is only the year the Tourism and Civil Aviation portfolio appears; the independent Ministry of Tourism was separated from culture in 2002, which is what the question asks, so the key moved to 2002. Q21 keyed a 2010 launch for Atithi Devo Bhava, a year no source pins down, so the year was taken out of the stem and the question now asks what the campaign is. Everything else held: services at about 55 percent of GDP and 30 percent of employment, NASSCOM in 1988, TCS in 1968, Infosys in 1981, Wipro from 1945, Jio to the public on 5 September 2016, Digital India on 1 July 2015, TRAI in 1997, the first National Telecom Policy in 1994, and Swadesh Darshan in 2014-15. Sixty five answers did not match their option text and thirty explanations were tautologies or under the floor."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ministry_of_Tourism_(India) - tourism combined with culture, separated in 2002, independent ministry since",
+  "https://en.wikipedia.org/wiki/Atithi_Devo_Bhava - the phrase from the Taittiriya Upanishad and its use in tourism campaigns, no launch year given",
+  "https://en.wikipedia.org/wiki/Jio - public launch 5 September 2016",
+  "https://en.wikipedia.org/wiki/Digital_India - launched 1 July 2015, run by MeitY",
+  "https://en.wikipedia.org/wiki/Telecom_Regulatory_Authority_of_India - 1997",
+  "https://en.wikipedia.org/wiki/Tata_Consultancy_Services - 1968",
+  "https://en.wikipedia.org/wiki/Infosys - 1981, Narayana Murthy and six others",
+  "https://en.wikipedia.org/wiki/NASSCOM - 1988"
+ ],
+ "verification": {
+  "method": "The Ministry of Tourism history was read in full, which is what showed 1967 to be a portfolio and 2002 the separate ministry. The Atithi Devo Bhava article carries no launch year, so the year was removed rather than guessed.",
+  "unverified": 0,
+  "detail": "audit/report-batch-200.md"
+ }
+}
