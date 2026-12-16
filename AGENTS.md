@@ -7073,17 +7073,28 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 202 (batches 1 to 214) |
-| Left | 19 files, 687 questions |
-| Questions scanned | 9,804 |
-| Wrong answers fixed | 425 |
-| Structural fixes (answer text did not match its option) | 3,017 |
-| Explanations improved | 7,683 |
-| Next file, alphabetically | `tiger-biosphere-reserves-assam.json` |
+| Audited with a ledger | 203 (batches 1 to 215) |
+| Left | 18 files, 661 questions |
+| Questions scanned | 9,830 |
+| Wrong answers fixed | 427 |
+| Structural fixes (answer text did not match its option) | 3,023 |
+| Explanations improved | 7,709 |
+| Next file, alphabetically | `tourism-places-assam.json` |
 
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
-batches 175 to 211 are settled and the push counter is back to 0. Batches 212,
-213 and 214 are committed and waiting, so the counter reads 6 of 100.
+batches 175 to 211 are settled and the push counter is back to 0. Batches 212
+to 215 are committed and waiting, so the counter reads 8 of 100.
+
+### Batch 215, the list that dropped the famous one
+
+The count and the list disagreed with each other. Q0 said Assam has four tiger
+reserves and Q1 then named Manas, Nameri, Orang and Dehing-Patkai, which drops
+Kaziranga and adds a national park. The NTCA table settles it: four rows for
+Assam, and they are Manas (1973-74), Nameri (1999-2000), Kaziranga (2008-09) and
+Orang (2016). Dehing Patkai became a national park in 2020 and is not a reserve,
+so three questions that called it one had to move to the park.
+
+When a number and a list live in two questions, check them against each other.
 
 ### Batch 214, the trap that was in the stem
 

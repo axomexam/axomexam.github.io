@@ -1,0 +1,180 @@
+{
+  "batch": 215,
+  "file": "data/content/gk/tiger-biosphere-reserves-assam.json",
+  "questions": 26,
+  "verified_on": "2026-12-16",
+  "method": "Read the Assam rows of the NTCA-derived Tiger reserves of India table, which gives the declaration year, core, buffer and total area for each reserve, then checked each park's own article for districts, rivers, species and dates.",
+  "counts": {
+    "high_risk_answers": 20,
+    "confirmed_by_source": 22,
+    "definitional_or_general": 4,
+    "no_source_found": 0,
+    "corrected": 2,
+    "contested": 2,
+    "note": "Two keys moved: Q1 (Assam's four reserves include Kaziranga, not Dehing-Patkai) and Q12 (Nameri's bird is the white-winged wood duck)."
+  },
+  "corrected": [
+    {
+      "q": 1,
+      "question": "Which are the tiger reserves of Assam?",
+      "was": "Manas, Nameri, Orang and Dehing-Patkai (correct 2)",
+      "now": "Kaziranga, Manas, Nameri and Orang (correct 0)",
+      "why": "The NTCA table gives exactly four Assam rows: Manas (1973-74), Nameri (1999-00), Kaziranga (2008-09) and Orang (2016). Dehing Patkai has no row, and its own article calls it a national park from 2020, so the old key both dropped Kaziranga and added a park.",
+      "source": "https://en.wikipedia.org/wiki/Tiger_reserves_of_India"
+    },
+    {
+      "q": 12,
+      "question": "Which of these birds is found in the Nameri National Park?",
+      "was": "Which species is the key protected animal of the Nameri tiger reserve? -> The royal Bengal tiger (correct 1)",
+      "now": "Which of these birds is found in the Nameri National Park? -> The white-winged wood duck (correct 3)",
+      "why": "'The white winged wood duck, great pied hornbill, wreathed hornbill, rufous necked hornbill, black stork, ibisbill' are listed for Nameri, and the wood duck is the park's best known bird. Calling the tiger the 'key protected animal' left two defensible answers on the paper, so the stem now asks for the bird, where only one option qualifies.",
+      "source": "https://en.wikipedia.org/wiki/Nameri_National_Park"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Four tiger reserves",
+      "note": "the table's Assam rows are Manas, Nameri, Kaziranga and Orang",
+      "source": "https://en.wikipedia.org/wiki/Tiger_reserves_of_India"
+    },
+    {
+      "q": 2,
+      "answer": "Manas, 1973-74, Project Tiger",
+      "note": "'Manas || 1973–74' in the reserve table; Project Tiger 'formed 1 April 1973'",
+      "source": "https://en.wikipedia.org/wiki/Tiger_reserves_of_India"
+    },
+    {
+      "q": 3,
+      "answer": "Nameri, 2000",
+      "note": "'Nameri || 1999–00 || 2000' in the table",
+      "source": "https://en.wikipedia.org/wiki/Tiger_reserves_of_India"
+    },
+    {
+      "q": 4,
+      "answer": "Orang, 2016",
+      "note": "'Orang || 2016 || 2016' with a core of 79.28 and a total of 492.46 sq km",
+      "source": "https://en.wikipedia.org/wiki/Tiger_reserves_of_India"
+    },
+    {
+      "q": 5,
+      "answer": "Dehing-Patkai, national park in 2020",
+      "note": "the sanctuary became a national park of 231.65 sq km in 2020",
+      "source": "https://en.wikipedia.org/wiki/Dehing_Patkai_National_Park"
+    },
+    {
+      "q": 6,
+      "answer": "Dibrugarh, Tinsukia and Charaideo",
+      "note": "'in the Dibrugarh, Tinsukia and Charaideo districts'",
+      "source": "https://en.wikipedia.org/wiki/Dehing_Patkai_National_Park"
+    },
+    {
+      "q": 7,
+      "answer": "The Manas river",
+      "note": "'The Manas river is a major tributary of Brahmaputra River, which passes through the heart of the national park'",
+      "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+    },
+    {
+      "q": 8,
+      "answer": "The Jia-Bhoroli (Kameng)",
+      "note": "the river of Nameri, called the Kameng upstream in Arunachal Pradesh",
+      "source": "https://en.wikipedia.org/wiki/Nameri_National_Park"
+    },
+    {
+      "q": 9,
+      "answer": "The Manas biosphere reserve",
+      "note": "'Manas Biosphere Reserve was declared in 1989'; the park carries the name as its alternate name",
+      "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+    },
+    {
+      "q": 10,
+      "answer": "1989",
+      "note": "'Manas Biosphere Reserve was declared in 1989'",
+      "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+    },
+    {
+      "q": 11,
+      "answer": "The Manas National Park",
+      "note": "the park's infobox gives 'Manas biosphere Reserve' as its alternate name, so the park is the core",
+      "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+    },
+    {
+      "q": 13,
+      "answer": "Project Tiger, 1973, tiger conservation",
+      "note": "'a wildlife conservation movement initiated in India to protect the endangered tiger ... initiated in 1973'",
+      "source": "https://en.wikipedia.org/wiki/Project_Tiger"
+    },
+    {
+      "q": 14,
+      "answer": "NTCA, statutory body of 2005",
+      "note": "'established by the Government of India ... in December 2005 for the management of Project Tiger and the various tiger reserves'",
+      "source": "https://en.wikipedia.org/wiki/National_Tiger_Conservation_Authority"
+    },
+    {
+      "q": 15,
+      "answer": "Manas, largest by area",
+      "note": "2,837.10 sq km against Kaziranga 1,173.58, Orang 492.46 and Nameri 464.00",
+      "source": "https://en.wikipedia.org/wiki/Tiger_reserves_of_India"
+    },
+    {
+      "q": 16,
+      "answer": "Tiger, elephant and hoolock gibbon",
+      "note": "'Bengal tiger, leopard, clouded leopard, Asian elephant' and 'capped langur and hoolock gibbon' in the park's mammal list",
+      "source": "https://en.wikipedia.org/wiki/Dehing_Patkai_National_Park"
+    },
+    {
+      "q": 17,
+      "answer": "Lowland tropical evergreen rainforest",
+      "note": "'The forest type according of Champion and Seth's classification is Upper Assam valley tropical evergreen forest'; 'dipterocarp-dominated lowland rainforest'",
+      "source": "https://en.wikipedia.org/wiki/Dehing_Patkai_National_Park"
+    },
+    {
+      "q": 18,
+      "answer": "The Jia-Bhoroli",
+      "note": "the river of Nameri, also called the Kameng",
+      "source": "https://en.wikipedia.org/wiki/Nameri_National_Park"
+    },
+    {
+      "q": 19,
+      "answer": "About 2,837 sq km",
+      "note": "core 526.22 + buffer 2,310.88 = 2,837.10 sq km for the Manas tiger reserve",
+      "source": "https://en.wikipedia.org/wiki/Tiger_reserves_of_India"
+    },
+    {
+      "q": 20,
+      "answer": "Manas, the reserve that borders Bhutan",
+      "note": "'it borders the Royal Manas National Park in Bhutan'",
+      "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+    },
+    {
+      "q": 21,
+      "answer": "Grassland and riverine forest of Orang",
+      "note": "Orang sits 'on the northern bank of the Brahmaputra' with rhino, pygmy hog and tiger",
+      "source": "https://en.wikipedia.org/wiki/Orang_National_Park"
+    },
+    {
+      "q": 22,
+      "answer": "The golden langur",
+      "note": "'rare and endangered endemic wildlife such as the Assam roofed turtle, hispid hare, golden langur and pygmy hog'",
+      "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+    },
+    {
+      "q": 23,
+      "answer": "Elephant habitat linking Assam and Arunachal",
+      "note": "the rainforest 'further spreads over in the Tirap and Changlang districts of Arunachal Pradesh', and the elephant is in the park's mammal list",
+      "source": "https://en.wikipedia.org/wiki/Dehing_Patkai_National_Park"
+    },
+    {
+      "q": 24,
+      "answer": "Orang, national park on 13 April 1999",
+      "note": "'established as a wildlife sanctuary in 1985 ... declared a National Park in 1999, vide notification ... dated 13 April 1999'",
+      "source": "https://en.wikipedia.org/wiki/Orang_National_Park"
+    },
+    {
+      "q": 25,
+      "answer": "Manas, the World Heritage Site",
+      "note": "'Manas National Park is a biosphere reserve and a UNESCO World Heritage Site', listed 1985, danger list 1992",
+      "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+    }
+  ]
+}
