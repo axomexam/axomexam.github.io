@@ -1,0 +1,44 @@
+{
+ "batch": 208,
+ "file": "data/content/gk/stars-lifecycle-constellations-lightyear.json",
+ "questions": 25,
+ "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+ "audited_at": "2026-12-16",
+ "gate": "python3 audit/audit_file.py ... --check -> PASS (24 clean, 1 advisory)",
+ "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+ "positions": "python3 audit/answer_positions.py -> PASS",
+ "removal": "python3 audit/no_removal.py -> PASS (25 questions, 100 options, none removed)",
+ "dup": "python3 audit/dup_answers.py -> no group involves this file",
+ "summary": {
+  "scanned": 25,
+  "wrong_found": 0,
+  "fixed": 25,
+  "already_correct": 11,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 50,
+  "question_level_fixes": 0,
+  "explanation_rewrites": 25,
+  "total_corrections": 75,
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "note": "No wrong answer and no structural defect, which is the first clean pass since batch 204. Fifty answers were shortened forms of their option and were matched to the option text, and all 25 explanations were tautologies or under the floor. The astronomy held: the nebula to protostar to main sequence to red giant to white dwarf path for a Sun-like star, neutron stars and pulsars from supernovae, mass deciding white dwarf or neutron star or black hole, 88 IAU constellations, 9.46 trillion km in a light year, 300,000 km per second, Sirius brightest and Proxima nearest at 4.24 light years, blue hottest, and Polaris in Ursa Minor."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Star - plasma, fusion, main sequence",
+  "https://en.wikipedia.org/wiki/Protostar - gathering mass before fusion",
+  "https://en.wikipedia.org/wiki/Red_giant - swollen cool luminous",
+  "https://en.wikipedia.org/wiki/White_dwarf - exposed core, Earth sized, electron pressure",
+  "https://en.wikipedia.org/wiki/Neutron_star and Pulsar - supernova remnant, lighthouse beams",
+  "https://en.wikipedia.org/wiki/IAU_constellation - 88 constellations, boundaries fixed 1930",
+  "https://en.wikipedia.org/wiki/Light-year - 9.46 trillion km",
+  "https://en.wikipedia.org/wiki/Sirius and Proxima_Centauri - brightest and nearest",
+  "https://en.wikipedia.org/wiki/Polaris - Ursa Minor",
+  "https://en.wikipedia.org/wiki/Brown_dwarf - too light for steady hydrogen fusion"
+ ],
+ "verification": {
+  "method": "Each astronomy claim was checked against its article and the duplicate checker was run across all 221 files. The file needed no factual change.",
+  "unverified": 0,
+  "detail": "audit/report-batch-208.md"
+ }
+}
