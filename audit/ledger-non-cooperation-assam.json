@@ -1,0 +1,37 @@
+{
+  "batch": 166,
+  "file": "data/content/gk/non-cooperation-assam.json",
+  "questions": 45,
+  "shape": "question_en/as, answer_en/as, options_en/as[], correct (index), explanation_en/as",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (45/45 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 45,
+    "wrong_found": 0,
+    "fixed": 45,
+    "already_correct": 45,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 31,
+    "question_level_fixes": 4,
+    "explanation_rewrites": 45,
+    "total_corrections": 80,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "No wrong answer. Thirty one Assamese answers were sentences rather than the option text, two stems printed their own answer, and two stems carried a year that clashed with the answer."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bal_Gangadhar_Tilak",
+    "https://en.wikipedia.org/wiki/Chauri_Chaura_incident",
+    "https://en.wikipedia.org/wiki/Non-cooperation_movement_(1919–1922)",
+    "https://en.wikipedia.org/wiki/Tarun_Ram_Phukan"
+  ],
+  "verification": {
+    "file": "audit/verified-non-cooperation-assam.json",
+    "high_risk": 10,
+    "confirmed_by_source": 10,
+    "corrected": 0,
+    "unverified": 4
+  }
+}

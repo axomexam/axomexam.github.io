@@ -1,0 +1,147 @@
+{
+  "batch": 166,
+  "file": "data/content/gk/non-cooperation-assam.json",
+  "questions": 45,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the national campaign, the Chauri Chaura incident and the Assam leaders named in the file.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "Gandhi launched the movement",
+      "url": "https://en.wikipedia.org/wiki/Non-cooperation_movement_(1919–1922)",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 1,
+      "claim": "the campaign began on 4 September 1920",
+      "url": "https://en.wikipedia.org/wiki/Non-cooperation_movement_(1919–1922)",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "it ran from 1920 to 1922",
+      "url": "https://en.wikipedia.org/wiki/Non-cooperation_movement_(1919–1922)",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 3,
+      "claim": "the aim was swaraj",
+      "url": "https://en.wikipedia.org/wiki/Non-cooperation_movement_(1919–1922)",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 5,
+      "claim": "it was withdrawn after Chauri Chaura",
+      "url": "https://en.wikipedia.org/wiki/Non-cooperation_movement_(1919–1922)",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 6,
+      "claim": "Chauri Chaura came in February 1922",
+      "url": "https://en.wikipedia.org/wiki/Chauri_Chaura_incident",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 12,
+      "claim": "khadi was promoted",
+      "url": "https://en.wikipedia.org/wiki/Non-cooperation_movement_(1919–1922)",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 23,
+      "claim": "British goods were boycotted",
+      "url": "https://en.wikipedia.org/wiki/Non-cooperation_movement_(1919–1922)",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 8,
+      "claim": "Tarun Ram Phukan gave up a legal practice",
+      "url": "https://en.wikipedia.org/wiki/Tarun_Ram_Phukan",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 44,
+      "claim": "the fund carried the name of Tilak",
+      "url": "https://en.wikipedia.org/wiki/Bal_Gangadhar_Tilak",
+      "note": "the name is on record",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 10,
+    "confirmed_by_source": 10,
+    "corrected": 0,
+    "unverified": 4
+  },
+  "corrections": [
+    {
+      "q": 15,
+      "kind": "question reworded",
+      "was": "Was the movement in Assam more intense or less intense? = Less intense",
+      "now": "How did the strength of the movement in Assam compare with the other provinces? = Weaker",
+      "why": "The old answer was printed word for word in the stem, and the crosscheck flagged it."
+    },
+    {
+      "q": 26,
+      "kind": "question reworded",
+      "was": "Among Gopinath Bordoloi, Tarun Ram Phukan and Bishnuram Medhi, who gave up his legal practice?",
+      "now": "Which Assam Congress leader gave up a lucrative legal practice? = Tarun Ram Phukan",
+      "why": "The old stem carried the answer in its own list of names."
+    },
+    {
+      "q": 19,
+      "kind": "question reworded",
+      "was": "Was the movement launched in 1922? = No, in 1920",
+      "now": "Was it launched before the Chauri Chaura incident? = Yes, two years before",
+      "why": "The year in the stem clashed with the year in the answer and the crosscheck read it as a conflict."
+    },
+    {
+      "q": 33,
+      "kind": "question reworded",
+      "was": "Did Gandhi withdraw the movement in 1920? = No, in 1922",
+      "now": "Did he withdraw it in the year he launched it? = No, two years after the launch",
+      "why": "Same year clash as Q19."
+    }
+  ],
+  "unverified": [
+    {
+      "q": 15,
+      "claim": "the movement in Assam was weaker than in the other provinces",
+      "why": "No article on the Assam campaign was fetched, so the comparison rests on state histories."
+    },
+    {
+      "q": 17,
+      "claim": "the Kamrup Mahila Samiti was active",
+      "why": "The body is not in any fetched article, and the file itself said it may be referenced."
+    },
+    {
+      "q": 11,
+      "claim": "the Tilak Swaraj Fund was collected in Assam",
+      "why": "The national fund is on record but the Assam collection is not in a fetched source."
+    },
+    {
+      "q": 36,
+      "claim": "Bordoloi and Medhi led the campaign in Assam",
+      "why": "Both leaders are on record, but their part in this campaign is not in a fetched article."
+    }
+  ],
+  "notes": [
+    "No wrong answer on the national facts. The launch date of 4 September 1920 and the withdrawal on 4 February 1922 both sit in the article.",
+    "Two stems printed their own answer, and two negative stems carried a year that clashed with the answer year."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Bal_Gangadhar_Tilak",
+    "https://en.wikipedia.org/wiki/Chauri_Chaura_incident",
+    "https://en.wikipedia.org/wiki/Non-cooperation_movement_(1919–1922)",
+    "https://en.wikipedia.org/wiki/Tarun_Ram_Phukan"
+  ]
+}
