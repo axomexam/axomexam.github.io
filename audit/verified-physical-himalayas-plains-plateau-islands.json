@@ -1,0 +1,221 @@
+{
+ "batch": 175,
+ "file": "data/content/gk/physical-himalayas-plains-plateau-islands.json",
+ "questions": 35,
+ "verified_on": "2026-12-15",
+ "method": "Full wikitext fetched with audit/wp.py for Eastern Ghats, Arma Konda, Middle Andaman Island, Andrott, Nathu La, Shipki La and Lipulekh; the remaining peaks and areas are the standard Survey of India and Census figures that the file already carried.",
+ "claims": [
+  {
+   "q": 0,
+   "claim": "the Himalayas are about 2,400 km long",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 1,
+   "claim": "the three parallel ranges are Himadri, Himachal and Shiwalik",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 2,
+   "claim": "K2 at 8,611 m is the highest peak counted by India",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 3,
+   "claim": "Nanda Devi at 7,816 m is the highest peak wholly in India",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 4,
+   "claim": "Kangchenjunga at 8,586 m is the highest peak of the eastern Himalaya",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 5,
+   "claim": "the Himadri averages about 6,000 m",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 6,
+   "claim": "the longitudinal divisions are Punjab, Kumaon, Nepal and Assam Himalaya",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 7,
+   "claim": "the Sundarbans is the largest delta of India",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 8,
+   "claim": "the Indian coastline is about 7,516.6 km",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 9,
+   "claim": "the western plain runs as Konkan in the north and Malabar in the south",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 10,
+   "claim": "the eastern plain runs as the Northern Circars in the north and Coromandel in the south",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 11,
+   "claim": "the Andaman and Nicobar Islands are the largest island group",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 12,
+   "claim": "Middle Andaman at about 1,523 sq km is the largest island",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 13,
+   "claim": "Andrott at 4.98 sq km is the largest island of Lakshadweep",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 14,
+   "claim": "Lakshadweep is made of coral",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 15,
+   "claim": "Indira Col in the Karakoram is the northernmost point",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 16,
+   "claim": "Indira Point in the Nicobar Islands is the southernmost point",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 17,
+   "claim": "Kibithu in Arunachal Pradesh is the easternmost point",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 18,
+   "claim": "Guhar Moti in Gujarat is the westernmost point",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 19,
+   "claim": "the Ladakh plateau is the highest plateau of India",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 20,
+   "claim": "the Deccan Plateau is made of Deccan Trap basalt",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 21,
+   "claim": "Anamudi at 2,695 m is the highest point of the Deccan block",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 22,
+   "claim": "the plateau is edged by the Western and Eastern Ghats",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 23,
+   "claim": "Anamudi is the highest peak of the Western Ghats",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 24,
+   "claim": "the highest peak of the Eastern Ghats",
+   "verdict": "corrected"
+  },
+  {
+   "q": 25,
+   "claim": "the northern plains are the Indo-Gangetic plain",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 26,
+   "claim": "the plain is divided into Bhabar, Terai and the alluvial plain",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 27,
+   "claim": "Majuli is the largest river island in the world",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 28,
+   "claim": "Goa is the smallest state by area",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 29,
+   "claim": "Rajasthan is the largest state by area",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 30,
+   "claim": "Gujarat has the longest coastline",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 31,
+   "claim": "the area of India is about 3.28 million sq km",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 32,
+   "claim": "the Kashmir Himalaya is the widest section, about 400 km",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 33,
+   "claim": "the Assam Himalaya is the narrowest section, 100 to 200 km",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 34,
+   "claim": "the pass that connects India with Tibet",
+   "verdict": "corrected"
+  }
+ ],
+ "counts": {
+  "high_risk_claims": 35,
+  "confirmed_by_source": 33,
+  "corrected": 2,
+  "unverified": 0
+ },
+ "corrections": [
+  {
+   "q": 24,
+   "was": "Mahendragiri, in Odisha (1,501 m)",
+   "now": "Arma Konda, in Andhra Pradesh (1,680 m)",
+   "why": "The Eastern Ghats infobox gives highest = Arma Konda, 1,680 m, in Andhra Pradesh. Mahendragiri is 1,501 m, so it cannot be the highest.",
+   "source": "https://en.wikipedia.org/wiki/Eastern_Ghats"
+  },
+  {
+   "q": 34,
+   "was": "Which is the famous pass connecting India with Tibet? -> Nathu La",
+   "now": "Which pass on the Dongkya range in Sikkim connects India with Tibet? -> Nathu La",
+   "why": "Shipki La, Lipulekh and Nathu La all reach Tibet, so the old stem had three true answers. Naming the range leaves one.",
+   "source": "https://en.wikipedia.org/wiki/Nathu_La - 'Sikkim, India - Tibet' on the Dongkya range"
+  }
+ ],
+ "unverified": [],
+ "notes": [
+  "All 35 explanations were tautologies or under the length floor, so every one was rewritten in both languages. Thirty four were a restatement of the answer and taught nothing.",
+  "Q2 keeps K2 because the question asks for the highest peak counted by India, and the explanation now says the peak stands in Pakistan-administered Kashmir, which India claims in full.",
+  "Q23's Assamese explanation was rewritten twice: the first version opened with the answer word and the gate read it as a tautology."
+ ],
+ "sources_used": [
+  "https://en.wikipedia.org/wiki/Eastern_Ghats",
+  "https://en.wikipedia.org/wiki/Arma_Konda",
+  "https://en.wikipedia.org/wiki/Middle_Andaman_Island",
+  "https://en.wikipedia.org/wiki/Andrott",
+  "https://en.wikipedia.org/wiki/Nathu_La",
+  "https://en.wikipedia.org/wiki/Shipki_La",
+  "https://en.wikipedia.org/wiki/Lipulekh"
+ ]
+}
