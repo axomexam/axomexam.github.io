@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 204 (batches 1 to 216) |
-| Left | 17 files, 626 questions |
-| Questions scanned | 9,865 |
+| Audited with a ledger | 205 (batches 1 to 217) |
+| Left | 16 files, 601 questions |
+| Questions scanned | 9,890 |
 | Wrong answers fixed | 431 |
 | Structural fixes (answer text did not match its option) | 3,028 |
-| Explanations improved | 7,744 |
-| Next file, alphabetically | `timezones-standard-time-calculation.json` |
+| Explanations improved | 7,769 |
+| Next file, alphabetically | `transport-highways-railways-ports-india.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7087,7 +7087,18 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
-to 216 are committed and waiting, so the counter reads 12 of 100.
+to 217 are committed and waiting, so the counter reads 12 of 100 (batch 217 had
+no wrong answer).
+
+### Batch 217, the explanation is matched against the option, not the a field
+
+In a four-option question the gate does not read `a` when it asks whether the
+explanation is on topic. `audit_file.audit_question` skips the `a` field whenever
+`is_mcq` is true and falls back to `opts_en[idx]`, so the explanation has to carry
+a distinctive word of the OPTION text, five letters or more. Q8 said "the hours
+that match their longitude" and was marked off topic against the option's
+"difference"; Q20 said "gain a day" and was marked off topic against "forward".
+Write the option's own word into the sentence and the advisory clears.
 
 ### Batch 216, the table against the textbook
 
