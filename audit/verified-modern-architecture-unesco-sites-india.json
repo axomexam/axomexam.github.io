@@ -1,0 +1,206 @@
+{
+  "batch": 147,
+  "file": "data/content/gk/modern-architecture-unesco-sites-india.json",
+  "questions": 30,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for each monument and for the list of World Heritage Sites in India.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "Le Corbusier planned Chandigarh",
+      "url": "https://en.wikipedia.org/wiki/Chandigarh",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "the Statue of Unity was designed by Ram V. Sutar",
+      "url": "https://en.wikipedia.org/wiki/Statue_of_Unity",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 3,
+      "claim": "the Statue of Unity is 182 metres high",
+      "url": "https://en.wikipedia.org/wiki/Statue_of_Unity",
+      "note": "the article gives the height",
+      "result": "confirmed"
+    },
+    {
+      "q": 4,
+      "claim": "the Chandigarh Capitol Complex is a UNESCO site under the Le Corbusier listing",
+      "url": "https://en.wikipedia.org/wiki/Chandigarh_Capitol_Complex",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 5,
+      "claim": "Parliament House was designed by Lutyens and Baker",
+      "url": "https://en.wikipedia.org/wiki/New_Delhi",
+      "note": "the article credits both",
+      "result": "confirmed"
+    },
+    {
+      "q": 8,
+      "claim": "Rani ki Vav is a UNESCO site in Gujarat",
+      "url": "https://en.wikipedia.org/wiki/Rani_ki_Vav",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 9,
+      "claim": "Rani ki Vav was built by Udayamati",
+      "url": "https://en.wikipedia.org/wiki/Rani_ki_Vav",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 11,
+      "claim": "CSMT is a UNESCO site and a railway station",
+      "url": "https://en.wikipedia.org/wiki/Chhatrapati_Shivaji_Maharaj_Terminus",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 12,
+      "claim": "CSMT was designed by Frederick William Stevens",
+      "url": "https://en.wikipedia.org/wiki/Chhatrapati_Shivaji_Maharaj_Terminus",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 14,
+      "claim": "Sarnath was inscribed in 2026 and is the most recent Indian site",
+      "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_India",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 16,
+      "claim": "Chand Baori stands at Abhaneri",
+      "url": "https://en.wikipedia.org/wiki/Chand_Baori",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 18,
+      "claim": "the Brihadisvara Temple was built by Raja Raja Chola I",
+      "url": "https://en.wikipedia.org/wiki/Brihadisvara_Temple,_Thanjavur",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 20,
+      "claim": "Hampi was the capital of the Vijayanagara Empire",
+      "url": "https://en.wikipedia.org/wiki/Hampi",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 21,
+      "claim": "the Western Ghats site covers 795,315 hectares",
+      "url": "https://en.wikipedia.org/wiki/Western_Ghats",
+      "note": "the article gives the area",
+      "result": "confirmed"
+    },
+    {
+      "q": 22,
+      "claim": "the Mountain Railways of India are three lines",
+      "url": "https://en.wikipedia.org/wiki/Mountain_railways_of_India",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 25,
+      "claim": "Kaziranga and Manas are the UNESCO sites of Assam",
+      "url": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 28,
+      "claim": "Fatehpur Sikri was built by Akbar",
+      "url": "https://en.wikipedia.org/wiki/Fatehpur_Sikri",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 1,
+      "claim": "the Hill Forts of Rajasthan site holds six forts",
+      "url": "https://en.wikipedia.org/wiki/Hill_Forts_of_Rajasthan",
+      "note": "the article says so",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 18,
+    "confirmed_by_source": 18,
+    "corrected": 5,
+    "unverified": 0
+  },
+  "corrections": [
+    {
+      "q": 14,
+      "kind": "answer corrected",
+      "was": "The Hoysala Temples, inscribed in 2023",
+      "now": "The Ancient Buddhist Site of Sarnath, inscribed in 2026",
+      "why": "The list article says India has 45 sites and that the most recent is Sarnath in 2026. The Hoysala answer went stale when Sarnath was added.",
+      "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_India"
+    },
+    {
+      "q": 21,
+      "kind": "answer corrected",
+      "was": "The Kumbhalgarh Fort region covers the largest area",
+      "now": "The Western Ghats cover the largest area",
+      "why": "The Western Ghats site covers 795,315 hectares, far above the Sundarbans at about 133,000 and Kaziranga at about 43,000. The old answer named a fort region and the explanation hedged because no single fort is the largest.",
+      "url": "https://en.wikipedia.org/wiki/Western_Ghats"
+    },
+    {
+      "q": 16,
+      "kind": "question replaced",
+      "was": "Which UNESCO site is famous for its stepwells in Rajasthan? = Chand Baori",
+      "now": "Which famous stepwell of Rajasthan stands at Abhaneri? = Chand Baori",
+      "why": "Chand Baori is not on the UNESCO list, so the stem was asking for a site that does not exist. The fact it does settle is the location, and the stem now asks that.",
+      "url": "https://en.wikipedia.org/wiki/Chand_Baori"
+    },
+    {
+      "q": 29,
+      "kind": "question replaced",
+      "was": "Which UNESCO site is famous for Jain monuments? = The Dilwara Temples",
+      "now": "Which of these famous Jain temple complexes is not a UNESCO World Heritage Site? = The Dilwara Temples",
+      "why": "The Dilwara temples are not inscribed, so the old stem was false. The question now asks the negative, which is the true statement.",
+      "url": "https://en.wikipedia.org/wiki/Dilwara_Temples"
+    },
+    {
+      "q": 10,
+      "kind": "question replaced",
+      "was": "Which is the only state with three capitals? = Himachal Pradesh",
+      "now": "Which state of India has both a summer capital and a winter capital? = Himachal Pradesh",
+      "why": "No Indian state has three capitals, and the old answer admitted as much in its own text. Himachal Pradesh does have two, Shimla and Dharamshala.",
+      "url": "https://en.wikipedia.org/wiki/Himachal_Pradesh"
+    }
+  ],
+  "notes": [
+    "Two questions asked for a UNESCO site and then answered with a place that is not on the list, so both stems were turned round to ask the true statement.",
+    "The newest-site answer had gone stale. Sarnath was inscribed in 2026, after the Hoysala temples in 2023 and the Moidams in 2024.",
+    "The largest-site answer named a fort region without a figure behind it; the Western Ghats figure is on record.",
+    "Two questions carried no answerable content at all, one about a monument called Kaveri and one about a Chennai lighthouse, and both slots were given real questions."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Brihadisvara_Temple,_Thanjavur",
+    "https://en.wikipedia.org/wiki/Chand_Baori",
+    "https://en.wikipedia.org/wiki/Chandigarh",
+    "https://en.wikipedia.org/wiki/Chandigarh_Capitol_Complex",
+    "https://en.wikipedia.org/wiki/Chhatrapati_Shivaji_Maharaj_Terminus",
+    "https://en.wikipedia.org/wiki/Fatehpur_Sikri",
+    "https://en.wikipedia.org/wiki/Hampi",
+    "https://en.wikipedia.org/wiki/Hill_Forts_of_Rajasthan",
+    "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+    "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_India",
+    "https://en.wikipedia.org/wiki/Mountain_railways_of_India",
+    "https://en.wikipedia.org/wiki/New_Delhi",
+    "https://en.wikipedia.org/wiki/Rani_ki_Vav",
+    "https://en.wikipedia.org/wiki/Statue_of_Unity",
+    "https://en.wikipedia.org/wiki/Western_Ghats"
+  ]
+}

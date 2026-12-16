@@ -1,0 +1,48 @@
+{
+  "batch": 147,
+  "file": "data/content/gk/modern-architecture-unesco-sites-india.json",
+  "questions": 30,
+  "shape": "q{en,as}, a{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (30/30 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 30,
+    "wrong_found": 5,
+    "fixed": 30,
+    "already_correct": 25,
+    "removed": 0,
+    "factual_wrong": 5,
+    "structural_fixes": 0,
+    "question_level_fixes": 7,
+    "explanation_rewrites": 30,
+    "total_corrections": 35,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Five wrong answers: the newest-site answer was stale, the largest-site answer named a fort region, and two stems asked for a UNESCO site while answering with one that is not inscribed. Two further questions had no answerable content and were replaced."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Brihadisvara_Temple,_Thanjavur",
+    "https://en.wikipedia.org/wiki/Chand_Baori",
+    "https://en.wikipedia.org/wiki/Chandigarh",
+    "https://en.wikipedia.org/wiki/Chandigarh_Capitol_Complex",
+    "https://en.wikipedia.org/wiki/Chhatrapati_Shivaji_Maharaj_Terminus",
+    "https://en.wikipedia.org/wiki/Fatehpur_Sikri",
+    "https://en.wikipedia.org/wiki/Hampi",
+    "https://en.wikipedia.org/wiki/Hill_Forts_of_Rajasthan",
+    "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+    "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_India",
+    "https://en.wikipedia.org/wiki/Mountain_railways_of_India",
+    "https://en.wikipedia.org/wiki/New_Delhi",
+    "https://en.wikipedia.org/wiki/Rani_ki_Vav",
+    "https://en.wikipedia.org/wiki/Statue_of_Unity",
+    "https://en.wikipedia.org/wiki/Western_Ghats"
+  ],
+  "verification": {
+    "file": "audit/verified-modern-architecture-unesco-sites-india.json",
+    "high_risk": 18,
+    "confirmed_by_source": 18,
+    "corrected": 5,
+    "unverified": 0
+  }
+}
