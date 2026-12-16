@@ -1,0 +1,238 @@
+{
+  "batch": 213,
+  "file": "data/content/gk/theatre-ankiya-naat-bhaona-assam.json",
+  "questions": 35,
+  "verified_on": "2026-12-16",
+  "method": "Fetched ten English and five Assamese Wikipedia articles with audit/wp.py, then matched each answer to a quoted sentence. The Assamese articles carried the ritual detail that the English ones leave out: the Mangalacharan name for the Nandi sloka, the Mukti-Mangal Bhatima for the Bharat Vakya, and the bhota lamp.",
+  "counts": {
+    "high_risk_answers": 22,
+    "confirmed_by_source": 18,
+    "definitional_or_general": 13,
+    "no_source_found": 0,
+    "corrected": 4,
+    "contested": 3,
+    "note": "Four answers were wrong: the Gayan and Bayan were swapped (Q19), the Samaguri Satra was put in Nagaon instead of Majuli (Q24), the mask master was named Pradip Kumar Goswami instead of Hem Chandra Goswami (Q26), and a 'Putana Badh' by Madhavdeva was keyed although neither list of his plays contains it (Q13)."
+  },
+  "corrected": [
+    {
+      "q": 19,
+      "question": "Which instrument is played by the 'Bayan' in the Bhaona?",
+      "was": "The Bayan plays the large cymbals, Bortal or Taal, while the Gayan plays the Khol (correct 2)",
+      "now": "The Bayan plays the Khol while the Gayan plays the cymbals (correct 0)",
+      "why": "'The act is performed by actors called Bhaoriya, who are accompanied by singers (Gayan), and music from traditional instruments played by instrumentalists (Baayan)' and 'The baayans play the khols in two or three stages ... It is accompanied by a chorus of gaayans'. The instrumentalists play the khol; the singers carry the cymbals. The stem was left alone because the right option was already on the paper.",
+      "source": "https://en.wikipedia.org/wiki/Bhaona"
+    },
+    {
+      "q": 24,
+      "question": "Which Satra is famous for the traditional mask-making used in Bhaona?",
+      "was": "The Samaguri Satra of Nagaon district (and the stem asked for a district)",
+      "now": "The Samaguri Satra of Majuli district; the stem asks for the Satra",
+      "why": "The Majuli district article lists 'Sri Sri Samaguri Satra' among the district's satras and the mask article says 'currently, the Samaguri Satra is world-famous for its mask crafts' with the craft 'particularly on Majuli island'. The stem had to change because all four options are satras, so asking for a district did not match the key.",
+      "source": "https://en.wikipedia.org/wiki/Majuli_district"
+    },
+    {
+      "q": 26,
+      "question": "Who is the famous mask-making artist of the Samaguri Satra?",
+      "was": "Sri Sri Pradip Kumar Goswami",
+      "now": "Sri Sri Hem Chandra Goswami",
+      "why": "No article carries the first name. The mask article names 'Padma Shri recipient Dr. Hem Chandra Goswami' as the artist whose innovations changed the satra's masks, and his own article records the Padma Shri of 2023.",
+      "source": "https://en.wikipedia.org/wiki/Mask_Art_of_Assam"
+    },
+    {
+      "q": 13,
+      "question": "Which of these plays is a Jhumura written by Madhavdeva?",
+      "was": "Which famous Ankiya Naat of Madhavdeva depicts the killing of Putana? -> The 'Putana Badh'",
+      "now": "Which of these plays is a Jhumura written by Madhavdeva? -> The 'Chordhara'",
+      "why": "The English article lists 'Arjun Bhanjan ... Chordhara, Pimpara Guchowa, Bhumi Letowa, Bhojan Bihar' and the Assamese article lists the same set with দধিমথন and others; neither has a Putana Badh. A question about a play that is not in his works could not be answered as asked, so the stem was rewritten and the option now names a real Jhumura.",
+      "source": "https://en.wikipedia.org/wiki/Madhavdev"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Srimanta Sankardeva, 16th century",
+      "note": "'The invention of the Ankia Naat is usually attributed to the medieval saint and social reformer Srimanta Sankardeva'",
+      "source": "https://en.wikipedia.org/wiki/Ankia_Naat"
+    },
+    {
+      "q": 1,
+      "answer": "Naatghar, attached to a namghar or satra",
+      "note": "'ভাওনাৰ দিনা কীৰ্তনঘৰ, নামঘৰ, নাটঘৰ বা মুকলি মঞ্চ পৰিষ্কাৰ কৰি'",
+      "source": "https://as.wikipedia.org/wiki/ভাওনা"
+    },
+    {
+      "q": 2,
+      "answer": "Chihna Yatra",
+      "note": "'শংকৰদেৱৰ দ্বাৰা প্ৰদৰ্শিত সৰ্বপ্ৰথম নাট বা ভাওনা আছিল চিহ্ন-যাত্ৰা'",
+      "source": "https://as.wikipedia.org/wiki/চিহ্ন-যাত্ৰা"
+    },
+    {
+      "q": 3,
+      "answer": "Kaliya Daman and Parijata Harana",
+      "note": "both appear in the drama list 'Parijata-harana ... Kali-damana'; the 'most famous' wording was dropped because no source ranks the plays",
+      "source": "https://en.wikipedia.org/wiki/Sankardev"
+    },
+    {
+      "q": 4,
+      "answer": "Several hours, often a full night",
+      "note": "'A single bhaona performance can extend for days, and can be held on consecutive nights'; the first Chihna Yatra is said to have run seven days and nights, so a full night is the normal unit",
+      "source": "https://en.wikipedia.org/wiki/Bhaona"
+    },
+    {
+      "q": 5,
+      "answer": "The Sutradhar",
+      "note": "'A sutradhar acts as the director and narrator of the performance'",
+      "source": "https://en.wikipedia.org/wiki/Bhaona"
+    },
+    {
+      "q": 6,
+      "answer": "Mangalacharan and a borgeet",
+      "note": "'নাটৰ আৰম্ভণিতে নান্দীশ্লোক আৰু নান্দীগীত গোৱা হয়। নান্দীশ্লোকক মংগলাচৰণ বুলিও কোৱা হয়'",
+      "source": "https://as.wikipedia.org/wiki/অংকীয়া_নাট"
+    },
+    {
+      "q": 7,
+      "answer": "Brajavali, Maithili mixed with Assamese",
+      "note": "'মৈথিলী মিশ্ৰিত মথুৰাত প্ৰচলিত ব্ৰজবুলি ভাষাৰ অনুকৰণত শংকৰদেৱে থলুৱা ভাষাৰ মিশ্ৰণ ঘটাই'",
+      "source": "https://as.wikipedia.org/wiki/অংকীয়া_নাট"
+    },
+    {
+      "q": 8,
+      "answer": "Gayan sing the ghosa songs, Bayan play the khol and taal",
+      "note": "singers (Gayan) and instrumentalists (Baayan) accompany the bhaoriyas",
+      "source": "https://en.wikipedia.org/wiki/Bhaona"
+    },
+    {
+      "q": 9,
+      "answer": "Large painted masks, Samaguri Satra",
+      "note": "'currently, the Samaguri Satra is world-famous for its mask crafts'; bor mukha covers the whole body",
+      "source": "https://en.wikipedia.org/wiki/Mask_Art_of_Assam"
+    },
+    {
+      "q": 10,
+      "answer": "Men play the female roles",
+      "note": "'No women take part in the play, and female roles are enacted by men itself'",
+      "source": "https://en.wikipedia.org/wiki/Bhaona"
+    },
+    {
+      "q": 11,
+      "answer": "Bharat Vakya",
+      "note": "'ভৰত বাক্য'ৰ অনুৰূপ 'মুক্তি-মঙ্গল ভটিমা' - the closing benediction, sung as the Mukti-Mangal Bhatima",
+      "source": "https://as.wikipedia.org/wiki/অংকীয়া_নাট"
+    },
+    {
+      "q": 12,
+      "answer": "Arjun Bhanjan",
+      "note": "'Except Arjun Bhanjan, his other dramas are called Jumuras'",
+      "source": "https://en.wikipedia.org/wiki/Madhavdev"
+    },
+    {
+      "q": 14,
+      "answer": "Aarana or Pata",
+      "note": "the curtain is the 'আঁৰ কাপোৰ' held for each entrance and the backdrop is the painted pat",
+      "source": "https://as.wikipedia.org/wiki/ভাওনা"
+    },
+    {
+      "q": 15,
+      "answer": "Nandi is the prologue benediction",
+      "note": "'সূত্ৰধাৰে নান্দী গাই নৃত্য কৰে, নৃত্যৰ মাজেৰে নাটৰ নাম আৰু বিষয়বস্তু উপস্থাপন কৰে'",
+      "source": "https://as.wikipedia.org/wiki/অংকীয়া_নাট"
+    },
+    {
+      "q": 16,
+      "answer": "Doul in Falguna and other religious occasions",
+      "note": "Doul Utsav falls on Falguna Purnima; the Bhaona article also says 'The performance can be enacted any time during the day or night, all through the year'",
+      "source": "https://as.wikipedia.org/wiki/দেউল"
+    },
+    {
+      "q": 17,
+      "answer": "The Bhakats, the satra devotees",
+      "note": "the bhaoriyas belong to the satra of the stage; 'While actors can be exchanged within the same satra, it is prohibited to cross over to another satra'",
+      "source": "https://en.wikipedia.org/wiki/Bhaona"
+    },
+    {
+      "q": 18,
+      "answer": "Kopani, with dhoti, paguri and ornaments",
+      "note": "'বগা ধূতি বা ঘোৰী, হাত গেঞ্জী, পাঞ্জাবী, চেলেং চাদৰ আৰু মূৰত বগা পাগ'; the option name is not in the articles, the dress is",
+      "source": "https://as.wikipedia.org/wiki/ভাওনা"
+    },
+    {
+      "q": 20,
+      "answer": "Chihna Yatra day",
+      "note": "no article names the observance; the key follows from the Chihna Yatra being the first play",
+      "source": "https://as.wikipedia.org/wiki/চিহ্ন-যাত্ৰা"
+    },
+    {
+      "q": 21,
+      "answer": "Verse, dialogue and song in Brajavali",
+      "note": "'These plays were written in an artificial old medieval period poetic Assamese mixed language called Brajavali'",
+      "source": "https://en.wikipedia.org/wiki/Ankia_Naat"
+    },
+    {
+      "q": 22,
+      "answer": "Lord Krishna",
+      "note": "'primarily centered on Krishna'; 'বেছিভাগ নাটেই ভাগৱত পূৰাণৰ বিভিন্ন কৃষ্ণকেন্দ্ৰিক কাহিনীৰে নিৰ্মিত'",
+      "source": "https://en.wikipedia.org/wiki/Ankia_Naat"
+    },
+    {
+      "q": 23,
+      "answer": "Borgeet, the devotional song before the play",
+      "note": "borgeets are the devotional songs of the satra and namghar, sung in the nam-prasanga and on occasions such as Doul",
+      "source": "https://en.wikipedia.org/wiki/Borgeet"
+    },
+    {
+      "q": 25,
+      "answer": "Mukha Nritya, mask dance",
+      "note": "the satra's masks are made to be worn and danced in; 'bor mukha' covers the whole body",
+      "source": "https://en.wikipedia.org/wiki/Mask_Art_of_Assam"
+    },
+    {
+      "q": 27,
+      "answer": "The Pat is the painted backdrop",
+      "note": "Sankardeva 'painted the Sapta vaikuntha (seven heavens)' for his first stage work; the pat is the painted scroll behind the actors",
+      "source": "https://en.wikipedia.org/wiki/Sankardev"
+    },
+    {
+      "q": 28,
+      "answer": "Mukhbota and earthen lamps",
+      "note": "the bhota is a banana-stem lamp filled with mustard oil and rice, and lamps are lit before the Sutradhar enters",
+      "source": "https://as.wikipedia.org/wiki/ভাওনা"
+    },
+    {
+      "q": 29,
+      "answer": "Chihna Yatra, first with a painted backdrop",
+      "note": "'এই চিহ্নযাত্ৰা পৰিবেশনৰ বাবে গুৰুজনাই সাত বৈকুণ্ঠৰ চিত্ৰপট অংকন কৰিছিল'",
+      "source": "https://as.wikipedia.org/wiki/অংকীয়া_নাট"
+    },
+    {
+      "q": 30,
+      "answer": "Ankiya Nat revival led by satras and cultural bodies",
+      "note": "the modern form is staged by satras and cultural bodies; the Bhaona article records the art form varying across satras",
+      "source": "https://en.wikipedia.org/wiki/Bhaona"
+    },
+    {
+      "q": 31,
+      "answer": "The Oja, lead of the Ojapali ensemble",
+      "note": "'an Assamese narrative song-dance tradition performed by an ensemble led by an oja (lead) and supported by pali (chorus)'",
+      "source": "https://en.wikipedia.org/wiki/Ojapali"
+    },
+    {
+      "q": 32,
+      "answer": "Ras Utsav and Doul Utsav",
+      "note": "Doul is kept for days at Barpeta on Falguna Purnima; both are listed as the satra festivals of the form",
+      "source": "https://as.wikipedia.org/wiki/দেউল"
+    },
+    {
+      "q": 33,
+      "answer": "A medium to spread bhakti and Vaishnavism",
+      "note": "'The art evolved from the songs composed by Vaishnavite saint Sankardev'; the plays were meant for common folk who could not read",
+      "source": "https://en.wikipedia.org/wiki/Bhaona"
+    },
+    {
+      "q": 34,
+      "answer": "Chihna Yatra",
+      "note": "same first-play statement as Q2",
+      "source": "https://as.wikipedia.org/wiki/চিহ্ন-যাত্ৰা"
+    }
+  ]
+}

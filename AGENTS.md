@@ -7073,18 +7073,30 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 200 (batches 1 to 212) |
-| Left | 21 files, 752 questions |
-| Questions scanned | 9,739 |
-| Wrong answers fixed | 421 |
-| Structural fixes (answer text did not match its option) | 3,011 |
-| Explanations improved | 7,618 |
-| Next file, alphabetically | `theatre-ankiya-naat-bhaona-assam.json` |
+| Audited with a ledger | 201 (batches 1 to 213) |
+| Left | 20 files, 717 questions |
+| Questions scanned | 9,774 |
+| Wrong answers fixed | 425 |
+| Structural fixes (answer text did not match its option) | 3,013 |
+| Explanations improved | 7,653 |
+| Next file, alphabetically | `theatre-puppetry-martial-arts-india.json` |
 
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
-batches 175 to 211 are settled and the push counter is back to 0. Batch 212
-(`tea-oil-coal-growth.json`, 50 questions, 2 wrong answers) is committed and
-waiting, so the counter reads 2 of 100.
+batches 175 to 211 are settled and the push counter is back to 0. Batches 212
+and 213 are committed and waiting, so the counter reads 6 of 100.
+
+### Batch 213, the two new traps
+
+A shape can hide a swapped pair. In `theatre-ankiya-naat-bhaona-assam.json` the
+Gayan and the Bayan had changed places, and the option that told the truth was
+sitting next to the key, so nothing looked broken until the Bhaona article was
+read: "The baayans play the khols ... accompanied by a chorus of gaayans".
+
+The other trap is a play that does not exist. Q13 keyed a "Putana Badh" by
+Madhavdeva, and neither the English nor the Assamese list of his dramas has such
+a work, so the stem had to be rewritten and the option replaced with a real
+Jhumura. When a named work cannot be found, the work is the problem, not the
+key.
 
 ### Batch 212, the one new rule it taught
 

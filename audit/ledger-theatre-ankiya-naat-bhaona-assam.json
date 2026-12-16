@@ -1,0 +1,54 @@
+{
+  "batch": 213,
+  "file": "data/content/gk/theatre-ankiya-naat-bhaona-assam.json",
+  "questions": 35,
+  "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}; no total_questions key",
+  "audited_at": "2026-12-16",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (35/35 clean, no advisory)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "positions": "python3 audit/answer_positions.py -> PASS (A 10/29%, B 9/26%, C 8/23%, D 8/23%, longest run 2)",
+  "removal": "python3 audit/no_removal.py -> PASS (35 questions, 140 options, none removed)",
+  "dup": "python3 audit/dup_answers.py -> no group involves this file",
+  "superlatives": "one hit left by design: Q22 asks which deity most Ankiya Naats take as their theme, and the Assamese Ankiya Naat article says 'বেছিভাগ নাটেই ভাগৱত পূৰাণৰ বিভিন্ন কৃষ্ণকেন্দ্ৰিক কাহিনীৰে নিৰ্মিত'. Q3's 'most famous' claim was removed because no source ranks the plays",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 4,
+    "fixed": 35,
+    "already_correct": 0,
+    "removed": 0,
+    "factual_wrong": 4,
+    "structural_fixes": 2,
+    "question_level_fixes": 6,
+    "explanation_rewrites": 35,
+    "total_corrections": 6,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Four answers were wrong. Q19 had the Gayan and the Bayan swapped: the Bhaona article says the baayans play the khols and the gaayans sing, so the key moved to the option that gives the Bayan the khol. Q24 put the Samaguri Satra in Nagaon district; the Majuli district article lists 'Sri Sri Samaguri Satra' among its satras and the mask article places the craft on Majuli, so the option and the answer now say Majuli, and the stem asks for the Satra rather than the district because every option is a satra. Q26 named Pradip Kumar Goswami as the mask artist of the Samaguri Satra, a name no article carries; the mask article credits the Padma Shri mask-maker Hem Chandra Goswami with the satra's innovations, so the option and answer now name him. Q13 asked which Ankiya Naat of Madhavdeva shows the killing of Putana and keyed a 'Putana Badh'; neither the English nor the Assamese list of Madhavdeva's plays contains such a work, so the question now asks which of the four is a Jhumura by Madhavdeva and keys the Chordhara. Two questions were structurally unsound without being factually wrong: Q3 asked for the 'most famous' play, a ranking no source gives, and Q6 had two true options because the Nandi sloka is itself the Mangalacharan, so Q3 now asks which pair are both Sankardeva's plays and Q6's second true option became a pair of items from the middle of the play. All thirty-five explanations were tautologies or under the floor and were rewritten in both languages."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bhaona - sutradhar as director and narrator; actors (bhaoriya) with singers (gayan) and instrumentalists (baayan); 'The baayans play the khols'; 'No women take part in the play, and female roles are enacted by men'; performance may be held any time of year; a single bhaona can extend for days; masks of devas, asuras and animals",
+    "https://en.wikipedia.org/wiki/Ankia_Naat - invention attributed to Sankardeva; one-act plays in Brajavali; 'primarily centered on Krishna'; a presentation is called a Bhaona; performance starts with a Sanskrit benediction followed by a Brajavali eulogy; Gayan and Bayan play percussion and the big cymbal",
+    "https://as.wikipedia.org/wiki/অংকীয়া_নাট - 'শংকৰদেৱৰ দ্বাৰা প্ৰদৰ্শিত সৰ্বপ্ৰথম নাট বা ভাওনা আছিল চিহ্ন-যাত্ৰা'; 'নান্দীশ্লোকক মংগলাচৰণ বুলিও কোৱা হয়'; 'ভৰত বাক্য'ৰ অনুৰূপ 'মুক্তি-মঙ্গল ভটিমা'; Brajavali built on Maithili-mixed Brajabuli with local words; 'বেছিভাগ নাটেই ... কৃষ্ণকেন্দ্ৰিক'",
+    "https://as.wikipedia.org/wiki/ভাওনা - 'নাটঘৰ বা মুকলি মঞ্চ'; props: bhota lamp of mustard oil and rice, aar kapur curtain, mahata lamps; costumes dhoti, panjabi, cheleng chadar, pag; 'Putona Raikyosi' image; Doul and Ras in the see-also",
+    "https://as.wikipedia.org/wiki/চিহ্ন-যাত্ৰা - 'সপ্ত বৈকুণ্ঠৰ চিত্ৰ আঁকি দেখুওৱাৰ পিছত'; 'নাটখনি সংলাপবিহীন আছিল আৰু সাতদিন-সাতৰাতি ইয়াৰ অভিনয় চলিছিল'; the play is still not recovered",
+    "https://en.wikipedia.org/wiki/Sankardev - drama list with Cihna Yatra (lost), Parijata-harana, Kali-damana, Rukmini-harana, Keli-gopala, Srirama-vijaya; 'His Cihna Yatra is regarded as one of the first open-air theatrical performances'",
+    "https://en.wikipedia.org/wiki/Madhavdev - 'Drama: Arjun Bhanjan (also known as Dadhimathan), Chordhara, Pimpara Guchowa, Bhumi Letowa, Bhojan Bihar. Except Arjun Bhanjan, his other dramas are called Jumuras'",
+    "https://as.wikipedia.org/wiki/মাধৱদেৱ - নাট-ঝুমুৰা list: অৰ্জুন ভঞ্জন, দধিমথন, চোৰধৰা, পিম্পৰা গুচোৱা, ভোজন বিহাৰ, ভূমি লেটোৱা and others; no Putana Badh",
+    "https://en.wikipedia.org/wiki/Mask_Art_of_Assam - 'currently, the Samaguri Satra is world-famous for its mask crafts'; mask types mukh, bor and suti su mukha; 'innovations introduced by Padma Shri recipient Dr. Hem Chandra Goswami'; GI tag for Majuli masks on 4 March 2024",
+    "https://en.wikipedia.org/wiki/Hem_Chandra_Goswami_(artist) - mask-making artist from Majuli, Padma Shri 2023",
+    "https://en.wikipedia.org/wiki/Majuli_district - the district's satras include 'Sri Sri Samaguri Satra'",
+    "https://en.wikipedia.org/wiki/Ojapali - 'an Assamese narrative song-dance tradition performed by an ensemble led by an oja (lead) and supported by pali (chorus)'",
+    "https://en.wikipedia.org/wiki/Borgeet - borgeets as the devotional songs of the satra and namghar, sung in the nam-prasanga and on occasions such as Doul",
+    "https://as.wikipedia.org/wiki/দেউল - Doul Utsav at Falguna Purnima in Barpeta, kept for three to five days"
+  ],
+  "verification": {
+    "method": "Fetched the raw wikitext of Bhaona, Ankia Naat, Sankardev, Madhavdev, Mask Art of Assam, Hem Chandra Goswami, Majuli district, Ojapali, Borgeet and the Assamese articles অংকীয়া নাট, ভাওনা, মাধৱদেৱ, চিহ্ন-যাত্ৰা and দেউল, then matched every year, name, place and first/oldest claim to a quoted sentence before editing.",
+    "unverified": 0,
+    "contested": 3,
+    "detail": "audit/report-batch-213.md",
+    "open_items": [
+      "'Mukhbota' (Q28), 'Aarana' (Q14) and 'Kopani' (Q18) are not spelled that way in either Wikipedia. The things behind them are documented - the bhota banana-stem lamp of mustard oil, the aar kapur curtain, and the dhoti, panjabi, cheleng chadar and pag dress - so the keys stand and the explanations describe the documented objects. Flagged, not hidden.",
+      "Q20 assumes a day commemorating the first drama. No article names such an observance; the key follows from the Chihna Yatra being the first play, and the explanation says so instead of asserting a festival."
+    ]
+  }
+}
