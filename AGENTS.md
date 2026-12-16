@@ -7073,16 +7073,31 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 199 (batches 1 to 211) |
-| Left | 22 files, 802 questions |
-| Questions scanned | 9,689 |
-| Wrong answers fixed | 419 |
-| Structural fixes (answer text did not match its option) | 3,007 |
-| Explanations improved | 7,572 |
-| Next file, alphabetically | `tea-oil-coal-growth.json` |
+| Audited with a ledger | 200 (batches 1 to 212) |
+| Left | 21 files, 752 questions |
+| Questions scanned | 9,739 |
+| Wrong answers fixed | 421 |
+| Structural fixes (answer text did not match its option) | 3,011 |
+| Explanations improved | 7,618 |
+| Next file, alphabetically | `theatre-ankiya-naat-bhaona-assam.json` |
 
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
-batches 175 to 211 are settled and the push counter is back to 0.
+batches 175 to 211 are settled and the push counter is back to 0. Batch 212
+(`tea-oil-coal-growth.json`, 50 questions, 2 wrong answers) is committed and
+waiting, so the counter reads 2 of 100.
+
+### Batch 212, the one new rule it taught
+
+One wrong fact can sit in two questions. The estates of Maniram Dewan were
+"confiscated by the Company" in Q10 and in Q41, and Wikipedia says they were
+"sold to George Williamson in an auction". Both keys were wrong, both had the
+correct option on the paper, and both stems stayed as they were. When a fact
+turns out wrong, grep the file for the same fact before closing the batch,
+because a duplicated claim is a duplicated error. The other trap in this file
+was the name of Margherita: the Italian link is documented (the engineer
+Chevalier Roberto Paganini, Queen Margherita of Savoy), while the wife of the
+manager is local tradition. The stem asks what the place is *said* to be named
+after, so the key stands and the explanation now separates the two.
 
 ### The six checks, in this order
 
