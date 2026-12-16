@@ -1,0 +1,41 @@
+{
+ "batch": 207,
+ "file": "data/content/gk/space-agencies-missions-isro-nasa.json",
+ "questions": 25,
+ "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+ "audited_at": "2026-12-16",
+ "gate": "python3 audit/audit_file.py ... --check -> PASS (25/25 clean)",
+ "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+ "positions": "python3 audit/answer_positions.py -> PASS",
+ "removal": "python3 audit/no_removal.py -> PASS (25 questions, 100 options, none removed)",
+ "dup": "python3 audit/dup_answers.py -> no group involves this file, 50 groups elsewhere already reviewed",
+ "summary": {
+  "scanned": 25,
+  "wrong_found": 0,
+  "fixed": 25,
+  "already_correct": 10,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 48,
+  "question_level_fixes": 1,
+  "explanation_rewrites": 25,
+  "total_corrections": 74,
+  "language_fixes": 2,
+  "rebalanced": 0,
+  "note": "No wrong answer, but one structural defect. Q9 asked when the Chandrayaan-3 lander came down and none of the four options carried that date: the keyed option said only that it landed near the south pole, and the other three gave dates of different events. The keyed option now reads 23 August 2023 near the lunar south pole. Forty eight answers did not match their option text and all 25 explanations were tautologies or under the floor. Every date held: ISRO on 15 August 1969, Chandrayaan-1 on 22 October 2008 on PSLV-C11, Chandrayaan-2 on 22 July 2019 on GSLV Mk III-M1 with the Vikram lander lost on 7 September 2019, Chandrayaan-3 on 14 July 2023 on LVM3-M4 and down on 23 August 2023, Mangalyaan on 5 November 2013 on PSLV-C25 and in Mars orbit on 24 September 2014, and Aditya-L1 on 2 September 2023 on PSLV-C57 and in halo orbit on 6 January 2024."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/ISRO - 15 August 1969, Vikram Sarabhai",
+  "https://en.wikipedia.org/wiki/Chandrayaan-1 - 22 October 2008, PSLV-C11, water molecules",
+  "https://en.wikipedia.org/wiki/Chandrayaan-2 - 22 July 2019, GSLV Mk III-M1, lander lost 7 September 2019",
+  "https://en.wikipedia.org/wiki/Chandrayaan-3 - 14 July 2023, LVM3-M4, landing 23 August 2023, Shiv Shakti Point, sulphur",
+  "https://en.wikipedia.org/wiki/Mars_Orbiter_Mission - 5 November 2013, orbit 24 September 2014, first attempt",
+  "https://en.wikipedia.org/wiki/Aditya-L1 - 2 September 2023, PSLV-C57, halo orbit 6 January 2024",
+  "https://en.wikipedia.org/wiki/Lagrange_point - L1 about 1.5 million km"
+ ],
+ "verification": {
+  "method": "Each mission date and rocket was checked against its article, and the duplicate checker was run across all 221 files to see whether any question here is asked elsewhere with a different answer. None is.",
+  "unverified": 0,
+  "detail": "audit/report-batch-207.md"
+ }
+}
