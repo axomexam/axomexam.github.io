@@ -1,0 +1,44 @@
+{
+  "batch": 157,
+  "file": "data/content/gk/music-traditions-classical-folk-india.json",
+  "questions": 30,
+  "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (30/30 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 30,
+    "wrong_found": 2,
+    "fixed": 30,
+    "already_correct": 28,
+    "removed": 0,
+    "factual_wrong": 2,
+    "structural_fixes": 1,
+    "question_level_fixes": 4,
+    "explanation_rewrites": 30,
+    "total_corrections": 35,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Two wrong answers: Haridas was not the father of the tradition but the guru of Tansen, and India has no national instrument. Two more slots were cleaned of a mixed option and a wrong name."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Abida_Parveen",
+    "https://en.wikipedia.org/wiki/Bhagavata_Mela",
+    "https://en.wikipedia.org/wiki/Bismillah_Khan",
+    "https://en.wikipedia.org/wiki/Girija_Devi",
+    "https://en.wikipedia.org/wiki/Indian_classical_music",
+    "https://en.wikipedia.org/wiki/Kalbelia",
+    "https://en.wikipedia.org/wiki/Lata_Mangeshkar",
+    "https://en.wikipedia.org/wiki/Sarangadeva",
+    "https://en.wikipedia.org/wiki/Tansen",
+    "https://en.wikipedia.org/wiki/Tappa",
+    "https://en.wikipedia.org/wiki/Tarana"
+  ],
+  "verification": {
+    "file": "audit/verified-music-traditions-classical-folk-india.json",
+    "high_risk": 12,
+    "confirmed_by_source": 12,
+    "corrected": 2,
+    "unverified": 3
+  }
+}
