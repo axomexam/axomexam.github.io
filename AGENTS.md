@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 215 (batches 1 to 227) |
-| Left | 6 files, 225 questions |
-| Questions scanned | 10,266 |
-| Wrong answers fixed | 510 |
-| Structural fixes (answer text did not match its option) | 3,050 |
-| Explanations improved | 8,145 |
-| Next file, alphabetically | `vijayanagar-bahmani.json` |
+| Audited with a ledger | 216 (batches 1 to 228) |
+| Left | 5 files, 175 questions |
+| Questions scanned | 10,316 |
+| Wrong answers fixed | 517 |
+| Structural fixes (answer text did not match its option) | 3,052 |
+| Explanations improved | 8,195 |
+| Next file, alphabetically | `xuanzang-visit.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7087,7 +7087,28 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
-to 227 are committed and waiting, so the counter reads 91 of 100.
+to 228 are committed and waiting, so the counter reads 98 of 100.
+
+### Batch 228, exam attributions drift away from the sources
+
+Nine answers here were wrong, and three of them were the same kind of error: a
+fact everyone repeats that no article actually states. Nuniz was credited with
+calling Vijayanagara the richest kingdom, but the article gives Paes "as large as
+Rome ... the best provided city in the world" and gives Razzak the seven layers
+of forts; nothing supports the Nuniz line. Krishnadevaraya was credited with
+building the Vitthala temple, while the Hampi article says plainly that it is
+unclear who built it and that the work ran across several reigns. Amaruka is not
+a Vijayanagara title; the titles in the article are Andhra Bhoja, Mooru Rayara
+Ganda and Kannada Rajya Rama Ramana.
+
+Three more were origin stories. The Tuluvas are not tied to Kolar in any article;
+Narasa Nayaka was the regent, and Vira Narasimha was the first Tuluva ruler in
+1503. The Qutb Shahis did not found Golconda; the Kakatiyas built the fort in the
+11th century and Sultan Quli built the present stone fortification in 1518.
+
+When a count is contested, ask what the thing was instead of how many there were.
+The Bahmani article says five provincial governors, the textbooks say four
+tarafs, so Q17 now asks what a taraf was, which both agree on.
 
 ### Batch 227, "latest report" answers rot, and so do superlatives
 

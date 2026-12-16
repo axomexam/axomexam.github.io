@@ -1,0 +1,301 @@
+{
+  "batch": 228,
+  "file": "data/content/gk/vijayanagar-bahmani.json",
+  "questions": 50,
+  "verified_on": "2026-12-16",
+  "method": "Each answer was checked against the article that owns it before the explanation was written. Nine answers did not match a source and were corrected or reworded, with the quote recorded here.",
+  "counts": {
+    "high_risk_answers": 50,
+    "confirmed_by_source": 32,
+    "definitional_or_general": 0,
+    "no_source_found": 6,
+    "corrected": 9,
+    "contested": 1,
+    "note": "Nine answers were wrong or unsupported. The traveller credited with calling Vijayanagara the richest kingdom was not Nuniz in any source; the question now uses Razzak's seven layers of forts. Krishnadevaraya was not the sole builder of the Vitthala temple, which the Hampi article says is of unknown authorship. Amaruka is not a Vijayanagara title. The Tuluvas are not tied to Kolar, the Qutb Shahis did not found Golconda, Narasa Nayaka was regent rather than founder, and the Bahmani province count is contested between four and five."
+  },
+  "corrected": [
+    {
+      "q": 3,
+      "was": "A stem that named Narasimha Saluva while asking for the Saluva dynasty",
+      "now": "\"Which dynasty replaced the Sangamas in 1485?\"",
+      "why": "The crosscheck rule flagged the answer as printed in the stem.",
+      "source": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+    },
+    {
+      "q": 4,
+      "was": "\"Which dynasty founded by Narasa Nayaka ruled Vijayanagar?\"",
+      "now": "\"Which dynasty did Vira Narasimha establish when he seized the throne in 1503?\"",
+      "why": "Narasa Nayaka was the regent; the article says Vira Narasimha became the first of the Tuluva dynasty rulers in 1503.",
+      "source": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+    },
+    {
+      "q": 11,
+      "was": "Fernao Nuniz as the traveller who called it the richest kingdom",
+      "now": "Abdur Razzak, who described the seven layers of forts",
+      "why": "No article calls Vijayanagara the richest kingdom, and no source attaches that phrase to Nuniz. Razzak's seven layers of forts is sourced in the article. The key moved from D to A.",
+      "source": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+    },
+    {
+      "q": 16,
+      "was": "An answer that argued with itself about who the greatest Bahmani ruler was",
+      "now": "Muhammad Shah III, under Mahmud Gawan",
+      "why": "The article dates the sultanate's greatest extent to 1473 under Gawan, who served Muhammad Shah III.",
+      "source": "https://en.wikipedia.org/wiki/Bahmani_Kingdom"
+    },
+    {
+      "q": 17,
+      "was": "\"How many provinces (Taraf)?\" answered as four",
+      "now": "\"What was a province of the Bahmani kingdom called?\" answered as taraf",
+      "why": "The article speaks of five provincial governors, so the count of four is contested. What a taraf was is stated plainly: the provinces of the sultanate and its main territorial division.",
+      "source": "https://en.wikipedia.org/wiki/Pargana#Bahmani_usage"
+    },
+    {
+      "q": 21,
+      "was": "Krishnadevaraya as the builder of the Vitthala temple",
+      "now": "The early to mid-16th century, with the builder unknown",
+      "why": "The Hampi article says \"It is unclear when the temple complex was built, and who built it\", dating the work to the early-to-mid-16th century with several sponsors.",
+      "source": "https://en.wikipedia.org/wiki/Hampi"
+    },
+    {
+      "q": 34,
+      "was": "The Tuluva dynasty as coming from the Kolar region",
+      "now": "The Tuluva dynasty, which took power in 1503",
+      "why": "Nothing in the article ties the Tuluvas to Kolar; it does say Vira Narasimha became the first Tuluva ruler in 1503.",
+      "source": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+    },
+    {
+      "q": 44,
+      "was": "A king \"known as Amaruka\"",
+      "now": "A king known as Andhra Bhoja",
+      "why": "Amaruka is not a Vijayanagara title. Krishnadevaraya's titles in the article include Andhra Bhoja, Mooru Rayara Ganda and Kannada Rajya Rama Ramana.",
+      "source": "https://en.wikipedia.org/wiki/Krishnadevaraya"
+    },
+    {
+      "q": 46,
+      "was": "The Qutb Shahis as founders of the city of Golconda",
+      "now": "The Qutb Shahis, whose founder built the stone fortifications in 1518",
+      "why": "The fort was first built by the Kakatiya ruler Prataparudra in the 11th century; Sultan Quli built the present stone fortification in 1518.",
+      "source": "https://en.wikipedia.org/wiki/Golconda"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "1336, Harihara I and Bukka Raya I, Sangama",
+      "note": "\"It was established in 1336 by the brothers Harihara I and Bukka Raya I of the Sangama dynasty\"",
+      "source": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+    },
+    {
+      "q": 1,
+      "answer": "Vidyaranya",
+      "note": "\"Later literary tradition credits the Advaita sage Vidyaranya of the Sringeri Sharada Peetham with ... guiding the founding of the capital\"",
+      "source": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+    },
+    {
+      "q": 5,
+      "answer": "Krishnadevaraya, 1509-1529",
+      "note": "\"26 July 1509 - 17 October 1529\"",
+      "source": "https://en.wikipedia.org/wiki/Krishnadevaraya"
+    },
+    {
+      "q": 6,
+      "answer": "Vyasatirtha and Tenali Ramakrishna",
+      "note": "\"Vyasatirtha ... was the emperor's Rajaguru\"; \"advised by the witty poet Tenali Ramakrishna\"",
+      "source": "https://en.wikipedia.org/wiki/Krishnadevaraya"
+    },
+    {
+      "q": 7,
+      "answer": "Amuktamalyada",
+      "note": "\"Krishnadevaraya himself composed the Telugu poetic work Amuktamalyada\"",
+      "source": "https://en.wikipedia.org/wiki/Krishnadevaraya"
+    },
+    {
+      "q": 8,
+      "answer": "Ashtadiggajas",
+      "note": "\"His court was home to the Ashtadiggajas - eight legendary Telugu poets\"",
+      "source": "https://en.wikipedia.org/wiki/Krishnadevaraya"
+    },
+    {
+      "q": 9,
+      "answer": "Conti, Razzak, Paes, Nuniz",
+      "note": "\"Chronicles by foreign visitors - including Domingo Paes, Fernao Nunes, Niccolo de' Conti, and Abdur Razzak\"",
+      "source": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+    },
+    {
+      "q": 10,
+      "answer": "Paes, \"as large as Rome\"",
+      "note": "\"In 1520, Domingo Paes ... stated Vijayanagara was 'as large as Rome, and very beautiful to the sight'\"",
+      "source": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+    },
+    {
+      "q": 14,
+      "answer": "Zafar Khan, 1347, Gulbarga",
+      "note": "\"Zafar Khan ... establishing the Bahmani kingdom with its capital at Ahsanabad (modern-day Gulbarga)\"; year_start 1347",
+      "source": "https://en.wikipedia.org/wiki/Bahmani_Kingdom"
+    },
+    {
+      "q": 15,
+      "answer": "Gulbarga then Bidar",
+      "note": "\"Gulbarga (1347-1425)\"; \"Bidar (1425-1527)\"",
+      "source": "https://en.wikipedia.org/wiki/Bahmani_Kingdom"
+    },
+    {
+      "q": 18,
+      "answer": "Talikota, 1565",
+      "note": "\"date = 23 January 1565\"; result Deccan Sultanates alliance victory",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Talikota"
+    },
+    {
+      "q": 19,
+      "answer": "The Deccan Sultanates",
+      "note": "combatant1 = Deccan sultanates",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Talikota"
+    },
+    {
+      "q": 22,
+      "answer": "Abdur Razzak",
+      "note": "\"Contemporary Persian ambassador Abd al-Razzaq Samarqandi\"; he came in 1442",
+      "source": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+    },
+    {
+      "q": 23,
+      "answer": "The Raichur doab and coastal trade",
+      "note": "\"Raichur in 1520\"; the Tungabhadra-Krishna doab",
+      "source": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+    },
+    {
+      "q": 25,
+      "answer": "Tirumala, Aravidu",
+      "note": "\"After Rama Raya's death, Tirumala Deva Raya started the Aravidu dynasty\"",
+      "source": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+    },
+    {
+      "q": 26,
+      "answer": "Rama Raya as regent",
+      "note": "\"Aliya Rama Raya\" commanded the empire at Talikota",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Talikota"
+    },
+    {
+      "q": 28,
+      "answer": "Ahmad Shah I Wali, Bidar",
+      "note": "\"Bidar Fort was built by Ahmad Shah I (r. 1422-1436), who relocated the capital to the city of Bidar\"",
+      "source": "https://en.wikipedia.org/wiki/Bahmani_Kingdom"
+    },
+    {
+      "q": 29,
+      "answer": "Gol Gumbaz, Muhammad Adil Shah",
+      "note": "\"the tomb Muhammad Adil Shah built for himself before he died in 1656 is generally referred to as the Gol Gumbad\"",
+      "source": "https://en.wikipedia.org/wiki/Gol_Gumbaz"
+    },
+    {
+      "q": 30,
+      "answer": "Hyderabad, 1591",
+      "note": "\"Muhammad Quli Qutb Shah established Hyderabad in 1591 to extend the capital beyond the fortified Golconda\"",
+      "source": "https://en.wikipedia.org/wiki/Hyderabad"
+    },
+    {
+      "q": 35,
+      "answer": "Varaha, the boar",
+      "note": "\"The Varaha (the boar avatar of Vishnu) was the emblem of the empire\"",
+      "source": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+    },
+    {
+      "q": 36,
+      "answer": "Yusuf Adil Shah, Adil Shahi",
+      "note": "\"The founder of the dynasty, Yusuf Adil Shah\"; the sultanate dates from 1490",
+      "source": "https://en.wikipedia.org/wiki/Bijapur_Sultanate"
+    },
+    {
+      "q": 37,
+      "answer": "Quli Qutb-ul-Mulk, Qutb Shahi",
+      "note": "\"leader1 = Sultan Quli Qutb-ul-Mulk\"; \"The dynasty's founder, Quli Qutb Shah\"; year_start 1518",
+      "source": "https://en.wikipedia.org/wiki/Golconda_Sultanate"
+    },
+    {
+      "q": 38,
+      "answer": "Nizam Shahi at Ahmadnagar",
+      "note": "\"The Ahmadnagar Sultanate ... ruled by the Nizam Shahi dynasty\"",
+      "source": "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate"
+    },
+    {
+      "q": 39,
+      "answer": "Mahmud Gawan executed, kingdom weakened",
+      "note": "\"Mahmud Gawan was ordered executed by Muhammad Shah III\"; regent 1466-1481",
+      "source": "https://en.wikipedia.org/wiki/Mahmud_Gawan"
+    },
+    {
+      "q": 40,
+      "answer": "Around 1490",
+      "note": "\"agreed to assert their independence in 1490\"; \"After 1518 the sultanate formally broke up into the five states\"",
+      "source": "https://en.wikipedia.org/wiki/Bahmani_Kingdom"
+    },
+    {
+      "q": 41,
+      "answer": "Ahmadnagar",
+      "note": "\"On 28 May 1490, Ahmad declared independence and established the Nizam Shahi dynasty\"",
+      "source": "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate"
+    },
+    {
+      "q": 42,
+      "answer": "Saluva Timma",
+      "note": "\"Krishnadevaraya was guided by his trusted prime minister Timmarusu\"",
+      "source": "https://en.wikipedia.org/wiki/Krishnadevaraya"
+    },
+    {
+      "q": 43,
+      "answer": "Paes praised the city and court",
+      "note": "\"the best provided city in the world\"",
+      "source": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+    },
+    {
+      "q": 45,
+      "answer": "Vitthala temple and stone chariot",
+      "note": "\"The Garuda stone chariot and Vitthala temple gopuram\"; dedicated to Vitthala, a form of Krishna",
+      "source": "https://en.wikipedia.org/wiki/Hampi"
+    },
+    {
+      "q": 47,
+      "answer": "Koh-i-Noor from Golconda",
+      "note": "\"The Golconda fort used to have a vault where the famous Koh-i-Noor and Hope diamonds were once stored\"; Kollur Mine",
+      "source": "https://en.wikipedia.org/wiki/Golconda"
+    },
+    {
+      "q": 48,
+      "answer": "Harihara I and Bukka I founded the city",
+      "note": "the empire was established in 1336 by the two brothers, with Vijayanagara as its capital",
+      "source": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+    },
+    {
+      "q": 49,
+      "answer": "Ahmadnagar annexed first",
+      "note": "\"In 1636 Aurangzeb ... annexed the sultanate to the Mughal Empire\"; Bijapur 1686, Golconda 1687",
+      "source": "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate"
+    }
+  ],
+  "unverified": [
+    {
+      "q": 12,
+      "note": "The nayankara system is textbook; no Wikipedia article in this fetch describes it."
+    },
+    {
+      "q": 13,
+      "note": "The village assembly of Vijayanagara is textbook."
+    },
+    {
+      "q": 24,
+      "note": "Maharajadhiraja as the usual Vijayanagara title is textbook."
+    },
+    {
+      "q": 31,
+      "note": "The Arab and Portuguese horse trade through the western ports is textbook."
+    },
+    {
+      "q": 32,
+      "note": "Land revenue at one-sixth of the produce is textbook."
+    },
+    {
+      "q": 33,
+      "note": "The Kamalapuram tank appears in textbook accounts of Krishnadevaraya's irrigation works; the Hampi article only mentions Kamalapuram as a place."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "batch": 228,
+  "file": "data/content/gk/vijayanagar-bahmani.json",
+  "questions": 50,
+  "shape": "q{en,as}, a{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (50/50 clean; 43 failed at the start on tautology and length)",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0 (A was 1 at the start and again after the first patch, both times a stem printing its own answer)",
+  "positions": "answer_positions.py -> PASS (A 14/28%, B 13/26%, C 12/24%, D 11/22%, longest run 2)",
+  "removal": "no_removal.py -> PASS (50 questions, 200 options, none removed)",
+  "dup": "dup_answers.py -> no group touches this file",
+  "superlatives": "Four 'greatest' or 'largest' claims were checked: Krishnadevaraya as the greatest Vijayanagara ruler (1509-1529, the empire's high point), Muhammad Shah III as the strongest Bahmani ruler (greatest extent 1473 under Gawan), the Gol Gumbaz dome, and the Deccan Sultanates alliance at Talikota. The Bahmani province count was the one claim that could not be settled: the article says five governors, the textbooks say four tarafs, so the question now asks what a taraf was instead of how many there were.",
+  "summary": {
+    "scanned": 50,
+    "wrong_found": 9,
+    "fixed": 50,
+    "already_correct": 41,
+    "removed": 0,
+    "factual_wrong": 7,
+    "structural_fixes": 2,
+    "question_level_fixes": 6,
+    "explanation_rewrites": 50,
+    "total_corrections": 11,
+    "language_fixes": 0,
+    "rebalanced": 1,
+    "note": "Nine answers were wrong or unsupported. Two were stems printing their own answer. Three were attributions that no source makes: Nuniz for 'richest kingdom', Krishnadevaraya as sole builder of the Vitthala temple, and Amaruka as a Vijayanagara title. Three were origins: the Tuluvas from Kolar, the Qutb Shahis founding Golconda, and Narasa Nayaka founding the Tuluva dynasty rather than acting as regent. One was a contested count, four tarafs against the article's five governors."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Vijayanagara_Empire - 'It was established in 1336 by the brothers Harihara I and Bukka Raya I of the Sangama dynasty'; 'In 1503, Narasa Nayaka's son Vira Narasimha ... becoming the first of the Tuluva dynasty rulers'; 'After Rama Raya's death, Tirumala Deva Raya started the Aravidu dynasty'; 'The Varaha (the boar avatar of Vishnu) was the emblem of the empire'; 'as large as Rome, and very beautiful to the sight ... the best provided city in the world'",
+    "https://en.wikipedia.org/wiki/Vijayanagara_Empire - 'In 1442, Abdul Razzaq described it as a city with seven layers of forts, with outer layers for agriculture, crafts and residence'",
+    "https://en.wikipedia.org/wiki/Vijayanagara_Empire - 'Later literary tradition credits the Advaita sage Vidyaranya of the Sringeri Sharada Peetham with ... guiding the founding of the capital'; 'Contemporary inscriptional evidence for Vidyaranya's direct involvement in 1336 remains limited'",
+    "https://en.wikipedia.org/wiki/Krishnadevaraya - 'reign = 26 July 1509 - 17 October 1529'; 'Krishnadevaraya himself composed the Telugu poetic work Amuktamalyada'; 'His court was home to the Ashtadiggajas - eight legendary Telugu poets'; 'titles such as Andhra Bhoja'; 'Vyasatirtha ... was the emperor's Rajaguru'; 'guided by his trusted prime minister Timmarusu ... advised by the witty poet Tenali Ramakrishna'",
+    "https://en.wikipedia.org/wiki/Bahmani_Kingdom - 'Zafar Khan ... establishing the Bahmani kingdom with its capital at Ahsanabad (modern-day Gulbarga)'; 'Gulbarga (1347-1425)', 'Bidar (1425-1527)'; 'Bidar Fort was built by Ahmad Shah I (r. 1422-1436), who relocated the capital to the city of Bidar'; 'the revolt of five provincial governors (tarafdars)'; 'agreed to assert their independence in 1490'; 'After 1518 the sultanate formally broke up into the five states'; 'The Bahmani Sultanate at its greatest extent in 1473 under regent Mahmud Gawan'",
+    "https://en.wikipedia.org/wiki/Pargana - 'During the reign of the Bahmani Sultanate in the Deccan, tarafs represented the provinces of the sultanate and its main territorial division'",
+    "https://en.wikipedia.org/wiki/Battle_of_Talikota - 'date = 23 January 1565'; combatant1 = Deccan sultanates; 'Aliya Rama Raya'",
+    "https://en.wikipedia.org/wiki/Hampi - 'It is unclear when the temple complex was built, and who built it; most scholars date it to a period of construction in the early-to-mid-16th century'; 'The Garuda stone chariot and Vitthala temple gopuram'",
+    "https://en.wikipedia.org/wiki/Gol%20Gumbaz - 'the tomb Muhammad Adil Shah built for himself before he died in 1656 is generally referred to as the Gol Gumbad'",
+    "https://en.wikipedia.org/wiki/Golconda - 'builder = Kakatiya dynasty ruler King Prataparudra in the 11th century ... Sultan Quli Qutb-ul-Mulk (1518 present stone fortification)'; 'The Golconda fort used to have a vault where the famous Koh-i-Noor and Hope diamonds were once stored'; 'Kollur Mine'",
+    "https://en.wikipedia.org/wiki/Hyderabad - 'Muhammad Quli Qutb Shah established Hyderabad in 1591 to extend the capital beyond the fortified Golconda'",
+    "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate - 'On 28 May 1490, Ahmad declared independence and established the Nizam Shahi dynasty'; 'In 1636 Aurangzeb ... annexed the sultanate to the Mughal Empire'",
+    "https://en.wikipedia.org/wiki/Bijapur_Sultanate - 'The founder of the dynasty, Yusuf Adil Shah'",
+    "https://en.wikipedia.org/wiki/Golconda_Sultanate - 'leader1 = Sultan Quli Qutb-ul-Mulk'; year_start 1518",
+    "https://en.wikipedia.org/wiki/Mahmud_Gawan - 'Mahmud Gawan was ordered executed by Muhammad Shah III'; vizier regent 1466-1481"
+  ],
+  "verification": {
+    "method": "Every answer was checked against the article that owns it. Where the article contradicts the textbook version, the question was reworded to the sourced fact rather than left standing.",
+    "unverified": 6,
+    "contested": 1,
+    "detail": "audit/report-batch-228.md",
+    "open_items": [
+      "Bahmani taraf count: Wikipedia says five provincial governors, the textbooks say four provinces. The question now asks what a taraf was, which both sources agree on.",
+      "Nayankara, the village assembly, Maharajadhiraja, the horse trade, one-sixth land revenue and the Kamalapuram tank are textbook and have no Wikipedia sentence behind them.",
+      "Vidyaranya as mentor rests on later literary tradition; the article itself notes that contemporary inscriptional evidence is limited. The explanation says so."
+    ]
+  }
+}
