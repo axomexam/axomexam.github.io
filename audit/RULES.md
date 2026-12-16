@@ -264,8 +264,8 @@ The owner's rule: nothing is pushed per batch. One push carries every finished
 batch once 100 wrong answers have piled up since the previous push.
 
 ```
-wrong answers since the last push   100 of 100 - push before the next batch
-batches waiting to be pushed         19   (batches 212 to 230)
+wrong answers since the last push     0 of 100
+batches waiting to be pushed          0   (pushed in batches 212 to 230, PR #106)
 last push                             PR 104 (batches 209 to 211)
 ```
 

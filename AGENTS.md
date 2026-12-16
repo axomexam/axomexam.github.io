@@ -7087,7 +7087,7 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
-to 230 are committed and waiting, past the push threshold.
+to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built.
 
 ### Batch 230, the facts were right and the form was wrong
 
