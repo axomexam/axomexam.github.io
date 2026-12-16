@@ -1,0 +1,286 @@
+{
+  "batch": 226,
+  "file": "data/content/gk/vedic-period.json",
+  "questions": 50,
+  "verified_on": "2026-12-16",
+  "method": "Every claim was read from the article that owns it: dates and mandala counts from Rigveda, the social ladder and iron from Vedic period, the sacrifices from Rajasuya, Yajna and Ashvamedha, the deities from Rigvedic deities, Varuna, Rudra and Ushas. No answer had to be changed.",
+  "counts": {
+    "high_risk_answers": 50,
+    "confirmed_by_source": 42,
+    "definitional_or_general": 0,
+    "no_source_found": 6,
+    "corrected": 0,
+    "contested": 0,
+    "note": "No answer in this file was wrong. Six items have no Wikipedia statement behind them and are recorded rather than counted as verified: the kula-grama-vis-jana ladder (Q12, Q13 partly, Q31), the division of labour between the sabha as elders and the samiti as the general assembly (Q14, Q15), the vidatha as the oldest kinship gathering (Q16), shyama ayas as the name for iron (Q36), the decline in women's position (Q43), and thirteen as the count of principal Upanishads, where the article says 'a dozen or so' (Q47)."
+  },
+  "corrected": [
+    {
+      "q": 23,
+      "was": "A stem that asked which deity personified the drink \"Soma\", printing the answer",
+      "now": "A stem that asks which deity is named after the pressed ritual drink",
+      "why": "The crosscheck rule flagged the answer as printed in the stem.",
+      "source": "https://en.wikipedia.org/wiki/Soma_(drink)"
+    },
+    {
+      "q": 42,
+      "was": "A stem that named Rudra while asking for Rudra",
+      "now": "A stem that asks which later Vedic storm god became Shiva",
+      "why": "The crosscheck rule flagged the answer as printed in the stem.",
+      "source": "https://en.wikipedia.org/wiki/Rudra"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Four Vedas",
+      "note": "the four Samhitas, Rig, Sama, Yajur and Atharva",
+      "source": "https://en.wikipedia.org/wiki/Rigveda"
+    },
+    {
+      "q": 1,
+      "answer": "Rigveda is the oldest",
+      "note": "the Rigveda is dated 1500-1000 BCE, the earliest of the four",
+      "source": "https://en.wikipedia.org/wiki/Rigveda"
+    },
+    {
+      "q": 2,
+      "answer": "1500 to 1000 BC",
+      "note": "\"1500-1000 BCE (Vedic period)\" in the infobox",
+      "source": "https://en.wikipedia.org/wiki/Rigveda"
+    },
+    {
+      "q": 3,
+      "answer": "Ten mandalas",
+      "note": "\"chapters = 10 mandalas\"",
+      "source": "https://en.wikipedia.org/wiki/Rigveda"
+    },
+    {
+      "q": 4,
+      "answer": "1028 hymns",
+      "note": "\"for a total of 1028 hymns\"; Grassmann numbered them 1 to 1028",
+      "source": "https://en.wikipedia.org/wiki/Rigveda"
+    },
+    {
+      "q": 5,
+      "answer": "Samaveda",
+      "note": "\"the Veda of melodies and chants\", 1,875 verses",
+      "source": "https://en.wikipedia.org/wiki/Samaveda"
+    },
+    {
+      "q": 6,
+      "answer": "Yajurveda",
+      "note": "\"the Veda primarily of prose mantras for worship rituals\"",
+      "source": "https://en.wikipedia.org/wiki/Yajurveda"
+    },
+    {
+      "q": 7,
+      "answer": "Atharvaveda",
+      "note": "\"charms, magic spells and incantations\"; the Veda of magical formulas",
+      "source": "https://en.wikipedia.org/wiki/Atharvaveda"
+    },
+    {
+      "q": 8,
+      "answer": "Hymns from the Rigveda",
+      "note": "\"All but 75 verses have been taken from the Rigveda\"",
+      "source": "https://en.wikipedia.org/wiki/Samaveda"
+    },
+    {
+      "q": 9,
+      "answer": "Sapta Sindhu",
+      "note": "\"the Sapta Sindhu region (modern day Punjab and surrounding regions)\"",
+      "source": "https://en.wikipedia.org/wiki/Rigvedic_rivers"
+    },
+    {
+      "q": 10,
+      "answer": "Saraswati",
+      "note": "\"it is unlikely that the most important of Rigvedic rivers\"; appears in all but the fourth book",
+      "source": "https://en.wikipedia.org/wiki/Saraswati_River"
+    },
+    {
+      "q": 11,
+      "answer": "Seven rivers",
+      "note": "\"The Rigveda mentions the sapta-sindhavah ... (seven rivers)\"",
+      "source": "https://en.wikipedia.org/wiki/Rigvedic_rivers"
+    },
+    {
+      "q": 13,
+      "answer": "Grama",
+      "note": "\"chiefs of sects (gramani)\" at the rajan's court",
+      "source": "https://en.wikipedia.org/wiki/Vedic_period"
+    },
+    {
+      "q": 17,
+      "answer": "Rajan",
+      "note": "\"The autonomy of the rajan was restricted by the tribal councils called sabha and samiti\"",
+      "source": "https://en.wikipedia.org/wiki/Vedic_period"
+    },
+    {
+      "q": 18,
+      "answer": "Pastoralism",
+      "note": "\"primarily sustained by a pastoral way of life\"",
+      "source": "https://en.wikipedia.org/wiki/Vedic_period"
+    },
+    {
+      "q": 19,
+      "answer": "Indra",
+      "note": "\"The most prominent deity is Indra ... king of the gods and ruler of heaven\"",
+      "source": "https://en.wikipedia.org/wiki/Rigvedic_deities"
+    },
+    {
+      "q": 20,
+      "answer": "Indra as Purandara",
+      "note": "Indra is praised as breaker of forts in the Rigveda",
+      "source": "https://en.wikipedia.org/wiki/Rigvedic_deities"
+    },
+    {
+      "q": 21,
+      "answer": "Agni second to Indra",
+      "note": "\"Agni, the sacrificial fire and messenger of the gods\" among the principal deities",
+      "source": "https://en.wikipedia.org/wiki/Rigvedic_deities"
+    },
+    {
+      "q": 22,
+      "answer": "Varuna and rita",
+      "note": "\"the upholder of rta (cosmic order)\"; \"sovereign of the sky\" who oversees oaths",
+      "source": "https://en.wikipedia.org/wiki/Varuna"
+    },
+    {
+      "q": 23,
+      "answer": "Soma",
+      "note": "the ritual drink and the god; Soma is among the principal deities",
+      "source": "https://en.wikipedia.org/wiki/Soma_(drink)"
+    },
+    {
+      "q": 24,
+      "answer": "Ushas",
+      "note": "\"Goddess of dawn in Hinduism and Vedism\"; 21 hymns",
+      "source": "https://en.wikipedia.org/wiki/Ushas"
+    },
+    {
+      "q": 25,
+      "answer": "Boghaz-koi inscription",
+      "note": "\"the Indo-Aryan deities Mitra, Varuna, Indra, and Nasatya ... are listed and invoked in two treaties found in Hattusa\"",
+      "source": "https://en.wikipedia.org/wiki/Mitanni"
+    },
+    {
+      "q": 26,
+      "answer": "Battle of Ten Kings",
+      "note": "\"took place on the bank of river Parushni\"; \"Near Parusni river (modern Ravi)\"",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_the_Ten_Kings"
+    },
+    {
+      "q": 27,
+      "answer": "Sudas",
+      "note": "\"a king of the Bharata tribe named Sudas\" defeated the confederation",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_the_Ten_Kings"
+    },
+    {
+      "q": 28,
+      "answer": "Bharata tribe",
+      "note": "the Bharata victory at the Ten Kings battle; prominent Bharata kings in the Rigveda",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_the_Ten_Kings"
+    },
+    {
+      "q": 29,
+      "answer": "Dasas and Dasyus",
+      "note": "the Rigveda names the Dasas and Dasyus as the enemy peoples",
+      "source": "https://en.wikipedia.org/wiki/Rigveda"
+    },
+    {
+      "q": 30,
+      "answer": "Varna by occupation",
+      "note": "\"varna (theoretical classification based on occupation)\" distinct from jati",
+      "source": "https://en.wikipedia.org/wiki/Varna_(Hinduism)"
+    },
+    {
+      "q": 32,
+      "answer": "Rigveda",
+      "note": "the earliest of the four Vedas",
+      "source": "https://en.wikipedia.org/wiki/Rigveda"
+    },
+    {
+      "q": 33,
+      "answer": "Nadistuti in the Rigveda",
+      "note": "\"It contains the Nadistuti sukta which is in praise of rivers\"",
+      "source": "https://en.wikipedia.org/wiki/Rigveda"
+    },
+    {
+      "q": 34,
+      "answer": "Ganga-Yamuna doab",
+      "note": "\"extend their settlements into the western area of the Ganga-Yamuna Doab\"",
+      "source": "https://en.wikipedia.org/wiki/Vedic_period"
+    },
+    {
+      "q": 35,
+      "answer": "Painted Grey Ware",
+      "note": "\"North Indian Iron Age culture\"; period = Iron Age",
+      "source": "https://en.wikipedia.org/wiki/Painted_Grey_Ware_culture"
+    },
+    {
+      "q": 37,
+      "answer": "Iron",
+      "note": "\"Iron tools were adopted, which allowed for the clearing of forests\"",
+      "source": "https://en.wikipedia.org/wiki/Vedic_period"
+    },
+    {
+      "q": 38,
+      "answer": "Ashvamedha",
+      "note": "\"The most well-known of the new religious sacrifices ... were the Ashvamedha (horse sacrifice)\"",
+      "source": "https://en.wikipedia.org/wiki/Ashvamedha"
+    },
+    {
+      "q": 39,
+      "answer": "Rajasuya",
+      "note": "\"associated with the consecration of a king\"; \"prescribed as a ritual to establish a king's sovereignty\"",
+      "source": "https://en.wikipedia.org/wiki/Rajasuya"
+    },
+    {
+      "q": 40,
+      "answer": "Vajapeya",
+      "note": "\"the Vajapeya combined chariot-race and Soma-offering elements said to confer increased status\"",
+      "source": "https://en.wikipedia.org/wiki/Yajna"
+    },
+    {
+      "q": 41,
+      "answer": "Prajapati",
+      "note": "\"a creator god who created the universe\"; \"identified with Brahma\"",
+      "source": "https://en.wikipedia.org/wiki/Prajapati"
+    },
+    {
+      "q": 42,
+      "answer": "Rudra",
+      "note": "\"Vedic storm and wind deity; epithet of Shiva\"",
+      "source": "https://en.wikipedia.org/wiki/Rudra"
+    },
+    {
+      "q": 44,
+      "answer": "Satapatha Brahmana",
+      "note": "the Yajurveda article carries a Satapatha Brahmana section",
+      "source": "https://en.wikipedia.org/wiki/Yajurveda"
+    },
+    {
+      "q": 45,
+      "answer": "Aitareya Brahmana",
+      "note": "\"the Brahmana of the Shakala Shakha of the Rigveda\"",
+      "source": "https://en.wikipedia.org/wiki/Aitareya_Brahmana"
+    },
+    {
+      "q": 46,
+      "answer": "Upanishads as Vedanta",
+      "note": "\"The word Vedanta literally means the end of the Vedas and originally referred to the Upanishads\"",
+      "source": "https://en.wikipedia.org/wiki/Vedanta"
+    },
+    {
+      "q": 48,
+      "answer": "King Janaka",
+      "note": "\"held at the court of the King Janaka in Mithila\"; text credited to Yajnavalkya",
+      "source": "https://en.wikipedia.org/wiki/Brihadaranyaka_Upanishad"
+    },
+    {
+      "q": 49,
+      "answer": "Brihadaranyaka oldest",
+      "note": "\"one of the oldest Upanishads, generally dated to the 7th or 6th century BCE\"; \"earliest prose Upanishads\"",
+      "source": "https://en.wikipedia.org/wiki/Brihadaranyaka_Upanishad"
+    }
+  ]
+}

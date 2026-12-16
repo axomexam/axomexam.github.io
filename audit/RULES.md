@@ -265,7 +265,7 @@ batch once 100 wrong answers have piled up since the previous push.
 
 ```
 wrong answers since the last push    87 of 100
-batches waiting to be pushed         14   (batches 212 to 225)
+batches waiting to be pushed         15   (batches 212 to 226)
 last push                             PR 104 (batches 209 to 211)
 ```
 

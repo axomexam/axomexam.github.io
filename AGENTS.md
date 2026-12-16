@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 213 (batches 1 to 225) |
-| Left | 8 files, 310 questions |
-| Questions scanned | 10,181 |
+| Audited with a ledger | 214 (batches 1 to 226) |
+| Left | 7 files, 260 questions |
+| Questions scanned | 10,231 |
 | Wrong answers fixed | 506 |
-| Structural fixes (answer text did not match its option) | 3,048 |
-| Explanations improved | 8,060 |
-| Next file, alphabetically | `vedic-period.json` |
+| Structural fixes (answer text did not match its option) | 3,050 |
+| Explanations improved | 8,110 |
+| Next file, alphabetically | `vegetation-forest-types-india.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7087,7 +7087,27 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
-to 225 are committed and waiting, so the counter reads 87 of 100.
+to 226 are committed and waiting, so the counter reads 87 of 100.
+
+### Batch 226, a file can be right and still fail the gate
+
+Not one answer in `vedic-period.json` was wrong. All 50 explanations were
+tautologies or under length, in both languages, and two stems printed their own
+answers. A batch is not finished until the gate passes even when the facts hold,
+so expect batches like this: 50 explanation rewrites, 2 stems, no key changes.
+
+This file stores options as flat arrays, `options.en` and `options.as`, not as a
+list of `{en, as}` objects. The patch script has to read and write that shape or
+it will silently corrupt the file. Check the shape before writing the patch.
+
+Six items here rest on NCERT rather than Wikipedia: the kula-grama-vis-jana
+ladder, sabha as elders against samiti as the general assembly, the vidatha,
+shyama ayas for iron, the decline in women's position, and thirteen principal
+Upanishads against the article's "a dozen or so". They are listed as unverified
+in the ledger instead of being described as sourced.
+
+Watch Assamese explanation length. Nine of them sat just under 100 characters,
+which the tautology rule catches even when the sentence is fine.
 
 ### Batch 225, astronomy numbers go stale quietly
 
