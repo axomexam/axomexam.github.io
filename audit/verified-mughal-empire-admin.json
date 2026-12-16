@@ -1,0 +1,214 @@
+{
+  "batch": 155,
+  "file": "data/content/gk/mughal-empire-admin.json",
+  "questions": 54,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the battles, the emperors, the offices and the monuments named in the file.",
+  "claims": [
+    {
+      "q": 1,
+      "claim": "the first battle of Panipat was fought in 1526",
+      "url": "https://en.wikipedia.org/wiki/First_Battle_of_Panipat",
+      "note": "the article gives the year",
+      "result": "confirmed"
+    },
+    {
+      "q": 3,
+      "claim": "Khanwa was fought in 1527",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Khanwa",
+      "note": "the article gives the year",
+      "result": "confirmed"
+    },
+    {
+      "q": 5,
+      "claim": "Ghaghra was fought in 1529",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Ghaghra",
+      "note": "the article gives the year",
+      "result": "confirmed"
+    },
+    {
+      "q": 6,
+      "claim": "Babur wrote the Baburnama in Chagatai Turkish",
+      "url": "https://en.wikipedia.org/wiki/Babur",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 9,
+      "claim": "the battle of Kannauj or Bilgram was fought in 1540",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Kannauj",
+      "note": "the article gives the year",
+      "result": "confirmed"
+    },
+    {
+      "q": 11,
+      "claim": "Sher Shah issued the Rupiya",
+      "url": "https://en.wikipedia.org/wiki/Rupiya",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 12,
+      "claim": "Sher Shah built the Grand Trunk Road from Sonargaon to Peshawar",
+      "url": "https://en.wikipedia.org/wiki/Grand_Trunk_Road",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 14,
+      "claim": "the second battle of Panipat was fought in 1556 against Hemu",
+      "url": "https://en.wikipedia.org/wiki/Second_Battle_of_Panipat",
+      "note": "the article gives both",
+      "result": "confirmed"
+    },
+    {
+      "q": 24,
+      "claim": "Akbar built the Ibadat Khana at Fatehpur Sikri",
+      "url": "https://en.wikipedia.org/wiki/Ibadat_Khana",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 25,
+      "claim": "Akbar proclaimed the Din-i Ilahi in 1582",
+      "url": "https://en.wikipedia.org/wiki/Din-i_Ilahi",
+      "note": "the article gives the year",
+      "result": "confirmed"
+    },
+    {
+      "q": 26,
+      "claim": "Jahangir executed Guru Arjan Dev in 1606",
+      "url": "https://en.wikipedia.org/wiki/Guru_Arjan",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 29,
+      "claim": "Sir Thomas Roe was at Jahangir court from 1615 to 1619",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Roe",
+      "note": "the article gives the years",
+      "result": "confirmed"
+    },
+    {
+      "q": 35,
+      "claim": "Aurangzeb built the Bibi Ka Maqbara for Dilras Banu Begum",
+      "url": "https://en.wikipedia.org/wiki/Bibi_Ka_Maqbara",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 37,
+      "claim": "Aurangzeb ordered the execution of Guru Tegh Bahadur in 1675",
+      "url": "https://en.wikipedia.org/wiki/Guru_Tegh_Bahadur",
+      "note": "the article gives both",
+      "result": "confirmed"
+    },
+    {
+      "q": 38,
+      "claim": "Sambhaji was executed by Aurangzeb in 1689",
+      "url": "https://en.wikipedia.org/wiki/Sambhaji",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 42,
+      "claim": "Nadir Shah defeated the Mughals at Karnal in 1739",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Karnal",
+      "note": "the article gives both",
+      "result": "confirmed"
+    },
+    {
+      "q": 48,
+      "claim": "a jagir was a revenue assignment in place of salary",
+      "url": "https://en.wikipedia.org/wiki/Jagir",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 53,
+      "claim": "Jahangir laid out the Shalimar garden at Srinagar",
+      "url": "https://en.wikipedia.org/wiki/Shalimar_Bagh,_Srinagar",
+      "note": "the article says so",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 18,
+    "confirmed_by_source": 18,
+    "corrected": 1,
+    "unverified": 1
+  },
+  "corrections": [
+    {
+      "q": 42,
+      "kind": "option corrected",
+      "was": "The battle of Nadir Shah invasion of Delhi (1739 AD)",
+      "now": "The battle of Karnal, where Nadir Shah defeated the Mughals in 1739 AD",
+      "why": "Nadir Shah fought and won a battle at Karnal before he entered Delhi, and the option now names the battle instead of describing an invasion.",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Karnal"
+    },
+    {
+      "q": 37,
+      "kind": "question replaced",
+      "was": "Which Muslim scholar issued a fatwa against Aurangzeb? = no prominent fatwa was issued",
+      "now": "Which emperor ordered the execution of Guru Tegh Bahadur in 1675? = Aurangzeb",
+      "why": "The old slot answered that nothing happened, which no examiner would ask. The execution of the ninth Guru is on record with the emperor who ordered it.",
+      "url": "https://en.wikipedia.org/wiki/Guru_Tegh_Bahadur"
+    },
+    {
+      "q": 43,
+      "kind": "question reworded",
+      "was": "Who was the painter of the Padshahnama?",
+      "now": "What is the Padshahnama?",
+      "why": "The Padshahnama is a chronicle with paintings by several court artists, so no single painter answers the old stem.",
+      "url": "https://en.wikipedia.org/wiki/Padshahnama"
+    },
+    {
+      "q": 45,
+      "kind": "question reworded",
+      "was": "Which Mughal emperor was a patron of the Akbarnama written by Abul Fazl?",
+      "now": "Which Mughal emperor commissioned the official history that Abul Fazl wrote?",
+      "why": "The old stem printed the answer inside the name of the book.",
+      "url": "https://en.wikipedia.org/wiki/Akbarnama"
+    },
+    {
+      "q": 48,
+      "kind": "question replaced",
+      "was": "Which emperor introduced revenue farming on a large scale? = Aurangzeb",
+      "now": "What was a jagir in the Mughal empire? = a revenue assignment in place of salary",
+      "why": "Revenue farming ran through several reigns and cannot be pinned to one emperor, so the slot now asks about the jagir, which the article settles.",
+      "url": "https://en.wikipedia.org/wiki/Jagir"
+    }
+  ],
+  "unverified": [
+    {
+      "q": 10,
+      "claim": "Sher Shah graded the land by fertility in biswa",
+      "why": "The measurement system is described in the general histories but the article on Sher Shah does not set out the biswa grading, so the claim rests on the textbook account."
+    }
+  ],
+  "notes": [
+    "One option named an invasion where a battle was meant, so the option now says Karnal.",
+    "One question answered that nothing happened, one asked for a painter where the answer was a book, one printed its own answer in the stem, and one pinned revenue farming to a single emperor. All four slots were rewritten."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Babur",
+    "https://en.wikipedia.org/wiki/Battle_of_Ghaghra",
+    "https://en.wikipedia.org/wiki/Battle_of_Kannauj",
+    "https://en.wikipedia.org/wiki/Battle_of_Karnal",
+    "https://en.wikipedia.org/wiki/Battle_of_Khanwa",
+    "https://en.wikipedia.org/wiki/Bibi_Ka_Maqbara",
+    "https://en.wikipedia.org/wiki/Din-i_Ilahi",
+    "https://en.wikipedia.org/wiki/First_Battle_of_Panipat",
+    "https://en.wikipedia.org/wiki/Grand_Trunk_Road",
+    "https://en.wikipedia.org/wiki/Guru_Arjan",
+    "https://en.wikipedia.org/wiki/Guru_Tegh_Bahadur",
+    "https://en.wikipedia.org/wiki/Ibadat_Khana",
+    "https://en.wikipedia.org/wiki/Jagir",
+    "https://en.wikipedia.org/wiki/Rupiya",
+    "https://en.wikipedia.org/wiki/Sambhaji",
+    "https://en.wikipedia.org/wiki/Second_Battle_of_Panipat",
+    "https://en.wikipedia.org/wiki/Shalimar_Bagh,_Srinagar",
+    "https://en.wikipedia.org/wiki/Thomas_Roe"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "batch": 155,
+  "file": "data/content/gk/mughal-empire-admin.json",
+  "questions": 54,
+  "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (54/54 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 54,
+    "wrong_found": 1,
+    "fixed": 54,
+    "already_correct": 53,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "question_level_fixes": 5,
+    "explanation_rewrites": 54,
+    "total_corrections": 59,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "One wrong answer: the 1739 defeat was the battle of Karnal, not an invasion of Delhi. Four questions were rewritten, one of which answered that nothing happened."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Babur",
+    "https://en.wikipedia.org/wiki/Battle_of_Ghaghra",
+    "https://en.wikipedia.org/wiki/Battle_of_Kannauj",
+    "https://en.wikipedia.org/wiki/Battle_of_Karnal",
+    "https://en.wikipedia.org/wiki/Battle_of_Khanwa",
+    "https://en.wikipedia.org/wiki/Bibi_Ka_Maqbara",
+    "https://en.wikipedia.org/wiki/Din-i_Ilahi",
+    "https://en.wikipedia.org/wiki/First_Battle_of_Panipat",
+    "https://en.wikipedia.org/wiki/Grand_Trunk_Road",
+    "https://en.wikipedia.org/wiki/Guru_Arjan",
+    "https://en.wikipedia.org/wiki/Guru_Tegh_Bahadur",
+    "https://en.wikipedia.org/wiki/Ibadat_Khana",
+    "https://en.wikipedia.org/wiki/Jagir",
+    "https://en.wikipedia.org/wiki/Rupiya",
+    "https://en.wikipedia.org/wiki/Sambhaji",
+    "https://en.wikipedia.org/wiki/Second_Battle_of_Panipat",
+    "https://en.wikipedia.org/wiki/Shalimar_Bagh,_Srinagar",
+    "https://en.wikipedia.org/wiki/Thomas_Roe"
+  ],
+  "verification": {
+    "file": "audit/verified-mughal-empire-admin.json",
+    "high_risk": 18,
+    "confirmed_by_source": 18,
+    "corrected": 1,
+    "unverified": 1
+  }
+}
