@@ -1,0 +1,39 @@
+{
+ "batch": 193,
+ "file": "data/content/gk/revolutionary-movements.json",
+ "questions": 70,
+ "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+ "audited_at": "2026-12-15",
+ "gate": "python3 audit/audit_file.py ... --check -> PASS (69 clean, 1 advisory)",
+ "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+ "positions": "python3 audit/answer_positions.py -> PASS",
+ "removal": "python3 audit/no_removal.py -> PASS (70 questions, 280 options, none removed)",
+ "summary": {
+  "scanned": 70,
+  "wrong_found": 4,
+  "fixed": 42,
+  "already_correct": 28,
+  "removed": 0,
+  "factual_wrong": 4,
+  "structural_fixes": 0,
+  "question_level_fixes": 2,
+  "explanation_rewrites": 40,
+  "total_corrections": 42,
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "note": "Four wrong answers. The RSP was founded on 19 March 1940 by Tridib Chaudhuri, not by Ajoy Mukherjee. The Bharat Mata Society was Sardar Ajit Singh's body in the Punjab, with Sufi Amba Prasad among the founders, and not Shyamji Krishna Varma's, whose London body was the Indian Home Rule Society. The Kirti Kisan Sabha and its paper Kirti belonged to Sohan Singh Josh, who founded them in 1928, so the key moved off Bhagat Singh. Q55 asked who escaped from Alipore jail and gave Upen Banerjee, which nothing supports; the jail killing the case is remembered for is of the approver Naren Goswami, shot by Kanailal Dutt and Satyendranath Bose, so the question now asks that. Q68 had its answer copied into its explanation, so it was rebuilt as a proper question about Tarak Nath Das."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Revolutionary_Socialist_Party_(India) - 'founded on 19 March 1940 by Tridib Chaudhuri'",
+  "https://en.wikipedia.org/wiki/Sardar_Ajit_Singh - 'Ajit Singh established the Bharat Mata Society and published a journal named Bharat Mata'",
+  "https://en.wikipedia.org/wiki/Sufi_Amba_Prasad - 'In 1906, Prasad was one of the key founding members of the Bharat Mata Society'",
+  "https://en.wikipedia.org/wiki/Kirti_Kisan_Sabha - 'founded by Sohan Singh Josh in 1928', mouthpiece Kirti",
+  "https://en.wikipedia.org/wiki/Mohan_Singh_(general) - founder and leader of the Indian National Army",
+  "https://en.wikipedia.org/wiki/Alipore_bomb_case"
+ ],
+ "verification": {
+  "method": "Each of the four disputed founders was settled from the article on that body or person, quoted in the sources list. The rest of the file was checked against the standard accounts of Abhinav Bharat, India House, Ghadar, HSRA and Chittagong.",
+  "unverified": 0,
+  "detail": "audit/report-batch-193.md"
+ }
+}
