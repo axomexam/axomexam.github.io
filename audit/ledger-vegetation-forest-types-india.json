@@ -1,0 +1,55 @@
+{
+  "batch": 227,
+  "file": "data/content/gk/vegetation-forest-types-india.json",
+  "questions": 35,
+  "shape": "q{en,as}, a{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (35/35 clean; 32 questions failed at the start on tautology and length in both languages)",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> PASS (A 9/26%, B 9/26%, C 9/26%, D 8/23%, longest run 2)",
+  "removal": "no_removal.py -> PASS (35 questions, 140 options, none removed)",
+  "dup": "dup_answers.py -> no group touches this file",
+  "superlatives": "Three 'largest' claims were checked: tropical deciduous as the largest group (65.6 percent against 12.1 for evergreens, from the forest type table), the Sundarbans as the world's largest mangrove forest (10,277 sq km), and Dehing Patkai, where the article says 'largest stretch of lowland rainforests in India' and the answer now uses exactly that.",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 4,
+    "fixed": 35,
+    "already_correct": 31,
+    "removed": 0,
+    "factual_wrong": 4,
+    "structural_fixes": 0,
+    "question_level_fixes": 3,
+    "explanation_rewrites": 35,
+    "total_corrections": 7,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Two answers were simply out of date: forest cover 21.71 percent and forest plus tree cover 24.62 percent are the 2021 figures, against 21.76 and 25.17 in the 2023 report. Two answers claimed more than any article supports: Dehing Patkai is the largest stretch of lowland rainforest, not the largest rainforest, and Mizoram is where 44 percent of the area is bamboo bearing, not the country's main bamboo producer. The forest type table in the Forestry in India article also settled the 65 percent figure for deciduous forests as 37.0 plus 28.6."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Forestry_in_India - 'According to the 2023 India State of Forest Report, India's combined forest and tree cover spans 827356.95 km2. This total accounts for 25.17 percent ... actual forest cover makes up 715342.61 km2, or 21.76 percent of the land. The remaining 112014.34 km2, equal to 3.41 percent, consists of tree cover outside recorded forest areas'",
+    "https://en.wikipedia.org/wiki/Forestry_in_India - forest type table: 'Tropical Moist Deciduous Forests 2,36,794 37.0', 'Tropical Dry Deciduous Forests 1,86,620 28.6', 'Tropical Wet Evergreen Forests 51,249 8.0', 'Tropical Semi Evergreen Forests 26,424 4.1', 'Tropical Thorn Forests 16,491 2.6', 'Littoral & Swamp Forests 4,046 0.6'",
+    "https://en.wikipedia.org/wiki/Forestry_in_India - 'Indian forests types include tropical evergreens, tropical deciduous, swamps, mangroves, sub-tropical, montane, scrub, sub-alpine and alpine forests'",
+    "https://en.wikipedia.org/wiki/Forestry_in_India - 'teak was extensively exploited by the British colonial government for ship construction, sal and pine in India for railway sleepers'",
+    "https://en.wikipedia.org/wiki/Forest_cover_by_state_in_India - state table: Assam 78,438 area, 28,105 forest, 35.83%; Sikkim 47.13%; Arunachal 79.96%; Manipur 77.69%; Meghalaya 76.76%; Mizoram 86.27%; Nagaland 75.33%; Tripura 73.68%",
+    "https://en.wikipedia.org/wiki/Sundarbans - 'Spread across 10,277 km2, it is the world's largest mangrove forest'; 'The dominant mangrove species Heritiera fomes is locally known as sundri or sundari'",
+    "https://en.wikipedia.org/wiki/Dehing_Patkai_National_Park - 'Dehing Patkai National Park harbours the largest stretch of lowland rainforests in India'; 'a dipterocarp-dominated lowland rainforest'",
+    "https://en.wikipedia.org/wiki/Mizoram - 'about 9,245 km2 (44%) of the state's area is bamboo bearing'; 'Slash-and-burn farming, also known as jhum, is the most common form of farming in the state'",
+    "https://en.wikipedia.org/wiki/Van_Mahotsav - 'an annual one-week tree-planting festival in India which is celebrated in the first week of July'",
+    "https://en.wikipedia.org/wiki/Ficus_benghalensis - 'Ficus benghalensis is the national tree of India'",
+    "https://en.wikipedia.org/wiki/Sacred_groves_of_India - 'forest groves which are communally protected and usually have a religious connotation'",
+    "https://en.wikipedia.org/wiki/Terai - 'characterised by tall grasslands, scrub savannah, sal forests and clay rich swamps'",
+    "https://en.wikipedia.org/wiki/Dipterocarpus_retusus - 'commonly known as hollong'; 'Hollong is the state tree of Assam and Arunachal Pradesh'"
+  ],
+  "verification": {
+    "method": "Both headline percentages and the forest type shares come from the ISFR figures quoted in the Forestry in India article. Where no article states a claim, the item is listed as unverified rather than presented as sourced.",
+    "unverified": 11,
+    "contested": 0,
+    "detail": "audit/report-batch-227.md",
+    "open_items": [
+      "Q0 and Q1 will go stale again with the next State of Forest Report. The stem now names the 2023 report so the figure and the question stay together.",
+      "The one-third forest target of the National Forest Policy 1988 has no Wikipedia sentence behind it; the article is a stub.",
+      "The rainfall bands for moist and dry deciduous forests (100-200 cm and 50-100 cm) are textbook and unverified.",
+      "The Jeypore rainforest's fame for hollong trees has no article. The hollong species and its status as the state tree are sourced, the forest is not."
+    ]
+  }
+}

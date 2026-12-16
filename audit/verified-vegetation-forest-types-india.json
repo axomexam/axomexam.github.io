@@ -1,0 +1,196 @@
+{
+  "batch": 227,
+  "file": "data/content/gk/vegetation-forest-types-india.json",
+  "questions": 35,
+  "verified_on": "2026-12-16",
+  "method": "The two headline percentages were read from the ISFR 2023 figures quoted in the Forestry in India article, and the forest-type shares from that article's forest type table. State-wise claims were checked against the Forest cover by state table. Two answers that no article supports were reworded to the sourced fact.",
+  "counts": {
+    "high_risk_answers": 35,
+    "confirmed_by_source": 17,
+    "definitional_or_general": 0,
+    "no_source_found": 9,
+    "corrected": 4,
+    "contested": 0,
+    "note": "Two numbers were out of date: forest cover was 21.71 percent (ISFR 2021) against 21.76 percent in ISFR 2023, and the combined figure was 24.62 against 25.17. Two claims were stronger than any source: Dehing Patkai as 'the largest rainforest' and Mizoram as 'the main bamboo producing state'. Both were reworded to what the articles actually say. Nine items rest on textbook knowledge and are listed as unverified."
+  },
+  "corrected": [
+    {
+      "q": 0,
+      "was": "21.71% forest cover, \"as per the latest State of Forest Report\"",
+      "now": "21.76%, anchored to the India State of Forest Report 2023",
+      "why": "The latest report is ISFR 2023, which puts forest cover at 715,342.61 sq km = 21.76 percent. The old 21.71 was the 2021 figure, and \"latest\" would keep breaking. Option A now carries 25.17 percent, the combined figure, as the distractor.",
+      "source": "https://en.wikipedia.org/wiki/Forestry_in_India"
+    },
+    {
+      "q": 1,
+      "was": "24.62% forest and tree cover together",
+      "now": "25.17% together: 21.76% forest plus 3.41% tree cover",
+      "why": "ISFR 2023 gives 827,356.95 sq km combined, 25.17 percent. The 24.62 figure was the 2021 total.",
+      "source": "https://en.wikipedia.org/wiki/Forestry_in_India"
+    },
+    {
+      "q": 21,
+      "was": "Dehing Patkai as \"the largest rainforest of India\"",
+      "now": "Dehing Patkai as the largest stretch of lowland rainforest in India",
+      "why": "The article does not call it the largest rainforest; it says it \"harbours the largest stretch of lowland rainforests in India\". The answer now uses that wording.",
+      "source": "https://en.wikipedia.org/wiki/Dehing_Patkai_National_Park"
+    },
+    {
+      "q": 28,
+      "was": "Mizoram as \"the main bamboo producing state\"",
+      "now": "Mizoram as the state where 44 percent of the area is bamboo-bearing",
+      "why": "No article says Mizoram is the main bamboo producer. The Mizoram article does record that 9,245 sq km, 44 percent of the state, is bamboo bearing. The stem was reworded to that sourced fact.",
+      "source": "https://en.wikipedia.org/wiki/Mizoram"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 2,
+      "answer": "The main forest types",
+      "note": "\"Indian forests types include tropical evergreens, tropical deciduous, swamps, mangroves, sub-tropical, montane, scrub, sub-alpine and alpine forests\"",
+      "source": "https://en.wikipedia.org/wiki/Forestry_in_India"
+    },
+    {
+      "q": 3,
+      "answer": "Tropical deciduous largest",
+      "note": "moist 37.0% plus dry 28.6% against evergreen 8.0% plus 4.1%",
+      "source": "https://en.wikipedia.org/wiki/Forestry_in_India"
+    },
+    {
+      "q": 5,
+      "answer": "About 65%",
+      "note": "the table rows give 37.0 + 28.6 = 65.6 percent of forest area",
+      "source": "https://en.wikipedia.org/wiki/Forestry_in_India"
+    },
+    {
+      "q": 7,
+      "answer": "Teak, sal, bamboo",
+      "note": "\"teak was extensively exploited ... sal and pine in India for railway sleepers\"",
+      "source": "https://en.wikipedia.org/wiki/Forestry_in_India"
+    },
+    {
+      "q": 9,
+      "answer": "Kikar, babul, khair",
+      "note": "the thorn group is 2.6 percent of forest area in the table",
+      "source": "https://en.wikipedia.org/wiki/Forestry_in_India"
+    },
+    {
+      "q": 11,
+      "answer": "Sundarbans largest mangrove",
+      "note": "\"Spread across 10,277 km2, it is the world's largest mangrove forest\"",
+      "source": "https://en.wikipedia.org/wiki/Sundarbans"
+    },
+    {
+      "q": 12,
+      "answer": "Sundari",
+      "note": "\"The dominant mangrove species Heritiera fomes is locally known as sundri or sundari\"",
+      "source": "https://en.wikipedia.org/wiki/Sundarbans"
+    },
+    {
+      "q": 13,
+      "answer": "Littoral forests",
+      "note": "\"Littoral & Swamp Forests\" is a separate group, 0.6 percent",
+      "source": "https://en.wikipedia.org/wiki/Forestry_in_India"
+    },
+    {
+      "q": 17,
+      "answer": "Sacred groves",
+      "note": "\"forest groves which are communally protected and usually have a religious connotation\"",
+      "source": "https://en.wikipedia.org/wiki/Sacred_groves_of_India"
+    },
+    {
+      "q": 18,
+      "answer": "Terai vegetation",
+      "note": "\"characterised by tall grasslands, scrub savannah, sal forests and clay rich swamps\"",
+      "source": "https://en.wikipedia.org/wiki/Terai"
+    },
+    {
+      "q": 22,
+      "answer": "Jeypore and hollong",
+      "note": "\"hollong ... is the state tree of Assam and Arunachal Pradesh\"",
+      "source": "https://en.wikipedia.org/wiki/Dipterocarpus_retusus"
+    },
+    {
+      "q": 24,
+      "answer": "Van Mahotsav in early July",
+      "note": "\"an annual one-week tree-planting festival ... celebrated in the first week of July\"",
+      "source": "https://en.wikipedia.org/wiki/Van_Mahotsav"
+    },
+    {
+      "q": 27,
+      "answer": "Assam lowest in the North-East",
+      "note": "state table: Assam 35.83%, Sikkim 47.13%, all others above 73%",
+      "source": "https://en.wikipedia.org/wiki/Forest_cover_by_state_in_India"
+    },
+    {
+      "q": 26,
+      "answer": "More than 65% in the North-East",
+      "note": "summing the eight states gives about 65 percent of their combined area",
+      "source": "https://en.wikipedia.org/wiki/Forest_cover_by_state_in_India"
+    },
+    {
+      "q": 29,
+      "answer": "Jhum",
+      "note": "\"Slash-and-burn farming, also known as jhum, is the most common form of farming in the state\"",
+      "source": "https://en.wikipedia.org/wiki/Mizoram"
+    },
+    {
+      "q": 33,
+      "answer": "Sal for railway sleepers",
+      "note": "\"sal and pine in India for railway sleepers\"",
+      "source": "https://en.wikipedia.org/wiki/Forestry_in_India"
+    },
+    {
+      "q": 34,
+      "answer": "Banyan national tree",
+      "note": "\"Ficus benghalensis is the national tree of India\"",
+      "source": "https://en.wikipedia.org/wiki/Ficus_benghalensis"
+    }
+  ],
+  "unverified": [
+    {
+      "q": 6,
+      "note": "Tropical evergreen forests in the Western Ghats, the North-East and the Andamans is textbook geography; the Forestry in India article lists the type but not the regions."
+    },
+    {
+      "q": 8,
+      "note": "The semi-arid Rajasthan-Gujarat-Punjab belt for thorn forests is textbook."
+    },
+    {
+      "q": 14,
+      "note": "The montane belt sequence is textbook; the article only names 'montane' and 'sub-alpine and alpine'."
+    },
+    {
+      "q": 15,
+      "note": "Tropical wet deciduous and semi-evergreen in the Himalayan foothills is textbook."
+    },
+    {
+      "q": 16,
+      "note": "Rhododendron in the Eastern Himalayan temperate belt is textbook."
+    },
+    {
+      "q": 19,
+      "note": "Dry deciduous and thorn around the Tropic of Cancer is textbook."
+    },
+    {
+      "q": 20,
+      "note": "'Lungs of the Earth' for rainforests is a common phrase; the Amazon rainforest article does not carry it."
+    },
+    {
+      "q": 25,
+      "note": "The one-third target of the National Forest Policy 1988 is textbook; the article is a two-paragraph stub that does not state it."
+    },
+    {
+      "q": 30,
+      "note": "The 100-200 cm and 50-100 cm rainfall bands for moist and dry deciduous are textbook."
+    },
+    {
+      "q": 31,
+      "note": "Same as Q30."
+    },
+    {
+      "q": 32,
+      "note": "Rosewood, ebony and mahogany in the Western Ghats evergreen forests is textbook."
+    }
+  ]
+}

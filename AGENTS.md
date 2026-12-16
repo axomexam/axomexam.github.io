@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 214 (batches 1 to 226) |
-| Left | 7 files, 260 questions |
-| Questions scanned | 10,231 |
-| Wrong answers fixed | 506 |
+| Audited with a ledger | 215 (batches 1 to 227) |
+| Left | 6 files, 225 questions |
+| Questions scanned | 10,266 |
+| Wrong answers fixed | 510 |
 | Structural fixes (answer text did not match its option) | 3,050 |
-| Explanations improved | 8,110 |
-| Next file, alphabetically | `vegetation-forest-types-india.json` |
+| Explanations improved | 8,145 |
+| Next file, alphabetically | `vijayanagar-bahmani.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7087,7 +7087,28 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
-to 226 are committed and waiting, so the counter reads 87 of 100.
+to 227 are committed and waiting, so the counter reads 91 of 100.
+
+### Batch 227, "latest report" answers rot, and so do superlatives
+
+Two answers were the previous survey's numbers: forest cover 21.71 percent and
+forest plus tree cover 24.62 percent are ISFR 2021, against 21.76 and 25.17 in
+ISFR 2023. The stem now names the report, so the figure and its question expire
+together instead of drifting apart.
+
+Two answers claimed more than the source says. Dehing Patkai is "the largest
+stretch of lowland rainforests in India", not the largest rainforest; Mizoram is
+where 44 percent of the area is bamboo bearing, not the country's main bamboo
+producer. Both stems were rewritten to the sourced fact.
+
+The Forestry in India article carries the ISFR forest type table, which is the
+best source in the corpus for type shares: moist deciduous 37.0, dry deciduous
+28.6, wet evergreen 8.0, semi evergreen 4.1, thorn 2.6, littoral 0.6. That table
+settles the 65 percent deciduous question as 37.0 plus 28.6.
+
+The Forest cover by state in India table is the source for state percentages:
+Assam 35.83 is the lowest in the North-East, Sikkim 47.13 next, all others above
+73. Summing the eight states gives about 65 percent forested.
 
 ### Batch 226, a file can be right and still fail the gate
 
