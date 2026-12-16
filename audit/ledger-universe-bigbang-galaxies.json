@@ -1,0 +1,52 @@
+{
+  "batch": 225,
+  "file": "data/content/gk/universe-bigbang-galaxies.json",
+  "questions": 25,
+  "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25 clean; one year-conflict flag on Q12 was cleared by aligning the answer and the explanation to 134)",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> PASS (A 6/24%, B 6/24%, C 7/28%, D 6/24%, longest run 2)",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed)",
+  "dup": "dup_answers.py -> one cross-file group: solar-system.json Q2 asks the same Big Bang question as Q1 here. Recorded, not removed.",
+  "superlatives": "Q13 (nearest large galaxy) and Q6 (number of galaxies) are the two risky ones. Both were checked: Andromeda at 2.5 million light-years is the nearest large spiral, and the galaxy count is now the 200 billion to 2 trillion range from the Galaxy article.",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 3,
+    "fixed": 25,
+    "already_correct": 22,
+    "removed": 0,
+    "factual_wrong": 3,
+    "structural_fixes": 0,
+    "question_level_fixes": 1,
+    "explanation_rewrites": 25,
+    "total_corrections": 4,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Only three answers were wrong, all of them numbers. The galaxy count was the pre-2016 estimate of 100 to 200 billion against 200 billion to 2 trillion in the Galaxy article. The Local Group was given as about 80 galaxies against 134 known members. The CMB discovery was dated 1965, while the CMB article dates the accidental discovery to 1964. The Great Attractor answer was reworded to the article's definition, a region of enhanced gravitational attraction 150 to 250 million light-years away."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Big_Bang - 'in 1931 physicist Georges Lemaitre proposed that the universe emerged from a primeval atom'; 'Fred Hoyle is credited with coining the term in a March 1949 BBC Third Programme broadcast'",
+    "https://en.wikipedia.org/wiki/Age_of_the_universe - 'Using the latest models and the data from the Planck project, the age of the universe is 13.8 billion years'; the 2018 Planck estimate is 13.787",
+    "https://en.wikipedia.org/wiki/Cosmic_microwave_background - 'The accidental discovery of the CMB in 1964 by the American radio astronomers Arno Allan Penzias and Robert Woodrow Wilson'",
+    "https://en.wikipedia.org/wiki/Galaxy - 'It is estimated that there are between 200 billion (2x10^11) and 2 trillion galaxies in the observable universe'; 'range in size from dwarfs with less than a thousand stars' to supergiants with a hundred trillion",
+    "https://en.wikipedia.org/wiki/Observable_universe - 'The observable universe contains as many as an estimated 2 trillion galaxies'; 'Other estimates are in the hundreds of billions rather than trillions'",
+    "https://en.wikipedia.org/wiki/Milky_Way - 'The Milky Way is a barred spiral galaxy'",
+    "https://en.wikipedia.org/wiki/Dark_matter - 'the mass-energy content of the universe is 5% ordinary matter, 26.8% dark matter, and 68% dark energy'",
+    "https://en.wikipedia.org/wiki/Dark_energy - 'dark energy ... contributing 68% of the total mass-energy ... while dark matter and ordinary (baryonic) matter contribute 27% and 5%'",
+    "https://en.wikipedia.org/wiki/Local_Group - 'a current total of 134 members is known within 1 megaparsec from the center, most of which are dwarf galaxies'",
+    "https://en.wikipedia.org/wiki/Andromeda_Galaxy - distance of about 2.5 million light-years",
+    "https://en.wikipedia.org/wiki/Great_Attractor - 'a region of enhanced gravitational attraction in the local universe ... approximately 150-250 million light-years from the Milky Way'",
+    "https://en.wikipedia.org/wiki/Sagittarius_A* - 'Supermassive black hole at the center of the Milky Way'"
+  ],
+  "verification": {
+    "method": "Every figure was read from the article that owns it. The three wrong numbers were replaced with the sourced values, not reworded around.",
+    "unverified": 0,
+    "contested": 0,
+    "detail": "audit/report-batch-225.md",
+    "open_items": [
+      "The galaxy count is an estimate with a wide published range, 200 billion to 2 trillion. The question uses the range rather than a single figure so it does not go stale with the next survey.",
+      "Q1 duplicates solar-system.json Q2. Nothing may be removed, so the overlap is recorded in the verified file."
+    ]
+  }
+}

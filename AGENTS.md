@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 212 (batches 1 to 224) |
-| Left | 9 files, 335 questions |
-| Questions scanned | 10,156 |
-| Wrong answers fixed | 503 |
+| Audited with a ledger | 213 (batches 1 to 225) |
+| Left | 8 files, 310 questions |
+| Questions scanned | 10,181 |
+| Wrong answers fixed | 506 |
 | Structural fixes (answer text did not match its option) | 3,048 |
-| Explanations improved | 8,035 |
-| Next file, alphabetically | `universe-bigbang-galaxies.json` |
+| Explanations improved | 8,060 |
+| Next file, alphabetically | `vedic-period.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7087,7 +7087,25 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
-to 224 are committed and waiting, so the counter reads 84 of 100.
+to 225 are committed and waiting, so the counter reads 87 of 100.
+
+### Batch 225, astronomy numbers go stale quietly
+
+Three of the four corrections were counts and dates that were right when they
+were written. The galaxy count was 100 to 200 billion, the pre-2016 figure; the
+Galaxy article now says between 200 billion and 2 trillion. The Local Group was
+"about 80 galaxies" against a documented 134 members. The CMB discovery was
+dated 1965, while the article dates the accidental discovery to 1964 and the
+paper to 1965.
+
+For any count that a survey produced, quote the range the article gives rather
+than a single remembered number. The galaxy question now says 200 billion to 2
+trillion, so the next survey moves the range instead of breaking the answer.
+
+The dark sector split is a good cross-check pair: 27 percent dark matter, 68
+percent dark energy, 5 percent ordinary matter, all from the Lambda-CDM line in
+the Dark matter article. If one of the three ever changes, the other two
+questions are wrong too.
 
 ### Batch 224, policy files run on committees that do not exist
 
