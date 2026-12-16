@@ -1,0 +1,42 @@
+{
+  "batch": 156,
+  "file": "data/content/gk/music-folk-instruments-assam.json",
+  "questions": 35,
+  "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (35/35 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 0,
+    "fixed": 35,
+    "already_correct": 35,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 1,
+    "question_level_fixes": 2,
+    "explanation_rewrites": 35,
+    "total_corrections": 37,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "No wrong answers. One count of Borgeets could not be checked and was replaced, and one option ran four names together where there are two types."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bihu",
+    "https://en.wikipedia.org/wiki/Borgeet",
+    "https://en.wikipedia.org/wiki/Gogona",
+    "https://en.wikipedia.org/wiki/Khol",
+    "https://en.wikipedia.org/wiki/Ojapali",
+    "https://en.wikipedia.org/wiki/Pepa_(instrument)",
+    "https://en.wikipedia.org/wiki/Sattriya_dance",
+    "https://en.wikipedia.org/wiki/Sifung",
+    "https://en.wikipedia.org/wiki/Tokari"
+  ],
+  "verification": {
+    "file": "audit/verified-music-folk-instruments-assam.json",
+    "high_risk": 11,
+    "confirmed_by_source": 11,
+    "corrected": 1,
+    "unverified": 5
+  }
+}

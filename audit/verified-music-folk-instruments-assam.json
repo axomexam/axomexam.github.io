@@ -1,0 +1,152 @@
+{
+  "batch": 156,
+  "file": "data/content/gk/music-folk-instruments-assam.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the Borgeet, the Bihu, the Ojapali, the Sattriya ensemble and the instruments that have articles.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "the Borgeets were composed by Sankardeva and Madhavdeva",
+      "url": "https://en.wikipedia.org/wiki/Borgeet",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 1,
+      "claim": "the first Borgeet was composed at Badrikashram in 1488",
+      "url": "https://en.wikipedia.org/wiki/Borgeet",
+      "note": "the article gives both",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "Borgeets are set to specific ragas",
+      "url": "https://en.wikipedia.org/wiki/Borgeet",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 5,
+      "claim": "the Dhol, Pepa and Taal are the instruments of the Bihu dance",
+      "url": "https://en.wikipedia.org/wiki/Bihu",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 6,
+      "claim": "the Pepa is a hornpipe",
+      "url": "https://en.wikipedia.org/wiki/Pepa_(instrument)",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 7,
+      "claim": "the Gogona is a bamboo jaw harp",
+      "url": "https://en.wikipedia.org/wiki/Gogona",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 10,
+      "claim": "the two branches of Ojapali are the Byah and the Sukananni Maroi type",
+      "url": "https://en.wikipedia.org/wiki/Ojapali",
+      "note": "the article names both",
+      "result": "confirmed"
+    },
+    {
+      "q": 12,
+      "claim": "the Tokari is a stringed instrument",
+      "url": "https://en.wikipedia.org/wiki/Tokari",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 17,
+      "claim": "the Khol is the two sided clay drum of the Sattra",
+      "url": "https://en.wikipedia.org/wiki/Khol",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 19,
+      "claim": "the Bhortal is one of the talas of the Sattriya ensemble",
+      "url": "https://en.wikipedia.org/wiki/Sattriya_dance",
+      "note": "the article names it",
+      "result": "confirmed"
+    },
+    {
+      "q": 23,
+      "claim": "the Sifung is a long bamboo flute of the Bodo",
+      "url": "https://en.wikipedia.org/wiki/Sifung",
+      "note": "the article says so",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 11,
+    "confirmed_by_source": 11,
+    "corrected": 1,
+    "unverified": 5
+  },
+  "corrections": [
+    {
+      "q": 1,
+      "kind": "question replaced",
+      "was": "How many Borgeets did the two composers write? = 240, 34 by Sankardeva and 206 by Madhavdeva",
+      "now": "Where and when did Sankardeva compose the first Borgeet? = at Badrikashram in 1488",
+      "why": "The article carries no count, and the split it gave looks the wrong way round, since the usual account credits the larger number to Sankardeva. The dated fact is on record in the article.",
+      "url": "https://en.wikipedia.org/wiki/Borgeet"
+    },
+    {
+      "q": 10,
+      "kind": "option text corrected",
+      "was": "Biyah, Maroi, Ojapali and Suknanni Ojapali",
+      "now": "Byah (Biyah) Ojapali and Sukananni (Maroi) Ojapali",
+      "why": "The old text ran four words together and read as if there were four types. There are two, and the article names them as Byah and Sukananni or Maroi.",
+      "url": "https://en.wikipedia.org/wiki/Ojapali"
+    }
+  ],
+  "unverified": [
+    {
+      "q": 20,
+      "claim": "Narahari Burha Bhakat of Barpeta founded the Bhortal Nritya",
+      "why": "No article on the dancer or the dance could be fetched, so the claim rests on the textbook account."
+    },
+    {
+      "q": 23,
+      "claim": "the Kham is the Bodo drum",
+      "why": "The article on the Kham is about a Tibetan region, so the drum could not be checked here."
+    },
+    {
+      "q": 26,
+      "claim": "the Xutuli is an earthen whistle",
+      "why": "No article could be fetched for the instrument."
+    },
+    {
+      "q": 31,
+      "claim": "the Toka is a bamboo clapper used in Deodhani",
+      "why": "No article could be fetched for the instrument."
+    },
+    {
+      "q": 32,
+      "claim": "the tea garden community uses the Madal in Jhumur",
+      "why": "The article on the Madal does not cover the tea garden Jhumur, so the claim rests on the local account."
+    }
+  ],
+  "notes": [
+    "No answer was plainly wrong. One count could not be checked and looked reversed, so that slot now asks a dated fact.",
+    "Five instruments of the state have no article on the English Wikipedia, so their questions are recorded as unverified rather than confirmed."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Bihu",
+    "https://en.wikipedia.org/wiki/Borgeet",
+    "https://en.wikipedia.org/wiki/Gogona",
+    "https://en.wikipedia.org/wiki/Khol",
+    "https://en.wikipedia.org/wiki/Ojapali",
+    "https://en.wikipedia.org/wiki/Pepa_(instrument)",
+    "https://en.wikipedia.org/wiki/Sattriya_dance",
+    "https://en.wikipedia.org/wiki/Sifung",
+    "https://en.wikipedia.org/wiki/Tokari"
+  ]
+}
