@@ -1,0 +1,40 @@
+{
+ "batch": 206,
+ "file": "data/content/gk/state-administrative-border-setup.json",
+ "questions": 25,
+ "shape": "category, question_en/as, answer_en/as, options[{en,as}], correct (index), explanation{en,as}",
+ "audited_at": "2026-12-16",
+ "gate": "python3 audit/audit_file.py ... --check -> PASS (25/25 clean)",
+ "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+ "positions": "python3 audit/answer_positions.py -> PASS",
+ "removal": "python3 audit/no_removal.py -> PASS (25 questions, 100 options, none removed)",
+ "summary": {
+  "scanned": 25,
+  "wrong_found": 2,
+  "fixed": 25,
+  "already_correct": 23,
+  "removed": 0,
+  "factual_wrong": 2,
+  "structural_fixes": 17,
+  "question_level_fixes": 2,
+  "explanation_rewrites": 25,
+  "total_corrections": 44,
+  "language_fixes": 2,
+  "rebalanced": 0,
+  "note": "Two wrong answers, both found by comparing this file against the rest of the corpus. Q17 said six Indian states border Assam and listed six, leaving out Tripura, so the key moved to seven and Tripura was added; the duplicate question in borders-interstate-international-assam.json already had seven. Q24 said Assam has a bicameral legislature, which is wrong: the Assam Legislative Council was disbanded by the India (Provincial Legislatures) Order of 1947 and the Assembly has been unicameral since, with 126 members. This one was first missed and then caught on a second look, which is why the answer text was matched to the option before the fact was checked. Seventeen answers did not match their option text and all 25 explanations were tautologies or under the floor."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Assam_Legislative_Assembly - unicameral, 126 members",
+  "https://en.wikipedia.org/wiki/Assam_Legislative_Council - upper house 1935 to 1947, disbanded by the India (Provincial Legislatures) Order 1947",
+  "https://en.wikipedia.org/wiki/Districts_of_Assam - 35 districts, five divisions",
+  "https://en.wikipedia.org/wiki/Assam - borders with Arunachal Pradesh, Nagaland, Manipur, Mizoram, Tripura, Meghalaya and West Bengal, and with Bhutan and Bangladesh",
+  "https://en.wikipedia.org/wiki/Assam-Meghalaya_border_dispute - 12 areas, 6 settled in the March 2022 MoU",
+  "https://en.wikipedia.org/wiki/Assam-Mizoram_border_dispute - Lailapur clash, October 2021",
+  "https://en.wikipedia.org/wiki/Assam-Nagaland_border_dispute - Merapani, Rengma reserved forest"
+ ],
+ "verification": {
+  "method": "The duplicate answer checker was run across all 221 GK files, which is what put this file's Q17 next to the same question in another file and exposed the missing state. Q24 was then checked against the Assembly and Council articles directly.",
+  "unverified": 0,
+  "detail": "audit/report-batch-206.md"
+ }
+}
