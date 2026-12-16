@@ -1,0 +1,43 @@
+{
+ "batch": 203,
+ "file": "data/content/gk/socio-religious-reforms.json",
+ "questions": 73,
+ "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+ "audited_at": "2026-12-16",
+ "gate": "python3 audit/audit_file.py ... --check -> PASS (69 clean, 4 advisory)",
+ "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+ "positions": "python3 audit/answer_positions.py -> PASS",
+ "removal": "python3 audit/no_removal.py -> PASS (73 questions, 292 options, none removed)",
+ "summary": {
+  "scanned": 73,
+  "wrong_found": 6,
+  "fixed": 73,
+  "already_correct": 0,
+  "removed": 0,
+  "factual_wrong": 6,
+  "structural_fixes": 76,
+  "question_level_fixes": 7,
+  "explanation_rewrites": 73,
+  "total_corrections": 156,
+  "language_fixes": 1,
+  "rebalanced": 0,
+  "note": "Six wrong answers. Q3 said sati was legalised in 1829, when it was banned. Q5 named William Carey as Rammohan's disciple, when Carey was a Baptist missionary and the support came from Bentinck. Q19 gave Ranade and Bhandarkar as founders of the Prarthana Samaj, when Atmaram Pandurang founded it in 1867 and they were its leading members. Q35 dated the Deoband school to 1867, when it opened on 30 May 1866, which the year check caught. Q49 led with Tulsi Sahib as founder of Radhasoami, when Shiv Dayal Singh founded it at Agra in 1861 and Tulsi Sahib was his guru. Q48 asked who founded a Barak Valley reform organisation while every option described a movement spreading there, so it was rebuilt as the Muhammadan Literary Society under Nawab Abdul Latif. Q37 also asked for a founder of a Brahmo Samaj in Assam, which no source gives, so it now asks which two Assamese reformers carried the Brahmo movement. Seventy six answers did not match their option text and all 73 explanations were tautologies or under the floor, with 15 needing a second pass."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Raja_Ram_Mohan_Roy - Brahmo Sabha 1828, sati campaign",
+  "https://en.wikipedia.org/wiki/Sati_(practice) - Regulation XVII of 1829 under Bentinck",
+  "https://en.wikipedia.org/wiki/Prarthana_Samaj - Atmaram Pandurang 1867, Ranade and Bhandarkar as members",
+  "https://en.wikipedia.org/wiki/Darul_Uloom_Deoband - founded 30 May 1866",
+  "https://en.wikipedia.org/wiki/Radha_Soami - Shiv Dayal Singh, Agra 1861, Tulsi Sahib as guru",
+  "https://en.wikipedia.org/wiki/Nawab_Abdul_Latif - Muhammadan Literary Society 1863",
+  "https://en.wikipedia.org/wiki/Arya_Samaj and Satyarth_Prakash - 1875, Dayananda",
+  "https://en.wikipedia.org/wiki/Ramakrishna_Mission - 1897",
+  "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha and Gunabhiram_Barua - Ramnabami, widow remarriage",
+  "https://en.wikipedia.org/wiki/Hemchandra_Barua - Kaniyar Kiran, first Assamese dictionary"
+ ],
+ "verification": {
+  "method": "Each reformer and each institution was checked against its article for the year and the founder, and the year check in the gate caught the Deoband slip between the answer and the explanation.",
+  "unverified": 0,
+  "detail": "audit/report-batch-203.md"
+ }
+}
