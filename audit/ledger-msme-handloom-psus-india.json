@@ -1,0 +1,43 @@
+{
+  "batch": 154,
+  "file": "data/content/gk/msme-handloom-psus-india.json",
+  "questions": 35,
+  "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (35/35 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 35,
+    "wrong_found": 0,
+    "fixed": 35,
+    "already_correct": 35,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "question_level_fixes": 2,
+    "explanation_rewrites": 35,
+    "total_corrections": 37,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "No wrong answers. Two questions turned on figures that move with every revision, the manufacturing share and the share of micro enterprises, so those slots now ask fixed facts instead."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Board_for_Industrial_and_Financial_Reconstruction",
+    "https://en.wikipedia.org/wiki/Khadi_and_Village_Industries_Commission",
+    "https://en.wikipedia.org/wiki/Maharatna",
+    "https://en.wikipedia.org/wiki/Micro,_Small_and_Medium_Enterprises_Development_Act,_2006",
+    "https://en.wikipedia.org/wiki/Micro_Units_Development_and_Refinance_Agency",
+    "https://en.wikipedia.org/wiki/Ministry_of_Micro,_Small_and_Medium_Enterprises",
+    "https://en.wikipedia.org/wiki/National_Company_Law_Tribunal",
+    "https://en.wikipedia.org/wiki/National_Small_Industries_Corporation",
+    "https://en.wikipedia.org/wiki/Sick_Industrial_Companies_(Special_Provisions)_Act,_1985",
+    "https://en.wikipedia.org/wiki/Small_Industries_Development_Bank_of_India"
+  ],
+  "verification": {
+    "file": "audit/verified-msme-handloom-psus-india.json",
+    "high_risk": 12,
+    "confirmed_by_source": 12,
+    "corrected": 0,
+    "unverified": 3
+  }
+}

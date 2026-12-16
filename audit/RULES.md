@@ -244,8 +244,8 @@ missed batch somewhere:
 Measured 2026-12-15:
 
 ```
-audited files            153      7268 questions
-pending files           1219    112587 questions
+audited files            154      7303 questions
+pending files           1218    112552 questions
 total question files    1372    119855 questions
 ```
 
@@ -259,7 +259,7 @@ batch once 100 wrong answers have piled up since the previous push.
 
 ```
 wrong answers since the last push    47 of 100
-batches waiting to be pushed          9   (batches 145 to 153)
+batches waiting to be pushed         10   (batches 145 to 154)
 last push                             8cf09f6d (batch 144)
 ```
 
@@ -648,7 +648,8 @@ Ledger entry shape:
 | 151 | `gk/mountain-peaks-passes-india.json` | 35 | 5 | 0 | 6 | 35 | PASS | OK 35/35 | `report-batch-151.md` |
 | 152 | `gk/mountains-deserts-islands-earthquakes.json` | 30 | 1 | 0 | 1 | 30 | PASS | OK 30/30 | `report-batch-152.md` |
 | 153 | `gk/mountbatten-partition-independence.json` | 71 | 1 | 0 | 3 | 71 | PASS | OK 71/71 | `report-batch-153.md` |
-| | **Total** | **7268** | **356** | **1702** | **3052** | **138** | **153/153** | **OK 6757/6767** | |
+| 154 | `gk/msme-handloom-psus-india.json` | 35 | 0 | 0 | 2 | 35 | PASS | OK 35/35 | `report-batch-154.md` |
+| | **Total** | **7303** | **356** | **1702** | **3054** | **173** | **154/154** | **OK 6792/6802** | |
 
 **Running total: 106 factual errors + 57 structural = 163 counted. 1,302 explanations improved, all in both languages.**
 The first 100 target is met. Batches 1-22 are pushed, and batches 23-30 went in with PR #88.
@@ -768,8 +769,8 @@ tracts`/`hills`, `Taxes`/`tax`, `The military`/`army`, `13`/`thirteen`,
 
 | | Files | Questions |
 |---|---|---|
-| Audited (has a ledger) | **153** | **7,268** |
-| Pending (no ledger) | **1219** | **112,587** |
+| Audited (has a ledger) | **154** | **7,303** |
+| Pending (no ledger) | **1218** | **112,552** |
 | Total | **1372** | **119,855** |
 
 `python3 audit/coverage.py --check` must print `PASS` before a batch is opened

@@ -1,0 +1,133 @@
+{
+  "batch": 154,
+  "file": "data/content/gk/msme-handloom-psus-india.json",
+  "questions": 35,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the MSMED Act, the ministry, KVIC, the PSU categories, BIFR, SICA, SIDBI, MUDRA and NSIC.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "the MSMED Act was passed in 2006",
+      "url": "https://en.wikipedia.org/wiki/Micro,_Small_and_Medium_Enterprises_Development_Act,_2006",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 6,
+      "claim": "the Ministry of MSME administers the sector",
+      "url": "https://en.wikipedia.org/wiki/Ministry_of_Micro,_Small_and_Medium_Enterprises",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 8,
+      "claim": "the ministry was created by a notification of 9 May 2007",
+      "url": "https://en.wikipedia.org/wiki/Ministry_of_Micro,_Small_and_Medium_Enterprises",
+      "note": "the article gives the date",
+      "result": "confirmed"
+    },
+    {
+      "q": 12,
+      "claim": "KVIC is a statutory body of 1957",
+      "url": "https://en.wikipedia.org/wiki/Khadi_and_Village_Industries_Commission",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 19,
+      "claim": "Maharatna is the top category of central PSUs",
+      "url": "https://en.wikipedia.org/wiki/Maharatna",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 21,
+      "claim": "IOCL was the first Maharatna in 2010",
+      "url": "https://en.wikipedia.org/wiki/Maharatna",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 26,
+      "claim": "BIFR was set up in 1987 under SICA 1985",
+      "url": "https://en.wikipedia.org/wiki/Board_for_Industrial_and_Financial_Reconstruction",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 27,
+      "claim": "SICA was enacted in 1985",
+      "url": "https://en.wikipedia.org/wiki/Sick_Industrial_Companies_(Special_Provisions)_Act,_1985",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 28,
+      "claim": "the NCLT replaced the BIFR",
+      "url": "https://en.wikipedia.org/wiki/National_Company_Law_Tribunal",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 29,
+      "claim": "SIDBI was set up in 1990",
+      "url": "https://en.wikipedia.org/wiki/Small_Industries_Development_Bank_of_India",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 30,
+      "claim": "MUDRA was set up in 2015",
+      "url": "https://en.wikipedia.org/wiki/Micro_Units_Development_and_Refinance_Agency",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 34,
+      "claim": "NSIC was set up in 1955",
+      "url": "https://en.wikipedia.org/wiki/National_Small_Industries_Corporation",
+      "note": "the article says so",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 12,
+    "confirmed_by_source": 12,
+    "corrected": 0,
+    "unverified": 3
+  },
+  "corrections": [],
+  "unverified": [
+    {
+      "q": 9,
+      "claim": "MSMEs supply about 45 per cent of exports",
+      "why": "The figures move with the year. The ministry annual reports give about 45 per cent, and the Wikipedia article on the sector gives 48. The answer stays at 45, which is the figure the exams use."
+    },
+    {
+      "q": 7,
+      "claim": "the sector adds about 30 per cent of GDP",
+      "why": "This is the widely used figure, but no single article pins it, because the ministry revises it each year. The answer keeps the standard 30 per cent."
+    },
+    {
+      "q": 32,
+      "claim": "the MUDRA ceiling is 10 lakh rupees",
+      "why": "The Shishu, Kishor and Tarun ceilings add up to 10 lakh, but a Tarun Plus line of 20 lakh was announced later. The question asks about the three standard categories, so the answer stands."
+    }
+  ],
+  "notes": [
+    "No answer was wrong. Three figures in this file move with the year, and they are recorded as unverified rather than confirmed.",
+    "Two questions rested on figures that change with every revision, the manufacturing share and the share of micro enterprises, so those slots now ask fixed facts: the creation of the ministry in 2007 and which category is the largest."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Board_for_Industrial_and_Financial_Reconstruction",
+    "https://en.wikipedia.org/wiki/Khadi_and_Village_Industries_Commission",
+    "https://en.wikipedia.org/wiki/Maharatna",
+    "https://en.wikipedia.org/wiki/Micro,_Small_and_Medium_Enterprises_Development_Act,_2006",
+    "https://en.wikipedia.org/wiki/Micro_Units_Development_and_Refinance_Agency",
+    "https://en.wikipedia.org/wiki/Ministry_of_Micro,_Small_and_Medium_Enterprises",
+    "https://en.wikipedia.org/wiki/National_Company_Law_Tribunal",
+    "https://en.wikipedia.org/wiki/National_Small_Industries_Corporation",
+    "https://en.wikipedia.org/wiki/Sick_Industrial_Companies_(Special_Provisions)_Act,_1985",
+    "https://en.wikipedia.org/wiki/Small_Industries_Development_Bank_of_India"
+  ]
+}
