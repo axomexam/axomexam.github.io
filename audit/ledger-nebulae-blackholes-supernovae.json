@@ -1,0 +1,43 @@
+{
+  "batch": 164,
+  "file": "data/content/gk/nebulae-blackholes-supernovae.json",
+  "questions": 25,
+  "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (25/25 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 0,
+    "fixed": 25,
+    "already_correct": 25,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "question_level_fixes": 2,
+    "explanation_rewrites": 25,
+    "total_corrections": 27,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "No wrong answer. One stem asked who and answered with two names, and one was a yes or no question about a planet, so both were reshaped."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Chandrasekhar_limit",
+    "https://en.wikipedia.org/wiki/Crab_Nebula",
+    "https://en.wikipedia.org/wiki/Great_Red_Spot",
+    "https://en.wikipedia.org/wiki/Hawking_radiation",
+    "https://en.wikipedia.org/wiki/Horsehead_Nebula",
+    "https://en.wikipedia.org/wiki/Karl_Schwarzschild",
+    "https://en.wikipedia.org/wiki/Messier_87",
+    "https://en.wikipedia.org/wiki/Nebula",
+    "https://en.wikipedia.org/wiki/Pillars_of_Creation",
+    "https://en.wikipedia.org/wiki/Supernova"
+  ],
+  "verification": {
+    "file": "audit/verified-nebulae-blackholes-supernovae.json",
+    "high_risk": 11,
+    "confirmed_by_source": 11,
+    "corrected": 0,
+    "unverified": 2
+  }
+}

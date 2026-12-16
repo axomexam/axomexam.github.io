@@ -1,0 +1,136 @@
+{
+  "batch": 164,
+  "file": "data/content/gk/nebulae-blackholes-supernovae.json",
+  "questions": 25,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for the objects, the people and the two named effects.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "a nebula is a cloud of gas and dust",
+      "url": "https://en.wikipedia.org/wiki/Nebula",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 1,
+      "claim": "nebulae are classed as emission, reflection, dark and planetary",
+      "url": "https://en.wikipedia.org/wiki/Nebula",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 5,
+      "claim": "supernovae divide into Type I and Type II",
+      "url": "https://en.wikipedia.org/wiki/Supernova",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 7,
+      "claim": "the Crab Nebula is a remnant in Taurus from 1054",
+      "url": "https://en.wikipedia.org/wiki/Crab_Nebula",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 11,
+      "claim": "Schwarzschild gave the first solution in 1916",
+      "url": "https://en.wikipedia.org/wiki/Karl_Schwarzschild",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 13,
+      "claim": "M87* was imaged in 2019 by the Event Horizon Telescope",
+      "url": "https://en.wikipedia.org/wiki/Messier_87",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 15,
+      "claim": "Hawking proposed the radiation in 1974",
+      "url": "https://en.wikipedia.org/wiki/Hawking_radiation",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 16,
+      "claim": "the Chandrasekhar limit is about 1.4 solar masses",
+      "url": "https://en.wikipedia.org/wiki/Chandrasekhar_limit",
+      "note": "the article gives the figure",
+      "result": "confirmed"
+    },
+    {
+      "q": 17,
+      "claim": "the Great Red Spot is a storm on Jupiter",
+      "url": "https://en.wikipedia.org/wiki/Great_Red_Spot",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 19,
+      "claim": "the Horsehead Nebula lies in Orion",
+      "url": "https://en.wikipedia.org/wiki/Horsehead_Nebula",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 24,
+      "claim": "the Pillars of Creation lie in the Eagle Nebula",
+      "url": "https://en.wikipedia.org/wiki/Pillars_of_Creation",
+      "note": "the article says so",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 11,
+    "confirmed_by_source": 11,
+    "corrected": 0,
+    "unverified": 2
+  },
+  "corrections": [
+    {
+      "q": 11,
+      "kind": "question reworded",
+      "was": "Who proposed the theory of black holes based on general relativity?",
+      "now": "Who found the first exact solution of Einstein's equations that describes a black hole?",
+      "why": "The old stem asked who, and the answer named two people in one sentence. The Schwarzschild solution is the one fact that answers a who question here."
+    },
+    {
+      "q": 17,
+      "kind": "question replaced",
+      "was": "Is the Great Red Spot related to nebulae or stars? = No",
+      "now": "The Great Red Spot is a giant storm on which planet? = Jupiter",
+      "why": "A yes or no stem with a No answer teaches nothing, and the planet is the useful fact."
+    }
+  ],
+  "unverified": [
+    {
+      "q": 22,
+      "claim": "supernovae build gold, silver and uranium",
+      "why": "The r process is on record but the fetched supernova article does not list the elements."
+    },
+    {
+      "q": 6,
+      "claim": "a supernova leaves a neutron star or a black hole",
+      "why": "Both remnants are standard, but the fetched text does not state the pairing in one place."
+    }
+  ],
+  "notes": [
+    "No wrong answer in this file. The astronomy held up against the articles for each object and each person.",
+    "Two questions were reshaped: one asked who and answered with two names, and one was a yes or no stem with a No answer."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Chandrasekhar_limit",
+    "https://en.wikipedia.org/wiki/Crab_Nebula",
+    "https://en.wikipedia.org/wiki/Great_Red_Spot",
+    "https://en.wikipedia.org/wiki/Hawking_radiation",
+    "https://en.wikipedia.org/wiki/Horsehead_Nebula",
+    "https://en.wikipedia.org/wiki/Karl_Schwarzschild",
+    "https://en.wikipedia.org/wiki/Messier_87",
+    "https://en.wikipedia.org/wiki/Nebula",
+    "https://en.wikipedia.org/wiki/Pillars_of_Creation",
+    "https://en.wikipedia.org/wiki/Supernova"
+  ]
+}
