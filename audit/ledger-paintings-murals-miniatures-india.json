@@ -1,0 +1,50 @@
+{
+  "batch": 169,
+  "file": "data/content/gk/paintings-murals-miniatures-india.json",
+  "questions": 30,
+  "shape": "q{en,as}, a{en,as}, options[{en,as}], correct (index), explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (30/30 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "positions": "python3 audit/answer_positions.py -> PASS",
+  "removal": "python3 audit/no_removal.py -> PASS (30 questions, 120 options, none removed)",
+  "summary": {
+    "scanned": 30,
+    "wrong_found": 1,
+    "fixed": 30,
+    "already_correct": 29,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "question_level_fixes": 2,
+    "explanation_rewrites": 30,
+    "total_corrections": 32,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "One wrong answer: the Bagh Caves were given as a Krishna site when they are Buddhist. Kishangarh was called a Pahari school when it is Rajput."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ajanta_Caves",
+    "https://en.wikipedia.org/wiki/Bagh_Caves",
+    "https://en.wikipedia.org/wiki/Bani_Thani",
+    "https://en.wikipedia.org/wiki/Basohli",
+    "https://en.wikipedia.org/wiki/Bhimbetka_rock_shelters",
+    "https://en.wikipedia.org/wiki/Kalamkari",
+    "https://en.wikipedia.org/wiki/Kalighat_painting",
+    "https://en.wikipedia.org/wiki/Kangra_painting",
+    "https://en.wikipedia.org/wiki/Kerala_mural_painting",
+    "https://en.wikipedia.org/wiki/Madhubani_art",
+    "https://en.wikipedia.org/wiki/Pattachitra",
+    "https://en.wikipedia.org/wiki/Phad_painting",
+    "https://en.wikipedia.org/wiki/Sittanavasal",
+    "https://en.wikipedia.org/wiki/Tanjore_painting",
+    "https://en.wikipedia.org/wiki/Warli_painting"
+  ],
+  "verification": {
+    "file": "audit/verified-paintings-murals-miniatures-india.json",
+    "high_risk": 16,
+    "confirmed_by_source": 16,
+    "corrected": 2,
+    "unverified": 4
+  }
+}
