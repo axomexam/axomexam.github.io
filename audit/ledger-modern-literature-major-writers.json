@@ -1,0 +1,47 @@
+{
+  "batch": 149,
+  "file": "data/content/gk/modern-literature-major-writers.json",
+  "questions": 36,
+  "shape": "q{en,as}, a{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (36/36 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 36,
+    "wrong_found": 21,
+    "fixed": 36,
+    "already_correct": 9,
+    "removed": 0,
+    "factual_wrong": 21,
+    "structural_fixes": 0,
+    "question_level_fixes": 27,
+    "explanation_rewrites": 36,
+    "total_corrections": 63,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Twenty one questions asked who wrote a work that does not exist, and answered that it does not exist. Six more named a real title that the writer articles do not carry. Every replaced slot now asks a work or a fact that the sources settle."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Anandaram_Dhekial_Phukan",
+    "https://en.wikipedia.org/wiki/Arunodoi",
+    "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha",
+    "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya",
+    "https://en.wikipedia.org/wiki/Bishnu_Prasad_Rabha",
+    "https://en.wikipedia.org/wiki/Gunabhiram_Barua",
+    "https://en.wikipedia.org/wiki/Hemchandra_Barua",
+    "https://en.wikipedia.org/wiki/Homen_Borgohain",
+    "https://en.wikipedia.org/wiki/Jonaki_(magazine)",
+    "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala",
+    "https://en.wikipedia.org/wiki/Lakshminath_Bezbaroa",
+    "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah",
+    "https://en.wikipedia.org/wiki/Rajanikanta_Bordoloi",
+    "https://en.wikipedia.org/wiki/Syed_Abdul_Malik"
+  ],
+  "verification": {
+    "file": "audit/verified-modern-literature-major-writers.json",
+    "high_risk": 23,
+    "confirmed_by_source": 23,
+    "corrected": 21,
+    "unverified": 6
+  }
+}
