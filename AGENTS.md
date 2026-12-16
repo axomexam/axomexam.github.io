@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 211 (batches 1 to 223) |
-| Left | 10 files, 370 questions |
-| Questions scanned | 10,121 |
-| Wrong answers fixed | 497 |
-| Structural fixes (answer text did not match its option) | 3,046 |
-| Explanations improved | 8,000 |
-| Next file, alphabetically | `union-budget-gst-fiscal-policy.json` |
+| Audited with a ledger | 212 (batches 1 to 224) |
+| Left | 9 files, 335 questions |
+| Questions scanned | 10,156 |
+| Wrong answers fixed | 503 |
+| Structural fixes (answer text did not match its option) | 3,048 |
+| Explanations improved | 8,035 |
+| Next file, alphabetically | `universe-bigbang-galaxies.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7087,7 +7087,29 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
-to 223 are committed and waiting, so the counter reads 78 of 100.
+to 224 are committed and waiting, so the counter reads 84 of 100.
+
+### Batch 224, policy files run on committees that do not exist
+
+Two questions named committees that no Wikipedia article carries: the E.A.S.
+Sarma Committee behind the FRBM framework and the B.K. Chaturvedi Committee
+behind the end of plan and non-plan expenditure. Both are textbook names. Both
+were replaced with facts the articles do state, the 3 percent ceiling dated 31
+March 2008 and the N.K. Singh review committee.
+
+The vote on account question claimed a two-month duration that no article gives.
+The budget article does say how a vote on account differs from an interim
+budget, so the question asks that instead. Prefer the contrast the article
+actually draws over the number you remember.
+
+Check the agent of a verb. "Who administers the Contingency Fund?" answered "the
+President" reads fine, but the article says the fund is administered by the
+Finance Secretary on behalf of the President. The question now says "on whose
+behalf".
+
+Policy files go stale. The GST slabs changed in September 2025, so questions on
+slabs and rates now carry "when GST was introduced in 2017" in the stem, and the
+explanation records the change. Do the same for any rate, limit or slab.
 
 ### Batch 223, the invader files hide errors in the story, not the names
 

@@ -1,0 +1,242 @@
+{
+  "batch": 224,
+  "file": "data/content/gk/union-budget-gst-fiscal-policy.json",
+  "questions": 35,
+  "verified_on": "2026-12-16",
+  "method": "Article numbers, dates and definitions were checked against the Constitution articles as described on Wikipedia, the FRBM Act article, the GST article and the New Tax Regime article. Where Wikipedia has no article on a term, the question was rebuilt around a fact that does appear rather than left resting on a textbook memory.",
+  "counts": {
+    "high_risk_answers": 35,
+    "confirmed_by_source": 23,
+    "definitional_or_general": 0,
+    "no_source_found": 4,
+    "corrected": 12,
+    "contested": 0,
+    "note": "Four answers have no Wikipedia article behind them and are recorded as such rather than counted as verified: the E.A.S. Sarma committee (replaced), the B.K. Chaturvedi committee (replaced), the two-month duration of a vote on account (replaced), and the rule that cess proceeds are not shared with the states (kept, with the explanation resting on the Income tax in India example of a cess)."
+  },
+  "corrected": [
+    {
+      "q": 2,
+      "was": "Revenue expenditure described as \"expenditure that does not create assets and reduces liabilities\"",
+      "now": "Revenue expenditure as spending on salaries, subsidies and interest that creates no fixed asset",
+      "why": "The old wording said revenue expenditure reduces liabilities, which is what capital expenditure does. Capital expenditure is \"money ... spent to buy or improve its fixed assets\", so the question now defines revenue expenditure by contrast.",
+      "source": "https://en.wikipedia.org/wiki/Capital_expenditure"
+    },
+    {
+      "q": 3,
+      "was": "A stem that printed the answer (\"capital expenditure creates assets; what does it also reduce\") and an answer that repeated it",
+      "now": "A plain stem asking which statement about capital expenditure is correct",
+      "why": "The crosscheck rule flagged the answer as printed in the stem. The answer now sits only in the option list.",
+      "source": "https://en.wikipedia.org/wiki/Capital_expenditure"
+    },
+    {
+      "q": 9,
+      "was": "The E.A.S. Sarma Committee as the body behind the FRBM framework",
+      "now": "The 31 March 2008 deadline for the FRBM ceiling of 3 percent of GDP",
+      "why": "No Wikipedia article mentions a Sarma committee. The FRBM article does record the ceiling and its date, so the question now asks for the date.",
+      "source": "https://en.wikipedia.org/wiki/Fiscal_Responsibility_and_Budget_Management_Act,_2003"
+    },
+    {
+      "q": 16,
+      "was": "A present-tense question on the GST rate for essentials",
+      "now": "The same question anchored to 2017, when GST began",
+      "why": "The slabs changed in September 2025 when the Council approved a two-slab structure, so an unanchored question would go stale.",
+      "source": "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(India)"
+    },
+    {
+      "q": 17,
+      "was": "A present-tense question on the GST slabs",
+      "now": "The slabs as fixed in 2017",
+      "why": "\"GST was initially introduced with five tax slabs-0%, 5%, 12%, 18%, and 28%\". The explanation records the 2025 change.",
+      "source": "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(India)"
+    },
+    {
+      "q": 18,
+      "was": "An answer that read \"a tax levied on tax collected for a specific purpose\"",
+      "now": "A cess as a levy for a named purpose whose proceeds are not shared with the states",
+      "why": "The old answer was garbled. The Income tax in India article gives the health and education cess as the example of a cess levied on the tax.",
+      "source": "https://en.wikipedia.org/wiki/Income_tax_in_India"
+    },
+    {
+      "q": 19,
+      "was": "A stem naming salaried individuals",
+      "now": "A stem naming individuals under Section 115BAC",
+      "why": "The New Tax Regime article gives the nil slab as 0 to 3 lakh for individuals, and section 115BAC is the section it cites.",
+      "source": "https://en.wikipedia.org/wiki/New_Tax_Regime"
+    },
+    {
+      "q": 23,
+      "was": "The duration of a vote on account, two months extendable to three or four",
+      "now": "The difference between a vote on account and an interim budget",
+      "why": "No article states the two-month figure. The budget article does state the difference: \"a Vote on Account addresses only the expenditure side ... an interim budget provides a complete set of accounts\".",
+      "source": "https://en.wikipedia.org/wiki/Union_budget_of_India"
+    },
+    {
+      "q": 27,
+      "was": "\"Who administers the Contingency Fund of India?\" answered \"the President\"",
+      "now": "\"On whose behalf is the fund administered?\" answered \"the President\"",
+      "why": "The Contingency fund article says the fund \"is administered by the Finance Secretary ... on behalf of the President of India\", so the President answer only holds in that form.",
+      "source": "https://en.wikipedia.org/wiki/Contingency_fund"
+    },
+    {
+      "q": 30,
+      "was": "The B.K. Chaturvedi Committee as the body that ended plan and non-plan expenditure",
+      "now": "The N.K. Singh FRBM Review Committee",
+      "why": "No Wikipedia article mentions a Chaturvedi committee on plan expenditure. The FRBM article names \"N.K. Singh ... Chairman of the review committee for Fiscal Responsibility and Budget Management Act, 2003\".",
+      "source": "https://en.wikipedia.org/wiki/Fiscal_Responsibility_and_Budget_Management_Act,_2003"
+    },
+    {
+      "q": 32,
+      "was": "A stem that listed the four options, so the answer \"Service Tax\" was printed in it",
+      "now": "A plain stem, with the answer in the option list only",
+      "why": "The crosscheck rule flagged the answer as printed in the stem.",
+      "source": "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(India)"
+    },
+    {
+      "q": 33,
+      "was": "The Kelkar Task Force \"on fiscal consolidation\"",
+      "now": "The Kelkar Task Force on tax reforms",
+      "why": "The GST article records a task force under Vijay Kelkar for tax reform, which recommended GST in 2005, not the FRBM task force.",
+      "source": "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(India)"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Article 112",
+      "note": "\"also known as the Annual Financial Statement under Article 112 of the Indian Constitution\"",
+      "source": "https://en.wikipedia.org/wiki/Union_budget_of_India"
+    },
+    {
+      "q": 1,
+      "answer": "The Union Finance Minister",
+      "note": "the budget is presented by the Minister of Finance in Parliament",
+      "source": "https://en.wikipedia.org/wiki/Union_budget_of_India"
+    },
+    {
+      "q": 4,
+      "answer": "Excess of revenue expenditure over revenue receipts",
+      "note": "\"A deficit can be of 3 types: revenue, fiscal and primary deficit\"",
+      "source": "https://en.wikipedia.org/wiki/Government_budget"
+    },
+    {
+      "q": 5,
+      "answer": "Total expenditure minus non-borrowed receipts",
+      "note": "the fiscal deficit is what the government borrows to cover",
+      "source": "https://en.wikipedia.org/wiki/Government_budget_balance"
+    },
+    {
+      "q": 6,
+      "answer": "Fiscal deficit minus interest payments",
+      "note": "\"The primary deficit is the pure deficit derived after deducting the interest payments\"",
+      "source": "https://en.wikipedia.org/wiki/Deficit_(economics)"
+    },
+    {
+      "q": 7,
+      "answer": "FRBM Act, 2003",
+      "note": "\"An Act to provide to the responsibility of the Central Government ... inter-generational equity in fiscal management\"",
+      "source": "https://en.wikipedia.org/wiki/Fiscal_Responsibility_and_Budget_Management_Act,_2003"
+    },
+    {
+      "q": 8,
+      "answer": "3 percent of GDP",
+      "note": "\"Ceiling - 3% of the GDP by 31 March 2008\"",
+      "source": "https://en.wikipedia.org/wiki/Fiscal_Responsibility_and_Budget_Management_Act,_2003"
+    },
+    {
+      "q": 10,
+      "answer": "Income tax",
+      "note": "a direct tax on the income of the person who pays it",
+      "source": "https://en.wikipedia.org/wiki/Income_tax_in_India"
+    },
+    {
+      "q": 11,
+      "answer": "GST",
+      "note": "\"Goods and Services Tax is an indirect tax collected on supply of goods or service\"",
+      "source": "https://en.wikipedia.org/wiki/Taxation_in_India"
+    },
+    {
+      "q": 12,
+      "answer": "1 July 2017",
+      "note": "\"The tax took effect on 1 July 2017 through the 101st Amendment\"",
+      "source": "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(India)"
+    },
+    {
+      "q": 13,
+      "answer": "101st Amendment, 2016",
+      "note": "the 101st Amendment created GST; date_passed 8 August 2016",
+      "source": "https://en.wikipedia.org/wiki/One_Hundred_and_First_Amendment_of_the_Constitution_of_India"
+    },
+    {
+      "q": 14,
+      "answer": "The GST Council",
+      "note": "\"The GST Council ... recommends tax rates, rules, and regulations\"",
+      "source": "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(India)"
+    },
+    {
+      "q": 15,
+      "answer": "The Union Finance Minister",
+      "note": "the Council \"includes the union finance minister and their state counterparts\"",
+      "source": "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(India)"
+    },
+    {
+      "q": 20,
+      "answer": "Corporate tax",
+      "note": "companies pay tax on profits",
+      "source": "https://en.wikipedia.org/wiki/Income_tax_in_India"
+    },
+    {
+      "q": 21,
+      "answer": "Tax Deducted at Source",
+      "note": "\"Income tax is also paid by tax deduction at source (TDS)\"",
+      "source": "https://en.wikipedia.org/wiki/Income_tax_in_India"
+    },
+    {
+      "q": 22,
+      "answer": "Interim expenditure pending the full budget",
+      "note": "\"a Vote on Account addresses only the expenditure side of the government's budget\"",
+      "source": "https://en.wikipedia.org/wiki/Union_budget_of_India"
+    },
+    {
+      "q": 24,
+      "answer": "Additional money sought when the sanctioned amount is short",
+      "note": "a supplementary grant is extra money voted during the year",
+      "source": "https://en.wikipedia.org/wiki/Union_budget_of_India"
+    },
+    {
+      "q": 25,
+      "answer": "Article 266",
+      "note": "\"Article 266(1) ... requires revenues received ... to be part of consolidated fund\"",
+      "source": "https://en.wikipedia.org/wiki/Consolidated_Fund#India"
+    },
+    {
+      "q": 26,
+      "answer": "Article 267",
+      "note": "\"Article 267(1) of the Indian Constitution authorised the establishment of a Contingency Fund of India\"",
+      "source": "https://en.wikipedia.org/wiki/Contingency_fund"
+    },
+    {
+      "q": 28,
+      "answer": "1 February",
+      "note": "\"presented = 1 February 2026\"; before 2017 the last working day of February",
+      "source": "https://en.wikipedia.org/wiki/Union_budget_of_India"
+    },
+    {
+      "q": 29,
+      "answer": "No single name",
+      "note": "\"The total deficit ... is the primary deficit plus interest payments\"",
+      "source": "https://en.wikipedia.org/wiki/Government_budget_balance"
+    },
+    {
+      "q": 31,
+      "answer": "GST, split as CGST and SGST",
+      "note": "the Council brings the union finance minister and state counterparts together",
+      "source": "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(India)"
+    },
+    {
+      "q": 34,
+      "answer": "30 percent",
+      "note": "\"About one percent of the population, the upper class, falls under the 30-percent slab\"",
+      "source": "https://en.wikipedia.org/wiki/Income_tax_in_India"
+    }
+  ]
+}
