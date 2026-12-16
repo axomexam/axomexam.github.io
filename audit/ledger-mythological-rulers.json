@@ -1,0 +1,40 @@
+{
+  "batch": 158,
+  "file": "data/content/gk/mythological-rulers.json",
+  "questions": 22,
+  "shape": "question_en, question_as, answer_en, answer_as, options[{en,as}], correct (index), explanation{en,as}, category",
+  "audited_at": "2026-12-15",
+  "gate": "python3 audit/audit_file.py ... --check -> PASS (22/22 clean)",
+  "crosscheck": "python3 audit/crosscheck.py --file ... -> A 0, C 0, E 0, F 0",
+  "summary": {
+    "scanned": 22,
+    "wrong_found": 0,
+    "fixed": 22,
+    "already_correct": 22,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 7,
+    "question_level_fixes": 3,
+    "explanation_rewrites": 22,
+    "total_corrections": 32,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "No wrong answers. Seven answer lines did not match the option they pointed at, one slot answered that nothing applied, and two stems printed their own answers."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Aniruddha",
+    "https://en.wikipedia.org/wiki/Banasura",
+    "https://en.wikipedia.org/wiki/Bhishmaka",
+    "https://en.wikipedia.org/wiki/Kalika_Purana",
+    "https://en.wikipedia.org/wiki/Rukmi",
+    "https://en.wikipedia.org/wiki/Rukmini",
+    "https://en.wikipedia.org/wiki/Tezpur"
+  ],
+  "verification": {
+    "file": "audit/verified-mythological-rulers.json",
+    "high_risk": 10,
+    "confirmed_by_source": 10,
+    "corrected": 1,
+    "unverified": 3
+  }
+}

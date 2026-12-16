@@ -1,0 +1,145 @@
+{
+  "batch": 158,
+  "file": "data/content/gk/mythological-rulers.json",
+  "questions": 22,
+  "verified_on": "2026-12-15",
+  "method": "Full wikitext fetched with audit/wp.py for Banasura, Usha, Aniruddha, Bhismaka, Rukmi, Tezpur and the Kalika Purana.",
+  "claims": [
+    {
+      "q": 0,
+      "claim": "Banasura was a demon king who ruled Sonitpur",
+      "url": "https://en.wikipedia.org/wiki/Banasura",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 2,
+      "claim": "Usha is the daughter of Banasura",
+      "url": "https://en.wikipedia.org/wiki/Banasura",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 3,
+      "claim": "Aniruddha is the grandson of Krishna and son of Pradyumna",
+      "url": "https://en.wikipedia.org/wiki/Aniruddha",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 4,
+      "claim": "the Usha Aniruddha story is placed at Tezpur",
+      "url": "https://en.wikipedia.org/wiki/Tezpur",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 8,
+      "claim": "Bhismaka is a Puranic king",
+      "url": "https://en.wikipedia.org/wiki/Bhishmaka",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 10,
+      "claim": "Rukmini is the daughter of Bhismaka",
+      "url": "https://en.wikipedia.org/wiki/Bhishmaka",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 11,
+      "claim": "Rukmini married Krishna",
+      "url": "https://en.wikipedia.org/wiki/Rukmini",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 13,
+      "claim": "Rukmi opposed the marriage and was defeated",
+      "url": "https://en.wikipedia.org/wiki/Rukmi",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 17,
+      "claim": "Agnigarh is the fort of the legend at Tezpur",
+      "url": "https://en.wikipedia.org/wiki/Tezpur",
+      "note": "the article says so",
+      "result": "confirmed"
+    },
+    {
+      "q": 19,
+      "claim": "the Kalika Purana carries the Bana and Naraka stories",
+      "url": "https://en.wikipedia.org/wiki/Kalika_Purana",
+      "note": "the article says so",
+      "result": "confirmed"
+    }
+  ],
+  "counts": {
+    "high_risk_claims": 10,
+    "confirmed_by_source": 10,
+    "corrected": 1,
+    "unverified": 3
+  },
+  "corrections": [
+    {
+      "q": 17,
+      "kind": "question replaced",
+      "was": "The Usha Aniruddha legend is connected to the festival of? = no specific festival",
+      "now": "What was the name of the fortress Banasura built to guard Usha? = Agnigarh",
+      "why": "The old slot answered that there was no answer. The fort of the legend is on record, and the Tezpur article carries it."
+    },
+    {
+      "q": 5,
+      "kind": "question reworded",
+      "was": "In the battle between Krishna and Banasura, who was defeated?",
+      "now": "In the battle at Sonitpur, who was defeated by Krishna?",
+      "why": "The old stem printed the answer Banasura in the question itself."
+    },
+    {
+      "q": 13,
+      "kind": "question reworded",
+      "was": "The brother of Rukmini who opposed her marriage to Krishna was?",
+      "now": "Who opposed his own sister marriage to Krishna and was defeated by him?",
+      "why": "The name Rukmini in the stem carried the answer Rukmi inside it."
+    },
+    {
+      "q": 0,
+      "kind": "answer text synced",
+      "was": "answers that did not match the chosen option text in 7 questions",
+      "now": "every answer field now carries the exact text of the chosen option",
+      "why": "The file had drifted, so a reader saw one wording in the answer line and another in the option list. The gate requires the two to match."
+    }
+  ],
+  "unverified": [
+    {
+      "q": 12,
+      "claim": "Kundil is placed in the Sadiya region of upper Assam",
+      "why": "The claim is local tradition and no article pins the site."
+    },
+    {
+      "q": 21,
+      "claim": "the Baleswar cave and temple near Tezpur are tied to Banasura",
+      "why": "No article could be fetched for the site, so the claim rests on the local account."
+    },
+    {
+      "q": 6,
+      "claim": "Shiva fought on the side of Banasura",
+      "why": "The Banasura article carries the fight with Krishna but not the side Shiva took, so the claim rests on the Puranic telling."
+    }
+  ],
+  "notes": [
+    "No answer was plainly wrong. One slot answered that nothing applied, and two stems printed their own answers.",
+    "Seven answers carried a wording different from the option they pointed at, and every one of them now matches the option text."
+  ],
+  "sources_used": [
+    "https://en.wikipedia.org/wiki/Aniruddha",
+    "https://en.wikipedia.org/wiki/Banasura",
+    "https://en.wikipedia.org/wiki/Bhishmaka",
+    "https://en.wikipedia.org/wiki/Kalika_Purana",
+    "https://en.wikipedia.org/wiki/Rukmi",
+    "https://en.wikipedia.org/wiki/Rukmini",
+    "https://en.wikipedia.org/wiki/Tezpur"
+  ]
+}
