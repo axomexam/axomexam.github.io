@@ -1,0 +1,50 @@
+{
+ "batch": 320,
+ "file": "data/mock-test/gk/indian-history/set-16.json",
+ "questions": 25,
+ "verified_on": "2026-12-17",
+ "mode": "strict",
+ "method": "The Mughal Empire. No wrong key: all 25 answers are on Wikipedia. Six stems were defective. Q3 tripped crosscheck rule A because the answer 'Babur' sits inside the word 'Baburnama' in its own stem. Q4 put the 1540 Kannauj defeat and the 1539 Chausa defeat in one phrase ('Chausa/Kannauj' at 1540). Q5 gave the Grand Trunk Road as 'Sonargaon to Attock' where the page says Chittagong to Kabul. Q7 said Akbar was crowned at thirteen while the page says 'the 14-year-old Akbar was enthroned'. Q12's 'Zinda Pir' and Q13's 'Engineer King' are textbook epithets with no Wikipedia hit, so both were rebuilt on sourced facts about the same emperors (Alamgir, East India Company relations).",
+ "index_note": "q values are 0-based question indices, matching verified_coverage.py",
+ "counts": {
+  "high_risk_answers": 25,
+  "confirmed_by_source": 19,
+  "single_source": 0,
+  "no_source_found": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 2,
+  "wrong_figure": 3,
+  "structural": 1,
+  "over_claim": 0,
+  "option_replaced": 0
+ },
+ "confirmed": [
+  {"q": 0, "source": "https://en.wikipedia.org/wiki/Babur", "quote": "| reign = {{nowrap|21 April 1526 – 26 December 1530}} | predecessor = {{ubl|Position established|[[Ibrahim Khan Lodi|Ibrahim Lodi]] (as [[List of sultans of Delhi|Sultan of Delhi]])}}"},
+  {"q": 1, "source": "https://en.wikipedia.org/wiki/First_Battle_of_Panipat", "quote": "{{Short description|1526 battle during the Mughal conquest of the Delhi Sultanate}} ... | conflict = First Battle of Panipat"},
+  {"q": 2, "source": "https://en.wikipedia.org/wiki/Battle_of_Khanwa", "quote": "{{Short description|1527 battle between the Mughal Empire and the Kingdom of Mewar}} ... Mughal painting depicting Babur's army in battle against the army of Rana Sanga"},
+  {"q": 6, "source": "https://en.wikipedia.org/wiki/Sher_Shah_Suri", "quote": "He issued the first [[Rupiya]] ... ''Rupiya'' issued by the [[Sher Shah Suri]], 1540–1545 CE."},
+  {"q": 8, "source": "https://en.wikipedia.org/wiki/Second_Battle_of_Panipat", "quote": "| date = 5 November 1556 | location = [[Panipat]] ... | result = [[Mughal Empire]] victory"},
+  {"q": 9, "source": "https://en.wikipedia.org/wiki/Battle_of_Haldighati", "quote": "| commander1 = {{ubl | [[Maharana Pratap]]{{WIA}} ... | commander2 = {{ubl | [[Man Singh I]] ... | result = Mughal victory"},
+  {"q": 10, "source": "https://en.wikipedia.org/wiki/Todar_Mal", "quote": "Raja Todar Mal, as finance minister of Akbar, introduced a new system of revenue known as ''[[zabt]]'' and a system of taxation called ''[[Dahsala system|dahsala]]''"},
+  {"q": 11, "source": "https://en.wikipedia.org/wiki/Din-i_Ilahi", "quote": "| founder = Jalal-ud-Din Muhammad Akbar | founded_date = 1582 | founded_place = [[Fatehpur Sikri]], [[Agra]], Mughal Empire ... | members = 19"},
+  {"q": 14, "source": "https://en.wikipedia.org/wiki/Tuzk-e-Jahangiri", "quote": "The ''Tuzk-e-Jahangiri'' is written in [[Persian language|Persian]], and follows the tradition of his great-grandfather, [[Babur]]"},
+  {"q": 15, "source": "https://en.wikipedia.org/wiki/Abul_Fazl", "quote": "| notable_works = {{unbulleted list |''[[Akbarnama]]''|''[[Ain-i-Akbari]]''|''Ruqaʿāt''|''Inshā-i-Abu'l Fazl''|"},
+  {"q": 16, "source": "https://en.wikipedia.org/wiki/Ain-i-Akbari", "quote": "The '''''Ain-i-Akbari''''' ..., or the \"'''Administration of Akbar'''\", is a detailed document regarding the administration of the [[Mughal Empire]] under Emperor [[Akbar]]"},
+  {"q": 17, "source": "https://en.wikipedia.org/wiki/Taj_Mahal", "quote": "It was commissioned in 1631 by the fifth [[Mughal Empire|Mughal emperor]], [[Shah Jahan]] ... to house the tomb of his late wife, [[Mumtaz Mahal]]"},
+  {"q": 18, "source": "https://en.wikipedia.org/wiki/Peacock_Throne", "quote": "It was commissioned in the early 17th century by Emperor [[Shah Jahan]] and was located in the [[Diwan-i-Khas (Red Fort)|Diwan-i-Khas]] ... in the [[Red Fort]] of [[Delhi]]."},
+  {"q": 19, "source": "https://en.wikipedia.org/wiki/Red_Fort", "quote": "it was commissioned by Emperor [[Shah Jahan]] on the 12th of May 1639; the fort was constructed following his decision to shift the Mughal capital from [[Agra]] to Delhi."},
+  {"q": 20, "source": "https://en.wikipedia.org/wiki/Shah_Jahan", "quote": "He was imprisoned by his son [[Aurangzeb]] in the Agra Fort, where he died in 1666"},
+  {"q": 21, "source": "https://en.wikipedia.org/wiki/Aurangzeb", "quote": "In 1679, Aurangzeb chose to reimpose ''[[jizya]]'', a military tax on non-Muslim subjects"},
+  {"q": 22, "source": "https://en.wikipedia.org/wiki/Guru_Tegh_Bahadur", "quote": "| death_date = 11 November 1675 ... | death_cause = [[Decapitation|Execution by decapitation]] ... | known_for = ... Executed under the reign of Mughal Emperor [[Aurangzeb]]."},
+  {"q": 23, "source": "https://en.wikipedia.org/wiki/Aurangzeb", "quote": "{{Short description|Mughal emperor from 1658 to 1707}} ... | name = Alamgir I"},
+  {"q": 24, "source": "https://en.wikipedia.org/wiki/Mansabdar", "quote": "From about 1595 a mansab was stated as two numbers: the ''zat'', which governed personal pay and standing, and the ''sawar'', which governed the contingent to be maintained."}
+ ],
+ "corrected": [
+  {"q": 3, "kind": "structural", "was": "'Which Mughal emperor wrote his autobiography Baburnama in the Turkish language?' - crosscheck rule A, the answer 'Babur' is inside the word 'Baburnama'", "now": "'Whose memoirs, written in Chagatai Turkish, open the tradition of Mughal autobiography?' - same key", "source": "https://en.wikipedia.org/wiki/Babur", "quote": "Babur's memoirs, the ''Baburnama'', were written in [[Chagatai language|Chagatai Turkic]]", "why": "The book title contains the emperor's name, so any stem naming the Baburnama prints the answer. The new stem keeps the language detail and drops the title; the explanation names the work."},
+  {"q": 4, "kind": "wrong_figure", "was": "'Which Mughal emperor was defeated by Sher Shah Suri in 1540 at the Battle of Chausa/Kannauj?'", "now": "'... at the Battle of Kannauj in 1540, after losing at Chausa in 1539?' - same key", "source": "https://en.wikipedia.org/wiki/Humayun", "quote": "** [[Battle of Chausa|Chausa (1539)]] ** [[Battle of Kannauj|Kannauj (1540)]]", "why": "Two separate battles were fused into one date. Chausa was 1539 and Kannauj 1540, so the stem now separates them."},
+  {"q": 5, "kind": "wrong_figure", "was": "'Who is credited with building (renovating) the Grand Trunk Road from Sonargaon to Attock?'", "now": "'Who is credited with rebuilding the Grand Trunk Road from Chittagong in Bengal to Kabul?' - same key", "source": "https://en.wikipedia.org/wiki/Sher_Shah_Suri", "quote": "Sher Shah was responsible for greatly rebuilding and modernizing the [[Grand Trunk Road]] ... extending the Grand Trunk Road from [[Chittagong]] in Bengal to [[Kabul]] in Afghanistan", "why": "The page's endpoints are Chittagong and Kabul, not Sonargaon and Attock."},
+  {"q": 7, "kind": "wrong_figure", "was": "'Akbar was crowned emperor in 1556 at the age of 13 with which regent as his guardian?'", "now": "'Akbar was crowned emperor in 1556 with which noble as his regent?' - same key", "source": "https://en.wikipedia.org/wiki/Akbar", "quote": "Akbar succeeded his father, [[Humayun]], under a regent, [[Bairam Khan]] ... In [[Kalanaur, Punjab]], the 14-year-old Akbar was enthroned by Bairam Khan", "why": "The page calls him fourteen at the enthronement (lunar reckoning), while the file said thirteen. The age added nothing to the question, so it went."},
+  {"q": 12, "kind": "unsourced_claim", "was": "'The Mughal emperor known as Zinda Pir (the living saint) was whom?' keyed to Aurangzeb", "now": "'Which Mughal emperor took the regnal name Alamgir when he came to the throne in 1658?' - same key", "source": "https://en.wikipedia.org/wiki/Aurangzeb", "quote": "{{Short description|Mughal emperor from 1658 to 1707}} ... | name = Alamgir I", "why": "'Zinda Pir' returns no hit on Wikipedia, so the epithet could not carry a key even though it is a common textbook name for Aurangzeb. The regnal name Alamgir is in the infobox and identifies the same man."},
+  {"q": 13, "kind": "unsourced_claim", "was": "'Which Mughal emperor is known as the Engineer King for his interest in mechanical devices?' keyed to Jahangir", "now": "'During the reign of which Mughal emperor did relations with the English East India Company begin?' - same key", "source": "https://en.wikipedia.org/wiki/Jahangir", "quote": "Jahangir's foreign policy included relations with the [[Safavids]] of [[Persia]] and the [[Ottoman Empire]], as well as with the English [[East India Company]].", "why": "'Engineer King' is not on the page (nor anywhere in Wikipedia's Mughal coverage), so it was replaced with the East India Company relationship, which the page states and which is equally Jahangir's."}
+ ]
+}

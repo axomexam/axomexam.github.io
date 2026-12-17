@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 319 (batches 1 to 319) |
+| Audited with a ledger | 320 (batches 1 to 320) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 33 GK files, 825 questions |
-| Questions scanned | 12,641 |
+| Left | 32 GK files, 800 questions |
+| Questions scanned | 12,666 |
 | Wrong answers fixed | 675, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,261 |
-| Explanations improved | 10,498 |
+| Structural fixes (answer text did not match its option) | 3,262 |
+| Explanations improved | 10,523 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/indian-history/set-16.json` |
+| Next file, alphabetically | `data/mock-test/gk/indian-history/set-17.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7095,6 +7095,27 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 320, the answer inside a book title
+
+set-16 (Mughal Empire) had no wrong key and six defective stems, and one of them was a new shape of rule A:
+"Which Mughal emperor wrote his autobiography **Baburnama**?" The answer "Babur" is a substring of
+"Baburnama", so the stem printed it without meaning to. Crosscheck matches substrings, so the fix is to stop
+naming the book in the stem - "Whose memoirs, written in Chagatai Turkish, open the tradition of Mughal
+autobiography?" - and let the explanation name it.
+
+Three wrong figures. Q4 merged Chausa (1539) and Kannauj (1540) into "1540 at Chausa/Kannauj". Q5 gave the
+Grand Trunk Road as "Sonargaon to Attock" where Sher Shah's page says "from Chittagong in Bengal to Kabul".
+Q7 said Akbar was crowned at thirteen while his page says "the 14-year-old Akbar was enthroned"; the age was
+dropped rather than argued, since the regent is the point.
+
+Two epithets with no source. "Zinda Pir" for Aurangzeb and "Engineer King" for Jahangir both return nothing
+on Wikipedia, so neither could carry a key. They were replaced with the regnal name Alamgir (1658) and
+Jahangir's relations with the English East India Company. Third time in this run that an exam-book label had
+to be swapped for a sourced fact.
+
+Blind re-audit seed 320: 5/5 (Q2, Q14, Q16, Q17, Q20). Positions already A7 B6 C6 D6, no key moved, longest
+run 2.
 
 ### Batch 319, the explanation that argued with its own key
 
