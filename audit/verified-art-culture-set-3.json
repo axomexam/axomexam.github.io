@@ -1,0 +1,172 @@
+{
+  "batch": 237,
+  "file": "data/mock-test/gk/art-culture/set-3.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Each Assamese item was checked against its own article, and the folk dances and embroidery styles against their state articles.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 24,
+    "definitional_or_general": 0,
+    "no_source_found": 0,
+    "corrected": 1,
+    "contested": 0,
+    "note": "Only one claim failed: that Muga silk was the first Indian textile to receive a GI tag. The article gives the 2007 registration but never the first-textile claim, so the question now asks the registration year. The rest of the set, including all the Assamese instruments, dances and festivals, held against its articles."
+  },
+  "corrected": [
+    {
+      "q": 4,
+      "was": "\"Muga silk was the first Indian textile to receive a Geographical Indication tag\"",
+      "now": "\"Which silk of Assam received a Geographical Indication tag in 2007?\"",
+      "why": "The Muga silk article says it is \"geographically tagged\" and gives registered = 2007, but it never says it was the first Indian textile to be tagged. The stem now asks the sourced fact.",
+      "source": "https://en.wikipedia.org/wiki/Muga_silk"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Gamosa",
+      "note": "\"Woven rectangular textile of Assam\"; \"the gamusa is used equally by all irrespective of religious and ethnic backgrounds\"",
+      "source": "https://en.wikipedia.org/wiki/Gamosa"
+    },
+    {
+      "q": 1,
+      "answer": "Jaapi",
+      "note": "\"Traditional conical hat of Assam\"; \"made from tightly woven bamboo and/or cane and tokou paat\"",
+      "source": "https://en.wikipedia.org/wiki/Jaapi"
+    },
+    {
+      "q": 2,
+      "answer": "Bell metal",
+      "note": "\"a manufactured bell metal product is one of the traditional symbols of Assam, which is considered as an article of great respect\"; Hajo and Sarthebari are the centres",
+      "source": "https://en.wikipedia.org/wiki/Xorai"
+    },
+    {
+      "q": 3,
+      "answer": "Mekhela chador",
+      "note": "The article title is Mekhela sador, the two-piece dress of Assamese women",
+      "source": "https://en.wikipedia.org/wiki/Mekhela_sador"
+    },
+    {
+      "q": 5,
+      "answer": "Ahimsa (peace) silk",
+      "note": "\"Eri silk is a type of peace silk\"; \"the fabric of peace when it is processed without killing the silkworm\"; Ahimsa silk",
+      "source": "https://en.wikipedia.org/wiki/Eri_silk"
+    },
+    {
+      "q": 6,
+      "answer": "Bamboo",
+      "note": "\"It is made of a piece of bamboo/horn that has a bifurcation on one end\"",
+      "source": "https://en.wikipedia.org/wiki/Gogona"
+    },
+    {
+      "q": 7,
+      "answer": "Buffalo horn",
+      "note": "\"It is usually made with the horn of a buffalo\"",
+      "source": "https://en.wikipedia.org/wiki/Pepa_(instrument)"
+    },
+    {
+      "q": 8,
+      "answer": "Manasa",
+      "note": "\"The dance form is associated with the worship of the snake goddess Marei/Maroi\", and Manasa lists \"maroi / mare\" among its Assamese names",
+      "source": "https://en.wikipedia.org/wiki/Deodhani_dance"
+    },
+    {
+      "q": 9,
+      "answer": "Bodo",
+      "note": "\"Main traditional dance of Bodo people\"",
+      "source": "https://en.wikipedia.org/wiki/Bagurumba"
+    },
+    {
+      "q": 10,
+      "answer": "Tea-tribe communities",
+      "note": "\"Jhumair dance by Tea-tribes of Assam\"",
+      "source": "https://en.wikipedia.org/wiki/Jhumair"
+    },
+    {
+      "q": 11,
+      "answer": "Ahom",
+      "note": "\"a socio-traditional festival celebrated by the Tai-Ahom\"; \"Tai annual ancestor worship festival\"",
+      "source": "https://en.wikipedia.org/wiki/Me-Dam-Me-Phi"
+    },
+    {
+      "q": 12,
+      "answer": "Mishing (Miri)",
+      "note": "\"The festival marks onset of sowing seeds\", in the article on the Mishing festival",
+      "source": "https://en.wikipedia.org/wiki/Ali_A:yé_Lígang"
+    },
+    {
+      "q": 13,
+      "answer": "Punjab",
+      "note": "Bhangra is the harvest dance of Punjab",
+      "source": "https://en.wikipedia.org/wiki/Bhangra_(dance)"
+    },
+    {
+      "q": 14,
+      "answer": "Gujarat",
+      "note": "Garba is the Navratri dance of Gujarat",
+      "source": "https://en.wikipedia.org/wiki/Garba_(dance)"
+    },
+    {
+      "q": 15,
+      "answer": "Rajasthan",
+      "note": "Ghoomar is a Rajasthan folk dance",
+      "source": "https://en.wikipedia.org/wiki/Ghoomar"
+    },
+    {
+      "q": 16,
+      "answer": "Maharashtra",
+      "note": "Lavani is the dance-and-song form of Maharashtra",
+      "source": "https://en.wikipedia.org/wiki/Lavani"
+    },
+    {
+      "q": 17,
+      "answer": "Odisha, West Bengal and Jharkhand",
+      "note": "\"| origin = Jharkhand, Odisha and West Bengal\"; \"the Purulia Chhau of West Bengal, the Seraikella Chhau of Jharkhand and the Mayurbhanj Chhau of Odisha\"",
+      "source": "https://en.wikipedia.org/wiki/Chhau_dance"
+    },
+    {
+      "q": 18,
+      "answer": "Bihar",
+      "note": "\"Madhubani art (also known as Mithila art) is a style of painting practiced in the Mithila region of Nepal and Bihar\"",
+      "source": "https://en.wikipedia.org/wiki/Madhubani_art"
+    },
+    {
+      "q": 19,
+      "answer": "Odisha",
+      "note": "Pattachitra is the cloth-based scroll painting of Odisha",
+      "source": "https://en.wikipedia.org/wiki/Pattachitra"
+    },
+    {
+      "q": 20,
+      "answer": "Maharashtra",
+      "note": "Warli painting is the art of the Warli people of the North Sahyadri range in Maharashtra",
+      "source": "https://en.wikipedia.org/wiki/Warli_painting"
+    },
+    {
+      "q": 21,
+      "answer": "Andhra Pradesh",
+      "note": "Kalamkari is produced in Andhra Pradesh in the Srikalahasti and Machilipatnam styles",
+      "source": "https://en.wikipedia.org/wiki/Kalamkari"
+    },
+    {
+      "q": 22,
+      "answer": "Punjab",
+      "note": "\"Folk embroidery of the Punjab\"",
+      "source": "https://en.wikipedia.org/wiki/Phulkari"
+    },
+    {
+      "q": 23,
+      "answer": "Lucknow",
+      "note": "\"Traditional embroidery style from Lucknow, India\"",
+      "source": "https://en.wikipedia.org/wiki/Chikankari"
+    },
+    {
+      "q": 24,
+      "answer": "Tamil Nadu",
+      "note": "Thanjavur painting is the classical style of Thanjavur, Tamil Nadu",
+      "source": "https://en.wikipedia.org/wiki/Thanjavur_painting"
+    }
+  ],
+  "unverified": []
+}

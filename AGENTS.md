@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 224 (batches 1 to 236) |
-| Left | 117 GK files, 3,125 questions (then 1,037 non-GK files) |
-| Questions scanned | 10,566 |
-| Wrong answers fixed | 558 |
+| Audited with a ledger | 225 (batches 1 to 237) |
+| Left | 116 GK files, 3,100 questions (then 1,037 non-GK files) |
+| Questions scanned | 10,591 |
+| Wrong answers fixed | 559 |
 | Structural fixes (answer text did not match its option) | 3,177 |
-| Explanations improved | 8,445 |
-| Next file, alphabetically | `data/mock-test/gk/art-culture/set-3.json` |
+| Explanations improved | 8,470 |
+| Next file, alphabetically | `data/mock-test/gk/art-culture/set-4.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,19 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 237, the first-claim trap
+
+Art-culture set 3 had one bad claim, and it was a first-claim: that Muga silk was
+the first Indian textile to receive a GI tag. The article gives the 2007
+registration and nothing about being first, so the question now asks for the
+registration. "First", "oldest" and "only" need the same treatment as a
+superlative.
+
+Two articles did not exist under the names the questions implied: Deodhani and
+Ali-Ai-Ligang. The Deodhani question was settled by the Deodhani dance article
+(snake goddess Marei/Maroi) plus the Manasa article, which lists maroi among its
+Assamese names, and the Mishing festival by the article under its own spelling.
 
 ### Batch 236, epithets are not facts
 
