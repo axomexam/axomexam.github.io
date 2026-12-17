@@ -7063,7 +7063,7 @@ Rights, Vitamins, SI Units). The subject list is flat — one small card per
 name, no category/sub-category tree. Subjects without notes show a dashed
 "Soon" card and get no page, so no thin pages are published.
 
-## Session record — 16 December 2026, batches 175 to 285 and the rules learned
+## Session record — 16 December 2026, batches 175 to 286 and the rules learned
 
 This section is the handoff. A new session should read this before touching
 `data/content/gk/`. The table below is kept current; the rules and the open
@@ -7074,18 +7074,18 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 285 (batches 1 to 285) |
-| Left | 66 GK files, 1,650 questions |
-| Questions scanned | 11,791 |
+| Audited with a ledger | 286 (batches 1 to 286) |
+| Left | 65 GK files, 1,625 questions |
+| Questions scanned | 11,816 |
 | Wrong answers fixed | 662, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,248 |
-| Explanations improved | 9,670 |
+| Explanations improved | 9,695 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/economics/set-4.json` |
+| Next file, alphabetically | `data/mock-test/gk/economics/set-5.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7094,6 +7094,25 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 286, the first clean file, and where the Indian deficit wording lives
+
+economics/set-4.json needed no factual repair at all. All 25 answers are right and no
+stem invented a claim. The batch was pure language work: 19 tautological and 14
+too-short English explanations, 11 and 9 on the Assamese side, four untranslated
+acronym options, and an answer spread of A6 B8 C9 D2 that had to be rebalanced.
+
+Two answers were harder to source than they looked. The Indian fiscal deficit formula,
+total expenditure minus total receipts excluding borrowings, is not stated on the
+generic budget pages; they only say that a deficit is expenditure above revenue and that
+the fiscal deficit equals the primary deficit plus interest. The poverty line question
+belongs to the 1979 Task Force, whose paragraph gives 2400 calories for rural and 2100
+for urban. Both answers stand, but the explanation has to carry the urban figure and the
+year, otherwise the distractor reads as correct.
+
+Rebalancing is safe only if you check afterwards. The tool moves options and the key
+together, but a wrong move would be worse than a skewed spread, so the answer text of
+every question was re-checked against the verified list after the rebalance.
 
 ### Batch 285, no wrong answers but three invented claims, and a contested bank
 
