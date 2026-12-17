@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 323 (batches 1 to 323) |
+| Audited with a ledger | 324 (batches 1 to 324) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 29 GK files, 725 questions |
-| Questions scanned | 12,741 |
-| Wrong answers fixed | 677, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,264 |
-| Explanations improved | 10,598 |
+| Left | 28 GK files, 700 questions |
+| Questions scanned | 12,766 |
+| Wrong answers fixed | 679, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,265 |
+| Explanations improved | 10,623 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/indian-history/set-20.json` |
+| Next file, alphabetically | `data/mock-test/gk/polity/set-1.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7120,6 +7120,21 @@ artifacts, and the real defects were these:
 All touched files re-passed the gate, crosscheck, no-removal and positions. Report:
 `audit/report-deep-check-322.md`. Backlog recorded there: 4,485 entries without quotes, 118
 paraphrased quotes.
+
+### Batch 324, a key that contradicted its own explanation
+
+The national-movement file. Q22 asked who signed the Poona Pact with Gandhi and keyed Jawaharlal
+Nehru, while its own explanation said "signed between Gandhi and Ambedkar" and the Poona Pact page
+says "a negotiated settlement between Mahatma Gandhi and B. R. Ambedkar". The gate passed it because
+it only checks that the explanation is long enough and names an answer, never that the answer named
+is the keyed one. Add that comparison to the reading pass: read the explanation against the key, not
+just against the source. Q9 asked who founded "the Home Rule League in India" in 1916 and keyed
+Annie Besant with Tilak among the options; the Indian Home Rule movement page says Tilak founded the
+first league at Belgaum in April 1916 and Besant the second at Adyar in September, so the stem now
+asks the second league. Q12 called Michael O'Dwyer a General; he was Lieutenant Governor of Punjab.
+All 25 quotes verify verbatim. Note for the next session: `audit/ledger-indian-history-set-2.json`
+through `set-9.json` do not exist, so those eight files predate the ledger rule and are counted as
+left; decide whether to re-audit them or to write ledgers from the old batch records.
 
 ### Batch 323, two keys that did not answer their own stems
 
