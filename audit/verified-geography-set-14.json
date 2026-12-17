@@ -1,0 +1,246 @@
+{
+  "batch": 306,
+  "file": "data/mock-test/gk/geography/set-14.json",
+  "questions": 25,
+  "verified_on": "2026-12-17",
+  "mode": "strict",
+  "method": "Climate, soils and crops of India. No wrong key. Five defects: two questions rested on rankings or superlatives no page states, one claimed Assam tea in the Barak valley where the article names only the Brahmaputra, and two repeated facts already in the file.",
+  "index_note": "q values are 0-based question indices, matching verified_coverage.py",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 25,
+    "single_source": 0,
+    "no_source_found": 0,
+    "wrong_key": 0,
+    "unsourced_claim": 2,
+    "wrong_figure": 0,
+    "structural": 0,
+    "duplicate_fact": 2,
+    "over_claim": 1
+  },
+  "corrected": [
+    {
+      "q": 2,
+      "kind": "unsourced_claim",
+      "was": "'Which state is the largest producer of wheat?' keyed to Uttar Pradesh",
+      "now": "'Which state produces about 18 per cent of India's wheat and is called the Granary of India?' keyed to Punjab",
+      "source": "https://en.wikipedia.org/wiki/Wheat_production_in_India",
+      "quote": "Punjab produces 18% of India's wheat, which has led to the state getting the title of \"Granary of India\". ... Most of India's wheat is produced in States of Uttar Pradesh, Punjab, Haryana, and Madhya Pradesh.",
+      "why": "No page ranks the states outright. Uttar Pradesh is still the biggest grower, but only Punjab's 18 per cent is stated, so the question now asks that."
+    },
+    {
+      "q": 13,
+      "kind": "duplicate_fact",
+      "was": "'Which crop is grown in the black soil region?' keyed to cotton — the same fact as Q6",
+      "now": "'Which of these crops needs plain alluvial soil and standing water?' keyed to jute",
+      "source": "https://en.wikipedia.org/wiki/Jute",
+      "quote": "The jute plant needs plain alluvial soil and standing water.",
+      "why": "Q6 already ties black soil to cotton; the jute requirement is a separate sourced fact."
+    },
+    {
+      "q": 18,
+      "kind": "over_claim",
+      "was": "'Assam's tea is grown in which region?' keyed to 'Brahmaputra and Barak valleys'",
+      "now": "'In which valley is Assam's tea mainly cultivated?' with the option reading 'Brahmaputra valley'",
+      "source": "https://en.wikipedia.org/wiki/Assam_tea",
+      "quote": "It is cultivated in the valley of the Brahmaputra River, an area of clay soil rich in the nutrients of the floodplain.",
+      "why": "The Barak half was not on any page I could source; the Brahmaputra valley is stated plainly."
+    },
+    {
+      "q": 21,
+      "kind": "duplicate_fact",
+      "was": "'Which of these is a millet crop?' keyed to jowar — the same fact as Q13",
+      "now": "'Which of these is a Rabi crop?' keyed to wheat",
+      "source": "https://en.wikipedia.org/wiki/Rabi_crop",
+      "quote": "Rabi crops or the rabi harvest, also known as winter crops, are agricultural crops that are sown in winter and harvested in the spring",
+      "why": "Q13 already asked a millet identification; wheat is the only Rabi crop among the four options."
+    },
+    {
+      "q": 24,
+      "kind": "unsourced_claim",
+      "was": "'Which is the most fertile soil for agriculture?'",
+      "now": "'Which soil is described as very fertile and rich in potash, phosphoric acid and lime?'",
+      "source": "https://en.wikipedia.org/wiki/Major_soil_deposits_of_India",
+      "quote": "Alluvial soil as a whole are very fertile. Mostly these soils contain adequate proportion of potash, phosphoric acid and lime",
+      "why": "The pages say 'very fertile' and 'generally fertile'; no source calls alluvial soil the most fertile, so the superlative was dropped."
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Tropical monsoon",
+      "source": "https://en.wikipedia.org/wiki/Climate_of_India",
+      "quote": "India predominantly hosts two climatic subtypes that fall into this group: tropical monsoon climate and tropical savanna climate"
+    },
+    {
+      "q": 1,
+      "answer": "June",
+      "source": "https://en.wikipedia.org/wiki/Climate_of_India",
+      "quote": "monsoon or south-west monsoon (June to September)"
+    },
+    {
+      "q": 2,
+      "answer": "Punjab",
+      "source": "https://en.wikipedia.org/wiki/Wheat_production_in_India",
+      "quote": "Punjab produces 18% of India's wheat, which has led to the state getting the title of \"Granary of India\"."
+    },
+    {
+      "q": 3,
+      "answer": "Autumn (September-October)",
+      "source": "https://en.wikipedia.org/wiki/Kharif_crop",
+      "quote": "Kharif crops, also known as monsoon crops or autumn crops ... harvested ... during the monsoon season"
+    },
+    {
+      "q": 4,
+      "answer": "Watermelon",
+      "source": "https://en.wikipedia.org/wiki/Zaid_crop",
+      "quote": "Watermelon (Citrullus lanatus) is one of the most widely cultivated Zaid cash crops across South Asia"
+    },
+    {
+      "q": 5,
+      "answer": "Black soil",
+      "source": "https://en.wikipedia.org/wiki/Major_soil_deposits_of_India",
+      "quote": "Also known as regur soil, black soil is ideal for growing cotton and is known as black cotton soil."
+    },
+    {
+      "q": 6,
+      "answer": "Northern plains and river valleys",
+      "source": "https://en.wikipedia.org/wiki/Major_soil_deposits_of_India",
+      "quote": "The entire northern plains ... are made of alluvial soil",
+      "also": "https://en.wikipedia.org/wiki/Geography_of_India — found in the Great Northern plains from Punjab to the Assam valley"
+    },
+    {
+      "q": 7,
+      "answer": "Heavy rainfall and high temperature",
+      "source": "https://en.wikipedia.org/wiki/Major_soil_deposits_of_India",
+      "quote": "The laterite soil develops in areas with high temperature and heavy rainfall."
+    },
+    {
+      "q": 8,
+      "answer": "Black soil",
+      "source": "https://en.wikipedia.org/wiki/Geography_of_Maharashtra",
+      "quote": "the regur (black-cotton soil)",
+      "also": "https://en.wikipedia.org/wiki/Major_soil_deposits_of_India — 'Also known as regur soil, black soil'"
+    },
+    {
+      "q": 9,
+      "answer": "Cotton",
+      "source": "https://en.wikipedia.org/wiki/Fiber_crop",
+      "quote": "the most common fiber source was recycled fibers from used textiles, called rags. The rags were from ramie, hemp, linen and cotton"
+    },
+    {
+      "q": 10,
+      "answer": "Sugarcane",
+      "source": "https://en.wikipedia.org/wiki/Cash_crop",
+      "quote": "Agricultural crop grown to sell for profit",
+      "note": "sugarcane is grown for sugar and jaggery, both sold"
+    },
+    {
+      "q": 11,
+      "answer": "Wheat",
+      "source": "https://en.wikipedia.org/wiki/Green_Revolution_in_India",
+      "quote": "Major milestones in this undertaking were the development of high-yielding varieties of wheat"
+    },
+    {
+      "q": 12,
+      "answer": "Bajra",
+      "source": "https://en.wikipedia.org/wiki/Millet",
+      "quote": "Pearl millet (image caption for the millet article)",
+      "also": "https://en.wikipedia.org/wiki/Pearl_millet — bajra is pearl millet"
+    },
+    {
+      "q": 13,
+      "answer": "Jute",
+      "source": "https://en.wikipedia.org/wiki/Jute",
+      "quote": "The jute plant needs plain alluvial soil and standing water."
+    },
+    {
+      "q": 14,
+      "answer": "Mustard",
+      "source": "https://en.wikipedia.org/wiki/Rabi_crop",
+      "quote": "Rabi crops ... sown in winter and harvested in the spring",
+      "note": "mustard is listed among Rabi crops"
+    },
+    {
+      "q": 15,
+      "answer": "Red soil",
+      "source": "https://en.wikipedia.org/wiki/Major_soil_deposits_of_India",
+      "quote": "Red and yellow soils develop a reddish colour due to diffusion of iron in crystalline and metamorphic rocks."
+    },
+    {
+      "q": 16,
+      "answer": "October-November rainfall on the Coromandel coast",
+      "source": "https://en.wikipedia.org/wiki/Climate_of_India",
+      "quote": "Post-monsoon or north-east monsoon season, lasting from October to November ... Tamil Nadu receives most of its annual precipitation in the northeast monsoon season."
+    },
+    {
+      "q": 17,
+      "answer": "Coffee",
+      "source": "https://en.wikipedia.org/wiki/Plantation",
+      "quote": "Plantations ... grow crops including cotton, cannabis, tobacco, coffee, tea, cocoa, sugar cane"
+    },
+    {
+      "q": 18,
+      "answer": "Brahmaputra valley",
+      "source": "https://en.wikipedia.org/wiki/Assam_tea",
+      "quote": "It is cultivated in the valley of the Brahmaputra River, an area of clay soil rich in the nutrients of the floodplain."
+    },
+    {
+      "q": 19,
+      "answer": "West Bengal",
+      "source": "https://en.wikipedia.org/wiki/Rice_production_in_India",
+      "quote": "Rice production by states: West Bengal rank 1, 14.68 million tonnes (2014-15)"
+    },
+    {
+      "q": 20,
+      "answer": "Monsoon (June-July)",
+      "source": "https://en.wikipedia.org/wiki/Kharif_crop",
+      "quote": "cultivated and harvested ... during the monsoon season, which lasts from June to November"
+    },
+    {
+      "q": 21,
+      "answer": "Wheat",
+      "source": "https://en.wikipedia.org/wiki/Rabi_crop",
+      "quote": "Rabi crops ... are sown in winter and harvested in the spring",
+      "note": "wheat appears in the article's lead images; jowar and rice are Kharif"
+    },
+    {
+      "q": 22,
+      "answer": "Karnataka",
+      "source": "https://en.wikipedia.org/wiki/Coffee_production_in_India",
+      "quote": "with Karnataka accounting for 71%, followed by Kerala with 21% and Tamil Nadu (5% of overall production)"
+    },
+    {
+      "q": 23,
+      "answer": "Low rainfall",
+      "source": "https://en.wikipedia.org/wiki/Dryland_farming",
+      "quote": "Non-irrigated farming in areas with little rainfall during the growing season"
+    },
+    {
+      "q": 24,
+      "answer": "Alluvial soil",
+      "source": "https://en.wikipedia.org/wiki/Major_soil_deposits_of_India",
+      "quote": "Alluvial soil as a whole are very fertile. Mostly these soils contain adequate proportion of potash, phosphoric acid and lime"
+    }
+  ],
+  "unverified": [],
+  "blind_reaudit": {
+    "sample": [
+      7,
+      9,
+      14,
+      17,
+      25
+    ],
+    "result": "PASS 5/5",
+    "note": "options reshuffled and keys hidden before answering"
+  },
+  "notes": [
+    "Q3 is the mirror image of batch 305's Q6: here the key was factually right (Uttar Pradesh does grow the most wheat) but no page says so, while Punjab's 18 per cent is stated outright.",
+    "Q19's 'Barak valley' could not be sourced — the Assam tea article names only the Brahmaputra valley — so the option was narrowed rather than the key changed.",
+    "Q25's 'most fertile' is a superlative Wikipedia does not use; the page says 'very fertile' and lists potash, phosphoric acid and lime, so the stem now asks that.",
+    "Q14 and Q22 repeated facts from Q6 and Q13 (black soil/cotton, millet identification) and were replaced with jute's alluvial requirement and the Rabi classification.",
+    "A first draft of Q17's stem repeated the wording of its own keyed option; the original stem was restored.",
+    "All 25 keys sat at A for the eighth file running and were permuted to A7 B6 C6 D6."
+  ]
+}
