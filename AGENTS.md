@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 311 (batches 1 to 311) |
+| Audited with a ledger | 312 (batches 1 to 312) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 41 GK files, 1,025 questions |
-| Questions scanned | 12,441 |
+| Left | 40 GK files, 1,000 questions |
+| Questions scanned | 12,466 |
 | Wrong answers fixed | 671, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,258 |
-| Explanations improved | 10,298 |
+| Explanations improved | 10,323 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/geography/set-20.json` |
+| Next file, alphabetically | `data/mock-test/gk/indian-history/set-1.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7095,6 +7095,37 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 312, the cleanest file, and the one word Wikipedia never defines
+
+geography/set-20.json (map reading and cartography) is a definitions file, so almost every key is
+word-for-word on a page: "The scale of a map is the ratio of a distance on the map to the
+corresponding distance on the ground", "The contour interval of a contour map is the difference in
+elevation between successive contour lines", "An isohyet ... is a line on a map joining points of
+equal rainfall". No wrong key, one defect. After 311's seven, this is what a healthy file looks like.
+
+Two answers needed the right article rather than the obvious one. `Isotherm` is a disambiguation
+page; the definitions of isotherm, isohyet and isobar all sit together in **Contour line**, and
+`Isohyet` redirects there. `Legend (map)` does not exist: `Map layout#Legend` only lists legends as
+page elements, and the sentence that says what a legend does is on **Map** ("legends (guides to the
+map's symbols)") with **Symbol** adding "an organized collection of symbols forms a legend".
+
+The defect was Q24, "A physical map mainly shows natural features". `Physical map` redirects to
+**Map**, and neither Map, Cartography, Topographic map nor a full-text search defines the term, so
+the answer rested on the textbook phrase alone — the batch-306 shape again. The Map article does
+carry the contrast in its history section: thematic maps "portrayed specific kinds of data – such as
+rainfall or population density – rather than focusing on geographic features such as rivers,
+mountains, and cities". The stem now asks that, and the keyed option matches "rivers, mountains"
+while the other three options are the thematic data the sentence excludes. Key unmoved. Cost: Q3
+and Q24 both now touch thematic maps, which is acceptable since they ask opposite directions of it.
+
+One Assamese trap: Q19's explanation gave "উত্তৰ-পূব" as an example of an intermediate direction,
+and that is also the text of a distractor option in the same question, so the AS tautology and
+wrong-option checks fired. Explanations must describe the other directions without naming them when
+their names are options.
+
+All 25 keys were at A, the tenth file running. Default `rebalance` gave A6 B6 C6 D7; `seed_extra='z'`
+gave A7 B6 C6 D6. Blind re-audit seed 312 matched 5/5 (Q1, Q4, Q12, Q20, Q21).
 
 ### Batch 311, claims that live only in a category line or an acronym
 

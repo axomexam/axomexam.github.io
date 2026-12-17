@@ -1,0 +1,118 @@
+{
+ "batch": 312,
+ "file": "data/mock-test/gk/geography/set-20.json",
+ "subject": "GK — Geography (map reading, cartography and instruments)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 1,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 1,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 1,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "Strict mode, cartography definitions. Cleanest file so far: all 25 answers are stated almost verbatim by Wikipedia (the contour-interval, isohyet, isotherm, scale and compass-rose sentences match word for word). The single defect was Q24: 'physical map' has no article and no definition anywhere, so the claim rested on the textbook phrase alone; it was rebuilt on the Map article's thematic-versus-geographic-feature contrast. Every explanation was a tautology and all 25 keys sat on A."
+ },
+ "defects": [
+  {
+   "q": 24,
+   "kind": "unsourced_claim",
+   "detail": "'A physical map mainly shows natural features' - 'Physical map' redirects to Map and no page defines the term. Rebuilt on the Map sentence contrasting thematic maps with 'geographic features such as rivers, mountains, and cities'; same key."
+  }
+ ],
+ "factual": [],
+ "structural": [],
+ "language": [],
+ "gate": {
+  "result": "PASS",
+  "clean": 25,
+  "failing": 0,
+  "advisory": 0
+ },
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0,
+  "note": "clean before and after the fixes"
+ },
+ "positions": {
+  "before": {
+   "A": 25,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "longest_run": 25,
+   "result": "FAIL"
+  },
+  "after": {
+   "A": 7,
+   "B": 6,
+   "C": 6,
+   "D": 6,
+   "longest_run": 1,
+   "result": "PASS"
+  }
+ },
+ "parity": {
+  "en": 25,
+  "as": 25
+ },
+ "removal": "PASS - no question and no option removed since HEAD",
+ "blind": {
+  "seed": 312,
+  "picked": [
+   1,
+   4,
+   12,
+   20,
+   21
+  ],
+  "score": "5/5"
+ },
+ "sources": {
+  "articles": 16,
+  "list": [
+   "Latitude",
+   "Equator",
+   "International_Date_Line",
+   "Thematic_map",
+   "Map",
+   "Scale_(map)",
+   "Contour_line",
+   "Compass_rose",
+   "Topographic_map",
+   "Remote_sensing",
+   "Geographic_information_system",
+   "Survey_of_India",
+   "Rain_gauge",
+   "Anemometer",
+   "Great_circle",
+   "Mercator_projection",
+   "Globe",
+   "Cardinal_direction",
+   "Symbol",
+   "Cadastre",
+   "Universal_Transverse_Mercator_coordinate_system",
+   "Altimeter"
+  ]
+ },
+ "artifacts": [
+  "audit/report-batch-312.md",
+  "audit/verified-geography-set-20.json"
+ ]
+}
