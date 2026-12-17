@@ -7063,7 +7063,7 @@ Rights, Vitamins, SI Units). The subject list is flat — one small card per
 name, no category/sub-category tree. Subjects without notes show a dashed
 "Soon" card and get no page, so no thin pages are published.
 
-## Session record — 16 December 2026, batches 175 to 283 and the rules learned
+## Session record — 16 December 2026, batches 175 to 284 and the rules learned
 
 This section is the handoff. A new session should read this before touching
 `data/content/gk/`. The table below is kept current; the rules and the open
@@ -7074,18 +7074,18 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 283 (batches 1 to 283) |
-| Left | 68 GK files, 1,700 questions |
-| Questions scanned | 11,741 |
-| Wrong answers fixed | 661, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,242 |
-| Explanations improved | 9,620 |
+| Audited with a ledger | 284 (batches 1 to 284) |
+| Left | 67 GK files, 1,675 questions |
+| Questions scanned | 11,766 |
+| Wrong answers fixed | 662, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,245 |
+| Explanations improved | 9,645 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/economics/set-2.json` |
+| Next file, alphabetically | `data/mock-test/gk/economics/set-3.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7094,6 +7094,40 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 284, the Golden Revolution has no page, and ONGC was not there yet
+
+economics/set-2.json is national income, money and banking, taxation and food security, then
+Assam's oil history. One wrong fact, three stems that had to move, and ten options that were still
+Latin script in Assamese.
+
+The wrong fact is an attribution, not an answer. "The first oil discovery made by ONGC in
+independent India" is false: the field at Naharkatiya is real, but ONGC was not formed until 1956.
+Oil India's page settles it - "Early in 1950s, Assam Oil discovered the first new oilfield in
+post-independence India, under the leadership of the geologist W. B. Metre, at Naharkatiya" - and
+Oil India itself was formed in 1959 to operate that field. The answer stayed Naharkatia; the stem
+now credits Assam Oil.
+
+The Golden Revolution has no Wikipedia page. `Golden Revolution` redirects to `Saffron Revolution`,
+the 2007 protests in Myanmar, and neither `Agriculture in India` nor as.wiki uses the phrase. An
+unsourced but true exam fact is still an unverifiable question, so it now asks the Green
+Revolution: `Green Revolution in India` gives "Major milestones ... high-yielding varieties of
+wheat, and rust-resistant strains of wheat", and the key moved from Horticulture and honey to
+Wheat. This is the third colour-revolution title to lead somewhere else after Yellow (Philippines)
+and Golden (Myanmar); always open the page before trusting the name.
+
+A NOT stem trips crosscheck E when the answer reads positive. `Which of these was NOT subsumed into
+GST?` with the answer Income Tax is a real hit, not a false alarm. The fix is a positive stem -
+"GST subsumed a group of taxes in 2017. Which of these taxes was left outside GST?" - which keeps
+the same key and clears the rule.
+
+Ten options were acronyms only in the Assamese column: GST, BPCL, HPCL, ONGC, NABARD, SIDBI, SEBI,
+SLR, CRR. The gate reads a Latin-only option as untranslated, so each now carries the Assamese name
+with the acronym in brackets. Do this for every acronym option in the mock-test sets.
+
+Two page traps worth keeping: Digboi says "the first oil well in Asia was drilled" there while
+Economy of Assam credits Makum 1867; and the FCI infobox says founded 1965 while its lead names the
+Food Corporations Act, 1964 (the Act enables, the corporation starts in 1965).
 
 ### Batch 283, Sualkuchi is in Kamrup, and seven stems nobody could source
 

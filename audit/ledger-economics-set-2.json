@@ -1,0 +1,105 @@
+{
+  "batch": 284,
+  "file": "data/mock-test/gk/economics/set-2.json",
+  "subject": "GK — Economics",
+  "questions": 25,
+  "checked_on": "2026-12-16",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 1,
+    "fixed": 25,
+    "already_correct": 0,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 3,
+    "question_level_fixes": 3,
+    "explanation_rewrites": 25,
+    "total_corrections": 38,
+    "language_fixes": 10,
+    "rebalanced": 0,
+    "high_risk_answers": 25,
+    "contested": 0,
+    "no_source_found": 0,
+    "note": "Q23 credited ONGC with the Naharkatiya discovery; Oil India's page says Assam Oil found it in the early 1950s. Q10 asked the Golden Revolution, which has no page on either wiki, and now asks the Green Revolution (key D to B). Q21 was a NOT stem with a positive answer and is now positive. Q24 dropped the unsourced East India Company attribution. Ten Latin-script options got Assamese text."
+  },
+  "factual": [
+    {
+      "q": 22,
+      "was": "ONGC's first oil discovery in independent India at Naharkatia",
+      "now": "Assam Oil's first new oilfield of post-independence India at Naharkatiya",
+      "source": "https://en.wikipedia.org/wiki/Oil_India",
+      "quote": "Early in 1950s, Assam Oil discovered the first new oilfield in post-independence India, under the leadership of the geologist W. B. Metre, at Naharkatiya."
+    }
+  ],
+  "structural": [
+    {
+      "q": 9,
+      "fix": "stem replaced: the Golden Revolution has no page on either wiki (the title redirects to Myanmar's Saffron Revolution); now the Green Revolution in India, key moved D to B"
+    },
+    {
+      "q": 20,
+      "fix": "stem reworded from NOT-form to positive form: 'GST subsumed a group of taxes in 2017. Which of these taxes was left outside GST?'"
+    },
+    {
+      "q": 23,
+      "fix": "stem reworded: dropped the East India Company attribution and the 1830s date, now the sourced 1837 Chabua sentence"
+    },
+    {
+      "q": 6,
+      "fix": "option A Assamese text added for GST"
+    },
+    {
+      "q": 13,
+      "fix": "options B, C, D Assamese text added for BPCL, HPCL, ONGC"
+    },
+    {
+      "q": 15,
+      "fix": "option B Assamese text added for GST"
+    },
+    {
+      "q": 16,
+      "fix": "options A and D Assamese text added for NABARD and SIDBI"
+    },
+    {
+      "q": 18,
+      "fix": "option A Assamese text added for SEBI"
+    },
+    {
+      "q": 24,
+      "fix": "options A and C Assamese text added for SLR and CRR"
+    }
+  ],
+  "gate": {
+    "result": "PASS",
+    "clean": 25,
+    "failing": 0,
+    "advisory": 0
+  },
+  "crosscheck": {
+    "A": 0,
+    "C": 0,
+    "E": 0,
+    "F": 0
+  },
+  "positions": {
+    "A": 4,
+    "B": 10,
+    "C": 8,
+    "D": 3,
+    "longest_run": 3,
+    "result": "PASS"
+  },
+  "parity": {
+    "en": 25,
+    "as": 25
+  },
+  "removal": "PASS - no question and no option removed since HEAD",
+  "verified_file": "audit/verified-economics-set-2.json",
+  "report": "audit/report-batch-284.md",
+  "notes": [
+    "One wrong attribution: the Naharkatiya field was found by Assam Oil, not ONGC.",
+    "The Golden Revolution could not be sourced on either wiki, so that question now asks the Green Revolution; 'Horticulture and honey' stays as a distractor.",
+    "Digboi and Makum both claim Asia's first oil well; the question follows the Digboi page.",
+    "Ten options carried only Latin script in Assamese and now have Assamese names."
+  ]
+}
