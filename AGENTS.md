@@ -7077,9 +7077,13 @@ items were written during batches 175 to 211 and still apply.
 | Audited with a ledger | 218 (batches 1 to 230) |
 | Left | 3 files, 100 questions |
 | Questions scanned | 10,391 |
-| Wrong answers fixed | 529 |
+| Wrong answers fixed | 527, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,091 |
 | Explanations improved | 8,270 |
+
+Every number in this table comes from `python3 audit/progress.py` or
+`python3 audit/index_reports.py`, never from memory, and the two must agree
+before a handoff is written.
 | Next file, alphabetically | `upcoming-missions-space-telescopes.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
