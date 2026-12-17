@@ -1,0 +1,152 @@
+{
+ "batch": 322,
+ "file": "data/mock-test/gk/indian-history/set-18.json",
+ "subject": "GK — Indian History (Advent of Europeans and the British Raj)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 2,
+  "wrong_figure": 1,
+  "structural": 0,
+  "over_claim": 2,
+  "duplicate_fact": 2,
+  "defects_total": 7,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 7,
+  "explanation_rewrites": 25,
+  "language_fixes": 1,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "European advent and early Company rule. No wrong key. The important find is Q21: the stem said Awadh was annexed in 1856 'under the Doctrine of Lapse', and the Doctrine of lapse page says exactly the opposite - Awadh 'was annexed by Dalhousie under the pretext of mis-governance'. Two facts were asked twice: Q0/Q5 both the Surat factory (Q5 now the Battle of Swally 1612 at Surat) and Q14/Q16 both the Permanent Settlement (Q16 now Cornwallis's Third Anglo-Mysore War and the 1792 hostages). Q0 needed 'first permanent factory' because the page separates Masulipatnam 1605 from Surat 1613. Two labels are not on Wikipedia: the 1765 dual government (Q13 now the Treaty of Allahabad negotiation) and 'Father of Civil Services' (Q19 now the Cornwallis Code). Q17's keyed option misspelled Read as Reed."
+ },
+ "defects": [
+  {
+   "q": 0,
+   "kind": "over_claim",
+   "detail": "'First factory at Surat' - the page says the first temporary factory was Masulipatnam 1605 and the first permanent factory Surat 1613. Stem now says permanent."
+  },
+  {
+   "q": 5,
+   "kind": "duplicate_fact",
+   "detail": "Same Surat 1613 fact as Q0. Now asks the Battle of Swally 1612 at Surat."
+  },
+  {
+   "q": 13,
+   "kind": "unsourced_claim",
+   "detail": "The 1765 dual government of Bengal is not in Wikipedia. Now asks who negotiated the Treaty of Allahabad in 1765."
+  },
+  {
+   "q": 16,
+   "kind": "duplicate_fact",
+   "detail": "Same Permanent Settlement fact as Q14. Now asks about the Third Anglo-Mysore War and the 1792 hostages."
+  },
+  {
+   "q": 17,
+   "kind": "wrong_figure",
+   "detail": "Keyed option 'Munro and Reed' - the officer was Alexander Read."
+  },
+  {
+   "q": 19,
+   "kind": "unsourced_claim",
+   "detail": "'Father of Civil Services' is not on the Cornwallis pages. Now asks about the Cornwallis Code of 1793 and its three branches."
+  },
+  {
+   "q": 21,
+   "kind": "over_claim",
+   "detail": "Stem claimed Awadh was annexed under the Doctrine of Lapse; the source says Dalhousie annexed it on the pretext of misgovernance."
+  }
+ ],
+ "factual": [],
+ "structural": [],
+ "language": [
+  {
+   "q": 17,
+   "note": "Option spelling Reed -> Read (EN); the Assamese transliteration already read মুনৰো আৰু ৰীড, which covers Read."
+  }
+ ],
+ "gate": {
+  "result": "PASS",
+  "clean": 25,
+  "failing": 0,
+  "advisory": 0
+ },
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0,
+  "note": "clean at intake and after six stem rewrites"
+ },
+ "positions": {
+  "before": {
+   "A": 6,
+   "B": 5,
+   "C": 10,
+   "D": 4,
+   "longest_run": 2,
+   "result": "FAIL"
+  },
+  "after": {
+   "A": 7,
+   "B": 6,
+   "C": 6,
+   "D": 6,
+   "longest_run": 1,
+   "result": "PASS"
+  }
+ },
+ "parity": {
+  "en": 25,
+  "as": 25
+ },
+ "removal": "PASS - no question or option removed; six stems reworded and one option spelling fixed",
+ "blind": {
+  "seed": 322,
+  "picked": [
+   2,
+   4,
+   13,
+   22,
+   24
+  ],
+  "score": "5/5"
+ },
+ "sources": {
+  "articles": 21,
+  "list": [
+   "East_India_Company",
+   "Battle_of_Swally",
+   "Francisco_de_Almeida",
+   "Portuguese_conquest_of_Goa",
+   "Thomas_Roe",
+   "Louis_XIV's_East_India_Company",
+   "Carnatic_wars",
+   "Joseph_François_Dupleix",
+   "Battle_of_Buxar",
+   "Battle_of_Plassey",
+   "Treaty_of_Allahabad",
+   "Permanent_Settlement",
+   "Regulating_Act_1773",
+   "Ryotwari",
+   "Mahalwari",
+   "Cornwallis_in_India",
+   "Punjab,_India",
+   "Doctrine_of_lapse",
+   "Bahadur_Shah_Zafar",
+   "Ishwar_Chandra_Vidyasagar",
+   "Great_Indian_Peninsula_Railway"
+  ]
+ },
+ "artifacts": [
+  "audit/report-batch-322.md",
+  "audit/verified-indian-history-set-18.json"
+ ]
+}

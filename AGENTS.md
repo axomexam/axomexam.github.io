@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 321 (batches 1 to 321) |
+| Audited with a ledger | 322 (batches 1 to 322) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 31 GK files, 775 questions |
-| Questions scanned | 12,691 |
+| Left | 30 GK files, 750 questions |
+| Questions scanned | 12,716 |
 | Wrong answers fixed | 675, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,262 |
-| Explanations improved | 10,548 |
+| Explanations improved | 10,573 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/indian-history/set-18.json` |
+| Next file, alphabetically | `data/mock-test/gk/indian-history/set-19.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7095,6 +7095,27 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 322, the Doctrine of Lapse that was not used
+
+set-18 (Europeans and the early Company) had no wrong key, but its Q21 was wrong in law: the stem said
+Awadh was annexed in 1856 "under the Doctrine of Lapse". The Doctrine of lapse page says the opposite -
+"Awadh (1856) is widely believed to have been annexed under the doctrine, but in fact was annexed by
+Dalhousie under the pretext of mis-governance". The key (Awadh) stays and the stem now gives the pretext
+the source gives. A stem can be factually wrong without the key being wrong; this is the first case in the
+run where the error was legal rather than numeric.
+
+Q0 also needed care: "first factory at Surat" is imprecise because the page separates the temporary factory
+at Masulipatnam (1605) from the "First Permanent Factory" at Surat (1613). Q5 asked the same fact, so it moved
+to the Battle of Swally of 1612 at Surat. Q16 duplicated Q14's Permanent Settlement and moved to Cornwallis's
+Third Anglo-Mysore War and the 1792 hostages.
+
+Two more labels no page carries: the 1765 dual government of Bengal (Q13 now the Treaty of Allahabad
+negotiation, which the treaty page attributes to Clive) and "Father of Civil Services" (Q19 now the Cornwallis
+Code of 1793 and its three branches). Q17's keyed option misspelled Alexander Read as "Reed".
+
+Blind re-audit seed 322: 5/5 (Q2, Q4, Q13, Q22, Q24). Positions went A6 B5 C10 D4 (a FAIL) to A7 B6 C6 D6
+with the rebalance helper.
 
 ### Batch 321, the greatest extent that nobody claims
 
