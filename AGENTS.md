@@ -7063,7 +7063,7 @@ Rights, Vitamins, SI Units). The subject list is flat — one small card per
 name, no category/sub-category tree. Subjects without notes show a dashed
 "Soon" card and get no page, so no thin pages are published.
 
-## Session record — 16 December 2026, batches 175 to 281 and the rules learned
+## Session record — 16 December 2026, batches 175 to 282 and the rules learned
 
 This section is the handoff. A new session should read this before touching
 `data/content/gk/`. The table below is kept current; the rules and the open
@@ -7074,18 +7074,18 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 281 (batches 1 to 281) |
-| Left | 70 GK files, 1,750 questions |
-| Questions scanned | 11,691 |
+| Audited with a ledger | 282 (batches 1 to 282) |
+| Left | 69 GK files, 1,725 questions |
+| Questions scanned | 11,716 |
 | Wrong answers fixed | 660, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,231 |
-| Explanations improved | 9,570 |
+| Structural fixes (answer text did not match its option) | 3,233 |
+| Explanations improved | 9,595 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/economics/set-1.json` |
+| Next file, alphabetically | `data/mock-test/gk/economics/set-10.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7094,6 +7094,43 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 282, a clean file, a title that belongs to another revolution
+
+economics/set-1.json is the budget, the RBI, GST, the national-income terms and the farm
+revolutions, then Assam's tea and agriculture. Every one of the 25 answers was checked against a
+sentence on its own page and none was wrong, so this is the first batch in a long while where the
+wrong-answer counter does not move. The work was explanations (all 25 failed on arrival) and one
+stem with no source.
+
+`Yellow Revolution` on en.wiki is not the Indian oilseed programme. The title redirects to the
+People Power Revolution in the Philippines, so a reader who follows the obvious link lands on
+EDSA. The oilseed claim has to come from History of agriculture in the Indian subcontinent, which
+lists it in one sentence with the others: "Yellow Revolution (oilseed: 1986–1990), Operation
+Flood (dairy: 1970–1996), and Blue Revolution (fishing: 1973–2002)". Use that page for all three
+colour-revolution questions and the trap disappears.
+
+"Principal cash crop of Assam" is on neither wiki, which is the sort of stem that survives every
+gate because the answer (tea) is right. The Economy of Assam page gives a usable sentence
+instead: "Assam's biggest contribution to the world is its tea." The key did not move; only the
+stem did. Note that the tea facts are split across three pages and none of them carries all of
+them: en Assam for the share ("more than half of India's tea"), Assam tea for the world position
+("the world's largest tea-growing region by production"), and as অসম চাহ for the state claim.
+
+The RBI page contradicts itself on the founding year. One line reads "The Reserve Bank of India
+was established in 1934, under the Reserve Bank of India Act", while the infobox and the history
+section both give 1 April 1935 with operations from 2 April 1935. 1935 is the answer; the
+explanation names the Act's year so the two do not read as a conflict.
+
+Two gate mechanics came up. A question label in the gate's per-question list is a zero-based
+index, so `[015]` is Q16 - read the list against the file, not the number. And an option left in
+Latin script ("SEBI") is flagged as untranslated even when the acronym is correct, so it now
+reads ভাৰতীয় চিকিউৰিটিজ আৰু বিনিময় পৰিষদ (SEBI).
+
+The file arrived with B holding 2 of 25 keys (8 per cent). `--rebalance` permuted the option order
+of all 25 and the key spread is now A 6, B 7, C 6, D 6 with no run longer than 1. The report
+script counts those permutations as answer fixes, so the batch report carries a note that
+separates them from the two real repairs.
 
 ### Batch 281, four wrong keys and the page that carries the titles
 

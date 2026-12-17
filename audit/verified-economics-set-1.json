@@ -1,0 +1,192 @@
+{
+  "batch": 282,
+  "file": "data/mock-test/gk/economics/set-1.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Indian economics and Assam's economy: budget, RBI, GST, national-income terms and the farm revolutions, plus the tea and agriculture facts about Assam. Every answer was matched to a sentence on its own Wikipedia page, and the Assam-specific shares were read off the en Assam and Economy of Assam pages.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 25,
+    "definitional_or_general": 0,
+    "no_source_found": 0,
+    "corrected": 2,
+    "contested": 0,
+    "note": "No answer was wrong. Two questions were repaired: Q24's 'principal cash crop' claim has no source on either wiki and now asks what the Economy of Assam page calls Assam's biggest contribution to the world (tea), and Q16's SEBI option was left in Latin script and now carries the Assamese name."
+  },
+  "corrected": [
+    {
+      "q": 23,
+      "was": "Which crop is regarded as the principal cash crop of Assam?",
+      "now": "Which crop is described as Assam's biggest contribution to the world?",
+      "answer": "Tea",
+      "source": "https://en.wikipedia.org/wiki/Economy_of_Assam",
+      "quote": "Assam's biggest contribution to the world is its tea."
+    },
+    {
+      "q": 15,
+      "was": "option C 'SEBI' in both languages",
+      "now": "ভাৰতীয় চিকিউৰিটিজ আৰু বিনিময় পৰিষদ (SEBI)",
+      "answer": "Commission for Agricultural Costs and Prices (CACP)",
+      "source": "https://en.wikipedia.org/wiki/Minimum_support_price_(India)",
+      "quote": "MSP is fixed on the recommendations of the Commission for Agricultural Costs and Prices (CACP)"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "1st February",
+      "source": "https://en.wikipedia.org/wiki/Union_Budget_of_India",
+      "note": "\"The Government of India presents the Union Budget on the first day of February ... Prior to 2017, the budget was presented ... on the last working day of February\""
+    },
+    {
+      "q": 1,
+      "answer": "1935",
+      "source": "https://en.wikipedia.org/wiki/Reserve_Bank_of_India",
+      "note": "\"The Reserve Bank of India was founded on 1 April 1935\"; the page also carries a looser line, \"established in 1934, under the Reserve Bank of India Act\", which is the Act's year, not the founding"
+    },
+    {
+      "q": 2,
+      "answer": "More than half (above 50%)",
+      "source": "https://en.wikipedia.org/wiki/Assam",
+      "note": "\"Assam produces more than half of India's tea.\""
+    },
+    {
+      "q": 3,
+      "answer": "Jorhat",
+      "source": "https://en.wikipedia.org/wiki/Tocklai_Tea_Research_Institute",
+      "note": "\"located in Jorhat, Assam ... Founded in 1911, it is the world's oldest tea research institute\""
+    },
+    {
+      "q": 4,
+      "answer": "Gross Domestic Product",
+      "source": "https://en.wikipedia.org/wiki/Gross_domestic_product",
+      "note": "\"Total market value of goods and services produced within a country\""
+    },
+    {
+      "q": 5,
+      "answer": "Adam Smith",
+      "source": "https://en.wikipedia.org/wiki/Adam_Smith",
+      "note": "\"Seen by many as the 'father of economics', or the 'father of capitalism'\""
+    },
+    {
+      "q": 6,
+      "answer": "The Union Finance Minister",
+      "source": "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(India)",
+      "note": "\"The Union Finance Minister, who serves as the Chairperson\""
+    },
+    {
+      "q": 7,
+      "answer": "Household management",
+      "source": "https://en.wikipedia.org/wiki/Economics",
+      "note": "\"oikonomia, a term for the 'way (nomos) to run a household (oikos)'\""
+    },
+    {
+      "q": 8,
+      "answer": "Oilseeds",
+      "source": "https://en.wikipedia.org/wiki/History_of_agriculture_in_the_Indian_subcontinent",
+      "note": "\"Yellow Revolution (oilseed: 1986-1990)\"; the plain title Yellow Revolution redirects to the Philippine revolution and must not be used"
+    },
+    {
+      "q": 9,
+      "answer": "Milk and dairy products",
+      "source": "https://en.wikipedia.org/wiki/Operation_Flood",
+      "note": "\"The White Revolution, or Operation Flood, launched on 13 January 1970, was the world's largest dairy development programme\""
+    },
+    {
+      "q": 10,
+      "answer": "Guwahati",
+      "source": "https://en.wikipedia.org/wiki/Guwahati_Tea_Auction_Centre",
+      "note": "\"It is located in Guwahati and its primary commodity under the hammer is Assam tea. It was established in 1970.\""
+    },
+    {
+      "q": 11,
+      "answer": "1949",
+      "source": "https://en.wikipedia.org/wiki/Reserve_Bank_of_India",
+      "note": "\"The RBI was nationalised on 1 January 1949, almost a year and a half after India's independence\""
+    },
+    {
+      "q": 12,
+      "answer": "Mumbai",
+      "source": "https://en.wikipedia.org/wiki/Reserve_Bank_of_India",
+      "note": "\"The RBI Central Office Building ... in Mumbai, serves as the RBI's headquarters\""
+    },
+    {
+      "q": 13,
+      "answer": "1st July 2017",
+      "source": "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(India)",
+      "note": "\"The tax took effect on 1 July 2017 through the 101st Amendment to the Indian Constitution\""
+    },
+    {
+      "q": 14,
+      "answer": "Agriculture",
+      "source": "https://en.wikipedia.org/wiki/Economy_of_Assam",
+      "note": "\"largely agrarian, with a majority of the population engaged in agriculture\"; as.wiki অসমৰ অৰ্থনীতি gives 69 per cent"
+    },
+    {
+      "q": 15,
+      "answer": "Commission for Agricultural Costs and Prices (CACP)",
+      "source": "https://en.wikipedia.org/wiki/Minimum_support_price_(India)",
+      "note": "\"MSP is fixed on the recommendations of the Commission for Agricultural Costs and Prices (CACP)\""
+    },
+    {
+      "q": 16,
+      "answer": "Acts as the banker and supervisor of commercial banks",
+      "source": "https://en.wikipedia.org/wiki/Central_bank",
+      "note": "\"acting as a government's banker and as the bankers' bank ('lender of last resort')\"; \"it also provides banks with services ... Thus it is often described as the 'bank of banks'\""
+    },
+    {
+      "q": 17,
+      "answer": "The Finance Minister",
+      "source": "https://en.wikipedia.org/wiki/Union_Budget_of_India",
+      "note": "\"the budget was presented by the Finance Minister in the Parliament\""
+    },
+    {
+      "q": 18,
+      "answer": "Verghese Kurien",
+      "source": "https://en.wikipedia.org/wiki/Verghese_Kurien",
+      "note": "\"Kurien is known as the 'Father of the White Revolution' in India\""
+    },
+    {
+      "q": 19,
+      "answer": "GDP + Net factor income from abroad",
+      "source": "https://en.wikipedia.org/wiki/Gross_national_income",
+      "note": "\"GNP is an economic statistic that is equal to GDP plus any income earned by residents from overseas investments minus income earned within the domestic economy by overseas residents\""
+    },
+    {
+      "q": 20,
+      "answer": "A destination-based indirect tax",
+      "source": "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(India)",
+      "note": "\"GST is a consumption-based tax/destination-based tax; therefore, taxes are paid by the state where the goods or services are consumed not the state in which they were produced\""
+    },
+    {
+      "q": 21,
+      "answer": "Within the domestic territory of a country",
+      "source": "https://en.wikipedia.org/wiki/Gross_domestic_product",
+      "note": "\"GDP is a product produced within a country's borders; GNI is product produced by enterprises owned by a country's citizens\""
+    },
+    {
+      "q": 22,
+      "answer": "Reserve Bank of India",
+      "source": "https://en.wikipedia.org/wiki/Indian_1-rupee_note",
+      "note": "\"the only one being issued by the Government of India, as all other banknotes in circulation are issued by the Reserve Bank of India\""
+    },
+    {
+      "q": 23,
+      "answer": "Tea",
+      "source": "https://en.wikipedia.org/wiki/Economy_of_Assam",
+      "note": "\"Assam's biggest contribution to the world is its tea.\"; the old stem's 'principal cash crop' is on neither wiki"
+    },
+    {
+      "q": 24,
+      "answer": "Fisheries (fish production)",
+      "source": "https://en.wikipedia.org/wiki/History_of_agriculture_in_the_Indian_subcontinent",
+      "note": "\"Blue Revolution (fishing: 1973-2002)\"; Blue revolution: \"aquaculture (fish farming), the development of fisheries\""
+    }
+  ],
+  "unverified": [],
+  "notes": [
+    "Twenty-five answers were checked one by one and none was wrong; the two repairs are a stem with no source and an option left in Latin script.",
+    "The Yellow Revolution title on en.wiki is the Philippine People Power Revolution, so the oilseed claim has to be read from the Indian agriculture history page.",
+    "The RBI page contradicts itself on 1934 and 1935; the infobox and the history section both give 1 April 1935, which is the answer."
+  ]
+}
