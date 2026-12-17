@@ -7063,7 +7063,7 @@ Rights, Vitamins, SI Units). The subject list is flat — one small card per
 name, no category/sub-category tree. Subjects without notes show a dashed
 "Soon" card and get no page, so no thin pages are published.
 
-## Session record — 16 December 2026, batches 175 to 306 and the rules learned
+## Session record — 16 December 2026, batches 175 to 307 and the rules learned
 
 This section is the handoff. A new session should read this before touching
 `data/content/gk/`. The table below is kept current; the rules and the open
@@ -7074,18 +7074,18 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 306 (batches 1 to 306) |
-| Left | 45 GK files, 1,125 questions |
-| Questions scanned | 12,316 |
-| Wrong answers fixed | 669, as `python3 audit/progress.py` reports |
+| Audited with a ledger | 307 (batches 1 to 307) |
+| Left | 44 GK files, 1,100 questions |
+| Questions scanned | 12,341 |
+| Wrong answers fixed | 670, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,253 |
-| Explanations improved | 10,173 |
+| Explanations improved | 10,198 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/geography/set-15.json` |
+| Next file, alphabetically | `data/mock-test/gk/geography/set-16.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7094,6 +7094,21 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 307, when the right answer is not among the options
+
+geography/set-15.json is almost nothing but superlatives and it produced the second wrong key. Q8
+asked the largest sea and keyed the South China Sea, but the Philippine Sea article says it "is the
+largest sea in the world, occupying an estimated surface area of 5 million km²". The Philippine Sea
+was not even one of the four options — South China Sea, Mediterranean, Caribbean, Red Sea. That is
+the case the rules reserve an option change for: option A now reads "Philippine Sea".
+
+Q5's Andes is the "longest continental mountain range", not the longest range of any kind; the
+mid-ocean ridge is longer. The stem now carries the word continental.
+
+Q19 survived because Lake Superior's article states "largest freshwater lake in the world by
+surface area" and footnotes the two caveats (the Caspian is saline; Michigan–Huron is a single
+hydrological unit). Those caveats belong in the explanation, not in silence.
 
 ### Batch 306, a true key with no source
 

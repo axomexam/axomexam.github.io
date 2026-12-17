@@ -1,0 +1,99 @@
+{
+  "batch": 307,
+  "file": "data/mock-test/gk/geography/set-15.json",
+  "subject": "GK — Geography",
+  "questions": 25,
+  "checked_on": "2026-12-17",
+  "mode": "strict",
+  "summary": {
+    "scanned": 25,
+    "already_correct": 23,
+    "removed": 0,
+    "wrong_key": 1,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 0,
+    "over_claim": 1,
+    "option_replaced": 1,
+    "duplicate_fact": 0,
+    "defects_total": 2,
+    "single_source": 0,
+    "no_source_found": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "total_corrections": 2,
+    "explanation_rewrites": 25,
+    "language_fixes": 0,
+    "rebalanced": 25,
+    "blind_reaudit": "5/5 PASS",
+    "note": "Strict mode. One wrong key (largest sea), one over-claim (longest range)."
+  },
+  "defects": [
+    {
+      "q": 8,
+      "kind": "wrong_key",
+      "detail": "largest sea keyed to South China Sea; the Philippine Sea article says it is 'the largest sea in the world' at about 5 million km². The correct sea was not among the options, so option A was changed from South China Sea to Philippine Sea."
+    },
+    {
+      "q": 5,
+      "kind": "over_claim",
+      "detail": "'longest mountain range in the world' — the Andes article says 'longest continental mountain range'; the stem now says continental"
+    }
+  ],
+  "factual": [
+    {
+      "q": 8,
+      "was": "South China Sea",
+      "now": "Philippine Sea",
+      "source": "https://en.wikipedia.org/wiki/Philippine_Sea"
+    }
+  ],
+  "structural": [],
+  "language": [],
+  "gate": {
+    "result": "PASS",
+    "clean": 25,
+    "failing": 0,
+    "advisory": 0
+  },
+  "crosscheck": {
+    "A": 0,
+    "C": 0,
+    "E": 0,
+    "F": 0,
+    "note": "clean before and after"
+  },
+  "positions": {
+    "before": {
+      "A": 25,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "longest_run": 25,
+      "result": "FAIL"
+    },
+    "after": {
+      "A": 7,
+      "B": 6,
+      "C": 6,
+      "D": 6,
+      "longest_run": 1,
+      "result": "PASS"
+    }
+  },
+  "parity": {
+    "en": 25,
+    "as": 25
+  },
+  "removal": "PASS - no question and no option removed since HEAD (one option's text was changed)",
+  "dup_answers": "no duplicate entry for this file",
+  "superlatives": "no superlative question flagged by the tool, though the file is almost entirely superlatives",
+  "verified_file": "audit/verified-geography-set-15.json",
+  "report": "audit/report-batch-307.md",
+  "notes": [
+    "Fifth strict-mode batch; the superlative-dense file that produced the second wrong key.",
+    "Q8 shows the case the rules reserve for rewording: no option was the right answer.",
+    "Q19's exam answer survives because Lake Superior's article says 'largest freshwater lake in the world by surface area' and footnotes the Caspian and Michigan–Huron caveats.",
+    "Blind re-audit seed 307: Q10, Q17, Q21, Q23, Q25 — 5/5 matched."
+  ]
+}
