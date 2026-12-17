@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 231 (batches 1 to 243) |
-| Left | 110 GK files, 2,950 questions (then 1,037 non-GK files) |
-| Questions scanned | 10,741 |
-| Wrong answers fixed | 579 |
+| Audited with a ledger | 232 (batches 1 to 244) |
+| Left | 107 GK files, 2,675 questions (then 1,037 non-GK files) |
+| Questions scanned | 10,766 |
+| Wrong answers fixed | 584 |
 | Structural fixes (answer text did not match its option) | 3,177 |
-| Explanations improved | 8,620 |
-| Next file, alphabetically | `data/mock-test/gk/art-culture/set-11.json` |
+| Explanations improved | 8,645 |
+| Next file, alphabetically | `data/mock-test/gk/assam-history/set-2.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,27 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 244, art-culture is finished and assam-history begins
+
+`art-culture` has only ten sets, so the "set-11" pointer in the table was wrong.
+All ten are audited, and the alphabetically next file is
+`data/mock-test/gk/assam-history/set-1.json`, which this batch covered. The folder
+holds 118 pending GK files between them, measured rather than guessed.
+
+The set itself had no wrong keys but five stems that could not stand as written.
+Bhaskaravarman was called the most famous Varman king when the article only says
+he was the last. The Rang Ghar question could be answered by Rudra Singha or
+Pramatta Singha, since the article gives the first the bamboo-and-wood build and
+the second the completion. David Scott has no Wikipedia article at all, so his
+question was rebuilt on the Maniram Dewan sentence that names him. Phulaguri was
+called the first peasant uprising, which the article does not say. Purandar
+Singha's restoration needed its 1833 to 1838 dates.
+
+One self-inflicted error to remember: after rewriting the Rang Ghar stem I left
+the key on Pramatta Singha, and the gate still passed because the explanation
+mentioned Rudra Singha as well. Checking the answer printout against the new stem
+caught it. Always read the answer column after a stem rewrite.
 
 ### Batch 243, a clean dance set
 
