@@ -1,0 +1,202 @@
+{
+  "batch": 285,
+  "file": "data/mock-test/gk/economics/set-3.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Banking history, industrial classification, inflation measures, fiscal and monetary policy, then Assam's minerals and industry. Every answer was matched to a sentence on its own page, and the Assam items used en Assam, Economy of Assam, Ledo and Margherita as well as as.wiki.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 25,
+    "definitional_or_general": 1,
+    "no_source_found": 0,
+    "corrected": 3,
+    "contested": 1,
+    "note": "No answer was wrong. Three stems carried claims the sources do not make: the north-east oil superlative, the 'coal mainly in which district' wording, and the flat 'first bank in India'. One question is contested: as.wiki calls the Bank of Hindustan India's first bank, while en's list of oldest banks ranks Madras Bank and Bank of Bombay (1720) ahead of it."
+  },
+  "corrected": [
+    {
+      "q": 4,
+      "was": "'Among the northeastern states, Assam is the largest producer of which mineral resource?'",
+      "now": "'Which pair of resources makes Assam a major producer in India?'",
+      "answer": "Crude oil and natural gas",
+      "source": "https://en.wikipedia.org/wiki/Economy_of_Assam",
+      "quote": "Assam is a major producer of crude oil and natural gas in India."
+    },
+    {
+      "q": 11,
+      "was": "'The coal mines of Assam are mainly located in which district?'",
+      "now": "'The first coal mine of Assam was started in 1882 in which district?'",
+      "answer": "Tinsukia (Ledo-Margherita area)",
+      "source": "https://en.wikipedia.org/wiki/Ledo,_Assam",
+      "quote": "The first coal mine in Assam was started near Ledo in 1882 when the erstwhile Assam Railway & Trading Company was laying a metre gauge railway line in that region."
+    },
+    {
+      "q": 20,
+      "was": "'Which is considered the first bank established in India (in 1770)?'",
+      "now": "'Which of these was established in 1770 by the agency house of Alexander and Company?'",
+      "answer": "Bank of Hindustan",
+      "source": "https://as.wikipedia.org/wiki/বেংক_অব_হিন্দুস্থান",
+      "quote": "ভাৰতৰ প্ৰথমটো বেংকটোৰ নাম বেংক অব হিন্দুস্থান। ... আলেকজেণ্ডাৰ এণ্ড কোম্পানীৰ এজেন্সী হাউছে ইয়াক স্থাপন কৰিছিল।"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Imperial Bank of India",
+      "source": "https://en.wikipedia.org/wiki/State_Bank_of_India",
+      "note": "predecessor \"Imperial Bank of India (1921–1955)\", founded 1 July 1955"
+    },
+    {
+      "q": 1,
+      "answer": "Household-based, low investment and traditional skills",
+      "source": "https://en.wikipedia.org/wiki/Cottage_industry",
+      "note": "the title redirects to the putting-out system: \"workers who completed the work in their own homes or small workshops\" with simple tools"
+    },
+    {
+      "q": 2,
+      "answer": "Iron and steel industry",
+      "source": "https://en.wikipedia.org/wiki/Heavy_industry",
+      "note": "\"large and heavy products; large and heavy equipment and facilities\"; the lead image is an integrated steel mill"
+    },
+    {
+      "q": 3,
+      "answer": "Stock of foodgrains held by the government for emergencies",
+      "source": "https://en.wikipedia.org/wiki/Buffer_stock_scheme",
+      "note": "\"a price stabilization scheme in which surplus commodities are bought and stored for later sale during shortages\""
+    },
+    {
+      "q": 4,
+      "answer": "Crude oil and natural gas",
+      "source": "https://en.wikipedia.org/wiki/Assam",
+      "note": "\"Assam is a producer of crude oil and it accounts for about 15% of India's crude output\"; as অসমৰ অৰ্থনীতি: \"খাৰুৱা তেল আৰু প্ৰাকৃতিক গেছৰ ক্ষেত্ৰত অসম ভাৰতৰ এখন গুৰুত্বপূৰ্ণ ৰাজ্য\""
+    },
+    {
+      "q": 5,
+      "answer": "The Government",
+      "source": "https://en.wikipedia.org/wiki/Maharatna",
+      "note": "PSU page: \"enterprises in which at least 51% of the stake ... is under the ownership of the Government of India or state governments\""
+    },
+    {
+      "q": 6,
+      "answer": "Consumer Price Index (CPI)",
+      "source": "https://en.wikipedia.org/wiki/Inflation_in_India",
+      "note": "\"Inflation rates in India are usually quoted as changes in the Consumer Price Index (CPI) ... In India, CPI (combined) was declared as the new standard for measuring inflation in April 2014\""
+    },
+    {
+      "q": 7,
+      "answer": "Profits of companies",
+      "source": "https://en.wikipedia.org/wiki/Corporate_tax",
+      "note": "\"The purpose of corporate tax is to generate revenue for the government by taxing the profits earned by corporations\""
+    },
+    {
+      "q": 8,
+      "answer": "Reserve Bank of India",
+      "source": "https://en.wikipedia.org/wiki/Reserve_Bank_of_India",
+      "note": "\"the RBI is an autonomous regulatory organisation for the Indian banking and financial system\""
+    },
+    {
+      "q": 9,
+      "answer": "NITI Aayog",
+      "source": "https://en.wikipedia.org/wiki/NITI_Aayog",
+      "note": "\"It was established in 2015 ... to replace the Planning Commission\""
+    },
+    {
+      "q": 10,
+      "answer": "Harrod-Domar model",
+      "source": "https://en.wikipedia.org/wiki/First_Five-Year_Plan_(India)",
+      "note": "\"The First Five-Year Plan was based on the Harrod–Domar model with few modifications\"; it focused on the primary sector"
+    },
+    {
+      "q": 11,
+      "answer": "Tinsukia (Ledo-Margherita area)",
+      "source": "https://en.wikipedia.org/wiki/Margherita,_Assam",
+      "note": "Ledo: \"The first coal mine in Assam was started near Ledo in 1882\"; both Ledo and Margherita sit in Tinsukia district"
+    },
+    {
+      "q": 12,
+      "answer": "Assam",
+      "source": "https://en.wikipedia.org/wiki/Muga_silk",
+      "note": "\"Muga silk is a variety of wild silk geographically tagged to the state of Assam in India\"; GI registered 2007"
+    },
+    {
+      "q": 13,
+      "answer": "Levy imposed for a specific purpose",
+      "source": "https://en.wikipedia.org/wiki/Cess",
+      "note": "\"Cess is a tax - generally one levied for promoting services like health and education\""
+    },
+    {
+      "q": 14,
+      "answer": "Government revenue, expenditure and taxation",
+      "source": "https://en.wikipedia.org/wiki/Fiscal_policy",
+      "note": "\"fiscal policy is the use of government revenue collection (taxes or tax cuts) and expenditure to influence a country's economy\""
+    },
+    {
+      "q": 15,
+      "answer": "Money supply, credit and interest rates",
+      "source": "https://en.wikipedia.org/wiki/Monetary_policy",
+      "note": "\"Policy of interest rates or money supply\"; tools include reserve requirements and open market operations"
+    },
+    {
+      "q": 16,
+      "answer": "Bank rate",
+      "source": "https://en.wikipedia.org/wiki/Reserve_Bank_of_India",
+      "note": "\"Bank rate is defined in Section 49 of the RBI Act of 1934 as the 'standard rate at which RBI is prepared to buy or rediscount bills of exchange ...' When banks want to borrow long term funds from the RBI, it is the interest rate which the RBI charges\""
+    },
+    {
+      "q": 17,
+      "answer": "2015",
+      "source": "https://en.wikipedia.org/wiki/Taxation_in_India",
+      "note": "\"the Wealth Tax Act, 1957, the latter was repealed in 2015\""
+    },
+    {
+      "q": 18,
+      "answer": "Liquid assets like gold and government securities",
+      "source": "https://en.wikipedia.org/wiki/Reserve_Bank_of_India",
+      "note": "\"Apart from the CRR, banks are required to maintain liquid assets in the form of gold, cash and approved securities\""
+    },
+    {
+      "q": 19,
+      "answer": "High-performing public sector enterprises",
+      "source": "https://en.wikipedia.org/wiki/Maharatna",
+      "note": "\"Depending on their financial performance and progress, CPSUs are granted the status of Maharatna, Navaratna, and Miniratna\""
+    },
+    {
+      "q": 20,
+      "answer": "Bank of Hindustan",
+      "source": "https://en.wikipedia.org/wiki/Bank_of_Hindustan",
+      "note": "founded 1770, founder Alexander and Co., Calcutta, defunct 1832; the page itself calls it \"third oldest bank in Indian region\""
+    },
+    {
+      "q": 21,
+      "answer": "1950",
+      "source": "https://en.wikipedia.org/wiki/Planning_Commission_(India)",
+      "note": "infobox formed 15 March 1950, dissolved 2014, superseded by NITI Aayog"
+    },
+    {
+      "q": 22,
+      "answer": "Golaghat",
+      "source": "https://en.wikipedia.org/wiki/Numaligarh_Refinery",
+      "note": "\"headquartered in Guwahati, with refinery located in Golaghat\"; commercial production from 1 October 2000"
+    },
+    {
+      "q": 23,
+      "answer": "Namrup",
+      "source": "https://en.wikipedia.org/wiki/Namrup",
+      "note": "\"Namrup today is known for its three main industries viz. BVFCL (Brahmaputra Valley Fertilizer Corporation Ltd.), APL ... and NTPS\""
+    },
+    {
+      "q": 24,
+      "answer": "Wholesale level",
+      "source": "https://en.wikipedia.org/wiki/Wholesale_price_index",
+      "note": "\"the price of a representative basket of wholesale goods ... focuses on the price of goods traded between corporations\""
+    }
+  ],
+  "unverified": [],
+  "notes": [
+    "Contested, not fixed: the Bank of Hindustan question. as.wiki says \"ভাৰতৰ প্ৰথমটো বেংকটোৰ নাম বেংক অব হিন্দুস্থান\", but en's List of oldest banks in India says \"The oldest bank in India is The Madras Bank, followed by the Bank of Bombay (1720) ... then ... the Bank of Hindustan, founded in 1770\". The stem now states the sourced facts (1770, Alexander and Company) and the explanation carries both claims.",
+    "Assam's coal is not only in Tinsukia: Dima Hasao (Umrangso) and Karbi Anglong also hold coal, so \"mainly located in\" was not defensible. The question now asks where the first mine of 1882 was, which the Ledo page settles.",
+    "The north-east oil superlative had no source. en Assam gives 15% of India's crude output and Economy of Assam calls the state a major producer; neither ranks it among the north-eastern states.",
+    "Q2 is definitional. en Cottage industry redirects to the putting-out system, whose home-workshop sentence is the closest source; no page defines \"cottage industry\" in the Indian sense.",
+    "CPI explanation must name the consumer price index in full: naming only the abbreviation trips the off-topic rule and mentioning the WPI trips the wrong-option rule."
+  ]
+}

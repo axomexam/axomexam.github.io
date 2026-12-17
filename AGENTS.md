@@ -7063,7 +7063,7 @@ Rights, Vitamins, SI Units). The subject list is flat — one small card per
 name, no category/sub-category tree. Subjects without notes show a dashed
 "Soon" card and get no page, so no thin pages are published.
 
-## Session record — 16 December 2026, batches 175 to 284 and the rules learned
+## Session record — 16 December 2026, batches 175 to 285 and the rules learned
 
 This section is the handoff. A new session should read this before touching
 `data/content/gk/`. The table below is kept current; the rules and the open
@@ -7074,18 +7074,18 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 284 (batches 1 to 284) |
-| Left | 67 GK files, 1,675 questions |
-| Questions scanned | 11,766 |
+| Audited with a ledger | 285 (batches 1 to 285) |
+| Left | 66 GK files, 1,650 questions |
+| Questions scanned | 11,791 |
 | Wrong answers fixed | 662, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,245 |
-| Explanations improved | 9,645 |
+| Structural fixes (answer text did not match its option) | 3,248 |
+| Explanations improved | 9,670 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/economics/set-3.json` |
+| Next file, alphabetically | `data/mock-test/gk/economics/set-4.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7094,6 +7094,34 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 285, no wrong answers but three invented claims, and a contested bank
+
+economics/set-3.json is banking history, industrial classification, inflation measures,
+fiscal and monetary policy, then Assam's minerals and industry. Every answer was right.
+The stems were not.
+
+Three stems asserted things no page says. "Among the northeastern states, Assam is the
+largest producer" has no source; what the pages give is "Assam is a producer of crude
+oil and it accounts for about 15% of India's crude output". "The coal mines of Assam are
+mainly located in" Tinsukia is not defensible either, because Dima Hasao (Umrangso) and
+Karbi Anglong also hold coal and Dima Hasao is an option; the Ledo page settles the 1882
+first-mine fact instead. The third, "the first bank established in India", is contested:
+as.wiki says the Bank of Hindustan was first, en's list of oldest banks puts Madras Bank
+and Bank of Bombay (1720) ahead of it, and the bank's own article calls itself third
+oldest. That one is carried as contested and the stem now states only 1770 and Alexander
+and Company.
+
+A superlative with no source is a wrong claim even when the answer is right. "Largest
+among the north-eastern states" and "mainly located in" both had to go.
+
+Two gate traps, both new to this session. An Assamese explanation under 100 characters
+that names the answer trips EXPL.as_tautology even when the English version is fine;
+extend the Assamese sentence instead of rewriting the English. And an explanation that
+names a wrong option's abbreviation trips EXPL.en_credits_wrong_option: writing "the WPI
+covers wholesale trade instead" in the CPI question looked like crediting option B, and
+the abbreviation alone did not satisfy the off-topic rule. Spell the answer's full name
+out and leave the rival index out.
 
 ### Batch 284, the Golden Revolution has no page, and ONGC was not there yet
 

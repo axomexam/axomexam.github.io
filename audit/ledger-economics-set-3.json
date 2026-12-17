@@ -1,0 +1,77 @@
+{
+  "batch": 285,
+  "file": "data/mock-test/gk/economics/set-3.json",
+  "subject": "GK — Economics",
+  "questions": 25,
+  "checked_on": "2026-12-16",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 0,
+    "fixed": 25,
+    "already_correct": 0,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 3,
+    "question_level_fixes": 3,
+    "explanation_rewrites": 25,
+    "total_corrections": 31,
+    "language_fixes": 3,
+    "rebalanced": 0,
+    "high_risk_answers": 25,
+    "contested": 1,
+    "no_source_found": 0,
+    "note": "No wrong answer this batch. Three stems carried unsourced claims (the north-east oil superlative, 'coal mainly in which district', the flat 'first bank in India') and were rebuilt on sourced facts. Three acronym options got Assamese text. All 25 explanations rewritten."
+  },
+  "factual": [],
+  "structural": [
+    {
+      "q": 4,
+      "fix": "stem: 'Among the northeastern states, Assam is the largest producer of which mineral resource?' -> 'Which pair of resources makes Assam a major producer in India?'"
+    },
+    {
+      "q": 11,
+      "fix": "stem: 'The coal mines of Assam are mainly located in which district?' -> 'The first coal mine of Assam was started in 1882 in which district?'"
+    },
+    {
+      "q": 20,
+      "fix": "stem: 'Which is considered the first bank established in India (in 1770)?' -> 'Which of these was established in 1770 by the agency house of Alexander and Company?'"
+    },
+    {
+      "q": 8,
+      "fix": "options A, B, C Assamese text added for SEBI, PFRDA and IRDAI"
+    }
+  ],
+  "gate": {
+    "result": "PASS",
+    "clean": 25,
+    "failing": 0,
+    "advisory": 0
+  },
+  "crosscheck": {
+    "A": 0,
+    "C": 0,
+    "E": 0,
+    "F": 0
+  },
+  "positions": {
+    "A": 3,
+    "B": 7,
+    "C": 5,
+    "D": 10,
+    "longest_run": 3,
+    "result": "PASS"
+  },
+  "parity": {
+    "en": 25,
+    "as": 25
+  },
+  "removal": "PASS - no question and no option removed since HEAD",
+  "verified_file": "audit/verified-economics-set-3.json",
+  "report": "audit/report-batch-285.md",
+  "notes": [
+    "The Bank of Hindustan claim is contested between en and as wikis and is carried as contested, not fixed.",
+    "Assam coal also occurs in Dima Hasao and Karbi Anglong, so 'mainly in Tinsukia' was dropped for the sourced 1882 first-mine fact.",
+    "The north-east oil superlative had no source; the stem now asks which pair of resources.",
+    "Two gate traps met here: an AS explanation under 100 characters that names the answer, and a CPI explanation that named a wrong option (WPI)."
+  ]
+}
