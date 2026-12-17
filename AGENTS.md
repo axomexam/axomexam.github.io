@@ -7063,7 +7063,7 @@ Rights, Vitamins, SI Units). The subject list is flat — one small card per
 name, no category/sub-category tree. Subjects without notes show a dashed
 "Soon" card and get no page, so no thin pages are published.
 
-## Session record — 16 December 2026, batches 175 to 301 and the rules learned
+## Session record — 16 December 2026, batches 175 to 302 and the rules learned
 
 This section is the handoff. A new session should read this before touching
 `data/content/gk/`. The table below is kept current; the rules and the open
@@ -7074,18 +7074,18 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 301 (batches 1 to 301) |
-| Left | 50 GK files, 1,250 questions |
-| Questions scanned | 12,191 |
+| Audited with a ledger | 302 (batches 1 to 302) |
+| Left | 49 GK files, 1,225 questions |
+| Questions scanned | 12,216 |
 | Wrong answers fixed | 668, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,253 |
-| Explanations improved | 10,048 |
+| Explanations improved | 10,073 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/geography/set-10.json` |
+| Next file, alphabetically | `data/mock-test/gk/geography/set-11.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7094,6 +7094,22 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 302, an Assam-only set and the qualifier rule
+
+geography/set-10.json stays inside Assam: state symbols, the three Bihus, tribal festivals, Ahom
+monuments, national parks. No wrong answer, because nothing depended on a national ranking.
+
+Two stems were broader than their source and the explanations carry the difference. Q11's only
+ranking sentence is "Amongst the plains tribals in the state of Assam, the Bodos are the largest
+group", so the explanation says plains tribes. Q14's source lists Dhemaji, Lakhimpur and Majuli
+together, so the explanation names all three rather than the island alone. A right answer with an
+over-broad stem still needs the stem's claim to be the source's claim, or the explanation has to
+say where the difference lies.
+
+Language check: Q17's Assamese option had the English word "stupa" spliced in; now "(সমাধি ঢিপি)".
+
+All 25 keys were at A for the fourth file running.
 
 ### Batch 301, minerals Wikipedia ranks by share, and a port that lost its crown
 
