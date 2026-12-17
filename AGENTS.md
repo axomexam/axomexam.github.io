@@ -7063,7 +7063,7 @@ Rights, Vitamins, SI Units). The subject list is flat — one small card per
 name, no category/sub-category tree. Subjects without notes show a dashed
 "Soon" card and get no page, so no thin pages are published.
 
-## Session record — 16 December 2026, batches 175 to 292 and the rules learned
+## Session record — 16 December 2026, batches 175 to 293 and the rules learned
 
 This section is the handoff. A new session should read this before touching
 `data/content/gk/`. The table below is kept current; the rules and the open
@@ -7074,18 +7074,18 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 292 (batches 1 to 292) |
-| Left | 59 GK files, 1,475 questions |
-| Questions scanned | 11,966 |
-| Wrong answers fixed | 663, as `python3 audit/progress.py` reports |
+| Audited with a ledger | 293 (batches 1 to 293) |
+| Left | 58 GK files, 1,450 questions |
+| Questions scanned | 11,991 |
+| Wrong answers fixed | 664, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,252 |
-| Explanations improved | 9,823 |
+| Explanations improved | 9,848 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/geography/set-1.json` |
+| Next file, alphabetically | `data/mock-test/gk/geography/set-2.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7094,6 +7094,24 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 293, an invented UNESCO listing and an epithet with no article
+
+geography/set-1.json is Assam's parks and rivers plus the usual superlatives. One wrong answer:
+Q3 said Dehing Patkai had joined the UNESCO World Heritage tentative list. It has not. Assam's
+tentative entries are Majuli and the Saree Weaving Clusters, and the park's own article never
+mentions UNESCO. The slot was rebuilt on the park's real superlative, the largest stretch of
+lowland rainforest in India, with the key left at C.
+
+Two more stems rested on things no article says. "Sorrow of Assam" returns nothing on a full-text
+search, though the Kosi's "Sorrow of Bihar" is stated plainly in North Bihar, which shows the
+epithet can be sourced when it is real. And no page ranks states by sugarcane, while the Uttar
+Pradesh article's own ISMA table puts Maharashtra ahead for 2015, so that question now asks about
+sugar, where the lead is stated.
+
+Every superlative was settled by comparing all four options' figures rather than the key alone:
+basin areas, park areas, river lengths, the 60 per cent tea share. That is the only way a
+"largest" question can be trusted, because the wrong option is usually plausible.
 
 ### Batch 292, a second pass caught a number the first pass invented
 

@@ -1,0 +1,188 @@
+{
+  "batch": 293,
+  "file": "data/mock-test/gk/geography/set-1.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Geography: Assam's parks and rivers, plus the standard superlatives (longest, largest, highest). One wrong answer, three stems that asserted something no article says, the rest confirmed. Superlatives were checked by comparing every option's figure, not only the key.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 21,
+    "definitional_or_general": 0,
+    "no_source_found": 0,
+    "corrected": 4,
+    "contested": 0
+  },
+  "corrected": [
+    {
+      "q": 2,
+      "was": "'Dehing Patkai Wildlife Sanctuary has been included in which international list?' keyed to 'UNESCO World Heritage tentative list'",
+      "now": "'Dehing Patkai National Park of Assam harbours the largest stretch of what in India?' keyed to 'Lowland rainforest'",
+      "answer": "Lowland rainforest",
+      "source": "https://en.wikipedia.org/wiki/Dehing_Patkai_National_Park",
+      "quote": "Dehing Patkai National Park harbours the largest stretch of lowland rainforests in India.",
+      "reason": "The answer was wrong: Dehing Patkai is on no UNESCO list. The tentative-list article names Assam's entries as the River Island of Majuli (2004) and the Iconic Saree Weaving Clusters (2014), and the park's own article never mentions UNESCO. The option set was rebuilt around the rainforest superlative the park's article does state; key stays at C."
+    },
+    {
+      "q": 10,
+      "was": "'Which river of Assam is often called the Sorrow of Assam because of floods?' keyed to Brahmaputra",
+      "now": "'Which river's floods in 2012 displaced about six million people and hit Assam hardest?' keyed to Brahmaputra",
+      "answer": "Brahmaputra",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_floods",
+      "quote": "The 2012 Brahmaputra floods were an unprecedented flood event ... 124 people were killed by the flooding and landslides, and about six million people were displaced. The worst hit area was the state of Assam",
+      "reason": "No article uses the epithet 'Sorrow of Assam'; a full-text search returns nothing. The Brahmaputra answer survives on the flood record, which is sourced, so the key did not move."
+    },
+    {
+      "q": 20,
+      "was": "'Which is the largest producer of sugarcane in India?' keyed to Uttar Pradesh",
+      "now": "'Which state is the largest producer of sugar in India?' keyed to Uttar Pradesh",
+      "answer": "Uttar Pradesh",
+      "source": "https://en.wikipedia.org/wiki/Uttar_Pradesh",
+      "quote": "About 70 per cent of India's sugar comes from Uttar Pradesh. Sugarcane is the most important cash crop as the state is the country's largest producer of sugar.",
+      "reason": "No page ranks states by sugarcane output, and the UP article's own ISMA figures put Maharashtra ahead for one year, so the cane superlative could not be defended. The sugar lead is stated plainly, and cane remains in the explanation."
+    },
+    {
+      "q": 5,
+      "was": "'The Jia Bharali river flows through which national park of Assam?'",
+      "now": "'Which national park of Assam has the Jia Bharali running along its southern boundary?'",
+      "answer": "Nameri National Park",
+      "source": "https://en.wikipedia.org/wiki/Nameri_National_Park",
+      "quote": "The river Jia-Bharali is the lifeline of Nameri, which flows along the southern boundary of the park from northwest to southeast.",
+      "reason": "The river runs along the boundary, not through the park. Same key."
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Nagaon and Golaghat",
+      "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+      "note": "\"location = Golaghat and Nagaon districts\""
+    },
+    {
+      "q": 1,
+      "answer": "Godavari",
+      "source": "https://en.wikipedia.org/wiki/Godavari_River",
+      "note": "\"In terms of length, catchment area and discharge, the Godavari is the largest in peninsular India, and had been dubbed as the Dakshina Ganga\""
+    },
+    {
+      "q": 3,
+      "answer": "Ganga",
+      "source": "https://en.wikipedia.org/wiki/Ganges",
+      "note": "\"The Ganges basin ... is about 1,080,000 km2, of which 861,000 km2 is in India (about 80%)\" — no other Indian basin comes near, so the Ganga leads by area"
+    },
+    {
+      "q": 4,
+      "answer": "Mars",
+      "source": "https://en.wikipedia.org/wiki/Mars",
+      "note": "iron oxide on the surface gives the red colour, the origin of the Red Planet name"
+    },
+    {
+      "q": 6,
+      "answer": "Wular Lake",
+      "source": "https://en.wikipedia.org/wiki/Wular_Lake",
+      "note": "\"is one of the largest freshwater lakes in the Indian subcontinent\"; type = Freshwater Lake, fed and drained by the Jhelum"
+    },
+    {
+      "q": 7,
+      "answer": "Bhagirathi",
+      "source": "https://en.wikipedia.org/wiki/Tehri_Dam",
+      "note": "infobox: \"dam_crosses = Bhagirathi River\""
+    },
+    {
+      "q": 8,
+      "answer": "Zoji La",
+      "source": "https://en.wikipedia.org/wiki/Zoji_La",
+      "note": "\"traversed = Srinagar–Leh Highway\", elevation 3,580 m"
+    },
+    {
+      "q": 9,
+      "answer": "Greenwich Observatory",
+      "source": "https://en.wikipedia.org/wiki/Prime_Meridian",
+      "note": "the prime meridian is the line of 0 degrees longitude through the Royal Observatory at Greenwich"
+    },
+    {
+      "q": 11,
+      "answer": "Karnataka and Tamil Nadu",
+      "source": "https://en.wikipedia.org/wiki/Kaveri_River_water_dispute",
+      "note": "\"The sharing of waters of the Kaveri river has been the source of conflict between the Indian states of Tamil Nadu and Karnataka\""
+    },
+    {
+      "q": 12,
+      "answer": "Dima Hasao (North Cachar Hills)",
+      "source": "https://en.wikipedia.org/wiki/Haflong",
+      "note": "\"Haflong is a town and the headquarters of the Dima Hasao district ... It is the only hill station in the state\""
+    },
+    {
+      "q": 13,
+      "answer": "Hoollongapar Gibbon Sanctuary",
+      "source": "https://en.wikipedia.org/wiki/Hoolock_gibbon",
+      "note": "\"the hoolock gibbon, India's only ape\"; the Hollongapar Gibbon Sanctuary supports 125 individuals of the species as of 2023"
+    },
+    {
+      "q": 14,
+      "answer": "Assam",
+      "source": "https://en.wikipedia.org/wiki/Economy_of_Assam",
+      "note": "crop table: Tea national share 60.0 per cent, the highest of any state"
+    },
+    {
+      "q": 15,
+      "answer": "Orang National Park",
+      "source": "https://en.wikipedia.org/wiki/Orang_National_Park",
+      "note": "area_km2 = 78.81, against Nameri 200, Manas 850 and Kaziranga 1,090, so Orang is the smallest of the four"
+    },
+    {
+      "q": 16,
+      "answer": "Kosi",
+      "source": "https://en.wikipedia.org/wiki/North_Bihar",
+      "note": "\"The Kosi River is known for frequent changes in its course and is often referred to as the Sorrow of Bihar due to recurrent floods\""
+    },
+    {
+      "q": 17,
+      "answer": "Jharkhand",
+      "source": "https://en.wikipedia.org/wiki/Jharkhand",
+      "note": "\"minerals ranging from (ranking in the country within bracket) from iron ore (4th), coal (3rd), copper ore (1st), mica (1st)\""
+    },
+    {
+      "q": 18,
+      "answer": "Andes",
+      "source": "https://en.wikipedia.org/wiki/Andes",
+      "note": "\"are the longest continental mountain range in the world\", about 8,900 km"
+    },
+    {
+      "q": 19,
+      "answer": "78,438 square km",
+      "source": "https://en.wikipedia.org/wiki/Assam",
+      "note": "\"It covers an area of 78,438 km2\"; area_total_km2 = 78438, area_rank 16th"
+    },
+    {
+      "q": 21,
+      "answer": "Equator",
+      "source": "https://en.wikipedia.org/wiki/Equator",
+      "note": "the line of zero latitude dividing the northern and southern hemispheres"
+    },
+    {
+      "q": 22,
+      "answer": "Hollong",
+      "source": "https://en.wikipedia.org/wiki/Assam",
+      "note": "infobox: tree = Hollong; mammal = Indian rhinoceros, bird = White-winged duck, flower = Foxtail orchid"
+    },
+    {
+      "q": 23,
+      "answer": "Mount Everest",
+      "source": "https://en.wikipedia.org/wiki/Mount_Everest",
+      "note": "8,849 m, the highest peak above sea level"
+    },
+    {
+      "q": 24,
+      "answer": "National Waterway 2",
+      "source": "https://en.wikipedia.org/wiki/National_Waterway_2",
+      "note": "\"NW-2 is a section of the Brahmaputra River having a length of 891 km between the Bangladesh border near Dhubri and Sadiya in Assam\"; declared on 1 September 1988"
+    }
+  ],
+  "unverified": [],
+  "notes": [
+    "One wrong answer: Dehing Patkai is not on the UNESCO tentative list, and the keyed option said it was.",
+    "'Sorrow of Assam' is a guide-book epithet with no article behind it; the Brahmaputra answer now rests on the 2012 flood record.",
+    "Sugarcane-by-state has no ranking page and the UP article's ISMA table puts Maharashtra ahead for 2015, so the question now asks about sugar.",
+    "Every superlative in the file was settled by comparing all four options' figures, not by checking the key alone: basin sizes for the Ganga, park areas for Orang, 8,900 km for the Andes."
+  ]
+}
