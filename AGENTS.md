@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 237 (batches 1 to 249) |
-| Left | 102 GK files, 2,550 questions (then 1,037 non-GK files) |
-| Questions scanned | 10,891 |
-| Wrong answers fixed | 589 |
-| Structural fixes (answer text did not match its option) | 3,177 |
-| Explanations improved | 8,770 |
-| Next file, alphabetically | `data/mock-test/gk/assam-history/set-7.json` |
+| Audited with a ledger | 238 (batches 1 to 250) |
+| Left | 101 GK files, 2,525 questions (then 1,037 non-GK files) |
+| Questions scanned | 10,916 |
+| Wrong answers fixed | 591 |
+| Structural fixes (answer text did not match its option) | 3,178 |
+| Explanations improved | 8,795 |
+| Next file, alphabetically | `data/mock-test/gk/assam-history/set-8.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,29 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 250, a commander who died eleven years earlier
+
+Q15 asked who commanded the Ahom side at Itakhuli in 1682 and offered "Lachit
+Borphukan's successors, led by the Ahom generals". Lachit died in 1671. The option
+named no person at all, which is a worse failure than naming the wrong one: a
+reader cannot check it. The Itakhuli infobox gives "| commander1 = Dihingia Alun
+Borbarua", so the option now says that.
+
+Q23 tied the Buranji compilation to Pratap Singha. The Buranji article says "The
+first Assamese Buranjis were written during the reign of Suhungmung (1497-1539)",
+so the answer moved.
+
+Q5 was circular: it asked which king "assumed the title Suklenmung" and answered
+Suklenmung, printing the answer in the stem. Suklenmung is the man's own name, not
+a title, so the stem now asks who built Garhgaon in 1540.
+
+Q8 and Q9 both credited the wrong kind of work. Pramatta Singha rebuilt the Rang
+Ghar in brick, he did not build it, and Rudra Singha built the Kareng Ghar while
+Rajeswar Singha built the Talatal Ghar.
+
+An option that names no one, or that describes a person who could not have been
+present, is not a distractor. It is a broken option, and it gets replaced.
 
 ### Batch 249, two standard facts Wikipedia will not carry
 

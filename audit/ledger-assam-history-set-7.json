@@ -1,0 +1,56 @@
+{
+  "batch": 250,
+  "file": "data/mock-test/gk/assam-history/set-7.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0). The file arrived with 24 of 25 failing, all on explanation length and tautology, plus one A flag: Q5 printed its own answer in the stem",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0 after the Q5 stem was rebuilt",
+  "positions": "answer_positions.py -> PASS (A 6/24%, B 6/24%, C 7/28%, D 6/24%, run 1) after one --rebalance; the file arrived with C at 9 and D at 3, and a run of 4",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed; three option texts changed on Q2, Q15 and Q23)",
+  "dup": "dup_answers.py -> no group touches this file",
+  "superlatives": "The one exclusivity claim in this file, the last independent Ahom king, held: Purandar Singha is called the final Ahom king. The first-Buranji claim was tested and moved from Pratap Singha to Suhungmung",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 2,
+    "fixed": 25,
+    "already_correct": 20,
+    "removed": 0,
+    "factual_wrong": 2,
+    "structural_fixes": 1,
+    "question_level_fixes": 5,
+    "explanation_rewrites": 25,
+    "total_corrections": 32,
+    "language_fixes": 0,
+    "rebalanced": 1,
+    "note": "The Buranji answer named the wrong reign and the Itakhuli answer named no commander at all. Q5 printed its own answer and was circular. Two monument stems credited a rebuild to the original builder. All 25 explanations rewritten."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sukapha - 'cross the Patkai hills at the Pangsau pass and reached Namrup ... in December 1228'",
+    "https://en.wikipedia.org/wiki/Ahom_kingdom - capital list from 'Charaideo (1253-1397)'; 'The Tais under Sukapha left Mong Mao'",
+    "https://en.wikipedia.org/wiki/Ahom_dynasty - 'the first Ahom king to ... accept a non-Ahom title-Swarganarayan'",
+    "https://en.wikipedia.org/wiki/Garhgaon - 'It was built by the Ahom king Suklenmung (Gargaiya Roja) in 1540'",
+    "https://en.wikipedia.org/wiki/Pratap_Singha - 'the two new offices that he created: that of the Borbarua and the Borphukan'",
+    "https://en.wikipedia.org/wiki/Rudra_Singha - '| reign = 1696 - 27 August 1714'",
+    "https://en.wikipedia.org/wiki/Rang_Ghar - 'rebuilt with brick by Swargadeo Pramatta Singha in 1744 - 1751'",
+    "https://en.wikipedia.org/wiki/Talatal_Ghar - 'Rajeswar Singha constructed the Talatal Ghar with major additions in bricks'",
+    "https://en.wikipedia.org/wiki/Battle_of_Saraighat - 'led by the Kachwaha raja, Ram Singh I'; 'fought in 1671'",
+    "https://en.wikipedia.org/wiki/Mir_Jumla_II - 'conquered up to Garhgaon, the capital of Assam, on March 17, 1662'",
+    "https://en.wikipedia.org/wiki/Battle_of_Alaboi - 'fought between the Ahom Kingdom and the Mughal Empire around 5 August 1669'",
+    "https://en.wikipedia.org/wiki/Battle_of_Itakhuli - '| commander1 = Dihingia Alun Borbarua'",
+    "https://en.wikipedia.org/wiki/Purandar_Singha - 'the final Ahom King'; '600-year reign of the Ahom dynasty'",
+    "https://en.wikipedia.org/wiki/Joymoti_Konwari - 'Langi Gadapani Konwar ... later an Ahom king, Supatphaa'",
+    "https://en.wikipedia.org/wiki/Phuleshwari - 'excavated the Gaurisagar tank, and had constructed three temples'; 'the first queen ... to govern the kingdom directly'",
+    "https://en.wikipedia.org/wiki/Jorhat - 'In 1794, Ahom king Gaurinath Singha established Jorhat as the fifth and last capital'",
+    "https://en.wikipedia.org/wiki/Buranji - 'The first Assamese Buranjis were written during the reign of Suhungmung'"
+  ],
+  "verification": {
+    "method": "Each reign length and capital move was checked against the king's own article rather than a general history page, and the three battles against their own articles.",
+    "unverified": 1,
+    "contested": 0,
+    "detail": "audit/report-batch-250.md",
+    "open_items": [
+      "The Itakhuli commander had to be supplied from the battle infobox; the original option named no person."
+    ]
+  }
+}
