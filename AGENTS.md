@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 325 (batches 1 to 325) |
+| Audited with a ledger | 326 (batches 1 to 326) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 27 GK files, 675 questions |
-| Questions scanned | 12,791 |
-| Wrong answers fixed | 679, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,267 |
-| Explanations improved | 10,648 |
+| Left | 26 GK files, 650 questions |
+| Questions scanned | 12,816 |
+| Wrong answers fixed | 680, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,272 |
+| Explanations improved | 10,673 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/polity/set-2.json` |
+| Next file, alphabetically | `data/mock-test/gk/polity/set-3.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7120,6 +7120,20 @@ artifacts, and the real defects were these:
 All touched files re-passed the gate, crosscheck, no-removal and positions. Report:
 `audit/report-deep-check-322.md`. Backlog recorded there: 4,485 entries without quotes, 118
 paraphrased quotes.
+
+### Batch 326, a number that moved while the file slept
+
+Q9 gave the Supreme Court's sanctioned strength as 34, the 2019 figure, and no option held the real
+one. The Supreme Court page now runs the series "31 in 2009, 34 in 2019, to 38 in 2026", so in
+December 2026 the answer is 38 - option text changed and keyed, stem dated "as of 2026". Q17 claimed
+the Governor's office came from the Government of India Act 1935, which no page states; the influence
+table credits Canada with "Appointment of Governor of states by Centre", so the question moved there
+and the key with it. Q12 asked under which Article judicial review is exercised, but the Judicial
+review page lists Articles 13, 32, 131-136, 143, 226 and 246 and three of those were options - a stem
+with three right answers. It now asks what Article 13 does. Q20's "Members of an electoral college"
+was also true because Article 66 calls the MPs-only body an electoral college; the distractor now
+names MLAs and MPs. Lesson: a number with a date inside it needs the date checked, and an "under
+which Article" stem needs the page's full list of articles before the key is trusted.
 
 ### Batch 325, article numbers that no page carries
 

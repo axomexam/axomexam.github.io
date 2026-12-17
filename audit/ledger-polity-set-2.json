@@ -1,0 +1,131 @@
+{
+ "batch": 326,
+ "file": "data/mock-test/gk/polity/set-2.json",
+ "subject": "Political Science - Borrowed Features, Fundamental Rights & Local Government",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 1,
+  "unsourced_claim": 1,
+  "wrong_figure": 0,
+  "structural": 5,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 8,
+  "single_source": 0,
+  "no_source_found": 1,
+  "factual_wrong": 1,
+  "structural_fixes": 5,
+  "total_corrections": 8,
+  "explanation_rewrites": 25,
+  "language_fixes": 1,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "Borrowed features, fundamental rights and local government. Q9 keyed 34 as the Supreme Court's sanctioned strength, the 2019 figure; the Supreme Court page records '34 in 2019, to 38 in 2026' and no option held 38, so the option was changed to 38 and keyed, with the stem dated. Q17's claim that the Governor's office came from the Government of India Act 1935 appears on no page, while the influence table credits Canada with the appointment of state Governors by the Centre, so the question moved there and the key moved to the Canada option. Q12 asked under which Article judicial review is exercised when the Judicial review page lists Articles 13, 32, 131-136, 143, 226 and 246, three of which were options; the stem now asks what Article 13 does. Q20's distractor 'Members of an electoral college' was also true because Article 66 calls the MPs-only body an electoral college, so it now reads 'of MLAs and MPs'. Explanations citing Articles 64, 123 and 243K dropped the numbers no page carries. All 25 explanations rewritten and all 25 quotes verify verbatim."
+ },
+ "defects": [
+  {
+   "q": 9,
+   "type": "wrong_key",
+   "detail": "keyed 34, the 2019 sanctioned strength; the page now records 38 in 2026. Option 34 changed to 38 and keyed, stem dated 'as of 2026'."
+  },
+  {
+   "q": 17,
+   "type": "unsourced_claim",
+   "detail": "'Governor borrowed from GoI Act 1935' is on no page; the influence table credits Canada with 'Appointment of Governor of states by Centre'. Stem moved to that fact, key moved to the Canada option."
+  },
+  {
+   "q": 12,
+   "type": "structural",
+   "detail": "judicial review is provided through Articles 13, 32, 131-136, 143, 226 and 246 - three options were valid. Stem now asks which Article declares inconsistent laws void."
+  },
+  {
+   "q": 20,
+   "type": "structural",
+   "detail": "'Members of an electoral college' was also true (Article 66 calls the MPs-only body an electoral college). Distractor now reads 'of MLAs and MPs'."
+  },
+  {
+   "q": 1,
+   "type": "structural",
+   "detail": "explanation cited Article 64, absent from every page used; rewritten without it."
+  },
+  {
+   "q": 2,
+   "type": "structural",
+   "detail": "explanation cited Article 123, absent from every page used; rewritten without it."
+  },
+  {
+   "q": 4,
+   "type": "structural",
+   "detail": "explanation cited Article 243K, absent from every page used; rewritten without it."
+  },
+  {
+   "q": 0,
+   "type": "language_fixes",
+   "detail": "title 'Mock Test Set 2' did not follow the 'Political Science - <topic> (Set N)' pattern."
+  }
+ ],
+ "factual": {
+  "wrong_keys": [
+   9
+  ],
+  "unsourced": [
+   17
+  ],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "ambiguous": [
+   12,
+   20
+  ],
+  "unsourced_article_citations": [
+   1,
+   2,
+   4
+  ],
+  "title": 1
+ },
+ "language": {
+  "q": [
+   0
+  ]
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=9 B=5 C=6 D=5",
+  "after": "A=7 B=6 C=6 D=6"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 326,
+  "picked": [
+   1,
+   3,
+   9,
+   14,
+   15
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 13,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-polity-set-2.json",
+  "audit/ledger-polity-set-2.json",
+  "audit/report-batch-326.md"
+ ]
+}
