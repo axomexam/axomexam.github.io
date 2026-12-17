@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 232 (batches 1 to 244) |
-| Left | 107 GK files, 2,675 questions (then 1,037 non-GK files) |
-| Questions scanned | 10,766 |
-| Wrong answers fixed | 584 |
+| Audited with a ledger | 233 (batches 1 to 245) |
+| Left | 106 GK files, 2,650 questions (then 1,037 non-GK files) |
+| Questions scanned | 10,791 |
+| Wrong answers fixed | 585 |
 | Structural fixes (answer text did not match its option) | 3,177 |
-| Explanations improved | 8,645 |
-| Next file, alphabetically | `data/mock-test/gk/assam-history/set-2.json` |
+| Explanations improved | 8,670 |
+| Next file, alphabetically | `data/mock-test/gk/assam-history/set-3.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,26 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 245, the Borphukan sat at Kaliabor first
+
+Assam-history set 2 is a Mughal-era set, and it holds up well. The one real answer
+error was Q5: the Borphukan's headquarters was Kaliabor, and Guwahati became the
+headquarters only after Itakhuli in 1681. Kaliabor is not among the options and no
+option may be removed, so the stem was narrowed to the post-1681 headquarters
+rather than the key being moved to a wrong place.
+
+Two titles were narrowed to what their articles actually say: Gomdhar Konwar led
+"one of the first revolts against the British in India" rather than the first in
+Assam, and Robert Bruce "apparently encountered" the tea bush in 1823 rather than
+being its discoverer.
+
+Held: the Mlechchha capital at Harruppesvar, Tezpur, Brahmapala, Mong Mao, Pratap
+Singha creating the Borbarua and Borphukan offices, Jayadhwaj Singha before Mir
+Jumla, 1662, Ghilajharighat in 1663, Itakhuli 1682, Gadadhar Singha, Phuleshwari
+as Bar Raja, the Moamoria outbreak of 1769, Chilarai, Naranarayan and Kamakhya,
+Piyoli in 1830, Chabua in 1837, Patharughat 1894, 1905 and 1912, Suhungmung and
+the Chutias, Sadiya, and Sati Sadhani.
 
 ### Batch 244, art-culture is finished and assam-history begins
 

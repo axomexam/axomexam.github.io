@@ -1,0 +1,174 @@
+{
+  "batch": 245,
+  "file": "data/mock-test/gk/assam-history/set-2.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Each dynasty, treaty and officer was checked against the article for the dynasty or event, which is how the Borphukan headquarters move from Kaliabor to Guwahati surfaced.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 22,
+    "definitional_or_general": 0,
+    "no_source_found": 0,
+    "corrected": 3,
+    "contested": 0,
+    "note": "One answer was wrong for its stem: the Borphukan was based at Kaliabor, and Guwahati became the headquarters only after Itakhuli in 1681. Kaliabor was not an option, so the stem was narrowed to the post-1681 headquarters. Two titles were softened to match their articles, the first revolt in Assam and the discoverer of tea."
+  },
+  "corrected": [
+    {
+      "q": 5,
+      "was": "\"The Ahom officer Borphukan was mainly stationed at which place?\" answered Guwahati",
+      "now": "\"After the Battle of Itakhuli the Borphukan's headquarters was at which place?\" answered Guwahati",
+      "why": "The Borphukan article says \"The headquarters of Borphukan was based in Kaliabor and after the Battle of Itakhuli in 1681 in Itakhuli in Guwahati\". Kaliabor was the standing headquarters and is not among the options, so the stem now asks the post-1681 headquarters, which is Guwahati.",
+      "source": "https://en.wikipedia.org/wiki/Borphukan"
+    },
+    {
+      "q": 15,
+      "was": "\"Who led the first revolt against the British in Assam in 1828?\"",
+      "now": "\"Which Ahom prince led one of the first revolts against the British in India, in 1828?\"",
+      "why": "The Gomdhar Konwar article says he is \"known for having led one of the first revolts against the British in India\", not the first in Assam, so the stem now follows the article.",
+      "source": "https://en.wikipedia.org/wiki/Gomdhar_Konwar"
+    },
+    {
+      "q": 17,
+      "was": "\"Who is known as the discoverer of indigenous tea in Assam?\" answered Robert Bruce",
+      "now": "\"Which Scottish adventurer encountered the Assam tea bush in 1823 and brought it to European notice?\" answered Robert Bruce",
+      "why": "The Assam tea article says \"The introduction of the Assam tea bush to Europe is related to Robert Bruce ... who apparently encountered it in the year 1823\". The title \"discoverer\" is not in the article, so the stem now states the sourced act and date.",
+      "source": "https://en.wikipedia.org/wiki/Assam_tea"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Salastambha (Mlechchha) dynasty",
+      "note": "The Mlechchha dynasty \"ruled Kamarupa from their capital at Harruppesvar ... after the fall of the Varman dynasty\"",
+      "source": "https://en.wikipedia.org/wiki/Mlechchha_dynasty"
+    },
+    {
+      "q": 1,
+      "answer": "Tezpur",
+      "note": "\"| capital = Harruppesvar (present-day Tezpur)\"",
+      "source": "https://en.wikipedia.org/wiki/Mlechchha_dynasty"
+    },
+    {
+      "q": 2,
+      "answer": "Brahmapala",
+      "note": "The rulers list begins \"Brahma Pala (900-920)\" and the dynasty is cited as \"The Pala Dynasty of Brahmapala\"",
+      "source": "https://en.wikipedia.org/wiki/Pala_dynasty_(Kamarupa)"
+    },
+    {
+      "q": 3,
+      "answer": "Mong Mao",
+      "note": "Sukapha was born in \"Möng Mao\" and reigned from 1228",
+      "source": "https://en.wikipedia.org/wiki/Sukapha"
+    },
+    {
+      "q": 4,
+      "answer": "Pratap Singha (Susenghphaa)",
+      "note": "Borborua \"a position created by the Ahom king Prataap Singha\"; Borphukan \"a position that was created by the Ahom king Prataap Singha\"",
+      "source": "https://en.wikipedia.org/wiki/Borphukan"
+    },
+    {
+      "q": 6,
+      "answer": "Jayadhwaj Singha (Sutamla)",
+      "note": "\"During his reign the Mughal viceroy at Bengal Mir Jumla II invaded and occupied his capital Garhgaon\"",
+      "source": "https://en.wikipedia.org/wiki/Jayadhwaj_Singha"
+    },
+    {
+      "q": 7,
+      "answer": "1662",
+      "note": "\"began his campaign against the Ahom kingdom on January 4, 1662\"; Garhgaon taken \"on March 17, 1662\"",
+      "source": "https://en.wikipedia.org/wiki/Mir_Jumla_II"
+    },
+    {
+      "q": 8,
+      "answer": "1663",
+      "note": "\"| date_signed = 1663-01-23\"",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Ghilajharighat"
+    },
+    {
+      "q": 9,
+      "answer": "Final expulsion of the Mughals from Guwahati",
+      "note": "\"preparations began in March 1682 for a war to expel the Mughals from Guwahati\"; battle dated 15-16 August 1682",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Itakhuli"
+    },
+    {
+      "q": 10,
+      "answer": "Gadadhar Singha",
+      "note": "\"After Gadadhar Singha became the Ahom king in 1681, preparations began in March 1682\"",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Itakhuli"
+    },
+    {
+      "q": 11,
+      "answer": "Siva Singha",
+      "note": "\"| name = Bar Raja Phuleshwari\"; \"| spouse = Siva Singha\"",
+      "source": "https://en.wikipedia.org/wiki/Phuleshwari"
+    },
+    {
+      "q": 12,
+      "answer": "1769",
+      "note": "\"| date = 1769-1770, 1782, 1786-1805\"",
+      "source": "https://en.wikipedia.org/wiki/Moamoria_rebellions"
+    },
+    {
+      "q": 13,
+      "answer": "Chilarai (Sukladhwaj)",
+      "note": "\"his son Chilarai built the temple during the reign of Naranarayana\"; Chilarai supervised the 1565 rebuilding",
+      "source": "https://en.wikipedia.org/wiki/Kamakhya_Temple"
+    },
+    {
+      "q": 14,
+      "answer": "Naranarayan",
+      "note": "\"rebuilt in its present form by his son Naranarayana (1540-86)\"",
+      "source": "https://en.wikipedia.org/wiki/Kamakhya_Temple"
+    },
+    {
+      "q": 16,
+      "answer": "1830",
+      "note": "\"sentenced to death and hanged July 26, 1830\"",
+      "source": "https://en.wikipedia.org/wiki/Piyoli_Phukan"
+    },
+    {
+      "q": 18,
+      "answer": "Chabua",
+      "note": "\"In 1837, the first English tea garden was established at Chabua in Upper Assam\"",
+      "source": "https://en.wikipedia.org/wiki/Chabua"
+    },
+    {
+      "q": 19,
+      "answer": "1894",
+      "note": "\"the Patharughat massacre caused on 28 January 1894\"",
+      "source": "https://en.wikipedia.org/wiki/Patharighat"
+    },
+    {
+      "q": 20,
+      "answer": "Eastern Bengal and Assam",
+      "note": "The Assam Province infobox gives \"| event_start = Bifurcation of Eastern Bengal and Assam\"",
+      "source": "https://en.wikipedia.org/wiki/Assam_Province"
+    },
+    {
+      "q": 21,
+      "answer": "1912",
+      "note": "\"on 1 April 1912 ... Assam Province to the east\"",
+      "source": "https://en.wikipedia.org/wiki/Assam_Province"
+    },
+    {
+      "q": 22,
+      "answer": "Suhungmung (Dihingia Raja)",
+      "note": "\"He annexed Habung, a Chutia dependency in 1512 and later in 1523-24, the rest of the Chutia Kingdom\"",
+      "source": "https://en.wikipedia.org/wiki/Suhungmung"
+    },
+    {
+      "q": 23,
+      "answer": "Sadiya",
+      "note": "\"| capital = Sadhayapura\" (Sadiya)",
+      "source": "https://en.wikipedia.org/wiki/Chutia_kingdom"
+    },
+    {
+      "q": 24,
+      "answer": "Chutia kingdom",
+      "note": "\"Sati Sadhani was a 16th-century queen of the Chutia dynasty\"",
+      "source": "https://en.wikipedia.org/wiki/Sati_Sadhani"
+    }
+  ],
+  "unverified": []
+}
