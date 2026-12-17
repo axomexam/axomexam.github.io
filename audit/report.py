@@ -8,6 +8,9 @@ Nothing is hand-written, so the report always matches what actually changed.
     python3 audit/report.py data/content/gk/ahom-foundation.json --batch 1 \
         > audit/report-batch-01.md
 
+    --base <rev>  diff against a revision other than HEAD, which is what a
+                  re-audit needs when the first pass was committed already
+
 Two question shapes exist in the repo and both are handled:
 
     flat   question_en / question_as / answer_en / answer_as
@@ -33,9 +36,9 @@ def load_work(path):
     return doc['questions'] if isinstance(doc, dict) else doc
 
 
-def load_head(path):
+def load_head(path, base='HEAD'):
     try:
-        raw = subprocess.check_output(['git', 'show', f'HEAD:{path}'],
+        raw = subprocess.check_output(['git', 'show', f'{base}:{path}'],
                                       stderr=subprocess.DEVNULL).decode('utf8')
     except subprocess.CalledProcessError:
         return []
@@ -117,8 +120,11 @@ def main():
     batch = '?'
     if '--batch' in sys.argv:
         batch = sys.argv[sys.argv.index('--batch') + 1]
+    base = 'HEAD'
+    if '--base' in sys.argv:
+        base = sys.argv[sys.argv.index('--base') + 1]
 
-    head = load_head(path)
+    head = load_head(path, base)
     work = load_work(path)
 
     rows = []
