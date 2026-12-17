@@ -29,10 +29,10 @@
 | 18 | `answer_as` | কাস্পিয়ান সাগৰ। | কেছপিয়ান সাগৰ |
 | 19 | `answer_as` | ডেড চী (মৃত সাগৰ)। | মৃত সাগৰ |
 | 20 | `answer_as` | ইজৰাইল আৰু জৰ্ডানৰ মাজত থকা অতি উচ্চ লোণীয়া হ্ৰদ। | ইজৰাইল আৰু জৰ্ডানৰ মাজত থকা হ্ৰদ, অতি উচ্চ লৱণতাৰ সৈতে |
-| 22 | `question_en` | Which is the largest gulf of India? | Which gulf on India's west coast lies at the mouth of the Narmada and the Tapi? |
-| 22 | `question_as` | ভাৰতৰ বৃহত্তম উপসাগৰ কোনটো? | ভাৰতৰ পশ্চিম উপকূলৰ কোনটো উপসাগৰ নৰ্মদা আৰু তাপ্তী নদীৰ মোহনাত আছে? |
-| 22 | `answer_en` | The Gulf of Khambhat (Cambay). | The Gulf of Khambhat, also called Cambay |
-| 22 | `answer_as` | খাম্বাট (কেম্বে) উপসাগৰ। | খাম্ভাট (কাম্বে) উপসাগৰ |
+| 22 | `question_as` | ভাৰতৰ বৃহত্তম উপসাগৰ কোনটো? | ভাৰতৰ আটাইতকৈ ডাঙৰ উপসাগৰ কোনটো? |
+| 22 | `correct` | 1 | 2 |
+| 22 | `answer_en` | The Gulf of Khambhat (Cambay). | The Gulf of Mannar |
+| 22 | `answer_as` | খাম্বাট (কেম্বে) উপসাগৰ। | মন্নাৰ উপসাগৰ |
 | 23 | `answer_as` | পাৰ্চিয়ান উপসাগৰ। | পাৰ্ছিয়ান উপসাগৰ |
 | 24 | `answer_as` | বঙ্গোপসাগৰ। | বংগোপসাগৰ |
 | 25 | `question_en` | Which gulf is between India and Myanmar? | Which bay lies between India and Myanmar? |
@@ -79,11 +79,11 @@ wrong fact as a wrong answer.
 | 19 | Which is the saltiest sea of the world? | The Dead Sea is the saltiest sea of the world. | The Dead Sea is the saltiest large water body at about 34 percent salt, so dense that a swimmer floats without effort. |
 | 20 | Which sea is known as the 'Dead Sea'? | The Dead Sea is the lake between Israel and Jordan, with very high salinity. | The Dead Sea is a salt lake on the Jordan Rift, bordered by Israel and Jordan, and its surface is the lowest land point on Earth. |
 | 21 | Which is the largest gulf of the world? | The Gulf of Mexico is the largest gulf of the world. | The Gulf of Mexico is the largest gulf at about 1.5 million square km, ringed by the United States, Mexico and Cuba. |
-| 22 | Which gulf on India's west coast lies at the mouth … | The Gulf of Khambhat, also called Cambay, is the largest gulf of India. | The Narmada and the Tapi both empty into the Gulf of Khambhat, also called Cambay, which is the wide inlet south of the Gulf of K… |
+| 22 | Which is the largest gulf of India? | The Gulf of Khambhat, also called Cambay, is the largest gulf of India. | The Gulf of Mannar, between the Tamil Nadu coast and Sri Lanka, covers about 10,500 square km, which makes it the largest gulf of… |
 | 23 | Which gulf separates Arabia from Iran? | The Persian Gulf separates Arabia from Iran. | The Persian Gulf lies between Iran and the Arabian peninsula, and the Strait of Hormuz at its mouth carries the Gulf's oil out. |
 | 24 | Which bay is the largest bay of the world? | The Bay of Bengal is the largest bay of the world. | The Bay of Bengal is the largest bay at about 2.2 million square km, and it is bordered by India, Bangladesh, Myanmar and Sri Lan… |
 | 25 | Which bay lies between India and Myanmar? | The Bay of Bengal lies between India and Myanmar. | The Bay of Bengal lies between India and Myanmar, with Bangladesh at its head and the Andaman and Nicobar islands along its east. |
-| 26 | Which is the largest bay in the Indian Ocean? | The Bay of Bengal is the largest gulf, that is bay, of the Indian Ocean. | The Bay of Bengal is the largest bay in the Indian Ocean, and the Arabian Sea on the other side of India is the largest sea there. |
+| 26 | Which is the largest bay in the Indian Ocean? | The Bay of Bengal is the largest gulf, that is bay, of the Indian Ocean. | The Bay of Bengal is the largest bay in the Indian Ocean at about 2.2 million square km; the largest gulf there is the Gulf of Ad… |
 | 27 | Which place in Kerala is called the 'Venice of the … | The Alappuzha backwaters of Kerala are known as the Venice of the East. | Alappuzha, with its canals, backwaters and houseboats, is called the Venice of the East, and the town grew on the coir trade. |
 | 28 | What is the 'Eight Degree Channel'? | The Eight Degree Channel separates Minicoy island from the Maldives. | The Eight Degree Channel separates Minicoy from the Maldives, and it takes its name from the 8 degree north latitude it lies on. |
 | 29 | Which channel separates the Andaman and Nicobar isl… | The Ten Degree Channel separates the Andaman and Nicobar islands. | The Ten Degree Channel separates the Andaman group from the Nicobar group, and it lies near the 10 degree north latitude. |
