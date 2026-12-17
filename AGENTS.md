@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 251 (batches 1 to 263) |
-| Left | 88 GK files, 2,200 questions (then 1,037 non-GK files) |
-| Questions scanned | 11,241 |
+| Audited with a ledger | 252 (batches 1 to 264) |
+| Left | 87 GK files, 2,175 questions (then 1,037 non-GK files) |
+| Questions scanned | 11,266 |
 | Wrong answers fixed | 608 |
 | Structural fixes (answer text did not match its option) | 3,179 |
-| Explanations improved | 9,120 |
-| Next file, alphabetically | `data/mock-test/gk/assam-history/set-21.json` |
+| Explanations improved | 9,145 |
+| Next file, alphabetically | `data/mock-test/gk/assam-literature/set-10.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,26 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 264, assam-history ends at set-20, and the father of Assamese prose
+
+There is no assam-history/set-21.json. That folder stops at set-20, so the next file
+alphabetically is assam-literature/set-1.json, which is what batch 264 audited. Check
+the folder listing before assuming the next number exists.
+
+No key in this file was flatly wrong, but four titles were invented. The worst is
+"father of modern Assamese prose" keyed to Hemchandra Barua: the Assamese literature
+page gives the father of Assamese prose to Bhattadeva. Barua is Bhaxar Oja, the man
+of Hemkosh and the 1859 grammar. Q17 now asks the pseudonym.
+
+The other three: Bezbaroa is the father of the Assamese short story, not of modern
+Assamese literature; Jonaki's page gives Chandra Kumar Agarwala as publisher, never as
+first editor, so that question now asks the first issue date, 9 February 1889; and
+Chihna Yatra is in no article at all, so the Ankia Naat question now asks who the
+form is attributed to, Sankardev.
+
+Ram-Navami is also Ramnabami-Natak in the sources, and it is the first social drama,
+not simply the first drama.
 
 ### Batch 263, 1838 and the two states that were never Assam's
 

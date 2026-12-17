@@ -1,0 +1,59 @@
+{
+  "batch": 264,
+  "file": "data/mock-test/gk/assam-literature/set-1.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0) on the first pass, which is rare for this corpus",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> PASS (A 6/24%, B 6/24%, C 6/24%, D 7/28%, run 1) after one --rebalance; the file arrived at A 7 with a run of 3",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed; eight stems rewritten, twelve option texts changed)",
+  "dup": "dup_answers.py -> 50 duplicate groups across 221 files, none of them in this file; Q8 and Q9 share Bhanumati by design, one asking the novelist and the other the novel",
+  "superlatives": "Four titles failed the source test: father of modern Assamese literature, father of modern Assamese prose, first editor of Jonaki, and Chihna Yatra. The prose title is the trap, because the literature page gives it to Bhattadeva",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 0,
+    "fixed": 25,
+    "already_correct": 17,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "question_level_fixes": 8,
+    "explanation_rewrites": 25,
+    "total_corrections": 33,
+    "language_fixes": 0,
+    "rebalanced": 1,
+    "note": "No key was flatly wrong in this file. The damage was in the framing: four titles the corpus writer supplied that no article carries, and the father of Assamese prose is Bhattadeva, not Hemchandra Barua."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua - 'Commonly known as the father of the Assamese short story'; 'Jugasamrat Sahityarathi Lakshminath Bezbarua'",
+    "https://en.wikipedia.org/wiki/Sankardev - 'He also began composing the Kirtana ghosha'; 'fountainhead of the Ankiya naat'",
+    "https://en.wikipedia.org/wiki/Madhavdev - 'author of the holy Naam Ghosa'",
+    "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala - 'popularly called the Rupkonwar of Assamese culture'",
+    "https://en.wikipedia.org/wiki/Bishnu_Prasad_Rabha - 'affectionately call him Kalaguru'",
+    "https://en.wikipedia.org/wiki/Gunabhiram_Barua - 'Arunodoi, the first Assamese newspaper'; 'The first social drama in Assamese - Ramnabami-Natak - was written by Gunabhiram in 1857'",
+    "https://en.wikipedia.org/wiki/Orunodoi - 'first Assamese-language magazine published monthly from Sibsagar, Assam, in 1846'",
+    "https://en.wikipedia.org/wiki/Hemchandra_Barua - 'compiler of the first exhaustive Assamese dictionary Hemkosh'; 'Bhaxar Oja'; 'Oxiomiya Byakoron (Assamese grammar) (1859)'",
+    "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah - 'Bhanumati (novel) (1890), the first Assamese novel'; first president of Asam Sahitya Sabha",
+    "https://en.wikipedia.org/wiki/Madhava_Kandali - 'notable_works = Saptakanda Ramayana'; 'Pre-Shankardev era'",
+    "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha - 'formation = 1917-12-26'; 'The first president ... was Padmanath Gohain Baruah'",
+    "https://en.wikipedia.org/wiki/Jonaki_(magazine) - 'published from Calcutta in 1889'; 'first edition is believed to have been put out on 9 February 1889'; 'publisher = Chandra Kumar Agarwala'",
+    "https://en.wikipedia.org/wiki/Phani_Sarma - 'Natasurjya' in the Tezpur Trimurty Udyan list",
+    "https://en.wikipedia.org/wiki/Assamese_literature - 'Bhattadeva ... father of Assamese prose'; '9-10th century in the Charyapada'",
+    "https://en.wikipedia.org/wiki/Charyapada - 8th to 11th century on Sankrityayan, 10th to 12th on Chatterji",
+    "https://en.wikipedia.org/wiki/Anandaram_Dhekial_Phukan - 'A few remarks on Assamese language, in English in 1855'",
+    "https://en.wikipedia.org/wiki/Rajanikanta_Bordoloi - 'notable_works = Miri Jiyori (1894)'",
+    "https://en.wikipedia.org/wiki/Ankia_Naat - 'The invention of the Ankia Naat is usually attributed to ... Srimanta Sankardeva'"
+  ],
+  "verification": {
+    "method": "Each question went to the writer's own page before anything was written. Four titles the corpus had invented came out, and one title was reassigned to the right man, Bhattadeva.",
+    "unverified": 4,
+    "contested": 0,
+    "detail": "audit/report-batch-264.md",
+    "open_items": [
+      "The exact phrase father of modern Assamese literature is not in any article; the short story title is.",
+      "The father of Assamese prose is Bhattadeva, so any future question using that title for Hemchandra Barua is wrong.",
+      "Chihna Yatra has no article, so no question can rest on it."
+    ]
+  }
+}

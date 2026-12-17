@@ -1,0 +1,196 @@
+{
+  "batch": 264,
+  "file": "data/mock-test/gk/assam-literature/set-1.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Every question was matched to the writer's own page first. That is how the prose title surfaced: the Assamese literature page gives the father of Assamese prose to Bhattadeva, not to Hemchandra Barua.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 17,
+    "definitional_or_general": 0,
+    "no_source_found": 4,
+    "corrected": 8,
+    "contested": 0,
+    "note": "No key was flatly wrong this time, but four titles were: father of modern Assamese literature, father of modern Assamese prose, the first editor of Jonaki, and Chihna Yatra as a Sankardev play. The prose title is the dangerous one, because the real father of Assamese prose is Bhattadeva."
+  },
+  "corrected": [
+    {
+      "q": 0,
+      "was": "\"Who is regarded as the father of modern Assamese literature?\" answered Lakshminath Bezbaroa",
+      "now": "\"Which Assamese writer is commonly known as the father of the Assamese short story?\" answered Lakshminath Bezbaroa",
+      "why": "No page gives Bezbaroa that exact title. His article says \"Commonly known as the father of the Assamese short story\" and puts him in the Jonaki trinity that \"laid the foundation for modern Assamese literature\". The stem now uses the sourced phrase.",
+      "source": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua"
+    },
+    {
+      "q": 14,
+      "was": "\"Who wrote the first Assamese drama Ram-Navami?\" answered Gunabhiram Barua",
+      "now": "\"Who wrote Ramnabami-Natak, the first social drama in Assamese, in 1857?\" answered Gunabhiram Barua",
+      "why": "The play is called Ramnabami-Natak and the article calls it the first social drama: \"The first social drama in Assamese - Ramnabami-Natak - was written by Gunabhiram in 1857\".",
+      "source": "https://en.wikipedia.org/wiki/Gunabhiram_Barua"
+    },
+    {
+      "q": 17,
+      "was": "\"Who is considered the father of modern Assamese prose?\" answered Hemchandra Baruah",
+      "now": "\"Which Assamese writer was known by the pseudonym Bhaxar Oja?\" answered Hemchandra Baruah",
+      "why": "The Assamese literature article gives the father of Assamese prose to Bhattadeva, not to Hemchandra Barua. Barua's own article says he \"was known by pseudonym Bhaxar Oja for his immense contributions towards foundation of modern Assamese language\", so the stem now asks the pseudonym.",
+      "source": "https://en.wikipedia.org/wiki/Hemchandra_Barua"
+    },
+    {
+      "q": 18,
+      "was": "\"The Charyapada dates back to which period?\" answered 8th-12th century AD",
+      "now": "\"The Charyapada, the earliest specimen of Assamese, is generally dated to which span?\" answered 8th-12th century AD",
+      "why": "The Charyapada article gives 8th to 11th century on Sankrityayan and 10th to 12th on Chatterji, so the span is supported; the stem now says specimen of Assamese, which the language article states.",
+      "source": "https://en.wikipedia.org/wiki/Charyapada"
+    },
+    {
+      "q": 19,
+      "was": "\"Who wrote A Few Remarks on the Assamese Language and on Vernacular Education in Assam?\" answered Anandaram Dhekial Phukan",
+      "now": "\"Which Assamese reformer published the English book A few remarks on Assamese language in 1855?\" answered Anandaram Dhekial Phukan",
+      "why": "The Anandaram Dhekial Phukan article gives the shorter title and the year: \"He published another book, A few remarks on Assamese language, in English in 1855\". The long title with Vernacular Education is in no article, so the stem uses the sourced one.",
+      "source": "https://en.wikipedia.org/wiki/Anandaram_Dhekial_Phukan"
+    },
+    {
+      "q": 20,
+      "was": "\"Who was the first editor of the magazine Jonaki?\" answered Chandra Kumar Agarwala",
+      "now": "\"Jonaki's first issue is believed to have appeared on which date?\" answered 9 February 1889",
+      "why": "The Jonaki article lists Chandra Kumar Agarwala as publisher and first in its editors list, but never calls him the first editor. It does say the first edition \"is believed to have been put out on 9 February 1889\", so the question now asks the date and the options became dates.",
+      "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+    },
+    {
+      "q": 21,
+      "was": "\"Which work of Madhava Kandali was praised by Srimanta Sankardev?\" answered Saptakanda Ramayana",
+      "now": "\"Madhava Kandali is one of the renowned poets of which era?\" answered The pre-Sankardev era",
+      "why": "The praise by Sankardev is in no article. The Kandali page says \"He is one of the renowned poets pertaining to the Pre-Shankardev era\", so the question now asks the era and the options became periods.",
+      "source": "https://en.wikipedia.org/wiki/Madhava_Kandali"
+    },
+    {
+      "q": 23,
+      "was": "\"Which of the following is an Ankiya Naat composed by Srimanta Sankardev?\" answered Chihna Yatra",
+      "now": "\"The invention of the Ankia Naat is usually attributed to which saint?\" answered Srimanta Sankardev",
+      "why": "Chihna Yatra is in no article. The Ankia Naat article says \"The invention of the Ankia Naat is usually attributed to the medieval saint and social reformer Srimanta Sankardeva\", so the question now asks the attribution and the options became names.",
+      "source": "https://en.wikipedia.org/wiki/Ankia_Naat"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 1,
+      "answer": "Lakshminath Bezbaroa",
+      "note": "\"Jugasamrat Sahityarathi Lakshminath Bezbarua\"",
+      "source": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua"
+    },
+    {
+      "q": 2,
+      "answer": "Srimanta Sankardev",
+      "note": "\"He also began composing the Kirtana ghosha\"",
+      "source": "https://en.wikipedia.org/wiki/Sankardev"
+    },
+    {
+      "q": 3,
+      "answer": "Madhavdev",
+      "note": "\"He is the author of the holy Naam Ghosa\"",
+      "source": "https://en.wikipedia.org/wiki/Madhavdev"
+    },
+    {
+      "q": 4,
+      "answer": "Jyoti Prasad Agarwala",
+      "note": "\"popularly called the Rupkonwar of Assamese culture\"",
+      "source": "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala"
+    },
+    {
+      "q": 5,
+      "answer": "Bishnu Prasad Rabha",
+      "note": "\"the people of Assam affectionately call him Kalaguru\"",
+      "source": "https://en.wikipedia.org/wiki/Bishnu_Prasad_Rabha"
+    },
+    {
+      "q": 6,
+      "answer": "Orunodoi",
+      "note": "\"Arunodoi, the first Assamese newspaper, published by American missionaries\"; \"first Assamese-language magazine\"",
+      "source": "https://en.wikipedia.org/wiki/Gunabhiram_Barua"
+    },
+    {
+      "q": 7,
+      "answer": "Hemchandra Baruah",
+      "note": "\"compiler of the first exhaustive Assamese dictionary Hemkosh\"",
+      "source": "https://en.wikipedia.org/wiki/Hemchandra_Barua"
+    },
+    {
+      "q": 8,
+      "answer": "Padmanath Gohain Baruah",
+      "note": "\"Bhanumati (novel) (1890), the first Assamese novel\"",
+      "source": "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah"
+    },
+    {
+      "q": 9,
+      "answer": "Bhanumati",
+      "note": "\"Bhanumati (novel) (1890), the first Assamese novel\"",
+      "source": "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah"
+    },
+    {
+      "q": 10,
+      "answer": "1846",
+      "note": "\"published monthly from Sibsagar, Assam, in 1846\"",
+      "source": "https://en.wikipedia.org/wiki/Orunodoi"
+    },
+    {
+      "q": 11,
+      "answer": "Madhava Kandali",
+      "note": "\"notable_works = Saptakanda Ramayana\"",
+      "source": "https://en.wikipedia.org/wiki/Madhava_Kandali"
+    },
+    {
+      "q": 12,
+      "answer": "Padmanath Gohain Baruah",
+      "note": "\"The first president of Asam Sahitya Sabha was Padmanath Gohain Baruah\"",
+      "source": "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha"
+    },
+    {
+      "q": 13,
+      "answer": "1917",
+      "note": "\"| formation = 1917-12-26\"; \"founded in December 1917\"",
+      "source": "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha"
+    },
+    {
+      "q": 15,
+      "answer": "Calcutta (Kolkata)",
+      "note": "\"published from Calcutta in 1889\"",
+      "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+    },
+    {
+      "q": 16,
+      "answer": "Phani Sarma",
+      "note": "Trimurty Udyan names \"Phani Sarma|Natasurjya Phani Sarmah\"",
+      "source": "https://en.wikipedia.org/wiki/Tezpur"
+    },
+    {
+      "q": 22,
+      "answer": "Rajanikanta Bordoloi",
+      "note": "\"notable_works = Miri Jiyori (1894)\"",
+      "source": "https://en.wikipedia.org/wiki/Rajanikanta_Bordoloi"
+    },
+    {
+      "q": 24,
+      "answer": "Hemchandra Baruah",
+      "note": "\"Oxiomiya Byakoron (Assamese grammar) (1859)\"",
+      "source": "https://en.wikipedia.org/wiki/Hemchandra_Barua"
+    }
+  ],
+  "unverified": [
+    {
+      "q": 0,
+      "note": "The exact title father of modern Assamese literature is not stated; father of the Assamese short story is."
+    },
+    {
+      "q": 17,
+      "note": "The father of Assamese prose is Bhattadeva in the literature article; Hemchandra Barua is Bhaxar Oja."
+    },
+    {
+      "q": 20,
+      "note": "The Jonaki page gives Chandra Kumar Agarwala as publisher, not as first editor."
+    },
+    {
+      "q": 23,
+      "note": "Chihna Yatra is in no article; the invention of the Ankia Naat is attributed to Sankardev."
+    }
+  ]
+}
