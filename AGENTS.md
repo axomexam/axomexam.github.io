@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 257 (batches 1 to 269) |
-| Left | 82 GK files, 2,050 questions (then 1,037 non-GK files) |
-| Questions scanned | 11,391 |
-| Wrong answers fixed | 621 |
+| Audited with a ledger | 258 (batches 1 to 270) |
+| Left | 81 GK files, 2,025 questions (then 1,037 non-GK files) |
+| Questions scanned | 11,416 |
+| Wrong answers fixed | 622 |
 | Structural fixes (answer text did not match its option) | 3,179 |
-| Explanations improved | 9,270 |
-| Next file, alphabetically | `data/mock-test/gk/assam-literature/set-15.json` |
+| Explanations improved | 9,295 |
+| Next file, alphabetically | `data/mock-test/gk/assam-literature/set-16.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,24 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 270, modern novelists and poets, where the titles are mostly invisible
+
+Thirteen titles in set-15.json have no article at all: Manomati, Surujmukhir Swapna,
+Antareep, Kesa Pator Kapani, Aai, Patmugi, Priyambada, Kavitar Rupal, Sesa Basanta,
+Sonali Samay, Dandua Droh. The way through is the author page, which usually lists a few
+works and an award or two. That gave Kanthahar (1961) for Malik, Edhani Mahir Hahi for
+Mahim Bora's 2001 award, Pita Putra for Homen Borgohain's 1978 award, Kanchan Baruah as
+Bhubanmohan's pen name, and Dawor Aru Nai in Jogesh Das's infobox.
+
+Two poets are called Nilmani Phukan. The Jnanpith for 2020 is the junior's; the senior,
+1880 to 1978, is Bagmibor and shares the name, so both option texts now say Junior and
+Senior. The junior page is at Nilmani_Phookan_Jr.
+
+Epithets that do hold with a quote: Agnikobi for Kamalakanta Bhattacharya, Bihogi Kobi
+for Raghunath Choudhary, Sugandi Pakhilaar Kobi for Hiren Bhattacharyya, Bagmibor for
+Nilmoni Phukan Senior, the Walter Scott of Assam and Upanyash Samrat for Rajanikanta
+Bordoloi.
 
 ### Batch 269, the modern era, and a first that two pages disagree on
 
