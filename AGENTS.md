@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 241 (batches 1 to 253) |
-| Left | 98 GK files, 2,450 questions (then 1,037 non-GK files) |
-| Questions scanned | 10,991 |
-| Wrong answers fixed | 594 |
+| Audited with a ledger | 242 (batches 1 to 254) |
+| Left | 97 GK files, 2,425 questions (then 1,037 non-GK files) |
+| Questions scanned | 11,016 |
+| Wrong answers fixed | 596 |
 | Structural fixes (answer text did not match its option) | 3,179 |
-| Explanations improved | 8,870 |
-| Next file, alphabetically | `data/mock-test/gk/assam-history/set-11.json` |
+| Explanations improved | 8,895 |
+| Next file, alphabetically | `data/mock-test/gk/assam-history/set-12.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,28 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 254, the Tang embassy Wikipedia does not have
+
+Two questions in this set rested on Bhaskaravarman's embassies to Tang China. I
+searched every cached article for Taizong, Tai-tsung and Tang court: the only hit is
+Xuanzang studying at Chang'an under Taizong. Neither the Kamarupa nor the
+Bhaskaravarman article records an embassy, so both answers were unsourced, even
+though Assam GK books all print the story.
+
+Q17 was rebuilt on Samudragupta's Allahabad pillar inscription, which the Kamarupa
+article says lists Kamarupa as a frontier kingdom. Q20 was rebuilt on the Narakasura
+article's line that Pragjyotisha appears in the Mahabharata and the Ramayana with
+Naraka, Bhagadatta and Vajradatta. Both keys moved, neither question was removed.
+
+Q13 had merged two different records as "Apsad (Nidhanpur)". No article covers an
+Apsad inscription, so the stem now uses only Nidhanpur, whose article says the grant
+renews land given by Bhaskaravarman's great-great-grandfather Bhutivarman.
+
+Q12 is worth recording because it looked wrong and was right. The Kamarupa article
+gives the ashwamedha to Narayanavarma and Bhutivarman, but the Varman dynasty
+article says outright that "Mahendravarman (470-494) performed two horse
+sacrifices", which is what the stem asked.
 
 ### Batch 253, an answer that printed itself and a protégé in place of a practice
 

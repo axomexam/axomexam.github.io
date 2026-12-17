@@ -1,0 +1,184 @@
+{
+  "batch": 254,
+  "file": "data/mock-test/gk/assam-history/set-11.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Each inscription, dynasty and boundary claim was checked against its own article, and the two China-related answers were searched for across the whole cached corpus before being treated as unverifiable.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 21,
+    "definitional_or_general": 0,
+    "no_source_found": 2,
+    "corrected": 4,
+    "contested": 0,
+    "note": "Two answers depended on a Tang embassy that no article records, and both were rebuilt: one on Samudragupta's Allahabad pillar inscription, the other on the Mahabharata mention of Naraka, Bhagadatta and Vajradatta. One stem merged two different inscriptions, and one used a spelling of the Mlechchha capital that the source does not use."
+  },
+  "corrected": [
+    {
+      "q": 17,
+      "was": "\"Bhaskaravarman exchanged diplomatic missions with which Chinese emperor?\" answered Tai-tsung of the Tang",
+      "now": "\"Whose Allahabad pillar inscription mentions Kamarupa as a frontier kingdom?\" answered Samudragupta",
+      "why": "The Kamarupa and Bhaskaravarman articles never mention a Tang embassy; the only Taizong mention in the corpus is Xuanzang studying at Chang'an. The Allahabad pillar inscription of Samudragupta does list Kamarupa, so the question was rebuilt on that and the key moved from Tai-tsung to Samudragupta.",
+      "source": "https://en.wikipedia.org/wiki/Kamarupa"
+    },
+    {
+      "q": 20,
+      "was": "\"Which Chinese source mentions the visit of a Kamarupa embassy along with that of Harshavardhana?\" answered Chinese dynastic records of the Tang period",
+      "now": "\"In which text are the mythical kings Naraka, Bhagadatta and Vajradatta of Pragjyotisha mentioned?\" answered the Mahabharata",
+      "why": "No article records a Kamarupa embassy in the Chinese dynastic records. The Narakasura article does say Pragjyotisha is mentioned in the Mahabharata and the Ramayana with those three kings, so the question was rebuilt on that and the key moved to the Mahabharata.",
+      "source": "https://en.wikipedia.org/wiki/Narakasura"
+    },
+    {
+      "q": 13,
+      "was": "\"Which Kamarupa king's reign is dated with the help of the Apsad (Nidhanpur) inscription?\" answered Bhaskaravarman",
+      "now": "\"The Nidhanpur copperplate inscription, which helps date his reign, renews a grant first made by which king's great-great-grandfather?\" answered Bhaskaravarman",
+      "why": "The stem treated Apsad and Nidhanpur as the same record, and no article covers an Apsad inscription. The Nidhanpur article does say the grant of Bhaskaravarman renews land given by his great-great-grandfather Bhutivarman, which is how the reign is fixed.",
+      "source": "https://en.wikipedia.org/wiki/Nidhanpur_copperplate_inscription"
+    },
+    {
+      "q": 23,
+      "was": "\"The capital of the Mlechchha rulers, Haruppeswara, is identified with which modern town?\" answered Tezpur",
+      "now": "\"The capital of the Mlechchha rulers, Harruppesvar, is identified with which modern town?\" answered Tezpur",
+      "why": "The Mlechchha infobox spells the capital Harruppesvar and identifies it with present-day Tezpur; the spelling was aligned with the source.",
+      "source": "https://en.wikipedia.org/wiki/Mlechchha_dynasty"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Kamarupa",
+      "note": "\"(along with Davaka) the first historical kingdom of Assam\"",
+      "source": "https://en.wikipedia.org/wiki/Kamarupa"
+    },
+    {
+      "q": 1,
+      "answer": "Allahabad pillar inscription of Samudragupta",
+      "note": "\"The term 'Kamarupa' first appears in the Allahabad pillar inscription of Samudragupta\"",
+      "source": "https://en.wikipedia.org/wiki/Kamarupa"
+    },
+    {
+      "q": 2,
+      "answer": "Central Assam (Nagaon region)",
+      "note": "\"located in current central region of Assam\"; \"identified with the Davaka region of Nagaon district\"",
+      "source": "https://en.wikipedia.org/wiki/Davaka_kingdom"
+    },
+    {
+      "q": 3,
+      "answer": "Mahiranga Danava",
+      "note": "\"the first legendary line of rulers in Pragjyotisha, established by Mahiranga Danava\"",
+      "source": "https://en.wikipedia.org/wiki/Danava_dynasty"
+    },
+    {
+      "q": 4,
+      "answer": "Narakasura",
+      "note": "\"the founding ruler of the legendary Bhauma dynasty of Pragjyotisha\"",
+      "source": "https://en.wikipedia.org/wiki/Narakasura"
+    },
+    {
+      "q": 5,
+      "answer": "Bhumi (the Earth goddess)",
+      "note": "\"| relatives = Bhumi (mother)\"; \"he was the son of Bhumi\"",
+      "source": "https://en.wikipedia.org/wiki/Narakasura"
+    },
+    {
+      "q": 6,
+      "answer": "Narakasura",
+      "note": "Bhauma table \"Bhagadatta | son of Naraka\"",
+      "source": "https://en.wikipedia.org/wiki/Bhauma_dynasty"
+    },
+    {
+      "q": 7,
+      "answer": "Narakasura",
+      "note": "\"said to have established the kingdom of Pragjyotisha after overthrowing ... Ghatakasura\"; Pragjyotishapura named as the capital with Naraka",
+      "source": "https://en.wikipedia.org/wiki/Narakasura"
+    },
+    {
+      "q": 8,
+      "answer": "Astrology and astronomy",
+      "note": "Navagraha planet worship and \"ancient research on astronomy and astrology lends weight to the origin of its name\"",
+      "source": "https://en.wikipedia.org/wiki/Pragjyotishpura"
+    },
+    {
+      "q": 9,
+      "answer": "Kalika Purana",
+      "note": "\"The boundaries of Pragjyotisha-Kamarupa are clearly indicated ... the Kalika Purana ... supports the above late tradition\"",
+      "source": "https://en.wikipedia.org/wiki/Kamarupa"
+    },
+    {
+      "q": 10,
+      "answer": "Nilachal Hill, Guwahati",
+      "note": "\"discovered in the north-eastern slopes of the Nilachal Hills (called Umachal), near Guwahati city\"",
+      "source": "https://en.wikipedia.org/wiki/Umachal_rock_inscription"
+    },
+    {
+      "q": 11,
+      "answer": "Mahendravarman",
+      "note": "\"the named Surendravarman with Mahendravarman\"; Surendra and Mahendra both indicate Indra",
+      "source": "https://en.wikipedia.org/wiki/Umachal_rock_inscription"
+    },
+    {
+      "q": 12,
+      "answer": "Mahendravarman",
+      "note": "\"Mahendravarman (470-494) performed two horse sacrifices and the status of Kamarupa as an independent state remained unimpaired\"",
+      "source": "https://en.wikipedia.org/wiki/Varman_dynasty"
+    },
+    {
+      "q": 14,
+      "answer": "Brahmins",
+      "note": "\"a renewal of a land grant to Brahmins\"; \"more than two hundred vaidika brahmanas belonging to 56 gotras\"",
+      "source": "https://en.wikipedia.org/wiki/Nidhanpur_copperplate_inscription"
+    },
+    {
+      "q": 15,
+      "answer": "Susthitavarman",
+      "note": "Bhaskaravarman restored Varman rule after his father Susthitavarman was defeated",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 16,
+      "answer": "Si-yu-ki (Records of the Western Regions)",
+      "note": "\"Si-Yu-Ki: Buddhist Records of the Western World\"; \"titled the Records of the Western Regions\"",
+      "source": "https://en.wikipedia.org/wiki/Xuanzang"
+    },
+    {
+      "q": 18,
+      "answer": "Banabhatta",
+      "note": "Harshacharita infobox \"| author = Banabhatta\"",
+      "source": "https://en.wikipedia.org/wiki/Harshacharita"
+    },
+    {
+      "q": 19,
+      "answer": "The hills near Sadiya",
+      "note": "\"Karatoya River in the west ... Sadiya in the east\"",
+      "source": "https://en.wikipedia.org/wiki/Kamarupa"
+    },
+    {
+      "q": 21,
+      "answer": "Mlechchha dynasty",
+      "note": "\"after the fall of the Varman dynasty\"",
+      "source": "https://en.wikipedia.org/wiki/Mlechchha_dynasty"
+    },
+    {
+      "q": 22,
+      "answer": "Salastambha",
+      "note": "The Mlechchha line is named after Salastambha, who founded it",
+      "source": "https://en.wikipedia.org/wiki/Mlechchha_dynasty"
+    },
+    {
+      "q": 24,
+      "answer": "Sanskrit",
+      "note": "\"The fragmentary Nagajari-Khanikargaon rock inscription, written in Sanskrit\"; Sanskrit as the official language",
+      "source": "https://en.wikipedia.org/wiki/Kamarupa"
+    }
+  ],
+  "unverified": [
+    {
+      "q": 17,
+      "note": "No article mentions Bhaskaravarman exchanging missions with Tai-tsung."
+    },
+    {
+      "q": 20,
+      "note": "No article records a Kamarupa embassy in the Tang dynastic records."
+    }
+  ]
+}
