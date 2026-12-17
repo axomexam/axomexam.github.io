@@ -7089,6 +7089,22 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
 
+### The source-entry gate, added after batch 246
+
+Batch 246 shipped a verified file with 21 confirmed entries against 22 uncorrected
+questions: Q3 (Buranjis) had no source line at all. Nothing in the six checks
+looked at that, because the gate reads the questions and the crosschecks read the
+stems, while the verified file was only ever read by a human.
+
+`audit/verified_coverage.py` closes it. It reads the verified file for a batch and
+fails if any question index is missing from `confirmed` plus `corrected`. Tested
+both ways on batch 246: removing the Q3 entry makes it exit 1 with `missing=[3]`,
+restoring it passes. It skips older verified files that carry no per-question
+record, and `--all --since 242` checks every batch written since the per-question
+discipline started.
+
+Run it as step 10 of the batch checklist in `audit/RULES.md`.
+
 ### Batch 246, a title no article carries
 
 Assam-history set 3 has no wrong answer at all, but three stems claimed titles

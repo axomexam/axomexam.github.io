@@ -109,6 +109,9 @@ python3 audit/coverage.py --check
 
 # 9. prove nothing was removed (R54) — same file counts, same option counts
 python3 audit/no_removal.py --file <path> --base HEAD
+
+# 10. prove every question in the file has a source entry in its verified file
+python3 audit/verified_coverage.py <path> --check
 ```
 
 Do not close a batch with the gate failing. Do not report a batch from memory —
