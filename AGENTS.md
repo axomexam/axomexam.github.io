@@ -7063,7 +7063,7 @@ Rights, Vitamins, SI Units). The subject list is flat — one small card per
 name, no category/sub-category tree. Subjects without notes show a dashed
 "Soon" card and get no page, so no thin pages are published.
 
-## Session record — 16 December 2026, batches 175 to 286 and the rules learned
+## Session record — 16 December 2026, batches 175 to 287 and the rules learned
 
 This section is the handoff. A new session should read this before touching
 `data/content/gk/`. The table below is kept current; the rules and the open
@@ -7074,18 +7074,18 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 286 (batches 1 to 286) |
-| Left | 65 GK files, 1,625 questions |
-| Questions scanned | 11,816 |
+| Audited with a ledger | 287 (batches 1 to 287) |
+| Left | 64 GK files, 1,600 questions |
+| Questions scanned | 11,841 |
 | Wrong answers fixed | 662, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,248 |
-| Explanations improved | 9,695 |
+| Structural fixes (answer text did not match its option) | 3,250 |
+| Explanations improved | 9,720 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/economics/set-5.json` |
+| Next file, alphabetically | `data/mock-test/gk/economics/set-6.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7094,6 +7094,29 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 287, correct answers inside false premises
+
+economics/set-5.json had no wrong answer either, but two stems asserted things the pages
+do not say. "Largest industry of Assam in terms of employment" has no source: Economy of
+Assam only says agriculture employs 69 per cent of the workforce, and Assam tea gives a
+production superlative, "the world's largest tea-growing region by production", which the
+stem now asks for. "The World Bank is also known as IBRD" is exam shorthand and false as
+written: the World Bank page says the term refers to the IBRD and IDA together, and IBRD
+is one of five group bodies. The stem now asks what the Bank began as in 1944.
+
+Both were fixed by narrowing the stem, not by changing the key. A correct answer inside a
+false premise is still a bad question, and the fix is to make the premise true rather than
+to delete the question.
+
+NEDFi has no Wikipedia article, only a red link on the MDoNER page. The headquarters
+answer survives on the Guwahati page, which names "NEDFi House" in Dispur. When a topic
+has no article, look for the institution named inside a city or ministry page before
+declaring no source.
+
+Acronym-only explanations keep failing the off-topic advisory. mentions() ignores words
+under five letters, so "the IMF" proves nothing about a question whose answer is
+"International Monetary Fund". Write the full name once.
 
 ### Batch 286, the first clean file, and where the Indian deficit wording lives
 

@@ -1,0 +1,87 @@
+{
+  "batch": 287,
+  "file": "data/mock-test/gk/economics/set-5.json",
+  "subject": "GK — Economics",
+  "questions": 25,
+  "checked_on": "2026-12-16",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 0,
+    "fixed": 25,
+    "already_correct": 25,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 2,
+    "question_level_fixes": 2,
+    "explanation_rewrites": 25,
+    "total_corrections": 32,
+    "language_fixes": 5,
+    "rebalanced": 1,
+    "high_risk_answers": 25,
+    "contested": 0,
+    "no_source_found": 0,
+    "note": "No wrong answer. Two stems asserted more than the sources support: 'largest industry of Assam in terms of employment' and 'World Bank also known as IBRD'. Both were rebuilt on sourced facts with the key unchanged. Five acronym options got Assamese text, 25 explanations were rewritten, and the spread was rebalanced from A9 B5 C9 D2 to A7 B6 C6 D6."
+  },
+  "factual": [],
+  "structural": [
+    {
+      "q": 5,
+      "fix": "stem: 'largest industry of Assam (in terms of employment)' -> 'Which industry makes Assam the world's largest growing region by production?'"
+    },
+    {
+      "q": 12,
+      "fix": "stem: 'The World Bank is also known by which other name?' -> 'The World Bank began in 1944 as which institution, still its main lending arm?'"
+    },
+    {
+      "q": 0,
+      "fix": "options SEBI, SBI, NPCI given Assamese text"
+    },
+    {
+      "q": 19,
+      "fix": "options WTO and RBI given Assamese text"
+    }
+  ],
+  "gate": {
+    "result": "PASS",
+    "clean": 25,
+    "failing": 0,
+    "advisory": 0
+  },
+  "crosscheck": {
+    "A": 0,
+    "C": 0,
+    "E": 0,
+    "F": 0
+  },
+  "positions": {
+    "before": {
+      "A": 9,
+      "B": 5,
+      "C": 9,
+      "D": 2,
+      "longest_run": 4,
+      "result": "FAIL"
+    },
+    "after": {
+      "A": 7,
+      "B": 6,
+      "C": 6,
+      "D": 6,
+      "longest_run": 1,
+      "result": "PASS"
+    }
+  },
+  "parity": {
+    "en": 25,
+    "as": 25
+  },
+  "removal": "PASS - no question and no option removed since HEAD",
+  "verified_file": "audit/verified-economics-set-5.json",
+  "report": "audit/report-batch-287.md",
+  "notes": [
+    "A production superlative replaced an employment superlative that no page supports.",
+    "IBRD is a part of the World Bank, not a synonym for it; the stem was narrowed rather than the answer changed.",
+    "NEDFi has no article, so the Guwahati page (NEDFi House in Dispur) is the source.",
+    "Off-topic advisory fires when the explanation uses only an acronym: 'IMF' is not enough, 'International Monetary Fund' is."
+  ]
+}
