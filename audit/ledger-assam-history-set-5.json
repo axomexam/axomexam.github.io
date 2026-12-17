@@ -1,0 +1,56 @@
+{
+  "batch": 248,
+  "file": "data/mock-test/gk/assam-history/set-5.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0). The file arrived with 19 of 25 failing on explanation codes; my first pass then tripped four as_tautology codes and one year_conflict (1972-73 against 1973), all fixed by lengthening the Assamese and repeating the 1972-73 form",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> PASS (A 6/24%, B 6/24%, C 6/24%, D 7/28%, run 1) after one --rebalance; the file arrived with a run of 5",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed; two option texts changed on Q9 and Q22)",
+  "dup": "dup_answers.py -> no group touches this file",
+  "superlatives": "Two exclusivity claims were tested, the first phase of the Moamoria rebellion suppressed by Welsh and the first Chief Commissioner of Assam. The Welsh one held; the Chief Commissioner one could not be sourced and was rebuilt. Run with --dir data/mock-test/gk --glob '**/*.json'",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 1,
+    "fixed": 25,
+    "already_correct": 22,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "question_level_fixes": 3,
+    "explanation_rewrites": 25,
+    "total_corrections": 28,
+    "language_fixes": 0,
+    "rebalanced": 1,
+    "note": "Bamuni Konwar was identified as the wrong king, and the right king was not among the options, so one option text was replaced. The 1874 chief commissioner could not be sourced at all and the question was rebuilt on David Scott. All 25 explanations rewritten."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Pragjyotishpura - 'now deemed to be a region within modern Guwahati ... capital of the Varman dynasty'",
+    "https://en.wikipedia.org/wiki/Bhagadatta - 'fought for the Kauravas in the Kurukshetra War'",
+    "https://en.wikipedia.org/wiki/Madan_Kamdev - 'an archaeological site in Baihata Chariali, Kamrup, Assam'",
+    "https://en.wikipedia.org/wiki/Kamakhya_Temple - '| location = Nilachal Hill, Guwahati'; 'the site of the Ambubachi Mela'",
+    "https://en.wikipedia.org/wiki/Sulikpha - 'known by the Hindu name Ratnadhwaj Singha, and also referred to as the Lora Raja'",
+    "https://en.wikipedia.org/wiki/Sudangpha - 'He was popularly known as Bamuni Konwar (Brahman prince) because of his upbringing in a Brahman's house'",
+    "https://en.wikipedia.org/wiki/Ahom_dynasty - 'The rule of the last such house, Tungkhungiya, was established by Gadadhar Singha (1681-1696)'",
+    "https://en.wikipedia.org/wiki/Gaurinath_Singha - 'The small expeditionary force under Captain Welsh showed great effectiveness in suppressing many rebellious activities'",
+    "https://en.wikipedia.org/wiki/Moamoria_rebellions - 'the adherents of the Vaishnavite Mayamara Satra'",
+    "https://en.wikipedia.org/wiki/Tirot_Sing - 'David Scott, the agent to the British Governor-General for the Northern Territory'",
+    "https://en.wikipedia.org/wiki/Assam_Province - 'Shillong was chosen as the capital of the Non-Regulation Province of Assam in September 1874'",
+    "https://en.wikipedia.org/wiki/Dispur - 'It became the capital in 1973'",
+    "https://en.wikipedia.org/wiki/Assam_Accord - 'Prafulla Kumar Mahanta, President, All Assam Students Union'",
+    "https://en.wikipedia.org/wiki/Nellie_massacre - 'on the morning of 18 February 1983'",
+    "https://en.wikipedia.org/wiki/Mizoram - 'Mizoram became a union territory in 1972'",
+    "https://en.wikipedia.org/wiki/Muhammed_Saadulah - 'the 1st Prime Minister of Assam in British India from 1937 to 1946'",
+    "https://en.wikipedia.org/wiki/1947_Sylhet_referendum - 'most of the Sylhet District joined East Pakistan'"
+  ],
+  "verification": {
+    "method": "Every place and reign was checked against its own article, and the 1874 chief commissioner claim was tested against the Assam Province list, which does not name him.",
+    "unverified": 1,
+    "contested": 0,
+    "detail": "audit/report-batch-248.md",
+    "open_items": [
+      "R. H. Keatinge, the first Chief Commissioner of Assam in 1874, has no Wikipedia article or mention, so that fact cannot be used under the Wikipedia-only rule."
+    ]
+  }
+}

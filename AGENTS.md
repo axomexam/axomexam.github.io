@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 235 (batches 1 to 247) |
-| Left | 104 GK files, 2,600 questions (then 1,037 non-GK files) |
-| Questions scanned | 10,841 |
-| Wrong answers fixed | 587 |
+| Audited with a ledger | 236 (batches 1 to 248) |
+| Left | 103 GK files, 2,575 questions (then 1,037 non-GK files) |
+| Questions scanned | 10,866 |
+| Wrong answers fixed | 588 |
 | Structural fixes (answer text did not match its option) | 3,177 |
-| Explanations improved | 8,720 |
-| Next file, alphabetically | `data/mock-test/gk/assam-history/set-5.json` |
+| Explanations improved | 8,745 |
+| Next file, alphabetically | `data/mock-test/gk/assam-history/set-6.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,24 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 248, Bamuni Konwar was not Rajeswar
+
+Q9 gave Bamuni Konwar as Suremphaa, Rajeswar Singha. The Sudangpha article says
+"He was popularly known as Bamuni Konwar (Brahman prince) because of his upbringing
+in a Brahman's house", and the Ahom dynasty article repeats it for Sudangpha
+(1397-1407). Sudangpha was not among the four options, so the option that held the
+wrong king was rewritten to Sudangpha and the key stayed in its slot.
+
+Q13 asked for the first Chief Commissioner of Assam in 1874, answered R. H.
+Keatinge. No Wikipedia page or mention exists for him, and the Assam Province list
+of chief commissioners starts at 1889 with James Wallace Quinton. The question was
+rebuilt on David Scott, whom the Tirot Sing article names as "the agent to the
+British Governor-General for the Northern Territory". A fact that cannot be
+sourced does not stay in the bank just because it is probably true.
+
+Q22 carried "Sir Muhammad Saadulla"; the article's full name is Sir Syed Muhammad
+Saadulla, so the option text now matches.
 
 ### Batch 247, the Governor who was the son
 
