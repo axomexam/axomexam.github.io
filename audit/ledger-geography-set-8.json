@@ -1,0 +1,96 @@
+{
+  "batch": 300,
+  "file": "data/mock-test/gk/geography/set-8.json",
+  "subject": "GK — Geography",
+  "questions": 25,
+  "checked_on": "2026-12-16",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 0,
+    "fixed": 31,
+    "already_correct": 25,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "question_level_fixes": 6,
+    "explanation_rewrites": 25,
+    "total_corrections": 31,
+    "language_fixes": 0,
+    "rebalanced": 25,
+    "high_risk_answers": 25,
+    "contested": 3,
+    "no_source_found": 0,
+    "note": "No wrong answer, but five 'largest producer' claims were unsourced and were replaced with facts the pages state, and the rainfall figure in Q22 was double the source. All 25 keys sat at A and were redistributed. All 25 explanations rewritten."
+  },
+  "factual": [],
+  "structural": [
+    {
+      "q": 5,
+      "fix": "stem: 'largest producer of wheat' -> '18 per cent of India's wheat and called the Granary of India' (no state ranking exists; Punjab is named on the wheat page)"
+    },
+    {
+      "q": 17,
+      "fix": "stem: 'largest producer of natural rubber' -> 'ranks first in area under coconut' (rubber ranking unsourced; coconut rank is stated)"
+    },
+    {
+      "q": 19,
+      "fix": "stem: 'largest producer of milk' -> 'largest producer of wool' (no state milk ranking; Rajasthan's wool lead is stated)"
+    },
+    {
+      "q": 20,
+      "fix": "stem: 'largest producer of spices (pepper)' -> 'produces about 90 per cent of cardamom' (pepper ranking unsourced; cardamom share is stated)"
+    },
+    {
+      "q": 22,
+      "fix": "stem: rainfall 'over 200 cm' -> 'more than 100 cm' (source says 100 cm)"
+    },
+    {
+      "q": 24,
+      "fix": "stem: 'largest producer of sugarcane' -> 'largest producer of sugar' (page claims the sugar lead)"
+    }
+  ],
+  "language": [],
+  "gate": {
+    "result": "PASS",
+    "clean": 25,
+    "failing": 0,
+    "advisory": 0
+  },
+  "crosscheck": {
+    "A": 0,
+    "C": 0,
+    "E": 0,
+    "F": 0
+  },
+  "positions": {
+    "before": {
+      "A": 25,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "longest_run": 25,
+      "result": "FAIL"
+    },
+    "after": {
+      "A": 7,
+      "B": 6,
+      "C": 6,
+      "D": 6,
+      "longest_run": 1,
+      "result": "PASS"
+    }
+  },
+  "parity": {
+    "en": 25,
+    "as": 25
+  },
+  "removal": "PASS - no question and no option removed since HEAD",
+  "verified_file": "audit/verified-geography-set-8.json",
+  "report": "audit/report-batch-300.md",
+  "notes": [
+    "This set was almost all 'largest producer of X'. Wikipedia ranks rice by state with a table but has no equivalent for wheat, rubber, milk, pepper or sugarcane, so those five questions moved to stated facts.",
+    "Three of the five kept their answer (Kerala twice, Uttar Pradesh once); two changed state (Punjab for wheat, Rajasthan for wool).",
+    "Q22's 200 cm was simply wrong against the source, which says more than 100 cm.",
+    "All 25 keys at A with a run of 25 — the second file in a row with that shape — were permuted to A7 B6 C6 D6."
+  ]
+}

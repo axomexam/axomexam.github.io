@@ -1,0 +1,232 @@
+{
+  "batch": 300,
+  "file": "data/mock-test/gk/geography/set-8.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Geography: rainfall, soils, crops and crop-producing states. No wrong answer, but five 'largest producer' claims had no page behind them and the questions moved to sourced facts; one rainfall figure was corrected from 200 cm to 100 cm; all 25 keys sat at A and were redistributed.",
+  "index_note": "q values are 0-based question indices, matching verified_coverage.py",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 25,
+    "definitional_or_general": 0,
+    "no_source_found": 0,
+    "corrected": 6,
+    "contested": 3
+  },
+  "corrected": [
+    {
+      "q": 4,
+      "was": "'Which state is the largest producer of wheat in India?' keyed to Uttar Pradesh",
+      "now": "'Which state produces about 18 per cent of India's wheat and is called the Granary of India?' keyed to Punjab",
+      "answer": "Punjab",
+      "source": "https://en.wikipedia.org/wiki/Wheat_production_in_India",
+      "quote": "Punjab produces 18% of India's wheat, which has led to the state getting the title of 'Granary of India'.",
+      "reason": "No article ranks states by wheat output, and the wheat page names Punjab alone. The question now asks what the page states."
+    },
+    {
+      "q": 16,
+      "was": "'Which state is the largest producer of natural rubber in India?' keyed to Kerala",
+      "now": "'Which state ranks first in the area under coconut cultivation in India?' keyed to Kerala",
+      "answer": "Kerala",
+      "source": "https://en.wikipedia.org/wiki/Kerala",
+      "quote": "key cash crop is coconut and Kerala ranks first in the area of coconut cultivation in India.",
+      "reason": "Neither the Kerala article nor Natural rubber ranks states by rubber output; the coconut rank is stated outright. The answer stays Kerala."
+    },
+    {
+      "q": 18,
+      "was": "'Which state is the largest producer of milk in India?' keyed to Uttar Pradesh",
+      "now": "'Which state is the largest producer of wool in India?' keyed to Rajasthan",
+      "answer": "Rajasthan",
+      "source": "https://en.wikipedia.org/wiki/Economy_of_Rajasthan",
+      "quote": "Rajasthan is the largest producer of rapeseed, bajra, mustard and wool in India and the second largest producer of oilseeds.",
+      "reason": "No page gives a state milk ranking; the wool lead is stated in one sentence. Same four states, new crop."
+    },
+    {
+      "q": 19,
+      "was": "'Which state is the largest producer of spices (pepper) in India?' keyed to Kerala",
+      "now": "'Which state produces about 90 per cent of India's cardamom?' keyed to Kerala",
+      "answer": "Kerala",
+      "source": "https://en.wikipedia.org/wiki/Kerala",
+      "quote": "Around 90% of the total cardamom produced in India is from Kerala.",
+      "reason": "No page calls Kerala the largest pepper producer; the cardamom share is stated with a figure. The answer stays Kerala."
+    },
+    {
+      "q": 21,
+      "was": "'Which crop requires a temperature above 25 degree C and rainfall of over 200 cm?'",
+      "now": "'Which crop needs a temperature around 25 degrees Celsius and above, and rainfall of more than 100 cm?'",
+      "answer": "Rice",
+      "source": "https://en.wikipedia.org/wiki/Rice_production_in_India",
+      "quote": "It demands a temperature of around 25 degrees Celsius and above, and rainfall of more than 100 cm.",
+      "reason": "The old stem put the rainfall at 200 cm, twice what the page says. The crop and the key are unchanged."
+    },
+    {
+      "q": 23,
+      "was": "'Which state is the largest producer of sugarcane in India?'",
+      "now": "'Which state is the largest producer of sugar in India?'",
+      "answer": "Uttar Pradesh",
+      "source": "https://en.wikipedia.org/wiki/Uttar_Pradesh",
+      "quote": "About 70 per cent of India's sugar comes from Uttar Pradesh. Sugarcane is the most important cash crop as the state is the country's largest producer of sugar.",
+      "reason": "The page claims the lead in sugar, not in cane; the stem now uses its words."
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Mawsynram",
+      "source": "https://en.wikipedia.org/wiki/Mawsynram",
+      "note": "\"receives the highest rainfall in India ... reportedly the wettest place on Earth, with an average annual rainfall of 11,872 mm\""
+    },
+    {
+      "q": 1,
+      "answer": "Agumbe",
+      "source": "https://en.wikipedia.org/wiki/Agumbe",
+      "note": "infobox nicknames: \"Cherrapunji of South India, Cherrapunji of Karnataka, Rain City\""
+    },
+    {
+      "q": 2,
+      "answer": "South-West monsoon",
+      "source": "https://en.wikipedia.org/wiki/Climate_of_India",
+      "note": "\"moisture-laden south-west monsoon winds between June and October, which provide the majority of India's rainfall\""
+    },
+    {
+      "q": 3,
+      "answer": "West Bengal",
+      "source": "https://en.wikipedia.org/wiki/Rice_production_in_India",
+      "note": "state table: West Bengal rank 1, 14.68 million tonnes in 2014-15, 13.9% of the national crop"
+    },
+    {
+      "q": 4,
+      "answer": "Punjab",
+      "source": "https://en.wikipedia.org/wiki/Wheat_production_in_India",
+      "note": "\"Punjab produces 18% of India's wheat ... the title of 'Granary of India'\""
+    },
+    {
+      "q": 5,
+      "answer": "Karnataka",
+      "source": "https://en.wikipedia.org/wiki/Coffee_production_in_India",
+      "note": "\"Karnataka accounting for 71%, followed by Kerala with 21%\""
+    },
+    {
+      "q": 6,
+      "answer": "Gujarat",
+      "source": "https://en.wikipedia.org/wiki/Economy_of_Gujarat",
+      "note": "\"Gujarat is the largest producer of major cash crops like cotton, groundnut, tobacco, cumin, sesamum, etc. in India\""
+    },
+    {
+      "q": 7,
+      "answer": "West Bengal",
+      "source": "https://en.wikipedia.org/wiki/Jute",
+      "note": "\"In India, West Bengal is the largest producer of jute\""
+    },
+    {
+      "q": 8,
+      "answer": "Jute",
+      "source": "https://en.wikipedia.org/wiki/Jute",
+      "note": "\"In Bangladesh, jute is called the 'golden fiber' for its color and monetary value\""
+    },
+    {
+      "q": 9,
+      "answer": "Black soil",
+      "source": "https://en.wikipedia.org/wiki/Major_soil_deposits_of_India",
+      "note": "\"Also known as regur soil, black soil is ideal for growing cotton and is known as black cotton soil\""
+    },
+    {
+      "q": 10,
+      "answer": "Regur soil",
+      "source": "https://en.wikipedia.org/wiki/Major_soil_deposits_of_India",
+      "note": "the same sentence names the soil regur; it is rich in calcium carbonate, magnesium, potash and lime"
+    },
+    {
+      "q": 11,
+      "answer": "Alluvial soil",
+      "source": "https://en.wikipedia.org/wiki/Geography_of_India",
+      "note": "\"Alluvial soil constitute the largest soil group in India, constituting 80% of the total land surface\""
+    },
+    {
+      "q": 12,
+      "answer": "High rainfall and high temperature",
+      "source": "https://en.wikipedia.org/wiki/Laterite",
+      "note": "\"Product of rock weathering in wet tropical climates rich in iron and aluminium\""
+    },
+    {
+      "q": 13,
+      "answer": "North-East India",
+      "source": "https://en.wikipedia.org/wiki/Jhum",
+      "note": "\"slash-and-burn agriculture that is practised in certain parts of Northeast India\""
+    },
+    {
+      "q": 14,
+      "answer": "Rice",
+      "source": "https://en.wikipedia.org/wiki/Rice_production_in_India",
+      "note": "\"That is why it is fundamentally a kharif crop in India\""
+    },
+    {
+      "q": 15,
+      "answer": "Wheat",
+      "source": "https://en.wikipedia.org/wiki/Rabi_crop",
+      "note": "rabi crops are sown in winter and harvested in spring; wheat is the main rabi cereal"
+    },
+    {
+      "q": 16,
+      "answer": "Kerala",
+      "source": "https://en.wikipedia.org/wiki/Kerala",
+      "note": "\"Kerala ranks first in the area of coconut cultivation in India\""
+    },
+    {
+      "q": 17,
+      "answer": "Assam",
+      "source": "https://en.wikipedia.org/wiki/Assam_tea",
+      "note": "\"The state of Assam is the world's largest tea-growing region by production\""
+    },
+    {
+      "q": 18,
+      "answer": "Rajasthan",
+      "source": "https://en.wikipedia.org/wiki/Economy_of_Rajasthan",
+      "note": "\"Rajasthan is the largest producer of rapeseed, bajra, mustard and wool in India\""
+    },
+    {
+      "q": 19,
+      "answer": "Kerala",
+      "source": "https://en.wikipedia.org/wiki/Kerala",
+      "note": "\"Around 90% of the total cardamom produced in India is from Kerala\""
+    },
+    {
+      "q": 20,
+      "answer": "Basaltic lava",
+      "source": "https://en.wikipedia.org/wiki/Major_soil_deposits_of_India",
+      "note": "\"Black soil is typical of the Deccan trap (Basalt) region ... and is made up of lava flows\""
+    },
+    {
+      "q": 21,
+      "answer": "Rice",
+      "source": "https://en.wikipedia.org/wiki/Rice_production_in_India",
+      "note": "\"It demands a temperature of around 25 degrees Celsius and above, and rainfall of more than 100 cm\""
+    },
+    {
+      "q": 22,
+      "answer": "Assam",
+      "source": "https://en.wikipedia.org/wiki/Muga_silk",
+      "note": "\"Wild Silk from Assam with a yellowish golden tint\"; GI registered 2007"
+    },
+    {
+      "q": 23,
+      "answer": "Uttar Pradesh",
+      "source": "https://en.wikipedia.org/wiki/Uttar_Pradesh",
+      "note": "\"About 70 per cent of India's sugar comes from Uttar Pradesh ... the country's largest producer of sugar\""
+    },
+    {
+      "q": 24,
+      "answer": "Laterite soil",
+      "source": "https://en.wikipedia.org/wiki/Laterite",
+      "note": "weathering product of wet tropical climates, rich in iron and aluminium"
+    }
+  ],
+  "unverified": [],
+  "notes": [
+    "Five 'largest producer' claims could not be sourced to any page: wheat (UP), rubber (Kerala), milk (UP), pepper (Kerala) and sugarcane (UP). Each question moved to a fact the page does state, and in three of the five the answer stayed the same state.",
+    "Q5 and Q19 changed states as a result: Punjab for the wheat-and-Granary question, Rajasthan for the wool lead.",
+    "Q22's rainfall figure was twice the source: the page says more than 100 cm, not 200 cm.",
+    "All 25 keys sat at A with a run of 25, so the options were permuted to A7 B6 C6 D6 without touching any option text.",
+    "Q9's 'golden fibre' name is attributed by the article to Bangladesh, which the explanation says plainly rather than implying it is an Indian epithet."
+  ]
+}
