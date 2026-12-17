@@ -1,0 +1,107 @@
+{
+  "batch": 303,
+  "file": "data/mock-test/gk/geography/set-11.json",
+  "subject": "GK — Geography",
+  "questions": 25,
+  "checked_on": "2026-12-17",
+  "mode": "strict",
+  "summary": {
+    "scanned": 25,
+    "already_correct": 19,
+    "removed": 0,
+    "wrong_key": 0,
+    "unsourced_claim": 4,
+    "wrong_figure": 0,
+    "structural": 2,
+    "defects_total": 6,
+    "contested": 1,
+    "single_source": 0,
+    "no_source_found": 0,
+    "explanation_rewrites": 25,
+    "language_fixes": 0,
+    "rebalanced": 25,
+    "blind_reaudit": "5/5 PASS",
+    "note": "Strict mode. No wrong key, but six questions rested on a claim no page states or on a form that hid the answer. Every one rebuilt onto a quoted sentence."
+  },
+  "defects": [
+    {
+      "q": 6,
+      "kind": "unsourced_claim",
+      "detail": "'second longest river of Assam' — no page ranks Assam's rivers; stem now asks which river passes through Mizoram"
+    },
+    {
+      "q": 10,
+      "kind": "unsourced_claim",
+      "detail": "Dhansiri 'forms the boundary' between Assam and Nagaland — page gives districts in both states, not a boundary; stem now asks which two states it flows through"
+    },
+    {
+      "q": 14,
+      "kind": "unsourced_claim",
+      "detail": "'Sorrow of Assam' epithet — no article sentence; replaced by the Assamese article's own statement that the Brahmaputra's floods are a major problem of Assam"
+    },
+    {
+      "q": 16,
+      "kind": "unsourced_claim + negative form",
+      "detail": "'does NOT pass through' — replaced by Assam's physiography sentence naming Karbi Anglong as the Deccan Plateau block"
+    },
+    {
+      "q": 21,
+      "kind": "structural",
+      "detail": "answer 'Barak' printed in the stem ('Barak valley') — stem rewritten to ask which river enters Bangladesh as the Surma"
+    },
+    {
+      "q": 24,
+      "kind": "structural",
+      "detail": "negative stem 'does NOT join' — rewritten positively as which river joins the Meghna system"
+    }
+  ],
+  "factual": [],
+  "structural": [],
+  "language": [],
+  "gate": {
+    "result": "PASS",
+    "clean": 25,
+    "failing": 0,
+    "advisory": 0
+  },
+  "crosscheck": {
+    "A": 0,
+    "C": 0,
+    "E": 0,
+    "F": 0,
+    "note": "before the fix: A1 (Q21), E2 (Q16, Q24)"
+  },
+  "positions": {
+    "before": {
+      "A": 25,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "longest_run": 25,
+      "result": "FAIL"
+    },
+    "after": {
+      "A": 7,
+      "B": 6,
+      "C": 6,
+      "D": 6,
+      "longest_run": 1,
+      "result": "PASS"
+    }
+  },
+  "parity": {
+    "en": 25,
+    "as": 25
+  },
+  "removal": "PASS - no question and no option removed since HEAD",
+  "dup_answers": "no duplicate entry for this file",
+  "superlatives": "no superlative question in this file",
+  "verified_file": "audit/verified-geography-set-11.json",
+  "report": "audit/report-batch-303.md",
+  "notes": [
+    "First batch under the strict rule: unsourced claims count as defects, so this file scores 6 where the old rule would have said 0.",
+    "Assamese Wikipedia was the deciding source twice: the 'Sorrow of Assam' replacement (Q14) and the Siang/Dihang entry route (Q19).",
+    "Two defects were form, not fact: Q21 printed its own answer in the stem, Q24 and Q16 were negative stems.",
+    "Blind re-audit: five questions drawn with seed 303, options reshuffled, keys hidden, answered from the sources — 5/5 matched."
+  ]
+}
