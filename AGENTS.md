@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 318 (batches 1 to 318) |
+| Audited with a ledger | 319 (batches 1 to 319) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 34 GK files, 850 questions |
-| Questions scanned | 12,616 |
-| Wrong answers fixed | 673, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,260 |
-| Explanations improved | 10,473 |
+| Left | 33 GK files, 825 questions |
+| Questions scanned | 12,641 |
+| Wrong answers fixed | 675, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,261 |
+| Explanations improved | 10,498 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/indian-history/set-15.json` |
+| Next file, alphabetically | `data/mock-test/gk/indian-history/set-16.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7095,6 +7095,29 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 319, the explanation that argued with its own key
+
+set-15 (Delhi Sultanate, Bahmanis, Vijayanagara) had two plainly wrong keys, and in both cases the
+explanation contradicted the key inside the same object.
+
+Q2 asked who completed the Qutb Minar and keyed Qutbuddin Aibak. The Qutb Minar infobox reads "Started in
+1199 by Qutb ud-Din Aibak / completed in ~1220 by his son-in-law Iltutmish", and the question's own
+explanation said "Aibak began the Qutb Minar; Iltutmish completed it". Key moved to Iltutmish.
+
+Q23 asked what field Mahmud Gawan served in, keyed "Military conquest of Delhi", while its explanation
+called him a reforming prime minister. He was the Peshwa and vizier regent, so the key moved to
+"Administration and reform". The Assamese option text had followed the wrong key, so the two language
+sides agreed with the error and only the English explanation exposed it - which is why the rule is to read
+the explanation against the key at intake, not just to check that an explanation exists.
+
+Seven wrappers: Q0/Q3 duplicated the founding fact (Q3 now uses Aibak's sobriquet Lakhbaksh), Q5 printed
+"Mongol invasions" in the stem (rule A), Q9 listed Firozabad instead of the page's Firuzpur/Fatehabad,
+Q14's "Akbar of the Sultanate" has no Wikipedia hit at all, Q17's Persian wheel belongs to the Sultanate
+period and not to the Tughlaqs, and Q20's "greatest Vijayanagara ruler" is another unwritten label.
+
+Blind re-audit seed 319: 5/5 (Q1, Q5, Q17, Q22, Q24). Positions went A8 B6 C4 D7 (a FAIL) to A7 B6 C6 D6
+with a single swap of the rebalance helper.
 
 ### Batch 318, the Gupta era that may not have begun then
 

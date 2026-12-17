@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 318 | 253 | 12616 | 673 | 3260 | 10473 | 1045 |
+| 319 | 253 | 12641 | 675 | 3261 | 10498 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -329,6 +329,7 @@ every change, question by question with the old text and the new text, is in
 | 316 | `set-12.json` | 25 | 0 | 0 | 25 | 0 |
 | 317 | `set-13.json` | 25 | 0 | 1 | 25 | 0 |
 | 318 | `set-14.json` | 25 | 0 | 0 | 25 | 0 |
+| 319 | `set-15.json` | 25 | 2 | 1 | 25 | 0 |
 
 ## What was wrong, batch by batch
 
@@ -1323,4 +1324,8 @@ Strict mode, first indian-history file. One wrong key: Sukapha's homeland. Wikip
 **Batch 315 — `set-11.json`**
 
 Indus Valley and Vedic. Q13 keyed Vidatha for the assembly of all free tribesmen; Wikipedia's Vedic period page gives that description to the samiti and never mentions the vidatha, so the key moved. Q21 used 'Gavishthi' and a gloss ('search for cows') that no article carries - the only page with the term spells it Gavisti and says 'conflict or battle ... related to cattle raids', so stem and keyed option were brought to that. Q17 claimed the Upanishads are 'also known as Vedanta', which no page says; the question now asks what Vedanta means. Everything else - site states, the four Vedas, Indra, Soma, Ashvamedha, the varnas, Brahmanas, Nirukta, Shulba Sutras - came back word for word.
+
+**Batch 319 — `set-15.json`**
+
+The first file in this run with two plainly wrong keys, and in both cases the question's own explanation contradicted the key. Q2 asked who completed the Qutb Minar, keyed Aibak (who started it in 1199), while its explanation said 'Aibak began the Qutb Minar; Iltutmish completed it'. Q23 asked what field Mahmud Gawan served, keyed 'Military conquest of Delhi' while its explanation called him a reforming prime minister; he was the Peshwa. Both keys moved. Seven wrapper defects came along: a duplicate founding fact (Q0/Q3), a rule A violation (Q5), a wrong city list (Q9), two unsourced labels (Q14 'Akbar of the Sultanate', Q17 Persian wheel = Tughlaq) and one superlative (Q20).
 
