@@ -1,0 +1,87 @@
+{
+  "batch": 297,
+  "file": "data/mock-test/gk/geography/set-5.json",
+  "subject": "GK — Geography",
+  "questions": 25,
+  "checked_on": "2026-12-16",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 1,
+    "fixed": 26,
+    "already_correct": 24,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "question_level_fixes": 3,
+    "explanation_rewrites": 25,
+    "total_corrections": 29,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "high_risk_answers": 25,
+    "contested": 1,
+    "no_source_found": 0,
+    "note": "One wrong answer: India's largest port is Mundra, not Deendayal, whose own article is out of date against the ranking page. Two stems were rebuilt where no article states the claim (wheat lead, Subansiri's bank). All 25 explanations rewritten."
+  },
+  "factual": [
+    {
+      "q": 4,
+      "was": "Deendayal Port (Kandla)",
+      "now": "Mundra Port (Gujarat), option D replaced",
+      "why": "The port ranking page and the Mundra article both call Mundra India's largest and highest-capacity port, with Kandla third by capacity; the Deendayal article still carries the older claim."
+    }
+  ],
+  "structural": [
+    {
+      "q": 22,
+      "fix": "stem: 'largest producer of wheat' -> 'largest producer of food grains' (no page ranks wheat by state; UP's food-grain lead is stated with figures)"
+    },
+    {
+      "q": 25,
+      "fix": "stem: 'north-bank (right-bank) tributary' -> 'rises in Tibet' (no page calls Subansiri a north-bank tributary; its Tibetan course is stated)"
+    }
+  ],
+  "language": [],
+  "gate": {
+    "result": "PASS",
+    "clean": 25,
+    "failing": 0,
+    "advisory": 0
+  },
+  "crosscheck": {
+    "A": 0,
+    "C": 0,
+    "E": 0,
+    "F": 0
+  },
+  "positions": {
+    "before": {
+      "A": 7,
+      "B": 4,
+      "C": 6,
+      "D": 8,
+      "longest_run": 3,
+      "result": "PASS"
+    },
+    "after": {
+      "A": 7,
+      "B": 4,
+      "C": 6,
+      "D": 8,
+      "longest_run": 3,
+      "result": "PASS"
+    }
+  },
+  "parity": {
+    "en": 25,
+    "as": 25
+  },
+  "removal": "PASS - no question and no option removed since HEAD",
+  "verified_file": "audit/verified-geography-set-5.json",
+  "report": "audit/report-batch-297.md",
+  "notes": [
+    "Port ranking was the wrong answer: two articles disagree, and the ranking page plus Mundra's own article settle it.",
+    "The national-parks list page contradicts itself — heading says Assam(8), table lists seven — so the enumeration was trusted and all seven names appear in the explanation.",
+    "Pobitora's density claim needed a different article (Mayong, Assam) because the sanctuary's own page has no such sentence.",
+    "Wheat-by-state has no ranking page, so the question moved to food grains, where Uttar Pradesh's lead is stated with tonnage."
+  ]
+}

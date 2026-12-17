@@ -7063,7 +7063,7 @@ Rights, Vitamins, SI Units). The subject list is flat — one small card per
 name, no category/sub-category tree. Subjects without notes show a dashed
 "Soon" card and get no page, so no thin pages are published.
 
-## Session record — 16 December 2026, batches 175 to 296 and the rules learned
+## Session record — 16 December 2026, batches 175 to 297 and the rules learned
 
 This section is the handoff. A new session should read this before touching
 `data/content/gk/`. The table below is kept current; the rules and the open
@@ -7074,18 +7074,18 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 296 (batches 1 to 296) |
-| Left | 55 GK files, 1,375 questions |
-| Questions scanned | 12,066 |
-| Wrong answers fixed | 666, as `python3 audit/progress.py` reports |
+| Audited with a ledger | 297 (batches 1 to 297) |
+| Left | 54 GK files, 1,350 questions |
+| Questions scanned | 12,091 |
+| Wrong answers fixed | 667, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,252 |
-| Explanations improved | 9,923 |
+| Explanations improved | 9,948 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/geography/set-5.json` |
+| Next file, alphabetically | `data/mock-test/gk/geography/set-6.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7094,6 +7094,25 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 297, stale claims and a page that miscounts its own rows
+
+geography/set-5.json keyed India's largest port to Deendayal (Kandla). Deendayal's article still
+says so, but `List of ports in India` and `Mundra Port` both put Mundra first with Kandla third by
+capacity. When two articles disagree, the ranking page plus the contender's own article beat the
+incumbent's stale sentence.
+
+The national-parks list page is headed "Assam(8)" and its summary table says 8, while the table
+under that heading lists seven parks. The enumeration is right; the heading is wrong. Count the
+rows before trusting a number in a heading, and name them in the explanation so a reader can check.
+
+Two stems moved because no page carries the claim: wheat-by-state has no ranking (so the question
+asks Uttar Pradesh's food-grain lead, which is stated with tonnage), and no page calls the
+Subansiri a north-bank tributary (so the question asks which tributary rises in Tibet, which is
+stated).
+
+One claim lived only on a neighbouring page: Pobitora's "highest density of rhinos" is a line on
+`Mayong, Assam`, not on the sanctuary's own article, which gives 84 rhinos in 38.80 sq km instead.
 
 ### Batch 296, the rice bowl sits on another state, and Manas contradicts itself
 
