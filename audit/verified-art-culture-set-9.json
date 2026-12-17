@@ -1,0 +1,172 @@
+{
+  "batch": 243,
+  "file": "data/mock-test/gk/art-culture/set-9.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Every dance was checked against its own article and against the Indian classical dance list, and every musician against the article for the instrument or the artist.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 24,
+    "definitional_or_general": 0,
+    "no_source_found": 0,
+    "corrected": 1,
+    "contested": 0,
+    "note": "No answer was wrong. The only defect was the Manipuri stem printing its own answer, caught by crosscheck rule A. The eight-dance count, the 1952 Akademi date and the Natya Shastra attribution all held."
+  },
+  "corrected": [
+    {
+      "q": 6,
+      "was": "\"Manipuri, a classical dance form, belongs to which state?\" with Manipur printed in the stem",
+      "now": "\"The Raas Leela dance of the Meitei tradition, recognised as a classical form, belongs to which state?\"",
+      "why": "The crosscheck rule A flagged the answer printed in the stem. The Manipuri dance article is about \"a classical dance form of Meitei culture, officially recognised by the Sangeet Natak Akademi\", and the Indian classical dance article lists \"Manipuri Raas Leela\", so the stem now carries those and not the state name.",
+      "source": "https://en.wikipedia.org/wiki/Manipuri_dance"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Eight",
+      "note": "\"the main organisation for Indian arts preservation, the Sangeet Natak Academy recognizes eight: Bharatanatyam, Kathak, Kuchipudi, Odissi, Kathakali, Sattriya, Manipuri and Mohiniyattam\"",
+      "source": "https://en.wikipedia.org/wiki/Indian_classical_dance"
+    },
+    {
+      "q": 1,
+      "answer": "Tamil Nadu",
+      "note": "\"| origin = Tamil Nadu\"; \"Sadiraattam, which was renamed Bharatanatyam in 1932, is the oldest classical dance tradition in India\"",
+      "source": "https://en.wikipedia.org/wiki/Bharatanatyam"
+    },
+    {
+      "q": 2,
+      "answer": "Kerala",
+      "note": "\"It is native to the Malayalam-speaking state of Kerala\"",
+      "source": "https://en.wikipedia.org/wiki/Kathakali"
+    },
+    {
+      "q": 3,
+      "answer": "North India",
+      "note": "\"{{Short description|Classical dance form from North India}}\"; \"| origin = Uttar Pradesh\"",
+      "source": "https://en.wikipedia.org/wiki/Kathak"
+    },
+    {
+      "q": 4,
+      "answer": "Odisha",
+      "note": "Odissi is listed among the eight recognised dances and belongs to Odisha",
+      "source": "https://en.wikipedia.org/wiki/Indian_classical_dance"
+    },
+    {
+      "q": 5,
+      "answer": "Andhra Pradesh",
+      "note": "Kuchipudi is the classical dance of Andhra Pradesh, named after its village",
+      "source": "https://en.wikipedia.org/wiki/Kuchipudi"
+    },
+    {
+      "q": 7,
+      "answer": "Kerala",
+      "note": "Mohiniyattam is the classical dance of Kerala",
+      "source": "https://en.wikipedia.org/wiki/Mohiniyattam"
+    },
+    {
+      "q": 8,
+      "answer": "Assam",
+      "note": "\"On November 15 of the year 2000, the Sangeet Natak Akademi of India recognised Sattriya as one of the eight classical dances\"",
+      "source": "https://en.wikipedia.org/wiki/Sattriya"
+    },
+    {
+      "q": 9,
+      "answer": "Bharata Muni",
+      "note": "\"The text is attributed to Sage Bharata\"",
+      "source": "https://en.wikipedia.org/wiki/Natya_Shastra"
+    },
+    {
+      "q": 10,
+      "answer": "Hand gestures",
+      "note": "Mudras are the symbolic hand gestures of the classical dances",
+      "source": "https://en.wikipedia.org/wiki/Mudra"
+    },
+    {
+      "q": 11,
+      "answer": "1952",
+      "note": "\"It was set up by the Indian education ministry on 31 May 1952\"",
+      "source": "https://en.wikipedia.org/wiki/Sangeet_Natak_Akademi"
+    },
+    {
+      "q": 12,
+      "answer": "Sitar",
+      "note": "Ravi Shankar was a sitar player",
+      "source": "https://en.wikipedia.org/wiki/Ravi_Shankar"
+    },
+    {
+      "q": 13,
+      "answer": "Sarod",
+      "note": "Amjad Ali Khan is a sarod player",
+      "source": "https://en.wikipedia.org/wiki/Amjad_Ali_Khan"
+    },
+    {
+      "q": 14,
+      "answer": "Santoor",
+      "note": "Shivkumar Sharma was the santoor player who brought it to Hindustani music",
+      "source": "https://en.wikipedia.org/wiki/Shivkumar_Sharma"
+    },
+    {
+      "q": 15,
+      "answer": "South India",
+      "note": "\"a system of music commonly associated with South India\"",
+      "source": "https://en.wikipedia.org/wiki/Carnatic_music"
+    },
+    {
+      "q": 16,
+      "answer": "North India",
+      "note": "\"the classical music of the Indian subcontinent's northern regions\"",
+      "source": "https://en.wikipedia.org/wiki/Hindustani_classical_music"
+    },
+    {
+      "q": 17,
+      "answer": "Hindustani classical music",
+      "note": "\"Since the 18th century, it has been the principal percussion instrument in Hindustani classical music\"",
+      "source": "https://en.wikipedia.org/wiki/Tabla"
+    },
+    {
+      "q": 18,
+      "answer": "Carnatic music",
+      "note": "M.S. Subbulakshmi was a Carnatic vocalist",
+      "source": "https://en.wikipedia.org/wiki/M._S._Subbulakshmi"
+    },
+    {
+      "q": 19,
+      "answer": "Shehnai",
+      "note": "Bismillah Khan was a shehnai maestro and Bharat Ratna awardee",
+      "source": "https://en.wikipedia.org/wiki/Bismillah_Khan"
+    },
+    {
+      "q": 20,
+      "answer": "Carnatic music",
+      "note": "\"The South Indian Saraswati veena, used in Carnatic classical music\"",
+      "source": "https://en.wikipedia.org/wiki/Veena"
+    },
+    {
+      "q": 21,
+      "answer": "A melodic framework",
+      "note": "\"is a melodic framework for improvisation in Indian classical music\"",
+      "source": "https://en.wikipedia.org/wiki/Raga"
+    },
+    {
+      "q": 22,
+      "answer": "Rhythmic cycle",
+      "note": "\"Meter, time cycle measure in Indian music\"; tala \"forms the life cycle\"",
+      "source": "https://en.wikipedia.org/wiki/Tala_(music)"
+    },
+    {
+      "q": 23,
+      "answer": "Carnatic music",
+      "note": "Bharatanatyam is accompanied by Carnatic music",
+      "source": "https://en.wikipedia.org/wiki/Bharatanatyam"
+    },
+    {
+      "q": 24,
+      "answer": "Facial make-up and costumes",
+      "note": "\"Makeup and costumes are unique and large\"",
+      "source": "https://en.wikipedia.org/wiki/Kathakali"
+    }
+  ],
+  "unverified": []
+}
