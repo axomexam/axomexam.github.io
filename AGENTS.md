@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 229 (batches 1 to 241) |
-| Left | 112 GK files, 3,000 questions (then 1,037 non-GK files) |
-| Questions scanned | 10,691 |
-| Wrong answers fixed | 570 |
+| Audited with a ledger | 230 (batches 1 to 242) |
+| Left | 111 GK files, 2,975 questions (then 1,037 non-GK files) |
+| Questions scanned | 10,716 |
+| Wrong answers fixed | 578 |
 | Structural fixes (answer text did not match its option) | 3,177 |
-| Explanations improved | 8,570 |
-| Next file, alphabetically | `data/mock-test/gk/art-culture/set-8.json` |
+| Explanations improved | 8,595 |
+| Next file, alphabetically | `data/mock-test/gk/art-culture/set-9.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,26 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 242, titles and languages the corpus invented
+
+Art-culture set 8 was the heaviest literature set so far, eight corrections.
+
+The Kirtana Ghosha is in Brajavali, not Assamese, and Brajavali was not even an
+option. The Saptakanda Ramayana is Madhava Kandali's fourteenth-century work, not
+Madhavdev's. Rasaraj for Bezbaroa and Kaviraj for Hemchandra Goswami appear in no
+article, so those two questions were rebuilt on sourced facts, the Jonaki
+publisher and the 1920 Tezpur Sabha session.
+
+Two questions were broken in form rather than fact. The Jnanpith question listed
+Nilamani Phukan and Birendra Kumar Bhattacharya, both Assamese winners, so it now
+asks for the 1979 award for Mrityunjay. The script question was circular and
+printed its own answer, so it now asks which script with Eastern Nagari as the
+option.
+
+Lesson: an invented honorific is as damaging as a wrong date, and the fix is to
+replace the question with a sourced fact about the same person, not to soften the
+title.
 
 ### Batch 241, the Moidams are 2024
 
