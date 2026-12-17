@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 218 (batches 1 to 230) |
-| Left | 3 files, 100 questions |
-| Questions scanned | 10,391 |
-| Wrong answers fixed | 529 |
-| Structural fixes (answer text did not match its option) | 3,091 |
-| Explanations improved | 8,270 |
-| Next file, alphabetically | `upcoming-missions-space-telescopes.json` |
+| Audited with a ledger | 219 (batches 1 to 231) |
+| Left | 2 files, 75 questions |
+| Questions scanned | 10,416 |
+| Wrong answers fixed | 534 |
+| Structural fixes (answer text did not match its option) | 3,116 |
+| Explanations improved | 8,295 |
+| Next file, alphabetically | `upsc-apsc.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7087,7 +7087,27 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
-to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built.
+to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 231, every date in a space file has moved
+
+This file looked healthy, 15 of 25 questions clean at the gate, and it was still
+wrong on five answers because the subject is a moving target. The crewed
+Gaganyaan flight carries a mission duration of up to seven days in the article,
+not the three days the file gave. TV-D1 was a high altitude abort test that
+aborted at Mach 1 and separated the crew module at 126 kilometres, so calling it
+a pad abort test, as two questions did, is wrong. Shukrayaan was given as 2025 or
+2026 when the government approved it in September 2024 with a launch date of
+March 2028.
+
+Four more answers rested on names and links that no article carries: the
+"Vyomanaut Training Facility", Roscosmos as the training partner where the
+article says only Russia, a Sanskrit derivation for vyoma, and an ISRO
+collaboration on the Lunar Gateway. None of them survived a grep, and the
+questions were reworded to what the articles do say.
+
+The lesson is that for mission files the infobox is the source, not the prose
+summary, because the infobox is what gets updated when a launch slips.
 
 ### Batch 230, the facts were right and the form was wrong
 
