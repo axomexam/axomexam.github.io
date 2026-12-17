@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 259 (batches 1 to 271) |
-| Left | 80 GK files, 2,000 questions (then 1,037 non-GK files) |
-| Questions scanned | 11,441 |
-| Wrong answers fixed | 625 |
+| Audited with a ledger | 260 (batches 1 to 272) |
+| Left | 79 GK files, 1,975 questions (then 1,037 non-GK files) |
+| Questions scanned | 11,466 |
+| Wrong answers fixed | 626 |
 | Structural fixes (answer text did not match its option) | 3,179 |
-| Explanations improved | 9,320 |
-| Next file, alphabetically | `data/mock-test/gk/assam-literature/set-17.json` |
+| Explanations improved | 9,345 |
+| Next file, alphabetically | `data/mock-test/gk/assam-literature/set-18.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,27 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 272, the culture file, and a studio that was really a distributor
+
+set-17.json is Jyoti Prasad Agarwala, Bhupen Hazarika, Rabha, Parvati Prasad Baruva and the
+Bhaona tradition. The Jyoti Prasad page carries his plays (Sonit Kunwori 1925, Karengar
+Ligiri 1930, Rupalim 1938, Lobhita 1945) and the line that settles Q10: "He established
+Chitraban Studio at the Bholaguri Tea Estate". Chitralekha Movietone only distributed
+Joymoti, so the old answer to the studio question was wrong and the key moved to Chitraban.
+
+Epithets that hold: Rupkonwar for Jyoti Prasad, Kalaguru for Rabha, Geetikavi for Parvati
+Prasad Baruva. Epithets with no article: Sudhakantha and Luit Konwar for Bhupen, and the
+song Ei Aan Ei Baan. Raas Mahotsav has no page either, so the Majuli question moved to the
+Bhaona line about namghars.
+
+The performance questions are well covered: Bhaona as the staging of an Ankiya Nat, the
+sutradhar as director and narrator, namghars and pandals, Bihu themes of romance and the
+agricultural cycle, Borgeet by Sankardeva and Madhavdev, Sattriya in the sattras, and the
+khol as the drum.
+
+Assamese explanations that are much shorter than the English one trip EXPL.as_stub_of_en.
+Keep the two close in length.
 
 ### Batch 271, the Sabha and award file
 
