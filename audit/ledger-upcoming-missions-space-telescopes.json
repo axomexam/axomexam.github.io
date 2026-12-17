@@ -1,0 +1,53 @@
+{
+  "batch": 231,
+  "file": "data/content/gk/upcoming-missions-space-telescopes.json",
+  "questions": 25,
+  "shape": "q{en,as}, a{en,as}, options[{en,as}], correct, explanation{en,as} (answer text must equal the correct option)",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25 clean with advisory 0; 10 failed at the start, all on explanation codes)",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> PASS (A 7/28%, B 6/24%, C 7/28%, D 5/20%, longest run 2) after the key of Q4 moved from D to A",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed)",
+  "dup": "dup_answers.py -> no group touches this file",
+  "superlatives": "No largest or smallest claim in this file. The dated claims were the risk instead, since every one of these missions has moved: the crewed flight is now NET 2027, the uncrewed G1 February 2027 or later, Shukrayaan March 2028, LUPEX 2028-2029, Chandrayaan-4 2028.",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 5,
+    "fixed": 25,
+    "already_correct": 20,
+    "removed": 0,
+    "factual_wrong": 5,
+    "structural_fixes": 25,
+    "question_level_fixes": 3,
+    "explanation_rewrites": 25,
+    "total_corrections": 34,
+    "language_fixes": 0,
+    "rebalanced": 1,
+    "note": "Five answers were wrong. The mission duration was three days where the Gaganyaan article says up to seven. TV-D1 was called a pad abort test twice, but it was a high altitude abort test that aborted at Mach 1 and separated the crew module at 126 km. Shukrayaan's launch was given as 2025-2026; the government approved the mission in September 2024 and set the launch for March 2028. Four answers rested on unsourced material and were rewritten: the Vyomanaut Training Facility name, Roscosmos as the training partner where the article says Russia, a Sanskrit etymology for vyoma, and an ISRO Lunar Gateway collaboration that appears in no article."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gaganyaan - 'designed to carry a 3-member crew to orbit and safely return to the Earth after a mission duration of up to seven days'; 'design_life = 7 days'",
+    "https://en.wikipedia.org/wiki/Gaganyaan - 'TV-D1 ... was a high altitude abort test held on 21 October 2023 at around 10:00'; 'The crew module separated from the rocket at an altitude of 126 km'; 'a high altitude abort test occurred with a L40 booster ... aborting at Mach 1'",
+    "https://en.wikipedia.org/wiki/Gaganyaan - 'from Sanskrit: gagana, celestial and yana, craft, vehicle'; 'the first crewed spacecraft of India'",
+    "https://en.wikipedia.org/wiki/Gaganyaan - 'manufacturer = ISRO, DRDO, Hindustan Aeronautics Limited'; 'DRDO provides life support systems including space food, crew healthcare, radiation measurement and protection, module parachutes, and the fire suppression system'",
+    "https://en.wikipedia.org/wiki/Gaganyaan - 'a Crew Escape System (CES) that can be activated during the first stage or second rocket stage burn'",
+    "https://en.wikipedia.org/wiki/Gaganyaan - 'Russia is likely to provide astronaut training in the early phase'; 'Madhavan Chandradathan ... stated that ISRO would need to set up an astronaut training facility in Bengaluru'",
+    "https://en.wikipedia.org/wiki/Gaganyaan - 'the first planned uncrewed test flight ... carrying Vyommitra, the humanoid robot, in a depressurized crew chamber'; 'First Gaganyaan uncrewed module to be injected in 170x408km orbit'",
+    "https://en.wikipedia.org/wiki/Venus_Orbiter_Mission - 'launch_date = 29 March 2028 (planned)'; 'On 18 September 2024, the mission was formally approved by the Indian government and the launch date was set to March 2028'",
+    "https://en.wikipedia.org/wiki/Venus_Orbiter_Mission - 'Sanskrit: Sukra Venus, Yana Craft, Vehicle'; 'a planned ISRO mission to study the surface and atmosphere of Venus'; 'research on Venus's active volcanic hotspots, lava flows and their patterns'",
+    "https://en.wikipedia.org/wiki/Lunar_Polar_Exploration_Mission - 'a planned joint lunar mission by ISRO and JAXA' (also called Chandrayaan-5); 'to explore the polar regions of Moon for water'; 'launch_date = 2028-2029 (planned)'",
+    "https://en.wikipedia.org/wiki/Chandrayaan-4 - 'Indian lunar sample-return mission'; 'launch_date = 2028 (planned)'",
+    "https://en.wikipedia.org/wiki/NISAR_(satellite) - 'NASA-ISRO Synthetic Aperture Radar (NISAR)'; 'launch_date = 30 July 2025, 12:10 UTC'"
+  ],
+  "verification": {
+    "method": "Every dated claim was checked against the article's infobox rather than against memory, because all of these missions have slipped. Where the article gave a date, the question now uses that date.",
+    "unverified": 1,
+    "contested": 0,
+    "detail": "audit/report-batch-231.md",
+    "open_items": [
+      "The list of countries that have flown to Venus is assembled from mission names, not from a single sentence.",
+      "The crewed Gaganyaan flight is NET 2027 in the article. The questions are worded in the future tense and remain true, but they should be revisited once G1 flies.",
+      "Q24's Lunar Gateway claim was removed rather than corrected; if ISRO joins the Gateway later, the question can carry it again with a source."
+    ]
+  }
+}

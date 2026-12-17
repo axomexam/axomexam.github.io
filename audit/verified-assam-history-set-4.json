@@ -1,0 +1,174 @@
+{
+  "batch": 247,
+  "file": "data/mock-test/gk/assam-history/set-4.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Dynasty, administration and colonial facts were checked against their own articles; the Burmese war sequence was read in the Burmese invasions article, which carries the 1816 invitation and the 1817 entry date.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 22,
+    "definitional_or_general": 0,
+    "no_source_found": 1,
+    "corrected": 3,
+    "contested": 0,
+    "note": "One answer was wrong for its stem: Suhungmung took the title Swarganarayan, not Singha, and no article says who first used Singha. One answer named the wrong man: the first Governor of Assam was Sir Muhammad Saleh Akbar Hydari, the son of Sir Akbar Hydari. One stem said the Ahom king reconstructed Umananda, where the article says the brick temple was built in 1694 on his orders."
+  },
+  "corrected": [
+    {
+      "q": 7,
+      "was": "\"Who was the first Ahom king to adopt the Hindu title 'Singha'?\" answered Suhungmung",
+      "now": "\"Who was the first Ahom king to accept a non-Ahom title, Swarganarayan?\" answered Suhungmung",
+      "why": "The Ahom dynasty article says Suhungmung \"was the first Ahom king to expand the kingdom and the polity, allow Assamese influence in his court and accept a non-Ahom title—Swarganarayan\". No article says he took the title Singha, and none says who first used Singha, so the stem was narrowed to the sourced title.",
+      "source": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+    },
+    {
+      "q": 18,
+      "was": "\"Who reconstructed the Umananda temple in the Ahom period?\" answered Gadadhar Singha",
+      "now": "\"The brick temple of Umananda was built in 1694 on the orders of which Ahom king?\" answered Gadadhar Singha",
+      "why": "The Umananda article says the brick temple \"was built in 1694CE in the order of Ahom King Gadadhar Singha\" and was broken down by the 1897 earthquake, so the Ahom work was a building, not a reconstruction.",
+      "source": "https://en.wikipedia.org/wiki/Umananda_Temple"
+    },
+    {
+      "q": 22,
+      "was": "\"Who was the first Governor of Assam after Independence?\" answered Sir Akbar Hydari",
+      "now": "Same question, option text changed to Sir Muhammad Saleh Akbar Hydari",
+      "why": "The List of governors of Assam gives \"Sir Muhammad Saleh Akbar Hydari\" as the inaugural governor, 4 May 1947 to 28 December 1948. The Akbar Hydari article warns he is \"to be distinguished from his son, Muhammad Saleh Akbar Hydari, who was the Governor of Assam\", so the bare name pointed at the father.",
+      "source": "https://en.wikipedia.org/wiki/List_of_governors_of_Assam"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Varman dynasty",
+      "note": "\"The Dubi copperplate inscription are the inscriptions of a grant issued by Bhaskaravarman of Kamarupa\", and the Varman line began with Pushyavarman",
+      "source": "https://en.wikipedia.org/wiki/Dubi_copperplate_inscription"
+    },
+    {
+      "q": 1,
+      "answer": "Ratnapala",
+      "note": "The Pala ruler list gives \"Ratna Pala (920-960)\"",
+      "source": "https://en.wikipedia.org/wiki/Pala_dynasty_(Kamarupa)"
+    },
+    {
+      "q": 2,
+      "answer": "Tai-Kadai (Tai)",
+      "note": "Ahom language infobox gives alt_name \"Tai Ahom\" and the page sits under {{Tai-Kadai languages}}",
+      "source": "https://en.wikipedia.org/wiki/Ahom_language"
+    },
+    {
+      "q": 3,
+      "answer": "Deodhai, Bailung and Mohan",
+      "note": "\"three priestly clans: Bailung (Mo-plang), Deodhai (Mo-sham), Mohan (Mo-hang)\"",
+      "source": "https://en.wikipedia.org/wiki/Ahom_people"
+    },
+    {
+      "q": 4,
+      "answer": "Four",
+      "note": "\"The paiks were organised under a got (group of four paiks), and further under a khel (department)\"",
+      "source": "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    },
+    {
+      "q": 5,
+      "answer": "Occupation or service",
+      "note": "\"The Paik system was reorganised in 1609 under the professional khel system, replacing the kinship-based phoid system\"",
+      "source": "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    },
+    {
+      "q": 6,
+      "answer": "Swargadeo (Chao-Pha)",
+      "note": "\"ruled by a king, called Swargadeo (Ahom language: Chao-Pha), who had to be a descendant of the first king Sukapha\"",
+      "source": "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    },
+    {
+      "q": 8,
+      "answer": "Dihingia Raja",
+      "note": "\"Suhungmung Dihingia Rojaa (1497-1539)\"",
+      "source": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+    },
+    {
+      "q": 9,
+      "answer": "Pratap Singha",
+      "note": "Battle dated 27 January 1616 with \"Pratap Singha\" as commander and \"Ahom king Pratap Singha\" named in the text",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Samdhara"
+    },
+    {
+      "q": 10,
+      "answer": "Badan Chandra Borphukan",
+      "note": "\"In 1816, Badan Chandra Borphukan came to the court of Burmese King Bodawpaya and sought help ... The Burmese monarch agreed and send an expedition\"",
+      "source": "https://en.wikipedia.org/wiki/Burmese_invasions_of_Assam"
+    },
+    {
+      "q": 11,
+      "answer": "Three",
+      "note": "\"There were three Burmese invasions of Assam between 1817 and 1826\"",
+      "source": "https://en.wikipedia.org/wiki/Burmese_invasions_of_Assam"
+    },
+    {
+      "q": 12,
+      "answer": "1817",
+      "note": "\"entered Assam in January 1817. The first battle took place on March 27, 1817, at Ghiladhari\"",
+      "source": "https://en.wikipedia.org/wiki/Burmese_invasions_of_Assam"
+    },
+    {
+      "q": 13,
+      "answer": "Treaty of Yandabo and subsequent British control",
+      "note": "British rule in Assam has \"Bengal Presidency (1826-1873)\"; \"In 1833, upper Assam became a British protectorate ... but in 1838 the region was formally annexed\"",
+      "source": "https://en.wikipedia.org/wiki/British_rule_in_Assam"
+    },
+    {
+      "q": 14,
+      "answer": "1833",
+      "note": "\"in April 1833 CE ... the entire territory of Upper Assam was formally made over to him, on the condition of yearly tribute of 50,000 rupees\"",
+      "source": "https://en.wikipedia.org/wiki/Purandar_Singha"
+    },
+    {
+      "q": 15,
+      "answer": "1838",
+      "note": "\"in 1838 CE ... the British formally annexed his kingdom, putting an end to a 600-year reign of the Ahom dynasty\"",
+      "source": "https://en.wikipedia.org/wiki/Purandar_Singha"
+    },
+    {
+      "q": 16,
+      "answer": "Udayaditya Singha",
+      "note": "\"the Ahom king Chakradhwaj Singha died and was succeeded by his brother Udayaditya Singha\"; he is listed as commander1 at Saraighat 1671",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+    },
+    {
+      "q": 17,
+      "answer": "Peacock Island (Umananda)",
+      "note": "\"a Shiva temple located on the Umananda Island (Peacock Island) in the middle of the river Brahmaputra\"",
+      "source": "https://en.wikipedia.org/wiki/Umananda_Temple"
+    },
+    {
+      "q": 19,
+      "answer": "Hajo",
+      "note": "The temple infobox gives \"|location = Hajo\"",
+      "source": "https://en.wikipedia.org/wiki/Hayagriva_Madhava_Temple"
+    },
+    {
+      "q": 20,
+      "answer": "Gupta/post-Gupta early medieval period",
+      "note": "\"Archaeological excavations done here in 1924 have unearthed a sixth-century antiquity in the form of a stone door frame\"; \"remains of Gupta period temple\"",
+      "source": "https://en.wikipedia.org/wiki/Dah_Parvatiya"
+    },
+    {
+      "q": 21,
+      "answer": "Tezpur",
+      "note": "\"Da Parbatia is a small village very close to west Tezpur\"",
+      "source": "https://en.wikipedia.org/wiki/Dah_Parvatiya"
+    },
+    {
+      "q": 23,
+      "answer": "1963",
+      "note": "\"The State of Nagaland was formally inaugurated on 1 December 1963, as the 16th state of the Indian Union\"",
+      "source": "https://en.wikipedia.org/wiki/Nagaland"
+    },
+    {
+      "q": 24,
+      "answer": "1972",
+      "note": "\"| formation_date4 = 21 January 1972\"",
+      "source": "https://en.wikipedia.org/wiki/Meghalaya"
+    }
+  ],
+  "unverified": []
+}

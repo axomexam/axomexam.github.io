@@ -1,0 +1,47 @@
+{
+  "batch": 241,
+  "file": "data/mock-test/gk/art-culture/set-7.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0). The file arrived with FORMAT.serialization_differs as well as explanation codes; re-serialising at indent 2 cleared it",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> PASS twice after --rebalance (A 7/28%, B 6/24%, C 6/24%, D 6/24%, run 1). The file arrived at A 12/48%, B 11/44%, C 2, D 0 with a run of 4",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed; one distractor's text changed from 2020 to 2024, no option deleted)",
+  "dup": "dup_answers.py -> no group touches this file",
+  "superlatives": "The 600-year Ahom span and Majuli as the largest river island both survived checking. The UNESCO year did not.",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 3,
+    "fixed": 25,
+    "already_correct": 22,
+    "removed": 0,
+    "factual_wrong": 3,
+    "structural_fixes": 0,
+    "question_level_fixes": 3,
+    "explanation_rewrites": 25,
+    "total_corrections": 28,
+    "language_fixes": 0,
+    "rebalanced": 1,
+    "note": "One wrong answer, the 2023 inscription year for the Moidams, which is 2024. Two stems narrowed: the Rang Ghar completion king and the Kareng Ghar's Garhgaon site. All 25 explanations restated their answers and the file was serialised non-canonically at 48% A."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_India - Moidams row: 'Assam | 2024 | 1711; iii, iv (cultural)'",
+    "https://en.wikipedia.org/wiki/Rang_Ghar - 'first constructed during the reign of Swargadeo Rudra Singha with bamboo and wood'; main contractor Pramatta Singha; sports venue completed 1746",
+    "https://en.wikipedia.org/wiki/Kareng_Ghar - 'is located in Garhgaon 15 km from Sivasagar'",
+    "https://en.wikipedia.org/wiki/Ahom_dynasty - '(1228-1826) ... ruled the Ahom Kingdom ... for nearly 600 years'",
+    "https://en.wikipedia.org/wiki/Hajo - 'a meeting point of Buddhists, Hindus and Muslims'",
+    "https://en.wikipedia.org/wiki/Basistha_Temple - 'a Shiva mandir located in the south-east corner of Guwahati city'",
+    "https://en.wikipedia.org/wiki/Namghar - 'Namghar (lit. prayer house) is a place for congregational worship'",
+    "https://en.wikipedia.org/wiki/Charaideo - 'maidams (tumuli) which are the burial mounds of the ruling Ahom kings'"
+  ],
+  "verification": {
+    "method": "Each monument question was checked against the article for that monument, and the UNESCO year against the list article rather than memory.",
+    "unverified": 0,
+    "contested": 0,
+    "detail": "audit/report-batch-241.md",
+    "open_items": [
+      "Q22 asks the deity of the Madan Kamdev complex; the Madan Kamdev article describes the site and its carvings but does not name the deity in a single sentence, so the answer rests on the site's name and the Kamadeva article."
+    ]
+  }
+}

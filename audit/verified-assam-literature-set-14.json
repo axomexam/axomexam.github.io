@@ -1,0 +1,181 @@
+{
+  "batch": 269,
+  "file": "data/mock-test/gk/assam-literature/set-14.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "The Jonaki, Orunodoi, Gunabhiram Barua, Hemkosh and Assamese language pages carry this file. Two of its claims rest on titles that have no article at all.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 15,
+    "definitional_or_general": 0,
+    "no_source_found": 10,
+    "corrected": 10,
+    "contested": 1,
+    "note": "The first Assamese novel is contested: the Gohain Baruah page says Bhanumati (1890), the literature page says Mirijiyori (1894). Both questions now avoid the title. Assam Bilasini and Phoolmoni, the Assamese work, have no article, and the Wikipedia Phoolmoni page is a Bengali television series. Anandaram Dhekial Phukan is a pioneer of literature, not of journalism."
+  },
+  "corrected": [
+    {
+      "q": 3,
+      "was": "\"Which magazine of the modern era was associated with Bezbaroa as its editor?\" answered Banhi",
+      "now": "\"Which of these magazines does the Saurabh Kumar Chaliha article name among the journals where his stories first appeared?\" answered Banhi",
+      "why": "No article names Banhi as Bezbaroa's magazine. The Saurabh Kumar Chaliha page does list Banhi among the journals where his stories first appeared, so the stem now rests on that and the options stayed.",
+      "source": "https://en.wikipedia.org/wiki/Saurabh_Kumar_Chaliha"
+    },
+    {
+      "q": 5,
+      "was": "\"Which work is regarded as the first Assamese novel?\" answered Bhanumati",
+      "now": "\"Who wrote Bhanumati, published in 1890?\" answered Padmanath Gohain Baruah",
+      "why": "The two pages disagree on the first novel: the Gohain Baruah page says Bhanumati (1890) is \"the first Assamese novel\" while the literature page gives that to Mirijiyori (1894). The question no longer takes a side and asks the author instead.",
+      "source": "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah"
+    },
+    {
+      "q": 6,
+      "was": "\"Phoolmoni, an early Assamese work, was written by whom?\" answered Gunabhiram Barua",
+      "now": "\"Which social drama of 1857, published as a book in 1870, is called the first social drama in Assamese?\" answered Gunabhiram Barua",
+      "why": "The Wikipedia page for Phoolmoni is a Bengali television series, so the Assamese work has no source. The Gunabhiram Barua page says \"The first social drama in Assamese - Ramnabami-Natak - was written by Gunabhiram in 1857 and published as a book in 1870\", so the question moved to that.",
+      "source": "https://en.wikipedia.org/wiki/Gunabhiram_Barua"
+    },
+    {
+      "q": 8,
+      "was": "\"Which early Assamese magazine is regarded as the first Assamese magazine?\" answered Assam Bilasini",
+      "now": "\"Which magazine does the Gunabhiram Barua article call the first Assamese newspaper, published by American missionaries?\" answered Arunodoi",
+      "why": "Assam Bilasini has no article. The Gunabhiram Barua page calls Arunodoi \"the first Assamese newspaper, published by American missionaries\", so the question moved there and the options became magazines.",
+      "source": "https://en.wikipedia.org/wiki/Gunabhiram_Barua"
+    },
+    {
+      "q": 10,
+      "was": "\"Which work is the earliest Assamese novel by a woman writer?\" answered An early work by Padmavati Devi Phukanani",
+      "now": "\"Which work, published in 1894, does the Assamese literature article call the first Assamese novel?\" answered Miri Jiyori",
+      "why": "No article names an early woman novelist. The literature page says \"In 1894 Rajanikanta Bordoloi published the first Assamese novel Mirijiyori\", so the question moved to that and the options became novels.",
+      "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+    },
+    {
+      "q": 16,
+      "was": "\"Who is best known as the pioneer of Assamese journalism?\" answered Anandaram Dhekial Phukan",
+      "now": "\"Instead of borrowing words from other languages, what did the Orunodoi take the initiative to innovate?\" answered The existing Assamese dialect",
+      "why": "His page calls him a pioneer of Assamese literature, not of journalism. The Orunodoi page says the magazine \"took the initiative of innovating the then Assamese dialect instead of borrowing words from other languages\", so the question moved there.",
+      "source": "https://en.wikipedia.org/wiki/Orunodoi"
+    },
+    {
+      "q": 18,
+      "was": "\"Which Jonaki-era poet was known for patriotic verse?\" answered Chandra Kumar Agarwala",
+      "now": "\"Whose poem Bon Kunwori, the first romantic poem in Assamese, appeared in Jonaki?\" answered Chandra Kumar Agarwala",
+      "why": "Patriotic verse is not in the article. It does say \"The first romantic poem, Bon Kunwori (The Wood Nymph), by Chandra Kumar Agarwala ... were published in the magazine\", so the stem now uses that and the answer holds.",
+      "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+    },
+    {
+      "q": 19,
+      "was": "\"The Orunodoi mainly published which kinds of writing?\" answered Prose, essays, translations and moral instruction",
+      "now": "\"The Orunodoi article says the magazine mainly carried news of which kind?\" answered Current affairs, science and history",
+      "why": "The article says it \"mainly included various news related to current affairs, Science, astrology, history and also trivia\", so the question now matches that and the options became kinds of news.",
+      "source": "https://en.wikipedia.org/wiki/Orunodoi"
+    },
+    {
+      "q": 20,
+      "was": "\"Who is regarded as the founder of modern Assamese prose through the dictionary and grammar?\" answered Hemchandra Baruah",
+      "now": "\"Who compiled the first Assamese dictionary, published in 1867?\" answered Miles Bronson",
+      "why": "The Hemkosh page says \"The first Assamese dictionary was compiled by Dr. Miles Bronson, an American Baptist Missionary\", published in 1867, so the question moved to him and the options became people.",
+      "source": "https://en.wikipedia.org/wiki/Hemkosh"
+    },
+    {
+      "q": 24,
+      "was": "\"Who authored the Assamese grammar work that helped standardise the modern language?\" answered Hemchandra Baruah",
+      "now": "\"Which scholar wrote the Assamese grammar of 1859 that helped standardise the modern language?\" answered Hemchandra Baruah",
+      "why": "The Assamese language page credits him with \"Asamiya Bhaxar Byakaran (Grammar of the Assamese Language) (1859, 1873)\" and says he worked for the foundation of the modern language, so the answer holds and the stem now gives the year.",
+      "source": "https://en.wikipedia.org/wiki/Assamese_language"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "1889",
+      "note": "\"published from Calcutta in 1889\"",
+      "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+    },
+    {
+      "q": 1,
+      "answer": "Bezbaroa, Chandra Kumar Agarwala and Hemchandra Goswami",
+      "note": "founders and staff writers listed together",
+      "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+    },
+    {
+      "q": 2,
+      "answer": "Hemchandra Goswami",
+      "note": "\"the first Assamese sonnet, Priyotomar Sithi ... by Hemchandra Goswami\"",
+      "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+    },
+    {
+      "q": 4,
+      "answer": "Sibsagar",
+      "note": "\"published monthly from Sibsagar, Assam, in 1846\"",
+      "source": "https://en.wikipedia.org/wiki/Orunodoi"
+    },
+    {
+      "q": 7,
+      "answer": "Assam Bandhu",
+      "note": "\"published and edited the ... literary journal Assam-Bandhu (1885-1886)\"",
+      "source": "https://en.wikipedia.org/wiki/Gunabhiram_Barua"
+    },
+    {
+      "q": 9,
+      "answer": "1873",
+      "note": "\"declared Assamese the official vernacular in 1873\"",
+      "source": "https://en.wikipedia.org/wiki/Assamese_language"
+    },
+    {
+      "q": 11,
+      "answer": "Nathan Brown",
+      "note": "\"Orunodoi Founder Dr Nathan Brown\"; listed among previous editors",
+      "source": "https://en.wikipedia.org/wiki/Orunodoi"
+    },
+    {
+      "q": 12,
+      "answer": "19th century",
+      "note": "first issue January 1846",
+      "source": "https://en.wikipedia.org/wiki/Orunodoi"
+    },
+    {
+      "q": 13,
+      "answer": "Anandaram Dhekial Phukan",
+      "note": "\"gave birth to notable authors such as Anandaram Dhekial Phukan\"",
+      "source": "https://en.wikipedia.org/wiki/Orunodoi"
+    },
+    {
+      "q": 14,
+      "answer": "The rise of modern Assamese literature",
+      "note": "\"opened the gate to the modern literacy in Assam\"",
+      "source": "https://en.wikipedia.org/wiki/Orunodoi"
+    },
+    {
+      "q": 15,
+      "answer": "Lakshminath Bezbaroa",
+      "note": "\"Commonly known as the father of the Assamese short story\"",
+      "source": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua"
+    },
+    {
+      "q": 17,
+      "answer": "Romantic Age",
+      "note": "\"Jonaki marked the dawn of romanticism\"; \"the age of romanticism\"",
+      "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+    },
+    {
+      "q": 21,
+      "answer": "1900",
+      "note": "Hemkosh infobox: publication_date 1900",
+      "source": "https://en.wikipedia.org/wiki/Hemkosh"
+    },
+    {
+      "q": 22,
+      "answer": "American Baptist Mission",
+      "note": "\"printed by the Baptist Missionary Press\"; \"published by American missionaries\"",
+      "source": "https://en.wikipedia.org/wiki/Orunodoi"
+    },
+    {
+      "q": 23,
+      "answer": "Chandra Kumar Agarwala",
+      "note": "\"The first editor of the magazine was Chandra Kumar Agarwala\"",
+      "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+    }
+  ],
+  "unverified": []
+}

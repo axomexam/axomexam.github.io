@@ -1,0 +1,178 @@
+{
+  "batch": 272,
+  "file": "data/mock-test/gk/assam-literature/set-17.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "The Jyoti Prasad Agarwala page carries most of the plays, the Joymoti page carries the studio and the music credits, and the Bhaona, Bihu and Sattriya pages carry the performance questions. Seven titles and epithets had no article.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 18,
+    "definitional_or_general": 0,
+    "no_source_found": 6,
+    "corrected": 7,
+    "contested": 0,
+    "note": "The studio answer was wrong: Chitralekha Movietone distributed Joymoti, while the studio Jyoti Prasad established was Chitraban at the Bholaguri Tea Estate. Sudhakantha, Luit Konwar, Ei Aan Ei Baan and the Majuli Raas festival have no source."
+  },
+  "corrected": [
+    {
+      "q": 4,
+      "was": "\"Who is called Sudhakantha, the melodious voice, in Assam?\" answered Bhupen Hazarika",
+      "now": "\"Which Assamese theatre actor and film director played the title role in Piyoli Phukan in 1955?\" answered Phani Sarma",
+      "why": "Sudhakantha is not on the Bhupen Hazarika page. The Phani Sarma page says he \"directed and starred in Piyoli Phukan, also playing the film protagonist\", so the question moved to that.",
+      "source": "https://en.wikipedia.org/wiki/Phani_Sarma"
+    },
+    {
+      "q": 7,
+      "was": "\"Who wrote the play Labhita?\" answered Jyoti Prasad Agarwala",
+      "now": "\"Who wrote the Assamese play Lobhita, which appeared in 1945?\" answered Jyoti Prasad Agarwala",
+      "why": "The answer held; only the spelling and the year were fixed. His plays list gives \"Lobhita (1945)\" between Rupalim of 1938 and Nimati Konya of 1964.",
+      "source": "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala"
+    },
+    {
+      "q": 10,
+      "was": "\"Which institute is the oldest film studio of Assam, started by Jyoti Prasad Agarwala?\" answered Chitralekha Movietone",
+      "now": "\"Which studio did Jyoti Prasad Agarwala establish at the Bholaguri Tea Estate?\" answered Chitraban Studios",
+      "why": "The answer was wrong. Chitralekha Movietone was only the distributor of Joymoti, while the page says \"He established Chitraban Studios at the Bholaguri Tea Estate and began filming the movie Joymoti\".",
+      "source": "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala"
+    },
+    {
+      "q": 13,
+      "was": "\"Which performance was created by Sankardeva and staged in Namghars?\" answered Bhaona",
+      "now": "\"Which Assamese saint is credited with creating the Bhaona and the Ankiya Nat?\" answered Srimanta Sankardeva",
+      "why": "The old question repeated Q11, which already ties Bhaona to the Ankiya Nat. The Bhaona page says Sankardeva composed the songs that formed the basis of the form, so the question now asks for the saint.",
+      "source": "https://en.wikipedia.org/wiki/Bhaona"
+    },
+    {
+      "q": 20,
+      "was": "\"Which five-day festival in Majuli is famous for Bhaona?\" answered Raas Mahotsav",
+      "now": "\"Besides enclosed pandals, in which building can an Ankiya Bhaona also be enacted?\" answered Namghar",
+      "why": "Raas Mahotsav has no article. The Bhaona page says the performance \"can also be enacted in namghars and enclosed pandals\", so the question moved there and the options became buildings and festivals.",
+      "source": "https://en.wikipedia.org/wiki/Bhaona"
+    },
+    {
+      "q": 22,
+      "was": "\"Who is known as Luit Konwar?\" answered Bhupen Hazarika",
+      "now": "\"Which Assamese singer and film-maker received the Dadasaheb Phalke Award in 1992?\" answered Bhupen Hazarika",
+      "why": "Luit Konwar is not on his page. It does give the Dadasaheb Phalke Award of 1992 among his honours, so the stem now uses that and the answer holds.",
+      "source": "https://en.wikipedia.org/wiki/Bhupen_Hazarika"
+    },
+    {
+      "q": 23,
+      "was": "\"Which composer and singer is known for Ei Aan, Ei Baan?\" answered Jyoti Prasad Agarwala",
+      "now": "\"Which Assamese composer wrote the music for the 1935 film Joymoti?\" answered Jyoti Prasad Agarwala",
+      "why": "Ei Aan, Ei Baan is in no article. The Joymoti infobox gives \"music = Jyoti Prasad Agarwala\" and the text says he composed the music on his organ, so the stem now uses that.",
+      "source": "https://en.wikipedia.org/wiki/Joymoti_(1935_film)"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Jyoti Prasad Agarwala",
+      "note": "other_names = Rupkonwar; \"popularly called the Rupkonwar of Assamese culture\"",
+      "source": "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala"
+    },
+    {
+      "q": 1,
+      "answer": "1935",
+      "note": "\"released by Chitralekha Movietone on 10 March 1935\"",
+      "source": "https://en.wikipedia.org/wiki/Joymoti_(1935_film)"
+    },
+    {
+      "q": 2,
+      "answer": "Lakshminath Bezbaroa",
+      "note": "O Mur Apunar Desh in notable_works",
+      "source": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua"
+    },
+    {
+      "q": 3,
+      "answer": "Bishnu Prasad Rabha",
+      "note": "\"affectionately call him Kalaguru\"",
+      "source": "https://en.wikipedia.org/wiki/Bishnu_Prasad_Rabha"
+    },
+    {
+      "q": 5,
+      "answer": "Jyoti Prasad Agarwala",
+      "note": "plays list: Karengar Ligiri (1930)",
+      "source": "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala"
+    },
+    {
+      "q": 6,
+      "answer": "Jyoti Prasad Agarwala",
+      "note": "plays list: Sonit Kunwori (1925)",
+      "source": "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala"
+    },
+    {
+      "q": 8,
+      "answer": "Parvati Prasad Baruva",
+      "note": "\"popularly known as the Geetikavi\"",
+      "source": "https://en.wikipedia.org/wiki/Parvati_Prasad_Baruva"
+    },
+    {
+      "q": 9,
+      "answer": "Jahnu Barua",
+      "note": "director field of the 1987 film",
+      "source": "https://en.wikipedia.org/wiki/Halodhia_Choraye_Baodhan_Khai"
+    },
+    {
+      "q": 11,
+      "answer": "Ankiya Naat",
+      "note": "\"staging or performance of an Ankiya Nat\"",
+      "source": "https://en.wikipedia.org/wiki/Bhaona"
+    },
+    {
+      "q": 12,
+      "answer": "The Sutradhara",
+      "note": "\"A sutradhar acts as the director and narrator of the performance\"",
+      "source": "https://en.wikipedia.org/wiki/Bhaona"
+    },
+    {
+      "q": 14,
+      "answer": "Sattriya",
+      "note": "one of the eight classical dance forms, developed in the sattras",
+      "source": "https://en.wikipedia.org/wiki/Sattriya"
+    },
+    {
+      "q": 15,
+      "answer": "Bhabendra Nath Saikia",
+      "note": "director and producer of Sandhyaraag",
+      "source": "https://en.wikipedia.org/wiki/Sandhyaraag"
+    },
+    {
+      "q": 16,
+      "answer": "Love, nature and the agricultural seasons",
+      "note": "\"themes of romance\"; \"inspired by the seasonal changes and the ... agricultural cycles\"",
+      "source": "https://en.wikipedia.org/wiki/Bihu"
+    },
+    {
+      "q": 17,
+      "answer": "Bhupen Hazarika",
+      "note": "\"His song Bistirno Parore ... based on ... Ol Man River\"",
+      "source": "https://en.wikipedia.org/wiki/Bhupen_Hazarika"
+    },
+    {
+      "q": 18,
+      "answer": "Borgeet",
+      "note": "devotional song composed by Sankardeva and Madhavdev",
+      "source": "https://en.wikipedia.org/wiki/Borgeet"
+    },
+    {
+      "q": 19,
+      "answer": "Bhabendra Nath Saikia",
+      "note": "\"Anirban (Rajat Kamal award, 1981)\"",
+      "source": "https://en.wikipedia.org/wiki/Bhabendra_Nath_Saikia"
+    },
+    {
+      "q": 21,
+      "answer": "Jyoti Prasad Agarwala",
+      "note": "plays list: Rupalim (1938)",
+      "source": "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala"
+    },
+    {
+      "q": 24,
+      "answer": "Khol",
+      "note": "khol accompanies Borgeet and Bhaona",
+      "source": "https://en.wikipedia.org/wiki/Borgeet"
+    }
+  ],
+  "unverified": []
+}

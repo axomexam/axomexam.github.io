@@ -1,0 +1,198 @@
+{
+  "batch": 262,
+  "file": "data/mock-test/gk/assam-history/set-19.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "This batch was checked against a named page for every single question, not just the doubtful ones: one page each for the two Quit India martyrs, the Cabinet Mission, the Sylhet referendum, Saadulla, the Constitution, Bodoland, the Assam Accord, the Assam Movement, the AGP and the NRC. Nothing was carried on memory.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 15,
+    "definitional_or_general": 0,
+    "no_source_found": 4,
+    "corrected": 10,
+    "contested": 0,
+    "note": "One key was plainly wrong: Bhogeswari Phukanani was from Nagaon, not Kamrup. Three questions stood on the Line System with years 1920 and 1946 that no article gives, two stood on Article 371B, which has no article and no mention anywhere in the corpus, and one on Clause 6 of the Accord, whose clauses the article never numbers."
+  },
+  "corrected": [
+    {
+      "q": 1,
+      "was": "\"Bhogeswari Phukanani was from which district?\" answered Kamrup",
+      "now": "same stem, answered Nagaon",
+      "why": "The Bhogeswari Phukanani article gives \"birth_place = Nagaon district\" and \"death_place = Berhampur, Nagaon\". Kamrup is in no source, so the key moved from position 0 to position 1.",
+      "source": "https://en.wikipedia.org/wiki/Bhogeswari_Phukanani"
+    },
+    {
+      "q": 6,
+      "was": "\"Who is remembered as the saviour of Assam for opposing the grouping of Assam with Bengal?\" answered Gopinath Bordoloi",
+      "now": "\"Which leader warned the Congress Working Committee that Assam would see the Cabinet Mission Plan as a great betrayal if the Congress did not stand against it?\" answered Gopinath Bordoloi",
+      "why": "No article uses the title saviour of Assam. The Bordoloi article does record his memorandum to the CWC: if it did not stand against the plan, \"It will not be a surprise if many in Assam will consider it to be a great betrayal\".",
+      "source": "https://en.wikipedia.org/wiki/Gopinath_Bordoloi"
+    },
+    {
+      "q": 10,
+      "was": "\"The Line System was introduced in Assam in which year?\" answered 1920",
+      "now": "\"The Line System in Assam, a land settlement policy that settled migrants from East Bengal, is associated with the premiership of which leader?\" answered Sir Muhammad Saadulla",
+      "why": "The Line System has no article and no article gives 1920. The one page that treats it is Saadulla's, which says that as Assam premier he \"undertook land settlement policy to populate the state with migrants from erstwhile East Bengal. Known as the Line System\". The question now rests on that sentence and the options became leaders.",
+      "source": "https://en.wikipedia.org/wiki/Muhammed_Saadulah"
+    },
+    {
+      "q": 11,
+      "was": "\"The Line System in Assam was abolished in which year?\" answered 1946",
+      "now": "\"The migration policy behind the Line System was ramped up under the grow more food programme in the build-up to which event?\" answered The Second World War",
+      "why": "No article gives an abolition year. The Saadulla article does say the policy \"later ramped up the migration policy under its grow more food programme in the build-up to World War II\", which is now the question.",
+      "source": "https://en.wikipedia.org/wiki/Muhammed_Saadulah"
+    },
+    {
+      "q": 12,
+      "was": "\"Which Assam leader strongly opposed the abolition of the Line System in 1946?\" answered Gopinath Bordoloi",
+      "now": "\"Whose government briefly interrupted Saadulla's premiership in February 1946?\" answered Gopinath Bordoloi",
+      "why": "The opposition claim is in no article. The Saadulla article gives his third term ending 11 February 1946 with a parenthetical \"1 month interruption by Bordoloi govt\", which is now the question. The key stayed at position 1.",
+      "source": "https://en.wikipedia.org/wiki/Muhammed_Saadulah"
+    },
+    {
+      "q": 15,
+      "was": "\"Which Article of the Constitution contains special provisions for the State of Assam?\" answered Article 371B",
+      "now": "\"Which Schedule of the Constitution provides for the administration of tribal areas in Assam, Meghalaya, Tripura and Mizoram?\" answered The Sixth Schedule",
+      "why": "Article 371B has no article of its own and appears nowhere in the corpus. The Constitution of India article does describe the Sixth Schedule as \"Provisions made for the administration of tribal areas in Assam, Meghalaya, Tripura, and Mizoram\". The options became Schedules and the key stayed at position 0.",
+      "source": "https://en.wikipedia.org/wiki/Constitution_of_India"
+    },
+    {
+      "q": 16,
+      "was": "\"Under Article 371B, a committee of the Assam Legislative Assembly is formed with members from which areas?\" answered The tribal areas",
+      "now": "\"Following an agreement in which year did Bodoland become an autonomous unit under the Sixth Schedule?\" answered 1993",
+      "why": "Article 371B is unsourced. The Bodoland Territorial Region article says \"Following an agreement in 1993, Bodoland became an autonomous administrative unit constituted under the Sixth Schedule\". The options became years and the key moved to position 1.",
+      "source": "https://en.wikipedia.org/wiki/Bodoland_Territorial_Region"
+    },
+    {
+      "q": 19,
+      "was": "\"Which clause of the Assam Accord promises safeguards for the culture, language and identity of the Assamese people?\" answered Clause 6",
+      "now": "\"The Assam Accord of 1985 was signed after how long a period of the Assam Movement?\" answered Six years",
+      "why": "The Assam Accord article never numbers its clauses, so Clause 6 could not be verified. It does say \"It was signed after six years of Assam Movement\", which is now the question; the key stayed at position 2.",
+      "source": "https://en.wikipedia.org/wiki/Assam_Accord"
+    },
+    {
+      "q": 18,
+      "was": "\"Who represented the Government of India at the signing of the Assam Accord in 1985?\" answered Prime Minister Rajiv Gandhi",
+      "now": "\"In whose presence was the Assam Accord signed in New Delhi on 15 August 1985?\" answered Prime Minister Rajiv Gandhi",
+      "why": "The article says it \"was signed in the presence of the then-Prime Minister Rajiv Gandhi in New Delhi on 15 August 1985\" and lists him as Prime Minister of India among the signatories, so presence is the safer wording.",
+      "source": "https://en.wikipedia.org/wiki/Assam_Accord"
+    },
+    {
+      "q": 7,
+      "was": "\"Which district of Assam decided its future through a referendum in 1947?\" answered Sylhet",
+      "now": "\"Which district of Assam Province decided its future in a referendum in July 1947?\" answered Sylhet",
+      "why": "The referendum page places the vote in the \"District of Sylhet, Assam Province\", so the stem now names the province and the month to pin it to 1947 Sylhet.",
+      "source": "https://en.wikipedia.org/wiki/1947_Sylhet_referendum"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Jorhat jail",
+      "note": "\"At dawn on 15 June 1943 at 4:30 am, Kushal Konwar was hanged in Jorhat Jail\"",
+      "source": "https://en.wikipedia.org/wiki/Kushal_Konwar"
+    },
+    {
+      "q": 2,
+      "answer": "The Quit India Movement",
+      "note": "death 20 or 21 September 1942 while leading a procession with the national flag",
+      "source": "https://en.wikipedia.org/wiki/Bhogeswari_Phukanani"
+    },
+    {
+      "q": 3,
+      "answer": "Tarun Ram Phukan",
+      "note": "\"He was popularly known as Deshbhakta\"",
+      "source": "https://en.wikipedia.org/wiki/Tarun_Ram_Phukan"
+    },
+    {
+      "q": 4,
+      "answer": "Group C",
+      "note": "\"Group C: Bengal and Assam\"; \"Bengal and Assam would make a Group C\"",
+      "source": "https://en.wikipedia.org/wiki/1946_Cabinet_Mission_to_India"
+    },
+    {
+      "q": 5,
+      "answer": "1946",
+      "note": "\"arrived in New Delhi on 24 March 1946\"",
+      "source": "https://en.wikipedia.org/wiki/1946_Cabinet_Mission_to_India"
+    },
+    {
+      "q": 8,
+      "answer": "July 1947",
+      "note": "\"a referendum would be held on 6 July 1947\"; \"| date = 1947-07-06\"",
+      "source": "https://en.wikipedia.org/wiki/1947_Sylhet_referendum"
+    },
+    {
+      "q": 9,
+      "answer": "India and Pakistan",
+      "note": "Mountbatten \"outlined the actual division of British India between the two new dominions\" in the 3 June Plan",
+      "source": "https://en.wikipedia.org/wiki/Partition_of_India"
+    },
+    {
+      "q": 13,
+      "answer": "1972",
+      "note": "\"Mizoram became a union territory in 1972\"; statehood 20 February 1987",
+      "source": "https://en.wikipedia.org/wiki/Mizoram"
+    },
+    {
+      "q": 14,
+      "answer": "1972",
+      "note": "\"formation_date2 = 21 January 1972\"; \"made a fully-fledged state in 1972\"",
+      "source": "https://en.wikipedia.org/wiki/Manipur"
+    },
+    {
+      "q": 17,
+      "answer": "15 August 1985",
+      "note": "\"| date_signed = 1985-08-15\"",
+      "source": "https://en.wikipedia.org/wiki/Assam_Accord"
+    },
+    {
+      "q": 20,
+      "answer": "Asom Gana Parishad",
+      "note": "\"formed following the Assam Accord and the Golaghat Convention in 1985\"",
+      "source": "https://en.wikipedia.org/wiki/Asom_Gana_Parishad"
+    },
+    {
+      "q": 21,
+      "answer": "All Assam Gana Sangram Parishad",
+      "note": "\"Led by All Assam Students Union (AASU) and All Assam Gana Sangram Parishad (AAGSP)\"",
+      "source": "https://en.wikipedia.org/wiki/Assam_Movement"
+    },
+    {
+      "q": 22,
+      "answer": "1985",
+      "note": "\"The AGP formed the government after the 1985 ... legislative assembly elections\"",
+      "source": "https://en.wikipedia.org/wiki/Asom_Gana_Parishad"
+    },
+    {
+      "q": 23,
+      "answer": "Prafulla Kumar Mahanta",
+      "note": "\"served as the Chief Minister of Assam, from 1985 to 1990 and again from 1996 to 2001\"",
+      "source": "https://en.wikipedia.org/wiki/Asom_Gana_Parishad"
+    },
+    {
+      "q": 24,
+      "answer": "2019",
+      "note": "\"The final updated NRC for Assam, published 31 August 2019\"",
+      "source": "https://en.wikipedia.org/wiki/National_Register_of_Citizens_for_Assam"
+    }
+  ],
+  "unverified": [
+    {
+      "q": 10,
+      "note": "The Line System's own dates (1920, 1946) are in no article; only Saadulla's association with it is."
+    },
+    {
+      "q": 15,
+      "note": "Article 371B has no article and no mention in the corpus; the Sixth Schedule is described in the Constitution article."
+    },
+    {
+      "q": 16,
+      "note": "The 371B committee is unsourced; the Bodoland 1993 agreement is sourced."
+    },
+    {
+      "q": 19,
+      "note": "Clause 6 is a real provision but the article does not number clauses."
+    }
+  ]
+}

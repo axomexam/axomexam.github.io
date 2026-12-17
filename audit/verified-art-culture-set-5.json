@@ -1,0 +1,186 @@
+{
+  "batch": 239,
+  "file": "data/mock-test/gk/art-culture/set-5.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "The Bihu questions were checked against the Bihu article, the parks against their own park articles, and the festivals against the festival articles.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 24,
+    "definitional_or_general": 1,
+    "no_source_found": 0,
+    "corrected": 3,
+    "contested": 0,
+    "note": "Three stems carried claims no article makes: that Kaziranga lies on the southern bank (the article gives the Brahmaputra as its northern and eastern boundary), that Pobitora has the highest rhino density (the article only describes habitat), and that Majuli is world famous for a Raas Mahotsav (the article ties Raasleela to the satras at the end of autumn). All 25 answers stayed the same."
+  },
+  "corrected": [
+    {
+      "q": 4,
+      "was": "\"Kaziranga National Park lies on the southern bank of which river?\"",
+      "now": "\"Which river forms the northern boundary of Kaziranga National Park?\"",
+      "why": "The article does not phrase it as a bank. It says \"The park area is circumscribed by the Brahmaputra River, which forms the northern and eastern boundaries\", so the stem now asks for the boundary it names.",
+      "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
+    },
+    {
+      "q": 7,
+      "was": "\"Pobitora, famous for the highest density of one-horned rhinos\"",
+      "now": "\"Pobitora, which gives grassland and wetland habitat to the Indian rhinoceros\"",
+      "why": "The Pobitora article never claims the highest rhino density; it describes grassland and wetland habitat for the Indian rhinoceros in 38.85 sq km. The stem now says that.",
+      "source": "https://en.wikipedia.org/wiki/Pobitora_Wildlife_Sanctuary"
+    },
+    {
+      "q": 10,
+      "was": "\"Which place of Assam is world famous for its grand Raas Mahotsav?\"",
+      "now": "\"In which river island of Assam do the satras celebrate Raasleela at the end of autumn?\"",
+      "why": "The Majuli article ties Raasleela to the satras: Dakhinpat Satra \"is known for celebrating Raasleela, which is now recognized as one of Assam's national festivals\", and \"Both parts celebrate Raasleela at the end of autumn\". World famous is not claimed anywhere.",
+      "source": "https://en.wikipedia.org/wiki/Majuli"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Bhogali Bihu",
+      "note": "\"is of three types - Rongali or Bohag Bihu observed in April, Kongali or Kati Bihu observed in October or November, and Bhogali or Magh Bihu observed in January\"",
+      "source": "https://en.wikipedia.org/wiki/Bihu"
+    },
+    {
+      "q": 1,
+      "answer": "Meji",
+      "note": "\"build a makeshift cottage called Bhelaghar with the hay of the harvest fields and the bonfire or Meji\"",
+      "source": "https://en.wikipedia.org/wiki/Bihu"
+    },
+    {
+      "q": 2,
+      "answer": "Tulsi",
+      "note": "\"earthen lamps (saki) are lit at the foot of the household tulsi plant, the granary, the garden and the paddy fields\"",
+      "source": "https://en.wikipedia.org/wiki/Bihu"
+    },
+    {
+      "q": 3,
+      "answer": "1985",
+      "note": "\"| designation1_date = 1985 (9th World Heritage Committee session)\"",
+      "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
+    },
+    {
+      "q": 5,
+      "answer": "Manas river",
+      "note": "\"The name of the park is originated from the Manas River\"; designated 1985",
+      "source": "https://en.wikipedia.org/wiki/Manas_National_Park"
+    },
+    {
+      "q": 6,
+      "answer": "Sonitpur",
+      "note": "\"| location = Sonitpur, Assam India\"",
+      "source": "https://en.wikipedia.org/wiki/Nameri_National_Park"
+    },
+    {
+      "q": 7,
+      "answer": "Morigaon",
+      "note": "\"| location = Morigaon, Assam\"; grassland and wetland habitat for the Indian rhinoceros",
+      "source": "https://en.wikipedia.org/wiki/Pobitora_Wildlife_Sanctuary"
+    },
+    {
+      "q": 8,
+      "answer": "January",
+      "note": "\"Bhogali or Magh Bihu observed in January\"",
+      "source": "https://en.wikipedia.org/wiki/Bihu"
+    },
+    {
+      "q": 9,
+      "answer": "Uruka",
+      "note": "\"This was known as the Uruka (derived from the Deori-Chutia Urukuwa meaning to end)\"",
+      "source": "https://en.wikipedia.org/wiki/Bihu"
+    },
+    {
+      "q": 10,
+      "answer": "Majuli",
+      "note": "Dakhinpat Satra \"is known for celebrating Raasleela\"; \"Both parts celebrate Raasleela at the end of autumn\"",
+      "source": "https://en.wikipedia.org/wiki/Majuli"
+    },
+    {
+      "q": 11,
+      "answer": "Shakti Peetha",
+      "note": "\"one among the oldest 4 of the 51 pithas in the Shakta tradition\"",
+      "source": "https://en.wikipedia.org/wiki/Kamakhya_Temple"
+    },
+    {
+      "q": 12,
+      "answer": "Lights",
+      "note": "Diwali is the festival of lights",
+      "source": "https://en.wikipedia.org/wiki/Diwali"
+    },
+    {
+      "q": 13,
+      "answer": "Colours",
+      "note": "Holi is the festival of colours",
+      "source": "https://en.wikipedia.org/wiki/Holi"
+    },
+    {
+      "q": 14,
+      "answer": "Onam",
+      "note": "\"and are closely associated with the Onam festival\"",
+      "source": "https://en.wikipedia.org/wiki/Vallam_kali"
+    },
+    {
+      "q": 15,
+      "answer": "Tamil Nadu",
+      "note": "Pongal is the harvest festival of Tamil Nadu",
+      "source": "https://en.wikipedia.org/wiki/Pongal_(festival)"
+    },
+    {
+      "q": 16,
+      "answer": "Punjab",
+      "note": "Baisakhi is the harvest and new year festival of Punjab",
+      "source": "https://en.wikipedia.org/wiki/Vaisakhi"
+    },
+    {
+      "q": 17,
+      "answer": "Gujarat",
+      "note": "Uttarayan is the kite festival of Gujarat on Makar Sankranti",
+      "source": "https://en.wikipedia.org/wiki/Uttarayana"
+    },
+    {
+      "q": 18,
+      "answer": "Bal Gangadhar Tilak",
+      "note": "\"Celebrations were re-popularized by Bal Gangadhar Tilak in the 1880s\"",
+      "source": "https://en.wikipedia.org/wiki/Ganesh_Chaturthi"
+    },
+    {
+      "q": 19,
+      "answer": "West Bengal",
+      "note": "Durga Puja is celebrated on the grandest scale in West Bengal",
+      "source": "https://en.wikipedia.org/wiki/Durga_Puja"
+    },
+    {
+      "q": 20,
+      "answer": "Odisha",
+      "note": "The Rath Yatra is held at Puri, Odisha",
+      "source": "https://en.wikipedia.org/wiki/Ratha_Yatra"
+    },
+    {
+      "q": 21,
+      "answer": "West Bengal",
+      "note": "Sundarbans National Park is the mangrove delta in West Bengal",
+      "source": "https://en.wikipedia.org/wiki/Sundarbans_National_Park"
+    },
+    {
+      "q": 22,
+      "answer": "Keoladeo Ghana National Park",
+      "note": "The Bharatpur bird sanctuary is Keoladeo Ghana National Park, Rajasthan",
+      "source": "https://en.wikipedia.org/wiki/Keoladeo_National_Park"
+    },
+    {
+      "q": 23,
+      "answer": "Karnataka",
+      "note": "The Mysore Dasara is the Vijayadashami festival of Karnataka",
+      "source": "https://en.wikipedia.org/wiki/Mysore_Dasara"
+    },
+    {
+      "q": 24,
+      "answer": "Nagaland",
+      "note": "\"Annual festival in Nagaland, India\"; venue Kisama Heritage Village, Kohima district",
+      "source": "https://en.wikipedia.org/wiki/Hornbill_Festival"
+    }
+  ],
+  "unverified": []
+}

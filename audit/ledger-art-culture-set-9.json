@@ -1,0 +1,52 @@
+{
+  "batch": 243,
+  "file": "data/mock-test/gk/art-culture/set-9.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0). The file arrived with all 25 failing on explanation codes plus FORMAT.serialization_differs; re-serialising at indent 2 cleared the format code",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0 after the Q6 stem was rewritten; A was 1 at the start",
+  "positions": "answer_positions.py -> PASS without a rebalance (A 4/16%, B 9/36%, C 7/28%, D 5/20%, run 1), so no permutation was applied",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed)",
+  "dup": "dup_answers.py -> no group touches this file",
+  "superlatives": "Two superlative-style claims were tested: eight recognised classical dances, which the article states outright with the eight named, and Bharatanatyam as the oldest classical dance tradition, which the article also states.",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 1,
+    "fixed": 25,
+    "already_correct": 24,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "question_level_fixes": 1,
+    "explanation_rewrites": 25,
+    "total_corrections": 26,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "A clean factual set: no wrong answer, one stem printing its own answer. All 25 explanations restated their answers and the file was serialised non-canonically."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Indian_classical_dance - 'the Sangeet Natak Academy recognizes eight: Bharatanatyam, Kathak, Kuchipudi, Odissi, Kathakali, Sattriya, Manipuri and Mohiniyattam'",
+    "https://en.wikipedia.org/wiki/Sangeet_Natak_Akademi - 'set up by the Indian education ministry on 31 May 1952'",
+    "https://en.wikipedia.org/wiki/Natya_Shastra - 'The text is attributed to Sage Bharata'",
+    "https://en.wikipedia.org/wiki/Bharatanatyam - '| origin = Tamil Nadu'; 'Sadiraattam, which was renamed Bharatanatyam in 1932, is the oldest classical dance tradition in India'",
+    "https://en.wikipedia.org/wiki/Kathakali - 'native to the Malayalam-speaking state of Kerala'; 'Makeup and costumes are unique and large'",
+    "https://en.wikipedia.org/wiki/Kathak - 'Classical dance form from North India'",
+    "https://en.wikipedia.org/wiki/Manipuri_dance - 'a classical dance form of Meitei culture, officially recognised by the Sangeet Natak Akademi'",
+    "https://en.wikipedia.org/wiki/Tabla - 'Since the 18th century, it has been the principal percussion instrument in Hindustani classical music'",
+    "https://en.wikipedia.org/wiki/Veena - 'The South Indian Saraswati veena, used in Carnatic classical music'",
+    "https://en.wikipedia.org/wiki/Raga - 'is a melodic framework for improvisation in Indian classical music'",
+    "https://en.wikipedia.org/wiki/Tala_(music) - 'Meter, time cycle measure in Indian music'",
+    "https://en.wikipedia.org/wiki/Carnatic_music - 'a system of music commonly associated with South India'",
+    "https://en.wikipedia.org/wiki/Hindustani_classical_music - 'the classical music of the Indian subcontinent's northern regions'"
+  ],
+  "verification": {
+    "method": "The dance list was checked against the Indian classical dance article rather than counted from memory, and each artist against the article for the instrument.",
+    "unverified": 0,
+    "contested": 0,
+    "detail": "audit/report-batch-243.md",
+    "open_items": [
+      "The Indian classical dance article notes that the number of styles ranges from six to twelve depending on the scholar; the question is tied to the Sangeet Natak Akademi's list of eight, which the stem does not say. Left as is, since eight is the Akademi's official count."
+    ]
+  }
+}

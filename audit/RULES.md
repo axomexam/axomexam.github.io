@@ -109,6 +109,13 @@ python3 audit/coverage.py --check
 
 # 9. prove nothing was removed (R54) — same file counts, same option counts
 python3 audit/no_removal.py --file <path> --base HEAD
+
+# 10. prove every question in the file has a source entry in its verified file
+python3 audit/verified_coverage.py <path> --check
+
+# 11. superlatives — note the --dir: the default tree is data/content/gk, not the
+#     mock-test tree these batches live in
+python3 audit/superlatives.py --dir data/mock-test/gk --glob '**/*.json'
 ```
 
 Do not close a batch with the gate failing. Do not report a batch from memory —

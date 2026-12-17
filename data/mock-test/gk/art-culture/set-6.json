@@ -9,15 +9,27 @@
         "as": "তিনিটা বিহুৰ ভিতৰত আটাইতকৈ উৎসৱময় ৰঙালী বিহু কোন মাহত পালন কৰা হয়?"
       },
       "options": [
-        { "en": "January", "as": "জানুৱাৰী" },
-        { "en": "April", "as": "এপ্ৰিল" },
-        { "en": "October", "as": "অক্টোবৰ" },
-        { "en": "July", "as": "জুলাই" }
+        {
+          "en": "April",
+          "as": "এপ্ৰিল"
+        },
+        {
+          "en": "January",
+          "as": "জানুৱাৰী"
+        },
+        {
+          "en": "October",
+          "as": "অক্টোবৰ"
+        },
+        {
+          "en": "July",
+          "as": "জুলাই"
+        }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "Rongali or Bohag Bihu is celebrated in April (spring).",
-        "as": "ৰঙালী বা ব'হাগ বিহু এপ্ৰিল মাহত (বসন্তত) পালন কৰা হয়।"
+        "en": "Rongali or Bohag Bihu falls in mid-April, the spring Bihu, and the Bihu article calls it the most festive of the three.",
+        "as": "ৰঙালী বা ব'হাগ বিহু এপ্ৰিলৰ মাজভাগত পৰে, বসন্তকালীন বিহু, আৰু বিহু প্ৰবন্ধই ইয়াক তিনিটাৰ ভিতৰত আটাইতকৈ উলাহ-মেলাৰ বুলি কয়।"
       }
     },
     {
@@ -26,15 +38,27 @@
         "as": "ৰঙালী বিহু আন কোন নামেৰে জনা যায়?"
       },
       "options": [
-        { "en": "Bhogali Bihu", "as": "ভোগালী বিহু" },
-        { "en": "Kongali Bihu", "as": "কঙালী বিহু" },
-        { "en": "Bohag Bihu", "as": "ব'হাগ বিহু" },
-        { "en": "Kati Bihu", "as": "কাতি বিহু" }
+        {
+          "en": "Bhogali Bihu",
+          "as": "ভোগালী বিহু"
+        },
+        {
+          "en": "Bohag Bihu",
+          "as": "ব'হাগ বিহু"
+        },
+        {
+          "en": "Kongali Bihu",
+          "as": "কঙালী বিহু"
+        },
+        {
+          "en": "Kati Bihu",
+          "as": "কাতি বিহু"
+        }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "Rongali Bihu is also called Bohag Bihu.",
-        "as": "ৰঙালী বিহুক ব'হাগ বিহু বুলিও কোৱা হয়।"
+        "en": "Rongali Bihu takes its other name, Bohag Bihu, from the Assamese month of Bohag, which is when it is observed.",
+        "as": "ৰঙালী বিহুৰ আন নামটো অসমীয়া বছৰৰ প্ৰথম মাহৰ পৰা আহিছে, যি মাহত গছত নতুন পাত ধৰে আৰু গোটেই অসমত উলাহ-মেলাৰে ই পালন কৰা হয়।"
       }
     },
     {
@@ -43,32 +67,56 @@
         "as": "ভোগালী বিহুৰ পূৰ্বসন্ধ্যাত অনুষ্ঠিত সামূহিক ভোজখন কি নামেৰে জনা যায়?"
       },
       "options": [
-        { "en": "Meji", "as": "মেজি" },
-        { "en": "Husori", "as": "হুচৰি" },
-        { "en": "Uruka", "as": "উৰুকা" },
-        { "en": "Bhelaghar", "as": "ভেলাঘৰ" }
+        {
+          "en": "Meji",
+          "as": "মেজি"
+        },
+        {
+          "en": "Husori",
+          "as": "হুচৰি"
+        },
+        {
+          "en": "Uruka",
+          "as": "উৰুকা"
+        },
+        {
+          "en": "Bhelaghar",
+          "as": "ভেলাঘৰ"
+        }
       ],
       "correct": 2,
       "explanation": {
-        "en": "The eve of Bhogali Bihu is observed as Uruka with a community feast.",
-        "as": "ভোগালী বিহুৰ আগদিনা ৰাতিটো উৰুকা হিচাপে সামূহিক ভোজেৰে পালন কৰা হয়।"
+        "en": "The eve of Bhogali Bihu is Uruka, when the community feast is held and the night is spent around the Meji bonfire.",
+        "as": "ভোগালী বিহুৰ আগৰ ৰাতিখনক উৰুকা বোলা হয়, যি ৰাতি সমাজৰ লগৰীয়াই একেলগে ভোজ খায় আৰু গোটেই ৰাতিটো মেজিৰ চাৰিওফালে জাগি থাকে।"
       }
     },
     {
       "q": {
-        "en": "Sattriya dance of Assam was introduced by which Vaishnava saint?",
-        "as": "অসমৰ সত্ৰীয়া নৃত্য কোন বৈষ্ণৱ সন্তই আৰম্ভ কৰিছিল?"
+        "en": "The modern form of Sattriya dance is attributed to which Vaishnava saint?",
+        "as": "সাত্ৰীয়া নৃত্যৰ আধুনিক ৰূপ কোনজন বৈষ্ণৱ গুৰুৰ নামত চলা যায়?"
       },
       "options": [
-        { "en": "Madhavdev", "as": "মাধৱদেৱ" },
-        { "en": "Srimanta Sankardeva", "as": "শ্ৰীমন্ত শংকৰদেৱ" },
-        { "en": "Bhattadev", "as": "ভট্টদেৱ" },
-        { "en": "Damodardev", "as": "দামোদৰদেৱ" }
+        {
+          "en": "Madhavdev",
+          "as": "মাধৱদেৱ"
+        },
+        {
+          "en": "Damodardev",
+          "as": "দামোদৰদেৱ"
+        },
+        {
+          "en": "Bhattadev",
+          "as": "ভট্টদেৱ"
+        },
+        {
+          "en": "Srimanta Sankardeva",
+          "as": "শ্ৰীমন্ত শংকৰদেৱ"
+        }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "Sattriya dance was introduced by Srimanta Sankardeva.",
-        "as": "সত্ৰীয়া নৃত্য শ্ৰীমন্ত শংকৰদেৱে আৰম্ভ কৰিছিল।"
+        "en": "The Sattriya article attributes the modern form of the dance to the sixteenth-century Sankaradeva, who systematised it from older texts and added nritta and nritya as community devotion to Krishna.",
+        "as": "সাত্ৰীয়া প্ৰবন্ধই নৃত্যৰ আধুনিক ৰূপ ষোড়শ শতিকাৰ শংকৰদেৱৰ নামত ৰাখে, তেওঁ পুৰণি গ্ৰন্থৰ পৰা ইয়াক সজাই নৃত আৰু নৃত্য যোগ কৰি কৃষ্ণৰ বাবে সমাজৰ ভক্তি-কলা কৰিছিল।"
       }
     },
     {
@@ -77,15 +125,27 @@
         "as": "সংগীত নাটক একাডেমীয়ে সত্ৰীয়াক কোন চনত শাস্ত্ৰীয় নৃত্য হিচাপে স্বীকৃতি দিছিল?"
       },
       "options": [
-        { "en": "2000", "as": "2000" },
-        { "en": "1985", "as": "1985" },
-        { "en": "2010", "as": "2010" },
-        { "en": "1995", "as": "1995" }
+        {
+          "en": "2000",
+          "as": "2000"
+        },
+        {
+          "en": "1985",
+          "as": "1985"
+        },
+        {
+          "en": "2010",
+          "as": "2010"
+        },
+        {
+          "en": "1995",
+          "as": "1995"
+        }
       ],
       "correct": 0,
       "explanation": {
-        "en": "Sattriya was recognised as a classical dance form in 2000.",
-        "as": "সত্ৰীয়াক 2000 চনত শাস্ত্ৰীয় নৃত্যৰূপে স্বীকৃতি দিয়া হৈছিল।"
+        "en": "The Sangeet Natak Akademi recognised Sattriya as a classical dance on 15 November 2000, which made it one of the eight classical dances of India.",
+        "as": "সংগীত নাটক একাডেমীয়ে 2000 চনৰ 15 নৱেম্বৰত সাত্ৰীয়াক শাস্ত্ৰীয় নৃত্য হিচাপে স্বীকৃতি দিছিল, যাৰ ফলত ই ভাৰতৰ আটাইশটা শাস্ত্ৰীয় নৃত্যৰ এটা হ'ল।"
       }
     },
     {
@@ -94,15 +154,27 @@
         "as": "পৰম্পৰাগত অসমীয়া 'জাপি' কি ধৰণৰ বস্তু?"
       },
       "options": [
-        { "en": "Musical instrument", "as": "বাদ্যযন্ত্ৰ" },
-        { "en": "Headgear", "as": "মূৰৰ টুপী" },
-        { "en": "Weapon", "as": "অস্ত্ৰ" },
-        { "en": "Vessel", "as": "পাত্ৰ" }
+        {
+          "en": "Musical instrument",
+          "as": "বাদ্যযন্ত্ৰ"
+        },
+        {
+          "en": "Headgear",
+          "as": "মূৰৰ টুপী"
+        },
+        {
+          "en": "Weapon",
+          "as": "অস্ত্ৰ"
+        },
+        {
+          "en": "Vessel",
+          "as": "পাত্ৰ"
+        }
       ],
       "correct": 1,
       "explanation": {
-        "en": "The Japi is a traditional Assamese headgear made of bamboo and cane.",
-        "as": "জাপি বাঁহ আৰু বেতৰে নিৰ্মিত পৰম্পৰাগত অসমীয়া মূৰৰ টুপী।"
+        "en": "The japi is a headgear, the conical hat woven from bamboo or cane and tokou paat, worn for shade and given as a mark of honour.",
+        "as": "জাপি শিৰৰ সাজ, বাঁহ বা বেত আৰু টকৌ পাতৰ পৰা বোৱা টুপী, যি ৰ'দৰ পৰা ৰক্ষাৰ বাবে পিন্ধা হয় আৰু সন্মানৰ চিন হিচাপে দিয়া হয়।"
       }
     },
     {
@@ -111,15 +183,27 @@
         "as": "বিহু নৃত্যত ব্যৱহৃত 'ঢোল' কোন ধৰণৰ বাদ্যযন্ত্ৰ?"
       },
       "options": [
-        { "en": "String instrument", "as": "তাৰযন্ত্ৰ" },
-        { "en": "Percussion instrument", "as": "তালযন্ত্ৰ" },
-        { "en": "Wind instrument", "as": "ফু-বাদ্যযন্ত্ৰ" },
-        { "en": "Keyboard instrument", "as": "কীবৰ্ড যন্ত্ৰ" }
+        {
+          "en": "String instrument",
+          "as": "তাৰযন্ত্ৰ"
+        },
+        {
+          "en": "Wind instrument",
+          "as": "ফু-বাদ্যযন্ত্ৰ"
+        },
+        {
+          "en": "Percussion instrument",
+          "as": "তালযন্ত্ৰ"
+        },
+        {
+          "en": "Keyboard instrument",
+          "as": "কীবৰ্ড যন্ত্ৰ"
+        }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "The Dhol is a percussion instrument.",
-        "as": "ঢোল এটা তালযন্ত্ৰ।"
+        "en": "The dhol is a percussion instrument, the barrel drum that carries the beat for the Bihu dance and song.",
+        "as": "ঢোল এটা তালবাদ্য, ছাল মৰা এটা ডাঙৰ কাঠৰ ঢোল, যি বিহু নৃত্য আৰু বিহু গীতৰ তাল ধৰি ৰাখে আৰু ইয়াৰ মাতে সমগ্ৰ পথাৰ উদ্বেলিত কৰে।"
       }
     },
     {
@@ -128,15 +212,27 @@
         "as": "অসমৰ 'পেঁপা' বাদ্যযন্ত্ৰ কোন জন্তুৰ শিংৰ পৰা তৈয়াৰ কৰা হয়?"
       },
       "options": [
-        { "en": "Cow", "as": "গৰু" },
-        { "en": "Buffalo", "as": "ম'হ" },
-        { "en": "Goat", "as": "ছাগলী" },
-        { "en": "Deer", "as": "হৰিণ" }
+        {
+          "en": "Cow",
+          "as": "গৰু"
+        },
+        {
+          "en": "Deer",
+          "as": "হৰিণ"
+        },
+        {
+          "en": "Goat",
+          "as": "ছাগলী"
+        },
+        {
+          "en": "Buffalo",
+          "as": "ম'হ"
+        }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "The Pepa is made from the horn of a buffalo.",
-        "as": "পেঁপা ম'হৰ শিংৰ পৰা তৈয়াৰ কৰা হয়।"
+        "en": "The pepa is made from the horn of a buffalo, with a reed cut into it, and it gives the long call heard in Bihu music.",
+        "as": "পেঁপা ম'হৰ শিঙৰ পৰা বনোৱা হয়, তাত এটা ৰিড কাটি দিয়া হয়, আৰু ই বিহু সংগীতত শুনা দীঘল, তীব্ৰ টান মাতেৰে বজোৱা হয়।"
       }
     },
     {
@@ -145,15 +241,27 @@
         "as": "অসমৰ বিশেষ মুগা পাটৰ প্ৰাকৃতিক ৰং কি বাবে বিখ্যাত?"
       },
       "options": [
-        { "en": "White", "as": "বগা" },
-        { "en": "Golden", "as": "সোণালী" },
-        { "en": "Red", "as": "ৰঙা" },
-        { "en": "Green", "as": "সেউজীয়া" }
+        {
+          "en": "Golden",
+          "as": "সোণালী"
+        },
+        {
+          "en": "White",
+          "as": "বগা"
+        },
+        {
+          "en": "Red",
+          "as": "ৰঙা"
+        },
+        {
+          "en": "Green",
+          "as": "সেউজীয়া"
+        }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "Muga silk is famous for its natural golden colour.",
-        "as": "মুগা পাট ইয়াৰ প্ৰাকৃতিক সোণালী ৰঙৰ বাবে বিখ্যাত।"
+        "en": "Muga silk carries a natural yellowish golden tint, which is why it is called golden silk and needs no dye.",
+        "as": "মুগা ৰেচমত স্বাভাৱিক হালধীয়া আভা থাকে, সেয়ে ইয়াক সোণালী ৰেচম বোলা হয়, আৰু ইয়াক ৰঙ দিব নালাগে, ধোৱাৰ লগে লগে ই আৰু উজ্জ্বল হয়।"
       }
     },
     {
@@ -162,15 +270,27 @@
         "as": "পৰম্পৰাগত অসমীয়া বস্ত্ৰ 'গামোচা' মূলতঃ কিসৰ বাবে ব্যৱহাৰ কৰা হয়?"
       },
       "options": [
-        { "en": "Bedsheet", "as": "শয্যা" },
-        { "en": "Towel and mark of respect", "as": "তোৱালী আৰু সন্মানৰ চিন" },
-        { "en": "Curtain", "as": "পৰ্দা" },
-        { "en": "Carpet", "as": "মেট" }
+        {
+          "en": "Bedsheet",
+          "as": "শয্যা"
+        },
+        {
+          "en": "Towel and mark of respect",
+          "as": "তোৱালী আৰু সন্মানৰ চিন"
+        },
+        {
+          "en": "Curtain",
+          "as": "পৰ্দা"
+        },
+        {
+          "en": "Carpet",
+          "as": "মেট"
+        }
       ],
       "correct": 1,
       "explanation": {
-        "en": "The Gamosa is a towel that is also offered as a mark of respect.",
-        "as": "গামোচা এটা তোৱালী যি সন্মানৰ চিন হিচাপেও আগবঢ়োৱা হয়।"
+        "en": "The gamosa is a woven towel of Assam, and it is also offered to a guest or an elder as a mark of respect and honour.",
+        "as": "গামোচা অসমৰ বোৱা তৌৱাল, আৰু ইয়াক অতিথি বা জ্যেষ্ঠজনক সন্মান আৰু আদৰৰ চিন হিচাপে দিয়া হয়।"
       }
     },
     {
@@ -179,15 +299,27 @@
         "as": "'বাগুৰুম্বা' নৃত্য অসমৰ কোন জনজাতিৰ পৰম্পৰাগত নৃত্য?"
       },
       "options": [
-        { "en": "Mishing", "as": "মিচিং" },
-        { "en": "Bodo", "as": "বড়ো" },
-        { "en": "Karbi", "as": "কাৰ্বি" },
-        { "en": "Rabha", "as": "ৰাভা" }
+        {
+          "en": "Mishing",
+          "as": "মিচিং"
+        },
+        {
+          "en": "Karbi",
+          "as": "কাৰ্বি"
+        },
+        {
+          "en": "Bodo",
+          "as": "বড়ো"
+        },
+        {
+          "en": "Rabha",
+          "as": "ৰাভা"
+        }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "Bagurumba is the traditional dance of the Bodo community.",
-        "as": "বাগুৰুম্বা বড়ো জনগোষ্ঠীৰ পৰম্পৰাগত নৃত্য।"
+        "en": "Bagurumba is the traditional dance of the Bodo, danced by women in colourful dress with slow steps that copy birds and butterflies.",
+        "as": "বাগৰুম্বা বড়োসকলৰ পৰম্পৰাগত নৃত্য, যি মহিলাসকলে ৰঙীন সাজত পাখী আৰু পখিলাৰ দৰে লাহে লাহে নাচে, আৰু ই তেওঁলোকৰ বসন্ত উৎসৱত পৰিবেশন কৰা হয়।"
       }
     },
     {
@@ -196,49 +328,85 @@
         "as": "'বিছাগু' উৎসৱ অসমৰ কোন জনগোষ্ঠীয়ে পালন কৰে?"
       },
       "options": [
-        { "en": "Bodo", "as": "বড়ো" },
-        { "en": "Mishing", "as": "মিচিং" },
-        { "en": "Karbi", "as": "কাৰ্বি" },
-        { "en": "Dimasa", "as": "ডিমাছা" }
+        {
+          "en": "Dimasa",
+          "as": "ডিমাছা"
+        },
+        {
+          "en": "Mishing",
+          "as": "মিচিং"
+        },
+        {
+          "en": "Karbi",
+          "as": "কাৰ্বি"
+        },
+        {
+          "en": "Bodo",
+          "as": "বড়ো"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Bwisagu is the seasonal festival of the Bodos, and it is their new year, celebrated with cattle rites like those of Goru Bihu.",
+        "as": "বাইচাগু বড়োসকলৰ ঋতুভিত্তিক উৎসৱ, আৰু ই তেওঁলোকৰ নৱবৰ্ষ, যি গৰু বিহুৰ দৰে গৰুৰ নিয়মেৰে পালন কৰা হয়।"
+      }
+    },
+    {
+      "q": {
+        "en": "'Ali-Ai-Ligang' is the spring sowing festival of which tribe of Assam?",
+        "as": "'আলি-আই-লিগাং' অসমৰ কোন জনজাতিৰ বসন্তকালীন সিঁচা উৎসৱ?"
+      },
+      "options": [
+        {
+          "en": "Mishing",
+          "as": "মিচিং"
+        },
+        {
+          "en": "Bodo",
+          "as": "বড়ো"
+        },
+        {
+          "en": "Rabha",
+          "as": "ৰাভা"
+        },
+        {
+          "en": "Tiwa",
+          "as": "তিওৱা"
+        }
       ],
       "correct": 0,
       "explanation": {
-        "en": "Bwisagu is the New Year festival of the Bodo community.",
-        "as": "বিছাগু বড়ো জনগোষ্ঠীৰ নৱবৰ্ষ উৎসৱ।"
+        "en": "Ali-Ai-Ligang is the Mishing festival that marks the onset of sowing seeds, and it is kept in spring before the fields are sown.",
+        "as": "আলি-আই-লিগাং মিচিংসকলৰ উৎসৱ, যি সিঁচা কাম আৰম্ভ হোৱাৰ চিন দিয়ে, আৰু পথাৰত সিঁচাৰ আগতে বসন্তত পালন কৰা হয়।"
       }
     },
     {
       "q": {
-        "en": "'Ali-Ai-Ligang' is the harvest festival of which tribe of Assam?",
-        "as": "'আলি-আই-লিগাং' অসমৰ কোন জনজাতিৰ শস্য উৎসৱ?"
+        "en": "The Bhortal Nritya of Barpeta is danced holding which instrument?",
+        "as": "বৰপেটাৰ ভোৰতাল নৃত্যত নাচনীয়ে হাতত কোনটো বাদ্য লৈ নাচে?"
       },
       "options": [
-        { "en": "Bodo", "as": "বড়ো" },
-        { "en": "Mishing", "as": "মিচিং" },
-        { "en": "Rabha", "as": "ৰাভা" },
-        { "en": "Tiwa", "as": "তিওৱা" }
+        {
+          "en": "Dhol",
+          "as": "ঢোল"
+        },
+        {
+          "en": "Bhortal (large cymbals)",
+          "as": "ভোৰতাল (ডাঙৰ তাল)"
+        },
+        {
+          "en": "Flute",
+          "as": "বাঁহী"
+        },
+        {
+          "en": "Gogona",
+          "as": "গগণা"
+        }
       ],
       "correct": 1,
       "explanation": {
-        "en": "Ali-Ai-Ligang is the harvest festival of the Mishing tribe.",
-        "as": "আলি-আই-লিগাং মিচিং জনজাতিৰ শস্য উৎসৱ।"
-      }
-    },
-    {
-      "q": {
-        "en": "The 'Bhortal Nritya' of Assam is performed holding which instrument?",
-        "as": "অসমৰ 'ভোৰতাল নৃত্য' কোন বাদ্যযন্ত্ৰ লৈ পৰিবেশন কৰা হয়?"
-      },
-      "options": [
-        { "en": "Dhol", "as": "ঢোল" },
-        { "en": "Bhortal (large cymbals)", "as": "ভোৰতাল (ডাঙৰ তাল)" },
-        { "en": "Flute", "as": "বাঁহী" },
-        { "en": "Gogona", "as": "গগণা" }
-      ],
-      "correct": 1,
-      "explanation": {
-        "en": "Bhortal Nritya is performed by dancers holding large cymbals called Bhortal.",
-        "as": "ভোৰতাল নৃত্য ভোৰতাল নামৰ ডাঙৰ তাল হাতত লৈ পৰিবেশন কৰা হয়।"
+        "en": "The Bhortal Nritya of Barpeta is danced with the bhortal, the large cymbal that the Sattriya article lists among the tala cymbals.",
+        "as": "বৰপেটাৰ ভোৰতাল নৃত্য ভোৰতাল লৈ নচা হয়, যি ডাঙৰ কৰতাল, আৰু সাত্ৰীয়া প্ৰবন্ধই ইয়াক তালৰ কৰতালসমূহৰ এটা হিচাপে লিখিছে।"
       }
     },
     {
@@ -247,15 +415,27 @@
         "as": "অসমীয়া সংস্কৃতিত 'ওজাপালি' কিসৰ পৰম্পৰাগত ৰূপ?"
       },
       "options": [
-        { "en": "Folk dance-drama with narration", "as": "আখ্যানসহ লোক নাট্য-নৃত্য" },
-        { "en": "Puppet show", "as": "পুতলা নাচ" },
-        { "en": "Cooking style", "as": "ৰন্ধন শৈলী" },
-        { "en": "Weaving technique", "as": "বোৱা কৌশল" }
+        {
+          "en": "Cooking style",
+          "as": "ৰন্ধন শৈলী"
+        },
+        {
+          "en": "Puppet show",
+          "as": "পুতলা নাচ"
+        },
+        {
+          "en": "Folk dance-drama with narration",
+          "as": "আখ্যানসহ লোক নাট্য-নৃত্য"
+        },
+        {
+          "en": "Weaving technique",
+          "as": "বোৱা কৌশল"
+        }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "Ojapali is a traditional folk dance-drama form with narration and music.",
-        "as": "ওজাপালি আখ্যান আৰু সংগীতসহ এক পৰম্পৰাগত লোক নাট্য-নৃত্য।"
+        "en": "Ojapali is a narrative song-and-dance tradition led by an oja with a pali chorus, blending sung narration, dialogue, gesture and semi-improvised drama to the khutitaal.",
+        "as": "ওজাপালি এটা আখ্যানমূলক গীত-নৃত্য পৰম্পৰা, যি ওজাৰ নেতৃত্বত পালি দলে পৰিবেশন কৰে, গোৱা আখ্যান, সংলাপ, ভংগী আৰু আধা-উদগতি নাট খুটিতালৰ লগত মিলাই।"
       }
     },
     {
@@ -264,15 +444,27 @@
         "as": "ৰঙালী বিহুৰ গৰুৰ বাবে উৎসৰ্গিত প্ৰথম দিনটোক কি বোলা হয়?"
       },
       "options": [
-        { "en": "Goru Bihu", "as": "গৰু বিহু" },
-        { "en": "Manuh Bihu", "as": "মানুহ বিহু" },
-        { "en": "Gosai Bihu", "as": "গোসাঁই বিহু" },
-        { "en": "Husori Bihu", "as": "হুচৰি বিহু" }
+        {
+          "en": "Husori Bihu",
+          "as": "হুচৰি বিহু"
+        },
+        {
+          "en": "Manuh Bihu",
+          "as": "মানুহ বিহু"
+        },
+        {
+          "en": "Gosai Bihu",
+          "as": "গোসাঁই বিহু"
+        },
+        {
+          "en": "Goru Bihu",
+          "as": "গৰু বিহু"
+        }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "The first day is Goru Bihu, devoted to cattle.",
-        "as": "প্ৰথম দিনটো গৰু বিহু, গৰুৰ বাবে উৎসৰ্গিত।"
+        "en": "Goru Bihu is the cattle day, observed on the last day of the year, when the cows are bathed in the river and fed with gourd and brinjal.",
+        "as": "বছৰৰ শেষ দিনটো গৰুৰ বাবে ৰখা হয়, যত গাইজনীক নদীত ধুৱাই লাউ, বেঙেনা আৰু নাৰিকলৰে খুৱাই আৰু তেওঁলোকক পূজা কৰা হয়।"
       }
     },
     {
@@ -281,15 +473,27 @@
         "as": "অসমীয়া নৱবৰ্ষ হিচাপে পালিত ৰঙালী বিহুৰ দ্বিতীয় দিনটোক কি বোলা হয়?"
       },
       "options": [
-        { "en": "Goru Bihu", "as": "গৰু বিহু" },
-        { "en": "Manuh Bihu", "as": "মানুহ বিহু" },
-        { "en": "Gosai Bihu", "as": "গোসাঁই বিহু" },
-        { "en": "Bhor Bihu", "as": "ভ'ৰ বিহু" }
+        {
+          "en": "Manuh Bihu",
+          "as": "মানুহ বিহু"
+        },
+        {
+          "en": "Goru Bihu",
+          "as": "গৰু বিহু"
+        },
+        {
+          "en": "Gosai Bihu",
+          "as": "গোসাঁই বিহু"
+        },
+        {
+          "en": "Bhor Bihu",
+          "as": "ভ'ৰ বিহু"
+        }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "The second day is Manuh Bihu, the Assamese New Year.",
-        "as": "দ্বিতীয় দিনটো মানুহ বিহু, অসমীয়া নৱবৰ্ষ।"
+        "en": "Manuh Bihu follows on 15 April as the New Year Day, when people take blessings from elders and wear new clothes.",
+        "as": "মানুহ বিহু 15 এপ্ৰিলত নৱবৰ্ষৰ দিন হিচাপে আহে, যত মানুহে জ্যেষ্ঠৰ পৰা আশীৰ্বাদ লয় আৰু নতুন কাপোৰ পিন্ধে।"
       }
     },
     {
@@ -298,32 +502,56 @@
         "as": "অসমৰ 'এৰি' পাট আন কোন নামেৰে জনা যায়?"
       },
       "options": [
-        { "en": "Ahimsa silk / Endi", "as": "অহিংসা পাট / এণ্ডি" },
-        { "en": "Muga", "as": "মুগা" },
-        { "en": "Pat", "as": "পাট" },
-        { "en": "Tasar", "as": "তচৰ" }
+        {
+          "en": "Muga",
+          "as": "মুগা"
+        },
+        {
+          "en": "Ahimsa silk / Endi",
+          "as": "অহিংসা পাট / এণ্ডি"
+        },
+        {
+          "en": "Pat",
+          "as": "পাট"
+        },
+        {
+          "en": "Tasar",
+          "as": "তচৰ"
+        }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Eri silk is also known as Endi or Ahimsa silk.",
-        "as": "এৰি পাটক এণ্ডি বা অহিংসা পাট বুলিও জনা যায়।"
+        "en": "Eri silk is the peace silk, called ahimsa silk because the cocoon is taken after the moth leaves and the worm is not killed.",
+        "as": "এৰী ৰেচম শান্তিৰ ৰেচম, যাক অহিংসা ৰেচম বোলা হয় কাৰণ পলুটি ওলাই যোৱাৰ পিছত গুটিটো লোৱা হয় আৰু পলুক মৰা নহয়।"
       }
     },
     {
       "q": {
-        "en": "Which place of Assam is known as the cultural capital and is famous for its Sattras?",
-        "as": "অসমৰ কোন স্থানক সাংস্কৃতিক ৰাজধানী বুলি জনা যায় আৰু সত্ৰৰ বাবে বিখ্যাত?"
+        "en": "Which river island of Assam emerged as a cultural and religious centre in the 16th century and is famous for its Sattras?",
+        "as": "অসমৰ কোনখন নদী-দ্বীপ ষোড়শ শতিকাত সাংস্কৃতিক আৰু ধৰ্মীয় কেন্দ্ৰ হিচাপে গঢ় লৈ উঠিছিল আৰু সত্ৰৰ বাবে বিখ্যাত?"
       },
       "options": [
-        { "en": "Guwahati", "as": "গুৱাহাটী" },
-        { "en": "Majuli", "as": "মাজুলী" },
-        { "en": "Jorhat", "as": "যোৰহাট" },
-        { "en": "Sivasagar", "as": "শিৱসাগৰ" }
+        {
+          "en": "Guwahati",
+          "as": "গুৱাহাটী"
+        },
+        {
+          "en": "Jorhat",
+          "as": "যোৰহাট"
+        },
+        {
+          "en": "Majuli",
+          "as": "মাজুলী"
+        },
+        {
+          "en": "Sivasagar",
+          "as": "শিৱসাগৰ"
+        }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "Majuli is regarded as the cultural capital of Assam and is famous for its Sattras.",
-        "as": "মাজুলীক অসমৰ সাংস্কৃতিক ৰাজধানী বুলি গণ্য কৰা হয় আৰু ইয়াৰ সত্ৰৰ বাবে বিখ্যাত।"
+        "en": "Majuli emerged as a cultural and religious centre of Assam in the sixteenth century after Sankardev's visit, and the satras he and his followers built still stand there.",
+        "as": "মাজুলী শংকৰদেৱৰ ভ্ৰমণৰ পিছত ষোড়শ শতিকাত অসমৰ সাংস্কৃতিক আৰু ধৰ্মীয় কেন্দ্ৰ হিচাপে গঢ় লৈ উঠিছিল, আৰু তেওঁ তথা অনুগামীসকলে সজা সত্ৰসমূহ এতিয়াও তাত আছে।"
       }
     },
     {
@@ -332,15 +560,27 @@
         "as": "পৰম্পৰাগত অসমীয়া 'শৰাই' কি কামত ব্যৱহাৰ কৰা হয়?"
       },
       "options": [
-        { "en": "Storing water", "as": "পানী ৰখা" },
-        { "en": "Offering betel nut and showing respect", "as": "তামোল আগবঢ়াই সন্মান জনোৱা" },
-        { "en": "Playing music", "as": "সংগীত বজোৱা" },
-        { "en": "Lighting lamps", "as": "চাকি জ্বলোৱা" }
+        {
+          "en": "Storing water",
+          "as": "পানী ৰখা"
+        },
+        {
+          "en": "Lighting lamps",
+          "as": "চাকি জ্বলোৱা"
+        },
+        {
+          "en": "Playing music",
+          "as": "সংগীত বজোৱা"
+        },
+        {
+          "en": "Offering betel nut and showing respect",
+          "as": "তামোল আগবঢ়াই সন্মান জনোৱা"
+        }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "The Xorai is a tray used to offer betel nut and show respect.",
-        "as": "শৰাই তামোল আগবঢ়াই সন্মান জনোৱাৰ বাবে ব্যৱহৃত এখন tray।"
+        "en": "The xorai is an offering tray on a stand, used to offer tamul-paan to a guest as a sign of welcome and also in felicitations.",
+        "as": "শৰাই এটা ভৰি থকা আগবঢ়োৱা পাচি, যি অতিথিক তামোল-পাণ আদৰৰ চিন হিচাপে আগবঢ়াবলৈ আৰু সন্মান জনাবলৈ ব্যৱহাৰ কৰা হয়।"
       }
     },
     {
@@ -349,15 +589,27 @@
         "as": "বিহু নৃত্য পৰম্পৰাগতভাৱে কোনে পৰিবেশন কৰে?"
       },
       "options": [
-        { "en": "Only men", "as": "কেৱল পুৰুষে" },
-        { "en": "Only women", "as": "কেৱল মহিলায়ে" },
-        { "en": "Both men and women", "as": "পুৰুষ আৰু মহিলা উভয়ে" },
-        { "en": "Only children", "as": "কেৱল ল'ৰা-ছোৱালীয়ে" }
+        {
+          "en": "Both men and women",
+          "as": "পুৰুষ আৰু মহিলা উভয়ে"
+        },
+        {
+          "en": "Only women",
+          "as": "কেৱল মহিলায়ে"
+        },
+        {
+          "en": "Only men",
+          "as": "কেৱল পুৰুষে"
+        },
+        {
+          "en": "Only children",
+          "as": "কেৱল ল'ৰা-ছোৱালীয়ে"
+        }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "The Bihu dance is performed by both men and women.",
-        "as": "বিহু নৃত্য পুৰুষ আৰু মহিলা উভয়ে পৰিবেশন কৰে।"
+        "en": "The Bihu dance is performed by both men and women, the men playing the dhol and pepa while the women dance in a line.",
+        "as": "বিহু নৃত্য নাৰী-পুৰুষ দুয়োৱে পৰিবেশন কৰে, পুৰুষে ঢোল আৰু পেঁপা বজায় আনহাতে মহিলাসকলে শাৰী পাতি নাচে।"
       }
     },
     {
@@ -366,15 +618,27 @@
         "as": "বিহু নৃত্য কোন বাদ্যযন্ত্ৰৰ লগত পৰিবেশন কৰা হয়?"
       },
       "options": [
-        { "en": "Dhol, Pepa and Gogona", "as": "ঢোল, পেঁপা আৰু গগণা" },
-        { "en": "Sitar and Tabla", "as": "চিতাৰ আৰু তবলা" },
-        { "en": "Violin and Piano", "as": "বেহেলা আৰু পিয়ানো" },
-        { "en": "Guitar and Drums", "as": "গীটাৰ আৰু ড্ৰাম" }
+        {
+          "en": "Sitar and Tabla",
+          "as": "চিতাৰ আৰু তবলা"
+        },
+        {
+          "en": "Dhol, Pepa and Gogona",
+          "as": "ঢোল, পেঁপা আৰু গগণা"
+        },
+        {
+          "en": "Violin and Piano",
+          "as": "বেহেলা আৰু পিয়ানো"
+        },
+        {
+          "en": "Guitar and Drums",
+          "as": "গীটাৰ আৰু ড্ৰাম"
+        }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Bihu dance is accompanied by the Dhol, Pepa and Gogona.",
-        "as": "বিহু নৃত্য ঢোল, পেঁপা আৰু গগণাৰ লগত পৰিবেশন কৰা হয়।"
+        "en": "The Bihu dance is accompanied by the dhol, the pepa and the gogona, with the tala and the flute joining in.",
+        "as": "বিহু নৃত্যৰ লগত ঢোল, পেঁপা আৰু গগণা বজোৱা হয়, লগতে তাল আৰু বাঁহীও যোগ হয়, আৰু এই বাদ্যসমূহেই বিহুৰ চিনাকি সুৰ সৃষ্টি কৰে।"
       }
     },
     {
@@ -383,15 +647,27 @@
         "as": "'গগণা' অসমৰ এটা সৰু বাদ্যযন্ত্ৰ কিসৰ পৰা তৈয়াৰ কৰা হয়?"
       },
       "options": [
-        { "en": "Bamboo", "as": "বাঁহ" },
-        { "en": "Metal", "as": "ধাতু" },
-        { "en": "Wood", "as": "কাঠ" },
-        { "en": "Bone", "as": "হাড়" }
+        {
+          "en": "Wood",
+          "as": "কাঠ"
+        },
+        {
+          "en": "Metal",
+          "as": "ধাতু"
+        },
+        {
+          "en": "Bamboo",
+          "as": "বাঁহ"
+        },
+        {
+          "en": "Bone",
+          "as": "হাড়"
+        }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "The Gogona is a small bamboo instrument.",
-        "as": "গগণা বাঁহেৰে তৈয়াৰী এটা সৰু বাদ্যযন্ত্ৰ।"
+        "en": "The gogona is cut from a piece of bamboo or horn with a split at one end, and it is held to the mouth and plucked.",
+        "as": "গগণা বাঁহ বা শিঙৰ টুকুৰাৰ পৰা কটা হয়, যাৰ এটা মূৰত ফাট থাকে, আৰু ইয়াক মুখত লগাই টনা হয়, যাৰ পৰা টঙ টঙ শব্দ ওলায়।"
       }
     },
     {
@@ -400,15 +676,27 @@
         "as": "ভাৰতৰ বিখ্যাত লোকচিত্ৰ মধুবনী চিত্ৰকলা কোন ৰাজ্যৰ?"
       },
       "options": [
-        { "en": "Bihar", "as": "বিহাৰ" },
-        { "en": "Assam", "as": "অসম" },
-        { "en": "Odisha", "as": "ওড়িশা" },
-        { "en": "Gujarat", "as": "গুজৰাট" }
+        {
+          "en": "Gujarat",
+          "as": "গুজৰাট"
+        },
+        {
+          "en": "Assam",
+          "as": "অসম"
+        },
+        {
+          "en": "Odisha",
+          "as": "ওড়িশা"
+        },
+        {
+          "en": "Bihar",
+          "as": "বিহাৰ"
+        }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "Madhubani painting belongs to Bihar.",
-        "as": "মধুবনী চিত্ৰকলা বিহাৰৰ।"
+        "en": "Madhubani painting, also called Mithila art, is practised in the Mithila region, which on the Indian side lies in Bihar.",
+        "as": "মধুবনী চিত্ৰকলা, যাক মিথিলা কলাও কোৱা হয়, মিথিলা অঞ্চলত কৰা হয়, যি ভাৰতৰ ফালে বিহাৰত পৰে, আৰু ইয়াৰ নাৰীসকলে বেৰত ৰঙেৰে ছবি আঁকে।"
       }
     },
     {
@@ -417,15 +705,27 @@
         "as": "বিহু উৎসৱ মূলতঃ কিসৰ সৈতে জড়িত?"
       },
       "options": [
-        { "en": "Monsoon rains", "as": "বৰ্ষাৰ বৰষুণ" },
-        { "en": "Seasons and agricultural harvest", "as": "ঋতু আৰু কৃষি শস্য" },
-        { "en": "Winter only", "as": "কেৱল শীত" },
-        { "en": "Full moon worship", "as": "পূৰ্ণিমা পূজা" }
+        {
+          "en": "Seasons and agricultural harvest",
+          "as": "ঋতু আৰু কৃষি শস্য"
+        },
+        {
+          "en": "Monsoon rains",
+          "as": "বৰ্ষাৰ বৰষুণ"
+        },
+        {
+          "en": "Winter only",
+          "as": "কেৱল শীত"
+        },
+        {
+          "en": "Full moon worship",
+          "as": "পূৰ্ণিমা পূজা"
+        }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "The three Bihus mark the changing seasons and agricultural cycle.",
-        "as": "তিনিওটা বিহু ঋতু পৰিৱৰ্তন আৰু কৃষি চক্ৰৰ সৈতে জড়িত।"
+        "en": "The three Bihus mark the agricultural year, Bohag at sowing and spring, Kati at the lean season, and Magh at the end of the harvest.",
+        "as": "তিনিওটা বিহুৱে কৃষি বছৰৰ চিন দিয়ে: ব'হাগ সিঁচা আৰু বসন্তত, কাতি অভাৱৰ সময়ত, আৰু মাঘ শস্য চপোৱাৰ শেষত।"
       }
     }
   ]

@@ -1,0 +1,180 @@
+{
+  "batch": 241,
+  "file": "data/mock-test/gk/art-culture/set-7.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "The Ahom monuments were checked against their own articles and against the Ahom dynasty article, and the UNESCO date against the World Heritage list row for the Moidams.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 23,
+    "definitional_or_general": 0,
+    "no_source_found": 0,
+    "corrected": 3,
+    "contested": 0,
+    "note": "One wrong answer: the Charaideo Moidams were inscribed in 2024, not 2023, and no option carried 2024, so the 2020 distractor was replaced and the key moved. Two stems needed narrowing: the Rang Ghar question could be answered Rudra Singha or Pramatta Singha as written, and the Kareng Ghar stands at Garhgaon 15 km from Sivasagar rather than in Sivasagar, with the seven-storey description belonging to the Talatal Ghar."
+  },
+  "corrected": [
+    {
+      "q": 15,
+      "was": "Options were 2023, 2010, 2015, 2020 with the answer 2023",
+      "now": "Option 2020 replaced by 2024, and the answer set to 2024",
+      "why": "The Moidams were inscribed in 2024, not 2023. The World Heritage list gives the Moidams row as \"Assam | 2024 | 1711; iii, iv (cultural)\" and the UNESCO list entry is site 1711. No option carried 2024, so the 2020 distractor was replaced and the key moved to it.",
+      "source": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_India"
+    },
+    {
+      "q": 12,
+      "was": "\"Which Ahom king is credited with building the Rang Ghar?\" with Rudra Singha among the options",
+      "now": "\"Under which Ahom king was the Rang Ghar completed in 1746?\"",
+      "why": "The Rang Ghar article says the building \"was first constructed during the reign of Swargadeo Rudra Singha with bamboo and wood\" and gives Pramatta Singha as main contractor, with the venue completed in 1746. As the stem stood, both kings had a claim, so it now asks about completion.",
+      "source": "https://en.wikipedia.org/wiki/Rang_Ghar"
+    },
+    {
+      "q": 16,
+      "was": "\"The Kareng Ghar, a seven-storeyed royal palace, is located at which place?\" with the answer Sivasagar",
+      "now": "\"The Kareng Ghar, the royal palace of the Ahoms at Garhgaon, lies about 15 km from which town?\"",
+      "why": "The Kareng Ghar article says it \"is located in Garhgaon 15 km from Sivasagar\", so Sivasagar is the nearest town, not the site, and the seven-storey description belongs to the Talatal Ghar. The stem now says both.",
+      "source": "https://en.wikipedia.org/wiki/Kareng_Ghar"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Nilachal Hill",
+      "note": "\"| location = Nilachal Hill, Guwahati\"",
+      "source": "https://en.wikipedia.org/wiki/Kamakhya_Temple"
+    },
+    {
+      "q": 1,
+      "answer": "Guwahati",
+      "note": "Kamakhya is located at Guwahati, Assam",
+      "source": "https://en.wikipedia.org/wiki/Kamakhya_Temple"
+    },
+    {
+      "q": 2,
+      "answer": "Kamakhya Temple",
+      "note": "\"| festival = Ambubachi Mela\"",
+      "source": "https://en.wikipedia.org/wiki/Kamakhya_Temple"
+    },
+    {
+      "q": 3,
+      "answer": "Vaishnavism",
+      "note": "Sankardeva propagated the Ekasarana Naam Dharma, the single-name Vaishnavism of the sattras",
+      "source": "https://en.wikipedia.org/wiki/Srimanta_Sankardeva"
+    },
+    {
+      "q": 4,
+      "answer": "Prayer hall",
+      "note": "\"Namghar (lit. prayer house) is a place for congregational worship\"",
+      "source": "https://en.wikipedia.org/wiki/Namghar"
+    },
+    {
+      "q": 5,
+      "answer": "A Vaishnavite monastery",
+      "note": "A satra is the Vaishnavite monastery of the Ekasarana tradition",
+      "source": "https://en.wikipedia.org/wiki/Satra_(Ekasarana_Dharma)"
+    },
+    {
+      "q": 6,
+      "answer": "Majuli",
+      "note": "Dakhinpat Satra on Majuli \"is known for celebrating Raasleela\"",
+      "source": "https://en.wikipedia.org/wiki/Majuli"
+    },
+    {
+      "q": 7,
+      "answer": "Ahom dynasty",
+      "note": "Rang Ghar is Ahom architecture, built under Rudra Singha and Pramatta Singha",
+      "source": "https://en.wikipedia.org/wiki/Rang_Ghar"
+    },
+    {
+      "q": 8,
+      "answer": "A royal viewing pavilion",
+      "note": "The Rang Ghar is the Ahom amphitheatre where the court watched sports; sports venue completed 1746",
+      "source": "https://en.wikipedia.org/wiki/Rang_Ghar"
+    },
+    {
+      "q": 9,
+      "answer": "Ahom",
+      "note": "Talatal Ghar is Ahom architecture with seven storeys",
+      "source": "https://en.wikipedia.org/wiki/Talatal_Ghar"
+    },
+    {
+      "q": 10,
+      "answer": "Ahom Kingdom",
+      "note": "Sivasagar was the Ahom capital Rangpur",
+      "source": "https://en.wikipedia.org/wiki/Sivasagar"
+    },
+    {
+      "q": 11,
+      "answer": "A temple",
+      "note": "Sivasagar Sivadol is a Shiva temple built in 1734 by Bar Raja Ambika",
+      "source": "https://en.wikipedia.org/wiki/Sivasagar_Sivadol"
+    },
+    {
+      "q": 13,
+      "answer": "Maidams (burial mounds)",
+      "note": "\"famous for its vast collection of maidams (tumuli) which are the burial mounds of the ruling Ahom kings\"",
+      "source": "https://en.wikipedia.org/wiki/Charaideo"
+    },
+    {
+      "q": 14,
+      "answer": "Ahom Kingdom",
+      "note": "The maidams are the burial mounds of the Ahom kings",
+      "source": "https://en.wikipedia.org/wiki/Maidam"
+    },
+    {
+      "q": 16,
+      "answer": "Sivasagar",
+      "note": "\"is located in Garhgaon 15 km from Sivasagar\"",
+      "source": "https://en.wikipedia.org/wiki/Kareng_Ghar"
+    },
+    {
+      "q": 17,
+      "answer": "Brahmaputra",
+      "note": "Majuli, the largest river island, lies in the Brahmaputra",
+      "source": "https://en.wikipedia.org/wiki/Majuli"
+    },
+    {
+      "q": 18,
+      "answer": "Guwahati",
+      "note": "Umananda temple on Peacock Island in the Brahmaputra at Guwahati",
+      "source": "https://en.wikipedia.org/wiki/Umananda_Temple"
+    },
+    {
+      "q": 19,
+      "answer": "Hajo",
+      "note": "Hayagriva Madhava temple at Hajo on Manikuta hill",
+      "source": "https://en.wikipedia.org/wiki/Hajo"
+    },
+    {
+      "q": 20,
+      "answer": "Hindus, Muslims and Buddhists",
+      "note": "\"It is a meeting point of Buddhists, Hindus and Muslims due to the various pilgrimage sites\"",
+      "source": "https://en.wikipedia.org/wiki/Hajo"
+    },
+    {
+      "q": 21,
+      "answer": "Guwahati",
+      "note": "\"Basistha temple is a Shiva mandir located in the south-east corner of Guwahati city\"",
+      "source": "https://en.wikipedia.org/wiki/Basistha_Temple"
+    },
+    {
+      "q": 22,
+      "answer": "Kamadeva (god of love)",
+      "note": "The Madan Kamdev site is an archaeological site in Kamrup with medieval temple carvings",
+      "source": "https://en.wikipedia.org/wiki/Madan_Kamdev"
+    },
+    {
+      "q": 23,
+      "answer": "One-horned rhinoceros",
+      "note": "\"over 70% of its population occurs at a single site, Kaziranga National Park\"",
+      "source": "https://en.wikipedia.org/wiki/Indian_rhinoceros"
+    },
+    {
+      "q": 24,
+      "answer": "About 600 years",
+      "note": "\"Ahom dynasty (1228-1826) ... ruled the Ahom Kingdom ... for nearly 600 years\"",
+      "source": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+    }
+  ],
+  "unverified": []
+}

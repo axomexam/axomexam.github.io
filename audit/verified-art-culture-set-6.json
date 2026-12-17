@@ -1,0 +1,193 @@
+{
+  "batch": 240,
+  "file": "data/mock-test/gk/art-culture/set-6.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "The Bihu questions were checked against the Bihu article, the dances and instruments against their own articles, and the rest against the state or festival articles.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 24,
+    "definitional_or_general": 1,
+    "no_source_found": 0,
+    "corrected": 4,
+    "contested": 0,
+    "note": "No answer was wrong. Four stems needed the article's own wording: Ali-Ai-Ligang was called a harvest festival when the article calls it a sowing festival, Sattriya was said to be introduced rather than attributed to Sankaradeva's systematisation, Bhortal Nritya needed its Barpeta home, and Majuli was called a cultural capital where the article says cultural and religious centre."
+  },
+  "corrected": [
+    {
+      "q": 3,
+      "was": "\"Sattriya dance was introduced by which Vaishnava saint?\"",
+      "now": "\"The modern form of Sattriya dance is attributed to which Vaishnava saint?\"",
+      "why": "The Sattriya article says \"The modern form of Sattriya is attributed to the 16th century Sankaradeva, who systematized the dance using the ancient texts\", so the stem now matches that wording.",
+      "source": "https://en.wikipedia.org/wiki/Sattriya"
+    },
+    {
+      "q": 12,
+      "was": "\"Ali-Ai-Ligang is the harvest festival of which tribe\"",
+      "now": "\"Ali-Ai-Ligang is the spring sowing festival of which tribe\"",
+      "why": "The festival article says \"The festival marks onset of sowing seeds\". It is a sowing festival, not a harvest one, so the stem was corrected.",
+      "source": "https://en.wikipedia.org/wiki/Ali_A:yé_Lígang"
+    },
+    {
+      "q": 13,
+      "was": "\"The Bhortal Nritya of Assam is performed holding which instrument?\"",
+      "now": "\"The Bhortal Nritya of Barpeta is danced holding which instrument?\"",
+      "why": "The Assam article lists \"Barpeta's Bhortal Nritya\" among the dance forms, and the Sattriya article lists Bhortal among the tala cymbals (Manjira, Bhortal, Bihutal, Patital, Khutital). The stem now carries the sourced place.",
+      "source": "https://en.wikipedia.org/wiki/Assam"
+    },
+    {
+      "q": 18,
+      "was": "\"Which place is known as the cultural capital\"",
+      "now": "\"Which river island emerged as a cultural and religious centre in the 16th century and is famous for its Sattras?\"",
+      "why": "The Majuli article says \"Majuli emerged as a cultural and religious centre of Assam in the 16th century, following the visit of the social reformer Srimanta Sankardev\". It does not use the phrase cultural capital.",
+      "source": "https://en.wikipedia.org/wiki/Majuli"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "April",
+      "note": "\"Rongali or Bohag Bihu observed in April\"",
+      "source": "https://en.wikipedia.org/wiki/Bihu"
+    },
+    {
+      "q": 1,
+      "answer": "Bohag Bihu",
+      "note": "\"Rongali or Bohag Bihu\"",
+      "source": "https://en.wikipedia.org/wiki/Bihu"
+    },
+    {
+      "q": 2,
+      "answer": "Uruka",
+      "note": "\"This was known as the Uruka\"",
+      "source": "https://en.wikipedia.org/wiki/Bihu"
+    },
+    {
+      "q": 4,
+      "answer": "2000",
+      "note": "\"On November 15 of the year 2000, the Sangeet Natak Akademi of India recognised Sattriya as one of the eight classical dances of India\"",
+      "source": "https://en.wikipedia.org/wiki/Sattriya"
+    },
+    {
+      "q": 5,
+      "answer": "Headgear",
+      "note": "\"Traditional conical hat of Assam\"",
+      "source": "https://en.wikipedia.org/wiki/Jaapi"
+    },
+    {
+      "q": 6,
+      "answer": "Percussion instrument",
+      "note": "The dhol is the barrel drum of Bihu music",
+      "source": "https://en.wikipedia.org/wiki/Dhol"
+    },
+    {
+      "q": 7,
+      "answer": "Buffalo",
+      "note": "\"It is usually made with the horn of a buffalo\"",
+      "source": "https://en.wikipedia.org/wiki/Pepa_(instrument)"
+    },
+    {
+      "q": 8,
+      "answer": "Golden",
+      "note": "\"Wild Silk from Assam with a yellowish golden tint\"",
+      "source": "https://en.wikipedia.org/wiki/Muga_silk"
+    },
+    {
+      "q": 9,
+      "answer": "Towel and mark of respect",
+      "note": "The gamosa is a woven rectangular textile offered as a mark of respect",
+      "source": "https://en.wikipedia.org/wiki/Gamosa"
+    },
+    {
+      "q": 10,
+      "answer": "Bodo",
+      "note": "\"Main traditional dance of Bodo people\"",
+      "source": "https://en.wikipedia.org/wiki/Bagurumba"
+    },
+    {
+      "q": 11,
+      "answer": "Bodo",
+      "note": "\"|holiday_name = Bwisagu<br />Bodo New Year\"",
+      "source": "https://en.wikipedia.org/wiki/Bwisagu"
+    },
+    {
+      "q": 12,
+      "answer": "Mishing",
+      "note": "\"The festival marks onset of sowing seeds\"",
+      "source": "https://en.wikipedia.org/wiki/Ali_A:yé_Lígang"
+    },
+    {
+      "q": 13,
+      "answer": "Bhortal (large cymbals)",
+      "note": "\"various types of Tālas or cymbals (Manjira, Bhortal, Bihutal, Patital, Khutital)\"",
+      "source": "https://en.wikipedia.org/wiki/Sattriya"
+    },
+    {
+      "q": 14,
+      "answer": "Folk dance-drama with narration",
+      "note": "\"an Assamese narrative song-dance tradition\"; \"blends sung narration, dialogue, gesture and semi-improvised dramatisation\"",
+      "source": "https://en.wikipedia.org/wiki/Ojapali"
+    },
+    {
+      "q": 15,
+      "answer": "Goru Bihu",
+      "note": "\"The goru bihu or cattle worship rites are observed on the last day of the year\"",
+      "source": "https://en.wikipedia.org/wiki/Bihu"
+    },
+    {
+      "q": 16,
+      "answer": "Manuh Bihu",
+      "note": "\"This is followed by manuh bihu on 15 April, the New Year Day\"",
+      "source": "https://en.wikipedia.org/wiki/Bihu"
+    },
+    {
+      "q": 17,
+      "answer": "Ahimsa silk / Endi",
+      "note": "\"Eri silk is a type of peace silk\"; \"the fabric of peace when it is processed without killing the silkworm\"",
+      "source": "https://en.wikipedia.org/wiki/Eri_silk"
+    },
+    {
+      "q": 18,
+      "answer": "Majuli",
+      "note": "\"Majuli emerged as a cultural and religious centre of Assam in the 16th century\"",
+      "source": "https://en.wikipedia.org/wiki/Majuli"
+    },
+    {
+      "q": 19,
+      "answer": "Offering betel nut and showing respect",
+      "note": "\"As an offering tray for tamul-pan (betel nuts and betel leaves) to guests as a sign of welcome and thanks\"",
+      "source": "https://en.wikipedia.org/wiki/Xorai"
+    },
+    {
+      "q": 20,
+      "answer": "Both men and women",
+      "note": "The Bihu dance is performed by men and women together",
+      "source": "https://en.wikipedia.org/wiki/Bihu"
+    },
+    {
+      "q": 21,
+      "answer": "Dhol, Pepa and Gogona",
+      "note": "Bihu music is carried by the dhol, the pepa and the gogona",
+      "source": "https://en.wikipedia.org/wiki/Bihu"
+    },
+    {
+      "q": 22,
+      "answer": "Bamboo",
+      "note": "\"It is made of a piece of bamboo/horn that has a bifurcation on one end\"",
+      "source": "https://en.wikipedia.org/wiki/Gogona"
+    },
+    {
+      "q": 23,
+      "answer": "Bihar",
+      "note": "\"Madhubani art (also known as Mithila art) is a style of painting practiced in the Mithila region of Nepal and Bihar\"",
+      "source": "https://en.wikipedia.org/wiki/Madhubani_art"
+    },
+    {
+      "q": 24,
+      "answer": "Seasons and agricultural harvest",
+      "note": "\"is of three types ... observed in April ... October or November ... January\"",
+      "source": "https://en.wikipedia.org/wiki/Bihu"
+    }
+  ],
+  "unverified": []
+}

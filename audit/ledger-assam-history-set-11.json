@@ -1,0 +1,50 @@
+{
+  "batch": 254,
+  "file": "data/mock-test/gk/assam-history/set-11.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0). All 25 arrived failing on explanation length and tautology; one of my rewrites needed a capital-letter fix for the answer word Brahmins",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> PASS (A 6/24%, B 7/28%, C 6/24%, D 6/24%, run 1) after one --rebalance; the file arrived with a run of 2",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed; three stems rewritten, no option text changed)",
+  "dup": "dup_answers.py -> 50 duplicate groups across 221 files, none of them in this file",
+  "superlatives": "The first-historical-kingdom claim was tested and held: the Kamarupa article says the kingdom was, along with Davaka, the first historical kingdom of Assam. The two China answers could not be tested at all because no article carries them",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 2,
+    "fixed": 25,
+    "already_correct": 21,
+    "removed": 0,
+    "factual_wrong": 2,
+    "structural_fixes": 0,
+    "question_level_fixes": 4,
+    "explanation_rewrites": 25,
+    "total_corrections": 31,
+    "language_fixes": 0,
+    "rebalanced": 1,
+    "note": "Two answers rested on a Tang embassy that no article records, and both were rebuilt on sourced facts with the keys moved. One stem merged the Apsad and Nidhanpur inscriptions, and one used a spelling of the Mlechchha capital that the source does not use."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kamarupa - 'The term Kamarupa first appears in the Allahabad pillar inscription of Samudragupta'; 'the first historical kingdom of Assam'; 'Karatoya ... in the west ... Sadiya in the east'",
+    "https://en.wikipedia.org/wiki/Davaka_kingdom - 'located in current central region of Assam'; 'Nagaon district'",
+    "https://en.wikipedia.org/wiki/Narakasura - '| relatives = Bhumi (mother)'; 'founding ruler of the legendary Bhauma dynasty'; 'established the kingdom of Pragjyotisha after overthrowing ... Ghatakasura'",
+    "https://en.wikipedia.org/wiki/Bhauma_dynasty - 'Bhagadatta | son of Naraka'",
+    "https://en.wikipedia.org/wiki/Umachal_rock_inscription - 'north-eastern slopes of the Nilachal Hills (called Umachal), near Guwahati'; Surendravarman identified with Mahendravarman",
+    "https://en.wikipedia.org/wiki/Varman_dynasty - 'Mahendravarman (470-494) performed two horse sacrifices'",
+    "https://en.wikipedia.org/wiki/Nidhanpur_copperplate_inscription - 'renewal of a land grant to Brahmins'; 'more than two hundred vaidika brahmanas belonging to 56 gotras'",
+    "https://en.wikipedia.org/wiki/Xuanzang - 'Si-Yu-Ki: Buddhist Records of the Western World'; 'titled the Records of the Western Regions'",
+    "https://en.wikipedia.org/wiki/Mlechchha_dynasty - '| capital = Harruppesvar (present-day Tezpur)'",
+    "https://en.wikipedia.org/wiki/Harshacharita - '| author = Banabhatta'"
+  ],
+  "verification": {
+    "method": "Every inscription was checked against its own article rather than a general history, and the Chinese-embassy claims were searched across all cached articles before being judged unsourced.",
+    "unverified": 2,
+    "contested": 0,
+    "detail": "audit/report-batch-254.md",
+    "open_items": [
+      "The Bhaskaravarman-Tai-tsung embassy is standard in Assam GK books but absent from Wikipedia, so it cannot be used.",
+      "No article records Kamarupa's embassy in the Tang dynastic records."
+    ]
+  }
+}

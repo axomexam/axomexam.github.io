@@ -1,0 +1,49 @@
+{
+  "batch": 255,
+  "file": "data/mock-test/gk/assam-history/set-12.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0). All 25 arrived failing on explanation length and tautology; two of my Assamese rewrites came in just under the tautology limit and one English one spelled Nara Narayan, which the answer check did not match",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> PASS (A 6/24%, B 6/24%, C 7/28%, D 6/24%, run 1). The file arrived at A 10 with a run of 5 and needed two rebalances",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed; two stems rewritten, one option text changed)",
+  "dup": "dup_answers.py -> 50 duplicate groups across 221 files, none of them in this file",
+  "superlatives": "Three were tested: the last Mlechchha king (the file said Vanamala, the infobox ends at Tyagasimha around 900), the last Pala king (Jaya Pala, correct), and Naranarayan as the greatest Koch king (no article says it, replaced with his dates)",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 1,
+    "fixed": 25,
+    "already_correct": 22,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "question_level_fixes": 3,
+    "explanation_rewrites": 25,
+    "total_corrections": 28,
+    "language_fixes": 0,
+    "rebalanced": 2,
+    "note": "One wrong answer: the last Mlechchha king is Tyagasimha, not Vanamala. One question credited Indrapala with copper-plate grants no article gives him, so it was rebuilt around Ratnapala. One superlative was removed from the Naranarayan stem."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mlechchha_dynasty - infobox leaders Salasthamba, Harjjaravarman, Tyagasimha (c. 890-900); 'twenty one rulers'; 'The grants of Ratnapala give the list of 21 kings'",
+    "https://en.wikipedia.org/wiki/Pala_dynasty_(Kamarupa) - 'lineage from the earlier Varman dynasty'; '| leader7 = Jaya Pala'; 'Like the Pala Empire of Bengal'",
+    "https://en.wikipedia.org/wiki/Kamata_Kingdom - 'Sandhya ... moved his capital west to Kamatapur'; 'styled himself Kamateswara'; 'displaced in 1498 by Alauddin Hussain Shah'",
+    "https://en.wikipedia.org/wiki/Khen_dynasty - '| capital = Kamatapur'; '|p1 = Kamata Kingdom'",
+    "https://en.wikipedia.org/wiki/Baro-Bhuyan - 'confederacies of soldier-landowners'; 'resisted the invasion of Ghiyasuddin Iwaj Shah'; 'usurped state power (Arimatta in the 14th century)'",
+    "https://en.wikipedia.org/wiki/Koch_dynasty - 'came to power by overthrowing the Baro-Bhuyans'; 'two antagonistic branches Koch Bihar and Koch Hajo'",
+    "https://en.wikipedia.org/wiki/Koch_Hajo - 'under the Ahom kingdom'",
+    "https://en.wikipedia.org/wiki/Chilarai - 'as fast as a chila (kite/Eagle)'; '| birth_name = Sukladhwaja'",
+    "https://en.wikipedia.org/wiki/Kamakhya_Temple - Nara Narayan (1540-1587), son of Viswa Singha, completed the reconstruction in 1565"
+  ],
+  "verification": {
+    "method": "Dynasty boundaries were taken from the infobox leader lists rather than from prose, because that is where the first and last ruler of each line is stated.",
+    "unverified": 2,
+    "contested": 0,
+    "detail": "audit/report-batch-255.md",
+    "open_items": [
+      "Indrapala's land grants are standard in Assam textbooks but not in the article, so the question now uses Ratnapala's grants, which the Mlechchha article names.",
+      "Naranarayan as the greatest Koch king is unsourced."
+    ]
+  }
+}

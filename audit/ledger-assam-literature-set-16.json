@@ -1,0 +1,59 @@
+{
+  "batch": 271,
+  "file": "data/mock-test/gk/assam-literature/set-16.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0). Three passes: four Assamese tautologies, one English tautology, two off-topic explanations, then the Q19 stem that printed its own answer",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0 after the Sahitya Akademi stem was rewritten",
+  "positions": "answer_positions.py -> PASS on arrival (A 3, B 6, C 7, D 9, run 4) and PASS after one --rebalance (A 6, B 6, C 6, D 7, run 1)",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed; seven stems rewritten, four option texts changed)",
+  "dup": "dup_answers.py -> 50 duplicate groups across 221 files, none of them in this file; the 1979 Jnanpith question repeated Q6's fact and was rebuilt",
+  "superlatives": "The file is mostly awards and offices, so every year and every title was checked on the body's own page: Sabha 1917, Akademi 1954, Jnanpith by Bharatiya Jnanpith, Deo Langkhui 2008, Bon Phul 1955",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 3,
+    "fixed": 25,
+    "already_correct": 16,
+    "removed": 0,
+    "factual_wrong": 3,
+    "structural_fixes": 0,
+    "question_level_fixes": 9,
+    "explanation_rewrites": 25,
+    "total_corrections": 34,
+    "language_fixes": 0,
+    "rebalanced": 1,
+    "note": "Yuddhagatha is not among Bhattacharya's novels, Kali Bharat is not among Kamalakanta's works, and the Sewali Kobi and Sahityacharya titles have no article. The Sabha article names no award scheme."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha - formation 1917-12-26; first president Padmanath; first session Sibsagar; 'Headquarters ... Chandrakanta Handique Bhawan, Jorhat'",
+    "https://en.wikipedia.org/wiki/Chandrakanta_Abhidhan - 'originally compiled and published by Asam Sahitya Sabha in 1933'",
+    "https://en.wikipedia.org/wiki/Jatindra_Nath_Duwara - 'first writer awarded with Sahitya Akademi Award in 1955 for his poetry book Bon Phul'",
+    "https://en.wikipedia.org/wiki/Sahitya_Akademi - 'National Academy of Letters'; 'Founded on 12 March 1954'; '24 languages it supports'",
+    "https://en.wikipedia.org/wiki/Jnanpith_Award - 'presented annually by the Bharatiya Jnanpith'",
+    "https://en.wikipedia.org/wiki/Mamoni_Raisom_Goswami - Jnanpith Award (2000); The Moth Eaten Howdah of the Tusker",
+    "https://en.wikipedia.org/wiki/Rita_Chowdhury - 'Sahitya Akademi Award in 2008 for the novel Deo Langkhui'",
+    "https://en.wikipedia.org/wiki/Homen_Borgohain - President of the Assam Sahitya Sabha 2001 to 2002",
+    "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya - Mrityunjay (1979) Jnanpith; novel list",
+    "https://en.wikipedia.org/wiki/Jogesh_Das - Sahitya Akademi Award for Prithivir Oxukh",
+    "https://en.wikipedia.org/wiki/Saurabh_Kumar_Chaliha - pen name of Surendra Nath Medhi",
+    "https://en.wikipedia.org/wiki/Hem_Barua - pioneer of the modern literary movement, poet and politician",
+    "https://en.wikipedia.org/wiki/Hemchandra_Goswami - born 8 January 1872; poet, historian and linguist",
+    "https://en.wikipedia.org/wiki/Kamalakanta_Bhattacharya_(Assam) - Chintanala (1870), Chinta Tarangini (1933)",
+    "https://en.wikipedia.org/wiki/Nilmani_Phookan_Jr - poet",
+    "https://en.wikipedia.org/wiki/Nirmal_Prabha_Bordoloi - 'Indian poet, songwriter and folklorist'",
+    "https://en.wikipedia.org/wiki/Nabakanta_Barua - 1975 Akademi for Kokadeutar Har"
+  ],
+  "verification": {
+    "method": "Three body pages carry the file: the Sabha, the Akademi and the Jnanpith. Every year and title was checked there, and the author pages were used for the remaining award claims.",
+    "unverified": 0,
+    "contested": 0,
+    "detail": "audit/report-batch-271.md",
+    "open_items": [
+      "Ratnakanta Borkakati has no article, so the Sewali Kobi title could not be checked.",
+      "Sahityacharya has no article.",
+      "Yuddhagatha is not in the Bhattacharya novel list and Kali Bharat is not in the Kamalakanta works list.",
+      "The Sabha article names no award scheme of its own."
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "batch": 258,
+  "file": "data/mock-test/gk/assam-history/set-15.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0) on the first pass",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0. Rule C fired on the Moamoria question at intake because its stem held 1769 and its answer 1805; the stem now gives the 36-year duration instead",
+  "positions": "answer_positions.py -> PASS (A 6/24%, B 6/24%, C 7/28%, D 6/24%, run 1) after one --rebalance; the file arrived at C 9, B 3 with a run of 7",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed; five stems rewritten, one option text changed)",
+  "dup": "dup_answers.py -> 50 duplicate groups across 221 files, none of them in this file",
+  "superlatives": "One superlative failed: Rudra Singha as one of the greatest Ahom rulers is in no article. The 2023 World Heritage date was the nomination, not the inscription, which came on 26 July 2024",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 1,
+    "fixed": 25,
+    "already_correct": 19,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "question_level_fixes": 6,
+    "explanation_rewrites": 25,
+    "total_corrections": 31,
+    "language_fixes": 0,
+    "rebalanced": 1,
+    "note": "The Moidams were inscribed in 2024 and the file said 2023, the nomination year. Two stems overstated the sources and two questions used terms no article carries, Bamuni Konwar and Bar Raja for Phuleswari."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Jorhat - 'In 1794, Ahom king Gaurinath Singha established Jorhat as the fifth and last capital'",
+    "https://en.wikipedia.org/wiki/Rudra_Singha - '| reign = 1696 - 27 August 1714'; 'also known as Sukhrungpha'; 'new capital city, Rangpur'",
+    "https://en.wikipedia.org/wiki/Rang_Ghar - 'rebuilt with brick by Swargadeo Pramatta Singha in 1744 - 1751'",
+    "https://en.wikipedia.org/wiki/Talatal_Ghar - 'an 18th-century palace and military base'; '3 underground floors'",
+    "https://en.wikipedia.org/wiki/Rangpur,_Assam - '1698 by King Rudra Singha'; '1746, Rajeswar Singha re-constructed the (present-day) Talatal Ghar with bricks'",
+    "https://en.wikipedia.org/wiki/Kareng_Ghar - 'Royal palace in Garhgaon'",
+    "https://en.wikipedia.org/wiki/Sivasagar_Sivadol - 'built in 1734 by Bar Raja Ambika, queen of Ahom king Swargadeo Siva Singha'",
+    "https://en.wikipedia.org/wiki/Siva_Singha - 'Queen Phuleswari minted coins in the joint name of her and her husband where she used Persian legend'",
+    "https://en.wikipedia.org/wiki/Joymoti - 'Joymoti Konwari, the wife of the Ahom prince, and later king, Gadapani'",
+    "https://en.wikipedia.org/wiki/Charaideo - 'the burial mounds of the ruling Ahom kings'; 'first capital'; 'formally recognised as such on 26 July 2024'",
+    "https://en.wikipedia.org/wiki/Gaurinath_Singha - 'despatch of a contingent of troops under the command of Captain Welsh'",
+    "https://en.wikipedia.org/wiki/Moamoria_rebellions - '1769-1805'; 'Mayamara Satra'; 'Bengmara ... Matak Rajya'",
+    "https://en.wikipedia.org/wiki/Lakshmi_Singha - 'captive of the rebels ... for a few months'",
+    "https://en.wikipedia.org/wiki/Purandar_Singha - 'the final Ahom King, reigning firstly from 1818 to 1819 and again from 1833 to 1838'",
+    "https://en.wikipedia.org/wiki/Gadadhar_Singha - 'born Langi Gadapani Konwar'; 'established the rule of Tungkhungia'",
+    "https://en.wikipedia.org/wiki/Sulikpha - 'Lora Raja or the Boy-King'",
+    "https://en.wikipedia.org/wiki/Rajeswar_Singha - 'also known as Surempha', 1751 to 1769"
+  ],
+  "verification": {
+    "method": "Monument and inscription facts each came from the page for that monument, and the kings from the biography for each reign. The UNESCO date was read from the article rather than assumed.",
+    "unverified": 2,
+    "contested": 0,
+    "detail": "audit/report-batch-258.md",
+    "open_items": [
+      "Bamuni Konwar for Rajeswar Singha has no article.",
+      "Bar Raja is documented for Ambika, not Phuleswari, so the Phuleswari question now rests on her coins."
+    ]
+  }
+}

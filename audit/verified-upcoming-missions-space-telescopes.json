@@ -1,0 +1,185 @@
+{
+  "batch": 231,
+  "file": "data/content/gk/upcoming-missions-space-telescopes.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "The Gaganyaan article carries the spacecraft specifications, the test history and the crew numbers, and it settled most of the file. The Venus Orbiter Mission article settled Shukrayaan, including its approved launch date of March 2028, and the LUPEX article settled the lunar plans.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 16,
+    "definitional_or_general": 0,
+    "no_source_found": 1,
+    "corrected": 9,
+    "contested": 0,
+    "note": "Five answers were wrong and four were unsourced. The mission duration was three days where the article says up to seven. TV-D1 was called a pad abort test in two questions, but the article calls it a high altitude abort test that aborted at Mach 1. Shukrayaan's launch was given as 2025-2026 when the government set March 2028. The Lunar Gateway collaboration in Q24 appears in no article and was replaced with LUPEX and Chandrayaan-4, which are sourced."
+  },
+  "corrected": [
+    {
+      "q": 4,
+      "was": "Mission duration \"up to 3 days\"",
+      "now": "Up to 7 days",
+      "why": "\"designed to carry a 3-member crew to orbit and safely return to the Earth after a mission duration of up to seven days\". The infobox gives design_life = 7 days. The key moved from D to A.",
+      "source": "https://en.wikipedia.org/wiki/Gaganyaan"
+    },
+    {
+      "q": 8,
+      "was": "\"pad abort test, called the TV-D1 flight, 21 October 2023\"",
+      "now": "High-altitude abort test, 21 October 2023",
+      "why": "\"TV-D1 ... was a high altitude abort test held on 21 October 2023\"; it aborted at Mach 1. A pad abort is a different test, done at the pad.",
+      "source": "https://en.wikipedia.org/wiki/Gaganyaan"
+    },
+    {
+      "q": 18,
+      "was": "\"first pad abort test of Gaganyaan's crew escape system\"",
+      "now": "\"first high-altitude abort test\"",
+      "why": "Same source line. The crew module separated at an altitude of about 126 km, which is not a pad test.",
+      "source": "https://en.wikipedia.org/wiki/Gaganyaan"
+    },
+    {
+      "q": 16,
+      "was": "\"Around 2025-2026, but the schedule may be revised\"",
+      "now": "Around 2028, launch planned for March 2028",
+      "why": "\"On 18 September 2024, the mission was formally approved by the Indian government and the launch date was set to March 2028\"; infobox launch_date = 29 March 2028.",
+      "source": "https://en.wikipedia.org/wiki/Venus_Orbiter_Mission"
+    },
+    {
+      "q": 9,
+      "was": "\"What is the Vyomanaut Training Facility?\" answered \"facility in Bengaluru\"",
+      "now": "\"Where are the selected astronauts trained?\" answered \"a dedicated facility in Bengaluru\"",
+      "why": "The proper name is not in any article. What the article does say is that ISRO \"would need to set up an astronaut training facility in Bengaluru\", so the stem now asks where they train.",
+      "source": "https://en.wikipedia.org/wiki/Gaganyaan"
+    },
+    {
+      "q": 10,
+      "was": "\"Russia's Roscosmos\"",
+      "now": "\"Russia\"",
+      "why": "The article says \"Russia is likely to provide astronaut training in the early phase\". Roscosmos is not named, so the answer follows the article.",
+      "source": "https://en.wikipedia.org/wiki/Gaganyaan"
+    },
+    {
+      "q": 22,
+      "was": "\"Vyomanauts, from Sanskrit Vyoma meaning space\"",
+      "now": "\"Vyomanauts, the term ISRO uses for the Gaganyaan crew\"",
+      "why": "The article uses the word vyomanauts for the crew but gives no etymology, so the unsourced derivation was removed.",
+      "source": "https://en.wikipedia.org/wiki/Gaganyaan"
+    },
+    {
+      "q": 24,
+      "was": "\"ISRO plans to collaborate with JAXA and NASA ... including the Lunar Gateway project\"",
+      "now": "\"Fly LUPEX, also called Chandrayaan-5, with JAXA, and the Chandrayaan-4 sample-return mission\"",
+      "why": "No article mentions ISRO joining the Lunar Gateway. LUPEX is \"also called Chandrayaan-5\", a joint ISRO and JAXA mission that \"will drill for water on the Moon and aid Artemis\", and Chandrayaan-4 is the sample return.",
+      "source": "https://en.wikipedia.org/wiki/Lunar_Polar_Exploration_Mission"
+    },
+    {
+      "q": 1,
+      "was": "\"Sky craft in Sanskrit, referring to a space vehicle\"",
+      "now": "\"Sky craft in Sanskrit, from gagana meaning celestial and yana meaning craft\"",
+      "why": "The article glosses the name \"from Sanskrit: gagana, celestial and yana, craft, vehicle\". The answer now carries that gloss.",
+      "source": "https://en.wikipedia.org/wiki/Gaganyaan"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Gaganyaan is ISRO first crewed spacecraft",
+      "note": "\"the first crewed spacecraft of India\"",
+      "source": "https://en.wikipedia.org/wiki/Gaganyaan"
+    },
+    {
+      "q": 2,
+      "answer": "ISRO with HAL and DRDO",
+      "note": "manufacturer = ISRO, DRDO, HAL",
+      "source": "https://en.wikipedia.org/wiki/Gaganyaan"
+    },
+    {
+      "q": 3,
+      "answer": "Three astronauts",
+      "note": "\"designed to carry three people to low Earth orbit\"",
+      "source": "https://en.wikipedia.org/wiki/Gaganyaan"
+    },
+    {
+      "q": 5,
+      "answer": "LVM3, formerly GSLV Mk III",
+      "note": "\"ISRO's human-rated LVM3 rocket (HLVM3)\"",
+      "source": "https://en.wikipedia.org/wiki/Gaganyaan"
+    },
+    {
+      "q": 6,
+      "answer": "Crew module carries the astronauts",
+      "note": "\"Gaganyaan crew module is a fully autonomous ... spacecraft designed to carry a 3-member crew\"",
+      "source": "https://en.wikipedia.org/wiki/Gaganyaan"
+    },
+    {
+      "q": 7,
+      "answer": "Crew Escape System",
+      "note": "\"a Crew Escape System (CES) that can be activated during the first stage or second rocket stage burn\"",
+      "source": "https://en.wikipedia.org/wiki/Gaganyaan"
+    },
+    {
+      "q": 11,
+      "answer": "Chandrayaan-4 sample return",
+      "note": "\"Indian lunar sample-return mission\"; launch_date 2028",
+      "source": "https://en.wikipedia.org/wiki/Chandrayaan-4"
+    },
+    {
+      "q": 12,
+      "answer": "LUPEX is ISRO-JAXA to the south pole for water",
+      "note": "\"a planned joint lunar mission by ISRO and JAXA\"; \"to explore the polar regions of Moon for water\"; launch 2028-2029",
+      "source": "https://en.wikipedia.org/wiki/Lunar_Polar_Exploration_Mission"
+    },
+    {
+      "q": 13,
+      "answer": "Shukrayaan is the Venus orbiter",
+      "note": "\"a planned ISRO mission to study the surface and atmosphere of Venus\"",
+      "source": "https://en.wikipedia.org/wiki/Venus_Orbiter_Mission"
+    },
+    {
+      "q": 14,
+      "answer": "Shukrayaan means Venus craft",
+      "note": "\"Sanskrit: Sukra 'Venus', Yana 'Craft, Vehicle'\"",
+      "source": "https://en.wikipedia.org/wiki/Venus_Orbiter_Mission"
+    },
+    {
+      "q": 15,
+      "answer": "USSR, USA, Japan and ESA have sent missions to Venus",
+      "note": "Venera, Mariner and Magellan, Akatsuki, Venus Express",
+      "source": "https://en.wikipedia.org/wiki/Venus_Orbiter_Mission"
+    },
+    {
+      "q": 17,
+      "answer": "Venus surface, atmosphere and volcanic hotspots",
+      "note": "\"research on Venus's active volcanic hotspots, lava flows and their patterns\"",
+      "source": "https://en.wikipedia.org/wiki/Venus_Orbiter_Mission"
+    },
+    {
+      "q": 19,
+      "answer": "G1 and G2 uncrewed flights",
+      "note": "\"First end-to-end orbital test flight of Gaganyaan capsule carrying Vyommitra ... in a depressurized crew chamber\"",
+      "source": "https://en.wikipedia.org/wiki/Gaganyaan"
+    },
+    {
+      "q": 20,
+      "answer": "Low Earth orbit at about 400 km",
+      "note": "\"First Gaganyaan uncrewed module to be injected in 170x408km orbit\"",
+      "source": "https://en.wikipedia.org/wiki/Gaganyaan"
+    },
+    {
+      "q": 21,
+      "answer": "Satish Dhawan Space Centre, Sriharikota",
+      "note": "SDSC at Sriharikota, Andhra Pradesh",
+      "source": "https://en.wikipedia.org/wiki/Gaganyaan"
+    },
+    {
+      "q": 23,
+      "answer": "NISAR is a joint Earth-observation radar mission",
+      "note": "\"NASA-ISRO Synthetic Aperture Radar (NISAR)\"; launch_date 30 July 2025",
+      "source": "https://en.wikipedia.org/wiki/NISAR_(satellite)"
+    }
+  ],
+  "unverified": [
+    {
+      "q": 15,
+      "note": "The list of countries that have flown to Venus is assembled from the mission names in the Venus Orbiter Mission article rather than from a single sentence."
+    }
+  ]
+}

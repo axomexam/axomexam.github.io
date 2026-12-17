@@ -1,0 +1,58 @@
+{
+  "batch": 262,
+  "file": "data/mock-test/gk/assam-history/set-19.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0). Two passes: three explanations were tautologies under the length rule",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> PASS (A 6/24%, B 6/24%, C 7/28%, D 6/24%, run 1) after one --rebalance; the file arrived at A 9 with a run of 4",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed; ten stems rewritten, twenty option texts changed)",
+  "dup": "dup_answers.py -> 50 duplicate groups across 221 files, none of them in this file",
+  "superlatives": "The one title in the batch, saviour of Assam, is in no article and came out; the question now rests on Bordoloi's own memorandum to the Congress Working Committee",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 1,
+    "fixed": 25,
+    "already_correct": 15,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "question_level_fixes": 10,
+    "explanation_rewrites": 25,
+    "total_corrections": 35,
+    "language_fixes": 0,
+    "rebalanced": 1,
+    "note": "Bhogeswari Phukanani was from Nagaon district, not Kamrup; her own article gives both her birth and death place there. The modern half of the file was the weak half: the Line System years, Article 371B and Clause 6 all had no page behind them."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kushal_Konwar - 'At dawn on 15 June 1943 at 4:30 am, Kushal Konwar was hanged in Jorhat Jail'",
+    "https://en.wikipedia.org/wiki/Bhogeswari_Phukanani - 'birth_place = Nagaon district'; 'death_place = Berhampur, Nagaon'; died 20 or 21 September 1942",
+    "https://en.wikipedia.org/wiki/Tarun_Ram_Phukan - 'popularly known as Deshbhakta'",
+    "https://en.wikipedia.org/wiki/1946_Cabinet_Mission_to_India - 'Group C: Bengal and Assam'; arrived 'in New Delhi on 24 March 1946'",
+    "https://en.wikipedia.org/wiki/Gopinath_Bordoloi - CWC memorandum: 'It will not be a surprise if many in Assam will consider it to be a great betrayal'",
+    "https://en.wikipedia.org/wiki/1947_Sylhet_referendum - 'District of Sylhet, Assam Province'; '6 July 1947'",
+    "https://en.wikipedia.org/wiki/Partition_of_India - Mountbatten 'outlined the actual division of British India between the two new dominions', the 3 June Plan",
+    "https://en.wikipedia.org/wiki/Muhammed_Saadulah - land settlement policy 'Known as the Line System'; 'grow more food programme in the build-up to World War II'; third term ends '11 February 1946 (1 month interruption by Bordoloi govt)'",
+    "https://en.wikipedia.org/wiki/Mizoram - 'became a union territory in 1972'; statehood 20 February 1987",
+    "https://en.wikipedia.org/wiki/Manipur - 'made a fully-fledged state in 1972'; formation 21 January 1972",
+    "https://en.wikipedia.org/wiki/Constitution_of_India - Sixth Schedule: 'administration of tribal areas in Assam, Meghalaya, Tripura, and Mizoram'",
+    "https://en.wikipedia.org/wiki/Bodoland_Territorial_Region - 'Following an agreement in 1993, Bodoland became an autonomous administrative unit constituted under the Sixth Schedule'",
+    "https://en.wikipedia.org/wiki/Assam_Accord - 'signed in the presence of the then-Prime Minister Rajiv Gandhi in New Delhi on 15 August 1985'; 'signed after six years of Assam Movement'",
+    "https://en.wikipedia.org/wiki/Assam_Movement - 'Led by All Assam Students Union (AASU) and All Assam Gana Sangram Parishad (AAGSP)'",
+    "https://en.wikipedia.org/wiki/Asom_Gana_Parishad - 'formed following the Assam Accord and the Golaghat Convention in 1985'; 1985 election; Mahanta 1985-1990 and 1996-2001",
+    "https://en.wikipedia.org/wiki/National_Register_of_Citizens_for_Assam - 'published 31 August 2019'"
+  ],
+  "verification": {
+    "method": "Every question in this file was checked against a named page, not only the doubtful ones, because the requested depth was higher for this batch. Four terms had no page behind them and were replaced rather than kept.",
+    "unverified": 4,
+    "contested": 0,
+    "detail": "audit/report-batch-262.md",
+    "open_items": [
+      "Article 371B has no article and no mention anywhere in the corpus, though it is a real constitutional provision.",
+      "The Line System has no article of its own; only Saadulla's page describes it.",
+      "Clause 6 of the Assam Accord is a real provision that the accord article does not number.",
+      "The title saviour of Assam is not in any article."
+    ]
+  }
+}

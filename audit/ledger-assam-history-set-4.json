@@ -1,0 +1,55 @@
+{
+  "batch": 247,
+  "file": "data/mock-test/gk/assam-history/set-4.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0). The file arrived with 7 failing on explanation codes; my own first pass added two off_topic advisories (Ratna Pala vs Ratnapala, and a khel explanation that never said occupation or service) which were fixed",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> PASS (A 6/24%, B 6/24%, C 7/28%, D 6/24%, run 1) after one --rebalance; the file arrived with a run of 3",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed; one option text changed on Q22)",
+  "dup": "dup_answers.py -> no group touches this file",
+  "superlatives": "Three exclusivity claims were tested: the first Ahom king to take a title, the first Burmese invasion and the first Governor of Assam. Two held; the title claim did not and was rebuilt on Swarganarayan. Note that superlatives.py defaults to data/content/gk and does not scan data/mock-test/gk, so it was run with --dir data/mock-test/gk --glob '**/*.json' for this batch",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 2,
+    "fixed": 25,
+    "already_correct": 22,
+    "removed": 0,
+    "factual_wrong": 2,
+    "structural_fixes": 0,
+    "question_level_fixes": 3,
+    "explanation_rewrites": 25,
+    "total_corrections": 28,
+    "language_fixes": 0,
+    "rebalanced": 1,
+    "note": "One answer carried an unsourced title, one named the father of the right man, and one stem described a building as a reconstruction. All 25 explanations rewritten."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dubi_copperplate_inscription - 'the inscriptions of a grant issued by Bhaskaravarman of Kamarupa'",
+    "https://en.wikipedia.org/wiki/Pala_dynasty_(Kamarupa) - 'Ratna Pala (920-960)'",
+    "https://en.wikipedia.org/wiki/Ahom_people - 'three priestly clans: Bailung (Mo-plang), Deodhai (Mo-sham), Mohan (Mo-hang)'",
+    "https://en.wikipedia.org/wiki/Ahom_kingdom - 'The paiks were organised under a got (group of four paiks), and further under a khel (department)'; 'called Swargadeo (Ahom language: Chao-Pha)'",
+    "https://en.wikipedia.org/wiki/Ahom_dynasty - 'Suhungmung ... was the first Ahom king to ... accept a non-Ahom title-Swarganarayan'",
+    "https://en.wikipedia.org/wiki/Battle_of_Samdhara - 'Battle between Mughals and Ahoms in 1616'; '| date = 27 January 1616'",
+    "https://en.wikipedia.org/wiki/Burmese_invasions_of_Assam - 'In 1816, Badan Chandra Borphukan came to the court of Burmese King Bodawpaya'; 'There were three Burmese invasions of Assam between 1817 and 1826'; 'entered Assam in January 1817'",
+    "https://en.wikipedia.org/wiki/Purandar_Singha - 'in April 1833 CE ... the entire territory of Upper Assam was formally made over to him'; 'in 1838 CE ... the British formally annexed his kingdom'",
+    "https://en.wikipedia.org/wiki/Battle_of_Saraighat - 'Chakradhwaj Singha died and was succeeded by his brother Udayaditya Singha'",
+    "https://en.wikipedia.org/wiki/Umananda_Temple - 'a Shiva temple located on the Umananda Island (Peacock Island)'; 'built in 1694CE in the order of Ahom King Gadadhar Singha'",
+    "https://en.wikipedia.org/wiki/Hayagriva_Madhava_Temple - '|location = Hajo'",
+    "https://en.wikipedia.org/wiki/Dah_Parvatiya - 'a sixth-century antiquity in the form of a stone door frame'; 'very close to west Tezpur'",
+    "https://en.wikipedia.org/wiki/List_of_governors_of_Assam - '| inaugural = Muhammad Saleh Akbar Hydari'; 'from: 04/05/1947 till: 28/12/1948'",
+    "https://en.wikipedia.org/wiki/Nagaland - 'formally inaugurated on 1 December 1963, as the 16th state'",
+    "https://en.wikipedia.org/wiki/Meghalaya - '| formation_date4 = 21 January 1972'"
+  ],
+  "verification": {
+    "method": "Each dynasty, office and treaty was checked against its own article, and the Burmese sequence against the invasion article rather than the reign articles.",
+    "unverified": 1,
+    "contested": 0,
+    "detail": "audit/report-batch-247.md",
+    "open_items": [
+      "No article says which Ahom king first used the title Singha, so the original Q7 could not be settled either way; the stem was moved to the Swarganarayan claim instead.",
+      "superlatives.py scans data/content/gk by default and silently reported 609 questions while the audited files sit in data/mock-test/gk. Pass --dir data/mock-test/gk --glob '**/*.json' until that default is changed."
+    ]
+  }
+}

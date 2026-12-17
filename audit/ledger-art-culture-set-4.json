@@ -1,0 +1,51 @@
+{
+  "batch": 238,
+  "file": "data/mock-test/gk/art-culture/set-4.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0; all 25 failed at the start on explanation codes)",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> PASS twice without rebalancing (A 5/20%, B 6/24%, C 6/24%, D 8/32%, run 3)",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed)",
+  "dup": "dup_answers.py -> no group touches this file",
+  "superlatives": "Four first-claims were checked and all four are sourced: Joymoti as the first Assamese film, Padmanath Gohain Baruah as the first Sabha president, MS Subbulakshmi as the first musician with a Bharat Ratna, and Rukmini Devi as the most important revivalist of Bharatanatyam.",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 1,
+    "fixed": 25,
+    "already_correct": 24,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "question_level_fixes": 1,
+    "explanation_rewrites": 25,
+    "total_corrections": 26,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "One overstatement, the Kirtan Ghosha compilation. The file's other 24 answers were sound and its four first-claims all survived checking."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bhupen_Hazarika - 'Sudhakantha|Bard of Brahmaputra'",
+    "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala - '| other_names = Rupkonwar'; filming Joymoti from the end of 1933",
+    "https://en.wikipedia.org/wiki/Bishnu_Prasad_Rabha - '| other_names = Kalaguru, Sainik Silpi'",
+    "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua - Sahityarathi as his standing title",
+    "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha - '| formation = 26 December 1917'; 'The first president of Asam Sahitya Sabha was Padmanath Gohain Baruah'",
+    "https://en.wikipedia.org/wiki/Naam_Ghosa - 'a Vaishnavite scripture composed by Madhavdeva'",
+    "https://en.wikipedia.org/wiki/Charyapada - 'The 47 verses ... composed by 22 of the Mahasiddhas (750 and 1150 CE), or Siddhacharyas'",
+    "https://en.wikipedia.org/wiki/Kirtan_Ghosha - 'Sankardev had instructed Madhabdev ... to compile the kirtans ... posthumously compiled into a single text by Ramcharan Thakur'",
+    "https://en.wikipedia.org/wiki/Natya_Shastra - '| author = Bharata (sage)'",
+    "https://en.wikipedia.org/wiki/Veena - 'its inclusion in the iconography of Saraswati, the Hindu goddess of arts and learning'",
+    "https://en.wikipedia.org/wiki/Rukmini_Devi_Arundale - 'the most important revivalist of Bharatanatyam'",
+    "https://en.wikipedia.org/wiki/M._S._Subbulakshmi - 'the first musician ever to be awarded the Bharat Ratna'"
+  ],
+  "verification": {
+    "method": "Where an article did not carry the claim in one sentence (Sahityarathi, Husori), the title or the parent festival article was used, and the ledger records which.",
+    "unverified": 0,
+    "contested": 0,
+    "detail": "audit/report-batch-238.md",
+    "open_items": [
+      "Q13, Q16 and Q17 are definitional questions on Hindustani and Carnatic, raga and tala, and are recorded as general rather than source-checked."
+    ]
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "batch": 270,
+  "file": "data/mock-test/gk/assam-literature/set-15.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "This file is a wall of book titles, and most of them are not on Wikipedia. Each author page was read for the works and awards it actually lists, and the questions were rebuilt on those.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 12,
+    "definitional_or_general": 0,
+    "no_source_found": 13,
+    "corrected": 13,
+    "contested": 0,
+    "note": "Thirteen titles were in no article: Manomati, Surujmukhir Swapna, Antareep, Kesa Pator Kapani, Aai, Patmugi, Priyambada, Kavitar Rupal, Sesa Basanta, Sonali Samay, Dandua Droh, and the Jnanpith year question that mixed up two poets named Nilmani Phukan."
+  },
+  "corrected": [
+    {
+      "q": 0,
+      "was": "\"Who wrote the Assamese novel Manomati?\" answered Rajanikanta Bordoloi",
+      "now": "\"Which 1894 novel by Rajanikanta Bordoloi does the Assamese literature article call the first Assamese novel?\" answered Miri Jiyori",
+      "why": "Manomati has no article anywhere. The literature page says \"In 1894 Rajanikanta Bordoloi published the first Assamese novel Mirijiyori\", so the question moved to that and the options became novels.",
+      "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+    },
+    {
+      "q": 4,
+      "was": "\"Which writer is known for Surujmukhir Swapna?\" answered Syed Abdul Malik",
+      "now": "\"Which of these novels is listed among Syed Abdul Malik prominent novels of the 1960s?\" answered Kanthahar",
+      "why": "Surujmukhir Swapna appears only in a video title on his page. The article does name \"Kanthahar (1961), Anya Akash Anya Tara (1962) ... Rupatirthar Jatri (1963)\", so the question moved to that list.",
+      "source": "https://en.wikipedia.org/wiki/Syed_Abdul_Malik"
+    },
+    {
+      "q": 5,
+      "was": "\"Which writer is famous for the novel Antareep?\" answered Bhabendra Nath Saikia",
+      "now": "\"Which Assamese novelist won the Sahitya Akademi Award in 1978 for Pita Putra?\" answered Homen Borgohain",
+      "why": "Antareep is in no article. The Homen Borgohain page gives the 1978 award for Pita Putra, so the question moved there and the options stayed as novelists.",
+      "source": "https://en.wikipedia.org/wiki/Homen_Borgohain"
+    },
+    {
+      "q": 6,
+      "was": "\"Which writer is famous for Kesa Pator Kapani?\" answered Mahim Bora",
+      "now": "\"Which novel won Mahim Bora the Sahitya Akademi Award in 2001?\" answered Edhani Mahir Hahi",
+      "why": "Kesa Pator Kapani is in no article. The Mahim Bora page says he won the award in 2001 for Edhani Mahir Hahi, so the question moved to that and the options became novels.",
+      "source": "https://en.wikipedia.org/wiki/Mahim_Bora"
+    },
+    {
+      "q": 7,
+      "was": "\"Who wrote the novel Aai?\" answered Bhubanmohan Baruah",
+      "now": "\"Under which pen name did Bhubanmohan Baruah write his novels?\" answered Kanchan Baruah",
+      "why": "Aai is not on his page, which lists Puwoti tora, Mrita bihanga, Joya mohol and others. It does say he wrote many novels under the pen-name Kanchan Baruah, so the question moved to that.",
+      "source": "https://en.wikipedia.org/wiki/Bhubanmohan_Baruah"
+    },
+    {
+      "q": 9,
+      "was": "\"Which writer wrote the short story Patmugi?\" answered Lakshminath Bezbaroa",
+      "now": "\"Which collection of folktales does the Bezbarua article name among his notable works?\" answered Burhi Aair Sadhu",
+      "why": "Patmugi is in no article. His page lists Burhi Air Xadhu among notable works and names three folktale collections, so the question moved to that.",
+      "source": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua"
+    },
+    {
+      "q": 11,
+      "was": "\"Who is known in Assamese poetry by the name Priyambada?\" answered Nalinibala Devi",
+      "now": "\"Which Assamese poet presided over the Asam Sahitya Sabha session at Dudhnoi in 1991?\" answered Nirmalprabha Bordoloi",
+      "why": "Priyambada is in no article. The Nirmal Prabha Bordoloi page says she was president of the Sabha in 1991 at Dudhnoi, so the question moved there.",
+      "source": "https://en.wikipedia.org/wiki/Nirmal_Prabha_Bordoloi"
+    },
+    {
+      "q": 14,
+      "was": "\"Which poet is known as Kavitar Rupal?\" answered Hiren Bhattacharyya",
+      "now": "\"Which Assamese poet is known as Sugandhi Pakhilar Kobi, the poet of fragrant flowers?\" answered Hiren Bhattacharyya",
+      "why": "Kavitar Rupal is in no article. His page says he has been known as Sugandi Pakhilaar Kobi, so the stem now uses that and the answer holds.",
+      "source": "https://en.wikipedia.org/wiki/Hiren_Bhattacharyya"
+    },
+    {
+      "q": 16,
+      "was": "\"Which Assamese poet won the Jnanpith Award in 2020?\" answered Nilmani Phukan",
+      "now": "\"Which Assamese poet won the 56th Jnanpith Award for the year 2020?\" answered Nilmani Phookan (Junior)",
+      "why": "Two poets share the name. The junior page says he \"won the 56th Jnanpith Award ... for the year 2020\", while the senior is Nilmoni Phukan of 1880 to 1978, known as Bagmibor, so the option text was made explicit.",
+      "source": "https://en.wikipedia.org/wiki/Nilmani_Phookan_Jr"
+    },
+    {
+      "q": 20,
+      "was": "\"Which poet is associated with the poetry collection Sandhiyar Sur?\" answered Nalinibala Devi",
+      "now": "\"Which Assamese poet is popularly known as Bagmibor?\" answered Nilmoni Phukan (Senior)",
+      "why": "Sandhiyar Sur is hers and is now asked at Q10. Bagmibor is on the senior page: \"popularly known as Bagmibor in the Assamese literature\", so the question moved to that name.",
+      "source": "https://en.wikipedia.org/wiki/Nilmoni_Phukan_Sr"
+    },
+    {
+      "q": 21,
+      "was": "\"Which writer wrote the historical novel Dandua Droh?\" answered Rajanikanta Bordoloi",
+      "now": "\"Which Assamese novelist was called the Walter Scott of Assam?\" answered Rajanikanta Bordoloi",
+      "why": "Dandua Droh is not on his page. It does say \"Some critics called him the Walter Scott of Assam\", so the stem now uses that and the answer holds.",
+      "source": "https://en.wikipedia.org/wiki/Rajanikanta_Bordoloi"
+    },
+    {
+      "q": 23,
+      "was": "\"Which writer wrote the novel Sesa Basanta?\" answered Jogesh Das",
+      "now": "\"Which Assamese writer presided over the Assam Sahitya Sabha session at Doomdooma in 1989?\" answered Mahim Bora",
+      "why": "Sesa Basanta is in no article. The Mahim Bora page says he was elected president of the Sabha session held in 1989 at Doomdooma, so the question moved there.",
+      "source": "https://en.wikipedia.org/wiki/Mahim_Bora"
+    },
+    {
+      "q": 24,
+      "was": "\"Which writer is known for the poetry collection Sonali Samay?\" answered Navakanta Barua",
+      "now": "\"Which Assamese poet collection Sagar Dekhicha? appeared in 1954?\" answered Hem Barua",
+      "why": "Sonali Samay is in no article. The Hem Barua page lists Sagar Dekhicha? of 1954 among his works, so the question moved there.",
+      "source": "https://en.wikipedia.org/wiki/Hem_Barua"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 1,
+      "answer": "Birendra Kumar Bhattacharya",
+      "note": "\"Iyaruingam (1960) - Sahitya Akademi Award winning novel\"",
+      "source": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya"
+    },
+    {
+      "q": 2,
+      "answer": "Mrityunjay",
+      "note": "\"Mrityunjay (1979) - Jnanpith award winning novel\"",
+      "source": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya"
+    },
+    {
+      "q": 3,
+      "answer": "Syed Abdul Malik",
+      "note": "\"Aghari Atmar Kahini (1972)\"; \"won Sahitya Akademi Award in 1972 for his novel Aghari Atmar Kahini\"",
+      "source": "https://en.wikipedia.org/wiki/Syed_Abdul_Malik"
+    },
+    {
+      "q": 8,
+      "answer": "Jogesh Das",
+      "note": "infobox: \"notable_works = Prithivir Axukh, Daawor Aru Nai\"",
+      "source": "https://en.wikipedia.org/wiki/Jogesh_Das"
+    },
+    {
+      "q": 10,
+      "answer": "Nalinibala Devi",
+      "note": "\"Sandhiyar Sur (Evening Melody, 1928)\"",
+      "source": "https://en.wikipedia.org/wiki/Nalini_Bala_Devi"
+    },
+    {
+      "q": 12,
+      "answer": "Kamalakanta Bhattacharya",
+      "note": "\"He was popularly known as Agnikobi\"",
+      "source": "https://en.wikipedia.org/wiki/Kamalakanta_Bhattacharya_(Assam)"
+    },
+    {
+      "q": 13,
+      "answer": "Raghunath Choudhary",
+      "note": "\"known as Bihogi Kobi (poet of birds)\"",
+      "source": "https://en.wikipedia.org/wiki/Raghunath_Choudhary"
+    },
+    {
+      "q": 15,
+      "answer": "Indira Goswami",
+      "note": "notable_works includes The Moth Eaten Howdah of the Tusker; Jnanpith award recorded",
+      "source": "https://en.wikipedia.org/wiki/Mamoni_Raisom_Goswami"
+    },
+    {
+      "q": 17,
+      "answer": "Rita Chowdhury",
+      "note": "notable_works: \"Deo Langkhui, Makam, Chinatown Days\"",
+      "source": "https://en.wikipedia.org/wiki/Rita_Chowdhury"
+    },
+    {
+      "q": 18,
+      "answer": "Arupa Patangia Kalita",
+      "note": "\"Felanee, another important novel\"",
+      "source": "https://en.wikipedia.org/wiki/Arupa_Kalita_Patangia"
+    },
+    {
+      "q": 19,
+      "answer": "Bhabendra Nath Saikia",
+      "note": "\"a novelist, short-story writer, editor and film director from Assam\"",
+      "source": "https://en.wikipedia.org/wiki/Bhabendra_Nath_Saikia"
+    },
+    {
+      "q": 22,
+      "answer": "Navakanta Barua",
+      "note": "\"1975: Sahitya Akademi Award ... Kokadeutar Har\"",
+      "source": "https://en.wikipedia.org/wiki/Nabakanta_Barua"
+    }
+  ],
+  "unverified": []
+}

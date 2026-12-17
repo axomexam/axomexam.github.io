@@ -1,0 +1,50 @@
+{
+  "batch": 269,
+  "file": "data/mock-test/gk/assam-literature/set-14.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0). Three passes: two Assamese digits written in Assamese script, one off-topic explanation, then the Q5 options that my own stem change had left as novel titles",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> PASS on arrival (A 6, B 7, C 5, D 7, run 3) and PASS after one --rebalance (A 6, B 6, C 7, D 6, run 1)",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed; ten stems rewritten, seventeen option texts changed)",
+  "dup": "dup_answers.py -> 50 duplicate groups across 221 files, none of them in this file",
+  "superlatives": "Three firsts were checked against the pages: the first sonnet, the first romantic poem and the first editor all hold. The first Assamese novel does not, because two pages name different books",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 2,
+    "fixed": 25,
+    "already_correct": 15,
+    "removed": 0,
+    "factual_wrong": 2,
+    "structural_fixes": 0,
+    "question_level_fixes": 10,
+    "explanation_rewrites": 25,
+    "total_corrections": 35,
+    "language_fixes": 2,
+    "rebalanced": 1,
+    "note": "Assam Bilasini and the Assamese Phoolmoni have no article, and the Wikipedia Phoolmoni page is a Bengali serial. Anandaram Dhekial Phukan is a pioneer of literature in the Orunodoi era, not of journalism. The first novel is contested between Bhanumati (1890) and Mirijiyori (1894), so both questions were reframed."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Jonaki_(magazine) - 'published from Calcutta in 1889'; founders; 'the first Assamese sonnet, Priyotomar Sithi ... by Hemchandra Goswami'; 'The first romantic poem, Bon Kunwori ... by Chandra Kumar Agarwala'; 'The first editor ... was Chandra Kumar Agarwala'; 'marked the dawn of romanticism'",
+    "https://en.wikipedia.org/wiki/Orunodoi - 'first Assamese-language magazine published monthly from Sibsagar ... in 1846'; 'Baptist Missionary Printing Press'; 'Orunodoi Founder Dr Nathan Brown'; 'gave birth to notable authors such as Anandaram Dhekial Phukan'; 'innovating the then Assamese dialect'; 'news related to current affairs, Science, astrology, history'",
+    "https://en.wikipedia.org/wiki/Gunabhiram_Barua - 'Assam-Bandhu (1885-1886)'; 'Arunodoi, the first Assamese newspaper, published by American missionaries'; 'The first social drama in Assamese - Ramnabami-Natak'",
+    "https://en.wikipedia.org/wiki/Hemkosh - 'first published in the early 20th century'; publication_date 1900; 'The first Assamese dictionary was compiled by Dr. Miles Bronson ... published in 1867'",
+    "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua - 'Commonly known as the father of the Assamese short story'",
+    "https://en.wikipedia.org/wiki/Assamese_language - 'declared Assamese the official vernacular in 1873'; 'Asamiya Bhaxar Byakaran ... (1859, 1873)'",
+    "https://en.wikipedia.org/wiki/Assamese_literature - 'In 1894 Rajanikanta Bordoloi published the first Assamese novel Mirijiyori'",
+    "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah - 'Bhanumati (novel) (1890), the first Assamese novel'"
+  ],
+  "verification": {
+    "method": "The Jonaki and Orunodoi pages were read in full for the modern-era facts, and each named title was then checked on its own page. Two questions rested on titles that do not exist on Wikipedia.",
+    "unverified": 0,
+    "contested": 1,
+    "detail": "audit/report-batch-269.md",
+    "open_items": [
+      "Bhanumati (novel) has no article of its own; the claim comes from the author's page.",
+      "Assam Bilasini and the Assamese Phoolmoni have no article.",
+      "Manomati and Banhi have no article; Banhi now rests on the Chaliha page.",
+      "The first Assamese novel is contested between two pages."
+    ]
+  }
+}

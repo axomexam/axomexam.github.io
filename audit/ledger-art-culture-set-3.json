@@ -1,0 +1,52 @@
+{
+  "batch": 237,
+  "file": "data/mock-test/gk/art-culture/set-3.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0; all 25 failed at the start, every one on explanation codes)",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> PASS twice without rebalancing (A 6/24%, B 6/24%, C 6/24%, D 7/28%, run 2)",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed)",
+  "dup": "dup_answers.py -> no group touches this file",
+  "superlatives": "One superlative was tested and failed: Muga silk as the first Indian textile with a GI tag. The article gives only the 2007 registration.",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 1,
+    "fixed": 25,
+    "already_correct": 24,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "question_level_fixes": 1,
+    "explanation_rewrites": 25,
+    "total_corrections": 26,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "One unsourced first-claim, the Muga GI. The remaining 24 answers were sound, and the work was the full explanation rewrite."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Muga_silk - '| registered = 2007'; 'geographically tagged' - no first-textile claim",
+    "https://en.wikipedia.org/wiki/Eri_silk - 'a type of peace silk'; 'the fabric of peace when it is processed without killing the silkworm'",
+    "https://en.wikipedia.org/wiki/Xorai - 'a manufactured bell metal product is one of the traditional symbols of Assam'",
+    "https://en.wikipedia.org/wiki/Jaapi - 'made from tightly woven bamboo and/or cane and tokou paat'",
+    "https://en.wikipedia.org/wiki/Gogona - 'made of a piece of bamboo/horn that has a bifurcation on one end'",
+    "https://en.wikipedia.org/wiki/Pepa_(instrument) - 'It is usually made with the horn of a buffalo'",
+    "https://en.wikipedia.org/wiki/Deodhani_dance - 'associated with the worship of the snake goddess Marei/Maroi'; Manasa lists 'maroi / mare' among its Assamese names",
+    "https://en.wikipedia.org/wiki/Bagurumba - 'Main traditional dance of Bodo people'",
+    "https://en.wikipedia.org/wiki/Jhumair - 'Jhumair dance by Tea-tribes of Assam'",
+    "https://en.wikipedia.org/wiki/Me-Dam-Me-Phi - 'Tai annual ancestor worship festival' celebrated by the Tai-Ahom",
+    "https://en.wikipedia.org/wiki/Chhau_dance - '| origin = Jharkhand, Odisha and West Bengal'",
+    "https://en.wikipedia.org/wiki/Madhubani_art - 'practiced in the Mithila region of Nepal and Bihar'",
+    "https://en.wikipedia.org/wiki/Phulkari - 'Folk embroidery of the Punjab'; Chikankari - 'Traditional embroidery style from Lucknow'"
+  ],
+  "verification": {
+    "method": "Each item was checked against its own article, and where an article was missing (Deodhani, Ali-Ai-Ligang) the festival or goddess article was used instead.",
+    "unverified": 0,
+    "contested": 0,
+    "detail": "audit/report-batch-237.md",
+    "open_items": [
+      "The gogona article allows bamboo or horn, so the answer bamboo is one of two materials the source permits."
+    ]
+  }
+}

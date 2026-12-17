@@ -1,0 +1,49 @@
+{
+  "batch": 234,
+  "file": "data/mock-test/gk/art-culture/set-1.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as} - no answer field, the option at correct is the answer",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0; all 25 failed at the start, every one on explanation codes)",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0 (A was 1 before Q14's stem was rewritten)",
+  "positions": "answer_positions.py -> PASS twice after --rebalance (A 6/24%, B 6/24%, C 7/28%, D 6/24%, run 1). The file arrived at B 2/8%, under the 10% floor, so the options were permuted rather than any answer changed",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed)",
+  "dup": "dup_answers.py -> no group touches this file",
+  "superlatives": "One superlative, Majuli as the world's largest river island, was checked and is sourced: Guinness recognises it as the largest inland river island.",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 3,
+    "fixed": 25,
+    "already_correct": 22,
+    "removed": 0,
+    "factual_wrong": 2,
+    "structural_fixes": 0,
+    "question_level_fixes": 3,
+    "explanation_rewrites": 25,
+    "total_corrections": 28,
+    "language_fixes": 0,
+    "rebalanced": 1,
+    "note": "No answer was wrong in this set, which is unusual for a mock-test file. Two stems made claims the sources do not support, the Hollong Ahom-period clause and the Silk Town nickname, and one printed its own answer. The file's problem was explanations: all 25 simply restated the answer, which the gate refuses."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Assam - '| mammal = Indian rhinoceros'; '| bird = White-winged duck'; '| flower = Foxtail orchid'; '| tree = Hollong'",
+    "https://en.wikipedia.org/wiki/Sattriya - 'On November 15 of the year 2000, the Sangeet Natak Akademi of India recognised Sattriya as one of the eight classical dances of India'",
+    "https://en.wikipedia.org/wiki/Bihu - 'Bohag Bihu (mid-April, also called Rongali Bihu) ... celebrates the onset of the Assamese New Year (around 14-15 April)'",
+    "https://en.wikipedia.org/wiki/Majuli - 'recognized by Guinness World Records as the world's largest inland river island'",
+    "https://en.wikipedia.org/wiki/Muga_silk - 'has a natural yellowish-golden tint with a shimmering, glossy texture'",
+    "https://en.wikipedia.org/wiki/Sualkuchi - '| nickname = Manchester of Assam'",
+    "https://en.wikipedia.org/wiki/Indian_classical_dance - 'Bharatanatyam, from Tamil Nadu'; 'Kathakali, from Kerala'; 'Kuchipudi, from Andhra Pradesh and Telangana'; 'Odissi, from Odisha'",
+    "https://en.wikipedia.org/wiki/Manipuri_dance - 'a classical dance form of Meitei culture'; 'Rasa Lila in Manipuri dance style'",
+    "https://en.wikipedia.org/wiki/National_symbols_of_India - Indian peafowl, Bengal tiger, Ganges river dolphin (May 2010), Indian elephant (22 October 2010)"
+  ],
+  "verification": {
+    "method": "Every answer was checked against an infobox or a list article rather than memory. The state symbols come from the Assam infobox, the dance origins from one list, and the national symbols from one list.",
+    "unverified": 1,
+    "contested": 0,
+    "detail": "audit/report-batch-234.md",
+    "open_items": [
+      "The local name Deo Hah for the white-winged duck is not in any article and is recorded as unverified.",
+      "This is the first of 120 GK files outside data/content/gk, so the same treatment now has to run over the mock-test gk folders."
+    ]
+  }
+}

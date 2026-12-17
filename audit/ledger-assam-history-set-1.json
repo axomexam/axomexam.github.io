@@ -1,0 +1,52 @@
+{
+  "batch": 244,
+  "file": "data/mock-test/gk/assam-history/set-1.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0). The file arrived with all 25 failing on explanation codes",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> PASS (A 6/24%, B 7/28%, C 6/24%, D 6/24%, run 1) after one --rebalance; the file arrived at A7 B6 C6 D6 with a run of 3, and the rebalance was needed again after the Q12 key moved",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed)",
+  "dup": "dup_answers.py -> no group touches this file",
+  "superlatives": "Four superlative or exclusivity claims were tested: the most famous Varman king, the first Borbarua, the first peasant uprising, and the last Ahom king. Only the first Borbarua and the last Ahom king survived as written.",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 5,
+    "fixed": 25,
+    "already_correct": 20,
+    "removed": 0,
+    "factual_wrong": 5,
+    "structural_fixes": 0,
+    "question_level_fixes": 5,
+    "explanation_rewrites": 25,
+    "total_corrections": 30,
+    "language_fixes": 1,
+    "rebalanced": 1,
+    "note": "A new folder, assam-history. Five stem repairs, no wrong keys apart from the Q12 key that my own stem rewrite had left pointing at Pramatta Singha, which was corrected to Rudra Singha before the checks were signed off. All 25 explanations rewritten."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bhaskaravarman - 'was king of Kamarupa and the last ruler of the Varman dynasty'; 'Xuanzang who visited Bhaskarbarman's court during his reign around 643 CE'",
+    "https://en.wikipedia.org/wiki/Rang_Ghar - 'first constructed during the reign of Swargadeo Rudra Singha with bamboo and wood'",
+    "https://en.wikipedia.org/wiki/Maniram_Dewan - 'under David Scott, the Agent of the Governor General in North East India'; 'publicly hanged on 26 February 1858 at the Jorhat Central Jail'",
+    "https://en.wikipedia.org/wiki/Phulaguri_Uprising - 'an agrarian uprising in Phulaguri village ... in October 1861 against the new income and farm taxation policies'",
+    "https://en.wikipedia.org/wiki/Purandar_Singha - 'the final Ahom King, reigning firstly from 1818 to 1819 and again from 1833 to 1838'",
+    "https://en.wikipedia.org/wiki/Charaideo - 'established by the first Ahom king Sukaphaa in the year 1253 CE as the first capital'",
+    "https://en.wikipedia.org/wiki/Rudra_Singha - '| reign = 1696 - 27 August 1714'; 'regarded as the greatest Ahom King'",
+    "https://en.wikipedia.org/wiki/Battle_of_Saraighat - '| date = March 1671'; 'Aurangzeb commissioned Ram Singh of Amber'",
+    "https://en.wikipedia.org/wiki/Lachit_Borphukan - 'commanding the Ahom Army and the victory in the naval Battle of Saraighat (1671)'",
+    "https://en.wikipedia.org/wiki/Momai_Tamuli_Borborua - 'the first incumbent to the office of the Borbarua'",
+    "https://en.wikipedia.org/wiki/Kamarupa - 'also called Pragjyotisha or Pragjyotisha-Kamarupa'",
+    "https://en.wikipedia.org/wiki/Assam_Province - 'The Assam territory was first separated from Bengal in 1874'",
+    "https://en.wikipedia.org/wiki/Burmese_invasions_of_Assam - 'called the manor din (Assamese: The days/period of the Burmese)'"
+  ],
+  "verification": {
+    "method": "Person and event articles were used for each date, which is how the Rang Ghar double answer and the unsourced David Scott claim surfaced.",
+    "unverified": 1,
+    "contested": 0,
+    "detail": "audit/report-batch-244.md",
+    "open_items": [
+      "David Scott has no Wikipedia article, so the Agent-to-the-Governor-General question is now tied to the Maniram Dewan article's sentence rather than to the appointment itself."
+    ]
+  }
+}

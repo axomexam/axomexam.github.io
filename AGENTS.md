@@ -7074,17 +7074,18 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 218 (batches 1 to 230) |
-| Left | 3 files, 100 questions |
-| Questions scanned | 10,391 |
-| Wrong answers fixed | 527, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,091 |
-| Explanations improved | 8,270 |
+| Audited with a ledger | 274 (batches 1 to 274) |
+| Left | 77 GK files, 1,925 questions |
+| Questions scanned | 11,516 |
+| Wrong answers fixed | 627, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,193 |
+| Explanations improved | 9,395 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
-| Next file, alphabetically | `upcoming-missions-space-telescopes.json` |
+
+| Next file, alphabetically | `data/mock-test/gk/assam-literature/set-3.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7092,7 +7093,860 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
-to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built.
+to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 274, back to the start of assam-literature, and a title with diacritics
+
+There is no set-19.json. The assam-literature folder holds eighteen files, and set-1 plus
+set-10 to set-18 were already done, so the alphabetical rule lands on set-2.json next. Eight
+files remain there: set-2 to set-9.
+
+Bon Phul is Duwara's book again, as in batch 273, and this file gave it to Raghunath
+Choudhary too. Check the Duwara page whenever Bon Phul appears.
+
+Sudhakantha is in the Bhupen Hazarika infobox as "Sudhākanṭha" with diacritics, so a plain
+ASCII grep misses it. Search the folded form before declaring an epithet unsourced; batch
+272 rebuilt a question that could have stayed.
+
+Q22 asked "who wrote Katha Guru Charit" while its answer described what the work is. When
+the answer option is a description, the stem must ask what kind of work it is.
+
+Rebalance moves the correct index. After a rebalance, always read the correct index before
+editing an option, or the edit lands on a distractor and the advisory fires.
+
+### Batch 273, the survey file, and Bon Phul going to the wrong poet
+
+set-18.json ranges over the whole literature, so each claim had to be checked on the work's
+own page. Two answers were wrong. Bon Phul is Jatindra Nath Duwara's, the book that won him
+the first Sahitya Akademi Award in 1955, not Raghunath Choudhary's, whose poetry books are
+Xaadori (1910), Keteki (1918), Kaarbala (1923), Dohikatara, Navamallika and Gulap. The
+Kirtan Ghosha is also second to the Bhagavat of Sankardeva, so the primary text question
+now answers Bhagavata.
+
+Titles with no article at all: Dandua Droh, Mor Desh, Kotha Kobi, Sadhukathar Kuki,
+Manomati, Sadhukathar Kuki. The Ramdhenu article is a 2011 music channel, not the magazine,
+so the Ramdhenu question now rests on the Bhattacharya page section "Editor of Ramdhenu".
+
+Rasaraj does hold, but not on Bezbaroa's own page: the Culture of Assam article says
+"composed by Rasaraj Lakshminath Bezbaroa".
+
+### Batch 272, the culture file, and a studio that was really a distributor
+
+set-17.json is Jyoti Prasad Agarwala, Bhupen Hazarika, Rabha, Parvati Prasad Baruva and the
+Bhaona tradition. The Jyoti Prasad page carries his plays (Sonit Kunwori 1925, Karengar
+Ligiri 1930, Rupalim 1938, Lobhita 1945) and the line that settles Q10: "He established
+Chitraban Studio at the Bholaguri Tea Estate". Chitralekha Movietone only distributed
+Joymoti, so the old answer to the studio question was wrong and the key moved to Chitraban.
+
+Epithets that hold: Rupkonwar for Jyoti Prasad, Kalaguru for Rabha, Geetikavi for Parvati
+Prasad Baruva. Epithets with no article: Sudhakantha and Luit Konwar for Bhupen, and the
+song Ei Aan Ei Baan. Raas Mahotsav has no page either, so the Majuli question moved to the
+Bhaona line about namghars.
+
+The performance questions are well covered: Bhaona as the staging of an Ankiya Nat, the
+sutradhar as director and narrator, namghars and pandals, Bihu themes of romance and the
+agricultural cycle, Borgeet by Sankardeva and Madhavdev, Sattriya in the sattras, and the
+khol as the drum.
+
+Assamese explanations that are much shorter than the English one trip EXPL.as_stub_of_en.
+Keep the two close in length.
+
+### Batch 271, the Sabha and award file
+
+set-16.json asks about the Asam Sahitya Sabha, the Sahitya Akademi and the Jnanpith.
+Three pages carry it: Asam Sahitya Sabha (1917, Padmanath, Sibsagar, Chandrakanta
+Handique Bhawan at Jorhat), Sahitya Akademi (National Academy of Letters, 12 March 1954,
+prizes in 24 languages) and Jnanpith Award (presented by the Bharatiya Jnanpith). The
+Chandrakanta Abhidhan page supplies the 1933 Sabha publication.
+
+Author-side facts that hold: Jatindra Nath Duwara was the first Akademi winner, in 1955
+for Bon Phul; Rita Chowdhury won in 2008 for Deo Langkhui; Indira Goswami's Jnanpith is
+2000; Homen Borgohain was Sabha president from 2001 to 2002; Hemchandra Goswami was born
+8 January 1872 and was a poet, historian and linguist; Kamalakanta's Chintanala is 1870.
+
+Titles that do not exist on Wikipedia and had to go: Sewali Kobi (Ratnakanta Borkakati has
+no page), Sahityacharya, Yuddhagatha (not in Bhattacharya's novel list), Kali Bharat (not
+in Kamalakanta's works), and a Sabha award scheme.
+
+Q19 printed "Sahitya Akademi" in its own stem. The crosscheck catches that as A, so the
+stem now describes the academy instead of naming it.
+
+### Batch 270, modern novelists and poets, where the titles are mostly invisible
+
+Thirteen titles in set-15.json have no article at all: Manomati, Surujmukhir Swapna,
+Antareep, Kesa Pator Kapani, Aai, Patmugi, Priyambada, Kavitar Rupal, Sesa Basanta,
+Sonali Samay, Dandua Droh. The way through is the author page, which usually lists a few
+works and an award or two. That gave Kanthahar (1961) for Malik, Edhani Mahir Hahi for
+Mahim Bora's 2001 award, Pita Putra for Homen Borgohain's 1978 award, Kanchan Baruah as
+Bhubanmohan's pen name, and Dawor Aru Nai in Jogesh Das's infobox.
+
+Two poets are called Nilmani Phukan. The Jnanpith for 2020 is the junior's; the senior,
+1880 to 1978, is Bagmibor and shares the name, so both option texts now say Junior and
+Senior. The junior page is at Nilmani_Phookan_Jr.
+
+Epithets that do hold with a quote: Agnikobi for Kamalakanta Bhattacharya, Bihogi Kobi
+for Raghunath Choudhary, Sugandi Pakhilaar Kobi for Hiren Bhattacharyya, Bagmibor for
+Nilmoni Phukan Senior, the Walter Scott of Assam and Upanyash Samrat for Rajanikanta
+Bordoloi.
+
+### Batch 269, the modern era, and a first that two pages disagree on
+
+set-14.json is the Jonaki and Orunodoi file. The Jonaki page carries the 1889 date, the
+trio of founders, the first sonnet Priyotomar Sithi by Hemchandra Goswami, the first
+romantic poem Bon Kunwori by Chandra Kumar Agarwala, and the first editor, also Agarwala.
+The Orunodoi page carries 1846 at Sibsagar, the Baptist Missionary Press, Nathan Brown,
+the authors it brought up, the Assamese dialect policy and the news it carried.
+
+The first Assamese novel is contested. The Padmanath Gohain Baruah page says Bhanumati
+(1890) is the first; the Assamese literature page says Mirijiyori (1894) is. Neither
+question now claims the title: one asks who wrote Bhanumati, the other which 1894 work
+the literature page calls first.
+
+Watch the Phoolmoni trap. The Wikipedia page of that name is a Bengali television series,
+so the Assamese work by Gunabhiram Barua has no source at all. Assam Bilasini and
+Manomati also have no article, and Banhi only appears as a magazine in the Saurabh Kumar
+Chaliha and Rajanikanta Bordoloi pages.
+
+Anandaram Dhekial Phukan is a pioneer of Assamese literature in the Orunodoi era, not of
+journalism. The first Assamese dictionary is Miles Bronson's of 1867; Hemkosh is the
+second, published in 1900.
+
+Assamese explanations must use ASCII digits: I wrote "ড০" once and the gate caught it as
+LANG.as_non_ascii_digits.
+
+### Batch 268, the Buranji page is the one to read
+
+data/mock-test/gk/assam-literature/set-13.json is a buranji file, and the Buranji
+article carries nearly all of it: the language history, the table of nine chronicles
+S K Bhuyan edited between 1930 and 1937, the 1526 Swarga Narayan Maharajar Akhyan as the
+oldest Assamese buranji, the Southeast Asian comparison, the standardized literary
+prose, and Haliram Dhekial Phukan publishing Assam Buranji in 1829.
+
+Only Tungkhungia, Tripura and Buranji have articles. Padshah Buranji, Kachari Buranji,
+Koch Buranji, Assam Buranji, Deodhai Buranji and Charit Puthi do not, so questions about
+their themes were rebuilt on what the Buranji page itself says, for example the
+Ahom-Mughal conflicts and the list of Mughal chronicles.
+
+The Mahabharata translation in Assamese is Koch, sponsored by Naranarayan, not an Ahom
+court project. The file had it as Ahom.
+
+Three questions printed their answer in the stem, which the crosscheck counts under A:
+the Tungkhungia dynasty, Tripura, and Assam Buranji by Haliram. All three were reframed
+so the stem gives the author, the year or the reign instead.
+
+Patching lesson, again: when a stem changes topic, the options must change with it. Q3
+kept dynasty names after the stem began asking for a chronicle.
+
+### Batch 267, the Vaishnavite corpus: four attributions wrong
+
+Ratnavali is Madhavdev's in the Ekasarana Dharma page, which lists "Naam Ghoxa and
+Ratnavali, composed by Madhavdev". The file had it as Sankardev's rendering of the
+Bhakti Ratnavali.
+
+The Kirtan Ghosha has twenty-six sections and thirty-one kirtans, not four khandas, and
+its scattered kirtans were compiled after Sankardev's death by Ramcharan Thakur, the
+nephew of Madhavdev.
+
+Beltola is not the place. The Sankardev page has Dhuwahat near Ahatguri in Majuli and
+Dhuwahat-Belaguri for the Bhuyan settlement, and the Ekasarana page says Madhavdev
+accepted Sankardev as guru while at Belaguri. There is also no Dhuwahat Satra; the
+sattra of 1583 is Barpeta, established by Madhavdev.
+
+The four principles are Naam, Deva, Guru and Bhakat, and the page says Sankardev defined
+the first, second and fourth while Madhavdev introduced the third, Guru, at Belaguri.
+That gave a positive replacement for the file's one negative stem.
+
+The Kirtan Ghosha is the page to read for structure, the Naam Ghosa page for verse
+count, the Borgeet page for the raga-without-tala rule and for Badrikashram as the place
+of the first Borgeet, and the Barpeta Satra page for the 1583 date.
+
+### Batch 266, the early poets: two wrong attributions and two drifted names
+
+Jayadratha-vadha is Kaviratna Saraswati's, not Rudra Kandali's. The Assamese
+literature page puts them side by side: "Kaviratna Saravati's Jayadratha-vadha; Rudra
+Kandali's Satyaki-pravesa are prominent works of this era". Q5 now asks for Rudra
+Kandali's own work.
+
+The Charyapada page names Vajrayana, not Sahajayana, and the corpus had the poet as
+Harihara Vipra where the Hema Saraswati page says Harivara Vipra. Brajavali is Maithili
+with Assamese added, no Bengali.
+
+Unsourced and replaced: Babrubahanar Yuddha, Dak and Khanar Vachan, a Mahabharata
+translation by Ananta Kandali, a definition of the word charya, the bhakat preachers,
+and a 13th to 15th century span for the pre-Vaishnavite period. The replacements rest
+on Satyaki-pravesa, the Buranji chronicles, the Kamrup district line, Munidatta's
+commentary, Harivara Vipra, Vajrayana and the sattras.
+
+Patching note: Q23's options were rewritten but the key was left at the old position,
+so the answer print showed Bhaonas. Read the answer print every time.
+
+### Batch 265, book titles are the weak spot in the literature folder
+
+Fifteen of the twenty-five questions in assam-literature/set-10.json named a book that
+no article has: Bonhi, Sahitya Ratna, Asamiya Bhasa Aru Sahitya, Sonali Samay,
+Kavitara Rup, Chakratirtha, Yuddhagatha, Sesa Basanta, Kotha Kobi, Chihna Yatra,
+Nritya Natya, and a Lachit Borphukan play. The method that works is to open the
+author's own page and read the bibliography, then rebuild the question on a title that
+is actually listed.
+
+The one wrong key: Asamar Buranji is Padmanath Gohain Baruah's book, cited to him in
+the Rangpur article, not Suryya Kumar Bhuyan's. Bhuyan's own page lists the chronicles
+he compiled, Kamrupar Buranji, Padshah Buranji, Kachari Buranji and others.
+
+Silpi divas on 17 January is Jyoti Prasad Agarwala's, so the title "Silpi" cannot be
+used for Sankardev; Sankardev's sourced forms are Borgeet, Ankia Naat and Sattriya.
+
+Patching lesson from this batch: after rewriting options, read the option order again
+before writing the key. Two keys were set to the wrong position and only the answer
+print caught it.
+
+### Batch 264, assam-history ends at set-20, and the father of Assamese prose
+
+There is no assam-history/set-21.json. That folder stops at set-20, so the next file
+alphabetically is assam-literature/set-1.json, which is what batch 264 audited. Check
+the folder listing before assuming the next number exists.
+
+No key in this file was flatly wrong, but four titles were invented. The worst is
+"father of modern Assamese prose" keyed to Hemchandra Barua: the Assamese literature
+page gives the father of Assamese prose to Bhattadeva. Barua is Bhaxar Oja, the man
+of Hemkosh and the 1859 grammar. Q17 now asks the pseudonym.
+
+The other three: Bezbaroa is the father of the Assamese short story, not of modern
+Assamese literature; Jonaki's page gives Chandra Kumar Agarwala as publisher, never as
+first editor, so that question now asks the first issue date, 9 February 1889; and
+Chihna Yatra is in no article at all, so the Ankia Naat question now asks who the
+form is attributed to, Sankardev.
+
+Ram-Navami is also Ramnabami-Natak in the sources, and it is the first social drama,
+not simply the first drama.
+
+### Batch 263, 1838 and the two states that were never Assam's
+
+Q3 had the first tea consignment going to England in 1838. The Charles Alexander
+Bruce article says "In 1839 the first consignment of Indian tea was put up for
+auction in Mincing Lane, London". The 1838 figure is the year of the first sample
+chests, not the consignment, and no article here supports it.
+
+Q20 asked which two states were carved out of Assam in 1972 and keyed Manipur and
+Tripura. Neither was ever part of Assam: both were union territories that became
+states. Meghalaya is the one "formed on 21 January 1972 as a new state by carving out
+two districts from the state of Assam". The question now names Meghalaya alone.
+
+Digboi is a page that argues with itself: a hand dug well in 1866, the first well
+started in September 1889, and an oil installation in 1889. Rather than pick a side,
+Q7 now asks the refinery, where the page is unambiguous: "In the year 1901, an oil
+refinery was started at Digboi, thus providing India as well as the continent of Asia
+with its first refinery".
+
+Three titles were the question writer's, not the sources': architect of modern Assam,
+birthplace of the Indian oil industry, and founder of Jonaki. Each stem now uses the
+article's own words, first Chief Minister, Oil City of Assam, and publisher.
+
+### Batch 262, the modern half is the weak half
+
+Bhogeswari Phukanani was keyed to Kamrup. Her article gives "birth_place = Nagaon
+district" and "death_place = Berhampur, Nagaon", so the key moved to Nagaon. A one
+word district slip is exactly the kind of error that reads as plausible and never
+gets noticed.
+
+The post-1947 questions were where the sourcing fell down. The Line System has no
+article at all; the only page that mentions it is Saadulla's, and it gives no 1920
+and no 1946, so Q10, Q11 and Q12 were rebuilt out of the three sentences that page
+does contain. Article 371B does not appear anywhere in the corpus, so Q15 and Q16
+moved to the Sixth Schedule and the 1993 Bodoland agreement. Clause 6 of the Assam
+Accord is real but the accord article never numbers its clauses, so that question
+now asks how long the movement ran.
+
+Deep-check habit worth keeping: for a batch like this, name the page before writing
+the question. Every question here has a named page behind it, and four terms had
+none.
+
+### Batch 261, Bordoloi was Premier from September 1938, not 1937
+
+Q12 asked who headed Assam's ministry after 1937 and keyed Bordoloi. His own article
+has the Governor invite Saadulla to become Premier in 1937, then headings Bordoloi's
+tenure "Premier of Assam (September 1938 - November 1939)". The stem now fixes the
+date at September 1938, which keeps Bordoloi and removes the ambiguity.
+
+Q24 gave Kanaklata Barua the title Birbala. Her article says "also called Birangana
+and Shaheed", so the option now reads Birangana.
+
+The Cunningham Circular is a good example of a term that survives only in passing.
+The All Assam Students' Union article records that the Asom Chattra Sanmilan "held a
+special session in Gauhati and launched a strike and picketing campaign against the
+Cunningham Circular of 1930". It does not say who issued it, what it said, or that
+Cotton College boycotted it. Q17, Q18 and Q19 were rebuilt on the one sentence that
+exists, which turned them into questions about the students' organisation.
+
+One gate lesson: after replacing Q7's stem with a question about a national
+movement, its four reform options were left behind and the advisory off-topic note
+was the only signal. Check the options whenever a stem changes topic.
+
+### Batch 260, the Phulaguri tax was betel, not opium
+
+Q13 said the Phulaguri peasants rose against the opium tax. The Phulaguri Uprising
+article says "The British move to taxation of betel leaf and areca nut farming was
+the final spark for the farmer revolt", and the British rule in Assam article says
+they gathered "to protest against taxes on betel-nut and paan". Opium only appears as
+an earlier British policy. Q3 also had Yandabo's indemnity as one crore rupees when
+the treaty article says "one million pounds sterling".
+
+Two keys were wrong. Q6 put lower Assam under direct British administration in 1828;
+the Assam Province article has Assam ceded on 24 February 1826 and part of Bengal
+from 1826 to 1832, so the key moved to 1826. Q20 gave Piyoli Phukan the office of
+Barbarua; his article says only that he was "the son of Badan Borphukan", so the
+question now asks the father's office.
+
+Two "first" claims came out: Phulaguri as the first peasant uprising and Piyoli as
+the first martyr. Both events are sourced, the ranking is not. R.H. Keatinge, named
+as the first Chief Commissioner, is in no article, so that question now asks the
+capital of the 1874 province, which the article gives as Shillong.
+
+### Batch 259, the first Mughal attack was in 1615
+
+Q14 had Suhungmung attacking Mughal outposts in Kamrup. The Ahom-Mughal conflicts
+article dates the series from November 1615, calling it "the first organised Mughal
+attack upon Assam", and Suhungmung died in 1539. The Battle of Bharali article names
+Pratap Singh on the Ahom side in 1615. The key moved to Pratap Singha. Any question
+that puts Ahoms and Mughals together before 1615 is wrong on its face.
+
+Posa is the second lesson. It is a standard term in Assam GK books, and it has no
+article: the Posa page is a disambiguation list of people. Q19, Q20 and Q21 all
+stood on it. They were rebuilt on the officer list in the Ahom kingdom article,
+which gives "The Katakis were envoys who dealt with foreign countries and hill
+tribes", a Khamjangia Gohain over Khamjang in the Naga hills, and a Mohongia Gohain
+in the salt mines of Sadiya and Mohong.
+
+Two more claims had no source. No article says the Ahom kingdom reached its greatest
+extent under Rudra Singha, though his own page does credit him with the Joysagar
+tank. No article records an Ahom embassy to the Mughal court. Birpal is only a
+legend in a nineteenth-century king list, so the Chutia founder question now asks
+which Chutia king Suhungmung defeated, Dhirnarayana. Lachit Divas is not in the
+retrieved article text, so that question now asks his birth date, 24 November.
+
+### Batch 258, the nomination year is not the inscription year
+
+Q11 said the Moidams were inscribed as a World Heritage Site in 2023. The Charaideo
+article says "In 2023 Prime Minister Narendra Modi chose the Maidams for a UNESCO
+nomination" and then "The site was formally recognised as such on 26 July 2024". The
+option is now 2024. This is a class of error to watch for on any heritage question:
+the year a site is nominated is a year earlier than the year it is inscribed.
+
+Q10 needed care the other way: Charaideo says Sukapha established it "in the year
+1253 CE as the first capital", which supports the question as written.
+
+Q7 called Phuleswari Bar Raja, but the Sivadol article gives that title to Ambika.
+The Siva Singha article does credit Phuleswari with joint-name coins and a Persian
+legend, so the question now asks that.
+
+Q24 used the name Bamuni Konwar, which no article gives Rajeswar Singha; his page
+gives Surempha and the years 1751 to 1769, so the stem asks that instead. Q2 now
+says the Rang Ghar was rebuilt in brick, which is what its article states, and Q21
+drops the unsourced claim that Rudra Singha was one of the greatest rulers.
+
+### Batch 257, offices that exist in textbooks and not in articles
+
+Three questions in this set were built on administrative terms no article covers: a
+Borbhandari in charge of the royal treasury, a bihan as a regulation on paik
+transfers, and the Borbarua as governor of the capital. The Borbarua article says
+something different and more useful, that the office was created in 1621 with
+jurisdiction east of Kaliabor, and that "the region to the west of Kaliabor was
+governed by the Borphukan". Q1 and Q2 were rebuilt on those two sentences, which
+cost one key change.
+
+For Q6 the Ahom kingdom article gave a replacement term: the Paik system was
+reorganised in 1609 "replacing the kinship-based phoid system". The question now
+asks about phoid.
+
+Q11 had Samdhara in 1615. The battle's own article dates it 27 January 1616. Q20
+called Ram Singh the Mughal governor of Bengal, but his article makes him Subahdar
+of Kashmir; what it does say is that he "left Bengal and returned to the Mughal
+court in 1676", which is now the stem.
+
+### Batch 256, two names no article has
+
+Q4 answered "Khunlung and Khunlai". Only Khunlung is in the sources: the Ahom
+dynasty article says "Sukapha was a descendant of Khunlung, the grandson of the king
+of the heavens Leungdon". Khunlai is in no article, so the option gives Khunlung
+alone.
+
+Q15 answered Sheikh Kamal as the 1615 Mughal invader. No article mentions him. The
+Battle of Bharali (1615) article says "The two imperial commanders--Sayyid Hakim and
+Sayyid Abu Bakr were in charge of the expedition", so the option became Sayyid
+Hakim. Both these names are standard in Assam GK books and absent from Wikipedia,
+which is the same trap as the Tang embassy in batch 254.
+
+Q10 is a folk etymology worth remembering. "Buranji" is often glossed as a
+storehouse of knowledge for the ignorant, but the Buranji article gives "ancient
+writings" and says buran is cognate with Thai boran, ancient. The option was
+changed.
+
+Q21 had 1608 for the Paik system; the Momai Tamuli Borbarua article and the Ahom
+kingdom article both say 1609.
+
+### Batch 255, read the infobox before the prose
+
+Q0 asked for the last Mlechchha king and the file said Vanamala. The article's
+infobox lists three leaders: Salasthamba (c. 650), Harjjaravarman (c. 815 to 832) and
+Tyagasimha (c. 890 to 900), and dates the dynasty to c. 650 to 900. Vanamala ruled
+in 832 to 855, in the middle. The key moved to Tyagasimha.
+
+The lesson is to read the infobox leader list for firsts and lasts. Prose mentions
+a king's grants or a temple repair; the infobox is where the line's ends are
+stated, and Q0 had been written from the prose.
+
+Q5 credited Indrapala with copper-plate grants. No article says so. The Mlechchha
+article says "The grants of Ratnapala give the list of 21 kings from Salastamba",
+which is a grant statement the sources do carry, so the option became Ratnapala.
+
+Q18 called Naranarayan the greatest Koch king. No article says it, so the stem now
+uses his dates, 1540 to 1587, from the Kamakhya Temple article.
+
+### Batch 254, the Tang embassy Wikipedia does not have
+
+Two questions in this set rested on Bhaskaravarman's embassies to Tang China. I
+searched every cached article for Taizong, Tai-tsung and Tang court: the only hit is
+Xuanzang studying at Chang'an under Taizong. Neither the Kamarupa nor the
+Bhaskaravarman article records an embassy, so both answers were unsourced, even
+though Assam GK books all print the story.
+
+Q17 was rebuilt on Samudragupta's Allahabad pillar inscription, which the Kamarupa
+article says lists Kamarupa as a frontier kingdom. Q20 was rebuilt on the Narakasura
+article's line that Pragjyotisha appears in the Mahabharata and the Ramayana with
+Naraka, Bhagadatta and Vajradatta. Both keys moved, neither question was removed.
+
+Q13 had merged two different records as "Apsad (Nidhanpur)". No article covers an
+Apsad inscription, so the stem now uses only Nidhanpur, whose article says the grant
+renews land given by Bhaskaravarman's great-great-grandfather Bhutivarman.
+
+Q12 is worth recording because it looked wrong and was right. The Kamarupa article
+gives the ashwamedha to Narayanavarma and Bhutivarman, but the Varman dynasty
+article says outright that "Mahendravarman (470-494) performed two horse
+sacrifices", which is what the stem asked.
+
+### Batch 253, an answer that printed itself and a protégé in place of a practice
+
+Q2 asked "Which Indian National Congress session was held at Guwahati in 1926?"
+and answered "The Guwahati session of the INC". The answer repeated the stem and
+said nothing. The Iyengar article says "He presided over the Guwahati session of
+the Congress in 1926", so the stem now asks which city hosted it.
+
+Q10 said Bordoloi gave up his legal practice for Non-Cooperation. His article never
+says that; it does say that during Gandhi's 1921 visit to Assam "Bardoloi became a
+spiritual and political protégée of Gandhi", so the stem asks that instead.
+
+Q24 called Bhupen Hazarika the first Assamese to win the Dadasaheb Phalke Award.
+The article lists the 1992 award and nothing about being first, so the stem now
+asks who received the 1992 award.
+
+The rest of the set was clean, all 25 keys confirmed, and the gate passed on the
+first attempt because the Assamese explanations used ASCII digits from the start.
+
+### Batch 252, a clean set and two superlatives that were not there
+
+Set 9 of assam-history had no wrong answer at all; all 25 keys stood up to
+Wikipedia. What it did have was two superlatives the sources never make. No
+article calls Phulaguri the first peasant uprising, and the Moamoria rebellion
+comes sixty years earlier. No article calls David Scott the first British agent in
+Assam either, only "the agent of the governor-general for North East Frontier". A
+third stem credited Scott with reorganising the administration, which is in no
+article; the Shillong page does carry his road between Sylhet and Assam. All three
+stems were rewritten, answers unchanged.
+
+The other mistake was mine. I typed the years in Assamese numerals, and the gate
+caught nineteen questions on LANG.as_non_ascii_digits. Twenty strings were
+converted to ASCII digits. Rule 6 in the brief exists for this exact slip.
+
+Sets 1 to 9 of assam-history are now audited, 225 questions. The directory holds
+twenty sets, so set-10 is the next file, not a new subject.
+
+### Batch 251, the words the articles do not define
+
+Set 8 leaned on three pieces of administrative vocabulary. Two of them do not
+exist in any Wikipedia article: Borbhandari as the keeper of the Ahom treasury,
+and bihan as a rule about moving between paik groups. The third, "twenty gots
+formed a khel", is close to the text but not in it; the Ahom kingdom article says
+"Twenty such gots were placed under a headman-the Bora", and calls a khel only a
+department above the got.
+
+So Q2 now asks for the Bora, Q20 asks which official governed east of the Kaliabor
+(the Borbarua, from the Borphukan article), and Q21 asks what the Singarigharutha
+was. Nothing was deleted; two option texts and one key changed.
+
+The explanations also taught me a smaller lesson: five of them were marked
+off_topic because the answer said "Naranarayan" and the prose said "Nara Narayan",
+or "Madhavdev" against "Madhabdev". The gate compares strings, so the explanation
+has to spell the answer the way the option does.
+
+### Batch 250, a commander who died eleven years earlier
+
+Q15 asked who commanded the Ahom side at Itakhuli in 1682 and offered "Lachit
+Borphukan's successors, led by the Ahom generals". Lachit died in 1671. The option
+named no person at all, which is a worse failure than naming the wrong one: a
+reader cannot check it. The Itakhuli infobox gives "| commander1 = Dihingia Alun
+Borbarua", so the option now says that.
+
+Q23 tied the Buranji compilation to Pratap Singha. The Buranji article says "The
+first Assamese Buranjis were written during the reign of Suhungmung (1497-1539)",
+so the answer moved.
+
+Q5 was circular: it asked which king "assumed the title Suklenmung" and answered
+Suklenmung, printing the answer in the stem. Suklenmung is the man's own name, not
+a title, so the stem now asks who built Garhgaon in 1540.
+
+Q8 and Q9 both credited the wrong kind of work. Pramatta Singha rebuilt the Rang
+Ghar in brick, he did not build it, and Rudra Singha built the Kareng Ghar while
+Rajeswar Singha built the Talatal Ghar.
+
+An option that names no one, or that describes a person who could not have been
+present, is not a distractor. It is a broken option, and it gets replaced.
+
+### Batch 249, two standard facts Wikipedia will not carry
+
+Set 6 held two pairings that every Assam GK book prints and no Wikipedia article
+states: Lauhitya as the old name of the Brahmaputra, and Naranarayan as the
+greatest Koch king. The Lauhitya article says only that Lauhitya "is also the name
+of a river", and the Kamarupa article ties it to the valley. The Brahmaputra
+article does give the Assamese names, so Q10 now asks for Luit. No article ranks
+the Koch rulers, so Q14 now asks for the Narayani silver coin, which the Nara
+Narayan article states outright.
+
+The same set had one half-right answer: the earliest mention of Pragjyotisha is in
+"the Ramayana and the Mahabharata", so an option naming only the Mahabharata was
+replaced with both epics.
+
+Two stems claimed more than their sources. Bhaskaravarman "allied with"
+Harshavardhana, which is not the same as being his friend, and the 1206 incursion
+is "the first of many Turko-Afghan invasions", not simply a Muslim invasion.
+
+The lesson repeats from batch 248: a fact being true is not enough, it has to be
+in the source, and when it is not, the question moves to a fact that is.
+
+### Batch 248, Bamuni Konwar was not Rajeswar
+
+Q9 gave Bamuni Konwar as Suremphaa, Rajeswar Singha. The Sudangpha article says
+"He was popularly known as Bamuni Konwar (Brahman prince) because of his upbringing
+in a Brahman's house", and the Ahom dynasty article repeats it for Sudangpha
+(1397-1407). Sudangpha was not among the four options, so the option that held the
+wrong king was rewritten to Sudangpha and the key stayed in its slot.
+
+Q13 asked for the first Chief Commissioner of Assam in 1874, answered R. H.
+Keatinge. No Wikipedia page or mention exists for him, and the Assam Province list
+of chief commissioners starts at 1889 with James Wallace Quinton. The question was
+rebuilt on David Scott, whom the Tirot Sing article names as "the agent to the
+British Governor-General for the Northern Territory". A fact that cannot be
+sourced does not stay in the bank just because it is probably true.
+
+Q22 carried "Sir Muhammad Saadulla"; the article's full name is Sir Syed Muhammad
+Saadulla, so the option text now matches.
+
+### Batch 247, the Governor who was the son
+
+Assam-history set 4 turned up two answers that named the wrong thing.
+
+Q7 asked for the first Ahom king to take the Hindu title Singha, answered
+Suhungmung. The Ahom dynasty article says Suhungmung was "the first Ahom king to
+... accept a non-Ahom title-Swarganarayan". No article says he took Singha, and
+none says who first used Singha, so the stem now asks the sourced question.
+
+Q22 asked for the first Governor of Assam, answered Sir Akbar Hydari. The List of
+governors of Assam gives "Sir Muhammad Saleh Akbar Hydari", and the Akbar Hydari
+article warns he is "to be distinguished from his son, Muhammad Saleh Akbar
+Hydari, who was the Governor of Assam". The option text was corrected to the son.
+
+Q18 said an Ahom king reconstructed Umananda. The article says the brick temple
+"was built in 1694CE in the order of Ahom King Gadadhar Singha", so the stem says
+built.
+
+**The superlatives script has been scanning the wrong tree.** `audit/superlatives.py`
+defaults to `--dir data/content/gk`, while every batch from 242 on has audited
+files under `data/mock-test/gk`. It printed "609 questions" each time and none of
+them came from the file under audit. Run it as
+`python3 audit/superlatives.py --dir data/mock-test/gk --glob '**/*.json'`
+until the default changes. Hand-checking did cover the 24 superlative-word
+questions in batches 242 to 247, but the tool was not the reason they were covered.
+
+### The source-entry gate, added after batch 246
+
+Batch 246 shipped a verified file with 21 confirmed entries against 22 uncorrected
+questions: Q3 (Buranjis) had no source line at all. Nothing in the six checks
+looked at that, because the gate reads the questions and the crosschecks read the
+stems, while the verified file was only ever read by a human.
+
+`audit/verified_coverage.py` closes it. It reads the verified file for a batch and
+fails if any question index is missing from `confirmed` plus `corrected`. Tested
+both ways on batch 246: removing the Q3 entry makes it exit 1 with `missing=[3]`,
+restoring it passes. It skips older verified files that carry no per-question
+record, and `--all --since 242` checks every batch written since the per-question
+discipline started.
+
+Run it as step 10 of the batch checklist in `audit/RULES.md`.
+
+### Batch 246, a title no article carries
+
+Assam-history set 3 has no wrong answer at all, but three stems claimed titles
+Wikipedia does not support.
+
+Q19 asked for the first president of the Assam Association, answered Raja Prabhat
+Chandra Barua. No article names him. Two articles do say "In 1903, Assam
+Association was formed with Manik Chandra Baruah as the first secretary", so the
+option text was changed to Manik Chandra Baruah and the question now asks for the
+first secretary. This is the cleanest way to rescue a question whose key cannot be
+sourced: change one option, keep the count, keep the key slot.
+
+Q8 called Turbak the first Muslim invader. The Turbak article calls him "a
+Turco-Afghan commander" and records that eight Ahom commanders including
+Phrasengmung were killed, which the stem now asks.
+
+Q24 called the 1926 Congress session at Pandu the first held in Assam. The Tarun
+Ram Phukan article gives the Pandu session of 1926 and his role there, but not a
+first, so the word was dropped.
+
+Two self-checks worth repeating: the gate passes an explanation that mentions the
+answer anywhere, so an explanation that spells Maibang while the option says
+Maibong trips only the advisory off_topic code, and that is what happened here.
+
+### Batch 245, the Borphukan sat at Kaliabor first
+
+Assam-history set 2 is a Mughal-era set, and it holds up well. The one real answer
+error was Q5: the Borphukan's headquarters was Kaliabor, and Guwahati became the
+headquarters only after Itakhuli in 1681. Kaliabor is not among the options and no
+option may be removed, so the stem was narrowed to the post-1681 headquarters
+rather than the key being moved to a wrong place.
+
+Two titles were narrowed to what their articles actually say: Gomdhar Konwar led
+"one of the first revolts against the British in India" rather than the first in
+Assam, and Robert Bruce "apparently encountered" the tea bush in 1823 rather than
+being its discoverer.
+
+Held: the Mlechchha capital at Harruppesvar, Tezpur, Brahmapala, Mong Mao, Pratap
+Singha creating the Borbarua and Borphukan offices, Jayadhwaj Singha before Mir
+Jumla, 1662, Ghilajharighat in 1663, Itakhuli 1682, Gadadhar Singha, Phuleshwari
+as Bar Raja, the Moamoria outbreak of 1769, Chilarai, Naranarayan and Kamakhya,
+Piyoli in 1830, Chabua in 1837, Patharughat 1894, 1905 and 1912, Suhungmung and
+the Chutias, Sadiya, and Sati Sadhani.
+
+### Batch 244, art-culture is finished and assam-history begins
+
+`art-culture` has only ten sets, so the "set-11" pointer in the table was wrong.
+All ten are audited, and the alphabetically next file is
+`data/mock-test/gk/assam-history/set-1.json`, which this batch covered. The folder
+holds 118 pending GK files between them, measured rather than guessed.
+
+The set itself had no wrong keys but five stems that could not stand as written.
+Bhaskaravarman was called the most famous Varman king when the article only says
+he was the last. The Rang Ghar question could be answered by Rudra Singha or
+Pramatta Singha, since the article gives the first the bamboo-and-wood build and
+the second the completion. David Scott has no Wikipedia article at all, so his
+question was rebuilt on the Maniram Dewan sentence that names him. Phulaguri was
+called the first peasant uprising, which the article does not say. Purandar
+Singha's restoration needed its 1833 to 1838 dates.
+
+One self-inflicted error to remember: after rewriting the Rang Ghar stem I left
+the key on Pramatta Singha, and the gate still passed because the explanation
+mentioned Rudra Singha as well. Checking the answer printout against the new stem
+caught it. Always read the answer column after a stem rewrite.
+
+### Batch 243, a clean dance set
+
+Art-culture set 9 needed no factual repair. The eight-dance count matches the
+Akademi's own list, the 1952 date is in the Akademi article, and the Natya Shastra
+attribution to Sage Bharata is stated there. The only defect was Q6 printing
+Manipur in a stem that asked for the state.
+
+This is the shape a good file takes: one stem repair, twenty-five explanation
+rewrites, no rebalance, no answer touched.
+
+### Batch 242, titles and languages the corpus invented
+
+Art-culture set 8 was the heaviest literature set so far, eight corrections.
+
+The Kirtana Ghosha is in Brajavali, not Assamese, and Brajavali was not even an
+option. The Saptakanda Ramayana is Madhava Kandali's fourteenth-century work, not
+Madhavdev's. Rasaraj for Bezbaroa and Kaviraj for Hemchandra Goswami appear in no
+article, so those two questions were rebuilt on sourced facts, the Jonaki
+publisher and the 1920 Tezpur Sabha session.
+
+Two questions were broken in form rather than fact. The Jnanpith question listed
+Nilamani Phukan and Birendra Kumar Bhattacharya, both Assamese winners, so it now
+asks for the 1979 award for Mrityunjay. The script question was circular and
+printed its own answer, so it now asks which script with Eastern Nagari as the
+option.
+
+Lesson: an invented honorific is as damaging as a wrong date, and the fix is to
+replace the question with a sourced fact about the same person, not to soften the
+title.
+
+### Batch 241, the Moidams are 2024
+
+Art-culture set 7 gave 2023 as the year the Charaideo Moidams were inscribed, and
+no option offered 2024. The World Heritage list row reads "Assam | 2024 | 1711;
+iii, iv (cultural)". The 2020 distractor was replaced by 2024 and the key moved.
+
+Two stems were also too loose. The Rang Ghar question credited the building to
+one king while the article gives Rudra Singha for the first bamboo-and-wood
+construction and Pramatta Singha as contractor with completion in 1746, so the
+stem now asks about completion. The Kareng Ghar was said to be at Sivasagar when
+the article places it "in Garhgaon 15 km from Sivasagar", and its seven storeys
+belong to the Talatal Ghar.
+
+Lesson: a date question with no correct option is the same defect as a wrong key,
+and the fix is to correct the option set rather than pick the nearest year.
+
+### Batch 240, sowing is not harvest
+
+Art-culture set 6 called Ali-Ai-Ligang the harvest festival of the Mishing. The
+festival article says "The festival marks onset of sowing seeds", so the stem was
+corrected to the spring sowing festival. A festival labelled with the wrong half
+of the agricultural year is a factual error even when the tribe is right.
+
+Three smaller stem corrections came with it: Sattriya is attributed to
+Sankaradeva's systematisation rather than simply introduced by him, the Bhortal
+Nritya belongs to Barpeta, and Majuli is a cultural and religious centre rather
+than a "cultural capital". The file also arrived at B 14 of 25 with D empty, and
+--rebalance brought it to A7 B6 C6 D6.
+
+### Batch 239, three claims the articles do not carry
+
+Art-culture set 5 had three stems with unsourced wording and no wrong answer.
+Kaziranga was said to lie "on the southern bank" when the article gives the
+Brahmaputra as its "northern and eastern boundaries"; Pobitora was said to have
+"the highest density of one-horned rhinos", which the article never claims; and
+Majuli was "world famous" for a Raas Mahotsav, where the article ties Raasleela
+to the satras at the end of autumn. All three stems now use the article's own
+wording and every answer stayed the same.
+
+The file also arrived at A 2 of 25 with C and D at 36% each, which --rebalance
+fixed to A6 B7 C6 D6 without touching an answer.
+
+### Batch 238, who compiled the Kirtan Ghosha
+
+Art-culture set 4 asked who compiled the Kirtan Ghosha from Sankardeva's verses
+and answered Madhavdeva. The article is narrower: Sankardev "instructed Madhabdev
+... to compile the kirtans", and the single text "were posthumously compiled ...
+by Ramcharan Thakur, the nephew of Madhabdev". The stem now asks who was given
+the instruction, which is what the source supports.
+
+The rest of the file held, including four first-claims (Joymoti as the first
+Assamese film, Gohain Baruah as the first Sabha president, Subbulakshmi as the
+first musician with a Bharat Ratna, Rukmini Devi as the chief revivalist of
+Bharatanatyam). Those are worth checking one by one rather than assuming, because
+a first-claim is where these files fail most often.
+
+### Batch 237, the first-claim trap
+
+Art-culture set 3 had one bad claim, and it was a first-claim: that Muga silk was
+the first Indian textile to receive a GI tag. The article gives the 2007
+registration and nothing about being first, so the question now asks for the
+registration. "First", "oldest" and "only" need the same treatment as a
+superlative.
+
+Two articles did not exist under the names the questions implied: Deodhani and
+Ali-Ai-Ligang. The Deodhani question was settled by the Deodhani dance article
+(snake goddess Marei/Maroi) plus the Manasa article, which lists maroi among its
+Assamese names, and the Mishing festival by the article under its own spelling.
+
+### Batch 236, epithets are not facts
+
+Art-culture set 2 had no wrong answer but two unsourced stems. One called Madan
+Kamdev "the Khajuraho of Assam", an epithet no article uses; the site is described
+as an archaeological site in Kamrup with Uma-Maheshwar carvings on medieval temple
+stones. The other called Joysagar the largest tank of Assam when the Rudra Singha
+article says India's largest man-made tank, so the stem was raised rather than
+lowered.
+
+The lesson is that a popular epithet is a claim like any other and needs the same
+check. The Assam questions here were settled by the article for each monument, not
+by a general Assam page, which is also how the Sivadol's builder was fixed to Bar
+Raja Ambika in 1734.
+
+### Batch 235, an invented premise and a 76% skew
+
+Art-culture set 10 held 24 sound answers and one invented premise: a Kandyan
+influence on the Rang Ghar. The article gives the roof as "shaped like an
+inverted royal Ahom long boat" and the style as Ahom architecture, so the question
+now asks for the roof shape and its options are roof shapes.
+
+Two mechanical lessons. `answer_positions.py` refused the file at A 19 of 25 with
+C and D empty, and `--rebalance` fixed it without touching a single answer. And
+`FORMAT.serialization_differs` fires when a file writes its option objects on one
+line; re-serialising at indent 2 clears it, which is the only formatting change
+worth making.
+
+### Batch 234, the GK bank does not end at data/content/gk
+
+The owner's instruction is that the whole site's GK is finished before any other
+subject, so the next work is `data/mock-test/gk`: art-culture 10 files,
+assam-history 20, assam-literature 18, economics 10, geography 20,
+indian-history 20 and polity 20, then the two trending-topics files. That is 120
+files and 3,200 questions. The 1,037 files of science, math, reasoning, english,
+computer and the mixed exam sets come after.
+
+The mock-test files have a different shape from `data/content`: `q{en,as}`,
+`options[{en,as}]`, `correct`, `explanation{en,as}` and no answer field, because
+the option at `correct` is the answer. The gate only checks explanation quality
+on them, so the real work in set-1 was rewriting 25 explanations that each
+restated their own answer.
+
+Two traps in this shape. `answer_positions.py` has a 10% floor as well as a 40%
+ceiling, and set-1 arrived with B at 8%, so the options had to be permuted rather
+than any answer changed. And `crosscheck.py` rule A fires when the answer is
+printed inside the stem, which is easy to do when the answer is a place name and
+the stem names the people or the form, as Manipur and Manipuri did.
+
+### Batch 233, the last file, and the worst of the recent ones
+
+Fifty questions and eighteen wrong answers. The dynasty's king list in the
+Varman article settled the succession, but the file had built a lot on top of it
+that no article says: a golden age, a Gupta marriage alliance, Narayanavarman as
+a Vishnu devotee and a goddess devotee in two separate questions, a Nagaon
+copperplate, an administrative-system description and a Harsha biography detail.
+Six were flat errors: the Asvamedha performers, Mahasenagupta's name, two
+questions giving Bhaskaravarman a title the article gives to Mahendravarman, an
+inscription attributed to Pushyavarman who left none, and the dynasty's end,
+which the king list puts at Avantivarman rather than Bhaskaravarman.
+
+Two habits are worth keeping. A superlative in the stem, "the greatest king",
+"the golden age", is usually a claim the article never makes, so the stem should
+be rewritten around the sourced sentence instead. And a question naming an
+inscription, a plate or a seal must be checked against the article for that
+object, because the file's list of plates had two entries that do not exist.
+
+### Batch 232, a constitutional file that held up
+
+This file was almost entirely correct, which is unusual enough to record. The
+Union Public Service Commission article quotes Articles 315 to 321, so the whole
+constitutional half could be checked against quoted text rather than memory, and
+only one answer was too strong: Article 319 lets a member other than the chairman
+become chairman of the UPSC or of a State Public Service Commission, so the flat
+"not eligible for further employment" needed that exception written in.
+
+The state half is weaker ground. The Assam commission article gives its formation
+date, 1 April 1937, and its recruitment role, and nothing else, so the Governor's
+appointment power, the 62-year retirement age, the examination name and the age
+band are recorded as unverified. The APSC age band of 21 to 38 in particular is a
+notification figure that Assam has been reviewing, and it should be re-checked
+against the current advertisement rather than trusted.
+
+### Batch 231, every date in a space file has moved
+
+This file looked healthy, 15 of 25 questions clean at the gate, and it was still
+wrong on five answers because the subject is a moving target. The crewed
+Gaganyaan flight carries a mission duration of up to seven days in the article,
+not the three days the file gave. TV-D1 was a high altitude abort test that
+aborted at Mach 1 and separated the crew module at 126 kilometres, so calling it
+a pad abort test, as two questions did, is wrong. Shukrayaan was given as 2025 or
+2026 when the government approved it in September 2024 with a launch date of
+March 2028.
+
+Four more answers rested on names and links that no article carries: the
+"Vyomanaut Training Facility", Roscosmos as the training partner where the
+article says only Russia, a Sanskrit derivation for vyoma, and an ISRO
+collaboration on the Lunar Gateway. None of them survived a grep, and the
+questions were reworded to what the articles do say.
+
+The lesson is that for mission files the infobox is the source, not the prose
+summary, because the infobox is what gets updated when a launch slips.
 
 ### Batch 230, the facts were right and the form was wrong
 

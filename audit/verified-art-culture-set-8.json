@@ -1,0 +1,179 @@
+{
+  "batch": 242,
+  "file": "data/mock-test/gk/art-culture/set-8.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Each literary claim was checked against the article for that work or writer. Three claims the corpus made about titles and languages turned out to be unsourced, and two carried the wrong author.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 17,
+    "definitional_or_general": 0,
+    "no_source_found": 0,
+    "corrected": 8,
+    "contested": 0,
+    "note": "The Kirtana Ghosha is in Brajavali, not Assamese, and Brajavali was not an option. The Saptakanda Ramayana is Madhava Kandali's, not Madhavdev's. Rasaraj for Bezbaroa and Kaviraj for Hemchandra Goswami are not in the articles. The Jnanpith question had two Assamese winners among its options."
+  },
+  "corrected": [
+    {
+      "q": 0,
+      "was": "\"Sankardeva wrote his magnum opus Kirtana Ghosha in which language?\" with the answer Assamese (Early Assamese)",
+      "now": "\"The Kirtana Ghosha ... composed by Sankardeva in which literary language?\" with option 1 changed to Brajavali and the key on it",
+      "why": "The Kirtana Ghosha article says it \"is a collection of poetical works, primarily composed by the medieval saint Srimanta Sankardev in the Brajavali language\". Brajavali was not among the options, so the Assamese option was replaced by Brajavali and the key moved to it.",
+      "source": "https://en.wikipedia.org/wiki/Kirtan_Ghosha"
+    },
+    {
+      "q": 1,
+      "was": "\"Which of the following is the oldest of the Assamese scriptures composed by Sankardeva?\" answered Kirtana Ghosha",
+      "now": "\"Which work did Sankardeva write in a single night at the request of the Koch king Nara Narayan?\" answered Gunamala",
+      "why": "No article calls the Kirtana Ghosha the oldest of Sankardeva works. The Gunamala article says Gunamala \"is a scripture written by Sankardev within one night at the request of Koch king Nara Narayan in 1552\", so the question now asks that, with the same four Sankardeva works as options.",
+      "source": "https://en.wikipedia.org/wiki/Gunamala"
+    },
+    {
+      "q": 2,
+      "was": "\"The Assamese Ramayana written by Madhavdev is known as what?\"",
+      "now": "\"The Assamese Ramayana written by Madhava Kandali is known as what?\"",
+      "why": "The Saptakanda Ramayana article gives \"| author = Madhava Kandali\" and calls it \"the 14th century Assamese version of the Ramayana attributed to the famous Assamese poet Madhava Kandali\". Madhavdev did not write it, so the author in the stem was corrected.",
+      "source": "https://en.wikipedia.org/wiki/Saptakanda_Ramayana"
+    },
+    {
+      "q": 5,
+      "was": "\"Which Assamese writer is popularly known by the title Rasaraj?\" answered Lakshminath Bezbaroa",
+      "now": "\"Who published Jonaki, the Assamese magazine first issued from Calcutta in 1889?\" answered Chandra Kumar Agarwala",
+      "why": "Neither the Bezbarua article nor the Assamese literature article carries the title Rasaraj for him. The Jonaki article gives \"| publisher = Chandra Kumar Agarwala\" and \"| first_issue = 9 February 1889\", so the question now asks that. Option 0 became Lakshminath Bezbaroa to keep four names.",
+      "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+    },
+    {
+      "q": 7,
+      "was": "\"The renowned Assamese poet Hemchandra Goswami is popularly known by which title?\" answered Kaviraj",
+      "now": "\"Which Assamese writer presided over the Asom Sahitya Sabha session held at Tezpur in 1920?\" answered Hemchandra Goswami",
+      "why": "The Hemchandra Goswami article does not give the title Kaviraj; it says he \"was the fourth president of the Asom Sahitya Sabha in 1920 held at Tezpur\". The options are now the four writers, with Hemchandra Goswami the key.",
+      "source": "https://en.wikipedia.org/wiki/Hemchandra_Goswami"
+    },
+    {
+      "q": 11,
+      "was": "\"The Jonaki era of Assamese literature gets its name from which magazine?\" with Jonaki printed in the stem",
+      "now": "\"Which magazine gave its name to the romantic era of Assamese literature that began in 1889?\"",
+      "why": "The crosscheck rule A flagged the answer being printed in the stem. The stem now gives the year instead of the name.",
+      "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+    },
+    {
+      "q": 14,
+      "was": "\"Which of the following languages is Assamese written in?\" with the option \"Assamese (Assamese-Bengali script)\"",
+      "now": "\"The Assamese language is written in which script?\" with the option \"Eastern Nagari (Bengali-Assamese) script\"",
+      "why": "The Assamese alphabet article gives the script as the \"Bengali-Assamese script\" in the \"Eastern Nagari\" sense, descended from Brahmi through Gaudi. The old stem was circular and printed the answer inside an option, so both the stem and the option were rewritten.",
+      "source": "https://en.wikipedia.org/wiki/Assamese_alphabet"
+    },
+    {
+      "q": 20,
+      "was": "\"Who among the following is a celebrated modern Assamese poet awarded the Jnanpith?\" with Nilamani Phukan as a distractor",
+      "now": "\"Which Assamese writer won the Jnanpith Award in 1979 for the novel Mrityunjay?\"",
+      "why": "The Jnanpith list carries two Assamese winners, Nilamani Phookan and Birendra Kumar Bhattacharya, so the old stem had two defensible answers. The 1979 award for Mrityunjay belongs to Bhattacharya alone.",
+      "source": "https://en.wikipedia.org/wiki/Jnanpith_Award"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 3,
+      "answer": "1449",
+      "note": "Sankardeva is traditionally dated to 1449",
+      "source": "https://en.wikipedia.org/wiki/Srimanta_Sankardeva"
+    },
+    {
+      "q": 4,
+      "answer": "Bhanumati",
+      "note": "\"| notable_works = Bhanumati (novel) (1890), the first Assamese novel\"",
+      "source": "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah"
+    },
+    {
+      "q": 6,
+      "answer": "Sahityarathi",
+      "note": "Bezbaroa is titled Sahityarathi",
+      "source": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua"
+    },
+    {
+      "q": 8,
+      "answer": "1846",
+      "note": "\"the first Assamese-language magazine published monthly from Sibsagar, Assam, in 1846\"",
+      "source": "https://en.wikipedia.org/wiki/Orunodoi"
+    },
+    {
+      "q": 9,
+      "answer": "Lakshminath Bezbaroa",
+      "note": "Burhi Aair Sadhu is Bezbaroa's collection of Assamese folk tales",
+      "source": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua"
+    },
+    {
+      "q": 10,
+      "answer": "Bihogi Kavi",
+      "note": "\"| pen_name = Bihogi kobi\"; \"known as Bihogi Kobi (poet of birds)\"",
+      "source": "https://en.wikipedia.org/wiki/Raghunath_Choudhary"
+    },
+    {
+      "q": 12,
+      "answer": "Poetry",
+      "note": "Hem Barua is an Assamese poet",
+      "source": "https://en.wikipedia.org/wiki/Hem_Barua"
+    },
+    {
+      "q": 13,
+      "answer": "Madhavdev",
+      "note": "\"It was established by vaishnavite saint Madhabdev in 1505 shakabda (1583 AD)\"",
+      "source": "https://en.wikipedia.org/wiki/Barpeta_Satra"
+    },
+    {
+      "q": 15,
+      "answer": "2024",
+      "note": "\"designated as a classical Indian language by the Government of India on 3 October 2024\"",
+      "source": "https://en.wikipedia.org/wiki/Assamese_language"
+    },
+    {
+      "q": 16,
+      "answer": "Mystic songs",
+      "note": "The Charyapada are mystic songs of the Siddhacharyas",
+      "source": "https://en.wikipedia.org/wiki/Charyapada"
+    },
+    {
+      "q": 17,
+      "answer": "Mamoni Raisom Goswami",
+      "note": "Indira Goswami wrote as Mamoni Raisom Goswami",
+      "source": "https://en.wikipedia.org/wiki/Indira_Goswami"
+    },
+    {
+      "q": 18,
+      "answer": "Ankiya Naat (Bhaona)",
+      "note": "Sankardeva created the Ankiya Naat performed as Bhaona",
+      "source": "https://en.wikipedia.org/wiki/Ankiya_Nat"
+    },
+    {
+      "q": 19,
+      "answer": "Namghar",
+      "note": "Bhaona is staged in the namghar",
+      "source": "https://en.wikipedia.org/wiki/Bhaona"
+    },
+    {
+      "q": 21,
+      "answer": "Filmmaker, poet and freedom fighter",
+      "note": "Jyoti Prasad Agarwala was a filmmaker, poet and freedom fighter",
+      "source": "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala"
+    },
+    {
+      "q": 22,
+      "answer": "Jyoti Prasad Agarwala",
+      "note": "Joymoti (1935) was directed by Jyoti Prasad Agarwala",
+      "source": "https://en.wikipedia.org/wiki/Joymoti_(1935_film)"
+    },
+    {
+      "q": 23,
+      "answer": "Sudha Konthi (melodious voice)",
+      "note": "Bhupen Hazarika is called Sudhakantha",
+      "source": "https://en.wikipedia.org/wiki/Bhupen_Hazarika"
+    },
+    {
+      "q": 24,
+      "answer": "Kalaguru",
+      "note": "Bishnu Prasad Rabha is called Kalaguru",
+      "source": "https://en.wikipedia.org/wiki/Bishnu_Prasad_Rabha"
+    }
+  ],
+  "unverified": []
+}

@@ -1,0 +1,63 @@
+{
+  "batch": 270,
+  "file": "data/mock-test/gk/assam-literature/set-15.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0). Two passes: one Assamese tautology, then the Q6 options that my own stem change had left as authors instead of novels",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> PASS on arrival (A 3, B 10, C 4, D 8, run 3) and PASS after one --rebalance (A 6, B 6, C 7, D 6, run 1)",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed; fourteen stems rewritten, nineteen option texts changed)",
+  "dup": "dup_answers.py -> 50 duplicate groups across 221 files, none of them in this file",
+  "superlatives": "No superlatives; the two title questions, Agnikobi and Bihogi Kobi, and the two epithet questions, Bagmibor and Sugandhi Pakhilar Kobi, were each checked on the poet's own page",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 1,
+    "fixed": 25,
+    "already_correct": 12,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "question_level_fixes": 13,
+    "explanation_rewrites": 25,
+    "total_corrections": 38,
+    "language_fixes": 0,
+    "rebalanced": 1,
+    "note": "Two poets share the name Nilmani Phukan. The Jnanpith of 2020 belongs to the junior, while the senior of 1880 to 1978 is Bagmibor. Thirteen titles were in no article at all."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Assamese_literature - 'In 1894 Rajanikanta Bordoloi published the first Assamese novel Mirijiyori'",
+    "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya - Iyaruingam (1960) Akademi novel; Mrityunjay (1979) Jnanpith novel",
+    "https://en.wikipedia.org/wiki/Syed_Abdul_Malik - 'Aghari Atmar Kahini (1972)'; 'Kanthahar (1961), Anya Akash Anya Tara (1962) ... Rupatirthar Jatri (1963)'",
+    "https://en.wikipedia.org/wiki/Homen_Borgohain - '1978 Sahitya Akademi Award ... for his novel Pita Putra'",
+    "https://en.wikipedia.org/wiki/Mahim_Bora - 'Sahitya Akademi Award ... in 2001 for his novel Edhani Mahir Hahi'; president of the Sabha in 1989 at Doomdooma",
+    "https://en.wikipedia.org/wiki/Bhubanmohan_Baruah - 'wrote many novels under the pen-name of Kanchan Baruah'",
+    "https://en.wikipedia.org/wiki/Jogesh_Das - infobox 'notable_works = Prithivir Axukh, Daawor Aru Nai'",
+    "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua - notable works include Burhi Air Xadhu; three folktale collections",
+    "https://en.wikipedia.org/wiki/Nalini_Bala_Devi - 'Sandhiyar Sur (Evening Melody, 1928)'",
+    "https://en.wikipedia.org/wiki/Nirmal_Prabha_Bordoloi - president of the Asam Sahitya Sabha in 1991 at Dudhnoi",
+    "https://en.wikipedia.org/wiki/Kamalakanta_Bhattacharya_(Assam) - 'popularly known as Agnikobi'",
+    "https://en.wikipedia.org/wiki/Raghunath_Choudhary - 'Bihogi Kobi (poet of birds)'",
+    "https://en.wikipedia.org/wiki/Hiren_Bhattacharyya - 'Sugandi Pakhilaar Kobi'; 1992 Akademi for Saichar Pathar Manuh",
+    "https://en.wikipedia.org/wiki/Mamoni_Raisom_Goswami - The Moth Eaten Howdah of the Tusker; Jnanpith",
+    "https://en.wikipedia.org/wiki/Nilmani_Phookan_Jr - '56th Jnanpith Award ... for the year 2020'",
+    "https://en.wikipedia.org/wiki/Nilmoni_Phukan_Sr - 'popularly known as Bagmibor'",
+    "https://en.wikipedia.org/wiki/Rita_Chowdhury - notable works Makam",
+    "https://en.wikipedia.org/wiki/Arupa_Kalita_Patangia - Felanee",
+    "https://en.wikipedia.org/wiki/Bhabendra_Nath_Saikia - 'novelist, short-story writer, editor and film director'",
+    "https://en.wikipedia.org/wiki/Rajanikanta_Bordoloi - 'Some critics called him the Walter Scott of Assam'",
+    "https://en.wikipedia.org/wiki/Nabakanta_Barua - 1975 Akademi for Kokadeutar Har",
+    "https://en.wikipedia.org/wiki/Hem_Barua - Sagar Dekhicha? (1954)"
+  ],
+  "verification": {
+    "method": "Every author page was read for the works and awards it lists, because the file's titles mostly do not exist on Wikipedia. Where a title had no source the question was rebuilt on an award, a pen name or a Sabha session the page does state.",
+    "unverified": 0,
+    "contested": 0,
+    "detail": "audit/report-batch-270.md",
+    "open_items": [
+      "Manomati, Antareep, Kesa Pator Kapani, Aai, Patmugi, Priyambada, Kavitar Rupal, Sesa Basanta, Sonali Samay and Dandua Droh have no article anywhere.",
+      "Two different poets are called Nilmani Phukan; the option texts now say Junior and Senior.",
+      "Patching lesson repeated: Q6 kept author options after the stem moved to a novel title."
+    ]
+  }
+}

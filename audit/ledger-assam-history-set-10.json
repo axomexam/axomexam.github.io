@@ -1,0 +1,57 @@
+{
+  "batch": 253,
+  "file": "data/mock-test/gk/assam-history/set-10.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0) on the first pass. All 25 arrived failing on explanation length and tautology; with the ASCII-digit rule applied from the start, nothing failed on the rewrite",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> PASS (A 7/28%, B 6/24%, C 6/24%, D 6/24%, run 1) after one --rebalance from a run of 2",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed; one option text changed on Q2, three stems rewritten)",
+  "dup": "dup_answers.py -> no group touches this file",
+  "superlatives": "Two superlatives failed their test: Bhupen Hazarika as the first Assamese Phalke winner, and Bordoloi as the leader who gave up his practice. The sourced alternatives replaced both. The first-CM, first-university and second-CM claims all held",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 0,
+    "fixed": 25,
+    "already_correct": 22,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 1,
+    "question_level_fixes": 3,
+    "explanation_rewrites": 25,
+    "total_corrections": 28,
+    "language_fixes": 0,
+    "rebalanced": 1,
+    "note": "No answer was wrong; all 25 keys were confirmed. One stem printed its own answer, one claimed a fact about Bordoloi that no article supports, and one carried an unsourced first-claim about the Phalke Award."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gopinath_Bordoloi - '1st Chief Minister of Assam from 1946 to his death in 1950'; 'Bharat Ratna (1999)'; 'founded in June 1921'; 'spiritual and political protégée of Gandhi'; Cabinet Mission grouping plan",
+    "https://en.wikipedia.org/wiki/S._Srinivasa_Iyengar - 'He presided over the Guwahati session of the Congress in 1926'",
+    "https://en.wikipedia.org/wiki/Kanaklata_Barua - 'shot dead ... during the Quit India Movement of 1942'; 'hoist the nationalist flag at the local police station'",
+    "https://en.wikipedia.org/wiki/Kushal_Konwar - 'hanged at dawn on 15 June 1943'; 'A military train passing by derailed'",
+    "https://en.wikipedia.org/wiki/Bishnuram_Medhi - '2nd Chief Minister of Assam'; 'from 1950 to 1957'",
+    "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha - '| formation = 26 December 1917'",
+    "https://en.wikipedia.org/wiki/Gauhati_University - 'established ... 26 January 1948'; 'the oldest university in Northeast India'",
+    "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya - 'the first ever Assamese writer to receive the Jnanpith Award ... 1979 for his novel Mrityunjay'",
+    "https://en.wikipedia.org/wiki/Dispur - 'It became the capital in 1973'",
+    "https://en.wikipedia.org/wiki/Assam_Movement - 'from 1979 to 1985'",
+    "https://en.wikipedia.org/wiki/Assam_Accord - '| date_signed = 15 August 1985'; 'after March 25 1971'",
+    "https://en.wikipedia.org/wiki/Nagaland - 'inaugurated on 1 December 1963, as the 16th state'",
+    "https://en.wikipedia.org/wiki/Meghalaya - 'attained statehood on 21 January 1972'",
+    "https://en.wikipedia.org/wiki/Muhammad_Saleh_Akbar_Hydari - 'In January 1947, he was appointed as the Governor of Assam'",
+    "https://en.wikipedia.org/wiki/Anandaram_Dhekial_Phukan - 'efforts in promoting the Assamese language'",
+    "https://en.wikipedia.org/wiki/Assam_Medical_College - '| city = Barbari, Dibrugarh, Assam'",
+    "https://en.wikipedia.org/wiki/Bhupen_Hazarika - 'Dadasaheb Phalke Award (1992)'"
+  ],
+  "verification": {
+    "method": "Each honour, date and office was checked against the biography or institution article that states it, and no first-claim was kept unless the article itself made it.",
+    "unverified": 2,
+    "contested": 0,
+    "detail": "audit/report-batch-253.md",
+    "open_items": [
+      "Bhupen Hazarika's status as the first Assamese Phalke winner is common knowledge but not in the article, so the stem now asks only about 1992.",
+      "Bordoloi giving up his legal practice during Non-Cooperation is not stated in his article."
+    ]
+  }
+}

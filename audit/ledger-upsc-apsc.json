@@ -1,0 +1,51 @@
+{
+  "batch": 232,
+  "file": "data/content/gk/upsc-apsc.json",
+  "questions": 25,
+  "shape": "q{en,as}, a{en,as}, options[{en,as}], correct, explanation{en,as} (answer text must equal the correct option)",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25 clean with advisory 0; 12 failed at the start, all on Assamese tautology and length)",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> PASS (A 6/24%, B 6/24%, C 7/28%, D 6/24%, longest run 2), unchanged since no key moved",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed)",
+  "dup": "dup_answers.py -> no group touches this file, even though Article 315 is the answer to Q0, Q9 and Q22",
+  "superlatives": "No largest or smallest claim. The numbers here are constitutional ages and years: 315, 316, 317, 318, 319, 320, 65, 62, ten years, 1937, 21 to 32, 21 to 38.",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 1,
+    "fixed": 25,
+    "already_correct": 24,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 25,
+    "question_level_fixes": 0,
+    "explanation_rewrites": 25,
+    "total_corrections": 26,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "One answer was wrong. Article 319 lets a UPSC member other than the chairman become chairman of the UPSC or of a State Public Service Commission, so the flat statement that members are barred from all further employment was too strong; the option now carries the exception. Everything else held, and the twelve questions failing at the gate were failing on Assamese tautologies and short explanations rather than on content."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Union_Public_Service_Commission - 'keydocument1 = Constitution of India (Article 315)'; 'Under Article 316, the chairman and other members ... shall be appointed by the president'",
+    "https://en.wikipedia.org/wiki/Union_Public_Service_Commission - 'Every member holds office for a term of six years or until he attains the age of sixty-five years, whichever is earlier'",
+    "https://en.wikipedia.org/wiki/Union_Public_Service_Commission - 'shall only be removed from their office by order of the president on the ground of misbehaviour after the Supreme Court ... has, on inquiry, reported'",
+    "https://en.wikipedia.org/wiki/Union_Public_Service_Commission - 'a member other than the chairman of the Union Public Service Commission shall be eligible for appointment as the chairman of the Union Public Service Commission, or as the chairman of a State Public Service Commission, but not for any other employment'",
+    "https://en.wikipedia.org/wiki/Union_Public_Service_Commission - 'Under Article 318, the President is empowered to determine the number of members of the commission and their conditions of service'",
+    "https://en.wikipedia.org/wiki/Union_Public_Service_Commission - 'nearly half of the members of the Commission shall be persons who ... have held office for at least ten years either under the Government of India or under the Government of a State'",
+    "https://en.wikipedia.org/wiki/Union_Public_Service_Commission - 'On receipt of such report, the president shall present a copy before each House of Parliament, together with a memorandum'",
+    "https://en.wikipedia.org/wiki/Union_Public_Service_Commission - 'Under Article 320, it shall be the duty of the Union Public Service Commission to conduct examinations for appointments to the services of the Union'",
+    "https://en.wikipedia.org/wiki/Assam_Public_Service_Commission - 'formed = 1 April 1937'; 'It was established on 1 April 1937'; recruitment 'through competitive examinations for various government jobs under the Government of Assam'",
+    "https://en.wikipedia.org/wiki/Civil_Services_Examination - 'must have attained the age of 21 years and must not have attained the age of 32 years (for the General category candidate)'; IAS, IPS and IFS candidates must be citizens of India"
+  ],
+  "verification": {
+    "method": "The Union commission article quotes Articles 315 to 321, so the constitutional questions were checked against the quoted text rather than against memory. The Assam commission article is thin and settles only the formation date and the recruitment role.",
+    "unverified": 7,
+    "contested": 0,
+    "detail": "audit/report-batch-232.md",
+    "open_items": [
+      "The APSC age band of 21 to 38 years for unreserved candidates is a state notification figure. Assam has been reviewing this limit, so Q15 must be checked against the current APSC advertisement before the next push.",
+      "The Governor's appointment of state commissioners, the 62-year retirement age and the ACS and APS services list are constitutional and state-service facts with no Wikipedia text in the cache.",
+      "The APSC official site did not respond during this batch, so no primary source could be used for the state questions."
+    ]
+  }
+}

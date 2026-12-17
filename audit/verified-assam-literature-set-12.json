@@ -1,0 +1,188 @@
+{
+  "batch": 267,
+  "file": "data/mock-test/gk/assam-literature/set-12.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Every claim about the Vaishnavite corpus was taken to the page that covers it, Sankardev, Madhavdev, Kirtan Ghosha, Naam Ghosa, Ekasarana Dharma, Barpeta Satra, Borgeet, Namghar and Sattriya. Four attributions in the file were wrong.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 8,
+    "definitional_or_general": 0,
+    "no_source_found": 13,
+    "corrected": 17,
+    "contested": 0,
+    "note": "Ratnavali is Madhavdev's in the Ekasarana Dharma page, not Sankardev's. The Kirtan Ghosha has twenty-six sections and thirty-one kirtans, not four khandas. The place is Belaguri, not Beltola. There is no Dhuwahat Satra; the sattra of 1583 is Barpeta. Gunamala, Bhakti Ratnavali's form, Sindhu as a raga, Naam-prasanga, the second most important figure ranking, Ramananda for Bhakti Pradipa and the pastoral theme of Keligopala are all in no article."
+  },
+  "corrected": [
+    {
+      "q": 1,
+      "was": "\"In which Assamese month is Sankardeva's birth traditionally observed?\" answered Bhadra",
+      "now": "\"In which month does the Sankardev article place his death, on the 7th or 21st?\" answered Bhadra",
+      "why": "No article gives a birth month. The Sankardev page dates his death to \"the 7th or the 21st Bhadra (September)\" in 1568, so the question moved to that and the key stayed at position 0.",
+      "source": "https://en.wikipedia.org/wiki/Sankardev"
+    },
+    {
+      "q": 3,
+      "was": "\"Which work of Sankardeva is a poetic rendering of the Bhagavata's tenth book?\" answered Kirtan Ghosha",
+      "now": "\"Which work of Sankardev is a collection of poetical works meant for community singing in the Ekasarana sect?\" answered Kirtan Ghosha",
+      "why": "The tenth book claim is in no article. The Kirtan Ghosha page says it is \"a collection of poetical works, primarily composed by ... Sankardev in the Brajavali language ... meant for community singing in the Ekasarana sect\".",
+      "source": "https://en.wikipedia.org/wiki/Kirtan_Ghosha"
+    },
+    {
+      "q": 4,
+      "was": "\"Gunamala by Sankardeva is a work in which form?\" answered A short versified summary of the Bhagavata",
+      "now": "\"Who compiled the scattered kirtans into a single text after Sankardev's death?\" answered Ramcharan Thakur",
+      "why": "Gunamala has no article, so its form could not be verified. The Kirtan Ghosha page says the kirtans \"were posthumously compiled into a single text by Ramcharan Thakur, the nephew of Madhabdev\". The options became people and the key moved to position 0.",
+      "source": "https://en.wikipedia.org/wiki/Kirtan_Ghosha"
+    },
+    {
+      "q": 5,
+      "was": "\"Sankardeva's Ratnavali is based on which Sanskrit devotional work?\" answered Bhakti Ratnavali",
+      "now": "\"Which work does the Ekasarana Dharma article name alongside the Naam Ghosa as composed by Madhavdev?\" answered Ratnavali",
+      "why": "The Ekasarana Dharma page credits Ratnavali to Madhavdev, not to Sankardev: \"Naam Ghoxa and Ratnavali, composed by Madhavdev\". The options became works and the key moved to position 0.",
+      "source": "https://en.wikipedia.org/wiki/Ekasarana_Dharma"
+    },
+    {
+      "q": 6,
+      "was": "\"How many khandas does the Kirtan Ghosha contain?\" answered Four",
+      "now": "\"How many kirtans does the Kirtan Ghosha contain?\" answered Thirty-one",
+      "why": "The Kirtan Ghosha page says \"twenty six sections and thirty one kirtans\". Four is not supported, so the question now asks the kirtans and the options became counts.",
+      "source": "https://en.wikipedia.org/wiki/Kirtan_Ghosha"
+    },
+    {
+      "q": 7,
+      "was": "\"Which of these is the first khanda of the Kirtan Ghosha?\" answered Ajamil Upakhyan",
+      "now": "\"Which section comes first in the Kirtan Ghosha?\" answered Ajamil Upakhyan",
+      "why": "The page lists its sections beginning with Ajamilopakhyana, so the answer holds and only the wording changed to match the page, which says sections rather than khandas.",
+      "source": "https://en.wikipedia.org/wiki/Kirtan_Ghosha"
+    },
+    {
+      "q": 10,
+      "was": "\"Madhavdev's Bhakti Ratnavali is a work in which form?\" answered A book of devotional verses",
+      "now": "\"Roughly how many verses does the Naam Ghosa contain?\" answered Nearly one thousand",
+      "why": "No article describes the form of the Bhakti Ratnavali. The Naam Ghosa page says the work \"consists of nearly one thousand verses (ghosas) in praise of Krishna\", so the question moved to that and the options became counts.",
+      "source": "https://en.wikipedia.org/wiki/Naam_Ghosa"
+    },
+    {
+      "q": 12,
+      "was": "\"Which place became a major centre on the north bank of the Brahmaputra?\" answered Dhuwahat (Beltola)",
+      "now": "\"To which place in present-day Majuli did Sankardev move from Gangmau?\" answered Dhuwahat (Belaguri)",
+      "why": "The Sankardev page says he \"next moved to Dhuwahat, near Ahatguri in present-day Majuli\", and that the Ahoms settled the Bhuyans at \"Dhuwahat-Belaguri\". Beltola is a different place, so the option text was corrected to Belaguri.",
+      "source": "https://en.wikipedia.org/wiki/Sankardev"
+    },
+    {
+      "q": 13,
+      "was": "\"Sankardeva met Madhavdev at which place?\" answered Beltola (Dhuwahat)",
+      "now": "\"At which place did Madhavdev accept Sankardev as his guru?\" answered Belaguri (Dhuwahat)",
+      "why": "The Ekasarana Dharma page says Madhavdev introduced the third principle \"while at Belaguri when he accepted Sankardev as the guru\". The place is Belaguri, not Beltola, so the option was corrected.",
+      "source": "https://en.wikipedia.org/wiki/Ekasarana_Dharma"
+    },
+    {
+      "q": 14,
+      "was": "\"Which Satra did Sankardeva establish in Majuli?\" answered Dhuwahat Satra",
+      "now": "\"Which sattra was established by Madhavdev in 1583?\" answered Barpeta Satra",
+      "why": "No article records a Dhuwahat Satra in Majuli. The Barpeta Satra page says it \"was established by vaishnavite saint Madhabdev in 1505 shakabda (1583 AD)\". The options became sattras and the key moved to position 0.",
+      "source": "https://en.wikipedia.org/wiki/Barpeta_Satra"
+    },
+    {
+      "q": 16,
+      "was": "\"Which Borgeet raga is among the classical ragas used?\" answered Sindhu",
+      "now": "\"Borgeets are set to which musical framework?\" answered Ragas, without a fixed tala",
+      "why": "Sindhu is not in the Borgeet article. It does say the songs \"are set to specific ragas but not necessarily to any tala\", so the question moved to that and the options became descriptions.",
+      "source": "https://en.wikipedia.org/wiki/Borgeet"
+    },
+    {
+      "q": 17,
+      "was": "\"The Naam-prasanga in a Namghar refers to what?\" answered Congregational chanting of God's name",
+      "now": "\"In a Namghar, what is the central congregational activity?\" answered Congregational chanting of God's name",
+      "why": "Naam-prasanga is not named in the article. The Namghar page says the house is where people \"culture and practice naam (devotional songs) and Bhakti of God\", so the stem now uses that.",
+      "source": "https://en.wikipedia.org/wiki/Namghar"
+    },
+    {
+      "q": 18,
+      "was": "\"Which saint-poet is regarded as the second most important figure?\" answered Madhavdev",
+      "now": "\"Who succeeded Sankardev as the head of the Ekasarana order?\" answered Madhavdev",
+      "why": "The ranking is in no article. The Sankardev infobox gives \"successor = Madhavdev\", and the Ekasarana page calls both the original gurus, so the question now asks the succession.",
+      "source": "https://en.wikipedia.org/wiki/Sankardev"
+    },
+    {
+      "q": 19,
+      "was": "\"Sankardeva's Bhakti Pradipa is based on a Sanskrit work by which author?\" answered Ramananda",
+      "now": "\"Bhakti Pradipa is paired in the Sankardev article with which other work of his?\" answered Rukmini harana",
+      "why": "The Ramananda attribution is in no article. The Sankardev page says \"He wrote Bhakti pradipa and Rukmini harana\", so the question asks what it is paired with and the options became works.",
+      "source": "https://en.wikipedia.org/wiki/Sankardev"
+    },
+    {
+      "q": 20,
+      "was": "\"Which of these is an Ankiya Naat describing the child Krishna's sports?\" answered Keli Gopal",
+      "now": "\"How many Jhumuras, the one-act plays, are attributed to Madhavdev?\" answered Nine",
+      "why": "The subject of Keligopala is in no article, and it was already the answer to another question in the same file. The Madhavdev page says he wrote Borgeets \"besides nine Jhumura's (one-act plays)\", so the question moved to the count.",
+      "source": "https://en.wikipedia.org/wiki/Madhavdev"
+    },
+    {
+      "q": 21,
+      "was": "\"Which of the four Satsanga principles is NOT one of them?\" answered Stone idol worship",
+      "now": "\"Which of the four principles of Ekasarana did Madhavdev introduce at Belaguri?\" answered Guru",
+      "why": "Negative stems are barred by the rules and the four principles are listed in the Ekasarana Dharma page as Naam, Deva, Guru and Bhakat. It adds that \"Sankardev defined the first, second and fourth ... whereas Madhavdev introduced the third\", so the question is now positive and the options are the four principles.",
+      "source": "https://en.wikipedia.org/wiki/Ekasarana_Dharma"
+    },
+    {
+      "q": 23,
+      "was": "\"Which of these is a pastoral-themed Ankiya Naat by Sankardeva?\" answered Keli Gopal",
+      "now": "\"The first Borgeet was composed by Sankardev at which place during his first pilgrimage?\" answered Badrikashram",
+      "why": "No article calls Keligopala pastoral. The Borgeet page says \"The first Borgeet was composed by Srimanta Sankardeva during his first pilgrimage at Badrikashram in 1488\", so the question moved there and the options became places.",
+      "source": "https://en.wikipedia.org/wiki/Borgeet"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Nagaon",
+      "note": "\"born ... at Bordowa (Alipukhuri, Tembuani) in present-day Nagaon district\"",
+      "source": "https://en.wikipedia.org/wiki/Sankardev"
+    },
+    {
+      "q": 2,
+      "answer": "Lakhimpur",
+      "note": "\"born in May 1489 at Baligrama in Lakhimpur District\"; birth_place Leteku Pukhuri",
+      "source": "https://en.wikipedia.org/wiki/Madhavdev"
+    },
+    {
+      "q": 8,
+      "answer": "Kaliya Daman",
+      "note": "\"He wrote four plays: Rukmini harana, Parijata harana, Keligopala and Kalidamana\"",
+      "source": "https://en.wikipedia.org/wiki/Sankardev"
+    },
+    {
+      "q": 9,
+      "answer": "Parijat Haran",
+      "note": "same list of four plays",
+      "source": "https://en.wikipedia.org/wiki/Sankardev"
+    },
+    {
+      "q": 11,
+      "answer": "Naam Ghosha",
+      "note": "\"a Vaishnavite scripture composed by Madhavdeva\"",
+      "source": "https://en.wikipedia.org/wiki/Naam_Ghosa"
+    },
+    {
+      "q": 15,
+      "answer": "Khol and taal",
+      "note": "\"A key musical instrument ... is the khol ... Accompanying the khol are various types of Talas or cymbals\"",
+      "source": "https://en.wikipedia.org/wiki/Sattriya"
+    },
+    {
+      "q": 22,
+      "answer": "Patbausi",
+      "note": "\"Sankardev settled at Patbausi near Barpeta ... constructed a Kirtanghar\"",
+      "source": "https://en.wikipedia.org/wiki/Sankardev"
+    },
+    {
+      "q": 24,
+      "answer": "Arjun Bhanjan",
+      "note": "\"Drama: Arjun Bhanjan (also known as Dadhimathan), Chordhara ...\"",
+      "source": "https://en.wikipedia.org/wiki/Madhavdev"
+    }
+  ],
+  "unverified": []
+}

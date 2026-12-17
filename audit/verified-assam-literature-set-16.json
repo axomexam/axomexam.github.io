@@ -1,0 +1,180 @@
+{
+  "batch": 271,
+  "file": "data/mock-test/gk/assam-literature/set-16.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "This file is about the Sabha and the two award bodies, so the Asam Sahitya Sabha, Sahitya Akademi and Jnanpith Award pages carry most of it. Three titles and titles of honour had no article.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 16,
+    "definitional_or_general": 0,
+    "no_source_found": 4,
+    "corrected": 9,
+    "contested": 0,
+    "note": "Ratnakanta Borkakati and the Sewali Kobi title have no article. Sahityacharya has none either. Yuddhagatha is not among Bhattacharya's novels and Kali Bharat is not among Kamalakanta's works. The Sabha article names no award scheme, so that question moved to the Chandrakanta Handique Bhawan."
+  },
+  "corrected": [
+    {
+      "q": 2,
+      "was": "\"Where was the first session of the Asam Sahitya Sabha held?\" answered Sivasagar",
+      "now": "\"Where was the first session of the Asam Sahitya Sabha held?\" answered Sibsagar",
+      "why": "Only the spelling changed. The Sabha page says the first session was held at Sibsagar, and the option now matches the source word for word.",
+      "source": "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha"
+    },
+    {
+      "q": 5,
+      "was": "\"Which writer is known by the title Sewali Kobi?\" answered Ratnakanta Borkakati",
+      "now": "\"Which Assamese poet is described as one of the pioneers of the modern literary movement in Assam and was also a politician?\" answered Hem Barua",
+      "why": "Ratnakanta Borkakati has no article, so Sewali Kobi could not be checked. The Hem Barua page calls him a prominent writer, poet and politician, one of the pioneers of the modern literary movement in the state.",
+      "source": "https://en.wikipedia.org/wiki/Hem_Barua"
+    },
+    {
+      "q": 12,
+      "was": "\"Which Assamese writer won the Jnanpith Award in 1979?\" answered Birendra Kumar Bhattacharya",
+      "now": "\"Which Assamese writer was president of the Assam Sahitya Sabha from 2001 to 2002?\" answered Homen Borgohain",
+      "why": "The 1979 Jnanpith is the same fact as Q6, which asks for the novel. The Homen Borgohain page gives the Sabha presidency of 2001 to 2002, so the question moved there.",
+      "source": "https://en.wikipedia.org/wiki/Homen_Borgohain"
+    },
+    {
+      "q": 16,
+      "was": "\"Which award is given by the Asam Sahitya Sabha to honour litterateurs?\" answered Sahitya Sabha awards and felicitations",
+      "now": "\"The headquarters of the Asam Sahitya Sabha is named after whom?\" answered Chandrakanta Handique",
+      "why": "The article names no award scheme, so that could not be verified. It does name the headquarters the Chandrakanta Handique Bhawan, so the question moved to that and the options became people.",
+      "source": "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha"
+    },
+    {
+      "q": 17,
+      "was": "\"Which writer is known by the title Sahityacharya?\" answered Padmanath Gohain Baruah",
+      "now": "\"Which Jonaki-era writer was a poet, historian and linguist born in 1872?\" answered Hemchandra Goswami",
+      "why": "Sahityacharya is in no article. His page gives Raibahadur, which Q9 of batch 265 already uses. The Hemchandra Goswami page gives the birth date of 8 January 1872 and the poet, historian and linguist description.",
+      "source": "https://en.wikipedia.org/wiki/Hemchandra_Goswami"
+    },
+    {
+      "q": 19,
+      "was": "\"Which body recognises literary excellence in Assam through the annual Sahitya Akademi Award?\" answered Sahitya Akademi",
+      "now": "\"Which national academy of letters gives the annual award for literary excellence in Assamese and the other Indian languages?\" answered Sahitya Akademi",
+      "why": "The answer was printed in the stem, which the crosscheck flags. The stem now asks for the academy by description and the answer holds.",
+      "source": "https://en.wikipedia.org/wiki/Sahitya_Akademi"
+    },
+    {
+      "q": 21,
+      "was": "\"Who wrote Yuddhagatha, a modern Assamese novel?\" answered Birendra Kumar Bhattacharya",
+      "now": "\"Which Assamese writer novel Prithivir Oxukh won him the Sahitya Akademi Award?\" answered Jogesh Das",
+      "why": "Yuddhagatha is not in the Bhattacharya article, whose novel list is Dhanpur Lashkar, Rajpathe Ringiay, Aai, Iyaruingam, Sataghni and Mrityunjay. The Jogesh Das page states the Prithivir Oxukh award, so the question moved there.",
+      "source": "https://en.wikipedia.org/wiki/Jogesh_Das"
+    },
+    {
+      "q": 22,
+      "was": "\"Which writer is a prominent modern poet and the pen-name of Saurabh Kumar Chaliha belongs to whom?\" answered Surendra Nath Medhi",
+      "now": "\"Whose pen name was Saurabh Kumar Chaliha?\" answered Surendra Nath Medhi",
+      "why": "The stem was two questions in one. The Chaliha page says the name was the pen name of the short story writer Surendra Nath Medhi, so the stem now asks only that.",
+      "source": "https://en.wikipedia.org/wiki/Saurabh_Kumar_Chaliha"
+    },
+    {
+      "q": 23,
+      "was": "\"Which poet is known by the title Agnikavi and wrote Kali Bharat?\" answered Kamalakanta Bhattacharya",
+      "now": "\"Which Assamese poet collection Chintanala, the Fire of Thoughts, appeared in 1870?\" answered Kamalakanta Bhattacharya",
+      "why": "Kali Bharat is not in his works list, which gives Manat mor para Katha, Chintanala of 1870 and Chinta Tarangini of 1933. The question now uses Chintanala and the answer holds.",
+      "source": "https://en.wikipedia.org/wiki/Kamalakanta_Bhattacharya_(Assam)"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "1917",
+      "note": "\"formation = 1917-12-26\"",
+      "source": "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha"
+    },
+    {
+      "q": 1,
+      "answer": "Padmanath Gohain Baruah",
+      "note": "first president at the Sibsagar session",
+      "source": "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha"
+    },
+    {
+      "q": 3,
+      "answer": "Jorhat",
+      "note": "\"Headquarters ... Chandrakanta Handique Bhawan, Jorhat\"",
+      "source": "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha"
+    },
+    {
+      "q": 4,
+      "answer": "Bon Phul",
+      "note": "\"first writer awarded with Sahitya Akademi Award in 1955 for his poetry book Bon Phul\"",
+      "source": "https://en.wikipedia.org/wiki/Jatindra_Nath_Duwara"
+    },
+    {
+      "q": 6,
+      "answer": "Birendra Kumar Bhattacharya",
+      "note": "\"Mrityunjay (1979) - Jnanpith award winning\"",
+      "source": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya"
+    },
+    {
+      "q": 7,
+      "answer": "2000",
+      "note": "awards: Jnanpith Award (2000)",
+      "source": "https://en.wikipedia.org/wiki/Mamoni_Raisom_Goswami"
+    },
+    {
+      "q": 8,
+      "answer": "A poet",
+      "note": "Nilmani Phookan Jr is described as a poet",
+      "source": "https://en.wikipedia.org/wiki/Nilmani_Phookan_Jr"
+    },
+    {
+      "q": 9,
+      "answer": "Asam Sahitya Sabha",
+      "note": "\"originally compiled and published by Asam Sahitya Sabha in 1933\"",
+      "source": "https://en.wikipedia.org/wiki/Chandrakanta_Abhidhan"
+    },
+    {
+      "q": 10,
+      "answer": "Promotion of Indian literature",
+      "note": "\"National Academy of Letters, dedicated to the promotion of literature\"",
+      "source": "https://en.wikipedia.org/wiki/Sahitya_Akademi"
+    },
+    {
+      "q": 11,
+      "answer": "1954",
+      "note": "\"Founded on 12 March 1954\"",
+      "source": "https://en.wikipedia.org/wiki/Sahitya_Akademi"
+    },
+    {
+      "q": 13,
+      "answer": "A poet and lyricist",
+      "note": "\"Indian poet, songwriter and folklorist\"",
+      "source": "https://en.wikipedia.org/wiki/Nirmal_Prabha_Bordoloi"
+    },
+    {
+      "q": 14,
+      "answer": "Navakanta Barua",
+      "note": "\"1975: Sahitya Akademi Award ... Kokadeutar Har\"",
+      "source": "https://en.wikipedia.org/wiki/Nabakanta_Barua"
+    },
+    {
+      "q": 15,
+      "answer": "Rita Chowdhury",
+      "note": "\"received Sahitya Akademi Award in 2008 for the novel Deo Langkhui\"",
+      "source": "https://en.wikipedia.org/wiki/Rita_Chowdhury"
+    },
+    {
+      "q": 18,
+      "answer": "All recognised Indian languages",
+      "note": "\"in each of the 24 languages it supports\"",
+      "source": "https://en.wikipedia.org/wiki/Sahitya_Akademi"
+    },
+    {
+      "q": 20,
+      "answer": "Indira Goswami",
+      "note": "The Moth Eaten Howdah of the Tusker in notable works",
+      "source": "https://en.wikipedia.org/wiki/Mamoni_Raisom_Goswami"
+    },
+    {
+      "q": 24,
+      "answer": "Bharatiya Jnanpith",
+      "note": "\"presented annually by the Bharatiya Jnanpith\"",
+      "source": "https://en.wikipedia.org/wiki/Jnanpith_Award"
+    }
+  ],
+  "unverified": []
+}

@@ -1,0 +1,53 @@
+{
+  "batch": 259,
+  "file": "data/mock-test/gk/assam-history/set-16.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0). Three passes were needed: Q20's Assamese was under the tautology limit, Q9 argued about the annexation without naming the early 1830s, and Q9's Assamese answer carried 1830 against an explanation holding 1832 until the option text lost its separating space",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> PASS (A 6/24%, B 6/24%, C 6/24%, D 7/28%, run 1) after one --rebalance; the file arrived at C 7, D 7 with a run of 3",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed; eight stems rewritten, thirteen option texts changed)",
+  "dup": "dup_answers.py -> 50 duplicate groups across 221 files, none of them in this file",
+  "superlatives": "The greatest-extent claim under Rudra Singha is in no article and was replaced with the Joysagar tank. The Chutia founder is a legend in a nineteenth-century king list, not a historical founder",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 1,
+    "fixed": 25,
+    "already_correct": 17,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "question_level_fixes": 8,
+    "explanation_rewrites": 25,
+    "total_corrections": 33,
+    "language_fixes": 0,
+    "rebalanced": 1,
+    "note": "Suhungmung cannot have met the Mughals in Kamrup, since the first organised Mughal attack came in November 1615 and the Battle of Bharali names Pratap Singh. The posa system has no article at all, so three questions were rebuilt on the Katakis, the Khamjangia Gohain and the Mohongia Gohain."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Chutia_kingdom - 'The kingdom fell around the year 1523-24'; 'office of Sadia Khowa Gohain'; 'legend of Birpal'; capital Sadhayapura",
+    "https://en.wikipedia.org/wiki/Sati_Sadhani - 'a 16th-century queen of the Chutia dynasty'",
+    "https://en.wikipedia.org/wiki/Suhungmung - 'after defeating Dhirnarayana and his minister Kasitora'; 'annexed Habung ... in 1512'",
+    "https://en.wikipedia.org/wiki/Dimasa_Kingdom - 'capital = Dimapur / Maibang / Khaspur'; 'led the Dimasas to Maibong'; 'moved from Maibang to Khaspur'; '| year_end = 1832'",
+    "https://en.wikipedia.org/wiki/Baro-Bhuyan - 'They occupied the region west of the Kachari kingdom on the south bank of the Brahmaputra River'",
+    "https://en.wikipedia.org/wiki/Jaintia_Kingdom - 'Sylhet Division and India's Meghalaya state'; 'annexed by the British East India Company in 1835'; 'Syiem Sutnga clan'",
+    "https://en.wikipedia.org/wiki/Ahom–Mughal_conflicts - '(November 1615 - 16 August 1682)'; 'the first organised Mughal attack upon Assam'",
+    "https://en.wikipedia.org/wiki/Ahom_kingdom - 'The Katakis were envoys who dealt with foreign countries and hill tribes'; Khamjangia Gohain; Mohongia Gohain",
+    "https://en.wikipedia.org/wiki/Rudra_Singha - 'In honour of the memory of his mother Joymoti Konwari, he dug the Joysagar Tank'",
+    "https://en.wikipedia.org/wiki/Battle_of_Itakhuli - 'pushed back Mughal control to the west of the Manas River'",
+    "https://en.wikipedia.org/wiki/Battle_of_Saraighat - 'ideal for a naval defense'; 'fought back with their naval forces'",
+    "https://en.wikipedia.org/wiki/Lachit_Borphukan - '(24 November 1622 - 25 April 1672)'; 'died about a year later in April 1672'"
+  ],
+  "verification": {
+    "method": "Each kingdom was checked against its own article, and the Ahom posts against the officer list inside the Ahom kingdom article. Terms with no page were replaced, not kept on reputation.",
+    "unverified": 5,
+    "contested": 0,
+    "detail": "audit/report-batch-259.md",
+    "open_items": [
+      "The posa system is in the textbooks and in no article; the Posa page is a disambiguation list.",
+      "Birpal is a legendary founder figure in a late Chutia king list.",
+      "Lachit Divas is not in the retrieved text of the Lachit Borphukan article."
+    ]
+  }
+}

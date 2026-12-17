@@ -1,0 +1,181 @@
+{
+  "batch": 250,
+  "file": "data/mock-test/gk/assam-history/set-7.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "The reign dates, capitals and buildings were checked against each king's or monument's own article, and the Mughal war against the three battle articles rather than from the reign summaries.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 20,
+    "definitional_or_general": 0,
+    "no_source_found": 1,
+    "corrected": 5,
+    "contested": 0,
+    "note": "Two answers were wrong: the Buranji compilation belongs to Suhungmung's reign, and the Ahom commander at Itakhuli was Dihingia Alun Borbarua, not a vague reference to Lachit's successors, who could not have been there eleven years after his death. One stem printed its own answer and was circular, and two monument stems credited the wrong kind of work."
+  },
+  "corrected": [
+    {
+      "q": 23,
+      "was": "\"Which Ahom king is associated with the legend of the 'Buranji' compilation and strong central administration?\" answered Pratap Singha",
+      "now": "\"The first Assamese Buranjis were written during the reign of which Ahom king?\" answered Suhungmung",
+      "why": "The Buranji article says \"The first Assamese Buranjis were written during the reign of Suhungmung (1497-1539)\". Pratap Singha is tied to administration, not to the Buranji compilation, so the answer moved to the king the source names.",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 15,
+      "was": "\"Who commanded the Ahom side at Itakhuli (1682)?\" answered \"Lachit Borphukan's successors, led by the Ahom generals\"",
+      "now": "Same question, option text replaced with Dihingia Alun Borbarua",
+      "why": "Lachit Borphukan died in 1671, eleven years before Itakhuli, so that option described nobody in particular. The Itakhuli article gives \"| commander1 = Dihingia Alun Borbarua\" for the August 1682 battle.",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Itakhuli"
+    },
+    {
+      "q": 5,
+      "was": "\"Which Ahom king is credited with constructing the Garhgaon capital and assuming the title 'Suklenmung'?\" answered Suklenmung",
+      "now": "\"Which Ahom king built Garhgaon, the Ahom capital, in 1540?\" answered Suklenmung",
+      "why": "The stem printed the answer and made the question circular, since Suklenmung is the king's own name rather than a title. The Garhgaon article says \"It was built by the Ahom king Suklenmung (Gargaiya Roja) in 1540\".",
+      "source": "https://en.wikipedia.org/wiki/Garhgaon"
+    },
+    {
+      "q": 8,
+      "was": "\"Which Ahom king built the Rang Ghar at Sivasagar?\" answered Pramatta Singha",
+      "now": "\"The brick Rang Ghar at Sivasagar was built by which Ahom king?\" answered Pramatta Singha",
+      "why": "The Rang Ghar article says \"It was later rebuilt with brick by Swargadeo Pramatta Singha in 1744 - 1751\", so the brickwork, not the first bamboo structure, is what the source credits him with.",
+      "source": "https://en.wikipedia.org/wiki/Rang_Ghar"
+    },
+    {
+      "q": 9,
+      "was": "\"The Talatal Ghar was built during the reign of which Ahom king?\" answered Rajeswar Singha",
+      "now": "\"Which Ahom king built the Talatal Ghar at Rangpur?\" answered Rajeswar Singha",
+      "why": "The Talatal Ghar article says Rudra Singha built the Kareng Ghar and \"his successor king Rajeswar Singha constructed the Talatal Ghar with major additions in bricks\", so the two buildings are separated in the stem.",
+      "source": "https://en.wikipedia.org/wiki/Talatal_Ghar"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Sukapha",
+      "note": "The Ahom kingdom is founded by Sukapha, whose reign is given as 1228-1268",
+      "source": "https://en.wikipedia.org/wiki/Sukapha"
+    },
+    {
+      "q": 1,
+      "answer": "1228 AD",
+      "note": "\"proceeded to cross the Patkai hills at the Pangsau pass and reached Namrup ... in December 1228\"",
+      "source": "https://en.wikipedia.org/wiki/Sukapha"
+    },
+    {
+      "q": 2,
+      "answer": "Patkai hills (Pangsau Pass)",
+      "note": "\"cross the Patkai hills at the Pangsau pass\"",
+      "source": "https://en.wikipedia.org/wiki/Sukapha"
+    },
+    {
+      "q": 3,
+      "answer": "Charaideo",
+      "note": "Capital list begins \"Charaideo (1253-1397)\"; \"eventually settling in Charaideo in 1253\"",
+      "source": "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    },
+    {
+      "q": 4,
+      "answer": "Suhungmung",
+      "note": "\"was the first Ahom king to ... accept a non-Ahom title-Swarganarayan\"",
+      "source": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+    },
+    {
+      "q": 6,
+      "answer": "Pratap Singha",
+      "note": "\"the two new offices that he created: that of the Borbarua and the Borphukan\"",
+      "source": "https://en.wikipedia.org/wiki/Pratap_Singha"
+    },
+    {
+      "q": 7,
+      "answer": "Rudra Singha",
+      "note": "\"| reign = 1696 - 27 August 1714\"; \"He brought architects ... in the new capital city, Rangpur\"; capital shifted 1707",
+      "source": "https://en.wikipedia.org/wiki/Rudra_Singha"
+    },
+    {
+      "q": 10,
+      "answer": "Battle of Saraighat",
+      "note": "\"a naval battle fought in 1671 ... (led by Lachit Borphukan)\"",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+    },
+    {
+      "q": 11,
+      "answer": "1671",
+      "note": "\"The Battle of Saraighat was a naval battle fought in 1671\"",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+    },
+    {
+      "q": 12,
+      "answer": "Raja Ram Singh of Amber",
+      "note": "\"led by the Kachwaha raja, Ram Singh I\"",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+    },
+    {
+      "q": 13,
+      "answer": "Mir Jumla",
+      "note": "\"Mir Jumla conquered up to Garhgaon, the capital of Assam, on March 17, 1662\"",
+      "source": "https://en.wikipedia.org/wiki/Mir_Jumla_II"
+    },
+    {
+      "q": 14,
+      "answer": "Mughals",
+      "note": "\"fought between the Ahom Kingdom and the Mughal Empire around 5 August 1669\"",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Alaboi"
+    },
+    {
+      "q": 16,
+      "answer": "Purandar Singha",
+      "note": "\"was the final Ahom King, reigning firstly from 1818 to 1819 and again from 1833 to 1838\"",
+      "source": "https://en.wikipedia.org/wiki/Purandar_Singha"
+    },
+    {
+      "q": 17,
+      "answer": "Gadadhar Singha",
+      "note": "\"married to Langi Gadapani Konwar ... later an Ahom king, Supatphaa, who established the Tungkhungia line\"",
+      "source": "https://en.wikipedia.org/wiki/Joymoti_Konwari"
+    },
+    {
+      "q": 18,
+      "answer": "About 600 years",
+      "note": "\"the British formally annexed his kingdom, putting an end to a 600-year reign of the Ahom dynasty\"",
+      "source": "https://en.wikipedia.org/wiki/Purandar_Singha"
+    },
+    {
+      "q": 19,
+      "answer": "Sivasagar",
+      "note": "Rangpur infobox \"| subdivision_name2 = Sivasagar\"",
+      "source": "https://en.wikipedia.org/wiki/Rangpur,_Assam"
+    },
+    {
+      "q": 20,
+      "answer": "Phuleswari Kunwari",
+      "note": "\"Phuleshwari had excavated the Gaurisagar tank, and had constructed three temples\"; \"the first queen of Ahom kingdom to govern the kingdom directly\"",
+      "source": "https://en.wikipedia.org/wiki/Phuleshwari"
+    },
+    {
+      "q": 21,
+      "answer": "Gaurinath Singha",
+      "note": "\"In 1794, Ahom king Gaurinath Singha established Jorhat as the fifth and last capital of the Ahom Kingdom\"",
+      "source": "https://en.wikipedia.org/wiki/Jorhat"
+    },
+    {
+      "q": 22,
+      "answer": "Yunnan (south-west China) / Mong Mao region",
+      "note": "\"The Tais under Sukapha left Mong Mao\"; cited title \"Mong Mao (in Yunnan, China)\"",
+      "source": "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    },
+    {
+      "q": 24,
+      "answer": "Dihingia Raja",
+      "note": "\"Suhungmung Dihingia Rojaa (1497-1539)\"",
+      "source": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+    }
+  ],
+  "unverified": [
+    {
+      "q": 15,
+      "note": "The original option named no person; the source names Dihingia Alun Borbarua."
+    }
+  ]
+}

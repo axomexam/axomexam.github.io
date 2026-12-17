@@ -1,0 +1,198 @@
+{
+  "batch": 261,
+  "file": "data/mock-test/gk/assam-history/set-18.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Each leader was checked against their own biography and each organisation against its own page, which is how the Cunningham question and the two Bordoloi dating questions came apart.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 15,
+    "definitional_or_general": 0,
+    "no_source_found": 4,
+    "corrected": 10,
+    "contested": 0,
+    "note": "One key was wrong: the first ministry after 1937 was Saadulla's, not Bordoloi's, whose premiership ran from September 1938. Birbala is not a name the article gives Kanaklata; it says Birangana. The Cunningham Circular is only recorded as something students campaigned against, not as something an officer issued."
+  },
+  "corrected": [
+    {
+      "q": 2,
+      "was": "\"The Assamese language movement of 1960 was primarily a protest against the imposition of which language?\" answered Bengali",
+      "now": "\"The Assamese language movement of 1960 demanded that which language be recognised as the sole official language of Assam?\" answered Bengali",
+      "why": "The Assamese Language Movement article says the movement demanded \"the recognition of the Assamese language as the only sole official language\", and that \"The use of Bengali in Assam as the language of the courts was resented by the Assamese people\". The stem now states the demand rather than the word imposition.",
+      "source": "https://en.wikipedia.org/wiki/Assamese_Language_Movement"
+    },
+    {
+      "q": 7,
+      "was": "\"The Assam Provincial Congress Committee was formed during the reorganisation of the Congress after which reforms?\" answered The Montagu-Chelmsford Reforms",
+      "now": "\"The Assam Provincial Congress Committee was constituted in June 1921, during which national movement?\" answered The Non-Cooperation Movement",
+      "why": "No article ties the APCC to a Congress reorganisation by reforms. The British rule in Assam article says \"the Assam provincial Congress Committee was constituted in June, 1921\", which is the year of the Non-Cooperation Movement, so the stem and all four options were rebuilt on that.",
+      "source": "https://en.wikipedia.org/wiki/British_rule_in_Assam"
+    },
+    {
+      "q": 10,
+      "was": "\"The 1926 Guwahati session of the Indian National Congress was notable as what?\" answered \"The first Congress session held in Assam\"",
+      "now": "\"Who presided over the Guwahati session of the Indian National Congress in 1926?\" answered S. Srinivasa Iyengar",
+      "why": "The first-in-Assam ranking is not stated anywhere. The S. Srinivasa Iyengar article says \"He presided over the Guwahati session of the Congress in 1926\", and the Tarun Ram Phukan article places it at Pandu, Guwahati. The options became names and the key moved to position 0.",
+      "source": "https://en.wikipedia.org/wiki/S._Srinivasa_Iyengar"
+    },
+    {
+      "q": 11,
+      "was": "\"The first Congress ministry in Assam under Gopinath Bordoloi was formed after the elections of which year?\"",
+      "now": "\"Gopinath Bordoloi's Congress ministry in Assam followed the provincial elections of which year?\"",
+      "why": "The Bordoloi article dates his selection as Congress leader to 22 February 1937 after those elections, and his premiership to September 1938, so the stem no longer claims the ministry itself was formed in 1937.",
+      "source": "https://en.wikipedia.org/wiki/Gopinath_Bordoloi"
+    },
+    {
+      "q": 12,
+      "was": "\"Under the Government of India Act 1935, provincial autonomy gave Assam a ministry headed by whom after 1937?\" answered Gopinath Bordoloi",
+      "now": "\"Under the Government of India Act 1935, which leader became Premier of Assam in September 1938?\" answered Gopinath Bordoloi",
+      "why": "As worded the first ministry after 1937 was Saadulla's, which the Bordoloi article records: Saadulla \"was consequently invited by the Governor of Assam to become Premier\". Bordoloi's own premiership is dated September 1938 to November 1939, so the stem now pins the date.",
+      "source": "https://en.wikipedia.org/wiki/Gopinath_Bordoloi"
+    },
+    {
+      "q": 14,
+      "was": "\"Which prominent Assam leader gave up his legal practice to join the Non-Cooperation Movement?\" answered Tarun Ram Phukan",
+      "now": "\"Which Assam leader, popularly known as Deshbhakta, took a leading part in the Non-Cooperation Movement and was jailed for a year in 1921?\" answered Tarun Ram Phukan",
+      "why": "The article never says he gave up practice; it says he was a lawyer and a lecturer at Earle Law College. It does say he \"took a leading part\" in the movement, was \"sentenced to one year's rigorous imprisonment in 1921\", and \"was popularly known as Deshbhakta\".",
+      "source": "https://en.wikipedia.org/wiki/Tarun_Ram_Phukan"
+    },
+    {
+      "q": 17,
+      "was": "\"The Cunningham Circular of 1930 in Assam was issued by which official?\" answered The Director of Public Instruction",
+      "now": "\"The Cunningham Circular of 1930 was opposed by a strike and picketing campaign by which students' organisation?\" answered The Asom Chattra Sanmilan",
+      "why": "No article names the issuing officer. The All Assam Students' Union article does say the Asom Chattra Sanmilan \"held a special session in Gauhati and launched a strike and picketing campaign against the Cunningham Circular of 1930\", so the question was rebuilt on that and the options became organisations.",
+      "source": "https://en.wikipedia.org/wiki/All_Assam_Students'_Union"
+    },
+    {
+      "q": 18,
+      "was": "\"The Cunningham Circular was aimed at which section of society?\" answered Students and teachers",
+      "now": "\"Which section of society campaigned against the Cunningham Circular of 1930?\" answered Students and teachers",
+      "why": "The circular's target is not stated, only that a student body campaigned against it, so the stem now asks who campaigned.",
+      "source": "https://en.wikipedia.org/wiki/All_Assam_Students'_Union"
+    },
+    {
+      "q": 19,
+      "was": "\"Which college in Guwahati saw a prominent student boycott against the Cunningham Circular?\" answered Cotton College",
+      "now": "\"In which city did the Asom Chattra Sanmilan hold the special session before its campaign against the Cunningham Circular?\" answered Guwahati",
+      "why": "Cotton College is not mentioned. The article says the special session was held \"in Gauhati\" before the strike and picketing, so the question now asks the city and the options became cities.",
+      "source": "https://en.wikipedia.org/wiki/All_Assam_Students'_Union"
+    },
+    {
+      "q": 24,
+      "was": "\"Kanaklata Barua was known by which affectionate title?\" answered Birbala",
+      "now": "same stem, answered Birangana",
+      "why": "The Kanaklata Barua article calls her \"Birangana\" and \"Shaheed\". Birbala is not in the article, so the option text was corrected and the key stayed in place.",
+      "source": "https://en.wikipedia.org/wiki/Kanaklata_Barua"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Modern Assamese prose",
+      "note": "\"created a new era in the world of Assamese literature and gave birth to notable authors\"",
+      "source": "https://en.wikipedia.org/wiki/Orunodoi"
+    },
+    {
+      "q": 1,
+      "answer": "Anandaram Dhekial Phukan",
+      "note": "\"one of the pioneers of Assamese literature in the Orunodoi era\"; efforts \"in promoting the Assamese language\"",
+      "source": "https://en.wikipedia.org/wiki/Anandaram_Dhekial_Phukan"
+    },
+    {
+      "q": 3,
+      "answer": "Eastern Bengal and Assam",
+      "note": "Partition \"put into effect on 16 October 1905\"; province of Eastern Bengal and Assam",
+      "source": "https://en.wikipedia.org/wiki/Eastern_Bengal_and_Assam"
+    },
+    {
+      "q": 4,
+      "answer": "1912",
+      "note": "\"| year_end = 21 March 1912\"",
+      "source": "https://en.wikipedia.org/wiki/Eastern_Bengal_and_Assam"
+    },
+    {
+      "q": 5,
+      "answer": "1903",
+      "note": "\"In 1903, Assam Association was formed\"",
+      "source": "https://en.wikipedia.org/wiki/British_rule_in_Assam"
+    },
+    {
+      "q": 6,
+      "answer": "Manik Chandra Barua",
+      "note": "\"with Manik Chandra Baruah as the first secretary\"",
+      "source": "https://en.wikipedia.org/wiki/British_rule_in_Assam"
+    },
+    {
+      "q": 8,
+      "answer": "1921",
+      "note": "\"the Assam provincial Congress Committee was constituted in June, 1921\"",
+      "source": "https://en.wikipedia.org/wiki/British_rule_in_Assam"
+    },
+    {
+      "q": 9,
+      "answer": "1926",
+      "note": "\"He presided over the Guwahati session of the Congress in 1926\"; hosted by APCC \"in 1926, at Pandu, Guwahati\"",
+      "source": "https://en.wikipedia.org/wiki/S._Srinivasa_Iyengar"
+    },
+    {
+      "q": 13,
+      "answer": "1920",
+      "note": "\"launched on 4 September 1920 by Mahatma Gandhi\"",
+      "source": "https://en.wikipedia.org/wiki/Non-cooperation_movement_(1919–1922)"
+    },
+    {
+      "q": 15,
+      "answer": "The Chauri Chaura incident",
+      "note": "\"called off by Gandhi in February 1922 following the Chauri Chaura incident\"",
+      "source": "https://en.wikipedia.org/wiki/Non-cooperation_movement_(1919–1922)"
+    },
+    {
+      "q": 16,
+      "answer": "The Dandi March (Salt Satyagraha)",
+      "note": "\"Salt March, protest movement led by Mahatma Gandhi in 1930\"",
+      "source": "https://en.wikipedia.org/wiki/Civil_disobedience_movement"
+    },
+    {
+      "q": 20,
+      "answer": "8 August 1942",
+      "note": "\"launched ... by Mahatma Gandhi on 8 August 1942\"",
+      "source": "https://en.wikipedia.org/wiki/Quit_India_Movement"
+    },
+    {
+      "q": 21,
+      "answer": "Do or Die",
+      "note": "\"Gandhi made a call to Do or Die in his Quit India speech\"",
+      "source": "https://en.wikipedia.org/wiki/Quit_India_Movement"
+    },
+    {
+      "q": 22,
+      "answer": "Gohpur",
+      "note": "\"birth_place = Borangabari, Gohpur, Darrang district\"",
+      "source": "https://en.wikipedia.org/wiki/Kanaklata_Barua"
+    },
+    {
+      "q": 23,
+      "answer": "The Gohpur police station",
+      "note": "\"she would hoist the nationalist flag at the local police station\"",
+      "source": "https://en.wikipedia.org/wiki/Kanaklata_Barua"
+    }
+  ],
+  "unverified": [
+    {
+      "q": 14,
+      "note": "Giving up legal practice is not in the article; the Deshbhakta name and the 1921 sentence are."
+    },
+    {
+      "q": 17,
+      "note": "The issuing officer of the Cunningham Circular is not in any article."
+    },
+    {
+      "q": 18,
+      "note": "The circular's target is not stated; the campaign against it is."
+    },
+    {
+      "q": 24,
+      "note": "Birbala is not in the article; Birangana is."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "batch": 272,
+  "file": "data/mock-test/gk/assam-literature/set-17.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0). Four passes: five tautologies, two Assamese stubs, one advisory that needed the answer named, and one that flagged a wrong-option credit",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> FAIL on arrival (A 2 at 8%, B 8, C 9, run 3) and PASS after one --rebalance (A 6, B 7, C 6, D 6, run 1)",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed; seven stems rewritten, thirteen option texts changed)",
+  "dup": "dup_answers.py -> 50 duplicate groups across 221 files, none of them in this file",
+  "superlatives": "The epithets were the risk here: Rupkonwar, Kalaguru, Geetikavi, Sudhakantha, Luit Konwar. Three hold with a quote, two have no article",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 1,
+    "fixed": 25,
+    "already_correct": 18,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "question_level_fixes": 7,
+    "explanation_rewrites": 25,
+    "total_corrections": 32,
+    "language_fixes": 0,
+    "rebalanced": 1,
+    "note": "The studio was wrong: Chitralekha Movietone distributed Joymoti, the studio Jyoti Prasad started was Chitraban at the Bholaguri Tea Estate. Sudhakantha and Luit Konwar are not on the Bhupen Hazarika page, and Ei Aan Ei Baan and the Majuli Raas festival have no article."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala - 'other_names = Rupkonwar'; plays list Sonit Kunwori (1925), Karengar Ligiri (1930), Rupalim (1938), Lobhita (1945); 'He established the Chitraban Studio at the Bholaguri Tea Estate'",
+    "https://en.wikipedia.org/wiki/Joymoti_(1935_film) - 'released by Chitralekha Movietone on 10 March 1935'; 'music = Jyoti Prasad Agarwala'",
+    "https://en.wikipedia.org/wiki/Bishnu_Prasad_Rabha - 'affectionately call him Kalaguru'",
+    "https://en.wikipedia.org/wiki/Parvati_Prasad_Baruva - 'popularly known as the Geetikavi'",
+    "https://en.wikipedia.org/wiki/Phani_Sarma - 'directed and starred in Piyoli Phukan'",
+    "https://en.wikipedia.org/wiki/Bhupen_Hazarika - Dadasaheb Phalke Award (1992); 'Bistirno Parore'",
+    "https://en.wikipedia.org/wiki/Halodhia_Choraye_Baodhan_Khai - director Jahnu Barua",
+    "https://en.wikipedia.org/wiki/Sandhyaraag - director and producer Bhabendra Nath Saikia",
+    "https://en.wikipedia.org/wiki/Bhabendra_Nath_Saikia - 'Anirban (Rajat Kamal award, 1981)'",
+    "https://en.wikipedia.org/wiki/Bhaona - 'staging or performance of an Ankiya Nat'; sutradhar as director and narrator; 'enacted in namghars'; Sankardeva's songs",
+    "https://en.wikipedia.org/wiki/Bihu - 'themes of romance'; seasonal changes and agricultural cycles",
+    "https://en.wikipedia.org/wiki/Borgeet - devotional songs of Sankardeva and Madhavdev",
+    "https://en.wikipedia.org/wiki/Sattriya - classical dance developed in the sattras",
+    "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua - O Mur Apunar Desh in notable works"
+  ],
+  "verification": {
+    "method": "The Jyoti Prasad page and the Joymoti page settle the cinema questions; the Bhaona, Bihu, Borgeet and Sattriya pages settle the performance questions. Epithets were checked one by one on the person's page.",
+    "unverified": 0,
+    "contested": 0,
+    "detail": "audit/report-batch-272.md",
+    "open_items": [
+      "Sudhakantha and Luit Konwar are not on the Bhupen Hazarika page.",
+      "Ei Aan, Ei Baan is in no article.",
+      "Raas Mahotsav has no article; the Majuli page only shows a Raas leela image.",
+      "Labhita appears as Lobhita (1945) in the plays list."
+    ]
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "batch": 244,
+  "file": "data/mock-test/gk/assam-history/set-1.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Each king, battle and date was checked against the article for the person or event, and the two unruly stems against the article that actually carries the claim.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 20,
+    "definitional_or_general": 0,
+    "no_source_found": 1,
+    "corrected": 5,
+    "contested": 0,
+    "note": "No answer was wrong, but five stems carried unsourced or double-answered claims. Bhaskaravarman was called the most famous Varman king, the Rang Ghar question could be answered by either Rudra Singha or Pramatta Singha, David Scott's first-Agent claim has no Wikipedia article, Phulaguri was called the first peasant uprising, and Purandar Singha's restoration had no dates."
+  },
+  "corrected": [
+    {
+      "q": 1,
+      "was": "\"Who was the most famous king of the Varman dynasty?\" answered Bhaskaravarman",
+      "now": "\"Who was the last ruler of the Varman dynasty of Kamarupa?\" answered Bhaskaravarman",
+      "why": "The Bhaskaravarman article says he \"was king of Kamarupa and the last ruler of the Varman dynasty\" and never calls him the most famous, so the stem now asks the sourced fact.",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 12,
+      "was": "\"Who built the Rang Ghar at Sivasagar?\" with Rudra Singha and Pramatta Singha both as options, keyed to Pramatta Singha",
+      "now": "\"The Rang Ghar was first constructed with bamboo and wood during the reign of which Ahom king?\" keyed to Rudra Singha",
+      "why": "The Rang Ghar article says it \"was first constructed during the reign of Swargadeo Rudra Singha with bamboo and wood\" and gives Pramatta Singha as the contractor who completed it in 1746. The old stem let both kings claim the answer, so it now asks about the first bamboo-and-wood construction.",
+      "source": "https://en.wikipedia.org/wiki/Rang_Ghar"
+    },
+    {
+      "q": 15,
+      "was": "\"Who was the first British officer appointed as Agent to the Governor-General in Assam after 1826?\" answered David Scott",
+      "now": "\"Maniram Dewan began his career as an associate of the Company administration under which British officer, the Agent to the Governor-General in North East India?\" answered David Scott",
+      "why": "There is no Wikipedia article on David Scott, so the \"first Agent\" claim could not be sourced. The Maniram Dewan article does say he was \"a loyal associate of the British East India Company administration under David Scott, the Agent of the Governor General in North East India\", which is what the stem now asks.",
+      "source": "https://en.wikipedia.org/wiki/Maniram_Dewan"
+    },
+    {
+      "q": 17,
+      "was": "\"The first peasant uprising against British rule in Assam is known as what?\"",
+      "now": "\"Which uprising was an agrarian revolt against the new income and farm taxation policies of the British in Assam?\"",
+      "why": "The Phulaguri Uprising article calls it \"an agrarian uprising in Phulaguri village in the Brahmaputra Valley, in October 1861 against the new income and farm taxation policies\" and does not claim it was the first, so the superlative was removed.",
+      "source": "https://en.wikipedia.org/wiki/Phulaguri_Uprising"
+    },
+    {
+      "q": 23,
+      "was": "\"Who was the last Ahom king, restored for a short period by the British?\"",
+      "now": "\"Who was the last Ahom king, restored by the British to rule Upper Assam from 1833 to 1838?\"",
+      "why": "The Purandar Singha article calls him \"the final Ahom King, reigning firstly from 1818 to 1819 and again from 1833 to 1838\", and records that in 1832 the British considered restoring Upper Assam to the royal family as a tributary princedom. The stem now carries the dates.",
+      "source": "https://en.wikipedia.org/wiki/Purandar_Singha"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Pragjyotisha and Kamarupa",
+      "note": "\"Kamarupa ... also called Pragjyotisha or Pragjyotisha-Kamarupa\"",
+      "source": "https://en.wikipedia.org/wiki/Kamarupa"
+    },
+    {
+      "q": 2,
+      "answer": "Hiuen Tsang (Xuanzang)",
+      "note": "\"according to the Chinese pilgrim Xuanzang who visited Bhaskarbarman's court during his reign around 643 CE\"",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 3,
+      "answer": "Chaolung Sukapha",
+      "note": "Sukapha is \"Ahom king from 1228 to 1268\" with the predecessor line reading post established",
+      "source": "https://en.wikipedia.org/wiki/Sukapha"
+    },
+    {
+      "q": 4,
+      "answer": "1228 AD",
+      "note": "\"| reign = 1228-1268\"",
+      "source": "https://en.wikipedia.org/wiki/Sukapha"
+    },
+    {
+      "q": 5,
+      "answer": "Charaideo",
+      "note": "\"Charaideo was established by the first Ahom king Sukaphaa in the year 1253 CE as the first capital of the Ahom kingdom\"",
+      "source": "https://en.wikipedia.org/wiki/Charaideo"
+    },
+    {
+      "q": 6,
+      "answer": "1826",
+      "note": "\"ended with the Burmese invasion of Assam and the subsequent annexation by the British East India Company following the Treaty of Yandabo in 1826\"",
+      "source": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+    },
+    {
+      "q": 7,
+      "answer": "Lachit Borphukan",
+      "note": "\"commanding the Ahom Army and the victory in the naval Battle of Saraighat (1671)\"",
+      "source": "https://en.wikipedia.org/wiki/Lachit_Borphukan"
+    },
+    {
+      "q": 8,
+      "answer": "1671",
+      "note": "\"| date = March 1671\"",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+    },
+    {
+      "q": 9,
+      "answer": "Raja Ram Singh of Amber",
+      "note": "\"Mirza Raja Ram Singh I\"; \"Aurangzeb commissioned Ram Singh of Amber\"",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+    },
+    {
+      "q": 10,
+      "answer": "Momai Tamuli Borbarua",
+      "note": "\"the first incumbent to the office of the Borbarua\"",
+      "source": "https://en.wikipedia.org/wiki/Momai_Tamuli_Borborua"
+    },
+    {
+      "q": 11,
+      "answer": "Paik system",
+      "note": "\"In Paik system, adult and able males, called paiks were obligated to render service to the state and form its militia\"",
+      "source": "https://en.wikipedia.org/wiki/Paiks"
+    },
+    {
+      "q": 13,
+      "answer": "Rudra Singha",
+      "note": "\"| reign = 1696 - 27 August 1714\"; \"He is regarded as the greatest Ahom King\"",
+      "source": "https://en.wikipedia.org/wiki/Rudra_Singha"
+    },
+    {
+      "q": 14,
+      "answer": "Biswa Singha",
+      "note": "\"was the progenitor king of the Koch dynasty of the Kamata kingdom\"",
+      "source": "https://en.wikipedia.org/wiki/Biswa_Singha"
+    },
+    {
+      "q": 16,
+      "answer": "1874",
+      "note": "\"The Assam territory was first separated from Bengal in 1874 as the North-East Frontier non-regulation province\"",
+      "source": "https://en.wikipedia.org/wiki/Assam_Province"
+    },
+    {
+      "q": 18,
+      "answer": "1861",
+      "note": "\"| date = October 1861\"",
+      "source": "https://en.wikipedia.org/wiki/Phulaguri_Uprising"
+    },
+    {
+      "q": 19,
+      "answer": "Maniram Dewan",
+      "note": "\"He and Piyali Barua were publicly hanged on 26 February 1858 at the Jorhat Central Jail\"",
+      "source": "https://en.wikipedia.org/wiki/Maniram_Dewan"
+    },
+    {
+      "q": 20,
+      "answer": "Gopinath Bordoloi",
+      "note": "\"served as the 1st Chief Minister of Assam from 1946 to his death in 1950\"",
+      "source": "https://en.wikipedia.org/wiki/Gopinath_Bordoloi"
+    },
+    {
+      "q": 21,
+      "answer": "Joymoti Konwari",
+      "note": "\"was the wife of Ahom prince Gadapani (later Supatphaa)\"; categorised under Indian torture victims",
+      "source": "https://en.wikipedia.org/wiki/Joymoti_Konwari"
+    },
+    {
+      "q": 22,
+      "answer": "Maidams",
+      "note": "\"maidams (tumuli) which are the burial mounds of the ruling Ahom kings\"",
+      "source": "https://en.wikipedia.org/wiki/Charaideo"
+    },
+    {
+      "q": 24,
+      "answer": "Manor Din",
+      "note": "\"Locally, this period, called the manor din (Assamese: The days/period of the Burmese) by the people of Assam\"",
+      "source": "https://en.wikipedia.org/wiki/Burmese_invasions_of_Assam"
+    }
+  ],
+  "unverified": [
+    {
+      "q": 15,
+      "note": "The original first-Agent claim for David Scott could not be sourced, and the question was rebuilt on the Maniram Dewan article instead."
+    }
+  ]
+}

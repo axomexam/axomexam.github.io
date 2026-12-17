@@ -1,0 +1,55 @@
+{
+  "batch": 249,
+  "file": "data/mock-test/gk/assam-history/set-6.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0). The file arrived with all 25 failing: every explanation was a one-line restatement under 100 characters, in both languages",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> PASS (A 7/28%, B 6/24%, C 6/24%, D 6/24%, run 1) after one --rebalance; the file arrived with a run of 3",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed; two option texts changed on Q10 and Q20)",
+  "dup": "dup_answers.py -> no group touches this file",
+  "superlatives": "Three exclusivity claims were tested: the earliest ruling line, the earliest mention of Pragjyotisha and the greatest Koch ruler. The first two held after the Pragjyotisha answer was widened to both epics; the third had no source and was rebuilt",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 1,
+    "fixed": 25,
+    "already_correct": 20,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "question_level_fixes": 5,
+    "explanation_rewrites": 25,
+    "total_corrections": 30,
+    "language_fixes": 0,
+    "rebalanced": 1,
+    "note": "One answer was half right, two claims had no source and were rebuilt on sourced facts, and two stems overstated the source. All 25 explanations rewritten from scratch."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Danava_dynasty - 'the first legendary line of rulers in Pragjyotisha, established by Mahiranga Danava'",
+    "https://en.wikipedia.org/wiki/Bhauma_dynasty - '| common_name = Naraka dynasty'; 'Bhagadatta | son of Naraka'",
+    "https://en.wikipedia.org/wiki/Varman_dynasty - the Dubi grant gives the line 'from ... Sri Pushyavarma ... to Bhaskaravarman'",
+    "https://en.wikipedia.org/wiki/Mlechchha_dynasty - '| p1 = Varman dynasty'",
+    "https://en.wikipedia.org/wiki/Pala_dynasty_(Kamarupa) - '| p1 = Mlechchha dynasty'; 'the Pala Dynasty of Brahmapala'",
+    "https://en.wikipedia.org/wiki/Kamata_Kingdom - 'In 1515, Biswa Singha removed the Baro-Bhuyan confederacy and established the Koch dynasty'",
+    "https://en.wikipedia.org/wiki/Nara_Narayan - 'He introduced a silver coin, called the Narayani, that greatly influenced the numismatics of Assam'",
+    "https://en.wikipedia.org/wiki/Chilarai - '| birth_name = Sukladhwaja'; 'Nara Narayan (brother)'",
+    "https://en.wikipedia.org/wiki/Kamakhya_Temple - 'rebuilt in its present form by his son Naranarayana (1540-86)'",
+    "https://en.wikipedia.org/wiki/Dimasa_Kingdom - '| capital = Dimapur<br>Maibang<br>Khaspur'; '| conventional_long_name = Kachari Kingdom'",
+    "https://en.wikipedia.org/wiki/Pragjyotisha_kingdom - 'The first mentions of this kingdom are found in the Ramayana and the Mahabharata'",
+    "https://en.wikipedia.org/wiki/Brahmaputra_River - 'in Assamese ... Brohmoputro and Luit'",
+    "https://en.wikipedia.org/wiki/Kamarupa - 'In 1206 the Turko Afghan Bakhtiyar Khalji passed through Kamarupa ... the first of many Turko-Afghan invasions'",
+    "https://en.wikipedia.org/wiki/Pragjyotishpura - 'planet worship called Navagraha ... connection with ancient research on astronomy and astrology lends weight to the origin of its name'",
+    "https://en.wikipedia.org/wiki/Harshacharita - '| author = Banabhatta'"
+  ],
+  "verification": {
+    "method": "Each dynasty was checked against its own article and its predecessor field rather than from a sequence recalled by hand, and both rebuilt questions were tied to an article that states the replacement fact outright.",
+    "unverified": 2,
+    "contested": 0,
+    "detail": "audit/report-batch-249.md",
+    "open_items": [
+      "Lauhitya is never described on Wikipedia as the old name of the Brahmaputra, so that standard GK pairing cannot be used from this source.",
+      "No article ranks the Koch kings, so any greatest-ruler question on that dynasty needs a different fact."
+    ]
+  }
+}

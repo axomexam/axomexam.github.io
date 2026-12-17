@@ -1,0 +1,179 @@
+{
+  "batch": 234,
+  "file": "data/mock-test/gk/art-culture/set-1.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "The Assam infobox settled the four state symbols, the Sattriya and Bihu articles settled the Assamese culture questions, and the national symbols list plus the Indian classical dance article settled the rest.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 22,
+    "definitional_or_general": 1,
+    "no_source_found": 1,
+    "corrected": 3,
+    "contested": 0,
+    "note": "No answer in this set was factually wrong. Three stems carried claims the sources do not support: an Ahom-period clause about Hollong that means nothing, a Silk Town nickname where the article says Manchester of Assam, and a stem that printed its own answer. The other 22 answers were confirmed against the infoboxes and the two list articles. This file's real problem was that all 25 explanations only restated their answers."
+  },
+  "corrected": [
+    {
+      "q": 9,
+      "was": "\"The state tree of Assam, used as the national tree of the Ahom period\"",
+      "now": "\"Which tree is the state tree of Assam?\"",
+      "why": "The Ahom-period clause is meaningless and appears nowhere; the infobox simply gives \"tree = Hollong\".",
+      "source": "https://en.wikipedia.org/wiki/Assam"
+    },
+    {
+      "q": 11,
+      "was": "\"Which town is popularly known as the Silk Town?\"",
+      "now": "\"Which town is Assam's silk-weaving centre, nicknamed the Manchester of Assam?\"",
+      "why": "The article gives Sualkuchi the nickname \"Manchester of Assam\" and calls it a silk centre; it never uses \"Silk Town\".",
+      "source": "https://en.wikipedia.org/wiki/Sualkuchi"
+    },
+    {
+      "q": 14,
+      "was": "Stem repeated the word Manipuri while the answer is Manipur",
+      "now": "Stem now describes the Meitei Ras Lila form",
+      "why": "The crosscheck flags an answer printed in its own stem. The Manipuri dance article calls it \"a classical dance form of Meitei culture\" performed as Ras Lila to the pung, which names the state without printing it.",
+      "source": "https://en.wikipedia.org/wiki/Manipuri_dance"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Mid-April",
+      "note": "\"Bohag Bihu (mid-April, also called Rongali Bihu) ... celebrates the onset of the Assamese New Year (around 14-15 April)\"",
+      "source": "https://en.wikipedia.org/wiki/Bihu"
+    },
+    {
+      "q": 1,
+      "answer": "Sattriya recognised in 2000",
+      "note": "\"On November 15 of the year 2000, the Sangeet Natak Akademi of India recognised Sattriya as one of the eight classical dances of India\"",
+      "source": "https://en.wikipedia.org/wiki/Sattriya"
+    },
+    {
+      "q": 2,
+      "answer": "Sankardeva created Sattriya and Ankiya Nat",
+      "note": "\"It was initially created as part of Bhaona which are performances of Ankiya Nat, one-act plays, originally created by Sankardev\"",
+      "source": "https://en.wikipedia.org/wiki/Sattriya"
+    },
+    {
+      "q": 3,
+      "answer": "Borgeets by Sankardeva and Madhavdeva",
+      "note": "\"accompanied by musical compositions called bargeets (composed by Sankardeva and Shree Shree Madhavdev, among others)\"",
+      "source": "https://en.wikipedia.org/wiki/Sattriya"
+    },
+    {
+      "q": 4,
+      "answer": "Sattras are Vaishnava",
+      "note": "Sattriya was created inside the sattra tradition of Vaishnavism",
+      "source": "https://en.wikipedia.org/wiki/Sattriya"
+    },
+    {
+      "q": 5,
+      "answer": "Assam",
+      "note": "\"Majuli is recognized by Guinness World Records as the world's largest inland river island\"",
+      "source": "https://en.wikipedia.org/wiki/Majuli"
+    },
+    {
+      "q": 7,
+      "answer": "Indian rhinoceros",
+      "note": "\"| mammal = Indian rhinoceros\"",
+      "source": "https://en.wikipedia.org/wiki/Assam"
+    },
+    {
+      "q": 8,
+      "answer": "Foxtail orchid",
+      "note": "\"| flower = Foxtail orchid\"; \"the Foxtail orchid is the state flower of Assam\"",
+      "source": "https://en.wikipedia.org/wiki/Assam"
+    },
+    {
+      "q": 9,
+      "answer": "Hollong",
+      "note": "\"| tree = Hollong\"",
+      "source": "https://en.wikipedia.org/wiki/Assam"
+    },
+    {
+      "q": 10,
+      "answer": "Golden yellow",
+      "note": "\"known for its extreme durability and has a natural yellowish-golden tint\"",
+      "source": "https://en.wikipedia.org/wiki/Muga_silk"
+    },
+    {
+      "q": 11,
+      "answer": "Sualkuchi",
+      "note": "\"| nickname = Manchester of Assam\"; silk centre of Assam",
+      "source": "https://en.wikipedia.org/wiki/Sualkuchi"
+    },
+    {
+      "q": 12,
+      "answer": "Tamil Nadu",
+      "note": "\"Bharatanatyam, from Tamil Nadu\"",
+      "source": "https://en.wikipedia.org/wiki/Indian_classical_dance"
+    },
+    {
+      "q": 13,
+      "answer": "Kerala",
+      "note": "\"Kathakali, from Kerala\"",
+      "source": "https://en.wikipedia.org/wiki/Indian_classical_dance"
+    },
+    {
+      "q": 14,
+      "answer": "Manipur",
+      "note": "\"a classical dance form of Meitei culture\"; \"Rasa Lila in Manipuri dance style\"",
+      "source": "https://en.wikipedia.org/wiki/Manipuri_dance"
+    },
+    {
+      "q": 15,
+      "answer": "Odisha",
+      "note": "\"Odissi, from Odisha\"",
+      "source": "https://en.wikipedia.org/wiki/Indian_classical_dance"
+    },
+    {
+      "q": 16,
+      "answer": "Andhra Pradesh",
+      "note": "\"Kuchipudi, from Andhra Pradesh and Telangana\"",
+      "source": "https://en.wikipedia.org/wiki/Indian_classical_dance"
+    },
+    {
+      "q": 17,
+      "answer": "Rabindranath Tagore",
+      "note": "Jana Gana Mana is listed as the national anthem",
+      "source": "https://en.wikipedia.org/wiki/National_symbols_of_India"
+    },
+    {
+      "q": 18,
+      "answer": "Bankim Chandra Chatterjee",
+      "note": "Vande Mataram is listed as the national song",
+      "source": "https://en.wikipedia.org/wiki/National_symbols_of_India"
+    },
+    {
+      "q": 19,
+      "answer": "Indian peacock",
+      "note": "\"Indian peafowl (Pavo cristatus)\"",
+      "source": "https://en.wikipedia.org/wiki/National_symbols_of_India"
+    },
+    {
+      "q": 20,
+      "answer": "Bengal tiger",
+      "note": "\"Bengal tiger (Panthera tigris)\"",
+      "source": "https://en.wikipedia.org/wiki/National_symbols_of_India"
+    },
+    {
+      "q": 21,
+      "answer": "Ganges river dolphin",
+      "note": "\"Ganges river dolphin (Platanista gangetica)\"; \"announced as the national aquatic animal in May 2010\"",
+      "source": "https://en.wikipedia.org/wiki/National_symbols_of_India"
+    },
+    {
+      "q": 22,
+      "answer": "Indian elephant",
+      "note": "\"It was declared as the national heritage animal of India on 22 October 2010\"",
+      "source": "https://en.wikipedia.org/wiki/National_symbols_of_India"
+    }
+  ],
+  "unverified": [
+    {
+      "q": 6,
+      "note": "The white-winged duck is confirmed as the state bird of Assam from the infobox, but the local name Deo Hah is not in the article. It survives only as the title of a conservation report, Call of the Divine Duck."
+    }
+  ]
+}

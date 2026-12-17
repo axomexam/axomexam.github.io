@@ -1,0 +1,191 @@
+{
+  "batch": 265,
+  "file": "data/mock-test/gk/assam-literature/set-10.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Book titles were looked up in the author's own bibliography before anything else. Fifteen of the twenty-five questions named a book that no article has, which is why this batch needed so many rewrites.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 10,
+    "definitional_or_general": 0,
+    "no_source_found": 15,
+    "corrected": 15,
+    "contested": 0,
+    "note": "One key was wrong outright: Asamar Buranji is Padmanath Gohain Baruah's book, cited to him in the Rangpur article, not Suryya Kumar Bhuyan's. Fifteen questions named books that no article carries: Bonhi, Nritya Natya, Chihna Yatra, Sahitya Ratna, Asamiya Bhasa Aru Sahitya, Sonali Samay, Kavitara Rup, Chakratirtha, Yuddhagatha, the Lachit play, Sesa Basanta and Kotha Kobi among them."
+  },
+  "corrected": [
+    {
+      "q": 3,
+      "was": "\"Who wrote the poem collection Bonhi?\" answered Lakshminath Bezbaroa",
+      "now": "\"Who wrote the poetry collection Kodom-Koli, published in 1915?\" answered Lakshminath Bezbaroa",
+      "why": "Bonhi is in no article and is not in his bibliography. The Bezbarua page lists Kodom-Koli of 1915 under poetry collections, so the question now uses that book.",
+      "source": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua"
+    },
+    {
+      "q": 6,
+      "was": "\"Nritya Natya tradition is most associated with which composer?\" answered Jyoti Prasad Agarwala",
+      "now": "\"Sattriya, the classical dance of Assam, has grown since the 16th century in which institutions?\" answered The sattras, the Vaishnava monasteries",
+      "why": "No article ties a Nritya Natya tradition to Jyoti Prasad. The Sattriya article says the art \"grew as part of the Vaishnava bhakti movement, in Hindu monasteries called Sattra\". The options became institutions and the key moved to position 0.",
+      "source": "https://en.wikipedia.org/wiki/Sattriya"
+    },
+    {
+      "q": 8,
+      "was": "\"Chihna Yatra is a form of traditional Assamese ...\" answered Folk theatre/performance",
+      "now": "\"Ankia Naat, the one-act play form of Assam, is a form of traditional Assamese ...\" answered Folk theatre/performance",
+      "why": "Chihna Yatra is in no article. The Ankia Naat article calls the form \"a one-act play\", and the Sankardev article calls him its fountainhead, so the stem now names Ankia Naat.",
+      "source": "https://en.wikipedia.org/wiki/Ankia_Naat"
+    },
+    {
+      "q": 9,
+      "was": "\"Who wrote Sahitya Ratna?\" answered Padmanath Gohain Baruah",
+      "now": "\"Which Assamese writer was given the Raibahadur title, a rare honour conferred for the first time on an Assamese?\" answered Padmanath Gohain Baruah",
+      "why": "Sahitya Ratna appears in no article. His page does say \"the British government gave him Raibahadur title, a rare honour conferred for the first time to an Assamese person\".",
+      "source": "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah"
+    },
+    {
+      "q": 10,
+      "was": "\"Who is the author of Asamiya Bhasa Aru Sahitya?\" answered Dimbeswar Neog",
+      "now": "\"Which Assamese poet is known as Indradhenu kobi, the rainbow poet?\" answered Dimbeswar Neog",
+      "why": "That book title is in no article. His page says \"He is known as Indradhenu kobi (Rainbow poet) of Assam\", which is now the question.",
+      "source": "https://en.wikipedia.org/wiki/Dimbeswar_Neog"
+    },
+    {
+      "q": 12,
+      "was": "\"Who wrote the poetry collection Sonali Samay?\" answered Nabakanta Barua",
+      "now": "\"Which Assamese poet was also known as Ekhud Kokaideu?\" answered Nabakanta Barua",
+      "why": "Sonali Samay is in no article, and his page credits Sagor dekhisa to his brother Devakanta. The page does say \"He was also known as Ekhud Kokaideu\".",
+      "source": "https://en.wikipedia.org/wiki/Nabakanta_Barua"
+    },
+    {
+      "q": 13,
+      "was": "\"Who is the author of Kavitara Rup?\" answered Hem Barua",
+      "now": "\"Who wrote the poetry collection Sagar Dekhicha?, published in 1954?\" answered Hem Barua",
+      "why": "Kavitara Rup is not in his works list. Sagar Dekhicha? of 1954 is, so the stem now names that collection.",
+      "source": "https://en.wikipedia.org/wiki/Hem_Barua"
+    },
+    {
+      "q": 15,
+      "was": "\"Who wrote the novel Chakratirtha?\" answered Birendra Kumar Bhattacharyya",
+      "now": "\"Who wrote Iyaruingam, the novel that won the Sahitya Akademi Award in 1960?\" answered Birendra Kumar Bhattacharyya",
+      "why": "Chakratirtha is in no article. His page lists Iyaruingam of 1960 and marks it \"Sahitya Akademi Award winning novel\".",
+      "source": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya"
+    },
+    {
+      "q": 16,
+      "was": "\"Who is the author of Yuddhagatha?\" answered Birendra Kumar Bhattacharyya",
+      "now": "\"Which Assamese writer won the Sahitya Akademi Award for the novel Prithivir Oxukh?\" answered Jogesh Das",
+      "why": "Yuddhagatha is in no article. The Jogesh Das page says he \"won the Sahitya Akademi Award for his book Prithivir Oxukh\", so the question moved to that and the options became writers.",
+      "source": "https://en.wikipedia.org/wiki/Jogesh_Das"
+    },
+    {
+      "q": 17,
+      "was": "\"Who wrote the historically important Asamar Buranji?\" answered Suryya Kumar Bhuyan",
+      "now": "\"Which Assamese historian compiled the Kamrupar Buranji in 1930?\" answered Suryya Kumar Bhuyan",
+      "why": "Asamar Buranji is cited to Padmanath Gohain Baruah in the Rangpur article, so Bhuyan was the wrong man for that book. His own page lists Kamrupar Buranji of 1930 among the chronicles he compiled and edited.",
+      "source": "https://en.wikipedia.org/wiki/Surya_Kumar_Bhuyan"
+    },
+    {
+      "q": 19,
+      "was": "\"Who wrote Lachit Borphukan as a historical play?\" answered Padmanath Gohain Baruah",
+      "now": "\"Who wrote Asamar Buranji, the history of Assam reissued by Asom Prakashan Parishad?\" answered Padmanath Gohain Baruah",
+      "why": "No article records a Lachit Borphukan play by him; the Phani Sarma page shows only a 1961 film of that name. Asamar Buranji is cited to Gohain Baruah in the Rangpur article, so the stem moved to that book.",
+      "source": "https://en.wikipedia.org/wiki/Rangpur,_Assam"
+    },
+    {
+      "q": 20,
+      "was": "\"Who is regarded as the father of Assamese grammar?\" answered Hemchandra Baruah",
+      "now": "\"Which Assamese scholar wrote the grammar Oxiomiya Byakoron in 1859?\" answered Hemchandra Baruah",
+      "why": "No article gives the title father of Assamese grammar. His page lists \"Oxiomiya Byakoron (Assamese grammar) (1859)\", which is now the question.",
+      "source": "https://en.wikipedia.org/wiki/Hemchandra_Barua"
+    },
+    {
+      "q": 22,
+      "was": "\"Who wrote the novel Sesa Basanta?\" answered Jogesh Das",
+      "now": "\"Which Assamese writer won the Sahitya Akademi Award in 1974 for the short story collection Ghulam?\" answered Saurabh Kumar Chaliha",
+      "why": "Sesa Basanta is in no article. Chaliha's page says he \"won the Sahitya Akademi Award in 1974 for his short story collection, Golam\".",
+      "source": "https://en.wikipedia.org/wiki/Saurabh_Kumar_Chaliha"
+    },
+    {
+      "q": 23,
+      "was": "\"Who wrote the influential essay collection Kotha Kobi?\" answered Saurabh Kumar Chaliha",
+      "now": "\"Which Assamese writer won the Jnanpith Award in 2000?\" answered Mamoni Raisom Goswami",
+      "why": "Kotha Kobi is in no article. The Mamoni Raisom Goswami page lists the Jnanpith Award of 2000, so the question moved to her and the options became writers.",
+      "source": "https://en.wikipedia.org/wiki/Mamoni_Raisom_Goswami"
+    },
+    {
+      "q": 24,
+      "was": "\"Who is known as the Silpi of Assamese music and wrote numerous Borgeets?\" answered Sankardeva",
+      "now": "\"The death anniversary of which Assamese artist on 17 January is observed as Silpi divas?\" answered Jyoti Prasad Agarwala",
+      "why": "The title Silpi for Sankardev is in no article, and the one page that uses the word is Jyoti Prasad's: \"His death day anniversary (17 January) is observed as Silpi divas\". The key moved to position 2.",
+      "source": "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Jyoti Prasad Agarwala",
+      "note": "\"*Karengar Ligiri (1930)\" in his plays",
+      "source": "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala"
+    },
+    {
+      "q": 1,
+      "answer": "Padmanath Gohain Baruah",
+      "note": "\"The first president of Asam Sahitya Sabha was Padmanath Gohain Baruah\"",
+      "source": "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha"
+    },
+    {
+      "q": 2,
+      "answer": "1917",
+      "note": "\"formation = 1917-12-26\"",
+      "source": "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha"
+    },
+    {
+      "q": 4,
+      "answer": "Birendra Kumar Bhattacharyya",
+      "note": "\"Mrityunjay (1979) - Jnanpith award winning novel\"",
+      "source": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya"
+    },
+    {
+      "q": 5,
+      "answer": "Raghunath Choudhary",
+      "note": "\"known as Bihogi Kobi (poet of birds)\"",
+      "source": "https://en.wikipedia.org/wiki/Raghunath_Choudhary"
+    },
+    {
+      "q": 7,
+      "answer": "Sankardeva",
+      "note": "\"He wrote four plays: Rukmini harana, Parijata harana, Keligopala and Kalidamana\"",
+      "source": "https://en.wikipedia.org/wiki/Sankardev"
+    },
+    {
+      "q": 11,
+      "answer": "Saurabh Kumar Chaliha",
+      "note": "\"Ashanta Electron (1962)\"",
+      "source": "https://en.wikipedia.org/wiki/Saurabh_Kumar_Chaliha"
+    },
+    {
+      "q": 14,
+      "answer": "Calcutta",
+      "note": "\"published from Calcutta in 1889\"",
+      "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+    },
+    {
+      "q": 18,
+      "answer": "Historical chronicle",
+      "note": "Darrang Raj Vamsavali cited as the manuscript chronicle of the Darrang and Koch rajas",
+      "source": "https://en.wikipedia.org/wiki/Koch_dynasty"
+    },
+    {
+      "q": 21,
+      "answer": "Sankardeva",
+      "note": "\"The invention of the Ankia Naat is usually attributed to ... Srimanta Sankardeva\"",
+      "source": "https://en.wikipedia.org/wiki/Ankia_Naat"
+    }
+  ],
+  "unverified": [
+    {
+      "q": 19,
+      "note": "Asamar Buranji rests on a book citation in the Rangpur article, not on a sentence about the book; the author is clear but the description is thin."
+    }
+  ]
+}

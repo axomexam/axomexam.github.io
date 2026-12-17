@@ -1,0 +1,48 @@
+{
+  "batch": 268,
+  "file": "data/mock-test/gk/assam-literature/set-13.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0). Three passes: two Assamese tautologies, one English tautology and two advisory flags, then the Q3 options that my own stem change had left pointing at a dynasty name",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0 after three stems that printed their own answer were rewritten",
+  "positions": "answer_positions.py -> PASS on arrival (A 7, B 6, C 7, D 5, run 3) and still PASS after one --rebalance (A 6, B 6, C 6, D 7, run 1)",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed; ten stems rewritten, twenty-six option texts changed)",
+  "dup": "dup_answers.py -> 50 duplicate groups across 221 files, none of them in this file",
+  "superlatives": "No superlative in this file; the one period claim, the peak under Ahom rule, was tied to the 1228 to 1826 span the article gives",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 4,
+    "fixed": 25,
+    "already_correct": 14,
+    "removed": 0,
+    "factual_wrong": 4,
+    "structural_fixes": 0,
+    "question_level_fixes": 11,
+    "explanation_rewrites": 25,
+    "total_corrections": 36,
+    "language_fixes": 0,
+    "rebalanced": 1,
+    "note": "Three questions printed their answer in the stem. Padshah Buranji and Koch Buranji have no article, and Charit Puthi does not either, so five questions were rebuilt on the Buranji page. The Mahabharata translation was Koch, by Naranarayan."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Buranji - 'state historical chronicles and manuscripts of the Ahom kingdom'; 'initially in the Ahom Language and from the 16th century additionally in the Assamese language'; Bhuyan table 1930 to 1937; 'Swarga Narayan Maharajar Akhyan ... dated 1526'; 'Southeast Asian traditions'; 'The prose of the Buranjis is a standardized literary prose'; Mughal chronicles list; Haliram 1829",
+    "https://en.wikipedia.org/wiki/Tungkhungia_Buranji - 'records of Tungkhungia Ahom kings mainly from the reign of Rajeswar Singha to Kamaleswar Singha, (1751-1806)'",
+    "https://en.wikipedia.org/wiki/Tripura_Buranji - 'diplomatic contacts between the Ahom kingdom and the Tripura Kingdom between 1709 and 1715'; 'written in 1724 by ... Ratna Kandali Sarma Kataki and Arjun Das Bairagi'; Kachari Buranji among official reports",
+    "https://en.wikipedia.org/wiki/Sivasagar - 'formerly known as Rangpur, was the capital of the Ahom Kingdom from 1699 to 1788'",
+    "https://en.wikipedia.org/wiki/Nara_Narayan - 'employed eminent scholars and poets to translate the Bhagavad Gita, the Puranas, and the Mahabharata into Assamese'",
+    "https://en.wikipedia.org/wiki/Dimbeswar_Neog - works on Assamese literature and criticism",
+    "https://en.wikipedia.org/wiki/Sankardev - 'Purnanga Katha Gurucharita'"
+  ],
+  "verification": {
+    "method": "The Buranji page was read in full because it carries the Bhuyan table, the language history and the 1526 manuscript. Each named buranji was then checked on its own page where one exists.",
+    "unverified": 0,
+    "contested": 0,
+    "detail": "audit/report-batch-268.md",
+    "open_items": [
+      "Padshah Buranji, Koch Buranji, Charit Puthi, Kachari Buranji, Assam Buranji, Deodhai Buranji and Guru Charit Katha have no article of their own.",
+      "Charit literature has no article, so its period cannot be asked.",
+      "Patching lesson repeated from batch 266: Q3 kept dynasty options after the stem moved to chronicles, and only the answer print caught it."
+    ]
+  }
+}

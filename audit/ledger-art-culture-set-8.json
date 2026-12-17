@@ -1,0 +1,51 @@
+{
+  "batch": 242,
+  "file": "data/mock-test/gk/art-culture/set-8.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0) after two rounds. The file arrived with 24 of 25 failing on explanation codes, and LANG.as_non_ascii_digits fired on an Assamese 1979 I wrote myself, which was corrected to ASCII digits",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0 after the Q11 stem was rewritten; A was 1 at the start because the answer Jonaki was printed in the stem",
+  "positions": "answer_positions.py -> PASS twice after --rebalance (A 6/24%, B 7/28%, C 6/24%, D 6/24%, run 1). The file arrived at A 18/72%, B 7, C 0, D 0 with a run of 8",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed; option texts changed on Q0, Q5 and Q7)",
+  "dup": "dup_answers.py -> no group touches this file",
+  "superlatives": "Three superlative or title claims failed: the Kirtana Ghosha as oldest, Rasaraj for Bezbaroa, Kaviraj for Hemchandra Goswami. The 600-year style checks were not needed here.",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 8,
+    "fixed": 25,
+    "already_correct": 17,
+    "removed": 0,
+    "factual_wrong": 8,
+    "structural_fixes": 0,
+    "question_level_fixes": 8,
+    "explanation_rewrites": 25,
+    "total_corrections": 33,
+    "language_fixes": 1,
+    "rebalanced": 1,
+    "note": "The heaviest set so far: one wrong language, one wrong author, two unsourced titles, one double-answer Jnanpith question, one circular script question and one answer printed in the stem. All 25 explanations restated their answers and the file was serialised non-canonically at 72% A."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kirtan_Ghosha - 'a collection of poetical works, primarily composed by the medieval saint Srimanta Sankardev in the Brajavali language'",
+    "https://en.wikipedia.org/wiki/Gunamala - 'a scripture written by Sankardev within one night at the request of Koch king Nara Narayan in 1552'",
+    "https://en.wikipedia.org/wiki/Saptakanda_Ramayana - '| author = Madhava Kandali'; 'the 14th century Assamese version of the Ramayana attributed to the famous Assamese poet Madhava Kandali'",
+    "https://en.wikipedia.org/wiki/Jonaki_(magazine) - '| publisher = Chandra Kumar Agarwala'; '| first_issue = 9 February 1889'",
+    "https://en.wikipedia.org/wiki/Hemchandra_Goswami - 'fourth president of the Asom Sahitya Sabha in 1920 held at Tezpur'",
+    "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah - 'Bhanumati (novel) (1890), the first Assamese novel'",
+    "https://en.wikipedia.org/wiki/Orunodoi - 'the first Assamese-language magazine published monthly from Sibsagar, Assam, in 1846'",
+    "https://en.wikipedia.org/wiki/Raghunath_Choudhary - 'known as Bihogi Kobi (poet of birds)'",
+    "https://en.wikipedia.org/wiki/Assamese_language - 'designated as a classical Indian language ... on 3 October 2024'",
+    "https://en.wikipedia.org/wiki/Assamese_alphabet - 'Bengali-Assamese script'; 'Eastern Nagari'",
+    "https://en.wikipedia.org/wiki/Barpeta_Satra - 'established by vaishnavite saint Madhabdev in 1505 shakabda (1583 AD)'",
+    "https://en.wikipedia.org/wiki/Jnanpith_Award - Assamese winners Nilamani Phookan and Birendra Kumar Bhattacharya (1979, Mrityunjay)"
+  ],
+  "verification": {
+    "method": "Every literature claim was checked against the article for the work or the writer, which is how the Brajavali language and the Madhava Kandali authorship surfaced.",
+    "unverified": 0,
+    "contested": 0,
+    "detail": "audit/report-batch-242.md",
+    "open_items": [
+      "Q13's option spells the saint Madhavdev while the Barpeta Satra article spells him Madhabdev; both are used in Assam, and the explanation now uses the option's spelling."
+    ]
+  }
+}

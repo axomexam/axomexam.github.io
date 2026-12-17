@@ -1,0 +1,183 @@
+{
+  "batch": 255,
+  "file": "data/mock-test/gk/assam-history/set-12.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Dynasty lists were read from the infoboxes, which name the first and last ruler of each line, and every Koch and Baro-Bhuyan claim was checked against the article for that person or polity.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 22,
+    "definitional_or_general": 0,
+    "no_source_found": 2,
+    "corrected": 3,
+    "contested": 0,
+    "note": "The last Mlechchha king was wrong: Vanamala ruled in the 830s and the line ended with Tyagasimha around 900. The Pala land-grant question named a king no article credits with grants, so it was rebuilt around Ratnapala's grants. The superlative 'greatest Koch king' was replaced with the dates the source gives."
+  },
+  "corrected": [
+    {
+      "q": 0,
+      "was": "\"Who was the last notable king of the Mlechchha dynasty?\" answered Vanamala",
+      "now": "same stem, answered Tyagasimha",
+      "why": "The Mlechchha infobox lists Salasthamba, Harjjaravarman and then Tyagasimha of c. 890 to 900, and the dynasty is dated c. 650 to 900. Vanamala ruled in 832 to 855, before the last ruler, so the key moved to Tyagasimha.",
+      "source": "https://en.wikipedia.org/wiki/Mlechchha_dynasty"
+    },
+    {
+      "q": 5,
+      "was": "\"Which Pala king of Kamarupa is noted for issuing land grants recorded in copper plate inscriptions?\" answered Indrapala",
+      "now": "\"Which Pala king's grants give the list of twenty-one rulers from Salastambha onward?\" answered Ratnapala",
+      "why": "The Pala article does not credit Indrapala with grants. The Mlechchha article does say \"The grants of Ratnapala give the list of 21 kings from Salastambha to his line\", so the option text was changed to Ratnapala and the stem now asks that.",
+      "source": "https://en.wikipedia.org/wiki/Mlechchha_dynasty"
+    },
+    {
+      "q": 18,
+      "was": "\"The greatest Koch king, Naranarayan, was the son of whom?\"",
+      "now": "\"Koch king Naranarayan, who ruled from 1540 to 1587, was the son of whom?\"",
+      "why": "No article calls Naranarayan the greatest Koch king. The Kamakhya Temple article dates Nara Narayan to 1540 to 1587 and calls him the son of Viswa Singha, so the superlative was dropped for a date the source gives.",
+      "source": "https://en.wikipedia.org/wiki/Kamakhya_Temple"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 1,
+      "answer": "Twenty-one",
+      "note": "\"there were twenty one rulers in this dynasty, but the line is obscure\"",
+      "source": "https://en.wikipedia.org/wiki/Mlechchha_dynasty"
+    },
+    {
+      "q": 2,
+      "answer": "The Varman dynasty",
+      "note": "\"The Hindu orthodoxy drew their lineage from the earlier Varman dynasty and thus ultimately from Narakasura\"",
+      "source": "https://en.wikipedia.org/wiki/Pala_dynasty_(Kamarupa)"
+    },
+    {
+      "q": 3,
+      "answer": "Brahmapala",
+      "note": "The article heads the dynasty as that of Brahmapala and lists him first",
+      "source": "https://en.wikipedia.org/wiki/Pala_dynasty_(Kamarupa)"
+    },
+    {
+      "q": 4,
+      "answer": "Bengal and Bihar",
+      "note": "\"Like the Pala Empire of Bengal, the first ruler in this dynasty was elected\"",
+      "source": "https://en.wikipedia.org/wiki/Pala_dynasty_(Kamarupa)"
+    },
+    {
+      "q": 6,
+      "answer": "Jaya Pala",
+      "note": "\"| leader7 = Jaya Pala\"; \"Jaya Pala (1075-1100)\"",
+      "source": "https://en.wikipedia.org/wiki/Pala_dynasty_(Kamarupa)"
+    },
+    {
+      "q": 7,
+      "answer": "Kamata kingdom",
+      "note": "\"emerged in western Kamarupa probably when Sandhya ... moved his capital west\"",
+      "source": "https://en.wikipedia.org/wiki/Kamata_Kingdom"
+    },
+    {
+      "q": 8,
+      "answer": "Sandhya",
+      "note": "\"Sandhya, a ruler of Kamarupanagara, moved his capital west to Kamatapur sometime after 1257 CE\"",
+      "source": "https://en.wikipedia.org/wiki/Kamata_Kingdom"
+    },
+    {
+      "q": 9,
+      "answer": "Kamateswara",
+      "note": "\"Sandhya styled himself Kamateswara and the kingdom came to be known as Kamata\"",
+      "source": "https://en.wikipedia.org/wiki/Kamata_Kingdom"
+    },
+    {
+      "q": 10,
+      "answer": "Kamatapur",
+      "note": "\"| capital = Kamarupanagara ... Kamatapur (present-day Gosanimari)\"",
+      "source": "https://en.wikipedia.org/wiki/Kamata_Kingdom"
+    },
+    {
+      "q": 11,
+      "answer": "Kamata kingdom",
+      "note": "Khen infobox \"| capital = Kamatapur\"; \"|p1 = Kamata Kingdom\"",
+      "source": "https://en.wikipedia.org/wiki/Khen_dynasty"
+    },
+    {
+      "q": 12,
+      "answer": "Alauddin Husain Shah of Bengal",
+      "note": "\"the last rulers were the Khens, who were later displaced in 1498 by Alauddin Hussain Shah\"",
+      "source": "https://en.wikipedia.org/wiki/Kamata_Kingdom"
+    },
+    {
+      "q": 13,
+      "answer": "A confederacy of soldier-landowners",
+      "note": "\"confederacies of soldier-landowners in Assam and Bengal\"",
+      "source": "https://en.wikipedia.org/wiki/Baro-Bhuyan"
+    },
+    {
+      "q": 14,
+      "answer": "Ghiyasuddin Iwaj Shah",
+      "note": "\"they resisted the invasion of Ghiyasuddin Iwaj Shah\"",
+      "source": "https://en.wikipedia.org/wiki/Baro-Bhuyan"
+    },
+    {
+      "q": 15,
+      "answer": "Arimatta",
+      "note": "\"sometimes usurped state power (Arimatta in the 14th century)\"",
+      "source": "https://en.wikipedia.org/wiki/Baro-Bhuyan"
+    },
+    {
+      "q": 16,
+      "answer": "The Baro-Bhuyan confederacy",
+      "note": "\"The dynasty came to power by overthrowing the Baro-Bhuyans of the region\"",
+      "source": "https://en.wikipedia.org/wiki/Koch_dynasty"
+    },
+    {
+      "q": 17,
+      "answer": "1515",
+      "note": "\"In 1515, Biswa Singha removed the Baro-Bhuyan confederacy and established the Koch dynasty\"",
+      "source": "https://en.wikipedia.org/wiki/Kamata_Kingdom"
+    },
+    {
+      "q": 19,
+      "answer": "Naranarayan",
+      "note": "Chilarai served Nara Narayan as commander-in-chief and was his brother",
+      "source": "https://en.wikipedia.org/wiki/Chilarai"
+    },
+    {
+      "q": 20,
+      "answer": "A kite (chila)",
+      "note": "\"his troop movements were as fast as a chila (kite/Eagle)\"",
+      "source": "https://en.wikipedia.org/wiki/Chilarai"
+    },
+    {
+      "q": 21,
+      "answer": "Sukladhwaj",
+      "note": "\"| birth_name = Sukladhwaja\"; nickname \"Chilarai or Kite Prince\"",
+      "source": "https://en.wikipedia.org/wiki/Chilarai"
+    },
+    {
+      "q": 22,
+      "answer": "Naranarayan",
+      "note": "The temple was rebuilt by Naranarayan, completed in 1565",
+      "source": "https://en.wikipedia.org/wiki/Kamakhya_Temple"
+    },
+    {
+      "q": 23,
+      "answer": "Koch Bihar and Koch Hajo",
+      "note": "\"two antagonistic branches Koch Bihar and Koch Hajo\"",
+      "source": "https://en.wikipedia.org/wiki/Koch_dynasty"
+    },
+    {
+      "q": 24,
+      "answer": "The Ahom kingdom",
+      "note": "\"the Koch Hajo branch broke up into various sub-branches under the Ahom kingdom\"",
+      "source": "https://en.wikipedia.org/wiki/Koch_Hajo"
+    }
+  ],
+  "unverified": [
+    {
+      "q": 5,
+      "note": "Indrapala is not credited with copper-plate grants in the article; Ratnapala is."
+    },
+    {
+      "q": 18,
+      "note": "Naranarayan is not called the greatest Koch king in any article."
+    }
+  ]
+}

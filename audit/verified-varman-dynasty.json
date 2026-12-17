@@ -1,0 +1,344 @@
+{
+  "batch": 233,
+  "file": "data/content/gk/varman-dynasty.json",
+  "questions": 50,
+  "verified_on": "2026-12-16",
+  "method": "The Varman dynasty article carries the king list, the reign dates, the capital and the Gupta relationship, and it settled most of the file. Pushyavarman, Bhaskaravarman, Narayanavarman and the two copperplate articles settled the Asvamedha, the seal, the grants and the epithets.",
+  "counts": {
+    "high_risk_answers": 50,
+    "confirmed_by_source": 32,
+    "definitional_or_general": 2,
+    "no_source_found": 0,
+    "corrected": 18,
+    "contested": 1,
+    "note": "Eighteen answers were wrong or unsupported, which is the worst rate in the last twenty batches. Six were plain errors: the Asvamedha performers, Mahasenagupta's name, the Maharajadhiraja claim in two questions, Pushyavarman's non-existent inscriptions and the dynasty's end. The rest were claims the articles never make, such as a golden age, a Gupta marriage alliance, Narayanavarman as a Vishnu or goddess devotee, a Nagaon copperplate and an administrative-system description. Each was replaced with the fact the article does carry."
+  },
+  "corrected": [
+    {
+      "q": 8,
+      "was": "\"Mahendravarman and Narayanavarman\" performed the Asvamedha",
+      "now": "Balavarman",
+      "why": "The Pushyavarman article says \"Samudra Gupta fought and defeated Samudravarman's son Balavarman, in connection with his performance of the Asvamedha sacrifice\", as recounted in the Dubi plates. No article names Mahendravarman and Narayanavarman as Asvamedha performers.",
+      "source": "https://en.wikipedia.org/wiki/Pushyavarman"
+    },
+    {
+      "q": 21,
+      "was": "Bhaskaravarman had the title Maharajadhiraja",
+      "now": "Mahendravarman first assumed it",
+      "why": "\"Nothing much is known directly about the initial kings till the sixth king, Mahendravarman, who established a rock temple and assumed the title of Maharajadhiraja (king-of-kings) in the last quarter of the fifth century\".",
+      "source": "https://en.wikipedia.org/wiki/Varman_dynasty"
+    },
+    {
+      "q": 30,
+      "was": "The dynasty ended with the death of Bhaskaravarman",
+      "now": "Avantivarman ruled briefly after him",
+      "why": "The king list adds Avantivarman for 650-655: \"there are indirect evidence of a king who ruled for a short period after Bhaskaravarman, but was ousted by Salasthamba\".",
+      "source": "https://en.wikipedia.org/wiki/Varman_dynasty"
+    },
+    {
+      "q": 33,
+      "was": "Which Buddhist institution did Bhaskaravarman support",
+      "now": "Whose clay seal was found at Nalanda",
+      "why": "\"A clay seal bearing his name was found at Nalanda\". The support claim is an inference; the seal is the source.",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 36,
+      "was": "Pushyavarman performed the Asvamedha according to the Dubi plate",
+      "now": "The Nidhanpur plate records a grant to more than two hundred Brahmanas",
+      "why": "Pushyavarman left no inscription, and the Dubi plate records Balavarman's Asvamedha, not Pushyavarman's. \"It records land grants to more than two hundred vaidika brahmanas belonging to 56 gotras\".",
+      "source": "https://en.wikipedia.org/wiki/Nidhanpur_copperplate_inscription"
+    },
+    {
+      "q": 41,
+      "was": "Bhaskaravarman had the title Maharajadhiraja",
+      "now": "Maharajadhiraja is the dynasty's ruling title",
+      "why": "The infobox gives \"title_leader = Maharajadhiraja\", and the article credits Mahendravarman with assuming it first, so the question now asks for the title rather than for a king.",
+      "source": "https://en.wikipedia.org/wiki/Varman_dynasty"
+    },
+    {
+      "q": 46,
+      "was": "Pushyavarman used the title Maharajadhiraja in early inscriptions",
+      "now": "The dynastic line first appears in the Dubi and Nidhanpur plates",
+      "why": "\"The dynastic line from Pushyavarman first appear in the 7th century, in Dubi and Nidhanpur copperplate inscriptions issued by Bhaskaravarman ... and not earlier in any inscription from his ancestors\". Pushyavarman has no inscription of his own.",
+      "source": "https://en.wikipedia.org/wiki/Varman_dynasty"
+    },
+    {
+      "q": 25,
+      "was": "Defeated by the Gauda king Mahasena",
+      "now": "Defeated by Mahasenagupta",
+      "why": "\"As per the Apsad Inscription of Adityasen, Susthivarman was defeated by Mahasengupta on the bank of Lauhitya\". Mahasenagupta was a Later Gupta, not a Gauda king.",
+      "source": "https://en.wikipedia.org/wiki/Varman_dynasty"
+    },
+    {
+      "q": 24,
+      "was": "The Nagaon copper plate belongs to Bhaskaravarman",
+      "now": "The Nidhanpur grant lay in Chandrapuri vishaya, Sylhet",
+      "why": "No article mentions a Nagaon plate. The Nidhanpur grant \"in Candrapuri vishaya (district) located in somewhere of present Sylhet district in Bangladesh\".",
+      "source": "https://en.wikipedia.org/wiki/Nidhanpur_copperplate_inscription"
+    },
+    {
+      "q": 28,
+      "was": "The Harshacharita describes Bhaskaravarman's wealth and power",
+      "now": "The Harshacharita is a source for the dynastic line",
+      "why": "\"The dynastic line from Pushyavarman first appear in the 7th century, in the Dubi and Nidhanpur copperplate inscriptions ... and in the Harshacharita\". The wealth and power claim is not in the article.",
+      "source": "https://en.wikipedia.org/wiki/Varman_dynasty"
+    },
+    {
+      "q": 29,
+      "was": "Narayanavarman was a devotee of the goddess",
+      "now": "Narayanavarman was, like Janaka, versed in the knowledge of the self",
+      "why": "\"According to the Nidhanpur inscription, Ganapativarman was generous in his gifts while Narayanavarman was, like king Janaka, deeply versed in the knowledge of the self\".",
+      "source": "https://en.wikipedia.org/wiki/Narayanavarman"
+    },
+    {
+      "q": 45,
+      "was": "Narayanavarman was a devotee of Vishnu",
+      "now": "Ganapativarman was praised for generosity in gifts",
+      "why": "Same Nidhanpur line. No article says Narayanavarman was a Vishnu devotee.",
+      "source": "https://en.wikipedia.org/wiki/Narayanavarman"
+    },
+    {
+      "q": 35,
+      "was": "The Varman period was the golden age of Kamarupa",
+      "now": "The Varman dynasty was the first historical dynasty of Kamarupa",
+      "why": "\"The Varman dynasty (350-650) was the first historical dynasty of the Kamarupa kingdom\". No article calls the period a golden age.",
+      "source": "https://en.wikipedia.org/wiki/Varman_dynasty"
+    },
+    {
+      "q": 37,
+      "was": "The administration was the Brahmanical system with a strong monarchy",
+      "now": "Kamarupa at its height covered the Brahmaputra valley and beyond",
+      "why": "\"Kamarupa at its height covered the entire Brahmaputra Valley, parts of North Bengal, Bhutan and northern part of Bangladesh, and at times portions of West Bengal and Bihar\".",
+      "source": "https://en.wikipedia.org/wiki/Kamarupa"
+    },
+    {
+      "q": 42,
+      "was": "Relations with the Gupta empire through marriage",
+      "now": "The names match Samudragupta and his queen Dattadevi",
+      "why": "\"The resemblance between the names of Pushyavarman's son, Samudravarman, and daughter-in-law, DattadevI, on the one hand and those of Gupta emperor Samudragupta and his queen Dattadevl on the other may not be accidental\". No marriage alliance is stated.",
+      "source": "https://en.wikipedia.org/wiki/Varman_dynasty"
+    },
+    {
+      "q": 3,
+      "was": "Pushyavarman emerged during the decline of the Gupta empire",
+      "now": "The Varman dynasty arose when the Gupta empire dominated north India",
+      "why": "Pushyavarman was \"a contemporary of Samudragupta\", the Gupta emperor at his height, and \"the earlier Varmans were subordinates of the Gupta Empire\". A decline is not the setting the article gives.",
+      "source": "https://en.wikipedia.org/wiki/Varman_dynasty"
+    },
+    {
+      "q": 10,
+      "was": "Bhaskaravarman was the greatest king",
+      "now": "The Varmans rose to importance during his reign",
+      "why": "\"especially during the reign of Bhaskaravarman when the Varmans was ascending to one of the important powers in north India\". A superlative is replaced by the sourced claim.",
+      "source": "https://en.wikipedia.org/wiki/Kamarupa"
+    },
+    {
+      "q": 39,
+      "was": "The last Varman king was Bhaskaravarman",
+      "now": "Bhaskaravarman was the last great ruler",
+      "why": "Because Avantivarman is listed for 650-655, \"last king\" is contested; \"last great ruler\" is the sourced reading.",
+      "source": "https://en.wikipedia.org/wiki/Varman_dynasty"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Pushyavarman founded the dynasty",
+      "note": "\"It was established by Pushyavarman, a contemporary of Samudragupta\"",
+      "source": "https://en.wikipedia.org/wiki/Varman_dynasty"
+    },
+    {
+      "q": 1,
+      "answer": "c. 350 AD",
+      "note": "\"| year_start = 350 CE\"; king list 350-374",
+      "source": "https://en.wikipedia.org/wiki/Varman_dynasty"
+    },
+    {
+      "q": 2,
+      "answer": "About 300 years",
+      "note": "\"The Varman dynasty (350-650)\"",
+      "source": "https://en.wikipedia.org/wiki/Varman_dynasty"
+    },
+    {
+      "q": 4,
+      "answer": "Samudragupta",
+      "note": "Allahabad pillar inscription of Samudragupta carries the name Kamarupa",
+      "source": "https://en.wikipedia.org/wiki/Varman_dynasty"
+    },
+    {
+      "q": 5,
+      "answer": "Samudravarman succeeded Pushyavarman",
+      "note": "\"| 2 || 374-398 || Samudravarman || son of Pushyavarman\"",
+      "source": "https://en.wikipedia.org/wiki/Varman_dynasty"
+    },
+    {
+      "q": 6,
+      "answer": "Dattadevi",
+      "note": "Same row, queen Dattadevi",
+      "source": "https://en.wikipedia.org/wiki/Varman_dynasty"
+    },
+    {
+      "q": 7,
+      "answer": "The earlier Varmans were Gupta subordinates",
+      "note": "\"The earlier Varmans were subordinates of the Gupta Empire\"",
+      "source": "https://en.wikipedia.org/wiki/Varman_dynasty"
+    },
+    {
+      "q": 9,
+      "answer": "Pragjyotishpura was the capital",
+      "note": "\"| capital = Pragjyotishpura\"",
+      "source": "https://en.wikipedia.org/wiki/Varman_dynasty"
+    },
+    {
+      "q": 11,
+      "answer": "Bhaskaravarman 600-650",
+      "note": "\"| 13 || 600-650 || Bhaskaravarman\"",
+      "source": "https://en.wikipedia.org/wiki/Varman_dynasty"
+    },
+    {
+      "q": 12,
+      "answer": "Contemporary of Harshavardhana",
+      "note": "\"allied with Harshavardhana of Thaneswar\"",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 13,
+      "answer": "Allied against Sasanka of Gauda",
+      "note": "\"a conflict against Kingdom of Gauda and East Malwa\"",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 14,
+      "answer": "Sasanka killed Harsha elder brother",
+      "note": "\"After Shashanka killed Harshavardhana's brother and successor, Rajyavardhana\"",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 15,
+      "answer": "Envoy Hangsavega",
+      "note": "\"Bhaskaravarman sent an envoy, Hangsavega, to Thaneswar to form an alliance\"",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 16,
+      "answer": "Xuanzang visited",
+      "note": "\"Chinese accounts describe diplomatic exchanges with Harshavardhana's court\"",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 17,
+      "answer": "Patronised Buddhism though a Brahmana",
+      "note": "\"patronized Buddhism, although he was not a Buddhist himself\"",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 18,
+      "answer": "Nalanda contacts",
+      "note": "\"It is likely that both Harsha and Bhaskaravarman traveled from Rajmahal to Kanauj, specifically to visit the university of Nalanda\"",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 19,
+      "answer": "Nidhanpur is a renewal by Bhaskaravarman",
+      "note": "\"is a renewal of a land grant to Brahmins ... originally settled by the king's great-great-grandfather Bhutivarman\"",
+      "source": "https://en.wikipedia.org/wiki/Nidhanpur_copperplate_inscription"
+    },
+    {
+      "q": 20,
+      "answer": "Bhutivarman made the original grant",
+      "note": "Same sentence",
+      "source": "https://en.wikipedia.org/wiki/Nidhanpur_copperplate_inscription"
+    },
+    {
+      "q": 22,
+      "answer": "Asvamedha strengthened rule",
+      "note": "Balavarman's Asvamedha in the Dubi plates",
+      "source": "https://en.wikipedia.org/wiki/Pushyavarman"
+    },
+    {
+      "q": 23,
+      "answer": "Dubi plate of Bhaskaravarman",
+      "note": "\"the inscriptions of a grant issued by Bhaskaravarman\"",
+      "source": "https://en.wikipedia.org/wiki/Dubi_copperplate_inscription"
+    },
+    {
+      "q": 26,
+      "answer": "Supratisthitavarman then Bhaskaravarman",
+      "note": "King list rows 12 and 13",
+      "source": "https://en.wikipedia.org/wiki/Varman_dynasty"
+    },
+    {
+      "q": 27,
+      "answer": "Son of Susthitavarman",
+      "note": "\"He restored Varman rule after his father, Susthitavarman, was defeated\"",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 31,
+      "answer": "Salastambha founded the Mlechchha line",
+      "note": "\"overthrown by Salastambha\"",
+      "source": "https://en.wikipedia.org/wiki/Varman_dynasty"
+    },
+    {
+      "q": 32,
+      "answer": "Brahmanism dominant",
+      "note": "Xuanzang calls him a Brahmana by caste",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 34,
+      "answer": "Grants to Brahmans",
+      "note": "\"more than two hundred vaidika brahmanas belonging to 56 gotras\"",
+      "source": "https://en.wikipedia.org/wiki/Nidhanpur_copperplate_inscription"
+    },
+    {
+      "q": 38,
+      "answer": "Karatoya western boundary",
+      "note": "\"the traditional boundary of Kamarupa is held by scholars to be - Karatoya River in the west\"",
+      "source": "https://en.wikipedia.org/wiki/Kamarupa"
+    },
+    {
+      "q": 40,
+      "answer": "King of Kamarupa",
+      "note": "\"| succession = King of Kamarupa\"",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 43,
+      "answer": "Xuanzang during Bhaskaravarman",
+      "note": "Same as Q16",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 44,
+      "answer": "Both Brahmanism and Buddhism",
+      "note": "Patronised Buddhism while a Brahmana",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 47,
+      "answer": "Kamarupa or Pragjyotisha",
+      "note": "\"also called Pragjyotisha or Pragjyotisha-Kamarupa\"",
+      "source": "https://en.wikipedia.org/wiki/Kamarupa"
+    },
+    {
+      "q": 48,
+      "answer": "Mlechchha dynasty followed",
+      "note": "\"overthrown by Salastamba, a man of Mleccha ... origin\"",
+      "source": "https://en.wikipedia.org/wiki/Varman_dynasty"
+    },
+    {
+      "q": 49,
+      "answer": "Naraka",
+      "note": "\"Bhaskaravarman ... was the first Kamarupa king to claim descent from Narakasura, Bhagadatta, and Vajradatta\"",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    }
+  ],
+  "unverified": [
+    {
+      "q": 39,
+      "note": "Avantivarman is listed for 650-655 on indirect evidence, so the identity of the last Varman king is contested. The question now asks for the last great ruler."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "batch": 236,
+  "file": "data/mock-test/gk/art-culture/set-2.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0; all 25 failed at the start on explanation codes)",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> PASS twice without rebalancing (A 4/16%, B 7/28%, C 8/32%, D 6/24%, run 3)",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed)",
+  "dup": "dup_answers.py -> no group touches this file",
+  "superlatives": "Two superlatives were tested. Joysagar is India's largest man-made tank according to the Rudra Singha article, so the stem was raised to that. Kaziranga's rhino claim rests on over 70% of the species living at that one site.",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 2,
+    "fixed": 25,
+    "already_correct": 23,
+    "removed": 0,
+    "factual_wrong": 2,
+    "structural_fixes": 0,
+    "question_level_fixes": 2,
+    "explanation_rewrites": 25,
+    "total_corrections": 27,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "note": "Two unsourced stem claims, the Khajuraho of Assam epithet and an understated Joysagar claim, were replaced with the sourced statements. All 25 answers were correct and all 25 explanations restated their answers."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Rang_Ghar - 'Ranghar is said to be one of the oldest surviving amphitheaters in Asia ... first constructed during the reign of Swargadeo Rudra Singha with bamboo and wood'",
+    "https://en.wikipedia.org/wiki/Talatal_Ghar - 'It had 2 tunnels and 3 underground floors'; seven storeys, three sealed in the British era",
+    "https://en.wikipedia.org/wiki/Kamakhya_Temple - '| location = Nilachal Hill, Guwahati'; '| festival = Ambubachi Mela'",
+    "https://en.wikipedia.org/wiki/Sivasagar_Sivadol - 'the temples were built in 1734 by Bar Raja Ambika, queen of Ahom king Swargadeo Siva Singha'",
+    "https://en.wikipedia.org/wiki/Rudra_Singha - 'he dug the Joysagar Tank, India's largest man-made tank covering an area of 318 acres'",
+    "https://en.wikipedia.org/wiki/Charaideo - 'famous for its vast collection of maidams (tumuli) which are the burial mounds of the ruling Ahom kings'; UNESCO World Heritage Site",
+    "https://en.wikipedia.org/wiki/Umananda_Temple - 'a Shiva temple located on the Umananda Island (Peacock Island)'",
+    "https://en.wikipedia.org/wiki/Madan_Kamdev - 'Archaeological site in Kamrup, Assam'; 'Uma Maheshwar's embraced idols, carved on the stones of medieval temples'",
+    "https://en.wikipedia.org/wiki/Hajo - 'The Garurachal hill in Hajo is the site of a Muslim tomb and mosque - Powa Makkah'",
+    "https://en.wikipedia.org/wiki/Sri_Surya_Pahar - '| location = Goalpara, Assam'; rock-cut Shiva lingas, stupas and Hindu, Buddhist and Jain deities",
+    "https://en.wikipedia.org/wiki/Indian_rhinoceros - 'over 70% of its population occurs at a single site, Kaziranga National Park'",
+    "https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora - '| creator = Krishna I (756-773 CE), Rashtrakuta Empire'",
+    "https://en.wikipedia.org/wiki/Brihadisvara_Temple - 'Rajaraja I, who built the temple over 1003-1010 CE'",
+    "https://en.wikipedia.org/wiki/Gol_Gumbaz - 'the tomb Muhammad Adil Shah built for himself before he died in 1656'; whispering gallery",
+    "https://en.wikipedia.org/wiki/Jantar_Mantar,_Jaipur - 'a collection of 19 astronomical instruments built by the Rajput king Sawai Jai Singh, the founder of Jaipur'"
+  ],
+  "verification": {
+    "method": "Every Assam question was checked against the article for that monument rather than a general Assam page, which is what caught the Khajuraho epithet.",
+    "unverified": 0,
+    "contested": 0,
+    "detail": "audit/report-batch-236.md",
+    "open_items": [
+      "Q11's purpose (watching sports and entertainment) rests on the Rang Ghar being catalogued as a sports venue rather than on an explicit sentence; it is recorded as sourced by that catalogue line."
+    ]
+  }
+}
