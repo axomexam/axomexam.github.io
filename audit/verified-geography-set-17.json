@@ -1,0 +1,259 @@
+{
+  "batch": 309,
+  "file": "data/mock-test/gk/geography/set-17.json",
+  "questions": 25,
+  "verified_on": "2026-12-17",
+  "mode": "strict",
+  "method": "Districts of Assam. No wrong key, but seven defects: two claims were stated more strongly than the sources allow, three rested on facts no page states (a Bhutan border, a 'Tea Capital' title, 'western Assam'), and two were structural.",
+  "index_note": "q values are 0-based question indices, matching verified_coverage.py",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 25,
+    "single_source": 0,
+    "no_source_found": 0,
+    "wrong_key": 0,
+    "unsourced_claim": 3,
+    "wrong_figure": 0,
+    "structural": 2,
+    "over_claim": 2,
+    "option_replaced": 1
+  },
+  "corrected": [
+    {
+      "q": 2,
+      "kind": "over_claim",
+      "was": "'Which is the smallest district of Assam by area?' keyed to Kamrup Metropolitan",
+      "now": "'Which of these districts of Assam is the smallest by area?'",
+      "source": "https://en.wikipedia.org/wiki/South_Salmara-Mankachar_district",
+      "quote": "area_total_km2 = 568",
+      "also": "https://en.wikipedia.org/wiki/Majuli_district — area_total_km2 = 880; https://en.wikipedia.org/wiki/Kamrup_Metropolitan_district — area_total_km2 = 1527.84",
+      "why": "Kamrup Metropolitan is the smallest of the four options but not of Assam: South Salmara-Mankachar covers 568 sq km and Majuli 880."
+    },
+    {
+      "q": 3,
+      "kind": "over_claim",
+      "was": "'Which district has the highest population?' keyed to Nagaon",
+      "now": "'Which district of Assam had the highest population in the 2011 census?'",
+      "source": "https://en.wikipedia.org/wiki/Nagaon_district",
+      "quote": "At the time of the 2011 census it was the most populous district in Assam, before Hojai district was split from it in 2016.",
+      "why": "The source ties the ranking to 2011; the stem now says so."
+    },
+    {
+      "q": 4,
+      "kind": "structural (answer in stem)",
+      "was": "'The Karbi Anglong district is predominantly inhabited by which community?' keyed to Karbi",
+      "now": "'The hill district whose headquarters is Diphu is mainly inhabited by which community?'",
+      "source": "https://en.wikipedia.org/wiki/Karbi_Anglong_district",
+      "quote": "\"Karbi Anglong\" is derived from the Karbi language. Karbi is the name of the indigenous tribe living in and around the region. ... The district headquarters is in Diphu.",
+      "why": "The old stem printed its own answer; crosscheck rule A clears."
+    },
+    {
+      "q": 9,
+      "kind": "unsourced_claim",
+      "was": "'Which district shares a border with Bhutan?' keyed to Chirang",
+      "now": "'Which of these districts is part of the Bodoland Territorial Region?' keyed to Chirang",
+      "source": "https://en.wikipedia.org/wiki/Bodoland_Territorial_Region",
+      "quote": "It is made up of five districts ... Kokrajhar ... Chirang ... Baksa ... Tamulpur ... Udalguri",
+      "why": "No article says Chirang borders Bhutan; the BTR table lists Chirang plainly, and it is the only BTR district among the options."
+    },
+    {
+      "q": 14,
+      "kind": "unsourced_claim",
+      "was": "'Which district is known as the Tea Capital of India?' keyed to Dibrugarh",
+      "now": "'Which district of Assam has the world's largest area under tea gardens?'",
+      "source": "https://en.wikipedia.org/wiki/Dibrugarh_district",
+      "quote": "Dibrugarh has the world's largest area covered by tea gardens. The entire district is surrounded by tea plantations and has tea factories.",
+      "why": "'Tea Capital' is a popular label no page uses; the tea-garden record is stated outright."
+    },
+    {
+      "q": 16,
+      "kind": "unsourced_claim",
+      "was": "'The BTR lies in which part of Assam?' keyed to Western Assam",
+      "now": "'How many districts make up the Bodoland Territorial Region?' keyed to Five (options replaced)",
+      "source": "https://en.wikipedia.org/wiki/Bodoland_Territorial_Region",
+      "quote": "It is made up of five districts on the north bank of the Brahmaputra River below the foothills of Bhutan and Arunachal Pradesh.",
+      "why": "The BTR article never says 'western Assam'; it does state five districts."
+    },
+    {
+      "q": 24,
+      "kind": "structural (negative stem)",
+      "was": "'Which of these districts does NOT border Bangladesh?' keyed to Jorhat",
+      "now": "'Which of these districts of Assam has its headquarters at Silchar?' keyed to Cachar",
+      "source": "https://en.wikipedia.org/wiki/Cachar_district",
+      "quote": "The district headquarters and largest town is Silchar.",
+      "why": "Negative stems are not allowed; crosscheck rule E clears."
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "35",
+      "source": "https://en.wikipedia.org/wiki/Assam",
+      "quote": "districts = 35 (5 divisions)"
+    },
+    {
+      "q": 1,
+      "answer": "Kamrup",
+      "source": "https://en.wikipedia.org/wiki/Sualkuchi",
+      "quote": "subdivision_name2 = Kamrup"
+    },
+    {
+      "q": 2,
+      "answer": "Kamrup Metropolitan",
+      "source": "https://en.wikipedia.org/wiki/Kamrup_Metropolitan_district",
+      "quote": "area_total_km2 = 1527.84",
+      "note": "smallest of the four options"
+    },
+    {
+      "q": 3,
+      "answer": "Nagaon",
+      "source": "https://en.wikipedia.org/wiki/Nagaon_district",
+      "quote": "At the time of the 2011 census it was the most populous district in Assam"
+    },
+    {
+      "q": 4,
+      "answer": "Karbi",
+      "source": "https://en.wikipedia.org/wiki/Karbi_Anglong_district",
+      "quote": "Karbi is the name of the indigenous tribe living in and around the region."
+    },
+    {
+      "q": 5,
+      "answer": "North Cachar Hills",
+      "source": "https://en.wikipedia.org/wiki/Dima_Hasao_district",
+      "quote": "This included parts of Cachar and North Cachar (Dima Hasao)"
+    },
+    {
+      "q": 6,
+      "answer": "Haflong",
+      "source": "https://en.wikipedia.org/wiki/Dima_Hasao_district",
+      "quote": "seat = Haflong"
+    },
+    {
+      "q": 7,
+      "answer": "Diphu",
+      "source": "https://en.wikipedia.org/wiki/Karbi_Anglong_district",
+      "quote": "seat = Diphu"
+    },
+    {
+      "q": 8,
+      "answer": "Barail Range",
+      "source": "https://en.wikipedia.org/wiki/Barail_Range",
+      "quote": "a tertiary mountain range in Northeast India ... between Brahmaputra and Barak basins"
+    },
+    {
+      "q": 9,
+      "answer": "Chirang",
+      "source": "https://en.wikipedia.org/wiki/Bodoland_Territorial_Region",
+      "quote": "The Bodoland region is made up of five districts ... Kokrajhar ... Chirang ... Baksa ... Tamulpur ... Udalguri"
+    },
+    {
+      "q": 10,
+      "answer": "Karimganj",
+      "source": "https://en.wikipedia.org/wiki/Karimganj_district",
+      "quote": "it shares borders with the Indian state of Tripura and the Sylhet Division of Bangladesh"
+    },
+    {
+      "q": 11,
+      "answer": "Cachar, Karimganj, Hailakandi",
+      "source": "https://en.wikipedia.org/wiki/Karimganj_district",
+      "quote": "Alongside Cachar and Hailakandi, it forms the Barak Valley region."
+    },
+    {
+      "q": 12,
+      "answer": "Guwahati",
+      "source": "https://en.wikipedia.org/wiki/Assam",
+      "quote": "largestcity = Guwahati"
+    },
+    {
+      "q": 13,
+      "answer": "Assam Valley",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_Valley",
+      "quote": "The Brahmaputra Valley (also Assam Valley) is a region situated between hill ranges of the eastern Himalayan range"
+    },
+    {
+      "q": 14,
+      "answer": "Dibrugarh",
+      "source": "https://en.wikipedia.org/wiki/Dibrugarh_district",
+      "quote": "Dibrugarh has the world's largest area covered by tea gardens."
+    },
+    {
+      "q": 15,
+      "answer": "Kamrup Metropolitan",
+      "source": "https://en.wikipedia.org/wiki/Kamrup_Metropolitan_district",
+      "quote": "a literacy rate of 88.66%"
+    },
+    {
+      "q": 16,
+      "answer": "Five",
+      "source": "https://en.wikipedia.org/wiki/Bodoland_Territorial_Region",
+      "quote": "It is made up of five districts on the north bank of the Brahmaputra River"
+    },
+    {
+      "q": 17,
+      "answer": "Dima Hasao",
+      "source": "https://en.wikipedia.org/wiki/Dima_Hasao_district",
+      "quote": "Dima Hasao is one of the three hill districts in Assam"
+    },
+    {
+      "q": 18,
+      "answer": "Kamrup Metropolitan",
+      "source": "https://en.wikipedia.org/wiki/Kamakhya_Temple",
+      "quote": "location = Nilachal Hill, Guwahati"
+    },
+    {
+      "q": 19,
+      "answer": "Seven",
+      "source": "https://en.wikipedia.org/wiki/Assam",
+      "quote": "It borders the Indian states of Arunachal Pradesh to the north; Nagaland and Manipur to the east; Meghalaya, Tripura, and Mizoram to the south; and West Bengal to the west."
+    },
+    {
+      "q": 20,
+      "answer": "Two",
+      "source": "https://en.wikipedia.org/wiki/Assam",
+      "quote": "It shares international borders with Bhutan to the north and with Bangladesh to the southwest."
+    },
+    {
+      "q": 21,
+      "answer": "Morigaon",
+      "source": "https://en.wikipedia.org/wiki/Mayong,_Assam",
+      "quote": "subdivision_name2 = Morigaon"
+    },
+    {
+      "q": 22,
+      "answer": "Tezpur",
+      "source": "https://en.wikipedia.org/wiki/Sonitpur_district",
+      "quote": "seat = Tezpur"
+    },
+    {
+      "q": 23,
+      "answer": "2016",
+      "source": "https://en.wikipedia.org/wiki/Majuli_district",
+      "quote": "Assam: Majuli becomes 1st river island district of India (27 June 2016) ... taking the total number from 32 to 33"
+    },
+    {
+      "q": 24,
+      "answer": "Cachar",
+      "source": "https://en.wikipedia.org/wiki/Cachar_district",
+      "quote": "The district headquarters and largest town is Silchar."
+    }
+  ],
+  "unverified": [],
+  "blind_reaudit": {
+    "sample": [
+      1,
+      3,
+      5,
+      7,
+      10
+    ],
+    "result": "PASS 5/5",
+    "note": "options reshuffled and keys hidden before answering"
+  },
+  "notes": [
+    "Q3 is the sharpest example yet: Kamrup Metropolitan really is the smallest of the four options, but not of Assam — South Salmara-Mankachar (568 sq km) and Majuli (880) are smaller, so the stem had to say 'of these districts'.",
+    "Q4's own source ties Nagaon's lead to the 2011 census and warns that Hojai was split off in 2016, so the stem now says 2011.",
+    "Q10 and Q15 and Q17 all rested on popular labels — a Bhutan border for Chirang, 'Tea Capital' for Dibrugarh, 'western Assam' for the BTR — that no article uses. Each was replaced with a stated fact.",
+    "Q17's options had to be replaced (Western/Eastern/Southern/Central -> Five/Six/Four/Seven) because the region question had no sourced answer.",
+    "All 25 keys sat at A for the eleventh file running and were permuted to A7 B6 C6 D6."
+  ]
+}

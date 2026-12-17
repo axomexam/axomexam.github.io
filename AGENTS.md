@@ -7063,7 +7063,7 @@ Rights, Vitamins, SI Units). The subject list is flat — one small card per
 name, no category/sub-category tree. Subjects without notes show a dashed
 "Soon" card and get no page, so no thin pages are published.
 
-## Session record — 16 December 2026, batches 175 to 308 and the rules learned
+## Session record — 16 December 2026, batches 175 to 309 and the rules learned
 
 This section is the handoff. A new session should read this before touching
 `data/content/gk/`. The table below is kept current; the rules and the open
@@ -7074,18 +7074,18 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 308 (batches 1 to 308) |
-| Left | 43 GK files, 1,075 questions |
-| Questions scanned | 12,366 |
+| Audited with a ledger | 309 (batches 1 to 309) |
+| Left | 42 GK files, 1,050 questions |
+| Questions scanned | 12,391 |
 | Wrong answers fixed | 670, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,255 |
-| Explanations improved | 10,223 |
+| Structural fixes (answer text did not match its option) | 3,257 |
+| Explanations improved | 10,248 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/geography/set-17.json` |
+| Next file, alphabetically | `data/mock-test/gk/geography/set-18.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7094,6 +7094,24 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 309, state-level labels that no page carries
+
+geography/set-17.json (districts of Assam) had no wrong key and seven defects, the most so far. Three
+were popular labels Wikipedia does not use: "Chirang borders Bhutan", "Dibrugarh is the Tea Capital of
+India", "the BTR lies in western Assam". Each question was rebuilt around what a page does state —
+BTR membership, "Dibrugarh has the world's largest area covered by tea gardens", "five districts on
+the north bank of the Brahmaputra".
+
+Q3 taught the sharpest lesson of the run: "smallest district of Assam" keyed to Kamrup Metropolitan
+(1,527.84 sq km) is false, because South Salmara-Mankachar is 568 sq km and Majuli 880. It is the
+smallest of the four options only, so the stem now says so.
+
+Q4's source dates its own claim — "at the time of the 2011 census ... before Hojai district was split
+from it in 2016" — so the stem now says 2011.
+
+Q5 printed its answer in the stem and Q25 was a negative stem; both were rebuilt. Q17's four options
+had to be replaced because the regional claim had no source.
 
 ### Batch 308, the defect hiding in the Assamese
 
