@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 320 (batches 1 to 320) |
+| Audited with a ledger | 321 (batches 1 to 321) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 32 GK files, 800 questions |
-| Questions scanned | 12,666 |
+| Left | 31 GK files, 775 questions |
+| Questions scanned | 12,691 |
 | Wrong answers fixed | 675, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,262 |
-| Explanations improved | 10,523 |
+| Explanations improved | 10,548 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/indian-history/set-17.json` |
+| Next file, alphabetically | `data/mock-test/gk/indian-history/set-18.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7095,6 +7095,30 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 321, the greatest extent that nobody claims
+
+set-17 (Marathas, Sikhs, later Mughals) had no wrong key and eight wrapper defects, five of them the same
+species: a superlative or judgement the page never makes.
+
+Q5 asked under which Peshwa the Maratha Empire reached its "greatest extent". No page says that; the Maratha
+Empire article dates the *stable borders* to the Battle of Bhopal in 1737, which is Baji Rao I's battle, so
+the stem now asks that. Q17's "last effective ruler" for Aurangzeb likewise has no source - the page only ties
+1707 to the start of the decline. Q9's "chief architect of the Maratha revival" became the page's own "a
+leading personage directing the affairs of the Maratha Confederacy". Q21's "founded Rohilkhand" became the
+Nawab title and the c. 1707-1748 reign his page actually carries.
+
+Two unsourced stories: Q18's "puppet in the hands of nobles" became the Sayyid brothers choosing and
+supervising Muhammad Shah at eighteen (with the Rangeela title from the infobox), and Q19's letter about
+temple destruction - not on Raj Singh's page - became the jizya denunciation that is.
+
+Q14 asked the Khalsa question a second time after Q12; it now asks who composed the Zafarnama, the letter of
+victory to Aurangzeb. Q3's explanation moved Afzal Khan's death from "Pratapgarh" to the foot of the
+Pratapgad fort, a place-name confusion that is common in exam books.
+
+Blind re-audit seed 321: 5/5 (Q4, Q8, Q11, Q12, Q17). Positions unchanged A7 B6 C6 D6, no key moved. The
+Assamese pass caught one more spelling trap: "Ashta Pradhan" in the explanation against the option's
+"Ashtapradhan", reported as en_off_topic.
 
 ### Batch 320, the answer inside a book title
 

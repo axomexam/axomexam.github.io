@@ -1,0 +1,152 @@
+{
+ "batch": 321,
+ "file": "data/mock-test/gk/indian-history/set-17.json",
+ "subject": "GK — Indian History (Marathas, Sikhs and the Decline of the Mughals)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 2,
+  "wrong_figure": 1,
+  "structural": 0,
+  "over_claim": 4,
+  "duplicate_fact": 1,
+  "defects_total": 8,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 8,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "Maratha, Sikh and later-Mughal set with no wrong key. The defects were the usual exam shorthand: 'greatest extent' under a named Peshwa (Q5, replaced with Baji Rao I's Bhopal 1737, which the Maratha Empire page ties to the confederacy's stable borders), 'chief architect of the revival' (Q9, the page says 'a leading personage directing the affairs'), 'last effective ruler' (Q17, the page only ties 1707 to the start of the decline), 'puppet in the hands of nobles' (Q18, replaced with the Sayyid brothers' supervision), a temple-destruction letter not on the page (Q19, replaced with the jizya denunciation), and 'founded Rohilkhand' (Q21, his page gives the Nawab title and c. 1707-1748 reign). Q14 duplicated Q12's Khalsa question and now asks about the Zafarnama. Q3's explanation put Afzal Khan's death at Pratapgarh instead of the foot of Pratapgad."
+ },
+ "defects": [
+  {
+   "q": 3,
+   "kind": "wrong_figure",
+   "detail": "Explanation said 'Pratapgarh'; the page says the foot of the Pratapgad fort."
+  },
+  {
+   "q": 5,
+   "kind": "over_claim",
+   "detail": "'Greatest extent' under one Peshwa is not on the page; the stable borders follow Bhopal 1737. Stem now asks that."
+  },
+  {
+   "q": 9,
+   "kind": "over_claim",
+   "detail": "'Chief architect of Maratha revival' vs the page's 'a leading personage directing the affairs of the Maratha Confederacy'."
+  },
+  {
+   "q": 14,
+   "kind": "duplicate_fact",
+   "detail": "Same Khalsa fact as Q12. Now asks who composed the Zafarnama."
+  },
+  {
+   "q": 17,
+   "kind": "over_claim",
+   "detail": "'Last effective ruler' is a judgement; the page only links 1707 to the decline. Stem now asks whose death in 1707."
+  },
+  {
+   "q": 18,
+   "kind": "unsourced_claim",
+   "detail": "'Puppet in the hands of nobles' replaced with the Sayyid brothers choosing and supervising him at eighteen, plus the Rangeela title."
+  },
+  {
+   "q": 19,
+   "kind": "unsourced_claim",
+   "detail": "The temple-destruction letter is not on his page; the jizya denunciation is. Stem now uses that."
+  },
+  {
+   "q": 21,
+   "kind": "over_claim",
+   "detail": "'Founded Rohilkhand' - his page gives the Nawab of Rohilkhand title and the c. 1707-1748 reign, not the verb."
+  }
+ ],
+ "factual": [],
+ "structural": [],
+ "language": [],
+ "gate": {
+  "result": "PASS",
+  "clean": 25,
+  "failing": 0,
+  "advisory": 0
+ },
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0,
+  "note": "clean at intake and after seven stem rewrites"
+ },
+ "positions": {
+  "before": {
+   "A": 7,
+   "B": 6,
+   "C": 6,
+   "D": 6,
+   "longest_run": 2,
+   "result": "PASS"
+  },
+  "after": {
+   "A": 7,
+   "B": 6,
+   "C": 6,
+   "D": 6,
+   "longest_run": 2,
+   "result": "PASS"
+  }
+ },
+ "parity": {
+  "en": 25,
+  "as": 25
+ },
+ "removal": "PASS - no question or option removed; seven stems reworded, no key moved",
+ "blind": {
+  "seed": 321,
+  "picked": [
+   4,
+   8,
+   11,
+   12,
+   17
+  ],
+  "score": "5/5"
+ },
+ "sources": {
+  "articles": 21,
+  "list": [
+   "Shivaji",
+   "Ashta_Pradhan",
+   "Treaty_of_Purandar",
+   "Afzal_Khan_(general)",
+   "Moropant_Trimbak_Pingle",
+   "Maratha_Empire",
+   "Bajirao_I",
+   "Third_Battle_of_Panipat",
+   "Sadashivrao_Bhau",
+   "Nana_Fadnavis",
+   "Guru_Nanak",
+   "Guru_Arjan",
+   "Guru_Gobind_Singh",
+   "Ranjit_Singh",
+   "Nader_Shah",
+   "Muhammad_Shah",
+   "Raj_Singh_I",
+   "Churaman",
+   "Ali_Mohammed_Khan",
+   "Nizam-ul-Mulk",
+   "Saadat_Khan"
+  ]
+ },
+ "artifacts": [
+  "audit/report-batch-321.md",
+  "audit/verified-indian-history-set-17.json"
+ ]
+}
