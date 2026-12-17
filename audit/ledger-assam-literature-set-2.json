@@ -1,0 +1,60 @@
+{
+  "batch": 274,
+  "file": "data/mock-test/gk/assam-literature/set-2.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0). Five passes: three tautologies, one short English explanation, one Assamese stub, and two advisory hits on the Sibsagar question, the last caused by editing option 3 when the answer had moved to option 1 in the rebalance",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> PASS on arrival (A 7, B 6, C 6, D 6, run 2) and PASS after one --rebalance (A 7, B 6, C 6, D 6, run 1)",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed; three stems rewritten, two option texts changed)",
+  "dup": "dup_answers.py -> 50 duplicate groups across 221 files, none of them in this file",
+  "superlatives": "No superlatives beyond the first Jnanpith and the first session, both checked on their pages",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 1,
+    "fixed": 25,
+    "already_correct": 21,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 1,
+    "question_level_fixes": 4,
+    "explanation_rewrites": 25,
+    "total_corrections": 30,
+    "language_fixes": 0,
+    "rebalanced": 1,
+    "note": "Bon Phul was credited to Raghunath Choudhary again; it is Duwara's book. Q22 asked who wrote a work while its answer described what the work is, so the stem was rebuilt as a what-kind question."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bhupen_Hazarika - 'other_names = Sudhakantha, Bard of Brahmaputra'",
+    "https://en.wikipedia.org/wiki/Kirtan_Ghosha - kirtans composed by Sankardev, one by Madhavdev",
+    "https://en.wikipedia.org/wiki/Joymoti_(1935_film) - produced and directed by Jyoti Prasad; released 10 March 1935",
+    "https://en.wikipedia.org/wiki/Sankardev - led the neo-Vaishnavite movement; Katha Gurucharit cited for the first Borgeet",
+    "https://en.wikipedia.org/wiki/Bhaona - Ankiya Nat, one act",
+    "https://en.wikipedia.org/wiki/Jatindra_Nath_Duwara - Akademi 1955 for Bon Phul",
+    "https://en.wikipedia.org/wiki/Raghunath_Choudhary - Bihogi Kobi; poetry books list without Bon Phul",
+    "https://en.wikipedia.org/wiki/Parvati_Prasad_Baruva - Geetikavi",
+    "https://en.wikipedia.org/wiki/Mamoni_Raisom_Goswami - The Moth Eaten Howdah of the Tusker",
+    "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya - first Assamese Jnanpith, Mrityunjay 1979, Iyaruingam 1960",
+    "https://en.wikipedia.org/wiki/Buranji - Ahom state chronicles",
+    "https://en.wikipedia.org/wiki/Anandaram_Dhekial_Phukan - 'In 1849, he published Asomiya Lorar Mitra'",
+    "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua - 'first published short story was Xeuti'",
+    "https://en.wikipedia.org/wiki/Nalini_Bala_Devi - nationalistic and mystical poetry",
+    "https://en.wikipedia.org/wiki/Banikanta_Kakati - 'Assamese: Its Formation and Development'",
+    "https://en.wikipedia.org/wiki/Borgeet - 'set to specific ragas'",
+    "https://en.wikipedia.org/wiki/Madhavdev - 'His other significant work is the Bhakti Ratnavali'",
+    "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha - first session at Sibsagar in 1917",
+    "https://en.wikipedia.org/wiki/Jonaki_(magazine) - 'dawn of romanticism'"
+  ],
+  "verification": {
+    "method": "A survey file, so each claim was checked on the work's or writer's page. The Sudhakantha title is in the Bhupen Hazarika infobox with diacritics, which a plain ASCII search misses.",
+    "unverified": 0,
+    "contested": 0,
+    "detail": "audit/report-batch-274.md",
+    "open_items": [
+      "Patmugi is in no article.",
+      "Dantal Hatir Une Khowa Howdah has no article; only the English title is sourced.",
+      "Katha Gurucharit has no article of its own."
+    ]
+  }
+}

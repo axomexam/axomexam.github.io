@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 261 (batches 1 to 273) |
-| Left | 78 GK files, 1,950 questions (then 1,037 non-GK files) |
-| Questions scanned | 11,491 |
-| Wrong answers fixed | 628 |
-| Structural fixes (answer text did not match its option) | 3,179 |
-| Explanations improved | 9,370 |
-| Next file, alphabetically | `data/mock-test/gk/assam-literature/set-19.json` |
+| Audited with a ledger | 262 (batches 1 to 274) |
+| Left | 77 GK files, 1,925 questions (then 1,037 non-GK files) |
+| Questions scanned | 11,516 |
+| Wrong answers fixed | 629 |
+| Structural fixes (answer text did not match its option) | 3,180 |
+| Explanations improved | 9,395 |
+| Next file, alphabetically | `data/mock-test/gk/assam-literature/set-3.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,25 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 274, back to the start of assam-literature, and a title with diacritics
+
+There is no set-19.json. The assam-literature folder holds eighteen files, and set-1 plus
+set-10 to set-18 were already done, so the alphabetical rule lands on set-2.json next. Eight
+files remain there: set-2 to set-9.
+
+Bon Phul is Duwara's book again, as in batch 273, and this file gave it to Raghunath
+Choudhary too. Check the Duwara page whenever Bon Phul appears.
+
+Sudhakantha is in the Bhupen Hazarika infobox as "Sudhākanṭha" with diacritics, so a plain
+ASCII grep misses it. Search the folded form before declaring an epithet unsourced; batch
+272 rebuilt a question that could have stayed.
+
+Q22 asked "who wrote Katha Guru Charit" while its answer described what the work is. When
+the answer option is a description, the stem must ask what kind of work it is.
+
+Rebalance moves the correct index. After a rebalance, always read the correct index before
+editing an option, or the edit lands on a distractor and the advisory fires.
 
 ### Batch 273, the survey file, and Bon Phul going to the wrong poet
 
