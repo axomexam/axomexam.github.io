@@ -7063,7 +7063,7 @@ Rights, Vitamins, SI Units). The subject list is flat — one small card per
 name, no category/sub-category tree. Subjects without notes show a dashed
 "Soon" card and get no page, so no thin pages are published.
 
-## Session record — 16 December 2026, batches 175 to 293 and the rules learned
+## Session record — 16 December 2026, batches 175 to 294 and the rules learned
 
 This section is the handoff. A new session should read this before touching
 `data/content/gk/`. The table below is kept current; the rules and the open
@@ -7074,18 +7074,18 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 293 (batches 1 to 293) |
-| Left | 58 GK files, 1,450 questions |
-| Questions scanned | 11,991 |
-| Wrong answers fixed | 664, as `python3 audit/progress.py` reports |
+| Audited with a ledger | 294 (batches 1 to 294) |
+| Left | 57 GK files, 1,425 questions |
+| Questions scanned | 12,016 |
+| Wrong answers fixed | 665, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,252 |
-| Explanations improved | 9,848 |
+| Explanations improved | 9,873 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/geography/set-2.json` |
+| Next file, alphabetically | `data/mock-test/gk/geography/set-3.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7094,6 +7094,22 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 294, the nickname belonged to another park
+
+geography/set-2.json keyed "Mini Kaziranga" to Orang. Orang's article has no nickname, and the
+only page that uses the phrase — Jagiroad — gives it to Pobitora. So the file had attached an
+epithet to the wrong sanctuary. The slot moved to Orang's dated record (national park, 13 April
+1999), which the park's own article states, with 1985 and 1974 as distractors.
+
+The rule this adds: a nickname is a claim about a specific place, and it needs the same quote as
+a date. Where Wikipedia assigns the epithet to someone else, the question is wrong even if every
+guide book agrees with it.
+
+Every explanation in the file was a stub or a tautology — the gate caught all 25 — so all 25
+were rewritten in both languages. Two answers rest on a table rather than a sentence (Assam's
+single Ramsar site, West Bengal's 16.76 million tonnes of rice), which is acceptable when the
+table is the only statement the fact has.
 
 ### Batch 293, an invented UNESCO listing and an epithet with no article
 

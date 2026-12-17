@@ -1,0 +1,78 @@
+{
+  "batch": 294,
+  "file": "data/mock-test/gk/geography/set-2.json",
+  "subject": "GK — Geography",
+  "questions": 25,
+  "checked_on": "2026-12-16",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 1,
+    "fixed": 26,
+    "already_correct": 24,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "question_level_fixes": 1,
+    "explanation_rewrites": 25,
+    "total_corrections": 26,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "high_risk_answers": 25,
+    "contested": 0,
+    "no_source_found": 0,
+    "note": "One wrong answer: Orang is called 'Mini Kaziranga' by no article, and the one page that uses the nickname gives it to Pobitora, so the question now asks the year Orang became a national park (1999). All 25 explanations were tautologies or stubs."
+  },
+  "factual": [
+    {
+      "q": 6,
+      "was": "Mini Kaziranga",
+      "now": "1999 (stem rebuilt to the year of national park status)",
+      "why": "Orang's article carries no nickname; Jagiroad's article gives 'Mini-Kaziranga' to Pobitora. The park's own record supplies the 1999 upgrade, so the question was rebuilt on that with the key unmoved."
+    }
+  ],
+  "structural": [],
+  "language": [],
+  "gate": {
+    "result": "PASS",
+    "clean": 25,
+    "failing": 0,
+    "advisory": 0
+  },
+  "crosscheck": {
+    "A": 0,
+    "C": 0,
+    "E": 0,
+    "F": 0
+  },
+  "positions": {
+    "before": {
+      "A": 5,
+      "B": 9,
+      "C": 7,
+      "D": 4,
+      "longest_run": 2,
+      "result": "PASS"
+    },
+    "after": {
+      "A": 5,
+      "B": 9,
+      "C": 7,
+      "D": 4,
+      "longest_run": 2,
+      "result": "PASS"
+    }
+  },
+  "parity": {
+    "en": 25,
+    "as": 25
+  },
+  "removal": "PASS - no question and no option removed since HEAD",
+  "verified_file": "audit/verified-geography-set-2.json",
+  "report": "audit/report-batch-294.md",
+  "notes": [
+    "Orang's 'Mini Kaziranga' nickname is a guide-book item; the only article using it applies it to Pobitora, which is why the question moved to a dated fact.",
+    "Deepor Beel being Assam's only Ramsar site is what makes 'first' true; the list table is the source.",
+    "Every answer was confirmed by quote except the two that rest on a table (Assam's one Ramsar site, West Bengal's rice output).",
+    "All 25 explanations were rewritten; the file arrived with stubs and tautologies in both languages."
+  ]
+}
