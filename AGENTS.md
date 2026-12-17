@@ -7063,7 +7063,7 @@ Rights, Vitamins, SI Units). The subject list is flat — one small card per
 name, no category/sub-category tree. Subjects without notes show a dashed
 "Soon" card and get no page, so no thin pages are published.
 
-## Session record — 16 December 2026, batches 175 to 230 and the rules learned
+## Session record — 16 December 2026, batches 175 to 281 and the rules learned
 
 This section is the handoff. A new session should read this before touching
 `data/content/gk/`. The table below is kept current; the rules and the open
@@ -7074,18 +7074,18 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 280 (batches 1 to 280) |
-| Left | 71 GK files, 1,775 questions |
-| Questions scanned | 11,666 |
-| Wrong answers fixed | 648, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,217 |
-| Explanations improved | 9,545 |
+| Audited with a ledger | 281 (batches 1 to 281) |
+| Left | 70 GK files, 1,750 questions |
+| Questions scanned | 11,691 |
+| Wrong answers fixed | 660, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,231 |
+| Explanations improved | 9,570 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/assam-literature/set-9.json` |
+| Next file, alphabetically | `data/mock-test/gk/economics/set-1.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7094,6 +7094,50 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 281, four wrong keys and the page that carries the titles
+
+set-9.json is the early-literature set: Kirtan and Naam Ghosa, Kandali, the Buranjis, then the
+nineteenth-century prose and the two Jnanpiths. It arrived with 24 of 25 explanations failing
+and, once those were written, four answers turned out to be wrong. All four are worth knowing.
+
+The Gita Govinda's Assamese translation is Rama Saraswati's, not Sankardeva's. The en Assamese
+literature page puts it in the middle of his list: "Rama Saraswati's translation of the
+Mahabharata, Geeta Govinda and Vadha Kavyas". Neither wiki gives the work to Sankardeva, and his
+own works table does not carry it either. The key moved from D to B.
+
+Ananda Lahari is Ananta Acharya's, an eighteenth-century poet who wrote it for Barraja
+Phuleshwari and Siva Singha on the model of Sankaracharya's Saundarya Lahari. Sankardeva was the
+keyed option, and the right man was not among the four at all, so option A was rewritten to him.
+The same happened to Agnikobi, which is Kamalakanta Bhattacharya's pseudonym in the titles list
+and on his page; the keyed option had been Hem Barua. Both are option rewrites, not key moves,
+because the answer had nowhere to move to.
+
+The fourth is the one this file family keeps producing. The first Assamese novel is Bhanumati,
+not Phoolmoni, and Phoolmoni is not a Gunabhiram Barua novel at all: it is not on his page, and
+the only Phoolmoni on either wiki is a Bengali television series. That is three batches in a row
+where a question about the first novel had to be rebuilt around Bhanumati.
+
+Eight more stems carried a claim no page makes, and none of them needed the key to move. Naam
+Guru is nobody's title, so the question now asks who composed the Naam Ghosa, which is
+Madhavdeva's and says so in its first line. Buranjis were not "primarily" in Assamese: the page
+says initially Ahom and from the sixteenth century additionally Assamese. Nilamani is not among
+Padmanath's plays, which the page lists as Joymoti, Gadadhar, Sadhani and Lachit Barphukan, so
+the stem now asks for Joymoti, and the explanation dropped the "first Assamese playwright" line
+that no page makes. Burhi Aair Sadhu is not called the first children's collection anywhere, so
+the stem carries the 1912 date instead. Buranji Bidushi is absent from both wikis, so the stem
+asks what his page does say, that he recovered and edited the old Buranjis. No novel called
+Saudor exists, and Chaliha's published works are all story collections, so the stem asks for
+Ashanta Electron. Kabi Guru is Tagore's title and is not in the titles list, so the stem asks for
+Kabiratna from the Kamrup Sanjivani Sabha.
+
+Orunodoi needed a different repair. The page names O. T. Cutter as the first editor and then says
+his name appeared only as printer and publisher until 1850, when Brown's name began to be printed
+as editor. The old stem had two defensible answers; the new one says "from 1850" and has one.
+Any editor question about this paper has to choose between the two men.
+
+Answer positions passed on arrival this time: A 6, B 4, C 10, D 5, longest run 4. C sits exactly
+on the 40% limit, which the gate allows (`> MAX_SHARE`, not `>=`), so the file was not reshuffled.
 
 ### Batch 280, the epithets, and the page that settles them
 

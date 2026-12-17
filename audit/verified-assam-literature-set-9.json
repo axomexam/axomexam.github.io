@@ -1,0 +1,273 @@
+{
+  "batch": 281,
+  "file": "data/mock-test/gk/assam-literature/set-9.json",
+  "questions": 25,
+  "verified_on": "2026-12-17",
+  "method": "Early Assamese literature: the Kirtan and Naam Ghosa, Kandali, the Buranjis, then the nineteenth-century prose writers and the modern awards. Each answer was matched to a sentence on the person or work page, and the titles were checked against the as.wiki list of pseudonyms and titles.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 25,
+    "definitional_or_general": 0,
+    "no_source_found": 0,
+    "corrected": 12,
+    "contested": 0,
+    "note": "Four answers were wrong (Gita Govinda, Ananda Lahari, first novel, Agnikobi) and eight stems carried a claim no page supports (Naam Guru, Buranji language, Nilamani, first children's collection, Orunodoi editor, Buranji Bidushi, Saudor, Kabi Guru). Two of the wrong answers needed an option text replaced because the right person was not among the four."
+  },
+  "corrected": [
+    {
+      "q": 6,
+      "kind": "wrong answer",
+      "was": "\"'Gita Govinda' was translated into Assamese by which poet?\" answered Sankardeva",
+      "now": "the same stem, answered Rama Saraswati (option B)",
+      "why": "The Assamese literature page gives the Geeta Govinda translation to Rama Saraswati, in the same list as his Mahabharata and the Vadha Kavyas. Nothing on either wiki gives it to Sankardeva.",
+      "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+    },
+    {
+      "q": 7,
+      "kind": "wrong answer",
+      "was": "\"'Ananda Lahari' was composed by which Assamese saint-poet?\" answered Sankardeva",
+      "now": "\"'Ananda Lahari' was composed by which Assamese poet?\" answered Ananta Acharya, who replaces Sankardeva in option A",
+      "why": "The book is Ananta Acharya's, written in the 18th century for Barraja Phuleshwari and Siva Singha on the model of Saundarya Lahari. Sankardeva was not among the possible answers, so the option was corrected rather than the key moved.",
+      "source": "https://as.wikipedia.org/wiki/অনন্ত_আচাৰ্য"
+    },
+    {
+      "q": 9,
+      "kind": "wrong answer",
+      "was": "\"Which Assamese novel is considered the first Assamese novel?\" answered Phoolmoni (1868) by Gunabhiram Barua",
+      "now": "the same stem, answered Bhanumati (option B)",
+      "why": "Phoolmoni is not on Gunabhiram Barua's page and no Assamese novel by that name exists on either wiki. The Assamese novel page calls Bhanumati, published in Bijuli in 1891, the first complete Assamese novel, and Padmanath Gohain Baruah's page says the same in its infobox.",
+      "source": "https://as.wikipedia.org/wiki/অসমীয়া_উপন্যাস"
+    },
+    {
+      "q": 20,
+      "kind": "wrong answer",
+      "was": "\"Who is known as the 'Agnikabi' of Assamese literature?\" answered Hem Barua",
+      "now": "the same stem, answered Kamalakanta Bhattacharya, who replaces Hem Barua in option A",
+      "why": "Agnikobi is Kamalakanta Bhattacharya's pseudonym on his page and in the titles list. No page gives Hem Barua that title, and the correct man was not among the options.",
+      "source": "https://as.wikipedia.org/wiki/অসমীয়া_সাহিত্যিকৰ_ছদ্ম_নাম_আৰু_বিভূষিত_উপাধিৰ_তালিকা"
+    },
+    {
+      "q": 1,
+      "kind": "unsourced title",
+      "was": "\"Who is known as 'Naam Guru' in Assamese literature?\" answered Madhavdeva",
+      "now": "\"Who composed the 'Naam Ghosha'?\" answered Madhavdeva",
+      "why": "Neither wiki calls Madhavdeva Naam Guru; the phrase does not occur as a title. The Naam Ghosa is his, and its page says so outright. Answer stayed B.",
+      "source": "https://en.wikipedia.org/wiki/Naam_Ghosa"
+    },
+    {
+      "q": 4,
+      "kind": "overstated stem",
+      "was": "\"The 'Buranjis' are historical works primarily written in which language?\"",
+      "now": "\"The 'Buranjis' … were first written in Ahom and, from the 16th century, also in which language?\"",
+      "why": "The Buranji page says the chronicles were written initially in Ahom and from the 16th century additionally in Assamese, so \"primarily\" overstated the position of Assamese. Answer stayed C.",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 11,
+      "kind": "unsourced work",
+      "was": "\"Who wrote the play 'Nilamani'?\" answered Padmanath Gohain Baruah",
+      "now": "\"Who wrote the play 'Joymoti' (1900)?\" answered Padmanath Gohain Baruah",
+      "why": "Nilamani is not in the play list on his page, which gives Joymoti (1900), Gadadhar (1907), Sadhani (1911) and Lachit Barphukan (1915). The explanation also dropped the claim that he was the first Assamese playwright, which no page makes.",
+      "source": "https://as.wikipedia.org/wiki/পদ্মনাথ_গোহাঞি_বৰুৱা"
+    },
+    {
+      "q": 14,
+      "kind": "unsourced superlative",
+      "was": "\"Which is the first Assamese children's story collection by Lakshminath Bezbaroa?\"",
+      "now": "\"Which collection of folk tales for children did Lakshminath Bezbaroa publish in 1912?\"",
+      "why": "No page calls Burhi Aair Sadhu the first collection; the page gives the author, the year 1912 and the genre সাধু সংকলন. The year does the same work without the unsupported superlative. Answer stayed C.",
+      "source": "https://as.wikipedia.org/wiki/বুঢ়ী_আইৰ_সাধু"
+    },
+    {
+      "q": 16,
+      "kind": "ambiguous stem",
+      "was": "\"Who was the editor of 'Orunodoi'?\" answered Nathan Brown",
+      "now": "\"Whose name was printed as editor of 'Orunodoi' from 1850?\" answered Nathan Brown",
+      "why": "The Orunodoi page says O. T. Cutter was the first editor and that his name appeared only as printer and publisher until 1850, when Brown's name began to be printed as editor. The old stem had two defensible answers; the new one has one. Answer stayed C.",
+      "source": "https://as.wikipedia.org/wiki/অৰুণোদই"
+    },
+    {
+      "q": 19,
+      "kind": "unsourced title",
+      "was": "\"Who is regarded as the 'Buranji Bidushi' and pioneer of Assamese history writing?\" answered Suryya Kumar Bhuyan",
+      "now": "\"Which scholar is known for recovering and editing many of the old Buranjis of Assam?\" answered Suryya Kumar Bhuyan",
+      "why": "Buranji Bidushi appears nowhere on either wiki. His page states the editing work outright, along with his part in founding the Department of Historical and Antiquarian Studies. Answer stayed C.",
+      "source": "https://as.wikipedia.org/wiki/সূৰ্যকুমাৰ_ভূঞা"
+    },
+    {
+      "q": 21,
+      "kind": "unsourced work",
+      "was": "\"Who wrote the novel 'Saudor'?\" answered Saurabh Kumar Chaliha",
+      "now": "\"Who wrote the story collection 'Ashanta Electron' (1962)?\" answered Saurabh Kumar Chaliha",
+      "why": "No novel called Saudor exists on either wiki, and his published works are all story collections. Ashanta Electron (1962) heads that list. Answer stayed C.",
+      "source": "https://en.wikipedia.org/wiki/Saurabh_Kumar_Chaliha"
+    },
+    {
+      "q": 24,
+      "kind": "unsourced title",
+      "was": "\"Who is known as the 'Kabi Guru' of Assamese literature?\" answered Raghunath Choudhary",
+      "now": "\"Who was given the title 'Kabi Ratna' by the Kamrup Sanjivani Sabha?\" answered Raghunath Choudhary",
+      "why": "Kabi Guru is Rabindranath Tagore's title and no page gives it to an Assamese poet; it is also not in the titles list. Kabiratna is his, awarded by the Kamrup Sanjivani Sabha, so the stem now asks that. Answer stayed C.",
+      "source": "https://as.wikipedia.org/wiki/ৰঘুনাথ_চৌধাৰী"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Srimanta Sankardeva",
+      "note": "\"কীৰ্তন-ঘোষা হৈছে … শ্ৰীমন্ত শংকৰদেৱৰ দ্বাৰা … ৰচিত এখন কাব্য\"; Madhavdeva had the sections collected in 1596",
+      "source": "https://as.wikipedia.org/wiki/কীৰ্তন_ঘোষা"
+    },
+    {
+      "q": 1,
+      "answer": "Madhavdeva",
+      "note": "\"composed by Madhavdeva … the foremost disciple of Sankardeva\"; notable works on his page include নামঘোষা",
+      "source": "https://en.wikipedia.org/wiki/Naam_Ghosa"
+    },
+    {
+      "q": 2,
+      "answer": "Ancient period",
+      "note": "\"অসমীয়া ভাষাৰ প্ৰথম লিখিত ৰূপৰ চানেকি\"; composed between the 8th and 12th centuries",
+      "source": "https://as.wikipedia.org/wiki/চৰ্যাপদ"
+    },
+    {
+      "q": 3,
+      "answer": "Madhav Kandali",
+      "note": "\"His Saptakanda Ramayana is considered the earliest translation of the Ramayana into an Indo-Aryan language, Assamese … as early as the 14th Century\"",
+      "source": "https://en.wikipedia.org/wiki/Madhav_Kandali"
+    },
+    {
+      "q": 4,
+      "answer": "Assamese",
+      "note": "\"written initially in the Ahom Language and from the 16th century additionally in the Assamese language\"",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 5,
+      "answer": "Sankardeva",
+      "note": "works table: ভক্তি প্ৰদীপ under ভক্তিতত্ত্বপ্ৰকাশক গ্ৰন্থ",
+      "source": "https://as.wikipedia.org/wiki/শ্ৰীমন্ত_শংকৰদেৱ"
+    },
+    {
+      "q": 6,
+      "answer": "Rama Saraswati",
+      "note": "\"Rama Saraswati's translation of the Mahabharata, Geeta Govinda and Vadha Kavyas\"",
+      "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+    },
+    {
+      "q": 7,
+      "answer": "Ananta Acharya",
+      "note": "\"‘আনন্দ লহৰী’ গ্ৰন্থখন তেওঁ ৰচনা কৰা … শংকৰাচাৰ্যৰ ‘সৌন্দৰ্য লহৰী’ স্তোত্ৰৰ আদৰ্শত\"",
+      "source": "https://as.wikipedia.org/wiki/অনন্ত_আচাৰ্য"
+    },
+    {
+      "q": 8,
+      "answer": "Padmavati Devi Phukanani",
+      "note": "\"আছিল অসমীয়া সাহিত্যৰ প্ৰথম লেখিকা\"; সুধৰ্ম্মাৰ উপাখ্যান 1884",
+      "source": "https://as.wikipedia.org/wiki/পদ্মাৱতী_দেৱী_ফুকননী"
+    },
+    {
+      "q": 9,
+      "answer": "Bhanumati",
+      "note": "\"ভানুমতীক প্ৰথম পূৰ্ণাংগ অসমীয়া উপন্যাস হিচাপে গণ্য কৰা হয়\"; \"First novel = ভানুমতী (১৮৯১)\"",
+      "source": "https://as.wikipedia.org/wiki/অসমীয়া_উপন্যাস"
+    },
+    {
+      "q": 10,
+      "answer": "Rajani Kanta Bordoloi",
+      "note": "novel list: Miri Jiyori (1894); infobox notable_works = Miri Jiyori",
+      "source": "https://en.wikipedia.org/wiki/Rajanikanta_Bordoloi"
+    },
+    {
+      "q": 11,
+      "answer": "Padmanath Gohain Baruah",
+      "note": "\"সেই নাটকৰ ভিতৰত হ’ল – জয়মতী (১৯০০), গদাধৰ (১৯০৭) …\"",
+      "source": "https://as.wikipedia.org/wiki/পদ্মনাথ_গোহাঞি_বৰুৱা"
+    },
+    {
+      "q": 12,
+      "answer": "Lakshminath Bezbaroa",
+      "note": "\"‘ৰসৰাজ’ আৰু ‘সাহিত্যৰথী’ ৰূপে খ্যাত\"; titles list: ৰসৰাজ → বেজবৰুৱা",
+      "source": "https://as.wikipedia.org/wiki/অসমীয়া_সাহিত্যিকৰ_ছদ্ম_নাম_আৰু_বিভূষিত_উপাধিৰ_তালিকা"
+    },
+    {
+      "q": 13,
+      "answer": "Lakshminath Bezbaroa",
+      "note": "notable works: মোৰ জীৱন সোঁৱৰণ",
+      "source": "https://as.wikipedia.org/wiki/লক্ষ্মীনাথ_বেজবৰুৱা"
+    },
+    {
+      "q": 14,
+      "answer": "Burhi Aair Sadhu",
+      "note": "author = লক্ষ্মীনাথ বেজবৰুৱা, pub_date = ১৯১২, genre = সাধু সংকলন",
+      "source": "https://as.wikipedia.org/wiki/বুঢ়ী_আইৰ_সাধু"
+    },
+    {
+      "q": 15,
+      "answer": "1846",
+      "note": "\"১৮৪৬ চনৰ জানুৱাৰী মাহত শিৱসাগৰৰ মিছন প্ৰে’ছৰ পৰা প্ৰথম প্ৰকাশ পায়\"",
+      "source": "https://as.wikipedia.org/wiki/অৰুণোদই"
+    },
+    {
+      "q": 16,
+      "answer": "Nathan Brown",
+      "note": "\"১৮৫০ চনৰ পৰাহে সম্পাদক হিচাপে নাথান ব্ৰাউনৰ নাম প্ৰকাশ কৰা হয়\"",
+      "source": "https://as.wikipedia.org/wiki/অৰুণোদই"
+    },
+    {
+      "q": 17,
+      "answer": "Banikanta Kakati",
+      "note": "\"Kakati's doctoral research titled Assamese: Its Formation and Development … publication of the thesis in 1941\"",
+      "source": "https://en.wikipedia.org/wiki/Banikanta_Kakati"
+    },
+    {
+      "q": 18,
+      "answer": "Hemchandra Baruah",
+      "note": "Hemkosh, the first exhaustive Assamese dictionary, published posthumously in 1900",
+      "source": "https://as.wikipedia.org/wiki/হেমকোষ"
+    },
+    {
+      "q": 19,
+      "answer": "Suryya Kumar Bhuyan",
+      "note": "\"প্ৰাচীন বুৰঞ্জী বিষয়ক বহুবোৰ গ্ৰন্থ উদ্ধাৰ কৰি সম্পাদনা কৰাৰ\"; বুৰঞ্জী আৰু পুৰাতত্ত্ব বিভাগৰ অন্যতম প্ৰতিষ্ঠাপক",
+      "source": "https://as.wikipedia.org/wiki/সূৰ্যকুমাৰ_ভূঞা"
+    },
+    {
+      "q": 20,
+      "answer": "Kamalakanta Bhattacharya",
+      "note": "\"pseudonym = অগ্নিকবি\"; titles list: অগ্নিকবি → কমলাকান্ত ভট্টাচাৰ্য্য",
+      "source": "https://as.wikipedia.org/wiki/অসমীয়া_সাহিত্যিকৰ_ছদ্ম_নাম_আৰু_বিভূষিত_উপাধিৰ_তালিকা"
+    },
+    {
+      "q": 21,
+      "answer": "Saurabh Kumar Chaliha",
+      "note": "\"The bulk of his stories are contained in a few anthologies – Ashanta Electron (1962) …\"",
+      "source": "https://en.wikipedia.org/wiki/Saurabh_Kumar_Chaliha"
+    },
+    {
+      "q": 22,
+      "answer": "Birendra Kumar Bhattacharyya",
+      "note": "\"the first ever Assamese writer to receive the Jnanpith Award, which was awarded to him in the year 1979 for his novel Mrityunjay\"",
+      "source": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya"
+    },
+    {
+      "q": 23,
+      "answer": "The Moth Eaten Howdah of the Tusker",
+      "note": "\"উপন্যাসখনৰ বাবে লাভ কৰা জ্ঞানপীঠ বঁটা\"; জ্ঞানপীঠ 2000",
+      "source": "https://as.wikipedia.org/wiki/মামণি_ৰয়ছম_গোস্বামী"
+    },
+    {
+      "q": 24,
+      "answer": "Raghunath Choudhary",
+      "note": "\"কামৰূপ সঞ্জীৱনী সভাই তেখেতক ‘কবিৰত্ন’ উপাধিৰে বিভূষিত কৰে\"; ‘বিহগী কবি’ from হলিৰাম ডেকা",
+      "source": "https://as.wikipedia.org/wiki/ৰঘুনাথ_চৌধাৰী"
+    }
+  ],
+  "unverified": [],
+  "notes": [
+    "Q1 and Q2 are a pair worth keeping straight: the Kirtan Ghosha is Sankardeva's, though Madhavdeva had its scattered sections collected by Ramcharan Thakur in 1596, and the Naam Ghosa is Madhavdeva's.",
+    "Q10 settles a conflict that has now appeared in three batches. Phoolmoni is not a Gunabhiram Barua novel; Bhanumati is the first complete Assamese novel on the অসমীয়া উপন্যাস page and in Padmanath's infobox. Note that the infobox dates it 1891 and batch 279 used 1890 from the Padmanath page lead.",
+    "Q17 is the clearest case in this family of a two-answer question: Cutter is named first editor, Brown is the name printed as editor from 1850. Any Orunodoi editor question must say which of the two it wants.",
+    "The Gita Govinda question was wrong in the other direction from the usual: the Assamese literature page gives the translation to Rama Saraswati, not to Sankardeva."
+  ]
+}
