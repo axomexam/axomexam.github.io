@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 327 (batches 1 to 327) |
+| Audited with a ledger | 328 (batches 1 to 328) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 25 GK files, 625 questions |
-| Questions scanned | 12,841 |
+| Left | 24 GK files, 600 questions |
+| Questions scanned | 12,866 |
 | Wrong answers fixed | 680, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,276 |
-| Explanations improved | 10,698 |
+| Structural fixes (answer text did not match its option) | 3,277 |
+| Explanations improved | 10,723 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/polity/set-4.json` |
+| Next file, alphabetically | `data/mock-test/gk/polity/set-5.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7120,6 +7120,22 @@ artifacts, and the real defects were these:
 All touched files re-passed the gate, crosscheck, no-removal and positions. Report:
 `audit/report-deep-check-322.md`. Backlog recorded there: 4,485 entries without quotes, 118
 paraphrased quotes.
+
+### Batch 328, a number that the page gives twice
+
+Q11 keyed the Rajya Sabha's strength as 250, and the Rajya Sabha page carries both figures - "a
+maximum membership of 245, of which 233 are indirectly elected" and "the total allowed capacity is
+250 (238 elected, 12 appointed) according to article 80". With 245 also sitting in the options as a
+distractor, the stem had to name one of them, so it now asks for the Article 80 capacity and the
+explanation gives both numbers. Q13 and Q14 keyed Articles 300A and 153, neither of which any page
+prints, so both moved to the numbers the pages do carry - Article 31 for property as a fundamental
+right until 1978, Article 157 for the Governor's qualifications. Q15 said the Chief Justice of the
+High Court administers a Governor's oath; no page states that, while the President page states who
+administers the President's oath, so the stem moved to the President. Q20's explanation listed
+Tripura among Sixth Schedule states and the page says Manipur and Tripura "did not obtain the benefit
+of the Sixth Schedule" - key stood, explanation corrected. Lesson: when a page prints two figures for
+the same thing, the stem must choose one, and a key that is right in the Constitution is still
+unsourced if the page never prints the number.
 
 ### Batch 327, exam shorthand that no page carries
 
