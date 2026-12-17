@@ -1,0 +1,51 @@
+{
+  "batch": 267,
+  "file": "data/mock-test/gk/assam-literature/set-12.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0). Four passes: five tautologies, two advisory flags, two more tautologies, then a name correction that needed re-running",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0 after one negative stem was rebuilt as a positive one",
+  "positions": "answer_positions.py -> FAIL on arrival (A 9, B 9, C 1, D 6, run of 5), PASS after one --rebalance (A 6, B 6, C 6, D 7, run 1)",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed; sixteen stems rewritten, thirty-six option texts changed)",
+  "dup": "dup_answers.py -> 50 duplicate groups across 221 files, none of them in this file; Keligopala was the answer to two questions and one of them was rebuilt",
+  "superlatives": "Two rankings failed: the second most important figure of the movement, replaced by the succession the infobox gives, and Sindhu as a Borgeet raga, replaced by the raga-without-tala rule",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 4,
+    "fixed": 25,
+    "already_correct": 8,
+    "removed": 0,
+    "factual_wrong": 4,
+    "structural_fixes": 0,
+    "question_level_fixes": 17,
+    "explanation_rewrites": 25,
+    "total_corrections": 42,
+    "language_fixes": 0,
+    "rebalanced": 1,
+    "note": "Ratnavali belongs to Madhavdev in the Ekasarana page. The Kirtan Ghosha has thirty-one kirtans in twenty-six sections, not four khandas. Beltola was wrong for Belaguri. There is no Dhuwahat Satra. A negative stem was also rebuilt as a positive one."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sankardev - Bordowa in present-day Nagaon; death on 7th or 21st Bhadra; four plays; 'Bhakti pradipa and Rukmini harana'; Dhuwahat near Ahatguri in Majuli; Dhuwahat-Belaguri; Patbausi near Barpeta; successor Madhavdev",
+    "https://en.wikipedia.org/wiki/Madhavdev - 'born in May 1489 at Baligrama in Lakhimpur District'; 'Arjun Bhanjan (also known as Dadhimathan)'; 'nine Jhumura's'; 'His other significant work is the Bhakti Ratnavali'",
+    "https://en.wikipedia.org/wiki/Kirtan_Ghosha - 'twenty six sections and thirty one kirtans'; 'posthumously compiled ... by Ramcharan Thakur'; sections begin Ajamilopakhyana",
+    "https://en.wikipedia.org/wiki/Naam_Ghosa - 'composed by Madhavdeva'; 'nearly one thousand verses'",
+    "https://en.wikipedia.org/wiki/Ekasarana_Dharma - 'Naam Ghoxa and Ratnavali, composed by Madhavdev'; four principles Naam, Deva, Guru, Bhakat; 'Madhavdev introduced the third ... at Belaguri'",
+    "https://en.wikipedia.org/wiki/Barpeta_Satra - 'established by ... Madhabdev in 1505 shakabda (1583 AD)'",
+    "https://en.wikipedia.org/wiki/Borgeet - 'set to specific ragas but not necessarily to any tala'; 'first Borgeet ... at Badrikashram in 1488'",
+    "https://en.wikipedia.org/wiki/Namghar - 'culture and practice naam (devotional songs) and Bhakti of God'",
+    "https://en.wikipedia.org/wiki/Sattriya - 'khol ... Accompanying the khol are various types of Talas or cymbals'"
+  ],
+  "verification": {
+    "method": "Each claim went to the page that covers it. Four attributions were wrong: Ratnavali's author, the Kirtan Ghosha's structure, the name Beltola for Belaguri, and a Dhuwahat Satra that does not exist.",
+    "unverified": 0,
+    "contested": 0,
+    "detail": "audit/report-batch-267.md",
+    "open_items": [
+      "Gunamala has no article, so its form cannot be asked.",
+      "The Bhakti Ratnavali's form is not described anywhere, only that it is Madhavdev's.",
+      "Sindhu is not named as a Borgeet raga in the article.",
+      "Keligopala's subject is not described, and it was doing double duty in this file."
+    ]
+  }
+}

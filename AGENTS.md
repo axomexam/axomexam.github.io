@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 254 (batches 1 to 266) |
-| Left | 85 GK files, 2,125 questions (then 1,037 non-GK files) |
-| Questions scanned | 11,316 |
-| Wrong answers fixed | 611 |
+| Audited with a ledger | 255 (batches 1 to 267) |
+| Left | 84 GK files, 2,100 questions (then 1,037 non-GK files) |
+| Questions scanned | 11,341 |
+| Wrong answers fixed | 615 |
 | Structural fixes (answer text did not match its option) | 3,179 |
-| Explanations improved | 9,195 |
-| Next file, alphabetically | `data/mock-test/gk/assam-literature/set-12.json` |
+| Explanations improved | 9,220 |
+| Next file, alphabetically | `data/mock-test/gk/assam-literature/set-13.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,29 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 267, the Vaishnavite corpus: four attributions wrong
+
+Ratnavali is Madhavdev's in the Ekasarana Dharma page, which lists "Naam Ghoxa and
+Ratnavali, composed by Madhavdev". The file had it as Sankardev's rendering of the
+Bhakti Ratnavali.
+
+The Kirtan Ghosha has twenty-six sections and thirty-one kirtans, not four khandas, and
+its scattered kirtans were compiled after Sankardev's death by Ramcharan Thakur, the
+nephew of Madhavdev.
+
+Beltola is not the place. The Sankardev page has Dhuwahat near Ahatguri in Majuli and
+Dhuwahat-Belaguri for the Bhuyan settlement, and the Ekasarana page says Madhavdev
+accepted Sankardev as guru while at Belaguri. There is also no Dhuwahat Satra; the
+sattra of 1583 is Barpeta, established by Madhavdev.
+
+The four principles are Naam, Deva, Guru and Bhakat, and the page says Sankardev defined
+the first, second and fourth while Madhavdev introduced the third, Guru, at Belaguri.
+That gave a positive replacement for the file's one negative stem.
+
+The Kirtan Ghosha is the page to read for structure, the Naam Ghosa page for verse
+count, the Borgeet page for the raga-without-tala rule and for Badrikashram as the place
+of the first Borgeet, and the Barpeta Satra page for the 1583 date.
 
 ### Batch 266, the early poets: two wrong attributions and two drifted names
 
