@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 314 (batches 1 to 314) |
+| Audited with a ledger | 315 (batches 1 to 315) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 38 GK files, 950 questions |
-| Questions scanned | 12,516 |
-| Wrong answers fixed | 672, as `python3 audit/progress.py` reports |
+| Left | 37 GK files, 925 questions |
+| Questions scanned | 12,541 |
+| Wrong answers fixed | 673, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,259 |
-| Explanations improved | 10,373 |
+| Explanations improved | 10,398 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/indian-history/set-11.json` |
+| Next file, alphabetically | `data/mock-test/gk/indian-history/set-12.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7095,6 +7095,34 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 315, the assembly, and the word that is not on Wikipedia
+
+set-11 is Indus Valley plus Vedic, and it produced one wrong key. Q13 asked for "the Rigvedic tribal
+assembly of all people" and keyed **Vidatha**. Wikipedia's Vedic period page gives that exact
+description to the **samiti**: "Basham ... theorises that sabha was a meeting of great men in the
+tribe, whereas, samiti was a meeting of all free tribesmen" — and the vidatha is never mentioned on
+the page. The key moved to Samiti, and the stem now says "according to A. L. Basham's theory", which
+makes the sabha/samiti contrast the point of the question and keeps Vidatha as a distractor.
+
+Q21 was the reverse case: the term was fine but Wikipedia has never heard of it. "Gavishthi" returns
+nothing; the page that carries it spells it **Gavisti** and says only "mentioned in the context of
+conflict or battle, and this may be related to cattle raids". The old option gloss "search for
+cows" is a dictionary translation, so stem and keyed option both moved to the source's wording
+("Cattle raids and war") — the 307 Q8 exception, recorded as an option-text change.
+
+Q17 is a quieter over-claim: "The Upanishads are also collectively known as Vedanta" is not on any
+page. What the Vedanta page says is "Vedanta means 'conclusion of the Vedas,' and encompasses the
+ideas that emerged from ... the Upanishads", so the stem now asks that and the explanation carries the
+Upanishads link. A reminder that "X is also called Y" needs the alias on the page, not just the
+family resemblance.
+
+Blind re-audit seed 315 hit the corrected question (Q13) and still matched 5/5 (Q0, Q10, Q11, Q13,
+Q22). Positions stayed A7 B6 C6 D6 with longest run 1, but only after repairing a hand swap: moving
+one B-keyed option object to A left `correct` pointing one slot away and the keyed text read
+"Haryana" for a Kalibangan question — the set-16 Q13 trap, caught by the post-swap mismatch check.
+The Assamese gate needed fifteen explanations lengthened past 100 characters, each with a sourced
+second clause rather than filler.
 
 ### Batch 314, twenty-five right answers and four wrong questions
 

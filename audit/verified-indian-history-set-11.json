@@ -1,0 +1,163 @@
+{
+ "batch": 315,
+ "file": "data/mock-test/gk/indian-history/set-11.json",
+ "questions": 25,
+ "verified_on": "2026-12-17",
+ "mode": "strict",
+ "method": "Indus Valley and Vedic Age. One wrong key: the assembly of all free tribesmen is the samiti in Wikipedia's account (Basham's reading), not the vidatha, and the vidatha is not mentioned there at all. One unsourceable term: 'Gavishthi' returns nothing on Wikipedia; the page that carries the term spells it 'Gavisti' and links it to conflict or battle and cattle raids, so the stem and the keyed option were brought to that wording. One over-claim: no page says the Upanishads are 'also known as Vedanta', so the question now asks what Vedanta means, which the Vedanta page does say.",
+ "index_note": "q values are 0-based question indices, matching verified_coverage.py",
+ "counts": {
+  "high_risk_answers": 25,
+  "confirmed_by_source": 22,
+  "single_source": 0,
+  "no_source_found": 1,
+  "wrong_key": 1,
+  "unsourced_claim": 1,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 1,
+  "option_replaced": 1
+ },
+ "confirmed": [
+  {
+   "q": 0,
+   "source": "https://en.wikipedia.org/wiki/Kalibangan",
+   "quote": "{{Short description|Town on the banks of the Ghaggar River in India}} ... | location = [[Rajasthan]], [[India]] | type = Settlement | part_of = ..."
+  },
+  {
+   "q": 1,
+   "source": "https://en.wikipedia.org/wiki/Kalibangan",
+   "quote": "Kalibangan is distinguished by its unique fire altars and \"world's earliest attested ploughed field\"."
+  },
+  {
+   "q": 2,
+   "source": "https://en.wikipedia.org/wiki/Dancing_Girl_(prehistoric_sculpture)",
+   "quote": "The '''Dancing Girl''' is a [[bronze sculpture]] made in [[lost-wax casting]] around 2300–1750 BC in the [[Indus Valley Civilisation]] city of [[Mohenjo-daro]]"
+  },
+  {
+   "q": 3,
+   "source": "https://en.wikipedia.org/wiki/Dholavira",
+   "quote": "{{Short description|Indus Valley Civilisation site in Gujarat, India}} ... | designation1 = WHS | designation1_official_name = Dholavira: A Harappan City ... | designation1_date = 2021"
+  },
+  {
+   "q": 4,
+   "source": "https://en.wikipedia.org/wiki/Rakhigarhi",
+   "quote": "| location = [[Hansi]] district, [[Haryana]], [[India]] ... | area = 350 ha ... 'Rakhigarhi, the largest Harappan site' (external link)"
+  },
+  {
+   "q": 5,
+   "source": "https://en.wikipedia.org/wiki/Indus_script",
+   "quote": "| name = Indus script (Harappan) | type = Undeciphered | typedesc = , possibly [[Bronze Age writing]] or [[proto-writing]]"
+  },
+  {
+   "q": 6,
+   "source": "https://en.wikipedia.org/wiki/Pashupati_seal",
+   "quote": "{{Short description|Steatite seal discovered at Mohenjo-daro}} ... | material = [[Steatite]] ... | created = {{circa|2200 BC}}"
+  },
+  {
+   "q": 7,
+   "source": "https://en.wikipedia.org/wiki/Rigveda",
+   "quote": "| chapters = 10 mandalas | sutras = | verses = 10,552 mantras"
+  },
+  {
+   "q": 8,
+   "source": "https://en.wikipedia.org/wiki/Samaveda",
+   "quote": "{{Short description|Veda of melodies and chants}} ... According to [[Frits Staal]], it is \"the [[Rigveda]] set to music\"."
+  },
+  {
+   "q": 9,
+   "source": "https://en.wikipedia.org/wiki/Yajurveda",
+   "quote": "Yajurveda text describes formula and mantras to be uttered during sacrificial fire (yajna) rituals"
+  },
+  {
+   "q": 10,
+   "source": "https://en.wikipedia.org/wiki/Atharvaveda",
+   "quote": "the legendary priest named ''Atharvan'' who was first to develop prayers to fire, offer Soma, and who composed \"formulas and spells intended to counteract diseases and calamities\""
+  },
+  {
+   "q": 11,
+   "source": "https://en.wikipedia.org/wiki/Indra",
+   "quote": "Indra is the most frequently mentioned deity in the ''[[Rigveda]]''. ... he is the sole dedicatee of approximately 250 hymns"
+  },
+  {
+   "q": 12,
+   "source": "https://en.wikipedia.org/wiki/Soma_(drink)",
+   "quote": "'''''Soma''''' is a ritual drink of importance in the [[Historical Vedic religion]] of the early [[Vedic period|Vedic Indo-Aryans]]. The [[Rigveda]] mentions it, particularly in the [[Mandala 9|Soma Mandala]]."
+  },
+  {
+   "q": 14,
+   "source": "https://en.wikipedia.org/wiki/Ashvamedha",
+   "quote": "It was used by ancient Indian kings to prove their imperial sovereignty: a horse accompanied by the king's warriors would be released to wander for a year."
+  },
+  {
+   "q": 15,
+   "source": "https://en.wikipedia.org/wiki/Vedic_period",
+   "quote": "The ''[[Shatapatha Brahmana]]'' associates the Brahmana with purity of parentage ... Kshatriya with strength, fame, ruling, and warfare"
+  },
+  {
+   "q": 16,
+   "source": "https://en.wikipedia.org/wiki/Brahmana",
+   "quote": "which explain and instruct on the performance of [[Yajna|Vedic rituals]] (in which the related Samhitas are recited)"
+  },
+  {
+   "q": 18,
+   "source": "https://en.wikipedia.org/wiki/Chanhudaro",
+   "quote": "The settlement was inhabited between 4000 and 1700 BCE, and is considered to have been a centre for manufacturing [[carnelian]] [[beads]]. ... Evidence of shell working was found at Chanhudaro and bangles and ladles were made at this site."
+  },
+  {
+   "q": 19,
+   "source": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation",
+   "quote": "Marshall hypothesised the existence of a cult of Mother Goddess worship based upon excavation of several female figurines"
+  },
+  {
+   "q": 20,
+   "source": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation",
+   "quote": "These covered [[carnelian]] products, seal carving, work in copper, bronze, lead, and tin.",
+   "note": "Iron Age in India: 'the Iron Age succeeded Bronze Age India'."
+  },
+  {
+   "q": 22,
+   "source": "https://en.wikipedia.org/wiki/Nirukta",
+   "quote": "{{Short description|Auxiliary science of Hinduism covering etymology}} ... is one of the six ancient [[Vedanga]]"
+  },
+  {
+   "q": 23,
+   "source": "https://en.wikipedia.org/wiki/Shulba_Sutras",
+   "quote": "The '''Shulva Sutras''' or '''Śulbasūtras''' ... are [[sutra]] texts belonging to the [[Śrauta]] ritual and containing geometry related to [[vedi (altar)|fire-altar]] construction."
+  },
+  {
+   "q": 24,
+   "source": "https://en.wikipedia.org/wiki/Banawali",
+   "quote": "{{Short description|Archaeological site in Haryana, India}} ... |location = Baguwali, [[Haryana]], India"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 13,
+   "kind": "wrong_key",
+   "was": "'The Rigvedic tribal assembly of all people was known as which of the following?' keyed to Vidatha",
+   "now": "'According to A. L. Basham's theory, which early Vedic tribal council was a meeting of all free tribesmen?' keyed to Samiti",
+   "source": "https://en.wikipedia.org/wiki/Vedic_period",
+   "quote": "The autonomy of the ''rajan'' was restricted by the tribal councils called ''sabha'' and ''samiti''. ... [[Arthur Llewellyn Basham]] ... theorises that ''sabha'' was a meeting of great men in the tribe, whereas, ''samiti'' was a meeting of all free tribesmen.",
+   "why": "The stem describes the samiti exactly - a meeting of all free tribesmen - but the key pointed at Vidatha, which the Vedic period article never mentions. The key moved to the Samiti option; Vidatha stays as a distractor."
+  },
+  {
+   "q": 17,
+   "kind": "over_claim",
+   "was": "'The Upanishads are also collectively known by which name?' keyed to Vedanta",
+   "now": "'Which name is given to the philosophical texts that form the \\'conclusion of the Vedas\\'?' - same key",
+   "source": "https://en.wikipedia.org/wiki/Vedanta",
+   "quote": "''Vedanta'' means 'conclusion of the [[Vedas]],' and encompasses the ideas that emerged from, or aligned and reinterpreted, the speculations and enumerations contained in the [[Upanishad]]s",
+   "why": "No page states that the Upanishads are 'also known as Vedanta'; the relation the pages do state is that Vedanta means the conclusion of the Vedas and covers the ideas of the Upanishads. The stem now asks that, and the explanation carries the link to the Upanishads. Key unchanged."
+  },
+  {
+   "q": 21,
+   "kind": "unsourced_claim",
+   "was": "'In the early Vedic period, the term Gavishthi referred to which of the following?' keyed to 'Search for cows (war)'",
+   "now": "'In the Rigveda, the term Gavisti is mentioned in the context of which of the following?' keyed to 'Cattle raids and war' (option text changed)",
+   "source": "https://en.wikipedia.org/wiki/Cattle_theft_in_India",
+   "quote": "In the ''Rigveda'', the term ''Gavisti'' is mentioned in the context of conflict or battle, and this may be related to cattle raids state Macdonell and Keith.",
+   "why": "'Gavishthi' returns nothing on Wikipedia and no page gives the gloss 'search for cows'. The page that carries the term spells it Gavisti and restricts itself to 'conflict or battle ... related to cattle raids', so the stem now says that and the keyed option says 'Cattle raids and war'. This is the 307 Q8 exception: the old option text asserted a translation no source supports, so the option text had to move with the stem."
+  }
+ ]
+}

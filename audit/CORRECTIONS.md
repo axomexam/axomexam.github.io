@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 314 | 253 | 12516 | 672 | 3259 | 10373 | 1045 |
+| 315 | 253 | 12541 | 673 | 3259 | 10398 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -325,6 +325,7 @@ every change, question by question with the old text and the new text, is in
 | 312 | `set-20.json` | 25 | 0 | 0 | 25 | 0 |
 | 313 | `set-1.json` | 25 | 1 | 1 | 25 | 0 |
 | 314 | `set-10.json` | 25 | 0 | 0 | 25 | 0 |
+| 315 | `set-11.json` | 25 | 1 | 0 | 25 | 0 |
 
 ## What was wrong, batch by batch
 
@@ -1315,4 +1316,8 @@ Strict mode. One wrong key: Tokyo is no longer the world's most populous urban a
 **Batch 313 — `set-1.json`**
 
 Strict mode, first indian-history file. One wrong key: Sukapha's homeland. Wikipedia places Mong Mao near Ruili in Yunnan, China and describes his route 'from Yunnan to Assam', so the distractor 'China (Yunnan)' is the answer and 'Upper Burma (Mong Mao)' was wrong - the batch-307 shape, where the right answer is already among the options. Two unsourced stems (INC 'founded by', the Delhi Chalo slogan), one negative stem, and four over-claims (Shaka era, 'dethroned', Razia 'first and only', Samaveda 'foundation'). Everything else came back word for word from Wikipedia.
+
+**Batch 315 — `set-11.json`**
+
+Indus Valley and Vedic. Q13 keyed Vidatha for the assembly of all free tribesmen; Wikipedia's Vedic period page gives that description to the samiti and never mentions the vidatha, so the key moved. Q21 used 'Gavishthi' and a gloss ('search for cows') that no article carries - the only page with the term spells it Gavisti and says 'conflict or battle ... related to cattle raids', so stem and keyed option were brought to that. Q17 claimed the Upanishads are 'also known as Vedanta', which no page says; the question now asks what Vedanta means. Everything else - site states, the four Vedas, Indra, Soma, Ashvamedha, the varnas, Brahmanas, Nirukta, Shulba Sutras - came back word for word.
 
