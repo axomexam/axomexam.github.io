@@ -7063,7 +7063,7 @@ Rights, Vitamins, SI Units). The subject list is flat — one small card per
 name, no category/sub-category tree. Subjects without notes show a dashed
 "Soon" card and get no page, so no thin pages are published.
 
-## Session record — 16 December 2026, batches 175 to 303 and the rules learned
+## Session record — 16 December 2026, batches 175 to 304 and the rules learned
 
 This section is the handoff. A new session should read this before touching
 `data/content/gk/`. The table below is kept current; the rules and the open
@@ -7074,18 +7074,18 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 303 (batches 1 to 303) |
-| Left | 48 GK files, 1,200 questions |
-| Questions scanned | 12,241 |
+| Audited with a ledger | 304 (batches 1 to 304) |
+| Left | 47 GK files, 1,175 questions |
+| Questions scanned | 12,266 |
 | Wrong answers fixed | 668, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,253 |
-| Explanations improved | 10,098 |
+| Explanations improved | 10,123 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/geography/set-12.json` |
+| Next file, alphabetically | `data/mock-test/gk/geography/set-13.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7094,6 +7094,25 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 304, three defects the tools cannot see
+
+geography/set-12.json (Assam protected areas) scored 3 under the strict rule, 0 under the old one,
+and no wrong key. The three are worth keeping because two of them passed every automated check.
+
+Q6 asked "which rare primate" about Dibru-Saikhowa. The park's mammal list carries slow loris,
+rhesus macaque, capped langur and hoolock gibbon in one sentence, so three of the four options were
+true. Asking for the ape fixes it, since only the gibbon is one. Ambiguity of this kind is invisible
+to audit_file.py and crosscheck.py; it only shows when the options are checked against the same
+sentence as the answer.
+
+Q10 ("Mini Kaziranga") has no English sentence at all — the Assamese Orang article states it. One
+more reason to fetch the Assamese page for anything Assam-specific.
+
+Q18 said "mainly found in", which neither park article supports; both simply record the bird, so
+the stem now says "recorded".
+
+Blind re-audit seed 304 matched 5/5. All 25 keys were at A for the sixth file running.
 
 ### Batch 303, strict mode: unsourced counts as a defect
 
