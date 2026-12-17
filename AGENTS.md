@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 242 (batches 1 to 254) |
-| Left | 97 GK files, 2,425 questions (then 1,037 non-GK files) |
-| Questions scanned | 11,016 |
-| Wrong answers fixed | 596 |
+| Audited with a ledger | 243 (batches 1 to 255) |
+| Left | 96 GK files, 2,400 questions (then 1,037 non-GK files) |
+| Questions scanned | 11,041 |
+| Wrong answers fixed | 597 |
 | Structural fixes (answer text did not match its option) | 3,179 |
-| Explanations improved | 8,895 |
-| Next file, alphabetically | `data/mock-test/gk/assam-history/set-12.json` |
+| Explanations improved | 8,920 |
+| Next file, alphabetically | `data/mock-test/gk/assam-history/set-13.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,24 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 255, read the infobox before the prose
+
+Q0 asked for the last Mlechchha king and the file said Vanamala. The article's
+infobox lists three leaders: Salasthamba (c. 650), Harjjaravarman (c. 815 to 832) and
+Tyagasimha (c. 890 to 900), and dates the dynasty to c. 650 to 900. Vanamala ruled
+in 832 to 855, in the middle. The key moved to Tyagasimha.
+
+The lesson is to read the infobox leader list for firsts and lasts. Prose mentions
+a king's grants or a temple repair; the infobox is where the line's ends are
+stated, and Q0 had been written from the prose.
+
+Q5 credited Indrapala with copper-plate grants. No article says so. The Mlechchha
+article says "The grants of Ratnapala give the list of 21 kings from Salastamba",
+which is a grant statement the sources do carry, so the option became Ratnapala.
+
+Q18 called Naranarayan the greatest Koch king. No article says it, so the stem now
+uses his dates, 1540 to 1587, from the Kamakhya Temple article.
 
 ### Batch 254, the Tang embassy Wikipedia does not have
 
