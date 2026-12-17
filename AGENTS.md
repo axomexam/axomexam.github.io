@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 221 (batches 1 to 233) |
-| Left | 0 files, 0 questions |
-| Questions scanned | 10,491 |
-| Wrong answers fixed | 553 |
+| Audited with a ledger | 222 (batches 1 to 234) |
+| Left | 119 GK files, 3,175 questions (then 1,037 non-GK files) |
+| Questions scanned | 10,516 |
+| Wrong answers fixed | 555 |
 | Structural fixes (answer text did not match its option) | 3,177 |
-| Explanations improved | 8,370 |
-| Next file, alphabetically | none, the corpus is finished |
+| Explanations improved | 8,395 |
+| Next file, alphabetically | `data/mock-test/gk/art-culture/set-10.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,27 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 234, the GK bank does not end at data/content/gk
+
+The owner's instruction is that the whole site's GK is finished before any other
+subject, so the next work is `data/mock-test/gk`: art-culture 10 files,
+assam-history 20, assam-literature 18, economics 10, geography 20,
+indian-history 20 and polity 20, then the two trending-topics files. That is 120
+files and 3,200 questions. The 1,037 files of science, math, reasoning, english,
+computer and the mixed exam sets come after.
+
+The mock-test files have a different shape from `data/content`: `q{en,as}`,
+`options[{en,as}]`, `correct`, `explanation{en,as}` and no answer field, because
+the option at `correct` is the answer. The gate only checks explanation quality
+on them, so the real work in set-1 was rewriting 25 explanations that each
+restated their own answer.
+
+Two traps in this shape. `answer_positions.py` has a 10% floor as well as a 40%
+ceiling, and set-1 arrived with B at 8%, so the options had to be permuted rather
+than any answer changed. And `crosscheck.py` rule A fires when the answer is
+printed inside the stem, which is easy to do when the answer is a place name and
+the stem names the people or the form, as Manipur and Manipuri did.
 
 ### Batch 233, the last file, and the worst of the recent ones
 
