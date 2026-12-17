@@ -7074,18 +7074,18 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 276 (batches 1 to 276) |
-| Left | 75 GK files, 1,875 questions |
-| Questions scanned | 11,566 |
-| Wrong answers fixed | 635, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,201 |
-| Explanations improved | 9,445 |
+| Audited with a ledger | 277 (batches 1 to 277) |
+| Left | 74 GK files, 1,850 questions |
+| Questions scanned | 11,591 |
+| Wrong answers fixed | 639, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,205 |
+| Explanations improved | 9,470 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/assam-literature/set-5.json` |
+| Next file, alphabetically | `data/mock-test/gk/assam-literature/set-6.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7094,6 +7094,35 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 277, a film that looks like a poem, and a buranji that looks like a kavya
+
+set-5.json arrived with 23 of 25 failing on explanations only. Four stems had to be rebuilt,
+and two of them are the reason this batch is worth a note: both named a work that exists, but
+not as the question said.
+
+সাগৰলৈ বহু দূৰ is not a Hiren Bhattacharyya poem. It is a 1995 Assamese film directed by
+Jahnu Barua, which took the National Film Award for Best Assamese Film and Best Director that
+year. Hiren's page lists thirteen poetry collections and this title is not one of them; a
+search on as.wiki lands on the film's own page. The question now asks for his 1992 Sahitya
+Akademi, given for শইচৰ পথাৰ মানুহ.
+
+কলি ভাৰত is a buranji, and the page that carries the name gives it to দুতিৰাম হাজৰিকা
+("দুতিৰাম হাজৰিকাৰ কলি ভাৰত বুৰঞ্জী"). Kamalakanta Bhattacharya's page lists চিন্তানল and
+চিন্তাতৰংগিনী as his works and কঃ পন্থা (1919) as his prose book, with no Kali Bharat
+anywhere. The question now asks for the two collections his page does give.
+
+The other two rebuilds were superlatives, which is the pattern to watch in this folder. No page
+calls Sankardev the greatest Vaishnava saint-poet, though both his pages carry মহাপুৰুষ, so
+that stem now asks for the honorific. And the Sitaharan Kavya page disputes its own "first"
+label: "কোনো কোনোৱে এই কাব্যখনক ... প্ৰথম ... মহাকাব্য বুলি কৈছে যদিও ৰচনাৰ সমাপ্তিলৈ চাই
+এইখন কাব্যক দ্বিতীয় কাহিনী কাব্য বুলিহে কোৱা উচিত।" Authorship was never in doubt there, so
+only the label went and the dates 1871 and 1888 took its place.
+
+Half this file turns on things rather than poets — a dictionary, a magazine, a film, a body of
+chronicles — so the page of the thing itself is what settles the question. The Charit Puthi
+page, for instance, is where both the "biographies of the gurus" answer and the
+seventeenth-century dating come from.
 
 ### Batch 276, four questions whose answer was not in the options, and Luit Konwar
 
