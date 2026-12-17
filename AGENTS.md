@@ -7121,6 +7121,21 @@ All touched files re-passed the gate, crosscheck, no-removal and positions. Repo
 `audit/report-deep-check-322.md`. Backlog recorded there: 4,485 entries without quotes, 118
 paraphrased quotes.
 
+### Push attempt for batches 310 to 330 - BLOCKED on credentials (17 December 2026)
+
+All 21 batches from 310 to 330 are committed on `main` and on the branch `audit/batches-310-330`,
+28 files, 525 questions, 22 commits since `68b8040`. The push failed:
+
+    remote: Permission to axomexam/axomexam.github.io.git denied to ARATI1880.
+    fatal: unable to access 'https://github.com/axomexam/axomexam.github.io.git/': 403
+
+The remote URL no longer embeds a PAT, so git uses the credential helper, which supplies the
+`GITHUB_TOKEN` of ARATI1880 - an account with `push: false` on this repo. `OH_GIT_CREDENTIAL_ACCESS_TOKEN_GITHUB`
+returns 401 Bad credentials. Nothing has been merged and the counter has not been marked pushed.
+Next session: get write access for that account, or set the remote to a PAT that has it, then run the
+push procedure in the section above from `git push -u origin audit/batches-310-330`. The gate sweep is
+recorded in `audit/report-push-310-330.md` (28/28 PASS on gate, crosscheck, positions, coverage).
+
 ### Batch 330, a label and a president the page does not quite give
 
 Q2 was built on "Father of the Indian Constitution", a label the Ambedkar page never uses - the only
