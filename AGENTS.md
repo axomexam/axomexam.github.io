@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 316 (batches 1 to 316) |
+| Audited with a ledger | 317 (batches 1 to 317) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 36 GK files, 900 questions |
-| Questions scanned | 12,566 |
+| Left | 35 GK files, 875 questions |
+| Questions scanned | 12,591 |
 | Wrong answers fixed | 673, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,259 |
-| Explanations improved | 10,423 |
+| Structural fixes (answer text did not match its option) | 3,260 |
+| Explanations improved | 10,448 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/indian-history/set-13.json` |
+| Next file, alphabetically | `data/mock-test/gk/indian-history/set-14.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7095,6 +7095,35 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 317, the epics that are not Sangam age
+
+set-13 (Mahajanapadas, Magadha, Alexander, Satavahanas, Kushanas, Sangam) produced no wrong key and
+ten defective stems - the highest wrapper count in this run. Three shapes:
+
+Superlatives and firsts. Q12's "greatest ruler of the Satavahana dynasty" is on no page; the
+Gautamiputra page says his mother's Nashik inscription records that he "revived the Satavahana power"
+after defeating the Shakas. Q1's "first to use punch-marked coins on a large scale" is likewise
+absent; the coins page only contrasts symbols (Saurashtra's bull, Panchala's swastika, Magadha's
+several). Both now ask the sourced fact with the old key.
+
+Category errors. Q20 and Q21 called the Silappadikaram and Manimekalai "Sangam age" works; the pages
+date them to about the 5th century and 2nd-6th centuries CE, after the Sangam period. Q18's
+"patronised mainly by the Pandyas" is not on the Sangam page at all - the Pandya page says they are
+"celebrated in the earliest available Tamil poetry". This is a new failure mode worth naming: the
+label on a work ("Sangam", "Vedic", "Mauryan") needs the page's date, not the exam book's.
+
+Words that overstate. Ajatashatru "founded" Pataliputra (he built a fort; Udayin laid the city's
+foundation), Nearchus "historian" (he was the navarch; Arrian was the historian), Hala "compiled" the
+Gathasaptashati (it is "attributed to" him), Kanishka "adopted" Devaputra (a dynastic regnal title;
+his Mathura inscription carries it).
+
+Q5 broke rule A by printing its own answer ("founder of the Shishunaga dynasty"), so the stem was
+rebuilt on the page's account of an ex-amatya placed on the throne by a revolt. Crosscheck A went 1
+to 0.
+
+Blind re-audit seed 317: 5/5 (Q0, Q12, Q14, Q22, Q24). Positions unchanged at A7 B6 C6 D6, no key
+moved, longest run 2. Seventeen explanations needed a sourced second sentence in both languages.
 
 ### Batch 316, the same question twice
 
