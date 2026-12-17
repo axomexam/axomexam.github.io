@@ -1,175 +1,183 @@
 {
-  "batch": 274,
-  "file": "data/mock-test/gk/assam-literature/set-2.json",
-  "questions": 25,
-  "verified_on": "2026-12-16",
-  "method": "The file is a mixed survey, so each claim was checked on the work's own page. The Sudhakantha title needed a diacritic-aware search: the page writes it Sudhakantha in the infobox.",
-  "counts": {
-    "high_risk_answers": 25,
-    "confirmed_by_source": 21,
-    "definitional_or_general": 0,
-    "no_source_found": 4,
-    "corrected": 4,
-    "contested": 0,
-    "note": "Bon Phul was again credited to Raghunath Choudhary but is Jatindra Nath Duwara's book. Patmugi, Dantal Hatir Une Khowa Howdah and Katha Gurucharit have no article of their own, and Q22 asked who wrote a work whose answer described what it is."
+ "batch": 274,
+ "file": "data/mock-test/gk/assam-literature/set-2.json",
+ "questions": 25,
+ "verified_on": "2026-12-16",
+ "method": "The file is a mixed survey, so each claim was checked on the work's own page. The Sudhakantha title needed a diacritic-aware search: the page writes it Sudhakantha in the infobox.",
+ "counts": {
+  "high_risk_answers": 25,
+  "confirmed_by_source": 21,
+  "definitional_or_general": 0,
+  "no_source_found": 4,
+  "corrected": 4,
+  "contested": 0,
+  "note": "Bon Phul was again credited to Raghunath Choudhary but is Jatindra Nath Duwara's book. Patmugi, Dantal Hatir Une Khowa Howdah and Katha Gurucharit have no article of their own, and Q22 asked who wrote a work whose answer described what it is."
+ },
+ "corrected": [
+  {
+   "q": 7,
+   "was": "\"Who wrote the poetry collection Bon Phul?\" answered Raghunath Choudhary",
+   "now": "\"Who wrote the poetry collection Bon Phul?\" answered Jatindra Nath Duwara",
+   "why": "Raghunath Choudhary poetry books are Xaadori (1910), Keteki (1918), Kaarbala (1923), Dohikatara, Navamallika and Gulap, with no Bon Phul. The Duwara page says he was \"the first writer awarded with Sahitya Akademi Award in 1955 for his poetry book Bon Phul\", so the key moved to him.",
+   "source": "https://en.wikipedia.org/wiki/Jatindra_Nath_Duwara"
   },
-  "corrected": [
-    {
-      "q": 7,
-      "was": "\"Who wrote the poetry collection Bon Phul?\" answered Raghunath Choudhary",
-      "now": "\"Who wrote the poetry collection Bon Phul?\" answered Jatindra Nath Duwara",
-      "why": "Raghunath Choudhary poetry books are Xaadori (1910), Keteki (1918), Kaarbala (1923), Dohikatara, Navamallika and Gulap, with no Bon Phul. The Duwara page says he was \"the first writer awarded with Sahitya Akademi Award in 1955 for his poetry book Bon Phul\", so the key moved to him.",
-      "source": "https://en.wikipedia.org/wiki/Jatindra_Nath_Duwara"
-    },
-    {
-      "q": 10,
-      "was": "\"Who wrote the novel Dantal Hatir Une Khowa Howdah?\" answered Indira Goswami",
-      "now": "\"Who wrote Dantal Hatir Une Khowa Howdah, the novel translated as The Moth Eaten Howdah of the Tusker?\" answered Indira Goswami",
-      "why": "The Assamese title is in no article, so the stem now gives the English title the article does carry. Her page lists The Moth Eaten Howdah of the Tusker among her notable works, and the answer holds.",
-      "source": "https://en.wikipedia.org/wiki/Mamoni_Raisom_Goswami"
-    },
-    {
-      "q": 15,
-      "was": "\"Who is the author of the short story Patmugi?\" answered Lakshminath Bezbaroa",
-      "now": "\"Whose first published short story was Xeuti?\" answered Lakshminath Bezbaroa",
-      "why": "Patmugi is in no article. His page says \"Bezbaroa first published short story was Xeuti\", while noting that many scholars take Konya to be the first, so the question moved to that.",
-      "source": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua"
-    },
-    {
-      "q": 22,
-      "was": "\"Who wrote the biography-style work Katha Guru Charit related to Sankardev?\" answered A medieval hagiographical prose chronicle of the Vaishnava gurus",
-      "now": "\"What kind of work is the Katha Gurucharit, cited in the Sankardev article for the first Borgeet?\" answered A medieval hagiographical prose chronicle of the Vaishnava gurus",
-      "why": "The old stem asked who wrote it while the answer described what it is. The Sankardev page cites Katha Gurucharit for the first Borgeet, so the stem now asks what kind of work it is and the answer text fits.",
-      "source": "https://en.wikipedia.org/wiki/Sankardev"
-    }
-  ],
-  "confirmed": [
-    {
-      "q": 0,
-      "answer": "Bhupen Hazarika",
-      "note": "\"other_names = Sudhakantha, Bard of Brahmaputra\"",
-      "source": "https://en.wikipedia.org/wiki/Bhupen_Hazarika"
-    },
-    {
-      "q": 1,
-      "answer": "Sankardev and Madhavdev",
-      "note": "kirtans composed by Sankardev, with one by Madhavdev",
-      "source": "https://en.wikipedia.org/wiki/Kirtan_Ghosha"
-    },
-    {
-      "q": 2,
-      "answer": "Jyoti Prasad Agarwala",
-      "note": "\"produced and directed by ... Jyoti Prasad Agarwala\"",
-      "source": "https://en.wikipedia.org/wiki/Joymoti_(1935_film)"
-    },
-    {
-      "q": 3,
-      "answer": "1935",
-      "note": "\"released by Chitralekha Movietone on 10 March 1935\"",
-      "source": "https://en.wikipedia.org/wiki/Joymoti_(1935_film)"
-    },
-    {
-      "q": 4,
-      "answer": "Bhupen Hazarika",
-      "note": "\"popularly known by the titles Sudhakantha ... and the Bard of Brahmaputra\"",
-      "source": "https://en.wikipedia.org/wiki/Bhupen_Hazarika"
-    },
-    {
-      "q": 5,
-      "answer": "Srimanta Sankardev",
-      "note": "led the neo-Vaishnavite movement in Assam",
-      "source": "https://en.wikipedia.org/wiki/Sankardev"
-    },
-    {
-      "q": 6,
-      "answer": "Ankiya Naat",
-      "note": "\"staging or performance of an Ankiya Nat ... Ankit meaning one act\"",
-      "source": "https://en.wikipedia.org/wiki/Bhaona"
-    },
-    {
-      "q": 8,
-      "answer": "Raghunath Choudhary",
-      "note": "\"known as Bihogi Kobi (poet of birds)\"",
-      "source": "https://en.wikipedia.org/wiki/Raghunath_Choudhary"
-    },
-    {
-      "q": 9,
-      "answer": "Parvati Prasad Baruva",
-      "note": "\"popularly known as the Geetikavi\"",
-      "source": "https://en.wikipedia.org/wiki/Parvati_Prasad_Baruva"
-    },
-    {
-      "q": 11,
-      "answer": "Birendra Kumar Bhattacharya",
-      "note": "\"first ever Assamese writer to receive the Jnanpith Award\"",
-      "source": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya"
-    },
-    {
-      "q": 12,
-      "answer": "Mrityunjay",
-      "note": "\"awarded to him in the year 1979 for his novel Mrityunjay\"",
-      "source": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya"
-    },
-    {
-      "q": 13,
-      "answer": "Buranji",
-      "note": "\"state historical chronicles\" of the Ahom kingdom",
-      "source": "https://en.wikipedia.org/wiki/Buranji"
-    },
-    {
-      "q": 14,
-      "answer": "Anandaram Dhekial Phukan",
-      "note": "\"In 1849, he published Asomiya Lorar Mitra\"",
-      "source": "https://en.wikipedia.org/wiki/Anandaram_Dhekial_Phukan"
-    },
-    {
-      "q": 16,
-      "answer": "Jyoti Prasad Agarwala",
-      "note": "plays list: Karengar Ligiri (1930)",
-      "source": "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala"
-    },
-    {
-      "q": 17,
-      "answer": "Poetry",
-      "note": "\"known for nationalistic as well as mystical poetry\"",
-      "source": "https://en.wikipedia.org/wiki/Nalini_Bala_Devi"
-    },
-    {
-      "q": 18,
-      "answer": "Banikanta Kakati",
-      "note": "\"doctoral research titled Assamese: Its Formation and Development\"",
-      "source": "https://en.wikipedia.org/wiki/Banikanta_Kakati"
-    },
-    {
-      "q": 19,
-      "answer": "Classical ragas used in Sattriya tradition",
-      "note": "\"set to specific ragas\"; raginis not used",
-      "source": "https://en.wikipedia.org/wiki/Borgeet"
-    },
-    {
-      "q": 20,
-      "answer": "Madhavdev",
-      "note": "\"His other significant work is the Bhakti Ratnavali\"",
-      "source": "https://en.wikipedia.org/wiki/Madhavdev"
-    },
-    {
-      "q": 21,
-      "answer": "Sibsagar",
-      "note": "first session at Sibsagar in 1917",
-      "source": "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha"
-    },
-    {
-      "q": 23,
-      "answer": "Birendra Kumar Bhattacharya",
-      "note": "Iyaruingam (1960) Akademi novel",
-      "source": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya"
-    },
-    {
-      "q": 24,
-      "answer": "Romantic Age (Jonaki Yug)",
-      "note": "\"Jonaki marked the dawn of romanticism\"",
-      "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
-    }
-  ],
-  "unverified": []
+  {
+   "q": 10,
+   "was": "\"Who wrote the novel Dantal Hatir Une Khowa Howdah?\" answered Indira Goswami",
+   "now": "\"Who wrote Dantal Hatir Une Khowa Howdah, the novel translated as The Moth Eaten Howdah of the Tusker?\" answered Indira Goswami",
+   "why": "The Assamese title is in no article, so the stem now gives the English title the article does carry. Her page lists The Moth Eaten Howdah of the Tusker among her notable works, and the answer holds.",
+   "source": "https://en.wikipedia.org/wiki/Mamoni_Raisom_Goswami"
+  },
+  {
+   "q": 15,
+   "was": "\"Who is the author of the short story Patmugi?\" answered Lakshminath Bezbaroa",
+   "now": "\"Whose first published short story was Xeuti?\" answered Lakshminath Bezbaroa",
+   "why": "Patmugi is in no article. His page says \"Bezbaroa first published short story was Xeuti\", while noting that many scholars take Konya to be the first, so the question moved to that.",
+   "source": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua"
+  },
+  {
+   "q": 22,
+   "was": "\"Who wrote the biography-style work Katha Guru Charit related to Sankardev?\" answered A medieval hagiographical prose chronicle of the Vaishnava gurus",
+   "now": "\"What kind of work is the Katha Gurucharit, cited in the Sankardev article for the first Borgeet?\" answered A medieval hagiographical prose chronicle of the Vaishnava gurus",
+   "why": "The old stem asked who wrote it while the answer described what it is. The Sankardev page cites Katha Gurucharit for the first Borgeet, so the stem now asks what kind of work it is and the answer text fits.",
+   "source": "https://en.wikipedia.org/wiki/Sankardev"
+  }
+ ],
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "Bhupen Hazarika",
+   "note": "\"other_names = Sudhakantha, Bard of Brahmaputra\"",
+   "source": "https://en.wikipedia.org/wiki/Bhupen_Hazarika"
+  },
+  {
+   "q": 1,
+   "answer": "Sankardev and Madhavdev",
+   "note": "kirtans composed by Sankardev, with one by Madhavdev",
+   "source": "https://en.wikipedia.org/wiki/Kirtan_Ghosha"
+  },
+  {
+   "q": 2,
+   "answer": "Jyoti Prasad Agarwala",
+   "note": "\"produced and directed by ... Jyoti Prasad Agarwala\"",
+   "source": "https://en.wikipedia.org/wiki/Joymoti_(1935_film)"
+  },
+  {
+   "q": 3,
+   "answer": "1935",
+   "note": "\"released by Chitralekha Movietone on 10 March 1935\"",
+   "source": "https://en.wikipedia.org/wiki/Joymoti_(1935_film)"
+  },
+  {
+   "q": 4,
+   "answer": "Bhupen Hazarika",
+   "note": "\"popularly known by the titles Sudhakantha ... and the Bard of Brahmaputra\"",
+   "source": "https://en.wikipedia.org/wiki/Bhupen_Hazarika"
+  },
+  {
+   "q": 5,
+   "answer": "Srimanta Sankardev",
+   "note": "led the neo-Vaishnavite movement in Assam",
+   "source": "https://en.wikipedia.org/wiki/Sankardev"
+  },
+  {
+   "q": 6,
+   "answer": "Ankiya Naat",
+   "note": "\"staging or performance of an Ankiya Nat ... Ankit meaning one act\"",
+   "source": "https://en.wikipedia.org/wiki/Bhaona"
+  },
+  {
+   "q": 8,
+   "answer": "Raghunath Choudhary",
+   "note": "\"known as Bihogi Kobi (poet of birds)\"",
+   "source": "https://en.wikipedia.org/wiki/Raghunath_Choudhary"
+  },
+  {
+   "q": 9,
+   "answer": "Parvati Prasad Baruva",
+   "note": "\"popularly known as the Geetikavi\"",
+   "source": "https://en.wikipedia.org/wiki/Parvati_Prasad_Baruva"
+  },
+  {
+   "q": 11,
+   "answer": "Birendra Kumar Bhattacharya",
+   "note": "\"first ever Assamese writer to receive the Jnanpith Award\"",
+   "source": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya"
+  },
+  {
+   "q": 12,
+   "answer": "Mrityunjay",
+   "note": "\"awarded to him in the year 1979 for his novel Mrityunjay\"",
+   "source": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya"
+  },
+  {
+   "q": 13,
+   "answer": "Buranji",
+   "note": "\"state historical chronicles\" of the Ahom kingdom",
+   "source": "https://en.wikipedia.org/wiki/Buranji"
+  },
+  {
+   "q": 14,
+   "answer": "Anandaram Dhekial Phukan",
+   "note": "\"In 1849, he published Asomiya Lorar Mitra\"",
+   "source": "https://en.wikipedia.org/wiki/Anandaram_Dhekial_Phukan"
+  },
+  {
+   "q": 16,
+   "answer": "Jyoti Prasad Agarwala",
+   "note": "plays list: Karengar Ligiri (1930)",
+   "source": "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala"
+  },
+  {
+   "q": 17,
+   "answer": "Poetry",
+   "note": "\"known for nationalistic as well as mystical poetry\"",
+   "source": "https://en.wikipedia.org/wiki/Nalini_Bala_Devi"
+  },
+  {
+   "q": 18,
+   "answer": "Banikanta Kakati",
+   "note": "\"doctoral research titled Assamese: Its Formation and Development\"",
+   "source": "https://en.wikipedia.org/wiki/Banikanta_Kakati"
+  },
+  {
+   "q": 19,
+   "answer": "Classical ragas used in Sattriya tradition",
+   "note": "\"set to specific ragas\"; raginis not used",
+   "source": "https://en.wikipedia.org/wiki/Borgeet"
+  },
+  {
+   "q": 20,
+   "answer": "Madhavdev",
+   "note": "\"His other significant work is the Bhakti Ratnavali\"",
+   "source": "https://en.wikipedia.org/wiki/Madhavdev"
+  },
+  {
+   "q": 21,
+   "answer": "Sibsagar",
+   "note": "first session at Sibsagar in 1917",
+   "source": "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha"
+  },
+  {
+   "q": 23,
+   "answer": "Birendra Kumar Bhattacharya",
+   "note": "Iyaruingam (1960) Akademi novel",
+   "source": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya"
+  },
+  {
+   "q": 24,
+   "answer": "Romantic Age (Jonaki Yug)",
+   "note": "\"Jonaki marked the dawn of romanticism\"",
+   "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+  }
+ ],
+ "unverified": [],
+ "deep_check": {
+  "date": "2026-12-17",
+  "tool": "audit/verify_quotes.py, audit/deep_check.py",
+  "summary": "q22 meta-stem rewritten: the stem asked what the Sankardev article cited; now asks what kind of work the Katha Gurucharit is. Key unchanged.",
+  "fixed": [
+   "q22 stem"
+  ]
+ }
 }

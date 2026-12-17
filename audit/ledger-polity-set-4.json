@@ -1,0 +1,117 @@
+{
+ "batch": 328,
+ "file": "data/mock-test/gk/polity/set-4.json",
+ "subject": "Political Science - Parliament, Governor & Fundamental Duties",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 3,
+  "wrong_figure": 0,
+  "structural": 1,
+  "over_claim": 1,
+  "duplicate_fact": 0,
+  "defects_total": 6,
+  "single_source": 0,
+  "no_source_found": 3,
+  "factual_wrong": 0,
+  "structural_fixes": 1,
+  "total_corrections": 6,
+  "explanation_rewrites": 25,
+  "language_fixes": 1,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "Parliament, the Governor and Fundamental Duties. Q11's 250 was half right: the Rajya Sabha page gives 245 as the present maximum membership and 250 as the Article 80 capacity, so the stem now names the Article 80 figure. Q13 and Q14 keyed article numbers no page carries (300A, 153) and moved to the articles the pages do carry (31 for property as a fundamental right until 1978, 157 for the Governor's qualifications). Q15's answer, that the Chief Justice of the High Court administers a Governor's oath, is on no page; the President page states who administers the President's oath, so the stem moved there. The Q20 explanation listed Tripura among Sixth Schedule states; the page says Tripura did not obtain its benefit, so the explanation was corrected and the key stood. All other keys held: five-year Lok Sabha term, 12 nominated members, money bills, USSR for Fundamental Duties, the Speaker at joint sittings, 12 schedules now and 8 originally, pleasure of the President, the 42nd Amendment, Anwara Taimur, Part III, the 44th Amendment, the Governor appointing the Chief Minister, Part IV-A, 14 Lok Sabha seats and 126 Assembly seats in Assam, Gopinath Bordoloi. All 25 explanations rewritten and all 25 quotes verify verbatim."
+ },
+ "defects": [
+  {
+   "q": 11,
+   "type": "unsourced_claim",
+   "detail": "'maximum strength 250' conflicts with the page's 'maximum membership of 245'; stem now asks for the Article 80 capacity, which the page gives as 250."
+  },
+  {
+   "q": 13,
+   "type": "unsourced_claim",
+   "detail": "Article 300A appears on no page; moved to Article 31, which the Right to property page says was a fundamental right until 1978."
+  },
+  {
+   "q": 14,
+   "type": "unsourced_claim",
+   "detail": "Article 153 appears on no page; moved to Article 157 for the Governor's qualifications."
+  },
+  {
+   "q": 15,
+   "type": "structural",
+   "detail": "the Governor's oath administrator is on no page; stem moved to the President's oath, administered by the Chief Justice of India."
+  },
+  {
+   "q": 20,
+   "type": "over_claim",
+   "detail": "explanation listed Tripura as a Sixth Schedule state; the page says Manipur and Tripura did not obtain its benefit."
+  },
+  {
+   "q": 0,
+   "type": "language_fixes",
+   "detail": "title 'Mock Test Set 4' did not follow the 'Political Science - <topic> (Set N)' pattern."
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [
+   11,
+   13,
+   14
+  ],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "key_moved": [
+   13,
+   14,
+   15
+  ],
+  "title": 1
+ },
+ "language": {
+  "q": [
+   0
+  ]
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=3 B=4 C=7 D=11",
+  "after": "A=7 B=6 C=6 D=6"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 328,
+  "picked": [
+   10,
+   14,
+   16,
+   20,
+   24
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 14,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-polity-set-4.json",
+  "audit/ledger-polity-set-4.json",
+  "audit/report-batch-328.md"
+ ]
+}

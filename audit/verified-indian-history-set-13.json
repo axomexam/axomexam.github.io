@@ -1,0 +1,190 @@
+{
+ "batch": 317,
+ "file": "data/mock-test/gk/indian-history/set-13.json",
+ "questions": 25,
+ "verified_on": "2026-12-17",
+ "mode": "strict",
+ "method": "Mahajanapadas, Magadha, Alexander, the Satavahanas, the Kushanas and the Sangam age. No key was wrong: all 25 answers are on Wikipedia. What the file did wrong was wrap correct answers in claims the pages do not make - 'first to use punch-marked coins', 'the greatest Satavahana', 'Sangam age' epics, 'patronised mainly by the Pandyas', 'adopted the title Devaputra', 'famous for compiling', 'founded Pataliputra'. One question printed its own answer in the stem (Q5). Ten stems were rebuilt on the sentences the pages actually carry, with no key moved.",
+ "index_note": "q values are 0-based question indices, matching verified_coverage.py",
+ "counts": {
+  "high_risk_answers": 25,
+  "confirmed_by_source": 15,
+  "single_source": 0,
+  "no_source_found": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 3,
+  "wrong_figure": 0,
+  "structural": 1,
+  "over_claim": 6,
+  "option_replaced": 0
+ },
+ "confirmed": [
+  {
+   "q": 0,
+   "source": "https://en.wikipedia.org/wiki/Mahajanapadas",
+   "quote": "The '''Mahājanapadas''' ... were sixteen [[Realm|kingdoms]] and [[aristocracy|aristocratic]] [[republic]]s that existed in [[Outline of ancient India|ancient India]] from the sixth to fourth centuries BCE"
+  },
+  {
+   "q": 2,
+   "source": "https://en.wikipedia.org/wiki/Haryanka_dynasty",
+   "quote": "| capital = [[Rajgir|Rajagriha]]<br>later [[Pataliputra]] ... [[Bimbisara]] is considered to be the founder of the dynasty."
+  },
+  {
+   "q": 3,
+   "source": "https://en.wikipedia.org/wiki/Bimbisara",
+   "quote": "'''Bimbisāra''' (in Buddhist tradition) or '''Shrenika''' ({{transliteration|sa|Śreṇika}}) and '''Seniya''' ({{transliteration|sa|Seṇiya}}) in the [[Jain Agamas (Śvētambara)|Jain histories]]"
+  },
+  {
+   "q": 6,
+   "source": "https://en.wikipedia.org/wiki/Nanda_Empire",
+   "quote": "| leader1 = [[Mahapadma Nanda|Mahapadma]] (first) | year_leader1 = {{Circa|345|340 BCE}} | leader2 = [[Dhana Nanda|Dhana]] (last)"
+  },
+  {
+   "q": 7,
+   "source": "https://en.wikipedia.org/wiki/Maurya_Empire",
+   "quote": "With the defeat of Dhana Nanda, Chandragupta Maurya founded the Maurya Empire."
+  },
+  {
+   "q": 8,
+   "source": "https://en.wikipedia.org/wiki/Battle_of_the_Hydaspes",
+   "quote": "| date = May 326 BC | location = Hydaspes River<br>(modern-day [[Jhelum River]], [[Pakistan]]) | result = [[Macedonia (ancient kingdom)|Macedonian]] victory"
+  },
+  {
+   "q": 9,
+   "source": "https://en.wikipedia.org/wiki/Battle_of_the_Hydaspes",
+   "quote": "he stopped at the Hyphasis (now called the [[Beas River|Beas]]) in 326 BC"
+  },
+  {
+   "q": 11,
+   "source": "https://en.wikipedia.org/wiki/Satavahana_dynasty",
+   "quote": "The [[Puranas]] use the name \"Andhra\" for the Satavahanas. The term \"Andhra\" may refer to the ethnicity or territory of the dynasty ... It does not appear in the dynasty's own records."
+  },
+  {
+   "q": 15,
+   "source": "https://en.wikipedia.org/wiki/Kanishka",
+   "quote": "The main capital of his empire was located at ''[[Puruṣapura]]'' ([[Peshawar]]) in Gandhara, with another major capital at [[Mathura]]."
+  },
+  {
+   "q": 16,
+   "source": "https://en.wikipedia.org/wiki/Western_Satraps",
+   "quote": "The '''Western Satraps''', or '''Western Kshatrapas''' ..., ''Mahakṣatrapa'', \"Great [[Satrap]]s\") were [[Indo-Scythian]] ([[Saka]]) rulers of the western and central parts of India"
+  },
+  {
+   "q": 17,
+   "source": "https://en.wikipedia.org/wiki/Rudradaman_I",
+   "quote": "as described in the Girnar rock inscription of Rudradaman. Rudradaman refers to the Yaudheyas as a militant republic of [[kshatriya]]s ... |[[Junagadh rock inscription of Rudradaman]]"
+  },
+  {
+   "q": 19,
+   "source": "https://en.wikipedia.org/wiki/Tolkāppiyam",
+   "quote": "is the oldest extant Tamil [[grammar]] text and the oldest extant long work of [[Tamil literature]]"
+  },
+  {
+   "q": 22,
+   "source": "https://en.wikipedia.org/wiki/Kural",
+   "quote": "Its authorship is traditionally attributed to [[Thiruvalluvar|Valluvar]], also known in full as Thiruvalluvar."
+  },
+  {
+   "q": 23,
+   "source": "https://en.wikipedia.org/wiki/Faxian",
+   "quote": "Faxian's visit to India occurred during the reign of [[Chandragupta II]]. He entered the Indian subcontinent through the northwest."
+  },
+  {
+   "q": 24,
+   "source": "https://en.wikipedia.org/wiki/Avanti_(region)",
+   "quote": "| capital = [[Ujjain|Ujjayini]] ... The ''janapada'' was divided into two parts by the Vindhyas, the northern part had its capital at [[Ujjain|Ujjayini]] and the southern part had its centre at [[Mahishmati]]."
+  }
+ ],
+ "corrected": [
+  {
+   "q": 1,
+   "kind": "unsourced_claim",
+   "was": "'Which Mahajanapada was the first to use punch-marked silver coins on a large scale?' keyed to Magadha",
+   "now": "'Coins from which Mahajanapada are described as carrying several symbols, unlike the single-symbol coins of Saurashtra and Panchala?' - same key",
+   "source": "https://en.wikipedia.org/wiki/Punch-marked_coins",
+   "quote": "Several of these coins had a single symbol. For example, coins from [[Saurashtra (region)|Saurashtra]] had a humped bull, while those of Dakshin [[Panchala]] had a [[swastika]]. Others, like from [[Magadha (Mahajanapada)|Magadha]], had several symbols.",
+   "why": "No page says Magadha was first to strike punch-marked coins at scale; the coins page says the earliest were karshapanas of 'early Indian kingdoms and tribes'. The symbol contrast is what the page does describe, so the stem now asks that and Magadha stays the key."
+  },
+  {
+   "q": 4,
+   "kind": "over_claim",
+   "was": "'Ajatashatru, the son of Bimbisara, founded which city?' keyed to Pataliputra",
+   "now": "'Ajatashatru originally built which city as a small fort in about 490 BCE?' - same key",
+   "source": "https://en.wikipedia.org/wiki/Pataliputra",
+   "quote": "originally built by [[Magadha (Mahajanapada)|Magadha]] ruler [[Ajatashatru]] in 490 BCE, as a small fort (''Pāṭaligrāma'') near the [[Ganges]] river. [[Udayin]] laid the foundation of the city of Pataliputra",
+   "why": "Ajatashatru built the fort; Udayin laid the foundation of the city. 'Founded' blurred the two, so the stem now says 'built as a small fort', which is the page's wording."
+  },
+  {
+   "q": 5,
+   "kind": "structural",
+   "was": "'Who was the founder of the Shishunaga dynasty of Magadha?' keyed to Shishunaga - the answer was printed in the stem (crosscheck rule A)",
+   "now": "'Which official of the Haryanka rulers was placed on the throne by a popular revolt and founded a new dynasty around 413 BCE?' - same key",
+   "source": "https://en.wikipedia.org/wiki/Shishunaga",
+   "quote": "was the founder of the [[Shaishunaga dynasty]] of the Magadha Empire ... Initially, he was an ''amatya'' (official) of the Magadha empire under the [[Haryanka dynasty]]. He was placed on the throne by the people who revolted against the Haryanka dynasty rule.",
+   "why": "A stem that names the dynasty names the answer. The new stem uses the page's own detail - amatya under the Haryankas, placed on the throne by a revolt - and the name no longer appears."
+  },
+  {
+   "q": 10,
+   "kind": "over_claim",
+   "was": "'Which Greek historian accompanied Alexander and wrote about India?' keyed to Nearchus",
+   "now": "'Who commanded the fleet Alexander built at the Hydaspes, which sailed from the Indus down to the Persian Gulf?' - same key",
+   "source": "https://en.wikipedia.org/wiki/Nearchus",
+   "quote": "was one of the [[Greeks|Greek]] officers, a [[navarch]], in the army of [[Alexander the Great]]. He is known for his celebrated expeditionary voyage starting from the [[Indus River]], through the [[Persian Gulf]] and ending at the mouth of the [[Tigris]]",
+   "why": "Nearchus was an admiral, and the page credits him with the voyage rather than with a history of India; the 'historian who wrote about India' framing belongs to Arrian, who never went with Alexander. The stem now asks for the fleet command, which the page states."
+  },
+  {
+   "q": 12,
+   "kind": "unsourced_claim",
+   "was": "'Who was the greatest ruler of the Satavahana dynasty?' keyed to Gautamiputra Satakarni",
+   "now": "'Whose achievements are recorded in his mother's Nashik inscription, including victories over the Shakas that revived Satavahana power?' - same key",
+   "source": "https://en.wikipedia.org/wiki/Gautamiputra_Satakarni",
+   "quote": "Based on the Nashik inscription of his mother, it appears that Gautamiputra revived the Satavahana power. The inscription states that he defeated the [[Shakas]] ([[Western Kshatrapas]]), the [[Pahlavas]] ([[Indo-Parthian Kingdom|Indo-Parthians]]), and the [[Yavana]]s",
+   "why": "'Greatest ruler' is a textbook superlative that neither the Satavahana page nor the Gautamiputra page states. Both pages do carry the Nashik inscription and the revival of Satavahana power, so the stem asks that."
+  },
+  {
+   "q": 13,
+   "kind": "over_claim",
+   "was": "'The Satavahana ruler Hala is famous for compiling which work?' keyed to Gathasaptashati",
+   "now": "'Which Prakrit anthology of verses is attributed to the Satavahana king Hala?' - same key",
+   "source": "https://en.wikipedia.org/wiki/Gaha_Sattasai",
+   "quote": "The collection is attributed to the king [[Hāla]] who lived in the 1st century.",
+   "why": "The anthology page says 'attributed to', not that Hala compiled it, and it notes that many verses name other poets. 'Attributed' is both accurate and the page's word."
+  },
+  {
+   "q": 14,
+   "kind": "over_claim",
+   "was": "'Which Kushana ruler adopted the title Devaputra (son of God)?' keyed to Kanishka",
+   "now": "'Which Kushan emperor's Mathura inscription styles him Maharaja Rajadiraja Devaputra?' - same key",
+   "source": "https://en.wikipedia.org/wiki/Kanishka",
+   "quote": "''Mahārāja Rājadhirāja Devaputra Kāṇiṣka''<br />\"The Great King, King of Kings, Son of God, Kanishka\".<br />[[Mathura art]], [[Mathura Museum]]",
+   "why": "Devaputra was a Kushan regnal title used across the dynasty (the Allahabad pillar lists Devaputra among Kushan titles), so 'adopted the title' with one name as the answer was too sharp. The Mathura inscription is Kanishka's own and says exactly this."
+  },
+  {
+   "q": 18,
+   "kind": "unsourced_claim",
+   "was": "'The ancient Tamil Sangam literature was patronised mainly by which dynasty?' keyed to Pandya",
+   "now": "'Which dynasty is celebrated in the earliest surviving Tamil poetry, the Sangam literature?' - same key",
+   "source": "https://en.wikipedia.org/wiki/Pandya_dynasty",
+   "quote": "The Pandyas are celebrated in the earliest available Tamil poetry ([[Sangam literature]]).",
+   "why": "The Sangam literature page never says who patronised the assemblies; the Pandya page says they are 'celebrated in' that poetry. The stem now follows the source, and the explanation drops the patronage claim."
+  },
+  {
+   "q": 20,
+   "kind": "over_claim",
+   "was": "'The Sangam age Silappadikaram was composed by whom?' keyed to Ilango Adigal",
+   "now": "'The Tamil epic Silappadikaram is attributed to which author?' - same key",
+   "source": "https://en.wikipedia.org/wiki/Cilappatikaram",
+   "quote": "It is attributed to a prince-turned-jain-monk [[Ilango Adigal|Iḷaṅkō Aṭikaḷ]], and was probably composed in the 5th century CE (although estimates range from 2nd to 6th century CE).",
+   "why": "The epic is dated to about the 5th century CE, after the Sangam period, so calling it a 'Sangam age' work was wrong on its own terms. The stem now says 'Tamil epic', and 'attributed to' matches the page."
+  },
+  {
+   "q": 21,
+   "kind": "over_claim",
+   "was": "'The Manimekalai, a Sangam-era epic, was written by whom?' keyed to Sattanar",
+   "now": "'The Tamil Buddhist epic Manimekalai was composed by whom?' - same key",
+   "source": "https://en.wikipedia.org/wiki/Manimekalai",
+   "quote": "is a [[Tamil language|Tamil]] [[Buddhism | Buddhist]] epic composed by [[Chithalai Chathanar|Kulavāṇikaṉ Seethalai Sataṉar]] probably somewhere between the 2nd century to the 6th century.",
+   "why": "Same problem as Q20: the epic is dated between the 2nd and 6th centuries CE, not to the Sangam age. The stem keeps the sourced description (Tamil Buddhist epic) and the author."
+  }
+ ]
+}

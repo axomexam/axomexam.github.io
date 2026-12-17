@@ -28,8 +28,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Latitude and longitude are measured in degrees, minutes and seconds.",
-        "as": "অক্ষাংশ আৰু দ্ৰাঘিমাংশ ডিগ্ৰী, মিনিট আৰু ছেকেণ্ডত জোখা হয়।"
+        "en": "Latitude is measured in degrees, minutes and seconds, or in decimal degrees, north or south of the equator, and longitude uses the same units east or west.",
+        "as": "অক্ষাংশ ডিগ্ৰী, মিনিট আৰু ছেকেণ্ডত বা দশমিক ডিগ্ৰীত জোখা হয় — বিষুৱৰেখাৰ উত্তৰ বা দক্ষিণে; দ্ৰাঘিমাংশও একেই এককত পূব বা পশ্চিমে জোখা হয়।"
       }
     },
     {
@@ -39,12 +39,12 @@
       },
       "options": [
         {
-          "en": "Equator",
-          "as": "নিরক্ষৰেখা"
-        },
-        {
           "en": "Prime Meridian",
           "as": "মূল মধ্যৰেখা"
+        },
+        {
+          "en": "Equator",
+          "as": "নিরক্ষৰেখা"
         },
         {
           "en": "Tropic of Cancer",
@@ -55,10 +55,10 @@
           "as": "তাৰিখ ৰেখা"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "The Equator is the imaginary line at 0° latitude encircling the Earth.",
-        "as": "নিরক্ষৰেখা হ'ল 0° অক্ষাংশত পৃথিৱীক আগুৰি থকা কাল্পনিক ৰেখা।"
+        "en": "The equator is the imaginary line at 0 degrees latitude, halfway between the poles, and it divides Earth into the Northern and Southern Hemispheres.",
+        "as": "বিষুৱৰেখা 0 ডিগ্ৰী অক্ষাংশত থকা কাল্পনিক ৰেখা, মেৰু দুটাৰ মাজত; ই পৃথিৱীক উত্তৰ আৰু দক্ষিণ গোলাৰ্ধত ভাগ কৰে।"
       }
     },
     {
@@ -68,26 +68,26 @@
       },
       "options": [
         {
-          "en": "180°",
-          "as": "180°"
+          "en": "90° E",
+          "as": "90° পূব"
         },
         {
           "en": "0°",
           "as": "0°"
         },
         {
-          "en": "90° E",
-          "as": "90° পূব"
+          "en": "180°",
+          "as": "180°"
         },
         {
           "en": "90° W",
           "as": "90° পশ্চিম"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "The International Date Line roughly follows the 180° meridian through the Pacific Ocean.",
-        "as": "আন্তঃৰাষ্ট্ৰীয় তাৰিখ ৰেখাই প্ৰশান্ত মহাসাগৰৰ মাজেৰে 180° মধ্যৰেখা অনুসৰণ কৰে।"
+        "en": "The International Date Line passes through the Pacific Ocean, roughly following the 180.0° line of longitude and deviating where it has to keep island groups on one date.",
+        "as": "আন্তঃৰাষ্ট্ৰীয় তাৰিখ ৰেখা প্ৰশান্ত মহাসাগৰৰ মাজেৰে 180.0° দ্ৰাঘিমাংশ অনুসৰণ কৰে, আৰু দ্বীপপুঞ্জৰ তাৰিখ একে ৰাখিবলৈ কিছু ঠাইত বেঁকা হৈ যায়।"
       }
     },
     {
@@ -97,8 +97,8 @@
       },
       "options": [
         {
-          "en": "Thematic map",
-          "as": "বিষয়ভিত্তিক মানচিত্ৰ"
+          "en": "Cadastral map",
+          "as": "ভূমি-অভিলিখন মানচিত্ৰ"
         },
         {
           "en": "Political map",
@@ -109,14 +109,14 @@
           "as": "প্ৰাকৃতিক মানচিত্ৰ"
         },
         {
-          "en": "Cadastral map",
-          "as": "ভূমি-অভিলিখন মানচিত্ৰ"
+          "en": "Thematic map",
+          "as": "বিষয়ভিত্তিক মানচিত্ৰ"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "A thematic map shows a specific theme such as rainfall, temperature or population.",
-        "as": "বিষয়ভিত্তিক মানচিত্ৰই বৰষুণ, উষ্ণতা বা জনসংখ্যাৰ দৰে এটা নিৰ্দিষ্ট বিষয় দেখুৱায়।"
+        "en": "A thematic map portrays the geographic pattern of one subject, and the Map article gives rainfall and population density as examples of the data such maps carry.",
+        "as": "থীমেটিক মানচিত্ৰে এটা বিষয়ৰ ভৌগোলিক বিতৰণ দেখুৱায়; মেপ প্ৰবন্ধই বৰষুণ আৰু জনঘনত্বক এনে মানচিত্ৰই বহন কৰা তথ্যৰ উদাহৰণ বুলি দিছে।"
       }
     },
     {
@@ -144,8 +144,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The scale expresses the ratio between map distance and actual ground distance.",
-        "as": "স্কেলে মানচিত্ৰৰ দূৰত্ব আৰু প্ৰকৃত ভূমিৰ দূৰত্বৰ অনুপাত প্ৰকাশ কৰে।"
+        "en": "The scale of a map is the ratio of a distance on the map to the corresponding distance on the ground, and it is written as a fraction such as 1:50,000.",
+        "as": "মানচিত্ৰৰ স্কেল হৈছে মানচিত্ৰৰ দূৰত্ব আৰু ভূমিৰ সংশ্লিষ্ট দূৰত্বৰ অনুপাত, যি 1:50,000 ৰ দৰে ভগ্নাংশত লিখা হয়।"
       }
     },
     {
@@ -155,12 +155,12 @@
       },
       "options": [
         {
-          "en": "Contours",
-          "as": "সমোন্নতি ৰেখা"
-        },
-        {
           "en": "Isohyets",
           "as": "সমবৰ্ষণ ৰেখা"
+        },
+        {
+          "en": "Contours",
+          "as": "সমোন্নতি ৰেখা"
         },
         {
           "en": "Isotherms",
@@ -171,10 +171,10 @@
           "as": "সমচাপ ৰেখা"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Contour lines join points of equal elevation above sea level.",
-        "as": "সমোন্নতি ৰেখাই সাগৰপৃষ্ঠৰ পৰা সমান উচ্চতাৰ বিন্দুসমূহক সংযোগ কৰে।"
+        "en": "Contour lines connect points of equal elevation above sea level, so a contour map shows valleys, hills and the steepness or gentleness of slopes.",
+        "as": "সমোন্নতি ৰেখাই সাগৰপৃষ্ঠৰ পৰা সমান উচ্চতাৰ বিন্দুবোৰ সংযোগ কৰে; সেয়ে ই উপত্যকা, পাহাৰ আৰু ঢালৰ খাড়াই দেখুৱায়।"
       }
     },
     {
@@ -184,26 +184,26 @@
       },
       "options": [
         {
-          "en": "Isotherms",
-          "as": "সমতাপ ৰেখা"
+          "en": "Contours",
+          "as": "সমোন্নতি ৰেখা"
         },
         {
           "en": "Isohyets",
           "as": "সমবৰ্ষণ ৰেখা"
         },
         {
-          "en": "Contours",
-          "as": "সমোন্নতি ৰেখা"
+          "en": "Isotherms",
+          "as": "সমতাপ ৰেখা"
         },
         {
           "en": "Isobars",
           "as": "সমচাপ ৰেখা"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "Isotherms are lines connecting places with the same temperature.",
-        "as": "সমতাপ ৰেখাই একে উষ্ণতাৰ স্থানসমূহক সংযোগ কৰে।"
+        "en": "An isotherm is a line that connects points on a map which have the same temperature at the time indicated.",
+        "as": "আইছ'থাৰ্ম হৈছে মানচিত্ৰত সেই বিন্দুবোৰ সংযোগ কৰা ৰেখা যিবোৰৰ দেখুওৱা সময়ত উষ্ণতা একে।"
       }
     },
     {
@@ -213,8 +213,8 @@
       },
       "options": [
         {
-          "en": "Isohyets",
-          "as": "সমবৰ্ষণ ৰেখা"
+          "en": "Isobars",
+          "as": "সমচাপ ৰেখা"
         },
         {
           "en": "Isotherms",
@@ -225,14 +225,14 @@
           "as": "সমোন্নতি ৰেখা"
         },
         {
-          "en": "Isobars",
-          "as": "সমচাপ ৰেখা"
+          "en": "Isohyets",
+          "as": "সমবৰ্ষণ ৰেখা"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "Isohyets are lines connecting places of equal rainfall.",
-        "as": "সমবৰ্ষণ ৰেখাই সমান বৰষুণৰ স্থানসমূহক সংযোগ কৰে।"
+        "en": "An isohyet is a line on a map joining points of equal rainfall in a given period, and a map built from them is called an isohyetal map.",
+        "as": "আইছ'হাইয়েট হৈছে নিৰ্দিষ্ট সময়ত সমান বৰষুণৰ বিন্দুবোৰ সংযোগ কৰা ৰেখা; এনে ৰেখাৰে অঁকা মানচিত্ৰক আইছ'হাইয়েটেল মানচিত্ৰ বোলে।"
       }
     },
     {
@@ -260,8 +260,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "A compass rose or north arrow indicates direction on a map.",
-        "as": "দিকদৰ্শক বা উত্তৰ তীৰ্যই মানচিত্ৰত দিশ সূচায়।"
+        "en": "A compass rose is a diagram that displays the orientation of the cardinal directions north, east, south and west, and it appears on maps and compasses.",
+        "as": "দিশ-চক্ৰই উত্তৰ, পূব, দক্ষিণ আৰু পশ্চিম মূল দিশসমূহৰ অৱস্থান দেখুওৱা আৰ্হি, যি মানচিত্ৰ আৰু কম্পাছত থাকে।"
       }
     },
     {
@@ -271,12 +271,12 @@
       },
       "options": [
         {
-          "en": "Surface relief and features",
-          "as": "পৃষ্ঠৰ উচ্চতা আৰু বৈশিষ্ট্য"
-        },
-        {
           "en": "Political boundaries only",
           "as": "কেৱল ৰাজনৈতিক সীমা"
+        },
+        {
+          "en": "Surface relief and features",
+          "as": "পৃষ্ঠৰ উচ্চতা আৰু বৈশিষ্ট্য"
         },
         {
           "en": "Population density only",
@@ -287,10 +287,10 @@
           "as": "বতৰৰ পূৰ্বাভাস"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "A topographic map shows surface relief, elevation and physical features using contour lines.",
-        "as": "ভূ-আকৃতি মানচিত্ৰই সমোন্নতি ৰেখা ব্যৱহাৰ কৰি পৃষ্ঠৰ উচ্চতা আৰু প্ৰাকৃতিক বৈশিষ্ট্য দেখুৱায়।"
+        "en": "A topographic map is characterised by large-scale detail and a quantitative representation of relief, usually drawn with contour lines.",
+        "as": "ভূ-আকৃতি মানচিত্ৰ ডাঙৰ স্কেলৰ বিৱৰণ আৰু উচ্চতাৰ পৰিমাণগত প্ৰকাশৰ বাবে চিনাক্ত; ইয়াক সাধাৰণতে সমোন্নতি ৰেখাৰে আঁকে।"
       }
     },
     {
@@ -300,26 +300,26 @@
       },
       "options": [
         {
-          "en": "Collecting information without direct contact",
-          "as": "প্ৰত্যক্ষ সংস্পৰ্শ নোহোৱাকৈ তথ্য সংগ্ৰহ"
+          "en": "Drawing maps by hand",
+          "as": "হাতেৰে মানচিত্ৰ অঁকা"
         },
         {
           "en": "Measuring rainfall directly",
           "as": "প্ৰত্যক্ষভাৱে বৰষুণ জোখা"
         },
         {
-          "en": "Drawing maps by hand",
-          "as": "হাতেৰে মানচিত্ৰ অঁকা"
+          "en": "Collecting information without direct contact",
+          "as": "প্ৰত্যক্ষ সংস্পৰ্শ নোহোৱাকৈ তথ্য সংগ্ৰহ"
         },
         {
           "en": "Studying only oceans",
           "as": "কেৱল মহাসাগৰ অধ্যয়ন"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "Remote sensing gathers information about the Earth's surface from a distance, using satellites or aircraft.",
-        "as": "দূৰ-সংবেদনে উপগ্ৰহ বা বিমান ব্যৱহাৰ কৰি দূৰৰ পৰা পৃথিৱীৰ পৃষ্ঠৰ তথ্য সংগ্ৰহ কৰে।"
+        "en": "Remote sensing is the acquisition of information about an object or area from a distance, without touching it, usually from satellites or aircraft.",
+        "as": "দূৰ-সংবেদন হৈছে কোনো বস্তু বা অঞ্চলৰ তথ্য দূৰৰ পৰা, স্পৰ্শ নকৰাকৈ সংগ্ৰহ কৰা; সাধাৰণতে উপগ্ৰহ বা বিমানৰ পৰা।"
       }
     },
     {
@@ -329,8 +329,8 @@
       },
       "options": [
         {
-          "en": "Geographic Information System",
-          "as": "ভৌগোলিক তথ্য ব্যৱস্থা"
+          "en": "General Indian Survey",
+          "as": "সাধাৰণ ভাৰতীয় জৰীপ"
         },
         {
           "en": "Global Information Service",
@@ -341,14 +341,14 @@
           "as": "ভূতাত্ত্বিক অনুসন্ধান জৰীপ"
         },
         {
-          "en": "General Indian Survey",
-          "as": "সাধাৰণ ভাৰতীয় জৰীপ"
+          "en": "Geographic Information System",
+          "as": "ভৌগোলিক তথ্য ব্যৱস্থা"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "GIS stands for Geographic Information System, used to capture and analyse spatial data.",
-        "as": "GIS ৰ অৰ্থ ভৌগোলিক তথ্য ব্যৱস্থা; ই স্থানিক তথ্য সংগ্ৰহ আৰু বিশ্লেষণত ব্যৱহৃত হয়।"
+        "en": "A geographic information system consists of integrated hardware and software that store, manage, analyse, edit, output and visualise geographic data.",
+        "as": "ভৌগোলিক তথ্য ব্যৱস্থাত এনে হাৰ্ডৱেৰ আৰু ছফ্টৱেৰ থাকে যিয়ে ভৌগোলিক তথ্য সাঁচি, পৰিচালনা, বিশ্লেষণ আৰু দেখুৱায়।"
       }
     },
     {
@@ -376,8 +376,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The Survey of India is headquartered at Dehradun, Uttarakhand.",
-        "as": "ভাৰতীয় জৰীপ বিভাগৰ মুখ্য কাৰ্যালয় উত্তৰাখণ্ডৰ দেৰাদুনত অৱস্থিত।"
+        "en": "The Survey of India has its headquarters at Hathibarkala Estate on New Cantt Road in Dehradun, Uttarakhand, and the department was formed in 1767.",
+        "as": "ভাৰতীয় জৰীপ বিভাগৰ মুখ্য কাৰ্যালয় উত্তৰাখণ্ডৰ ডেৰাডুনত, নিউ কেণ্ট ৰোডৰ হাথীবৰকালা এষ্টেটত; বিভাগটো 1767 চনত গঠিত হয়।"
       }
     },
     {
@@ -387,12 +387,12 @@
       },
       "options": [
         {
-          "en": "Rain gauge",
-          "as": "বৰষুণ মাপক"
-        },
-        {
           "en": "Barometer",
           "as": "বায়ুচাপ মাপক"
+        },
+        {
+          "en": "Rain gauge",
+          "as": "বৰষুণ মাপক"
         },
         {
           "en": "Anemometer",
@@ -403,10 +403,10 @@
           "as": "আৰ্দ্ৰতা মাপক"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "A rain gauge measures the amount of rainfall over a period.",
-        "as": "বৰষুণ মাপকে এটা সময়ছোৱাত হোৱা বৰষুণৰ পৰিমাণ জোখে।"
+        "en": "A rain gauge is an instrument used by meteorologists and hydrologists to gather and measure the amount of liquid precipitation over a set period.",
+        "as": "বৰষুণ-জোখা যন্ত্ৰ বতৰবিজ্ঞানী আৰু জলবিজ্ঞানীসকলে নিৰ্দিষ্ট সময়ত হোৱা জুলীয়া বৰষুণৰ পৰিমাণ সংগ্ৰহ আৰু জোখ কৰিবলৈ ব্যৱহাৰ কৰে।"
       }
     },
     {
@@ -416,26 +416,26 @@
       },
       "options": [
         {
-          "en": "Anemometer",
-          "as": "বায়ু-গতি মাপক"
+          "en": "Thermometer",
+          "as": "তাপমাপক"
         },
         {
           "en": "Barometer",
           "as": "বায়ুচাপ মাপক"
         },
         {
-          "en": "Thermometer",
-          "as": "তাপমাপক"
+          "en": "Anemometer",
+          "as": "বায়ু-গতি মাপক"
         },
         {
           "en": "Rain gauge",
           "as": "বৰষুণ মাপক"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "An anemometer measures wind speed, while a wind vane shows wind direction.",
-        "as": "বায়ু-গতি মাপকে বতাহৰ গতি জোখে, আনহাতে বায়ু-দিক সূচকে বতাহৰ দিশ দেখুৱায়।"
+        "en": "An anemometer is a device that measures wind speed and direction, and it is a common instrument at weather stations.",
+        "as": "এনিম'মিটাৰ এনে এটা যন্ত্ৰ যিয়ে বতাহৰ গতি আৰু দিশ জোখে; ই বতৰ কেন্দ্ৰত ব্যৱহৃত সাধাৰণ সঁজুলি।"
       }
     },
     {
@@ -445,8 +445,8 @@
       },
       "options": [
         {
-          "en": "Gives the shortest route between two points on a sphere",
-          "as": "গোলকত দুটা বিন্দুৰ মাজত আটাইতকৈ চুটি পথ দিয়ে"
+          "en": "Is always a straight line on a flat map",
+          "as": "সমতল মানচিত্ৰত সদায় সৰল ৰেখা হয়"
         },
         {
           "en": "Avoids all storms",
@@ -457,14 +457,14 @@
           "as": "অক্ষৰেখা অনুসৰণ কৰে"
         },
         {
-          "en": "Is always a straight line on a flat map",
-          "as": "সমতল মানচিত্ৰত সদায় সৰল ৰেখা হয়"
+          "en": "Gives the shortest route between two points on a sphere",
+          "as": "গোলকত দুটা বিন্দুৰ মাজত আটাইতকৈ চুটি পথ দিয়ে"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "A great circle route gives the shortest distance between two points on the Earth's surface.",
-        "as": "মহান বৃত্ত পথে পৃথিৱীৰ পৃষ্ঠত দুটা বিন্দুৰ মাজত আটাইতকৈ কম দূৰত্ব দিয়ে।"
+        "en": "The shorter great-circle arc between two points on a sphere is the shortest surface path between them, which is why great-circle routes save distance.",
+        "as": "গোলকত দুটা বিন্দুৰ মাজৰ সৰু মহান-বৃত্ত চাপেই আটাইতকৈ চুটি ভূপৃষ্ঠ পথ; সেয়ে মহান বৃত্ত পথে দূৰত্ব ৰাহি কৰে।"
       }
     },
     {
@@ -492,8 +492,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The Mercator projection preserves direction and is widely used for navigation, though it distorts area.",
-        "as": "মাৰ্কেটৰ অভিক্ষেপে দিশ সংৰক্ষণ কৰে আৰু পৰিভ্ৰমণত বহুলভাৱে ব্যৱহৃত হয়, যদিও ই কালি বিকৃত কৰে।"
+        "en": "The Mercator projection became the standard map projection for navigation because it shows rhumb lines as straight lines, though it inflates lands far from the equator.",
+        "as": "মাৰ্কেটৰ অভিক্ষেপ নৌ-পৰিভ্ৰমণৰ মানক অভিক্ষেপ হৈ পৰিল, কাৰণ ই ৰাম্ব ৰেখাক সৰল ৰেখা হিচাপে দেখুৱায়; কিন্তু বিষুৱৰ পৰা দূৰৰ ভূমি ডাঙৰ কৰি দেখুৱায়।"
       }
     },
     {
@@ -503,12 +503,12 @@
       },
       "options": [
         {
-          "en": "Retains the true spherical shape",
-          "as": "প্ৰকৃত গোলকীয় আকৃতি সংৰক্ষণ কৰে"
-        },
-        {
           "en": "Is easier to carry",
           "as": "বহন কৰিবলৈ সহজ"
+        },
+        {
+          "en": "Retains the true spherical shape",
+          "as": "প্ৰকৃত গোলকীয় আকৃতি সংৰক্ষণ কৰে"
         },
         {
           "en": "Shows more colours",
@@ -519,10 +519,10 @@
           "as": "ডাঙৰ স্কেল থাকে"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "A globe retains the Earth's true spherical shape, avoiding the distortions of flat maps.",
-        "as": "গোলকে পৃথিৱীৰ প্ৰকৃত গোলকীয় আকৃতি সংৰক্ষণ কৰে, সমতল মানচিত্ৰৰ বিকৃতি এৰাই চলে।"
+        "en": "Unlike a flat map, a globe does not distort the surface it portrays except to scale it down, so it keeps the Earth's true spherical shape.",
+        "as": "সমতল মানচিত্ৰৰ দৰে নহয়, গোলকে দেখুওৱা ভূপৃষ্ঠক কেৱল সৰুকৈ দেখুওৱাৰ বাহিৰে বিকৃত নকৰে; সেয়ে ই পৃথিৱীৰ প্ৰকৃত গোলাকাৰ ৰূপ ৰাখে।"
       }
     },
     {
@@ -532,26 +532,26 @@
       },
       "options": [
         {
-          "en": "The difference in elevation between successive contour lines",
-          "as": "ক্ৰমিক সমোন্নতি ৰেখাৰ মাজৰ উচ্চতাৰ পাৰ্থক্য"
+          "en": "The width of a road",
+          "as": "পথৰ প্ৰস্থ"
         },
         {
           "en": "The distance between two rivers",
           "as": "দুখন নদীৰ মাজৰ দূৰত্ব"
         },
         {
-          "en": "The width of a road",
-          "as": "পথৰ প্ৰস্থ"
+          "en": "The difference in elevation between successive contour lines",
+          "as": "ক্ৰমিক সমোন্নতি ৰেখাৰ মাজৰ উচ্চতাৰ পাৰ্থক্য"
         },
         {
           "en": "The area of a district",
           "as": "জিলাৰ কালি"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "The contour interval is the vertical difference in elevation between adjacent contour lines.",
-        "as": "সমোন্নতি অন্তৰ হ'ল কাষৰীয়া সমোন্নতি ৰেখাসমূহৰ মাজৰ উচ্চতাৰ উলম্ব পাৰ্থক্য।"
+        "en": "The contour interval of a contour map is the difference in elevation between successive contour lines.",
+        "as": "সমোন্নতি মানচিত্ৰৰ সমোন্নতি অন্তৰ হৈছে ক্ৰমাগত দুডাল সমোন্নতি ৰেখাৰ মাজৰ উচ্চতাৰ পাৰ্থক্য।"
       }
     },
     {
@@ -561,8 +561,8 @@
       },
       "options": [
         {
-          "en": "North",
-          "as": "উত্তৰ"
+          "en": "South-East",
+          "as": "দক্ষিণ-পূব"
         },
         {
           "en": "North-East",
@@ -573,14 +573,14 @@
           "as": "দক্ষিণ-পশ্চিম"
         },
         {
-          "en": "South-East",
-          "as": "দক্ষিণ-পূব"
+          "en": "North",
+          "as": "উত্তৰ"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "North, South, East and West are the four cardinal directions; the others are intermediate directions.",
-        "as": "উত্তৰ, দক্ষিণ, পূব আৰু পশ্চিম চাৰিটা মূল দিশ; আনবোৰ মধ্যৱৰ্তী দিশ।"
+        "en": "The four cardinal directions are north, east, south and west; the points that lie between them are called intermediate directions.",
+        "as": "কম্পাছৰ চাৰিটা মূল দিশ হৈছে উত্তৰ, পূব, দক্ষিণ আৰু পশ্চিম; এই চাৰিটা দিশৰ মাজত অৱস্থিত বিন্দুবোৰক মাজৱৰ্তী দিশ বুলি কোৱা হয়।"
       }
     },
     {
@@ -608,8 +608,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The legend explains the meaning of symbols, colours and lines used on a map.",
-        "as": "সংকেতে মানচিত্ৰত ব্যৱহৃত প্ৰতীক, ৰং আৰু ৰেখাৰ অৰ্থ ব্যাখ্যা কৰে।"
+        "en": "A legend, or key, is a guide to the map's symbols: it explains what the colours, lines and symbols printed on the map stand for.",
+        "as": "সংকেত বা কী হৈছে মানচিত্ৰৰ চিহ্নসমূহৰ গাইড — মানচিত্ৰত থকা ৰং, ৰেখা আৰু চিহ্নই কি বুজায় তাক ব্যাখ্যা কৰে।"
       }
     },
     {
@@ -619,12 +619,12 @@
       },
       "options": [
         {
-          "en": "Record land ownership and boundaries",
-          "as": "ভূমিৰ মালিকী আৰু সীমা লিপিবদ্ধ কৰা"
-        },
-        {
           "en": "Show weather patterns",
           "as": "বতৰৰ আৰ্হি দেখুওৱা"
+        },
+        {
+          "en": "Record land ownership and boundaries",
+          "as": "ভূমিৰ মালিকী আৰু সীমা লিপিবদ্ধ কৰা"
         },
         {
           "en": "Show ocean currents",
@@ -635,10 +635,10 @@
           "as": "উদ্ভিদৰ প্ৰকাৰ দেখুওৱা"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Cadastral maps show land parcels, ownership and boundaries, used for revenue administration.",
-        "as": "ভূমি-অভিলিখন মানচিত্ৰই ভূমি খণ্ড, মালিকী আৰু সীমা দেখুৱায়; ৰাজহ প্ৰশাসনত ব্যৱহৃত।"
+        "en": "A cadastre is a comprehensive recording of the metes-and-bounds of a country's real estate, and cadastral maps show land parcels and ownership for revenue work.",
+        "as": "ভূমি-অভিলিখন হৈছে দেশৰ ভূসম্পত্তিৰ সীমা সম্পূৰ্ণভাৱে লিপিবদ্ধ কৰা তালিকা; ভূমি-অভিলিখন মানচিত্ৰই মাটিৰ টুকুৰা আৰু মালিকীস্বত্ব দেখুৱায়।"
       }
     },
     {
@@ -648,26 +648,26 @@
       },
       "options": [
         {
-          "en": "Map projection system",
-          "as": "মানচিত্ৰ অভিক্ষেপ ব্যৱস্থা"
+          "en": "Weather instrument",
+          "as": "বতৰৰ যন্ত্ৰ"
         },
         {
           "en": "Type of compass",
           "as": "দিকদৰ্শকৰ প্ৰকাৰ"
         },
         {
-          "en": "Weather instrument",
-          "as": "বতৰৰ যন্ত্ৰ"
+          "en": "Map projection system",
+          "as": "মানচিত্ৰ অভিক্ষেপ ব্যৱস্থা"
         },
         {
           "en": "Surveying chain",
           "as": "জৰীপৰ শিকলি"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "UTM is a map projection system that divides the Earth into zones for coordinate mapping.",
-        "as": "UTM এটা মানচিত্ৰ অভিক্ষেপ ব্যৱস্থা; ই স্থানাংক মানচিত্ৰণৰ বাবে পৃথিৱীক অঞ্চলত বিভক্ত কৰে।"
+        "en": "The Universal Transverse Mercator is a map projection system whose 60 zones are north-south strips, each covering 6 degrees of longitude.",
+        "as": "ইউনিভাৰ্চেল ট্ৰান্সভাৰ্ছ মাৰ্কেটৰ এটা মানচিত্ৰ-অভিক্ষেপ ব্যৱস্থা; ইয়াৰ 60 টা মণ্ডল উত্তৰ-দক্ষিণ পটি, প্ৰতিটোৱে 6 ডিগ্ৰী দ্ৰাঘিমাংশ সামৰে।"
       }
     },
     {
@@ -677,8 +677,8 @@
       },
       "options": [
         {
-          "en": "Altimeter",
-          "as": "উচ্চতা মাপক"
+          "en": "Barograph",
+          "as": "বায়ুচাপ লেখী"
         },
         {
           "en": "Anemometer",
@@ -689,20 +689,20 @@
           "as": "আৰ্দ্ৰতা মাপক"
         },
         {
-          "en": "Barograph",
-          "as": "বায়ুচাপ লেখী"
+          "en": "Altimeter",
+          "as": "উচ্চতা মাপক"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "An altimeter measures altitude or height above a reference level such as sea level.",
-        "as": "উচ্চতা মাপকে সাগৰপৃষ্ঠৰ দৰে এখন প্ৰসংগ স্তৰৰ পৰা উচ্চতা জোখে।"
+        "en": "An altimeter is an instrument used to measure the altitude of an object relative to a fixed level such as sea level.",
+        "as": "এল্টিমিটাৰ এনে এটা যন্ত্ৰ যিয়ে সাগৰপৃষ্ঠৰ দৰে নিৰ্দিষ্ট সমতলৰ সাপেক্ষে কোনো বস্তুৰ উচ্চতা জোখে।"
       }
     },
     {
       "q": {
-        "en": "A 'physical map' mainly shows:",
-        "as": "'প্ৰাকৃতিক মানচিত্ৰ'ই প্ৰধানকৈ কি দেখুৱায়?"
+        "en": "Unlike thematic maps, which show data such as rainfall or population density, general reference maps chiefly show:",
+        "as": "থীমেটিক মানচিত্ৰই বৰষুণ বা জনঘনত্বৰ দৰে তথ্য দেখুৱায়; ইয়াৰ বিপৰীতে সাধাৰণ প্ৰসংগ মানচিত্ৰই মূলত কি দেখুৱায়?"
       },
       "options": [
         {
@@ -724,8 +724,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "A physical map shows natural features such as mountains, rivers, plains and deserts.",
-        "as": "প্ৰাকৃতিক মানচিত্ৰই পৰ্বত, নদী, সমভূমি আৰু মৰুভূমিৰ দৰে প্ৰাকৃতিক বৈশিষ্ট্য দেখুৱায়।"
+        "en": "General reference maps show natural features such as mountains, rivers and plains, while thematic maps show data such as rainfall or population density.",
+        "as": "সাধাৰণ প্ৰসংগ মানচিত্ৰই পৰ্বত, নদী আৰু সমতলৰ দৰে প্ৰাকৃতিক বৈশিষ্ট্য দেখুৱায়, আনহাতে থীমেটিক মানচিত্ৰই বৰষুণ বা জনঘনত্বৰ দৰে তথ্য দেখুৱায়।"
       }
     }
   ]

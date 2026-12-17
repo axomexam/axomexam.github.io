@@ -1,0 +1,190 @@
+{
+ "batch": 311,
+ "file": "data/mock-test/gk/geography/set-19.json",
+ "questions": 25,
+ "verified_on": "2026-12-17",
+ "mode": "strict",
+ "method": "Assam geography, minerals, energy and industry. Every one of the 25 answers was fetched from Wikipedia with a quote. No wrong key this time; three unsourced claims (Q2 Romanian help for Guwahati Refinery, Q17 tea as the largest employer, Q19 what AIDC promotes), three over-claims (Q0 'oldest refinery' without 'operating', Q4 'principal coal region', Q8 'largest river island' without 'inland') and one structural defect (Q21 negative stem resting on an argument from silence).",
+ "index_note": "q values are 0-based question indices, matching verified_coverage.py",
+ "counts": {
+  "high_risk_answers": 25,
+  "confirmed_by_source": 18,
+  "single_source": 0,
+  "no_source_found": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 3,
+  "wrong_figure": 0,
+  "structural": 1,
+  "over_claim": 3,
+  "option_replaced": 1
+ },
+ "confirmed": [
+  {
+   "q": 1,
+   "source": "https://en.wikipedia.org/wiki/Naharkatia",
+   "quote": "It is well known for [[petroleum]] and [[Natural gas|gas]] reserves.",
+   "note": "Physical geography of Assam adds: 'The Upper Assam districts are major reserves of oil and gas.'"
+  },
+  {
+   "q": 3,
+   "source": "https://en.wikipedia.org/wiki/Assam_separatist_movements",
+   "quote": "The coal mines in Assam, particularly in the Makum coalfield, have been a source of livelihood for many locals.",
+   "note": "Makum article infobox puts the town in Tinsukia district."
+  },
+  {
+   "q": 5,
+   "source": "https://en.wikipedia.org/wiki/Numaligarh_Refinery",
+   "quote": "It is headquartered in [[Guwahati]], with refinery located in [[Golaghat]].",
+   "note": "Also: 'The commercial production commenced from 1 October 2000.'"
+  },
+  {
+   "q": 6,
+   "source": "https://en.wikipedia.org/wiki/Barak_Valley",
+   "quote": "Tea is the important economic activity and Barak Valley have also its proportional share of tea garden in comparison to Brahmaputra valley",
+   "note": "Assam tea article: the state's tea lies 'on either side of the Brahmaputra River'."
+  },
+  {
+   "q": 7,
+   "source": "https://en.wikipedia.org/wiki/Kopili_River",
+   "quote": "The Kopili Hydro Electric Project, located across the districts of Dima Hasao in Assam and Jaintia Hills in Meghalaya and run by the North Eastern Electric Power Corporation, consists of the Khandong and ..."
+  },
+  {
+   "q": 9,
+   "source": "https://en.wikipedia.org/wiki/Brahmaputra_Cracker_and_Polymer_Limited",
+   "quote": "Brahmaputra Cracker and Polymer Limited (commonly abbreviated as the BCPL) is a public sector undertaking situated at Lepetkata, Dibrugarh City, Assam, India. Included in the Assam Accord as an Assam Gas Cracker Project ..."
+  },
+  {
+   "q": 10,
+   "source": "https://en.wikipedia.org/wiki/Namrup",
+   "quote": "Namrup today is known for its three main industries viz. BVFCL (Brahmaputra Valley Fertilizer Corporation Ltd.), APL (Assam Petrochemicals Ltd.) and NTPS (Namrup Thermal Power Station).",
+   "note": "Also: 'The history of this modern town started with the decision of the Indian Government to establish a natural gas-based fertilizer factory in the area during the early 1960s.'"
+  },
+  {
+   "q": 11,
+   "source": "https://en.wikipedia.org/wiki/Physical_geography_of_Assam",
+   "quote": "Assam is endowed with petroleum, natural gas, coal, limestone and many other minor minerals ... Presently, Assam is the 3rd largest producer of petroleum (crude) and natural gas in the country accounting for 16% and 8% respectively"
+  },
+  {
+   "q": 12,
+   "source": "https://en.wikipedia.org/wiki/Assam_silk",
+   "quote": "There are several lakh throw and fly-shuttle handlooms in Assam, but most of them are domestic weaving a few metres of cloth for the use by the family members."
+  },
+  {
+   "q": 13,
+   "source": "https://en.wikipedia.org/wiki/Umrangso",
+   "quote": "===Cement Industry=== * '''Vinay Cement''' : Vinay Cements was set up in 1989 at a capital cost of ₹270 million.",
+   "note": "Physical geography of Assam: 'there is an estimated reserve of 365 million tonnes of limestone near Umrangshu in Dima Hasao district'."
+  },
+  {
+   "q": 14,
+   "source": "https://en.wikipedia.org/wiki/Namrup",
+   "quote": "Namrup today is known for its three main industries viz. BVFCL (Brahmaputra Valley Fertilizer Corporation Ltd.) ...",
+   "note": "Namrup infobox: district Dibrugarh; 'situated close to the foothills of the Patkai Hills'."
+  },
+  {
+   "q": 15,
+   "source": "https://en.wikipedia.org/wiki/Bongaigaon_Refinery",
+   "quote": "Bongaigaon Refinery is an oil refinery and petrochemical complex located in the town of Bongaigaon in the administrative district of Chirang in Assam, India.",
+   "note": "Infobox: location Dhaligaon, Bongaigaon; operator Indian Oil Corporation Limited."
+  },
+  {
+   "q": 16,
+   "source": "https://en.wikipedia.org/wiki/Guwahati_Tea_Auction_Centre",
+   "quote": "The Guwahati Tea Auction Centre (GTAC) is one of the busiest tea trading facilities in the world. It is located in Guwahati and its primary commodity under the hammer is Assam tea",
+   "note": "Inauguration date in the infobox: 25 September 1970."
+  },
+  {
+   "q": 18,
+   "source": "https://en.wikipedia.org/wiki/Muga_silk",
+   "quote": "Muga silk is a variety of wild silk geographically tagged to the state of Assam in India. The silk is known for its extreme durability and has a natural yellowish-golden tint",
+   "note": "Also: 'one of the three major types of indigenous wild silks produced in Assam'."
+  },
+  {
+   "q": 20,
+   "source": "https://en.wikipedia.org/wiki/Digboi",
+   "quote": "Digboi is known as the Oil City of Assam where the first oil well in Asia was drilled. The first refinery was started here as early as 1901."
+  },
+  {
+   "q": 22,
+   "source": "https://en.wikipedia.org/wiki/Culture_of_Assam",
+   "quote": "Presently, Cane and bamboo craft, bell metal and brass craft, silk and cotton weaving, toy and mask making, pottery and terracotta work, wood craft, jewellery making, musical instruments making, etc. are remained as major traditions.",
+   "note": "Also: 'Cane and bamboo craft provides the most commonly used utilities in daily life'."
+  },
+  {
+   "q": 23,
+   "source": "https://en.wikipedia.org/wiki/Assam_State_Electricity_Board",
+   "quote": "the ASEB manages the generation, transmission and distribution of electricity in the state of Assam with its divisions Assam Power Generation Corporation Limited, Assam Electricity Grid Corporation Limited and Assam Power Distribution Company Limited."
+  },
+  {
+   "q": 24,
+   "source": "https://en.wikipedia.org/wiki/Barak_Valley",
+   "quote": "Tea is the important economic activity and Barak Valley have also its proportional share of tea garden in comparison to Brahmaputra valley",
+   "note": "Section 'Economy' illustrates it with 'A tea garden in Cachar district'."
+  }
+ ],
+ "corrected": [
+  {
+   "q": 0,
+   "kind": "over_claim",
+   "was": "'Which is the oldest oil refinery in India, located in Assam?' keyed to Digboi Refinery",
+   "now": "'Which is the oldest operating oil refinery in India, located in Assam?' - same key",
+   "source": "https://en.wikipedia.org/wiki/Digboi_Refinery",
+   "quote": "It is India's oldest operating refinery and one of the oldest operating refineries in the world",
+   "why": "The page claims the oldest *operating* refinery, not the oldest refinery: it also says Digboi is 'Asia's first refinery'. Dropping 'operating' turns a sourced statement into an over-claim, the same qualifier trap as the Andes 'longest continental range' in batch 309."
+  },
+  {
+   "q": 2,
+   "kind": "unsourced_claim",
+   "was": "'The Guwahati Refinery was commissioned with technical help from which country?' keyed to Romania",
+   "now": "'In 1958 India discussed a proposed refinery project in Assam with which country?' - same key",
+   "source": "https://en.wikipedia.org/wiki/India%E2%80%93Romania_relations",
+   "quote": "The Indian and Romanian governments discussed the terms of a proposed a refinery project in Assam in mid-1958.",
+   "why": "The Guwahati Refinery article never mentions Romania; the word only appears in its category list ('India-Romania relations'), and IPIP SA (the Romanian design institute) lists Guwahati only in 'See also' without a sentence. Searching 'Economy of Assam', 'Noonmati', 'Oil India' and 'Petroleum industry in India' found no Romanian-help sentence either. The one sourced Romania-Assam refinery fact is the 1958 discussion, so the stem now asks that and the key stays Romania."
+  },
+  {
+   "q": 4,
+   "kind": "over_claim",
+   "was": "'Which is the principal coal-bearing region of Assam?' keyed to Upper Assam (Tinsukia-Dibrugarh)",
+   "now": "'The Ledo and Margherita collieries lie in which part of Assam?' - same key",
+   "source": "https://en.wikipedia.org/wiki/Physical_geography_of_Assam",
+   "quote": "A Tertiary coal belt is located in Tinsukia, Dibrugarh, Sivasagar, Karbi Anglong and Dima Hasao districts with an estimated reserve of 370 million tonnes.",
+   "why": "No page calls Upper Assam the 'principal' coal region, and the belt explicitly includes the hill districts, so 'Karbi Anglong only' was a half-true distractor. Tinsukia district says 'places like Margherita and Ledo are famous for open cast coal mining', which settles the new stem on one option."
+  },
+  {
+   "q": 8,
+   "kind": "over_claim",
+   "was": "'Which is the largest river island district of Assam known for its satras?' keyed to Majuli",
+   "now": "'Which district of Assam is the world's largest inland river island?' - same key",
+   "source": "https://en.wikipedia.org/wiki/Majuli",
+   "quote": "Majuli is recognized by Guinness World Records as the world's largest inland river island",
+   "why": "'Largest river island' drops the qualifier the record is actually about ('inland'), and the same article notes Britannica disputes the world title. The stem now carries the Guinness wording, plus the 2016 first-island-district fact the explanation cites."
+  },
+  {
+   "q": 17,
+   "kind": "unsourced_claim",
+   "was": "'Which is the largest industry of Assam in terms of employment?' keyed to Tea industry",
+   "now": "'Which industry is described as Assam's biggest contribution to the world?' - same key",
+   "source": "https://en.wikipedia.org/wiki/Economy_of_Assam",
+   "quote": "Assam's biggest contribution to the world is its [[Assam tea|tea]].",
+   "why": "No Wikipedia page gives an employment ranking for Assam's industries ('employ' does not appear in Assam tea or Economy of Assam). The superlative was invented; the sourced superlative on the same subject is 'biggest contribution to the world'."
+  },
+  {
+   "q": 19,
+   "kind": "unsourced_claim",
+   "was": "'The Assam Industrial Development Corporation mainly promotes:' keyed to 'Industrial growth in Assam'",
+   "now": "'Along with the Government of Assam and Oil India Limited, which corporation holds a stake in Assam Petro-Chemicals?' - the four options became organisations, key now AIDC",
+   "source": "https://en.wikipedia.org/wiki/Assam_Petro-Chemicals",
+   "quote": "| owner = {{Unbulleted list|Government of Assam (36.41%)|Oil India Limited (48.71%)|Assam Industrial Development Corporation (11.53%)}}",
+   "why": "There is no Wikipedia article for AIDC (the title 404s), and no page states what it promotes - only that it is a shareholder (Assam Petro-Chemicals, and a stake in the Dibrugarh company). The claim rested on expanding the acronym. No option could answer the sourced fact, so all four option texts were replaced with organisations, which R54 allows in exactly that case; the key stays on AIDC."
+  },
+  {
+   "q": 21,
+   "kind": "structural",
+   "was": "'Which of these minerals is NOT found in significant quantity in Assam?' keyed to Gold",
+   "now": "'Which mineral has about 97 million tonnes of reserves in Dima Hasao and Karbi Anglong, nearly half of it cement grade?' keyed to Limestone",
+   "source": "https://en.wikipedia.org/wiki/Physical_geography_of_Assam",
+   "quote": "The major reserves of limestone are in Dima Hasao and Karbi Anglong districts. A total reserve of 97 million tonnes of limestone has been found in these two districts and almost half of the reserve is of cement grade.",
+   "why": "The negative stem is banned by crosscheck rule E, and 'gold is not found' rested on an argument from silence (the article lists petroleum, gas, coal, limestone, quartzite, kaolin, sillimanite, clay, feldspar and a little iron ore, and simply omits gold). The same mineral-resources paragraph carries a positive fact with a figure, so the question now asks that; the key moved from Gold to Limestone."
+  }
+ ]
+}

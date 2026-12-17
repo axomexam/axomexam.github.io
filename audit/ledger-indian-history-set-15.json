@@ -1,0 +1,174 @@
+{
+ "batch": 319,
+ "file": "data/mock-test/gk/indian-history/set-15.json",
+ "subject": "GK — Indian History (Delhi Sultanate and Regional Kingdoms)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 2,
+  "unsourced_claim": 2,
+  "wrong_figure": 1,
+  "structural": 1,
+  "over_claim": 2,
+  "duplicate_fact": 1,
+  "defects_total": 9,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 2,
+  "structural_fixes": 1,
+  "total_corrections": 9,
+  "explanation_rewrites": 25,
+  "language_fixes": 1,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "The first file in this run with two plainly wrong keys, and in both cases the question's own explanation contradicted the key. Q2 asked who completed the Qutb Minar, keyed Aibak (who started it in 1199), while its explanation said 'Aibak began the Qutb Minar; Iltutmish completed it'. Q23 asked what field Mahmud Gawan served, keyed 'Military conquest of Delhi' while its explanation called him a reforming prime minister; he was the Peshwa. Both keys moved. Seven wrapper defects came along: a duplicate founding fact (Q0/Q3), a rule A violation (Q5), a wrong city list (Q9), two unsourced labels (Q14 'Akbar of the Sultanate', Q17 Persian wheel = Tughlaq) and one superlative (Q20)."
+ },
+ "defects": [
+  {
+   "q": 1,
+   "kind": "over_claim",
+   "detail": "'The real consolidator of the Delhi Sultanate' is not on the page; it describes Iltutmish consolidating against rival amirs. Stem now asks that."
+  },
+  {
+   "q": 2,
+   "kind": "wrong_key",
+   "detail": "'Completed by?' keyed Aibak. Page: 'Started in 1199 by Qutb ud-Din Aibak / completed in ~1220 by his son-in-law Iltutmish'. Key moved to Iltutmish."
+  },
+  {
+   "q": 3,
+   "kind": "duplicate_fact",
+   "detail": "Same founding fact and answer as Q0. Now asks about Aibak's sobriquet Lakhbaksh."
+  },
+  {
+   "q": 5,
+   "kind": "structural",
+   "detail": "Rule A: the stem read 'against which Mongol invasions' with 'Mongol invasions' as the key. Stem now asks which power's attacks he fended off."
+  },
+  {
+   "q": 9,
+   "kind": "wrong_figure",
+   "detail": "'Jaunpur, Firozabad and Hissar' - the page credits Firuzpur, Hisar and Fatehabad. Stem now lists those."
+  },
+  {
+   "q": 14,
+   "kind": "unsourced_claim",
+   "detail": "'Akbar of the Sultanate' returns no Wikipedia hit and is also applied to Firoz Shah. Stem now uses the nephew/son-in-law link and the 1296 overthrow."
+  },
+  {
+   "q": 17,
+   "kind": "unsourced_claim",
+   "detail": "The Persian wheel is attributed to the Delhi Sultanate period, not to the Tughlaqs. Stem now asks which dynasty Firuz Shah's canals belong to."
+  },
+  {
+   "q": 20,
+   "kind": "over_claim",
+   "detail": "'Greatest Vijayanagara ruler' is not on the page. Stem now gives the reign dates 1509-1529 and asks the dynasty."
+  },
+  {
+   "q": 23,
+   "kind": "wrong_key",
+   "detail": "Keyed 'Military conquest of Delhi' while the explanation called Gawan a reforming prime minister. He was the Peshwa/vizier regent; key moved to 'Administration and reform'."
+  }
+ ],
+ "factual": [
+  {
+   "q": 2,
+   "was": "Qutbuddin Aibak",
+   "now": "Iltutmish"
+  },
+  {
+   "q": 23,
+   "was": "Military conquest of Delhi",
+   "now": "Administration and reform"
+  }
+ ],
+ "structural": [
+  {
+   "q": 5,
+   "was": "answer printed in stem",
+   "now": "stem reworded"
+  }
+ ],
+ "language": [
+  {
+   "q": 0,
+   "note": "Q23's Assamese option text belonged to the wrong key; after the key move the Assamese and English sides agree again."
+  }
+ ],
+ "gate": {
+  "result": "PASS",
+  "clean": 25,
+  "failing": 0,
+  "advisory": 0
+ },
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0,
+  "note": "A was 1 at intake (Q5); 0 after the rewrite"
+ },
+ "positions": {
+  "before": {
+   "A": 8,
+   "B": 6,
+   "C": 4,
+   "D": 7,
+   "longest_run": 2,
+   "result": "FAIL"
+  },
+  "after": {
+   "A": 7,
+   "B": 6,
+   "C": 6,
+   "D": 6,
+   "longest_run": 1,
+   "result": "PASS"
+  }
+ },
+ "parity": {
+  "en": 25,
+  "as": 25
+ },
+ "removal": "PASS - no question or option removed; eight stems reworded, two keys moved",
+ "blind": {
+  "seed": 319,
+  "picked": [
+   1,
+   5,
+   17,
+   22,
+   24
+  ],
+  "score": "5/5"
+ },
+ "sources": {
+  "articles": 16,
+  "list": [
+   "Delhi_Sultanate",
+   "Qutb_Minar",
+   "Iltutmish",
+   "Alauddin_Khalji",
+   "Muhammad_bin_Tughluq",
+   "Firuz_Shah_Tughlaq",
+   "Khalji_dynasty",
+   "Balban",
+   "Bahmani_Kingdom",
+   "Lodi_dynasty",
+   "Battle_of_Talikota",
+   "Krishnadevaraya",
+   "Amuktamalyada",
+   "Mahmud_Gawan",
+   "Gol_Gumbaz",
+   "Muslim_period_in_the_Indian_subcontinent"
+  ]
+ },
+ "artifacts": [
+  "audit/report-batch-319.md",
+  "audit/verified-indian-history-set-15.json"
+ ]
+}

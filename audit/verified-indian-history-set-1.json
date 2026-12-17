@@ -1,0 +1,185 @@
+{
+ "batch": 313,
+ "file": "data/mock-test/gk/indian-history/set-1.json",
+ "questions": 25,
+ "verified_on": "2026-12-17",
+ "mode": "strict",
+ "method": "Indian history, mixed. One wrong key: Sukapha's homeland. Wikipedia places Möng Mao close to Ruili in Yunnan, China and describes his route 'from Yunnan to Assam', so 'China (Yunnan)' - which was sitting in the options as a distractor - is the sourced answer and the key moved. Four unsourced or over-claimed stems (INC 'founded by', the Shaka era, the Delhi Chalo slogan, the 'foundation' of Indian music) and one negative stem were rebuilt; no question or option was removed.",
+ "index_note": "q values are 0-based question indices, matching verified_coverage.py",
+ "counts": {
+  "high_risk_answers": 25,
+  "confirmed_by_source": 17,
+  "single_source": 0,
+  "no_source_found": 0,
+  "wrong_key": 1,
+  "unsourced_claim": 2,
+  "wrong_figure": 0,
+  "structural": 1,
+  "over_claim": 4,
+  "option_replaced": 0
+ },
+ "confirmed": [
+  {
+   "q": 1,
+   "source": "https://en.wikipedia.org/wiki/Pragjyotishpura",
+   "quote": "'''Pragjyotishpura''' or '''Pragjyotisapura''', now deemed to be a region within modern [[Guwahati]], is claimed to be an ancient city and capital of the [[Varman dynasty]] (350 - 650 A.D)."
+  },
+  {
+   "q": 4,
+   "source": "https://en.wikipedia.org/wiki/Kalinga_War",
+   "quote": "{{Short description|261 BCE conflict in ancient India}} ... Kalinga (adjacent to the Bay of Bengal) ..."
+  },
+  {
+   "q": 5,
+   "source": "https://en.wikipedia.org/wiki/Reginald_Dyer",
+   "quote": "Later, Dyer's own testimony revealed that the crowd was not given any warning to disperse and he was not remorseful for having ordered his troops to shoot.",
+   "note": "Jallianwala Bagh infobox: 'Reginald Dyer, in charge of 51 soldiers of the 9th Gurkha Rifles and 54th Sikhs'."
+  },
+  {
+   "q": 6,
+   "source": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal",
+   "quote": "In 1765, Robert Clive, as the representative of the East India Company, was given the Diwani of Bengal by the Mughal emperor Shah Alam II. With this a system of dual governance was established, with the nawabs responsible for the Nizamat of Bengal and the company responsible for the Diwani of Bengal."
+  },
+  {
+   "q": 7,
+   "source": "https://en.wikipedia.org/wiki/Partition_of_Bengal_(1905)",
+   "quote": "Announced on 16 October 1905 by [[George Nathaniel Curzon, 1st Marquess Curzon of Kedleston|Lord Curzon]], then [[Governor-General of India|Viceroy of India]] ... The reorganization was undone a mere six years later."
+  },
+  {
+   "q": 8,
+   "source": "https://en.wikipedia.org/wiki/Anekantavada",
+   "quote": "Anekāntavāda ('many-sidedness') is the Jain doctrine about metaphysical truths that emerged in ancient India. ... Anekāntavāda is a fundamental doctrine of Jainism. ... The dialectical concepts of ''syādvāda'' 'conditioned viewpoints' and ''nayavāda'' 'partial viewpoints' were expounded and illustrated from ''anekāntavāda'' in the medieval era"
+  },
+  {
+   "q": 10,
+   "source": "https://en.wikipedia.org/wiki/Sher_Shah_Suri",
+   "quote": "He issued the first [[Rupiya]], organized the postal system of the [[Indian subcontinent]] ...",
+   "note": "Also: 'The system of tri-metalism that came to characterize Mughal coinage was introduced by Sher Shah.'"
+  },
+  {
+   "q": 11,
+   "source": "https://en.wikipedia.org/wiki/Buddhist_councils",
+   "quote": "The famous First Buddhist Council or Communal Recitation is recorded in Buddhist texts as being held soon after the Buddha's passing, when Ananda recited all of the spoken sutras, which were recorded in Rajagriha."
+  },
+  {
+   "q": 14,
+   "source": "https://en.wikipedia.org/wiki/Maniram_Dewan",
+   "quote": "later he was hanged by the British for conspiring against them during the 1857 uprising ... he sent coded letters to [[Piyali Baruah]] ... he urged Kandarpeswar Singha to launch a rebellion against the British",
+   "note": "Infobox: died 26 February 1858, criminal_penalty 'Death by hanging'."
+  },
+  {
+   "q": 15,
+   "source": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857",
+   "quote": "The rebellion began on 10 May 1857 as a [[mutiny]] of [[sepoy]]s of the company's [[garrison]] in [[Meerut]], a town 40 miles northeast of Delhi."
+  },
+  {
+   "q": 16,
+   "source": "https://en.wikipedia.org/wiki/Arya_Samaj",
+   "quote": "| formation = {{Start date and age|1875|04|10|df=yes|p=y}}<br />Bombay ... | founder = [[Dayananda Saraswati]]"
+  },
+  {
+   "q": 17,
+   "source": "https://en.wikipedia.org/wiki/Sangam_literature",
+   "quote": "connotes the early classical [[Tamil literature]] and is the earliest known literature of [[South India]] ... a group of scholars centered around the ancient [[Madurai]]"
+  },
+  {
+   "q": 19,
+   "source": "https://en.wikipedia.org/wiki/Ahom_kingdom",
+   "quote": "The Ahom kingdom was established in 1228 when [[Sukapha]], a Tai prince, entered the Brahmaputra valley, having crossed the Patkai mountain range from Möng Mao."
+  },
+  {
+   "q": 20,
+   "source": "https://en.wikipedia.org/wiki/Salt_March",
+   "quote": "The Salt March, also known as the Salt Satyagraha, Dandi March, and the Dandi Satyagraha, was an act of nonviolent civil disobedience in colonial India, led by Mahatma Gandhi. The 24 day march lasted from 12 March 1930 to 6 April 1930"
+  },
+  {
+   "q": 21,
+   "source": "https://en.wikipedia.org/wiki/Harappa",
+   "quote": "It lies along an old course of the [[Ravi River]], which now runs 8 kilometres to the north."
+  },
+  {
+   "q": 22,
+   "source": "https://en.wikipedia.org/wiki/Mahavira",
+   "quote": "| birth_place = Kshatriyakund / Kundagrāma<br>[[Nāya|Nāya Republic]],<br>[[Vajjika League]]<br>(near present-day [[Vaishali (ancient city)|Vaishali]], [[Bihar]], India)"
+  },
+  {
+   "q": 23,
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Khanwa",
+   "quote": "| date = 16 March 1527 ... | commander2 = '''[[Rana Sanga]]''' ... | result = Mughal victory"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 0,
+   "kind": "over_claim",
+   "was": "'The Indian National Congress was founded in 1885 by whom?' keyed to A. O. Hume",
+   "now": "'The Indian National Congress, founded on 28 December 1885, was the creation of which retired British civil servant?' - same key",
+   "source": "https://en.wikipedia.org/wiki/Allan_Octavian_Hume",
+   "quote": "| office = Founder of [[Indian National Congress]] | term_start = 1885 ... 'father and founder of the Congress'",
+   "why": "The INC infobox lists ten founders - Hume, W. C. Bonnerjee, Dadabhai Naoroji, Surendranath Banerjee and others - and two of them (Bonnerjee and Naoroji) are options, so 'founded by whom' had three defensible answers against the same page. The Hume article calls him 'father and founder of the Congress' and gives 1885-1887 as his founder tenure; the qualifier 'retired British civil servant' now settles the question on one option."
+  },
+  {
+   "q": 2,
+   "kind": "over_claim",
+   "was": "'Which Kushana ruler started an era in AD 78, later known as the Saka Era?' keyed to Kanishka",
+   "now": "'The beginning of the Shaka era (78 CE) was traditionally identified with the accession of which Kushana ruler?' - same key",
+   "source": "https://en.wikipedia.org/wiki/Shaka_era",
+   "quote": "A previously more common view was that the beginning of the Shaka era corresponds to the ascension of [[Kanishka I]] in 78 CE. Moreover, Kanishka was not a Shaka, but a [[Kushana]] ruler.",
+   "why": "The page presents the Kanishka link as a former view, not a fact, and immediately adds that Kanishka was a Kushana and not a Shaka - which is exactly what the old stem ('started an era ... known as the Saka Era') asserted as settled. The stem now carries that hedged wording."
+  },
+  {
+   "q": 3,
+   "kind": "unsourced_claim",
+   "was": "'The British dethroned which Ahom king in 1838, leading to the annexation of the Ahom kingdom?' keyed to Purandar Singha",
+   "now": "'The British formally annexed whose kingdom in 1838, ending the rule of the Ahom dynasty?' - same key",
+   "source": "https://en.wikipedia.org/wiki/Purandar_Singha",
+   "quote": "Later, in 1838 CE, finding him incompetent and a defaulter in payments of revenue, the British formally annexed his kingdom, putting an end to a 600-year reign of the Ahom dynasty.",
+   "why": "The page says the kingdom was annexed; 'dethroned' is not its word and the infobox only shows the reign ending in September 1838 ('Monarchy abolished'). The stem now uses the source's own verb and the 600-year detail."
+  },
+  {
+   "q": 9,
+   "kind": "wrong_key",
+   "was": "'Sukapha entered Assam by crossing the Patkai hills from which region?' keyed to 'Upper Burma (Mong Mao)'",
+   "now": "'Sukapha followed an older known route to Assam from which present-day region?' keyed to 'China (Yunnan)'",
+   "source": "https://en.wikipedia.org/wiki/Sukapha",
+   "quote": "Sukapha was born ... in the Tai state of [[Möng Mao]] (also called Mao-Lung, with the capital at Kieng Sen), close to present-day [[Ruili]] in [[Yunnan]], [[China]]. ... Sukapha followed an older known route from [[Yunnan]] to Assam that passed through [[Myitkyina]], [[Mogaung]] and the upper [[Irrawaddy River]] valley.",
+   "why": "This is the batch-307 Q8 case: the right answer was sitting in the options as a distractor. Wikipedia puts Möng Mao near Ruili in Yunnan, China, and says his route ran 'from Yunnan to Assam' - through Myitkyina and Mogaung in Burma, which is why 'Upper Burma' looks plausible. The key moved from 'Upper Burma (Mong Mao)' to 'China (Yunnan)'; nothing was deleted."
+  },
+  {
+   "q": 12,
+   "kind": "unsourced_claim",
+   "was": "'Who reorganised the Indian National Army (Azad Hind Fauj) and gave the slogan Delhi Chalo?' keyed to Subhas Chandra Bose",
+   "now": "'With Japanese support, who revamped the Indian National Army (INA) in 1943?' - same key",
+   "source": "https://en.wikipedia.org/wiki/Subhas_Chandra_Bose",
+   "quote": "With Japanese support, Bose revamped the [[Indian National Army]] (INA), which comprised Indian [[Prisoner of war|prisoners of war]] of the [[British Indian Army]] who had been captured by the Japanese in the [[Battle of Singapore]].",
+   "why": "'Delhi Chalo' appears nowhere in the Subhas Chandra Bose or Indian National Army articles (a full-text search returns a Trinamool Congress poster), so the slogan half of the stem was unsourced - batch 306 Q3 again. The sourced half (revamping the INA with Japanese support) is now the whole question."
+  },
+  {
+   "q": 13,
+   "kind": "structural",
+   "was": "'Which of the following works was NOT written by Kalidasa?' keyed to Mudrarakshasa",
+   "now": "'Which of the following Sanskrit plays was written by Vishakhadatta?' - same key",
+   "source": "https://en.wikipedia.org/wiki/Mudrarakshasa",
+   "quote": "{{Short description|Sanskrit play by Vishakhadatta}} ... | writer = [[Vishakhadatta]] | characters = Chandragupta Maurya, Chanakya, Rakshasa ...",
+   "why": "A negative stem is banned by crosscheck rule E. One option at a time: Meghaduta and Raghuvamsha are poems, so a 'which play' question cannot work; asking who wrote Mudrarakshasa's play in the positive - Vishakhadatta - keeps the same four options and the same key without a NOT."
+  },
+  {
+   "q": 18,
+   "kind": "over_claim",
+   "was": "'Who was the first and only woman ruler of the Delhi Sultanate?' keyed to Razia Sultan",
+   "now": "'Who remains the only woman to have sat upon the throne of Delhi?' - same key",
+   "source": "https://en.wikipedia.org/wiki/Razia_Sultan",
+   "quote": "She remains the only woman to have sat upon the throne of Delhi.",
+   "why": "The page claims the 'only woman on the throne of Delhi', not a 'first and only woman ruler of the Delhi Sultanate'; the second phrase adds a frame (first, Sultanate-specific) the page does not use. The stem now quotes the page."
+  },
+  {
+   "q": 24,
+   "kind": "over_claim",
+   "was": "'Which Veda is regarded as the foundation of Indian classical music?' keyed to Samaveda",
+   "now": "'Indian classical music is described as rooted in which Veda?' - same key",
+   "source": "https://en.wikipedia.org/wiki/Samaveda",
+   "quote": "The Indian classical music and dance, states Guy Beck, is rooted in the sonic and musical dimensions of the Sama Veda, along with the Upanishads and Agamas.",
+   "why": "No page says 'foundation'; the sourced wording is 'rooted in the sonic and musical dimensions of the Sama Veda', and it also names the Upanishads and Agamas, which a 'foundation' claim would hide. The stem now uses 'rooted'."
+  }
+ ]
+}

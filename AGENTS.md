@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 309 (batches 1 to 309) |
+| Audited with a ledger | 330 (batches 1 to 330) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 42 GK files, 1,050 questions |
-| Questions scanned | 12,391 |
-| Wrong answers fixed | 670, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,257 |
-| Explanations improved | 10,248 |
+| Left | 22 GK files, 550 questions |
+| Questions scanned | 12,916 |
+| Wrong answers fixed | 681, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,281 |
+| Explanations improved | 10,773 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/geography/set-18.json` |
+| Next file, alphabetically | `data/mock-test/gk/polity/set-7.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7095,6 +7095,518 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Deep check, 17 December 2026 — the gate's two blind spots
+
+Four clean-key batches in a row prompted an audit of the audit rather than another file. Two tools
+were written: `audit/verify_quotes.py` (is the recorded quote on the cited page?) and
+`audit/deep_check.py` (is the keyed answer on that page?). Over 282 ledgers: 5,067 entries carry a
+source, only 582 carry a quote, and of those 464 are verbatim, 28 partial and 90 absent. The
+answer-level pass flagged 271 rows; hand triage showed nearly all were formatting or transliteration
+artifacts, and the real defects were these:
+
+- **19 meta-stems** across assam-literature sets 2, 11, 12, 13, 14, 15, 18 and geography set 20,
+  which asked what "the article" or "the page" says. All rewritten as plain questions, keys untouched.
+- **assam-literature set-14 Q3** had two correct options: the source names Banhi, Ramdhenu and
+  Awahan as journals where Chaliha's stories appeared, and both Banhi and Ramdhenu were options. The
+  Ramdhenu option became Assam Bandhu.
+- **indian-history set-18 Q2** spelled the conqueror of Goa "Alfonso"; the article and the explanation
+  both say "Afonso de Albuquerque". **Q17** keyed "Munro and Read", but the Ryotwari article names
+  only Munro, so the pair options became single names with Munro keyed.
+- **indian-history set-10 Q18** (Lokapriya) cited the English article, which never uses the word; the
+  Assamese article does, so the source moved to as.wikipedia. **Q2** cited a Tibet-campaign article
+  that now 404s; the fact is on the Bakhtiyar Khalji biography.
+
+All touched files re-passed the gate, crosscheck, no-removal and positions. Report:
+`audit/report-deep-check-322.md`. Backlog recorded there: 4,485 entries without quotes, 118
+paraphrased quotes.
+
+### Push attempt for batches 310 to 330 - BLOCKED on credentials (17 December 2026)
+
+All 21 batches from 310 to 330 are committed on `main` and on the branch `audit/batches-310-330`,
+28 files, 525 questions, 22 commits since `68b8040`. The push failed:
+
+    remote: Permission to axomexam/axomexam.github.io.git denied to ARATI1880.
+    fatal: unable to access 'https://github.com/axomexam/axomexam.github.io.git/': 403
+
+The remote URL no longer embeds a PAT, so git uses the credential helper, which supplies the
+`GITHUB_TOKEN` of ARATI1880 - an account with `push: false` on this repo. `OH_GIT_CREDENTIAL_ACCESS_TOKEN_GITHUB`
+returns 401 Bad credentials. Nothing has been merged and the counter has not been marked pushed.
+Next session: get write access for that account, or set the remote to a PAT that has it, then run the
+push procedure in the section above from `git push -u origin audit/batches-310-330`. The gate sweep is
+recorded in `audit/report-push-310-330.md` (28/28 PASS on gate, crosscheck, positions, coverage).
+
+### Batch 330, a label and a president the page does not quite give
+
+Q2 was built on "Father of the Indian Constitution", a label the Ambedkar page never uses - the only
+"Father" there is the meaning of "Babasaheb" - so the stem moved to a fact the page states outright,
+"Sworn in as India's first Law and Justice Minister", with the same key. Q4 asked for the President of
+the Constituent Assembly while the page's infobox separates "First President: Sachchidananda Sinha"
+from "President (Permanent): Dr. Rajendra Prasad", and both names were in the options, so the stem now
+says permanent. Q13 was the second lower-case negative stem in two files ("and not to foreigners"),
+confirming that rule E's capitals-only regex needs a human read every time. Q14's explanation cited
+Article 300A again, the same number no page carries as in batch 328, so the clause was dropped. No key
+moved in this file.
+
+### Batch 329, a district that was added after the file was written
+
+Q22 said the Bodoland Territorial Region has four districts and keyed 4. The BTR page says "It is made
+up of five districts" and its table lists Tamulpur, carved out of Baksa. So the key became 5, and Q7 -
+a banned negative stem built on the same four-district list - could not simply be flipped, because
+three of its four options really are in the BTR; it now asks for the region's headquarters, Kokrajhar,
+which the infobox gives. Q9 keyed Article 213 for the Governor's ordinance power, but the Governor page
+mentions 213 only in a list of powers and never ties it to ordinances, while the Constitution page ties
+Article 123 to the President's ordinances, so the stem moved to the President. Q15 read "available only
+to citizens and not to foreigners" - a negative stem in lower case, which rule E cannot see because it
+matches NOT in capitals; it is now positive. Lesson: rule E is case-sensitive, so read stems for
+negation by hand, and district lists in Assam keep changing, so count them from the page's table.
+
+### Batch 328, a number that the page gives twice
+
+Q11 keyed the Rajya Sabha's strength as 250, and the Rajya Sabha page carries both figures - "a
+maximum membership of 245, of which 233 are indirectly elected" and "the total allowed capacity is
+250 (238 elected, 12 appointed) according to article 80". With 245 also sitting in the options as a
+distractor, the stem had to name one of them, so it now asks for the Article 80 capacity and the
+explanation gives both numbers. Q13 and Q14 keyed Articles 300A and 153, neither of which any page
+prints, so both moved to the numbers the pages do carry - Article 31 for property as a fundamental
+right until 1978, Article 157 for the Governor's qualifications. Q15 said the Chief Justice of the
+High Court administers a Governor's oath; no page states that, while the President page states who
+administers the President's oath, so the stem moved to the President. Q20's explanation listed
+Tripura among Sixth Schedule states and the page says Manipur and Tripura "did not obtain the benefit
+of the Sixth Schedule" - key stood, explanation corrected. Lesson: when a page prints two figures for
+the same thing, the stem must choose one, and a key that is right in the Constitution is still
+unsourced if the page never prints the number.
+
+### Batch 327, exam shorthand that no page carries
+
+Every key in set-3 held, but four writ questions were phrased in coaching shorthand the pages do not
+carry - "quash the order of a lower court", "release a person who is illegally detained", "prevent a
+court exceeding its jurisdiction", "enquire into a claim to a public office" - so each stem now uses
+the page's own definition and the keys stayed put. Q5 said the Assam Accord was signed with "AASU and
+AAGSP"; the Accord page lists AASU and others, the Government of India and the Government of Assam,
+and never AAGSP, while the Assam Movement page says the movement was "Led by AASU and AAGSP", so the
+stem moved to the movement. Q24 keyed Article 214 for High Courts, a number no page carries; it now
+asks which Article lets the High Courts issue writs, and the key moved to Article 226. Lesson: a
+correct article number is still an unsourced claim if no page prints it, and a paraphrase in a stem
+is a fact of its own that has to be checked.
+
+### Batch 326, a number that moved while the file slept
+
+Q9 gave the Supreme Court's sanctioned strength as 34, the 2019 figure, and no option held the real
+one. The Supreme Court page now runs the series "31 in 2009, 34 in 2019, to 38 in 2026", so in
+December 2026 the answer is 38 - option text changed and keyed, stem dated "as of 2026". Q17 claimed
+the Governor's office came from the Government of India Act 1935, which no page states; the influence
+table credits Canada with "Appointment of Governor of states by Centre", so the question moved there
+and the key with it. Q12 asked under which Article judicial review is exercised, but the Judicial
+review page lists Articles 13, 32, 131-136, 143, 226 and 246 and three of those were options - a stem
+with three right answers. It now asks what Article 13 does. Q20's "Members of an electoral college"
+was also true because Article 66 calls the MPs-only body an electoral college; the distractor now
+names MLAs and MPs. Lesson: a number with a date inside it needs the date checked, and an "under
+which Article" stem needs the page's full list of articles before the key is trusted.
+
+### Batch 325, article numbers that no page carries
+
+Polity set 1 held on the law - all 25 keys survived - but three habits needed repair. Q19 keyed
+Article 326 as the adult-suffrage article; no page says that, while the Sixty-first Amendment page
+says Article 326 "concerns elections to the Lok Sabha and the Assemblies", so the stem now asks that.
+Q22 asked who is called the Father of the Indian Constitution; that label is on neither the Ambedkar
+page nor the Constitution page, but his infobox records "order = 1st, office = Minister of Law and
+Justice", so the stem now asks that. Two explanations cited Article 65 and Article 54, neither of
+which appears on any page used, so both now give the sourced fact and drop the number. Lesson: an
+article number is a citation like any other, and a citation needs a page behind it - verify the
+number, not just the rule. The file title was the bare "Mock Test Set 1" and now follows the
+"Political Science - <topic> (Set N)" pattern.
+
+### Batch 324, a key that contradicted its own explanation
+
+The national-movement file. Q22 asked who signed the Poona Pact with Gandhi and keyed Jawaharlal
+Nehru, while its own explanation said "signed between Gandhi and Ambedkar" and the Poona Pact page
+says "a negotiated settlement between Mahatma Gandhi and B. R. Ambedkar". The gate passed it because
+it only checks that the explanation is long enough and names an answer, never that the answer named
+is the keyed one. Add that comparison to the reading pass: read the explanation against the key, not
+just against the source. Q9 asked who founded "the Home Rule League in India" in 1916 and keyed
+Annie Besant with Tilak among the options; the Indian Home Rule movement page says Tilak founded the
+first league at Belgaum in April 1916 and Besant the second at Adyar in September, so the stem now
+asks the second league. Q12 called Michael O'Dwyer a General; he was Lieutenant Governor of Punjab.
+All 25 quotes verify verbatim. Note for the next session: `audit/ledger-indian-history-set-2.json`
+through `set-9.json` do not exist, so those eight files predate the ledger rule and are counted as
+left; decide whether to re-audit them or to write ledgers from the old batch records.
+
+### Batch 323, two keys that did not answer their own stems
+
+The reform-movements file, first one audited with the two new checkers. Q8 asked who moved the
+Theosophical Society to Adyar and keyed Annie Besant; the Theosophical Society page gives the move to
+"Blavatsky and Olcott" around 1880, and both were options, so the question had two right answers and
+the key was neither. The Besant page supports her 1907 presidency, so the stem now asks that. Q23
+asked who led the section produced when the "Brahmo Samaj of India" split and keyed Keshab; the 1878
+breakaway was the Sadharan Brahmo Samaj of Sivanath Sastri, who was not an option, so the stem now
+asks who led the 1866 body. Q9's National Social Conference has no Wikipedia page at all; the stem
+now asks about Induprakash, which the Ranade page states. Q7 offered "Allan Octavian Hume" and "A. O.
+Hume" as separate options - the crosscheck compares text, not people, so it passed. Q12 keyed
+"Shudras and women" where the page says "women, peasants, and Dalits", and Q17's explanation said
+1887 for the Dev Samaj where the page says 1886. Lesson: read the cited sentence against the stem,
+not just against the key; a key can be a true fact about the wrong question.
+
+### Batch 322, the Doctrine of Lapse that was not used
+
+set-18 (Europeans and the early Company) had no wrong key, but its Q21 was wrong in law: the stem said
+Awadh was annexed in 1856 "under the Doctrine of Lapse". The Doctrine of lapse page says the opposite -
+"Awadh (1856) is widely believed to have been annexed under the doctrine, but in fact was annexed by
+Dalhousie under the pretext of mis-governance". The key (Awadh) stays and the stem now gives the pretext
+the source gives. A stem can be factually wrong without the key being wrong; this is the first case in the
+run where the error was legal rather than numeric.
+
+Q0 also needed care: "first factory at Surat" is imprecise because the page separates the temporary factory
+at Masulipatnam (1605) from the "First Permanent Factory" at Surat (1613). Q5 asked the same fact, so it moved
+to the Battle of Swally of 1612 at Surat. Q16 duplicated Q14's Permanent Settlement and moved to Cornwallis's
+Third Anglo-Mysore War and the 1792 hostages.
+
+Two more labels no page carries: the 1765 dual government of Bengal (Q13 now the Treaty of Allahabad
+negotiation, which the treaty page attributes to Clive) and "Father of Civil Services" (Q19 now the Cornwallis
+Code of 1793 and its three branches). Q17's keyed option misspelled Alexander Read as "Reed".
+
+Blind re-audit seed 322: 5/5 (Q2, Q4, Q13, Q22, Q24). Positions went A6 B5 C10 D4 (a FAIL) to A7 B6 C6 D6
+with the rebalance helper.
+
+### Batch 321, the greatest extent that nobody claims
+
+set-17 (Marathas, Sikhs, later Mughals) had no wrong key and eight wrapper defects, five of them the same
+species: a superlative or judgement the page never makes.
+
+Q5 asked under which Peshwa the Maratha Empire reached its "greatest extent". No page says that; the Maratha
+Empire article dates the *stable borders* to the Battle of Bhopal in 1737, which is Baji Rao I's battle, so
+the stem now asks that. Q17's "last effective ruler" for Aurangzeb likewise has no source - the page only ties
+1707 to the start of the decline. Q9's "chief architect of the Maratha revival" became the page's own "a
+leading personage directing the affairs of the Maratha Confederacy". Q21's "founded Rohilkhand" became the
+Nawab title and the c. 1707-1748 reign his page actually carries.
+
+Two unsourced stories: Q18's "puppet in the hands of nobles" became the Sayyid brothers choosing and
+supervising Muhammad Shah at eighteen (with the Rangeela title from the infobox), and Q19's letter about
+temple destruction - not on Raj Singh's page - became the jizya denunciation that is.
+
+Q14 asked the Khalsa question a second time after Q12; it now asks who composed the Zafarnama, the letter of
+victory to Aurangzeb. Q3's explanation moved Afzal Khan's death from "Pratapgarh" to the foot of the
+Pratapgad fort, a place-name confusion that is common in exam books.
+
+Blind re-audit seed 321: 5/5 (Q4, Q8, Q11, Q12, Q17). Positions unchanged A7 B6 C6 D6, no key moved. The
+Assamese pass caught one more spelling trap: "Ashta Pradhan" in the explanation against the option's
+"Ashtapradhan", reported as en_off_topic.
+
+### Batch 320, the answer inside a book title
+
+set-16 (Mughal Empire) had no wrong key and six defective stems, and one of them was a new shape of rule A:
+"Which Mughal emperor wrote his autobiography **Baburnama**?" The answer "Babur" is a substring of
+"Baburnama", so the stem printed it without meaning to. Crosscheck matches substrings, so the fix is to stop
+naming the book in the stem - "Whose memoirs, written in Chagatai Turkish, open the tradition of Mughal
+autobiography?" - and let the explanation name it.
+
+Three wrong figures. Q4 merged Chausa (1539) and Kannauj (1540) into "1540 at Chausa/Kannauj". Q5 gave the
+Grand Trunk Road as "Sonargaon to Attock" where Sher Shah's page says "from Chittagong in Bengal to Kabul".
+Q7 said Akbar was crowned at thirteen while his page says "the 14-year-old Akbar was enthroned"; the age was
+dropped rather than argued, since the regent is the point.
+
+Two epithets with no source. "Zinda Pir" for Aurangzeb and "Engineer King" for Jahangir both return nothing
+on Wikipedia, so neither could carry a key. They were replaced with the regnal name Alamgir (1658) and
+Jahangir's relations with the English East India Company. Third time in this run that an exam-book label had
+to be swapped for a sourced fact.
+
+Blind re-audit seed 320: 5/5 (Q2, Q14, Q16, Q17, Q20). Positions already A7 B6 C6 D6, no key moved, longest
+run 2.
+
+### Batch 319, the explanation that argued with its own key
+
+set-15 (Delhi Sultanate, Bahmanis, Vijayanagara) had two plainly wrong keys, and in both cases the
+explanation contradicted the key inside the same object.
+
+Q2 asked who completed the Qutb Minar and keyed Qutbuddin Aibak. The Qutb Minar infobox reads "Started in
+1199 by Qutb ud-Din Aibak / completed in ~1220 by his son-in-law Iltutmish", and the question's own
+explanation said "Aibak began the Qutb Minar; Iltutmish completed it". Key moved to Iltutmish.
+
+Q23 asked what field Mahmud Gawan served in, keyed "Military conquest of Delhi", while its explanation
+called him a reforming prime minister. He was the Peshwa and vizier regent, so the key moved to
+"Administration and reform". The Assamese option text had followed the wrong key, so the two language
+sides agreed with the error and only the English explanation exposed it - which is why the rule is to read
+the explanation against the key at intake, not just to check that an explanation exists.
+
+Seven wrappers: Q0/Q3 duplicated the founding fact (Q3 now uses Aibak's sobriquet Lakhbaksh), Q5 printed
+"Mongol invasions" in the stem (rule A), Q9 listed Firozabad instead of the page's Firuzpur/Fatehabad,
+Q14's "Akbar of the Sultanate" has no Wikipedia hit at all, Q17's Persian wheel belongs to the Sultanate
+period and not to the Tughlaqs, and Q20's "greatest Vijayanagara ruler" is another unwritten label.
+
+Blind re-audit seed 319: 5/5 (Q1, Q5, Q17, Q22, Q24). Positions went A8 B6 C4 D7 (a FAIL) to A7 B6 C6 D6
+with a single swap of the rebalance helper.
+
+### Batch 318, the Gupta era that may not have begun then
+
+set-14 (Gupta age, Harsha, early South India) had no wrong key and five over-claims, all of them phrases
+an exam book prints without blinking.
+
+Q1 said Chandragupta I "began the Gupta Era". His page says the Maharajadhiraja title "has led to
+suggestions that he founded the Gupta calendar era ... However, this is merely an assumption, and the
+identity of the founder of the Gupta era is not certain", with Sircar and Majumdar putting the era at
+Samudragupta's coronation instead. The stem now says the title has led several historians to date the
+era from 319-320.
+
+Q5 and Q8 leaned on the Navaratnas of Chandragupta II's court, and the Varahamihira page - one of the
+supposed gems - calls them "purported" and notes Kalidasa was "much older". Both stems now ask the
+work or the author directly.
+
+Q11 was the batch 309 Q3 trap in reverse: "last important ruler" was broad enough to invite Vishnugupta,
+the actual last ruler, who sits in the options. The Skandagupta page says "generally considered the last
+of the great Gupta Emperors", and that is now the stem.
+
+Q16 said Pulakeshin I "founded" the Badami Chalukyas; his page says "the first sovereign ruler", the
+family being Kadamba subordinates until 543.
+
+Blind re-audit seed 318: 5/5 (Q1, Q12, Q14, Q20, Q22). Positions unchanged A7 B6 C6 D6, no key moved.
+The Assamese digit gate bit once - "১৬ নম্বৰ গুহা" - and was rewritten with ASCII 16, as was an English
+"poet-saints" that had slipped into an Assamese explanation.
+
+### Batch 317, the epics that are not Sangam age
+
+set-13 (Mahajanapadas, Magadha, Alexander, Satavahanas, Kushanas, Sangam) produced no wrong key and
+ten defective stems - the highest wrapper count in this run. Three shapes:
+
+Superlatives and firsts. Q12's "greatest ruler of the Satavahana dynasty" is on no page; the
+Gautamiputra page says his mother's Nashik inscription records that he "revived the Satavahana power"
+after defeating the Shakas. Q1's "first to use punch-marked coins on a large scale" is likewise
+absent; the coins page only contrasts symbols (Saurashtra's bull, Panchala's swastika, Magadha's
+several). Both now ask the sourced fact with the old key.
+
+Category errors. Q20 and Q21 called the Silappadikaram and Manimekalai "Sangam age" works; the pages
+date them to about the 5th century and 2nd-6th centuries CE, after the Sangam period. Q18's
+"patronised mainly by the Pandyas" is not on the Sangam page at all - the Pandya page says they are
+"celebrated in the earliest available Tamil poetry". This is a new failure mode worth naming: the
+label on a work ("Sangam", "Vedic", "Mauryan") needs the page's date, not the exam book's.
+
+Words that overstate. Ajatashatru "founded" Pataliputra (he built a fort; Udayin laid the city's
+foundation), Nearchus "historian" (he was the navarch; Arrian was the historian), Hala "compiled" the
+Gathasaptashati (it is "attributed to" him), Kanishka "adopted" Devaputra (a dynastic regnal title;
+his Mathura inscription carries it).
+
+Q5 broke rule A by printing its own answer ("founder of the Shishunaga dynasty"), so the stem was
+rebuilt on the page's account of an ex-amatya placed on the throne by a revolt. Crosscheck A went 1
+to 0.
+
+Blind re-audit seed 317: 5/5 (Q0, Q12, Q14, Q22, Q24). Positions unchanged at A7 B6 C6 D6, no key
+moved, longest run 2. Seventeen explanations needed a sourced second sentence in both languages.
+
+### Batch 316, the same question twice
+
+set-12 is Buddhism, Jainism and the Mauryas, and for once no key was factually wrong. The file's defect
+was repetition: Q1 and Q5 both asked for the patron of the Third Buddhist Council with Ashoka as the
+answer, and Q4 and Q7 both asked who founded the Mauryan dynasty with Chandragupta as the answer. Two
+identical facts in one 25-question file is a distortion of the score, so both duplicates were rebuilt on
+adjacent facts with the same option sets: Q5 now asks which ruler sent missions to the Hellenistic
+kingdoms after that council ("the council and Ashoka sent the following missionaries ... These reached as
+far as the Hellenistic kingdoms"), and Q7 now asks who was Ashoka's father (Bindusara, whose infobox
+lists `issue = Susima, Ashoka, Vitashoka`).
+
+The Q7 key move is worth remembering as a process point: the stem was rewritten before the key, and the
+post-fix mismatch check caught "Chandragupta Maurya" sitting on a question about Ashoka's father. Rewrite
+the stem and move the key in the same edit, then verify.
+
+Two over-claims elsewhere. Q0 called Vaishali the venue of the Second Council; the councils page never
+says where it was held, only that the Vaisali monks practised the ten points, so the stem now asks that.
+Q10 said the Arthashastra was "written by Kautilya" while the page says `author = multiple authors` with
+Kautilya as "main compiler or redactor" - the stem now says "traditionally attributed", which is a
+distinction worth keeping because the page spends a paragraph arguing it.
+
+Blind re-audit seed 316: 5/5 (Q0, Q7, Q10, Q15, Q24). Positions went A7 B5 C7 D6 to A7 B6 C6 D6 with
+longest run 1. Nine Assamese explanations started under 100 characters and each gained a sourced clause.
+
+### Batch 315, the assembly, and the word that is not on Wikipedia
+
+set-11 is Indus Valley plus Vedic, and it produced one wrong key. Q13 asked for "the Rigvedic tribal
+assembly of all people" and keyed **Vidatha**. Wikipedia's Vedic period page gives that exact
+description to the **samiti**: "Basham ... theorises that sabha was a meeting of great men in the
+tribe, whereas, samiti was a meeting of all free tribesmen" — and the vidatha is never mentioned on
+the page. The key moved to Samiti, and the stem now says "according to A. L. Basham's theory", which
+makes the sabha/samiti contrast the point of the question and keeps Vidatha as a distractor.
+
+Q21 was the reverse case: the term was fine but Wikipedia has never heard of it. "Gavishthi" returns
+nothing; the page that carries it spells it **Gavisti** and says only "mentioned in the context of
+conflict or battle, and this may be related to cattle raids". The old option gloss "search for
+cows" is a dictionary translation, so stem and keyed option both moved to the source's wording
+("Cattle raids and war") — the 307 Q8 exception, recorded as an option-text change.
+
+Q17 is a quieter over-claim: "The Upanishads are also collectively known as Vedanta" is not on any
+page. What the Vedanta page says is "Vedanta means 'conclusion of the Vedas,' and encompasses the
+ideas that emerged from ... the Upanishads", so the stem now asks that and the explanation carries the
+Upanishads link. A reminder that "X is also called Y" needs the alias on the page, not just the
+family resemblance.
+
+Blind re-audit seed 315 hit the corrected question (Q13) and still matched 5/5 (Q0, Q10, Q11, Q13,
+Q22). Positions stayed A7 B6 C6 D6 with longest run 1, but only after repairing a hand swap: moving
+one B-keyed option object to A left `correct` pointing one slot away and the keyed text read
+"Haryana" for a Kalibangan question — the set-16 Q13 trap, caught by the post-swap mismatch check.
+The Assamese gate needed fifteen explanations lengthened past 100 characters, each with a sourced
+second clause rather than filler.
+
+### Batch 314, twenty-five right answers and four wrong questions
+
+set-10 is the Assam-history file, and for the first time in this run every keyed answer was on
+Wikipedia: Lachit at Saraighat, Yandabo, Ekasarana Dharma, satras, paiks, buranjis, Swarganarayana,
+Sankardeva's 1449, the 1903 Assam Association, the 1917 Sabha, Bordoloi. All four defects were in the
+wrapping rather than the answer.
+
+Q2 was the sharpest: "the first Muslim invader to attack the Ahom kingdom in 1206" is impossible,
+because the Ahom kingdom is founded in 1228. The expedition article says Bakhtiyar Khalji went through
+"the cultivated valley of mainland Kamrup and Tibet" in March–June 1206, and that is what the stem now
+asks, key unchanged. When a date and a polity appear in one stem, check that the polity existed on
+that date — that is a new failure mode for the checklist.
+
+Q0 shows wrong figures hiding in explanations, where no gate looks at the number: Charaideo is 1253
+("established by the first Ahom king Sukaphaa in the year 1253 CE as the first capital"), while 1228 is
+the founding of the kingdom and the Namrup arrival. And Q11/Q12 are the same trap from the other
+side — exam shorthand ("annexed in 1826", "Chief Commissioner's Province in 1874") that the source
+does not use. The 1826 one mattered beyond wording: batch 313 Q3 established 1838 as the annexation of
+Purandar Singha's kingdom, so calling 1826 an annexation would have created two annexations three
+years apart. The page says "ceded to Britain by Burma under the Yandaboo Treaty"; cession versus
+annexation now separates the two questions.
+
+Two articles to reuse: `Assam Association` has no page (the 1903 sentence lives on **British rule in
+Assam**), and the Kamrup detail is on **Bakhtiyar Khalji's Tibet campaign**, not on the biography.
+
+Keys were A25 with a run of 25, so the whole file was rebalanced; `seed_extra='v'` gave A7 B6 C6 D6
+with keyed texts intact. Blind re-audit seed 314: 5/5 (Q0, Q3, Q5, Q6, Q14). Note for the counter:
+this batch contributes zero wrong answers, so SINCE LAST PUSH stays at 2/100.
+
+### Batch 313, the textbook answer that Wikipedia contradicts
+
+indian-history/set-1.json is the first file of the folder, and it produced the second wrong key of the
+cycle. Q9 keyed Sukapha's origin as "Upper Burma (Mong Mao)", the answer every Assam guide gives. The
+Sukapha article says Möng Mao lay "close to present-day Ruili in Yunnan, China" and that he "followed
+an older known route from Yunnan to Assam that passed through Myitkyina, Mogaung and the upper
+Irrawaddy River valley". So the homeland is Yunnan, and "China (Yunnan)" was already sitting in the
+options as a distractor — the 307 Q8 shape for the second time in five batches. The key moved to it;
+nothing was deleted. "Upper Burma" survives as a plausible distractor because the route crossed it.
+
+Q0 taught a different lesson: a question can be true and still have three right answers. The INC
+infobox lists ten founders, and two of them, W. C. Bonnerjee and Dadabhai Naoroji, were options
+alongside Hume. The fix was a qualifier only Hume satisfies — "retired British civil servant" — which
+is also how his own article describes him ("Founder of Indian National Congress, 1885–1887").
+
+Q2 shows how Wikipedia hedges a fact exams state flatly: "A previously more common view was that the
+beginning of the Shaka era corresponds to the ascension of Kanishka I in 78 CE. Moreover, Kanishka
+was not a Shaka, but a Kushana ruler." The stem now says "traditionally identified with the accession
+of" instead of "started an era". Q12 lost half its stem to an unsourced slogan: "Delhi Chalo" is on no
+article, and a full-text search returns a Trincomalee-style dead end (a party election poster). Q24's
+"foundation of Indian classical music" became "rooted in", the word Guy Beck's statement actually uses,
+and the explanation now keeps the Upanishads and Agamas that a "foundation" claim hides.
+
+Two sourcing notes for the next session. `Robert Clive` never mentions the dual government and
+`History of India` establishes it without naming him; the sentence that ties Clive to 1765 dual
+governance is on **Nawabs of Bengal**. And "Dyer ordered the firing" is on **Reginald Dyer**, not on
+the Jallianwala Bagh article, which gives only "Dyer, in charge of 51 soldiers".
+
+Keys sat at A4 B4 C6 D11, so this file was not the usual all-A case; rebalance with `seed_extra='x'`
+gave A7 B6 C6 D6 with the keyed texts preserved. Blind re-audit seed 313 matched 5/5 (Q5, Q13, Q15,
+Q18, Q21).
+
+### Batch 312, the cleanest file, and the one word Wikipedia never defines
+
+geography/set-20.json (map reading and cartography) is a definitions file, so almost every key is
+word-for-word on a page: "The scale of a map is the ratio of a distance on the map to the
+corresponding distance on the ground", "The contour interval of a contour map is the difference in
+elevation between successive contour lines", "An isohyet ... is a line on a map joining points of
+equal rainfall". No wrong key, one defect. After 311's seven, this is what a healthy file looks like.
+
+Two answers needed the right article rather than the obvious one. `Isotherm` is a disambiguation
+page; the definitions of isotherm, isohyet and isobar all sit together in **Contour line**, and
+`Isohyet` redirects there. `Legend (map)` does not exist: `Map layout#Legend` only lists legends as
+page elements, and the sentence that says what a legend does is on **Map** ("legends (guides to the
+map's symbols)") with **Symbol** adding "an organized collection of symbols forms a legend".
+
+The defect was Q24, "A physical map mainly shows natural features". `Physical map` redirects to
+**Map**, and neither Map, Cartography, Topographic map nor a full-text search defines the term, so
+the answer rested on the textbook phrase alone — the batch-306 shape again. The Map article does
+carry the contrast in its history section: thematic maps "portrayed specific kinds of data – such as
+rainfall or population density – rather than focusing on geographic features such as rivers,
+mountains, and cities". The stem now asks that, and the keyed option matches "rivers, mountains"
+while the other three options are the thematic data the sentence excludes. Key unmoved. Cost: Q3
+and Q24 both now touch thematic maps, which is acceptable since they ask opposite directions of it.
+
+One Assamese trap: Q19's explanation gave "উত্তৰ-পূব" as an example of an intermediate direction,
+and that is also the text of a distractor option in the same question, so the AS tautology and
+wrong-option checks fired. Explanations must describe the other directions without naming them when
+their names are options.
+
+All 25 keys were at A, the tenth file running. Default `rebalance` gave A6 B6 C6 D7; `seed_extra='z'`
+gave A7 B6 C6 D6. Blind re-audit seed 312 matched 5/5 (Q1, Q4, Q12, Q20, Q21).
+
+### Batch 311, claims that live only in a category line or an acronym
+
+geography/set-19.json (Assam minerals, energy and industry) had no wrong key at all, and still needed
+seven repairs. The hardest was Q2. "The Guwahati Refinery was commissioned with technical help from
+which country?" keyed Romania, and that is the standard coaching answer, but the Guwahati Refinery
+article never says it: the only occurrence of the word on the page is the category line
+`[[Category:India–Romania relations]]`, which `audit/wp.py --grep` happily reports as FOUND. Grepping
+the raw JSON instead of trusting the hit is what exposed it. `IPIP SA`, the Romanian design institute,
+lists Guwahati and Barauni under "See also" with no sentence, and Economy of Assam, Noonmati, Oil India
+and Petroleum industry in India carry nothing. The one sourced Romania-Assam refinery fact is in
+India–Romania relations: "The Indian and Romanian governments discussed the terms of a proposed a
+refinery project in Assam in mid-1958." The stem now asks that, so the key stays Romania and the
+question survives.
+
+Q19 was the opposite case: Assam Industrial Development Corporation has no Wikipedia article (the
+title 404s), and every page that mentions it only says it is a shareholder. The old stem asked what
+AIDC "mainly promotes", which is just the acronym read aloud. Since no option was an organisation,
+all four option texts were replaced under R54's exception, and the question now asks which
+corporation holds 11.53% of Assam Petro-Chemicals next to Oil India and the Government of Assam.
+Replacing the options while leaving the old stem in place tripped rule A on the next run — the stem
+still printed the answer — which is the same ordering mistake as setting the key after the rebalance.
+
+Three qualifiers had gone missing, all of them the batch-309 shape. Q0 said "oldest oil refinery in
+India" where Digboi Refinery says "India's oldest operating refinery" (and "Asia's first refinery").
+Q4 said "principal coal-bearing region" where the Tertiary coal belt is listed for Tinsukia,
+Dibrugarh, Sivasagar, Karbi Anglong and Dima Hasao, so "Karbi Anglong only" was a half-true
+distractor; the stem now asks where the Ledo and Margherita collieries are. Q8 said "largest river
+island" where the Guinness record is for the largest *inland* river island, and the Majuli article
+itself notes Britannica disputes the world title.
+
+Q17's "largest industry in terms of employment" is a ranking no page keeps — "employ" does not appear
+in Assam tea or Economy of Assam. The sourced superlative on the same subject is "Assam's biggest
+contribution to the world is its tea", so the stem uses that. Q21 was a negative stem ("NOT found in
+significant quantity", keyed Gold), which rule E bans, and its evidence was an argument from silence;
+the same mineral-resources paragraph offers 97 million tonnes of limestone in Dima Hasao and Karbi
+Anglong, nearly half cement grade, so the key moved Gold -> Limestone.
+
+One tool note: `answer_positions.py --rebalance` starts its round-robin at a hash of the first stem,
+so a 25-question file lands on A7 or B7 or C7 or D7 depending on that hash, and set-19 came out D7.
+Re-running the same function with a different `seed_extra` gives the A7 B6 C6 D6 the owner asked for
+(`seed_extra='x'` here), and the keys still point at the same option texts afterwards. Blind re-audit
+seed 311 matched 5/5 (Q2, Q8, Q13, Q15, Q23).
+
+### Batch 310, a wrong key of the batch-307 shape
+
+geography/set-18.json is the densest superlative file so far: 15 of its 25 questions ask for a
+largest, highest or most. One of those superlatives was simply out of date. Q17 keyed Tokyo as the
+world's most populous city; the List of largest cities table puts Jakarta first at 41.9 million in
+the UN 2025 column, Dhaka second and Tokyo third, and the Greater Tokyo Area article now says it
+"is the third most populous metropolitan area in the world". Jakarta was not among the options, so
+this is the 307 Q8 case again: the New York option was replaced and the key moved. The stem now
+says urban area, because city proper is a different ranking in which Chongqing leads.
+
+Three claims were stated more strongly than any page states them. Q6's "most densely populated
+large country" rests on a qualifier nobody wrote: the Bangladesh article says only "one of the most
+densely populated countries on Earth", so the stem now asks about the four options. Q15's "busiest
+international shipping canal" appears on no page, and the Kiel Canal has its own claim to busiest
+by transits, so the question was rebuilt on the Suez article's own sentence (opened 1869, links the
+Mediterranean to the Red Sea). Q19's "largest exporter of tea" is really "largest exporter and
+producer of black tea" in 2018, and the stem now says both.
+
+Q12 needed a ranking that no article writes in prose. Europe's infobox marks Europe "72.9/km2
+... (2nd)" and Asia's gives 100/km2, so the explanation carries both figures instead of asserting a
+sentence that does not exist.
+
+Q16 kept its key, but Norway is second in the 2025 HDI list at 0.973 behind Iceland, not first, and
+the explanation now says so; the old wording ("consistently ranks among the highest") would have
+taught the wrong rank. The four options make the question safe, since Niger, Chad and Mali sit at
+186, 189 and 191.
+
+All 25 keys were at A, the eighth file running; rebalanced to A7 B6 C6 D6. Blind re-audit seed 310
+matched 5/5 (Q2, Q6, Q8, Q17, Q21).
 
 ### Batch 309, state-level labels that no page carries
 
@@ -9095,6 +9607,8 @@ python3 audit/answer_positions.py $F          # answers spread over A B C D
 python3 audit/no_removal.py --base HEAD --file $F
 python3 audit/dup_answers.py                  # same question in two files, different keys
 python3 audit/superlatives.py                 # every largest / smallest / longest claim
+python3 audit/verify_quotes.py audit/verified-<name>.json   # every ledger quote is verbatim
+python3 audit/deep_check.py $F                # the keyed answer is on the cited page
 ```
 
 The gate fails a question when an explanation is under 100 characters or merely
@@ -9102,6 +9616,30 @@ restates the answer (`EXPL.en_tautology`), when the answer text does not match
 its option (`STRUCT.answer_en_ne_option`), or when Assamese text carries
 U+09E6–U+09EF digits (`LANG.as_non_ascii_digits`). Assamese numbers are ASCII,
 per the standing numerals rule.
+
+### Two blind spots found on 17 December 2026
+
+The gate checks the key, the explanation length, parity, positions and duplicate
+options. It does **not** check either of these, and both had been shipping:
+
+1. **A stem that asks about the source instead of the subject.** Nineteen stems
+   said things like "Which magazine does the Gunabhiram Barua article call the
+   first Assamese newspaper?" or "The Buranji page says their details on which
+   conflict agree with Mughal chronicles?". A candidate never sees a Wikipedia
+   page, so that is not a question. It happened because stems were rewritten to
+   match whatever the source said. Rewrite the stem as a plain question and keep
+   the key. `audit/deep_check.py` and a grep for `article|page|wikipedia` in the
+   `q` field catch the rest.
+2. **A ledger quote that is not on the page.** 118 of 582 recorded quotes were
+   paraphrased or joined from memory, and 4,485 of 5,067 ledger entries carry no
+   quote at all. Run `audit/verify_quotes.py` on the batch ledger before closing
+   it; it prints PART and MISS rows with the fragments that are missing.
+   `audit/fix_quotes.py` prints the nearest real passage so the quote can be
+   replaced with verbatim text.
+
+A run of clean keys is not a clean file. Batches 319-322 all reported no wrong
+key while carrying 19 meta-stems, one two-correct-options question and two
+ledger sources that did not state the fact.
 
 ### Rules that were broken in this session and must not be broken again
 

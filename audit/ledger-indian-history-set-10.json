@@ -1,0 +1,133 @@
+{
+ "batch": 314,
+ "file": "data/mock-test/gk/indian-history/set-10.json",
+ "subject": "GK — Indian History / Assam History (Set 10)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 1,
+  "structural": 0,
+  "over_claim": 3,
+  "duplicate_fact": 0,
+  "defects_total": 4,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 4,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "Assam history; every one of the 25 answers is on Wikipedia, so no key changed. The defects were in the wrapping: Q0's explanation dated Charaideo to 1228 when the page says 1253; Q2 asked who attacked the Ahom kingdom in 1206, twenty-two years before that kingdom existed, and the campaign article says the army went through mainland Kamrup towards Tibet; Q11 called the 1826 cession an annexation, which collides with the 1838 annexation audited in batch 313; Q12 used the Chief Commissioner's Province label for the 1874 North-East Frontier non-regulation province."
+ },
+ "defects": [
+  {
+   "q": 0,
+   "kind": "wrong_figure",
+   "detail": "Charaideo established 1253, not 1228 (Charaideo: 'in the year 1253 CE as the first capital'). Only the explanation printed the year; stem untouched, key Sukapha unchanged."
+  },
+  {
+   "q": 2,
+   "kind": "over_claim",
+   "detail": "'Attack the Ahom kingdom in 1206' - the kingdom was founded in 1228. Rebuilt on Bakhtiyar Khalji's Tibet campaign: 'led his army ... into the cultivated valley of mainland Kamrup and Tibet', March-June 1206."
+  },
+  {
+   "q": 11,
+   "kind": "over_claim",
+   "detail": "'Annexed in 1826' - Assam Province says 'on 24 February 1826 it was ceded to Britain by Burma under the Yandaboo Treaty'. Reworded to cession, so it no longer clashes with the 1838 Ahom annexation (batch 313 Q3)."
+  },
+  {
+   "q": 12,
+   "kind": "over_claim",
+   "detail": "'Separate Chief Commissioner's Province in 1874' - the page says 'separated from Bengal in 1874 as the North-East Frontier non-regulation province'; its chief commissioner list starts 1889. Stem now uses the page's wording."
+  }
+ ],
+ "factual": [],
+ "structural": [],
+ "language": [],
+ "gate": {
+  "result": "PASS",
+  "clean": 25,
+  "failing": 0,
+  "advisory": 0
+ },
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0,
+  "note": "clean at intake and after the rewrites; four explanation trips fixed along the way (Q16/Q23 AS length, Q18 Lokapriya spelling, Q20 'Ahom kingdom' missing)"
+ },
+ "positions": {
+  "before": {
+   "A": 25,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "longest_run": 25,
+   "result": "FAIL"
+  },
+  "after": {
+   "A": 7,
+   "B": 6,
+   "C": 6,
+   "D": 6,
+   "longest_run": 1,
+   "result": "PASS"
+  }
+ },
+ "parity": {
+  "en": 25,
+  "as": 25
+ },
+ "removal": "PASS - no question and no option removed since HEAD; three stems reworded, keys unmoved before rebalancing",
+ "blind": {
+  "seed": 314,
+  "picked": [
+   0,
+   3,
+   5,
+   6,
+   14
+  ],
+  "score": "5/5"
+ },
+ "sources": {
+  "articles": 18,
+  "list": [
+   "Charaideo",
+   "Sukapha",
+   "Bakhtiyar_Khalji%27s_Tibet_campaign",
+   "Battle_of_Saraighat",
+   "Lachit_Borphukan",
+   "Treaty_of_Yandabo",
+   "Assam",
+   "Ekasarana_Dharma",
+   "Kirtan_Ghosha",
+   "Madhavdev",
+   "Satra_(Ekasarana_Dharma)",
+   "Assam_Province",
+   "British_rule_in_Assam",
+   "Asam_Sahitya_Sabha",
+   "Padmanath_Gohain_Baruah",
+   "Gopinath_Bordoloi",
+   "Moamoria_rebellions",
+   "Buranji",
+   "Suhungmung",
+   "Paiks",
+   "Sankardev",
+   "Assam_Accord"
+  ]
+ },
+ "artifacts": [
+  "audit/report-batch-314.md",
+  "audit/verified-indian-history-set-10.json"
+ ]
+}

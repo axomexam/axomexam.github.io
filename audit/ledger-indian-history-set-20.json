@@ -1,0 +1,96 @@
+{
+ "batch": 324,
+ "file": "data/mock-test/gk/indian-history/set-20.json",
+ "subject": "Indian History - National Movement & Independence",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 2,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 1,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 3,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 2,
+  "structural_fixes": 1,
+  "total_corrections": 3,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "National movement. Q22 keyed Nehru for the Poona Pact signatory where the page says Ambedkar - the explanation beside it already said Ambedkar, so the key contradicted its own explanation. Q9 keyed Annie Besant for 'the Home Rule League in India, 1916' while the page says Tilak founded the first league at Belgaum in April 1916 and Besant the second at Adyar in September; both were options. Q12 called Michael O'Dwyer a General; he was Lieutenant Governor of Punjab. All 25 explanations rewritten and all 25 quotes verify verbatim."
+ },
+ "defects": [
+  {
+   "q": 22,
+   "type": "wrong_key",
+   "detail": "Poona Pact keyed to Jawaharlal Nehru; the page says 'a negotiated settlement between Mahatma Gandhi and B. R. Ambedkar'. Key moved to option 2."
+  },
+  {
+   "q": 9,
+   "type": "wrong_key",
+   "detail": "'The Home Rule League in India was founded in 1916 by which leader' keyed Annie Besant, but Tilak founded the first league (Belgaum, April 1916) and Besant the second (Adyar, September 1916). Stem now asks the second league."
+  },
+  {
+   "q": 12,
+   "type": "structural",
+   "detail": "distractor 'General O'Dwyer' carried the wrong title; Michael O'Dwyer was Lieutenant Governor of Punjab."
+  }
+ ],
+ "factual": {
+  "wrong_keys": [
+   22,
+   9
+  ],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "option_text": [
+   12
+  ]
+ },
+ "language": {
+  "q": []
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=7 B=4 C=7 D=7",
+  "after": "A=7 B=6 C=6 D=6"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 324,
+  "picked": [
+   2,
+   5,
+   15,
+   18,
+   22
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 21,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-indian-history-set-20.json",
+  "audit/ledger-indian-history-set-20.json",
+  "audit/report-batch-324.md"
+ ]
+}

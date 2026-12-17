@@ -1,0 +1,55 @@
+{
+ "batch": 320,
+ "file": "data/mock-test/gk/indian-history/set-16.json",
+ "subject": "GK — Indian History (The Mughal Empire)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 2,
+  "wrong_figure": 3,
+  "structural": 1,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 6,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 1,
+  "total_corrections": 6,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "The Mughal set. No wrong key: every answer is sourced, including the four Shah Jahan monuments (Taj, Peacock Throne, Red Fort, imprisonment) which are all keyed to the same man. The defects were stems. Q3 printed 'Babur' inside 'Baburnama' (rule A). Q4 fused Chausa (1539) and Kannauj (1540) into one 1540 battle. Q5 gave the Grand Trunk Road as Sonargaon-Attock where the page says Chittagong-Kabul. Q7 said Akbar was crowned at thirteen where the page says fourteen. Q12 and Q13 used epithets ('Zinda Pir', 'Engineer King') that have no Wikipedia hit at all, so both were rebuilt on sourced facts about the same emperors."
+ },
+ "defects": [
+  {"q": 3, "kind": "structural", "detail": "Rule A: 'Baburnama' contains 'Babur'. Stem now asks whose Chagatai Turkish memoirs opened the tradition."},
+  {"q": 4, "kind": "wrong_figure", "detail": "Chausa was 1539, Kannauj 1540. The stem's '1540 at Chausa/Kannauj' merged them; now both dates are given correctly."},
+  {"q": 5, "kind": "wrong_figure", "detail": "GT Road endpoints: page says Chittagong in Bengal to Kabul, not Sonargaon to Attock."},
+  {"q": 7, "kind": "wrong_figure", "detail": "'At the age of 13' vs the page's 'the 14-year-old Akbar was enthroned'. Age removed; the regent is what the question needs."},
+  {"q": 12, "kind": "unsourced_claim", "detail": "'Zinda Pir' has no Wikipedia hit. Stem now asks who took the regnal name Alamgir in 1658."},
+  {"q": 13, "kind": "unsourced_claim", "detail": "'Engineer King' has no Wikipedia hit. Stem now asks under whom relations with the English East India Company began."}
+ ],
+ "factual": [],
+ "structural": [{"q": 3, "was": "answer printed inside 'Baburnama'", "now": "stem reworded off the title"}],
+ "language": [],
+ "gate": {"result": "PASS", "clean": 25, "failing": 0, "advisory": 0},
+ "crosscheck": {"A": 0, "C": 0, "E": 0, "F": 0, "note": "A was 1 at intake (Q3, substring 'Babur' in 'Baburnama'); 0 after the rewrite"},
+ "positions": {
+  "before": {"A": 7, "B": 6, "C": 6, "D": 6, "longest_run": 2, "result": "PASS"},
+  "after": {"A": 7, "B": 6, "C": 6, "D": 6, "longest_run": 2, "result": "PASS"}
+ },
+ "parity": {"en": 25, "as": 25},
+ "removal": "PASS - no question or option removed; six stems reworded, no key moved",
+ "blind": {"seed": 320, "picked": [2, 14, 16, 17, 20], "score": "5/5"},
+ "sources": {
+  "articles": 22,
+  "list": ["Babur", "First_Battle_of_Panipat", "Battle_of_Khanwa", "Humayun", "Sher_Shah_Suri", "Akbar", "Bairam_Khan", "Second_Battle_of_Panipat", "Battle_of_Haldighati", "Todar_Mal", "Din-i_Ilahi", "Aurangzeb", "Jahangir", "Tuzk-e-Jahangiri", "Abul_Fazl", "Ain-i-Akbari", "Taj_Mahal", "Peacock_Throne", "Red_Fort", "Shah_Jahan", "Guru_Tegh_Bahadur", "Mansabdar"]
+ },
+ "artifacts": ["audit/report-batch-320.md", "audit/verified-indian-history-set-16.json"]
+}

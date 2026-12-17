@@ -1,0 +1,167 @@
+{
+ "batch": 316,
+ "file": "data/mock-test/gk/indian-history/set-12.json",
+ "questions": 25,
+ "verified_on": "2026-12-17",
+ "mode": "strict",
+ "method": "Buddhism, Jainism and the Mauryas. No wrong key: every keyed answer is on Wikipedia. The defects were two duplicated questions and two over-claims. Q5 repeated Q1 (Third Council, Ashoka) verbatim in meaning, so it now asks about the missions Ashoka sent after that council; Q7 repeated Q4 (who founded the Mauryan dynasty), so it now asks who was Ashoka's father, which moved its key to Bindusara. Q0 asserted Vaishali as the venue of the Second Council, which the councils page never says - it says the council arose from the 'ten points' of the monks of Vaishali - so the stem was rebuilt on that. Q10 said the Arthashastra was written by Kautilya; Wikipedia calls Kautilya the 'main compiler or redactor' of a work with multiple authors, so the stem now says 'traditionally attributed'.",
+ "index_note": "q values are 0-based question indices, matching verified_coverage.py",
+ "counts": {
+  "high_risk_answers": 25,
+  "confirmed_by_source": 21,
+  "single_source": 0,
+  "no_source_found": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 1,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 1,
+  "duplicate_fact": 2,
+  "option_replaced": 0
+ },
+ "confirmed": [
+  {
+   "q": 1,
+   "source": "https://en.wikipedia.org/wiki/Buddhist_councils",
+   "quote": "Theravada sources contain narratives of a Third council of the Theravara school which occurred during the reign of Ashoka at [[Pataliputra|Pāṭaliputra]], emperor [[Ashoka]]'s capital."
+  },
+  {
+   "q": 2,
+   "source": "https://en.wikipedia.org/wiki/Sarnath",
+   "quote": "It was here that the [[Buddha]] gave his first sermon after attaining enlightenment at [[Bodh Gaya]]."
+  },
+  {
+   "q": 3,
+   "source": "https://en.wikipedia.org/wiki/Kushinagar",
+   "quote": "It is a [[Buddhist pilgrimage sites|Buddhist pilgrimage site]] where [[The Buddha|Gautama Buddha]] is believed to have attained [[parinirvana]]."
+  },
+  {
+   "q": 4,
+   "source": "https://en.wikipedia.org/wiki/Maurya_Empire",
+   "quote": "With the defeat of Dhana Nanda, Chandragupta Maurya founded the Maurya Empire. ... *between 322 and 305 BCE: Chandragupta Maurya [[Nanda-Mauryan War|conquers the Nanda Empire]], founding Maurya dynasty."
+  },
+  {
+   "q": 6,
+   "source": "https://en.wikipedia.org/wiki/Kanishka",
+   "quote": "Notably, he administered the 4th Buddhist Council in Kashmir as the head of the council. It was presided by Vasumitra and Ashwaghosha."
+  },
+  {
+   "q": 8,
+   "source": "https://en.wikipedia.org/wiki/Ashoka",
+   "quote": "His empire covered a large part of the Indian subcontinent, stretching from present-day [[Afghanistan]] in the west to present-day [[Bangladesh]] in the east, with its capital at [[Pataliputra]]."
+  },
+  {
+   "q": 9,
+   "source": "https://en.wikipedia.org/wiki/Chanakya",
+   "quote": "Conventionally, Chanakya was identified with '''Kauṭilya''' and synonymously '''Vishnugupta''', the author of the ancient Indian politico-economic treatise ''[[Arthashastra]]''."
+  },
+  {
+   "q": 11,
+   "source": "https://en.wikipedia.org/wiki/Ashoka",
+   "quote": "| title = [[Devanampriya]]<br/> [[Priyadarsin]]<br/> [[List of monarchs of Magadha|Magadharaje]] ... | predecessor = [[Bindusara]] | successor = [[Dasharatha Maurya|Dasharatha]]"
+  },
+  {
+   "q": 12,
+   "source": "https://en.wikipedia.org/wiki/Mahavira",
+   "quote": "According to Jain texts, Mahavira's [[nirvana]] (death) ... occurred in the town of [[Pawapuri]] in present-day [[Bihar]]."
+  },
+  {
+   "q": 13,
+   "source": "https://en.wikipedia.org/wiki/Edicts_of_Ashoka",
+   "quote": "The inscriptions found in the central and eastern part of India were written in [[Magadhi Prakrit]] using the [[Brahmi script]], while [[Prakrit]] using the [[Kharoshthi]] script, [[Greek language|Greek]] and [[Aramaic]] were used in the northwest."
+  },
+  {
+   "q": 14,
+   "source": "https://en.wikipedia.org/wiki/Mahinda_(Buddhist_monk)",
+   "quote": "| known_for = Establishing Theravāda Buddhism in Sri Lanka ... | parents = [[Ashoka]] (father)<br/>[[Devi (Ashoka's wife)|Devi]] (mother)"
+  },
+  {
+   "q": 15,
+   "source": "https://en.wikipedia.org/wiki/Kalinga_War",
+   "quote": "Now Beloved-of-the-Gods feels deep remorse for having conquered the Kalingans. |Ashoka|[[Edicts of Ashoka|Rock Edict]] No. 13"
+  },
+  {
+   "q": 16,
+   "source": "https://en.wikipedia.org/wiki/Brihadratha_Maurya",
+   "quote": "'''Brihadratha''' Maurya was the 9th and the last Emperor of the [[Maurya Empire|Mauryan Empire]]. He ruled from 187 to 185 BCE, when he was overthrown and assassinated by his general, [[Pushyamitra Shunga]]"
+  },
+  {
+   "q": 17,
+   "source": "https://en.wikipedia.org/wiki/Pushyamitra_Shunga",
+   "quote": "| reign = {{circa|185|149 BCE}} ... | predecessor = [[Brihadratha Maurya]] (as [[List of Mauryan emperors|Mauryan emperor]])"
+  },
+  {
+   "q": 18,
+   "source": "https://en.wikipedia.org/wiki/Milinda_Panha",
+   "quote": "It purports to record a dialogue between the Indian Buddhist sage [[Nagasena|Nāgasena]], and the [[2nd century BC]] [[Indo-Greek Kingdom|Indo-Greek]] king [[Menander I]] ([[Pali|Pāli]]: ''Milinda'')."
+  },
+  {
+   "q": 19,
+   "source": "https://en.wikipedia.org/wiki/Buddhacharita",
+   "quote": "'''''Buddhacharita''''' ... is an [[Indian epic poetry|epic poem]] in the [[Sanskrit]] ''[[mahakavya]]'' style on the life of [[Gautama Buddha]] by [[Aśvaghoṣa]] of [[Sāketa]] (modern [[Ayodhya]]), composed in the early second century CE."
+  },
+  {
+   "q": 20,
+   "source": "https://en.wikipedia.org/wiki/Four_Noble_Truths",
+   "quote": "The four truths are: * ''[[dukkha]]'' (lit. \"suffering\"; 'unsatisfactoriness', 'not being at ease' ...)"
+  },
+  {
+   "q": 21,
+   "source": "https://en.wikipedia.org/wiki/Noble_Eightfold_Path",
+   "quote": "Following the Noble Eightfold Path leads to [[Moksha|liberation]] in the form of [[nirvana]]"
+  },
+  {
+   "q": 22,
+   "source": "https://en.wikipedia.org/wiki/Buddhist_canons",
+   "quote": "Some of these collections are also called '''''Tipiṭaka''''' ... or '''''Tripiṭaka''''' ... | en = Three Baskets"
+  },
+  {
+   "q": 23,
+   "source": "https://en.wikipedia.org/wiki/Rishabhanatha",
+   "quote": "{{Short description|First Tirthankara of Jainism}} ... | other_names = Ādinātha, Ādeśvara (the first conqueror) ... | symbols = [[Bull]]"
+  },
+  {
+   "q": 24,
+   "source": "https://en.wikipedia.org/wiki/Ahimsa",
+   "quote": "{{Short description|Ancient Indian principle of nonviolence}} ... [[Mahavira]], the 24th tirthankara of Jainism, was a major proponent of ahimsa"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 0,
+   "kind": "unsourced_claim",
+   "was": "'Where was the Second Buddhist Council held?' keyed to Vaishali",
+   "now": "'The Second Buddhist Council met over the \\'ten points\\' of lax practice raised by the monks of which city?' - same key",
+   "source": "https://en.wikipedia.org/wiki/Buddhist_councils",
+   "quote": "The Cullavagga of the Pali Canon of Theravāda Buddhism holds that the Vaiśālī (Vajjiputtakā) monks practiced ten points (dasa vatthūni) which were against the Vinaya rules. ... both the monks of Vaiśālī and Yasa gathered senior members of the Sangha from the region to consult in order to fully settle the issue.",
+   "why": "The councils page never states the venue of the second council - it only ties it to the monks of Vaisali and their ten points - so 'held at Vaishali' was an unsourced claim. The stem now asks about the ten points, which the page does say, and Vaishali stays the key."
+  },
+  {
+   "q": 5,
+   "kind": "duplicate_fact",
+   "was": "'The Third Buddhist Council was held under the patronage of which ruler?' keyed to Ashoka - the same fact and the same answer as Q1",
+   "now": "'After the Third Buddhist Council, which ruler sent missionaries as far as the Hellenistic kingdoms?' - same key, distinct fact",
+   "source": "https://en.wikipedia.org/wiki/Buddhist_councils",
+   "quote": "the council and Ashoka sent the following missionaries to various regions ... These reached as far as the [[Diadochi|Hellenistic kingdoms]] in the West ... * Elder Majjhantika ... led the mission to [[Kashmir]] and [[Gandhara]]",
+   "why": "Two questions in one file asked for the patron of the third council with Ashoka as the answer. The options (Kanishka, Kalashoka, Ajatashatru, Ashoka) stay, and the question now tests the Ashokan missions, which the same page documents."
+  },
+  {
+   "q": 7,
+   "kind": "duplicate_fact",
+   "was": "'Who was the founder of the Mauryan dynasty?' keyed to Chandragupta Maurya - identical in meaning to Q4",
+   "now": "'Which Mauryan emperor was the father of Ashoka?' keyed to Bindusara (key moved)",
+   "source": "https://en.wikipedia.org/wiki/Bindusara",
+   "quote": "| successor = [[Ashoka]] ... | issue = [[Susima]]<br>[[Ashoka]]<br>[[Vitashoka]] ... '''Bindusara''' ... was the second [[Maurya Empire|Mauryan emperor]]",
+   "why": "Q4 already asks who founded the dynasty, with the same answer. Q7's option set (Chandragupta Maurya, Bindusara, Ashoka, Brihadratha) supports a different question, so it now asks for Ashoka's father and the key moved to Bindusara. This is a key move made as part of removing the duplicate, not a correction of an original wrong key."
+  },
+  {
+   "q": 10,
+   "kind": "over_claim",
+   "was": "'The Arthashastra, a treatise on statecraft, was written by whom?' keyed to Kautilya",
+   "now": "'The Arthashastra, a treatise on statecraft, is traditionally attributed to whom?' - same key",
+   "source": "https://en.wikipedia.org/wiki/Arthashastra",
+   "quote": "| author = multiple authors; ... main compiler or redactor Kautilya, ... also known as Vishnugupta and Chanakya ... ''Arthashastra'' is now thought with high probability to have been composed by multiple authors during the early centuries of the [[common era]]—several centuries after the Mauryan period",
+   "why": "The Arthashastra article is explicit that the work has multiple authors and that Kautilya is its main compiler or redactor, so 'written by Kautilya' overstated it. 'Traditionally attributed' matches the page, and the explanation now says so too."
+  }
+ ]
+}

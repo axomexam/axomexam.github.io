@@ -1,0 +1,135 @@
+{
+ "batch": 315,
+ "file": "data/mock-test/gk/indian-history/set-11.json",
+ "subject": "GK — Indian History (Ancient India: Indus Valley and Vedic Age)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 1,
+  "unsourced_claim": 1,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 1,
+  "duplicate_fact": 0,
+  "defects_total": 3,
+  "single_source": 0,
+  "no_source_found": 1,
+  "factual_wrong": 1,
+  "structural_fixes": 0,
+  "total_corrections": 3,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "Indus Valley and Vedic. Q13 keyed Vidatha for the assembly of all free tribesmen; Wikipedia's Vedic period page gives that description to the samiti and never mentions the vidatha, so the key moved. Q21 used 'Gavishthi' and a gloss ('search for cows') that no article carries - the only page with the term spells it Gavisti and says 'conflict or battle ... related to cattle raids', so stem and keyed option were brought to that. Q17 claimed the Upanishads are 'also known as Vedanta', which no page says; the question now asks what Vedanta means. Everything else - site states, the four Vedas, Indra, Soma, Ashvamedha, the varnas, Brahmanas, Nirukta, Shulba Sutras - came back word for word."
+ },
+ "defects": [
+  {
+   "q": 13,
+   "kind": "wrong_key",
+   "detail": "'Assembly of all free tribesmen' is the samiti (Basham, via Vedic period), not the vidatha, which the page does not mention. Key moved to Samiti; Vidatha kept as distractor."
+  },
+  {
+   "q": 17,
+   "kind": "over_claim",
+   "detail": "'Upanishads are also collectively known as Vedanta' is not a sentence; Vedanta 'means conclusion of the Vedas' and covers ideas from the Upanishads. Stem now asks that, key unchanged."
+  },
+  {
+   "q": 21,
+   "kind": "unsourced_claim",
+   "detail": "'Gavishthi' and its gloss 'search for cows' appear on no page. Cattle theft in India spells it Gavisti and ties it to 'conflict or battle ... related to cattle raids'; stem and keyed option now say that."
+  }
+ ],
+ "factual": [
+  {
+   "q": 13,
+   "was": "Vidatha",
+   "now": "Samiti"
+  }
+ ],
+ "structural": [],
+ "language": [],
+ "gate": {
+  "result": "PASS",
+  "clean": 25,
+  "failing": 0,
+  "advisory": 0
+ },
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0,
+  "note": "clean at intake; A stayed 0 after the three stem rewrites"
+ },
+ "positions": {
+  "before": {
+   "A": 7,
+   "B": 6,
+   "C": 6,
+   "D": 6,
+   "longest_run": 2,
+   "result": "PASS"
+  },
+  "after": {
+   "A": 7,
+   "B": 6,
+   "C": 6,
+   "D": 6,
+   "longest_run": 1,
+   "result": "PASS"
+  }
+ },
+ "parity": {
+  "en": 25,
+  "as": 25
+ },
+ "removal": "PASS - no question removed; one option's text changed (Q21) and no option deleted",
+ "blind": {
+  "seed": 315,
+  "picked": [
+   0,
+   10,
+   11,
+   13,
+   22
+  ],
+  "score": "5/5"
+ },
+ "sources": {
+  "articles": 18,
+  "list": [
+   "Kalibangan",
+   "Dancing_Girl_(prehistoric_sculpture)",
+   "Dholavira",
+   "Rakhigarhi",
+   "Indus_script",
+   "Pashupati_seal",
+   "Rigveda",
+   "Samaveda",
+   "Yajurveda",
+   "Atharvaveda",
+   "Indra",
+   "Soma_(drink)",
+   "Vedic_period",
+   "Ashvamedha",
+   "Brahmana",
+   "Vedanta",
+   "Chanhudaro",
+   "Indus_Valley_Civilisation",
+   "Cattle_theft_in_India",
+   "Nirukta",
+   "Shulba_Sutras",
+   "Banawali",
+   "Iron_Age_in_India"
+  ]
+ },
+ "artifacts": [
+  "audit/report-batch-315.md",
+  "audit/verified-indian-history-set-11.json"
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "batch": 327,
+ "file": "data/mock-test/gk/polity/set-3.json",
+ "subject": "Political Science - Writs, Schedules, Jurisdiction & Eligibility",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 2,
+  "wrong_figure": 0,
+  "structural": 4,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 7,
+  "single_source": 0,
+  "no_source_found": 2,
+  "factual_wrong": 0,
+  "structural_fixes": 4,
+  "total_corrections": 7,
+  "explanation_rewrites": 25,
+  "language_fixes": 1,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "Writs, schedules, jurisdiction and eligibility. Every key held: 12th Schedule for municipalities and 11th for Panchayati Raj, Canada for the strong centre, 15 August 1985 for the Assam Accord, President appoints the Prime Minister under Article 75(1), certiorari, habeas corpus, Article 131 original jurisdiction, 25 and 30 years for the two Houses, longest written constitution, Kesavananda, 395 Articles with 8 Schedules and 22 Parts, 35 years for the President, prohibition, Japan for procedure established by law, Australia for the Concurrent List, mandamus, President appoints Governors, Article 75(3) collective responsibility, 5-year terms, quo warranto. Q5 named AAGSP as an Assam Accord signatory; the Accord page does not, though the Assam Movement page says the movement was led by AASU and AAGSP, so the stem moved there. Q24 keyed Article 214, which no page carries; it now asks which Article lets the High Courts issue writs. Four writ stems moved onto the pages' own definitions. All 25 explanations rewritten and all 25 quotes verify verbatim."
+ },
+ "defects": [
+  {
+   "q": 5,
+   "type": "unsourced_claim",
+   "detail": "AAGSP is not listed as an Assam Accord party on that page (AASU and others, GoI, Government of Assam). The Assam Movement page carries 'Led by AASU and AAGSP', so the stem moved to the movement and the key stayed."
+  },
+  {
+   "q": 24,
+   "type": "unsourced_claim",
+   "detail": "Article 214 appears on no page used; stem moved to the High Courts' writ power under Article 226, which the Writ page states. Key moved to the Article 226 option."
+  },
+  {
+   "q": 2,
+   "type": "structural",
+   "detail": "certiorari stem reworded onto the Certiorari page's definition."
+  },
+  {
+   "q": 6,
+   "type": "structural",
+   "detail": "habeas corpus stem reworded onto the Writ page's definition."
+  },
+  {
+   "q": 15,
+   "type": "structural",
+   "detail": "prohibition stem reworded onto the Writ of prohibition page's definition."
+  },
+  {
+   "q": 23,
+   "type": "structural",
+   "detail": "quo warranto stem reworded onto the Quo warranto page's definition."
+  },
+  {
+   "q": 0,
+   "type": "language_fixes",
+   "detail": "title 'Mock Test Set 3' did not follow the 'Political Science - <topic> (Set N)' pattern."
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [
+   5,
+   24
+  ],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_reworded": [
+   2,
+   6,
+   15,
+   23
+  ],
+  "key_moved": [
+   24
+  ],
+  "title": 1
+ },
+ "language": {
+  "q": [
+   0
+  ]
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=9 B=2 C=8 D=6",
+  "after": "A=7 B=6 C=6 D=6"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 327,
+  "picked": [
+   1,
+   10,
+   14,
+   16,
+   23
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 15,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-polity-set-3.json",
+  "audit/ledger-polity-set-3.json",
+  "audit/report-batch-327.md"
+ ]
+}

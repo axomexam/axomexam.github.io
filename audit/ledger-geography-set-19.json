@@ -1,0 +1,153 @@
+{
+ "batch": 311,
+ "file": "data/mock-test/gk/geography/set-19.json",
+ "subject": "GK — Geography (Assam geography, minerals, energy and industry)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 3,
+  "wrong_figure": 0,
+  "structural": 1,
+  "over_claim": 3,
+  "duplicate_fact": 0,
+  "defects_total": 7,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 1,
+  "total_corrections": 7,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "Strict mode, Assam geography and industry. No wrong key: all 25 answers held. Three unsourced claims (Q2 Romanian help for Guwahati Refinery appears only as a Wikipedia category, Q17 'largest employer' has no ranking anywhere, Q19 what AIDC promotes has no article at all), three over-claims (Q0 'oldest refinery' lost 'operating', Q4 'principal coal region' ignored the hill districts, Q8 'largest river island' lost 'inland') and one structural defect (Q21 negative stem built on an argument from silence). Every explanation was a tautology and all 25 keys sat on A."
+ },
+ "defects": [
+  {
+   "q": 0,
+   "kind": "over_claim",
+   "detail": "Stem said 'oldest oil refinery in India'; the Digboi page says 'India's oldest operating refinery' and 'Asia's first refinery'. Qualifier restored."
+  },
+  {
+   "q": 2,
+   "kind": "unsourced_claim",
+   "detail": "'Guwahati Refinery was commissioned with technical help from which country?' - Romania appears only in that article's category list. Rebuilt on the India-Romania relations sentence about the 1958 proposed refinery project in Assam; key still Romania."
+  },
+  {
+   "q": 4,
+   "kind": "over_claim",
+   "detail": "'Principal coal-bearing region' is on no page, and the Tertiary coal belt also covers Karbi Anglong and Dima Hasao, which made 'Karbi Anglong only' a half-true distractor. Stem now asks where the Ledo and Margherita collieries are."
+  },
+  {
+   "q": 8,
+   "kind": "over_claim",
+   "detail": "'Largest river island district' dropped 'inland', the word the Guinness record uses; the same article notes Britannica disputes the title. Stem now carries the record's own wording."
+  },
+  {
+   "q": 17,
+   "kind": "unsourced_claim",
+   "detail": "'Largest industry in terms of employment' - no page ranks Assam's industries by employment. Rebuilt on 'Assam's biggest contribution to the world is its tea'; key still Tea industry."
+  },
+  {
+   "q": 19,
+   "kind": "unsourced_claim",
+   "detail": "AIDC has no Wikipedia article and no page says what it promotes. Rebuilt on the Assam Petro-Chemicals owner list, where AIDC holds 11.53%; no option named an organisation, so all four option texts were replaced (R54's exception). Key stays on AIDC."
+  },
+  {
+   "q": 21,
+   "kind": "structural",
+   "detail": "Negative stem ('NOT found in significant quantity') is banned by rule E, and 'gold is absent' was an argument from silence. Rebuilt on the 97 million tonne limestone reserve sentence; key moved Gold -> Limestone."
+  }
+ ],
+ "factual": [],
+ "structural": [
+  {
+   "q": 21,
+   "was": "negative stem, keyed to Gold",
+   "now": "positive stem on the 97 Mt limestone reserve, keyed to Limestone"
+  }
+ ],
+ "language": [],
+ "gate": {
+  "result": "PASS",
+  "clean": 25,
+  "failing": 0,
+  "advisory": 0
+ },
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0,
+  "note": "Clean at the end. One transient hit: after the option replacement in Q19 the old stem still printed the answer, caught by rule A and fixed by rewriting that stem."
+ },
+ "positions": {
+  "before": {
+   "A": 25,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "longest_run": 25,
+   "result": "FAIL"
+  },
+  "after": {
+   "A": 7,
+   "B": 6,
+   "C": 6,
+   "D": 6,
+   "longest_run": 1,
+   "result": "PASS"
+  }
+ },
+ "parity": {
+  "en": 25,
+  "as": 25
+ },
+ "removal": "PASS - no question and no option removed since HEAD (Q19's four option texts changed to organisations, still four options; Q21's key moved, four options kept)",
+ "blind": {
+  "seed": 311,
+  "picked": [
+   2,
+   8,
+   13,
+   15,
+   23
+  ],
+  "score": "5/5"
+ },
+ "sources": {
+  "articles": 18,
+  "list": [
+   "Digboi_Refinery",
+   "Naharkatia",
+   "Assam_separatist_movements",
+   "Physical_geography_of_Assam",
+   "Numaligarh_Refinery",
+   "Barak_Valley",
+   "Kopili_River",
+   "Brahmaputra_Cracker_and_Polymer_Limited",
+   "Namrup",
+   "Assam_silk",
+   "Umrangso",
+   "Bongaigaon_Refinery",
+   "Guwahati_Tea_Auction_Centre",
+   "Muga_silk",
+   "Digboi",
+   "Culture_of_Assam",
+   "Assam_State_Electricity_Board",
+   "Assam_Petro-Chemicals",
+   "India-Romania_relations",
+   "Majuli",
+   "Economy_of_Assam"
+  ]
+ },
+ "artifacts": [
+  "audit/report-batch-311.md",
+  "audit/verified-geography-set-19.json"
+ ]
+}

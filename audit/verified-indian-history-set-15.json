@@ -1,0 +1,187 @@
+{
+ "batch": 319,
+ "file": "data/mock-test/gk/indian-history/set-15.json",
+ "questions": 25,
+ "verified_on": "2026-12-17",
+ "mode": "strict",
+ "method": "Delhi Sultanate and the regional kingdoms. Two wrong keys. Q2 asked who completed the Qutb Minar and was keyed to Aibak, who started it ('Started in 1199 by Qutb ud-Din Aibak / completed in ~1220 by his son-in-law Iltutmish'); the question's own explanation said so. Q23 asked what field Mahmud Gawan served in and was keyed to 'Military conquest of Delhi' while the explanation called him a reforming prime minister; his page is a Persian statesman who was Peshwa and vizier regent, so the key moved to 'Administration and reform'. Also fixed: Q0 and Q3 asked the same founding fact (Q3 now asks about Aibak's sobriquet Lakhbaksh), Q5 printed its answer in the stem, and four stems carried unsourced or overstated claims - 'Akbar of the Sultanate', the Tughlaq origin of the Persian wheel, 'Firozabad' among Firuz Shah's cities, and Krishnadevaraya as the 'greatest' Vijayanagara ruler.",
+ "index_note": "q values are 0-based question indices, matching verified_coverage.py",
+ "counts": {
+  "high_risk_answers": 25,
+  "confirmed_by_source": 16,
+  "single_source": 0,
+  "no_source_found": 0,
+  "wrong_key": 2,
+  "unsourced_claim": 3,
+  "wrong_figure": 1,
+  "structural": 1,
+  "over_claim": 2,
+  "duplicate_fact": 1,
+  "option_replaced": 0
+ },
+ "confirmed": [
+  {
+   "q": 0,
+   "source": "https://en.wikipedia.org/wiki/Delhi_Sultanate",
+   "quote": "One of Ghor's slaves (or Mamluks), the Turkic Qutb ud-Din Aibak, assumed power, becoming the first Sultan of Delhi."
+  },
+  {
+   "q": 4,
+   "source": "https://en.wikipedia.org/wiki/Alauddin_Khalji",
+   "quote": "=== Market reforms === {{main|Market reforms of Alauddin Khalji}}  Alauddin implemented [[price control]] measures for a wide variety of market goods."
+  },
+  {
+   "q": 6,
+   "source": "https://en.wikipedia.org/wiki/Muhammad_bin_Tughluq",
+   "quote": "In 1327, Tughluq ordered to move his capital from Delhi to [[Daulatabad Fort|Daulatabad]] (also known as Devagiri) (in present-day [[Maharashtra]])"
+  },
+  {
+   "q": 7,
+   "source": "https://en.wikipedia.org/wiki/Muhammad_bin_Tughluq",
+   "quote": "Since there was no strict system to control minting due to a lack of a government coin making machine, people started making counterfeit coins at home using brass and copper."
+  },
+  {
+   "q": 8,
+   "source": "https://en.wikipedia.org/wiki/Khalji_dynasty",
+   "quote": "the Khalji Revolution deposed the Mamluk dynasty, and Jalal-ud-din Firuz Khalji founded the Khalji dynasty in 1290"
+  },
+  {
+   "q": 10,
+   "source": "https://en.wikipedia.org/wiki/Alauddin_Khalji",
+   "quote": "Malik Kafur ... was a slave-general of the [[Delhi Sultanate]] under [[Alauddin Khalji]] ... led the [[Alauddin Khalji's conquest of Devagiri|Devagiri]] and [[Malik Kafur's invasion of the Pandya kingdom|Pandya]] campaigns"
+  },
+  {
+   "q": 11,
+   "source": "https://en.wikipedia.org/wiki/Bahmani_Kingdom",
+   "quote": "Ziauddin Barani, the court chronicler of Sultan Firuz Shah, states that [[Hasan Gangu]], the Bahmani Sultanate's founder, was \"born in very humble circumstances\""
+  },
+  {
+   "q": 12,
+   "source": "https://en.wikipedia.org/wiki/Lodi_dynasty",
+   "quote": "| leader1 = [[Bahlul Khan Lodi|Bahlul Lodi]] {{small|(first)}} ... | year_leader1 = 1451–1489"
+  },
+  {
+   "q": 13,
+   "source": "https://en.wikipedia.org/wiki/Lodi_dynasty",
+   "quote": "| leader3 = [[Ibrahim Khan Lodi|Ibrahim Lodi]] {{small|(last)}} | year_leader3 = 1517–1526"
+  },
+  {
+   "q": 15,
+   "source": "https://en.wikipedia.org/wiki/Firuz_Shah_Tughlaq",
+   "quote": "Firuz Shah has been accredited with the construction of cities and irrigation projects ... he established the Diwan-i-Khairat, a department for charity"
+  },
+  {
+   "q": 16,
+   "source": "https://en.wikipedia.org/wiki/Balban",
+   "quote": "The latter then brought him to Delhi in 1232 along with other slaves, and all of them were purchased by [[Iltutmish]]. ... Balban belonged to the famous group of 40 Turkic slaves of Iltutmish."
+  },
+  {
+   "q": 18,
+   "source": "https://en.wikipedia.org/wiki/Qutb_Minar",
+   "quote": "The Quwwat-ul-Islam Mosque, situated north-east of the tower, was constructed by Aibak in the late twelfth century."
+  },
+  {
+   "q": 19,
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Talikota",
+   "quote": "| date = 23 January 1565 | location = Around the Villages of Rakshāsi and Tengadi near [[Talikota]]"
+  },
+  {
+   "q": 21,
+   "source": "https://en.wikipedia.org/wiki/Amuktamalyada",
+   "quote": "| author = [[Krishnadevaraya]] | language = [[Telugu language|Telugu]] ... | genre = [[Epic poetry]]"
+  },
+  {
+   "q": 22,
+   "source": "https://en.wikipedia.org/wiki/Bahmani_Kingdom",
+   "quote": "| capital = {{plainlist| *[[Gulbarga]] <small>(1347–1425)</small> *[[Bidar]] <small>(1425–1527)</small>}}"
+  },
+  {
+   "q": 24,
+   "source": "https://en.wikipedia.org/wiki/Gol_Gumbaz",
+   "quote": "{{Short description|Basalt mausoleum located in Bijapur, India}} ... |built_for = [[Mohammed Adil Shah of Bijapur]]"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 1,
+   "kind": "over_claim",
+   "was": "'Which ruler is regarded as the real consolidator of the Delhi Sultanate?' keyed to Iltutmish",
+   "now": "'After a series of conquests and executions of rival amirs, which Sultan consolidated his power and reigned from 1211 to 1236?' - same key",
+   "source": "https://en.wikipedia.org/wiki/Delhi_Sultanate",
+   "quote": "Iltutmish's power was precarious, and several Muslim ''[[amirs]]'' (nobles) challenged his authority as they had been supporters of Qutb al-Din Aibak. After a series of conquests and brutal executions of opposition, Iltutmish consolidated his power.",
+   "why": "'The real consolidator' is a textbook label the page does not use. It does describe Iltutmish consolidating his power against rival amirs, with his reign dates in the same paragraph, so the stem now asks that."
+  },
+  {
+   "q": 2,
+   "kind": "wrong_key",
+   "was": "'The famous Qutb Minar at Delhi was completed by which ruler?' keyed to Qutbuddin Aibak (index 1) - the man who started it",
+   "now": "Same stem, key moved to Iltutmish (index 0), whose explanation already said 'Aibak began the Qutb Minar; Iltutmish completed it'",
+   "source": "https://en.wikipedia.org/wiki/Qutb_Minar",
+   "quote": "| designation1_custom_label3 = Construction | designation1_custom_data3 = Started in 1199 by [[Qutb ud-Din Aibak]]  / completed in ~ 1220 by his son-in-law [[Iltutmish]]",
+   "why": "A plain wrong key: the tower was begun by Aibak in 1199 and finished about 1220 by Iltutmish, and Iltutmish is the first option. The explanation and the key contradicted each other."
+  },
+  {
+   "q": 3,
+   "kind": "duplicate_fact",
+   "was": "'Who founded the Slave (Mamluk) dynasty of Delhi?' keyed to Qutb-ud-din Aibak - the same fact and answer as Q0",
+   "now": "'Which ruler of the Slave dynasty was known by the sobriquet Lakhbaksh, provider of lakhs?' - same key, new fact",
+   "source": "https://en.wikipedia.org/wiki/Delhi_Sultanate",
+   "quote": "He was praised by the contemporary and later accounts for his generosity and was known with the sobriquet of ''Lakhbaksh'' (provider of lakhs).",
+   "why": "Q0 already asks who founded the Sultanate in 1206, and the Mamluk dynasty's founding is the same act. The sobriquet is a separate sourced fact with the same answer, so the key stays."
+  },
+  {
+   "q": 5,
+   "kind": "structural",
+   "was": "'Alauddin Khalji successfully defended India against which Mongol invasions?' - crosscheck rule A, the answer's words were in the stem",
+   "now": "'Alauddin Khalji is credited with fending off repeated attacks on Delhi by which power?' - same key",
+   "source": "https://en.wikipedia.org/wiki/Alauddin_Khalji",
+   "quote": "He also successfully fended off several [[Mongol invasions of India]].",
+   "why": "The stem and the keyed option both read 'Mongol invasions'. The new stem keeps the page's verb ('fended off') and no longer prints the answer."
+  },
+  {
+   "q": 9,
+   "kind": "wrong_figure",
+   "was": "'Which Tughlaq ruler founded the cities of Jaunpur, Firozabad and Hissar?' keyed to Firoz Shah Tughlaq",
+   "now": "'Which Tughlaq ruler is credited with building the cities of Firuzpur, Hisar and Fatehabad?' - same key",
+   "source": "https://en.wikipedia.org/wiki/Firuz_Shah_Tughlaq",
+   "quote": "Firuz Shah has been accredited with the construction of cities and irrigation projects and has been regarded as a great builder with the creation of [[Firozpur]], [[Hisar (city)|Hisar]] and [[Fatehabad, Haryana|Fatehabad]] in the Punjab and [[Haryana]] regions.",
+   "why": "The page's three cities are Firuzpur, Hisar and Fatehabad; 'Firozabad' was not among them. Jaunpur is separately credited to him (created on his Bengal expedition), so it was dropped to match the page's own list."
+  },
+  {
+   "q": 14,
+   "kind": "unsourced_claim",
+   "was": "'Which Sultan of Delhi was known as the Akbar of the Sultanate for his administrative reforms?' keyed to Alauddin Khalji",
+   "now": "'Which Sultan was a nephew and son-in-law of his predecessor Jalaluddin, whom he overthrew in 1296?' - same key",
+   "source": "https://en.wikipedia.org/wiki/Alauddin_Khalji",
+   "quote": "Alauddin was a nephew and a son-in-law of his predecessor [[Jalal ud din Firuz Khalji|Jalaluddin]].",
+   "why": "'Akbar of the Sultanate' returns no hit on Wikipedia, and the same label is sometimes attached to Firoz Shah, so it cannot settle a key. The family link and the 1296 overthrow are on the page and identify the same man."
+  },
+  {
+   "q": 17,
+   "kind": "unsourced_claim",
+   "was": "'The Persian wheel (rehanta) for irrigation was widely introduced in India during which dynasty?' keyed to Tughlaq",
+   "now": "'The canal-building and irrigation works of Firuz Shah belong to which dynasty of the Delhi Sultanate?' - same key",
+   "source": "https://en.wikipedia.org/wiki/Muslim_period_in_the_Indian_subcontinent",
+   "quote": "Although agriculture in [[North India]] improved as a result of new canal construction and irrigation methods, including what came to be known as the Persian wheel, prolonged political instability",
+   "why": "The Persian wheel is attributed to the Delhi Sultanate period as a whole, not to the Tughlaqs, so no dynasty could be keyed on that basis. Firuz Shah's canals and irrigation projects are credited to him and his dynasty on his own page."
+  },
+  {
+   "q": 20,
+   "kind": "over_claim",
+   "was": "'Krishnadevaraya, the greatest Vijayanagara ruler, belonged to which dynasty?' keyed to Tuluva",
+   "now": "'Krishnadevaraya, who ruled Vijayanagara from 1509 to 1529, belonged to which dynasty?' - same key",
+   "source": "https://en.wikipedia.org/wiki/Krishnadevaraya",
+   "quote": "| service_years = 1509–1529 ... | dynasty = [[Tuluva dynasty|Tuluva]]",
+   "why": "No page calls him 'the greatest'. The reign dates and the dynasty are both in the infobox and are what the question needs."
+  },
+  {
+   "q": 23,
+   "kind": "wrong_key",
+   "was": "'The great Bahmani minister Mahmud Gawan served which field most notably?' keyed to 'Military conquest of Delhi' (index 0)",
+   "now": "Same idea, key moved to 'Administration and reform' (index 1): 'Mahmud Gawan, who served as Peshwa of the Bahmani Sultanate from 1466, held which kind of office?'",
+   "source": "https://en.wikipedia.org/wiki/Mahmud_Gawan",
+   "quote": "'''Mahmud Gawan''' ... was a Persian statesman who served as the chief minister, or [[Peshwa#First use|Peshwa]] of the [[Bahmani Sultanate]] in India from 1458 and [[De facto|de facto]] ruler",
+   "why": "A second plain wrong key, and the file contradicted itself: the explanation called him 'a renowned reforming prime minister' while the key said military conquest of Delhi. He was the Peshwa and vizier regent, so the answer is administration."
+  }
+ ]
+}

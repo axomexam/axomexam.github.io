@@ -1,0 +1,168 @@
+{
+ "batch": 312,
+ "file": "data/mock-test/gk/geography/set-20.json",
+ "questions": 25,
+ "verified_on": "2026-12-17",
+ "mode": "strict",
+ "method": "Map reading and cartography. All 25 answers held, so no wrong key. One unsourced claim: no Wikipedia page defines a 'physical map', so Q24 was rebuilt on the Map article's own thematic-versus-feature contrast. Every explanation was a tautology and all 25 keys sat on A.",
+ "index_note": "q values are 0-based question indices, matching verified_coverage.py",
+ "counts": {
+  "high_risk_answers": 25,
+  "confirmed_by_source": 24,
+  "single_source": 0,
+  "no_source_found": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 1,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 0,
+  "option_replaced": 0
+ },
+ "confirmed": [
+  {
+   "q": 0,
+   "source": "https://en.wikipedia.org/wiki/Latitude",
+   "quote": "It is measured in [[Degree (angle)|degrees]], [[arcminute|minutes and seconds]], or [[decimal degrees]], north or south of the equator."
+  },
+  {
+   "q": 1,
+   "source": "https://en.wikipedia.org/wiki/Equator",
+   "quote": "The equator is the circle of latitude that divides Earth into the Northern and Southern hemispheres. It is an imaginary line located at 0 degrees latitude"
+  },
+  {
+   "q": 2,
+   "source": "https://en.wikipedia.org/wiki/International_Date_Line",
+   "quote": "It passes through the [[Pacific Ocean]], roughly following the [[180th meridian|180.0°]] [[line of longitude]] and deviating to pass..."
+  },
+  {
+   "q": 3,
+   "source": "https://en.wikipedia.org/wiki/Thematic_map",
+   "quote": "'''thematic map''' is a type of [[map]] that portrays the geographic pattern of a particular subject matter (theme) in a geographic area.",
+   "note": "The Map article names the data directly: 'thematic maps, which portrayed specific kinds of data – such as rainfall or population density'."
+  },
+  {
+   "q": 4,
+   "source": "https://en.wikipedia.org/wiki/Scale_%28map%29",
+   "quote": "The '''scale''' of a [[map]] is the [[ratio]] of a distance on the map to the corresponding distance on the ground."
+  },
+  {
+   "q": 5,
+   "source": "https://en.wikipedia.org/wiki/Contour_line",
+   "quote": "A '''contour map''' is a map illustrated with contour lines, for example a topographic map, which thus shows valleys and hills, and the steepness or gentleness of slopes.",
+   "note": "Topographic map article: 'contour lines (connecting points of equal elevation)'."
+  },
+  {
+   "q": 6,
+   "source": "https://en.wikipedia.org/wiki/Contour_line",
+   "quote": "An isotherm ... is a line that connects points on a map that have the same temperature."
+  },
+  {
+   "q": 7,
+   "source": "https://en.wikipedia.org/wiki/Contour_line",
+   "quote": "An isohyet or isohyetal line ... is a line on a map joining points of equal rainfall in a given period."
+  },
+  {
+   "q": 8,
+   "source": "https://en.wikipedia.org/wiki/Compass_rose",
+   "quote": "A '''compass rose''' or '''compass star''' ... is a polar diagram displaying the orientation of the cardinal directions (north, east, south, and west) and their intermediate points.",
+   "note": "'It is used on compasses ... maps ... or monuments.'"
+  },
+  {
+   "q": 9,
+   "source": "https://en.wikipedia.org/wiki/Topographic_map",
+   "quote": "a '''topographic map''' or '''topographic sheet''' is a type of map characterized by large-scale detail and quantitative representation of relief features, usually using contour lines"
+  },
+  {
+   "q": 10,
+   "source": "https://en.wikipedia.org/wiki/Remote_sensing",
+   "quote": "Remote sensing is the acquisition of information about an object or area from a distance, without touching it, as opposed to measuring it on-site"
+  },
+  {
+   "q": 11,
+   "source": "https://en.wikipedia.org/wiki/Geographic_information_system",
+   "quote": "A '''geographic information system''' ('''GIS''') consists of integrated computer hardware and software that store, manage, analyze, edit, output, and visualize geographic data."
+  },
+  {
+   "q": 12,
+   "source": "https://en.wikipedia.org/wiki/Survey_of_India",
+   "quote": "| headquarters = Hathibarkala Estate, New Cantt Road, [[Dehradun]], [[Uttarakhand]], India",
+   "note": "Infobox also gives formed = 1767."
+  },
+  {
+   "q": 13,
+   "source": "https://en.wikipedia.org/wiki/Rain_gauge",
+   "quote": "A '''rain gauge''' ... is an instrument used by meteorologists and hydrologists to gather and measure the amount of liquid precipitation in a predefined area, over a set period of time."
+  },
+  {
+   "q": 14,
+   "source": "https://en.wikipedia.org/wiki/Anemometer",
+   "quote": "In [[meteorology]], an '''anemometer''' ... is a device that measures [[wind speed]] and [[wind direction|direction]]. It is a common instrument used in weather stations."
+  },
+  {
+   "q": 15,
+   "source": "https://en.wikipedia.org/wiki/Great_circle",
+   "quote": "The shorter of the two great-circle arcs between two distinct points on the sphere is called the minor arc, and is the shortest surface-path between them."
+  },
+  {
+   "q": 16,
+   "source": "https://en.wikipedia.org/wiki/Mercator_projection",
+   "quote": "In the 18th century, it became the standard map projection for navigation due to its property of representing rhumb lines as straight lines. ... the Mercator projection inflates the size of lands the farther they are from the equator."
+  },
+  {
+   "q": 17,
+   "source": "https://en.wikipedia.org/wiki/Globe",
+   "quote": "Globes serve purposes similar to maps, but, unlike maps, they do not distort the surface that they portray except to scale it down."
+  },
+  {
+   "q": 18,
+   "source": "https://en.wikipedia.org/wiki/Contour_line",
+   "quote": "The '''contour interval''' of a contour map is the difference in elevation between successive contour lines."
+  },
+  {
+   "q": 19,
+   "source": "https://en.wikipedia.org/wiki/Cardinal_direction",
+   "quote": "The four '''cardinal directions''' or '''cardinal points''' are the four main compass directions: north (N), east (E), south (S), and west (W)."
+  },
+  {
+   "q": 20,
+   "source": "https://en.wikipedia.org/wiki/Map",
+   "quote": "maps may include supplemental elements such as legends (guides to the map's symbols), scale bars, north arrows, or inset maps.",
+   "note": "Symbol article: 'In cartography, an organized collection of symbols forms a legend for a map.'"
+  },
+  {
+   "q": 21,
+   "source": "https://en.wikipedia.org/wiki/Cadastre",
+   "quote": "A cadastre or cadaster ... is a comprehensive recording of the metes-and-bounds of a country's real estate or real property.",
+   "note": "The article illustrates it with 'A modern cadastral map for Eastern England'."
+  },
+  {
+   "q": 22,
+   "source": "https://en.wikipedia.org/wiki/Universal_Transverse_Mercator_coordinate_system",
+   "quote": "{{Short description|Map projection system}} ... The 60 UTM zones are north-south strips each covering 6° of longitude."
+  },
+  {
+   "q": 23,
+   "source": "https://en.wikipedia.org/wiki/Altimeter",
+   "quote": "An '''altimeter''', or '''altitude meter''', is an instrument used to measure the altitude of an object relative to a fixed level."
+  }
+ ],
+ "corrected": [
+  {
+   "q": 24,
+   "kind": "unsourced_claim",
+   "was": "'A physical map mainly shows:' keyed to 'Natural features like mountains, rivers and plains'",
+   "now": "'The Map article says thematic maps show data such as rainfall or population density instead of geographic features such as:' - same key",
+   "source": "https://en.wikipedia.org/wiki/Map",
+   "quote": "thematic maps, which portrayed specific kinds of data ... rather than focusing on geographic features such as rivers, mountains, and cities",
+   "why": "'Physical map' has no article of its own (it redirects to Map) and no page in the corpus defines one, so the claim that a physical map shows mountains, rivers and plains had no source. The Map article does carry the exact contrast the question needs, and its 'geographic features such as rivers, mountains' matches the keyed option word for word. The other three options are the thematic kind the sentence rules out."
+  }
+ ],
+ "deep_check": {
+  "date": "2026-12-17",
+  "tool": "audit/verify_quotes.py, audit/deep_check.py",
+  "summary": "q24 meta-stem rewritten ('the Map article says' removed). Key unchanged.",
+  "fixed": [
+   "q24 stem"
+  ]
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "batch": 325,
+ "file": "data/mock-test/gk/polity/set-1.json",
+ "subject": "Political Science - Constitution, Judiciary & Elections",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 2,
+  "wrong_figure": 0,
+  "structural": 2,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 5,
+  "single_source": 0,
+  "no_source_found": 2,
+  "factual_wrong": 0,
+  "structural_fixes": 2,
+  "total_corrections": 5,
+  "explanation_rewrites": 25,
+  "language_fixes": 2,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "Constitution, judiciary and elections. Every key survived: President appoints SC judges, VP acts for six months, 86th Amendment, Kania, 62/65 retirement, Article 17, Article 14, electoral college, 28 January 1950, CEC appointment, CJI oath, adoption and commencement dates, Article 61, ECI, six-year Rajya Sabha term, Drafting Committee, Articles 19-22, Article 21, Rajendra Prasad, Article 324. Two claims had no page: Article 326 as the adult-suffrage article (the 61st Amendment page says only that it concerns elections to the Lok Sabha and Assemblies) and the 'Father of the Indian Constitution' label, which is on neither Ambedkar's page nor the Constitution page. Two explanations cited article numbers no page carries (65, 54) and were rewritten. All 25 explanations rewritten and all 25 quotes verify verbatim."
+ },
+ "defects": [
+  {
+   "q": 19,
+   "type": "unsourced_claim",
+   "detail": "'Which Article deals with adult suffrage' keyed Article 326 - no page states it; the 61st Amendment page says Article 326 concerns elections to the Lok Sabha and the Assemblies. Stem now asks that."
+  },
+  {
+   "q": 22,
+   "type": "unsourced_claim",
+   "detail": "'Father of the Indian Constitution' - label absent from the Ambedkar and Constitution pages. Stem now asks for his office as 1st Minister of Law and Justice, which the infobox records."
+  },
+  {
+   "q": 1,
+   "type": "structural",
+   "detail": "explanation cited Article 65, which no page carries; rewritten from the Vice President page's six-month rule."
+  },
+  {
+   "q": 7,
+   "type": "structural",
+   "detail": "explanation cited Article 54, which no page carries; rewritten from the President page's electoral college sentence."
+  },
+  {
+   "q": 0,
+   "type": "language_fixes",
+   "detail": "title 'Mock Test Set 1' did not follow the 'Political Science - <topic> (Set N)' pattern."
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [
+   19,
+   22
+  ],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "unsourced_article_citations": [
+   1,
+   7
+  ],
+  "title": 1
+ },
+ "language": {
+  "q": [
+   0
+  ]
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=8 B=5 C=6 D=6",
+  "after": "A=7 B=6 C=6 D=6"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 325,
+  "picked": [
+   3,
+   4,
+   17,
+   18,
+   23
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 13,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-polity-set-1.json",
+  "audit/ledger-polity-set-1.json",
+  "audit/report-batch-325.md"
+ ]
+}

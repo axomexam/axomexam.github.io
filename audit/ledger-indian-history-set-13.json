@@ -1,0 +1,170 @@
+{
+ "batch": 317,
+ "file": "data/mock-test/gk/indian-history/set-13.json",
+ "subject": "GK — Indian History (Mahajanapadas, Magadha and the Post-Mauryan Age)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 3,
+  "wrong_figure": 0,
+  "structural": 1,
+  "over_claim": 6,
+  "duplicate_fact": 0,
+  "defects_total": 10,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 1,
+  "total_corrections": 10,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "No wrong key: all 25 answers are on Wikipedia. Ten stems carried claims the pages do not make. Superlatives and firsts were the main offenders - 'first to use punch-marked coins', 'greatest Satavahana' - along with category errors: the Silappadikaram and Manimekalai are dated to about the 2nd-6th centuries CE, after the Sangam age the stems assigned them to, and the Arthashastra-style 'founded' for Ajatashatru's fort that Udayin later turned into a city. Q5 printed its own answer in the stem, a rule A violation."
+ },
+ "defects": [
+  {
+   "q": 1,
+   "kind": "unsourced_claim",
+   "detail": "'First to use punch-marked silver coins on a large scale' is on no page; the coins page contrasts symbols per region. Stem now asks which coins carried several symbols (Magadha)."
+  },
+  {
+   "q": 4,
+   "kind": "over_claim",
+   "detail": "'Founded Pataliputra' - the page says Ajatashatru built a small fort in 490 BCE and Udayin laid the foundation of the city. Stem now says 'built as a small fort'."
+  },
+  {
+   "q": 5,
+   "kind": "structural",
+   "detail": "Rule A: 'Who was the founder of the Shishunaga dynasty?' printed the answer. Rebuilt on the page's account - amatya under the Haryankas, placed on the throne by a revolt."
+  },
+  {
+   "q": 10,
+   "kind": "over_claim",
+   "detail": "Nearchus was Alexander's navarch, not a historian of India (that framing fits Arrian, who was not there). Stem now asks who commanded the fleet built at the Hydaspes."
+  },
+  {
+   "q": 12,
+   "kind": "unsourced_claim",
+   "detail": "'Greatest ruler of the Satavahana dynasty' appears on neither page. Stem now uses the Nashik inscription of his mother and the revival of Satavahana power."
+  },
+  {
+   "q": 13,
+   "kind": "over_claim",
+   "detail": "'Hala compiled' - the Gaha Sattasai page says the collection is 'attributed to the king Hala' and names many poets. Stem now says 'attributed to'."
+  },
+  {
+   "q": 14,
+   "kind": "over_claim",
+   "detail": "Devaputra was a Kushan regnal title, not one ruler's adoption. Stem now quotes Kanishka's own Mathura inscription ('Maharaja Rajadiraja Devaputra')."
+  },
+  {
+   "q": 18,
+   "kind": "unsourced_claim",
+   "detail": "No page says the Pandyas patronised the Sangam assemblies; the Pandya page says they are 'celebrated in' the earliest Tamil poetry. Stem now follows that."
+  },
+  {
+   "q": 20,
+   "kind": "over_claim",
+   "detail": "Silappadikaram is dated about the 5th century CE, after the Sangam age. Stem now calls it a Tamil epic and says 'attributed to'."
+  },
+  {
+   "q": 21,
+   "kind": "over_claim",
+   "detail": "Manimekalai is dated between the 2nd and 6th centuries CE. Stem now calls it a Tamil Buddhist epic."
+  }
+ ],
+ "factual": [],
+ "structural": [
+  {
+   "q": 5,
+   "was": "answer printed in stem",
+   "now": "stem reworded off the name"
+  }
+ ],
+ "language": [],
+ "gate": {
+  "result": "PASS",
+  "clean": 25,
+  "failing": 0,
+  "advisory": 0
+ },
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0,
+  "note": "A was 1 at intake (Q5); 0 after the rewrite"
+ },
+ "positions": {
+  "before": {
+   "A": 7,
+   "B": 6,
+   "C": 6,
+   "D": 6,
+   "longest_run": 2,
+   "result": "PASS"
+  },
+  "after": {
+   "A": 7,
+   "B": 6,
+   "C": 6,
+   "D": 6,
+   "longest_run": 2,
+   "result": "PASS"
+  }
+ },
+ "parity": {
+  "en": 25,
+  "as": 25
+ },
+ "removal": "PASS - no question or option removed; ten stems reworded, no key moved",
+ "blind": {
+  "seed": 317,
+  "picked": [
+   0,
+   12,
+   14,
+   22,
+   24
+  ],
+  "score": "5/5"
+ },
+ "sources": {
+  "articles": 20,
+  "list": [
+   "Mahajanapadas",
+   "Punch-marked_coins",
+   "Haryanka_dynasty",
+   "Bimbisara",
+   "Pataliputra",
+   "Shishunaga",
+   "Nanda_Empire",
+   "Maurya_Empire",
+   "Battle_of_the_Hydaspes",
+   "Nearchus",
+   "Satavahana_dynasty",
+   "Gautamiputra_Satakarni",
+   "Gaha_Sattasai",
+   "Kanishka",
+   "Western_Satraps",
+   "Rudradaman_I",
+   "Pandya_dynasty",
+   "Tolkāppiyam",
+   "Cilappatikaram",
+   "Manimekalai",
+   "Kural",
+   "Faxian",
+   "Avanti_(region)"
+  ]
+ },
+ "artifacts": [
+  "audit/report-batch-317.md",
+  "audit/verified-indian-history-set-13.json"
+ ]
+}

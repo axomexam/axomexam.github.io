@@ -1,0 +1,139 @@
+{
+ "batch": 318,
+ "file": "data/mock-test/gk/indian-history/set-14.json",
+ "subject": "GK — Indian History (Gupta Age, Harsha and Early South India)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 5,
+  "duplicate_fact": 0,
+  "defects_total": 5,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 5,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "Gupta age, Harsha, early South India. No wrong key. Five over-claims, all of the exam-shorthand kind that the pages qualify: 'began the Gupta Era' (the page: an assumption, founder 'not certain'), 'the Navaratnas of Chandragupta II' twice (the Varahamihira page calls them 'purported' and notes Kalidasa was much older), 'last important Gupta ruler' (page: 'last of the great Gupta Emperors', which mattered because Vishnugupta the actual last ruler is an option), and 'founded the Chalukya dynasty of Badami' (Pulakeshin I was its first sovereign ruler, the family being Kadamba subordinates until 543)."
+ },
+ "defects": [
+  {
+   "q": 1,
+   "kind": "over_claim",
+   "detail": "'Began the Gupta Era' stated as fact; page says the link with Maharajadhiraja is 'merely an assumption' and the era's founder 'is not certain'. Stem now attributes the 319-320 dating to historians."
+  },
+  {
+   "q": 5,
+   "kind": "over_claim",
+   "detail": "Navaratna framing: the Varahamihira page calls the group 'purported' and puts Kalidasa 'much older'. Stem now asks simply who wrote Abhijnanashakuntalam."
+  },
+  {
+   "q": 8,
+   "kind": "over_claim",
+   "detail": "Same Navaratna framing on Varahamihira; stem now asks which encyclopaedic work is attributed to him."
+  },
+  {
+   "q": 11,
+   "kind": "over_claim",
+   "detail": "'Last important ruler' invited the last-ruler option Vishnugupta. Page's phrase 'last of the great Gupta Emperors' is now the stem."
+  },
+  {
+   "q": 16,
+   "kind": "over_claim",
+   "detail": "'Founded the Chalukya dynasty' - page: Pulakeshin I 'was the first sovereign ruler'; the family was subordinate to the Kadambas until 543."
+  }
+ ],
+ "factual": [],
+ "structural": [],
+ "language": [],
+ "gate": {
+  "result": "PASS",
+  "clean": 25,
+  "failing": 0,
+  "advisory": 0
+ },
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0,
+  "note": "clean at intake and after five stem rewrites"
+ },
+ "positions": {
+  "before": {
+   "A": 7,
+   "B": 6,
+   "C": 6,
+   "D": 6,
+   "longest_run": 2,
+   "result": "PASS"
+  },
+  "after": {
+   "A": 7,
+   "B": 6,
+   "C": 6,
+   "D": 6,
+   "longest_run": 2,
+   "result": "PASS"
+  }
+ },
+ "parity": {
+  "en": 25,
+  "as": 25
+ },
+ "removal": "PASS - no question or option removed; five stems reworded, no key moved",
+ "blind": {
+  "seed": 318,
+  "picked": [
+   1,
+   12,
+   14,
+   20,
+   22
+  ],
+  "score": "5/5"
+ },
+ "sources": {
+  "articles": 22,
+  "list": [
+   "Gupta_Empire",
+   "Chandragupta_I",
+   "Samudragupta",
+   "Chandragupta_II",
+   "Viśākhadatta",
+   "Aryabhata",
+   "Varāhamihira",
+   "Nalanda_mahavihara",
+   "Skandagupta",
+   "Bāṇabhaṭṭa",
+   "Harsha",
+   "Xuanzang",
+   "Pulakeshin_II",
+   "Pulakeshin_I",
+   "Ellora_Caves",
+   "Mamallapuram",
+   "Narasimhavarman_I",
+   "Alvars",
+   "Nayanars",
+   "Ramanuja",
+   "Adi_Shankara",
+   "Nagarjuna",
+   "Dashavatara_Temple,_Deogarh"
+  ]
+ },
+ "artifacts": [
+  "audit/report-batch-318.md",
+  "audit/verified-indian-history-set-14.json"
+ ]
+}

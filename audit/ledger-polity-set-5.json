@@ -1,0 +1,115 @@
+{
+ "batch": 329,
+ "file": "data/mock-test/gk/polity/set-5.json",
+ "subject": "Political Science - DPSP, Ordinances & Bodoland",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 1,
+  "unsourced_claim": 1,
+  "wrong_figure": 1,
+  "structural": 2,
+  "over_claim": 1,
+  "duplicate_fact": 0,
+  "defects_total": 5,
+  "single_source": 0,
+  "no_source_found": 1,
+  "factual_wrong": 1,
+  "structural_fixes": 2,
+  "total_corrections": 5,
+  "explanation_rewrites": 25,
+  "language_fixes": 1,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "DPSP, ordinances, Bodoland and state reorganisation. Q22 said the BTR has four districts; the page says five, because Tamulpur was added, so the key moved to 5. Q7 was a negative stem on the same district list, so it now asks for the BTR headquarters, Kokrajhar. Q9 keyed Article 213 for the Governor's ordinance power, which the Governor page never ties to ordinances, while the Constitution page ties Article 123 to the President's, so the stem moved to the President. Q15 was a lower-case negative stem the crosscheck cannot see. All other keys held: Ambedkar on Article 32, DPSP Articles 36-51 in Part IV, Article 72 pardons, Article 44 for a uniform civil code, eleven Fundamental Duties after the 86th Amendment, Article 124(4) removal, the 2003 BTC accord, Nagaland in 1963, Rajya Sabha election by MLAs, no confidence only in the Lok Sabha, the President as head of state and first citizen, Article 1 Union of States, Article 19 for citizens, the Constituent Assembly, Article 74, Governor ordinances when the House is not in session, Meghalaya in 1972, the Speaker elected by members, 35 years for a Governor and Article 40 for panchayats."
+ },
+ "defects": [
+  {
+   "q": 22,
+   "type": "wrong_figure",
+   "detail": "BTR has five districts, not four; Tamulpur was added. Key 4 -> 5."
+  },
+  {
+   "q": 7,
+   "type": "structural",
+   "detail": "negative stem, and the explanation listed only four districts."
+  },
+  {
+   "q": 9,
+   "type": "unsourced_claim",
+   "detail": "Article 213 is not tied to ordinances on the Governor page; Article 123 is tied to the President's ordinances on the Constitution page."
+  },
+  {
+   "q": 15,
+   "type": "structural",
+   "detail": "negative stem in lower case ('not to foreigners'), invisible to rule E; reworded positively."
+  },
+  {
+   "q": 0,
+   "type": "language_fixes",
+   "detail": "title 'Mock Test Set 5' did not follow the 'Political Science - <topic> (Set N)' pattern."
+  }
+ ],
+ "factual": {
+  "wrong_keys": [
+   22
+  ],
+  "unsourced": [
+   9
+  ],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_reworded": [
+   7,
+   15
+  ],
+  "key_moved": [
+   9,
+   22
+  ],
+  "title": 1
+ },
+ "language": {
+  "q": [
+   0
+  ]
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=5 B=8 C=6 D=6",
+  "after": "A=7 B=6 C=6 D=6"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 329,
+  "picked": [
+   7,
+   9,
+   10,
+   15,
+   16
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 12,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-polity-set-5.json",
+  "audit/ledger-polity-set-5.json",
+  "audit/report-batch-329.md"
+ ]
+}
