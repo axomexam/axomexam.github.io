@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 310 (batches 1 to 310) |
+| Audited with a ledger | 311 (batches 1 to 311) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
 | Left | 41 GK files, 1,025 questions |
-| Questions scanned | 12,416 |
+| Questions scanned | 12,441 |
 | Wrong answers fixed | 671, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,257 |
-| Explanations improved | 10,273 |
+| Structural fixes (answer text did not match its option) | 3,258 |
+| Explanations improved | 10,298 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/geography/set-19.json` |
+| Next file, alphabetically | `data/mock-test/gk/geography/set-20.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7095,6 +7095,49 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 311, claims that live only in a category line or an acronym
+
+geography/set-19.json (Assam minerals, energy and industry) had no wrong key at all, and still needed
+seven repairs. The hardest was Q2. "The Guwahati Refinery was commissioned with technical help from
+which country?" keyed Romania, and that is the standard coaching answer, but the Guwahati Refinery
+article never says it: the only occurrence of the word on the page is the category line
+`[[Category:India–Romania relations]]`, which `audit/wp.py --grep` happily reports as FOUND. Grepping
+the raw JSON instead of trusting the hit is what exposed it. `IPIP SA`, the Romanian design institute,
+lists Guwahati and Barauni under "See also" with no sentence, and Economy of Assam, Noonmati, Oil India
+and Petroleum industry in India carry nothing. The one sourced Romania-Assam refinery fact is in
+India–Romania relations: "The Indian and Romanian governments discussed the terms of a proposed a
+refinery project in Assam in mid-1958." The stem now asks that, so the key stays Romania and the
+question survives.
+
+Q19 was the opposite case: Assam Industrial Development Corporation has no Wikipedia article (the
+title 404s), and every page that mentions it only says it is a shareholder. The old stem asked what
+AIDC "mainly promotes", which is just the acronym read aloud. Since no option was an organisation,
+all four option texts were replaced under R54's exception, and the question now asks which
+corporation holds 11.53% of Assam Petro-Chemicals next to Oil India and the Government of Assam.
+Replacing the options while leaving the old stem in place tripped rule A on the next run — the stem
+still printed the answer — which is the same ordering mistake as setting the key after the rebalance.
+
+Three qualifiers had gone missing, all of them the batch-309 shape. Q0 said "oldest oil refinery in
+India" where Digboi Refinery says "India's oldest operating refinery" (and "Asia's first refinery").
+Q4 said "principal coal-bearing region" where the Tertiary coal belt is listed for Tinsukia,
+Dibrugarh, Sivasagar, Karbi Anglong and Dima Hasao, so "Karbi Anglong only" was a half-true
+distractor; the stem now asks where the Ledo and Margherita collieries are. Q8 said "largest river
+island" where the Guinness record is for the largest *inland* river island, and the Majuli article
+itself notes Britannica disputes the world title.
+
+Q17's "largest industry in terms of employment" is a ranking no page keeps — "employ" does not appear
+in Assam tea or Economy of Assam. The sourced superlative on the same subject is "Assam's biggest
+contribution to the world is its tea", so the stem uses that. Q21 was a negative stem ("NOT found in
+significant quantity", keyed Gold), which rule E bans, and its evidence was an argument from silence;
+the same mineral-resources paragraph offers 97 million tonnes of limestone in Dima Hasao and Karbi
+Anglong, nearly half cement grade, so the key moved Gold -> Limestone.
+
+One tool note: `answer_positions.py --rebalance` starts its round-robin at a hash of the first stem,
+so a 25-question file lands on A7 or B7 or C7 or D7 depending on that hash, and set-19 came out D7.
+Re-running the same function with a different `seed_extra` gives the A7 B6 C6 D6 the owner asked for
+(`seed_extra='x'` here), and the keys still point at the same option texts afterwards. Blind re-audit
+seed 311 matched 5/5 (Q2, Q8, Q13, Q15, Q23).
 
 ### Batch 310, a wrong key of the batch-307 shape
 
