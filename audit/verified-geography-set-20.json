@@ -27,7 +27,7 @@
   {
    "q": 1,
    "source": "https://en.wikipedia.org/wiki/Equator",
-   "quote": "It is an [[imaginary line]] located at 0 degrees [[latitude]], about 21,639 nautical miles in circumference, located halfway between the [[North Pole|North]] and [[South Pole|South]] Poles."
+   "quote": "The equator is the circle of latitude that divides Earth into the Northern and Southern hemispheres. It is an imaginary line located at 0 degrees latitude"
   },
   {
    "q": 2,
@@ -54,12 +54,12 @@
   {
    "q": 6,
    "source": "https://en.wikipedia.org/wiki/Contour_line",
-   "quote": "An '''isotherm''' is a line that connects points on a map that have the same [[temperature]]."
+   "quote": "An isotherm ... is a line that connects points on a map that have the same temperature."
   },
   {
    "q": 7,
    "source": "https://en.wikipedia.org/wiki/Contour_line",
-   "quote": "An '''isohyet''' or '''isohyetal line''' is a line on a [[map]] joining points of equal rainfall in a given period."
+   "quote": "An isohyet or isohyetal line ... is a line on a map joining points of equal rainfall in a given period."
   },
   {
    "q": 8,
@@ -75,7 +75,7 @@
   {
    "q": 10,
    "source": "https://en.wikipedia.org/wiki/Remote_sensing",
-   "quote": "'''Remote sensing''' is the acquisition of information about an object or area from a distance, without touching it, as opposed to measuring it on-site."
+   "quote": "Remote sensing is the acquisition of information about an object or area from a distance, without touching it, as opposed to measuring it on-site"
   },
   {
    "q": 11,
@@ -132,7 +132,7 @@
   {
    "q": 21,
    "source": "https://en.wikipedia.org/wiki/Cadastre",
-   "quote": "A '''cadastre''' or '''cadaster''' is a comprehensive recording of the metes-and-bounds of a country's real estate or real property.",
+   "quote": "A cadastre or cadaster ... is a comprehensive recording of the metes-and-bounds of a country's real estate or real property.",
    "note": "The article illustrates it with 'A modern cadastral map for Eastern England'."
   },
   {
@@ -153,8 +153,16 @@
    "was": "'A physical map mainly shows:' keyed to 'Natural features like mountains, rivers and plains'",
    "now": "'The Map article says thematic maps show data such as rainfall or population density instead of geographic features such as:' - same key",
    "source": "https://en.wikipedia.org/wiki/Map",
-   "quote": "thematic maps, which portrayed specific kinds of data – such as rainfall or population density – rather than focusing on geographic features such as rivers, mountains, and cities.",
+   "quote": "thematic maps, which portrayed specific kinds of data ... rather than focusing on geographic features such as rivers, mountains, and cities",
    "why": "'Physical map' has no article of its own (it redirects to Map) and no page in the corpus defines one, so the claim that a physical map shows mountains, rivers and plains had no source. The Map article does carry the exact contrast the question needs, and its 'geographic features such as rivers, mountains' matches the keyed option word for word. The other three options are the thematic kind the sentence rules out."
   }
- ]
+ ],
+ "deep_check": {
+  "date": "2026-12-17",
+  "tool": "audit/verify_quotes.py, audit/deep_check.py",
+  "summary": "q24 meta-stem rewritten ('the Map article says' removed). Key unchanged.",
+  "fixed": [
+   "q24 stem"
+  ]
+ }
 }

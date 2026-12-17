@@ -62,7 +62,7 @@
   {
    "q": 10,
    "source": "https://en.wikipedia.org/wiki/Satra_(Ekasarana_Dharma)",
-   "quote": "''Satra'' are institutional centres associated with the ''[[Ekasarana Dharma|Ekasarana]]'' tradition of [[Vaishnavism]], largely found in the Indian state of Assam ... Numbering in the hundreds"
+   "quote": "''Satra''{{efn|{{IPA|as|xɔtɹɔ|}}}} are institutional centres associated with the ''[[Ekasarana Dharma|Ekasarana]]'' tradition of [[Vaishnavism]]"
   },
   {
    "q": 13,
@@ -91,8 +91,8 @@
   },
   {
    "q": 18,
-   "source": "https://en.wikipedia.org/wiki/Gopinath_Bordoloi",
-   "quote": "Bordoloi was posthumously given the title of ''Lokpriya'' (lit. beloved of the people) by the Governor of Assam"
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A7%80%E0%A6%A8%E0%A6%BE%E0%A6%A5_%E0%A6%AC%E0%A7%B0%E0%A6%A6%E0%A6%B2%E0%A7%88",
+   "quote": "তেতিয়াৰ [[অসমৰ ৰাজ্যপালসকলৰ তালিকা|অসমৰ ৰাজ্যপাল]] [[জয়ৰাম দাস দৌলতৰাম|জয়ৰাম দাস দৌলতৰামে]] তেখেতক '''লোকপ্ৰিয়''' উপাধিৰে বিভূষিত কৰিছিল।"
   },
   {
    "q": 19,
@@ -112,7 +112,7 @@
   {
    "q": 22,
    "source": "https://en.wikipedia.org/wiki/Paiks",
-   "quote": "{{Short description|Labour system of medieval Assam}} The '''Paiks''' or '''Paik''' ... worked in various system on which the economy of the [[Ahom kingdom]] ... depended. In Paik system, adult and able males, called ''paiks'' were obligated to render service to the state and form its [[militia]]"
+   "quote": "The '''Paiks''' or '''Paik''' people worked in various system on which the economy of the [[Ahom kingdom]] and [[Mallabhum kingdom]] of medieval Assam and Bengal depended."
   },
   {
    "q": 23,
@@ -140,8 +140,8 @@
    "kind": "over_claim",
    "was": "'Who was the first Muslim invader to attack the Ahom kingdom of Assam in 1206?' keyed to Muhammad bin Bakhtiyar Khalji",
    "now": "'Which Ghurid general led a campaign through the valley of mainland Kamrup towards Tibet in 1206?' - same key",
-   "source": "https://en.wikipedia.org/wiki/Bakhtiyar_Khalji%27s_Tibet_campaign",
-   "quote": "{{Short description|1206 Ghurid campaign to invade Tibet}} ... Bakhtiyar Khalji led his army through harsh terrain into the cultivated valley of mainland Kamrup and [[Tibet]], where he met fierce resistance and a guerrilla uprising ... | date = March – June 1206",
+   "source": "https://en.wikipedia.org/wiki/Muhammad_bin_Bakhtiyar_Khalji",
+   "quote": "Bakhtiyar launched an ill-fated [[Bakhtiyar Khalji's Tibet campaign|Tibet campaign]] in 1206 and was assassinated upon returning to Bengal.",
    "why": "Anachronism: the Ahom kingdom was founded in 1228, twenty-two years after the campaign, so nothing could attack it in 1206. Wikipedia's own campaign article says the army passed through mainland Kamrup towards Tibet, and that is what the stem now asks. The keyed answer did not change."
   },
   {
@@ -162,5 +162,16 @@
    "quote": "The Assam territory was first separated from Bengal in 1874 as the 'North-East Frontier' [[Non-regulation province|non-regulation province]]. ... ===Chief commissioners=== * 1889 – 1891: James Wallace Quinton",
    "why": "The 1874 unit was the 'North-East Frontier' non-regulation province; the Chief Commissioner's title is not attached to it in the article (its chief commissioner list starts in 1889). The stem now uses the page's wording and still keys 1874."
   }
- ]
+ ],
+ "deep_check": {
+  "date": "2026-12-17",
+  "tool": "audit/verify_quotes.py, audit/deep_check.py",
+  "summary": "q2 source moved to the Muhammad bin Bakhtiyar Khalji biography because the Tibet campaign article no longer resolves; q18 source moved to the Assamese Wikipedia article, which is the page that actually states the Lokapriya title. q10 and q22 quotes replaced with verbatim text.",
+  "fixed": [
+   "q2 source",
+   "q18 source",
+   "q10 quote",
+   "q22 quote"
+  ]
+ }
 }

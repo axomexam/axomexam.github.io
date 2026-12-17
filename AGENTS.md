@@ -7096,6 +7096,31 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
 
+### Deep check, 17 December 2026 — the gate's two blind spots
+
+Four clean-key batches in a row prompted an audit of the audit rather than another file. Two tools
+were written: `audit/verify_quotes.py` (is the recorded quote on the cited page?) and
+`audit/deep_check.py` (is the keyed answer on that page?). Over 282 ledgers: 5,067 entries carry a
+source, only 582 carry a quote, and of those 464 are verbatim, 28 partial and 90 absent. The
+answer-level pass flagged 271 rows; hand triage showed nearly all were formatting or transliteration
+artifacts, and the real defects were these:
+
+- **19 meta-stems** across assam-literature sets 2, 11, 12, 13, 14, 15, 18 and geography set 20,
+  which asked what "the article" or "the page" says. All rewritten as plain questions, keys untouched.
+- **assam-literature set-14 Q3** had two correct options: the source names Banhi, Ramdhenu and
+  Awahan as journals where Chaliha's stories appeared, and both Banhi and Ramdhenu were options. The
+  Ramdhenu option became Assam Bandhu.
+- **indian-history set-18 Q2** spelled the conqueror of Goa "Alfonso"; the article and the explanation
+  both say "Afonso de Albuquerque". **Q17** keyed "Munro and Read", but the Ryotwari article names
+  only Munro, so the pair options became single names with Munro keyed.
+- **indian-history set-10 Q18** (Lokapriya) cited the English article, which never uses the word; the
+  Assamese article does, so the source moved to as.wikipedia. **Q2** cited a Tibet-campaign article
+  that now 404s; the fact is on the Bakhtiyar Khalji biography.
+
+All touched files re-passed the gate, crosscheck, no-removal and positions. Report:
+`audit/report-deep-check-322.md`. Backlog recorded there: 4,485 entries without quotes, 118
+paraphrased quotes.
+
 ### Batch 322, the Doctrine of Lapse that was not used
 
 set-18 (Europeans and the early Company) had no wrong key, but its Q21 was wrong in law: the stem said
@@ -9456,6 +9481,8 @@ python3 audit/answer_positions.py $F          # answers spread over A B C D
 python3 audit/no_removal.py --base HEAD --file $F
 python3 audit/dup_answers.py                  # same question in two files, different keys
 python3 audit/superlatives.py                 # every largest / smallest / longest claim
+python3 audit/verify_quotes.py audit/verified-<name>.json   # every ledger quote is verbatim
+python3 audit/deep_check.py $F                # the keyed answer is on the cited page
 ```
 
 The gate fails a question when an explanation is under 100 characters or merely
@@ -9463,6 +9490,30 @@ restates the answer (`EXPL.en_tautology`), when the answer text does not match
 its option (`STRUCT.answer_en_ne_option`), or when Assamese text carries
 U+09E6–U+09EF digits (`LANG.as_non_ascii_digits`). Assamese numbers are ASCII,
 per the standing numerals rule.
+
+### Two blind spots found on 17 December 2026
+
+The gate checks the key, the explanation length, parity, positions and duplicate
+options. It does **not** check either of these, and both had been shipping:
+
+1. **A stem that asks about the source instead of the subject.** Nineteen stems
+   said things like "Which magazine does the Gunabhiram Barua article call the
+   first Assamese newspaper?" or "The Buranji page says their details on which
+   conflict agree with Mughal chronicles?". A candidate never sees a Wikipedia
+   page, so that is not a question. It happened because stems were rewritten to
+   match whatever the source said. Rewrite the stem as a plain question and keep
+   the key. `audit/deep_check.py` and a grep for `article|page|wikipedia` in the
+   `q` field catch the rest.
+2. **A ledger quote that is not on the page.** 118 of 582 recorded quotes were
+   paraphrased or joined from memory, and 4,485 of 5,067 ledger entries carry no
+   quote at all. Run `audit/verify_quotes.py` on the batch ledger before closing
+   it; it prints PART and MISS rows with the fragments that are missing.
+   `audit/fix_quotes.py` prints the nearest real passage so the quote can be
+   replaced with verbatim text.
+
+A run of clean keys is not a clean file. Batches 319-322 all reported no wrong
+key while carrying 19 meta-stems, one two-correct-options question and two
+ledger sources that did not state the fact.
 
 ### Rules that were broken in this session and must not be broken again
 

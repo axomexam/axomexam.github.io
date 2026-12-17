@@ -1,185 +1,193 @@
 {
-  "batch": 266,
-  "file": "data/mock-test/gk/assam-literature/set-11.json",
-  "questions": 25,
-  "verified_on": "2026-12-16",
-  "method": "Each Charyapada claim was checked line by line on the Charyapada page, and each early poet on his own page. The pre-Vaishnavite attributions are where the corpus had drifted.",
-  "counts": {
-    "high_risk_answers": 25,
-    "confirmed_by_source": 16,
-    "definitional_or_general": 0,
-    "no_source_found": 7,
-    "corrected": 9,
-    "contested": 0,
-    "note": "Jayadratha-vadha belongs to Kaviratna Saraswati, not to Rudra Kandali, whose work is Satyaki-pravesa. The poet called Harivara Vipra had been written as Harihara. Sahajayana is not the tradition the Charyapada article names, Vajrayana is. Brajavali is Maithili plus Assamese, without Bengali. Babrubahanar Yuddha, Dak, Khanar, and a Mahabharata translation by Ananta Kandali are all in no article."
+ "batch": 266,
+ "file": "data/mock-test/gk/assam-literature/set-11.json",
+ "questions": 25,
+ "verified_on": "2026-12-16",
+ "method": "Each Charyapada claim was checked line by line on the Charyapada page, and each early poet on his own page. The pre-Vaishnavite attributions are where the corpus had drifted.",
+ "counts": {
+  "high_risk_answers": 25,
+  "confirmed_by_source": 16,
+  "definitional_or_general": 0,
+  "no_source_found": 7,
+  "corrected": 9,
+  "contested": 0,
+  "note": "Jayadratha-vadha belongs to Kaviratna Saraswati, not to Rudra Kandali, whose work is Satyaki-pravesa. The poet called Harivara Vipra had been written as Harihara. Sahajayana is not the tradition the Charyapada article names, Vajrayana is. Brajavali is Maithili plus Assamese, without Bengali. Babrubahanar Yuddha, Dak, Khanar, and a Mahabharata translation by Ananta Kandali are all in no article."
+ },
+ "corrected": [
+  {
+   "q": 5,
+   "was": "\"Who wrote the early Assamese poem Jayadratha Badh?\" answered Rudra Kandali",
+   "now": "\"Which work of the pre-Vaishnavite era is attributed to Rudra Kandali?\" answered Satyaki-pravesa",
+   "why": "The Assamese literature article credits Jayadratha-vadha to Kaviratna Saraswati, not to Rudra Kandali, whose work is Satyaki-pravesa: \"Kaviratna Saravati's Jayadratha-vadha; Rudra Kandali's Satyaki-pravesa are prominent works of this era\". The options became works and the key moved to position 0.",
+   "source": "https://en.wikipedia.org/wiki/Assamese_literature"
   },
-  "corrected": [
-    {
-      "q": 5,
-      "was": "\"Who wrote the early Assamese poem Jayadratha Badh?\" answered Rudra Kandali",
-      "now": "\"Which work of the pre-Vaishnavite era is attributed to Rudra Kandali?\" answered Satyaki-pravesa",
-      "why": "The Assamese literature article credits Jayadratha-vadha to Kaviratna Saraswati, not to Rudra Kandali, whose work is Satyaki-pravesa: \"Kaviratna Saravati's Jayadratha-vadha; Rudra Kandali's Satyaki-pravesa are prominent works of this era\". The options became works and the key moved to position 0.",
-      "source": "https://en.wikipedia.org/wiki/Assamese_literature"
-    },
-    {
-      "q": 9,
-      "was": "\"Brajavali is a blend of which languages?\" answered Assamese, Maithili and Bengali",
-      "now": "\"Brajavali is a blend of which languages?\" answered Maithili and Assamese",
-      "why": "The Brajavali article says \"This artificial dialect had Maithili as its basis to which Assamese was added\". Bengali is not part of the blend, so the option text dropped it.",
-      "source": "https://en.wikipedia.org/wiki/Brajavali_dialect"
-    },
-    {
-      "q": 11,
-      "was": "\"Dak and Khanar Vachan are examples of which kind of old literature?\" answered Proverbs and folk sayings",
-      "now": "\"The Buranji literature of Assam consists of what kind of writing?\" answered Court chronicles",
-      "why": "Neither Dak nor Khanar appears in any article. The Assamese literature article does describe \"the prose chronicles (Buranji) of the Ahom court\", which is now the question.",
-      "source": "https://en.wikipedia.org/wiki/Assamese_literature"
-    },
-    {
-      "q": 12,
-      "was": "\"In which century did the pre-Vaishnavite period flourish?\" answered 13th-15th century",
-      "now": "\"A fully differentiated Assamese literature finally emerged in which century?\" answered 14th century",
-      "why": "The article does not give a 13th to 15th span. It says \"a fully differentiated Assamese literature finally emerged in the 14th century\", so the stem now quotes that and the options became centuries.",
-      "source": "https://en.wikipedia.org/wiki/Assamese_literature"
-    },
-    {
-      "q": 13,
-      "was": "\"Which early poet is credited with translating a portion of the Mahabharata?\" answered Ananta Kandali",
-      "now": "\"Ananta Kandali and Bhattadeva both hailed from which present-day district?\" answered Kamrup",
-      "why": "The Ananta Kandali article says nothing about a Mahabharata translation. It does quote a study that Rama Sarasvati, Ananta Kandali and Bhattadeva \"all hailed from the present district of Kamrup\". The options became districts.",
-      "source": "https://en.wikipedia.org/wiki/Ananta_Kandali"
-    },
-    {
-      "q": 16,
-      "was": "\"The word Charya in Charyapada refers to what?\" answered A spiritual practice or conduct",
-      "now": "\"The Sanskrit commentary Charyagiti-koshavrtti was written by whom?\" answered Munidatta",
-      "why": "No article defines charya. The Charyapada article says \"the Sanskrit commentary in the manuscript, known as Charyagiti-koshavrtti, was written by Munidatta\". The options became names.",
-      "source": "https://en.wikipedia.org/wiki/Charyapada"
-    },
-    {
-      "q": 18,
-      "was": "\"Which poet is associated with Babrubahanar Yuddha?\" answered Harihara Vipra",
-      "now": "\"Which poet was a contemporary of Hema Saraswati at the court of Durlabh Narayan?\" answered Harivara Vipra",
-      "why": "Babrubahanar Yuddha is in no article, and the corpus had the name wrong as Harihara for Harivara. The Hema Saraswati page says Durlabh Narayan \"also provided patronage to his contemporary, Harivara Vipra\".",
-      "source": "https://en.wikipedia.org/wiki/Hema_Saraswati"
-    },
-    {
-      "q": 22,
-      "was": "\"Which tradition of Buddhist mysticism do the Charyapada reflect?\" answered Sahajayana",
-      "now": "\"The Charyapada poems belong to which Buddhist tradition?\" answered Vajrayana",
-      "why": "Sahajayana is not in the article. It calls the poems \"songs of realization in the Vajrayana tradition of Buddhism\", so the key moved from position 1 to position 2.",
-      "source": "https://en.wikipedia.org/wiki/Charyapada"
-    },
-    {
-      "q": 23,
-      "was": "\"Which term describes the wandering Vaishnavite preachers of Sankardeva's order?\" answered Bhakat",
-      "now": "\"What are the Vaishnava monasteries of Assam, where Sattriya dance grew, called?\" answered Sattras",
-      "why": "No article calls the preachers bhakat in a way that supports the stem. The Sattriya article says the dance grew in \"Hindu monasteries called Sattra\", so the question moved to the monasteries.",
-      "source": "https://en.wikipedia.org/wiki/Sattriya"
-    }
-  ],
-  "confirmed": [
-    {
-      "q": 0,
-      "answer": "Haraprasad Shastri",
-      "note": "\"rediscovered in the early 20th century by Haraprasad Shastri at the Nepal Royal Court Library\"",
-      "source": "https://en.wikipedia.org/wiki/Charyapada"
-    },
-    {
-      "q": 1,
-      "answer": "Charyagiti",
-      "note": "\"Charyagiti-koshavrtti\"; \"A Study of the Charyagiti\"",
-      "source": "https://en.wikipedia.org/wiki/Charyapada"
-    },
-    {
-      "q": 2,
-      "answer": "Abahatta",
-      "note": "\"in late Apabhramsa or various Abahatta dialects\"; \"abahatta, which is, more or less, the language of the Charyapada\"",
-      "source": "https://en.wikipedia.org/wiki/Charyapada"
-    },
-    {
-      "q": 3,
-      "answer": "Kanha",
-      "note": "poet table gives Kanhapa twelve songs, the most of any Siddhacharya",
-      "source": "https://en.wikipedia.org/wiki/Charyapada"
-    },
-    {
-      "q": 4,
-      "answer": "Nepal",
-      "note": "\"Nepal Royal Court Library\"",
-      "source": "https://en.wikipedia.org/wiki/Charyapada"
-    },
-    {
-      "q": 6,
-      "answer": "Durlabhnarayan",
-      "note": "\"court poet under the patronage of Kamtapur's King Durlabh Narayan of Kamata Kingdom\"",
-      "source": "https://en.wikipedia.org/wiki/Hema_Saraswati"
-    },
-    {
-      "q": 7,
-      "answer": "Hara-Gauri Samvada",
-      "note": "\"Har-Gauri-Sambaad, a version of Kumarasambhava by Kalidasa\"",
-      "source": "https://en.wikipedia.org/wiki/Hema_Saraswati"
-    },
-    {
-      "q": 8,
-      "answer": "Eastern (Magadhi) group",
-      "note": "\"fam4 = Eastern\"; \"from the middle Indo-Aryan Magadhi Prakrit\"",
-      "source": "https://en.wikipedia.org/wiki/Assamese_language"
-    },
-    {
-      "q": 10,
-      "answer": "Manasa (the serpent goddess)",
-      "note": "\"Padmapurana ... especially performed in Ojapali dance\"",
-      "source": "https://en.wikipedia.org/wiki/Manasa"
-    },
-    {
-      "q": 14,
-      "answer": "Religious devotion and retelling of epics",
-      "note": "\"two kinds of literary activity: translations and adaptations, and choral songs\"",
-      "source": "https://en.wikipedia.org/wiki/Assamese_literature"
-    },
-    {
-      "q": 15,
-      "answer": "Kamata (Kamarupa)",
-      "note": "Hema Saraswati at the court of the Kamata king Durlabh Narayan, capital Kamatapur",
-      "source": "https://en.wikipedia.org/wiki/Kamata_Kingdom"
-    },
-    {
-      "q": 17,
-      "answer": "Manasa songs (Manasa Pala)",
-      "note": "\"Legend of Behula - Lakhinder\"; Padmapurana performed in Ojapali",
-      "source": "https://en.wikipedia.org/wiki/Manasa"
-    },
-    {
-      "q": 19,
-      "answer": "Sanskrit",
-      "note": "\"The common language of these inscriptions is Sanskrit\"",
-      "source": "https://en.wikipedia.org/wiki/Kamarupa_inscriptions"
-    },
-    {
-      "q": 20,
-      "answer": "In a Nepalese royal library",
-      "note": "\"Nepal Royal Court Library\"",
-      "source": "https://en.wikipedia.org/wiki/Charyapada"
-    },
-    {
-      "q": 21,
-      "answer": "Charyapada",
-      "note": "\"The earliest forms of Assamese in literature are found in the 9th-century Buddhist verses called Charyapada\"",
-      "source": "https://en.wikipedia.org/wiki/Assamese_language"
-    },
-    {
-      "q": 24,
-      "answer": "Madhava Kandali",
-      "note": "\"Kandali's patron was the Kachari King of Baraha lineage Mahamanikya (mid 14th century)\"",
-      "source": "https://en.wikipedia.org/wiki/Madhava_Kandali"
-    }
-  ],
-  "unverified": [
-    {
-      "q": 14,
-      "note": "The purpose of the earliest literature is inferred from the article's two activities, translations and choral songs, rather than stated as a purpose."
-    }
+  {
+   "q": 9,
+   "was": "\"Brajavali is a blend of which languages?\" answered Assamese, Maithili and Bengali",
+   "now": "\"Brajavali is a blend of which languages?\" answered Maithili and Assamese",
+   "why": "The Brajavali article says \"This artificial dialect had Maithili as its basis to which Assamese was added\". Bengali is not part of the blend, so the option text dropped it.",
+   "source": "https://en.wikipedia.org/wiki/Brajavali_dialect"
+  },
+  {
+   "q": 11,
+   "was": "\"Dak and Khanar Vachan are examples of which kind of old literature?\" answered Proverbs and folk sayings",
+   "now": "\"The Buranji literature of Assam consists of what kind of writing?\" answered Court chronicles",
+   "why": "Neither Dak nor Khanar appears in any article. The Assamese literature article does describe \"the prose chronicles (Buranji) of the Ahom court\", which is now the question.",
+   "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+  },
+  {
+   "q": 12,
+   "was": "\"In which century did the pre-Vaishnavite period flourish?\" answered 13th-15th century",
+   "now": "\"A fully differentiated Assamese literature finally emerged in which century?\" answered 14th century",
+   "why": "The article does not give a 13th to 15th span. It says \"a fully differentiated Assamese literature finally emerged in the 14th century\", so the stem now quotes that and the options became centuries.",
+   "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+  },
+  {
+   "q": 13,
+   "was": "\"Which early poet is credited with translating a portion of the Mahabharata?\" answered Ananta Kandali",
+   "now": "\"Ananta Kandali and Bhattadeva both hailed from which present-day district?\" answered Kamrup",
+   "why": "The Ananta Kandali article says nothing about a Mahabharata translation. It does quote a study that Rama Sarasvati, Ananta Kandali and Bhattadeva \"all hailed from the present district of Kamrup\". The options became districts.",
+   "source": "https://en.wikipedia.org/wiki/Ananta_Kandali"
+  },
+  {
+   "q": 16,
+   "was": "\"The word Charya in Charyapada refers to what?\" answered A spiritual practice or conduct",
+   "now": "\"The Sanskrit commentary Charyagiti-koshavrtti was written by whom?\" answered Munidatta",
+   "why": "No article defines charya. The Charyapada article says \"the Sanskrit commentary in the manuscript, known as Charyagiti-koshavrtti, was written by Munidatta\". The options became names.",
+   "source": "https://en.wikipedia.org/wiki/Charyapada"
+  },
+  {
+   "q": 18,
+   "was": "\"Which poet is associated with Babrubahanar Yuddha?\" answered Harihara Vipra",
+   "now": "\"Which poet was a contemporary of Hema Saraswati at the court of Durlabh Narayan?\" answered Harivara Vipra",
+   "why": "Babrubahanar Yuddha is in no article, and the corpus had the name wrong as Harihara for Harivara. The Hema Saraswati page says Durlabh Narayan \"also provided patronage to his contemporary, Harivara Vipra\".",
+   "source": "https://en.wikipedia.org/wiki/Hema_Saraswati"
+  },
+  {
+   "q": 22,
+   "was": "\"Which tradition of Buddhist mysticism do the Charyapada reflect?\" answered Sahajayana",
+   "now": "\"The Charyapada poems belong to which Buddhist tradition?\" answered Vajrayana",
+   "why": "Sahajayana is not in the article. It calls the poems \"songs of realization in the Vajrayana tradition of Buddhism\", so the key moved from position 1 to position 2.",
+   "source": "https://en.wikipedia.org/wiki/Charyapada"
+  },
+  {
+   "q": 23,
+   "was": "\"Which term describes the wandering Vaishnavite preachers of Sankardeva's order?\" answered Bhakat",
+   "now": "\"What are the Vaishnava monasteries of Assam, where Sattriya dance grew, called?\" answered Sattras",
+   "why": "No article calls the preachers bhakat in a way that supports the stem. The Sattriya article says the dance grew in \"Hindu monasteries called Sattra\", so the question moved to the monasteries.",
+   "source": "https://en.wikipedia.org/wiki/Sattriya"
+  }
+ ],
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "Haraprasad Shastri",
+   "note": "\"rediscovered in the early 20th century by Haraprasad Shastri at the Nepal Royal Court Library\"",
+   "source": "https://en.wikipedia.org/wiki/Charyapada"
+  },
+  {
+   "q": 1,
+   "answer": "Charyagiti",
+   "note": "\"Charyagiti-koshavrtti\"; \"A Study of the Charyagiti\"",
+   "source": "https://en.wikipedia.org/wiki/Charyapada"
+  },
+  {
+   "q": 2,
+   "answer": "Abahatta",
+   "note": "\"in late Apabhramsa or various Abahatta dialects\"; \"abahatta, which is, more or less, the language of the Charyapada\"",
+   "source": "https://en.wikipedia.org/wiki/Charyapada"
+  },
+  {
+   "q": 3,
+   "answer": "Kanha",
+   "note": "poet table gives Kanhapa twelve songs, the most of any Siddhacharya",
+   "source": "https://en.wikipedia.org/wiki/Charyapada"
+  },
+  {
+   "q": 4,
+   "answer": "Nepal",
+   "note": "\"Nepal Royal Court Library\"",
+   "source": "https://en.wikipedia.org/wiki/Charyapada"
+  },
+  {
+   "q": 6,
+   "answer": "Durlabhnarayan",
+   "note": "\"court poet under the patronage of Kamtapur's King Durlabh Narayan of Kamata Kingdom\"",
+   "source": "https://en.wikipedia.org/wiki/Hema_Saraswati"
+  },
+  {
+   "q": 7,
+   "answer": "Hara-Gauri Samvada",
+   "note": "\"Har-Gauri-Sambaad, a version of Kumarasambhava by Kalidasa\"",
+   "source": "https://en.wikipedia.org/wiki/Hema_Saraswati"
+  },
+  {
+   "q": 8,
+   "answer": "Eastern (Magadhi) group",
+   "note": "\"fam4 = Eastern\"; \"from the middle Indo-Aryan Magadhi Prakrit\"",
+   "source": "https://en.wikipedia.org/wiki/Assamese_language"
+  },
+  {
+   "q": 10,
+   "answer": "Manasa (the serpent goddess)",
+   "note": "\"Padmapurana ... especially performed in Ojapali dance\"",
+   "source": "https://en.wikipedia.org/wiki/Manasa"
+  },
+  {
+   "q": 14,
+   "answer": "Religious devotion and retelling of epics",
+   "note": "\"two kinds of literary activity: translations and adaptations, and choral songs\"",
+   "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+  },
+  {
+   "q": 15,
+   "answer": "Kamata (Kamarupa)",
+   "note": "Hema Saraswati at the court of the Kamata king Durlabh Narayan, capital Kamatapur",
+   "source": "https://en.wikipedia.org/wiki/Kamata_Kingdom"
+  },
+  {
+   "q": 17,
+   "answer": "Manasa songs (Manasa Pala)",
+   "note": "\"Legend of Behula - Lakhinder\"; Padmapurana performed in Ojapali",
+   "source": "https://en.wikipedia.org/wiki/Manasa"
+  },
+  {
+   "q": 19,
+   "answer": "Sanskrit",
+   "note": "\"The common language of these inscriptions is Sanskrit\"",
+   "source": "https://en.wikipedia.org/wiki/Kamarupa_inscriptions"
+  },
+  {
+   "q": 20,
+   "answer": "In a Nepalese royal library",
+   "note": "\"Nepal Royal Court Library\"",
+   "source": "https://en.wikipedia.org/wiki/Charyapada"
+  },
+  {
+   "q": 21,
+   "answer": "Charyapada",
+   "note": "\"The earliest forms of Assamese in literature are found in the 9th-century Buddhist verses called Charyapada\"",
+   "source": "https://en.wikipedia.org/wiki/Assamese_language"
+  },
+  {
+   "q": 24,
+   "answer": "Madhava Kandali",
+   "note": "\"Kandali's patron was the Kachari King of Baraha lineage Mahamanikya (mid 14th century)\"",
+   "source": "https://en.wikipedia.org/wiki/Madhava_Kandali"
+  }
+ ],
+ "unverified": [
+  {
+   "q": 14,
+   "note": "The purpose of the earliest literature is inferred from the article's two activities, translations and choral songs, rather than stated as a purpose."
+  }
+ ],
+ "deep_check": {
+  "date": "2026-12-17",
+  "tool": "audit/verify_quotes.py, audit/deep_check.py",
+  "summary": "q12 meta-stem rewritten: 'according to the Assamese literature article' became a plain question about the 14th century. Key unchanged.",
+  "fixed": [
+   "q12 stem"
   ]
+ }
 }
